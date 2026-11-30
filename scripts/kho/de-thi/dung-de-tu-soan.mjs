@@ -138,6 +138,16 @@ for (const kp of khoiPhan) {
     if (!mc) { loi.push('tiêu đề câu sai khuôn: ' + dongDau); continue }
     const nhan = `P${thuTu} ${mc[1].trim()}`
     const kv = Object.fromEntries(mc[2].split('|').map((x) => x.trim().split('=').map((y) => y.trim())).map(([k, ...v]) => [k, v.join('=')]))
+    // ⭐ 30/11 (spec-giai-bai §C10 #11): trường `dang=` / `chac=` của dòng câu (§A10) ⇒ de.json: câu thường Đại/HGT `dang=NDB…` ⇒ `dang_bai` + `dang_bai_chac`
+    //   (ghi.mjs tạo ĐỀ XUẤT dạng, mã sai ⇒ ghi.mjs dừng cả đề); câu Đúng/Sai `dang=NCD…` ⇒ `chu_de`. Không có trường / `—` ⇒ như cũ (dạng chờ).
+    //   Câu Hình (`dang=HH…`) CHƯA đọc ở đây — bài đích Hình vẫn theo luật cũ (dạng chờ của khối / DANG_HINH_K9).
+    let dangBai = null, dangChac = null, chuDe = null
+    if (kv.dang && kv.dang !== '—' && kv.kho !== 'hinh_hoc') {
+      if (kv.loai === 'dung_sai') { if (/^NCD\d{5}$/.test(kv.dang)) chuDe = kv.dang; else loi.push(`${nhan}: câu Đúng/Sai thì dang= phải là mã chủ đề NCD… hoặc — (gặp «${kv.dang}»)`) }
+      else if (!/^NDB\d{5}$/.test(kv.dang)) loi.push(`${nhan}: dang= phải là mã dạng NDB… hoặc — (gặp «${kv.dang}»)`)
+      else if (!['cao', 'vua'].includes(kv.chac)) loi.push(`${nhan}: dang=${kv.dang} thì chac= phải là cao hoặc vua (gặp «${kv.chac ?? ''}»)`)
+      else { dangBai = kv.dang; dangChac = kv.chac }
+    }
     const than = kc.slice(kc.indexOf('\n') + 1)
     // ⭐ 14/11 (Thùy): câu Hình chứng minh có thể thay Phần 1 bằng "**Sơ đồ tư duy**" — lưu RIÊNG (bảng hinh_hoc_cau_so_do), không vào lời giải;
     //   lời giải = Phần 2, chia khúc theo sơ đồ xuôi, mỗi khúc mở bằng dòng `[[so-do:<k>]]`. Xem docSoDo() dưới.
@@ -203,12 +213,14 @@ for (const kp of khoiPhan) {
     if (anh.length > 1) nhac.push(`${nhan}: ${anh.length} hình — ERP chỉ giữ hình đầu`)
     if (anh.length && !anhNguon) nhac.push(`${nhan}: hình đề thiếu nhãn nguồn (| nguon=…, spec §A8) — ghi vào kho sẽ ở mục "chưa rõ nguồn"`)
     cau.push({ phan: thuTu, so: ++so, nhan: chuanNhan(mc[1].trim()), kho: kv.kho, loai_cau: kv.loai, noi_dung: nd, lua_chon: lc, dap_an: kv.loai === 'dung_sai' ? null : dapAn, dap_an_nguon: 'claude_giai',
-      menh_de: kv.loai === 'dung_sai' ? menh.map((t, i) => ({ noi_dung: t, dap_an: dapAn?.[i], dang: null, loi_giai: null })) : null, loi_giai: loiGiai, ...(soDo ? { so_do: soDo } : {}), anh, anh_nguon: anhNguon, anh_giai: anhGiai, dang: String(KHOI) === '9' && kv.kho === 'hinh_hoc' ? DANG_HINH_K9 : null, canh_bao: canhBao })
+      menh_de: kv.loai === 'dung_sai' ? menh.map((t, i) => ({ noi_dung: t, dap_an: dapAn?.[i], dang: null, loi_giai: null })) : null, loi_giai: loiGiai, ...(soDo ? { so_do: soDo } : {}), anh, anh_nguon: anhNguon, anh_giai: anhGiai, dang: String(KHOI) === '9' && kv.kho === 'hinh_hoc' ? DANG_HINH_K9 : null,
+      ...(dangBai ? { dang_bai: dangBai, dang_bai_chac: dangChac, dang_bai_ly_do: `phân dạng ở tệp soạn ${basename(tep)}` } : {}), ...(chuDe ? { chu_de: chuDe } : {}), canh_bao: canhBao })
   }
   if (!so) loi.push(`Phần ${thuTu}: không có câu nào`)
 }
 
 console.log(`${basename(tep)} — ${phan.length} phần · ${cau.length} câu (${cau.filter((q) => q.loai_cau === 'trac_nghiem').length} TN · ${cau.filter((q) => q.loai_cau === 'dung_sai').length} Đ/S · ${cau.filter((q) => q.loai_cau === 'tra_loi_ngan').length} TLN · ${cau.filter((q) => q.loai_cau === 'tu_luan').length} tự luận) · HGT ${cau.filter((q) => q.kho === 'hgt').length} · hình ${cau.filter((q) => q.anh.length).length} · chưa chắc ${cau.filter((q) => q.canh_bao.some((x) => x.startsWith('CHƯA CHẮC'))).length}`)
+{ const d = cau.filter((q) => q.dang_bai); if (d.length || cau.some((q) => q.chu_de)) console.log(`  dạng từ tệp soạn: ${d.length} câu (cao ${d.filter((q) => q.dang_bai_chac === 'cao').length} · vừa ${d.filter((q) => q.dang_bai_chac === 'vua').length}) · Đ/S có chủ đề ${cau.filter((q) => q.chu_de).length}`) }
 for (const n of nhac) console.log('  ⚠ ' + n)
 if (loi.length) { console.error(`❌ ${loi.length} lỗi:\n  ` + loi.join('\n  ')); process.exit(1) }
 if (CHI_KIEM) { console.log('✔ đạt cổng (chỉ kiểm, không ghi de.json)'); process.exit(0) }
