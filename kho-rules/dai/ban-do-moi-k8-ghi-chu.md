@@ -97,7 +97,9 @@ Ví dụ chỉ ở ô `vi_du` của dạng bài. Đã chuyển khỏi `ly_thuyet
 
 Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<chủ đề>.txt` (nguồn sửa) + `<chủ đề>.html` (bản xem trước, dựng bằng parser thẻ thật của app). Công cụ `k8-hk2-lt/lt-vd.mjs`: `kiem` (cổng thẻ + KaTeX) · `html` · `thu` (chỉ đọc DB) · `ghi` (chỉ ô đang trống, có `ghi.lock`). Theo `spec-ban-do-toan.md` §12 L6: **đề xuất trước, ghi khi Thùy nói "ghi"**.
 
-### I.1 Phân thức đại số `NCD00280` — ĐỀ XUẤT 30/11, CHƯA GHI DB
+### I.1 Phân thức đại số `NCD00280` — ĐÃ GHI DB 30/11 (Thùy nói "Ghi")
+
+- **Ghi 30/11 15:39:** `lt-vd.mjs ghi` — 35/35 ô (3 lý thuyết nhóm · 16 lý thuyết dạng · 16 ô ví dụ), chỉ ô đang trống, không bỏ qua ô nào. Đọc lại DB: 35/35 khớp nguyên văn tệp nháp; tên + mô tả 16 dạng không đổi; 4 chủ đề HK2 còn lại vẫn 0 lý thuyết / 0 ví dụ. **Chưa mở trên ERP để xem khung hiển thị.** Từ đây DB là nguồn đúng — Thùy sửa trên ERP thì tệp nháp không còn khớp (chạy `ghi` lại cũng không đè: script chỉ ghi ô trống).
 
 - **Soạn:** lý thuyết 3 nhóm (`NNB02370–02372`, kiến thức chung) + 16 dạng (`NDB03838–03853`, mỗi dạng `##PP` + `##CY`; dạng thực tế thêm `##TC` công thức) · ví dụ 16 dạng × 2 (cơ bản + khó hơn). Đo DB 30/11 (chỉ đọc): cả 35 ô đang trống.
 - **Nguồn lý thuyết:** SGK Toán 8 KNTT tập 2, chương VI (bài 21–24) — **viết theo trí nhớ, máy công ty không có tệp SGK**; Thùy / giáo viên đối chiếu sách khi duyệt. Mục "Quy tắc đổi dấu" đúng toán nhưng chưa chắc SGK đóng khung riêng.

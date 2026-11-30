@@ -113,7 +113,7 @@ code{background:#e9eaf0;border-radius:4px;padding:1px 5px;font-size:12px;font-we
 .tx{margin:4px 0 8px}.d{margin:3px 0}section,.k{overflow-x:auto}ol{margin:2px 0 0 0;padding-left:22px}li{margin:3px 0}math{font-size:1.08em}
 .dau{background:#fff8dc;border:1px solid #ecd98a;border-radius:10px;padding:10px 14px;font-size:14px}
 </style></head><body><h1>Khối 8 học kì II — chủ đề Phân thức đại số <code>${CHU_DE}</code></h1>
-<div class="dau"><b>ĐỀ XUẤT — CHƯA GHI DB.</b> Lý thuyết ${dem('ly_thuyet', 'NNB')} nhóm + ${dem('ly_thuyet', 'NDB')} dạng, ví dụ ${dem('vi_du', 'NDB')} dạng × 2. Lý thuyết viết theo SGK Toán 8 Kết nối tri thức tập 2, chương VI (bài 21–24); ví dụ lấy từ đề thi / đề cương thật đã soát ĐẠT + kiểm mù (mã đề ghi ở dòng "Nguồn đề"). Khung màu dựng bằng đúng parser thẻ của app. Nguồn sửa: <code>kho-rules/dai/lo/toanmath/k8-hk2-lt/${TEP}</code>. Thùy nói "ghi" thì em ghi vào các ô đang trống.</div>
+<div class="dau"><b>BẢN XEM TRƯỚC của tệp nháp</b> (đã ghi DB hay chưa: xem <code>kho-rules/dai/ban-do-moi-k8-ghi-chu.md</code> mục I; sau khi ghi thì DB là nguồn đúng). Lý thuyết ${dem('ly_thuyet', 'NNB')} nhóm + ${dem('ly_thuyet', 'NDB')} dạng, ví dụ ${dem('vi_du', 'NDB')} dạng × 2. Lý thuyết viết theo SGK Toán 8 Kết nối tri thức tập 2, chương VI (bài 21–24); ví dụ lấy từ đề thi / đề cương thật đã soát ĐẠT + kiểm mù (mã đề ghi ở dòng "Nguồn đề"). Khung màu dựng bằng đúng parser thẻ của app. Tệp nháp: <code>kho-rules/dai/lo/toanmath/k8-hk2-lt/${TEP}</code>.</div>
 ${h}</body></html>`
   const ra = path.join(HERE, TEP.replace(/\.txt$/, '.html')); fs.writeFileSync(ra, out); console.log('✔ ' + ra); process.exit(0)
 }
