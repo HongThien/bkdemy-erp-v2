@@ -2,7 +2,7 @@
 
 > **Trạng thái: ĐÃ VIẾT 17/11/2026 — Thùy chốt 5 điểm lệch + xoá A–F (§10), tất cả ĐÃ ÁP; nguồn cũ (`spec-danh-gia-cuoi-cap`, `PLAN-mastery-ban-do-moi`) đã vào `_luu-tru/`.** Viết lại từ: CLAUDE.md §5 · `spec-danh-gia-cuoi-cap.md` · `PLAN-mastery-ban-do-moi.md` ·
 > `spec-bo-tro.md` §1 · `spec-van-hanh-tuan.md` §4.3, §5.6 · HANDOFF (mục "Mastery theo lần", "Dashboard học tập") · DEVLOG 10 → 16/11.
-> **Cập nhật 30/11 (Thùy): HÌNH KHÁC ĐẠI — Hình–Học đo theo BÀI · Hình–Luyện đo CHÍNH theo MÔ HÌNH, PHỤ theo NỐT trên cây · mô hình "tính như nhóm" · cả hai phải lên Dashboard học tập để kết luận (§6).** Lõi + Dashboard ĐÃ ÁP 30/11; KPI / báo cáo tuần + bổ trợ chưa (§6.3).
+> **Cập nhật 30/11 (Thùy): HÌNH KHÁC ĐẠI — Hình–Học đo theo BÀI · Hình–Luyện đo CHÍNH theo MÔ HÌNH, PHỤ theo NỐT trên cây · mô hình "tính như nhóm" · cả hai phải lên Dashboard học tập để kết luận (§6).** Lõi + Dashboard + KPI / báo cáo tuần ĐÃ ÁP 30/11; bổ trợ · Mục tiêu tuần · cấp nốt chưa (§6.3).
 > **Mọi luật ở §2–§7 đã đối chiếu với hàm ĐANG CHẠY trong DB ngày 17/11** (`pg_get_functiondef`). Chỗ code lệch luật Thùy đã nói ⇒ không tự sửa, ghi ở §10.
 > Spec này thắng các file nguồn ở phần đo lường. Luật mastery MỚI chỉ ghi vào đây.
 > **Đọc file này TRƯỚC khi** sửa bất kỳ hàm `_mastery_*` / `fn_mastery_*` / `_do_o*` / dạng yếu / nhóm yếu, hoặc thêm màn / hàm đọc mastery.
@@ -91,7 +91,7 @@ Toán: `_mastery_lan_cap_t` · KHTN / Lý / Hoá: `_mastery_mon_cap` (cùng côn
   (mig `202611171134` · chụp bù `…1135` cho ảnh hiện tại + tuần 09/11, 16/11). Đếm theo nhóm ở: Báo cáo tuần `fn_bctk_so` (phien_ban 2, thêm chỉ số **Nhóm yếu**) ·
   QLCL `fn_qlcl_tong_quan` · box trưởng khối `fn_qlcl_nhom_yeu` (trước 17/11 đếm "nhóm có chứa dạng yếu" — sai luật) · `fn_qlcl_dang_yeu_hs` (mig `202611171137`).
   Đo 17/11 (Toán): HS yếu theo dạng 312 → theo nhóm 261. Báo cáo đã nộp trước 17/11 giữ số snap theo dạng (phien_ban 1, màn ghi "bản cũ").
-  Em chỉ yếu ở bài mô hình Hình–Luyện (không có nhóm) không tính là HS yếu. **⭐ Thùy 30/11: mô hình Hình–Luyện "tính như nhóm"** ⇒ em yếu ở một mô hình LÀ em có nhóm yếu. Dashboard đã tính; ảnh chụp / KPI / Báo cáo tuần (`_nhom_yeu_tai_lo`) CHƯA — §6.3.
+  Em chỉ yếu ở bài mô hình Hình–Luyện (không có nhóm) không tính là HS yếu. **⭐ Thùy 30/11: mô hình Hình–Luyện "tính như nhóm"** ⇒ em yếu ở một mô hình LÀ em có nhóm yếu. Dashboard + `_nhom_yeu_tai_lo` (ảnh chụp · KPI · Báo cáo tuần · QLCL) ĐÃ tính từ 30/11 — §6.3; bổ trợ chưa.
 - Số đã chụp / đóng băng trước 13/11 giữ nguyên (lịch sử, sổ bất biến).
 
 ## 6. Hình — đo khác Đại (Thùy 30/11)
@@ -136,10 +136,16 @@ Toán: `_mastery_lan_cap_t` · KHTN / Lý / Hoá: `_mastery_mon_cap` (cùng côn
    K7 MH.085 · MH.126 · MH.132 — K8 MH.072 — K9 MH.124 · MH.128 · MH.129; 36 yếu · 134 cần luyện · 67 đạt; phần lớn mới 1 lần ⇒ độ tin thấp) ·
    cấp chủ đề: +121 ô, 86 ô đổi số (26 đổi mức) · nhóm yếu 864 → 900 · em có ≥ 1 nhóm yếu 243 → 247 · tốc độ lõi 9,0 s → 8,7 s / 402 em (không đổi).
 
+**ĐÃ ÁP 30/11 16:20 — KPI / Báo cáo tuần / ảnh chụp (Thùy: "Ngay tuần này"; mig `202611301616_nhom_yeu_tinh_mo_hinh_hinh_luyen`):**
+5. **`_nhom_yeu_tai_lo` nhận mô hình là nhóm** (tên "Mô hình · <tên>") ⇒ `dang_yeu_hien_tai` · `dang_yeu_dau_tuan` · `fn_bctk_so` · QLCL đếm mô hình yếu là nhóm yếu.
+6. **Ảnh đã chụp: chỉ CỘNG THÊM mục mô hình, không chụp lại cả ảnh** — tính lại cả ảnh kéo theo điểm chấm muộn (ảnh 30/11 lưu 857 nhóm yếu, tính lại theo luật cũ ra 898).
+   Cộng vào **ảnh 30/11** (đầu tuần này: +43 mục / 36 em) và **ảnh 23/11** (+42 mục / 36 em — vì ảnh 30/11 cũng là CUỐI của tuần 23–29/11, báo cáo tuần đó chưa nộp và
+   `fn_bctk_lay` / `fn_bctk_nop` tính trực tiếp từ hai ảnh; không cộng 23/11 thì K9 ra 246 → 281 giả, cộng rồi là 274 → 281) + ảnh hiện tại (+36 mục / 33 em).
+   Mục đã chụp giữ nguyên (đã kiểm: 0 mục cũ mất · số dạng yếu không đổi · `so_nhom_yeu` = số mục). Bản trước khi cộng: `_luu-tru/du-lieu/nhom-yeu-truoc-mo-hinh-30-11.json`.
+   **KHÔNG đụng:** ảnh 09/11 · 16/11 · sổ `bctk_so_tuan_o` (tổng quan tuần đã chốt — tuần 23/11 ở màn tổng quan vẫn là số luật cũ ở CẢ hai đầu, lệch MỨC với bản chi tiết ~+40 nhóm
+   nhưng cùng chênh lệch đầu–cuối) · báo cáo đã nộp. Mở lại chi tiết tuần 16/11 (đã nộp) sẽ thấy cuối tuần có mô hình, đầu tuần không.
+
 **CÒN LẠI (chưa làm):**
-- **KPI / Báo cáo tuần / ảnh chụp** (`_nhom_yeu_tai_lo` → `dang_yeu_hien_tai` · `dang_yeu_dau_tuan` · `fn_bctk_so` · QLCL): hàm này lọc nhóm có tên ⇒ đang BỎ QUA mô hình
-  ⇒ cột "Nhóm yếu" trên Dashboard (đã tính mô hình) tạm lệch với số ở Tình hình chung / Báo cáo tuần. Đổi giữa tuần sẽ đẻ "nhóm yếu mới" giả
-  (ảnh đầu tuần 30/11 chụp theo luật cũ) ⇒ **chờ Thùy chọn: áp ngay + chụp lại ảnh đầu tuần 30/11, hay áp từ ảnh thứ Hai 07/12.**
 - **Bổ trợ + Mục tiêu tuần** (`_btk_nhom_hs` · `_mtt_tinh` · `fn_btk_*` · `fn_btyeu_*`): lọc nhóm theo `dai_bdm_nhom` / `hinh_hoc_bai` ⇒ chưa thấy mô hình (không vỡ).
   Đưa mô hình vào popup Bổ trợ cần chốt cách luyện / test cho một mô hình (kho Hình–Luyện không có MCQ; `spec-bo-tro` ghi "đã bỏ Bổ trợ Hình").
 - **Cấp phụ (nốt) trên Dashboard:** chưa hiện; ý đã gán nốt mới 1 / 1.878 nên cấp nốt gần như trống. Đưa nốt vào cấp dạng của lõi = việc riêng (xem mục 2).
@@ -218,7 +224,7 @@ Toán: `_mastery_lan_cap_t` · KHTN / Lý / Hoá: `_mastery_mon_cap` (cùng côn
 | 3 | Hình–Luyện công thức cũ (theo câu, trọng số, không 30 ngày, có luyện + retest) | **Chuyển sang luật mới toàn bộ** (§6) | ✅ mig `202611171010` + `202611171025` (cấp quyền) ĐÃ ÁP 17/11. Đưa Hình–Luyện lại vào Dashboard theo nhóm: việc sau |
 | 4 | CLAUDE.md §1 ghi "KP = dạng" | **Sửa** — nhóm là cấp chính | ✅ đã sửa CLAUDE.md §1 (17/11). Notion chưa |
 | 5 | Hai định nghĩa HS yếu (báo cáo tuần theo dạng · box trưởng khối theo nhóm) | **Thống nhất theo nhóm yếu** (§5) | ✅ mig `202611171134` · `…1135` · `…1137` ĐÃ ÁP 17/11; client chưa deploy |
-| 7 | **30/11:** Hình–Luyện chỉ đo ở nốt, không có cấp mô hình, không lên Dashboard; 1.164 lượt chấm theo ý bài kho trong 30 ngày không vào mastery | **Hình khác Đại: Hình–Học theo bài · Hình–Luyện chính = mô hình, phụ = nốt · phải lên Dashboard học tập** (§6.1) | ✅ lõi + bản lưu sẵn + Dashboard ĐÃ ÁP 30/11 (mig `202611300830`); Thùy chốt "tính như nhóm". Còn: KPI / báo cáo tuần · bổ trợ · cấp nốt (§6.3) |
+| 7 | **30/11:** Hình–Luyện chỉ đo ở nốt, không có cấp mô hình, không lên Dashboard; 1.164 lượt chấm theo ý bài kho trong 30 ngày không vào mastery | **Hình khác Đại: Hình–Học theo bài · Hình–Luyện chính = mô hình, phụ = nốt · phải lên Dashboard học tập** (§6.1) | ✅ lõi + bản lưu sẵn + Dashboard ĐÃ ÁP 30/11 (mig `202611300830`); Thùy chốt "tính như nhóm" + "ngay tuần này" ⇒ KPI / báo cáo tuần ĐÃ ÁP (mig `202611301616`). Còn: bổ trợ · Mục tiêu tuần · cấp nốt (§6.3) |
 | 6 | ~~Cấp 1 (K3 · 4 · 5) quy theo bản đồ cũ~~ — đối chiếu 17/11: `_bdm_khoi_giu_cu()` = false ⇒ **mọi khối kể cả 3 · 4 · 5 · 4T · 5T chạy bản đồ mới** (Thùy chốt 17/11, `spec-ban-do-toan` §12 L3). Dashboard bỏ qua 345T | "tính sau" (Thùy 23/10) | ghi để nhớ |
 
 **Số thử mig `202611171010` (17/11 10:12, giao dịch ROLLBACK, 361 HS đang học, 58 HS KHTN · Lý · Hoá):**
