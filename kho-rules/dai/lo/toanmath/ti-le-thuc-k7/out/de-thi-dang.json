@@ -1,0 +1,437 @@
+{
+ "doi": [
+  {
+   "tep": "B019/B019-01.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "vua",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "cao",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "toán lời văn chia theo tỉ lệ thuận"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "vua",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03737",
+   "chac": "vua",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ nghịch"
+  },
+  {
+   "tep": "B019/B019-11.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "vua",
+   "ly_do": "đặt ẩn phụ k, cho tổng lũy thừa (thể tích)"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "lập tỉ lệ thức / suy ra tỉ lệ thức từ đẳng thức cho trước"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "lập tỉ lệ thức / suy ra tỉ lệ thức từ đẳng thức cho trước"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x bằng tính chất tỉ lệ thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "lập tỉ lệ thức / suy ra tỉ lệ thức từ đẳng thức cho trước"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "vua",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B073/B073-01.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03737",
+   "chac": "vua",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ nghịch"
+  },
+  {
+   "tep": "B073/B073-01.soan.md",
+   "cau": "Câu 10",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "cao",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B073/B073-01.soan.md",
+   "cau": "Câu 15",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "toán lời văn chia theo tỉ lệ thuận"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập tỉ lệ thức / suy ra tỉ lệ thức từ đẳng thức cho trước"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x bằng tính chất tỉ lệ thức"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "vua",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03737",
+   "chac": "cao",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ nghịch"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03735",
+   "chac": "vua",
+   "ly_do": "tỉ lệ thuận, so sánh hai cặp giá trị"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03738",
+   "chac": "cao",
+   "ly_do": "tính đại lượng tỉ lệ nghịch khi biết hệ số và đại lượng còn lại"
+  },
+  {
+   "tep": "B076/B076-04.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "vua",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B076/B076-04.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03738",
+   "chac": "cao",
+   "ly_do": "tính đại lượng tỉ lệ nghịch khi biết hệ số và đại lượng còn lại"
+  },
+  {
+   "tep": "B076/B076-04.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập tỉ lệ thức / suy ra tỉ lệ thức từ đẳng thức cho trước"
+  },
+  {
+   "tep": "B076/B076-07.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "vua",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập tỉ lệ thức / suy ra tỉ lệ thức từ đẳng thức cho trước"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "cao",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "toán lời văn chia theo tỉ lệ thuận"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "lập tỉ lệ thức / suy ra tỉ lệ thức từ đẳng thức cho trước"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "vua",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x bằng tính chất tỉ lệ thức"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03737",
+   "chac": "cao",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ nghịch"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03736",
+   "chac": "cao",
+   "ly_do": "nhận biết quan hệ tỉ lệ nghịch"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "cao",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 9",
+   "tu": "—",
+   "sang": "NDB03739",
+   "chac": "cao",
+   "ly_do": "tính đại lượng tỉ lệ nghịch từ hai cặp giá trị"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "cao",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03736",
+   "chac": "cao",
+   "ly_do": "nhận biết quan hệ tỉ lệ nghịch"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03737",
+   "chac": "cao",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ nghịch"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03739",
+   "chac": "cao",
+   "ly_do": "tính đại lượng tỉ lệ nghịch từ hai cặp giá trị"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB03740",
+   "chac": "vua",
+   "ly_do": "nhiều đại lượng tỉ lệ thuận – nghịch nối nhau"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập tỉ lệ thức / suy ra tỉ lệ thức từ đẳng thức cho trước"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x bằng tính chất tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x bằng tính chất tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số bằng nhau, cho tổng/hiệu"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập tỉ lệ thức / suy ra tỉ lệ thức từ đẳng thức cho trước"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x bằng tính chất tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03723",
+   "chac": "cao",
+   "ly_do": "nhận biết cặp tỉ số lập thành tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "lập tỉ lệ thức / suy ra tỉ lệ thức từ đẳng thức cho trước"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "vua",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 9",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "cao",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 10",
+   "tu": "—",
+   "sang": "NDB03737",
+   "chac": "cao",
+   "ly_do": "xác định hệ số/công thức của đại lượng tỉ lệ nghịch"
+  }
+ ],
+ "giu_trong": [
+  {
+   "tep": "B019/B019-10.soan.md",
+   "cau": "Câu 2",
+   "li_do": "viết dãy tỉ số từ \"tỉ lệ với a;b;c\" — bản đồ chưa có dạng nhận biết/viết dãy tỉ số (4 dạng nhóm NNB02344 đều là bài giải)"
+  },
+  {
+   "tep": "B073/B073-01.soan.md",
+   "cau": "Câu 1",
+   "li_do": "viết dãy tỉ số từ \"tỉ lệ với a;b;c\" — bản đồ chưa có dạng nhận biết/viết dãy tỉ số (4 dạng nhóm NNB02344 đều là bài giải)"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Câu 3",
+   "li_do": "viết dãy tỉ số từ \"tỉ lệ với a;b;c\" — bản đồ chưa có dạng nhận biết/viết dãy tỉ số (4 dạng nhóm NNB02344 đều là bài giải)"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Câu 4",
+   "li_do": "viết dãy tỉ số từ \"tỉ lệ với a;b;c\" — bản đồ chưa có dạng nhận biết/viết dãy tỉ số (4 dạng nhóm NNB02344 đều là bài giải)"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Câu 5",
+   "li_do": "viết dãy tỉ số từ \"tỉ lệ với a;b;c\" — bản đồ chưa có dạng nhận biết/viết dãy tỉ số (4 dạng nhóm NNB02344 đều là bài giải)"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Câu 2",
+   "li_do": "\"tỉ số của hai số là 2/3, biết số bé\" — bài tỉ số cơ bản lớp 6, không khớp dạng nào trong 24 dạng"
+  }
+ ],
+ "bao_cao": "17 tệp đụng (B019 x6, B022-07, B023-09, B073-01, B076 x4, B079 x2, B080 x2); 50 câu đổi; giữ trống 6 (dãy tỉ số viết từ \"tỉ lệ với\" x5, tỉ số hai số x1). chac dùng cao|vua (đúng khuôn §A10, không có \"trung\"). Cổng đạt 16/17; B073-01 lỗi cũ thiếu hình img/B073-01_cau16.png (không do việc này). Không có câu tự luận chứng minh/nâng cao (NDB03743–49) trong K7 batch. Câu tỉ lệ % biểu đồ đã NDB01349 giữ nguyên. Bản gốc ở tam/truoc-dang."
+}

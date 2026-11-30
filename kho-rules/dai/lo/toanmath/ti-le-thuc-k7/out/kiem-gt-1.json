@@ -1,0 +1,517 @@
+{
+ "ket": [
+  {
+   "id": "GT-gm1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-gm2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-gm3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đáp số đúng (x=21/5, y=28/5). Giải mẫu IN trong giáo trình sai (dùng 3y thay 4y, ra x=21/2, y=14) — soạn đã nêu ở ghi_chu; báo Thùy.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-gm4",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Lời giải lặp thừa \"=x/3\" ngay sau z/5 (chỉ là trình bày, không sai).",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-gm5",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-gm6",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-vd7",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-vd8",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-vd9",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Lời giải đúng. Dạng: 3x=4y=5z-3x-4y phải biến đổi trước khi dùng dãy tỉ số, gần NDB03749 hơn NDB03726 (mức chắc thấp).",
+   "dang_hop": null,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b4",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b5",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Lời giải đúng. Dạng: bài TÍNH giá trị, phải \"xây cầu\" như NDB03728; NDB03743 là \"chứng minh biểu thức\" — bản đồ chưa có dạng tính giá trị, nên để Thùy chọn.",
+   "dang_hop": null,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b6",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b7",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b8",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b9",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đúng, có đủ 2 nghiệm (2;3) và (-1/2;2/3) — khớp kiểm mù. Đáp án nguồn (nếu chỉ ghi (2;3)) thiếu nghiệm.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b10",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b11",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đúng, có đủ (0;0) và (40;25).",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b12",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đúng; bước x^3=(2y)^3 ⇒ x=2y ở mức lớp 7 chấp nhận được (soạn đã ghi chú).",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b13",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đề NGHI THIẾU điều kiện: chỉ 2 phương trình cho 3 ẩn ⇒ vô số nghiệm x:y:z=1:2:3; soạn đã nêu đúng. Không nên đưa vào kho như bài \"tìm x,y,z\" cho tới khi Thùy xem bản gốc.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-l1-vd1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đúng. Bài tính giá trị — xếp NDB03743 chấp nhận được (cùng kĩ thuật đặt k), mức vừa.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-l1-vd2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-l1-vd3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đề in \"ad/cd\" đã được soạn sửa thành \"ab/cd\" (đề in nghi sai — bản ad/cd là đẳng thức sai). Cần Thùy xác nhận vì đã đổi nguyên văn đề.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-l1-vd4",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b14",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Lời giải đúng. Dạng như GT-b5 (tính giá trị + xây cầu), NDB03743 chưa khớp mô tả \"chứng minh\".",
+   "dang_hop": null,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b15",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b16",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b17",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b18",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b19",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b20",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b21",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b22",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b23",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b24",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b25",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Trùng nguyên văn GT-b22 — giữ trung_voi, không nhập.",
+   "dang_hop": null,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b26",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đúng; nên ghi thêm giả sử c≠d (mẫu c-d).",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b27",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đúng; nên ghi thêm giả sử c≠d.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b28",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b29",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b31",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b33",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b34",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b35",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b36",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b37",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b38",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b39",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đúng; khi dùng tổng tử/tổng mẫu nên nói rõ a+b+c+d>0 (≠0) vì a,b,c,d>0.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-l2-vd1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-l2-vd2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b40",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b41",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đúng; đề thiếu b≠0 (soạn đã ghi).",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b42",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b43",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b44",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b45",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b46",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b47",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b48",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Lời giải đúng. Dạng: không nhân chéo một tỉ lệ thức cho sẵn mà biến đổi hai quan hệ ⇒ gần NDB03749 hơn NDB03745 (thấp).",
+   "dang_hop": null,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-l3-vd1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b49",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "GT-b50",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  }
+ ],
+ "bao_cao": "Kiểm mù 64 bài gt-1 (tự giải + script kiem-gt-1-mu.mjs, 0 lỗi); out có 64 mục.\nĐáp số: 64/64 khớp kiểm mù (gồm cả ca nhiều nghiệm b9, b11, l3-vd1, b49, b50). Không bài nào lệch đáp số.\nLời giải: 64/64 đúng; 47 bài đạt hoàn toàn không ghi chú; còn lại chỉ góp ý nhỏ (điều kiện mẫu ≠0 ở b26, b27, b39).\nĐề/đáp án nguồn nghi sai: gm3 (giải mẫu in ra x=21/2,y=14 sai, đúng 21/5; 28/5) · l1-vd3 (in ad/cd, soạn sửa ab/cd — cần Thùy xác nhận) · b13 (thiếu điều kiện, vô số nghiệm) · vd7, vd8 (lỗi gõ trong lời giải in, soạn đã sửa).\nBỏ qua Bài 30, 32 (đề nghi gõ nhầm a/c=c/d=b/d): hợp lí; riêng Bài 32 nếu đề đúng là a/b=b/c=c/d thì kết luận đúng (đã thử bằng tay: vế phải = k^3).\nTrùng: b25 = b22 (đúng).\nDạng: đa số hợp; nghi ở b2 (gần 03749), b5, b14 (tính giá trị + xây cầu — bản đồ chưa có dạng \"tính giá trị\", NDB03743 mô tả là chứng minh), b48 (gần 03749 hơn 03745).\nNhắc lại: tên NDB03738/03739 trong nhóm Tỉ lệ nghịch ghi \"tỉ lệ thuận\" (không ảnh hưởng gt-1)."
+}

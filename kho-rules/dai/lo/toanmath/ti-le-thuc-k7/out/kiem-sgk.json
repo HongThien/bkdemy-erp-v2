@@ -1,0 +1,565 @@
+{
+ "ket": [
+  {
+   "id": "S7-20-VD1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-20-LT1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-20-VD2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "dang_bai_ly_do LaTeX hỏng: \"$dfrac{14}{x}=dfrac{2}{3}$\" thiếu dấu \\ trước dfrac.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-20-VDg1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-20-LT2",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-20-VDg2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Dạng: 03741 hợp lí; có thể cân nhắc 03735 (biết giá trị ở hai trường hợp) — mức vừa.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-20-6.1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "dang_bai null hợp lí (bản đồ không có dạng đổi tỉ số về tỉ số số nguyên).",
+   "dang_hop": null,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-20-6.2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-20-6.3",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày. b) nên nêu điều kiện $x\\neq0$ (ẩn ở mẫu).",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-20-6.4",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-20-6.5",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Dạng: 03741 hợp lí; có thể cân nhắc 03735 — mức vừa.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-20-6.6",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-21-VD1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-21-LT",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-21-VD2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Dạng chưa thống nhất: chia theo tỉ lệ cho tổng ở bài 21 gán 03726, còn S7-22-LT3/6.21 (cùng kiểu) gán 03741. Chấp nhận được cả hai, nên chốt một luật.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-21-Vd",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Như S7-21-VD2: kiểu chia tỉ lệ cho tổng, 03726 hay 03741 cần thống nhất.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-21-6.7",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-21-6.8",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-21-6.9",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đề không nói người nào làm nhiều hơn; lời giải đặt x là người làm ít hơn (tỉ số 0,95 < 1) — ổn, đáp số theo SGK.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-21-6.10",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Như S7-21-VD2: \"tỉ lệ với 7;8;9\" gán 03726 trong khi S7-22-LT3 \"tỉ lệ thuận với 2;3;5\" gán 03741.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC1-VD1",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-LC1-VD2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC1-VD3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC1-6.11",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-LC1-6.12",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-LC1-6.13",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC1-6.14",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC1-6.15",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC1-6.16",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Dạng 03726 hợp lí nếu hiểu 03729 \"dạng tích\" = đề cho $ax=by=cz$; đề này cho dạng thương $\\frac{x}{2}=\\frac{y}{3}=\\frac{z}{4}$ nên 03726 đúng hơn 03729.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-VD1",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-22-VD2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-LT1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-Vd",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-VD3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-LT2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-VD4",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-LT3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-6.17",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-6.18",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-22-6.19",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-6.20",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-22-6.21",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-23-VD1",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-23-VD2",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-23-LT1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-23-Vd",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-23-VD3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-23-LT2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-23-VD4",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-23-LT3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-23-6.22",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-23-6.23",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-23-6.24",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-23-6.25",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-23-6.26",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC2-VD1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC2-VD2",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Dòng \"$16=80\\%.x=0,8.x$\" viết tắt, nên ghi rõ: gọi giá vở 200 trang là $p$ thì $16.p=x.0,8p$ nên $0,8x=16$.",
+   "dang_hop": true,
+   "sua_goi_y": "Viết lại bước lập đẳng thức như trong van_de."
+  },
+  {
+   "id": "S7-LC2-VD3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC2-6.27",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-LC2-6.28",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC2-6.29",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Như S7-21-VD2 (chia tỉ lệ cho tổng, 03726 vs 03741).",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC2-6.30",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC2-6.31",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-LC2-6.32",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-CC-6.33",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-CC-6.34",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-CC-6.35",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-CC-6.36",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Bài hai ý khác dạng (a 03741, b 03732); gán theo ý a chấp nhận được, chắc thấp đúng.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "S7-CC-6.37",
+   "dap_an_khop": true,
+   "loi_giai_dat": false,
+   "van_de": "Thiếu dòng kết \"Vậy …\" theo khuôn trình bày. dang_bai_ly_do LaTeX hỏng: \"$180^circ$\" thiếu \\ trước circ.",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm dòng cuối \"Vậy …\" nêu kết quả."
+  },
+  {
+   "id": "S7-CC-6.38",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  }
+ ],
+ "bao_cao": "SGK K7 tỉ lệ thức: 70 bài đối chiếu; đáp số khớp 70/70 (giải mù + script BigInt, 0 lệch nên không cần kiểm lần 2).\nĐạt hoàn toàn (lời giải đúng, đúng khuôn, không vấn đề): 43.\nloi_giai_dat=false: 16 bài, đều là lỗi trình bày, toán đúng — thiếu dòng \"Vậy …\": S7-20-LT2, S7-20-6.3, S7-20-6.4, S7-LC1-VD1, S7-LC1-6.11, S7-LC1-6.12, S7-22-VD1, S7-22-6.18, S7-23-VD1, S7-23-VD2, S7-23-Vd, S7-23-6.23, S7-LC2-6.27, S7-CC-6.33, S7-CC-6.37.\nS7-20-6.3: ý b thiếu điều kiện x≠0. S7-LC2-VD2: bước \"16=80%.x\" viết tắt, nên lập 16.p=x.0,8p.\nLaTeX hỏng trong dang_bai_ly_do: S7-20-VD2 (\"dfrac\" thiếu \\), S7-CC-6.37 (\"^circ\" thiếu \\).\nDạng: không bài nào sai rõ. Cần chốt luật: chia theo tỉ lệ cho tổng gán 03726 (S7-21-VD2, S7-21-Vd, S7-21-6.10, S7-LC2-6.29) nhưng 03741 (S7-22-LT3, 6.21) — chọn một.\nS7-20-VDg2, S7-20-6.5 (03741) có thể là 03735; S7-CC-6.36 hai ý hai dạng; S7-20-6.1 null hợp lí.\nĐề nghi sai: không có. Đề chép khớp tệp mù 100%."
+}

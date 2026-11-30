@@ -1,0 +1,63 @@
+// Kiem so bang phan so BigInt cac bai SGK chuong VI
+const g=(a,b)=>{a=a<0n?-a:a;b=b<0n?-b:b;while(b){[a,b]=[b,a%b]}return a};
+class F{constructor(n,d=1n){if(d<0n){n=-n;d=-d}const k=g(n,d)||1n;this.n=n/k;this.d=d/k}
+ add(o){return new F(this.n*o.d+o.n*this.d,this.d*o.d)}sub(o){return new F(this.n*o.d-o.n*this.d,this.d*o.d)}
+ mul(o){return new F(this.n*o.n,this.d*o.d)}div(o){return new F(this.n*o.d,this.d*o.n)}
+ eq(o){return this.n===o.n&&this.d===o.d}toString(){return this.d===1n?`${this.n}`:`${this.n}/${this.d}`}}
+const f=(n,d=1n)=>new F(BigInt(n),BigInt(d));
+const p=s=>{s=String(s).replace(',','.');const neg=s.startsWith('-');if(neg)s=s.slice(1);const [a,b='']=s.split('.');const n=BigInt(a+b)*(neg?-1n:1n);return new F(n,10n**BigInt(b.length))};
+let ok=0;const T=(name,got,exp)=>{const e=typeof exp==='string'?p(exp):exp;if(!got.eq(e)){console.log('SAI',name,got.toString(),'!=',e.toString())}else ok++};
+T('LT1 4:20',f(4,20),f(1,5));T('LT1 0,5:1,25',p('0,5').div(p('1,25')),f(2,5));T('LT1 3/5:3/2',f(3,5).div(f(3,2)),f(2,5));
+T('VD1 10:15',f(10,15),f(2,3));T('VD1 2/7:3/7',f(2,7).div(f(3,7)),f(2,3));
+T('VD2 co',f(14).mul(f(3)).div(f(2)),f(21));
+T('VD1sd',p('21').div(p('13,6')),f(105,68));
+T('LT2',p('0,2').mul(p('4,5')),p('0,6').mul(p('1,5')));
+T('Vd2 banh',f(45).mul(f(5)).div(f(10)),p('22,5'));
+T('6.1a',f(10,16).div(f(4,21)),f(105,32));T('6.1b',p('1,3').div(p('2,75')),f(26,55));T('6.1c',f(-2,5).div(p('0,25')),f(-8,5));
+T('6.2a',f(12,30),f(2,5));T('6.2b',f(3,7).div(f(18,24)),f(4,7));T('6.2c',p('2,5').div(p('6,25')),f(2,5));
+T('6.3a',f(-3,4).mul(f(6)),p('-4,5'));T('6.3b x',f(5).mul(f(-20)).div(f(15)),f(-20,3));
+T('6.4',f(14).mul(f(-15)),f(-10).mul(f(21)));
+T('6.5',f(3).mul(f(45)).div(f(27)),f(5));
+T('6.6',f(18).mul(f(14)).div(f(12)),f(21));
+const k1=f(32).div(f(16));T('B21VD1x',k1.mul(f(5)),f(10));T('B21VD1y',k1.mul(f(11)),f(22));
+const k2=f(12).div(f(11-17));T('LT x',k2.mul(f(11)),f(-22));T('LT y',k2.mul(f(17)),f(-34));
+T('VD2',f(450).div(f(15)),f(30));
+T('VDng',f(72).div(f(9)).mul(f(2)),f(16));T('VDng2',f(72).div(f(9)).mul(f(4)),f(32));
+T('6.7',f(40).div(f(20)).mul(f(9)),f(18));
+T('6.8',f(8).div(f(17-21)).mul(f(17)),f(-34));T('6.8y',f(8).div(f(-4)).mul(f(21)),f(-42));
+T('6.9',f(10).mul(f(19)),f(190));T('6.10',f(120).div(f(24)).mul(f(7)),f(35));
+T('x/y=5/3',f(16).div(f(8)).mul(f(5)),f(10));
+T('6.13b',f(-15).div(f(9-4)).mul(f(9)),f(-27));T('6.13b y',f(-15).div(f(5)).mul(f(4)),f(-12));
+T('6.14',f(2).mul(f(19)),f(38));
+T('6.15',f(45).mul(f(10)).div(f(5)).sub(f(45)),f(45));
+T('6.16',f(-12).div(f(2+6-12)),f(3));
+T('VD2lt',f(15).div(f(5)).mul(f(3)),f(9));T('VD3lt',f(6).div(f(2)).mul(f(4)),f(12));
+T('B22VD1 a',f(-4).div(f(2)),f(-2));T('B22VD1c',f(-1,2).mul(p('0,8')),p('-0,4'));
+T('B22 LT1',f(34,100),p('0,34'));
+T('B22 VDng',f(300).div(p('4,5')),f(200,3));
+T('B22VD3',f(20).div(f(5)).mul(f(25)),f(100));
+T('B22LT2',f(40).div(f(5)).mul(f(10)),f(80));
+T('B22VD4',f(635).div(f(127)).mul(f(40)),f(200));T('B22VD4c',f(5).mul(f(45)),f(225));
+T('B22LT3',f(1000).div(f(10)).mul(f(2)),f(200));
+T('6.17 a',f(-6).div(f(2)),f(-3));T('6.17 x',f(9).div(f(-3)),f(-3));T('6.17x3',p('1,5').div(f(-3)),p('-0,5'));
+T('6.18b',f(30,16),f(15,8));
+T('6.20',p('4,5').mul(f(4)).div(f(3)),f(6));
+T('6.21',p('1,5').div(f(15)).mul(f(4)),p('0,4'));
+T('B23VD1',f(2).mul(f(-4)),f(-8));T('B23c',f(-8).div(p('0,5')),f(-16));
+T('B23VD3',f(4).mul(f(9)).div(f(6)),f(6));
+T('B23LT2',f(280).mul(f(12)).div(f(10)),f(336));
+T('B23VD4',f(65).div(f(13,12)).mul(f(1,4)),f(15));T('B23VD4b',f(65).div(f(13,12)).mul(f(1,3)),f(20));
+T('B23LT3 sum',f(15+10+9),f(34));T('chk', f(15*12),f(10*18));T('chk2',f(10*18),f(9*20));
+T('6.22',f(2).mul(f(-6)),f(-12));T('6.22 x',f(-12).div(f(3)),f(-4));T('6.22 x2',f(-12).div(f(10)),p('-1,2'));T('6.22x3',f(-12).div(p('0,5')),f(-24));T('6.22y',f(-12).div(f(5)),p('-2,4'));
+T('6.23b',f(25).mul(f(26)),f(650));
+T('6.25',f(17).div(p('0,85')),f(20));
+T('6.26',f(24).div(f(4)),f(6));
+T('LC2',f(16).div(p('0,8')),f(20));
+T('6.30',f(48).mul(f(12)).div(f(8)),f(72));
+T('6.31',f(4).div(f(2)),f(2));
+T('6.32',f(45+40+36),f(121));T('6.32c',f(40*45),f(1800));T('6.32d',f(36*50),f(1800));
+T('6.33',p('0,2').mul(p('1,2')),p('0,3').mul(p('0,8')));
+T('6.34',p('2,5').mul(f(10)).div(f(15)),f(5,3));
+console.log('6.36a=',(170/2.54).toFixed(3));
+T('6.37',f(180).div(f(18)),f(10));
+console.log('ok',ok);

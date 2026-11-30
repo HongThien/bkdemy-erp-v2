@@ -1,0 +1,605 @@
+{
+ "ket": [
+  {
+   "id": "BTTL-b1-d1-vd1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Dạng chắc thấp: bản đồ không có dạng riêng cho \"viết tỉ số thành tỉ số số nguyên\"; NDB03723 tạm chấp nhận được.",
+   "dang_hop": null,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d1-bt1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Dạng chắc thấp (như vd1). Bước rút gọn ghi $\\dfrac{1}{6}.\\dfrac{7}{2}$ đúng giá trị nhưng cách rút gọn khó theo dõi; có thể viết $\\dfrac{7.21}{18.14}=\\dfrac{7}{12}$.",
+   "dang_hop": null,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d1-bt2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Dạng chắc thấp (như vd1).",
+   "dang_hop": null,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d1-vd2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d1-bt3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d2-vd",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d2-bt",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d3-vd",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đề in nguồn lệch lời giải (out đã nêu, lấy đề theo lời giải). Cần người xác nhận đề.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d3-bt",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d4-vd1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d4-b1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d4-b2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d4-b3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b1-d4-b4",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-m1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-m2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-m3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Lời giải nguồn sai (out đã nêu); lời giải trong out đúng theo đề in.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-m4",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-m5",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-m6",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-m7",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-m8",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-m9",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-bt1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-bt2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-bt3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-bt4",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-bt5",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-bt6",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Ý a) đáp số lẻ ($\\dfrac{136}{9}$…), thử lại đúng; nghi đề gốc có thể in sai số nhưng giải được.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-bt7",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-bt8",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b2-bt9",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Nhỏ về trình bày: viết $4(y-5)$, $2(y+2)$, $3(z-1)$ thiếu dấu nhân `.` (mẫu 9 viết $-3.(x-1)$); đáp số lẻ nhưng thử lại đúng.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d1-b1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d1-vd1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d1-b2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d1-vd2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Nhỏ: đáp án ghi hệ số $\\dfrac{y}{x}=5$ nhưng lời giải chỉ tính $\\dfrac{x}{y}=\\dfrac{1}{5}$; nên thêm dòng \"hay $y=5x$\".",
+   "dang_hop": true,
+   "sua_goi_y": "Thêm vào lời giải: \"Vậy $x,y$ tỉ lệ thuận, $y=5x$.\""
+  },
+  {
+   "id": "BTTL-b3-d1-b3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d1-vd3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d1-b4",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d1-vd4",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d1-b5",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Dạng: bài cho tổng hai giá trị $x_1+x_2$, $y_1+y_2$ = quan hệ giá trị ở hai trường hợp ⇒ NDB03735 hợp hơn NDB03733 (mức chắc vừa).",
+   "dang_hop": false,
+   "sua_goi_y": "dang_bai NDB03735"
+  },
+  {
+   "id": "BTTL-b3-d2-vd1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d2-vd2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d2-vd3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đề nghi chép từ nguồn có lỗi lời: mở đầu \"Hai bình nước\" rồi gọi \"cốc nhỏ / cốc to\". Đáp số không đổi; nên thống nhất một tên.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d2-b1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d2-b2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b3-d2-b3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d1-vd1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d1-b1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "ĐỀ SAI: cột thứ 5 trống cả $a$ lẫn $b$ ⇒ không điền được; out đã nêu. Cần sửa đề trước khi vào kho.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d1-vd2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d1-b2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d1-vd3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d1-b3",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d2-21",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Trùng BTTL-b3-d1-vd3 (đã ghi trung_voi) — chỉ đưa một bản vào kho.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d2-22",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d2-23a",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d2-23b",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "Đề nghi sai ở nguồn (đề \"x tỉ lệ thuận với y hệ số 10\" nhưng lời giải nguồn dùng số khác); lời giải theo đề in đúng, $y.z=\\dfrac{12}{5}$.",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d2-bt1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d2-bt2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d2-vd1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d2-b1",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d2-vd2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-b4-d2-b2",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-1A",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-1B",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-2A",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-2B",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-3A",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-3B",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-4A",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-4B",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-5A",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-5B",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-6A",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  },
+  {
+   "id": "BTTL-ot-6B",
+   "dap_an_khop": true,
+   "loi_giai_dat": true,
+   "van_de": "",
+   "dang_hop": true,
+   "sua_goi_y": ""
+  }
+ ],
+ "bao_cao": "75/75 bài: đáp số khớp giải mù (kiểm máy tam/kiem-bttl-mu.mjs, phân số BigInt, chứng minh thử 3 bộ số). Không bài nào lệch đáp số ⇒ không cần kiểm lần 2.\nLời giải: 75/75 đạt (đúng bước, đủ điều kiện mẫu ≠ 0 ở bài ẩn ở mẫu, kiến thức lớp 7). Góp ý nhỏ trình bày: BTTL-b2-bt9 (thiếu dấu nhân trước ngoặc), BTTL-b3-d1-vd2 (nên ghi y=5x), BTTL-b1-d1-bt1 (bước rút gọn khó theo dõi).\nDạng: 71 hợp; BTTL-b3-d1-b5 nên đổi NDB03733 → NDB03735 (cho tổng giá trị hai trường hợp, chắc vừa); 3 bài BTTL-b1-d1-vd1/bt1/bt2 (đổi tỉ số về số nguyên) để null vì bản đồ không có dạng riêng, NDB03723 chấp nhận tạm.\nĐề nghi sai: BTTL-b4-d1-b1 (cột 5 bảng trống cả hai ô — phải sửa đề); BTTL-b3-d2-vd3 (lẫn \"bình\"/\"cốc\"); BTTL-b1-d3-vd và BTTL-b4-d2-23b (đề in nguồn lệch lời giải nguồn — cần người xác nhận); BTTL-b2-m3 lời giải nguồn sai, out giải đúng theo đề.\nTrùng: BTTL-b4-d2-21 = BTTL-b3-d1-vd3 (đã ghi trung_voi).\nDanh sách id khớp đủ giữa mu-bttl và out (thiếu: 0, thừa: 0)."
+}

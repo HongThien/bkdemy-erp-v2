@@ -1,0 +1,75 @@
+{
+  "da_sua": [
+    "GT-gm4",
+    "GT-b26",
+    "GT-b27",
+    "GT-b39",
+    "GT-b41",
+    "GT-b53",
+    "GT-b54",
+    "GT-b59",
+    "GT-b72",
+    "GT-b77",
+    "GT-b80",
+    "GT-b87",
+    "BTTL-b1-d1-bt1",
+    "BTTL-b2-bt9",
+    "BTTL-b3-d1-vd2",
+    "S7-20-LT2",
+    "S7-20-6.3",
+    "S7-20-6.4",
+    "S7-LC1-VD1",
+    "S7-LC1-6.11",
+    "S7-LC1-6.12",
+    "S7-22-VD1",
+    "S7-22-6.18",
+    "S7-23-VD1",
+    "S7-23-VD2",
+    "S7-23-Vd",
+    "S7-23-6.23",
+    "S7-LC2-VD2",
+    "S7-LC2-6.27",
+    "S7-CC-6.33",
+    "S7-CC-6.37",
+    "S7-20-VD2"
+  ],
+  "giu_lai": [
+    {
+      "id": "GT-gm3",
+      "li_do": "Giải mẫu in trong giáo trình sai (3y thay 4y); đã nêu ở ghi_chu, chờ Thùy xác nhận"
+    },
+    {
+      "id": "GT-l1-vd3",
+      "li_do": "Đề in \"ad/cd\" đã sửa thành \"ab/cd\" — cần Thùy xác nhận đề gốc"
+    },
+    {
+      "id": "GT-b13",
+      "li_do": "Đề nghi thiếu điều kiện (2 phương trình, 3 ẩn) — chờ Thùy xem đề gốc"
+    },
+    {
+      "id": "GT-b76",
+      "li_do": "Đề nghi sai (2 điều kiện, 3 ẩn) — chờ Thùy xác nhận đề gốc"
+    },
+    {
+      "id": "GT-b78",
+      "li_do": "Đề nghi sai (\"tỉ lệ với 35:210:12\" vô nghiệm) — Thùy chốt cách hiểu rồi mới sửa lời giải"
+    },
+    {
+      "id": "BTTL-b4-d1-b1",
+      "li_do": "Đề sai: cột 5 trống cả a lẫn b — cần sửa đề"
+    },
+    {
+      "id": "BTTL-b1-d3-vd",
+      "li_do": "Đề in nguồn lệch lời giải — cần người xác nhận đề"
+    },
+    {
+      "id": "BTTL-b4-d2-23b",
+      "li_do": "Đề nghi sai ở nguồn (hệ số 10 vs lời giải nguồn) — chờ xác nhận"
+    },
+    {
+      "id": "BTTL-b3-d2-vd3",
+      "li_do": "Đề chép từ nguồn lẫn \"bình nước/cốc\" — chờ xác nhận đề, không đổi noi_dung"
+    }
+  ],
+  "bao_cao": "Đã sửa trình bày 32 mục trong 4 bản .v2.json (thêm dòng \"Vậy…\", điều kiện mẫu khác 0, dấu nhân \".\", bước viết tắt, sửa dfrac/circ trong dang_bai_ly_do); không đổi noi_dung/dap_an/dang_bai. Giữ lại 9 mục đề nghi sai (giu_lai). Các van_de chỉ bàn về dạng/trùng/ghi chú (gt-1: b2,b5,b9,b11,b12,b14,b25,b48,l1-vd1; gt-2: b57,b66,b71,b73,b82,b83-85; bttl: d1-vd1/bt2, b2-m3, b2-bt6, b3-d1-b5, b4-d2-21; sgk: một số dạng) không cần đổi lời giải nên để nguyên. Bản gốc không bị sửa."
+}
