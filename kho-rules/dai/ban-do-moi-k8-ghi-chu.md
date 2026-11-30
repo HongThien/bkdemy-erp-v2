@@ -1,5 +1,7 @@
 # Bản đồ mới khối 8 — ghi chú khi điền lý thuyết (14/10/2026)
 
+> **Học kì II (30/11/2026):** ghi chú lý thuyết + ví dụ các chủ đề `NCD00279–00283` ở **mục I cuối tệp**.
+
 Claude điền `dai_bdm_dang_bai.ly_thuyet` cho **43 dạng có mô tả mà chưa có lý thuyết** (khối 8, nhánh Toán).
 Nguồn: lý thuyết bản đồ cũ (`dai_dang_ly_thuyet`) + cột `vi_du` của chính dạng + tài liệu K8 Thùy gửi.
 **Không đụng:** 6 dạng chưa có mô tả (NDB00466, 467, 468, 469, 698, 700), lý thuyết cấp nhóm, `mo_ta`, `vi_du`.
@@ -90,3 +92,22 @@ Ví dụ chỉ ở ô `vi_du` của dạng bài. Đã chuyển khỏi `ly_thuyet
 - NNB01387: ví dụ trùng đúng ví dụ đã có ở NDB00673 ⇒ bỏ (kèm một dòng `##CY` bàn về ví dụ đó).
 - Nhóm NNB00999 và NNB01006 giờ **không còn lý thuyết** (chỉ có ví dụ trước đó) — chị cần thì bảo em soạn lý thuyết cho hai nhóm này.
 - Còn: **NDB00698** (bản nháp, chưa mô tả; lý thuyết có 2 ví dụ) — chưa làm.
+
+## I. Học kì II — lý thuyết + ví dụ theo chủ đề (từ 30/11)
+
+Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<chủ đề>.txt` (nguồn sửa) + `<chủ đề>.html` (bản xem trước, dựng bằng parser thẻ thật của app). Công cụ `k8-hk2-lt/lt-vd.mjs`: `kiem` (cổng thẻ + KaTeX) · `html` · `thu` (chỉ đọc DB) · `ghi` (chỉ ô đang trống, có `ghi.lock`). Theo `spec-ban-do-toan.md` §12 L6: **đề xuất trước, ghi khi Thùy nói "ghi"**.
+
+### I.1 Phân thức đại số `NCD00280` — ĐỀ XUẤT 30/11, CHƯA GHI DB
+
+- **Soạn:** lý thuyết 3 nhóm (`NNB02370–02372`, kiến thức chung) + 16 dạng (`NDB03838–03853`, mỗi dạng `##PP` + `##CY`; dạng thực tế thêm `##TC` công thức) · ví dụ 16 dạng × 2 (cơ bản + khó hơn). Đo DB 30/11 (chỉ đọc): cả 35 ô đang trống.
+- **Nguồn lý thuyết:** SGK Toán 8 KNTT tập 2, chương VI (bài 21–24) — **viết theo trí nhớ, máy công ty không có tệp SGK**; Thùy / giáo viên đối chiếu sách khi duyệt. Mục "Quy tắc đổi dấu" đúng toán nhưng chưa chắc SGK đóng khung riêng.
+- **Nguồn ví dụ:** 32/32 lấy từ đề thi / đề cương thật đã soát ĐẠT + kiểm mù (mã đề ghi ở dòng `nguon:` của từng khối). Lời giải theo Phần 2 của tệp soạn, rút gọn dòng loại phương án nhiễu.
+- **Kiểm:** cổng `lt-vd.mjs kiem` đạt · 1 agent soát độc lập bằng sympy (147 đẳng thức biến đổi + 55 mục tự giải lại: 0 sai toán; 8 chỗ câu chữ đã sửa hết).
+
+**Cần Thùy xem:**
+- **Ví dụ đã cắt / đổi so với đề gốc** (đề gốc là bài nhiều ý, ví dụ chỉ lấy ý đúng dạng): NDB03840 VD1 bỏ biểu thức $B$ không dùng, VD2 lấy thẳng $A=\dfrac{x}{x-3}$ là kết quả ý a · NDB03848 VD1, VD2 chỉ lấy ý rút gọn · NDB03849, NDB03850, NDB03851 VD1 cho sẵn biểu thức đã rút gọn (kết quả ý trước), điều kiện xác định ghi lại theo biểu thức đã rút gọn (bỏ điều kiện thừa của đề gốc) · NDB03853 VD2 sửa câu chữ đề ("đi từ $A$ đến $B$…, quãng đường $AB$ dài $x$ (km)", "của ô tô" thay "của người đó").
+- **NDB03841 VD2:** đề gốc giải bằng rút gọn; em viết lại lời giải bằng tích chéo cho đúng mô tả dạng ("kiểm tra bằng $A\cdot D=B\cdot C$").
+- **Dấu nhân:** dùng `\cdot` theo [K8-22] (cả $A\cdot M$, $A\cdot D$ giữa hai đa thức viết bằng chữ, cho dễ đọc); lý thuyết Ch I–III cũ có chỗ dùng dấu chấm.
+- **Trình bày trắc nghiệm** giữ như đề gốc nên chưa đều (phương án có / không dấu chấm cuối; câu dẫn "là:", "là", "được kết quả") — muốn đồng nhất thì báo.
+- **Lý thuyết nhóm 3** (`NNB02372`) không có bài SGK tương ứng — em tổng hợp 3 ý chung (thứ tự phép tính, điều kiện xác định của biểu thức, đối chiếu điều kiện) từ các bài "Cho biểu thức $A$, $B$…" trong đề.
+- Dạng `NDB03852` (có điều kiện giữa các biến): cả hai ví dụ đều là bài vận dụng cao cuối đề; chưa có ví dụ mức dễ vì trong đề thật không thấy.
