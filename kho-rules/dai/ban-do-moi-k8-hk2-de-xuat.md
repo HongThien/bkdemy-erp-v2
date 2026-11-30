@@ -1,6 +1,6 @@
-# Bản đồ mới K8 — ĐỀ XUẤT các chủ đề học kì II còn THIẾU (bản 2, 30/11/2026, chờ Thùy chốt)
+# Bản đồ mới K8 — ĐỀ XUẤT các chủ đề học kì II còn THIẾU (bản 2, 30/11/2026 — ĐÃ GHI LÊN DB)
 
-**Vai trò:** Claude chỉ ĐỀ XUẤT; Thùy / trưởng khối quyết cấu trúc (`spec-ban-do-toan.md` §0, §2.8). Chưa ghi gì vào DB.
+**Vai trò:** Claude chỉ ĐỀ XUẤT; Thùy / trưởng khối quyết cấu trúc (`spec-ban-do-toan.md` §0, §2.8). **ĐÃ GHI DB 30/11:** 5 chủ đề NCD00279–NCD00283 · 6 chuyên đề · 15 nhóm · 82 dạng (script `scripts/kho/bdm-k8-hk2-dung.mjs`, ids ở `kho-rules/dai/lo/toanmath/batch/k8-hk2-ban-do-ids.json`). Từ nay Thùy sửa trực tiếp trên ERP/DB; file này chỉ là lịch sử đề xuất — DB mới là nguồn đúng. Hình K8 chờ dùng `HH08000000`. **Việc kế:** phân lại nhãn `THIẾU DẠNG` theo mục 10 · ghi câu + ảnh vào kho CHỈ khi Thùy cho phép · hoàn tất 10 đề cương đang dừng do hết hạn mức tuần (B015-06, B016-05/08, B070-09, B071-03/05/07, B072-05/06/07).
 
 **Bản 2 (30/11) — sửa theo ý Thùy: tầng 4 (dạng bài) KHÔNG GỘP.** Mỗi dạng là MỘT kỹ năng nhận biết được, có mô tả riêng. Bản 1 (27/11) gộp 34 dạng; bản này tách thành **82 dạng** (mục 10 có bảng đối chiếu tên cũ → tên mới để các câu đã gán nhãn cũ phân lại).
 
