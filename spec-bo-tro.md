@@ -172,7 +172,25 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 - Kết thúc: người phụ trách bấm **Hoàn thành** (tay). `htd_test` tính mastery như ET (17/11).
 - Hiện: 6 đợt đang đuổi (2 chưa chốt dạng) · 89 đã hoàn thành.
 
-### 7.5a Mô hình Hình–Luyện vào luồng YẾU — Thùy 30/11 "Có, làm tiếp" (CHƯA build — phương án chờ Thùy duyệt)
+### 7.5a Mô hình Hình–Luyện vào luồng YẾU — Thùy 30/11 "Có, làm tiếp" → "Duyệt, làm đi" (ĐÃ BUILD + thử rollback; file `supabase/cho-ap/mo_hinh_vao_bo_tro_yeu.sql` — áp NGOÀI 17–22 h)
+
+**Thiết kế đã build (thắng "phương án đề xuất" ở dưới chỗ nào khác):** không dựng đường mới — mở rộng cổng nối **nhánh `hinh_mo_hinh`** có từ 14/10 (dạng = bài mô hình, dạy + chấm trên GIẤY).
+- **Mã mô hình GỐC `MH.nnn` là một "dạng" của nhánh `hinh_mo_hinh`** (`_kho_nhanh_cua_dang` · `_btyeu_la_hinh_mh` · view `hmh_ban_do`, tên "Mô hình · <tên>") ⇒ mọi hàm của ca
+  (`fn_btyeu_ca_ta` · `fn_btyeu_in_sinh_hinh` · `fn_btyeu_dong_ca` · `fn_btyeu_giay_nhap` · app HS báo "học trên giấy" · nhãn Hình ở app TA) chạy NGUYÊN, không sửa.
+- **Kho câu của "dạng" đó = bài kho của cả cây mô hình; MỘT bài kho = MỘT câu** (view `hmh_cau_hoi`: đề nguyên văn đủ ý `hinh_bai.de_bai` + lời giải ghép từng ý + hình).
+  Bài thiếu lời giải ở bất kỳ ý nào ⇒ `kho_chuan = false` ⇒ không tự chọn. **TA chấm Đúng / Sai theo BÀI** (chưa theo từng ý — đường nhập giấy của nhánh này chỉ có Đúng / Sai).
+- **Popup · lưu · duyệt · sau giờ nhận mô hình** (`_btk_nhom_hs` · `fn_btk_goi_y` · `fn_btk_goi_y_tat_ca` · `fn_btk_dang_nhom` · `fn_btk_luu` · `_btk_duyet_chay` · `_btnhe_dang_chot`):
+  mô hình hiện như một nhóm, cha "Hình học · kho N bài in được"; **kho < 3 bài thì KHÔNG tick sẵn** (phiếu luyện chừa 2 bài cho test ⇒ dưới 3 bài là ca rỗng);
+  duyệt ⇒ mô hình vào case là MỘT dòng `bo_tro_yeu_dang` mã `MH.nnn` (nó là "dạng" duy nhất của chính nó).
+- **Đo:** test cuối ca của ca 📄 giấy (`bo_tro_test`) tính mastery mô hình (`_mastery_luot_do_hinh_luyen` nhận `bai_test_cau.ma_dang = MH.nnn`); bài luyện không tính.
+- **Thử 30/11 (giao dịch rollback):** 1.595 mã dạng không đổi nhánh / tên · popup 71 em: 0 dòng cũ đổi, +68 dòng mô hình · `_btnhe_dang_chot` 80 em L1 không đổi ·
+  dạng yếu / nhóm yếu / mastery không đổi · chọn bài cho phiếu: MH.128 · MH.129 · MH.072 · MH.085 ra 2 luyện + 2 test.
+- **Giới hạn đã biết:** chấm theo bài, chưa theo ý · chưa né bài em đã làm ở MT / BTVN (chỉ né trong cùng ca) · ca 📱 app: mô hình in riêng và test cuối ca KHÔNG có bài mô hình (như nốt từ 14/10) —
+  muốn đo sau ca thì chọn ca 📄 giấy · **MH.124 chỉ 1 bài kho, MH.126 / MH.130 / MH.131 / MH.132 chưa có lời giải ⇒ chưa in được phiếu** (cần bổ sung kho) ·
+  Kết quả tuần của bổ trợ (`fn_botro_ket_qua_tuan`) và Phần 2 Mục tiêu tuần chưa hiện mô hình.
+- Công cụ: `scripts/mastery/gen-mig-mo-hinh-bo-tro.mjs` (sinh từ thân hàm đang chạy) · `scripts/mastery/thu-mig-mo-hinh-bo-tro.mjs` (thử rollback).
+
+*Ghi chú trước khi build (giữ làm bối cảnh):*
 
 - **Bối cảnh:** 30/11 Thùy chốt mô hình Hình–Luyện "tính như nhóm" (`spec-mastery.md` §6) ⇒ mô hình yếu đã vào cột Nhóm yếu, KPI, báo cáo tuần; và **phải chọn được trong popup Bổ trợ**.
   Đây KHÔNG mở lại loại "Bổ trợ Hình" riêng (§7.5 vẫn bỏ) — mô hình đi CHUNG luồng Yếu (L1 sau giờ · L2–L4 ca khối).
