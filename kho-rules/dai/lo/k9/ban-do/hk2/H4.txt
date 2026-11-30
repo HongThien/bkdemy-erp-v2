@@ -1,0 +1,590 @@
+=== NDB03710
+@ly_thuyet:
+##TC
+- Hình trụ nhận được khi quay một hình chữ nhật một vòng quanh một cạnh cố định. Cạnh cố định là trục của hình trụ; cạnh đối diện với trục là đường sinh; hai cạnh còn lại vạch nên hai đáy là hai hình tròn bằng nhau.
+- Bán kính đáy $R$ là độ dài cạnh vuông góc với trục. Chiều cao $h$ là độ dài của trục. Đường sinh $l$ bằng chiều cao: $l=h$ (hình trụ có vô số đường sinh, đều bằng nhau).
+- Hình khai triển của hình trụ gồm hai hình tròn bán kính $R$ (hai đáy) và một hình chữ nhật (mặt xung quanh) có chiều dài bằng chu vi đáy $2\pi R$, chiều rộng bằng chiều cao $h$.
+
+##PP Nhận biết các yếu tố của hình trụ
+Xác định cạnh cố định (trục quay) của hình chữ nhật: độ dài cạnh đó là chiều cao $h$, đồng thời là độ dài đường sinh.
+Cạnh vuông góc với trục là bán kính đáy $R$; nếu đề cho đường kính thì lấy một nửa.
+Nếu đề cho hình khai triển: hai hình tròn là hai đáy, bán kính của chúng là $R$; chiều rộng hình chữ nhật là $h$, chiều dài hình chữ nhật phải bằng $2\pi R$.
+Đối chiếu các độ dài với đề (chiều dài hình chữ nhật có bằng chu vi đáy hay không) rồi kết luận từng yếu tố.
+
+##CY
+- Quay cùng một hình chữ nhật quanh hai cạnh khác nhau cho hai hình trụ khác nhau: bán kính đáy và chiều cao đổi chỗ cho nhau.
+- Chiều dài hình chữ nhật khai triển là $2\pi R$ (chu vi đáy), không phải $R$ hay $\pi R$.
+
+@vi_du:
+##VD
+Cho hình chữ nhật $ABCD$ có $AB=5\ \text{cm}$, $BC=12\ \text{cm}$.
+a) Quay hình chữ nhật một vòng quanh cạnh $AB$ cố định ta được một hình trụ. Hãy chỉ ra hai đáy, bán kính đáy, chiều cao và đường sinh của hình trụ đó.
+b) Nếu quay hình chữ nhật quanh cạnh $BC$ cố định thì hình trụ nhận được có bán kính đáy và chiều cao bằng bao nhiêu?
+
+Bài giải:
+a) Khi quay quanh $AB$ thì $AB$ là trục của hình trụ.
+Cạnh $AD$ quay quanh $A$ vạch nên hình tròn tâm $A$, bán kính $AD$; cạnh $BC$ quay quanh $B$ vạch nên hình tròn tâm $B$, bán kính $BC$. Hai hình tròn này là hai đáy của hình trụ.
+Vì $ABCD$ là hình chữ nhật nên $AD=BC=12\ \text{cm}$, do đó bán kính đáy là $R=12\ \text{cm}$.
+Chiều cao là độ dài trục: $h=AB=5\ \text{cm}$.
+Đường sinh là cạnh $CD$ đối diện với trục, $l=CD=AB=5\ \text{cm}$.
+b) Khi quay quanh $BC$ thì $BC$ là trục, nên chiều cao $h=BC=12\ \text{cm}$.
+Cạnh vuông góc với trục là $AB$ nên bán kính đáy $R=AB=5\ \text{cm}$.
+Vậy ở câu a) hình trụ có hai đáy là hình tròn tâm $A$ và hình tròn tâm $B$, bán kính đáy $12\ \text{cm}$, chiều cao và đường sinh đều bằng $5\ \text{cm}$; ở câu b) hình trụ có bán kính đáy $5\ \text{cm}$ và chiều cao $12\ \text{cm}$.
+
+##VD
+Một hình khai triển phẳng gồm hai hình tròn bằng nhau, mỗi hình có bán kính $3\ \text{cm}$, và một hình chữ nhật có chiều dài $6\pi\ \text{cm}$, chiều rộng $10\ \text{cm}$. Hình khai triển đó ghép lại được hình gì? Nếu ghép được hình trụ, hãy tìm bán kính đáy, chiều cao và độ dài đường sinh của hình trụ đó.
+
+Bài giải:
+Hai hình tròn bằng nhau có bán kính $3\ \text{cm}$ nên nếu ghép được thì chúng là hai đáy và bán kính đáy là $R=3\ \text{cm}$.
+Chu vi mỗi đáy là $2\pi R=2\pi\cdot3=6\pi\ (\text{cm})$.
+Chiều dài hình chữ nhật bằng $6\pi\ \text{cm}$, đúng bằng chu vi đáy, nên khi cuộn hình chữ nhật lại hai mép khít nhau và hai đường tròn đáy khớp với hai đầu của hình chữ nhật.
+Vậy hình khai triển ghép lại được một hình trụ có bán kính đáy $3\ \text{cm}$; chiều cao bằng chiều rộng hình chữ nhật là $h=10\ \text{cm}$ và đường sinh $l=h=10\ \text{cm}$.
+
+=== NDB03711
+@ly_thuyet:
+##TC
+- Hình trụ có bán kính đáy $R$ và chiều cao $h$ thì diện tích xung quanh là $S_{xq}=2\pi Rh$ (diện tích hình chữ nhật khai triển có chiều dài $2\pi R$, chiều rộng $h$).
+- Diện tích toàn phần bằng diện tích xung quanh cộng diện tích hai đáy: $S_{tp}=S_{xq}+2\pi R^2=2\pi R(h+R)$.
+- Thể tích hình trụ là $V=\pi R^2h$ (diện tích đáy nhân chiều cao).
+- Độ dài tính bằng $\text{cm}$ thì diện tích tính bằng $\text{cm}^2$ và thể tích tính bằng $\text{cm}^3$.
+
+##PP Tính diện tích xung quanh, toàn phần và thể tích hình trụ
+Xác định bán kính đáy $R$ và chiều cao $h$; nếu đề cho đường kính thì lấy một nửa, và đổi mọi độ dài về cùng một đơn vị.
+Đọc kĩ đề hỏi diện tích xung quanh, diện tích toàn phần hay thể tích để chọn đúng công thức.
+Thay số, giữ nguyên $\pi$ (hoặc giá trị gần đúng $\pi$ mà đề cho) và tính tới bước cuối cùng.
+Làm tròn một lần ở kết quả cuối theo mức đề yêu cầu, viết đơn vị đúng ($\text{cm}^2$ hay $\text{cm}^3$).
+
+##CY
+- Đề nói "không tính nắp và đáy" hoặc "diện tích xung quanh" thì không cộng diện tích đáy; vật kín có cả nắp và đáy mà đề không nói bỏ thì tính diện tích toàn phần.
+- Đề cho $\pi\approx3{,}14$ thì kết quả chỉ là gần đúng, viết "khoảng"; đề không cho gần đúng thì giữ $\pi$ tới cuối rồi mới làm tròn.
+- Không lấy đường kính thay cho bán kính, và không làm tròn giữa chừng.
+
+@vi_du:
+##VD
+Cho hình trụ có bán kính đáy $12\ \text{cm}$ và chiều cao $5\ \text{cm}$. Tính diện tích xung quanh, diện tích toàn phần và thể tích của hình trụ (kết quả làm tròn đến hàng đơn vị).
+
+Bài giải:
+Diện tích xung quanh của hình trụ là $S_{xq}=2\pi Rh=2\pi\cdot12\cdot5=120\pi\approx377\ (\text{cm}^2)$.
+Diện tích toàn phần của hình trụ là $S_{tp}=2\pi R(h+R)=2\pi\cdot12\cdot(5+12)=408\pi\approx1282\ (\text{cm}^2)$.
+Thể tích của hình trụ là $V=\pi R^2h=\pi\cdot12^2\cdot5=720\pi\approx2262\ (\text{cm}^3)$.
+Vậy diện tích xung quanh khoảng $377\ \text{cm}^2$, diện tích toàn phần khoảng $1282\ \text{cm}^2$ và thể tích khoảng $2262\ \text{cm}^3$.
+
+##VD
+Cho hình trụ có chiều cao $2{,}14\ \text{m}$ và đường kính đáy $1{,}41\ \text{m}$. Tính diện tích xung quanh và thể tích của hình trụ, lấy $\pi\approx3{,}14$, kết quả làm tròn đến hàng phần trăm.
+
+Bài giải:
+Bán kính đáy của hình trụ là $R=1{,}41:2=0{,}705\ (\text{m})$.
+Diện tích xung quanh là $S_{xq}=2\pi Rh\approx2\cdot3{,}14\cdot0{,}705\cdot2{,}14=9{,}474636\approx9{,}47\ (\text{m}^2)$.
+Ta có $0{,}705^2=0{,}497025$.
+Thể tích là $V=\pi R^2h\approx3{,}14\cdot0{,}497025\cdot2{,}14=3{,}33980919\approx3{,}34\ (\text{m}^3)$.
+Vậy diện tích xung quanh của hình trụ khoảng $9{,}47\ \text{m}^2$ và thể tích khoảng $3{,}34\ \text{m}^3$.
+
+=== NDB03712
+@ly_thuyet:
+##TC
+- Từ $S_{xq}=2\pi Rh$ suy ra $R=\dfrac{S_{xq}}{2\pi h}$ và $h=\dfrac{S_{xq}}{2\pi R}$.
+- Từ $V=\pi R^2h$ suy ra $h=\dfrac{V}{\pi R^2}$ và $R^2=\dfrac{V}{\pi h}$ (bán kính dương nên $R=\sqrt{\dfrac{V}{\pi h}}$).
+- Biết cả $S_{xq}$ và $V$ thì $\dfrac{V}{S_{xq}}=\dfrac{\pi R^2h}{2\pi Rh}=\dfrac{R}{2}$, tức $R=\dfrac{2V}{S_{xq}}$; sau đó tìm $h$ từ một trong hai công thức.
+- Đường sinh của hình trụ bằng chiều cao: $l=h$.
+
+##PP Tìm bán kính, chiều cao hoặc thể tích khi biết đại lượng khác
+Viết công thức liên hệ đại lượng đề cho ($S_{xq}$ hoặc $V$) với $R$ và $h$.
+Thay các số đã biết, đưa về phương trình (hoặc hệ hai phương trình) với ẩn $R$, $h$; rút gọn $\pi$ khi hai vế cùng có $\pi$.
+Giải ra ẩn cần tìm; gặp $R^2=k$ với $k>0$ thì lấy $R=\sqrt{k}$ vì bán kính là số dương.
+Dùng giá trị vừa tìm để tính đại lượng đề còn hỏi (thể tích, đường sinh, ...) và thử lại bằng công thức ban đầu.
+
+##CY
+- Đề cho $S_{xq}$ hoặc $V$ dạng $k\pi$ thì hai vế đều có $\pi$, chia hai vế cho $\pi$ trước khi giải; không thay $\pi\approx3{,}14$ sớm.
+- Thể tích có $R^2$: nhớ khai căn và loại giá trị âm.
+- Hai ẩn $R$ và $h$ cùng xuất hiện: nhân, chia vế với vế hoặc thế $Rh$ từ công thức này sang công thức kia, đừng đoán số.
+
+@vi_du:
+##VD
+Một hình trụ có diện tích xung quanh bằng $60\pi\ \text{cm}^2$ và chiều cao $5\ \text{cm}$. Tìm bán kính đáy và tính thể tích của hình trụ đó (làm tròn đến hàng phần trăm).
+
+Bài giải:
+Ta có $S_{xq}=2\pi Rh$ và $S_{xq}=60\pi$, $h=5$ nên $2\pi R\cdot5=60\pi$.
+Suy ra $10\pi R=60\pi$.
+Suy ra $R=6\ (\text{cm})$.
+Thể tích của hình trụ là $V=\pi R^2h=\pi\cdot6^2\cdot5=180\pi\approx565{,}49\ (\text{cm}^3)$.
+Vậy bán kính đáy bằng $6\ \text{cm}$ và thể tích hình trụ khoảng $565{,}49\ \text{cm}^3$.
+
+##VD
+Cho một hình trụ có diện tích xung quanh bằng $30\pi\ \text{cm}^2$ và thể tích bằng $45\pi\ \text{cm}^3$. Tìm bán kính đáy, chiều cao và độ dài đường sinh của hình trụ đã cho.
+
+Bài giải:
+Gọi $R$ và $h$ là bán kính đáy và chiều cao của hình trụ ($R>0$, $h>0$).
+Vì $S_{xq}=2\pi Rh=30\pi$ nên $Rh=15$ (1).
+Vì $V=\pi R^2h=45\pi$ nên $R^2h=45$ (2).
+Viết (2) thành $R\cdot(Rh)=45$ rồi thay (1) vào, ta được $15R=45$.
+Suy ra $R=3\ (\text{cm})$.
+Thay $R=3$ vào (1): $3h=15$ nên $h=5\ (\text{cm})$.
+Đường sinh của hình trụ bằng chiều cao nên $l=h=5\ \text{cm}$.
+Thử lại: $2\pi\cdot3\cdot5=30\pi$ và $\pi\cdot3^2\cdot5=45\pi$ (đúng).
+Vậy hình trụ có bán kính đáy $3\ \text{cm}$, chiều cao $5\ \text{cm}$ và đường sinh $5\ \text{cm}$.
+
+=== NDB03713
+@ly_thuyet:
+##TC
+- Công thức hình trụ bán kính đáy $R$, chiều cao $h$: $S_{xq}=2\pi Rh$; $S_{tp}=2\pi R(h+R)$; $V=\pi R^2h$.
+- Lượng nước, lượng khí, lượng chất chứa được là thể tích; lượng sơn, tôn, giấy, vật liệu bọc ngoài là diện tích (diện tích xung quanh hay toàn phần tuỳ vật có nắp, có đáy hay không).
+- Đổi đơn vị: $1\ \text{dm}^3=1$ lít; $1\ \text{m}^3=1000\ \text{dm}^3=1000$ lít; $1$ lít $=1000\ \text{cm}^3$; $1\ \text{m}^2=100\ \text{dm}^2=10000\ \text{cm}^2$.
+- Chi phí bằng diện tích (hoặc thể tích) nhân đơn giá; số lần thực hiện bằng tổng lượng cần có chia cho lượng mỗi lần.
+
+##PP Giải bài toán thực tế về hình trụ
+Nhận ra vật hình trụ và ghi bán kính đáy $R$ (đổi từ đường kính nếu cần), chiều cao $h$; đổi các đại lượng về cùng một đơn vị.
+Xác định đề hỏi gì: chứa được bao nhiêu (thể tích) hay cần bao nhiêu vật liệu (diện tích nào: xung quanh hay toàn phần).
+Tính diện tích hoặc thể tích của một vật bằng công thức tương ứng, giữ $\pi$ hoặc giá trị đề cho tới bước cuối.
+Nhân với đơn giá, với số vật, hoặc chia cho lượng mỗi lần để ra đại lượng đề hỏi; đổi đơn vị khi cần.
+Làm tròn đúng yêu cầu (số lần, số vật phải đủ thì làm tròn lên) và kết luận kèm đơn vị.
+
+##CY
+- Thùng "không tính nắp và đáy" chỉ cần diện tích xung quanh; hộp kín mà đề không nói bỏ nắp, đáy thì tính diện tích toàn phần.
+- Hỏi "cần ít nhất bao nhiêu lần" thì làm tròn lên (lấy số nguyên nhỏ nhất không nhỏ hơn thương), không làm tròn theo quy tắc thông thường.
+- Đơn giá ghi "nghìn đồng/$\text{m}^2$" thì số tiền cũng tính theo nghìn đồng.
+
+@vi_du:
+##VD
+Một doanh nghiệp sản xuất thùng tôn có dạng hình trụ. Hình trụ đó có bán kính đáy $0{,}4\ \text{m}$ và chiều cao $1\ \text{m}$ (lấy $\pi\approx3{,}14$).
+a) Tính thể tích của một thùng tôn.
+b) Chi phí để sản xuất mỗi thùng tôn đó (không tính nắp và đáy) là $100$ nghìn đồng$/\text{m}^2$. Tính số tiền mà doanh nghiệp cần chi để sản xuất $400$ thùng tôn đó.
+
+Bài giải:
+a) Thể tích của một thùng tôn là $V=\pi R^2h\approx3{,}14\cdot0{,}4^2\cdot1=0{,}5024\ (\text{m}^3)$.
+Vậy thể tích của một thùng tôn khoảng $0{,}5024\ \text{m}^3$.
+b) Vì không tính nắp và đáy nên phần tôn dùng làm một thùng là diện tích xung quanh.
+Diện tích xung quanh của một thùng tôn là $S_{xq}=2\pi Rh\approx2\cdot3{,}14\cdot0{,}4\cdot1=2{,}512\ (\text{m}^2)$.
+Chi phí sản xuất một thùng tôn là $2{,}512\cdot100=251{,}2$ (nghìn đồng).
+Số tiền cần chi để sản xuất $400$ thùng tôn là $400\cdot251{,}2=100480$ (nghìn đồng).
+Vậy doanh nghiệp cần chi khoảng $100480$ nghìn đồng.
+
+##VD
+Một cái xô đựng nước dạng hình trụ có chiều cao $25\ \text{cm}$ và bán kính đáy bằng $12\ \text{cm}$. Lấy $\pi\approx3{,}14$ và coi độ dày của thành xô, đáy xô là không đáng kể.
+a) Tính diện tích xung quanh của xô đó.
+b) Người ta dùng xô trên để múc nước đổ vào một bể có thể tích $150$ lít. Mỗi lần người ta chỉ múc lượng nước bằng $80\%$ thể tích của xô. Lúc đầu bể không có nước, hỏi cần múc ít nhất bao nhiêu xô để đổ đầy bể?
+
+Bài giải:
+a) Diện tích xung quanh của xô là $S_{xq}=2\pi Rh\approx2\cdot3{,}14\cdot12\cdot25=1884\ (\text{cm}^2)$.
+Vậy diện tích xung quanh của xô khoảng $1884\ \text{cm}^2$.
+b) Thể tích của xô là $V=\pi R^2h\approx3{,}14\cdot12^2\cdot25=11304\ (\text{cm}^3)$.
+Đổi đơn vị: $11304\ \text{cm}^3=11{,}304\ \text{dm}^3=11{,}304$ lít.
+Mỗi lần múc được $11{,}304\cdot80\%=9{,}0432$ (lít).
+Ta có $150:9{,}0432\approx16{,}59$.
+Với $16$ lần múc được $16\cdot9{,}0432=144{,}6912$ lít, nhỏ hơn $150$ lít nên chưa đầy bể.
+Với $17$ lần múc được $17\cdot9{,}0432=153{,}7344$ lít, lớn hơn $150$ lít nên đầy bể.
+Vậy cần múc ít nhất $17$ xô.
+
+=== NDB03714
+@ly_thuyet:
+##TC
+- Vật chìm hoàn toàn trong nước thì thể tích nước dâng lên (hoặc tràn ra) bằng thể tích của vật.
+- Bình hình trụ bán kính đáy $R$, mực nước tăng thêm $\Delta h$ thì thể tích nước dâng là $\pi R^2\Delta h$; do đó $\Delta h=\dfrac{V_{\text{vật}}}{\pi R^2}$.
+- Phần bình còn trống có thể tích $V_{\text{trống}}=\pi R^2(h-h_0)$ với $h$ là chiều cao bình, $h_0$ là mực nước ban đầu. Nước tràn khi $V_{\text{vật}}>V_{\text{trống}}$ và lượng nước tràn là $V_{\text{vật}}-V_{\text{trống}}$.
+- Nước đã tràn thì khi lấy vật ra, lượng nước còn lại bằng thể tích cả bình trừ thể tích vật.
+- Thể tích vật thường gặp: hình lập phương cạnh $a$ là $a^3$; hình hộp chữ nhật là tích ba kích thước; khối trụ đặc là $\pi r^2h$.
+
+##PP Bài toán nhúng vật vào cốc, bình hình trụ
+Xác định bán kính đáy $R$ của bình, chiều cao bình và mực nước ban đầu.
+Tính thể tích của vật (bằng công thức hình khối phù hợp), hoặc tính thể tích phần nước dâng $\pi R^2\Delta h$ nếu đề cho mực nước dâng.
+Nếu đề hỏi mực nước sau khi thả vật: tính $\Delta h=\dfrac{V_{\text{vật}}}{\pi R^2}$ rồi cộng với mực nước ban đầu.
+So sánh mực nước mới với chiều cao bình (hoặc $V_{\text{vật}}$ với $V_{\text{trống}}$) để biết nước có tràn không; nếu tràn thì lượng tràn bằng hiệu hai thể tích.
+Nếu đề hỏi nước còn lại sau khi tràn rồi lấy vật ra: lấy thể tích cả bình trừ thể tích vật, chia cho $\pi R^2$ để ra mực nước.
+
+##CY
+- Công thức nước dâng dùng bán kính đáy của bình, không dùng kích thước của vật.
+- Nước đã tràn thì mực nước không vượt quá miệng bình; lấy vật ra sau đó thì mực nước thấp hơn mực ban đầu.
+- Chỉ đúng khi vật chìm hoàn toàn; vật nổi thì chỉ phần chìm làm nước dâng.
+- Thể tích nước dâng là hình trụ cao $\Delta h$, không phải thể tích cả bình.
+
+@vi_du:
+##VD
+Một bình thuỷ tinh hình trụ có đường kính đáy $6\ \text{cm}$ và chiều cao $16\ \text{cm}$. Lượng nước chứa trong bình bằng $\dfrac34$ chiều cao của bình. Khi thả một hòn đá chìm hẳn vào bình thì nước dâng lên vừa đến miệng bình. Tính thể tích của hòn đá (làm tròn đến hàng phần trăm).
+
+Bài giải:
+Bán kính đáy của bình là $R=6:2=3\ (\text{cm})$.
+Mực nước ban đầu cao $\dfrac34\cdot16=12\ (\text{cm})$.
+Sau khi thả đá, nước dâng đến miệng bình nên mực nước tăng thêm $\Delta h=16-12=4\ (\text{cm})$.
+Thể tích hòn đá bằng thể tích phần nước dâng lên: $V=\pi R^2\Delta h=\pi\cdot3^2\cdot4=36\pi$.
+Suy ra $V\approx113{,}10\ (\text{cm}^3)$.
+Vậy thể tích của hòn đá khoảng $113{,}10\ \text{cm}^3$.
+
+##VD
+Một thùng hình trụ có bán kính đáy $10\ \text{cm}$, chiều cao $20\ \text{cm}$, đang chứa nước cao $18\ \text{cm}$ (bỏ qua độ dày của thùng). Người ta thả chìm hẳn vào thùng một khối sắt hình lập phương cạnh $10\ \text{cm}$ (khối sắt nằm gọn trên đáy thùng).
+a) Nước trong thùng có tràn ra ngoài không? Nếu tràn thì lượng nước tràn ra là bao nhiêu $\text{cm}^3$?
+b) Sau đó người ta lấy khối sắt ra. Hỏi mực nước trong thùng lúc này cao bao nhiêu? (các kết quả làm tròn đến hàng phần trăm)
+
+Bài giải:
+a) Thể tích khối sắt là $V_{\text{vật}}=10^3=1000\ (\text{cm}^3)$.
+Phần thùng còn trống cao $20-18=2\ (\text{cm})$.
+Thể tích phần thùng còn trống là $V_{\text{trống}}=\pi\cdot10^2\cdot2=200\pi\approx628{,}32\ (\text{cm}^3)$.
+Vì khối sắt chìm hẳn nên thể tích nước bị chiếm chỗ bằng $1000\ \text{cm}^3$.
+Ta có $1000>200\pi$ nên nước bị tràn ra ngoài.
+Lượng nước tràn ra là $1000-200\pi\approx371{,}68\ (\text{cm}^3)$.
+b) Khi nước tràn, mực nước dâng tới miệng thùng, nên lượng nước còn trong thùng bằng thể tích cả thùng trừ thể tích khối sắt.
+Thể tích cả thùng là $\pi\cdot10^2\cdot20=2000\pi\ (\text{cm}^3)$.
+Lượng nước còn lại là $2000\pi-1000\ (\text{cm}^3)$.
+Sau khi lấy khối sắt ra, gọi $h$ là mực nước trong thùng, ta có $\pi\cdot10^2\cdot h=2000\pi-1000$.
+Suy ra $h=20-\dfrac{1000}{100\pi}=20-\dfrac{10}{\pi}\approx16{,}82\ (\text{cm})$.
+Vậy nước bị tràn ra khoảng $371{,}68\ \text{cm}^3$ và sau khi lấy khối sắt ra mực nước trong thùng cao khoảng $16{,}82\ \text{cm}$.
+
+=== NDB03715
+@ly_thuyet:
+##TC
+- Hình nón nhận được khi quay một tam giác vuông một vòng quanh một cạnh góc vuông cố định. Cạnh góc vuông cố định là đường cao $h$ (trục); đầu mút của nó không nằm trên đáy là đỉnh của hình nón, đầu mút còn lại là tâm của đáy.
+- Cạnh góc vuông còn lại vạch nên đáy là hình tròn bán kính $R$; cạnh huyền là đường sinh $l$.
+- Tam giác vuông tạo bởi $h$, $R$, $l$ cho hệ thức $l^2=h^2+R^2$, suy ra $l=\sqrt{h^2+R^2}$, $h=\sqrt{l^2-R^2}$, $R=\sqrt{l^2-h^2}$; đường sinh luôn dài hơn chiều cao và bán kính đáy.
+- Hình khai triển của hình nón gồm một hình tròn (đáy) và một hình quạt tròn (mặt xung quanh) có bán kính bằng đường sinh $l$ và độ dài cung bằng chu vi đáy $2\pi R$.
+
+##PP Nhận biết yếu tố hình nón và tìm một độ dài từ hai độ dài kia
+Xác định cạnh góc vuông cố định (trục quay): đó là chiều cao $h$, đầu mút của nó không nằm trên đáy là đỉnh.
+Cạnh góc vuông còn lại là bán kính đáy $R$ (đề cho đường kính thì lấy một nửa) và cạnh huyền là đường sinh $l$.
+Ghi ba độ dài $R$, $h$, $l$; đề cho hai độ dài thì tìm độ dài còn lại bằng hệ thức $l^2=h^2+R^2$.
+Kiểm tra lại $l$ là số lớn nhất trong ba độ dài rồi kết luận từng yếu tố.
+
+##CY
+- Cạnh huyền luôn là đường sinh; không nhầm với chiều cao hay bán kính.
+- Quay quanh cạnh góc vuông nào thì cạnh đó là chiều cao; cùng một tam giác quay quanh hai cạnh góc vuông khác nhau cho hai hình nón khác nhau.
+- Đường sinh hình nón không bằng chiều cao (khác hình trụ), phải tính bằng định lí Pythagore.
+
+@vi_du:
+##VD
+Cho tam giác $ABC$ vuông tại $A$ có $AB=9\ \text{cm}$, $AC=12\ \text{cm}$.
+a) Quay tam giác một vòng quanh cạnh $AB$ cố định ta được một hình nón. Hãy chỉ ra đỉnh, tâm đáy, bán kính đáy, đường cao và đường sinh của hình nón đó.
+b) Nếu quay tam giác quanh cạnh $AC$ cố định thì hình nón nhận được có bán kính đáy, chiều cao và đường sinh bằng bao nhiêu?
+
+Bài giải:
+Áp dụng định lí Pythagore cho tam giác $ABC$ vuông tại $A$: $BC^2=AB^2+AC^2=9^2+12^2=225$.
+Suy ra $BC=15\ \text{cm}$.
+a) Khi quay quanh $AB$ thì $AB$ là trục, nên đường cao $h=AB=9\ \text{cm}$.
+Đỉnh hình nón là $B$ (đầu mút của trục không nằm trên đáy), tâm đáy là $A$.
+Cạnh $AC$ vuông góc với trục nên bán kính đáy $R=AC=12\ \text{cm}$.
+Đường sinh là cạnh huyền: $l=BC=15\ \text{cm}$. Kiểm tra $l^2=h^2+R^2$: $225=81+144$ (đúng).
+b) Khi quay quanh $AC$ thì $AC$ là trục, nên chiều cao $h=AC=12\ \text{cm}$, đỉnh là $C$, tâm đáy là $A$.
+Bán kính đáy $R=AB=9\ \text{cm}$ và đường sinh $l=BC=15\ \text{cm}$.
+Vậy ở câu a) hình nón có đỉnh $B$, tâm đáy $A$, bán kính đáy $12\ \text{cm}$, đường cao $9\ \text{cm}$, đường sinh $15\ \text{cm}$; ở câu b) hình nón có bán kính đáy $9\ \text{cm}$, chiều cao $12\ \text{cm}$, đường sinh $15\ \text{cm}$.
+
+##VD
+Một hình nón có chiều cao $8\ \text{cm}$ và đường sinh $10\ \text{cm}$.
+a) Tính bán kính đáy và chu vi đáy của hình nón.
+b) Khai triển mặt xung quanh của hình nón ta được hình gì? Nêu bán kính và độ dài cung của hình đó.
+
+Bài giải:
+a) Theo hệ thức $l^2=h^2+R^2$ ta có $R^2=l^2-h^2=10^2-8^2=36$.
+Vì $R>0$ nên $R=6\ (\text{cm})$.
+Chu vi đáy là $2\pi R=2\pi\cdot6=12\pi\ (\text{cm})$.
+b) Mặt xung quanh của hình nón khai triển thành một hình quạt tròn.
+Bán kính của hình quạt tròn bằng đường sinh nên bằng $10\ \text{cm}$.
+Độ dài cung của hình quạt tròn bằng chu vi đáy nên bằng $12\pi\ \text{cm}$.
+Vậy bán kính đáy bằng $6\ \text{cm}$, chu vi đáy bằng $12\pi\ \text{cm}$; hình khai triển mặt xung quanh là hình quạt tròn bán kính $10\ \text{cm}$ có độ dài cung $12\pi\ \text{cm}$.
+
+=== NDB03716
+@ly_thuyet:
+##TC
+- Hình nón có bán kính đáy $R$, chiều cao $h$, đường sinh $l$ (với $l^2=h^2+R^2$) thì diện tích xung quanh là $S_{xq}=\pi Rl$.
+- Diện tích toàn phần bằng diện tích xung quanh cộng diện tích đáy: $S_{tp}=S_{xq}+\pi R^2=\pi R(l+R)$.
+- Thể tích hình nón là $V=\dfrac13\pi R^2h$, bằng một phần ba thể tích hình trụ cùng đáy và cùng chiều cao.
+
+##PP Tính diện tích xung quanh, toàn phần và thể tích hình nón
+Xác định $R$, $h$, $l$; đề thiếu một đại lượng (thường là $l$ hoặc $h$) thì tìm bằng hệ thức $l^2=h^2+R^2$.
+Chọn công thức đúng: diện tích dùng đường sinh $l$, thể tích dùng chiều cao $h$.
+Thay số, giữ nguyên $\pi$ và tính từ các giá trị chính xác tới bước cuối cùng.
+Làm tròn một lần theo mức đề yêu cầu và ghi đơn vị đúng.
+
+##CY
+- Hay nhầm: $S_{xq}=\pi Rl$ dùng đường sinh $l$, còn $V=\dfrac13\pi R^2h$ dùng chiều cao $h$.
+- Không làm tròn $S_{xq}$ và diện tích đáy rồi mới cộng: tính $S_{tp}=\pi R(l+R)$ ra dạng $k\pi$ rồi làm tròn một lần, nếu không kết quả có thể lệch một đơn vị.
+- Vật hình nón không có đáy (ốc quế, mũ không đáy) chỉ tính diện tích xung quanh.
+
+@vi_du:
+##VD
+Cho hình nón có bán kính đáy $9\ \text{cm}$ và chiều cao $12\ \text{cm}$. Tính diện tích xung quanh, diện tích toàn phần và thể tích của hình nón (kết quả làm tròn đến hàng đơn vị).
+
+Bài giải:
+Đường sinh của hình nón là $l=\sqrt{R^2+h^2}=\sqrt{9^2+12^2}=\sqrt{225}=15\ (\text{cm})$.
+Diện tích xung quanh là $S_{xq}=\pi Rl=\pi\cdot9\cdot15=135\pi\approx424\ (\text{cm}^2)$.
+Diện tích toàn phần là $S_{tp}=\pi R(l+R)=\pi\cdot9\cdot(15+9)=216\pi\approx679\ (\text{cm}^2)$.
+Thể tích là $V=\dfrac13\pi R^2h=\dfrac13\pi\cdot9^2\cdot12=324\pi\approx1018\ (\text{cm}^3)$.
+Vậy diện tích xung quanh khoảng $424\ \text{cm}^2$, diện tích toàn phần khoảng $679\ \text{cm}^2$ và thể tích khoảng $1018\ \text{cm}^3$.
+
+##VD
+Cho hình nón có đường kính đáy $16\ \text{cm}$ và đường sinh $17\ \text{cm}$. Tính chiều cao, diện tích xung quanh, diện tích toàn phần và thể tích của hình nón (kết quả làm tròn đến hàng đơn vị).
+
+Bài giải:
+Bán kính đáy là $R=16:2=8\ (\text{cm})$.
+Từ $l^2=h^2+R^2$ ta có $h^2=l^2-R^2=17^2-8^2=225$.
+Vì $h>0$ nên $h=15\ (\text{cm})$.
+Diện tích xung quanh là $S_{xq}=\pi Rl=\pi\cdot8\cdot17=136\pi\approx427\ (\text{cm}^2)$.
+Diện tích toàn phần là $S_{tp}=\pi R(l+R)=\pi\cdot8\cdot(17+8)=200\pi\approx628\ (\text{cm}^2)$.
+Thể tích là $V=\dfrac13\pi R^2h=\dfrac13\pi\cdot8^2\cdot15=320\pi\approx1005\ (\text{cm}^3)$.
+Vậy chiều cao bằng $15\ \text{cm}$, diện tích xung quanh khoảng $427\ \text{cm}^2$, diện tích toàn phần khoảng $628\ \text{cm}^2$ và thể tích khoảng $1005\ \text{cm}^3$.
+
+=== NDB03717
+@ly_thuyet:
+##TC
+- Hình nón có bán kính đáy $R$, chiều cao $h$, đường sinh $l$ ($l^2=h^2+R^2$): $S_{xq}=\pi Rl$; $S_{tp}=\pi R(l+R)$; $V=\dfrac13\pi R^2h$.
+- Lượng chứa của phễu, ly, bình hình nón là thể tích. Lượng vật liệu làm nón lá, mũ giấy, vỏ ốc quế (không có đáy) là diện tích xung quanh.
+- Đổi đơn vị: $1\ \text{dm}^2=100\ \text{cm}^2$; $1$ kg $=1000$ g; $1$ lít $=1\ \text{dm}^3=1000\ \text{cm}^3$.
+- Tổng khối lượng (hoặc chi phí) bằng diện tích nhân khối lượng (hoặc đơn giá) trên mỗi đơn vị diện tích, nhân số vật.
+
+##PP Giải bài toán thực tế về hình nón
+Nhận ra vật hình nón; ghi $R$ (đổi từ đường kính nếu cần) và $h$ hoặc $l$; vật có đáy hay không.
+Tìm đủ $R$, $h$, $l$ bằng hệ thức $l^2=h^2+R^2$ khi cần.
+Hỏi lượng chứa thì tính thể tích; hỏi vật liệu thì tính diện tích xung quanh (cộng diện tích đáy nếu vật có đáy).
+Nhân với số vật, khối lượng hoặc đơn giá trên mỗi đơn vị và đổi đơn vị cho đúng.
+Làm tròn (số chuyến, số vật phải đủ thì làm tròn lên) và kết luận kèm đơn vị.
+
+##CY
+- Đổi $\text{cm}^2$ sang $\text{dm}^2$ phải chia cho $100$, không chia cho $10$.
+- Hỏi "cần ít nhất bao nhiêu chuyến" thì làm tròn lên, kể cả khi phần thập phân nhỏ.
+- Vỏ ốc quế, nón lá không có đáy nên không cộng diện tích đáy.
+
+@vi_du:
+##VD
+Kem ốc quế sử dụng loại vỏ có dạng hình nón với bán kính đáy $2{,}5\ \text{cm}$ và chiều cao $6\ \text{cm}$. Lấy $\pi\approx3{,}14$.
+a) Tính thể tích lượng kem mà một vỏ ốc quế có thể chứa được, coi độ dày vỏ là không đáng kể.
+b) Biết mỗi $\text{dm}^2$ vỏ ốc quế nặng $12$ gam. Hỏi cần chuẩn bị bao nhiêu ki-lô-gam nguyên liệu để sản xuất $1000$ vỏ ốc quế (coi hao hụt trong quá trình sản xuất là không đáng kể)?
+
+Bài giải:
+a) Thể tích lượng kem một vỏ ốc quế có thể chứa là $V=\dfrac13\pi R^2h\approx\dfrac13\cdot3{,}14\cdot2{,}5^2\cdot6=39{,}25\ (\text{cm}^3)$.
+Vậy một vỏ ốc quế chứa được khoảng $39{,}25\ \text{cm}^3$ kem.
+b) Vỏ ốc quế không có đáy nên lượng nguyên liệu tính theo diện tích xung quanh của hình nón.
+Đường sinh của hình nón là $l=\sqrt{R^2+h^2}=\sqrt{2{,}5^2+6^2}=\sqrt{42{,}25}=6{,}5\ (\text{cm})$.
+Diện tích xung quanh của một vỏ là $S_{xq}=\pi Rl\approx3{,}14\cdot2{,}5\cdot6{,}5=51{,}025\ (\text{cm}^2)=0{,}51025\ (\text{dm}^2)$.
+Khối lượng nguyên liệu làm một vỏ là $0{,}51025\cdot12=6{,}123$ (gam).
+Khối lượng nguyên liệu để sản xuất $1000$ vỏ là $1000\cdot6{,}123=6123$ (gam) $=6{,}123$ (kg).
+Vậy cần chuẩn bị khoảng $6{,}123$ kg nguyên liệu.
+
+##VD
+Một đống cát có dạng hình nón với bán kính đáy bằng $4\ \text{m}$ và chiều cao bằng $1{,}5\ \text{m}$.
+a) Tính thể tích của đống cát (làm tròn đến hàng phần trăm).
+b) Người ta dùng một chiếc xe có thùng xe dạng hình hộp chữ nhật với ba kích thước là $1\ \text{m}$, $0{,}6\ \text{m}$ và $0{,}3\ \text{m}$ để chở cát. Mỗi chuyến xe chở được lượng cát có thể tích không vượt quá thể tích của thùng xe. Hỏi cần ít nhất bao nhiêu chuyến xe để chở hết đống cát đó?
+
+Bài giải:
+a) Thể tích của đống cát là $V=\dfrac13\pi R^2h=\dfrac13\pi\cdot4^2\cdot1{,}5=8\pi\approx25{,}13\ (\text{m}^3)$.
+b) Thể tích thùng xe là $1\cdot0{,}6\cdot0{,}3=0{,}18\ (\text{m}^3)$.
+Số chuyến xe cần dùng ít nhất là số nguyên nhỏ nhất không nhỏ hơn $8\pi:0{,}18\approx139{,}63$.
+Với $139$ chuyến chở được $139\cdot0{,}18=25{,}02\ \text{m}^3$, nhỏ hơn $8\pi\approx25{,}13\ \text{m}^3$ nên chưa hết cát.
+Với $140$ chuyến chở được $140\cdot0{,}18=25{,}2\ \text{m}^3$, lớn hơn $25{,}13\ \text{m}^3$ nên chở hết cát.
+Vậy thể tích đống cát khoảng $25{,}13\ \text{m}^3$ và cần ít nhất $140$ chuyến xe.
+
+=== NDB03718
+@ly_thuyet:
+##TC
+- Khi quay nửa đường tròn tâm $O$, bán kính $R$ một vòng quanh đường kính cố định ta được mặt cầu; khi quay nửa hình tròn ta được hình cầu. Tâm và bán kính của nửa đường tròn (nửa hình tròn) cũng là tâm và bán kính của mặt cầu (hình cầu).
+- Cắt hình cầu bởi một mặt phẳng ta được một hình tròn; cắt mặt cầu bởi một mặt phẳng ta được một đường tròn.
+- Mặt phẳng đi qua tâm cho đường tròn (hình tròn) có bán kính bằng $R$, gọi là đường tròn lớn: chu vi $C=2\pi R$, diện tích $S=\pi R^2$, suy ra $R=\dfrac{C}{2\pi}$ hoặc $R=\sqrt{\dfrac{S}{\pi}}$.
+- Mặt phẳng không đi qua tâm cắt hình cầu theo một hình tròn nhỏ hơn hình tròn lớn; đường tròn lớn là mặt cắt lớn nhất.
+
+##PP Nhận biết tâm, bán kính và mặt cắt của hình cầu
+Xác định mặt phẳng cắt có đi qua tâm $O$ hay không: nếu đi qua tâm thì mặt cắt là đường tròn lớn, bán kính mặt cắt bằng $R$.
+Từ chu vi $C=2\pi R$ hoặc diện tích $S=\pi R^2$ của đường tròn lớn lập phương trình theo $R$ và tìm $R$ (bán kính là số dương).
+Suy ra đường kính $2R$ và các đại lượng khác của đường tròn lớn (chu vi, diện tích) khi đề hỏi.
+Muốn biết một mặt cắt có đi qua tâm không thì so bán kính của mặt cắt với $R$: bằng $R$ mới có thể là đường tròn lớn, khác $R$ thì mặt phẳng không đi qua tâm.
+
+##CY
+- Đường tròn lớn là mặt cắt lớn nhất; mặt cắt nào cũng có bán kính không vượt quá $R$.
+- Không nhầm đường kính với bán kính: từ $2\pi R=C$ phải chia cả hai vế cho $2\pi$, không chỉ cho $\pi$.
+- Mặt cầu là phần vỏ, hình cầu là phần đặc bên trong; cắt mặt cầu ra đường tròn, cắt hình cầu ra hình tròn.
+
+@vi_du:
+##VD
+Một mặt phẳng đi qua tâm $O$ của một hình cầu cắt hình cầu theo một hình tròn có chu vi $18\pi\ \text{cm}$. Tính bán kính, đường kính của hình cầu và diện tích của hình tròn đó.
+
+Bài giải:
+Mặt phẳng đi qua tâm $O$ nên hình tròn nhận được là hình tròn lớn, có bán kính bằng bán kính $R$ của hình cầu.
+Chu vi hình tròn là $2\pi R=18\pi$.
+Suy ra $R=9\ (\text{cm})$.
+Đường kính của hình cầu là $2R=18\ (\text{cm})$.
+Diện tích hình tròn lớn là $\pi R^2=\pi\cdot9^2=81\pi\ (\text{cm}^2)$.
+Vậy hình cầu có bán kính $9\ \text{cm}$, đường kính $18\ \text{cm}$ và hình tròn đó có diện tích $81\pi\ \text{cm}^2$.
+
+##VD
+Cắt một hình cầu tâm $O$ bởi một mặt phẳng đi qua tâm $O$ ta được một hình tròn có diện tích $169\pi\ \text{cm}^2$.
+a) Tìm bán kính, đường kính của hình cầu và chu vi của đường tròn lớn.
+b) Một mặt phẳng khác cắt mặt cầu theo một đường tròn có chu vi $20\pi\ \text{cm}$. Mặt phẳng đó có đi qua tâm $O$ không? Vì sao?
+
+Bài giải:
+a) Mặt phẳng đi qua tâm nên hình tròn nhận được là hình tròn lớn, có bán kính bằng bán kính $R$ của hình cầu, do đó $\pi R^2=169\pi$.
+Suy ra $R^2=169$.
+Vì $R>0$ nên $R=13\ (\text{cm})$.
+Đường kính của hình cầu là $2R=26\ (\text{cm})$.
+Chu vi đường tròn lớn là $2\pi R=2\pi\cdot13=26\pi\ (\text{cm})$.
+b) Gọi $r$ là bán kính của đường tròn mặt cắt, ta có $2\pi r=20\pi$.
+Suy ra $r=10\ (\text{cm})$.
+Nếu mặt phẳng đi qua tâm $O$ thì mặt cắt là đường tròn lớn, có bán kính $13\ \text{cm}$ và chu vi $26\pi\ \text{cm}$.
+Vì $10\ne13$ (chu vi $20\pi\ne26\pi$) nên đường tròn mặt cắt không phải đường tròn lớn.
+Vậy hình cầu có bán kính $13\ \text{cm}$, đường kính $26\ \text{cm}$, đường tròn lớn có chu vi $26\pi\ \text{cm}$; mặt phẳng ở câu b) không đi qua tâm $O$.
+
+=== NDB03719
+@ly_thuyet:
+##TC
+- Hình cầu bán kính $R$ có diện tích mặt cầu $S=4\pi R^2$ và thể tích $V=\dfrac43\pi R^3$.
+- Nói "diện tích mặt cầu" và "thể tích hình cầu"; mặt cầu chỉ là phần vỏ nên không có thể tích.
+- Đề cho đường kính $d$ thì $R=\dfrac{d}{2}$.
+- Biết $S$ thì $R^2=\dfrac{S}{4\pi}$; biết $V$ thì $R^3=\dfrac{3V}{4\pi}$.
+
+##PP Tính diện tích mặt cầu và thể tích hình cầu
+Xác định bán kính $R$ (đề cho đường kính thì lấy một nửa) và đơn vị độ dài.
+Chọn đúng công thức theo câu hỏi: diện tích mặt cầu $4\pi R^2$ hay thể tích $\dfrac43\pi R^3$.
+Thay số, giữ nguyên $\pi$ tới bước cuối cùng; nếu đề cho $S$ hoặc $V$ để tìm $R$ thì lập phương trình theo $R$ rồi giải ($R^2=k$ hoặc $R^3=k$ với $R>0$).
+Làm tròn theo mức đề yêu cầu và ghi đơn vị đúng ($\text{cm}^2$ hay $\text{cm}^3$).
+
+##CY
+- Diện tích có $R^2$, thể tích có $R^3$; hệ số của diện tích là $4$, của thể tích là $\dfrac43$ — không nhầm lẫn.
+- Bán kính tăng gấp đôi thì diện tích mặt cầu tăng $4$ lần còn thể tích tăng $8$ lần.
+- Không làm tròn $R$ hay $\pi$ giữa chừng.
+
+@vi_du:
+##VD
+Cho một hình cầu có bán kính $9\ \text{cm}$. Tính diện tích mặt cầu và thể tích hình cầu đó (kết quả làm tròn đến hàng đơn vị).
+
+Bài giải:
+Diện tích mặt cầu là $S=4\pi R^2=4\pi\cdot9^2=324\pi\approx1018\ (\text{cm}^2)$.
+Thể tích hình cầu là $V=\dfrac43\pi R^3=\dfrac43\pi\cdot9^3=972\pi\approx3054\ (\text{cm}^3)$.
+Vậy diện tích mặt cầu khoảng $1018\ \text{cm}^2$ và thể tích hình cầu khoảng $3054\ \text{cm}^3$.
+
+##VD
+Một hình cầu có diện tích mặt cầu bằng $144\pi\ \text{cm}^2$. Tìm bán kính và tính thể tích của hình cầu đó (làm tròn đến hàng phần trăm).
+
+Bài giải:
+Gọi $R$ là bán kính của hình cầu ($R>0$).
+Ta có $4\pi R^2=144\pi$.
+Suy ra $R^2=36$.
+Vì $R>0$ nên $R=6\ (\text{cm})$.
+Thể tích hình cầu là $V=\dfrac43\pi R^3=\dfrac43\pi\cdot6^3=288\pi\approx904{,}78\ (\text{cm}^3)$.
+Vậy bán kính bằng $6\ \text{cm}$ và thể tích hình cầu khoảng $904{,}78\ \text{cm}^3$.
+
+=== NDB03720
+@ly_thuyet:
+##TC
+- Hình cầu bán kính $R$: diện tích mặt cầu $S=4\pi R^2$, thể tích $V=\dfrac43\pi R^3$.
+- Nửa hình cầu (bán cầu) có thể tích $\dfrac23\pi R^3$ và diện tích mặt cong $2\pi R^2$ (nửa diện tích mặt cầu); thêm mặt phẳng miệng thì cộng $\pi R^2$.
+- Lượng nước, khí chứa trong vật hình cầu là thể tích; lượng sơn phủ ngoài (trong) là diện tích mặt cầu. Chỉ một phần thể tích (ví dụ $\dfrac35$) thì nhân thể tích với tỉ lệ đó.
+- Đổi đơn vị: $1$ lít $=1\ \text{dm}^3=1000\ \text{cm}^3$; $1\ \text{m}^3=1000$ lít.
+
+##PP Giải bài toán thực tế về hình cầu
+Xác định vật là hình cầu hay một phần của hình cầu; tìm bán kính $R$ (đề cho đường kính thì lấy một nửa).
+Xác định đề hỏi lượng chứa (thể tích) hay lượng phủ (diện tích); nếu chỉ một phần thì nhân tỉ lệ hoặc chia hai cho bán cầu.
+Tính bằng công thức, giữ $\pi$ tới bước cuối, rồi đổi sang đơn vị đề hỏi (lít, $\text{m}^2$, ...).
+Làm tròn theo yêu cầu và kết luận kèm đơn vị.
+
+##CY
+- Đổi $\text{cm}^3$ sang lít phải chia cho $1000$.
+- Bán cầu: dùng một nửa thể tích hình cầu, nhưng nếu đề tính cả mặt phẳng miệng thì phải cộng $\pi R^2$.
+- Bán kính là một nửa đường kính; quên bước này kết quả sai gấp $4$ hoặc $8$ lần.
+
+@vi_du:
+##VD
+Một bể cá có dạng một phần hình cầu, hình cầu đó có đường kính $22\ \text{cm}$. Cần đổ vào bể bao nhiêu lít nước để lượng nước trong bể bằng $\dfrac35$ thể tích hình cầu? (kết quả làm tròn đến hàng phần trăm)
+
+Bài giải:
+Bán kính của hình cầu là $R=22:2=11\ (\text{cm})$.
+Thể tích hình cầu là $V=\dfrac43\pi R^3=\dfrac43\pi\cdot11^3=\dfrac{5324\pi}{3}\ (\text{cm}^3)$.
+Thể tích nước cần đổ là $\dfrac35V=\dfrac35\cdot\dfrac{5324\pi}{3}=\dfrac{5324\pi}{5}\ (\text{cm}^3)$.
+Đổi đơn vị: $1$ lít $=1000\ \text{cm}^3$ nên $\dfrac{5324\pi}{5}\ \text{cm}^3=\dfrac{5324\pi}{5000}$ lít $\approx3{,}35$ lít.
+Vậy cần đổ vào bể khoảng $3{,}35$ lít nước.
+
+##VD
+Một bể nước có dạng nửa hình cầu (bán cầu) với đường kính miệng bể là $2{,}4\ \text{m}$.
+a) Tính số lít nước mà bể chứa được khi đầy (làm tròn đến hàng đơn vị).
+b) Người ta sơn mặt trong của bể (không sơn miệng bể). Tính diện tích cần sơn (làm tròn đến hàng phần trăm).
+
+Bài giải:
+Bán kính của bể là $R=2{,}4:2=1{,}2\ (\text{m})$.
+a) Thể tích bể bằng một nửa thể tích hình cầu: $V=\dfrac12\cdot\dfrac43\pi R^3=\dfrac23\pi\cdot1{,}2^3=1{,}152\pi\ (\text{m}^3)$.
+Đổi đơn vị: $1\ \text{m}^3=1000$ lít nên $V=1152\pi\approx3619$ (lít).
+b) Mặt trong của bể là một nửa mặt cầu nên diện tích cần sơn là $S=\dfrac12\cdot4\pi R^2=2\pi\cdot1{,}2^2=2{,}88\pi\approx9{,}05\ (\text{m}^2)$.
+Vậy bể chứa được khoảng $3619$ lít nước và diện tích cần sơn khoảng $9{,}05\ \text{m}^2$.
+
+=== NDB03721
+@ly_thuyet:
+##TC
+- Công thức: hình trụ $V=\pi R^2h$, $S_{xq}=2\pi Rh$; hình nón $V=\dfrac13\pi R^2h$; hình cầu $V=\dfrac43\pi R^3$, $S=4\pi R^2$.
+- Hình cầu bán kính $R$ nội tiếp hình trụ (tiếp xúc hai đáy và mặt xung quanh) thì hình trụ có bán kính đáy $R$, chiều cao $h=2R$; khi đó $V_{\text{trụ}}=2\pi R^3$ và $V_{\text{cầu}}=\dfrac43\pi R^3=\dfrac23V_{\text{trụ}}$.
+- Vật chìm hoàn toàn trong nước: thể tích nước dâng bằng thể tích vật. $n$ viên bi giống nhau, mỗi viên bán kính $r$, có tổng thể tích $n\cdot\dfrac43\pi r^3$.
+- Nước không tràn khi thể tích các vật không vượt quá thể tích phần còn trống của bình: $V_{\text{vật}}\le V_{\text{trống}}$.
+
+##PP Bài toán kết hợp trụ, nón, cầu
+Đọc đề, tách từng khối (bình trụ, viên bi cầu, khối nón) và ghi riêng bán kính, chiều cao của mỗi khối; cầu tiếp xúc mặt xung quanh và hai đáy của trụ thì trụ có bán kính đáy bằng bán kính cầu, chiều cao bằng đường kính cầu.
+Tính thể tích những khối cần dùng bằng công thức tương ứng, giữ $\pi$ tới cuối.
+Lập quan hệ giữa các thể tích: nước dâng bằng thể tích vật chìm, phần bình còn trống là $\pi R^2$ nhân phần chiều cao còn lại.
+So sánh để trả lời (có tràn hay không, bao nhiêu nước tràn) hoặc lập bất phương trình $n\cdot V_{\text{bi}}\le V_{\text{trống}}$ khi hỏi số viên bi.
+Kết luận đúng câu hỏi, lấy số nguyên phù hợp (hỏi "nhiều nhất" thì lấy phần nguyên, làm tròn xuống).
+
+##CY
+- Hỏi "nhiều nhất bao nhiêu viên" thì lấy số nguyên lớn nhất không vượt quá thương (làm tròn xuống), không làm tròn theo quy tắc thông thường.
+- Hai thể tích cùng dạng $a\pi$ và $b\pi$ thì so sánh trực tiếp $a$ với $b$, không cần thay $\pi$ bằng số.
+- Cầu nội tiếp trụ: chiều cao trụ bằng đường kính cầu ($2R$), không phải bán kính.
+- Mỗi khối có bán kính riêng; thể tích nước dâng tính bằng bán kính đáy của bình, không phải bán kính viên bi.
+
+@vi_du:
+##VD
+Một cốc nước dạng hình trụ có chiều cao $12\ \text{cm}$ và đường kính đáy $8\ \text{cm}$. Giả sử độ dày của cốc nước là không đáng kể (lấy $\pi\approx3{,}14$).
+a) Tính diện tích xung quanh của cốc nước.
+b) Ban đầu, mực nước trong cốc bằng $\dfrac34$ chiều cao của cốc. Bạn Bình thả vào cốc $3$ viên bi sắt đặc có dạng hình cầu với bán kính là $2\ \text{cm}$ và các viên bi này chìm hoàn toàn trong cốc nước. Hỏi nước trong cốc có bị tràn ra ngoài hay không? Vì sao?
+
+Bài giải:
+a) Bán kính đáy của cốc là $R=8:2=4\ (\text{cm})$.
+Diện tích xung quanh của cốc là $S_{xq}=2\pi Rh=2\pi\cdot4\cdot12=96\pi\ (\text{cm}^2)$.
+Suy ra $S_{xq}\approx96\cdot3{,}14=301{,}44\ (\text{cm}^2)$.
+Vậy diện tích xung quanh của cốc nước khoảng $301{,}44\ \text{cm}^2$.
+b) Chiều cao mực nước ban đầu là $\dfrac34\cdot12=9\ (\text{cm})$.
+Chiều cao phần cốc còn trống là $12-9=3\ (\text{cm})$.
+Thể tích phần cốc còn trống là $V_1=\pi R^2\cdot3=\pi\cdot4^2\cdot3=48\pi\ (\text{cm}^3)$.
+Thể tích một viên bi hình cầu bán kính $2\ \text{cm}$ là $\dfrac43\pi\cdot2^3=\dfrac{32}{3}\pi\ (\text{cm}^3)$.
+Thể tích ba viên bi là $V_2=3\cdot\dfrac{32}{3}\pi=32\pi\ (\text{cm}^3)$.
+Vì các viên bi chìm hoàn toàn nên thể tích nước dâng lên bằng $V_2$.
+Ta có $32\pi<48\pi$ nên $V_2<V_1$ (với $\pi\approx3{,}14$ thì $V_2\approx100{,}48$ và $V_1\approx150{,}72$).
+Vậy nước trong cốc không bị tràn ra ngoài vì thể tích ba viên bi nhỏ hơn thể tích phần cốc còn trống.
+
+##VD
+Một hộp đựng bóng dạng hình trụ chứa vừa khít $3$ quả bóng hình cầu cùng bán kính $3\ \text{cm}$ xếp chồng lên nhau: mỗi quả bóng tiếp xúc với mặt xung quanh của hộp, hai quả liền nhau tiếp xúc nhau, quả dưới cùng tiếp xúc với đáy và quả trên cùng tiếp xúc với nắp hộp (bỏ qua độ dày vỏ hộp).
+a) Tính bán kính đáy và chiều cao của hộp.
+b) Tính tỉ số giữa tổng thể tích ba quả bóng và thể tích của hộp.
+c) Đổ nước vào đầy phần còn trống của hộp (sau khi đã xếp đủ ba quả bóng). Tính thể tích nước cần đổ (làm tròn đến hàng phần trăm).
+
+Bài giải:
+a) Mỗi quả bóng tiếp xúc với mặt xung quanh của hộp nên bán kính đáy của hộp bằng bán kính quả bóng: $R=3\ \text{cm}$.
+Ba quả bóng xếp chồng tiếp xúc nhau, quả dưới tiếp xúc đáy, quả trên tiếp xúc nắp nên chiều cao của hộp bằng tổng ba đường kính: $h=3\cdot(2\cdot3)=18\ (\text{cm})$.
+b) Thể tích của hộp là $V_{\text{trụ}}=\pi R^2h=\pi\cdot3^2\cdot18=162\pi\ (\text{cm}^3)$.
+Thể tích một quả bóng là $\dfrac43\pi\cdot3^3=36\pi\ (\text{cm}^3)$.
+Tổng thể tích ba quả bóng là $V_{\text{bóng}}=3\cdot36\pi=108\pi\ (\text{cm}^3)$.
+Tỉ số cần tìm là $\dfrac{V_{\text{bóng}}}{V_{\text{trụ}}}=\dfrac{108\pi}{162\pi}=\dfrac23$.
+c) Thể tích nước cần đổ bằng thể tích phần hộp còn trống: $V_{\text{trụ}}-V_{\text{bóng}}=162\pi-108\pi=54\pi\approx169{,}65\ (\text{cm}^3)$.
+Vậy hộp có bán kính đáy $3\ \text{cm}$, chiều cao $18\ \text{cm}$; tổng thể tích ba quả bóng bằng $\dfrac23$ thể tích hộp và cần đổ khoảng $169{,}65\ \text{cm}^3$ nước.
+
+## GHI CHÚ CHO CEO
+
+**Nguồn của từng ví dụ**
+
+| Dạng | Ví dụ 1 | Ví dụ 2 |
+|---|---|---|
+| NDB03710 | sách kì 2 tr.127 ví dụ (hình chữ nhật 5 × 12 quay quanh AB; thêm ý b) | tự đặt |
+| NDB03711 | sách kì 2 tr.129 ví dụ (R=12, h=5) | sách kì 2 tr.141 bài 11 (TS 10 Đắk Lắk 2026) |
+| NDB03712 | tự đặt | sách kì 2 tr.130 bài tập tương tự 2 |
+| NDB03713 | đề thi B056-02 Bài 4.1 (Ban Mai School 2025-2026) | sách kì 2 tr.142 bài 16 (TS 10 Hà Nội 2026) |
+| NDB03714 | sách kì 2 tr.143 bài 18 (TS 10 Đồng Tháp 2026) | tự đặt (trạm soát thay; khối lập phương, nước tràn, nước còn lại) |
+| NDB03715 | sách kì 2 tr.131 ví dụ (đã sửa lỗi của sách, xem dưới) | tự đặt |
+| NDB03716 | sách kì 2 tr.133 ví dụ (R=9, h=12; đề đổi cách cho) | tự đặt |
+| NDB03717 | đề thi B056-01 Bài 4.1 (THCS Trưng Vương 2024-2025) | sách kì 2 tr.142 bài 14 (TS 10 Quảng Ngãi 2026) |
+| NDB03718 | tự đặt | tự đặt |
+| NDB03719 | sách kì 2 tr.135 ví dụ (R=9) | sách kì 2 tr.136 bài tập tương tự 2 (chỉnh đề: chỉ cho S, hỏi thêm V) |
+| NDB03720 | sách kì 2 tr.139 bài 4 (TS 10 Tuyên Quang 2026) | tự đặt |
+| NDB03721 | đề thi B057-02 Câu IV.1 (THPT chuyên Hà Nội – Amsterdam 2025-2026) | tự đặt (trạm soát thay; cầu nội tiếp trụ, V cầu = ⅔ V trụ) |
+
+**CẦN HÌNH** (đề thường kèm hình nhận biết yếu tố; ví dụ trong ô đã viết tự đủ bằng lời, lời giải nêu rõ cách đọc hình): NDB03710 · NDB03715 · NDB03718. Ba dạng này chưa có đường gắn hình.
+
+**Điểm cần CEO / trưởng khối biết**
+- Sách tr.131 (ví dụ hình nón) viết sai: tam giác ABC vuông tại A quay quanh AB mà bảng ghi R = AB, h = AC; chính "nhớ nhanh" ngay dưới của sách nói cạnh cố định là chiều cao. Ví dụ NDB03715 đã sửa đúng (quay quanh AB thì h = AB = 9, R = AC = 12, đỉnh B).
+- Sách tr.133 cộng hai số đã làm tròn (424 + 254 = 678); giá trị đúng của S_tp = 216π ≈ 679. Ví dụ NDB03716 dùng 679 và dặn trong khung ##CY.
+- Sách tr.130 (30π, 45π) và tr.136 (144π, 288π) in ĐỦ kí hiệu π (đã mở ảnh trang); chỉ bản chữ trích làm rơi π. Ví dụ 2 NDB03719 bỏ dữ kiện V = 288π của sách và hỏi thêm thể tích (đáp số khớp sách: R = 6, V = 288π).
+- Sách tr.139 bài 4 ghi "bể cá có dạng một phần hình cầu có đường kính 22 cm"; ví dụ giữ ý "một phần hình cầu", nói rõ đường kính là của hình cầu (số liệu không đổi).
+- Sách tr.142 bài 14: thêm yêu cầu làm tròn ý a) đến hàng phần trăm (đề gốc không nêu); đáp số ý b) 140 chuyến không đổi.
+- Sách tr.143 bài 18: thêm chữ "chìm hẳn" và yêu cầu làm tròn đến hàng phần trăm (đề gốc không nêu mức làm tròn); đáp số 36π ≈ 113,10.
+- NDB03713: không dùng ba câu đề thi còn lại (B056-04, B056-07, B057-01) vì cùng khuôn với B056-02; chọn bài xô tr.142 làm ví dụ 2 để có ý đổi đơn vị dm³ ↔ lít và số lần múc làm tròn lên, đúng mô tả dạng.
+- NDB03714 (nhóm Hình trụ): trạm soát thay ví dụ 2 (viên bi cầu thả vào ly, sách tr.143 bài 19) bằng khối lập phương thả vào thùng trụ — bi cầu trong cốc trụ là đúng mô tả NDB03721 (nhóm Hình cầu) và dùng thể tích hình cầu là kiến thức bài sau của nhóm Hình trụ; bỏ công thức thể tích viên bi khỏi ##TC.
+- NDB03718: trạm soát bỏ hệ thức r² = R² − d² (mặt phẳng cách tâm một khoảng d) khỏi lý thuyết và ví dụ 2 vì vượt mô tả dạng và chưa chắc có trong SGK KNTT 9; ví dụ 2 thay bằng ý nhận biết mặt cắt có qua tâm hay không từ chu vi.
+- NDB03720 ví dụ 2 (bể bán cầu), NDB03718 (cả hai ví dụ), NDB03714 ví dụ 2 và NDB03721 ví dụ 2 là tự đặt vì sách và đề thi không có bài đúng ý cần.
+- NDB03721: ví dụ 2 cũ (sách tr.141 bài 9, thả nhiều viên bi vào ly) cùng kiểu với ví dụ 1 (bi trong cốc, so thể tích phần trống) nên trạm soát thay bằng bài cầu nội tiếp trụ (ba quả bóng trong hộp, tỉ số ⅔) cho đủ ý của mô tả.
+- NDB03710 ví dụ 1 và NDB03711 ví dụ 1 dùng cùng hình trụ của sách (R = 12, h = 5) nhưng hỏi khác nhau (nhận biết yếu tố / tính diện tích, thể tích) — giữ.
+- Quy ước đã áp: π theo đề (đề cho 3,14 thì ghi "khoảng"; đề không cho thì giữ π tới cuối rồi làm tròn một lần); "không tính nắp và đáy" ⇒ diện tích xung quanh; vỏ ốc quế không đáy ⇒ diện tích xung quanh.

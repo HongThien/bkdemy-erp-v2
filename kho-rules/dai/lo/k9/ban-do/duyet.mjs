@@ -12,7 +12,11 @@ const katex = createRequire('C:/Users/WBPC/Desktop/BKERP/bkdemy-erp-v2/package.j
 const LV = 'C:/Users/WBPC/bk-kho-lam-viec/bdm/k9'
 const DIR = dirname(fileURLToPath(import.meta.url))
 const dang = JSON.parse(readFileSync(join(LV, 'dang.json'), 'utf8'))
-const tepRa = readdirSync(join(LV, 'ra')).filter((f) => /^A\d+\.txt$/.test(f)).sort()
+// 30/11: lượt học kì II —  node …/duyet.mjs H k9-ban-do-moi-hk2-duyet.html  (tiền tố tệp ra + tên trang; chỉ hiện dạng có trong các tệp đó). Không tham số = lượt 14/10 như cũ.
+const TIEN_TO = /^[A-Z]$/.test(process.argv[2] ?? '') ? process.argv[2] : 'A'
+const TEN_RA = process.argv[3] && /^[\w.-]+\.html$/.test(process.argv[3]) ? process.argv[3] : 'k9-ban-do-moi-duyet.html'
+const HK2 = TIEN_TO !== 'A'
+const tepRa = readdirSync(join(LV, 'ra')).filter((f) => new RegExp('^' + TIEN_TO + '\\d+\\.txt$').test(f)).sort()
 const moi = Object.fromEntries(tepRa.flatMap((f) => docTep(readFileSync(join(LV, 'ra', f), 'utf8')).map((k) => [k.id, { ...k, tep: f }])))
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -50,12 +54,13 @@ const xem = canXem.filter((x) => x.text && !/^Không\.?$/i.test(x.text)).map((x)
 // thân: theo cây
 let html = '', cd0 = '', ch0 = '', n0 = ''
 let soLt = 0, soVd = 0
-for (const d of dang) {
+const dangHien = HK2 ? dang.filter((d) => moi[d.d_id]) : dang
+for (const d of dangHien) {
   if (d.cd_id !== cd0) { cd0 = d.cd_id; ch0 = ''; html += `<h2>${esc(d.cd_ten)}</h2>` }
   if (d.ch_id !== ch0) { ch0 = d.ch_id; n0 = ''; html += `<h3 class="chd">${esc(d.ch_ten)}</h3>` }
   if (d.n_id !== n0) { n0 = d.n_id; html += `<h4 class="nhom">Nhóm: ${esc(d.n_ten)} <span class="ma">${d.n_id}</span></h4>` }
   const m = moi[d.d_id]
-  const ltCo = d.d_lt.trim()
+  const ltCo = m?.lt ? '' : d.d_lt.trim() // dang.json có thể dựng lại sau khi ghi ⇒ lý thuyết của chính lượt này không tính là "đã có từ trước"
   if (m?.lt) soLt++
   if (m?.vd) soVd += (m.vd.match(/^##VD/gm) || []).length
   html += `<article class="dang" id="${d.d_id}"><header><h5>${esc(d.d_ten)}</h5><span class="ma">${d.d_id}</span></header>
@@ -93,14 +98,16 @@ details summary{cursor:pointer;color:var(--mo)}
 math{font-size:1.06em}
 </style>
 <main>
-<h1>Bản đồ mới khối 9 — lý thuyết và ví dụ</h1>
-<p class="dan">Mỗi dạng có mô tả: <strong>${soLt}</strong> lý thuyết mới soạn (dạng đã có lý thuyết thì giữ nguyên), <strong>${soVd}</strong> ví dụ có lời giải. Soạn từ lý thuyết bản đồ cũ, câu trong kho và các quyển sách khối 9 chị gửi; một trạm soát độc lập kiểm toán từng dòng bằng máy. Ba dạng chưa có mô tả (NDB00512, NDB00513, NDB00514) không làm. Khung xám đầu thẻ là mô tả chị viết, để đối chiếu.</p>
-<nav><a href="#xem">Cần chị xem</a>${[...new Set(dang.map((d) => d.cd_ten))].map((t, i) => `<a href="#cd${i}">${esc(t)}</a>`).join('')}</nav>
+<h1>Bản đồ mới khối 9 — lý thuyết và ví dụ${HK2 ? ' (học kì II)' : ''}</h1>
+${HK2
+    ? `<p class="dan"><strong>${dangHien.length}</strong> dạng học kì II: <strong>${soLt}</strong> lý thuyết và <strong>${soVd}</strong> ví dụ có lời giải, đã ghi vào bản đồ 30/11 (chỉ ô đang trống). Ví dụ ưu tiên lấy từ đề giữa kì II Hà Nội đã giải, rồi tới sách dạy thêm kì 2; bảng nguồn từng ví dụ nằm ở mục "Cần xem". Một trạm soát độc lập giải lại mọi ví dụ bằng máy. Ô ví dụ chưa gắn được hình — các dạng cần hình ghi ở mục "Cần xem". Khung xám đầu thẻ là mô tả dạng, để đối chiếu.</p>`
+    : `<p class="dan">Mỗi dạng có mô tả: <strong>${soLt}</strong> lý thuyết mới soạn (dạng đã có lý thuyết thì giữ nguyên), <strong>${soVd}</strong> ví dụ có lời giải. Soạn từ lý thuyết bản đồ cũ, câu trong kho và các quyển sách khối 9 chị gửi; một trạm soát độc lập kiểm toán từng dòng bằng máy. Ba dạng chưa có mô tả (NDB00512, NDB00513, NDB00514) không làm. Khung xám đầu thẻ là mô tả chị viết, để đối chiếu.</p>`}
+<nav><a href="#xem">Cần chị xem</a>${[...new Set(dangHien.map((d) => d.cd_ten))].map((t, i) => `<a href="#cd${i}">${esc(t)}</a>`).join('')}</nav>
 <h2 id="xem">Cần chị xem</h2>
 ${xem || '<p class="dan">Không có.</p>'}
 ${html.replace(/<h2>/g, (() => { let i = 0; return () => `<h2 id="cd${i++}">` })())}
 </main>
 `
-const ra = join(DIR, '..', '..', '..', 'k9-ban-do-moi-duyet.html')
+const ra = join(DIR, '..', '..', '..', TEN_RA)
 writeFileSync(ra, page)
-console.log(`${dang.length} dạng · lý thuyết mới ${soLt} · ví dụ ${soVd} · ${(page.length / 1024).toFixed(0)} KB → ${ra}`)
+console.log(`${dangHien.length} dạng · lý thuyết mới ${soLt} · ví dụ ${soVd} · ${(page.length / 1024).toFixed(0)} KB → ${ra}`)

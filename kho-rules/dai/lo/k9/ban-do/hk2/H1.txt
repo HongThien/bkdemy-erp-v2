@@ -1,0 +1,487 @@
+=== NDB03670
+@ly_thuyet:
+##TC
+- Hàm số $y=ax^2$ ($a\ne0$) xác định với mọi số thực $x$; mỗi giá trị của $x$ cho đúng một giá trị $y=a\cdot x^2$.
+- Tính $y$ khi biết $x$: thay $x$ vào công thức, tính bình phương trước rồi nhân với $a$. Hai giá trị $x$ đối nhau cho cùng một giá trị $y$ vì $(-x)^2=x^2$.
+- Tìm $x$ khi biết $y$: giải phương trình $ax^2=y$, tức $x^2=\dfrac{y}{a}$. Nếu $\dfrac{y}{a}>0$ thì có hai giá trị $x=\sqrt{\dfrac{y}{a}}$ và $x=-\sqrt{\dfrac{y}{a}}$; nếu $y=0$ thì chỉ có $x=0$; nếu $\dfrac{y}{a}<0$ thì không có giá trị $x$ nào.
+- Bảng giá trị của hàm số là bảng hai hàng, hàng trên ghi các giá trị của $x$, hàng dưới ghi giá trị $y$ tương ứng.
+
+##PP Tính giá trị và hoàn thành bảng giá trị của hàm số $y=ax^2$
+Xác định hệ số $a$ từ công thức của hàm số
+Với ô đã cho $x$: thay $x$ vào công thức, tính $x^2$ trước (số âm đặt trong ngoặc) rồi nhân với $a$
+Với ô đã cho $y$: lập phương trình $ax^2=y$, đưa về $x^2=\dfrac{y}{a}$ rồi lấy đủ cả hai giá trị $x$ đối nhau (nếu có)
+Đối chiếu với điều kiện của đề (ví dụ $x>0$) để chọn giá trị phù hợp, rồi điền vào bảng
+
+##CY
+Lỗi hay gặp: viết $-3^2=9$ (đúng là $(-3)^2=9$, còn $-3^2=-9$), hoặc nhân $a$ với $x$ rồi mới bình phương. Khi tìm $x$ từ $y$ đừng bỏ sót giá trị âm.
+
+@vi_du:
+##VD
+Cho hàm số $y=-2x^2$.
+a) Tính giá trị của hàm số tại $x=3$ và tại $x=-\dfrac{1}{2}$.
+b) Tìm $x$ để hàm số nhận giá trị $y=-8$.
+
+Bài giải:
+a) Với $x=3$ ta có $y=-2\cdot3^2=-2\cdot9=-18$.
+Với $x=-\dfrac{1}{2}$ ta có $y=-2\cdot\left(-\dfrac{1}{2}\right)^2=-2\cdot\dfrac{1}{4}=-\dfrac{1}{2}$.
+b) Thay $y=-8$ vào công thức, ta được $-2x^2=-8$.
+Suy ra $x^2=4$.
+Do đó $x=2$ hoặc $x=-2$.
+Vậy $y=-18$ khi $x=3$; $y=-\dfrac{1}{2}$ khi $x=-\dfrac{1}{2}$; hàm số nhận giá trị $-8$ khi $x=2$ hoặc $x=-2$.
+
+##VD
+Cho hàm số $y=\dfrac{1}{3}x^2$. Hoàn thành bảng giá trị sau, biết $m$ và $n$ là hai số dương:
+$\begin{array}{|c|c|c|c|c|c|}\hline x & -6 & -3 & 0 & m & n \\ \hline y & ? & ? & ? & 12 & 27 \\ \hline\end{array}$
+
+Bài giải:
+Với $x=-6$ ta có $y=\dfrac{1}{3}\cdot(-6)^2=\dfrac{1}{3}\cdot36=12$.
+Với $x=-3$ ta có $y=\dfrac{1}{3}\cdot(-3)^2=\dfrac{1}{3}\cdot9=3$.
+Với $x=0$ ta có $y=\dfrac{1}{3}\cdot0^2=0$.
+Với $y=12$ ta có $\dfrac{1}{3}m^2=12$, suy ra $m^2=36$.
+Vì $m>0$ nên $m=6$.
+Với $y=27$ ta có $\dfrac{1}{3}n^2=27$, suy ra $n^2=81$.
+Vì $n>0$ nên $n=9$.
+Vậy bảng giá trị hoàn chỉnh là $\begin{array}{|c|c|c|c|c|c|}\hline x & -6 & -3 & 0 & 6 & 9 \\ \hline y & 12 & 3 & 0 & 12 & 27 \\ \hline\end{array}$
+
+=== NDB03671
+@ly_thuyet:
+##TC
+- Điểm $A(x_0;y_0)$ thuộc đồ thị hàm số $y=ax^2$ khi và chỉ khi toạ độ của nó nghiệm đúng công thức, tức là $y_0=a\cdot x_0^2$.
+- Biết một điểm $A(x_0;y_0)$ của đồ thị với $x_0\ne0$ thì $a=\dfrac{y_0}{x_0^2}$; điểm có $x_0=0$ thì $y_0=0$ với mọi $a$ nên không xác định được $a$.
+- Hệ số $a$ của hàm số $y=ax^2$ phải khác $0$. Với hàm số $y=(m-3)x^2$ thì $a=m-3$, nên điều kiện của hàm số là $m\ne3$.
+
+##PP Xác định hệ số $a$ (hoặc tham số $m$) khi biết điểm thuộc đồ thị
+Viết điều kiện để hệ số của $x^2$ khác $0$ (nếu hệ số chứa tham số $m$)
+Vì điểm thuộc đồ thị nên thay hoành độ và tung độ của điểm vào công thức, được một phương trình ẩn $a$ (hoặc ẩn $m$)
+Giải phương trình đó để tìm $a$ (hoặc $m$), đối chiếu với điều kiện hệ số khác $0$
+Viết công thức cụ thể của hàm số rồi kết luận (có thể thử lại bằng cách thay toạ độ điểm đã cho)
+
+##CY
+Phải bình phương hoành độ trước khi nhân, nhất là khi hoành độ âm: $a\cdot(-3)^2=9a$ chứ không phải $-9a$. Với hệ số chứa $m$, tìm được $m$ rồi vẫn phải kiểm tra hệ số của $x^2$ khác $0$.
+
+@vi_du:
+##VD
+Biết đồ thị $(P)$ của hàm số $y=ax^2$ đi qua điểm $K(-3;18)$. Tìm $a$ và cho biết $(P)$ có đi qua điểm $H(2;8)$ hay không.
+
+Bài giải:
+Vì $(P)$ đi qua $K(-3;18)$ nên thay $x=-3$, $y=18$ vào $y=ax^2$, ta được $18=a\cdot(-3)^2$.
+Suy ra $18=9a$.
+Do đó $a=2$ (thoả mãn $a\ne0$).
+Khi đó $(P)$ có công thức $y=2x^2$.
+Thay $x=2$ vào, ta được $y=2\cdot2^2=8$, đúng bằng tung độ của $H$.
+Vậy $a=2$ và $(P)$ đi qua điểm $H(2;8)$.
+
+##VD
+Cho hàm số $y=(2m-5)x^2$ ($m$ là tham số, $m\ne\dfrac{5}{2}$) có đồ thị $(P)$. Biết $(P)$ đi qua điểm $A(3;-18)$.
+a) Tìm $m$.
+b) Với $m$ tìm được, điểm $B(-1;-2)$ có thuộc $(P)$ hay không?
+
+Bài giải:
+a) Vì $(P)$ đi qua $A(3;-18)$ nên thay $x=3$, $y=-18$ vào công thức, ta được $-18=(2m-5)\cdot3^2$.
+Suy ra $-18=9(2m-5)$.
+Do đó $2m-5=-2$.
+Suy ra $2m=3$, nên $m=\dfrac{3}{2}$ (thoả mãn $m\ne\dfrac{5}{2}$).
+b) Với $m=\dfrac{3}{2}$ ta có $2m-5=-2$ nên $(P)$ có công thức $y=-2x^2$.
+Thay $x=-1$ vào, ta được $y=-2\cdot(-1)^2=-2$, đúng bằng tung độ của $B$.
+Vậy $m=\dfrac{3}{2}$ và điểm $B(-1;-2)$ thuộc $(P)$.
+
+=== NDB03672
+@ly_thuyet:
+##TC
+- Điểm thuộc parabol $(P)$: $y=ax^2$ có hoành độ $x_0$ thì tung độ là $y_0=a\cdot x_0^2$ (luôn tính được, chỉ có một điểm).
+- Điểm thuộc $(P)$ có tung độ $y_0$ thì hoành độ thoả mãn $x^2=\dfrac{y_0}{a}$: nếu $\dfrac{y_0}{a}>0$ có hai điểm $\left(\sqrt{\dfrac{y_0}{a}};y_0\right)$ và $\left(-\sqrt{\dfrac{y_0}{a}};y_0\right)$ đối xứng nhau qua trục $Oy$; nếu $y_0=0$ chỉ có gốc $O$; nếu $\dfrac{y_0}{a}<0$ không có điểm nào.
+- Kiểm tra điểm $M(x_M;y_M)$ có thuộc $(P)$ không: thay $x_M$ vào công thức rồi so sánh với $y_M$; bằng nhau thì thuộc, khác nhau thì không thuộc.
+
+##PP Tìm điểm thuộc parabol và kiểm tra điểm có thuộc parabol
+Xác định hệ số $a$ của $(P)$ từ công thức
+Đề cho hoành độ: thay vào $y=ax^2$ để được tung độ, viết toạ độ điểm
+Đề cho tung độ: giải $ax^2=y_0$, lấy đủ hai hoành độ đối nhau (nếu có) và viết toạ độ từng điểm
+Đề cho một điều kiện liên hệ giữa $x$ và $y$: thay $y=ax^2$ vào điều kiện, giải phương trình ẩn $x$ rồi tính tung độ
+Kiểm tra điểm có thuộc $(P)$ thì tính $ax_M^2$ và so với $y_M$, rồi kết luận
+
+##CY
+Khi đề cho tung độ, đừng chỉ lấy một điểm: có hai điểm đối xứng qua $Oy$ (trừ gốc $O$). Khi giải $2x^2=3x$ không được chia hai vế cho $x$ vì làm mất nghiệm $x=0$.
+
+@vi_du:
+##VD
+Cho parabol $(P)$: $y=-\dfrac{1}{4}x^2$.
+a) Tìm điểm thuộc $(P)$ có hoành độ bằng $4$ và các điểm thuộc $(P)$ có tung độ bằng $-9$.
+b) Trong hai điểm $A(2;-1)$ và $B(-3;-2)$, điểm nào thuộc $(P)$?
+
+Bài giải:
+a) Với $x=4$ ta có $y=-\dfrac{1}{4}\cdot4^2=-4$, nên điểm cần tìm là $(4;-4)$.
+Với $y=-9$ ta có $-\dfrac{1}{4}x^2=-9$.
+Suy ra $x^2=36$.
+Do đó $x=6$ hoặc $x=-6$, nên có hai điểm $(6;-9)$ và $(-6;-9)$ (hai điểm này đối xứng nhau qua $Oy$).
+b) Thay $x=2$ vào công thức, ta được $y=-\dfrac{1}{4}\cdot2^2=-1$, bằng tung độ của $A$ nên $A$ thuộc $(P)$.
+Thay $x=-3$ vào công thức, ta được $y=-\dfrac{1}{4}\cdot(-3)^2=-\dfrac{9}{4}$, khác tung độ $-2$ của $B$ nên $B$ không thuộc $(P)$.
+Vậy điểm có hoành độ $4$ là $(4;-4)$, các điểm có tung độ $-9$ là $(6;-9)$ và $(-6;-9)$; điểm $A$ thuộc $(P)$, điểm $B$ không thuộc $(P)$.
+
+##VD
+Cho parabol $(P)$: $y=2x^2$. Tìm các điểm thuộc $(P)$ có tung độ bằng ba lần hoành độ.
+
+Bài giải:
+Gọi $M(x;y)$ là điểm thuộc $(P)$ có $y=3x$.
+Vì $M$ thuộc $(P)$ nên $y=2x^2$, do đó $2x^2=3x$.
+Suy ra $2x^2-3x=0$.
+Phân tích: $x(2x-3)=0$.
+Suy ra $x=0$ hoặc $2x-3=0$, tức là $x=0$ hoặc $x=\dfrac{3}{2}$.
+Với $x=0$ ta có $y=0$.
+Với $x=\dfrac{3}{2}$ ta có $y=2\cdot\left(\dfrac{3}{2}\right)^2=\dfrac{9}{2}$ (và $3\cdot\dfrac{3}{2}=\dfrac{9}{2}$, đúng).
+Vậy có hai điểm cần tìm là $(0;0)$ và $\left(\dfrac{3}{2};\dfrac{9}{2}\right)$.
+
+=== NDB03673
+@ly_thuyet:
+##TC
+- Nhiều đại lượng trong thực tế tỉ lệ với bình phương của đại lượng khác nên có công thức dạng $y=ax^2$: quãng đường vật rơi tự do $s=\dfrac{1}{2}gt^2$ (gần đúng $s\approx4{,}9t^2$ hoặc $s=5t^2$ nếu đề cho), diện tích hình tròn $S=\pi r^2$, động năng $E=\dfrac{1}{2}mv^2$.
+- Biến trong bài thực tế có điều kiện theo ý nghĩa: thời gian $t\ge0$, bán kính $r>0$, độ dài $>0$. Giải phương trình $x^2=k$ ($k>0$) được hai nghiệm đối nhau thì chỉ nhận nghiệm thoả điều kiện ấy.
+- Nếu đề chưa cho hệ số $a$: dùng một cặp giá trị đã biết ($x_0$, $y_0$) để tìm $a=\dfrac{y_0}{x_0^2}$, rồi mới tính đại lượng khác.
+- Đại lượng đề hỏi có thể là hiệu giữa số cho trước và $y$ (ví dụ độ cao còn lại bằng độ cao ban đầu trừ quãng đường đã rơi): đọc kĩ $y$ là đại lượng nào.
+
+##PP Giải bài toán thực tế mô hình $y=ax^2$
+Xác định đại lượng nào là $x$, đại lượng nào là $y$ và công thức $y=ax^2$ (nếu chưa biết $a$ thì tìm $a$ từ một cặp giá trị đã cho)
+Đổi các dữ kiện đề hỏi thành giá trị của $x$ hoặc $y$: ví dụ vật chạm đất khi quãng đường rơi bằng độ cao ban đầu
+Thay vào công thức: tính $y$ trực tiếp, hoặc lập phương trình $ax^2=y$ rồi giải
+Chọn nghiệm phù hợp điều kiện của bài (thời gian, độ dài không âm) và kiểm tra lại
+Trả lời bằng câu văn đủ mọi đại lượng đề hỏi, kèm đơn vị
+
+##CY
+Đọc đúng $y$ là gì: quãng đường vật đã rơi không phải là độ cao còn lại của vật. Nghiệm âm của $t^2=k$ phải bị loại vì thời gian không âm; quên đơn vị là lỗi mất điểm.
+
+@vi_du:
+##VD
+Từ một toà nhà cao $180\ \text{m}$, người ta thả rơi tự do một vật (bỏ qua sức cản không khí). Quãng đường vật rơi được sau $t$ giây được tính theo công thức $S=5t^2$. Kể từ lúc bắt đầu thả, sau bao lâu vật đó rơi xuống mặt đất?
+
+Bài giải:
+Khi vật chạm đất thì quãng đường rơi bằng chiều cao toà nhà, nên $S=180\ \text{m}$.
+Thay $S=180$ vào công thức $S=5t^2$, ta được $180=5t^2$.
+Suy ra $t^2=36$.
+Do đó $t=6$ hoặc $t=-6$.
+Vì thời gian $t>0$ nên $t=6$.
+Vậy kể từ lúc bắt đầu thả, sau $6$ giây thì vật rơi xuống mặt đất.
+
+##VD
+Lực $F$ (N) của gió khi thổi vuông góc vào cánh buồm tỉ lệ thuận với bình phương vận tốc $v$ (m/s) của gió, tức là $F=a\cdot v^2$ ($a$ là hằng số). Biết rằng khi vận tốc gió bằng $3\ \text{m/s}$ thì lực tác động lên cánh buồm của một con thuyền bằng $270\ \text{N}$.
+a) Tính hằng số $a$.
+b) Biết rằng cánh buồm chỉ có thể chịu được một áp lực tối đa là $12000\ \text{N}$, hỏi con thuyền có thể đi được trong gió bão với vận tốc gió $100\ \text{km/h}$ hay không?
+
+Bài giải:
+a) Thay $v=3$, $F=270$ vào công thức $F=a\cdot v^2$, ta được $270=a\cdot3^2$.
+Suy ra $270=9a$.
+Do đó $a=30$.
+b) Với $a=30$ ta có $F=30v^2$.
+Cánh buồm chịu được lực tối đa khi $F=12000$, ta có $30v^2=12000$.
+Suy ra $v^2=400$.
+Do đó $v=20$ hoặc $v=-20$.
+Vì vận tốc $v>0$ nên $v=20$.
+Do đó cánh buồm chỉ chịu được gió có vận tốc tối đa là $20\ \text{m/s}$.
+Đổi $20\ \text{m/s}=20\cdot3{,}6\ \text{km/h}=72\ \text{km/h}$.
+Vì $100>72$ nên gió bão $100\ \text{km/h}$ tạo lực lớn hơn $12000\ \text{N}$ (vận tốc lớn hơn thì $v^2$ lớn hơn, nên $F=30v^2$ lớn hơn).
+Vậy hằng số $a=30$ và con thuyền không thể đi được trong gió bão với vận tốc $100\ \text{km/h}$.
+
+=== NDB03674
+@ly_thuyet:
+##TC
+- Đồ thị hàm số $y=ax^2$ ($a\ne0$) là một đường cong gọi là parabol, có đỉnh là gốc toạ độ $O$ và nhận trục $Oy$ làm trục đối xứng.
+- Nếu $a>0$ thì parabol nằm phía trên trục $Ox$, bề lõm quay lên, $O$ là điểm thấp nhất. Nếu $a<0$ thì parabol nằm phía dưới trục $Ox$, bề lõm quay xuống, $O$ là điểm cao nhất.
+- Hai điểm $(x;y)$ và $(-x;y)$ cùng thuộc parabol và đối xứng nhau qua $Oy$.
+- Bảng giá trị để vẽ gồm ít nhất năm điểm: gốc $O$ và hai cặp điểm có hoành độ đối nhau.
+
+##PP Vẽ đồ thị hàm số $y=ax^2$
+Xét dấu của $a$ để biết bề lõm quay lên hay quay xuống
+Chọn năm giá trị $x$ đối nhau qua $0$ sao cho $y$ là số đẹp, lập bảng giá trị gồm $O$ và hai cặp điểm đối xứng
+Vẽ hệ trục toạ độ $Oxy$ với đơn vị phù hợp, biểu diễn các điểm tìm được
+Nối các điểm bằng một đường cong trơn đi qua $O$, đối xứng qua $Oy$ (không nối bằng các đoạn thẳng), ghi tên $(P)$ lên đồ thị
+
+##CY
+Đường cong phải trơn và chạm trục $Ox$ tại đúng một điểm $O$ (không cắt xuống dưới nếu $a>0$). Chọn $x$ sao cho $y$ là số nguyên hoặc dễ biểu diễn, ví dụ với $y=\dfrac{1}{2}x^2$ nên chọn $x$ chẵn.
+
+@vi_du:
+##VD
+Vẽ đồ thị hàm số $y=\dfrac{1}{2}x^2$.
+
+Bài giải:
+Hàm số $y=\dfrac{1}{2}x^2$ có $a=\dfrac{1}{2}>0$ nên đồ thị là parabol có bề lõm quay lên, đỉnh là gốc toạ độ $O$ và nhận trục $Oy$ làm trục đối xứng.
+Ta lập bảng giá trị: $\begin{array}{|c|c|c|c|c|c|}\hline x & -4 & -2 & 0 & 2 & 4 \\ \hline y & 8 & 2 & 0 & 2 & 8 \\ \hline\end{array}$
+Trên mặt phẳng toạ độ $Oxy$ (chọn một ô lưới làm một đơn vị), biểu diễn năm điểm $(-4;8)$, $(-2;2)$, $(0;0)$, $(2;2)$, $(4;8)$.
+Nối các điểm bằng một đường cong trơn, đối xứng qua trục $Oy$ và đi qua gốc toạ độ, ta được đồ thị parabol cần vẽ.
+Vậy đồ thị của hàm số $y=\dfrac{1}{2}x^2$ là parabol đi qua năm điểm trên, có bề lõm quay lên và nhận trục $Oy$ làm trục đối xứng.
+
+##VD
+Cho parabol $(P)$: $y=-\dfrac{1}{4}x^2$.
+a) Vẽ $(P)$.
+b) Dựa vào công thức, tìm tung độ của điểm thuộc $(P)$ có hoành độ bằng $-6$.
+
+Bài giải:
+a) Vì $a=-\dfrac{1}{4}<0$ nên $(P)$ là parabol có bề lõm quay xuống, đỉnh $O$, nhận $Oy$ làm trục đối xứng.
+Ta lập bảng giá trị: $\begin{array}{|c|c|c|c|c|c|}\hline x & -4 & -2 & 0 & 2 & 4 \\ \hline y & -4 & -1 & 0 & -1 & -4 \\ \hline\end{array}$
+Biểu diễn các điểm $(-4;-4)$, $(-2;-1)$, $(0;0)$, $(2;-1)$, $(4;-4)$ trên mặt phẳng toạ độ $Oxy$.
+Nối các điểm bằng một đường cong trơn nằm phía dưới trục $Ox$, đi qua $O$ và đối xứng qua $Oy$, ta được $(P)$.
+b) Thay $x=-6$ vào công thức, ta được $y=-\dfrac{1}{4}\cdot(-6)^2=-\dfrac{1}{4}\cdot36=-9$.
+Vậy $(P)$ là parabol đi qua năm điểm ở bảng trên, bề lõm quay xuống; điểm thuộc $(P)$ có hoành độ $-6$ có tung độ bằng $-9$.
+
+=== NDB03675
+@ly_thuyet:
+##TC
+- Đồ thị $y=ax^2$ ($a\ne0$) có đỉnh là gốc $O(0;0)$ và nhận trục $Oy$ làm trục đối xứng.
+- Nếu $a>0$: đồ thị nằm phía trên trục $Ox$, bề lõm quay lên, $O$ là điểm thấp nhất ($y\ge0$ với mọi $x$).
+- Nếu $a<0$: đồ thị nằm phía dưới trục $Ox$, bề lõm quay xuống, $O$ là điểm cao nhất ($y\le0$ với mọi $x$).
+- Hai điểm $(x_0;y_0)$ và $(-x_0;y_0)$ của đồ thị đối xứng nhau qua trục $Oy$.
+- Với cùng một hoành độ $x\ne0$, điểm của parabol cách trục $Ox$ một khoảng $|a|\cdot x^2$. Vì vậy $|a|$ càng lớn thì parabol càng "hẹp" (hai nhánh càng gần trục $Oy$), $|a|$ càng nhỏ thì càng "rộng".
+- Hai parabol $y=ax^2$ và $y=-ax^2$ đối xứng nhau qua trục $Ox$.
+
+##PP Nhận biết tính chất và vị trí của đồ thị $y=ax^2$
+Xác định dấu của $a$ để biết đồ thị nằm trên hay dưới trục $Ox$ và bề lõm quay lên hay xuống
+Nêu đỉnh $O$ (điểm cao nhất hay thấp nhất) và trục đối xứng $Oy$
+Khi so sánh nhiều parabol: so sánh $|a|$ để biết parabol nào hẹp hơn, và nhận ra các cặp có hệ số đối nhau là đối xứng qua $Ox$
+
+##CY
+Đỉnh luôn là $O$ chứ không phải điểm nào khác; $y=-2x^2$ "hẹp" hơn $y=x^2$ vì $|-2|>|1|$, không so sánh bằng $a$ (số âm) mà so $|a|$.
+
+@vi_du:
+##VD
+Cho hàm số $y=-3x^2$ có đồ thị $(P)$. Hãy cho biết:
+a) $(P)$ nằm phía trên hay phía dưới trục $Ox$, bề lõm quay về hướng nào.
+b) Toạ độ đỉnh và phương trình trục đối xứng của $(P)$, điểm đó là điểm cao nhất hay thấp nhất.
+c) Hai điểm của $(P)$ có hoành độ $2$ và $-2$ nằm như thế nào đối với nhau?
+
+Bài giải:
+a) Vì $a=-3<0$ nên $(P)$ nằm phía dưới trục $Ox$ và có bề lõm quay xuống.
+b) Đỉnh của $(P)$ là gốc toạ độ $O(0;0)$ và trục đối xứng là trục $Oy$ (đường thẳng $x=0$).
+Vì $y=-3x^2\le0$ với mọi $x$ và $y=0$ chỉ khi $x=0$ nên $O$ là điểm cao nhất của $(P)$.
+c) Với $x=2$ ta có $y=-3\cdot2^2=-12$; với $x=-2$ ta có $y=-3\cdot(-2)^2=-12$.
+Hai điểm $(2;-12)$ và $(-2;-12)$ có cùng tung độ, hoành độ đối nhau nên đối xứng nhau qua trục $Oy$.
+Vậy $(P)$ nằm phía dưới $Ox$, bề lõm quay xuống, đỉnh $O(0;0)$ là điểm cao nhất, trục đối xứng là $Oy$; hai điểm $(2;-12)$ và $(-2;-12)$ đối xứng nhau qua $Oy$.
+
+##VD
+Cho bốn parabol $(P_1)$: $y=2x^2$; $(P_2)$: $y=-\dfrac{1}{2}x^2$; $(P_3)$: $y=x^2$; $(P_4)$: $y=-2x^2$.
+a) Parabol nào nằm phía trên trục $Ox$?
+b) Hai parabol nào đối xứng với nhau qua trục $Ox$?
+c) Parabol nào "hẹp" nhất, parabol nào "rộng" nhất?
+
+Bài giải:
+a) Parabol nằm phía trên trục $Ox$ khi $a>0$, đó là $(P_1)$ có $a=2$ và $(P_3)$ có $a=1$.
+b) Hai parabol có hệ số $a$ đối nhau thì đối xứng qua $Ox$; ở đây $a=2$ và $a=-2$ nên $(P_1)$ và $(P_4)$ đối xứng nhau qua $Ox$.
+c) Ta so sánh $|a|$ của bốn parabol: $2$; $\dfrac{1}{2}$; $1$; $2$.
+Tại cùng hoành độ $x=1$, các điểm của bốn parabol cách trục $Ox$ lần lượt $2$; $\dfrac{1}{2}$; $1$; $2$ đơn vị, nên $|a|$ càng lớn thì parabol càng gần trục $Oy$, tức càng hẹp.
+Vậy $(P_1)$ và $(P_4)$ là hai parabol hẹp nhất (cùng $|a|=2$), $(P_2)$ là parabol rộng nhất ($|a|=\dfrac{1}{2}$).
+
+=== NDB03676
+@ly_thuyet:
+##TC
+- Điểm nằm trên parabol $(P)$: $y=ax^2$ có toạ độ $(x_0;y_0)$ thì $y_0=a\cdot x_0^2$, nên $a=\dfrac{y_0}{x_0^2}$ với $x_0\ne0$.
+- Cách đọc toạ độ điểm trên lưới ô vuông (một ô là một đơn vị): hoành độ là số ô tính từ trục $Oy$ (phải dương, trái âm), tung độ là số ô tính từ trục $Ox$ (lên trên dương, xuống dưới âm). Chọn điểm có toạ độ nguyên, nằm đúng giao điểm của các đường lưới.
+- Từ hình ta đọc được dấu của $a$: parabol bề lõm quay lên thì $a>0$, quay xuống thì $a<0$.
+- Sau khi tìm $a$, mọi điểm khác của $(P)$ được tính bằng công thức: cho hoành độ tìm tung độ, cho tung độ tìm hoành độ.
+
+##PP Đọc đồ thị parabol để tìm $a$ và các điểm thuộc đồ thị
+Quan sát bề lõm để biết dấu của $a$, chọn một điểm có toạ độ nguyên nằm trên đồ thị (không phải gốc $O$) và đọc toạ độ của nó trên lưới
+Thay toạ độ điểm vừa đọc vào $y=ax^2$ để tìm $a$, đối chiếu với dấu đã nhận ra
+Viết công thức $y=ax^2$ của parabol
+Tìm điểm theo yêu cầu: cho hoành độ thì thay để tính tung độ, cho tung độ thì giải $ax^2=y_0$ (lấy đủ hai hoành độ đối nhau)
+
+##CY
+Chỉ đọc điểm có toạ độ nguyên rõ ràng; đếm ô cẩn thận, nhất là dấu của tung độ. Không dùng gốc $O$ để tìm $a$ vì $O$ thuộc mọi parabol dạng $y=ax^2$.
+
+@vi_du:
+##VD
+Parabol $(P)$: $y=ax^2$ được vẽ trên lưới ô vuông (một ô là một đơn vị), có bề lõm quay xuống. Quan sát hình thấy $(P)$ đi qua điểm $A$ nằm bên phải trục $Oy$ hai ô và nằm dưới trục $Ox$ tám ô.
+a) Tìm $a$.
+b) Tìm điểm thuộc $(P)$ có hoành độ bằng $-3$ và các điểm thuộc $(P)$ có tung độ bằng $-32$.
+
+Bài giải:
+a) Đọc toạ độ điểm $A$ trên lưới: hoành độ $2$, tung độ $-8$, tức $A(2;-8)$.
+Vì $A$ thuộc $(P)$ nên thay $x=2$, $y=-8$ vào $y=ax^2$, ta được $-8=a\cdot2^2$.
+Suy ra $-8=4a$, do đó $a=-2$ (đúng với bề lõm quay xuống).
+Khi đó $(P)$ có công thức $y=-2x^2$.
+b) Với $x=-3$ ta có $y=-2\cdot(-3)^2=-18$, nên điểm cần tìm là $(-3;-18)$.
+Với $y=-32$ ta có $-2x^2=-32$.
+Suy ra $x^2=16$.
+Do đó $x=4$ hoặc $x=-4$, nên có hai điểm $(4;-32)$ và $(-4;-32)$.
+Vậy $a=-2$; điểm có hoành độ $-3$ là $(-3;-18)$; các điểm có tung độ $-32$ là $(4;-32)$ và $(-4;-32)$.
+
+##VD
+Parabol $(P)$: $y=ax^2$ được vẽ trên lưới ô vuông (một ô là một đơn vị), có bề lõm quay lên. Quan sát hình thấy $(P)$ đi qua điểm $B$ nằm bên trái trục $Oy$ bốn ô và nằm trên trục $Ox$ bốn ô.
+a) Tìm công thức của $(P)$.
+b) Tìm các điểm thuộc $(P)$ có tung độ bằng $9$.
+c) Điểm $C(8;16)$ có thuộc $(P)$ không?
+
+Bài giải:
+a) Đọc toạ độ điểm $B$ trên lưới: hoành độ $-4$, tung độ $4$, tức $B(-4;4)$.
+Vì $B$ thuộc $(P)$ nên $4=a\cdot(-4)^2$.
+Suy ra $4=16a$, do đó $a=\dfrac{1}{4}$ (đúng với bề lõm quay lên).
+Vậy $(P)$ có công thức $y=\dfrac{1}{4}x^2$.
+b) Với $y=9$ ta có $\dfrac{1}{4}x^2=9$.
+Suy ra $x^2=36$.
+Do đó $x=6$ hoặc $x=-6$, nên các điểm cần tìm là $(6;9)$ và $(-6;9)$.
+c) Thay $x=8$ vào công thức, ta được $y=\dfrac{1}{4}\cdot8^2=16$, bằng tung độ của $C$ nên $C$ thuộc $(P)$.
+Vậy $(P)$: $y=\dfrac{1}{4}x^2$; các điểm có tung độ $9$ là $(6;9)$ và $(-6;9)$; điểm $C(8;16)$ thuộc $(P)$.
+
+=== NDB03677
+@ly_thuyet:
+##TC
+- Cho parabol $(P)$: $y=ax^2$ ($a\ne0$) và đường thẳng $(d)$: $y=kx+b$. Hoành độ giao điểm của $(P)$ và $(d)$ là nghiệm của phương trình hoành độ giao điểm $ax^2=kx+b$.
+- Số giao điểm của $(P)$ và $(d)$ bằng số nghiệm của phương trình hoành độ giao điểm: hai nghiệm phân biệt thì có hai giao điểm, nghiệm kép thì có một điểm chung (tiếp xúc), vô nghiệm thì không có điểm chung.
+- Chuyển vế để được phương trình bậc hai $ax^2-kx-b=0$. Với phương trình bậc hai $Ax^2+Bx+C=0$ ($A\ne0$): tính $\Delta=B^2-4AC$ (hoặc $\Delta'=B'^2-AC$ khi $B=2B'$); nhẩm nghiệm khi $A+B+C=0$ (có nghiệm $x=1$) hoặc $A-B+C=0$ (có nghiệm $x=-1$).
+- Tung độ giao điểm: thay hoành độ vào công thức của $(d)$ (hoặc của $(P)$, hai cách cho cùng kết quả vì giao điểm thuộc cả hai).
+
+##PP Tìm toạ độ giao điểm của $(P)$ và $(d)$
+Viết phương trình hoành độ giao điểm bằng cách cho hai công thức bằng nhau, chuyển hết về một vế để được phương trình bậc hai
+Giải phương trình bậc hai (tính $\Delta$ hoặc $\Delta'$, hoặc nhẩm nghiệm) để tìm các hoành độ
+Thay từng hoành độ vào công thức của $(d)$ (hoặc $(P)$) để tìm tung độ tương ứng
+Viết toạ độ các giao điểm và kết luận bằng lời (có thể thử lại bằng công thức còn lại)
+
+##CY
+Phải tìm cả tung độ, không dừng ở hoành độ. Khi chuyển vế nhớ đổi dấu hạng tử, ví dụ $2x^2=-x+3$ cho $2x^2+x-3=0$. Phương trình vô nghiệm thì kết luận $(P)$ và $(d)$ không có giao điểm.
+
+@vi_du:
+##VD
+Cho hàm số $y=(m-2)x^2$ (với $m\ne2$) có đồ thị là parabol $(P)$.
+a) Tìm $m$ để $(P)$ đi qua điểm $A(-2;8)$.
+b) Với $m$ tìm được ở câu a, tìm toạ độ giao điểm của $(P)$ với đường thẳng $(d)$: $y=-x+3$.
+
+Bài giải:
+a) Vì $(P)$ đi qua điểm $A(-2;8)$ nên thay $x=-2$, $y=8$ vào $y=(m-2)x^2$, ta được $8=(m-2)\cdot(-2)^2$.
+Suy ra $8=4(m-2)$.
+Do đó $m-2=2$, nên $m=4$ (thoả mãn $m\ne2$).
+b) Với $m=4$ thì $(P)$ có công thức $y=2x^2$.
+Phương trình hoành độ giao điểm của $(P)$ và $(d)$ là $2x^2=-x+3$.
+Suy ra $2x^2+x-3=0$.
+Ta có $a=2$, $b=1$, $c=-3$ nên $\Delta=1^2-4\cdot2\cdot(-3)=25>0$ và $\sqrt{\Delta}=5$.
+Phương trình có hai nghiệm phân biệt $x_1=\dfrac{-1+5}{2\cdot2}=1$ và $x_2=\dfrac{-1-5}{2\cdot2}=-\dfrac{3}{2}$.
+Với $x=1$ thì $y=2\cdot1^2=2$.
+Với $x=-\dfrac{3}{2}$ thì $y=2\cdot\left(-\dfrac{3}{2}\right)^2=\dfrac{9}{2}$.
+Vậy $m=4$ và $(P)$ cắt $(d)$ tại hai điểm $(1;2)$ và $\left(-\dfrac{3}{2};\dfrac{9}{2}\right)$.
+
+##VD
+Cho parabol $(P)$: $y=-\dfrac{1}{2}x^2$ và đường thẳng $(d)$: $y=\dfrac{1}{2}x-3$. Tìm toạ độ các giao điểm của $(P)$ và $(d)$.
+
+Bài giải:
+Phương trình hoành độ giao điểm của $(P)$ và $(d)$ là $-\dfrac{1}{2}x^2=\dfrac{1}{2}x-3$.
+Nhân hai vế với $-2$, ta được $x^2=-x+6$.
+Suy ra $x^2+x-6=0$.
+Ta có $a=1$, $b=1$, $c=-6$ nên $\Delta=1^2-4\cdot1\cdot(-6)=25>0$ và $\sqrt{\Delta}=5$.
+Phương trình có hai nghiệm phân biệt $x_1=\dfrac{-1+5}{2}=2$ và $x_2=\dfrac{-1-5}{2}=-3$.
+Với $x=2$ thì $y=\dfrac{1}{2}\cdot2-3=-2$.
+Với $x=-3$ thì $y=\dfrac{1}{2}\cdot(-3)-3=-\dfrac{9}{2}$.
+Kiểm tra bằng $(P)$: $-\dfrac{1}{2}\cdot2^2=-2$ và $-\dfrac{1}{2}\cdot(-3)^2=-\dfrac{9}{2}$, đúng.
+Vậy $(P)$ và $(d)$ cắt nhau tại hai điểm $(2;-2)$ và $\left(-3;-\dfrac{9}{2}\right)$.
+
+=== NDB03678
+@ly_thuyet:
+##TC
+- Đường thẳng $(d)$ cắt parabol $(P)$ tại hai điểm phân biệt khi và chỉ khi phương trình hoành độ giao điểm (bậc hai) có hai nghiệm phân biệt, tức $\Delta>0$ (hoặc $\Delta'>0$ khi $b$ chẵn).
+- Muốn chứng minh $\Delta>0$ với mọi $m$: biến đổi $\Delta$ thành dạng (bình phương một biểu thức) cộng với một số dương, ví dụ $\Delta=(m+1)^2+4$. Vì $(m+1)^2\ge0$ nên $\Delta\ge4>0$.
+- Cách ngắn khi hệ số $a$ và $c$ của phương trình trái dấu: $ac<0$ thì $\Delta=b^2-4ac>0$ luôn đúng, phương trình luôn có hai nghiệm phân biệt.
+- Hằng đẳng thức hay dùng để gom bình phương: $(A\pm B)^2=A^2\pm2AB+B^2$.
+
+##PP Chứng minh $(d)$ luôn cắt $(P)$ tại hai điểm phân biệt
+Lập phương trình hoành độ giao điểm của $(P)$ và $(d)$ rồi đưa về dạng $ax^2+bx+c=0$ (các hệ số có thể chứa $m$)
+Tính $\Delta$ (hoặc $\Delta'$) theo $m$, khai triển và thu gọn
+Biến đổi $\Delta$ về dạng bình phương của một biểu thức chứa $m$ cộng một số dương (hoặc chỉ ra $ac<0$)
+Suy ra $\Delta>0$ với mọi $m$ rồi kết luận $(d)$ luôn cắt $(P)$ tại hai điểm phân biệt
+
+##CY
+Phải chỉ rõ $(\ldots)^2\ge0$ rồi cộng số dương mới suy ra $\Delta>0$; chỉ nói "$\Delta$ dương" mà không có lập luận là chưa đủ. Cẩn thận dấu khi khai triển $\Delta=b^2-4ac$ với $c$ chứa $m$ có dấu âm.
+
+@vi_du:
+##VD
+Cho parabol $(P)$: $y=\dfrac{1}{2}x^2$ và đường thẳng $(d)$: $y=mx+2$ ($m$ là tham số). Chứng minh rằng với mọi $m$, đường thẳng $(d)$ luôn cắt $(P)$ tại hai điểm phân biệt.
+
+Bài giải:
+Phương trình hoành độ giao điểm của $(P)$ và $(d)$ là $\dfrac{1}{2}x^2=mx+2$.
+Nhân hai vế với $2$, ta được $x^2=2mx+4$.
+Suy ra $x^2-2mx-4=0$.
+Ta có $a=1$, $b'=-m$, $c=-4$ nên $\Delta'=(-m)^2-1\cdot(-4)=m^2+4$.
+Vì $m^2\ge0$ với mọi $m$ nên $\Delta'=m^2+4\ge4>0$ với mọi $m$.
+Do đó phương trình hoành độ giao điểm luôn có hai nghiệm phân biệt với mọi $m$.
+Vậy với mọi $m$, đường thẳng $(d)$ luôn cắt $(P)$ tại hai điểm phân biệt.
+
+##VD
+Cho parabol $(P)$: $y=x^2$ và đường thẳng $(d)$: $y=(m-1)x+m+1$ ($m$ là tham số). Chứng minh rằng với mọi $m$, đường thẳng $(d)$ luôn cắt $(P)$ tại hai điểm phân biệt.
+
+Bài giải:
+Phương trình hoành độ giao điểm của $(P)$ và $(d)$ là $x^2=(m-1)x+m+1$.
+Suy ra $x^2-(m-1)x-(m+1)=0$.
+Ta có $a=1$, $b=-(m-1)$, $c=-(m+1)$.
+$\Delta=(m-1)^2-4\cdot1\cdot[-(m+1)]=m^2-2m+1+4m+4$.
+Thu gọn: $\Delta=m^2+2m+5=(m+1)^2+4$.
+Vì $(m+1)^2\ge0$ với mọi $m$ nên $\Delta\ge4>0$ với mọi $m$.
+Do đó phương trình hoành độ giao điểm luôn có hai nghiệm phân biệt với mọi $m$.
+Vậy với mọi $m$, đường thẳng $(d)$ luôn cắt $(P)$ tại hai điểm phân biệt.
+
+=== NDB03679
+@ly_thuyet:
+##TC
+- Điều kiện để $(d)$ cắt $(P)$ tại hai điểm phân biệt có hoành độ $x_1$, $x_2$: phương trình hoành độ giao điểm có hai nghiệm phân biệt, tức $\Delta>0$ (hoặc $\Delta'>0$); hoành độ giao điểm chính là hai nghiệm $x_1$, $x_2$ của phương trình đó.
+- Định lí Viète (chỉ dùng sau khi chỉ ra phương trình có hai nghiệm): với $ax^2+bx+c=0$ ($a\ne0$) có hai nghiệm $x_1$, $x_2$ thì $x_1+x_2=-\dfrac{b}{a}$ và $x_1x_2=\dfrac{c}{a}$.
+- Biểu diễn hệ thức đối xứng qua tổng và tích: $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2$; $x_1^3+x_2^3=(x_1+x_2)^3-3x_1x_2(x_1+x_2)$; $(x_1-x_2)^2=(x_1+x_2)^2-4x_1x_2$.
+- Sau khi tìm được $m$ từ hệ thức, phải đối chiếu với điều kiện $\Delta>0$ để nhận hay loại giá trị của $m$.
+
+##PP Tìm $m$ để $(d)$ cắt $(P)$ tại hai điểm có hoành độ thoả hệ thức
+Lập phương trình hoành độ giao điểm và đưa về dạng $ax^2+bx+c=0$ với hệ số chứa $m$
+Tìm điều kiện của $m$ để phương trình có hai nghiệm phân biệt ($\Delta>0$)
+Với điều kiện đó, viết tổng và tích hai nghiệm theo định lí Viète
+Biến đổi hệ thức đề cho về tổng và tích, thay vào để được phương trình ẩn $m$ rồi giải
+Đối chiếu các giá trị $m$ với điều kiện $\Delta>0$ và kết luận
+
+##CY
+Phải đặt điều kiện $\Delta>0$ trước khi dùng Viète và phải đối chiếu lại ở cuối; giá trị $m$ không thoả điều kiện thì loại. Đừng quên hệ số $x_1x_2=\dfrac{c}{a}$ có dấu của $c$ (ví dụ $c=m$ thì $x_1x_2=m$, còn $c=-m$ thì $x_1x_2=-m$).
+
+@vi_du:
+##VD
+Cho parabol $(P)$: $y=x^2$ và đường thẳng $(d)$: $y=2x-m$ ($m$ là tham số). Tìm $m$ để $(d)$ cắt $(P)$ tại hai điểm phân biệt có hoành độ $x_1$, $x_2$ thoả mãn $x_1^2+x_2^2=6$.
+
+Bài giải:
+Phương trình hoành độ giao điểm của $(P)$ và $(d)$ là $x^2=2x-m$.
+Suy ra $x^2-2x+m=0$.
+Ta có $a=1$, $b'=-1$, $c=m$ nên $\Delta'=(-1)^2-1\cdot m=1-m$.
+Để $(d)$ cắt $(P)$ tại hai điểm phân biệt thì $\Delta'>0$, tức là $m<1$.
+Với $m<1$, theo định lí Viète ta có $x_1+x_2=2$ và $x_1x_2=m$.
+Ta có $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=2^2-2m=4-2m$.
+Theo đề $x_1^2+x_2^2=6$ nên $4-2m=6$.
+Suy ra $m=-1$ (thoả mãn $m<1$).
+Vậy $m=-1$.
+
+##VD
+Cho parabol $(P)$: $y=x^2$ và đường thẳng $(d)$: $y=2mx-2m+1$ ($m$ là tham số). Tìm $m$ để $(d)$ cắt $(P)$ tại hai điểm phân biệt có hoành độ $x_1$, $x_2$ thoả mãn $x_1^2+x_2^2+x_1x_2=7$.
+
+Bài giải:
+Phương trình hoành độ giao điểm của $(P)$ và $(d)$ là $x^2=2mx-2m+1$.
+Suy ra $x^2-2mx+2m-1=0$.
+Ta có $a=1$, $b'=-m$, $c=2m-1$ nên $\Delta'=(-m)^2-1\cdot(2m-1)=m^2-2m+1=(m-1)^2$.
+Để $(d)$ cắt $(P)$ tại hai điểm phân biệt thì $\Delta'>0$, tức là $(m-1)^2>0$, suy ra $m\ne1$.
+Với $m\ne1$, theo định lí Viète ta có $x_1+x_2=2m$ và $x_1x_2=2m-1$.
+Ta có $x_1^2+x_2^2+x_1x_2=(x_1+x_2)^2-x_1x_2=(2m)^2-(2m-1)=4m^2-2m+1$.
+Theo đề $4m^2-2m+1=7$.
+Suy ra $4m^2-2m-6=0$.
+Chia hai vế cho $2$: $2m^2-m-3=0$.
+Ta có $a-b+c=2-(-1)+(-3)=0$ nên phương trình có nghiệm $m=-1$ và nghiệm còn lại là $m=-\dfrac{c}{a}=\dfrac{3}{2}$.
+Cả hai giá trị $m=-1$ và $m=\dfrac{3}{2}$ đều thoả mãn $m\ne1$.
+Vậy $m=-1$ hoặc $m=\dfrac{3}{2}$.
+
+## GHI CHÚ CHO CEO
+Nguồn của từng ví dụ:
+
+| Dạng | Ví dụ 1 | Ví dụ 2 |
+|---|---|---|
+| NDB03670 | tự đặt | tự đặt |
+| NDB03671 | mô tả dạng (K(−3;18), y=(m−3)x² đổi số) | tự đặt |
+| NDB03672 | mô tả dạng | tự đặt |
+| NDB03673 | đề thi B056-05 Bài 3.1 | sách kì 2 tr.9 bài 5 |
+| NDB03674 | đề thi B056-08 Bài 1.1 | tự đặt |
+| NDB03675 | tự đặt | tự đặt |
+| NDB03676 | tự đặt (dựng theo mô tả dạng) | tự đặt (dựng theo mô tả dạng) |
+| NDB03677 | đề thi B057-09 Bài I | tự đặt |
+| NDB03678 | tự đặt | tự đặt |
+| NDB03679 | tự đặt | tự đặt |
+
+Các điểm cần CEO biết:
+- CẦN HÌNH: NDB03674 (vẽ đồ thị: lời giải chỉ nêu bảng giá trị + cách vẽ bằng lời, chưa có hình parabol); NDB03676 (đọc đồ thị: đề tả hình parabol trên lưới bằng lời, toạ độ điểm đọc được ghi bằng lời — nên gắn hình thật khi có đường gắn hình); NDB03675 (nhận biết vị trí / độ rộng hẹp: đề tự đủ bằng lời, hình chỉ giúp minh hoạ).
+- Sách kì 2 (chủ đề hàm số y=ax², PDF tr.3–9) đã được trạm soát mở đối chiếu: tr.9 bài 5 (lực gió F=a·v², tìm a rồi tính) đúng mô tả NDB03673 nên thay ví dụ 2 cũ (B057-06, cùng mô hình s=5t² với ví dụ 1 và không có bước tìm a). Tr.9 bài 3c ("điểm có hoành độ gấp đôi tung độ") cho thấy sách xếp bài "điểm thuộc (P) thoả liên hệ x–y" vào phần tìm điểm, nên giữ ví dụ 2 của NDB03672.
+- Các dạng NDB03670, 03671, 03672, 03675, 03676, 03678, 03679: không có câu đề thi nào trong 38 đề giữa kì II được xếp vào (đúng như hồ sơ), nên ví dụ chủ yếu tự đặt.
+- NDB03674 ví dụ 1 giữ đúng số liệu đề B056-08 (y=½x², x từ −4 đến 4), bỏ câu hình vẽ, lời giải nêu cách vẽ bằng lời.
+- NDB03677 ví dụ 1 giữ nguyên đề B057-09; có dùng Δ (đúng luật HK2 ở spec).
+- NDB03679: mô tả dạng ghi "liên thông CĐ 4.3 nhóm 3" — chưa rõ CĐ đó, hiểu là Viète của nhóm phương trình bậc hai.
+- Mô tả NDB03675 bị cụt ở cuối ("so sánh độ rộng/hẹp theo"): hiểu là theo |a|.
+- NDB03675: trạm soát đã BỎ phần đồng biến / nghịch biến khỏi lý thuyết và ví dụ 1 (mô tả dạng không nêu; sách kì 2 chỉ nêu đỉnh O, trục Oy, trên / dưới trục hoành; không chắc KNTT 9 dạy chiều biến thiên của y=ax²). Cần CEO xem có muốn giữ ý này không.

@@ -1,0 +1,533 @@
+=== NDB03701
+@ly_thuyet:
+##TC
+- Mẫu số liệu là dãy các giá trị thu được khi điều tra; **cỡ mẫu** $n$ là số giá trị của mẫu.
+- **Tần số** $m_i$ của giá trị $x_i$ là số lần $x_i$ xuất hiện trong mẫu. Tổng các tần số bằng cỡ mẫu: $m_1+m_2+\ldots+m_k=n$.
+- **Bảng tần số**: hàng trên ghi các giá trị khác nhau của mẫu (xếp tăng dần), hàng dưới ghi tần số tương ứng, ví dụ $\begin{array}{|c|c|c|c|}\hline x & x_1 & x_2 & x_3 \\ \hline \text{Tần số} & m_1 & m_2 & m_3 \\ \hline\end{array}$.
+- **Tần số tương đối** của $x_i$ là $f_i=\dfrac{m_i}{n}\cdot100\%$. Tổng các tần số tương đối của một bảng đầy đủ bằng $100\%$.
+- Đề không nêu mức làm tròn thì giữ kết quả chính xác nếu chia hết, không thì làm tròn đến $0{,}1\%$.
+
+##PP Lập bảng tần số và tính tần số tương đối từ dãy số liệu
+Đọc đề, xác định cỡ mẫu $n$ (số giá trị trong dãy) và liệt kê các giá trị khác nhau theo thứ tự tăng dần.
+Đếm số lần xuất hiện của từng giá trị (đếm theo giá trị, không đếm theo hàng) để được tần số.
+Kiểm tra tổng các tần số có bằng $n$ hay không, rồi lập bảng tần số hai hàng.
+Với giá trị cần tìm, lấy tần số chia cho $n$ rồi nhân với $100\%$ để được tần số tương đối.
+Kết luận bằng lời, ghi đủ đơn vị phần trăm.
+
+##CY
+- Đếm theo từng giá trị và gạch từng số đã đếm để khỏi sót hoặc đếm trùng; tổng tần số khác $n$ là đã đếm sai.
+- Tần số tương đối tính trên cỡ mẫu $n$ (tổng các tần số), không tính trên số giá trị khác nhau.
+- Khi làm tròn, tổng các tần số tương đối có thể lệch $100\%$ một chút, không phải do tính sai.
+
+@vi_du:
+##VD
+Lớp $9\text{A}$ có $30$ học sinh. Lớp trưởng ghi lại điểm thi cuối học kì I môn Toán của mỗi bạn như sau:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\hline 8 & 7 & 6 & 9 & 8 & 6 & 7 & 8 & 10 & 9 \\ \hline 6 & 8 & 7 & 6 & 9 & 5 & 8 & 6 & 7 & 8 \\ \hline 10 & 9 & 6 & 8 & 5 & 6 & 9 & 5 & 10 & 8 \\ \hline\end{array}$
+a) Mẫu số liệu có bao nhiêu giá trị khác nhau? Lập bảng tần số của mẫu số liệu.
+b) Tính tần số tương đối của điểm $10$ và tỉ lệ phần trăm số học sinh đạt từ $9$ điểm trở lên (làm tròn kết quả đến hàng phần mười của phần trăm).
+
+Bài giải:
+a) Các giá trị khác nhau của mẫu là $5$; $6$; $7$; $8$; $9$; $10$ nên mẫu có $6$ giá trị khác nhau.
+Đếm số lần xuất hiện: điểm $5$ có $3$ lần, điểm $6$ có $7$ lần, điểm $7$ có $4$ lần, điểm $8$ có $8$ lần, điểm $9$ có $5$ lần, điểm $10$ có $3$ lần.
+Ta có bảng tần số:
+$\begin{array}{|c|c|c|c|c|c|c|}\hline \text{Điểm} & 5 & 6 & 7 & 8 & 9 & 10 \\ \hline \text{Tần số} & 3 & 7 & 4 & 8 & 5 & 3 \\ \hline\end{array}$
+Kiểm tra: $3+7+4+8+5+3=30$ (đúng bằng cỡ mẫu $n=30$).
+b) Tần số tương đối của điểm $10$ là $\dfrac{3}{30}\cdot100\%=10\%$.
+Số học sinh đạt từ $9$ điểm trở lên là số học sinh đạt điểm $9$ hoặc điểm $10$, có $5+3=8$ (học sinh).
+Tỉ lệ phần trăm số học sinh đạt từ $9$ điểm trở lên là $\dfrac{8}{30}\cdot100\%\approx26{,}7\%$.
+Vậy mẫu có $6$ giá trị khác nhau với bảng tần số như trên; tần số tương đối của điểm $10$ là $10\%$ và khoảng $26{,}7\%$ số học sinh đạt từ $9$ điểm trở lên.
+
+##VD
+Thống kê tuổi thọ của $30$ bóng đèn điện được lắp thử (đơn vị: giờ) được cho trong bảng dưới đây:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\hline 1180 & 1150 & 1190 & 1170 & 1180 & 1170 & 1160 & 1170 & 1160 & 1150 \\ \hline 1190 & 1180 & 1170 & 1170 & 1170 & 1190 & 1170 & 1170 & 1170 & 1180 \\ \hline 1170 & 1160 & 1160 & 1160 & 1170 & 1160 & 1180 & 1180 & 1150 & 1170 \\ \hline\end{array}$
+a) Lập bảng tần số của dữ liệu trên.
+b) Tìm tần số tương đối của các bóng đèn có tuổi thọ cao nhất.
+
+Bài giải:
+a) Các giá trị khác nhau của mẫu là $1150$; $1160$; $1170$; $1180$; $1190$.
+Đếm số lần xuất hiện của từng giá trị, ta có bảng tần số:
+$\begin{array}{|c|c|c|c|c|c|}\hline \text{Tuổi thọ (giờ)} & 1150 & 1160 & 1170 & 1180 & 1190 \\ \hline \text{Tần số} & 3 & 6 & 12 & 6 & 3 \\ \hline\end{array}$
+Kiểm tra: $3+6+12+6+3=30$ (đúng bằng số bóng đèn).
+b) Tuổi thọ cao nhất là $1190$ giờ, có tần số là $3$.
+Tần số tương đối của các bóng đèn có tuổi thọ cao nhất là $\dfrac{3}{30}\cdot100\%=10\%$.
+Vậy tần số tương đối của các bóng đèn có tuổi thọ cao nhất là $10\%$.
+
+=== NDB03702
+@ly_thuyet:
+##TC
+- Cỡ mẫu $n$ bằng tổng các tần số trong bảng: $n=m_1+m_2+\ldots+m_k$.
+- Giá trị có tần số lớn nhất là giá trị xuất hiện nhiều nhất; giá trị có tần số nhỏ nhất là giá trị xuất hiện ít nhất.
+- Tần số tương đối của giá trị $x_i$ là $f_i=\dfrac{m_i}{n}\cdot100\%$; ngược lại $m_i=\dfrac{f_i}{100}\cdot n$.
+- Một ô tần số bị thiếu bằng cỡ mẫu trừ đi tổng các tần số còn lại.
+- Khi cùng một phép thử được lặp lại nhiều lần, tần số tương đối của một kết quả được dùng để ước lượng xác suất của kết quả đó.
+
+##PP Đọc bảng tần số, tần số tương đối
+Đọc kĩ dòng giá trị và dòng tần số, nhận ra bảng cho tần số hay cho tần số tương đối.
+Tìm cỡ mẫu $n$ bằng cách cộng mọi tần số (hoặc lấy $n$ đề cho nếu có).
+Đọc trực tiếp từ bảng đại lượng đề hỏi: tần số của một giá trị, giá trị có tần số lớn nhất hay nhỏ nhất, hoặc ô còn thiếu.
+Nếu hỏi tần số tương đối thì lấy tần số của giá trị đó chia cho $n$ rồi nhân với $100\%$.
+Kết luận đầy đủ, có đơn vị phần trăm hoặc đơn vị của đại lượng (học sinh, lần, ...).
+
+##CY
+- Tần số tương đối của một giá trị phải chia cho tổng các tần số, không chia cho tổng các giá trị hay số cột của bảng.
+- Hàng trên của bảng là giá trị, hàng dưới là tần số; đừng cộng nhầm hàng giá trị vào cỡ mẫu.
+- Bảng tần số tương đối đầy đủ có tổng $100\%$ (có thể lệch chút ít khi làm tròn).
+
+@vi_du:
+##VD
+Kết quả điểm khảo sát tháng 2 môn Toán của học sinh lớp $9\text{G}$ được thống kê trong bảng tần số:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|}\hline \text{Điểm số} & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\ \hline \text{Tần số } (n) & 1 & 2 & 6 & 5 & 7 & 8 & 7 & 4 \\ \hline\end{array}$
+a) Lớp $9\text{G}$ có bao nhiêu học sinh?
+b) Tính tần số tương đối của điểm $9$.
+
+Bài giải:
+a) Mỗi học sinh có đúng một điểm số nên số học sinh của lớp bằng tổng các tần số.
+$N=1+2+6+5+7+8+7+4=40$.
+Vậy lớp $9\text{G}$ có $40$ học sinh.
+b) Tần số của điểm $9$ là $7$.
+Tần số tương đối của điểm $9$ là $f=\dfrac{7}{40}\cdot100\%=17{,}5\%$.
+Vậy tần số tương đối của điểm $9$ là $17{,}5\%$.
+
+##VD
+Cô giáo đã ghi lại điểm thi môn Toán của học sinh lớp $9\text{B}$ trong bảng dưới đây:
+$\begin{array}{|c|c|c|c|c|}\hline \text{Điểm} & 6 & 8 & 9 & 10 \\ \hline \text{Số học sinh} & 8 & 16 & 18 & 3 \\ \hline\end{array}$
+a) Lớp $9\text{B}$ có bao nhiêu học sinh?
+b) Lập bảng tần số tương đối của mẫu số liệu thống kê đó (làm tròn đến một chữ số thập phân của phần trăm).
+
+Bài giải:
+a) Số học sinh của lớp $9\text{B}$ là $8+16+18+3=45$ (học sinh).
+Vậy lớp $9\text{B}$ có $45$ học sinh.
+b) Cỡ mẫu là $N=45$.
+Tần số tương đối của điểm $6$ là $\dfrac{8}{45}\cdot100\%\approx17{,}8\%$.
+Tần số tương đối của điểm $8$ là $\dfrac{16}{45}\cdot100\%\approx35{,}6\%$.
+Tần số tương đối của điểm $9$ là $\dfrac{18}{45}\cdot100\%=40\%$.
+Tần số tương đối của điểm $10$ là $\dfrac{3}{45}\cdot100\%\approx6{,}7\%$.
+Ta có bảng tần số tương đối:
+$\begin{array}{|c|c|c|c|c|}\hline \text{Điểm} & 6 & 8 & 9 & 10 \\ \hline \text{Tần số tương đối} & 17{,}8\% & 35{,}6\% & 40\% & 6{,}7\% \\ \hline\end{array}$
+Chú ý: tổng các số đã làm tròn là $17{,}8\%+35{,}6\%+40\%+6{,}7\%=100{,}1\%$, lệch do làm tròn chứ không phải tính sai.
+Vậy bảng tần số tương đối là bảng ở trên.
+
+=== NDB03703
+@ly_thuyet:
+##TC
+- **Biểu đồ cột**: mỗi giá trị ứng với một cột, các cột có chiều rộng bằng nhau và cách đều nhau; chiều cao cột bằng tần số (hoặc tần số tương đối, tính theo $\%$) của giá trị đó.
+- **Biểu đồ đoạn thẳng**: lấy các điểm có hoành độ là giá trị $x_i$, tung độ là tần số $m_i$ rồi nối các điểm theo thứ tự từ trái sang phải bằng đường gấp khúc.
+- **Biểu đồ hình quạt tròn** biểu diễn tần số tương đối: hình quạt ứng với giá trị $x_i$ có số đo cung là $360^\circ\cdot f_i$ (với $f_i$ viết dưới dạng số thập phân, chẳng hạn $25\%=0{,}25$); tổng các cung bằng $360^\circ$.
+- Đọc biểu đồ: số ghi ở đầu cột (hoặc chiều cao cột đối chiếu với trục đứng) là tần số của giá trị ở dưới cột đó.
+
+##PP Vẽ biểu đồ cột tần số tương đối từ bảng
+Tính tần số tương đối của từng giá trị rồi kiểm tra tổng bằng $100\%$.
+Vẽ trục ngang ghi các giá trị, trục đứng ghi tần số tương đối (đơn vị $\%$), chọn đơn vị trục đứng để cột cao nhất vẫn nằm trong hình.
+Vẽ các cột có chiều rộng bằng nhau, chiều cao đúng bằng tần số tương đối của từng giá trị.
+Ghi tên biểu đồ, tên hai trục và số liệu ở đầu mỗi cột.
+
+##PP Đọc biểu đồ để lập bảng và trả lời
+Đọc chiều cao của từng cột (hoặc từng điểm) để lập bảng tần số.
+Cộng các tần số để có cỡ mẫu $n$ rồi kiểm tra với số liệu đề cho.
+Tính tần số tương đối bằng cách lấy tần số chia cho $n$ rồi nhân với $100\%$, làm tròn đúng mức đề yêu cầu.
+Trả lời đúng câu hỏi của đề, kèm đơn vị.
+
+##CY
+- Cỡ mẫu là tổng tần số của mọi cột, không phải số cột của biểu đồ.
+- Vẽ cột phải đúng thang: hai cột có tần số gấp đôi nhau thì chiều cao cũng gấp đôi nhau.
+- Biểu đồ tần số tương đối ghi thêm dấu $\%$ ở trục đứng.
+
+@vi_du:
+##VD
+Số lần xuất hiện của mỗi loại dấu (thanh) trong một khổ thơ bốn dòng được ghi lại trong biểu đồ tần số dạng cột: trục ngang ghi sáu loại dấu (thanh) ngang, sắc, huyền, hỏi, ngã, nặng; số ghi ở đầu các cột tương ứng lần lượt là $12$; $10$; $4$; $1$; $1$; $5$.
+a) Tìm tần số của dấu sắc trong khổ thơ.
+b) Tần số tương đối của dấu nặng bằng bao nhiêu phần trăm (làm tròn kết quả đến hàng đơn vị)?
+
+Bài giải:
+a) Quan sát biểu đồ, cột ứng với dấu sắc có số ghi ở đầu cột là $10$.
+Vậy tần số của dấu sắc trong khổ thơ là $10$.
+b) Tổng số lần xuất hiện của các dấu trong khổ thơ là $12+10+4+1+1+5=33$.
+Tần số của dấu nặng là $5$.
+Tần số tương đối của dấu nặng là $\dfrac{5}{33}\cdot100\%\approx15\%$.
+Vậy tần số tương đối của dấu nặng khoảng $15\%$.
+
+##VD
+Bạn Vũ điều tra thời gian tự học ở nhà của một số học sinh lớp $9$ và trình bày kết quả trong bảng thống kê sau:
+$\begin{array}{|c|c|c|c|c|c|c|}\hline \text{Thời gian (phút)} & 60 & 90 & 120 & 150 & 180 & \text{Tổng} \\ \hline \text{Tần số } (n) & 2 & 7 & 16 & 5 & 2 & N=32 \\ \hline\end{array}$
+a) Tính tần số tương đối của các dữ liệu trong bảng trên.
+b) Lập bảng tần số tương đối ứng với bảng số liệu đã cho.
+c) Vẽ biểu đồ tần số tương đối ở dạng biểu đồ cột biểu diễn dữ liệu trong bảng lập ở câu b.
+
+Bài giải:
+a) Cỡ mẫu là $N=32$.
+Tần số tương đối của $60$ phút là $\dfrac{2}{32}\cdot100\%=6{,}25\%$.
+Tần số tương đối của $90$ phút là $\dfrac{7}{32}\cdot100\%=21{,}875\%$.
+Tần số tương đối của $120$ phút là $\dfrac{16}{32}\cdot100\%=50\%$.
+Tần số tương đối của $150$ phút là $\dfrac{5}{32}\cdot100\%=15{,}625\%$.
+Tần số tương đối của $180$ phút là $\dfrac{2}{32}\cdot100\%=6{,}25\%$.
+Kiểm tra: $6{,}25+21{,}875+50+15{,}625+6{,}25=100$ (đơn vị $\%$).
+b) Bảng tần số tương đối:
+$\begin{array}{|c|c|c|c|c|c|}\hline \text{Thời gian (phút)} & 60 & 90 & 120 & 150 & 180 \\ \hline \text{Tần số tương đối} & 6{,}25\% & 21{,}875\% & 50\% & 15{,}625\% & 6{,}25\% \\ \hline\end{array}$
+c) Vẽ trục ngang ghi các giá trị thời gian $60$; $90$; $120$; $150$; $180$ (phút), trục đứng ghi tần số tương đối (đơn vị $\%$), chọn mỗi đơn vị dài ứng với $10\%$ để cột cao nhất ($50\%$) vẫn nằm trong hình.
+Vẽ năm cột có chiều rộng bằng nhau, chiều cao lần lượt là $6{,}25$; $21{,}875$; $50$; $15{,}625$; $6{,}25$ (đơn vị $\%$), ghi số liệu ở đầu mỗi cột và đặt tên biểu đồ.
+Vậy biểu đồ cột tần số tương đối gồm năm cột có chiều cao như trên.
+
+=== NDB03704
+@ly_thuyet:
+##TC
+- **Nhóm số liệu** $[a;b)$ gồm các giá trị $x$ thoả $a\le x<b$: lấy đầu mút trái $a$, không lấy đầu mút phải $b$. Nhóm cuối đôi khi viết là đoạn $[a;b]$ (lấy cả hai đầu mút).
+- **Tần số của nhóm** là số giá trị của mẫu rơi vào nhóm đó; tổng tần số của mọi nhóm bằng cỡ mẫu $n$.
+- **Bảng tần số ghép nhóm**: hàng trên ghi các nhóm liền nhau, hàng dưới ghi tần số của từng nhóm.
+- **Tần số tương đối của nhóm** là $f=\dfrac{m}{n}\cdot100\%$ với $m$ là tần số của nhóm; tổng các tần số tương đối bằng $100\%$.
+- Có bài không cho nhóm theo khoảng mà mỗi mức phân loại (cỡ áo, chỉ số, hạng...) ứng với một nhóm; cách làm vẫn là đếm số giá trị vào từng nhóm.
+
+##PP Lập bảng tần số, tần số tương đối ghép nhóm
+Đếm số lần xuất hiện của từng giá trị trong mẫu (hoặc gạch từng số vào nhóm của nó) để khỏi sót, khỏi trùng.
+Xếp mỗi giá trị vào đúng một nhóm theo quy ước $[a;b)$: giá trị bằng $b$ thuộc nhóm kế tiếp.
+Cộng các số lần của những giá trị cùng nhóm để được tần số của nhóm.
+Kiểm tra tổng các tần số bằng cỡ mẫu rồi lập bảng tần số ghép nhóm.
+Lấy tần số của mỗi nhóm chia cho cỡ mẫu rồi nhân với $100\%$ để được bảng tần số tương đối, kiểm tra tổng bằng $100\%$.
+
+##CY
+- Giá trị trùng đầu mút (chẳng hạn $158$ với nhóm $[155;158)$ và $[158;161)$) thuộc nhóm bên phải, không thuộc nhóm bên trái.
+- Phải kiểm tra tổng các tần số bằng cỡ mẫu; lệch là đã đếm sót hoặc đếm trùng một giá trị.
+- Chỉ lập các nhóm đề đã cho, không tự đổi độ rộng nhóm.
+
+@vi_du:
+##VD
+Đo chiều cao (đơn vị là cm) của $40$ học sinh lớp $9\text{A}$ cho kết quả như sau:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\hline 156 & 157 & 164 & 166 & 166 & 165 & 157 & 155 & 155 & 158 \\ \hline 160 & 163 & 163 & 161 & 162 & 159 & 159 & 160 & 160 & 160 \\ \hline 159 & 158 & 160 & 160 & 158 & 163 & 162 & 162 & 162 & 161 \\ \hline 162 & 161 & 163 & 161 & 163 & 161 & 164 & 166 & 165 & 165 \\ \hline\end{array}$
+a) Hãy lập bảng tần số ghép nhóm với các nhóm $[155;158)$, $[158;161)$, $[161;164)$, $[164;167)$.
+b) Tính tần số tương đối của nhóm $[161;164)$.
+
+Bài giải:
+a) Nhóm $[155;158)$ gồm các giá trị $155$, $156$, $157$ nên có $2+1+2=5$ học sinh.
+Nhóm $[158;161)$ gồm các giá trị $158$, $159$, $160$ nên có $3+3+6=12$ học sinh.
+Nhóm $[161;164)$ gồm các giá trị $161$, $162$, $163$ nên có $5+5+5=15$ học sinh.
+Nhóm $[164;167)$ gồm các giá trị $164$, $165$, $166$ nên có $2+3+3=8$ học sinh.
+Kiểm tra: $5+12+15+8=40$ (đúng bằng số học sinh được đo).
+Bảng tần số ghép nhóm:
+$\begin{array}{|c|c|c|c|c|}\hline \text{Chiều cao (cm)} & [155;158) & [158;161) & [161;164) & [164;167) \\ \hline \text{Số học sinh} & 5 & 12 & 15 & 8 \\ \hline\end{array}$
+b) Tần số tương đối của nhóm $[161;164)$ là $\dfrac{15}{40}\cdot100\%=37{,}5\%$.
+Vậy tần số tương đối của nhóm $[161;164)$ là $37{,}5\%$.
+
+##VD
+Cô Loan ghi lại chiều cao (đơn vị: cm) của các cây bạch đàn giống vừa được chuyển đến nông trường ở bảng sau:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\hline 21{,}2 & 19{,}8 & 28{,}6 & 18 & 29{,}8 & 27{,}2 & 18{,}1 & 28{,}4 & 18{,}8 & 23{,}8 \\ \hline 16 & 19 & 29{,}6 & 18{,}3 & 21{,}8 & 20{,}6 & 25 & 27{,}1 & 23{,}3 & 19{,}5 \\ \hline 23{,}2 & 17 & 17{,}8 & 15{,}9 & 16{,}8 & 18{,}4 & 21{,}9 & 24{,}3 & 27{,}3 & 21 \\ \hline 29{,}2 & 23{,}5 & 29{,}6 & 22{,}2 & 24{,}4 & 15{,}4 & 23{,}8 & 16{,}4 & 17{,}2 & 23{,}5 \\ \hline\end{array}$
+Hãy chia dữ liệu trên thành $5$ nhóm $[15;18)$, $[18;21)$, $[21;24)$, $[24;27)$, $[27;30)$ và lập bảng tần số tương đối ghép nhóm tương ứng.
+
+Bài giải:
+Mẫu số liệu có $4\cdot10=40$ giá trị.
+Nhóm $[15;18)$ gồm các giá trị $15{,}4$; $15{,}9$; $16$; $16{,}4$; $16{,}8$; $17$; $17{,}2$; $17{,}8$ nên có tần số $8$.
+Nhóm $[18;21)$ gồm các giá trị $18$; $18{,}1$; $18{,}3$; $18{,}4$; $18{,}8$; $19$; $19{,}5$; $19{,}8$; $20{,}6$ nên có tần số $9$.
+Nhóm $[21;24)$ gồm các giá trị $21$; $21{,}2$; $21{,}8$; $21{,}9$; $22{,}2$; $23{,}2$; $23{,}3$; $23{,}5$; $23{,}5$; $23{,}8$; $23{,}8$ nên có tần số $11$.
+Nhóm $[24;27)$ gồm các giá trị $24{,}3$; $24{,}4$; $25$ nên có tần số $3$.
+Nhóm $[27;30)$ gồm các giá trị $27{,}1$; $27{,}2$; $27{,}3$; $28{,}4$; $28{,}6$; $29{,}2$; $29{,}6$; $29{,}6$; $29{,}8$ nên có tần số $9$.
+Kiểm tra: $8+9+11+3+9=40$ (đúng bằng số cây).
+Bảng tần số ghép nhóm:
+$\begin{array}{|c|c|c|c|c|c|}\hline \text{Chiều cao (cm)} & [15;18) & [18;21) & [21;24) & [24;27) & [27;30) \\ \hline \text{Tần số} & 8 & 9 & 11 & 3 & 9 \\ \hline\end{array}$
+Tần số tương đối của các nhóm lần lượt là $\dfrac{8}{40}\cdot100\%=20\%$; $\dfrac{9}{40}\cdot100\%=22{,}5\%$; $\dfrac{11}{40}\cdot100\%=27{,}5\%$; $\dfrac{3}{40}\cdot100\%=7{,}5\%$; $\dfrac{9}{40}\cdot100\%=22{,}5\%$.
+Tổng các tần số tương đối là $20\%+22{,}5\%+27{,}5\%+7{,}5\%+22{,}5\%=100\%$.
+Vậy bảng tần số tương đối ghép nhóm là:
+$\begin{array}{|c|c|c|c|c|c|}\hline \text{Chiều cao (cm)} & [15;18) & [18;21) & [21;24) & [24;27) & [27;30) \\ \hline \text{Tần số tương đối} & 20\% & 22{,}5\% & 27{,}5\% & 7{,}5\% & 22{,}5\% \\ \hline\end{array}$
+
+=== NDB03705
+@ly_thuyet:
+##TC
+- Trong bảng tần số ghép nhóm, tần số của một nhóm đọc thẳng ở ô dưới nhóm đó; cỡ mẫu $n$ bằng tổng các tần số của mọi nhóm.
+- Tần số tương đối của một nhóm là $f=\dfrac{m}{n}\cdot100\%$; tổng các tần số tương đối của mọi nhóm bằng $100\%$.
+- Nhóm có tần số lớn nhất là nhóm có số giá trị nhiều nhất.
+- Nhóm được hỏi là hợp của hai (hay nhiều) nhóm liền nhau, chẳng hạn $[70;90)=[70;80)\cup[80;90)$, thì tần số của nó bằng tổng tần số các nhóm thành phần.
+- Tỉ lệ số liệu "từ ngưỡng $a$ trở lên" là tổng tần số các nhóm nằm từ đầu mút trái $a$ trở đi, chia cho $n$.
+
+##PP Đọc bảng tần số ghép nhóm
+Đọc đề để biết bảng cho tần số hay tần số tương đối và nhóm nào đang được hỏi.
+Cộng mọi tần số để được cỡ mẫu $n$ (hoặc lấy $n$ đề cho và kiểm tra).
+Đọc tần số của nhóm cần tìm; nếu nhóm là hợp của nhiều nhóm liền nhau thì cộng các tần số.
+Lấy tần số chia cho $n$ rồi nhân với $100\%$ để được tần số tương đối, so sánh với tỉ lệ đề cho nếu đề yêu cầu nhận xét.
+Kết luận bằng lời, ghi rõ đơn vị.
+
+##CY
+- Ngưỡng phải trùng đầu mút trái của một nhóm thì mới suy ra được tỉ lệ từ bảng; ngưỡng nằm giữa một nhóm thì không đủ dữ liệu để tính chính xác.
+- Tỉ lệ của riêng một nhóm khác tỉ lệ "từ ngưỡng trở lên": phải cộng các nhóm từ ngưỡng đó trở lên.
+- Tần số tương đối luôn tính trên toàn bộ cỡ mẫu, không tính trên tổng tần số của vài nhóm được chọn.
+
+@vi_du:
+##VD
+Độ dài một cú nhảy ba bước (đơn vị: mét) của $50$ học sinh lớp $9\text{A1}$ của một trường THCS được ghi lại ở bảng tần số ghép nhóm sau:
+$\begin{array}{|c|c|c|c|c|c|}\hline \text{Độ dài (mét)} & [6;7) & [7;8) & [8;9) & [9;10) & [10;11) \\ \hline \text{Tần số} & 23 & 10 & 9 & 6 & 2 \\ \hline\end{array}$
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[9;10)$.
+
+Bài giải:
+Nhóm $[9;10)$ có tần số ghép nhóm là $6$.
+Tổng số học sinh là $23+10+9+6+2=50$ (học sinh), đúng với đề bài.
+Tần số tương đối ghép nhóm của nhóm $[9;10)$ là $f=\dfrac{6}{50}\cdot100\%=12\%$.
+Vậy nhóm $[9;10)$ có tần số ghép nhóm là $6$ và tần số tương đối ghép nhóm là $12\%$.
+
+##VD
+Khảo sát về chiều cao của $40$ học sinh được bảng tần số ghép nhóm sau:
+$\begin{array}{|c|c|c|c|c|}\hline \text{Nhóm chiều cao (cm)} & [140;148) & [148;156) & [156;164) & [164;172) \\ \hline \text{Số học sinh} & 5 & 15 & 12 & 8 \\ \hline\end{array}$
+a) Tính tần số tương đối ghép nhóm của các nhóm trên.
+b) Bạn Hà nói có $30\%$ học sinh trên có chiều cao từ $156\ \text{cm}$ trở lên. Bạn Hà nói đúng không? Tại sao?
+
+Bài giải:
+a) Tổng số học sinh khảo sát là $40$.
+Tần số tương đối của nhóm $[140;148)$ là $\dfrac{5}{40}\cdot100\%=12{,}5\%$.
+Tần số tương đối của nhóm $[148;156)$ là $\dfrac{15}{40}\cdot100\%=37{,}5\%$.
+Tần số tương đối của nhóm $[156;164)$ là $\dfrac{12}{40}\cdot100\%=30\%$.
+Tần số tương đối của nhóm $[164;172)$ là $\dfrac{8}{40}\cdot100\%=20\%$.
+b) Các học sinh có chiều cao từ $156\ \text{cm}$ trở lên thuộc hai nhóm $[156;164)$ và $[164;172)$.
+Số học sinh đó là $12+8=20$ (học sinh).
+Tỉ lệ học sinh có chiều cao từ $156\ \text{cm}$ trở lên là $\dfrac{20}{40}\cdot100\%=50\%$.
+Con số $30\%$ bạn Hà nói chỉ là tỉ lệ của riêng nhóm $[156;164)$, mà $50\%\ne30\%$.
+Vậy tần số tương đối của bốn nhóm lần lượt là $12{,}5\%$; $37{,}5\%$; $30\%$; $20\%$, và bạn Hà nói sai vì có $50\%$ học sinh cao từ $156\ \text{cm}$ trở lên.
+
+=== NDB03706
+@ly_thuyet:
+##TC
+- **Biểu đồ tần số ghép nhóm dạng cột** gồm các cột **liền nhau** (không có khoảng trống giữa hai cột kề nhau): trục ngang chia thành các nhóm $[a;b)$, chiều cao mỗi cột bằng tần số của nhóm (biểu đồ tần số) hoặc bằng tần số tương đối của nhóm (biểu đồ tần số tương đối).
+- Cột có chiều rộng bằng nhau khi các nhóm có cùng độ rộng.
+- Đọc biểu đồ: chiều cao của cột đối chiếu với trục đứng (hoặc số ghi ở đầu cột) là tần số của nhóm nằm dưới cột đó.
+- Tổng chiều cao của mọi cột bằng cỡ mẫu $n$ (biểu đồ tần số) hoặc bằng $100\%$ (biểu đồ tần số tương đối).
+
+##PP Đọc biểu đồ tần số ghép nhóm dạng cột
+Đọc chiều cao từng cột để lập bảng tần số ghép nhóm, ghi rõ nhóm nào ứng với cột nào.
+Cộng các tần số để có cỡ mẫu $n$ rồi kiểm tra với số liệu đề cho.
+Tìm nhóm đề hỏi (nhóm có tần số lớn nhất, nhóm muộn nhất, nhóm đứng trước một mốc...), đọc tần số của nhóm đó.
+Tính tần số tương đối bằng tần số của nhóm chia cho $n$ rồi nhân với $100\%$; nếu hỏi số học sinh (công nhân...) trước một mốc thì cộng tần số các nhóm nằm trước mốc.
+Kết luận bằng lời, có đơn vị.
+
+##PP Vẽ biểu đồ tần số tương đối ghép nhóm dạng cột
+Tính tần số tương đối của từng nhóm và kiểm tra tổng bằng $100\%$.
+Vẽ trục ngang chia theo các nhóm liên tiếp, trục đứng ghi tần số tương đối (đơn vị $\%$) với đơn vị dài phù hợp.
+Vẽ các cột liền nhau, mỗi cột có chiều cao bằng tần số tương đối của nhóm ứng với nó.
+Ghi số liệu ở đầu cột và đặt tên cho biểu đồ.
+
+##CY
+- Mốc thời gian (hay độ dài) trùng đầu mút của nhóm: nhóm $[a;b)$ nằm hoàn toàn trước mốc $b$, nên khi hỏi "ít hơn $b$" thì tính cả nhóm này nhưng không tính nhóm bắt đầu từ $b$.
+- Cỡ mẫu là tổng chiều cao các cột, không phải số cột.
+- Không đọc nhầm cột: cột của nhóm nào thì ứng với đúng nhóm nằm ngay dưới nó trên trục ngang.
+
+@vi_du:
+##VD
+Một cửa hàng tạp hoá thống kê số tiền lãi (đơn vị: nghìn đồng) trong $60$ ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm gồm năm cột liền nhau, ứng với các nhóm $[500;1000)$, $[1000;1500)$, $[1500;2000)$, $[2000;2500)$, $[2500;3000]$; chiều cao các cột lần lượt là $5$; $8$; $12$; $20$; $15$.
+a) Tính tần số ghép nhóm của nhóm $[2500;3000]$.
+b) Tính tần số tương đối ghép nhóm của nhóm $[2500;3000]$.
+
+Bài giải:
+a) Từ biểu đồ ta có bảng tần số ghép nhóm:
+$\begin{array}{|c|c|c|c|c|c|}\hline \text{Nhóm} & [500;1000) & [1000;1500) & [1500;2000) & [2000;2500) & [2500;3000] \\ \hline \text{Tần số} & 5 & 8 & 12 & 20 & 15 \\ \hline\end{array}$
+Tổng các tần số là $5+8+12+20+15=60$, khớp với số ngày thống kê.
+Cột của nhóm $[2500;3000]$ có chiều cao là $15$.
+Vậy tần số ghép nhóm của nhóm $[2500;3000]$ là $15$.
+b) Tổng số ngày thống kê là $N=60$.
+Tần số tương đối ghép nhóm của nhóm $[2500;3000]$ là $\dfrac{15}{60}\cdot100\%=25\%$.
+Vậy tần số tương đối ghép nhóm của nhóm $[2500;3000]$ là $25\%$.
+
+##VD
+Một đội công nhân tham gia hội thi tay nghề giỏi. Mỗi công nhân phải hoàn thành bài thi (lí thuyết và thực hành) trong thời gian $120$ phút. Biểu đồ tần số ghép nhóm biểu diễn thời gian hoàn thành bài thi của các công nhân trong đội gồm sáu cột liền nhau, ứng với các nhóm $[90;95)$, $[95;100)$, $[100;105)$, $[105;110)$, $[110;115)$, $[115;120)$; chiều cao các cột lần lượt là $3$; $5$; $6$; $7$; $9$; $10$.
+a) Lập bảng tần số ghép nhóm theo mẫu sau:
+$\begin{array}{|c|c|c|c|c|c|c|c|}\hline \text{Nhóm} & [90;95) & [95;100) & [100;105) & [105;110) & [110;115) & [115;120) & \text{Tổng} \\ \hline \text{Tần số } (n) & \ldots & \ldots & \ldots & \ldots & \ldots & \ldots & N=\ldots \\ \hline\end{array}$
+b) Xác định tần số tương đối của nhóm $[105;110)$.
+c) Nhóm công nhân hoàn thành bài thi muộn nhất chiếm bao nhiêu phần trăm?
+d) Tính số công nhân đã hoàn thành bài thi trước khi hết giờ trên $20$ phút.
+
+Bài giải:
+a) Đọc chiều cao các cột của biểu đồ, ta có bảng tần số ghép nhóm:
+$\begin{array}{|c|c|c|c|c|c|c|c|}\hline \text{Nhóm} & [90;95) & [95;100) & [100;105) & [105;110) & [110;115) & [115;120) & \text{Tổng} \\ \hline \text{Tần số } (n) & 3 & 5 & 6 & 7 & 9 & 10 & N=40 \\ \hline\end{array}$
+Tổng số công nhân là $N=3+5+6+7+9+10=40$.
+b) Nhóm $[105;110)$ có tần số $n=7$.
+Tần số tương đối của nhóm này là $f=\dfrac{7}{40}\cdot100\%=17{,}5\%$.
+c) Nhóm công nhân hoàn thành bài thi muộn nhất là nhóm $[115;120)$, có tần số $10$.
+Tỉ lệ của nhóm này là $\dfrac{10}{40}\cdot100\%=25\%$.
+d) Thời gian làm bài tối đa là $120$ phút.
+Hoàn thành trước khi hết giờ trên $20$ phút nghĩa là thời gian làm bài ít hơn $120-20=100$ phút.
+Các nhóm thoả mãn là $[90;95)$ và $[95;100)$ với tần số $3$ và $5$, nên số công nhân cần tìm là $3+5=8$ (công nhân).
+Vậy tần số tương đối của nhóm $[105;110)$ là $17{,}5\%$, nhóm hoàn thành muộn nhất chiếm $25\%$ và có $8$ công nhân hoàn thành bài thi trước khi hết giờ trên $20$ phút.
+
+=== NDB03707
+@ly_thuyet:
+##TC
+- **Phép thử ngẫu nhiên** là hành động (hay một số hành động làm liên tiếp hoặc đồng thời) mà không biết trước kết quả nhưng liệt kê được mọi kết quả có thể xảy ra.
+- **Không gian mẫu** $\Omega$ là tập hợp mọi kết quả có thể xảy ra của phép thử; $n(\Omega)$ là số phần tử của $\Omega$. Các kết quả trong $\Omega$ phải đồng khả năng thì mới dùng được để tính xác suất.
+- Phép thử có hai hành động (lấy hai vật, gieo hai lần): mỗi kết quả là một **cặp** $(a;b)$, trong đó $a$ là kết quả của hành động thứ nhất, $b$ của hành động thứ hai.
+- Lấy **lần lượt, có hoàn lại** (hay gieo hai lần): $a$ và $b$ có thể bằng nhau, cặp $(a;b)$ và $(b;a)$ là hai kết quả khác nhau.
+- Lấy **lần lượt, không hoàn lại**: $a\ne b$, cặp $(a;b)$ và $(b;a)$ là hai kết quả khác nhau.
+- Lấy **đồng thời** hai vật giống nhau: không phân biệt thứ tự, cặp $(a;b)$ và $(b;a)$ chỉ là một kết quả, và $a\ne b$.
+- Gieo hai con xúc xắc (dù đồng thời hay lần lượt): mỗi con cho kết quả độc lập nên $(a;b)$ và $(b;a)$ là hai kết quả khác nhau, $\Omega$ gồm $36$ cặp.
+
+##PP Mô tả không gian mẫu và đếm $n(\Omega)$
+Xác định hành động và kết quả của một lần: lấy vật gì, ghi số nào, gieo mấy lần.
+Xác định thứ tự có được phân biệt không (lấy lần lượt hay đồng thời) và vật được lấy ra có hoàn lại hay không.
+Liệt kê có hệ thống mọi kết quả (viết theo bảng hai chiều, theo sơ đồ cây, hoặc cố định phần tử thứ nhất rồi ghép với các phần tử còn lại).
+Đếm số kết quả để được $n(\Omega)$ và nêu rõ các kết quả đồng khả năng.
+
+##CY
+- Cùng một bộ vật nhưng lấy lần lượt và lấy đồng thời cho hai không gian mẫu khác nhau; đọc kĩ đề trước khi liệt kê.
+- Lấy lần lượt không hoàn lại thì $(1;2)$ và $(2;1)$ là hai kết quả; chỉ khi lấy đồng thời mới coi là một.
+- Không quên các cặp có hai thành phần bằng nhau khi có hoàn lại hoặc khi gieo xúc xắc.
+
+@vi_du:
+##VD
+Một hộp kín đựng $4$ quả bóng giống nhau, được đánh số $1$; $2$; $3$; $4$. Lấy ngẫu nhiên hai quả bóng. Mô tả không gian mẫu của phép thử trong các trường hợp sau:
+a) Lấy lần lượt hai quả bóng từ hộp, quả bóng lấy ra lần đầu không trả lại vào hộp.
+b) Lấy lần lượt hai quả bóng từ hộp, quả bóng lấy ra lần đầu được trả lại vào hộp.
+c) Lấy đồng thời hai quả bóng từ hộp.
+
+Bài giải:
+a) Kết quả của phép thử là cặp số $(a;b)$, trong đó $a$, $b$ lần lượt là số ghi trên quả bóng lấy ở lần thứ nhất và lần thứ hai.
+Vì quả bóng lấy lần đầu không trả lại nên $a\ne b$.
+$\Omega=\{(1;2);(1;3);(1;4);(2;1);(2;3);(2;4);(3;1);(3;2);(3;4);(4;1);(4;2);(4;3)\}$.
+Các cặp $(1;2)$ và $(2;1)$ là hai kết quả khác nhau vì thứ tự lấy khác nhau, nên $n(\Omega)=12$.
+b) Quả bóng lấy lần đầu được trả lại nên ngoài $12$ kết quả ở câu a còn có thêm bốn kết quả có hai số bằng nhau là $(1;1)$, $(2;2)$, $(3;3)$, $(4;4)$.
+Do đó $n(\Omega)=12+4=16$.
+c) Lấy đồng thời hai quả bóng giống nhau thì không phân biệt thứ tự, nên $(1;2)$ và $(2;1)$ chỉ là một kết quả.
+$\Omega=\{(1;2);(1;3);(1;4);(2;3);(2;4);(3;4)\}$, có $n(\Omega)=6$.
+Vậy $\Omega$ có $12$ phần tử ở câu a, $16$ phần tử ở câu b và $6$ phần tử ở câu c.
+
+##VD
+Cho hai con xúc xắc $6$ mặt cân đối và đồng chất giống hệt nhau.
+a) Mô tả không gian mẫu của phép thử "Tung lần lượt hai con xúc xắc".
+b) Mô tả không gian mẫu của phép thử "Tung đồng thời hai con xúc xắc".
+
+Bài giải:
+a) Tung lần lượt nên phân biệt con tung lần thứ nhất và con tung lần thứ hai.
+Kết quả là cặp $(a;b)$ với $a$, $b$ là số chấm ở lần tung thứ nhất và lần tung thứ hai, mỗi số nhận các giá trị từ $1$ đến $6$.
+Ta có bảng hai chiều (hàng là $a$, cột là $b$):
+$\begin{array}{|c|c|c|c|c|c|c|}\hline a\backslash b & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline 1 & (1;1) & (1;2) & (1;3) & (1;4) & (1;5) & (1;6) \\ \hline 2 & (2;1) & (2;2) & (2;3) & (2;4) & (2;5) & (2;6) \\ \hline 3 & (3;1) & (3;2) & (3;3) & (3;4) & (3;5) & (3;6) \\ \hline 4 & (4;1) & (4;2) & (4;3) & (4;4) & (4;5) & (4;6) \\ \hline 5 & (5;1) & (5;2) & (5;3) & (5;4) & (5;5) & (5;6) \\ \hline 6 & (6;1) & (6;2) & (6;3) & (6;4) & (6;5) & (6;6) \\ \hline\end{array}$
+Bảng có $6\cdot6=36$ ô nên $n(\Omega)=36$.
+b) Dù tung đồng thời, mỗi con xúc xắc vẫn cho kết quả độc lập với con kia.
+Kết quả con thứ nhất ra $1$ chấm, con thứ hai ra $2$ chấm và kết quả con thứ nhất ra $2$ chấm, con thứ hai ra $1$ chấm là hai khả năng khác nhau.
+Vì vậy không gian mẫu giống hệt câu a và $n(\Omega)=36$.
+Vậy không gian mẫu của cả hai phép thử đều gồm $36$ cặp $(a;b)$ ở bảng trên, $n(\Omega)=36$.
+
+=== NDB03708
+@ly_thuyet:
+##TC
+- Phép thử một hành động: rút một thẻ, lấy một viên bi, viết một số, quay một vòng quay chia hình quạt bằng nhau... Mỗi kết quả của phép thử là một thẻ, một viên bi, một số, một hình quạt.
+- Khi các kết quả đồng khả năng, xác suất của biến cố $E$ là $P(E)=\dfrac{n(E)}{n(\Omega)}$, trong đó $n(E)$ là số kết quả thuận lợi cho $E$ và $n(\Omega)$ là số phần tử của không gian mẫu.
+- **Kết quả thuận lợi** cho $E$ là kết quả của phép thử làm cho $E$ xảy ra.
+- $0\le P(E)\le1$; biến cố không thể xảy ra có xác suất $0$, biến cố chắc chắn xảy ra có xác suất $1$.
+- Số chia cho $m$ dư $r$ có dạng $mk+r$; số nguyên tố là số tự nhiên lớn hơn $1$ chỉ có hai ước là $1$ và chính nó (số $1$ không phải số nguyên tố).
+
+##PP Tính xác suất khi phép thử có một hành động
+Mô tả không gian mẫu $\Omega$, đếm $n(\Omega)$ và nêu lí do các kết quả đồng khả năng (các thẻ cùng loại, các hình quạt như nhau, ...).
+Hiểu đúng biến cố $E$ và liệt kê các kết quả thuận lợi cho $E$ trong $\Omega$ (đổi điều kiện thành dạng cụ thể, chẳng hạn $8k+5$).
+Đếm số kết quả thuận lợi $n(E)$.
+Tính $P(E)=\dfrac{n(E)}{n(\Omega)}$, rút gọn rồi kết luận.
+
+##CY
+- Liệt kê đủ hai đầu của dãy số; số đầu tiên (như số $5$ khi tìm số chia $8$ dư $5$) rất dễ bị bỏ sót.
+- Số $1$ không phải là số nguyên tố nên là kết quả thuận lợi cho biến cố "không phải số nguyên tố".
+- Biến cố có thể ghi điều kiện phủ định ("không phải"), đọc kĩ để chọn đúng nhóm kết quả.
+- Đề không nói "cân đối, đồng chất" mà các thẻ cùng loại, các hình quạt như nhau thì vẫn coi các kết quả đồng khả năng.
+
+@vi_du:
+##VD
+Một hộp có $60$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$, $2$, $3$, $\ldots$, $60$; hai thẻ khác nhau thì ghi hai số khác nhau.
+Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:
+a) "Số xuất hiện trên thẻ được rút ra là số nhỏ hơn $31$".
+b) "Số xuất hiện trên thẻ được rút ra là số chia cho $8$ dư $5$".
+
+Bài giải:
+Các thẻ cùng loại nên các kết quả có thể xảy ra là đồng khả năng.
+Không gian mẫu: $\Omega=\{1;2;3;\ldots;60\}$ có $n(\Omega)=60$ kết quả.
+a) Các kết quả thuận lợi cho biến cố "số nhỏ hơn $31$" là $1;2;3;\ldots;30$, có $30$ kết quả.
+Xác suất của biến cố ở ý a là $P=\dfrac{30}{60}=\dfrac{1}{2}$.
+b) Số chia cho $8$ dư $5$ có dạng $8k+5$ nên các kết quả thuận lợi là $5;13;21;29;37;45;53$, có $7$ kết quả.
+Xác suất của biến cố ở ý b là $P=\dfrac{7}{60}$.
+Vậy xác suất của biến cố ở ý a là $\dfrac{1}{2}$ và xác suất của biến cố ở ý b là $\dfrac{7}{60}$.
+
+##VD
+Một tấm bìa cứng hình tròn được chia thành $20$ hình quạt như nhau, đánh số từ $1$; $2$; $3$; $\ldots$; $20$ và được gắn vào trục quay có mũi tên cố định ở tâm. Xét phép thử "Quay đĩa tròn một lần". Tính xác suất của biến cố $A$: "Số trên hình quạt mà mũi tên chỉ vào không phải là số nguyên tố".
+
+Bài giải:
+Không gian mẫu: $\Omega=\{1;2;3;\ldots;20\}$, có $n(\Omega)=20$ kết quả.
+Vì $20$ hình quạt như nhau nên $20$ kết quả này đồng khả năng.
+Các số nguyên tố trong $\Omega$ là $2;3;5;7;11;13;17;19$ (có $8$ số).
+Các kết quả thuận lợi cho biến cố $A$ là các số còn lại: $1;4;6;8;9;10;12;14;15;16;18;20$.
+Có $12$ kết quả thuận lợi cho biến cố $A$ (kể cả số $1$ vì $1$ không phải số nguyên tố).
+Xác suất của biến cố $A$ là $P(A)=\dfrac{12}{20}=\dfrac{3}{5}=0{,}6$.
+Vậy xác suất của biến cố $A$ là $0{,}6$.
+
+=== NDB03709
+@ly_thuyet:
+##TC
+- Phép thử hai hành động (lấy hai vật, gieo hai lần): mỗi kết quả là một cặp. Lấy lần lượt (có hoặc không hoàn lại), gieo hai lần hay gieo hai con xúc xắc thì cặp có thứ tự, $(a;b)$ và $(b;a)$ là hai kết quả khác nhau; lấy đồng thời thì cặp không phân biệt thứ tự.
+- Khi các kết quả đồng khả năng, $P(E)=\dfrac{n(E)}{n(\Omega)}$ với $n(E)$ là số cặp thuận lợi cho biến cố $E$.
+- Lấy đồng thời hai vật: mỗi kết quả là một cặp không phân biệt thứ tự; các vật cùng màu hay cùng loại vẫn là các vật khác nhau nên phải đặt tên (chẳng hạn $V_1$, $V_2$, $N_1$) khi liệt kê.
+- Gieo hai lần (hay hai con xúc xắc): biến cố "tổng bằng $k$", "tích bằng $k$" đếm các cặp $(a;b)$ thoả điều kiện trong bảng hai chiều; gieo hai con xúc xắc $6$ mặt thì $n(\Omega)=6\cdot6=36$.
+- Tích hai số nguyên chia hết cho số nguyên tố $p$ khi và chỉ khi có ít nhất một thừa số chia hết cho $p$.
+
+##PP Tính xác suất khi phép thử có hai hành động
+Đặt tên cho từng vật (nếu cần), xác định lấy lần lượt hay đồng thời, có hoàn lại hay không, từ đó chọn cách ghi kết quả là cặp có thứ tự hay không có thứ tự.
+Liệt kê có hệ thống mọi cặp (cố định phần tử đầu rồi ghép với các phần tử còn lại, hoặc dùng bảng hai chiều) để được $\Omega$, đếm $n(\Omega)$ và nêu lí do đồng khả năng.
+Chuyển điều kiện của biến cố $E$ thành điều kiện cụ thể trên cặp (khác màu, tổng bằng $k$, tích chia hết cho $3$...), rồi chọn các cặp thuận lợi.
+Đếm $n(E)$, tính $P(E)=\dfrac{n(E)}{n(\Omega)}$ và rút gọn.
+
+##CY
+- Cặp $(a;b)$ và $(b;a)$ chỉ là một kết quả khi lấy đồng thời; nhưng là hai kết quả khi lấy lần lượt hay gieo hai lần.
+- Hai viên bi cùng màu vẫn là hai viên khác nhau, phải liệt kê cả cặp "hai viên cùng màu" trong không gian mẫu.
+- Điều kiện "ít nhất một số chia hết cho $3$" hay "tích chia hết cho $3$" dễ sót khi liệt kê trực tiếp; có thể tìm các cặp không thoả rồi loại khỏi $\Omega$, nhưng vẫn phải liệt kê đủ.
+
+@vi_du:
+##VD
+Một hộp có chứa ba viên bi vàng ($V_1$, $V_2$, $V_3$) và hai viên bi nâu ($N_1$, $N_2$). Các viên bi có kích thước và khối lượng như nhau. Lấy ngẫu nhiên đồng thời hai viên bi trong hộp. Tính xác suất của biến cố: "Hai viên bi được lấy ra khác màu".
+
+Bài giải:
+Mỗi kết quả của phép thử là một cặp hai viên bi (không phân biệt thứ tự), nên không gian mẫu là:
+$\Omega=\{(V_1;V_2);(V_1;V_3);(V_1;N_1);(V_1;N_2);(V_2;V_3);(V_2;N_1);(V_2;N_2);(V_3;N_1);(V_3;N_2);(N_1;N_2)\}$.
+Không gian mẫu có $n(\Omega)=10$ kết quả đồng khả năng (các viên bi có kích thước và khối lượng như nhau).
+Gọi $E$ là biến cố "Hai viên bi được lấy ra khác màu".
+Các kết quả thuận lợi cho biến cố $E$ là $(V_1;N_1)$, $(V_1;N_2)$, $(V_2;N_1)$, $(V_2;N_2)$, $(V_3;N_1)$, $(V_3;N_2)$.
+Có $6$ kết quả thuận lợi cho biến cố $E$.
+Xác suất của biến cố $E$ là $P(E)=\dfrac{6}{10}=\dfrac{3}{5}=0{,}6$.
+Vậy xác suất của biến cố "Hai viên bi được lấy ra khác màu" là $0{,}6$.
+
+##VD
+Tung đồng thời hai con xúc xắc $6$ mặt cân đối và đồng chất. Gọi $(a;b)$ là kết quả, trong đó $a$ là số chấm xuất hiện ở con thứ nhất, $b$ là số chấm xuất hiện ở con thứ hai. Tính xác suất của các biến cố sau:
+a) $E$: "Tổng số chấm hai con xúc xắc bằng $9$".
+b) $F$: "Tích số chấm hai con xúc xắc là số chẵn".
+
+Bài giải:
+Mỗi con xúc xắc cho kết quả độc lập với con kia nên $(a;b)$ và $(b;a)$ là hai kết quả khác nhau, với $a$, $b$ nhận các giá trị $1$; $2$; $3$; $4$; $5$; $6$.
+Không gian mẫu gồm các cặp $(a;b)$ như vậy, có $n(\Omega)=6\cdot6=36$ kết quả.
+Hai con xúc xắc cân đối và đồng chất nên $36$ kết quả này đồng khả năng.
+a) Các kết quả thuận lợi cho biến cố $E$ là $(3;6)$, $(4;5)$, $(5;4)$, $(6;3)$, có $4$ kết quả.
+Xác suất của biến cố $E$ là $P(E)=\dfrac{4}{36}=\dfrac{1}{9}$.
+b) Tích hai số chấm là số lẻ khi cả hai số chấm đều lẻ, tức $a$, $b$ đều thuộc $\{1;3;5\}$.
+Các kết quả có tích lẻ là $(1;1)$, $(1;3)$, $(1;5)$, $(3;1)$, $(3;3)$, $(3;5)$, $(5;1)$, $(5;3)$, $(5;5)$, có $9$ kết quả.
+Mọi kết quả còn lại của $\Omega$ có ít nhất một số chấm chẵn nên tích là số chẵn.
+Số kết quả thuận lợi cho biến cố $F$ là $36-9=27$.
+Xác suất của biến cố $F$ là $P(F)=\dfrac{27}{36}=\dfrac{3}{4}$.
+Vậy $P(E)=\dfrac{1}{9}$ và $P(F)=\dfrac{3}{4}$.
+
+## GHI CHÚ CHO CEO
+
+**Bảng nguồn của từng ví dụ** (`tr.` = số trang in ở chân trang sách Thầy Cường Pleiku, tệp `sach-hk2.txt`/`.pdf`):
+
+| Dạng | Ví dụ 1 | Ví dụ 2 |
+|---|---|---|
+| NDB03701 | sách kì 2 tr.58 ví dụ (điểm thi 30 học sinh; ý b do tôi thêm, tính từ bảng tần số của sách) | đề thi B056-04 Bài I (bóng đèn) |
+| NDB03702 | đề thi B056-07 Bài I.1 | đề thi B057-16 Bài 1.1 (T902) |
+| NDB03703 | đề thi B056-01 Bài 1.1 (biểu đồ dấu thanh) | đề thi B057-08 Đề 902 Bài 1 |
+| NDB03704 | đề thi B056-11 Bài 1.1 | đề thi B057-08 Đề 902 Bài II (cây bạch đàn; trạm soát thay, số liệu đọc từ ảnh trang p-3) |
+| NDB03705 | đề thi B056-15 Bài I.1 | đề thi B057-11 Bài 1.1 |
+| NDB03706 | đề thi B056-10 Bài 1.1 | đề thi B056-14 Bài 1.1 |
+| NDB03707 | sách kì 2 tr.81–82 Ví dụ 1 | sách kì 2 tr.83 Ví dụ 2 (xúc xắc) |
+| NDB03708 | đề thi B056-02 Bài 7a | đề thi B056-07 Bài I.2 |
+| NDB03709 | đề thi B057-11 Bài 1.2 | sách kì 2 tr.89 Bài tập tương tự ý a, b (hai xúc xắc; trạm soát thay) |
+
+Tổng: đề thi 14 · sách 4 · mô tả 0 · tự đặt 0 (18 ví dụ). Số trang sách đã đối chiếu PDF (số trang PDF trùng số in ở chân trang).
+
+**CẦN HÌNH** (đề thường kèm hình; ô ví dụ chỉ có chữ):
+- NDB03703 — biểu đồ cột tần số / tần số tương đối. VD1 là biểu đồ cột (đề gốc có hình, tôi chuyển thành lời: nêu sáu chiều cao cột); VD2 yêu cầu vẽ biểu đồ cột, lời giải chỉ mô tả cách vẽ bằng lời (hình giải gốc: B057-08_d902_b1_lg.png).
+- NDB03706 — biểu đồ tần số ghép nhóm dạng cột. Cả hai VD là biểu đồ gốc có hình (hình gốc: b056-10_h1_1.png, b056-14_h1_1.png), tôi nêu chiều cao các cột bằng lời trong đề. Hình quạt tròn và biểu đồ đoạn thẳng chỉ nằm ở lý thuyết NDB03703, chưa có ví dụ vì đề thi không có.
+- NDB03708 VD2 (đĩa quay 20 hình quạt) đề gốc có hình, nhưng đề hiểu được trọn vẹn bằng lời nên không cần hình.
+
+**Điểm cần CEO biết:**
+1. NDB03703 VD1: đề gốc trích một khổ thơ của Lưu Quang Vũ rồi cho biểu đồ dấu thanh; tôi KHÔNG chép khổ thơ (không cần cho lời giải) mà chỉ nêu "một khổ thơ gồm bốn dòng" và giữ nguyên số liệu (12; 10; 4; 1; 1; 5, đã đếm lại bằng máy khớp tổng 33, sắc = 10, nặng = 5). Trạm soát đã đối chiếu ảnh trang đề gốc (B056-01 p-1): nhãn và số đầu cột ngang 12, sắc 10, huyền 4, hỏi 1, ngã 1, nặng 5, khớp; đề được viết lại theo đúng nhãn "ngang" của biểu đồ.
+2. NDB03706 VD1 và VD2: chiều cao các cột đã được trạm soát đối chiếu ảnh trang đề gốc (B056-10 p-1: 5; 8; 12; 20; 15 · B056-14 p-1: 3; 5; 6; 7; 9; 10), khớp. VD2 ý d "trước khi hết giờ trên 20 phút" hiểu là thời gian làm bài ít hơn 100 phút (mốc 100 trùng đầu mút nhóm) — cách hiểu của hồ sơ, đáp số 8.
+3. NDB03706: bỏ B056-12 và B057-02 vì chiều cao các cột không đủ nêu thành lời (B057-02 còn có nhóm $[150;158)$ rộng khác các nhóm kia).
+4. NDB03702 VD2 (B057-16): đề không nêu mức làm tròn nên tôi ghi "làm tròn một chữ số thập phân của phần trăm" vào đề (theo quy ước K9 "0,1 %") và nêu chú ý tổng $100{,}1\%$.
+5. NDB03702 mô tả có "ô còn thiếu" và "ước lượng xác suất bằng tần số tương đối": hồ sơ không có câu đề thi tương ứng, hai ví dụ chỉ phủ phần đọc bảng và tần số tương đối; hai ý này mới nằm ở lý thuyết. Có thể bổ sung ví dụ tự đặt nếu CEO muốn.
+6. NDB03704 mô tả có "mỗi mức phân loại ứng với một nhóm (cỡ áo, AQI, HDI)": hồ sơ và sách kì 2 không có bài nào, nên hai ví dụ đều là nhóm dạng $[a;b)$; phần "mức phân loại" mới nằm ở lý thuyết. VD2 cũ (B057-08 Đề 901 Bài II) trùng kiểu và gần trùng số liệu với VD1 (cùng 40 chiều cao học sinh, cùng bốn nhóm) nên trạm soát thay bằng B057-08 Đề 902 Bài II (số thập phân, năm nhóm); đề in thiếu dấu ")" ở bốn nhóm sau, đã viết lại đúng kí hiệu $[a;b)$.
+7. NDB03707 không có câu đề thi nào trong hồ sơ; hai ví dụ lấy từ sách. Lý thuyết cố ý không dùng công thức tổ hợp / chỉnh hợp (bị cấm ở mục Đại K9), chỉ liệt kê. Quy ước "tung đồng thời hai xúc xắc vẫn $36$ kết quả" theo sách.
+8. NDB03709: hai ví dụ cũ đều là "lấy đồng thời" (bi khác màu, thẻ tích chia hết cho $3$); trạm soát đổi VD2 sang ý còn thiếu của mô tả "gieo hai lần, tổng / tích" (sách kì 2 tr.89, sách không có lời giải, lời giải do trạm soát viết và kiểm bằng máy). Câu B056-02 Bài 7b không còn dùng làm ví dụ.
+9. NDB03701 VD1 ý b do trạm soạn thêm (sách chỉ có phần lập bảng); trạm soát viết lại thành "tỉ lệ phần trăm số học sinh đạt từ $9$ điểm trở lên" và ghi mức làm tròn ngay trong đề.
+10. Chưa thử được trên giao diện app (chỉ chạy máy kiểm khuôn và thử số bằng `thu.mjs`); các bảng `array` chưa xem hiển thị thật.

@@ -1,0 +1,644 @@
+=== NDB03684
+@ly_thuyet:
+##TC
+- Phương trình bậc hai một ẩn có dạng $ax^2+bx+c=0$ với $a\ne0$. Biệt thức $\Delta=b^2-4ac$.
+- Nếu $\Delta>0$: phương trình có hai nghiệm phân biệt $x_1=\dfrac{-b+\sqrt{\Delta}}{2a}$, $x_2=\dfrac{-b-\sqrt{\Delta}}{2a}$. Nếu $\Delta=0$: phương trình có nghiệm kép $x_1=x_2=-\dfrac{b}{2a}$. Nếu $\Delta<0$: phương trình vô nghiệm.
+- Khi $b=2b'$ (hệ số $b$ chẵn) dùng biệt thức rút gọn $\Delta'=b'^2-ac$ (có $\Delta=4\Delta'$ nên $\Delta'$ cùng dấu với $\Delta$). Nếu $\Delta'>0$: $x_{1,2}=\dfrac{-b'\pm\sqrt{\Delta'}}{a}$. Nếu $\Delta'=0$: nghiệm kép $x=-\dfrac{b'}{a}$. Nếu $\Delta'<0$: vô nghiệm.
+- Nhẩm nghiệm: nếu $a+b+c=0$ thì phương trình có hai nghiệm $x=1$ và $x=\dfrac{c}{a}$; nếu $a-b+c=0$ thì có hai nghiệm $x=-1$ và $x=-\dfrac{c}{a}$.
+
+##PP Giải phương trình bậc hai bằng công thức nghiệm
+Đưa phương trình về dạng $ax^2+bx+c=0$ rồi xác định $a$, $b$, $c$ (kể cả dấu); thử nhẩm nghiệm bằng $a+b+c$ và $a-b+c$.
+Chọn biệt thức: $b$ chẵn thì dùng $\Delta'=b'^2-ac$, $b$ lẻ thì dùng $\Delta=b^2-4ac$; tính rồi xét dấu.
+Nêu số nghiệm theo dấu của biệt thức: dương thì hai nghiệm phân biệt, bằng $0$ thì nghiệm kép, âm thì vô nghiệm.
+Thay số vào đúng công thức nghiệm tương ứng, rút gọn từng nghiệm về dạng tối giản.
+Kết luận bằng lời.
+
+##CY
+- Công thức nghiệm với $\Delta$ chia cho $2a$, còn công thức với $\Delta'$ chia cho $a$; không trộn hai công thức.
+- Hệ số $b$ âm thì $-b$ là số dương: $b=-9$ thì $-b=9$; không bỏ sót dấu của $a$, $b$, $c$.
+- $\Delta=0$ vẫn có nghiệm (nghiệm kép), chỉ ghi một giá trị; chỉ khi $\Delta<0$ mới kết luận vô nghiệm.
+
+@vi_du:
+##VD
+Giải phương trình $3x^2+7x+2=0$.
+
+Bài giải:
+Ta có $a=3$, $b=7$, $c=2$.
+$\Delta=b^2-4ac=7^2-4\cdot3\cdot2=25>0$ nên $\sqrt{\Delta}=5$.
+Vì $\Delta>0$ nên phương trình có hai nghiệm phân biệt:
+$x_1=\dfrac{-7+5}{2\cdot3}=-\dfrac{1}{3}$
+$x_2=\dfrac{-7-5}{2\cdot3}=-2$
+Vậy phương trình đã cho có hai nghiệm là $x=-2$ và $x=-\dfrac{1}{3}$.
+
+##VD
+Giải các phương trình sau:
+a) $6x^2-4x-1=0$;
+b) $4x^2-12x+9=0$;
+c) $x^2-2x+5=0$.
+
+Bài giải:
+a) Ta có $a=6$, $b'=-2$, $c=-1$ (hệ số $b$ chẵn nên dùng $\Delta'$).
+$\Delta'=(-2)^2-6\cdot(-1)=4+6=10>0$
+Vì $\Delta'>0$ nên phương trình có hai nghiệm phân biệt:
+$x_1=\dfrac{2+\sqrt{10}}{6}$; $x_2=\dfrac{2-\sqrt{10}}{6}$
+b) Ta có $a=4$, $b'=-6$, $c=9$.
+$\Delta'=(-6)^2-4\cdot9=36-36=0$
+Vì $\Delta'=0$ nên phương trình có nghiệm kép:
+$x_1=x_2=-\dfrac{b'}{a}=\dfrac{6}{4}=\dfrac{3}{2}$
+c) Ta có $a=1$, $b'=-1$, $c=5$.
+$\Delta'=(-1)^2-1\cdot5=-4<0$
+Vì $\Delta'<0$ nên phương trình vô nghiệm.
+Vậy ý a) phương trình có hai nghiệm $x=\dfrac{2+\sqrt{10}}{6}$ và $x=\dfrac{2-\sqrt{10}}{6}$; ý b) phương trình có nghiệm kép $x=\dfrac{3}{2}$; ý c) phương trình vô nghiệm.
+
+=== NDB03687
+@ly_thuyet:
+##TC
+- Phương trình $ax^2+bx+c=0$ với $a$, $b$, $c$ chứa tham số $m$ chỉ là phương trình bậc hai khi $a\ne0$. Khi $a=0$ phương trình trở thành $bx+c=0$, không còn là phương trình bậc hai, phải xét riêng.
+- Với $a\ne0$: phương trình có hai nghiệm phân biệt khi $\Delta>0$; có nghiệm kép khi $\Delta=0$; vô nghiệm khi $\Delta<0$; có nghiệm (kể cả nghiệm kép) khi $\Delta\ge0$. Khi $b=2b'$ thì dùng $\Delta'=b'^2-ac$ với cùng các điều kiện.
+- Với đề "có nghiệm" hoặc "vô nghiệm" mà hệ số $a$ chứa $m$: ngoài trường hợp $a\ne0$ còn phải xét giá trị của $m$ làm $a=0$ xem phương trình $bx+c=0$ khi đó có nghiệm hay vô nghiệm.
+
+##PP Biện luận số nghiệm của phương trình bậc hai chứa tham số
+Xác định $a$, $b$ (hoặc $b'$), $c$ theo $m$; nếu $a$ chứa $m$ thì nêu điều kiện $a\ne0$.
+Tính $\Delta$ (hoặc $\Delta'$) theo $m$ và rút gọn về dạng đơn giản nhất.
+Lập điều kiện theo yêu cầu của đề: $\Delta>0$ (hai nghiệm phân biệt), $\Delta=0$ (nghiệm kép), $\Delta<0$ (vô nghiệm), $\Delta\ge0$ (có nghiệm); giải bất phương trình hoặc phương trình ẩn $m$.
+Đối chiếu với điều kiện $a\ne0$; với đề "có nghiệm" hoặc "vô nghiệm" xét thêm trường hợp $a=0$.
+Kết luận bằng lời cho từng yêu cầu.
+
+##CY
+- Quên điều kiện $a\ne0$ khi $a$ chứa $m$ là sai sót hay gặp nhất: giá trị $m$ làm $a=0$ phải bị loại khỏi các trường hợp "hai nghiệm phân biệt", "nghiệm kép".
+- "Phương trình có nghiệm" khác "phương trình có hai nghiệm": với $a$ chứa $m$, trường hợp $a=0$ có thể vẫn cho một nghiệm (khi đó giá trị $m$ ấy thuộc "có nghiệm", không thuộc "vô nghiệm").
+- Bất phương trình ẩn $m$ có hệ số âm của $m$ thì đổi chiều khi chia hai vế.
+
+@vi_du:
+##VD
+Cho phương trình $x^2-4x+m+1=0$ ($m$ là tham số). Tìm $m$ để phương trình:
+a) có hai nghiệm phân biệt;
+b) có nghiệm kép;
+c) vô nghiệm.
+
+Bài giải:
+Phương trình có $a=1$, $b'=-2$, $c=m+1$.
+$\Delta'=(-2)^2-1\cdot(m+1)=4-m-1=3-m$
+a) Phương trình có hai nghiệm phân biệt khi $\Delta'>0$, tức là $3-m>0$, suy ra $m<3$.
+b) Phương trình có nghiệm kép khi $\Delta'=0$, tức là $3-m=0$, suy ra $m=3$.
+c) Phương trình vô nghiệm khi $\Delta'<0$, tức là $3-m<0$, suy ra $m>3$.
+Vậy phương trình có hai nghiệm phân biệt khi $m<3$, có nghiệm kép khi $m=3$ và vô nghiệm khi $m>3$.
+
+##VD
+Cho phương trình $mx^2-2(m-1)x+m-3=0$ ($m$ là tham số). Tìm $m$ để phương trình:
+a) có hai nghiệm phân biệt;
+b) có nghiệm kép;
+c) vô nghiệm;
+d) có nghiệm.
+
+Bài giải:
+Phương trình có $a=m$, $b'=-(m-1)$, $c=m-3$.
+Với $m=0$, phương trình trở thành $2x-3=0$, có một nghiệm $x=\dfrac{3}{2}$.
+Với $m\ne0$, phương trình là phương trình bậc hai và:
+$\Delta'=(m-1)^2-m(m-3)$
+$\Delta'=m^2-2m+1-m^2+3m$
+$\Delta'=m+1$
+a) Phương trình có hai nghiệm phân biệt khi $m\ne0$ và $\Delta'>0$, tức là $m\ne0$ và $m+1>0$.
+Suy ra $m>-1$ và $m\ne0$.
+b) Phương trình có nghiệm kép khi $m\ne0$ và $\Delta'=0$, tức là $m+1=0$, suy ra $m=-1$.
+Giá trị $m=-1$ thoả mãn $m\ne0$.
+c) Với $m=0$ phương trình có nghiệm nên $m=0$ không thoả mãn.
+Với $m\ne0$, phương trình vô nghiệm khi $\Delta'<0$, tức là $m+1<0$, suy ra $m<-1$ (thoả mãn $m\ne0$).
+d) Với $m\ne0$, phương trình có nghiệm khi $\Delta'\ge0$, tức là $m+1\ge0$, suy ra $m\ge-1$ và $m\ne0$.
+Với $m=0$ phương trình cũng có nghiệm nên $m=0$ thoả mãn.
+Do đó phương trình có nghiệm khi $m\ge-1$.
+Vậy phương trình có hai nghiệm phân biệt khi $m>-1$ và $m\ne0$; có nghiệm kép khi $m=-1$; vô nghiệm khi $m<-1$; có nghiệm khi $m\ge-1$.
+
+=== NDB03688
+@ly_thuyet:
+##TC
+- Phương trình bậc hai $ax^2+bx+c=0$ ($a\ne0$) có hai nghiệm phân biệt khi và chỉ khi $\Delta=b^2-4ac>0$ (hoặc $\Delta'=b'^2-ac>0$ khi $b=2b'$).
+- Khi $a$ và $c$ trái dấu ($ac<0$) thì $-4ac>0$ và $b^2\ge0$ nên $\Delta=b^2-4ac>0$: phương trình luôn có hai nghiệm phân biệt, không cần tính thêm.
+- Để chứng minh $\Delta>0$ với mọi $m$: đưa $\Delta$ về dạng (biểu thức chứa $m$)$^2+k$ với $k>0$ bằng cách hoàn thành bình phương; vì (biểu thức)$^2\ge0$ nên $\Delta\ge k>0$.
+
+##PP Chứng minh phương trình luôn có hai nghiệm phân biệt với mọi $m$
+Xác định $a$, $b$, $c$ theo $m$ (và kiểm tra $a\ne0$ với mọi $m$).
+Kiểm tra nhanh $ac<0$ với mọi $m$; nếu đúng thì kết luận luôn, nếu không thì tính $\Delta$ (hoặc $\Delta'$) theo $m$.
+Biến đổi $\Delta$ về dạng (biểu thức)$^2+k$ với $k$ là số dương bằng cách hoàn thành bình phương.
+Dùng (biểu thức)$^2\ge0$ để suy ra $\Delta\ge k>0$ với mọi $m$, rồi kết luận.
+
+##CY
+- Không chỉ khai triển $\Delta$ rồi nhận xét "luôn dương": phải viết được $\Delta$ dưới dạng bình phương cộng số dương (hoặc dùng $ac<0$) và nêu lí do.
+- Phải đủ hai bước: $\Delta=\text{bình phương}+k$ và $\text{bình phương}\ge0$, nên $\Delta\ge k>0$. Nếu chỉ được $\Delta\ge0$ thì mới kết luận có nghiệm, chưa đủ để nói hai nghiệm phân biệt.
+
+@vi_du:
+##VD
+Cho phương trình $x^2-mx-4=0$ (1). Chứng minh phương trình (1) luôn có hai nghiệm phân biệt với mọi $m$.
+
+Bài giải:
+Phương trình (1) có $a=1$, $b=-m$, $c=-4$.
+Ta có $ac=1\cdot(-4)=-4<0$ với mọi $m$.
+Vì $a$ và $c$ trái dấu nên $\Delta=b^2-4ac>0$ với mọi $m$.
+Vậy phương trình (1) luôn có hai nghiệm phân biệt với mọi $m$.
+
+##VD
+Cho phương trình $x^2-(m+2)x+2m-1=0$ ($m$ là tham số). Chứng minh phương trình luôn có hai nghiệm phân biệt với mọi $m$.
+
+Bài giải:
+Phương trình có $a=1$, $b=-(m+2)$, $c=2m-1$.
+$\Delta=(m+2)^2-4(2m-1)$
+$\Delta=m^2+4m+4-8m+4$
+$\Delta=m^2-4m+8$
+$\Delta=(m^2-4m+4)+4$
+$\Delta=(m-2)^2+4$
+Vì $(m-2)^2\ge0$ với mọi $m$ nên $\Delta=(m-2)^2+4\ge4>0$ với mọi $m$.
+Vậy phương trình luôn có hai nghiệm phân biệt với mọi $m$.
+
+=== NDB03689
+@ly_thuyet:
+##TC
+- Số $x_0$ là nghiệm của phương trình $ax^2+bx+c=0$ khi và chỉ khi $ax_0^2+bx_0+c=0$. Nếu đề cho $x=x_0$ là nghiệm của phương trình chứa tham số $m$ thì thay $x=x_0$ vào phương trình sẽ được một phương trình ẩn $m$.
+- Sau khi tìm được $m$, thay $m$ vào phương trình để được một phương trình bậc hai cụ thể rồi giải bằng công thức nghiệm ($\Delta$, $\Delta'$) hoặc nhẩm nghiệm; nghiệm còn lại là nghiệm khác $x_0$ (hoặc chính $x_0$ nếu là nghiệm kép).
+- Khi hệ số $a$ chứa $m$, giá trị $m$ tìm được phải thoả $a\ne0$ thì mới là phương trình bậc hai.
+
+##PP Biết một nghiệm, tìm $m$ và nghiệm còn lại
+Thay nghiệm đã biết $x=x_0$ vào phương trình để được phương trình ẩn $m$.
+Giải phương trình ẩn $m$; đối chiếu điều kiện $a\ne0$ nếu $a$ chứa $m$ (giá trị làm $a=0$ thì loại).
+Thay mỗi giá trị $m$ thoả mãn vào phương trình, viết phương trình bậc hai cụ thể.
+Giải phương trình đó (công thức nghiệm hoặc nhẩm nghiệm) để tìm các nghiệm, đối chiếu thấy có nghiệm $x_0$ rồi nêu nghiệm còn lại.
+Kết luận giá trị $m$ và nghiệm còn lại.
+
+##CY
+- Phải thay $x_0$ vào đúng phương trình đầu bài (còn chứa $m$), không thay vào phương trình đã rút gọn sai.
+- Khi $a$ chứa $m$ mà tìm được $m$ làm $a=0$ thì không còn là phương trình bậc hai: phải loại.
+- Giải xong nên kiểm tra $x_0$ có đúng là một nghiệm của phương trình mới tìm được để phát hiện sai sót.
+
+@vi_du:
+##VD
+Cho phương trình $x^2-(m+2)x+3m-1=0$ ($m$ là tham số). Biết $x=2$ là một nghiệm của phương trình. Tìm $m$ và tìm nghiệm còn lại.
+
+Bài giải:
+Vì $x=2$ là nghiệm của phương trình nên thay $x=2$ vào ta được:
+$2^2-(m+2)\cdot2+3m-1=0$
+$4-2m-4+3m-1=0$
+$m-1=0$
+$m=1$
+Với $m=1$, phương trình trở thành $x^2-3x+2=0$.
+$\Delta=(-3)^2-4\cdot1\cdot2=1>0$ nên $\sqrt{\Delta}=1$.
+$x_1=\dfrac{3+1}{2}=2$; $x_2=\dfrac{3-1}{2}=1$
+Vậy $m=1$ và nghiệm còn lại của phương trình là $x=1$.
+
+##VD
+Cho phương trình $mx^2-3(m+1)x+m^2-13m-4=0$ ($m$ là tham số). Tìm các giá trị của $m$ để phương trình có một nghiệm là $x=-2$. Tìm nghiệm còn lại.
+
+Bài giải:
+Vì $x=-2$ là nghiệm của phương trình nên thay $x=-2$ vào ta được:
+$m\cdot(-2)^2-3(m+1)\cdot(-2)+m^2-13m-4=0$
+$4m+6m+6+m^2-13m-4=0$
+$m^2-3m+2=0$
+$(m-1)(m-2)=0$
+Suy ra $m=1$ hoặc $m=2$.
+Cả hai giá trị đều làm hệ số $a=m\ne0$ nên phương trình là phương trình bậc hai.
+Với $m=1$, phương trình trở thành $x^2-6x-16=0$.
+$\Delta'=(-3)^2-1\cdot(-16)=25>0$ nên $\sqrt{\Delta'}=5$.
+$x_1=\dfrac{3+5}{1}=8$; $x_2=\dfrac{3-5}{1}=-2$
+Với $m=2$, phương trình trở thành $2x^2-9x-26=0$.
+$\Delta=(-9)^2-4\cdot2\cdot(-26)=81+208=289>0$ nên $\sqrt{\Delta}=17$.
+$x_1=\dfrac{9+17}{2\cdot2}=\dfrac{13}{2}$; $x_2=\dfrac{9-17}{2\cdot2}=-2$
+Vậy với $m=1$ thì nghiệm còn lại là $x=8$; với $m=2$ thì nghiệm còn lại là $x=\dfrac{13}{2}$.
+
+=== NDB03692
+@ly_thuyet:
+##TC
+- Định lí Viète: nếu phương trình $ax^2+bx+c=0$ ($a\ne0$) có hai nghiệm $x_1$, $x_2$ thì $x_1+x_2=-\dfrac{b}{a}$ và $x_1x_2=\dfrac{c}{a}$.
+- Điều kiện để dùng Viète: phương trình có hai nghiệm, nghĩa là $\Delta\ge0$ (hoặc $\Delta'\ge0$), hoặc $ac<0$ (khi đó $\Delta>0$).
+- Biết một nghiệm $x_1$: nghiệm còn lại tìm từ tổng $x_2=-\dfrac{b}{a}-x_1$, hoặc từ tích $x_2=\dfrac{c}{a\cdot x_1}$ (khi $x_1\ne0$).
+- Hệ số có tham số $m$: sau khi đã tính $x_2$, dùng nốt hệ thức Viète còn lại (hệ thức chứa $m$) để tìm $m$.
+
+##PP Biết một nghiệm, dùng Viète tìm nghiệm còn lại và tham số
+Xác định $a$, $b$, $c$ rồi chỉ ra phương trình có hai nghiệm ($ac<0$, tính $\Delta$, hoặc đề bài đã cho biết phương trình có hai nghiệm).
+Viết tổng $x_1+x_2$ và tích $x_1x_2$ theo định lí Viète.
+Dùng hệ thức không chứa tham số (tổng hoặc tích) cùng nghiệm đã biết để tính nghiệm còn lại $x_2$, không cần giải phương trình.
+Dùng hệ thức còn lại để tìm tham số (nếu đề hỏi), hoặc thay hai nghiệm vào biểu thức đề yêu cầu.
+Kết luận đủ mọi đại lượng đề hỏi.
+
+##CY
+- Chỉ dùng Viète sau khi đã chỉ ra phương trình có hai nghiệm (nêu $ac<0$, $\Delta\ge0$, hoặc giả thiết của đề).
+- Tính nghiệm còn lại từ hệ thức không chứa $m$ trước; hệ thức chứa $m$ dùng để tìm $m$.
+- Dùng tích để tìm $x_2$ thì phải có $x_1\ne0$.
+
+@vi_du:
+##VD
+Biết rằng phương trình bậc hai $x^2+x+m=0$ có hai nghiệm là $x_1=1$ và $x_2$. Tính giá trị của biểu thức $A=2024x_1+2025x_2$.
+
+Bài giải:
+Theo đề bài, phương trình $x^2+x+m=0$ có hai nghiệm $x_1=1$ và $x_2$.
+Phương trình có $a=1$, $b=1$ nên theo định lí Viète ta có $x_1+x_2=-\dfrac{1}{1}=-1$.
+Tổng hai nghiệm không chứa $m$ nên tìm được $x_2$ mà không cần tìm $m$:
+$x_2=-1-x_1=-1-1=-2$
+$A=2024x_1+2025x_2$
+$A=2024\cdot1+2025\cdot(-2)$
+$A=2024-4050$
+$A=-2026$
+Vậy $A=-2026$.
+
+##VD
+Cho phương trình $2x^2+mx-10=0$ ($m$ là tham số) có một nghiệm là $x_1=-2$. Không giải phương trình, hãy tìm nghiệm còn lại $x_2$ và giá trị của $m$.
+
+Bài giải:
+Phương trình có $a=2$, $c=-10$ nên $ac=-20<0$.
+Do đó phương trình luôn có hai nghiệm phân biệt $x_1$, $x_2$ với mọi $m$.
+Theo định lí Viète: $x_1+x_2=-\dfrac{m}{2}$ và $x_1x_2=\dfrac{-10}{2}=-5$.
+Từ $x_1x_2=-5$ và $x_1=-2\ne0$ ta có $x_2=\dfrac{-5}{-2}=\dfrac{5}{2}$.
+Từ $x_1+x_2=-\dfrac{m}{2}$ ta có $-2+\dfrac{5}{2}=-\dfrac{m}{2}$, tức là $\dfrac{1}{2}=-\dfrac{m}{2}$.
+Suy ra $m=-1$.
+Thử lại: với $m=-1$ phương trình là $2x^2-x-10=0$; thay $x=-2$ được $2\cdot4+2-10=0$ (đúng).
+Vậy nghiệm còn lại là $x_2=\dfrac{5}{2}$ và $m=-1$.
+
+=== NDB03693
+@ly_thuyet:
+##TC
+- Nếu hai số $u$, $v$ có $u+v=S$ và $uv=P$ thì $u$, $v$ là hai nghiệm của phương trình $X^2-SX+P=0$.
+- Hai số thực $u$, $v$ như trên tồn tại khi và chỉ khi phương trình $X^2-SX+P=0$ có nghiệm, tức là $S^2-4P\ge0$.
+- Muốn lập phương trình bậc hai nhận hai số $\alpha$, $\beta$ làm nghiệm: tính $S=\alpha+\beta$, $P=\alpha\beta$ rồi viết $x^2-Sx+P=0$ (nhân thêm một số khác $0$ nếu cần hệ số nguyên).
+
+##PP Tìm hai số khi biết tổng và tích
+Gọi hai số cần tìm là $u$, $v$ và ghi $S=u+v$, $P=uv$.
+Kiểm tra điều kiện $S^2-4P\ge0$; nếu $S^2-4P<0$ thì kết luận không có hai số thực như vậy.
+Lập phương trình $X^2-SX+P=0$ và giải bằng công thức nghiệm (hoặc nhẩm nghiệm).
+Hai nghiệm của phương trình chính là hai số cần tìm; kết luận (không phân biệt thứ tự).
+
+##CY
+- Dấu trong phương trình là $X^2-SX+P=0$: trước $S$ là dấu trừ, trước $P$ là dấu cộng; $S$, $P$ âm thì thay số có ngoặc.
+- Đề "tìm hai số" mà $S^2-4P<0$ thì không có hai số thực thoả mãn, phải nêu rõ điều đó chứ không lập phương trình vô nghiệm rồi bỏ lửng.
+- Bài lập phương trình nhận hai số cho trước làm nghiệm thì không cần kiểm tra $S^2-4P\ge0$ (hai số đã tồn tại).
+
+@vi_du:
+##VD
+Tìm hai số $u$ và $v$ biết $u+v=15$ và $u\cdot v=36$.
+
+Bài giải:
+Ta có $S=u+v=15$ và $P=uv=36$.
+$S^2-4P=15^2-4\cdot36=225-144=81>0$ nên tồn tại hai số thoả mãn.
+Hai số $u$, $v$ là hai nghiệm của phương trình $X^2-15X+36=0$.
+$\Delta=(-15)^2-4\cdot1\cdot36=81>0$ nên $\sqrt{\Delta}=9$.
+$X_1=\dfrac{15+9}{2}=12$; $X_2=\dfrac{15-9}{2}=3$
+Thử lại: $12+3=15$ và $12\cdot3=36$ (đúng).
+Vậy hai số cần tìm là $12$ và $3$.
+
+##VD
+a) Lập phương trình bậc hai có hai nghiệm là $2+\sqrt{3}$ và $2-\sqrt{3}$.
+b) Có hai số thực nào có tổng bằng $5$ và tích bằng $8$ hay không? Vì sao?
+
+Bài giải:
+a) Ta có $S=(2+\sqrt{3})+(2-\sqrt{3})=4$.
+$P=(2+\sqrt{3})(2-\sqrt{3})=2^2-(\sqrt{3})^2=4-3=1$
+Phương trình bậc hai nhận hai số đã cho làm nghiệm là $x^2-4x+1=0$.
+b) Giả sử có hai số thực $u$, $v$ với $u+v=5$ và $uv=8$.
+Khi đó $u$, $v$ là hai nghiệm của phương trình $X^2-5X+8=0$.
+$\Delta=(-5)^2-4\cdot1\cdot8=25-32=-7<0$ nên phương trình vô nghiệm.
+Vậy a) một phương trình cần tìm là $x^2-4x+1=0$; b) không tồn tại hai số thực có tổng bằng $5$ và tích bằng $8$.
+
+=== NDB03695
+@ly_thuyet:
+##TC
+- Cho phương trình $ax^2+bx+c=0$ ($a\ne0$) có hai nghiệm $x_1$, $x_2$. Đặt $S=x_1+x_2=-\dfrac{b}{a}$ và $P=x_1x_2=\dfrac{c}{a}$ (định lí Viète).
+- Biểu thức đối xứng của hai nghiệm (đổi chỗ $x_1$, $x_2$ không đổi giá trị) luôn viết được qua $S$ và $P$.
+- $x_1^2+x_2^2=S^2-2P$; $(x_1-x_2)^2=S^2-4P$; $x_1^3+x_2^3=S^3-3SP$.
+- $\dfrac{1}{x_1}+\dfrac{1}{x_2}=\dfrac{S}{P}$ (khi $P\ne0$); $x_1^2x_2+x_1x_2^2=SP$; $(x_1+k)(x_2+k)=P+kS+k^2$.
+
+##PP Tính giá trị biểu thức đối xứng theo $S$, $P$
+Chỉ ra phương trình có hai nghiệm (tính $\Delta$ hoặc $ac<0$) rồi viết $S$, $P$ theo định lí Viète.
+Nếu biểu thức có mẫu, nêu điều kiện mẫu khác $0$ (chẳng hạn $x_1x_2\ne0$, hoặc $x_1-1\ne0$) và chứng tỏ điều kiện đó thoả mãn.
+Biến đổi biểu thức (quy đồng, hằng đẳng thức, đặt nhân tử chung) về biểu thức chỉ chứa $S$ và $P$.
+Thay số vào, tính và kết luận.
+
+##CY
+- Chỉ dùng Viète sau khi đã chỉ ra phương trình có hai nghiệm.
+- Đề "không giải phương trình" thì không tính $x_1$, $x_2$ rồi thay số; phải biến đổi về $S$, $P$.
+- Biểu thức có $|x_1-x_2|$ phải dùng $(x_1-x_2)^2=S^2-4P$ rồi khai căn, nhớ lấy giá trị không âm.
+
+@vi_du:
+##VD
+Cho phương trình $x^2-5x+2=0$. Gọi $x_1$, $x_2$ là hai nghiệm của phương trình. Không giải phương trình, hãy tính giá trị biểu thức $A=x_1^2+x_2^2$.
+
+Bài giải:
+Phương trình $x^2-5x+2=0$ có $a=1$, $b=-5$, $c=2$.
+$\Delta=(-5)^2-4\cdot1\cdot2=17>0$ nên phương trình có hai nghiệm phân biệt $x_1$, $x_2$.
+Theo định lí Viète: $x_1+x_2=5$ và $x_1x_2=2$.
+Ta có:
+$A=x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2$
+$A=5^2-2\cdot2$
+$A=21$
+Vậy $A=21$.
+
+##VD
+Cho phương trình $x^2-5x-3=0$. Biết phương trình có hai nghiệm $x_1$; $x_2$. Không giải phương trình, hãy tính giá trị của biểu thức $A=\dfrac{1}{x_1-1}+\dfrac{1}{x_2-1}$.
+
+Bài giải:
+Phương trình $x^2-5x-3=0$ có $a=1$, $b=-5$, $c=-3$.
+Vì $ac=-3<0$ nên phương trình có hai nghiệm phân biệt $x_1$, $x_2$.
+Theo định lí Viète: $x_1+x_2=5$ và $x_1x_2=-3$.
+Thay $x=1$ vào phương trình ta được $1-5-3=-7\ne0$ nên $x=1$ không là nghiệm.
+Do đó $x_1-1\ne0$ và $x_2-1\ne0$.
+Ta có:
+$A=\dfrac{1}{x_1-1}+\dfrac{1}{x_2-1}$
+$A=\dfrac{(x_2-1)+(x_1-1)}{(x_1-1)(x_2-1)}$
+$A=\dfrac{x_1+x_2-2}{x_1x_2-(x_1+x_2)+1}$
+$A=\dfrac{5-2}{-3-5+1}$
+$A=\dfrac{3}{-7}=-\dfrac{3}{7}$
+Vậy $A=-\dfrac{3}{7}$.
+
+=== NDB03696
+@ly_thuyet:
+##TC
+- Phương trình bậc hai nhận $y_1$, $y_2$ làm hai nghiệm là $y^2-(y_1+y_2)y+y_1y_2=0$; vì vậy chỉ cần tính $S'=y_1+y_2$ và $P'=y_1y_2$.
+- Cho phương trình $ax^2+bx+c=0$ có hai nghiệm $x_1$, $x_2$ với $S=x_1+x_2=-\dfrac{b}{a}$, $P=x_1x_2=\dfrac{c}{a}$. Một số trường hợp thường gặp:
+- Nghiệm mới $x_1+k$, $x_2+k$: $S'=S+2k$, $P'=P+kS+k^2$.
+- Nghiệm mới $x_1^2$, $x_2^2$: $S'=S^2-2P$, $P'=P^2$.
+- Nghiệm mới $\dfrac{1}{x_1}$, $\dfrac{1}{x_2}$ (khi $P\ne0$): $S'=\dfrac{S}{P}$, $P'=\dfrac{1}{P}$.
+
+##PP Lập phương trình bậc hai có nghiệm liên quan đến nghiệm cho trước
+Chỉ ra phương trình đã cho có hai nghiệm $x_1$, $x_2$ rồi viết $S$, $P$ theo định lí Viète.
+Gọi hai nghiệm của phương trình cần lập là $y_1$, $y_2$ (theo đề, chẳng hạn $y_1=x_1^2$, $y_2=x_2^2$); biến đổi $S'=y_1+y_2$ và $P'=y_1y_2$ về $S$, $P$.
+Thay số để tính $S'$, $P'$.
+Viết phương trình $y^2-S'y+P'=0$ (quy đồng để hệ số nguyên nếu có phân số) rồi kết luận.
+
+##CY
+- Phương trình cần lập là $y^2-S'y+P'=0$: sai dấu trước $S'$ là lỗi hay gặp.
+- Nghiệm mới có $\dfrac{1}{x_1}$ thì phải kiểm tra $x_1\ne0$, $x_2\ne0$ (tức $P\ne0$).
+- Không giải phương trình đã cho để tìm $x_1$, $x_2$ (thường là số vô tỉ); dùng $S$, $P$.
+
+@vi_du:
+##VD
+Cho phương trình $x^2-5x+3=0$ có hai nghiệm $x_1$, $x_2$. Không giải phương trình, hãy lập phương trình bậc hai nhận $x_1+2$ và $x_2+2$ làm hai nghiệm.
+
+Bài giải:
+Phương trình $x^2-5x+3=0$ có $\Delta=(-5)^2-4\cdot1\cdot3=13>0$ nên có hai nghiệm phân biệt $x_1$, $x_2$.
+Theo định lí Viète: $x_1+x_2=5$ và $x_1x_2=3$.
+Gọi $y_1=x_1+2$ và $y_2=x_2+2$.
+$S'=y_1+y_2=(x_1+x_2)+4=5+4=9$
+$P'=y_1y_2=(x_1+2)(x_2+2)=x_1x_2+2(x_1+x_2)+4=3+2\cdot5+4=17$
+Phương trình nhận $y_1$, $y_2$ làm nghiệm là $y^2-9y+17=0$.
+Vậy phương trình cần lập là $y^2-9y+17=0$.
+
+##VD
+Cho phương trình $2x^2-6x+1=0$ có hai nghiệm $x_1$, $x_2$. Không giải phương trình, hãy lập phương trình bậc hai có hai nghiệm là $x_1^2$ và $x_2^2$.
+
+Bài giải:
+Phương trình $2x^2-6x+1=0$ có $a=2$, $b'=-3$, $c=1$.
+$\Delta'=(-3)^2-2\cdot1=7>0$ nên phương trình có hai nghiệm phân biệt $x_1$, $x_2$.
+Theo định lí Viète: $x_1+x_2=3$ và $x_1x_2=\dfrac{1}{2}$.
+Gọi $y_1=x_1^2$ và $y_2=x_2^2$.
+$S'=y_1+y_2=x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=3^2-2\cdot\dfrac{1}{2}=8$
+$P'=y_1y_2=(x_1x_2)^2=\left(\dfrac{1}{2}\right)^2=\dfrac{1}{4}$
+Phương trình nhận $y_1$, $y_2$ làm nghiệm là $y^2-8y+\dfrac{1}{4}=0$.
+Nhân hai vế với $4$ ta được $4y^2-32y+1=0$.
+Vậy phương trình cần lập là $4y^2-32y+1=0$.
+
+=== NDB03697
+@ly_thuyet:
+##TC
+- Phương trình bậc hai ($a\ne0$) có hai nghiệm phân biệt khi $\Delta>0$ (hoặc $\Delta'>0$); có hai nghiệm (kể cả nghiệm kép) khi $\Delta\ge0$. Chỉ dùng Viète khi điều kiện này đã thoả mãn.
+- Viète: $x_1+x_2=-\dfrac{b}{a}$, $x_1x_2=\dfrac{c}{a}$, với $a$, $b$, $c$ chứa tham số $m$ thì $S$, $P$ là biểu thức theo $m$.
+- Hệ thức đối xứng giữa $x_1$ và $x_2$ luôn đưa được về $S$, $P$: $x_1^2+x_2^2=S^2-2P$; $\dfrac{1}{x_1}+\dfrac{1}{x_2}=\dfrac{S}{P}$ (khi $P\ne0$); $x_1^3+x_2^3=S^3-3SP$.
+
+##PP Tìm $m$ để hai nghiệm thoả hệ thức đối xứng
+Tính $\Delta$ (hoặc $\Delta'$) theo $m$ và tìm điều kiện của $m$ để phương trình có hai nghiệm phân biệt (hoặc có hai nghiệm) theo đề.
+Viết $x_1+x_2$ và $x_1x_2$ theo $m$ (Viète); nếu hệ thức có $\dfrac{1}{x_1}$, $\dfrac{1}{x_2}$ thì nêu thêm điều kiện $x_1x_2\ne0$.
+Biến đổi hệ thức của đề về $S$, $P$, thay Viète được một phương trình ẩn $m$.
+Giải phương trình ẩn $m$.
+Đối chiếu từng giá trị $m$ với điều kiện đã nêu rồi kết luận.
+
+##CY
+- Nghiệm kép vẫn là "có hai nghiệm" ($\Delta\ge0$) nhưng không phải "hai nghiệm phân biệt" ($\Delta>0$): đọc kĩ đề để chọn dấu $\ge$ hay $>$.
+- Giá trị $m$ tìm được mà làm $\Delta<0$ (hoặc làm mẫu $x_1x_2=0$) phải loại.
+- Khi nhân hai vế với $x_1x_2$ hoặc quy đồng, phải nhớ $x_1x_2\ne0$.
+
+@vi_du:
+##VD
+Cho phương trình bậc hai $x^2-3x+m-2=0$ ($m$ là tham số). Tìm $m$ để phương trình có hai nghiệm phân biệt $x_1$, $x_2$ thoả mãn $x_1^2+x_2^2-3x_1x_2=-1$.
+
+Bài giải:
+Phương trình có $a=1$, $b=-3$, $c=m-2$.
+$\Delta=(-3)^2-4\cdot1\cdot(m-2)=17-4m$
+Để phương trình có hai nghiệm phân biệt thì $\Delta>0$.
+Suy ra $17-4m>0$, tức là $m<\dfrac{17}{4}$.
+Theo định lí Viète: $x_1+x_2=3$ và $x_1x_2=m-2$.
+Ta có:
+$x_1^2+x_2^2-3x_1x_2=(x_1+x_2)^2-2x_1x_2-3x_1x_2$
+$=(x_1+x_2)^2-5x_1x_2$
+$=3^2-5(m-2)$
+$=19-5m$
+Theo đề: $19-5m=-1$.
+Suy ra $5m=20$, nên $m=4$.
+Vì $4<\dfrac{17}{4}$ nên $m=4$ thoả mãn điều kiện.
+Vậy $m=4$.
+
+##VD
+Cho phương trình $x^2-6x+m-1=0$ với $m$ là tham số. Tìm tất cả các giá trị của $m$ để phương trình có hai nghiệm phân biệt $x_1$, $x_2$ thoả mãn $x_1x_2+1=\dfrac{1}{x_1}+\dfrac{1}{x_2}$.
+
+Bài giải:
+Phương trình có $a=1$, $b'=-3$, $c=m-1$.
+$\Delta'=(-3)^2-(m-1)=10-m$
+Phương trình có hai nghiệm phân biệt khi $\Delta'>0$, tức là $m<10$.
+Theo định lí Viète: $x_1+x_2=6$; $x_1x_2=m-1$.
+Để $\dfrac{1}{x_1}$, $\dfrac{1}{x_2}$ có nghĩa thì $x_1x_2\ne0$, tức là $m\ne1$.
+Với $m<10$ và $m\ne1$ ta có:
+$x_1x_2+1=\dfrac{1}{x_1}+\dfrac{1}{x_2}$
+$x_1x_2+1=\dfrac{x_1+x_2}{x_1x_2}$
+Thay $x_1+x_2=6$, $x_1x_2=m-1$ ta được:
+$m-1+1=\dfrac{6}{m-1}$
+$m=\dfrac{6}{m-1}$
+$m(m-1)=6$
+$m^2-m-6=0$
+$(m-3)(m+2)=0$
+Suy ra $m=3$ hoặc $m=-2$.
+Cả hai giá trị đều thoả mãn $m<10$ và $m\ne1$.
+Vậy $m=-2$; $m=3$.
+
+=== NDB03698
+@ly_thuyet:
+##TC
+- Hệ thức không đối xứng giữa $x_1$ và $x_2$ là hệ thức đổi chỗ $x_1$, $x_2$ thì thay đổi, ví dụ $2x_1-5x_2=-8$, $x_1-2x_2=6$, $x_1=2x_2$. Hệ thức này không đưa được về $S$, $P$.
+- Cách làm: kết hợp hệ thức đó với tổng $x_1+x_2=-\dfrac{b}{a}$ (không chứa $m$ hoặc chứa $m$) thành một hệ hai phương trình hai ẩn $x_1$, $x_2$, giải ra $x_1$, $x_2$, rồi thay vào tích $x_1x_2=\dfrac{c}{a}$ để tìm $m$.
+- Khi tích $x_1x_2$ không chứa $m$ còn tổng chứa $m$ (chẳng hạn $x^2-(m-2)x-5=0$): lập hệ gồm hệ thức của đề và tích để tìm $x_1$, $x_2$, rồi thay vào tổng để tìm $m$.
+
+##PP Tìm $m$ để hai nghiệm thoả hệ thức không đối xứng
+Tính $\Delta$ theo $m$ (hoặc dùng $ac<0$) và nêu điều kiện của $m$ để phương trình có hai nghiệm.
+Viết $x_1+x_2$ và $x_1x_2$ theo định lí Viète.
+Lập hệ gồm hệ thức của đề và hệ thức Viète không chứa $m$ (thường là tổng, có khi là tích); giải hệ để tìm $x_1$, $x_2$.
+Thay $x_1$, $x_2$ vào hệ thức Viète còn lại để tìm $m$.
+Đối chiếu $m$ với điều kiện ở bước đầu rồi kết luận.
+
+##CY
+- Không được coi hệ thức không đối xứng như đối xứng để đổi về $S$, $P$.
+- Dùng hệ thức Viète không chứa $m$ (thường là tổng) để cùng hệ thức của đề tìm $x_1$, $x_2$; hệ thức Viète chứa $m$ (thường là tích) dùng sau để tìm $m$.
+- Phải đối chiếu $m$ với điều kiện $\Delta\ge0$ (hoặc $\Delta>0$ theo đề).
+
+@vi_du:
+##VD
+Cho phương trình $x^2-3x+m-1=0$. Tìm $m$ để phương trình có hai nghiệm $x_1$, $x_2$ thoả mãn $2x_1-5x_2=-8$.
+
+Bài giải:
+Phương trình có $a=1$, $b=-3$, $c=m-1$.
+$\Delta=(-3)^2-4\cdot1\cdot(m-1)=13-4m$
+Phương trình có hai nghiệm khi $\Delta\ge0$, tức là $13-4m\ge0$, hay $m\le\dfrac{13}{4}$. (4)
+Khi đó theo định lí Viète:
+$x_1+x_2=3$ (1)
+$x_1x_2=m-1$ (2)
+Theo đề bài: $2x_1-5x_2=-8$ (3)
+Từ (1) suy ra $x_1=3-x_2$.
+Thay vào (3), ta được:
+$2(3-x_2)-5x_2=-8$
+$6-7x_2=-8$
+$x_2=2$
+Suy ra $x_1=3-2=1$.
+Thay $x_1=1$, $x_2=2$ vào (2), ta được $1\cdot2=m-1$, suy ra $m=3$.
+Ta thấy $m=3$ thoả mãn (4) vì $3\le\dfrac{13}{4}$.
+Vậy $m=3$.
+
+##VD
+Cho phương trình $x^2-(m-2)x-5=0$ ($m$ là tham số). Tìm tất cả các giá trị của $m$ để phương trình có hai nghiệm phân biệt $x_1$, $x_2$ thoả mãn $x_1+5x_2=0$.
+
+Bài giải:
+Phương trình có $a=1$, $b=-(m-2)$, $c=-5$.
+Vì $ac=-5<0$ nên phương trình luôn có hai nghiệm phân biệt $x_1$, $x_2$ với mọi $m$.
+Theo định lí Viète:
+$x_1+x_2=m-2$ (1)
+$x_1x_2=-5$ (2)
+Theo đề bài: $x_1+5x_2=0$ (3)
+Từ (3) suy ra $x_1=-5x_2$.
+Thay vào (2), ta được:
+$-5x_2^2=-5$
+$x_2^2=1$
+Suy ra $x_2=1$ hoặc $x_2=-1$.
+Với $x_2=1$ thì $x_1=-5$; thay vào (1) được $-5+1=m-2$, suy ra $m=-2$.
+Với $x_2=-1$ thì $x_1=5$; thay vào (1) được $5-1=m-2$, suy ra $m=6$.
+Cả hai giá trị đều thoả mãn vì phương trình có hai nghiệm phân biệt với mọi $m$.
+Vậy $m=-2$; $m=6$.
+
+=== NDB03699
+@ly_thuyet:
+##TC
+- Cho phương trình bậc hai $ax^2+bx+c=0$ ($a\ne0$) có hai nghiệm $x_1$, $x_2$; đặt $S=x_1+x_2=-\dfrac{b}{a}$, $P=x_1x_2=\dfrac{c}{a}$.
+- Hai nghiệm trái dấu khi và chỉ khi $P<0$, tức $ac<0$; khi đó $\Delta>0$ tự động nên không cần xét thêm $\Delta$.
+- Hai nghiệm cùng dấu khi và chỉ khi $\Delta\ge0$ và $P>0$ (hai nghiệm cùng dấu phân biệt: $\Delta>0$ và $P>0$).
+- Hai nghiệm cùng dương khi và chỉ khi $\Delta\ge0$, $S>0$, $P>0$; hai nghiệm cùng âm khi và chỉ khi $\Delta\ge0$, $S<0$, $P>0$ (muốn hai nghiệm phân biệt thì thay $\Delta\ge0$ bằng $\Delta>0$).
+
+##PP Tìm $m$ để hai nghiệm cùng dấu, trái dấu, cùng dương, cùng âm
+Xác định $a$, $b$, $c$ theo $m$ (và điều kiện $a\ne0$ nếu $a$ chứa $m$), tính $\Delta$ (hoặc $\Delta'$), $S$, $P$ theo $m$.
+Lập hệ điều kiện theo yêu cầu của đề (trái dấu: $P<0$; cùng dấu: $\Delta\ge0$, $P>0$; cùng dương: $\Delta\ge0$, $S>0$, $P>0$; cùng âm: $\Delta\ge0$, $S<0$, $P>0$).
+Giải từng bất phương trình theo $m$.
+Lấy phần chung của các điều kiện (đối chiếu trên trục số) rồi kết luận.
+
+##CY
+- Hai nghiệm trái dấu chỉ cần $P<0$; cùng dương hoặc cùng âm phải đủ ba điều kiện $\Delta\ge0$, $S$, $P$.
+- Hai nghiệm cùng dương: $P>0$ và $S>0$ cùng lúc; chỉ $P>0$ thì có thể là cùng âm.
+- Phải lấy giao các điều kiện, không dừng ở một điều kiện; đề nói "phân biệt" thì dùng $\Delta>0$ (chặt).
+
+@vi_du:
+##VD
+Cho phương trình $x^2-2(m-1)x+m-5=0$ ($m$ là tham số). Tìm $m$ để phương trình có hai nghiệm trái dấu.
+
+Bài giải:
+Phương trình có $a=1$, $b'=-(m-1)$, $c=m-5$.
+Phương trình có hai nghiệm trái dấu khi và chỉ khi $ac<0$.
+Suy ra $1\cdot(m-5)<0$, tức là $m<5$.
+Khi $ac<0$ thì $\Delta'=b'^2-ac>0$ nên phương trình có hai nghiệm phân biệt, và tích hai nghiệm $x_1x_2=m-5<0$ nên hai nghiệm trái dấu.
+Vậy phương trình có hai nghiệm trái dấu khi $m<5$.
+
+##VD
+Cho phương trình $x^2-2(m+1)x+m^2-4=0$ ($m$ là tham số). Tìm $m$ để phương trình có:
+a) hai nghiệm dương phân biệt;
+b) hai nghiệm âm phân biệt.
+
+Bài giải:
+Phương trình có $a=1$, $b'=-(m+1)$, $c=m^2-4$.
+$\Delta'=(m+1)^2-(m^2-4)$
+$\Delta'=m^2+2m+1-m^2+4=2m+5$
+Phương trình có hai nghiệm phân biệt khi $\Delta'>0$, tức là $2m+5>0$, hay $m>-\dfrac{5}{2}$. (1)
+Khi đó theo định lí Viète: $S=x_1+x_2=2(m+1)$ và $P=x_1x_2=m^2-4$.
+$P>0$ cho $m^2-4>0$, tức là $(m-2)(m+2)>0$, suy ra $m<-2$ hoặc $m>2$. (2)
+a) Hai nghiệm dương phân biệt khi $\Delta'>0$, $S>0$, $P>0$.
+$S>0$ cho $2(m+1)>0$, tức là $m>-1$. (3)
+Kết hợp (1), (2), (3) ta được $m>2$.
+b) Hai nghiệm âm phân biệt khi $\Delta'>0$, $S<0$, $P>0$.
+$S<0$ cho $2(m+1)<0$, tức là $m<-1$. (4)
+Kết hợp (1), (2), (4) ta được $-\dfrac{5}{2}<m<-2$.
+Vậy phương trình có hai nghiệm dương phân biệt khi $m>2$ và có hai nghiệm âm phân biệt khi $-\dfrac{5}{2}<m<-2$.
+
+=== NDB03700
+@ly_thuyet:
+##TC
+- Hệ thức liên hệ giữa hai nghiệm không phụ thuộc $m$ là một đẳng thức chỉ chứa $x_1$, $x_2$ (không còn chứa $m$) và đúng với mọi giá trị $m$ làm phương trình có hai nghiệm.
+- Theo Viète, $S=x_1+x_2$ và $P=x_1x_2$ là các biểu thức theo $m$. Muốn khử $m$: rút $m$ theo $S$ (hoặc theo $P$) từ biểu thức bậc nhất theo $m$, rồi thế vào biểu thức còn lại.
+- Nếu cả hai biểu thức đều bậc nhất theo $m$ thì có thể nhân hoặc trừ từng vế để khử $m$.
+
+##PP Tìm hệ thức liên hệ giữa hai nghiệm không phụ thuộc $m$
+Tìm điều kiện của $m$ để phương trình có hai nghiệm (tính $\Delta$ hoặc $\Delta'$).
+Viết $x_1+x_2$ và $x_1x_2$ theo $m$ bằng định lí Viète.
+Rút $m$ từ biểu thức bậc nhất theo $m$ (thường là tổng), rồi thế vào biểu thức kia.
+Biến đổi để được đẳng thức chỉ chứa $x_1+x_2$ và $x_1x_2$ (không chứa $m$) và nêu kết luận.
+
+##CY
+- Chỉ nêu hệ thức khi phương trình có hai nghiệm: phải kèm điều kiện của $m$ ($\Delta\ge0$).
+- Đẳng thức cuối cùng không được còn chữ $m$; kiểm tra bằng một giá trị cụ thể của $m$.
+- Khi $S$ và $P$ cùng bậc hai theo $m$, ưu tiên rút $m$ từ biểu thức bậc nhất.
+
+@vi_du:
+##VD
+Cho phương trình $x^2-(2m-1)x+m-2=0$ ($m$ là tham số). Chứng minh phương trình luôn có hai nghiệm $x_1$, $x_2$ và tìm hệ thức liên hệ giữa $x_1$, $x_2$ không phụ thuộc vào $m$.
+
+Bài giải:
+Phương trình có $a=1$, $b=-(2m-1)$, $c=m-2$.
+$\Delta=(2m-1)^2-4(m-2)=4m^2-4m+1-4m+8=4m^2-8m+9$
+$\Delta=4(m-1)^2+5\ge5>0$ với mọi $m$.
+Do đó phương trình luôn có hai nghiệm phân biệt $x_1$, $x_2$.
+Theo định lí Viète: $x_1+x_2=2m-1$ (1) và $x_1x_2=m-2$ (2).
+Từ (2) suy ra $m=x_1x_2+2$.
+Thay vào (1): $x_1+x_2=2(x_1x_2+2)-1$.
+$x_1+x_2=2x_1x_2+3$
+$x_1+x_2-2x_1x_2=3$
+Vậy hệ thức liên hệ giữa hai nghiệm không phụ thuộc $m$ là $x_1+x_2-2x_1x_2=3$.
+
+##VD
+Cho phương trình $x^2-2(m-1)x+m^2-3m=0$ ($m$ là tham số) có hai nghiệm $x_1$, $x_2$. Tìm hệ thức liên hệ giữa $x_1$, $x_2$ không phụ thuộc vào $m$.
+
+Bài giải:
+Phương trình có $a=1$, $b'=-(m-1)$, $c=m^2-3m$.
+$\Delta'=(m-1)^2-(m^2-3m)=m^2-2m+1-m^2+3m=m+1$
+Phương trình có hai nghiệm khi $\Delta'\ge0$, tức là $m\ge-1$.
+Theo định lí Viète: $x_1+x_2=2m-2$ (1) và $x_1x_2=m^2-3m$ (2).
+Từ (1) suy ra $m=\dfrac{x_1+x_2+2}{2}$.
+Thay vào (2): $x_1x_2=\left(\dfrac{x_1+x_2+2}{2}\right)^2-3\cdot\dfrac{x_1+x_2+2}{2}$.
+Nhân hai vế với $4$: $4x_1x_2=(x_1+x_2+2)^2-6(x_1+x_2+2)$.
+$4x_1x_2=(x_1+x_2+2)(x_1+x_2+2-6)$
+$4x_1x_2=(x_1+x_2+2)(x_1+x_2-4)$
+$4x_1x_2=(x_1+x_2)^2-2(x_1+x_2)-8$
+Vậy hệ thức liên hệ giữa hai nghiệm không phụ thuộc $m$ là $4x_1x_2=(x_1+x_2)^2-2(x_1+x_2)-8$ (với $m\ge-1$).
+
+## GHI CHÚ CHO CEO
+**Nguồn của từng ví dụ**
+
+| Dạng | Ví dụ 1 | Ví dụ 2 |
+|---|---|---|
+| NDB03684 | đề thi B056-02 Bài 6a | đề thi B056-08 Bài 1.2a (ý a) + tự đặt (ý b, c) |
+| NDB03687 | tự đặt | sách kì 2 tr.23 bài 8 (ý a, b, c, e) |
+| NDB03688 | đề thi B057-04 Bài III.2 (ý a) | tự đặt |
+| NDB03689 | tự đặt | sách kì 2 tr.22 bài 6 |
+| NDB03692 | đề thi B057-07 Bài 3.2 | tự đặt |
+| NDB03693 | sách kì 2 tr.43 bài 16a | sách kì 2 tr.43 bài 17 (ý a) + tự đặt (ý b) |
+| NDB03695 | đề thi B057-03 Bài 3.2 | đề thi B057-06 Bài 3.2 |
+| NDB03696 | tự đặt | tự đặt |
+| NDB03697 | đề thi B057-01 Bài III.2 | đề thi B056-09 Câu 2.3 |
+| NDB03698 | đề thi B056-05 Bài 3.2 | sách kì 2 tr.43 bài 14 |
+| NDB03699 | tự đặt | tự đặt |
+| NDB03700 | tự đặt | tự đặt |
+
+**Các điểm cần CEO biết**
+
+1. CẦN HÌNH: không có dạng nào của lượt H2 cần hình.
+2. Ranh giới NDB03689 và NDB03692 (hai mô tả chồng nhau: "biết một nghiệm"). NDB03689 (nhóm chứa tham số): thay nghiệm vào phương trình tìm $m$, rồi giải phương trình cụ thể để lấy nghiệm còn lại (không dùng Viète). NDB03692 (nhóm Viète): dùng tổng hoặc tích Viète tìm nghiệm còn lại, rồi dùng hệ thức còn lại tìm tham số, không thay nghiệm tìm $m$ trước. Trạm soát đã viết lại lời giải ví dụ 1 (đề thi B057-07, giữ nguyên đề và đáp số) theo đường Viète: tổng hai nghiệm $-1$ không chứa $m$ nên tìm thẳng $x_2$, dùng giả thiết "phương trình có hai nghiệm" của đề làm điều kiện dùng Viète.
+3. Ví dụ đề thi B057-04 Bài III.2 trạm soạn đề xếp vào NDB03697, nhưng ý a (chứng minh luôn có hai nghiệm phân biệt) đúng dạng NDB03688 nên chỉ lấy ý a cho NDB03688; lời giải viết theo cách $ac<0$ (khớp bước 2 của ##PP), ví dụ 2 theo cách bình phương cộng số dương.
+4. NDB03698: đề thi B056-07 Bài III.2 (trạm đề xếp vào dạng này) đã bỏ khỏi ví dụ: sau khi thay tích $x_1x_2=-3$, hệ thức trở thành đối xứng $-3(x_1+x_2)=\dfrac{9}{2}$, không tìm $x_1$, $x_2$ bằng hệ như mô tả, và đề hỏi tính $K$ chứ không tìm tham số. Thay bằng sách tr.43 bài 14 (kiểu $x_1=-5x_2$, lập hệ với tích, hai giá trị $m$). Câu B056-07 đó có lẽ nên xếp NDB03697 hoặc NDB03695.
+5. Dạng không có câu đề thi: đã tra sách kì 2 (Thầy Cường Pleiku). NDB03687 ví dụ 2 trùng nguyên phương trình sách tr.23 bài 8 (đã ghi nguồn, thêm ý vô nghiệm theo ý c của sách); NDB03689 ví dụ 2 thay bằng sách tr.22 bài 6 (hệ số $a$ chứa $m$, hai giá trị $m$); NDB03693 lấy sách tr.43 bài 16a và bài 17. Sách không có bài đúng dạng NDB03696, NDB03699, NDB03700 (đã Grep "lập phương trình", "trái dấu", "cùng dấu", "không phụ thuộc") nên giữ tự đặt. NDB03699 và NDB03700 chưa thấy trong 38 đề giữa kì II đã kiểm, có thể là dạng ít gặp ở đề giữa kì.
+6. NDB03684: mô tả yêu cầu ba trường hợp $\Delta>0$, $=0$, $<0$ và chọn $\Delta$ hay $\Delta'$; ví dụ 1 dùng $\Delta$ ($b$ lẻ), ví dụ 2 gộp ba ý ($\Delta'>0$, $\Delta'=0$, $\Delta'<0$). Đề thi chỉ có trường hợp $\Delta>0$ nên hai trường hợp còn lại là tự đặt.
+7. Ví dụ đề thi B056-09 (NDB03697 ví dụ 2) và các ví dụ có "hai nghiệm" tính cả nghiệm kép khi đề nói "có hai nghiệm" ($\Delta\ge0$), phân biệt khi đề nói "phân biệt" ($\Delta>0$), theo quy ước giữa kì II của spec.
+8. Lý thuyết các nhóm NNB02334–02338 đang trống nên lý thuyết dạng tự đủ kiến thức (công thức nghiệm, Viète, các công thức theo $S$, $P$); có thể lặp ý giữa các dạng, trưởng khối gộp lên nhóm khi cần.
+9. Mô tả NDB03693 và NDB03696 không có câu đề thi; NDB03696 chỉ dùng nghiệm mới dạng $x_1+k$, $x_1^2$ (đúng mô tả), chưa có kiểu $\dfrac{1}{x_1}$ hay $\dfrac{x_1}{x_2}$ trong ví dụ (chỉ ở ##TC).
