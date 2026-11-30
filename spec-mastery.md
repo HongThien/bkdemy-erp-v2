@@ -2,6 +2,7 @@
 
 > **Trạng thái: ĐÃ VIẾT 17/11/2026 — Thùy chốt 5 điểm lệch + xoá A–F (§10), tất cả ĐÃ ÁP; nguồn cũ (`spec-danh-gia-cuoi-cap`, `PLAN-mastery-ban-do-moi`) đã vào `_luu-tru/`.** Viết lại từ: CLAUDE.md §5 · `spec-danh-gia-cuoi-cap.md` · `PLAN-mastery-ban-do-moi.md` ·
 > `spec-bo-tro.md` §1 · `spec-van-hanh-tuan.md` §4.3, §5.6 · HANDOFF (mục "Mastery theo lần", "Dashboard học tập") · DEVLOG 10 → 16/11.
+> **Cập nhật 30/11 (Thùy): HÌNH KHÁC ĐẠI — Hình–Học đo theo BÀI · Hình–Luyện đo CHÍNH theo MÔ HÌNH, PHỤ theo NỐT trên cây · cả hai phải lên Dashboard học tập để kết luận (§6).** Luật đã ghi; code / DB CHƯA theo (§6.2, §6.3).
 > **Mọi luật ở §2–§7 đã đối chiếu với hàm ĐANG CHẠY trong DB ngày 17/11** (`pg_get_functiondef`). Chỗ code lệch luật Thùy đã nói ⇒ không tự sửa, ghi ở §10.
 > Spec này thắng các file nguồn ở phần đo lường. Luật mastery MỚI chỉ ghi vào đây.
 > **Đọc file này TRƯỚC khi** sửa bất kỳ hàm `_mastery_*` / `fn_mastery_*` / `_do_o*` / dạng yếu / nhóm yếu, hoặc thêm màn / hàm đọc mastery.
@@ -12,6 +13,7 @@
 
 - Trả lời một câu cho mọi người (GV · TA · trưởng khối · HS · PH · máy): **em X đang nắm nút kiến thức Y tới đâu, đo bằng bao nhiêu lần, có đủ tin không.**
 - **Đơn vị = (học sinh × nút kiến thức)**, trong một môn. Nút có 4 cấp: **dạng bài · nhóm bài · chuyên đề · chủ đề**. **Nhóm bài là cấp chính** để kết luận và bổ trợ; dạng là cấp phụ (Thùy 10/11).
+  **Hình khác Đại (Thùy 30/11):** Hình–Học cấp kết luận = **bài học** · Hình–Luyện cấp chính = **mô hình**, cấp phụ = **nốt trên cây** (§6).
 - **Mastery KHÔNG lưu làm dữ liệu gốc — suy từ các lần đo.** Bảng lưu sẵn (§7) chỉ là bản chụp để đọc nhanh, lệch thì tính lại được từ lần đo. Đổi bản đồ / đổi gán dạng ⇒ mastery tự đổi theo, không phải sửa số.
 - Một công thức, một chỗ, chạy y hệt mọi môn (§1.6 CLAUDE): khác nhau chỉ ở **hàm quy câu → nút** theo khuôn, không ở công thức.
 
@@ -89,10 +91,48 @@ Toán: `_mastery_lan_cap_t` · KHTN / Lý / Hoá: `_mastery_mon_cap` (cùng côn
   (mig `202611171134` · chụp bù `…1135` cho ảnh hiện tại + tuần 09/11, 16/11). Đếm theo nhóm ở: Báo cáo tuần `fn_bctk_so` (phien_ban 2, thêm chỉ số **Nhóm yếu**) ·
   QLCL `fn_qlcl_tong_quan` · box trưởng khối `fn_qlcl_nhom_yeu` (trước 17/11 đếm "nhóm có chứa dạng yếu" — sai luật) · `fn_qlcl_dang_yeu_hs` (mig `202611171137`).
   Đo 17/11 (Toán): HS yếu theo dạng 312 → theo nhóm 261. Báo cáo đã nộp trước 17/11 giữ số snap theo dạng (phien_ban 1, màn ghi "bản cũ").
-  Em chỉ yếu ở bài mô hình Hình–Luyện (không có nhóm) không tính là HS yếu.
+  Em chỉ yếu ở bài mô hình Hình–Luyện (không có nhóm) không tính là HS yếu. *(30/11: Hình–Luyện có cấp chính = mô hình — mô hình yếu có tính là nhóm yếu không: chờ Thùy, §6.3 a.)*
 - Số đã chụp / đóng băng trước 13/11 giữ nguyên (lịch sử, sổ bất biến).
 
-## 6. Hình–Luyện (bài mô hình) — đường đo riêng
+## 6. Hình — đo khác Đại (Thùy 30/11)
+
+### 6.1 Luật (Thùy 30/11 — "Hình khác Đại")
+
+| Phần | Cấp CHÍNH (kết luận) | Cấp PHỤ (soi sâu) | Ứng với Đại |
+|---|---|---|---|
+| **Hình–Học** | **bài học** (`hinh_hoc_bai`, `HH…`) | — (không có tầng dưới bài; bài học = dạng = nhóm = chuyên đề khi cuộn, luật 28/10 + 23/11 giữ nguyên) | nhóm bài |
+| **Hình–Luyện** | **mô hình** (gốc cây, `hinh_mo_hinh` `MH.nnn`) — gộp mọi câu của lần thuộc cây đó | **nốt trên cây** (bài mô hình `hinh_baitoan`) | mô hình ↔ nhóm bài · nốt ↔ dạng |
+
+- **Cả hai PHẢI lên Dashboard học tập để kết luận** (Thùy 30/11): Hình–Học cột theo bài học · Hình–Luyện cột theo mô hình, bấm ô ⇒ từng lần + từng nốt.
+- Công thức KHÔNG đổi (§2 + §4, thang Hình: ≤ 3 lần gần nhất · 30 ngày · độ tin 3 / 2 · chỉ test tính). "Mỗi cấp tự gộp lần của mình":
+  một lần ở **mô hình** = trung bình mọi câu của lần đó nằm trong cây mô hình (kể cả ý của bài kho CHƯA gán nốt — quy qua bài kho → mô hình);
+  một lần ở **nốt** = các câu của lần gắn đúng nốt đó. Ý chưa gán nốt ⇒ có ô ở mô hình, không có ô ở nốt (§1.5 CLAUDE: không đoán nốt).
+- Thay §10.1 `spec-ban-do-toan.md` ở phần đo: "trọng điểm / nhóm bài = đánh giá sâu" (09/11) không còn là cấp đo riêng — 30/11 chỉ nêu mô hình + nốt
+  *(cách hiểu của CTO; đo 30/11: 0 trọng điểm bật — chờ Thùy xác nhận, §6.3)*.
+
+### 6.2 Hiện trạng so với luật 30/11 (đo DB 30/11 15:00, chỉ đọc)
+
+| | Đang chạy | So với luật |
+|---|---|---|
+| **Hình–Học** | Đi chung lõi Toán (`_mastery_luot_do_quy` → `_mastery_lan_d` → `_mastery_lan_cap_t`, thang 3). Nút = mã bài học chép vào ô chấm lúc đồng bộ đề (`gami_session_problems.ma_dang` / `bai_test_cau.ma_dang`). Lưu sẵn trong `mastery_luu_san`: 818 ô × 3 cấp giống nhau (dạng · nhóm · chuyên đề), 194 em, 52 ô yếu. **Đã có trên Dashboard** (cột "Hình · <tên bài>" ở cấp nhóm + chuyên đề, tính vào "Nhóm yếu"). | ✅ **đúng luật.** Lệch nhỏ với §3 "đo đi theo câu": Hình–Học theo MÃ CHÉP, dời câu sang bài khác thì lần đo cũ ở lại bài cũ (30 ngày: 1 / 6.259 lượt chấm lệch — HH00108 → HH00109). |
+| **Hình–Luyện — cấp nốt** | Đường riêng `_mastery_cells_hinh_tai` (theo `gami_session_problems.hinh_baitoan_id`), **không lưu sẵn**, tính mỗi lượt gọi. Còn 135 ô (27 em · 5 nốt, cùng cây MH.072) từ 2 buổi MT 01–02/11 ⇒ **sau 02/12 không còn ô nào**. | ⚠ có, nhưng là cấp PHỤ và sắp trống. |
+| **Hình–Luyện — cấp mô hình** | **Chưa có** trong mastery. `_dbht_cau` còn quy `H:<gốc>` theo luật 09/11 nhưng Dashboard từ 10/11 không đọc. | ❌ thiếu cấp CHÍNH. |
+| **Ô chấm theo Ý bài kho** (`hinh_y_id`, không có nốt, không có `ma_dang`) | 112 ô chấm · **1.192 lượt chấm, 1.164 trong 30 ngày** (MT 584 · BTVN 508 · ET 72; gần nhất 25/11) · 112 / 112 thuộc bài kho đã gán mô hình. **Không vào mastery ở cấp nào** (cả hai nguồn đều lọc theo nốt / mã dạng). Ý đã gán nốt: 1 / 1.878. | ❌ **đây là phần Hình–Luyện đang dạy và chấm thật** — theo luật 30/11 phải đo ở mô hình. |
+| **Dashboard học tập** | Không có cột Hình–Luyện (từ 10/11). | ❌ |
+
+### 6.3 Việc phải làm cho luật 30/11 (CHƯA làm — làm khi có lệnh; theo §12)
+
+1. **Nguồn lượt đo Hình–Luyện** nhận thêm ô chấm theo ý: ý → bài kho (`hinh_bai.mo_hinh_id`) → gốc cây (`fn_hl_goc_mo_hinh`); ô có nốt: nốt → nút → gốc.
+2. **Đưa Hình–Luyện vào lõi chung** (`_mastery_lan_d`): dạng = nốt · nhóm = chuyên đề = mô hình gốc · chủ đề = chủ đề của gốc · thang 3 (như Hình–Học)
+   ⇒ bản lưu sẵn, Dashboard, popup lịch sử ô, Mục tiêu tuần tự có, không dựng công thức thứ hai. `_mastery_cells_hinh_tai` thành lớp mỏng đọc cấp dạng.
+3. **Dashboard:** cột "Hình · <mô hình>" ở cấp nhóm + chuyên đề; bấm ô ⇒ từng lần và các nốt của mô hình.
+4. So cũ–mới từng dòng + đo mọi hàm gọi (§8, §12) trước khi áp; không DDL trên `mastery_luu_san` lúc có lớp.
+
+**Chờ Thùy:**
+- **(a) Mô hình yếu có tính là "nhóm yếu" không** — tức vào số HS yếu, KPI / Báo cáo tuần của trưởng khối và gợi ý bổ trợ? §5 đang ghi "em chỉ yếu ở bài mô hình Hình–Luyện không tính là HS yếu"; `spec-bo-tro` ghi "đã BỎ Bổ trợ Hình". "Lên Dashboard để kết luận" ⇒ CTO hiểu là CÓ tính; quyết định này đổi số KPI nên chờ lời.
+- **(b) Trọng điểm / nhóm bài** (09/11): bỏ khỏi phần đo như ghi ở §6.1, hay vẫn giữ làm cấp giữa?
+
+### 6.4 Đường đo cấp nốt đang chạy (trước khi làm §6.3)
 
 - Câu của bài mô hình (`hinh_baitoan`) không đi qua §3 (nút = bài mô hình); đo ở **một** hàm `_mastery_cells_hinh_tai` (`fn_mastery_cells_hinh` chỉ gọi vào đó).
 - **Luật (Thùy 17/11 "chuyển sang luật mới toàn bộ"):** như §2 + §4 — một lần = một bài làm · TB ≤ **3** lần gần nhất (thang Hình 3, CEO 14/10) · 30 ngày tới mốc · không trọng số · chỉ TEST tính, luyện / retest không tính · độ tin 3 / 2.
@@ -164,6 +204,7 @@ Toán: `_mastery_lan_cap_t` · KHTN / Lý / Hoá: `_mastery_mon_cap` (cùng côn
 | 3 | Hình–Luyện công thức cũ (theo câu, trọng số, không 30 ngày, có luyện + retest) | **Chuyển sang luật mới toàn bộ** (§6) | ✅ mig `202611171010` + `202611171025` (cấp quyền) ĐÃ ÁP 17/11. Đưa Hình–Luyện lại vào Dashboard theo nhóm: việc sau |
 | 4 | CLAUDE.md §1 ghi "KP = dạng" | **Sửa** — nhóm là cấp chính | ✅ đã sửa CLAUDE.md §1 (17/11). Notion chưa |
 | 5 | Hai định nghĩa HS yếu (báo cáo tuần theo dạng · box trưởng khối theo nhóm) | **Thống nhất theo nhóm yếu** (§5) | ✅ mig `202611171134` · `…1135` · `…1137` ĐÃ ÁP 17/11; client chưa deploy |
+| 7 | **30/11:** Hình–Luyện chỉ đo ở nốt, không có cấp mô hình, không lên Dashboard; 1.164 lượt chấm theo ý bài kho trong 30 ngày không vào mastery | **Hình khác Đại: Hình–Học theo bài · Hình–Luyện chính = mô hình, phụ = nốt · phải lên Dashboard học tập** (§6.1) | ⏳ luật đã ghi 30/11; code / DB chưa làm (§6.3), 2 điểm chờ Thùy |
 | 6 | ~~Cấp 1 (K3 · 4 · 5) quy theo bản đồ cũ~~ — đối chiếu 17/11: `_bdm_khoi_giu_cu()` = false ⇒ **mọi khối kể cả 3 · 4 · 5 · 4T · 5T chạy bản đồ mới** (Thùy chốt 17/11, `spec-ban-do-toan` §12 L3). Dashboard bỏ qua 345T | "tính sau" (Thùy 23/10) | ghi để nhớ |
 
 **Số thử mig `202611171010` (17/11 10:12, giao dịch ROLLBACK, 361 HS đang học, 58 HS KHTN · Lý · Hoá):**

@@ -249,6 +249,7 @@ Người soạn gõ text liền mạch trong textarea; thêm một dòng thẻ *
 | **Nốt (bài mô hình)** | bài toán nhỏ / tính chất chuẩn (B1, B2…) | hạt đo (thang 3) | câu | `hinh_baitoan` |
 | Bài kho · ý | đề thi thật nhiều ý · từng ý | đo ở ý, quy về nốt | — | `hinh_bai` (`HLB`) · `hinh_y` (`HLY`) |
 
+- **⭐ Phần ĐO (Thùy 30/11 — nguồn đúng: `spec-mastery.md` §6):** Hình–Luyện đo **CHÍNH theo mô hình** (gốc cây), **PHỤ theo nốt trên cây**; Hình–Học đo theo bài học; cả hai phải lên Dashboard học tập. Cột "Đánh giá?" của bảng trên đọc theo luật này — trọng điểm / nhóm bài có còn là cấp đo hay không: chờ Thùy (`spec-mastery` §6.3 b).
 - "Trọng điểm có thể không có nhóm bài, nhưng nhóm bài chắc chắn là trọng điểm." Đánh dấu trọng điểm: **trưởng khối trở lên** bật / tắt trên bản đồ (`fn_hl_trong_diem_dat`).
 - **Mô hình con kiểu cũ** (viền đứt, đi vào màn riêng): `la_mo_hinh=true` có cha.
 - Đứng trên vai (R7): *rooted ordered tree* + *path-condition* (symbolic execution) cho giả thiết hiệu lực · định lý & định lý đảo / *two-out-of-three* cho nhóm bài · *anchor tasks* (learning progressions) cho trọng điểm · *testlet* (Wainer & Kiely) cho bài kho nhiều ý · *problem family* (Pólya).
