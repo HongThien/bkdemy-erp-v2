@@ -1684,7 +1684,7 @@ Mỗi trạm soạn Hình nhận ≤ 6 câu. Lời giao trạm vẽ phải ghi t
 | Đường tròn, tiếp tuyến, tứ giác nội tiếp, mọi câu hình phẳng (chứng minh, tính trên hình) | `kho=hinh_hoc` (`hinh_hoc_cau_hoi`) | CTO phân xử 15/11. Sách ⇒ phần Học, kho kiểu 1, `dang_chinh` = mã bài HH00105–HH00110 |
 | Tỉ số lượng giác góc nhọn, hệ thức lượng: câu thuần tính / biến đổi tỉ số lượng giác, giải tam giác vuông đứng riêng (kể cả bài thực tế tháp, hải đăng, cột cờ, thang) | `kho=hgt` (`hgt_cau_hoi`, bản đồ hgt K9) | Thùy chốt 15/11 |
 | Lượng giác nằm trong một bài Hình nhiều ý / có chứng minh | `kho=hinh_hoc` theo bài | Thùy chốt 15/11 |
-| Hình học không gian (trụ – nón – cầu) | `kho=dai` — chủ đề NCD00164 của bản đồ Đại 9 | Chưa có luật trình bày |
+| Hình học không gian (trụ – nón – cầu) | `kho=hgt` (`hgt_cau_hoi`) — chủ đề NCD00164, nhánh hgt của bản đồ K9 | Thùy chốt 30/11 (trước đó ghi `kho=dai`; 9 câu đề giữa kì II đã nằm ở kho Đại được chuyển sang hgt 30/11 — bảng mã ở `kho-rules/dai/lo/k9/chuyen-tru-non-cau-3011.json`). Bài CỰC TRỊ bối cảnh hình khối vẫn theo dòng "Bài cực trị / tối ưu" (`kho=dai`). Chưa có luật trình bày |
 
 - **Bài lai** (ý a đại số, ý b hình) ⇒ không tách; ghi `**Ghi chú:**` để người ghép quyết.
 - **Hình–Luyện** (`hinh_bai` / `hinh_y`): bài hình tự luận + trả lời ngắn của đề thi / đề cương đẩy từ `hinh_hoc_cau_hoi` (trắc nghiệm, Đúng/Sai KHÔNG lấy; công cụ không đọc `hgt_cau_hoi`). Gắn mô hình: `hai_tt` → Mô hình hai tiếp tuyến · `ba_tt` → Mô hình ba tiếp tuyến · `tt_khac` / không tiếp tuyến ⇒ để trống.

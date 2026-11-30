@@ -1,6 +1,6 @@
 # SỔ HÌNH ĐỀ — theo khối
 
-> Tự sinh bởi `scripts/kho/so-hinh.mjs` lúc 2026-11-30 15:14 (giờ VN) từ `fn_kho_hinh_dem` (214 ms) — KHÔNG sửa tay. Luật: `spec-giai-bai.md` §A8 (gốc ổn giữ · gốc quá tệ vẽ lại · có lệnh vẽ lại), §C12.
+> Tự sinh bởi `scripts/kho/so-hinh.mjs` lúc 2026-11-30 16:48 (giờ VN) từ `fn_kho_hinh_dem` (931 ms) — KHÔNG sửa tay. Luật: `spec-giai-bai.md` §A8 (gốc ổn giữ · gốc quá tệ vẽ lại · có lệnh vẽ lại), §C12.
 > **Chưa rõ nguồn** = câu có hình đề mà chưa có nhãn khớp hình hiện tại (mọi ảnh ghi trước 15/11 nằm ở đây cho tới khi được xét / có lệnh).
 > Mã lỗi: a không đọc chắc · b cụt / dính chữ · c lộ đáp án · d vênh đề · e scan bẩn / méo · f hình dính nhau.
 
@@ -37,7 +37,7 @@
 | 6 | 40 | 26 | 14 | a:8 b:3 c:1 d:1 e:3 f:1 | 0 | 0 | 0 |  |
 | 7 | 149 | 92 | 49 | a:29 b:10 e:31 | 0 | 0 | 8 |  |
 | 8 | 121 | 91 | 24 | a:9 b:3 c:1 d:2 e:18 f:1 | 0 | 0 | 6 |  |
-| 9 | 71 | 24 | 3 | a:1 e:2 | 0 | 0 | 44 |  |
+| 9 | 70 | 23 | 3 | a:1 e:2 | 0 | 0 | 44 |  |
 | 10 | 1665 | 0 | 0 |  | 0 | 0 | 1665 |  |
 | 11 | 941 | 0 | 0 |  | 0 | 0 | 941 |  |
 | 12 | 4007 | 0 | 0 |  | 0 | 0 | 4007 |  |
@@ -47,7 +47,7 @@
 | Khối | Có hình đề | Giữ gốc | Vẽ lại (gốc tệ) | Theo mã lỗi | Vẽ theo lệnh | Vẽ mới | Chưa rõ nguồn | Lệnh đang chờ |
 |---|---|---|---|---|---|---|---|---|
 | 6 | 365 | 0 | 0 |  | 0 | 0 | 365 |  |
-| 9 | 37 | 0 | 0 |  | 0 | 0 | 37 |  |
+| 9 | 38 | 1 | 0 |  | 0 | 0 | 37 |  |
 | 10 | 425 | 0 | 23 | a:16 b:5 c:1 e:5 | 0 | 0 | 402 |  |
 | 12 | 333 | 0 | 0 |  | 0 | 0 | 333 |  |
 
