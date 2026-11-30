@@ -1,0 +1,316 @@
+{
+ "chu_de": {
+  "A": "NCD00286",
+  "B": "NCD00287"
+ },
+ "chuyen_de": {
+  "a1": "NCH00738",
+  "a2": "NCH00739",
+  "a3": "NCH00740",
+  "b1": "NCH00741"
+ },
+ "nhom": [
+  {
+   "bang": 1,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00738",
+   "nhom": "NNB02399",
+   "ten": "Biểu thức đại số",
+   "dang": [
+    "NDB03977",
+    "NDB03978",
+    "NDB03979",
+    "NDB03980"
+   ],
+   "ten_dang": [
+    "Nhận biết biểu thức số, biểu thức đại số",
+    "Viết biểu thức đại số",
+    "Tính giá trị của biểu thức đại số",
+    "Bài toán thực tế: lập biểu thức rồi tính"
+   ]
+  },
+  {
+   "bang": 2,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00739",
+   "nhom": "NNB02400",
+   "ten": "Đơn thức một biến",
+   "dang": [
+    "NDB03981",
+    "NDB03982",
+    "NDB03983"
+   ],
+   "ten_dang": [
+    "Nhận biết đơn thức một biến",
+    "Hệ số, bậc của đơn thức và cộng trừ đơn thức cùng bậc",
+    "Nhân hai đơn thức"
+   ]
+  },
+  {
+   "bang": 3,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00739",
+   "nhom": "NNB02401",
+   "ten": "Thu gọn, sắp xếp, bậc và hệ số của đa thức",
+   "dang": [
+    "NDB03984",
+    "NDB03985",
+    "NDB03986",
+    "NDB03987",
+    "NDB03988",
+    "NDB03989"
+   ],
+   "ten_dang": [
+    "Nhận biết đa thức một biến",
+    "Thu gọn đa thức",
+    "Sắp xếp đa thức theo luỹ thừa của biến",
+    "Bài toán về bậc của đa thức",
+    "Xác định hệ số cao nhất, hệ số tự do",
+    "Tính giá trị của đa thức tại một giá trị của biến"
+   ]
+  },
+  {
+   "bang": 4,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00739",
+   "nhom": "NNB02402",
+   "ten": "Nghiệm của đa thức một biến",
+   "dang": [
+    "NDB03990",
+    "NDB03991",
+    "NDB03992",
+    "NDB03993",
+    "NDB03994"
+   ],
+   "ten_dang": [
+    "Kiểm tra một số có là nghiệm của đa thức",
+    "Tìm nghiệm của đa thức bậc nhất",
+    "Tìm nghiệm của đa thức dạng ax² + c",
+    "Tìm nghiệm của đa thức đưa được về dạng tích",
+    "Chứng minh đa thức không có nghiệm"
+   ]
+  },
+  {
+   "bang": 5,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00739",
+   "nhom": "NNB02403",
+   "ten": "Cộng, trừ đa thức một biến",
+   "dang": [
+    "NDB03995",
+    "NDB03996",
+    "NDB03997"
+   ],
+   "ten_dang": [
+    "Cộng hai đa thức một biến",
+    "Trừ hai đa thức một biến",
+    "Tìm đa thức chưa biết trong đẳng thức cộng, trừ"
+   ]
+  },
+  {
+   "bang": 6,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00739",
+   "nhom": "NNB02404",
+   "ten": "Nhân đa thức một biến",
+   "dang": [
+    "NDB03998",
+    "NDB03999",
+    "NDB04000",
+    "NDB04001",
+    "NDB04002"
+   ],
+   "ten_dang": [
+    "Nhân đơn thức với đa thức",
+    "Nhân đa thức với đa thức",
+    "Rút gọn biểu thức có phép nhân đa thức",
+    "Chứng tỏ giá trị biểu thức không phụ thuộc vào biến",
+    "Tìm x từ đẳng thức có phép nhân đa thức"
+   ]
+  },
+  {
+   "bang": 7,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00739",
+   "nhom": "NNB02405",
+   "ten": "Chia đa thức một biến",
+   "dang": [
+    "NDB04003",
+    "NDB04004",
+    "NDB04005",
+    "NDB04006"
+   ],
+   "ten_dang": [
+    "Chia đơn thức cho đơn thức",
+    "Chia đa thức cho đơn thức",
+    "Chia đa thức cho đa thức",
+    "Rút gọn, tìm x với biểu thức có phép chia đa thức"
+   ]
+  },
+  {
+   "bang": 8,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00739",
+   "nhom": "NNB02406",
+   "ten": "Bài toán thực tế dùng đa thức",
+   "dang": [
+    "NDB04007",
+    "NDB04008"
+   ],
+   "ten_dang": [
+    "Lập đa thức biểu thị đại lượng rồi thu gọn, tính",
+    "Tìm kích thước bằng phép chia đa thức"
+   ]
+  },
+  {
+   "bang": 9,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00740",
+   "nhom": "NNB02407",
+   "ten": "Xác định hệ số của đa thức",
+   "dang": [
+    "NDB04009",
+    "NDB04010",
+    "NDB04011",
+    "NDB04012"
+   ],
+   "ten_dang": [
+    "Tìm hệ số khi biết giá trị của đa thức tại một số điểm",
+    "Tìm hệ số khi biết nghiệm của đa thức",
+    "Tìm hệ số để hai đa thức bằng nhau",
+    "Tìm hệ số để chia hết hoặc có số dư cho trước"
+   ]
+  },
+  {
+   "bang": 10,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00740",
+   "nhom": "NNB02408",
+   "ten": "Giá trị của đa thức",
+   "dang": [
+    "NDB04013",
+    "NDB04014",
+    "NDB04015",
+    "NDB04016"
+   ],
+   "ten_dang": [
+    "Tính giá trị đa thức có hệ số theo quy luật",
+    "Chứng minh tích hai giá trị không âm (không dương) từ quan hệ hệ số",
+    "Tính hệ số tự do, tổng các hệ số của đa thức",
+    "Chứng minh đa thức luôn dương (luôn âm) với mọi x"
+   ]
+  },
+  {
+   "bang": 11,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00740",
+   "nhom": "NNB02409",
+   "ten": "Đa thức thoả mãn một hệ thức",
+   "dang": [
+    "NDB04017",
+    "NDB04018"
+   ],
+   "ten_dang": [
+    "Chứng minh đa thức có ít nhất k nghiệm",
+    "Xác định đa thức từ hệ thức cho trước"
+   ]
+  },
+  {
+   "bang": 12,
+   "chu_de": "NCD00286",
+   "chuyen_de": "NCH00740",
+   "nhom": "NNB02410",
+   "ten": "Đa thức và tính chia hết",
+   "dang": [
+    "NDB04019",
+    "NDB04020",
+    "NDB04021",
+    "NDB04022"
+   ],
+   "ten_dang": [
+    "Chứng minh giá trị đa thức nguyên / chia hết với mọi x nguyên",
+    "Đa thức hệ số nguyên: P(a) − P(b) chia hết cho a − b",
+    "Tìm số nguyên để giá trị đa thức này chia hết cho giá trị đa thức kia",
+    "Tìm đa thức dư của đa thức bậc rất cao"
+   ]
+  },
+  {
+   "bang": 13,
+   "chu_de": "NCD00287",
+   "chuyen_de": "NCH00741",
+   "nhom": "NNB02411",
+   "ten": "Kết quả có thể và kết quả thuận lợi",
+   "dang": [
+    "NDB04023",
+    "NDB04024",
+    "NDB04025",
+    "NDB04026"
+   ],
+   "ten_dang": [
+    "Liệt kê các kết quả có thể xảy ra",
+    "Đếm số kết quả có thể xảy ra",
+    "Nêu các kết quả thuận lợi cho biến cố",
+    "Đếm số kết quả thuận lợi cho biến cố"
+   ]
+  },
+  {
+   "bang": 14,
+   "chu_de": "NCD00287",
+   "chuyen_de": "NCH00741",
+   "nhom": "NNB02412",
+   "ten": "Biến cố chắc chắn, không thể, ngẫu nhiên",
+   "dang": [
+    "NDB04027",
+    "NDB04028",
+    "NDB04029"
+   ],
+   "ten_dang": [
+    "Phân loại biến cố trong trò chơi một lần thực hiện",
+    "Phân loại biến cố trong tình huống đời sống",
+    "Phân loại biến cố khi thực hiện hai lần hoặc chọn hai đối tượng"
+   ]
+  },
+  {
+   "bang": 15,
+   "chu_de": "NCD00287",
+   "chuyen_de": "NCH00741",
+   "nhom": "NNB02413",
+   "ten": "Tính xác suất của biến cố, một lần thực hiện",
+   "dang": [
+    "NDB04030",
+    "NDB04031",
+    "NDB04032",
+    "NDB04033",
+    "NDB04034",
+    "NDB04035",
+    "NDB04036"
+   ],
+   "ten_dang": [
+    "Xác suất của biến cố chắc chắn, biến cố không thể",
+    "Tính xác suất khi gieo một xúc xắc, tung một đồng xu",
+    "Tính xác suất khi rút thẻ, chọn số",
+    "Tính xác suất khi lấy một vật, chọn một người theo nhóm",
+    "Tính xác suất từ bảng thống kê, biểu đồ",
+    "Tính xác suất với tập số lớn, phải đếm bằng quy luật",
+    "Tính xác suất còn lại khi biết các xác suất khác"
+   ]
+  },
+  {
+   "bang": 16,
+   "chu_de": "NCD00287",
+   "chuyen_de": "NCH00741",
+   "nhom": "NNB02414",
+   "ten": "Xác suất khi thực hiện hai lần hoặc chọn hai đối tượng (nâng cao)",
+   "dang": [
+    "NDB04037",
+    "NDB04038",
+    "NDB04039"
+   ],
+   "ten_dang": [
+    "Gieo hai xúc xắc (hoặc gieo hai lần): tổng, tích, hiệu số chấm",
+    "Rút, chọn đồng thời hai đối tượng",
+    "Xác suất thực nghiệm từ số lần thử"
+   ]
+  }
+ ]
+}
