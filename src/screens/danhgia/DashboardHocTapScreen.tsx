@@ -250,7 +250,7 @@ export default function DashboardHocTapScreen({ phong }: { phong?: DashboardPhon
             </div>
             <p className="text-[11px] text-slate-400">
               {sapXep.length !== bang.hs.length ? `đang hiện ${sapXep.length} / ` : ''}{bang.hs.length} HS · {bang.cot.length} {TEN_CAP[cap]}{tapTrung ? ` · 🎯 Tập trung: đang hiện ${cotHien.length} cột có ô yếu` : ''}{bang.tinh_at ? ` · số tính lúc ${gioVN(bang.tinh_at)}` : ''}. Ô = MASTERY THEO LẦN (Thùy 10/11): trung bình tối đa 5 lần làm bài gần nhất TRONG 30 NGÀY của em ở {TEN_CAP[cap]} đó (Hình–Học 3 lần) — 30 ngày không có lần nào thì ô trống; 1 lần = 1 bài làm, % lần = trung bình các câu của bài thuộc ô; mọi lần ngang nhau.
-              Kênh: ET · BTVN · MT / khảo sát · phiếu và test bổ trợ (không tính tự luyện, trừ cấp 1). {TEN_CAP[cap]} theo bản đồ mới; Hình–Học: bài học = chuyên đề = nhóm bài. Nhóm yếu = số nhóm bài đang yếu. Số đọc từ bảng chụp mastery (tự làm mới 5 phút/lần khi có điểm mới).
+              Kênh: ET · BTVN · MT / khảo sát · phiếu và test bổ trợ (không tính tự luyện, trừ cấp 1). {TEN_CAP[cap]} theo bản đồ mới; Hình–Học: bài học = chuyên đề = nhóm bài; Hình–Luyện: cột "Mô hình · …" = mô hình gốc, tính như nhóm (3 lần). Nhóm yếu = số nhóm bài đang yếu. Số đọc từ bảng chụp mastery (tự làm mới 5 phút/lần khi có điểm mới).
             </p>
           </>
         )}
