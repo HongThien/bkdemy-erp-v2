@@ -13,17 +13,18 @@ for (const MA of process.argv.slice(2)) {
   for (const a of b.bai) {
     n++
     const rel = a.files.find((f) => /\.pdf$/i.test(f)); const parts = rel.split('\\'); const fold = parts[parts.length - 2]; const name = parts[parts.length - 1]
-    let from = path.join(SRC, fold, name)
-    if (!fs.existsSync(from)) { for (const f of ['GKI', 'GKII', 'CKI', 'CKII']) if (fs.existsSync(path.join(SRC, f, name))) from = path.join(SRC, f, name) }
+    const dc = parts.includes('Đề cương'); let from = dc ? path.join(SRC, 'Đề cương', fold, name) : path.join(SRC, fold, name)
+    if (!fs.existsSync(from) && !dc) { for (const f of ['GKI', 'GKII', 'CKI', 'CKII']) if (fs.existsSync(path.join(SRC, f, name))) from = path.join(SRC, f, name) }
     if (!fs.existsSync(from)) { console.error('THIẾU file nguồn', MA, name); continue }
     const dest = path.join(GOC, rel.replace(/\\/g, '/')); fs.mkdirSync(path.dirname(dest), { recursive: true }); if (!fs.existsSync(dest)) fs.copyFileSync(from, dest)
+    const tmp = path.join(process.env.TEMP || 'C:/Windows/Temp', `k8-${MA}-${n}.pdf`); fs.copyFileSync(from, tmp); from = tmp
     const info = execFileSync('pdfinfo', [from]).toString(); const np = +(info.match(/Pages:\s+(\d+)/)?.[1] || 1)
     let chars = 0, hd = 0
     for (let p = 1; p <= np; p++) { const t = txt(from, p); chars += t.length; if (!hd && p >= 2 && /(hướng dẫn chấm|đáp án|biểu điểm|HƯỚNG DẪN|lời giải)/i.test(t.split('\n').slice(0, 14).join(' '))) hd = p }
     const slug = a.ten_bai; const nam = +(slug.match(/nam-(\d{4})-\d{4}/)?.[1] || 0)
     const dv = slug.replace(/^.*?(?:nam-\d{4}-\d{4}-)/, '').replace(/-ha-noi$/, '').replace(/-/g, ' ')
     const co_chu = chars > 1500
-    out.push({ ma: `${MA}-${String(n).padStart(2, '0')}`, ten_bai: slug, don_vi: dv, nam, loai: 'de_thi', ky: fold, de: hd ? `1-${hd - 1}` : `1-${np}`, hd: hd ? `${hd}-${np}` : '', co_chu, ghi_chu: co_chu ? 'trang đề/đáp án dò tự động — trạm kiểm lại' : 'SCAN (không lớp chữ) — gõ lại từ ảnh trang; trạm tự xác định trang đề/đáp án' })
+    out.push({ ma: `${MA}-${String(n).padStart(2, '0')}`, ten_bai: slug, don_vi: dv, nam, loai: dc ? 'de_cuong' : 'de_thi', ky: fold, so_trang: np, so_ky_tu: chars, de: !dc && hd ? `1-${hd - 1}` : `1-${np}`, hd: !dc && hd ? `${hd}-${np}` : '', co_chu, ghi_chu: co_chu ? 'trang đề/đáp án dò tự động — trạm kiểm lại' : 'SCAN (không lớp chữ) — gõ lại từ ảnh trang; trạm tự xác định trang đề/đáp án' })
   }
   fs.mkdirSync(path.join(HERE, 'batch', MA), { recursive: true })
   fs.writeFileSync(path.join(HERE, 'batch', MA, 'ds-de.json'), '[\n' + out.map((o) => ' ' + JSON.stringify(o)).join(',\n') + '\n]\n')

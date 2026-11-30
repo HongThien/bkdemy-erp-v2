@@ -5,13 +5,13 @@ const MA = process.argv[2]
 if (!MA) { console.error('Dùng: dau-brief-k8-hk2.mjs <BATCH>'); process.exit(2) }
 const HERE = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'))
 const D = path.join(HERE, 'batch', MA)
-const ds = JSON.parse(fs.readFileSync(path.join(D, 'ds-de.json'), 'utf8'))
+const ds = JSON.parse(fs.readFileSync(path.join(D, 'ds-de.json'), 'utf8')).filter((e) => /II$/.test(e.ky)) // chỉ học kì II (GKII/CKII); đề cương HK1 cùng batch bỏ
 const LVR = process.env.BK_LV || 'C:/Users/Admin/bk-kho-lam-viec'
 const LV = `${LVR}/de-thi/toanmath/${MA}`.replace(/\//g, '\\')
 const REPO = (process.env.BK_REPO || 'C:/Users/Admin/Desktop/BKERP/bkdemy-erp-v2').replace(/\//g, '\\')
 const BD = `${LVR.replace(/\//g, '\\')}\\de-thi\\toanmath\\_ban-do-k8`
 const kyTen = (e) => (e.ky === 'CKII' ? 'cuối học kì 2' : 'giữa học kì 2')
-const rows = ds.map((e) => `| ${e.ma} | ${e.ky} | ${e.don_vi} · ${e.nam}–${e.nam + 1} | ${e.de || '—'} | ${e.hd || '—'} | ${e.co_chu ? 'chữ' : '**SCAN**'} | ${e.ghi_chu || ''} |`).join('\n')
+const rows = ds.map((e) => `| ${e.ma} | ${e.loai === 'de_cuong' ? 'ĐỀ CƯƠNG ' : ''}${e.ky}${e.so_trang ? ' · ' + e.so_trang + ' tr' : ''} | ${e.don_vi} · ${e.nam}–${e.nam + 1} | ${e.de || '—'} | ${e.hd || '—'} | ${e.co_chu ? 'chữ' : '**SCAN**'} | ${e.ghi_chu || ''} |`).join('\n')
 const out = `# ĐẦU RIÊNG BATCH ${MA} — K8 HỌC KÌ II (đề thi GKII / CKII Hà Nội) (chỉ đường dẫn + bảng đề; LUẬT ở spec-giai-bai.md, cắt kèm bên dưới)
 
 - \`<MA>\` = \`${MA}-NN\`. Danh sách: \`${REPO}\\kho-rules\\dai\\lo\\toanmath\\batch\\${MA}\\ds-de.json\` — mỗi mục có \`ky\` (GKII / CKII), \`don_vi\` (tên trường viết tạm từ tên tệp, KHÔNG dấu — đọc tên thật trên đề), \`nam\` (năm đầu năm học), \`de\` / \`hd\` (trang đề / trang đáp án trong PDF gốc, DÒ TỰ ĐỘNG ⇒ bạn kiểm lại bằng ảnh trang), \`co_chu\` (false = SCAN: gõ lại từ ảnh).
