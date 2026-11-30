@@ -1,0 +1,236 @@
+{
+ "chu_de": {
+  "dl": "NCD00279",
+  "pt": "NCD00280",
+  "ph": "NCD00281",
+  "xs": "NCD00282",
+  "hc": "NCD00283"
+ },
+ "chuyen_de": {
+  "dl": "NCH00728",
+  "pt": "NCH00729",
+  "pt1": "NCH00730",
+  "hs": "NCH00731",
+  "xs": "NCH00732",
+  "hc": "NCH00733"
+ },
+ "nhom": [
+  {
+   "bang": 1,
+   "chu_de": "NCD00279",
+   "chuyen_de": "NCH00728",
+   "nhom": "NNB02368",
+   "ten": "Phân loại dữ liệu và chọn cách biểu diễn",
+   "dang": [
+    "NDB03832",
+    "NDB03833",
+    "NDB03834"
+   ]
+  },
+  {
+   "bang": 2,
+   "chu_de": "NCD00279",
+   "chuyen_de": "NCH00728",
+   "nhom": "NNB02369",
+   "ten": "Đọc biểu đồ, tính toán số liệu, lập bảng và vẽ biểu đồ",
+   "dang": [
+    "NDB03835",
+    "NDB03836",
+    "NDB03837"
+   ]
+  },
+  {
+   "bang": 3,
+   "chu_de": "NCD00280",
+   "chuyen_de": "NCH00729",
+   "nhom": "NNB02370",
+   "ten": "Khái niệm, tính chất cơ bản",
+   "dang": [
+    "NDB03838",
+    "NDB03839",
+    "NDB03840",
+    "NDB03841",
+    "NDB03842",
+    "NDB03843",
+    "NDB03844"
+   ]
+  },
+  {
+   "bang": 4,
+   "chu_de": "NCD00280",
+   "chuyen_de": "NCH00729",
+   "nhom": "NNB02371",
+   "ten": "Bốn phép tính phân thức",
+   "dang": [
+    "NDB03845",
+    "NDB03846",
+    "NDB03847"
+   ]
+  },
+  {
+   "bang": 5,
+   "chu_de": "NCD00280",
+   "chuyen_de": "NCH00729",
+   "nhom": "NNB02372",
+   "ten": "Biểu thức phân thức và bài toán liên quan",
+   "dang": [
+    "NDB03848",
+    "NDB03849",
+    "NDB03850",
+    "NDB03851",
+    "NDB03852",
+    "NDB03853"
+   ]
+  },
+  {
+   "bang": 6,
+   "chu_de": "NCD00281",
+   "chuyen_de": "NCH00730",
+   "nhom": "NNB02373",
+   "ten": "Giải phương trình bậc nhất một ẩn",
+   "dang": [
+    "NDB03854",
+    "NDB03855",
+    "NDB03856",
+    "NDB03857",
+    "NDB03858",
+    "NDB03859",
+    "NDB03860"
+   ]
+  },
+  {
+   "bang": 7,
+   "chu_de": "NCD00281",
+   "chuyen_de": "NCH00730",
+   "nhom": "NNB02374",
+   "ten": "Giải bài toán bằng cách lập phương trình",
+   "dang": [
+    "NDB03861",
+    "NDB03862",
+    "NDB03863",
+    "NDB03864",
+    "NDB03865",
+    "NDB03866",
+    "NDB03867",
+    "NDB03868",
+    "NDB03869",
+    "NDB03870",
+    "NDB03871"
+   ]
+  },
+  {
+   "bang": 8,
+   "chu_de": "NCD00281",
+   "chuyen_de": "NCH00731",
+   "nhom": "NNB02375",
+   "ten": "Hàm số, mặt phẳng toạ độ, đồ thị và hệ số góc",
+   "dang": [
+    "NDB03872",
+    "NDB03873",
+    "NDB03874",
+    "NDB03875",
+    "NDB03876",
+    "NDB03877",
+    "NDB03878",
+    "NDB03879",
+    "NDB03880"
+   ]
+  },
+  {
+   "bang": 9,
+   "chu_de": "NCD00281",
+   "chuyen_de": "NCH00731",
+   "nhom": "NNB02376",
+   "ten": "Vị trí hai đường thẳng và giao điểm",
+   "dang": [
+    "NDB03881",
+    "NDB03882",
+    "NDB03883",
+    "NDB03884",
+    "NDB03885",
+    "NDB03886"
+   ]
+  },
+  {
+   "bang": 10,
+   "chu_de": "NCD00281",
+   "chuyen_de": "NCH00731",
+   "nhom": "NNB02377",
+   "ten": "Bài toán thực tế ứng dụng hàm số bậc nhất",
+   "dang": [
+    "NDB03887",
+    "NDB03888",
+    "NDB03889"
+   ]
+  },
+  {
+   "bang": 11,
+   "chu_de": "NCD00282",
+   "chuyen_de": "NCH00732",
+   "nhom": "NNB02378",
+   "ten": "Xác suất theo tỉ số kết quả",
+   "dang": [
+    "NDB03890",
+    "NDB03891",
+    "NDB03892",
+    "NDB03893",
+    "NDB03894",
+    "NDB03895",
+    "NDB03896",
+    "NDB03897",
+    "NDB03898"
+   ]
+  },
+  {
+   "bang": 12,
+   "chu_de": "NCD00282",
+   "chuyen_de": "NCH00732",
+   "nhom": "NNB02379",
+   "ten": "Xác suất thực nghiệm và xác suất từ dữ liệu",
+   "dang": [
+    "NDB03899",
+    "NDB03900",
+    "NDB03901",
+    "NDB03902",
+    "NDB03903"
+   ]
+  },
+  {
+   "bang": 13,
+   "chu_de": "NCD00283",
+   "chuyen_de": "NCH00733",
+   "nhom": "NNB02380",
+   "ten": "Hình chóp tam giác đều",
+   "dang": [
+    "NDB03904",
+    "NDB03905",
+    "NDB03906"
+   ]
+  },
+  {
+   "bang": 14,
+   "chu_de": "NCD00283",
+   "chuyen_de": "NCH00733",
+   "nhom": "NNB02381",
+   "ten": "Hình chóp tứ giác đều",
+   "dang": [
+    "NDB03907",
+    "NDB03908",
+    "NDB03909",
+    "NDB03910"
+   ]
+  },
+  {
+   "bang": 15,
+   "chu_de": "NCD00283",
+   "chuyen_de": "NCH00733",
+   "nhom": "NNB02382",
+   "ten": "Bài toán thực tế và tính độ dài",
+   "dang": [
+    "NDB03911",
+    "NDB03912",
+    "NDB03913"
+   ]
+  }
+ ]
+}
