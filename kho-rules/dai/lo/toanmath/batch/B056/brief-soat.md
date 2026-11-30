@@ -1,25 +1,25 @@
-luat: d6889bbc6d49
+luat: 17bee1029d76
 
 # BRIEF KIỂM — khối 9 (cắt từ spec-giai-bai.md, KHÔNG sửa tay)
 
 > VAI: **TRẠM KIỂM (Opus)**. Làm theo spec §C5 + §C2 trạm 6: Pha 1 giải mù phần được giao TRƯỚC khi mở bản soạn → Pha 2 soát → chạy cổng → biên bản có dòng `KẾT LUẬN:`.
-> Mã luật hiện hành: `d6889bbc6d49` — tệp soạn mang mã khác ⇒ KẾT LUẬN: CHƯA ĐẠT (soạn theo luật cũ).
+> Mã luật hiện hành: `17bee1029d76` — tệp soạn mang mã khác ⇒ KẾT LUẬN: CHƯA ĐẠT (soạn theo luật cũ).
 
 ## ĐẦU RIÊNG CỦA BATCH
 
 # ĐẦU RIÊNG BATCH B056 — K9 GIỮA KÌ II (phần `Đề thi/GKII` + `Đề cương/GKII` của batch; đề GKI nằm chung batch KHÔNG thuộc việc này) (chỉ đường dẫn + bảng đề; LUẬT ở spec-giai-bai.md, cắt kèm bên dưới)
 
-- `<MA>` = `B056-NN`. Danh sách: `C:\Users\WBPC\Desktop\BKERP\bkdemy-erp-v2\kho-rules\dai\lo\toanmath\batch\B056\ds-de.json` — mỗi mục có `don_vi`, `nam` (năm đầu năm học), `de` / `hd` (trang đề / trang đáp án trong file PDF gốc, DÒ TỰ ĐỘNG ⇒ bạn kiểm lại bằng ảnh trang), `co_chu` (false = SCAN: gõ lại từ ảnh).
-- `<LV>` = `C:\Users\WBPC\bk-kho-lam-viec\de-thi\toanmath\B056\<MA>` (`goc.pdf` nguyên file · `trang\p-N.png` 150 dpi theo trang file gốc · `img\` · `tam\` · `de.boc.json`). Phóng to chỗ không chắc: spec §A11.
-- Tệp soạn: `C:\Users\WBPC\Desktop\BKERP\bkdemy-erp-v2\kho-rules\dai\lo\toanmath\batch\B056\<MA>.soan.md` (đề cương dài > ~120 câu: chia khúc, spec §A10). Đề cương: đầu tệp có `kieu: de_cuong`. Tên đề: `Đề kiểm tra giữa học kì 2 Toán 9 năm <năm học> — <trường (phường/quận)> (<mã đề>)` (đề cương: `Đề cương ôn tập giữa học kì II Toán 9 — <trường>`); `nam:` = năm đầu năm học; `bo_sach: KNTT` (đề ghi bộ khác ⇒ ghi đúng).
-- Cổng (chạy ở Repo, sửa tới khi "✔ đạt cổng"): `node scripts/kho/de-thi/dung-de-tu-soan.mjs kho-rules/dai/lo/toanmath/batch/B056/<MA>.soan.md --lam-viec "C:/Users/WBPC/bk-kho-lam-viec/de-thi/toanmath/B056/<MA>" --khoi 9 --chi-kiem`
+- `<MA>` = `B056-NN`. Danh sách: `C:\Users\Admin\Desktop\BKERP\bkdemy-erp-v2\kho-rules\dai\lo\toanmath\batch\B056\ds-de.json` — mỗi mục có `don_vi`, `nam` (năm đầu năm học), `de` / `hd` (trang đề / trang đáp án trong file PDF gốc, DÒ TỰ ĐỘNG ⇒ bạn kiểm lại bằng ảnh trang), `co_chu` (false = SCAN: gõ lại từ ảnh).
+- `<LV>` = `C:\Users\Admin\bk-kho-lam-viec\de-thi\toanmath\B056\<MA>` (`goc.pdf` nguyên file · `trang\p-N.png` 150 dpi theo trang file gốc · `img\` · `tam\` · `de.boc.json`). Phóng to chỗ không chắc: spec §A11.
+- Tệp soạn: `C:\Users\Admin\Desktop\BKERP\bkdemy-erp-v2\kho-rules\dai\lo\toanmath\batch\B056\<MA>.soan.md` (đề cương dài > ~120 câu: chia khúc, spec §A10). Đề cương: đầu tệp có `kieu: de_cuong`. Tên đề: `Đề kiểm tra giữa học kì 2 Toán 9 năm <năm học> — <trường (phường/quận)> (<mã đề>)` (đề cương: `Đề cương ôn tập giữa học kì II Toán 9 — <trường>`); `nam:` = năm đầu năm học; `bo_sach: KNTT` (đề ghi bộ khác ⇒ ghi đúng).
+- Cổng (chạy ở Repo, sửa tới khi "✔ đạt cổng"): `node scripts/kho/de-thi/dung-de-tu-soan.mjs kho-rules/dai/lo/toanmath/batch/B056/<MA>.soan.md --lam-viec "C:/Users/Admin/bk-kho-lam-viec/de-thi/toanmath/B056/<MA>" --khoi 9 --chi-kiem`
 - Hình vẽ / cắt xong ⇒ **người điều phối** chạy `node kho-rules/dai/lo/toanmath/anh-batch.mjs day B056`. Trạm không tự chạy.
 
-## ⭐ Bản đồ K9 — PHÂN DẠNG TRƯỚC KHI GIẢI (spec §A3; truy vấn từ DB lúc 2026-11-21 09:27 giờ VN)
+## ⭐ Bản đồ K9 — PHÂN DẠNG TRƯỚC KHI GIẢI (spec §A3; truy vấn từ DB lúc 2026-11-27 11:05 giờ VN)
 
-- Danh mục dạng (mã · chủ đề · chuyên đề · tên): `C:\Users\WBPC\bk-kho-lam-viec\de-thi\toanmath\_ban-do-k9\ban-do-k9-muc-luc.md`. Lý thuyết + mô tả + ví dụ đầy đủ của TỪNG dạng: `C:\Users\WBPC\bk-kho-lam-viec\de-thi\toanmath\_ban-do-k9\ban-do-k9-chi-tiet.txt` (tìm theo mã `[NDB…]`; đọc ĐỦ mô tả + lý thuyết + ví dụ của dạng ứng viên rồi mới gán — chỉ đọc tên dạng mà gán = sai luật).
+- Danh mục dạng (mã · chủ đề · chuyên đề · tên): `C:\Users\Admin\bk-kho-lam-viec\de-thi\toanmath\_ban-do-k9\ban-do-k9-muc-luc.md`. Lý thuyết + mô tả + ví dụ đầy đủ của TỪNG dạng: `C:\Users\Admin\bk-kho-lam-viec\de-thi\toanmath\_ban-do-k9\ban-do-k9-chi-tiet.txt` (tìm theo mã `[NDB…]`; đọc ĐỦ mô tả + lý thuyết + ví dụ của dạng ứng viên rồi mới gán — chỉ đọc tên dạng mà gán = sai luật).
 - Mã dạng: Đại / hgt = `NDB…` (mục lục). Hình = mã bài `HH…` theo mục "Phân dạng riêng" của Khối 9 (HH00105–HH00110, HH00095…). Câu **không khớp rõ dạng nào** ⇒ `dang=—` + `chac=—` + MỘT dòng lí do mở bằng đúng một nhãn `THIẾU DẠNG: <tên nên có>` | `KHÔNG THUỘC CHỦ ĐỀ: …` | `THIẾU HÌNH: …` | `ĐỀ LỖI: …` (ghi ở dòng `**Ghi chú:**` hoặc ngay sau `chac=—`; chép lí do vào mục `## GHI CHÚ CHO NGƯỜI DUYỆT` dạng bảng "nhãn câu → nhãn lí do"). **Không tự thêm dạng vào bản đồ.**
-- ⚠️ **Bản đồ Đại K9 HIỆN CHỈ CÓ NHÓM, CHƯA CÓ dạng** cho: hàm số bậc hai $y=ax^2$ (nhóm NNB01075; phương trình bậc hai + Viète chưa có cả nhóm) · tần số / tần số tương đối / biểu đồ (NNB01076) · xác suất (NNB01077) · hình hộp chữ nhật (NNB01078; trụ – nón – cầu chưa có). Câu thuộc các nội dung này ⇒ `dang=—`, `THIẾU DẠNG: <tên dạng nên có> (nhóm NNB… gần nhất)` (gom lại ở GHI CHÚ CHO NGƯỜI DUYỆT: nhãn câu + tên dạng nên có + mô tả một dòng) — điều phối tổng hợp thành đề xuất cho trưởng khối. Hình K9: câu hợp bài `HH00105–HH00110` / `HH00095` thì gán; góc nội tiếp, tứ giác nội tiếp, đường tròn ngoại – nội tiếp, hình tổng hợp, hình trụ – nón – cầu **chưa có bài đích** ⇒ `dang=—` + `THIẾU DẠNG: <tên bài nên có>`.
+- ⚠️ **Bản đồ Đại K9 ĐÃ CÓ dạng cho học kì II (Thùy chốt + dựng 27/11)**: hàm số $y=ax^2$ · đồ thị · parabol – đường thẳng · phương trình bậc hai (3 nhóm) · Viète (3 nhóm) · tần số / ghép nhóm · xác suất · hình trụ – nón – cầu — tất cả có trong mục lục; **phân dạng bình thường**, đọc mô tả dạng trước khi gán. Hình hộp chữ nhật (NNB01078) vẫn chưa có dạng ⇒ `dang=—` + `THIẾU DẠNG: <tên>`. Hình K9: câu hợp bài `HH00105–HH00110` / `HH00095` thì gán; **mọi câu Hình khác của học kì II (góc nội tiếp, tứ giác nội tiếp, đường tròn ngoại – nội tiếp, hình tổng hợp, chứng minh hình, quạt tròn…) gán bài chờ `HH00190`** ("Hình học học kì II — chờ vào kho hình"; điều phối đặt `DANG_HINH_K9=HH00190` khi ghi) — không treo THIẾU DẠNG cho Hình.
 - ⚠️ **Mốc kiến thức GIỮA KÌ II: ĐÃ CÓ LUẬT (lô mẫu B055 duyệt 21/11) — đọc kỹ mục "Giữa kì II" trong mục Khối 9 ở dưới và ÁP ĐÚNG** (phạm vi theo chính đề; được dùng Δ/Δ′ / nhẩm nghiệm / Viète sau khi chỉ ra hai nghiệm; góc nội tiếp, tứ giác nội tiếp chiều thuận; hình trụ khi đề ra; đề Hình thiếu "nhọn" ⇒ thử toạ độ cả cấu hình tù rồi thêm "nhọn" + Ghi chú; cực trị không Cô-si dùng thẳng; …). Đề khó / chuyên: bài khó dùng được mọi kiến thức tới C8; không giải được trong phạm vi ⇒ giải cách đúng nhất + `**Chưa chắc:**`. Chỗ nào luật chưa phủ mà bạn phải chọn quy ước mới ⇒ ghi vào `## GHI CHÚ CHO NGƯỜI DUYỆT` (điều phối sẽ gom thành luật).
 - **Đề ghi "hệ chuẩn / hệ nâng cao" hoặc nhiều mã đề cùng trường:** soạn nguyên từng phần; Bài "chọn một trong hai ý" ⇒ nhập cả hai. Hướng dẫn chấm in kèm là nhân chứng, KHÔNG phải nguồn chép (§A4): tự giải trước.
 - Phân kho: mọi câu hình học (đường tròn, góc nội tiếp, chứng minh hình, tính trên hình) `kho=hinh_hoc`; tỉ số lượng giác / giải tam giác vuông `kho=hgt`; còn lại (kể cả thống kê, xác suất, hàm số, hình trụ – nón – cầu) `kho=dai`.
@@ -293,6 +293,7 @@ luat: d6889bbc6d49
 
 ## A18. Trình bày — bổ sung §A5
 
+- **⭐ Hết câu là xuống dòng; xuống dòng liên tục, không viết full dòng** [22/11 · Thùy; nguyên tắc trình bày CHUNG — lời giải, lý thuyết, ví dụ, mọi khối, Đại lẫn Hình]: hết một câu (dấu chấm) ⇒ xuống dòng (xuống dòng ĐƠN, không cách dòng trống). Phần lớn dòng chỉ chiếm khoảng nửa bề ngang — khi viết, ngắt dòng liên tục: "Vì … (căn cứ)" một dòng, "nên …" dòng kế, "Mà …", "Do đó …", "Suy ra …", "Vậy …" mỗi cái đứng đầu dòng riêng, công thức kết quả dài thì để riêng một dòng. Cấm đổ cả đoạn thành một dòng dài, cấm hai câu chung một dòng. Hình còn có luật dòng ngắn chi tiết (≲ 60 ký tự, căn cứ trong ngoặc) ở mục "Trình bày (phần riêng của Hình)".
 - Phần 1 không lộ đáp số cuối ở BẤT KỲ đoạn nào, kể cả `**Chú ý:**`; không có đoạn "Thử lại" trong Phần 1.
 - `**Chú ý:**` là lời dặn cho HỌC SINH (bẫy, điều kiện) — không nhận xét về sách, về kho, về phân loại.
 - Bài nhiều ý giữ chung một câu: các bước Phần 1 ghi "Ý a: …", "Ý b: …"; tổng vẫn 3–6 bước (gộp ý ngắn).
@@ -335,7 +336,7 @@ luat: d6889bbc6d49
   - Hai ý làm tròn nối nhau (quãng đường → tốc độ): ý sau tính từ giá trị CHÍNH XÁC của ý trước. Hướng dẫn chấm làm tròn sai mức đề hỏi ⇒ theo đề + `**Ghi chú:**`.
   - Đáp số phân số có dạng thập phân hữu hạn vừa 4 ô ($-\dfrac52=-2{,}5$) ⇒ `tra_loi_ngan` (§A7 thắng dòng "phân số ⇒ tu_luan" ở mục Loại câu K9).
   - Đề chia "phần riêng" theo hệ (chuẩn / nâng cao) ⇒ nhập cả hai, mỗi hệ một `## PHẦN`, giữ nhãn in. Ý in 1., 2., 3. trong bài số La Mã ⇒ nhập a), b), c). Mỗi câu chỉ MỘT dòng `**Ghi chú:**`.
-  - Phân dạng: bản đồ Đại K9 chỉ có nhóm (chưa có dạng) cho hàm số $y=ax^2$ (NNB01075), tần số (NNB01076), xác suất (NNB01077), hình hộp (NNB01078); chưa có nhóm cho phương trình bậc hai / Viète / hình trụ – nón – cầu ⇒ `dang=—` + `THIẾU DẠNG: <tên>` (không tự thêm dạng). Hình K9 chưa có dạng chờ (`HH09000000`) và chưa có bài cho góc nội tiếp / tứ giác nội tiếp / hình tổng hợp ⇒ cổng tạm gán `HH00140`.
+  - Phân dạng [27/11 · Thùy chốt bản đồ HK2 K9, đã dựng vào DB — đề xuất: `kho-rules/dai/ban-do-moi-k9-hk2-de-xuat.md`]: bản đồ Đại K9 ĐÃ CÓ dạng cho hàm số $y=ax^2$ (đồ thị, parabol – đường thẳng), phương trình bậc hai, Viète, tần số (và ghép nhóm), xác suất, hình trụ – nón – cầu ⇒ phân dạng bình thường theo mô tả dạng. Còn thiếu dạng: hình hộp chữ nhật (NNB01078) ⇒ `dang=—` + `THIẾU DẠNG: <tên>` (không tự thêm dạng). Hình K9 học kì II: câu hợp bài `HH00105–HH00110` / `HH00095` thì gán; **mọi câu Hình còn lại** (góc nội tiếp, tứ giác nội tiếp, đường tròn ngoại – nội tiếp, hình tổng hợp, quạt tròn…) gán bài chờ `HH00190` ("Hình học học kì II — chờ vào kho hình"; đặt `DANG_HINH_K9=HH00190` khi ghi; sau này chuyển vào kho Hình). Đề giữa kì I / cuối kì I giữ `HH00140`.
 - **Cuối kì II**: chưa có luật — lô mẫu đầu tiên sẽ rút.
 - **Thi vào lớp 10**: chưa có luật — lô mẫu đầu tiên sẽ rút.
   (Luật theo bài của HK2 đã có và áp cho ba mốc này: C6–C8 ở mục Đại; góc nội tiếp, tứ giác nội tiếp, hình tổng hợp ở Sổ tay dạng F, G, H mục Hình.)
@@ -768,6 +769,10 @@ Biến thể còn thiếu mẫu (gặp thì soạn theo cách giải của dạn
 - Giả thiết đề cho thì đánh dấu (trung điểm, góc vuông, đoạn bằng nhau, số đo) ngay từ hình bài.
 - **Hình tổng quát không "đặc biệt thêm"**: tam giác thường vẽ LỆCH hẳn (không cân / gần cân), tam giác vuông không vuông cân, hình bình hành không thành chữ nhật / thoi; "AB < AC" vẽ lệch rõ.
 - **Tam giác ABC vuông tại A ⇒ A góc dưới trái, AB THẲNG ĐỨNG (B trên A), AC NẰM NGANG (C bên phải A)** [23/10 · Thùy]. Áp mọi hình; thắng luật giữ hướng ảnh cũ.
+- **QUY CHUẨN HƯỚNG TAM GIÁC khi VẼ hình (mới hoặc vẽ lại) — áp MỌI KHỐI (Thùy 23/11: "cho tất cả các lớp"):**
+  - **Tam giác nhọn:** **A ở trên, BC nằm ngang.**
+  - **Tam giác vuông:** **AC nằm ngang, B ở trên** (khớp luật vuông tại A ngay trên: A góc dưới trái, AB đứng).
+  - Hình gốc ổn giữ ảnh gốc theo §A8 (không vẽ lại chỉ để xoay); quy chuẩn này dùng khi dựng hình mới / vẽ lại. Đề không có tam giác ⇒ không áp. Máy vẽ (`ve_hinh_lib.mjs`, `hinh-toado.mjs`) và brief vẽ hình phải đặt toạ độ khung ban đầu theo đúng hướng này.
 - Câu có hình trong nguồn: giữ bố cục, tên điểm, vị trí tương đối như ảnh gốc (trừ luật vuông tại A).
 - Gạch bằng nhau không đặt trên đoạn CON (gạch "AB = AC" rơi lên AD với D ∈ AC ⇒ ngụ ý sai) ⇒ đổi sang đánh dấu hai góc đáy [02/11]. Số đo đặt ngoài cạnh nó thuộc về, không gần đoạn khác.
 
@@ -834,6 +839,7 @@ Biến thể còn thiếu mẫu (gặp thì soạn theo cách giải của dạn
 | `scripts/anh/nhap_hh_tu_draft.mjs HH000xx draft.md --cam "<regex>" --hinh <dir> --ra <dir>` | Nhập câu phần Học (câu đơn): chuẩn hoá, lọc từ cấm, 1 transaction; `--ghi`; `--lop giang` = kho trên lớp. **Chưa hiểu bài–ý, chưa hiểu sơ đồ tư duy** ⇒ bài nhiều ý / có chứng minh dùng `nhap_lo.mjs` |
 | `kho-rules/hinh/lo/k8T-thales/nhap_lo.mjs "<thư mục>" [--chi-kiem]` | Cổng kiểm + nhập lô Hình–Học có bài–ý + sơ đồ tư duy; chặn từ cấm; lặp tới 0 lỗi |
 | `kho-rules/hinh/lo/k8-thales/bai-nhieu-y/nhap_bai_y.mjs` | Mẫu nhập bài–ý (chạy thử rollback → `--ghi`; kiểm trùng lời dẫn) |
+| `scripts/hinh-k7-cong-goc-them.mjs --dich HH00170\|HH00171\|HH00172 [--ghi]` · `scripts/hinh-k7-thang-hang-goc-khop-the-y.mjs [--ghi]` | Đẩy bài nhiều ý CHƯA tách (dạng chờ K7) vào ba bài Thẳng hàng: bảng `MAP` mã câu → ý thẳng hàng (đã đọc lời giải), tách bài–ý bằng logic `tach.mjs`, tạo thẻ ý ở bài đích, rút câu gốc; script thứ hai đổi `dang_chinh` câu gốc cho khớp thẻ ý + đếm theo công thức màn kho [23/11] |
 | `scripts/anh/hh_lop_chep.mjs` | Chép câu sang kho trên lớp (không xoá gốc); sau đó `fn_hh_lop_xep` |
 | `scripts/anh/gan_hinh.mjs <thư mục> [--ghi] [--thay] [--bang baitoan\|bienthe\|mohinh\|cachgiai\|hlbai\|hly]` | Upload + gắn hình theo tên tệp (= mã câu; `+` nối nhiều câu; `_de`/`_lg`); không đè trừ `--thay`; lưu biên bản URL cũ |
 | `scripts/anh/ve_lai_xuat.mjs --khoi <k> \| --bai … \| --bang …` · `ve_lai_bang.mjs <gói>` | Xuất gói vẽ lại · bảng cũ \| mới |
@@ -950,7 +956,7 @@ Câu ở dạng chờ luôn là làn 🟡 (DB chặn duyệt câu dạng chờ).
 |---|---|---|---|---|---|
 | 6 | ✔ (bộ đề 10/10) | ✔ (toanmath 13/11) | — | — | |
 | 7 | — | ✔ (toanmath 13/11) | — | — | |
-| 8 | ✔ (bộ đề 10/10) | ✔ (toanmath 13/11) | — | — | |
+| 8 | ✔ (bộ đề 10/10) | ✔ (toanmath 13/11) | ⏳ lô mẫu = B066, 15 đề / 171 câu đã ghi 21/11, chờ duyệt mẫu (`kho_lo_mau`) | — | |
 | 9 | ✔ (bộ đề 18/10) | ✔ (toanmath 12/11) | ✔ (toanmath B055, Thùy gật 21/11 — chưa bấm `fn_kho_lo_mau_duyet`) | — | — |
 | 10 | — | ✔ (toanmath 14/11) | — | — | |
 | 11 | — | ✔ (toanmath 14/11) | — | — | |
@@ -1042,4 +1048,6 @@ Dùng khi Thùy (hoặc trưởng khối) đưa một hoặc vài bài và **ch�
   · 6 dạng 0 gốc: NDB01224 · 01231 · 01410 · 01619 · 01621 · 03068 — **không có nguồn sách trong kho-rules** (chỉ có mô tả/ví dụ dạng) nên soạn **bài lẻ theo chỉ định dạng (§C11)**: bộ sinh bằng code, đáp số tính bằng code, 207 câu `nguon='le'`, `giai_method='claude_code'`, `duyet_nguon='ai'`. **Cách hiểu dạng do người soạn suy từ tên/mô tả — Thùy / trưởng khối K6 nên liếc lại**, nhất là NDB01621 ("Tìm x dùng GTNN của bình phương" — hiểu là tìm x từ điều kiện bình phương ≥ 0: bình phương ≤ 0, tổng bình phương, x làm biểu thức nhỏ nhất/lớn nhất) và NDB03068 (tìm cặp a<b khi biết BCNN và tích).
   · **Không fill được (2 dạng, ngoài phạm vi):** NDB03051 (3 câu) · NDB03052 (2 câu) "Vẽ thêm hình để có trục/tâm đối xứng" — hình đề, do phiên vẽ hình xử lý.
   · NDB01621 đang đúng 30 câu (không dư); mấy dạng khác dư 3–10 câu.
+- **Luật số câu theo độ khó (Thùy 21/11):** dạng **độ khó (`muc_do`) ≥ 4 chỉ cần 10–30 câu** — số câu do điều phối (Claude) quyết theo độ biến đổi được của dạng; thiếu thì Thùy bảo clone thêm sau. Dạng độ khó ≤ 3 vẫn đích 30. **K7 21/11** (`scripts/kho/clone/k7-fill.mjs`, bộ kiểm phân số BigInt đọc lại đề): NDB00797 → 15 · 01343 → 14 · 01345 → 15 · 01346 → 20 · 01350 → 14 (độ khó 4–5, soạn bài lẻ theo chỉ định dạng vì 0 gốc) · NDB01037 → 37 · 01206 → 31 · 01355 → 32 (độ khó ≤ 3, bù đủ 30). Giữ nguyên NDB00441 (29) · 01344 (28) vì độ khó 4. **Chưa làm:** NDB01340 (12 câu nháp chờ trưởng khối duyệt) · NDB01349 (hình đề, phiên vẽ hình).
+- **K8 Đại 21/11 (`scripts/kho/clone/k8-fill.mjs`):** 64/67 dạng đủ 30. NDB00982 (độ khó 3) bù 12 câu bài lẻ + **sửa 5 câu clone sai đáp án** (xem Phần D); NDB01427 (độ khó 4) soạn 12 câu (trước đó 0 câu dùng được, còn 2 nháp chờ trưởng khối duyệt); NDB00983 (độ khó 5) giữ 13 câu, rà đáp án đúng hết. **Chưa làm:** NDB01356 (hai câu gốc có hình đề — phiên vẽ hình).
 - **Luật ưu tiên cách giải — nhóm Số chính phương K6 (NDB02800 · NDB02801; Thùy 21/11):** "chứng minh không phải số chính phương" ưu tiên **cách 1** = *chia hết cho số nguyên tố $p$ nhưng không chia hết cho $p^2$*; thứ hai **cách 2** = chữ số tận cùng; thứ ba **cách 3** = số dư khi chia cho 3, 4, 5. **Clone chọn bài chủ yếu thuộc cách 1 và lời giải dùng cách 1**; chỉ khi cách 1 không dùng được mới sang cách 2, 3. Đã bù 60 câu cách 1 (`scripts/kho/clone/k6-scp.mjs`, bộ kiểm BigInt: không là SCP · $p$ nguyên tố · $p\mid A$ · $p^2\nmid A$). Trước đó NDB02800 có 18/30 câu giải bằng chữ số tận cùng, NDB02801 chỉ 8/31 bằng cách 1 — **đã dọn xong cùng ngày** (`k6-scp-sua.mjs`): 26 câu cũ giải được bằng cách 1 → viết lại lời giải theo cách 1; 35 câu không giải được bằng cách 1 (tận cùng · số dư · kẹp · luỹ thừa số mũ lẻ · abcabc · đề không thuộc dạng) → **xoá mềm vào kho rác** (khôi phục: `update dai_cau_hoi set xoa_at = null where ma_cau = …`). Còn NDB02800 = 51 câu, NDB02801 = 35 câu.

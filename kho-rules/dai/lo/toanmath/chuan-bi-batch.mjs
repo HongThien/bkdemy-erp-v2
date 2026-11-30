@@ -16,7 +16,9 @@ const batch = JSON.parse(readFileSync(path.join(HERE, 'batch.json'), 'utf8')).fi
 const ds = JSON.parse(readFileSync(path.join(HERE, 'batch', MA, 'ds-de.json'), 'utf8'))
 const run = (c, a) => execFileSync(c, a, { stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 28 })
 let n = 0
+const ONLY = process.env.BK_ONLY ? new Set(process.env.BK_ONLY.split(",")) : null // chỉ chuẩn bị các mã này (vd BK_ONLY=B056-02,B056-03)
 for (const d of ds) {
+  if (ONLY && !ONLY.has(d.ma)) continue
   const LV = path.join(KV, d.ma); if (existsSync(path.join(LV, 'goc.pdf'))) continue
   const bai = batch.bai.find((x) => x.ten_bai === d.ten_bai); if (!bai) throw new Error('không thấy bài trong batch: ' + d.ten_bai)
   const src0 = path.join(GOC, bai.files.find((f) => /\.pdf$/i.test(f)))

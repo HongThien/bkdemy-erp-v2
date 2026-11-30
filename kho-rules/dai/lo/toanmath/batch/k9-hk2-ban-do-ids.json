@@ -1,0 +1,187 @@
+{
+ "chuyenDe": {},
+ "nhom": [
+  {
+   "bang": 1,
+   "chu_de": "NCD00161",
+   "chuyen_de": "NCH00313",
+   "nhom": "NNB01075",
+   "dang": [
+    "NDB03670",
+    "NDB03671",
+    "NDB03672",
+    "NDB03673"
+   ]
+  },
+  {
+   "bang": 2,
+   "chu_de": "NCD00161",
+   "chuyen_de": "NCH00313",
+   "nhom": "NNB02331",
+   "dang": [
+    "NDB03674",
+    "NDB03675",
+    "NDB03676"
+   ]
+  },
+  {
+   "bang": 3,
+   "chu_de": "NCD00161",
+   "chuyen_de": "NCH00313",
+   "nhom": "NNB02332",
+   "dang": [
+    "NDB03677",
+    "NDB03678",
+    "NDB03679"
+   ]
+  },
+  {
+   "bang": 4,
+   "chu_de": "NCD00161",
+   "chuyen_de": "NCH00715",
+   "nhom": "NNB02333",
+   "dang": [
+    "NDB03680",
+    "NDB03681",
+    "NDB03682"
+   ]
+  },
+  {
+   "bang": 5,
+   "chu_de": "NCD00161",
+   "chuyen_de": "NCH00715",
+   "nhom": "NNB02334",
+   "dang": [
+    "NDB03683",
+    "NDB03684",
+    "NDB03685",
+    "NDB03686"
+   ]
+  },
+  {
+   "bang": 6,
+   "chu_de": "NCD00161",
+   "chuyen_de": "NCH00715",
+   "nhom": "NNB02335",
+   "dang": [
+    "NDB03687",
+    "NDB03688",
+    "NDB03689"
+   ]
+  },
+  {
+   "bang": 7,
+   "chu_de": "NCD00161",
+   "chuyen_de": "NCH00716",
+   "nhom": "NNB02336",
+   "dang": [
+    "NDB03690",
+    "NDB03691",
+    "NDB03692",
+    "NDB03693",
+    "NDB03694"
+   ]
+  },
+  {
+   "bang": 8,
+   "chu_de": "NCD00161",
+   "chuyen_de": "NCH00716",
+   "nhom": "NNB02337",
+   "dang": [
+    "NDB03695",
+    "NDB03696"
+   ]
+  },
+  {
+   "bang": 9,
+   "chu_de": "NCD00161",
+   "chuyen_de": "NCH00716",
+   "nhom": "NNB02338",
+   "dang": [
+    "NDB03697",
+    "NDB03698",
+    "NDB03699",
+    "NDB03700"
+   ]
+  },
+  {
+   "bang": 10,
+   "chu_de": "NCD00162",
+   "chuyen_de": "NCH00314",
+   "nhom": "NNB01076",
+   "dang": [
+    "NDB03701",
+    "NDB03702",
+    "NDB03703"
+   ]
+  },
+  {
+   "bang": 11,
+   "chu_de": "NCD00162",
+   "chuyen_de": "NCH00717",
+   "nhom": "NNB02339",
+   "dang": [
+    "NDB03704",
+    "NDB03705",
+    "NDB03706"
+   ]
+  },
+  {
+   "bang": 12,
+   "chu_de": "NCD00163",
+   "chuyen_de": "NCH00315",
+   "nhom": "NNB01077",
+   "dang": [
+    "NDB03707",
+    "NDB03708",
+    "NDB03709"
+   ]
+  },
+  {
+   "bang": 13,
+   "chu_de": "NCD00164",
+   "chuyen_de": "NCH00316",
+   "nhom": "NNB02340",
+   "dang": [
+    "NDB03710",
+    "NDB03711",
+    "NDB03712",
+    "NDB03713",
+    "NDB03714"
+   ]
+  },
+  {
+   "bang": 14,
+   "chu_de": "NCD00164",
+   "chuyen_de": "NCH00316",
+   "nhom": "NNB02341",
+   "dang": [
+    "NDB03715",
+    "NDB03716",
+    "NDB03717"
+   ]
+  },
+  {
+   "bang": 15,
+   "chu_de": "NCD00164",
+   "chuyen_de": "NCH00316",
+   "nhom": "NNB02342",
+   "dang": [
+    "NDB03718",
+    "NDB03719",
+    "NDB03720",
+    "NDB03721"
+   ]
+  }
+ ],
+ "dang": 0,
+ "ten_doi": [
+  "chuyên đề NCH00313 → Hàm số y = ax² (a ≠ 0)",
+  "nhóm NNB01075 → Hàm số y = ax²",
+  "chủ đề NCD00164 → Hình học không gian – hình trụ, nón, cầu"
+ ],
+ "hinh": {
+  "chu_de": "NCD00272",
+  "ma_bai": "HH00190"
+ }
+}
