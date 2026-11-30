@@ -113,3 +113,16 @@ Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<ch
 - **Trình bày trắc nghiệm** giữ như đề gốc nên chưa đều (phương án có / không dấu chấm cuối; câu dẫn "là:", "là", "được kết quả") — muốn đồng nhất thì báo.
 - **Lý thuyết nhóm 3** (`NNB02372`) không có bài SGK tương ứng — em tổng hợp 3 ý chung (thứ tự phép tính, điều kiện xác định của biểu thức, đối chiếu điều kiện) từ các bài "Cho biểu thức $A$, $B$…" trong đề.
 - Dạng `NDB03852` (có điều kiện giữa các biến): cả hai ví dụ đều là bài vận dụng cao cuối đề; chưa có ví dụ mức dễ vì trong đề thật không thấy.
+
+## J. Phân dạng câu học kì II vào 82 dạng mới — lô mẫu 30/11 (chỉ sửa tệp soạn, CHƯA đụng DB)
+
+- **Lô mẫu:** B065-14, B065-15, B012-01, B012-02, B012-03 — 37 câu Đại đang `dang=—`. Bảng kết quả: `kho-rules/dai/lo/toanmath/batch/k8-hk2-phan-dang-lo-mau.json`; chép vào dòng tiêu đề câu bằng `kho-rules/dai/lo/toanmath/k8-hk2-phan-dang.mjs <bảng.json> [--sua]` (chỉ sửa dòng `### …`, lệch một câu là dừng).
+- **Cách làm:** đọc mục lục 82 dạng từ DB ngay đầu lô (`bk-kho-lam-viec\de-thi\toanmath\_ban-do-k8\`) → hai lượt phân độc lập (Claude điều phối + một trạm Sonnet mù, không thấy tên dạng cũ, không thấy lượt kia) → so lệch.
+- **Kết quả:** 22 `cao` · 14 `vua` · 1 trống. 27 câu chỉ thuộc MỘT dạng: hai lượt khớp mã 27/27. 9 câu nhiều ý rải nhiều dạng + 1 câu chứng minh có điều kiện: lệch mã 5 câu, đều do luật chọn dạng cho câu nhiều ý (dưới).
+- **Luật tạm dùng cho câu nhiều ý** (rút từ `spec-giai-bai.md` §A3): theo phần lớn các ý; các ý chia đều ⇒ dạng đứng SAU trong bản đồ; mọi câu trộn dạng ⇒ `vua`; lý do ghi rõ từng ý thuộc dạng nào. Hai lượt lệch mức chắc ⇒ lấy mức thấp (trừ ca luật ghi rõ "dạng sau thắng, vẫn cao").
+- **Chờ Thùy quyết trước khi chạy 1.467 câu còn lại:**
+  1. **Bài "Cho biểu thức A, B" ba ý** (tính giá trị → rút gọn → tìm x / x nguyên / GTNN; ~150 câu trong kho HK2): theo luật tạm thì vào dạng của ý CUỐI (`NDB03849` / `03850` / `03851`) mức `vua`, nên `NDB03848` "Rút gọn biểu thức phân thức" chỉ còn những bài dừng ở rút gọn. Chọn: (a) giữ luật tạm · (b) cho hết vào `NDB03848` · (c) tách mỗi ý thành một câu (trái [K8-18] hiện tại: ý sau dùng ý trước thì giữ một câu).
+  2. **Bóng / bi theo MÀU, không đánh số** (B012-03 Bài 2): `NDB03892` "thẻ, bi, quả cầu đánh số" hay `NDB03895` "chọn một đối tượng từ nhóm"? Đang để `NDB03892` mức `vua`.
+  3. **B065-14 Bài 5** (cho điều kiện chứa phân thức, CHỨNG MINH biểu thức là bình phương số hữu tỉ): để trống `THIẾU DẠNG`; nới mô tả `NDB03852` thành "tính giá trị hoặc chứng minh" thì câu này vào được.
+  4. Câu biểu đồ có cả ý lập bảng (`NDB03836`) lẫn ý tính (`NDB03835`) luôn ra `vua` — gặp ở 3/5 đề của lô mẫu.
+- **Đường vào DB:** trường `dang=` của tệp soạn CHƯA được cổng đọc (`spec-giai-bai.md` §C10 mục 11) ⇒ ghi đề xong câu vẫn "chưa ai xét"; gán thật đi luồng B3 (`spec-ban-do-toan.md` §3.4), mà B3 chặn khi dạng thiếu lý thuyết / ví dụ (mới có Phân thức đủ; còn 66 dạng HK2 của 4 chủ đề kia).
