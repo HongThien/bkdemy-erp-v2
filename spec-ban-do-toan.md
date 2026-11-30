@@ -273,7 +273,8 @@ Người soạn gõ text liền mạch trong textarea; thêm một dòng thẻ *
 
 - Tick **từng ý** trên bản đồ (`ChonYTuCay.tsx`). **Đường hợp lệ:** từ ý đầu tới ý cuối đi một đường theo chiều mũi tên, không quay lại, bỏ qua ý giữa được. Sai: 2 thành viên cùng nhóm · ý ở 2 nhánh anh em ⇒ **chỉ CẢNH BÁO, không chặn** (Thùy 09/11). *Luật cũ "rẽ nhánh phụ tối đa 1 lần" gắn với nhánh chính / phụ ⇒ **bỏ theo 21/11** (hệ quả; chờ Thùy xác nhận khi sửa `ChonYTuCay.tsx`).*
 - **In** (`fn_hl_ghep_y`, `mucGhep`): có ý thành viên ⇒ in giả thiết thành viên, ý thành viên đứng đầu, rồi giả thiết thêm của các nhánh sau nút nhóm (không in lại đầu ra); không tick thành viên ⇒ in thẳng đầu ra. Giả thiết thêm của mỗi nhánh in ngay trước ý đầu tiên của nhánh. **Thứ tự ý cố định LÚC CHỌN** — lúc in không xếp lại (ô chấm ET đi theo đúng thứ tự đó).
-- **In chuỗi** (🖨, `ChuoiHinhPrintView.tsx`, 23/10): mỗi giả thiết có bài = 1 khối (nhãn nhánh + giả thiết + hình), xếp theo số B nhỏ nhất; "Bài N." = số B; sao độ khó; bản GV thêm lời giải.
+- **In chuỗi** (🖨, `ChuoiHinhPrintView.tsx`, 23/10): mỗi giả thiết có bài = 1 khối (nhãn + giả thiết + hình); "Bài N." = số B; sao độ khó; bản GV thêm lời giải.
+  **Thứ tự khối (Thùy 30/11, thay "xếp theo số B nhỏ nhất" — cách đó in nhóm bài sai: B4–B6 trước B1–B3):** đi theo CÂY (`xepKhoiIn`, `src/lib/kho/chuoiIn.ts`) — nút thường in khối của nó rồi các nhánh con theo `thu_tu`; **nút nhóm bài in TRƯỚC các thành viên (mỗi thành viên một khối "Cách hỏi k", dùng chung hình đại diện của nhóm), rồi khối "Đầu ra của nhóm" (giả thiết đầu ra + bài đi tiếp), rồi các nhánh con thường**. Nhãn: "Giả thiết" · "Nhánh: tên (— đi tiếp từ «…»)" · "Cách hỏi k" · "Đầu ra của nhóm: tên" (không còn "Nhánh chính / phụ"). Đã kiểm trên dữ liệu thật K7 (MH.126/130/131/132) và K8 (MH.072/073/074/250): không bài nào in trước tiền đề của nó.
 
 ### 10.5 Hiển thị — màn Cây nhánh (`CayNhanh.tsx`)
 

@@ -14,6 +14,7 @@ import { MathText, LoiGiaiXem } from '../ui'
 import { AnhInput, Btn, Empty, Fig, Ma, Note, OcrButton, Seg, inpCls, tron } from './hinhUi'
 import Catalog from './Catalog'
 import ChuoiHinhPrintView, { type KhoiIn } from './ChuoiHinhPrintView'
+import { xepKhoiIn } from '../../../lib/kho/chuoiIn'
 import { useNhanLoc, doiNhan, ThanhNhan, NhanCuaBai, HopGanNhan, ThanhChonNhieu, OTickBai, QuanLyNhan } from '../NhanLoc'
 import { duNhan, type NhanLoc } from '../../../lib/kho/nhanLoc'
 
@@ -400,14 +401,18 @@ export default function CayNhanh({ L, khoi, reload, chuDeId }: { L: Luoi; khoi: 
       </div>
 
       {inChuoi && gocMH && (() => {
-        // Khối in = giả thiết có bài (trong nó hoặc nhánh con), xếp theo số B nhỏ nhất của cả nhánh ⇒ đúng thứ tự file chuỗi
-        const minSo = (nid: string): number => Math.min(1e6, ...(lan.get(nid) ?? []).map((b) => soB(baiById.get(b)?.so)), ...conCuaNhanh(nid).map((c) => minSo(c.id)))
-        const khois: KhoiIn[] = nhanhs.filter((n) => minSo(n.id) < 1e6).sort((a, b) => minSo(a.id) - minSo(b.id)).map((n) => {
-          const laGoc = n.id === gocId, cha = chaCua(n.id)
+        // Khối in = giả thiết có bài, xếp theo CÂY (xepKhoiIn, Thùy 30/11): thành viên nhóm bài TRƯỚC, rồi đầu ra nhóm + bài đi tiếp, rồi các nhánh — không xếp theo số B nữa
+        const khoiXep = xepKhoiIn(nhanhs.map((n) => ({ id: n.id, ma: n.ma, ten: n.ten, vai: n.vai ?? 'thuong', thu_tu: n.thu_tu ?? null })), gocId!, chaCua, (nid) => lan.get(nid)?.length ?? 0)
+        const khois: KhoiIn[] = khoiXep.map(({ nut, loai, k, chaId }) => {
+          const n = nhanhById.get(nut.id)!, cha = chaId ? nhanhById.get(chaId) : undefined
+          const nhan = loai === 'goc' ? (n.vai === 'nhom_bai' ? 'Giả thiết (đầu ra của nhóm bài)' : 'Giả thiết')
+            : loai === 'cach_hoi' ? `Cách hỏi ${k}`
+            : loai === 'dau_ra' ? `Đầu ra của nhóm: ${tron(n.ten)}`
+            : `Nhánh: ${tron(n.ten)}${cha && cha.id !== gocId ? ` — đi tiếp từ «${tron(cha.ten)}»` : ''}`
           return {
-            id: n.id, anh: n.anh_cau_hinh ?? null,
-            nhan: laGoc ? 'Giả thiết' : `${laChinh(n.id) ? 'Nhánh chính' : 'Nhánh phụ'}: ${tron(n.ten)}${cha && cha !== gocId ? ` — đi tiếp từ «${tron(nhanhById.get(cha)?.ten ?? '')}»` : ''}`,
-            giaThiet: (laGoc ? n.gia_thiet : n.gia_thiet_them) ?? '',
+            id: n.id, nhan,
+            anh: (loai === 'cach_hoi' ? cha?.anh_cau_hinh : null) ?? n.anh_cau_hinh ?? null,   // thành viên dùng chung MỘT hình đại diện của nhóm (spec §10.5)
+            giaThiet: (loai === 'goc' ? n.gia_thiet : n.gia_thiet_them) ?? '',
             bai: (lan.get(n.id) ?? []).map((id) => {
               const b = baiById.get(id)!, cach = api.cachMacDinh(L, id)
               return { ma: b.ma, so: b.so, rieng: b.gia_thiet_rieng ?? null, phatBieu: b.phat_bieu, loiGiai: cach?.loi_giai ?? null, anhLoiGiai: cach?.anh_loi_giai ?? null, doKho: nhanCua.get(id)?.doKho ?? null }
