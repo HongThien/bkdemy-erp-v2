@@ -2,6 +2,27 @@
 
 **Bản đồ:** Thùy TỰ dựng 30/11 (không dùng bản đề xuất `ban-do-moi-k7-hk2-de-xuat.*` — Thùy: "không đạt"). Chủ đề `NCD00273` Tỉ lệ thức · 3 chuyên đề (`NCH00718/720/721`) · 10 nhóm (`NNB02343–02352`) · 27 dạng (`NDB03723–03749`). Dump: `ti-le-thuc-k7/ban-do.md`.
 
+## ⭐ VIỆC Ở MÁY NHÀ — làm theo thứ tự (bàn giao 30/11 tối từ máy công ty; mọi thứ dưới đây đã push `main`)
+
+**0. Trước hết:** `git pull`. Script lô mặc định thư mục làm việc máy CÔNG TY ⇒ ở máy nhà PHẢI đặt `BK_LV=C:/Users/Admin/bk-kho-lam-viec` trước mỗi lệnh `ghi-batch.sh` / `anh-batch.mjs` / `chuan-bi-batch.mjs` (ví dụ dưới viết kiểu bash).
+
+**1. Đẩy hình 6 lô K7 lên kho** (hình chỉ có ở máy nhà — máy công ty kéo về 0 tệp, thiếu ≈ 337 hình). Mỗi lô một lệnh, `<B>` = B019 · B022 · B023 · B076 · B079 · B080:
+`BK_LV=C:/Users/Admin/bk-kho-lam-viec node kho-rules/dai/lo/toanmath/anh-batch.mjs day <B>`
+Lưu ý B076: bản soạn trên `main` là bản máy nhà; nếu thư mục làm việc máy nhà của B076 thiếu hình theo tên trong tệp soạn thì cổng sẽ báo đúng tên tệp thiếu.
+
+**2. Chạy thử ghi một lô (ROLLBACK, DB không đổi) — bắt buộc, vì cổng mới vá chưa từng đi hết tới `ghi.mjs`:**
+`BK_LV=C:/Users/Admin/bk-kho-lam-viec bash kho-rules/dai/lo/toanmath/ghi-batch.sh B076 7`
+Mỗi đề phải in `câu mới N · trùng … M` và KHÔNG có `❌`. Gặp `dang_bai không có / không thuộc nhánh … của bản đồ mới: NDB…` ⇒ mã dạng trong tệp soạn sai, sửa dòng tiêu đề câu rồi chạy lại. Muốn thấy số đề xuất dạng: chạy riêng `node --env-file=.env scripts/kho/de-thi/ghi.mjs <thư mục làm việc của một đề>` và đối chiếu với dòng `dạng từ tệp soạn: N câu` mà cổng in.
+
+**3. Ghi thật khi Thùy nói "ghi"** — một lượt một lô, tạo `ghi.lock` trong thư mục làm việc (cờ `wx`), thêm `--ghi`: thứ tự đề nghị B076 → B079 → B080 → B019 → B022 → B023 (lô ít câu trước). Kết quả mong đợi: 894 câu Đại thành ĐỀ XUẤT dạng ở `dai_bdm_de_xuat` (710 mức cao · 184 mức vừa), 24 câu Đại + ~398 câu Hình về dạng chờ. Sau mỗi lô: cập nhật `TINH-TRANG.md`.
+Sau khi ghi: 710 đề xuất mức cao muốn thành GÁN phải qua bước nạp đề xuất (`spec-ban-do-toan.md` §3.4 — `bdm-b3-nap-de-xuat.mjs`, hoặc Thùy duyệt trên màn Duyệt kho); cổng + `ghi.mjs` KHÔNG tự gán.
+
+**4. Thùy còn phải quyết (chưa ghi gì):** (a) thống kê Ch V — chủ đề riêng "Thu thập và biểu diễn dữ liệu" (chuyển nhóm `NNB01648` sang) hay chỉ thêm 5 dạng vào nhóm cũ; (b) Hình Ch IX–X — 8 bài Hình–Học theo kiến thức hay một bài chờ như K9; (c) thêm 2 dạng Tỉ lệ thức hay không; (d) `NDB03982` — Thùy nói "gộp 2 và 3" nên đang là "Hệ số, bậc của đơn thức và cộng trừ đơn thức cùng bậc"; nếu ý là gộp cộng trừ + nhân thì đổi tên 2 dạng trên ERP; (e) bài đa thức nhiều ý có cần một dạng "bài tổng hợp" không (hiện 184 câu mức vừa phần lớn là loại này). Bản đề xuất đầy đủ: `kho-rules/dai/ban-do-moi-k7-hk2-de-xuat.html` (mục 4–6).
+
+**5. Việc Claude làm được không cần ghi DB:** soạn lý thuyết + ví dụ cho 16 nhóm mới (đa thức, xác suất) từ đề thật để Thùy duyệt · phân dạng 925 câu đề thi K7 ĐÃ ở trong DB (B018, B022-01…05, B073, B075) theo bản đồ mới — làm theo dây chuyền B3 (`spec-ban-do-toan.md` §3.4), ghi đề xuất cần Thùy cho phép · rà 184 câu mức vừa.
+
+**6. Nợ nhỏ:** tệp soạn K7 còn mang `luat: a3b29bdb3415`, mã hiện hành của spec sau lượt sửa 30/11 đã khác (xem `node scripts/kho/cat-luat.mjs 7 --ma`) — cổng chưa kiểm `luat:` nên không chặn ghi; đóng mã khi có lượt sửa luật kế · 147 dòng `dai_bdm_de_xuat` cũ của 147 câu Tỉ lệ thức đã gán tay chưa rút · B079-02, B080-03 chưa ĐẠT.
+
 ## Bản đồ K7 học kì II — phần còn lại (30/11 chiều, máy công ty)
 
 - **ĐÃ GHI DB (Thùy duyệt bản đề xuất bản 2, "Ghi DB đi"):** chủ đề `NCD00286` Biểu thức đại số và đa thức một biến (3 chuyên đề `NCH00738–740` · 12 nhóm `NNB02399–02410` · 46 dạng `NDB03977–04022`) · chủ đề `NCD00287` Biến cố và xác suất (1 chuyên đề `NCH00741` · 4 nhóm `NNB02411–02414` · 17 dạng `NDB04023–04039`). Mỗi dạng có mô tả nhận biết; lý thuyết + ví dụ CHƯA điền. Đề xuất: `kho-rules/dai/ban-do-moi-k7-hk2-de-xuat.md` (+ `.html`) · script `scripts/kho/bdm-k7-hk2-dung.mjs` · mã: `batch/k7-hk2-ban-do-ids.json`.
