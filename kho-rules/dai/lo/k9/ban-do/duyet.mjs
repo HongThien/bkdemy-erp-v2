@@ -98,9 +98,9 @@ details summary{cursor:pointer;color:var(--mo)}
 math{font-size:1.06em}
 </style>
 <main>
-<h1>Bản đồ mới khối 9 — lý thuyết và ví dụ${HK2 ? ' (học kì II)' : ''}</h1>
+<h1>Bản đồ mới khối 9 — lý thuyết và ví dụ${TIEN_TO === 'H' ? ' (học kì II)' : TIEN_TO === 'C' ? ' (các dạng cũ còn thiếu)' : ''}</h1>
 ${HK2
-    ? `<p class="dan"><strong>${dangHien.length}</strong> dạng học kì II: <strong>${soLt}</strong> lý thuyết và <strong>${soVd}</strong> ví dụ có lời giải, đã ghi vào bản đồ 30/11 (chỉ ô đang trống). Ví dụ ưu tiên lấy từ đề giữa kì II Hà Nội đã giải, rồi tới sách dạy thêm kì 2; bảng nguồn từng ví dụ nằm ở mục "Cần xem". Một trạm soát độc lập giải lại mọi ví dụ bằng máy. Ô ví dụ chưa gắn được hình — các dạng cần hình ghi ở mục "Cần xem". Khung xám đầu thẻ là mô tả dạng, để đối chiếu.</p>`
+    ? `<p class="dan"><strong>${dangHien.length}</strong> dạng ${TIEN_TO === 'H' ? 'học kì II' : 'cũ còn thiếu lý thuyết hoặc ví dụ (bài toán cổ điển, gửi tiết kiệm, mô hình thực tế nâng cao, các dạng bài toán nâng cao)'}: <strong>${soLt}</strong> lý thuyết và <strong>${soVd}</strong> ví dụ có lời giải, đã ghi vào bản đồ 30/11 (chỉ ô đang trống). ${TIEN_TO === 'H' ? 'Ví dụ ưu tiên lấy từ đề giữa kì II Hà Nội đã giải, rồi tới sách dạy thêm kì 2' : 'Ví dụ ưu tiên lấy từ đề thi khối 9 đã giải, rồi tới câu đang gán vào dạng trong kho (giải lại), cuối cùng mới tự đặt'}; bảng nguồn từng ví dụ nằm ở mục "Cần xem". Một trạm soát độc lập giải lại mọi ví dụ bằng máy. Ô ví dụ chưa gắn được hình — các dạng cần hình ghi ở mục "Cần xem". Khung xám đầu thẻ là mô tả dạng, để đối chiếu.</p>`
     : `<p class="dan">Mỗi dạng có mô tả: <strong>${soLt}</strong> lý thuyết mới soạn (dạng đã có lý thuyết thì giữ nguyên), <strong>${soVd}</strong> ví dụ có lời giải. Soạn từ lý thuyết bản đồ cũ, câu trong kho và các quyển sách khối 9 chị gửi; một trạm soát độc lập kiểm toán từng dòng bằng máy. Ba dạng chưa có mô tả (NDB00512, NDB00513, NDB00514) không làm. Khung xám đầu thẻ là mô tả chị viết, để đối chiếu.</p>`}
 <nav><a href="#xem">Cần chị xem</a>${[...new Set(dangHien.map((d) => d.cd_ten))].map((t, i) => `<a href="#cd${i}">${esc(t)}</a>`).join('')}</nav>
 <h2 id="xem">Cần chị xem</h2>

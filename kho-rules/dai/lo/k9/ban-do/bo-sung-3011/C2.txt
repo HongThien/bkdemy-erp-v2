@@ -1,0 +1,519 @@
+=== NDB01380
+@ly_thuyet:
+##TC
+- Với mọi số thực $t$ ta có $t^2\ge0$, dấu "$=$" xảy ra khi và chỉ khi $t=0$.
+- Biểu thức $ax^2+bx+c$ với $a>0$ đưa được về dạng $a(x-m)^2+k$, trong đó $m=-\dfrac{b}{2a}$ và $k=c-\dfrac{b^2}{4a}$.
+- Vì $(x-m)^2\ge0$ nên $a(x-m)^2+k\ge k$: giá trị nhỏ nhất (GTNN) của biểu thức là $k$, đạt khi $x=m$.
+
+##PP Tìm GTNN bằng cách hoàn thành bình phương
+Đặt $a$ làm nhân tử chung của hai hạng tử chứa $x$: $ax^2+bx+c=a\left(x^2+\dfrac{b}{a}x\right)+c$.
+Viết $\dfrac{b}{a}x=2\cdot x\cdot\dfrac{b}{2a}$, cộng và trừ $a\cdot\left(\dfrac{b}{2a}\right)^2$ để xuất hiện hằng đẳng thức, được $a(x-m)^2+k$.
+Dùng $(x-m)^2\ge0$ để suy ra biểu thức $\ge k$.
+Chỉ ra dấu "$=$" xảy ra khi $x=m$, rồi kết luận GTNN là $k$ đạt tại $x=m$.
+
+##CY
+- Phải chỉ ra giá trị $x=m$ làm dấu "$=$" xảy ra; thiếu bước này thì mới chứng minh được biểu thức $\ge k$ chứ chưa kết luận được $k$ là GTNN.
+- Khi cộng thêm số vào trong ngoặc có nhân tử chung $a$ thì phải trừ đi $a$ lần số đó ở ngoài ngoặc.
+- Nếu $a<0$ thì $a(x-m)^2\le0$, biểu thức chỉ có giá trị lớn nhất là $k$ và không có GTNN.
+
+@vi_du:
+##VD
+Tìm giá trị nhỏ nhất của biểu thức $A=2x^2+4x+5$ với $x$ là số thực.
+
+Bài giải:
+Ta có $A=2x^2+4x+5=2(x^2+2x)+5$
+$=2(x^2+2x+1)-2+5$
+$=2(x+1)^2+3$.
+Vì $(x+1)^2\ge0$ nên $2(x+1)^2\ge0$.
+Suy ra $A\ge3$.
+Dấu "$=$" xảy ra khi $(x+1)^2=0$, tức là $x=-1$.
+Vậy giá trị nhỏ nhất của $A$ là $3$, đạt được khi $x=-1$.
+
+##VD
+Tìm giá trị nhỏ nhất của biểu thức $A=2x^2+5x+2$ với $x$ là số thực.
+
+Bài giải:
+Ta có $A=2x^2+5x+2=2\left(x^2+\dfrac{5}{2}x\right)+2$
+$=2\left(x^2+2\cdot x\cdot\dfrac{5}{4}+\dfrac{25}{16}\right)-2\cdot\dfrac{25}{16}+2$
+$=2\left(x+\dfrac{5}{4}\right)^2-\dfrac{25}{8}+2$
+$=2\left(x+\dfrac{5}{4}\right)^2-\dfrac{9}{8}$.
+Vì $\left(x+\dfrac{5}{4}\right)^2\ge0$ nên $2\left(x+\dfrac{5}{4}\right)^2\ge0$.
+Suy ra $A\ge-\dfrac{9}{8}$.
+Dấu "$=$" xảy ra khi $x+\dfrac{5}{4}=0$, tức là $x=-\dfrac{5}{4}$.
+Vậy giá trị nhỏ nhất của $A$ là $-\dfrac{9}{8}$, đạt được khi $x=-\dfrac{5}{4}$.
+
+=== NDB01381
+@ly_thuyet:
+##TC
+- Bài toán: tìm GTLN và GTNN của $A=ax^2+bx+c$ ($a>0$) khi $m\le x\le n$, trong đó $A$ đưa được về dạng $a(x-h)^2+k$ với $m\le h\le n$.
+- GTNN: vì $(x-h)^2\ge0$ nên $A\ge k$, dấu "$=$" xảy ra khi $x=h$; giá trị $x=h$ thoả điều kiện $m\le x\le n$ nên $k$ là GTNN.
+- GTLN: từ $m\le x\le n$ ta có $x-m\ge0$ và $x-n\le0$, nên $(x-m)(x-n)\le0$, tức là $x^2\le(m+n)x-mn$. Thay vào $A$ được $A$ không lớn hơn một biểu thức bậc nhất của $x$; biểu thức này lớn nhất tại một đầu $x=m$ hoặc $x=n$, nên GTLN của $A$ đạt tại một trong hai đầu đó.
+- Nhẩm: tính $A$ tại ba giá trị $x=m$, $x=n$, $x=h$; số nhỏ nhất là GTNN dự đoán, số lớn nhất là GTLN dự đoán.
+
+##PP Tìm GTLN và GTNN trên một đoạn
+Đưa $A$ về dạng $a(x-h)^2+k$ và kiểm tra $m\le h\le n$.
+Nhẩm: tính $A$ tại $x=m$, $x=n$, $x=h$ để dự đoán GTNN và GTLN.
+Chứng minh GTNN: xét hiệu $A-k$ là một bình phương nhân $a$, suy ra $A\ge k$, dấu "$=$" khi $x=h$.
+Chứng minh GTLN: từ $m\le x\le n$ suy ra $(x-m)(x-n)\le0$, tức $x^2\le(m+n)x-mn$; thay vào $A$ rồi dùng $x\le n$ (hoặc $x\ge m$) để chặn biểu thức bậc nhất còn lại, được $A\le M$.
+Chỉ ra các giá trị $x$ làm dấu "$=$" xảy ra rồi kết luận cả GTLN lẫn GTNN.
+
+##CY
+- GTNN và GTLN thường đạt tại những giá trị $x$ khác nhau; phải nêu đủ cả hai và kiểm tra các giá trị đó thuộc đoạn từ $m$ đến $n$.
+- GTLN không suy ra được từ $(x-h)^2\ge0$; phải dùng điều kiện $m\le x\le n$ để xét dấu tích.
+- Nếu $h$ nằm ngoài đoạn từ $m$ đến $n$ thì không được kết luận GTNN là $k$.
+
+@vi_du:
+##VD
+Tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $A=x^2-4x+2$ với $0\le x\le4$.
+
+Bài giải:
+Nhẩm: với $x=0$ thì $A=2$; với $x=4$ thì $A=2$; với $x=2$ thì $A=-2$. Ta dự đoán GTLN là $2$, GTNN là $-2$.
+Ta có $A+2=x^2-4x+4=(x-2)^2$.
+Vì $(x-2)^2\ge0$ nên $A+2\ge0$, suy ra $A\ge-2$.
+Dấu "$=$" xảy ra khi $x=2$ (thoả mãn $0\le2\le4$).
+Ta có $A-2=x^2-4x=x(x-4)$.
+Vì $0\le x\le4$ nên $x\ge0$ và $x-4\le0$, suy ra $x(x-4)\le0$.
+Do đó $A-2\le0$, tức là $A\le2$.
+Dấu "$=$" xảy ra khi $x=0$ hoặc $x=4$.
+Vậy giá trị nhỏ nhất của $A$ là $-2$, đạt được khi $x=2$; giá trị lớn nhất của $A$ là $2$, đạt được khi $x=0$ hoặc $x=4$.
+
+##VD
+Tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $A=x^2-2x+6$ với $0\le x\le4$.
+
+Bài giải:
+Nhẩm: với $x=0$ thì $A=6$; với $x=1$ thì $A=5$; với $x=4$ thì $A=14$. Ta dự đoán GTLN là $14$, GTNN là $5$.
+Ta có $A-5=x^2-2x+1=(x-1)^2$.
+Vì $(x-1)^2\ge0$ nên $A-5\ge0$, suy ra $A\ge5$.
+Dấu "$=$" xảy ra khi $x=1$ (thoả mãn $0\le1\le4$).
+Vì $0\le x\le4$ nên $x\ge0$ và $x-4\le0$, suy ra $x(x-4)\le0$, tức là $x^2\le4x$.
+Do đó $A=x^2-2x+6\le4x-2x+6=2x+6$.
+Vì $x\le4$ nên $2x+6\le14$.
+Suy ra $A\le14$.
+Dấu "$=$" xảy ra khi $x(x-4)=0$ và $x=4$, tức là $x=4$.
+Vậy giá trị nhỏ nhất của $A$ là $5$, đạt được khi $x=1$; giá trị lớn nhất của $A$ là $14$, đạt được khi $x=4$.
+
+=== NDB01382
+@ly_thuyet:
+##TC
+- Biểu thức $A=x^2+\dfrac{k}{x}$ với $x>0$ và $k>0$ (có thể là phân số); khi $x>0$ mọi số hạng đều dương.
+- Bất đẳng thức Cô-si cho ba số không âm: $p+q+r\ge3\sqrt[3]{pqr}$, dấu "$=$" xảy ra khi $p=q=r$.
+- Tách $\dfrac{k}{x}=\dfrac{k}{2x}+\dfrac{k}{2x}$ thì tích ba số $x^2\cdot\dfrac{k}{2x}\cdot\dfrac{k}{2x}=\dfrac{k^2}{4}$ là hằng số, nên $A\ge3\sqrt[3]{\dfrac{k^2}{4}}=m$. Dấu "$=$" xảy ra khi $x^2=\dfrac{k}{2x}$, tức $x^3=\dfrac{k}{2}$; gọi nghiệm là $x=a$ thì $k=2a^3$ và $m=3a^2$.
+- Hằng đẳng thức dùng để trình bày: $x^3-3a^2x+2a^3=(x-a)^2(x+2a)$.
+
+##PP Tìm GTNN của $x^2+\dfrac{k}{x}$ bằng Cô-si ba số
+Nhẩm: tách $\dfrac{k}{x}$ thành hai số hạng bằng nhau, áp dụng bất đẳng thức Cô-si cho ba số dương $x^2$, $\dfrac{k}{2x}$, $\dfrac{k}{2x}$ để tìm GTNN $m$.
+Giải $x^2=\dfrac{k}{2x}$ để tìm $x=a$ làm dấu "$=$" xảy ra, rồi tính $m$ tại $x=a$.
+Trình bày: xét hiệu $A-m$, quy đồng mẫu $x$; tử là $x^3-3a^2x+2a^3$ phân tích được thành $(x-a)^2(x+2a)$.
+Vì $x>0$ nên $x+2a>0$, mẫu $x>0$ và $(x-a)^2\ge0$, suy ra $A-m\ge0$.
+Chỉ ra dấu "$=$" xảy ra khi $x=a$ rồi kết luận.
+
+##CY
+- Phải tách $\dfrac{k}{x}$ thành hai phần bằng nhau để tích ba số không còn chứa $x$; dùng Cô-si hai số cho $x^2+\dfrac{k}{x}$ thì cận dưới còn chứa $x$ và không dùng được.
+- Khi nhẩm nêu rõ ba số đều dương (do $x>0$); phần trình bày chính vẫn là xét hiệu $A-m$.
+- Điều kiện $x>0$ dùng ở hai chỗ: mẫu $x>0$ và nhân tử $x+2a>0$.
+
+@vi_du:
+##VD
+Tìm giá trị nhỏ nhất của biểu thức $A=x^2+\dfrac{16}{x}$ với $x>0$.
+
+Bài giải:
+Nhẩm điểm rơi: với $x>0$, tách $\dfrac{16}{x}=\dfrac{8}{x}+\dfrac{8}{x}$, ba số $x^2$, $\dfrac{8}{x}$, $\dfrac{8}{x}$ đều dương.
+Theo bất đẳng thức Cô-si cho ba số dương: $A=x^2+\dfrac{8}{x}+\dfrac{8}{x}\ge3\sqrt[3]{x^2\cdot\dfrac{8}{x}\cdot\dfrac{8}{x}}=3\sqrt[3]{64}=12$.
+Dấu "$=$" xảy ra khi $x^2=\dfrac{8}{x}$, tức $x^3=8$, suy ra $x=2$. Khi đó $A=4+8=12$.
+Ta trình bày bằng cách xét hiệu.
+Xét $A-12=x^2+\dfrac{16}{x}-12=\dfrac{x^3-12x+16}{x}$.
+$=\dfrac{(x-2)^2(x+4)}{x}$.
+Vì $x>0$ nên $x+4>0$; mà $(x-2)^2\ge0$ nên $\dfrac{(x-2)^2(x+4)}{x}\ge0$.
+Suy ra $A-12\ge0$, tức là $A\ge12$.
+Dấu "$=$" xảy ra khi $(x-2)^2=0$, tức là $x=2$.
+Vậy giá trị nhỏ nhất của $A$ là $12$, đạt được khi $x=2$.
+
+##VD
+Tìm giá trị nhỏ nhất của biểu thức $A=x^2+\dfrac{1}{4x}$ với $x>0$.
+
+Bài giải:
+Nhẩm điểm rơi: với $x>0$, tách $\dfrac{1}{4x}=\dfrac{1}{8x}+\dfrac{1}{8x}$, ba số $x^2$, $\dfrac{1}{8x}$, $\dfrac{1}{8x}$ đều dương.
+Theo bất đẳng thức Cô-si cho ba số dương: $A=x^2+\dfrac{1}{8x}+\dfrac{1}{8x}\ge3\sqrt[3]{x^2\cdot\dfrac{1}{8x}\cdot\dfrac{1}{8x}}=3\sqrt[3]{\dfrac{1}{64}}=\dfrac{3}{4}$.
+Dấu "$=$" xảy ra khi $x^2=\dfrac{1}{8x}$, tức $x^3=\dfrac{1}{8}$, suy ra $x=\dfrac{1}{2}$. Khi đó $A=\dfrac{1}{4}+\dfrac{1}{2}=\dfrac{3}{4}$.
+Ta trình bày bằng cách xét hiệu.
+Xét $A-\dfrac{3}{4}=x^2+\dfrac{1}{4x}-\dfrac{3}{4}=\dfrac{4x^3-3x+1}{4x}$.
+$=\dfrac{(2x-1)^2(x+1)}{4x}$.
+Vì $x>0$ nên $x+1>0$ và $4x>0$; mà $(2x-1)^2\ge0$ nên $\dfrac{(2x-1)^2(x+1)}{4x}\ge0$.
+Suy ra $A-\dfrac{3}{4}\ge0$, tức là $A\ge\dfrac{3}{4}$.
+Dấu "$=$" xảy ra khi $(2x-1)^2=0$, tức là $x=\dfrac{1}{2}$.
+Vậy giá trị nhỏ nhất của $A$ là $\dfrac{3}{4}$, đạt được khi $x=\dfrac{1}{2}$.
+
+=== NDB01383
+@ly_thuyet:
+##TC
+- Bài toán: tìm GTLN của $A=x^2(a-x)$ với $0\le x\le a$ ($a>0$); khi đó $x\ge0$ và $a-x\ge0$.
+- Bất đẳng thức Cô-si cho ba số không âm: $pqr\le\left(\dfrac{p+q+r}{3}\right)^3$, dấu "$=$" xảy ra khi $p=q=r$; chỉ có ích khi tổng $p+q+r$ là hằng số.
+- Viết $2A=x\cdot x\cdot(2a-2x)$: ba thừa số không âm có tổng $2a$ không đổi, nên $2A\le\left(\dfrac{2a}{3}\right)^3$. Dấu "$=$" xảy ra khi $x=2a-2x$, tức $x=t$ với $t=\dfrac{2a}{3}$; khi đó $A$ đạt $M=t^2(a-t)=\dfrac{4a^3}{27}$.
+- Hằng đẳng thức dùng để trình bày: $A-M=-(x-t)^2\left(x+\dfrac{t}{2}\right)$.
+
+##PP Tìm GTLN của $x^2(a-x)$ bằng Cô-si ba số
+Nhẩm: viết $2A=x\cdot x\cdot(2a-2x)$ để ba thừa số không âm có tổng không đổi, áp dụng Cô-si để tìm GTLN $M$.
+Giải $x=2a-2x$ để tìm $x=t$ làm dấu "$=$" xảy ra.
+Trình bày: xét hiệu $A-M$ và phân tích thành $-(x-t)^2\left(x+\dfrac{t}{2}\right)$.
+Dùng $0\le x\le a$ để có $x+\dfrac{t}{2}>0$; cùng với $(x-t)^2\ge0$ suy ra $A-M\le0$.
+Chỉ ra $x=t$ thuộc đoạn từ $0$ đến $a$ và dấu "$=$" xảy ra, rồi kết luận GTLN.
+
+##CY
+- Phải nhân hệ số để tổng ba thừa số là hằng số: với $x\cdot x\cdot(a-x)$ thì tổng $a+x$ còn chứa $x$ nên Cô-si không cho cận trên hằng số.
+- Dấu "$=$" xảy ra khi ba thừa số bằng nhau, tức $x=2a-2x$ chứ không phải $x=a-x$.
+- Điều kiện $0\le x\le a$ cho ba thừa số không âm và cho $x+\dfrac{t}{2}>0$; quên điều kiện này thì không kết luận được dấu của hiệu.
+
+@vi_du:
+##VD
+Tìm giá trị lớn nhất của biểu thức $A=x^2(6-x)$ với $0\le x\le6$.
+
+Bài giải:
+Nhẩm điểm rơi: với $0\le x\le6$ ta có $x\ge0$ và $6-x\ge0$. Viết $2A=x\cdot x\cdot(12-2x)$, ba thừa số không âm có tổng $x+x+(12-2x)=12$ không đổi.
+Theo bất đẳng thức Cô-si cho ba số không âm: $2A\le\left(\dfrac{12}{3}\right)^3=64$, suy ra $A\le32$.
+Dấu "$=$" xảy ra khi $x=12-2x$, suy ra $x=4$. Khi đó $A=16\cdot2=32$.
+Ta trình bày bằng cách xét hiệu.
+Xét $A-32=x^2(6-x)-32=-x^3+6x^2-32$.
+$=-(x-4)^2(x+2)$.
+Vì $0\le x\le6$ nên $x+2>0$; mà $(x-4)^2\ge0$ nên $-(x-4)^2(x+2)\le0$.
+Suy ra $A-32\le0$, tức là $A\le32$.
+Dấu "$=$" xảy ra khi $(x-4)^2=0$, tức là $x=4$ (thoả mãn $0\le4\le6$).
+Vậy giá trị lớn nhất của $A$ là $32$, đạt được khi $x=4$.
+
+##VD
+Tìm giá trị lớn nhất của biểu thức $A=x^2(1-x)$ với $0\le x\le1$.
+
+Bài giải:
+Nhẩm điểm rơi: với $0\le x\le1$ ta có $x\ge0$ và $1-x\ge0$. Viết $2A=x\cdot x\cdot(2-2x)$, ba thừa số không âm có tổng $x+x+(2-2x)=2$ không đổi.
+Theo bất đẳng thức Cô-si cho ba số không âm: $2A\le\left(\dfrac{2}{3}\right)^3=\dfrac{8}{27}$, suy ra $A\le\dfrac{4}{27}$.
+Dấu "$=$" xảy ra khi $x=2-2x$, suy ra $x=\dfrac{2}{3}$. Khi đó $A=\dfrac{4}{9}\cdot\dfrac{1}{3}=\dfrac{4}{27}$.
+Ta trình bày bằng cách xét hiệu.
+Xét $A-\dfrac{4}{27}=x^2(1-x)-\dfrac{4}{27}=-x^3+x^2-\dfrac{4}{27}$.
+$=-\left(x-\dfrac{2}{3}\right)^2\left(x+\dfrac{1}{3}\right)$.
+Vì $0\le x\le1$ nên $x+\dfrac{1}{3}>0$; mà $\left(x-\dfrac{2}{3}\right)^2\ge0$ nên $-\left(x-\dfrac{2}{3}\right)^2\left(x+\dfrac{1}{3}\right)\le0$.
+Suy ra $A-\dfrac{4}{27}\le0$, tức là $A\le\dfrac{4}{27}$.
+Dấu "$=$" xảy ra khi $\left(x-\dfrac{2}{3}\right)^2=0$, tức là $x=\dfrac{2}{3}$ (thoả mãn $0\le\dfrac{2}{3}\le1$).
+Vậy giá trị lớn nhất của $A$ là $\dfrac{4}{27}$, đạt được khi $x=\dfrac{2}{3}$.
+
+=== NDB01384
+@ly_thuyet:
+##TC
+- Bất đẳng thức Cô-si cho hai số dương: $p+q\ge2\sqrt{pq}$, dấu "$=$" xảy ra khi $p=q$.
+- Với $t>0$, $a>0$, $b>0$: $at+\dfrac{b}{t}\ge2\sqrt{ab}$; dấu "$=$" xảy ra khi $at=\dfrac{b}{t}$, tức $t=\sqrt{\dfrac{b}{a}}$.
+- Trường hợp cơ bản: $A=ax+\dfrac{b}{x}$ với $x>0$, lấy $t=x$.
+- Trường hợp mở rộng: $x$ bị giới hạn (ví dụ $0<x<c$), biểu thức gồm các phân thức như $\dfrac{x}{c-x}$, $\dfrac{k}{x}$, $\dfrac{k}{c-x}$; tách hoặc thêm bớt hạng tử để có cặp $t$ và $\dfrac{b}{t}$ với tích không đổi (ví dụ $t=\dfrac{x}{c-x}$ và $\dfrac{1}{t}=\dfrac{c-x}{x}$).
+
+##PP Tìm GTNN của phân thức bằng Cô-si hai số
+Đưa $A$ về dạng $at+\dfrac{b}{t}$ cộng hằng số với $t>0$ (bài mở rộng: tách hạng tử, đặt $t$ và ghi điều kiện $t>0$ suy từ điều kiện của $x$).
+Nhẩm: áp dụng Cô-si cho hai số dương $at$ và $\dfrac{b}{t}$, giải $at=\dfrac{b}{t}$ để tìm $t$, suy ra $x$ và GTNN $m$.
+Trình bày: xét hiệu $A-m$, quy đồng mẫu; tử là một bình phương.
+Dùng điều kiện của $x$ để mẫu dương, suy ra $A-m\ge0$.
+Chỉ ra dấu "$=$" xảy ra khi $x$ bằng giá trị đã nhẩm, kiểm tra thoả điều kiện rồi kết luận.
+
+##CY
+- Hai số hạng dùng Cô-si phải có tích là hằng số; nếu tích còn chứa $x$ thì không có cận dưới hằng số.
+- Cô-si chỉ dùng cho hai số dương; luôn nêu rõ điều kiện $x>0$ (hoặc $t>0$).
+- Phải kiểm tra giá trị $x$ làm dấu "$=$" thoả điều kiện của đề (ví dụ $0<x<c$); không thoả thì chưa kết luận được GTNN đạt tại đó.
+
+@vi_du:
+##VD
+Tìm giá trị nhỏ nhất của biểu thức $A=4x+\dfrac{9}{x}$ với $x>0$.
+
+Bài giải:
+Nhẩm điểm rơi: với $x>0$, hai số $4x$ và $\dfrac{9}{x}$ đều dương. Theo bất đẳng thức Cô-si: $A\ge2\sqrt{4x\cdot\dfrac{9}{x}}=2\sqrt{36}=12$.
+Dấu "$=$" xảy ra khi $4x=\dfrac{9}{x}$, tức $x^2=\dfrac{9}{4}$, suy ra $x=\dfrac{3}{2}$ (vì $x>0$). Khi đó $A=6+6=12$.
+Ta trình bày bằng cách xét hiệu.
+Xét $A-12=4x+\dfrac{9}{x}-12=\dfrac{4x^2-12x+9}{x}$.
+$=\dfrac{(2x-3)^2}{x}$.
+Vì $x>0$ và $(2x-3)^2\ge0$ nên $\dfrac{(2x-3)^2}{x}\ge0$.
+Suy ra $A-12\ge0$, tức là $A\ge12$.
+Dấu "$=$" xảy ra khi $2x-3=0$, tức là $x=\dfrac{3}{2}$.
+Vậy giá trị nhỏ nhất của $A$ là $12$, đạt được khi $x=\dfrac{3}{2}$.
+
+##VD
+Cho $0<x<2$. Tìm giá trị nhỏ nhất của biểu thức $A=\dfrac{x}{2-x}+\dfrac{8}{x}$.
+
+Bài giải:
+Vì $0<x<2$ nên $x>0$ và $2-x>0$.
+Ta có $\dfrac{8}{x}=\dfrac{4(2-x)+4x}{x}=\dfrac{4(2-x)}{x}+4$.
+Suy ra $A=\dfrac{x}{2-x}+\dfrac{4(2-x)}{x}+4$.
+Nhẩm điểm rơi: đặt $t=\dfrac{x}{2-x}$ thì $t>0$ và $\dfrac{2-x}{x}=\dfrac{1}{t}$, nên $A=t+\dfrac{4}{t}+4$.
+Theo bất đẳng thức Cô-si cho hai số dương $t$ và $\dfrac{4}{t}$: $t+\dfrac{4}{t}\ge2\sqrt{4}=4$, dấu "$=$" xảy ra khi $t=\dfrac{4}{t}$, tức $t=2$. Khi đó $A=2+2+4=8$.
+Ta trình bày bằng cách xét hiệu.
+Xét $A-8=\dfrac{x}{2-x}+\dfrac{8}{x}-8=\dfrac{x^2+8(2-x)-8x(2-x)}{x(2-x)}$.
+$=\dfrac{9x^2-24x+16}{x(2-x)}$.
+$=\dfrac{(3x-4)^2}{x(2-x)}$.
+Vì $x>0$ và $2-x>0$ nên $x(2-x)>0$; mà $(3x-4)^2\ge0$ nên $\dfrac{(3x-4)^2}{x(2-x)}\ge0$.
+Suy ra $A-8\ge0$, tức là $A\ge8$.
+Dấu "$=$" xảy ra khi $3x-4=0$, tức là $x=\dfrac{4}{3}$ (thoả mãn $0<\dfrac{4}{3}<2$).
+Vậy giá trị nhỏ nhất của $A$ là $8$, đạt được khi $x=\dfrac{4}{3}$.
+
+=== NDB01385
+@ly_thuyet:
+##TC
+- Bài toán: tìm GTNN của $A=ax^2+bx+c$ ($a>0$) với $x\in\mathbb{Z}$, trong đó giá trị $h=-\dfrac{b}{2a}$ làm bình phương bằng $0$ không phải số nguyên (thường có dạng $\dfrac{p}{2}$ hoặc $\dfrac{p}{4}$).
+- Vì $h\notin\mathbb{Z}$ nên $A$ không đạt giá trị $k$ ở đỉnh; GTNN trên số nguyên đạt tại số nguyên gần $h$ nhất, nên nhẩm bằng cách thử hai số nguyên liền kề $h$.
+- Hiệu $A-m$ phân tích được thành tích hai nhân tử bậc nhất, có hai nghiệm $x_1<x_2$ mà giữa chúng không có số nguyên nào.
+- Vì $x$ nguyên nên $x$ không nằm giữa hai nghiệm đó: hoặc $x\ge x_2$, hoặc $x\le x_1$ (ví dụ $x<2$ và $x$ nguyên thì $x\le1$).
+
+##PP Tìm GTNN của tam thức bậc hai với $x$ nguyên
+Tính $h=-\dfrac{b}{2a}$ và nhận xét $h$ không phải số nguyên.
+Nhẩm: tính $A$ tại hai số nguyên liền kề $h$, lấy giá trị nhỏ hơn (hoặc bằng nhau) làm GTNN dự đoán $m$.
+Xét hiệu $A-m$, phân tích thành tích hai nhân tử bậc nhất, nhận xét giữa hai nghiệm không có số nguyên.
+Xét hai trường hợp: $x$ lớn hơn hoặc bằng nghiệm lớn; $x$ nhỏ hơn hoặc bằng nghiệm nhỏ (nhờ $x$ nguyên). Mỗi trường hợp xét dấu hai nhân tử để được $A-m\ge0$.
+Chỉ ra các số nguyên $x$ làm dấu "$=$" xảy ra rồi kết luận.
+
+##CY
+- Không kết luận GTNN là $k$ ở đỉnh vì giá trị $x=h$ không thuộc $\mathbb{Z}$.
+- Ranh giới hai trường hợp phải liền nhau theo số nguyên, không để sót giá trị: nếu hai nghiệm là $1$ và $\dfrac{3}{2}$ thì xét $x\ge2$ và $x\le1$.
+- Lập luận "$x$ nguyên nên $x<2$ suy ra $x\le1$" là chỗ dùng điều kiện $x\in\mathbb{Z}$; bỏ chỗ này thì không loại được các giá trị nằm giữa hai nghiệm.
+
+@vi_du:
+##VD
+Tìm giá trị nhỏ nhất của biểu thức $A=x^2-3x+5$ với $x$ là số nguyên.
+
+Bài giải:
+Giá trị làm bình phương bằng $0$ là $x=\dfrac{3}{2}$, không phải số nguyên.
+Nhẩm: thử hai số nguyên liền kề $\dfrac{3}{2}$: với $x=1$ thì $A=3$; với $x=2$ thì $A=3$. Ta dự đoán GTNN là $3$.
+Xét $A-3=x^2-3x+2=(x-1)(x-2)$.
+Vì $x$ nguyên nên không có số nguyên nào nằm giữa $1$ và $2$.
+Trường hợp $x\ge2$: $x-2\ge0$ và $x-1>0$ nên $(x-1)(x-2)\ge0$.
+Trường hợp $x<2$: vì $x$ nguyên nên $x\le1$, khi đó $x-1\le0$ và $x-2<0$ nên $(x-1)(x-2)\ge0$.
+Vậy $(x-1)(x-2)\ge0$ với mọi số nguyên $x$, suy ra $A-3\ge0$, tức là $A\ge3$.
+Dấu "$=$" xảy ra khi $x=1$ hoặc $x=2$.
+Vậy giá trị nhỏ nhất của $A$ là $3$, đạt được khi $x=1$ hoặc $x=2$.
+
+##VD
+Tìm giá trị nhỏ nhất của biểu thức $A=2x^2-5x+7$ với $x$ là số nguyên.
+
+Bài giải:
+Giá trị làm bình phương bằng $0$ là $x=\dfrac{5}{4}$, không phải số nguyên.
+Nhẩm: thử hai số nguyên liền kề $\dfrac{5}{4}$: với $x=1$ thì $A=4$; với $x=2$ thì $A=5$. Ta dự đoán GTNN là $4$.
+Xét $A-4=2x^2-5x+3=(x-1)(2x-3)$.
+Hai nghiệm của hiệu là $1$ và $\dfrac{3}{2}$, giữa chúng không có số nguyên nào.
+Trường hợp $x\ge\dfrac{3}{2}$: vì $x$ nguyên nên $x\ge2$, khi đó $x-1>0$ và $2x-3>0$ nên $(x-1)(2x-3)>0$.
+Trường hợp $x<\dfrac{3}{2}$: vì $x$ nguyên nên $x\le1$, khi đó $x-1\le0$ và $2x-3<0$ nên $(x-1)(2x-3)\ge0$.
+Vậy $(x-1)(2x-3)\ge0$ với mọi số nguyên $x$, suy ra $A-4\ge0$, tức là $A\ge4$.
+Dấu "$=$" xảy ra khi $x=1$.
+Vậy giá trị nhỏ nhất của $A$ là $4$, đạt được khi $x=1$.
+
+=== NDB01386
+@ly_thuyet:
+##TC
+- Bài toán: tìm GTNN của $A=ax+\dfrac{b}{x}$ ($a>0$, $b>0$) với $x\in\mathbb{N}^{\ast}$ (số nguyên dương), khi $x_0=\sqrt{\dfrac{b}{a}}$ không phải số nguyên (thường có dạng $\sqrt{k}$).
+- Bất đẳng thức Cô-si cho hai số dương: $ax+\dfrac{b}{x}\ge2\sqrt{ab}$, dấu "$=$" xảy ra khi $ax=\dfrac{b}{x}$, tức $x=x_0$. Vì $x_0$ không nguyên nên $2\sqrt{ab}$ không đạt được, chỉ dùng để xác định $x_0$.
+- GTNN đạt tại số nguyên dương gần $x_0$ nhất; nhẩm bằng cách thử hai số nguyên dương liền kề $x_0$.
+- Hiệu $A-m$ quy đồng thành $\dfrac{P(x)}{x}$, tử phân tích được thành tích hai nhân tử bậc nhất, giữa hai nghiệm của chúng không có số nguyên nào.
+
+##PP Tìm GTNN của $ax+\dfrac{b}{x}$ với $x$ nguyên dương
+Nhẩm điểm rơi bằng Cô-si: giải $ax=\dfrac{b}{x}$ được $x_0=\sqrt{\dfrac{b}{a}}$, nhận xét $x_0$ không nguyên.
+Tính $A$ tại hai số nguyên dương liền kề $x_0$, lấy giá trị nhỏ nhất làm $m$.
+Xét hiệu $A-m$, quy đồng, phân tích tử thành tích hai nhân tử bậc nhất và nhận xét giữa hai nghiệm không có số nguyên.
+Xét hai trường hợp: $x$ lớn hơn hoặc bằng nghiệm lớn; $x$ nhỏ hơn hoặc bằng nghiệm nhỏ (nhờ $x$ nguyên). Kết hợp $x>0$ để phân thức $\ge0$.
+Chỉ ra các giá trị nguyên của $x$ làm dấu "$=$" xảy ra rồi kết luận.
+
+##CY
+- Không kết luận GTNN là $2\sqrt{ab}$ vì dấu "$=$" của Cô-si không xảy ra khi $x$ nguyên.
+- Mẫu $x>0$ phải được nhắc khi xét dấu phân thức.
+- GTNN có thể đạt tại hai giá trị nguyên (như $x=2$ và $x=3$ với $A=x+\dfrac{6}{x}$); phải nêu đủ cả hai.
+
+@vi_du:
+##VD
+Tìm giá trị nhỏ nhất của biểu thức $A=x+\dfrac{6}{x}$ với $x\in\mathbb{N}^{\ast}$.
+
+Bài giải:
+Với $x\in\mathbb{N}^{\ast}$ ta có $x>0$.
+Nhẩm điểm rơi: theo bất đẳng thức Cô-si cho hai số dương, dấu "$=$" xảy ra khi $x=\dfrac{6}{x}$, tức $x=\sqrt{6}$, không phải số nguyên.
+Thử hai số nguyên dương liền kề $\sqrt{6}\approx2{,}45$: với $x=2$ thì $A=2+3=5$; với $x=3$ thì $A=3+2=5$. Ta dự đoán GTNN là $5$.
+Xét $A-5=x+\dfrac{6}{x}-5=\dfrac{x^2-5x+6}{x}$.
+$=\dfrac{(x-2)(x-3)}{x}$.
+Vì $x$ nguyên nên không có số nguyên nào nằm giữa $2$ và $3$.
+Trường hợp $x\ge3$: $x-3\ge0$, $x-2>0$, $x>0$ nên $\dfrac{(x-2)(x-3)}{x}\ge0$.
+Trường hợp $x<3$: vì $x$ nguyên dương nên $x\le2$, khi đó $x-2\le0$, $x-3<0$, $x>0$ nên $\dfrac{(x-2)(x-3)}{x}\ge0$.
+Vậy $A-5\ge0$ với mọi $x\in\mathbb{N}^{\ast}$, tức là $A\ge5$.
+Dấu "$=$" xảy ra khi $x=2$ hoặc $x=3$.
+Vậy giá trị nhỏ nhất của $A$ là $5$, đạt được khi $x=2$ hoặc $x=3$.
+
+##VD
+Tìm giá trị nhỏ nhất của biểu thức $A=3x+\dfrac{10}{x}$ với $x\in\mathbb{N}^{\ast}$.
+
+Bài giải:
+Với $x\in\mathbb{N}^{\ast}$ ta có $x>0$.
+Nhẩm điểm rơi: theo bất đẳng thức Cô-si cho hai số dương, dấu "$=$" xảy ra khi $3x=\dfrac{10}{x}$, tức $x=\sqrt{\dfrac{10}{3}}\approx1{,}83$, không phải số nguyên.
+Thử hai số nguyên dương liền kề: với $x=1$ thì $A=13$; với $x=2$ thì $A=6+5=11$. Ta dự đoán GTNN là $11$.
+Xét $A-11=3x+\dfrac{10}{x}-11=\dfrac{3x^2-11x+10}{x}$.
+$=\dfrac{(3x-5)(x-2)}{x}$.
+Hai nghiệm của tử là $\dfrac{5}{3}$ và $2$, giữa chúng không có số nguyên nào.
+Trường hợp $x\ge2$: $x-2\ge0$, $3x-5>0$, $x>0$ nên $\dfrac{(3x-5)(x-2)}{x}\ge0$.
+Trường hợp $x<2$: vì $x$ nguyên dương nên $x=1$, khi đó $3x-5=-2<0$ và $x-2=-1<0$ nên $\dfrac{(3x-5)(x-2)}{x}>0$.
+Vậy $A-11\ge0$ với mọi $x\in\mathbb{N}^{\ast}$, tức là $A\ge11$.
+Dấu "$=$" xảy ra khi $x=2$.
+Vậy giá trị nhỏ nhất của $A$ là $11$, đạt được khi $x=2$.
+
+=== NDB01387
+@ly_thuyet:
+##TC
+- Từ $(x-y)^2\ge0$ ta có hai hằng đẳng thức hữu ích: $(x+y)^2=(x-y)^2+4xy$ và $2(x^2+y^2)-(x+y)^2=(x-y)^2$.
+- Biết tích $xy=p>0$: $(x+y)^2=(x-y)^2+4p\ge4p$. Nếu $x>0$, $y>0$ thì $x+y\ge2\sqrt{p}$ (GTNN của tổng); nếu $x<0$, $y<0$ thì $x+y\le-2\sqrt{p}$ (GTLN của tổng).
+- Biết tổng bình phương $x^2+y^2=s$: $(x+y)^2=2s-(x-y)^2\le2s$, nên $-\sqrt{2s}\le x+y\le\sqrt{2s}$ (cả GTLN lẫn GTNN).
+- Dấu "$=$" xảy ra khi $x=y$.
+
+##PP Tìm GTLN, GTNN của $x+y$ khi biết $xy$ hoặc $x^2+y^2$
+Xác định điều kiện đã biết (tích $xy$ hoặc tổng bình phương $x^2+y^2$) và dấu của $x$, $y$ nếu đề cho.
+Viết $(x+y)^2$ qua $(x-y)^2$ và đại lượng đã biết: $(x+y)^2=(x-y)^2+4xy$ hoặc $(x+y)^2=2(x^2+y^2)-(x-y)^2$.
+Dùng $(x-y)^2\ge0$ để chặn $(x+y)^2$, rồi lấy căn bậc hai để chặn $x+y$ (chú ý dấu của $x+y$).
+Cho $x=y$, kết hợp điều kiện đề bài để tìm $x$, $y$ làm dấu "$=$" xảy ra, kiểm tra thoả điều kiện rồi kết luận.
+
+##CY
+- Từ $(x+y)^2\ge4p$ chỉ suy ra $x+y\ge2\sqrt{p}$ khi biết $x+y>0$ (chẳng hạn $x>0$, $y>0$); nếu không thì chỉ có $|x+y|\ge2\sqrt{p}$ và $x+y$ không có GTNN.
+- Biết tích thì $x+y$ chỉ có một phía bị chặn; biết tổng bình phương thì $x+y$ có cả GTLN và GTNN, ứng với $x=y>0$ và $x=y<0$.
+- Phải chỉ ra $x=y$ cùng thoả điều kiện đề bài thì mới kết luận được giá trị đạt được.
+
+@vi_du:
+##VD
+Cho $x>0$, $y>0$ thoả mãn $xy=16$. Tìm giá trị nhỏ nhất của $S=x+y$.
+
+Bài giải:
+Ta có $(x+y)^2=(x-y)^2+4xy$.
+Vì $xy=16$ nên $(x+y)^2=(x-y)^2+64$.
+Vì $(x-y)^2\ge0$ nên $(x+y)^2\ge64$.
+Vì $x>0$, $y>0$ nên $x+y>0$, suy ra $x+y\ge8$.
+Dấu "$=$" xảy ra khi $x=y$; kết hợp $xy=16$ ta được $x^2=16$, suy ra $x=y=4$ (vì $x>0$).
+Vậy giá trị nhỏ nhất của $x+y$ là $8$, đạt được khi $x=y=4$.
+
+##VD
+Cho các số thực $x$, $y$ thoả mãn $x^2+y^2=8$. Tìm giá trị lớn nhất và giá trị nhỏ nhất của $S=x+y$.
+
+Bài giải:
+Ta có $2(x^2+y^2)-(x+y)^2=x^2-2xy+y^2=(x-y)^2$.
+Vì $x^2+y^2=8$ nên $16-(x+y)^2=(x-y)^2$.
+Vì $(x-y)^2\ge0$ nên $16-(x+y)^2\ge0$, suy ra $(x+y)^2\le16$.
+Do đó $|x+y|\le4$, tức là $-4\le x+y\le4$.
+Dấu "$=$" ở hai phía đều xảy ra khi $x=y$.
+Với $x+y=4$ và $x=y$ ta được $x=y=2$; khi đó $x^2+y^2=8$ (thoả mãn).
+Với $x+y=-4$ và $x=y$ ta được $x=y=-2$; khi đó $x^2+y^2=8$ (thoả mãn).
+Vậy giá trị lớn nhất của $x+y$ là $4$, đạt được khi $x=y=2$; giá trị nhỏ nhất của $x+y$ là $-4$, đạt được khi $x=y=-2$.
+
+=== NDB01388
+@ly_thuyet:
+##TC
+- Từ $(x-y)^2\ge0$ ta có hai hằng đẳng thức hữu ích: $4xy=(x+y)^2-(x-y)^2$ và $2xy=(x^2+y^2)-(x-y)^2$.
+- Biết tổng $x+y=s$: $4xy=s^2-(x-y)^2\le s^2$, nên $xy\le\dfrac{s^2}{4}$.
+- Biết tổng bình phương $x^2+y^2=q$: $2xy=q-(x-y)^2\le q$, nên $xy\le\dfrac{q}{2}$.
+- Dấu "$=$" xảy ra khi $x=y$; vì thế "tích lớn nhất khi hai số bằng nhau" chỉ đúng khi tổng (hoặc tổng bình phương) không đổi.
+
+##PP Tìm GTLN của $xy$ khi biết $x+y$ hoặc $x^2+y^2$
+Chọn hằng đẳng thức theo dữ kiện: biết tổng thì dùng $4xy=(x+y)^2-(x-y)^2$; biết tổng bình phương thì dùng $2xy=(x^2+y^2)-(x-y)^2$.
+Thay giá trị đã biết vào hằng đẳng thức.
+Dùng $(x-y)^2\ge0$ để suy ra $xy$ không vượt quá một hằng số.
+Cho $x=y$, kết hợp dữ kiện của đề để tìm $x$, $y$ làm dấu "$=$" xảy ra, rồi kết luận GTLN.
+
+##CY
+- Khi $x+y=s$ cố định thì $xy$ chỉ có giá trị lớn nhất, không có giá trị nhỏ nhất (tích có thể âm và nhỏ tuỳ ý).
+- Khi $x^2+y^2=q$ thì dấu "$=$" xảy ra khi $x=y$ nên có hai cặp $x=y=\pm\sqrt{\dfrac{q}{2}}$; nêu đủ cả hai cặp.
+- Đề có thêm điều kiện cho $x$, $y$ (chẳng hạn $x$, $y$ nguyên) thì phải kiểm tra cặp $x=y$ có thoả điều kiện đó không; nếu không thoả thì $\dfrac{s^2}{4}$ (hoặc $\dfrac{q}{2}$) không phải GTLN.
+
+@vi_du:
+##VD
+Cho các số thực $x$, $y$ thoả mãn $x+y=10$. Tìm giá trị lớn nhất của $P=xy$.
+
+Bài giải:
+Ta có $4xy=(x+y)^2-(x-y)^2$.
+Vì $x+y=10$ nên $4xy=100-(x-y)^2$.
+Vì $(x-y)^2\ge0$ nên $4xy\le100$, suy ra $xy\le25$.
+Dấu "$=$" xảy ra khi $x=y$; kết hợp $x+y=10$ ta được $x=y=5$.
+Vậy giá trị lớn nhất của $xy$ là $25$, đạt được khi $x=y=5$.
+
+##VD
+Cho các số thực $x$, $y$ thoả mãn $x^2+y^2=18$. Tìm giá trị lớn nhất của $P=xy$.
+
+Bài giải:
+Ta có $2xy=(x^2+y^2)-(x-y)^2$.
+Vì $x^2+y^2=18$ nên $2xy=18-(x-y)^2$.
+Vì $(x-y)^2\ge0$ nên $2xy\le18$, suy ra $xy\le9$.
+Dấu "$=$" xảy ra khi $x=y$; kết hợp $x^2+y^2=18$ ta được $2x^2=18$, tức $x^2=9$, suy ra $x=y=3$ hoặc $x=y=-3$.
+Vậy giá trị lớn nhất của $xy$ là $9$, đạt được khi $x=y=3$ hoặc $x=y=-3$.
+
+=== NDB01389
+@ly_thuyet:
+##TC
+- Từ $(x-y)^2\ge0$ ta có hai hằng đẳng thức hữu ích: $2(x^2+y^2)=(x+y)^2+(x-y)^2$ và $x^2+y^2=(x-y)^2+2xy$.
+- Biết tổng $x+y=s$: $2(x^2+y^2)=s^2+(x-y)^2\ge s^2$, nên $x^2+y^2\ge\dfrac{s^2}{2}$.
+- Biết tích $xy=p>0$: $x^2+y^2=(x-y)^2+2p\ge2p$. Biết tích $xy=p<0$: $x^2+y^2=(x+y)^2-2p\ge-2p$, dấu "$=$" xảy ra khi $x=-y$.
+- Với hai biểu thức bất kỳ $u$, $v$: $u^2+v^2\ge\dfrac{(u+v)^2}{2}$, dấu "$=$" xảy ra khi $u=v$.
+
+##PP Tìm GTNN của $x^2+y^2$ khi biết $x+y$ hoặc $xy$
+Chọn hằng đẳng thức theo dữ kiện: biết tổng thì dùng $2(x^2+y^2)=(x+y)^2+(x-y)^2$; biết tích thì dùng $x^2+y^2=(x-y)^2+2xy$.
+Thay giá trị đã biết vào hằng đẳng thức.
+Dùng bình phương không âm để suy ra $x^2+y^2$ không nhỏ hơn một hằng số.
+Tìm $x$, $y$ làm dấu "$=$" xảy ra từ điều kiện $x=y$ (hoặc $x=-y$) cùng dữ kiện đề, kiểm tra rồi kết luận GTNN.
+
+##CY
+- $x^2+y^2$ khi chỉ biết tổng hoặc tích chỉ có giá trị nhỏ nhất, không có giá trị lớn nhất.
+- Khi biết tích $xy<0$ phải dùng $x^2+y^2=(x+y)^2-2xy$ và dấu "$=$" xảy ra khi $x=-y$, không phải $x=y$.
+- Khi đề là tổng bình phương của hai biểu thức chứa $a$, $b$, đặt hai biểu thức đó là $u$, $v$ rồi dùng $u^2+v^2\ge\dfrac{(u+v)^2}{2}$; sau đó vẫn phải chặn tiếp $u+v$ nhờ điều kiện của đề.
+
+@vi_du:
+##VD
+Cho các số thực $x$, $y$.
+a) Biết $x+y=6$, tìm giá trị nhỏ nhất của $x^2+y^2$.
+b) Biết $xy=8$, tìm giá trị nhỏ nhất của $x^2+y^2$.
+
+Bài giải:
+a) Ta có $2(x^2+y^2)=(x+y)^2+(x-y)^2$.
+Vì $x+y=6$ nên $2(x^2+y^2)=36+(x-y)^2$.
+Vì $(x-y)^2\ge0$ nên $2(x^2+y^2)\ge36$, suy ra $x^2+y^2\ge18$.
+Dấu "$=$" xảy ra khi $x=y$; kết hợp $x+y=6$ ta được $x=y=3$.
+b) Ta có $x^2+y^2=(x-y)^2+2xy$.
+Vì $xy=8$ nên $x^2+y^2=(x-y)^2+16$.
+Vì $(x-y)^2\ge0$ nên $x^2+y^2\ge16$.
+Dấu "$=$" xảy ra khi $x=y$; kết hợp $xy=8$ ta được $x^2=8$, suy ra $x=y=2\sqrt{2}$ hoặc $x=y=-2\sqrt{2}$.
+Vậy khi $x+y=6$ thì $x^2+y^2$ nhỏ nhất bằng $18$, đạt được khi $x=y=3$; khi $xy=8$ thì $x^2+y^2$ nhỏ nhất bằng $16$, đạt được khi $x=y=2\sqrt{2}$ hoặc $x=y=-2\sqrt{2}$.
+
+##VD
+Cho $a>0$, $b>0$ thoả mãn $a+b=1$. Tìm giá trị nhỏ nhất của biểu thức $P=\left(1+\dfrac{1}{a}\right)^2+\left(1+\dfrac{1}{b}\right)^2$.
+
+Bài giải:
+Đặt $u=1+\dfrac{1}{a}$ và $v=1+\dfrac{1}{b}$. Vì $a>0$, $b>0$ nên $u>0$, $v>0$ và $P=u^2+v^2$.
+Ta có $2(u^2+v^2)=(u+v)^2+(u-v)^2\ge(u+v)^2$, suy ra $P\ge\dfrac{(u+v)^2}{2}$ (1).
+Ta có $u+v=2+\dfrac{1}{a}+\dfrac{1}{b}=2+\dfrac{a+b}{ab}=2+\dfrac{1}{ab}$ (vì $a+b=1$) (2).
+Ta có $(a+b)^2=(a-b)^2+4ab\ge4ab$, mà $a+b=1$ nên $4ab\le1$.
+Vì $ab>0$ nên chia hai vế cho $ab$ ta được $\dfrac{1}{ab}\ge4$ (3).
+Từ (2) và (3) suy ra $u+v\ge6$.
+Vì $u+v>0$ nên $(u+v)^2\ge36$.
+Từ (1) suy ra $P\ge\dfrac{36}{2}=18$.
+Dấu "$=$" xảy ra khi $u=v$ và $a=b$; kết hợp $a+b=1$ ta được $a=b=\dfrac{1}{2}$.
+Khi đó $P=(1+2)^2+(1+2)^2=18$.
+Vậy giá trị nhỏ nhất của $P$ là $18$, đạt được khi $a=b=\dfrac{1}{2}$.
+
+## GHI CHÚ CHO CEO
+
+**Nguồn của từng ví dụ**
+
+| Dạng | Ví dụ 1 | Ví dụ 2 |
+|---|---|---|
+| NDB01380 | kho T109080101001 | kho T109080101023 |
+| NDB01381 | kho T109080102001 | kho T109080102007 |
+| NDB01382 | kho T109080103001 | tự đặt |
+| NDB01383 | kho T109080104001 | tự đặt |
+| NDB01384 | kho T109080105012 | kho T109000000193 |
+| NDB01385 | kho T109080106001 | kho T109080106007 |
+| NDB01386 | kho T109080107001 | tự đặt |
+| NDB01387 | tự đặt | tự đặt |
+| NDB01388 | tự đặt | tự đặt |
+| NDB01389 | tự đặt | kho T109000000456 |
+
+Không có đề thi / sách nào được dùng (hồ sơ mục (b) đều 0 câu; sách không có bài đúng dạng nên tự đặt). Mọi ví dụ lấy từ kho đều giữ số liệu và TỰ GIẢI LẠI theo luật khối 9.
+
+**Điểm cần CEO / trưởng khối biết**
+- Cô-si: NDB01382, NDB01383, NDB01384, NDB01386 là dạng "ứng dụng Cauchy" nên được dùng Cô-si (nêu điều kiện số không âm và dấu "="), chỉ ở phần nhẩm điểm rơi; phần chứng minh vẫn xét hiệu đúng mô tả. NDB01380, 01381, 01385, 01387, 01388, 01389 KHÔNG dùng Cô-si, chỉ dùng bình phương không âm / $(x-y)^2\ge0$ (tên dạng không có "Cauchy").
+- NDB01380: mô tả chỉ nói GTNN với $a>0$; hai câu kho gán vào dạng còn có câu GTLN ($a<0$) nên không dùng. Có nhắc trường hợp $a<0$ ở khung ##CY.
+- NDB01381: ví dụ 1 có GTLN đạt cả hai đầu mút; ví dụ 2 có GTLN chỉ đạt tại một đầu mút nên khó hơn một bậc. Cả hai chứng minh GTLN bằng $(x-m)(x-n)\le0$ đúng mô tả (trạm soát đã viết lại ví dụ 2 theo cách này thay cho cách $(x+2)(x-4)\le0$ của lời giải trong kho). Lý thuyết dạng không dùng kí hiệu khoảng (luật khối 9), nói "đoạn từ $m$ đến $n$".
+- NDB01382: hai câu kho là $2x+\dfrac{8}{x^2}$ và dạng $x^2+\dfrac{16}{x}$; mô tả đích là $x^2+\dfrac{k}{x}$ nên bỏ câu $2x+\dfrac{8}{x^2}$ (lệch hình thức), ví dụ 2 tự đặt với $k=\dfrac14$ là phân số đúng như mô tả.
+- NDB01383: câu kho thứ hai $x(6-x)^2$ lệch hình thức $x^2(a-x)$ của mô tả nên không dùng; ví dụ 2 tự đặt $x^2(1-x)$ cho đáp số phân số.
+- NDB01384 và NDB01386: phân biệt theo mô tả: 01384 là $x$ thực dương (có mở rộng $0<x<c$), 01386 là $x\in\mathbb{N}^{\ast}$ với điểm rơi không nguyên. Câu kho T109000000193 (ví dụ 2 của 01384) trong kho giải bằng cách tự chứng minh không dùng Cô-si; ở đây theo luật dạng "ứng dụng Cô-si" nên có đoạn nhẩm bằng Cô-si hai số rồi xét hiệu theo $x$.
+- NDB01385: không dùng Cô-si; hai ví dụ lấy kho nhưng viết lại bằng hai trường hợp đúng mô tả.
+- NDB01387, NDB01388, NDB01389: cả ba chưa có câu kho đúng (chỉ T109000000456 ở NDB01389). Mô tả NDB01387 "biết tích" thiếu điều kiện dấu: tự thêm $x>0$, $y>0$ ở ví dụ 1 (nếu không, $x+y$ không có GTNN) và nêu ở ##CY. Tên dạng viết "GLTN" (sai chính tả), giữ nguyên.
+- NDB01389 ví dụ 2 (kho T109000000456) là tổng bình phương của hai biểu thức $\left(1+\frac1a\right)^2+\left(1+\frac1b\right)^2$, không đúng nghĩa đen "$x^2+y^2$ biết tổng/tích"; vì kho đã gán vào dạng này và là bài hay nên giữ làm ví dụ khó hơn, trưởng khối có thể thay nếu thấy lệch.
+- CẦN HÌNH: Không.
+- Không có chỗ nào mô tả trái luật khối 9. Cô-si 3 số ở NDB01382/01383 theo đúng mô tả (spec cho phép với dạng "ứng dụng Côsi"; bài cực trị thực tế thì không áp dụng quy tắc này).
+- Chưa kiểm được: lời giải đã thử bằng máy (quét số + kiểm từng biến đổi), chưa có người đọc lại về sư phạm; nhóm NNB01658 / NNB01659 chưa có lý thuyết nhóm nên lý thuyết dạng viết trọn phần cần dùng.

@@ -1,0 +1,724 @@
+=== NDB01338
+@ly_thuyet:
+##TC
+- "$x$ gấp $k$ lần $y$" viết là $x=ky$: hệ số $k$ nhân vào đại lượng nhỏ hơn.
+- "Chuyển $m$ đơn vị từ bên thứ nhất sang bên thứ hai": bên thứ nhất còn $x-m$, bên thứ hai thành $y+m$; quan hệ sau khi chuyển viết cho hai số mới, chẳng hạn "khi đó bên thứ nhất gấp đôi bên thứ hai" là $x-m=2(y+m)$.
+- Phép chia có dư: số bị chia $=$ số chia $\cdot$ thương $+$ số dư, với $0\le$ số dư $<$ số chia.
+
+##PP Đổi từng câu dữ kiện thành phương trình
+Đọc từng câu dữ kiện và gọi tên quan hệ trong câu đó: hơn kém, tổng, gấp mấy lần, chuyển từ bên này sang bên kia, hay "mỗi … được …".
+Với câu "mỗi … được …", nhân số ngày (giờ, người, xe) với lượng của một ngày (giờ, người, xe) cho từng bên rồi mới cộng.
+Với câu chuyển qua lại, viết số mới của mỗi bên trước, rồi mới viết quan hệ bằng nhau hay gấp mấy lần giữa hai số mới.
+Với câu hơn kém hoặc gấp mấy lần, xác định rõ đại lượng nào lớn hơn để trừ đúng chiều hoặc nhân hệ số vào đúng đại lượng.
+Ghép hai phương trình thành hệ, giải, rồi thử lại nghiệm vào đúng câu chữ của đề trước khi trả lời đủ hai đại lượng.
+
+##CY
+Câu "hơn kém" chỉ so sánh hai đại lượng trên cùng một đơn vị (một giờ, một ngày), không nhân số giờ hay số ngày vào phương trình này.
+Sau khi chuyển $m$ từ bên thứ nhất sang bên thứ hai mà hai bên bằng nhau thì $x-m=y+m$, không phải $x-m=y$.
+Nghiệm không nguyên hoặc âm của đại lượng đếm được là dấu hiệu lập sai phương trình, không được làm tròn cho khớp.
+
+@vi_du:
+##VD
+Trong một nhà máy, hai tổ sản xuất $A$ và $B$ cùng sản xuất một loại sản phẩm. Nếu tổ $A$ sản xuất trong $4$ ngày, tổ $B$ sản xuất trong $3$ ngày thì hoàn thành $1450$ sản phẩm. Biết rằng mỗi ngày tổ $A$ sản xuất được nhiều hơn tổ $B$ là $100$ sản phẩm. Hỏi trong một ngày mỗi tổ sản xuất được bao nhiêu sản phẩm? (Năng suất sản xuất của mỗi tổ trong các ngày là như nhau.)
+
+Bài giải:
+Gọi số sản phẩm mỗi ngày tổ $A$, tổ $B$ làm được lần lượt là $x$, $y$ (sản phẩm), $x>0$, $y>0$.
+Tổ $A$ làm $4$ ngày được $4x$ sản phẩm, tổ $B$ làm $3$ ngày được $3y$ sản phẩm.
+Hai tổ hoàn thành $1450$ sản phẩm nên $4x+3y=1450$ (1).
+Mỗi ngày tổ $A$ làm nhiều hơn tổ $B$ là $100$ sản phẩm nên $x-y=100$ (2).
+Từ (1) và (2) ta có hệ phương trình $\begin{cases} 4x+3y=1450 \\ x-y=100 \end{cases}$
+Từ (2) ta có $x=y+100$ (3).
+Thế (3) vào (1), ta được $4(y+100)+3y=1450$.
+$4y+400+3y=1450$
+$7y=1050$
+$y=150$ (thoả mãn điều kiện).
+Thay $y=150$ vào (3), ta được $x=150+100=250$ (thoả mãn điều kiện).
+Vậy mỗi ngày tổ $A$ sản xuất được $250$ sản phẩm, tổ $B$ sản xuất được $150$ sản phẩm.
+
+##VD
+Bạn An tiêu thụ $10{,}5$ calo cho mỗi phút bơi và $16{,}5$ calo cho mỗi phút chạy bộ. Mỗi ngày bạn An dành $60$ phút cho hai hoạt động trên để tiêu thụ $840$ calo. Hỏi bạn An đã dành bao nhiêu phút cho mỗi hoạt động?
+
+Bài giải:
+Gọi số phút bạn An bơi là $x$ (phút) và số phút bạn An chạy bộ là $y$ (phút), $x>0$, $y>0$.
+Mỗi ngày bạn An dành $60$ phút cho hai hoạt động nên $x+y=60$ (1).
+Số calo tiêu thụ khi bơi là $10{,}5x$, khi chạy bộ là $16{,}5y$ (calo).
+Tổng số calo tiêu thụ là $840$ nên $10{,}5x+16{,}5y=840$ (2).
+Từ (1) và (2) ta có hệ phương trình $\begin{cases} x+y=60 \\ 10{,}5x+16{,}5y=840 \end{cases}$
+Nhân hai vế của phương trình (1) với $10{,}5$, ta được $10{,}5x+10{,}5y=630$ (3).
+Trừ từng vế phương trình (2) cho phương trình (3), ta được $6y=210$.
+$y=35$ (thoả mãn điều kiện).
+Thay $y=35$ vào (1), ta được $x=60-35=25$ (thoả mãn điều kiện).
+Vậy bạn An dành $25$ phút để bơi và $35$ phút để chạy bộ.
+
+=== NDB01635
+@ly_thuyet:
+##TC
+- Tiền lãi sau một kì hạn $=$ tiền gốc $\cdot$ lãi suất của kì hạn đó. Lãi suất $r\%$ ứng với số thập phân $\dfrac{r}{100}$, chẳng hạn $0{,}6\%=0{,}006$.
+- Tổng số tiền nhận được sau một kì hạn $=$ gốc $+$ lãi $=$ gốc $\cdot\,(1+r)$ với $r$ là lãi suất viết dưới dạng số thập phân.
+- Lãi nhập gốc nhiều kì hạn: sau mỗi kì hạn nhân thêm hệ số $(1+r)$; sau hai kì hạn tổng số tiền là gốc $\cdot\,(1+r)\cdot(1+r)$.
+- "Tiền lãi mỗi tháng đủ chi một khoản" nghĩa là tiền lãi một tháng $=$ khoản chi mỗi tháng, gốc không bị rút ra.
+- "Ít nhất" ứng với dấu $\ge$, "nhiều nhất" ứng với dấu $\le$ trong bất phương trình.
+
+##PP Lập phương trình bài gửi tiết kiệm
+Xác định đại lượng cần tìm (gốc, lãi suất, tiền lãi hay tổng số tiền nhận), gọi là $x$ kèm đơn vị và điều kiện $x>0$.
+Đổi lãi suất ra số thập phân, chốt kì hạn (tháng hay năm) theo đúng đề và đổi các khoản tiền về cùng một đơn vị.
+Biểu diễn tiền lãi hoặc tổng số tiền nhận theo $x$, rồi lập phương trình (đề có "ít nhất", "nhiều nhất" thì lập bất phương trình).
+Giải phương trình (bất phương trình) bậc nhất một ẩn, đối chiếu điều kiện.
+Kết luận đúng đại lượng đề hỏi, có đơn vị.
+
+##CY
+Lãi suất cho theo năm mà đề nói kì hạn tháng (hoặc ngược lại) phải theo đúng kì hạn đề nêu, không tự quy đổi khi đề chưa cho phép.
+Đề hỏi "tiền lãi" thì không cộng gốc; đề hỏi "số tiền nhận được" thì đã gồm cả gốc.
+Chia cho $0{,}006$ hay $1{,}062$ rất dễ lệch chữ số 0, nên thử lại bằng cách nhân ngược.
+
+@vi_du:
+##VD
+Một nhà hảo tâm gửi tiền vào ngân hàng để lấy tiền lãi giúp đỡ học sinh mồ côi, không nơi nương tựa. Bình quân mỗi tháng tiền sinh hoạt phí của học sinh hết 2 235 000 đồng, tiền học phí hết 765 000 đồng. Hỏi nhà hảo tâm phải gửi bao nhiêu tiền vào ngân hàng để tiền lãi đủ chi phí cho mỗi tháng? Biết lãi suất là $0{,}6\%$ một tháng.
+
+Bài giải:
+Tổng chi phí mỗi tháng là $2\,235\,000+765\,000=3\,000\,000$ (đồng).
+Gọi $x$ (đồng) là số tiền nhà hảo tâm phải gửi, $x>0$.
+Tiền lãi một tháng là $0{,}6\%\cdot x=0{,}006x$ (đồng).
+Để tiền lãi đủ chi phí mỗi tháng thì $0{,}006x=3\,000\,000$.
+$x=3\,000\,000:0{,}006$
+$x=500\,000\,000$ (thoả mãn điều kiện).
+Vậy nhà hảo tâm phải gửi $500\,000\,000$ đồng (năm trăm triệu đồng).
+
+##VD
+Chị Nga gửi tiền tiết kiệm kì hạn $12$ tháng ở một ngân hàng với lãi suất $6{,}2\%$ một năm. Chị Nga dự định tổng số tiền nhận được sau kì hạn $12$ tháng là ít nhất 318 600 000 đồng. Hỏi chị Nga phải gửi số tiền tiết kiệm ít nhất là bao nhiêu để đạt được dự định đó?
+
+Bài giải:
+Gọi số tiền chị Nga gửi tiết kiệm là $x$ (đồng), $x>0$.
+Kì hạn $12$ tháng là một năm nên tiền lãi nhận được là $6{,}2\%\cdot x=0{,}062x$ (đồng).
+Tổng số tiền chị Nga nhận được sau $12$ tháng là $x+0{,}062x=1{,}062x$ (đồng).
+Để nhận được ít nhất $318\,600\,000$ đồng thì $1{,}062x\ge318\,600\,000$.
+Chia hai vế cho $1{,}062>0$ (không đổi chiều), ta được $x\ge\dfrac{318\,600\,000}{1{,}062}$.
+$x\ge300\,000\,000$
+Vậy chị Nga phải gửi ít nhất $300\,000\,000$ đồng.
+
+=== NDB01203
+@ly_thuyet:
+##TC
+- Đề cho giá $p$, lượng bán $n$ và quy luật "cứ giảm $d$ đồng thì bán thêm $k$ đơn vị": gọi $x$ là số lần giảm giá, khi đó giá bán $p-dx$, lượng bán $n+kx$.
+- Doanh thu $R=$ giá bán $\cdot$ lượng bán $=(p-dx)(n+kx)$. Lợi nhuận $L=$ (giá bán $-$ giá vốn) $\cdot$ lượng bán $=(p-dx-c)(n+kx)$.
+- Điều kiện: $x\ge0$, giá bán $p-dx>0$ (nếu hỏi lợi nhuận thì giá bán còn phải lớn hơn giá vốn).
+
+##PP Tìm giá bán để doanh thu (lợi nhuận) lớn nhất
+Gọi $x$ là số lần giảm giá, đổi mọi số tiền về cùng một đơn vị, nêu điều kiện của $x$.
+Biểu diễn giá bán mới và lượng bán mới theo $x$, rồi lập biểu thức doanh thu (hoặc lợi nhuận, nhớ trừ giá vốn).
+Khai triển thành tam thức bậc hai, đặt hệ số của $x^2$ làm thừa số chung rồi hoàn thành bình phương để được $m-a(x-x_0)^2$.
+Chặn $R\le m$, chỉ ra dấu "$=$" xảy ra khi $x=x_0$ và đối chiếu điều kiện.
+Tính giá bán (hoặc mức giảm) ứng với $x_0$, trả lời đúng đại lượng đề hỏi.
+
+##CY
+Đề hỏi "giá bán" hoặc "mức giảm giá" chứ không hỏi số lần giảm, nên phải đổi từ $x_0$ sang đại lượng được hỏi.
+Đề cho giá vốn thì phải dùng lợi nhuận $L$ (có trừ giá vốn), không dùng doanh thu.
+Giá trị $x_0$ không nguyên mà đề nói "cứ mỗi lần giảm" thì phải xét thêm xem số lần giảm có buộc là số nguyên hay không; nếu có thì xử lí như bài biến nguyên.
+
+@vi_du:
+##VD
+Cửa hàng nhà bác Nghĩa chuyên kinh doanh máy tính tại Hà Nội. Giá nhập vào một chiếc là $18$ triệu đồng và bán ra với giá $22$ triệu đồng. Với giá bán như trên thì một năm số lượng máy tính bán được dự kiến là $500$ chiếc. Để tăng thêm lượng tiêu thụ, bác Nghĩa dự định giảm giá bán và ước lượng cứ giảm $200$ nghìn đồng một chiếc thì số lượng máy tính bán ra trong một năm sẽ tăng $50$ chiếc. Hỏi bác Nghĩa phải bán với giá bao nhiêu để sau khi giảm giá, lợi nhuận thu được là cao nhất?
+
+Bài giải:
+Đổi $200$ nghìn đồng $=0{,}2$ triệu đồng.
+Gọi $x$ là số lần giảm giá, mỗi lần giảm $0{,}2$ triệu đồng, $x\ge0$.
+Giá bán mới của một chiếc là $22-0{,}2x$ (triệu đồng); để còn có lãi thì $22-0{,}2x>18$, suy ra $x<20$.
+Số máy bán được trong một năm là $500+50x$ (chiếc).
+Lãi mỗi chiếc là $22-0{,}2x-18=4-0{,}2x$ (triệu đồng).
+Lợi nhuận một năm là $L=(4-0{,}2x)(500+50x)$ (triệu đồng).
+$L=2000+200x-100x-10x^2$
+$L=-10x^2+100x+2000$
+$L=-10(x^2-10x+25)+250+2000$
+$L=2250-10(x-5)^2$
+Vì $(x-5)^2\ge0$ nên $L\le2250$.
+Dấu "$=$" xảy ra khi $x=5$ (thoả mãn $0\le x<20$).
+Khi đó giá bán là $22-0{,}2\cdot5=21$ (triệu đồng).
+Vậy bác Nghĩa phải bán với giá $21$ triệu đồng một chiếc thì lợi nhuận cao nhất, bằng $2250$ triệu đồng một năm.
+
+##VD
+Một công ty du lịch dự định tổ chức một tour xuyên Việt. Nếu giá mỗi vé là $14$ triệu đồng thì sẽ có khoảng $200$ người tham gia. Để thu hút nhiều người hơn, công ty quyết định giảm giá vé; cứ mỗi lần giảm giá vé $500$ nghìn đồng thì sẽ có thêm $25$ người tham gia. Hỏi công ty phải giảm giá vé bao nhiêu để doanh thu của tour là lớn nhất?
+
+Bài giải:
+Đổi $14$ triệu đồng $=14\,000$ nghìn đồng.
+Gọi $x$ là số lần giảm giá vé $500$ nghìn đồng, $0\le x<28$ để giá vé còn dương.
+Giá vé mới là $14\,000-500x=500(28-x)$ (nghìn đồng).
+Số người tham gia là $200+25x=25(8+x)$ (người).
+Doanh thu của tour là $T=500(28-x)\cdot25(8+x)=12\,500(28-x)(8+x)$ (nghìn đồng).
+Ta có $(28-x)(8+x)=224+20x-x^2$.
+$(28-x)(8+x)=324-(x^2-20x+100)$
+$(28-x)(8+x)=324-(x-10)^2$
+Vì $(x-10)^2\ge0$ nên $(28-x)(8+x)\le324$, suy ra $T\le12\,500\cdot324=4\,050\,000$ (nghìn đồng).
+Dấu "$=$" xảy ra khi $x=10$ (thoả mãn $0\le x<28$).
+Khi đó số tiền giảm là $10\cdot500=5000$ nghìn đồng, tức là $5$ triệu đồng.
+Vậy công ty phải giảm giá vé $5$ triệu đồng (giá vé còn $9$ triệu đồng) thì doanh thu lớn nhất, bằng $4\,050\,000$ nghìn đồng, tức là $4{,}05$ tỉ đồng.
+
+=== NDB01204
+@ly_thuyet:
+##TC
+- Đề cho $n$ đơn vị ban đầu, lợi nhuận mỗi đơn vị $p$ và quy luật "thêm $1$ đơn vị thì lợi nhuận mỗi đơn vị giảm $d$": gọi $x$ là số đơn vị bổ sung ($x$ là số tự nhiên), tổng lợi nhuận $f(x)=(n+x)(p-dx)=-dx^2+(p-dn)x+pn$.
+- Hoàn thành bình phương được $f(x)=m-d(x-x_0)^2$ với $x_0=\dfrac{p-dn}{2d}$. Vì $x$ chỉ nhận giá trị nguyên nên $f$ lớn nhất tại số nguyên gần $x_0$ nhất; nếu $x_0=k+\dfrac12$ thì hai số $k$ và $k+1$ cùng cho giá trị lớn nhất.
+- Giữa hai số nguyên liên tiếp $k$ và $k+1$ không có số nguyên nào, nên với mọi số nguyên $x$ thì $x\le k$ hoặc $x\ge k+1$; từ đó xét dấu $(x-k)(x-k-1)\ge0$.
+- Điều kiện: $x\in\mathbb{N}$ và lợi nhuận mỗi đơn vị $p-dx>0$.
+
+##PP Tìm số lượng bổ sung khi biến là số nguyên
+Gọi $x$ là số đơn vị bổ sung ($x\in\mathbb{N}$), biểu diễn số đơn vị mới và lợi nhuận mỗi đơn vị theo $x$, lập $f(x)$ rồi khai triển.
+Hoàn thành bình phương để tìm $x_0$, chọn số nguyên $k$ gần $x_0$ nhất làm điểm dự đoán và tính $f(k)$.
+Xét hiệu $f(k)-f(x)$, phân tích thành tích hai nhân tử bậc nhất theo $x$.
+Xét dấu tích theo hai trường hợp $x\le k$ và $x\ge k+1$ để kết luận $f(x)\le f(k)$ với mọi số nguyên $x$.
+Kết luận số đơn vị cần bổ sung (một hoặc hai giá trị) và đối chiếu điều kiện $p-dx>0$.
+
+##CY
+Không làm tròn $x_0$ rồi kết luận ngay; phải chứng minh $f(k)\ge f(x)$ với mọi số nguyên $x$ như trên.
+Khi $x_0=k+\dfrac12$, đề hỏi "bao nhiêu" thì trả lời cả hai giá trị $k$ và $k+1$, trừ khi đề hỏi "ít nhất" hay "nhiều nhất".
+Hai nhân tử trong tích phải xét dấu trên từng trường hợp, không viết "tích $\ge0$" chỉ vì thử vài giá trị.
+
+@vi_du:
+##VD
+Một công ty kinh doanh dịch vụ du lịch có một đội gồm $40$ xe buýt, lợi nhuận trung bình mỗi xe là $1020$ nghìn đồng một ngày. Công ty muốn mở rộng kinh doanh nên đã khảo sát thị trường. Kết quả cho thấy, nếu cứ bổ sung thêm $1$ xe buýt thì lợi nhuận trung bình của mỗi xe sẽ giảm đi $20$ nghìn đồng một ngày. Hỏi công ty nên bổ sung bao nhiêu xe để lợi nhuận trung bình mỗi ngày của cả đội xe là lớn nhất?
+
+Bài giải:
+Gọi $x$ là số xe công ty cần bổ sung thêm ($x\in\mathbb{N}$, $x<51$ để lợi nhuận mỗi xe còn dương).
+Tổng số xe sau khi bổ sung là $40+x$ (xe).
+Lợi nhuận trung bình của một xe là $1020-20x$ (nghìn đồng).
+Lợi nhuận mỗi ngày của cả đội xe là $M=(40+x)(1020-20x)$ (nghìn đồng).
+$M=20(40+x)(51-x)$
+$M=20(-x^2+11x+2040)$
+Đặt $A=-x^2+11x+2040$, ta có $A-2070=-x^2+11x-30$.
+$A-2070=-(x-5)(x-6)$
+Nếu $x\le5$ thì $x-5\le0$ và $x-6<0$ nên $(x-5)(x-6)\ge0$.
+Nếu $x\ge6$ thì $x-5>0$ và $x-6\ge0$ nên $(x-5)(x-6)\ge0$.
+Vì $x$ là số nguyên nên không còn trường hợp nào khác, do đó $(x-5)(x-6)\ge0$ với mọi $x$.
+Suy ra $A-2070\le0$, tức là $A\le2070$, nên $M\le20\cdot2070=41\,400$ (nghìn đồng).
+Dấu "$=$" xảy ra khi $x=5$ hoặc $x=6$ (đều thoả mãn điều kiện).
+Vậy công ty nên bổ sung $5$ hoặc $6$ xe thì lợi nhuận mỗi ngày của đội xe lớn nhất, bằng $41\,400$ nghìn đồng.
+
+##VD
+Một hãng taxi có $36$ xe, lợi nhuận trung bình mỗi xe là $244$ nghìn đồng một ngày. Hãng khảo sát thị trường và thấy nếu cứ bổ sung thêm $1$ xe thì lợi nhuận trung bình của mỗi xe giảm đi $5$ nghìn đồng một ngày. Hỏi hãng nên bổ sung bao nhiêu xe để tổng lợi nhuận mỗi ngày là lớn nhất? Tính lợi nhuận lớn nhất đó.
+
+Bài giải:
+Gọi $x$ là số xe hãng cần bổ sung thêm ($x\in\mathbb{N}$, $x\le48$ để lợi nhuận mỗi xe còn dương).
+Tổng số xe sau khi bổ sung là $36+x$ (xe).
+Lợi nhuận trung bình của một xe là $244-5x$ (nghìn đồng).
+Tổng lợi nhuận mỗi ngày là $f(x)=(36+x)(244-5x)$ (nghìn đồng).
+$f(x)=8784-180x+244x-5x^2$
+$f(x)=-5x^2+64x+8784$
+$f(x)=-5(x^2-12{,}8x+40{,}96)+204{,}8+8784$
+$f(x)=8988{,}8-5(x-6{,}4)^2$
+Số nguyên gần $6{,}4$ nhất là $6$ nên ta so sánh $f(x)$ với $f(6)=42\cdot214=8988$.
+$f(6)-f(x)=8988-(-5x^2+64x+8784)$
+$f(6)-f(x)=5x^2-64x+204$
+$f(6)-f(x)=(x-6)(5x-34)$
+Nếu $x\le6$ thì $x-6\le0$ và $5x-34<0$ nên $(x-6)(5x-34)\ge0$.
+Nếu $x\ge7$ thì $x-6>0$ và $5x-34>0$ nên $(x-6)(5x-34)>0$.
+Vậy $f(6)-f(x)\ge0$ với mọi số nguyên $x$, tức là $f(x)\le8988$.
+Dấu "$=$" chỉ xảy ra khi $x=6$ (thoả mãn điều kiện).
+Vậy hãng nên bổ sung $6$ xe thì tổng lợi nhuận mỗi ngày lớn nhất, bằng $8988$ nghìn đồng.
+
+=== NDB01205
+@ly_thuyet:
+##TC
+- Tổng chi phí gồm hai phần ngược chiều nhau: chi phí thiết lập tăng theo số thiết bị $x$, chi phí giám sát (đơn giá mỗi giờ nhân thời gian chạy) giảm khi $x$ tăng vì làm xong nhanh hơn.
+- $x$ thiết bị, mỗi thiết bị làm $m$ sản phẩm một giờ thì $N$ sản phẩm cần $\dfrac{N}{mx}$ giờ.
+- Người giám sát trông cả hệ thống nên tiền giám sát $=$ đơn giá mỗi giờ $\cdot$ thời gian chung, không nhân thêm số thiết bị.
+- Tổng chi phí có dạng $T=ax+\dfrac bx$ với $a,b>0$ và $x>0$.
+- Khi $b=ax_0^2$ thì $ax+\dfrac bx-2ax_0=\dfrac{a(x-x_0)^2}{x}\ge0$, nên $T\ge2ax_0$ và dấu "$=$" xảy ra khi $x=x_0$.
+
+##PP Tìm số thiết bị để chi phí thấp nhất
+Gọi $x$ là số thiết bị ($x$ nguyên dương), tính thời gian hoàn thành đơn hàng theo $x$ từ năng suất mỗi thiết bị.
+Tính chi phí thiết lập và chi phí giám sát theo $x$ (cùng đơn vị tiền), cộng lại được $T=ax+\dfrac bx$.
+Tìm $x_0$ thoả $b=ax_0^2$ (hoặc thử vài giá trị $x$ để dự đoán), tính $2ax_0$ rồi xét hiệu $T-2ax_0$.
+Quy đồng, đưa tử về $a(x-x_0)^2$, kết luận $T\ge2ax_0$ và dấu "$=$" xảy ra khi $x=x_0$.
+Đối chiếu $x_0$ là số nguyên dương, kết luận số thiết bị và chi phí thấp nhất.
+
+##CY
+Không kết luận "nhiều thiết bị hơn thì rẻ hơn" hay chỉ thử vài giá trị; phải chứng minh $T\ge2ax_0$ bằng hiệu.
+Đổi đơn vị tiền (nghìn đồng, đồng) và đơn vị thời gian (giờ, phút) cho thống nhất trước khi cộng.
+Số thiết bị phải là số nguyên dương, nên cần kiểm tra $x_0$ có thoả điều kiện này.
+
+@vi_du:
+##VD
+Một công ty sản xuất dụng cụ thể thao nhận được một đơn đặt hàng sản xuất $9000$ quả bóng tennis. Công ty sở hữu một số máy móc, mỗi máy có thể sản xuất $40$ quả bóng trong một giờ. Chi phí lắp đặt mỗi máy là $180$ nghìn đồng. Khi được thiết lập, hoạt động sản xuất sẽ diễn ra hoàn toàn tự động dưới sự giám sát. Số tiền phải trả cho người giám sát là $320$ nghìn đồng một giờ (người này giám sát tất cả các máy hoạt động). Hỏi công ty nên sử dụng bao nhiêu máy để chi phí sản xuất là thấp nhất?
+
+Bài giải:
+Gọi $n$ là số máy công ty sử dụng ($n$ là số nguyên dương).
+Mỗi giờ $n$ máy sản xuất được $40n$ quả bóng nên thời gian sản xuất đủ $9000$ quả là $\dfrac{9000}{40n}=\dfrac{225}{n}$ (giờ).
+Chi phí lắp đặt là $180n$ (nghìn đồng).
+Chi phí giám sát là $320\cdot\dfrac{225}{n}=\dfrac{72\,000}{n}$ (nghìn đồng).
+Tổng chi phí là $C=180n+\dfrac{72\,000}{n}$ (nghìn đồng).
+Xét hiệu $C-7200=180n+\dfrac{72\,000}{n}-7200$.
+$C-7200=\dfrac{180n^2-7200n+72\,000}{n}$
+$C-7200=\dfrac{180(n^2-40n+400)}{n}$
+$C-7200=\dfrac{180(n-20)^2}{n}$
+Vì $n>0$ và $(n-20)^2\ge0$ nên $C-7200\ge0$, suy ra $C\ge7200$.
+Dấu "$=$" xảy ra khi $n-20=0$, tức là $n=20$ (thoả mãn $n$ là số nguyên dương).
+Vậy công ty nên sử dụng $20$ máy; khi đó chi phí thấp nhất là $7200$ nghìn đồng.
+
+##VD
+Một công ty sản xuất đồ hộp xuất khẩu nhận được đơn hàng sản xuất $50\,000$ hộp thực phẩm. Riêng khâu đóng hộp, công ty dự định dùng máy đóng tự động với chi phí thiết lập là $100$ nghìn đồng một máy và chi phí để giám sát tất cả các máy là $160$ nghìn đồng một giờ. Mỗi giờ một máy đóng được $200$ hộp. Hỏi công ty nên sử dụng bao nhiêu máy để chi phí đóng hộp là thấp nhất?
+
+Bài giải:
+Gọi $x$ là số máy công ty sử dụng ($x$ là số nguyên dương).
+Mỗi giờ $x$ máy đóng được $200x$ hộp nên thời gian đóng $50\,000$ hộp là $\dfrac{50\,000}{200x}=\dfrac{250}{x}$ (giờ).
+Chi phí thiết lập là $100x$ (nghìn đồng).
+Chi phí giám sát là $160\cdot\dfrac{250}{x}=\dfrac{40\,000}{x}$ (nghìn đồng).
+Tổng chi phí là $T=100x+\dfrac{40\,000}{x}$ (nghìn đồng).
+Xét hiệu $T-4000=100x+\dfrac{40\,000}{x}-4000$.
+$T-4000=\dfrac{100x^2-4000x+40\,000}{x}$
+$T-4000=\dfrac{100(x^2-40x+400)}{x}$
+$T-4000=\dfrac{100(x-20)^2}{x}$
+Vì $x>0$ và $(x-20)^2\ge0$ nên $T-4000\ge0$, suy ra $T\ge4000$.
+Dấu "$=$" xảy ra khi $x=20$ (thoả mãn $x$ là số nguyên dương).
+Vậy công ty nên sử dụng $20$ máy; khi đó chi phí đóng hộp thấp nhất là $4000$ nghìn đồng.
+
+=== NDB01207
+@ly_thuyet:
+##TC
+- Tổng $=$ (số đơn vị) $\cdot$ (giá trị mỗi đơn vị); giá trị mỗi đơn vị có thể là lợi nhuận, năng suất, sản lượng, giá thuê… Thêm $x$ đơn vị và mỗi đơn vị giảm $d$ thì tổng là $f(x)=(n+x)(a-dx)=-dx^2+(a-dn)x+an$.
+- Hoàn thành bình phương được $f(x)=m-d(x-x_0)^2$ với $x_0=\dfrac{a-dn}{2d}$. Nếu $x_0$ là số nguyên thì $f$ lớn nhất tại $x=x_0$.
+- Nếu $x_0=k+\dfrac12$ thì $f(x)=m-\dfrac d4(2x-2k-1)^2$; với $x$ nguyên, $2x-2k-1$ là số lẻ nên $(2x-2k-1)^2\ge1$ và $f$ lớn nhất tại $x=k$ hoặc $x=k+1$.
+- Trường hợp khác, gọi $k$ là số nguyên gần $x_0$ nhất; với mọi số nguyên $x$ thì $(x-x_0)^2\ge(k-x_0)^2$, nên $f$ lớn nhất tại $x=k$.
+- Đề hỏi "ít nhất bao nhiêu" mà có hai giá trị cùng cho tổng lớn nhất thì chọn giá trị nhỏ hơn.
+
+##PP Tìm số lượng bổ sung để tổng lớn nhất
+Gọi $x$ là số đơn vị bổ sung ($x\in\mathbb{N}$), nêu điều kiện để giá trị mỗi đơn vị không âm.
+Biểu diễn số đơn vị và giá trị mỗi đơn vị theo $x$, lập $f(x)$ rồi khai triển thành tam thức bậc hai.
+Hoàn thành bình phương để tìm $x_0$: $x_0$ nguyên thì giữ $m-d(x-x_0)^2$; $x_0=k+\dfrac12$ thì viết theo $(2x-2k-1)^2$; trường hợp khác thì so với số nguyên gần $x_0$ nhất.
+Dùng $x$ nguyên để chặn bình phương từ dưới, suy ra $f(x)\le$ một hằng số và tìm các giá trị $x$ để dấu "$=$" xảy ra.
+Chọn $x$ theo yêu cầu đề (một giá trị, hai giá trị hay "ít nhất"), tính tổng lớn nhất nếu đề hỏi.
+
+##CY
+Khi $x_0=k+\dfrac12$ thì hai giá trị $k$ và $k+1$ cho cùng một tổng; đọc kĩ đề hỏi "bao nhiêu" hay "ít nhất bao nhiêu".
+Điều kiện của $x$ phải bảo đảm giá trị mỗi đơn vị không âm, nhưng không loại nhầm các giá trị lớn nhất.
+Chỉ nhân với đơn giá (giá một quả trứng, giá thuê…) ở bước cuối nếu đề hỏi tiền.
+
+@vi_du:
+##VD
+Một vườn cam có $50$ cây, mỗi cây cho trung bình $600$ quả mỗi mùa. Người chủ vườn nhận thấy cứ trồng thêm $1$ cây thì sản lượng trung bình của mỗi cây giảm $10$ quả. Hỏi phải trồng thêm bao nhiêu cây cam để tổng sản lượng của vườn là lớn nhất?
+
+Bài giải:
+Gọi $x$ là số cây cam trồng thêm ($x\in\mathbb{N}$, $x<60$ để sản lượng mỗi cây còn dương).
+Số cây của vườn sau khi trồng thêm là $50+x$ (cây).
+Sản lượng trung bình của mỗi cây là $600-10x$ (quả).
+Tổng sản lượng của vườn là $f(x)=(50+x)(600-10x)$ (quả).
+$f(x)=30\,000-500x+600x-10x^2$
+$f(x)=-10x^2+100x+30\,000$
+$f(x)=-10(x^2-10x+25)+250+30\,000$
+$f(x)=30\,250-10(x-5)^2$
+Vì $(x-5)^2\ge0$ nên $f(x)\le30\,250$.
+Dấu "$=$" xảy ra khi $x=5$ (là số tự nhiên, thoả mãn điều kiện).
+Vậy cần trồng thêm $5$ cây cam thì tổng sản lượng lớn nhất, bằng $30\,250$ quả.
+
+##VD
+Trong một trang trại nuôi $100$ con gà. Mỗi con gà đẻ trung bình $250$ quả trứng mỗi năm. Giá bán mỗi quả trứng là $3000$ đồng. Chủ trang trại nhận thấy có thể tăng số lượng gà để tăng doanh thu khi bán trứng nên chủ trang trại đã nuôi thêm một số con gà nữa. Nhưng với mỗi một con gà tăng thêm thì số trứng thu về trên mỗi con lại giảm $2$ quả so với trước do ảnh hưởng về điều kiện sống (coi mỗi con gà đẻ được số trứng như nhau). Hỏi nên bổ sung ít nhất bao nhiêu con gà để doanh thu từ bán trứng đạt cao nhất? Tính doanh thu tối đa để có thể đạt được.
+
+Bài giải:
+Gọi $x$ là số con gà nuôi thêm ($x\in\mathbb{N}$, $x\le125$ để số trứng mỗi con không âm).
+Số gà sau khi nuôi thêm là $100+x$ (con).
+Số trứng mỗi con đẻ trong một năm là $250-2x$ (quả).
+Số trứng cả trại thu được trong một năm là $f=(100+x)(250-2x)$ (quả).
+$f=25\,000-200x+250x-2x^2$
+$f=25\,000+50x-2x^2$
+$f=25\,000-2(x^2-25x)$
+$f=25\,000-2\left(x-\dfrac{25}{2}\right)^2+\dfrac{625}{2}$
+$f=25\,312{,}5-\dfrac{(2x-25)^2}{2}$
+Vì $x$ là số nguyên nên $2x-25$ là số nguyên lẻ, suy ra $(2x-25)^2\ge1$.
+Do đó $f\le25\,312{,}5-\dfrac12=25\,312$ (quả).
+Dấu "$=$" xảy ra khi $(2x-25)^2=1$, tức là $2x-25=1$ hoặc $2x-25=-1$, suy ra $x=13$ hoặc $x=12$ (đều thoả mãn $0\le x\le125$).
+Doanh thu từ bán trứng là $T=3000f\le3000\cdot25\,312=75\,936\,000$ (đồng).
+Doanh thu lớn nhất khi $x=12$ hoặc $x=13$; đề hỏi bổ sung ít nhất nên chọn $x=12$.
+Vậy cần bổ sung ít nhất $12$ con gà và doanh thu tối đa là $75\,936\,000$ đồng.
+
+=== NDB01208
+@ly_thuyet:
+##TC
+- Hàng rào chỉ rào những cạnh cần rào: cạnh giáp tường, sông, đường không rào; mỗi hàng rào ngăn thêm ở giữa là thêm một đoạn có độ dài bằng cạnh mà nó song song.
+- Biết tổng chiều dài (hoặc tổng tiền) thì có phương trình $ax+by=C$, trong đó $a$, $b$ là số đoạn (hoặc số đoạn nhân đơn giá) của hai loại cạnh; diện tích $S=xy$.
+- Rút $y$ theo $x$, $S$ là tam thức bậc hai có hệ số của $x^2$ âm; hoàn thành bình phương được $S=m-k(x-x_0)^2\le m$.
+- Có thể dùng hằng đẳng thức $4\cdot(ax)(by)=(ax+by)^2-(ax-by)^2$: khi $ax+by=C$ không đổi thì $xy$ lớn nhất khi $ax=by$.
+
+##PP Tìm diện tích lớn nhất khi biết tổng độ dài hoặc tổng tiền
+Đặt hai kích thước $x$, $y$ (m), xác định cạnh nào không rào, đếm số đoạn rào song song và vuông góc với bức tường.
+Lập phương trình tổng chiều dài (hoặc tổng tiền, nhân đơn giá từng loại đoạn rào) dạng $ax+by=C$.
+Rút $y$ theo $x$, nêu điều kiện $x>0$, $y>0$ rồi viết diện tích $S=xy$ theo một ẩn.
+Hoàn thành bình phương để được $S=m-k(x-x_0)^2$, kết luận $S\le m$ và dấu "$=$" xảy ra khi $x=x_0$.
+Tính $y$, đối chiếu điều kiện, kết luận kích thước và diện tích lớn nhất.
+
+##CY
+Cạnh giáp tường hoặc sông không rào; đếm thiếu hay thừa một đoạn rào làm sai cả phương trình.
+Các đoạn rào có đơn giá khác nhau thì phương trình lập theo số tiền, không lập theo số mét.
+Sau khi tìm $x_0$ phải đối chiếu cả hai kích thước đều dương; đề hỏi cả kích thước lẫn diện tích thì trả lời cả hai.
+
+@vi_du:
+##VD
+Bác Ba muốn rào một mảnh vườn hình chữ nhật dựa vào một bức tường (cạnh sát tường không cần rào) bằng $84$ m lưới thép. Hỏi bác phải rào mảnh vườn có các kích thước như thế nào để diện tích lớn nhất? Tính diện tích lớn nhất đó.
+
+Bài giải:
+Gọi $x$ (m) là độ dài cạnh vuông góc với bức tường và $y$ (m) là độ dài cạnh song song với bức tường, $x>0$, $y>0$.
+Chỉ rào ba cạnh: hai cạnh dài $x$ và một cạnh dài $y$, nên $2x+y=84$.
+Suy ra $y=84-2x$, với $0<x<42$.
+Diện tích mảnh vườn là $S=xy=x(84-2x)$ ($\text{m}^2$).
+$S=-2x^2+84x$
+$S=-2(x^2-42x)$
+$S=-2(x^2-42x+441)+882$
+$S=882-2(x-21)^2$
+Vì $(x-21)^2\ge0$ nên $S\le882$.
+Dấu "$=$" xảy ra khi $x=21$ (thoả mãn $0<x<42$), khi đó $y=84-2\cdot21=42$ (m).
+Vậy mảnh vườn có cạnh vuông góc với tường dài $21$ m, cạnh song song với tường dài $42$ m thì diện tích lớn nhất, bằng $882\ \text{m}^2$.
+
+##VD
+Nhà bạn Cường muốn rào quanh một khu đất hình chữ nhật để trồng rau. Có một cạnh ứng với chiều dài áp sát vào bức tường gạch có sẵn nên không cần rào. Để tăng hiệu quả canh tác, nhà bạn làm thêm một hàng rào ngăn ở giữa, song song với hai cạnh bên (vuông góc với bức tường). Biết rằng tổng số tiền mua vật liệu để rào là $12\,000\,000$ đồng, giá vật liệu của đoạn hàng rào song song với bức tường là $50\,000$ đồng/m, giá vật liệu cho mỗi đoạn rào vuông góc với bức tường là $40\,000$ đồng/m. Hãy tìm chiều dài và chiều rộng của khu đất để diện tích khu đất trồng rau là lớn nhất.
+
+Bài giải:
+Gọi chiều dài khu đất (cạnh song song với bức tường) là $x$ (m), chiều rộng khu đất là $y$ (m), $x>0$, $y>0$.
+Có một đoạn rào song song với bức tường dài $x$ (m), giá $50\,000$ đồng/m.
+Có ba đoạn rào vuông góc với bức tường (hai cạnh bên và hàng rào ngăn), mỗi đoạn dài $y$ (m), giá $40\,000$ đồng/m.
+Vì tổng số tiền mua vật liệu là $12\,000\,000$ đồng nên $50\,000x+3\cdot40\,000y=12\,000\,000$.
+$5x+12y=1200$
+$x=\dfrac{1200-12y}{5}$, với $0<y<100$.
+Diện tích khu đất là $S=xy=\dfrac{y(1200-12y)}{5}$.
+$S=\dfrac{-12y^2+1200y}{5}$
+$S=-\dfrac{12}{5}(y^2-100y)$
+$S=-\dfrac{12}{5}(y^2-100y+2500)+6000$
+$S=6000-\dfrac{12}{5}(y-50)^2$
+Vì $(y-50)^2\ge0$ nên $S\le6000$.
+Dấu "$=$" xảy ra khi $y=50$ (thoả mãn $0<y<100$), khi đó $x=\dfrac{1200-12\cdot50}{5}=120$.
+Vậy khu đất có chiều dài $120$ m và chiều rộng $50$ m thì diện tích trồng rau lớn nhất, bằng $6000\ \text{m}^2$.
+
+=== NDB01209
+@ly_thuyet:
+##TC
+- Hình chữ nhật có diện tích cố định $S_0$: $xy=S_0$, suy ra $y=\dfrac{S_0}{x}$. Đại lượng cần nhỏ nhất (chu vi, chiều dài hàng rào, diện tích cả trang giấy có lề, vật liệu) đều đưa được về dạng $k+ax+\dfrac bx$ với $x>0$.
+- Có viền hoặc lề bao quanh phần có diện tích cố định: mỗi kích thước của cả hình bằng kích thước của phần trong cộng các lề ở hai phía.
+- Cách chặn dưới không dùng bất đẳng thức Cô-si: nếu $b=ax_0^2$ thì $ax+\dfrac bx-2ax_0=\dfrac{a(x-x_0)^2}{x}\ge0$ với $x>0$.
+- Điểm dự đoán $x_0$ thoả $ax_0^2=b$ (hoặc tìm bằng cách thử vài giá trị $x$); khi đó giá trị nhỏ nhất của $ax+\dfrac bx$ là $2ax_0$, đạt tại $x=x_0$.
+
+##PP Tìm kích thước để đại lượng nhỏ nhất khi biết diện tích
+Đặt một kích thước là $x$ (điều kiện $x>0$), dùng diện tích cố định để biểu diễn kích thước còn lại theo $x$.
+Lập biểu thức đại lượng cần nhỏ nhất theo $x$ (cộng thêm lề, nhân đơn giá, đếm đúng số đoạn rào) rồi thu gọn về $k+ax+\dfrac bx$.
+Dự đoán điểm đạt $x_0$ (từ $b=ax_0^2$ hoặc thử vài giá trị), tính giá trị dự đoán $m$.
+Xét hiệu giữa biểu thức và $m$, quy đồng, đưa tử về bình phương để kết luận hiệu không âm.
+Chỉ ra dấu "$=$" xảy ra khi $x=x_0$, tính kích thước còn lại và kết luận.
+
+##CY
+Không viết thẳng bất đẳng thức Cô-si; chặn dưới bằng cách xét hiệu rồi đưa tử về bình phương như trên.
+Cạnh giáp tường hoặc sông không rào; đoạn rào ngăn giữa tính thêm vào tổng chiều dài.
+Với lề: kích thước cả trang là kích thước phần chữ cộng cả hai lề, không phải một lề.
+
+@vi_du:
+##VD
+Một khu đất hình chữ nhật có diện tích $1200\ \text{m}^2$ nằm sát một con kênh, cạnh nằm sát kênh không cần rào. Người ta rào ba cạnh còn lại và làm thêm một hàng rào ngăn ở giữa, song song với hai cạnh bên (vuông góc với bờ kênh). Hãy tìm kích thước của khu đất để tổng chiều dài hàng rào là ngắn nhất.
+
+Bài giải:
+Gọi $x$ (m) là độ dài cạnh song song với kênh, $y$ (m) là độ dài cạnh vuông góc với kênh, $x>0$, $y>0$.
+Diện tích khu đất là $1200\ \text{m}^2$ nên $xy=1200$, suy ra $y=\dfrac{1200}{x}$.
+Cần rào một cạnh dài $x$ và ba đoạn (hai cạnh bên và hàng rào ngăn), mỗi đoạn dài $y$.
+Tổng chiều dài hàng rào là $L=x+3y=x+\dfrac{3600}{x}$ (m).
+Xét hiệu $L-120=x+\dfrac{3600}{x}-120$.
+$L-120=\dfrac{x^2-120x+3600}{x}$
+$L-120=\dfrac{(x-60)^2}{x}$
+Vì $x>0$ và $(x-60)^2\ge0$ nên $L-120\ge0$, suy ra $L\ge120$.
+Dấu "$=$" xảy ra khi $x=60$ (thoả mãn $x>0$), khi đó $y=\dfrac{1200}{60}=20$ (m).
+Vậy khu đất có cạnh song song với kênh dài $60$ m và cạnh vuông góc với kênh dài $20$ m thì tổng chiều dài hàng rào ngắn nhất, bằng $120$ m.
+
+##VD
+Một trang tạp chí có dạng hình chữ nhật. Ban biên tập cần thiết kế sao cho lề trên và lề dưới đều là $3\ \text{cm}$, lề trái và lề phải đều là $2\ \text{cm}$ thì phần còn lại chứa chữ cũng có dạng hình chữ nhật với diện tích là $384\ \text{cm}^2$. Hỏi chiều ngang và chiều dọc của trang tạp chí lúc đầu lần lượt là bao nhiêu để diện tích trang tạp chí là nhỏ nhất?
+
+Bài giải:
+Gọi chiều ngang của phần chứa chữ là $x$ (cm), $x>0$.
+Diện tích phần chứa chữ là $384\ \text{cm}^2$ nên chiều dọc của phần chứa chữ là $\dfrac{384}{x}$ (cm).
+Lề trái và lề phải đều là $2$ cm nên chiều ngang của trang tạp chí là $x+4$ (cm).
+Lề trên và lề dưới đều là $3$ cm nên chiều dọc của trang tạp chí là $\dfrac{384}{x}+6$ (cm).
+Diện tích trang tạp chí là $S=(x+4)\left(\dfrac{384}{x}+6\right)$.
+$S=384+6x+\dfrac{1536}{x}+24$
+$S=6x+\dfrac{1536}{x}+408$
+Xét hiệu $S-600=6x+\dfrac{1536}{x}-192$.
+$S-600=\dfrac{6x^2-192x+1536}{x}$
+$S-600=\dfrac{6(x^2-32x+256)}{x}$
+$S-600=\dfrac{6(x-16)^2}{x}$
+Vì $x>0$ và $(x-16)^2\ge0$ nên $S-600\ge0$, suy ra $S\ge600$.
+Dấu "$=$" xảy ra khi $x=16$ (thoả mãn $x>0$).
+Khi đó chiều ngang của trang là $16+4=20$ (cm), chiều dọc của trang là $\dfrac{384}{16}+6=30$ (cm).
+Vậy trang tạp chí có chiều ngang $20$ cm và chiều dọc $30$ cm thì diện tích nhỏ nhất, bằng $600\ \text{cm}^2$.
+
+=== NDB01210
+@ly_thuyet:
+##TC
+- Hộp chữ nhật có đáy hai cạnh $a$, $b$ và cao $h$: $V=abh$. Hộp không nắp chỉ có đáy và bốn mặt bên: $S=ab+2(a+b)h$; hộp kín: $S_{tp}=2(ab+bh+ha)$.
+- Thể tích cố định và một ràng buộc giữa các cạnh (đáy vuông, dài gấp đôi rộng, cao bằng rộng…) cho phép rút $h$ theo cạnh đáy $x$; khi đó $S$ chỉ còn một biến, thường có dạng $S=px^2+\dfrac qx$.
+- Hằng đẳng thức dùng để chặn dưới: $x^3-3m^2x+2m^3=(x-m)^2(x+2m)$.
+- Nếu $q=2pm^3$ thì $S-3pm^2=\dfrac{p(x-m)^2(x+2m)}{x}\ge0$ với $x>0$, nên $S\ge3pm^2$ và dấu "$=$" xảy ra khi $x=m$.
+
+##PP Tìm kích thước hộp để tốn ít vật liệu nhất khi biết thể tích
+Gọi cạnh đáy là $x$ ($x>0$) và chiều cao $h$; dùng ràng buộc giữa các cạnh và thể tích để rút $h$ theo $x$.
+Viết diện tích cần dùng (không nắp thì chỉ đáy và bốn mặt bên) theo $x$ và thu gọn về dạng $S=px^2+\dfrac qx$.
+Tìm $m$ thoả $q=2pm^3$ (hoặc thử vài giá trị $x$ để dự đoán), tính $S_0=3pm^2$.
+Xét hiệu $S-S_0$, quy đồng và phân tích tử thành $p(x-m)^2(x+2m)$ để kết luận $S\ge S_0$.
+Chỉ ra dấu "$=$" khi $x=m$, tính các kích thước còn lại và nhân đơn giá nếu đề hỏi chi phí.
+
+##CY
+Bể hoặc hồ không nắp thì không tính diện tích mặt trên; đọc kĩ đề xem có tính cả nắp hay không.
+Phải kiểm tra tích ba kích thước tại điểm tìm được đúng bằng thể tích đề cho.
+Không dùng bất đẳng thức Cô-si cho ba số; chỉ dùng cách phân tích hiệu thành tích có thừa số là bình phương.
+
+@vi_du:
+##VD
+Một gia đình muốn xây một bể chứa nước có thể tích $32\ \text{m}^3$ để chủ động tưới tiêu. Bể có dạng hình hộp chữ nhật không nắp, mặt đáy là hình vuông. Hãy tìm độ dài cạnh đáy và chiều cao của bể sao cho tổng diện tích các mặt làm bể (bốn mặt xung quanh và một mặt đáy) là nhỏ nhất.
+
+Bài giải:
+Gọi độ dài cạnh đáy là $x$ (m) và chiều cao của bể là $h$ (m), $x>0$, $h>0$.
+Thể tích của bể là $x^2h=32$, suy ra $h=\dfrac{32}{x^2}$.
+Tổng diện tích các mặt làm bể là $S=x^2+4xh$.
+$S=x^2+4x\cdot\dfrac{32}{x^2}$
+$S=x^2+\dfrac{128}{x}$ ($\text{m}^2$)
+Xét hiệu $S-48=x^2+\dfrac{128}{x}-48$.
+$S-48=\dfrac{x^3-48x+128}{x}$
+Ta có $(x-4)^2(x+8)=(x^2-8x+16)(x+8)=x^3-48x+128$.
+$S-48=\dfrac{(x-4)^2(x+8)}{x}$
+Vì $x>0$ nên $x+8>0$, và $(x-4)^2\ge0$, do đó $S-48\ge0$, suy ra $S\ge48$.
+Dấu "$=$" xảy ra khi $x=4$ (thoả mãn $x>0$), khi đó $h=\dfrac{32}{4^2}=2$ (m).
+Vậy tổng diện tích các mặt làm bể nhỏ nhất bằng $48\ \text{m}^2$ khi cạnh đáy dài $4$ m và chiều cao là $2$ m.
+
+##VD
+Người ta cần xây một bể chứa nước dạng khối hộp chữ nhật không nắp có thể tích bằng $4500\ \text{m}^3$ (phần xây dựng gồm đáy bể và các bức tường xung quanh). Biết chiều dài đáy gấp đôi chiều rộng và chi phí xây bể là $500\,000$ đồng$/\text{m}^2$. Hãy xác định chi phí thấp nhất để xây được bể nước.
+
+Bài giải:
+Gọi chiều rộng của bể là $x$ (m), $x>0$. Khi đó chiều dài của bể là $2x$ (m).
+Gọi chiều cao của bể là $h$ (m), $h>0$.
+Thể tích của bể là $2x\cdot x\cdot h=4500$, suy ra $h=\dfrac{2250}{x^2}$.
+Diện tích đáy bể là $2x\cdot x=2x^2$ ($\text{m}^2$).
+Diện tích bốn bức tường xung quanh là $2(2x+x)h=6xh=6x\cdot\dfrac{2250}{x^2}=\dfrac{13\,500}{x}$ ($\text{m}^2$).
+Diện tích phần xây dựng là $S=2x^2+\dfrac{13\,500}{x}$ ($\text{m}^2$).
+Xét hiệu $S-1350=2x^2+\dfrac{13\,500}{x}-1350$.
+$S-1350=\dfrac{2x^3-1350x+13\,500}{x}$
+$S-1350=\dfrac{2(x^3-675x+6750)}{x}$
+Ta có $(x-15)^2(x+30)=(x^2-30x+225)(x+30)=x^3-675x+6750$.
+$S-1350=\dfrac{2(x-15)^2(x+30)}{x}$
+Vì $x>0$ nên $x+30>0$, và $(x-15)^2\ge0$, suy ra $S-1350\ge0$, tức là $S\ge1350$.
+Dấu "$=$" xảy ra khi $x=15$ (thoả mãn $x>0$), khi đó bể có chiều rộng $15$ m, chiều dài $30$ m, chiều cao $h=\dfrac{2250}{15^2}=10$ (m).
+Diện tích phần xây dựng nhỏ nhất là $1350\ \text{m}^2$, nên chi phí thấp nhất là $1350\cdot500\,000=675\,000\,000$ (đồng).
+Vậy chi phí thấp nhất để xây bể là $675\,000\,000$ đồng.
+
+=== NDB01211
+@ly_thuyet:
+##TC
+- Tấm vuông cạnh $a$, cắt ở bốn góc bốn hình vuông cạnh $x$ rồi gấp lên: hộp không nắp có đáy là hình vuông cạnh $a-2x$, chiều cao $x$; điều kiện $0<x<\dfrac a2$.
+- Thể tích $V=x(a-2x)^2=4x\left(\dfrac a2-x\right)^2$. Đặt $k=\dfrac a2$ thì $V=4x(k-x)^2$.
+- Hằng đẳng thức chặn trên: $\dfrac{4k^3}{27}-x(k-x)^2=\left(x-\dfrac k3\right)^2\left(\dfrac{4k}{3}-x\right)$; với $0<x<k$ thì $\dfrac{4k}{3}-x>0$ nên $x(k-x)^2\le\dfrac{4k^3}{27}$.
+- Thể tích lớn nhất là $V=\dfrac{16k^3}{27}$, đạt khi $x=\dfrac k3=\dfrac a6$.
+
+##PP Tìm độ dài cắt để thể tích hộp lớn nhất
+Xác định kích thước hộp theo $x$ (đáy cạnh $a-2x$, cao $x$), nêu điều kiện $0<x<\dfrac a2$ rồi viết $V=4x(k-x)^2$ với $k=\dfrac a2$.
+Dự đoán $x_0$ (thường $x_0=\dfrac a6$, hoặc thử vài giá trị $x$) và tính $M=x_0(k-x_0)^2$.
+Xét hiệu $M-x(k-x)^2$, khai triển và phân tích thành tích của $(x-x_0)^2$ và một nhân tử dương nhờ điều kiện của $x$.
+Kết luận $x(k-x)^2\le M$, suy ra $V\le4M$ và dấu "$=$" xảy ra khi $x=x_0$.
+Đối chiếu $x_0$ thuộc khoảng điều kiện, kết luận độ dài cắt và thể tích lớn nhất, đổi đơn vị nếu đề yêu cầu.
+
+##CY
+Cắt ở bốn góc nên đáy là $a-2x$ chứ không phải $a-x$; điều kiện là $x<\dfrac a2$.
+Nhân tử còn lại $\dfrac{4k}{3}-x$ dương nhờ điều kiện $x<k$; phải nêu điều kiện này khi kết luận hiệu không âm.
+Đề chỉ hỏi $x$ thì trả lời $x$; hỏi thể tích thì phải tính $V$ tại $x_0$ và ghi đơn vị.
+
+@vi_du:
+##VD
+Một tấm bìa hình vuông cạnh $18$ cm. Người ta cắt ở bốn góc của tấm bìa bốn hình vuông bằng nhau, mỗi hình vuông có cạnh $x$ (cm), rồi gấp tấm bìa để được một cái hộp không nắp. Tìm $x$ để thể tích của hộp là lớn nhất.
+
+Bài giải:
+Sau khi cắt bốn góc và gấp lại, hộp có đáy là hình vuông cạnh $18-2x$ (cm) và chiều cao $x$ (cm), điều kiện $0<x<9$.
+Thể tích của hộp là $V=(18-2x)^2x=4x(9-x)^2$ ($\text{cm}^3$).
+Thử $x=3$ thì $x(9-x)^2=3\cdot36=108$, nên ta xét hiệu $108-x(9-x)^2$.
+$108-x(9-x)^2=108-x(x^2-18x+81)$
+$108-x(9-x)^2=-x^3+18x^2-81x+108$
+Ta có $(x-3)^2(12-x)=(x^2-6x+9)(12-x)=-x^3+18x^2-81x+108$.
+$108-x(9-x)^2=(x-3)^2(12-x)$
+Vì $0<x<9$ nên $12-x>0$, và $(x-3)^2\ge0$.
+Suy ra $108-x(9-x)^2\ge0$, tức là $x(9-x)^2\le108$, nên $V\le4\cdot108=432$.
+Dấu "$=$" xảy ra khi $x=3$ (thoả mãn $0<x<9$).
+Vậy cạnh hình vuông cắt đi là $3$ cm thì thể tích của hộp lớn nhất, bằng $432\ \text{cm}^3$.
+
+##VD
+Một tấm bìa hình vuông cạnh $30$ cm. Người ta cắt ở bốn góc của tấm bìa bốn hình vuông bằng nhau, mỗi hình vuông có cạnh $x$ (cm), rồi gấp tấm bìa để được một cái hộp không nắp. Tìm $x$ để thể tích của hộp là lớn nhất và cho biết thể tích lớn nhất đó bằng bao nhiêu lít (biết $1$ lít $=1000\ \text{cm}^3$).
+
+Bài giải:
+Hộp có đáy là hình vuông cạnh $30-2x$ (cm) và chiều cao $x$ (cm), điều kiện $0<x<15$.
+Thể tích của hộp là $V=(30-2x)^2x=4x(15-x)^2$ ($\text{cm}^3$).
+Thử $x=5$ thì $x(15-x)^2=5\cdot100=500$, nên ta xét hiệu $500-x(15-x)^2$.
+$500-x(15-x)^2=500-x(x^2-30x+225)$
+$500-x(15-x)^2=-x^3+30x^2-225x+500$
+Ta có $(x-5)^2(20-x)=(x^2-10x+25)(20-x)=-x^3+30x^2-225x+500$.
+$500-x(15-x)^2=(x-5)^2(20-x)$
+Vì $0<x<15$ nên $20-x>0$, và $(x-5)^2\ge0$.
+Suy ra $x(15-x)^2\le500$, nên $V\le4\cdot500=2000$ ($\text{cm}^3$).
+Dấu "$=$" xảy ra khi $x=5$ (thoả mãn $0<x<15$).
+Thể tích lớn nhất là $2000\ \text{cm}^3=2$ lít.
+Vậy cạnh hình vuông cắt đi là $5$ cm thì thể tích của hộp lớn nhất, bằng $2000\ \text{cm}^3$, tức là $2$ lít.
+
+=== NDB01212
+@ly_thuyet:
+##TC
+- Hộp là hình chữ nhật $OGPD$ đặt sát góc tường $O$ ($D$ thuộc sàn, $G$ thuộc tường, $OD=a$, $OG=b$). Tấm vách $MN$ đi qua đỉnh $P$ đối diện $O$, $M$ thuộc tường, $N$ thuộc sàn.
+- Đặt $GM=x$, $DN=y$ (phần vách nhô ra ngoài hộp). Hai tam giác vuông $MGP$ và $PDN$ có $\widehat{MGP}=\widehat{PDN}=90^\circ$ và $\widehat{GMP}=\widehat{DPN}$ (đồng vị) nên đồng dạng (g.g), suy ra $xy=ab$.
+- Tam giác $OMN$ vuông tại $O$ có $OM=b+x$, $ON=a+y$, nên $S_{OMN}=\dfrac12(a+y)(b+x)$; hai khu vực ở hai bên hộp là $\triangle MGP$ (hai cạnh góc vuông $x$ và $a$) và $\triangle PDN$ (hai cạnh góc vuông $b$ và $y$), có tổng diện tích $S_{OMN}-ab=\dfrac{ax+by}{2}$.
+- Để chặn dưới, dùng $(ax+by)^2=(ax-by)^2+4ab\cdot xy$: khi $xy=ab$ thì $ax+by\ge2ab$, dấu "$=$" xảy ra khi $ax=by$ (tức là $x=b$, $y=a$).
+
+##PP Tìm vị trí tấm vách tựa vào hộp trong góc tường
+Đặt $x$, $y$ là hai đoạn vách nhô ra ngoài hộp theo tường và theo sàn; chứng minh hai tam giác vuông ở hai bên hộp đồng dạng để có $xy=ab$.
+Biểu diễn đại lượng cần nhỏ nhất (tổng hai tam giác nhỏ, hoặc tam giác lớn $OMN$) theo $x$, $y$ rồi dùng $xy=ab$ để còn một ẩn hoặc một tổng.
+Chặn dưới bằng hằng đẳng thức $(u+v)^2=(u-v)^2+4uv$ hoặc xét hiệu đưa về $\dfrac{k(x-x_0)^2}{x}$.
+Tìm $x$, $y$ làm dấu "$=$" xảy ra rồi tính $OM$, $ON$.
+Dùng định lí Pythagore trong tam giác $OMN$ vuông tại $O$ để tính chiều dài vách.
+
+##CY
+Phải nói rõ cạnh nào của hộp nằm dọc sàn, cạnh nào nằm dọc tường; hai tam giác nhỏ đồng dạng cần chỉ ra đủ hai góc bằng nhau.
+Đề hỏi chiều dài tấm vách chứ không hỏi diện tích, nên sau khi tìm được $x$, $y$ còn phải tính $MN$.
+Phần hộp có diện tích không đổi, nên tổng diện tích hai khu vực nhỏ nhất khi diện tích tam giác $OMN$ nhỏ nhất.
+
+@vi_du:
+##VD
+Hộp kỹ thuật của một ngôi nhà đặt trong góc tường và chiếm phần diện tích của một hình chữ nhật $40\ \text{cm}\cdot30\ \text{cm}$, cạnh $40$ cm nằm dọc theo sàn và cạnh $30$ cm nằm dọc theo tường. Một tấm vách đi qua đỉnh của hộp đối diện góc tường, hai đầu chạm vào tường và sàn, tạo ra hai khu vực lưu trữ đồ ở hai bên hộp (hai phần nằm giữa tấm vách, hộp kỹ thuật và tường hoặc sàn). Tính chiều dài tấm vách để hai khu vực lưu trữ đồ chiếm tổng diện tích nhỏ nhất.
+
+Bài giải:
+Gọi $O$ là chân góc tường, hộp kỹ thuật là hình chữ nhật $OGPD$ với $D$ thuộc sàn, $G$ thuộc tường, $OD=40$ cm, $OG=30$ cm.
+Tấm vách là đoạn $MN$ đi qua $P$, với $M$ thuộc tường và $N$ thuộc sàn.
+Đặt $GM=x$ (cm), $DN=y$ (cm), $x>0$, $y>0$.
+Xét $\triangle PDN$ và $\triangle MGP$ có $\widehat{PDN}=\widehat{MGP}=90^\circ$.
+$\widehat{PND}=\widehat{MPG}$ (hai góc đồng vị vì $PG\parallel DN$).
+Do đó $\triangle PDN\backsim\triangle MGP$ (g.g), suy ra $\dfrac{PD}{MG}=\dfrac{DN}{GP}$, tức là $\dfrac{30}{x}=\dfrac{y}{40}$.
+Vậy $xy=1200$, suy ra $x=\dfrac{1200}{y}$.
+Tam giác $OMN$ vuông tại $O$ có $ON=40+y$ và $OM=30+x$.
+Diện tích tam giác $OMN$ là $S=\dfrac12(40+y)(30+x)$.
+$S=\dfrac12(1200+40x+30y+xy)$
+$S=\dfrac12(2400+30y+40x)$
+$S=1200+15y+20x$
+$S=1200+15y+\dfrac{24\,000}{y}$
+Hộp có diện tích $40\cdot30=1200\ \text{cm}^2$ không đổi nên hai khu vực chiếm diện tích $S-1200$, nhỏ nhất khi $S$ nhỏ nhất.
+Xét hiệu $S-2400=15y+\dfrac{24\,000}{y}-1200$.
+$S-2400=\dfrac{15y^2-1200y+24\,000}{y}$
+$S-2400=\dfrac{15(y^2-80y+1600)}{y}$
+$S-2400=\dfrac{15(y-40)^2}{y}$
+Vì $y>0$ và $(y-40)^2\ge0$ nên $S-2400\ge0$, suy ra $S\ge2400$.
+Dấu "$=$" xảy ra khi $y=40$ (thoả mãn $y>0$), khi đó $x=\dfrac{1200}{40}=30$.
+Suy ra $ON=40+40=80$ (cm) và $OM=30+30=60$ (cm).
+Xét $\triangle OMN$ vuông tại $O$ có $MN=\sqrt{OM^2+ON^2}=\sqrt{60^2+80^2}=100$ (cm) (định lí Pythagore).
+Vậy tấm vách dài $100$ cm thì hai khu vực lưu trữ đồ chiếm tổng diện tích nhỏ nhất, bằng $2400-1200=1200\ \text{cm}^2$.
+
+##VD
+Hộp kỹ thuật của một ngôi nhà được đặt trong góc tường và chiếm phần diện tích của một hình chữ nhật có kích thước $60\ \text{cm}\cdot90\ \text{cm}$, cạnh $90$ cm nằm dọc theo sàn và cạnh $60$ cm nằm dọc theo tường. Để tận dụng không gian, chủ nhà dự định lắp một tấm vách sát với hộp kỹ thuật (đi qua đỉnh của hộp đối diện góc tường) và các đầu vách chạm vào tường và sàn để tạo ra hai khu vực lưu trữ đồ (hai phần nằm giữa tấm vách, hộp kỹ thuật và tường hoặc sàn). Tính chiều dài của tấm vách để hai khu vực lưu trữ đồ chiếm tổng diện tích nhỏ nhất.
+
+Bài giải:
+Đổi $60$ cm $=6$ dm, $90$ cm $=9$ dm.
+Gọi $O$ là chân góc tường, hộp kỹ thuật là hình chữ nhật $OABC$ với $A$ thuộc sàn, $C$ thuộc tường, $OA=9$ dm, $OC=6$ dm.
+Tấm vách là đoạn $MN$ với $M$ thuộc tường, $N$ thuộc sàn và đi qua đỉnh $B$ của hộp.
+Đặt $CM=x$ (dm), $AN=y$ (dm), $x>0$, $y>0$.
+Hai khu vực lưu trữ đồ là $\triangle MCB$ vuông tại $C$ và $\triangle BAN$ vuông tại $A$, với $CB=OA=9$ dm và $BA=OC=6$ dm.
+Tổng diện tích hai khu vực là $S=\dfrac12\cdot x\cdot9+\dfrac12\cdot6\cdot y=\dfrac{9x+6y}{2}$ ($\text{dm}^2$).
+Xét $\triangle MCB$ và $\triangle BAN$ có $\widehat{MCB}=\widehat{BAN}=90^\circ$.
+$\widehat{CMB}=\widehat{ABN}$ (hai góc đồng vị vì $MC\parallel BA$ cùng vuông góc với sàn).
+Do đó $\triangle MCB\backsim\triangle BAN$ (g.g), suy ra $\dfrac{MC}{BA}=\dfrac{CB}{AN}$, tức là $\dfrac{x}{6}=\dfrac{9}{y}$.
+Vậy $xy=54$.
+Ta có $(9x+6y)^2=(9x-6y)^2+4\cdot9x\cdot6y$.
+$(9x+6y)^2=(9x-6y)^2+216xy$
+$(9x+6y)^2=(9x-6y)^2+11\,664$
+Vì $(9x-6y)^2\ge0$ nên $(9x+6y)^2\ge11\,664=108^2$.
+Mà $9x+6y>0$ nên $9x+6y\ge108$, suy ra $S\ge54$.
+Dấu "$=$" xảy ra khi $9x=6y$, tức là $y=\dfrac{3x}{2}$.
+Thay vào $xy=54$ ta được $\dfrac{3x^2}{2}=54$, suy ra $x^2=36$, mà $x>0$ nên $x=6$ và $y=9$.
+Khi đó $OM=OC+CM=6+6=12$ (dm) và $ON=OA+AN=9+9=18$ (dm).
+Xét $\triangle OMN$ vuông tại $O$ có $MN=\sqrt{OM^2+ON^2}=\sqrt{12^2+18^2}=\sqrt{468}=6\sqrt{13}$ (dm) (định lí Pythagore).
+Vậy tấm vách dài $6\sqrt{13}$ dm (khoảng $21{,}6$ dm, tức là $60\sqrt{13}$ cm) thì hai khu vực lưu trữ đồ chiếm tổng diện tích nhỏ nhất, bằng $54\ \text{dm}^2$.
+
+=== NDB01630
+@ly_thuyet:
+##TC
+- Hình vuông lớn $ABCD$ cạnh $a$; $E$, $F$, $G$, $H$ lần lượt thuộc các cạnh $AB$, $BC$, $CD$, $DA$ sao cho $AE=BF=CG=DH=x$ với $0<x<a$.
+- Khi đó $BE=CF=DG=AH=a-x$ và bốn tam giác vuông ở bốn góc bằng nhau (c.g.c), mỗi tam giác có hai cạnh góc vuông là $x$ và $a-x$, diện tích $\dfrac12x(a-x)$.
+- Cạnh $EF^2=x^2+(a-x)^2$ (định lí Pythagore); diện tích phần bên trong $EFGH$ bằng $a^2-4\cdot\dfrac12x(a-x)=x^2+(a-x)^2=2\left(x-\dfrac a2\right)^2+\dfrac{a^2}{2}$.
+- Phần bốn tam giác ở bốn góc có diện tích $2x(a-x)=\dfrac{a^2}{2}-2\left(x-\dfrac a2\right)^2$, lớn nhất khi $x=\dfrac a2$, tức là $E$ là trung điểm của $AB$.
+
+##PP Tìm vị trí đỉnh của hình vuông nội tiếp trong hình vuông
+Đặt $AE=x$ và nêu điều kiện $0<x<a$; chỉ ra bốn tam giác vuông ở góc bằng nhau để có các đoạn $BE$, $CF$, $DG$, $AH$ theo $x$ và $a-x$.
+Viết đại lượng cần cực trị (bình phương cạnh, diện tích bên trong, diện tích bốn tam giác, chu vi, hay chi phí theo diện tích) theo $x$.
+Khai triển về tam thức bậc hai và hoàn thành bình phương, thường được dạng $2\left(x-\dfrac a2\right)^2+\dfrac{a^2}{2}$ hoặc $m-k(x-x_0)^2$.
+Chặn bằng tính chất bình phương không âm, chỉ ra dấu "$=$" khi $x=x_0$ và đối chiếu điều kiện $0<x<a$.
+Kết luận vị trí của $E$ (độ dài $AE$) và giá trị lớn nhất hoặc nhỏ nhất của đại lượng đề hỏi.
+
+##CY
+Đề thường cho hình vẽ nên phải nêu rõ các điểm $E$, $F$, $G$, $H$ thuộc cạnh nào và vì sao bốn tam giác vuông bằng nhau trước khi tính.
+Chu vi $EFGH$ bằng $4EF$ nên phải chặn $EF^2$ rồi lấy căn bậc hai; không so sánh chu vi với $EF^2$.
+Diện tích bên trong nhỏ nhất khi bốn tam giác ở góc lớn nhất, nên đổi qua lại hai đại lượng này một cách đúng dấu.
+
+@vi_du:
+##VD
+Bác Bình có mảnh vườn hình vuông $ABCD$ có cạnh bằng $10\ \text{m}$. Ở bốn góc vườn, bác Bình muốn trồng hoa thành các hình tam giác vuông bằng nhau $AEH$, $BFE$, $CGF$, $DHG$, trong đó $E$, $F$, $G$, $H$ lần lượt thuộc các cạnh $AB$, $BC$, $CD$, $DA$. Hãy tính khoảng cách từ góc vườn $A$ đến vị trí $E$ sao cho tứ giác $EFGH$ có chu vi nhỏ nhất.
+
+Bài giải:
+Đặt $AE=x$ (m), điều kiện $0<x<10$.
+Vì $E$ thuộc cạnh $AB$ nên $BE=AB-AE=10-x$ (m).
+Các tam giác vuông $AEH$, $BFE$, $CGF$, $DHG$ bằng nhau nên $BF=AE=x$ (m) (hai cạnh tương ứng).
+Các cạnh huyền tương ứng bằng nhau nên $EH=FE=GF=HG$, do đó chu vi $EFGH$ bằng $4EF$.
+Xét $\triangle BEF$ vuông tại $B$ có $EF^2=BE^2+BF^2$ (định lí Pythagore).
+$EF^2=(10-x)^2+x^2$
+$EF^2=2x^2-20x+100$
+$EF^2=2(x-5)^2+50$
+Vì $(x-5)^2\ge0$ nên $EF^2\ge50$, suy ra $EF\ge5\sqrt2$ (m).
+Dấu "$=$" xảy ra khi $x-5=0$, tức là $x=5$ (thoả mãn $0<x<10$).
+Chu vi tứ giác $EFGH$ là $4EF\ge4\cdot5\sqrt2=20\sqrt2$ (m).
+Vậy chu vi $EFGH$ nhỏ nhất bằng $20\sqrt2\ \text{m}$ khi $AE=5\ \text{m}$, tức là $E$ là trung điểm của $AB$.
+
+##VD
+Một mảnh vườn hình vuông $ABCD$ có cạnh bằng $8\ \text{m}$. Lấy các điểm $E$, $F$, $G$, $H$ lần lượt thuộc các cạnh $AB$, $BC$, $CD$, $DA$ sao cho $AE=BF=CG=DH$. Bốn tam giác vuông $AEH$, $BFE$, $CGF$, $DHG$ ở bốn góc dùng để trồng hoa với chi phí $100$ nghìn đồng mỗi mét vuông, phần còn lại $EFGH$ lát gạch với chi phí $300$ nghìn đồng mỗi mét vuông. Tìm độ dài $AE$ để tổng chi phí là nhỏ nhất và tính chi phí nhỏ nhất đó.
+
+Bài giải:
+Đặt $AE=x$ (m), điều kiện $0<x<8$; khi đó $BF=CG=DH=x$ (m).
+Suy ra $BE=CF=DG=AH=8-x$ (m).
+Bốn tam giác vuông $AEH$, $BFE$, $CGF$, $DHG$ ở bốn góc đều có hai cạnh góc vuông là $x$ và $8-x$.
+Diện tích bốn tam giác trồng hoa là $4\cdot\dfrac12x(8-x)=16x-2x^2$ ($\text{m}^2$).
+Diện tích phần lát gạch là $64-(16x-2x^2)=2x^2-16x+64$ ($\text{m}^2$).
+Tổng chi phí là $T=100(16x-2x^2)+300(2x^2-16x+64)$ (nghìn đồng).
+$T=1600x-200x^2+600x^2-4800x+19\,200$
+$T=400x^2-3200x+19\,200$
+$T=400(x^2-8x+16)-6400+19\,200$
+$T=400(x-4)^2+12\,800$
+Vì $(x-4)^2\ge0$ nên $T\ge12\,800$.
+Dấu "$=$" xảy ra khi $x=4$ (thoả mãn $0<x<8$).
+Vậy khi $AE=4$ m, tức là $E$ là trung điểm của $AB$, thì tổng chi phí nhỏ nhất, bằng $12\,800$ nghìn đồng, tức là $12{,}8$ triệu đồng.
+
+## GHI CHÚ CHO CEO
+
+**Bảng nguồn của từng ví dụ**
+
+| Dạng | Ví dụ 1 | Ví dụ 2 |
+|---|---|---|
+| NDB01338 | đề thi B057-05 | đề thi B057-12 |
+| NDB01635 | kho T109000000355 | đề thi B056-08 |
+| NDB01203 | đề thi B056-02 | kho T109000000234 |
+| NDB01204 | kho T109090102002 | tự đặt |
+| NDB01205 | kho T109000000513 | kho T109000000606 |
+| NDB01207 | tự đặt | đề thi B056-15 |
+| NDB01208 | tự đặt | đề thi B057-02 |
+| NDB01209 | tự đặt | đề thi B055-02 |
+| NDB01210 | đề thi B056-13 | đề thi B055-04 |
+| NDB01211 | tự đặt | tự đặt |
+| NDB01212 | tự đặt | đề thi B056-01 |
+| NDB01630 | đề thi B057-16 | tự đặt |
+
+Tổng 24 ví dụ: đề thi 11 · kho 5 · sách 0 · tự đặt 8 (NDB01204 VD2, NDB01207 VD1, NDB01208 VD1, NDB01209 VD1, NDB01211 VD1 và VD2, NDB01212 VD1, NDB01630 VD2). Mọi ví dụ giữ số liệu của nguồn (đề thi / kho) và đã giải lại; các ví dụ tự đặt có số liệu mới.
+
+**CẦN HÌNH** (đề gốc có hình; đề trong tệp đã viết tự đủ bằng lời, hình chỉ để minh hoạ)
+- NDB01208 VD2 (B057-02): hình khu đất có hàng rào ngăn.
+- NDB01209 VD1: sơ đồ khu đất sát kênh có hàng rào ngăn giữa.
+- NDB01210 VD1 (B056-13): hình hộp chữ nhật đáy vuông.
+- NDB01211 VD1 và VD2: hình tấm bìa cắt bốn góc và hộp sau khi gấp.
+- NDB01212 VD1 và VD2: hộp kỹ thuật trong góc tường và tấm vách $MN$ (VD2 = đề thi B056-01, có hình gốc; VD1 tự đặt cần vẽ mới).
+- NDB01630 VD1 (B057-16) và VD2: hình vuông $ABCD$ với $E$, $F$, $G$, $H$ trên bốn cạnh.
+
+**Mô tả dạng trái luật Khối 9 / điểm cần trưởng khối quyết**
+- NDB01209: mô tả ghi "dùng Cauchy 2 số" mâu thuẫn mục Đại (a) và quy ước cực trị bài thực tế ở spec; đã làm theo spec (hoàn thành bình phương / xét hiệu đưa về $\dfrac{a(x-x_0)^2}{x}$, không viết thẳng Cô-si); khung ##CY chỉ nhắc học sinh không dùng thẳng Cô-si (không nhắc tới mô tả dạng). Đề thi B055-02 cũng có hướng dẫn chấm dùng Cô-si.
+- NDB01203: spec (mục việc chờ Thùy / trưởng khối) đã đề xuất đổi tên "doanh thu / lợi nhuận" và thêm quy ước nghiệm không nguyên; tôi chưa tự đổi tên. Ví dụ đều có nghiệm nguyên; ##CY chỉ nhắc xem số lần giảm có buộc nguyên hay không. Đề thi B057-07 (tour, $x=6$ hoặc $6{,}25$, đang treo "Chưa chắc") cố ý KHÔNG dùng làm ví dụ vì phụ thuộc chính quy ước đó.
+- NDB01204 và NDB01207: hai dạng gần như cùng mô hình biến nguyên (lợi nhuận / giá trị mỗi đơn vị). Phân biệt trong lý thuyết: 01204 dùng phân tích thành tích hai nhân tử và xét hai trường hợp; 01207 dùng hoàn thành bình phương với $(2x-2k-1)^2\ge1$. Ví dụ tách theo mô tả: 01204 chỉ lợi nhuận (xe buýt, taxi), 01207 là sản lượng / số trứng (vườn cam, trại gà). Lưu ý: mô tả NDB01207 cũng liệt kê "lợi nhuận" trong các loại giá trị mỗi đơn vị nên hai mô tả chồng nhau.
+- NDB01635: nhóm thuộc chuyên đề "phương trình và bất phương trình bậc nhất một ẩn"; ví dụ 2 là bất phương trình ("ít nhất"). Mô tả có dòng "không gồm bài vay tiền (dạng 4.2)": trên bản đồ, bài vay tiền là dạng anh em NDB00735 cùng nhóm NNB01406; hai ví dụ đều là gửi tiết kiệm tìm tiền gốc, không lạc sang NDB00735 (vay) hay NDB00734 (tìm lãi suất).
+- NDB01205: mô tả ghi "dùng chung cho cả hệ thống" cho tiền giám sát; đã theo đúng điều này trong lý thuyết.
+- NDB01211: đề thi B056-16 (hình chóp tứ giác đều, dùng 5 số) trong hồ sơ dạng này không đúng mô tả "cắt góc tấm hình vuông thành hộp không nắp" nên không dùng; đề B055-05 (tấm nhôm $12$ cm), kho T109090304001 và đề B056-09 (NDB01205, $8000$ bóng tennis) TRÙNG nguyên số liệu với ví dụ đã có trong lý thuyết nhóm ⇒ không dùng, thay bằng số liệu khác (NDB01211 tự đặt hai ví dụ; NDB01205 dùng hai câu kho khác số liệu). Tương tự kho T109090302001 (NDB01209) và T109090102001 (NDB01204/01207) trùng ví dụ nhóm nên bỏ.
+- NDB01630: hồ sơ xếp đề thi B056-05 (hình vuông, tam giác $CMN$ diện tích cố định) vào dạng này nhưng nó không phải "hình vuông nội tiếp hình vuông" (bốn đỉnh trên bốn cạnh); không dùng. Ví dụ 2 tự đặt (bài chi phí) thuộc đúng mô hình mô tả.
+- NDB01212: các bài đều dùng đồng dạng (g.g) và Pythagore trong bài cực trị ⇒ `kho=dai` theo spec ("NDB01630, NDB01210, NDB01211…" ghi cho các dạng này; NDB01212 cùng nhóm hình học thực tế nên làm giống).
+- Ghi nhận lại luật: mọi bài cực trị đều giải bằng hoàn thành bình phương / xét hiệu / $(u+v)^2=(u-v)^2+4uv$; không Cô-si; không đạo hàm. Hằng đẳng thức $x^3-3m^2x+2m^3=(x-m)^2(x+2m)$ (NDB01210) và $\dfrac{4k^3}{27}-x(k-x)^2=\left(x-\dfrac k3\right)^2\left(\dfrac{4k}{3}-x\right)$ (NDB01211) tự kiểm bằng máy, không viện dẫn định lí ngoài chương trình.
+- Chưa kiểm được: hiển thị thực tế trên app (chỉ có máy kiểm khuôn KaTeX); chưa có hình đi kèm (xem CẦN HÌNH).
