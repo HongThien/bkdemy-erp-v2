@@ -1,0 +1,7353 @@
+{
+ "ngay": "2026-11-30",
+ "ban_do": "NCD00273 · NCD00286 · NCD00287 · NDB01349",
+ "doi": [
+  {
+   "tep": "B019/B019-01.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB04027",
+   "chac": "cao",
+   "ly_do": "gieo một xúc xắc, phân loại biến cố chắc chắn"
+  },
+  {
+   "tep": "B019/B019-01.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB04030",
+   "chac": "cao",
+   "ly_do": "không số nào chia hết cho 9 nên biến cố không thể, xác suất bằng 0 — đúng ví dụ nêu trong mô tả dạng (điều phối sửa sau kiểm mẫu)",
+   "sua_tay": true
+  },
+  {
+   "tep": "B019/B019-01.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB04024",
+   "chac": "cao",
+   "ly_do": "rút một bút màu, đếm số kết quả có thể xảy ra"
+  },
+  {
+   "tep": "B019/B019-01.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03984",
+   "chac": "cao",
+   "ly_do": "chọn biểu thức là đa thức một biến"
+  },
+  {
+   "tep": "B019/B019-01.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm của đa thức bậc nhất"
+  },
+  {
+   "tep": "B019/B019-01.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "thu gọn rồi tìm bậc của đa thức"
+  },
+  {
+   "tep": "B019/B019-01.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "rút một thẻ đánh số, xác suất theo tính chất số học"
+  },
+  {
+   "tep": "B019/B019-01.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "vua",
+   "ly_do": "ý a thu gọn sắp xếp, ý b bậc hệ số, ý c nghiệm bậc nhất; trọng tâm rải nhiều dạng"
+  },
+  {
+   "tep": "B019/B019-01.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB04014",
+   "chac": "cao",
+   "ly_do": "từ quan hệ hệ số suy ra hai giá trị bằng nhau nên tích không âm"
+  },
+  {
+   "tep": "B019/B019-02.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "vua",
+   "ly_do": "chọn biểu thức biểu thị chu vi, toàn số cụ thể nên không hẳn biểu thức đại số"
+  },
+  {
+   "tep": "B019/B019-02.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "dịch lời mô tả tổng của x và y sang biểu thức"
+  },
+  {
+   "tep": "B019/B019-02.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03977",
+   "chac": "cao",
+   "ly_do": "chọn biểu thức số trong các biểu thức"
+  },
+  {
+   "tep": "B019/B019-02.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03984",
+   "chac": "cao",
+   "ly_do": "chọn đa thức một biến, loại biến ở mẫu và hai biến"
+  },
+  {
+   "tep": "B019/B019-02.soan.md",
+   "cau": "Bài 1a",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "gieo một xúc xắc, số chấm là số lẻ, tính xác suất"
+  },
+  {
+   "tep": "B019/B019-02.soan.md",
+   "cau": "Bài 1b",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "gieo một xúc xắc, số chấm là hợp số, tính xác suất"
+  },
+  {
+   "tep": "B019/B019-02.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "rải thu gọn sắp xếp, trừ đa thức, bậc hệ số, chứng minh nghiệm; ý trừ đa thức làm trọng tâm"
+  },
+  {
+   "tep": "B019/B019-03.soan.md",
+   "cau": "Bài 1.1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng nhân chéo"
+  },
+  {
+   "tep": "B019/B019-03.soan.md",
+   "cau": "Bài 1.1b",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân đa thức, hạng tử bậc hai triệt tiêu, còn tìm x bậc nhất"
+  },
+  {
+   "tep": "B019/B019-03.soan.md",
+   "cau": "Bài 1.2",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "cho dãy tỉ số ba ẩn và hệ thức tổng hiệu, dùng tính chất dãy tỉ số"
+  },
+  {
+   "tep": "B019/B019-03.soan.md",
+   "cau": "Bài 2.1",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "cao",
+   "ly_do": "tính tổng và hiệu hai đa thức một biến"
+  },
+  {
+   "tep": "B019/B019-03.soan.md",
+   "cau": "Bài 2.2",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "đặt tính chia đa thức cho đa thức"
+  },
+  {
+   "tep": "B019/B019-03.soan.md",
+   "cau": "Bài 2.3",
+   "tu": "—",
+   "sang": "NDB03992",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc hai dạng hiệu hai bình phương, hai nghiệm đối nhau"
+  },
+  {
+   "tep": "B019/B019-03.soan.md",
+   "cau": "Bài 2.4",
+   "tu": "—",
+   "sang": "NDB04014",
+   "chac": "cao",
+   "ly_do": "điều kiện hệ số cho hai giá trị bằng nhau nên tích không âm"
+  },
+  {
+   "tep": "B019/B019-03.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số cây tỉ lệ thuận với số học sinh, lời văn"
+  },
+  {
+   "tep": "B019/B019-03.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB04033",
+   "chac": "cao",
+   "ly_do": "lấy một viên bi theo màu trong hộp, số lượng chia tổng"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức chu vi hình chữ nhật có cạnh là chữ"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm của đa thức bậc nhất"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03986",
+   "chac": "cao",
+   "ly_do": "chọn cách sắp xếp đa thức theo luỹ thừa tăng"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03981",
+   "chac": "vua",
+   "ly_do": "đếm đơn thức, đáp án in đếm cả đơn thức hai biến nên mâu thuẫn chương trình"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB04029",
+   "chac": "cao",
+   "ly_do": "rút mỗi hộp một thẻ, tìm biến cố chắc chắn"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB04028",
+   "chac": "cao",
+   "ly_do": "phân loại biến cố thời tiết ngày mai"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Câu 14",
+   "tu": "—",
+   "sang": "NDB04027",
+   "chac": "cao",
+   "ly_do": "chọn một số trong tập, điền loại biến cố không thể hay chắc chắn"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "vua",
+   "ly_do": "ý a thu gọn sắp xếp, ý b kiểm tra số có là nghiệm; hai dạng khác nhau"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Bài 2a",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "cao",
+   "ly_do": "trừ hai đa thức, bỏ ngoặc đổi dấu"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Bài 2b",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Bài 2c",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "đặt tính chia đa thức cho đa thức"
+  },
+  {
+   "tep": "B019/B019-04.soan.md",
+   "cau": "Bài 4",
+   "tu": "—",
+   "sang": "NDB03749",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số bốn biến, dùng tổng các biến xét hai trường hợp để chứng minh giá trị biểu thức; không khớp hẳn dạng nào"
+  },
+  {
+   "tep": "B019/B019-05.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "vua",
+   "ly_do": "chọn biểu thức biểu thị chu vi, toàn số cụ thể nên không hẳn biểu thức đại số"
+  },
+  {
+   "tep": "B019/B019-05.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "dịch lời mô tả tổng của x và y sang biểu thức"
+  },
+  {
+   "tep": "B019/B019-05.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03977",
+   "chac": "cao",
+   "ly_do": "chọn biểu thức số trong các biểu thức"
+  },
+  {
+   "tep": "B019/B019-05.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03984",
+   "chac": "cao",
+   "ly_do": "chọn đa thức một biến, loại biến ở mẫu và hai biến"
+  },
+  {
+   "tep": "B019/B019-05.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "gieo một xúc xắc, số lẻ và hợp số, tính xác suất"
+  },
+  {
+   "tep": "B019/B019-05.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "rải sắp xếp bậc hệ số, cộng trừ, chứng minh nghiệm; cộng trừ đa thức làm trọng tâm"
+  },
+  {
+   "tep": "B019/B019-06.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "gieo một xúc xắc, số chấm nhỏ hơn 4, tính xác suất"
+  },
+  {
+   "tep": "B019/B019-06.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "thu gọn rồi tìm bậc đa thức"
+  },
+  {
+   "tep": "B019/B019-06.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03977",
+   "chac": "cao",
+   "ly_do": "chọn biểu thức số trong các biểu thức"
+  },
+  {
+   "tep": "B019/B019-06.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "trừ hai đơn thức đồng dạng, trừ hệ số giữ phần biến"
+  },
+  {
+   "tep": "B019/B019-06.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm của đa thức bậc nhất"
+  },
+  {
+   "tep": "B019/B019-06.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức số tiền mua x kg cam"
+  },
+  {
+   "tep": "B019/B019-06.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "rút thẻ đánh số 1 đến 52, đếm theo tính chất số học"
+  },
+  {
+   "tep": "B019/B019-06.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "vua",
+   "ly_do": "ý a thu gọn sắp xếp, ý b bậc hệ số cao nhất hệ số tự do; trọng tâm chưa rõ"
+  },
+  {
+   "tep": "B019/B019-06.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "cộng, trừ hai đa thức rồi tìm nghiệm bậc nhất; trọng tâm là cộng trừ"
+  },
+  {
+   "tep": "B019/B019-06.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: phương trình nghiệm nguyên hai ẩn, phân tích thành tích"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03981",
+   "chac": "vua",
+   "ly_do": "đếm đơn thức, có đơn thức hai biến nên không khớp hẳn khái niệm một biến"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03983",
+   "chac": "cao",
+   "ly_do": "nhân hai đơn thức một biến"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số tự do kể cả dấu âm"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB04039",
+   "chac": "cao",
+   "ly_do": "gieo 10 lần, mặt 4 chấm 3 lần, xác suất thực nghiệm"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "cao",
+   "ly_do": "thay từng số trong tập vào đa thức xem có bằng 0"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay giá trị hai biến vào biểu thức rồi tính"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức tổng quãng đường theo vận tốc và thời gian"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "gieo một xúc xắc, ước của 5 và số chẵn, tính xác suất"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số thợ và số ngày xây tường tỉ lệ nghịch"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "ý a sắp xếp đa thức, ý b cộng và trừ đa thức; trọng tâm là cộng trừ"
+  },
+  {
+   "tep": "B019/B019-07.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03748",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số dạng hiệu tích chéo, nhân để tử triệt tiêu ra giá trị chung bằng 0"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "nêu hệ số của đơn thức"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "thu gọn rồi tìm bậc đa thức"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "cao",
+   "ly_do": "thay x=1 vào các đa thức tìm đa thức không nhận làm nghiệm"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "xác định hệ số cao nhất và hệ số tự do"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB04027",
+   "chac": "cao",
+   "ly_do": "chọn một số trong tập, tìm biến cố không thể"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB03997",
+   "chac": "vua",
+   "ly_do": "ý a bậc hệ số, ý b nghiệm bậc nhất, ý c tìm đa thức chưa biết trong đẳng thức cộng"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Bài 2a",
+   "tu": "—",
+   "sang": "NDB04004",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đơn thức từng hạng tử"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Bài 2b",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức và hai đa thức rồi thu gọn"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Bài 3.1",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số sách tỉ lệ với 3;4;5 theo tổng, lời văn tỉ lệ thuận"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Bài 3.2",
+   "tu": "—",
+   "sang": "NDB04033",
+   "chac": "cao",
+   "ly_do": "chọn một quả bóng theo màu trong hộp, số lượng chia tổng"
+  },
+  {
+   "tep": "B019/B019-08.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB04014",
+   "chac": "cao",
+   "ly_do": "điều kiện hệ số cho hai giá trị bằng nhau nên tích không âm"
+  },
+  {
+   "tep": "B019/B019-09.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "rút thẻ đánh số 1 đến 10, số chẵn, tính xác suất"
+  },
+  {
+   "tep": "B019/B019-09.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "gieo một xúc xắc, số chấm lớn hơn 4, tính xác suất"
+  },
+  {
+   "tep": "B019/B019-09.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức số tiền mua x kg cam"
+  },
+  {
+   "tep": "B019/B019-09.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số tự do của đa thức"
+  },
+  {
+   "tep": "B019/B019-09.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "cộng hai đơn thức đồng dạng"
+  },
+  {
+   "tep": "B019/B019-09.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "thu gọn rồi tìm bậc đa thức"
+  },
+  {
+   "tep": "B019/B019-09.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB03980",
+   "chac": "cao",
+   "ly_do": "ý a lập biểu thức tiền, ý b thay số so sánh số tiền mang theo"
+  },
+  {
+   "tep": "B019/B019-09.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "vua",
+   "ly_do": "ý a thu gọn sắp xếp, ý b bậc và hệ số tự do; trọng tâm chưa rõ"
+  },
+  {
+   "tep": "B019/B019-09.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "cộng, trừ hai đa thức rồi tìm nghiệm bậc nhất; trọng tâm là cộng trừ"
+  },
+  {
+   "tep": "B019/B019-09.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB04014",
+   "chac": "cao",
+   "ly_do": "điều kiện hệ số cho hai giá trị bằng nhau nên tích không âm"
+  },
+  {
+   "tep": "B019/B019-10.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "từ tỉ lệ thức suy ra đẳng thức tích chéo đúng, gần dạng lập đẳng thức tỉ lệ thức"
+  },
+  {
+   "tep": "B019/B019-10.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: viết dãy tỉ số từ ba số tỉ lệ với ba số cho trước"
+  },
+  {
+   "tep": "B019/B019-10.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức tổng quãng đường theo vận tốc và thời gian"
+  },
+  {
+   "tep": "B019/B019-10.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB04004",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đơn thức từng hạng tử"
+  },
+  {
+   "tep": "B019/B019-10.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "thu gọn rồi tìm bậc đa thức"
+  },
+  {
+   "tep": "B019/B019-10.soan.md",
+   "cau": "Bài 1.1",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn kèm biểu thức tổng hiệu, dùng tính chất dãy tỉ số"
+  },
+  {
+   "tep": "B019/B019-10.soan.md",
+   "cau": "Bài 1.2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng khối lượng việc, số xe và số ngày tỉ lệ nghịch, lời văn"
+  },
+  {
+   "tep": "B019/B019-10.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, trừ, nhân đa thức, nghiệm; ý nhân đa thức đứng sau"
+  },
+  {
+   "tep": "B019/B019-10.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB04012",
+   "chac": "cao",
+   "ly_do": "tìm hệ số khi biết giá trị tại một điểm và số dư khi chia"
+  },
+  {
+   "tep": "B019/B019-11.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "vua",
+   "ly_do": "trộn thu gọn có nhân, trừ đa thức, nhân, vô nghiệm, chia; ý chia đứng sau"
+  },
+  {
+   "tep": "B019/B019-11.soan.md",
+   "cau": "Câu 2.1",
+   "tu": "—",
+   "sang": "NDB04012",
+   "chac": "cao",
+   "ly_do": "tìm tham số để phép chia có số dư cho trước"
+  },
+  {
+   "tep": "B019/B019-11.soan.md",
+   "cau": "Câu 2.2",
+   "tu": "—",
+   "sang": "NDB04035",
+   "chac": "cao",
+   "ly_do": "viết số tự nhiên không vượt quá 2025, đếm bội chung"
+  },
+  {
+   "tep": "B019/B019-11.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03749",
+   "chac": "vua",
+   "ly_do": "biến đổi điều kiện ra hai số đối nhau rồi tính biểu thức; gần dạng biến đổi đặc biệt"
+  },
+  {
+   "tep": "B019/B019-12.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB04033",
+   "chac": "cao",
+   "ly_do": "chọn một học sinh theo giới tính trong nhóm"
+  },
+  {
+   "tep": "B019/B019-12.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "thu gọn rồi tìm bậc đa thức"
+  },
+  {
+   "tep": "B019/B019-12.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB04006",
+   "chac": "cao",
+   "ly_do": "chia đa thức trước rồi thu gọn và tính giá trị"
+  },
+  {
+   "tep": "B019/B019-12.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "rút thẻ đánh số 1 đến 20, chia hết cho 3 và chứa chữ số 1"
+  },
+  {
+   "tep": "B019/B019-12.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03980",
+   "chac": "cao",
+   "ly_do": "ý a lập biểu thức số tiền, ý b thay số tính"
+  },
+  {
+   "tep": "B019/B019-12.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: bài toán thực tế đếm thẻ thuận lợi rồi tính giá phiếu và lãi"
+  },
+  {
+   "tep": "B019/B019-13.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB04026",
+   "chac": "cao",
+   "ly_do": "đếm số kết quả thuận lợi cho biến cố số lớn hơn 3"
+  },
+  {
+   "tep": "B019/B019-13.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "gieo một xúc xắc, ước của 9, tính xác suất"
+  },
+  {
+   "tep": "B019/B019-13.soan.md",
+   "cau": "Bài 1.1",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay giá trị hai biến vào biểu thức rồi tính"
+  },
+  {
+   "tep": "B019/B019-13.soan.md",
+   "cau": "Bài 1.2",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "vua",
+   "ly_do": "ý a thu gọn sắp xếp, ý b bậc hệ số cao nhất hệ số tự do; trọng tâm chưa rõ"
+  },
+  {
+   "tep": "B019/B019-13.soan.md",
+   "cau": "Bài 2a",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm của đa thức bậc nhất"
+  },
+  {
+   "tep": "B019/B019-13.soan.md",
+   "cau": "Bài 2b",
+   "tu": "—",
+   "sang": "NDB03992",
+   "chac": "cao",
+   "ly_do": "thu gọn còn 2x bình phương trừ 6, giải x bình phương bằng 3"
+  },
+  {
+   "tep": "B019/B019-13.soan.md",
+   "cau": "Bài 2c",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "đặt nhân tử chung, tích bằng 0"
+  },
+  {
+   "tep": "B019/B019-13.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB04007",
+   "chac": "cao",
+   "ly_do": "lập đa thức biểu thị tiền sách vở, thu gọn, thay số"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03981",
+   "chac": "cao",
+   "ly_do": "chọn đơn thức một biến trong các biểu thức"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "thu gọn rồi tìm bậc đa thức"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "xác định hệ số cao nhất của đa thức"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB04028",
+   "chac": "cao",
+   "ly_do": "chọn biến cố không thể trong tình huống đời sống, đáp án là ngày tháng"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "tung một đồng xu, xác suất mặt ngửa"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "rải tính giá trị, thu gọn, cộng và trừ đa thức; ý cộng trừ làm trọng tâm"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Bài 2.1a",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Bài 2.1b",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức rồi trừ và thu gọn"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Bài 2.2a",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân đa thức, hạng tử bậc hai triệt tiêu, tìm x bậc nhất"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Bài 2.2b",
+   "tu": "—",
+   "sang": "NDB04006",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đơn thức, nhân đa thức rồi tìm x"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số cây tỉ lệ với 10;12;15 theo tổng, lời văn tỉ lệ thuận"
+  },
+  {
+   "tep": "B019/B019-14.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03749",
+   "chac": "vua",
+   "ly_do": "tỉ số chứa tích các biến, biến đổi để tìm quan hệ a b c rồi dùng tổng"
+  },
+  {
+   "tep": "B019/B019-15.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay giá trị phân số của biến vào biểu thức rồi tính"
+  },
+  {
+   "tep": "B019/B019-15.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB04029",
+   "chac": "cao",
+   "ly_do": "gieo hai xúc xắc, tìm biến cố không thể theo tổng số chấm"
+  },
+  {
+   "tep": "B019/B019-15.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "đặt nhân tử chung x, tìm ba nghiệm"
+  },
+  {
+   "tep": "B019/B019-15.soan.md",
+   "cau": "Phần II Câu 1",
+   "tu": "—",
+   "sang": "NDB04003",
+   "chac": "cao",
+   "ly_do": "chia đơn thức cho đơn thức"
+  },
+  {
+   "tep": "B019/B019-15.soan.md",
+   "cau": "Phần II Câu 2",
+   "tu": "—",
+   "sang": "NDB03983",
+   "chac": "vua",
+   "ly_do": "luỹ thừa của đơn thức rồi nhân, nhưng đơn thức hai biến vượt lớp 7"
+  },
+  {
+   "tep": "B019/B019-15.soan.md",
+   "cau": "Phần II Câu 3",
+   "tu": "—",
+   "sang": "NDB04030",
+   "chac": "cao",
+   "ly_do": "lấy 4 bi trong đó chỉ 3 bi vàng nên biến cố chắc chắn, xác suất 1"
+  },
+  {
+   "tep": "B019/B019-15.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "rút thẻ đánh số 1 đến 10, số chẵn và nguyên tố"
+  },
+  {
+   "tep": "B019/B019-15.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03995",
+   "chac": "vua",
+   "ly_do": "rải bậc hệ số, thu gọn có nhân đơn thức, cộng hai đa thức"
+  },
+  {
+   "tep": "B019/B019-15.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB04021",
+   "chac": "cao",
+   "ly_do": "chia có dư, tìm số nguyên để giá trị đa thức chia hết cho giá trị đa thức kia"
+  },
+  {
+   "tep": "B019/B019-15.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB04017",
+   "chac": "cao",
+   "ly_do": "thay giá trị đặc biệt của x vào hệ thức để chứng minh có ít nhất 3 nghiệm"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "từ tỉ lệ thức suy ra tích chéo bằng nhau, chọn hệ thức đúng; gần dạng lập tỉ lệ thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB04028",
+   "chac": "cao",
+   "ly_do": "chọn biến cố chắc chắn trong các sự kiện đời sống (Mặt Trời mọc phía Đông)"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB04027",
+   "chac": "cao",
+   "ly_do": "gieo một đồng xu một lần, phân loại biến cố ngẫu nhiên"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 15",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay giá trị biến vào biểu thức rồi tính"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 16",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số tự do của đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 17",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "thu gọn đa thức có phép nhân rồi tìm bậc"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 18",
+   "tu": "—",
+   "sang": "NDB03983",
+   "chac": "cao",
+   "ly_do": "nhân hai đơn thức: nhân hệ số, cộng số mũ"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Câu 19",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "vua",
+   "ly_do": "tìm nghiệm đa thức dạng tích x(x+3) nhưng phương án đáp án lỗi, không có đáp án đủ"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 1 Bài 1",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng diện tích, số máy và số ngày tỉ lệ nghịch, tổng số máy cho trước"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 1 Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng ngôi nhà, số thợ và số ngày tỉ lệ nghịch, cho hiệu số thợ"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 1 Bài 3",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng quãng đường, vận tốc và thời gian tỉ lệ nghịch, cho hiệu vận tốc"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 1 Bài 4",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số cây tỉ lệ thuận với số học sinh, cho tổng"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 1 Bài 5",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số học sinh theo tỉ lệ 2;5;6 với điều kiện hiệu tổng"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 1 Bài 6",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia tổng số cây theo tỉ lệ 3;4;5"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 1 Bài 7",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "hình chữ nhật tỉ số hai cạnh và chu vi, lời văn dãy tỉ số; có thể xếp dạng cho tổng"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 1 Bài 8",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số sách theo tỉ lệ 6;4;5 với điều kiện tổng hiệu"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 1 Bài 9",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng khối lượng, số người và thời gian tỉ lệ nghịch, cho hiệu số người"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 1 Bài 10",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng số sản phẩm, số người và thời gian tỉ lệ nghịch, cho tổng"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 1",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "cao",
+   "ly_do": "cộng rồi trừ hai đa thức một biến"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 2",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "cao",
+   "ly_do": "cộng và trừ hai đa thức có thêm hằng số"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "rải thu gọn sắp xếp, cộng, trừ đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 4",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "thu gọn sắp xếp rồi trừ hai đa thức; ý c trùng ý b"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 5",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "nhiều ý thu gọn, cộng trừ, hệ số, giá trị, nghiệm; ý nghiệm đề lỗi"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 6a",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 6b",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 6c",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 6d",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 6e",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 6f",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 7a",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân phân phối rồi thu gọn biểu thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 7b",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân phân phối rồi thu gọn biểu thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 7c",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân phân phối rồi thu gọn biểu thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 7d",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân phân phối rồi thu gọn biểu thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 7e",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân phân phối rồi thu gọn biểu thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 7f",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân phân phối rồi thu gọn biểu thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 7g",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân phân phối rồi thu gọn biểu thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 7h",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân phân phối rồi thu gọn biểu thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 8a",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 8b",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 8c",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 8d",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 8e",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 8f",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 8g",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 8h",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 8i",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân đa thức bậc nhất với đa thức bậc hai"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 9a",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân ra, x^2 triệt tiêu, tìm x bậc nhất"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 9b",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân ra, hạng tử bậc cao triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 9c",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân ra, x^3 triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 9d",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân hai vế, x^2 triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 9e",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "vua",
+   "ly_do": "nhân hai vế nhưng còn phương trình bậc hai đưa về tích, ngoài mẫu bậc nhất"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 9f",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân đa thức, x^2 triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 9g",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân đa thức, x^2 triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 9h",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức, x^2 triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 9i",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân hai vế, 3x^2 triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 9j",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân đa thức hai vế, x^3 triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 10a",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "đặt tính chia đa thức cho đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 10b",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "thu gọn đa thức bị chia rồi chia đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 10c",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "đặt tính chia đa thức cho đa thức"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 10d",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "sắp xếp rồi chia đa thức cho đa thức bậc hai"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 2 Bài 10e",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "đặt tính chia đa thức cho đa thức bậc hai"
+  },
+  {
+   "tep": "B022/B022-07.soan.md",
+   "cau": "Dạng 3 Bài 1",
+   "tu": "—",
+   "sang": "NDB04029",
+   "chac": "cao",
+   "ly_do": "tung đồng xu ba lần, phân loại biến cố"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, cộng trừ, giá trị, nhân đa thức"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, bậc hệ số, giá trị, nghiệm; ý nghiệm đứng cuối"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, cộng trừ, tìm đa thức, tìm x, phép chia lấy dư"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 4",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "vua",
+   "ly_do": "chia đa thức tìm D(x), rồi bậc hệ số, giá trị, biểu thức"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, hệ số, tìm đa thức, dư phép chia, nghiệm"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 6a",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức rồi thu gọn"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 6b",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức rồi thu gọn"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 6c",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "bỏ ngoặc bằng phép nhân rồi thu gọn"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 6d",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức, nhân đa thức rồi trừ và thu gọn"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 7a",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đa thức bậc nhất"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 7b",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đa thức bậc hai"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 7c",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức có dư, thêm 0x^2"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 7d",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức khuyết hạng tử"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 8",
+   "tu": "—",
+   "sang": "NDB04012",
+   "chac": "cao",
+   "ly_do": "tìm hệ số để P(x) chia hết cho Q(x)"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 9",
+   "tu": "—",
+   "sang": "NDB04012",
+   "chac": "cao",
+   "ly_do": "tìm hệ số để chia hết và chia có dư cho trước"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 10",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia 120 cây theo tỉ lệ 7;8;9"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 11",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "số học sinh tỉ lệ 21;20;22, cho hiệu hai lớp"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 12",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "chiều dài rộng tỉ lệ 8 và 5, cho diện tích nên đặt k; gần dạng cho tích"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 13",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số bộ quần áo tỉ lệ thuận với số công nhân"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 14",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số thợ và số ngày tỉ lệ nghịch, tính ngày khi đổi số thợ"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 15",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng công việc, số học sinh và giờ tỉ lệ nghịch, cho tổng"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 16",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "ba chặng bằng nhau, vận tốc và thời gian tỉ lệ nghịch, cho tổng thời gian"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 17",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "diện tích bằng nhau, số máy và số ngày tỉ lệ nghịch, cho hiệu"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 40",
+   "tu": "—",
+   "sang": "NDB04019",
+   "chac": "cao",
+   "ly_do": "f(-1), f(0), f(1) chia hết cho 3, suy ra f(x) chia hết với x nguyên"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 41",
+   "tu": "—",
+   "sang": "NDB04019",
+   "chac": "vua",
+   "ly_do": "f(-1), f(0), f(1) nguyên suy ra giá trị nguyên; hệ số có thể hữu tỉ"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 42",
+   "tu": "—",
+   "sang": "NDB04017",
+   "chac": "cao",
+   "ly_do": "thay x=0, x=-2 vào hệ thức để chứng minh có ít nhất hai nghiệm"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 43",
+   "tu": "—",
+   "sang": "NDB04015",
+   "chac": "cao",
+   "ly_do": "hệ số tự do là f(0), tổng hệ số bậc chẵn qua f(1), f(-1)"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 44",
+   "tu": "—",
+   "sang": "NDB04010",
+   "chac": "vua",
+   "ly_do": "hai ý độc lập: giá trị tại điểm và nghiệm cho trước; ý b dạng nghiệm đứng sau"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 45",
+   "tu": "—",
+   "sang": "NDB04009",
+   "chac": "cao",
+   "ly_do": "biết f(-1), f(0), f(1) tìm hệ số rồi tính f(2026)"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 46",
+   "tu": "—",
+   "sang": "NDB04011",
+   "chac": "cao",
+   "ly_do": "tìm hệ số để hai đa thức bằng nhau"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 47",
+   "tu": "—",
+   "sang": "NDB04018",
+   "chac": "cao",
+   "ly_do": "xác định đa thức từ hệ thức 4P(x)-P(2x-1) cho trước"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 48",
+   "tu": "—",
+   "sang": "NDB04019",
+   "chac": "vua",
+   "ly_do": "đa thức hệ số nguyên, giá trị tại 1..2023 chia hết, chứng minh chia hết mọi x nguyên"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 49",
+   "tu": "—",
+   "sang": "NDB04020",
+   "chac": "cao",
+   "ly_do": "đa thức hệ số nguyên, P(0)=P(1)=2, chứng minh P(7) không chính phương"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Bài 50",
+   "tu": "—",
+   "sang": "NDB04014",
+   "chac": "cao",
+   "ly_do": "từ quan hệ hệ số chứng minh tích hai giá trị không dương"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 1 Bài 1",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, bậc, cộng trừ, nghiệm, chia đa thức; ý chia đứng cuối"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 1 Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "vua",
+   "ly_do": "số học sinh sau thêm bớt tỉ lệ nghịch với 4;3;2, cho tổng"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 1 Bài 5",
+   "tu": "—",
+   "sang": "NDB04020",
+   "chac": "cao",
+   "ly_do": "hệ số nguyên, F(7)-F(3) chia hết cho 4, chứng minh không đồng thời"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 2 Bài 1",
+   "tu": "—",
+   "sang": "NDB04016",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, cộng trừ, nghiệm, chứng minh luôn dương; ý cuối là dạng chọn"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 2 Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "ba đoạn bằng nhau, vận tốc và thời gian tỉ lệ nghịch, cho hiệu thời gian"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 2 Bài 5",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: tìm giá trị nhỏ nhất của biểu thức phân thức"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 3 Bài 1",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, cộng trừ, nghiệm, chứng tỏ không là nghiệm, phép chia"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 3 Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng công trình, số thợ và số ngày tỉ lệ nghịch, cho hiệu số thợ"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 3 Bài 5",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số đối xứng nhiều biến, cộng thêm 1 để suy ra quan hệ các biến"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 4 Bài 1",
+   "tu": "—",
+   "sang": "NDB04012",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, nghiệm, vô nghiệm, giá trị, tìm hệ số để chia hết; ý chia đứng cuối; ý f đề lỗi"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 4 Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng kích thước dự án, số người và số ngày tỉ lệ nghịch, cho hiệu"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 4 Bài 5",
+   "tu": "—",
+   "sang": "NDB04018",
+   "chac": "cao",
+   "ly_do": "xác định đa thức bậc hai từ hệ thức f(x)-f(x-1)=x"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 5 Câu 1",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, hệ số, giá trị, chia hết, tìm đa thức, nghiệm; ý chia đứng sau nghiệm"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 5 Câu 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng diện tích, số máy và số ngày tỉ lệ nghịch, cho hiệu số máy"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 5 Câu 5",
+   "tu": "—",
+   "sang": "NDB04012",
+   "chac": "cao",
+   "ly_do": "tìm hệ số để đa thức chia hết cho đa thức bậc hai"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 6 Câu 1",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "vua",
+   "ly_do": "rải thu gọn, hệ số, tìm đa thức, dư phép chia, nghiệm"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 6 Câu 2",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "bốn số tỉ lệ qua quan hệ gấp lần, cho tổng; đưa về dãy tỉ số"
+  },
+  {
+   "tep": "B023/B023-02.soan.md",
+   "cau": "Đề 6 Câu 5",
+   "tu": "—",
+   "sang": "NDB04010",
+   "chac": "vua",
+   "ly_do": "biết x=1 là nghiệm tìm tham số rồi tìm nghiệm; đề có thể in sai hệ số"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "nhiều ý rải thu gọn, trừ, nhân, tính giá trị; ý trọng tâm là thu gọn sắp xếp"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn, bậc hệ số, tính giá trị, tìm nghiệm; ý trọng tâm thu gọn"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn rồi chuỗi ý trừ, tìm x, chia lấy dư; trộn nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 4",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "vua",
+   "ly_do": "tìm D bằng phép chia đa thức, rồi bậc, giá trị, biểu thức; trọng tâm chia"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn, hệ số, tìm Q, chia dư, nghiệm; trộn nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 6a",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "phá ngoặc nhân đơn thức với đa thức rồi thu gọn"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 6b",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức rồi gộp hạng tử đồng dạng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 6c",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân nhiều tích rồi thu gọn biểu thức"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 6d",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức và nhân hai nhị thức rồi thu gọn"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 7a",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "đặt tính chia đa thức cho đa thức"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 7b",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "đặt tính chia đa thức cho đa thức bậc hai"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 7c",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức có dư, thiếu hạng tử"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 7d",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho tam thức, thêm hạng tử 0"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 8",
+   "tu": "—",
+   "sang": "NDB04012",
+   "chac": "cao",
+   "ly_do": "tìm hệ số a để đa thức chia hết cho x-2"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 9",
+   "tu": "—",
+   "sang": "NDB04012",
+   "chac": "cao",
+   "ly_do": "tìm a, b để chia hết cho x-2 và chia x+1 dư -9"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 10",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia 120 cây theo tỉ lệ 7; 8; 9, lời văn tỉ lệ thuận"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 11",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "số học sinh ba lớp tỉ lệ 21; 20; 22, cho hiệu, lời văn"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 12",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "cạnh tỉ lệ 8 và 5, cho diện tích (tích); có thể xếp dãy tỉ số cho tích"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 13",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "số bộ quần áo tỉ lệ thuận với số công nhân, chia 720"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 14",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số thợ và số ngày tỉ lệ nghịch, tìm số ngày"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 15",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số học sinh tỉ lệ nghịch với thời gian, cho tổng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 16",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "vận tốc và thời gian tỉ lệ nghịch trên quãng bằng nhau, cho tổng thời gian"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 17",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số máy tỉ lệ nghịch với số ngày, cho hiệu số máy"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 40",
+   "tu": "—",
+   "sang": "NDB04019",
+   "chac": "cao",
+   "ly_do": "cho f(-1), f(0), f(1) chia hết cho 3, chứng minh chia hết với mọi x nguyên"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 41",
+   "tu": "—",
+   "sang": "NDB04019",
+   "chac": "cao",
+   "ly_do": "cho ba giá trị nguyên, chứng minh f(x) nguyên với mọi x nguyên"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 42",
+   "tu": "—",
+   "sang": "NDB04017",
+   "chac": "cao",
+   "ly_do": "đẳng thức đúng mọi x, thay x đặc biệt để ra hai nghiệm"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 43",
+   "tu": "—",
+   "sang": "NDB04015",
+   "chac": "cao",
+   "ly_do": "hệ số tự do bằng f(0), tổng hệ số bậc chẵn qua f(1), f(-1)"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 44",
+   "tu": "—",
+   "sang": "NDB04010",
+   "chac": "vua",
+   "ly_do": "ý a theo giá trị tại điểm, ý b theo nghiệm; hai dạng, chọn dạng sau"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 45",
+   "tu": "—",
+   "sang": "NDB04009",
+   "chac": "cao",
+   "ly_do": "biết f tại ba điểm, tìm hệ số rồi tính f(2026)"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 46",
+   "tu": "—",
+   "sang": "NDB04011",
+   "chac": "cao",
+   "ly_do": "hai đa thức bằng nhau, so sánh hệ số cùng bậc"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 47",
+   "tu": "—",
+   "sang": "NDB04018",
+   "chac": "cao",
+   "ly_do": "xác định P từ hệ thức 4P(x)-P(2x-1) cho trước"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 48",
+   "tu": "—",
+   "sang": "NDB04020",
+   "chac": "cao",
+   "ly_do": "hệ số nguyên, dùng P(x)-P(r) chia hết cho x-r"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 49",
+   "tu": "—",
+   "sang": "NDB04020",
+   "chac": "cao",
+   "ly_do": "hệ số nguyên, dùng P(7)-P(1) chia hết cho 6"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Bài 50",
+   "tu": "—",
+   "sang": "NDB04014",
+   "chac": "cao",
+   "ly_do": "quan hệ hệ số suy ra P(2) và P(-1) đối nhau, tích không dương"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 1 Bài 1",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn, bậc hệ số, cộng trừ, nghiệm, chia; trộn nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 1 Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "vua",
+   "ly_do": "số mới tỉ lệ nghịch với 4, 3, 2 kèm điều chỉnh thêm bớt và tổng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 1 Bài 5",
+   "tu": "—",
+   "sang": "NDB04019",
+   "chac": "vua",
+   "ly_do": "từ giá trị nguyên tại bốn điểm suy hệ số nguyên; gần dạng nguyên, có thể xếp hệ số"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 2 Bài 1",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn, cộng trừ, nghiệm, chứng minh luôn dương; trộn nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 2 Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "ba đoạn bằng nhau, vận tốc và thời gian tỉ lệ nghịch"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 2 Bài 5",
+   "tu": "—",
+   "sang": "NDB04020",
+   "chac": "cao",
+   "ly_do": "hệ số nguyên, xét hiệu F(7)-F(3) chia hết cho 4"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 3 Bài 1",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn, cộng trừ, nghiệm, chia; trộn nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 3 Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng khối lượng công việc, số người tỉ lệ nghịch số ngày"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 3 Bài 5",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số có biểu thức nhiều biến đối xứng, tính biểu thức"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 4 Bài 1",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn, hệ số, nghiệm, tìm đa thức, chia hết; trộn nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 4 Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng khối lượng công việc, số người tỉ lệ nghịch số ngày, cho hiệu"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 4 Bài 5",
+   "tu": "—",
+   "sang": "NDB04018",
+   "chac": "cao",
+   "ly_do": "tìm đa thức bậc hai từ hệ thức f(x)-f(x-1)=x"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 5 Câu 1",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn, hệ số, giá trị, chia hết, tìm đa thức, nghiệm; trộn nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 5 Câu 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số máy tỉ lệ nghịch với số ngày, cho hiệu số máy"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 5 Câu 5",
+   "tu": "—",
+   "sang": "NDB04012",
+   "chac": "cao",
+   "ly_do": "tìm a, b để đa thức chia hết cho đa thức bậc hai"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 6 Câu 1",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn, hệ số, tìm Q, dư, nghiệm; trộn nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 6 Câu 2",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "lời văn gấp 7, 5, 4 lần cho tổng; tương đương dãy tỉ số dạng tích"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 6 Câu 5",
+   "tu": "—",
+   "sang": "NDB04010",
+   "chac": "vua",
+   "ly_do": "biết nghiệm x=1 tìm tham số b rồi tìm nghiệm còn lại"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 7 Bài 1",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn, bậc, nghiệm, luôn dương, tìm đa thức, chia; trộn nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 7 Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "tiền lãi mỗi loại bằng nhau nên số lượng tỉ lệ nghịch với lãi"
+  },
+  {
+   "tep": "B023/B023-03.soan.md",
+   "cau": "Đề 7 Bài 5",
+   "tu": "—",
+   "sang": "NDB04022",
+   "chac": "cao",
+   "ly_do": "tìm dư của đa thức bậc 2026 chia cho x^2-1"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 1 Bài 1.1",
+   "tu": "—",
+   "sang": "NDB04027",
+   "chac": "cao",
+   "ly_do": "chọn một số, phân loại biến cố một lần thực hiện"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 1 Bài 1.2",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "gieo một xúc xắc, xác suất mặt 1 chấm"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 1 Bài 2.1",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "cao",
+   "ly_do": "tính tổng và hiệu hai đa thức một biến"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 1 Bài 2.2a",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 1 Bài 2.2b",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 1 Bài 2.3a",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "tìm x, nhân ra còn phương trình bậc nhất"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 1 Bài 2.3b",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "tìm x, nhân ra, hạng tử bậc ba triệt tiêu"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 1 Bài 3.1",
+   "tu": "—",
+   "sang": "NDB04008",
+   "chac": "cao",
+   "ly_do": "chiều dài bằng diện tích chia chiều rộng, chia đa thức"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 1 Bài 3.2",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "dịch tình huống tiền mua vở thành biểu thức đại số"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 1 Bài 5",
+   "tu": "—",
+   "sang": "NDB04012",
+   "chac": "cao",
+   "ly_do": "tìm m, n để đa thức chia hết cho đa thức cho trước"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 2 Bài 1.1",
+   "tu": "—",
+   "sang": "NDB04029",
+   "chac": "cao",
+   "ly_do": "tung đồng xu hai lần, phân loại biến cố"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 2 Bài 1.2",
+   "tu": "—",
+   "sang": "NDB04036",
+   "chac": "vua",
+   "ly_do": "cho xác suất thắng, thua, hoà của đội A, suy ra xác suất đội B để so sánh"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 2 Bài 2.1",
+   "tu": "—",
+   "sang": "NDB03997",
+   "chac": "cao",
+   "ly_do": "tìm đa thức chưa biết từ A(x)-M(x)=N(x), chuyển vế"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 2 Bài 2.2",
+   "tu": "—",
+   "sang": "NDB04001",
+   "chac": "cao",
+   "ly_do": "rút gọn ra hằng số, chứng tỏ không phụ thuộc biến"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 2 Bài 2.3a",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 2 Bài 2.3b",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 2 Bài 3.1",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "rút gọn biểu thức có nhân đa thức rồi thay x"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 2 Bài 3.2",
+   "tu": "—",
+   "sang": "NDB03980",
+   "chac": "cao",
+   "ly_do": "viết biểu thức diện tích hình thang rồi thay số"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 2 Bài 3.3",
+   "tu": "—",
+   "sang": "NDB04008",
+   "chac": "cao",
+   "ly_do": "tìm chiều rộng bằng thể tích chia cho tích hai kích thước, chia đa thức"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 2 Bài 5",
+   "tu": "—",
+   "sang": "NDB04021",
+   "chac": "cao",
+   "ly_do": "tìm số nguyên để giá trị đa thức chia hết cho giá trị đa thức kia"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 1.1",
+   "tu": "—",
+   "sang": "NDB04029",
+   "chac": "cao",
+   "ly_do": "gieo xúc xắc hai lần, phân loại biến cố"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 1.2",
+   "tu": "—",
+   "sang": "NDB04030",
+   "chac": "cao",
+   "ly_do": "biến cố chắc chắn, xác suất bằng 1"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 2.1",
+   "tu": "—",
+   "sang": "NDB03985",
+   "chac": "vua",
+   "ly_do": "thu gọn, giá trị, cộng trừ, nghiệm; trộn nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 2.2a",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân phá ngoặc rồi cộng gộp hạng tử"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 2.2b",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân phá ngoặc rồi trừ và thu gọn"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 2.2c",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đa thức"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 3",
+   "tu": "—",
+   "sang": "NDB04007",
+   "chac": "vua",
+   "ly_do": "lập đa thức số tiền từng loại, tổng, thay số; gần dạng bài toán thực tế lập biểu thức"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 5.1",
+   "tu": "—",
+   "sang": "NDB04013",
+   "chac": "vua",
+   "ly_do": "tính giá trị đa thức bậc cao tại x=-5 bằng nhóm hạng tử"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 5.2a",
+   "tu": "—",
+   "sang": "NDB04014",
+   "chac": "vua",
+   "ly_do": "tính A(-1) từ quan hệ hệ số; gần dạng quan hệ hệ số"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 5.2b",
+   "tu": "—",
+   "sang": "NDB04009",
+   "chac": "vua",
+   "ly_do": "tìm hệ số từ giá trị tại hai điểm; đề thiếu dữ kiện"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 3 Bài 5.2c",
+   "tu": "—",
+   "sang": "NDB04014",
+   "chac": "cao",
+   "ly_do": "quan hệ hệ số suy ra tích hai giá trị không dương"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 1.1",
+   "tu": "—",
+   "sang": "NDB04029",
+   "chac": "cao",
+   "ly_do": "chọn hai đối tượng, phân loại biến cố"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 1.2",
+   "tu": "—",
+   "sang": "NDB04033",
+   "chac": "cao",
+   "ly_do": "chọn một bạn theo nhóm nam nữ, số nữ chia tổng số"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 2a",
+   "tu": "—",
+   "sang": "NDB03986",
+   "chac": "cao",
+   "ly_do": "sắp xếp đa thức theo luỹ thừa giảm"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 2b",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "cao",
+   "ly_do": "tính tổng và hiệu hai đa thức"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 2c",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "cao",
+   "ly_do": "kiểm tra x=0 có là nghiệm bằng cách thay số"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 3.1a",
+   "tu": "—",
+   "sang": "NDB04006",
+   "chac": "vua",
+   "ly_do": "nhân và chia đa thức cho đơn thức rồi thu gọn; đề in lỗi"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 3.1b",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đa thức"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 3.2a",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "tìm x, nhân ra, bậc hai triệt tiêu"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 3.2b",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "tìm x, phá ngoặc hai vế, bậc hai triệt tiêu"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 3.3",
+   "tu": "—",
+   "sang": "NDB04007",
+   "chac": "vua",
+   "ly_do": "lập đa thức diện tích vườn, mảnh đất rồi giải tìm cạnh"
+  },
+  {
+   "tep": "B023/B023-04.soan.md",
+   "cau": "Đề 4 Bài 5",
+   "tu": "—",
+   "sang": "NDB04009",
+   "chac": "vua",
+   "ly_do": "biết giá trị tại ba điểm tìm hệ số rồi kiểm tra nghiệm"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "gieo một xúc xắc, tính xác suất mặt ba chấm"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "rút một thẻ, đếm số nguyên tố để tính xác suất"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay giá trị biến vào biểu thức rồi tính"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03981",
+   "chac": "cao",
+   "ly_do": "chọn đơn thức một biến trong các biểu thức"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức quãng đường theo vận tốc x và thời gian"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03986",
+   "chac": "cao",
+   "ly_do": "sắp xếp đa thức theo luỹ thừa giảm dần"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "vua",
+   "ly_do": "thử các số xem số nào là nghiệm của 4-x^2; cũng có thể coi là tìm nghiệm dạng ax^2+c"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "tìm bậc của đa thức"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 9",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số cao nhất và hệ số tự do"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 10",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "thu gọn rồi tìm hệ số tự do"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 11",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "cao",
+   "ly_do": "thay từng số vào đa thức xem có bằng 0 không"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 12",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "dịch lời thành biểu thức tổng các bình phương"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 13",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 14",
+   "tu": "—",
+   "sang": "NDB03995",
+   "chac": "cao",
+   "ly_do": "cộng hai đa thức để tìm cặp cho tổng đã cho"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 15",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "tìm tham số để đa thức có bậc cho trước"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 16",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân ra, x^2 triệt tiêu, còn tìm x bậc nhất"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Câu 17",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân đa thức với đa thức"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 1a",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức quãng đường tình huống thực tế"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 1b",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức tổng quãng đường hai chặng"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 2a",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức số tiền mua đồ dùng và vở"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 2b",
+   "tu": "—",
+   "sang": "NDB03980",
+   "chac": "vua",
+   "ly_do": "bài thực tế tiền mua sắm, lập phương trình giá vở từ số tiền còn dư"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 3a",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay x, y vào biểu thức hai biến rồi tính"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 3b",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay x, y vào biểu thức hai biến rồi tính"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 4",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "vua",
+   "ly_do": "ý a thu gọn sắp xếp, ý b bậc hệ số cao nhất hệ số tự do; hai dạng ngang nhau"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "thu gọn sắp xếp rồi cộng và trừ hai đa thức; rải nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 6a",
+   "tu": "—",
+   "sang": "NDB03997",
+   "chac": "cao",
+   "ly_do": "tìm đa thức chưa biết trong đẳng thức cộng"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 6b",
+   "tu": "—",
+   "sang": "NDB03997",
+   "chac": "cao",
+   "ly_do": "tìm đa thức chưa biết là số trừ"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 7",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "sắp xếp, trừ đa thức, chứng tỏ nghiệm, tính giá trị; rải nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 8.1",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "cao",
+   "ly_do": "thay x=-1 vào từng đa thức chứng tỏ bằng 0"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 8.2a",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc nhất"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 8.2b",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc nhất hệ số phân số"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 8.2c",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "thu gọn còn bậc nhất rồi tìm nghiệm"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 8.2d",
+   "tu": "—",
+   "sang": "NDB03992",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm x^2-9, hai nghiệm đối nhau"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 8.2e",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: tìm nghiệm đa thức dạng x^3 + a (luỹ thừa bậc ba)"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 8.2f",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "đặt x làm nhân tử chung, tích bằng 0"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 8.3",
+   "tu": "—",
+   "sang": "NDB03994",
+   "chac": "cao",
+   "ly_do": "chứng minh đa thức không có nghiệm nhờ bình phương không âm"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 9a",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 9b",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 9c",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức hệ số phân số với đa thức"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 9d",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 9e",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 9f",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 10",
+   "tu": "—",
+   "sang": "NDB04001",
+   "chac": "cao",
+   "ly_do": "nhân ra thu gọn còn hằng số, không phụ thuộc biến"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 16",
+   "tu": "—",
+   "sang": "NDB04014",
+   "chac": "cao",
+   "ly_do": "từ 7a+b=0 suy ra f(10)=f(-3) nên tích không âm"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 17",
+   "tu": "—",
+   "sang": "NDB04010",
+   "chac": "cao",
+   "ly_do": "biết nghiệm 1 và -1, thay vào tìm quan hệ hệ số"
+  },
+  {
+   "tep": "B023/B023-06.soan.md",
+   "cau": "Bài 18",
+   "tu": "—",
+   "sang": "NDB04013",
+   "chac": "cao",
+   "ly_do": "tích có một thừa số bằng 0 tại giá trị x tìm được"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "suy ra đẳng thức nhân chéo từ tỉ lệ thức, trắc nghiệm lí thuyết"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: nhận biết tính chất tỉ lệ thức, dãy tỉ số bằng nhau (trắc nghiệm lí thuyết)"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03984",
+   "chac": "vua",
+   "ly_do": "đề lỗi; ý đề là chọn biểu thức không phải đa thức (biến ở mẫu)"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức thể tích hình lập phương cạnh 2x"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức tích số tuổi theo x"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay x bằng số hữu tỉ vào biểu thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay x, y vào biểu thức hai biến"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 9",
+   "tu": "—",
+   "sang": "NDB03981",
+   "chac": "cao",
+   "ly_do": "chọn biểu thức không là đơn thức một biến"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 10",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "tìm hệ số của đơn thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 11",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "cộng hai đơn thức đồng dạng"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 12",
+   "tu": "—",
+   "sang": "NDB03984",
+   "chac": "cao",
+   "ly_do": "chọn đa thức một biến"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 13",
+   "tu": "—",
+   "sang": "NDB03986",
+   "chac": "cao",
+   "ly_do": "sắp xếp đa thức theo luỹ thừa giảm dần"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 14",
+   "tu": "—",
+   "sang": "NDB03986",
+   "chac": "cao",
+   "ly_do": "thu gọn rồi sắp xếp giảm dần, chọn kết quả đúng"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 15",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "thu gọn trước rồi tìm bậc, bẫy triệt tiêu"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 16",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "tìm hệ số cao nhất"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 17",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "tìm hệ số tự do"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 18",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "cao",
+   "ly_do": "thử các số xem số nào là nghiệm"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 19",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "cao",
+   "ly_do": "tìm đa thức nhận x=1 làm nghiệm"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 20",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc nhất"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 21",
+   "tu": "—",
+   "sang": "NDB03992",
+   "chac": "cao",
+   "ly_do": "tìm hai nghiệm của x^2-36 rồi cộng"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 22",
+   "tu": "—",
+   "sang": "NDB03995",
+   "chac": "cao",
+   "ly_do": "cộng hai đa thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 23",
+   "tu": "—",
+   "sang": "NDB03997",
+   "chac": "cao",
+   "ly_do": "tìm đa thức chưa biết trong đẳng thức cộng"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 24",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 25",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Câu 26",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đa thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "sắp xếp, cộng trừ, tính giá trị, tìm nghiệm; rải nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "thu gọn, bậc hệ số, cộng trừ, tìm nghiệm; rải nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "sắp xếp, trừ đa thức, chứng tỏ x=-1 là nghiệm; rải nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 4",
+   "tu": "—",
+   "sang": "NDB03995",
+   "chac": "vua",
+   "ly_do": "thu gọn, cộng đa thức, tìm nghiệm; rải nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 5a",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc nhất"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 5b",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: tìm nghiệm đa thức dạng x^3 + a (luỹ thừa bậc ba)"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 5c",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "đa thức dạng tích, từng thừa số bằng 0"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 5d",
+   "tu": "—",
+   "sang": "NDB03992",
+   "chac": "cao",
+   "ly_do": "nghiệm của đa thức hằng trừ x^2, hai nghiệm đối nhau"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 5e",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "đặt thừa số chung rồi tích bằng 0"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 5f",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "đặt x chung, nhân tử còn lại vô nghiệm"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 6a",
+   "tu": "—",
+   "sang": "NDB03983",
+   "chac": "cao",
+   "ly_do": "nhân hai đơn thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 6b",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 6c",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đa thức với đơn thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 6d",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 6e",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân đa thức bậc nhất với bậc hai"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 6f",
+   "tu": "—",
+   "sang": "NDB04003",
+   "chac": "cao",
+   "ly_do": "chia đơn thức cho đơn thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 6g",
+   "tu": "—",
+   "sang": "NDB04004",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đơn thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 6h",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đa thức có dư"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 7",
+   "tu": "—",
+   "sang": "NDB04007",
+   "chac": "cao",
+   "ly_do": "lập đa thức diện tích ao rồi thu gọn, thay số"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 8",
+   "tu": "—",
+   "sang": "NDB03980",
+   "chac": "vua",
+   "ly_do": "viết biểu thức cước taxi theo khoảng, rồi thay số; tính theo từng đoạn giá"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 9",
+   "tu": "—",
+   "sang": "NDB03980",
+   "chac": "cao",
+   "ly_do": "viết biểu thức số tiền rồi thay số so sánh với tiền mang theo"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 10",
+   "tu": "—",
+   "sang": "NDB03980",
+   "chac": "cao",
+   "ly_do": "viết biểu thức giá sau giảm rồi thay x tính tiền"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 20",
+   "tu": "—",
+   "sang": "NDB04010",
+   "chac": "vua",
+   "ly_do": "biết hai nghiệm lập đẳng thức hệ số, kèm điều kiện a=c+3"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 21",
+   "tu": "—",
+   "sang": "NDB04013",
+   "chac": "cao",
+   "ly_do": "hệ số theo quy luật, thay 2015=x+1 để triệt tiêu"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Bài 22",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: tính giá trị biểu thức hai biến từ điều kiện, đặt thừa số chung"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Câu 1",
+   "tu": "—",
+   "sang": "NDB03981",
+   "chac": "cao",
+   "ly_do": "chọn đơn thức một biến"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Câu 2",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "tìm hệ số của đơn thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Câu 3",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "tìm hệ số cao nhất"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Câu 4",
+   "tu": "—",
+   "sang": "NDB03989",
+   "chac": "cao",
+   "ly_do": "tính P(-1)"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Câu 5",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "tìm bậc sau khi thu gọn, hạng tử bậc cao triệt tiêu"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Câu 6",
+   "tu": "—",
+   "sang": "NDB03983",
+   "chac": "cao",
+   "ly_do": "nhân hai đơn thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Câu 7",
+   "tu": "—",
+   "sang": "NDB03995",
+   "chac": "cao",
+   "ly_do": "cộng hai đa thức"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Câu 8",
+   "tu": "—",
+   "sang": "NDB03986",
+   "chac": "cao",
+   "ly_do": "sắp xếp đa thức theo luỹ thừa giảm dần"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Bài 1",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "thu gọn, cộng trừ hai đa thức, tìm nghiệm; rải nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Bài 2",
+   "tu": "—",
+   "sang": "NDB03980",
+   "chac": "cao",
+   "ly_do": "viết biểu thức diện tích tường cần sơn rồi thay x=5"
+  },
+  {
+   "tep": "B023/B023-09.soan.md",
+   "cau": "Đề mẫu Bài 5",
+   "tu": "—",
+   "sang": "NDB04017",
+   "chac": "cao",
+   "ly_do": "thay x đặc biệt vào hệ thức để chứng minh có nghiệm"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB03983",
+   "chac": "vua",
+   "ly_do": "thu gọn đơn thức bằng nhân hệ số, cộng số mũ, rồi bậc và tính giá trị: ý rải nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03989",
+   "chac": "vua",
+   "ly_do": "thu gọn đa thức, đọc hệ số, tính giá trị tại ba điểm; ý rải nhiều dạng"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "sắp xếp, cộng trừ hai đa thức, chứng tỏ nghiệm; ý rải ba dạng, chọn cộng trừ"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 4a",
+   "tu": "—",
+   "sang": "NDB03995",
+   "chac": "cao",
+   "ly_do": "cộng hai đa thức cho sẵn"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 4b",
+   "tu": "—",
+   "sang": "NDB03997",
+   "chac": "cao",
+   "ly_do": "biết tổng và một đa thức, tìm đa thức còn lại bằng chuyển vế"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 4c",
+   "tu": "—",
+   "sang": "NDB03997",
+   "chac": "cao",
+   "ly_do": "biết hiệu và số trừ, tìm số bị trừ bằng chuyển vế"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 5a",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "đa thức bậc nhất, cho bằng 0 tìm nghiệm"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 5b",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "đa thức bậc nhất, cho bằng 0 tìm nghiệm"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 5c",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "đa thức bậc nhất, cho bằng 0 tìm nghiệm"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 5d",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "đa thức dạng tích hai thừa số, mỗi thừa số bằng 0"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 5e",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "đa thức dạng tích hai thừa số, mỗi thừa số bằng 0"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 5f",
+   "tu": "—",
+   "sang": "NDB03994",
+   "chac": "cao",
+   "ly_do": "bình phương cộng số dương nên luôn dương, không có nghiệm"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 5g",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "đặt nhân tử chung x rồi cho từng thừa số bằng 0"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 5h",
+   "tu": "—",
+   "sang": "NDB03992",
+   "chac": "cao",
+   "ly_do": "dạng ax bình phương trừ c, hai nghiệm đối nhau"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 5i",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: tìm nghiệm đa thức bậc hai tổng quát bằng thử nghiệm nguyên rồi phân tích tích"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 6a",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức hai hạng tử"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 6b",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đa thức với đơn thức"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 6c",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 6d",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đơn thức với đa thức ba hạng tử"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 6e",
+   "tu": "—",
+   "sang": "NDB03998",
+   "chac": "cao",
+   "ly_do": "nhân đa thức với đơn thức rồi sắp xếp"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 6f",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 6g",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức bậc nhất, gộp hạng tử đồng dạng"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 6h",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân đa thức bậc nhất với đa thức bậc hai"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 6i",
+   "tu": "—",
+   "sang": "NDB03999",
+   "chac": "cao",
+   "ly_do": "nhân đa thức bậc nhất với đa thức bậc hai"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 7a",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân phá ngoặc, bậc hai triệt tiêu, còn tìm x bậc nhất"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 7b",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân phá ngoặc hai vế, bậc hai triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 7c",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân hai tích rồi trừ, bậc hai triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 7d",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân phá ngoặc hai vế, bậc hai triệt tiêu, tìm x"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 7e",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân đa thức rồi triệt tiêu bậc cao, tìm x bậc nhất"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 7f",
+   "tu": "—",
+   "sang": "NDB04002",
+   "chac": "cao",
+   "ly_do": "nhân đa thức rồi triệt tiêu bậc cao, tìm x bậc nhất"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 8a",
+   "tu": "—",
+   "sang": "NDB04004",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đơn thức, chia từng hạng tử"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 8b",
+   "tu": "—",
+   "sang": "NDB04004",
+   "chac": "vua",
+   "ly_do": "chia đa thức cho đơn thức nhưng đề lỗi, có hạng tử bậc thấp nên chia có dư"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 8c",
+   "tu": "—",
+   "sang": "NDB04004",
+   "chac": "cao",
+   "ly_do": "chia từng hạng tử của đa thức cho đơn thức"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 8d",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đa thức bậc nhất, đặt tính chia"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 8e",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức cho đa thức bậc nhất, đặt tính chia"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 8f",
+   "tu": "—",
+   "sang": "NDB04005",
+   "chac": "cao",
+   "ly_do": "chia đa thức bậc ba cho đa thức bậc nhất, đặt tính chia"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 9a",
+   "tu": "—",
+   "sang": "NDB04007",
+   "chac": "vua",
+   "ly_do": "viết biểu thức chu vi từ độ dài các cạnh rồi gộp; cũng hợp dạng viết biểu thức đại số"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 9b",
+   "tu": "—",
+   "sang": "NDB04007",
+   "chac": "cao",
+   "ly_do": "lập đa thức diện tích phần tô màu bằng hiệu hai diện tích rồi thu gọn"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 9c",
+   "tu": "—",
+   "sang": "NDB03980",
+   "chac": "cao",
+   "ly_do": "viết biểu thức số tiền theo x rồi thay số tính tiền thực tế"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 10",
+   "tu": "—",
+   "sang": "NDB04007",
+   "chac": "vua",
+   "ly_do": "lập đa thức tiền từng loại sách, tổng rồi thay số; cũng hợp dạng lập biểu thức rồi tính"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 11",
+   "tu": "—",
+   "sang": "NDB04027",
+   "chac": "cao",
+   "ly_do": "phân loại biến cố khi chọn một số trong tập hợp"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 12",
+   "tu": "—",
+   "sang": "NDB04027",
+   "chac": "cao",
+   "ly_do": "phân loại biến cố khi gieo một xúc xắc"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 13a",
+   "tu": "—",
+   "sang": "NDB04030",
+   "chac": "cao",
+   "ly_do": "biến cố chắc chắn nên xác suất bằng 1"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 13b",
+   "tu": "—",
+   "sang": "NDB04030",
+   "chac": "cao",
+   "ly_do": "biến cố không thể nên xác suất bằng 0"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 13c",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "rút thẻ đánh số, một kết quả thuận lợi trên bảy"
+  },
+  {
+   "tep": "B023/B023-10.soan.md",
+   "cau": "Bài 14",
+   "tu": "—",
+   "sang": "NDB04033",
+   "chac": "cao",
+   "ly_do": "chọn một học sinh theo nhóm nam nữ, lấy số nữ chia tổng"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: viết dãy tỉ số từ x, y, z tỉ lệ với các số cho trước"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Bài 1b",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức có biểu thức chứa x, nhân chéo"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Bài 1c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy ba tỉ số cho biểu thức tổng hiệu x-y+z"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Bài 1d",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "ba biểu thức dạng tích bằng nhau, đưa về dãy tỉ số rồi cho tổng hiệu"
+  },
+  {
+   "tep": "B076/B076-01.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "lời văn chia theo tỉ lệ 6; 4; 5 và điều kiện x+y-z"
+  },
+  {
+   "tep": "B076/B076-02.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB04023",
+   "chac": "cao",
+   "ly_do": "chọn cách viết đúng tập hợp các kết quả có thể khi rút thẻ"
+  },
+  {
+   "tep": "B076/B076-02.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB04026",
+   "chac": "cao",
+   "ly_do": "đếm số kết quả thuận lợi cho biến cố số nhỏ hơn 3"
+  },
+  {
+   "tep": "B076/B076-02.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "xác suất rút thẻ ghi hợp số, đếm theo tính chất số học"
+  },
+  {
+   "tep": "B076/B076-02.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB04025",
+   "chac": "cao",
+   "ly_do": "chọn tập hợp kết quả thuận lợi khi gieo xúc xắc, bội của 3"
+  },
+  {
+   "tep": "B076/B076-02.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "vua",
+   "ly_do": "viết tập kết quả, đếm phần tử, thuận lợi và xác suất chọn số; ý rải nhiều dạng"
+  },
+  {
+   "tep": "B076/B076-02.soan.md",
+   "cau": "Bài 4",
+   "tu": "—",
+   "sang": "NDB04038",
+   "chac": "cao",
+   "ly_do": "chọn đồng thời hai bạn trong nhóm, liệt kê cặp không kể thứ tự"
+  },
+  {
+   "tep": "B076/B076-03.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB04025",
+   "chac": "cao",
+   "ly_do": "nêu kết quả thuận lợi cho biến cố số chấm nguyên tố"
+  },
+  {
+   "tep": "B076/B076-03.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "lấy một số trong tập số, xác suất là ước của 6"
+  },
+  {
+   "tep": "B076/B076-03.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "vua",
+   "ly_do": "rút thẻ: viết tập kết quả, nêu thuận lợi, tính xác suất; ý rải nhiều dạng"
+  },
+  {
+   "tep": "B076/B076-03.soan.md",
+   "cau": "Bài 4",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Hình học, bất đẳng thức tam giác chứng minh bất đẳng thức"
+  },
+  {
+   "tep": "B076/B076-04.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc nhất, chọn phương án"
+  },
+  {
+   "tep": "B076/B076-04.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số tự do của đa thức"
+  },
+  {
+   "tep": "B076/B076-04.soan.md",
+   "cau": "Bài 1",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "cao",
+   "ly_do": "biết cặp x, y tỉ lệ thuận, tìm hệ số, công thức, giá trị y"
+  },
+  {
+   "tep": "B076/B076-04.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "lời văn số người và số ngày tỉ lệ nghịch, có hiệu số người"
+  },
+  {
+   "tep": "B076/B076-04.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "vua",
+   "ly_do": "thu gọn sắp xếp, bậc hệ số, kiểm tra số là nghiệm; ý rải nhiều dạng, chọn nghiệm"
+  },
+  {
+   "tep": "B076/B076-04.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03748",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số dạng đặc trưng hiệu tích chéo, nhân tử mẫu để triệt tiêu"
+  },
+  {
+   "tep": "B076/B076-05.soan.md",
+   "cau": "Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B076/B076-05.soan.md",
+   "cau": "Bài 1b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy hai tỉ số cho tổng x+y"
+  },
+  {
+   "tep": "B076/B076-05.soan.md",
+   "cau": "Bài 1c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "đẳng thức 2x=3y đưa về tỉ lệ thức rồi dùng hiệu; dạng tích hai ẩn chưa có riêng"
+  },
+  {
+   "tep": "B076/B076-05.soan.md",
+   "cau": "Bài 1d",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy ba tỉ số cho biểu thức tổ hợp 2x+y-z"
+  },
+  {
+   "tep": "B076/B076-05.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "cao",
+   "ly_do": "biết cặp x, y tỉ lệ thuận, tìm hệ số, công thức, các giá trị tương ứng"
+  },
+  {
+   "tep": "B076/B076-05.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "lời văn chia 240 kg tỉ lệ với 3; 4; 5"
+  },
+  {
+   "tep": "B076/B076-05.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03743",
+   "chac": "vua",
+   "ly_do": "chứng minh tỉ lệ thức bằng đặt k rồi thế; cũng có thể nhân chéo"
+  },
+  {
+   "tep": "B076/B076-06.soan.md",
+   "cau": "Bài 1.1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B076/B076-06.soan.md",
+   "cau": "Bài 1.1b",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "vua",
+   "ly_do": "tìm x trong tỉ lệ thức có x hai hàng dẫn tới x bình phương"
+  },
+  {
+   "tep": "B076/B076-06.soan.md",
+   "cau": "Bài 1.2a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy hai tỉ số cho tổng x+y"
+  },
+  {
+   "tep": "B076/B076-06.soan.md",
+   "cau": "Bài 1.2b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "đẳng thức 7x=5y đưa về tỉ lệ thức rồi dùng hiệu; dạng tích hai ẩn"
+  },
+  {
+   "tep": "B076/B076-06.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "lời văn chia 1200 khẩu trang tỉ lệ thuận với 3, 4, 5"
+  },
+  {
+   "tep": "B076/B076-06.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03997",
+   "chac": "vua",
+   "ly_do": "sắp xếp, bậc, giá trị, tìm C từ hiệu, nghiệm; ý rải nhiều dạng"
+  },
+  {
+   "tep": "B076/B076-06.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số xoay vòng suy ra các số bằng nhau rồi tính biểu thức; gần dạng đối xứng"
+  },
+  {
+   "tep": "B076/B076-07.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB04026",
+   "chac": "cao",
+   "ly_do": "đếm số kết quả thuận lợi cho biến cố số nguyên tố"
+  },
+  {
+   "tep": "B076/B076-07.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB04031",
+   "chac": "cao",
+   "ly_do": "xác suất khi gieo một xúc xắc, số chấm chia 3 dư 1"
+  },
+  {
+   "tep": "B076/B076-07.soan.md",
+   "cau": "Bài 1c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "đổi x:y:z thành dãy tỉ số rồi dùng biểu thức tổ hợp"
+  },
+  {
+   "tep": "B076/B076-07.soan.md",
+   "cau": "Bài 2.2a",
+   "tu": "—",
+   "sang": "NDB04023",
+   "chac": "cao",
+   "ly_do": "viết tập hợp các kết quả có thể khi bốc thẻ"
+  },
+  {
+   "tep": "B076/B076-07.soan.md",
+   "cau": "Bài 2.2b",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "xác suất bốc thẻ chia hết cho 5"
+  },
+  {
+   "tep": "B076/B076-07.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "lời văn số học sinh và số ngày tỉ lệ nghịch, có hiệu số người"
+  },
+  {
+   "tep": "B076/B076-07.soan.md",
+   "cau": "Bài 5a",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số đối xứng tìm giá trị chung rồi tính biểu thức; mục lục nói chưa có dạng"
+  },
+  {
+   "tep": "B076/B076-08.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB04024",
+   "chac": "cao",
+   "ly_do": "đếm số phần tử tập kết quả có thể của số có hai chữ số lớn hơn 40"
+  },
+  {
+   "tep": "B076/B076-08.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB04026",
+   "chac": "cao",
+   "ly_do": "đếm số kết quả thuận lợi khi chọn số chia hết cho 4"
+  },
+  {
+   "tep": "B076/B076-08.soan.md",
+   "cau": "Câu 10",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "vua",
+   "ly_do": "rút thẻ: viết tập kết quả rồi tính xác suất; ý rải hai dạng"
+  },
+  {
+   "tep": "B076/B076-09.soan.md",
+   "cau": "Câu 6",
+   "tu": "—",
+   "sang": "NDB04025",
+   "chac": "cao",
+   "ly_do": "chọn các kết quả thuận lợi cho biến cố số nguyên tố"
+  },
+  {
+   "tep": "B076/B076-09.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB04034",
+   "chac": "vua",
+   "ly_do": "xác suất từ bảng số lượng bút theo màu; gần dạng lấy một vật"
+  },
+  {
+   "tep": "B076/B076-09.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB04023",
+   "chac": "cao",
+   "ly_do": "chọn tập hợp kết quả có thể theo màu quả bóng"
+  },
+  {
+   "tep": "B076/B076-09.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "vua",
+   "ly_do": "rút thẻ: đếm phần tử, nêu thuận lợi, tính xác suất; ý rải nhiều dạng"
+  },
+  {
+   "tep": "B076/B076-09.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03989",
+   "chac": "vua",
+   "ly_do": "thu gọn, tìm bậc rồi tính giá trị tại hai điểm; ý rải hai dạng"
+  },
+  {
+   "tep": "B076/B076-09.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03994",
+   "chac": "cao",
+   "ly_do": "chứng minh x mũ bốn cộng 1 luôn dương nên không có nghiệm"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "số máy và lượng xăng tỉ lệ thuận, tính lượng xăng cho 13 máy"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03989",
+   "chac": "cao",
+   "ly_do": "thay x bằng -1 vào đa thức tính giá trị"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Câu 7",
+   "tu": "—",
+   "sang": "NDB03992",
+   "chac": "cao",
+   "ly_do": "đa thức dạng ax bình phương trừ c, đếm số nghiệm"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "dịch tình huống mua hàng thành biểu thức đại số"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Câu 9",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số cao nhất của đa thức"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Câu 10",
+   "tu": "—",
+   "sang": "NDB04000",
+   "chac": "cao",
+   "ly_do": "nhân hai đa thức rồi thu gọn biểu thức"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "vua",
+   "ly_do": "tỉ lệ thức có x hai hàng dẫn tới x bình phương, hai giá trị"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Bài 1b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy hai tỉ số cho tổng x+y"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Bài 1c",
+   "tu": "—",
+   "sang": "NDB03730",
+   "chac": "vua",
+   "ly_do": "3x=2y đưa về tỉ lệ thức rồi đặt k dùng điều kiện tích xy"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "lời văn số máy và số ngày tỉ lệ nghịch, có hiệu số máy"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Bài 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "thu gọn, bậc hệ số, cộng trừ hai đa thức, tìm nghiệm; ý rải nhiều dạng"
+  },
+  {
+   "tep": "B076/B076-10.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03746",
+   "chac": "cao",
+   "ly_do": "chứng minh bằng biến đổi tỉ lệ thức, lấy hiệu tử chia hiệu mẫu"
+  },
+  {
+   "tep": "B076/B076-11.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB04025",
+   "chac": "cao",
+   "ly_do": "chọn kết quả thuận lợi khi gieo xúc xắc, số chấm nhỏ hơn 5"
+  },
+  {
+   "tep": "B076/B076-11.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "vua",
+   "ly_do": "rút thẻ: viết tập kết quả, nêu thuận lợi, tính xác suất; ý rải nhiều dạng"
+  },
+  {
+   "tep": "B076/B076-11.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số đối xứng tìm giá trị chung rồi tính biểu thức; mục lục nói chưa có dạng"
+  },
+  {
+   "tep": "B076/B076-12.soan.md",
+   "cau": "Câu 8",
+   "tu": "—",
+   "sang": "NDB04024",
+   "chac": "cao",
+   "ly_do": "đếm số kết quả có thể khi tung đồng xu"
+  },
+  {
+   "tep": "B076/B076-12.soan.md",
+   "cau": "Câu 11",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "vua",
+   "ly_do": "rút quả bóng đánh số: viết tập kết quả rồi tính xác suất; ý rải hai dạng"
+  },
+  {
+   "tep": "B076/B076-13.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB04023",
+   "chac": "cao",
+   "ly_do": "chọn cách nêu các kết quả có thể khi rút thẻ"
+  },
+  {
+   "tep": "B076/B076-13.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB04025",
+   "chac": "cao",
+   "ly_do": "chọn tập hợp kết quả thuận lợi, số chấm nguyên tố"
+  },
+  {
+   "tep": "B076/B076-13.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "vua",
+   "ly_do": "rút thẻ: viết tập kết quả, nêu thuận lợi, tính xác suất; ý rải nhiều dạng"
+  },
+  {
+   "tep": "B076/B076-14.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB04026",
+   "chac": "cao",
+   "ly_do": "đếm số kết quả thuận lợi khi gieo xúc xắc, số lẻ"
+  },
+  {
+   "tep": "B076/B076-14.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB04024",
+   "chac": "cao",
+   "ly_do": "đếm số kết quả có thể theo màu thẻ"
+  },
+  {
+   "tep": "B076/B076-14.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "xác suất chọn số hai chữ số nhỏ hơn 20 theo tính chất chia hết"
+  },
+  {
+   "tep": "B076/B076-14.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB04032",
+   "chac": "cao",
+   "ly_do": "rút thẻ 1 đến 12, xác suất số nguyên tố, chia 5 dư 1"
+  },
+  {
+   "tep": "B076/B076-15.soan.md",
+   "cau": "Phần I Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập tỉ lệ thức từ đẳng thức hai tích cho trước"
+  },
+  {
+   "tep": "B076/B076-15.soan.md",
+   "cau": "Phần I Câu 2",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "cao",
+   "ly_do": "xác định công thức y bằng hệ số nhân x của tỉ lệ thuận"
+  },
+  {
+   "tep": "B076/B076-15.soan.md",
+   "cau": "Phần I Câu 3",
+   "tu": "—",
+   "sang": "NDB03737",
+   "chac": "vua",
+   "ly_do": "cho hệ số tỉ lệ nghịch, tính x khi biết y — hợp cả NDB03737 lẫn NDB03738 (điều phối hạ mức sau kiểm mẫu)",
+   "sua_tay": true
+  },
+  {
+   "tep": "B076/B076-15.soan.md",
+   "cau": "Phần II Câu 3",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "lời văn số công nhân và số ngày tỉ lệ nghịch"
+  },
+  {
+   "tep": "B076/B076-15.soan.md",
+   "cau": "Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B076/B076-15.soan.md",
+   "cau": "Bài 1b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy ba tỉ số cho biểu thức tổ hợp x-3y+z"
+  },
+  {
+   "tep": "B076/B076-15.soan.md",
+   "cau": "Bài 1c",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "ba biểu thức dạng tích 2a=4b=5c bằng nhau, đưa về dãy tỉ số rồi cho tổng"
+  },
+  {
+   "tep": "B076/B076-15.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "lời văn chia 250 suất quà tỉ lệ với 2; 3; 5"
+  },
+  {
+   "tep": "B076/B076-15.soan.md",
+   "cau": "Bài 4",
+   "tu": "—",
+   "sang": "NDB03748",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số dạng đặc trưng hiệu tích chéo, chứng minh a/x=b/y=c/z"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn, cho a+b-c, dùng tính chất dãy tỉ số bằng nhau"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "tỉ số x:y đổi thành dãy tỉ số, cho tổ hợp 2x-y"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 10",
+   "tu": "—",
+   "sang": "NDB03984",
+   "chac": "cao",
+   "ly_do": "chọn đa thức một biến trong các biểu thức"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 11",
+   "tu": "—",
+   "sang": "NDB03986",
+   "chac": "cao",
+   "ly_do": "sắp xếp đa thức theo lũy thừa giảm dần"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 12",
+   "tu": "—",
+   "sang": "NDB03986",
+   "chac": "cao",
+   "ly_do": "sắp xếp đa thức theo lũy thừa tăng dần"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 13",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số tự do của đa thức"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 14",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số cao nhất của đa thức"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 15",
+   "tu": "—",
+   "sang": "NDB03989",
+   "chac": "cao",
+   "ly_do": "thay x=-2 vào đa thức để tính giá trị"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 16",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "vua",
+   "ly_do": "chọn câu sai về bậc, hệ số cao nhất, hệ số tự do; còn lẫn dạng bậc"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 17",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "vua",
+   "ly_do": "viết đa thức theo hệ số cao nhất và hệ số tự do cho trước"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 18",
+   "tu": "—",
+   "sang": "NDB03989",
+   "chac": "cao",
+   "ly_do": "thay x=8 vào đa thức để tính giá trị"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 19",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "tìm bậc của đơn thức sau khi thu gọn"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Câu 20",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "cộng các đơn thức cùng phần biến, cộng hệ số"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 1b",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 1c",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức có tử là x-2, dùng tích chéo"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 1d",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức có tử là x+3, dùng tích chéo"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 1e",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức, nhân chéo ra phương trình bậc nhất"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 1f",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức, nhân chéo ra phương trình bậc nhất"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 1g",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "vua",
+   "ly_do": "tìm x trong tỉ lệ thức, nhân chéo ra x bình phương, hai nghiệm"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 1h",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "vua",
+   "ly_do": "tìm x trong tỉ lệ thức, nhân chéo ra bình phương, hai trường hợp"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 2a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng x+y"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 2b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho hiệu x-y"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 2c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số cho tổ hợp 3x-2y, nhân tử mẫu rồi dùng tính chất"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 2d",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số cho tổ hợp 2x+5y, nhân tử mẫu rồi dùng tính chất"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 2e",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "đẳng thức tích hai ẩn 2x=3y và tổng; danh mục chỉ có dạng tích ba ẩn"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 2f",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng bình phương, đặt k"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 2g",
+   "tu": "—",
+   "sang": "NDB03730",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tích x.y, đặt k"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 2h",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng lập phương, đặt k"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 2i",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số cho x bình phương nhân y, đặt k; lẫn dạng tích"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 3a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổng x+y+z"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 3b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp 2x+3y-5z"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 3c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp 4x-3y+2z"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 3d",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "đẳng thức tích 2x=5y=3z, chia cho BCNN rồi dùng dãy tỉ số"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 3e",
+   "tu": "—",
+   "sang": "NDB03730",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số ba ẩn cho tích x.y.z, đặt k"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 1 Bài 3f",
+   "tu": "—",
+   "sang": "NDB03728",
+   "chac": "cao",
+   "ly_do": "hai dãy tỉ số chung ẩn y, xây cầu rồi gộp"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 2 Bài 1",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số vốn theo tỉ lệ 3;5;7, bài lời văn chia tỉ lệ"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 2 Bài 2",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số cây tỉ lệ với số học sinh, lời văn chia tỉ lệ"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 2 Bài 3",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số học sinh tỉ lệ với 2;5;6 cho tổ hợp tổng hiệu"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 1",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "vua",
+   "ly_do": "thu gọn rồi tìm bậc, hệ số cao nhất, hệ số tự do"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 2a",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc nhất"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 2b",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc nhất"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 2c",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc nhất"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 2d",
+   "tu": "—",
+   "sang": "NDB03992",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức dạng c trừ x bình phương, hai nghiệm đối nhau"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 2e",
+   "tu": "—",
+   "sang": "NDB03992",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức dạng ax bình phương trừ c"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 2f",
+   "tu": "—",
+   "sang": "NDB03992",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức ax bình phương trừ c, dùng căn bậc hai"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 2g",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bằng đặt nhân tử chung"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 2h",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "đặt nhân tử chung x, thừa số còn lại vô nghiệm"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "cộng trừ hai đa thức rồi tìm nghiệm của tổng"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 4",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "nhiều ý: thu gọn, sắp xếp, cộng trừ, nghiệm, bậc, giá trị"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 5",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "nhiều ý: thu gọn, bậc, giá trị, cộng trừ, tìm x"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 6",
+   "tu": "—",
+   "sang": "NDB03997",
+   "chac": "vua",
+   "ly_do": "sắp xếp rồi tìm đa thức chưa biết trong đẳng thức cộng trừ"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 7",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "thu gọn sắp xếp rồi cộng trừ hai đa thức"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 8",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "sắp xếp, tính giá trị, cộng trừ hai đa thức"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 9",
+   "tu": "—",
+   "sang": "NDB03989",
+   "chac": "vua",
+   "ly_do": "sắp xếp, bậc hệ số, tính giá trị; rải nhiều dạng"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Dạng 3 Bài 10",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "thu gọn sắp xếp rồi cộng trừ hai đa thức"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Nâng cao Bài 1",
+   "tu": "—",
+   "sang": "NDB03743",
+   "chac": "cao",
+   "ly_do": "cho a/b=c/d, chứng minh biểu thức bằng cách đặt k"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Nâng cao Bài 2",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số có biểu thức nhiều biến đối xứng, tính giá trị biểu thức"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TN Câu 1",
+   "tu": "—",
+   "sang": "NDB03723",
+   "chac": "cao",
+   "ly_do": "chọn cặp tỉ số lập thành tỉ lệ thức, rút gọn so sánh"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TN Câu 2",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "từ tỉ lệ thức suy ra đẳng thức tích chéo; mơ hồ giữa các dạng"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TN Câu 3",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập tỉ lệ thức từ đẳng thức tích cho trước"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TN Câu 4",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "suy ra từ tỉ lệ thức, đáp án đúng là tính chất dãy tỉ số"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TN Câu 5",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: viết dãy tỉ số từ các số tỉ lệ với bộ số cho trước"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TN Câu 6",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x từ tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TN Câu 7",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số cao nhất của đa thức"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TN Câu 8",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "tìm bậc của đơn thức sau khi thu gọn"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TL Câu 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức, nhân chéo rồi chuyển vế"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TL Câu 1b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổ hợp 2x-y"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TL Câu 2",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số vở theo tỉ lệ 3;4;5, lời văn chia tỉ lệ"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TL Câu 3",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "sắp xếp, cộng trừ hai đa thức, tìm nghiệm hiệu"
+  },
+  {
+   "tep": "B079/B079-01.soan.md",
+   "cau": "Đề tham khảo TL Câu 5",
+   "tu": "—",
+   "sang": "NDB03749",
+   "chac": "cao",
+   "ly_do": "cho ab/(a+b) bằng nhau, biến đổi nghịch đảo rồi tính biểu thức"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Câu 2",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "vua",
+   "ly_do": "cho tỉ số hai số và số bé, tìm số lớn bằng tỉ lệ thức"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "chọn đẳng thức đúng từ tỉ lệ thức, đáp án là tính chất dãy tỉ số"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 1b",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức viết dạng a:b=c:d"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 1c",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức viết dạng a:b=c:d"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 1d",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức, nhân chéo ra phương trình bậc nhất"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 1e",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "vua",
+   "ly_do": "tìm x trong tỉ lệ thức, được x bình phương rồi khai căn"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 1f",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "vua",
+   "ly_do": "tìm x trong tỉ lệ thức có giá trị tuyệt đối, nhân chéo hai trường hợp"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 2a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng x+y"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 2b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổ hợp 4x-3y"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 2c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "đẳng thức tích hai ẩn 5x=7y và tổ hợp; danh mục chỉ có dạng tích ba ẩn"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 2d",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng bình phương, đặt k"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 2e",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho hiệu lập phương, đặt k"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 2f",
+   "tu": "—",
+   "sang": "NDB03730",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tích x.y, đặt k"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 3a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp 2a+3b-c"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 3b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp 5a+b-2c"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 3c",
+   "tu": "—",
+   "sang": "NDB03728",
+   "chac": "cao",
+   "ly_do": "hai dãy tỉ số chung ẩn b, xây cầu rồi gộp"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 3d",
+   "tu": "—",
+   "sang": "NDB03728",
+   "chac": "cao",
+   "ly_do": "hai tỉ lệ thức chung ẩn b, xây cầu rồi gộp"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 3e",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số ba ẩn cho tổng đan dấu bình phương, đặt k"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 3f",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số tử có hằng số, tổ hợp a-2b+3c; cần cộng hằng số"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 3g",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "đẳng thức tích ba ẩn 5a=8b=20c, chia cho BCNN"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 3h",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số có hệ số ở tử, chia hệ số rồi cho tổng; gần dạng tích"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 4",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "lượng đường và mật ong tỉ lệ thuận với lượng chanh, lời văn"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 5",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "tiền thưởng tỉ lệ với 3;5;7 cho hiệu hai người, lời văn chia tỉ lệ"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 6",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "số bộ sách tỉ lệ với 3;5;4 cho tổng hai chi đội"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 7",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "cùng thời gian, quãng đường tỉ lệ thuận vận tốc"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 8",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số vòng quay tỉ lệ nghịch với đường kính bánh xe"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 9",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số người và số ngày làm xong là tỉ lệ nghịch"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 10",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng số trang, số ngày đọc tỉ lệ nghịch số trang mỗi ngày"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 11",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số công nhân tỉ lệ nghịch số ngày, cho hiệu số người"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 12",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số máy cày tỉ lệ nghịch số ngày, cho tổng số máy"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 13",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số công nhân tỉ lệ nghịch số ngày, cho tổng hiệu"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 14",
+   "tu": "—",
+   "sang": "NDB03743",
+   "chac": "cao",
+   "ly_do": "cho a/b=c/d, chứng minh biểu thức bằng cách đặt k"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 15",
+   "tu": "—",
+   "sang": "NDB03743",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn, đặt k rồi tính giá trị biểu thức"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 16",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số bốn biến đối xứng, tìm quan hệ rồi tính biểu thức"
+  },
+  {
+   "tep": "B079/B079-04.soan.md",
+   "cau": "Đại số Bài 17",
+   "tu": "—",
+   "sang": "NDB03743",
+   "chac": "vua",
+   "ly_do": "cho dãy tỉ số và điều kiện, đặt k để chứng minh biểu thức"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Câu 4",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: nhận biết dãy tỉ số từ cách nói a:b:c hoặc tỉ lệ với"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: nhận biết dãy tỉ số từ cách nói a:b:c hoặc tỉ lệ với"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 1a",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: đổi tỉ số các số hữu tỉ về tỉ số các số nguyên"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 1b",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: đổi tỉ số các số hữu tỉ về tỉ số các số nguyên"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 1c",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: đổi tỉ số các số hữu tỉ về tỉ số các số nguyên"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 1d",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: đổi tỉ số các số hữu tỉ về tỉ số các số nguyên"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 2a",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập các tỉ lệ thức từ một đẳng thức tích cho trước"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 2b",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập các tỉ lệ thức từ một đẳng thức tích cho trước"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 2c",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập các tỉ lệ thức từ một đẳng thức tích cho trước"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 2d",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập các tỉ lệ thức từ một đẳng thức tích cho trước"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3b",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3c",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3d",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3e",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3f",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3g",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3h",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3i",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3k",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3l",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 3m",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 4a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng x+y"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 4b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho hiệu y-x"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 4c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "đẳng thức tích hai ẩn đưa về dãy tỉ số rồi dùng tổng; cũng gần dạng tích"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 4d",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số cho tổ hợp 2x+3y"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 4e",
+   "tu": "—",
+   "sang": "NDB03730",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thức cho tích xy, đặt k"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 4f",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thức cho hiệu bình phương, đặt k"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 5a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp tuyến tính hoặc hiệu"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 5b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp tuyến tính hoặc hiệu"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 5c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp tuyến tính hoặc hiệu"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 5d",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "dạng 4x=3y=2z, chia cho BCNN rồi dùng tổng"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 5e",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thức cho hiệu bình phương, đặt k"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 5f",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thức cho tổng bình phương, đặt k"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 5g",
+   "tu": "—",
+   "sang": "NDB03728",
+   "chac": "cao",
+   "ly_do": "hai dãy tỉ số chung ẩn y, xây cầu rồi dùng tổng"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 5h",
+   "tu": "—",
+   "sang": "NDB03728",
+   "chac": "cao",
+   "ly_do": "hai dãy tỉ số chung ẩn z, xây cầu rồi dùng tổ hợp"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 5i",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "dạng 5x=8y=2z, chia cho BCNN rồi dùng tổ hợp"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 5k",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "dạng tích có hệ số phân số, chia cho số chung rồi dùng tổ hợp"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 6",
+   "tu": "—",
+   "sang": "NDB03734",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thuận: tìm hệ số, điền bảng, viết công thức"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 7",
+   "tu": "—",
+   "sang": "NDB03738",
+   "chac": "cao",
+   "ly_do": "tỉ lệ nghịch: tìm hằng số tích, điền bảng, viết công thức"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 8",
+   "tu": "—",
+   "sang": "NDB03735",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thuận hai trường hợp, cho hiệu y1-y2"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 9",
+   "tu": "—",
+   "sang": "NDB03740",
+   "chac": "cao",
+   "ly_do": "hai quan hệ tỉ lệ nghịch nối tiếp, suy ra quan hệ y với z"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 10",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "lời văn công thức bánh, lập tỉ lệ thuận"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 11",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "ba góc tỉ lệ với 3;5;7, chia theo tỉ lệ"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 12",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "số học sinh ba lớp tỉ lệ với 10;9;8, chia theo tỉ lệ cho a+b-c"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 13",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia tiền tỉ lệ thuận với 6;7;8"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 14",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng số tiền, số kg và giá tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Đại số Bài 15",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "giá bằng nhau, số gói và giá mỗi gói tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Nâng cao Bài 1",
+   "tu": "—",
+   "sang": "NDB03743",
+   "chac": "vua",
+   "ly_do": "chứng minh tỉ lệ thức bằng đặt k; cũng có thể xếp nhóm chứng minh tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Nâng cao Bài 2",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số nhiều biến đối xứng, cộng 1 rồi xét tổng, tính M"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Nâng cao Bài 3a",
+   "tu": "—",
+   "sang": "NDB03743",
+   "chac": "vua",
+   "ly_do": "ghép hai dãy rồi đặt k tính biểu thức; danh mục mơ hồ về tính biểu thức"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Nâng cao Bài 3b",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số đối xứng, cộng 1, xét hai trường hợp tổng"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Nâng cao Bài 4",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "khối lượng bao tỉ lệ 10;6;3 nhân số bao, dùng hiệu tổng"
+  },
+  {
+   "tep": "B080/B080-01.soan.md",
+   "cau": "Nâng cao Bài 5",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng thời gian, thể tích và thời gian bơm 1 m3 tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 1a",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: đổi tỉ số các số hữu tỉ về tỉ số các số nguyên"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 1b",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: đổi tỉ số các số hữu tỉ về tỉ số các số nguyên"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 1c",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: đổi tỉ số các số hữu tỉ về tỉ số các số nguyên"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 1d",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: đổi tỉ số các số hữu tỉ về tỉ số các số nguyên"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 2",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "lập các tỉ lệ thức từ đẳng thức tích, bốn ý"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 3a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 3b",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 3c",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 3d",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 3e",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 3f",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 3g",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 3h",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 4a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 4b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho hiệu"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 4c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "đẳng thức tích hai ẩn đưa về dãy tỉ số rồi dùng tổng"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 4d",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số cho tổ hợp 2x+3y"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 4e",
+   "tu": "—",
+   "sang": "NDB03730",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thức cho tích xy, đặt k"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 4f",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thức cho hiệu bình phương, đặt k"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 5a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp tuyến tính hoặc hiệu"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 5b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp tuyến tính hoặc hiệu"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 5c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp tuyến tính hoặc hiệu"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 5d",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "dạng 4x=3y=2z, chia cho BCNN rồi dùng tổng"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 5e",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thức cho hiệu bình phương, đặt k"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 5f",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thức cho tổng bình phương, đặt k"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 5g",
+   "tu": "—",
+   "sang": "NDB03728",
+   "chac": "cao",
+   "ly_do": "hai dãy tỉ số chung ẩn y, xây cầu rồi dùng tổng"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 5h",
+   "tu": "—",
+   "sang": "NDB03728",
+   "chac": "cao",
+   "ly_do": "hai dãy tỉ số chung ẩn z, xây cầu rồi dùng tổ hợp"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 6",
+   "tu": "—",
+   "sang": "NDB03734",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thuận: tìm hệ số, điền bảng, viết công thức"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 7",
+   "tu": "—",
+   "sang": "NDB03738",
+   "chac": "cao",
+   "ly_do": "tỉ lệ nghịch: tìm hằng số tích, điền bảng, viết công thức"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 8",
+   "tu": "—",
+   "sang": "NDB03735",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thuận hai trường hợp, cho hiệu y1-y2"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 9",
+   "tu": "—",
+   "sang": "NDB03740",
+   "chac": "cao",
+   "ly_do": "hai quan hệ tỉ lệ nghịch nối tiếp, suy ra quan hệ y với z"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 10",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "lời văn công thức bánh, lập tỉ lệ thuận"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 11",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "ba góc tỉ lệ với 3;5;7, chia theo tỉ lệ"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 12",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "số học sinh tỉ lệ với 2:3:5, chia theo tỉ lệ cho x+z-y"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 13",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia tiền tỉ lệ thuận với 6;7;8"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 14",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng số tiền, số kg và giá tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Bài 15",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "giá bằng nhau, số gói và giá mỗi gói tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Nâng cao Bài 1",
+   "tu": "—",
+   "sang": "NDB03743",
+   "chac": "vua",
+   "ly_do": "chứng minh tỉ lệ thức bằng đặt k; cũng có thể xếp nhóm chứng minh tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Nâng cao Bài 2",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số đối xứng, cộng 1, dùng tổng a+b+c khác 0, tính M"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Nâng cao Bài 3",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "vua",
+   "ly_do": "ý a đặt k tính biểu thức, ý b dãy đối xứng; hai dạng, dạng sau thắng"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Nâng cao Bài 4",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "khối lượng bao tỉ lệ 10;6;3 nhân số bao, dùng hiệu tổng"
+  },
+  {
+   "tep": "B080/B080-02.soan.md",
+   "cau": "Nâng cao Bài 5",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "cùng thời gian, thể tích và thời gian bơm 1 m3 tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 1b",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 1c",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 1d",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 1e",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 1f",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "vua",
+   "ly_do": "tìm x trong tỉ lệ thức có giá trị tuyệt đối, thêm phần số hữu tỉ lớp dưới"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 2a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 2b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổ hợp 2x-3y"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 2c",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "đẳng thức tích đưa về tỉ số, bình phương, cho tổng bình phương"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 3a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp tuyến tính"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 3b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổ hợp tuyến tính"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 3c",
+   "tu": "—",
+   "sang": "NDB03728",
+   "chac": "cao",
+   "ly_do": "hai dãy tỉ số chung ẩn b, xây cầu rồi dùng tổ hợp"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 3d",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "dạng 5a=8b=20c, chia cho BCNN rồi dùng tổ hợp"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 4",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "tiền thưởng tỉ lệ với 3,5,7, chia theo tỉ lệ"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 5",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số người và thời gian tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 6",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "lượng chanh, đường, mật ong tỉ lệ thuận"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 7",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số máy và số ngày tỉ lệ nghịch, cho tổng số máy"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 8.1a",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay giá trị biến vào biểu thức đại số"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 8.1b",
+   "tu": "—",
+   "sang": "NDB03989",
+   "chac": "cao",
+   "ly_do": "thay x=-1 vào đa thức một biến, đa thức nên dạng sau thắng"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 8.1c",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay giá trị hai biến vào biểu thức"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 8.2a",
+   "tu": "—",
+   "sang": "NDB03995",
+   "chac": "cao",
+   "ly_do": "cộng hai đa thức một biến"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 8.2b",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "cao",
+   "ly_do": "trừ hai đa thức một biến"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 8.3a",
+   "tu": "—",
+   "sang": "NDB03986",
+   "chac": "cao",
+   "ly_do": "sắp xếp đa thức theo luỹ thừa giảm dần"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 8.3b",
+   "tu": "—",
+   "sang": "NDB03996",
+   "chac": "vua",
+   "ly_do": "cộng và trừ hai đa thức, hai dạng, dạng sau thắng"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 9",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "vua",
+   "ly_do": "thu gọn, cộng trừ, bậc, nghiệm; tổng thành bậc nhất, dạng sau thắng"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 10",
+   "tu": "—",
+   "sang": "NDB03743",
+   "chac": "vua",
+   "ly_do": "chứng minh tỉ lệ thức bằng đặt k; cũng có thể xếp nhóm chứng minh tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 11",
+   "tu": "—",
+   "sang": "NDB03744",
+   "chac": "vua",
+   "ly_do": "dãy tỉ số xoay vòng a/b=b/c=c/d=d/a, đặt k tính biểu thức"
+  },
+  {
+   "tep": "B080/B080-04.soan.md",
+   "cau": "Bài 12",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số nhiều biến đối xứng, cộng 1 để suy ra các số bằng nhau"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "tính chất tích chéo của tỉ lệ thức, chọn đẳng thức đúng"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 3",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x từ tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 5",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "tính chất dãy tỉ số bằng nhau dạng tổng hiệu, trắc nghiệm lý thuyết"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 11",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức chu vi hình chữ nhật"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 12",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức quãng đường từ vận tốc và thời gian"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 13",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay giá trị hai biến vào biểu thức rồi tính"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 14",
+   "tu": "—",
+   "sang": "NDB03984",
+   "chac": "cao",
+   "ly_do": "chọn đa thức một biến trong các biểu thức"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 15",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "cao",
+   "ly_do": "thử các số xem số nào làm đa thức bằng 0"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 16",
+   "tu": "—",
+   "sang": "NDB03987",
+   "chac": "cao",
+   "ly_do": "thu gọn trước rồi xác định bậc"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Câu 17",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số cao nhất"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 1b",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x ở mẫu trong tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 1c",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức có mẫu chứa x"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 1d",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức, x bình phương cho hai giá trị"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 1e",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức đưa về bậc nhất"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 2a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 2b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho hiệu"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 2c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "đẳng thức tích hai ẩn đưa về dãy tỉ số cho tổng; dạng tích chỉ mô tả ba ẩn"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 2d",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng có hệ số"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 2e",
+   "tu": "—",
+   "sang": "NDB03730",
+   "chac": "cao",
+   "ly_do": "tỉ số bằng cho trước và tích hai số, đặt k"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 2f",
+   "tu": "—",
+   "sang": "NDB03731",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số cho hiệu bình phương, đặt k"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 3a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn dạng x:y:z cho tổng đại số"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 3b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho hiệu hai ẩn"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 3c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổng đại số có hệ số"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 3d",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "đẳng thức tích ba ẩn chia cho BCNN cho tổng"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 4",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "cao",
+   "ly_do": "tỉ lệ thuận: tìm hệ số, công thức, tính y"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 5",
+   "tu": "—",
+   "sang": "NDB03738",
+   "chac": "cao",
+   "ly_do": "tỉ lệ nghịch: công thức và điền bảng giá trị"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 6",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "lời văn tỉ số cam xoài cho hiệu, giải bằng dãy tỉ số"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 7",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia tiền tỉ lệ thuận với 6;7;8"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 8",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số máy tỉ lệ với 2;3;4 cho tổng"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 9",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "lời văn công nhân và thời gian tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 10",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "lời văn thợ và số ngày tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 11",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "lời văn số gói và giá tiền tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 12",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "lời văn công nhân và số ngày tỉ lệ nghịch ba tổ"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 13a",
+   "tu": "—",
+   "sang": "NDB03989",
+   "chac": "cao",
+   "ly_do": "tính giá trị đa thức tại hai giá trị của biến"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 13b",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "tính giá trị biểu thức hai biến"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 14",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "vua",
+   "ly_do": "đa thức một biến: bậc hệ số, giá trị, chứng tỏ nghiệm; nhiều ý khác nhau"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 15",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "vua",
+   "ly_do": "thu gọn sắp xếp rồi bậc, hệ số cao nhất, hệ số tự do; nhiều ý"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 16.1a",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc nhất"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 16.1b",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm đa thức bậc nhất có phân số"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 16.1c",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "cao",
+   "ly_do": "tìm nghiệm bằng đặt nhân tử chung"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Đại Bài 16.2",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "cao",
+   "ly_do": "chứng minh hai số là nghiệm bằng thay vào"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Khuyến khích Bài 1",
+   "tu": "—",
+   "sang": "NDB03743",
+   "chac": "vua",
+   "ly_do": "chứng minh biểu thức từ tỉ lệ thức bằng cách đặt k; còn có thể xếp dạng biến đổi"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Khuyến khích Bài 2",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba biến đối xứng, tính biểu thức"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Khuyến khích Bài 3",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: bài toán trộn dung dịch theo tỉ lệ"
+  },
+  {
+   "tep": "B080/B080-05.soan.md",
+   "cau": "Khuyến khích Bài 4",
+   "tu": "—",
+   "sang": "NDB03749",
+   "chac": "vua",
+   "ly_do": "từ ba tích bằng nhau biến đổi chứng minh đẳng thức; có thể xếp chứng minh tỉ số"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TN Bài 1 Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "từ đẳng thức tích lập tỉ lệ thức đúng"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TN Bài 1 Câu 2",
+   "tu": "—",
+   "sang": "NDB03723",
+   "chac": "cao",
+   "ly_do": "rút gọn hai tỉ số xem có lập tỉ lệ thức không"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TN Bài 1 Câu 3",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "chuyển x:y:z thành dãy tỉ số, chưa có dạng riêng"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TN Bài 1 Câu 4",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "vua",
+   "ly_do": "tỉ lệ thuận biết hệ số viết công thức"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TN Bài 2a",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "bậc của đơn thức"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TL Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TL Bài 1b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TL Bài 1c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổng đại số với hệ số"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TL Bài 2.1",
+   "tu": "—",
+   "sang": "NDB03979",
+   "chac": "cao",
+   "ly_do": "thay giá trị biến vào biểu thức"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TL Bài 2.2a",
+   "tu": "—",
+   "sang": "NDB03983",
+   "chac": "cao",
+   "ly_do": "nhân hai đơn thức"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TL Bài 2.2b",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "cao",
+   "ly_do": "cộng trừ đơn thức cùng bậc"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TL Bài 2.3",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "vua",
+   "ly_do": "thu gọn sắp xếp rồi kiểm tra số là nghiệm; hai ý khác dạng"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TL Bài 3.1",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số giấy tỉ lệ với 5;4;3 cho hiệu"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TL Bài 3.2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số người và thời gian tỉ lệ nghịch"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 1 TL Bài 5",
+   "tu": "—",
+   "sang": "NDB03749",
+   "chac": "vua",
+   "ly_do": "từ ba tích bằng nhau chứng minh đẳng thức bằng biến đổi"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TN Bài 1 Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "từ tỉ lệ thức suy ra tỉ số khác bằng hoán vị trung tỉ"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TN Bài 1 Câu 2",
+   "tu": "—",
+   "sang": "NDB03737",
+   "chac": "cao",
+   "ly_do": "tỉ lệ nghịch tìm hệ số tỉ lệ"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TN Bài 1 Câu 3",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức chu vi hình chữ nhật"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TN Bài 1 Câu 4",
+   "tu": "—",
+   "sang": "NDB03988",
+   "chac": "cao",
+   "ly_do": "chỉ ra hệ số cao nhất"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TL Bài 1",
+   "tu": "—",
+   "sang": "NDB03982",
+   "chac": "vua",
+   "ly_do": "đơn thức: thu gọn, hệ số bậc, cộng trừ, tính giá trị; nhiều ý"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TL Bài 2",
+   "tu": "—",
+   "sang": "NDB03991",
+   "chac": "vua",
+   "ly_do": "thu gọn sắp xếp, bậc hệ số, tìm nghiệm bậc nhất; nhiều ý"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TL Bài 3.1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức cho hai giá trị đối"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TL Bài 3.1b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "vua",
+   "ly_do": "đẳng thức tích hai ẩn đưa về dãy tỉ số cho biểu thức tổng"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TL Bài 3.1c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn x:y:z cho tổng đại số"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TL Bài 3.2",
+   "tu": "—",
+   "sang": "NDB03742",
+   "chac": "cao",
+   "ly_do": "số người và số ngày tỉ lệ nghịch ba đội"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 2 TL Bài 5",
+   "tu": "—",
+   "sang": "—",
+   "chac": "—",
+   "ly_do": "THIẾU DẠNG: bài toán trộn dung dịch theo tỉ lệ"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 3 TN Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "từ đẳng thức tích chọn tỉ lệ thức lập được"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 3 TN Câu 2",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 3 TN Câu 3",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức số tiền từ tình huống"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 3 TN Câu 4",
+   "tu": "—",
+   "sang": "NDB03737",
+   "chac": "vua",
+   "ly_do": "cho hệ số tỉ lệ nghịch, tính y khi biết x — hợp cả NDB03737 lẫn NDB03738 (điều phối hạ mức sau kiểm mẫu)",
+   "sua_tay": true
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 3 TL Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 3 TL Bài 1b",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "đẳng thức tích ba ẩn chia cho BCNN"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 3 TL Bài 2.1",
+   "tu": "—",
+   "sang": "NDB03983",
+   "chac": "cao",
+   "ly_do": "nhân các đơn thức rồi tìm bậc"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 3 TL Bài 2.2",
+   "tu": "—",
+   "sang": "NDB03993",
+   "chac": "vua",
+   "ly_do": "thu gọn, tính giá trị, tìm nghiệm đưa về tích; nhiều ý"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 3 TL Bài 3",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "vua",
+   "ly_do": "lời văn lập đẳng thức tích ba số bằng nhau, chia theo tỉ lệ"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 3 TL Bài 5",
+   "tu": "—",
+   "sang": "NDB03747",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba biến đối xứng, tính biểu thức"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TN Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "từ đẳng thức tích chọn tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TN Câu 2",
+   "tu": "—",
+   "sang": "NDB03733",
+   "chac": "vua",
+   "ly_do": "tỉ lệ thuận biết hệ số chọn phát biểu sai"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TN Câu 3",
+   "tu": "—",
+   "sang": "NDB03740",
+   "chac": "cao",
+   "ly_do": "kết hợp tỉ lệ thuận và tỉ lệ nghịch tìm quan hệ x và z"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TN Câu 5",
+   "tu": "—",
+   "sang": "NDB03978",
+   "chac": "cao",
+   "ly_do": "viết biểu thức từ lời mô tả phép tính"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TN Câu 6",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "cao",
+   "ly_do": "thử các giá trị xem là nghiệm của đa thức"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TN Câu 8",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "lời văn số áo và thời gian tỉ lệ thuận"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TL Bài 1a",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TL Bài 1b",
+   "tu": "—",
+   "sang": "NDB03729",
+   "chac": "cao",
+   "ly_do": "đẳng thức tích ba ẩn cho hiệu"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TL Bài 2",
+   "tu": "—",
+   "sang": "NDB03990",
+   "chac": "vua",
+   "ly_do": "thu gọn, bậc, tìm x khi B bằng 8, kiểm tra nghiệm; nhiều ý"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TL Bài 3",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "chia số máy tỉ lệ với 2;3;4 cho tổng"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 4 TL Bài 5",
+   "tu": "—",
+   "sang": "NDB04014",
+   "chac": "cao",
+   "ly_do": "chứng minh tích hai giá trị không dương từ quan hệ hệ số"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 5 TN Câu 1",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "vua",
+   "ly_do": "từ tỉ lệ thức suy ra tích chéo, chọn đẳng thức đúng"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 5 TN Câu 2",
+   "tu": "—",
+   "sang": "NDB03724",
+   "chac": "cao",
+   "ly_do": "từ đẳng thức tích chọn tỉ lệ thức"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 5 TN Câu 3",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức, chọn công thức"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 5 TN Câu 4",
+   "tu": "—",
+   "sang": "NDB03737",
+   "chac": "cao",
+   "ly_do": "tỉ lệ nghịch tìm hệ số tỉ lệ"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 5 TL Bài 1a",
+   "tu": "—",
+   "sang": "NDB03725",
+   "chac": "cao",
+   "ly_do": "tìm x trong tỉ lệ thức bằng tích chéo"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 5 TL Bài 1b",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số hai ẩn cho tổng"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 5 TL Bài 1c",
+   "tu": "—",
+   "sang": "NDB03726",
+   "chac": "cao",
+   "ly_do": "dãy tỉ số ba ẩn cho tổng đại số với hệ số"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 5 TL Bài 2",
+   "tu": "—",
+   "sang": "NDB03741",
+   "chac": "cao",
+   "ly_do": "lời văn công thức làm mứt, hai đại lượng tỉ lệ thuận"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 5 TL Bài 3",
+   "tu": "—",
+   "sang": "NDB03989",
+   "chac": "vua",
+   "ly_do": "thu gọn, bậc, tính P tại các giá trị, chứng minh P(-a)=P(a); nhiều ý"
+  },
+  {
+   "tep": "B080/B080-08.soan.md",
+   "cau": "Đề 5 TL Bài 5",
+   "tu": "—",
+   "sang": "NDB03749",
+   "chac": "vua",
+   "ly_do": "từ ba tích bằng nhau chứng minh đẳng thức bằng biến đổi"
+  }
+ ]
+}

@@ -141,7 +141,7 @@ Thấy trong đề: đề cuối kì II nào cũng có **2–4 câu trắc nghi�
 | 4 | Tìm đa thức dư của đa thức bậc rất cao | f(x) = x²⁰²⁶ + x²⁰²⁵ + … + 1 chia cho x² − 1 ⇒ gọi dư ax + b, thay x = 1, x = −1. | 1 câu · 1 đề — vd B023-03 Đề 7 Bài 5 |
 
 
-> **Ghi chú (A):** Thùy giữ tách các dạng của nhóm 2 và giữ đủ 14 dạng nâng cao (30/11). Bài tự luận nhiều ý ("thu gọn – sắp xếp – bậc – nghiệm") khi phân dạng em gán theo ý khó nhất, trừ khi Thùy chỉ khác.
+> **Ghi chú (A):** Thùy giữ tách các dạng của nhóm 2 và giữ đủ 14 dạng nâng cao (30/11). Bài tự luận nhiều ý ("thu gọn – sắp xếp – bậc – nghiệm") khi phân dạng theo luật `spec-giai-bai.md` §A3: gán theo ý trọng tâm; các ý rải ≥ 2 dạng khác hẳn thì chọn một dạng (dạng sau thắng) ở mức "vừa" ⇒ về hàng chờ duyệt.
 
 ## 3. Chủ đề B (mới) — Biến cố và xác suất của biến cố (Ch VIII, SGK bài 29–30) *(1 chuyên đề, 4 nhóm, 17 dạng)*
 
