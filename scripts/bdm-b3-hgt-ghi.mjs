@@ -46,8 +46,12 @@ try {
   // chủ đề hgt CÓ dạng bài (K9 có thêm "Hình học không gian" rỗng — 23/10)
   const cd = (await c.query(`select cd.id from dai_bdm_chu_de cd where cd.khoi = $1 and cd.nhanh = 'hgt'
      and exists (select 1 from dai_bdm_nhom n join dai_bdm_dang_bai d on d.nhom_id = n.id where n.chu_de_id = cd.id)`, [khoi])).rows
-  if (cd.length !== 1) throw new Error(`khối ${khoi} có ${cd.length} chủ đề vùng hgt — cần đúng 1 để gắn "thiếu dạng"`)
-  const chuDe = cd[0].id
+  // 01/12: K9 từ 27/11 có HAI chủ đề hgt có dạng (Tỉ số lượng giác + Hình học không gian) ⇒ khối nhiều chủ đề phải nói rõ lô này thuộc chủ đề nào:
+  //   --chu-de NCD…  (dạng bài của lô phải thuộc đúng chủ đề đó; câu "thiếu dạng" gắn vào chủ đề đó). Khối một chủ đề: không cần cờ, chạy như cũ.
+  const iCd = process.argv.indexOf('--chu-de'), CHU_DE = iCd >= 0 ? process.argv[iCd + 1] : null
+  if (CHU_DE && !cd.some((x) => x.id === CHU_DE)) throw new Error(`--chu-de ${CHU_DE} không phải chủ đề vùng hgt có dạng bài của khối ${khoi} (có: ${cd.map((x) => x.id).join(', ')})`)
+  if (!CHU_DE && cd.length !== 1) throw new Error(`khối ${khoi} có ${cd.length} chủ đề vùng hgt (${cd.map((x) => x.id).join(', ')}) — thêm --chu-de <mã> để nói lô thuộc chủ đề nào`)
+  const chuDe = CHU_DE ?? cd[0].id
   const hopLe = new Set((await c.query(`select d.id from dai_bdm_dang_bai d join dai_bdm_nhom n on n.id = d.nhom_id where n.chu_de_id = $1`, [chuDe])).rows.map((r) => r.id))
   const sai = kq.filter((r) => r.db && !hopLe.has(r.db))
   if (sai.length) throw new Error('dạng bài không thuộc chủ đề hgt của khối: ' + [...new Set(sai.map((r) => r.db))].slice(0, 5).join(','))

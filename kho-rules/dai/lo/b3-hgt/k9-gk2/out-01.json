@@ -1,0 +1,11 @@
+[
+{"ma_cau":"T309000000033","dang_bai_id":"NDB03713","chac":"cao","ly_do":"Thùng tôn hình trụ: tính thể tích rồi chi phí theo diện tích xung quanh không nắp đáy, nhân đơn giá và số thùng; khớp ví dụ dạng thực tế hình trụ."},
+{"ma_cau":"T309000000034","dang_bai_id":"NDB03717","chac":"cao","ly_do":"Vỏ ốc quế hình nón: thể tích chứa kem, rồi diện tích xung quanh nhân khối lượng trên đơn vị diện tích và số vỏ; khớp ví dụ thực tế hình nón."},
+{"ma_cau":"T309000000035","dang_bai_id":"NDB03713","chac":"cao","ly_do":"Thùng tôn hình trụ: thể tích và chi phí theo diện tích xung quanh không tính nắp đáy; khớp ví dụ dạng thực tế hình trụ."},
+{"ma_cau":"T309000000036","dang_bai_id":"NDB03713","chac":"cao","ly_do":"Khúc gỗ hình trụ: diện tích xung quanh rồi thể tích nhân giá tiền mỗi mét khối; bối cảnh thực tế có giá thành, dạng sau thắng."},
+{"ma_cau":"T309000000037","dang_bai_id":"NDB03713","chac":"cao","ly_do":"Hộp chè hình trụ: tính lượng giấy carton làm hộp kín, tức diện tích toàn phần; bài vật liệu thực tế, dạng sau thắng dạng tính công thức."},
+{"ma_cau":"T309000000038","dang_bai_id":"NDB03713","chac":"vua","ly_do":"Thùng đựng nước hình trụ chỉ hỏi thể tích từ đường kính; có thể là tính công thức thuần NDB03711 hoặc thực tế, nên chưa chắc."},
+{"ma_cau":"T309000000039","dang_bai_id":"NDB03721","chac":"cao","ly_do":"Cốc trụ thả ba viên bi cầu chìm hẳn, xét nước có tràn không; khớp ví dụ kết hợp trụ cầu, dạng sau thắng."},
+{"ma_cau":"T309000000040","dang_bai_id":"NDB03713","chac":"cao","ly_do":"Vỏ hộp hình trụ: thể tích rồi chi phí sản xuất theo diện tích toàn phần nhân đơn giá và số vỏ; bài vật liệu thực tế."},
+{"ma_cau":"T309000000041","dang_bai_id":"NDB03713","chac":"cao","ly_do":"Thùng nước hình trụ: thể tích nước đầy thùng rồi chi phí sơn diện tích xung quanh nhân đơn giá; khớp dạng thực tế hình trụ."}
+]

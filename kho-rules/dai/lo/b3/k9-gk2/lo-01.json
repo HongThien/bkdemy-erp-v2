@@ -1,0 +1,443 @@
+[
+ {
+  "ma_cau": "T1090000002585",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x-5}{\\sqrt{x}}$ và $B=\\dfrac{2x+2\\sqrt{x}}{x-1}-\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}$ với $x>0$, $x\\ne1$.\na) Tính giá trị của biểu thức $A$ khi $x=36$.\nb) Rút gọn biểu thức $B$.\nc) Tìm tất cả giá trị nguyên của $x$ để biểu thức $P=A\\cdot B$ có giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn $B$ bằng cách phân tích tử và mẫu của phân thức thứ nhất; ý c đưa $P$ về dạng số nguyên cộng phân số rồi xét ước, nhớ rằng $x$ nguyên nhưng $\\sqrt{x}$ có thể vô tỉ.\n**Bước 1.** Ý a: kiểm tra $x=36$ thoả điều kiện của đề, tính $\\sqrt{x}$ rồi thay vào $A$.\n**Bước 2.** Ý b: phân tích tử và mẫu của phân thức thứ nhất thành nhân tử để rút gọn nhân tử chung.\n**Bước 3.** Ý b: trừ hai phân thức đã cùng mẫu rồi thu gọn kết quả.\n**Bước 4.** Ý c: nhân $A$ với $B$ đã rút gọn, rồi tách tử của $P$ thành tích với mẫu cộng một hằng số.\n**Bước 5.** Ý c: chia hai trường hợp $x$ là số chính phương hoặc không, tìm điều kiện để $P$ nguyên ở mỗi trường hợp.\n**Chú ý:** s …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000116",
+  "loai": "tu_luan",
+  "de": "Trong kì thi thử vào lớp 10 trường \"THCS&THPT LƯƠNG THẾ VINH\", Dũng phải làm ba bài thi môn Toán, Ngữ văn và Tiếng anh. Biết rằng Dũng được $7{,}5$ điểm môn Ngữ văn và $9$ điểm môn Toán. Hỏi bài thi môn Tiếng anh, bạn cần phải đạt điểm số là bao nhiêu để điểm trung bình của cả ba bài thi ít nhất là $8{,}5$?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điểm trung bình của ba bài là tổng ba điểm chia cho $3$, và \"ít nhất là $8{,}5$\" nghĩa là trung bình lớn hơn hoặc bằng $8{,}5$, nên ta giải một bất phương trình bậc nhất.\n**Bước 1.** Gọi $x$ là điểm môn Tiếng anh rồi viết biểu thức điểm trung bình của ba bài thi.\n**Bước 2.** Lập bất phương trình \"điểm trung bình $\\ge 8{,}5$\", rồi nhân hai vế với $3$ (số dương nên không đổi chiều) để khử mẫu.\n**Bước 3.** Chuyển vế, giải bất phương trình tìm điều kiện của $x$.\n**Bước 4.** Đối chiếu với thang điểm tối đa là $10$ để trả lời Dũng cần đạt điểm tối thiểu là bao nhiêu.\n**Chú ý:** cụm \"ít nhất\" tương ứng với dấu $\\ge$, không phải dấu $>$.\n**Phần 2. Trình bày**\nGọi  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002485",
+  "loai": "tu_luan",
+  "de": "Mô hình màu RGB tạo nên các màu khác nhau bằng cách phối trộn ba màu cơ bản: Đỏ (Red – R), Xanh lục (Green – G) và Xanh lam (Blue – B). Bạn Hưng có 6 thùng sơn được đậy kín và không có nhãn mác, gồm các màu: Đỏ, vàng, cam, xanh lục, nâu, trắng. Xét phép thử “Mở ngẫu nhiên một thùng sơn” và biến cố $A$: “Thùng sơn được mở có màu cơ bản”. Tính xác suất của biến cố $A$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mở ngẫu nhiên một thùng nên sáu màu là sáu kết quả đồng khả năng; xác suất của biến cố bằng số màu cơ bản có trong các thùng chia cho tổng số thùng.\n**Bước 1.** Liệt kê các kết quả có thể xảy ra của phép thử và nêu rõ chúng đồng khả năng.\n**Bước 2.** Đối chiếu từng màu với ba màu cơ bản của mô hình RGB để chọn các kết quả thuận lợi cho biến cố $A$.\n**Bước 3.** Đếm số kết quả thuận lợi rồi lập tỉ số với số phần tử của không gian mẫu và rút gọn.\n**Chú ý:** chỉ những màu cơ bản có mặt trong sáu thùng sơn mới được tính là kết quả thuận lợi.\n**Phần 2. Trình bày**\nKhông gian mẫu $\\Omega$ của phép thử gồm sáu kết quả: đỏ, vàng, cam, xanh lục, nâu, trắng.\nMở ngẫu  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002557",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^2-9x+10=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phương trình không có tổng hệ số đặc biệt và không phân tích được nhân tử trên số hữu tỉ nên dùng biệt thức $\\Delta$.\n**Bước 1.** Xác định các hệ số $a$, $b$, $c$ rồi tính biệt thức $\\Delta=b^2-4ac$.\n**Bước 2.** So sánh $\\Delta$ với $0$ để biết số nghiệm của phương trình.\n**Bước 3.** Áp dụng công thức nghiệm với $\\Delta>0$ để viết hai nghiệm phân biệt.\n**Chú ý:** hệ số $b=-9$ là số lẻ nên dùng $\\Delta$, không dùng $\\Delta'$.\n**Phần 2. Trình bày**\n$x^2-9x+10=0$\nTa có $a=1$, $b=-9$, $c=10$.\n$\\Delta=b^2-4ac=(-9)^2-4\\cdot1\\cdot10=81-40=41>0$\nVì $\\Delta>0$ nên phương trình có hai nghiệm phân biệt:\n$x_1=\\dfrac{9+\\sqrt{41}}{2}$\n$x_2=\\dfrac{9-\\sqrt{41}}{2}$\nVậy ph …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002628",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $x^2-5x-4=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hệ số $b$ lẻ và không nhẩm được nghiệm, nên tính biệt thức $\\Delta$ rồi dùng công thức nghiệm.\n**Bước 1.** Xác định các hệ số $a$, $b$, $c$ của phương trình.\n**Bước 2.** Tính biệt thức $\\Delta$ rồi xét dấu để biết số nghiệm.\n**Bước 3.** Áp dụng công thức nghiệm cho trường hợp $\\Delta$ dương và viết kết luận.\n**Chú ý:** $\\Delta=b^2-4ac$ với $c$ âm thì $-4ac$ là số dương.\n**Phần 2. Trình bày**\nPhương trình $x^2-5x-4=0$ có $a=1$, $b=-5$, $c=-4$.\n$\\Delta=(-5)^2-4\\cdot1\\cdot(-4)=25+16=41$\nVì $\\Delta>0$ nên phương trình có hai nghiệm phân biệt:\n$x_1=\\dfrac{5+\\sqrt{41}}{2}$\n$x_2=\\dfrac{5-\\sqrt{41}}{2}$\nVậy phương trình đã cho có hai nghiệm là $x=\\dfrac{5+\\sqrt{41 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002629",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-2mx-3=0$.\na) Chứng minh phương trình luôn có hai nghiệm phân biệt $x_1$; $x_2$ với mọi $m$.\nb) Tìm $m$ để hai nghiệm $x_1$; $x_2$ thoả mãn $x_1^2+x_2^2=3(x_1+x_2)+4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a tính $\\Delta'$ và chỉ ra nó dương với mọi $m$; ý b dùng định lí Viète để biến đổi hệ thức đề cho thành phương trình theo $m$.\n**Bước 1.** Ý a: xác định $a$, $b'$, $c$ rồi tính $\\Delta'$ vì hệ số của $x$ là số chẵn.\n**Bước 2.** Ý a: chỉ ra $\\Delta'$ bằng một bình phương cộng một số dương nên luôn dương với mọi $m$.\n**Bước 3.** Ý b: nhờ ý a đã có hai nghiệm với mọi $m$ nên được dùng định lí Viète để viết tổng và tích hai nghiệm.\n**Bước 4.** Ý b: biến đổi $x_1^2+x_2^2$ thành biểu thức của tổng và tích rồi thay vào hệ thức đề cho.\n**Bước 5.** Ý b: giải phương trình bậc hai ẩn $m$ vừa lập, rồi kiểm tra điều kiện để kết luận.\n**Chú ý:** các giá trị $m$ tìm đ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002568",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}-1}$ và $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}+\\dfrac{1}{1-\\sqrt{x}}+\\dfrac{2}{x-1}$ với $x\\ge0$, $x\\ne1$.\na) Tính giá trị của $A$ khi $x=9$.\nb) Chứng minh $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+1}$.\nc) Cho $P=A\\cdot B$. Tìm $x$ nguyên dương để $P$ đạt giá trị nhỏ nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a thay giá trị của $\\sqrt{x}$ rồi tính; ý b quy đồng với mẫu chung là tích hai nhân tử; ý c rút gọn $P$, chia tử cho mẫu rồi đánh giá theo $x$ nguyên dương.\n**Bước 1.** Ý a: kiểm tra $x=9$ thoả điều kiện của đề, tính $\\sqrt{x}$ rồi thay vào biểu thức $A$.\n**Bước 2.** Ý b: phân tích $x-1$ thành tích hai nhân tử và đổi dấu phân số có mẫu $1-\\sqrt{x}$ để có mẫu chung.\n**Bước 3.** Ý b: quy đồng, cộng các tử, đưa tử về hằng đẳng thức rồi rút gọn nhân tử chung với mẫu.\n**Bước 4.** Ý c: nhân $A$ với $B$ đã rút gọn ở ý b, các nhân tử giống nhau ở tử và mẫu triệt tiêu.\n**Bước 5.** Ý c: chia tử cho mẫu để viết $P$ thành một số trừ một phân thức có tử là hằng số.\n* …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109010306001",
+  "loai": "tra_loi_ngan",
+  "de": "Trong một xưởng có hai chiếc máy sản xuất cốc giấy. Mỗi giờ máy thứ nhất làm được nhiều hơn máy thứ hai 100 chiếc cốc giấy. Nếu máy thứ nhất làm trong 3 giờ và máy thứ hai làm trong 4 giờ thì cả hai máy làm được 1700 chiếc cốc giấy. Hỏi mỗi giờ mỗi máy làm được bao nhiêu chiếc cốc giấy?",
+  "dap_an": "300; 200",
+  "loi_giai": "Gọi số cốc giấy mà máy thứ nhất và máy thứ hai làm được trong 1 giờ lần lượt là $x,y$ (cốc) ($x,y>0$).\nVì mỗi giờ máy thứ nhất làm được nhiều hơn máy thứ hai 100 chiếc cốc giấy nên ta có PT:\n$x-y=100$ (1)\nMáy thứ nhất làm trong 3 giờ thì được số cốc giấy là: $3x$ (cốc).\nMáy thứ hai làm trong 4 giờ thì được số cốc giấy là: $4y$ (cốc).\nTổng số cốc giấy hai máy làm được khi đó là 1700 cốc nên ta có PT:\n$3x+4y=1700$ (2)\nTừ (1) và (2) ta có hệ PT:\n$$\\begin{cases} x-y=100 \\\\ 3x+4y=1700 \\end{cases}$$\nGiải HPT trên thu được: $x=300;y=200$ (TMĐK).\nVậy mỗi giờ máy thứ nhất làm được 300 cốc, mỗi giờ máy thứ hai làm được 200 cốc.",
+  "nhan_cu": "Giải toán bằng cách lập Hệ phương trình › Bài toán Cổ điển"
+ },
+ {
+  "ma_cau": "T109000000525",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe máy từ $A$ đến $B$ với vận tốc $40$ km/h. Lúc về, cũng trên quãng đường đó xe máy đi với vận tốc $30$ km/h nên thời gian về nhiều hơn thời gian đi là $45$ phút. Tính độ dài quãng đường $AB$.",
+  "dap_an": "90",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đi và về trên cùng một quãng đường, nên lập phương trình từ hiệu hai thời gian bằng $45$ phút (nhớ đổi ra giờ).\n**Bước 1.** Gọi độ dài quãng đường $AB$ là ẩn, nêu điều kiện, và đổi $45$ phút sang giờ cho cùng đơn vị với vận tốc.\n**Bước 2.** Biểu thị thời gian đi và thời gian về theo ẩn bằng công thức thời gian bằng quãng đường chia vận tốc.\n**Bước 3.** Lập phương trình: thời gian về trừ thời gian đi bằng $45$ phút đã đổi.\n**Bước 4.** Quy đồng mẫu số, giải phương trình bậc nhất, đối chiếu điều kiện rồi trả lời kèm đơn vị.\n**Phần 2. Trình bày**\nĐổi $45$ phút $=\\dfrac{3}{4}$ giờ.\nGọi độ dài quãng đường $AB$ là $x$ (km), $x>0$.\nThời gian đi là $\\dfrac{x}{40}$  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000555",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $3\\sqrt{5}-\\sqrt{20}+4\\sqrt{45}-3\\sqrt{80}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các căn đều có thể đưa về cùng một loại căn $\\sqrt{5}$ bằng cách đưa thừa số chính phương ra ngoài dấu căn, rồi cộng trừ các hạng tử cùng chứa căn đó.\n**Bước 1.** Phân tích từng số dưới dấu căn thành tích của một số chính phương với $5$.\n**Bước 2.** Dùng quy tắc khai căn một tích để đưa thừa số chính phương ra ngoài dấu căn, nhân tiếp với hệ số đứng trước căn.\n**Bước 3.** Cộng trừ các hạng tử cùng chứa $\\sqrt{5}$ bằng cách cộng trừ các hệ số, rồi kết luận giá trị biểu thức.\n**Phần 2. Trình bày**\n$3\\sqrt{5}-\\sqrt{20}+4\\sqrt{45}-3\\sqrt{80}$\n$=3\\sqrt{5}-\\sqrt{4 \\cdot 5}+4\\sqrt{9 \\cdot 5}-3\\sqrt{16 \\cdot 5}$\n$=3\\sqrt{5}-2\\sqrt{5}+4 \\cdot 3\\sqrt{5}-3 \\cdot 4\\sq …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000328",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập hệ phương trình:\nĐoàn khách $250$ người gồm người lớn và trẻ em tham gia trải nghiệm tại một khu du lịch. Biết giá vé vào cổng của khu du lịch này: người lớn là $80\\,000$ đồng/vé, trẻ em là $60\\,000$ đồng/vé. Do đang thực hiện chương trình khuyến mại nên giảm $5\\%$ cho mỗi vé vào cổng của trẻ em. Vì vậy đoàn khách chỉ phải trả tổng số tiền là $14\\,480\\,000$ đồng. Hỏi đoàn khách có bao nhiêu người lớn, bao nhiêu trẻ em?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khuyến mại chỉ giảm giá vé của trẻ em, nên phải tính giá vé trẻ em sau giảm trước khi lập phương trình về tiền.\n**Bước 1.** Chọn hai ẩn là số người lớn và số trẻ em, nêu điều kiện là các số nguyên dương.\n**Bước 2.** Lập phương trình thứ nhất từ tổng số người của đoàn khách.\n**Bước 3.** Tính giá vé trẻ em sau khi giảm rồi lập phương trình thứ hai từ tổng số tiền phải trả.\n**Bước 4.** Giải hệ bằng phương pháp thế, đối chiếu điều kiện và trả lời đủ cả hai câu hỏi của đề.\n**Phần 2. Trình bày**\nGọi $x$ là số người lớn, $y$ là số trẻ em của đoàn khách ($x,y\\in\\mathbb{N}^*$).\nĐoàn khách có $250$ người nên $x+y=250$ (1).\nGiá vé của một trẻ em sau khi giảm $5\\%$ là …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002638",
+  "loai": "tu_luan",
+  "de": "Độ dài một cú nhảy ba bước (đơn vị: mét) của $40$ vận động viên trong lúc tập luyện được ghi lại ở bảng tần số ghép nhóm sau:\n$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Độ dài (mét)} & [10;11) & [11;12) & [12;13) & [13;14) & [14;15) \\\\ \\hline \\text{Tần số} & 18 & 10 & 6 & 4 & 2 \\\\ \\hline\\end{array}$\nXác định tần số và tần số tương đối của nhóm $[13;14)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tần số của một nhóm đọc thẳng từ bảng, còn tần số tương đối bằng tần số của nhóm chia cho tổng số liệu rồi đổi ra phần trăm.\n**Bước 1.** Tìm trong bảng cột của nhóm $[13;14)$ để đọc tần số của nhóm đó.\n**Bước 2.** Xác định tổng số liệu của mẫu và kiểm tra bằng cách cộng các tần số trong bảng.\n**Bước 3.** Lập tỉ số giữa tần số của nhóm và tổng số liệu rồi đổi sang phần trăm.\n**Chú ý:** tổng các tần số tương đối của mọi nhóm phải bằng $100\\%$ nên có thể dùng để kiểm tra kết quả.\n**Phần 2. Trình bày**\nTần số của nhóm $[13;14)$ là $4$.\nTổng số liệu của mẫu là $n=18+10+6+4+2=40$ (đúng với đề bài).\nTần số tương đối của nhóm $[13;14)$ là:\n$\\dfrac{4}{40}\\cdot100\\% …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002483",
+  "loai": "tu_luan",
+  "de": "Xét phép thử \"Gieo một xúc xắc một lần\".\n1) Viết không gian mẫu của phép thử đó.\n2) Tính xác suất của biến cố: \"Mặt xuất hiện của xúc xắc có số chấm là số nguyên tố\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** gieo xúc xắc cân đối có sáu kết quả đồng khả năng, nên xác suất của một biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả.\n**Bước 1.** Liệt kê mọi số chấm có thể xuất hiện trên mặt xúc xắc để viết không gian mẫu và đếm số phần tử của nó.\n**Bước 2.** Nêu rõ các kết quả đồng khả năng vì xúc xắc cân đối, đây là điều kiện để dùng được công thức tính xác suất.\n**Bước 3.** Xét lần lượt từng số trong không gian mẫu để chọn ra các số nguyên tố, nhớ rằng số $1$ không phải là số nguyên tố.\n**Bước 4.** Lập tỉ số giữa số kết quả thuận lợi và số phần tử của không gian mẫu rồi rút gọn phân số.\n**Chú ý:** số nguyên tố là số tự nhiên lớn hơn $1$ chỉ có hai ước là …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002539",
+  "loai": "tu_luan",
+  "de": "Một hộp có $12$ tấm thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;12$; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử \"Rút ngẫu nhiên một thẻ trong hộp\".\na) Viết không gian mẫu của phép thử.\nb) Tính xác suất của biến cố $M$: \"Thẻ được rút ra ghi số chia hết cho $3$\".\nc) Tính xác suất của biến cố $N$: \"Thẻ được rút ra ghi số nguyên tố\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** liệt kê đủ mọi kết quả của phép thử, rồi với mỗi biến cố đếm các kết quả thuận lợi và lấy tỉ số với số kết quả của không gian mẫu.\n**Bước 1.** Ý a: nhận ra mỗi lần rút cho một kết quả là số ghi trên thẻ, rồi liệt kê đủ các kết quả có thể.\n**Bước 2.** Ý b: chọn trong không gian mẫu các số chia hết cho $3$ và đếm số kết quả thuận lợi cho biến cố $M$.\n**Bước 3.** Ý c: chọn trong không gian mẫu các số nguyên tố, lưu ý số $1$ không phải số nguyên tố, rồi đếm cho biến cố $N$.\n**Bước 4.** Ý b, c: tính xác suất bằng tỉ số giữa số kết quả thuận lợi và số kết quả của không gian mẫu, sau đó rút gọn phân số.\n**Chú ý:** phải nói rõ các kết quả đồng khả năng trước khi d …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000541",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $A=\\sqrt{20}+\\dfrac{1}{3}\\sqrt{45}-0{,}75\\sqrt{80}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cả ba căn đều đưa được về cùng một dạng $k\\sqrt{5}$ bằng cách đưa thừa số ra ngoài dấu căn, rồi cộng trừ các hạng tử cùng chứa $\\sqrt{5}$.\n**Bước 1.** Phân tích số dưới mỗi dấu căn thành tích của một số chính phương và một số nhỏ nhất có thể, ở đây là $5$.\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn bằng quy tắc khai căn một tích.\n**Bước 3.** Nhân các hệ số ở ngoài với nhau, nhớ nhân cả hệ số $\\dfrac{1}{3}$ và $0{,}75$.\n**Bước 4.** Cộng trừ các số hạng cùng chứa $\\sqrt{5}$ bằng cách cộng trừ các hệ số.\n**Phần 2. Trình bày**\n$A=\\sqrt{20}+\\dfrac{1}{3}\\sqrt{45}-0{,}75\\sqrt{80}$\n$=\\sqrt{4 \\cdot 5}+\\dfrac{1}{3}\\sqrt{9 \\cdot 5}-0{,}75\\sqrt{16 \\cdot 5}$ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000552",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình:\nĐể chở hết 60 tấn hàng, một đội xe dự định dùng một số xe cùng loại. Lúc sắp khởi hành 3 xe phải điều đi làm việc khác. Vì vậy, mỗi xe còn lại phải chở nhiều hơn dự định 1 tấn hàng mới hết số hàng đó. Tính số xe lúc đầu của đội, biết rằng khối lượng hàng mỗi xe phải chở là như nhau.",
+  "dap_an": "15",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tổng hàng $60$ tấn không đổi; khối lượng mỗi xe chở $=\\dfrac{60}{\\text{số xe}}$, và lúc sau mỗi xe chở hơn lúc đầu $1$ tấn.\n**Bước 1.** Gọi số xe lúc đầu là $x$ (xe), nêu điều kiện cho $x$ (là số nguyên dương và lớn hơn $3$ vì có $3$ xe bị điều đi).\n**Bước 2.** Biểu diễn khối lượng mỗi xe chở theo dự định ($x$ xe) và theo thực tế ($x-3$ xe) bằng phân thức.\n**Bước 3.** Lập phương trình từ quan hệ \"thực tế hơn dự định $1$ tấn\", rồi quy đồng, khử mẫu để đưa về phương trình bậc hai.\n**Bước 4.** Phân tích vế trái thành nhân tử để giải, loại nghiệm không thoả điều kiện rồi kết luận.\n**Phần 2. Trình bày**\nGọi số xe lúc đầu của đội là $x$ (xe), điều kiện $x\\in\\mat …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000019",
+  "loai": "tu_luan",
+  "de": "Xác định toạ độ giao điểm của hai đường thẳng: $(d)\\colon x-3y+5=0$ và $(d')\\colon 2x+y-18=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** toạ độ giao điểm là nghiệm của hệ gồm hai phương trình đường thẳng.\n**Bước 1.** Lập hệ hai phương trình bậc nhất hai ẩn từ hai đường thẳng đã cho.\n**Bước 2.** Chọn ẩn có hệ số $\\pm1$ ở một phương trình để rút ra theo ẩn kia, vì như vậy sẽ không xuất hiện phân số.\n**Bước 3.** Thế biểu thức vừa rút vào phương trình còn lại để được phương trình một ẩn và giải nó.\n**Bước 4.** Thay giá trị tìm được vào biểu thức đã rút để tìm ẩn còn lại, rồi viết toạ độ giao điểm.\n**Phần 2. Trình bày**\nToạ độ giao điểm của $(d)$ và $(d')$ là nghiệm của hệ phương trình $\\begin{cases} x-3y+5=0 \\\\ 2x+y-18=0 \\end{cases}$\nTừ phương trình thứ nhất, ta có $x=3y-5$ (1).\nThế vào phương  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002457",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(m-3)x^2$ (với $m\\ne3$) có đồ thị là parabol $(P)$.\na) Tìm $m$ để $(P)$ đi qua điểm $K(-3;18)$.\nb) Với $m$ tìm được ở câu a, tìm toạ độ giao điểm của $(P)$ với đường thẳng $(d)$: $y=-7x+4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điểm thuộc đồ thị thì toạ độ của nó thoả mãn công thức hàm số; giao điểm của parabol và đường thẳng có hoành độ là nghiệm của phương trình hoành độ giao điểm.\n**Bước 1.** Ý a: thay toạ độ điểm $K$ vào công thức hàm số để lập phương trình với ẩn $m$.\n**Bước 2.** Ý a: giải phương trình tìm $m$ rồi đối chiếu với điều kiện $m\\ne3$ của đề.\n**Bước 3.** Ý b: thay giá trị $m$ vừa tìm để có hàm số cụ thể, rồi lập phương trình hoành độ giao điểm của $(P)$ và $(d)$.\n**Bước 4.** Ý b: đưa phương trình về dạng bậc hai và giải bằng công thức nghiệm với $\\Delta$.\n**Bước 5.** Ý b: thay từng hoành độ vừa tìm vào công thức hàm số để có tung độ, rồi viết toạ độ các giao điểm. …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002499",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}-3}{\\sqrt{x}+2}$ và $B=\\dfrac{3}{\\sqrt{x}-3}-\\dfrac{2}{\\sqrt{x}+3}-\\dfrac{4\\sqrt{x}}{9-x}$ với $x\\ge0$, $x\\ne9$.\n1) Tính giá trị của biểu thức $A$ tại $x=25$.\n2) Rút gọn biểu thức $B$.\n3) Với $P=A\\cdot B$, tìm các số thực $x$ để biểu thức $P$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn $B$ bằng cách đổi dấu mẫu $9-x$ rồi quy đồng; $P=A\\cdot B$ gọn thành phân thức có tử là hằng số nên chặn $P$ trong một khoảng rồi tìm $x$ ứng với từng giá trị nguyên.\n**Bước 1.** Ý 1: kiểm tra $x=25$ thoả điều kiện xác định, tính $\\sqrt{x}$ rồi thay vào $A$.\n**Bước 2.** Ý 2: viết $9-x$ thành tích có dấu trừ của hai nhân tử, rồi quy đồng ba phân thức của $B$ về mẫu chung $(\\sqrt{x}-3)(\\sqrt{x}+3)$.\n**Bước 3.** Cộng các tử, thu gọn rồi đặt nhân tử chung để rút gọn với mẫu.\n**Bước 4.** Ý 3: nhân $A$ với $B$ để $P$ chỉ còn một phân thức, sau đó dùng $\\sqrt{x}\\ge0$ để chặn $P$ trong một khoảng.\n**Bước 5.** Liệt kê các số nguyên nằm trong khoảng đó, với  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002655",
+  "loai": "tu_luan",
+  "de": "Cho các biểu thức $A=\\dfrac{2\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{\\sqrt{x}}{\\sqrt{x}-3}-\\dfrac{3x+3}{x-9}$; $B=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-3}$ với $x\\ge0$, $x\\ne9$.\na) Tính giá trị của biểu thức $B$ tại $x=25$.\nb) Rút gọn biểu thức $P=A:B$.\nc) Tìm $x$ nguyên bé nhất để $P\\ge-\\dfrac{1}{2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a chỉ cần thay $\\sqrt{x}$ vào $B$; ý b rút gọn $A$ bằng mẫu chung $x-9$ rồi chia cho $B$; ý c dùng $P$ đã rút gọn để xét dấu hiệu $P-\\left(-\\dfrac{1}{2}\\right)$.\n**Bước 1.** Ý a: kiểm tra $x=25$ thoả điều kiện của đề, tính $\\sqrt{x}$ rồi thay vào biểu thức $B$.\n**Bước 2.** Ý b: phân tích $x-9$ thành tích hai nhân tử để quy đồng ba phân thức của $A$ về cùng mẫu.\n**Bước 3.** Ý b: cộng trừ các tử, thu gọn rồi đặt nhân tử chung $\\sqrt{x}+1$ ở tử của $A$.\n**Bước 4.** Ý b: đổi phép chia $A:B$ thành phép nhân với phân thức nghịch đảo của $B$, rồi rút gọn các nhân tử chung.\n**Bước 5.** Ý c: chuyển vế, quy đồng, xét dấu tử và mẫu của hiệu $P-\\left(-\\dfrac{1}{2}\\r …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000060",
+  "loai": "tu_luan",
+  "de": "Bạn Hoa dự định dùng hết số tiền $600$ nghìn đồng để mua một số chiếc áo đồng giá tặng các bạn có hoàn cảnh khó khăn. Khi đến cửa hàng, loại áo mà bạn Hoa dự định mua được giảm giá $30$ nghìn đồng/chiếc. Do vậy bạn Hoa đã mua số lượng áo gấp $1{,}25$ lần so với số lượng dự định. Tính giá tiền mỗi chiếc áo mà bạn Hoa đã mua.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số áo mua được bằng tổng tiền chia giá một chiếc; giá thực mua thấp hơn giá dự định $30$ nghìn đồng và số áo thực mua bằng $1{,}25$ lần số áo dự định.\n**Bước 1.** Gọi ẩn là giá tiền mỗi chiếc áo thực mua (đúng đại lượng đề hỏi) rồi suy ra giá dự định theo ẩn.\n**Bước 2.** Biểu diễn số áo dự định mua và số áo thực mua theo ẩn, cùng chia số tiền $600$ nghìn đồng.\n**Bước 3.** Viết quan hệ số áo thực mua gấp $1{,}25$ lần số áo dự định để lập phương trình chứa ẩn ở mẫu, rút gọn rồi nhân chéo.\n**Bước 4.** Giải phương trình bậc nhất vừa có, kiểm tra điều kiện và số áo là số nguyên rồi trả lời.\n**Phần 2. Trình bày**\nGọi giá tiền mỗi chiếc áo bạn Hoa đã mua là $x$ ( …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000521",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{60}{x}=\\dfrac{90}{x+20}$.",
+  "dap_an": "40",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ẩn nằm ở mẫu nên phải nêu điều kiện xác định trước, khử mẫu rồi đối chiếu nghiệm với điều kiện.\n**Bước 1.** Tìm điều kiện để cả hai mẫu số khác $0$.\n**Bước 2.** Khử mẫu bằng cách nhân hai vế với mẫu chung $x(x+20)$ để được phương trình không còn ẩn ở mẫu.\n**Bước 3.** Giải phương trình bậc nhất một ẩn vừa thu được: chuyển các hạng tử chứa $x$ về một vế.\n**Bước 4.** Đối chiếu nghiệm với điều kiện xác định rồi kết luận.\n**Phần 2. Trình bày**\nĐiều kiện xác định: $x\\ne0$ và $x\\ne-20$.\nNhân hai vế với $x(x+20)$ ta được:\n$60(x+20)=90x$\n$60x+1200=90x$\n$60x-90x=-1200$\n$-30x=-1200$\n$x=40$\nGiá trị $x=40$ thoả mãn điều kiện xác định.\nVậy phương trình đã cho có nghiệm  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000509",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} x+y+2(x-y)=0 \\\\ 2(x+y)+3(x-y)=2 \\end{cases}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi phương trình có ngoặc, nên phải **bỏ ngoặc và thu gọn** về dạng $ax+by=c$ rồi mới chọn cách giải hệ.\n**Bước 1.** Bỏ ngoặc, nhóm các hạng tử cùng biến ở từng phương trình để đưa hệ về dạng $ax+by=c$.\n**Bước 2.** Quan sát hệ số của $y$ ở hai phương trình mới: chúng bằng nhau nên trừ từng vế hai phương trình sẽ khử được $y$ (phương pháp cộng đại số).\n**Bước 3.** Tìm $x$ từ phương trình một ẩn vừa có, rồi thay vào một phương trình của hệ để tìm $y$.\n**Bước 4.** Thử lại cặp nghiệm trong cả hai phương trình ban đầu rồi kết luận.\n**Phần 2. Trình bày**\nPhương trình thứ nhất: $x+y+2(x-y)=0$, suy ra $x+y+2x-2y=0$, suy ra $3x-y=0$.\nPhương trình thứ hai: $2(x+y)+3 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002454",
+  "loai": "tu_luan",
+  "de": "Hai bạn nam Huy, Việt và ba bạn nữ Nga, Thảo, Diệp tham gia đội vẽ lịch Tết của lớp 9M. Cô giáo chọn ngẫu nhiên hai bạn để lên ý tưởng, chủ đề cho lịch Tết.\na) Liệt kê các cách chọn ngẫu nhiên hai bạn để lên ý tưởng, chủ đề cho lịch Tết.\nb) Tính xác suất của mỗi biến cố sau:\nA: “Trong hai bạn được chọn ra, có một bạn nam và một bạn nữ”.\nB: “Trong hai bạn được chọn ra có bạn Việt”.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi cách chọn là một cặp hai bạn không phân biệt thứ tự; liệt kê đủ các cặp để có không gian mẫu, rồi đếm các cặp thuận lợi cho từng biến cố.\n**Bước 1.** Ý a: liệt kê có hệ thống, lần lượt ghép mỗi bạn với các bạn đứng sau để không sót và không lặp cặp.\n**Bước 2.** Ý a: đếm số cặp để biết số phần tử của không gian mẫu và nêu rõ các kết quả đồng khả năng.\n**Bước 3.** Ý b: viết ra các cặp thuận lợi cho biến cố $A$ (một nam, một nữ) rồi đếm.\n**Bước 4.** Ý b: viết ra các cặp thuận lợi cho biến cố $B$ (có bạn Việt) rồi đếm.\n**Bước 5.** Ý b: lấy số kết quả thuận lợi chia cho số phần tử của không gian mẫu và rút gọn phân số.\n**Chú ý:** cặp (Huy; Việt) và cặp (Việ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109010302021",
+  "loai": "tra_loi_ngan",
+  "de": "Hai công nhân cùng sơn cửa cho một công trình trong 6 ngày thì xong việc. Nếu người thứ nhất làm một mình trong 15 ngày, sau đó có thêm người thứ hai đến làm tiếp trong 1 ngày nữa thì xong việc. Hỏi mỗi người nếu làm một mình thì mất bao lâu để xong việc.",
+  "dap_an": "18;9",
+  "loi_giai": "Gọi số ngày mà người thứ nhất và người thứ hai làm một mình xong công việc lần lượt là $x,y$ (ngày) ($x,y>6$).\nMỗi ngày người thợ thứ nhất làm được $\\dfrac{1}{x}$ công việc.\nMỗi ngày người thợ thứ hai làm được $\\dfrac{1}{y}$ công việc.\nHai người cùng làm thì sau $6$ ngày xong việc nên mỗi ngày hai người làm được $\\dfrac{1}{6}$ công việc.\nDo đó ta có PT: $\\dfrac{1}{x} + \\dfrac{1}{y} = \\dfrac{1}{6}$ (1).\nNếu người thứ nhất làm một mình trong $15$ ngày, sau đó có thêm người thứ hai đến làm tiếp trong $1$ ngày nữa thì xong việc.\nDo đó ta có PT:\n$15 \\cdot \\dfrac{1}{x} + (\\dfrac{1}{x} + \\dfrac{1}{y}) \\cdot 1 = 1$\n$16 \\cdot \\dfrac{1}{x} + \\dfrac{1}{y} = 1$ (2)\nTừ (1) và (2) ta có Hệ PT:$$\\begin{cas …",
+  "nhan_cu": "Giải toán bằng cách lập Hệ phương trình › Bài toán Công việc chung - riêng"
+ },
+ {
+  "ma_cau": "T109000000528",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $3x-5-2x>25+4x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn hai vế rồi chuyển các hạng tử chứa $x$ về một vế; khi chia cho số âm thì đổi chiều bất đẳng thức.\n**Bước 1.** Thu gọn vế trái bằng cách cộng các hạng tử đồng dạng chứa $x$.\n**Bước 2.** Chuyển các hạng tử chứa $x$ sang một vế và các số sang vế còn lại, nhớ đổi dấu khi chuyển vế.\n**Bước 3.** Chia hai vế cho hệ số của $x$; hệ số này là số âm nên phải đổi chiều bất đẳng thức, rồi kết luận.\n**Phần 2. Trình bày**\n$3x-5-2x>25+4x$\n$x-5>25+4x$\n$x-4x>25+5$\n$-3x>30$\n$x<-10$ (chia hai vế cho $-3<0$ nên đổi chiều)\nVậy nghiệm của bất phương trình là $x<-10$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002511",
+  "loai": "tra_loi_ngan",
+  "de": "Cho phương trình $x^2-3x+m-1=0$. Tìm $m$ để phương trình có hai nghiệm $x_1$, $x_2$ thoả mãn $2x_1-5x_2=-8$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hệ thức của đề không đối xứng nên không đổi được thành tổng và tích; ghép nó với tổng hai nghiệm của Viète để tìm từng nghiệm, rồi suy ra $m$ qua tích hai nghiệm.\n**Bước 1.** Tính biệt thức $\\Delta$ để tìm điều kiện của $m$ cho phương trình có hai nghiệm.\n**Bước 2.** Viết hệ thức Viète cho tổng và tích của hai nghiệm.\n**Bước 3.** Lập hệ gồm tổng hai nghiệm và hệ thức của đề rồi giải hệ để tìm $x_1$, $x_2$.\n**Bước 4.** Thay hai nghiệm vừa tìm vào tích hai nghiệm để tìm $m$, rồi đối chiếu với điều kiện ở bước 1.\n**Chú ý:** chỉ được dùng định lí Viète sau khi đã chỉ ra phương trình có hai nghiệm.\n**Phần 2. Trình bày**\nPhương trình $x^2-3x+m-1=0$ có $a=1$, $b= …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002556",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^2-6x+5=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** xét tổng ba hệ số $a+b+c$ trước khi dùng công thức nghiệm, vì nếu tổng bằng $0$ thì có ngay một nghiệm.\n**Bước 1.** Xác định các hệ số $a$, $b$, $c$ của phương trình bậc hai đã cho.\n**Bước 2.** Tính tổng $a+b+c$ để nhận ra phương trình có nghiệm đặc biệt $x=1$.\n**Bước 3.** Dùng tích hai nghiệm bằng $\\dfrac{c}{a}$ để suy ra nghiệm còn lại rồi kết luận.\n**Chú ý:** nếu tổng ba hệ số khác $0$ thì thử $a-b+c$, rồi mới dùng $\\Delta$.\n**Phần 2. Trình bày**\n$x^2-6x+5=0$\nTa có $a=1$, $b=-6$, $c=5$.\nVì $a+b+c=1-6+5=0$\nnên phương trình có hai nghiệm $x_1=1$ và $x_2=\\dfrac{c}{a}=5$.\nVậy phương trình đã cho có hai nghiệm là $x=1$; $x=5$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002602",
+  "loai": "tu_luan",
+  "de": "Một ô tô và một xe máy cùng khởi hành để đi từ $A$ đến $B$. Do vận tốc của ô tô lớn hơn vận tốc xe máy là $20$ km/h nên ô tô đến $B$ sớm hơn xe máy $30$ phút. Tính vận tốc mỗi xe biết quãng đường $AB$ dài $120$ km.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai xe đi cùng một quãng đường nên thời gian bằng quãng đường chia vận tốc; hiệu hai thời gian chính là $30$ phút đổi ra giờ.\n**Bước 1.** Đổi $30$ phút ra giờ, gọi vận tốc xe máy là $x$ và nêu điều kiện của $x$.\n**Bước 2.** Biểu diễn vận tốc ô tô theo $x$, rồi viết thời gian mỗi xe đi hết quãng đường $AB$ bằng $t=\\dfrac{S}{v}$.\n**Bước 3.** Ô tô đến sớm hơn nên xe máy đi lâu hơn; lập phương trình từ hiệu hai thời gian.\n**Bước 4.** Quy đồng, khử mẫu để đưa về phương trình bậc hai rồi giải bằng biệt thức $\\Delta'$.\n**Bước 5.** Đối chiếu nghiệm với điều kiện, tính vận tốc ô tô và kết luận cả hai vận tốc kèm đơn vị.\n**Chú ý:** vận tốc tính bằng km/h thì thời gi …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002500",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một người dự định lái xe máy từ Hà Nội đến Hải Phòng dài $120\\ \\text{km}$ với vận tốc không đổi. Sau khi đi được $\\dfrac{1}{2}$ quãng đường với vận tốc ban đầu, người đó nghỉ $30$ phút. Để đến nơi đúng thời gian dự định, người đó tăng vận tốc thêm $10\\ \\text{km}$ mỗi giờ. Tính vận tốc ban đầu của xe máy (đơn vị: $\\text{km/h}$).",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thời gian thực tế gồm thời gian đi nửa quãng đường đầu, thời gian nghỉ và thời gian đi nửa quãng đường sau; cho tổng này bằng thời gian dự định để lập phương trình.\n**Bước 1.** Đổi $30$ phút ra giờ, gọi vận tốc ban đầu là ẩn $x$ và nêu điều kiện của ẩn.\n**Bước 2.** Tính thời gian dự định đi hết $120\\ \\text{km}$ và thời gian đi nửa quãng đường đầu với vận tốc ban đầu.\n**Bước 3.** Biểu diễn vận tốc ở nửa quãng đường sau theo $x$, từ đó tính thời gian đi nửa quãng đường sau.\n**Bước 4.** Lập phương trình: thời gian đi nửa đầu cộng thời gian nghỉ cộng thời gian đi nửa sau bằng thời gian dự định, rồi quy đồng về phương trình bậc hai.\n**Bước 5.** Giải phương trìn …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002658",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một mảnh vườn hình chữ nhật trước đây có chu vi là $124$ m. Người ta mở rộng chiều dài thêm $5$ m, chiều rộng thêm $3$ m, do đó diện tích mảnh vườn tăng thêm $255\\ \\text{m}^2$. Tính chiều dài và chiều rộng mảnh vườn lúc đầu.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chu vi cho biết tổng chiều dài và chiều rộng, nên chỉ cần một ẩn; diện tích mới bằng diện tích cũ cộng thêm $255\\ \\text{m}^2$.\n**Bước 1.** Tính nửa chu vi rồi gọi chiều dài lúc đầu là $x$, biểu diễn chiều rộng theo $x$.\n**Bước 2.** Viết các kích thước mới và diện tích mới của mảnh vườn theo $x$.\n**Bước 3.** Lập phương trình diện tích mới bằng diện tích cũ cộng $255\\ \\text{m}^2$, rồi khai triển và thu gọn.\n**Bước 4.** Giải phương trình, đối chiếu điều kiện rồi tính chiều rộng và kết luận kèm đơn vị.\n**Chú ý:** chu vi là gấp đôi tổng hai kích thước, không phải tổng hai kích thước.\n**Phần 2. Trình bày**\nNửa chu vi mảnh vườn là $124:2=62$ (m).\nGọi chiều dài lú …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002650",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $P=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}-\\dfrac{x-2\\sqrt{x}}{x-4}$; $Q=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}$ với $x\\ge0$, $x\\ne4$.\na) Tính giá trị của $Q$ khi $x=9$.\nb) Rút gọn $P$.\nc) Biết $M=P:Q$. Tìm giá trị nguyên của $x$ để $M^2<\\dfrac14$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a chỉ cần thay giá trị của $\\sqrt{x}$; ý b quy đồng ba phân thức rồi phân tích tử thành nhân tử để rút gọn; ý c dùng $P$ vừa rút gọn để lập $M$, rồi đưa bất phương trình về so sánh $M$ với một số.\n**Bước 1.** Ý a: kiểm tra $x=9$ có thoả điều kiện xác định không, rồi thay $\\sqrt{x}$ bằng giá trị tương ứng vào $Q$.\n**Bước 2.** Ý b: phân tích mẫu $x-4$ thành tích hai nhân tử để chọn mẫu chung cho cả ba phân thức.\n**Bước 3.** Ý b: quy đồng, cộng trừ các tử (cẩn thận dấu khi trừ cả một tử), thu gọn tử thành đa thức bậc hai theo $\\sqrt{x}$ rồi phân tích tử thành nhân tử để rút gọn.\n**Bước 4.** Ý c: lập $M=P:Q$ bằng cách nhân $P$ với nghịch đảo của $Q$ rồi rút  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000225",
+  "loai": "tu_luan",
+  "de": "Một khu đất hình chữ nhật có chu vi bằng 400 m. Nếu tăng chiều dài thêm 6 m và giảm chiều rộng 6 m thì diện tích khu đất giảm 276 $m^2$. Tính chiều dài và chiều rộng của khu đất đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đề cho hai điều kiện độc lập (chu vi và độ giảm diện tích), mỗi điều kiện cho một phương trình, hai phương trình tạo thành hệ hai ẩn.\n**Bước 1.** Chọn ẩn là chiều dài và chiều rộng của khu đất, nêu điều kiện (chiều rộng phải lớn hơn $6$ m để còn giảm được).\n**Bước 2.** Từ chu vi $400$ m suy ra tổng chiều dài và chiều rộng, đó là phương trình thứ nhất.\n**Bước 3.** Biểu diễn diện tích sau khi thay đổi kích thước rồi lập phương trình thứ hai từ việc diện tích mới nhỏ hơn diện tích cũ $276$ $m^2$.\n**Bước 4.** Phá ngoặc để số hạng $xy$ triệt tiêu, thu về phương trình bậc nhất rồi giải hệ bằng phương pháp cộng đại số.\n**Bước 5.** Đối chiếu điều kiện và trả lời c …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002627",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $2x^2-5x+3=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nếu tổng ba hệ số $a+b+c$ bằng $0$ thì $x=1$ là một nghiệm và nghiệm còn lại bằng $\\dfrac{c}{a}$.\n**Bước 1.** Chỉ ra các hệ số $a$, $b$, $c$ của phương trình bậc hai đã cho.\n**Bước 2.** Tính tổng $a+b+c$ để nhận ra dấu hiệu nhẩm nghiệm.\n**Bước 3.** Viết hai nghiệm theo dấu hiệu đã nhận ra rồi kết luận.\n**Chú ý:** phải tính đúng dấu của $b$ khi cộng ba hệ số.\n**Phần 2. Trình bày**\nPhương trình $2x^2-5x+3=0$ có $a=2$, $b=-5$, $c=3$.\nTa có $a+b+c=2+(-5)+3=0$.\nDo đó phương trình có hai nghiệm $x_1=1$; $x_2=\\dfrac{c}{a}=\\dfrac{3}{2}$.\nVậy phương trình đã cho có hai nghiệm là $x=1$ và $x=\\dfrac{3}{2}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002464",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{2}{\\sqrt{x}-2}$ và $B=\\dfrac{3}{\\sqrt{x}-2}+\\dfrac{\\sqrt{x}+1}{\\sqrt{x}+2}-\\dfrac{2\\sqrt{x}}{4-x}$ với $x\\ge0$, $x\\ne4$.\n1) Tính giá trị của biểu thức $A$ khi $x=64$.\n2) Chứng minh rằng $B=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}$.\n3) Cho $P=\\dfrac{A}{B}$. Tìm các giá trị của $x$ để $P\\ge\\dfrac{2}{x+2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn $B$ bằng cách đổi dấu mẫu $4-x$ rồi quy đồng; sau đó $P=A:B$ gọn thành một phân thức và so sánh với $\\dfrac{2}{x+2}$ bằng cách lập hiệu.\n**Bước 1.** Ý 1: kiểm tra $x=64$ thoả điều kiện xác định, tính $\\sqrt{x}$ rồi thay vào $A$ để tính giá trị.\n**Bước 2.** Ý 2: viết $4-x$ thành tích có dấu trừ của hai nhân tử, rồi quy đồng ba phân thức của $B$ về mẫu chung $(\\sqrt{x}-2)(\\sqrt{x}+2)$.\n**Bước 3.** Cộng các tử, thu gọn thành đa thức bậc hai theo $\\sqrt{x}$, nhận ra hằng đẳng thức bình phương rồi rút gọn nhân tử chung với mẫu.\n**Bước 4.** Ý 3: chia $A$ cho $B$ để $P$ chỉ còn một phân thức, sau đó lập hiệu $P-\\dfrac{2}{x+2}$ và quy đồng thành một phân t …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002469",
+  "loai": "tu_luan",
+  "de": "Một hộp đựng ba viên bi màu xanh (ký hiệu $X_1$, $X_2$, $X_3$) và hai viên bi màu vàng (ký hiệu $V_1$, $V_2$). Các viên bi đồng chất, giống nhau về hình dáng, có cùng kích thước và khối lượng. Bạn Thắng lấy ngẫu nhiên đồng thời hai viên bi từ trong hộp, các kết quả có thể xảy ra là đồng khả năng. Tính xác suất của biến cố $A$: \"Bạn Thắng lấy được hai viên bi cùng màu\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Lấy đồng thời hai viên nên mỗi kết quả là một cặp không phân biệt thứ tự; liệt kê hết các cặp rồi đếm các cặp cùng màu để chia cho tổng số cặp.\n**Bước 1.** Liệt kê mọi cặp hai viên bi khác nhau từ năm viên, không sót và không lặp cặp nào, để có không gian mẫu.\n**Bước 2.** Đếm số kết quả của không gian mẫu; các kết quả này đồng khả năng nên dùng được công thức xác suất cổ điển.\n**Bước 3.** Chọn trong các cặp đó những cặp cùng màu xanh hoặc cùng màu vàng, đó là các kết quả thuận lợi cho biến cố $A$.\n**Bước 4.** Lập tỉ số giữa số kết quả thuận lợi và số kết quả của không gian mẫu rồi rút gọn.\n**Chú ý:** Cặp $X_1X_2$ và cặp $X_2X_1$ là cùng một kết quả vì hai  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000055",
+  "loai": "tu_luan",
+  "de": "Hai người cùng làm chung một công việc thì xong trong $8$ giờ. Hai người cùng làm được $4$ giờ thì người thứ nhất bị điều đi làm công việc khác. Người thứ hai tiếp tục làm việc trong $12$ giờ nữa thì xong công việc. Gọi $x$ là thời gian người thứ nhất làm một mình xong công việc (đơn vị tính là giờ, $x>0$).\na) Hãy biểu thị theo $x$: khối lượng công việc mà người thứ nhất làm được trong $1$ giờ; khối lượng công việc mà người thứ hai làm được trong $1$ giờ.\nb) Hãy lập phương trình theo $x$ và giải phương trình đó. Sau đó cho biết, nếu làm một mình thì mỗi người phải làm trong bao lâu mới xong công việc.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** coi cả công việc là $1$; năng suất một giờ bằng $1$ chia cho thời gian làm một mình, và tổng các phần việc làm được ở từng giai đoạn phải bằng $1$.\n**Bước 1.** Ý a: người thứ nhất làm một mình trong $x$ giờ nên mỗi giờ làm được phần việc là nghịch đảo của $x$; hai người cùng làm xong trong $8$ giờ nên phần việc của cả hai trong một giờ biết ngay, từ đó tính phần việc của người thứ hai bằng hiệu.\n**Bước 2.** Ý b: tính phần việc hai người cùng hoàn thành trong $4$ giờ đầu, rồi suy ra phần việc còn lại do người thứ hai làm.\n**Bước 3.** Ý b: phần việc người thứ hai làm trong $12$ giờ bằng phần còn lại nên lập được phương trình chứa ẩn ở mẫu theo $x$.\n**Bước 4. …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002502",
+  "loai": "tu_luan",
+  "de": "Thống kê tuổi thọ của $30$ bóng đèn điện được lắp thử (đơn vị: giờ) được cho trong bảng dưới đây:\n$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\\hline 1180 & 1150 & 1190 & 1170 & 1180 & 1170 & 1160 & 1170 & 1160 & 1150 \\\\ \\hline 1190 & 1180 & 1170 & 1170 & 1170 & 1190 & 1170 & 1170 & 1170 & 1180 \\\\ \\hline 1170 & 1160 & 1160 & 1160 & 1170 & 1160 & 1180 & 1180 & 1150 & 1170 \\\\ \\hline\\end{array}$\na) Lập bảng tần số của dữ liệu trên.\nb) Tìm tần số tương đối của các bóng đèn có tuổi thọ cao nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tần số của một giá trị là số lần giá trị đó xuất hiện, còn tần số tương đối bằng tần số chia cho tổng số liệu.\n**Bước 1.** Ý a: đếm số lần xuất hiện của từng giá trị khác nhau trong bảng ba mươi số liệu.\n**Bước 2.** Ý a: lập bảng tần số rồi kiểm tra tổng các tần số có đúng bằng số bóng đèn đã thử hay không.\n**Bước 3.** Ý b: xác định giá trị tuổi thọ lớn nhất rồi lấy tần số của giá trị đó từ bảng vừa lập.\n**Bước 4.** Ý b: lấy tần số chia cho tổng số bóng đèn rồi đổi kết quả sang phần trăm.\n**Chú ý:** nên đếm theo từng giá trị thay vì theo từng hàng để khỏi sót hoặc đếm trùng, rồi kiểm lại tổng.\n**Phần 2. Trình bày**\na) Đếm số lần xuất hiện của từng giá trị, …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002541",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}$ và $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}-\\dfrac{4\\sqrt{x}}{4-x}$ với $x>0$, $x\\ne4$.\na) Tính giá trị của biểu thức $A$ biết $x=16$.\nb) Rút gọn biểu thức $B$.\nc) Cho $P=A:B$. Chứng minh $P>1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi mẫu $4-x$ về dạng $x-4$ rồi quy đồng để rút gọn $B$; sau đó lập thương $P$ và xét hiệu $P-1$ để chứng minh bất đẳng thức.\n**Bước 1.** Ý a: kiểm tra giá trị của $x$ thoả mãn điều kiện xác định, tính $\\sqrt{x}$ rồi thay vào biểu thức $A$.\n**Bước 2.** Ý b: viết $4-x$ thành $-(x-4)$ và phân tích $x-4$ thành tích hai nhân tử chứa căn, rồi quy đồng hai phân thức.\n**Bước 3.** Ý b: thu gọn tử, đặt nhân tử chung rồi rút gọn với mẫu để được biểu thức $B$ gọn nhất.\n**Bước 4.** Ý c: viết phép chia thành phép nhân với nghịch đảo của $B$ rồi rút gọn $P$.\n**Bước 5.** Ý c: xét hiệu $P-1$, đưa về một phân thức rồi chỉ ra hiệu đó luôn dương với mọi $x$ thoả mãn điều kiệ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002639",
+  "loai": "tu_luan",
+  "de": "Một hộp có $52$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,\\ldots,52$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất các biến cố sau:\na) “Số xuất hiện trên thẻ được rút ra là số nhỏ hơn $27$”.\nb) “Số xuất hiện trên thẻ được rút ra là bội của $5$”.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các thẻ cùng loại nên mọi kết quả của phép thử đồng khả năng; xác suất của biến cố bằng số kết quả thuận lợi chia cho số kết quả có thể.\n**Bước 1.** Mô tả không gian mẫu của phép rút một thẻ và đếm số kết quả có thể xảy ra.\n**Bước 2.** Ý a: liệt kê các số trên thẻ nhỏ hơn $27$ rồi đếm số kết quả thuận lợi.\n**Bước 3.** Ý b: liệt kê các bội của $5$ trong các số ghi trên thẻ rồi đếm số kết quả thuận lợi.\n**Bước 4.** Lập tỉ số số kết quả thuận lợi trên số kết quả có thể của mỗi biến cố và rút gọn phân số.\n**Chú ý:** các thẻ được ghi từ số $1$ nên không có thẻ ghi số $0$; “nhỏ hơn $27$” không gồm số $27$.\n**Phần 2. Trình bày**\nKhông gian mẫu của phép thử là $\\O …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002493",
+  "loai": "tra_loi_ngan",
+  "de": "Cửa hàng nhà bác Nghĩa chuyên kinh doanh máy tính loại ASUS tại Hà Nội. Giá nhập vào một chiếc là 18 triệu đồng và bán ra với giá 22 triệu đồng. Với giá bán như trên thì một năm số lượng máy tính bán được dự kiến là 500 chiếc. Để tăng thêm lượng tiêu thụ dòng máy tính này, bác Nghĩa dự định giảm giá bán và ước lượng cứ giảm 200 nghìn đồng một chiếc thì số lượng máy tính bán ra trong một năm sẽ tăng 50 chiếc. Vậy bác Nghĩa phải bán với giá bao nhiêu để sau khi giảm giá lợi nhuận thu được sẽ cao nhất?",
+  "dap_an": "21",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** gọi giá bán mới làm ẩn rồi biểu diễn số máy bán ra và lãi mỗi máy theo ẩn đó; lợi nhuận là một tam thức bậc hai nên tìm giá trị lớn nhất bằng hoàn thành bình phương.\n**Bước 1.** Gọi giá bán mới là ẩn, nêu điều kiện, rồi tính số lần giảm giá $200$ nghìn đồng theo ẩn.\n**Bước 2.** Tính số máy bán thêm và số máy bán ra trong một năm theo ẩn.\n**Bước 3.** Lập biểu thức lợi nhuận bằng tích của lãi mỗi máy và số máy bán ra, rồi khai triển.\n**Bước 4.** Đặt hệ số $-250$ làm nhân tử chung, hoàn thành bình phương để chặn lợi nhuận bởi một hằng số.\n**Bước 5.** Tìm giá trị của ẩn làm dấu \"$=$\" xảy ra, đối chiếu điều kiện và kết luận.\n**Chú ý:** $200$ nghìn đồng bằng $0{ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002566",
+  "loai": "tu_luan",
+  "de": "Độ dài một cú nhảy ba bước (đơn vị: mét) của $50$ học sinh lớp 9A1 của một trường THCS được ghi lại ở bảng tần số ghép nhóm sau:\n$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Độ dài (mét)} & [6;7) & [7;8) & [8;9) & [9;10) & [10;11) \\\\ \\hline \\text{Tần số} & 23 & 10 & 9 & 6 & 2 \\\\ \\hline\\end{array}$\nTìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[9;10)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tần số ghép nhóm của một nhóm đọc thẳng từ bảng; tần số tương đối bằng tần số nhóm chia cho tổng số học sinh.\n**Bước 1.** Tìm nhóm $[9;10)$ trong bảng rồi đọc tần số của nhóm đó.\n**Bước 2.** Cộng các tần số của mọi nhóm để kiểm tra tổng số học sinh có khớp với đề không.\n**Bước 3.** Lập tỉ số giữa tần số của nhóm cần tìm và tổng số học sinh, rồi đổi sang phần trăm.\n**Chú ý:** tần số tương đối ghép nhóm thường viết dưới dạng phần trăm và phải làm tròn đúng mức đề yêu cầu (nếu có).\n**Phần 2. Trình bày**\nNhóm $[9;10)$ có tần số ghép nhóm là $6$.\nTổng số học sinh là $23+10+9+6+2=50$ (học sinh).\nTần số tương đối ghép nhóm của nhóm $[9;10)$ là:\n$f=\\dfrac{6}{50}\\c …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000522",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} (3x+2)(2y-3)=6xy \\\\ (4x+5)(y-5)=4xy \\end{cases}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** sau khi khai triển, số hạng $xy$ ở hai vế mỗi phương trình triệt tiêu nên hệ trở thành hệ hai phương trình bậc nhất hai ẩn.\n**Bước 1.** Khai triển vế trái của từng phương trình bằng quy tắc nhân đa thức với đa thức.\n**Bước 2.** Chuyển các số hạng $6xy$ và $4xy$ sang vế trái, thu gọn để mỗi phương trình về dạng $ax+by=c$.\n**Bước 3.** Giải hệ bậc nhất vừa có bằng phương pháp thế: chọn phương trình có ẩn với hệ số gọn nhất để rút ẩn đó.\n**Bước 4.** Thế vào phương trình còn lại để tìm ẩn thứ nhất, rồi thay ngược tìm ẩn thứ hai và kết luận nghiệm.\n**Chú ý:** nhân hai đa thức phải nhân đủ từng cặp hạng tử, nhất là các dấu âm.\n**Phần 2. Trình bày**\nKhai triển vế  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002668",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập hệ phương trình: Trong một nhà máy, hai tổ sản xuất $A$ và $B$ cùng sản xuất một loại sản phẩm. Nếu tổ $A$ sản xuất trong $6$ ngày, tổ $B$ sản xuất trong $4$ ngày thì hoàn thành $3000$ sản phẩm. Biết rằng mỗi ngày tổ $A$ sản xuất được nhiều hơn tổ $B$ $200$ sản phẩm. Hỏi trong một ngày mỗi tổ sản xuất được bao nhiêu sản phẩm? (Năng suất sản xuất của mỗi tổ trong các ngày là như nhau.)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** năng suất mỗi tổ không đổi nên số sản phẩm của một tổ bằng số sản phẩm mỗi ngày nhân với số ngày làm; đề cho một tổng và một hiệu nên lập được hệ hai phương trình bậc nhất hai ẩn.\n**Bước 1.** Chọn hai ẩn là số sản phẩm mỗi ngày của từng tổ rồi nêu đơn vị và điều kiện của ẩn.\n**Bước 2.** Biểu diễn số sản phẩm mỗi tổ làm được theo số ngày rồi lập phương trình từ tổng số sản phẩm đề cho.\n**Bước 3.** Lập phương trình thứ hai từ điều kiện mỗi ngày tổ $A$ làm nhiều hơn tổ $B$.\n**Bước 4.** Giải hệ bằng phương pháp thế rồi tìm nốt ẩn còn lại.\n**Bước 5.** Đối chiếu nghiệm với điều kiện của ẩn và kết luận đủ cho cả hai tổ.\n**Chú ý:** hai tổ làm số ngày khác nhau nên …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002565",
+  "loai": "tu_luan",
+  "de": "Một phân xưởng sản xuất những chiếc thùng bằng kẽm có dạng hình hộp chữ nhật không có nắp với các kích thước là $x$; $y$; $z$ ($\\text{dm}$). Biết tỉ số hai cạnh đáy là $x:y=1:3$. Thể tích thùng là $18\\ \\text{dm}^3$. Để tốn ít vật liệu làm thùng nhất thì các kích thước của thùng là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu diễn diện tích kẽm theo một ẩn rồi xét hiệu với giá trị nhỏ nhất dự đoán, đưa về một tích có nhân tử là bình phương.\n**Bước 1.** Dùng tỉ số $x:y=1:3$ để biểu diễn $y$ theo $x$, rồi dùng thể tích để biểu diễn $z$ theo $x$.\n**Bước 2.** Viết diện tích kẽm cần dùng (một mặt đáy và bốn mặt bên) theo biến $x$ và rút gọn.\n**Bước 3.** Thử vài giá trị của $x$ để dự đoán giá trị nhỏ nhất của diện tích, rồi xét hiệu diện tích trừ giá trị dự đoán đó.\n**Bước 4.** Quy đồng, phân tích tử thành nhân tử có chứa bình phương, nhận xét dấu của hiệu để kết luận rồi tìm $x$ lúc dấu \"=\" xảy ra, từ đó tính $y$, $z$.\n**Chú ý:** thùng không có nắp nên chỉ tính một mặt đáy; các …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000191",
+  "loai": "tu_luan",
+  "de": "Theo kế hoạch hai tổ sản xuất được giao làm $600$ sản phẩm. Nhờ tăng năng suất lao động tổ 1 làm vượt mức $10\\%$ và tổ hai làm vượt mức $20\\%$ so với kế hoạch của mỗi tổ, nên cả hai tổ làm được $685$ sản phẩm. Tính số sản phẩm mỗi tổ làm theo kế hoạch.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** làm vượt mức $10\\%$ nghĩa là làm được $110\\%$ kế hoạch; hai ẩn là số sản phẩm kế hoạch của mỗi tổ, và có hai mối liên hệ: tổng kế hoạch và tổng thực tế.\n**Bước 1.** Chọn hai ẩn là số sản phẩm mỗi tổ làm theo kế hoạch và nêu điều kiện của ẩn.\n**Bước 2.** Lập phương trình thứ nhất từ tổng số sản phẩm được giao theo kế hoạch.\n**Bước 3.** Biểu diễn số sản phẩm thực tế của mỗi tổ bằng cách nhân kế hoạch với $110\\%$ và $120\\%$, rồi lập phương trình thứ hai từ tổng thực tế.\n**Bước 4.** Giải hệ hai phương trình, đối chiếu điều kiện và trả lời đúng câu hỏi (số sản phẩm theo kế hoạch của từng tổ).\n**Chú ý:** $685$ là tổng số sản phẩm thực tế, không phải tổng số theo …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002501",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập bất phương trình: Người ta dùng một loại xe tải để chở hàng cứu trợ đưa hàng hoá thiết yếu đến vùng khó khăn. Mỗi thùng hàng cứu trợ nặng $8{,}6\\ \\text{kg}$. Theo khuyến nghị, trọng tải của xe (tức là tổng khối lượng tối đa cho phép mà xe có thể chở) là $4{,}5$ tấn. Hỏi xe có thể chở được tối đa bao nhiêu thùng hàng cứu trợ, biết bác lái xe nặng $68\\ \\text{kg}$ và anh phụ xe nặng $75\\ \\text{kg}$.",
+  "dap_an": "506",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tổng khối lượng của các thùng hàng, bác lái xe và anh phụ xe không được vượt quá trọng tải, nên lập bất phương trình rồi chọn số thùng nguyên lớn nhất thoả mãn.\n**Bước 1.** Đổi $4{,}5$ tấn ra kilôgam, gọi số thùng hàng là ẩn $x$ và nêu điều kiện $x$ là số nguyên dương.\n**Bước 2.** Tính khối lượng của $x$ thùng hàng rồi cộng thêm khối lượng của bác lái xe và anh phụ xe.\n**Bước 3.** Lập bất phương trình với dấu $\\le$ vì tổng khối lượng không vượt quá trọng tải, rồi giải bất phương trình.\n**Bước 4.** Chọn số nguyên dương lớn nhất thoả mãn bất phương trình và kết luận số thùng hàng tối đa.\n**Chú ý:** phải đổi đơn vị về cùng kilôgam, và số thùng hàng phải là số …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002599",
+  "loai": "tu_luan",
+  "de": "Một xưởng sản xuất các thùng chứa hàng bằng tôn có dạng hình hộp chữ nhật không có nắp với các kích thước chiều rộng, chiều dài, chiều cao lần lượt là $a$, $b$, $h$ (dm). Biết tỉ số của chiều rộng và chiều dài là $1:3$ và thể tích của thùng bằng $\\dfrac{9}{4}\\ \\text{dm}^3$. Để tốn ít vật liệu nhất thì các kích thước của thùng là bao nhiêu dm?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dùng tỉ số và thể tích để đưa diện tích tôn về một biến, rồi tìm giá trị nhỏ nhất bằng cách xét hiệu với giá trị dự đoán.\n**Bước 1.** Dùng tỉ số $1:3$ để biểu diễn chiều dài $b$ theo chiều rộng $a$.\n**Bước 2.** Dùng thể tích đã cho để biểu diễn chiều cao $h$ theo $a$.\n**Bước 3.** Viết diện tích tôn (đáy cộng bốn mặt bên) theo $a$ và rút gọn thành tổng hai số hạng.\n**Bước 4.** Thử một vài giá trị của $a$ để dự đoán điểm nhỏ nhất, rồi xét hiệu của diện tích với giá trị dự đoán, quy đồng và phân tích thành tích có một thừa số là bình phương.\n**Bước 5.** Từ dấu \"$=$\" của hiệu tìm $a$, rồi tính $b$ và $h$.\n**Chú ý:** thùng không nắp nên chỉ tính năm mặt; cách l …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000049",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm chung của hai bất phương trình: $15x-4>8$ và $7-6x>-20$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nghiệm chung là các giá trị của $x$ thoả mãn đồng thời cả hai bất phương trình, nên phải giải riêng từng bất phương trình trước.\n**Bước 1.** Giải bất phương trình thứ nhất bằng chuyển vế rồi chia hai vế cho hệ số dương của $x$.\n**Bước 2.** Giải bất phương trình thứ hai; hệ số của $x$ ở đây âm nên bước chia phải đổi chiều.\n**Bước 3.** Đặt hai kết quả cạnh nhau (hoặc vẽ trục số) để tìm phần $x$ thoả cả hai điều kiện và kết luận.\n**Phần 2. Trình bày**\nGiải bất phương trình $15x-4>8$:\n$15x>8+4$\n$15x>12$\nChia hai vế cho $15>0$, ta được $x>\\dfrac{12}{15}$, tức là $x>\\dfrac{4}{5}$.\nGiải bất phương trình $7-6x>-20$:\n$-6x>-20-7$\n$-6x>-27$\nChia hai vế cho $-6<0$ nên …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002456",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $4$ tấm thẻ cùng loại được đánh số $2$; $5$; $7$; $10$. Bạn Phi và bạn Thanh lần lượt mỗi người lấy ra $1$ tấm thẻ từ hộp (biết trong mỗi đợt lấy thì bạn Phi lấy tấm thẻ trước và không bỏ tấm thẻ lại vào hộp).\na) Liệt kê không gian mẫu của phép thử trên.\nb) Tính xác suất của mỗi biến cố sau:\nM: “Tích các số ghi trên $2$ tấm thẻ là số lẻ”.\nQ: “Số ghi trên tấm thẻ của bạn Phi lớn hơn số ghi trên tấm thẻ của bạn Thanh”.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lấy lần lượt, không hoàn lại nên kết quả là cặp có thứ tự (số của Phi; số của Thanh) với hai số khác nhau; liệt kê đủ cặp rồi đếm các cặp thuận lợi.\n**Bước 1.** Ý a: viết cặp (số của Phi; số của Thanh), cho Phi lấy từng thẻ rồi Thanh lấy một trong ba thẻ còn lại.\n**Bước 2.** Ý a: đếm số cặp để biết số phần tử của không gian mẫu và nêu rõ các kết quả đồng khả năng.\n**Bước 3.** Ý b: biến cố $M$ xảy ra khi cả hai số ghi trên thẻ đều lẻ; liệt kê các cặp như vậy rồi đếm.\n**Bước 4.** Ý b: biến cố $Q$ xảy ra khi số của Phi lớn hơn số của Thanh; liệt kê các cặp như vậy rồi đếm.\n**Bước 5.** Ý b: lấy số kết quả thuận lợi chia cho số phần tử của không gian mẫu và rút …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002576",
+  "loai": "tra_loi_ngan",
+  "de": "Cho phương trình bậc hai $x^2-3x+m-2=0$ ($m$ là tham số). Tìm $m$ để phương trình có hai nghiệm phân biệt $x_1$, $x_2$ thoả mãn $x_1^2+x_2^2-3x_1x_2=-1$.",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điều kiện hai nghiệm phân biệt là $\\Delta>0$; hệ thức đối xứng được viết qua tổng $x_1+x_2$ và tích $x_1x_2$ rồi thay bằng định lí Viète.\n**Bước 1.** Tính $\\Delta$ theo $m$ và giải bất phương trình $\\Delta>0$ để có điều kiện của $m$.\n**Bước 2.** Dùng định lí Viète viết tổng và tích hai nghiệm theo $m$.\n**Bước 3.** Biến đổi $x_1^2+x_2^2-3x_1x_2$ về tổng và tích rồi thay số.\n**Bước 4.** Giải phương trình một ẩn $m$ vừa thu được và đối chiếu với điều kiện ở bước 1.\n**Chú ý:** chỉ dùng Viète sau khi đã có điều kiện phương trình có hai nghiệm; giá trị $m$ tìm được phải thoả điều kiện đó.\n**Phần 2. Trình bày**\nPhương trình $x^2-3x+m-2=0$ có $a=1$, $b=-3$, $c=m-2 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002554",
+  "loai": "tu_luan",
+  "de": "Một bể bơi mini có dạng hình hộp chữ nhật có mặt đáy $MNPQ$ là hình vuông. Hãy tìm độ dài cạnh $MN$ của mặt đáy và chiều cao $AM$ của bể bơi sao cho tổng diện tích các mặt làm bể bơi (bao gồm $4$ mặt xung quanh và một mặt đáy) là nhỏ nhất, biết rằng thể tích của bể bơi là $4\\ \\text{m}^3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt cạnh đáy là $x$, dùng thể tích cố định để biểu diễn chiều cao theo $x$, đưa tổng diện tích về một biểu thức một biến rồi xét hiệu với một hằng số.\n**Bước 1.** Đặt cạnh đáy $MN$ là $x$ và chiều cao là $h$, nêu điều kiện rồi dùng công thức thể tích để biểu diễn $h$ theo $x$.\n**Bước 2.** Lập tổng diện tích một mặt đáy và bốn mặt xung quanh theo $x$, bể không có nắp.\n**Bước 3.** Dự đoán giá trị nhỏ nhất bằng cách thử vài giá trị của $x$, rồi xét hiệu của biểu thức với giá trị dự đoán.\n**Bước 4.** Phân tích tử của hiệu thành nhân tử có chứa bình phương để chứng minh hiệu không âm và tìm khi nào dấu bằng xảy ra.\n**Bước 5.** Từ giá trị $x$ làm dấu bằng xảy ra …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000267",
+  "loai": "tu_luan",
+  "de": "Trong quý I, cả hai tổ A và B sản xuất được $610$ sản phẩm. Trong quý II, số sản phẩm của tổ A tăng thêm $10\\%$ so với quý I và tổ B tăng thêm $14\\%$ so với quý I. Do đó, cả hai tổ sản xuất được $681$ sản phẩm. Hỏi trong quý I, mỗi tổ sản xuất được bao nhiêu sản phẩm?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai ẩn là số sản phẩm quý I của mỗi tổ; tăng $10\\%$ nghĩa là quý II tổ A làm được $110\\%$ số sản phẩm quý I, tương tự tổ B làm được $114\\%$.\n**Bước 1.** Chọn hai ẩn là số sản phẩm quý I của tổ A và tổ B, ghi điều kiện của ẩn.\n**Bước 2.** Lập phương trình thứ nhất từ tổng số sản phẩm quý I.\n**Bước 3.** Biểu diễn số sản phẩm quý II của mỗi tổ qua ẩn rồi lập phương trình thứ hai từ tổng số sản phẩm quý II.\n**Bước 4.** Giải hệ hai phương trình bậc nhất hai ẩn, đối chiếu điều kiện rồi trả lời đủ cho cả hai tổ.\n**Chú ý:** đổi phần trăm sang số thập phân đúng ($10\\%$ thành $0{,}1$) trước khi lập phương trình.\n**Phần 2. Trình bày**\nGọi số sản phẩm quý I của tổ A l …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000233",
+  "loai": "tu_luan",
+  "de": "Tháng 8, tổng số tiền điện và tiền nước sinh hoạt của gia đình thầy Minh là 3 triệu 300 nghìn đồng. Trong tháng 9, tiền điện tăng 10% còn tiền nước tăng 20% nên tổng số tiền điện và tiền nước sinh hoạt của gia đình thầy Minh tăng thêm 380 nghìn đồng. Hỏi thầy Minh phải trả bao nhiêu tiền điện và bao nhiêu tiền nước trong tháng 8?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** có hai đại lượng chưa biết (tiền điện, tiền nước) và hai dữ kiện về tổng nên lập hệ hai phương trình bậc nhất hai ẩn; \"tăng $10\\%$\", \"tăng $20\\%$\" là phần tăng so với tiền tháng 8 của từng loại.\n**Bước 1.** Gọi tiền điện và tiền nước tháng 8 là hai ẩn, chọn chung đơn vị nghìn đồng và đổi $3$ triệu $300$ nghìn đồng sang nghìn đồng.\n**Bước 2.** Lập phương trình thứ nhất từ tổng tiền hai loại tháng 8.\n**Bước 3.** Lập phương trình thứ hai: phần tăng của điện là $10\\%$ tiền điện, phần tăng của nước là $20\\%$ tiền nước, tổng hai phần tăng là $380$ nghìn đồng.\n**Bước 4.** Giải hệ (rút gọn phương trình thứ hai về hệ số nguyên rồi dùng cộng đại số hoặc thế), đối ch …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002605",
+  "loai": "tu_luan",
+  "de": "Bác Nam muốn làm một cửa sổ khuôn gỗ, phía trên có dạng nửa hình tròn, phía dưới có dạng hình chữ nhật. Biết rằng đường kính của nửa hình tròn cũng là cạnh phía trên của hình chữ nhật và tổng độ dài của khuôn gỗ (các đường in đậm trong hình bên) là $8$ m. Em hãy giúp bác Nam tính độ dài các cạnh của hình chữ nhật để cửa sổ có diện tích lớn nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu diễn chiều cao của hình chữ nhật qua bán kính nửa hình tròn nhờ điều kiện tổng độ dài khuôn gỗ, rồi đưa diện tích về tam thức bậc hai và hoàn thành bình phương.\n**Bước 1.** Đặt bán kính nửa hình tròn và chiều cao hình chữ nhật làm ẩn, xác định các đoạn thuộc khuôn gỗ.\n**Bước 2.** Lập phương trình tổng độ dài khuôn gỗ rồi rút chiều cao theo bán kính, nêu điều kiện của ẩn.\n**Bước 3.** Viết diện tích cửa sổ bằng diện tích hình chữ nhật cộng diện tích nửa hình tròn rồi thu gọn theo bán kính.\n**Bước 4.** Hoàn thành bình phương để tìm giá trị lớn nhất của diện tích và tìm giá trị bán kính để dấu bằng xảy ra.\n**Bước 5.** Tính chiều cao tương ứng, đối chiếu đ …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002667",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}$ và $B=\\dfrac{2\\sqrt{x}}{\\sqrt{x}-3}-\\dfrac{x+9\\sqrt{x}}{x-9}$ với $x>0$; $x\\ne4$; $x\\ne9$.\na) Tính giá trị của biểu thức $A$ khi $x=100$.\nb) Rút gọn biểu thức $B$.\nc) Tìm giá trị nguyên của $x$ để biểu thức $M=A:B$ có giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a thay giá trị của $x$ vào $A$; ý b quy đồng hai phân thức của $B$ với mẫu chung $x-9$; ý c rút gọn thương $M$ rồi tách $M$ thành một số cộng một phân thức có tử là hằng số để dùng điều kiện số nguyên.\n**Bước 1.** Ý a: kiểm tra giá trị $x$ đã cho thoả điều kiện của đề, tính $\\sqrt{x}$ rồi thay vào $A$.\n**Bước 2.** Ý b: phân tích mẫu $x-9$ thành tích hai nhân tử để tìm mẫu chung, quy đồng rồi trừ hai tử.\n**Bước 3.** Ý b: đặt nhân tử chung ở tử của kết quả để rút gọn với mẫu.\n**Bước 4.** Ý c: viết $M=A:B$ thành phép nhân với phân thức nghịch đảo của $B$, rút gọn các nhân tử chung để $M$ gọn nhất.\n**Bước 5.** Ý c: tách tử của $M$ theo mẫu để $M$ bằng một số …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002484",
+  "loai": "tu_luan",
+  "de": "Trong bài “Tiếng Việt” của cố nhà văn, nhà soạn kịch kiêm nhà thơ Lưu Quang Vũ, có khổ thơ sau:\n“Trái đất rộng giàu sang bao thứ tiếng\nCao quý thâm trầm rực rỡ vui tươi\nTiếng Việt rung rinh nhịp đập trái tim người\nNhư tiếng sáo như dây đàn máu nhỏ.”\nSố lần xuất hiện của mỗi loại dấu (thanh) được ghi lại trong biểu đồ tần số dưới đây:\na) Tìm tần số của dấu sắc trong khổ thơ.\nb) Tần số tương đối của dấu nặng bằng bao nhiêu phần trăm (làm tròn kết quả đến hàng đơn vị)?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tần số của một dấu là số lần dấu đó xuất hiện, đọc trực tiếp từ chiều cao cột; tần số tương đối là tỉ số giữa tần số của dấu đó và tổng số lần xuất hiện của mọi dấu, đổi ra phần trăm.\n**Bước 1.** Ý a: tìm cột ứng với dấu sắc trên biểu đồ rồi đọc số ghi ở đầu cột.\n**Bước 2.** Ý b: cộng số ghi ở đầu tất cả các cột để biết tổng số lần xuất hiện của mọi dấu.\n**Bước 3.** Ý b: đọc tần số của dấu nặng, lập tỉ số với tổng vừa tìm rồi nhân với $100\\%$.\n**Bước 4.** Ý b: làm tròn kết quả đến hàng đơn vị đúng theo yêu cầu của đề.\n**Chú ý:** cỡ mẫu là tổng tần số của tất cả các dấu, không phải số cột của biểu đồ.\n**Phần 2. Trình bày**\na) Quan sát biểu đồ, cột ứng với d …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002620",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}-1}$ và $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}+\\dfrac{1}{1-\\sqrt{x}}+\\dfrac{2}{x-1}$ với $x\\ge0$, $x\\ne\\pm1$.\na) Tính giá trị của biểu thức $A$ khi $x=9$.\nb) Chứng minh $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+1}$.\nc) Cho $P=A\\cdot B$, tìm các số nguyên tố $x$ để $|P|+P=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a thay giá trị của $x$ vào $A$; ý b quy đồng với mẫu chung $(\\sqrt{x}-1)(\\sqrt{x}+1)$ rồi phân tích tử để rút gọn; ý c đưa $|P|+P=0$ về điều kiện dấu của $P$.\n**Bước 1.** Ý a: kiểm tra $x=9$ thoả điều kiện, tính $\\sqrt{x}$ rồi thay vào biểu thức $A$.\n**Bước 2.** Ý b: viết $1-\\sqrt{x}$ thành $-(\\sqrt{x}-1)$ và phân tích $x-1$ thành tích để chọn mẫu chung.\n**Bước 3.** Ý b: quy đồng, cộng các tử, thu gọn rồi phân tích tử thành bình phương để rút gọn với mẫu.\n**Bước 4.** Ý c: nhân $A$ với $B$ đã rút gọn để được biểu thức $P$ có dạng phân thức đơn giản.\n**Bước 5.** Ý c: từ $|P|+P=0$ suy ra $|P|=-P$, đổi thành điều kiện về dấu của $P$ rồi giải bất phương trình …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002489",
+  "loai": "tu_luan",
+  "de": "Thống kê số lần truy cập internet của toàn bộ học sinh lớp 9B trong một tuần cho kết quả bảng tần số ghép nhóm như sau:\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Số lần truy cập internet} & [30;40) & [40;50) & [50;60) & [60;70) & [70;80) & [80;90) \\\\ \\hline \\text{Tần số} & 6 & 12 & 7 & 8 & 6 & 9 \\\\ \\hline\\end{array}$\na) Lớp 9B có bao nhiêu học sinh?\nb) Tìm tần số tương đối ghép nhóm của nhóm $[70;90)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi học sinh của lớp nằm đúng một nhóm nên cỡ mẫu bằng tổng các tần số; tần số tương đối của một nhóm là tỉ số giữa tần số của nhóm và cỡ mẫu.\n**Bước 1.** Ý a: cộng tất cả các tần số trong bảng để biết số học sinh cả lớp.\n**Bước 2.** Ý b: nhận ra nhóm cần tìm gồm hai nhóm liền nhau rồi cộng tần số của hai nhóm đó.\n**Bước 3.** Ý b: lấy tần số của nhóm chia cho cỡ mẫu, nhân với $100\\%$ để được tần số tương đối.\n**Chú ý:** tần số tương đối luôn nhỏ hơn hoặc bằng $100\\%$ và dùng cùng cỡ mẫu đã tìm được ở ý a.\n**Phần 2. Trình bày**\na) Số học sinh của lớp 9B là:\n$6+12+7+8+6+9=48$ (học sinh)\nVậy lớp 9B có $48$ học sinh.\nb) Tần số của nhóm $[70;90)$ là:\n$6+9=15$\nT …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T109000000155",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chu vi bằng $92$ m. Nếu giảm chiều dài đi $5$ m và tăng chiều rộng lên $4$ m thì diện tích mảnh vườn tăng lên $20$ $m^2$. Tìm chiều dài và chiều rộng ban đầu của mảnh vườn.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chu vi cho biết tổng chiều dài và chiều rộng, còn điều kiện về diện tích cho phương trình thứ hai; hai phương trình bậc nhất hai ẩn này lập thành một hệ.\n**Bước 1.** Chọn hai ẩn là chiều dài và chiều rộng ban đầu, nêu đơn vị và điều kiện của ẩn.\n**Bước 2.** Từ chu vi lập phương trình thứ nhất: nửa chu vi bằng tổng chiều dài và chiều rộng.\n**Bước 3.** Viết kích thước mới sau khi thay đổi, lập diện tích mới bằng diện tích cũ cộng thêm $20$, rồi khai triển để hai tích $xy$ triệt tiêu, được phương trình thứ hai.\n**Bước 4.** Giải hệ hai phương trình bằng phương pháp thế hoặc cộng đại số, đối chiếu điều kiện rồi trả lời cả hai câu hỏi của đề.\n**Chú ý:** chu vi l …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1090000002601",
+  "loai": "tu_luan",
+  "de": "Bác Lan có $500$ triệu đồng để đầu tư vào hai khoản: trái phiếu và gửi tiết kiệm ngân hàng với kì hạn $12$ tháng. Lãi suất của trái phiếu và gửi tiết kiệm ngân hàng lần lượt là $7\\%$/năm và $6\\%$/năm. Tính số tiền mà bác Lan đầu tư vào mỗi khoản để mỗi năm nhận được tổng số tiền lãi là $32$ triệu đồng từ hai khoản đầu tư đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tiền lãi một năm của mỗi khoản bằng số tiền đầu tư nhân với lãi suất; hai ẩn là hai khoản đầu tư, một phương trình nói về tổng vốn, một phương trình nói về tổng tiền lãi.\n**Bước 1.** Gọi số tiền đầu tư vào trái phiếu và số tiền gửi tiết kiệm là hai ẩn, nêu điều kiện của hai ẩn.\n**Bước 2.** Lập phương trình thứ nhất từ tổng số vốn và phương trình thứ hai từ tổng số tiền lãi mỗi năm.\n**Bước 3.** Giải hệ bằng phương pháp thế: rút một ẩn từ phương trình đầu rồi thế vào phương trình sau.\n**Bước 4.** Đối chiếu hai giá trị tìm được với điều kiện rồi kết luận số tiền mỗi khoản kèm đơn vị.\n**Chú ý:** lãi suất phần trăm phải đổi sang số thập phân trước khi nhân; đơn …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ }
+]

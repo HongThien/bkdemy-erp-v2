@@ -1,0 +1,1814 @@
+[
+ {
+  "ma_cau": "T1090000002585",
+  "dang_bai_id": "NDB00506",
+  "chac": "vua",
+  "ly_do": "Ý trọng tâm tìm x nguyên để P nguyên, tử bậc hai chia ra căn cộng hằng số; gần NDB00506 nhưng x=5 làm P=0 nên chưa chắc."
+ },
+ {
+  "ma_cau": "T109000000116",
+  "dang_bai_id": "NDB00938",
+  "chac": "cao",
+  "ly_do": "Điểm trung bình ba bài phải đạt ngưỡng, tìm điểm tối thiểu ở bài còn lại."
+ },
+ {
+  "ma_cau": "T1090000002485",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Mở một thùng sơn, đếm màu cơ bản thuận lợi trên sáu kết quả đồng khả năng."
+ },
+ {
+  "ma_cau": "T1090000002557",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai hệ số nguyên b lẻ bằng Delta."
+ },
+ {
+  "ma_cau": "T1090000002628",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai hệ số nguyên bằng Delta."
+ },
+ {
+  "ma_cau": "T1090000002629",
+  "dang_bai_id": "NDB03697",
+  "chac": "cao",
+  "ly_do": "Ý a chứng minh hai nghiệm phân biệt, ý b hệ thức đối xứng theo Viète; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1090000002568",
+  "dang_bai_id": "NDB00832",
+  "chac": "vua",
+  "ly_do": "Ý c tìm GTNN của P dạng số trừ phân thức nhưng ràng buộc x nguyên dương và x khác 1, khác điều kiện dạng."
+ },
+ {
+  "ma_cau": "T109010306001",
+  "dang_bai_id": "NDB01338",
+  "chac": "cao",
+  "ly_do": "Hai đại lượng số cốc mỗi giờ, một quan hệ hơn kém và một tổng số lượng nhân số giờ."
+ },
+ {
+  "ma_cau": "T109000000525",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "Cùng quãng đường AB hai vận tốc khác nhau, thời gian về hơn đi 45 phút."
+ },
+ {
+  "ma_cau": "T109000000555",
+  "dang_bai_id": "NDB00480",
+  "chac": "cao",
+  "ly_do": "Rút gọn biểu thức căn của số bằng đưa thừa số ra ngoài căn."
+ },
+ {
+  "ma_cau": "T109000000328",
+  "dang_bai_id": "NDB00718",
+  "chac": "cao",
+  "ly_do": "Tổng số người và tổng tiền vé, giảm 5 phần trăm vé trẻ em; giống ví dụ mua đồ có giảm giá, dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1090000002638",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "Đọc tần số và tính tần số tương đối của một nhóm trong bảng ghép nhóm."
+ },
+ {
+  "ma_cau": "T1090000002483",
+  "dang_bai_id": "NDB03708",
+  "chac": "vua",
+  "ly_do": "[hạ: không có nhãn trạm soạn đề để đối chiếu] Gieo một xúc xắc một lần, viết không gian mẫu rồi tính xác suất; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1090000002539",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Rút một thẻ, viết không gian mẫu rồi tính xác suất hai biến cố."
+ },
+ {
+  "ma_cau": "T109000000541",
+  "dang_bai_id": "NDB00480",
+  "chac": "cao",
+  "ly_do": "Rút gọn biểu thức chứa căn của số, đưa thừa số ra ngoài căn."
+ },
+ {
+  "ma_cau": "T109000000552",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: lập phương trình khi đổi số lượng làm đại lượng mỗi đơn vị đổi (số xe nhân lượng hàng mỗi xe), giải bậc hai."
+ },
+ {
+  "ma_cau": "T109000000019",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "Tìm giao điểm hai đường thẳng chính là giải hệ hai phương trình bậc nhất hai ẩn."
+ },
+ {
+  "ma_cau": "T1090000002457",
+  "dang_bai_id": "NDB03677",
+  "chac": "vua",
+  "ly_do": "Hai ý thuộc hai dạng: tìm m khi điểm thuộc parabol và tìm giao điểm parabol đường thẳng; dạng sau nhưng ý a khác."
+ },
+ {
+  "ma_cau": "T1090000002499",
+  "dang_bai_id": "NDB00507",
+  "chac": "cao",
+  "ly_do": "P rút gọn có tử hằng số, x thực nên chặn P trong khoảng rồi tìm x để P nguyên."
+ },
+ {
+  "ma_cau": "T1090000002655",
+  "dang_bai_id": "NDB00501",
+  "chac": "cao",
+  "ly_do": "Ý c tìm x để P lớn hơn hoặc bằng một số, xét hiệu rồi xét dấu."
+ },
+ {
+  "ma_cau": "T109000000060",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: lập phương trình chứa ẩn ở mẫu từ số lượng nhân đơn giá không đổi, giá giảm số lượng gấp k lần."
+ },
+ {
+  "ma_cau": "T109000000521",
+  "dang_bai_id": "NDB00723",
+  "chac": "cao",
+  "ly_do": "Giải phương trình có ẩn ở mẫu, nêu điều kiện xác định rồi khử mẫu."
+ },
+ {
+  "ma_cau": "T109000000509",
+  "dang_bai_id": "NDB00704",
+  "chac": "cao",
+  "ly_do": "Hệ có ngoặc phải khai triển thu gọn về hệ bậc nhất hai ẩn rồi giải."
+ },
+ {
+  "ma_cau": "T1090000002454",
+  "dang_bai_id": "NDB03709",
+  "chac": "vua",
+  "ly_do": "[hạ: không có nhãn trạm soạn đề để đối chiếu] Chọn ngẫu nhiên hai bạn, liệt kê các cặp rồi tính xác suất biến cố."
+ },
+ {
+  "ma_cau": "T109010302021",
+  "dang_bai_id": "NDB00714",
+  "chac": "cao",
+  "ly_do": "Công việc chung riêng có giai đoạn một người làm trước rồi hai người làm tiếp; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T109000000528",
+  "dang_bai_id": "NDB00728",
+  "chac": "cao",
+  "ly_do": "Bất phương trình phải thu gọn hai vế rồi chuyển vế; dạng sau thắng giữa cơ bản và quy về bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002511",
+  "dang_bai_id": "NDB03698",
+  "chac": "cao",
+  "ly_do": "Hệ thức hai nghiệm không đối xứng 2x1-5x2, giải qua tổng và hệ phương trình."
+ },
+ {
+  "ma_cau": "T1090000002556",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai bằng nhẩm nghiệm a+b+c=0, thuộc lý thuyết công thức nghiệm của dạng."
+ },
+ {
+  "ma_cau": "T1090000002602",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai xe cùng quãng đường AB, vận tốc hơn kém, thời gian đến chênh 30 phút; lập phương trình bậc hai."
+ },
+ {
+  "ma_cau": "T1090000002500",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: chuyển động đổi vận tốc giữa chừng có thời gian nghỉ, đến đúng thời gian dự định."
+ },
+ {
+  "ma_cau": "T1090000002658",
+  "dang_bai_id": "NDB00736",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Cho chu vi, tăng hai kích thước làm diện tích tăng thêm, tìm kích thước ban đầu."
+ },
+ {
+  "ma_cau": "T1090000002650",
+  "dang_bai_id": "NDB00503",
+  "chac": "vua",
+  "ly_do": "Ý c M bình phương nhỏ hơn 1/4 tương đương giá trị tuyệt đối của M nhỏ hơn 1/2; còn gần dạng P nhỏ hơn một số."
+ },
+ {
+  "ma_cau": "T109000000225",
+  "dang_bai_id": "NDB00736",
+  "chac": "cao",
+  "ly_do": "Cho chu vi, tăng dài giảm rộng làm diện tích giảm, tìm kích thước."
+ },
+ {
+  "ma_cau": "T1090000002627",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai bằng nhẩm nghiệm a+b+c=0, thuộc lý thuyết công thức nghiệm của dạng."
+ },
+ {
+  "ma_cau": "T1090000002464",
+  "dang_bai_id": "NDB00502",
+  "chac": "cao",
+  "ly_do": "Ý 3 tìm x để P lớn hơn hoặc bằng một biểu thức chứa x, lập hiệu rồi xét dấu."
+ },
+ {
+  "ma_cau": "T1090000002469",
+  "dang_bai_id": "NDB03709",
+  "chac": "vua",
+  "ly_do": "[hạ: không có nhãn trạm soạn đề để đối chiếu] Lấy đồng thời hai viên bi, liệt kê các cặp rồi tính xác suất hai bi cùng màu."
+ },
+ {
+  "ma_cau": "T109000000055",
+  "dang_bai_id": "NDB00714",
+  "chac": "vua",
+  "ly_do": "Công việc chung riêng có người nghỉ giữa chừng nhưng đề ép lập phương trình một ẩn, bản đồ có dạng này ở hệ phương trình."
+ },
+ {
+  "ma_cau": "T1090000002502",
+  "dang_bai_id": "NDB03701",
+  "chac": "vua",
+  "ly_do": "Ý a lập bảng tần số từ dãy dữ liệu, ý b đọc tần số tương đối nên còn gần NDB03702."
+ },
+ {
+  "ma_cau": "T1090000002541",
+  "dang_bai_id": "NDB00504",
+  "chac": "cao",
+  "ly_do": "Ý c chứng minh P lớn hơn hằng số 1 bằng xét hiệu P-1."
+ },
+ {
+  "ma_cau": "T1090000002639",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Rút một thẻ từ 52 thẻ, tính xác suất hai biến cố bằng đếm thuận lợi."
+ },
+ {
+  "ma_cau": "T1090000002493",
+  "dang_bai_id": "NDB01203",
+  "chac": "cao",
+  "ly_do": "Cứ giảm 200 nghìn thì bán thêm 50 máy, tìm giá bán để lợi nhuận lớn nhất; trùng ví dụ của dạng."
+ },
+ {
+  "ma_cau": "T1090000002566",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "Đọc tần số và tính tần số tương đối của nhóm [9;10) trong bảng ghép nhóm."
+ },
+ {
+  "ma_cau": "T109000000522",
+  "dang_bai_id": "NDB00704",
+  "chac": "cao",
+  "ly_do": "Hệ có tích hai đa thức phải khai triển, xy triệt tiêu về hệ bậc nhất hai ẩn."
+ },
+ {
+  "ma_cau": "T1090000002668",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai tổ làm số ngày khác nhau, một tổng số sản phẩm và một hiệu năng suất; trùng ví dụ dạng."
+ },
+ {
+  "ma_cau": "T1090000002565",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "Thùng hình hộp không nắp biết thể tích và tỉ số hai cạnh đáy, tìm kích thước tốn ít vật liệu nhất."
+ },
+ {
+  "ma_cau": "T109000000191",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "Hai tổ vượt mức 10 và 20 phần trăm so với kế hoạch, biết tổng kế hoạch và tổng thực tế."
+ },
+ {
+  "ma_cau": "T1090000002501",
+  "dang_bai_id": "NDB00937",
+  "chac": "cao",
+  "ly_do": "Tải trọng xe gồm cả người lái và hàng, lập bất phương trình tìm số thùng tối đa."
+ },
+ {
+  "ma_cau": "T1090000002599",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "Thùng tôn hình hộp không nắp biết thể tích và tỉ số cạnh, tìm kích thước tốn ít vật liệu nhất."
+ },
+ {
+  "ma_cau": "T109000000049",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "Hai bất phương trình cơ bản nhưng yêu cầu tìm nghiệm chung, bước ghép nghiệm chưa có dạng riêng."
+ },
+ {
+  "ma_cau": "T1090000002456",
+  "dang_bai_id": "NDB03709",
+  "chac": "vua",
+  "ly_do": "[hạ: không có nhãn trạm soạn đề để đối chiếu] Hai bạn lần lượt lấy thẻ không hoàn lại, liệt kê cặp có thứ tự rồi tính xác suất."
+ },
+ {
+  "ma_cau": "T1090000002576",
+  "dang_bai_id": "NDB03697",
+  "chac": "cao",
+  "ly_do": "Tìm m để hai nghiệm thoả hệ thức đối xứng x1 bình phương cộng x2 bình phương trừ 3x1x2."
+ },
+ {
+  "ma_cau": "T1090000002554",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "Bể hình hộp đáy vuông không nắp biết thể tích, tìm kích thước để diện tích các mặt nhỏ nhất."
+ },
+ {
+  "ma_cau": "T109000000267",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "Hai tổ tăng 10 và 14 phần trăm so với quý I, biết tổng hai quý."
+ },
+ {
+  "ma_cau": "T109000000233",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "Tiền điện nước tăng 10 và 20 phần trăm, biết tổng tháng 8 và tổng tăng thêm."
+ },
+ {
+  "ma_cau": "T1090000002605",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "Biết tổng độ dài khuôn tìm diện tích lớn nhất nhưng hình gồm chữ nhật cộng nửa hình tròn, chưa đúng khuôn rào chữ nhật."
+ },
+ {
+  "ma_cau": "T1090000002667",
+  "dang_bai_id": "NDB00506",
+  "chac": "cao",
+  "ly_do": "Ý c x nguyên, M rút gọn có tử là biểu thức căn, chia tử cho mẫu rồi xét ước."
+ },
+ {
+  "ma_cau": "T1090000002484",
+  "dang_bai_id": "NDB03703",
+  "chac": "vua",
+  "ly_do": "Đọc biểu đồ tần số để tìm tần số và tần số tương đối; hình biểu đồ không thấy được nên không chắc số liệu."
+ },
+ {
+  "ma_cau": "T1090000002620",
+  "dang_bai_id": "NDB00503",
+  "chac": "cao",
+  "ly_do": "Ý c |P|+P=0 suy ra |P|=-P tức P nhỏ hơn hoặc bằng 0, thuộc giá trị tuyệt đối của P."
+ },
+ {
+  "ma_cau": "T1090000002489",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "Tính cỡ mẫu từ tần số ghép nhóm và tần số tương đối của nhóm hợp hai nhóm liền nhau."
+ },
+ {
+  "ma_cau": "T109000000155",
+  "dang_bai_id": "NDB00736",
+  "chac": "cao",
+  "ly_do": "Cho chu vi, giảm dài tăng rộng làm diện tích tăng, tìm kích thước ban đầu."
+ },
+ {
+  "ma_cau": "T1090000002601",
+  "dang_bai_id": "NDB00717",
+  "chac": "cao",
+  "ly_do": "Hai khoản đầu tư lãi suất 7 và 6 phần trăm, biết tổng vốn và tổng lãi; trùng ví dụ dạng lãi suất."
+ },
+ {
+  "ma_cau": "T1090000002588",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai hệ số nguyên, nhẩm nghiệm a+b+c=0 nằm trong dạng công thức nghiệm."
+ },
+ {
+  "ma_cau": "T1090000002643",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Hình chữ nhật nội tiếp nửa hình tròn - tìm diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000002652",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Lấy một quả bóng từ hộp 36 quả, tính xác suất theo kết quả thuận lợi trên không gian mẫu."
+ },
+ {
+  "ma_cau": "T1090000002614",
+  "dang_bai_id": "NDB03704",
+  "chac": "cao",
+  "ly_do": "Cho dãy chiều cao và các nhóm cho trước, đếm vào nhóm lập bảng tần số và tần số tương đối ghép nhóm."
+ },
+ {
+  "ma_cau": "T1090000002633",
+  "dang_bai_id": "NDB00832",
+  "chac": "vua",
+  "ly_do": "Ba ý tính giá trị, rút gọn, GTNN; ý c đưa P về số trừ phân thức nhưng x tự nhiên nên không khớp hẳn dạng GTNN."
+ },
+ {
+  "ma_cau": "T109000000548",
+  "dang_bai_id": "NDB00480",
+  "chac": "cao",
+  "ly_do": "Thực hiện phép tính căn của số bằng đưa thừa số ra ngoài dấu căn rồi cộng trừ."
+ },
+ {
+  "ma_cau": "T1090000002488",
+  "dang_bai_id": "NDB01212",
+  "chac": "cao",
+  "ly_do": "Hộp chữ nhật sát góc tường, vách tựa đỉnh đối diện, tìm độ dài vách để diện tích hai khu nhỏ nhất."
+ },
+ {
+  "ma_cau": "T109000000017",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Hàm số bậc nhất - tìm giao điểm hai đường thẳng / xác định hệ số bằng lập hệ"
+ },
+ {
+  "ma_cau": "T1090000002529",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Năng suất vượt kế hoạch, xong sớm 1 ngày và làm thêm 10 tấn, lập phương trình theo thời gian."
+ },
+ {
+  "ma_cau": "T1090000002505",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "Không giải phương trình, biến đổi biểu thức hai nghiệm về tổng và tích theo Viète."
+ },
+ {
+  "ma_cau": "T1090000002647",
+  "dang_bai_id": "NDB00717",
+  "chac": "cao",
+  "ly_do": "Chia vốn hai khoản đầu tư với lãi suất khác nhau, biết tổng lãi, lập hệ (khớp ví dụ gửi hai ngân hàng)."
+ },
+ {
+  "ma_cau": "T1090000002617",
+  "dang_bai_id": "NDB03704",
+  "chac": "cao",
+  "ly_do": "Cho dãy số liệu, chia 5 nhóm cho trước và lập bảng tần số tương đối ghép nhóm."
+ },
+ {
+  "ma_cau": "T1090000002611",
+  "dang_bai_id": "NDB03692",
+  "chac": "cao",
+  "ly_do": "Biết một nghiệm, dùng tổng Viète tìm nghiệm còn lại; trùng ví dụ dạng; dạng sau thắng NDB03689."
+ },
+ {
+  "ma_cau": "T109000000546",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "Hai mặt hàng giảm giá theo phần trăm khác nhau, biết tổng giá niêm yết và tổng tiền trả."
+ },
+ {
+  "ma_cau": "T1090000002626",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Năng suất tăng thêm 10 sản phẩm mỗi ngày nên xong sớm 2 ngày, lập phương trình theo thời gian."
+ },
+ {
+  "ma_cau": "T1090000002551",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Lấy một quả bóng đánh số 1 đến 25, xác suất số chia hết cho 3."
+ },
+ {
+  "ma_cau": "T1090000002637",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "Bể hộp chữ nhật không nắp thể tích cố định, dài gấp 4 rộng, tìm diện tích và chi phí nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1090000002596",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Rút một thẻ trong 25 thẻ, xác suất số chia 5 dư 2."
+ },
+ {
+  "ma_cau": "T109000000651",
+  "dang_bai_id": "NDB00722",
+  "chac": "cao",
+  "ly_do": "Phương trình đã có dạng tích bằng 0, áp dụng tính chất tích bằng 0."
+ },
+ {
+  "ma_cau": "T109020307007",
+  "dang_bai_id": "NDB00733",
+  "chac": "vua",
+  "ly_do": "Cho thời gian làm chung và hiệu thời gian làm hai nửa đoạn đường, lập phương trình; còn dạng giữa chừng NDB00714."
+ },
+ {
+  "ma_cau": "T109000000530",
+  "dang_bai_id": "NDB00480",
+  "chac": "cao",
+  "ly_do": "Tính biểu thức căn của số bằng đưa thừa số ra ngoài dấu căn."
+ },
+ {
+  "ma_cau": "T109000000002",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "Hệ hai phương trình bậc nhất hai ẩn đã ở dạng chuẩn, nhân để hệ số nguyên rồi khử ẩn."
+ },
+ {
+  "ma_cau": "T109000000162",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "Hai câu lạc bộ biết tổng thành viên và phần trăm đạt giải mỗi bên, biết tổng đạt giải."
+ },
+ {
+  "ma_cau": "T1090000002635",
+  "dang_bai_id": "NDB00720",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hình chữ nhật cho chu vi và đường chéo, lập phương trình theo Pythagore tìm cạnh và diện tích."
+ },
+ {
+  "ma_cau": "T1090000002665",
+  "dang_bai_id": "NDB03702",
+  "chac": "cao",
+  "ly_do": "Bảng tần số cho sẵn, tính cỡ mẫu và lập bảng tần số tương đối (khớp ví dụ đọc bảng tần số)."
+ },
+ {
+  "ma_cau": "T1090000002610",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chuyển động đổi vận tốc giữa chừng (hai đoạn đường khác vận tốc, đến đúng hạn)"
+ },
+ {
+  "ma_cau": "T109000000027",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "Giải phương trình bậc hai hệ số nguyên; cách tách nhóm cũng hợp, dạng sau thắng NDB00726."
+ },
+ {
+  "ma_cau": "T109010301011",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "Hai tổ tăng năng suất theo phần trăm khác nhau, biết tổng kế hoạch và số vượt, lập hệ."
+ },
+ {
+  "ma_cau": "T1090000002545",
+  "dang_bai_id": "NDB00834",
+  "chac": "cao",
+  "ly_do": "Ý c: M gọn thành căn x cộng 16 chia căn x, tìm GTNN bằng Cô-si."
+ },
+ {
+  "ma_cau": "T1090000002510",
+  "dang_bai_id": "NDB03673",
+  "chac": "cao",
+  "ly_do": "Thực tế rơi tự do công thức S=5t bình phương, thay S tìm t."
+ },
+ {
+  "ma_cau": "T1090000002513",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "Bảng tần số ghép nhóm cho sẵn, tính tần số tương đối từng nhóm; còn dạng NDB03704 hợp lý."
+ },
+ {
+  "ma_cau": "T1090000002473",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "Bể hộp chữ nhật không nắp thể tích cố định, dài gấp đôi rộng, chi phí nhỏ nhất (trùng ví dụ dạng)."
+ },
+ {
+  "ma_cau": "T1090000002600",
+  "dang_bai_id": "NDB00502",
+  "chac": "cao",
+  "ly_do": "Tìm x để A-B<0, so sánh hai biểu thức bằng lập hiệu, tử là bình phương."
+ },
+ {
+  "ma_cau": "T1090000002560",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "Bể hộp chữ nhật không nắp thể tích 32, đáy vuông, tổng diện tích nhỏ nhất (trùng ví dụ dạng)."
+ },
+ {
+  "ma_cau": "T1090000002649",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp tấm vật liệu (nhôm, tôn) thành lăng trụ / hộp - tìm thể tích lớn nhất"
+ },
+ {
+  "ma_cau": "T109000000654",
+  "dang_bai_id": "NDB00726",
+  "chac": "cao",
+  "ly_do": "Hằng đẳng thức và đặt nhân tử chung (x+2) đưa về phương trình tích."
+ },
+ {
+  "ma_cau": "T109000000053",
+  "dang_bai_id": "NDB00720",
+  "chac": "vua",
+  "ly_do": "Lập phương trình bậc nhất từ diện tích hình chữ nhật có sân vườn; dạng hình học nhưng không phải lập hệ."
+ },
+ {
+  "ma_cau": "T109000000057",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "Hai xe cùng quãng đường, xuất phát lệch giờ nên hiệu thời gian đi; xe đi sau, còn dạng chuyển động thường."
+ },
+ {
+  "ma_cau": "T1090000002625",
+  "dang_bai_id": "NDB00502",
+  "chac": "cao",
+  "ly_do": "Ý c: tìm x để B-8A<=0, so sánh hai biểu thức bằng lập hiệu."
+ },
+ {
+  "ma_cau": "T1090000002486",
+  "dang_bai_id": "NDB00506",
+  "chac": "cao",
+  "ly_do": "Ý c: tìm số nguyên x để M nguyên, M có tử chứa căn nên chia tử cho mẫu."
+ },
+ {
+  "ma_cau": "T109000000652",
+  "dang_bai_id": "NDB00726",
+  "chac": "cao",
+  "ly_do": "Chuyển vế, đặt nhân tử chung x-1 đưa về phương trình tích."
+ },
+ {
+  "ma_cau": "T109010302017",
+  "dang_bai_id": "NDB00714",
+  "chac": "cao",
+  "ly_do": "Công việc chung riêng, người thứ nhất làm trước 9 ngày rồi hai người làm tiếp; dạng sau thắng NDB00713."
+ },
+ {
+  "ma_cau": "T109020301018",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "Tăng năng suất 10 sản phẩm mỗi ngày nên xong sớm 1 ngày, lập phương trình thời gian; dạng sau thắng NDB00714."
+ },
+ {
+  "ma_cau": "T109000000645",
+  "dang_bai_id": "NDB00726",
+  "chac": "cao",
+  "ly_do": "Nhóm hạng tử đặt nhân tử chung x-4 rồi giải phương trình tích."
+ },
+ {
+  "ma_cau": "T1090000002520",
+  "dang_bai_id": "NDB00501",
+  "chac": "cao",
+  "ly_do": "Ý 3: tìm x để M>4, so sánh M với một số bằng xét hiệu."
+ },
+ {
+  "ma_cau": "T1090000002581",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chuyển động đổi vận tốc giữa chừng (hai đoạn đường khác vận tốc, cho tổng thời gian)"
+ },
+ {
+  "ma_cau": "T1090000002584",
+  "dang_bai_id": "NDB01208",
+  "chac": "cao",
+  "ly_do": "Rào đất một cạnh giáp tường, thêm hàng rào ngăn, biết tổng tiền, tìm diện tích lớn nhất."
+ },
+ {
+  "ma_cau": "T1090000002516",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai sản phẩm giảm giá phần trăm khác nhau, biết tổng giá niêm yết và tổng tiền trả."
+ },
+ {
+  "ma_cau": "T109000000015",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Hàm số bậc nhất - tìm giao điểm hai đường thẳng / xác định hệ số bằng lập hệ"
+ },
+ {
+  "ma_cau": "T1090000002515",
+  "dang_bai_id": "NDB00501",
+  "chac": "cao",
+  "ly_do": "Ý 3: tìm x nguyên nhỏ nhất để A.B<1/2, so sánh biểu thức với một số."
+ },
+ {
+  "ma_cau": "T1090000002467",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Toán tổ hợp / suy luận logic (ổ khoá và chìa)"
+ },
+ {
+  "ma_cau": "T1090000002598",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai tổ, tổng số sản phẩm theo số ngày và hơn kém mỗi ngày; trùng ví dụ dạng cổ điển."
+ },
+ {
+  "ma_cau": "T1090000002609",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai b chẵn bằng Delta phẩy, hệ số b chứa căn."
+ },
+ {
+  "ma_cau": "T1090000002550",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ tần số ghép nhóm, tìm tần số và tần số tương đối của một nhóm."
+ },
+ {
+  "ma_cau": "T1090000002616",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "Tính tần số tương đối, lập bảng và vẽ biểu đồ cột tần số tương đối; ý vẽ biểu đồ quyết dạng."
+ },
+ {
+  "ma_cau": "T1090000002644",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ ghép nhóm lập bảng tần số và tính tần số tương đối một nhóm."
+ },
+ {
+  "ma_cau": "T109010302007",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "Cho thời gian làm chung và một dữ kiện làm riêng từng phần, tìm thời gian làm riêng (khớp ví dụ dạng)."
+ },
+ {
+  "ma_cau": "T109000000545",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "Cùng quãng đường đi và về hai vận tốc, cho hiệu thời gian 45 phút, tìm quãng đường."
+ },
+ {
+  "ma_cau": "T1090000002634",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Mỗi giờ làm thêm 2 sản phẩm nên xong sớm 30 phút và làm thêm 3 sản phẩm, lập phương trình thời gian."
+ },
+ {
+  "ma_cau": "T1090000002452",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp tấm vật liệu (nhôm, tôn) thành lăng trụ / hộp - tìm thể tích lớn nhất"
+ },
+ {
+  "ma_cau": "T109000000462",
+  "dang_bai_id": "NDB01208",
+  "chac": "cao",
+  "ly_do": "Biết chu vi hình chữ nhật, tìm kích thước để diện tích lớn nhất bằng hoàn thành bình phương."
+ },
+ {
+  "ma_cau": "T1090000002530",
+  "dang_bai_id": "NDB01635",
+  "chac": "cao",
+  "ly_do": "Gửi tiết kiệm 12 tháng, tìm tiền gốc ít nhất bằng bất phương trình; dạng sau thắng 00939/01635, 01635 nêu rõ tìm tiền gốc và ít nhất."
+ },
+ {
+  "ma_cau": "T109000000094",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "Hai tổ vượt mức 15% và 20%, biết tổng kế hoạch và tổng vượt; hệ phần trăm đúng mô tả."
+ },
+ {
+  "ma_cau": "T1090000002512",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "Cực trị thực tế bối cảnh hình, tích xy cố định, tìm tổng nhỏ nhất; gần dạng cho tích hỏi tổng nhưng không phải hình chữ nhật thuần; hình chưa thấy."
+ },
+ {
+  "ma_cau": "T1090000002504",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chuyển động đổi vận tốc giữa chừng (đi một đoạn, dừng, tăng vận tốc quãng còn lại), 1 câu."
+ },
+ {
+  "ma_cau": "T109000000653",
+  "dang_bai_id": "NDB00726",
+  "chac": "cao",
+  "ly_do": "Hai vế là hai bình phương, chuyển vế dùng hiệu hai bình phương đưa về phương trình tích; dạng sau thắng 00722/00726."
+ },
+ {
+  "ma_cau": "T1090000002472",
+  "dang_bai_id": "NDB03698",
+  "chac": "vua",
+  "ly_do": "Ý a biết một nghiệm tìm nghiệm còn lại, ý b hệ thức không đối xứng 2x1+3x2=1; hai dạng khác nhau, lấy dạng sau."
+ },
+ {
+  "ma_cau": "T1090000002482",
+  "dang_bai_id": "NDB03706",
+  "chac": "vua",
+  "ly_do": "[hạ: không có nhãn trạm soạn đề để đối chiếu] Đọc biểu đồ tần số ghép nhóm để lập bảng và tính số công nhân; trùng ví dụ của dạng 03706."
+ },
+ {
+  "ma_cau": "T109000000534",
+  "dang_bai_id": "NDB00480",
+  "chac": "cao",
+  "ly_do": "Tính biểu thức căn của số: đưa thừa số ra ngoài căn, cộng trừ rồi nhân căn 3."
+ },
+ {
+  "ma_cau": "T1090000002460",
+  "dang_bai_id": "NDB03698",
+  "chac": "vua",
+  "ly_do": "Ý a giải phương trình bậc hai với m=1, ý b hệ thức không đối xứng x1-2x2=6; ý trọng tâm là ý b."
+ },
+ {
+  "ma_cau": "T109000000350",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "Hai trường tổng 750, tỉ lệ 80% và 70% trúng tuyển, tổng 560; cùng hệ hai tỉ lệ phần trăm nhưng đề là tỉ lệ trúng tuyển chứ không tăng giảm."
+ },
+ {
+  "ma_cau": "T1090000002559",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Cùng quãng đường 6 km, vận tốc về kém 3 km/h, hiệu thời gian 6 phút; lập phương trình bậc hai."
+ },
+ {
+  "ma_cau": "T1090000002466",
+  "dang_bai_id": "NDB00731",
+  "chac": "cao",
+  "ly_do": "Ca nô xuôi ngược dòng, có nghỉ, tổng thời gian cho trước; trùng ví dụ 2 của dạng 00731."
+ },
+ {
+  "ma_cau": "T1090000002463",
+  "dang_bai_id": "NDB03704",
+  "chac": "vua",
+  "ly_do": "Lập bảng ghép nhóm theo cỡ áo, vẽ biểu đồ cột rồi tính xác suất; ý rải ba dạng, lấy ý đầu."
+ },
+ {
+  "ma_cau": "T1090000002580",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Bốc một lá thăm trong 19 lá, số chia hết cho 6; xác suất một hành động."
+ },
+ {
+  "ma_cau": "T1090000002604",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "Không giải phương trình, tính 1/(x1-1)+1/(x2-1) theo S, P; trùng ví dụ 2 của dạng 03695."
+ },
+ {
+  "ma_cau": "T1090000002548",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Bất phương trình tham số nhận x=1 làm nghiệm (đưa về bình phương theo m), 1 câu."
+ },
+ {
+  "ma_cau": "T109000000434",
+  "dang_bai_id": "NDB01338",
+  "chac": "cao",
+  "ly_do": "Hệ sĩ số và tổng tiền (số lượng x đơn giá), hai dạng 00718/01338 cùng hợp; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1090000002661",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Lấy một quả bóng trong 30 quả, số chia 5 dư 2; xác suất một hành động."
+ },
+ {
+  "ma_cau": "T109000000512",
+  "dang_bai_id": "NDB00717",
+  "chac": "cao",
+  "ly_do": "Chia 800 triệu cho hai khoản đầu tư lãi suất khác nhau, tổng vốn lãi 845 triệu; hệ lãi suất."
+ },
+ {
+  "ma_cau": "T109000000097",
+  "dang_bai_id": "NDB00736",
+  "chac": "cao",
+  "ly_do": "Chu vi cho trước, đổi kích thước làm diện tích tăng 32; hệ hai phương trình."
+ },
+ {
+  "ma_cau": "T1090000002615",
+  "dang_bai_id": "NDB00504",
+  "chac": "vua",
+  "ly_do": "Câu rút gọn ba ý (tính A, chứng minh P, so sánh P với -3); ý trọng tâm so sánh P với hằng số, dạng khác ở ý a b."
+ },
+ {
+  "ma_cau": "T1090000002569",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai công ty tổng 7200, vượt mức 15% và 12% so với năm ngoái, tổng 8190."
+ },
+ {
+  "ma_cau": "T109000000510",
+  "dang_bai_id": "NDB00728",
+  "chac": "cao",
+  "ly_do": "Bất phương trình có mẫu, khử mẫu bằng số dương rồi giải; quy về bậc nhất."
+ },
+ {
+  "ma_cau": "T109000000280",
+  "dang_bai_id": "NDB00736",
+  "chac": "cao",
+  "ly_do": "Sân hình chữ nhật chu vi 70, đổi kích thước làm diện tích tăng 50; hệ hai phương trình."
+ },
+ {
+  "ma_cau": "T109000000197",
+  "dang_bai_id": "NDB00721",
+  "chac": "vua",
+  "ly_do": "Lập biểu thức diện tích tăng thêm theo x rồi giải phương trình bậc nhất; không có dạng riêng cho biểu thức hình học một ẩn."
+ },
+ {
+  "ma_cau": "T1090000002503",
+  "dang_bai_id": "NDB00504",
+  "chac": "vua",
+  "ly_do": "Câu rút gọn ba ý (tính A, chứng minh B, so sánh M với 2); ý trọng tâm so sánh với hằng số, dạng khác ở ý a b."
+ },
+ {
+  "ma_cau": "T109000000523",
+  "dang_bai_id": "NDB00728",
+  "chac": "cao",
+  "ly_do": "Bất phương trình có mẫu 2, khử mẫu và chia cho số âm; quy về bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002538",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ tần số ghép nhóm, tần số và tần số tương đối của một nhóm; trùng ví dụ 1 của dạng 03706."
+ },
+ {
+  "ma_cau": "T109000000543",
+  "dang_bai_id": "NDB00728",
+  "chac": "cao",
+  "ly_do": "Bất phương trình hai phân thức, nhân hai vế với 22 khử mẫu rồi giải."
+ },
+ {
+  "ma_cau": "T1090000002533",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "Câu rút gọn ba ý; ý c tìm số nguyên tố x để P nhỏ hơn hoặc bằng -2/3 bằng xét hiệu; dạng khác ở ý a b."
+ },
+ {
+  "ma_cau": "T109000000150",
+  "dang_bai_id": "NDB01629",
+  "chac": "cao",
+  "ly_do": "Cho a>=2b chứng minh bằng cộng cùng một số vào hai vế; tính chất bất đẳng thức."
+ },
+ {
+  "ma_cau": "T1090000002453",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai hệ số nguyên bằng Delta."
+ },
+ {
+  "ma_cau": "T109000000515",
+  "dang_bai_id": "NDB00482",
+  "chac": "cao",
+  "ly_do": "Rút gọn biểu thức có căn ở mẫu: rút gọn phân thức và trục căn thức rồi nhân liên hợp."
+ },
+ {
+  "ma_cau": "T109000000527",
+  "dang_bai_id": "NDB00704",
+  "chac": "cao",
+  "ly_do": "Hệ có hệ số phân số, quy đồng khử mẫu đưa về hệ bậc nhất hai ẩn rồi giải."
+ },
+ {
+  "ma_cau": "T1090000002590",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "Thùng hộp chữ nhật không nắp, đáy vuông, thể tích 8, chi phí nhỏ nhất; đúng dạng hộp biết thể tích."
+ },
+ {
+  "ma_cau": "T1090000002552",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Câu rút gọn tổng hợp, ý c tìm GTNN của M=A:B+1 sau rút gọn (đưa về bình phương); không khớp dạng GTNN của P hiện có."
+ },
+ {
+  "ma_cau": "T1090000002666",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Rút một thẻ trong 20 thẻ, số chia 4 dư 2; xác suất một hành động."
+ },
+ {
+  "ma_cau": "T109010204001",
+  "dang_bai_id": "NDB00706",
+  "chac": "cao",
+  "ly_do": "Hệ đặt ẩn phụ 1/(|x|-2) và 1/(y-6), có giá trị tuyệt đối."
+ },
+ {
+  "ma_cau": "T1090000002561",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ tần số ghép nhóm lập bảng, tần số tương đối, nhóm muộn nhất; trùng ví dụ 2 của dạng 03706."
+ },
+ {
+  "ma_cau": "T1090000002578",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "Tối ưu chi phí hai biến với miền điều kiện, giải bằng tổ hợp hai bất phương trình rồi tìm dấu bằng bằng hệ; dạng 00513 thiếu mô tả nên tối đa vua."
+ },
+ {
+  "ma_cau": "T1090000002564",
+  "dang_bai_id": "NDB00717",
+  "chac": "cao",
+  "ly_do": "Chia 400 triệu cho trái phiếu và tiết kiệm, tổng lãi một năm 25 triệu; hệ lãi suất."
+ },
+ {
+  "ma_cau": "T1090000002608",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai bằng nhẩm nghiệm a-b+c=0 hoặc Delta."
+ },
+ {
+  "ma_cau": "T109000000553",
+  "dang_bai_id": "NDB00717",
+  "chac": "cao",
+  "ly_do": "Chia 800 triệu cho hai khoản đầu tư, tổng lãi 54 triệu; hệ lãi suất."
+ },
+ {
+  "ma_cau": "T1090000002630",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương trình chứa căn đặt ẩn phụ (căn của x-1/x), 1 câu."
+ },
+ {
+  "ma_cau": "T109000000018",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "Tìm toạ độ giao điểm hai đường thẳng bằng cách giải hệ hai phương trình bậc nhất; không có dạng riêng cho giao điểm."
+ },
+ {
+  "ma_cau": "T109110101004",
+  "dang_bai_id": "NDB00736",
+  "chac": "cao",
+  "ly_do": "Chu vi 70, tăng dài 4 và rộng 2 làm diện tích tăng 108, hỏi diện tích; hai dạng 00720/00736 cùng hợp, dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1090000002558",
+  "dang_bai_id": "NDB03697",
+  "chac": "cao",
+  "ly_do": "Tìm m để hai nghiệm thoả hệ thức đối xứng x1x2+1=1/x1+1/x2; trùng ví dụ 2 của dạng 03697."
+ },
+ {
+  "ma_cau": "T1090000002582",
+  "dang_bai_id": "NDB00509",
+  "chac": "vua",
+  "ly_do": "Câu rút gọn ba ý; ý c tìm x để A+B nguyên (tách phân thức tử là biểu thức); dạng khác ở ý a b."
+ },
+ {
+  "ma_cau": "T1090000002575",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai xe cùng quãng đường 150 km, hơn kém vận tốc 25, ô tô đến sớm 60 phút."
+ },
+ {
+  "ma_cau": "T1090000002606",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "Câu rút gọn ba ý; ý c tìm x nguyên lớn nhất để P nhỏ hơn 1/2; dạng khác ở ý a b."
+ },
+ {
+  "ma_cau": "T1090000002470",
+  "dang_bai_id": "NDB00504",
+  "chac": "vua",
+  "ly_do": "Câu rút gọn ba ý; ý c so sánh B với 3 có điều kiện A>0; dạng khác ở ý a b."
+ },
+ {
+  "ma_cau": "T109000000417",
+  "dang_bai_id": "NDB00701",
+  "chac": "vua",
+  "ly_do": "Kiểm tra cặp số có là nghiệm của phương trình và của hệ bằng cách thay vào; gần dạng nghiệm của phương trình bậc nhất hai ẩn, không có dạng riêng."
+ },
+ {
+  "ma_cau": "T1090000002632",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "Lấy đồng thời hai viên bi, hai viên khác màu; xác suất hai hành động."
+ },
+ {
+  "ma_cau": "T109000000063",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "Hai vòi chảy chung 1 giờ 20 phút, dữ kiện chảy riêng từng phần, tìm thời gian riêng; đặt năng suất làm ẩn phụ."
+ },
+ {
+  "ma_cau": "T109000000156",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "Năng suất dự định 48 thực tế 60, xong sớm 2 ngày và làm thêm 24 sản phẩm; tìm khối lượng kế hoạch."
+ },
+ {
+  "ma_cau": "T1090000002657",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Cùng quãng đường 90 km, tăng vận tốc 10 km/h đến sớm 45 phút."
+ },
+ {
+  "ma_cau": "T1090000002494",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai hệ số nguyên bằng Delta."
+ },
+ {
+  "ma_cau": "T1090000002659",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chứng minh trong hai phương trình bậc hai có ít nhất một phương trình có nghiệm (tổng hai biệt thức), 1 câu."
+ },
+ {
+  "ma_cau": "T1090000002542",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "Tổng diện tích cố định, lối đi bao quanh, tìm diện tích trang trại lớn nhất (dạng ax+b/x); gần dạng lề viền nhưng đảo chiều; hình chưa thấy."
+ },
+ {
+  "ma_cau": "T1090000002527",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai hệ số căn bằng nhẩm nghiệm a+b+c=0."
+ },
+ {
+  "ma_cau": "T109000000229",
+  "dang_bai_id": "NDB00706",
+  "chac": "cao",
+  "ly_do": "Hệ đặt ẩn phụ 1/(|x|-2) và 1/(y-6), có giá trị tuyệt đối."
+ },
+ {
+  "ma_cau": "T1090000002593",
+  "dang_bai_id": "NDB03673",
+  "chac": "cao",
+  "ly_do": "Thay số vào công thức động năng E=1/2mv^2 (dạng y=ax^2 thực tế); lý thuyết dạng nêu đúng công thức này."
+ },
+ {
+  "ma_cau": "T109020303006",
+  "dang_bai_id": "NDB00711",
+  "chac": "vua",
+  "ly_do": "Hai xe đi ngược chiều gặp nhau nhưng giải bằng một phương trình bậc hai ẩn vận tốc, dạng 00711 là hệ."
+ },
+ {
+  "ma_cau": "T1090000002522",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "Tìm a từ hệ thức chỉ còn tổng hai nghiệm sau khi thay tích rồi tính K; hệ thức viết dạng không hiển nhiên đối xứng."
+ },
+ {
+  "ma_cau": "T109000000119",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "Trắc nghiệm chỉ hỏi bước nhân hai vế để cộng đại số, chưa giải hệ."
+ },
+ {
+  "ma_cau": "T1090000002536",
+  "dang_bai_id": "NDB03697",
+  "chac": "cao",
+  "ly_do": "Tìm m để hai nghiệm phân biệt thoả hệ thức đối xứng có 1/x1+1/x2; trùng ví dụ của dạng."
+ },
+ {
+  "ma_cau": "T109010204008",
+  "dang_bai_id": "NDB00706",
+  "chac": "cao",
+  "ly_do": "Hệ phân thức có |x| ở mẫu, đặt ẩn phụ rồi giải; dạng sau (giá trị tuyệt đối) thắng."
+ },
+ {
+  "ma_cau": "T1090000002660",
+  "dang_bai_id": "NDB03704",
+  "chac": "cao",
+  "ly_do": "Lập bảng tần số tương đối cho mẫu ghép nhóm đã cho tần số."
+ },
+ {
+  "ma_cau": "T1090000002521",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Lập phương trình bậc hai chia đều hàng cho số xe, bớt xe thì mỗi xe chở thêm."
+ },
+ {
+  "ma_cau": "T109000000537",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "Cùng quãng đường, hai vận tốc khác nhau, cho hiệu thời gian (đến sớm 10 phút), tìm quãng đường."
+ },
+ {
+  "ma_cau": "T109000000646",
+  "dang_bai_id": "NDB00723",
+  "chac": "cao",
+  "ly_do": "Phương trình chứa ẩn ở mẫu, cần ĐKXĐ, khử mẫu và đối chiếu nghiệm."
+ },
+ {
+  "ma_cau": "T1090000002459",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Lập phương trình bậc hai chia đều hàng cho số xe, bớt xe thì mỗi xe chở thêm."
+ },
+ {
+  "ma_cau": "T109000000204",
+  "dang_bai_id": "NDB01629",
+  "chac": "cao",
+  "ly_do": "Cho a>b so sánh hai biểu thức bằng tính chất nhân số âm và cộng cùng một số."
+ },
+ {
+  "ma_cau": "T1090000002669",
+  "dang_bai_id": "NDB01630",
+  "chac": "cao",
+  "ly_do": "Hình vuông EFGH nội tiếp hình vuông ABCD, đặt AE=x, chặn chu vi; lý thuyết dạng nêu đúng ca chu vi."
+ },
+ {
+  "ma_cau": "T1090000002537",
+  "dang_bai_id": "NDB01205",
+  "chac": "cao",
+  "ly_do": "Chi phí thiết lập tăng theo số máy, chi phí giám sát giảm theo thời gian, tìm số máy cho chi phí thấp nhất."
+ },
+ {
+  "ma_cau": "T1090000002621",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Quãng đường đi và về như nhau, vận tốc về giảm 10, thời gian chênh 30 phút."
+ },
+ {
+  "ma_cau": "T109010302020",
+  "dang_bai_id": "NDB00714",
+  "chac": "cao",
+  "ly_do": "Công việc chung và riêng theo giai đoạn (một mình 8 ngày rồi cả hai 1 ngày); dạng sau (00714) thắng 00713."
+ },
+ {
+  "ma_cau": "T1090000002478",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai bằng Delta phẩy, b chẵn."
+ },
+ {
+  "ma_cau": "T109000000168",
+  "dang_bai_id": "NDB00701",
+  "chac": "vua",
+  "ly_do": "Viết phương trình bậc nhất hai ẩn rồi kiểm tra cặp có là nghiệm; chỉ khớp phần kiểm nghiệm của dạng."
+ },
+ {
+  "ma_cau": "T1090000002570",
+  "dang_bai_id": "NDB00936",
+  "chac": "cao",
+  "ly_do": "Mua vở trong ngân sách, tìm số quyển nhiều nhất; trùng ví dụ mua bút và vở của dạng."
+ },
+ {
+  "ma_cau": "T1090000002574",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai b lẻ bằng Delta."
+ },
+ {
+  "ma_cau": "T1090000002508",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "Bài rút gọn nhiều ý: tính A, chứng minh B, tìm x để P>=1; ý trọng tâm 00501 nhưng ba ý thuộc các dạng khác nhau."
+ },
+ {
+  "ma_cau": "T1090000002613",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "Tính tần số tương đối, lập bảng rồi vẽ biểu đồ cột; dạng sau (vẽ biểu đồ) thắng."
+ },
+ {
+  "ma_cau": "T1090000002544",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Xác suất một hành động lấy một quả bóng, liệt kê kết quả thuận lợi."
+ },
+ {
+  "ma_cau": "T1090000002479",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "[hạ: không có nhãn trạm soạn đề để đối chiếu] Tìm m để hai nghiệm phân biệt thoả x1^2+x2^2=20, hệ thức đối xứng."
+ },
+ {
+  "ma_cau": "T1090000002514",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Xác suất một hành động rút một thẻ, đếm số chia 4 dư 1."
+ },
+ {
+  "ma_cau": "T109000000589",
+  "dang_bai_id": "NDB01338",
+  "chac": "cao",
+  "ly_do": "Hai ẩn là số xe mỗi loại, tổng số xe và tổng khối lượng (số xe nhân tải trọng); khớp bài toán cổ điển."
+ },
+ {
+  "ma_cau": "T109000000303",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "Năng suất kế hoạch và thực tế, xong sớm 1 ngày và làm thêm 5 sản phẩm, tìm khối lượng kế hoạch."
+ },
+ {
+  "ma_cau": "T1090000002451",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai ô tô cùng quãng đường 270 km, hơn nhau 12 km/h, đến sớm 45 phút."
+ },
+ {
+  "ma_cau": "T1090000002663",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai mặt hàng giảm giá 15% và 10%, biết tổng niêm yết và tổng phải trả."
+ },
+ {
+  "ma_cau": "T1090000002468",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "[hạ: không có nhãn trạm soạn đề để đối chiếu] Đọc bảng tần số ghép nhóm: cỡ mẫu và tần số tương đối của nhóm [60;80)."
+ },
+ {
+  "ma_cau": "T109010302006",
+  "dang_bai_id": "NDB00714",
+  "chac": "cao",
+  "ly_do": "Hai vòi chung 4 giờ và chảy lần lượt theo giai đoạn; dạng sau (00714) thắng 00713."
+ },
+ {
+  "ma_cau": "T109000000273",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "Hai tổ tăng năng suất 15% và 25%, vượt chỉ tiêu 95 bộ; bối cảnh vượt mức theo phần trăm."
+ },
+ {
+  "ma_cau": "T1090000002455",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "Giải phương trình bậc hai hệ số chứa căn bằng nhẩm a+b+c=0; mô tả dạng ghi hệ số nguyên."
+ },
+ {
+  "ma_cau": "T1090000002656",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "Ba ý rải: giải phương trình, chứng minh có nghiệm, tìm m thoả hệ thức đối xứng; ý trọng tâm là 03697."
+ },
+ {
+  "ma_cau": "T1090000002475",
+  "dang_bai_id": "NDB00937",
+  "chac": "cao",
+  "ly_do": "Số thùng sữa tối đa với tải trọng 5 tấn, cộng khối lượng người lái."
+ },
+ {
+  "ma_cau": "T109000000250",
+  "dang_bai_id": "NDB00710",
+  "chac": "cao",
+  "ly_do": "Tăng và giảm vận tốc cho sớm và muộn, tìm quãng đường; trùng ví dụ 2 của dạng chuyển động thường."
+ },
+ {
+  "ma_cau": "T1090000002524",
+  "dang_bai_id": "NDB01393",
+  "chac": "vua",
+  "ly_do": "[hạ: trạm soạn đề ghi NDB01394] Thuê xe A, B chở đủ người và hàng với chi phí nhỏ nhất, tách chi phí qua hai điều kiện; trùng ví dụ 2."
+ },
+ {
+  "ma_cau": "T109000000337",
+  "dang_bai_id": "NDB00710",
+  "chac": "cao",
+  "ly_do": "Tăng 15 km/h đến sớm 1 giờ, giảm 10 km/h đến muộn 1 giờ, tìm quãng đường AB."
+ },
+ {
+  "ma_cau": "T109000000650",
+  "dang_bai_id": "NDB00722",
+  "chac": "cao",
+  "ly_do": "Phương trình tích có sẵn (x-2)(x-3)=0."
+ },
+ {
+  "ma_cau": "T1090000002648",
+  "dang_bai_id": "NDB00716",
+  "chac": "vua",
+  "ly_do": "Hệ theo số xe và số chỗ ngồi vừa đủ; cũng hợp 01338 (số lượng nhân đơn vị)."
+ },
+ {
+  "ma_cau": "T109000000220",
+  "dang_bai_id": "NDB00709",
+  "chac": "vua",
+  "ly_do": "Hệ chứa tham số có nghiệm duy nhất rồi tìm GTNN của x+y; trộn hai kiểu bài."
+ },
+ {
+  "ma_cau": "T109000000205",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "Hai mặt hàng khuyến mại 10% và 20%, biết tổng niêm yết và tổng phải trả."
+ },
+ {
+  "ma_cau": "T1090000002509",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Làm thêm 2 bài mỗi ngày nên xong sớm 2 ngày, tìm năng suất kế hoạch."
+ },
+ {
+  "ma_cau": "T109000000518",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "Tổng số vé và tổng tiền hai loại vé; cũng hợp 00718 (mua đồ) nên chưa chắc."
+ },
+ {
+  "ma_cau": "T109010302001",
+  "dang_bai_id": "NDB00714",
+  "chac": "cao",
+  "ly_do": "Hai đội làm chung 8 ngày và làm theo giai đoạn (6 ngày rồi 9 ngày); dạng sau (00714) thắng 00713."
+ },
+ {
+  "ma_cau": "T109000000415",
+  "dang_bai_id": "NDB00714",
+  "chac": "cao",
+  "ly_do": "Hai đội làm chung 6 giờ và làm theo giai đoạn (4 giờ rồi 12 giờ); dạng sau (00714) thắng 00713."
+ },
+ {
+  "ma_cau": "T1090000002518",
+  "dang_bai_id": "NDB03702",
+  "chac": "cao",
+  "ly_do": "Đọc bảng tần số: cỡ mẫu và tần số tương đối của điểm 9."
+ },
+ {
+  "ma_cau": "T1090000002618",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "Bài rút gọn nhiều ý: tính B, rút gọn P=A:B, tìm x để P<-1; các ý thuộc nhiều dạng."
+ },
+ {
+  "ma_cau": "T1090000002607",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai b chẵn bằng Delta phẩy."
+ },
+ {
+  "ma_cau": "T1090000002624",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Bài lời văn nghiệm nguyên (tách số thùng, hộp theo tính chia hết rồi chặn bằng tổng khối lượng)."
+ },
+ {
+  "ma_cau": "T1090000002646",
+  "dang_bai_id": "NDB00499",
+  "chac": "vua",
+  "ly_do": "Bài rút gọn nhiều ý: tính A, chứng minh B, tìm x để M=-1/2; ý trọng tâm khớp 00499 nhưng các ý rải nhiều dạng."
+ },
+ {
+  "ma_cau": "T1090000002495",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Xác suất một hành động rút một thẻ, hai biến cố trên cùng phép thử."
+ },
+ {
+  "ma_cau": "T109000000356",
+  "dang_bai_id": "NDB00714",
+  "chac": "cao",
+  "ly_do": "Hai người làm chung 18 giờ và làm theo giai đoạn (6 giờ rồi 8 giờ); dạng sau (00714) thắng 00713."
+ },
+ {
+  "ma_cau": "T1090000002547",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Lập phương trình bậc hai chia đều hàng cho số xe, bớt xe thì mỗi xe chở thêm."
+ },
+ {
+  "ma_cau": "T109000000508",
+  "dang_bai_id": "NDB00722",
+  "chac": "cao",
+  "ly_do": "Phương trình tích có sẵn (x+1)(2x-3)=0."
+ },
+ {
+  "ma_cau": "T1090000002471",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Năng suất vượt mức 5 sản phẩm mỗi ngày nên xong sớm 2 ngày, tìm năng suất kế hoạch."
+ },
+ {
+  "ma_cau": "T109000000447",
+  "dang_bai_id": "NDB00701",
+  "chac": "vua",
+  "ly_do": "Viết phương trình bậc nhất hai ẩn rồi kiểm tra cặp có là nghiệm; chỉ khớp phần kiểm nghiệm của dạng."
+ },
+ {
+  "ma_cau": "T109000000550",
+  "dang_bai_id": "NDB00728",
+  "chac": "cao",
+  "ly_do": "Bất phương trình có mẫu số, khử mẫu rồi giải, đổi chiều khi chia số âm."
+ },
+ {
+  "ma_cau": "T1090000002477",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai, nhẩm nghiệm a+b+c=0."
+ },
+ {
+  "ma_cau": "T109000000524",
+  "dang_bai_id": "NDB00714",
+  "chac": "cao",
+  "ly_do": "Hai thợ làm chung 6 ngày và làm theo giai đoạn (5 ngày rồi 4 ngày); dạng sau (00714) thắng 00713."
+ },
+ {
+  "ma_cau": "T1090000002589",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "Tính x1^2+x2^2 theo tổng và tích hai nghiệm, không giải phương trình."
+ },
+ {
+  "ma_cau": "T1090000002562",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Ý a liệt kê Ω, ý b tính xác suất số hai chữ số chia hết cho 2 và 3; dạng sau (tính xác suất một hành động) thắng."
+ },
+ {
+  "ma_cau": "T1090000002532",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: GTNN biểu thức ba biến có căn (đánh giá từng căn rồi cộng, điều kiện x+y+z=1)."
+ },
+ {
+  "ma_cau": "T1090000002595",
+  "dang_bai_id": "NDB03702",
+  "chac": "cao",
+  "ly_do": "Cho bảng tần số điểm, hỏi cỡ mẫu và lập bảng tần số tương đối; khớp ví dụ đọc bảng tần số."
+ },
+ {
+  "ma_cau": "T1090000002567",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Rút một thẻ, tính xác suất số chia hết cho 3: một hành động."
+ },
+ {
+  "ma_cau": "T1090000002525",
+  "dang_bai_id": "NDB03674",
+  "chac": "cao",
+  "ly_do": "Yêu cầu vẽ đồ thị parabol y=ax^2 bằng bảng giá trị."
+ },
+ {
+  "ma_cau": "T1090000002534",
+  "dang_bai_id": "NDB00938",
+  "chac": "cao",
+  "ly_do": "Thi trắc nghiệm cộng trừ điểm, tìm số câu đúng tối thiểu để đạt ngưỡng."
+ },
+ {
+  "ma_cau": "T1090000002507",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: gấp tấm bạt thành lăng trụ đứng tam giác, tìm x để thể tích lớn nhất."
+ },
+ {
+  "ma_cau": "T1090000002586",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: lập phương trình bậc hai bài toán hình học (hình chữ nhật có đường chéo, Pythagore)."
+ },
+ {
+  "ma_cau": "T1090000002535",
+  "dang_bai_id": "NDB00736",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Cho chu vi hình chữ nhật, đổi kích thước làm diện tích đổi; lập hệ hai ẩn."
+ },
+ {
+  "ma_cau": "T1090000002474",
+  "dang_bai_id": "NDB00503",
+  "chac": "cao",
+  "ly_do": "Bài rút gọn, ý c |P|+P=0 tương đương P không dương: dạng liên quan giá trị tuyệt đối của P (đứng sau ý a, b)."
+ },
+ {
+  "ma_cau": "T1090000002549",
+  "dang_bai_id": "NDB01393",
+  "chac": "vua",
+  "ly_do": "[hạ: trạm soạn đề ghi NDB01394] Thuê xe hai loại, cực tiểu chi phí bằng cộng hai bất đẳng thức bậc nhất; trùng ví dụ của dạng."
+ },
+ {
+  "ma_cau": "T1090000002587",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Cùng quãng đường đi và về, vận tốc khác nhau, cho hiệu thời gian 15 phút."
+ },
+ {
+  "ma_cau": "T1090000002573",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai bằng nhẩm nghiệm a+b+c=0 hoặc công thức nghiệm."
+ },
+ {
+  "ma_cau": "T1090000002540",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai xe cùng quãng đường AB, vận tốc hơn kém 15 km/h, xuất phát lệch 30 phút đến cùng lúc: hiệu thời gian đi."
+ },
+ {
+  "ma_cau": "T1090000002462",
+  "dang_bai_id": "NDB01209",
+  "chac": "cao",
+  "ly_do": "Hình chữ nhật diện tích phần chữ cố định có lề, tìm kích thước để diện tích trang nhỏ nhất; trùng ví dụ."
+ },
+ {
+  "ma_cau": "T1090000002491",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Năng suất tăng 10 sản phẩm mỗi giờ làm xong sớm 1 giờ, tìm năng suất dự định."
+ },
+ {
+  "ma_cau": "T1090000002465",
+  "dang_bai_id": "NDB00714",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai người làm chung rồi một người nghỉ giữa chừng, lập hệ theo giai đoạn; nghịch đảo thời gian."
+ },
+ {
+  "ma_cau": "T1090000002476",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Mua vượt mức mỗi tuần, hoàn thành sớm 1 tuần và vượt khối lượng; tìm năng suất kế hoạch."
+ },
+ {
+  "ma_cau": "T1090000002640",
+  "dang_bai_id": "NDB00501",
+  "chac": "cao",
+  "ly_do": "Bài rút gọn, ý c tìm số nguyên x nhỏ nhất để M dương: P lớn hơn một số (đứng sau ý a, b)."
+ },
+ {
+  "ma_cau": "T1090000002631",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "Cho bảng tần số ghép nhóm, tính tần số tương đối và tỉ lệ từ ngưỡng trở lên; trùng ví dụ."
+ },
+ {
+  "ma_cau": "T1090000002528",
+  "dang_bai_id": "NDB00502",
+  "chac": "cao",
+  "ly_do": "Bài rút gọn, ý 3 so sánh A-B<0 (hai biểu thức) rồi chọn x nguyên: P nhỏ hơn một biểu thức."
+ },
+ {
+  "ma_cau": "T1090000002546",
+  "dang_bai_id": "NDB00710",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Chuyển động thường, ẩn vận tốc và thời gian dự định, hệ hai phương trình."
+ },
+ {
+  "ma_cau": "T1090000002654",
+  "dang_bai_id": "NDB01212",
+  "chac": "cao",
+  "ly_do": "Hộp kỹ thuật góc tường, tấm vách qua đỉnh đối diện, diện tích nhỏ nhất; trùng ví dụ."
+ },
+ {
+  "ma_cau": "T1090000002664",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: gấp tờ giấy vuông thành hình chóp tứ giác đều, tìm x để thể tích lớn nhất."
+ },
+ {
+  "ma_cau": "T1090000002662",
+  "dang_bai_id": "NDB00501",
+  "chac": "cao",
+  "ly_do": "Bài rút gọn, ý 3 P<2 tìm x nguyên dương nhỏ nhất: P nhỏ hơn một số (đứng sau ý 1, 2)."
+ },
+ {
+  "ma_cau": "T1090000002526",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Giải phương trình bậc hai có b chẵn bằng delta phẩy; trùng ví dụ."
+ },
+ {
+  "ma_cau": "T1090000002450",
+  "dang_bai_id": "NDB03677",
+  "chac": "vua",
+  "ly_do": "[hạ: không có nhãn trạm soạn đề để đối chiếu] Hàm y=ax^2: tìm a, vẽ parabol, tìm giao điểm với đường thẳng; ý giao điểm (dạng sau) là trọng tâm."
+ },
+ {
+  "ma_cau": "T1090000002481",
+  "dang_bai_id": "NDB03703",
+  "chac": "vua",
+  "ly_do": "[hạ: không có nhãn trạm soạn đề để đối chiếu] Bảng tần số mức học lực, lập tần số tương đối, vẽ biểu đồ quạt, nhận xét; dạng sau (biểu đồ) thắng."
+ },
+ {
+  "ma_cau": "T1090000002496",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Khai triển đưa về phương trình bậc hai rồi giải bằng delta."
+ },
+ {
+  "ma_cau": "T1090000002592",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: chuyển động đi về hai quãng đường khác nhau, cho hiệu thời gian (phương trình bậc hai)."
+ },
+ {
+  "ma_cau": "T1090000002619",
+  "dang_bai_id": "NDB03677",
+  "chac": "cao",
+  "ly_do": "Tìm m để (P) qua điểm rồi tìm giao điểm với (d); trùng ví dụ của dạng."
+ },
+ {
+  "ma_cau": "T1090000002519",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Quay đĩa 20 hình quạt, xác suất số không nguyên tố: một hành động; trùng ví dụ."
+ },
+ {
+  "ma_cau": "T1090000002543",
+  "dang_bai_id": "NDB03704",
+  "chac": "cao",
+  "ly_do": "Dãy 40 chiều cao, lập bảng tần số ghép nhóm rồi tần số tương đối; trùng ví dụ."
+ },
+ {
+  "ma_cau": "T1090000002517",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: hình chữ nhật nội tiếp tam giác vuông (Thalès), tìm diện tích lớn nhất."
+ },
+ {
+  "ma_cau": "T1090000002641",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai đại lượng số phút, tổng thời gian và tổng calo; trùng ví dụ bài toán cổ điển."
+ },
+ {
+  "ma_cau": "T1090000002490",
+  "dang_bai_id": "NDB00503",
+  "chac": "cao",
+  "ly_do": "Bài rút gọn, ý c |M|+M=0 tương đương M không dương; dạng giá trị tuyệt đối của P (đề in lẫn chữ nguyên tố)."
+ },
+ {
+  "ma_cau": "T1090000002555",
+  "dang_bai_id": "NDB00500",
+  "chac": "vua",
+  "ly_do": "Ý 3 phương trình P bằng biểu thức theo x (không hẳn là căn thức); gần dạng P=A nhưng chưa khớp rõ."
+ },
+ {
+  "ma_cau": "T1090000002497",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "Lấy đồng thời hai thẻ, liệt kê không gian mẫu và tính xác suất tích chia hết cho 3."
+ },
+ {
+  "ma_cau": "T1090000002563",
+  "dang_bai_id": "NDB00502",
+  "chac": "cao",
+  "ly_do": "Bài rút gọn, ý c A>B tìm x tự nhiên nhỏ nhất: so sánh hai biểu thức."
+ },
+ {
+  "ma_cau": "T1090000002531",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "Biết một nghiệm tìm m rồi tính tổng nghịch đảo hai nghiệm bằng Viète; dạng sau (biểu thức đối xứng) thắng."
+ },
+ {
+  "ma_cau": "T1090000002579",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ tần số ghép nhóm dạng cột, tìm tần số và tần số tương đối của một nhóm."
+ },
+ {
+  "ma_cau": "T1090000002594",
+  "dang_bai_id": "NDB03697",
+  "chac": "cao",
+  "ly_do": "Ý a chứng minh hai nghiệm phân biệt, ý b hệ thức đối xứng x1^2+x2^2=9; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1090000002458",
+  "dang_bai_id": "NDB00510",
+  "chac": "cao",
+  "ly_do": "Bài rút gọn, ý 3 T là một số trừ phân thức, chặn khoảng giá trị nguyên của T: biến đổi đảo dấu."
+ },
+ {
+  "ma_cau": "T1090000002653",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[hạ: dạng máy hay lệch nhãn người trên mẫu] Hai khối vượt mức 12% và 10%, biết tổng trước và sau: hệ tổng ban đầu và tổng lúc sau."
+ },
+ {
+  "ma_cau": "T1090000002597",
+  "dang_bai_id": "NDB00509",
+  "chac": "cao",
+  "ly_do": "Bài rút gọn, ý c tìm x để P nguyên với P=1+4/(căn x+2): chia tử cho mẫu rồi chặn khoảng."
+ },
+ {
+  "ma_cau": "T1090000002645",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "Rút một bi, xác suất lấy bi trắng: một hành động."
+ },
+ {
+  "ma_cau": "T1090000002603",
+  "dang_bai_id": "NDB03673",
+  "chac": "cao",
+  "ly_do": "Vật rơi tự do s=5t^2, tính độ cao còn lại và thời gian chạm đất; trùng ví dụ."
+ },
+ {
+  "ma_cau": "T1090000002636",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "Ý a điều kiện hai nghiệm phân biệt, ý b tính biểu thức đối xứng theo tổng tích; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1090000002622",
+  "dang_bai_id": "NDB03697",
+  "chac": "cao",
+  "ly_do": "Ý a giải phương trình, ý b tìm m để hai nghiệm thoả hệ thức đối xứng; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1090000002553",
+  "dang_bai_id": "NDB00717",
+  "chac": "cao",
+  "ly_do": "Chia vốn 800 triệu cho hai khoản lãi suất khác nhau, tổng lãi cho trước: hệ lãi suất."
+ },
+ {
+  "ma_cau": "T1090000002591",
+  "dang_bai_id": "NDB00504",
+  "chac": "cao",
+  "ly_do": "Bài rút gọn, ý c chứng minh P<2: chứng minh bất đẳng thức cho P."
+ },
+ {
+  "ma_cau": "T1090000002498",
+  "dang_bai_id": "NDB03706",
+  "chac": "vua",
+  "ly_do": "Ý 1 là tần số ghép nhóm, ý 2 xác suất chọn một học sinh: rải hai chủ đề thống kê và xác suất."
+ },
+ {
+  "ma_cau": "T1090000002651",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "[hạ: trạm soạn đề ghi NDB03704] Bảng tần số ghép nhóm cho sẵn, tính và lập bảng tần số tương đối; gần ví dụ đọc bảng ghép nhóm."
+ },
+ {
+  "ma_cau": "T1090000002612",
+  "dang_bai_id": "NDB01203",
+  "chac": "cao",
+  "ly_do": "Giảm giá mỗi 100 nghìn thêm 20 người, tìm mức giảm để doanh thu lớn nhất; khớp ví dụ tour."
+ },
+ {
+  "ma_cau": "T1090000002572",
+  "dang_bai_id": "NDB00831",
+  "chac": "vua",
+  "ly_do": "Ý c tách P=1+1/(căn x+1) để tìm GTLN nhưng x nguyên dương nên điểm đạt lệch ví dụ của dạng."
+ },
+ {
+  "ma_cau": "T1090000002449",
+  "dang_bai_id": "NDB00501",
+  "chac": "cao",
+  "ly_do": "Bài rút gọn, ý c A<1/2 tìm x nguyên lớn nhất: P nhỏ hơn một số."
+ },
+ {
+  "ma_cau": "T1090000002480",
+  "dang_bai_id": "NDB01211",
+  "chac": "cao",
+  "ly_do": "Cắt bốn góc tấm nhôm vuông gấp thành hộp không nắp, tìm x để thể tích lớn nhất."
+ },
+ {
+  "ma_cau": "T1090000002571",
+  "dang_bai_id": "NDB01207",
+  "chac": "cao",
+  "ly_do": "Thêm gà thì số trứng mỗi con giảm, tìm số gà bổ sung để tổng lớn nhất; trùng ví dụ."
+ }
+]

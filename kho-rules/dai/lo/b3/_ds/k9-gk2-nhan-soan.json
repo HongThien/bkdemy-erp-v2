@@ -1,0 +1,1472 @@
+{
+ "T1090000002665": {
+  "dang": "NDB03702",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-16",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002666": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-16",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002667": {
+  "dang": "NDB00506",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-16",
+  "nhan": "Bài 2"
+ },
+ "T1090000002668": {
+  "dang": "NDB01338",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-16",
+  "nhan": "Bài 3"
+ },
+ "T1090000002669": {
+  "dang": "NDB01630",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-16",
+  "nhan": "Bài 5"
+ },
+ "T1090000002660": {
+  "dang": "NDB03704",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-16",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002661": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-16",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002662": {
+  "dang": "NDB00501",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-16",
+  "nhan": "Bài 2"
+ },
+ "T1090000002663": {
+  "dang": "NDB00715",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-16",
+  "nhan": "Bài 3"
+ },
+ "T1090000002664": {
+  "dang": "NDB01211",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-16",
+  "nhan": "Bài 5"
+ },
+ "T1090000002655": {
+  "dang": "NDB00501",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-15",
+  "nhan": "Bài 1"
+ },
+ "T1090000002656": {
+  "dang": "NDB03697",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-15",
+  "nhan": "Bài 2"
+ },
+ "T1090000002657": {
+  "dang": "NDB00729",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-15",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002658": {
+  "dang": "NDB00736",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-15",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002659": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B057-15",
+  "nhan": "Bài 5"
+ },
+ "T1090000002650": {
+  "dang": "NDB00501",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-14",
+  "nhan": "Bài 1"
+ },
+ "T1090000002651": {
+  "dang": "NDB03704",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-14",
+  "nhan": "Bài 2.1"
+ },
+ "T1090000002652": {
+  "dang": "NDB03708",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-14",
+  "nhan": "Bài 2.2"
+ },
+ "T1090000002653": {
+  "dang": "NDB00715",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-14",
+  "nhan": "Bài 3"
+ },
+ "T1090000002654": {
+  "dang": "NDB01212",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-14",
+  "nhan": "Bài 5"
+ },
+ "T1090000002644": {
+  "dang": "NDB03706",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-13",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002645": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-13",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002646": {
+  "dang": "NDB00499",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-13",
+  "nhan": "Bài 2"
+ },
+ "T1090000002647": {
+  "dang": "NDB00717",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-13",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002648": {
+  "dang": "NDB01338",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-13",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002649": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B057-13",
+  "nhan": "Bài 5"
+ },
+ "T1090000002638": {
+  "dang": "NDB03705",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-12",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002639": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-12",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002640": {
+  "dang": "NDB00501",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-12",
+  "nhan": "Bài 2"
+ },
+ "T1090000002641": {
+  "dang": "NDB01338",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-12",
+  "nhan": "Bài 3"
+ },
+ "T1090000002643": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B057-12",
+  "nhan": "Bài 5"
+ },
+ "T1090000002631": {
+  "dang": "NDB03705",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-11",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002632": {
+  "dang": "NDB03709",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-11",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002633": {
+  "dang": "NDB00832",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-11",
+  "nhan": "Bài 2"
+ },
+ "T1090000002634": {
+  "dang": "NDB00732",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-11",
+  "nhan": "Bài 3.1a"
+ },
+ "T1090000002635": {
+  "dang": "NDB03686",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-11",
+  "nhan": "Bài 3.1b"
+ },
+ "T1090000002636": {
+  "dang": "NDB03695",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-11",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002637": {
+  "dang": "NDB01210",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-11",
+  "nhan": "Bài 5"
+ },
+ "T1090000002625": {
+  "dang": "NDB00502",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-10",
+  "nhan": "Bài 1"
+ },
+ "T1090000002626": {
+  "dang": "NDB00732",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-10",
+  "nhan": "Bài 2"
+ },
+ "T1090000002627": {
+  "dang": "NDB03691",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-10",
+  "nhan": "Bài 3.1a"
+ },
+ "T1090000002628": {
+  "dang": "NDB03684",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-10",
+  "nhan": "Bài 3.1b"
+ },
+ "T1090000002629": {
+  "dang": "NDB03697",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-10",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002630": {
+  "dang": "NDB00724",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-10",
+  "nhan": "Bài 5"
+ },
+ "T1090000002619": {
+  "dang": "NDB03677",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-09",
+  "nhan": "Bài 1"
+ },
+ "T1090000002620": {
+  "dang": "NDB00503",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-09",
+  "nhan": "Bài 2"
+ },
+ "T1090000002621": {
+  "dang": "NDB00729",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-09",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002622": {
+  "dang": "NDB03697",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-09",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002624": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B057-09",
+  "nhan": "Bài 5"
+ },
+ "T1090000002613": {
+  "dang": "NDB03703",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-08",
+  "nhan": "Đề 901 Bài 1"
+ },
+ "T1090000002614": {
+  "dang": "NDB03704",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-08",
+  "nhan": "Đề 901 Bài 2"
+ },
+ "T1090000002615": {
+  "dang": "NDB00504",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-08",
+  "nhan": "Đề 901 Bài 3"
+ },
+ "T1090000002616": {
+  "dang": "NDB03703",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-08",
+  "nhan": "Đề 902 Bài 1"
+ },
+ "T1090000002617": {
+  "dang": "NDB03704",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-08",
+  "nhan": "Đề 902 Bài 2"
+ },
+ "T1090000002618": {
+  "dang": "NDB00501",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-08",
+  "nhan": "Đề 902 Bài 3"
+ },
+ "T1090000002606": {
+  "dang": "NDB00501",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-07",
+  "nhan": "Bài 1"
+ },
+ "T1090000002607": {
+  "dang": "NDB03684",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-07",
+  "nhan": "Bài 2a"
+ },
+ "T1090000002608": {
+  "dang": "NDB03691",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-07",
+  "nhan": "Bài 2b"
+ },
+ "T1090000002609": {
+  "dang": "NDB03685",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-07",
+  "nhan": "Bài 2c"
+ },
+ "T1090000002610": {
+  "dang": "NDB03686",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-07",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002611": {
+  "dang": "NDB03692",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-07",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002612": {
+  "dang": "NDB01203",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-07",
+  "nhan": "Bài 5"
+ },
+ "T1090000002600": {
+  "dang": "NDB00502",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-06",
+  "nhan": "Bài 1"
+ },
+ "T1090000002601": {
+  "dang": "NDB00717",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-06",
+  "nhan": "Bài 2.1"
+ },
+ "T1090000002602": {
+  "dang": "NDB00729",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-06",
+  "nhan": "Bài 2.2"
+ },
+ "T1090000002603": {
+  "dang": "NDB03673",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-06",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002604": {
+  "dang": "NDB03695",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-06",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002605": {
+  "dang": "NDB01208",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-06",
+  "nhan": "Bài 5"
+ },
+ "T1090000002595": {
+  "dang": "NDB03702",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-05",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002596": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-05",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002597": {
+  "dang": "NDB00509",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-05",
+  "nhan": "Bài 2"
+ },
+ "T1090000002598": {
+  "dang": "NDB01338",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-05",
+  "nhan": "Bài 3"
+ },
+ "T1090000002599": {
+  "dang": "NDB01210",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-05",
+  "nhan": "Bài 5"
+ },
+ "T1090000002591": {
+  "dang": "NDB00504",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-04",
+  "nhan": "Bài 1"
+ },
+ "T1090000002592": {
+  "dang": "NDB03686",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-04",
+  "nhan": "Bài 2"
+ },
+ "T1090000002593": {
+  "dang": "NDB03673",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-04",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002594": {
+  "dang": "NDB03697",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-04",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002585": {
+  "dang": "NDB00506",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-03",
+  "nhan": "Bài 1"
+ },
+ "T1090000002586": {
+  "dang": "NDB03686",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-03",
+  "nhan": "Bài 2.1"
+ },
+ "T1090000002587": {
+  "dang": "NDB00729",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-03",
+  "nhan": "Bài 2.2"
+ },
+ "T1090000002588": {
+  "dang": "NDB03691",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-03",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002589": {
+  "dang": "NDB03695",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-03",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002590": {
+  "dang": "NDB01210",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-03",
+  "nhan": "Bài 5"
+ },
+ "T1090000002579": {
+  "dang": "NDB03706",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-02",
+  "nhan": "Câu 1.1"
+ },
+ "T1090000002580": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-02",
+  "nhan": "Câu 1.2"
+ },
+ "T1090000002581": {
+  "dang": "NDB00737",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-02",
+  "nhan": "Câu 2"
+ },
+ "T1090000002582": {
+  "dang": "NDB00509",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-02",
+  "nhan": "Câu 3"
+ },
+ "T1090000002584": {
+  "dang": "NDB01208",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-02",
+  "nhan": "Câu 5"
+ },
+ "T1090000002572": {
+  "dang": "NDB00831",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-01",
+  "nhan": "Bài 1"
+ },
+ "T1090000002575": {
+  "dang": "NDB00729",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-01",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002576": {
+  "dang": "NDB03697",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B057-01",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002578": {
+  "dang": "NDB00513",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B057-01",
+  "nhan": "Bài 5"
+ },
+ "T1090000002566": {
+  "dang": "NDB03705",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-15",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002567": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-15",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002568": {
+  "dang": "NDB00832",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-15",
+  "nhan": "Bài 2"
+ },
+ "T1090000002569": {
+  "dang": "NDB00715",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-15",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002570": {
+  "dang": "NDB00936",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-15",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002571": {
+  "dang": "NDB01207",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-15",
+  "nhan": "Bài 5"
+ },
+ "T1090000002561": {
+  "dang": "NDB03706",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-14",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002562": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-14",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002563": {
+  "dang": "NDB00502",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-14",
+  "nhan": "Bài 2"
+ },
+ "T1090000002564": {
+  "dang": "NDB00717",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-14",
+  "nhan": "Bài 3"
+ },
+ "T1090000002565": {
+  "dang": "NDB01210",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-14",
+  "nhan": "Bài 5"
+ },
+ "T1090000002555": {
+  "dang": "NDB00500",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-13",
+  "nhan": "Bài 1"
+ },
+ "T1090000002556": {
+  "dang": "NDB03691",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-13",
+  "nhan": "Bài 2a"
+ },
+ "T1090000002557": {
+  "dang": "NDB03684",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-13",
+  "nhan": "Bài 2b"
+ },
+ "T1090000002558": {
+  "dang": "NDB03697",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-13",
+  "nhan": "Bài 2c"
+ },
+ "T1090000002559": {
+  "dang": "NDB00729",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-13",
+  "nhan": "Bài 3"
+ },
+ "T1090000002560": {
+  "dang": "NDB01210",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-13",
+  "nhan": "Bài 5"
+ },
+ "T1090000002550": {
+  "dang": "NDB03706",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-12",
+  "nhan": "Câu 1.1"
+ },
+ "T1090000002551": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-12",
+  "nhan": "Câu 1.2"
+ },
+ "T1090000002552": {
+  "dang": "NDB00832",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-12",
+  "nhan": "Câu 2"
+ },
+ "T1090000002553": {
+  "dang": "NDB00717",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-12",
+  "nhan": "Câu 3"
+ },
+ "T1090000002554": {
+  "dang": "NDB01210",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-12",
+  "nhan": "Câu 5"
+ },
+ "T1090000002543": {
+  "dang": "NDB03704",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-11",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002544": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-11",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002545": {
+  "dang": "NDB00834",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-11",
+  "nhan": "Bài 2"
+ },
+ "T1090000002546": {
+  "dang": "NDB00710",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-11",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002547": {
+  "dang": "NDB00732",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-11",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002548": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B056-11",
+  "nhan": "Bài 3.3"
+ },
+ "T1090000002549": {
+  "dang": "NDB01394",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-11",
+  "nhan": "Bài 5"
+ },
+ "T1090000002538": {
+  "dang": "NDB03706",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-10",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002539": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-10",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002540": {
+  "dang": "NDB00729",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-10",
+  "nhan": "Bài 2"
+ },
+ "T1090000002541": {
+  "dang": "NDB00504",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-10",
+  "nhan": "Bài 3"
+ },
+ "T1090000002542": {
+  "dang": "NDB01209",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-10",
+  "nhan": "Bài 5"
+ },
+ "T1090000002533": {
+  "dang": "NDB00501",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-09",
+  "nhan": "Câu 1"
+ },
+ "T1090000002534": {
+  "dang": "NDB00938",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-09",
+  "nhan": "Câu 2.1"
+ },
+ "T1090000002535": {
+  "dang": "NDB00736",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-09",
+  "nhan": "Câu 2.2"
+ },
+ "T1090000002536": {
+  "dang": "NDB03697",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-09",
+  "nhan": "Câu 2.3"
+ },
+ "T1090000002537": {
+  "dang": "NDB01205",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-09",
+  "nhan": "Câu 4"
+ },
+ "T1090000002525": {
+  "dang": "NDB03674",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-08",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002526": {
+  "dang": "NDB03684",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-08",
+  "nhan": "Bài 1.2a"
+ },
+ "T1090000002527": {
+  "dang": "NDB03691",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-08",
+  "nhan": "Bài 1.2b"
+ },
+ "T1090000002528": {
+  "dang": "NDB00502",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-08",
+  "nhan": "Bài 2"
+ },
+ "T1090000002529": {
+  "dang": "NDB00732",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-08",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002530": {
+  "dang": "NDB01635",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-08",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002531": {
+  "dang": "NDB03695",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-08",
+  "nhan": "Bài 3.3"
+ },
+ "T1090000002532": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B056-08",
+  "nhan": "Bài 5"
+ },
+ "T1090000002518": {
+  "dang": "NDB03702",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-07",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002519": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-07",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002520": {
+  "dang": "NDB00501",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-07",
+  "nhan": "Bài 2"
+ },
+ "T1090000002521": {
+  "dang": "NDB00732",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-07",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002522": {
+  "dang": "NDB03698",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-07",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002524": {
+  "dang": "NDB01394",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-07",
+  "nhan": "Bài 5"
+ },
+ "T1090000002513": {
+  "dang": "NDB03704",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-06",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002514": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-06",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002515": {
+  "dang": "NDB00501",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-06",
+  "nhan": "Bài 2"
+ },
+ "T1090000002516": {
+  "dang": "NDB00715",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-06",
+  "nhan": "Bài 3"
+ },
+ "T1090000002517": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B056-06",
+  "nhan": "Bài 5"
+ },
+ "T1090000002508": {
+  "dang": "NDB00501",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-05",
+  "nhan": "Bài 1"
+ },
+ "T1090000002509": {
+  "dang": "NDB00732",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-05",
+  "nhan": "Bài 2"
+ },
+ "T1090000002510": {
+  "dang": "NDB03673",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-05",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002511": {
+  "dang": "NDB03698",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-05",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002512": {
+  "dang": "NDB01630",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-05",
+  "nhan": "Bài 5"
+ },
+ "T1090000002502": {
+  "dang": "NDB03701",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-04",
+  "nhan": "Bài 1"
+ },
+ "T1090000002503": {
+  "dang": "NDB00504",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-04",
+  "nhan": "Bài 2"
+ },
+ "T1090000002504": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B056-04",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002505": {
+  "dang": "NDB03695",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-04",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002507": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B056-04",
+  "nhan": "Bài 5"
+ },
+ "T1090000002498": {
+  "dang": "NDB03706",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-03",
+  "nhan": "Bài 1"
+ },
+ "T1090000002499": {
+  "dang": "NDB00507",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-03",
+  "nhan": "Bài 2"
+ },
+ "T1090000002500": {
+  "dang": "NDB00737",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-03",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002501": {
+  "dang": "NDB00937",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-03",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002489": {
+  "dang": "NDB03705",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-02",
+  "nhan": "Bài 1"
+ },
+ "T1090000002490": {
+  "dang": "NDB00503",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-02",
+  "nhan": "Bài 2"
+ },
+ "T1090000002491": {
+  "dang": "NDB00732",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-02",
+  "nhan": "Bài 3"
+ },
+ "T1090000002493": {
+  "dang": "NDB01203",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-02",
+  "nhan": "Bài 5"
+ },
+ "T1090000002494": {
+  "dang": "NDB03684",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-02",
+  "nhan": "Bài 6a"
+ },
+ "T1090000002495": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-02",
+  "nhan": "Bài 7a"
+ },
+ "T1090000002496": {
+  "dang": "NDB03684",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-02",
+  "nhan": "Bài 6b"
+ },
+ "T1090000002497": {
+  "dang": "NDB03709",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-02",
+  "nhan": "Bài 7b"
+ },
+ "T1090000002484": {
+  "dang": "NDB03703",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-01",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002485": {
+  "dang": "NDB03708",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-01",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002486": {
+  "dang": "NDB00506",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B056-01",
+  "nhan": "Bài 2"
+ },
+ "T1090000002488": {
+  "dang": "NDB01212",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B056-01",
+  "nhan": "Bài 5"
+ },
+ "T1090000002481": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-06",
+  "nhan": "Bài 1"
+ },
+ "T1090000002482": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-06",
+  "nhan": "Bài 2"
+ },
+ "T1090000002483": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-06",
+  "nhan": "Bài 3"
+ },
+ "T1090000002474": {
+  "dang": "NDB00503",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B055-05",
+  "nhan": "Bài 1"
+ },
+ "T1090000002475": {
+  "dang": "NDB00937",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B055-05",
+  "nhan": "Bài 2.1"
+ },
+ "T1090000002476": {
+  "dang": "NDB00732",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B055-05",
+  "nhan": "Bài 2.2"
+ },
+ "T1090000002477": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-05",
+  "nhan": "Bài 3.1a"
+ },
+ "T1090000002478": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-05",
+  "nhan": "Bài 3.1b"
+ },
+ "T1090000002479": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-05",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002480": {
+  "dang": "NDB01211",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B055-05",
+  "nhan": "Bài 5"
+ },
+ "T1090000002468": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-04",
+  "nhan": "Bài 1.1"
+ },
+ "T1090000002469": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-04",
+  "nhan": "Bài 1.2"
+ },
+ "T1090000002470": {
+  "dang": "NDB00504",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B055-04",
+  "nhan": "Bài 2"
+ },
+ "T1090000002471": {
+  "dang": "NDB00732",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B055-04",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002472": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-04",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002473": {
+  "dang": "NDB01210",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B055-04",
+  "nhan": "Bài 5"
+ },
+ "T1090000002463": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-03",
+  "nhan": "Bài 1"
+ },
+ "T1090000002464": {
+  "dang": "NDB00502",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B055-03",
+  "nhan": "Bài 2"
+ },
+ "T1090000002465": {
+  "dang": "NDB00714",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B055-03",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002466": {
+  "dang": "NDB00731",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B055-03",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002467": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-03",
+  "nhan": "Bài 5"
+ },
+ "T1090000002457": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-02",
+  "nhan": "Bài 1"
+ },
+ "T1090000002458": {
+  "dang": "NDB00510",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B055-02",
+  "nhan": "Bài 2"
+ },
+ "T1090000002459": {
+  "dang": "NDB00732",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B055-02",
+  "nhan": "Bài 3.1"
+ },
+ "T1090000002460": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-02",
+  "nhan": "Bài 3.2"
+ },
+ "T1090000002462": {
+  "dang": "NDB01209",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B055-02",
+  "nhan": "Bài 5"
+ },
+ "T1090000002449": {
+  "dang": "NDB00501",
+  "chac": "vua",
+  "kho": "dai",
+  "tep": "B055-01",
+  "nhan": "Bài 1"
+ },
+ "T1090000002450": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-01",
+  "nhan": "Bài 2"
+ },
+ "T1090000002451": {
+  "dang": "NDB00729",
+  "chac": "cao",
+  "kho": "dai",
+  "tep": "B055-01",
+  "nhan": "Bài 3"
+ },
+ "T1090000002452": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-01",
+  "nhan": "Bài 5"
+ },
+ "T1090000002453": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-01",
+  "nhan": "Bài 6a"
+ },
+ "T1090000002454": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-01",
+  "nhan": "Bài 7a"
+ },
+ "T1090000002455": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-01",
+  "nhan": "Bài 6b"
+ },
+ "T1090000002456": {
+  "dang": "—",
+  "chac": "—",
+  "kho": "dai",
+  "tep": "B055-01",
+  "nhan": "Bài 7b"
+ }
+}
