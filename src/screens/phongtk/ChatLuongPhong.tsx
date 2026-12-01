@@ -8,9 +8,10 @@ import { HoSoHocSinh } from '../ketqua/KetQuaScreen'
 import WidgetDangYeu from '../qlcl/WidgetDangYeu'
 import BaoCaoCaNhan from '../troly/BaoCaoCaNhan'
 import BoTroPopup from './BoTroPopup'
+import OLichSu from './OLichSuBoTro'
 import { tongQuanDangYeu, type OTongQuan } from '../../lib/qlcl'
-import { dsBoTro, boBoTro, guiBoTro, duyetBoTro, traLaiBoTro, NHAN_TT, TEN_MUC, TEN_UU_TIEN, type BaoDongBtk, type CaLichSu, type DongBtk } from '../../lib/boTroTk'
-import { congNgay, ddmmVN } from '../../lib/tuan'
+import { dsBoTro, boBoTro, guiBoTro, duyetBoTro, traLaiBoTro, NHAN_TT, TEN_MUC, TEN_UU_TIEN, type BaoDongBtk, type DongBtk } from '../../lib/boTroTk'
+import { ddmmVN } from '../../lib/tuan'
 import { nhoBen } from '../../lib/nho'
 
 type Muc = 'dashboard' | 'chung' | 'hoso' | 'bo_tro'
@@ -252,31 +253,3 @@ function OBaoDong({ ds }: { ds: BaoDongBtk[] }) {
   )
 }
 
-// Lịch sử bổ trợ 2 tuần: gom theo TUẦN để đọc (số từng ca do DB trả — màn không tính).
-const TEN_LOAI_CA: Record<string, string> = { bo_tro_nhe: 'sau giờ', bo_tro_yeu: 'ca khối' }
-function OLichSu({ ds }: { ds: CaLichSu[] }) {
-  if (ds.length === 0) return <span className="text-[12px] text-slate-300">Chưa có ca nào</span>
-  const tuan = [...new Set(ds.map((c) => c.tuan))]
-  return (
-    <div className="min-w-[250px] space-y-1 text-[12px]">
-      {tuan.map((t) => (
-        <div key={t}>
-          <div className="whitespace-nowrap text-[11px] font-semibold text-slate-500">Tuần {ddmmVN(t)}–{ddmmVN(congNgay(t, 6))}</div>
-          {ds.filter((c) => c.tuan === t).map((c) => (
-            <div key={c.buoi_id} className="whitespace-nowrap leading-snug">
-              <b className="text-slate-800">{c.muc ? `L${c.muc} ` : ''}{TEN_LOAI_CA[c.loai] ?? c.loai}</b> <span className="text-slate-500">{ddmmVN(c.ngay)}</span>{' · '}
-              {c.diem_danh === 'co_mat' ? (
-                c.so_dang === 0 && c.test_tong === 0 ? <span className="text-slate-500">có mặt, chưa ghi dạng đã dạy</span> : <>
-                  {c.so_dang > 0 && <span className={c.con_yeu > 0 ? 'font-semibold text-amber-700' : 'font-semibold text-emerald-700'}>hết yếu {c.het_yeu}/{c.so_dang} dạng</span>}
-                  {c.so_dang > 0 && c.test_tong > 0 && ' · '}
-                  {c.test_tong > 0 && <span className="text-slate-600">test {c.test_dung}/{c.test_tong} câu</span>}
-                </>
-              ) : c.diem_danh == null ? <span className="text-indigo-600">đã xếp ca, chưa học</span>
-                : <span className="font-semibold text-rose-600">{c.diem_danh === 'vang' ? 'vắng' : c.diem_danh}</span>}
-            </div>
-          ))}
-        </div>
-      ))}
-    </div>
-  )
-}

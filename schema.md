@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-621 bảng · 42 view · 0 enum · 522 trigger · 2107 function
+621 bảng · 42 view · 0 enum · 522 trigger · 2109 function
 
 ## _app_secrets
 
@@ -12931,6 +12931,7 @@ WITH luot AS (
 - `fn_botro_theo_doi_ket_thuc(p_id uuid, p_trang_thai text, p_ly_do text DEFAULT NULL::text)` → void
 - `fn_botro_theo_doi_vao(p_hs uuid, p_mon text, p_nguon text, p_ghi_chu text DEFAULT NULL::text, p_bo_qua boolean DEFAULT false)` → uuid
 - `fn_bt_dong_cau(p_bt uuid, p_cau uuid[])` → jsonb
+- `fn_bt_hien_tai_hs(p_hs uuid, p_mon text)` → jsonb
 - `fn_bt_mo_cau(p_bt uuid, p_cau uuid[])` → jsonb
 - `fn_bt_mo_phan_dau(p_bt uuid)` → jsonb
 - `fn_bt_mo_toan_bo(p_bt uuid)` → jsonb
@@ -13333,6 +13334,7 @@ WITH luot AS (
 - `fn_hl_y_nhan_dat(p_y uuid, p_loai text, p_nhan uuid, p_bat boolean)` → void
 - `fn_hl_y_nhan_hieu_luc(p_y uuid[])` → TABLE(y_id uuid, loai text, nhan_id uuid, gia_tri smallint, nguon text, tu_bai uuid)
 - `fn_hl_y_nhan_quyet(p_de_xuat bigint, p_nhan boolean, p_ly_do text DEFAULT ''::text)` → void
+- `fn_ho_so_hoc_tap(p_hs uuid, p_mon text, p_so_tuan integer)` → jsonb
 - `fn_hoa_don_cap_nhat_trang_thai()` → trigger
 - `fn_hoahoc_bdm_cau_chua_gan(p_nhom text, p_chu_de text, p_chuyen_de text, p_limit integer DEFAULT 200, p_offset integer DEFAULT 0)` → jsonb
 - `fn_hoahoc_bdm_cau_chuyen_dang(p_ma_cau text, p_dang_bai text, p_ca_ban_sao boolean DEFAULT true)` → jsonb

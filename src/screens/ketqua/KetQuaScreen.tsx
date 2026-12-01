@@ -6,7 +6,7 @@ import { createPortal } from 'react-dom'
 import SearchSelect, { type Opt } from '../../components/SearchSelect'
 import { listHSDangHoc } from '../../lib/tuyensinh'
 import { listLop, listHSCuaLop, listLopCuaHS, type Lop, type HSTrongLop } from '../../lib/nhansu'
-import { getMasteryHS, listBuoiHoatDong, getMasteryRollup, getMasteryByDang, getMasteryByChuyenDe, getTongQuanHS, getClassMatrix, getAllClassesCompletion, bucketMucDo, SRC_LABEL, type DangMastery, type DangEval, type BuoiActivity, type HSRollup, type TongQuanHS, type ClassMatrix, type MatrixPhase, type MatrixCell, type ClassCompletion, type ActPct, type BucketPct, type HoanThanhCard as HoanThanhCardT, type MucDoFilter } from '../../lib/mastery'
+import { listBuoiHoatDong, getMasteryRollup, getMasteryByDang, getMasteryByChuyenDe, getClassMatrix, getAllClassesCompletion, type BuoiActivity, type HSRollup, type ClassMatrix, type MatrixPhase, type MatrixCell, type ClassCompletion, type MucDoFilter } from '../../lib/mastery'
 import {
   listKyThi, createKyThi, listDiemThiByKyThi, upsertDiemThi, currentMua, getDiemThiTruong, getBXHDiemMTKhoi, getBXHDiemKSKhoi,
   LOAI_KY_THI, HE_SO_KY_THI, DOT_LABEL, DOT_ORDER, type KyThi, type DiemThi, type Verdict, type TruongDiemRow, type BXHDiemMTRow,
@@ -16,18 +16,9 @@ import type { TabKey } from '../../lib/gami'
 import { tenHienThiDs } from '../../lib/hoten'
 import { MON_CO_KHO } from '../../lib/mon'
 import { useMonChon } from '../../hooks/useMonScope'
+import HoSoMotMan from './HoSoMotMan'
 
 // Chỉ môn CÓ KHO mới suy được mastery (khoCuaMon dispatch dai_/khtn_). Anh/Văn chưa có kho.
-const DAYS = [30, 60, 90] as const
-
-const MUC = {
-  dat: { label: 'Đạt', pill: 'bg-emerald-100 text-emerald-700 ring-emerald-200', dot: 'text-emerald-600' },
-  can_luyen: { label: 'Cần luyện', pill: 'bg-amber-100 text-amber-700 ring-amber-200', dot: 'text-amber-600' },
-  yeu: { label: 'Yếu', pill: 'bg-rose-100 text-rose-700 ring-rose-200', dot: 'text-rose-600' },
-} as const
-const TIN = { cao: 'Tin cao', tb: 'Tin TB', thap: 'Tin thấp' } as const
-
-const fmtShort = (iso: string) => { const d = new Date(iso); return isNaN(+d) ? '' : d.toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) }
 
 type ViewKey = 'hs' | 'matrix' | 'raw' | 'lop' | 'dang' | 'diemthi'
 export default function KetQuaScreen() {
@@ -75,7 +66,6 @@ export function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }: { monDa
   const [hsOpts, setHsOpts] = useState<Opt[]>([])
   const [lopOpts, setLopOpts] = useState<Opt[]>([])
   const [roster, setRoster] = useState<{ id: string; ho_ten: string; ma_hs: string | null }[]>([])
-  const [sub, setSub] = useState<'tongquan' | 'dangbai'>('tongquan')
 
   // Đổi môn: reset + nạp HS + lớp của môn.
   useEffect(() => {
@@ -104,7 +94,6 @@ export function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }: { monDa
   }
 
   const monBtn = (on: boolean) => `h-7 rounded-md px-3 text-[13px] font-semibold transition ${on ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-500 hover:bg-slate-100'}`
-  const subBtn = (on: boolean) => `-mb-px border-b-2 px-3 py-2 text-[13px] font-medium transition ${on ? 'border-indigo-600 text-indigo-700' : 'border-transparent text-slate-500 hover:text-slate-700'}`
 
   return (
     <>
@@ -135,301 +124,16 @@ export function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }: { monDa
           )}
         </aside>
 
-        {/* CỘT PHẢI: 3 sub-tab của HS đang chọn */}
+        {/* CỘT PHẢI: hồ sơ MỘT MÀN của HS đang chọn (01/12 — thay 2 tab Tổng quan / Dạng bài) */}
         <div className="min-w-0 flex-1">
           {!hsId ? (
             <div className="rounded-xl border border-dashed border-slate-200 py-16 text-center text-sm text-slate-500">Chọn một học sinh (cột trái hoặc ô tìm) để xem kết quả.</div>
           ) : (
-            <>
-              <div className="mb-4 flex items-center gap-1 border-b border-slate-200">
-                <button onClick={() => setSub('tongquan')} className={subBtn(sub === 'tongquan')}>Tổng quan</button>
-                <button onClick={() => setSub('dangbai')} className={subBtn(sub === 'dangbai')}>Dạng bài</button>
-              </div>
-              {sub === 'tongquan' ? <TongQuanTab hsId={hsId} mon={mon} /> : <DangBaiTab hsId={hsId} mon={mon} />}
-            </>
+            <HoSoMotMan hsId={hsId} mon={mon} />
           )}
         </div>
       </div>
     </>
-  )
-}
-
-// Ô chỉ số Tổng quan.
-function StatCard({ label, muted, children }: { label: string; muted?: boolean; children: React.ReactNode }) {
-  return (
-    <div className={`rounded-xl border p-4 ${muted ? 'border-dashed border-slate-200 bg-slate-50/60' : 'border-slate-200 bg-white'}`}>
-      <div className="text-[12px] font-semibold text-slate-500">{label}</div>
-      <div className="mt-1.5">{children}</div>
-    </div>
-  )
-}
-// Trend ↑/↓ (chênh điểm % 30 ngày gần vs trước). null = chưa đủ data.
-function TrendBadge({ delta }: { delta: number | null }) {
-  if (delta == null) return null
-  const up = delta > 0, flat = delta === 0
-  return (
-    <span title="so với 30 ngày trước đó" className={`text-[12px] font-bold ${flat ? 'text-slate-400' : up ? 'text-emerald-600' : 'text-rose-600'}`}>
-      {flat ? '→' : up ? '↑' : '↓'} {delta > 0 ? '+' : ''}{delta}
-    </span>
-  )
-}
-
-// SUB-TAB TỔNG QUAN — 3 VÙNG tách bạch (Thùy 07-14): ① hoàn thành bản đồ · ② chỉ số hoạt động · ③ chỉ số điểm.
-function TongQuanTab({ hsId, mon }: { hsId: string; mon: string }) {
-  const [d, setD] = useState<TongQuanHS | null>(null)
-  const [loading, setLoading] = useState(true)
-  useEffect(() => { setLoading(true); getTongQuanHS(hsId, mon).then(setD).catch(() => setD(null)).finally(() => setLoading(false)) }, [hsId, mon])
-  if (loading) return <p className="text-sm text-slate-500">Đang tính…</p>
-  if (!d) return <p className="text-sm text-slate-500">Không tải được.</p>
-  const laToan = mon === 'Toán'
-  return (
-    <div className="space-y-6">
-      {/* ① HOÀN THÀNH BẢN ĐỒ KIẾN THỨC — toàn bộ + Đại/Hình × cơ bản/nâng cao. */}
-      <div>
-        <h3 className="mb-2 text-[12px] font-semibold uppercase tracking-wider text-slate-500">① Hoàn thành bản đồ kiến thức</h3>
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-5">
-          <HoanThanhCard label="Toàn bộ" card={d.hoanThanh.toanBo} trend={d.trend.hoanThanhToanBo} primary />
-          {laToan && (
-            <>
-              <HoanThanhCard label="Đại số — Cơ bản (1-3)" card={d.hoanThanh.daiCoBan} />
-              <HoanThanhCard label="Đại số — Nâng cao (4-5)" card={d.hoanThanh.daiNangCao} />
-              <HoanThanhCard label="Hình — Cơ bản" card={d.hoanThanh.hinhCoBan} />
-              <HoanThanhCard label="Hình — Nâng cao" card={d.hoanThanh.hinhNangCao} />
-            </>
-          )}
-        </div>
-        <div className="mt-1.5 text-[11px] text-indigo-500">Bảng chi tiết từng dạng ↓ mục "Dạng bài"</div>
-      </div>
-
-      {/* ② CHỈ SỐ HOẠT ĐỘNG — 6 card gọn, 1 DÒNG NGANG (Thùy 07-15: "1 màn hình hiện đủ, khỏi kéo") —
-          3 cơ bản trước | gạch dọc | 3 nâng cao sau, cùng thứ tự nguồn ET/BTVN/MT để so trực tiếp. */}
-      <div>
-        <h3 className="mb-2 text-[12px] font-semibold uppercase tracking-wider text-slate-500">② Chỉ số hoạt động</h3>
-        <div className="flex max-w-4xl flex-wrap items-stretch gap-2">
-          <ActCard label="ET · Cơ bản" cls="text-emerald-600" a={d.hoatDong.etCoBan} trend={d.trend.etCoBan} />
-          <ActCard label="BTVN · Cơ bản" cls="text-amber-600" a={d.hoatDong.btvnCoBan} trend={d.trend.btvnCoBan} sub="tham khảo" />
-          <ActCard label="MT · Cơ bản" cls="text-rose-600" a={d.hoatDong.mtCoBan} trend={d.trend.mtCoBan} />
-          <div className="hidden w-px shrink-0 self-stretch bg-slate-200 sm:block" />
-          <ActCard label="ET · Nâng cao" cls="text-emerald-700" a={d.hoatDong.etNangCao} trend={d.trend.etNangCao} />
-          <ActCard label="BTVN · Nâng cao" cls="text-amber-700" a={d.hoatDong.btvnNangCao} trend={d.trend.btvnNangCao} sub="tham khảo" />
-          <ActCard label="MT · Nâng cao" cls="text-rose-700" a={d.hoatDong.mtNangCao} trend={d.trend.mtNangCao} />
-        </div>
-      </div>
-
-      {/* ③ CHỈ SỐ ĐIỂM — điểm năng lực (placeholder) · Điểm MT TB (nhập ở buổi) · Điểm thi trường TB (nhập thủ công). */}
-      <div>
-        <h3 className="mb-2 text-[12px] font-semibold uppercase tracking-wider text-slate-500">③ Chỉ số điểm</h3>
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 xl:max-w-2xl">
-          <StatCard label="Điểm năng lực (kỳ vọng)" muted>
-            <div className="text-3xl font-bold text-slate-300">—</div>
-            <div className="mt-0.5 text-[11px] text-slate-500">Cần cấu trúc đề + đủ dạng đo (gồm Hình) — làm sau</div>
-          </StatCard>
-          <StatCard label="Điểm MT trung bình">
-            <div className="flex items-baseline gap-2"><span className="text-2xl font-bold text-slate-800">{d.diem.mt.tb ?? '—'}</span><span className="text-[11px] text-slate-500">({d.diem.mt.n} lượt) tổng</span></div>
-            <div className="mt-1 flex gap-3 text-[11px] text-slate-500">
-              <span>Cơ bản: <b className="text-slate-700">{d.diem.mt.coBan ?? '—'}</b> <span className="text-slate-400">({d.diem.mt.nCoBan})</span></span>
-              <span>Nâng cao: <b className="text-slate-700">{d.diem.mt.nangCao ?? '—'}</b> <span className="text-slate-400">({d.diem.mt.nNangCao})</span></span>
-            </div>
-            <div className="mt-0.5 text-[11px] text-slate-500">Nhập ở tab MT trong buổi</div>
-          </StatCard>
-          <StatCard label="Điểm thi trường trung bình">
-            <div className="flex items-baseline gap-2"><span className="text-2xl font-bold text-slate-800">{d.diem.truong.tb ?? '—'}</span><span className="text-[11px] text-slate-500">({d.diem.truong.n} lượt)</span></div>
-            <div className="mt-0.5 text-[11px] text-slate-500">Nhập thủ công (Giữa/Cuối kì)</div>
-          </StatCard>
-        </div>
-      </div>
-    </div>
-  )
-}
-
-// 2 nửa BÌNH ĐẲNG (Thùy 07-14, sửa lại): TRÊN = chỉ ET/MT (etMt, số chính) · DƯỚI = etMt + BTVN/Bổ trợ
-// (coBTVN) — CÙNG cỡ chữ, CÙNG hiện đạt/cần luyện/yếu, có gạch ngang phân tách ở giữa, để so sánh trực
-// tiếp 2 cách đo (không phải 1 số chính + 1 số phụ nhỏ). Chú thích nguồn nằm SAU số %, không phải trước.
-function HoanThanhCard({ label, card, trend, primary }: { label: string; card: HoanThanhCardT; trend?: number | null; primary?: boolean }) {
-  const sizeCls = primary ? 'text-3xl' : 'text-2xl'
-  return (
-    <StatCard label={label}>
-      <HoanThanhHalf b={card.etMt} sizeCls={sizeCls} trend={trend} emptyMsg="chưa có dạng nào được đo (ET/MT)" />
-      <div className="my-2 border-t border-slate-200" />
-      <HoanThanhHalf b={card.coBTVN} sizeCls={sizeCls} suffix="(+BTVN/Bổ trợ)" emptyMsg="chưa có dạng nào được đo" />
-    </StatCard>
-  )
-}
-function HoanThanhHalf({ b, sizeCls, trend, suffix, emptyMsg }: { b: BucketPct; sizeCls: string; trend?: number | null; suffix?: string; emptyMsg: string }) {
-  return (
-    <div>
-      <div className="flex flex-wrap items-baseline gap-1.5">
-        <span className={`font-bold text-indigo-700 ${sizeCls}`}>{b.total ? `${b.pct}%` : '—'}</span>
-        {suffix && <span className="text-[10px] font-semibold uppercase tracking-wide text-slate-400">{suffix}</span>}
-        {trend !== undefined && <TrendBadge delta={trend ?? null} />}
-      </div>
-      {b.total ? (
-        <div className="mt-1 flex flex-wrap items-center gap-1 text-[10px]" title="Số tổng ước tính: đạt×1 + cần luyện×0.5 + yếu×0, chia số dạng đã đo">
-          <span className="rounded bg-emerald-50 px-1.5 py-0.5 font-semibold text-emerald-700">{b.dat} đạt</span>
-          <span className="rounded bg-amber-50 px-1.5 py-0.5 font-semibold text-amber-700">{b.can_luyen} cần luyện</span>
-          <span className="rounded bg-rose-50 px-1.5 py-0.5 font-semibold text-rose-700">{b.yeu} yếu</span>
-        </div>
-      ) : <div className="mt-0.5 text-[11px] text-slate-400">{emptyMsg}</div>}
-    </div>
-  )
-}
-// Card GỌN cho vùng ② (Thùy 07-15: "nhỏ card lại, 1 dòng ngang hiện đủ 6 card") — w cố định, padding hẹp.
-function ActCard({ label, cls, a, trend, sub }: { label: string; cls: string; a: ActPct; trend: number | null; sub?: string }) {
-  return (
-    <div className="w-[124px] shrink-0 rounded-lg border border-slate-200 bg-white px-2.5 py-2">
-      <div className="text-[10px] font-semibold text-slate-500">{label}</div>
-      <div className="mt-0.5 flex items-baseline gap-1"><span className={`text-lg font-bold ${cls}`}>{a.pct != null ? `${a.pct}%` : '—'}</span><TrendBadge delta={trend} /></div>
-      <div className="mt-0.5 text-[10px] text-slate-400">{a.n} câu{sub ? ` · ${sub}` : ''}</div>
-    </div>
-  )
-}
-
-// SUB-TAB DẠNG BÀI: bảng mastery per-dạng (cửa sổ ngày + toggle BTVN). Mặc định "Tất cả" để khớp % ở Tổng quan.
-// 1 khu riêng (Thùy 07-14): bảng chính (mọi dạng, như cũ) + 4 bảng phụ Đại/Hình × cơ bản/nâng cao (cùng
-// scope filter Cửa sổ/Gộp BTVN, tính 1 lần rồi bucket theo muc_do client-side — không thêm query).
-// Hình (Thùy 29/09): cột Hình = dạng nhánh Hình học (Bài) + Hình giải tích — lấy CÙNG getMasteryHS như Đại,
-// tách theo nhomBC của nhánh (registry), không còn đọc Hình Luyện (mô hình). Bài chưa gán độ khó tính Cơ bản
-// (mucDoBC). Chỉ tách nhánh Đại/Hình cho môn Toán.
-function DangBaiTab({ hsId, mon }: { hsId: string; mon: string }) {
-  const [days, setDays] = useState<number | null>(null) // null = tất cả (khớp Tổng quan all-time)
-  const [rows, setRows] = useState<DangMastery[] | null>(null)
-  const [loading, setLoading] = useState(false)
-  const laToan = mon === 'Toán'
-  useEffect(() => {
-    setLoading(true)
-    getMasteryHS(hsId, mon, { days: days ?? undefined }) // 17/11 Thùy: mastery luôn có BTVN — bỏ nút "Gộp BTVN"
-      .then(setRows).catch(() => setRows([])).finally(() => setLoading(false))
-  }, [hsId, mon, days])
-  const loc = (nhom: 'dai' | 'hinh', muc: 'co_ban' | 'nang_cao') => (rows ?? []).filter((r) => r.nhomBC === nhom && bucketMucDo(r.mucDoBC) === muc)
-  const coBan = loc('dai', 'co_ban'), nangCao = loc('dai', 'nang_cao')
-  const hinhCoBan = loc('hinh', 'co_ban'), hinhNangCao = loc('hinh', 'nang_cao')
-  const dayBtn = (on: boolean) => `h-7 rounded-md px-2.5 text-[12px] font-semibold transition ${on ? 'bg-slate-800 text-white' : 'bg-white text-slate-500 ring-1 ring-slate-200 hover:text-slate-800'}`
-  const hinhEmptyMsg = 'Chưa có lần đánh giá Hình nào (Hình học / Hình giải tích).'
-  return (
-    <>
-      <div className="mb-3 flex flex-wrap items-center gap-2">
-        <span className="text-[12px] font-medium text-slate-500">Cửa sổ</span>
-        <button onClick={() => setDays(null)} className={dayBtn(days === null)}>Tất cả</button>
-        {DAYS.map((dv) => <button key={dv} onClick={() => setDays(dv)} className={dayBtn(days === dv)}>{dv} ngày</button>)}
-      </div>
-      {loading ? (
-        <p className="text-sm text-slate-500">Đang tính…</p>
-      ) : (
-        <div className="space-y-7">
-          <DangSection title="Toàn bộ bản đồ kiến thức" rows={rows}
-            emptyMsg={`Chưa có lần đánh giá nào (môn ${mon}${days ? ` trong ${days} ngày` : ''}).`} />
-          {laToan && (
-            <div>
-              <h3 className="mb-3 text-[12px] font-semibold uppercase tracking-wider text-slate-500">Theo nhánh × độ khó</h3>
-              <div className="grid grid-cols-1 gap-5 xl:grid-cols-2">
-                <DangSection title="Đại số — Cơ bản (độ khó 1-3)" rows={coBan} compact />
-                <DangSection title="Đại số — Nâng cao (độ khó 4-5)" rows={nangCao} compact />
-                <DangSection title="Hình — Cơ bản (Hình học + Hình giải tích)" rows={hinhCoBan} compact emptyMsg={hinhEmptyMsg} />
-                <DangSection title="Hình — Nâng cao (Hình học + Hình giải tích)" rows={hinhNangCao} compact emptyMsg={hinhEmptyMsg} />
-              </div>
-            </div>
-          )}
-          {rows && rows.length > 0 && <Legend />}
-        </div>
-      )}
-    </>
-  )
-}
-
-// 1 bảng (dùng chung bảng chính + 4 bảng phụ) — rows đã lọc sẵn theo scope ngoài.
-function DangSection({ title, rows, compact, placeholder, emptyMsg }: { title: string; rows: DangMastery[] | null; compact?: boolean; placeholder?: string; emptyMsg?: string }) {
-  const tally = useMemo(() => {
-    const t = { dat: 0, can_luyen: 0, yeu: 0 }
-    for (const r of rows ?? []) if (r.mastery) t[r.mastery.muc]++
-    return t
-  }, [rows])
-  return (
-    <div>
-      <h4 className={`mb-2 font-semibold text-slate-800 ${compact ? 'text-[13px]' : 'text-[14px]'}`}>{title}</h4>
-      {placeholder ? (
-        <div className="rounded-xl border border-dashed border-slate-200 bg-slate-50/60 py-8 text-center text-[12px] text-slate-400">{placeholder}</div>
-      ) : !rows || rows.length === 0 ? (
-        <div className="rounded-xl border border-dashed border-slate-200 py-8 text-center text-[12px] text-slate-500">{emptyMsg ?? 'Chưa có dạng nào ở nhóm này.'}</div>
-      ) : (
-        <>
-          <div className="mb-2 flex flex-wrap items-center gap-2 text-[12px]">
-            <Chip n={rows.length} label="dạng đã đo" cls="bg-slate-100 text-slate-600" />
-            <Chip n={tally.dat} label="đạt" cls="bg-emerald-100 text-emerald-700" />
-            <Chip n={tally.can_luyen} label="cần luyện" cls="bg-amber-100 text-amber-700" />
-            <Chip n={tally.yeu} label="yếu" cls="bg-rose-100 text-rose-700" />
-          </div>
-          <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
-            <div className={compact ? 'min-w-[520px]' : 'min-w-[760px]'}>
-              <div className="flex items-center gap-3 border-b border-slate-200 bg-slate-50 px-4 py-2 text-[11px] font-semibold uppercase tracking-wide text-slate-500">
-                <div className={`shrink-0 ${compact ? 'w-[220px]' : 'w-[300px]'}`}>Dạng bài</div>
-                <div className="w-24 shrink-0 text-center">Mức</div>
-                <div className="w-16 shrink-0 text-center">Điểm</div>
-                <div className="w-20 shrink-0 text-center">Độ tin</div>
-                <div className="min-w-[180px] flex-1">Lịch sử gần đây (mới → cũ)</div>
-              </div>
-              {rows.map((d) => <DangRow key={d.ma_dang} d={d} />)}
-            </div>
-          </div>
-        </>
-      )}
-    </div>
-  )
-}
-
-function Chip({ n, label, cls }: { n: number; label: string; cls: string }) {
-  return <span className={`rounded-md px-2 py-0.5 text-[12px] font-medium ${cls}`}><b>{n}</b> {label}</span>
-}
-
-function DangRow({ d }: { d: DangMastery }) {
-  const m = d.mastery
-  const muc = m ? MUC[m.muc] : null
-  const recent = d.evals.slice(0, 10) // mới → cũ
-  return (
-    <div className="flex items-center gap-3 border-b border-slate-100 px-4 py-2.5 last:border-0 hover:bg-indigo-50/30">
-      <div className="w-[300px] shrink-0">
-        <p className="text-[13px] font-medium leading-snug text-slate-800">{d.ten_dang}</p>
-        <p className="mt-0.5 truncate text-[11px] text-slate-500"><span className="font-mono">{d.ma_dang}</span>{d.ten_chuyen_de && <span> · {d.ten_chuyen_de}</span>}</p>
-      </div>
-      <div className="w-24 shrink-0 text-center">
-        {muc ? <span className={`inline-block rounded-full px-2.5 py-0.5 text-[12px] font-semibold ring-1 ${muc.pill}`}>{muc.label}</span> : <span className="text-[12px] text-slate-400">—</span>}
-      </div>
-      <div className="w-16 shrink-0 text-center">
-        <span className={`font-mono text-sm font-bold ${muc?.dot ?? 'text-slate-500'}`}>{m ? m.score.toFixed(2) : '—'}</span>
-      </div>
-      <div className="w-20 shrink-0 text-center">
-        <span className={`text-[11px] font-medium ${m?.tin === 'cao' ? 'text-slate-600' : m?.tin === 'tb' ? 'text-slate-500' : 'text-amber-500'}`}>{m ? TIN[m.tin] : '—'}</span>
-        <span className="ml-1 text-[10px] text-slate-400">n={m?.n ?? 0}</span>
-      </div>
-      <div className="flex min-w-[344px] flex-1 gap-1.5 overflow-hidden">
-        {recent.map((e, i) => <Slot key={i} e={e} />)}
-        {recent.length === 0 && <span className="text-[12px] text-slate-400">—</span>}
-      </div>
-    </div>
-  )
-}
-
-// 1 lần đo: chấm màu (✓ đạt / ◐ nửa / ✗ sai) + nguồn + ngày.
-function Slot({ e }: { e: DangEval }) {
-  const icon = e.value >= 1 ? '✓' : e.value > 0 ? '◐' : '✗'
-  const cls = e.value >= 1 ? 'bg-emerald-500/15 text-emerald-600' : e.value > 0 ? 'bg-amber-500/15 text-amber-600' : 'bg-rose-500/15 text-rose-600'
-  return (
-    <div className="flex w-10 shrink-0 flex-col items-center gap-0.5" title={`${SRC_LABEL[e.src]} · ${fmtShort(e.t)} · ${e.value}`}>
-      <span className={`flex h-6 w-6 items-center justify-center rounded-full text-[12px] font-bold ${cls}`}>{icon}</span>
-      <span className="text-[10px] font-bold leading-none text-slate-700">{SRC_LABEL[e.src]}</span>
-      <span className="text-[9px] font-medium leading-none text-slate-500">{fmtShort(e.t)}</span>
-    </div>
-  )
-}
-
-function Legend() {
-  return (
-    <div className="mt-3 flex flex-wrap items-center gap-4 text-[11px] text-slate-500">
-      <span className="flex items-center gap-1"><span className="text-emerald-600">✓</span> đúng (1)</span>
-      <span className="flex items-center gap-1"><span className="text-amber-600">◐</span> chưa đạt (½)</span>
-      <span className="flex items-center gap-1"><span className="text-rose-600">✗</span> sai (0)</span>
-      <span className="text-slate-400">|</span>
-      <span>Nguồn: ET = kiểm tra cuối giờ · MT = kiểm tra tháng · BT = bổ trợ tự luyện · BTVN = bài tập về nhà (tham khảo) — chấm bài trên lớp/đánh giá GV không tính vào mastery</span>
-    </div>
   )
 }
 

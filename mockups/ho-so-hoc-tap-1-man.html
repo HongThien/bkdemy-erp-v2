@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mockup — Hồ sơ học tập (1 màn)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{--bg:#f5f5f7;--card:#fff;--line:#e5e7eb;--hair:#eef0f4;--txt:#1e293b;--mut:#64748b;--dim:#94a3b8;
+    --ind:#4f46e5;--ind-bg:#eef2ff;--em:#047857;--em-bg:#ecfdf5;--am:#b45309;--am-bg:#fffbeb;--ro:#be123c;--ro-bg:#fff1f2}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font:13px/1.45 -apple-system,"Segoe UI",Inter,Roboto,sans-serif;color:var(--txt)}
+  .wrap{max-width:1440px;margin:0 auto;padding:18px 18px 60px}
+  .note{background:#fff;border:1px dashed #c7d2fe;border-radius:14px;padding:10px 14px;margin-bottom:14px;color:var(--mut);font-size:12.5px}
+  .note b{color:var(--ind)}
+  /* thanh lọc + cột trái (giữ nguyên như màn hiện tại) */
+  .loc{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+  .loc .nhan{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+  .nut{padding:5px 12px;border-radius:8px;font-weight:600;color:var(--mut);background:transparent;border:0;font-size:13px}
+  .nut.on{background:var(--ind);color:#fff}
+  .o-tim{width:280px;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--dim)}
+  .khung{display:flex;gap:16px;align-items:flex-start}
+  aside{width:196px;flex-shrink:0}
+  .ds{background:#fff;border-radius:14px;box-shadow:0 1px 2px rgba(15,23,42,.06);overflow:hidden}
+  .ds .dau{padding:7px 12px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);border-bottom:1px solid var(--hair)}
+  .ds div.em{padding:6px 12px;color:#334155;display:flex;align-items:center;gap:6px}
+  .ds div.em.on{background:var(--ind-bg);color:var(--ind);font-weight:600}
+  .ds .cham{width:7px;height:7px;border-radius:50%;margin-left:auto;flex-shrink:0}
+  main{flex:1;min-width:0}
+  /* khối chung */
+  .the{background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.06);padding:14px 16px}
+  .tieu{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:14px;font-weight:650}
+  .tieu::before{content:"";width:4px;height:15px;border-radius:2px;background:var(--ind)}
+  .tieu small{font-weight:400;color:var(--dim);font-size:12px}
+  .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid transparent;white-space:nowrap}
+  .ok{background:var(--em-bg);color:var(--em);border-color:#a7f3d0}
+  .am{background:var(--am-bg);color:var(--am);border-color:#fde68a}
+  .ro{background:var(--ro-bg);color:var(--ro);border-color:#fecdd3}
+  .xam{background:#f1f5f9;color:var(--mut);border-color:#e2e8f0}
+  .indp{background:var(--ind-bg);color:var(--ind);border-color:#c7d2fe}
+  .c-ok{color:var(--em)}.c-am{color:var(--am)}.c-ro{color:var(--ro)}.c-mut{color:var(--mut)}.c-dim{color:var(--dim)}
+  /* đầu hồ sơ */
+  .dau-hs{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+  .avt{width:44px;height:44px;border-radius:50%;background:var(--ind-bg);color:var(--ind);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px}
+  .dau-hs h1{margin:0;font-size:22px;font-weight:650}
+  .dau-hs .phu{color:var(--mut);font-size:13px}
+  .cua-so{margin-left:auto;display:flex;align-items:center;gap:6px}
+  .cua-so span{font-size:12px;color:var(--dim)}
+  .seg{display:flex;background:#e9eaee;border-radius:10px;padding:2px}
+  .seg b{padding:5px 12px;border-radius:8px;font-size:12.5px;font-weight:600;color:var(--mut)}
+  .seg b.on{background:#fff;color:var(--txt);box-shadow:0 1px 2px rgba(15,23,42,.12)}
+  /* cờ vấn đề */
+  .co{border-left:4px solid var(--ro);margin-bottom:12px}
+  .co ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:6px 18px}
+  .co li{display:flex;gap:8px;align-items:baseline;font-size:13.5px}
+  .co li i{width:8px;height:8px;border-radius:50%;flex-shrink:0;transform:translateY(-1px)}
+  .co li.nang i{background:var(--ro)}.co li.vua i{background:#f59e0b}
+  .co li b{font-weight:650}
+  /* hàng số */
+  .so{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:12px}
+  .so .the{padding:12px 14px}
+  .so .nh{font-size:12px;font-weight:600;color:var(--mut)}
+  .so .to{font-size:26px;font-weight:700;line-height:1.15;margin-top:4px;display:flex;align-items:baseline;gap:7px}
+  .so .to small{font-size:12.5px;font-weight:700}
+  .so .ct{font-size:12px;color:var(--mut);margin-top:3px}
+  .thanh{display:flex;height:8px;border-radius:999px;overflow:hidden;background:#eef0f4;margin:8px 0 5px}
+  .thanh i{display:block}
+  /* bảng từng buổi */
+  .hai{display:grid;align-items:start;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:12px;margin-bottom:12px}
+  table{width:100%;border-collapse:collapse}
+  th{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--dim);text-align:left;padding:0 8px 7px;border-bottom:1px solid var(--line)}
+  td{padding:8px;border-bottom:1px solid var(--hair);vertical-align:top}
+  tr:last-child td{border-bottom:0}
+  td.ngay b{display:block;font-size:13.5px}td.ngay small{color:var(--dim);font-size:11px}
+  td.nd{color:#334155}
+  .pt{font-size:15px;font-weight:700}
+  .lop{display:block;font-size:11px;color:var(--dim)}
+  .nx{color:var(--mut);font-size:12px;margin-top:2px}
+  tr.ngan td{background:#f8fafc;color:var(--dim);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:4px 8px}
+  tr.vang td{background:#fffafa}
+  /* nhóm bài */
+  .nhom{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--hair)}
+  .nhom:last-of-type{border-bottom:0}
+  .nhom .ten{flex:1;min-width:0}
+  .nhom .ten b{display:block;font-weight:600}
+  .nhom .ten small{color:var(--dim);font-size:11.5px}
+  .nhom .p{width:46px;text-align:right;font-size:15px;font-weight:700}
+  .muc-dau{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:10px 0 2px}
+  details{margin-top:8px;border-top:1px solid var(--hair);padding-top:8px}
+  summary{cursor:pointer;color:var(--ind);font-weight:600;font-size:12.5px}
+  .luoi-dat{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+  /* 3 khối dưới */
+  .ba{display:grid;align-items:start;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:12px}
+  .hien-tai{background:var(--ind-bg);border-radius:12px;padding:9px 12px;margin-bottom:10px;color:#3730a3}
+  .tuan{font-size:11px;font-weight:700;color:var(--mut);margin-top:8px}
+  .ca{padding:3px 0}
+  .mt{display:flex;align-items:baseline;gap:10px;padding:7px 0;border-bottom:1px solid var(--hair)}
+  .mt:last-of-type{border-bottom:0}
+  .mt .th{width:66px;color:var(--mut)}
+  .mt .d{font-size:20px;font-weight:700;width:44px}
+  .chu-thich{margin-top:16px;color:var(--mut);font-size:12px}
+  .chu-thich summary{color:var(--mut)}
+  .chu-thich td,.chu-thich th{font-size:12px;padding:5px 8px}
+  code{background:#f1f5f9;border-radius:4px;padding:1px 5px;font-size:11.5px}
+  /* mastery: 5 lần đo + kết luận */
+  .mh{display:grid;grid-template-columns:minmax(0,1fr) 350px 72px 128px;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--hair)}
+  .mh.dau{padding:0 0 7px;border-bottom:1px solid var(--line);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--dim)}
+  .mh.dau span{font-weight:500;text-transform:none;letter-spacing:0}
+  .mh.dau .kl{border-left:0}
+  .mh .ten b{display:block;font-weight:600;font-size:13.5px}.mh .ten small{color:var(--dim);font-size:11.5px}
+  .day-lan{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+  .lan{border-radius:9px;padding:4px 2px 3px;text-align:center;border:1px solid transparent;min-height:41px}
+  .lan b{display:block;font-size:13.5px;line-height:1.25}.lan small{display:block;font-size:10px;color:var(--mut);white-space:nowrap}
+  .lan.ok{background:var(--em-bg);border-color:#d1fae5}.lan.ok b{color:var(--em)}
+  .lan.am{background:var(--am-bg);border-color:#fef3c7}.lan.am b{color:var(--am)}
+  .lan.ro{background:var(--ro-bg);border-color:#ffe4e6}.lan.ro b{color:var(--ro)}
+  .lan.trong{border:1px dashed #e2e8f0}
+  .mh .kl{text-align:center;border-left:1px solid var(--line);padding-left:10px}
+  .mh .kl b{display:block;font-size:22px;font-weight:700;line-height:1.1}.mh .kl small{font-size:10.5px;color:var(--dim)}
+  .mh .bt{text-align:center}
+  .chua-do{margin-top:10px;padding-top:10px;border-top:1px solid var(--hair);color:var(--mut);font-size:12.5px;line-height:2}
+  .chua-do b{color:var(--txt)}
+  /* từng buổi (gọn) */
+  .ngan{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--dim);background:#f8fafc;border-radius:6px;padding:3px 8px;margin:6px 0 2px}
+  .bg{display:grid;grid-template-columns:42px 64px 54px minmax(0,1fr);gap:1px 8px;padding:6px 2px;border-bottom:1px solid var(--hair);align-items:start}
+  .bg:last-child{border-bottom:0}
+  .bg.dau{padding:0 2px 6px;border-bottom:1px solid var(--line);font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--dim)}
+  .bg small{display:block;font-size:11px;color:var(--dim)}
+  .bg .ng b{display:block}
+  .bg .et b{font-size:14px}
+  .bg .vg{grid-column:2 / -1}.bg .vg small{display:inline;margin-left:6px;color:var(--ro);font-weight:600}
+  .bg .nd{grid-column:2 / -1;font-size:11.5px;color:var(--mut)}
+  .mh{grid-template-columns:minmax(0,1fr) 350px 64px 120px;gap:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="note"><b>Mockup để duyệt</b> — thay hẳn 2 tab “Tổng quan / Dạng bài” của Hồ sơ học tập bằng <b>một màn</b>. Số liệu trong mockup là giả (em mã 900123). Thanh môn, ô tìm và cột lớp bên trái giữ nguyên như hiện tại.</div>
+
+  <div class="loc">
+    <span class="nhan">Môn</span>
+    <button class="nut on">Toán</button><button class="nut">KHTN</button>
+    <div class="o-tim">Tìm học sinh…</div>
+  </div>
+
+  <div class="khung">
+    <aside>
+      <div class="ds">
+        <div class="dau">8A2 · 18 học sinh</div>
+        <div class="em">Bảo An <span class="cham" style="background:#34d399"></span></div>
+        <div class="em">Gia Hân <span class="cham" style="background:#34d399"></span></div>
+        <div class="em">Đức Huy <span class="cham" style="background:#fbbf24"></span></div>
+        <div class="em on">Minh Khôi <span class="cham" style="background:#e11d48"></span></div>
+        <div class="em">Khánh Linh <span class="cham" style="background:#34d399"></span></div>
+        <div class="em">Tuệ Minh <span class="cham" style="background:#34d399"></span></div>
+        <div class="em">Hoàng Nam <span class="cham" style="background:#fbbf24"></span></div>
+        <div class="em">Bảo Ngọc <span class="cham" style="background:#34d399"></span></div>
+        <div class="em">Thảo Nhi <span class="cham" style="background:#e11d48"></span></div>
+        <div class="em">Quang Vinh <span class="cham" style="background:#34d399"></span></div>
+        <div class="em c-dim">… 8 em nữa</div>
+      </div>
+      <p class="c-dim" style="font-size:11.5px;margin:8px 4px">Chấm màu = em có cờ vấn đề (đỏ: nặng · vàng: cần để ý).</p>
+    </aside>
+
+    <main>
+      <!-- ĐẦU HỒ SƠ -->
+      <div class="dau-hs">
+        <div class="avt">K</div>
+        <div>
+          <h1>Nguyễn Minh Khôi</h1>
+          <div class="phu">900123 · Lớp 8A2 · Toán · Giáo viên: Lan · TA: Hằng</div>
+        </div>
+        <div class="cua-so">
+          <span>03/11 – 30/11 · số tính lúc 06:00 hôm nay</span>
+          <div class="seg"><b>2 tuần</b><b class="on">4 tuần</b></div>
+        </div>
+      </div>
+
+      <!-- ① CỜ VẤN ĐỀ -->
+      <div class="the co">
+        <p class="tieu" style="margin-bottom:8px">Vấn đề cần để ý <small>hệ thống tự nêu, so 2 tuần gần đây với 2 tuần trước đó</small></p>
+        <ul>
+          <li class="nang"><i></i><span><b>ET giảm 24 điểm</b> (76% → 52%), thấp hơn lớp 19 điểm</span></li>
+          <li class="nang"><i></i><span><b>BTVN chỉ nộp 1/3 buổi</b> gần đây — 2 buổi không làm</span></li>
+          <li class="vua"><i></i><span><b>Vắng 21/11 chưa bù</b> — đúng buổi dạy nhóm bài đang yếu</span></li>
+          <li class="vua"><i></i><span><b>3 nhóm bài yếu</b>, 2 nhóm chưa có bổ trợ</span></li>
+          <li class="vua"><i></i><span><b>MT tháng 11 tụt 36 hạng</b> trong khối (35 → 71/118)</span></li>
+        </ul>
+      </div>
+
+      <!-- ② HÀNG SỐ -->
+      <div class="so">
+        <div class="the">
+          <div class="nh">Chuyên cần</div>
+          <div class="to c-am">7/8 <small>buổi</small></div>
+          <div class="ct">Vắng 1 (không phép) · <span class="c-ro">chưa bù</span></div>
+        </div>
+        <div class="the">
+          <div class="nh">ET · 2 tuần gần đây</div>
+          <div class="to c-ro">52% <small>↓ 24</small></div>
+          <div class="ct">Trước đó 76% · lớp 71%</div>
+        </div>
+        <div class="the">
+          <div class="nh">BTVN</div>
+          <div class="to c-ro">5/7 <small>buổi nộp</small></div>
+          <div class="ct">Không làm 2 · nộp muộn 2 · đúng 68%</div>
+        </div>
+        <div class="the">
+          <div class="nh">MT tháng 11</div>
+          <div class="to c-am">5,5 <small>↓ 1,5</small></div>
+          <div class="ct">Hạng 71/118 khối · tháng 10: 7,0</div>
+        </div>
+        <div class="the">
+          <div class="nh">Mastery hiện tại · 24 nhóm bài đã học</div>
+          <div class="thanh"><i style="width:45.8%;background:#34d399"></i><i style="width:16.7%;background:#fbbf24"></i><i style="width:12.5%;background:#fb7185"></i></div>
+          <div class="ct"><b class="c-ok">11</b> đạt · <b class="c-am">4</b> cần luyện · <b class="c-ro">3</b> yếu · <b>6</b> chưa đo</div>
+        </div>
+      </div>
+
+      <!-- ③ MASTERY (chính)  +  ④ TỪNG BUỔI (gọn) -->
+      <div class="hai">
+        <div class="the">
+          <p class="tieu">Mastery theo nhóm bài <small>kết luận = trung bình tối đa 5 lần đo gần nhất trong 30 ngày · cùng số với Dashboard học tập · bấm nhóm để xem từng dạng</small></p>
+          <div class="mh dau"><div class="ten">Nhóm bài</div><div>5 lần đo gần nhất <span>· cũ → mới</span></div><div class="kl">Kết luận</div><div class="bt">Bổ trợ</div></div>
+          <div class="muc-dau c-ro">Yếu · 3</div>
+          <div class="mh"><div class="ten"><b>Phân tích nhân tử — nhóm hạng tử</b></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan ro"><b>40%</b><small>ET 24/11</small></span><span class="lan ro"><b>32%</b><small>BTVN 28/11</small></span><span class="lan ro"><b>33%</b><small>MT 29/11</small></span></div><div class="kl c-ro"><b>35%</b><small>TB 3 lần</small></div><div class="bt"><span class="pill xam">Chưa có</span></div></div>
+          <div class="mh"><div class="ten"><b>Phân tích nhân tử — dùng hằng đẳng thức</b><small>độ tin thấp · vắng buổi dạy 21/11</small></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan trong"></span><span class="lan ro"><b>30%</b><small>BTVN 28/11</small></span><span class="lan am"><b>50%</b><small>MT 29/11</small></span></div><div class="kl c-ro"><b>40%</b><small>TB 2 lần</small></div><div class="bt"><span class="pill indp">L2 · chờ duyệt</span></div></div>
+          <div class="mh"><div class="ten"><b>Hình bình hành — dấu hiệu nhận biết</b><small>Hình · độ tin thấp</small></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan trong"></span><span class="lan am"><b>50%</b><small>ET 28/11</small></span><span class="lan ro"><b>40%</b><small>BTVN 28/11</small></span></div><div class="kl c-ro"><b>45%</b><small>TB 2 lần</small></div><div class="bt"><span class="pill xam">Chưa có</span></div></div>
+          <div class="muc-dau c-am">Cần luyện · 4</div>
+          <div class="mh"><div class="ten"><b>Phân tích nhân tử — đặt nhân tử chung</b></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan am"><b>60%</b><small>ET 17/11</small></span><span class="lan am"><b>60%</b><small>Test BT 17/11</small></span><span class="lan am"><b>54%</b><small>MT 29/11</small></span></div><div class="kl c-am"><b>58%</b><small>TB 3 lần</small></div><div class="bt"><span class="pill ok">L1 · đã học 17/11</span></div></div>
+          <div class="mh"><div class="ten"><b>Hằng đẳng thức — vận dụng rút gọn</b></div><div class="day-lan"><span class="lan am"><b>70%</b><small>ET 14/11</small></span><span class="lan am"><b>60%</b><small>BTVN 14/11</small></span><span class="lan ok"><b>80%</b><small>Test BT 14/11</small></span><span class="lan am"><b>62%</b><small>ET 17/11</small></span><span class="lan ro"><b>38%</b><small>MT 29/11</small></span></div><div class="kl c-am"><b>62%</b><small>TB 5 lần</small></div><div class="bt"><span class="pill ok">L1 · đã học 14/11</span></div></div>
+          <div class="mh"><div class="ten"><b>Tứ giác — tổng các góc</b><small>Hình · độ tin thấp</small></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan trong"></span><span class="lan am"><b>62%</b><small>BTVN 07/11</small></span><span class="lan am"><b>70%</b><small>MT 29/11</small></span></div><div class="kl c-am"><b>66%</b><small>TB 2 lần</small></div><div class="bt"></div></div>
+          <div class="mh"><div class="ten"><b>Hằng đẳng thức — lập phương</b></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan ok"><b>80%</b><small>ET 10/11</small></span><span class="lan am"><b>75%</b><small>BTVN 10/11</small></span><span class="lan am"><b>61%</b><small>MT 29/11</small></span></div><div class="kl c-am"><b>72%</b><small>TB 3 lần</small></div><div class="bt"></div></div>
+          <details>
+            <summary>Đạt · 11 nhóm — xem</summary>
+            <div class="mh"><div class="ten"><b>Nhân đa thức với đa thức</b></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan ok"><b>82%</b><small>ET 03/11</small></span><span class="lan ok"><b>85%</b><small>BTVN 03/11</small></span><span class="lan ok"><b>97%</b><small>MT 29/11</small></span></div><div class="kl c-ok"><b>88%</b><small>TB 3 lần</small></div><div class="bt"></div></div>
+            <div class="mh"><div class="ten"><b>Bình phương một tổng, một hiệu</b></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan ok"><b>80%</b><small>ET 07/11</small></span><span class="lan ok"><b>80%</b><small>BTVN 07/11</small></span><span class="lan ok"><b>95%</b><small>MT 29/11</small></span></div><div class="kl c-ok"><b>85%</b><small>TB 3 lần</small></div><div class="bt"></div></div>
+            <div class="mh"><div class="ten"><b>Hiệu hai bình phương</b></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan am"><b>78%</b><small>ET 07/11</small></span><span class="lan ok"><b>84%</b><small>BTVN 07/11</small></span><span class="lan ok"><b>90%</b><small>MT 29/11</small></span></div><div class="kl c-ok"><b>84%</b><small>TB 3 lần</small></div><div class="bt"></div></div>
+            <div class="c-dim" style="padding:6px 0;font-size:12px">… 8 nhóm đạt nữa</div>
+          </details>
+          <div class="chua-do"><b>Chưa đo · 6 nhóm</b> (lớp đã học, em chưa có lần đo nào): <span class="pill xam">Hình thang cân</span> <span class="pill xam">Hình chữ nhật</span> <span class="pill xam">Chia đa thức một biến</span> <span class="pill xam">… 3 nhóm nữa</span></div>
+        </div>
+
+        <div class="the">
+          <p class="tieu">Từng buổi học <small>mới nhất ở trên</small></p>
+          <div class="bg dau"><div>Buổi</div><div>Điểm danh</div><div>ET</div><div>BTVN</div></div>
+          <div class="ngan">2 tuần gần đây</div>
+          <div class="bg"><div class="ng"><b>28/11</b><small>Thứ 7</small></div><div><span class="pill ok">Có mặt</span></div><div class="et c-am"><b>52%</b><small>lớp 70%</small></div><div><span class="pill am">Nộp muộn</span><small>đúng 40% · chưa nghiêm túc</small></div><div class="nd">Hình bình hành — dấu hiệu nhận biết</div></div>
+          <div class="bg"><div class="ng"><b>24/11</b><small>Thứ 3</small></div><div><span class="pill ok">Có mặt</span></div><div class="et c-ro"><b>48%</b><small>lớp 68%</small></div><div><span class="pill ro">Không làm</span></div><div class="nd">Phân tích nhân tử — nhóm hạng tử</div></div>
+          <div class="bg"><div class="ng"><b>21/11</b><small>Thứ 7</small></div><div class="vg"><span class="pill ro">Vắng</span><small>không phép · chưa bù</small></div><div class="nd">Phân tích nhân tử — dùng hằng đẳng thức</div></div>
+          <div class="bg"><div class="ng"><b>17/11</b><small>Thứ 3</small></div><div><span class="pill ok">Có mặt</span></div><div class="et c-am"><b>55%</b><small>lớp 74%</small></div><div><span class="pill ro">Không làm</span></div><div class="nd">Phân tích nhân tử — đặt nhân tử chung</div></div>
+          <div class="ngan">2 tuần trước đó</div>
+          <div class="bg"><div class="ng"><b>14/11</b><small>Thứ 7</small></div><div><span class="pill ok">Có mặt</span></div><div class="et c-am"><b>70%</b><small>lớp 72%</small></div><div><span class="pill am">Nộp muộn</span><small>đúng 60% · chưa hết sức</small></div><div class="nd">Hằng đẳng thức — vận dụng rút gọn</div></div>
+          <div class="bg"><div class="ng"><b>10/11</b><small>Thứ 3</small></div><div><span class="pill ok">Có mặt</span></div><div class="et c-ok"><b>80%</b><small>lớp 75%</small></div><div><span class="pill ok">Đúng hạn</span><small>đúng 75%</small></div><div class="nd">Hằng đẳng thức — lập phương</div></div>
+          <div class="bg"><div class="ng"><b>07/11</b><small>Thứ 7</small></div><div><span class="pill ok">Có mặt</span></div><div class="et c-am"><b>74%</b><small>lớp 70%</small></div><div><span class="pill ok">Đúng hạn</span><small>đúng 80%</small></div><div class="nd">Hằng đẳng thức — bình phương, hiệu hai bình phương</div></div>
+          <div class="bg"><div class="ng"><b>03/11</b><small>Thứ 3</small></div><div><span class="pill ok">Có mặt</span></div><div class="et c-am"><b>78%</b><small>lớp 73%</small></div><div><span class="pill ok">Đúng hạn</span><small>đúng 85%</small></div><div class="nd">Nhân đa thức với đa thức</div></div>
+        </div>
+      </div>
+
+      <!-- ⑤ BỔ TRỢ · ⑥ MT -->
+      <div class="ba">
+        <div class="the">
+          <p class="tieu">Bổ trợ <small>4 tuần</small></p>
+          <div class="hien-tai"><b>Hiện tại:</b> đề xuất L2 (ca khối, TA dạy) — chờ trưởng bộ môn duyệt, gửi 26/11<br><span style="font-size:12px">Nhóm: Phân tích nhân tử — dùng hằng đẳng thức</span></div>
+          <div class="tuan">Tuần 23/11–29/11</div>
+          <div class="ca"><b>L1 sau giờ</b> <span class="c-mut">24/11</span> · <b class="c-ro">vắng</b></div>
+          <div class="tuan">Tuần 16/11–22/11</div>
+          <div class="ca"><b>L1 sau giờ</b> <span class="c-mut">17/11</span> · <b class="c-am">hết yếu 1/2 dạng</b> · test 3/5 câu</div>
+          <div class="tuan">Tuần 09/11–15/11</div>
+          <div class="ca"><b>L1 sau giờ</b> <span class="c-mut">14/11</span> · <b class="c-ok">hết yếu 2/2 dạng</b> · test 4/5 câu</div>
+        </div>
+
+        <div class="the">
+          <p class="tieu">MT theo tháng</p>
+          <div class="mt"><span class="th">Tháng 11</span><span class="d c-am">5,5</span><span class="c-mut">hạng 71/118 · cơ bản 4,5/6 · nâng cao 1,0/4</span></div>
+          <div class="mt"><span class="th">Tháng 10</span><span class="d">7,0</span><span class="c-mut">hạng 35/118 · cơ bản 5,5/6 · nâng cao 1,5/4</span></div>
+          <div class="mt"><span class="th">Tháng 9</span><span class="d">7,5</span><span class="c-mut">hạng 28/117 · cơ bản 5,5/6 · nâng cao 2,0/4</span></div>
+          <div class="nx" style="margin-top:8px">Thi trường · Giữa kì I: <b style="color:var(--txt)">7,25</b></div>
+        </div>
+      </div>
+
+      <details class="chu-thich">
+        <summary>Chú thích cho người duyệt — mỗi khối lấy số từ đâu, và bỏ gì so với Hồ sơ cũ</summary>
+        <table style="margin-top:8px;background:#fff;border-radius:12px">
+          <thead><tr><th>Khối</th><th>Nguồn (đã có trong DB)</th></tr></thead>
+          <tbody>
+            <tr><td>Vấn đề cần để ý</td><td>Hàm DB mới tự nêu theo luật cố định, màn chỉ hiện — không tính ở màn</td></tr>
+            <tr><td>Chuyên cần</td><td><code>buoi_hoc_hs.diem_danh</code> · bù / không bù</td></tr>
+            <tr><td>ET từng buổi + trung bình lớp</td><td><code>gami_grades</code> theo buổi</td></tr>
+            <tr><td>BTVN</td><td><code>btvn_ket_qua</code>: trạng thái nộp · tỉ lệ đúng · thái độ</td></tr>
+            <tr><td>Mastery theo nhóm bài</td><td>Đúng số của Dashboard học tập. 5 lần đo của từng nhóm: cần 1 hàm DB mới trả cả bảng trong một lượt gọi (hàm hiện có chỉ trả lịch sử từng ô)</td></tr>
+            <tr><td>Bổ trợ</td><td>Như cột “Lịch sử bổ trợ 2 tuần” ở Danh sách bổ trợ, kéo dài 4 tuần. Không có retest.</td></tr>
+            <tr><td>MT theo tháng</td><td><code>fn_rank_diem_mt_lop</code> (điểm + hạng khối) · thi trường từ <code>diem_thi</code></td></tr>
+          </tbody>
+        </table>
+        <p><b>Bỏ so với Hồ sơ cũ:</b> 5 thẻ “Hoàn thành bản đồ” tách Đại/Hình × cơ bản/nâng cao · 6 thẻ ET/BTVN/MT cơ bản–nâng cao cộng dồn · thẻ “Điểm năng lực” (đang trống) · bảng từng dạng cộng dồn 30/60/90 ngày (thay bằng: bấm nhóm bài ⇒ xem từng dạng).</p>
+      </details>
+    </main>
+  </div>
+</div>
+</body>
+</html>
