@@ -79,7 +79,12 @@ export function tenNhanh(mon: string | null | undefined, nhanh: string | null | 
 export async function nhanhChonCuaKhoi(mon: string | null | undefined, khoi: string | null | undefined): Promise<NhanhMon[]> {
   const tinh = nhanhCuaMon(mon)
   if (!khoi || !(await khoiChayBanDoMoi(khoi, mon ?? 'Toán'))) return tinh
-  return [NHANH_BDM, ...tinh.filter((n) => n.ma === 'hinh_hoc')]
+  return [NHANH_BDM, ...nhanhNgoaiBdm(mon)]
+}
+// Nhánh của môn KHÔNG nằm trong bản đồ mới (Hình · Học) — ở khối đã chạy bản đồ mới, bộ chọn dạng phải hiện thêm các nhánh
+// này cạnh "Bản đồ mới" (cùng luật DB `_kho_ds_nhanh_khoi` = ['bdm', 'hinh_hoc']). Bản đồng bộ cho nơi ĐÃ biết khối chạy bản đồ mới.
+export function nhanhNgoaiBdm(mon: string | null | undefined): NhanhMon[] {
+  return nhanhCuaMon(mon).filter((n) => n.ma === 'hinh_hoc')
 }
 // Mã dạng thuộc bản đồ mới (dạng bài 'NDB…') — cùng luật DB `_kho_nhanh_cua_dang` (NDB ⇒ nhánh 'bdm'). MỘT chỗ cho
 // client: tài liệu cũ (nhánh Đại) có thể mang ref_ma NDB (đổi mã lịch sử đợt 2, ôn tập/BT chọn theo bản đồ mới).

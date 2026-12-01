@@ -408,7 +408,7 @@ function DotDetailModal({ dot, canEditPlan, onClose, onOpenBuoi, onDone }: {
         ))}
       </div>
       {pick && dot.khoi && chon?.ban_do === 'cu' && <DangPicker khoi={dot.khoi} mon={dot.mon || undefined} selected={dangs} onClose={() => setPick(false)} onConfirm={(ms) => { setDangs(ms); setPick(false) }} />}
-      {pick && dot.khoi && chon?.ban_do === 'moi' && <DangPickerBdm khoi={dot.khoi} dangs={chon.dangs} selected={dangs} tenCu={tenDang} onClose={() => setPick(false)} onConfirm={(ms) => { setDangs(ms); setPick(false) }} />}
+      {pick && dot.khoi && chon?.ban_do === 'moi' && <DangPickerBdm khoi={dot.khoi} mon={dot.mon} dangs={chon.dangs} selected={dangs} tenCu={tenDang} onClose={() => setPick(false)} onConfirm={(ms) => { setDangs(ms); setPick(false) }} />}
     </Modal>
   )
 }

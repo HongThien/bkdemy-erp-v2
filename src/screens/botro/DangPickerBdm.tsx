@@ -2,8 +2,13 @@
 // Danh sách + thứ tự do DB trả (fn_duoi_dang_chon, xếp theo thu_tu chủ đề → chuyên đề → nhóm → dạng bài); ở đây chỉ nhóm để hiển thị.
 // Khác DangPicker cũ: mã đã chọn mà KHÔNG có trong bản đồ mới (dạng bản đồ cũ chưa quy được — mig 202610261821) được GIỮ, hiện riêng
 // để người chọn tự bỏ; không âm thầm rụng khi bấm "Dùng".
-import { useMemo, useState } from 'react'
+// 01/12 (Thùy "bổ trợ đuổi chưa chọn được bản đồ hình"): bản đồ mới chỉ gồm Đại + Hình giải tích; bài học HÌNH · HỌC là nhánh RIÊNG
+// ngoài bản đồ mới (registry `nhanhNgoaiBdm` = luật DB `_kho_ds_nhanh_khoi`) ⇒ thêm thẻ chuyển bản đồ ngay trong popup, chọn chung MỘT
+// danh sách. Phía sau đã nhận sẵn mã bài Hình: fn_duoi_tien_trinh xếp vào "học + chấm trên giấy", fn_duoi_giay_sinh in phiếu từ kho Hình.
+import { useEffect, useMemo, useState } from 'react'
 import type { DangChonDuoi } from '../../lib/botro_duoi'
+import type { MapRow } from '../../lib/kho/api'
+import { khoCuaMon, nhanhNgoaiBdm, NHANH_BDM } from '../../lib/tailieu'
 
 type Nhom = { ma: string; ten: string; dangs: DangChonDuoi[] }
 type ChuyenDe = { ma: string; ten: string; nhoms: Nhom[] }
@@ -11,14 +16,40 @@ type ChuDe = { ma: string; ten: string; chuyenDes: ChuyenDe[] }
 
 const MAU_MUC = ['bg-emerald-500', 'bg-lime-500', 'bg-amber-500', 'bg-orange-500', 'bg-rose-500']
 
-export default function DangPickerBdm({ khoi, dangs, selected, tenCu, onClose, onConfirm }: {
-  khoi: string; dangs: DangChonDuoi[]; selected: string[]; tenCu: Record<string, string>
+export default function DangPickerBdm({ khoi, mon, dangs, selected, tenCu, onClose, onConfirm }: {
+  khoi: string; mon: string; dangs: DangChonDuoi[]; selected: string[]; tenCu: Record<string, string>
   onClose: () => void; onConfirm: (maDangs: string[]) => void
 }) {
   const [sel, setSel] = useState<Set<string>>(new Set(selected))
   const [tim, setTim] = useState('')
-  const coTrong = useMemo(() => new Set(dangs.map((d) => d.ma_dang)), [dangs])
-  const ngoai = selected.filter((m) => !coTrong.has(m))   // mã cũ đang có trong đợt, không thuộc bản đồ mới
+  // Nhánh ngoài bản đồ mới (Hình · Học): nạp ngay lúc mở — cần biết mã nào thuộc Hình để KHÔNG xếp nhầm vào khung "dạng bản đồ cũ".
+  const nhanhThem = useMemo(() => nhanhNgoaiBdm(mon).map((n) => ({ ma: n.ma ?? '', ten: n.ten })), [mon])
+  const [tab, setTab] = useState<string>(NHANH_BDM.ma)
+  const [them, setThem] = useState<Record<string, MapRow[]> | null>(null)   // null = đang tải
+  const [loiThem, setLoiThem] = useState<string | null>(null)
+  useEffect(() => {
+    let alive = true
+    if (nhanhThem.length === 0) { setThem({}); return }
+    setThem(null); setLoiThem(null)
+    Promise.all(nhanhThem.map((n) => khoCuaMon(mon, n.ma).listMap(khoi)))
+      .then((ds) => { if (alive) setThem(Object.fromEntries(nhanhThem.map((n, i) => [n.ma, ds[i]]))) })
+      .catch((e) => { if (alive) { setThem({}); setLoiThem(e?.message ?? String(e)) } })
+    return () => { alive = false }
+  }, [khoi, mon, nhanhThem])
+  const coTrong = useMemo(() => new Set([...dangs.map((d) => d.ma_dang), ...Object.values(them ?? {}).flat().map((r) => r.leafMa)]), [dangs, them])
+  const ngoai = them === null ? [] : selected.filter((m) => !coTrong.has(m))   // mã cũ đang có trong đợt, không thuộc bản đồ nào đang hiện
+  const baiThem = useMemo(() => {   // bài của thẻ nhánh đang mở, gom theo tầng 1, giữ thứ tự bản đồ
+    const t = tim.trim().toLowerCase()
+    const out: { ma: string; ten: string; bais: MapRow[] }[] = []
+    for (const r of them?.[tab] ?? []) {
+      if (t && !`${r.leafTen} ${r.t2Ten} ${r.t1Ten}`.toLowerCase().includes(t)) continue
+      let g = out[out.length - 1]
+      if (!g || g.ma !== r.t1Ma) { g = { ma: r.t1Ma, ten: r.t1Ten, bais: [] }; out.push(g) }
+      g.bais.push(r)
+    }
+    return out
+  }, [them, tab, tim])
+  const soChon = (ma: string) => (ma === NHANH_BDM.ma ? dangs.map((d) => d.ma_dang) : (them?.[ma] ?? []).map((r) => r.leafMa)).filter((m) => sel.has(m)).length
   const cay = useMemo(() => {
     const t = tim.trim().toLowerCase()
     const out: ChuDe[] = []
@@ -42,9 +73,18 @@ export default function DangPickerBdm({ khoi, dangs, selected, tenCu, onClose, o
       <div className="absolute inset-x-[14%] inset-y-10 flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center gap-3 border-b border-slate-200 px-6 py-3">
           <h3 className="text-base font-semibold text-slate-900">Chọn dạng bài cần đuổi · Khối {khoi}</h3>
-          <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-[11px] font-semibold text-indigo-600">Bản đồ mới</span>
+          {nhanhThem.length === 0 ? <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-[11px] font-semibold text-indigo-600">{NHANH_BDM.ten}</span> : (
+            <div className="flex gap-0.5 rounded-lg bg-slate-100 p-0.5" title="Chọn bản đồ kiến thức để lấy dạng — đã chọn ở bản đồ nào vẫn giữ khi chuyển thẻ">
+              {[{ ma: NHANH_BDM.ma as string, ten: NHANH_BDM.ten }, ...nhanhThem].map((o) => (
+                <button key={o.ma} onClick={() => setTab(o.ma)}
+                  className={`rounded-md px-3 py-1 text-[13px] font-medium transition ${tab === o.ma ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}>
+                  {o.ten}{soChon(o.ma) > 0 && <span className="ml-1 rounded-full bg-indigo-100 px-1.5 text-[11px] font-semibold text-indigo-600">{soChon(o.ma)}</span>}
+                </button>
+              ))}
+            </div>
+          )}
           <span className="text-[13px] text-slate-400">đã chọn <b className="text-indigo-600">{sel.size}</b></span>
-          <input value={tim} onChange={(e) => setTim(e.target.value)} placeholder="Tìm tên dạng / nhóm…"
+          <input value={tim} onChange={(e) => setTim(e.target.value)} placeholder={tab === NHANH_BDM.ma ? 'Tìm tên dạng / nhóm…' : 'Tìm tên bài…'}
             className="ml-auto w-56 rounded-md border border-slate-200 px-2.5 py-1 text-[13px] outline-none focus:border-indigo-400" />
           <button onClick={onClose} className="flex h-8 w-8 items-center justify-center rounded-md text-slate-400 hover:bg-slate-100">✕</button>
         </div>
@@ -63,7 +103,29 @@ export default function DangPickerBdm({ khoi, dangs, selected, tenCu, onClose, o
               </div>
             </div>
           )}
-          {dangs.length === 0 ? <p className="text-sm text-slate-400">Khối này chưa có dạng bài ở bản đồ mới.</p>
+          {tab !== NHANH_BDM.ma ? (
+            <>
+              <p className="mb-3 rounded-lg bg-sky-50 px-3 py-2 text-[12px] text-sky-800">📄 Bài {nhanhThem.find((n) => n.ma === tab)?.ten}: em <b>học và chấm trên giấy</b> với TA trong ca đuổi (TA in phiếu từ kho) — không có lộ trình tự học trên app.</p>
+              {loiThem ? <p className="text-sm text-rose-600">Không tải được bản đồ: {loiThem}</p>
+                : them === null ? <p className="text-sm text-slate-400">Đang tải…</p>
+                : (them[tab] ?? []).length === 0 ? <p className="text-sm text-slate-400">Khối này chưa có bài ở bản đồ {nhanhThem.find((n) => n.ma === tab)?.ten}.</p>
+                : baiThem.length === 0 ? <p className="text-sm text-slate-400">Không có bài khớp “{tim}”.</p>
+                : baiThem.map((g) => (
+                  <div key={g.ma} className="mb-4">
+                    <div className="mb-1 text-[12px] font-bold uppercase tracking-wide text-slate-500">{g.ten}</div>
+                    <div className="grid grid-cols-2 gap-1">
+                      {g.bais.map((b) => (
+                        <label key={b.leafMa} className={`flex cursor-pointer items-start gap-2 rounded-md border px-2.5 py-1.5 ${sel.has(b.leafMa) ? 'border-indigo-300 bg-indigo-50/40' : 'border-slate-100 hover:bg-slate-50'}`}>
+                          <input type="checkbox" checked={sel.has(b.leafMa)} onChange={() => toggle(b.leafMa)} className="mt-0.5" />
+                          <span className="min-w-0 flex-1 text-[13px] text-slate-700">{b.leafTen}</span>
+                          {b.mucDo != null && <span className={`shrink-0 rounded px-1.5 text-[10px] font-bold text-white ${MAU_MUC[b.mucDo - 1] ?? 'bg-slate-400'}`}>{b.mucDo}</span>}
+                        </label>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+            </>
+          ) : dangs.length === 0 ? <p className="text-sm text-slate-400">Khối này chưa có dạng bài ở bản đồ mới.</p>
             : cay.length === 0 ? <p className="text-sm text-slate-400">Không có dạng khớp “{tim}”.</p>
             : cay.map((cd) => (
               <div key={cd.ma} className="mb-4">
