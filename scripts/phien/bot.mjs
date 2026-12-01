@@ -378,7 +378,9 @@ async function chayLuot(phienId) {
     await day(true)
     // 23/11 (Thùy — bộ đếm token): lưu kèm model chạy chính (theo modelUsage, model tốn nhất) + chi phí Claude Code tự báo ⇒ sổ ai_luot_dung (trigger) tính đúng giá.
     const mdl = Object.entries(kq.modelUsage ?? {}).sort((a, b) => (b[1]?.costUSD ?? 0) - (a[1]?.costUSD ?? 0))[0]?.[0] ?? null
-    const usage = kq.usage ? { ...kq.usage, ...(mdl ? { model: mdl } : {}), ...(kq.total_cost_usd != null ? { cost_usd: kq.total_cost_usd } : {}) } : null
+    // 01/12: total_cost_usd là số CỘNG DỒN cả session (qua mọi lần --resume), không phải tiền của lượt ⇒ lưu thô tên cost_usd_cong_don để tra lại;
+    // sổ chi phí KHÔNG dùng nó (mig 202612012219), tiền tính theo token của lượt × bảng giá. Token trong kq.usage là của riêng lượt.
+    const usage = kq.usage ? { ...kq.usage, ...(mdl ? { model: mdl } : {}), ...(kq.total_cost_usd != null ? { cost_usd_cong_don: kq.total_cost_usd } : {}) } : null
     await svc.from('claude_phien_tin').update({ noi_dung: noiDung(), trang_thai: 'xong', usage }).eq('id', tinId)
     await svc.from('claude_phien_tin').update({ trang_thai: 'xong', loi: null }).in('id', ids)
     if (laTongKet) {
