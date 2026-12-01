@@ -31,6 +31,7 @@
 //   hh_xem                                                        bài học Hình–Học của khối (mã · tên · chủ đề · số câu · độ dài lý thuyết/ví dụ)
 //   hh_bai '{"viec":"them","ten_bai":"…","chu_de_id":"NCD…"}' · '{"viec":"sua","ma_bai":"HH…","mo_ta":"…","vi_du":"…","ly_thuyet":"…"}' · '{"viec":"xoa","ma_bai":"HH…"}'
 //   hinh '{"ham":"fn_hl_…|fn_hh_…","args":{"p_…":…}}'             gọi đúng hàm Hình màn sửa tay dùng (danh sách: scripts/phien/loai/ban_do.md §Hình)
+//       Kết quả có ảnh (câu Hình–Học, bài / ý / mô hình Hình–Luyện) ⇒ lệnh tự tải ≤ 30 ảnh về, in mục "🖼 ẢNH TRONG KẾT QUẢ" ở CUỐI: Read từng tệp để XEM hình (01/12).
 //   Câu Hình–Học (HHC…) dùng chung lệnh kho: them_cau ("nhanh":"hinh_hoc","ma_bai"), duyet_cau ({"ma_bai"}), sua_cau, gan_anh, kho_rac.
 // CÂU TRONG KHO (06/11, Thùy: trưởng khối đủ quyền sửa kho) — câu phải đúng môn + khối của phiên:
 //   duyet_cau '{"ma_cau":["…"]}' | '{"nhom_id":"…"}' | '{"dang_bai_id":"…"}'     duyệt (cả bản sao) · bo_duyet_cau cùng tham số
@@ -102,6 +103,7 @@
 // ============================================================================
 import { readFileSync, mkdirSync, existsSync, writeFileSync } from 'node:fs'
 import { join, dirname } from 'node:path'
+import { createHash } from 'node:crypto'
 import { fileURLToPath } from 'node:url'
 import { createClient } from '@supabase/supabase-js'
 
@@ -175,7 +177,7 @@ async function taiAnhKhoVeTam(url, ten) {
   const duoi = (tep.match(/\.(png|jpe?g|webp|gif)$/i)?.[1] ?? '').toLowerCase()
   if (!duoi) return { loi: 'không phải tệp ảnh png / jpg / webp / gif' }
   const tam = join(root, 'scripts', 'phien', '.tam', PHIEN, 'kho-anh'); mkdirSync(tam, { recursive: true })
-  const dich = join(tam, `${String(ten).replace(/[^\w.-]/g, '_')}-${tep.replace(/\.[^.]+$/, '').replace(/[^\w]/g, '').slice(0, 8)}.${duoi}`)
+  const dich = join(tam, `${String(ten).replace(/[^\w.-]/g, '_')}-${createHash('md5').update(`${bucket}/${phan.join('/')}`).digest('hex').slice(0, 8)}.${duoi}`)
   if (!existsSync(dich)) {
     const { data, error } = await svc.storage.from(bucket).download(phan.join('/'))
     if (error || !data) return { loi: error?.message ?? 'tải không được' }
@@ -194,6 +196,32 @@ async function taiAnhCuaCau(rows) {
     })
   }
   for (let i = 0; i < viec.length; i += 6) await Promise.all(viec.slice(i, i + 6).map((f) => f()))
+}
+
+// Ảnh nằm RẢI RÁC trong một kết quả JSON bất kỳ (lệnh `hinh`: câu Hình–Học, bài / ý / mô hình Hình–Luyện): dò mọi giá trị chữ là địa chỉ ảnh trên kho, tải về,
+// trả các dòng "<mã đối tượng> · <ô> → <tệp>" để in SAU khối JSON. Mã = ma_y / ma_cau / ma_bai / ma / id của đối tượng gần nhất chứa ô ảnh. Tối đa `toiDa` ảnh một lượt.
+async function taiAnhTrongJson(data, toiDa = 30) {
+  const goc = `${SB_URL.replace(/\/+$/, '')}/storage/v1/object/public/`
+  const thay = [], daCo = new Set()
+  const di = (v, ma, khoa) => {
+    if (typeof v === 'string') { if (v.startsWith(goc) && /\.(png|jpe?g|webp|gif)([?#]|$)/i.test(v) && !daCo.has(v)) { daCo.add(v); thay.push({ url: v, ma, khoa }) } return }
+    if (Array.isArray(v)) { for (const x of v) di(x, ma, khoa); return }
+    if (v && typeof v === 'object') {
+      const m = v.ma_y ?? v.ma_cau ?? v.ma_bai ?? v.ma ?? v.id ?? ma
+      for (const [k, x] of Object.entries(v)) di(x, typeof m === 'string' || typeof m === 'number' ? String(m) : ma, k)
+    }
+  }
+  di(data, 'anh', 'anh')
+  const lay = thay.slice(0, toiDa), dong = []
+  for (let i = 0; i < lay.length; i += 6) {
+    await Promise.all(lay.slice(i, i + 6).map(async (a) => {
+      const r = await taiAnhKhoVeTam(a.url, `${a.ma}-${a.khoa}`).catch((e) => ({ loi: e.message }))
+      a.kq = r.file ? r.file : `KHÔNG tải được (${r.loi})`
+    }))
+  }
+  for (const a of lay) dong.push(`  ${a.ma} · ${a.khoa} → ${a.kq}`)
+  if (thay.length > lay.length) dong.push(`  … còn ${thay.length - lay.length} ảnh chưa tải — thu hẹp tham số (p_limit / p_gioi_han / p_offset) hoặc dùng anh_xem với địa chỉ trong kết quả.`)
+  return dong
 }
 
 // Một câu cho Claude đọc khi phân dạng. Câu có HÌNH: in đường dẫn ảnh đã tải về để Claude Read (taiAnhCuaCau chạy trước); tải hỏng ⇒ ghi rõ để tự hạ mức chắc.
@@ -394,6 +422,9 @@ if (lenh === 'hinh') {
   if (error) loi(error.message)
   const s = JSON.stringify(data, null, 1)
   console.log(s.length > 20000 ? s.slice(0, 20000) + '\n… (cắt — thu hẹp tham số)' : s)
+  // 01/12: kết quả có địa chỉ ảnh trên kho (anh_de · anh_dap_an · ảnh cấu hình mô hình…) ⇒ tải về thư mục tạm của phiên, in đường dẫn để Claude Read.
+  const anh = await taiAnhTrongJson(data)
+  if (anh.length) console.log(`\n── 🖼 ẢNH TRONG KẾT QUẢ — đã tải về, dùng Read để XEM hình trước khi kết luận về bài / câu có hình:\n${anh.join('\n')}`)
   process.exit(0)
 }
 

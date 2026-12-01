@@ -69,6 +69,9 @@ Ghi lý thuyết (`ghi_noi_dung`) và lệnh kho cũng dùng được ngay trong
   Nhãn/trọng điểm: `fn_hl_bai_nhan_dat` · `fn_hl_y_nhan_dat` · `fn_hl_trong_diem_dat{p_baitoan,p_bat}` · độ khó `fn_hl_bai_do_kho_dat`.
   **Vẽ mới / vẽ lại hình** (12/11): vẽ bằng `ve_hinh` / `dung_hinh` ⇒ Read soát ⇒ gắn: câu kho `gan_anh` · mọi chỗ khác `gan_anh_khac`
   (`cau_lop` câu trên lớp/ví dụ giảng · `nhom` ly_thuyet · `dang_bai` ly_thuyet|vi_du · `hh_bai` vi_du · `hinh_bai` · `hinh_baitoan` · `mo_hinh`). Gắn lại = THAY ảnh cũ.
+  **Xem hình của câu / bài ĐÃ CÓ trên kho** (01/12): lệnh `hinh` nào trả về câu, bài, ý hay mô hình có ảnh thì tự tải ảnh về (≤ 30 ảnh một lượt) và in mục
+  "🖼 ẢNH TRONG KẾT QUẢ" ở cuối, mỗi dòng `<mã> · <ô> → <tệp>` ⇒ **Read tệp đó để xem hình** rồi mới nhận xét / phân / duyệt. Bạn XEM được hình — đừng nói
+  "không xem được ảnh". Nhiều hơn 30 ảnh ⇒ thu hẹp `p_limit` / `p_gioi_han` / `p_offset`; ảnh lẻ biết địa chỉ ⇒ `anh_xem '{"url":"…"}'`.
   ⚠ (12/11) Lệnh Hình CÓ THẬT và đã chạy được từ 07/11 — `xem` in cả phần Hình (bài Hình–Học + mô hình Hình–Luyện kèm id), `tro-giup` in đủ lệnh.
   Đừng kết luận "chưa có lệnh, chờ Thùy mở" từ việc grep — gọi thử `hinh` với hàm đọc trước.
   Cần biết hàm làm gì ⇒ grep tên hàm trong `supabase/migrations/` (đầu file có "VÌ SAO"). Mọi mã Hình đưa vào phải thuộc khối phiên (DB chặn).
