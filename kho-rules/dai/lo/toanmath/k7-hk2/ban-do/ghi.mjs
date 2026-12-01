@@ -7,7 +7,7 @@
 import { readFileSync, writeFileSync, unlinkSync } from 'node:fs'
 import path from 'node:path'
 import pg from 'pg'
-import { bien } from '../../../../../scripts/kho/cau-hinh.mjs'
+import { bien } from '../../../../../../scripts/kho/cau-hinh.mjs'
 import { docTep, kiemKhoi, LV } from './kiem.mjs'
 
 const args = process.argv.slice(2)
