@@ -164,3 +164,18 @@ Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<ch
 - **Giáp ranh lớp 8, giữ theo lời giải nguồn:** `NDB03880` (hai điểm ⇒ rút $b$ theo $a$ rồi thế, không gọi là hệ phương trình) · `NDB03889` (so sánh chi phí bằng dấu của hiệu, có dùng "$x<50$ nên $0{,}2x<10$").
 - `NDB03860` (giải và biện luận): hai ví dụ chưa có kiểu "tìm $m$ để vô nghiệm / vô số nghiệm / có nghiệm duy nhất" như mô tả dạng — kho thật không có câu như vậy ở mức dễ. `NDB03885` VD1 là tam giác tạo bởi HAI đường thẳng và trục tung (đã thêm một câu vào Chú ý để nối với phương pháp). `NDB03878`: cả hai ví dụ là đọc hệ số góc, chưa có ví dụ góc nhọn / tù.
 - Phương án trắc nghiệm có / không dấu chấm cuối giữ như đề gốc nên chưa đều.
+
+### I.3 Xác suất `NCD00282` — ĐỀ XUẤT 01/12, CHƯA GHI DB (chờ Thùy nói "ghi")
+
+- **Soạn:** lý thuyết 2 nhóm (`NNB02378–02379`) + 14 dạng (`NDB03890–03903`, mỗi dạng `##PP` + `##CY`) · ví dụ 14 dạng × 2 = 28. Tệp nháp `k8-hk2-lt/xac-suat.txt`, bản xem trước `xac-suat.html`. Chạy thử chỉ đọc 01/12: sẽ ghi 30 ô, bỏ qua 0 (30 ô đang trống). Ghi bằng `lt-vd.mjs ghi xac-suat.txt` sau khi Thùy nói "ghi".
+- **Dây chuyền:** gom câu thật theo dạng (mục J) → 2 trạm Sonnet soạn mỗi trạm một nhóm (giao việc `bk-kho-lam-viec\de-thi\toanmath\_ban-do-k8\lt\_giao-lt-xs.md`) → cổng `lt-vd.mjs kiem` đạt → 2 trạm soát độc lập đếm / tính lại 28 ví dụ bằng máy (liệt kê bằng Python) và so với câu nguồn → điều phối áp 33 chỗ sửa. Tệp soát: `lt/soat-NNB02378.md`, `lt/soat-NNB02379.md` trong thư mục làm việc.
+- **Kết quả soát:** không ví dụ nào sai đáp số. Sửa nặng nhất ở lý thuyết: Chú ý của `NDB03890` gộp chữ O thành một kết quả nhưng tách từng chiếc bút, hai tiêu chuẩn mâu thuẫn, và không cảnh báo rằng sau khi gộp thì các kết quả không còn đồng khả năng — đã viết lại. Nhiều câu "càng gần" đổi thành "thường càng gần (gần bằng, không phải bằng)". Phương pháp `NDB03898` ghi rõ "yêu cầu trừ 1"; lời giải ví dụ 1 viết lại bằng phản chứng.
+
+**Cần Thùy xem:**
+- **Ví dụ TỰ SOẠN:** `NDB03898` VD1 (bi đỏ / xanh / vàng, cần 3 viên cùng màu, đáp số 7) · `NDB03897` VD2 (hộp 15 bóng, thêm bóng đen để xác suất $\dfrac{2}{5}$, hỏi thêm bao nhiêu — đáp số 5) thay câu thật B071-05 Bài 15 vì đề gốc mơ hồ (không rõ các quả thêm có đen không, và không hỏi "thêm bao nhiêu" như tên dạng) · `NDB03899` VD2 (hộp 4 bóng, 50 lần lấy, tìm số lần của màu còn lại) thay B012-12 vì câu đó đã dùng ở `NDB03900`.
+- **Hình đã tả bằng lời:** `NDB03894` cả hai ví dụ (đĩa 8 phần bằng nhau ghi $1$ đến $8$) — không gắn hình, đề tả đủ để làm.
+- **CẦN HÌNH — ô ví dụ chưa gắn được hình biểu đồ:** `NDB03903` cả hai ví dụ (số liệu đọc từ biểu đồ đã chuyển thành bảng trong đề; số lấy từ lời giải và ghi chú của câu nguồn).
+- **Ví dụ đã viết lại so với đề gốc:** `NDB03900` VD1 (ý b gốc hỏi xác suất hợp số, đổi thành xác suất thẻ số $1$ để so với ý a; đáp số ý b khác nguồn) · `NDB03891` VD2, `NDB03896` VD2, `NDB03901` VD2 (trích ý, chép đủ dữ kiện) · `NDB03897` VD1 (thêm "vào tủ", "Lúc này" để rõ mốc 40%).
+- **Dữ liệu 12/48 ở `NDB03900` VD1:** với xác suất $\dfrac{1}{10}$ thì 12 lần trong 48 gần như không xảy ra (khoảng $0{,}2\%$); lời nhận xét đã đổi cho không bảo "chỉ vì ít lần", nhưng nếu muốn ví dụ thực tế hơn nên thay câu khác.
+- **Giáp ranh lớp 8, giữ theo lời giải nguồn:** `NDB03896` đếm cặp bằng "mỗi đối tượng ghép với các đối tượng còn lại rồi chia 2" (đã ghi điều kiện chọn cùng lúc), không dùng kí hiệu tổ hợp · `NDB03896` VD2 đếm trực tiếp 37 cặp khác quốc gia, không dùng "45 − 8" như lời giải nguồn (tránh biến cố đối).
+- `NDB03902` VD1: bảng thời gian quảng cáo có khoảng hở giữa 59 và 60 giây ngay trong đề thật; giữ nguyên. Lý thuyết viết theo trí nhớ SGK KNTT chương VIII (bài 30–32), máy này không có sách.
