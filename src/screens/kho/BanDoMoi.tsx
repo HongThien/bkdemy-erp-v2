@@ -179,6 +179,7 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
     const f = (e: KeyboardEvent) => {
       if (duyet && !xemBanDo) { if (e.key === 'Escape' && !dangGo(e.target)) setDuyet(false); return } // màn duyệt toàn màn đang che bản đồ
       if (lopMo) return   // modal kho trên lớp tự xử phím
+      if (duyet && xemBanDo && e.key === 'Escape' && !lt && !ganMo && !khoMo && !chon && !dangGo(e.target)) { setXemBanDo(false); return } // đang "Xem trên bản đồ" từ Duyệt kho ⇒ Esc quay lại
       if (e.key === 'Escape' && !lt && !ganMo && chon) { setChon(null); return }
       if (chon?.loai === 'dang_bai' && !lt && !ganMo && !dangGo(e.target) && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
         e.preventDefault(); denDangBai(viTriDb + (e.key === 'ArrowRight' ? 1 : -1)); return
@@ -482,7 +483,7 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
       )}
       {duyet && xemBanDo && (
         <button onClick={() => setXemBanDo(false)}
-          className="fixed bottom-6 right-6 z-30 rounded-full bg-emerald-600 px-5 py-3 text-[14px] font-semibold text-white shadow-xl hover:bg-emerald-500 max-md:bottom-4 max-md:right-4 max-md:px-4 max-md:py-2.5 max-md:text-[13px]">↩ Quay lại Duyệt kho</button>
+          className="fixed bottom-6 right-6 z-[75] rounded-full bg-emerald-600 px-5 py-3 text-[14px] font-semibold text-white shadow-xl hover:bg-emerald-500 max-md:bottom-4 max-md:right-4 max-md:px-4 max-md:py-2.5 max-md:text-[13px]">↩ Quay lại Duyệt kho</button>
       )}
 
       {bao && <div className="pointer-events-none fixed bottom-6 left-1/2 z-[70] -translate-x-1/2 rounded-full max-md:max-w-[90vw] max-md:text-center bg-slate-900/90 px-4 py-2 text-[13px] font-medium text-white shadow-lg">✓ {bao}</div>}
