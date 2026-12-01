@@ -10,7 +10,8 @@ const ROOT = path.resolve(HERE, '../../../../..')
 const req = createRequire(path.join(ROOT, 'package.json'))
 const [CACH, TEP = 'phan-thuc.txt'] = process.argv.slice(2)
 if (!['kiem', 'html', 'thu', 'ghi'].includes(CACH)) { console.error('Dùng: lt-vd.mjs kiem|html|thu|ghi [tệp.txt]'); process.exit(2) }
-const CHU_DE = { 'phan-thuc.txt': 'NCD00280' }[TEP]
+const CHU_DE = { 'phan-thuc.txt': 'NCD00280', 'pt-ham-so.txt': 'NCD00281' }[TEP]
+const TEN_CHU_DE = { NCD00280: 'Phân thức đại số', NCD00281: 'Phương trình bậc nhất và hàm số bậc nhất' }[CHU_DE]
 if (!CHU_DE) { console.error('Chưa khai báo chủ đề cho tệp ' + TEP); process.exit(2) }
 
 // ── đọc tệp nháp ──
@@ -98,7 +99,7 @@ if (CACH === 'html') {
       h += `<div class="hai"><div><h4>Lý thuyết dạng</h4>${a ? ve(a.than) : '<p class="tr">— để trống —</p>'}</div><div><h4>Ví dụ</h4>${v ? `<div class="ng">Nguồn đề: ${esc(v.nguon)}</div>` + ve(v.than) : '<p class="tr">— để trống —</p>'}</div></div></section>`
     }
   }
-  const out = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>K8 HK2 — Phân thức: lý thuyết + ví dụ (đề xuất)</title><style>
+  const out = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>K8 HK2 — ${TEN_CHU_DE}: lý thuyết + ví dụ</title><style>
 :root{--bg:#f4f5f7;--card:#fff;--fg:#1c1c1e;--mut:#6b6b70;--line:#dcdde3}
 body{background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,"Segoe UI",sans-serif;max-width:1180px;margin:0 auto;padding:16px 16px 80px}
 h1{font-size:22px;margin:6px 0}h2{font-size:18px;margin:34px 0 8px;padding-top:14px;border-top:2px solid var(--line)}h3{font-size:16px;margin:0 0 6px}h4{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
@@ -112,8 +113,8 @@ code{background:#e9eaf0;border-radius:4px;padding:1px 5px;font-size:12px;font-we
 .vi_du{border-color:#b23a72;background:#fbeef4}.vi_du .tag{color:#b23a72}.bg{text-align:center;font-weight:700;text-decoration:underline;margin:8px 0 4px}
 .tx{margin:4px 0 8px}.d{margin:3px 0}section,.k{overflow-x:auto}ol{margin:2px 0 0 0;padding-left:22px}li{margin:3px 0}math{font-size:1.08em}
 .dau{background:#fff8dc;border:1px solid #ecd98a;border-radius:10px;padding:10px 14px;font-size:14px}
-</style></head><body><h1>Khối 8 học kì II — chủ đề Phân thức đại số <code>${CHU_DE}</code></h1>
-<div class="dau"><b>BẢN XEM TRƯỚC của tệp nháp</b> (đã ghi DB hay chưa: xem <code>kho-rules/dai/ban-do-moi-k8-ghi-chu.md</code> mục I; sau khi ghi thì DB là nguồn đúng). Lý thuyết ${dem('ly_thuyet', 'NNB')} nhóm + ${dem('ly_thuyet', 'NDB')} dạng, ví dụ ${dem('vi_du', 'NDB')} dạng × 2. Lý thuyết viết theo SGK Toán 8 Kết nối tri thức tập 2, chương VI (bài 21–24); ví dụ lấy từ đề thi / đề cương thật đã soát ĐẠT + kiểm mù (mã đề ghi ở dòng "Nguồn đề"). Khung màu dựng bằng đúng parser thẻ của app. Tệp nháp: <code>kho-rules/dai/lo/toanmath/k8-hk2-lt/${TEP}</code>.</div>
+</style></head><body><h1>Khối 8 học kì II — chủ đề ${TEN_CHU_DE} <code>${CHU_DE}</code></h1>
+<div class="dau"><b>BẢN XEM TRƯỚC của tệp nháp</b> (đã ghi DB hay chưa: xem <code>kho-rules/dai/ban-do-moi-k8-ghi-chu.md</code> mục I; sau khi ghi thì DB là nguồn đúng). Lý thuyết ${dem('ly_thuyet', 'NNB')} nhóm + ${dem('ly_thuyet', 'NDB')} dạng, ví dụ ${dem('vi_du', 'NDB')} dạng × 2. Lý thuyết viết theo SGK Toán 8 Kết nối tri thức tập 2, ${{ NCD00280: 'chương VI (bài 21–24)', NCD00281: 'chương VII (bài 25–29)' }[CHU_DE]}; ví dụ lấy từ đề thi / đề cương thật đã soát ĐẠT + kiểm mù (mã đề ghi ở dòng "Nguồn đề"). Khung màu dựng bằng đúng parser thẻ của app. Tệp nháp: <code>kho-rules/dai/lo/toanmath/k8-hk2-lt/${TEP}</code>.</div>
 ${h}</body></html>`
   const ra = path.join(HERE, TEP.replace(/\.txt$/, '.html')); fs.writeFileSync(ra, out); console.log('✔ ' + ra); process.exit(0)
 }
