@@ -161,6 +161,13 @@ export async function getDangChonDuoi(mon: string, khoi: string): Promise<{ ban_
   if (error) throw error
   return data as { ban_do: 'cu' | 'moi'; dangs: DangChonDuoi[] }
 }
+// Số câu IN ĐƯỢC trên giấy theo từng "dạng" của các nhánh học-trên-giấy (Hình · Học, mô hình) trong một khối — đếm ở DB
+// (fn_duoi_so_cau_giay, mig 202612011523), cùng điều kiện với lúc TA in phiếu ở ca đuổi. Dạng không có khoá = 0 câu in được.
+export async function getSoCauGiayDuoi(mon: string, khoi: string, nhanh: string[]): Promise<Record<string, number>> {
+  const { data, error } = await supabase.rpc('fn_duoi_so_cau_giay', { p_mon: mon, p_khoi: khoi, p_nhanh: nhanh })
+  if (error) throw error
+  return (data ?? {}) as Record<string, number>
+}
 
 // Đợt CHỜ team học thuật chốt/duyệt dạng — derive cho "Việc của tôi" + gate màn. Lọc CHƯA duyệt +
 // môn thuộc quyền học thuật của người xem (mons = hocThuatMons). KHÔNG bảng tasks (đúng luật derive).

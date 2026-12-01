@@ -8,7 +8,7 @@
 // 01/12 chiều (Thùy "thêm cả mô hình"): thêm thẻ HÌNH · LUYỆN — mô hình gốc `MH.nnn` (nhánh DB 'hinh_mo_hinh', spec-bo-tro §7.5a), cũng
 // học + chấm trên giấy. Danh sách thẻ ngoài bản đồ mới lấy từ registry `banDoGiayNgoaiBdm` (không gõ tên nhánh ở màn).
 import { useEffect, useMemo, useState } from 'react'
-import type { DangChonDuoi } from '../../lib/botro_duoi'
+import { getSoCauGiayDuoi, type DangChonDuoi } from '../../lib/botro_duoi'
 import type { MapRow } from '../../lib/kho/api'
 import { banDoGiayNgoaiBdm, NHANH_BDM } from '../../lib/tailieu'
 
@@ -40,6 +40,16 @@ export default function DangPickerBdm({ khoi, mon, dangs, selected, tenCu, onClo
     })
     return () => { alive = false }
   }, [khoi, nhanhThem])
+  // Số câu / bài IN ĐƯỢC của từng mục ở các thẻ giấy (Thùy 01/12 "Có, thêm đi") — MỘT lượt gọi cho mọi thẻ, đếm ở DB cùng điều kiện
+  // lúc TA in phiếu. null = chưa có số (đang tải / lỗi) ⇒ không hiện nhãn, KHÔNG coi là 0.
+  const [soIn, setSoIn] = useState<Record<string, number> | null>(null)
+  useEffect(() => {
+    let alive = true
+    setSoIn(null)
+    if (nhanhThem.length === 0) return
+    getSoCauGiayDuoi(mon, khoi, nhanhThem.map((n) => n.ma)).then((d) => { if (alive) setSoIn(d) }).catch(() => {})
+    return () => { alive = false }
+  }, [khoi, mon, nhanhThem])
   const bdTab = nhanhThem.find((n) => n.ma === tab)   // thẻ ngoài bản đồ mới đang mở (undefined = đang ở Bản đồ mới)
   // Thẻ nào tải lỗi thì CHƯA biết mã nào thuộc nó ⇒ không dám gọi mã lạ là "dạng bản đồ cũ" (tránh người chọn bỏ nhầm).
   const coLoiThem = Object.keys(loiThem).length > 0
@@ -112,7 +122,7 @@ export default function DangPickerBdm({ khoi, mon, dangs, selected, tenCu, onClo
           )}
           {bdTab ? (
             <>
-              <p className="mb-3 rounded-lg bg-sky-50 px-3 py-2 text-[12px] text-sky-800">📄 {bdTab.ten}: em <b>học và chấm trên giấy</b> với TA trong ca đuổi ({bdTab.ghiChu}) — không có lộ trình tự học trên app.</p>
+              <p className="mb-3 rounded-lg bg-sky-50 px-3 py-2 text-[12px] text-sky-800">📄 {bdTab.ten}: em <b>học và chấm trên giấy</b> với TA trong ca đuổi ({bdTab.ghiChu}) — không có lộ trình tự học trên app. Số bên phải = số {bdTab.donViKho} in được; <b>chưa in được</b> thì TA chưa in được phiếu cho {bdTab.donVi} đó.</p>
               {loiThem[tab] ? <p className="text-sm text-rose-600">Không tải được bản đồ: {loiThem[tab]}</p>
                 : them === null ? <p className="text-sm text-slate-400">Đang tải…</p>
                 : (them[tab] ?? []).length === 0 ? <p className="text-sm text-slate-400">Khối này chưa có {bdTab.donVi} ở bản đồ {bdTab.ten}.</p>
@@ -126,6 +136,9 @@ export default function DangPickerBdm({ khoi, mon, dangs, selected, tenCu, onClo
                           <input type="checkbox" checked={sel.has(b.leafMa)} onChange={() => toggle(b.leafMa)} className="mt-0.5" />
                           <span className="min-w-0 flex-1 text-[13px] text-slate-700">{b.leafTen}</span>
                           {bdTab.hienMa && <span className="shrink-0 font-mono text-[10px] text-slate-400">{b.leafMa}</span>}
+                          {soIn && ((soIn[b.leafMa] ?? 0) > 0
+                            ? <span className="shrink-0 rounded bg-slate-100 px-1.5 text-[10px] font-medium text-slate-500" title={`${soIn[b.leafMa]} ${bdTab.donViKho} in được phiếu`}>{soIn[b.leafMa]} {bdTab.donViKho}</span>
+                            : <span className="shrink-0 rounded bg-amber-100 px-1.5 text-[10px] font-semibold text-amber-700" title={`Kho chưa có ${bdTab.donViKho} nào in được — TA chưa in được phiếu`}>chưa in được</span>)}
                           {b.mucDo != null && <span className={`shrink-0 rounded px-1.5 text-[10px] font-bold text-white ${MAU_MUC[b.mucDo - 1] ?? 'bg-slate-400'}`}>{b.mucDo}</span>}
                         </label>
                       ))}

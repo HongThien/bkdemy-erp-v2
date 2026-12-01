@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-621 bảng · 42 view · 0 enum · 522 trigger · 2106 function
+621 bảng · 42 view · 0 enum · 522 trigger · 2107 function
 
 ## _app_secrets
 
@@ -13190,6 +13190,7 @@ WITH luot AS (
 - `fn_duoi_dang_trang_thai(p_buoi uuid)` → jsonb
 - `fn_duoi_giay_sinh(p_buoi uuid, p_hoc_sinh uuid, p_mon text, p_ma_dang text, p_loai text, p_so_cau integer DEFAULT 5)` → jsonb
 - `fn_duoi_mo_dang(p_hoc_sinh uuid, p_mon text, p_ma_dang text)` → jsonb
+- `fn_duoi_so_cau_giay(p_mon text, p_khoi text, p_nhanh text[])` → jsonb
 - `fn_duoi_tien_trinh(p_hoc_sinh uuid DEFAULT NULL::uuid)` → jsonb
 - `fn_et_ds_hs_cua_buoi(p_lop uuid, p_ngay date)` → TABLE(id uuid, ho_ten text, ma_hs text, diem_danh text)
 - `fn_et_online_dong_bo(p_buoi uuid)` → jsonb

@@ -104,14 +104,14 @@ export const NHANH_MO_HINH = { ma: 'hinh_mo_hinh', ten: 'Hình · Luyện', banD
 export const laMaMoHinh = (ma: string | null | undefined): boolean => !!ma && ma.startsWith('MH.')
 // Bản đồ NGOÀI bản đồ mới chọn được làm MỤC TIÊU HỌC TRÊN GIẤY (đuổi — Thùy 01/12): Hình · Học (bài học) + mô hình Hình–Luyện.
 // Khác `nhanhNgoaiBdm` (bộ chọn dạng/câu cho tài liệu — mô hình ở đó đi đường nhặt BÀI riêng): đây là danh sách "dạng" để đặt mục tiêu.
-export type BanDoGiay = { ma: string; ten: string; donVi: string; hienMa: boolean; ghiChu: string; listMap: (khoi: string) => Promise<MapRow[]> }
+export type BanDoGiay = { ma: string; ten: string; donVi: string; donViKho: string; hienMa: boolean; ghiChu: string; listMap: (khoi: string) => Promise<MapRow[]> }
 export function banDoGiayNgoaiBdm(mon: string | null | undefined): BanDoGiay[] {
   const out: BanDoGiay[] = nhanhNgoaiBdm(mon).map((n) => ({
-    ma: n.ma ?? '', ten: n.ten, donVi: 'bài', hienMa: false, ghiChu: 'TA in phiếu từ kho', listMap: khoCuaMon(mon ?? '', n.ma).listMap,
+    ma: n.ma ?? '', ten: n.ten, donVi: 'bài', donViKho: 'câu', hienMa: false, ghiChu: 'TA in phiếu từ kho câu của bài', listMap: khoCuaMon(mon ?? '', n.ma).listMap,
   }))
   if (coKhoHinh(mon)) out.push({
-    ma: NHANH_MO_HINH.ma, ten: NHANH_MO_HINH.ten, donVi: 'mô hình', hienMa: true,
-    ghiChu: 'phiếu in lấy bài kho của mô hình; mô hình chưa có bài đủ lời giải thì chưa in được phiếu', listMap: listMoHinhLuyenMap,
+    ma: NHANH_MO_HINH.ma, ten: NHANH_MO_HINH.ten, donVi: 'mô hình', donViKho: 'bài', hienMa: true,
+    ghiChu: 'phiếu in lấy bài kho đủ lời giải của mô hình', listMap: listMoHinhLuyenMap,
   })
   return out
 }
