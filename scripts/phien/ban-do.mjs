@@ -5,11 +5,14 @@
 // `node scripts/phien/ban-do.mjs …`. Script này KHÔNG nhận mã phiên từ tham số — chỉ từ PHIEN_ID —
 // nên Claude không trỏ được sang phiên/khối khác. Mọi lệnh đi qua RPC fn_phien_bd_* (chỉ service_role):
 // DB tự kiểm phiên đang mở, đóng vai người mở phiên, kiểm lại quyền trưởng khối, nút thuộc đúng khối.
-// ⛔ PHIẾU (23/11, Thùy): bản đồ KHOÁ — thêm / sửa / xoá / chuyển / sắp xếp nút (Đại · HGT · KHTN · Lý · Hoá · Hình–Học · Hình–Luyện), lý thuyết · ví dụ,
-//   ảnh lý thuyết / ví dụ / cây Hình–Luyện KHÔNG ghi thẳng được nữa (DB báo "Bản đồ kiến thức đang khoá"). Cách làm: bàn xong với trưởng khối ⇒ soạn PHIẾU
-//   (danh sách lệnh đúng tham số các lệnh bên dưới + câu mô tả cho Thùy đọc) ⇒ trưởng khối gật ⇒ gui_phieu. Gửi = máy CHẠY THỬ ngay, lỗi thì không nhận.
-//   Thùy duyệt ⇒ máy chạy ĐÚNG các lệnh đó trong một giao dịch (một lệnh lỗi ⇒ không lệnh nào ghi). Kết quả về phiên bằng tin hệ thống.
-//   KHO (them_cau · phan_dang · duyet_cau · sua_cau · kho_rac · gan_anh câu kho · gan_anh_khac cau_lop/hinh_bai) vẫn làm thẳng như cũ.
+// GHI BẢN ĐỒ (Thùy mở lại 27/11 — "tạm thời chưa cần duyệt"): thêm / sửa / xoá / chuyển / sắp xếp nút (Đại · HGT · KHTN · Lý · Hoá · Hình–Học · Hình–Luyện),
+//   lý thuyết · ví dụ, ảnh lý thuyết / ví dụ, cây Hình–Luyện ⇒ trưởng khối chốt trong chat là chạy THẲNG các lệnh ghi bên dưới (them_* · sua · chuyen_* · sap_xep ·
+//   xoa_* · ghi_noi_dung · hh_bai · hinh · gan_anh_khac). KHÔNG cần phiếu, không chờ Thùy duyệt. Khoá 23/11 ("mọi thay đổi bản đồ phải gửi phiếu") ĐÃ GỠ.
+//   DB báo "đang bị tạm chặn" / "đang khoá" ⇒ tài khoản mở phiên bị Thùy chặn riêng: nói lại nguyên văn rồi dừng. KHO (them_cau · phan_dang · duyet_cau ·
+//   sua_cau · kho_rac · gan_anh câu kho · gan_anh_khac cau_lop/hinh_bai) làm thẳng như cũ.
+// PHIẾU — TUỲ CHỌN, chỉ khi chính trưởng khối muốn Thùy xem trước một thay đổi lớn: soạn PHIẾU (danh sách lệnh đúng tham số các lệnh bên dưới + câu mô tả
+//   cho Thùy đọc) ⇒ trưởng khối gật ⇒ gui_phieu. Gửi = máy CHẠY THỬ ngay, lỗi thì không nhận. Thùy duyệt ⇒ máy chạy ĐÚNG các lệnh đó trong một giao dịch
+//   (một lệnh lỗi ⇒ không lệnh nào ghi). Kết quả về phiên bằng tin hệ thống.
 //   gui_phieu <<'HET'  {"tieu_de":"…","ly_do":"vì sao sửa (trưởng khối nói gì)","lenh":[
 //       {"ham":"bd_ghi","viec":"them_nhom","ts":{"chu_de_id":"NCD…","chuyen_de_id":"NCH…","ten":"…","mo_ta":"…"},"mo_ta":"Thêm nhóm '…' vào chuyên đề 2.3"},
 //       {"ham":"bd_ghi","viec":"them_dang_bai","ts":{"nhom_id":"$1.nhom_id","ten":"…"},"mo_ta":"Thêm dạng '…' vào nhóm vừa tạo"},
@@ -23,7 +26,7 @@
 //   tai_anh '{"file":"<png>"}'          upload ảnh đã vẽ / cắt ⇒ in URL để đặt vào lệnh anh_gan của phiếu
 //   phieu                                các phiếu của phiên (số · trạng thái · lý do trả lại / lỗi)
 //   huy_phieu '{"id":12}'                huỷ phiếu đang chờ duyệt (khi trưởng khối đổi ý) rồi gửi phiếu mới
-//   Thùy TRẢ LẠI ⇒ đọc lý do trong tin hệ thống, sửa theo, gửi phiếu MỚI. Phiên của Thùy (admin) không cần phiếu.
+//   Thùy TRẢ LẠI ⇒ đọc lý do trong tin hệ thống, sửa theo, gửi phiếu MỚI.
 // HÌNH (07/11) — phiên Toán:
 //   hh_xem                                                        bài học Hình–Học của khối (mã · tên · chủ đề · số câu · độ dài lý thuyết/ví dụ)
 //   hh_bai '{"viec":"them","ten_bai":"…","chu_de_id":"NCD…"}' · '{"viec":"sua","ma_bai":"HH…","mo_ta":"…","vi_du":"…","ly_thuyet":"…"}' · '{"viec":"xoa","ma_bai":"HH…"}'
@@ -79,6 +82,9 @@
 //   node scripts/phien/ban-do.mjs kho-tong                                    số câu từng hàng của khối (trong · de_xuat · thieu · mau)
 //   node scripts/phien/ban-do.mjs kho-cau '{"hang":"trong|de_xuat|thieu|mau","limit":20,"offset":0}'   một trang câu (đề · đáp án · dạng cũ · đề xuất)
 //   node scripts/phien/ban-do.mjs kho-dang '{"dang_bai_id":"...","limit":30}'  câu đang nằm trong một dạng (rà lại sau khi sửa mô tả)
+//     Câu CÓ HÌNH (01/12): kho-cau / kho-dang tự tải ảnh đề + ảnh đáp án về thư mục tạm của phiên, in dòng "🖼 … <đường dẫn>" ⇒ Read để XEM hình rồi mới phân / duyệt.
+//   node scripts/phien/ban-do.mjs anh_xem '{"url":"<địa chỉ ảnh trên kho>"}'   xem ảnh bất kỳ đã nằm trên kho (câu Hình–Học, bài / mô hình Hình–Luyện, file kèm lý thuyết…;
+//                                                                              url lấy từ kết quả hinh · hh_xem · doc; nhiều ảnh: {"url":["…","…"]}) ⇒ in đường dẫn, Read để xem
 //   node scripts/phien/ban-do.mjs phan_dang <<'HET'                            phân một lô ≤ 50 câu:
 //   [{"ma_cau":"...","ket_qua":"cao","dang_bai_id":"NDB..."},
 //    {"ma_cau":"...","ket_qua":"vua","dang_bai_id":"NDB...","ly_do":"phân vân với NDB... vì ..."},
@@ -94,7 +100,7 @@
 //     nhanh dai | hgt · loai_cau trac_nghiem | tra_loi_ngan | tu_luan | dung_sai (Đ/S không kèm phan). Câu trùng kho ⇒ KHÔNG thêm, trả mã cũ.
 //     Câu vào dạng chờ của khối, chưa duyệt. `phan` (tuỳ chọn) = xếp luôn, cùng luật phan_dang.
 // ============================================================================
-import { readFileSync } from 'node:fs'
+import { readFileSync, mkdirSync, existsSync, writeFileSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createClient } from '@supabase/supabase-js'
@@ -156,7 +162,41 @@ function inNoiDung(d) {
   return L.join('\n')
 }
 
-// Một câu cho Claude đọc khi phân dạng. Câu có HÌNH: Claude không xem được ảnh ⇒ ghi rõ để tự hạ mức chắc.
+// ẢNH ĐÃ NẰM TRÊN KHO (01/12 — trưởng khối báo "Claude chưa đọc được hình"): tải về thư mục tạm của phiên để Claude Read.
+// Trước 01/12 kho-cau / kho-dang chỉ in "ĐỀ CÓ HÌNH (bạn không xem được)" ⇒ mọi câu có hình bị đẩy về trưởng khối duyệt tay (Toán 10: ~7.700 câu chờ phân).
+// Chỉ tải ảnh trong kho lưu trữ của chính hệ (…/storage/v1/object/public/<bucket>/…) — URL lạ không tải. Tên tệp bám tên ảnh trên kho ⇒ ảnh bị thay thì tải bản mới.
+async function taiAnhKhoVeTam(url, ten) {
+  const goc = `${SB_URL.replace(/\/+$/, '')}/storage/v1/object/public/`
+  const u = String(url ?? '').trim()
+  if (!u.startsWith(goc)) return { loi: 'ảnh nằm ngoài kho lưu trữ của hệ' }
+  const [bucket, ...phan] = decodeURIComponent(u.slice(goc.length).split(/[?#]/)[0]).split('/')
+  const tep = phan.at(-1) ?? ''
+  if (!bucket || !tep || phan.includes('..')) return { loi: 'đường dẫn ảnh không hợp lệ' }
+  const duoi = (tep.match(/\.(png|jpe?g|webp|gif)$/i)?.[1] ?? '').toLowerCase()
+  if (!duoi) return { loi: 'không phải tệp ảnh png / jpg / webp / gif' }
+  const tam = join(root, 'scripts', 'phien', '.tam', PHIEN, 'kho-anh'); mkdirSync(tam, { recursive: true })
+  const dich = join(tam, `${String(ten).replace(/[^\w.-]/g, '_')}-${tep.replace(/\.[^.]+$/, '').replace(/[^\w]/g, '').slice(0, 8)}.${duoi}`)
+  if (!existsSync(dich)) {
+    const { data, error } = await svc.storage.from(bucket).download(phan.join('/'))
+    if (error || !data) return { loi: error?.message ?? 'tải không được' }
+    writeFileSync(dich, Buffer.from(await data.arrayBuffer()))
+  }
+  return { file: dich }
+}
+// Ảnh đề + ảnh đáp án của một trang câu: gắn đường dẫn tệp vào từng câu (_anh_de_file / _anh_dap_an_file) cho inCau in ra. 6 ảnh một lượt.
+async function taiAnhCuaCau(rows) {
+  const viec = []
+  for (const c of rows) for (const o of ['anh_de', 'anh_dap_an']) {
+    if (typeof c[o] !== 'string' || !c[o].trim()) continue
+    viec.push(async () => {
+      const r = await taiAnhKhoVeTam(c[o], `${c.ma_cau}-${o === 'anh_de' ? 'de' : 'dap_an'}`).catch((e) => ({ loi: e.message }))
+      if (r.file) c[`_${o}_file`] = r.file; else c[`_${o}_loi`] = r.loi
+    })
+  }
+  for (let i = 0; i < viec.length; i += 6) await Promise.all(viec.slice(i, i + 6).map((f) => f()))
+}
+
+// Một câu cho Claude đọc khi phân dạng. Câu có HÌNH: in đường dẫn ảnh đã tải về để Claude Read (taiAnhCuaCau chạy trước); tải hỏng ⇒ ghi rõ để tự hạ mức chắc.
 function inCau(c) {
   const L = [`CÂU ${c.ma_cau}${c.nhanh ? ` [${c.nhanh}]` : ''}${c.loai || c.loai_cau ? ` (${c.loai ?? c.loai_cau})` : ''}${c.nguon_gan ? ` · đang gán: ${c.nguon_gan === 'ai' ? 'AI' : c.nguon_gan}` : ''}`]
   if (c.dang_cu || c.chuyen_de_cu) L.push(`  bản đồ cũ: ${[c.chuyen_de_cu, c.dang_cu].filter(Boolean).join(' › ')}`)
@@ -165,7 +205,10 @@ function inCau(c) {
   if (Array.isArray(c.menh_de) && c.menh_de.length) L.push(`  mệnh đề: ${c.menh_de.map((m) => m.noi_dung ?? '').join(' | ')}`)
   if (c.dap_an) L.push(`  đáp án: ${c.dap_an}`)
   if (c.loi_giai) L.push(`  lời giải: ${String(c.loi_giai).replace(/\s+/g, ' ').slice(0, 600)}`)
-  if (c.anh_de) L.push('  ⚠ ĐỀ CÓ HÌNH (bạn không xem được) — đề phụ thuộc hình thì đừng phân "cao"')
+  if (c._anh_de_file) L.push(`  🖼 ĐỀ CÓ HÌNH: ${c._anh_de_file} — Read ảnh này TRƯỚC khi phân dạng / duyệt câu (đề phụ thuộc hình mà chưa xem ảnh thì đừng phân "cao")`)
+  else if (c.anh_de) L.push(`  ⚠ ĐỀ CÓ HÌNH nhưng chưa tải được ảnh (${c._anh_de_loi ?? 'chưa tải'}) — đề phụ thuộc hình thì đừng phân "cao"`)
+  if (c._anh_dap_an_file) L.push(`  🖼 đáp án / lời giải có hình: ${c._anh_dap_an_file} (Read khi cần soát đáp án)`)
+  else if (c.anh_dap_an) L.push(`  ⚠ đáp án có hình nhưng chưa tải được ảnh (${c._anh_dap_an_loi ?? 'chưa tải'})`)
   if (c.dang_bai_id) L.push(`  dạng hiện tại/đề xuất: ${c.dang_bai_id} ${c.dang_bai ?? ''}${c.nhom ? ` (nhóm ${c.nhom})` : ''}${c.chac ? ` · mức ${c.chac}` : ''}`)
   if (c.ly_do) L.push(`  lý do trước: ${c.ly_do}`)
   return L.join('\n')
@@ -215,7 +258,7 @@ if (!lenh || lenh === 'tro-giup' || lenh === '--help') {
   // In đúng khối "Cách dùng" ở đầu file — một nguồn, không chép hướng dẫn hai nơi.
   const dong = readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n')
   // 12/11: in TỪ dòng HÌNH (đầu khối lệnh) — trước chỉ in từ "Cách dùng" nên lệnh Hình/kho/ảnh/vẽ bị giấu, phiên tưởng chưa có lệnh.
-  const tu = dong.findIndex((l) => l.startsWith('// ⛔ PHIẾU'))   // 23/11: khối PHIẾU đứng đầu
+  const tu = dong.findIndex((l) => l.startsWith('// GHI BẢN ĐỒ'))   // 01/12: khối "ghi thẳng" đứng đầu (23/11–27/11 là khối PHIẾU bắt buộc)
   const den = dong.findIndex((l, i) => i > tu && l.startsWith('// ====='))
   console.log(dong.slice(tu, den).map((l) => l.replace(/^\/\/ ?/, '')).join('\n'))
   process.exit(0)
@@ -303,8 +346,21 @@ if (lenh === 'kho-cau' || lenh === 'kho-dang') {
   if (error) loi(error.message)
   const rows = lenh === 'kho-cau' ? (data.rows ?? []) : (data ?? [])
   const tong = lenh === 'kho-cau' ? data.tong : rows[0]?.tong
+  await taiAnhCuaCau(rows)   // 01/12: câu có hình ⇒ tải ảnh về thư mục tạm của phiên, inCau in đường dẫn để Claude Read
   console.log(lenh === 'kho-cau' ? `Hàng "${ts.hang ?? 'trong'}": ${tong ?? 0} câu — trang này ${rows.length} câu (offset ${ts.offset ?? 0})` : `Dạng ${ts.dang_bai_id}: ${tong ?? 0} câu — trang này ${rows.length}`)
   console.log(rows.map(inCau).join('\n\n') || '(không có câu)')
+  process.exit(0)
+}
+
+// XEM ẢNH BẤT KỲ ĐANG NẰM TRÊN KHO (01/12): ảnh câu Hình–Học, bài / mô hình Hình–Luyện, file kèm lý thuyết / ví dụ… — URL lấy từ kết quả `hinh` · `hh_xem` · `doc`.
+if (lenh === 'anh_xem') {
+  const ds = (Array.isArray(ts.url) ? ts.url : [ts.url]).filter((u) => typeof u === 'string' && u.trim())
+  if (!ds.length) loi('anh_xem cần {"url":"<địa chỉ ảnh trên kho>"} hoặc {"url":["…","…"]} (tối đa 20).')
+  if (ds.length > 20) loi('Mỗi lượt xem tối đa 20 ảnh.')
+  for (const [i, u] of ds.entries()) {
+    const r = await taiAnhKhoVeTam(u, `xem${i + 1}`).catch((e) => ({ loi: e.message }))
+    console.log(r.file ? `Ảnh ${i + 1}: ${r.file} — dùng Read để xem.` : `Ảnh ${i + 1}: KHÔNG tải được (${r.loi}).`)
+  }
   process.exit(0)
 }
 
@@ -502,7 +558,7 @@ if (lenh === 'anh_pdf' || lenh === 'anh_docx' || lenh === 'gan_anh') {
   process.exit(0)
 }
 
-// 23/11 PHIẾU sửa bản đồ (Thùy duyệt rồi máy mới chạy) — xem đầu file.
+// 23/11 PHIẾU sửa bản đồ (Thùy duyệt rồi máy mới chạy) — từ 27/11 là TUỲ CHỌN, xem đầu file.
 if (lenh === 'tai_anh') {
   if (!ts.file) loi('Cần "file".')
   console.log(`URL: ${await taiAnh(ts.file)}`)

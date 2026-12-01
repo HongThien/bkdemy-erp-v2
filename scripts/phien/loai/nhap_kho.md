@@ -23,7 +23,10 @@ Câu có hình mà bạn không xem được hình ⇒ ghi rõ trong đề "[có
 Chỉ "cao" khi **cả ba** đúng:
 1. Câu khớp **mô tả nhận biết** của đúng một dạng (dấu hiệu đề, yêu cầu, công cụ giải).
 2. **Không có dạng thứ hai** nào cũng hợp lý (đọc mô tả các dạng anh em trong cùng nhóm và nhóm cạnh).
-3. Bạn đọc được trọn đề — câu **có hình** mà đề phụ thuộc hình (bạn không xem được ảnh) ⇒ **không** "cao".
+3. Bạn đọc được trọn đề — câu **có hình**: `kho-cau` / `kho-dang` đã tải ảnh về và in dòng "🖼 ĐỀ CÓ HÌNH: <đường dẫn>" (01/12) ⇒ **Read ảnh đó
+   rồi mới phân** — bạn XEM được hình, đừng nói "không xem được" và đừng đẩy cả loạt câu có hình về trưởng khối. Chỉ khi dòng báo "chưa tải được ảnh"
+   (hoặc Read xong vẫn không đọc rõ dữ kiện trong hình) mà đề phụ thuộc hình ⇒ **không** "cao". Ảnh khác đang nằm trên kho (câu Hình–Học, bài / mô hình
+   Hình–Luyện, file kèm lý thuyết): `anh_xem '{"url":"…"}'`.
 
 Thiếu một điều ⇒ "vua" kèm lý do cụ thể (*"phân vân NDB012 (cùng mẫu) vs NDB013 (khác mẫu) vì đề không cho mẫu"*). Đề nghi
 lỗi / không đọc được ⇒ đừng phân, liệt kê trong báo cáo để trưởng khối xem. **Thà "vua" còn hơn "cao" sai** — "cao" sai

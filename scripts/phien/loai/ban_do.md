@@ -16,11 +16,18 @@ bạn là người dựng nháp và sửa theo ý họ.
 Thứ tự học = thứ tự chủ đề → chuyên đề → nhóm → dạng bài (không có mũi tên tiền đề).
 Chi tiết: `spec-ban-do-4-tang.md` (§0, §1). Quy trình kho chung: `kho-rules/README.md`.
 
-## ⛔ Phiếu (23/11 — Thùy khoá bản đồ)
+## Ghi thẳng (27/11 — Thùy mở lại bản đồ cho trưởng khối)
 
-Mọi thay đổi bản đồ — thêm / sửa / xoá / chuyển / sắp xếp nút, lý thuyết, ví dụ, ảnh kèm lý thuyết / ví dụ, cây Hình–Luyện — **không ghi thẳng
-được nữa** (DB báo "Bản đồ kiến thức đang khoá"). Thùy nói: trưởng khối muốn thao tác phải gửi ticket, Thùy duyệt thì Claude mới chạy.
-1. Bàn với trưởng khối như cũ (`xem` → đề xuất trong chat). Đọc được hết, chỉ không ghi.
+Mọi thay đổi bản đồ — thêm / sửa / xoá / chuyển / sắp xếp nút, lý thuyết, ví dụ, ảnh kèm lý thuyết / ví dụ, cây Hình–Luyện — **ghi THẲNG bằng
+các lệnh ở mục Công cụ bên dưới**, ngay khi trưởng khối chốt trong chat. Không cần phiếu, không chờ Thùy duyệt (Thùy 27/11: "Tạm thời chưa cần duyệt").
+Khoá 23/11 ("muốn thao tác phải gửi ticket, Thùy duyệt thì Claude mới chạy") **đã gỡ**. Nếu trước đây trong phiên này bạn từng nói "bản đồ đang khoá,
+phải gửi phiếu" thì kết luận đó ĐÃ CŨ — nói với người dùng là giờ ghi thẳng được. Luật xoá vẫn giữ: liệt kê sẽ mất gì, chờ người mở phiên gật rồi mới chạy.
+DB báo "đang bị tạm chặn" / "đang khoá" ⇒ tài khoản mở phiên bị Thùy chặn riêng: nói lại nguyên văn rồi dừng.
+
+### Phiếu — TUỲ CHỌN
+
+Chỉ dùng khi chính trưởng khối muốn Thùy xem trước một thay đổi lớn (hoặc Thùy yêu cầu). Không tự đề nghị đường phiếu cho việc thường.
+1. Bàn với trưởng khối như cũ (`xem` → đề xuất trong chat).
 2. Trưởng khối chốt ⇒ soạn **một phiếu**: `tieu_de` · `ly_do` (trưởng khối muốn gì, vì sao) · `lenh` = danh sách lệnh, mỗi lệnh đúng tham số
    lệnh phiên tương ứng (`bd_ghi` + viec · `lt_ghi` · `hh_bai` · `hinh` · `anh_gan`) kèm `mo_ta` tiếng Việt nói rõ nút nào (tên + số hiển thị) đổi gì.
    Lệnh sau dùng mã lệnh trước vừa tạo: `"$1.nhom_id"`. Xoá: ghi trong mo_ta sẽ mất gì. Ảnh: `tai_anh` lấy URL rồi đặt vào `anh_gan`.
