@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup — Kho Test</title>
+<style>
+  :root{--ink:#1d1d1f;--ink2:#515154;--ink3:#86868b;--line:#e5e5ea;--bg:#f5f5f7;--card:#fff;--ac:#4f46e5;--ac-bg:#eef2ff;--teal:#0f766e;
+        --t-bg:#fffbeb;--t-ink:#b45309;--t-line:#fde68a}
+  *{box-sizing:border-box}html,body{margin:0}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);font-size:14px;line-height:1.5}
+  .wrap{max-width:1180px;margin:0 auto;padding:22px 20px 80px}
+  h1{font-size:22px;font-weight:600;margin:0 0 4px}
+  .sub{color:var(--ink2);font-size:13.5px;margin:0 0 16px;max-width:860px}
+  .seg{display:inline-flex;flex-wrap:wrap;gap:2px;background:#e9e9ee;border-radius:11px;padding:3px;margin-bottom:10px}
+  .seg button{border:0;background:transparent;border-radius:9px;padding:7px 14px;font-size:13.5px;font-weight:500;color:var(--ink2);cursor:pointer}
+  .seg button.on{background:#fff;color:var(--ac);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+  .ghi{font-size:12.5px;color:var(--ink2);margin:0 0 12px;max-width:900px}
+  .ghi b{color:var(--ink)}
+  .man{background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+  .dau{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#fff;border-bottom:1px solid var(--line);padding:10px 16px}
+  .dau b.t{font-size:14.5px}
+  .dau .ten{flex:1;min-width:140px;color:var(--ink2);font-size:13px}
+  .loc{display:inline-flex;gap:2px;background:#f0f0f3;border-radius:8px;padding:2px}
+  .loc span{padding:3px 10px;border-radius:6px;font-size:12px;color:var(--ink2);cursor:pointer;white-space:nowrap}
+  .loc span.on{background:#fff;color:var(--ac);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+  .loc span.kt.on{color:var(--t-ink)}
+  .than{padding:14px 16px;display:flex;flex-direction:column;gap:10px;min-height:240px}
+  .the{background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 1px 3px rgba(0,0,0,.06);border-left:4px solid transparent}
+  .the.test{border-left-color:#f59e0b}
+  .the.sao{margin-left:26px;border:1px dashed #d1d1d6;border-left:1px dashed #d1d1d6;box-shadow:none}
+  .the .h{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-bottom:6px}
+  .ma{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--ink3)}
+  .chip{display:inline-flex;align-items:center;gap:4px;border-radius:6px;padding:1px 7px;font-size:11px;font-weight:600;white-space:nowrap}
+  .c-xam{background:#f1f1f4;color:#515154}.c-luc{background:#ecfdf5;color:#047857}.c-vang{background:#fffbeb;color:#b45309}.c-do{background:#fef2f2;color:#b91c1c}
+  /* Dấu Kho Test = pill MỀM (trạng thái), không phải nhãn lọc đậm màu */
+  .kt{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:1px 10px;font-size:11.5px;font-weight:600;background:var(--t-bg);color:var(--t-ink);border:1px solid var(--t-line);white-space:nowrap}
+  .kt small{font-weight:400;color:#92400e;opacity:.85}
+  .ph{margin-left:auto;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+  .nut{border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 9px;font-size:12px;font-weight:500;color:var(--ink2);cursor:pointer;white-space:nowrap}
+  .nut:hover{border-color:#a5b4fc;color:var(--ac)}
+  .nut.vao{border-color:var(--t-line);color:var(--t-ink);background:#fff}
+  .nut.vao:hover{background:var(--t-bg)}
+  .nut.ra{border-color:var(--t-line);background:var(--t-bg);color:var(--t-ink);font-weight:600}
+  .nut.tat{opacity:.45;cursor:not-allowed}
+  .nut.chinh{background:var(--ac);border-color:var(--ac);color:#fff}
+  .nd{font-size:13.5px}
+  .m{font-style:italic;font-family:"Cambria Math",Cambria,Georgia,serif}
+  .phu{font-size:12px;color:var(--ink3);margin-top:5px}
+  .co{display:inline-flex;align-items:center;gap:5px;border-radius:7px;padding:1px 8px;font-size:11.5px;background:#fff7ed;color:#c2410c;border:1px solid #fed7aa}
+  .loidan{background:var(--teal);color:#fff;border-radius:9px;padding:6px 11px;font-size:13.5px;margin-bottom:6px}
+  .y{border:1px solid var(--line);border-radius:9px;padding:5px 10px;font-size:13.5px;margin-bottom:5px;background:#fafafa}
+  .y b{color:#6d28d9;margin-right:6px}
+  .tabs3{display:flex;gap:18px;background:#fff;border-bottom:1px solid var(--line);padding:0 16px}
+  .tabs3 > span{padding:9px 0;font-size:13.5px;color:var(--ink2);border-bottom:2px solid transparent}
+  .tabs3 > span.on{color:var(--ac);font-weight:600;border-bottom-color:var(--ac)}
+  /* bản đồ */
+  .so{display:flex;flex-wrap:wrap;gap:12px;padding:14px 16px 0}
+  .so .o{background:#fff;border-radius:14px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,.06);min-width:150px}
+  .so .o .n{font-size:22px;font-weight:600}.so .o .l{font-size:12px;color:var(--ink3)}
+  .luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;padding:14px 16px}
+  .dang{background:#fff;border-radius:14px;padding:11px 14px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  .dang .ten{font-size:13.5px;font-weight:600;margin-bottom:6px}
+  .dang .duoi{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink2)}
+  .cham{display:inline-flex;gap:3px;margin-left:auto}
+  .cham i{width:8px;height:8px;border-radius:50%;background:#e5e5ea;display:inline-block}
+  .cham i.x{background:#34d399}.cham i.l{background:#14b8a6}.cham i.k{background:#f59e0b}
+  .chuthich{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--ink2);padding:0 16px 14px}
+  .chuthich i{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:5px}
+  /* ET */
+  .tong{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#fff;border-bottom:1px solid var(--line);padding:9px 16px;font-size:13px}
+  .hang{background:#fff;border-radius:12px;padding:9px 14px;box-shadow:0 1px 3px rgba(0,0,0,.06);display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:start}
+  .hang .stt{font-weight:600;color:var(--ink3)}
+  .hang .db{font-size:12px;color:#6d28d9;margin-bottom:2px}
+  .nhomchon{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--ink3);margin:4px 0 0}
+  .tick{width:18px;height:18px;border-radius:5px;border:1.5px solid #c7c7cc;display:inline-block;flex:0 0 auto}
+  .luat{margin-top:22px;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 1px 3px rgba(0,0,0,.06);font-size:13px;color:var(--ink2)}
+  .luat h3{font-size:14px;margin:0 0 6px;color:var(--ink)}
+  .luat li{margin-bottom:3px}
+  [hidden]{display:none!important}
+  @media(max-width:640px){.ph{margin-left:0;flex-basis:100%}.the.sao{margin-left:12px}.hang{grid-template-columns:26px 1fr}.hang .ph{grid-column:2}}
+</style>
+<body><div class="wrap">
+  <h1>Kho Test — mockup</h1>
+  <p class="sub">Kho thứ ba bên cạnh Kho trên lớp và Kho bài tập. Câu vào Kho Test bằng hai đường: <b>người chọn</b> (trưởng khối trở lên bấm ☆) hoặc <b>tự rơi</b> vì đã nằm trong một bài test. Bấm thử các nút ☆ / ★ và bộ lọc — số đếm đổi theo.</p>
+
+  <div class="seg" id="seg">
+    <button class="on" data-t="dai">① Kho câu · Đại</button>
+    <button data-t="hh">② Kho bài tập · Hình–Học</button>
+    <button data-t="hl">③ Kho bài · Hình–Luyện</button>
+    <button data-t="bd">④ Bản đồ</button>
+    <button data-t="et">⑤ Soạn ET / MT</button>
+    <button data-t="chon">⑥ Hộp ✎ Chọn</button>
+  </div>
+
+  <!-- ① ĐẠI -->
+  <section data-p="dai">
+    <p class="ghi">Popup 📚 Kho câu sẵn có của một dạng bài. <b>Thêm:</b> ô lọc "★ Kho Test", dấu Kho Test trên thẻ, nút ☆ Cho vào / ★ Bỏ ra. Bản sao đi theo câu gốc, không có nút riêng.</p>
+    <div class="man">
+      <div class="dau">
+        <b class="t">📚 Kho câu</b>
+        <span class="ten">Toán 7 › Tỉ lệ thức › <b>Tìm x sử dụng tính chất tỉ lệ thức</b> <span class="ma">NDB03725</span></span>
+        <span class="loc" data-loc>
+          <span class="on" data-f="tat">Tất cả · 5</span><span data-f="cd">Chưa duyệt · 1</span><span data-f="kc">Kho chuẩn · 4</span><span class="kt" data-f="kt">★ Kho Test · <i data-dem style="font-style:normal">2</i></span>
+        </span>
+      </div>
+      <div class="than">
+        <div class="the test" data-kt="1" data-kc="1">
+          <div class="h"><span class="ma">T1…0412</span><span class="chip c-xam">Trả lời ngắn</span><span class="chip c-luc">kho chuẩn</span>
+            <span class="kt">★ Kho Test <small>· Thùy chọn 01/12</small></span>
+            <span class="ph"><button class="nut ra" data-sao>★ Bỏ ra</button><button class="nut">✎ Sửa</button><button class="nut">↪ Chuyển dạng</button></span></div>
+          <div class="nd">Tìm <span class="m">x</span> biết <span class="m">x</span> : 6 = 7 : 3.</div>
+          <div class="phu">Đã dùng 2 lần (1 ET · 1 BTVN trước khi vào Kho Test) · 2 bản sao đi theo</div>
+        </div>
+        <div class="the sao" data-kt="1" data-kc="1" data-theo>
+          <div class="h"><span class="ma">T1…0412-b1</span><span class="chip c-xam">bản sao</span><span class="chip c-luc">kho chuẩn</span><span class="kt">★ theo câu gốc</span></div>
+          <div class="nd">Tìm <span class="m">x</span> biết <span class="m">x</span> : 4 = 9 : 2.</div>
+          <div class="phu">Dành cho mã đề 2 / 3</div>
+        </div>
+        <div class="the test" data-kt="1" data-kc="1">
+          <div class="h"><span class="ma">T1…0388</span><span class="chip c-xam">Trắc nghiệm</span><span class="chip c-luc">kho chuẩn</span>
+            <span class="kt">★ Kho Test <small>· từ bài test: ET 7A1 · 12/11</small></span>
+            <span class="ph"><button class="nut ra" data-sao>★ Bỏ ra</button><button class="nut">✎ Sửa</button><button class="nut">↪ Chuyển dạng</button></span></div>
+          <div class="nd">Cho <span class="m">x</span>/5 = 12/20. Giá trị của <span class="m">x</span> là: &nbsp; A. 2 &nbsp; B. 3 &nbsp; C. 4 &nbsp; D. 6</div>
+          <div class="phu">Tự rơi vào Kho Test vì đã nằm trong một bài test · đã dùng 1 lần</div>
+        </div>
+        <div class="the" data-kt="0" data-kc="1">
+          <div class="h"><span class="ma">T1…0431</span><span class="chip c-xam">Tự luận</span><span class="chip c-luc">kho chuẩn</span>
+            <span class="co">⚠ đã chép lên Kho trên lớp (LOP000812)</span>
+            <span class="ph"><button class="nut vao" data-sao>☆ Cho vào Kho Test</button><button class="nut">✎ Sửa</button><button class="nut">↪ Chuyển dạng</button></span></div>
+          <div class="nd">Tìm <span class="m">x</span> biết (<span class="m">x</span> − 1) : 3 = 8 : 6.</div>
+          <div class="phu">Đã dùng 4 lần (BTVN, giáo trình) — học sinh nhiều lớp đã gặp câu này</div>
+        </div>
+        <div class="the" data-kt="0" data-kc="0">
+          <div class="h"><span class="ma">T1…0440</span><span class="chip c-xam">Tự luận</span><span class="chip c-vang">chưa duyệt</span>
+            <span class="ph"><button class="nut vao tat" title="Chỉ câu đã vào kho chuẩn mới cho vào Kho Test được">☆ Cho vào Kho Test</button><button class="nut">✓ Duyệt</button><button class="nut">✎ Sửa</button></span></div>
+          <div class="nd">Tìm <span class="m">x</span>, <span class="m">y</span> biết <span class="m">x</span>/2 = <span class="m">y</span>/5 và <span class="m">x</span> + <span class="m">y</span> = 21.</div>
+          <div class="phu">Chưa vào kho chuẩn ⇒ chưa cho vào Kho Test được</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ② HÌNH–HỌC -->
+  <section data-p="hh" hidden>
+    <p class="ghi">Popup 📚 Kho bài tập của một bài học Hình. Đơn vị là <b>bài</b>: bài nhiều ý có một nút cho cả bài (không tách ý a, b, c). Thanh nhãn lọc đã có giữ nguyên.</p>
+    <div class="man">
+      <div class="dau">
+        <b class="t">📚 Kho bài tập</b>
+        <span class="ten">Toán 7 · Hình–Học › <b>Tam giác bằng nhau — trường hợp c.g.c</b> <span class="ma">HH00025</span></span>
+        <span class="loc" data-loc><span class="on" data-f="tat">Tất cả · 2</span><span data-f="kc">Kho chuẩn · 2</span><span class="kt" data-f="kt">★ Kho Test · <i data-dem style="font-style:normal">1</i></span></span>
+      </div>
+      <div class="than">
+        <div class="the test" data-kt="1" data-kc="1">
+          <div class="h"><span class="ma">HHB000441</span><span class="chip c-xam">bài 3 ý</span><span class="chip c-luc">kho chuẩn</span>
+            <span class="kt">★ Kho Test <small>· cô Hương (trưởng khối 7) chọn 02/12</small></span>
+            <span class="ph"><button class="nut ra" data-sao>★ Bỏ ra</button><button class="nut">✎ Sửa</button></span></div>
+          <div class="loidan">Cho tam giác <span class="m">ABC</span> vuông tại <span class="m">A</span>. Trên cạnh <span class="m">BC</span> lấy điểm <span class="m">E</span> sao cho <span class="m">BE = BA</span>. Tia phân giác góc <span class="m">B</span> cắt <span class="m">AC</span> tại <span class="m">D</span>.</div>
+          <div class="y"><b>a)</b>Chứng minh △<span class="m">ABD</span> = △<span class="m">EBD</span>.</div>
+          <div class="y"><b>b)</b>Chứng minh <span class="m">DE</span> ⊥ <span class="m">BC</span>.</div>
+          <div class="y"><b>c)</b>Chứng minh <span class="m">BD</span> là đường trung trực của <span class="m">AE</span>.</div>
+        </div>
+        <div class="the" data-kt="0" data-kc="1">
+          <div class="h"><span class="ma">HHB000442</span><span class="chip c-xam">bài 2 ý</span><span class="chip c-luc">kho chuẩn</span>
+            <span class="ph"><button class="nut vao" data-sao>☆ Cho vào Kho Test</button><button class="nut">✎ Sửa</button></span></div>
+          <div class="loidan">Cho tam giác <span class="m">ABC</span>, tia <span class="m">Ax</span> đi qua trung điểm <span class="m">M</span> của cạnh <span class="m">BC</span>. Kẻ <span class="m">BE</span>, <span class="m">CF</span> vuông góc với <span class="m">Ax</span>.</div>
+          <div class="y"><b>a)</b>Chứng minh <span class="m">BE = CF</span>.</div>
+          <div class="y"><b>b)</b>Chứng minh <span class="m">BF</span> ∥ <span class="m">CE</span>.</div>
+          <div class="phu">Đã dùng 1 lần (giáo trình 7A2)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ HÌNH–LUYỆN -->
+  <section data-p="hl" hidden>
+    <p class="ghi">Màn mô hình Hình–Luyện, tab ③ Kho bài. Nhãn tab thêm số bài Kho Test trong ngoặc.</p>
+    <div class="man">
+      <div class="dau"><b class="t">MH.072</b><span class="ten"><b>Hình chữ nhật trong tam giác vuông — Trung điểm M</b> · Toán 8</span></div>
+      <div class="tabs3"><span>① Chuỗi</span><span>② Nhóm</span><span class="on">③ Kho bài · 14 <span class="kt" style="margin-left:4px">★ <i data-dem style="font-style:normal">1</i></span></span></div>
+      <div class="than" data-loc-than>
+        <div class="the test" data-kt="1" data-kc="1">
+          <div class="h"><span class="ma">HLB00159</span><span class="chip c-xam">3 ý</span><span class="chip c-luc">đã duyệt</span>
+            <span class="kt">★ Kho Test <small>· từ bài test: MT giữa kì 8A1 · 05/11</small></span>
+            <span class="ph"><button class="nut ra" data-sao>★ Bỏ ra</button><button class="nut">↪ Chuyển mô hình</button></span></div>
+          <div class="nd">Cho tam giác <span class="m">ABC</span> vuông tại <span class="m">A</span> (<span class="m">AB &gt; AC</span>). Gọi <span class="m">E</span> là trung điểm của <span class="m">BC</span>; <span class="m">D</span>, <span class="m">F</span> là chân đường vuông góc kẻ từ <span class="m">E</span> đến <span class="m">AB</span>, <span class="m">AC</span>…</div>
+        </div>
+        <div class="the" data-kt="0" data-kc="1">
+          <div class="h"><span class="ma">HLB00103</span><span class="chip c-xam">4 ý</span><span class="chip c-luc">đã duyệt</span>
+            <span class="ph"><button class="nut vao" data-sao>☆ Cho vào Kho Test</button><button class="nut">↪ Chuyển mô hình</button></span></div>
+          <div class="nd">Cho tam giác <span class="m">ABC</span> vuông tại <span class="m">A</span> có <span class="m">AB &lt; AC</span> và đường trung tuyến <span class="m">AM</span>. Từ <span class="m">M</span> kẻ…</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ BẢN ĐỒ -->
+  <section data-p="bd" hidden>
+    <p class="ghi">Màn bản đồ của một khối. <b>Thêm:</b> ô số "Kho Test", chấm thứ 5 trên thẻ dạng, chip ★ số bài, và lọc "Chưa có bài Kho Test" để biết còn phải chọn cho dạng nào.</p>
+    <div class="man">
+      <div class="dau"><b class="t">Bản đồ Toán 7 · Đại số</b><span class="ten"></span>
+        <span class="loc" data-bd><span class="on" data-f="tat">Mọi dạng</span><span class="kt" data-f="thieu">Chưa có bài Kho Test · 2</span></span></div>
+      <div class="so">
+        <div class="o"><div class="n">186</div><div class="l">dạng bài</div></div>
+        <div class="o"><div class="n" style="color:#047857">171</div><div class="l">có lý thuyết</div></div>
+        <div class="o"><div class="n" style="color:#0f766e">64</div><div class="l">có Kho trên lớp</div></div>
+        <div class="o"><div class="n" style="color:#b45309">41 <span style="font-size:13px;color:var(--ink3);font-weight:400">/ 186</span></div><div class="l">có bài Kho Test (9 do người chọn · 32 chỉ có bài tự rơi)</div></div>
+      </div>
+      <div class="luoi">
+        <div class="dang" data-co="1"><div class="ten">Nhận biết tỉ lệ thức cùng cặp</div><div class="duoi">📚 38 <span class="kt">★ 3</span><span class="cham"><i class="x"></i><i class="x"></i><i class="x"></i><i class="l"></i><i class="k"></i></span></div></div>
+        <div class="dang" data-co="0"><div class="ten">Lập tỉ lệ thức từ đẳng thức cho trước</div><div class="duoi">📚 22 <span class="cham"><i class="x"></i><i class="x"></i><i></i><i class="l"></i><i></i></span></div></div>
+        <div class="dang" data-co="1"><div class="ten">Tìm x sử dụng tính chất tỉ lệ thức</div><div class="duoi">📚 51 <span class="kt">★ 2</span><span class="cham"><i class="x"></i><i class="x"></i><i class="x"></i><i></i><i class="k"></i></span></div></div>
+        <div class="dang" data-co="0"><div class="ten">Tỉ lệ thức có biểu thức nhiều biến đối xứng</div><div class="duoi">📚 9 <span class="cham"><i class="x"></i><i></i><i></i><i></i><i></i></span></div></div>
+      </div>
+      <div class="chuthich"><span><i style="background:#34d399"></i>mô tả · lý thuyết · ví dụ</span><span><i style="background:#14b8a6"></i>Kho trên lớp</span><span><i style="background:#f59e0b"></i>Kho Test (chấm mới)</span></div>
+    </div>
+  </section>
+
+  <!-- ⑤ ET -->
+  <section data-p="et" hidden>
+    <p class="ghi">Màn soạn ET (MT giống hệt). ⚡ Sinh và ↻ Đổi lấy bài Kho Test của đúng dạng trước; hết mới lấy Kho bài tập — câu đó mang cờ, và <b>khi lưu sẽ thành câu Kho Test</b> (luật 8).</p>
+    <div class="man">
+      <div class="dau"><b class="t">ET · 7A1 · 03/12/2026</b><span class="ten"></span><button class="nut">⚡ Sinh</button><button class="nut">🎲 Sinh đề 2 &amp; 3</button><button class="nut chinh">💾 Lưu ET</button></div>
+      <div class="tong">4 câu: <span class="kt">★ 3 Kho Test</span><span class="co">1 ngoài Kho Test</span><span style="color:var(--ink3)">·</span><span class="co">⟲ 1 câu lớp này đã thi</span></div>
+      <div class="than">
+        <div class="hang"><span class="stt">1</span><div><div class="db">Nhận biết tỉ lệ thức cùng cặp</div><div class="nd">Các tỉ số nào sau đây lập thành một tỉ lệ thức? …</div><div class="phu"><span class="ma">T1…0301</span> · đề 2, 3: hai bản sao của câu này</div></div>
+          <span class="ph"><span class="kt">★ Kho Test</span><button class="nut">↻ Đổi</button><button class="nut">✎ Chọn</button></span></div>
+        <div class="hang"><span class="stt">2</span><div><div class="db">Tìm x sử dụng tính chất tỉ lệ thức</div><div class="nd">Tìm <span class="m">x</span> biết <span class="m">x</span> : 6 = 7 : 3.</div><div class="phu"><span class="ma">T1…0412</span> · đề 2, 3: hai bản sao</div></div>
+          <span class="ph"><span class="kt">★ Kho Test</span><button class="nut">↻ Đổi</button><button class="nut">✎ Chọn</button></span></div>
+        <div class="hang"><span class="stt">3</span><div><div class="db">Tìm x sử dụng tính chất tỉ lệ thức</div><div class="nd">Cho <span class="m">x</span>/5 = 12/20. Giá trị của <span class="m">x</span> là …</div><div class="phu"><span class="ma">T1…0388</span> · dạng này chỉ có 2 bài Kho Test, cả hai lớp đã thi ⇒ lặp bài thi lâu nhất</div></div>
+          <span class="ph"><span class="kt">★ Kho Test</span><span class="co">⟲ 7A1 đã thi 12/11</span><button class="nut">↻ Đổi</button><button class="nut">✎ Chọn</button></span></div>
+        <div class="hang"><span class="stt">4</span><div><div class="db">Lập tỉ lệ thức từ đẳng thức cho trước</div><div class="nd">Từ đẳng thức 3 · 20 = 4 · 15, hãy lập tất cả các tỉ lệ thức có thể.</div><div class="phu"><span class="ma">T1…0277</span> · dạng này chưa có bài nào trong Kho Test ⇒ lấy từ Kho bài tập</div></div>
+          <span class="ph"><span class="co">ngoài Kho Test → lưu là vào Kho Test</span><button class="nut">↻ Đổi</button><button class="nut">✎ Chọn</button></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ HỘP CHỌN -->
+  <section data-p="chon" hidden>
+    <p class="ghi">Hộp ✎ Chọn của ET / MT (Đại, Hình–Học, Hình–Luyện cùng một cách). Nhóm ★ Kho Test nằm trên; Kho bài tập bên dưới vẫn tick được. Ở giáo trình / BTVN thì ngược lại: câu Kho Test không được gợi ý, chọn tay vẫn thấy kèm dấu ★.</p>
+    <div class="man">
+      <div class="dau"><b class="t">✎ Chọn câu</b><span class="ten">Tìm x sử dụng tính chất tỉ lệ thức</span><button class="nut chinh">Xong · 1 câu</button></div>
+      <div class="than">
+        <div class="nhomchon">★ Kho Test · 2 bài</div>
+        <div class="the test"><div class="h"><span class="tick" style="background:var(--ac);border-color:var(--ac)"></span><span class="ma">T1…0412</span><span class="chip c-xam">Trả lời ngắn</span><span class="kt">★ Thùy chọn</span><span class="ph"><span class="phu" style="margin:0">lớp này chưa thi</span></span></div><div class="nd">Tìm <span class="m">x</span> biết <span class="m">x</span> : 6 = 7 : 3.</div></div>
+        <div class="the test"><div class="h"><span class="tick"></span><span class="ma">T1…0388</span><span class="chip c-xam">Trắc nghiệm</span><span class="kt">★ từ bài test</span><span class="ph"><span class="co">⟲ 7A1 đã thi 12/11</span></span></div><div class="nd">Cho <span class="m">x</span>/5 = 12/20. Giá trị của <span class="m">x</span> là …</div></div>
+        <div class="nhomchon">Kho bài tập · 49 câu</div>
+        <div class="the"><div class="h"><span class="tick"></span><span class="ma">T1…0431</span><span class="chip c-xam">Tự luận</span><span class="ph"><span class="phu" style="margin:0">đã dùng 4 lần</span></span></div><div class="nd">Tìm <span class="m">x</span> biết (<span class="m">x</span> − 1) : 3 = 8 : 6.</div></div>
+        <div class="the"><div class="h"><span class="tick"></span><span class="ma">T1…0455</span><span class="chip c-xam">Trả lời ngắn</span><span class="ph"><span class="phu" style="margin:0">chưa dùng</span></span></div><div class="nd">Tìm <span class="m">x</span> biết 2<span class="m">x</span> : 5 = 6 : 15.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="luat">
+    <h3>Luật đi kèm mockup (đã chốt 01/12)</h3>
+    <ul>
+      <li>Vào Kho Test là rời Kho bài tập: không còn tới học sinh qua tự luyện, bổ trợ, bù, đề trên app, bài in giấy; không được gợi ý cho giáo trình / BTVN. Bản sao đi theo câu gốc.</li>
+      <li>Cho vào / bỏ ra: trưởng khối đúng khối trở lên. Mọi nhân sự xem được.</li>
+      <li>ET, MT lấy Kho Test trước; trống / thiếu thì lấy Kho bài tập kèm cờ, không chặn.</li>
+      <li>Lớp đã thi hết bài Kho Test của dạng: lặp bài thi lâu nhất, hiện cờ ⟲.</li>
+      <li>Luật 8: câu đã từng nằm trong một bài test tự rơi vào Kho Test.</li>
+      <li>Mã câu trong mockup là mã minh hoạ; mã bài Hình (HHB…, HLB…), mã dạng, tên mô hình lấy từ dữ liệu thật.</li>
+    </ul>
+  </div>
+</div>
+<script>
+  // đổi tab
+  document.querySelectorAll('#seg button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('#seg button').forEach(x => x.classList.toggle('on', x === b));
+    document.querySelectorAll('section[data-p]').forEach(s => s.hidden = s.dataset.p !== b.dataset.t);
+  });
+  // ☆ / ★ trên thẻ: đổi dấu, đổi số đếm của màn đó
+  function demLai(man) {
+    const n = man.querySelectorAll('.the[data-kt="1"]:not([data-theo])').length;
+    man.querySelectorAll('[data-dem]').forEach(e => e.textContent = n);
+  }
+  document.querySelectorAll('button[data-sao]').forEach(b => b.onclick = () => {
+    const the = b.closest('.the'), man = b.closest('.man'), vao = the.dataset.kt !== '1';
+    the.dataset.kt = vao ? '1' : '0'; the.classList.toggle('test', vao);
+    b.className = 'nut ' + (vao ? 'ra' : 'vao'); b.textContent = vao ? '★ Bỏ ra' : '☆ Cho vào Kho Test';
+    let dau = the.querySelector('.h > .kt');
+    if (vao && !dau) { dau = document.createElement('span'); dau.className = 'kt'; dau.innerHTML = '★ Kho Test <small>· bạn vừa chọn</small>'; the.querySelector('.h').insertBefore(dau, the.querySelector('.ph')); }
+    if (!vao && dau) dau.remove();
+    // bản sao ngay sau đi theo câu gốc
+    let sau = the.nextElementSibling;
+    while (sau && sau.hasAttribute('data-theo')) { sau.dataset.kt = vao ? '1' : '0'; const k = sau.querySelector('.kt'); if (k) k.style.display = vao ? '' : 'none'; sau = sau.nextElementSibling; }
+    demLai(man); apLoc(man);
+  });
+  // bộ lọc của popup kho
+  function apLoc(man) {
+    const on = man.querySelector('[data-loc] .on'); if (!on) return;
+    const f = on.dataset.f;
+    man.querySelectorAll('.than .the').forEach(t => {
+      t.hidden = f === 'kt' ? t.dataset.kt !== '1' : f === 'kc' ? t.dataset.kc !== '1' : f === 'cd' ? t.dataset.kc !== '0' : false;
+    });
+  }
+  document.querySelectorAll('[data-loc] span[data-f]').forEach(s => s.onclick = () => {
+    s.parentElement.querySelectorAll('span[data-f]').forEach(x => x.classList.toggle('on', x === s)); apLoc(s.closest('.man'));
+  });
+  // lọc bản đồ
+  document.querySelectorAll('[data-bd] span[data-f]').forEach(s => s.onclick = () => {
+    s.parentElement.querySelectorAll('span[data-f]').forEach(x => x.classList.toggle('on', x === s));
+    s.closest('.man').querySelectorAll('.dang').forEach(d => d.hidden = s.dataset.f === 'thieu' && d.dataset.co === '1');
+  });
+</script>
+</body>
+</html>

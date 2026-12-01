@@ -12,7 +12,7 @@
 > Spec này chỉ mô tả **QUY TRÌNH + CÔNG CỤ + DỮ LIỆU**: bước nào · lệnh nào · ghi bảng nào · ai duyệt · tệp trung gian ở đâu — và trỏ đúng mục luật khi cần.
 >
 > **Mục lục.** Phần I (nháp lượt 1): §0 Đích · §1 Một câu gồm gì · §2 Vào kho · §3 MCQ · §4 Điền ô · §5 Clone (mở rộng lượt 2) · §6 Báo sai · §7 Bảng & hàm · §8 Chờ Thùy · §9 Lịch sử.
-> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)**.
+> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)**.
 > (Giữ số mục lượt 1 vì §8 và chỗ khác đã trỏ theo số.)
 >
 > **Lượt 2 đã sửa ở Phần I:** tiêu đề · khối "Không thuộc" (nhập kho chuyển vào spec này, luật vẫn ở `spec-giai-bai`) · §5 thêm §5.0 ba đường clone + hợp nhất `spec-clone-ai` · §7 thêm dòng nhập kho / đề thi / hiển thị / hình, bỏ `clone-batch-lap.mjs` (không tồn tại) · §8 thêm L14–L22, Q8–Q13 · §9 thêm dòng quyết định của phần mới.
@@ -676,3 +676,61 @@ nằm trong tài liệu thì **chỉ đề thi** (ET / BTVN / giáo trình có c
 - Mỗi lượt ≤ 50 câu. Số đo 01/12 (DB thật, chạy trong giao dịch rồi huỷ): 50 câu vectơ K10 **565 ms**, 50/50 qua; 6 câu thử lẫn ca hỏng: 3 qua, 3 bị từ chối đúng lý do (mã không có · khác khối · đã duyệt);
   câu vừa chuyển xếp được ngay vào dạng Véc tơ `NDB00916`; chuyển ngược `hgt → dai` đúng; tài khoản không phải trưởng khối bị chặn.
 - Chưa làm: chuyển cả loạt trên màn (hiện từng câu; cả loạt đi qua phiên Claude) · chuyển sang / từ kho Hình–Học (`hinh_hoc_cau_hoi`, khuôn bài học khác) · câu đã duyệt / đã dùng.
+
+## 16. Kho Test (Thùy chốt 01/12/2026 — LUẬT đã chốt, CHƯA build)
+
+> Thùy 01/12: *"Các dạng bài của cả Đại số và Hình–Học, Hình–Luyện đều cần 1 cái kho Test. Hiện tại có Kho trên lớp để làm giáo trình – Kho bài tập để luyện – giờ thêm 1 kho nữa là Kho Test chuyên dùng để tạo các bài Test. T sẽ chọn các bài tiêu biểu nhất để đánh giá cho vào đây. ET, MT sẽ ưu tiên lấy từ kho này trước."*
+> Thêm cùng ngày: *"câu nào đã từng ở trong bài test thì rơi luôn vào kho test — giáo viên chọn 1 câu ở kho bài tập làm test thì câu đấy biến thành câu test luôn."* Mockup: `docs/mockup-kho-test.html`.
+
+### 16.1 Luật (Thùy trả lời 8 câu, 01/12)
+
+- **Ba kho của một dạng:** Kho trên lớp (giảng — bảng riêng, không đo) · Kho bài tập (luyện) · **Kho Test** (chỉ để ra bài test). Phạm vi: Đại · Hình giải tích · Hình–Học · Hình–Luyện. KHTN / Lý / Hoá chưa mở.
+- **Kho Test KHÔNG phải bảng câu riêng** — là DẤU trên câu đang ở kho bài tập (một bảng nối, §16.2). Mã câu, nội dung, form trắc nghiệm, bản sao, chấm, mastery giữ nguyên. *(Vì sao không làm như Kho trên lớp: kho trên lớp chép sang mã mới được vì không đo; câu test là câu được đo nhiều nhất — chép sang bảng khác thì chấm, mastery, mã đề, báo sai, in đều phải học bảng mới, và bản gốc vẫn nằm lại kho luyện.)*
+- **Một câu một kho:** vào Kho Test là rời Kho bài tập — không còn tới học sinh qua tự luyện · bổ trợ · bù · đuổi · đề trên app · bài in giấy, không được gợi ý cho giáo trình / BTVN. Giáo viên chọn tay cho giáo trình / BTVN vẫn thấy, kèm dấu ★ (không cấm — cùng tinh thần `spec-builder` §12 L3). Câu đã chép lên Kho trên lớp ⇒ hiện cờ, không chặn.
+- **Hai đường vào:**
+  1. **Người chọn** (`nguon = 'chon'`): trưởng khối đúng khối trở lên bấm ☆ ở màn kho. Điều kiện: câu đã vào kho chuẩn, còn sống, đã có dạng bài (Hình–Học: mọi ý còn sống của bài đều kho chuẩn; Hình–Luyện: bài đã duyệt). **Cả họ gốc–bản sao đi theo** (bản sao dành cho mã đề 2 / 3).
+  2. **Tự rơi** (`nguon = 'bai_test'`): câu đã nằm trong một bài test — ET, MT đã gán buổi, đề test đầu vào; tính cả ba mã đề. **Chỉ ĐÚNG câu đã nằm trong đề; bản sao chưa thi ở lại Kho bài tập** (Thùy chọn phương án B, 01/12). Lúc rơi: ET khi bấm Lưu; MT khi gán buổi cho lớp (MT mẫu tự lưu liên tục lúc soạn ⇒ không tính lúc soạn). Câu bị thay ra sau khi đã lưu vẫn ở lại.
+- **Bỏ ra:** trưởng khối đúng khối trở lên; xoá dòng dấu, câu về lại Kho bài tập. Không ghi lý do, không có thứ tự ưu tiên trong dạng. Bỏ ra một câu tự rơi mà bài test đó được lưu lại ⇒ câu rơi lại.
+- **ET, MT ưu tiên Kho Test:** ⚡ Sinh · ↻ Đổi · mã đề 2 / 3 lấy Kho Test của ĐÚNG dạng trước (bài người chọn trước bài tự rơi), hết mới lấy Kho bài tập cùng dạng — không chặn, hàng câu mang cờ "ngoài Kho Test", đầu đề ghi "12 câu: 9 Kho Test · 3 kho bài tập". Trong mỗi tầng giữ luật gợi ý cũ (`spec-builder` §2.3, §2.6). Hộp ✎ Chọn xếp nhóm ★ Kho Test lên đầu, Kho bài tập bên dưới vẫn chọn được.
+- **Lặp giữa các lần test của một lớp:** bài lớp đó chưa thi xếp trước; lớp đã thi hết bài Kho Test của dạng ⇒ lặp bài thi lâu nhất, hiện cờ ⟲ (không tự sang Kho bài tập). Chưa làm theo từng học sinh.
+- **Không đổi:** bài test trong ca bổ trợ / bù (vẫn theo §3.6). Đề test đầu vào sinh từ MT nên hưởng theo. MT hàng nhánh cũ (khối chưa chạy bản đồ mới) không sửa — gỡ cùng builder cũ.
+- **Đếm:** bản đồ khối hiện "Kho Test: n / tổng dạng có bài", chấm thứ 5 trên thẻ dạng / bài học, lọc "dạng chưa có bài Kho Test"; mô hình Hình–Luyện "③ Kho bài · N (★k)".
+
+### 16.2 Dữ liệu (dự kiến — một bảng dùng chung có cột `kho`, CLAUDE §1.6)
+
+- `kho_test_cau` — `kho` (CHECK `dai` · `hgt` · `hinh_hoc` · `hinh_luyen`) · `ma` text · `nguon` (CHECK `chon` · `bai_test`) · `mon` · `boi` (người chọn; chỉ có khi `chon`) · `tai_lieu_id` (bài test đầu tiên làm câu rơi vào; chỉ có khi `bai_test`) · `at`. Khoá chính (`kho`, `ma`, `nguon`). **Bỏ ra = xoá dòng** (thiếu = không có dòng, CLAUDE §1.5).
+- **`ma` là gì — khác nhau theo `nguon`:**
+
+  | `kho` | `chon` — mã gốc của HỌ (cả họ là câu test) | `bai_test` — đúng đơn vị đã thi |
+  |---|---|---|
+  | `dai` · `hgt` | `coalesce(parent_ma_cau, ma_cau)` | `ma_cau` |
+  | `hinh_hoc` | `coalesce(bai_y, parent_ma_cau, ma_cau)` | `coalesce(bai_y, ma_cau)` (bài nhiều ý: cả bài) |
+  | `hinh_luyen` | `hinh_bai.ma_bai` | `hinh_bai.ma_bai` |
+
+  ⇒ "câu `c` thuộc Kho Test" = có dòng `chon` với `ma` = mã gốc họ của `c`, HOẶC dòng `bai_test` với `ma` = đơn vị thi của `c`. Một câu có thể mang cả hai dòng.
+- Dạng không lưu trong bảng — suy từ dạng HIỆN TẠI của câu (câu chuyển dạng thì Kho Test của dạng đổi theo).
+- `ma`, `tai_lieu_id` không FK (đối tượng ở nhiều bảng; chỉ nối từ câu đang hiện sang dấu, dòng mồ côi vô hại — như `kho_nhan_loc_gan`, §14.2).
+- **Quyền:** RLS bật; đọc = nhân sự; không policy ghi ⇒ ghi chỉ qua RPC có cổng. **⚠ Học sinh không đọc được bảng này** ⇒ điều kiện "không phải câu test" đặt trong hàm chọn câu của học sinh phải chạy bằng quyền chủ (hàm `security definer`), nếu không sẽ lọc hụt im lặng — kiểm từng hàm trước khi áp đợt 5.
+
+### 16.3 Việc theo đợt (mỗi đợt một migration, xin phép Thùy trước khi áp)
+
+| Đợt | Việc | Tình trạng |
+|---|---|---|
+| 1 | Bảng `kho_test_cau` + `fn_kho_test_gan(kho, ma[], bat)` (cổng trưởng khối đúng khối trở lên, từ chối riêng từng câu kèm lý do) + `fn_kho_test_dem(mon, khoi)` | bản nháp `docs/kho-test/1_kho_test_bang_ham.sql`, chưa áp |
+| 2 | Hàm đọc kho và hộp chọn trả thêm cờ Kho Test (`fn_bdm_kho_cau` · `fn_hh_kho_cau` · `fn_hl_kho_cua_mo_hinh` · `fn_tl_bdm_cau` · `fn_tl_hh_cau`) + nút ☆ / ★, bộ lọc, bộ đếm trên 3 màn kho và bản đồ | chưa làm — chờ Thùy duyệt mockup |
+| 3 | Ưu tiên ở ET / MT: `fn_tl_bdm_goi_y` (thêm tham số mục đích test / luyện) · `_tl_hh_goi_y` · `fn_tl_bdm_et_ma_de` · `fn_mt_goi_y_ds` · xếp bài Hình–Luyện; cờ trên hàng câu. Kho Test rỗng ⇒ kết quả phải khớp từng dòng với hôm nay | chưa làm |
+| 4 | Luật "tự rơi": đánh dấu khi lưu ET / gán MT + một lượt đánh dấu bài test cũ (ghi DB riêng, đếm lại và xin phép trước) | chưa làm |
+| 5 | Rút câu Kho Test khỏi luyện: cổng `_kho_dk_mcq_sql` · `_kho_dk_tln_sql` (16 hàm đi qua) + các hàm bài in giấy (`_btnhe_chon_loai` · `_btyeu_chon_cau_giay` · `_htd_chon_cau_bat_ky` · `fn_btk_goi_y*` · `fn_duoi_so_cau_giay`) + gợi ý giáo trình / BTVN. Đo trước–sau (K19) | chưa làm — làm sau cùng |
+
+### 16.4 Số đo 01/12 (DB thật, chỉ đọc)
+
+- Quy mô: Đại 1.965 dạng bài (1.762 có câu) · Hình giải tích 119 · Hình–Học 94 bài học · Hình–Luyện 68 mô hình (24 có bài; 67 bài đã duyệt).
+- Câu đã nằm trong bài test tới 01/12 (ET + MT + đề test đầu vào, cả mã đề 2 / 3): Đại 7.790 câu (4.437 họ gốc) · Hình giải tích 340 · Hình–Học 402 câu (269 bài). Hình–Luyện chưa đếm (đề lưu hàng Hình bằng khoá `HINH:<uuid>`).
+- Tác động của đợt 4 + 5 lên kho luyện Đại nếu đánh dấu cả bài test cũ (phương án B đã chọn): 7.614 / 57.751 câu kho chuẩn rời luyện (13%); trắc nghiệm cho app 5.047 / 31.105 (16%); **40 dạng hết câu trắc nghiệm để luyện trên app, 76 dạng tụt dưới 5** — xuất danh sách các dạng này trước khi ghi. *(Phương án A — kéo cả bản sao — là 25% / 30% / 100 dạng / 174 dạng; không chọn.)*
+- Tốc độ về sau: tháng 11 có ~1.700 câu Đại vào đề; khi ET / MT đã ưu tiên Kho Test thì dòng chảy này tự chậm lại.
+
+### 16.5 Chưa quyết / để sau
+
+- `spec-giai-bai` §C11 (bảng kho đích của "bài lẻ theo chỉ định") cần thêm dòng **Test** — CHƯA sửa: sửa Phần C là đổi mã `luat:` trong lúc các phiên khối đang có tệp soạn dở; gom vào lượt sửa luật kế tiếp.
+- Không lưu lịch sử bỏ ra (như nhãn lọc). Cần vết thì thêm trigger ghi sổ — chờ Thùy nói.
+- Câu Đúng/Sai (xếp theo chủ đề, không có dạng bài): cho vào Kho Test được, nhưng không vào số đếm theo dạng.
