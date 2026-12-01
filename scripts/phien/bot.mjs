@@ -20,6 +20,7 @@
 //   PHIEN_MODEL           ép model (bỏ trống = mặc định của Claude Code)
 //   PHIEN_DUNG_API=1      dùng ANTHROPIC_API_KEY thay cho login subscription (mặc định: subscription — Thùy 01/11)
 //   PHIEN_TU_TIEP         số lượt Claude TỰ làm tiếp tối đa sau mỗi tin của người (mặc định 6; 0 = tắt)
+//   PHIEN_NEN_KHI         chat dài quá bao nhiêu token thì Claude Code tự tóm tắt (mặc định 200000; 'auto' = để Claude Code tự chọn)
 //
 // ⭐ RANH GIỚI AN TOÀN (đừng nới — xem README cùng thư mục):
 //   Claude được: Read/Grep/Glob trong repo (+ thư mục tài liệu) và ĐÚNG MỘT lệnh Bash
@@ -68,6 +69,11 @@ const CLAUDE_BIN = env('CLAUDE_BIN')
 const ENV_CLAUDE_GOC = { ...process.env }
 delete ENV_CLAUDE_GOC.ANTHROPIC_API_KEY
 if (env('PHIEN_DUNG_API') === '1' && env('ANTHROPIC_API_KEY')) ENV_CLAUDE_GOC.ANTHROPIC_API_KEY = env('ANTHROPIC_API_KEY')
+// 01/12 (Thùy — phiên anh Đạt đốt 124,6 triệu token trong một buổi chiều): model 1M token chỉ tự tóm tắt khi chat ~970k, mà MỖI bước
+// Claude đọc lại cả chat ⇒ trung bình ~500k token/bước × 225 bước. Ép tự tóm tắt từ 200k: sau mốc này chat co về ~100k rồi lớn tiếp.
+// Biến của Claude Code (ngưỡng thật = min(giá trị này, cửa sổ của model)); đè cả setting autoCompactWindow trên máy chạy bot.
+const NEN_KHI = env('PHIEN_NEN_KHI') ?? '200000'
+if (NEN_KHI !== 'auto') ENV_CLAUDE_GOC.CLAUDE_CODE_AUTO_COMPACT_WINDOW = NEN_KHI
 
 const log = (...a) => console.log(new Date().toLocaleTimeString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', hour12: false }), ...a)
 const docFile = (p) => { try { return readFileSync(join(root, p), 'utf8') } catch { return '' } }
@@ -332,6 +338,10 @@ async function chayLuot(phienId) {
         else if (b.type === 'tool_use') phan.push(`\n> ${dongTool(b)}`)
       }
       day()
+    } else if (ev.type === 'system' && ev.subtype === 'compact_boundary') {
+      // Người dùng thấy vì sao Claude có thể "quên chi tiết" của đoạn chat cũ (01/12, PHIEN_NEN_KHI).
+      phan.push('\n> 🗜 chat đã dài — Claude tự tóm tắt phần cũ để đỡ tốn (việc đang làm vẫn giữ)')
+      day()
     } else if (ev.type === 'user') {
       for (const b of ev.message?.content ?? []) {
         if (b.type === 'tool_result' && b.is_error) {
@@ -452,7 +462,7 @@ async function nhatMoCoi() {
 }
 
 // ── Main ────────────────────────────────────────────────────────────────────
-log(`bot phiên Claude — ${hostname()} · claude: ${CLAUDE_BIN} · ${env('PHIEN_DUNG_API') === '1' ? 'API key' : 'subscription'} · song song ${SONG_SONG}`)
+log(`bot phiên Claude — ${hostname()} · claude: ${CLAUDE_BIN} · ${env('PHIEN_DUNG_API') === '1' ? 'API key' : 'subscription'} · song song ${SONG_SONG} · tự tóm tắt từ ${NEN_KHI}`)
 await heartbeat('chay')
 await nhatMoCoi()
 if (ONCE) {
