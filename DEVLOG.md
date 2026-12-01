@@ -82586,3 +82586,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Kiểm:** `tsc --noEmit` sạch ở 3 tệp sửa (còn 1 lỗi cũ `src/lib/pdfRender.ts`, không thuộc việc này). `check:kien-truc`: K1 vẫn 323 > 322 như ghi chú 01/12 (13:45), các mục khác không tăng.
 - **CHƯA kiểm:** chưa mở popup trên app bằng phiên đăng nhập thật (bản chạy thử ở máy đang ở trang đăng nhập); chưa có đợt đuổi nào có bài Hình đi hết luồng (chốt → ca TA → in phiếu → nhập kết quả).
 - **Còn hỏi Thùy:** "bản đồ hình" có gồm cả mô hình Hình–Luyện (`MH.nnn`) không — hiện chỉ thêm Hình · Học. Bài gom "Chưa phân dạng — Hình học <khối>" vẫn hiện trong thẻ Hình như ở các bộ chọn khác.
+
+## 01/12 (máy công ty) — K7 học kì II: đẩy 1.089 câu KHÔNG HÌNH vào kho kiểu "chỉ câu" (Thùy: "câu có hình tạm gác lại, đẩy các câu khác vào kho trước")
+- **Vì sao:** hình của 6 lô K7 (338 tệp: 95 cắt từ đề · 166 vẽ · 77 hình giải) chỉ có ở máy nhà, chưa `anh-batch day` ⇒ cổng chặn cả 44 đề ở máy công ty. Thùy quên đẩy hình, bảo đẩy câu khác trước.
+- **Làm:** cổng `dung-de-tu-soan.mjs` thêm cờ `--bo-cau-thieu-hinh` (bỏ câu thiếu tệp hình khỏi `de.json`, ghi `bo-thieu-hinh.json`, đánh dấu `thieu_cau_do_hinh`) · `ghi.mjs` từ chối dựng đề từ `de.json` đã bỏ câu (chỉ nhận `--chi-cau`) · bộ chạy `kho-rules/dai/lo/toanmath/k7-hk2/ghi-chi-cau.mjs <LÔ> [--ghi]` (thử ROLLBACK cả 6 lô ⇒ ghi thật từng lô, có `ghi.lock`). Hành vi mặc định của cổng không đổi (chỉ-kiểm 279 tệp khối khác: 209 đạt như trước).
+- **Kết quả (đọc lại DB):** 1.089 câu — Đại 916 · Hình 173 (1.084 mới, 5 trùng câu cũ); 887 đề xuất dạng (cao 684 · vừa 203); 26 câu Đại chưa dạng; Hình về `HH07000000`; 0 đề được dựng. Còn 266 câu có hình chưa vào (43 Đại + 223 Hình). Sổ: `k7-hk2/chi-cau-<LÔ>.json`.
+- **Lưu ý về sau:** dựng đề bằng `ghi-batch.sh` khi có hình — câu đã đẩy được nhận trùng NGUYÊN VĂN, nên không sửa lời các câu đó trong tệp soạn trước khi dựng đề. ~56 câu gần trùng giữa các đề cương hai năm của cùng trường (máy không gộp) — rà sau.
+- **Cổng đọc `dang=` (vá 30/11) đã chạy trọn đường lần đầu** trong lượt này.

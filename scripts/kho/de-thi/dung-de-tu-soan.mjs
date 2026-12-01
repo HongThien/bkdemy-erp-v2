@@ -30,6 +30,7 @@ const args = process.argv.slice(2)
 const lay = (k, md) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : md }
 const tep = args.find((a, i) => !a.startsWith('--') && !['--lam-viec', '--khoi'].includes(args[i - 1]))
 const LV = lay('--lam-viec'), KHOI = lay('--khoi', '6'), CHI_KIEM = args.includes('--chi-kiem')
+const BO_THIEU_HINH = args.includes('--bo-cau-thieu-hinh'), boThieuHinh = [] // xem chỗ kiểm hình bên dưới (01/12)
 if (!tep || !LV) { console.error('Dùng: node scripts/kho/de-thi/dung-de-tu-soan.mjs <x.soan.md> --lam-viec <thư mục> [--khoi 6] [--chi-kiem]'); process.exit(2) }
 
 // mục "## GHI CHÚ CHO NGƯỜI DUYỆT" ở cuối tệp (câu bỏ, điều chưa chắc chung) KHÔNG thuộc đề — cắt ra trước khi tách phần
@@ -208,7 +209,11 @@ for (const kp of khoiPhan) {
       // phiếu trả lời 4 ô: chữ số, dấu "-" chỉ ở ô 1, dấu "," ở ô 2 hoặc 3
       if (!/^-?\d+(,\d+)?$/.test(dapAn ?? '') || dapAn.length > 4) loi.push(`${nhan}: đáp số «${dapAn}» không tô được trên 4 ô ⇒ để loai=tu_luan`)
     }
-    for (const f of [...anh, ...anhGiai]) if (!existsSync(join(LV, 'img', f))) loi.push(`${nhan}: không có hình img/${f}`)
+    // ⭐ 01/12 (Thùy: "câu có hình tạm gác lại, đẩy các câu khác vào kho trước"): `--bo-cau-thieu-hinh` ⇒ câu thiếu tệp hình ở <LV>/img bị BỎ khỏi de.json
+    //   (không báo lỗi), ghi tên vào <LV>/bo-thieu-hinh.json; de.json mang `thieu_cau_do_hinh` ⇒ CHỈ ghi được bằng `ghi.mjs --chi-cau` (đề chưa dựng được).
+    const hinhThieu = [...anh, ...anhGiai].filter((f) => !existsSync(join(LV, 'img', f)))
+    if (hinhThieu.length && BO_THIEU_HINH) { boThieuHinh.push({ nhan: mc[1].trim(), kho: kv.kho, thieu: [...new Set(hinhThieu)] }); continue }
+    for (const f of hinhThieu) loi.push(`${nhan}: không có hình img/${f}`)
     if (anhGiai.length > 1) nhac.push(`${nhan}: ${anhGiai.length} hình giải — ERP chỉ giữ hình đầu`)
     if (anh.length > 1) nhac.push(`${nhan}: ${anh.length} hình — ERP chỉ giữ hình đầu`)
     if (anh.length && !anhNguon) nhac.push(`${nhan}: hình đề thiếu nhãn nguồn (| nguon=…, spec §A8) — ghi vào kho sẽ ở mục "chưa rõ nguồn"`)
@@ -216,7 +221,7 @@ for (const kp of khoiPhan) {
       menh_de: kv.loai === 'dung_sai' ? menh.map((t, i) => ({ noi_dung: t, dap_an: dapAn?.[i], dang: null, loi_giai: null })) : null, loi_giai: loiGiai, ...(soDo ? { so_do: soDo } : {}), anh, anh_nguon: anhNguon, anh_giai: anhGiai, dang: String(KHOI) === '9' && kv.kho === 'hinh_hoc' ? DANG_HINH_K9 : null,
       ...(dangBai ? { dang_bai: dangBai, dang_bai_chac: dangChac, dang_bai_ly_do: `phân dạng ở tệp soạn ${basename(tep)}` } : {}), ...(chuDe ? { chu_de: chuDe } : {}), canh_bao: canhBao })
   }
-  if (!so) loi.push(`Phần ${thuTu}: không có câu nào`)
+  if (!so && !boThieuHinh.length) loi.push(`Phần ${thuTu}: không có câu nào`)
 }
 
 console.log(`${basename(tep)} — ${phan.length} phần · ${cau.length} câu (${cau.filter((q) => q.loai_cau === 'trac_nghiem').length} TN · ${cau.filter((q) => q.loai_cau === 'dung_sai').length} Đ/S · ${cau.filter((q) => q.loai_cau === 'tra_loi_ngan').length} TLN · ${cau.filter((q) => q.loai_cau === 'tu_luan').length} tự luận) · HGT ${cau.filter((q) => q.kho === 'hgt').length} · hình ${cau.filter((q) => q.anh.length).length} · chưa chắc ${cau.filter((q) => q.canh_bao.some((x) => x.startsWith('CHƯA CHẮC'))).length}`)
@@ -232,5 +237,9 @@ const de = { file: boc.file, sha256: boc.sha256, ten: mTen[1].trim(), khoi: Stri
   // dòng `kieu: de_cuong` ở đầu tệp ⇒ ĐỀ CƯƠNG ôn tập (tab "Đề cương" của Kho đề thi, tách khỏi đề thi; không có thời gian làm bài) — CEO 10–11/10
   ...(meta.kieu === 'de_cuong' ? { kieu: 'de_cuong' } : {}),
   thoi_gian_phut: meta.kieu === 'de_cuong' ? null : Number(meta.thoi_gian_phut ?? 90), thang_diem: 10, bo_sach: meta.bo_sach ?? null, soan: basename(tep), phan, cau }
+if (BO_THIEU_HINH) { // luôn ghi lại (kể cả rỗng) để lượt chạy sau không đọc nhầm sổ cũ
+  writeFileSync(join(LV, 'bo-thieu-hinh.json'), JSON.stringify(boThieuHinh, null, 1))
+  if (boThieuHinh.length) { de.thieu_cau_do_hinh = boThieuHinh.length; console.log(`  ⚠ BỎ ${boThieuHinh.length} câu thiếu hình (xem bo-thieu-hinh.json) — de.json này CHỈ dùng cho ghi.mjs --chi-cau`) }
+}
 writeFileSync(fDe, JSON.stringify(de, null, 1))
 console.log('✔ ' + fDe)

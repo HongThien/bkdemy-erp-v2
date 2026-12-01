@@ -40,6 +40,8 @@ const iLoaiKi = args.indexOf('--loai-ki')
 const LOAI_KI = iLoaiKi >= 0 ? args[iLoaiKi + 1] : null
 if (!dir || !existsSync(join(dir, 'de.json'))) { console.error('Dùng: node scripts/kho/de-thi/ghi.mjs <thư mục có de.json> [--ghi]'); process.exit(2) }
 const de = JSON.parse(readFileSync(join(dir, 'de.json'), 'utf8'))
+// 01/12: de.json dựng bằng `dung-de-tu-soan.mjs --bo-cau-thieu-hinh` đã BỎ bớt câu (thiếu hình) ⇒ dựng thành đề sẽ thiếu câu — chỉ cho ghi câu.
+if (de.thieu_cau_do_hinh && !CHI_CAU) { console.error(`❌ de.json thiếu ${de.thieu_cau_do_hinh} câu (bỏ vì thiếu hình) — chỉ ghi được bằng --chi-cau; muốn dựng đề thì chạy lại cổng không có --bo-cau-thieu-hinh.`); process.exit(2) }
 const url = process.env.DATABASE_URL_RW ?? bien('DATABASE_URL')?.gia_tri
 if (!url) { console.error('❌ Không có chuỗi kết nối GHI (DATABASE_URL_RW hoặc DATABASE_URL).'); process.exit(2) }
 

@@ -1,0 +1,390 @@
+{
+ "B076-01": {
+  "ghi": true,
+  "luc": "2026-12-01T06:59",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)",
+  "moi": 16,
+  "trung": 0,
+  "co_dang": 11,
+  "ma_cau": [
+   "T1070000002624",
+   "T1070000002625",
+   "T1070000002626",
+   "T1070000002627",
+   "T1070000002628",
+   "T1070000002629",
+   "T1070000002630",
+   "HHC020868",
+   "HHC020869",
+   "HHC020870",
+   "HHC020871",
+   "T1070000002631",
+   "T1070000002632",
+   "T1070000002633",
+   "T1070000002634",
+   "T1070000002635"
+  ],
+  "bo_thieu_hinh": [
+   "Câu 9 [hinh_hoc] p1c9.png",
+   "Bài 3 [hinh_hoc] bai3_de.png, bai3_giai.png",
+   "Bài 4 [hinh_hoc] p2b4.png"
+  ]
+ },
+ "B076-02": {
+  "ghi": true,
+  "luc": "2026-12-01T06:59",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — THCS Nghĩa Tân, phường Nghĩa Đô, Hà Nội (đề chính thức)",
+  "moi": 9,
+  "trung": 0,
+  "co_dang": 6,
+  "ma_cau": [
+   "T1070000002636",
+   "T1070000002637",
+   "T1070000002638",
+   "T1070000002639",
+   "HHC020872",
+   "HHC020873",
+   "HHC020874",
+   "T1070000002640",
+   "T1070000002641"
+  ],
+  "bo_thieu_hinh": [
+   "Câu 1 [dai] b076_02_c1_4_bieudo.png",
+   "Câu 2 [dai] b076_02_c1_4_bieudo.png",
+   "Câu 3 [dai] b076_02_c1_4_bieudo.png",
+   "Câu 4 [dai] b076_02_c1_4_bieudo.png",
+   "Câu 12 [hinh_hoc] b076_02_c12.png",
+   "Bài 1 [dai] b076_02_b1_bieudo.png",
+   "Bài 3 [hinh_hoc] b076_02_b3_de.png, b076_02_b3_lg.png"
+  ]
+ },
+ "B076-03": {
+  "ghi": true,
+  "luc": "2026-12-01T06:59",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 701)",
+  "moi": 7,
+  "trung": 0,
+  "co_dang": 4,
+  "ma_cau": [
+   "T1070000002642",
+   "T1070000002643",
+   "T1070000002644",
+   "HHC020875",
+   "HHC020876",
+   "T1070000002645",
+   "T1070000002646"
+  ],
+  "bo_thieu_hinh": [
+   "Câu 1 [dai] B076-03_cau1.png",
+   "Câu 3 [dai] B076-03_cau3.png",
+   "Câu 7 [dai] B076-03_cau7.png",
+   "Bài 1 [dai] B076-03_bai1.png",
+   "Bài 3 [hinh_hoc] B076-03_bai3.png, B076-03_bai3_lg.png"
+  ]
+ },
+ "B076-04": {
+  "ghi": true,
+  "luc": "2026-12-01T06:59",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — Trường THCS Xuân Đỉnh, Hà Nội (đề chính thức)",
+  "moi": 10,
+  "trung": 0,
+  "co_dang": 9,
+  "ma_cau": [
+   "T1070000002647",
+   "T1070000002648",
+   "T1070000002649",
+   "T1070000002650",
+   "T1070000002651",
+   "HHC020877",
+   "T1070000002652",
+   "T1070000002653",
+   "T1070000002654",
+   "T1070000002655"
+  ],
+  "bo_thieu_hinh": [
+   "Câu 6 [hinh_hoc] c6.png",
+   "Câu 8 [hinh_hoc] c8.png",
+   "Bài 4 [hinh_hoc] b4.png"
+  ]
+ },
+ "B076-05": {
+  "ghi": true,
+  "luc": "2026-12-01T06:59",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — Trường Thực nghiệm KHGD, Viện Khoa học Giáo dục Việt Nam, Hà Nội (Đề số 1)",
+  "moi": 8,
+  "trung": 0,
+  "co_dang": 7,
+  "ma_cau": [
+   "T1070000002656",
+   "T1070000002657",
+   "T1070000002658",
+   "T1070000002659",
+   "T1070000002660",
+   "T1070000002661",
+   "HHC020878",
+   "T1070000002662"
+  ],
+  "bo_thieu_hinh": [
+   "Bài 4.2 [hinh_hoc] b42.png, b42_giai.png"
+  ]
+ },
+ "B076-06": {
+  "ghi": true,
+  "luc": "2026-12-01T06:59",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — UBND xã Đông Anh, Phòng Văn hoá – Xã hội, Hà Nội (đề chính thức)",
+  "moi": 7,
+  "trung": 0,
+  "co_dang": 7,
+  "ma_cau": [
+   "T1070000002663",
+   "T1070000002664",
+   "T1070000002665",
+   "T1070000002666",
+   "T1070000002667",
+   "T1070000002668",
+   "T1070000002669"
+  ],
+  "bo_thieu_hinh": [
+   "Bài 4 [hinh_hoc] b076_06_b4_de.png, b076_06_b4_lg.png"
+  ]
+ },
+ "B076-07": {
+  "ghi": true,
+  "luc": "2026-12-01T06:59",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2024-2025 — THCS Cầu Giấy, quận Cầu Giấy, Hà Nội (đề chính thức)",
+  "moi": 12,
+  "trung": 0,
+  "co_dang": 10,
+  "ma_cau": [
+   "T1070000002670",
+   "T1070000002671",
+   "T1070000002672",
+   "HHC020879",
+   "T1070000002673",
+   "T1070000002674",
+   "T1070000002675",
+   "T1070000002676",
+   "T1070000002677",
+   "T1070000002678",
+   "T1070000002679",
+   "HHC020880"
+  ],
+  "bo_thieu_hinh": [
+   "Câu 1.1 [dai] B076-07_cau1.png",
+   "Câu 1.2 [dai] B076-07_cau1.png",
+   "Câu 5 [hinh_hoc] B076-07_cau5.png",
+   "Câu 7 [hinh_hoc] B076-07_cau7.png",
+   "Bài 2.1a [dai] B076-07_bai2.png",
+   "Bài 2.1b [dai] B076-07_bai2.png",
+   "Bài 4 [hinh_hoc] B076-07_bai4.png, B076-07_bai4_lg.png"
+  ]
+ },
+ "B076-08": {
+  "ghi": true,
+  "luc": "2026-12-01T07:00",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2024-2025 — THCS Nguyễn Bình Khiêm, Long Biên, Hà Nội (mã đề 701)",
+  "moi": 7,
+  "trung": 0,
+  "co_dang": 3,
+  "ma_cau": [
+   "T1070000002680",
+   "T1070000002681",
+   "HHC020881",
+   "HHC020882",
+   "HHC020883",
+   "HHC020884",
+   "T1070000002682"
+  ],
+  "bo_thieu_hinh": [
+   "Câu 1 [dai] B076-08_c1.png",
+   "Câu 2 [dai] B076-08_c2.png",
+   "Câu 9 [dai] B076-08_c9.png",
+   "Câu 11 [hinh_hoc] B076-08_c11_de.png, B076-08_c11_giai.png",
+   "Câu 12 [hinh_hoc] B076-08_c12_de.png, B076-08_c12_giai.png"
+  ]
+ },
+ "B076-09": {
+  "ghi": true,
+  "luc": "2026-12-01T07:00",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2024-2025 — THCS Thanh Mỹ, thị xã Sơn Tây, Hà Nội (đề chính thức)",
+  "moi": 13,
+  "trung": 0,
+  "co_dang": 9,
+  "ma_cau": [
+   "T1070000002683",
+   "T1070000002684",
+   "T1070000002685",
+   "T1070000002686",
+   "T1070000002687",
+   "T1070000002688",
+   "HHC020885",
+   "HHC020886",
+   "HHC020887",
+   "HHC020888",
+   "T1070000002689",
+   "T1070000002690",
+   "T1070000002691"
+  ],
+  "bo_thieu_hinh": [
+   "Câu 2 [dai] c2.png",
+   "Câu 4 [dai] c4.png",
+   "Bài 1 [dai] b1.png",
+   "Bài 4 [hinh_hoc] b4_de.png, b4_giai.png"
+  ]
+ },
+ "B076-10": {
+  "ghi": true,
+  "luc": "2026-12-01T07:00",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — THCS Nguyễn Trãi, Hà Nội (Đề I)",
+  "moi": 18,
+  "trung": 0,
+  "co_dang": 15,
+  "ma_cau": [
+   "T1070000002692",
+   "T1070000002693",
+   "T1070000002694",
+   "HHC020889",
+   "T1070000002695",
+   "T1070000002696",
+   "T1070000002697",
+   "T1070000002698",
+   "T1070000002699",
+   "T1070000002700",
+   "HHC020890",
+   "HHC020891",
+   "T1070000002701",
+   "T1070000002702",
+   "T1070000002703",
+   "T1070000002704",
+   "T1070000002705",
+   "T1070000002706"
+  ],
+  "bo_thieu_hinh": [
+   "Bài 4 [hinh_hoc] B076-10_bai4.png"
+  ]
+ },
+ "B076-11": {
+  "ghi": true,
+  "luc": "2026-12-01T07:00",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2024-2025 — THCS Ngọc Lâm, quận Long Biên, Hà Nội (mã đề 701)",
+  "moi": 6,
+  "trung": 0,
+  "co_dang": 4,
+  "ma_cau": [
+   "T1070000002707",
+   "T1070000002708",
+   "HHC020892",
+   "HHC020893",
+   "T1070000002709",
+   "T1070000002710"
+  ],
+  "bo_thieu_hinh": [
+   "Câu 1 [dai] b076_11_c1_hinh1.png",
+   "Câu 3 [dai] b076_11_c3_hinh2.png",
+   "Câu 5 [dai] b076_11_c5_hinh3.png",
+   "Câu 6 [dai] b076_11_c5_hinh3.png",
+   "Bài 1 [dai] b076_11_b1_bieudo.png",
+   "Bài 3 [hinh_hoc] b076_11_b3_hinh.png",
+   "Bài 4 [hinh_hoc] b076_11_b4_de.png, b076_11_b4_lg.png"
+  ]
+ },
+ "B076-12": {
+  "ghi": true,
+  "luc": "2026-12-01T07:00",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2024-2025 — THCS Phúc Đồng, Long Biên, Hà Nội (mã đề 702)",
+  "moi": 8,
+  "trung": 0,
+  "co_dang": 4,
+  "ma_cau": [
+   "HHC020894",
+   "T1070000002711",
+   "T1070000002712",
+   "HHC020895",
+   "HHC020896",
+   "HHC020897",
+   "T1070000002713",
+   "T1070000002714"
+  ],
+  "bo_thieu_hinh": [
+   "Câu 6 [hinh_hoc] B076-12_c6.png",
+   "Câu 9 [dai] B076-12_c9.png",
+   "Câu 10 [dai] B076-12_c10.png",
+   "Câu 12 [hinh_hoc] B076-12_c12_de.png, B076-12_c12_giai.png"
+  ]
+ },
+ "B076-13": {
+  "ghi": true,
+  "luc": "2026-12-01T07:00",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2024-2025 — THCS Việt Hưng, Long Biên, Hà Nội (đề 01)",
+  "moi": 7,
+  "trung": 0,
+  "co_dang": 4,
+  "ma_cau": [
+   "T1070000002715",
+   "T1070000002716",
+   "T1070000002717",
+   "HHC020898",
+   "HHC020899",
+   "HHC020900",
+   "T1070000002718"
+  ],
+  "bo_thieu_hinh": [
+   "Câu 3 [dai] B076-13_c3.png",
+   "Câu 5 [hinh_hoc] B076-13_c5.png",
+   "Bài 1 [dai] B076-13_b1.png",
+   "Bài 3 [hinh_hoc] B076-13_b3_de.png, B076-13_b3_giai.png",
+   "Bài 4 [hinh_hoc] B076-13_b4.png"
+  ]
+ },
+ "B076-14": {
+  "ghi": true,
+  "luc": "2026-12-01T07:00",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — THCS Đức Giang, Hà Nội (đề chính thức)",
+  "moi": 11,
+  "trung": 0,
+  "co_dang": 7,
+  "ma_cau": [
+   "T1070000002719",
+   "T1070000002720",
+   "T1070000002721",
+   "T1070000002722",
+   "T1070000002723",
+   "HHC020901",
+   "HHC020902",
+   "HHC020903",
+   "T1070000002724",
+   "HHC020904",
+   "T1070000002725"
+  ],
+  "bo_thieu_hinh": [
+   "Bài 1 [dai] b1_bieudo.png",
+   "Bài 4 [hinh_hoc] b4_de.png, b4_giai.png"
+  ]
+ },
+ "B076-15": {
+  "ghi": true,
+  "luc": "2026-12-01T07:00",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội (đề chính thức)",
+  "moi": 12,
+  "trung": 0,
+  "co_dang": 9,
+  "ma_cau": [
+   "T1070000002726",
+   "T1070000002727",
+   "T1070000002728",
+   "HHC020905",
+   "HHC020906",
+   "T1070000002729",
+   "HHC020907",
+   "T1070000002730",
+   "T1070000002731",
+   "T1070000002732",
+   "T1070000002733",
+   "T1070000002734"
+  ],
+  "bo_thieu_hinh": [
+   "Phần I Câu 4 [hinh_hoc] b076_15_tn4.png",
+   "Bài 3 [hinh_hoc] b076_15_b3_de.png, b076_15_b3_lg.png"
+  ]
+ }
+}

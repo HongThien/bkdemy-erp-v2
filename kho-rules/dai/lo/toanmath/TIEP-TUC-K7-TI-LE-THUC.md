@@ -2,7 +2,19 @@
 
 **Bản đồ:** Thùy TỰ dựng 30/11 (không dùng bản đề xuất `ban-do-moi-k7-hk2-de-xuat.*` — Thùy: "không đạt"). Chủ đề `NCD00273` Tỉ lệ thức · 3 chuyên đề (`NCH00718/720/721`) · 10 nhóm (`NNB02343–02352`) · 27 dạng (`NDB03723–03749`). Dump: `ti-le-thuc-k7/ban-do.md`.
 
+## ✅ 01/12 (máy công ty) — ĐÃ ĐẨY CÂU KHÔNG HÌNH VÀO KHO (Thùy: "câu có hình tạm gác lại, đẩy các câu khác vào kho trước")
+
+- **Đã ghi DB:** 1.089 câu của 44 tệp (B076 · B079 · B080 · B019 · B022-07 · B023) — **Đại 916 · Hình 173** (1.084 câu mới, 5 câu trùng câu đã có trong kho). Kiểu ghi: **chỉ câu, CHƯA dựng đề** (`ghi.mjs --chi-cau`; Kho đề thi chưa có 44 đề này). Câu `da_duyet=false`.
+- **Dạng:** 887 câu Đại có ĐỀ XUẤT dạng ở `dai_bdm_de_xuat` (cao 684 · vừa 203: Tỉ lệ thức 353 · đa thức 440 · xác suất 79 · kì I 15) · 3 câu trùng câu cũ đã gán sẵn · 26 câu Đại chưa dạng · 173 câu Hình ở bài chờ `HH07000000`. **Đề xuất mức cao CHƯA thành gán** — phải nạp đề xuất (`spec-ban-do-toan.md` §3.4) hoặc duyệt ở màn Duyệt kho.
+- **Còn lại chưa vào kho — 266 câu thiếu hình:** 43 câu Đại (hình cắt từ đề: biểu đồ, bảng) + 223 câu Hình (57 hình cắt từ đề · 166 hình vẽ). Danh sách từng câu + tên tệp hình thiếu: `k7-hk2/chi-cau-<LÔ>.json` (`bo_thieu_hinh`); mã câu đã cấp cũng ở đó (`ma_cau`).
+- **Cách chạy lại / lô khác:** `node kho-rules/dai/lo/toanmath/k7-hk2/ghi-chi-cau.mjs <LÔ> [--ghi]` (thử = ROLLBACK; đề đã đẩy thì tự bỏ qua theo sổ). Cổng có cờ mới `--bo-cau-thieu-hinh`; `de.json` dựng bằng cờ này mang `thieu_cau_do_hinh` và `ghi.mjs` từ chối dựng đề từ nó.
+- **Khi có hình (máy nhà đẩy lên, hoặc cắt lại 95 hình `goc`):** chạy `ghi-batch.sh <LÔ> 7` như thường để DỰNG ĐỀ — câu đã vào kho được nhận là trùng nguyên văn nên đề trỏ về câu cũ, chỉ câu có hình vào mới. ⚠ ĐỪNG sửa lời đề / lời giải của các câu đã đẩy trong tệp soạn trước khi dựng đề (sửa là hết trùng ⇒ sinh câu đôi).
+- **Biết trước:** trong 1.089 câu có ~56 câu GẦN trùng nhau giữa các đề cương (chỉ khác dấu câu / cách gõ; máy chỉ gộp trùng nguyên văn) — nhiều nhất B023-02 ↔ B023-03 (Archimedes hai năm, 20 câu), B080-01 ↔ B080-05 (8). Rà bằng `kiem-nghi-trung.mjs` khi cần.
+- **Cổng đọc `dang=` đã được thử trọn đường** qua lượt này (ROLLBACK cả 6 lô rồi ghi thật; mã dạng hợp lệ, đề xuất tạo đúng số).
+
 ## ⭐ VIỆC Ở MÁY NHÀ — làm theo thứ tự (bàn giao 30/11 tối từ máy công ty; mọi thứ dưới đây đã push `main`)
+
+> **Cập nhật 01/12:** bước 2 (chạy thử cổng) và phần "câu không hình" của bước 3 ĐÃ làm ở máy công ty (mục ✅ trên). Ở máy nhà chỉ còn: bước 1 đẩy hình ⇒ `ghi-batch.sh <LÔ> 7` (thử rồi `--ghi`) để dựng 44 đề + đưa 266 câu có hình vào.
 
 **0. Trước hết:** `git pull`. Script lô mặc định thư mục làm việc máy CÔNG TY ⇒ ở máy nhà PHẢI đặt `BK_LV=C:/Users/Admin/bk-kho-lam-viec` trước mỗi lệnh `ghi-batch.sh` / `anh-batch.mjs` / `chuan-bi-batch.mjs` (ví dụ dưới viết kiểu bash).
 
