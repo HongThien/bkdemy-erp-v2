@@ -1,0 +1,518 @@
+=== NDB03990
+@ly_thuyet:
+##TC
+- Giá trị của đa thức $P(x)$ tại $x=a$ kí hiệu là $P(a)$: thay $x$ bằng $a$ rồi tính.
+- Nếu $P(a)=0$ thì $a$ (hay $x=a$) là một nghiệm của đa thức $P(x)$.
+- Nếu $P(a)\ne0$ thì $a$ không là nghiệm của $P(x)$.
+- Đa thức chưa thu gọn thì nên thu gọn trước khi tính giá trị.
+- Một đa thức có thể có nhiều nghiệm: $P(x)=x^2-3x+2$ có $P(1)=0$ và $P(2)=0$ nên $1$ và $2$ đều là nghiệm.
+
+##PP Kiểm tra một số có là nghiệm của đa thức
+Đặt tên cho đa thức (nếu đề chưa đặt), thu gọn đa thức nếu chưa thu gọn.
+Thay $x$ bằng số cần kiểm tra rồi tính giá trị, chú ý luỹ thừa và dấu của số âm.
+So sánh giá trị với $0$: bằng $0$ thì số đó là nghiệm, khác $0$ thì số đó không là nghiệm.
+Đề cho nhiều số hoặc nhiều đa thức thì làm lần lượt từng trường hợp rồi mới kết luận.
+
+##CY
+- Số âm phải để trong ngoặc: $(-1)^2=1$ nhưng $(-1)^3=-1$ (luỹ thừa bậc lẻ của số âm là số âm).
+- $P(a)\ne0$ chỉ cho biết $a$ không là nghiệm, không nói đa thức vô nghiệm: $P(x)=x^2-3x+2$ có $P(0)=2\ne0$ nhưng vẫn có nghiệm $1$ và $2$.
+- Đề nói "chỉ có một nghiệm là …" hay "có hai nghiệm …" thì phải thử đủ mọi số đề nêu: với $P(x)=x^2+5x-6$ có $P(1)=0$ và $P(-6)=0$ nên $P(x)$ có hai nghiệm.
+
+@vi_du:
+##VD
+Chứng minh rằng đa thức $x^2-6x+8$ có hai nghiệm là $2$ và $4$.
+
+Bài giải:
+Đặt $f(x)=x^2-6x+8$.
+$f(2)=2^2-6.2+8=4-12+8=0$ nên $x=2$ là nghiệm của $f(x)$.
+$f(4)=4^2-6.4+8=16-24+8=0$ nên $x=4$ là nghiệm của $f(x)$.
+Vậy đa thức $x^2-6x+8$ có hai nghiệm là $2$ và $4$.
+
+##VD
+Cho đa thức $F(x)=2x^2-3x-2$. Trong các số $-1$; $0$; $1$; $2$, số nào là nghiệm của $F(x)$?
+
+Bài giải:
+$F(-1)=2.(-1)^2-3.(-1)-2=2+3-2=3\ne0$ nên $x=-1$ không là nghiệm.
+$F(0)=2.0^2-3.0-2=-2\ne0$ nên $x=0$ không là nghiệm.
+$F(1)=2.1^2-3.1-2=2-3-2=-3\ne0$ nên $x=1$ không là nghiệm.
+$F(2)=2.2^2-3.2-2=8-6-2=0$ nên $x=2$ là nghiệm.
+Vậy trong các số đã cho, chỉ có $x=2$ là nghiệm của $F(x)$.
+
+##VD
+Cho hai đa thức $P(x)=x^5-3x^2+7x^4-9x^3+x^2-\dfrac{1}{4}x$ và $Q(x)=5x^4-x^5+x^2-2x^3+3x^2-\dfrac{1}{4}$. Chứng tỏ rằng $x=0$ là nghiệm của đa thức $P(x)$ nhưng không là nghiệm của đa thức $Q(x)$.
+
+Bài giải:
+Thay $x=0$ vào $P(x)$ ta được:
+$P(0)=0^5-3.0^2+7.0^4-9.0^3+0^2-\dfrac{1}{4}.0=0$
+Vậy $x=0$ là nghiệm của $P(x)$.
+Thay $x=0$ vào $Q(x)$ ta được:
+$Q(0)=5.0^4-0^5+0^2-2.0^3+3.0^2-\dfrac{1}{4}=-\dfrac{1}{4}$
+Vì $-\dfrac{1}{4}\ne0$ nên $x=0$ không là nghiệm của $Q(x)$.
+Vậy $x=0$ là nghiệm của $P(x)$ nhưng không là nghiệm của $Q(x)$.
+
+=== NDB03991
+@ly_thuyet:
+##TC
+- Nghiệm của đa thức là giá trị của biến làm cho đa thức bằng $0$; muốn tìm nghiệm thì cho đa thức bằng $0$ rồi tìm giá trị của biến.
+- Đa thức bậc nhất $ax+b$ ($a\ne0$): $ax+b=0$ thì $ax=-b$, nên đa thức có nghiệm $x=-\dfrac{b}{a}$.
+- Đa thức có ngoặc, hoặc là tổng, hiệu của hai đa thức, thì phá ngoặc và gộp hạng tử đồng dạng cho tới khi còn dạng $ax+b$, rồi mới cho bằng $0$.
+- Trước ngoặc có dấu trừ thì khi phá ngoặc đổi dấu mọi hạng tử trong ngoặc: $(9x-23)-(5x-11)=9x-23-5x+11$.
+
+##PP Tìm nghiệm của đa thức bậc nhất
+Thu gọn đa thức (phá ngoặc, gộp hạng tử đồng dạng) để được dạng $ax+b$.
+Cho đa thức bằng $0$ để lập phương trình $ax+b=0$.
+Chuyển hạng tử tự do sang vế phải (đổi dấu): $ax=-b$.
+Chia hai vế cho hệ số $a$ của $x$ để được $x=-\dfrac{b}{a}$, rút gọn phân số.
+Thử lại bằng cách thay giá trị vừa tìm vào đa thức (phải ra $0$) rồi kết luận nghiệm.
+
+##CY
+- Chuyển vế phải đổi dấu: $3x+8=0$ thì $3x=-8$, không phải $3x=8$.
+- Có phân số: $3x-\dfrac{5}{6}=0$ thì $3x=\dfrac{5}{6}$, $x=\dfrac{5}{6}:3=\dfrac{5}{18}$; nhớ chia cho đúng hệ số của $x$ và rút gọn về phân số tối giản.
+
+@vi_du:
+##VD
+Tìm nghiệm của đa thức $3x+8$.
+
+Bài giải:
+Cho $3x+8=0$
+$3x=-8$
+$x=\dfrac{-8}{3}$
+Vậy nghiệm của đa thức là $x=\dfrac{-8}{3}$.
+
+##VD
+Tìm nghiệm của đa thức $C(x)=\dfrac{-1}{2}-3x$.
+
+Bài giải:
+Cho $C(x)=0$ thì $\dfrac{-1}{2}-3x=0$.
+$3x=\dfrac{-1}{2}$
+$x=\dfrac{-1}{2}:3=-\dfrac{1}{6}$
+Thử lại: $C\left(-\dfrac{1}{6}\right)=\dfrac{-1}{2}-3.\left(-\dfrac{1}{6}\right)=\dfrac{-1}{2}+\dfrac{1}{2}=0$.
+Vậy nghiệm của $C(x)$ là $x=-\dfrac{1}{6}$.
+
+##VD
+Tìm nghiệm của đa thức $A(x)=(9x-23)-(5x-11)$.
+
+Bài giải:
+Thu gọn: $A(x)=(9x-23)-(5x-11)=9x-23-5x+11=4x-12$.
+Cho $A(x)=0$ thì $4x-12=0$.
+$4x=12$
+$x=\dfrac{12}{4}=3$
+Thử lại: $A(3)=(27-23)-(15-11)=4-4=0$.
+Vậy nghiệm của $A(x)$ là $x=3$.
+
+=== NDB03992
+@ly_thuyet:
+##TC
+- Đa thức dạng $ax^2+c$ cho bằng $0$ thì $ax^2=-c$, tức $x^2=k$ với $k=-\dfrac{c}{a}$.
+- Với mọi số $x$ ta có $x^2\ge0$; nên nếu $k<0$ thì không có số $x$ nào thoả $x^2=k$, đa thức không có nghiệm.
+- Nếu $k>0$ thì $x^2=k$ cho $x=\sqrt{k}$ hoặc $x=-\sqrt{k}$: đa thức có hai nghiệm đối nhau.
+- Khi $k$ là bình phương của một số hữu tỉ thì viết $k=m^2$ rồi suy ra $x=m$ hoặc $x=-m$: $x^2=\dfrac{9}{4}=\left(\dfrac{3}{2}\right)^2$ nên $x=\dfrac{3}{2}$ hoặc $x=-\dfrac{3}{2}$.
+
+##PP Tìm nghiệm của đa thức dạng ax² + c
+Thu gọn đa thức nếu chưa thu gọn rồi cho đa thức bằng $0$.
+Chuyển hằng số sang vế phải, chia hai vế cho hệ số của $x^2$ để được $x^2=k$.
+Với $k>0$: viết $k$ thành bình phương của một số (hoặc dùng căn bậc hai) rồi tìm $x$.
+Ghi đủ cả hai giá trị đối nhau $x=\sqrt{k}$ và $x=-\sqrt{k}$ rồi kết luận.
+
+##CY
+- Đừng bỏ sót nghiệm âm: $x^2=16$ thì $x=4$ hoặc $x=-4$.
+- Đa thức có các hạng tử bậc cao triệt tiêu thì phải thu gọn trước: $x^5+2x^2-x^5-6=2x^2-6$ rồi mới cho bằng $0$.
+- Làm đúng cách lớp 7: cô lập $x^2$ rồi lấy căn bậc hai; không tách $x^2-9$ bằng hằng đẳng thức.
+
+@vi_du:
+##VD
+Tìm nghiệm của đa thức $f(x)=x^2-9$.
+
+Bài giải:
+Cho $f(x)=0$
+$x^2-9=0$
+$x^2=9$
+$x^2=3^2$ nên $x=3$ hoặc $x=-3$.
+Vậy đa thức $f(x)$ có hai nghiệm là $x=3$ và $x=-3$.
+
+##VD
+Tìm nghiệm của đa thức $4x^2-9$.
+
+Bài giải:
+Cho $4x^2-9=0$
+$4x^2=9$
+$x^2=\dfrac{9}{4}=\left(\dfrac{3}{2}\right)^2$
+nên $x=\dfrac{3}{2}$ hoặc $x=\dfrac{-3}{2}$.
+Vậy nghiệm của đa thức là $x=\dfrac{3}{2}$ và $x=\dfrac{-3}{2}$.
+
+##VD
+Tìm nghiệm của đa thức $B(x)=x^5+2x^2-x^5-6$.
+
+Bài giải:
+Thu gọn: $B(x)=(x^5-x^5)+2x^2-6=2x^2-6$.
+Cho $B(x)=0$
+$2x^2-6=0$
+$2x^2=6$
+$x^2=3$
+$x=\sqrt{3}$ hoặc $x=-\sqrt{3}$
+Vậy nghiệm của đa thức $B(x)$ là $x=\sqrt{3}$ và $x=-\sqrt{3}$.
+
+=== NDB03993
+@ly_thuyet:
+##TC
+- Nếu $A(x).B(x)=0$ thì $A(x)=0$ hoặc $B(x)=0$ (tích bằng $0$ khi có ít nhất một thừa số bằng $0$).
+- Đa thức không có hạng tử tự do như $x^2+5x$, $x^2-2x$, $x^3-4x$ thì đặt $x$ làm thừa số chung (tính chất phân phối) để thành tích: $x^2+5x=x.(x+5)$.
+- Thừa số chung có thể gồm cả hệ số: $2x^2-18x=2x.(x-9)$.
+- Đa thức đã là tích sẵn, như $x.(x+3)$, thì cho từng thừa số bằng $0$ ngay.
+- Nghiệm của đa thức là gộp nghiệm của mọi thừa số: $x^2-2x=x.(x-2)$ có hai nghiệm $x=0$ và $x=2$.
+
+##PP Tìm nghiệm của đa thức đưa được về dạng tích
+Cho đa thức bằng $0$.
+Đặt thừa số chung của các hạng tử để vế trái thành một tích (đa thức đã là tích thì bỏ qua bước này).
+Cho từng thừa số bằng $0$: viết "$A(x)=0$ hoặc $B(x)=0$".
+Giải từng phương trình nhận được (thừa số như $16-x^2$ thì cho $x^2=16$ rồi lấy căn bậc hai).
+Kết luận đủ mọi nghiệm đã tìm.
+
+##CY
+- Phải kết luận đủ mọi nghiệm: $x^2+5x=0$ có hai nghiệm $x=0$ và $x=-5$, không bỏ sót nghiệm $x=0$.
+- Thừa số có phân số hoặc dấu trừ thì giải cẩn thận: $\dfrac{1}{5}x-2=0$ thì $\dfrac{1}{5}x=2$ nên $x=10$; $4-x=0$ thì $x=4$.
+- Thừa số còn lại dạng $x^2-4$ hay $16-x^2$ thì không tách tiếp bằng hằng đẳng thức, mà cho $x^2=4$ (hay $x^2=16$) rồi lấy căn bậc hai.
+
+@vi_du:
+##VD
+Tìm nghiệm của đa thức $C(x)=x^2+5x$.
+
+Bài giải:
+Cho $C(x)=0$
+$x^2+5x=0$
+$x.(x+5)=0$
+Suy ra $x=0$ hoặc $x+5=0$.
+Với $x+5=0$ thì $x=-5$.
+Vậy nghiệm của đa thức $C(x)$ là $x=0$ và $x=-5$.
+
+##VD
+Tìm nghiệm của đa thức $C(x)=\left(\dfrac{1}{5}x-2\right).(4-x)$.
+
+Bài giải:
+Cho $C(x)=0$ ta có $\left(\dfrac{1}{5}x-2\right).(4-x)=0$.
+Suy ra $\dfrac{1}{5}x-2=0$ hoặc $4-x=0$.
+Với $\dfrac{1}{5}x-2=0$ thì $\dfrac{1}{5}x=2$ nên $x=10$.
+Với $4-x=0$ thì $x=4$.
+Vậy nghiệm của $C(x)$ là $x=4$ và $x=10$.
+
+##VD
+Tìm nghiệm của đa thức $E(x)=16x-x^3$.
+
+Bài giải:
+Cho $E(x)=0$ thì $16x-x^3=0$.
+Đặt $x$ làm thừa số chung: $x.(16-x^2)=0$.
+Suy ra $x=0$ hoặc $16-x^2=0$.
+Với $16-x^2=0$ thì $x^2=16$ nên $x=4$ hoặc $x=-4$.
+Vậy nghiệm của $E(x)$ là $x=0$; $x=4$ và $x=-4$.
+
+=== NDB03994
+@ly_thuyet:
+##TC
+- Đa thức không có nghiệm khi $P(x)\ne0$ với mọi giá trị của $x$.
+- Bình phương của một số luôn không âm: $x^2\ge0$, $(x-4)^2\ge0$ và $x^4=(x^2)^2\ge0$ với mọi $x$.
+- Số không âm cộng với số dương thì lớn hơn $0$: $x^2+7\ge7>0$.
+- Tổng của các số hạng không âm cộng thêm một số dương thì không nhỏ hơn số dương đó, nên lớn hơn $0$: $(x-1)^2+x^4+2024\ge2024>0$.
+
+##PP Chứng minh đa thức không có nghiệm
+Chỉ ra các số hạng là bình phương hoặc luỹ thừa bậc chẵn của biểu thức chứa $x$ (viết $x^4=(x^2)^2$ nếu cần): chúng không âm với mọi $x$.
+Cộng thêm số dương còn lại để chặn dưới giá trị của đa thức: $P(x)\ge$ (số dương) $>0$ với mọi $x$.
+Suy ra $P(x)\ne0$ với mọi giá trị của $x$.
+Kết luận đa thức không có nghiệm.
+
+##CY
+- Phải chứng minh cho mọi số $x$, không được chỉ thử vài giá trị cụ thể.
+- Đề có thể viết "Tìm nghiệm của đa thức $x^2+2$": đa thức luôn lớn hơn $0$ nên kết luận không có nghiệm.
+- Viết $\ge$ trước rồi mới đến $>0$: $x^2\ge0$ nên $x^2+2\ge2>0$.
+
+@vi_du:
+##VD
+Cho đa thức $A(x)=x^4+1$. Chứng minh đa thức $A(x)$ không có nghiệm.
+
+Bài giải:
+Vì $x^4=(x^2)^2$ nên $x^4\ge0$ với mọi $x$ (bình phương của một số luôn không âm).
+Suy ra $x^4+1\ge1>0$ với mọi $x$.
+Do đó $A(x)\ne0$ với mọi giá trị của $x$.
+Vậy đa thức $A(x)$ không có nghiệm.
+
+##VD
+Chứng minh rằng đa thức $g(x)=(x-4)^2+\dfrac{2}{5}$ không có nghiệm.
+
+Bài giải:
+Vì $(x-4)^2\ge0$ với mọi $x$ nên $g(x)=(x-4)^2+\dfrac{2}{5}\ge\dfrac{2}{5}>0$ với mọi $x$.
+Do đó $g(x)\ne0$ với mọi $x$.
+Vậy đa thức $g(x)$ không có nghiệm.
+
+##VD
+Chứng minh rằng đa thức $h(x)=(x-1)^2+x^4+2024$ không có nghiệm.
+
+Bài giải:
+Vì $(x-1)^2\ge0$ và $x^4=(x^2)^2\ge0$ với mọi $x$ nên $h(x)\ge2024>0$ với mọi $x$.
+Do đó $h(x)\ne0$ với mọi $x$.
+Vậy đa thức $h(x)$ không có nghiệm.
+
+=== NDB04009
+@ly_thuyet:
+##TC
+- Đề cho $f(a)=m$ nghĩa là thay $x=a$ vào $f(x)$ thì được $m$; mỗi giá trị đề cho là một đẳng thức chứa các hệ số.
+- Với $f(x)=ax^2+bx+c$: $f(0)=c$, $f(1)=a+b+c$, $f(-1)=a-b+c$, $f(-2)=4a-2b+c$.
+- Ba hệ số $a$, $b$, $c$ cần đủ ba điều kiện (ba giá trị đề cho) mới xác định được; chỉ có hai điều kiện thì chỉ tìm được mối liên hệ giữa các hệ số.
+- Đề nói "đa thức bậc hai" thì viết $M(x)=ax^2+bx+c$ với $a\ne0$.
+- Cộng hoặc trừ hai đẳng thức vế theo vế để khử bớt một ẩn.
+
+##PP Tìm hệ số khi biết giá trị của đa thức tại một số điểm
+Viết đa thức ở dạng tổng quát với các hệ số chưa biết, ví dụ $f(x)=ax^2+bx+c$.
+Thay $x=0$ trước để có ngay hệ số tự do, rồi thay các giá trị $x$ còn lại và cho bằng giá trị đề cho.
+Thay hệ số vừa tìm vào các đẳng thức còn lại, rút gọn để có hai đẳng thức hai ẩn.
+Cộng hoặc trừ hai đẳng thức vế theo vế để tìm một hệ số, thế vào đẳng thức kia để tìm hệ số còn lại.
+Viết lại đa thức hoàn chỉnh, thay ngược các giá trị đề cho để thử rồi trả lời câu hỏi của đề.
+
+##CY
+- Có thể một hệ số bằng $0$ (ví dụ $a=0$): đa thức không còn là bậc hai nhưng vẫn tính tiếp bình thường.
+- Chú ý luỹ thừa của số âm: $f(-2)=a.(-2)^2+b.(-2)+c=4a-2b+c$.
+- Thử lại bằng cách thay ngược các giá trị đề cho để chắc các hệ số đúng.
+
+@vi_du:
+##VD
+Cho đa thức $f(x)=ax^2+bx+c$. Tìm các hệ số $a$, $b$, $c$ biết $f(0)=2$; $f(1)=7$; $f(-2)=-14$.
+
+Bài giải:
+Ta có $f(0)=a.0^2+b.0+c=c$ mà $f(0)=2$ nên $c=2$.
+Ta có $f(1)=a+b+c=7$ nên $a+b=5$ (1).
+Ta có $f(-2)=4a-2b+c=-14$ nên $4a-2b=-16$, suy ra $2a-b=-8$ (2).
+Cộng (1) và (2) vế theo vế ta được $3a=-3$ nên $a=-1$.
+Thay vào (1): $b=5-(-1)=6$.
+Thử lại: $f(x)=-x^2+6x+2$ có $f(1)=-1+6+2=7$ và $f(-2)=-4-12+2=-14$.
+Vậy $a=-1$; $b=6$; $c=2$.
+
+##VD
+Cho $M(x)$ là đa thức bậc hai thoả mãn $M(0)=12$; $M(1)=6$ và $M(2)=2$. Hỏi $x=3$ có là nghiệm của đa thức $M(x)$ không? Vì sao?
+
+Bài giải:
+Vì $M(x)$ là đa thức bậc hai nên $M(x)=ax^2+bx+c$ ($a\ne0$).
+Vì $M(0)=12$ nên $c=12$.
+Vì $M(1)=6$ nên $a+b+12=6$, suy ra $a+b=-6$ (1).
+Vì $M(2)=2$ nên $4a+2b+12=2$, suy ra $2a+b=-5$ (2).
+Lấy (2) trừ (1) vế theo vế: $a=1$.
+Thay $a=1$ vào (1): $b=-7$.
+Do đó $M(x)=x^2-7x+12$.
+Thay $x=3$ vào $M(x)$: $M(3)=3^2-7.3+12=9-21+12=0$.
+Vậy $x=3$ là nghiệm của đa thức $M(x)$ vì $M(3)=0$.
+
+##VD
+Cho đa thức $f(x)=ax^2+bx+c$. Biết $f(-1)=2023$, $f(0)=2024$, $f(1)=2025$. Tính $f(2026)$.
+
+Bài giải:
+Ta có $f(0)=c=2024$.
+Ta có $f(1)=a+b+c=2025$ nên $a+b=1$ (1).
+Ta có $f(-1)=a-b+c=2023$ nên $a-b=-1$ (2).
+Cộng (1) và (2) vế theo vế ta được $2a=0$ nên $a=0$.
+Thay vào (1): $b=1$.
+Do đó $f(x)=x+2024$.
+Suy ra $f(2026)=2026+2024=4050$.
+Vậy $f(2026)=4050$.
+
+=== NDB04010
+@ly_thuyet:
+##TC
+- Đề cho $x=a$ là nghiệm của $f(x)$ thì $f(a)=0$; mỗi nghiệm cho một đẳng thức bằng $0$ chứa các hệ số.
+- Với $f(x)=ax^2+bx+c$: nhận $x=1$ làm nghiệm thì $a+b+c=0$; nhận $x=-1$ làm nghiệm thì $a-b+c=0$.
+- Cộng (hoặc trừ) hai đẳng thức vế theo vế để triệt tiêu một hệ số: $(a+b+c)+(a-b+c)=2a+2c=0$ nên $a+c=0$, tức $a$ và $c$ là hai số đối nhau.
+- Điều kiện thêm về hệ số được viết thành đẳng thức: "$a$ lớn hơn $c$ là năm đơn vị" nghĩa là $a-c=5$.
+
+##PP Tìm hệ số khi biết nghiệm của đa thức
+Với mỗi nghiệm $x=a$ đề cho, thay vào đa thức và cho bằng $0$ để lập một đẳng thức chứa các hệ số.
+Rút gọn các đẳng thức (số hạng chứa nghiệm bằng $0$ thì bỏ ngay).
+Điều kiện thêm của đề (nếu có) viết thành một đẳng thức, ví dụ $a-c=5$.
+Cộng, trừ hoặc thế các đẳng thức để tìm từng hệ số (hoặc tìm quan hệ giữa các hệ số nếu đề chỉ yêu cầu chứng minh quan hệ).
+Thay ngược để thử rồi kết luận.
+
+##CY
+- Viết đúng chiều của điều kiện: "$a$ lớn hơn $c$ là năm đơn vị" là $a-c=5$, không viết ngược.
+- Đề chỉ yêu cầu chứng minh quan hệ giữa các hệ số (như $a$ và $c$ là hai số đối nhau) thì dừng ở $a+c=0$, không cần tìm riêng từng hệ số.
+
+@vi_du:
+##VD
+Cho đa thức $f(x)=x^2+ax+b+1$ nhận $0$ và $-2$ làm nghiệm. Tìm $a$ và $b$.
+
+Bài giải:
+Vì $0$ là nghiệm của $f(x)$ nên $f(0)=0$.
+$f(0)=0^2+a.0+b+1=b+1$ nên $b+1=0$, suy ra $b=-1$.
+Vì $-2$ là nghiệm của $f(x)$ nên $f(-2)=0$.
+$f(-2)=(-2)^2+a.(-2)+b+1=4-2a+b+1=0$.
+Thay $b=-1$: $4-2a-1+1=0$ nên $4-2a=0$, suy ra $a=2$.
+Thử lại: $f(x)=x^2+2x-1+1=x^2+2x$ có $f(0)=0$ và $f(-2)=4-4=0$.
+Vậy $a=2$ và $b=-1$.
+
+##VD
+Cho đa thức $H(x)=ax^2+bx+c$. Chứng minh rằng nếu $H(x)$ nhận $1$ và $-1$ là nghiệm thì $a$ và $c$ là hai số đối nhau.
+
+Bài giải:
+Vì $1$ là nghiệm của $H(x)$ nên $H(1)=0$, tức là $a+b+c=0$ (1).
+Vì $-1$ là nghiệm của $H(x)$ nên $H(-1)=0$, tức là $a-b+c=0$ (2).
+Cộng (1) và (2) theo vế ta được $2a+2c=0$.
+Suy ra $a+c=0$, tức là $a=-c$.
+Vậy $a$ và $c$ là hai số đối nhau.
+
+##VD
+Cho đa thức $f(x)=ax^2+bx+c$. Xác định các hệ số $a$, $b$, $c$ biết $f(-2)=0$, $f(2)=0$ và $a$ lớn hơn $c$ là năm đơn vị.
+
+Bài giải:
+Ta có $f(-2)=4a-2b+c=0$ (1).
+Ta có $f(2)=4a+2b+c=0$ (2).
+Lấy (2) trừ (1) vế theo vế ta được $4b=0$ nên $b=0$.
+Khi đó $4a+c=0$ nên $c=-4a$ (3).
+Vì $a$ lớn hơn $c$ là năm đơn vị nên $a-c=5$.
+Thay (3) vào ta được $a+4a=5$ nên $a=1$.
+Suy ra $c=-4.1=-4$.
+Thử lại: $f(x)=x^2-4$ có $f(-2)=0$, $f(2)=0$ và $a-c=1-(-4)=5$.
+Vậy $a=1$; $b=0$; $c=-4$.
+
+=== NDB04011
+@ly_thuyet:
+##TC
+- Hai đa thức $f(x)$ và $g(x)$ bằng nhau với mọi $x$ khi và chỉ khi các hệ số của các hạng tử cùng bậc của chúng bằng nhau.
+- Trước khi so sánh phải thu gọn (phá ngoặc, gộp hạng tử đồng dạng) và sắp xếp cả hai đa thức theo luỹ thừa giảm dần của biến.
+- Hạng tử có ở đa thức này mà vắng ở đa thức kia thì coi hệ số bên kia bằng $0$.
+- Hệ số tự do (hạng tử không chứa $x$) cũng được so sánh như hệ số các bậc khác.
+
+##PP Tìm hệ số để hai đa thức bằng nhau
+Thu gọn $f(x)$ và $g(x)$ bằng cách nhân phá ngoặc rồi gộp các hạng tử đồng dạng.
+Sắp xếp cả hai theo luỹ thừa giảm dần của biến, hạng tử vắng mặt coi như có hệ số $0$.
+Cho hệ số của các hạng tử cùng bậc bằng nhau để lập các phương trình chứa $a$, $b$, $c$.
+Giải từng phương trình; hệ số nào hai vế đã bằng nhau sẵn (luôn đúng) thì chỉ ghi nhận là không mâu thuẫn.
+Kết luận các giá trị tìm được.
+
+##CY
+- Hạng tử bậc hai chỉ có ở $g(x)$ nên hệ số của nó phải bằng $0$: $0=4b$, suy ra $b=0$.
+- Phá ngoặc cho đúng: $4x.(bx-1)=4b.x^2-4x$ và $4x.(x^2-1)=4x^3-4x$.
+
+@vi_du:
+##VD
+Cho $f(x)=a.x^3+4x.(x^2-1)+8$ và $g(x)=x^3+4x.(bx-1)+c-3$, trong đó $a$, $b$, $c$ là các hằng số. Xác định $a$, $b$, $c$ để $f(x)=g(x)$.
+
+Bài giải:
+Ta có $f(x)=a.x^3+4x^3-4x+8=(a+4)x^3-4x+8$.
+Ta có $g(x)=x^3+4b.x^2-4x+c-3$.
+Để $f(x)=g(x)$ thì hệ số của các hạng tử cùng bậc phải bằng nhau.
+Hệ số của $x^3$: $a+4=1$ nên $a=-3$.
+Hệ số của $x^2$: $0=4b$ nên $b=0$.
+Hệ số của $x$: $-4=-4$ (luôn đúng).
+Hạng tử tự do: $8=c-3$ nên $c=11$.
+Vậy $a=-3$; $b=0$; $c=11$.
+
+=== NDB04012
+@ly_thuyet:
+##TC
+- Phép chia đa thức một biến: $A=B.Q+R$, trong đó $A$ là đa thức bị chia, $B$ là đa thức chia, $Q$ là thương, $R$ là dư; dư $R$ có bậc nhỏ hơn bậc của $B$.
+- Nếu $R=0$ thì phép chia hết; nếu $R\ne0$ thì phép chia có dư.
+- Mỗi lượt chia: lấy hạng tử bậc cao nhất của dư chia cho hạng tử bậc cao nhất của $B$ được một hạng tử của thương, nhân nó với $B$ rồi lấy dư trừ đi tích đó.
+- Đa thức bị chia có tham số ($a$, $b$, …) thì giữ nguyên tham số như một hệ số trong suốt phép chia; dư là biểu thức theo các tham số.
+- Chia hết nghĩa là dư bằng $0$ với mọi $x$, nên mọi hệ số của dư đều bằng $0$; chia cho $x-k$ thì dư là một hằng số.
+
+##PP Tìm hệ số để chia hết hoặc có dư cho trước
+Sắp xếp đa thức bị chia theo luỹ thừa giảm dần của $x$, viết đủ các bậc (bậc thiếu viết hệ số $0$).
+Thực hiện phép chia theo từng lượt: chia hạng tử bậc cao nhất, nhân với số chia, trừ đi; giữ tham số như một hệ số.
+Dừng khi bậc của dư nhỏ hơn bậc của số chia, rồi đọc dư theo các tham số.
+Cho dư bằng đa thức đề yêu cầu (bằng $0$ nếu chia hết) và so sánh các hệ số để lập phương trình.
+Giải phương trình tìm tham số, rồi thử lại bằng $A=B.Q+R$.
+
+##CY
+- Chia hết phải được với mọi giá trị của $x$, không chỉ thay một giá trị cụ thể của $x$.
+- Hạng tử thiếu phải viết đủ: $x^3+ax+b=x^3+0x^2+ax+b$.
+- Hạng tử của thương chứa tham số (như $1-a$) thì nhân với số chia khi còn để trong ngoặc rồi mới trừ: $(1-a).(x^2-x-2)=(1-a)x^2-(1-a)x-2.(1-a)$.
+- Ở lớp 7 làm bằng phép chia đa thức như trên, chưa dùng định lí về số dư.
+
+@vi_du:
+##VD
+Tìm tham số $a$ sao cho đa thức $x^3-9x^2+3ax-1$ chia cho $x-1$ được dư $2$.
+
+Bài giải:
+Chia $x^3-9x^2+3ax-1$ cho $x-1$:
+$x^3:x=x^2$ và $x^2.(x-1)=x^3-x^2$
+$(x^3-9x^2+3ax-1)-(x^3-x^2)=-8x^2+3ax-1$
+$-8x^2:x=-8x$ và $-8x.(x-1)=-8x^2+8x$
+$(-8x^2+3ax-1)-(-8x^2+8x)=(3a-8)x-1$
+$(3a-8)x:x=3a-8$ và $(3a-8).(x-1)=(3a-8)x-(3a-8)$
+$[(3a-8)x-1]-[(3a-8)x-(3a-8)]=-1+3a-8=3a-9$
+Số dư của phép chia là $3a-9$.
+Theo đề, số dư bằng $2$ nên $3a-9=2$
+$3a=11$
+$a=\dfrac{11}{3}$
+Vậy $a=\dfrac{11}{3}$.
+
+##VD
+Xác định $a$, $b$ để đa thức $x^3+ax+b$ chia hết cho $x-2$ và chia cho $x+1$ dư $-9$.
+
+Bài giải:
+Viết $x^3+ax+b=x^3+0x^2+ax+b$.
+Chia cho $x-2$:
+$x^3:x=x^2$ và $x^2.(x-2)=x^3-2x^2$
+$(x^3+0x^2+ax+b)-(x^3-2x^2)=2x^2+ax+b$
+$2x^2:x=2x$ và $2x.(x-2)=2x^2-4x$
+$(2x^2+ax+b)-(2x^2-4x)=(a+4)x+b$
+$(a+4)x:x=a+4$ và $(a+4).(x-2)=(a+4)x-2a-8$
+$[(a+4)x+b]-[(a+4)x-2a-8]=b+2a+8$
+Số dư là $2a+b+8$. Phép chia hết nên $2a+b+8=0$, tức $2a+b=-8$ (1).
+Chia cho $x+1$:
+$x^3:x=x^2$ và $x^2.(x+1)=x^3+x^2$
+$(x^3+0x^2+ax+b)-(x^3+x^2)=-x^2+ax+b$
+$-x^2:x=-x$ và $-x.(x+1)=-x^2-x$
+$(-x^2+ax+b)-(-x^2-x)=(a+1)x+b$
+$(a+1)x:x=a+1$ và $(a+1).(x+1)=(a+1)x+a+1$
+$[(a+1)x+b]-[(a+1)x+a+1]=b-a-1$
+Số dư là $b-a-1$. Theo đề số dư bằng $-9$ nên $b-a-1=-9$, tức $-a+b=-8$ (2).
+Lấy (1) trừ (2) vế theo vế ta được $3a=0$ nên $a=0$.
+Thay $a=0$ vào (1): $b=-8$.
+Thử lại: $x^3-8=(x-2).(x^2+2x+4)$ chia hết cho $x-2$; $x^3-8=(x+1).(x^2-x+1)-9$ nên chia cho $x+1$ dư $-9$.
+Vậy $a=0$ và $b=-8$.
+
+##VD
+Tìm các số $a$, $b$ thoả mãn đa thức $x^3-ax^2+2x+b$ chia hết cho đa thức $x^2-x-2$.
+
+Bài giải:
+Thực hiện phép chia $x^3-ax^2+2x+b$ cho $x^2-x-2$.
+Chia $x^3$ cho $x^2$ được $x$.
+$x.(x^2-x-2)=x^3-x^2-2x$
+Dư thứ nhất: $(1-a)x^2+4x+b$.
+Chia $(1-a)x^2$ cho $x^2$ được $1-a$.
+$(1-a).(x^2-x-2)=(1-a)x^2-(1-a)x-2.(1-a)$
+Dư thứ hai: $(5-a)x+(b+2-2a)$.
+Dư có bậc nhỏ hơn bậc của số chia nên phép chia dừng.
+Để chia hết thì dư bằng $0$ với mọi $x$.
+Do đó $5-a=0$ và $b+2-2a=0$.
+Từ $5-a=0$ suy ra $a=5$.
+Thay $a=5$ vào $b+2-2a=0$ ta được $b+2-10=0$ nên $b=8$.
+Thử lại: $x^3-5x^2+2x+8=(x^2-x-2).(x-4)$.
+Vậy $a=5$ và $b=8$.
+
+## GHI CHÚ CHO CEO
+
+Bảng nguồn từng ý (lý thuyết dạng không chép lý thuyết nhóm vì nhóm NNB02402 và NNB02407 đều trống; ý chung chỉ nêu ngắn ở từng dạng):
+
+| Dạng | Lý thuyết | Ví dụ 1 | Ví dụ 2 | Ví dụ 3 |
+|---|---|---|---|---|
+| NDB03990 | sách kì 2 tr.34–35; đề thi B023-06 Bài 8.1 (cẩn thận luỹ thừa của −1); đề thi B080-08 Đề 4 TN Câu 6 | đề thi B080-05 Bài 16.2 | đề thi B080-05 Câu 15 (đề trắc nghiệm, viết lại thành câu hỏi mở "số nào là nghiệm", giữ số liệu) | đề thi B023-04 Đề 4 Bài 2c |
+| NDB03991 | sách kì 2 tr.35 (chú ý, ví dụ a), tr.38 bài 8; đề thi B080-05 Bài 16.1a, B023-06 Bài 8.2b | đề thi B079-01 Dạng 3 Bài 2c | đề thi B080-05 Bài 16.1b | sách kì 2 tr.35 ví dụ a |
+| NDB03992 | đề thi B079-01 Dạng 3 Bài 2d, 2e, 2f; B019-13 Bài 2b; mô tả dạng (trường hợp k<0, không hằng đẳng thức) | đề thi B019-03 Bài 2.3 | đề thi B079-01 Dạng 3 Bài 2e | đề thi B019-13 Bài 2b |
+| NDB03993 | sách kì 2 tr.35 (chú ý và ví dụ c); đề thi B019-13 Bài 2c, B023-09 Bài 5c và 5e | đề thi B019-13 Bài 2c | đề thi B023-09 Bài 5c | sách kì 2 tr.37 bài 3e (cũng là x³ − 4x trong mô tả dạng) |
+| NDB03994 | sách kì 2 tr.37 bài 7; đề thi B076-09 Bài 5, B023-06 Bài 8.3, B023-10 Bài 5f | đề thi B076-09 Bài 5 | đề thi B023-06 Bài 8.3b | đề thi B023-06 Bài 8.3c |
+| NDB04009 | sách kì 2 tr.34 (giá trị của đa thức); đề thi B023-02 Bài 45, B023-04 Đề 3 Bài 5.2b, B023-04 Đề 4 Bài 5 | mô tả dạng (số liệu trùng đề thi B023-02 Bài 44a) | đề thi B023-04 Đề 4 Bài 5 | đề thi B023-02 Bài 45 |
+| NDB04010 | sách kì 2 tr.34–35; đề thi B023-06 Bài 17, B023-02 Bài 44b | mô tả dạng | đề thi B023-06 Bài 17 | đề thi B023-02 Bài 44b |
+| NDB04011 | đề thi B023-02 Bài 46 (mấu chốt và chú ý); sách kì 2 không có bài này | đề thi B023-02 Bài 46 | — | — |
+| NDB04012 | sách kì 2 tr.48 (A = B.Q + R); đề thi B019-11 Câu 2.1, B023-02 Đề 5 Câu 5, Bài 8 | đề thi B019-11 Câu 2.1 | mô tả dạng | đề thi B023-02 Đề 5 Câu 5 |
+
+THIẾU NGUỒN:
+- NDB04011: trong hồ sơ chỉ có MỘT câu đề thi đúng dạng (B023-02 Bài 46, hai bản trùng đề) và sách kì 2 không có bài "hai đa thức bằng nhau", nên chỉ viết MỘT ví dụ. Không tự đặt đề thứ hai.
+- Chuyên đề nâng cao Đại số 7 (nang-cao.pdf) chỉ có phần số hữu tỉ, số thực, không có đa thức, nên không dùng cho lượt này.
+
+CẦN HÌNH: Không.
+
+Chỗ mơ hồ / cần CEO xem:
+- Sách kì 2 (hk2.pdf) là tài liệu dạy thêm của thầy Cường Pleiku, không phải SGK; các ý ##TC lấy từ tr.34–35, tr.38, tr.48 của sách này và từ phần "Mấu chốt" của các câu đề thi đã soát.
+- NDB03990 ví dụ 2: câu gốc là trắc nghiệm A–D; đã đổi thành "trong các số −1; 0; 1; 2, số nào là nghiệm" để $F(x)$ còn nghiệm $-\dfrac{1}{2}$ không thuộc danh sách vẫn đúng đề.
+- NDB03991: mô tả dạng nêu "M(x) = A(x) + B(x) = −2x + 7" (cộng hai đa thức rồi tìm nghiệm) nhưng hồ sơ không có câu đề thi thật nào như vậy; ví dụ 3 dùng bài sách tr.35 (phá ngoặc rồi cho bằng 0) để phủ ý "thu gọn xong còn bậc nhất".
+- NDB03992: chưa có ví dụ cho trường hợp $k<0$ (vô nghiệm) vì nguồn của trường hợp đó đã xếp ở NDB03994; lý thuyết có nêu ý này.
+- NDB04009 và NDB04010: câu B023-02 Bài 44 (ý a và ý b) trong hồ sơ được trạm phân dạng xếp vào NDB04010, nhưng ý a ("f(0)=2; f(1)=7; f(−2)=−14") đúng y mô tả NDB04009. Ví dụ 1 của NDB04009 dùng số liệu ý a (nguồn ghi "mô tả dạng"); ví dụ 3 của NDB04010 dùng ý b.
+- NDB04010 ví dụ 1 lấy số liệu từ mô tả dạng ("x² + ax + b + 1 nhận 0 và −2 làm nghiệm"), không có câu đề thi tương ứng trong hồ sơ; lời giải tự viết và đã thử lại bằng máy. Câu B023-02 Đề 6 Câu 5 ($b=1\pm\sqrt{3}$, đề có thể in nhầm) không dùng làm ví dụ.
+- NDB04012 ví dụ 2 lấy số liệu từ mô tả dạng; kết quả $a=0$, $b=-8$ (đa thức là $x^3-8$) vẫn đúng đề nhưng $a=0$ nhìn hơi "lạ". Có thể thay bằng sách kì 2 tr.49 bài 5 ($A(x)=x^4-x^3+6x^2-x+m$ chia hết cho $x^2-x+5$, được $m=5$) nếu CEO muốn số liệu đẹp hơn. Ví dụ không dùng: B019-10 ($M(x)=ax+b$), B023-02 Bài 9 (hai phép chia, quá dài). Trạm soát: hồ sơ còn câu đề thật B023-02 Bài 8 ($x^3+ax+b$ chia hết cho $x^2-3x+2$, được $a=-7$, $b=6$) chưa dùng; theo thứ tự nguồn đề thật đứng trước mô tả dạng, nhưng ví dụ 3 đã là chia cho đa thức bậc hai nên giữ ví dụ 2 (chia cho $x-2$, $x+1$) để có đủ hai kiểu số chia — CEO chọn.
+- Ví dụ NDB04012 trình bày phép chia theo từng lượt bằng lời, không dựng bảng đặt tính; không dùng định lí về số dư (lớp 7 chưa học).

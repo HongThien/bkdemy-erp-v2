@@ -1,0 +1,383 @@
+=== NDB03977
+@ly_thuyet:
+##TC
+- Biểu thức số là biểu thức chỉ gồm các số nối với nhau bởi các phép tính (cộng, trừ, nhân, chia, luỹ thừa), không có chữ đại diện cho số.
+- Biểu thức đại số là biểu thức chứa các số và các chữ liên hệ với nhau bởi các phép tính. Các chữ dùng để thay thế hoặc đại diện cho một số nào đó gọi là các biến số (gọi tắt là biến).
+
+##PP Nhận biết biểu thức số, biểu thức đại số
+Xét từng biểu thức xem có chữ cái đại diện cho số hay không
+Biểu thức chỉ gồm các số và các phép tính (không có chữ) là biểu thức số
+Biểu thức có chứa chữ là biểu thức đại số, nên bị loại khi đề hỏi biểu thức số
+Chọn hoặc đếm các biểu thức đúng theo yêu cầu của đề
+
+##CY
+Chỉ cần có một chữ xuất hiện ở bất kì chỗ nào (kể cả trong ngoặc như $3(2a+b)$) thì biểu thức đó không còn là biểu thức số.
+Biểu thức chỉ gồm các số dù có phân số, số âm hay dấu ngoặc vẫn là biểu thức số.
+
+@vi_du:
+##VD
+Biểu thức nào sau đây là biểu thức số?
+A. $20-4:2$.
+B. $x^3$.
+C. $2+y$.
+D. $3(2a+b)$.
+
+Bài giải:
+Biểu thức số chỉ gồm các số nối với nhau bởi các phép tính, không có chữ đại diện cho số.
+Phương án A chỉ gồm các số $20$, $4$, $2$ và các phép tính nên là biểu thức số.
+Phương án B có chữ $x$ nên không phải biểu thức số.
+Phương án C có chữ $y$ nên không phải biểu thức số.
+Phương án D có các chữ $a$, $b$ nên không phải biểu thức số.
+Vậy biểu thức số là $20-4:2$. Chọn A.
+
+##VD
+Biểu thức nào sau đây là biểu thức số?
+A. $3x+1$
+B. $2xy$
+C. $\dfrac{1}{3}-\dfrac{5}{6}:2$
+D. $2(x+y)$
+
+Bài giải:
+Phương án A có chữ $x$ nên là biểu thức đại số, không phải biểu thức số.
+Phương án B có các chữ $x$, $y$ nên không phải biểu thức số.
+Phương án D có các chữ $x$, $y$ nên không phải biểu thức số.
+Phương án C chỉ gồm các số $\dfrac{1}{3}$; $\dfrac{5}{6}$; $2$ nối với nhau bởi các phép tính nên là biểu thức số.
+Vậy biểu thức số là $\dfrac{1}{3}-\dfrac{5}{6}:2$. Chọn C.
+
+=== NDB03978
+@ly_thuyet:
+##TC
+- Viết biểu thức đại số là dùng chữ thay cho số chưa biết rồi nối với các số bằng các phép tính theo đúng lời mô tả hoặc tình huống của đề.
+- Dịch từ ngữ sang phép tính: "tổng" là cộng, "hiệu" là trừ, "tích" là nhân, "thương" là chia, "nửa" là nhân với $\dfrac{1}{2}$, "bình phương" là luỹ thừa bậc hai.
+- Các công thức thường dùng: quãng đường bằng vận tốc nhân thời gian; chu vi hình chữ nhật bằng hai lần tổng chiều dài và chiều rộng; số tiền bằng đơn giá nhân số lượng.
+- Biểu thức biểu thị đại lượng có đơn vị thì ghi đơn vị đo ngay sau biểu thức.
+
+##PP Viết biểu thức đại số từ lời mô tả hoặc tình huống
+Đọc đề, xác định chữ nào thay cho đại lượng nào và đơn vị của từng đại lượng
+Tìm mối liên hệ giữa các đại lượng: công thức quen thuộc hoặc phép tính nêu trong lời mô tả
+Viết riêng từng phần nhỏ (từng khoản tiền, từng quãng đường, tổng, hiệu, nửa tổng…)
+Nối các phần bằng phép tính đúng như đề, đặt ngoặc đúng chỗ rồi ghi đơn vị
+
+##CY
+Khi một phần của biểu thức là tổng hoặc hiệu mà còn nhân với số khác thì phải đặt ngoặc, chẳng hạn chu vi hình chữ nhật là $2.(a+3)$ chứ không phải $2.a+3$.
+Với đề cho "còn thừa", "còn lại" thì số tiền ban đầu bằng số tiền đã trả cộng số tiền còn thừa.
+
+@vi_du:
+##VD
+Viết biểu thức đại số biểu thị:
+a) Nửa hiệu của $a$ và $b$;
+b) Tích của nửa tổng $a$ và $b$ với hiệu $a$ và $b$.
+
+Bài giải:
+a) Hiệu của $a$ và $b$ là $a-b$.
+Nửa hiệu của $a$ và $b$ là $\dfrac{1}{2}.(a-b)$.
+b) Tổng của $a$ và $b$ là $a+b$ nên nửa tổng của $a$ và $b$ là $\dfrac{1}{2}.(a+b)$.
+Hiệu của $a$ và $b$ là $a-b$.
+Tích của nửa tổng $a$ và $b$ với hiệu $a$ và $b$ là $\dfrac{1}{2}.(a+b).(a-b)$.
+Vậy a) $\dfrac{1}{2}.(a-b)$; b) $\dfrac{1}{2}.(a+b).(a-b)$.
+
+##VD
+Lan được mẹ cho tiền mua vở. Bạn Lan đã mua $x$ quyển vở với giá $15$ nghìn đồng một quyển. Khi trả tiền, bạn Lan còn thừa $5$ nghìn đồng. Viết biểu thức đại số biểu thị số tiền bạn Lan được mẹ cho.
+
+Bài giải:
+Số tiền mua $x$ quyển vở là $15.x=15x$ (nghìn đồng).
+Số tiền bạn Lan được mẹ cho bằng số tiền đã trả cộng với số tiền còn thừa nên là $15x+5$ (nghìn đồng).
+Vậy biểu thức biểu thị số tiền bạn Lan được mẹ cho là $15x+5$ (nghìn đồng).
+
+##VD
+Viết biểu thức biểu thị tổng quãng đường đi được của một người biết rằng người đó đi xe đạp trong $x$ (h) với vận tốc $15$ (km/h) sau đó đi bộ với vận tốc $6$ (km/h) trong $y$ (h).
+
+Bài giải:
+Quãng đường đi xe đạp trong $x$ giờ với vận tốc $15$ km/h là $15.x=15x$ (km).
+Quãng đường đi bộ trong $y$ giờ với vận tốc $6$ km/h là $6.y=6y$ (km).
+Tổng quãng đường đi được là tổng hai quãng đường trên, tức là $15x+6y$ (km).
+Vậy biểu thức biểu thị tổng quãng đường là $15x+6y$ (km).
+
+=== NDB03979
+@ly_thuyet:
+##TC
+- Muốn tính giá trị của một biểu thức đại số tại những giá trị cho trước của biến, ta thay giá trị của mỗi biến vào biểu thức rồi thực hiện các phép tính.
+- Khi thay giá trị của biến là số âm (hoặc phân số) thì phải đặt giá trị đó trong ngoặc.
+- Thứ tự thực hiện phép tính: trong ngoặc trước, rồi luỹ thừa, rồi nhân chia, cuối cùng cộng trừ.
+
+##PP Tính giá trị của biểu thức đại số
+Viết lại biểu thức, thay giá trị của mỗi biến vào đúng vị trí của biến đó (số âm, phân số đặt trong ngoặc)
+Tính luỹ thừa và các phép tính trong ngoặc trước
+Thực hiện các phép nhân, chia để tìm giá trị từng hạng tử
+Cộng trừ các kết quả từ trái sang phải rồi kết luận
+
+##CY
+Với $x=-1$ thì $x^2=(-1)^2=1$ (luỹ thừa bậc chẵn của số âm là số dương), còn luỹ thừa bậc ba của số âm là số âm.
+Biểu thức có nhiều hạng tử thì tính giá trị từng hạng tử rồi mới cộng trừ, không bỏ sót dấu của hạng tử.
+
+@vi_du:
+##VD
+Tính giá trị của biểu thức $A=x^2-5x+2$ tại $x=-1$.
+
+Bài giải:
+Thay $x=-1$ vào biểu thức $A$, ta được:
+$A=(-1)^2-5.(-1)+2$
+$A=1+5+2$
+$A=8$
+Vậy giá trị của $A$ tại $x=-1$ là $8$.
+
+##VD
+Tính giá trị của biểu thức sau: $Q=x^2y+xy^3$ tại $x=\dfrac{1}{2}$; $y=-4$.
+
+Bài giải:
+Thay $x=\dfrac{1}{2}$, $y=-4$ vào biểu thức $Q$, ta được:
+$Q=\left(\dfrac{1}{2}\right)^2.(-4)+\dfrac{1}{2}.(-4)^3$
+Tính từng hạng tử: $\left(\dfrac{1}{2}\right)^2.(-4)=\dfrac{1}{4}.(-4)=-1$ và $\dfrac{1}{2}.(-4)^3=\dfrac{1}{2}.(-64)=-32$.
+$Q=-1+(-32)=-33$
+Vậy giá trị của $Q$ tại $x=\dfrac{1}{2}$; $y=-4$ là $-33$.
+
+=== NDB03980
+@ly_thuyet:
+##TC
+- Bài toán thực tế thường có hai ý: ý đầu lập biểu thức đại số theo chữ mà đề cho; ý sau thay giá trị cụ thể của chữ vào biểu thức vừa lập để tính (thay số, số âm hoặc phân số đặt trong ngoặc).
+- Tổng số tiền phải trả bằng tổng số tiền của từng loại hàng, mỗi loại bằng đơn giá nhân số lượng.
+- Giá sau khi giảm $p\%$ bằng giá gốc nhân $(100\%-p\%)$.
+- So sánh số tiền cần trả với số tiền mang theo: số tiền cần trả nhỏ hơn hoặc bằng thì đủ, lớn hơn thì không đủ.
+
+##PP Lập biểu thức rồi thay số để trả lời bài toán thực tế
+Ý a: viết từng khoản (đơn giá nhân số lượng, giá sau giảm…) theo chữ của đề
+Ý a: cộng trừ các khoản thành một biểu thức đại số, thu gọn nếu có thể và ghi đơn vị
+Ý b: thay giá trị của chữ vào đúng biểu thức vừa lập rồi tính (không tính lại từ đầu)
+Ý b: so sánh với số tiền mang theo (nếu đề hỏi đủ hay không) và trả lời bằng một câu đủ ý
+
+##CY
+Các số tiền phải cùng một đơn vị (đồng hoặc nghìn đồng) trước khi cộng, so sánh.
+Giảm giá $x\%$ không phải là trừ $x$ đồng mà phải nhân giá gốc với $(100\%-x\%)$.
+Kết luận "đủ" hoặc "không đủ" phải kèm so sánh hai số cụ thể, chẳng hạn $64000>60000$.
+
+@vi_du:
+##VD
+Bạn Nam dự định mua $2$ cốc trà sữa có giá $x$ đồng/cốc và $3$ lọ sữa chua có giá $8000$ đồng/lọ.
+a) Hãy viết biểu thức đại số biểu thị số tiền bạn Nam phải trả khi mua $2$ cốc trà sữa và $3$ lọ sữa chua.
+b) Cửa hàng niêm yết giá $20000$ đồng cho một cốc trà sữa. Hỏi bạn Nam mang theo $60000$ đồng có đủ tiền mua $2$ cốc trà sữa và $3$ lọ sữa chua không? Vì sao?
+
+Bài giải:
+a) Số tiền mua $2$ cốc trà sữa là $2x$ (đồng).
+Số tiền mua $3$ lọ sữa chua là $3.8000=24000$ (đồng).
+Số tiền bạn Nam phải trả là $2x+24000$ (đồng).
+b) Thay $x=20000$ vào biểu thức $2x+24000$, ta được:
+$2.20000+24000=40000+24000=64000$ (đồng).
+Vì $64000>60000$ nên số tiền bạn Nam mang theo không đủ để mua.
+Vậy biểu thức biểu thị số tiền phải trả là $2x+24000$ (đồng) và bạn Nam mang theo $60000$ đồng không đủ tiền mua $2$ cốc trà sữa và $3$ lọ sữa chua.
+
+##VD
+Bạn Khánh cần mua $4$ cái bút bi giá $x$ đồng và $3$ quyển vở, mỗi quyển vở có giá gấp $5$ lần của một cái bút bi.
+a) Viết biểu thức biểu thị số tiền bạn Khánh phải trả.
+b) Biết giá tiền mỗi cái bút bi là $3000$ đồng, bạn Khánh mang $90000$ đồng thì có đủ để mua $4$ cái bút bi và $3$ quyển vở như trên không?
+
+Bài giải:
+a) Giá một quyển vở là $5x$ (đồng).
+Số tiền mua $4$ cái bút bi là $4.x=4x$ (đồng).
+Số tiền mua $3$ quyển vở là $3.5x=15x$ (đồng).
+Số tiền bạn Khánh phải trả là $4x+15x=19x$ (đồng).
+b) Với $x=3000$, số tiền phải trả là $19.3000=57000$ (đồng).
+Vì $57000<90000$ nên bạn Khánh mang $90000$ đồng thì đủ để mua.
+Vậy biểu thức biểu thị số tiền phải trả là $19x$ (đồng) và bạn Khánh mang $90000$ đồng thì đủ tiền mua.
+
+##VD
+Nhân dịp lễ $30/4$ một cửa hàng đưa ra chương trình khuyến mãi giảm giá cho mặt hàng áo sơ mi và áo phông. Biết áo sơ mi đúng giá là $250000$ đồng, áo phông đúng giá là $200000$ đồng.
+a) Nếu áo sơ mi được giảm giá $x\%$, áo phông được giảm giá $2x\%$. Hãy viết biểu thức biểu thị giá tiền của mỗi loại áo sau khi giảm.
+b) Bác Hùng muốn mua $2$ chiếc áo sơ mi và $3$ chiếc áo phông trong những ngày được khuyến mãi thì phải trả số tiền là bao nhiêu nếu $x=10$?
+
+Bài giải:
+a) Giá áo sơ mi sau khi giảm $x\%$ là:
+$250000.(100\%-x\%)=250000.\dfrac{100-x}{100}=250000-2500x$ (đồng).
+Giá áo phông sau khi giảm $2x\%$ là:
+$200000.(100\%-2x\%)=200000.\dfrac{100-2x}{100}=200000-4000x$ (đồng).
+b) Với $x=10$:
+giá một chiếc áo sơ mi là $250000-2500.10=225000$ (đồng);
+giá một chiếc áo phông là $200000-4000.10=160000$ (đồng).
+Số tiền bác Hùng phải trả là $2.225000+3.160000=450000+480000=930000$ (đồng).
+Vậy giá áo sơ mi và áo phông sau khi giảm lần lượt là $250000-2500x$ (đồng) và $200000-4000x$ (đồng); với $x=10$ bác Hùng phải trả $930000$ đồng.
+
+=== NDB03981
+@ly_thuyet:
+##TC
+- Đơn thức một biến là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc tích của một số với luỹ thừa với số mũ nguyên dương của biến đó.
+- Một số thực khác $0$ cũng được coi là đơn thức (số mũ của biến bằng $0$).
+- Không phải đơn thức một biến: biểu thức là tổng hoặc hiệu của nhiều hạng tử (đó là đa thức), biểu thức có biến ở mẫu hoặc dưới dấu căn, biểu thức có hai biến.
+
+##PP Nhận biết đơn thức một biến
+Xét từng biểu thức xem có phải là một số, hoặc tích của một số với luỹ thừa của biến hay không
+Loại biểu thức có phép cộng hoặc trừ giữa các hạng tử (đa thức)
+Loại biểu thức có biến ở mẫu hoặc dưới dấu căn
+Loại biểu thức có từ hai biến trở lên rồi chọn hoặc đếm theo đề (chú ý đề hỏi "là" hay "không là" đơn thức)
+
+##CY
+Hệ số có thể là phân số hay số vô tỉ, chẳng hạn $(2-\sqrt{3})y$ vẫn là đơn thức một biến vì $2-\sqrt{3}$ là một số.
+Chữ nằm trong dấu căn như $\sqrt{x}$ hoặc ở mẫu như $\dfrac{2}{x}$ không phải là luỹ thừa của biến.
+
+@vi_du:
+##VD
+Biểu thức nào sau đây là đơn thức một biến?
+A. $3x+2$
+B. $2x^2$
+C. $\dfrac{2}{x}$
+D. $\sqrt{x}$
+
+Bài giải:
+Phương án B: $2x^2$ là tích của số $2$ với luỹ thừa $x^2$ của biến $x$ nên là đơn thức một biến.
+Phương án A: $3x+2$ là tổng của hai hạng tử nên là đa thức, loại.
+Phương án C: $\dfrac{2}{x}$ có biến ở mẫu nên không phải đơn thức, loại.
+Phương án D: $\sqrt{x}$ có biến dưới dấu căn nên không phải đơn thức, loại.
+Vậy biểu thức là đơn thức một biến là $2x^2$. Chọn B.
+
+##VD
+Trong các biểu thức đại số sau đây, biểu thức nào không là đơn thức một biến:
+A. $15x+9$
+B. $(2-\sqrt{3})y$
+C. $-3$
+D. $\dfrac{-1}{3}x$
+
+Bài giải:
+Phương án B: $(2-\sqrt{3})y$ là tích của số $2-\sqrt{3}$ với biến $y$ nên là đơn thức một biến.
+Phương án C: $-3$ là một số thực khác $0$ nên được coi là đơn thức (số mũ của biến bằng $0$).
+Phương án D: $\dfrac{-1}{3}x$ là tích của số $\dfrac{-1}{3}$ với $x$ nên là đơn thức một biến.
+Phương án A: $15x+9$ là tổng của hai đơn thức $15x$ và $9$ nên là đa thức, không phải đơn thức.
+Vậy biểu thức không là đơn thức một biến là $15x+9$. Chọn A.
+
+=== NDB03982
+@ly_thuyet:
+##TC
+- Phần số đứng trước phần biến của đơn thức gọi là hệ số của đơn thức. Chẳng hạn hệ số của $x^2$ là $1$, hệ số của $-x^3$ là $-1$.
+- Bậc của đơn thức một biến (đã viết gọn) là số mũ của biến. Muốn viết gọn thì nhân các luỹ thừa cùng cơ số: $a^m.a^n=a^{m+n}$.
+- Các đơn thức có hệ số khác $0$ và cùng phần biến gọi là các đơn thức đồng dạng.
+- Muốn cộng, trừ các đơn thức đồng dạng, ta cộng, trừ các hệ số với nhau và giữ nguyên phần biến.
+
+##PP Tìm hệ số, bậc và cộng trừ đơn thức đồng dạng
+Hệ số và bậc: viết gọn đơn thức (nhân các luỹ thừa cùng cơ số bằng cách cộng số mũ)
+Hệ số là phần số đứng trước phần biến, bậc là số mũ của biến
+Cộng trừ: kiểm tra các đơn thức có cùng phần biến
+Đặt phần biến chung ra ngoài, cộng trừ các hệ số trong ngoặc rồi giữ nguyên phần biến
+
+##CY
+Phải viết gọn trước khi đọc bậc: đơn thức còn hai luỹ thừa của $x$ nhân với nhau thì bậc là tổng hai số mũ, không phải số mũ của một luỹ thừa trong đó.
+Khi cộng trừ đơn thức đồng dạng chỉ cộng trừ hệ số, phần biến $x^3$ giữ nguyên (không cộng số mũ).
+
+@vi_du:
+##VD
+Bậc của đơn thức $3x^4$ là …
+
+Bài giải:
+Đơn thức $3x^4$ có hệ số là $3$ và phần biến là $x^4$.
+Số mũ của biến $x$ là $4$.
+Vậy bậc của đơn thức $3x^4$ là $4$.
+
+##VD
+Bậc của đơn thức $\dfrac{1}{3}x^2x^3$ là:
+A. $1$
+B. $3$
+C. $4$
+D. $5$
+
+Bài giải:
+Nhân các luỹ thừa cùng cơ số $x$ bằng cách cộng số mũ:
+$\dfrac{1}{3}x^2x^3=\dfrac{1}{3}x^{2+3}=\dfrac{1}{3}x^5$
+Đơn thức $\dfrac{1}{3}x^5$ có số mũ của biến là $5$ nên có bậc là $5$.
+Vậy bậc của đơn thức là $5$. Chọn D.
+
+##VD
+Tính tổng $3x^3+5x^3+\left(-\dfrac{1}{2}\right)x^3$
+A. $\dfrac{15}{2}x^3$
+B. $15x^3$
+C. $\dfrac{7}{2}x^3$
+D. $7x^3$
+
+Bài giải:
+Ba đơn thức đều có phần biến $x^3$ nên là các đơn thức đồng dạng.
+Cộng các hệ số và giữ nguyên phần biến:
+$3x^3+5x^3+\left(-\dfrac{1}{2}\right)x^3=\left(3+5-\dfrac{1}{2}\right)x^3$
+$=\dfrac{15}{2}x^3$
+Vậy tổng là $\dfrac{15}{2}x^3$. Chọn A.
+
+=== NDB03983
+@ly_thuyet:
+##TC
+- Muốn nhân hai đơn thức, ta nhân hệ số với hệ số và nhân phần biến với phần biến.
+- Các công thức luỹ thừa dùng khi nhân: $a^m.a^n=a^{m+n}$; $(a.b)^n=a^n.b^n$; $(a^n)^m=a^{n.m}$.
+- Bậc của tích (đã thu gọn) bằng tổng các số mũ của biến trong các đơn thức đem nhân.
+
+##PP Nhân hai (hoặc nhiều) đơn thức
+Viết rõ hệ số của từng thừa số (chú ý $x$ có hệ số $1$ và $-x^2$ có hệ số $-1$)
+Nhóm các hệ số lại với nhau và các luỹ thừa của biến lại với nhau
+Nhân các hệ số (chú ý dấu của tích, rút gọn phân số)
+Nhân các luỹ thừa cùng cơ số bằng cách cộng số mũ rồi ghép hệ số với phần biến (đọc bậc nếu đề hỏi)
+
+##CY
+Nhân các luỹ thừa cùng cơ số thì cộng số mũ (không nhân số mũ): $x^2.x^3=x^5$ chứ không phải $x^6$.
+Biến không ghi số mũ có số mũ là $1$, chẳng hạn $x^3.x=x^4$.
+Tích hệ số phân số phải rút gọn đến tối giản.
+
+@vi_du:
+##VD
+Tích của hai đơn thức $7x^2$ và $3x$ là:
+A. $-12x^3$
+B. $21x^3$
+C. $12x^2$
+D. $8x^3$
+
+Bài giải:
+Nhóm hệ số và phần biến:
+$7x^2.3x=(7.3).(x^2.x)$
+Nhân các hệ số được $7.3=21$ và nhân các luỹ thừa của $x$ được $x^2.x=x^{2+1}=x^3$.
+$7x^2.3x=21x^3$
+Vậy tích của hai đơn thức là $21x^3$. Chọn B.
+
+##VD
+Thực hiện phép tính: $\dfrac{-4}{7}x^3.\dfrac{21}{8}x^5$
+
+Bài giải:
+Nhóm hệ số và phần biến:
+$\dfrac{-4}{7}x^3.\dfrac{21}{8}x^5=\left(\dfrac{-4}{7}.\dfrac{21}{8}\right).(x^3.x^5)$
+Nhân hai hệ số: $\dfrac{-4}{7}.\dfrac{21}{8}=\dfrac{-84}{56}=-\dfrac{3}{2}$.
+Nhân hai luỹ thừa của $x$: $x^3.x^5=x^{3+5}=x^8$.
+$\dfrac{-4}{7}x^3.\dfrac{21}{8}x^5=-\dfrac{3}{2}x^8$
+Vậy $\dfrac{-4}{7}x^3.\dfrac{21}{8}x^5=-\dfrac{3}{2}x^8$.
+
+##VD
+Thu gọn và tìm bậc của đơn thức $-2x.(-x^2).\dfrac{3}{5}x^3$
+
+Bài giải:
+Nhận ra $-x^2$ có hệ số là $-1$, rồi nhóm các hệ số và các luỹ thừa của $x$:
+$-2x.(-x^2).\dfrac{3}{5}x^3=\left[(-2).(-1).\dfrac{3}{5}\right].(x.x^2.x^3)$
+Nhân ba hệ số: $(-2).(-1).\dfrac{3}{5}=2.\dfrac{3}{5}=\dfrac{6}{5}$.
+Nhân các luỹ thừa của $x$: $x.x^2.x^3=x^{1+2+3}=x^6$.
+$-2x.(-x^2).\dfrac{3}{5}x^3=\dfrac{6}{5}x^6$
+Đơn thức $\dfrac{6}{5}x^6$ có số mũ của biến là $6$ nên có bậc là $6$.
+Vậy đơn thức thu gọn là $\dfrac{6}{5}x^6$ và có bậc $6$.
+
+## GHI CHÚ CHO CEO
+
+**Nguồn từng ý** (đề thi = câu trong hồ sơ dạng, giữ nguyên số liệu của đề; sách kì 2 = `hk2.pdf`, chữ số trang là trang PDF)
+
+| Dạng | Lý thuyết | Ví dụ 1 | Ví dụ 2 | Ví dụ 3 |
+|---|---|---|---|---|
+| NDB03977 | đề thi B019-02 Câu 6 / B019-05 Câu 6 / B019-06 Câu 3 (phần Mấu chốt); biểu thức đại số, biến: sách kì 2 tr.27 | đề thi B019-02 Câu 6 (mã đề 702) | đề thi B019-06 Câu 3 (đề số 01) | không có |
+| NDB03978 | sách kì 2 tr.27; bảng dịch từ ngữ: sách kì 2 tr.28 Dạng 1 Bài 1 + mô tả dạng; công thức quãng đường / chu vi / tiền: đề thi B023-06 Bài 1a, B080-08 Đề 2 TN Bài 1 Câu 3, B019-09 Bài 1; bẫy "còn thừa": đề thi B023-04 Đề 1 Bài 3.2 | sách kì 2 tr.28 Dạng 1 Bài 1 (4), (5) | đề thi B023-04 Đề 1 Bài 3.2 | đề thi B023-06 Bài 1b |
+| NDB03979 | sách kì 2 tr.27 (thay giá trị, chú ý số âm); thứ tự phép tính và bẫy luỹ thừa: đề thi B080-05 Câu 13, Đại Bài 13b; B080-08 Đề 1 TL Bài 2.1 | đề thi B080-08 Đề 1 TL Bài 2.1 | đề thi B080-05 Đại Bài 13b | không có |
+| NDB03980 | tổng tiền, so sánh đủ / không đủ: đề thi B019-09 Bài 1; giảm giá $p\%$: đề thi B023-09 Bài 10; thay số vào biểu thức: sách kì 2 tr.27 | đề thi B019-09 Bài 1 | đề thi B023-09 Bài 9 | đề thi B023-09 Bài 10 |
+| NDB03981 | sách kì 2 tr.31 (định nghĩa, chú ý số thực khác 0 là đơn thức); các trường hợp loại: đề thi B019-14 Câu 2, B023-09 Đề mẫu Câu 1 | đề thi B019-14 Câu 2 | đề thi B023-09 Câu 9 | không có |
+| NDB03982 | sách kì 2 tr.31 (hệ số), tr.32 (đơn thức đồng dạng, cộng trừ), tr.43 (luỹ thừa cùng cơ số); bậc đơn thức một biến: đề thi B080-08 Đề 1 TN Bài 2a, B079-01 Câu 19 | đề thi B080-08 Đề 1 TN Bài 2a | đề thi B079-01 Câu 19 | đề thi B079-01 Câu 20 |
+| NDB03983 | sách kì 2 tr.43 (quy tắc nhân đơn thức, công thức luỹ thừa); bậc của tích: đề thi B080-08 Đề 3 TL Bài 2.1 | đề thi B019-07 Câu 2 | đề thi B023-09 Bài 6a | đề thi B080-08 Đề 3 TL Bài 2.1 |
+
+**THIẾU NGUỒN:** Không dạng nào thiếu nguồn để soạn 2 ví dụ. Chỗ mô tả có mà nguồn chưa có ví dụ (không đủ để gọi là thiếu dạng):
+- NDB03983: mô tả nêu "luỹ thừa của một đơn thức rồi nhân" nhưng hồ sơ không có câu đề thi nào thuộc kiểu này (vd $(2x^2)^3.x$). Lý thuyết có công thức $(a.b)^n=a^n.b^n$ (sách tr.43), ví dụ thì chưa có.
+- NDB03982: mô tả nêu "Hệ số của đơn thức $-5x^4$ là…" và "$-3x^2-x^2$", hồ sơ không có câu đề thi tương ứng; ví dụ 1 dùng câu "Bậc của đơn thức $3x^4$" (đề thi) và ghi luôn hệ số $3$ trong lời giải. Chưa có ví dụ hệ số âm.
+- NDB03977: 3 câu đề thi đều ở chiều "chọn biểu thức số"; chưa có câu chiều "chọn biểu thức đại số" hay "chỉ ra biến của biểu thức". Hai ví dụ chỉ khác nhau ở độ khó của số (số nguyên và phân số).
+
+**CẦN HÌNH:** Không.
+
+**Chỗ mơ hồ / cần trưởng khối duyệt:**
+- NDB03977: sách kì 2 không định nghĩa "biểu thức số" (chỉ có định nghĩa biểu thức đại số, tr.27). Ý "biểu thức số" trong ##TC lấy từ phần Mấu chốt trong lời giải các câu đề thi B019-02, B019-05, B019-06.
+- NDB03978: ý "tổng, hiệu, tích, thương, nửa, bình phương" trong ##TC là bảng dịch từ ngữ rút từ danh sách bài tập sách tr.28 và mô tả dạng, sách không viết thành mục lý thuyết riêng.
+- NDB03978 ví dụ 1: ghép hai ý (4) và (5) của sách tr.28 Bài 1 vào một đề; sách không có lời giải mẫu nên lời giải tự viết, kiểm bằng máy với nhiều cặp $(a;b)$.
+- NDB03980: đề B023-09 Bài 9 gốc in "…như trên không biết giá tiền mỗi cái bút bi là $3000$ đồng" (thiếu dấu phẩy, không đổi số liệu); đã tách thành "Biết giá … không?" để đề tự đủ. Đề Bài 10 gốc không có dấu chấm cuối câu, thêm dấu chấm.
+- NDB03981 ví dụ 2: đề B023-09 Câu 9 coi $-3$ là đơn thức (hằng), theo chú ý sách tr.31 "một số thực khác $0$ được coi là đơn thức"; câu B019-04 (đếm đơn thức, có $5xy$, đáp án in lệch SGK) không dùng.
+- NDB03979: câu đề thi B080-05 Câu 13 (TN, $2x(x^2+y)$) và B080-04 Bài 8.1a, 8.1c còn là nguồn dự phòng, không dùng vì đã đủ hai ví dụ tự luận.
+- Trạm soát (01/12): đã mở sách kì 2 tr.27, 28, 31, 32, 43, 44, 45 — không có bài "luỹ thừa của một đơn thức rồi nhân" (NDB03983) và không có bài tìm hệ số âm (NDB03982) ngoài các ví dụ minh hoạ trong phần lý thuyết sách; giữ nguyên, chờ trưởng khối.
+- Số ví dụ: NDB03978, NDB03980, NDB03982, NDB03983 có 3 ví dụ (tối đa theo luật khối 7, để phủ đủ các kiểu nêu trong mô tả dạng); NDB03977, NDB03979, NDB03981 có 2 ví dụ.

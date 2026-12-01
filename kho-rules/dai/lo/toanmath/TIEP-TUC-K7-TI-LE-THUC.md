@@ -2,6 +2,14 @@
 
 **Bản đồ:** Thùy TỰ dựng 30/11 (không dùng bản đề xuất `ban-do-moi-k7-hk2-de-xuat.*` — Thùy: "không đạt"). Chủ đề `NCD00273` Tỉ lệ thức · 3 chuyên đề (`NCH00718/720/721`) · 10 nhóm (`NNB02343–02352`) · 27 dạng (`NDB03723–03749`). Dump: `ti-le-thuc-k7/ban-do.md`.
 
+## ✅ 01/12 (chiều, máy công ty) — SOẠN MÔ TẢ / LÝ THUYẾT / VÍ DỤ CHO 85 DẠNG K7 (CHƯA GHI DB — chờ Thùy duyệt)
+
+- Cổng B3 thiếu 85 dạng: đa thức NCD00286 (46 dạng thiếu lý thuyết + ví dụ) · xác suất NCD00287 (17) · Tỉ lệ thức NCD00273 (20 dạng thiếu mô tả + 4 ô lẻ). Dạng cũ Ch I–II (72) đã đủ.
+- Dây chuyền dùng lại của K9, đặt ở `k7-hk2/ban-do/`: `ho-so.mjs` (chỉ đọc DB → hồ sơ + câu đề thật) · `_giao-soan.md` / `_giao-soat.md` (lời giao) · `kiem.mjs` (máy kiểm khuôn) · `ghi.mjs` (chỉ ghi ô TRỐNG, mặc định ROLLBACK, giữ ghi.lock) · `duyet.mjs` (trang duyệt → `kho-rules/dai/k7-ban-do-moi-hk2-duyet.html`). Bản soạn đã soát: `k7-hk2/ban-do/ra/{D1..D5,X1,X2,T1}.txt` + `.soat.md` (8 lượt, tất cả KẾT LUẬN: ĐẠT, mọi ví dụ trạm soát tự giải lại bằng máy).
+- Kết quả: 20 mô tả · 66 lý thuyết · 146 ví dụ. Luật KHÔNG BỊA: ví dụ chỉ lấy từ câu đề thật hoặc sách kì 2. Dạng chỉ 1 ví dụ (thiếu nguồn): NDB04011, 04016, 04022, 04034, 04038, 04039 (xem mục "Cần CEO xem" của từng `.soat.md`).
+- **Việc kế tiếp:** (1) Thùy duyệt trang HTML + các điểm "Cần xem"; (2) `node kho-rules/dai/lo/toanmath/k7-hk2/ban-do/ghi.mjs ra/*.txt` chạy thử (ROLLBACK) rồi `--ghi` — CHƯA chạy lần nào (không có lệnh); (3) `node --env-file=.env scripts/kho/bdm-ly-thuyet.mjs 7` kiểm lại; chạy lại `ho-so.mjs` ⇒ cổng B3 phải hết thiếu; (4) sau đó mới phân dạng 925 câu đề thi cũ trong DB (B3).
+- Soạn bằng Sonnet, soát bằng Opus; đã chép bản soạn vào repo vì `<BK_LV>/bdm/k7` ngoài git (máy nhà không có).
+
 ## ✅ 01/12 (máy công ty) — ĐÃ ĐẨY CÂU KHÔNG HÌNH VÀO KHO (Thùy: "câu có hình tạm gác lại, đẩy các câu khác vào kho trước")
 
 - **Đã ghi DB:** 1.089 câu của 44 tệp (B076 · B079 · B080 · B019 · B022-07 · B023) — **Đại 916 · Hình 173** (1.084 câu mới, 5 câu trùng câu đã có trong kho). Kiểu ghi: **chỉ câu, CHƯA dựng đề** (`ghi.mjs --chi-cau`; Kho đề thi chưa có 44 đề này). Câu `da_duyet=false`.

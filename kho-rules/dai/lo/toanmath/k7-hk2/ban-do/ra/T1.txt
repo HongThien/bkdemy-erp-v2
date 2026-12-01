@@ -1,0 +1,192 @@
+=== NDB03723
+@mo_ta:
+Cho các cặp tỉ số (số nguyên, phân số, số thập phân, dạng a:b) ⇒ rút gọn hoặc tính từng tỉ số rồi so sánh: hai tỉ số bằng nhau thì lập thành tỉ lệ thức. Mẫu: "Cặp tỉ số nào lập thành tỉ lệ thức: 10:16 và 5/3 : 8/3?", "Tìm các tỉ số bằng nhau trong 18:24; 8/15 : 2/3; 2,7:3,6 rồi lập tỉ lệ thức". Chỉ nhận biết, không có x cần tìm (NDB03725), không cho sẵn đẳng thức hai tích (NDB03724).
+
+=== NDB03724
+@mo_ta:
+Cho một đẳng thức hai tích (vd 2.45 = 6.15; 18.(−20) = (−8).45; 4,4.1,89 = 9,9.0,84) ⇒ hoán đổi các thừa số (ngoại tỉ, trung tỉ) để viết tất cả các tỉ lệ thức có thể lập được (thường 4 tỉ lệ thức). Đề hay ghi "Lập các tỉ lệ thức có thể từ đẳng thức…". Không phải so sánh hai tỉ số có bằng nhau không (NDB03723), không có x cần tìm (NDB03725).
+
+=== NDB03725
+@mo_ta:
+Tìm số hạng x chưa biết của MỘT tỉ lệ thức: x/6 = 3/4; (x−2)/3 = 4/5; (2x−7)/6 = 4/3; 1½ : 2/3 = x : 1/9 ⇒ dùng tính chất a.d = b.c (nhân chéo) rồi giải ra x. Gồm cả bài lời văn ngắn tự lập một tỉ lệ thức (tỉ số chiều rộng : chiều dài = 2 : 3, rộng 14 cm, tìm chiều dài). Không có dãy tỉ số cùng tổng / hiệu (NDB03726).
+
+=== NDB03726
+@mo_ta:
+Tìm hai hoặc ba số khi biết dãy tỉ số bằng nhau cho thẳng dạng x/a = y/b = z/c (hay x : y : z = 5 : 4 : 6, hay (x−1)/2 = (y+3)/4 = …) cùng một tổng, hiệu hay biểu thức của chúng: x/5 = y/11 và x + y = 32; x/3 = y/5 = z/8 và x − y + z = −36 ⇒ dùng tính chất dãy tỉ số bằng nhau. Đề thuần đại số (lời văn "chia theo tỉ lệ" ⇒ NDB03741); dãy dạng tích 2x = 3y = 5z ⇒ NDB03729; hai cặp chung ẩn ⇒ NDB03727, NDB03728.
+
+=== NDB03729
+@mo_ta:
+Cho các tích bằng nhau của ba ẩn: 2x = 3y = 5z; 2a = 4b = 5c; (2/3).x = (3/4).y = (1/2).z, kèm một tổng, hiệu hay biểu thức của chúng (vd x − 4y + 6z = −11) ⇒ chia cả ba vế cho BCNN của các hệ số để đưa về dãy x/15 = y/10 = z/6 rồi áp dụng tính chất dãy tỉ số bằng nhau. Khác NDB03726: dãy chưa viết dạng x/a. Khác NDB03727: chỉ MỘT đẳng thức chung cho cả ba ẩn, không phải hai đẳng thức theo cặp.
+
+=== NDB03727
+@mo_ta:
+Cho hai đẳng thức tách rời, mỗi đẳng thức chứa hai ẩn và chung một ẩn, trong đó có đẳng thức dạng tích: 2x = 3y; 5y = 7z (hoặc x/2 = y/3; 2y = 3z), kèm tổng, hiệu hay biểu thức như x + y + z = 49 ⇒ đổi dạng tích về dạng thương (2y = 3z ⇒ y/3 = z/2), "xây cầu" cho phần của ẩn chung bằng nhau để được dãy x/a = y/b = z/c. Khác NDB03729 (một dãy 2x = 3y = 5z cho cả ba ẩn), NDB03728 (cả hai đẳng thức dạng thương).
+@vi_du:
+##VD
+Tìm $x,y,z$ biết $\dfrac{x}{2}=\dfrac{y}{3}$; $2y=3z$ và $x+y+z=49$.
+
+Bài giải:
+Từ $2y=3z$, chia hai vế cho $6$ ta được $\dfrac{y}{3}=\dfrac{z}{2}$.
+Hai đẳng thức đều có tỉ số $\dfrac{y}{3}$ nên $\dfrac{x}{2}=\dfrac{y}{3}=\dfrac{z}{2}$.
+Áp dụng tính chất của dãy tỉ số bằng nhau, ta có:
+$\dfrac{x}{2}=\dfrac{y}{3}=\dfrac{z}{2}=\dfrac{x+y+z}{2+3+2}=\dfrac{49}{7}=7$.
+Suy ra $x=2.7=14$; $y=3.7=21$; $z=2.7=14$.
+Vậy $x=14$; $y=21$; $z=14$.
+
+##VD
+Tìm $x,y,z$ biết $2x=3y$; $\dfrac{y}{3}=\dfrac{z}{2}$ và $x-y+z=21$.
+
+Bài giải:
+Từ $2x=3y$, chia hai vế cho $6$ ta được $\dfrac{x}{3}=\dfrac{y}{2}$.
+Ẩn $y$ có mặt ở cả hai tỉ lệ thức nhưng với mẫu khác nhau ($2$ và $3$), nên ta "xây cầu" bằng $\mathrm{BCNN}(2,3)=6$:
+$\dfrac{x}{3}=\dfrac{y}{2}\Rightarrow\dfrac{x}{3.3}=\dfrac{y}{2.3}$, tức là $\dfrac{x}{9}=\dfrac{y}{6}$.
+$\dfrac{y}{3}=\dfrac{z}{2}\Rightarrow\dfrac{y}{3.2}=\dfrac{z}{2.2}$, tức là $\dfrac{y}{6}=\dfrac{z}{4}$.
+Do đó $\dfrac{x}{9}=\dfrac{y}{6}=\dfrac{z}{4}$.
+Áp dụng tính chất của dãy tỉ số bằng nhau, ta có:
+$\dfrac{x}{9}=\dfrac{y}{6}=\dfrac{z}{4}=\dfrac{x-y+z}{9-6+4}=\dfrac{21}{7}=3$.
+Suy ra $x=9.3=27$; $y=6.3=18$; $z=4.3=12$.
+Vậy $x=27$; $y=18$; $z=12$.
+
+=== NDB03728
+@mo_ta:
+Cho hai tỉ lệ thức dạng thương có chung một ẩn: x/5 = y/6; y/8 = z/7 (hoặc a/10 = b/5; b/2 = c/5; x/3 = z/4; y/2 = z/3), kèm một tổng, hiệu hay biểu thức của ba ẩn (vd x + y − z = 69) ⇒ nhân tử và mẫu để phần của ẩn chung bằng nhau ("xây cầu"), gộp thành x/a = y/b = z/c rồi áp dụng tính chất dãy tỉ số bằng nhau. Trong cặp có đẳng thức dạng tích (2y = 3z) ⇒ NDB03727.
+
+=== NDB03730
+@mo_ta:
+Cho dãy tỉ số của hai số và TÍCH của chúng: x/2 = y/3 và x.y = 54; x/4 = y/3 và x.y = 12; x/y = 2/3 và xy = 24 ⇒ đặt x/a = y/b = k, thay x = a.k, y = b.k vào tích để được k² rồi tìm k (hai giá trị đối nhau ⇒ hai cặp x, y). Điều kiện thứ hai là tổng / hiệu các luỹ thừa (x² + y², x³ − y³…) ⇒ NDB03731; là tổng / hiệu bậc nhất ⇒ NDB03726.
+
+=== NDB03731
+@mo_ta:
+Cho dãy tỉ số của hai số và TỔNG hoặc HIỆU các luỹ thừa của chúng: x/3 = y/4 và x² + y² = 100; x/3 = y/7 và x² + y² = 58; x/(−2) = y/3 và x² − y² = −45; x/3 = y/4 và x³ + y³ = 91 ⇒ đặt k hoặc bình phương / lập phương cả dãy tỉ số rồi dùng tính chất dãy tỉ số. Bậc chẵn có hai trường hợp dấu, bậc lẻ chỉ một. Điều kiện là tích x.y ⇒ NDB03730.
+
+=== NDB03732
+@mo_ta:
+Cho bảng giá trị tương ứng của x và y (x: 3; −4; 8; −7 và y: 15; −20; 40; −35), hoặc một công thức, một mô tả liên hệ ⇒ xét tỉ số y/x của các cặp giá trị (hay kiểm tra y = a.x) để kết luận x, y có phải hai đại lượng tỉ lệ thuận hay không, hoặc chọn công thức tỉ lệ thuận (đề chưa cho hệ số). Chỉ kết luận có / không, chưa tính hệ số hay giá trị cụ thể (NDB03733, NDB03734). Tích x.y không đổi ⇒ tỉ lệ nghịch (NDB03736).
+
+=== NDB03733
+@mo_ta:
+Biết x, y tỉ lệ thuận và một cặp giá trị (x = 2 thì y = −4), hoặc biết sẵn hệ số tỉ lệ ⇒ tìm hệ số a = y/x, viết công thức y = a.x (và x = (1/a).y), tính y khi biết x, tính x khi biết y; hoặc từ hệ số a tính y1, y2, y3 rồi kiểm tra y/x = a. Thường là bài ba ý a, b, c hoặc trắc nghiệm chọn hệ số / công thức. Điền bảng nhiều ô trống ⇒ NDB03734; cho hai giá trị x1, x2, y1, y2 cùng tổng / hiệu ⇒ NDB03735.
+
+=== NDB03734
+@mo_ta:
+Cho x, y tỉ lệ thuận và một bảng giá trị có nhiều ô trống ("Điền số thích hợp vào bảng"; m: 9; −12; 27; …; … và n: −3; …; …; −5; −6) ⇒ dùng một cặp đầy đủ tìm hệ số a, rồi tính các ô còn lại bằng y = a.x hoặc x = (1/a).y; thường kèm "viết công thức mô tả mối quan hệ giữa hai đại lượng". Chưa có hai giá trị x1, x2 cùng tổng / hiệu (NDB03735).
+
+=== NDB03735
+@mo_ta:
+Gọi x1, x2 là hai giá trị của x; y1, y2 là hai giá trị tương ứng của y (x, y tỉ lệ thuận) ⇒ x1/x2 = y1/y2. Cho vài giá trị và một điều kiện: x1 = 6; x2 = −9; y1 − y2 = 10, tính y1, y2 (dãy tỉ số bằng nhau); 2y1 + 3x1 = 20; x2 = −6; y2 = −4; hoặc cho 3 trong 4 giá trị, tìm giá trị còn lại; tìm m trong bảng x: 1; 3; 2 và y: −2; m; −4. Không có hệ số tỉ lệ cho trước (NDB03733).
+
+=== NDB03736
+@mo_ta:
+Cho bảng giá trị, một công thức hoặc một phát biểu ⇒ tính tích x.y của các cặp tương ứng: các tích bằng nhau thì x, y tỉ lệ nghịch (vd 20.3 = (−10).(−6) = 4.15 = 2.30 = 60), có một tích khác thì không; hoặc chọn công thức cho quan hệ tỉ lệ nghịch (x.y = 25), chọn phát biểu đúng khi x.y = a. Chỉ nhận biết, chưa tính hệ số hay giá trị cụ thể (NDB03737). Tỉ số y/x không đổi ⇒ tỉ lệ thuận (NDB03732).
+
+=== NDB03737
+@mo_ta:
+Biết x, y tỉ lệ nghịch và một cặp giá trị (x = 2 thì y = −4) hoặc công thức y = 9/x ⇒ hệ số a = x.y, công thức y = a/x, tính y khi biết x, tính x khi biết y; cho hệ số a, tính y1, y2, y3 rồi kiểm tra x.y = a. Thường là bài ba ý, hay trắc nghiệm hỏi hệ số / công thức. Điền bảng, hay trắc nghiệm cho hệ số / công thức hỏi một giá trị ⇒ NDB03738; x1, x2, y1, y2 kèm tổng / hiệu, hay cho một cặp hỏi y ở x khác ⇒ NDB03739.
+
+=== NDB03738
+@mo_ta:
+Cho x, y tỉ lệ nghịch và bảng giá trị có nhiều ô trống ("Điền số thích hợp vào bảng": m: 6; −9; −4; …; … và n: −6; …; …; 20; −12) ⇒ dùng một cặp đầy đủ tìm hệ số a = x.y rồi tính các ô còn lại bằng y = a/x, x = a/y; thường kèm viết công thức. Gồm cả câu trắc nghiệm ngắn: biết hệ số (hay công thức y = 4/x) và một giá trị, tính giá trị kia. Không có x1, x2, y1, y2 cùng tổng / hiệu (NDB03739).
+
+=== NDB03739
+@mo_ta:
+Gọi x1, x2 là hai giá trị của x; y1, y2 là hai giá trị tương ứng của y (x, y tỉ lệ nghịch) ⇒ x1.y1 = x2.y2, hay y1/y2 = x2/x1. Cho x1 = 3; x2 = 2 và 2y1 + 3y2 = −26 ⇒ tính y1, y2 (dãy tỉ số bằng nhau), rồi hệ số và công thức; hoặc cho "x = 6 thì y = 7, tìm y khi x = 3" (trắc nghiệm). Trắc nghiệm chỉ hỏi hệ số / công thức ⇒ NDB03737; cho sẵn hệ số / công thức rồi hỏi giá trị ⇒ NDB03738.
+
+=== NDB03740
+@mo_ta:
+Cho quan hệ tỉ lệ giữa ba đại lượng nối nhau qua một đại lượng chung: "y tỉ lệ nghịch với x theo hệ số −10, x tỉ lệ nghịch với z theo hệ số 30. Hỏi y tỉ lệ thuận hay nghịch với z, hệ số bao nhiêu?" ⇒ viết công thức từng cặp, thế để có công thức giữa hai đại lượng cần hỏi, nhận dạng thuận / nghịch và hệ số. Có thể là trắc nghiệm "phát biểu nào đúng". Không có số liệu lời văn (NDB03741, NDB03742).
+@ly_thuyet:
+##TC
+- Nếu $y$ tỉ lệ thuận với $x$ theo hệ số $a$ thì $y=a.x$; khi đó $x$ tỉ lệ thuận với $y$ theo hệ số $\dfrac{1}{a}$.
+- Nếu $y$ tỉ lệ nghịch với $x$ theo hệ số $a$ thì $x.y=a$, tức $y=\dfrac{a}{x}$; khi đó $x$ cũng tỉ lệ nghịch với $y$ theo hệ số $a$.
+
+##PP Bắc cầu qua đại lượng chung
+Viết công thức của từng cặp đại lượng theo đúng chiều đề cho: $y=a.x$ nếu tỉ lệ thuận, $x.y=a$ nếu tỉ lệ nghịch.
+Chọn đại lượng có mặt ở cả hai công thức (đại lượng chung) và rút nó theo đại lượng còn lại ở một công thức.
+Thế vào công thức kia (hoặc cho hai biểu thức của đại lượng chung bằng nhau) để được hệ thức giữa hai đại lượng cần hỏi.
+Rút gọn về dạng $y=k.z$ (tỉ lệ thuận, hệ số $k$) hoặc $y.z=k$ (tỉ lệ nghịch, hệ số $k$), đối chiếu định nghĩa rồi kết luận loại tỉ lệ và hệ số (thuận với thuận hay nghịch với nghịch cho thuận; thuận với nghịch cho nghịch; hệ số không đoán mà tính bằng cách thế).
+
+##CY
+- Hệ số tỉ lệ phải đi đúng chiều: "$y$ tỉ lệ thuận với $x$ theo hệ số $a$" là $y=a.x$, không phải $x=a.y$.
+- Hai quan hệ tỉ lệ nghịch nối tiếp cho quan hệ tỉ lệ THUẬN, không phải nghịch: $y=\dfrac{-10}{x}$ và $x=\dfrac{30}{z}$ cho $y=-\dfrac{1}{3}z$.
+- Đại lượng ở mẫu phải khác $0$ ($x\ne0$, $z\ne0$) khi thế.
+
+=== NDB03741
+@mo_ta:
+Bài lời văn có hai đại lượng tỉ lệ thuận: đề ghi "chia / góp vốn / thu được … tỉ lệ với 3; 4; 5" cùng một tổng hay hiệu (giấy vụn của 7A, 7B, 7C tỉ lệ với 3; 4; 5, tổng 240 kg), hoặc cùng năng suất / đơn giá (xưởng 25 và 30 công nhân, xưởng sau may nhiều hơn 20 bộ; dây thép 6 m nặng 75 g, 100 m nặng bao nhiêu g) ⇒ lập các tỉ số bằng nhau. Lời văn tỉ lệ nghịch (thời gian – số người) ⇒ NDB03742.
+
+=== NDB03742
+@mo_ta:
+Bài lời văn có hai đại lượng tỉ lệ nghịch: cùng một công việc / quãng đường / số tiền thì số người (máy) và thời gian hoàn thành, vận tốc và thời gian, đơn giá và số lượng. Mẫu: "4 thợ xây xong bức tường trong 9 ngày, 6 thợ xây trong mấy ngày?"; "ba đội cày ba cánh đồng cùng diện tích hết 3, 5, 6 ngày, đội II hơn đội III 1 máy, tính số máy mỗi đội" ⇒ x1.y1 = x2.y2 hay 3x = 5y = 6z. Chỉ "tỉ lệ với a; b; c" ⇒ NDB03741.
+
+=== NDB03747
+@ly_thuyet:
+##TC
+- Tính chất của dãy tỉ số bằng nhau: $\dfrac{a}{b}=\dfrac{c}{d}=\dfrac{e}{f}=\dfrac{a+c+e}{b+d+f}$ (với $b+d+f\ne0$ và các tỉ số có nghĩa).
+
+##PP Cộng (trừ) một số rồi xét tổng các biến
+Cộng hoặc trừ cùng một số (thường $1$ hoặc $2$) vào mỗi tỉ số của giả thiết để tử mỗi tỉ số trở thành tổng các biến: chung một tử $a+b+c$, hoặc tử là tổng hai biến.
+Nếu tử chung $a+b+c\ne0$: suy ra các mẫu bằng nhau nên $a=b=c$ (hoặc dùng tính chất dãy tỉ số bằng nhau để tìm giá trị chung), rồi thay vào biểu thức cần tính.
+Nếu $a+b+c=0$: thay mỗi tổng hai biến bằng số đối của biến còn lại rồi thay vào biểu thức cần tính.
+Đề đã cho sẵn $a+b+c\ne0$ thì chỉ xét trường hợp đầu; đề không cho thì xét cả hai trường hợp và nêu mọi giá trị có thể có.
+
+##CY
+- Đề không cho $a+b+c\ne0$ thì bắt buộc xét cả hai trường hợp; bỏ sót trường hợp tổng bằng $0$ là mất một đáp số (vd $P=8$ hoặc $P=-1$; $M=4$ hoặc $M=-4$).
+- Chỉ được suy ra "các mẫu bằng nhau" khi tử chung khác $0$.
+- Các biến ở mẫu và các mẫu trong biểu thức cần tính đều khác $0$ để biểu thức có nghĩa.
+
+=== NDB03749
+@ly_thuyet:
+##TC
+- Hai tỉ số bằng nhau và khác $0$ thì nghịch đảo của chúng cũng bằng nhau: $\dfrac{A}{B}=\dfrac{C}{D}$ suy ra $\dfrac{B}{A}=\dfrac{D}{C}$.
+- Dãy tỉ số bằng nhau: $\dfrac{a}{b}=\dfrac{c}{d}=\dfrac{a+c}{b+d}=\dfrac{a-c}{b-d}$ (các mẫu $b+d$, $b-d$ khác $0$).
+
+##PP Biến đổi giả thiết trước khi dùng tính chất dãy tỉ số
+Nhận dạng giả thiết: tỉ số có tử là tích hai biến (như $\dfrac{ab}{a+b}$) hay các biểu thức có hệ số nhân bằng nhau (như $2(x+y)=5(y+z)=3(z+x)$).
+Tỉ số có tử là tích hai biến: lấy nghịch đảo, tách $\dfrac{a+b}{ab}=\dfrac{1}{a}+\dfrac{1}{b}$ rồi so sánh từng cặp để suy ra $\dfrac{1}{a}=\dfrac{1}{b}=\dfrac{1}{c}$, tức $a=b=c$.
+Các biểu thức bằng nhau có hệ số nhân: chia cả ba vế cho BCNN của các hệ số, hoặc đặt giá trị chung bằng BCNN đó nhân với $t$ rồi rút từng tổng hai biến theo $t$.
+Dùng tính chất dãy tỉ số (trừ tử với tử, mẫu với mẫu) hoặc biểu diễn theo $t$ để tạo đúng tỉ số cần chứng minh, hoặc thay quan hệ tìm được vào biểu thức cần tính.
+
+##CY
+- Chỉ lấy nghịch đảo khi các tỉ số khác $0$.
+- Chỉ trừ tử với tử, mẫu với mẫu của hai tỉ số khi mẫu của hiệu khác $0$.
+
+## GHI CHÚ CHO CEO
+
+Lượt T1: 20 mô tả (đề xuất cho trưởng khối duyệt), 1 bộ ví dụ (NDB03727, 2 ví dụ), 3 lý thuyết (NDB03740, NDB03747, NDB03749). Mô tả viết từ ví dụ đang có trong dang.json, câu đề thật trong hồ sơ và tên dạng; luật gán 30/11 được dùng để tách dạng anh em.
+
+### Nguồn
+
+| Dạng | Lý thuyết | Ví dụ 1 | Ví dụ 2 |
+|---|---|---|---|
+| NDB03727 | nhóm đã có (không soạn) | sách kì 2 tr.11 bài 6* ý (7) | sách kì 2 tr.11 bài 6* ý (10) |
+| NDB03740 | TC: sách kì 2 tr.15 (chú ý hệ số 1/a), tr.21 (chú ý tỉ lệ nghịch); PP, CY, ý bắc cầu: đề thi B080-01 Đại số Bài 9, B080-02 Bài 9, B080-08 Đề 4 TN Câu 3, B079-04 Câu 8 + ví dụ trong mô tả dạng | đã có | đã có |
+| NDB03747 | TC: sách kì 2 tr.7 (tính chất dãy tỉ số bằng nhau); PP, CY: đề thi B080-01 Nâng cao Bài 2 và Bài 3b, B079-01 Nâng cao Bài 2, B080-04 Bài 12, B019-04 Bài 4 + ví dụ trong mô tả dạng | đã có | đã có |
+| NDB03749 | TC: sách kì 2 tr.3 (đổi chỗ ngoại tỉ, trung tỉ ⇒ đảo hai tỉ số), tr.7; PP, CY: đề thi B079-01 Đề tham khảo TL Câu 5, B080-05 Khuyến khích Bài 4, B080-08 Đề 1 TL Bài 5 + ví dụ trong mô tả dạng | đã có | đã có |
+
+Mô tả của 20 dạng (không ghi vào bảng trên): ví dụ đang có của dạng (cột vd trong dang.json) + câu đề thật trong hồ sơ `<LV>\<mã dạng>.md` + tên dạng. Dạng NDB03727 và NDB03732 không có câu đề thật nào trong hồ sơ; NDB03727 mô tả dựa vào tên dạng + sách kì 2 tr.11 bài 6*, NDB03732 dựa vào ví dụ đang có (bảng giá trị) + tên dạng.
+
+### THIẾU NGUỒN
+
+- NDB03727: nguồn chỉ có 2 bài ở sách kì 2 tr.11 bài 6* ý (7), (10), mà cả hai là MỘT đẳng thức dạng tích + MỘT tỉ lệ thức dạng thương. Không có bài nào cho hai đẳng thức đều dạng tích (kiểu 2x = 3y; 5y = 7z) trong sách kì 2, nâng cao hay đề thi thật. Nếu trưởng khối hiểu "cặp dạng tích" theo nghĩa chặt (cả hai đẳng thức đều là tích) thì hai ví dụ trên không đúng dạng và dạng này THIẾU NGUỒN (ví dụ nên bỏ).
+
+### CẦN HÌNH
+
+Không có dạng nào.
+
+### Chỗ mô tả mơ hồ (không tự chốt)
+
+1. NDB03727: tên dạng "theo cặp dạng tích" có hai cách hiểu: (a) cả hai đẳng thức đều dạng tích; (b) có ít nhất một đẳng thức dạng tích, còn lại có thể là dạng thương. Mô tả và ví dụ viết theo cách hiểu (b) vì sách chỉ có bài kiểu đó; nếu trưởng khối chọn (a) cần sửa cả mô tả lẫn ví dụ.
+2. Bài hai ẩn cho dạng tích kèm tổng / hiệu (sách kì 2 tr.9 bài 3 ý 6, 7: 3x = 4y và 2x + 3y = 34): luật gán 30/11 chưa nói gán vào đâu. Mô tả NDB03726 chỉ nêu dãy dạng x/a = y/b; mô tả NDB03729 nói "ba ẩn". Chưa có chỗ cho ca hai ẩn dạng tích.
+3. NDB03733, NDB03734, NDB03735 chồng lấn (tìm hệ số, tính giá trị, điền bảng). Mô tả tách theo hình thức đề: NDB03733 = bài ba ý (hệ số, công thức, tính y / x); NDB03734 = bảng nhiều ô trống; NDB03735 = hai giá trị x1, x2, y1, y2 kèm tổng / hiệu. Câu "tìm m trong bảng x: 1; 3; 2 và y: −2; m; −4" (B076-01 Câu 6, mức vừa) hồ sơ xếp vào NDB03735 nhưng cách giải là tìm hệ số tỉ lệ nên có thể thuộc NDB03734; mô tả NDB03735 vẫn nêu theo hồ sơ. Tương tự NDB03737 / NDB03738 / NDB03739. Trạm soát đã thêm ranh giới cho câu trắc nghiệm ngắn đúng như hồ sơ đang xếp: chỉ hỏi hệ số / công thức ⇒ NDB03737; cho sẵn hệ số / công thức rồi hỏi một giá trị ⇒ NDB03738; cho một cặp (x; y) rồi hỏi y ở x khác ⇒ NDB03739. Phía tỉ lệ thuận: NDB03732 "chọn công thức tỉ lệ thuận" chỉ khi đề chưa cho hệ số (B076-15 Phần I Câu 2 cho hệ số 3/5 đang ở NDB03733).
+4. NDB03740: tên "nhiều đại lượng" nhưng ví dụ và 4 câu đề thật chỉ là chuỗi ba đại lượng x, y, z nối qua một đại lượng chung (hỏi loại và hệ số tỉ lệ). Bài lời văn hỗn hợp (số người – số ngày – số giờ…) không có trong hồ sơ, nên mô tả không nhận; nếu muốn nhận cần bổ sung nguồn.
+5. NDB03725 và NDB03741: ví dụ đang có của NDB03725 gồm một bài lời văn ngắn (lá cờ). Mô tả lấy ranh giới là bài chỉ lập MỘT tỉ lệ thức; bài chia theo "tỉ lệ với a; b; c" kèm tổng / hiệu ⇒ NDB03741 theo luật 30/11.
+6. NDB03730: có câu đề thật cho "x/y = 2/3 và xy = 24" (dạng thương hai ẩn); mô tả coi như dãy tỉ số của hai số (x/2 = y/3).
+7. NDB03741 / NDB03742: ví dụ 2 và 3 của NDB03742 cho kết quả là đẳng thức dạng tích 3x = 5y = 6z (đổi về dãy tỉ số) — giống kĩ thuật của NDB03729 nhưng nằm trong lời văn nên theo luật 30/11 vẫn thuộc NDB03742.
+
+### Lý thuyết
+
+- NDB03740: ý "thuận với thuận hay nghịch với nghịch cho thuận, thuận với nghịch cho nghịch" sách kì 2 không nêu thành câu, rút từ ví dụ dạng + 4 câu đề thật ⇒ trạm soát đã dời từ `##TC` xuống cuối `##PP` (TC chỉ giữ hai ý của sách tr.15, tr.21). Đã thử bằng máy đủ 4 cặp loại × 4 chiều × hệ số phân số.
+- NDB03747: sách kì 2 không có phần nâng cao đúng dạng này. `##TC` chỉ lấy tính chất dãy tỉ số bằng nhau từ sách; hai ý rút từ đề thật (tử chung khác 0 ⇒ mẫu bằng nhau; a + b + c = 0 ⇒ a + b = −c) trạm soát đã bỏ khỏi `##TC` vì `##PP` dòng 2–3 đã nói đủ. `##PP`, `##CY` rút từ lời giải các câu đề thật.
+- NDB03749: hai ý rút từ đề thật (tách $\frac{a+b}{ab}$; chia cho BCNN kèm chính đề $2(x+y)=5(y+z)=3(z+x)$) trạm soát đã bỏ khỏi `##TC` (TC chỉ giữ ý sách tr.3, tr.7; lý thuyết không chứa ví dụ), nội dung còn ở `##PP`. Hai giá trị 4 / −4 (nhóm 4 biến) và 8 / −1 (nhóm 3 biến) đã thử bằng máy với bộ số cụ thể.
+- Ví dụ NDB03727 đã thử bằng máy (phân số chính xác + quét lưới nguyên: mỗi ví dụ đúng một nghiệm). Các ví dụ đang có của NDB03726, NDB03735, NDB03739, NDB03742 đã dò số: không thấy lỗi.
+- Đề thi thật hồ sơ NDB03749 B080-05 / B080-08 (cùng đề "2(x+y) = 5(y+z) = 3(z+x)") có hai cách giải (đặt 30t, hoặc chia cho 30); `##PP` nêu cả hai.

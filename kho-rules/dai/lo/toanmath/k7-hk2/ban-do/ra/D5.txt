@@ -1,0 +1,558 @@
+=== NDB04013
+@ly_thuyet:
+##TC
+- Giá trị của đa thức $P(x)$ tại $x=a$ được kí hiệu là $P(a)$: thay $x$ bằng $a$ rồi tính.
+- Một tích bằng $0$ khi có ít nhất một thừa số bằng $0$.
+- Lũy thừa chẵn của một số âm là số dương, lũy thừa lẻ của một số âm là số âm: $(-5)^{14}=5^{14}$ và $(-5)^{15}=-5^{15}$.
+
+##PP Làm các hạng tử lớn triệt tiêu
+Tìm giá trị cụ thể của $x$ (từ điều kiện đề cho, chẳng hạn $x+5=0$ thì $x=-5$).
+Nhìn hệ số có quy luật: nếu hệ số hơn hoặc kém $x$ một đơn vị thì viết hệ số đó theo $x$ (chẳng hạn $x=2014$ thì $2015=x+1$) rồi nhân phân phối.
+Ghép các hạng tử đối nhau, hoặc hai hạng tử có lũy thừa cao như $(-5)^{15}$ và $5.(-5)^{14}$, để triệt tiêu từng cặp.
+Chỉ còn lại vài hạng tử đơn giản, thay giá trị của $x$ rồi tính.
+
+##PP Tích có một thừa số bằng 0
+Từ điều kiện đề cho (một tích bằng $0$), cho từng thừa số bằng $0$ rồi loại thừa số không thể bằng $0$ để tìm giá trị của $x$.
+Thay giá trị đó vào tích cần tính và tìm thừa số dạng $x^2-k$ bằng $0$ (kiểm tra $k$ có nằm trong dãy các số của tích).
+Kết luận giá trị của tích bằng $0$.
+
+##CY
+- Thừa số luôn dương như $x^2+2022$ (vì $x^2\ge0$) không bao giờ bằng $0$, phải loại trước khi kết luận giá trị của $x$.
+- Muốn kết luận tích bằng $0$ phải chỉ ra số làm thừa số bằng $0$ thực sự nằm trong tích (vd $100$ là một trong các số $1;2;\ldots;2023$).
+- Thay số âm phải đặt trong ngoặc và đếm đúng dấu của từng hạng tử; dấu của dãy hạng tử xen kẽ nên không được chép nhầm.
+
+@vi_du:
+##VD
+Tìm giá trị của đa thức $A(x)=x^{15}+5x^{14}+3x^3-24$ biết $x+5=0$.
+
+Bài giải:
+Vì $x+5=0$ nên $x=-5$.
+Vì $15$ lẻ và $14$ chẵn nên $(-5)^{15}=-5^{15}$ và $(-5)^{14}=5^{14}$.
+Thay $x=-5$ vào $A(x)$ ta được:
+$A(-5)=(-5)^{15}+5.(-5)^{14}+3.(-5)^3-24$
+$=-5^{15}+5.5^{14}+3.(-125)-24$
+$=-5^{15}+5^{15}-375-24$
+$=-399$
+Vậy $A(x)=-399$ khi $x+5=0$.
+
+##VD
+Cho $A(x)=x^{17}-2015x^{16}+2015x^{15}-2015x^{14}+\ldots+2015x-1$ (các hạng tử từ $-2015x^{16}$ đến $+2015x$ có dấu xen kẽ, hạng tử có số mũ lẻ mang dấu $+$). Tính $A(2014)$.
+
+Bài giải:
+Vì $x=2014$ nên $2015=x+1$.
+Ta có:
+$A(x)=x^{17}-(x+1).x^{16}+(x+1).x^{15}-(x+1).x^{14}+\ldots+(x+1).x-1$
+$=x^{17}-x^{17}-x^{16}+x^{16}+x^{15}-x^{15}-x^{14}+\ldots-x^3-x^2+x^2+x-1$
+Các hạng tử đối nhau triệt tiêu từng cặp, chỉ còn lại $x-1$.
+Do đó $A(2014)=2014-1=2013$.
+Vậy $A(2014)=2013$.
+
+##VD
+Cho biểu thức $P(x)=(x^2-1)(x^2-2)(x^2-3)\ldots(x^2-2023)$. Tính giá trị của $P(x)$ tại $x$ thỏa mãn $(x^2+2022)(x-10)=0$.
+
+Bài giải:
+Từ $(x^2+2022)(x-10)=0$ suy ra $x^2+2022=0$ hoặc $x-10=0$.
+Vì $x^2\ge0$ nên $x^2+2022\ge2022>0$, do đó $x^2+2022=0$ không xảy ra.
+Do đó $x-10=0$, tức là $x=10$.
+Với $x=10$ ta có $x^2=100$.
+Trong tích $P(x)$ có thừa số $x^2-100$ (vì $100$ là một trong các số $1$; $2$; $\ldots$; $2023$).
+Thừa số đó bằng $100-100=0$.
+Nên $P(10)=0$.
+Vậy giá trị của $P(x)$ bằng $0$.
+
+=== NDB04014
+@ly_thuyet:
+##TC
+- Giá trị của đa thức $A(x)$ tại $x=a$ là $A(a)$: thay $x$ bằng $a$ rồi tính.
+- Bình phương của một số luôn không âm: $m^2\ge0$ với mọi số $m$.
+- Hai giá trị bằng nhau thì tích của chúng là một bình phương: $u.u=u^2\ge0$; hai giá trị đối nhau thì tích là số đối của một bình phương: $u.(-u)=-u^2\le0$.
+
+##PP Đưa hai giá trị về cùng một biểu thức
+Thay hai giá trị của biến vào đa thức để viết hai giá trị theo $a$, $b$, $c$.
+Dùng điều kiện cho trước: rút $b$ theo $a$ rồi thay vào cả hai giá trị.
+Nếu điều kiện chứa cả $c$ (không rút được $b$ theo $a$) thì cộng hai giá trị rồi so sánh với điều kiện để thấy chúng đối nhau.
+Nhận ra hai giá trị bằng nhau (tích $\ge0$) hoặc đối nhau (tích $\le0$).
+Viết tích thành bình phương (hoặc số đối của bình phương) rồi kết luận bằng tính chất của bình phương.
+
+##CY
+- Sau khi thay, $a$ và $c$ vẫn là các số bất kì nên phải kết luận bình phương không âm với mọi $a$, $c$.
+- Đề hỏi tích $\le0$ thì hai giá trị phải đối nhau, đừng nhầm với trường hợp hai giá trị bằng nhau.
+- Thay số âm phải đặt trong ngoặc: $a.(-3)^2=9a$ còn $b.(-3)=-3b$.
+
+@vi_du:
+##VD
+Cho đa thức một biến $F(x)=ax^2+bx+c$. Biết $7a+b=0$. Chứng minh rằng $F(10).F(-3)$ là một số không âm.
+
+Bài giải:
+$F(10)=a.10^2+b.10+c=100a+10b+c$
+$F(-3)=a.(-3)^2+b.(-3)+c=9a-3b+c$
+Vì $7a+b=0$ nên $b=-7a$.
+$F(10)=100a+10.(-7a)+c=100a-70a+c=30a+c$
+$F(-3)=9a-3.(-7a)+c=9a+21a+c=30a+c$
+Do đó $F(10)=F(-3)$
+nên $F(10).F(-3)=(30a+c)^2$.
+Mà $(30a+c)^2\ge0$ với mọi $a$, $c$ (bình phương của một số).
+Vậy $F(10).F(-3)$ là một số không âm.
+
+##VD
+Cho đa thức $A(x)=ax^2+bx+c$ với $a$, $b$, $c$ là các hệ số và $x$ là biến. Chứng minh $A(2).A(-1)\le0$ biết $5a+b+2c=0$.
+
+Bài giải:
+Ta có $A(2)=a.2^2+b.2+c=4a+2b+c$
+và $A(-1)=a.(-1)^2+b.(-1)+c=a-b+c$.
+Cộng hai đẳng thức trên: $A(2)+A(-1)=5a+b+2c=0$ (gt).
+Suy ra $A(2)=-A(-1)$.
+Do đó $A(2).A(-1)=-A(-1).A(-1)=-[A(-1)]^2$.
+Vì $[A(-1)]^2\ge0$ nên $-[A(-1)]^2\le0$.
+Vậy $A(2).A(-1)\le0$.
+
+=== NDB04015
+@ly_thuyet:
+##TC
+- Hệ số tự do của đa thức là số hạng không chứa biến; nó bằng $f(0)$ vì thay $x=0$ thì mọi hạng tử chứa $x$ đều bằng $0$.
+- Tổng các hệ số của đa thức bằng $f(1)$ vì $1$ lũy thừa nào cũng bằng $1$.
+- Gọi $S$ là tổng các hệ số của các hạng tử bậc chẵn (kể cả hạng tử bậc $0$), $T$ là tổng các hệ số của các hạng tử bậc lẻ thì $f(1)=S+T$ và $f(-1)=S-T$, vì $(-1)$ mũ chẵn bằng $1$, $(-1)$ mũ lẻ bằng $-1$.
+- Cộng hai đẳng thức đó: $f(1)+f(-1)=2S$ nên $S=\dfrac{f(1)+f(-1)}{2}$.
+
+##PP Tính qua giá trị tại 0, 1, −1
+Xác định yêu cầu: hệ số tự do thì tính $f(0)$; tổng các hệ số thì tính $f(1)$; tổng các hệ số bậc chẵn thì tính cả $f(1)$ và $f(-1)$.
+Nếu đa thức cho dưới dạng tích, hoặc tổng hiệu của nhiều đa thức, thì thay giá trị vào từng thừa số hay từng đa thức rồi tính, không cần khai triển.
+Với tổng các hệ số bậc chẵn: gọi $S$, $T$, lập $f(1)=S+T$ và $f(-1)=S-T$ rồi cộng vế theo vế để tách $S$.
+Tính các giá trị cần dùng, thay vào và kết luận.
+
+##CY
+- Thay $x=-1$ đổi dấu các hạng tử bậc lẻ nhưng không đổi dấu các hạng tử bậc chẵn.
+- Hạng tử tự do là hạng tử bậc $0$ (bậc chẵn) nên nằm trong tổng các hệ số bậc chẵn; đọc kĩ đề xem có tính hạng tử đó hay không.
+
+@vi_du:
+##VD
+Cho $F(x)=\dfrac{4}{3}x^4-\dfrac{3}{2}x^2+5x^3+\dfrac{1}{2}x-\dfrac{3}{4}$ và $G(x)=-\dfrac{1}{3}x^4+\dfrac{4}{5}x^2-\dfrac{3}{4}+x^2-x$. Tìm hệ số tự do của đa thức $K(x)$, biết $F(x)+K(x)=G(x)$.
+
+Bài giải:
+Từ $F(x)+K(x)=G(x)$ suy ra $K(x)=G(x)-F(x)$.
+Hệ số tự do của $K(x)$ là $K(0)$.
+Thay $x=0$ vào $G(x)$, mọi hạng tử chứa $x$ bằng $0$ nên $G(0)=-\dfrac{3}{4}$.
+Thay $x=0$ vào $F(x)$ ta được $F(0)=-\dfrac{3}{4}$.
+Do đó $K(0)=G(0)-F(0)=-\dfrac{3}{4}-\left(-\dfrac{3}{4}\right)=0$.
+Vậy hệ số tự do của $K(x)$ bằng $0$.
+
+##VD
+Cho các đa thức $A(x)=4x+1-x^2+2x^3$; $B(x)=x^4+3x-x^3-5-2x^2$; $C(x)=3x^4-5+x^3$. Tính $A(x)+B(x)-C(x)$ và tính tổng các hệ số của đa thức thu được.
+
+Bài giải:
+Gọi $H(x)=A(x)+B(x)-C(x)$.
+$H(x)=(2x^3-x^2+4x+1)+(x^4-x^3-2x^2+3x-5)-(3x^4+x^3-5)$
+$=2x^3-x^2+4x+1+x^4-x^3-2x^2+3x-5-3x^4-x^3+5$
+$=(x^4-3x^4)+(2x^3-x^3-x^3)+(-x^2-2x^2)+(4x+3x)+(1-5+5)$
+$=-2x^4-3x^2+7x+1$.
+Tổng các hệ số của $H(x)$ là $H(1)$.
+Tính nhanh không cần thu gọn: $A(1)=2-1+4+1=6$; $B(1)=1-1-2+3-5=-4$; $C(1)=3+1-5=-1$.
+Do đó $H(1)=A(1)+B(1)-C(1)=6+(-4)-(-1)=3$.
+Kiểm tra bằng đa thức đã thu gọn: $-2-3+7+1=3$.
+Vậy $H(x)=-2x^4-3x^2+7x+1$ và tổng các hệ số của $H(x)$ bằng $3$.
+
+##VD
+Cho đa thức $f(x)=(x+2)^2(x^4-x^3-4x^2+3)$. Tính hệ số tự do và tổng các hệ số của các hạng tử bậc chẵn của $f(x)$ (hạng tử bậc $0$ được tính là hạng tử bậc chẵn).
+
+Bài giải:
+Hệ số tự do của $f(x)$ là:
+$f(0)=(0+2)^2.(0-0-0+3)=4.3=12$.
+Gọi $S$ là tổng các hệ số của các hạng tử bậc chẵn, $T$ là tổng các hệ số của các hạng tử bậc lẻ.
+Khi đó $f(1)=S+T$ và $f(-1)=S-T$.
+Suy ra $f(1)+f(-1)=2S$
+nên $S=\dfrac{f(1)+f(-1)}{2}$.
+Ta có $f(1)=(1+2)^2.(1-1-4+3)=9.(-1)=-9$.
+Ta có $f(-1)=(-1+2)^2.(1+1-4+3)=1.1=1$.
+Do đó $S=\dfrac{-9+1}{2}=-4$.
+Vậy hệ số tự do là $12$ và tổng các hệ số của các hạng tử bậc chẵn là $-4$.
+
+=== NDB04016
+@ly_thuyet:
+##TC
+- Thu gọn đa thức: cộng, trừ các đơn thức đồng dạng với nhau.
+- Lũy thừa bậc chẵn của một số luôn không âm: $x^2\ge0$ và $x^4=(x^2)^2\ge0$ với mọi $x$.
+- Một số không âm cộng với một số dương thì dương: nếu $m\ge0$ thì $m+6\ge6>0$.
+
+##PP Viết thành lũy thừa bậc chẵn cộng số dương
+Thu gọn các đa thức đề cho (gộp các hạng tử đồng dạng), rồi lập và rút gọn đa thức cần xét (chẳng hạn $Q(x)-x$).
+Nhận ra đa thức có dạng (lũy thừa bậc chẵn của $x$) cộng (một số dương); với đa thức luôn âm thì có dạng $-$(lũy thừa bậc chẵn) trừ (một số dương).
+Dùng lũy thừa bậc chẵn không âm với mọi $x$ để so sánh đa thức với $0$.
+Kết luận đa thức luôn dương (luôn âm) với mọi $x$.
+
+##CY
+- Muốn chứng minh luôn dương phải chỉ ra đa thức lớn hơn $0$ với mọi giá trị của $x$, không phải chỉ với vài giá trị thử.
+- Phải rút gọn xong mới so sánh: $Q(x)-x$ mất hạng tử bậc nhất nên chỉ còn $x^4+6$.
+
+@vi_du:
+##VD
+Cho đa thức $Q(x)=6-2x+x^4-2x^2+3x+2x^2$. Chứng minh rằng đa thức $Q(x)-x$ luôn dương với mọi $x$.
+
+Bài giải:
+Thu gọn: $Q(x)=x^4-2x^2+2x^2-2x+3x+6=x^4+x+6$.
+Ta có $Q(x)-x=x^4+x+6-x=x^4+6$.
+Vì $x^4=(x^2)^2\ge0$ với mọi $x$
+nên $x^4+6\ge6>0$ với mọi $x$.
+Vậy đa thức $Q(x)-x$ luôn dương với mọi $x$.
+
+=== NDB04017
+@ly_thuyet:
+##TC
+- Số $a$ là nghiệm của đa thức $f(x)$ nếu $f(a)=0$.
+- Đẳng thức đúng với mọi $x$ thì thay $x$ bằng số nào cũng được và vẫn nhận được đẳng thức đúng.
+- Tích có một thừa số bằng $0$ thì bằng $0$, dù thừa số kia là giá trị nào của $f$: $0.f(c)=0$.
+
+##PP Chọn x để một vế triệt tiêu
+Chọn giá trị của $x$ làm một thừa số ở một vế bằng $0$ (chẳng hạn $x=0$ hoặc $x+2=0$).
+Thay vào đẳng thức: vế đó bằng $0$ nên vế còn lại cho biết $f$ bằng $0$ tại một điểm.
+Làm tương tự với thừa số khác, có thể dùng giá trị $f$ vừa tìm được.
+Kiểm tra các điểm tìm được đôi một khác nhau rồi kết luận $f(x)$ có ít nhất bấy nhiêu nghiệm.
+
+##CY
+- Phải nêu các nghiệm khác nhau; nếu hai giá trị trùng nhau thì chưa đủ để kết luận.
+- Khi thay $x=a$ phải đổi cả đối số: $f(x+1)$ thành $f(a+1)$, $f(x-3)$ thành $f(a-3)$.
+
+@vi_du:
+##VD
+Cho đa thức $f(x)$ thỏa mãn với mọi giá trị của $x$ ta đều có $x.f(x+1)=(x+2).f(x)$. Chứng minh rằng $f(x)$ có ít nhất hai nghiệm.
+
+Bài giải:
+Vì đẳng thức $x.f(x+1)=(x+2).f(x)$ đúng với mọi $x$ (gt)
+nên thay $x=0$ ta được $0.f(1)=2.f(0)$.
+Suy ra $2.f(0)=0$ nên $f(0)=0$.
+Do đó $x=0$ là một nghiệm của $f(x)$.
+Thay $x=-2$ ta được $(-2).f(-1)=0.f(-2)$.
+Suy ra $(-2).f(-1)=0$ nên $f(-1)=0$.
+Do đó $x=-1$ là một nghiệm của $f(x)$.
+Vì $0\ne-1$ nên $f(x)$ có hai nghiệm khác nhau là $0$ và $-1$.
+Vậy $f(x)$ có ít nhất hai nghiệm.
+
+##VD
+Cho đa thức $f(x)$ xác định với mọi $x$ thoả mãn: $(x^2-1).f(x+1)=x.f(x-3)$. Chứng minh rằng $f(x)$ có ít nhất $3$ nghiệm.
+
+Bài giải:
+Vì đẳng thức đúng với mọi $x$ nên ta thay một số giá trị của $x$.
+Thay $x=1$ ta có $(1^2-1).f(2)=1.f(-2)$
+nên $0=f(-2)$.
+Do đó $f(-2)=0$.
+Thay $x=-1$ ta có $((-1)^2-1).f(0)=(-1).f(-4)$
+nên $0=-f(-4)$.
+Do đó $f(-4)=0$.
+Thay $x=0$ ta có $(0^2-1).f(1)=0.f(-3)$
+nên $-f(1)=0$.
+Do đó $f(1)=0$.
+Vậy $-4$; $-2$; $1$ đều là nghiệm của $f(x)$.
+Ba số này đôi một khác nhau
+nên đa thức $f(x)$ có ít nhất $3$ nghiệm.
+
+=== NDB04018
+@ly_thuyet:
+##TC
+- Đa thức bậc hai có dạng tổng quát $f(x)=ax^2+bx+c$ với $a\ne0$; hệ số tự do $c=f(0)$.
+- $f(x-1)$ nhận được bằng cách thay mỗi $x$ trong $f(x)$ bởi $x-1$; khi cần bình phương thì nhân đa thức: $(x-1)^2=(x-1)(x-1)=x^2-2x+1$.
+- Hệ thức đúng với mọi $x$ thì đúng tại mọi giá trị đặc biệt của $x$, dùng để lập phương trình tìm các hệ số.
+
+##PP Đặt dạng tổng quát rồi thay giá trị đặc biệt
+Đặt đa thức dạng tổng quát ($f(x)=ax^2+bx+c$, $a\ne0$) và viết ra các đa thức có biến đổi như $f(x-1)$, $P(2x-1)$ bằng cách nhân đa thức.
+Thay các giá trị đặc biệt của $x$ (chẳng hạn $x=0$, $x=1$) vào hệ thức để lập các phương trình theo $a$, $b$, $c$.
+Giải hệ để tìm $a$, $b$, $c$ (dùng thêm điều kiện đề cho như $P(0)=-2$).
+Thử lại với mọi $x$ để chắc đa thức tìm được thoả mãn hệ thức.
+Nếu đề yêu cầu áp dụng (tính tổng): viết hệ thức cho $k=1;2;\ldots;n$ rồi cộng vế theo vế để các số hạng ở giữa triệt tiêu.
+
+##CY
+- Hệ số tự do $c$ bị triệt tiêu khi lấy hiệu $f(x)-f(x-1)$ nên nó tùy ý nếu đề không cho thêm điều kiện.
+- Đề nói đa thức bậc hai thì phải có $a\ne0$.
+- Tính $f(x-1)$ hay $P(2x-1)$ phải nhân ra từng hạng tử (nhân đa thức với đa thức) rồi mới gộp.
+
+@vi_du:
+##VD
+Tìm đa thức bậc hai $f(x)$ sao cho $f(x)-f(x-1)=x$. Áp dụng để tính tổng $S=1+2+3+\ldots+n$.
+
+Bài giải:
+Gọi $f(x)=ax^2+bx+c$ ($a\ne0$).
+Ta có $(x-1)^2=(x-1)(x-1)=x^2-2x+1$ (nhân đa thức).
+$f(x-1)=a(x^2-2x+1)+b(x-1)+c=ax^2-2ax+a+bx-b+c$.
+$f(x)-f(x-1)=ax^2+bx+c-ax^2+2ax-a-bx+b-c=2ax-a+b$.
+Điều kiện $f(x)-f(x-1)=x$ trở thành $2ax-a+b=x$ với mọi $x$.
+Cho $x=0$ ta có $-a+b=0$ nên $b=a$.
+Cho $x=1$ ta có $2a-a+b=1$ nên $a+b=1$.
+Từ $b=a$ và $a+b=1$ suy ra $2a=1$ nên $a=\dfrac{1}{2}$ và $b=\dfrac{1}{2}$.
+Thử lại: với $a=b=\dfrac{1}{2}$ thì $2ax-a+b=x-\dfrac{1}{2}+\dfrac{1}{2}=x$ với mọi $x$.
+Do đó $f(x)=\dfrac{1}{2}x^2+\dfrac{1}{2}x+c$ ($c$ là hằng số tùy ý), chẳng hạn $f(x)=\dfrac{1}{2}x^2+\dfrac{1}{2}x$.
+Áp dụng: ta có $f(k)-f(k-1)=k$ với mọi $k$, nên:
+$f(1)-f(0)=1$
+$f(2)-f(1)=2$
+$f(3)-f(2)=3$
+$\ldots$
+$f(n)-f(n-1)=n$.
+Cộng vế với vế của các đẳng thức trên, các hạng tử ở giữa khử nhau nên:
+$f(n)-f(0)=1+2+3+\ldots+n=S$.
+Mà $f(n)-f(0)=\left(\dfrac{1}{2}n^2+\dfrac{1}{2}n+c\right)-c=\dfrac{n.(n+1)}{2}$.
+Vậy $f(x)=\dfrac{1}{2}x^2+\dfrac{1}{2}x+c$ và $S=1+2+3+\ldots+n=\dfrac{n.(n+1)}{2}$.
+
+##VD
+Cho đa thức bậc hai: $P(x)=a.x^2+bx+c$, biết rằng $P(x)$ thỏa mãn cả hai điều kiện sau: $P(0)=-2$; $4P(x)-P(2x-1)=6x-6$. Chứng minh rằng $a+b+c=0$ và xác định đa thức $P(x)$.
+
+Bài giải:
+Thay $x=1$ vào $4P(x)-P(2x-1)=6x-6$ ta được $4P(1)-P(1)=0$.
+Suy ra $3P(1)=0$ nên $P(1)=0$.
+Mà $P(1)=a+b+c$ nên $a+b+c=0$.
+Thay $x=0$ ta được $4P(0)-P(-1)=-6$.
+Mà $P(0)=-2$ (gt) nên $P(-1)=4.(-2)+6=-2$.
+Ta có $P(0)=c=-2$ (gt).
+Từ $a+b+c=0$ ta có $a+b=2$ (1).
+Ta có $P(-1)=a-b+c=-2$ nên $a-b=0$ (2).
+Cộng (1) và (2) vế theo vế ta được $2a=2$ nên $a=1$.
+Thay vào (1) ta được $b=1$.
+Thử lại với $P(x)=x^2+x-2$:
+$P(2x-1)=(2x-1).(2x-1)+(2x-1)-2=4x^2-4x+1+2x-1-2=4x^2-2x-2$.
+Ta có $4P(x)=4x^2+4x-8$.
+Suy ra $4P(x)-P(2x-1)=(4x^2+4x-8)-(4x^2-2x-2)=6x-6$ (thỏa mãn).
+Vậy $a+b+c=0$ và $P(x)=x^2+x-2$ (có $a=1\ne0$ nên đúng là đa thức bậc hai).
+
+=== NDB04019
+@ly_thuyet:
+##TC
+- Với $f(x)=ax^2+bx+c$ ta có $f(0)=c$, $f(1)=a+b+c$, $f(-1)=a-b+c$.
+- Tổng và hiệu của các số chia hết cho $3$ thì chia hết cho $3$; tích của một số nguyên với một số chia hết cho $3$ thì chia hết cho $3$.
+- Tổng, hiệu, tích của các số nguyên là số nguyên.
+- Tích của hai số nguyên liên tiếp là số chẵn: $x(x-1)$ chia hết cho $2$ với mọi số nguyên $x$.
+
+##PP Từ ba giá trị suy ra hệ số rồi suy ra mọi x nguyên
+Tính $f(0)$, $f(1)$, $f(-1)$ theo $a$, $b$, $c$; từ $f(0)$ biết ngay $c$.
+Lấy $f(1)$ và $f(-1)$ trừ đi $c$ để có hai biểu thức $a+b$ và $a-b$ cùng tính chất (chia hết cho $3$ hoặc nguyên).
+Cộng hai biểu thức để được $2a$, suy ra $a$ (với chia hết: $a=3a-2a$), rồi $b=(a+b)-a$.
+Với $x$ nguyên, xét từng hạng tử $ax^2$, $bx$, $c$ rồi cộng lại để kết luận về $f(x)$.
+Trường hợp đề chỉ cho giá trị nguyên mà không cho $a$, $b$ nguyên: viết $ax^2+bx=a.x(x-1)+(a+b).x$ rồi dùng $x(x-1)$ là số chẵn để chỉ ra $a.x(x-1)$ nguyên.
+
+##CY
+- Từ $2a$ chia hết cho $3$ không được chia hai vế cho $2$ khi chưa biết thương nguyên; dùng $a=3a-2a$.
+- Đề chỉ cho $f(-1)$, $f(0)$, $f(1)$ nguyên thì không được giả sử $a$, $b$, $c$ nguyên ($a=b=\dfrac{1}{2}$, $c=0$ vẫn thỏa).
+
+@vi_du:
+##VD
+Cho đa thức $f(x)=ax^2+bx+c$ với $a,b,c$ là các số nguyên. Biết $f(-1),f(0),f(1)$ đều chia hết cho $3$, chứng minh rằng $f(x)$ chia hết cho $3$ với mọi giá trị nguyên của $x$.
+
+Bài giải:
+Ta có $f(0)=c$ nên $c$ chia hết cho $3$ (gt).
+Ta có $f(1)=a+b+c$ chia hết cho $3$ (gt).
+Mà $c$ chia hết cho $3$ nên $a+b$ chia hết cho $3$.
+Ta có $f(-1)=a-b+c$ chia hết cho $3$ (gt).
+Mà $c$ chia hết cho $3$ nên $a-b$ chia hết cho $3$.
+Do đó $(a+b)+(a-b)=2a$ chia hết cho $3$.
+Mà $a=3a-2a$ với $3a$ và $2a$ cùng chia hết cho $3$ nên $a$ chia hết cho $3$.
+Suy ra $b=(a+b)-a$ chia hết cho $3$ (hiệu của hai số chia hết cho $3$).
+Do đó $a$, $b$, $c$ đều chia hết cho $3$.
+Với mọi số nguyên $x$, các số $ax^2$, $bx$, $c$ đều chia hết cho $3$.
+Vậy $f(x)=ax^2+bx+c$ chia hết cho $3$ với mọi giá trị nguyên của $x$.
+
+##VD
+Cho đa thức $f(x)=ax^2+bx+c$. Biết $f(-1),f(0),f(1)$ đều nhận giá trị là các số nguyên, chứng minh rằng $f(x)$ nhận giá trị là số nguyên với mọi giá trị nguyên của $x$.
+
+Bài giải:
+Ta có $f(0)=c$ nên $c$ là số nguyên (gt).
+Ta có $f(1)-f(0)=a+b$ là số nguyên (gt).
+Ta có $f(-1)-f(0)=a-b$ là số nguyên (gt).
+Do đó $(a+b)+(a-b)=2a$ là số nguyên.
+Ta viết $f(x)=a.x(x-1)+(a+b).x+c$.
+Với $x$ nguyên, $x(x-1)$ là tích của hai số nguyên liên tiếp nên chia hết cho $2$.
+Đặt $x(x-1)=2k$ với $k$ nguyên.
+Khi đó $a.x(x-1)=a.2k=2a.k$ là số nguyên (tích của hai số nguyên).
+Mà $(a+b).x$ và $c$ là các số nguyên.
+Vậy $f(x)$ nhận giá trị nguyên với mọi giá trị nguyên của $x$.
+
+=== NDB04020
+@ly_thuyet:
+##TC
+- Với mọi số nguyên dương $k$: $(x-r).(x^{k-1}+x^{k-2}r+\ldots+xr^{k-2}+r^{k-1})=x^k-r^k$ (nhân phân phối, các hạng tử ở giữa triệt tiêu từng cặp), nên $x^k-r^k$ chia hết cho $x-r$.
+- Đa thức $P(x)=a_nx^n+\ldots+a_1x+a_0$ có hệ số nguyên thì $P(x)-P(r)=a_n(x^n-r^n)+\ldots+a_1(x-r)$ (hạng tử $a_0$ triệt tiêu), nên $P(a)-P(b)$ chia hết cho $a-b$ với $a$, $b$ nguyên.
+- Một số nguyên bất kì có dạng $3q$, $3q+1$ hoặc $3q+2$; bình phương của nó chia cho $3$ chỉ dư $0$ hoặc $1$.
+
+##PP Xét hiệu hai giá trị rồi xét số dư
+Viết hiệu của hai giá trị $P(a)-P(b)$ (hạng tử tự do triệt tiêu), nhóm để tìm thừa số chung với các hệ số nguyên, hoặc dùng $P(a)-P(b)$ chia hết cho $a-b$.
+Suy ra hiệu luôn chia hết cho một số cụ thể với mọi hệ số nguyên.
+Đối chiếu với đề: hiệu hai giá trị đề cho không chia hết cho số đó thì mâu thuẫn; đề cho $P(1)$ thì suy ra số dư của $P(7)$ khi chia cho một số.
+Với bài "không là số chính phương": so số dư của $P(7)$ với các số dư có thể có của một số chính phương.
+Kết luận (bài "không thể đồng thời" làm bằng phản chứng: giả sử xảy ra rồi chỉ ra mâu thuẫn).
+
+##CY
+- Bài chứng minh "không thể đồng thời" làm bằng phản chứng nên phải giả sử cả hai điều kiện cùng xảy ra.
+- Chỉ khi $a$, $b$, $c$ là số nguyên mới kết luận được biểu thức trong ngoặc như $79a+20b+3c$ là số nguyên.
+- Bài $P(0)=P(1)=2$ chỉ cần dùng $P(1)=2$; điều kiện $P(0)=2$ không cần cho cách làm này.
+
+@vi_du:
+##VD
+Cho đa thức $F(x)=ax^3+2bx^2+3cx+4d$ với các hệ số $a$, $b$, $c$, $d$ là các số nguyên. Chứng minh rằng không thể đồng thời tồn tại $F(7)=73$ và $F(3)=58$.
+
+Bài giải:
+Giả sử tồn tại các số nguyên $a$, $b$, $c$, $d$ để $F(7)=73$ và $F(3)=58$.
+$F(7)=a.7^3+2b.7^2+3c.7+4d=343a+98b+21c+4d$
+$F(3)=a.3^3+2b.3^2+3c.3+4d=27a+18b+9c+4d$
+$F(7)-F(3)=(343-27)a+(98-18)b+(21-9)c$
+$F(7)-F(3)=316a+80b+12c$
+$F(7)-F(3)=4.(79a+20b+3c)$
+Vì $a$, $b$, $c$ là các số nguyên nên $79a+20b+3c$ là số nguyên.
+Do đó $F(7)-F(3)$ chia hết cho $4$.
+Mặt khác $F(7)-F(3)=73-58=15$ không chia hết cho $4$.
+Điều này mâu thuẫn.
+Vậy không thể đồng thời tồn tại $F(7)=73$ và $F(3)=58$.
+
+##VD
+Cho đa thức $P(x)$ với hệ số nguyên thỏa mãn $P(0)=P(1)=2$. Chứng minh $P(7)$ không thể là số chính phương.
+
+Bài giải:
+Giả sử $P(x)=a_nx^n+\ldots+a_1x+a_0$ với các hệ số $a_k$ nguyên.
+Với mỗi số nguyên dương $k$ ta có $7^k-1=(7-1).(7^{k-1}+7^{k-2}+\ldots+7+1)$ nên $7^k-1$ chia hết cho $6$.
+Do đó $P(7)-P(1)=a_n(7^n-1)+\ldots+a_1.(7-1)$ chia hết cho $6$.
+Đặt $P(7)-P(1)=6m$ với $m$ nguyên.
+Mà $P(1)=2$ (gt) nên $P(7)=2+6m=3.2m+2$.
+Do đó $P(7)$ chia cho $3$ dư $2$.
+Mặt khác, một số nguyên $n$ bất kì có một trong ba dạng $3q$, $3q+1$, $3q+2$ (với $q$ nguyên).
+Nếu $n=3q$ thì $n^2=3q.3q=3.3q^2$ chia hết cho $3$.
+Nếu $n=3q+1$ thì $n^2=(3q+1).(3q+1)=9q^2+3q+3q+1$
+$=3.(3q^2+2q)+1$ chia cho $3$ dư $1$.
+Nếu $n=3q+2$ thì $n^2=(3q+2).(3q+2)=9q^2+6q+6q+4$
+$=3.(3q^2+4q+1)+1$ chia cho $3$ dư $1$.
+Do đó số chính phương chia cho $3$ chỉ dư $0$ hoặc $1$.
+Mà $P(7)$ chia cho $3$ dư $2$ nên $P(7)$ không thể là số chính phương.
+Vậy $P(7)$ không thể là số chính phương.
+
+=== NDB04021
+@ly_thuyet:
+##TC
+- Phép chia đa thức $A$ cho $B$: $A=B.Q+R$ ($Q$ là thương, $R$ là dư); $R=0$ thì phép chia hết, $R\ne0$ thì phép chia có dư.
+- Chia cho đa thức bậc nhất (như $x-3$ hay $n-1$) thì dư $R$ là một số, vì bậc của dư nhỏ hơn bậc của số chia.
+- Với $x$ nguyên, nếu thương $Q(x)$ có các hệ số nguyên thì $Q(x)$ là số nguyên nên $B(x).Q(x)$ chia hết cho $B(x)$; do đó $A(x)$ chia hết cho $B(x)$ khi và chỉ khi $R$ chia hết cho $B(x)$.
+- Số nguyên $R\ne0$ chia hết cho $B(x)$ thì $B(x)$ là ước của $R$ (kể cả ước âm).
+
+##PP Chia có dư rồi cho số dư chia hết
+Chia $M(x)$ cho $N(x)$ theo từng lượt (chia hạng tử bậc cao nhất, nhân với số chia, trừ, lặp lại) đến khi dư có bậc nhỏ hơn bậc của số chia.
+Viết $M(x)=N(x).Q(x)+R$.
+Với $x$ nguyên, $M(x)$ chia hết cho $N(x)$ khi và chỉ khi số dư $R$ chia hết cho $N(x)$.
+Liệt kê các ước nguyên của $R$, cho $N(x)$ bằng từng ước rồi giải ra $x$.
+Loại các giá trị của $x$ làm $N(x)=0$ rồi kết luận.
+
+##CY
+- Phải xét cả ước âm của số dư (vd $-7$, $-1$, $1$, $7$), không chỉ ước dương.
+- Loại giá trị của $x$ làm số chia bằng $0$ (vd $x=3$ khi $N(x)=x-3$), vì không chia cho $0$.
+- Hai đa thức có thể không chia hết cho nhau (dư khác $0$) mà giá trị của chúng vẫn chia hết cho nhau tại một số giá trị nguyên của $x$.
+
+@vi_du:
+##VD
+Tìm số nguyên $n$ để đa thức $10n^2+n-10$ chia hết cho đa thức $n-1$.
+
+Bài giải:
+Thực hiện phép chia $10n^2+n-10$ cho $n-1$:
+$10n^2:n=10n$; $10n.(n-1)=10n^2-10n$
+$(10n^2+n-10)-(10n^2-10n)=11n-10$
+$11n:n=11$; $11.(n-1)=11n-11$
+$(11n-10)-(11n-11)=1$
+Suy ra $10n^2+n-10=(n-1)(10n+11)+1$.
+Với $n$ nguyên thì $(n-1)(10n+11)$ chia hết cho $n-1$
+nên $10n^2+n-10$ chia hết cho $n-1$ khi và chỉ khi $1$ chia hết cho $n-1$.
+Do đó $n-1\in\{1;-1\}$.
+Với $n-1=1$ thì $n=2$.
+Với $n-1=-1$ thì $n=0$.
+Vậy $n\in\{0;2\}$.
+
+##VD
+Cho hai đa thức $M(x)=x^3-x^2-5x+4$ và $N(x)=x-3$.
+a) Tính $M(x):N(x)$.
+b) Tìm giá trị nguyên của $x$ để đa thức $M(x)$ chia hết cho đa thức $N(x)$.
+
+Bài giải:
+a)
+$M(x):N(x)=(x^3-x^2-5x+4):(x-3)$
+Chia $x^3$ cho $x$ được $x^2$; $x^2.(x-3)=x^3-3x^2$.
+$(x^3-x^2-5x+4)-(x^3-3x^2)=2x^2-5x+4$.
+Chia $2x^2$ cho $x$ được $2x$; $2x.(x-3)=2x^2-6x$.
+$(2x^2-5x+4)-(2x^2-6x)=x+4$.
+Chia $x$ cho $x$ được $1$; $1.(x-3)=x-3$.
+$(x+4)-(x-3)=7$.
+Do đó $M(x)=(x-3).(x^2+2x+1)+7$,
+thương là $x^2+2x+1$ và dư là $7$.
+b)
+Để $M(x)$ chia hết cho $N(x)$ thì $x\ne3$.
+Với $x$ nguyên, $x^2+2x+1$ nguyên nên $(x-3).(x^2+2x+1)$ chia hết cho $x-3$.
+Do đó $M(x)$ chia hết cho $x-3$ khi và chỉ khi $7$ chia hết cho $x-3$.
+Suy ra $x-3\in\{-7;-1;1;7\}$.
+Với $x-3=-7$ thì $x=-4$;
+với $x-3=-1$ thì $x=2$;
+với $x-3=1$ thì $x=4$;
+với $x-3=7$ thì $x=10$.
+Các giá trị đều là số nguyên và khác $3$.
+Vậy phép chia ở ý a có thương $x^2+2x+1$, dư $7$ và $x\in\{-4;2;4;10\}$.
+
+=== NDB04022
+@ly_thuyet:
+##TC
+- Phép chia đa thức $f$ cho $g$: $f=g.Q+R$ với bậc của $R$ nhỏ hơn bậc của $g$; chia cho $x^2-1$ (bậc $2$) thì dư có dạng $ax+b$.
+- $x^2-1=0$ khi $x=1$ hoặc $x=-1$; khi đó $(x^2-1).Q(x)=0$ nên $f(1)=a+b$ và $f(-1)=-a+b$.
+- $1^k=1$; $(-1)^k=1$ nếu $k$ chẵn và $(-1)^k=-1$ nếu $k$ lẻ.
+
+##PP Gọi dư rồi thay x = 1, x = −1
+Viết $f(x)=(x^2-1).Q(x)+ax+b$ (dư có bậc nhỏ hơn $2$).
+Thay $x=1$ và $x=-1$ để làm $x^2-1$ bằng $0$, lập hai phương trình theo $a$, $b$.
+Tính $f(1)$ và $f(-1)$: đếm số hạng có số mũ chẵn và số hạng có số mũ lẻ.
+Giải hệ hai phương trình để tìm $a$, $b$ rồi viết đa thức dư.
+
+##PP Nhóm hạng tử chia hết cho số chia
+Viết $x^{2k}=(x^{2k}-1)+1$ và $x^{2k+1}=x.(x^{2k}-1)+x$.
+Chứng minh $x^{2k}-1$ chia hết cho $x^2-1$ bằng cách nhân $x^2-1$ với $x^{2k-2}+x^{2k-4}+\ldots+x^2+1$.
+Gom các nhóm chia hết cho $x^2-1$; phần còn lại có bậc nhỏ hơn $2$ chính là đa thức dư.
+
+##CY
+- Phải đếm đúng số hạng: các số mũ từ $0$ đến $2026$ (kể cả $x^0=1$) có $2027$ hạng tử, trong đó số mũ chẵn nhiều hơn số mũ lẻ một hạng tử.
+- Đa thức dư phải có bậc nhỏ hơn bậc của số chia.
+
+@vi_du:
+##VD
+Tìm đa thức dư $R(x)$ trong phép chia đa thức $f(x)$ cho đa thức $g(x)=x^2-1$, biết rằng $f(x)=x^{2026}+x^{2025}+x^{2024}+\ldots+x^2+x+1$.
+
+Bài giải:
+Vì $g(x)=x^2-1$ có bậc $2$ nên đa thức dư $R(x)$ có bậc nhỏ hơn $2$, ta đặt $R(x)=ax+b$.
+Gọi $Q(x)$ là đa thức thương, khi đó $f(x)=(x^2-1).Q(x)+ax+b$.
+Thay $x=1$ thì $x^2-1=0$ nên $f(1)=a+b$.
+Các lũy thừa từ $x^0$ đến $x^{2026}$ có $2027$ hạng tử, mỗi hạng tử tại $x=1$ bằng $1$ nên $f(1)=2027$.
+Do đó $a+b=2027$ (1).
+Thay $x=-1$ thì $x^2-1=0$ nên $f(-1)=-a+b$.
+Các số mũ chẵn $0$; $2$; $\ldots$; $2026$ có $1014$ hạng tử, mỗi hạng tử tại $x=-1$ bằng $1$.
+Các số mũ lẻ $1$; $3$; $\ldots$; $2025$ có $1013$ hạng tử, mỗi hạng tử tại $x=-1$ bằng $-1$.
+Nên $f(-1)=1014-1013=1$, suy ra $-a+b=1$ (2).
+Cộng (1) và (2) vế theo vế ta được $2b=2028$ nên $b=1014$.
+Từ (1) ta có $a=2027-1014=1013$.
+Vậy đa thức dư là $R(x)=1013x+1014$.
+
+## GHI CHÚ CHO CEO
+
+Nguồn từng ý (đề thi = câu trong mục "CÂU ĐỀ THI THẬT" của hồ sơ dạng; sách kì 2 = `hk2.pdf` thầy Cường Pleiku; trang theo dòng `TRANG n` của bản chữ):
+
+| Dạng | Lý thuyết | Ví dụ 1 | Ví dụ 2 | Ví dụ 3 |
+|---|---|---|---|---|
+| NDB04013 | sách kì 2 tr.34 (giá trị của đa thức) + mô tả dạng; ##PP/##CY rút từ đề thi B023-04, B023-09, B023-06 | đề thi B023-04 (Thành Công, Đề cương HK2 2024-25, Đề 3 Bài 5.1) | đề thi B023-09 (Ba Đình, Đề cương CK2 2024-25, Bài 21) | đề thi B023-06 (Ngọc Lâm, ôn tập CK2 2024-25, Bài 18) |
+| NDB04014 | sách kì 2 tr.34 + mô tả dạng; ##PP/##CY rút từ đề thi B019-03, B019-01, B080-08 | đề thi B019-03 (Thực nghiệm KHGD, CK2 2025-26, Bài 2.4); cùng đề B019-08, B019-09 | đề thi B080-08 (Thành Công, Đề cương GK2 2024-25, Đề 4 Bài 5) | không |
+| NDB04015 | sách kì 2 tr.33 (hệ số tự do), tr.34 + mô tả dạng; ##PP/##CY rút từ đề thi B023-02/B023-03 Bài 43 | sách kì 2 tr.41 bài 10 | sách kì 2 tr.41 bài 5d | đề thi B023-02 và B023-03 (Archimedes, Đề cương HK2, Bài 43) |
+| NDB04016 | sách kì 2 tr.33 (thu gọn) + đề thi B023-02 Đề 2 Bài 1 ý d | đề thi B023-02 (Archimedes, Đề cương HK2 2024-25, Đề 2 Bài 1 ý d) | không có | không |
+| NDB04017 | sách kì 2 tr.34 (nghiệm) + đề thi B023-02/B023-03 Bài 42, B019-15 Bài 5, B023-09 | đề thi B023-03 (Archimedes, Đề cương HK2 2025-26, Bài 42) | đề thi B019-15 (Nguyễn Trường Tộ, CK2 2025-26, Bài 5) | không |
+| NDB04018 | sách kì 2 tr.33 (hệ số tự do) + mô tả dạng; ##PP/##CY rút từ đề thi B023-02/B023-03 Bài 47 và Đề 4 Bài 5 | đề thi B023-03 (Archimedes, Đề cương HK2 2025-26, Đề 4 Bài 5) | đề thi B023-03 (Archimedes, Đề cương HK2 2025-26, Bài 47) | không |
+| NDB04019 | sách kì 2 tr.33 + mô tả dạng; ##PP/##CY rút từ đề thi B023-03 Bài 40, Bài 41 | đề thi B023-03 (Archimedes, Đề cương HK2 2025-26, Bài 40) | đề thi B023-03 (Archimedes, Đề cương HK2 2025-26, Bài 41) | không |
+| NDB04020 | mô tả dạng; ##TC/##PP/##CY rút từ đề thi B023-03 Bài 48, Bài 49 và B023-02 Đề 1 Bài 5 | đề thi B023-02 (Archimedes, Đề cương HK2 2024-25, Đề 1 Bài 5; cùng đề B023-03 Đề 2 Bài 5) | đề thi B023-03 (Archimedes, Đề cương HK2 2025-26, Bài 49) | không |
+| NDB04021 | sách kì 2 tr.48 (A = B.Q + R, phép chia hết / dư) + đề thi B019-15 Bài 3, B023-04 | đề thi B023-04 (Thành Công, Đề cương HK2 2024-25, Đề 2 Bài 5) | đề thi B019-15 (Nguyễn Trường Tộ, CK2 2025-26, Bài 3) | không |
+| NDB04022 | sách kì 2 tr.48 + mô tả dạng (gọi dư ax + b, thay x = 1, x = −1); ##PP thứ hai rút từ lời giải đề thi B023-03 Đề 7 Bài 5 | đề thi B023-03 (Archimedes, Đề cương HK2 2025-26, Đề 7 Bài 5) | không có | không |
+
+THIẾU NGUỒN (chỉ viết MỘT ví dụ):
+- NDB04016 Chứng minh đa thức luôn dương (luôn âm) với mọi x: hồ sơ chỉ có đúng một câu đề thật (Archimedes Đề 2 Bài 1 ý d). Hai quyển sách không có bài nào khác đúng dạng. Bài sách kì 2 tr.37 bài 7 ("chứng minh đa thức $M(t)=3+t^4$ không có nghiệm") cùng kĩ thuật nhưng thuộc dạng NDB03994, nên tôi không lấy. Chưa có ví dụ "luôn âm".
+- NDB04022 Tìm đa thức dư của đa thức bậc rất cao: chỉ một câu đề thật (Archimedes Đề 7 Bài 5); sách không có bài nào khác.
+
+CẦN HÌNH: không dạng nào.
+
+Chỗ mơ hồ / lệch, mong CEO xem:
+1. NDB04017 ví dụ 2 (Nguyễn Trường Tộ, $(x^2-1).f(x+1)=x.f(x-3)$): máy kiểm (giải hệ hệ số đa thức bậc tới 8, hạng ma trận 9/9) cho thấy chỉ đa thức $f=0$ thỏa hệ thức (bậc vế trái lớn hơn vế phải một bậc). Lời giải vẫn đúng với mọi $f$ nên giữ nguyên đề thật; ví dụ 1 ($x.f(x+1)=(x+2).f(x)$) thì có đa thức khác $0$ thỏa ($f(x)=x(x+1)$). Nếu CEO không muốn ví dụ "rỗng" thì xoá ví dụ 2, giữ một ví dụ.
+2. NDB04022: mô tả dạng của CEO là "gọi dư $ax+b$, thay $x=1$, $x=-1$" nên ví dụ làm theo cách đó (dùng $f=g.Q+R$ ở mức sách tr.48, không dùng định lí Bézout). Lời giải đề thật dùng cách nhóm hạng tử, tôi đặt thành ##PP thứ hai; hai cách ra cùng $R(x)=1013x+1014$.
+3. NDB04015 ví dụ 1, 2 là bài của sách kì 2 (chỉ có đề, sách không in lời giải) nên lời giải tự viết. Ý "tổng các hệ số bằng $f(1)$" lấy từ mô tả dạng; sách chỉ yêu cầu tính tổng hệ số bằng cách thu gọn, tôi giải bằng $H(1)$ rồi kiểm tra lại bằng đa thức thu gọn. Ví dụ 3: thêm vế "(hạng tử bậc $0$ được tính là hạng tử bậc chẵn)" vào đề cho hết mơ hồ (theo Ghi chú của hồ sơ; không tính hạng tử bậc $0$ thì tổng là $-16$); số liệu giữ nguyên.
+4. NDB04016: đề thật có 4 ý a–d; ví dụ lấy riêng ý d và chép kèm đa thức $Q(x)$ của đề (số liệu giữ nguyên) để đề tự đủ.
+5. NDB04013 ví dụ 2: đề cương ghi chú dấu xen kẽ; tôi chép vế "(các hạng tử … hạng tử có số mũ lẻ mang dấu $+$)" vào đề. NDB04013 và NDB04015 có 3 ví dụ (mô tả dạng nêu hai kiểu bài / sách có hai bài đúng dạng), còn lại 2 ví dụ.
+6. NDB04019: hồ sơ còn một câu (Archimedes Bài 48, $P(1),\ldots,P(2023)$ chia hết cho $2023$) cùng dạng nhưng kĩ thuật là $P(x)-P(r)$ chia hết cho $x-r$ của NDB04020; không dùng để tránh lạc dạng.
+7. NDB04014: hồ sơ có 5 câu nhưng chỉ 3 kiểu (hai câu $F(10).F(-3)$ giống nhau, $P(-1).P(3)$ cùng kiểu); chọn $F(10).F(-3)$ (kiểu $\ge0$) và $A(2).A(-1)$ (kiểu $\le0$, điều kiện chứa $c$).
+8. Phạm vi lớp 7: mọi bình phương được nhân ra bằng phép nhân đa thức (không hằng đẳng thức); không dùng đồng dư, không Bézout; chữ "chia hết" viết bằng lời (không dùng $\vdots$).
+9. Các ví dụ đã chạy `tam/D5/thu.mjs` (phân số chính xác, BigInt, thử bằng nhiều giá trị của biến và quét lưới nguyên / nửa nguyên): đáp số và mọi dòng biến đổi khớp.
+10. Trạm soát (01/12) chạy lại riêng `tam/soat-D5/soat.mjs`: 2357 phép kiểm, 0 sai; NDB04015 tr.41 bài 5d, bài 10 đã đối chiếu bản gốc khớp số liệu; `nang-cao.pdf` chỉ có phần số hữu tỉ – số thực nên không có nguồn bổ sung cho NDB04016, NDB04022.

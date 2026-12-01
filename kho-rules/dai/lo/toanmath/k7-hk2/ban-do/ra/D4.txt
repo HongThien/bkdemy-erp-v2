@@ -1,0 +1,532 @@
+=== NDB03998
+@ly_thuyet:
+##TC
+- Nhân hai đơn thức: nhân hệ số với hệ số, nhân phần biến với phần biến theo $x^m.x^n=x^{m+n}$.
+- Nhân đơn thức với đa thức: nhân đơn thức đó với từng hạng tử của đa thức rồi cộng các tích: $A.(B+C-D)=A.B+A.C-A.D$.
+- Đa thức có bao nhiêu hạng tử thì có bấy nhiêu tích; hạng tử là hằng số thì nhân với hệ số của đơn thức, giữ nguyên phần biến: $5x.5=25x$.
+
+##PP Nhân đơn thức với từng hạng tử
+Viết đơn thức nhân với từng hạng tử trong ngoặc, giữ đúng dấu của mỗi hạng tử (hạng tử âm đặt trong ngoặc).
+Tính từng tích: nhân hệ số với hệ số, cộng số mũ của cùng một biến.
+Cộng các tích, gộp hạng tử đồng dạng nếu có rồi viết kết quả theo luỹ thừa giảm dần của biến.
+
+##CY
+Hạng tử âm trong ngoặc: $3x.(-2x)=-6x^2$, chú ý dấu của từng tích.
+Nhân các luỹ thừa cùng cơ số thì cộng số mũ, không nhân số mũ.
+Phải nhân đơn thức với MỌI hạng tử, kể cả hạng tử cuối là hằng số.
+
+@vi_du:
+##VD
+Rút gọn biểu thức sau: $3x.(x^2-2x-1)$.
+
+Bài giải:
+$3x.(x^2-2x-1)$
+$=3x.x^2+3x.(-2x)+3x.(-1)$
+$=3x^3-6x^2-3x$.
+Vậy $3x.(x^2-2x-1)=3x^3-6x^2-3x$.
+
+##VD
+Thực hiện phép tính: $3x^2.\left(2x^2-5x-4\right)$.
+
+Bài giải:
+$3x^2.\left(2x^2-5x-4\right)$
+$=3x^2.2x^2+3x^2.(-5x)+3x^2.(-4)$
+$=6x^4-15x^3-12x^2$.
+Vậy $3x^2.\left(2x^2-5x-4\right)=6x^4-15x^3-12x^2$.
+
+=== NDB03999
+@ly_thuyet:
+##TC
+- Nhân đa thức với đa thức: nhân mỗi hạng tử của đa thức này với từng hạng tử của đa thức kia rồi cộng các tích: $(a+b).(c+d)=a.c+a.d+b.c+b.d$.
+- Mỗi tích hai hạng tử có hệ số bằng tích hai hệ số, số mũ bằng tổng hai số mũ.
+- Sau khi nhân phải gộp các hạng tử đồng dạng; hai hạng tử đối nhau thì triệt tiêu.
+- Có thể viết lại thừa số cho gọn trước khi nhân, chẳng hạn $(-3+x)=(x-3)$.
+
+##PP Nhân từng hạng tử với từng hạng tử
+Nhân hạng tử thứ nhất của thừa số đầu với cả đa thức thứ hai (kèm dấu của hạng tử), rồi làm tiếp với các hạng tử còn lại của thừa số đầu.
+Viết đủ tất cả các tích, mỗi tích nhân hệ số với hệ số và cộng số mũ.
+Gộp các hạng tử đồng dạng (cùng số mũ của biến).
+Sắp xếp theo luỹ thừa giảm dần rồi viết kết quả.
+
+##CY
+Hạng tử âm nhân hạng tử âm cho kết quả dương: $(-1).(-2)=2$.
+Không được bỏ sót tích: đa thức hai hạng tử nhân đa thức ba hạng tử phải có sáu tích trước khi gộp.
+Khi nhân $(x+3).(x-3)$ hai hạng tử $-3x$ và $3x$ đối nhau nên mất đi, chỉ còn $x^2-9$.
+
+@vi_du:
+##VD
+Thực hiện phép tính: $(x+1).(-x+2)$.
+
+Bài giải:
+$(x+1).(-x+2)$
+$=x.(-x)+x.2+1.(-x)+1.2$
+$=-x^2+2x-x+2$
+$=-x^2+x+2$.
+Vậy $(x+1).(-x+2)=-x^2+x+2$.
+
+##VD
+Thực hiện phép tính: $(x+3).(x^2+3x-5)$.
+
+Bài giải:
+Nhân từng hạng tử của $x+3$ với đa thức $x^2+3x-5$:
+$(x+3).(x^2+3x-5)$
+$=x.(x^2+3x-5)+3.(x^2+3x-5)$
+$=x^3+3x^2-5x+3x^2+9x-15$
+$=x^3+(3x^2+3x^2)+(-5x+9x)-15$
+$=x^3+6x^2+4x-15$.
+Vậy $(x+3).(x^2+3x-5)=x^3+6x^2+4x-15$.
+
+=== NDB04000
+@ly_thuyet:
+##TC
+- Biểu thức có cả phép nhân lẫn cộng, trừ: thực hiện các phép nhân (nhân đơn thức với đa thức, nhân đa thức với đa thức) trước, rồi mới cộng, trừ.
+- Quy tắc dấu ngoặc: trước ngoặc là dấu "$-$" thì khi bỏ ngoặc phải đổi dấu tất cả các hạng tử trong ngoặc.
+- Rút gọn là gộp các hạng tử đồng dạng: cộng hoặc trừ các hệ số, giữ nguyên phần biến.
+
+##PP Nhân ra rồi thu gọn
+Thực hiện từng phép nhân trong biểu thức; mỗi tích tìm được đặt trong ngoặc nếu phía trước nó là dấu "$-$".
+Bỏ ngoặc, đổi dấu các hạng tử khi trước ngoặc là dấu "$-$".
+Nhóm các hạng tử đồng dạng lại với nhau.
+Cộng trừ các hệ số trong từng nhóm rồi viết kết quả theo luỹ thừa giảm dần.
+
+##CY
+Dấu "$-$" đứng trước một tích: phải nhân ra, đặt tích trong ngoặc rồi mới đổi dấu mọi hạng tử.
+Hạng tử đứng ngoài các tích (như $-8x^2$) vẫn phải đưa vào khi gộp các hạng tử đồng dạng.
+
+@vi_du:
+##VD
+Rút gọn biểu thức sau: $(4x-3).(2x+1)-8x^2$.
+
+Bài giải:
+$(4x-3).(2x+1)-8x^2$
+$=4x.2x+4x.1-3.2x-3.1-8x^2$
+$=8x^2+4x-6x-3-8x^2$
+$=(8x^2-8x^2)+(4x-6x)-3$
+$=-2x-3$.
+Vậy $(4x-3).(2x+1)-8x^2=-2x-3$.
+
+##VD
+Thực hiện phép tính: $2x.(x-3)+(x+2).(-2x+5)$.
+
+Bài giải:
+Nhân $2x$ với $(x-3)$ và nhân $(x+2)$ với $(-2x+5)$:
+$2x.(x-3)+(x+2).(-2x+5)$
+$=2x^2-6x+(-2x^2+5x-4x+10)$
+$=2x^2-6x-2x^2+5x-4x+10$
+$=(2x^2-2x^2)+(-6x+5x-4x)+10$
+$=-5x+10$.
+Vậy $2x.(x-3)+(x+2).(-2x+5)=-5x+10$.
+
+=== NDB04001
+@ly_thuyet:
+##TC
+- Giá trị của biểu thức không phụ thuộc vào biến khi sau khi rút gọn biểu thức chỉ còn là một số: mọi hạng tử chứa biến đều triệt tiêu.
+- Hai hạng tử đồng dạng có hệ số đối nhau thì tổng bằng $0$, chẳng hạn $2x^2-2x^2=0$.
+- Rút gọn bằng cách nhân phá ngoặc rồi gộp các hạng tử đồng dạng, như ở các dạng nhân đa thức khác.
+
+##PP Rút gọn về một hằng số
+Nhân phá ngoặc từng tích; tích có dấu "$-$" đứng trước thì đặt trong ngoặc rồi đổi dấu mọi hạng tử.
+Gộp các hạng tử đồng dạng theo từng luỹ thừa của biến, từ bậc cao xuống bậc thấp.
+Chỉ ra mọi hạng tử chứa biến đều có hệ số tổng bằng $0$, chỉ còn một số.
+Kết luận biểu thức luôn bằng số đó với mọi giá trị của biến nên không phụ thuộc vào biến.
+
+##CY
+Dấu "$-$" đứng trước một tích: đổi dấu tất cả các hạng tử của tích sau khi nhân.
+Còn sót hạng tử chứa biến thì phải kiểm lại phép nhân và dấu, vì khi đó chưa thể kết luận.
+Ghi đúng hằng số còn lại (có thể là số âm) rồi mới kết luận không phụ thuộc vào biến.
+
+@vi_du:
+##VD
+Chứng tỏ rằng giá trị của biểu thức sau không phụ thuộc vào biến: $A=(x-5).(2x+3)-2x.(x-3)+(x+7)$.
+
+Bài giải:
+$A=(x-5).(2x+3)-2x.(x-3)+(x+7)$
+$=2x^2+3x-10x-15-2x^2+6x+x+7$
+$=(2x^2-2x^2)+(3x-10x+6x+x)+(-15+7)$
+$=-8$.
+Vậy $A=-8$ với mọi giá trị của $x$ nên giá trị của $A$ không phụ thuộc vào biến.
+
+##VD
+Chứng tỏ rằng giá trị của biểu thức sau không phụ thuộc vào biến: $B=(x^2-5x+7).(x-2)-(x^2-3x).(x-4)-5.(x-2)$.
+
+Bài giải:
+Nhân từng tích; các tích đứng sau dấu "$-$" được đặt trong ngoặc:
+$B=(x^2-5x+7).(x-2)-(x^2-3x).(x-4)-5.(x-2)$
+$=(x^3-2x^2-5x^2+10x+7x-14)-(x^3-4x^2-3x^2+12x)-(5x-10)$
+$=x^3-2x^2-5x^2+10x+7x-14-x^3+4x^2+3x^2-12x-5x+10$
+$=(x^3-x^3)+(-2x^2-5x^2+4x^2+3x^2)+(10x+7x-12x-5x)+(-14+10)$
+$=-4$.
+Vậy $B=-4$ với mọi giá trị của $x$ nên giá trị của $B$ không phụ thuộc vào biến.
+
+=== NDB04002
+@ly_thuyet:
+##TC
+- Hai vế của đẳng thức có phép nhân đa thức: nhân ra, thu gọn từng vế; các hạng tử bậc cao ($x^2$, $x^3$) ở hai vế triệt tiêu nhau, chỉ còn phương trình bậc nhất $a.x=b$.
+- Quy tắc chuyển vế: chuyển một hạng tử từ vế này sang vế kia thì đổi dấu hạng tử đó.
+- Phương trình $a.x=b$ với $a\ne0$ có nghiệm $x=\dfrac{b}{a}$.
+
+##PP Nhân ra, thu gọn, giải phương trình bậc nhất
+Nhân phá ngoặc ở mỗi vế; trước ngoặc là dấu "$-$" thì đổi dấu các hạng tử.
+Thu gọn từng vế, các hạng tử bậc cao triệt tiêu.
+Chuyển hạng tử chứa $x$ về một vế, hạng tử tự do về vế kia (đổi dấu).
+Chia hai vế cho hệ số của $x$ để tìm $x$ rồi kết luận.
+
+##CY
+Đổi dấu khi chuyển vế; sai dấu thường do bỏ ngoặc có dấu "$-$" phía trước.
+Các hạng tử bậc cao phải triệt tiêu hết thì mới còn phương trình bậc nhất; còn sót thì kiểm lại phép nhân.
+Nghiệm là phân số thì rút gọn kết quả.
+
+@vi_du:
+##VD
+Tìm $x$, biết: $x.(3-2x)+2x^2=5$.
+
+Bài giải:
+$x.(3-2x)+2x^2=5$
+$3x-2x^2+2x^2=5$
+$3x=5$
+$x=\dfrac{5}{3}$
+Vậy $x=\dfrac{5}{3}$.
+
+##VD
+Tìm $x$, biết: $4x.(x-5)-(x-1).(4x-3)=5$.
+
+Bài giải:
+$4x.(x-5)-(x-1).(4x-3)=5$
+$4x^2-20x-(4x^2-3x-4x+3)=5$
+$4x^2-20x-4x^2+7x-3=5$
+$-13x-3=5$
+$-13x=5+3$
+$-13x=8$
+$x=-\dfrac{8}{13}$
+Vậy $x=-\dfrac{8}{13}$.
+
+=== NDB04003
+@ly_thuyet:
+##TC
+- Chia hai đơn thức: chia hệ số cho hệ số, chia phần biến cho phần biến: $ax^m:bx^n=\dfrac{a}{b}.x^{m-n}$ với $b\ne0$, $m\ge n$.
+- Chia hai luỹ thừa cùng cơ số thì trừ số mũ: $x^m:x^n=x^{m-n}$; riêng $x^n:x^n=x^0=1$.
+- Chia cho một phân số thì nhân với số nghịch đảo của nó.
+
+##PP Chia hệ số, trừ số mũ
+Chia hệ số của đơn thức bị chia cho hệ số của đơn thức chia (hệ số phân số thì nhân với nghịch đảo), chú ý dấu.
+Chia phần biến: cùng cơ số thì lấy số mũ của số bị chia trừ số mũ của số chia.
+Viết tích hai kết quả vừa tìm được thành một đơn thức.
+
+##CY
+Trừ số mũ chứ không chia số mũ: $x^8:x^4=x^4$.
+Hai hạng tử giống nhau chia cho nhau bằng $1$ chứ không bằng $0$.
+Số bị chia và số chia khác dấu thì thương mang dấu "$-$".
+
+@vi_du:
+##VD
+Thực hiện phép tính: $(6x^3):(2x)$.
+
+Bài giải:
+$(6x^3):(2x)$
+$=(6:2).(x^3:x)$
+$=3.x^2$
+$=3x^2$.
+Vậy $(6x^3):(2x)=3x^2$.
+
+##VD
+Thực hiện phép tính: $-6x^8:\left(\dfrac{3}{7}x^4\right)$.
+
+Bài giải:
+Chia hệ số cho hệ số, chia $x^8$ cho $x^4$:
+$-6x^8:\left(\dfrac{3}{7}x^4\right)=\left(-6:\dfrac{3}{7}\right).(x^8:x^4)$
+$=\left(-6.\dfrac{7}{3}\right).x^4$
+$=-14x^4$.
+Vậy $-6x^8:\left(\dfrac{3}{7}x^4\right)=-14x^4$.
+
+=== NDB04004
+@ly_thuyet:
+##TC
+- Muốn chia đa thức $P$ cho đơn thức $Q$ ($Q\ne0$) khi số mũ của biến ở mỗi hạng tử của $P$ không nhỏ hơn số mũ của biến đó ở $Q$: chia từng hạng tử của $P$ cho $Q$ rồi cộng các thương.
+- Dạng viết: $(A+B-C):D=A:D+B:D-C:D$.
+- Mỗi phép chia trong đó là phép chia hai đơn thức: chia hệ số, trừ số mũ.
+
+##PP Chia từng hạng tử
+Kiểm tra mỗi hạng tử của đa thức đều có số mũ của biến không nhỏ hơn số mũ của đơn thức chia.
+Viết từng hạng tử chia cho đơn thức chia, giữ nguyên dấu của hạng tử.
+Tính từng thương: chia hệ số, trừ số mũ.
+Cộng các thương theo thứ tự các hạng tử rồi viết kết quả.
+
+##CY
+Dấu của thương: hạng tử và đơn thức chia cùng dấu thì thương dương, khác dấu thì thương âm.
+Hạng tử $x$ chia cho $x$ bằng $1$ nên số hạng cuối của $(3x^2-x):x$ là $-1$, không phải $0$.
+Phải chia MỌI hạng tử, không chỉ hạng tử đầu.
+
+@vi_du:
+##VD
+Thực hiện phép chia: $(3x^2-x):x$.
+
+Bài giải:
+$(3x^2-x):x$
+$=3x^2:x-x:x$
+$=3x-1$.
+Vậy $(3x^2-x):x=3x-1$.
+
+##VD
+Thực hiện phép tính: $(9x^4-12x^3+6x^2):(-3x^2)$.
+
+Bài giải:
+Mỗi hạng tử đều có số mũ của $x$ không nhỏ hơn $2$ nên chia hết cho $-3x^2$:
+$(9x^4-12x^3+6x^2):(-3x^2)$
+$=9x^4:(-3x^2)+(-12x^3):(-3x^2)+6x^2:(-3x^2)$
+$=-3x^2+4x-2$.
+Vậy $(9x^4-12x^3+6x^2):(-3x^2)=-3x^2+4x-2$.
+
+=== NDB04005
+@ly_thuyet:
+##TC
+- $A=B.Q+R$: $A$ là đa thức bị chia, $B$ là đa thức chia, $Q$ là thương, $R$ là dư; $R=0$ thì phép chia hết, $R\ne0$ thì phép chia có dư.
+- Dư $R$ bằng $0$ hoặc có bậc nhỏ hơn bậc của đa thức chia $B$.
+- Chỉ chia khi cả hai đa thức đã thu gọn và sắp xếp theo luỹ thừa giảm dần của biến.
+- Mỗi lượt chia: lấy hạng tử bậc cao nhất của đa thức đang xét chia cho hạng tử bậc cao nhất của đa thức chia.
+
+##PP Chia từng lượt
+Thu gọn và sắp xếp cả hai đa thức theo luỹ thừa giảm dần của biến.
+Chia hạng tử bậc cao nhất của đa thức bị chia (hoặc đa thức dư) cho hạng tử bậc cao nhất của đa thức chia, được một hạng tử của thương.
+Nhân hạng tử vừa tìm với cả đa thức chia, rồi lấy đa thức đang xét trừ đi tích đó để được đa thức dư mới.
+Lặp lại với đa thức dư mới cho tới khi dư bằng $0$ hoặc có bậc nhỏ hơn bậc của đa thức chia.
+Viết thương và dư; kiểm tra lại bằng $B.Q+R=A$.
+
+##CY
+Khi trừ đa thức phải đổi dấu tất cả các hạng tử của tích vừa nhân.
+Còn dư mà bậc của dư vẫn lớn hơn hoặc bằng bậc của đa thức chia thì phải chia tiếp.
+Mỗi lượt chỉ chia hạng tử bậc cao nhất, không chia cả đa thức dư một lần.
+
+@vi_du:
+##VD
+Thực hiện phép tính: $(2x^3+9x^2+15x+9):(2x+3)$.
+
+Bài giải:
+Hai đa thức đã được sắp xếp theo luỹ thừa giảm dần của $x$.
+Chia $2x^3$ cho $2x$ được $x^2$; $x^2.(2x+3)=2x^3+3x^2$.
+$(2x^3+9x^2+15x+9)-(2x^3+3x^2)=6x^2+15x+9$.
+Chia $6x^2$ cho $2x$ được $3x$; $3x.(2x+3)=6x^2+9x$.
+$(6x^2+15x+9)-(6x^2+9x)=6x+9$.
+Chia $6x$ cho $2x$ được $3$; $3.(2x+3)=6x+9$.
+$(6x+9)-(6x+9)=0$.
+Vậy $(2x^3+9x^2+15x+9):(2x+3)=x^2+3x+3$ (dư $0$).
+
+##VD
+Thực hiện phép chia $(6x^3-29x^2+40x-16):(3x-4)$.
+
+Bài giải:
+Chia $6x^3$ cho $3x$ được $2x^2$; $2x^2.(3x-4)=6x^3-8x^2$.
+$(6x^3-29x^2+40x-16)-(6x^3-8x^2)=-21x^2+40x-16$.
+Chia $-21x^2$ cho $3x$ được $-7x$; $-7x.(3x-4)=-21x^2+28x$.
+$(-21x^2+40x-16)-(-21x^2+28x)=12x-16$.
+Chia $12x$ cho $3x$ được $4$; $4.(3x-4)=12x-16$.
+$(12x-16)-(12x-16)=0$.
+Vậy $(6x^3-29x^2+40x-16):(3x-4)=2x^2-7x+4$ (dư $0$).
+
+##VD
+Tìm thương và dư của phép chia $(8x^2-10x+5):(-2x+1)$.
+
+Bài giải:
+Chia $8x^2$ cho $-2x$ được $-4x$; $-4x.(-2x+1)=8x^2-4x$.
+$(8x^2-10x+5)-(8x^2-4x)=-6x+5$.
+Chia $-6x$ cho $-2x$ được $3$; $3.(-2x+1)=-6x+3$.
+$(-6x+5)-(-6x+3)=2$.
+Dư $2$ có bậc nhỏ hơn bậc của đa thức chia nên dừng lại.
+Kiểm tra: $(-2x+1).(-4x+3)+2=8x^2-6x-4x+3+2=8x^2-10x+5$.
+Vậy thương là $-4x+3$, dư là $2$, tức $8x^2-10x+5=(-2x+1).(-4x+3)+2$.
+
+=== NDB04006
+@ly_thuyet:
+##TC
+- Biểu thức có phép chia đa thức: thực hiện phép chia trước (chia hết thì được một đa thức thương), rồi mới cộng, trừ.
+- Chia cho đơn thức thì chia từng hạng tử; chia cho đa thức thì chia từng lượt như phép chia đa thức một biến.
+- Phép chia cho $2x$ (hay một biểu thức chứa $x$) chỉ có nghĩa khi biểu thức chia khác $0$, ví dụ $x\ne0$.
+- Tìm $x$: các hạng tử bậc hai hai vế triệt tiêu, còn phương trình bậc nhất $a.x=b$ có nghiệm $x=\dfrac{b}{a}$ với $a\ne0$.
+
+##PP Chia trước, thu gọn sau
+Thực hiện phép chia trong biểu thức để được thương (chia từng hạng tử hoặc chia từng lượt); đề có phép chia cho biểu thức chứa $x$ thì nêu điều kiện cho $x$.
+Nhân phá ngoặc các tích còn lại, bỏ ngoặc (đổi dấu mọi hạng tử khi trước ngoặc là dấu "$-$").
+Gộp các hạng tử đồng dạng để được biểu thức rút gọn.
+Rút gọn thì thay giá trị của biến vào biểu thức đã rút gọn; tìm $x$ thì giải phương trình bậc nhất còn lại và đối chiếu điều kiện.
+
+##CY
+Bỏ ngoặc có dấu "$-$" đứng trước phải đổi dấu cả đa thức vừa tìm được.
+Thay số âm vào biểu thức: đặt trong ngoặc, bình phương của số âm là số dương: $(-2)^2=4$.
+Tìm $x$ phải đối chiếu điều kiện của phép chia.
+
+@vi_du:
+##VD
+Cho biểu thức $A=(5x^3-3x^2-10x+6):(5x-3)-(2x^2-x+1)$.
+a) Rút gọn biểu thức $A$.
+b) Tính giá trị của biểu thức $A$ khi $x=-2$.
+
+Bài giải:
+a) Chia $5x^3$ cho $5x$ được $x^2$; $x^2.(5x-3)=5x^3-3x^2$.
+$(5x^3-3x^2-10x+6)-(5x^3-3x^2)=-10x+6$.
+Chia $-10x$ cho $5x$ được $-2$; $-2.(5x-3)=-10x+6$.
+$(-10x+6)-(-10x+6)=0$.
+Suy ra $(5x^3-3x^2-10x+6):(5x-3)=x^2-2$.
+$A=(x^2-2)-(2x^2-x+1)$
+$=x^2-2-2x^2+x-1$
+$=-x^2+x-3$.
+b) Thay $x=-2$ vào $A=-x^2+x-3$, ta được:
+$A=-(-2)^2+(-2)-3$
+$=-4-2-3$
+$=-9$.
+Vậy $A=-x^2+x-3$ và khi $x=-2$ thì $A=-9$.
+
+##VD
+Tìm giá trị của $x$ biết: $(4x^3-2x^2+3x):2x-(x-1).(2x-3)=1$.
+
+Bài giải:
+Điều kiện: $x\ne0$.
+$(4x^3-2x^2+3x):2x=4x^3:2x-2x^2:2x+3x:2x=2x^2-x+\dfrac{3}{2}$.
+$(x-1).(2x-3)=2x^2-3x-2x+3=2x^2-5x+3$.
+Phương trình trở thành:
+$2x^2-x+\dfrac{3}{2}-(2x^2-5x+3)=1$
+$2x^2-x+\dfrac{3}{2}-2x^2+5x-3=1$
+$4x-\dfrac{3}{2}=1$
+$4x=\dfrac{5}{2}$
+$x=\dfrac{5}{8}$ (thoả mãn $x\ne0$).
+Vậy $x=\dfrac{5}{8}$.
+
+=== NDB04007
+@ly_thuyet:
+##TC
+- Biểu thức đại số là biểu thức chứa số và chữ (biến) nối với nhau bằng các phép tính; muốn tính giá trị của nó, thay giá trị của biến vào rồi thực hiện phép tính, số âm khi thay phải đặt trong ngoặc.
+- Đại lượng chưa biết được đặt bằng một chữ (kèm đơn vị); các đại lượng khác biểu diễn qua chữ đó: "hơn $a$" thì cộng $a$, "nhỏ hơn $a$" thì trừ $a$.
+- Hình chữ nhật có hai cạnh $a$, $b$: diện tích $S=a.b$; hình vuông cạnh $a$: diện tích $a^2$; số tiền bằng giá một đơn vị nhân với số lượng, tổng tiền bằng tổng các khoản.
+- Đa thức thu gọn khi đã gộp các hạng tử đồng dạng, viết theo luỹ thừa giảm dần của biến.
+
+##PP Lập đa thức rồi thay số
+Xác định đại lượng đặt làm biến (đề đã cho hoặc tự đặt) và đơn vị của nó.
+Biểu diễn từng đại lượng liên quan qua biến theo các cụm "hơn", "nhỏ hơn", giá nhân số lượng.
+Lập biểu thức cho đại lượng cần tìm (cộng, trừ hoặc nhân), thu gọn thành đa thức.
+Thay giá trị của biến mà đề cho vào đa thức vừa tìm rồi tính theo thứ tự phép tính.
+Kết luận đúng câu hỏi của đề, ghi đơn vị (so sánh với số cho trước nếu đề hỏi "có đủ không").
+
+##CY
+"Nhỏ hơn" thì trừ, "hơn" thì cộng: diện tích ao nhỏ hơn diện tích vườn $30\ m^2$ nên lấy diện tích vườn trừ $30$.
+Thay giá trị vào đúng đại lượng được chọn làm biến, ví dụ giá vở bằng $18$ nghìn đồng thì $x=18$ chứ không phải giá sách.
+Nhớ ghi đơn vị của đại lượng ở từng dòng và ở câu trả lời.
+
+@vi_du:
+##VD
+Bạn Lan đi mua $1$ quyển sách và $3$ quyển vở. Biết rằng giá mỗi quyển vở là $x$ (nghìn đồng), còn giá một quyển sách đắt hơn giá một quyển vở $20$ nghìn đồng.
+a) Viết đa thức $A(x)$ biểu thị tổng số tiền Lan phải trả, thu gọn đa thức $A(x)$.
+b) Mẹ đưa Lan $100$ nghìn đồng. Nếu giá mỗi quyển vở là $18$ nghìn đồng, hỏi số tiền mẹ đưa có đủ để Lan thanh toán chỗ sách vở định mua không?
+
+Bài giải:
+a) Giá một quyển sách là $x+20$ (nghìn đồng).
+Tiền $3$ quyển vở là $3x$ (nghìn đồng).
+Tổng số tiền Lan phải trả là:
+$A(x)=(x+20)+3x=4x+20$ (nghìn đồng).
+b) Giá mỗi quyển vở là $18$ nghìn đồng nên $x=18$.
+Thay $x=18$ vào $A(x)$ ta được:
+$A(18)=4.18+20=92$ (nghìn đồng).
+Vì $100>92$ nên số tiền mẹ đưa đủ để Lan thanh toán.
+Vậy $A(x)=4x+20$ và số tiền mẹ đưa đủ để Lan thanh toán (còn thừa $8$ nghìn đồng).
+
+##VD
+Nhà bạn An có một khu vườn dạng hình chữ nhật có chiều rộng là $x$ mét, chiều dài hơn chiều rộng $2$ mét. Bên trong khu vườn có đào ao thả cá với diện tích ao nhỏ hơn diện tích khu vườn là $30\ m^2$.
+a) Viết biểu thức đại số biểu thị diện tích ao cá (viết dưới dạng đa thức thu gọn).
+b) Nếu chiều rộng khu vườn là $8$ mét thì diện tích ao cá là bao nhiêu?
+
+Bài giải:
+a) Chiều dài khu vườn là $x+2$ (m).
+Diện tích khu vườn là:
+$x.(x+2)=x^2+2x$ ($m^2$).
+Vì diện tích ao nhỏ hơn diện tích khu vườn $30\ m^2$ nên diện tích ao cá là:
+$x^2+2x-30$ ($m^2$).
+b) Với $x=8$ ta có diện tích ao cá là:
+$8^2+2.8-30=64+16-30=50$ ($m^2$).
+Vậy diện tích ao cá biểu thị bởi đa thức $x^2+2x-30$ và khi chiều rộng là $8$ mét thì diện tích ao cá là $50\ m^2$.
+
+=== NDB04008
+@ly_thuyet:
+##TC
+- Hình chữ nhật: diện tích $S=a.b$ nên chiều dài $a=S:b$ (chiều rộng $b=S:a$); hình hộp chữ nhật: thể tích $V=a.b.c$ nên một kích thước bằng $V$ chia cho tích hai kích thước còn lại.
+- Kích thước được biểu thị bằng một đa thức của $x$, nên tìm kích thước là thực hiện phép chia đa thức cho đa thức.
+- $A=B.Q+R$; trong bài toán kích thước phép chia hết ($R=0$) và thương $Q$ chính là kích thước cần tìm.
+- Mỗi lượt chia: lấy hạng tử bậc cao nhất của đa thức đang xét chia cho hạng tử bậc cao nhất của đa thức chia.
+
+##PP Lập phép chia rồi chia từng lượt
+Chọn công thức diện tích hoặc thể tích và rút ra kích thước cần tìm dưới dạng một phép chia.
+Số chia là tích của hai đa thức (chẳng hạn chiều dài nhân chiều cao) thì nhân ra thành một đa thức trước.
+Chia từng lượt: chia hạng tử bậc cao nhất, nhân với đa thức chia, trừ đi, cho tới khi dư bằng $0$.
+Kết luận kích thước tìm được kèm đơn vị đo.
+
+##CY
+Phải viết các đa thức theo luỹ thừa giảm dần của biến trước khi chia.
+Khi trừ đa thức phải đổi dấu mọi hạng tử của tích vừa nhân.
+Dư phải bằng $0$: nếu không bằng $0$ thì đã nhân sai hoặc chép sai đề.
+Ghi đơn vị của kích thước, ví dụ $cm$.
+
+@vi_du:
+##VD
+Một hình chữ nhật có diện tích bằng $(4x^2+4x-3)\ cm^2$ và chiều rộng bằng $(2x-1)\ cm$. Tính chiều dài hình chữ nhật đó theo $x$.
+
+Bài giải:
+Chiều dài hình chữ nhật bằng diện tích chia cho chiều rộng:
+$(4x^2+4x-3):(2x-1)$
+Chia $4x^2$ cho $2x$ được $2x$; $2x.(2x-1)=4x^2-2x$.
+$(4x^2+4x-3)-(4x^2-2x)=6x-3$.
+Chia $6x$ cho $2x$ được $3$; $3.(2x-1)=6x-3$.
+$(6x-3)-(6x-3)=0$.
+Suy ra $(4x^2+4x-3):(2x-1)=2x+3$.
+Vậy chiều dài hình chữ nhật là $(2x+3)\ cm$.
+
+##VD
+Cho hình hộp chữ nhật có thể tích bằng $(3x^3+8x^2-45x-50)\ cm^3$, chiều dài bằng $(x+5)\ cm$ và chiều cao bằng $(x+1)\ cm$. Hãy tính chiều rộng của hình hộp chữ nhật đó.
+
+Bài giải:
+Thể tích bằng chiều dài nhân chiều rộng nhân chiều cao nên chiều rộng bằng thể tích chia cho tích của chiều dài và chiều cao.
+Tích của chiều dài và chiều cao là:
+$(x+5).(x+1)=x^2+x+5x+5=x^2+6x+5$.
+Chiều rộng của hình hộp chữ nhật là:
+$(3x^3+8x^2-45x-50):(x^2+6x+5)$
+Chia $3x^3$ cho $x^2$ được $3x$; $3x.(x^2+6x+5)=3x^3+18x^2+15x$.
+$(3x^3+8x^2-45x-50)-(3x^3+18x^2+15x)=-10x^2-60x-50$.
+Chia $-10x^2$ cho $x^2$ được $-10$; $-10.(x^2+6x+5)=-10x^2-60x-50$.
+$(-10x^2-60x-50)-(-10x^2-60x-50)=0$.
+Suy ra $(3x^3+8x^2-45x-50):(x^2+6x+5)=3x-10$.
+Vậy chiều rộng của hình hộp chữ nhật là $(3x-10)\ cm$.
+
+## GHI CHÚ CHO CEO
+
+**Nguồn từng ý**
+
+| Dạng | Lý thuyết | Ví dụ 1 | Ví dụ 2 | Ví dụ 3 |
+|---|---|---|---|---|
+| NDB03998 | sách kì 2 tr.43 (nhân đơn thức; nhân đơn thức với đa thức) + hướng dẫn các câu đề thi B019-14 Bài 2.1a, B022-07 Bài 6 | đề thi B019-14 Bài 2.1a | đề thi B022-07 Dạng 2 Bài 6c | |
+| NDB03999 | sách kì 2 tr.44 (nhân đa thức với đa thức) + hướng dẫn đề thi B022-07 Bài 8, B019-04 Bài 2b | đề thi B022-07 Dạng 2 Bài 8c | đề thi B019-04 Bài 2b | |
+| NDB04000 | sách kì 2 tr.40 (quy tắc dấu ngoặc), tr.44–45 (rút gọn, bài 5) + hướng dẫn đề thi B019-14, B019-08, B022-07 Bài 7 | đề thi B019-14 Bài 2.1b | đề thi B019-08 Bài 2b | |
+| NDB04001 | hướng dẫn các câu đề thi B023-06 Bài 10, B023-04 (sách kì 2 không có phần này); quy tắc nhân + dấu ngoặc: tr.40, 43–44 | đề thi B023-06 Bài 10a | đề thi B023-06 Bài 10b | |
+| NDB04002 | sách kì 2 tr.44–45 (bài 3, 6 tìm x) + hướng dẫn đề thi B022-07 Bài 9, B023-04 Bài 2.3a | đề thi B022-07 Dạng 2 Bài 9h | đề thi B023-04 Đề 1 Bài 2.3a | |
+| NDB04003 | sách kì 2 tr.47 (chia đơn thức cho đơn thức, công thức khung) + hướng dẫn đề thi B019-15, B023-09 | đề thi B019-15 Phần II Câu 1 | đề thi B023-09 Bài 6f | |
+| NDB04004 | sách kì 2 tr.47 (quy tắc chia đa thức cho đơn thức) + hướng dẫn đề thi B019-08, B023-09, B023-10, B019-10 | đề thi B019-10 Câu 4 | đề thi B019-08 Bài 2a | |
+| NDB04005 | sách kì 2 tr.48 (A = B.Q + R, chia hết / có dư) + hướng dẫn đề thi B019-03, B019-04 | đề thi B019-04 Bài 2c | đề thi B019-03 Bài 2.2 | sách kì 2 tr.48 ví dụ b |
+| NDB04006 | hướng dẫn đề thi B019-12, B019-14 (kết hợp tr.40, 44, 47–48) | đề thi B019-12 Bài 1 | đề thi B019-14 Bài 2.2b | |
+| NDB04007 | sách kì 2 tr.27–29 (giá trị biểu thức đại số, lập biểu thức), tr.40 (cộng trừ đa thức) + hướng dẫn đề thi B019-13, B023-09, B023-10 | đề thi B019-13 Bài 3 | đề thi B023-09 Bài 7 | |
+| NDB04008 | sách kì 2 tr.48 (A = B.Q + R), tr.61 (V = a.b.c) + hướng dẫn đề thi B023-04 Đề 1 Bài 3.1, Đề 2 Bài 3.3 | đề thi B023-04 Đề 1 Bài 3.1 | đề thi B023-04 Đề 2 Bài 3.3 | |
+
+**THIẾU NGUỒN**
+
+Không có (mọi dạng đều có ít nhất hai ví dụ từ đề thi / sách).
+
+**CẦN HÌNH**
+
+Không có. Ví dụ hình chữ nhật, hình hộp ở NDB04008 và vườn – ao ở NDB04007 đều tự đủ bằng lời. Câu B023-10 Bài 9b (hình vuông cạnh $2x$ bên trong có hình chữ nhật $x$ và $3$) cần hình nên không lấy làm ví dụ.
+
+**Chỗ mơ hồ / lưu ý**
+
+- NDB04005: có 3 ví dụ (ngoài hai câu đề thi chia hết còn thêm một ví dụ phép chia có dư từ sách tr.48), vì mô tả dạng nêu cả phép chia hết lẫn có dư và viết $A=B.Q+R$. Mô tả còn nhắc "tìm đa thức dư của $P(x):(2-x)$" nhưng không có câu đề thi nào trong hồ sơ nên chưa có ví dụ cho kiểu đó.
+- NDB04005: các câu đề cương B022-07 Bài 10a/b/c giải bằng cách tách nhân tử chung (cách của lớp 8); ví dụ ở đây không dùng cách đó mà chia từng lượt theo hướng dẫn của các câu B019-03, B019-04.
+- NDB04004 Ví dụ 1: đề gốc B019-10 Câu 4 là câu trắc nghiệm bốn phương án; ví dụ đổi thành tự luận "thực hiện phép chia", giữ nguyên số liệu.
+- NDB04003 Ví dụ 1: đề gốc ở phần "Trả lời nhanh"; ví dụ đổi lời hỏi thành "Thực hiện phép tính", giữ nguyên số liệu.
+- NDB04001 Ví dụ 1 và 2 lấy từ hai ý a, b của cùng một câu đề cương (B023-06 Bài 10); thêm nhãn $A$, $B$ vào đề cho dễ viết lời giải. Hồ sơ còn một câu B023-04 (đa thức $B(x)$ chỉ cộng trừ đa thức, không có phép nhân) — không lấy làm ví dụ vì không đúng chủ đề "nhân đa thức" của nhóm.
+- NDB04006: câu B023-04 Đề 4 Bài 3.1a (mức `vua`) có đề in ngờ có lỗi chép ($8x^3+6x-12x$) nên không lấy làm ví dụ.
+- NDB04007: hai câu "nhà sách" (B023-04 Đề 3 và B023-10 Bài 10) trùng bài với nhau, chưa dùng làm ví dụ vì đã đủ hai ví dụ sát mô tả (sách – vở, vườn – ao); có thể thay Ví dụ 2 nếu CEO muốn bài ba khoản tiền.
+- NDB04008 Ví dụ 2: bài hình hộp chữ nhật (thuộc chương X, hình khối) nhưng nằm trong đề cương HK2 nên giữ; công thức $V=a.b.c$ ở sách tr.61.
+- Lỗi in ở sách kì 2 (đã tránh, không chép theo): tr.43, ví dụ cuối mục 2 viết $-2x.(3x^2+2x-1)=-6x^3-4x^4+2x$ (đúng là $-6x^3-4x^2+2x$); tr.47, ví dụ (3) viết $(-12x^{m+2}):(4x^{m-1})=-3x^{2m+1}$ (đúng là $-3x^3$).
+- Trạm soát (01/12): đã kiểm lại bằng máy cả 23 ví dụ (từng dòng, 5 giá trị của $x$, phân số chính xác; mọi phép chia kiểm $A=B.Q+R$ và bậc dư) — không sai. Đã đối chiếu sách tr.43, 47, 48: hai lỗi in trạm soạn nêu là đúng, ví dụ thứ ba của NDB04005 khớp tr.48 ví dụ b.
+- Hầu hết đề thi thật viết nhân dạng $2x(x-3)$ không có dấu chấm; ở đây viết $2x.(x-3)$ theo luật dấu nhân khối 7, số liệu giữ nguyên.
