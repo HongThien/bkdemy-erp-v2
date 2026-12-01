@@ -2,7 +2,7 @@
 // UI chỉ gọi qua đây. Engine thuần ở src/gami/*.js (đã test). Buổi pure-derive: đẻ dòng khi MỞ.
 import { supabase } from './supabase'
 import { getMyProfile } from './nhansu'
-import { getETByBuoi, getETCaus, getBTVNByBuoi, getBTVNCaus, getGiaoTrinhBuoiDoc, getTaiLieuFull, khoCuaMon, nhanhCuaMon, coKhoHinh, laMaHinh, PHAN_LUYEN } from './tailieu'
+import { getETByBuoi, getETCaus, getBTVNByBuoi, getBTVNCaus, getGiaoTrinhBuoiDoc, getTaiLieuFull, khoCuaMon, nhanhCuaMon, coKhoHinh, laMaHinh, laMaMoHinh, NHANH_MO_HINH, PHAN_LUYEN } from './tailieu'
 import { getMTInstanceByBuoi, getMTPhanCaus, type MTPhanCaus } from './mt'
 import { loadHinhForBuoi, type HinhDapAn } from './kho/hinhGiaoTrinh'
 import { listDang as listDangHinh } from './kho/hinh'
@@ -145,6 +145,9 @@ export async function getDangTen(maDangs: string[], mon?: string): Promise<Recor
     : ['dai_ban_do', 'khtn_ban_do', 'vatly_ban_do', 'hoahoc_ban_do', 'hgt_ban_do']
   // Dạng bài BẢN ĐỒ MỚI (mã 'NDB…', K6–12 — PLAN-mastery-ban-do-moi.md): cùng luật nhánh của DB (_kho_nhanh_cua_dang: NDB ⇒ 'bdm' ⇒ bdm_ban_do).
   if (uniq.some((m) => m.startsWith('NDB')) && !tbls.includes('bdm_ban_do')) tbls.push('bdm_ban_do')
+  // Mô hình Hình–Luyện làm mục tiêu bổ trợ (mã gốc 'MH.nnn' — đuổi chọn được từ 01/12): view hmh_ban_do đặt tên "Mô hình · <tên>",
+  // cùng tên với DB (`_kho_ten_dang`). Chỉ tra khi có mã mô hình ⇒ không thêm lượt gọi cho các màn khác.
+  if ((!mon || coKhoHinh(mon)) && uniq.some(laMaMoHinh)) tbls.push(NHANH_MO_HINH.banDoTbl)
   for (const tbl of tbls) {
     const { data } = await supabase.from(tbl).select('ma_dang, ten_dang').in('ma_dang', uniq).limit(LIMIT)
     for (const r of (data ?? []) as any[]) out[r.ma_dang] = r.ten_dang

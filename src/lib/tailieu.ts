@@ -2,6 +2,7 @@
 import { supabase } from './supabase'
 import { cumKey, listCauByDang, listDaiMap, listKhtnMap, listVatlyMap, listHoahocMap, listHgtMap, listAnhMap, listTsaMap, listBdmMap, khoiChayBanDoMoi, type CauHoi, type MapRow } from './kho/api'
 import { listHinhHocMap } from './kho/hinhhoc'
+import { listMoHinhLuyenMap } from './chuyenDeHinh'
 import { laMaLop, bangLopCuaMa } from './kho/khoTrenLop'
 
 const LIMIT = 10000
@@ -96,6 +97,24 @@ export const nhanhKhoCuaDang = (ma: string | null | undefined, nhanh: string | n
 // thay cho `if (mon === 'Toán')` rải ở màn hình (§1.6 symmetry test).
 const KHO_HINH_MO_HINH = new Set(['Toán'])
 export const coKhoHinh = (mon?: string | null): boolean => KHO_HINH_MO_HINH.has(mon ?? '')
+// Nhánh MÔ HÌNH Hình–Luyện ở tầng "dạng" (DB: `_kho_nhanh_cua_dang` ⇒ 'hinh_mo_hinh', view `hmh_ban_do` — spec-bo-tro §7.5a):
+// mã GỐC mô hình `MH.nnn` là một "dạng", dạy + chấm trên GIẤY. Tên thẻ = cặp với "Hình · Học" (như pill mô hình ở MT).
+export const NHANH_MO_HINH = { ma: 'hinh_mo_hinh', ten: 'Hình · Luyện', banDoTbl: 'hmh_ban_do' } as const
+// Mã gốc mô hình luôn dạng 'MH.nnn' (cấp lúc sinh, bất biến) — MỘT chỗ cho client, cùng vai `laMaDangBdm`.
+export const laMaMoHinh = (ma: string | null | undefined): boolean => !!ma && ma.startsWith('MH.')
+// Bản đồ NGOÀI bản đồ mới chọn được làm MỤC TIÊU HỌC TRÊN GIẤY (đuổi — Thùy 01/12): Hình · Học (bài học) + mô hình Hình–Luyện.
+// Khác `nhanhNgoaiBdm` (bộ chọn dạng/câu cho tài liệu — mô hình ở đó đi đường nhặt BÀI riêng): đây là danh sách "dạng" để đặt mục tiêu.
+export type BanDoGiay = { ma: string; ten: string; donVi: string; hienMa: boolean; ghiChu: string; listMap: (khoi: string) => Promise<MapRow[]> }
+export function banDoGiayNgoaiBdm(mon: string | null | undefined): BanDoGiay[] {
+  const out: BanDoGiay[] = nhanhNgoaiBdm(mon).map((n) => ({
+    ma: n.ma ?? '', ten: n.ten, donVi: 'bài', hienMa: false, ghiChu: 'TA in phiếu từ kho', listMap: khoCuaMon(mon ?? '', n.ma).listMap,
+  }))
+  if (coKhoHinh(mon)) out.push({
+    ma: NHANH_MO_HINH.ma, ten: NHANH_MO_HINH.ten, donVi: 'mô hình', hienMa: true,
+    ghiChu: 'phiếu in lấy bài kho của mô hình; mô hình chưa có bài đủ lời giải thì chưa in được phiếu', listMap: listMoHinhLuyenMap,
+  })
+  return out
+}
 
 // ⭐ NHÁNH THEO TỪNG CÂU — tài liệu TRỘN nhánh (MT: Thùy 21/08 chốt "toggle chọn bản đồ lúc chọn câu",
 // KHÔNG cứng "2 phần = Đại/Hình"). Lưu ở `cau_hinh.nhanhByCau[ma_cau]` — CHỈ ghi khi câu KHÁC nhánh mặc

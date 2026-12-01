@@ -2,6 +2,7 @@
 // Ghi qua RPC (mig 202610211633): fn_tl_hl_dat_mo_hinh · fn_tl_hl_dat_bai; đọc 1 lần fn_tl_hl_noi_dung (builder + in).
 // Bộ chọn mô hình đọc danh sách thô (chủ đề / nhóm mô hình / mô hình) — không tính gì ở client.
 import { supabase } from './supabase'
+import type { MapRow } from './kho/api'
 
 export type CdhY = { nhan: string | null; noi_dung: string; dap_an: string | null; loi_giai: string | null; anh_de: string | null; anh_loi_giai: string | null; gia_thiet_them: string | null }
 export type CdhBai = { ma_bai: string; id: string | null; de_bai: string | null; gia_thiet_chung: string | null; anh_de: string | null; con_trong_kho: boolean; loai_cau?: string | null; y: CdhY[] }
@@ -48,6 +49,26 @@ export async function cdhCayChon(khoi: string): Promise<{ chuDe: CdhChonChuDe[];
   if (cd.error) throw cd.error
   if (mh.error) throw mh.error
   return { chuDe: (cd.data ?? []) as CdhChonChuDe[], moHinh: (mh.data ?? []) as CdhChonMoHinh[] }
+}
+/** Mô hình Hình–Luyện của khối dưới dạng HÀNG BẢN ĐỒ (bộ chọn mục tiêu học-trên-giấy — đuổi, Thùy 01/12 "thêm cả mô hình"):
+ *  lá = mã GỐC mô hình `MH.nnn` (DB: nhánh 'hinh_mo_hinh', một mô hình = một "dạng" — spec-bo-tro §7.5a), tầng 1 = chủ đề Hình của khối.
+ *  Cùng tập với bộ chọn giáo trình (`cdhCayChon`: phần 'luyen', mô hình gốc) — mô hình cũ chưa xếp phần không có bài kho nên không hiện. */
+export async function listMoHinhLuyenMap(khoi: string): Promise<MapRow[]> {
+  const { chuDe, moHinh } = await cdhCayChon(khoi)
+  const viTri = new Map(chuDe.map((c, i) => [c.id, i]))
+  const tenCd = new Map(chuDe.map((c) => [c.id, c.ten]))
+  const CHUA = '_chua_xep'
+  return [...moHinh]
+    .sort((a, b) => (viTri.get(a.chu_de_id ?? '') ?? 9999) - (viTri.get(b.chu_de_id ?? '') ?? 9999) || (a.thu_tu ?? 9999) - (b.thu_tu ?? 9999) || a.ma.localeCompare(b.ma))
+    .map((m) => {
+      const coCd = m.chu_de_id != null && tenCd.has(m.chu_de_id)
+      return {
+        leafMa: m.ma, khoi,
+        t1Ma: coCd ? m.chu_de_id! : CHUA, t1Ten: coCd ? tenCd.get(m.chu_de_id!)! : 'Chưa xếp chủ đề',
+        t2Ma: m.ma, t2Ten: m.ten.trim(),
+        leafTen: m.ten.trim(), bac: '', mucDo: null,   // độ khó nằm ở BÀI của mô hình, không ở mô hình
+      }
+    })
 }
 
 // ══ GIÁO TRÌNH HÌNH (Thùy 27/10 — mig 202610271757): mỗi buổi thêm phần HỌC = bài học (hinh_hoc_bai) → câu luyện + BTVN ══
