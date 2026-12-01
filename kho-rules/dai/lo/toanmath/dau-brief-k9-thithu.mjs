@@ -1,8 +1,8 @@
 // dau-brief-k9-thithu.mjs — như dau-brief-k9-gkii.mjs nhưng cho đề KHẢO SÁT / THI THỬ VÀO 10 khối 9 (batch B111–B114).
-// luật cắt từ spec-giai-bai.md bởi ghep-brief.mjs). Dùng:  node kho-rules/dai/lo/toanmath/dau-brief-k9-gkii.mjs B055  rồi  node kho-rules/dai/lo/toanmath/ghep-brief.mjs B055 9
+// luật cắt từ spec-giai-bai.md bởi ghep-brief.mjs). Dùng:  node kho-rules/dai/lo/toanmath/dau-brief-k9-thithu.mjs B111  rồi  node kho-rules/dai/lo/toanmath/ghep-brief.mjs B111 9
 import fs from 'node:fs'; import path from 'node:path'
 const MA = process.argv[2]
-if (!MA) { console.error('Dùng: dau-brief-k9-gkii.mjs <BATCH>'); process.exit(2) }
+if (!MA) { console.error('Dùng: dau-brief-k9-thithu.mjs <BATCH>'); process.exit(2) }
 const HERE = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'))
 const D = path.join(HERE, 'batch', MA)
 const ds = JSON.parse(fs.readFileSync(path.join(D, 'ds-de.json'), 'utf8'))
@@ -15,7 +15,7 @@ const out = `# ĐẦU RIÊNG BATCH ${MA} — K9 ĐỀ KHẢO SÁT / THI THỬ V�
 
 - \`<MA>\` = \`${MA}-NN\`. Danh sách: \`${REPO}\\kho-rules\\dai\\lo\\toanmath\\batch\\${MA}\\ds-de.json\` — mỗi mục có \`don_vi\`, \`nam\` (năm đầu năm học), \`de\` / \`hd\` (trang đề / trang đáp án trong file PDF gốc, DÒ TỰ ĐỘNG ⇒ bạn kiểm lại bằng ảnh trang), \`co_chu\` (false = SCAN: gõ lại từ ảnh).
 - \`<LV>\` = \`${LV}\\<MA>\` (\`goc.pdf\` nguyên file · \`trang\\p-N.png\` 150 dpi theo trang file gốc · \`img\\\` · \`tam\\\` · \`de.boc.json\`). Phóng to chỗ không chắc: spec §A11.
-- Tệp soạn: \`${REPO}\\kho-rules\\dai\\lo\\toanmath\\batch\\${MA}\\<MA>.soan.md\` (đề cương dài > ~120 câu: chia khúc, spec §A10). Đề cương: đầu tệp có \`kieu: de_cuong\`. Tên đề: \`Đề kiểm tra giữa học kì 2 Toán 9 năm <năm học> — <trường (phường/quận)> (<mã đề>)\` (đề cương: \`Đề cương ôn tập giữa học kì II Toán 9 — <trường>\`); \`nam:\` = năm đầu năm học; \`bo_sach: KNTT\` (đề ghi bộ khác ⇒ ghi đúng).
+- Tệp soạn: \`${REPO}\\kho-rules\\dai\\lo\\toanmath\\batch\\${MA}\\<MA>.soan.md\` (đề cương dài > ~120 câu: chia khúc, spec §A10). Đề cương: đầu tệp có \`kieu: de_cuong\`. Tên đề: \`Đề khảo sát thi vào lớp 10 Toán năm học <năm học> — <trường / phòng GD&ĐT / phường> (<lần / đợt / mã đề>)\` (đề thi thử, minh hoạ, tuyển sinh: thay "khảo sát" bằng "thi thử" / "minh hoạ" / "tuyển sinh" cho đúng đề; đề CHUYÊN ghi thêm "chuyên"). **Tên đề KHÔNG được chứa "giữa kì" / "cuối kì"** (DB suy kỳ của đề từ tên; có chữ "khảo sát" / "thi thử" / "vào 10" / "tuyển sinh" ⇒ kỳ \`khao_sat\`). \`nam:\` = năm đầu năm học (kỳ thi tháng 6/2026 ⇒ \`2025\`); \`nam\` trong \`ds-de.json\` = 0 hoặc lạ (vd 2027) là DÒ KHÔNG RA ⇒ đọc năm in trên đề, chỗ nghi ghi vào "## GHI CHÚ CHO NGƯỜI DUYỆT". \`bo_sach: KNTT\` (đề ghi bộ khác ⇒ ghi đúng).
 - Cổng (chạy ở Repo, sửa tới khi "✔ đạt cổng"): \`node scripts/kho/de-thi/dung-de-tu-soan.mjs kho-rules/dai/lo/toanmath/batch/${MA}/<MA>.soan.md --lam-viec "${LV.replace(/\\/g, '/')}/<MA>" --khoi 9 --chi-kiem\`
 - Hình vẽ / cắt xong ⇒ **người điều phối** chạy \`node kho-rules/dai/lo/toanmath/anh-batch.mjs day ${MA}\`. Trạm không tự chạy.
 
