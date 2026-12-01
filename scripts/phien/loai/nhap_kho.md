@@ -68,6 +68,15 @@ node scripts/phien/ban-do.mjs sua '{"loai":"dang_bai","id":"...","mo_ta":"..."}'
 - Câu **NGƯỜI đã quyết** (gán tay / đã kiểm mẫu): mặc định DB không cho đổi. Chỉ khi người mở phiên BẢO đổi câu đó ⇒ thêm
   `"ghi_de": true` vào đúng câu đó trong `phan_dang`. Không tự thêm cờ này cho cả lô.
 - Câu Đại phân vào chủ đề vùng `toan`; câu Hình giải tích (nhánh `hgt`) vào chủ đề vùng `hgt`.
+- **Câu nằm SAI KHO (01/12 — Thùy "làm lệnh dùng chung"):** `phan_dang` báo *"Dạng bài … không thuộc vùng … (câu … là nhánh dai|hgt)"* mà dạng đó
+  đúng là dạng của câu (vd câu vectơ khối 10 đang ở kho Đại, chủ đề Véc tơ ở vùng `hgt`) ⇒ **đừng để kẹt, đừng nhờ Thùy đổi nhãn**: chuyển kho rồi phân.
+  ```
+  node scripts/phien/ban-do.mjs chuyen_kho '{"sang":"hgt","ma_cau":["T110…","T110…"]}'    # "sang": hgt (Hình giải tích) | dai (Đại số); ≤ 50 câu / lô
+  ```
+  Câu sang kho kia nhận **MÃ MỚI** (lệnh in "mã cũ → mã mới"); câu cũ vào kho rác. Mọi lệnh sau (`phan_dang`, `duyet_cau`, báo cáo) dùng **mã mới**.
+  Chỉ chuyển được câu chưa duyệt, chưa phân dạng, chưa dùng ở đâu — câu vướng thì DB nói lý do từng câu. Gom cả loạt câu sai kho rồi chuyển một lượt;
+  việc rõ (chủ đề của câu rõ ràng ở vùng kia) thì làm luôn rồi báo, không cần hỏi. Báo cáo cho người: "đã chuyển N câu vectơ sang kho Hình giải tích"
+  (không nói "bảng", "nhánh dai").
 - **Phiên KHTN** (05/11): kho `khtn`, bản đồ KHTN không chia vùng — `them_cau` dùng `"nhanh":"khtn"` (bỏ trống cũng được),
   dạng bài mã `KDB…`, chủ đề mã của bản đồ KHTN. Câu Toán không phân được trong phiên KHTN và ngược lại (DB chặn).
 - **Phiên Vật lý / Hóa học** (12/11, khối 10–12, hai môn RIÊNG): y hệt KHTN — kho `vatly` / `hoahoc`, `"nhanh":"vatly"` / `"hoahoc"` (bỏ trống cũng được), dạng bài mã `LDB…` / `QDB…`, chủ đề `LCD…` / `QCD…`. Câu môn khác không phân được trong phiên (DB chặn).

@@ -9,7 +9,7 @@
 //   lý thuyết · ví dụ, ảnh lý thuyết / ví dụ, cây Hình–Luyện ⇒ trưởng khối chốt trong chat là chạy THẲNG các lệnh ghi bên dưới (them_* · sua · chuyen_* · sap_xep ·
 //   xoa_* · ghi_noi_dung · hh_bai · hinh · gan_anh_khac). KHÔNG cần phiếu, không chờ Thùy duyệt. Khoá 23/11 ("mọi thay đổi bản đồ phải gửi phiếu") ĐÃ GỠ.
 //   DB báo "đang bị tạm chặn" / "đang khoá" ⇒ tài khoản mở phiên bị Thùy chặn riêng: nói lại nguyên văn rồi dừng. KHO (them_cau · phan_dang · duyet_cau ·
-//   sua_cau · kho_rac · gan_anh câu kho · gan_anh_khac cau_lop/hinh_bai) làm thẳng như cũ.
+//   sua_cau · kho_rac · chuyen_kho · gan_anh câu kho · gan_anh_khac cau_lop/hinh_bai) làm thẳng như cũ.
 // PHIẾU — TUỲ CHỌN, chỉ khi chính trưởng khối muốn Thùy xem trước một thay đổi lớn: soạn PHIẾU (danh sách lệnh đúng tham số các lệnh bên dưới + câu mô tả
 //   cho Thùy đọc) ⇒ trưởng khối gật ⇒ gui_phieu. Gửi = máy CHẠY THỬ ngay, lỗi thì không nhận. Thùy duyệt ⇒ máy chạy ĐÚNG các lệnh đó trong một giao dịch
 //   (một lệnh lỗi ⇒ không lệnh nào ghi). Kết quả về phiên bằng tin hệ thống.
@@ -37,7 +37,12 @@
 //   duyet_cau '{"ma_cau":["…"]}' | '{"nhom_id":"…"}' | '{"dang_bai_id":"…"}'     duyệt (cả bản sao) · bo_duyet_cau cùng tham số
 //   sua_cau <<'HET'  [{"ma_cau":"…","noi_dung":"…","lua_chon":[…],"dap_an":"…","loi_giai":"…"}]  HET     (chỉ trường có mặt mới sửa)
 //   kho_rac <<'HET'  [{"ma_cau":"…","ly_do":"…"}]  HET                          đưa vào kho rác (khôi phục được ở màn kho)
-//   anh_pdf '{"file":"<pdf>","trang":3,"vung":[x0,y0,x1,y1],"ten":"cau12"}'      cắt hình (vung = tỉ lệ 0–1 của trang) ⇒ in đường dẫn PNG
+//   chuyen_kho '{"sang":"hgt","ma_cau":["…","…"]}'                               ĐỔI KHO của câu Toán: Đại số ↔ Hình giải tích (01/12; "sang": hgt | dai; ≤ 50 câu / lô).
+//       Dùng khi `phan_dang` báo "Dạng bài … không thuộc vùng … (câu … là nhánh dai|hgt)": câu nằm sai kho so với chủ đề của bản đồ
+//       (vd câu vectơ khối 10 đang ở kho Đại). Câu sang kho kia nhận MÃ MỚI (in ra "mã cũ → mã mới"), câu cũ vào kho rác ⇒ các lệnh sau
+//       (phan_dang, duyet_cau…) PHẢI dùng mã mới. Chỉ chuyển được câu chưa duyệt, chưa phân dạng, chưa dùng ở đâu; câu vướng thì DB nói lý do.
+//       Cần người mở phiên là trưởng khối trở lên. Không chuyển được sang / từ kho Hình–Học (HHC…).
+//   anh_pdf'{"file":"<pdf>","trang":3,"vung":[x0,y0,x1,y1],"ten":"cau12"}'      cắt hình (vung = tỉ lệ 0–1 của trang) ⇒ in đường dẫn PNG
 //   anh_docx '{"file":"<docx>"}'                                                 tách mọi hình trong Word ⇒ in danh sách PNG
 //   gan_anh '{"ma_cau":"…","file":"<png đã cắt>","o":"de|dap_an|ca_hai"}'       upload + gắn vào câu. XEM ẢNH (Read) TRƯỚC khi gắn.
 //   gan_anh_khac '{"loai":"…","id":"…","o":"…","file":"<png>"}'                 gắn / THAY ảnh NGOÀI câu kho (12/11) — gắn lại = vẽ lại:
@@ -441,6 +446,18 @@ if (lenh === 'sua_cau' || lenh === 'kho_rac') {
   const { data, error } = await svc.rpc(lenh === 'sua_cau' ? 'fn_phien_kho_sua_cau' : 'fn_phien_kho_rac', { p_phien: PHIEN, p_ds: ts })
   if (error) loi(error.message)
   console.log(`${lenh === 'sua_cau' ? 'Sửa' : 'Kho rác'}: ${data.ok} câu OK · ${data.loi} câu lỗi`)
+  for (const x of data.chi_tiet ?? []) console.log(`  ✗ ${x.ma_cau}: ${x.loi}`)
+  process.exit(0)
+}
+
+// ĐỔI KHO CỦA CÂU: Đại số ↔ Hình giải tích (01/12, Thùy "Làm lệnh dùng chung" — phiên Toán 10 kẹt câu vectơ nằm ở kho Đại).
+// Hai kho là hai bảng, mã khác tiền tố ⇒ câu nhận MÃ MỚI ở kho đích, câu cũ vào kho rác; rào + sổ mã cũ → mới ở DB (mig 202612011640).
+if (lenh === 'chuyen_kho') {
+  if (!ts || !['hgt', 'dai'].includes(ts.sang) || !Array.isArray(ts.ma_cau) || !ts.ma_cau.length) loi('chuyen_kho cần {"sang":"hgt" | "dai","ma_cau":["…","…"]} (tối đa 50 câu).')
+  const { data, error } = await svc.rpc('fn_phien_kho_chuyen', { p_phien: PHIEN, p_ds: { sang: ts.sang, ma_cau: ts.ma_cau } })
+  if (error) loi(error.message)
+  console.log(`Chuyển sang kho ${ts.sang === 'hgt' ? 'Hình giải tích' : 'Đại số'}: ${data.ok} câu OK · ${data.loi} câu lỗi`)
+  if (data.chuyen?.length) console.log(`MÃ CŨ → MÃ MỚI (từ giờ dùng MÃ MỚI cho phan_dang / duyet_cau…; mã cũ đã vào kho rác):\n${data.chuyen.map((x) => `  ${x.ma_cau} → ${x.ma_moi}`).join('\n')}`)
   for (const x of data.chi_tiet ?? []) console.log(`  ✗ ${x.ma_cau}: ${x.loi}`)
   process.exit(0)
 }

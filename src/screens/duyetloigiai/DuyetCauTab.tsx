@@ -13,7 +13,7 @@
 // nhiên khi TA nhìn 20 câu cùng lúc. "Duyệt tất cả" gọi fn_kho_duyet_cau KHÔNG kèm sửa (bỏ qua state sửa cục bộ của thẻ).
 import { useEffect, useRef, useState } from 'react'
 import { useLocDang, ChonDang } from './LocDang'
-import { nhanhCuaMon, NHANH_LABEL, LOAI_CAU, listHangDuyet, duyetCauHangDuyet, tuChoiCauHangDuyet, listCumBai, tenCum, khoTbls, HANG_DUYET_LABEL, laDangCho,
+import { nhanhCuaMon, NHANH_LABEL, LOAI_CAU, listHangDuyet, duyetCauHangDuyet, tuChoiCauHangDuyet, chuyenKhoCau, listCumBai, tenCum, khoTbls, HANG_DUYET_LABEL, laDangCho,
   listNguLieuCuaCau, DANG_DE_ANH, khoiChayBanDoMoi, getDangBaiTen, type CauHangDuyet, type KhoMon, type HangDuyetLoc, type CumBai, type SuaCauDuyet, type NguLieu, type CauAnhThem } from '../../lib/kho/api'
 import { MathText, LoiGiaiXem, TextAnh, NguLieuBlock, inp } from '../kho/ui'
 import { SolutionField } from '../kho/DangHub'
@@ -276,6 +276,19 @@ function The({ r, mon, busyAll, bdm, onXong, onSua, anh, nx, onCanSua, deSauAt, 
     try { await tuChoiCauHangDuyet(r.mon, r.ma_cau, await myNhanSuId(), lyDo); onXong(`✕ Đã đưa ${r.ma_cau} vào kho rác`) }
     catch (e: any) { setErr(e.message ?? String(e)); setBusy(false) }
   }
+  // Chuyển kho Đại số ↔ Hình giải tích (Thùy 01/12): chỉ câu Toán đang ở dạng chờ; câu nhận mã mới ở kho kia ⇒ rời hàng duyệt này.
+  // Rào + cổng trưởng khối ở DB (fn_kho_cau_chuyen_kho) — câu vướng thì DB trả lý do, hiện ngay dưới nút.
+  const sangKho: 'dai' | 'hgt' | null = r.mon === 'toan' ? 'hgt' : r.mon === 'hgt' ? 'dai' : null
+  const [hoiChuyen, setHoiChuyen] = useState(false)
+  async function onChuyenKho() {
+    if (!sangKho) return
+    setBusy(true); setErr(null)
+    try {
+      const kq = await chuyenKhoCau([r.ma_cau], sangKho)
+      if (kq.ok.length) onXong(`⇄ Đã chuyển ${r.ma_cau} sang kho ${sangKho === 'hgt' ? 'Hình giải tích' : 'Đại số'} — mã mới ${kq.ok[0].ma_moi}`)
+      else { setErr(kq.loi[0]?.loi ?? 'Không chuyển được'); setBusy(false); setHoiChuyen(false) }
+    } catch (e: any) { setErr(e.message ?? String(e)); setBusy(false); setHoiChuyen(false) }
+  }
 
   const lbl = 'mb-1 text-[11px] font-semibold uppercase tracking-wide text-slate-400'
   const box = 'rounded-md border border-slate-200 bg-slate-50/50 px-3 py-2 text-[15px] leading-relaxed text-slate-800'
@@ -416,9 +429,23 @@ function The({ r, mon, busyAll, bdm, onXong, onSua, anh, nx, onCanSua, deSauAt, 
             <div className="flex flex-wrap items-center gap-1.5">
               <NutDeSau nho onDeSau={onDeSau} disabled={busy || busyAll} />
               <NutCanSua nho doiTuong="cau" mon={r.mon as MonNX} ma={r.ma_cau} man="Duyệt kho › câu" onXong={onCanSua} />
+              {sangKho && laDangCho(r.dang_chinh) && !dbGoc && (
+                <button onClick={() => setHoiChuyen((v) => !v)} disabled={busy || busyAll}
+                  title={`Câu nằm sai kho (vd câu vectơ ở kho Đại số) ⇒ chuyển sang kho ${sangKho === 'hgt' ? 'Hình giải tích' : 'Đại số'} để xếp được vào dạng bài của chủ đề bên đó`}
+                  className="rounded-md px-2.5 py-1 text-[12px] font-medium text-indigo-600 hover:bg-indigo-50 disabled:opacity-40">⇄ Sang {sangKho === 'hgt' ? 'Hình giải tích' : 'Đại số'}</button>
+              )}
               <button onClick={() => setTuChoi(tuChoi === null ? '' : null)} disabled={busy || busyAll}
                 className="ml-auto rounded-md px-2.5 py-1 text-[12px] font-medium text-rose-600 hover:bg-rose-50 disabled:opacity-40">✕ Từ chối</button>
             </div>
+            {hoiChuyen && sangKho && (
+              <div className="flex flex-col gap-2 rounded-lg border border-indigo-200 bg-indigo-50/40 p-2.5 text-[12.5px] text-slate-700">
+                <span>Chuyển câu này sang kho <b>{sangKho === 'hgt' ? 'Hình giải tích' : 'Đại số'}</b>? Câu nhận <b>mã mới</b> ở kho đó (đề thi chứa câu tự trỏ sang mã mới), mã cũ vào kho rác. Sau đó phân dạng ở hàng duyệt của kho bên kia.</span>
+                <div className="flex gap-2">
+                  <button onClick={onChuyenKho} disabled={busy} className="rounded-md bg-indigo-600 px-3 py-1.5 text-[12px] font-medium text-white hover:bg-indigo-500 disabled:opacity-40">{busy ? '⏳…' : 'Xác nhận chuyển'}</button>
+                  <button onClick={() => setHoiChuyen(false)} className="rounded-md px-2 py-1.5 text-[12px] text-slate-500 hover:bg-slate-100">Huỷ</button>
+                </div>
+              </div>
+            )}
             {tuChoi !== null && (
               <div className="flex flex-col gap-2 rounded-lg border border-rose-200 bg-rose-50/40 p-2.5">
                 <input autoFocus value={tuChoi} onChange={(e) => setTuChoi(e.target.value)} placeholder="Lý do từ chối (bắt buộc) — câu vào kho rác, khôi phục được ở Kho"

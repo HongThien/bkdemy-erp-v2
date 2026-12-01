@@ -2893,6 +2893,15 @@ export async function tuChoiCauHangDuyet(mon: KhoMon, maCau: string, nguoi: stri
   if (error) throw error
 }
 
+// Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12, mig 202612011640): câu nhận MÃ MỚI ở kho đích, câu cũ vào kho rác.
+// Cổng (trưởng khối đúng khối trở lên) + rào (chưa duyệt, chưa phân dạng, chưa dùng ở đâu) + sổ mã cũ → mới đều ở DB.
+export type KetQuaChuyenKho = { ok: { ma_cau: string; ma_moi: string }[]; loi: { ma_cau: string; loi: string }[] }
+export async function chuyenKhoCau(maCau: string[], sang: 'dai' | 'hgt'): Promise<KetQuaChuyenKho> {
+  const { data, error } = await supabase.rpc('fn_kho_cau_chuyen_kho', { p_ma_cau: maCau, p_kho_dich: sang })
+  if (error) throw error
+  return data as KetQuaChuyenKho
+}
+
 // ══ DUYỆT ĐÚNG/SAI THEO MỆNH ĐỀ (CEO 12/09, mig 202609121432 + 202609122218) ══
 // Mỗi mệnh đề là 1 dạng riêng ⇒ 1 câu ĐS ~ N KP đo cùng lúc. Dòng bảng con <mon>_cau_menh_de = chân lý về dạng/duyệt của
 // mệnh đề; jsonb menh_de trên câu cha là đường ghi cũ (createCauDungSai), trigger sync xuống. `con === null` = mệnh đề chưa có

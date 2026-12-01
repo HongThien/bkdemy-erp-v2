@@ -12,7 +12,7 @@
 > Spec này chỉ mô tả **QUY TRÌNH + CÔNG CỤ + DỮ LIỆU**: bước nào · lệnh nào · ghi bảng nào · ai duyệt · tệp trung gian ở đâu — và trỏ đúng mục luật khi cần.
 >
 > **Mục lục.** Phần I (nháp lượt 1): §0 Đích · §1 Một câu gồm gì · §2 Vào kho · §3 MCQ · §4 Điền ô · §5 Clone (mở rộng lượt 2) · §6 Báo sai · §7 Bảng & hàm · §8 Chờ Thùy · §9 Lịch sử.
-> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)**.
+> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)**.
 > (Giữ số mục lượt 1 vì §8 và chỗ khác đã trỏ theo số.)
 >
 > **Lượt 2 đã sửa ở Phần I:** tiêu đề · khối "Không thuộc" (nhập kho chuyển vào spec này, luật vẫn ở `spec-giai-bai`) · §5 thêm §5.0 ba đường clone + hợp nhất `spec-clone-ai` · §7 thêm dòng nhập kho / đề thi / hiển thị / hình, bỏ `clone-batch-lap.mjs` (không tồn tại) · §8 thêm L14–L22, Q8–Q13 · §9 thêm dòng quyết định của phần mới.
@@ -647,3 +647,32 @@ Bảng Luyện: chỉ ghi đúng cột khai, bump `updated_at` như app; tên kh
 - Nhãn cho **nốt của cây** (bài mô hình `BT.…`) và cho kho **Đại / Hình giải tích / KHTN**.
 - **Gom nhãn thành nhóm**; bộ nhãn riêng theo khối / theo kho (Thùy nêu 23/11 vì lo hiệu suất — số đo cho thấy không cần, chờ Thùy quyết nếu muốn vì lý do khác).
 - Gán / gỡ nhãn ngay trong builder.
+
+## 15. Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy chốt 01/12/2026 — đã build, mig `202612011640`)
+
+**Vì sao.** Toán có hai kho câu dạng–câu là HAI BẢNG: `dai_cau_hoi` (mã `T1…`) và `hgt_cau_hoi` (mã `T3…`). Bản đồ xếp chủ đề theo vùng (`toan` / `hgt`) và DB chặn xếp câu
+kho Đại vào dạng vùng `hgt` (và ngược lại). Câu nhập trước khi luật Phân kho của khối chốt (vd ~900 câu vectơ K10 nhập từ đề thi 01/11, luật "vectơ K10 ⇒ `hgt`" chốt 15/11,
+`spec-giai-bai` Khối 10 › Phân kho) nằm sai kho ⇒ phiên Claude và trưởng khối đều không xếp được. "Đổi nhãn Đại / Hình giải tích" thực chất là chuyển câu sang bảng kia.
+Thùy 01/12: *"Quyền đổi nhãn hay xử lý câu hỏi trong kho thì trưởng khối phải có rồi"* → *"Làm lệnh dùng chung"*.
+
+**Cách chuyển** (đúng cách đã làm tay 30/11 cho 9 câu trụ – nón – cầu K9, `kho-rules/dai/lo/k9/chuyen-tru-non-cau-sang-hgt.mjs`):
+1. Tạo câu MỚI ở kho đích — chép nguyên nội dung (đề, phương án, đáp án, lời giải, ảnh, nguồn, kết quả kiểm máy, `created_at`…), dạng = **dạng chờ** của kho đích, chưa duyệt; mã mới cấp cùng khoá + cùng cách đếm với `fn_bdm_nhap_cau`. Câu Đúng/Sai: mã dạng chờ trong 4 ý đổi theo.
+2. Đề thi chứa câu: dòng `tai_lieu_cau` trỏ sang mã mới; cấu hình đề khoá theo mã câu (nhãn câu, cảnh báo câu…) đổi khoá; khai kho của câu ở `cau_hinh.nhanhByCau`; bump `updated_at`. Kiểm `_de_thi_kho` ra đúng kho đích.
+3. Đi theo câu: khuôn (`*_cau_khuon`) · nhãn nguồn hình · lệnh vẽ hình · nhận xét "cần sửa".
+4. Câu cũ vào **kho rác** (`xoa_at`, ghi rõ "đã sang kho … mã mới … — KHÔNG khôi phục"); không xoá cứng, mã cũ không cấp lại. Dòng phụ của kho cũ (đề xuất / thiếu dạng / từ chối / mệnh đề) ở lại với mã cũ = lịch sử.
+5. Sổ `kho_cau_chuyen_kho` (mã cũ → mã mới, người, phiên).
+
+**Ngoại lệ mã gốc bất biến** (CLAUDE.md §2): câu nhận mã mới. Thùy gật 01/12 cho thành quyền thường trực, đổi lại rào chặt: chỉ câu **còn sống · chưa duyệt · không kho chuẩn ·
+câu gốc không có bản sao · không cụm · đang ở dạng chờ** (chưa gán dạng bài, chưa kiểm mẫu, Đ/S chưa xếp chủ đề và chưa ý nào phân dạng / duyệt) · chưa có form trắc nghiệm / điền ô /
+bổ đề / yêu cầu giải / clone · **chưa được dùng ở đâu** (bài trên app, ô chấm, ca test, tự luyện, đáp án chấp nhận, máy chấm, báo lỗi, đo lọt, đề thi kiểu cũ, kho trên lớp) ·
+nằm trong tài liệu thì **chỉ đề thi** (ET / BTVN / giáo trình có cấu hình theo mã câu ⇒ gỡ câu khỏi tài liệu trước). Câu vướng ⇒ DB từ chối RIÊNG câu đó kèm lý do; câu khác trong lô vẫn chuyển.
+
+| Hàm | Ai gọi | Cổng |
+|---|---|---|
+| `fn_kho_cau_chuyen_kho(ma_cau[], kho_dich)` | màn Duyệt kho (nút **⇄ Sang Hình giải tích / Sang Đại số** trên thẻ câu chưa phân dạng, `DuyetCauTab.tsx`) | trưởng khối Toán đúng khối của từng câu trở lên (`_truong_khoi_tro_len`) |
+| `fn_phien_kho_chuyen(phien, {sang, ma_cau[]})` | bot phiên Claude: `ban-do.mjs chuyen_kho` | service_role; đóng vai người mở phiên, câu phải đúng môn + khối của phiên, người mở phiên là trưởng khối trở lên; ghi `claude_phien_ghi` viec `kho_chuyen` |
+| `_kho_cau_chuyen_kho(ma[], kho_dich, phien)` | lõi, nội bộ (không ai đăng nhập gọi thẳng được) | — |
+
+- Mỗi lượt ≤ 50 câu. Số đo 01/12 (DB thật, chạy trong giao dịch rồi huỷ): 50 câu vectơ K10 **565 ms**, 50/50 qua; 6 câu thử lẫn ca hỏng: 3 qua, 3 bị từ chối đúng lý do (mã không có · khác khối · đã duyệt);
+  câu vừa chuyển xếp được ngay vào dạng Véc tơ `NDB00916`; chuyển ngược `hgt → dai` đúng; tài khoản không phải trưởng khối bị chặn.
+- Chưa làm: chuyển cả loạt trên màn (hiện từng câu; cả loạt đi qua phiên Claude) · chuyển sang / từ kho Hình–Học (`hinh_hoc_cau_hoi`, khuôn bài học khác) · câu đã duyệt / đã dùng.

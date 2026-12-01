@@ -52,7 +52,8 @@ Ghi lý thuyết (`ghi_noi_dung`) và lệnh kho cũng dùng được ngay trong
 
 ## Hình (07/11 — Thùy: trưởng khối đủ quyền cả Hình, Giải tích, Đại)
 
-Đại = chủ đề vùng `toan` · Hình giải tích = vùng `hgt` (cùng lệnh bản đồ + kho ở trên). **Hình** có 2 phần, bảng riêng:
+Đại = chủ đề vùng `toan` · Hình giải tích = vùng `hgt` (cùng lệnh bản đồ + kho ở trên). Câu nằm sai kho (vd câu vectơ ở kho Đại) ⇒
+`chuyen_kho '{"sang":"hgt"|"dai","ma_cau":[…]}'` (01/12; câu nhận mã mới, chi tiết `loai/nhap_kho.md`). **Hình** có 2 phần, bảng riêng:
 - **Hình–Học** (bài học = dạng, mã `HH…`, câu `HHC…`): `hh_xem` · `hh_bai` (them · sua tên/mô tả/ví dụ/lý thuyết/chủ đề/thứ tự · xoa —
   bài còn câu thì chuyển câu trước). Câu dùng lệnh kho chung: `them_cau` (`"nhanh":"hinh_hoc","ma_bai":"HH…"`) · `duyet_cau {"ma_bai"}` ·
   `sua_cau` · `gan_anh` · `ve_hinh` / `dung_hinh` (vẽ hình sạch; hình có quan hệ hình học thì DỰNG — cách dùng ở loai/nhap_kho.md §Vẽ hình, §Dựng hình) · `kho_rac`. Lý thuyết/ví dụ đúng thẻ `spec-format-noidung.md` (##ĐN ##ĐL ##TC ##PP ##VD…).

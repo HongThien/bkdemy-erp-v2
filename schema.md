@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-621 bảng · 42 view · 0 enum · 522 trigger · 2109 function
+622 bảng · 42 view · 0 enum · 522 trigger · 2112 function
 
 ## _app_secrets
 
@@ -5140,6 +5140,21 @@ END |  |  |
 | ngoai_bk | boolean |  | false |  |  |
 | khop_luc | timestamp with time zone | Y |  |  |  |
 | khop_boi | uuid | Y |  | FK→nhan_su.id |  |
+
+## kho_cau_chuyen_kho
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | bigint |  |  | PK |  |
+| mon | text |  |  |  |  |
+| khoi | text |  |  |  |  |
+| kho_cu | text |  |  |  | `dai` · `hgt` |
+| ma_cu | text |  |  |  |  |
+| kho_moi | text |  |  |  | `dai` · `hgt` |
+| ma_moi | text |  |  |  |  |
+| nguoi | uuid | Y |  |  |  |
+| phien_id | uuid | Y |  |  |  |
+| at | timestamp with time zone |  | now() |  |  |
 
 ## kho_cau_dang
 
@@ -12313,6 +12328,7 @@ WITH luot AS (
 - `_kho_ban_do_dong(p_mon text, p_khoi text)` → TABLE(nhanh text, cautbl text, ma_chu_de text, ten_chu_de text, ma_chuyen_de text, ten_chuyen_de text, ma_dang text, ten_dang text, muc_do smallint)
 - `_kho_ban_do_tbl(p_mon text, p_nhanh text DEFAULT NULL::text)` → text
 - `_kho_cau_chuan(p_da_duyet boolean, p_kiem_may text, p_created_at timestamp with time zone, p_giai_method text)` → boolean
+- `_kho_cau_chuyen_kho(p_ma text[], p_kho_dich text, p_phien uuid)` → jsonb
 - `_kho_cau_dang_lam_lai(p_kho text, p_ma text[])` → void
 - `_kho_cau_dang_tinh(p_kho text DEFAULT NULL::text, p_ma text[] DEFAULT NULL::text[])` → TABLE(kho text, ma_cau text, dang_bai_id text, nguon text)
 - `_kho_cau_duyet_nguon()` → trigger
@@ -13446,6 +13462,7 @@ WITH luot AS (
 - `fn_kho_bao_sai_quyen(p_ma_cau text)` → boolean
 - `fn_kho_bao_sai_xu_ly(p_ma_cau text, p_hanh_dong text, p_ket_qua text, p_loai text DEFAULT NULL::text, p_ghi_chu text DEFAULT NULL::text, p_kho text DEFAULT NULL::text)` → jsonb
 - `fn_kho_cau_chua_giai(p_mon text, p_khoi text, p_limit integer DEFAULT 500)` → TABLE(ma_cau text, dang_chinh text, ten_dang text, ten_chuyen_de text, khoi text, loai_cau text, noi_dung text, lua_chon jsonb, menh_de jsonb, dap_an text, anh_de text, nguon text, created_at timestamp with time zone, yeu_cau_id uuid, yeu_cau_at timestamp with time zone, yeu_cau_ghi_chu text, yeu_cau_nguoi_giai uuid, yeu_cau_nguoi_giai_ten text, yeu_cau_trang_thai text)
+- `fn_kho_cau_chuyen_kho(p_ma_cau text[], p_kho_dich text)` → jsonb
 - `fn_kho_cau_dang_lech()` → TABLE(kho text, ma_cau text, luu text, dung text)
 - `fn_kho_dat_giai(p_mon text, p_ma_cau text[], p_ghi_chu text, p_nguoi uuid)` → integer
 - `fn_kho_de_sau_ds(p_doi_tuong text, p_mon text DEFAULT NULL::text)` → TABLE(mon text, ma text, at timestamp with time zone)
@@ -13633,6 +13650,7 @@ WITH luot AS (
 - `fn_phien_hh_xem(p_phien uuid)` → jsonb
 - `fn_phien_hinh_goi(p_phien uuid, p_ham text, p_args jsonb DEFAULT '{}'::jsonb)` → jsonb
 - `fn_phien_kho_anh(p_phien uuid, p_ma_cau text, p_url text, p_o text DEFAULT 'ca_hai'::text)` → jsonb
+- `fn_phien_kho_chuyen(p_phien uuid, p_ds jsonb)` → jsonb
 - `fn_phien_kho_dang(p_phien uuid, p_dang_bai text, p_limit integer DEFAULT 30, p_offset integer DEFAULT 0)` → jsonb
 - `fn_phien_kho_duyet(p_phien uuid, p_ts jsonb)` → jsonb
 - `fn_phien_kho_hang(p_phien uuid, p_hang text, p_limit integer DEFAULT 20, p_offset integer DEFAULT 0)` → jsonb
@@ -14389,6 +14407,8 @@ WITH luot AS (
 | hsta_ghi_them | hsta_ghi_them_noi_dung_check | `CHECK ((btrim(noi_dung) <> ''::text))` |
 | hsta_ghi_them | hsta_ghi_them_so_gio_check | `CHECK ((so_gio > (0)::numeric))` |
 | huy_hieu_thang_sao | huy_hieu_thang_sao_sao_check | `CHECK (((sao >= 1) AND (sao <= 5)))` |
+| kho_cau_chuyen_kho | kho_cau_chuyen_kho_check | `CHECK ((kho_cu <> kho_moi))` |
+| kho_cau_chuyen_kho | kho_cau_chuyen_kho_mon_check | `CHECK ((mon <> ''::text))` |
 | kho_de_sau | kho_de_sau_ma_check | `CHECK ((btrim(ma) <> ''::text))` |
 | kho_hinh_lenh_ve | kho_hinh_lenh_ve_mon_check | `CHECK ((mon <> ''::text))` |
 | kho_hinh_nguon | kho_hinh_nguon_ma_loi_check | `CHECK ((ma_loi ~ '^[a-f]{1,6}$'::text))` |
