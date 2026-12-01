@@ -172,7 +172,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 - Kết thúc: người phụ trách bấm **Hoàn thành** (tay). `htd_test` tính mastery như ET (17/11).
 - Hiện: 6 đợt đang đuổi (2 chưa chốt dạng) · 89 đã hoàn thành.
 
-### 7.5a Mô hình Hình–Luyện vào luồng YẾU — Thùy 30/11 "Có, làm tiếp" → "Duyệt, làm đi" (ĐÃ BUILD + thử rollback; file `supabase/cho-ap/mo_hinh_vao_bo_tro_yeu.sql` — áp NGOÀI 17–22 h)
+### 7.5a Mô hình Hình–Luyện vào luồng YẾU — Thùy 30/11 "Có, làm tiếp" → "Duyệt, làm đi" (**ĐÃ ÁP 01/12 13:44** — mig `202612011344_mo_hinh_vao_bo_tro_yeu`; chưa có ca thật nào chạy hết luồng)
 
 **Thiết kế đã build (thắng "phương án đề xuất" ở dưới chỗ nào khác):** không dựng đường mới — mở rộng cổng nối **nhánh `hinh_mo_hinh`** có từ 14/10 (dạng = bài mô hình, dạy + chấm trên GIẤY).
 - **Mã mô hình GỐC `MH.nnn` là một "dạng" của nhánh `hinh_mo_hinh`** (`_kho_nhanh_cua_dang` · `_btyeu_la_hinh_mh` · view `hmh_ban_do`, tên "Mô hình · <tên>") ⇒ mọi hàm của ca

@@ -146,8 +146,9 @@ Toán: `_mastery_lan_cap_t` · KHTN / Lý / Hoá: `_mastery_mon_cap` (cùng côn
    nhưng cùng chênh lệch đầu–cuối) · báo cáo đã nộp. Mở lại chi tiết tuần 16/11 (đã nộp) sẽ thấy cuối tuần có mô hình, đầu tuần không.
 
 **CÒN LẠI (chưa làm):**
-- **Bổ trợ + Mục tiêu tuần** (`_btk_nhom_hs` · `_mtt_tinh` · `fn_btk_*` · `fn_btyeu_*`): lọc nhóm theo `dai_bdm_nhom` / `hinh_hoc_bai` ⇒ chưa thấy mô hình (không vỡ).
-  Đưa mô hình vào popup Bổ trợ cần chốt cách luyện / test cho một mô hình (kho Hình–Luyện không có MCQ; `spec-bo-tro` ghi "đã bỏ Bổ trợ Hình").
+- ✅ **Bổ trợ: ĐÃ ÁP 01/12** (mig `202612011344_mo_hinh_vao_bo_tro_yeu`) — mô hình chọn được trong popup, đi chung luồng Yếu, học giấy, test cuối ca giấy tính mastery mô hình
+  (`_mastery_luot_do_hinh_luyen` nhận `bai_test_cau.ma_dang = MH.nnn`). Thiết kế + giới hạn: `spec-bo-tro.md` §7.5a.
+- **Mục tiêu tuần Phần 2** (`_mtt_tinh`) và **Kết quả tuần của bổ trợ** (`fn_botro_ket_qua_tuan`): chưa hiện mô hình (lọc nhóm theo `dai_bdm_nhom` / `hinh_hoc_bai`, đọc cấp dạng) — không vỡ.
 - **Cấp phụ (nốt) trên Dashboard:** chưa hiện; ý đã gán nốt mới 1 / 1.878 nên cấp nốt gần như trống. Đưa nốt vào cấp dạng của lõi = việc riêng (xem mục 2).
 - **Đánh bẩn khi đổi mô hình của bài kho** (`hinh_bai.mo_hinh_id`) / gán ý vào nốt: chưa có trigger ⇒ số đổi theo sau lưới đêm 02:00.
 - **(b) Trọng điểm / nhóm bài** (09/11): bỏ khỏi phần đo như ghi ở §6.1, hay vẫn giữ làm cấp giữa? — chờ Thùy.

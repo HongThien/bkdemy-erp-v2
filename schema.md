@@ -9276,7 +9276,18 @@ SELECT b.ma AS ma_dang,
     'Hình · mô hình — dạy và chấm trên giấy'::text AS ten_chuyen_de,
     b.cap AS muc_do
    FROM hinh_baitoan b
-     JOIN hinh_mo_hinh mh ON mh.id = b.mo_hinh_id;
+     JOIN hinh_mo_hinh mh ON mh.id = b.mo_hinh_id
+UNION ALL
+ SELECT g.ma AS ma_dang,
+    'Mô hình · '::text || btrim(g.ten) AS ten_dang,
+    g.khoi,
+    NULL::text AS ma_chu_de,
+    NULL::text AS ten_chu_de,
+    NULL::text AS ma_chuyen_de,
+    'Hình · mô hình — dạy và chấm trên giấy'::text AS ten_chuyen_de,
+    NULL::smallint AS muc_do
+   FROM hinh_mo_hinh g
+  WHERE g.la_mo_hinh IS DISTINCT FROM false;
 ```
 
 ### hmh_cau_hoi
@@ -9345,7 +9356,39 @@ UNION ALL
     v.created_at
    FROM hinh_baitoan_bien_the v
      JOIN hinh_baitoan b ON b.id = v.baitoan_id
-  WHERE COALESCE(btrim(v.de_bai), ''::text) <> ''::text;
+  WHERE COALESCE(btrim(v.de_bai), ''::text) <> ''::text
+UNION ALL
+ SELECT bk.ma_bai AS ma_cau,
+    g.ma AS dang_chinh,
+    NULL::text AS ma_cum,
+    NULLIF(btrim(bk.de_bai), ''::text) AS noi_dung,
+    'tra_loi_ngan'::text AS loai_cau,
+    COALESCE(yy.loi_giai, 'Chưa có lời giải mẫu trong kho — TA tự đối chiếu.'::text) AS dap_an,
+    NULL::jsonb AS lua_chon,
+    NULL::jsonb AS menh_de,
+    yy.loi_giai,
+    COALESCE(NULLIF(btrim(bk.anh_de), ''::text), yy.anh_de) AS anh_de,
+    yy.anh_loi_giai AS anh_dap_an,
+    COALESCE(yy.du, false) AS kho_chuan,
+    COALESCE(bk.da_duyet, false) AS da_duyet,
+    bk.bo_qua_at AS xoa_at,
+    1::smallint AS thu_tu,
+    bk.created_at
+   FROM hinh_bai bk
+     JOIN hinh_mo_hinh g ON g.id = fn_hl_goc_mo_hinh(bk.mo_hinh_id)
+     LEFT JOIN LATERAL ( SELECT string_agg(concat(
+                CASE
+                    WHEN NULLIF(btrim(y.nhan_hien_thi), ''::text) IS NOT NULL THEN btrim(y.nhan_hien_thi) || ') '::text
+                    ELSE NULL::text
+                END, COALESCE(NULLIF(btrim(y.loi_giai), ''::text), 'Đáp án: '::text || btrim(y.dap_an))), '
+
+'::text ORDER BY y.thu_tu) FILTER (WHERE COALESCE(btrim(y.loi_giai), ''::text) <> ''::text OR COALESCE(btrim(y.dap_an), ''::text) <> ''::text) AS loi_giai,
+            count(*) > 0 AND bool_and(COALESCE(btrim(y.loi_giai), ''::text) <> ''::text OR COALESCE(btrim(y.dap_an), ''::text) <> ''::text) AS du,
+            (array_agg(btrim(y.anh_de) ORDER BY y.thu_tu) FILTER (WHERE NULLIF(btrim(y.anh_de), ''::text) IS NOT NULL))[1] AS anh_de,
+            (array_agg(btrim(y.anh_loi_giai) ORDER BY y.thu_tu) FILTER (WHERE NULLIF(btrim(y.anh_loi_giai), ''::text) IS NOT NULL))[1] AS anh_loi_giai
+           FROM hinh_y y
+          WHERE y.bai_id = bk.id) yy ON true
+  WHERE bk.mo_hinh_id IS NOT NULL;
 ```
 
 ### hmh_cum_bai
