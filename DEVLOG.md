@@ -82625,3 +82625,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Biết trước:** view `hmh_cau_hoi` trả cả mã bài nốt `BT…` ⇒ kết quả mô hình có thêm ~150 khoá thừa mỗi khối (vài KB), màn không dùng. Gọi nhánh lạ thì registry rơi về bảng mặc định của môn (đếm cả khối đó) — màn chỉ truyền nhánh từ `banDoGiayNgoaiBdm`.
 - **Kiểm:** `tsc --noEmit` chỉ còn lỗi cũ `src/lib/pdfRender.ts` · `npm run schema` (+1 hàm) · `check:kien-truc`: K1 vẫn 323 > 322 có từ trước, không mục nào khác tăng.
 - **CHƯA kiểm:** chưa mở popup bằng phiên đăng nhập thật (máy này dừng ở trang đăng nhập).
+
+## 01/12 — Bổ trợ sau giờ: TA không xem được đáp án · nhập DCS nộp xong là khoá (TA báo)
+- **(1) Đáp án:** màn nhập Đ/C/S (`SauGioNhapTA`, dùng ở app TA và nhúng trong màn ca ERP) chỉ có nút Đ/C/S; đáp án chỉ nằm trong bản in GV nên TA nhập trên điện thoại không đối chiếu được. Thêm nút 👁 Xem đáp án mỗi thẻ em: đáp án từng câu + "Xem đề / lời giải" (gọi `fn_btyeu_in_lay`, đã có đủ `dap_an_key` / `loi_giai`).
+- **(2) Nộp = khoá:** `fn_btnhe_nhap_dcs` ném "Bài đã nộp — không sửa" khi `bai_lam.da_nop`; UI khoá nút. TA bấm nhầm Xong thì mất luôn. Mig `202612011530`: sau nộp vẫn sửa được trong 7 ngày kể từ ngày buổi, không xoá ô (ô trống đã bị nộp tính sai), ghi vết `dap_an_hs` "(TA sửa sau nộp)"; `fn_btnhe_ta_nhap_ds` giữ thẻ đã nộp 7 ngày. UI: ✏️ Sửa kết quả mở khoá, ✓ Xong sửa đóng.
+- **Kiểm:** DB — trong transaction ROLLBACK, giả lập tài khoản admin: sửa ô đã nộp ra `D (TA sửa sau nộp)`, xoá ô bị chặn đúng thông báo, `fn_btnhe_ta_nhap_ds` trả 86 thẻ, sau rollback dữ liệu nguyên. Màn: `tsc` sạch cho 2 file; CHƯA bấm thử trên giao diện thật.
+- **Cổng kiến trúc:** `check:kien-truc` đỏ ở K1 (hàm `_` client gọi được 323 > trần 322) — không phải từ việc này (mig này chỉ thay 2 hàm `fn_*`), do hàm mới của phiên khác.
+- **Lưu ý:** `npm run migrate` (không `--only`) đòi áp 32 file treo của người khác và vấp `202609182334` (permission denied) — dùng `--only <file>`.
