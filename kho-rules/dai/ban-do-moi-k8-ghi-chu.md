@@ -125,7 +125,7 @@ Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<ch
   2. **Bóng / bi theo MÀU, không đánh số** (B012-03 Bài 2): `NDB03892` "thẻ, bi, quả cầu đánh số" hay `NDB03895` "chọn một đối tượng từ nhóm"? Đang để `NDB03892` mức `vua`.
   3. **B065-14 Bài 5** (cho điều kiện chứa phân thức, CHỨNG MINH biểu thức là bình phương số hữu tỉ): để trống `THIẾU DẠNG`; nới mô tả `NDB03852` thành "tính giá trị hoặc chứng minh" thì câu này vào được.
   4. Câu biểu đồ có cả ý lập bảng (`NDB03836`) lẫn ý tính (`NDB03835`) luôn ra `vua` — gặp ở 3/5 đề của lô mẫu.
-- **Đường vào DB:** trường `dang=` của tệp soạn CHƯA được cổng đọc (`spec-giai-bai.md` §C10 mục 11) ⇒ ghi đề xong câu vẫn "chưa ai xét"; gán thật đi luồng B3 (`spec-ban-do-toan.md` §3.4), mà B3 chặn khi dạng thiếu lý thuyết / ví dụ (mới có Phân thức đủ; còn 66 dạng HK2 của 4 chủ đề kia).
+- **Đường vào DB:** trường `dang=` của tệp soạn CHƯA được cổng đọc (`spec-giai-bai.md` §C10 mục 11) ⇒ ghi đề xong câu vẫn "chưa ai xét"; gán thật đi luồng B3 (`spec-ban-do-toan.md` §3.4), mà B3 chặn khi dạng thiếu lý thuyết / ví dụ (đủ: Phân thức 30/11, Phương trình + hàm số 01/12; còn 30 dạng HK2 của 3 chủ đề kia).
 
 ### J.2 Chạy hết phần còn lại — 30/11 (Thùy chốt câu 1: bài "Cho biểu thức" theo Ý CUỐI)
 
@@ -150,14 +150,14 @@ Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<ch
 - **Chờ Thùy nếu muốn:** đổi 3 câu trên sang `tra_loi_ngan` (đáp số −14, 10, 1 tô được 4 ô) · có nhập thêm 8 câu trắc nghiệm Đề 2 của Mai Dịch không ([K8-38] ghi "đề nhiều mã chỉ lấy một mã").
 - Phân dạng (mục J) chưa làm cho B066: dạng trong tệp soạn bản 27/11 không vào DB; 117 câu Đại trên DB sẽ đi luồng B3 như các câu khác.
 
-### I.2 Phương trình bậc nhất và hàm số bậc nhất `NCD00281` — ĐỀ XUẤT 01/12, CHƯA GHI DB (chờ Thùy nói "ghi")
+### I.2 Phương trình bậc nhất và hàm số bậc nhất `NCD00281` — ĐÃ GHI DB 01/12 (Thùy nói "Ghi")
 
-- **Soạn:** lý thuyết 5 nhóm (`NNB02373–02377`) + 36 dạng (`NDB03854–03889`, mỗi dạng `##PP` + `##CY`) · ví dụ 36 dạng × 2 = 72. Tệp nháp `k8-hk2-lt/pt-ham-so.txt`, bản xem trước `pt-ham-so.html`. Đo DB 01/12 (chỉ đọc): cả 77 ô đang trống.
+- **Soạn:** lý thuyết 5 nhóm (`NNB02373–02377`) + 36 dạng (`NDB03854–03889`, mỗi dạng `##PP` + `##CY`) · ví dụ 36 dạng × 2 = 72. Tệp nháp `k8-hk2-lt/pt-ham-so.txt`, bản xem trước `pt-ham-so.html`. Ghi 01/12 16:07 bằng `lt-vd.mjs ghi pt-ham-so.txt` (chỉ ô đang trống, có `ghi.lock`): 77 ô · bỏ qua 0. Đọc lại DB: 77/77 ô khớp nguyên văn tệp nháp; 35 ô Phân thức vẫn khớp 35/35; ba chủ đề `NCD00279` · `NCD00282` · `NCD00283` vẫn 0 lý thuyết / 0 ví dụ. Từ đây sửa nội dung thì sửa trên ERP — lệnh `ghi` không đè ô đã có chữ.
 - **Dây chuyền:** gom câu thật theo từng dạng từ bảng phân dạng mục J (ưu tiên câu mức `cao`) → 5 trạm Sonnet soạn, mỗi trạm một nhóm (giao việc `bk-kho-lam-viec\de-thi\toanmath\_ban-do-k8\lt\_giao-lt.md`) → cổng `lt-vd.mjs kiem` đạt ngay lượt đầu → 2 trạm soát độc lập giải lại 72/72 ví dụ bằng sympy và so từng dòng với câu nguồn → điều phối áp 50 chỗ sửa.
 - **Kết quả soát:** 72/72 đáp số đúng, số liệu không bị đổi so với nguồn. Sai toán 1 chỗ ở lý thuyết nhóm 3 ("hai điểm cùng hoành độ thì nằm trên đường thẳng song song với $Oy$" — sai khi hoành độ bằng $0$) kéo theo 1 bước lập luận sai ở NDB03874 VD2 (lỗi có sẵn trong lời giải nguồn B065-15 Câu 4) — đã sửa cả hai. Phương pháp NDB03854 viết lại (bản đầu bảo thu gọn trước rồi mới kiểm, sẽ coi $(x-1)(x+1)=x^2+2x$ là bậc nhất).
 - **Nguồn lý thuyết:** SGK Toán 8 KNTT tập 2 chương VII (bài 25–29), viết theo trí nhớ — máy công ty không có tệp sách. Đã bỏ thuật ngữ "tung độ gốc" (không chắc SGK KNTT dùng), thay bằng "hệ số $b$".
 
-**Cần Thùy xem:**
+**Cần Thùy xem (đã lên DB, sửa trên ERP nếu cần):**
 - **Ví dụ TỰ SOẠN vì không có câu thật:** `NDB03872` Nhận biết hàm số (cả 2 ví dụ) · `NDB03866` toán chữ số (VD1) · `NDB03871` toán tuổi (VD1).
 - **Dạng CẦN HÌNH — ô ví dụ chưa gắn được hình:** `NDB03874` mặt phẳng toạ độ · `NDB03877` vẽ đồ thị (lời giải chỉ nêu toạ độ hai điểm rồi viết "đồ thị là đường thẳng đi qua hai điểm đó").
 - **Ví dụ đã đổi so với đề gốc:** `NDB03867` VD1 thay câu (đề gốc B016-02 Bài 8.4 ra số sản phẩm tháng hai lẻ: 437,5 và 287,5) bằng B016-09 Phần 2 Dạng 3 Bài 1 · `NDB03881` VD2 đổi nhãn a)…g) thành $(d_1)$…$(d_6)$ · `NDB03887` VD2 đổi tên riêng "cô Trang Sunnie" thành "cô Trang" · `NDB03889` VD2 thêm "trở lên" · các ví dụ "trích ý" (ghi ở dòng `nguon`) viết lại đề cho tự đủ.
