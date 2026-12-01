@@ -11,6 +11,7 @@
 //   (ghi thu_tu) — không có ô nào "ngầm" mang nghĩa.
 // Kéo thả HTML5 thuần. Sau mỗi lần ghi: tải lại cây NỀN, không xoá màn (CLAUDE §2 React).
 import { DoKhoChon } from './DoKhoChon'
+import { createPortal } from 'react-dom'
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type DragEvent, type ReactNode } from 'react'
 import {
   getCay, themChuDe, suaChuDe, themChuyenDeVaoChuDe, suaChuyenDe, xoaChuDeTronGoi, xoaChuyenDeKhoiChuDe, xoaNhomTronGoi,
@@ -463,7 +464,7 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
       )}
 
       {/* ── DUYỆT KHO toàn màn (che cả thanh trên + menu trái của ERP) ── */}
-      {duyet && chuDe && (khuon === 'bon_tang' || khuon === 'hinh_luyen') && (
+      {duyet && chuDe && (khuon === 'bon_tang' || khuon === 'hinh_luyen') && createPortal(
         <div className={`fixed inset-0 z-[65] flex flex-col bg-slate-50 ${xemBanDo ? 'hidden' : ''}`}>
           <div className="flex shrink-0 items-center gap-3 border-b border-emerald-700 bg-emerald-600 px-5 py-2.5 text-white max-md:flex-wrap max-md:gap-x-2 max-md:gap-y-1 max-md:px-3 max-md:py-2">
             <span className="text-[15px] font-semibold">✅ Duyệt kho</span>
@@ -479,11 +480,11 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
               : <KhopBanDoMoiTab key={khoi} khoi={khoi} chuDeId={chuDe.id} onChanged={napCanDuyet}
                   onXem={(id) => { setXemBanDo(true); xemDangBai(id) }} />}
           </div>
-        </div>
+        </div>, document.body
       )}
-      {duyet && xemBanDo && (
+      {duyet && xemBanDo && createPortal(
         <button onClick={() => setXemBanDo(false)}
-          className="fixed bottom-6 right-6 z-[75] rounded-full bg-emerald-600 px-5 py-3 text-[14px] font-semibold text-white shadow-xl hover:bg-emerald-500 max-md:bottom-4 max-md:right-4 max-md:px-4 max-md:py-2.5 max-md:text-[13px]">↩ Quay lại Duyệt kho</button>
+          className="fixed bottom-6 right-6 z-[75] rounded-full bg-emerald-600 px-5 py-3 text-[14px] font-semibold text-white shadow-xl hover:bg-emerald-500 max-md:bottom-4 max-md:right-4 max-md:px-4 max-md:py-2.5 max-md:text-[13px]">↩ Quay lại Duyệt kho</button>, document.body
       )}
 
       {bao && <div className="pointer-events-none fixed bottom-6 left-1/2 z-[70] -translate-x-1/2 rounded-full max-md:max-w-[90vw] max-md:text-center bg-slate-900/90 px-4 py-2 text-[13px] font-medium text-white shadow-lg">✓ {bao}</div>}
