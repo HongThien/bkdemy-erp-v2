@@ -82765,3 +82765,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Thử (giao dịch huỷ, giả danh tính nhân sự thật):** mở lại 1 case + đặt L2 ⇒ `fn_bt_hien_tai_hs` trả `dang_bo_tro` muc 2; bấm huỷ ⇒ `ha_muc: true`, `hs_level` 0 dòng, log 2 → 0 có actor, `fn_bt_hien_tai_hs` trả null (ô Dashboard trống, đề xuất lại được). Reset chạy lại: 0 / 0 / 0.
 - **Cổng:** `check:kien-truc` CỨNG = 0; ✗ K1 323 > 322 vẫn là nợ cũ. Client không đổi (không cần deploy cho phần này). Spec §5 sửa 2 câu về mức.
 - **CHƯA kiểm:** chưa bấm nút huỷ trên app bằng phiên đăng nhập thật (nút còn chờ deploy ERP).
+
+### 02/12 (21:30) — Luyện dạng yếu ra 2–8 câu thay vì 10 ⇒ "ít hơn 5 câu nên chưa được tính" (Nam An 7S1, Mai Gia Bảo; mig 202612022100 ĐÃ ÁP)
+- **Báo:** Nam An "cứ ra 4 câu, thoát chẳng được, làm xong không tính"; Mai Gia Bảo gửi 4 báo lỗi (ảnh: lượt 2/2 và 4/4 câu, thông báo "ít hơn 5 câu").
+- **Gốc:** `_tu_luyen_chon_dang` bốc 10 ô từ các dạng đã đo, kể cả dạng không có câu nào làm được trên app (Nam An: 10/29 dạng, đều Hình HH…, 5 trong 6 dạng yếu nhất) hoặc chỉ có 1–2 câu; `tu_luyen_sinh` bỏ ô đó không bù ⇒ lượt 4–8 câu; <5 câu không tính (`_luot_hoc_that_nguong`).
+- **Sửa:** chỉ giữ dạng có ≥1 câu đủ điều kiện `_kho_dk_online_hs_sql`; mỗi dạng bốc không quá số câu có (đếm tối đa 10). Chữ ký giữ nguyên; `tu_luyen_sinh` không đổi.
+- **Đo:** Nam An + Gia Bảo 8 lần mỗi người: luôn 10 ô, 5–9 dạng khác nhau, ~120 ms (nguội 277 ms).
+- **Còn lại:** dạng Hình rỗng là việc nhập kho (MCQ/trả lời ngắn). "Thoát không được": nút ‹ và "Về khu Học tập" có sẵn, chưa tái hiện được lỗi; chưa kiểm trên app bằng phiên đăng nhập thật.
