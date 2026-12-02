@@ -82694,3 +82694,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ## 02/12 — K7 HK2: GHI DB mô tả / lý thuyết / ví dụ 85 dạng (Thùy: "ghi đi")
 - **Làm:** chạy thử ROLLBACK (đường dẫn import của `ghi.mjs` sai một cấp, đã sửa) rồi `ghi.mjs … --ghi` với `ghi.lock` (khoá của K12 đã hết trước khi ghi): 20 mô tả · 66 lý thuyết · 64 dạng có ví dụ, chỉ ô trống. Đọc lại bằng `ho-so.mjs`: cổng B3 khối 7 thiếu 0 dạng (trước 85).
 - **Chưa làm:** phân dạng 925 câu đề thi cũ trong DB; các điểm "Cần xem" (NDB03727 hai cách hiểu, NDB04017 ví dụ 2, dạng 1 ví dụ…) Thùy chưa chốt.
+
+## 02/12 — Bổ trợ yếu: nút "Huỷ — không xếp được" cho em CHƯA xếp (Thùy: "cần có nút huỷ, khi HS bận không đi học được") — mig 202612021434 ĐÃ ÁP
+- **Hiện trạng trước:** nút huỷ chỉ có cho em đã xếp (✕ Lịch phòng · Huỷ buổi). Em ở Cần xếp mà PH báo bận ⇒ chỉ hạ L0 "hết yếu" (sai nghĩa) hoặc nằm 14 ngày rồi hết hạn.
+- **Làm:** hàm `fn_btyeu_huy_khong_xep(case, lý do)` — bắt buộc lý do, kiểm nhân sự + quyền môn, case đóng `bo` + ghi chú "Không xếp được — <lý do>" + người đóng, KHÔNG đụng mức; em đã có buổi chờ học ⇒ từ chối. Control chung `botro/HuyKhongXep.tsx` (chọn lý do tại chỗ, không prompt) gắn vào thẻ Cần xếp (`XepLichBoTroYeuScreen`) và dòng em Yếu ở hàng chờ Lịch phòng; vá tại chỗ sau khi huỷ. Spec: `spec-bo-tro.md` §5.
+- **Thử (giao dịch rollback, claims tài khoản nhân sự thật):** thiếu lý do / case đã có buổi / case đã đóng / không đăng nhập đều bị chặn; huỷ đúng ⇒ `hoan_thanh` · `bo` · ghi chú đúng · mức L2 giữ nguyên · `fn_btyeu_case_xep_lich` trả case ở trạng thái hoàn thành. ACL không có anon. `tsc` sạch.
+- **Chưa làm:** chưa bấm nút trên app với dữ liệu thật (bấm là đóng case thật). Hai nút huỷ cũ vẫn gửi lý do chữ cứng ("OPS gỡ ở Lịch phòng") — chưa đổi sang bảng chọn lý do. Cần DEPLOY ERP.
+- `check:kien-truc`: K1 323 > 322 vẫn là nợ của `_mastery_luot_do_hinh_luyen`, không phải mục này.

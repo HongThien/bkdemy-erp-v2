@@ -24,6 +24,7 @@ import { ddmmVN, thuCuaNgay } from '../../lib/tuan'
 import SearchSelect, { norm } from '../../components/SearchSelect'
 import CapacityKhoiBar from '../../components/CapacityKhoiBar'
 import MucUuTienCase, { MUC_TEN, MUC_CLS, type DoiMucUuTien } from '../botro/MucUuTienCase'
+import HuyKhongXep from '../botro/HuyKhongXep'
 import RetestTab from './RetestTab'
 
 // Mức + ưu tiên: control DÙNG CHUNG mọi màn (Thùy 29/09 "sửa ở bất kỳ chỗ nào", 1 nguồn) — src/screens/botro/MucUuTienCase.tsx
@@ -112,6 +113,8 @@ export default function XepLichBoTroYeuScreen() {
     setMuc((m) => { const n = new Map(m); n.set(c.hoc_sinh_id, kq.dongCase ? 0 : kq.level); return n })
     setItems((prev) => sapXep(prev.map((x) => x.id !== c.id ? x : kq.dongCase ? { ...x, level: 0, trangThai: 'hoan_thanh', giaiDoan: 'hoan_thanh', ketQua: 'bo', hoanThanhAt: new Date().toISOString(), daXep: false, buoiChoHoc: null } : { ...x, level: kq.level, uuTien: kq.uuTien })))
   }
+  // Thùy 02/12: huỷ vì KHÔNG XẾP ĐƯỢC (HS bận…) — case đóng 'bo', mức giữ nguyên; vá tại chỗ ⇒ thẻ sang tab Hoàn thành.
+  const vaHuy = (c: CaseChoXep) => setItems((prev) => prev.map((x) => x.id !== c.id ? x : { ...x, trangThai: 'hoan_thanh', giaiDoan: 'hoan_thanh', ketQua: 'bo', hoanThanhAt: new Date().toISOString(), daXep: false, buoiChoHoc: null }))
   // Xếp/sửa/huỷ trong modal: VÁ case tại chỗ NGAY (daXep + buoiChoHoc từ giá trị vừa lưu) ⇒ card nhảy tab tức thì, không phụ thuộc
   // lệnh nạp lại; rồi nạp lại để đồng bộ số liệu — lỗi nạp lại hiện banner đỏ (trước đây .catch(() => {}) nuốt im ⇒ "xếp xong vẫn ở Cần xếp").
   const vaSauXep = (caseId: string, b: BuoiChoHoc | null) => {
@@ -167,7 +170,7 @@ export default function XepLichBoTroYeuScreen() {
             {vuaDon > 0 && <p className="mb-3 rounded-xl bg-amber-50 px-3 py-2 text-[12px] text-amber-800 ring-1 ring-amber-200">⚠ Vừa tự huỷ {vuaDon} buổi đã xếp mà không diễn ra (qua ngày, không điểm danh) — các case đó đã đóng (mất lượt tuần này, không quay về Cần xếp); xem ở tab Hoàn thành.</p>}
             {tab === 'can_xep' && (
               <div className="space-y-3">
-                {choXep.map((c) => <CaseCard key={c.id} c={c} mucLv={muc.get(c.hoc_sinh_id) ?? 0} onMo={() => setMoId(c.id)} onDoiMuc={(kq) => vaMuc(c, kq)} deXuat={deXuat.get(c.id) ?? []} onThemMay={() => themDangMay(c)} />)}
+                {choXep.map((c) => <CaseCard key={c.id} c={c} mucLv={muc.get(c.hoc_sinh_id) ?? 0} onMo={() => setMoId(c.id)} onDoiMuc={(kq) => vaMuc(c, kq)} deXuat={deXuat.get(c.id) ?? []} onThemMay={() => themDangMay(c)} onHuy={() => vaHuy(c)} />)}
                 {choXep.length === 0 && <p className="text-[12px] text-slate-400">Không còn case nào cần xếp.</p>}
               </div>
             )}
@@ -221,7 +224,7 @@ export default function XepLichBoTroYeuScreen() {
   )
 }
 
-function CaseCard({ c, mucLv, onMo, onDoiMuc, daXep, deXuat, onThemMay }: { c: CaseChoXep; mucLv: number; onMo: () => void; onDoiMuc: (kq: DoiMucUuTien) => void; daXep?: boolean; deXuat: DangMayDeXuat[]; onThemMay: () => void }) {
+function CaseCard({ c, mucLv, onMo, onDoiMuc, daXep, deXuat, onThemMay, onHuy }: { c: CaseChoXep; mucLv: number; onMo: () => void; onDoiMuc: (kq: DoiMucUuTien) => void; daXep?: boolean; deXuat: DangMayDeXuat[]; onThemMay: () => void; onHuy?: () => void }) {
   const b = c.buoiChoHoc
   return (
     <div role="button" tabIndex={0} onClick={onMo} onKeyDown={(e) => { if (e.key === 'Enter') onMo() }}
@@ -259,6 +262,8 @@ function CaseCard({ c, mucLv, onMo, onDoiMuc, daXep, deXuat, onThemMay }: { c: C
               ＋{c.soDangMoiSauXep} dạng mới (đợt duyệt mới) — học chung trong buổi đã xếp, KHÔNG xếp lại
             </div>
           )}
+          {/* Thùy 02/12: không xếp được (HS bận…) ⇒ huỷ lượt tuần này. Chỉ thẻ CHƯA xếp — đã xếp thì huỷ ở buổi / Lịch phòng. */}
+          {!daXep && onHuy && c.trangThai === 'dang_xu' && <div className="mt-2"><HuyKhongXep caseId={c.id} hoTen={c.ho_ten} onXong={onHuy} /></div>}
         </div>
         {daXep && <span className="shrink-0 rounded-full bg-emerald-50 px-2.5 py-1 text-[12px] font-semibold text-emerald-700">Đã xếp</span>}
       </div>

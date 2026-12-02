@@ -16,6 +16,7 @@ import { listPhong, type Phong } from '../../lib/phong'
 import SearchSelect from '../../components/SearchSelect'
 import TheoDoiCaBoTroTab, { TT, trangThai } from '../danhgia/TheoDoiCaBoTroTab'
 import MucUuTienCase, { type DoiMucUuTien } from './MucUuTienCase'
+import HuyKhongXep from './HuyKhongXep'
 
 const hhmm = (t: string | null | undefined) => (t ? String(t).slice(0, 5) : '')
 const KHUNG_GIO = Array.from({ length: (22 - 6) * 2 + 1 }, (_, i) => `${String(6 + Math.floor(i / 2)).padStart(2, '0')}:${i % 2 ? '30' : '00'}`)
@@ -263,6 +264,8 @@ function UngVienModal({ ca, onDong, onXep }: { ca: CaBoTro; onDong: () => void; 
                 <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${LOAI_CLS[u.loai]}`}>{LOAI_TEN[u.loai]}{u.level ? ` L${u.level}` : ''} · {u.don_vi}</span>
                 {u.vua ? <button disabled={busy === u.ref_id} onClick={() => xep(u)} className="rounded-lg bg-indigo-600 px-3 py-1 text-[12px] font-bold text-white hover:bg-indigo-700 disabled:opacity-50">{busy === u.ref_id ? '…' : '+ Xếp'}</button>
                   : <span className="rounded-lg border border-slate-200 px-2 py-1 text-[11.5px] text-slate-400" title={u.ly_do_khong_vua ?? ''}>{u.ly_do_khong_vua ?? 'không vừa'}</span>}
+                {/* Thùy 02/12: không xếp được (HS bận…) ⇒ huỷ lượt tuần này, em rời hàng chờ. `da_xep_ngay_khac` = đã có buổi ⇒ gỡ ở ca đó. */}
+                {u.loai === 'yeu' && !u.da_xep_ngay_khac && <HuyKhongXep caseId={u.ref_id} hoTen={u.ho_ten} onXong={() => setData((d) => d && { ...d, yeu: d.yeu.filter((x) => x.ref_id !== u.ref_id) })} />}
               </div>
             ))}
           <p className="mt-2 text-[11.5px] text-slate-400">Chốt lịch với phụ huynh xong rồi mới bấm "+ Xếp" — xếp là trừ đơn vị ngay, chiếm chỗ.</p>

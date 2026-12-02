@@ -94,6 +94,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 
 - Một case tối đa **một buổi chờ học** (trigger). "Đã xếp chưa bổ trợ" là trạng thái cứng — không xếp lại khi buổi còn sống (Thùy 20/09).
 - **⭐ MỘT EM · MỘT LẦN XẾP / TUẦN (Thùy 23/11).** Mỗi tuần em chỉ có **một lượt xếp bổ trợ khối**, ở lượt chốt đầu tuần. **MỌI huỷ đều mất lượt** — em không đến (TA đánh vắng · qua ngày không điểm danh), PH từ chối (Lộc gỡ em), trung tâm huỷ ca (TA nghỉ), xoá lịch khối, OPS huỷ tay: buổi huỷ, **case đóng ngay** (`ket_qua = 'bo'`, ghi chú đóng bắt đầu "Ca huỷ —"), **không quay lại danh sách Cần xếp**, không xếp lại trong tuần. Tuần sau trưởng khối nhìn Dashboard và chốt lại nếu em còn yếu. Một nơi duy nhất: trigger `trg_btyeu_huy_buoi_dong_case` trên `buoi_hoc` (mig `202611231443`) — mọi đường huỷ đều đi qua `UPDATE buoi_hoc SET trang_thai='huy'`. Đơn vị ca vẫn được trả (ca mở lại cho em khác). TA điểm danh nhầm ⇒ chạm lại để bỏ (`fn_btyeu_bo_diem_danh`) ⇒ buổi mở lại thì trigger **mở lại đúng case** đã bị nó đóng. Ngoại lệ: kết thúc case có chủ ý (`_btyeu_ket_thuc_case` — lý do huỷ "Hết dạng yếu…") vẫn ghi `day_xong`. Trưởng khối vẫn duyệt lượt mới được bất kỳ ngày nào (§4.5) — luật này chỉ chặn **tự quay về Cần xếp**, không chặn quyết định của trưởng khối.
+- **⭐ HUỶ VÌ KHÔNG XẾP ĐƯỢC (Thùy 02/12 — "cần có nút huỷ, khi HS bận không đi học được").** Trước 02/12 nút huỷ chỉ có cho em **đã xếp** (✕ ở Lịch phòng · Huỷ buổi); em còn ở Cần xếp mà PH báo bận thì chỉ có cách hạ L0 "hết yếu" (sai nghĩa) hoặc nằm đủ 14 ngày rồi hết hạn. Nay: nút **Huỷ — không xếp được** trên thẻ em ở tab Cần xếp (Bổ trợ › Yếu › Xếp) và trên dòng em Yếu trong hàng chờ của Lịch phòng; **bắt buộc lý do** (HS bận, không đi được tuần này · PH không đồng ý · Không liên lạc được PH · Không còn ca phù hợp · Khác). Hệ quả theo đúng luật "mọi huỷ đều mất lượt": case đóng `ket_qua = 'bo'`, ghi chú đóng bắt đầu **"Không xếp được —"** + lý do, ghi người đóng; em rời Cần xếp, không xếp lại trong tuần. **Không đụng mức** (không phải "hết yếu" — mức tự về L0 cuối tuần theo `_bt_muc_het_tuan`). Em đã có buổi chờ học ⇒ hàm từ chối, huỷ ở chính buổi đó. Hàm `fn_btyeu_huy_khong_xep(case, lý do)` (mig `202612021434`); control dùng chung `botro/HuyKhongXep.tsx`. Tiền tố ghi chú phân biệt hai loại rơi: "Ca huỷ —" (đã xếp rồi huỷ) · "Không xếp được —" (chưa từng xếp) — dùng cho số "chốt mà không chạy" (§12.0 câu 3) khi làm.
 - Sau giờ (L1) đã như vậy từ trước: vắng không bù, 1 lần / em / tuần (§7.2).
 - **Không còn khái niệm "vòng" (Thùy 23/11).** Mỗi tuần em chỉ một lượt xếp, không quay về Cần xếp, không retest ⇒ không có "vòng 2 / vòng 3" của một em. Thẻ ở màn Xếp / Trạng thái ca chỉ hiện giai đoạn (Đang bổ trợ · Hoàn thành), không đếm vòng. Cột `bo_tro_yeu.case_truoc_id` vẫn giữ làm lịch sử các case nối nhau, nhưng không còn đếm ra số (mig `202611231525` gỡ khoá `vong` khỏi `fn_btyeu_case_xep_lich` · `fn_btyeu_chi_tiet_case` · `_phong_hoi_cc_bo_tro_case`). Chữ "vòng" trong tên cũ "Duyệt 2 vòng" (§2, đã bỏ 13/11) là chuyện khác.
 
@@ -103,7 +104,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 |---|---|---|
 | `day_xong` | TA bấm **Hoàn tất ca** | 51 |
 | `het_han` | Case mở quá **14 ngày** mà không có ca đang học (Thùy 26/10) | 60 |
-| `bo` | Hạ L0 (hết yếu / dừng) · reset duyệt lại · **buổi bị huỷ — em không đến / PH từ chối / trung tâm huỷ ca (Thùy 23/11, ghi chú "Ca huỷ —…")** | 30 |
+| `bo` | Hạ L0 (hết yếu / dừng) · reset duyệt lại · **không xếp được — HS bận / PH không đồng ý… (Thùy 02/12, ghi chú "Không xếp được —…")** · **buổi bị huỷ — em không đến / PH từ chối / trung tâm huỷ ca (Thùy 23/11, ghi chú "Ca huỷ —…")** | 30 |
 
 **Luật kết luận đang có hiệu lực:**
 
@@ -263,7 +264,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 | `ca_bo_tro` · `ca_bo_tro_nhe` · `lich_truc_bo_tro` · `lich_khoi_chot` | Ca + lịch — **#8** | — |
 
 **Hàm chính:** đề xuất / duyệt `fn_btk_goi_y` · `fn_btk_dang_nhom` · `fn_btk_luu` · `fn_btk_gui` · `fn_btk_duyet` · `fn_btk_tra_lai` · `fn_btk_huy` · `_btk_duyet_chay` ·
-case / mức `fn_btyeu_doi_level` · `fn_btyeu_kiem_suc_chua` · `fn_btyeu_het_han_xu_ly` · `_btyeu_ket_thuc_case` ·
+case / mức `fn_btyeu_doi_level` · `fn_btyeu_huy_khong_xep` · `fn_btyeu_kiem_suc_chua` · `fn_btyeu_het_han_xu_ly` · `_btyeu_ket_thuc_case` ·
 ca `fn_btyeu_ca_cua_toi` (HS) · `fn_btyeu_ca_ta` · `fn_btyeu_luyen_sinh` · `fn_btyeu_dong_ca` · `fn_btyeu_hoan_tat` · giấy `fn_btyeu_in_sinh` · `fn_btyeu_in_test` · `fn_btyeu_giay_nhap` · `fn_btyeu_giay_nop` ·
 sau giờ `fn_btnhe_cho` · `fn_btnhe_tao` · `fn_btnhe_soan` · `fn_btnhe_luu_bai` · `fn_btnhe_nhap_dcs` · `fn_btnhe_doi_muc` · `_btnhe_dang_chot` · `_btnhe_reset_tuan` ·
 bù `fn_bu_lan_nghi_can_xep` · `fn_bu_ca_cua_toi` · đuổi `fn_duoi_tien_trinh` · `fn_duoi_dang_trang_thai` · `fn_duoi_mo_dang` · `fn_duoi_buoi_tinh_trang` · Hình `fn_bthinh_mo` · `fn_bthinh_hoan_tat` · `fn_bthinh_dong` ·
