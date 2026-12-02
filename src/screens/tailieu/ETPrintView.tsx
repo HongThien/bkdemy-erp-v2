@@ -7,8 +7,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { Previewer } from 'pagedjs'
-import { getTaiLieuFull, etGroupOf, etFormOf, khoCuaMon, anhPhaiCua, type ETGroup, type TaiLieuFull, type CauHinh } from '../../lib/tailieu'
-import { fetchCausByMa } from '../../lib/ontap'
+import { getTaiLieuFull, fetchCausMaDe, etGroupOf, etFormOf, anhPhaiCua, type ETGroup, type TaiLieuFull, type CauHinh } from '../../lib/tailieu'
 import { hsCoMatCuaBuoi } from '../../lib/gami'
 import { BK_CSS, BK_PAGE_CSS, ETHeaderBK } from './bkPrint'
 import { tachLoiDanY, type CauHoi } from '../../lib/kho/api'
@@ -94,7 +93,7 @@ export default function ETPrintView({ id, onClose, headless, linkOnly, onFail, o
     for (const arr of Object.values(ch.etMaDe ?? {})) for (const m of arr) if (m) need.add(m)
     if (!need.size) { setVarCau({}); setVarReady(true); return }
     let alive = true
-    fetchCausByMa([...need], khoCuaMon(full.taiLieu.mon, full.taiLieu.nhanh).cauTbl)
+    fetchCausMaDe(full.taiLieu.mon, full.taiLieu.nhanh, [...need])
       .then((cs) => { if (alive) { setVarCau(Object.fromEntries(cs.map((c) => [c.ma_cau, c]))); setVarReady(true) } })
       .catch(() => { if (alive) setVarReady(true) })
     return () => { alive = false }

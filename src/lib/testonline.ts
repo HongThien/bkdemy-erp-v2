@@ -4,9 +4,8 @@
 // 3 tầng: KHO → bai_test (snapshot đề+key) → bai_lam (HS-facing) → đo lường.
 // ============================================================================
 import { supabase } from './supabase'
-import { getBTVNCaus, getETCaus, getGiaoTrinhBuoiCaus, khoCuaMon, coFormTn, onlineFormOf, laMaDangBdm, NHANH_BDM, type CauHinh } from './tailieu'
+import { fetchCausMaDe, getBTVNCaus, getETCaus, getGiaoTrinhBuoiCaus, khoCuaMon, coFormTn, onlineFormOf, laMaDangBdm, NHANH_BDM, type CauHinh } from './tailieu'
 import { getDeThiCaus } from './dethi'
-import { fetchCausByMa } from './ontap'
 import { maDeReady, type BaseItem } from './made'
 import type { CauHoi } from './kho/api'
 import { extractKey, gradeTracNghiem, gradeTraLoiNgan, gradeDungSai, gradeKeoTha, smartNormalize, LETTERS } from '../gami/testgrade'
@@ -218,7 +217,7 @@ export async function phatHanhTest(taiLieuId: string, override?: { lopId: string
       const maCauByThuTu = new Map(caus.map((c, i) => [i + 1, c.ma_cau]))
       const needMa = new Set<string>()
       for (const arr of Object.values(ch.etMaDe ?? {}) as (string | null)[][]) for (const m of arr) if (m) needMa.add(m)
-      const varCaus = await fetchCausByMa([...needMa], khoCuaMon(doc.mon, doc.nhanh).cauTbl)
+      const varCaus = await fetchCausMaDe(doc.mon, doc.nhanh, [...needMa])
       await nguLieuSnapCua(doc.mon, doc.nhanh, varCaus, nlMap)
       const varByMa = new Map(varCaus.map((c) => [c.ma_cau, c]))
       for (let tt = 1; tt <= caus.length; tt++) {
