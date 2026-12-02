@@ -82690,3 +82690,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sửa:** `_ai_tg_phien_tin` bỏ khoá `cost_usd` / `cost_usd_cong_don` trước khi ghi sổ + gỡ hậu tố `[1m]` của model (2 lượt `claude-opus-4-8[1m]` trước đây "chưa có giá"); update 55 dòng cũ kênh phiên `cost_cli_usd` → NULL (số thô vẫn nguyên ở `claude_phien_tin.usage`); comment cột. Bot lưu số thô dưới tên `cost_usd_cong_don` (có hiệu lực khi bot khởi động lại; trigger đã bỏ cả hai tên nên không gấp).
 - **Kết quả (đo sau khi áp):** phiên anh Đạt 1.883,10 → **109,74 USD** · các phiên khác 2.419,51 → 2.395,72 · không lượt nào "chưa có giá". Thử trigger trong giao dịch rồi huỷ: lượt cũ ghi lại có `cost_usd` và lượt kiểu bot mới đều ra `cost_cli_usd` NULL, model chuẩn.
 - `check:kien-truc`: K1 323 > 322 vẫn do `_mastery_luot_do_hinh_luyen` (phiên Bổ trợ Hình–Luyện), không phải mục này; `_ai_tg_phien_tin` chỉ service_role.
+
+## 02/12 — K7 HK2: GHI DB mô tả / lý thuyết / ví dụ 85 dạng (Thùy: "ghi đi")
+- **Làm:** chạy thử ROLLBACK (đường dẫn import của `ghi.mjs` sai một cấp, đã sửa) rồi `ghi.mjs … --ghi` với `ghi.lock` (khoá của K12 đã hết trước khi ghi): 20 mô tả · 66 lý thuyết · 64 dạng có ví dụ, chỉ ô trống. Đọc lại bằng `ho-so.mjs`: cổng B3 khối 7 thiếu 0 dạng (trước 85).
+- **Chưa làm:** phân dạng 925 câu đề thi cũ trong DB; các điểm "Cần xem" (NDB03727 hai cách hiểu, NDB04017 ví dụ 2, dạng 1 ví dụ…) Thùy chưa chốt.

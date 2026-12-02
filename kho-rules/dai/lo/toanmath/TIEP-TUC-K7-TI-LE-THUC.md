@@ -2,7 +2,12 @@
 
 **Bản đồ:** Thùy TỰ dựng 30/11 (không dùng bản đề xuất `ban-do-moi-k7-hk2-de-xuat.*` — Thùy: "không đạt"). Chủ đề `NCD00273` Tỉ lệ thức · 3 chuyên đề (`NCH00718/720/721`) · 10 nhóm (`NNB02343–02352`) · 27 dạng (`NDB03723–03749`). Dump: `ti-le-thuc-k7/ban-do.md`.
 
-## ✅ 01/12 (chiều, máy công ty) — SOẠN MÔ TẢ / LÝ THUYẾT / VÍ DỤ CHO 85 DẠNG K7 (CHƯA GHI DB — chờ Thùy duyệt)
+## ✅ 02/12 — ĐÃ GHI DB: mô tả / lý thuyết / ví dụ cho 85 dạng K7 (Thùy: "ghi đi"); cổng B3 khối 7 thiếu 0 dạng
+
+- Đã ghi bằng `k7-hk2/ban-do/ghi.mjs ra/*.txt --ghi`: 20 mô tả · 66 lý thuyết · ví dụ cho 64 dạng (chỉ ô trống, 0 ô bị bỏ qua). Đọc lại DB: `ho-so.mjs` báo thiếu 0 dạng, không lý thuyết nào lẫn `##VD`. **Các điểm "Cần xem" trong từng `ra/*.soat.md` Thùy CHƯA chốt** — sửa trên màn bản đồ ERP (ô đã có nội dung nên `ghi.mjs` không ghi đè nữa).
+- **Việc kế tiếp:** phân dạng 925 câu đề thi đã có trong DB (B3, `scripts/bdm-b3-xuat-lo.mjs` — cổng đã mở); nạp / duyệt 684 đề xuất mức cao; câu có hình (266) vẫn gác.
+
+### (lịch sử) 01/12 chiều — soạn, chưa ghi
 
 - Cổng B3 thiếu 85 dạng: đa thức NCD00286 (46 dạng thiếu lý thuyết + ví dụ) · xác suất NCD00287 (17) · Tỉ lệ thức NCD00273 (20 dạng thiếu mô tả + 4 ô lẻ). Dạng cũ Ch I–II (72) đã đủ.
 - Dây chuyền dùng lại của K9, đặt ở `k7-hk2/ban-do/`: `ho-so.mjs` (chỉ đọc DB → hồ sơ + câu đề thật) · `_giao-soan.md` / `_giao-soat.md` (lời giao) · `kiem.mjs` (máy kiểm khuôn) · `ghi.mjs` (chỉ ghi ô TRỐNG, mặc định ROLLBACK, giữ ghi.lock) · `duyet.mjs` (trang duyệt → `kho-rules/dai/k7-ban-do-moi-hk2-duyet.html`). Bản soạn đã soát: `k7-hk2/ban-do/ra/{D1..D5,X1,X2,T1}.txt` + `.soat.md` (8 lượt, tất cả KẾT LUẬN: ĐẠT, mọi ví dụ trạm soát tự giải lại bằng máy).
