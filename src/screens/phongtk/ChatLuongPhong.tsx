@@ -4,7 +4,6 @@
 // Thay hẳn màn Duyệt bổ trợ cũ. Mọi luật ở DB (fn_btk_*, mig 202611101645); màn chỉ gọi + vá dòng vừa đổi tại chỗ.
 import { useEffect, useState } from 'react'
 import DashboardHocTapScreen from '../danhgia/DashboardHocTapScreen'
-import { HoSoHocSinh } from '../ketqua/KetQuaScreen'
 import WidgetDangYeu from '../qlcl/WidgetDangYeu'
 import BaoCaoCaNhan from '../troly/BaoCaoCaNhan'
 import BoTroPopup from './BoTroPopup'
@@ -14,11 +13,12 @@ import { dsBoTro, boBoTro, guiBoTro, duyetBoTro, traLaiBoTro, NHAN_TT, TEN_MUC, 
 import { ddmmVN } from '../../lib/tuan'
 import { nhoBen } from '../../lib/nho'
 
-type Muc = 'dashboard' | 'chung' | 'hoso' | 'bo_tro'
-const MUC: [Muc, string][] = [['dashboard', 'Dashboard học tập'], ['chung', 'Tình hình chung'], ['hoso', 'Hồ sơ học tập'], ['bo_tro', 'Danh sách bổ trợ']]
-// sống tới F5: rời phòng quay lại đúng mục, đúng em đang xem (CLAUDE §React)
+// Thùy 02/12: "Hồ sơ học tập" tách ra lá riêng (ho_so_hoc_tap) — bấm tên em ở đây chuyển sang lá đó.
+type Muc = 'dashboard' | 'chung' | 'bo_tro'
+const MUC: [Muc, string][] = [['dashboard', 'Dashboard học tập'], ['chung', 'Tình hình chung'], ['bo_tro', 'Danh sách bổ trợ']]
+// sống tới F5: rời phòng quay lại đúng mục (CLAUDE §React)
 // btO: môn × khối đang xem ở Danh sách bổ trợ, nhớ riêng cho từng ghế (Thùy 23/11: mở lại phải về đúng chỗ lần trước, không reset về khối đầu)
-const NHO = nhoBen<{ muc: Muc; hoSo: { hs: string; mon: string } | null; o: OTongQuan[] | null; ds: Record<string, DongBtk[]>; btO: Partial<Record<'tk' | 'tbm', { mon: string; khoi: string | null; lop?: string | null }>> }>('chat_luong_tk', { muc: 'dashboard', hoSo: null, o: null, ds: {}, btO: {} }, { luu: ['muc', 'hoSo', 'btO'] })
+const NHO = nhoBen<{ muc: Muc; o: OTongQuan[] | null; ds: Record<string, DongBtk[]>; btO: Partial<Record<'tk' | 'tbm', { mon: string; khoi: string | null; lop?: string | null }>> }>('chat_luong_tk', { muc: 'dashboard', o: null, ds: {}, btO: {} }, { luu: ['muc', 'btO'] })
 
 const ngay = (t: string | null) => (t ? new Date(t).toLocaleDateString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', day: '2-digit', month: '2-digit' }) : '')
 const thanh = (on: boolean) => `whitespace-nowrap rounded-lg px-3 py-1 text-[12.5px] font-semibold ${on ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-600 hover:bg-slate-50'}`
@@ -29,12 +29,11 @@ function useOCuaToi() {
   return o
 }
 
-export function ChatLuongTK({ onTaoCaNhe }: { onTaoCaNhe: () => void }) {
-  const [muc, setMucS] = useState<Muc>(NHO.muc)
+export function ChatLuongTK({ onTaoCaNhe, onMoHoSo }: { onTaoCaNhe: () => void; onMoHoSo: (hs: string, mon: string) => void }) {
+  const [muc, setMucS] = useState<Muc>(NHO.muc in { dashboard: 1, chung: 1, bo_tro: 1 } ? NHO.muc : 'dashboard')   // giá trị 'hoso' cũ đã lưu ở máy ⇒ về Dashboard
   const setMuc = (m: Muc) => { NHO.muc = m; setMucS(m) }
-  const [hoSo, setHoSo] = useState(NHO.hoSo)
   const cacO = useOCuaToi()
-  const moHoSo = (hs: string, mon: string) => { NHO.hoSo = { hs, mon }; setHoSo(NHO.hoSo); setMuc('hoso') }
+  const moHoSo = onMoHoSo
   const thanhMuc = (
     <div className="inline-flex rounded-xl border border-slate-200 bg-white p-0.5 shadow-sm">
       {MUC.map(([k, t]) => <button key={k} onClick={() => setMuc(k)} className={thanh(muc === k)}>{t}</button>)}
@@ -45,8 +44,6 @@ export function ChatLuongTK({ onTaoCaNhe }: { onTaoCaNhe: () => void }) {
       {muc !== 'dashboard' && thanhMuc}
       {muc === 'dashboard' && (cacO ? <DashboardHocTapScreen phong={{ o: cacO.map((x) => ({ mon: x.mon, khoi: x.khoi })), onMoHoSo: moHoSo, dau: thanhMuc }} /> : <>{thanhMuc}<p className="text-[13px] text-slate-400">Đang tải các khối…</p></>)}
       {muc === 'chung' && <><WidgetDangYeu className="" onTaoCaNhe={onTaoCaNhe} theoNhom /><BaoCaoCaNhan chiMuc={['tuan']} /></>}
-      {/* 16/11: chờ có ô phạm vi rồi mới dựng — trước đây ô chưa về thì môn đầu rơi về 'Toán' và giữ luôn */}
-      {muc === 'hoso' && (cacO ? <HoSoHocSinh key={hoSo ? `${hoSo.mon}|${hoSo.hs}` : 'trong'} monDau={hoSo?.mon ?? cacO[0]?.mon} hsDau={hoSo?.hs ?? null} /> : <p className="text-[13px] text-slate-400">Đang tải các khối…</p>)}
       {muc === 'bo_tro' && (cacO ? <DanhSachBoTro che="tk" cacO={cacO} onMoHoSo={moHoSo} /> : null)}
     </div>
   )

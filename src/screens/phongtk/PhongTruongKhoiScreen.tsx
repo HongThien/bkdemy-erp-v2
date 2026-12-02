@@ -46,7 +46,7 @@ const nhanKhoi = (o: string[]) => `Khối ${o.join(' · ')}`
 // Sống tới F5: rời phòng quay lại = đúng chỗ cũ, danh sách không trắng (CLAUDE.md §2 React).
 const NHO = nhoBen<{ mo: Mo; cheDo: CheDo | null; laGd: boolean; mon: string[] | null; xemMon: GheGd | null; xemTk: GheTbm | null; ta: CapDuoi[] | null; tk: GheTbm[] | null; gd: GheGd[] | null }>('phong', { mo: null, cheDo: null, laGd: false, mon: null, xemMon: null, xemTk: null, ta: null, tk: null, gd: null }, { luu: ['mo', 'xemMon', 'xemTk'] })
 
-export default function PhongTruongKhoiScreen({ onTaoCaNhe }: { onTaoCaNhe: () => void }) {
+export default function PhongTruongKhoiScreen({ onTaoCaNhe, onMoHoSo }: { onTaoCaNhe: () => void; onMoHoSo: (hs: string, mon: string) => void }) {
   const [mo, setMoS] = useState<Mo>(NHO.mo)
   const setMo = (m: Mo) => { NHO.mo = m; setMoS(m) }
   const [cheDo, setCheDo] = useState<CheDo | null>(NHO.cheDo)
@@ -197,7 +197,7 @@ export default function PhongTruongKhoiScreen({ onTaoCaNhe }: { onTaoCaNhe: () =
               {mo === 'chat_luong' && (
                 <div className="space-y-4 min-h-[calc(100vh-150px)] rounded-2xl bg-white p-4 shadow-sm">
                   {/* Thùy 10/11: trưởng khối — Dashboard học tập · Tình hình chung · Hồ sơ học tập · Danh sách bổ trợ (thay màn Duyệt bổ trợ cũ) */}
-                  {cheDo === 'tbm' ? <ChatLuongTbm onTaoCaNhe={onTaoCaNhe} /> : <ChatLuongTK onTaoCaNhe={onTaoCaNhe} />}
+                  {cheDo === 'tbm' ? <ChatLuongTbm onTaoCaNhe={onTaoCaNhe} onMoHoSo={onMoHoSo} /> : <ChatLuongTK onTaoCaNhe={onTaoCaNhe} onMoHoSo={onMoHoSo} />}
                 </div>
               )}
             </div>

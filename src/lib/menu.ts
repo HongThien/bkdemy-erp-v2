@@ -45,7 +45,7 @@ const LEAF_ICON: Record<string, string> = {
   bdkt: '🗺', cau_bao_loi: '⚑', bdm: '🧭', sotay: '📓', tl: '🗂', khodethi: '📑', nhapkho: '📥',
   lamtailieu: '✍️', 'lamtailieu:giao_trinh_bdm': '🗺️', 'lamtailieu:giao_trinh': '📘', 'lamtailieu:et_bdm': '🗺️', 'lamtailieu:et': '📝', 'lamtailieu:chuyen_de': '📚', 'lamtailieu:so_tay': '📓', 'lamtailieu:mt': '🏁', 'lamtailieu:bo_tro': '🩹',
   // Quản lý chất lượng
-  ketqua: '📊', cham_mt: '✏️', duyetcham: '✔️', duyetloigiai: '🔎', db_hoctap: '🧠', db_cuoicap: '🎯',db_theodoi_app: '📱', report_ph: '💌',
+  ketqua: '📊', ho_so_hoc_tap: '🧑‍🎓', cham_mt: '✏️', duyetcham: '✔️', duyetloigiai: '🔎', db_hoctap: '🧠', db_cuoicap: '🎯',db_theodoi_app: '📱', report_ph: '💌',
   // Core team
   hocphi: '💰', ns: '🪪', orgchart: '🌳', phancong: '📌', tkb: '⏰', phanquyen: '🔐', baoloi: '🐞', giaoviec: '🚀', gay: '🏑', thuchi: '🧾', ta_cong_duyet: '🕘', ta_luong: '💵',
   // Dashboard

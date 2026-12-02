@@ -93,15 +93,16 @@ export function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }: { monDa
     } catch { /* */ }
   }
 
-  const monBtn = (on: boolean) => `h-7 rounded-md px-3 text-[13px] font-semibold transition ${on ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-500 hover:bg-slate-100'}`
-
   return (
     <>
-      {/* Bộ lọc: môn + tìm HS */}
+      {/* Bộ lọc MỘT HÀNG (Thùy 02/12): môn = dropdown bên trái · ô tìm học sinh dồn góc phải */}
       <div className="mb-4 flex flex-wrap items-center gap-2">
         <span className="text-[12px] font-semibold uppercase tracking-wider text-slate-500">Môn</span>
-        {(monCoDinh ? [mon] : monChon.mons).map((m) => <button key={m} onClick={() => setMon(m)} className={monBtn(mon === m)}>{m}</button>)}
-        <div className="ml-2 w-72"><SearchSelect value={hsId} onChange={pickHS} options={hsOpts} placeholder="Tìm học sinh…" avatars /></div>
+        <select value={mon} disabled={monCoDinh || monChon.mons.length <= 1} onChange={(e) => setMon(e.target.value)}
+          className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-[13px] font-semibold text-slate-700 outline-none focus:border-indigo-400 disabled:opacity-100">
+          {(monCoDinh ? [mon] : monChon.mons).map((m) => <option key={m} value={m}>{m}</option>)}
+        </select>
+        <div className="ml-auto w-72"><SearchSelect value={hsId} onChange={pickHS} options={hsOpts} placeholder="Tìm học sinh…" avatars /></div>
       </div>
 
       <div className="flex gap-4">

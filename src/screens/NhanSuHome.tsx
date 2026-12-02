@@ -10,6 +10,7 @@ import DuongDan from '../components/DuongDan'
 import { useAnTieuDeTrung } from '../lib/useAnTieuDeTrung'
 import { useNutQuayVe } from '../lib/useNutQuayVe'
 import HomeScreen from './HomeScreen'
+import { guiMoHoSo } from '../lib/hoSoMo'
 const MyPlanScreen = lazyMan(() => import('./myplan/MyPlanScreen'))
 import { getMyScope, type MyScope } from '../lib/nhansu'
 import { useIsMobile } from '../hooks/useIsMobile'
@@ -45,6 +46,7 @@ const BuoiHocScreen = lazyMan(() => import('./gami/BuoiHocScreen'))
 const GamiDiemScreen = lazyMan(() => import('./gami/GamiDiemScreen'))
 const ThanhTichScreen = lazyMan(() => import('./gami/ThanhTichScreen'))
 const KetQuaScreen = lazyMan(() => import('./ketqua/KetQuaScreen'))
+const HoSoHocTapScreen = lazyMan(() => import('./ketqua/HoSoHocTapScreen'))
 const ChamMTScreen = lazyMan(() => import('./ketqua/ChamMTScreen'))
 const ReportPHScreen = lazyMan(() => import('./report/ReportPHScreen'))
 const TraoGiaiScreen = lazyMan(() => import('./traogiai/TraoGiaiScreen'))
@@ -779,7 +781,7 @@ export default function NhanSuHome({ user }: { user: User }) {
       : staffLeaf === 'ns' ? <NhanSuScreen />
       : staffLeaf === 'phancong' ? <PhanCongScreen />
       : staffLeaf === 'qlcl_team' ? <QlclTeamScreen />
-      : staffLeaf === 'phong_tk' ? <PhongTruongKhoiScreen onTaoCaNhe={() => { moBoTroTab('nhe').then(() => setStaffLeaf('botro')) }} />
+      : staffLeaf === 'phong_tk' ? <PhongTruongKhoiScreen onTaoCaNhe={() => { moBoTroTab('nhe').then(() => setStaffLeaf('botro')) }} onMoHoSo={(hs, mon) => { guiMoHoSo(hs, mon); setStaffLeaf('ho_so_hoc_tap') }} />
       : staffLeaf === 'tkb' ? <TKBScreen />
       : staffLeaf === 'orgchart' ? <OrgChartScreen />
       : staffLeaf === 'lop' ? <LopScreen />
@@ -793,6 +795,7 @@ export default function NhanSuHome({ user }: { user: User }) {
       : staffLeaf === 'diemso' ? <GamiDiemScreen />
       : staffLeaf === 'thanhtich' ? <ThanhTichScreen />
       : staffLeaf === 'ketqua' ? <KetQuaScreen />
+      : staffLeaf === 'ho_so_hoc_tap' ? <HoSoHocTapScreen />
       : staffLeaf === 'cham_mt' ? <ChamMTScreen />
       : staffLeaf === 'report_ph' ? <ReportPHScreen />
       : staffLeaf === 'tinh_nang' ? <TinhNangScreen />
