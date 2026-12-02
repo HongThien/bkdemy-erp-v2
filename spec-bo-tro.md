@@ -27,7 +27,7 @@
 
 | Loại | Ai vào | Ai mở | Nội dung | Kết thúc khi | `buoi_hoc.loai` |
 |---|---|---|---|---|---|
-| **Yếu — ca khối** (L2 · L3) | Em có nhóm / dạng yếu được chốt | Trưởng khối đề xuất → trưởng bộ môn duyệt (§4) | Luyện theo dạng → test cuối ca (§6) | TA hoàn tất ca (1 tuần 1 lần) · hết hạn 14 ngày · hạ L0 | `bo_tro_yeu` |
+| **Yếu — ca khối** (L2 · L3) | Em có nhóm / dạng yếu được chốt | Trưởng khối đề xuất → trưởng bộ môn duyệt (§4) | Luyện theo dạng → test cuối ca (§6) | TA hoàn tất ca (1 tuần 1 lần) · **hết tuần — reset 00:00 thứ Hai (Thùy 02/12, §5)** · hạ L0 | `bo_tro_yeu` |
 | **Sau giờ** (L1) | như trên, mức L1 | như trên | Lý thuyết + luyện + test giấy ngay sau buổi học, 20–25′ | TA nhập kết quả test · hoặc reset thứ Hai | `bo_tro_nhe` |
 | **Riêng với GV** (L4) | như trên, mức L4 | như trên | GV kèm riêng, ngoài ca khối | *chưa có luồng — §12 câu 4* | — |
 | **Bù** | Em vắng buổi thường | Tự sinh từ điểm danh (R-BU, §7.3) | Nội dung buổi đã nghỉ: luyện → test bù | Em có mặt buổi bù · hoặc ghi `bang_khong_bu` | `bu` |
@@ -94,6 +94,12 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 
 - Một case tối đa **một buổi chờ học** (trigger). "Đã xếp chưa bổ trợ" là trạng thái cứng — không xếp lại khi buổi còn sống (Thùy 20/09).
 - **⭐ MỘT EM · MỘT LẦN XẾP / TUẦN (Thùy 23/11).** Mỗi tuần em chỉ có **một lượt xếp bổ trợ khối**, ở lượt chốt đầu tuần. **MỌI huỷ đều mất lượt** — em không đến (TA đánh vắng · qua ngày không điểm danh), PH từ chối (Lộc gỡ em), trung tâm huỷ ca (TA nghỉ), xoá lịch khối, OPS huỷ tay: buổi huỷ, **case đóng ngay** (`ket_qua = 'bo'`, ghi chú đóng bắt đầu "Ca huỷ —"), **không quay lại danh sách Cần xếp**, không xếp lại trong tuần. Tuần sau trưởng khối nhìn Dashboard và chốt lại nếu em còn yếu. Một nơi duy nhất: trigger `trg_btyeu_huy_buoi_dong_case` trên `buoi_hoc` (mig `202611231443`) — mọi đường huỷ đều đi qua `UPDATE buoi_hoc SET trang_thai='huy'`. Đơn vị ca vẫn được trả (ca mở lại cho em khác). TA điểm danh nhầm ⇒ chạm lại để bỏ (`fn_btyeu_bo_diem_danh`) ⇒ buổi mở lại thì trigger **mở lại đúng case** đã bị nó đóng. Ngoại lệ: kết thúc case có chủ ý (`_btyeu_ket_thuc_case` — lý do huỷ "Hết dạng yếu…") vẫn ghi `day_xong`. Trưởng khối vẫn duyệt lượt mới được bất kỳ ngày nào (§4.5) — luật này chỉ chặn **tự quay về Cần xếp**, không chặn quyết định của trưởng khối.
+- **⭐⭐ MỖI VÒNG = 1 TUẦN · 00:00 THỨ HAI RESET TOÀN BỘ (Thùy 02/12 — thay luật "ca khối giữ hạn 14 ngày, không reset thứ Hai" của 16–17/11).** Lượt chốt của tuần nào chỉ sống trong tuần đó (T2–CN). 00:00 thứ Hai, `_btyeu_reset_tuan` (bộ điều phối, sổ `btyeu_reset_tuan`, chạy 0h mỗi ngày, idempotent, bắt bù nếu lỡ lượt) xử lý mọi case ca khối thuộc tuần cũ — tuần của case = lượt duyệt gần nhất gộp vào nó, không có thì ngày mở:
+  - **Case CHƯA XẾP** (không còn buổi sống) ⇒ đóng `het_han`, ghi chú **"Hết tuần — chưa xếp được (reset thứ Hai dd/mm, tự động)"**; em rời Cần xếp và **hiện ở Danh sách bổ trợ của trưởng khối với nhãn "Tuần trước chưa xếp được"** + nút **Đề xuất lại** (mở popup Bổ trợ, trưởng khối chọn lại nhóm · mức theo số mới ⇒ nháp ⇒ gửi ⇒ duyệt như thường). Máy **không** tự tạo đề xuất mới — nhãn là suy ra từ case đã đóng (`fn_btk_ds` khoá `chua_xep`), mất khi em có đề xuất / case mới hoặc lượt cũ quá 14 ngày. Em bị người xếp bấm "Huỷ — không xếp được" cũng hiện ở đây, kèm lý do.
+  - **Buổi đã xếp của tuần cũ mà không diễn ra** ⇒ huỷ buổi, case đóng "Ca huỷ —" (như cũ).
+  - **Giữ lại:** case có em **đã có mặt** chờ TA hoàn tất (nợ, như Sau giờ 21/11) · case đã xếp buổi từ thứ Hai này trở đi.
+  - Mức: reset không đụng; 01h `_bt_muc_het_tuan` đưa em về L0 khi không còn case mở / lượt duyệt trong tuần.
+  - **Hiệu lực từ thứ Hai 07/12/2026** (chốt cứng trong hàm): hôm áp 02/12 có 35 case chưa xếp đều của tuần 16/11 và 23/11, tuần 30/11 chưa có lượt duyệt nào — chạy ngay sẽ xoá sạch hàng Cần xếp giữa tuần. Mig `202612021446`. Hạn 14 ngày (`btyeu_het_han`) còn đăng ký nhưng sau reset tuần không còn gì để đóng — gỡ khi có lệnh.
 - **⭐ HUỶ VÌ KHÔNG XẾP ĐƯỢC (Thùy 02/12 — "cần có nút huỷ, khi HS bận không đi học được").** Trước 02/12 nút huỷ chỉ có cho em **đã xếp** (✕ ở Lịch phòng · Huỷ buổi); em còn ở Cần xếp mà PH báo bận thì chỉ có cách hạ L0 "hết yếu" (sai nghĩa) hoặc nằm đủ 14 ngày rồi hết hạn. Nay: nút **Huỷ — không xếp được** trên thẻ em ở tab Cần xếp (Bổ trợ › Yếu › Xếp) và trên dòng em Yếu trong hàng chờ của Lịch phòng; **bắt buộc lý do** (HS bận, không đi được tuần này · PH không đồng ý · Không liên lạc được PH · Không còn ca phù hợp · Khác). Hệ quả theo đúng luật "mọi huỷ đều mất lượt": case đóng `ket_qua = 'bo'`, ghi chú đóng bắt đầu **"Không xếp được —"** + lý do, ghi người đóng; em rời Cần xếp, không xếp lại trong tuần. **Không đụng mức** (không phải "hết yếu" — mức tự về L0 cuối tuần theo `_bt_muc_het_tuan`). Em đã có buổi chờ học ⇒ hàm từ chối, huỷ ở chính buổi đó. Hàm `fn_btyeu_huy_khong_xep(case, lý do)` (mig `202612021434`); control dùng chung `botro/HuyKhongXep.tsx`. Tiền tố ghi chú phân biệt hai loại rơi: "Ca huỷ —" (đã xếp rồi huỷ) · "Không xếp được —" (chưa từng xếp) — dùng cho số "chốt mà không chạy" (§12.0 câu 3) khi làm.
 - Sau giờ (L1) đã như vậy từ trước: vắng không bù, 1 lần / em / tuần (§7.2).
 - **Không còn khái niệm "vòng" (Thùy 23/11).** Mỗi tuần em chỉ một lượt xếp, không quay về Cần xếp, không retest ⇒ không có "vòng 2 / vòng 3" của một em. Thẻ ở màn Xếp / Trạng thái ca chỉ hiện giai đoạn (Đang bổ trợ · Hoàn thành), không đếm vòng. Cột `bo_tro_yeu.case_truoc_id` vẫn giữ làm lịch sử các case nối nhau, nhưng không còn đếm ra số (mig `202611231525` gỡ khoá `vong` khỏi `fn_btyeu_case_xep_lich` · `fn_btyeu_chi_tiet_case` · `_phong_hoi_cc_bo_tro_case`). Chữ "vòng" trong tên cũ "Duyệt 2 vòng" (§2, đã bỏ 13/11) là chuyện khác.
@@ -103,7 +109,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 | `ket_qua` | Khi nào | Số 30 ngày |
 |---|---|---|
 | `day_xong` | TA bấm **Hoàn tất ca** | 51 |
-| `het_han` | Case mở quá **14 ngày** mà không có ca đang học (Thùy 26/10) | 60 |
+| `het_han` | **Hết tuần mà chưa xếp được — reset 00:00 thứ Hai (Thùy 02/12, ghi chú "Hết tuần — chưa xếp được…")**; trước 07/12: case mở quá 14 ngày mà không có ca đang học (Thùy 26/10) | 60 |
 | `bo` | Hạ L0 (hết yếu / dừng) · reset duyệt lại · **không xếp được — HS bận / PH không đồng ý… (Thùy 02/12, ghi chú "Không xếp được —…")** · **buổi bị huỷ — em không đến / PH từ chối / trung tâm huỷ ca (Thùy 23/11, ghi chú "Ca huỷ —…")** | 30 |
 
 **Luật kết luận đang có hiệu lực:**
@@ -138,7 +144,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 
 ### 7.1 Yếu — ca khối (L2 · L3 · L4)
 - Theo §3–§6. Dạng trong case có nguồn: `duyet` (lúc duyệt) · `tay` · `may` · `bao_dong`. Dạng bị xoá / gộp ở bản đồ ⇒ case tự đổi sang dạng nhận hoặc đóng dạng (`_btyeu_dong_bo_dang_ban_do`).
-- Hạn 14 ngày: `fn_btyeu_het_han_xu_ly` (§12 kỹ thuật 2).
+- ~~Hạn 14 ngày: `fn_btyeu_het_han_xu_ly`~~ — từ 07/12 thay bằng **reset 00:00 thứ Hai** (`_btyeu_reset_tuan`, §5, Thùy 02/12).
 - Hiện (17/11): 54 case đang mở, 31 đã có buổi chờ học.
 - Huỷ buổi ⇒ case đóng, không về Cần xếp (§5, Thùy 23/11). Đo 23/11 trước khi áp: 14 case `dang_xu` (đều L2+) đã có buổi huỷ và không còn buổi sống — migration KHÔNG đụng dòng cũ; đóng chúng là việc riêng chờ Thùy.
 
@@ -305,7 +311,7 @@ màn `phongtk/BoTroPopup` · `phongtk/ChatLuongPhong` · `botro/*` · `danhgia/X
 | 8 (rõ thêm) | **Hệ vẫn gợi ý.** | Hệ điền sẵn dạng gợi ý; người dạy chủ động sửa / chọn. | — |
 | 1 | Đồng ý đề xuất | Case KHÔNG ghi nhãn "đạt / chưa đạt" — kết quả là số suy từ mastery (test cuối ca là một lần đo); muốn nhìn nhanh thì hiện nhãn suy lúc đọc. | — |
 | 2 | Đồng ý đề xuất | Mức thuộc lượt chốt tuần: case đóng / hết tuần ⇒ L0 (§3). | job / hàm hạ mức cuối tuần |
-| 3 | Đồng ý đề xuất | Case ca khối giữ hạn 14 ngày, không reset thứ Hai. Thêm số **"chốt mà không chạy"** theo khối ở Dashboard bổ trợ. | số mới trên Dashboard |
+| 3 | Đồng ý đề xuất — **ĐÃ THAY 02/12: ca khối reset 00:00 thứ Hai, mỗi vòng 1 tuần (§5)** | ~~Case ca khối giữ hạn 14 ngày, không reset thứ Hai.~~ Thêm số **"chốt mà không chạy"** theo khối ở Dashboard bổ trợ. | số mới trên Dashboard |
 | 9 | Đồng ý đề xuất | Ca có mặt mà không test vẫn tính Độ phủ; hiện tỉ lệ **"ca không test" theo TA**. | số mới trên Dashboard |
 | 10 | Đồng ý đề xuất | Lượt bù tồn KHÔNG có hạn — chỉ đóng khi đã bù hoặc người ghi "không bù" có lý do; tô đỏ lượt quá 14 ngày. | tô đỏ ở màn bù |
 | 12 | (theo câu 6) | Bổ trợ Hình bỏ hẳn. | xem câu 6 |

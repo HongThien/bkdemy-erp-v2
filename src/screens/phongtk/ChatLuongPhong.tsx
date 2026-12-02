@@ -180,6 +180,8 @@ export function DanhSachBoTro({ che, cacO, onMoHoSo }: { che: 'tk' | 'tbm'; cacO
                   <td className="border-b border-slate-100 px-2 py-2"><OBaoDong ds={d.bao_dong ?? []} /></td>
                   <td className="border-b border-slate-100 px-2 py-2"><OLichSu ds={d.lich_su ?? []} /></td>
                   <td className="border-b border-slate-100 px-2 py-2">
+                    {/* Thùy 02/12: lượt đã duyệt mà case đóng vì chưa xếp được (reset thứ Hai / người huỷ) — nhãn do DB trả */}
+                    {d.chua_xep && <div className="mb-1"><span className="whitespace-nowrap rounded-md bg-orange-100 px-2 py-0.5 text-[11.5px] font-bold text-orange-800" title={d.chua_xep.tu_dong ? 'Hết tuần mà chưa xếp được buổi nào — hệ thống reset 00:00 thứ Hai' : 'Người xếp lịch huỷ vì không xếp được'}>⏭ {d.chua_xep.nhan}</span>{d.chua_xep.ly_do && <div className="mt-0.5 text-[11.5px] text-orange-700">Lý do: {d.chua_xep.ly_do}</div>}</div>}
                     <span className={`whitespace-nowrap rounded-md px-2 py-0.5 text-[11.5px] font-semibold ${NHAN_TT[d.trang_thai].cls}`}>{NHAN_TT[d.trang_thai].t}</span>
                     <div className="mt-0.5 text-[11px] text-slate-400">
                       {d.trang_thai === 'da_duyet' ? `${d.duyet_ten ?? ''} duyệt ${ngay(d.duyet_at)} · ${d.so_dang ?? 0} dạng vào case`
@@ -195,6 +197,9 @@ export function DanhSachBoTro({ che, cacO, onMoHoSo }: { che: 'tk' | 'tbm'; cacO
                         <button disabled={dang === d.id} onClick={() => chay(d.id, async () => { await boBoTro(d.id); va(d.id, () => null); bao('Đã bỏ khỏi danh sách') })}
                           className="rounded-md px-2.5 py-1 text-[12px] font-semibold text-rose-600 hover:bg-rose-50 disabled:opacity-40">Bỏ</button>
                       </div>
+                    )}
+                    {che === 'tk' && d.chua_xep && (
+                      <button onClick={() => setSua(d)} title="Mở popup Bổ trợ để đề xuất lại cho tuần này (nhóm · mức · ưu tiên chọn lại theo số mới)" className="whitespace-nowrap rounded-md bg-orange-600 px-2.5 py-1 text-[12px] font-bold text-white hover:bg-orange-700">Đề xuất lại</button>
                     )}
                     {che === 'tbm' && d.trang_thai === 'cho_duyet' && (
                       traLai?.id === d.id ? (

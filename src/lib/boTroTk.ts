@@ -25,6 +25,9 @@ export type DongBtk = {
   id: string; hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; lop: string | null; khoi: string
   nhom: NhomChon[]; muc: 1 | 2 | 3; uu_tien: 1 | 2 | 3; ghi_chu: string; trang_thai: TrangThaiBtk; ly_do_tra: string | null
   so_dang: number | null; case_id: string | null; case_tt: string | null; case_ket_qua: string | null
+  // 02/12 (mig 202612021446): case của lượt này đã đóng vì CHƯA XẾP ĐƯỢC (reset thứ Hai tự động, hoặc người bấm "Huỷ — không xếp được")
+  // và em chưa có đề xuất / case mới ⇒ tag "Tuần trước chưa xếp được" + nút Đề xuất lại. Nhãn do DB trả.
+  chua_xep?: { nhan: string; ly_do: string | null; tu_dong: boolean } | null
   tao_at: string; tao_ten: string | null; gui_at: string | null; gui_ten: string | null; duyet_at: string | null; duyet_ten: string | null; dang_yeu: number | null
 }
 
