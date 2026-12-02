@@ -40,7 +40,7 @@ import { saveOnTapConfig, rebuildOnTapInDoc, btvnDaDong, type OnTapConfig } from
 // phải qua master rồi gán lại, không sửa trực tiếp instance để tránh lệch với các lớp khác đã gán.)
 // Đề thi KHÔNG sửa / nhân bản / xoá ở đây nữa (CEO 01/10): chỗ lưu + sửa đề là lá Kho đề thi (Học thuật, dưới Kho tài liệu — tách khỏi Nhập kho 09/10); Kho tài liệu chỉ để IN đề.
 const EDITABLE = new Set(['et', 'giao_trinh', 'giao_trinh_buoi', 'btvn', 'mt', 'chuyen_de'])
-const CHI_IN = new Set(['de_thi'])
+const CHI_IN = new Set(['de_thi', 'so_tay'])   // Sổ tay bài tập: soạn ở lá Làm tài liệu › Sổ tay bài tập (spec-builder §7b)
 
 type DaiRow = TaiLieu & { nguon: 'dai'; lop_id?: string | null; ngay?: string | null; nguon_id?: string | null; nguon_buoi?: string | null }
 type Row = DaiRow | (HinhKhoRow & { nguon: 'hinh' })
@@ -52,7 +52,7 @@ const PAGE = 20
 // ⭐ 21/08: Hình dùng CHUNG các khoá 'giao_trinh'/'giao_trinh_buoi'/'btvn' với Đại (HinhKhoRow.loai) —
 // để rơi vào ĐÚNG 1 tab lọc thay vì tự đẻ nhãn "Giáo trình Hình" riêng (Thùy: "vẫn thấy Hình riêng
 // không chung ở tab Tất cả"). KHÔNG còn 'hinh_giao_trinh*' — cột "Loại" tự nhiên đọc đúng nhãn Đại.
-const LOAI_TEN: Record<string, string> = { giao_trinh: 'Giáo trình', giao_trinh_buoi: 'Giáo trình buổi', btvn: 'BTVN', et: 'ET', de_thi: 'Đề thi', bo_tro: 'Tài liệu bổ trợ', mt: 'MT', mt_buoi: 'MT buổi', chuyen_de: 'Chuyên đề' }
+const LOAI_TEN: Record<string, string> = { giao_trinh: 'Giáo trình', giao_trinh_buoi: 'Giáo trình buổi', btvn: 'BTVN', et: 'ET', de_thi: 'Đề thi', bo_tro: 'Tài liệu bổ trợ', mt: 'MT', mt_buoi: 'MT buổi', chuyen_de: 'Chuyên đề', so_tay: 'Sổ tay bài tập' }
 const loaiTen = (l: string) => LOAI_TEN[l] ?? l
 // Chuyên đề nhánh Hình in bằng màn riêng (bài Hình–Luyện, không phải câu) — Thùy 21/10
 const loaiIn = (r: { loai: string; nhanh?: string | null }) => (r.loai === 'chuyen_de' && r.nhanh === 'hinh' ? 'chuyen_de_hinh' : r.loai)
@@ -511,7 +511,7 @@ export default function KhoTaiLieuScreen() {
         ? <ChuyenDeHinhPrintView id={print.id} onClose={() => { setPrint(null); reload() }} />
         : print.loai === 'et'
         ? <ETPrintView id={print.id} onClose={() => { setPrint(null); reload() }} />
-        : print.loai === 'de_thi'
+        : print.loai === 'de_thi' || print.loai === 'so_tay'
         ? <DeThiPrintView id={print.id} onClose={() => { setPrint(null); reload() }} />
         : print.loai === 'mt' || print.loai === 'mt_buoi'
         ? <MTPrintView id={print.id} onClose={() => { setPrint(null); reload() }} />
@@ -527,7 +527,7 @@ export default function KhoTaiLieuScreen() {
         ? <ChuyenDeHinhPrintView id={dlDoc.id} onClose={() => { setDlDoc(null); reload() }} />
         : dlDoc.loai === 'et'
         ? <ETPrintView id={dlDoc.id} headless onClose={() => { setDlDoc(null); reload() }} />
-        : dlDoc.loai === 'de_thi'
+        : dlDoc.loai === 'de_thi' || dlDoc.loai === 'so_tay'
         ? <DeThiPrintView id={dlDoc.id} headless onClose={() => { setDlDoc(null); reload() }} />
         : dlDoc.loai === 'mt' || dlDoc.loai === 'mt_buoi'
         ? <MTPrintView id={dlDoc.id} headless onClose={() => { setDlDoc(null); reload() }} />

@@ -430,6 +430,7 @@ export const LAMTAILIEU_CHILDREN: NavLeaf[] = [
   //   (Kho tài liệu vẫn mở tài liệu cũ đã lưu); thêm lại 2 dòng { id: 'lamtailieu:giao_trinh' | 'lamtailieu:et' } là hiện lại.
   { id: 'lamtailieu:et_bdm', ten: 'ET (bản đồ mới)' },
   { id: 'lamtailieu:chuyen_de', ten: 'Chuyên đề' },   // Thùy 21/10: builder y giáo trình bản đồ mới, KHÔNG gắn lớp (loai='chuyen_de')   // Thùy 20/10: bản MỚI song song ET cũ (bdm/ETBdmEditor) — ET cũ giữ nguyên
+  { id: 'lamtailieu:so_tay', ten: 'Sổ tay bài tập' },   // Thùy 02/12: tuyển bài hay + lời giải, đẩy từ Kho đề thi / kho bài tập (loai='so_tay', spec-builder §7b)
   { id: 'lamtailieu:mt', ten: 'MT' },
   { id: 'lamtailieu:bo_tro', ten: 'Tài liệu bổ trợ' },
 ]

@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-623 bảng · 42 view · 0 enum · 522 trigger · 2118 function
+623 bảng · 42 view · 0 enum · 522 trigger · 2122 function
 
 ## _app_secrets
 
@@ -5096,7 +5096,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→thanh_tuu.mon |  |
+| mon | text |  |  | PK FK→huy_hieu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -7346,7 +7346,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | id | uuid |  | gen_random_uuid() | PK |  |
-| loai | text |  | 'giao_trinh'::text |  | `giao_trinh` · `giao_trinh_buoi` · `et` · `mt` · `mt_buoi` · `btvn` · `bo_tro` · `chuyen_de` · `de_thi` · `de_test_dau_vao` |
+| loai | text |  | 'giao_trinh'::text |  | `giao_trinh` · `giao_trinh_buoi` · `et` · `mt` · `mt_buoi` · `btvn` · `bo_tro` · `chuyen_de` · `de_thi` · `de_test_dau_vao` · `so_tay` |
 | ten | text |  |  |  |  |
 | khoi | text |  |  |  |  |
 | ma_chuyen_de | text | Y |  |  |  |
@@ -13755,6 +13755,10 @@ WITH luot AS (
 - `fn_sk_tong_quan(p_su_kien uuid)` → jsonb
 - `fn_sk_tra_xu_van(p_luot uuid, p_van bigint, p_ket_qua jsonb)` → jsonb
 - `fn_sk_xu_luot(p_luot uuid)` → jsonb
+- `fn_so_tay_cua_cau(p_ma text[])` → TABLE(ma_cau text, so_tay_id uuid, ten text)
+- `fn_so_tay_ds(p_mon text DEFAULT NULL::text, p_khoi text DEFAULT NULL::text, p_ma text DEFAULT NULL::text)` → jsonb
+- `fn_so_tay_tao(p_ten text, p_mon text, p_khoi text)` → uuid
+- `fn_so_tay_them(p_so_tay uuid, p_ma text[], p_phan uuid DEFAULT NULL::uuid, p_muc_moi text DEFAULT NULL::text, p_tu_de uuid DEFAULT NULL::uuid)` → jsonb
 - `fn_soan_cum_log()` → trigger
 - `fn_soan_touch()` → trigger
 - `fn_sua_key_va_cham_lai(p_bai_test_cau_id uuid, p_key jsonb, p_ly_do text)` → jsonb

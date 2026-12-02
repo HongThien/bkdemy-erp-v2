@@ -30,6 +30,9 @@ import DeThiPrintView from './DeThiPrintView'
 import { GiaoDeModal, DaGanPanel, LuotThiPanel } from './DuyetDeThi'
 import { useNhanXet, NutCanSua, NhanXetCu } from '../duyetloigiai/CanSua'
 import { monTuKho, type MonNX, type TrangThaiNX } from '../../lib/kho/nhanXet'
+import { NutSoTay } from '../../components/SoTayDay'
+import { soTayCuaCau } from '../../lib/sotayBaiTap'
+import { nguonCau } from '../../lib/tailieuBdm'
 
 const MONS = MON_DE_THI
 // 3 tab đầu = ĐỀ THI (suy động ở DB); tab "Đề cương" = tài liệu ôn tập, tách riêng khỏi đề thi (CEO 10/10, mig 202610102204)
@@ -314,6 +317,10 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
   const [saved, setSaved] = useState(false)                    // "✓ Đã lưu" như builder giáo trình
   const [xemPhan, setXemPhan] = useState<string | null>(null)  // 👁 Xem nhanh bản in 1 phần
   const pdfRef = useRef<HTMLInputElement>(null)
+  // SỔ TAY BÀI TẬP (Thùy 02/12, spec-builder §7b) dùng lại chính màn này: cùng khuôn Phần → Câu, bỏ duyệt / giao / điểm, lời giải mở sẵn + nguồn bài.
+  const soTayRef = useRef(false)
+  const [nguon, setNguon] = useState<Record<string, string>>({})        // sổ tay: nguồn từng bài (fn_tl_nguon_cau)
+  const [daSoTay, setDaSoTay] = useState<Record<string, string[]>>({})  // đề thi: câu đã nằm trong sổ tay nào (một lượt cho cả đề)
   useEffect(() => { if (!saved) return; const t = setTimeout(() => setSaved(false), 2000); return () => clearTimeout(t) }, [saved])
   // Lưu thường ⇒ chỉ bật badge "✓ Đã lưu"; thông báo khác (duyệt, gửi nhận xét, lỗi) mới hiện chữ.
   const flash = (ok: boolean, t: string) => { if (ok && t === 'Đã lưu') { setSaved(true); return } setMsg({ ok, t }); if (ok) setSaved(true); setTimeout(() => setMsg(null), ok ? 2500 : 7000) }
@@ -328,10 +335,13 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
     const [n, td, th, dm] = await Promise.all([taiNoiDung(deMon, cs), taiTenDang(deMon, cs), deThiThieu(id), dangMoiCuaDe(id)])
     setPhans(ps); setCaus(cs); setNd(n.nd); setNl((s) => ({ ...s, ...n.nl })); setTenDang((s) => ({ ...s, ...td })); setThieu(th)
     setMoi(Object.fromEntries(dm.map((x) => [x.ma_cau, x])))
+    if (soTayRef.current) nguonCau(id).then(setNguon).catch(() => {})
+    else soTayCuaCau(cs.map((c) => c.ma_cau)).then(setDaSoTay).catch(() => {})
   }
   useEffect(() => {
     (async () => {
       const de = await getDeThi(id)
+      soTayRef.current = de.loai === 'so_tay'
       setD(de); setTen(de.ten); setMeta(deThiMeta(de))
       await taiCau(de.mon)
     })().catch((e) => flash(false, e.message ?? String(e)))
@@ -396,7 +406,7 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
     catch (e: any) { flash(false, e.message ?? String(e)) }
   }
   function boCau(c: DeThiCau) {
-    if (!confirm(`Bỏ câu ${c.ma_cau} khỏi đề? (Câu VẪN CÒN trong kho, chỉ gỡ khỏi đề này.)`)) return
+    if (!confirm(`Bỏ câu ${c.ma_cau} khỏi ${soTayRef.current ? 'sổ tay' : 'đề'}? (Câu VẪN CÒN trong kho, chỉ gỡ khỏi ${soTayRef.current ? 'sổ tay' : 'đề'} này.)`)) return
     datThuTu(c.phan_id, cauCuaPhan(c.phan_id).map((x) => x.ma_cau).filter((m) => m !== c.ma_cau))
   }
   function doiCho(c: DeThiCau, huong: -1 | 1) {
@@ -412,7 +422,7 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
   }
   async function themPhan() {
     if (!d) return
-    const tieuDe = prompt('Tên phần:', `Phần ${phans.length + 1}`)?.trim(); if (!tieuDe) return
+    const tieuDe = prompt(soTayRef.current ? 'Tên mục:' : 'Tên phần:', soTayRef.current ? `Mục ${phans.length + 1}` : `Phần ${phans.length + 1}`)?.trim(); if (!tieuDe) return
     try { await addPhanDeThi(id, tieuDe); await taiCau(d.mon) } catch (e: any) { flash(false, e.message ?? String(e)) }
   }
   async function xoaPhan(p: TaiLieuPhan) {
@@ -441,7 +451,7 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
     try { await updatePhan(p.id, { tieu_de: t }); setPhans((ps) => ps.map((x) => (x.id === p.id ? { ...x, tieu_de: t } : x))); flash(true, 'Đã lưu') }
     catch (e: any) { flash(false, e.message ?? String(e)) }
   }
-  function dong() { useStore.getState().enqueueLinkGen(id, 'de_thi'); onClose() }
+  function dong() { useStore.getState().enqueueLinkGen(id, soTayRef.current ? 'so_tay' : 'de_thi'); onClose() }
 
   if (!d || !meta) return <div className="p-8 text-sm text-slate-400">{msg && !msg.ok ? <span className="text-rose-600">Lỗi: {msg.t}</span> : 'Đang tải đề…'}</div>
   const soChan = thieu?.so_chan ?? 0
@@ -451,26 +461,29 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
   const soDong = soDongDeThi(d)
   const ch = d.cau_hinh as { colByCau?: Record<string, number>; hinhCheDoByCau?: Record<string, CheDoHinh>; anhMmByCau?: Record<string, number>; anhPctByCau?: Record<string, number>; mau?: string }
   const jump = (elId: string) => document.getElementById(elId)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  const laSoTay = d.loai === 'so_tay'
+  const coLoiGiai = (c: DeThiCau) => !!(nd[c.ma_cau]?.loi_giai || nd[c.ma_cau]?.anh_dap_an || (c.menh_de ?? []).some((m) => m.loi_giai))
+  const soChuaGiai = laSoTay ? (caus ?? []).filter((c) => !c.xoa && !coLoiGiai(c)).length : 0
 
   return (
     <AnhMmEditCtx.Provider value={{ mm: ch.anhMmByCau ?? {}, pct: ch.anhPctByCau ?? {}, set: onAnhMm, baChe: true, phai: anhPhaiCua(ch, null), setPhai: (m, v) => { void luuCh({ anhPhaiByCau: { [m]: v } }) } }}>
     <div className="flex h-full flex-col bg-[#fafafb]">
       {/* Khung như builder giáo trình: thanh trên (tên · tự lưu · Xem/Xuất PDF · màu) · dải tình trạng · cây trái · thẻ phần */}
       <div className="flex flex-wrap items-center gap-2.5 border-b border-slate-200 bg-white px-5 py-2.5">
-        <button onClick={dong} className="text-[13px] font-medium text-slate-400 hover:text-indigo-600">← {tuKho ? 'Kho đề thi' : 'Quay lại'}</button>
-        <input value={ten} onChange={(e) => setTen(e.target.value)} onBlur={luuTen} className={`${inp} h-9 min-w-[260px] max-w-[520px] flex-1 font-semibold`} placeholder="Tên đề" />
+        <button onClick={dong} className="text-[13px] font-medium text-slate-400 hover:text-indigo-600">← {laSoTay ? 'Sổ tay bài tập' : tuKho ? 'Kho đề thi' : 'Quay lại'}</button>
+        <input value={ten} onChange={(e) => setTen(e.target.value)} onBlur={luuTen} className={`${inp} h-9 min-w-[260px] max-w-[520px] flex-1 font-semibold`} placeholder={laSoTay ? 'Tên sổ tay' : 'Tên đề'} />
         <span className="rounded bg-violet-50 px-2 py-0.5 text-[11px] font-semibold text-violet-700">{d.mon} · Khối {d.khoi}</span>
         {d.duyet_at && <span className="rounded bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-700">✓ Đã duyệt {ngayVN(d.duyet_at)}</span>}
         <span className={`rounded-md px-2 py-0.5 text-[11px] font-medium transition ${saved ? 'bg-emerald-50 text-emerald-700' : 'bg-slate-100 text-slate-400'}`}>{saved ? '✓ Đã lưu' : '↻ Tự động lưu'}</span>
         <div className="ml-auto flex flex-wrap items-center gap-2">
-          <button onClick={() => setGiao(true)} disabled={!caus?.length} className="whitespace-nowrap rounded-md border border-emerald-300 bg-emerald-50 px-3 py-1.5 text-sm font-medium text-emerald-700 hover:bg-emerald-100 disabled:opacity-40">📱 Giao</button>
+          {!laSoTay && <><button onClick={() => setGiao(true)} disabled={!caus?.length} className="whitespace-nowrap rounded-md border border-emerald-300 bg-emerald-50 px-3 py-1.5 text-sm font-medium text-emerald-700 hover:bg-emerald-100 disabled:opacity-40">📱 Giao</button>
           <NutCanSua doiTuong="de_thi" mon={monDe} ma={id} man={`Kho đề thi › ${ten}`} khau="khac"
             onXong={(t) => { nxDe.vaNX(t); flash(true, 'Đã gửi nhận xét cho cả đề — chờ Claude sửa') }} />
           <button onClick={duyet} disabled={busy || !thieu || soChan > 0 || !caus?.length}
             title={soChan ? 'Còn câu thiếu đáp án / phương án — bổ sung rồi mới duyệt được' : 'Xác nhận nội dung + đáp án cả đề. Không cần phân đủ dạng — câu chưa có dạng phân sau.'}
             className="whitespace-nowrap rounded-md bg-emerald-600 px-4 py-1.5 text-sm font-semibold text-white shadow-sm hover:bg-emerald-500 disabled:opacity-40">
             {busy ? 'Đang duyệt…' : d.duyet_at ? '✅ Duyệt lại' : '✅ Duyệt đề'}
-          </button>
+          </button></>}
           <button onClick={() => setPrinting(true)} disabled={!caus?.length} className="whitespace-nowrap rounded-md bg-indigo-600 px-4 py-1.5 text-sm font-medium text-white shadow-sm hover:bg-indigo-500 disabled:opacity-40">🖨 Xem / Xuất PDF</button>
           <label className="flex items-center gap-1.5 text-[12px] text-slate-500">Màu
             <span className="flex gap-1">{MAU_PRESET.map(([c, n]) => (
@@ -480,13 +493,15 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
         </div>
       </div>
       <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 bg-slate-50 px-5 py-1.5">
-        {thieu && (soChan > 0
+        {laSoTay && caus && <span className="rounded bg-amber-50 px-2 py-0.5 text-[12px] font-medium text-amber-800">📓 {caus.length} câu</span>}
+        {laSoTay && soChuaGiai > 0 && <span className="rounded bg-rose-50 px-2 py-0.5 text-[12px] font-medium text-rose-700" title="Sổ tay chủ yếu là bài + cách giải — bổ sung lời giải ở nút ✎ Sửa nội dung">{soChuaGiai} câu chưa có lời giải</span>}
+        {!laSoTay && thieu && (soChan > 0
           ? <span className="rounded bg-rose-50 px-2 py-0.5 text-[12px] font-medium text-rose-700">{soChan}/{thieu.tong} câu thiếu đáp án</span>
           : <span className="rounded bg-emerald-50 px-2 py-0.5 text-[12px] font-medium text-emerald-700">Đủ đáp án · {thieu.tong} câu</span>)}
-        {soChuaDang > 0 && <span className="rounded bg-amber-50 px-2 py-0.5 text-[12px] text-amber-800" title="Đề vẫn dùng được; câu chưa có dạng chưa tính mastery cho tới khi gán dạng">{soChuaDang} câu chưa đủ dạng</span>}
+        {!laSoTay && soChuaDang > 0 && <span className="rounded bg-amber-50 px-2 py-0.5 text-[12px] text-amber-800" title="Đề vẫn dùng được; câu chưa có dạng chưa tính mastery cho tới khi gán dạng">{soChuaDang} câu chưa đủ dạng</span>}
         {soGhiChu > 0 && <span className="rounded bg-sky-50 px-2 py-0.5 text-[12px] text-sky-800">{soGhiChu} ghi chú lúc nhập</span>}
         {msg && <span className={`text-[12px] ${msg.ok ? 'text-emerald-600' : 'text-rose-600'}`}>{msg.ok ? '✓ ' : '⚠ '}{msg.t}</span>}
-        <div className="ml-auto flex items-center gap-2">
+        <div className={`ml-auto flex items-center gap-2 ${laSoTay ? 'hidden' : ''}`}>
           <label className="flex items-center gap-1.5 text-[12px] text-slate-600"><input type="checkbox" checked={chiCanXem} onChange={(e) => setChiCanXem(e.target.checked)} /> Chỉ câu cần xem</label>
           <input ref={pdfRef} type="file" accept="application/pdf" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) dinhKemGoc(f); e.target.value = '' }} />
           {meta.pdfGocUrl
@@ -497,12 +512,12 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
 
       <div className="flex min-h-0 flex-1">
         <aside className="w-[270px] shrink-0 overflow-auto border-r border-slate-200 bg-white p-3">
-          <CayDe ten={ten} phans={phans} cauCuaPhan={cauCuaPhan} nhanGoc={nhanGoc} nhomCua={nhomCua} loiCua={loiCua} ghiChu={ghiChu} onJump={jump} />
+          <CayDe soTay={laSoTay} ten={ten} phans={phans} cauCuaPhan={cauCuaPhan} nhanGoc={nhanGoc} nhomCua={nhomCua} loiCua={loiCua} ghiChu={ghiChu} onJump={jump} />
         </aside>
         <div className="min-h-0 min-w-0 flex-1 overflow-auto p-5">
           {nxDe.cua(monDe, id) && <div className="mb-3"><NhanXetCu hienChoSua t={nxDe.cua(monDe, id)} /></div>}
           <div className="mx-auto max-w-[980px] space-y-5">
-            <details className="rounded-xl border border-slate-200 bg-white px-4 py-2.5">
+            <details className={`rounded-xl border border-slate-200 bg-white px-4 py-2.5 ${laSoTay ? 'hidden' : ''}`}>
               <summary className="cursor-pointer text-[12.5px] font-medium text-slate-600">Thông tin đề: {[meta.nguon, meta.nam, meta.thoiGianPhut ? `${meta.thoiGianPhut} phút` : null, `thang ${meta.thangDiem}`].filter(Boolean).join(' · ')}</summary>
               <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
                 <O label="Nguồn (trường/sở)"><input defaultValue={meta.nguon} onBlur={(e) => luuMeta({ nguon: e.target.value })} className={inp} /></O>
@@ -541,7 +556,7 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
                   </div>
                   <div className="space-y-3 p-3">
                   {themVao === p.id && <ThemCauCoSan mon={d.mon} onPick={(ma, kho) => themCau(p.id, ma, kho)} />}
-                  {cs.length === 0 && <div className="text-[12px] italic text-slate-400">Phần chưa có câu — bấm “+ Thêm câu có sẵn trong kho”.</div>}
+                  {cs.length === 0 && <div className="text-[12px] italic text-slate-400">{laSoTay ? 'Mục chưa có bài — bấm 📓 trên thẻ câu ở Kho đề thi / kho bài tập, hoặc “+ Thêm câu có sẵn trong kho”.' : 'Phần chưa có câu — bấm “+ Thêm câu có sẵn trong kho”.'}</div>}
                   <div className="space-y-3">
                     {hien.map((c, k) => {
                       const i = cs.indexOf(c)
@@ -554,14 +569,14 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
                           {dauBai && (
                             <div className="-ml-3 mb-2 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-2.5">
                               <div className="flex flex-wrap items-baseline gap-2">
-                                <span className="text-[14px] font-bold text-indigo-800">{gr!.nhan}</span>
+                                <span className="text-[14px] font-bold text-indigo-800">{laSoTay ? 'Bài nhiều ý' : gr!.nhan}</span>
                                 <span className="text-[11px] text-indigo-500">{gr!.n} ý — mỗi ý là một câu riêng trong kho</span>
                               </div>
                               {gr!.dan && <div className="mt-1 text-[14px] leading-relaxed text-slate-800"><ChuMon mon={d.mon}>{gr!.dan}</ChuMon></div>}
                             </div>
                           )}
                           {moiNl && <NguLieuBlock nl={nl[maNl!]} />}
-                          <CauThe nx={nxCau.cua(monTuKho(c.kho), c.ma_cau)} onCanSua={(t) => { nxCau.vaNX(t); flash(true, `Đã gửi nhận xét ${c.ma_cau} — chờ Claude sửa`) }} c={c} mon={d.mon} so={i + 1} nd={nd[c.ma_cau]} tenDang={tenDang} moi={moi[c.ma_cau]} onChonMoi={() => setPickMoi(c)} loi={loiCua.get(c.ma_cau) ?? []} ghiChu={ghiChu[c.ma_cau] ?? []} nhan={nhanGoc[c.ma_cau]} nhom={gr ? { y: gr.y, dan: gr.dan } : undefined}
+                          <CauThe soTay={laSoTay} nguon={nguon[c.ma_cau]} daSoTay={daSoTay[c.ma_cau]} deId={id} khoi={d.khoi} nx={nxCau.cua(monTuKho(c.kho), c.ma_cau)} onCanSua={(t) => { nxCau.vaNX(t); flash(true, `Đã gửi nhận xét ${c.ma_cau} — chờ Claude sửa`) }} c={c} mon={d.mon} so={i + 1} nd={nd[c.ma_cau]} tenDang={tenDang} moi={moi[c.ma_cau]} onChonMoi={() => setPickMoi(c)} loi={loiCua.get(c.ma_cau) ?? []} ghiChu={ghiChu[c.ma_cau] ?? []} nhan={nhanGoc[c.ma_cau]} nhom={gr ? { y: gr.y, dan: gr.dan } : undefined}
                             dau={i === 0} cuoi={i === cs.length - 1}
                             soDong={soDong[c.ma_cau] ?? dongMacDinhDeThi(c.loai_cau)} onSoDong={(n) => datSoDong({ [c.ma_cau]: n })}
                             cot={ch.colByCau?.[c.ma_cau] ?? 1} onCot={(n) => luuCh({ colByCau: { [c.ma_cau]: n } })}
@@ -576,9 +591,9 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
                 </div>
               )
             })}
-            {caus && <button onClick={themPhan} className="w-full rounded-xl border-2 border-dashed border-slate-300 bg-white py-2.5 text-[13px] font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700">+ Thêm phần</button>}
-            <DaGanPanel deId={id} lamMoi={lamMoiLuot} />
-            <LuotThiPanel deId={id} lamMoi={lamMoiLuot} />
+            {caus && <button onClick={themPhan} className="w-full rounded-xl border-2 border-dashed border-slate-300 bg-white py-2.5 text-[13px] font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700">{laSoTay ? '+ Thêm mục' : '+ Thêm phần'}</button>}
+            {!laSoTay && <DaGanPanel deId={id} lamMoi={lamMoiLuot} />}
+            {!laSoTay && <LuotThiPanel deId={id} lamMoi={lamMoiLuot} />}
           </div>
         </div>
         {xemGoc && meta.pdfGocUrl && (
@@ -603,14 +618,14 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
 }
 
 // Cây trái (như builder giáo trình): Phần → Câu, chấm màu = tình trạng (đỏ: chặn duyệt · vàng: cần xem · xanh: ổn). Bấm = nhảy tới.
-function CayDe({ ten, phans, cauCuaPhan, nhanGoc, nhomCua, loiCua, ghiChu, onJump }: {
-  ten: string; phans: TaiLieuPhan[]; cauCuaPhan: (pid: string) => DeThiCau[]; nhanGoc: Record<string, string>
+function CayDe({ soTay, ten, phans, cauCuaPhan, nhanGoc, nhomCua, loiCua, ghiChu, onJump }: {
+  soTay?: boolean; ten: string; phans: TaiLieuPhan[]; cauCuaPhan: (pid: string) => DeThiCau[]; nhanGoc: Record<string, string>
   nhomCua: Map<string, { nhan: string; y: string }>; loiCua: Map<string, LoiDeThi[]>; ghiChu: Record<string, string[]>; onJump: (elId: string) => void
 }) {
   const item = 'flex w-full items-center gap-1.5 rounded px-2 py-1 text-left text-[13px] hover:bg-slate-100'
   return (
     <div>
-      <div className="mb-2 truncate px-1 text-[13px] font-bold text-slate-700">📄 {ten || 'Đề thi'}</div>
+      <div className="mb-2 truncate px-1 text-[13px] font-bold text-slate-700">{soTay ? '📓' : '📄'} {ten || (soTay ? 'Sổ tay' : 'Đề thi')}</div>
       {phans.length === 0 && <div className="px-2 py-3 text-[12px] italic text-slate-400">Chưa có phần.</div>}
       {phans.map((p) => {
         const cs = cauCuaPhan(p.id)
@@ -623,9 +638,9 @@ function CayDe({ ten, phans, cauCuaPhan, nhanGoc, nhomCua, loiCua, ghiChu, onJum
               {cs.map((c, i) => {
                 const loi = loiCua.get(c.ma_cau) ?? []
                 const chan = loi.some((x) => !CHI_CANH_BAO.has(x))
-                const canh = loi.length > 0 || (ghiChu[c.ma_cau]?.length ?? 0) > 0
+                const canh = (!soTay && loi.length > 0) || (ghiChu[c.ma_cau]?.length ?? 0) > 0
                 const gr = nhomCua.get(c.ma_cau)
-                const nhan = gr ? `${gr.nhan} ${gr.y})` : (nhanGoc[c.ma_cau] ?? `Câu ${i + 1}`)
+                const nhan = gr ? (soTay ? `Câu ${i + 1} · ý ${gr.y})` : `${gr.nhan} ${gr.y})`) : (nhanGoc[c.ma_cau] ?? `Câu ${i + 1}`)
                 return (
                   <button key={c.ma_cau} onClick={() => onJump(`c-${c.ma_cau}`)} className={`${item} text-[12px] text-slate-600`} title={c.ma_cau}>
                     <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${c.xoa ? 'bg-slate-300' : chan ? 'bg-rose-500' : canh ? 'bg-amber-400' : 'bg-emerald-500'}`} />
@@ -742,8 +757,9 @@ function DongCaPhan({ onDat, toi }: { onDat: (n: number) => void; toi?: boolean 
     <ODong value="" onDat={onDat} title="Gõ số rồi Enter: đặt số dòng kẻ cho MỌI câu tự luận / trả lời ngắn của phần này (bản in)" /></label>
 }
 
-function CauThe({ c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nhom, dau, cuoi, soDong, onSoDong, cot, onCot, cheDo, onCheDo, onChonDang, onSua, onBo, onDoiCho, nx, onCanSua }: {
+function CauThe({ soTay, nguon, daSoTay, deId, khoi, c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nhom, dau, cuoi, soDong, onSoDong, cot, onCot, cheDo, onCheDo, onChonDang, onSua, onBo, onDoiCho, nx, onCanSua }: {
   nx?: TrangThaiNX; onCanSua: (t: TrangThaiNX) => void
+  soTay?: boolean; nguon?: string; daSoTay?: string[]; deId: string; khoi: string
   c: DeThiCau; mon: string; so: number; nd?: NoiDungCau; tenDang: Record<string, string>; moi?: DangMoi; onChonMoi: () => void; loi: LoiDeThi[]; ghiChu: string[]; nhan?: string; nhom?: { y: string; dan: string }; dau: boolean; cuoi: boolean
   soDong: number; onSoDong: (n: number) => void
   cot: number; onCot: (n: number) => void; cheDo: CheDoHinh; onCheDo: (v: CheDoHinh) => void
@@ -753,8 +769,10 @@ function CauThe({ c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nh
 }) {
   const [soan, setSoan] = useState(false)
   const chan = loi.filter((x) => !CHI_CANH_BAO.has(x))
-  const vien = c.xoa ? 'border-slate-300 opacity-60' : chan.length ? 'border-rose-200' : (loi.length || ghiChu.length) ? 'border-amber-200' : 'border-slate-200'
+  const vien = c.xoa ? 'border-slate-300 opacity-60' : chan.length ? 'border-rose-200' : ((!soTay && loi.length) || ghiChu.length) ? 'border-amber-200' : 'border-slate-200'
   const laDS = c.loai_cau === 'dung_sai'
+  const loiHien = soTay ? chan : loi    // sổ tay không lên app, không đo ⇒ chỉ nêu lỗi thật (câu vào kho rác, thiếu đáp án), bỏ cảnh báo dạng / "chỉ in"
+  const thieuGiai = !!soTay && !c.xoa && !(nd?.loi_giai || nd?.anh_dap_an || (c.menh_de ?? []).some((m) => m.loi_giai))
   const banDoMoi = moi?.he === 'moi'   // kho đã có bản đồ mới ⇒ dạng bài (câu thường) / chủ đề (Đ/S); không thì dạng cũ
   return (
     <div className={`rounded-xl border bg-white p-4 ${vien}`}>
@@ -762,18 +780,20 @@ function CauThe({ c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nh
         {nhom
           ? <span className="text-[13px] font-bold text-indigo-700" title={`Ý ${nhom.y} của ${nhan ?? ''}`}>{nhom.y})</span>
           : <span className="text-[13px] font-bold text-slate-700">{nhan ?? `Câu ${so}`}</span>}
-        {(nhom || nhan) && <span className="text-[11px] text-slate-400">câu {so} của đề</span>}
+        {(nhom || nhan) && <span className="text-[11px] text-slate-400">câu {so} của {soTay ? 'mục' : 'đề'}</span>}
         <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-600">{LOAI_TEN[c.loai_cau ?? ''] ?? c.loai_cau}</span>
         <span className="font-mono text-[10px] text-slate-400">{c.ma_cau}</span>
-        <span className="text-[11px] text-slate-400">{c.diem} đ</span>
+        {!c.xoa && <NutSoTay maCau={c.ma_cau} da={daSoTay} opts={{ tuDe: deId, khoi }} />}
+        {!soTay && <span className="text-[11px] text-slate-400">{c.diem} đ</span>}
         {c.da_duyet && <span className="text-[11px] text-emerald-600">✓ kho chuẩn</span>}
-        {loi.map((x) => <span key={x} className={`rounded px-1.5 py-0.5 text-[11px] ${CHI_CANH_BAO.has(x) ? 'bg-amber-50 text-amber-800' : 'bg-rose-50 text-rose-700'}`}>{LOI_TEN[x]}</span>)}
+        {thieuGiai && <span className="rounded bg-rose-50 px-1.5 py-0.5 text-[11px] text-rose-700">chưa có lời giải</span>}
+        {loiHien.map((x) => <span key={x} className={`rounded px-1.5 py-0.5 text-[11px] ${CHI_CANH_BAO.has(x) ? 'bg-amber-50 text-amber-800' : 'bg-rose-50 text-rose-700'}`}>{LOI_TEN[x]}</span>)}
         <span className="ml-auto flex items-center gap-1">
           <button disabled={dau} onClick={() => onDoiCho(-1)} title="Đưa lên" className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-500 hover:border-indigo-300 disabled:opacity-30">↑</button>
           <button disabled={cuoi} onClick={() => onDoiCho(1)} title="Đưa xuống" className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-500 hover:border-indigo-300 disabled:opacity-30">↓</button>
           {!c.xoa && <NutCanSua nho doiTuong="cau" mon={monTuKho(c.kho)} ma={c.ma_cau} man={`Kho đề thi · ${nhan ?? `câu ${so}`}`} onXong={onCanSua} />}
           {!c.xoa && <button onClick={() => setSoan((v) => !v)} className={`rounded border px-2 py-0.5 text-[12px] font-medium ${soan ? 'border-indigo-400 bg-indigo-50 text-indigo-700' : 'border-slate-200 text-slate-600 hover:border-indigo-300'}`}>{soan ? 'Đóng sửa' : '✎ Sửa nội dung'}</button>}
-          <button onClick={onBo} title="Bỏ khỏi đề (câu vẫn còn trong kho)" className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600">✕</button>
+          <button onClick={onBo} title={soTay ? 'Bỏ khỏi sổ tay (câu vẫn còn trong kho)' : 'Bỏ khỏi đề (câu vẫn còn trong kho)'} className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600">✕</button>
         </span>
       </div>
 
@@ -788,6 +808,7 @@ function CauThe({ c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nh
           {nd?.anh_de && <AnhMmCtl ma={c.ma_cau} url={nd.anh_de} />}
         </div>
       )}
+      {nguon && <div className="mb-2 text-[12px] italic text-slate-500">Nguồn: {nguon}</div>}
       {nx && <div className="mb-2"><NhanXetCu hienChoSua t={nx} /></div>}
       {ghiChu.length > 0 && (
         <ul className="mb-2 space-y-1">
@@ -867,10 +888,10 @@ function CauThe({ c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nh
           )}
 
           {c.loai_cau === 'tra_loi_ngan' && <DapSoTLN dapSo={c.dap_an ?? ''} onLuu={(v) => onSua({ dap_an: v || null })} />}
-          {c.loai_cau === 'tu_luan' && <p className="text-[12px] text-amber-700">Câu tự luận — giữ nguyên để in, học sinh không làm câu này trên app.</p>}
+          {c.loai_cau === 'tu_luan' && !soTay && <p className="text-[12px] text-amber-700">Câu tự luận — giữ nguyên để in, học sinh không làm câu này trên app.</p>}
 
           {(nd?.loi_giai || nd?.anh_dap_an) && (
-            <details className="mt-2 rounded-lg bg-slate-50 px-3 py-1.5 text-[13px] text-slate-700">
+            <details open={!!soTay} className="mt-2 rounded-lg bg-slate-50 px-3 py-1.5 text-[13px] text-slate-700">
               <summary className="cursor-pointer text-[12px] font-medium text-slate-500">Lời giải</summary>
               {nd?.loi_giai && <div className="mt-1"><ChuMon mon={mon}>{nd.loi_giai}</ChuMon></div>}
               {nd?.anh_dap_an && <img src={nd.anh_dap_an} alt="hình lời giải" className="mt-2 max-h-72 rounded border border-slate-200" />}

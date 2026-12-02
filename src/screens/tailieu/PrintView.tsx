@@ -1308,11 +1308,12 @@ export function itemsGomY(cs: CauHoi[], o: {
 export function itemsTheoDe(muc: MucDe[], o: {
   gv: boolean; dong: (c: CauHoi) => number; next: () => number; tienTo: string
   col: (c: CauHoi, laY: boolean) => number; cheDo: (c: CauHoi) => CheDoHinh | undefined
+  nguon?: (c: CauHoi) => string | undefined   // sổ tay bài tập: dòng "Bài N. (nguồn)" như chuyên đề
 }): CauFlowItem[] {
   const out: CauFlowItem[] = []
   for (const m of muc) {
     if (m.loai === 'cau') {
-      out.push({ key: m.c.ma_cau, cols: o.col(m.c, false), ...cauItemParts({ no: o.next(), c: m.c, gv: o.gv, lines: o.dong(m.c), cheDoHinh: o.cheDo(m.c), tienTo: o.tienTo }) })
+      out.push({ key: m.c.ma_cau, cols: o.col(m.c, false), ...cauItemParts({ no: o.next(), c: m.c, gv: o.gv, lines: o.dong(m.c), cheDoHinh: o.cheDo(m.c), tienTo: o.tienTo, nguon: o.nguon?.(m.c) }) })
       continue
     }
     const cd = o.cheDo(m.dau) ?? 'hien'
@@ -1321,7 +1322,11 @@ export function itemsTheoDe(muc: MucDe[], o: {
         : (m.dau.anh_de ? <AnhDe ma={m.dau.ma_cau} src={m.dau.anh_de} /> : null)
     out.push({
       key: `bai-${m.key}`, cols: 1, nhom: m.key, lines: 0, hasImg: !!anh,
-      content: <><div className="pv-math" style={{ breakAfter: 'avoid' }}><MathText prefix={`<span class="pv-cau-no">${o.tienTo} ${o.next()}.</span> `}>{m.dan}</MathText></div>{anh}</>,
+      content: (() => {
+        const no = o.next(); const ng = o.nguon?.(m.dau)
+        return <>{ng && <div className="pv-nguon" style={{ breakAfter: 'avoid' }}><span className="pv-cau-no">{o.tienTo} {no}.</span> <i style={{ color: '#5b6470' }}>({ng})</i></div>}
+          <div className="pv-math" style={{ breakAfter: 'avoid' }}><MathText prefix={ng ? '' : `<span class="pv-cau-no">${o.tienTo} ${no}.</span> `}>{m.dan}</MathText></div>{anh}</>
+      })(),
     })
     for (const y of m.y) out.push({ key: y.c.ma_cau, cols: o.col(y.c, true), nhom: m.key, ...cauItemParts({ no: 0, c: y.c, gv: o.gv, lines: o.dong(y.c), cheDoHinh: o.cheDo(y.c), nhan: `${y.nhan})` }) })
   }

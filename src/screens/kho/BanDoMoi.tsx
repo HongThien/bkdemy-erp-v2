@@ -40,6 +40,7 @@ import { useMonScope } from '../../hooks/useMonScope'
 import { demLopTheoDang } from '../../lib/kho/khoTrenLop'
 import { nhoBen } from '../../lib/nho'
 import { NutBaoSai } from '../../components/BaoSaiCau'
+import { NutSoTay } from '../../components/SoTayDay'
 import { useNhanLoc, doiNhan, ThanhNhan, NhanCuaBai, HopGanNhan, ThanhChonNhieu, OTickBai, QuanLyNhan } from './NhanLoc'
 import type { NhanLoc } from '../../lib/kho/nhanLoc'
 
@@ -1606,7 +1607,7 @@ function CauKho({ r, nhom, tick, nhan, onChuyen, onXoa, onDuyet, onSua }: { r: K
     <div className={`rounded-lg border bg-white p-3 shadow-sm max-md:p-2.5 ${r.la_goc ? 'border-slate-200' : 'ml-6 border-dashed border-slate-300 max-md:ml-3'}`}>
       <div className="mb-1.5 flex flex-wrap items-center gap-1.5">
         {tick}
-        <code className="text-[11px] text-slate-400">{r.ma_cau}</code>
+        <code className="text-[11px] text-slate-400">{r.ma_cau}</code><NutSoTay maCau={r.ma_cau} />
         {chip('bg-slate-100 text-slate-600', NHAN_LOAI[r.loai_cau] ?? r.loai_cau)}
         {!r.la_goc && chip('bg-slate-100 text-slate-500', 'bản sao')}
         {r.kho_chuan ? chip('bg-emerald-100 text-emerald-700', 'kho chuẩn') : r.da_duyet ? chip('bg-sky-100 text-sky-700', 'đã duyệt') : chip('bg-amber-100 text-amber-700', 'chưa duyệt')}
@@ -1689,7 +1690,7 @@ function BaiYKho({ ys, tick, nhan, onXoa, onDuyet, onSua, onThemY, onDoiThuTu }:
           {ys.map((y, i) => (
             <div key={y.ma_cau} className="rounded-lg border border-slate-200 bg-slate-50/50 px-3 py-2">
               <div className="mb-1 flex flex-wrap items-center gap-1.5">
-                <code className="text-[11px] text-slate-400">{y.ma_cau}</code>
+                <code className="text-[11px] text-slate-400">{y.ma_cau}</code><NutSoTay maCau={y.ma_cau} />
                 {y.kho_chuan ? chip('bg-emerald-100 text-emerald-700', 'kho chuẩn') : y.da_duyet ? chip('bg-sky-100 text-sky-700', 'đã duyệt') : chip('bg-amber-100 text-amber-700', 'chưa duyệt')}
                 <ThaoTacCau r={y} onXoa={(ca) => onXoa(y, ca)} onDuyet={(d) => onDuyet(y, d)} onSua={() => onSua(y)} />
                 {ys.length > 1 && (

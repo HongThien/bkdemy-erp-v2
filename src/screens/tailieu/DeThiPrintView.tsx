@@ -9,6 +9,7 @@ import { deThiMeta as getMeta, coDongKeDeThi, dongMacDinhDeThi, baiTheoDe } from
 import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
 import { CauFlow, itemsTheoDe, CHROME_CSS, buildPagedCss, uploadPagesAsLink, pageChrome, printWithFilename } from './PrintView'
 import { AnhMmCtx, AnhPhaiCtx } from './anhMmCtx'
+import { nguonCau } from '../../lib/tailieuBdm'
 
 const CAP_LABEL: Record<string, string> = { vao_10: 'Tuyển sinh vào 10', thpt_qg: 'THPT Quốc gia', hsg: 'Học sinh giỏi' }
 
@@ -24,7 +25,17 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
   const srcRef = useRef<HTMLDivElement>(null)
   const dstRef = useRef<HTMLDivElement>(null)
   const activeContainerRef = useRef<HTMLElement | null>(null)
-  useEffect(() => { getTaiLieuFull(id).then(setFull).catch((e) => setErr(e.message ?? String(e))) }, [id])
+  // SỔ TAY BÀI TẬP (spec-builder §7b): cùng bản in, mặc định CÓ lời giải (sổ tay = bài + cách giải), kèm nguồn từng bài; đợi nguồn rồi mới dựng trang (không dựng 2 lần).
+  const [nguon, setNguon] = useState<Record<string, string> | null>(null)
+  useEffect(() => {
+    getTaiLieuFull(id).then(async (f) => {
+      const st = f.taiLieu.loai === 'so_tay'
+      const ng = st ? await nguonCau(id).catch(() => ({})) : null
+      if (st) { setGv(true); setNguon(ng) }
+      setFull(f)
+    }).catch((e) => setErr(e.message ?? String(e)))
+  }, [id])
+  const laSoTay = full?.taiLieu.loai === 'so_tay'
 
   useEffect(() => {
     if (!full || !srcRef.current || !dstRef.current) return
@@ -84,7 +95,7 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
   const seg = (on: boolean) => `rounded-md px-3 py-1 text-[13px] font-medium transition ${on ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`
   // "🔗 Lấy link" — CHỈ dùng cho linkOnly (headless). "⬇ Tải PDF" cũ đã BỎ, giờ dùng NATIVE print
   // (window.print(), xem uploadPagesAsLink trong PrintView.tsx — quyết định kiến trúc 07-11).
-  const printFileName = () => `${full?.taiLieu.ten ?? ''}${gv ? ' - Bản GV' : ''}`
+  const printFileName = () => `${full?.taiLieu.ten ?? ''}${laSoTay ? (gv ? '' : ' - Chỉ đề') : gv ? ' - Bản GV' : ''}`
   async function layLink(): Promise<boolean> {
     if (!activeContainerRef.current || !full) return false
     setDl(true); setDlErr(null)
@@ -111,7 +122,7 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
   if (headless) return createPortal(
     <>
       <div style={{ position: 'fixed', top: 0, left: 0, zIndex: 88, width: '210mm', background: '#fff' }}><div ref={dstRef} className="pv-pages" /></div>
-      <div ref={srcRef} className="pv-src" aria-hidden>{full && <DeThiDoc full={full} gv={gv} />}</div>
+      <div ref={srcRef} className="pv-src" aria-hidden>{full && <DeThiDoc full={full} gv={gv} nguon={nguon} />}</div>
       <div className="no-print fixed inset-0 z-[95] flex items-center justify-center bg-white">
         <div className="rounded-xl border border-slate-200 bg-white px-6 py-4 text-sm font-medium text-slate-700 shadow-xl">
           {dlErr ? <span className="text-rose-600">{dlErr}</span> : linkOnly ? <>⏳ Đang lấy link…</> : <>⏳ Đang chuẩn bị in{pages ? ` (${pages} trang)` : ''}…</>}
@@ -125,11 +136,11 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
   return createPortal(
     <div className="pv-overlay fixed inset-0 z-[80] flex flex-col bg-slate-300/90">
       <div className="no-print flex items-center gap-3 border-b border-slate-300 bg-white px-5 py-2.5 shadow-sm">
-        <span className="text-sm font-semibold text-slate-800">{onlyPhanId ? 'Xem thử phần' : 'Xem & in đề thi'}</span>
+        <span className="text-sm font-semibold text-slate-800">{onlyPhanId ? (laSoTay ? 'Xem thử mục' : 'Xem thử phần') : laSoTay ? 'Xem & in sổ tay' : 'Xem & in đề thi'}</span>
         {onlyPhanId && <span className="rounded-full bg-indigo-50 px-2.5 py-1 text-[12px] font-medium text-indigo-700">{full?.phans.find((p) => p.id === onlyPhanId)?.tieu_de ?? 'Phần'}</span>}
         <div className="flex gap-0.5 rounded-lg bg-slate-100 p-0.5">
-          <button onClick={() => setGv(false)} className={seg(!gv)}>Bản học sinh</button>
-          <button onClick={() => setGv(true)} className={seg(gv)}>Bản giáo viên</button>
+          <button onClick={() => setGv(false)} className={seg(!gv)}>{laSoTay ? 'Chỉ đề' : 'Bản học sinh'}</button>
+          <button onClick={() => setGv(true)} className={seg(gv)}>{laSoTay ? 'Đề + lời giải' : 'Bản giáo viên'}</button>
         </div>
         <span className="text-[12px] text-slate-400">{rendering ? 'đang dựng trang…' : `${pages} trang`}</span>
         {dlErr && <span className="text-[12px] text-rose-600">{dlErr}</span>}
@@ -143,7 +154,7 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
           : !full ? <p className="text-center text-slate-400">Đang tải…</p>
           : <div ref={dstRef} className="pv-pages" />}
       </div>
-      <div ref={srcRef} className="pv-src" aria-hidden>{full && <DeThiDoc full={full} gv={gv} onlyPhanId={onlyPhanId} />}</div>
+      <div ref={srcRef} className="pv-src" aria-hidden>{full && <DeThiDoc full={full} gv={gv} nguon={nguon} onlyPhanId={onlyPhanId} />}</div>
       <style>{CHROME_CSS}</style>
     </div>,
     document.body,
@@ -151,7 +162,7 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
 }
 
 // Cỡ ảnh IN theo câu (cau_hinh.anhMmByCau) — cùng context với giáo trình để <AnhDe> đọc được.
-function DeThiDoc(props: { full: TaiLieuFull; gv: boolean; onlyPhanId?: string }) {
+function DeThiDoc(props: { full: TaiLieuFull; gv: boolean; nguon?: Record<string, string> | null; onlyPhanId?: string }) {
   const tl = props.full.taiLieu
   return (
     <AnhMmCtx.Provider value={tl.cau_hinh?.anhMmByCau ?? {}}>
@@ -159,7 +170,8 @@ function DeThiDoc(props: { full: TaiLieuFull; gv: boolean; onlyPhanId?: string }
     </AnhMmCtx.Provider>
   )
 }
-function DeThiDocInner({ full, gv, onlyPhanId }: { full: TaiLieuFull; gv: boolean; onlyPhanId?: string }) {
+function DeThiDocInner({ full, gv, nguon, onlyPhanId }: { full: TaiLieuFull; gv: boolean; nguon?: Record<string, string> | null; onlyPhanId?: string }) {
+  const soTay = full.taiLieu.loai === 'so_tay'
   const ch = full.taiLieu.cau_hinh ?? {}
   // Như builder giáo trình (Thùy 19/10): mỗi câu chọn in 2 cột / chế độ hình riêng. Câu chưa đặt cột ⇒ theo kiểu của phần (cũ).
   const colByCau = ch.colByCau ?? {}
@@ -176,13 +188,13 @@ function DeThiDocInner({ full, gv, onlyPhanId }: { full: TaiLieuFull; gv: boolea
     <div className="pv-dethi" style={{ '--pv-accent': ch.mau || '#2D9CDB' } as CSSProperties}>
       <div className="pv-bt-head">
         <div className="pv-bt-titlewrap">
-          <div className="pv-bt-eyebrow">{[dt.nguon, dt.cap && (CAP_LABEL[dt.cap] ?? dt.cap), dt.nam].filter(Boolean).join(' · ')}{gv ? ' · Đáp án' : ''}</div>
+          <div className="pv-bt-eyebrow">{soTay ? `Sổ tay bài tập · ${full.taiLieu.mon} · Khối ${full.taiLieu.khoi}` : <>{[dt.nguon, dt.cap && (CAP_LABEL[dt.cap] ?? dt.cap), dt.nam].filter(Boolean).join(' · ')}{gv ? ' · Đáp án' : ''}</>}</div>
           <div className="pv-bt-title">{full.taiLieu.ten}</div>
-          {(dt.thoiGianPhut || dt.thangDiem) && (
+          {!soTay && (dt.thoiGianPhut || dt.thangDiem) && (
             <div className="pv-dethi-meta">{dt.thoiGianPhut ? `Thời gian làm bài: ${dt.thoiGianPhut} phút` : ''}{dt.thoiGianPhut && dt.thangDiem ? ' · ' : ''}{dt.thangDiem ? `Thang điểm: ${dt.thangDiem}` : ''}</div>
           )}
         </div>
-        {!gv && (
+        {!gv && !soTay && (
           <div className="pv-bt-row">
             <div className="pv-bt-info">
               <div className="pv-bt-field"><span className="pv-bt-lbl">Họ và tên:</span><span className="pv-bt-fill" /></div>
@@ -198,18 +210,18 @@ function DeThiDocInner({ full, gv, onlyPhanId }: { full: TaiLieuFull; gv: boolea
         // Đánh số cho MỌI phần (kể cả phần không hiện khi "Xem phần") để số câu khớp bản in cả đề.
         // Bài nhiều ý: đầu bài + từng ý, mỗi ý dòng kẻ/cột riêng (Thùy 25/10) — itemsTheoDe dùng chung với BTVN gán từ đề.
         const items = itemsTheoDe(baiTheoDe(full.taiLieu as any, p.caus), {
-          gv, dong, next, tienTo: deCuong ? 'Bài' : 'Câu',
+          gv, dong, next, tienTo: deCuong || soTay ? 'Bài' : 'Câu', nguon: soTay ? (c) => nguon?.[c.ma_cau] : undefined,
           col: (c, laY) => colByCau[c.ma_cau] ?? (laY ? 1 : kieuCols(p.kieu)), cheDo: (c) => cheDoByCau[c.ma_cau],
         })
         if (onlyPhanId && p.id !== onlyPhanId) return null
         return (
           <section key={p.id} className="pv-sec">
             <h2 className="pv-h-dang">{p.tieu_de}</h2>
-            {items.length === 0 ? <p className="pv-empty">Phần này chưa có câu.</p> : <CauFlow items={items} />}
+            {items.length === 0 ? <p className="pv-empty">{soTay ? 'Mục này chưa có bài.' : 'Phần này chưa có câu.'}</p> : <CauFlow items={items} />}
           </section>
         )
       })}
-      {phans.length === 0 && <p className="pv-empty">Đề thi chưa có phần nào.</p>}
+      {phans.length === 0 && <p className="pv-empty">{soTay ? 'Sổ tay chưa có mục nào.' : 'Đề thi chưa có phần nào.'}</p>}
     </div>
   )
 }

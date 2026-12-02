@@ -15,6 +15,7 @@ import TienDeBox from './TienDeBox'
 import { fileToCanvases, canvasToJpegBase64, cropCanvasBox } from '../../lib/pdfRender'
 import PdfCropper from '../../components/PdfCropper'
 import { moBaoSai } from '../../components/BaoSaiCau'
+import { NutSoTay } from '../../components/SoTayDay'
 import { ImgInsertBar, insertImageAtCursor } from '../../components/ImgInsertBar'
 import { myNhanSuId } from '../../lib/nhansu'
 
@@ -200,7 +201,7 @@ export default function DangHub({ d, config, chuan, allDang, onClose, onEditDang
                         <div className="mb-2 flex items-center justify-between">
                           <div className="flex items-center gap-2">
                             <span className="text-[13px] font-bold text-slate-400">#{i + 1}</span>
-                            <Code>{c.ma_cau}</Code>
+                            <Code>{c.ma_cau}</Code><NutSoTay maCau={c.ma_cau} />
                             <span className="rounded bg-slate-100 px-2 py-0.5 text-[12px] font-medium text-slate-600">{loaiLabel(c.loai_cau)}</span>
                             {laAnh && anhThem.cau[c.ma_cau] && <span className="rounded bg-sky-50 px-2 py-0.5 text-[12px] font-medium text-sky-700">{DANG_DE_ANH[anhThem.cau[c.ma_cau].dang_de] ?? anhThem.cau[c.ma_cau].dang_de}{anhThem.cau[c.ma_cau].unit_sgk ? ` · ${anhThem.cau[c.ma_cau].unit_sgk}` : ''}</span>}
                             <span className={`rounded px-2 py-0.5 text-[12px] font-medium ${c.nguon === 'clone' ? 'bg-violet-50 text-violet-600' : 'bg-emerald-50 text-emerald-600'}`}>{c.nguon === 'clone' ? 'clone' : 'gốc'}</span>

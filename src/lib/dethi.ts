@@ -30,6 +30,7 @@ const EMPTY_META: DeThiMeta = { nguon: '', cap: '', nam: null, thoiGianPhut: nul
 
 export type DeThi = {
   id: string; ten: string; khoi: string; mon: string
+  loai?: string            // 'de_thi' | 'so_tay' — Sổ tay bài tập dùng lại màn soạn / bản in của đề thi (spec-builder §7b)
   duyet_at?: string | null // dấu "Duyệt đề" (fn_de_thi_duyet) — NULL = chưa duyệt
   cau_hinh: { deThi?: DeThiMeta;[k: string]: unknown }
   created_at?: string; updated_at?: string

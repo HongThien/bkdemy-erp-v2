@@ -49,6 +49,7 @@
 | `et` | ET của buổi (soạn thẳng, không qua gốc) | lớp + ngày | Toán 786 · 168 · KHTN 52 · 10 |
 | `mt` → `mt_buoi` | đề MT mẫu → bản gán buổi | mẫu không lớp; bản gán lớp + ngày | 72 mẫu · 139 bản gán (bản đồ cũ) |
 | `chuyen_de` | tài liệu độc lập, đơn vị "Phần" | không lớp | 10 (Toán 7 · KHTN 3), chỉ bản đồ mới |
+| `so_tay` | **Sổ tay bài tập** — tuyển bài hay + cách giải, đơn vị "Mục" (§7b, Thùy 02/12) | không lớp | mới 02/12 |
 | `de_thi` | đề thi / đề cương (`cau_hinh.deThi.kieu = 'de_cuong'`) | không lớp | Toán 1.920 đề + 182 đề cương · Anh 74 |
 | `bo_tro` | "Tài liệu bổ trợ" (BT) theo **học sinh** | `hoc_sinh_id` | 21 (luồng cũ) |
 | `de_test_dau_vao` | sinh từ một MT (trigger chặn nguồn khác) | — | 39 → spec #8 |
@@ -235,6 +236,19 @@ Không in tên / mô tả / lý thuyết chuyên đề; builder không hiện ch
 - Ví dụ đang có: "Hình Giữa kì 1" K7 · K8 · K9 (chỉ bài hình 3–4 ý, chuẩn 2,5 điểm — Thùy 04/11), "Hình Cuối kì 1" K8 (13/11).
 - **Chuẩn riêng chuyên đề — nguồn + lời giải từng bài (Thùy 23/11):** mỗi bài hiện **nguồn tài liệu** (`fn_tl_nguon_cau`: Hình đọc `hinh_bai.nguon`, rút gọn `_nguon_ngan`; chưa có nguồn ⇒ để trống, không bịa) và **lời giải chi tiết ngay dưới bài** (đáp án + `LoiGiaiXem` + hình lời giải từng ý, như kho). Builder: dòng "Nguồn: …" + nút "▸ Lời giải chi tiết" (`BaiLuyenXem`); in: "Bài N. (Nguồn…)" cả bản HS lẫn GV, lời giải chỉ bản GV. Đo 23/11 Hình CK1 K8: 116/116 bài có nguồn, 394/394 ý có lời giải. Chuyên đề Đại/HGT (`BuilderBanDoMoi laChuyenDe`) dùng chung `fn_tl_nguon_cau` ở bản in, chưa có dòng nguồn + lời giải trong builder.
 
+## 7b. Sổ tay bài tập (Thùy 02/12 — đợt 1 đã làm, mig `202612021546`)
+
+> Thùy 02/12: *"Muốn lưu các bài toán hay vào 1 chỗ để làm sổ tay cho học sinh nhìn lại… giáo viên đọc đề thi / đọc bài tập trong kho, khi chọn các bài có 1 lựa chọn là đẩy vào sổ tay… Sổ tay là 1 loại tài liệu mới… cũng là 1 loại build, chuẩn như bình thường — chủ yếu gồm bài tập và cách giải."*
+
+- **Là gì:** `tai_lieu loai='so_tay'` — **cùng khuôn với đề thi**: Sổ tay → **Mục** (`tai_lieu_phan` `custom`) → bài (`tai_lieu_cau` trỏ `ma_cau`). Không gắn lớp, có môn + khối. Bài chỉ **trỏ** về kho: sửa đề / lời giải ở kho là sổ tay đổi theo. Khác **Sổ tay kiến thức** của app HS (`sotay.ts` — lý thuyết theo dạng).
+- **Vì sao lá riêng, không nằm trong Chuyên đề:** chuyên đề dựng theo khung bản đồ (nhóm → dạng bài); sổ tay là tuyển chọn tự do, câu từ đề thi nhiều khi chưa có dạng. Lá **Làm tài liệu › Sổ tay bài tập** (`lamtailieu:so_tay`, `SoTayBaiTapScreen`; quyền theo lá cha `lamtailieu`).
+- **Đẩy vào sổ tay — nút 📓 cạnh mã câu** (`components/SoTayDay`: `NutSoTay` + MỘT `SoTayHost` ở TopBar, cùng khuôn nút 🚩). Đang có ở: Kho đề thi (màn đọc / soạn đề) · kho bài tập bản đồ mới (thẻ câu, từng ý bài Hình–Học) · kho theo dạng (`DangHub`) · Tìm câu · mọi builder dùng `MaCau`. Bấm ⇒ hộp chọn sổ tay **cùng môn với câu** (mới sửa trước, nhớ sổ + mục chọn lần cuối theo môn), chọn mục / mục mới / sổ tay mới. Hộp mở mới gọi DB (một lượt `fn_so_tay_ds`), không tải trước cho từng thẻ. Màn đọc đề tô đậm 📓 ở câu đã nằm trong sổ tay (một lượt `fn_so_tay_cua_cau` cho cả đề).
+- **Ghi = `fn_so_tay_them`** (một giao dịch, khoá dòng sổ tay): không trùng bài trong một sổ · câu phải cùng môn, còn sống (không ở kho rác) · tự ghi `nhanhByCau` · bump `updated_at`. Trả `them` / `trung` / `loi` theo từng mã.
+- **Bài nhiều ý: đẩy MỘT ý là đẩy CẢ BÀI** (mọi ý, đúng thứ tự) + chép nhóm vào `cau_hinh.deThi.nhomBai` của sổ tay (cùng khoá màn soạn / bản in đề thi đã đọc). Nguồn nhóm: `nhomBai` của đề đang đọc (`p_tu_de`) › `hinh_hoc_bai_y` (câu Hình–Học có `bai_y`). Nhãn nhóm trong sổ tay = mã ý đầu (số bài suy lúc hiện).
+- **Builder = màn soạn đề thi `DeThiSoan` ở chế độ sổ tay** (`fn_de_thi_cau` nhận cả `so_tay`): cây Mục → bài · sửa tại chỗ · ↑↓ · bỏ bài · thêm câu có sẵn · thêm / xoá / đổi tên mục · cấu hình in từng câu (dòng kẻ · 2 cột · chế độ hình · cỡ ảnh) · tự lưu. **Bỏ:** duyệt · giao · điểm · thông tin đề · cảnh báo dạng. **Thêm:** lời giải **mở sẵn** · dòng **Nguồn** (`fn_tl_nguon_cau` — đề thi chứa câu đó) · nhãn + đếm **"chưa có lời giải"** (cảnh báo, không chặn).
+- **In = `DeThiPrintView`**: mặc định **Đề + lời giải** (công tắc "Chỉ đề"), "Bài N. (nguồn)", không ô họ tên / điểm. Kho tài liệu hiện loại "Sổ tay bài tập" với In / In nhanh / Copy link (sửa ở lá Sổ tay — như đề thi).
+- **Chưa làm (đợt sau, chờ lệnh):** bài **Hình–Luyện** (`HLB…`, bài trọn ý) vào sổ tay · **học sinh mở sổ tay trên app HS** (gán sổ tay cho lớp + màn theo style HS) — hiện HS xem bằng bản in / link PDF · kéo thả đổi chỗ (màn soạn đề thi mới có ↑↓ — nợ chung với Kho đề thi, §2.1b) · xoá sổ tay trên màn · đẩy nhiều câu một lượt (hàm đã nhận mảng, màn chưa có ô tick).
+
 ## 8. Đề thi trên app (Kho đề thi)
 
 > Bóc câu, lưu cấu trúc đề, dò trùng, `/nhap-de-thi` ⇒ `spec-kho-cau-hoi` §11. Luật giải / đáp án / gán dạng / duyệt câu ⇒ `spec-giai-bai`. Ở đây: màn + luồng dùng đề.
@@ -321,6 +335,7 @@ Không in tên / mô tả / lý thuyết chuyên đề; builder không hiện ch
 | Hình | `fn_tl_hh_*` (Học) · `fn_tl_hl_*` (Luyện) · `fn_tl_hinh_trich_buoi` · `_tl_hh_goi_y_nguyen_bai` · `_tl_hl_xep` | `bdm/ChuyenDeHinhBuilder` · `lib/chuyenDeHinh.ts` · `lib/kho/hinhGiaoTrinh.ts` |
 | ET | `fn_tl_bdm_et_de_xuat` · `fn_tl_bdm_et_ma_de` · `fn_tl_bdm_et_vi_tri` · trigger `_et_khong_tron_ban_do` | `bdm/ETBdmEditor` · `ETScreen` (cũ) · `ETPrintView` · `lib/made.ts` (cũ) |
 | MT | `fn_mt_nhan_ban` · `fn_mt_ds_kho_cau` · `fn_mt_goi_y_ds` · `fn_mt_ds_chu_de` · `_mt_khung_tinh` (+ chấm / kết quả `fn_mt_*` → #10) | `MTScreen` · `MTPrintView` · `ChonCauDsKho` · `lib/mt.ts` |
+| Sổ tay bài tập | `fn_so_tay_tao` · `fn_so_tay_ds` · `fn_so_tay_them` · `fn_so_tay_cua_cau` (+ `fn_de_thi_cau` dùng chung) · index `tai_lieu_so_tay_idx` | `SoTayBaiTapScreen` · `components/SoTayDay` · `lib/sotayBaiTap.ts` · `KhoDeThi` (`DeThiSoan` chế độ sổ tay) · `DeThiPrintView` |
 | Đề thi | `fn_de_thi_*` (16) · `_de_thi_*` (8) · `_et_cham` · `et_de` · `et_nop` · trigger `_trg_tai_lieu_duyet_log` · `_trg_de_thi_dien_dang` (trên bảng kho) | `KhoDeThi` (`DeThiSoan`) · `DuyetDeThi` · `DeThiPrintView` · `lib/dethi.ts` |
 | Phát hành / app | `bai_test` · `bai_test_cau` · `bai_lam` · `bai_lam_cau` · `bai_test_cau_phat_hanh(_log)` · `bai_test_dang_phat_hanh` · `fn_bt_*` (7) · `resolve_bien_the` · `han_nop_bai_test` · trigger `_bai_test_mat_phieu_dong` · `fn_bt_tu_phat_hanh_dang1` · `_trg_bai_lam_thi` · `_trg_bai_lam_cau_thi` | `lib/testonline.ts` (`phatHanhTest`) · `hocsinh/HocSinhApp.tsx` (`LamBai` · `LamET`) |
 | Nối ô chấm | `gami_session_problems` (UNIQUE `buoi_hoc_id, phase, problem_no`) · `fn_et_online_dong_bo` · `fn_bdm_dang_cua_cau` | `lib/gami.ts` (`syncDocProblems`) |

@@ -34,6 +34,7 @@ const MTScreen = lazyMan(() => import('./tailieu/MTScreen'))
 const BTScreen = lazyMan(() => import('./tailieu/BTScreen'))
 const KhoTaiLieuScreen = lazyMan(() => import('./tailieu/KhoTaiLieuScreen'))
 const KhoDeThiScreen = lazyMan(() => import('./tailieu/KhoDeThi'))
+const SoTayBaiTapScreen = lazyMan(() => import('./tailieu/SoTayBaiTapScreen'))
 const NhanSuScreen = lazyMan(() => import('./nhansu/NhanSuScreen'))
 const OrgChartScreen = lazyMan(() => import('./nhansu/OrgChartScreen'))
 const TKBScreen = lazyMan(() => import('./nhansu/TKBScreen'))
@@ -748,6 +749,7 @@ export default function NhanSuHome({ user }: { user: User }) {
       : staffLeaf === 'lamtailieu' ? <GiaoTrinhBdmScreen />
       : staffLeaf === 'lamtailieu:giao_trinh_bdm' ? <GiaoTrinhBdmScreen />
       : staffLeaf === 'lamtailieu:chuyen_de' ? <GiaoTrinhBdmScreen key="chuyen_de" loai="chuyen_de" />
+      : staffLeaf === 'lamtailieu:so_tay' ? <SoTayBaiTapScreen />
       : staffLeaf === 'lamtailieu:et_bdm' ? <ETBdmEditor />
       // Thùy 28/10: lá cũ mở lại CHỈ cho (môn, khối) còn bản đồ cũ — tiểu học Toán, KHTN… (fn_kho_dung_ban_do_cu)
       : staffLeaf === 'lamtailieu:giao_trinh' ? <TaiLieuScreen chiBanDoCu />

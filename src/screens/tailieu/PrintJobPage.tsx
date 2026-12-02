@@ -63,7 +63,7 @@ export default function PrintJobPage({ params }: { params: Record<string, string
   // Dispatch đúng như KhoTaiLieuScreen: et → ETPrintView · de_thi → DeThiPrintView · mt/mt_buoi →
   // MTPrintView · bo_tro → BTPrintView · còn lại (giao_trinh / giao_trinh_buoi / btvn) → PrintView.
   if (loai === 'et') return <ETPrintView id={id} {...sig} />
-  if (loai === 'de_thi') return <DeThiPrintView id={id} {...sig} />
+  if (loai === 'de_thi' || loai === 'so_tay') return <DeThiPrintView id={id} {...sig} />
   if (loai === 'mt' || loai === 'mt_buoi') return <MTPrintView id={id} {...sig} />
   if (loai === 'bo_tro') return <BTPrintView id={id} {...sig} />
   // ⭐ 22/08 — Hình: id = buoiId (KHÔNG phải tai_lieu.id), cần thêm `phan` (worker truyền qua hash —
