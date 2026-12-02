@@ -1,0 +1,1832 @@
+[
+ {
+  "id": "TG01",
+  "dang": "NDB03603",
+  "mau": "tg_S_kia",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác PQR có điểm S nằm trên cạnh QR, đoạn QS dài 8 cm, đoạn SR dài 5 cm (như hình vẽ). Biết diện tích tam giác PQS là $32\\,cm^2$. Tính diện tích tam giác PRS.",
+  "dap_an": "$20\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác PQS và PRS có chung chiều cao kẻ từ P xuống QR; tìm được chiều cao đó từ tam giác PQS thì tính được diện tích tam giác PRS.\n\n**Bước 1.** Tìm chiều cao kẻ từ P xuống QR: lấy diện tích tam giác PQS nhân 2 rồi chia cho đáy QS.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác PRS ứng với đáy SR.\n\n**Bước 3.** Tính diện tích tam giác PRS: lấy đáy SR nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đáy của tam giác PRS là SR (5 cm), không lấy nhầm đáy QS của tam giác PQS.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ P xuống QR của tam giác PQS là: $32\\times 2:8=8\\,(cm)$\n\nChiều cao đó cũng là chiều cao của tam giác PRS ứng với đáy SR.\n\nDiện tích tam giác PRS là: $5\\times 8:2=20\\,(cm^2)$\n\nĐáp số: $20\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "m": 8,
+   "n": 5,
+   "h": 8,
+   "ax": 0.4,
+   "nhan": {
+    "l": "8 cm",
+    "r": "5 cm",
+    "ca": null,
+    "sl": "32 cm²",
+    "sr": null
+   },
+   "to": "r"
+  }
+ },
+ {
+  "id": "TG02",
+  "dang": "NDB03603",
+  "mau": "tg_S_kia",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác DEG có điểm K nằm trên cạnh EG, đoạn EK dài 17 cm, đoạn KG dài 20 cm (như hình vẽ). Biết diện tích tam giác DGK là $200\\,cm^2$. Tính diện tích tam giác DEK.",
+  "dap_an": "$170\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác DGK và DEK có chung chiều cao kẻ từ D xuống EG; tìm được chiều cao đó từ tam giác DGK thì tính được diện tích tam giác DEK.\n\n**Bước 1.** Tìm chiều cao kẻ từ D xuống EG: lấy diện tích tam giác DGK nhân 2 rồi chia cho đáy KG.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác DEK ứng với đáy EK.\n\n**Bước 3.** Tính diện tích tam giác DEK: lấy đáy EK nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đáy của tam giác DEK là EK (17 cm), không lấy nhầm đáy KG của tam giác DGK.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ D xuống EG của tam giác DGK là: $200\\times 2:20=20\\,(cm)$\n\nChiều cao đó cũng là chiều cao của tam giác DEK ứng với đáy EK.\n\nDiện tích tam giác DEK là: $17\\times 20:2=170\\,(cm^2)$\n\nĐáp số: $170\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "D",
+    "E",
+    "G",
+    "K"
+   ],
+   "m": 17,
+   "n": 20,
+   "h": 20,
+   "ax": 0.62,
+   "nhan": {
+    "l": "17 cm",
+    "r": "20 cm",
+    "ca": null,
+    "sl": null,
+    "sr": "200 cm²"
+   },
+   "to": "l"
+  }
+ },
+ {
+  "id": "TG03",
+  "dang": "NDB03603",
+  "mau": "tg_S_kia",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác MNP có điểm K nằm trên cạnh NP, đoạn NK dài 5,5 m, đoạn KP dài 9 m (như hình vẽ). Biết diện tích tam giác MNK là $26,4\\,m^2$. Tính diện tích tam giác MPK.",
+  "dap_an": "$43,2\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác MNK và MPK có chung chiều cao kẻ từ M xuống NP; tìm được chiều cao đó từ tam giác MNK thì tính được diện tích tam giác MPK.\n\n**Bước 1.** Tìm chiều cao kẻ từ M xuống NP: lấy diện tích tam giác MNK nhân 2 rồi chia cho đáy NK.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác MPK ứng với đáy KP.\n\n**Bước 3.** Tính diện tích tam giác MPK: lấy đáy KP nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đáy của tam giác MPK là KP (9 m), không lấy nhầm đáy NK của tam giác MNK.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ M xuống NP của tam giác MNK là: $26,4\\times 2:5,5=9,6\\,(m)$\n\nChiều cao đó cũng là chiều cao của tam giác MPK ứng với đáy KP.\n\nDiện tích tam giác MPK là: $9\\times 9,6:2=43,2\\,(m^2)$\n\nĐáp số: $43,2\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "K"
+   ],
+   "m": 5.5,
+   "n": 9,
+   "h": 9.6,
+   "ax": 0.62,
+   "nhan": {
+    "l": "5,5 m",
+    "r": "9 m",
+    "ca": null,
+    "sl": "26,4 m²",
+    "sr": null
+   },
+   "to": "r"
+  }
+ },
+ {
+  "id": "TG04",
+  "dang": "NDB03603",
+  "mau": "tg_S_ca",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác ABC. Trên cạnh BC lấy điểm D sao cho BD dài 10 dm, DC dài 8 dm (như hình vẽ). Biết diện tích tam giác ACD là $24\\,dm^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$54\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ACD và tam giác ABC có chung chiều cao kẻ từ A xuống BC; đáy của tam giác ABC là cả cạnh BC.\n\n**Bước 1.** Tìm chiều cao kẻ từ A xuống BC: lấy diện tích tam giác ACD nhân 2 rồi chia cho đáy DC.\n\n**Bước 2.** Tính độ dài cạnh BC bằng tổng hai đoạn BD và DC.\n\n**Bước 3.** Tính diện tích tam giác ABC: lấy BC nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề hỏi diện tích cả tam giác ABC nên đáy phải là cả cạnh BC, không dừng ở đoạn DC.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ A xuống BC của tam giác ACD là: $24\\times 2:8=6\\,(dm)$\n\nĐộ dài cạnh BC là: $10+8=18\\,(dm)$\n\nDiện tích tam giác ABC là: $18\\times 6:2=54\\,(dm^2)$\n\nĐáp số: $54\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "m": 10,
+   "n": 8,
+   "h": 6,
+   "ax": 0.4,
+   "nhan": {
+    "l": "10 dm",
+    "r": "8 dm",
+    "ca": null,
+    "sl": null,
+    "sr": "24 dm²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG05",
+  "dang": "NDB03603",
+  "mau": "tg_S_ca",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác ABC có điểm D nằm trên cạnh BC, đoạn BD dài 22 dm, đoạn DC dài 17 dm (như hình vẽ). Biết diện tích tam giác ABD là $154\\,dm^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$273\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ABD và tam giác ABC có chung chiều cao kẻ từ A xuống BC; đáy của tam giác ABC là cả cạnh BC.\n\n**Bước 1.** Tìm chiều cao kẻ từ A xuống BC: lấy diện tích tam giác ABD nhân 2 rồi chia cho đáy BD.\n\n**Bước 2.** Tính độ dài cạnh BC bằng tổng hai đoạn BD và DC.\n\n**Bước 3.** Tính diện tích tam giác ABC: lấy BC nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề hỏi diện tích cả tam giác ABC nên đáy phải là cả cạnh BC, không dừng ở đoạn BD.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ A xuống BC của tam giác ABD là: $154\\times 2:22=14\\,(dm)$\n\nĐộ dài cạnh BC là: $22+17=39\\,(dm)$\n\nDiện tích tam giác ABC là: $39\\times 14:2=273\\,(dm^2)$\n\nĐáp số: $273\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "m": 22,
+   "n": 17,
+   "h": 14,
+   "ax": 0.28,
+   "nhan": {
+    "l": "22 dm",
+    "r": "17 dm",
+    "ca": null,
+    "sl": "154 dm²",
+    "sr": null
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG06",
+  "dang": "NDB03603",
+  "mau": "tg_S_ca",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác PQR. Trên cạnh QR lấy điểm S sao cho QS dài 16,5 m, SR dài 10,5 m (như hình vẽ). Biết diện tích tam giác PRS là $94,5\\,m^2$. Tính diện tích tam giác PQR.",
+  "dap_an": "$243\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác PRS và tam giác PQR có chung chiều cao kẻ từ P xuống QR; đáy của tam giác PQR là cả cạnh QR.\n\n**Bước 1.** Tìm chiều cao kẻ từ P xuống QR: lấy diện tích tam giác PRS nhân 2 rồi chia cho đáy SR.\n\n**Bước 2.** Tính độ dài cạnh QR bằng tổng hai đoạn QS và SR.\n\n**Bước 3.** Tính diện tích tam giác PQR: lấy QR nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề hỏi diện tích cả tam giác PQR nên đáy phải là cả cạnh QR, không dừng ở đoạn SR.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ P xuống QR của tam giác PRS là: $94,5\\times 2:10,5=18\\,(m)$\n\nĐộ dài cạnh QR là: $16,5+10,5=27\\,(m)$\n\nDiện tích tam giác PQR là: $27\\times 18:2=243\\,(m^2)$\n\nĐáp số: $243\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "m": 16.5,
+   "n": 10.5,
+   "h": 18,
+   "ax": 0.74,
+   "nhan": {
+    "l": "16,5 m",
+    "r": "10,5 m",
+    "ca": null,
+    "sl": null,
+    "sr": "94,5 m²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG07",
+  "dang": "NDB03603",
+  "mau": "tg_ca_ra_nho",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình tam giác MNP, điểm K nằm trên cạnh NP sao cho NK dài 22 cm và KP dài 21 cm (như hình vẽ). Biết diện tích tam giác MNP là $322,5\\,cm^2$. Tính diện tích tam giác MNK.",
+  "dap_an": "$165\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác MNK và tam giác MNP có chung chiều cao kẻ từ M xuống NP; tìm chiều cao đó từ tam giác lớn MNP.\n\n**Bước 1.** Tính độ dài cạnh NP bằng tổng hai đoạn NK và KP.\n\n**Bước 2.** Tìm chiều cao kẻ từ M xuống NP: lấy diện tích tam giác MNP nhân 2 rồi chia cho NP.\n\n**Bước 3.** Tính diện tích tam giác MNK: lấy đáy NK nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Diện tích 322,5 là của cả tam giác MNP nên phải chia cho cả cạnh NP, không chia cho đoạn NK.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài cạnh NP là: $22+21=43\\,(cm)$\n\nChiều cao kẻ từ M xuống NP của tam giác MNP là: $322,5\\times 2:43=15\\,(cm)$\n\nDiện tích tam giác MNK là: $22\\times 15:2=165\\,(cm^2)$\n\nĐáp số: $165\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "K"
+   ],
+   "m": 22,
+   "n": 21,
+   "h": 15,
+   "ax": 0.74,
+   "nhan": {
+    "l": "22 cm",
+    "r": "21 cm",
+    "ca": null,
+    "sl": null,
+    "sr": null
+   },
+   "to": "l"
+  }
+ },
+ {
+  "id": "TG08",
+  "dang": "NDB03603",
+  "mau": "tg_ca_ra_nho",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình tam giác EGK, điểm I nằm trên cạnh GK sao cho GI dài 6 dm và IK dài 4,5 dm (như hình vẽ). Biết diện tích tam giác EGK là $31,5\\,dm^2$. Tính diện tích tam giác EKI.",
+  "dap_an": "$13,5\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác EKI và tam giác EGK có chung chiều cao kẻ từ E xuống GK; tìm chiều cao đó từ tam giác lớn EGK.\n\n**Bước 1.** Tính độ dài cạnh GK bằng tổng hai đoạn GI và IK.\n\n**Bước 2.** Tìm chiều cao kẻ từ E xuống GK: lấy diện tích tam giác EGK nhân 2 rồi chia cho GK.\n\n**Bước 3.** Tính diện tích tam giác EKI: lấy đáy IK nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Diện tích 31,5 là của cả tam giác EGK nên phải chia cho cả cạnh GK, không chia cho đoạn IK.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài cạnh GK là: $6+4,5=10,5\\,(dm)$\n\nChiều cao kẻ từ E xuống GK của tam giác EGK là: $31,5\\times 2:10,5=6\\,(dm)$\n\nDiện tích tam giác EKI là: $4,5\\times 6:2=13,5\\,(dm^2)$\n\nĐáp số: $13,5\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "E",
+    "G",
+    "K",
+    "I"
+   ],
+   "m": 6,
+   "n": 4.5,
+   "h": 6,
+   "ax": 0.28,
+   "nhan": {
+    "l": "6 dm",
+    "r": "4,5 dm",
+    "ca": null,
+    "sl": null,
+    "sr": null
+   },
+   "to": "r"
+  }
+ },
+ {
+  "id": "TG09",
+  "dang": "NDB03603",
+  "mau": "tg_bc_ca_ra_kia",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác PQR có cạnh QR dài 12 dm và diện tích tam giác PQR là $36\\,dm^2$. Trên cạnh QR lấy điểm S sao cho QS dài 7 dm (như hình vẽ). Tính diện tích tam giác PRS.",
+  "dap_an": "$15\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác PRS và tam giác PQR có chung chiều cao kẻ từ P xuống QR; đáy SR của tam giác PRS bằng QR trừ đi QS.\n\n**Bước 1.** Tìm chiều cao kẻ từ P xuống QR: lấy diện tích tam giác PQR nhân 2 rồi chia cho QR.\n\n**Bước 2.** Tìm độ dài đoạn SR: lấy QR trừ đi QS.\n\n**Bước 3.** Tính diện tích tam giác PRS: lấy đáy SR nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề cho QS nhưng hỏi tam giác PRS — đáy của tam giác này là SR, phải tính SR trước.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ P xuống QR của tam giác PQR là: $36\\times 2:12=6\\,(dm)$\n\nĐộ dài đoạn SR là: $12-7=5\\,(dm)$\n\nDiện tích tam giác PRS là: $5\\times 6:2=15\\,(dm^2)$\n\nĐáp số: $15\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "m": 7,
+   "n": 5,
+   "h": 6,
+   "ax": 0.74,
+   "nhan": {
+    "l": "7 dm",
+    "r": null,
+    "ca": "12 dm",
+    "sl": null,
+    "sr": null
+   },
+   "to": "r"
+  }
+ },
+ {
+  "id": "TG10",
+  "dang": "NDB03603",
+  "mau": "tg_bc_ca_ra_kia",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác ABC có cạnh BC dài 11,5 dm và diện tích tam giác ABC là $27,6\\,dm^2$. Trên cạnh BC lấy điểm D sao cho DC dài 8 dm (như hình vẽ). Tính diện tích tam giác ABD.",
+  "dap_an": "$8,4\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ABD và tam giác ABC có chung chiều cao kẻ từ A xuống BC; đáy BD của tam giác ABD bằng BC trừ đi DC.\n\n**Bước 1.** Tìm chiều cao kẻ từ A xuống BC: lấy diện tích tam giác ABC nhân 2 rồi chia cho BC.\n\n**Bước 2.** Tìm độ dài đoạn BD: lấy BC trừ đi DC.\n\n**Bước 3.** Tính diện tích tam giác ABD: lấy đáy BD nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề cho DC nhưng hỏi tam giác ABD — đáy của tam giác này là BD, phải tính BD trước.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ A xuống BC của tam giác ABC là: $27,6\\times 2:11,5=4,8\\,(dm)$\n\nĐộ dài đoạn BD là: $11,5-8=3,5\\,(dm)$\n\nDiện tích tam giác ABD là: $3,5\\times 4,8:2=8,4\\,(dm^2)$\n\nĐáp số: $8,4\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "m": 3.5,
+   "n": 8,
+   "h": 4.8,
+   "ax": 0.62,
+   "nhan": {
+    "l": null,
+    "r": "8 dm",
+    "ca": "11,5 dm",
+    "sl": null,
+    "sr": null
+   },
+   "to": "l"
+  }
+ },
+ {
+  "id": "TG11",
+  "dang": "NDB03603",
+  "mau": "tg_tim_day",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác PQR, điểm S nằm trên cạnh QR (như hình vẽ). Biết diện tích tam giác PQS là $78\\,cm^2$, diện tích tam giác PRS là $144\\,cm^2$ và đoạn QS dài 13 cm. Tính độ dài đoạn SR.",
+  "dap_an": "$24\\,cm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác PQS và PRS có chung chiều cao kẻ từ P xuống QR; tìm chiều cao từ tam giác PQS rồi tính ngược ra đáy SR.\n\n**Bước 1.** Tìm chiều cao kẻ từ P xuống QR: lấy diện tích tam giác PQS nhân 2 rồi chia cho đáy QS.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác PRS ứng với đáy SR.\n\n**Bước 3.** Tìm đáy SR: lấy diện tích tam giác PRS nhân 2 rồi chia cho chiều cao.\n\n**Chú ý:** Tìm đáy hay chiều cao từ diện tích đều phải nhân diện tích với 2 trước khi chia.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ P xuống QR của tam giác PQS là: $78\\times 2:13=12\\,(cm)$\n\nChiều cao đó cũng là chiều cao của tam giác PRS ứng với đáy SR.\n\nĐộ dài đoạn SR là: $144\\times 2:12=24\\,(cm)$\n\nĐáp số: $24\\,cm$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "m": 13,
+   "n": 24,
+   "h": 12,
+   "ax": 0.74,
+   "nhan": {
+    "l": "13 cm",
+    "r": null,
+    "ca": null,
+    "sl": "78 cm²",
+    "sr": "144 cm²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG12",
+  "dang": "NDB03603",
+  "mau": "tg_tim_day",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác EGK, điểm I nằm trên cạnh GK (như hình vẽ). Biết diện tích tam giác EKI là $91\\,m^2$, diện tích tam giác EGI là $168\\,m^2$ và đoạn IK dài 13 m. Tính độ dài đoạn GI.",
+  "dap_an": "$24\\,m$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác EKI và EGI có chung chiều cao kẻ từ E xuống GK; tìm chiều cao từ tam giác EKI rồi tính ngược ra đáy GI.\n\n**Bước 1.** Tìm chiều cao kẻ từ E xuống GK: lấy diện tích tam giác EKI nhân 2 rồi chia cho đáy IK.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác EGI ứng với đáy GI.\n\n**Bước 3.** Tìm đáy GI: lấy diện tích tam giác EGI nhân 2 rồi chia cho chiều cao.\n\n**Chú ý:** Tìm đáy hay chiều cao từ diện tích đều phải nhân diện tích với 2 trước khi chia.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ E xuống GK của tam giác EKI là: $91\\times 2:13=14\\,(m)$\n\nChiều cao đó cũng là chiều cao của tam giác EGI ứng với đáy GI.\n\nĐộ dài đoạn GI là: $168\\times 2:14=24\\,(m)$\n\nĐáp số: $24\\,m$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "E",
+    "G",
+    "K",
+    "I"
+   ],
+   "m": 24,
+   "n": 13,
+   "h": 14,
+   "ax": 0.28,
+   "nhan": {
+    "l": null,
+    "r": "13 m",
+    "ca": null,
+    "sl": "168 m²",
+    "sr": "91 m²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG13",
+  "dang": "NDB03603",
+  "mau": "tg_tim_day",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác EGK, điểm I nằm trên cạnh GK (như hình vẽ). Biết diện tích tam giác EGI là $55,2\\,dm^2$, diện tích tam giác EKI là $52,8\\,dm^2$ và đoạn GI dài 11,5 dm. Tính độ dài đoạn IK.",
+  "dap_an": "$11\\,dm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác EGI và EKI có chung chiều cao kẻ từ E xuống GK; tìm chiều cao từ tam giác EGI rồi tính ngược ra đáy IK.\n\n**Bước 1.** Tìm chiều cao kẻ từ E xuống GK: lấy diện tích tam giác EGI nhân 2 rồi chia cho đáy GI.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác EKI ứng với đáy IK.\n\n**Bước 3.** Tìm đáy IK: lấy diện tích tam giác EKI nhân 2 rồi chia cho chiều cao.\n\n**Chú ý:** Tìm đáy hay chiều cao từ diện tích đều phải nhân diện tích với 2 trước khi chia.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ E xuống GK của tam giác EGI là: $55,2\\times 2:11,5=9,6\\,(dm)$\n\nChiều cao đó cũng là chiều cao của tam giác EKI ứng với đáy IK.\n\nĐộ dài đoạn IK là: $52,8\\times 2:9,6=11\\,(dm)$\n\nĐáp số: $11\\,dm$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "E",
+    "G",
+    "K",
+    "I"
+   ],
+   "m": 11.5,
+   "n": 11,
+   "h": 9.6,
+   "ax": 0.74,
+   "nhan": {
+    "l": "11,5 dm",
+    "r": null,
+    "ca": null,
+    "sl": "55,2 dm²",
+    "sr": "52,8 dm²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG14",
+  "dang": "NDB03603",
+  "mau": "tg_tim_day_ca",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác ABC có cạnh BC dài 25 cm và diện tích tam giác ABC là $250\\,cm^2$. Điểm M nằm trên cạnh BC sao cho diện tích tam giác ABM là $150\\,cm^2$ (như hình vẽ). Tính độ dài đoạn BM.",
+  "dap_an": "$15\\,cm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ABM và tam giác ABC có chung chiều cao kẻ từ A xuống BC; tìm chiều cao từ tam giác lớn rồi tính ngược ra đáy BM.\n\n**Bước 1.** Tìm chiều cao kẻ từ A xuống BC: lấy diện tích tam giác ABC nhân 2 rồi chia cho BC.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác ABM ứng với đáy BM.\n\n**Bước 3.** Tìm đáy BM: lấy diện tích tam giác ABM nhân 2 rồi chia cho chiều cao.\n\n**Chú ý:** Hai diện tích trong đề là của hai tam giác khác nhau: 250 của tam giác ABC, 150 của tam giác ABM — dùng đúng số cho đúng tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ A xuống BC của tam giác ABC là: $250\\times 2:25=20\\,(cm)$\n\nChiều cao đó cũng là chiều cao của tam giác ABM ứng với đáy BM.\n\nĐộ dài đoạn BM là: $150\\times 2:20=15\\,(cm)$\n\nĐáp số: $15\\,cm$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "M"
+   ],
+   "m": 15,
+   "n": 10,
+   "h": 20,
+   "ax": 0.74,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": "25 cm",
+    "sl": "150 cm²",
+    "sr": null
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG15",
+  "dang": "NDB03603",
+  "mau": "tg_tim_day_ca",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác EGK có cạnh GK dài 33 m và diện tích tam giác EGK là $231\\,m^2$. Điểm I nằm trên cạnh GK sao cho diện tích tam giác EKI là $84\\,m^2$ (như hình vẽ). Tính độ dài đoạn IK.",
+  "dap_an": "$12\\,m$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác EKI và tam giác EGK có chung chiều cao kẻ từ E xuống GK; tìm chiều cao từ tam giác lớn rồi tính ngược ra đáy IK.\n\n**Bước 1.** Tìm chiều cao kẻ từ E xuống GK: lấy diện tích tam giác EGK nhân 2 rồi chia cho GK.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác EKI ứng với đáy IK.\n\n**Bước 3.** Tìm đáy IK: lấy diện tích tam giác EKI nhân 2 rồi chia cho chiều cao.\n\n**Chú ý:** Hai diện tích trong đề là của hai tam giác khác nhau: 231 của tam giác EGK, 84 của tam giác EKI — dùng đúng số cho đúng tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ E xuống GK của tam giác EGK là: $231\\times 2:33=14\\,(m)$\n\nChiều cao đó cũng là chiều cao của tam giác EKI ứng với đáy IK.\n\nĐộ dài đoạn IK là: $84\\times 2:14=12\\,(m)$\n\nĐáp số: $12\\,m$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "E",
+    "G",
+    "K",
+    "I"
+   ],
+   "m": 21,
+   "n": 12,
+   "h": 14,
+   "ax": 0.74,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": "33 m",
+    "sl": null,
+    "sr": "84 m²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG16",
+  "dang": "NDB03603",
+  "mau": "tg_gap_lan",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác DEG. Trên cạnh EG lấy điểm K sao cho đoạn KG dài gấp 3 lần đoạn EK (như hình vẽ). Biết diện tích tam giác DEK là $22,5\\,dm^2$. Tính diện tích tam giác DGK.",
+  "dap_an": "$67,5\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác DGK và DEK có chung chiều cao kẻ từ D xuống EG, nên đáy gấp bao nhiêu lần thì diện tích gấp bấy nhiêu lần.\n\n**Bước 1.** Chỉ ra hai tam giác DGK và DEK có chung chiều cao kẻ từ D.\n\n**Bước 2.** Đáy KG gấp 3 lần đáy EK nên diện tích tam giác DGK gấp 3 lần diện tích tam giác DEK.\n\n**Bước 3.** Lấy diện tích tam giác DEK nhân với 3.\n\n**Chú ý:** Không cần biết độ dài từng đoạn; chỉ cần biết đáy này gấp mấy lần đáy kia.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nHai tam giác DGK và DEK có chung chiều cao kẻ từ D xuống EG, mà đáy KG dài gấp 3 lần đáy EK nên diện tích tam giác DGK gấp 3 lần diện tích tam giác DEK.\n\nDiện tích tam giác DGK là: $22,5\\times 3=67,5\\,(dm^2)$\n\nĐáp số: $67,5\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "D",
+    "E",
+    "G",
+    "K"
+   ],
+   "m": 2,
+   "n": 6,
+   "h": 4.4,
+   "ax": 0.74,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": null,
+    "sl": "22,5 dm²",
+    "sr": null
+   },
+   "to": "r"
+  }
+ },
+ {
+  "id": "TG17",
+  "dang": "NDB03603",
+  "mau": "tg_gap_lan",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác DEG. Trên cạnh EG lấy điểm K sao cho đoạn EK dài gấp 2 lần đoạn KG (như hình vẽ). Biết diện tích tam giác DGK là $13,5\\,m^2$. Tính diện tích tam giác DEG.",
+  "dap_an": "$40,5\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác DEK và DGK có chung chiều cao kẻ từ D xuống EG, nên đáy gấp bao nhiêu lần thì diện tích gấp bấy nhiêu lần.\n\n**Bước 1.** Chỉ ra hai tam giác DEK và DGK có chung chiều cao kẻ từ D.\n\n**Bước 2.** Đáy EK gấp 2 lần đáy KG nên diện tích tam giác DEK gấp 2 lần diện tích tam giác DGK.\n\n**Bước 3.** Cộng diện tích hai tam giác nhỏ để được diện tích tam giác DEG.\n\n**Chú ý:** Tam giác DEG gồm cả hai tam giác nhỏ, không dừng ở diện tích tam giác DEK.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nHai tam giác DEK và DGK có chung chiều cao kẻ từ D xuống EG, mà đáy EK dài gấp 2 lần đáy KG nên diện tích tam giác DEK gấp 2 lần diện tích tam giác DGK.\n\nDiện tích tam giác DEK là: $13,5\\times 2=27\\,(m^2)$\n\nDiện tích tam giác DEG là: $13,5+27=40,5\\,(m^2)$\n\nĐáp số: $40,5\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "D",
+    "E",
+    "G",
+    "K"
+   ],
+   "m": 4,
+   "n": 2,
+   "h": 3.3,
+   "ax": 0.28,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": null,
+    "sl": null,
+    "sr": "13,5 m²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG18",
+  "dang": "NDB03603",
+  "mau": "tg_gap_lan",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác MNP, điểm K nằm trên cạnh NP sao cho đoạn KP dài gấp 4 lần đoạn NK (như hình vẽ). Biết diện tích tam giác MPK là $96\\,cm^2$. Tính diện tích tam giác MNK.",
+  "dap_an": "$24\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác MPK và MNK có chung chiều cao kẻ từ M xuống NP, nên đáy gấp bao nhiêu lần thì diện tích gấp bấy nhiêu lần.\n\n**Bước 1.** Chỉ ra hai tam giác MPK và MNK có chung chiều cao kẻ từ M.\n\n**Bước 2.** Đáy KP gấp 4 lần đáy NK nên diện tích tam giác MPK gấp 4 lần diện tích tam giác MNK.\n\n**Bước 3.** Lấy diện tích tam giác MPK chia cho 4.\n\n**Chú ý:** Tam giác MNK có đáy ngắn hơn nên diện tích nhỏ hơn — phải chia, không nhân.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nHai tam giác MPK và MNK có chung chiều cao kẻ từ M xuống NP, mà đáy KP dài gấp 4 lần đáy NK nên diện tích tam giác MPK gấp 4 lần diện tích tam giác MNK.\n\nDiện tích tam giác MNK là: $96:4=24\\,(cm^2)$\n\nĐáp số: $24\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "K"
+   ],
+   "m": 2,
+   "n": 8,
+   "h": 6,
+   "ax": 0.62,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": null,
+    "sl": null,
+    "sr": "96 cm²"
+   },
+   "to": "l"
+  }
+ },
+ {
+  "id": "TG19",
+  "dang": "NDB03603",
+  "mau": "tg_phan_so",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác ABC. Trên cạnh BC lấy điểm D sao cho độ dài đoạn BD bằng $\\dfrac{2}{3}$ độ dài đoạn DC (như hình vẽ). Biết diện tích tam giác ACD là $42\\,dm^2$. Tính diện tích tam giác ABD.",
+  "dap_an": "$28\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác ABD và ACD có chung chiều cao kẻ từ A xuống BC, nên đáy bằng mấy phần thì diện tích bằng bấy nhiêu phần.\n\n**Bước 1.** Chỉ ra hai tam giác ABD và ACD có chung chiều cao kẻ từ A.\n\n**Bước 2.** Đáy BD bằng $\\dfrac{2}{3}$ đáy DC nên diện tích tam giác ABD bằng $\\dfrac{2}{3}$ diện tích tam giác ACD.\n\n**Bước 3.** Lấy diện tích tam giác ACD nhân với $\\dfrac{2}{3}$.\n\n**Chú ý:** Tam giác ABD có đáy ngắn hơn nên diện tích phải nhỏ hơn 42.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nHai tam giác ABD và ACD có chung chiều cao kẻ từ A xuống BC, mà đáy BD bằng $\\dfrac{2}{3}$ đáy DC nên diện tích tam giác ABD bằng $\\dfrac{2}{3}$ diện tích tam giác ACD.\n\nDiện tích tam giác ABD là: $42\\times \\dfrac{2}{3}=28\\,(dm^2)$\n\nĐáp số: $28\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "m": 2,
+   "n": 3,
+   "h": 3.2,
+   "ax": 0.62,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": null,
+    "sl": null,
+    "sr": "42 dm²"
+   },
+   "to": "l"
+  }
+ },
+ {
+  "id": "TG20",
+  "dang": "NDB03603",
+  "mau": "tg_phan_so",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác DEG. Trên cạnh EG lấy điểm K sao cho độ dài đoạn EK bằng $\\dfrac{3}{5}$ độ dài đoạn KG (như hình vẽ). Biết diện tích tam giác DEK là $27\\,cm^2$. Tính diện tích tam giác DGK.",
+  "dap_an": "$45\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác DEK và DGK có chung chiều cao kẻ từ D xuống EG, nên đáy bằng mấy phần thì diện tích bằng bấy nhiêu phần.\n\n**Bước 1.** Chỉ ra hai tam giác DEK và DGK có chung chiều cao kẻ từ D.\n\n**Bước 2.** Đáy EK bằng $\\dfrac{3}{5}$ đáy KG nên diện tích tam giác DEK bằng $\\dfrac{3}{5}$ diện tích tam giác DGK.\n\n**Bước 3.** Lấy diện tích tam giác DEK chia cho $\\dfrac{3}{5}$.\n\n**Chú ý:** Biết $\\dfrac{3}{5}$ của một số thì tìm số đó bằng phép chia cho $\\dfrac{3}{5}$; tam giác DGK có đáy dài hơn nên diện tích phải lớn hơn 27.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nHai tam giác DEK và DGK có chung chiều cao kẻ từ D xuống EG, mà đáy EK bằng $\\dfrac{3}{5}$ đáy KG nên diện tích tam giác DEK bằng $\\dfrac{3}{5}$ diện tích tam giác DGK.\n\nDiện tích tam giác DGK là: $27:\\dfrac{3}{5}=45\\,(cm^2)$\n\nĐáp số: $45\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "D",
+    "E",
+    "G",
+    "K"
+   ],
+   "m": 3,
+   "n": 5,
+   "h": 3.2,
+   "ax": 0.74,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": null,
+    "sl": "27 cm²",
+    "sr": null
+   },
+   "to": "r"
+  }
+ },
+ {
+  "id": "TG21",
+  "dang": "NDB03603",
+  "mau": "tg_trung_diem",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác MNP có diện tích là $75\\,cm^2$. Gọi K là trung điểm của cạnh NP (như hình vẽ). Tính diện tích tam giác MNK.",
+  "dap_an": "$37,5\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** K là trung điểm của NP nên hai tam giác MNK và MPK có đáy bằng nhau, lại chung chiều cao kẻ từ M — hai tam giác có diện tích bằng nhau.\n\n**Bước 1.** Chỉ ra NK bằng KP vì K là trung điểm của NP.\n\n**Bước 2.** Hai tam giác MNK và MPK chung chiều cao kẻ từ M, đáy bằng nhau nên diện tích bằng nhau.\n\n**Bước 3.** Mỗi tam giác nhỏ có diện tích bằng một nửa diện tích tam giác MNP.\n\n**Chú ý:** Hai tam giác MNK và MPK có diện tích bằng nhau dù hình dạng trông khác nhau.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nHai tam giác MNK và MPK có chung chiều cao kẻ từ M xuống NP, mà đáy NK bằng đáy KP (vì K là trung điểm của NP) nên hai tam giác có diện tích bằng nhau.\n\nDiện tích tam giác MNK là: $75:2=37,5\\,(cm^2)$\n\nĐáp số: $37,5\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "K"
+   ],
+   "m": 5,
+   "n": 5,
+   "h": 7,
+   "ax": 0.3,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": null,
+    "sl": null,
+    "sr": null
+   },
+   "to": "l"
+  }
+ },
+ {
+  "id": "TG22",
+  "dang": "NDB03603",
+  "mau": "tg_trung_diem",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác ABC, M là trung điểm của cạnh BC (như hình vẽ). Biết diện tích tam giác ACM là $46\\,m^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$92\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** M là trung điểm của BC nên hai tam giác ABM và ACM có đáy bằng nhau, lại chung chiều cao kẻ từ A — hai tam giác có diện tích bằng nhau.\n\n**Bước 1.** Chỉ ra BM bằng MC vì M là trung điểm của BC.\n\n**Bước 2.** Hai tam giác ABM và ACM chung chiều cao kẻ từ A, đáy bằng nhau nên diện tích bằng nhau.\n\n**Bước 3.** Diện tích tam giác ABC gấp 2 lần diện tích tam giác ACM.\n\n**Chú ý:** Hai tam giác ABM và ACM có diện tích bằng nhau dù hình dạng trông khác nhau.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nHai tam giác ABM và ACM có chung chiều cao kẻ từ A xuống BC, mà đáy BM bằng đáy MC (vì M là trung điểm của BC) nên hai tam giác có diện tích bằng nhau.\n\nDiện tích tam giác ABC là: $46\\times 2=92\\,(m^2)$\n\nĐáp số: $92\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "M"
+   ],
+   "m": 5,
+   "n": 5,
+   "h": 7,
+   "ax": 0.68,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": null,
+    "sl": null,
+    "sr": "46 m²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG23",
+  "dang": "NDB03603",
+  "mau": "tg_phan_bc",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác ABC có diện tích là $48\\,cm^2$. Trên cạnh BC lấy điểm D sao cho độ dài đoạn BD bằng $\\dfrac{1}{3}$ độ dài cạnh BC (như hình vẽ).\na) Tính diện tích tam giác ABD.\nb) Tính diện tích tam giác ACD.",
+  "dap_an": "a) $16\\,cm^2$; b) $32\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ABD và tam giác ABC có chung chiều cao kẻ từ A xuống BC, nên đáy bằng mấy phần thì diện tích bằng bấy nhiêu phần.\n\n**Bước 1.** Đáy BD bằng $\\dfrac{1}{3}$ đáy BC nên diện tích tam giác ABD bằng $\\dfrac{1}{3}$ diện tích tam giác ABC.\n\n**Bước 2.** Lấy diện tích tam giác ABC nhân với $\\dfrac{1}{3}$ được diện tích tam giác ABD.\n\n**Bước 3.** Lấy diện tích tam giác ABC trừ diện tích tam giác ABD được diện tích tam giác ACD.\n\n**Chú ý:** Đề so sánh BD với CẢ cạnh BC (không phải với đoạn DC) nên so tam giác ABD với tam giác lớn ABC.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Hai tam giác ABD và ABC có chung chiều cao kẻ từ A xuống BC, mà đáy BD bằng $\\dfrac{1}{3}$ đáy BC nên diện tích tam giác ABD bằng $\\dfrac{1}{3}$ diện tích tam giác ABC.\n\nDiện tích tam giác ABD là: $48\\times \\dfrac{1}{3}=16\\,(cm^2)$\n\nb) Diện tích tam giác ACD là: $48-16=32\\,(cm^2)$\n\nĐáp số: a) $16\\,cm^2$; b) $32\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "m": 1,
+   "n": 2,
+   "h": 2,
+   "ax": 0.74,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": null,
+    "sl": null,
+    "sr": null
+   },
+   "to": "l"
+  }
+ },
+ {
+  "id": "TG24",
+  "dang": "NDB03603",
+  "mau": "tg_phan_bc",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác PQR có diện tích là $55\\,dm^2$. Trên cạnh QR lấy điểm S sao cho độ dài đoạn QS bằng $\\dfrac{2}{5}$ độ dài cạnh QR (như hình vẽ).\na) Tính diện tích tam giác PQS.\nb) Tính diện tích tam giác PRS.",
+  "dap_an": "a) $22\\,dm^2$; b) $33\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác PQS và tam giác PQR có chung chiều cao kẻ từ P xuống QR, nên đáy bằng mấy phần thì diện tích bằng bấy nhiêu phần.\n\n**Bước 1.** Đáy QS bằng $\\dfrac{2}{5}$ đáy QR nên diện tích tam giác PQS bằng $\\dfrac{2}{5}$ diện tích tam giác PQR.\n\n**Bước 2.** Lấy diện tích tam giác PQR nhân với $\\dfrac{2}{5}$ được diện tích tam giác PQS.\n\n**Bước 3.** Lấy diện tích tam giác PQR trừ diện tích tam giác PQS được diện tích tam giác PRS.\n\n**Chú ý:** Đề so sánh QS với CẢ cạnh QR (không phải với đoạn SR) nên so tam giác PQS với tam giác lớn PQR.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Hai tam giác PQS và PQR có chung chiều cao kẻ từ P xuống QR, mà đáy QS bằng $\\dfrac{2}{5}$ đáy QR nên diện tích tam giác PQS bằng $\\dfrac{2}{5}$ diện tích tam giác PQR.\n\nDiện tích tam giác PQS là: $55\\times \\dfrac{2}{5}=22\\,(dm^2)$\n\nb) Diện tích tam giác PRS là: $55-22=33\\,(dm^2)$\n\nĐáp số: a) $22\\,dm^2$; b) $33\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "m": 2,
+   "n": 3,
+   "h": 3,
+   "ax": 0.28,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": null,
+    "sl": null,
+    "sr": null
+   },
+   "to": "l"
+  }
+ },
+ {
+  "id": "TG25",
+  "dang": "NDB03603",
+  "mau": "tg_phan_bc",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác EGK có diện tích là $54\\,m^2$. Trên cạnh GK lấy điểm I sao cho độ dài đoạn GI bằng $\\dfrac{1}{4}$ độ dài cạnh GK (như hình vẽ).\na) Tính diện tích tam giác EGI.\nb) Tính diện tích tam giác EKI.",
+  "dap_an": "a) $13,5\\,m^2$; b) $40,5\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác EGI và tam giác EGK có chung chiều cao kẻ từ E xuống GK, nên đáy bằng mấy phần thì diện tích bằng bấy nhiêu phần.\n\n**Bước 1.** Đáy GI bằng $\\dfrac{1}{4}$ đáy GK nên diện tích tam giác EGI bằng $\\dfrac{1}{4}$ diện tích tam giác EGK.\n\n**Bước 2.** Lấy diện tích tam giác EGK nhân với $\\dfrac{1}{4}$ được diện tích tam giác EGI.\n\n**Bước 3.** Lấy diện tích tam giác EGK trừ diện tích tam giác EGI được diện tích tam giác EKI.\n\n**Chú ý:** Đề so sánh GI với CẢ cạnh GK (không phải với đoạn IK) nên so tam giác EGI với tam giác lớn EGK.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Hai tam giác EGI và EGK có chung chiều cao kẻ từ E xuống GK, mà đáy GI bằng $\\dfrac{1}{4}$ đáy GK nên diện tích tam giác EGI bằng $\\dfrac{1}{4}$ diện tích tam giác EGK.\n\nDiện tích tam giác EGI là: $54\\times \\dfrac{1}{4}=13,5\\,(m^2)$\n\nb) Diện tích tam giác EKI là: $54-13,5=40,5\\,(m^2)$\n\nĐáp số: a) $13,5\\,m^2$; b) $40,5\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "E",
+    "G",
+    "K",
+    "I"
+   ],
+   "m": 1,
+   "n": 3,
+   "h": 2.4,
+   "ax": 0.62,
+   "nhan": {
+    "l": null,
+    "r": null,
+    "ca": null,
+    "sl": null,
+    "sr": null
+   },
+   "to": "l"
+  }
+ },
+ {
+  "id": "TG26",
+  "dang": "NDB03603",
+  "mau": "tg_vuon_S_kia",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Bác Tư có một mảnh vườn hình tam giác ABC. Mảnh vườn được chia thành hai phần bởi đoạn thẳng AD (D nằm trên cạnh BC): phần trồng rau là tam giác ABD, phần trồng hoa là tam giác ACD (như hình vẽ). Biết BD dài 24 m, DC dài 13 m và diện tích tam giác ABD là $144\\,m^2$. Tính diện tích phần trồng hoa.",
+  "dap_an": "$78\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai phần của mảnh vườn là hai tam giác ABD và ACD có chung chiều cao kẻ từ A xuống BC.\n\n**Bước 1.** Tìm chiều cao kẻ từ A xuống BC từ phần trồng rau: diện tích nhân 2 rồi chia cho đáy BD.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của phần trồng hoa (tam giác ACD).\n\n**Bước 3.** Lấy đáy DC nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Hai phần có chung chiều cao nhưng khác đáy; phần trồng hoa có đáy DC.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ A xuống BC của tam giác ABD là: $144\\times 2:24=12\\,(m)$\n\nChiều cao đó cũng là chiều cao của tam giác ACD ứng với đáy DC.\n\nDiện tích phần trồng hoa là: $13\\times 12:2=78\\,(m^2)$\n\nĐáp số: $78\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "m": 24,
+   "n": 13,
+   "h": 12,
+   "ax": 0.28,
+   "nhan": {
+    "l": "24 m",
+    "r": "13 m",
+    "ca": null,
+    "sl": "144 m²",
+    "sr": null
+   },
+   "to": "r"
+  }
+ },
+ {
+  "id": "TG27",
+  "dang": "NDB03603",
+  "mau": "tg_vuon_S_ca",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Nhà bạn Minh có một khu đất hình tam giác ABC. Khu đất được chia thành hai phần bởi đoạn thẳng AD (D nằm trên cạnh BC): phần trồng ngô là tam giác ABD, phần trồng đậu là tam giác ACD (như hình vẽ). Biết BD dài 10 m, DC dài 16 m và diện tích tam giác ACD là $128\\,m^2$. Tính diện tích cả khu đất.",
+  "dap_an": "$208\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai phần của khu đất là hai tam giác ABD và ACD có chung chiều cao kẻ từ A xuống BC.\n\n**Bước 1.** Tìm chiều cao kẻ từ A xuống BC từ phần trồng đậu: diện tích nhân 2 rồi chia cho đáy DC.\n\n**Bước 2.** Tính cả cạnh BC bằng tổng hai đoạn.\n\n**Bước 3.** Lấy BC nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề hỏi cả khu đất (tam giác ABC), không phải chỉ phần trồng ngô.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ A xuống BC của tam giác ACD là: $128\\times 2:16=16\\,(m)$\n\nĐộ dài cạnh BC là: $10+16=26\\,(m)$\n\nDiện tích cả khu đất là: $26\\times 16:2=208\\,(m^2)$\n\nĐáp số: $208\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "m": 10,
+   "n": 16,
+   "h": 16,
+   "ax": 0.74,
+   "nhan": {
+    "l": "10 m",
+    "r": "16 m",
+    "ca": null,
+    "sl": null,
+    "sr": "128 m²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG28",
+  "dang": "NDB03603",
+  "mau": "tg_vuon_tim_day",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Bạn Lan có một tấm bìa hình tam giác ABC. Tấm bìa được chia thành hai phần bởi đoạn thẳng AD (D nằm trên cạnh BC): phần làm thiệp là tam giác ABD, phần làm bìa sổ là tam giác ACD (như hình vẽ). Biết diện tích tam giác ABD là $100\\,cm^2$, diện tích tam giác ACD là $150\\,cm^2$ và đoạn BD dài 10 cm. Tính độ dài đoạn DC.",
+  "dap_an": "$15\\,cm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai phần của tấm bìa là hai tam giác ABD và ACD có chung chiều cao kẻ từ A xuống BC.\n\n**Bước 1.** Tìm chiều cao kẻ từ A xuống BC từ phần làm thiệp: diện tích nhân 2 rồi chia cho đáy BD.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của phần làm bìa sổ.\n\n**Bước 3.** Lấy diện tích phần làm bìa sổ nhân 2 rồi chia cho chiều cao được đáy DC.\n\n**Chú ý:** Tìm đáy từ diện tích phải nhân diện tích với 2 trước khi chia cho chiều cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao kẻ từ A xuống BC của tam giác ABD là: $100\\times 2:10=20\\,(cm)$\n\nChiều cao đó cũng là chiều cao của tam giác ACD ứng với đáy DC.\n\nĐộ dài đoạn DC là: $150\\times 2:20=15\\,(cm)$\n\nĐáp số: $15\\,cm$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "m": 10,
+   "n": 15,
+   "h": 20,
+   "ax": 0.28,
+   "nhan": {
+    "l": "10 cm",
+    "r": null,
+    "ca": null,
+    "sl": "100 cm²",
+    "sr": "150 cm²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG29",
+  "dang": "NDB03603",
+  "mau": "tg_hai_y",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác PQR. Trên cạnh QR lấy điểm S sao cho QS dài 8 cm, SR dài 9 cm (như hình vẽ). Biết diện tích tam giác PQS là $40\\,cm^2$.\na) Tính chiều cao kẻ từ P xuống cạnh QR.\nb) Tính diện tích tam giác PRS và diện tích tam giác PQR.",
+  "dap_an": "a) $10\\,cm$; b) $45\\,cm^2$ và $85\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Ba tam giác PQS, PRS và PQR có chung chiều cao kẻ từ P xuống QR.\n\n**Bước 1.** Tìm chiều cao chung từ tam giác PQS: diện tích nhân 2 rồi chia cho đáy QS.\n\n**Bước 2.** Tính diện tích tam giác PRS: đáy SR nhân với chiều cao rồi chia cho 2.\n\n**Bước 3.** Cộng diện tích hai tam giác nhỏ được diện tích tam giác PQR.\n\n**Chú ý:** Chiều cao tìm được ở ý a dùng chung cho cả ba tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Chiều cao kẻ từ P xuống QR của tam giác PQS là: $40\\times 2:8=10\\,(cm)$\n\nb) Diện tích tam giác PRS là: $9\\times 10:2=45\\,(cm^2)$\n\nDiện tích tam giác PQR là: $40+45=85\\,(cm^2)$\n\nĐáp số: a) $10\\,cm$; b) $45\\,cm^2$ và $85\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "m": 8,
+   "n": 9,
+   "h": 10,
+   "ax": 0.74,
+   "nhan": {
+    "l": "8 cm",
+    "r": "9 cm",
+    "ca": null,
+    "sl": "40 cm²",
+    "sr": null
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TG30",
+  "dang": "NDB03603",
+  "mau": "tg_hai_y",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác MNP có điểm K nằm trên cạnh NP, đoạn NK dài 8 m, đoạn KP dài 9 m (như hình vẽ). Biết diện tích tam giác MPK là $63\\,m^2$.\na) Tính chiều cao kẻ từ M xuống cạnh NP.\nb) Tính diện tích tam giác MNK và diện tích tam giác MNP.",
+  "dap_an": "a) $14\\,m$; b) $56\\,m^2$ và $119\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Ba tam giác MPK, MNK và MNP có chung chiều cao kẻ từ M xuống NP.\n\n**Bước 1.** Tìm chiều cao chung từ tam giác MPK: diện tích nhân 2 rồi chia cho đáy KP.\n\n**Bước 2.** Tính diện tích tam giác MNK: đáy NK nhân với chiều cao rồi chia cho 2.\n\n**Bước 3.** Cộng diện tích hai tam giác nhỏ được diện tích tam giác MNP.\n\n**Chú ý:** Chiều cao tìm được ở ý a dùng chung cho cả ba tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Chiều cao kẻ từ M xuống NP của tam giác MPK là: $63\\times 2:9=14\\,(m)$\n\nb) Diện tích tam giác MNK là: $8\\times 14:2=56\\,(m^2)$\n\nDiện tích tam giác MNP là: $63+56=119\\,(m^2)$\n\nĐáp số: a) $14\\,m$; b) $56\\,m^2$ và $119\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "K"
+   ],
+   "m": 8,
+   "n": 9,
+   "h": 14,
+   "ax": 0.62,
+   "nhan": {
+    "l": "8 m",
+    "r": "9 m",
+    "ca": null,
+    "sl": null,
+    "sr": "63 m²"
+   },
+   "to": null
+  }
+ },
+ {
+  "id": "TH01",
+  "dang": "NDB03604",
+  "mau": "th_tim_day_lon",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 16 cm và diện tích hình thang ABCD là $369\\,cm^2$. Kéo dài đáy lớn DC về phía C một đoạn CM dài 9 cm thì được tam giác BCM, diện tích tam giác BCM là $81\\,cm^2$ (như hình vẽ). Tính độ dài đáy lớn DC.",
+  "dap_an": "$25\\,cm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác BCM có đáy CM nằm trên đường thẳng DC và đỉnh B nằm trên đáy kia của hình thang, nên chiều cao của tam giác BCM ứng với đáy CM bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của tam giác BCM: lấy diện tích nhân 2 rồi chia cho đáy CM.\n\n**Bước 2.** Chiều cao đó là chiều cao của hình thang; lấy diện tích hình thang nhân 2 rồi chia cho chiều cao được tổng hai đáy.\n\n**Bước 3.** Lấy tổng hai đáy trừ đi đáy bé AB.\n\n**Chú ý:** Diện tích hình thang nhân 2 rồi chia cho chiều cao mới ra TỔNG hai đáy, còn phải trừ đáy bé.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác BCM ứng với đáy CM là: $81\\times 2:9=18\\,(cm)$\n\nChiều cao này cũng là chiều cao của hình thang ABCD.\n\nTổng độ dài hai đáy của hình thang ABCD là: $369\\times 2:18=41\\,(cm)$\n\nĐộ dài đáy lớn DC là: $41-16=25\\,(cm)$\n\nĐáp số: $25\\,cm$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 16,
+   "b": 25,
+   "e": 9,
+   "h": 18,
+   "xa": 5.4,
+   "phia": "C",
+   "nhan": {
+    "a": "16 cm",
+    "b": null,
+    "e": "9 cm",
+    "S": "369 cm²",
+    "St": "81 cm²"
+   }
+  }
+ },
+ {
+  "id": "TH02",
+  "dang": "NDB03604",
+  "mau": "th_tim_day_lon",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 12 m và diện tích hình thang ABCD là $232,5\\,m^2$. Kéo dài đáy lớn DC về phía C một đoạn CM dài 12 m thì được tam giác BCM, diện tích tam giác BCM là $90\\,m^2$ (như hình vẽ). Tính độ dài đáy lớn DC.",
+  "dap_an": "$19\\,m$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác BCM có đáy CM nằm trên đường thẳng DC và đỉnh B nằm trên đáy kia của hình thang, nên chiều cao của tam giác BCM ứng với đáy CM bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của tam giác BCM: lấy diện tích nhân 2 rồi chia cho đáy CM.\n\n**Bước 2.** Chiều cao đó là chiều cao của hình thang; lấy diện tích hình thang nhân 2 rồi chia cho chiều cao được tổng hai đáy.\n\n**Bước 3.** Lấy tổng hai đáy trừ đi đáy bé AB.\n\n**Chú ý:** Diện tích hình thang nhân 2 rồi chia cho chiều cao mới ra TỔNG hai đáy, còn phải trừ đáy bé.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác BCM ứng với đáy CM là: $90\\times 2:12=15\\,(m)$\n\nChiều cao này cũng là chiều cao của hình thang ABCD.\n\nTổng độ dài hai đáy của hình thang ABCD là: $232,5\\times 2:15=31\\,(m)$\n\nĐộ dài đáy lớn DC là: $31-12=19\\,(m)$\n\nĐáp số: $19\\,m$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 12,
+   "b": 19,
+   "e": 12,
+   "h": 15,
+   "xa": 4.9,
+   "phia": "C",
+   "nhan": {
+    "a": "12 m",
+    "b": null,
+    "e": "12 m",
+    "S": "232,5 m²",
+    "St": "90 m²"
+   }
+  }
+ },
+ {
+  "id": "TH03",
+  "dang": "NDB03604",
+  "mau": "th_tim_day_lon",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 7 cm và diện tích hình thang ABCD là $165\\,cm^2$. Kéo dài đáy lớn DC về phía D một đoạn DM dài 6 cm thì được tam giác ADM, diện tích tam giác ADM là $45\\,cm^2$ (như hình vẽ). Tính độ dài đáy lớn DC.",
+  "dap_an": "$15\\,cm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ADM có đáy DM nằm trên đường thẳng DC và đỉnh A nằm trên đáy kia của hình thang, nên chiều cao của tam giác ADM ứng với đáy DM bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của tam giác ADM: lấy diện tích nhân 2 rồi chia cho đáy DM.\n\n**Bước 2.** Chiều cao đó là chiều cao của hình thang; lấy diện tích hình thang nhân 2 rồi chia cho chiều cao được tổng hai đáy.\n\n**Bước 3.** Lấy tổng hai đáy trừ đi đáy bé AB.\n\n**Chú ý:** Diện tích hình thang nhân 2 rồi chia cho chiều cao mới ra TỔNG hai đáy, còn phải trừ đáy bé.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác ADM ứng với đáy DM là: $45\\times 2:6=15\\,(cm)$\n\nChiều cao này cũng là chiều cao của hình thang ABCD.\n\nTổng độ dài hai đáy của hình thang ABCD là: $165\\times 2:15=22\\,(cm)$\n\nĐộ dài đáy lớn DC là: $22-7=15\\,(cm)$\n\nĐáp số: $15\\,cm$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 7,
+   "b": 15,
+   "e": 6,
+   "h": 15,
+   "xa": 2,
+   "phia": "D",
+   "nhan": {
+    "a": "7 cm",
+    "b": null,
+    "e": "6 cm",
+    "S": "165 cm²",
+    "St": "45 cm²"
+   }
+  }
+ },
+ {
+  "id": "TH04",
+  "dang": "NDB03604",
+  "mau": "th_tim_day_lon",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 9 cm và diện tích hình thang ABCD là $156\\,cm^2$. Kéo dài đáy lớn DC về phía C một đoạn CM dài 8,5 cm thì được tam giác BCM, diện tích tam giác BCM là $51\\,cm^2$ (như hình vẽ). Tính độ dài đáy lớn DC.",
+  "dap_an": "$17\\,cm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác BCM có đáy CM nằm trên đường thẳng DC và đỉnh B nằm trên đáy kia của hình thang, nên chiều cao của tam giác BCM ứng với đáy CM bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của tam giác BCM: lấy diện tích nhân 2 rồi chia cho đáy CM.\n\n**Bước 2.** Chiều cao đó là chiều cao của hình thang; lấy diện tích hình thang nhân 2 rồi chia cho chiều cao được tổng hai đáy.\n\n**Bước 3.** Lấy tổng hai đáy trừ đi đáy bé AB.\n\n**Chú ý:** Diện tích hình thang nhân 2 rồi chia cho chiều cao mới ra TỔNG hai đáy, còn phải trừ đáy bé.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác BCM ứng với đáy CM là: $51\\times 2:8,5=12\\,(cm)$\n\nChiều cao này cũng là chiều cao của hình thang ABCD.\n\nTổng độ dài hai đáy của hình thang ABCD là: $156\\times 2:12=26\\,(cm)$\n\nĐộ dài đáy lớn DC là: $26-9=17\\,(cm)$\n\nĐáp số: $17\\,cm$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 9,
+   "b": 17,
+   "e": 8.5,
+   "h": 12,
+   "xa": 6.4,
+   "phia": "C",
+   "nhan": {
+    "a": "9 cm",
+    "b": null,
+    "e": "8,5 cm",
+    "S": "156 cm²",
+    "St": "51 cm²"
+   }
+  }
+ },
+ {
+  "id": "TH05",
+  "dang": "NDB03604",
+  "mau": "th_S_thang",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang MNPQ có đáy bé MN dài 16 dm, đáy lớn QP dài 27 dm. Kéo dài đáy lớn QP về phía P một đoạn PK dài 11 dm thì được tam giác NPK, diện tích tam giác NPK là $66\\,dm^2$ (như hình vẽ). Tính diện tích hình thang MNPQ.",
+  "dap_an": "$258\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác NPK có đáy PK nằm trên đường thẳng QP và đỉnh N nằm trên đáy kia của hình thang, nên chiều cao của tam giác NPK ứng với đáy PK bằng chiều cao của hình thang MNPQ.\n\n**Bước 1.** Tìm chiều cao của tam giác NPK: lấy diện tích nhân 2 rồi chia cho đáy PK.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của hình thang MNPQ.\n\n**Bước 3.** Tính diện tích hình thang: tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Hai đáy của hình thang MNPQ là MN và QP; đoạn PK thuộc phần kéo dài, không cộng vào.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác NPK ứng với đáy PK là: $66\\times 2:11=12\\,(dm)$\n\nChiều cao này cũng là chiều cao của hình thang MNPQ.\n\nDiện tích hình thang MNPQ là: $(16+27)\\times 12:2=258\\,(dm^2)$\n\nĐáp số: $258\\,dm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "Q",
+    "K"
+   ],
+   "a": 16,
+   "b": 27,
+   "e": 11,
+   "h": 12,
+   "xa": 8.8,
+   "phia": "C",
+   "nhan": {
+    "a": "16 dm",
+    "b": "27 dm",
+    "e": "11 dm",
+    "S": null,
+    "St": "66 dm²"
+   }
+  }
+ },
+ {
+  "id": "TH06",
+  "dang": "NDB03604",
+  "mau": "th_S_thang",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 15 m, đáy lớn DC dài 22 m. Kéo dài đáy lớn DC về phía D một đoạn DE dài 8 m thì được tam giác ADE, diện tích tam giác ADE là $72\\,m^2$ (như hình vẽ). Tính diện tích hình thang ABCD.",
+  "dap_an": "$333\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ADE có đáy DE nằm trên đường thẳng DC và đỉnh A nằm trên đáy kia của hình thang, nên chiều cao của tam giác ADE ứng với đáy DE bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của tam giác ADE: lấy diện tích nhân 2 rồi chia cho đáy DE.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của hình thang ABCD.\n\n**Bước 3.** Tính diện tích hình thang: tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Hai đáy của hình thang ABCD là AB và DC; đoạn DE thuộc phần kéo dài, không cộng vào.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác ADE ứng với đáy DE là: $72\\times 2:8=18\\,(m)$\n\nChiều cao này cũng là chiều cao của hình thang ABCD.\n\nDiện tích hình thang ABCD là: $(15+22)\\times 18:2=333\\,(m^2)$\n\nĐáp số: $333\\,m^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 15,
+   "b": 22,
+   "e": 8,
+   "h": 18,
+   "xa": 1.75,
+   "phia": "D",
+   "nhan": {
+    "a": "15 m",
+    "b": "22 m",
+    "e": "8 m",
+    "S": null,
+    "St": "72 m²"
+   }
+  }
+ },
+ {
+  "id": "TH07",
+  "dang": "NDB03604",
+  "mau": "th_S_thang",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 8 cm, đáy lớn DC dài 12 cm. Kéo dài đáy lớn DC về phía C một đoạn CM dài 4 cm thì được tam giác BCM, diện tích tam giác BCM là $24\\,cm^2$ (như hình vẽ). Tính diện tích hình thang ABCD.",
+  "dap_an": "$120\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác BCM có đáy CM nằm trên đường thẳng DC và đỉnh B nằm trên đáy kia của hình thang, nên chiều cao của tam giác BCM ứng với đáy CM bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của tam giác BCM: lấy diện tích nhân 2 rồi chia cho đáy CM.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của hình thang ABCD.\n\n**Bước 3.** Tính diện tích hình thang: tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Hai đáy của hình thang ABCD là AB và DC; đoạn CM thuộc phần kéo dài, không cộng vào.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác BCM ứng với đáy CM là: $24\\times 2:4=12\\,(cm)$\n\nChiều cao này cũng là chiều cao của hình thang ABCD.\n\nDiện tích hình thang ABCD là: $(8+12)\\times 12:2=120\\,(cm^2)$\n\nĐáp số: $120\\,cm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 8,
+   "b": 12,
+   "e": 4,
+   "h": 12,
+   "xa": 2.8,
+   "phia": "C",
+   "nhan": {
+    "a": "8 cm",
+    "b": "12 cm",
+    "e": "4 cm",
+    "S": null,
+    "St": "24 cm²"
+   }
+  }
+ },
+ {
+  "id": "TH08",
+  "dang": "NDB03604",
+  "mau": "th_S_thang",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 6,5 m, đáy lớn DC dài 12,5 m. Kéo dài đáy lớn DC về phía C một đoạn CM dài 8 m thì được tam giác BCM, diện tích tam giác BCM là $60\\,m^2$ (như hình vẽ). Tính diện tích hình thang ABCD.",
+  "dap_an": "$142,5\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác BCM có đáy CM nằm trên đường thẳng DC và đỉnh B nằm trên đáy kia của hình thang, nên chiều cao của tam giác BCM ứng với đáy CM bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của tam giác BCM: lấy diện tích nhân 2 rồi chia cho đáy CM.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của hình thang ABCD.\n\n**Bước 3.** Tính diện tích hình thang: tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Hai đáy của hình thang ABCD là AB và DC; đoạn CM thuộc phần kéo dài, không cộng vào.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác BCM ứng với đáy CM là: $60\\times 2:8=15\\,(m)$\n\nChiều cao này cũng là chiều cao của hình thang ABCD.\n\nDiện tích hình thang ABCD là: $(6,5+12,5)\\times 15:2=142,5\\,(m^2)$\n\nĐáp số: $142,5\\,m^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 6.5,
+   "b": 12.5,
+   "e": 8,
+   "h": 15,
+   "xa": 3.6,
+   "phia": "C",
+   "nhan": {
+    "a": "6,5 m",
+    "b": "12,5 m",
+    "e": "8 m",
+    "S": null,
+    "St": "60 m²"
+   }
+  }
+ },
+ {
+  "id": "TH09",
+  "dang": "NDB03604",
+  "mau": "th_S_tg",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang MNPQ có đáy bé MN dài 16 dm, đáy lớn QP dài 29 dm và diện tích hình thang MNPQ là $315\\,dm^2$. Kéo dài đáy lớn QP về phía Q một đoạn QK dài 10 dm thì được tam giác MQK (như hình vẽ). Tính diện tích tam giác MQK.",
+  "dap_an": "$70\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác MQK có đáy QK nằm trên đường thẳng QP và đỉnh M nằm trên đáy kia của hình thang, nên chiều cao của tam giác MQK ứng với đáy QK bằng chiều cao của hình thang MNPQ.\n\n**Bước 1.** Tìm chiều cao của hình thang: lấy diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác MQK ứng với đáy QK.\n\n**Bước 3.** Tính diện tích tam giác MQK: đáy QK nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Tìm chiều cao hình thang phải chia cho TỔNG hai đáy, không chia cho một đáy.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của hình thang MNPQ là: $315\\times 2:(16+29)=14\\,(dm)$\n\nChiều cao này cũng là chiều cao của tam giác MQK ứng với đáy QK.\n\nDiện tích tam giác MQK là: $10\\times 14:2=70\\,(dm^2)$\n\nĐáp số: $70\\,dm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "Q",
+    "K"
+   ],
+   "a": 16,
+   "b": 29,
+   "e": 10,
+   "h": 14,
+   "xa": 3.25,
+   "phia": "D",
+   "nhan": {
+    "a": "16 dm",
+    "b": "29 dm",
+    "e": "10 dm",
+    "S": "315 dm²",
+    "St": null
+   }
+  }
+ },
+ {
+  "id": "TH10",
+  "dang": "NDB03604",
+  "mau": "th_S_tg",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 15 cm, đáy lớn DC dài 19 cm và diện tích hình thang ABCD là $340\\,cm^2$. Kéo dài đáy lớn DC về phía C một đoạn CM dài 9 cm thì được tam giác BCM (như hình vẽ). Tính diện tích tam giác BCM.",
+  "dap_an": "$90\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác BCM có đáy CM nằm trên đường thẳng DC và đỉnh B nằm trên đáy kia của hình thang, nên chiều cao của tam giác BCM ứng với đáy CM bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của hình thang: lấy diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác BCM ứng với đáy CM.\n\n**Bước 3.** Tính diện tích tam giác BCM: đáy CM nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Tìm chiều cao hình thang phải chia cho TỔNG hai đáy, không chia cho một đáy.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của hình thang ABCD là: $340\\times 2:(15+19)=20\\,(cm)$\n\nChiều cao này cũng là chiều cao của tam giác BCM ứng với đáy CM.\n\nDiện tích tam giác BCM là: $9\\times 20:2=90\\,(cm^2)$\n\nĐáp số: $90\\,cm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 15,
+   "b": 19,
+   "e": 9,
+   "h": 20,
+   "xa": 3.2,
+   "phia": "C",
+   "nhan": {
+    "a": "15 cm",
+    "b": "19 cm",
+    "e": "9 cm",
+    "S": "340 cm²",
+    "St": null
+   }
+  }
+ },
+ {
+  "id": "TH11",
+  "dang": "NDB03604",
+  "mau": "th_S_tg",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang MNPQ có đáy bé MN dài 9 cm, đáy lớn QP dài 20 cm và diện tích hình thang MNPQ là $174\\,cm^2$. Kéo dài đáy lớn QP về phía P một đoạn PK dài 9,5 cm thì được tam giác NPK (như hình vẽ). Tính diện tích tam giác NPK.",
+  "dap_an": "$57\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác NPK có đáy PK nằm trên đường thẳng QP và đỉnh N nằm trên đáy kia của hình thang, nên chiều cao của tam giác NPK ứng với đáy PK bằng chiều cao của hình thang MNPQ.\n\n**Bước 1.** Tìm chiều cao của hình thang: lấy diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác NPK ứng với đáy PK.\n\n**Bước 3.** Tính diện tích tam giác NPK: đáy PK nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Tìm chiều cao hình thang phải chia cho TỔNG hai đáy, không chia cho một đáy.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của hình thang MNPQ là: $174\\times 2:(9+20)=12\\,(cm)$\n\nChiều cao này cũng là chiều cao của tam giác NPK ứng với đáy PK.\n\nDiện tích tam giác NPK là: $9,5\\times 12:2=57\\,(cm^2)$\n\nĐáp số: $57\\,cm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "Q",
+    "K"
+   ],
+   "a": 9,
+   "b": 20,
+   "e": 9.5,
+   "h": 12,
+   "xa": 7.7,
+   "phia": "C",
+   "nhan": {
+    "a": "9 cm",
+    "b": "20 cm",
+    "e": "9,5 cm",
+    "S": "174 cm²",
+    "St": null
+   }
+  }
+ },
+ {
+  "id": "TH12",
+  "dang": "NDB03604",
+  "mau": "th_tim_doan",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 17 cm, đáy lớn DC dài 25 cm và diện tích hình thang ABCD là $420\\,cm^2$. Kéo dài đáy lớn DC về phía C một đoạn CE thì được tam giác BCE, diện tích tam giác BCE là $120\\,cm^2$ (như hình vẽ). Tính độ dài đoạn CE.",
+  "dap_an": "$12\\,cm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác BCE có đáy CE nằm trên đường thẳng DC và đỉnh B nằm trên đáy kia của hình thang, nên chiều cao của tam giác BCE ứng với đáy CE bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của hình thang: lấy diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác BCE ứng với đáy CE.\n\n**Bước 3.** Tìm đáy CE: lấy diện tích tam giác BCE nhân 2 rồi chia cho chiều cao.\n\n**Chú ý:** Hai diện tích trong đề là của hai hình khác nhau: 420 của hình thang, 120 của tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của hình thang ABCD là: $420\\times 2:(17+25)=20\\,(cm)$\n\nChiều cao này cũng là chiều cao của tam giác BCE ứng với đáy CE.\n\nĐộ dài đoạn CE là: $120\\times 2:20=12\\,(cm)$\n\nĐáp số: $12\\,cm$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 17,
+   "b": 25,
+   "e": 12,
+   "h": 20,
+   "xa": 4.8,
+   "phia": "C",
+   "nhan": {
+    "a": "17 cm",
+    "b": "25 cm",
+    "e": null,
+    "S": "420 cm²",
+    "St": "120 cm²"
+   }
+  }
+ },
+ {
+  "id": "TH13",
+  "dang": "NDB03604",
+  "mau": "th_tim_doan",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang MNPQ có đáy bé MN dài 8 cm, đáy lớn QP dài 18 cm và diện tích hình thang MNPQ là $195\\,cm^2$. Kéo dài đáy lớn QP về phía P một đoạn PK thì được tam giác NPK, diện tích tam giác NPK là $60\\,cm^2$ (như hình vẽ). Tính độ dài đoạn PK.",
+  "dap_an": "$8\\,cm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác NPK có đáy PK nằm trên đường thẳng QP và đỉnh N nằm trên đáy kia của hình thang, nên chiều cao của tam giác NPK ứng với đáy PK bằng chiều cao của hình thang MNPQ.\n\n**Bước 1.** Tìm chiều cao của hình thang: lấy diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác NPK ứng với đáy PK.\n\n**Bước 3.** Tìm đáy PK: lấy diện tích tam giác NPK nhân 2 rồi chia cho chiều cao.\n\n**Chú ý:** Hai diện tích trong đề là của hai hình khác nhau: 195 của hình thang, 60 của tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của hình thang MNPQ là: $195\\times 2:(8+18)=15\\,(cm)$\n\nChiều cao này cũng là chiều cao của tam giác NPK ứng với đáy PK.\n\nĐộ dài đoạn PK là: $60\\times 2:15=8\\,(cm)$\n\nĐáp số: $8\\,cm$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "Q",
+    "K"
+   ],
+   "a": 8,
+   "b": 18,
+   "e": 8,
+   "h": 15,
+   "xa": 6,
+   "phia": "C",
+   "nhan": {
+    "a": "8 cm",
+    "b": "18 cm",
+    "e": null,
+    "S": "195 cm²",
+    "St": "60 cm²"
+   }
+  }
+ },
+ {
+  "id": "TH14",
+  "dang": "NDB03604",
+  "mau": "th_tim_doan",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 10,5 dm, đáy lớn DC dài 17,5 dm và diện tích hình thang ABCD là $175\\,dm^2$. Kéo dài đáy lớn DC về phía D một đoạn DE thì được tam giác ADE, diện tích tam giác ADE là $62,5\\,dm^2$ (như hình vẽ). Tính độ dài đoạn DE.",
+  "dap_an": "$10\\,dm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ADE có đáy DE nằm trên đường thẳng DC và đỉnh A nằm trên đáy kia của hình thang, nên chiều cao của tam giác ADE ứng với đáy DE bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của hình thang: lấy diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của tam giác ADE ứng với đáy DE.\n\n**Bước 3.** Tìm đáy DE: lấy diện tích tam giác ADE nhân 2 rồi chia cho chiều cao.\n\n**Chú ý:** Hai diện tích trong đề là của hai hình khác nhau: 175 của hình thang, 62,5 của tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của hình thang ABCD là: $175\\times 2:(10,5+17,5)=12,5\\,(dm)$\n\nChiều cao này cũng là chiều cao của tam giác ADE ứng với đáy DE.\n\nĐộ dài đoạn DE là: $62,5\\times 2:12,5=10\\,(dm)$\n\nĐáp số: $10\\,dm$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 10.5,
+   "b": 17.5,
+   "e": 10,
+   "h": 12.5,
+   "xa": 2.45,
+   "phia": "D",
+   "nhan": {
+    "a": "10,5 dm",
+    "b": "17,5 dm",
+    "e": null,
+    "S": "175 dm²",
+    "St": "62,5 dm²"
+   }
+  }
+ },
+ {
+  "id": "TH15",
+  "dang": "NDB03604",
+  "mau": "th_S_moi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 10 cm, đáy lớn DC dài 16 cm. Kéo dài đáy lớn DC về phía C một đoạn CE dài 8 cm thì được hình thang mới ABED. Biết diện tích tam giác BCE là $32\\,cm^2$ (như hình vẽ). Tính diện tích hình thang ABED.",
+  "dap_an": "$136\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác BCE có đáy CE nằm trên đường thẳng DC và đỉnh B nằm trên đáy kia của hình thang, nên chiều cao của tam giác BCE ứng với đáy CE bằng chiều cao của hình thang ABCD. Hình thang mới ABED cũng có chiều cao đó, đáy lớn là DE.\n\n**Bước 1.** Tìm chiều cao của tam giác BCE: lấy diện tích nhân 2 rồi chia cho đáy CE.\n\n**Bước 2.** Tính đáy lớn DE của hình thang mới: lấy DC cộng với CE.\n\n**Bước 3.** Tính diện tích hình thang ABED: tổng hai đáy AB và DE nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề hỏi hình thang MỚI ABED nên đáy lớn phải là DE (24 cm), không phải DC.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác BCE ứng với đáy CE là: $32\\times 2:8=8\\,(cm)$\n\nChiều cao này cũng là chiều cao của hình thang ABED.\n\nĐộ dài đáy lớn DE của hình thang ABED là: $16+8=24\\,(cm)$\n\nDiện tích hình thang ABED là: $(10+24)\\times 8:2=136\\,(cm^2)$\n\nĐáp số: $136\\,cm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 10,
+   "b": 16,
+   "e": 8,
+   "h": 8,
+   "xa": 4.8,
+   "phia": "C",
+   "nhan": {
+    "a": "10 cm",
+    "b": "16 cm",
+    "e": "8 cm",
+    "S": null,
+    "St": "32 cm²"
+   }
+  }
+ },
+ {
+  "id": "TH16",
+  "dang": "NDB03604",
+  "mau": "th_S_moi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 9 dm, đáy lớn DC dài 20 dm. Kéo dài đáy lớn DC về phía D một đoạn DM dài 11 dm thì được hình thang mới ABCM. Biết diện tích tam giác ADM là $110\\,dm^2$ (như hình vẽ). Tính diện tích hình thang ABCM.",
+  "dap_an": "$400\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ADM có đáy DM nằm trên đường thẳng DC và đỉnh A nằm trên đáy kia của hình thang, nên chiều cao của tam giác ADM ứng với đáy DM bằng chiều cao của hình thang ABCD. Hình thang mới ABCM cũng có chiều cao đó, đáy lớn là MC.\n\n**Bước 1.** Tìm chiều cao của tam giác ADM: lấy diện tích nhân 2 rồi chia cho đáy DM.\n\n**Bước 2.** Tính đáy lớn MC của hình thang mới: lấy DC cộng với DM.\n\n**Bước 3.** Tính diện tích hình thang ABCM: tổng hai đáy AB và MC nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề hỏi hình thang MỚI ABCM nên đáy lớn phải là MC (31 dm), không phải DC.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác ADM ứng với đáy DM là: $110\\times 2:11=20\\,(dm)$\n\nChiều cao này cũng là chiều cao của hình thang ABCM.\n\nĐộ dài đáy lớn MC của hình thang ABCM là: $20+11=31\\,(dm)$\n\nDiện tích hình thang ABCM là: $(9+31)\\times 20:2=400\\,(dm^2)$\n\nĐáp số: $400\\,dm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 9,
+   "b": 20,
+   "e": 11,
+   "h": 20,
+   "xa": 2.75,
+   "phia": "D",
+   "nhan": {
+    "a": "9 dm",
+    "b": "20 dm",
+    "e": "11 dm",
+    "S": null,
+    "St": "110 dm²"
+   }
+  }
+ },
+ {
+  "id": "TH17",
+  "dang": "NDB03604",
+  "mau": "th_S_moi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang MNPQ có đáy bé MN dài 6 dm, đáy lớn QP dài 12 dm. Kéo dài đáy lớn QP về phía P một đoạn PK dài 4 dm thì được hình thang mới MNKQ. Biết diện tích tam giác NPK là $12,8\\,dm^2$ (như hình vẽ). Tính diện tích hình thang MNKQ.",
+  "dap_an": "$70,4\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác NPK có đáy PK nằm trên đường thẳng QP và đỉnh N nằm trên đáy kia của hình thang, nên chiều cao của tam giác NPK ứng với đáy PK bằng chiều cao của hình thang MNPQ. Hình thang mới MNKQ cũng có chiều cao đó, đáy lớn là QK.\n\n**Bước 1.** Tìm chiều cao của tam giác NPK: lấy diện tích nhân 2 rồi chia cho đáy PK.\n\n**Bước 2.** Tính đáy lớn QK của hình thang mới: lấy QP cộng với PK.\n\n**Bước 3.** Tính diện tích hình thang MNKQ: tổng hai đáy MN và QK nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề hỏi hình thang MỚI MNKQ nên đáy lớn phải là QK (16 dm), không phải QP.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác NPK ứng với đáy PK là: $12,8\\times 2:4=6,4\\,(dm)$\n\nChiều cao này cũng là chiều cao của hình thang MNKQ.\n\nĐộ dài đáy lớn QK của hình thang MNKQ là: $12+4=16\\,(dm)$\n\nDiện tích hình thang MNKQ là: $(6+16)\\times 6,4:2=70,4\\,(dm^2)$\n\nĐáp số: $70,4\\,dm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "Q",
+    "K"
+   ],
+   "a": 6,
+   "b": 12,
+   "e": 4,
+   "h": 6.4,
+   "xa": 4.8,
+   "phia": "C",
+   "nhan": {
+    "a": "6 dm",
+    "b": "12 dm",
+    "e": "4 dm",
+    "S": null,
+    "St": "12,8 dm²"
+   }
+  }
+ },
+ {
+  "id": "TH18",
+  "dang": "NDB03604",
+  "mau": "th_tim_day_be",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy lớn DC dài 17 cm và diện tích hình thang ABCD là $140\\,cm^2$. Kéo dài đáy lớn DC về phía D một đoạn DM dài 11 cm thì được tam giác ADM, diện tích tam giác ADM là $55\\,cm^2$ (như hình vẽ). Tính độ dài đáy bé AB.",
+  "dap_an": "$11\\,cm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ADM có đáy DM nằm trên đường thẳng DC và đỉnh A nằm trên đáy kia của hình thang, nên chiều cao của tam giác ADM ứng với đáy DM bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của tam giác ADM: lấy diện tích nhân 2 rồi chia cho đáy DM.\n\n**Bước 2.** Chiều cao đó là chiều cao của hình thang; lấy diện tích hình thang nhân 2 rồi chia cho chiều cao được tổng hai đáy.\n\n**Bước 3.** Lấy tổng hai đáy trừ đi đáy lớn DC.\n\n**Chú ý:** Đáy lớn DC dài 17 cm chưa tính đoạn kéo dài DM.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác ADM ứng với đáy DM là: $55\\times 2:11=10\\,(cm)$\n\nChiều cao này cũng là chiều cao của hình thang ABCD.\n\nTổng độ dài hai đáy của hình thang ABCD là: $140\\times 2:10=28\\,(cm)$\n\nĐộ dài đáy bé AB là: $28-17=11\\,(cm)$\n\nĐáp số: $11\\,cm$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 11,
+   "b": 17,
+   "e": 11,
+   "h": 10,
+   "xa": 1.5,
+   "phia": "D",
+   "nhan": {
+    "a": null,
+    "b": "17 cm",
+    "e": "11 cm",
+    "S": "140 cm²",
+    "St": "55 cm²"
+   }
+  }
+ },
+ {
+  "id": "TH19",
+  "dang": "NDB03604",
+  "mau": "th_tim_day_be",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang MNPQ có đáy lớn QP dài 18 cm và diện tích hình thang MNPQ là $120\\,cm^2$. Kéo dài đáy lớn QP về phía P một đoạn PK dài 8 cm thì được tam giác NPK, diện tích tam giác NPK là $32\\,cm^2$ (như hình vẽ). Tính độ dài đáy bé MN.",
+  "dap_an": "$12\\,cm$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác NPK có đáy PK nằm trên đường thẳng QP và đỉnh N nằm trên đáy kia của hình thang, nên chiều cao của tam giác NPK ứng với đáy PK bằng chiều cao của hình thang MNPQ.\n\n**Bước 1.** Tìm chiều cao của tam giác NPK: lấy diện tích nhân 2 rồi chia cho đáy PK.\n\n**Bước 2.** Chiều cao đó là chiều cao của hình thang; lấy diện tích hình thang nhân 2 rồi chia cho chiều cao được tổng hai đáy.\n\n**Bước 3.** Lấy tổng hai đáy trừ đi đáy lớn QP.\n\n**Chú ý:** Đáy lớn QP dài 18 cm chưa tính đoạn kéo dài PK.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác NPK ứng với đáy PK là: $32\\times 2:8=8\\,(cm)$\n\nChiều cao này cũng là chiều cao của hình thang MNPQ.\n\nTổng độ dài hai đáy của hình thang MNPQ là: $120\\times 2:8=30\\,(cm)$\n\nĐộ dài đáy bé MN là: $30-18=12\\,(cm)$\n\nĐáp số: $12\\,cm$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "Q",
+    "K"
+   ],
+   "a": 12,
+   "b": 18,
+   "e": 8,
+   "h": 8,
+   "xa": 3.6,
+   "phia": "C",
+   "nhan": {
+    "a": null,
+    "b": "18 cm",
+    "e": "8 cm",
+    "S": "120 cm²",
+    "St": "32 cm²"
+   }
+  }
+ },
+ {
+  "id": "TH20",
+  "dang": "NDB03604",
+  "mau": "th_van_S",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Một thửa ruộng hình thang có đáy bé dài 18 m, đáy lớn dài 30 m. Người ta mở rộng thửa ruộng bằng cách kéo dài đáy lớn thêm 12 m thì diện tích thửa ruộng tăng thêm $90\\,m^2$ (như hình vẽ). Tính diện tích thửa ruộng lúc đầu.",
+  "dap_an": "$360\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phần diện tích tăng thêm là một hình tam giác có đáy bằng đoạn kéo dài (12 m) và chiều cao bằng chiều cao của thửa ruộng hình thang.\n\n**Bước 1.** Tìm chiều cao của phần tăng thêm (hình tam giác): lấy diện tích tăng thêm nhân 2 rồi chia cho đoạn kéo dài.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của thửa ruộng hình thang.\n\n**Bước 3.** Tính diện tích thửa ruộng lúc đầu: tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề hỏi diện tích LÚC ĐẦU nên hai đáy là 18 m và 30 m, không cộng thêm đoạn kéo dài.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là hình tam giác có đáy 12 m và chiều cao bằng chiều cao của thửa ruộng.\n\nChiều cao của thửa ruộng là: $90\\times 2:12=15\\,(m)$\n\nDiện tích thửa ruộng lúc đầu là: $(18+30)\\times 15:2=360\\,(m^2)$\n\nĐáp số: $360\\,m^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": null,
+   "a": 18,
+   "b": 30,
+   "e": 12,
+   "h": 15,
+   "xa": 8.4,
+   "phia": "C",
+   "nhan": {
+    "a": "18 m",
+    "b": "30 m",
+    "e": "12 m",
+    "S": null,
+    "St": "90 m²"
+   }
+  }
+ },
+ {
+  "id": "TH21",
+  "dang": "NDB03604",
+  "mau": "th_van_S",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Một mảnh vườn hình thang có đáy bé dài 15 m, đáy lớn dài 20 m. Người ta mở rộng mảnh vườn bằng cách kéo dài đáy lớn thêm 12 m thì diện tích mảnh vườn tăng thêm $108\\,m^2$ (như hình vẽ). Tính diện tích mảnh vườn lúc đầu.",
+  "dap_an": "$315\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phần diện tích tăng thêm là một hình tam giác có đáy bằng đoạn kéo dài (12 m) và chiều cao bằng chiều cao của mảnh vườn hình thang.\n\n**Bước 1.** Tìm chiều cao của phần tăng thêm (hình tam giác): lấy diện tích tăng thêm nhân 2 rồi chia cho đoạn kéo dài.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của mảnh vườn hình thang.\n\n**Bước 3.** Tính diện tích mảnh vườn lúc đầu: tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề hỏi diện tích LÚC ĐẦU nên hai đáy là 15 m và 20 m, không cộng thêm đoạn kéo dài.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là hình tam giác có đáy 12 m và chiều cao bằng chiều cao của mảnh vườn.\n\nChiều cao của mảnh vườn là: $108\\times 2:12=18\\,(m)$\n\nDiện tích mảnh vườn lúc đầu là: $(15+20)\\times 18:2=315\\,(m^2)$\n\nĐáp số: $315\\,m^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": null,
+   "a": 15,
+   "b": 20,
+   "e": 12,
+   "h": 18,
+   "xa": 3.5,
+   "phia": "C",
+   "nhan": {
+    "a": "15 m",
+    "b": "20 m",
+    "e": "12 m",
+    "S": null,
+    "St": "108 m²"
+   }
+  }
+ },
+ {
+  "id": "TH22",
+  "dang": "NDB03604",
+  "mau": "th_van_S",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Một khu đất hình thang có đáy bé dài 15,5 m, đáy lớn dài 20,5 m. Người ta mở rộng khu đất bằng cách kéo dài đáy lớn thêm 11 m thì diện tích khu đất tăng thêm $55\\,m^2$ (như hình vẽ). Tính diện tích khu đất lúc đầu.",
+  "dap_an": "$180\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phần diện tích tăng thêm là một hình tam giác có đáy bằng đoạn kéo dài (11 m) và chiều cao bằng chiều cao của khu đất hình thang.\n\n**Bước 1.** Tìm chiều cao của phần tăng thêm (hình tam giác): lấy diện tích tăng thêm nhân 2 rồi chia cho đoạn kéo dài.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của khu đất hình thang.\n\n**Bước 3.** Tính diện tích khu đất lúc đầu: tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đề hỏi diện tích LÚC ĐẦU nên hai đáy là 15,5 m và 20,5 m, không cộng thêm đoạn kéo dài.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là hình tam giác có đáy 11 m và chiều cao bằng chiều cao của khu đất.\n\nChiều cao của khu đất là: $55\\times 2:11=10\\,(m)$\n\nDiện tích khu đất lúc đầu là: $(15,5+20,5)\\times 10:2=180\\,(m^2)$\n\nĐáp số: $180\\,m^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": null,
+   "a": 15.5,
+   "b": 20.5,
+   "e": 11,
+   "h": 10,
+   "xa": 3.5,
+   "phia": "C",
+   "nhan": {
+    "a": "15,5 m",
+    "b": "20,5 m",
+    "e": "11 m",
+    "S": null,
+    "St": "55 m²"
+   }
+  }
+ },
+ {
+  "id": "TH23",
+  "dang": "NDB03604",
+  "mau": "th_van_day",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Một khu đất hình thang có diện tích $270\\,m^2$, đáy bé dài 13 m. Nếu kéo dài đáy lớn thêm 10 m thì diện tích khu đất tăng thêm $90\\,m^2$ (như hình vẽ). Tính độ dài đáy lớn của khu đất lúc đầu.",
+  "dap_an": "$17\\,m$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phần diện tích tăng thêm là một hình tam giác có đáy bằng đoạn kéo dài (10 m) và chiều cao bằng chiều cao của khu đất hình thang.\n\n**Bước 1.** Tìm chiều cao của phần tăng thêm (hình tam giác): lấy diện tích tăng thêm nhân 2 rồi chia cho đoạn kéo dài.\n\n**Bước 2.** Lấy diện tích khu đất nhân 2 rồi chia cho chiều cao được tổng hai đáy.\n\n**Bước 3.** Lấy tổng hai đáy trừ đi đáy bé.\n\n**Chú ý:** Diện tích nhân 2 rồi chia cho chiều cao mới ra TỔNG hai đáy, còn phải trừ đáy bé.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là hình tam giác có đáy 10 m và chiều cao bằng chiều cao của khu đất.\n\nChiều cao của khu đất là: $90\\times 2:10=18\\,(m)$\n\nTổng độ dài hai đáy của khu đất là: $270\\times 2:18=30\\,(m)$\n\nĐộ dài đáy lớn của khu đất lúc đầu là: $30-13=17\\,(m)$\n\nĐáp số: $17\\,m$.",
+  "hinh": {
+   "loai": "th",
+   "ten": null,
+   "a": 13,
+   "b": 17,
+   "e": 10,
+   "h": 18,
+   "xa": 2.8,
+   "phia": "C",
+   "nhan": {
+    "a": "13 m",
+    "b": null,
+    "e": "10 m",
+    "S": "270 m²",
+    "St": "90 m²"
+   }
+  }
+ },
+ {
+  "id": "TH24",
+  "dang": "NDB03604",
+  "mau": "th_van_day",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Một ao cá hình thang có diện tích $216\\,m^2$, đáy bé dài 8 m. Nếu kéo dài đáy lớn thêm 9 m thì diện tích ao cá tăng thêm $72\\,m^2$ (như hình vẽ). Tính độ dài đáy lớn của ao cá lúc đầu.",
+  "dap_an": "$19\\,m$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phần diện tích tăng thêm là một hình tam giác có đáy bằng đoạn kéo dài (9 m) và chiều cao bằng chiều cao của ao cá hình thang.\n\n**Bước 1.** Tìm chiều cao của phần tăng thêm (hình tam giác): lấy diện tích tăng thêm nhân 2 rồi chia cho đoạn kéo dài.\n\n**Bước 2.** Lấy diện tích ao cá nhân 2 rồi chia cho chiều cao được tổng hai đáy.\n\n**Bước 3.** Lấy tổng hai đáy trừ đi đáy bé.\n\n**Chú ý:** Diện tích nhân 2 rồi chia cho chiều cao mới ra TỔNG hai đáy, còn phải trừ đáy bé.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là hình tam giác có đáy 9 m và chiều cao bằng chiều cao của ao cá.\n\nChiều cao của ao cá là: $72\\times 2:9=16\\,(m)$\n\nTổng độ dài hai đáy của ao cá là: $216\\times 2:16=27\\,(m)$\n\nĐộ dài đáy lớn của ao cá lúc đầu là: $27-8=19\\,(m)$\n\nĐáp số: $19\\,m$.",
+  "hinh": {
+   "loai": "th",
+   "ten": null,
+   "a": 8,
+   "b": 19,
+   "e": 9,
+   "h": 16,
+   "xa": 7.7,
+   "phia": "C",
+   "nhan": {
+    "a": "8 m",
+    "b": null,
+    "e": "9 m",
+    "S": "216 m²",
+    "St": "72 m²"
+   }
+  }
+ },
+ {
+  "id": "TH25",
+  "dang": "NDB03604",
+  "mau": "th_tu_moi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 9 cm, đáy lớn DC dài 21 cm. Kéo dài đáy lớn DC về phía C một đoạn CM dài 12 cm thì được hình thang mới ABMD, diện tích hình thang ABMD là $252\\,cm^2$ (như hình vẽ). Tính diện tích tam giác BCM.",
+  "dap_an": "$72\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình thang mới ABMD có hai đáy AB, DM và có chiều cao bằng chiều cao của tam giác BCM ứng với đáy CM.\n\n**Bước 1.** Tính đáy lớn DM của hình thang mới: lấy DC cộng với CM.\n\n**Bước 2.** Tìm chiều cao của hình thang ABMD: lấy diện tích nhân 2 rồi chia cho tổng hai đáy AB và DM.\n\n**Bước 3.** Tính diện tích tam giác BCM: đáy CM nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Diện tích 252 là của hình thang MỚI nên tổng hai đáy phải tính với DM, không phải DC.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài đáy lớn DM của hình thang ABMD là: $21+12=33\\,(cm)$\n\nChiều cao của hình thang ABMD là: $252\\times 2:(9+33)=12\\,(cm)$\n\nChiều cao này cũng là chiều cao của tam giác BCM ứng với đáy CM.\n\nDiện tích tam giác BCM là: $12\\times 12:2=72\\,(cm^2)$\n\nĐáp số: $72\\,cm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 9,
+   "b": 21,
+   "e": 12,
+   "h": 12,
+   "xa": 8.4,
+   "phia": "C",
+   "nhan": {
+    "a": "9 cm",
+    "b": "21 cm",
+    "e": "12 cm",
+    "S": null,
+    "St": null
+   }
+  }
+ },
+ {
+  "id": "TH26",
+  "dang": "NDB03604",
+  "mau": "th_tu_moi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 13 m, đáy lớn DC dài 18 m. Kéo dài đáy lớn DC về phía C một đoạn CM dài 11 m thì được hình thang mới ABMD, diện tích hình thang ABMD là $294\\,m^2$ (như hình vẽ). Tính diện tích tam giác BCM.",
+  "dap_an": "$77\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình thang mới ABMD có hai đáy AB, DM và có chiều cao bằng chiều cao của tam giác BCM ứng với đáy CM.\n\n**Bước 1.** Tính đáy lớn DM của hình thang mới: lấy DC cộng với CM.\n\n**Bước 2.** Tìm chiều cao của hình thang ABMD: lấy diện tích nhân 2 rồi chia cho tổng hai đáy AB và DM.\n\n**Bước 3.** Tính diện tích tam giác BCM: đáy CM nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Diện tích 294 là của hình thang MỚI nên tổng hai đáy phải tính với DM, không phải DC.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài đáy lớn DM của hình thang ABMD là: $18+11=29\\,(m)$\n\nChiều cao của hình thang ABMD là: $294\\times 2:(13+29)=14\\,(m)$\n\nChiều cao này cũng là chiều cao của tam giác BCM ứng với đáy CM.\n\nDiện tích tam giác BCM là: $11\\times 14:2=77\\,(m^2)$\n\nĐáp số: $77\\,m^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "a": 13,
+   "b": 18,
+   "e": 11,
+   "h": 14,
+   "xa": 3,
+   "phia": "C",
+   "nhan": {
+    "a": "13 m",
+    "b": "18 m",
+    "e": "11 m",
+    "S": null,
+    "St": null
+   }
+  }
+ },
+ {
+  "id": "TH27",
+  "dang": "NDB03604",
+  "mau": "th_keo_day_be",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang MNPQ có đáy bé MN dài 15 cm, đáy lớn QP dài 19 cm. Kéo dài đáy bé MN về phía N một đoạn NK dài 10 cm thì được tam giác NKP, diện tích tam giác NKP là $100\\,cm^2$ (như hình vẽ). Tính diện tích hình thang MNPQ.",
+  "dap_an": "$340\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác NKP có đáy NK nằm trên đường thẳng MN và đỉnh P nằm trên đáy kia của hình thang, nên chiều cao của tam giác NKP ứng với đáy NK bằng chiều cao của hình thang MNPQ.\n\n**Bước 1.** Tìm chiều cao của tam giác NKP ứng với đáy NK: lấy diện tích nhân 2 rồi chia cho NK.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của hình thang MNPQ.\n\n**Bước 3.** Tính diện tích hình thang: tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Lần này đoạn kéo dài nằm trên đáy bé; đáy của tam giác NKP vẫn là đoạn kéo dài NK, chiều cao vẫn là chiều cao hình thang.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác NKP ứng với đáy NK là: $100\\times 2:10=20\\,(cm)$\n\nChiều cao này cũng là chiều cao của hình thang MNPQ.\n\nDiện tích hình thang MNPQ là: $(15+19)\\times 20:2=340\\,(cm^2)$\n\nĐáp số: $340\\,cm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "Q",
+    "K"
+   ],
+   "a": 15,
+   "b": 19,
+   "e": 10,
+   "h": 20,
+   "xa": 1.4,
+   "phia": "B",
+   "nhan": {
+    "a": "15 cm",
+    "b": "19 cm",
+    "e": "10 cm",
+    "S": null,
+    "St": "100 cm²"
+   }
+  }
+ },
+ {
+  "id": "TH28",
+  "dang": "NDB03604",
+  "mau": "th_keo_day_be",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang MNPQ có đáy bé MN dài 17 m, đáy lớn QP dài 22 m. Kéo dài đáy bé MN về phía N một đoạn NK dài 11 m thì được tam giác NKP, diện tích tam giác NKP là $77\\,m^2$ (như hình vẽ). Tính diện tích hình thang MNPQ.",
+  "dap_an": "$273\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác NKP có đáy NK nằm trên đường thẳng MN và đỉnh P nằm trên đáy kia của hình thang, nên chiều cao của tam giác NKP ứng với đáy NK bằng chiều cao của hình thang MNPQ.\n\n**Bước 1.** Tìm chiều cao của tam giác NKP ứng với đáy NK: lấy diện tích nhân 2 rồi chia cho NK.\n\n**Bước 2.** Chiều cao đó cũng là chiều cao của hình thang MNPQ.\n\n**Bước 3.** Tính diện tích hình thang: tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Lần này đoạn kéo dài nằm trên đáy bé; đáy của tam giác NKP vẫn là đoạn kéo dài NK, chiều cao vẫn là chiều cao hình thang.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tam giác NKP ứng với đáy NK là: $77\\times 2:11=14\\,(m)$\n\nChiều cao này cũng là chiều cao của hình thang MNPQ.\n\nDiện tích hình thang MNPQ là: $(17+22)\\times 14:2=273\\,(m^2)$\n\nĐáp số: $273\\,m^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "M",
+    "N",
+    "P",
+    "Q",
+    "K"
+   ],
+   "a": 17,
+   "b": 22,
+   "e": 11,
+   "h": 14,
+   "xa": 1.75,
+   "phia": "B",
+   "nhan": {
+    "a": "17 m",
+    "b": "22 m",
+    "e": "11 m",
+    "S": null,
+    "St": "77 m²"
+   }
+  }
+ },
+ {
+  "id": "TH29",
+  "dang": "NDB03604",
+  "mau": "th_hai_y",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 13 dm, đáy lớn DC dài 21 dm. Kéo dài đáy lớn DC về phía D một đoạn DE dài 11 dm thì được tam giác ADE, diện tích tam giác ADE là $82,5\\,dm^2$ (như hình vẽ).\na) Tính chiều cao của hình thang ABCD.\nb) Tính diện tích hình thang ABCD.",
+  "dap_an": "a) $15\\,dm$; b) $255\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ADE có đáy DE nằm trên đường thẳng DC và đỉnh A nằm trên đáy kia của hình thang, nên chiều cao của tam giác ADE ứng với đáy DE bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của tam giác ADE ứng với đáy DE: lấy diện tích nhân 2 rồi chia cho DE.\n\n**Bước 2.** Chiều cao đó chính là chiều cao của hình thang ABCD (ý a).\n\n**Bước 3.** Tính diện tích hình thang: tổng hai đáy nhân với chiều cao rồi chia cho 2 (ý b).\n\n**Chú ý:** Quên nhân diện tích tam giác với 2 trước khi chia thì chiều cao chỉ còn một nửa.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Chiều cao của tam giác ADE ứng với đáy DE là: $82,5\\times 2:11=15\\,(dm)$\n\nChiều cao này cũng là chiều cao của hình thang ABCD. Vậy chiều cao của hình thang ABCD là 15 dm.\n\nb) Diện tích hình thang ABCD là: $(13+21)\\times 15:2=255\\,(dm^2)$\n\nĐáp số: a) $15\\,dm$; b) $255\\,dm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 13,
+   "b": 21,
+   "e": 11,
+   "h": 15,
+   "xa": 2,
+   "phia": "D",
+   "nhan": {
+    "a": "13 dm",
+    "b": "21 dm",
+    "e": "11 dm",
+    "S": null,
+    "St": "82,5 dm²"
+   }
+  }
+ },
+ {
+  "id": "TH30",
+  "dang": "NDB03604",
+  "mau": "th_hai_y",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB dài 12 cm, đáy lớn DC dài 20 cm. Kéo dài đáy lớn DC về phía C một đoạn CE dài 10 cm thì được tam giác BCE, diện tích tam giác BCE là $100\\,cm^2$ (như hình vẽ).\na) Tính chiều cao của hình thang ABCD.\nb) Tính diện tích hình thang ABCD.",
+  "dap_an": "a) $20\\,cm$; b) $320\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác BCE có đáy CE nằm trên đường thẳng DC và đỉnh B nằm trên đáy kia của hình thang, nên chiều cao của tam giác BCE ứng với đáy CE bằng chiều cao của hình thang ABCD.\n\n**Bước 1.** Tìm chiều cao của tam giác BCE ứng với đáy CE: lấy diện tích nhân 2 rồi chia cho CE.\n\n**Bước 2.** Chiều cao đó chính là chiều cao của hình thang ABCD (ý a).\n\n**Bước 3.** Tính diện tích hình thang: tổng hai đáy nhân với chiều cao rồi chia cho 2 (ý b).\n\n**Chú ý:** Quên nhân diện tích tam giác với 2 trước khi chia thì chiều cao chỉ còn một nửa.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Chiều cao của tam giác BCE ứng với đáy CE là: $100\\times 2:10=20\\,(cm)$\n\nChiều cao này cũng là chiều cao của hình thang ABCD. Vậy chiều cao của hình thang ABCD là 20 cm.\n\nb) Diện tích hình thang ABCD là: $(12+20)\\times 20:2=320\\,(cm^2)$\n\nĐáp số: a) $20\\,cm$; b) $320\\,cm^2$.",
+  "hinh": {
+   "loai": "th",
+   "ten": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 12,
+   "b": 20,
+   "e": 10,
+   "h": 20,
+   "xa": 4.8,
+   "phia": "C",
+   "nhan": {
+    "a": "12 cm",
+    "b": "20 cm",
+    "e": "10 cm",
+    "S": null,
+    "St": "100 cm²"
+   }
+  }
+ }
+]
