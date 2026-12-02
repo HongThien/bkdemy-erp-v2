@@ -576,7 +576,8 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
                             </div>
                           )}
                           {moiNl && <NguLieuBlock nl={nl[maNl!]} />}
-                          <CauThe soTay={laSoTay} nguon={nguon[c.ma_cau]} daSoTay={daSoTay[c.ma_cau]} deId={id} khoi={d.khoi} nx={nxCau.cua(monTuKho(c.kho), c.ma_cau)} onCanSua={(t) => { nxCau.vaNX(t); flash(true, `Đã gửi nhận xét ${c.ma_cau} — chờ Claude sửa`) }} c={c} mon={d.mon} so={i + 1} nd={nd[c.ma_cau]} tenDang={tenDang} moi={moi[c.ma_cau]} onChonMoi={() => setPickMoi(c)} loi={loiCua.get(c.ma_cau) ?? []} ghiChu={ghiChu[c.ma_cau] ?? []} nhan={nhanGoc[c.ma_cau]} nhom={gr ? { y: gr.y, dan: gr.dan } : undefined}
+                          <CauThe soTay={laSoTay} nguon={nguon[c.ma_cau]} daSoTay={daSoTay[c.ma_cau]} deId={id} khoi={d.khoi}
+                            onDaDay={(tenSo, mas) => setDaSoTay((s) => { const r = { ...s }; for (const m of mas) r[m] = [...(r[m] ?? []), tenSo]; return r })} nx={nxCau.cua(monTuKho(c.kho), c.ma_cau)} onCanSua={(t) => { nxCau.vaNX(t); flash(true, `Đã gửi nhận xét ${c.ma_cau} — chờ Claude sửa`) }} c={c} mon={d.mon} so={i + 1} nd={nd[c.ma_cau]} tenDang={tenDang} moi={moi[c.ma_cau]} onChonMoi={() => setPickMoi(c)} loi={loiCua.get(c.ma_cau) ?? []} ghiChu={ghiChu[c.ma_cau] ?? []} nhan={nhanGoc[c.ma_cau]} nhom={gr ? { y: gr.y, dan: gr.dan } : undefined}
                             dau={i === 0} cuoi={i === cs.length - 1}
                             soDong={soDong[c.ma_cau] ?? dongMacDinhDeThi(c.loai_cau)} onSoDong={(n) => datSoDong({ [c.ma_cau]: n })}
                             cot={ch.colByCau?.[c.ma_cau] ?? 1} onCot={(n) => luuCh({ colByCau: { [c.ma_cau]: n } })}
@@ -757,9 +758,9 @@ function DongCaPhan({ onDat, toi }: { onDat: (n: number) => void; toi?: boolean 
     <ODong value="" onDat={onDat} title="Gõ số rồi Enter: đặt số dòng kẻ cho MỌI câu tự luận / trả lời ngắn của phần này (bản in)" /></label>
 }
 
-function CauThe({ soTay, nguon, daSoTay, deId, khoi, c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nhom, dau, cuoi, soDong, onSoDong, cot, onCot, cheDo, onCheDo, onChonDang, onSua, onBo, onDoiCho, nx, onCanSua }: {
+function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nhom, dau, cuoi, soDong, onSoDong, cot, onCot, cheDo, onCheDo, onChonDang, onSua, onBo, onDoiCho, nx, onCanSua }: {
   nx?: TrangThaiNX; onCanSua: (t: TrangThaiNX) => void
-  soTay?: boolean; nguon?: string; daSoTay?: string[]; deId: string; khoi: string
+  soTay?: boolean; nguon?: string; daSoTay?: string[]; deId: string; khoi: string; onDaDay: (tenSo: string, mas: string[]) => void
   c: DeThiCau; mon: string; so: number; nd?: NoiDungCau; tenDang: Record<string, string>; moi?: DangMoi; onChonMoi: () => void; loi: LoiDeThi[]; ghiChu: string[]; nhan?: string; nhom?: { y: string; dan: string }; dau: boolean; cuoi: boolean
   soDong: number; onSoDong: (n: number) => void
   cot: number; onCot: (n: number) => void; cheDo: CheDoHinh; onCheDo: (v: CheDoHinh) => void
@@ -783,7 +784,7 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, c, mon, so, nd, tenDang, mo
         {(nhom || nhan) && <span className="text-[11px] text-slate-400">câu {so} của {soTay ? 'mục' : 'đề'}</span>}
         <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-600">{LOAI_TEN[c.loai_cau ?? ''] ?? c.loai_cau}</span>
         <span className="font-mono text-[10px] text-slate-400">{c.ma_cau}</span>
-        {!c.xoa && <NutSoTay maCau={c.ma_cau} da={daSoTay} opts={{ tuDe: deId, khoi }} />}
+        {!c.xoa && <NutSoTay maCau={c.ma_cau} da={daSoTay} opts={{ tuDe: deId, khoi, onXong: (k) => onDaDay(k.ten, k.them) }} />}
         {!soTay && <span className="text-[11px] text-slate-400">{c.diem} đ</span>}
         {c.da_duyet && <span className="text-[11px] text-emerald-600">✓ kho chuẩn</span>}
         {thieuGiai && <span className="rounded bg-rose-50 px-1.5 py-0.5 text-[11px] text-rose-700">chưa có lời giải</span>}
