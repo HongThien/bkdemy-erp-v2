@@ -99,7 +99,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
   - **Buổi đã xếp của tuần cũ mà không diễn ra** ⇒ huỷ buổi, case đóng "Ca huỷ —" (như cũ).
   - **Giữ lại:** case có em **đã có mặt** chờ TA hoàn tất (nợ, như Sau giờ 21/11) · case đã xếp buổi từ thứ Hai này trở đi.
   - Mức: reset không đụng; 01h `_bt_muc_het_tuan` đưa em về L0 khi không còn case mở / lượt duyệt trong tuần.
-  - **Hiệu lực từ thứ Hai 07/12/2026** (chốt cứng trong hàm): hôm áp 02/12 có 35 case chưa xếp đều của tuần 16/11 và 23/11, tuần 30/11 chưa có lượt duyệt nào — chạy ngay sẽ xoá sạch hàng Cần xếp giữa tuần. Mig `202612021446`. Hạn 14 ngày (`btyeu_het_han`) còn đăng ký nhưng sau reset tuần không còn gì để đóng — gỡ khi có lệnh.
+  - **Hiệu lực ngay 02/12 (Thùy: "reset luôn bây giờ đi").** Mốc "từ 07/12" tôi đặt lúc đầu đã gỡ (mig `202612021451`); lượt chạy tay 14:5x ngày 02/12 đóng **35 case** chưa xếp của tuần 16/11 và 23/11 (K6 1 · K7 2 · K8 3 · K9 5 · K10 3 · K11 6 · K12 15), còn 2 case em đã có mặt từ 03/10 (kẹt cũ §12.2 mục 3). Mig `202612021446`. Hạn 14 ngày (`btyeu_het_han`) còn đăng ký nhưng sau reset tuần không còn gì để đóng — gỡ khi có lệnh.
 - **⭐ HUỶ VÌ KHÔNG XẾP ĐƯỢC (Thùy 02/12 — "cần có nút huỷ, khi HS bận không đi học được").** Trước 02/12 nút huỷ chỉ có cho em **đã xếp** (✕ ở Lịch phòng · Huỷ buổi); em còn ở Cần xếp mà PH báo bận thì chỉ có cách hạ L0 "hết yếu" (sai nghĩa) hoặc nằm đủ 14 ngày rồi hết hạn. Nay: nút **Huỷ — không xếp được** trên thẻ em ở tab Cần xếp (Bổ trợ › Yếu › Xếp) và trên dòng em Yếu trong hàng chờ của Lịch phòng; **bắt buộc lý do** (HS bận, không đi được tuần này · PH không đồng ý · Không liên lạc được PH · Không còn ca phù hợp · Khác). Hệ quả theo đúng luật "mọi huỷ đều mất lượt": case đóng `ket_qua = 'bo'`, ghi chú đóng bắt đầu **"Không xếp được —"** + lý do, ghi người đóng; em rời Cần xếp, không xếp lại trong tuần. **Không đụng mức** (không phải "hết yếu" — mức tự về L0 cuối tuần theo `_bt_muc_het_tuan`). Em đã có buổi chờ học ⇒ hàm từ chối, huỷ ở chính buổi đó. Hàm `fn_btyeu_huy_khong_xep(case, lý do)` (mig `202612021434`); control dùng chung `botro/HuyKhongXep.tsx`. Tiền tố ghi chú phân biệt hai loại rơi: "Ca huỷ —" (đã xếp rồi huỷ) · "Không xếp được —" (chưa từng xếp) — dùng cho số "chốt mà không chạy" (§12.0 câu 3) khi làm.
 - Sau giờ (L1) đã như vậy từ trước: vắng không bù, 1 lần / em / tuần (§7.2).
 - **Không còn khái niệm "vòng" (Thùy 23/11).** Mỗi tuần em chỉ một lượt xếp, không quay về Cần xếp, không retest ⇒ không có "vòng 2 / vòng 3" của một em. Thẻ ở màn Xếp / Trạng thái ca chỉ hiện giai đoạn (Đang bổ trợ · Hoàn thành), không đếm vòng. Cột `bo_tro_yeu.case_truoc_id` vẫn giữ làm lịch sử các case nối nhau, nhưng không còn đếm ra số (mig `202611231525` gỡ khoá `vong` khỏi `fn_btyeu_case_xep_lich` · `fn_btyeu_chi_tiet_case` · `_phong_hoi_cc_bo_tro_case`). Chữ "vòng" trong tên cũ "Duyệt 2 vòng" (§2, đã bỏ 13/11) là chuyện khác.
@@ -109,7 +109,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 | `ket_qua` | Khi nào | Số 30 ngày |
 |---|---|---|
 | `day_xong` | TA bấm **Hoàn tất ca** | 51 |
-| `het_han` | **Hết tuần mà chưa xếp được — reset 00:00 thứ Hai (Thùy 02/12, ghi chú "Hết tuần — chưa xếp được…")**; trước 07/12: case mở quá 14 ngày mà không có ca đang học (Thùy 26/10) | 60 |
+| `het_han` | **Hết tuần mà chưa xếp được — reset 00:00 thứ Hai (Thùy 02/12, ghi chú "Hết tuần — chưa xếp được…")**; trước 02/12: case mở quá 14 ngày mà không có ca đang học (Thùy 26/10) | 60 |
 | `bo` | Hạ L0 (hết yếu / dừng) · reset duyệt lại · **không xếp được — HS bận / PH không đồng ý… (Thùy 02/12, ghi chú "Không xếp được —…")** · **buổi bị huỷ — em không đến / PH từ chối / trung tâm huỷ ca (Thùy 23/11, ghi chú "Ca huỷ —…")** | 30 |
 
 **Luật kết luận đang có hiệu lực:**
@@ -144,7 +144,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 
 ### 7.1 Yếu — ca khối (L2 · L3 · L4)
 - Theo §3–§6. Dạng trong case có nguồn: `duyet` (lúc duyệt) · `tay` · `may` · `bao_dong`. Dạng bị xoá / gộp ở bản đồ ⇒ case tự đổi sang dạng nhận hoặc đóng dạng (`_btyeu_dong_bo_dang_ban_do`).
-- ~~Hạn 14 ngày: `fn_btyeu_het_han_xu_ly`~~ — từ 07/12 thay bằng **reset 00:00 thứ Hai** (`_btyeu_reset_tuan`, §5, Thùy 02/12).
+- ~~Hạn 14 ngày: `fn_btyeu_het_han_xu_ly`~~ — từ 02/12 thay bằng **reset 00:00 thứ Hai** (`_btyeu_reset_tuan`, §5, Thùy 02/12).
 - Hiện (17/11): 54 case đang mở, 31 đã có buổi chờ học.
 - Huỷ buổi ⇒ case đóng, không về Cần xếp (§5, Thùy 23/11). Đo 23/11 trước khi áp: 14 case `dang_xu` (đều L2+) đã có buổi huỷ và không còn buổi sống — migration KHÔNG đụng dòng cũ; đóng chúng là việc riêng chờ Thùy.
 
