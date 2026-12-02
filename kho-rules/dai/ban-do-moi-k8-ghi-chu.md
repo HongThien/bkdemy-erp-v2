@@ -165,13 +165,13 @@ Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<ch
 - `NDB03860` (giải và biện luận): hai ví dụ chưa có kiểu "tìm $m$ để vô nghiệm / vô số nghiệm / có nghiệm duy nhất" như mô tả dạng — kho thật không có câu như vậy ở mức dễ. `NDB03885` VD1 là tam giác tạo bởi HAI đường thẳng và trục tung (đã thêm một câu vào Chú ý để nối với phương pháp). `NDB03878`: cả hai ví dụ là đọc hệ số góc, chưa có ví dụ góc nhọn / tù.
 - Phương án trắc nghiệm có / không dấu chấm cuối giữ như đề gốc nên chưa đều.
 
-### I.3 Xác suất `NCD00282` — ĐỀ XUẤT 01/12, CHƯA GHI DB (chờ Thùy nói "ghi")
+### I.3 Xác suất `NCD00282` — ĐÃ GHI DB 02/12 (Thùy nói "Ghi")
 
-- **Soạn:** lý thuyết 2 nhóm (`NNB02378–02379`) + 14 dạng (`NDB03890–03903`, mỗi dạng `##PP` + `##CY`) · ví dụ 14 dạng × 2 = 28. Tệp nháp `k8-hk2-lt/xac-suat.txt`, bản xem trước `xac-suat.html`. Chạy thử chỉ đọc 01/12: sẽ ghi 30 ô, bỏ qua 0 (30 ô đang trống). Ghi bằng `lt-vd.mjs ghi xac-suat.txt` sau khi Thùy nói "ghi".
+- **Soạn:** lý thuyết 2 nhóm (`NNB02378–02379`) + 14 dạng (`NDB03890–03903`, mỗi dạng `##PP` + `##CY`) · ví dụ 14 dạng × 2 = 28. Tệp nháp `k8-hk2-lt/xac-suat.txt`, bản xem trước `xac-suat.html`. Ghi 02/12 14:28 bằng `lt-vd.mjs ghi xac-suat.txt` (chỉ ô đang trống, có `ghi.lock`, đợi lượt ghi của k7 và k5 xong): 30 ô · bỏ qua 0. Đọc lại DB: 30/30 ô khớp nguyên văn tệp nháp; Phân thức 35/35 và Phương trình + hàm số 77/77 vẫn khớp; `NCD00279` · `NCD00283` vẫn 0 lý thuyết / 0 ví dụ. Từ đây sửa nội dung thì sửa trên ERP — lệnh `ghi` không đè ô đã có chữ.
 - **Dây chuyền:** gom câu thật theo dạng (mục J) → 2 trạm Sonnet soạn mỗi trạm một nhóm (giao việc `bk-kho-lam-viec\de-thi\toanmath\_ban-do-k8\lt\_giao-lt-xs.md`) → cổng `lt-vd.mjs kiem` đạt → 2 trạm soát độc lập đếm / tính lại 28 ví dụ bằng máy (liệt kê bằng Python) và so với câu nguồn → điều phối áp 33 chỗ sửa. Tệp soát: `lt/soat-NNB02378.md`, `lt/soat-NNB02379.md` trong thư mục làm việc.
 - **Kết quả soát:** không ví dụ nào sai đáp số. Sửa nặng nhất ở lý thuyết: Chú ý của `NDB03890` gộp chữ O thành một kết quả nhưng tách từng chiếc bút, hai tiêu chuẩn mâu thuẫn, và không cảnh báo rằng sau khi gộp thì các kết quả không còn đồng khả năng — đã viết lại. Nhiều câu "càng gần" đổi thành "thường càng gần (gần bằng, không phải bằng)". Phương pháp `NDB03898` ghi rõ "yêu cầu trừ 1"; lời giải ví dụ 1 viết lại bằng phản chứng.
 
-**Cần Thùy xem:**
+**Cần Thùy xem (đã lên DB, sửa trên ERP nếu cần):**
 - **Ví dụ TỰ SOẠN:** `NDB03898` VD1 (bi đỏ / xanh / vàng, cần 3 viên cùng màu, đáp số 7) · `NDB03897` VD2 (hộp 15 bóng, thêm bóng đen để xác suất $\dfrac{2}{5}$, hỏi thêm bao nhiêu — đáp số 5) thay câu thật B071-05 Bài 15 vì đề gốc mơ hồ (không rõ các quả thêm có đen không, và không hỏi "thêm bao nhiêu" như tên dạng) · `NDB03899` VD2 (hộp 4 bóng, 50 lần lấy, tìm số lần của màu còn lại) thay B012-12 vì câu đó đã dùng ở `NDB03900`.
 - **Hình đã tả bằng lời:** `NDB03894` cả hai ví dụ (đĩa 8 phần bằng nhau ghi $1$ đến $8$) — không gắn hình, đề tả đủ để làm.
 - **CẦN HÌNH — ô ví dụ chưa gắn được hình biểu đồ:** `NDB03903` cả hai ví dụ (số liệu đọc từ biểu đồ đã chuyển thành bảng trong đề; số lấy từ lời giải và ghi chú của câu nguồn).
