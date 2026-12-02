@@ -104,3 +104,8 @@ Sau này: nối thẻ ↔ `ma_dang` (nhiều-nhiều) để từ thẻ bấm san
   `_sotay_muc_json` trả `hinh_ve`.
 - App: `HinhBangMa` (tải chậm — gói riêng ~35 KB gzip, chỉ nạp khi mở mục có hình). ERP tab Hình: ô sửa mã + xem trước; "đã vẽ" = có ảnh HOẶC có mã.
 - Kiểm: `node scripts/sotay-khtn/kiem-hinh-ve.mjs` (vẽ mọi mã trong DB, 109/109). Toán dùng chung được các kiểu `dothi`, `sodo`… (cú pháp ở đầu từng module trong hinhVe.js).
+
+## 11. Sổ tay ÔN TẬP — tài liệu chuyên đề có mục kiến thức (Thùy 02/12)
+
+- Màn Sổ tay kiến thức có thêm khối **"Sổ tay ôn tập"** ở màn gốc: các tài liệu Chuyên đề mà thầy cô bật "Hiện trên app học sinh" (đúng môn, khối tài liệu ≤ lớp em). Bấm tài liệu ⇒ Phần → mục; bấm mục ⇒ màn đọc (thẻ phương pháp · ví dụ · kiến thức cần nhớ…), có Mục trước / Mục sau.
+- Dữ liệu, quyền, builder, bản in: `spec-builder.md` §7c. Hàm: `hs_sotay_tl_ds(mon)` · `hs_sotay_tl_muc(id)` (mig `202612021605`). Khác mục sổ tay ở §7 (bảng `sotay_cong_thuc`, có duyệt): sổ tay ôn tập là văn bản của tài liệu, bật / tắt cả tài liệu.

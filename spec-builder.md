@@ -72,6 +72,7 @@
 | `dang` · `btvn` | mã dạng cũ / bài học Hình (`HH…`) | luyện · BTVN | bản đồ cũ · phần Học của giáo trình Hình |
 | `ontap` | mã dạng cũ | ôn tập | BTVN bản đồ cũ |
 | `hl_mo_hinh` · `hl_khac` · `hl_btvn` | mô hình / bài Hình–Luyện | bài trọn ý | giáo trình Hình (Luyện) · chuyên đề Hình |
+| `van_ban` | — | không (tên mục ở `tieu_de`, nội dung theo thẻ ở `noi_dung`) | **mục kiến thức** của một Phần trong chuyên đề (§7c) |
 | `custom` | — | câu | ET (1 phần) · MT · đề thi (mỗi phần đề) · đề test |
 
 Số hiển thị (Nhóm 2 · Dạng bài 2.3 · Câu 5) **suy lúc in**, không lưu (Thùy 17/10). Ngoại lệ đang có: `tai_lieu.stt_lop` + tiêu đề "Buổi N" của bản chép (§12 L8).
@@ -248,6 +249,17 @@ Không in tên / mô tả / lý thuyết chuyên đề; builder không hiện ch
 - **Builder = màn soạn đề thi `DeThiSoan` ở chế độ sổ tay** (`fn_de_thi_cau` nhận cả `so_tay`): cây Mục → bài · sửa tại chỗ · ↑↓ · bỏ bài · thêm câu có sẵn · thêm / xoá / đổi tên mục · cấu hình in từng câu (dòng kẻ · 2 cột · chế độ hình · cỡ ảnh) · tự lưu. **Bỏ:** duyệt · giao · điểm · thông tin đề · cảnh báo dạng. **Thêm:** lời giải **mở sẵn** · dòng **Nguồn** (`fn_tl_nguon_cau` — đề thi chứa câu đó) · nhãn + đếm **"chưa có lời giải"** (cảnh báo, không chặn).
 - **In = `DeThiPrintView`**: mặc định **Đề + lời giải** (công tắc "Chỉ đề"), "Bài N. (nguồn)", không ô họ tên / điểm. Kho tài liệu hiện loại "Sổ tay bài tập" với In / In nhanh / Copy link (sửa ở lá Sổ tay — như đề thi).
 - **Chưa làm (đợt sau, chờ lệnh):** bài **Hình–Luyện** (`HLB…`, bài trọn ý) vào sổ tay · **học sinh mở sổ tay trên app HS** (gán sổ tay cho lớp + màn theo style HS) — hiện HS xem bằng bản in / link PDF · kéo thả đổi chỗ (màn soạn đề thi mới có ↑↓ — nợ chung với Kho đề thi, §2.1b) · xoá sổ tay trên màn · đẩy nhiều câu một lượt (hàm đã nhận mảng, màn chưa có ô tick).
+
+## 7c. Mục kiến thức trong Chuyên đề — "Sổ tay kiến thức" (Thùy 02/12, mig `202612021605`)
+
+- **Vì sao:** sổ tay kiến thức (phương pháp + ví dụ theo từng dạng, vd "Sổ tay kiến thức học kì 1" khối 9) là VĂN BẢN không gắn dạng bài nào trên bản đồ, lại trộn Đại và Hình trong một cuốn ⇒ không đi qua khung nhóm → dạng bài → câu. Thùy chốt: lưu ở Chuyên đề, một tài liệu chung, vừa in vừa lên app học sinh.
+- **Dữ liệu:** mục = một dòng `tai_lieu_phan` `loai_phan='van_ban'`, con của Phần (`cha_id` → dòng `buoi`), `tieu_de` = tên mục, `noi_dung` = văn bản theo thẻ `##PP / ##VD / ##TC / ##CY / ##NX` (`spec-ban-do-toan` §8.2). CHECK: mục luôn có Phần + tên + nội dung (thiếu = không có dòng). Hình trong mục = ảnh `![](…)` trên một dòng riêng. Mục **không có nhánh** ⇒ một chuyên đề Đại vẫn chứa được mục kiến thức của Hình.
+- **Ghi:** chỉ qua `fn_tl_vb_ghi` (tạo / sửa, trả dòng vừa ghi) · `fn_tl_vb_xoa` · `fn_tl_vb_xep` — cổng nhân sự, chỉ tài liệu `chuyen_de`, từ chối bản lưu trữ, luôn bump `tai_lieu.updated_at`. `fn_tl_bdm_noi_dung` trả thêm `van_ban[]` cho mỗi Phần.
+- **Builder** (`bdm/MucVanBan.tsx`, chỉ hiện khi `laChuyenDe`): khối "📝 Mục kiến thức" đứng TRƯỚC các nhóm bài của Phần; ô soạn + xem trước cạnh nhau (cùng trình hiển thị với ô Lý thuyết bản đồ và bản in); ▲▼ đổi chỗ, vá tại chỗ. Cây trái liệt kê mục.
+- **In** (`PrintView` › `DocBdm`): mỗi mục = tiêu đề + `LyThuyetBody`, in trước các nhóm bài; ô "Lý thuyết: Không in cả file" tắt luôn mục kiến thức.
+- **App học sinh:** ô "📱 Hiện trên app học sinh" trên thanh builder (`cau_hinh.hienHS`). Bật ⇒ học sinh có lớp ≥ khối của tài liệu, đúng môn, thấy tài liệu ở **Sổ tay kiến thức › Sổ tay ôn tập** (`hs_sotay_tl_ds` chỉ trả tên; bấm mục nào gọi `hs_sotay_tl_muc` mục đó, có Mục trước / Mục sau). Chỉ MỤC KIẾN THỨC lên app; bài tập của chuyên đề không lên.
+- **Đã có:** "Sổ tay kiến thức học kì 1" Toán 9 — 4 Phần, 33 mục (nguồn + script ghi: `kho-rules/dai/lo/k9-so-tay-hk1/`). Phần Hình còn lại Thùy đưa sau ⇒ thêm thành Phần 5 ngay trên builder.
+- **Chưa làm:** tìm kiếm trong sổ tay ôn tập (ô tìm của màn Sổ tay chưa quét mục này) · kéo thả mục (đang ▲▼) · chèn ảnh bằng nút trong ô soạn (đang gõ `![](…)`).
 
 ## 8. Đề thi trên app (Kho đề thi)
 

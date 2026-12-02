@@ -10,8 +10,9 @@ import { listLop, type Lop } from '../../../lib/nhansu'
 import {
   noiDung, datBuoi, datCau, goiY, datCoPhan, xoaBuoi, cauCuaBuoi, loiDoc, SO_LUYEN_MAC_DINH, SO_BTVN_MAC_DINH, SO_LUI_MAC_DINH,
   btvnKhung, datCauLui, boPhanLui, luiGoiY, luiGoiYBuoi, type KhungBtvn, type KhungLui, type KhungO,
-  type NoiDung, type NdBuoi, type NdNhom, type ChonBuoi,
+  type NoiDung, type NdBuoi, type NdNhom, type ChonBuoi, type NdVanBan,
 } from '../../../lib/tailieuBdm'
+import MucVanBan from './MucVanBan'
 import { LOAI_CAU, khucY, deCuaY, type CauHoi } from '../../../lib/kho/api'
 import type { CheDoHinh } from '../../../lib/kho/hinhGiaoTrinh'
 import { MathText, DeY, Shell, Field, inp } from '../../kho/ui'
@@ -132,6 +133,8 @@ export default function BuilderBanDoMoi({ id, onClose, laChuyenDe = false }: { i
       })),
     } : p)
   }
+  // Mục văn bản của 1 Phần (chuyên đề): MucVanBan đã ghi DB, ở đây chỉ vá đúng Phần đó.
+  const vaVanBan = (buoiId: string, ds: NdVanBan[]) => { setNd((p) => p ? { ...p, buoi: p.buoi.map((b) => b.id === buoiId ? { ...b, van_ban: ds } : b) } : p); markSaved() }
   const lam = async (f: () => Promise<void>) => { setBao(null); try { await f() } catch (e) { setBao(loiDoc(e)) } }
 
   // ── BTVN 3 phần: nạp khung + chép phần luyện lại vào nd (để né trùng khi gợi ý / chọn câu ở phần khác) ──
@@ -267,6 +270,12 @@ export default function BuilderBanDoMoi({ id, onClose, laChuyenDe = false }: { i
           <button disabled={chiXem} onClick={() => { const tat = ch.inLyThuyet === false && ch.inViDu === false; void saveCh({ inLyThuyet: tat, inViDu: tat }) }}
             className={`whitespace-nowrap rounded-md border px-3 py-1.5 text-[12.5px] font-medium disabled:opacity-40 ${ch.inLyThuyet === false && ch.inViDu === false ? 'border-amber-400 bg-amber-50 text-amber-800' : 'border-slate-300 text-slate-600 hover:bg-slate-50'}`}
             title="Không in lý thuyết và ví dụ — chỉ in bài luyện. Bấm lại để in như cũ (theo từng nhóm / dạng).">{ch.inLyThuyet === false && ch.inViDu === false ? '✓ Chỉ in bài luyện' : '🚫 Ẩn lý thuyết + ví dụ'}</button>
+          {/* Chuyên đề có mục kiến thức ⇒ cho học sinh đọc trong app HS › Sổ tay kiến thức (chỉ phần mục kiến thức; lớp ≤ lớp em). Tắt là ẩn ngay. */}
+          {laChuyenDe && (
+            <label className="flex cursor-pointer items-center gap-1.5 whitespace-nowrap text-[12.5px] text-slate-600" title="Bật: học sinh từ khối này trở lên thấy các MỤC KIẾN THỨC của chuyên đề trong app học sinh › Sổ tay kiến thức. Bài tập không hiện.">
+              <input type="checkbox" checked={ch.hienHS === true} disabled={chiXem} onChange={(e) => saveCh({ hienHS: e.target.checked })} />📱 Hiện trên app học sinh
+            </label>
+          )}
           <button onClick={() => setInAll(true)} className={`whitespace-nowrap rounded-md bg-indigo-600 px-4 py-1.5 text-sm font-medium text-white shadow-sm hover:bg-indigo-500`}>🖨 Xem / Xuất PDF</button>
           {!chiXem && (
             <label className="flex items-center gap-1.5 text-[12px] text-slate-500">Màu
@@ -296,14 +305,16 @@ export default function BuilderBanDoMoi({ id, onClose, laChuyenDe = false }: { i
                     <span className="text-[14px]">🗓️</span>
                     <input defaultValue={b.tieu_de ?? ''} disabled={chiXem} onBlur={(e) => { const v = e.target.value.trim(); if (v && v !== b.tieu_de) doiTenBuoi(b, v) }}
                       className="w-[220px] rounded-md border border-transparent bg-transparent px-1.5 py-1 text-[15px] font-bold text-indigo-800 outline-none hover:border-slate-200 focus:border-indigo-400 focus:bg-white" />
-                    <span className="text-[12px] text-slate-400">{b.nhom.length} nhóm · {b.nhom.reduce((s, n) => s + n.dang_bai.length, 0)} dạng bài</span>
+                    <span className="text-[12px] text-slate-400">{(b.van_ban?.length ?? 0) > 0 ? `${b.van_ban!.length} mục kiến thức · ` : ''}{b.nhom.length} nhóm · {b.nhom.reduce((s, n) => s + n.dang_bai.length, 0)} dạng bài</span>
                     {ngayKeHoach.get(b.id) && <span title="Giáo trình tuần: buổi này đã lên kế hoạch cho ca của lớp ngày này (sửa nhóm / dạng ở đây là sửa luôn kế hoạch)" className="shrink-0 rounded-full bg-blue-100 px-2 py-0.5 text-[11.5px] font-semibold text-blue-700">📅 {THU[(tuDate(ngayKeHoach.get(b.id)!).getDay() + 6) % 7]} {ddmm(ngayKeHoach.get(b.id)!)}</span>}
                     <button onClick={() => setXemBuoi(b.id)} title={`Xem nhanh bản in CHỈ ${nhan} này`} className="ml-auto shrink-0 whitespace-nowrap rounded-md border border-indigo-200 bg-white px-2.5 py-1 text-[12px] font-medium text-indigo-600 hover:bg-indigo-50">👁 Xem {nhan}</button>
                     {!chiXem && <button onClick={() => setBoChon(b)} className="shrink-0 whitespace-nowrap rounded-md bg-indigo-600 px-2.5 py-1 text-[12px] font-medium text-white hover:bg-indigo-500">+ Chọn nhóm / dạng bài</button>}
                     {!chiXem && <button onClick={() => boBuoi(b)} title={`Xoá ${nhan}`} className="rounded border border-slate-200 px-1.5 py-1 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600">✕</button>}
                   </div>
                   <div className="space-y-4 p-4">
-                    {b.nhom.length === 0 && <div className="text-[12px] italic text-slate-400">Chưa có nhóm — bấm “+ Chọn nhóm / dạng bài”.</div>}
+                    {/* Chuyên đề: MỤC KIẾN THỨC (văn bản) đứng trước các nhóm bài — Thùy 02/12, sổ tay kiến thức */}
+                    {laChuyenDe && <MucVanBan buoiId={b.id} ds={b.van_ban ?? []} chiXem={chiXem} onDoi={(ds) => vaVanBan(b.id, ds)} />}
+                    {b.nhom.length === 0 && !(laChuyenDe && (b.van_ban?.length ?? 0) > 0) && <div className="text-[12px] italic text-slate-400">Chưa có nhóm — bấm “+ Chọn nhóm / dạng bài”{laChuyenDe ? ', hoặc “＋ Thêm mục kiến thức” để soạn lý thuyết' : ''}.</div>}
                     {cheXem === 'btvn' && !laChuyenDe && b.nhom.length > 0 && <div className="text-[12px] font-bold uppercase tracking-wide text-orange-600">① Bài của buổi này</div>}
                     {b.nhom.map((n, i) => (
                       <NhomCard key={n.phan_id} n={n} chiXem={chiXem} cauMap={cauMap} cfg={cauHinhCau} laChuyenDe={laChuyenDe} cheXem={cheXem}
@@ -692,6 +703,9 @@ function CayTrai({ nd, ten, nhan, onJump }: { nd: NoiDung; ten: string; nhan: st
         <div key={b.id} className="mb-1">
           <button onClick={() => onJump(b.id)} className={`${item} font-semibold text-indigo-700`}>🗓️ {b.tieu_de}</button>
           <div className="ml-2 border-l border-slate-100 pl-1">
+            {(b.van_ban ?? []).map((v) => (
+              <button key={v.phan_id} onClick={() => onJump(v.phan_id)} className={`${item} text-[12.5px] text-teal-700`}>📝 {v.tieu_de}</button>
+            ))}
             {b.nhom.map((n) => (
               <div key={n.phan_id}>
                 <button onClick={() => onJump(n.phan_id)} className={`${item} font-medium text-slate-700`}>Nhóm {n.stt}: {n.ten ?? '—'}</button>

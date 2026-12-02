@@ -662,6 +662,13 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
           return (
           <section key={b.id} className="pv-buoi gtbk">
             {b.tieu_de && <BuoiMasthead title={b.tieu_de} lopTen={lopTen} ngayPhat={ngayPhat} />}
+            {/* MỤC KIẾN THỨC của Phần (chuyên đề / sổ tay kiến thức, mig 202612021605): văn bản theo thẻ, in trước các nhóm bài. Tắt "Lý thuyết" cả file ⇒ không in. */}
+            {lt && (b.van_ban ?? []).map((v) => (
+              <section key={v.phan_id} className="pv-sec">
+                <h2 className="pv-h-bt">{v.tieu_de}</h2>
+                <LyThuyetBody text={v.noi_dung} />
+              </section>
+            ))}
             {b.nhom.map((n) => (
               <Fragment key={n.phan_id}>
                 <section className="pv-sec">

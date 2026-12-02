@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-623 bảng · 42 view · 0 enum · 522 trigger · 2122 function
+623 bảng · 42 view · 0 enum · 522 trigger · 2127 function
 
 ## _app_secrets
 
@@ -7399,7 +7399,7 @@ END |  |  |
 | id | uuid |  | gen_random_uuid() | PK |  |
 | tai_lieu_id | uuid |  |  | FK→tai_lieu.id |  |
 | thu_tu | integer |  | 0 |  |  |
-| loai_phan | text |  |  |  | `buoi` · `custom` · `dang` · `dang_bai` · `nhom` · `nhom_chua_phan` · `chua_khop` · `btvn` · `btvn_nhom` · `ontap` · `ontap_nhom` · `hl_mo_hinh` · `hl_khac` · `hl_btvn` · `lt_chuyen_de` |
+| loai_phan | text |  |  |  | `buoi` · `custom` · `dang` · `dang_bai` · `nhom` · `nhom_chua_phan` · `chua_khop` · `btvn` · `btvn_nhom` · `ontap` · `ontap_nhom` · `hl_mo_hinh` · `hl_khac` · `hl_btvn` · `lt_chuyen_de` · `van_ban` |
 | ref_ma | text | Y |  |  |  |
 | tieu_de | text | Y |  |  |  |
 | noi_dung | text | Y |  |  |  |
@@ -13896,6 +13896,9 @@ WITH luot AS (
 - `fn_tl_hl_noi_dung(p_tai_lieu uuid, p_buoi uuid DEFAULT NULL::uuid)` → jsonb
 - `fn_tl_hl_them_khoi_khac(p_tai_lieu uuid, p_buoi uuid)` → uuid
 - `fn_tl_nguon_cau(p_tai_lieu uuid)` → TABLE(ma_cau text, nguon text)
+- `fn_tl_vb_ghi(p_buoi uuid, p_phan uuid, p_tieu_de text, p_noi_dung text)` → jsonb
+- `fn_tl_vb_xep(p_buoi uuid, p_ids uuid[])` → void
+- `fn_tl_vb_xoa(p_phan uuid)` → void
 - `fn_tln_check(p_user text, p_key text)` → boolean
 - `fn_tln_normalize(p_val text)` → text
 - `fn_tong_quan_hs(p_hs uuid, p_mon text, p_ym text DEFAULT NULL::text)` → jsonb
@@ -14054,6 +14057,8 @@ WITH luot AS (
 - `hs_sotay_tim(p_tu_khoa text, p_mon text DEFAULT 'Toán'::text, p_nhanh text DEFAULT NULL::text, p_khoi text DEFAULT NULL::text, p_limit integer DEFAULT 20)` → jsonb
 - `hs_sotay_tim_ct(p_tu_khoa text, p_mon text DEFAULT NULL::text, p_khoi text DEFAULT NULL::text, p_limit integer DEFAULT 20)` → jsonb
 - `hs_sotay_tim_lt(p_tu_khoa text, p_mon text DEFAULT NULL::text, p_limit integer DEFAULT 20)` → jsonb
+- `hs_sotay_tl_ds(p_mon text)` → jsonb
+- `hs_sotay_tl_muc(p_muc uuid)` → jsonb
 - `hs_vao_ca_online(p_buoi uuid)` → jsonb
 - `hs_xep_hang_tu_luyen(p_khoi text)` → jsonb
 - `hs_xep_hang_tu_luyen(p_khoi text, p_mon text)` → jsonb
@@ -14570,6 +14575,7 @@ WITH luot AS (
 | ta_luong_lop | ta_luong_lop_hieu_luc_tu_check | `CHECK ((EXTRACT(day FROM hieu_luc_tu) = (1)::numeric))` |
 | ta_luong_lop | ta_luong_lop_muc_check | `CHECK ((muc >= (0)::numeric))` |
 | tai_lieu_phan | tai_lieu_phan_lui_bac_check | `CHECK ((lui_bac = ANY (ARRAY[1, 2])))` |
+| tai_lieu_phan | tai_lieu_phan_van_ban_du_check | `CHECK (((loai_phan <> 'van_ban'::text) OR ((cha_id IS NOT NULL) AND (btrim(COALESCE(tieu_de, ''::text)) <> ''::text) AND (btrim(COALESCE(noi_dung, ''::text)) <> ''::text))))` |
 | task_phat_trien | task_phat_trien_check | `CHECK ((nguoi_giao_id <> nguoi_lam_id))` |
 | task_phat_trien | task_phat_trien_check1 | `CHECK (((trang_thai = 'da_duyet'::text) = (ket_qua_pct IS NOT NULL)))` |
 | task_phat_trien | task_phat_trien_ket_qua_pct_check | `CHECK (((ket_qua_pct >= (0)::numeric) AND (ket_qua_pct <= (100)::numeric)))` |

@@ -19,10 +19,11 @@
 //   ở đây là đổi lựa chọn UI trong cùng ngữ cảnh, càng không được chớp trắng).
 // ============================================================================
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { MathText } from '../kho/ui'
+import { MathText, LT_CORE_CSS, LyThuyetBlocksPreview } from '../kho/ui'
 import { monCuaHS } from '../../lib/tuluyen'
 import {
-  soTayCay, soTayTim, soTayDang, SOTAY_NHANH, NHOM_TEN,
+  soTayCay, soTayTim, soTayDang, soTayTaiLieuDs, soTayTaiLieuMuc, SOTAY_NHANH, NHOM_TEN,
+  type SoTayTaiLieu, type SoTayTlMuc,
   type SoTayCay, type SoTayChuDe, type SoTayChuyenDe, type SoTayNhanh, type SoTayNhom,
   type SoTayTimRow, type SoTayNoiDung,
 } from '../../lib/sotay'
@@ -124,8 +125,10 @@ function Trong({ icon, title, mo_ta }: { t?: Theme; icon: string; title: string;
 // `timCt` (thẻ CÔNG THỨC, CEO 03/10) tuỳ chọn để mock cũ không vỡ — thiếu thì coi như không có thẻ nào.
 // `mucCay`/`muc` (MỤC SỔ TAY theo chủ đề — sổ tay KHTN 03/10) cũng tuỳ chọn: thiếu thì không có tab "Sổ tay".
 export type SoTayApi = { cay: typeof soTayCay; tim: typeof soTayTim; dang: typeof soTayDang; timCt?: typeof soTayTimCt; mon?: () => Promise<string | null>
-  mucCay?: typeof soTayMucCay; muc?: typeof soTayMuc }
-const API_THAT: SoTayApi = { cay: soTayCay, tim: soTayTim, dang: soTayDang, timCt: soTayTimCt, mon: monCuaHS, mucCay: soTayMucCay, muc: soTayMuc }
+  mucCay?: typeof soTayMucCay; muc?: typeof soTayMuc
+  // SỔ TAY ÔN TẬP (Thùy 02/12): tài liệu chuyên đề có mục kiến thức, thầy cô bật cho học sinh đọc — tuỳ chọn như trên.
+  tlDs?: typeof soTayTaiLieuDs; tlMuc?: typeof soTayTaiLieuMuc }
+const API_THAT: SoTayApi = { cay: soTayCay, tim: soTayTim, dang: soTayDang, timCt: soTayTimCt, mon: monCuaHS, mucCay: soTayMucCay, muc: soTayMuc, tlDs: soTayTaiLieuDs, tlMuc: soTayTaiLieuMuc }
 
 // ⚠ `e instanceof Error` KHÔNG bắt được lỗi Supabase: `supabase.rpc` trả `{ error }` là
 // PostgrestError — OBJECT THƯỜNG `{message, details, hint, code}`, không phải subclass của Error.
@@ -166,6 +169,10 @@ export default function SoTayHS({ gioiTinh, onXong, api = API_THAT }: {
   const [mucChuDe, setMucChuDe] = useState<string | null>(null)
   const [loiMuc, setLoiMuc] = useState<string | null>(null)
   const [loiTim, setLoiTim] = useState<string | null>(null) // tách khỏi `ketQua` — xem effect tìm
+  // SỔ TAY ÔN TẬP: danh sách tài liệu (chỉ tên) · tài liệu đang mở · mục đang đọc.
+  const [tlDs, setTlDs] = useState<SoTayTaiLieu[]>([])
+  const [tlMo, setTlMo] = useState<SoTayTaiLieu | null>(null)
+  const [tlMucMo, setTlMucMo] = useState<string | null>(null)
 
   // 01/10: bỏ đường lùi cứng 'Toán' — không xác định được môn thì báo, không tự mở sổ tay môn khác.
   useEffect(() => {
@@ -193,6 +200,14 @@ export default function SoTayHS({ gioiTinh, onXong, api = API_THAT }: {
     api.mucCay(mon)
       .then((c) => { if (huy) return; setMucCay(c); setMucChuDe(null); setChe((x) => x ?? (c.chu_de.length ? 'muc' : 'dang')) })
       .catch((e) => { ghiLoi('tải cây mục', e); if (!huy) { setLoiMuc(moTaLoi(e, 'Không tải được sổ tay.')); setChe((x) => x ?? 'dang') } })
+    return () => { huy = true }
+  }, [mon])
+
+  // Sổ tay ôn tập của môn — một lượt gọi nhẹ (chỉ tên). Lỗi thì không hiện khối này, phần còn lại của màn vẫn dùng được.
+  useEffect(() => {
+    if (!mon || !api.tlDs) return
+    let huy = false
+    api.tlDs(mon).then((ds) => { if (!huy) setTlDs(ds) }).catch((e) => ghiLoi('tải sổ tay ôn tập', e))
     return () => { huy = true }
   }, [mon])
 
@@ -236,6 +251,22 @@ export default function SoTayHS({ gioiTinh, onXong, api = API_THAT }: {
     }).filter((cd) => cd.con.length > 0)
   }, [cay, nhomLoc])
 
+  // Sổ tay ôn tập: đang đọc 1 mục → màn đọc; đang mở 1 tài liệu → danh sách phần / mục. Quay lại lùi đúng 1 bước.
+  if (tlMucMo && api.tlMuc) return <DocTlMuc id={tlMucMo} monMo={mon} api={api} onMo={setTlMucMo} onBack={() => setTlMucMo(null)} />
+  if (tlMo) {
+    return (
+      <Kung title={tlMo.ten} sub={`Lớp ${tlMo.khoi} · ${tlMo.phan.reduce((s, p) => s + p.muc.length, 0)} mục`} onBack={() => setTlMo(null)}>
+        <div className="mt-3 flex flex-col gap-2.5">
+          {tlMo.phan.map((p) => (
+            <div key={p.id} className="flex flex-col gap-2">
+              {p.tieu_de && <NhomHS>{p.tieu_de}</NhomHS>}
+              {p.muc.map((m) => <Dong key={m.id} ten={m.tieu_de} onClick={() => setTlMucMo(m.id)} />)}
+            </div>
+          ))}
+        </div>
+      </Kung>
+    )
+  }
   // Đang mở 1 dạng → màn đọc. Back về đúng chỗ cũ (duong/nhomLoc/q giữ nguyên trong state).
   if (mucMo.length) return <DocMuc key={mucMo[mucMo.length - 1].ma} r={mucMo[mucMo.length - 1]} monMo={mon} api={api} onMo={moMuc}
     onBack={() => setMucMo((s) => s.slice(0, -1))} />
@@ -289,6 +320,17 @@ export default function SoTayHS({ gioiTinh, onXong, api = API_THAT }: {
           <button onClick={() => setQ('')} className="absolute right-3 top-1/2 -translate-y-1/2 text-[16.5px]" style={{ color: MAU.muted }}>✕</button>
         )}
       </div>
+
+      {/* SỔ TAY ÔN TẬP (Thùy 02/12) — chỉ ở màn gốc, khi môn có tài liệu thầy cô bật cho học sinh. */}
+      {!dangSearch && !chuDe && !mucChuDe && tlDs.length > 0 && (
+        <div className="mt-3 flex flex-col gap-2">
+          <NhomHS>Sổ tay ôn tập</NhomHS>
+          {tlDs.map((tl) => (
+            <Dong key={tl.id} t={t} ten={tl.ten} phu={<NhanLop khoi={tl.khoi} />}
+              duoi={`${tl.phan.length} phần · ${tl.phan.reduce((s, p) => s + p.muc.length, 0)} mục`} onClick={() => setTlMo(tl)} />
+          ))}
+        </div>
+      )}
 
       {/* TAB Sổ tay / Dạng bài — chỉ khi môn có mục sổ tay đã duyệt (dữ liệu quyết định, không if theo môn). */}
       {!dangSearch && coMuc && (
@@ -439,6 +481,44 @@ function DocDang({ maDang, mon, nhanh, api, onBack }: { maDang: string; mon: str
           {/* MathText = đúng trình render lý thuyết của màn Kho/trang in: LaTeX $…$ + ảnh ![](url) — HS thấy y hệt bản thầy cô soạn. */}
           <div className="text-[16.5px] leading-[1.8]"><Chu>{d.noi_dung}</Chu></div>
         </TheDocHS>
+      )}
+    </ManDocHS>
+  )
+}
+
+// ── 1 MỤC của SỔ TAY ÔN TẬP — nội dung theo thẻ (phương pháp · ví dụ · kiến thức cần nhớ…), hiện bằng đúng trình hiển thị của bản in ─────────
+// Có nút Mục trước / Mục sau để em đọc liền một mạch; đổi mục không thoát màn đọc.
+function DocTlMuc({ id, monMo, api, onMo, onBack }: { id: string; monMo: string | null; api: SoTayApi; onMo: (id: string) => void; onBack: () => void }) {
+  const [d, setD] = useState<SoTayTlMuc | null | undefined>(undefined) // undefined = đang tải · null = không có
+  const [loi, setLoi] = useState<string | null>(null)
+  useEffect(() => {
+    if (!api.tlMuc) return
+    let huy = false
+    setLoi(null)   // giữ mục cũ trên màn tới khi có mục mới (không chớp trắng khi lật trang)
+    api.tlMuc(id)
+      .then((r) => { if (!huy) { setD(r); window.scrollTo(0, 0) } })
+      .catch((e) => { ghiLoi('mở mục sổ tay ' + id, e); if (!huy) { setD(null); setLoi(moTaLoi(e, 'Không mở được mục này.')) } })
+    return () => { huy = true }
+  }, [id])
+  const nutLat = 'min-w-0 flex-1 rounded-full px-4 py-2.5 text-[15px] font-bold transition active:scale-95'
+  const kieuLat = { background: 'var(--sk-doc-giay)', color: 'var(--sk-doc-ink)', boxShadow: '0 0 0 1px var(--sk-doc-line)' }
+  return (
+    <ManDocHS onBack={onBack} mau={mauDocMon(d?.mon ?? monMo)} duong={d ? ['Sổ tay', d.tai_lieu, d.phan].filter(Boolean).join(' · ') : 'Sổ tay'}>
+      {d === undefined && <TrongDocHS icon="📖" tieuDe="Đang mở…" />}
+      {d === null && <TrongDocHS icon={loi ? '⚠️' : '📭'} tieuDe={loi ? 'Không mở được' : 'Mục này không còn'} moTa={loi ?? 'Thầy cô đã đổi sổ tay. Em quay lại danh sách để chọn mục khác nhé.'} />}
+      {d && (
+        <>
+          <TheDocHS tieuDe={d.tieu_de} chip={<><ChipDocHS dac>Sổ tay</ChipDocHS><ChipDocHS>Lớp {d.khoi}</ChipDocHS>{d.phan && <ChipDocHS>{d.phan}</ChipDocHS>}</>}>
+            <style>{LT_CORE_CSS}</style>
+            <div className="overflow-x-auto text-[16.5px] leading-[1.8]"><LyThuyetBlocksPreview text={d.noi_dung} /></div>
+          </TheDocHS>
+          {(d.truoc || d.sau) && (
+            <div className="mt-4 flex gap-3">
+              {d.truoc ? <button onClick={() => onMo(d.truoc!)} className={nutLat} style={kieuLat}>← Mục trước</button> : <span className="flex-1" />}
+              {d.sau ? <button onClick={() => onMo(d.sau!)} className={nutLat} style={kieuLat}>Mục sau →</button> : <span className="flex-1" />}
+            </div>
+          )}
+        </>
       )}
     </ManDocHS>
   )

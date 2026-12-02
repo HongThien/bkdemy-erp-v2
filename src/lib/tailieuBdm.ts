@@ -32,7 +32,9 @@ export type NdNhom = {
 // on_tap = khối ÔN TẬP trong phiếu BTVN của lớp (loai_phan 'ontap_nhom') — giáo trình gốc luôn rỗng.
 // lui_bac có giá trị = phần LUYỆN LẠI buổi trước do máy xếp chồng (1 = buổi liền trước, 2 = buổi trước nữa — mig 202611131635); không có = ôn tập GV chọn tay.
 export type NdOnTap = { phan_id: string; id: string; ten: string | null; caus: string[]; lui_bac?: number | null; lui_buoi?: string | null }
-export type NdBuoi = { id: string; tieu_de: string | null; thu_tu: number; nhom: NdNhom[]; chua_khop: KhoiCau | null; on_tap?: NdOnTap[] }
+// van_ban = MỤC VĂN BẢN của Phần (chuyên đề — Thùy 02/12, sổ tay kiến thức): tên mục + nội dung theo thẻ ##PP/##VD… (spec-builder §7c). Đứng TRƯỚC các nhóm bài.
+export type NdVanBan = { phan_id: string; tieu_de: string; noi_dung: string }
+export type NdBuoi = { id: string; tieu_de: string | null; thu_tu: number; nhom: NdNhom[]; chua_khop: KhoiCau | null; on_tap?: NdOnTap[]; van_ban?: NdVanBan[] }
 export type NoiDung = {
   tai_lieu: { id: string; ten: string; khoi: string; mon: string; nhanh: string | null; ban_do: 'cu' | 'moi'; luu_tru_tu: string | null; cau_hinh: Record<string, unknown>; updated_at: string; lop_id?: string | null }
   buoi: NdBuoi[]
@@ -134,6 +136,23 @@ export async function dangBaiCuaNhom(nhomId: string): Promise<{ id: string; ten:
   const { data, error } = await supabase.from('tl_bdm_dang_bai_v').select('id, ten').eq('nhom_id', nhomId).order('thu_tu').order('id').limit(500)
   if (error) throw error
   return (data ?? []) as { id: string; ten: string }[]
+}
+
+// ── MỤC VĂN BẢN của Phần (chuyên đề) — ghi qua RPC một giao dịch (bump updated_at của tài liệu), mig 202612021605 ──
+/** phanId null ⇒ tạo mục mới ở cuối Phần; có ⇒ sửa tên + nội dung. Trả về dòng vừa ghi để màn vá tại chỗ. */
+export async function vbGhi(buoiId: string, phanId: string | null, tieuDe: string, noiDung: string): Promise<NdVanBan> {
+  const { data, error } = await supabase.rpc('fn_tl_vb_ghi', { p_buoi: buoiId, p_phan: phanId, p_tieu_de: tieuDe, p_noi_dung: noiDung })
+  if (error) throw error
+  return data as NdVanBan
+}
+export async function vbXoa(phanId: string): Promise<void> {
+  const { error } = await supabase.rpc('fn_tl_vb_xoa', { p_phan: phanId })
+  if (error) throw error
+}
+/** Xếp lại các mục của một Phần: ids = đủ các mục theo thứ tự mới. */
+export async function vbXep(buoiId: string, ids: string[]): Promise<void> {
+  const { error } = await supabase.rpc('fn_tl_vb_xep', { p_buoi: buoiId, p_ids: ids })
+  if (error) throw error
 }
 
 // ── Cờ in của 1 phần (CRUD dòng đơn) ──

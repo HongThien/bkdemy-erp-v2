@@ -69,7 +69,16 @@ const MOCK_CT: CtTimRow[] = [
   { ma: 's6-te-bao-dong-vat', mon: 'KHTN', nhanh: 'Sinh', loai: 'cq', ten: 'Tế bào động vật', khoi: '6', ten_chu_de: 'Tế bào',
     noi_dung: 'Tế bào động vật gồm màng tế bào, tế bào chất và nhân; không có thành tế bào, không có lục lạp.', hinh_ve: '[tebao:dv]' },
 ]
+const MOCK_TL_MUC: Record<string, { tieu_de: string; noi_dung: string }> = {
+  m1: { tieu_de: '1.6. Câu hỏi phụ — Dạng 2: Tìm x để A < M (A > M)', noi_dung: '##PP\nChuyển toàn bộ biểu thức sang vế trái rồi quy đồng.\nXét dấu tử và mẫu, giải bất phương trình với ẩn $\\sqrt{x}$.\nKết hợp điều kiện xác định và kết luận.\n\n##VD\nCho $Q = \\frac{1}{\\sqrt{x} + 2}$ với $x \\ge 0$. Tìm $x$ để $Q > \\frac{1}{9}$.\nBài giải:\n$Q > \\frac{1}{9} \\Leftrightarrow \\frac{7 - \\sqrt{x}}{9(\\sqrt{x} + 2)} > 0$.\nVì $9(\\sqrt{x} + 2) > 0$ nên $7 - \\sqrt{x} > 0 \\Leftrightarrow x < 49$.\nVậy $0 \\le x < 49$.\n\n##CY\nLuôn kết hợp với điều kiện xác định trước khi kết luận.' },
+  m2: { tieu_de: '3.2. Các từ khoá để lập bất phương trình', noi_dung: '##TC\n$\\begin{array}{|l|c|}\\hline \\textbf{Từ khoá trong đề bài} & \\textbf{Dấu} \\\\ \\hline \\text{"Ít nhất", "Tối thiểu"} & \\ge \\\\ \\hline \\text{"Nhiều nhất", "Không quá"} & \\le \\\\ \\hline \\end{array}$\n\n##NX\nĐọc kĩ từ khoá rồi mới chọn dấu.' },
+}
 const MOCK_API: SoTayApi = {
+  tlDs: async () => [{ id: 'tl1', ten: 'Sổ tay kiến thức học kì 1', khoi: '9', phan: [
+    { id: 'p1', tieu_de: 'Phần 1. Căn thức', muc: [{ id: 'm1', tieu_de: MOCK_TL_MUC.m1.tieu_de }] },
+    { id: 'p3', tieu_de: 'Phần 3. Giải bài toán bằng cách lập bất phương trình', muc: [{ id: 'm2', tieu_de: MOCK_TL_MUC.m2.tieu_de }] }] }],
+  tlMuc: async (id) => MOCK_TL_MUC[id] ? { id, ...MOCK_TL_MUC[id], phan: id === 'm1' ? 'Phần 1. Căn thức' : 'Phần 3. Giải bài toán bằng cách lập bất phương trình',
+    tai_lieu: 'Sổ tay kiến thức học kì 1', khoi: '9', mon: 'Toán', cap_nhat_at: '2026-12-02T09:00:00Z', ...(id === 'm1' ? { sau: 'm2' } : { truoc: 'm1' }) } : null,
   mon: async () => MOCK_CAY.mon,
   cay: async () => MOCK_CAY,
   timCt: async (q) => {

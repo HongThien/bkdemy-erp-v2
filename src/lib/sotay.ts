@@ -82,3 +82,22 @@ export async function soTayDang(maDang: string, mon: string, nhanh: SoTayNhanh):
   if (error) throw error
   return (data as SoTayNoiDung | null) ?? null
 }
+
+// ── SỔ TAY ÔN TẬP (Thùy 02/12): tài liệu Chuyên đề có MỤC KIẾN THỨC được bật "Hiện trên app học sinh" (mig 202612021605) ──
+// Danh sách chỉ trả TÊN (tài liệu → phần → mục); nội dung lấy khi em bấm vào từng mục. Lớp ≤ lớp em đang học môn đó — luật ở DB.
+export type SoTayTaiLieu = { id: string; ten: string; khoi: string; phan: { id: string; tieu_de: string | null; muc: { id: string; tieu_de: string }[] }[] }
+export type SoTayTlMuc = {
+  id: string; tieu_de: string; noi_dung: string; phan?: string
+  tai_lieu: string; khoi: string; mon: string; cap_nhat_at: string
+  truoc?: string; sau?: string   // mục liền trước / liền sau trong cùng tài liệu (vắng = hết)
+}
+export async function soTayTaiLieuDs(mon: string): Promise<SoTayTaiLieu[]> {
+  const { data, error } = await supabase.rpc('hs_sotay_tl_ds', { p_mon: mon })
+  if (error) throw error
+  return (data as SoTayTaiLieu[] | null) ?? []
+}
+export async function soTayTaiLieuMuc(id: string): Promise<SoTayTlMuc | null> {
+  const { data, error } = await supabase.rpc('hs_sotay_tl_muc', { p_muc: id })
+  if (error) throw error
+  return (data as SoTayTlMuc | null) ?? null
+}
