@@ -1,9 +1,6 @@
 -- ============================================================================
--- BẢN NHÁP — CHƯA ÁP. Để ở docs/ (KHÔNG ở supabase/migrations/) vì checkout dùng chung: phiên khác chạy `npm run migrate`
--- sẽ áp mọi file .sql đang treo trong thư mục migrations. Khi Thùy cho phép: `npm run new-migration kho_test_bang_ham`,
--- chép thân file này sang, chạy thử trong giao dịch rồi ROLLBACK, sau đó áp bằng `node scripts/migrate.mjs --only <file>`.
--- ----------------------------------------------------------------------------
--- kho_test_bang_ham  (đợt 1 của spec-kho-cau-hoi.md §16)
+-- 202612021525 — kho_test_bang_ham  (đợt 1 của spec-kho-cau-hoi.md §16)
+-- Soạn nháp ở docs/kho-test/ (commit 4a327974), Thùy cho áp 02/12; đã chạy thử trong giao dịch rồi ROLLBACK trước khi áp.
 -- ----------------------------------------------------------------------------
 -- VÌ SAO (không phải "làm gì" — đọc SQL là biết làm gì):
 --   Thùy 01/12: mỗi dạng bài của Đại · Hình–Học · Hình–Luyện cần thêm một KHO TEST bên cạnh Kho trên lớp và Kho bài tập —

@@ -716,7 +716,7 @@ nằm trong tài liệu thì **chỉ đề thi** (ET / BTVN / giáo trình có c
 
 | Đợt | Việc | Tình trạng |
 |---|---|---|
-| 1 | Bảng `kho_test_cau` + `fn_kho_test_gan(kho, ma[], bat)` (cổng trưởng khối đúng khối trở lên, từ chối riêng từng câu kèm lý do) + `fn_kho_test_dem(mon, khoi)` | bản nháp `docs/kho-test/1_kho_test_bang_ham.sql`, chưa áp |
+| 1 | Bảng `kho_test_cau` + `fn_kho_test_gan(kho, ma[], bat)` (cổng trưởng khối đúng khối trở lên, từ chối riêng từng câu kèm lý do) + `fn_kho_test_dem(mon, khoi)` | ✅ ĐÃ ÁP 02/12 — mig `202612021525_kho_test_bang_ham` (bảng đang trống; chưa màn nào gọi). Chạy thử trong giao dịch rồi huỷ trước khi áp: trưởng khối đúng khối cho vào / bỏ ra được cả 4 kho · phó khối, TA, trưởng khối khác khối, người chưa đăng nhập bị chặn · câu chưa kho chuẩn / bài chưa duyệt / mã lạ bị từ chối riêng kèm lý do · 200 câu một lượt 0,8 s · đếm một khối ~50 ms. Chưa kiểm: gọi bằng phiên đăng nhập thật trên app |
 | 2 | Hàm đọc kho và hộp chọn trả thêm cờ Kho Test (`fn_bdm_kho_cau` · `fn_hh_kho_cau` · `fn_hl_kho_cua_mo_hinh` · `fn_tl_bdm_cau` · `fn_tl_hh_cau`) + nút ☆ / ★, bộ lọc, bộ đếm trên 3 màn kho và bản đồ | chưa làm — chờ Thùy duyệt mockup |
 | 3 | Ưu tiên ở ET / MT: `fn_tl_bdm_goi_y` (thêm tham số mục đích test / luyện) · `_tl_hh_goi_y` · `fn_tl_bdm_et_ma_de` · `fn_mt_goi_y_ds` · xếp bài Hình–Luyện; cờ trên hàng câu. Kho Test rỗng ⇒ kết quả phải khớp từng dòng với hôm nay | chưa làm |
 | 4 | Luật "tự rơi": đánh dấu khi lưu ET / gán MT + một lượt đánh dấu bài test cũ (ghi DB riêng, đếm lại và xin phép trước) | chưa làm |
