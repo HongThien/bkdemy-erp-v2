@@ -82788,3 +82788,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Hỏi: kho không hiện đáp án. 141 ý trong 11 mô hình, 72 ý trống lời giải — đều là bài chuyển 09/11 (script chép đề + hình, không chép hinh_cach_giai).
 - Làm (Thùy: "Chép 66 lời giải"): scripts/kho/hl-chep-loi-giai-tam-giac-cu.mjs --ghi → 66 ý (khớp đề 66/66), da_duyet giữ false. Nay 135/141 ý có lời giải.
 - Còn 6 ý trống: HLB01277 ý 1–4 · HLB01278 ý 3 · HLB01293 ý 5 (chưa giải).
+
+## 03/12 — Kho mô hình Hình K7: giải 6 ý còn trống + phát hiện lời giải chép sang có lỗi
+- scripts/kho/hl-loi-giai-6-y-tam-giac-cu.mjs --ghi (HLB01277 ý 1–4 · HLB01278 ý 3 · HLB01293 ý 5), kiểm toạ độ 500 bộ/bài; da_duyet false. Kho cũ nay 72/72 ý có lời giải.
+- SAI của lượt trước: chép 66 lời giải chỉ so đề, không đọc lời giải. Đọc lại: 15 ý có lỗi — sai hẳn: HLB01293 ý 2,3,4. Chiều đảo trung trực: HLB01275.3 · 01276.3 · 01281.2. Trung tuyến = phân giác tam giác cân: 01279.3 · 01280.3. Hình bình hành: 01282.4 · 01283.2 · 01291.2,3 · 01292.2,3. Ta-lét: 01285.5. CHƯA sửa, chờ Thùy.
