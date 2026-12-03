@@ -82792,3 +82792,6 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ## 03/12 — Kho mô hình Hình K7: giải 6 ý còn trống + phát hiện lời giải chép sang có lỗi
 - scripts/kho/hl-loi-giai-6-y-tam-giac-cu.mjs --ghi (HLB01277 ý 1–4 · HLB01278 ý 3 · HLB01293 ý 5), kiểm toạ độ 500 bộ/bài; da_duyet false. Kho cũ nay 72/72 ý có lời giải.
 - SAI của lượt trước: chép 66 lời giải chỉ so đề, không đọc lời giải. Đọc lại: 15 ý có lỗi — sai hẳn: HLB01293 ý 2,3,4. Chiều đảo trung trực: HLB01275.3 · 01276.3 · 01281.2. Trung tuyến = phân giác tam giác cân: 01279.3 · 01280.3. Hình bình hành: 01282.4 · 01283.2 · 01291.2,3 · 01292.2,3. Ta-lét: 01285.5. CHƯA sửa, chờ Thùy.
+
+## 03/12 — K7: phân dạng 969 câu chưa dạng (B3), chưa nạp DB
+- 8 trạm Sonnet, 16 lô (kèm 90 câu mẫu giấu nhãn): cao 758 · vừa 123 · trống 88; mẫu mức cao đúng 66/75. Chỉ chạy thử ghi (ROLLBACK). Chi tiết + việc cần chốt: `kho-rules/dai/lo/toanmath/TIEP-TUC-K7-TI-LE-THUC.md`.

@@ -2,6 +2,15 @@
 
 **Bản đồ:** Thùy TỰ dựng 30/11 (không dùng bản đề xuất `ban-do-moi-k7-hk2-de-xuat.*` — Thùy: "không đạt"). Chủ đề `NCD00273` Tỉ lệ thức · 3 chuyên đề (`NCH00718/720/721`) · 10 nhóm (`NNB02343–02352`) · 27 dạng (`NDB03723–03749`). Dump: `ti-le-thuc-k7/ban-do.md`.
 
+## ⏸ 03/12 — PHÂN DẠNG 969 câu K7 chưa dạng: CÓ KẾT QUẢ, CHƯA NẠP DB (chờ Thùy cho phép)
+
+- Thư mục: `kho-rules/dai/lo/b3/k7-dt0312m/` (brief, 16 lô, `ket_qua.json`); mẫu 90 câu người gán ở `b3/_mau/k7-dt0312m.json`. Thư mục `k7-dt0312` (không mẫu) là bản xuất bỏ, không dùng.
+- Câu thật: **cao 758 · vừa 123 · trống 88** (83 thiếu dạng · 3 ngoài chủ đề · 2 đề lỗi). Mẫu: mức cao đúng 66/75 = 88,0%. Đọc 9 câu lệch: 4 máy sai rõ (2 câu xoay vòng bị đẩy sang NDB03747, 1 câu NDB03743→03746, 1 câu NDB00789→00794) · 4 máy đúng theo mô tả hiện hành · 1 lưng chừng (nhận định của Claude, chưa ai chốt).
+- Cần chốt: tìm x dạng ax+b=c đang chia đôi NDB00429 (5 cao, 7 vừa) và NDB00798 (10 cao, 1 vừa). Theo mô tả NDB00798 ("có bước chuyển vế thì chuyển thẳng vào nhóm này") + 1 câu mẫu người gán ⇒ nên về NDB00798.
+- Đề lỗi: T107000000949 (A không chia hết cho 13) · T1070000001302 (thiếu yêu cầu).
+- Chạy thử (ROLLBACK) cả hai: `node scripts/bdm-b3-ghi-de-xuat.mjs <repo> kho-rules/dai/lo/b3/k7-dt0312m 7` chèn 758 gán · `node scripts/bdm-b3-nap-de-xuat.mjs …/ket_qua.json --mau …/mau_kiem_dap_an.json` nạp 123 đề xuất + 88 thiếu dạng. ⚠ Gán mức cao có thể làm DB TỰ DUYỆT câu đủ điều kiện §C6. Script gán không tự tạo `ghi.lock` — tạo tay.
+- Còn riêng: 684 đề xuất mức cao của lượt đẩy 01/12 chưa thành gán.
+
 ## ✅ 02/12 — ĐÃ GHI DB: mô tả / lý thuyết / ví dụ cho 85 dạng K7 (Thùy: "ghi đi"); cổng B3 khối 7 thiếu 0 dạng
 
 - Đã ghi bằng `k7-hk2/ban-do/ghi.mjs ra/*.txt --ghi`: 20 mô tả · 66 lý thuyết · ví dụ cho 64 dạng (chỉ ô trống, 0 ô bị bỏ qua). Đọc lại DB: `ho-so.mjs` báo thiếu 0 dạng, không lý thuyết nào lẫn `##VD`. **Các điểm "Cần xem" trong từng `ra/*.soat.md` Thùy CHƯA chốt** — sửa trên màn bản đồ ERP (ô đã có nội dung nên `ghi.mjs` không ghi đè nữa).

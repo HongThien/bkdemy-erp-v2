@@ -1,0 +1,94 @@
+[
+ {
+  "ma_cau": "T107000000924",
+  "loai": "tu_luan",
+  "de": "Xét xem khẳng định sau đúng (Đ) hay sai (S): Trong các số $\\dfrac{8}{7}$; $-\\dfrac{2}{5}$; $\\dfrac{-63}{4}$; $\\dfrac{-1}{-57}$; $-\\dfrac{-6}{13}$ có $3$ số hữu tỉ âm.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** xét dấu của từng số bằng cách đưa về phân số có mẫu dương, rồi đếm các số âm và so với con số $3$.\n**Bước 1.** Với mỗi số, đổi về dạng phân số có mẫu dương để nhìn rõ tử âm hay dương.\n**Bước 2.** Chú ý hai trường hợp dễ nhầm: phân số có tử và mẫu cùng âm, và dấu trừ đặt trước một phân số đã có tử âm.\n**Bước 3.** Đếm số các số âm tìm được rồi so với số $3$ mà khẳng định đưa ra.\n**Phần 2. Trình bày**\n$\\dfrac{8}{7}>0$ nên không âm.\n$-\\dfrac{2}{5}=\\dfrac{-2}{5}<0$ nên là số âm.\n$\\dfrac{-63}{4}<0$ nên là số âm.\n$\\dfrac{-1}{-57}=\\dfrac{1}{57}>0$ nên không âm.\n$-\\dfrac{-6}{13}=\\dfrac{6}{13}>0$ nên không âm.\nNhư vậy chỉ có $2$ số hữu tỉ âm, không phải $3$ số, nên  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000001234",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $\\dfrac{11}{24}-\\left(\\dfrac{5}{41}-\\dfrac{13}{24}\\right)+0,5-\\dfrac{36}{41}$",
+  "dap_an": "0,5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** sau khi phá ngoặc, gom các phân số cùng mẫu $24$ và cùng mẫu $41$ lại với nhau.\n**Bước 1.** Bỏ ngoặc có dấu trừ phía trước nên đổi dấu các số hạng trong ngoặc.\n**Bước 2.** Nhóm các số hạng cùng mẫu $24$ và cùng mẫu $41$ thành từng cặp.\n**Bước 3.** Tính từng cặp rồi cộng với số thập phân còn lại.\n**Phần 2. Trình bày**\n$\\dfrac{11}{24}-\\left(\\dfrac{5}{41}-\\dfrac{13}{24}\\right)+0,5-\\dfrac{36}{41}=\\dfrac{11}{24}-\\dfrac{5}{41}+\\dfrac{13}{24}+0,5-\\dfrac{36}{41}$\n$=\\left(\\dfrac{11}{24}+\\dfrac{13}{24}\\right)-\\left(\\dfrac{5}{41}+\\dfrac{36}{41}\\right)+0,5$\n$=1-1+0,5$\n$=0,5$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000001328",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\left(2x-\\dfrac{2}{3}\\right)\\left(x^2-1\\right)=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tích bằng $0$ thì có một thừa số bằng $0$, và $x^2=1$ cho hai giá trị.\n**Bước 1.** Tách thành hai trường hợp, mỗi thừa số bằng $0$.\n**Bước 2.** Giải phương trình bậc nhất ở thừa số thứ nhất.\n**Bước 3.** Giải $x^2=1$ với hai nghiệm đối nhau.\n**Phần 2. Trình bày**\n$2x-\\dfrac{2}{3}=0$ hoặc $x^2-1=0$\nTH1: $2x=\\dfrac{2}{3}$ nên $x=\\dfrac{1}{3}$\nTH2: $x^2=1$ nên $x=1$ hoặc $x=-1$\nVậy $x\\in\\left\\{\\dfrac{1}{3};1;-1\\right\\}$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002274",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây có bậc là $3$?",
+  "lua_chon": [
+   "$x^2+2x+1$.",
+   "$x^3+2x^2+x$.",
+   "$x^2-1$.",
+   "$x^4+2x-3$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bậc của đa thức một biến (đã thu gọn) là số mũ lớn nhất của biến trong đa thức.\n**Bước 1.** Xác định số mũ của biến ở từng hạng tử của mỗi đa thức.\n**Bước 2.** Lấy số mũ lớn nhất làm bậc của đa thức đó.\n**Bước 3.** Chọn đa thức có bậc đúng bằng số đề cho.\n**Phần 2. Trình bày**\nĐa thức ở phương án A có bậc $2$.\nĐa thức ở phương án B có bậc $3$.\nĐa thức ở phương án C có bậc $2$.\nĐa thức ở phương án D có bậc $4$.\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T107000000835",
+  "loai": "tu_luan",
+  "de": "Viết các số hữu tỉ sau thành số thập phân vô hạn tuần hoàn hoặc số thập phân hữu hạn: $\\dfrac{-2}{15}$; $\\dfrac{4}{7}$; $\\dfrac{-3}{50}$; $\\dfrac{15}{36}$; $\\dfrac{81}{125}$; $\\dfrac{45}{72}$; $\\dfrac{-1247}{500}$; $\\dfrac{-77}{1350}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn mỗi phân số rồi nhìn mẫu để biết kết quả hữu hạn hay vô hạn tuần hoàn, sau đó thực hiện phép chia tử cho mẫu.\n**Bước 1.** Rút gọn từng phân số về dạng tối giản có mẫu dương, vì điều kiện nhận biết chỉ đúng cho phân số tối giản.\n**Bước 2.** Phân tích mẫu ra thừa số nguyên tố để dự đoán kết quả là số thập phân hữu hạn hay vô hạn tuần hoàn.\n**Bước 3.** Thực hiện phép chia tử cho mẫu đến khi phép chia dừng hoặc thấy các chữ số lặp lại.\n**Bước 4.** Với số vô hạn tuần hoàn, viết chu kì trong dấu ngoặc tròn, chú ý chữ số nào đứng trước chu kì.\n**Phần 2. Trình bày**\n$\\dfrac{-2}{15}$ có mẫu $15=3.5$ có ước nguyên tố $3$ nên là số thập phân vô hạn tuần hoàn: …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002298",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên con xúc xắc 1 lần. Xác suất mặt xuất hiện của xúc xắc có số chấm là số chẵn là:",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{1}{4}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** con xúc xắc cân đối nên các kết quả đồng khả năng, và xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể.\n**Bước 1.** Liệt kê tất cả các kết quả có thể xảy ra khi gieo một con xúc xắc.\n**Bước 2.** Đếm các kết quả thuận lợi cho biến cố \"số chấm là số chẵn\".\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên tổng số kết quả rồi rút gọn để đối chiếu phương án.\n**Phần 2. Trình bày**\nKhi gieo một con xúc xắc, có $6$ kết quả có thể xảy ra, đồng khả năng: $1$; $2$; $3$; $4$; $5$; $6$ chấm.\nCác kết quả thuận lợi cho biến cố \"số chấm là số chẵn\" là: $2$; $4$; $6$ chấm, có $3$ kết quả.\nXác suất của biến cố đó là:\n$\\dfrac{3}{6}=\\dfrac{1}{2}$\n …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000001230",
+  "loai": "tu_luan",
+  "de": "Cho $P=\\dfrac{x+1}{x-2}$. Tìm $x$ nguyên để $P$ có giá trị nguyên lớn nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tách $P=1+\\dfrac{3}{x-2}$ để $P$ nguyên khi $x-2$ là ước của $3$.\n**Bước 1.** Tách tử số để rút gọn phần nguyên: $\\dfrac{x+1}{x-2}=\\dfrac{\\left(x-2\\right)+3}{x-2}=1+\\dfrac{3}{x-2}$.\n**Bước 2.** Lập bảng các ước của $3$ để tìm $x$ và giá trị $P$ tương ứng.\n**Bước 3.** So sánh các giá trị của $P$ để chọn giá trị lớn nhất.\n**Phần 2. Trình bày**\n$P=\\dfrac{x+1}{x-2}=1+\\dfrac{3}{x-2}$.\n$P$ nguyên khi $x-2$ là ước của $3$, tức $x-2\\in\\left\\{1;-1;3;-3\\right\\}$.\n$x-2=1$ thì $x=3$, $P=4$.\n$x-2=-1$ thì $x=1$, $P=-2$.\n$x-2=3$ thì $x=5$, $P=2$.\n$x-2=-3$ thì $x=-1$, $P=0$.\nGiá trị nguyên lớn nhất của $P$ là $4$.\nVậy $x=3$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T107000000987",
+  "loai": "trac_nghiem",
+  "de": "Các dữ liệu thu được trong mỗi trường hợp sau, dữ liệu nào là số liệu?",
+  "lua_chon": [
+   "Họ và tên của các học sinh trong đội tuyển học sinh giỏi của trường tham dự kì thi học sinh giỏi cấp quận.",
+   "Mức độ thường xuyên tập thể dục của các bạn trong lớp (rất thường xuyên, thường xuyên, không thường xuyên)",
+   "Chiều cao của học sinh trong lớp 7A.",
+   "Phương tiện giao thông các bạn trong lớp sử dụng để đến trường."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số liệu là dữ liệu cho bằng số, còn dữ liệu không phải số liệu thì cho bằng chữ hoặc tên gọi.\n**Bước 1.** Nhớ lại: dữ liệu là số liệu khi ta có thể đo, đếm và biểu diễn nó bằng con số.\n**Bước 2.** Xét từng phương án xem dữ liệu thu được là tên gọi, mức độ bằng lời hay là một con số.\n**Bước 3.** Chọn phương án duy nhất mà dữ liệu là con số.\n**Chú ý:** mức độ như \"rất thường xuyên\" tuy có thứ bậc nhưng vẫn viết bằng chữ nên không phải số liệu.\n**Phần 2. Trình bày**\nA. Họ và tên học sinh là dữ liệu không phải số liệu.\nB. Mức độ thường xuyên tập thể dục là dữ liệu không phải số liệu.\nC. Chiều cao của học sinh (đo bằng $cm$) là số liệu.\nD. Phương tiện giao thôn …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000001003",
+  "loai": "trac_nghiem",
+  "de": "Kết quả phép tính $\\dfrac{3}{4}+\\dfrac{1}{4}.\\dfrac{-12}{20}$ là:",
+  "lua_chon": [
+   "$\\dfrac{12}{20}$",
+   "$\\dfrac{3}{5}$",
+   "$\\dfrac{-3}{5}$",
+   "$\\dfrac{-9}{84}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thực hiện phép nhân trước, rồi mới cộng.\n**Bước 1.** Xác định thứ tự: nhân trước, cộng sau.\n**Bước 2.** Nhân hai phân số rồi rút gọn kết quả nếu có thể.\n**Bước 3.** Quy đồng và cộng, sau đó đối chiếu với các phương án (chú ý phân số chưa rút gọn).\n**Phần 2. Trình bày**\n$\\dfrac{3}{4}+\\dfrac{1}{4}.\\dfrac{-12}{20}=\\dfrac{3}{4}+\\dfrac{-3}{20}$\n$=\\dfrac{15}{20}+\\dfrac{-3}{20}$\n$=\\dfrac{12}{20}$\nChọn A.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ }
+]

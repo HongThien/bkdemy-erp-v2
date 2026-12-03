@@ -1,0 +1,11 @@
+[
+ {"ma_cau": "T107000000924", "dang_bai_id": "NDB00789", "chac": "cao", "ly_do": "Xét dấu để nhận biết số hữu tỉ âm."},
+ {"ma_cau": "T1070000001234", "dang_bai_id": "NDB00422", "chac": "cao", "ly_do": "Phải phá ngoặc đổi dấu rồi ghép phân số cùng mẫu."},
+ {"ma_cau": "T1070000001328", "dang_bai_id": "NDB01222", "chac": "cao", "ly_do": "Tích hai biểu thức bằng 0; dạng sau thắng luỹ thừa."},
+ {"ma_cau": "T1070000002274", "dang_bai_id": "NDB03987", "chac": "cao", "ly_do": "Xác định bậc của đa thức một biến."},
+ {"ma_cau": "T107000000835", "dang_bai_id": "NDB01206", "chac": "vua", "ly_do": "Đổi phân số ra thập phân; không dạng nào khớp hẳn, còn xét NDB00443."},
+ {"ma_cau": "T1070000002298", "dang_bai_id": "NDB04031", "chac": "cao", "ly_do": "Xác suất khi gieo một con xúc xắc."},
+ {"ma_cau": "T1070000001230", "dang_bai_id": "NDB01344", "chac": "cao", "ly_do": "Tìm x nguyên để phân thức đạt giá trị nguyên lớn nhất."},
+ {"ma_cau": "T107000000987", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: Phân loại dữ liệu (số liệu và không phải số liệu)"},
+ {"ma_cau": "T1070000001003", "dang_bai_id": "NDB00799", "chac": "vua", "ly_do": "Chỉ nhân rồi cộng hai bước, còn xét cộng trừ NDB00419."}
+]
