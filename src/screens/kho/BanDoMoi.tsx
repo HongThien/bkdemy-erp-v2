@@ -160,7 +160,6 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
   const [phanHinh, setPhanHinh] = useState<'hoc' | 'luyen'>('hoc')
   useEffect(() => { setPhanHinh('hoc') }, [chuDe?.id])
   const khuon = !chuDe ? 'bon_tang' : chuDe.nhanh === 'hinh' ? (PHAN_HINH.find((p) => p.id === phanHinh)?.khuon ?? 'hinh_hoc') : khuonCuaVung(chuDe.nhanh)
-  const [vungMoi, setVungMoi] = useState<BdmNhanh>('toan')   // vùng của chủ đề sắp tạo
   const chonChuyenDe = (id: string) => { setChuyenDeId(id); setChon(null) }
   // Đổi thứ tự chuyên đề 1 bậc (▲▼ / Alt+↑↓) — không phải kéo, không lẫn với chuyển nhóm
   const doiThuTuCD = (chuyenDeId: string, d: -1 | 1) => {
@@ -333,13 +332,9 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
             )}
           </>
         )}
-        <span className="flex items-center gap-1">
-          {tn.coVung && <select value={vungMoi} onChange={(e) => setVungMoi(e.target.value as BdmNhanh)} title="Vùng của chủ đề sắp tạo (khoá sau khi chủ đề có nội dung)"
-            className={`${inp} w-auto py-1 text-[12px]`}>
-            {BDM_NHANH.filter((n) => !n.an).map((n) => <option key={n.id} value={n.id}>{n.nhan}</option>)}
-          </select>}
-          <ThemNhanh nhan="+ Chủ đề" goiY="Tên chủ đề…" onThem={(ten) => lam(() => themChuDe(khoi, ten, vungMoi), tn.coVung ? `Đã thêm chủ đề vùng ${BDM_NHANH.find((n) => n.id === vungMoi)?.nhan}` : 'Đã thêm chủ đề')} />
-        </span>
+        {tn.coVung
+          ? <ThemChuDeCoVung onThem={(ten, vung) => lam(() => themChuDe(khoi, ten, vung), `Đã thêm chủ đề vùng ${BDM_NHANH.find((n) => n.id === vung)?.nhan}`)} />
+          : <ThemNhanh nhan="+ Chủ đề" goiY="Tên chủ đề…" onThem={(ten) => lam(() => themChuDe(khoi, ten), 'Đã thêm chủ đề')} />}
         {HIEN_KHOP_CU && khuon === 'bon_tang' && <button onClick={() => setNganCu(!nganCu)} title="Ngăn dạng cũ — kéo dạng cũ thả vào dạng bài / nhóm / chuyên đề để gắn"
           className={`rounded-lg border px-2.5 py-1 text-[12.5px] font-medium ${nganCu ? 'border-amber-400 bg-amber-50 text-amber-800' : 'border-slate-200 text-slate-600 hover:border-amber-300'}`}>
           📦 Bản đồ cũ{cay.tong.dang_cu_chua_gan ? <span className="ml-1 rounded-full bg-rose-500 px-1.5 text-[10.5px] font-bold text-white">{cay.tong.dang_cu_chua_gan}</span> : null}
@@ -838,6 +833,31 @@ function ThemNhanh({ nhan, goiY, onThem, rong }: { nhan: string; goiY: string; o
       onChange={(e) => setTen(e.target.value)}
       onKeyDown={(e) => { if (e.key === 'Enter') xong(); if (e.key === 'Escape') { setTen(''); setMo(false) } }}
       onBlur={xong} className={`${inp} ${rong ? 'w-64 shrink-0 self-center max-md:w-full' : 'py-1 text-[12px]'}`} />
+  )
+}
+
+// Thêm chủ đề ở môn có nhiều vùng: ô chọn vùng CHỈ hiện trong form tạo (Thùy 03/12: để trần cạnh "Vùng 🔒" thì tưởng là đổi được vùng
+// của chủ đề đang xem). Không chọn sẵn vùng — vùng khoá khi chủ đề có nội dung, chọn mặc định là dễ gắn nhầm.
+function ThemChuDeCoVung({ onThem }: { onThem: (ten: string, vung: BdmNhanh) => void }) {
+  const [mo, setMo] = useState(false)
+  const [ten, setTen] = useState('')
+  const [vung, setVung] = useState<BdmNhanh | ''>('')
+  const dong = () => { setMo(false); setTen(''); setVung('') }
+  const xong = () => { if (ten.trim() && vung) { onThem(ten.trim(), vung); dong() } }
+  if (!mo) return (
+    <button onClick={() => setMo(true)} className="shrink-0 rounded-md px-2 py-1 text-[12px] font-medium text-slate-400 hover:bg-slate-100 hover:text-indigo-600">+ Chủ đề</button>
+  )
+  return (
+    <span className="flex flex-wrap items-center gap-1 rounded-lg border border-sky-300 bg-sky-50 p-1" onKeyDown={(e) => { if (e.key === 'Enter') xong(); if (e.key === 'Escape') dong() }}>
+      <span className="px-1 text-[12px] font-semibold text-sky-800">Chủ đề mới</span>
+      <input autoFocus value={ten} placeholder="Tên chủ đề…" onChange={(e) => setTen(e.target.value)} className={`${inp} !w-56 py-1 text-[12px]`} />
+      <select value={vung} onChange={(e) => setVung(e.target.value as BdmNhanh | '')} title="Vùng của chủ đề mới (khoá sau khi chủ đề có nội dung)" className={`${inp} !w-auto py-1 text-[12px]`}>
+        <option value="">— chọn vùng —</option>
+        {BDM_NHANH.filter((n) => !n.an).map((n) => <option key={n.id} value={n.id}>{n.nhan}</option>)}
+      </select>
+      <button onClick={xong} disabled={!ten.trim() || !vung} className="rounded-md bg-indigo-600 px-2.5 py-1 text-[12px] font-medium text-white disabled:opacity-40">Tạo</button>
+      <button onClick={dong} className="rounded-md px-2 py-1 text-[12px] text-slate-500 hover:text-slate-800">Huỷ</button>
+    </span>
   )
 }
 

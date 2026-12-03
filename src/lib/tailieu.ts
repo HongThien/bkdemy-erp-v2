@@ -132,16 +132,11 @@ export function nhanhCuaCau(tl: TaiLieuNhanhCtx, maCau: string): string | null {
 // ⭐ Nạp câu MÃ ĐỀ 2/3 của ET: biến thể lấy theo DẠNG BÀI nên có thể nằm ở kho KHÁC kho của tài liệu (ET Hình giải tích 12B1 02/12:
 //   câu gốc ở hgt_cau_hoi, đề 2/3 lại là câu Đại ⇒ đọc 1 bảng làm rụng 6/11 câu mã đề 3 khi phát hành / in). Toán: thử Đại rồi HGT cho mã còn thiếu.
 export async function fetchCausMaDe(mon: string, nhanh: string | null | undefined, maCaus: string[]): Promise<CauHoi[]> {
-  const ds = [...new Set(maCaus.filter(Boolean))]
-  if (!ds.length) return []
-  const tbls = [...new Set([khoCuaMon(mon, nhanh).cauTbl, ...(mon === 'Toán' ? [khoCuaMon(mon, null).cauTbl, khoCuaMon(mon, 'hinh_gt').cauTbl] : [])])]
   const out: CauHoi[] = []
-  let thieu = ds
-  for (const t of tbls) {
+  let thieu = [...new Set(maCaus.filter(Boolean))]
+  for (const nh of [...new Set([nhanh ?? null, ...(mon === 'Toán' ? [null, 'hinh_gt'] : [])])]) {
     if (!thieu.length) break
-    const { data, error } = await supabase.from(t).select('*').in('ma_cau', thieu).limit(LIMIT)
-    if (error) throw error
-    const rs = (data ?? []) as CauHoi[]
+    const rs = await fetchCausCuaTaiLieu({ mon, nhanh: nh, cau_hinh: {} }, thieu)
     out.push(...rs)
     const co = new Set(rs.map((c) => c.ma_cau)); thieu = thieu.filter((m) => !co.has(m))
   }

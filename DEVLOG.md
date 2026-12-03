@@ -82772,3 +82772,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sửa:** chỉ giữ dạng có ≥1 câu đủ điều kiện `_kho_dk_online_hs_sql`; mỗi dạng bốc không quá số câu có (đếm tối đa 10). Chữ ký giữ nguyên; `tu_luyen_sinh` không đổi.
 - **Đo:** Nam An + Gia Bảo 8 lần mỗi người: luôn 10 ô, 5–9 dạng khác nhau, ~120 ms (nguội 277 ms).
 - **Còn lại:** dạng Hình rỗng là việc nhập kho (MCQ/trả lời ngắn). "Thoát không được": nút ‹ và "Về khu Học tập" có sẵn, chưa tái hiện được lỗi; chưa kiểm trên app bằng phiên đăng nhập thật.
+
+## 03/12 — ET 12B1 thiếu câu mã đề 3 · ô chọn vùng trên Bản đồ mới
+- ET 12B1 02/12 phát hành ra 11/10/5 câu (mã 1/2/3): câu gốc ở hgt_cau_hoi, đề 2/3 có câu Oxyz nằm ở dai_cau_hoi, phát hành + in chỉ đọc một bảng. Sửa: fetchCausMaDe thử Đại + HGT cho mã còn thiếu. Bài test đã phát CHƯA phát hành lại.
+- Câu HGT nằm ở kho Đại K12: reports/hgt-nam-o-kho-dai-k12.csv (39 câu chủ đề vùng hgt + 1.983 câu chủ đề Vectơ đang gắn vùng Đại). CHƯA chuyển — fn_kho_cau_chuyen_kho chỉ nhận câu chưa duyệt, chưa xếp dạng.
+- Bản đồ mới: ô chọn vùng của chủ đề SẮP TẠO để trần cạnh "Vùng 🔒" ⇒ tưởng đổi được vùng. Giờ chỉ hiện trong form "+ Chủ đề", không chọn sẵn vùng.
+- Sai: đẩy bản vá ET khi chưa chạy check:kien-truc (+1 select(*), +1 limit lớn) — đã sửa. Còn K1 +1 (hàm DB, không do lượt này).
