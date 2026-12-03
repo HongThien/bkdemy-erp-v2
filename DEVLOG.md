@@ -82778,3 +82778,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Câu HGT nằm ở kho Đại K12: reports/hgt-nam-o-kho-dai-k12.csv (39 câu chủ đề vùng hgt + 1.983 câu chủ đề Vectơ đang gắn vùng Đại). CHƯA chuyển — fn_kho_cau_chuyen_kho chỉ nhận câu chưa duyệt, chưa xếp dạng.
 - Bản đồ mới: ô chọn vùng của chủ đề SẮP TẠO để trần cạnh "Vùng 🔒" ⇒ tưởng đổi được vùng. Giờ chỉ hiện trong form "+ Chủ đề", không chọn sẵn vùng.
 - Sai: đẩy bản vá ET khi chưa chạy check:kien-truc (+1 select(*), +1 limit lớn) — đã sửa. Còn K1 +1 (hàm DB, không do lượt này).
+
+## 03/12 — Dashboard học tập: hiện số lần ngay trong ô
+- Hỏi: ô là kết quả lần làm gần nhất? Đối chiếu 40 em, cấp nhóm: 799/799 ô lưu sẵn khớp tính lại (TB ≤5 lần / 30 ngày, Hình ≤3). Không phải lần cuối.
+- Gốc gây hiểu nhầm: 38–53% ô (tuỳ cấp, Toán) chỉ có 1 lần mà ô không ghi số lần (spec-mastery §1 yêu cầu). Sửa: ô hiện "100% ·1"; chú thích bỏ câu cũ "trừ cấp 1" (đã bỏ 17/11).
+- Chưa xem được trên màn thật (cần đăng nhập). check:kien-truc còn K1 323/322 (hàm DB, có từ trước, không do lượt này).
