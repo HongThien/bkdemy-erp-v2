@@ -82800,3 +82800,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Thùy: "Viết lại 15 ý". scripts/kho/hl-viet-lai-15-y-tam-giac-cu.mjs --ghi, kiểm toạ độ 500 bộ/bài; bản cũ lưu scripts/kho/hl-viet-lai-15-y-ban-cu.json; da_duyet giữ false.
 - Chưa sửa: bản gốc ở hinh_cach_giai (MH.061–063, bản đồ cũ). Chưa rà: lời giải 59 bài cây mô hình K7 + 69 ý kho có sẵn lời giải.
 - Bài học: chép lời giải AI chưa duyệt phải ĐỌC lời giải, khớp đề thôi không đủ.
+
+## 03/12 — App phụ huynh: đáp án của đúng bài BTVN vừa chấm trả
+- Thùy: hiện đáp án của bài trợ giảng vừa chấm trả cho phụ huynh, cả Đại và Hình (bản giáo viên). Nút cũ ở màn bài chấm mở màn đáp án theo buổi (ET buổi đó + BTVN buổi TRƯỚC) ⇒ sai bài, chỉ Đại.
+- ERP: mig 202612031701 — v_btvn_dap_an đủ 8 kho + Hình mô hình (hàm _btvn_dap_an_hinh_mh) + Hình theo ý; lọc ô riêng của em; thêm cột nhan. Chạy thử chỉ đọc: 1368 ô / 112 bài đã trả, 0 ô thiếu đề, 0 ô thiếu đáp án (phần giả thiết Hình mô hình chưa thử được bằng claude_ro).
+- App PH: mig 0039 + getDapAnBtvn + màn "Đáp án bài về nhà" (đề, hình, lựa chọn, đúng/sai, lời giải, PDF). Build chạy được. CHƯA áp DB, CHƯA commit/push.
+- Thấy thêm, chưa sửa: app PH bỏ qua góc xoay ảnh (btvn_nop_anh.xoay).
+- Sau đó: Thùy áp mig ERP bằng SQL Editor (đã ghi sổ), áp mig 0039 bên app PH. Đọc thử qua đúng đường REST của app: 40 bài gần nhất đều có đáp án, giữa ~110 ms, chậm nhất 1,4 s; điều kiện lọc đẩy xuống ERP; 45 câu Hình mô hình đủ đề; khách chưa đăng nhập bị chặn. Đã commit + push cả hai repo.

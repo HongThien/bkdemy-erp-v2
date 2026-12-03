@@ -2,14 +2,7 @@
 
 > Sinh bởi `npm run schema` từ DB live (read-only). Nguồn chuẩn = DB.
 
-> ## ⚠️ ĐIỂM MÙ ĐỌC DỮ LIỆU — `16` BẢNG
-> Role `claude_build` **không sở hữu** và **không có `bypassrls`** với: `giai_thuong` · `giai_thuong_lop_thang` · `hinh_giao_trinh` · `hinh_gt_bai` · `hinh_gt_buoi` · `sk_checkin` · `sk_dang_ky` · `sk_dang_ky_log` · `sk_luot` · `sk_nguoi_choi` · `sk_phan_cong` · `sk_phan_cong_log` · `sk_phong` · `sk_su_kien` · `sk_xu` · `thong_bao_hs`
-> Các bảng này bật RLS với policy `to authenticated`, nên `SELECT` từ script/CLI trả **0 dòng,
-> im lặng, không lỗi**. ⚠ **"0 dòng" ở đây KHÔNG phải bằng chứng bảng rỗng** — muốn biết số thật
-> phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
-> hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
-
-623 bảng · 42 view · 0 enum · 522 trigger · 2127 function
+623 bảng · 42 view · 0 enum · 522 trigger · 2128 function
 
 ## _app_secrets
 
@@ -9829,6 +9822,7 @@ SELECT y.buoi_hoc_id,
 | loi_giai | text |
 | anh_de | text |
 | anh_dap_an | text |
+| nhan | text |
 
 ```sql
 SELECT n.hoc_sinh_id,
@@ -9836,22 +9830,136 @@ SELECT n.hoc_sinh_id,
     sp.problem_no,
     sp.ma_dang,
     sp.ma_cau,
-    COALESCE(d.loai_cau, kk.loai_cau, vatly.loai_cau, hoahoc.loai_cau) AS loai_cau,
-    COALESCE(d.noi_dung, kk.noi_dung, vatly.noi_dung, hoahoc.noi_dung) AS de_bai,
-    COALESCE(d.lua_chon, kk.lua_chon, vatly.lua_chon, hoahoc.lua_chon) AS lua_chon,
-    COALESCE(d.menh_de, kk.menh_de, vatly.menh_de, hoahoc.menh_de) AS menh_de,
-    COALESCE(d.dap_an, kk.dap_an, vatly.dap_an, hoahoc.dap_an) AS dap_an,
-    COALESCE(d.loi_giai, kk.loi_giai, vatly.loi_giai, hoahoc.loi_giai) AS loi_giai,
-    COALESCE(d.anh_de, kk.anh_de, vatly.anh_de, hoahoc.anh_de) AS anh_de,
-    COALESCE(d.anh_dap_an, kk.anh_dap_an, vatly.anh_dap_an, hoahoc.anh_dap_an) AS anh_dap_an
+    k.loai_cau,
+    COALESCE(k.noi_dung, ht.noi_dung, hy.noi_dung) AS de_bai,
+    k.lua_chon,
+    k.menh_de,
+    COALESCE(k.dap_an, hy.dap_an) AS dap_an,
+    COALESCE(k.loi_giai, ht.loi_giai, hy.loi_giai) AS loi_giai,
+    COALESCE(k.anh_de, ht.anh_de, hy.anh_de) AS anh_de,
+    COALESCE(k.anh_dap_an, ht.anh_dap_an, hy.anh_dap_an) AS anh_dap_an,
+        CASE
+            WHEN sp.hinh_baitoan_id IS NOT NULL OR sp.hinh_y_id IS NOT NULL THEN 'Bài '::text || COALESCE(NULLIF(btrim(sp.hinh_nhan), ''::text), sp.problem_no::text)
+            ELSE 'Câu '::text || sp.problem_no
+        END AS nhan
    FROM btvn_nop n
-     JOIN buoi_hoc b ON b.id = n.buoi_hoc_id
-     LEFT JOIN lop l ON l.id = b.lop_id
-     JOIN gami_session_problems sp ON sp.buoi_hoc_id = n.buoi_hoc_id AND sp.phase = 'btvn'::text AND sp.ma_cau IS NOT NULL
-     LEFT JOIN dai_cau_hoi d ON l.mon = 'Toán'::text AND d.ma_cau = sp.ma_cau
-     LEFT JOIN khtn_cau_hoi kk ON l.mon = 'KHTN'::text AND kk.ma_cau = sp.ma_cau
-     LEFT JOIN vatly_cau_hoi vatly ON l.mon = 'Vật lý'::text AND vatly.ma_cau = sp.ma_cau
-     LEFT JOIN hoahoc_cau_hoi hoahoc ON l.mon = 'Hóa học'::text AND hoahoc.ma_cau = sp.ma_cau
+     JOIN gami_session_problems sp ON sp.buoi_hoc_id = n.buoi_hoc_id AND sp.phase = 'btvn'::text AND sp.hidden IS NOT TRUE AND (sp.hoc_sinh_id IS NULL OR sp.hoc_sinh_id = n.hoc_sinh_id)
+     LEFT JOIN LATERAL ( SELECT x.loai_cau,
+            x.noi_dung,
+            x.lua_chon,
+            x.menh_de,
+            x.dap_an,
+            x.loi_giai,
+            x.anh_de,
+            x.anh_dap_an
+           FROM ( SELECT dai_cau_hoi.ma_cau,
+                    dai_cau_hoi.loai_cau,
+                    dai_cau_hoi.noi_dung,
+                    dai_cau_hoi.lua_chon,
+                    dai_cau_hoi.menh_de,
+                    dai_cau_hoi.dap_an,
+                    dai_cau_hoi.loi_giai,
+                    dai_cau_hoi.anh_de,
+                    dai_cau_hoi.anh_dap_an
+                   FROM dai_cau_hoi
+                UNION ALL
+                 SELECT hinh_hoc_cau_hoi.ma_cau,
+                    hinh_hoc_cau_hoi.loai_cau,
+                    hinh_hoc_cau_hoi.noi_dung,
+                    hinh_hoc_cau_hoi.lua_chon,
+                    hinh_hoc_cau_hoi.menh_de,
+                    hinh_hoc_cau_hoi.dap_an,
+                    hinh_hoc_cau_hoi.loi_giai,
+                    hinh_hoc_cau_hoi.anh_de,
+                    hinh_hoc_cau_hoi.anh_dap_an
+                   FROM hinh_hoc_cau_hoi
+                UNION ALL
+                 SELECT hgt_cau_hoi.ma_cau,
+                    hgt_cau_hoi.loai_cau,
+                    hgt_cau_hoi.noi_dung,
+                    hgt_cau_hoi.lua_chon,
+                    hgt_cau_hoi.menh_de,
+                    hgt_cau_hoi.dap_an,
+                    hgt_cau_hoi.loi_giai,
+                    hgt_cau_hoi.anh_de,
+                    hgt_cau_hoi.anh_dap_an
+                   FROM hgt_cau_hoi
+                UNION ALL
+                 SELECT dai_cau_lop.ma_cau,
+                    dai_cau_lop.loai_cau,
+                    dai_cau_lop.noi_dung,
+                    dai_cau_lop.lua_chon,
+                    dai_cau_lop.menh_de,
+                    dai_cau_lop.dap_an,
+                    dai_cau_lop.loi_giai,
+                    dai_cau_lop.anh_de,
+                    dai_cau_lop.anh_dap_an
+                   FROM dai_cau_lop
+                UNION ALL
+                 SELECT hinh_hoc_cau_lop.ma_cau,
+                    hinh_hoc_cau_lop.loai_cau,
+                    hinh_hoc_cau_lop.noi_dung,
+                    hinh_hoc_cau_lop.lua_chon,
+                    hinh_hoc_cau_lop.menh_de,
+                    hinh_hoc_cau_lop.dap_an,
+                    hinh_hoc_cau_lop.loi_giai,
+                    hinh_hoc_cau_lop.anh_de,
+                    hinh_hoc_cau_lop.anh_dap_an
+                   FROM hinh_hoc_cau_lop
+                UNION ALL
+                 SELECT khtn_cau_hoi.ma_cau,
+                    khtn_cau_hoi.loai_cau,
+                    khtn_cau_hoi.noi_dung,
+                    khtn_cau_hoi.lua_chon,
+                    khtn_cau_hoi.menh_de,
+                    khtn_cau_hoi.dap_an,
+                    khtn_cau_hoi.loi_giai,
+                    khtn_cau_hoi.anh_de,
+                    khtn_cau_hoi.anh_dap_an
+                   FROM khtn_cau_hoi
+                UNION ALL
+                 SELECT vatly_cau_hoi.ma_cau,
+                    vatly_cau_hoi.loai_cau,
+                    vatly_cau_hoi.noi_dung,
+                    vatly_cau_hoi.lua_chon,
+                    vatly_cau_hoi.menh_de,
+                    vatly_cau_hoi.dap_an,
+                    vatly_cau_hoi.loi_giai,
+                    vatly_cau_hoi.anh_de,
+                    vatly_cau_hoi.anh_dap_an
+                   FROM vatly_cau_hoi
+                UNION ALL
+                 SELECT hoahoc_cau_hoi.ma_cau,
+                    hoahoc_cau_hoi.loai_cau,
+                    hoahoc_cau_hoi.noi_dung,
+                    hoahoc_cau_hoi.lua_chon,
+                    hoahoc_cau_hoi.menh_de,
+                    hoahoc_cau_hoi.dap_an,
+                    hoahoc_cau_hoi.loi_giai,
+                    hoahoc_cau_hoi.anh_de,
+                    hoahoc_cau_hoi.anh_dap_an
+                   FROM hoahoc_cau_hoi) x
+          WHERE x.ma_cau = sp.ma_cau
+         LIMIT 1) k ON true
+     LEFT JOIN LATERAL ( SELECT f.noi_dung,
+            f.loi_giai,
+            f.anh_de,
+            f.anh_dap_an
+           FROM _btvn_dap_an_hinh_mh(sp.hinh_baitoan_id, sp.hinh_bien_the_id) f(noi_dung, loi_giai, anh_de, anh_dap_an)
+          WHERE sp.hinh_baitoan_id IS NOT NULL) ht ON true
+     LEFT JOIN LATERAL ( SELECT NULLIF(btrim(concat_ws('
+'::text, NULLIF(btrim(hb.gia_thiet_chung), ''::text), NULLIF(btrim(y.gia_thiet_them), ''::text), NULLIF(btrim(concat(
+                CASE
+                    WHEN NULLIF(btrim(y.nhan_hien_thi), ''::text) IS NOT NULL THEN btrim(y.nhan_hien_thi) || ') '::text
+                    ELSE NULL::text
+                END, y.noi_dung)), ''::text))), ''::text) AS noi_dung,
+            NULLIF(btrim(y.dap_an), ''::text) AS dap_an,
+            NULLIF(btrim(y.loi_giai), ''::text) AS loi_giai,
+            COALESCE(NULLIF(btrim(y.anh_de), ''::text), NULLIF(btrim(hb.anh_de), ''::text)) AS anh_de,
+            NULLIF(btrim(y.anh_loi_giai), ''::text) AS anh_dap_an
+           FROM hinh_y y
+             LEFT JOIN hinh_bai hb ON hb.id = y.bai_id
+          WHERE y.id = sp.hinh_y_id) hy ON true
   WHERE n.tra_at IS NOT NULL;
 ```
 
@@ -12132,6 +12240,7 @@ WITH luot AS (
 - `_btnhe_uu_tu_luan(p_hs uuid)` → boolean
 - `_btvn_app_tu_dong()` → jsonb
 - `_btvn_cau_bo_trong(p_hs uuid)` → TABLE(buoi_hoc_id uuid, ngay date, problem_id uuid, ma_dang text)
+- `_btvn_dap_an_hinh_mh(p_baitoan uuid, p_bien_the uuid)` → TABLE(noi_dung text, loi_giai text, anh_de text, anh_dap_an text)
 - `_btvn_hs_xem_anh(p_name text)` → boolean
 - `_btvn_online_dong_bo_core(p_buoi uuid, p_ca_da_dong boolean)` → jsonb
 - `_btyeu_ban_do_luc_mo()` → trigger

@@ -174,6 +174,7 @@ Màn **Kết quả học tập** = 5 ô: BTVN · Test cuối giờ · Test thán
 
 - **Phụ huynh chỉ chụp ảnh, không chọn buổi** (Thùy 30/08): ≤ 12 ảnh / lần → máy tự chuẩn hoá (HEIC → JPEG, cạnh dài ≤ 1600) → tải thẳng lên kho ảnh riêng của ERP → ERP **tự gán buổi gần nhất có phiếu BTVN** (`fn_btvn_nop_tao_auto`) → TA chốt buổi, chấm trên ảnh (vẽ đỏ), **trả bài**.
 - Phụ huynh thấy **sau khi TA trả**: ảnh đã chấm · trạng thái nộp · thái độ · Đ/C/S từng câu · nhận xét mẫu · nút mở đáp án. Trước khi trả: "chờ chấm". Đáp án chỉ lộ sau khi trả.
+- **Đáp án ở màn bài chấm = đáp án của ĐÚNG bài trợ giảng vừa chấm trả** (Thùy 03/12): các câu trong lưới chấm BTVN của chính buổi đó, bản giáo viên (đề · hình · đáp án · lời giải), cả Đại và Hình, mọi môn dạng-câu. Nguồn: view ERP `v_btvn_dap_an` (mig 202612031701) → `btvn_dap_an_view` bên app PH (mig 0039). KHÔNG dùng màn đáp án theo buổi (BTVN ở đó lệch một buổi).
 - Thông báo đẩy "Bài tập về nhà buổi dd/mm của <tên> đã được chấm" — một lần / bài.
 - Em cũng thấy bài đã trả trong Hòm thư app HS (`spec-app-hs.md`).
 - **Chấm bằng máy** (đang thử, người bấm chạy — Thùy 17/11): máy gợi ý, TA xác nhận rồi mới trả. Bản chấm đỏ có **điểm** ở góc trang 1; app PH hiện Đ/C/S, **không có ô điểm riêng** — có hiện điểm không: §12.1 câu 3.
