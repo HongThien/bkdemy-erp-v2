@@ -28,7 +28,7 @@
 | 15 | `spec-ban-do-ly.md` | Bản đồ Lý | *`kho-rules/vatly/k12/README.md` · mục HANDOFF "Vật lý 12"* |
 | 16 | `spec-ban-do-hoa.md` | Bản đồ Hoá | *chưa có gì* |
 | 17 | `spec-bai-hoc-tuong-tac.md` | Bài học tương tác | `spec-day-hinh-3d` · `spec-toan-du-hanh` · `spec-khtn-du-hanh` |
-| 18 | ✅ **`spec-bo-tro.md` — CHỐT 17/11** (viết lại; riêng §7.4 Đuổi chờ review; bản 13/11 → `_luu-tru/spec-bo-tro-ban-13-11.md`) | **Chỉ logic bổ trợ**: các level, cách kết luận, theo dõi… (xếp lịch, báo PH ⇒ #8) · **§0b Bổ trợ theo NGÀY — Thùy chốt 03/12 (luật đích, chưa build; mockup `mockups/bo-tro-theo-ngay.html`)** | `spec-bo-tro` |
+| 18 | ✅ **`spec-bo-tro.md` — CHỐT 17/11** (viết lại; riêng §7.4 Đuổi chờ review; bản 13/11 → `_luu-tru/spec-bo-tro-ban-13-11.md`) | **Chỉ logic bổ trợ**: các level, cách kết luận, theo dõi… (xếp lịch, báo PH ⇒ #8) · **§0b Bổ trợ theo NGÀY — Thùy chốt 03/12 (ĐÃ BUILD 03/12 — mig `202612031826_bo_tro_ngay_*`, kết quả + nợ ở §0b.8; mockup `mockups/bo-tro-theo-ngay.html`)** | `spec-bo-tro` |
 | 19 | 📝 **`spec-tai-chinh.md` — ĐI LẠI TỪ ĐẦU 20/11** (Phần I cơ cấu chi phí theo phần doanh thu, đích lợi nhuận 25 — chờ Thùy sửa; chốt xong mới sắp lại thu chi; nguồn CHƯA chuyển) | **Số liệu** tài chính (cách thu ⇒ #8, lương ⇒ #11) | `SPEC-tai-chinh-luong-gv-ta` (phần cơ cấu tài chính) · `PLAN-thu-chi` (phần số liệu) |
 | 20 | ✅ **`spec-mastery.md` — ĐÃ VIẾT 17/11** (Thùy chốt 5 điểm lệch + xoá A–F; nguồn đã chuyển `_luu-tru/`) | **Mastery / đo lường — spec riêng** (lần đo, mastery, dạng yếu · nhóm yếu · HS yếu, cache, Cuối cấp, Dashboard học tập) | *đã gộp:* `spec-danh-gia-cuoi-cap` · `PLAN-mastery-ban-do-moi` · CLAUDE.md §5 (giữ ý, trỏ sang) · mục HANDOFF mastery. `spec-van-hanh-tuan` §5.6 giữ tại chỗ (trỏ §5) |
 

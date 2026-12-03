@@ -52,6 +52,7 @@ export default function DashboardHocTapScreen({ phong }: { phong?: DashboardPhon
   const [cua, setCua] = useState<Cua[]>(NHO.cua)
   const [lamMoi, setLamMoi] = useState(0)
   const [boTro, setBoTro] = useState<HSDB | null>(null)
+  const moBt = (h: HSDB) => (phong?.onMoHoSo ? phong.onMoHoSo(h.id, mon) : setBoTro(h))   // có lá Hồ sơ ⇒ chốt ở Hồ sơ; không thì popup cũ
   // 11/11 (Thùy): chế độ TẬP TRUNG — chỉ hiện cột có ít nhất 1 ô YẾU trong danh sách đang xem (lọc hiển thị, không tính lại số)
   const [tapTrung, setTapTrung] = useState(NHO.tapTrung)
   useEffect(() => { NHO.tapTrung = tapTrung }, [tapTrung])
@@ -239,8 +240,9 @@ export default function DashboardHocTapScreen({ phong }: { phong?: DashboardPhon
                       })}
                       {phong && (
                         <td className="sticky right-0 z-[5] border-b border-slate-100 bg-white px-1.5 py-0.5 text-center">
-                          {!h.bt ? <button onClick={() => setBoTro(h)} className="whitespace-nowrap rounded-md bg-indigo-600 px-2.5 py-1 text-[11.5px] font-bold text-white shadow-sm hover:bg-indigo-700">Bổ trợ</button>
-                            : <OBoTro bt={h.bt} onMo={() => setBoTro(h)} />}
+                          {/* 03/12 — bổ trợ theo NGÀY (spec-bo-tro §0b): chốt ở Hồ sơ học tập, hiệu lực ngay ⇒ nút này mở hồ sơ của em; không còn Nháp → Gửi → Duyệt từ đây */}
+                          {!h.bt ? <button onClick={() => moBt(h)} title="Mở Hồ sơ học tập của em để review và chốt bổ trợ (hiệu lực ngay)" className="whitespace-nowrap rounded-md bg-indigo-600 px-2.5 py-1 text-[11.5px] font-bold text-white shadow-sm hover:bg-indigo-700">{phong.onMoHoSo ? 'Hồ sơ ▸' : 'Bổ trợ'}</button>
+                            : <OBoTro bt={h.bt} onMo={() => moBt(h)} />}
                         </td>
                       )}
                     </tr>

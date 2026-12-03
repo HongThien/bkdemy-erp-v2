@@ -84,7 +84,7 @@ export default function XepLichBoTroYeuScreen() {
   const reload = () => {
     setLoading(true)
     taiDeXuat()
-    // Mở màn = dọn ca đã xếp mà không diễn ra (qua ngày không điểm danh) ⇒ tự huỷ; từ 23/11 case ĐÓNG (1 lần / em / tuần), không về Cần xếp — trigger DB trg_btyeu_huy_buoi_dong_case.
+    // Mở màn = dọn ca đã xếp mà không diễn ra (qua ngày không điểm danh) ⇒ tự huỷ. Bổ trợ theo NGÀY (03/12, spec-bo-tro §0b): buổi huỷ thì case vẫn mở, em về Cần xếp "chờ xếp lại" — không còn "1 lần / em / tuần".
     donCaKhongDienRa().then((d) => setVuaDon(d.length)).catch(() => {}).then(() => (RETEST_BAT ? buRetestTon().catch(() => 0) : 0)).then(() => listCaseChoXepLich()).then((r) => {
       setItems(r)
       setMuc(new Map(r.map((c) => [c.hoc_sinh_id, c.level]))) // level đi kèm RPC — không gọi getLevels riêng nữa
@@ -131,7 +131,7 @@ export default function XepLichBoTroYeuScreen() {
         <header className="mb-6 flex flex-wrap items-end justify-between gap-3">
           <div>
             <h1 className="text-[22px] font-bold text-slate-800">Xếp bổ trợ yếu</h1>
-            <p className="mt-1 text-[13px] text-slate-500">{tab === 'can_xep' ? 'Case đang bổ trợ chưa có buổi chờ học — bấm vào để xếp ngày, giờ, phòng, người với phụ huynh. Mỗi vòng = 1 tuần: 00:00 thứ Hai em chưa xếp tự rời danh sách, về Danh sách bổ trợ của trưởng khối với nhãn "Tuần trước chưa xếp được".' : tab === 'da_xep' ? 'Đã có buổi chờ học — qua ngày mà không điểm danh sẽ tự huỷ và case đóng (mất lượt tuần này, không quay về Cần xếp).' : tab === 'cho_retest' ? 'Dạy hết dạng, chờ retest sau ET buổi thường (TA lớp được báo trên app TA). Retest đạt hết ⇒ Đánh giá ca ⇒ Hoàn thành.' : tab === 'hoan_thanh' ? `Case đã đóng vòng (lưu toàn bộ).${RETEST_BAT ? '' : ' Em hết dạng yếu + TA đóng ca cuối ⇒ tự vào đây.'} Yếu lại ⇒ vòng mới.` : tab === 'retest' ? 'Theo dõi bài retest tầng 2: chờ làm · quá hạn · đã nộp (đạt/trượt từng dạng). Không xếp lịch — TA lớp cho em làm sau ET; quá hạn thì dời ngày.' : 'Theo dõi bài retest tầng 2: chờ làm · quá hạn · đã nộp (đạt/trượt từng dạng). Không xếp lịch — TA lớp cho em làm sau ET; quá hạn thì dời ngày.'}</p>
+            <p className="mt-1 text-[13px] text-slate-500">{tab === 'can_xep' ? 'Hoạt động bổ trợ chưa có buổi chờ học — bấm vào để xếp ngày, giờ, phòng, người với phụ huynh. Không có hạn, không reset thứ Hai: em vắng hoặc ca bị huỷ thì quay lại đây chờ xếp lại; chỉ Huỷ (có lý do) mới đóng.' : tab === 'da_xep' ? 'Đã có buổi chờ học — qua ngày mà không điểm danh thì buổi tự huỷ, em quay lại Cần xếp chờ xếp lại.' : tab === 'cho_retest' ? 'Dạy hết dạng, chờ retest sau ET buổi thường (TA lớp được báo trên app TA). Retest đạt hết ⇒ Đánh giá ca ⇒ Hoàn thành.' : tab === 'hoan_thanh' ? `Case đã đóng vòng (lưu toàn bộ).${RETEST_BAT ? '' : ' Em hết dạng yếu + TA đóng ca cuối ⇒ tự vào đây.'} Yếu lại ⇒ vòng mới.` : tab === 'retest' ? 'Theo dõi bài retest tầng 2: chờ làm · quá hạn · đã nộp (đạt/trượt từng dạng). Không xếp lịch — TA lớp cho em làm sau ET; quá hạn thì dời ngày.' : 'Theo dõi bài retest tầng 2: chờ làm · quá hạn · đã nộp (đạt/trượt từng dạng). Không xếp lịch — TA lớp cho em làm sau ET; quá hạn thì dời ngày.'}</p>
           </div>
           {/* Thùy 24/09: filter giống Bù/Đuổi (chip khối + tìm tên) và nằm góc trên bên phải */}
           <div className="flex flex-wrap items-center justify-end gap-2">
@@ -167,7 +167,7 @@ export default function XepLichBoTroYeuScreen() {
           </div>
         ) : (
           <div>
-            {vuaDon > 0 && <p className="mb-3 rounded-xl bg-amber-50 px-3 py-2 text-[12px] text-amber-800 ring-1 ring-amber-200">⚠ Vừa tự huỷ {vuaDon} buổi đã xếp mà không diễn ra (qua ngày, không điểm danh) — các case đó đã đóng (mất lượt tuần này, không quay về Cần xếp); xem ở tab Hoàn thành.</p>}
+            {vuaDon > 0 && <p className="mb-3 rounded-xl bg-amber-50 px-3 py-2 text-[12px] text-amber-800 ring-1 ring-amber-200">⚠ Vừa tự huỷ {vuaDon} buổi đã xếp mà không diễn ra (qua ngày, không điểm danh) — các em đó quay lại Cần xếp, chờ xếp lại.</p>}
             {tab === 'can_xep' && (
               <div className="space-y-3">
                 {choXep.map((c) => <CaseCard key={c.id} c={c} mucLv={muc.get(c.hoc_sinh_id) ?? 0} onMo={() => setMoId(c.id)} onDoiMuc={(kq) => vaMuc(c, kq)} deXuat={deXuat.get(c.id) ?? []} onThemMay={() => themDangMay(c)} onHuy={() => vaHuy(c)} />)}
@@ -262,7 +262,7 @@ function CaseCard({ c, mucLv, onMo, onDoiMuc, daXep, deXuat, onThemMay, onHuy }:
               ＋{c.soDangMoiSauXep} dạng mới (đợt duyệt mới) — học chung trong buổi đã xếp, KHÔNG xếp lại
             </div>
           )}
-          {/* Thùy 02/12: không xếp được (HS bận…) ⇒ huỷ lượt tuần này. Chỉ thẻ CHƯA xếp — đã xếp thì huỷ ở buổi / Lịch phòng. */}
+          {/* Thùy 02/12: không xếp được (HS bận…) ⇒ huỷ hoạt động bổ trợ (đóng, có lý do — 03/12 không còn "lượt tuần"). Chỉ thẻ CHƯA xếp — đã xếp thì huỷ ở buổi / Lịch phòng. */}
           {!daXep && onHuy && c.trangThai === 'dang_xu' && <div className="mt-2"><HuyKhongXep caseId={c.id} hoTen={c.ho_ten} onXong={onHuy} /></div>}
         </div>
         {daXep && <span className="shrink-0 rounded-full bg-emerald-50 px-2.5 py-1 text-[12px] font-semibold text-emerald-700">Đã xếp</span>}

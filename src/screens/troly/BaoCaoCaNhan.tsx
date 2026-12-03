@@ -11,7 +11,7 @@ import { useEffect, useState } from 'react'
 import { getBaoCaoCaNhan, getBaoCaoO, getBaoCaoPhong, getHocTapTuanCaNhan, type BaoCaoTroLy, type LopHocTapTuan } from '../../lib/troly-baocao'
 import { BanBaoCao } from './BaoCao'
 import WidgetDangYeu from '../qlcl/WidgetDangYeu'
-import { moBoTroTab } from '../botro/BoTroHubScreen'
+import { moDsBoTro } from '../botro/DanhSachBoTroScreen'
 import { useStore } from '../../store/useStore'
 import { ddmmVN } from '../../lib/tuan'
 import { nhoBen } from '../../lib/nho'
@@ -89,7 +89,7 @@ export default function BaoCaoCaNhan({ chiMuc, o, phong }: { chiMuc?: Muc[]; o?:
           {!bc && dangTai && <div className="rounded-2xl border border-slate-200 bg-white p-4 text-[13px] text-slate-400">Đang tải báo cáo…</div>}
           {bc && <BanBaoCao bc={bc} mo={dangTai} />}
         </>
-        : muc === 'dangyeu' ? <WidgetDangYeu onTaoCaNhe={() => { moBoTroTab('nhe'); setStaffLeaf('botro') }} />
+        : muc === 'dangyeu' ? <WidgetDangYeu onTaoCaNhe={() => { moDsBoTro('saugio'); setStaffLeaf('ds_bo_tro') }} />
         : <HocTapTuan o={o} />}
     </div>
   )

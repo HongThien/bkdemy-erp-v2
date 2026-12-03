@@ -81,7 +81,7 @@ export default function LichPhongScreen() {
     } catch (e: any) { setLoi(e?.message ?? String(e)); return false }
   }
   async function go(ca: CaBoTro, h: HsTrongCa) {
-    if (!confirm(`Gỡ ${h.ho_ten} (${LOAI_TEN[h.loai]} · ${h.don_vi} đv) khỏi ca ${hhmm(ca.gio_bat_dau)}? ${h.loai === 'yeu' ? 'Em MẤT lượt bổ trợ yếu tuần này (1 lần / em / tuần) — case đóng, không quay lại Cần xếp.' : 'Em quay lại hàng chờ.'}`)) return
+    if (!confirm(`Gỡ ${h.ho_ten} (${LOAI_TEN[h.loai]} · ${h.don_vi} đv) khỏi ca ${hhmm(ca.gio_bat_dau)}? ${h.loai === 'yeu' ? 'Em quay lại Cần xếp, chờ xếp lại (hoạt động bổ trợ vẫn mở).' : 'Em quay lại hàng chờ.'}`)) return
     setLoi(null)
     try {
       await goKhoiCa(h.bhh_id, 'OPS gỡ ở Lịch phòng')
@@ -91,7 +91,7 @@ export default function LichPhongScreen() {
     } catch (e: any) { setLoi(e?.message ?? String(e)) }
   }
   async function huy(ca: CaBoTro) {
-    const ly = prompt(`Huỷ ca ${hhmm(ca.gio_bat_dau)}–${hhmm(ca.gio_ket_thuc)} · ${ca.nhan_su_ten ?? '?'}? ${ca.hs.length} em đã xếp sẽ quay lại hàng chờ${ca.hs.some((x) => x.loai === 'yeu') ? ' — riêng em Yếu MẤT lượt tuần này (case đóng, không quay lại Cần xếp)' : ''}.\nLý do:`, 'TA nghỉ')
+    const ly = prompt(`Huỷ ca ${hhmm(ca.gio_bat_dau)}–${hhmm(ca.gio_ket_thuc)} · ${ca.nhan_su_ten ?? '?'}? ${ca.hs.length} em đã xếp sẽ quay lại hàng chờ${ca.hs.some((x) => x.loai === 'yeu') ? ' — em Yếu về Cần xếp, chờ xếp lại' : ''}.\nLý do:`, 'TA nghỉ')
     if (ly === null) return
     setLoi(null)
     try {
@@ -264,7 +264,7 @@ function UngVienModal({ ca, onDong, onXep }: { ca: CaBoTro; onDong: () => void; 
                 <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${LOAI_CLS[u.loai]}`}>{LOAI_TEN[u.loai]}{u.level ? ` L${u.level}` : ''} · {u.don_vi}</span>
                 {u.vua ? <button disabled={busy === u.ref_id} onClick={() => xep(u)} className="rounded-lg bg-indigo-600 px-3 py-1 text-[12px] font-bold text-white hover:bg-indigo-700 disabled:opacity-50">{busy === u.ref_id ? '…' : '+ Xếp'}</button>
                   : <span className="rounded-lg border border-slate-200 px-2 py-1 text-[11.5px] text-slate-400" title={u.ly_do_khong_vua ?? ''}>{u.ly_do_khong_vua ?? 'không vừa'}</span>}
-                {/* Thùy 02/12: không xếp được (HS bận…) ⇒ huỷ lượt tuần này, em rời hàng chờ. `da_xep_ngay_khac` = đã có buổi ⇒ gỡ ở ca đó. */}
+                {/* Thùy 02/12: không xếp được (HS bận…) ⇒ huỷ hoạt động bổ trợ (đóng, có lý do — 03/12), em rời hàng chờ. `da_xep_ngay_khac` = đã có buổi ⇒ gỡ ở ca đó. */}
                 {u.loai === 'yeu' && !u.da_xep_ngay_khac && <HuyKhongXep caseId={u.ref_id} hoTen={u.ho_ten} onXong={() => setData((d) => d && { ...d, yeu: d.yeu.filter((x) => x.ref_id !== u.ref_id) })} />}
               </div>
             ))}

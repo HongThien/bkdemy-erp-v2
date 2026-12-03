@@ -1,11 +1,10 @@
 // KẾT QUẢ HỌC TẬP — mastery (HS × dạng) SUY ĐỘNG (không lưu). 3 tầng view qua tab:
 //   #1 Từng học sinh (QUAN TRỌNG NHẤT — port tab "Dạng bài" V1) · #2 Lớp/Khối (rollup) · #3 Theo dạng (pivot).
 // Hiện xây #1; #2/#3 placeholder. Engine src/gami/mastery.js + service src/lib/mastery.ts đã sẵn.
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { createPortal } from 'react-dom'
 import SearchSelect, { type Opt } from '../../components/SearchSelect'
-import { listHSDangHoc } from '../../lib/tuyensinh'
-import { listLop, listHSCuaLop, listLopCuaHS, type Lop, type HSTrongLop } from '../../lib/nhansu'
+import { listLop, listHSCuaLop, type Lop, type HSTrongLop } from '../../lib/nhansu'
 import { listBuoiHoatDong, getMasteryRollup, getMasteryByDang, getMasteryByChuyenDe, getClassMatrix, getAllClassesCompletion, type BuoiActivity, type HSRollup, type ClassMatrix, type MatrixPhase, type MatrixCell, type ClassCompletion, type MucDoFilter } from '../../lib/mastery'
 import {
   listKyThi, createKyThi, listDiemThiByKyThi, upsertDiemThi, currentMua, getDiemThiTruong, getBXHDiemMTKhoi, getBXHDiemKSKhoi,
@@ -16,7 +15,7 @@ import type { TabKey } from '../../lib/gami'
 import { tenHienThiDs } from '../../lib/hoten'
 import { MON_CO_KHO } from '../../lib/mon'
 import { useMonChon } from '../../hooks/useMonScope'
-import HoSoMotMan from './HoSoMotMan'
+import HoSoHocSinh from './HoSoHocSinh'
 
 // Chỉ môn CÓ KHO mới suy được mastery (khoCuaMon dispatch dai_/khtn_). Anh/Văn chưa có kho.
 
@@ -53,90 +52,8 @@ export default function KetQuaScreen() {
 // ── #1 TỪNG HỌC SINH: chọn HS (ô tìm / cột lớp trái) → 3 sub-tab Tổng quan · Dạng bài · Lịch sử hoạt động ──
 function PerHocSinh() { return <HoSoHocSinh /> }
 
-// Hồ sơ 1 học sinh — dùng chung cho tab "Từng học sinh" và tab Hồ sơ học tập ở Phòng trưởng khối (Thùy 10/11).
-// monDau/hsDau: mở sẵn 1 em (cha đổi em ⇒ đổi `key` để mount lại). monCoDinh: ẩn nút chọn môn khác.
-export function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }: { monDau?: string; hsDau?: string | null; monCoDinh?: boolean } = {}) {
-  // 16/11: môn trên thanh chọn = quyền môn của người đăng nhập (useMonChon); monCoDinh ⇒ đúng môn cha truyền, không cho đổi
-  const monChon = useMonChon(MON_CO_KHO, monDau)
-  const [monCD] = useState(monDau ?? '')
-  const mon = monCoDinh ? monCD : monChon.mon, setMon = monChon.setMon
-  const [hsId, setHsId] = useState<string | null>(hsDau)
-  const monTruoc = useRef(mon)   // chỉ xoá em đang chọn khi NGƯỜI DÙNG đổi môn (không phải lúc mount / StrictMode chạy lại)
-  const [lopId, setLopId] = useState<string | null>(null) // lớp hiển thị ở cột trái
-  const [hsOpts, setHsOpts] = useState<Opt[]>([])
-  const [lopOpts, setLopOpts] = useState<Opt[]>([])
-  const [roster, setRoster] = useState<{ id: string; ho_ten: string; ma_hs: string | null }[]>([])
-
-  // Đổi môn: reset + nạp HS + lớp của môn.
-  useEffect(() => {
-    if (monTruoc.current !== mon) { monTruoc.current = mon; setHsId(null); setLopId(null) }
-    listHSDangHoc(mon).then((hs) => setHsOpts(hs.map((h) => ({ id: h.id, label: h.ho_ten, sub: [h.ma_hs, h.khoi && `K${h.khoi}`].filter(Boolean).join(' · ') || undefined })))).catch(() => setHsOpts([]))
-    listLop().then((ls) => setLopOpts(ls.filter((l: any) => l.mon === mon).map((l: any) => ({ id: l.id, label: l.ten_lop, sub: l.khoi ? `K${l.khoi}` : undefined })))).catch(() => setLopOpts([]))
-  }, [mon])
-
-  useEffect(() => { if (hsDau) pickHS(hsDau) }, []) // eslint-disable-line react-hooks/exhaustive-deps
-
-  // Lớp đổi → nạp roster cột trái (để click chuyển HS khỏi phải gõ lại).
-  useEffect(() => {
-    if (!lopId) { setRoster([]); return }
-    listHSCuaLop(lopId).then((rs) => setRoster((rs as any[]).map((r) => ({ id: r.hoc_sinh_id, ho_ten: r.hoc_sinh?.ho_ten ?? '?', ma_hs: r.hoc_sinh?.ma_hs ?? null })).sort((a, b) => a.ho_ten.localeCompare(b.ho_ten, 'vi')))).catch(() => setRoster([]))
-  }, [lopId])
-
-  // Chọn HS từ ô TÌM → tự suy LỚP của em (cho môn) → cột trái hiện cả lớp.
-  async function pickHS(id: string | null) {
-    setHsId(id)
-    if (!id) return
-    try {
-      const gds = await listLopCuaHS(id)
-      const g = (gds as any[]).find((x) => x.trang_thai === 'dang_hoc' && x.lop?.mon === mon)
-      if (g) setLopId(g.lop_id)
-    } catch { /* */ }
-  }
-
-  return (
-    <>
-      {/* Bộ lọc MỘT HÀNG (Thùy 02/12): môn = dropdown bên trái · ô tìm học sinh dồn góc phải */}
-      <div className="mb-4 flex flex-wrap items-center gap-2">
-        <span className="text-[12px] font-semibold uppercase tracking-wider text-slate-500">Môn</span>
-        <select value={mon} disabled={monCoDinh || monChon.mons.length <= 1} onChange={(e) => setMon(e.target.value)}
-          className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-[13px] font-semibold text-slate-700 outline-none focus:border-indigo-400 disabled:opacity-100">
-          {(monCoDinh ? [mon] : monChon.mons).map((m) => <option key={m} value={m}>{m}</option>)}
-        </select>
-        <div className="ml-auto w-72"><SearchSelect value={hsId} onChange={pickHS} options={hsOpts} placeholder="Tìm học sinh…" avatars /></div>
-      </div>
-
-      <div className="flex gap-4">
-        {/* CỘT TRÁI: lớp + danh sách HS (click chuyển HS, khỏi gõ lại) */}
-        <aside className="w-52 shrink-0">
-          <div className="mb-2"><SearchSelect value={lopId} onChange={setLopId} options={lopOpts} placeholder="Chọn lớp…" /></div>
-          {lopId ? (
-            <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-              <div className="border-b border-slate-200 bg-slate-50 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-slate-500">{roster.length} học sinh</div>
-              <div className="max-h-[62vh] overflow-auto">
-                {(() => { const tenHT = tenHienThiDs(roster.map((r) => r.ho_ten)); return roster.map((r, i) => (
-                  <button key={r.id} onClick={() => setHsId(r.id)} title={r.ho_ten}
-                    className={`block w-full truncate px-3 py-1.5 text-left text-[13px] ${r.id === hsId ? 'bg-indigo-50 font-semibold text-indigo-700' : 'text-slate-700 hover:bg-slate-50'}`}>{tenHT[i]}</button>
-                )) })()}
-                {roster.length === 0 && <p className="px-3 py-2 text-[12px] text-slate-500">Lớp trống.</p>}
-              </div>
-            </div>
-          ) : (
-            <p className="rounded-lg border border-dashed border-slate-200 px-3 py-4 text-[12px] text-slate-500">Chọn lớp, hoặc tìm 1 HS để tự hiện danh sách lớp của em.</p>
-          )}
-        </aside>
-
-        {/* CỘT PHẢI: hồ sơ MỘT MÀN của HS đang chọn (01/12 — thay 2 tab Tổng quan / Dạng bài) */}
-        <div className="min-w-0 flex-1">
-          {!hsId ? (
-            <div className="rounded-xl border border-dashed border-slate-200 py-16 text-center text-sm text-slate-500">Chọn một học sinh (cột trái hoặc ô tìm) để xem kết quả.</div>
-          ) : (
-            <HoSoMotMan hsId={hsId} mon={mon} />
-          )}
-        </div>
-      </div>
-    </>
-  )
-}
+// Hồ sơ 1 học sinh + hàng review hằng ngày — tách sang HoSoHocSinh.tsx (03/12, bổ trợ theo ngày); giữ tên xuất cũ cho nơi đang import.
+export { HoSoHocSinh }
 
 // ── RAW · THEO HOẠT ĐỘNG: mỗi buổi TÁCH thành nhiều thẻ (ET/BTVN/Chấm bài/Đánh giá riêng biệt) ──
 // Thùy: "ET 22/06 là 1 card, BTVN 22/06 card khác. Click card nào chỉ hiện đúng hoạt động đó" → đỡ click.

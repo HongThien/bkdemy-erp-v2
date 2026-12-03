@@ -2,7 +2,14 @@
 
 > Sinh bởi `npm run schema` từ DB live (read-only). Nguồn chuẩn = DB.
 
-623 bảng · 42 view · 0 enum · 522 trigger · 2128 function
+> ## ⚠️ ĐIỂM MÙ ĐỌC DỮ LIỆU — `16` BẢNG
+> Role `claude_build` **không sở hữu** và **không có `bypassrls`** với: `giai_thuong` · `giai_thuong_lop_thang` · `hinh_giao_trinh` · `hinh_gt_bai` · `hinh_gt_buoi` · `sk_checkin` · `sk_dang_ky` · `sk_dang_ky_log` · `sk_luot` · `sk_nguoi_choi` · `sk_phan_cong` · `sk_phan_cong_log` · `sk_phong` · `sk_su_kien` · `sk_xu` · `thong_bao_hs`
+> Các bảng này bật RLS với policy `to authenticated`, nên `SELECT` từ script/CLI trả **0 dòng,
+> im lặng, không lỗi**. ⚠ **"0 dòng" ở đây KHÔNG phải bằng chứng bảng rỗng** — muốn biết số thật
+> phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
+> hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
+
+625 bảng · 43 view · 0 enum · 523 trigger · 2147 function
 
 ## _app_secrets
 
@@ -738,6 +745,10 @@
 | duyet_boi | uuid | Y |  | FK→nhan_su.id |  |
 | duyet_at | timestamp with time zone | Y |  |  |  |
 | updated_at | timestamp with time zone |  | now() |  |  |
+| dong_at | timestamp with time zone | Y |  |  |  |
+| dong_kieu | text | Y |  |  | `xong` · `huy` · `luat_cu` |
+| dong_boi | uuid | Y |  |  |  |
+| dong_ly_do | text | Y |  |  |  |
 
 ## bo_tro_de_xuat_log
 
@@ -824,6 +835,20 @@
 | created_at | timestamp with time zone |  | now() |  |  |
 | created_by | uuid | Y |  |  |  |
 
+## bo_tro_ket_luan
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | uuid |  | gen_random_uuid() | PK |  |
+| hoc_sinh_id | uuid |  |  | FK→hoc_sinh.id |  |
+| mon | text |  |  |  |  |
+| khoi | text |  |  |  |  |
+| kieu | text |  |  |  | `khong_can` · `chot` · `giu` · `sua` · `huy` |
+| de_xuat_id | uuid | Y |  | FK→bo_tro_de_xuat.id |  |
+| ghi_chu | text |  | ''::text |  |  |
+| nguoi | uuid |  |  | FK→nhan_su.id |  |
+| tao_at | timestamp with time zone |  | now() |  |  |
+
 ## bo_tro_on_thi_bao_dong
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
@@ -896,6 +921,7 @@
 | case_truoc_id | uuid | Y |  | FK→bo_tro_yeu.id |  |
 | uu_tien | smallint |  | 2 |  |  |
 | ban_do | text |  | 'cu'::text |  | `cu` · `moi` |
+| de_xuat_id | uuid | Y |  | FK→bo_tro_de_xuat.id |  |
 
 ## bo_tro_yeu_dang
 
@@ -4108,6 +4134,18 @@ END |  |  |
 | nguoi_id | uuid | Y |  | FK→nhan_su.id |  |
 | created_at | timestamp with time zone |  | now() |  |  |
 
+## ho_so_ghi_chu
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | uuid |  | gen_random_uuid() | PK |  |
+| hoc_sinh_id | uuid |  |  | FK→hoc_sinh.id |  |
+| mon | text |  |  |  |  |
+| nguon | text |  |  |  | `phu_huynh` · `gv_ta` · `khac` |
+| noi_dung | text |  |  |  |  |
+| nguoi | uuid |  |  | FK→nhan_su.id |  |
+| tao_at | timestamp with time zone |  | now() |  |  |
+
 ## hoa_don
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
@@ -5089,7 +5127,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→huy_hieu.mon |  |
+| mon | text |  |  | PK FK→thanh_tuu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -7078,7 +7116,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
-| mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
+| mon | text |  |  | FK→sotay_ct_hinh.mon |  |
 | khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
@@ -9250,6 +9288,105 @@ SELECT id AS ma_dang,
     updated_at AS cap_nhat_at,
     ly_thuyet AS noi_dung
    FROM dai_bdm_dang_bai db;
+```
+
+### bt_hoat_dong_v
+
+| cột | kiểu |
+|---|---|
+| id | uuid |
+| hoc_sinh_id | uuid |
+| mon | text |
+| khoi | text |
+| lop_id | uuid |
+| muc | smallint |
+| uu_tien | smallint |
+| nhom | jsonb |
+| ghi_chu | text |
+| so_dang | integer |
+| chot_at | timestamp with time zone |
+| chot_boi | uuid |
+| case_id | uuid |
+| dong_at | timestamp with time zone |
+| dong_kieu | text |
+| dong_boi | uuid |
+| dong_ly_do | text |
+| buoi_id | uuid |
+| ngay | date |
+| gio_bat_dau | time without time zone |
+| gio_ket_thuc | time without time zone |
+| phong | text |
+| nguoi_day | uuid |
+| diem_danh | text |
+| so_lan_hut | integer |
+| hut_ngay | date |
+| hut_ly_do | text |
+| tt | text |
+
+```sql
+SELECT d.id,
+    d.hoc_sinh_id,
+    d.mon,
+    d.khoi,
+    d.lop_id,
+    d.muc,
+    d.uu_tien,
+    d.nhom,
+    d.ghi_chu,
+    d.so_dang,
+    d.duyet_at AS chot_at,
+    d.duyet_boi AS chot_boi,
+    d.case_id,
+    d.dong_at,
+    d.dong_kieu,
+    d.dong_boi,
+    d.dong_ly_do,
+    a.buoi_id,
+    a.ngay,
+    a.gio_bat_dau,
+    a.gio_ket_thuc,
+    a.phong,
+    a.nguoi_day,
+    a.diem_danh,
+    COALESCE(h.n, 0) AS so_lan_hut,
+    h.ngay_gan_nhat AS hut_ngay,
+    h.ly_do AS hut_ly_do,
+        CASE
+            WHEN d.dong_kieu = 'xong'::text THEN 'xong'::text
+            WHEN d.dong_kieu = 'luat_cu'::text THEN 'luat_cu'::text
+            WHEN d.dong_kieu IS NOT NULL THEN 'huy'::text
+            WHEN a.buoi_id IS NOT NULL AND (a.diem_danh = 'co_mat'::text OR a.co_bai) THEN 'cho_ket_qua'::text
+            WHEN a.buoi_id IS NOT NULL THEN 'da_xep'::text
+            WHEN COALESCE(h.n, 0) > 0 THEN 'cho_xep_lai'::text
+            WHEN d.muc = 1 THEN 'cho_khoi_tao'::text
+            ELSE 'cho_xep'::text
+        END AS tt
+   FROM bo_tro_de_xuat d
+     LEFT JOIN LATERAL ( SELECT b.id AS buoi_id,
+            b.ngay,
+            b.gio_bat_dau,
+            b.gio_ket_thuc,
+            b.phong,
+            b.nguoi_day_tg AS nguoi_day,
+            hh.diem_danh,
+            (EXISTS ( SELECT 1
+                   FROM bai_test bt
+                     JOIN bai_lam bl ON bl.bai_test_id = bt.id AND bl.hoc_sinh_id = hh.hoc_sinh_id
+                  WHERE bt.buoi_hoc_id = b.id)) AS co_bai
+           FROM bo_tro_yeu y
+             JOIN buoi_hoc_hs hh ON hh.bo_tro_yeu_id = y.id
+             JOIN buoi_hoc b ON b.id = hh.buoi_hoc_id
+          WHERE y.de_xuat_id = d.id AND (b.loai = ANY (ARRAY['bo_tro_yeu'::text, 'bo_tro_nhe'::text])) AND b.trang_thai = 'mo'::text AND b.danh_gia_xong_at IS NULL
+          ORDER BY b.ngay, b.gio_bat_dau
+         LIMIT 1) a ON d.dong_at IS NULL
+     LEFT JOIN LATERAL ( SELECT count(*)::integer AS n,
+            max(b.ngay) AS ngay_gan_nhat,
+            (array_agg(b.ly_do_huy ORDER BY b.ngay DESC))[1] AS ly_do
+           FROM bo_tro_yeu y
+             JOIN buoi_hoc_hs hh ON hh.bo_tro_yeu_id = y.id
+             JOIN buoi_hoc b ON b.id = hh.buoi_hoc_id
+          WHERE y.de_xuat_id = d.id AND (b.loai = ANY (ARRAY['bo_tro_yeu'::text, 'bo_tro_nhe'::text])) AND b.trang_thai = 'huy'::text) h ON d.dong_kieu IS DISTINCT FROM 'xong'::text
+  WHERE d.trang_thai = 'da_duyet'::text;
 ```
 
 ### hinh_hoc_ban_do
@@ -11644,6 +11781,7 @@ WITH luot AS (
 | bo_tro_de_xuat | trg_bo_tro_de_xuat_log | AFTER | INSERT/UPDATE | _btk_ghi_log |
 | bo_tro_hinh | trg_bthinh_log | AFTER | INSERT/UPDATE | _trg_bthinh_log |
 | bo_tro_hinh | trg_bthinh_suc_chua | BEFORE | INSERT/UPDATE | _trg_bthinh_suc_chua |
+| bo_tro_yeu | trg_bt_hd_sau_case | AFTER | UPDATE | _trg_bt_hd_sau_case |
 | bo_tro_yeu | trg_btyeu_ban_do_luc_mo | BEFORE | INSERT | _btyeu_ban_do_luc_mo |
 | bt_grades | trg_mastery_ban_del | AFTER | DELETE | _mastery_ban_tg |
 | bt_grades | trg_mastery_ban_ins | AFTER | INSERT | _mastery_ban_tg |
@@ -12210,19 +12348,29 @@ WITH luot AS (
 - `_botro_ca_tuan(p_tu date, p_den date, p_loai text)` → TABLE(buoi uuid, ngay date, gio time without time zone, hs uuid, case_id uuid, ban_do text, mon text, nguoi_day uuid, hoan_tat boolean)
 - `_botro_ca_yeu_tuan(p_tu date, p_den date)` → TABLE(buoi uuid, ngay date, gio time without time zone, hs uuid, case_id uuid, ban_do text, mon text, nguoi_day uuid, hoan_tat boolean)
 - `_bt_cau_trang_thai_json(p_bt uuid, p_cau uuid[])` → jsonb
+- `_bt_dong_hd(p_id uuid, p_ly_do text, p_boi uuid)` → void
+- `_bt_duoc_chot(p_mon text, p_khoi text)` → boolean
+- `_bt_em_da_co_mat(p_dx uuid)` → boolean
+- `_bt_lich_su_hs(p_hs uuid, p_mon text, p_tu date)` → jsonb
+- `_bt_moc_bat()` → timestamp with time zone
 - `_bt_muc_het_tuan()` → integer
+- `_bt_muc_ve_0(p_hs uuid, p_mon text, p_dx uuid, p_ly_do text)` → void
+- `_bt_review_hs(p_mon text, p_khoi text)` → TABLE(hoc_sinh_id uuid, lop_id uuid, ten_lop text, khoi text, kl_at timestamp with time zone, kl_kieu text, moi_tu timestamp with time zone, xem_hom_nay boolean)
+- `_bt_su_kien(p_hs uuid, p_mon text, p_tu timestamp with time zone)` → TABLE(at timestamp with time zone, loai text, ref uuid, nguoi uuid)
 - `_bt_trong_so_lop(p_lop uuid)` → numeric
 - `_btc_trang_thai(p_cau uuid, p_bt uuid, p_ma_dang text)` → text
 - `_bthinh_ket_thuc(p_case uuid, p_ns uuid, p_ket_qua text, p_ghi_chu text, p_at timestamp with time zone)` → void
 - `_bthinh_tai_lieu_json(p_buoi uuid)` → jsonb
 - `_btk_bao_dong_tuan(p_hs uuid, p_mon text, p_moc timestamp with time zone)` → jsonb
 - `_btk_dang_yeu_chon(p_hs uuid, p_mon text, p_nhom jsonb)` → jsonb
+- `_btk_do_dang(p_case uuid, p_hs uuid, p_mon text, p_nhom text[])` → integer
 - `_btk_duyet_chay(p_id uuid)` → jsonb
 - `_btk_ghi_log()` → trigger
 - `_btk_la_tbm(p_mon text, p_khoi text)` → boolean
 - `_btk_la_tk(p_mon text, p_khoi text)` → boolean
 - `_btk_lich_su_hs(p_hs uuid, p_mon text)` → jsonb
 - `_btk_lop_hs(p_hs uuid, p_mon text)` → TABLE(lop_id uuid, khoi text)
+- `_btk_nhom_chup(p_hs uuid, p_mon text, p_nhom text[])` → jsonb
 - `_btk_nhom_hs(p_hs uuid[], p_mon text)` → TABLE(hoc_sinh_id uuid, ma text, ten text, cha text, score numeric, n bigint, muc text, tin text)
 - `_btk_nhom_lich_su(p_hs uuid, p_mon text, p_nhom jsonb, p_bo_qua uuid)` → jsonb
 - `_btnhe_chon_cau(p_cautbl text, p_ma_dang text, p_tru text[], p_n integer, p_tu_luan boolean, p_giu_lai integer DEFAULT 0)` → text[]
@@ -12406,6 +12554,7 @@ WITH luot AS (
 - `_hl_tv_cho_hoi_ghi(p_tv uuid, p_cho uuid[], p_hoi uuid[])` → void
 - `_hl_tv_su_kien_chk()` → trigger
 - `_hl_y_bump_bai()` → trigger
+- `_ho_so_ngay(p_hs uuid, p_mon text)` → jsonb
 - `_hoahoc_bdm_bump_nhom()` → trigger
 - `_hoahoc_bdm_duyet_duoc(p_khoi text)` → boolean
 - `_hoahoc_bdm_gan(p_ma_cau text, p_dang_bai text, p_nguon text)` → integer
@@ -12803,6 +12952,7 @@ WITH luot AS (
 - `_trg_bai_lam_thi()` → trigger
 - `_trg_bdm_cay_ban()` → trigger
 - `_trg_bdm_chu_de_khoa_vung()` → trigger
+- `_trg_bt_hd_sau_case()` → trigger
 - `_trg_btc_phat_hanh_log()` → trigger
 - `_trg_bthinh_log()` → trigger
 - `_trg_bthinh_mot_buoi_cho_hoc()` → trigger
@@ -13070,12 +13220,18 @@ WITH luot AS (
 - `fn_botro_lap_day_ca(p_tu date, p_den date, p_khoi text DEFAULT NULL::text, p_co_mat boolean DEFAULT false)` → jsonb
 - `fn_botro_theo_doi_ket_thuc(p_id uuid, p_trang_thai text, p_ly_do text DEFAULT NULL::text)` → void
 - `fn_botro_theo_doi_vao(p_hs uuid, p_mon text, p_nguon text, p_ghi_chu text DEFAULT NULL::text, p_bo_qua boolean DEFAULT false)` → uuid
+- `fn_bt_chot(p_hs uuid, p_mon text, p_nhom text[], p_muc integer, p_uu_tien integer, p_ghi_chu text)` → jsonb
+- `fn_bt_dashboard(p_mon text)` → jsonb
 - `fn_bt_dong_cau(p_bt uuid, p_cau uuid[])` → jsonb
+- `fn_bt_ds(p_mon text, p_khoi text, p_tu date, p_den date, p_hs uuid DEFAULT NULL::uuid, p_lop uuid DEFAULT NULL::uuid, p_muc integer DEFAULT NULL::integer)` → jsonb
 - `fn_bt_hien_tai_hs(p_hs uuid, p_mon text)` → jsonb
+- `fn_bt_huy(p_id uuid, p_ly_do text)` → jsonb
+- `fn_bt_ket_luan(p_hs uuid, p_mon text, p_kieu text, p_ghi_chu text)` → jsonb
 - `fn_bt_mo_cau(p_bt uuid, p_cau uuid[])` → jsonb
 - `fn_bt_mo_phan_dau(p_bt uuid)` → jsonb
 - `fn_bt_mo_toan_bo(p_bt uuid)` → jsonb
 - `fn_bt_phat_hanh_dang(p_bt uuid, p_ma_dang text)` → timestamp with time zone
+- `fn_bt_review_hang(p_mon text, p_khoi text)` → jsonb
 - `fn_bt_thu_hoi_dang(p_bt uuid, p_ma_dang text)` → void
 - `fn_bt_tu_phat_hanh_dang1()` → trigger
 - `fn_bthinh_danh_sach(p_trang_thai text DEFAULT 'dang_xu'::text, p_limit integer DEFAULT 300)` → jsonb
@@ -13475,6 +13631,7 @@ WITH luot AS (
 - `fn_hl_y_nhan_dat(p_y uuid, p_loai text, p_nhan uuid, p_bat boolean)` → void
 - `fn_hl_y_nhan_hieu_luc(p_y uuid[])` → TABLE(y_id uuid, loai text, nhan_id uuid, gia_tri smallint, nguon text, tu_bai uuid)
 - `fn_hl_y_nhan_quyet(p_de_xuat bigint, p_nhan boolean, p_ly_do text DEFAULT ''::text)` → void
+- `fn_ho_so_ghi_chu_them(p_hs uuid, p_mon text, p_nguon text, p_noi_dung text)` → jsonb
 - `fn_ho_so_hoc_tap(p_hs uuid, p_mon text, p_so_tuan integer)` → jsonb
 - `fn_hoa_don_cap_nhat_trang_thai()` → trigger
 - `fn_hoahoc_bdm_cau_chua_gan(p_nhom text, p_chu_de text, p_chuyen_de text, p_limit integer DEFAULT 200, p_offset integer DEFAULT 0)` → jsonb
@@ -14298,6 +14455,7 @@ WITH luot AS (
 | bo_tro_hinh | bo_tro_hinh_ly_do_ck | `CHECK ((length(TRIM(BOTH FROM ly_do)) > 0))` |
 | bo_tro_hinh | bo_tro_hinh_muc_ck | `CHECK ((muc = ANY (ARRAY[1, 2, 3])))` |
 | bo_tro_hinh | bo_tro_hinh_uu_tien_ck | `CHECK (((uu_tien >= 1) AND (uu_tien <= 3)))` |
+| bo_tro_ket_luan | bo_tro_ket_luan_dx_ck | `CHECK (((kieu = 'khong_can'::text) = (de_xuat_id IS NULL)))` |
 | bo_tro_on_thi_bao_dong | bo_tro_on_thi_bd_noi_dung_ck | `CHECK ((length(btrim(noi_dung)) > 0))` |
 | bo_tro_on_thi_dot | bo_tro_on_thi_dot_hoc_ky_ck | `CHECK ((hoc_ky = ANY (ARRAY[1, 2])))` |
 | bo_tro_on_thi_dot | bo_tro_on_thi_dot_khoi_ck | `CHECK ((cardinality(khoi) > 0))` |
@@ -14486,6 +14644,7 @@ WITH luot AS (
 | hinh_nhom_bai_su_kien | hinh_nhom_bai_su_kien_noi_dung_check | `CHECK ((btrim(noi_dung) <> ''::text))` |
 | hinh_nhom_mo_hinh | hinh_nhom_mo_hinh_ten_check | `CHECK ((btrim(ten) <> ''::text))` |
 | hinh_y_nhan_de_xuat | hinh_y_nhan_de_xuat_ly_do_check | `CHECK ((btrim(ly_do) <> ''::text))` |
+| ho_so_ghi_chu | ho_so_ghi_chu_noi_dung_check | `CHECK ((btrim(noi_dung) <> ''::text))` |
 | hoahoc_ban_do | hoahoc_ban_do_kho_chk | `CHECK ((kho = 'hoahoc'::text))` |
 | hoahoc_bdm_cau_thieu_dang | hoahoc_bdm_cau_thieu_dang_kho_chk | `CHECK ((kho = 'hoahoc'::text))` |
 | hoahoc_bdm_chu_de | hoahoc_bdm_chu_de_kho_chk | `CHECK ((kho = 'hoahoc'::text))` |

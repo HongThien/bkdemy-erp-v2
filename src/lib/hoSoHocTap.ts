@@ -2,6 +2,7 @@
 // Mọi con số + luật cờ tính ở Postgres (fn_ho_so_hoc_tap, mig 202612011544 + 202612011549) — §2.0. File này chỉ gọi RPC + gõ kiểu.
 import { supabase } from './supabase'
 import type { CaLichSu } from './boTroTk'
+import type { HoSoNgay } from './boTroNgay'
 
 export type MucMastery = 'dat' | 'can_luyen' | 'yeu'
 // Cờ "vấn đề cần để ý" — DB quyết có cờ hay không và mức nặng / vừa; màn chỉ ghép câu từ các số đi kèm.
@@ -55,6 +56,8 @@ export type HoSoHocTap = {
   bt: { hien_tai: BtHienTai | null; ca: CaLichSu[] }
   mt: MtHoSo[]
   truong: { ten: string | null; dot: string | null; ngay: string | null; diem: number }[]
+  // 03/12 — bổ trợ theo NGÀY (mig 202612031826): kết luận review · Mới nhất · Kế hoạch đang triển khai · Lịch sử bổ trợ · ghi chú hồ sơ
+  ngay?: HoSoNgay
 }
 
 export async function hoSoHocTap(hsId: string, mon: string, soTuan: 2 | 4): Promise<HoSoHocTap> {

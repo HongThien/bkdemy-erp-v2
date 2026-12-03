@@ -83,6 +83,8 @@ export const adminLeaves: AdminLeaf[] = [
   // Bổ trợ (Thùy 24/09, spec-xep-bo-tro-chung.md §6): ĐÚNG 1 lá → BoTroHubScreen, thanh toggle 5 nút phía trên (Đuổi · Bù · Yếu ·
   // Lịch phòng · Lịch trực) — "1 click là chuyển", KHÔNG phải folder 5 lá con. 1 quyền 'botro' cho cả màn (quyền cũ botro_duoi/xep_by hết dùng).
   { id: 'botro',       nhom: 'Vận hành',  ten: 'Bổ trợ',                       founderOnly: false },
+  // 03/12 (bổ trợ theo NGÀY, spec-bo-tro §0b.5): lá riêng — Tổng · Sau giờ (L1) · Yếu (L2–L4) · Dashboard; lá 'botro' còn Bù · Đuổi · Ôn thi · lịch.
+  { id: 'ds_bo_tro',   nhom: 'Vận hành',  ten: 'Danh sách bổ trợ',             founderOnly: false },
   // Vận hành Ops (BKDEMY_OPS_SPEC_DETAIL.md, 07-06): Report/Báo tan (Story 1+2) + Prep phòng (Story 3)
   // + Phân công ca trực (spine). ET (Story 4) GÁC LẠI, không có leaf ở đây.
   { id: 'ops_report',  nhom: 'Vận hành',  ten: 'Report & Báo tan',             founderOnly: false },

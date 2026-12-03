@@ -81,7 +81,10 @@ const TuyenSinhScreen = lazyMan(() => import('./tuyensinh/TuyenSinhScreen'))
 const TestDauVaoScreen = lazyMan(() => import('./tuyensinh/TestDauVaoScreen'))
 const moTabTestDauVao = (t: 'cham' | 'tra_bai') => import('./tuyensinh/TestDauVaoScreen').then((m) => m.moTabTestDauVao(t))
 const BoTroHubScreen = lazyMan(() => import('./botro/BoTroHubScreen'))
-const moBoTroTab = (t: 'nhe' | 'duoi') => import('./botro/BoTroHubScreen').then((m) => m.moBoTroTab(t))
+const moBoTroTab = (t: 'duoi') => import('./botro/BoTroHubScreen').then((m) => m.moBoTroTab(t))
+// 03/12 — lá "Danh sách bổ trợ" (bổ trợ theo ngày): Tổng · Sau giờ · Yếu · Dashboard; tách khỏi lá Bổ trợ (Bù · Đuổi · Ôn thi)
+const DanhSachBoTroScreen = lazyMan(() => import('./botro/DanhSachBoTroScreen'))
+const moSauGio = () => import('./botro/DanhSachBoTroScreen').then((m) => m.moDsBoTro('saugio'))
 const HieuSuatTAScreen = lazyMan(() => import('./dashboard/HieuSuatTAScreen')) // thay ChatLuongVanHanhScreen (outdate, CEO 08/10)
 const PhDangNhapScreen = lazyMan(() => import('./dashboard/PhDangNhapScreen'))
 const XemAppScreen = lazyMan(() => import('./dashboard/XemAppScreen'))
@@ -426,7 +429,7 @@ function VietCuaToi({ scope, onOpenBuoi }: { scope: MyScope | null; onOpenBuoi: 
       {/* Thùy 08/10: duyệt Report/Báo tan/Prep gom THEO NGÀY, 1 nút/ngày — tự ẩn nếu không phải trưởng/phó Vận hành hoặc admin. */}
       <DuyetOpsNgay />
       {/* Thùy 29/10 (spec-truong-khoi.md §8.4): HS có dạng yếu · số dạng yếu theo ô môn × khối — tự ẩn nếu không quản ô nào. */}
-      <WidgetDangYeu onTaoCaNhe={() => { moBoTroTab('nhe').then(() => setStaffLeaf('botro')) }} />
+      <WidgetDangYeu onTaoCaNhe={() => { moSauGio().then(() => setStaffLeaf('ds_bo_tro')) }} />
       {/* Dải số liệu tổng quan — compact (mobile, Thùy 07-06: "4 cái thẻ đếm quá to") */}
       <div className={isMobile ? 'mb-4 grid grid-cols-4 gap-1.5' : 'mb-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4'}>
         <Metric label="Cần làm" value={canLam} tone="slate" compact={isMobile} />
@@ -773,15 +776,16 @@ export default function NhanSuHome({ user }: { user: User }) {
       : staffLeaf === 'db_hoctap' ? <DashboardHocTapScreen />
       : staffLeaf === 'db_cuoicap' ? <DanhGiaCuoiCapScreen />
       : staffLeaf === 'db_theodoi_app' ? <BangLamBaiScreen />
-      // Thùy 24/09: cả folder Bổ trợ yếu chuyển vào Bổ trợ › Yếu (toggle). Link cũ 'botroyeu:*' mở đúng toggle tương ứng.
-      : (staffLeaf === 'botroyeu' || staffLeaf === 'botroyeu:duyet') ? <BoTroHubScreen mo={{ tab: 'yeu', yeu: 'duyet' }} />
-      : staffLeaf === 'botroyeu:noidung' ? <BoTroHubScreen mo={{ tab: 'yeu', yeu: 'noidung' }} />
-      : staffLeaf === 'botroyeu:trangthai' ? <BoTroHubScreen mo={{ tab: 'yeu', yeu: 'trangthai' }} />
-      : staffLeaf === 'botroyeu:danhgia' ? <BoTroHubScreen mo={{ tab: 'yeu', yeu: 'danhgia' }} />
+      // 03/12: bổ trợ yếu + sau giờ nằm ở lá "Danh sách bổ trợ". Link cũ 'botroyeu:*' mở đúng tab tương ứng ở lá mới.
+      : staffLeaf === 'ds_bo_tro' ? <DanhSachBoTroScreen onMoHoSo={(hs, mon) => { guiMoHoSo(hs, mon); setStaffLeaf('ho_so_hoc_tap') }} />
+      : (staffLeaf === 'botroyeu' || staffLeaf === 'botroyeu:duyet') ? <DanhSachBoTroScreen mo={{ tab: 'tong' }} onMoHoSo={(hs, mon) => { guiMoHoSo(hs, mon); setStaffLeaf('ho_so_hoc_tap') }} />
+      : staffLeaf === 'botroyeu:noidung' ? <DanhSachBoTroScreen mo={{ tab: 'yeu', yeu: 'noidung' }} />
+      : staffLeaf === 'botroyeu:trangthai' ? <DanhSachBoTroScreen mo={{ tab: 'yeu', yeu: 'trangthai' }} />
+      : staffLeaf === 'botroyeu:danhgia' ? <DanhSachBoTroScreen mo={{ tab: 'yeu', yeu: 'danhgia' }} />
       : staffLeaf === 'ns' ? <NhanSuScreen />
       : staffLeaf === 'phancong' ? <PhanCongScreen />
       : staffLeaf === 'qlcl_team' ? <QlclTeamScreen />
-      : staffLeaf === 'phong_tk' ? <PhongTruongKhoiScreen onTaoCaNhe={() => { moBoTroTab('nhe').then(() => setStaffLeaf('botro')) }} onMoHoSo={(hs, mon) => { guiMoHoSo(hs, mon); setStaffLeaf('ho_so_hoc_tap') }} />
+      : staffLeaf === 'phong_tk' ? <PhongTruongKhoiScreen onTaoCaNhe={() => { moSauGio().then(() => setStaffLeaf('ds_bo_tro')) }} onMoHoSo={(hs, mon) => { guiMoHoSo(hs, mon); setStaffLeaf('ho_so_hoc_tap') }} />
       : staffLeaf === 'tkb' ? <TKBScreen />
       : staffLeaf === 'orgchart' ? <OrgChartScreen />
       : staffLeaf === 'lop' ? <LopScreen />

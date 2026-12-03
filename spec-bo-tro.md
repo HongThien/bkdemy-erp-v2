@@ -1,6 +1,6 @@
 # spec-bo-tro.md — BỔ TRỢ: logic (loại · mức · đề xuất – duyệt · vòng đời case · nội dung ca · theo dõi) (spec #18 của bộ 20 spec)
 
-> **⭐⭐ 03/12/2026 — Thùy chốt BỔ TRỢ THEO NGÀY (§0b): bỏ nhịp tuần của Yếu + Sau giờ, review từng em mỗi ngày ở Hồ sơ học tập, chốt hiệu lực ngay, mức L theo từng hoạt động. §0b là LUẬT ĐÍCH; code / DB chưa build nên §3–§5, §7.1–§7.2 bên dưới vẫn là mô tả hệ đang chạy.**
+> **⭐⭐ 03/12/2026 — Thùy chốt BỔ TRỢ THEO NGÀY (§0b): bỏ nhịp tuần của Yếu + Sau giờ, review từng em mỗi ngày ở Hồ sơ học tập, chốt hiệu lực ngay, mức L theo từng hoạt động. **§0b ĐÃ BUILD 03/12** (mig `202612031826_bo_tro_ngay_*`; kết quả + chỗ còn lệch ở §0b.8) — §3–§5, §7.1–§7.2 bên dưới là luật TUẦN cũ, giữ làm lịch sử; chỗ nào trái §0b thì §0b đúng.**
 > **Trạng thái: THÙY CHỐT 17/11/2026** (trả lời 12 câu — bảng §12.0). Riêng **§7.4 Đuổi CHƯA CHỐT** (Thùy: "cần review lại kỹ hơn"). Thay bản tổng 13/11 (nay ở `_luu-tru/spec-bo-tro-ban-13-11.md` — **§41–§43 xếp lịch của bản đó + `spec-xep-bo-tro-chung.md` CÒN HIỆU LỰC tới khi spec #8 viết xong**).
 > Việc code / DB phát sinh từ quyết định (gỡ trần, gỡ Bổ trợ Hình, L3/L4 vào ca khối, báo động theo tuần…) **chỉ làm khi Thùy ra lệnh** — danh sách §12.0 cột cuối + §12.2.
 > **Gộp từ:** `spec-bo-tro.md` §0–§10 · `spec-xep-bo-tro-chung.md` (chỉ phần mức ↔ đơn vị, ưu tiên trong loại) · `_luu-tru/PLAN-botro-yeu.md` · `_luu-tru/PLAN-botro-yeu-ca.md` ·
@@ -26,8 +26,8 @@
 
 ## 0b. ⭐⭐ BỔ TRỢ THEO NGÀY — Thùy chốt 03/12/2026 (thay nhịp tuần của Yếu + Sau giờ)
 
-> **Trạng thái: LUẬT ĐÍCH đã chốt** (bàn 03/12; mockup `mockups/bo-tro-theo-ngay.html` bản 6 Thùy duyệt "Chốt, ghi spec"). **CODE / DB CHƯA BUILD** — hệ đang chạy vẫn là luật tuần ở §3–§5, §7.1–§7.2.
-> **Đọc thế nào:** thiết kế mới · màn mới · hàm mới của bổ trợ Yếu / Sau giờ ⇒ theo mục này. Sửa lỗi trên luồng đang chạy trước khi build ⇒ theo code đang chạy (§3–§7), **không tự bật luật mới từng mảnh**. Build chỉ khi Thùy ra lệnh (việc ở §0b.8).
+> **Trạng thái: LUẬT ĐÍCH đã chốt** (bàn 03/12; mockup `mockups/bo-tro-theo-ngay.html` bản 6 Thùy duyệt "Chốt, ghi spec"). **CODE / DB ĐÃ BUILD 03/12** (Thùy "Build luôn" — §0b.8) — §3–§5, §7.1–§7.2 là luật tuần cũ; trái §0b thì §0b đúng.
+> **Đọc thế nào:** thiết kế mới · màn mới · hàm mới của bổ trợ Yếu / Sau giờ ⇒ theo mục này. Đã làm gì · còn lệch gì so với luật đích: §0b.8.
 > **Phạm vi:** Yếu ca khối (L2–L4) + Sau giờ (L1). **Bù · Đuổi · Ôn thi không đổi** (§7.3, §7.4, §7.6).
 
 ### 0b.1 Vòng mỗi ngày — trưởng khối xem TỪNG em
@@ -96,7 +96,7 @@
 - Chỉ thêm, không sửa, không xoá (CLAUDE §4 immutable append). Ai mở được Hồ sơ của em thì ghi được.
 - Ghi chú do **người khác** ghi là một hoạt động mới ⇒ em vào hàng cần xem của trưởng khối; ghi chú do chính người review ghi không tự tạo việc tồn cho họ.
 
-### 0b.7 Luật cũ HẾT HIỆU LỰC về đích (code còn chạy tới khi build)
+### 0b.7 Luật cũ HẾT HIỆU LỰC (đã gỡ ở DB + màn 03/12, trừ chỗ ghi ở §0b.8)
 | Luật cũ | Ở đâu | Thay bằng |
 |---|---|---|
 | Chiều thứ Hai soi Dashboard, chốt bổ trợ tuần | §4.5 · `spec-van-hanh-tuan.md` §1 | Review + chốt hằng ngày ở Hồ sơ (§0b.1–2) |
@@ -112,7 +112,7 @@
 
 **Giữ nguyên:** luật đo + phát hiện theo nhóm (§2, `spec-mastery.md`) · thang L1–L4 và người dạy (§3) · ưu tiên Cao / Thường / Thấp · nội dung ca luyện → test, chọn câu, giấy / app (§6) · chỉ TEST tính mastery · case không ghi "đạt / chưa đạt" · điểm danh sau giờ, ai nhập Đ / C / S (§7.2) · **Báo cáo tuần · KPI trưởng khối · Mục tiêu tuần vẫn theo TUẦN** (Thùy 03/12 "Vẫn báo cáo tuần") — số tuần cộng từ các hoạt động trong tuần.
 
-### 0b.8 Việc build (CHỜ LỆNH — chưa làm gì ở code / DB)
+### 0b.8 Việc build — ĐÃ LÀM 03/12 (danh sách việc lúc chốt + kết quả bên dưới)
 Trước khi thiết kế bảng / hàm: đọc `spec-kien-truc.md` §9 (phiếu 10 câu) + §12.
 1. **Hoạt động + trạng thái:** quyết dùng lại `bo_tro_de_xuat` + `bo_tro_yeu` hay bảng mới; mã gốc bất biến của hoạt động; mỗi (em × môn) một hoạt động mở (ràng buộc DB).
 2. **Kết luận review** (bảng mới, có `mon`, RLS) + hàm hàng review của MỘT trưởng khối (tốn theo một khối — K2) + số review theo khối (bảng tính sẵn nếu > 1–2 s).
@@ -124,7 +124,27 @@ Trước khi thiết kế bảng / hàm: đọc `spec-kien-truc.md` §9 (phiếu
 8. **Phần theo tuần đọc nguồn mới:** Mục tiêu tuần Phần 2 · `fn_bctk_so` (Vào / Ra · Độ phủ · Hết yếu sau ca) · `fn_bo_tro_dashboard_tuan` · `fn_botro_ket_qua_tuan` · KPI.
 9. **Chuyển tiếp ngày bật:** case / lượt duyệt đang mở ⇒ thành hoạt động đang mở, không mất em nào; đo trước–sau số em đang mở.
 
-### 0b.9 CTO tự suy — Thùy chưa nói ngược (xác nhận lại khi build)
+**Kết quả build 03/12** — mig `202612031826_bo_tro_ngay_1_bang` → `_2_ham` → `_3_chuyen_tiep` ĐÃ ÁP (21:28); màn chờ DEPLOY ERP + app TA. Số theo việc ở trên:
+1. **Hoạt động = dòng `bo_tro_de_xuat` đã duyệt** (mã gốc = `id`, không bảng mới). Thêm `dong_at` · `dong_kieu` (`xong` · `huy` · `luat_cu`) · `dong_boi` · `dong_ly_do`; `bo_tro_yeu.de_xuat_id` nối từng lần xếp ↔ hoạt động; unique index `bo_tro_de_xuat_mo_uq` = mỗi (em × môn) một hoạt động mở. **Trạng thái KHÔNG lưu** — view `bt_hoat_dong_v` suy từ case + buổi: chờ khởi tạo · chờ xếp · chờ xếp lại (đếm buổi huỷ của hoạt động) · đã xếp · chờ kết quả · xong · huỷ · hết hiệu lực (luật tuần).
+2. `bo_tro_ket_luan` (chỉ thêm) · `fn_bt_review_hang(mon, khoi)` — một khối, ~150 ms ở K9 · `fn_bt_dashboard(mon)` tính trực tiếp ~250 ms (chưa cần bảng tính sẵn; vượt 1 s thì chuyển).
+3. `ho_so_ghi_chu` + `fn_ho_so_ghi_chu_them` (chỉ thêm).
+4. `fn_ho_so_hoc_tap` thêm khoá `ngay` (Mới nhất · Kế hoạch · Lịch sử · ghi chú · kết luận); phần cũ giữ nguyên.
+5. Tắt đăng ký `btyeu_reset_tuan` · `sau_gio_reset_tuan` · `btyeu_het_han` (`bat = false`, không xoá dòng); `fn_btyeu_het_han_xu_ly` giữ chữ ký, không đóng case nào nữa. **Lệch chữ so với mục 5:** `bt_muc_het_tuan` GIỮ BẬT nhưng thân mới = lưới an toàn hạ mức về L0 khi em × môn không còn hoạt động / case mở (đúng ý "mức suy từ hoạt động mở"). `trg_btyeu_huy_buoi_dong_case` CHƯA TỪNG có ở DB — mig `202611231443` còn treo, **KHÔNG ĐƯỢC ÁP** (trái §0b.3: nó đóng case khi buổi huỷ). Hiện buổi ca khối huỷ ⇒ case vẫn mở ⇒ hoạt động "Chờ xếp lại · lần n". Sau giờ: em vắng ⇒ lần xếp đó đóng, hoạt động Ở LẠI hàng chờ.
+6. `fn_bt_chot` (chốt mới / sửa mức – nhóm, hiệu lực ngay, sửa được tới lúc em có mặt) · `fn_bt_ket_luan` (không cần · giữ nguyên) · `fn_bt_huy` (bắt buộc lý do; em đã có mặt thì không huỷ). Popup chốt không tick sẵn. Nút Bổ trợ ở Dashboard học tập mở Hồ sơ.
+7. Màn: `src/screens/ketqua/HoSoHocSinh.tsx` (cột review) + `HoSoMotMan.tsx` · `src/screens/botro/DanhSachBoTroScreen.tsx` (lá `ds_bo_tro`, 4 tab) · hub Bổ trợ còn Dashboard · Đuổi · Bù · Ôn thi · Lịch phòng · Lịch khối · `src/lib/boTroNgay.ts`.
+8. Phần theo tuần: KHÔNG phải sửa hàm — báo cáo tuần, `fn_dbht_bang`, `fn_bt_hien_tai_hs` đọc case + `hs_level` nên vẫn đúng. **Còn lệch §0b.9(3):** Mục tiêu tuần Phần 2 (`_mtt_tinh`) vẫn chỉ lấy lượt chốt TRONG tuần — hoạt động chốt tuần trước còn mở chưa vào mục tiêu tuần này.
+9. Chuyển tiếp lúc bật: 661 lượt đã duyệt ⇒ **158 hoạt động giữ mở** (107 L1: 38 chờ khởi tạo · 68 đã xếp · 1 chờ kết quả; 48 L2 + 3 L3 chờ xếp) · 326 đóng "xong" · 21 "huỷ" · 156 "hết hiệu lực (luật tuần)". Không em nào đang có ca / case mở bị mất.
+
+**Còn nợ / chờ Thùy xác nhận (03/12):**
+- `trg_btyeu_bao_dong_vao_case` GIỮ NGUYÊN (báo động vẫn tự thêm dạng vào case đang mở) — §0b.9(2) chưa làm.
+- Đề xuất luật cũ còn treo (29 chờ duyệt · 3 trả lại · các nháp) không tự thành hoạt động; Hồ sơ hiện "đề xuất luật cũ còn treo", bấm Chốt là dùng luôn lựa chọn đó. Màn nháp → gửi → duyệt cũ trong Phòng trưởng khối chưa gỡ.
+- Phó khối: tạm chỉ xem Hồ sơ + ghi chú (§0b.9(6)).
+- Cột học sinh ở Hồ sơ: chưa có chấm màu đỏ / vàng — thay bằng "từ dd/mm" + nhãn L + ✓. Popup chốt chưa hiện "🚨 báo động / đã bổ trợ n lần" cạnh từng nhóm như mockup.
+- Ca khối đã xếp, quá ngày mà không điểm danh: đứng ở "Đã xếp" (cờ quá ngày) tới khi có người mở màn Xếp bổ trợ (màn tự huỷ buổi ⇒ về "Chờ xếp lại").
+- Dữ liệu lệch cũ để nguyên: 2 case `dang_xu` mở từ 02/10 không có lượt chốt · 1 case sau giờ mở trỏ hoạt động đã hết hiệu lực.
+- Quyền ghi (chốt · kết luận · huỷ · ghi chú) đã chạy thử trong giao dịch ROLLBACK bằng tài khoản trưởng khối Toán 9; trên app mới kiểm phần ĐỌC bằng phiên thật.
+
+### 0b.9 CTO tự suy — Thùy chưa nói ngược (đã build theo các điểm này trừ (2), (3) — xem §0b.8)
 1. Sửa mức / nhóm của hoạt động đang mở được tới lúc em có mặt; đổi L1 ↔ L2+ khi đã có buổi ⇒ huỷ buổi theo đường cũ, hoạt động giữ.
 2. Báo động của GV / TA khi em đang có hoạt động mở: **không tự thêm dạng vào hoạt động** (trái `trg_btyeu_bao_dong_vao_case` hiện nay) — nó là hoạt động mới, trưởng khối xem rồi tự sửa kế hoạch (cho khớp "người chốt chủ động chọn").
 3. **Mục tiêu tuần Phần 2** = nhóm của hoạt động đang mở lúc công bố + ca bổ trợ đã học trong tuần.

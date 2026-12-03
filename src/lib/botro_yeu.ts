@@ -546,7 +546,7 @@ export async function doiLevelCase(caseId: string, level: number, lyDo?: string 
   if (error) throw error
   return data as any
 }
-// Thùy 02/12: em ở "Cần xếp" mà KHÔNG XẾP ĐƯỢC (HS bận, PH không đồng ý…) ⇒ huỷ lượt tuần này: case đóng 'bo', ghi chú
+// Thùy 02/12: em ở "Cần xếp" mà KHÔNG XẾP ĐƯỢC (HS bận, PH không đồng ý…) ⇒ huỷ hoạt động bổ trợ (03/12: không còn "lượt tuần"): case đóng 'bo', ghi chú
 // "Không xếp được — <lý do>", không đụng mức (không phải "hết yếu"). Em đã có buổi chờ học ⇒ DB từ chối (gỡ ở Lịch phòng). Mig 202612021434.
 export async function huyKhongXep(caseId: string, lyDo: string): Promise<{ case_id: string; ghi_chu_dong: string }> {
   const { data, error } = await supabase.rpc('fn_btyeu_huy_khong_xep', { p_case: caseId, p_ly_do: lyDo })

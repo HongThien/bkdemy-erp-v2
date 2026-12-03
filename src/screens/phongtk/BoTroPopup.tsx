@@ -1,8 +1,11 @@
 // Popup KẾ HOẠCH BỔ TRỢ (Thùy 10/11): bấm "Bổ trợ" ở Dashboard học tập (hoặc sửa 1 dòng ở Danh sách bổ trợ).
 // Hệ thống hiện 5 NHÓM có % thấp nhất (thấp → cao, mastery theo lần — fn_btk_goi_y), trưởng khối tick; nhóm YẾU tick sẵn.
 // Lưu ⇒ em vào Danh sách bổ trợ (nháp). Số liệu + luật ở DB; popup chỉ chọn và gửi.
+// 03/12 — cheDo="chot" (bổ trợ theo NGÀY, spec-bo-tro §0b.3): mở từ Hồ sơ học tập, KHÔNG tick sẵn nhóm nào (hệ đề xuất, người chốt tự chọn),
+// bấm là hiệu lực ngay (fn_bt_chot — không Nháp → Gửi → Duyệt). `dau` = hoạt động đang mở cần sửa mức / nhóm.
 import { useEffect, useState } from 'react'
 import { goiYBoTro, tatCaNhomBoTro, luuBoTro, dangTrongNhom, TEN_MUC, TEN_UU_TIEN, NHAN_TT, type GoiY, type NhomChon, type NhomGoiY, type DangTrongNhom } from '../../lib/boTroTk'
+import { chotBoTro, type KqChot } from '../../lib/boTroNgay'
 
 const NHAN_DANG: Record<DangTrongNhom['muc'], { t: string; c: string }> = {
   yeu: { t: 'Yếu', c: 'bg-rose-100 text-rose-700' }, can_luyen: { t: 'Cần luyện', c: 'bg-amber-100 text-amber-800' },
@@ -10,15 +13,18 @@ const NHAN_DANG: Record<DangTrongNhom['muc'], { t: string; c: string }> = {
 }
 const mauP = (p: number | null) => p == null ? 'text-slate-400' : p >= 80 ? 'text-emerald-700' : p >= 50 ? 'text-amber-700' : 'text-rose-600'
 
-export default function BoTroPopup({ hs, mon, onDong, onXong }: {
+type DauChot = { nhom: NhomChon[]; muc: number; uu_tien: number; ghi_chu: string }
+export default function BoTroPopup({ hs, mon, onDong, onXong, cheDo = 'nhap', dau = null, onChot }: {
   hs: { id: string; ten: string; lop?: string | null }; mon: string
-  onDong: () => void; onXong: (kq: { id: string; tt: 'nhap'; muc: number }) => void
+  onDong: () => void; onXong?: (kq: { id: string; tt: 'nhap'; muc: number }) => void
+  cheDo?: 'nhap' | 'chot'; dau?: DauChot | null; onChot?: (kq: KqChot) => void
 }) {
+  const chot = cheDo === 'chot'
   const [gy, setGy] = useState<GoiY | null>(null)
   const [loi, setLoi] = useState<string | null>(null)
   const [chon, setChon] = useState<Set<string>>(new Set())
   const [them, setThem] = useState<NhomChon[]>([])   // nhóm đã chọn trước đây nhưng không còn trong top 5
-  const [muc, setMuc] = useState(3)   // mặc định 4 đơn vị (= L2 cũ "buổi riêng TA")
+  const [muc, setMuc] = useState(chot ? 2 : 3)   // nháp: mặc định như cũ · chốt: L2 ca khối (mockup 03/12)
   const [uuTien, setUuTien] = useState(2)
   const [ghiChu, setGhiChu] = useState('')
   const [dangLuu, setDangLuu] = useState(false)
@@ -42,21 +48,23 @@ export default function BoTroPopup({ hs, mon, onDong, onXong }: {
   useEffect(() => {
     goiYBoTro(hs.id, mon).then((g) => {
       setGy(g)
-      const dx = g.de_xuat
+      // chế độ chốt: lấy lại lựa chọn CỦA NGƯỜI (hoạt động đang sửa, hoặc đề xuất luật cũ còn treo); không có thì để trống — không tick sẵn theo máy
+      const dx: DauChot | null = chot ? (dau ?? g.de_xuat) : g.de_xuat
       if (dx) {
         setChon(new Set(dx.nhom.map((n) => n.ma))); setMuc(dx.muc); setUuTien(dx.uu_tien); setGhiChu(dx.ghi_chu)
         setThem(dx.nhom.filter((n) => !g.nhom.some((x) => x.ma === n.ma)))
-      } else setChon(new Set(g.nhom.filter((n) => n.tick).map((n) => n.ma)))
+      } else if (!chot) setChon(new Set(g.nhom.filter((n) => n.tick).map((n) => n.ma)))
     }).catch((e) => setLoi(e?.message ?? String(e)))
   }, [hs.id, mon])
 
-  const khoa = gy?.de_xuat && gy.de_xuat.trang_thai === 'cho_duyet'
+  const khoa = !chot && gy?.de_xuat && gy.de_xuat.trang_thai === 'cho_duyet'
   const bat = (ma: string) => setChon((s) => { const n = new Set(s); if (n.has(ma)) n.delete(ma); else n.add(ma); return n })
   async function luu() {
     setDangLuu(true); setLoi(null)
     try {
+      if (chot) { onChot?.(await chotBoTro({ hs: hs.id, mon, nhom: [...chon], muc, uuTien, ghiChu })); return }
       const id = await luuBoTro({ id: gy?.de_xuat?.id ?? null, hs: hs.id, mon, nhom: [...chon], muc, uuTien, ghiChu })
-      onXong({ id, tt: 'nhap', muc })
+      onXong?.({ id, tt: 'nhap', muc })
     } catch (e: any) { setLoi(e?.message ?? String(e)) } finally { setDangLuu(false) }
   }
 
@@ -65,17 +73,18 @@ export default function BoTroPopup({ hs, mon, onDong, onXong }: {
     <div className="fixed inset-0 z-[300] flex items-center justify-center bg-slate-900/45 p-4" onClick={onDong}>
       <div className="flex max-h-[90vh] w-[min(620px,96vw)] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <div className="bg-indigo-600 px-5 py-3 text-white">
-          <div className="text-[16px] font-bold">Kế hoạch bổ trợ · {hs.ten}</div>
+          <div className="text-[16px] font-bold">{chot ? (dau ? 'Sửa mức / nhóm' : 'Chốt bổ trợ') : 'Kế hoạch bổ trợ'} · {hs.ten}</div>
           <div className="text-[12.5px] text-indigo-100">{[hs.lop, mon, gy ? `${gy.so_nhom_yeu} nhóm yếu${gy.dang_yeu != null ? ` · ${gy.dang_yeu} dạng yếu${gy.dang_yeu_trong_nhom_yeu != null ? ` (${gy.dang_yeu_trong_nhom_yeu} trong nhóm yếu)` : ''}` : ''}` : null].filter(Boolean).join(' · ')}</div>
         </div>
         <div className="min-h-0 flex-1 overflow-auto px-5 py-4">
           {loi && <p className="mb-3 rounded-lg bg-rose-50 px-3 py-2 text-[13px] text-rose-700">{loi}</p>}
           {!gy ? (!loi && <p className="text-[13px] text-slate-400">Đang đọc các nhóm của em…</p>) : (
             <>
-              {gy.dang_bo_tro && !gy.de_xuat && <p className="mb-3 rounded-lg bg-indigo-50 px-3 py-2 text-[13px] text-indigo-700">Em đang có case bổ trợ mở — chờ xong case rồi đề xuất tiếp.</p>}
-              {gy.de_xuat?.trang_thai === 'tra_lai' && <p className="mb-3 rounded-lg bg-rose-50 px-3 py-2 text-[13px] text-rose-700"><b>Bị trả lại:</b> {gy.de_xuat.ly_do_tra}</p>}
+              {!chot && gy.dang_bo_tro && !gy.de_xuat && <p className="mb-3 rounded-lg bg-indigo-50 px-3 py-2 text-[13px] text-indigo-700">Em đang có case bổ trợ mở — chờ xong case rồi đề xuất tiếp.</p>}
+              {chot && !dau && gy.de_xuat && <p className="mb-3 rounded-lg bg-amber-50 px-3 py-2 text-[13px] text-amber-800">Em có đề xuất theo luật cũ đang ở trạng thái “{NHAN_TT[gy.de_xuat.trang_thai].t}” — đã điền sẵn bên dưới; chốt ở đây là dùng luôn, hiệu lực ngay.</p>}
+              {!chot && gy.de_xuat?.trang_thai === 'tra_lai' && <p className="mb-3 rounded-lg bg-rose-50 px-3 py-2 text-[13px] text-rose-700"><b>Bị trả lại:</b> {gy.de_xuat.ly_do_tra}</p>}
               {khoa && <p className="mb-3 rounded-lg bg-amber-50 px-3 py-2 text-[13px] text-amber-800">Đã gửi trưởng bộ môn — {NHAN_TT.cho_duyet.t.toLowerCase()}, không sửa được nữa.</p>}
-              <div className="mb-1 text-[12px] font-semibold uppercase tracking-wider text-slate-500">{moRong && tatCa ? `Tất cả ${tatCa.length} nhóm em đã đo (thấp → cao)` : '5 nhóm thấp nhất'} — tick nhóm cần bổ trợ</div>
+              <div className="mb-1 text-[12px] font-semibold uppercase tracking-wider text-slate-500">{moRong && tatCa ? `Tất cả ${tatCa.length} nhóm em đã đo (thấp → cao)` : '5 nhóm thấp nhất'} — {chot ? 'hệ thống đề xuất, không tick sẵn: người chốt tự chọn' : 'tick nhóm cần bổ trợ'}</div>
               {gy.nhom.length === 0 && them.length === 0 ? <p className="text-[13px] text-slate-400">Em chưa có lần đo nào theo nhóm bài của bản đồ mới.</p> : (
                 <div className="space-y-1.5">
                   {[...(moRong && tatCa ? tatCa : [...gy.nhom, ...(tatCa ?? []).filter((x) => chon.has(x.ma) && !gy.nhom.some((g) => g.ma === x.ma))]).map((n) => ({ ...n, cu: false })),
@@ -131,9 +140,10 @@ export default function BoTroPopup({ hs, mon, onDong, onXong }: {
           )}
         </div>
         <div className="flex items-center justify-end gap-2 border-t border-slate-100 px-5 py-3">
+          {chot && <span className="mr-auto text-[12.5px] text-slate-500">{chon.size === 0 ? 'Chưa chọn nhóm nào' : `Đã chọn ${chon.size} nhóm`}</span>}
           <button onClick={onDong} className="rounded-lg bg-slate-100 px-4 py-1.5 text-[13px] font-semibold text-slate-700 hover:bg-slate-200">Đóng</button>
-          {!khoa && <button onClick={luu} disabled={!gy || chon.size === 0 || dangLuu || (gy.dang_bo_tro && !gy.de_xuat)}
-            className="rounded-lg bg-indigo-600 px-4 py-1.5 text-[13px] font-bold text-white shadow-sm disabled:opacity-40">{dangLuu ? 'Đang lưu…' : gy?.de_xuat ? 'Lưu thay đổi' : 'Thêm vào Danh sách bổ trợ'}</button>}
+          {!khoa && <button onClick={luu} disabled={!gy || chon.size === 0 || dangLuu || (!chot && gy.dang_bo_tro && !gy.de_xuat)}
+            className="rounded-lg bg-indigo-600 px-4 py-1.5 text-[13px] font-bold text-white shadow-sm disabled:opacity-40">{dangLuu ? 'Đang lưu…' : chot ? (dau ? 'Lưu — hiệu lực ngay' : 'Chốt — hiệu lực ngay') : gy?.de_xuat ? 'Lưu thay đổi' : 'Thêm vào Danh sách bổ trợ'}</button>}
         </div>
       </div>
     </div>
