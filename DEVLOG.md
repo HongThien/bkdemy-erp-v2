@@ -82795,3 +82795,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 
 ## 03/12 — K7: phân dạng 969 câu chưa dạng (B3), chưa nạp DB
 - 8 trạm Sonnet, 16 lô (kèm 90 câu mẫu giấu nhãn): cao 758 · vừa 123 · trống 88; mẫu mức cao đúng 66/75. Chỉ chạy thử ghi (ROLLBACK). Chi tiết + việc cần chốt: `kho-rules/dai/lo/toanmath/TIEP-TUC-K7-TI-LE-THUC.md`.
+
+## 03/12 — Kho mô hình Hình K7: viết lại 15 lời giải lỗi
+- Thùy: "Viết lại 15 ý". scripts/kho/hl-viet-lai-15-y-tam-giac-cu.mjs --ghi, kiểm toạ độ 500 bộ/bài; bản cũ lưu scripts/kho/hl-viet-lai-15-y-ban-cu.json; da_duyet giữ false.
+- Chưa sửa: bản gốc ở hinh_cach_giai (MH.061–063, bản đồ cũ). Chưa rà: lời giải 59 bài cây mô hình K7 + 69 ý kho có sẵn lời giải.
+- Bài học: chép lời giải AI chưa duyệt phải ĐỌC lời giải, khớp đề thôi không đủ.

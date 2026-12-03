@@ -1,0 +1,92 @@
+[
+ {
+  "bai": "HLB01275",
+  "y": 3,
+  "id": "e2100411-80ac-4b77-b263-225455aac792",
+  "loi_giai_cu": "Ta có $BA = BE$ (giả thiết) $\\Rightarrow B$ thuộc đường trung trực của $AE$ (1).\n$\\triangle ABK = \\triangle EBK$ (chứng minh trên).\n$\\Rightarrow KA = KE$ (hai cạnh tương ứng).\n$\\Rightarrow K$ thuộc đường trung trực của $AE$ (2).\nTừ (1) và (2) $\\Rightarrow BK$ là đường trung trực của $AE$."
+ },
+ {
+  "bai": "HLB01276",
+  "y": 3,
+  "id": "4f65a6ab-4d7e-4dc4-be41-3ca50f57c588",
+  "loi_giai_cu": "Ta có $BA = BE$ (giả thiết) $\\Rightarrow B$ thuộc đường trung trực của $AE$ (1).\n$DA=DE$ (chứng minh trên) $\\Rightarrow D$ thuộc đường trung trực của $AE$ (2).\nTừ (1) và (2) $\\Rightarrow BD$ là đường trung trực của $AE$.\nVậy $BD \\perp AE$."
+ },
+ {
+  "bai": "HLB01281",
+  "y": 2,
+  "id": "65080214-8fa1-465e-a576-e1145f7f74e5",
+  "loi_giai_cu": "Từ ý a có $\\triangle ABI = \\triangle AKI$ nên $IB = IK$ (2 cạnh tương ứng).\n$\\Rightarrow I$ thuộc đường trung trực của $BK$ (1).\nMà $AB = AK$ (giả thiết) $\\Rightarrow A$ thuộc đường trung trực của $BK$ (2).\nTừ (1) và (2) $\\Rightarrow AI$ là đường trung trực của $BK$.\nMặt khác, $O$ là giao điểm của $AI$ và $BK$ nên $O$ là trung điểm của $BK$. \nVậy $AI \\perp BK$ tại $O$."
+ },
+ {
+  "bai": "HLB01279",
+  "y": 3,
+  "id": "01861209-4e61-491e-9c54-ce1cff3aebd4",
+  "loi_giai_cu": "Theo câu trên, $DQ = DC$ nên $\\triangle DQC$ cân tại $D$. Do đó đường trung tuyến $DM$ ($M$ là trung điểm $QC$) đồng thời là tia phân giác của $\\widehat{QDC}$, tức $\\widehat{QDM} = \\widehat{CDM}$.\n\nTa chứng minh $BD$ cũng là tia phân giác của $\\widehat{QDC}$: theo câu a), $\\triangle ABD = \\triangle EBD$ nên $\\widehat{ADB} = \\widehat{EDB}$; theo câu b), $\\widehat{ADQ} = \\widehat{EDC}$ (đối đỉnh). Cộng hai đẳng thức góc này (tia $DA$ nằm giữa hai tia $DB, DQ$ và tia $DE$ nằm giữa hai tia $DB, DC$):\n\n$\\widehat{BDQ} = \\widehat{ADB} + \\widehat{ADQ} = \\widehat{EDB} + \\widehat{EDC} = \\widehat{BDC}$.\n\nVậy $BD$ là tia phân giác của $\\widehat{QDC}$.\n\nDo tia $DB$ và tia $DM$ cùng là tia phân giác của $\\widehat{QDC}$, xuất phát từ $D$ và nằm cùng phía, nên hai tia này trùng nhau. Vậy ba điểm $B$, $D$, $M$ thẳng hàng."
+ },
+ {
+  "bai": "HLB01280",
+  "y": 3,
+  "id": "ecd05b49-1b06-4e8e-83d9-9029a6f2fa62",
+  "loi_giai_cu": "Theo câu trên, $\\triangle MEF = \\triangle MEB$, suy ra $MF = MB$.\n\nDo đó $\\triangle MFB$ cân tại $M$. Vì $H$ là trung điểm $FB$ nên $MH$ là đường trung tuyến ứng với cạnh đáy $FB$ của tam giác cân này, suy ra $MH$ cũng là tia phân giác của $\\widehat{FMB}$ (tính chất tam giác cân).\n\nVì $F$ thuộc tia $MA$ nên $\\widehat{FMB} = \\widehat{AMB}$, do đó tia phân giác của $\\widehat{FMB}$ chính là tia phân giác của $\\widehat{AMB}$, tức là tia $ME$ (gt).\n\nVậy tia $MH$ trùng tia $ME$, suy ra $M, E, H$ thẳng hàng (đpcm)."
+ },
+ {
+  "bai": "HLB01282",
+  "y": 4,
+  "id": "9f5b2324-3568-4c37-a8b2-58d8b2e12cca",
+  "loi_giai_cu": "Theo tính chất đã chứng minh ở bài trước trong chuỗi, $AD \\parallel Cx$; vì $K$ nằm trên tia $Cx$ nên $AD \\parallel CK$.\n\nTheo cách dựng, $Ay \\parallel BC$; vì $K$ nằm trên tia $Ay$ nên $AK \\parallel BC$, tức $AK \\parallel DC$ (do $D$ thuộc đường thẳng $BC$).\n\nTứ giác $ADCK$ có $AD \\parallel CK$ và $AK \\parallel DC$ (hai cặp cạnh đối song song) nên $ADCK$ là hình bình hành, nhận $AC$ và $DK$ làm hai đường chéo.\n\nTrong hình bình hành, hai đường chéo cắt nhau tại trung điểm của mỗi đường. Mà $I$ là trung điểm của $AC$ (giả thiết), suy ra $I$ cũng là trung điểm của $DK$ (đpcm)."
+ },
+ {
+  "bai": "HLB01283",
+  "y": 2,
+  "id": "600273d1-99a7-4ba8-92b9-ebd514c1a52a",
+  "loi_giai_cu": "Theo câu trên, $D$ là trung điểm của $AC$, $E$ là trung điểm của $AB$.\n\nXét tứ giác $ABCM$: $D$ là trung điểm của $AC$ (giả thiết) và $D$ cũng là trung điểm của $BM$ (giả thiết), tức là hai đường chéo $AC$ và $BM$ của tứ giác $ABCM$ cắt nhau tại trung điểm $D$ của mỗi đường. Suy ra $ABCM$ là hình bình hành.\n\nDo đó $AM = BC$ và $AM \\parallel BC$ (cặp cạnh đối của hình bình hành $ABCM$).\n\nXét tứ giác $ACBN$: $E$ là trung điểm của $AB$ (giả thiết) và $E$ cũng là trung điểm của $CN$ (giả thiết), tức là hai đường chéo $AB$ và $CN$ của tứ giác $ACBN$ cắt nhau tại trung điểm $E$ của mỗi đường. Suy ra $ACBN$ là hình bình hành.\n\nDo đó $AN = CB$ và $AN \\parallel CB$ (cặp cạnh đối của hình bình hành $ACBN$).\n\nTa có $AM \\parallel BC$ và $AN \\parallel BC$, mà qua điểm $A$ chỉ có duy nhất một đường thẳng song song với $BC$, nên ba điểm $M, A, N$ thẳng hàng.\n\nLại có $AM = BC$ và $AN = BC$ nên $AM = AN$.\n\nTrong hình bình hành $ABCM$, đường chéo $AC$ chia hình thành hai tam giác $ABC$ và $ACM$ nằm khác phía nhau, nên $M$ và $B$ khác phía đối với đường thẳng $AC$. Tương tự, trong hình bình hành $ACBN$, đường chéo $AB$ chia hình thành hai tam giác $ACB$ và $ABN$ nằm khác phía nhau, nên $N$ và $C$ khác phía đối với đường thẳng $AB$. Kết hợp với vị trí của $B, C$ ở hai bên đường thẳng $MN$ (đường thẳng qua $A$ song song $BC$), suy ra $M$ và $N$ nằm về hai phía của điểm $A$ trên đường thẳng đó.\n\nVậy $A$ nằm giữa $M$ và $N$, kết hợp $AM = AN$, suy ra $A$ là trung điểm của $MN$ (đpcm)."
+ },
+ {
+  "bai": "HLB01291",
+  "y": 2,
+  "id": "718d426d-6daa-497a-945f-db0a7496b2c8",
+  "loi_giai_cu": "Theo câu trên, $AC \\parallel NB$ và $AC = NB$.\n\nVì $E$ thuộc tia đối của tia $BN$ và $BE = BN$ nên $N, B, E$ thẳng hàng, tức $BE$ nằm trên đường thẳng $NB$.\n\n$\\Rightarrow BE \\parallel AC$, và $BE = BN = AC$.\n\nXét tứ giác $ABEC$ (theo thứ tự các đỉnh $A, B, E, C$): có một cặp cạnh đối là $BE$ và $AC$ song song và bằng nhau.\n\n$\\Rightarrow ABEC$ là hình bình hành.\n\n$\\Rightarrow$ cặp cạnh đối còn lại cũng bằng nhau: $AB = EC$ (đpcm)."
+ },
+ {
+  "bai": "HLB01291",
+  "y": 3,
+  "id": "e1c14715-7c2a-4728-ac73-393a1b9a55ec",
+  "loi_giai_cu": "Theo tính chất đã chứng minh ở trên, tứ giác $ABEC$ là hình bình hành.\n\nTrong hình bình hành $ABEC$, hai đường chéo $AE$ và $BC$ cắt nhau tại trung điểm của mỗi đường (tính chất đường chéo hình bình hành).\n\n$\\Rightarrow$ trung điểm của $BC$ cũng chính là trung điểm của $AE$.\n\nMà $F$ là trung điểm của $BC$ (giả thiết) $\\Rightarrow$ $F$ là trung điểm của $AE$, tức $F$ nằm trên đoạn thẳng $AE$.\n\nVậy $A, E, F$ thẳng hàng (đpcm)."
+ },
+ {
+  "bai": "HLB01292",
+  "y": 2,
+  "id": "25ad7d80-19a6-48b8-965c-2e7d3ee2ea0a",
+  "loi_giai_cu": "Theo câu trên, $\\triangle AMB = \\triangle EMC$ nên $AB = EC$ và $\\widehat{MAB} = \\widehat{MEC}$ (hai góc tương ứng).\n\n$\\widehat{MAB} = \\widehat{MEC}$ là hai góc so le trong tạo bởi $AB$, $EC$ và cát tuyến $AE$, suy ra $AB \\parallel EC$.\n\nXét tứ giác $ABEC$ có $AB \\parallel EC$ và $AB = EC$ nên $ABEC$ là hình bình hành.\n\nHình bình hành $ABEC$ có $\\widehat{BAC} = 90^\\circ$ (do tam giác $ABC$ vuông tại $A$) nên $ABEC$ là hình chữ nhật, suy ra $\\widehat{ACE} = 90^\\circ$, tức là $AC \\perp CE$."
+ },
+ {
+  "bai": "HLB01292",
+  "y": 3,
+  "id": "bf71a8cf-e91b-4cd4-b259-be705cd1d09f",
+  "loi_giai_cu": "Theo câu trên, $ABEC$ là hình chữ nhật nên hai đường chéo bằng nhau: $AE = BC$.\n\nMặt khác $M$ là trung điểm của $AE$ (vì $AM = ME$) nên $AE = 2AM$.\n\nVậy $BC = AE = 2AM$."
+ },
+ {
+  "bai": "HLB01285",
+  "y": 5,
+  "id": "fbb4956a-1b91-4837-8a86-fd992065d25b",
+  "loi_giai_cu": "Xét $\\triangle BDC$ có $A \\in BD$, $M \\in BC$ và $AM \\parallel DC$ (giả thiết).\n\nTheo hệ quả định lý Ta-lét: $\\dfrac{BA}{BD} = \\dfrac{BM}{BC}$.\n\nMà $M$ là trung điểm $BC$ (giả thiết) nên $\\dfrac{BM}{BC} = \\dfrac{1}{2}$, suy ra $\\dfrac{BA}{BD} = \\dfrac{1}{2}$, tức $BA = AD$.\n\nVì $D$ thuộc tia $BA$, ở ngoài đoạn $BA$ về phía $A$, nên $A$ nằm giữa $B$ và $D$. Kết hợp $BA = AD$, suy ra $A$ là trung điểm của $BD$."
+ },
+ {
+  "bai": "HLB01293",
+  "y": 2,
+  "id": "5dc2cbdb-abac-4b0a-bd37-7c360851cc1a",
+  "loi_giai_cu": "Vì $M$ là trung điểm của $BC$ nên $MB = MC$.\n\nVì $D$ thuộc tia đối của tia $MA$ và $AM = MD$ nên $M$ cũng là trung điểm của $AD$, suy ra $\\widehat{AMB} = \\widehat{DMC}$ (hai góc đối đỉnh).\n\nXét $\\triangle ABM$ và $\\triangle DCM$ có:\n$MA = MD$ (giả thiết),\n$\\widehat{AMB} = \\widehat{DMC}$ (chứng minh trên),\n$MB = MC$ (chứng minh trên).\n\nSuy ra $\\triangle ABM = \\triangle DCM$ (c.g.c), do đó $S_{ABM} = S_{DCM}$.\n\nVì $M$ là trung điểm $BC$ nên $AM$ là đường trung tuyến của $\\triangle ABC$ ứng với cạnh $BC$, suy ra $S_{ABM} = S_{ACM} = \\dfrac{1}{2} S_{ABC}$.\n\nVì $M$ nằm giữa $A$ và $D$ (do $D$ thuộc tia đối của tia $MA$) nên $M$ nằm trên cạnh $AD$ của $\\triangle ACD$, suy ra $CM$ chia $\\triangle ACD$ thành hai phần: $S_{ACD} = S_{ACM} + S_{DCM}$.\n\nTừ đó $S_{ACD} = \\dfrac{1}{2} S_{ABC} + S_{ABM} = \\dfrac{1}{2} S_{ABC} + \\dfrac{1}{2} S_{ABC} = S_{ABC}$.\n\nVậy $S_{ABC} = S_{CDA}$ (đpcm)."
+ },
+ {
+  "bai": "HLB01293",
+  "y": 3,
+  "id": "0e63fd8e-5ea9-4bd4-942c-19e86311d388",
+  "loi_giai_cu": "Vì $D$ thuộc tia đối của tia $MA$ và $AM = MD$ nên $A, M, D$ thẳng hàng và $M$ là trung điểm của $AD$.\n\nXét $\\triangle AMC$ và $\\triangle DMB$ có:\n$MA = MD$ (giả thiết),\n$\\widehat{AMC} = \\widehat{DMB}$ (hai góc đối đỉnh, vì $A, M, D$ thẳng hàng và $B, M, C$ thẳng hàng),\n$MC = MB$ ($M$ là trung điểm $BC$).\n\nSuy ra $\\triangle AMC = \\triangle DMB$ (c.g.c).\n\nDo đó $AC = DB$ (hai cạnh tương ứng).\n\nMặt khác $\\widehat{MAC} = \\widehat{MDB}$ (hai góc tương ứng), đây là cặp góc so le trong tạo bởi cát tuyến $AD$ với hai đường thẳng $AC$ và $DB$ (vì $B$, $C$ nằm khác phía đối với đường thẳng $AD$), suy ra $AC \\parallel DB$.\n\nVậy $AC = BD$ và $AC \\parallel BD$."
+ },
+ {
+  "bai": "HLB01293",
+  "y": 4,
+  "id": "e08364f3-3b04-445c-987e-0054fe422363",
+  "loi_giai_cu": "Theo câu trước (đã chứng minh): $AC \\parallel BD$.\n\nXét $\\triangle NBK$ và $\\triangle NAC$ có:\n$NB = NA$ ($N$ là trung điểm $AB$),\n$\\widehat{BNK} = \\widehat{ANC}$ (hai góc đối đỉnh, vì $A, N, B$ thẳng hàng và $K, N, C$ thẳng hàng),\n$NK = NC$ (giả thiết).\n\nSuy ra $\\triangle NBK = \\triangle NAC$ (c.g.c).\n\nDo đó $\\widehat{NBK} = \\widehat{NAC}$ (hai góc tương ứng), đây là cặp góc so le trong tạo bởi cát tuyến $AB$ với hai đường thẳng $BK$ và $AC$ (vì $K$, $C$ nằm khác phía đối với đường thẳng $AB$), suy ra $BK \\parallel AC$.\n\nQua điểm $B$ chỉ có duy nhất một đường thẳng song song với $AC$ (tiên đề Ơ-clit), mà cả $BD$ và $BK$ đều song song với $AC$, nên $BD$ và $BK$ cùng nằm trên một đường thẳng.\n\nVậy $D, B, K$ thẳng hàng."
+ }
+]
