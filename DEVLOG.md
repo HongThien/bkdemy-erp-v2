@@ -82783,3 +82783,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Hỏi: ô là kết quả lần làm gần nhất? Đối chiếu 40 em, cấp nhóm: 799/799 ô lưu sẵn khớp tính lại (TB ≤5 lần / 30 ngày, Hình ≤3). Không phải lần cuối.
 - Gốc gây hiểu nhầm: 38–53% ô (tuỳ cấp, Toán) chỉ có 1 lần mà ô không ghi số lần (spec-mastery §1 yêu cầu). Sửa: ô hiện "100% ·1"; chú thích bỏ câu cũ "trừ cấp 1" (đã bỏ 17/11).
 - Chưa xem được trên màn thật (cần đăng nhập). check:kien-truc còn K1 323/322 (hàm DB, có từ trước, không do lượt này).
+
+## 03/12 — Kho mô hình Hình K7: bù lời giải bài chuyển từ bản đồ cũ
+- Hỏi: kho không hiện đáp án. 141 ý trong 11 mô hình, 72 ý trống lời giải — đều là bài chuyển 09/11 (script chép đề + hình, không chép hinh_cach_giai).
+- Làm (Thùy: "Chép 66 lời giải"): scripts/kho/hl-chep-loi-giai-tam-giac-cu.mjs --ghi → 66 ý (khớp đề 66/66), da_duyet giữ false. Nay 135/141 ý có lời giải.
+- Còn 6 ý trống: HLB01277 ý 1–4 · HLB01278 ý 3 · HLB01293 ý 5 (chưa giải).
