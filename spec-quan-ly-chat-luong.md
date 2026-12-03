@@ -92,6 +92,8 @@
 
 ## 3. Ai quyết — ai duyệt — ai xem lại
 
+> ⚠ **Thùy 03/12 — bổ trợ theo NGÀY (`spec-bo-tro.md` §0b; đích, code chưa build):** dòng "Đề xuất bổ trợ" ở bảng dưới đổi thành — **trưởng khối CHỐT ở Hồ sơ học tập, hiệu lực ngay; trưởng bộ môn KHÔNG duyệt trước, chỉ hậu kiểm**; không còn "chiều thứ Hai chốt bổ trợ tuần". Thêm việc mới của trưởng khối: **mỗi ngày xem và kết luận từng em có hoạt động mới** (invariant R-RV — em chưa kết luận là việc tồn; trưởng bộ môn nhìn số "đã xem x / y, tồn" theo khối). Phó khối: luật "chỉ soạn nháp đề xuất" không còn chỗ đứng — câu mở ở `spec-bo-tro.md` §0b.9 mục 6.
+
 > Quy ước cột: **Làm / quyết** = có hiệu lực ngay · **Duyệt trước** = phải gật thì mới chạy · **Xem lại** = hậu kiểm, sau khi đã chạy.
 
 | Việc | Làm / quyết | Duyệt trước | Xem lại | Hạn | Chốt ngày |
@@ -152,6 +154,8 @@ Hướng về sau (Thùy 29/10): Trang chỉ xem **mẫu** ngẫu nhiên (lý th
 - **Số (17/11):** công TA đang chờ duyệt 33 ca + 51 việc, trong đó **28 ca + 30 việc đã quá 48 giờ** (cũ nhất 01/11) · đề xuất gậy đang chờ 314, **274 có hạn quá 7 ngày, 147 quá 30 ngày** (220 có hạn trước 01/11 — diện ân xá Thùy đã gật 17/11, chưa chạy) · Báo cáo tuần: kỳ 26/10 nộp 5 · kỳ 02/11 nộp 3 · kỳ 09/11 nộp 5, trên 10 trưởng khối; 12 / 13 bản nộp bị ghi "trễ"; **chưa có Báo cáo Chuyên môn tuần nào được chốt** · Giáo trình tuần 16/11: 6 ô gửi, 4 ô đã duyệt.
 
 ## 5. Phòng làm việc trưởng khối
+
+> ⚠ **Thùy 03/12 (`spec-bo-tro.md` §0b.5; đích, code chưa build):** Dashboard học tập **bỏ nút Bổ trợ** (chỉ nhìn tổng, bấm em mở Hồ sơ) · **Hồ sơ học tập** là nơi review + chốt (bố cục hai cột 60 / 40, thêm Mới nhất · Kế hoạch đang triển khai · Lịch sử bổ trợ · Ghi chú) · **Danh sách bổ trợ** thành lá riêng 4 tab (Tổng · Sau giờ · Yếu · Dashboard), không còn Chốt & gửi / Duyệt / Trả lại.
 
 - **Sảnh** (ERP chung) và **Phòng** ngang hàng: cùng vai trò, khác địa điểm; nút ⇄ đổi qua lại (sang Phòng chỉ hiện khi có quyền `phong_tk`). Phòng là khu riêng trên menu ("Trang chính › Phòng làm việc"), không là con của nhóm Quản lý chất lượng (Thùy 03/11).
 - **Phòng là lối đi tắt, không phải bản sao:** mỗi đồ vật mở đúng màn / hàm đang có; không số riêng, không logic riêng (Thùy 01/11).

@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mockup — Bổ trợ theo ngày (Hồ sơ học tập + Danh sách bổ trợ)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{--bg:#f5f5f7;--card:#fff;--line:#e5e7eb;--hair:#eef0f4;--txt:#1e293b;--mut:#64748b;--dim:#94a3b8;
+    --ind:#4f46e5;--ind-bg:#eef2ff;--em:#047857;--em-bg:#ecfdf5;--am:#b45309;--am-bg:#fffbeb;--ro:#be123c;--ro-bg:#fff1f2}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font:13px/1.45 -apple-system,"Segoe UI",Inter,Roboto,sans-serif;color:var(--txt)}
+  .wrap{padding:14px 18px 60px}
+  button{font:inherit;cursor:pointer}
+  /* chuyển màn (chỉ của mockup) */
+  .man-chon{display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+  .man-chon button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:650;color:var(--mut);font-size:13.5px}
+  .man-chon button.on{background:var(--txt);color:#fff;border-color:var(--txt)}
+  .man-chon span{color:var(--dim);font-size:12px}
+  .note{background:#fff;border:1px dashed #c7d2fe;border-radius:14px;padding:9px 14px;margin-bottom:12px;color:var(--mut);font-size:12.5px}
+  .note b{color:var(--ind)}
+  .moi{display:inline-block;background:var(--ind);color:#fff;font-size:10px;font-weight:700;letter-spacing:.05em;padding:1px 6px;border-radius:5px;vertical-align:1px;margin-left:4px}
+  .an{display:none!important}
+  /* khối chung */
+  .the{background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.06);padding:14px 16px}
+  .tieu{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:14px;font-weight:650;flex-wrap:wrap}
+  .tieu::before{content:"";width:4px;height:15px;border-radius:2px;background:var(--ind)}
+  .tieu small{font-weight:400;color:var(--dim);font-size:12px}
+  .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid transparent;white-space:nowrap}
+  .ok{background:var(--em-bg);color:var(--em);border-color:#a7f3d0}
+  .am{background:var(--am-bg);color:var(--am);border-color:#fde68a}
+  .ro{background:var(--ro-bg);color:var(--ro);border-color:#fecdd3}
+  .xam{background:#f1f5f9;color:var(--mut);border-color:#e2e8f0}
+  .indp{background:var(--ind-bg);color:var(--ind);border-color:#c7d2fe}
+  .c-ok{color:var(--em)}.c-am{color:var(--am)}.c-ro{color:var(--ro)}.c-mut{color:var(--mut)}.c-dim{color:var(--dim)}
+  .muc{display:inline-block;min-width:26px;text-align:center;padding:1px 6px;border-radius:6px;font-weight:700;font-size:12px;background:var(--ind-bg);color:var(--ind)}
+  .muc.l3,.muc.l4{background:#fae8ff;color:#86198f}
+  .nb{padding:7px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;font-weight:650;color:#334155}
+  .nb.chinh{background:var(--ind);border-color:var(--ind);color:#fff}
+  .nb.nhe{padding:4px 10px;font-size:12px;border-radius:8px}
+  .nb.do{color:var(--ro);border-color:#fecdd3}
+  /* thanh lọc */
+  .loc{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+  .o{padding:6px 11px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#334155;font-size:12.5px;white-space:nowrap}
+  .o i{font-style:normal;color:var(--dim)}
+  .o-tim{margin-left:auto;width:240px;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--dim)}
+  .seg{display:inline-flex;background:#e9eaee;border-radius:10px;padding:2px}
+  .seg b,.seg button{white-space:nowrap;padding:5px 9px;border-radius:8px;font-size:12.5px;font-weight:600;color:var(--mut);border:0;background:transparent}
+  .seg .on{background:#fff;color:var(--txt);box-shadow:0 1px 2px rgba(15,23,42,.12)}
+  /* ===== MÀN A: HỒ SƠ ===== */
+  .khung{display:flex;gap:14px;align-items:flex-start}
+  aside{width:262px;flex-shrink:0;position:sticky;top:10px}
+  .ds{background:#fff;border-radius:14px;box-shadow:0 1px 2px rgba(15,23,42,.06);overflow:hidden}
+  .ds .dau{padding:10px 12px 8px;border-bottom:1px solid var(--hair)}
+  .ds .dau b{font-size:13.5px}
+  .tien{height:6px;border-radius:99px;background:#eef0f4;overflow:hidden;margin:7px 0 6px}
+  .tien i{display:block;height:100%;background:var(--em)}
+  .ds .lop{padding:5px 12px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);background:#f8fafc;border-bottom:1px solid var(--hair);display:flex}
+  .ds .lop span{margin-left:auto;font-weight:600;text-transform:none;letter-spacing:0;color:var(--dim)}
+  .em{padding:6px 12px;display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--hair);color:#334155}
+  .em.on{background:var(--ind-bg);color:var(--ind);font-weight:650}
+  .em .cham{width:7px;height:7px;border-radius:50%;flex-shrink:0;background:#e2e8f0}
+  .em .cham.r{background:var(--ro)}.em .cham.a{background:#f59e0b}
+  .em .ten{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .em .ton{font-size:10.5px;color:var(--ro);font-weight:600}
+  .em .kl{font-size:11px;font-weight:700;color:var(--em);white-space:nowrap}
+  .em.xong{color:var(--dim)}
+  main{flex:1;min-width:0;display:grid;gap:12px}
+  .dau-hs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .avt{width:44px;height:44px;border-radius:50%;background:var(--ind-bg);color:var(--ind);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px}
+  .dau-hs h1{margin:0;font-size:22px;font-weight:650}
+  .dau-hs .phu{color:var(--mut);font-size:13px}
+  .moi-co{border-left:4px solid var(--ind)}
+  .moi-co ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+  .moi-co li{display:flex;gap:10px;align-items:baseline;font-size:13.5px}
+  .moi-co li span.ng{width:52px;flex-shrink:0;color:var(--dim);font-size:12px;font-weight:600}
+  .co{border-left:4px solid var(--ro)}
+  .co ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:5px 18px}
+  .co li{display:flex;gap:8px;align-items:baseline;font-size:13.5px}
+  .co li i{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+  .co li.nang i{background:var(--ro)}.co li.vua i{background:#f59e0b}
+  .kh{border:1.5px solid #c7d2fe}
+  .kh-dong{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:10px 12px;border-radius:12px;background:#f8fafc}
+  .kh-dong .lon{font-size:15px;font-weight:650}
+  .kh-dong .phu{color:var(--mut);font-size:12.5px}
+  .buoc{display:flex;gap:0;margin-top:10px;font-size:12px}
+  .buoc div{flex:1;padding:6px 8px;border-top:3px solid #e2e8f0;color:var(--dim)}
+  .buoc div b{display:block;color:var(--mut);font-weight:650}
+  .buoc div.qua{border-color:var(--em)}.buoc div.qua b{color:var(--em)}
+  .buoc div.day{border-color:var(--ind)}.buoc div.day b{color:var(--ind)}
+  .ket{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px;padding-top:12px;border-top:1px solid var(--hair)}
+  .ket .nhan{font-weight:650;margin-right:4px}
+  .ket .ke{margin-left:auto;color:var(--dim);font-size:12px}
+  .hai{display:grid;align-items:start;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
+  table{width:100%;border-collapse:collapse}
+  th{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--dim);text-align:left;padding:0 8px 7px;border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:8px;border-bottom:1px solid var(--hair);vertical-align:top}
+  tr:last-child td{border-bottom:0}
+  td small{display:block;color:var(--dim);font-size:11.5px}
+  .nhom{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--hair)}
+  .nhom:last-child{border-bottom:0}
+  .nhom .ten{flex:1;min-width:0}
+  .nhom .ten b{display:block;font-weight:600}
+  .nhom .ten small{color:var(--dim);font-size:11.5px}
+  .nhom .p{width:46px;text-align:right;font-size:15px;font-weight:700}
+  .popup{border:1.5px dashed #c7d2fe;background:#fbfbff}
+  .popup .hang{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:9px}
+  .popup .hang > span:first-child{width:74px;color:var(--mut);font-weight:600;font-size:12px}
+  .tick{display:flex;gap:8px;align-items:center;padding:4px 0}
+  .tick i{width:15px;height:15px;border-radius:4px;border:1.5px solid #cbd5e1;flex-shrink:0;font-style:normal;font-size:11px;line-height:12px;text-align:center;color:#fff}
+  .tick i.c{background:var(--ind);border-color:var(--ind)}
+  /* ===== MÀN B: DANH SÁCH ===== */
+  .tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap;align-items:center}
+  .tabs button{padding:7px 15px;border-radius:999px;border:0;background:#e9eaee;color:var(--mut);font-weight:650;font-size:13px}
+  .tabs button.on{background:var(--ind);color:#fff}
+  .tabs span{margin-left:auto;color:var(--dim);font-size:12px}
+  .dem{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .dem .o b{font-weight:700;color:var(--txt);margin-left:4px}
+  .dem .o.on{border-color:var(--ind);background:var(--ind-bg);color:var(--ind)}
+  .bang td{white-space:nowrap}
+  .bang td.nd{white-space:normal;min-width:210px}
+  .bang tr.mo td{color:var(--dim)}
+  .luoi2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:12px;align-items:start}
+  .tam{border:1px solid var(--hair);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+  .tam .dau{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .tam .dau b{font-size:13.5px}
+  .tam .dau .phai{margin-left:auto;display:flex;gap:6px;align-items:center}
+  .tam .ct{color:var(--mut);font-size:12.5px;margin-top:4px}
+  .so{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:12px}
+  .so .the{padding:12px 14px}
+  .so .nh{font-size:12px;font-weight:600;color:var(--mut)}
+  .so .to{font-size:26px;font-weight:700;line-height:1.15;margin-top:4px}
+  .so .ct{font-size:12px;color:var(--mut);margin-top:3px}
+  @media (max-width:1100px){.hai,.luoi2{grid-template-columns:1fr}.so{grid-template-columns:repeat(3,1fr)}}
+
+  /* ===== MÀN A (bản 2): bố cục Hồ sơ đang chạy + khối thêm ===== */
+  aside{width:226px}
+  .ds .dau{padding:8px}
+  .ds .dau .seg b{padding:5px 6px;font-size:11.5px}
+  .em .cham.g{background:#34d399}
+  .cua-so{margin-left:auto;display:flex;align-items:center;gap:8px}
+  .cua-so > span{font-size:12px;color:var(--dim)}
+  .dinh{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:12px;align-items:stretch}
+  .moi-co ul{gap:9px}
+  .moi-co li{line-height:1.7}
+  .moi-co li span.ng{width:46px;font-weight:500}
+  .moi-co li span.ng b{display:block;color:var(--txt);font-size:13.5px;line-height:1.3}
+  .kh{display:flex;flex-direction:column}
+  .kh-dong{display:block}
+  .kh-dong .lon{display:inline-block;margin:0 6px 2px 0}
+  .kh-dong .muc{margin-right:6px}
+  .kh-dong .phu{display:block;margin-top:3px}
+  .ket{border-top:0;padding-top:0}
+  .ket .nhan{width:100%;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+  .vd-chon{margin-top:auto;padding-top:12px;font-size:11.5px;color:var(--dim)}
+  .vd-chon .seg{margin-top:4px}
+  .co li i{transform:translateY(-1px)}
+  .so5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .so5 .the{padding:12px 14px}
+  .so5 .nh{font-size:12px;font-weight:600;color:var(--mut)}
+  .so5 .to{font-size:26px;font-weight:700;line-height:1.15;margin-top:4px;display:flex;align-items:baseline;gap:7px}
+  .so5 .to small{font-size:12.5px;font-weight:700}
+  .so5 .ct{font-size:12px;color:var(--mut);margin-top:3px}
+  .thanh{display:flex;height:8px;border-radius:999px;overflow:hidden;background:#eef0f4;margin:8px 0 5px}
+  .thanh i{display:block}
+  .hai{grid-template-columns:minmax(0,1.18fr) minmax(0,1fr)}
+  .mh{display:grid;grid-template-columns:minmax(0,1fr) minmax(262px,1.1fr) 58px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--hair)}
+  .mh.dau{padding:0 0 7px;border-bottom:1px solid var(--line);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--dim)}
+  .mh.dau span{font-weight:500;text-transform:none;letter-spacing:0}
+  .mh .ten b{display:block;font-weight:600;font-size:13px}
+  .mh .ten small{display:block;color:var(--dim);font-size:11.5px;margin-top:2px}
+  .mh .ten .pill{font-size:10.5px;padding:1px 7px}
+  .day-lan{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+  .lan{border-radius:8px;padding:3px 1px 2px;text-align:center;border:1px solid transparent;min-height:36px}
+  .lan b{display:block;font-size:12.5px;line-height:1.25}
+  .lan small{display:block;font-size:9px;color:var(--mut);white-space:nowrap;letter-spacing:-.01em}
+  .lan.ok{background:var(--em-bg);border-color:#d1fae5}.lan.ok b{color:var(--em)}
+  .lan.am{background:var(--am-bg);border-color:#fef3c7}.lan.am b{color:var(--am)}
+  .lan.ro{background:var(--ro-bg);border-color:#ffe4e6}.lan.ro b{color:var(--ro)}
+  .lan.trong{border:1px dashed #e2e8f0}
+  .mh .kl{text-align:center;border-left:1px solid var(--line);padding-left:8px}
+  .mh.dau .kl{border-left:0}
+  .mh .kl b{display:block;font-size:19px;font-weight:700;line-height:1.1}
+  .mh .kl small{font-size:10px;color:var(--dim)}
+  .muc-dau{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:10px 0 2px}
+  details{margin-top:8px;border-top:1px solid var(--hair);padding-top:8px}
+  summary{cursor:pointer;color:var(--ind);font-weight:600;font-size:12.5px}
+  .chua-do{margin-top:10px;padding-top:10px;border-top:1px solid var(--hair);color:var(--mut);font-size:12.5px;line-height:2}
+  .chua-do b{color:var(--txt)}
+  .ngan{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--dim);background:#f8fafc;border-radius:6px;padding:3px 8px;margin:6px 0 2px}
+  .bg{display:grid;grid-template-columns:52px 82px 64px minmax(0,1fr);gap:2px 10px;padding:9px 2px;border-bottom:1px solid var(--hair);align-items:start;font-size:13.5px}
+  .bg.dau{padding:0 2px 6px;border-bottom:1px solid var(--line);font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--dim)}
+  .bg small{display:block;font-size:11.5px;color:var(--dim)}
+  .bg .ng b{display:block;font-size:14px}
+  .bg .et b{font-size:16px}
+  .bg .nd{grid-column:2 / -1;font-size:12.5px;color:var(--mut)}
+  .ba{display:grid;align-items:start;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px}
+  .mt{display:flex;align-items:baseline;gap:10px;padding:7px 0;border-bottom:1px solid var(--hair)}
+  .mt:last-of-type{border-bottom:0}
+  .mt .th{width:66px;color:var(--mut);flex-shrink:0}
+  .mt .d{font-size:20px;font-weight:700;width:48px;flex-shrink:0}
+  .phu-nen{position:fixed;inset:0;background:rgba(15,23,42,.45);display:flex;align-items:flex-start;justify-content:center;padding:6vh 16px;overflow:auto;z-index:10}
+  .hop{width:620px;max-width:100%;padding:18px 20px}
+  .hop .hang{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:11px}
+  .hop .hang > span:first-child{width:70px;color:var(--mut);font-weight:600;font-size:12px;flex-shrink:0}
+  .goi-y{font-size:12px;color:var(--mut);background:var(--ind-bg);border-radius:8px;padding:5px 9px;margin-bottom:4px}
+  .goi-y b{color:var(--ind)}
+  .tick{display:flex;gap:10px;align-items:center;padding:7px 6px;border-bottom:1px solid var(--hair);cursor:pointer;border-radius:8px}
+  .tick:hover{background:#f8fafc}
+  .tick.c{background:var(--ind-bg)}
+  .tick i{width:17px;height:17px;border-radius:5px;border:1.5px solid #cbd5e1;flex-shrink:0}
+  .tick.c i{background:var(--ind);border-color:var(--ind);position:relative}
+  .tick.c i::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:12px;line-height:14px;text-align:center;font-style:normal}
+  .tick .tn{flex:1;min-width:0}
+  .tick .tn b{display:block;font-weight:600}
+  .tick .tn small{display:block;color:var(--dim);font-size:11.5px}
+  .tick .pp{font-size:15px;font-weight:700}
+  button:disabled{opacity:.4;cursor:not-allowed}
+  @media (max-width:1100px){.dinh,.ba{grid-template-columns:1fr}.so5{grid-template-columns:repeat(3,1fr)}}
+
+  /* Từng buổi học — bản 3: mỗi buổi 2 dòng (tên buổi / các card nhỏ) */
+  .bu{padding:11px 2px;border-bottom:1px solid var(--hair)}
+  .bu:first-of-type{padding-top:2px}
+  .bu .d1{font-size:13.5px;color:#334155;line-height:1.4}
+  .bu .d1 b{font-size:14px;color:var(--txt);margin-right:5px}
+  .bu .d1 span{color:var(--dim);font-size:12px;margin-right:8px}
+  .bu .d2{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+  .cn{display:inline-flex;align-items:baseline;gap:6px;padding:5px 11px;border-radius:10px;border:1px solid transparent;white-space:nowrap}
+  .cn i{font-style:normal;font-size:11.5px;font-weight:600;opacity:.8}
+  .cn b{font-size:16px;font-weight:700;line-height:1.2}
+  .cn small{font-size:11px;opacity:.7}
+  .cn.tag{font-size:12.5px;font-weight:600;padding:7px 11px}
+
+  /* ===== MÀN A (bản 5): hai cột thẳng hàng 60 / 40 ===== */
+  .cot2{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px;align-items:start}
+  .cot{display:grid;gap:12px;min-width:0}
+  .moi-nhat{border-left:4px solid var(--ind)}
+  .mn{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--hair)}
+  .mn:first-child{padding-top:4px}
+  .mn:last-child{border-bottom:0;padding-bottom:2px}
+  .mn .ng{width:50px;flex-shrink:0}
+  .mn .ng b{display:block;font-size:14px;font-weight:600}
+  .mn .ng span{font-size:11.5px;color:var(--dim)}
+  .mn .nd{flex:1;min-width:0}
+  .mn .l1{font-size:13.5px;color:#334155;line-height:1.5}
+  .loai{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ind);margin-right:10px}
+  .loai.bt{color:#86198f}.loai.bd{color:var(--ro)}.loai.gc{color:var(--am)}
+  .mn .d2{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+  .mn .loi{margin-top:8px;color:var(--mut);font-size:13px;line-height:1.55}
+  .mn.vua-ghi{background:var(--am-bg);margin:0 -10px;padding-left:10px;padding-right:10px;border-radius:10px}
+  #gc-o{width:100%;border:1px solid var(--line);border-radius:10px;padding:8px 11px;font:inherit;resize:vertical;color:var(--txt)}
+  .gc-hang{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0 4px}
+  .gc-hang .nb{margin-left:auto}
+  .gc{padding:10px 0;border-top:1px solid var(--hair);line-height:1.55;color:#334155}
+  .gc-dau{font-size:11.5px;color:var(--dim);margin-bottom:2px}
+  .gc-dau b{color:var(--mut);font-weight:600}
+  @media (max-width:1100px){.cot2{grid-template-columns:1fr}}
+
+  /* ===== bản 6: thẻ tóm tắt Lịch sử bổ trợ + popup rộng ===== */
+  .ls-o{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:6px}
+  .ls-o > div{background:#f8fafc;border-radius:12px;padding:9px 12px}
+  .ls-o small{display:block;font-size:11px;font-weight:600;color:var(--mut)}
+  .ls-o b{display:block;font-size:22px;font-weight:700;line-height:1.25}
+  .ls-o span{display:block;font-size:11.5px;color:var(--mut)}
+  .ls-d{display:flex;gap:10px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--hair)}
+  .ls-d .ng{width:40px;color:var(--mut);flex-shrink:0}
+  .ls-d .ten{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ls-d .kq{font-weight:700;white-space:nowrap}
+  .hop.rong{width:920px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="man-chon">
+  <button class="on" data-man="a">① Hồ sơ học tập — review &amp; chốt</button>
+  <button data-man="b">② Danh sách bổ trợ — theo dõi &amp; thao tác</button>
+  <span>Mockup bàn logic 03/12 · tên học sinh là tên giả · nhãn <span class="moi" style="margin:0">MỚI</span> = phần chưa có ở màn đang chạy</span>
+</div>
+
+<!-- ============================================================= MÀN A -->
+<section id="man-a">
+  <div class="note">
+    <b>Hồ sơ học tập — hai cột thẳng hàng 60 / 40.</b> Trái: <b>Mới nhất</b> · Mastery · Ghi chú hồ sơ (chỗ nhập, ở cuối). Phải: <b>Kế hoạch đang triển khai</b> + kết luận · <b>Lịch sử bổ trợ</b> (tóm tắt, bấm Xem chi tiết ra bảng đầy đủ) · Từng buổi học · MT.
+  </div>
+
+  <div class="loc">
+    <span class="o"><i>Môn</i> Toán ▾</span>
+    <span class="o"><i>Khối</i> 9 ▾</span>
+    <span class="o"><i>Lớp</i> Tất cả ▾</span>
+    <span class="pill ok">Hôm nay đã xem 9 / 24 em <span class="moi">MỚI</span></span>
+    <span class="pill ro">Tồn từ hôm trước 3 em</span>
+    <input class="o-tim" placeholder="Tìm học sinh…">
+  </div>
+
+  <div class="khung">
+    <aside>
+      <div class="ds">
+        <div class="dau">
+          <div class="seg"><b class="on">Cần xem 15</b><b>Đã xem 9</b><b>Cả khối</b></div>
+        </div>
+        <div class="lop">9A1 <span>2 / 7</span></div>
+        <div class="em on"><span class="ten">Trần Gia Huy</span><i class="cham r"></i></div>
+        <div class="em"><span class="ten">Lê Bảo Ngọc</span><span class="ton">từ 01/12</span><i class="cham r"></i></div>
+        <div class="em"><span class="ten">Phạm Đức Long</span><i class="cham a"></i></div>
+        <div class="em"><span class="ten">Vũ Hà My</span><i class="cham g"></i></div>
+        <div class="em"><span class="ten">Đỗ Quang Vinh</span><i class="cham g"></i></div>
+        <div class="em xong"><span class="ten">Nguyễn Minh Anh</span><span class="kl">✓ L1</span><i class="cham a"></i></div>
+        <div class="em xong"><span class="ten">Hoàng Thu Trang</span><span class="kl">✓</span><i class="cham g"></i></div>
+        <div class="lop">9A3 <span>0 / 6</span></div>
+        <div class="em"><span class="ten">Bùi Tuấn Kiệt</span><span class="ton">từ 30/11</span><i class="cham r"></i></div>
+        <div class="em"><span class="ten">Đặng Khánh Linh</span><i class="cham a"></i></div>
+        <div class="em"><span class="ten">Ngô Thành Đạt</span><i class="cham g"></i></div>
+        <div class="em"><span class="ten">Lý Phương Thảo</span><i class="cham g"></i></div>
+        <div class="em c-dim">… 13 em nữa</div>
+      </div>
+      <p class="c-dim" style="font-size:11.5px;margin:8px 4px 0">Chấm màu như hiện tại (đỏ: nặng · vàng: cần để ý). <b>Mới:</b> ✓ = hôm nay đã kết luận · “từ 01/12” = tồn chưa xem.</p>
+    </aside>
+
+    <main>
+      <div class="dau-hs">
+        <div class="avt">H</div>
+        <div><h1>Trần Gia Huy</h1><div class="phu">900456 · Lớp 9A1 · Toán · Giáo viên: Sơn · TA: Hà</div></div>
+        
+      </div>
+
+      <!-- HAI CỘT 60 / 40 -->
+      <div class="cot2">
+        <div class="cot">
+        <div class="the moi-nhat">
+          <div class="tieu">Mới nhất <span class="moi">MỚI</span><small>buổi học · buổi bổ trợ · ghi chú — kể từ lần xem trước 30/11</small></div>
+          <div id="mn-ds">
+            <div class="mn"><div class="ng"><b>02/12</b><span>Thứ 4</span></div><div class="nd">
+              <div class="l1"><span class="loai">Buổi học</span>Hệ thức lượng trong tam giác vuông — tỉ số lượng giác</div>
+              <div class="d2"><span class="cn ro"><i>ET</i><b>45%</b><small>lớp 71%</small></span><span class="cn tag ro">BTVN không làm</span><span class="cn tag am">Chưa hết sức</span></div></div></div>
+            <div class="mn"><div class="ng"><b>02/12</b><span>Thứ 4</span></div><div class="nd">
+              <div class="l1"><span class="loai bt">Ca sau giờ · L1</span>Nhóm Hệ thức lượng · 2 dạng</div>
+              <div class="d2"><span class="cn ro"><i>Test</i><b>1/4</b><small>câu</small></span><span class="cn tag ro">Hết yếu 0/2 dạng</span></div>
+              <div class="loi">TA ghi: chưa thuộc tỉ số lượng giác</div></div></div>
+            <div class="mn"><div class="ng"><b>01/12</b><span>Thứ 3</span></div><div class="nd">
+              <div class="l1"><span class="loai bd">Giáo viên báo động</span></div>
+              <div class="loi">Mất gốc biến đổi căn thức, cần kèm riêng</div></div></div>
+          </div>
+        </div>
+
+        <div class="the">
+          <p class="tieu">Mastery theo nhóm bài <small>TB tối đa 5 lần đo gần nhất trong 30 ngày · bấm nhóm để xem từng dạng</small></p>
+          <div class="mh dau"><div class="ten">Nhóm bài</div><div>5 lần đo gần nhất <span>· cũ → mới</span></div><div class="kl">Kết luận</div></div>
+          <div class="muc-dau c-ro">Yếu · 3</div>
+          <div class="mh"><div class="ten"><b>Hệ thức lượng trong tam giác vuông</b><small><span class="pill xam">đã bổ trợ 2 lần · gần nhất 02/12</span></small></div><div class="day-lan"><span class="lan am"><b>50%</b><small>ET 21/11</small></span><span class="lan am"><b>60%</b><small>Test BT 28/11</small></span><span class="lan ro"><b>30%</b><small>BTVN 28/11</small></span><span class="lan ro"><b>25%</b><small>ET 02/12</small></span><span class="lan ro"><b>25%</b><small>Test BT 02/12</small></span></div><div class="kl c-ro"><b>38%</b><small>TB 5 lần</small></div></div>
+          <div class="mh"><div class="ten"><b>Biến đổi căn thức</b><small>🚨 báo động 01/12 · <span class="pill xam">chưa bổ trợ</span></small></div><div class="day-lan"><span class="lan trong"></span><span class="lan am"><b>55%</b><small>ET 14/11</small></span><span class="lan ro"><b>40%</b><small>BTVN 14/11</small></span><span class="lan ro"><b>38%</b><small>ET 18/11</small></span><span class="lan ro"><b>35%</b><small>MT 29/11</small></span></div><div class="kl c-ro"><b>42%</b><small>TB 4 lần</small></div></div>
+          <div class="mh"><div class="ten"><b>Hàm số bậc nhất</b><small><span class="pill xam">đã bổ trợ 1 lần · 28/11</span></small></div><div class="day-lan"><span class="lan am"><b>50%</b><small>ET 07/11</small></span><span class="lan ro"><b>40%</b><small>BTVN 07/11</small></span><span class="lan am"><b>55%</b><small>ET 11/11</small></span><span class="lan am"><b>50%</b><small>Test BT 28/11</small></span><span class="lan ro"><b>40%</b><small>MT 29/11</small></span></div><div class="kl c-ro"><b>47%</b><small>TB 5 lần</small></div></div>
+          <div class="muc-dau c-am">Cần luyện · 2</div>
+          <div class="mh"><div class="ten"><b>Hệ phương trình</b></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan am"><b>70%</b><small>ET 25/11</small></span><span class="lan am"><b>62%</b><small>BTVN 25/11</small></span><span class="lan am"><b>60%</b><small>MT 29/11</small></span></div><div class="kl c-am"><b>64%</b><small>TB 3 lần</small></div></div>
+          <div class="mh"><div class="ten"><b>Đường tròn — tiếp tuyến</b><small>Hình · độ tin thấp</small></div><div class="day-lan"><span class="lan trong"></span><span class="lan trong"></span><span class="lan trong"></span><span class="lan am"><b>75%</b><small>ET 28/11</small></span><span class="lan am"><b>65%</b><small>BTVN 28/11</small></span></div><div class="kl c-am"><b>70%</b><small>TB 2 lần</small></div></div>
+          <details><summary>Đạt · 6 nhóm — xem</summary></details>
+          <div class="chua-do"><b>Chưa đo · 3 nhóm</b>: <span class="pill xam">Góc nội tiếp</span> <span class="pill xam">Tứ giác nội tiếp</span> <span class="pill xam">Căn bậc ba</span></div>
+        </div>
+
+        <div class="the" id="ghi-chu">
+          <div class="tieu">Ghi chú hồ sơ <span class="moi">MỚI</span><small>chỗ nhập thông tin ngoài hệ thống (PH báo, trao đổi với GV…) · lưu xong hiện ngay ở Mới nhất</small></div>
+          <textarea id="gc-o" rows="2" placeholder="Ví dụ: PH báo ở trường con học kém phần hệ thức lượng…"></textarea>
+          <div class="gc-hang"><span class="c-mut">Nguồn</span>
+            <span class="seg chon1" id="gc-nguon"><button class="on">Phụ huynh</button><button>Giáo viên / TA</button><button>Khác</button></span>
+            <button class="nb chinh nhe" id="gc-luu" disabled>Lưu ghi chú</button></div>
+          <div id="gc-ds">
+            <div class="gc"><div class="gc-dau"><b>20/11</b> · Phụ huynh · ghi bởi TA Hà</div>PH xin cho con ngồi bàn đầu; ở nhà con ít tự giác làm BTVN.</div>
+            <div class="gc"><div class="gc-dau"><b>06/11</b> · Giáo viên / TA · ghi bởi GV Sơn</div>Em tiếp thu chậm phần hình, cần vẽ hình mẫu trước khi cho làm bài.</div>
+          </div>
+        </div>
+        </div>
+        <div class="cot">
+        <div class="the kh">
+          <div class="tieu">Kế hoạch đang triển khai <span class="moi">MỚI</span></div>
+
+          <div data-vd-noi="1">
+            <div class="kh-dong"><span class="lon c-mut">Chưa có hoạt động nào đang mở</span>
+              <span class="phu">Gần nhất: L1 sau giờ 02/12 — đã xong, test 1/4 câu</span></div>
+            <div class="ket"><span class="nhan">Kết luận hôm nay</span>
+              <button class="nb">Không cần bổ trợ</button>
+              <button class="nb chinh mo-popup">Chốt bổ trợ ▸</button></div>
+          </div>
+
+          <div data-vd-noi="2" class="an">
+            <div class="kh-dong"><span class="muc">L2</span><span class="lon">Ca khối · Thứ 6 04/12 · 18:00 · P.302</span><span class="pill indp">Đã xếp</span>
+              <span class="phu">TA Hà dạy · Biến đổi căn thức, Hệ thức lượng (5 dạng) · ưu tiên Cao · chốt 02/12</span></div>
+            <div class="buoc"><div class="qua"><b>Chốt</b>02/12</div><div class="qua"><b>Xếp ca</b>02/12</div><div class="day"><b>Chờ ca</b>04/12</div><div><b>Có mặt</b>—</div><div><b>Kết quả</b>—</div></div>
+            <div class="ket"><span class="nhan">Kết luận hôm nay</span>
+              <button class="nb chinh">Giữ nguyên</button><button class="nb mo-popup">Sửa mức / nhóm</button><button class="nb do">Huỷ…</button></div>
+          </div>
+
+          <div data-vd-noi="3" class="an">
+            <div class="kh-dong"><span class="muc">L2</span><span class="lon">Ca khối · chưa có ca</span><span class="pill am">Chờ xếp lại · lần 2</span>
+              <span class="phu">Lần 1: ca 29/11 — <b class="c-ro">em vắng</b> · chốt 26/11 · đã chờ 7 ngày</span></div>
+            <div class="buoc"><div class="qua"><b>Chốt</b>26/11</div><div class="qua"><b>Xếp lần 1</b>29/11 · vắng</div><div class="day"><b>Chờ xếp lại</b>từ 30/11</div><div><b>Có mặt</b>—</div><div><b>Kết quả</b>—</div></div>
+            <div class="ket"><span class="nhan">Kết luận hôm nay</span>
+              <button class="nb chinh">Giữ nguyên</button><button class="nb mo-popup">Sửa mức / nhóm</button><button class="nb do">Huỷ…</button></div>
+          </div>
+
+          <div class="vd-chon">Mockup — xem tình huống khác:
+            <span class="seg" id="vd"><button class="on" data-vd="1">vừa xong ca</button><button data-vd="2">đang chờ ca 04/12</button><button data-vd="3">vắng, chờ xếp lại</button></span></div>
+        </div>
+
+        <div class="the" id="ls-tom">
+          <div class="tieu">Lịch sử bổ trợ <span class="moi">MỚI</span><button class="nb nhe" id="mo-ls" style="margin-left:auto">Xem chi tiết ▸</button></div>
+          <div class="ls-o">
+            <div><small>Gần nhất</small><b>02/12</b><span>hôm qua · L1 sau giờ</span></div>
+            <div><small>30 ngày qua</small><b>2 ca</b><span>L1 × 1 · L2 × 1</span></div>
+            <div><small>Sau các ca đó</small><b class="c-ro">2 / 7</b><span>dạng hết yếu</span></div>
+          </div>
+          <div class="ls-d"><span class="ng">02/12</span><span class="muc">L1</span><span class="ten">Hệ thức lượng</span><span class="kq c-ro">test 1/4</span></div>
+          <div class="ls-d"><span class="ng">28/11</span><span class="muc">L2</span><span class="ten">Hệ thức lượng · Hàm số bậc nhất</span><span class="kq c-am">test 3/5</span></div>
+          <div class="c-dim" style="font-size:12px;padding-top:8px">Cũ hơn: 1 buổi bù (08/11) · 1 lần huỷ (PH báo bận, 03/11)</div>
+        </div>
+
+        <div class="the">
+          <p class="tieu">Từng buổi học <small>2 tuần gần đây · mới nhất ở trên</small></p>
+          <div class="bu"><div class="d1"><b>02/12</b><span>Thứ 4</span>Hệ thức lượng trong tam giác vuông — tỉ số lượng giác</div><div class="d2"><span class="cn ro"><i>ET</i><b>45%</b><small>lớp 71%</small></span><span class="cn tag ro">BTVN không làm</span><span class="cn tag am">Chưa hết sức</span></div></div>
+          <div class="bu"><div class="d1"><b>28/11</b><span>Thứ 7</span>Đường tròn — tiếp tuyến</div><div class="d2"><span class="cn am"><i>ET</i><b>52%</b><small>lớp 70%</small></span><span class="cn ro"><i>BTVN</i><b>43%</b></span><span class="cn tag am">Nộp muộn</span><span class="cn tag am">Chưa nghiêm túc</span></div></div>
+          <div class="bu"><div class="d1"><b>25/11</b><span>Thứ 4</span>Hệ phương trình — phương pháp thế, cộng đại số</div><div class="d2"><span class="cn ok"><i>ET</i><b>82%</b><small>lớp 72%</small></span><span class="cn am"><i>BTVN</i><b>62%</b></span></div></div>
+          <div class="bu"><div class="d1"><b>21/11</b><span>Thứ 7</span>Hệ thức lượng — hệ thức về cạnh và đường cao</div><div class="d2"><span class="cn am"><i>ET</i><b>50%</b><small>lớp 68%</small></span><span class="cn tag ro">BTVN không làm</span></div></div>
+          <div class="c-dim" style="font-size:11.5px;padding-top:8px">Màu theo ngưỡng chung: ≥ 80 xanh · 50–79 cam · &lt; 50 đỏ. Buổi em vắng: một card “Vắng · chưa bù / đã bù” thay cho ET.</div>
+        </div>
+
+        <div class="the">
+          <p class="tieu">MT theo tháng</p>
+          <div class="mt"><span class="th">Tháng 11</span><span class="d c-am">5,75</span><span class="c-mut">hạng 61/124 · cơ bản 4,75/6 · nâng cao 1,0/4</span></div>
+          <div class="mt"><span class="th">Tháng 10</span><span class="d">6,75</span><span class="c-mut">hạng 40/124 · cơ bản 5,25/6 · nâng cao 1,5/4</span></div>
+          <div class="mt"><span class="th">Tháng 9</span><span class="d">7,0</span><span class="c-mut">hạng 37/122 · cơ bản 5,5/6 · nâng cao 1,5/4</span></div>
+        </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- POPUP LỊCH SỬ BỔ TRỢ ĐẦY ĐỦ -->
+  <div class="phu-nen an" id="popup-ls">
+    <div class="the hop rong">
+      <div class="tieu">Lịch sử hoạt động bổ trợ · Trần Gia Huy <small>toàn bộ, mới nhất ở trên · gồm cả bù, đuổi</small><button class="nb nhe" id="dong-ls" style="margin-left:auto">Đóng</button></div>
+      <table>
+            <tr><th>Chốt</th><th>Loại · mức</th><th>Nhóm bài</th><th>Ca</th><th>Trạng thái</th><th>Kết quả</th></tr>
+            <tr><td>01/12</td><td><span class="muc">L1</span> sau giờ</td><td>Hệ thức lượng<small>2 dạng</small></td><td>02/12<small>TA Hà</small></td><td><span class="pill ok">Xong</span></td><td>test <b class="c-ro">1/4</b><small>hết yếu 0/2 dạng</small></td></tr>
+            <tr><td>24/11</td><td><span class="muc">L2</span> ca khối</td><td>Hệ thức lượng · Hàm số bậc nhất<small>5 dạng</small></td><td>28/11<small>TA Hà</small></td><td><span class="pill ok">Xong</span></td><td>test <b class="c-am">3/5</b><small>hết yếu 2/5 dạng</small></td></tr>
+            <tr><td class="c-dim">—</td><td>Bù</td><td>Buổi 04/11 (vắng phép)</td><td>08/11</td><td><span class="pill ok">Đã bù</span></td><td>test bù <b class="c-ok">4/5</b></td></tr>
+            <tr><td>29/10</td><td><span class="muc">L2</span> ca khối</td><td>Hàm số bậc nhất<small>3 dạng</small></td><td class="c-mut">xếp 1 lần: 31/10, vắng</td><td><span class="pill xam">Huỷ</span></td><td class="c-mut">PH báo bận<small>huỷ 03/11 · người xếp</small></td></tr>
+          </table>
+    </div>
+  </div>
+
+  <!-- POPUP CHỐT BỔ TRỢ -->
+  <div class="phu-nen an" id="popup">
+    <div class="the hop">
+      <div class="tieu">Chốt bổ trợ · Trần Gia Huy <small>9A1 · Toán</small><button class="nb nhe" id="dong-popup" style="margin-left:auto">Đóng</button></div>
+      <div class="hang"><span>Mức</span><span class="seg chon1"><button>L1 sau giờ</button><button class="on">L2 ca khối</button><button>L3 giáo viên</button><button>L4 đổi GV</button></span></div>
+      <div class="hang"><span>Ưu tiên</span><span class="seg chon1"><button>Cao</button><button class="on">Thường</button><button>Thấp</button></span></div>
+      <div class="hang" style="align-items:flex-start"><span>Nhóm bài</span><div style="flex:1;min-width:0">
+        <div class="goi-y">Hệ thống đề xuất — thấp nhất ở trên. <b>Không tick sẵn</b>: người chốt tự chọn.</div>
+        <div class="tick"><i></i><span class="tn"><b>Biến đổi căn thức</b><small>🚨 GV báo động 01/12 · 3/5 dạng yếu · chưa bổ trợ</small></span><span class="pp c-ro">42%</span></div>
+        <div class="tick"><i></i><span class="tn"><b>Hệ thức lượng trong tam giác vuông</b><small>2/4 dạng yếu · đã bổ trợ 2 lần, gần nhất 02/12 test 1/4</small></span><span class="pp c-ro">38%</span></div>
+        <div class="tick"><i></i><span class="tn"><b>Hàm số bậc nhất</b><small>1/3 dạng yếu · đã bổ trợ 1 lần 28/11</small></span><span class="pp c-ro">47%</span></div>
+        <div class="tick"><i></i><span class="tn"><b>Hệ phương trình</b><small>cần luyện · 0/3 dạng yếu</small></span><span class="pp c-am">64%</span></div>
+        <div class="tick"><i></i><span class="tn"><b>Đường tròn — tiếp tuyến</b><small>cần luyện · độ tin thấp (2 lần đo)</small></span><span class="pp c-am">70%</span></div>
+        <div class="c-dim" style="font-size:12px;padding:6px 0 0">▾ Xem cả 11 nhóm đã đo · bấm tên nhóm để xổ từng dạng (như hiện tại)</div>
+      </div></div>
+      <div class="hang"><span>Ghi chú</span><span class="o" style="flex:1;white-space:normal;color:var(--dim)">Ghi chú cho người dạy / người xếp…</span></div>
+      <div style="display:flex;gap:10px;justify-content:flex-end;align-items:center;margin-top:4px">
+        <span class="c-mut" id="dem-chon">Chưa chọn nhóm nào</span>
+        <button class="nb chinh" id="nut-chot" disabled>Chốt — hiệu lực ngay</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================= MÀN B -->
+<section id="man-b" class="an">
+  <div class="note">
+    <b>Một dòng = một hoạt động</b> (em × môn × một lần chốt → một ca). Mức L thuộc về hoạt động: ca xong là đóng, lần chốt sau là dòng mới.
+    Không còn reset thứ Hai, không hạn tự đóng — hoạt động nằm đây tới khi diễn ra hoặc có người <b>Huỷ</b> kèm lý do.
+    Bù · Đuổi · Ôn thi ở nguyên mục Bổ trợ cũ.
+  </div>
+
+  <div class="tabs">
+    <button class="on" data-tab="tong">Tổng</button>
+    <button data-tab="saugio">Sau giờ · L1</button>
+    <button data-tab="yeu">Yếu · L2–L4</button>
+    <button data-tab="dash">Dashboard</button>
+    <span>Tab Tổng chỉ để nhìn · thao tác nằm ở hai tab giữa</span>
+  </div>
+
+  <!-- TỔNG -->
+  <div data-tab-noi="tong">
+    <div class="loc">
+      <span class="o"><i>Môn</i> Toán ▾</span><span class="o"><i>Khối</i> Tất cả ▾</span><span class="o"><i>Lớp</i> Tất cả ▾</span>
+      <span class="o"><i>Mức</i> Tất cả ▾</span><span class="o"><i>Chốt từ</i> 26/11 → 03/12</span><span class="o"><i>Người chốt</i> Tất cả ▾</span>
+      <input class="o-tim" placeholder="Tìm học sinh…">
+    </div>
+    <div class="dem">
+      <span class="o on">Đang mở<b>47</b></span>
+      <span class="o">Chờ khởi tạo<b>12</b></span><span class="o">Chờ xếp<b>9</b></span><span class="o">Chờ xếp lại<b>3</b></span>
+      <span class="o">Đã xếp<b>18</b></span><span class="o">Chờ kết quả<b>5</b></span>
+      <span class="o" style="margin-left:14px">Xong<b>61</b></span><span class="o">Huỷ<b>7</b></span><span class="o">Tất cả<b>115</b></span>
+    </div>
+    <div class="the" style="padding:12px 8px;overflow-x:auto">
+      <table class="bang">
+        <tr><th>Chốt</th><th>Học sinh</th><th>Lớp</th><th>Mức</th><th>Nội dung</th><th>Ưu tiên</th><th>Trạng thái</th><th>Ca</th><th>Kết quả</th><th>Người chốt</th></tr>
+        <tr><td>03/12</td><td><b>Trần Gia Huy</b></td><td>9A1</td><td><span class="muc">L2</span></td><td class="nd">Biến đổi căn thức · Hệ thức lượng<small>5 dạng</small></td><td><span class="pill ro">Cao</span></td><td><span class="pill am">Chờ xếp</span><small>mới chốt hôm nay</small></td><td class="c-dim">—</td><td class="c-dim">—</td><td>TK K9</td></tr>
+        <tr><td>03/12</td><td><b>Nguyễn Minh Anh</b></td><td>9A1</td><td><span class="muc">L1</span></td><td class="nd">Hàm số bậc nhất<small>2 dạng</small></td><td><span class="pill xam">Thường</span></td><td><span class="pill am">Chờ khởi tạo</span></td><td class="c-mut">buổi kế của lớp: 04/12</td><td class="c-dim">—</td><td>TK K9</td></tr>
+        <tr><td>02/12</td><td><b>Đặng Khánh Linh</b></td><td>9A3</td><td><span class="muc">L2</span></td><td class="nd">Hệ phương trình<small>3 dạng</small></td><td><span class="pill xam">Thường</span></td><td><span class="pill indp">Đã xếp</span></td><td>04/12 18:00 · P.302<small>TA Cô Hà</small></td><td class="c-dim">—</td><td>TK K9</td></tr>
+        <tr><td>01/12</td><td><b>Phan Anh Thư</b></td><td>11B1</td><td><span class="muc l3">L3</span></td><td class="nd">Giới hạn dãy số · Cấp số nhân<small>6 dạng</small></td><td><span class="pill ro">Cao</span></td><td><span class="pill indp">Đã xếp</span></td><td>05/12 14:00 · P.201<small>GV Thầy Dũng</small></td><td class="c-dim">—</td><td>TK K11</td></tr>
+        <tr><td>01/12</td><td><b>Lê Bảo Ngọc</b></td><td>9A1</td><td><span class="muc">L1</span></td><td class="nd">Biến đổi căn thức<small>2 dạng</small></td><td><span class="pill xam">Thường</span></td><td><span class="pill am">Chờ kết quả</span><small>có mặt 02/12, chưa nhập test</small></td><td>02/12 · sau buổi 9A1<small>TA Cô Hà</small></td><td class="c-dim">—</td><td>TK K9</td></tr>
+        <tr><td>26/11</td><td><b>Bùi Tuấn Kiệt</b></td><td>9A3</td><td><span class="muc">L2</span></td><td class="nd">Hệ thức lượng<small>3 dạng</small></td><td><span class="pill xam">Thường</span></td><td><span class="pill am">Chờ xếp lại · lần 2</span><small class="c-ro">chờ 7 ngày · lần 1 vắng</small></td><td class="c-mut">lần 1: 29/11 — vắng</td><td class="c-dim">—</td><td>TK K9</td></tr>
+        <tr><td>24/11</td><td><b>Võ Hải Đăng</b></td><td>7A2</td><td><span class="muc">L2</span></td><td class="nd">Tỉ lệ thức<small>4 dạng</small></td><td><span class="pill xam">Thấp</span></td><td><span class="pill am">Chờ xếp</span><small class="c-ro">chờ 9 ngày</small></td><td class="c-dim">—</td><td class="c-dim">—</td><td>TK K7</td></tr>
+        <tr class="mo"><td>01/12</td><td><b>Trần Gia Huy</b></td><td>9A1</td><td><span class="muc">L1</span></td><td class="nd">Hệ thức lượng<small>2 dạng</small></td><td><span class="pill xam">Thường</span></td><td><span class="pill ok">Xong</span></td><td>02/12 · sau buổi 9A1</td><td>test <b class="c-ro">1/4</b><small>hết yếu 0/2 dạng</small></td><td>TK K9</td></tr>
+        <tr class="mo"><td>30/11</td><td><b>Hồ Gia Bảo</b></td><td>8A1</td><td><span class="muc">L2</span></td><td class="nd">Phân tích đa thức thành nhân tử<small>4 dạng</small></td><td><span class="pill ro">Cao</span></td><td><span class="pill ok">Xong</span></td><td>02/12 18:00 · P.105<small>TA Thầy Nam</small></td><td>test <b class="c-ok">5/6</b><small>hết yếu 3/4 dạng</small></td><td>TK K8</td></tr>
+        <tr class="mo"><td>27/11</td><td><b>Lâm Yến Nhi</b></td><td>10A2</td><td><span class="muc">L2</span></td><td class="nd">Bất phương trình bậc hai<small>3 dạng</small></td><td><span class="pill xam">Thường</span></td><td><span class="pill xam">Huỷ</span></td><td class="c-mut">chưa từng xếp</td><td class="c-mut">HS bận, không đi được<small>huỷ 01/12 · người xếp</small></td><td>TK K10</td></tr>
+      </table>
+    </div>
+    <p class="c-dim" style="font-size:12px;margin:8px 4px 0">Bấm một dòng → mở Hồ sơ của em. Bảng là dữ liệu thô: mọi lần chốt đều còn, kể cả đã xong và đã huỷ; lọc để xem. “Chờ N ngày” tô đỏ khi quá 7 ngày — chỉ để nhìn, không tự đóng.</p>
+  </div>
+
+  <!-- SAU GIỜ -->
+  <div data-tab-noi="saugio" class="an">
+    <div class="note"><b>Màn Sau giờ hiện tại chuyển sang đây.</b> Khác duy nhất: hàng chờ = mọi hoạt động L1 đang mở (không còn điều kiện “duyệt trong tuần này”, không reset thứ Hai). Em vắng ca sau giờ → quay lại hàng chờ, ghi “lần 2”.</div>
+    <div class="luoi2">
+      <div class="the">
+        <div class="tieu">Chờ khởi tạo <small>12 em · gom theo lớp · buổi học kế tiếp</small></div>
+        <div class="tam"><div class="dau"><b>9A1</b><span class="pill xam">4 em</span><div class="phai"><span class="c-mut">buổi kế: Thứ Sáu 04/12 · tan 19:30</span><button class="nb chinh nhe">Khởi tạo ca</button></div></div>
+          <div class="ct">Nguyễn Minh Anh (chốt 03/12) · Vũ Hà My (03/12) · Đỗ Quang Vinh (02/12) · Hoàng Thu Trang (lần 2 — vắng 02/12)</div></div>
+        <div class="tam"><div class="dau"><b>11B1</b><span class="pill xam">5 em</span><div class="phai"><span class="c-mut">buổi kế: Thứ Bảy 05/12 · tan 16:00</span><button class="nb chinh nhe">Khởi tạo ca</button></div></div>
+          <div class="ct">5 em chốt 02–03/12</div></div>
+        <div class="tam"><div class="dau"><b>7A2</b><span class="pill xam">3 em</span><div class="phai"><span class="c-mut">buổi kế: Thứ Hai 07/12 · tan 19:30</span><button class="nb nhe">Khởi tạo ca</button></div></div>
+          <div class="ct">3 em chốt 03/12</div></div>
+      </div>
+      <div class="the">
+        <div class="tieu">Ca đã khởi tạo <small>soạn → in → nhập kết quả</small></div>
+        <div class="tam"><div class="dau"><b>9A3 · Thứ Năm 03/12 · 19:30 · P.204</b><span class="pill indp">hôm nay</span><div class="phai"><button class="nb nhe">Soạn bài</button><button class="nb nhe">In 3 phiếu</button></div></div>
+          <div class="ct">3 em · TA Cô Hà · đã soạn lý thuyết + luyện + test</div></div>
+        <div class="tam"><div class="dau"><b>9A1 · Thứ Tư 02/12 · 19:30 · P.204</b><span class="pill am">chờ nhập 1 / 4</span><div class="phai"><button class="nb nhe">Nhập Đ / C / S</button><button class="nb nhe">Đổi TA</button></div></div>
+          <div class="ct">3 em đã nhập · Lê Bảo Ngọc có mặt, chưa nhập test · điểm danh do người có quyền tích</div></div>
+        <div class="tam"><div class="dau"><b>8A1 · Thứ Ba 01/12 · 19:30 · P.105</b><span class="pill ok">xong 5 / 5</span><div class="phai"><button class="nb nhe">Xem kết quả</button></div></div>
+          <div class="ct">5 hoạt động đã đóng · sửa Đ/C/S được trong 7 ngày</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- YẾU -->
+  <div data-tab-noi="yeu" class="an">
+    <div class="note"><b>Màn Xếp bổ trợ + Trạng thái ca hiện tại chuyển sang đây.</b> Lịch khối vẫn cố định theo tuần; khác ở chỗ danh sách Cần xếp nhận em mới <b>mỗi ngày</b>, và em vắng / ca huỷ <b>quay lại</b> Cần xếp (ghi lần 2, lần 3) thay vì mất lượt.</div>
+    <div class="luoi2">
+      <div class="the">
+        <div class="tieu">Cần xếp <small>12 em · ưu tiên cao → chờ lâu hơn</small></div>
+        <div class="tam"><div class="dau"><span class="muc">L2</span><b>Trần Gia Huy</b><span class="c-mut">9A1</span><span class="pill ro">Cao</span><span class="pill indp">mới hôm nay</span><div class="phai"><button class="nb chinh nhe">Xếp vào ca</button><button class="nb nhe do">Huỷ…</button></div></div>
+          <div class="ct">Biến đổi căn thức · Hệ thức lượng — 5 dạng · chốt 03/12</div></div>
+        <div class="tam"><div class="dau"><span class="muc">L2</span><b>Bùi Tuấn Kiệt</b><span class="c-mut">9A3</span><span class="pill am">lần 2</span><span class="pill ro">chờ 7 ngày</span><div class="phai"><button class="nb chinh nhe">Xếp vào ca</button><button class="nb nhe do">Huỷ…</button></div></div>
+          <div class="ct">Hệ thức lượng — 3 dạng · lần 1: ca 29/11, em vắng</div></div>
+        <div class="tam"><div class="dau"><span class="muc l3">L3</span><b>Đinh Quốc Khánh</b><span class="c-mut">12A1</span><span class="pill ro">Cao</span><div class="phai"><button class="nb chinh nhe">Xếp vào ca</button><button class="nb nhe do">Huỷ…</button></div></div>
+          <div class="ct">Nguyên hàm từng phần — 4 dạng · chốt 02/12 · <b>chỉ vào ca của giáo viên</b></div></div>
+        <div class="tam"><div class="dau"><span class="muc">L2</span><b>Võ Hải Đăng</b><span class="c-mut">7A2</span><span class="pill xam">Thấp</span><span class="pill ro">chờ 9 ngày</span><div class="phai"><button class="nb chinh nhe">Xếp vào ca</button><button class="nb nhe do">Huỷ…</button></div></div>
+          <div class="ct">Tỉ lệ thức — 4 dạng · chốt 24/11 · chưa xếp lần nào</div></div>
+        <div class="c-dim" style="font-size:12px">+ 8 em nữa · Huỷ bắt buộc lý do: HS bận · PH không đồng ý · không liên lạc được PH · không còn ca phù hợp · khác</div>
+      </div>
+      <div class="the">
+        <div class="tieu">Ca khối sắp tới <small>lịch khối cố định · trạng thái từng em</small></div>
+        <div class="tam"><div class="dau"><b>K9 · Thứ Sáu 04/12 · 18:00–19:30 · P.302</b><span class="pill xam">6 / 8 đơn vị</span><div class="phai"><span class="c-mut">TA Cô Hà</span></div></div>
+          <div class="ct">Đặng Khánh Linh <span class="pill ok">PH đã xác nhận</span> · Trịnh Nhật Nam <span class="pill am">chưa báo PH</span> · Mai Ngọc Hân <span class="pill ok">PH đã xác nhận</span></div></div>
+        <div class="tam"><div class="dau"><b>K11 · Thứ Bảy 05/12 · 14:00–15:30 · P.201</b><span class="pill xam">4 / 8 đơn vị</span><div class="phai"><span class="c-mut">GV Thầy Dũng</span></div></div>
+          <div class="ct">Phan Anh Thư <span class="muc l3">L3</span> <span class="pill ok">PH đã xác nhận</span> · 1 em L2</div></div>
+        <div class="tam"><div class="dau"><b>K8 · Thứ Tư 02/12 · 18:00–19:30 · P.105</b><span class="pill am">chờ hoàn tất 1 / 4</span><div class="phai"><span class="c-mut">TA Thầy Nam</span></div></div>
+          <div class="ct">3 em xong (test đã nộp) · 1 em có mặt, TA chưa hoàn tất · 1 em vắng → đã quay lại Cần xếp</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div data-tab-noi="dash" class="an">
+    <div class="note"><b>Dashboard riêng của Yếu + Sau giờ</b> (tách khỏi Dashboard chung với Bù · Đuổi · Ôn thi). Báo cáo tuần và KPI vẫn theo tuần — các số tuần cộng từ hoạt động trong tuần.</div>
+    <div class="so">
+      <div class="the"><div class="nh">Chốt mới hôm qua</div><div class="to">14</div><div class="ct">L1 9 · L2 4 · L3 1</div></div>
+      <div class="the"><div class="nh">Đang mở</div><div class="to">47</div><div class="ct">chờ ca 24 · đã xếp 18 · chờ kết quả 5</div></div>
+      <div class="the"><div class="nh">Chờ quá 7 ngày</div><div class="to c-ro">4</div><div class="ct">lâu nhất 9 ngày (K7)</div></div>
+      <div class="the"><div class="nh">Chốt → ca diễn ra</div><div class="to">2,6 <small style="font-size:13px" class="c-mut">ngày</small></div><div class="ct">L1 1,4 · L2–L4 4,1</div></div>
+      <div class="the"><div class="nh">Xong · 7 ngày</div><div class="to c-ok">61</div><div class="ct">hết yếu sau ca 58% dạng</div></div>
+      <div class="the"><div class="nh">Huỷ · 7 ngày</div><div class="to">7</div><div class="ct">HS bận 4 · PH không đồng ý 2 · khác 1</div></div>
+    </div>
+    <div class="luoi2">
+      <div class="the">
+        <div class="tieu">Review hằng ngày của trưởng khối <span class="moi">MỚI</span><small>em có hoạt động mới ⇒ phải có kết luận</small></div>
+        <table>
+          <tr><th>Khối</th><th>Hôm nay</th><th>Tồn</th><th>7 ngày: xem trong ngày</th><th>Chốt / không cần</th></tr>
+          <tr><td><b>K6</b></td><td><span class="c-ok">12 / 12</span></td><td>0</td><td>100%</td><td>9 / 71</td></tr>
+          <tr><td><b>K7</b></td><td>10 / 18</td><td>0</td><td>94%</td><td>14 / 98</td></tr>
+          <tr><td><b>K8</b></td><td>0 / 18</td><td class="c-ro"><b>11</b> · từ 01/12</td><td class="c-ro">62%</td><td>11 / 80</td></tr>
+          <tr><td><b>K9</b></td><td>9 / 24</td><td class="c-am">3 · từ 30/11</td><td>88%</td><td>22 / 131</td></tr>
+          <tr><td><b>K10–12</b></td><td>21 / 30</td><td>0</td><td>97%</td><td>19 / 155</td></tr>
+        </table>
+      </div>
+      <div class="the">
+        <div class="tieu">Theo tuần <small>như Dashboard hiện tại: Tiến độ · Kết quả · Lấp đầy ca</small></div>
+        <table>
+          <tr><th>Tuần</th><th>Chốt</th><th>Đã chạy</th><th>Huỷ</th><th>Dạng hết yếu sau ca</th><th>Lấp đầy ca khối</th></tr>
+          <tr><td><b>30/11–06/12</b> (đang chạy)</td><td>52</td><td>23</td><td>2</td><td>61%</td><td>64%</td></tr>
+          <tr><td>23/11–29/11</td><td>118</td><td>96</td><td>9</td><td>57%</td><td>71%</td></tr>
+          <tr><td>16/11–22/11</td><td>121</td><td>88</td><td>14</td><td>54%</td><td>66%</td></tr>
+        </table>
+        <p class="c-dim" style="font-size:12px;margin:8px 0 0">Thêm hai số đã chốt 17/11 mà chưa làm: “ca không test” theo TA · “chốt mà không chạy” theo khối (nay = chờ quá 7 ngày + huỷ).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+<script>
+  // Chỉ là công tắc xem mockup — không có logic nghiệp vụ nào ở đây.
+  const chon = (nhom, thuoc, khoi) => document.querySelectorAll(nhom).forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll(nhom).forEach((x) => x.classList.toggle('on', x === b))
+    document.querySelectorAll(khoi).forEach((k) => k.classList.toggle('an', k.getAttribute(thuoc.noi) !== b.getAttribute(thuoc.nut)))
+  }))
+  document.querySelectorAll('.man-chon button').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('.man-chon button').forEach((x) => x.classList.toggle('on', x === b))
+    document.getElementById('man-a').classList.toggle('an', b.dataset.man !== 'a')
+    document.getElementById('man-b').classList.toggle('an', b.dataset.man !== 'b')
+  }))
+  chon('#vd button', { nut: 'data-vd', noi: 'data-vd-noi' }, '[data-vd-noi]')
+  chon('.tabs button', { nut: 'data-tab', noi: 'data-tab-noi' }, '[data-tab-noi]')
+
+  // popup Chốt bổ trợ: mở / đóng, tick nhóm (không tick sẵn), nút Chốt chỉ khoá khi chưa chọn nhóm nào
+  const pp = document.getElementById('popup')
+  document.querySelectorAll('.mo-popup').forEach((b) => b.addEventListener('click', () => pp.classList.remove('an')))
+  document.getElementById('dong-popup').addEventListener('click', () => pp.classList.add('an'))
+  pp.addEventListener('click', (e) => { if (e.target === pp) pp.classList.add('an') })
+  document.querySelectorAll('.chon1').forEach((g) => g.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => g.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)))))
+  document.querySelectorAll('#popup .tick').forEach((t) => t.addEventListener('click', () => {
+    t.classList.toggle('c')
+    const n = document.querySelectorAll('#popup .tick.c').length
+    document.getElementById('dem-chon').textContent = n ? 'Đã chọn ' + n + ' nhóm' : 'Chưa chọn nhóm nào'
+    document.getElementById('nut-chot').disabled = n === 0
+  }))
+
+  // Ghi chú hồ sơ: lưu ⇒ thêm vào danh sách ghi chú VÀ hiện ở đầu khối Mới nhất
+  const gcO = document.getElementById('gc-o'), gcLuu = document.getElementById('gc-luu')
+  gcO.addEventListener('input', () => { gcLuu.disabled = gcO.value.trim() === '' })
+  gcLuu.addEventListener('click', () => {
+    const chu = gcO.value.trim(), nguon = document.querySelector('#gc-nguon .on').textContent
+    const gc = document.createElement('div'); gc.className = 'gc'
+    const dau = document.createElement('div'); dau.className = 'gc-dau'; dau.innerHTML = '<b>03/12</b> · ' + nguon + ' · ghi bởi trưởng khối K9'
+    gc.append(dau, document.createTextNode(chu)); document.getElementById('gc-ds').prepend(gc)
+    const mn = document.createElement('div'); mn.className = 'mn vua-ghi'
+    mn.innerHTML = '<div class="ng"><b>03/12</b><span>Thứ 5</span></div><div class="nd"><div class="l1"><span class="loai gc">Ghi chú · ' + nguon + '</span></div><div class="loi"></div></div>'
+    mn.querySelector('.loi').textContent = chu; document.getElementById('mn-ds').prepend(mn)
+    gcO.value = ''; gcLuu.disabled = true
+  })
+
+  // popup bảng Lịch sử bổ trợ đầy đủ
+  const ppLs = document.getElementById('popup-ls')
+  document.getElementById('mo-ls').addEventListener('click', () => ppLs.classList.remove('an'))
+  document.getElementById('dong-ls').addEventListener('click', () => ppLs.classList.add('an'))
+  ppLs.addEventListener('click', (e) => { if (e.target === ppLs) ppLs.classList.add('an') })
+</script>
+</body>
+</html>

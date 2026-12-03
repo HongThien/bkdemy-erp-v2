@@ -1,5 +1,6 @@
 # spec-bo-tro.md — BỔ TRỢ: logic (loại · mức · đề xuất – duyệt · vòng đời case · nội dung ca · theo dõi) (spec #18 của bộ 20 spec)
 
+> **⭐⭐ 03/12/2026 — Thùy chốt BỔ TRỢ THEO NGÀY (§0b): bỏ nhịp tuần của Yếu + Sau giờ, review từng em mỗi ngày ở Hồ sơ học tập, chốt hiệu lực ngay, mức L theo từng hoạt động. §0b là LUẬT ĐÍCH; code / DB chưa build nên §3–§5, §7.1–§7.2 bên dưới vẫn là mô tả hệ đang chạy.**
 > **Trạng thái: THÙY CHỐT 17/11/2026** (trả lời 12 câu — bảng §12.0). Riêng **§7.4 Đuổi CHƯA CHỐT** (Thùy: "cần review lại kỹ hơn"). Thay bản tổng 13/11 (nay ở `_luu-tru/spec-bo-tro-ban-13-11.md` — **§41–§43 xếp lịch của bản đó + `spec-xep-bo-tro-chung.md` CÒN HIỆU LỰC tới khi spec #8 viết xong**).
 > Việc code / DB phát sinh từ quyết định (gỡ trần, gỡ Bổ trợ Hình, L3/L4 vào ca khối, báo động theo tuần…) **chỉ làm khi Thùy ra lệnh** — danh sách §12.0 cột cuối + §12.2.
 > **Gộp từ:** `spec-bo-tro.md` §0–§10 · `spec-xep-bo-tro-chung.md` (chỉ phần mức ↔ đơn vị, ưu tiên trong loại) · `_luu-tru/PLAN-botro-yeu.md` · `_luu-tru/PLAN-botro-yeu-ca.md` ·
@@ -22,6 +23,114 @@
 - **Không quy kết nhân quả** (nguyên tắc từ spec 05/07, còn hiệu lực): không cố chứng minh "khá lên nhờ bổ trợ". Chỉ ghi: trước ca em yếu ở đâu → ca dạy gì → sau ca mastery ra sao. Kết luận về hiệu quả là số tổng hợp nhiều ca.
 - **Pure-derive (CLAUDE §1, §4):** không có bảng việc. "Em cần bù" = vắng mà chưa có buổi bù / chưa ghi không-bù. "Ca đang ở bước nào" suy từ dữ liệu con. Không tạo dòng chờ.
 - **Mọi dữ liệu bổ trợ mang nhãn môn** (CLAUDE §1.6). Hiện chỉ Toán có case (17/11: 100 % case mở là Toán); thao tác phải chạy y hệt cho môn khác.
+
+## 0b. ⭐⭐ BỔ TRỢ THEO NGÀY — Thùy chốt 03/12/2026 (thay nhịp tuần của Yếu + Sau giờ)
+
+> **Trạng thái: LUẬT ĐÍCH đã chốt** (bàn 03/12; mockup `mockups/bo-tro-theo-ngay.html` bản 6 Thùy duyệt "Chốt, ghi spec"). **CODE / DB CHƯA BUILD** — hệ đang chạy vẫn là luật tuần ở §3–§5, §7.1–§7.2.
+> **Đọc thế nào:** thiết kế mới · màn mới · hàm mới của bổ trợ Yếu / Sau giờ ⇒ theo mục này. Sửa lỗi trên luồng đang chạy trước khi build ⇒ theo code đang chạy (§3–§7), **không tự bật luật mới từng mảnh**. Build chỉ khi Thùy ra lệnh (việc ở §0b.8).
+> **Phạm vi:** Yếu ca khối (L2–L4) + Sau giờ (L1). **Bù · Đuổi · Ôn thi không đổi** (§7.3, §7.4, §7.6).
+
+### 0b.1 Vòng mỗi ngày — trưởng khối xem TỪNG em
+- **Mỗi ngày trưởng khối (đúng phạm vi môn × khối) xem Hồ sơ học tập của từng em có hoạt động mới và ghi một kết luận.** Xem hết từng em, không chỉ em có vấn đề — có chủ ý: *"đang muốn rèn luyện: cấp thấp nhất là phải view đến từng học sinh"* (Thùy 03/12). Em có vấn đề thì xem kỹ.
+- **Hoạt động mới** của (em × môn) = thứ xảy ra SAU kết luận gần nhất của em đó: buổi học chính (ET · BTVN được chấm · đánh giá) · ca bổ trợ (yếu · sau giờ · bù · đuổi) · báo động của GV / TA · ghi chú hồ sơ do người khác ghi (§0b.6).
+- **Invariant R-RV** (CLAUDE §4, pure-derive — không bảng việc): ∀ (em × môn) có hoạt động mới ⇒ ∃ kết luận của trưởng khối sau hoạt động đó. Thiếu ⇒ **việc tồn của trưởng khối**, cộng dồn qua ngày; em tồn ghi "từ dd/mm" = ngày của hoạt động mới cũ nhất chưa được xem. Một kết luận xoá hết tồn của em đó.
+- **Kết luận là một dòng thật** (em × môn · người · giờ · loại), chỉ sinh khi người bấm (CLAUDE §1.5):
+  em không có hoạt động đang mở ⇒ **Không cần bổ trợ** | **Chốt bổ trợ** (mở hoạt động, §0b.2) · em đang có hoạt động mở ⇒ **Giữ nguyên** | **Sửa mức / nhóm** | **Huỷ** (có lý do).
+- Em không có hoạt động mới vẫn mở Hồ sơ và chốt được bất kỳ lúc nào.
+- **Số theo dõi việc review** (trưởng bộ môn nhìn, ở Dashboard §0b.5): theo khối — hôm nay đã xem x / y em · tồn (số em, từ ngày nào) · tỉ lệ "xem trong ngày" 7 ngày (hoạt động ngày D có kết luận trong ngày D + 1) · số lần chốt / không cần.
+- Tải đo 03/12 (14 ngày, Toán): mỗi khối trung bình 8–24 em có buổi học mỗi ngày (K9 đỉnh 61) + ~18 lượt ca yếu / sau giờ cả trung tâm.
+
+### 0b.2 Chốt — ở Hồ sơ, hiệu lực NGAY
+- **Chốt ở Hồ sơ học tập, có hiệu lực ngay.** Không còn Nháp → Chốt & gửi → trưởng bộ môn Duyệt / Trả lại. Trưởng bộ môn **hậu kiểm**, không chặn (Thùy 03/12 "Đúng. hiệu lực ngay").
+- **Bỏ nút Bổ trợ trên Dashboard học tập** (Thùy 03/12 "Bỏ"). Dashboard chỉ để nhìn tổng; bấm tên em ⇒ mở Hồ sơ.
+- Popup chốt giữ như hiện tại: **mức L1–L4 · ưu tiên · nhóm bài · ghi chú**; nút cuối là **Chốt — hiệu lực ngay**.
+- **⭐ Nhóm bài: hệ thống ĐỀ XUẤT, người chốt CHỦ ĐỘNG CHỌN** (Thùy 03/12). Danh sách đề xuất xếp thấp nhất trước, kèm lý do (% · số dạng yếu · báo động · đã bổ trợ mấy lần, gần nhất khi nào); **KHÔNG tick sẵn nhóm nào**. Chưa chọn nhóm ⇒ chưa chốt được. (Thay "nhóm yếu tick sẵn" của §4.1.) Xổ từng dạng như hiện tại; **"nhóm quyết, dạng thực thi"** và "hệ gợi ý dạng, người dạy chủ động sửa" giữ nguyên.
+- Mức quyết định đường đi và người dạy như §3: L1 sau giờ (TA) · L2 ca khối (TA) · L3 ca khối (giáo viên) · L4 ca khối (chuẩn bị kỹ + đổi giáo viên).
+
+### 0b.3 Hoạt động bổ trợ — đơn vị mới thay "lượt chốt tuần"
+- **Một hoạt động = một em × một môn × MỘT LẦN chốt (mức + nhóm + ưu tiên) ⇒ MỘT ca.** **Mức L thuộc về hoạt động** — không phải nhãn của em, không thuộc tuần (Thùy 03/12 "Level là theo ca. Sau mỗi ca tự động reset"). "Em đang L mấy" = mức của hoạt động đang mở; không có hoạt động mở ⇒ em không có mức.
+- **Mỗi (em × môn) tối đa MỘT hoạt động đang mở.** "Xong hoạt động nào là đóng hoạt động đấy và mở hoạt động tiếp theo" (Thùy 03/12): ca xong ⇒ hoạt động tự đóng; hôm sau trưởng khối xem kết quả ca trong Hồ sơ rồi quyết có mở hoạt động kế không.
+- **KHÔNG trần · KHÔNG "1 tuần 1 lần" · KHÔNG hạn tự đóng · KHÔNG reset thứ Hai.** Hoạt động nằm đó tới khi diễn ra hoặc có người bấm **Huỷ** (Thùy 03/12 "không còn deadline nữa nên vẫn tồn tại ở đấy, và vẫn có nút Huỷ").
+- **Trạng thái của một hoạt động** (chỉ Xong / Huỷ là lưu; phần còn lại suy từ dữ liệu con):
+
+  | Trạng thái | Nghĩa |
+  |---|---|
+  | Chờ khởi tạo (L1) · Chờ xếp (L2–L4) | Đã chốt, chưa có ca |
+  | Đã xếp · ngày dd/mm | Có ca, chưa diễn ra |
+  | **Chờ xếp lại · lần n** | Em vắng / ca huỷ / PH từ chối ca đã xếp — hoạt động **không đóng**, quay về hàng chờ, hiện số lần đã xếp + lý do lần trước |
+  | Chờ kết quả | Em đã có mặt, chưa nhập test / TA chưa hoàn tất |
+  | Xong | Ca hoàn tất (TA hoàn tất · nhập Đ / C / S) — kết quả đọc từ test + mastery, không ghi "đạt / chưa đạt" (§5 luật 4 giữ) |
+  | Huỷ | Có lý do + người huỷ + giờ |
+
+- **Em vắng ca ⇒ hoạt động ở lại "Chờ xếp lại"** tới khi có người huỷ (Thùy 03/12 đồng ý; em vắng 3 lần vẫn nằm đó, hiện "lần 3"). **Luật 23/11 "mọi huỷ đều mất lượt" hết hiệu lực.**
+- **Huỷ:** người xếp (Lộc) hoặc trưởng khối, **bắt buộc lý do** (danh sách lý do của §5 mục "Huỷ vì không xếp được" giữ); lý do hiện ở Hồ sơ và Danh sách bổ trợ. Em đã có mặt ở ca thì không huỷ được.
+- **Sửa mức / nhóm của hoạt động đang mở:** được, tới lúc em có mặt ở ca.
+- "Chờ N ngày" quá 7 ngày **tô đỏ — chỉ để nhìn**, không tự đóng.
+
+### 0b.4 Xếp
+- **Lịch khối vẫn cố định theo tuần** (#8). Cái đổi là cách xếp: **mỗi ngày Lộc nhận hoạt động mới để xếp** (Thùy 03/12) — hoạt động L2–L4 vừa chốt hiện ngay ở Cần xếp; xếp vào ca khối gần nhất còn chỗ, có thể sang tuần sau.
+- **L1:** hàng chờ Sau giờ = mọi hoạt động L1 đang mở (bỏ điều kiện "duyệt trong tuần này"); ca khởi tạo sau buổi học kế tiếp của lớp. Em vắng ca sau giờ ⇒ quay lại hàng chờ, ghi "lần 2".
+- Đơn vị · suất · phòng · báo phụ huynh · điểm danh ca: không đổi ⇒ #8 `spec-van-hanh-trung-tam.md`.
+
+### 0b.5 Hai màn — mockup `mockups/bo-tro-theo-ngay.html` (bản 6)
+**① Hồ sơ học tập (em × môn)** — Thùy 03/12: "Hồ sơ hiện tại đã ổn, thêm vài cái nhỏ". Bố cục **hai cột thẳng hàng 60 / 40**, giãn hết chiều ngang màn hình:
+
+| Cột trái (60) | Cột phải (40) |
+|---|---|
+| **Mới nhất** (MỚI) — buổi học · buổi bổ trợ · báo động · ghi chú kể từ lần xem trước; mỗi mục một dòng tiêu đề + các card nhỏ (ET, test, tag) | **Kế hoạch đang triển khai** (MỚI) — hoạt động đang mở (mức · ca · trạng thái · các bước Chốt → Xếp → Chờ ca → Có mặt → Kết quả) + nút **kết luận hôm nay** |
+| **Mastery theo nhóm bài** — như hiện tại, vẫn đủ **5 lần đo gần nhất**; nhãn bổ trợ nằm dưới tên nhóm | **Lịch sử bổ trợ** (MỚI) — tóm tắt: Gần nhất · 30 ngày qua mấy ca · sau các ca đó hết yếu x / y dạng + 2 ca gần nhất; **Xem chi tiết ▸** mở popup bảng đầy đủ (mọi hoạt động, gồm cả bù, đuổi, huỷ) |
+| **Ghi chú hồ sơ** (MỚI) — chỉ là chỗ nhập, nằm cuối (§0b.6) | **Từng buổi học** — chỉ **2 tuần gần đây**; mỗi buổi 2 dòng: tên buổi / các card nhỏ `ET 62%` · `BTVN 43%` (màu theo ngưỡng 80 / 50) + card tag khi có (Nộp muộn · Không làm · thái độ). **Không hiện cột điểm danh**; buổi em vắng hiện một card "Vắng · chưa bù / đã bù" thay ET |
+| | **MT theo tháng** — như hiện tại |
+
+- **Bỏ khỏi trang:** khối "Vấn đề cần để ý" · hàng số Chuyên cần / ET / BTVN / MT / Mastery · công tắc 2 tuần / 4 tuần · ô "Bổ trợ 2 tuần" cũ.
+- **Cột học sinh bên trái:** chấm màu như hiện tại + **✓ đã kết luận hôm nay** + nhãn tồn "từ dd/mm"; lọc Cần xem · Đã xem · Cả khối; đầu màn có "Hôm nay đã xem x / y em" và "Tồn từ hôm trước n em".
+
+**② Danh sách bổ trợ** — lá riêng, **tách khỏi hub Bù · Đuổi · Ôn thi** (nghiệp vụ khác nhau). Bốn tab:
+- **Tổng** — dữ liệu thô: **một dòng = một hoạt động** (em × môn × một lần chốt; lần trước là dòng khác), kể cả Xong và Huỷ. Cột: chốt ngày · học sinh · lớp · mức · nhóm · ưu tiên · trạng thái · ca · kết quả · người chốt. Lọc: môn · khối · lớp · mức · trạng thái · khoảng ngày chốt · người chốt · tên. **Chỉ để nhìn** — bấm dòng mở Hồ sơ.
+- **Sau giờ · L1** và **Yếu · L2–L4** — nơi THAO TÁC (khởi tạo ca sau giờ · soạn · in · nhập kết quả; xếp ca khối · trạng thái ca · huỷ). **Bóc từ màn Bổ trợ đang có, chỉ chỉnh giao diện** (Thùy 03/12) — không dựng lại.
+- **Dashboard** — riêng Yếu + Sau giờ: chốt mới hôm qua · đang mở theo trạng thái · chờ quá 7 ngày · số ngày từ chốt đến ca · xong / huỷ 7 ngày · **bảng review hằng ngày của trưởng khối** (§0b.1) · các số theo tuần (Tiến độ · Kết quả · Lấp đầy ca) giữ.
+
+### 0b.6 Ghi chú hồ sơ
+- Chỗ ghi **thông tin ngoài hệ thống** vào hồ sơ của em (ví dụ PH báo ở trường con học kém phần này). Một ghi chú = em × **môn** (CLAUDE §1.6) · nguồn (Phụ huynh · Giáo viên / TA · Khác) · nội dung · người ghi · giờ.
+- **Ghi xong hiện ngay ở khối Mới nhất** — đó mới là chỗ đọc; khối Ghi chú ở cuối chỉ là chỗ nhập + danh sách cũ (Thùy 03/12).
+- Chỉ thêm, không sửa, không xoá (CLAUDE §4 immutable append). Ai mở được Hồ sơ của em thì ghi được.
+- Ghi chú do **người khác** ghi là một hoạt động mới ⇒ em vào hàng cần xem của trưởng khối; ghi chú do chính người review ghi không tự tạo việc tồn cho họ.
+
+### 0b.7 Luật cũ HẾT HIỆU LỰC về đích (code còn chạy tới khi build)
+| Luật cũ | Ở đâu | Thay bằng |
+|---|---|---|
+| Chiều thứ Hai soi Dashboard, chốt bổ trợ tuần | §4.5 · `spec-van-hanh-tuan.md` §1 | Review + chốt hằng ngày ở Hồ sơ (§0b.1–2) |
+| Nháp → Chốt & gửi → trưởng bộ môn Duyệt / Trả lại | §4 | Chốt hiệu lực ngay, trưởng bộ môn hậu kiểm |
+| Nút Bổ trợ trên Dashboard học tập | §2, §4.1, §8 | Chốt chỉ ở Hồ sơ |
+| Nhóm yếu tick sẵn trong popup | §4.1 | Đề xuất, không tick sẵn |
+| Mức thuộc lượt chốt tuần, hết tuần về L0 (17/11) | §3 | Mức thuộc hoạt động, ca xong là hết |
+| Mỗi vòng 1 tuần, reset 00:00 thứ Hai (02/12) · hạn 14 ngày | §5, §7.1 | Không hạn, không reset |
+| Một em một lần xếp / tuần, mọi huỷ đều mất lượt (23/11) | §5 | Vắng / ca huỷ ⇒ Chờ xếp lại; chỉ Huỷ tay mới đóng |
+| 1 tuần bổ trợ 1 lần (17/10) | §5 luật 1 | Không trần; mỗi lúc một hoạt động mở |
+| Hàng chờ Sau giờ chỉ sống trong tuần được duyệt · reset thứ Hai · tự vắng thì huỷ buổi + đóng case (16/11, 21/11) | §7.2 | Hàng chờ = hoạt động L1 đang mở; vắng ⇒ quay lại hàng chờ |
+| Nhãn "Tuần trước chưa xếp được" + nút Đề xuất lại (02/12) | §5 | Không còn — hoạt động chưa xếp vẫn nằm ở Cần xếp |
+
+**Giữ nguyên:** luật đo + phát hiện theo nhóm (§2, `spec-mastery.md`) · thang L1–L4 và người dạy (§3) · ưu tiên Cao / Thường / Thấp · nội dung ca luyện → test, chọn câu, giấy / app (§6) · chỉ TEST tính mastery · case không ghi "đạt / chưa đạt" · điểm danh sau giờ, ai nhập Đ / C / S (§7.2) · **Báo cáo tuần · KPI trưởng khối · Mục tiêu tuần vẫn theo TUẦN** (Thùy 03/12 "Vẫn báo cáo tuần") — số tuần cộng từ các hoạt động trong tuần.
+
+### 0b.8 Việc build (CHỜ LỆNH — chưa làm gì ở code / DB)
+Trước khi thiết kế bảng / hàm: đọc `spec-kien-truc.md` §9 (phiếu 10 câu) + §12.
+1. **Hoạt động + trạng thái:** quyết dùng lại `bo_tro_de_xuat` + `bo_tro_yeu` hay bảng mới; mã gốc bất biến của hoạt động; mỗi (em × môn) một hoạt động mở (ràng buộc DB).
+2. **Kết luận review** (bảng mới, có `mon`, RLS) + hàm hàng review của MỘT trưởng khối (tốn theo một khối — K2) + số review theo khối (bảng tính sẵn nếu > 1–2 s).
+3. **Ghi chú hồ sơ** (bảng mới, có `mon`, append-only, RLS).
+4. **`fn_ho_so_hoc_tap`:** thêm Mới nhất · Kế hoạch đang triển khai · tóm tắt + bảng Lịch sử bổ trợ · ghi chú; bỏ cờ + hàng số khỏi màn (hàm cờ còn dùng cho chấm màu cột học sinh).
+5. **Tắt nhịp tuần** (tắt đăng ký ở bộ điều phối, **không xoá** — Luật xoá): `btyeu_reset_tuan` · `sau_gio_reset_tuan` · `bt_muc_het_tuan` · `btyeu_het_han`; đổi `trg_btyeu_huy_buoi_dong_case` (buổi huỷ ⇒ case về chờ xếp lại, đếm lần); `_btnhe_tu_vang` (vắng ⇒ quay lại hàng chờ); `fn_btnhe_cho` · `fn_btnhe_tao` bỏ điều kiện tuần; mức ở `hs_level` suy từ hoạt động mở.
+6. **Chốt hiệu lực ngay:** một hàm chốt (tính + ghi cùng transaction) thay `fn_btk_luu` → `fn_btk_gui` → `fn_btk_duyet`; `fn_btk_goi_y` bỏ tick sẵn; gỡ nút Bổ trợ ở Dashboard học tập.
+7. **Màn:** Hồ sơ (bố cục §0b.5) · lá Danh sách bổ trợ 4 tab (bóc `BoTroNheScreen` · `XepLichBoTroYeuScreen` · `TrangThaiCaBoTroScreen` · Dashboard từ hub) · hub Bổ trợ còn Đuổi · Bù · Ôn thi · Lịch phòng · Lịch khối.
+8. **Phần theo tuần đọc nguồn mới:** Mục tiêu tuần Phần 2 · `fn_bctk_so` (Vào / Ra · Độ phủ · Hết yếu sau ca) · `fn_bo_tro_dashboard_tuan` · `fn_botro_ket_qua_tuan` · KPI.
+9. **Chuyển tiếp ngày bật:** case / lượt duyệt đang mở ⇒ thành hoạt động đang mở, không mất em nào; đo trước–sau số em đang mở.
+
+### 0b.9 CTO tự suy — Thùy chưa nói ngược (xác nhận lại khi build)
+1. Sửa mức / nhóm của hoạt động đang mở được tới lúc em có mặt; đổi L1 ↔ L2+ khi đã có buổi ⇒ huỷ buổi theo đường cũ, hoạt động giữ.
+2. Báo động của GV / TA khi em đang có hoạt động mở: **không tự thêm dạng vào hoạt động** (trái `trg_btyeu_bao_dong_vao_case` hiện nay) — nó là hoạt động mới, trưởng khối xem rồi tự sửa kế hoạch (cho khớp "người chốt chủ động chọn").
+3. **Mục tiêu tuần Phần 2** = nhóm của hoạt động đang mở lúc công bố + ca bổ trợ đã học trong tuần.
+4. Ba ô tóm tắt Lịch sử bổ trợ tính trên 30 ngày (cùng cửa sổ mastery); em chưa từng bổ trợ ghi "Chưa có hoạt động bổ trợ nào".
+5. Popup liệt kê 5 nhóm thấp nhất (gồm cả nhóm "cần luyện"), mở rộng xem cả danh sách.
+6. **Câu còn mở — Phó khối:** luật 18/11 "Phó khối chỉ soạn NHÁP đề xuất bổ trợ" không còn chỗ đứng khi chốt là hiệu lực ngay. Tạm hiểu: chỉ trưởng khối trở lên (trong phạm vi) được chốt / kết luận; Phó khối xem Hồ sơ + ghi chú. Hỏi Thùy khi build.
 
 ## 1. Các loại bổ trợ
 
@@ -50,6 +159,8 @@
 
 ## 3. Thang mức L1–L4 · ưu tiên · trần
 
+> ⚠ **03/12:** thang mức + người dạy + ưu tiên GIỮ. Riêng "mức thuộc lượt chốt tuần, hết tuần về L0" và "L1 1 ca / tuần" **hết hiệu lực về đích** — mức thuộc từng hoạt động (§0b.3). Phần dưới là hệ đang chạy tới khi build.
+
 **Thang mức (Thùy 11/11; mức sống ở `hs_level` loại `kien_thuc`, mỗi em × môn một dòng; L0 = không có dòng):**
 
 | Mức | Nghĩa | Vào bằng | Ra bằng | Ghi chú |
@@ -73,6 +184,8 @@
 
 ## 4. Đề xuất → duyệt → chốt tuần (Thùy 10/11)
 
+> ⚠ **03/12: HẾT HIỆU LỰC về đích** — thay bằng review hằng ngày + chốt hiệu lực ngay ở Hồ sơ, nhóm không tick sẵn (§0b.1–§0b.2). Mục này còn là mô tả code đang chạy tới khi build; đừng thiết kế gì mới theo nó.
+
 1. **Trưởng khối** (Phòng làm việc › Chất lượng › Dashboard học tập) bấm **Bổ trợ** trên dòng em ⇒ popup: 5 nhóm % thấp nhất (mở rộng được), nhóm yếu tick sẵn, xổ từng dạng (Yếu / Cần luyện / Đạt / Chưa đo + % + số lần). Chọn **nhóm · mức L1–L4 · ưu tiên · ghi chú** ⇒ Lưu = dòng **nháp** (`bo_tro_de_xuat`; mỗi em × môn một dòng sống).
 2. **Chốt & gửi** cả khối ⇒ `cho_duyet`.
 3. **Trưởng bộ môn** (Chất lượng › Danh sách bổ trợ): **Duyệt** hoặc **Trả lại** (bắt buộc lý do). Trạng thái dòng: `nhap` → `cho_duyet` → `da_duyet` | `tra_lai` | `huy`. Mọi đổi trạng thái tự ghi `bo_tro_de_xuat_log` (trigger).
@@ -84,6 +197,8 @@
 - Số (17/11): đã duyệt mọi thời L1 208 · L2 73 · L3 1; **tuần này** đã duyệt L1 82 · L2 36 · L3 1, chờ duyệt 21, nháp 2.
 
 ## 5. Vòng đời một case Yếu · cách KẾT LUẬN
+
+> ⚠ **03/12: vòng đời theo TUẦN hết hiệu lực về đích** — reset thứ Hai, "một lần xếp / tuần, mọi huỷ đều mất lượt", hạn 14 ngày, nhãn "Tuần trước chưa xếp được" đều thay bằng vòng đời hoạt động ở §0b.3 (không hạn, vắng ⇒ chờ xếp lại, chỉ Huỷ tay mới đóng). **Giữ:** không retest · không danh sách Theo dõi · case không ghi "đạt / chưa đạt" (luật 2–7 dưới). Mục này còn là mô tả code đang chạy tới khi build.
 
 **Vòng đời (case `bo_tro_yeu`, trạng thái lưu chỉ `dang_xu` → `hoan_thanh`; bước giữa là suy ra):**
 
@@ -149,6 +264,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 - Huỷ buổi ⇒ case đóng, không về Cần xếp (§5, Thùy 23/11). Đo 23/11 trước khi áp: 14 case `dang_xu` (đều L2+) đã có buổi huỷ và không còn buổi sống — migration KHÔNG đụng dòng cũ; đóng chúng là việc riêng chờ Thùy.
 
 ### 7.2 Sau giờ (L1) — Thùy 11/11 → 16/11
+> ⚠ **03/12:** "hàng chờ chỉ sống trong tuần được duyệt · 1 lần / em / tuần · vắng không bù · reset thứ Hai" **hết hiệu lực về đích** — hàng chờ = mọi hoạt động L1 đang mở, em vắng quay lại hàng chờ (§0b.3–§0b.4). Tài liệu giấy, chọn câu, điểm danh, ai nhập Đ / C / S, sửa trong 7 ngày: GIỮ.
 - **Hàng chờ** = em có đề xuất **mới nhất** là L1 đã duyệt **trong tuần này**, chưa có ca sau giờ tuần này (`fn_btnhe_cho`). **1 lần / em / tuần.** Vắng không bù. Không qua Lộc, không suất.
 - **Reset thứ Hai** (Thùy 16/11, **chỉ** Sau giờ — ca khối không reset): 0h mỗi ngày bộ điều phối chạy `_btnhe_reset_tuan` (sổ `sau_gio_reset_tuan`): huỷ buổi sau giờ chưa thực hiện của tuần cũ, case sau giờ đóng `bo`. Không xoá dòng.
 - **Khởi tạo ca** (GV / OPS, `fn_btnhe_tao`): lớp → em đã duyệt → buổi học sắp tới; ca bắt đầu lúc buổi tan, cùng phòng. Bị chặn nếu em không có lượt chốt L1 trong đúng tuần của ngày ca.

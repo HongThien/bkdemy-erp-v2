@@ -75,6 +75,8 @@
 
 ## 3. Xếp lịch bổ trợ
 
+> ⚠ **Thùy 03/12 — bổ trợ theo NGÀY (`spec-bo-tro.md` §0b.3–§0b.4; đích, code chưa build):** **Lịch khối vẫn cố định theo tuần**, Lộc vẫn chốt Lịch khối đầu tuần. Cái đổi: (1) danh sách Cần xếp nhận em mới **mỗi ngày** (trưởng khối chốt ở Hồ sơ là hiện ngay), xếp vào ca khối gần nhất còn chỗ; (2) em vắng / ca huỷ / PH từ chối ⇒ **quay lại Cần xếp, ghi "lần n"** — không còn "mất lượt, đóng case"; (3) không hạn, không reset thứ Hai — em nằm ở Cần xếp tới khi được xếp hoặc Lộc / trưởng khối bấm **Huỷ** kèm lý do; (4) hàng chờ Sau giờ = mọi em L1 đang mở, không giới hạn trong tuần.
+
 > Ai được bổ trợ, mức nào, dạy gì, kết thúc thế nào ⇒ `spec-bo-tro.md`. Mục này chỉ nói **xếp vào đâu, lúc nào, ai đứng, tốn bao nhiêu sức TA, báo phụ huynh thế nào.**
 
 ### 3.1 Bản đồ xếp theo loại

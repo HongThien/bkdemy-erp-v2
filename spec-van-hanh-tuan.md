@@ -18,6 +18,8 @@ Mọi bước đọc chung **một bộ dữ liệu** (ca TKB · buổi giáo tr
 
 ## 1. Nhịp tuần (giờ VN; tuần = thứ Hai → Chủ nhật)
 
+> ⚠ **Thùy 03/12 — BỔ TRỢ KHÔNG CÒN CHỐT THEO TUẦN** (`spec-bo-tro.md` §0b): việc "chiều T2 soi Dashboard học tập, chốt bổ trợ tuần" và dòng "T2 · Trang chốt tuần bổ trợ" ở bảng dưới **hết hiệu lực về đích** — trưởng khối review từng em mỗi ngày ở Hồ sơ học tập và chốt hiệu lực ngay. **Công bố Mục tiêu tuần · Báo cáo tuần · KPI vẫn theo tuần**, số cộng từ các hoạt động bổ trợ trong tuần. Code chưa build ⇒ bảng dưới còn đúng với hệ đang chạy.
+
 | Lúc | Ai | Việc | Ở đâu | Ra gì |
 |---|---|---|---|---|
 | **Thứ Sáu, buổi họp** | Trưởng khối (cả đội GV cùng soạn) | Điền **Giáo trình tuần sau**: mỗi ca TKB T2→CN học buổi nào, nhóm › dạng nào (Hình: bài học + mô hình). Bấm **Gửi duyệt** | Phòng trưởng khối › 📅 Giáo trình tuần (§3) | `gtt_ca` · `gtt_duyet(gui)` |
@@ -172,6 +174,8 @@ Builder giáo trình CỦA LỚP ───────────────�
 ---
 
 ## 4. MỤC TIÊU TUẦN của học sinh (luật nghiệp vụ)
+
+> ⚠ **Thùy 03/12 (`spec-bo-tro.md` §0b):** nguồn **Phần 2 · Ôn tập** sẽ đổi khi build bổ trợ theo ngày — không còn "lượt chốt bổ trợ duyệt trong tuần của tờ", mà là nhóm của **hoạt động bổ trợ đang mở lúc công bố + ca bổ trợ đã học trong tuần** (CTO suy, §0b.9 mục 3 — xác nhận khi build). Tờ vẫn theo tuần.
 
 > Chi tiết kỹ thuật, quyết định build, nhật ký: **§4.7 bên dưới** (gộp từ `spec-muc-tieu-tuan.md` 17/11). Mockup đã duyệt: canvas "Mục tiêu tuần — mockup".
 > Trạng thái: **đã build + chạy** (mig `202611131000`, ERP · app HS · app PH); 16/11 thêm khoá kế hoạch / nháp · công bố / dạng (mig `1713` · `1844`).

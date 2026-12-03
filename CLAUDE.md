@@ -343,7 +343,9 @@
 - **`spec-v1-app-hs.md` — ĐỌC BẮT BUỘC trước khi làm BẤT KỲ việc gì trên app HS** (Thùy chốt 01/10): release V1.0 = 8 hạng mục (tutorial · chuỗi + nhiệm vụ ·
   Thế giới BK · Rank · UI "Giải cứu thế giới — đánh quái vật" 100% · ≥2 style · game tổ hợp · góp ý/báo lỗi) · **màn NGANG trước** (cấp 1–2 dùng iPad/PC) ·
   "lượt học thật" (≥5/10) là nền chung cho chuỗi/nhiệm vụ/game · bản đồ phiêu lưu: chủ đề = lục địa, chuyên đề = khu vực, dạng = màn, cụm = quái.
-- **`spec-bo-tro.md` — ĐỌC BẮT BUỘC trước khi sửa luồng BỔ TRỢ (yếu · sau giờ · bù · đuổi · ôn thi).** Thùy chốt 17/11 (viết lại, chỉ LOGIC):
+- **`spec-bo-tro.md` — ĐỌC BẮT BUỘC trước khi sửa luồng BỔ TRỢ (yếu · sau giờ · bù · đuổi · ôn thi).**
+  **⭐⭐ Thùy chốt 03/12 — BỔ TRỢ THEO NGÀY (§0b, LUẬT ĐÍCH, code / DB CHƯA build):** trưởng khối review TỪNG em mỗi ngày ở Hồ sơ học tập (em có hoạt động mới chưa kết luận = việc tồn) · chốt ở Hồ sơ, hiệu lực ngay, không qua duyệt · hệ đề xuất nhóm, người chốt tự chọn (không tick sẵn) · một hoạt động = em × môn × một lần chốt → một ca, **mức L thuộc hoạt động** · không trần, không hạn, không reset thứ Hai · em vắng ⇒ chờ xếp lại, chỉ Huỷ tay mới đóng · Danh sách bổ trợ = lá riêng 4 tab, tách khỏi Bù · Đuổi · Ôn thi · báo cáo tuần / KPI vẫn theo tuần. Thiết kế mới theo §0b; hệ đang chạy còn theo luật tuần dưới đây tới khi có lệnh build (§0b.8). Mockup: `mockups/bo-tro-theo-ngay.html`.
+  Thùy chốt 17/11 (viết lại, chỉ LOGIC — phần "theo tuần" bên dưới là hệ đang chạy):
   phát hiện theo nhóm yếu (luật đo ở `spec-mastery.md`) · mức **L1 sau giờ (TA) · L2 ca khối (TA) · L3 ca khối (giáo viên) · L4 ca khối (chuẩn bị kỹ + đổi giáo viên)** — L2–L4 xếp cùng một đường ·
   **KHÔNG còn trần** 70/20 · **đã BỎ Bổ trợ Hình và Khẩn cấp** · mức thuộc lượt chốt tuần (hết tuần về L0) · case không ghi "đạt/chưa đạt" (đọc từ mastery) · 1 tuần 1 lần, retest HOLD ·
   ca = luyện → test, trên app MCQ trước rồi trả lời ngắn, **in giấy = in được MỌI loại câu (Thùy 21/11, cả Hình)**, 📱 app / 📄 giấy · hệ gợi ý dạng, người dạy chủ động sửa · báo động GV/TA hiện theo tuần ở màn duyệt của trưởng khối. **§7.4 Đuổi CHƯA chốt** (chờ review).
