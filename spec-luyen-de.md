@@ -2,7 +2,7 @@
 
 > **Trạng thái: NHÁP 04/12/2026 — CHỜ THÙY DUYỆT. CHƯA build gì (không code, không migration).**
 > Nguồn: Thùy nêu đích + trả lời ba vòng hỏi ngày 04/12 (bảng §14). Chỗ CTO tự suy ghi ở §12; chỗ còn chờ Thùy ở §13.
-> Mockup: `mockups/luyen-de-k12.html` (5 màn: phiếu tô · Bài tập bổ trợ · màn chính + Luyện đề · trợ giảng · khối thêm ở Hồ sơ).
+> Mockup: `mockups/luyen-de-k12.html` (5 màn: làm đề — tô trả lời ngắn · Bài tập bổ trợ · màn chính + Luyện đề · trợ giảng · khối thêm ở Hồ sơ).
 > Spec liên quan — **không chép lại, lệch thì spec đó đúng cho phần của nó**: đề thi / giao đề / phát hành `spec-builder.md` §8, §10 ·
 > bổ trợ theo ngày `spec-bo-tro.md` §0b · lần đo, ngưỡng `spec-mastery.md` · việc trợ giảng `spec-tro-giang.md` · thời khoá biểu, điểm danh `spec-van-hanh-trung-tam.md` · app học sinh `spec-v1-app-hs.md`, `design/STYLE-HS.md`.
 
@@ -23,7 +23,7 @@ Làm đề (trên lớp · BTVN) ──► máy chấm từng câu ──► l�
                                                           chưa ra thì mang lên buổi bổ trợ của lớp
 ```
 
-Ba thứ khác các lớp còn lại: **(1)** tài liệu trên lớp là đề thi, em trả lời bằng **phiếu tô trên điện thoại**, máy chấm, không ai nhập điểm;
+Ba thứ khác các lớp còn lại: **(1)** tài liệu trên lớp là đề thi, em trả lời **trên điện thoại** (trả lời ngắn tô như phiếu giấy), máy chấm, không ai nhập điểm;
 **(2)** bổ trợ là **bài tập phải làm, tự làm**, không xếp ca; **(3)** app học sinh chỉ còn các ô phục vụ vòng lặp này.
 
 ## 1. "Lớp ở giai đoạn luyện đề"
@@ -48,21 +48,21 @@ Chỉ dùng **đề khuôn Bộ 3 phần** (Thùy: *"Chỉ dùng form chuẩn"*)
 | Tính vào đo | **Có — như bài test** | **Có — như BTVN** | **Không** (Thùy: *"tự làm không tính"*) — chỉ ghi nhận điểm, hiện mờ ở Hồ sơ |
 | In giấy | In đề từ bản gán vào buổi (như hiện tại) | như trái | không |
 
-- Cả ba đường dùng **một màn phiếu tô** (§3). Trên lớp em vẫn có đề giấy để quen tay, nhưng **trả lời trên điện thoại**; không còn phiếu giấy, **không làm chấm từ file scan** (Thùy: *"Không làm giấy nữa"*).
+- Cả ba đường dùng **một màn làm đề** (§3). Trên lớp em vẫn có đề giấy để quen tay, nhưng **trả lời trên điện thoại**; không còn phiếu giấy, **không làm chấm từ file scan** (Thùy: *"Không làm giấy nữa"*).
 - Một lần nộp. Không "làm lại để lấy điểm"; xem lại đề + lời giải thì lúc nào cũng được.
 - Em vắng buổi luyện đề ⇒ nghĩa vụ bù như mọi buổi thường (R-BU, không đổi). Cách bù một buổi luyện đề: §13 câu 1.
 
-## 3. Phiếu tô
+## 3. Cách nhập trên màn làm đề
 
-> Thùy 04/12: *"Thay vì việc điền số trả lời ngắn như thông thường thì mỗi câu sẽ hiện cái tô màu giống hệt tô trên giấy."*
+> Thùy 04/12: *"Thay vì việc điền số trả lời ngắn như thông thường thì mỗi câu sẽ hiện cái tô màu giống hệt tô trên giấy."* · *"Chỉ cần khác biệt chỗ trả lời ngắn thôi. Và khi học sinh click vào chỗ nhập thì mới hiện ra cái nhập."*
 
-- **Hai cách xem, một dữ liệu:** *Phiếu* (cả 22 câu trên một màn cuộn, giống tờ phiếu — dùng trên lớp khi có đề giấy) và *Đề* (từng câu kèm ô tô ngay dưới — dùng ở nhà). Tô ở đâu cũng là một.
-- **Phần I:** mỗi câu bốn ô tròn A B C D, tô một. **Phần II:** mỗi ý a–d hai ô Đ / S. **Phần III:** mỗi câu một lưới 4 cột; mỗi cột tô một ô trong các hàng `−` · `,` · `0`–`9`;
-  dấu `−` chỉ có ở cột 1, dấu `,` chỉ ở cột 2–3 (đúng phiếu của Bộ và đúng luật `_de_thi_hop_le_4o` đang chạy). Phía trên lưới có 4 ô hiện ký tự vừa tô.
-- Bấm lại ô đang tô = bỏ tô. Đổi đáp án tự do tới lúc nộp.
-- **Mỗi lần tô lưu ngay lên máy chủ**; thoát app, hết pin, đổi máy vẫn còn bài. Đầu màn có "Đã tô n / 22"; còn câu trống thì hỏi lại một lần trước khi nộp.
+- **Giữ màn làm đề đang chạy.** Phần I (nút A–D) và Phần II (nút Đúng / Sai từng ý) **không đổi gì**. Không làm tờ phiếu gom cả 22 câu (bản nháp đầu có, Thùy bỏ 04/12).
+- **Chỉ Phần III đổi:** mỗi câu có 4 ô đáp số như hiện tại; em **bấm vào 4 ô thì tấm tô mới hiện lên** từ dưới màn (thay bàn phím số 0–9 đang dùng), câu hỏi vẫn nhìn thấy phía trên. Chưa bấm thì màn không có gì mới.
+- **Tấm tô** = lưới 4 cột như phiếu của Bộ; mỗi cột tô một ô trong các hàng `−` · `,` · `0`–`9`; dấu `−` chỉ có ở cột 1, dấu `,` chỉ ở cột 2–3 (đúng luật `_de_thi_hop_le_4o` đang chạy). Tô tới đâu 4 ô đáp số hiện tới đó. Bấm lại ô đang tô = bỏ tô; nút **Xoá** bỏ hết; nút **Xong** đóng tấm.
+- Dữ liệu lưu và cách chấm của Phần III **không đổi** (vẫn là chuỗi 4 ký tự, so bằng `fn_tln_normalize`) — chỉ đổi cách nhập.
+- Đổi đáp án tự do tới lúc nộp. **Mỗi lần chọn / tô lưu ngay lên máy chủ** (đã có); thoát app, hết pin, đổi máy vẫn còn bài. Còn câu trống thì hỏi lại một lần trước khi nộp.
 - Thứ tự câu, đáp án giống hệt đề giấy, không xáo (luật 29/09).
-- **Em không có máy hôm đó:** trợ giảng mở đúng tờ phiếu này trên ERP và tô thay theo bài giấy của em; bài ghi rõ người nhập thay.
+- **Em không có máy hôm đó:** trợ giảng mở đúng màn làm đề này trên ERP và nhập thay theo bài giấy của em; bài ghi rõ người nhập thay.
 - Sau nộp: điểm thang 10 · điểm từng phần · từng câu đúng / sai (Phần II hiện từng ý) · bấm câu mở lời giải.
 
 ## 4. Buổi luyện đề
@@ -164,20 +164,20 @@ Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây
 
 **Đã có sẵn — dùng lại, không dựng mới**
 - Màn làm đề kiểu thi `LamET`: lưu từng câu lên máy chủ ngay khi chọn (`luuDapAnET`), đồng hồ từ `bai_lam.bat_dau_at`, nộp + chấm ở máy chủ (`et_nop` → `_et_cham`: Đ/S bậc 0,1 / 0,25 / 0,5 / 1; trả lời ngắn so `fn_tln_normalize`), trigger chặn sửa sau nộp / quá giờ.
-- Ô 4 ký tự của Phần III (`kieu_nhap='phieu_4o'`, component `ONhap4O`) — phiếu tô là **giao diện mới cho đúng dữ liệu này**, cách chấm không đổi.
+- Ô 4 ký tự của Phần III (`kieu_nhap='phieu_4o'`, component `ONhap4O` — 4 ô + bàn phím 1–9 · − · 0 · phẩy) — tấm tô **thay bàn phím của đúng component này**; dữ liệu và cách chấm không đổi.
 - `fn_de_thi_mo` (lượt thi `bai_test.loai='de_thi'`, đã tính đo kênh test) · `fn_de_thi_gan` (bản gán vào buổi, in được) · `fn_de_thi_ket_qua` · `fn_de_thi_thu_bai` · `fn_de_thi_diem_cua_toi`.
 - Thi thử cá nhân `bai_test.loai='thi_thu'` (`fn_hs_thi_thu_bat_dau`, đang dùng ở Ôn thi) — **đã không tính mastery** ⇒ nền cho Thư viện.
 - Hệ đề xuất nhóm `fn_btk_goi_y` · popup chốt `BoTroPopup` · quyền chốt `_bt_duoc_chot` · bộ chọn câu `_btyeu_chon_cau_khac` (không phụ thuộc ca, gọi được cho em × dạng).
 - Loại buổi khác `thuong` vốn không sinh việc ET / BTVN / bù ⇒ buổi bổ trợ của lớp chỉ cần một loại buổi mới.
 - Công tắc tính năng theo lớp (`tinh_nang_lop`) và danh sách ô theo cấp trong `HocSinhApp.tsx`.
 
-**Đợt 1 — Phiếu tô + luyện đề trên lớp**
+**Đợt 1 — Tấm tô trả lời ngắn + luyện đề trên lớp**
 1. Thuộc tính giai đoạn của lớp (+ vết) và màn bật / tắt.
 2. Giao *Trên lớp* cho lớp luyện đề: một lượt gọi tạo cả bản gán vào buổi (để in) lẫn lượt thi có đồng hồ, **không khoá đáp án sau nộp** (hiện `fn_de_thi_mo` mặc định khoá).
-3. BTVN từ đề: làm kiểu "cả đề rồi nộp" bằng phiếu tô nhưng vẫn là BTVN khi tính đo (hiện BTVN đi màn `LamBai`, chấm từng câu ở client) ⇒ cần tách "cách làm" khỏi "loại bài".
-4. Component phiếu tô (hai cách xem) thay ô nhập trong màn làm đề; màn kết quả theo phần.
+3. BTVN từ đề: làm kiểu "cả đề rồi nộp" trên màn làm đề kiểu thi nhưng vẫn là BTVN khi tính đo (hiện BTVN đi màn `LamBai`, chấm từng câu ở client) ⇒ cần tách "cách làm" khỏi "loại bài".
+4. Tấm tô 4 cột thay bàn phím trong `ONhap4O` (bấm vào ô mới hiện); Phần I, II giữ nguyên; màn kết quả theo phần.
 5. `fn_viec_buoi_thuong_loc`: buổi có bài đề trên lớp ⇒ bỏ việc ET; BTVN là đề ⇒ bỏ việc chấm BTVN.
-6. Trợ giảng tô thay (hàm ghi thay có vết) · màn theo dõi trong buổi.
+6. Trợ giảng nhập thay (hàm ghi thay có vết) · màn theo dõi trong buổi.
 7. Kho đề thi: chặn giao đề không đúng khuôn / đáp số không tô được 4 ô.
 
 **Đợt 2 — Bài tập bổ trợ**
@@ -207,7 +207,7 @@ Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây
 7. Câu bỏ trống không tính là lần đo sai (§5).
 8. Màu số ngày treo 5 / 9 ngày (§8) chỉ để nhìn.
 9. Buổi không giao đề vẫn là buổi thường có ET (§4).
-10. Trợ giảng tô thay khi em không có máy (§3).
+10. Trợ giảng nhập thay khi em không có máy (§3).
 
 ## 13. Việc chờ Thùy
 
@@ -223,6 +223,7 @@ Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây
 | Hỏi | Thùy trả lời |
 |---|---|
 | Làm trên giấy hay app | *"Trên lớp vẫn đang tô giấy cho quen tay. Nhưng vẫn làm luồng điền thẳng trên điện thoại."* · *"Khả năng chuyển hết về việc làm trên điện thoại đi… mỗi câu sẽ hiện cái tô màu giống hệt tô trên giấy."* |
+| Cách nhập | *"Chỉ cần khác biệt chỗ trả lời ngắn thôi. Và khi học sinh click vào chỗ nhập thì mới hiện ra cái nhập."* ⇒ Phần I, II giữ nút đang chạy; bỏ tờ phiếu gom 22 câu của bản nháp đầu |
 | Chấm từ scan | *"Không làm giấy."* ⇒ bỏ hẳn yêu cầu chấm tự động từ file scan nêu lúc đầu |
 | Đề ở nhà | Có, cũng nhập trên điện thoại |
 | ET, MT | *"Không còn ET MT nếu là luyện đề."* |
@@ -235,4 +236,4 @@ Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây
 | Thư viện | Có thư viện làm ở nhà · *"tự làm không tính"* |
 | Sổ tay | *"Bỏ sổ tay cũ. Sắp tới có sổ tay mới rồi."* |
 | Giải trí, xu… | *"Không cần hiển thị thôi chứ không bỏ tính toán."* |
-| Thứ tự làm | Phiếu tô + luyện đề trên lớp → Bài tập bổ trợ → dọn app + Hồ sơ Đúng/Sai |
+| Thứ tự làm | Tấm tô trả lời ngắn + luyện đề trên lớp → Bài tập bổ trợ → dọn app + Hồ sơ Đúng/Sai |

@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<title>Mockup — Luyện đề khối 12 (phiếu tô · bài tập bổ trợ · app gọn)</title>
+<title>Mockup — Luyện đề khối 12 (làm đề · bài tập bổ trợ · app gọn)</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root{--bg:#f5f5f7;--line:#e5e7eb;--hair:#eef0f4;--txt:#1e293b;--mut:#64748b;--dim:#94a3b8;
@@ -50,7 +50,7 @@
   .may{width:384px;flex-shrink:0}
   .may>h3{margin:0 0 6px;font-size:13px;font-weight:650;color:var(--txt)}
   .may>p{margin:0 0 8px;color:var(--mut);font-size:12px;min-height:34px}
-  .mh{height:770px;overflow:auto;border-radius:34px;border:8px solid #0b0f20;background:var(--sk-bg);color:var(--sk-ink);padding:16px 14px 24px;font-size:13.5px;scrollbar-width:thin}
+  .mh{position:relative;height:770px;overflow:auto;border-radius:34px;border:8px solid #0b0f20;background:var(--sk-bg);color:var(--sk-ink);padding:16px 14px 24px;font-size:13.5px;scrollbar-width:thin}
   .mh h4{margin:0;font-size:17px;font-weight:700}
   .mh .phu{color:var(--sk-mut);font-size:12px}
   .mh .dau{display:flex;align-items:center;gap:10px;margin-bottom:10px}
@@ -75,25 +75,25 @@
   .bb.on{background:var(--sk-ink);border-color:var(--sk-ink);color:var(--sk-bg)}
   .bb.nho{width:19px;height:19px;font-size:9.5px;border-width:1.3px}
   .bb.tat{visibility:hidden}
-  .p1{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
-  .p1 .h{display:flex;align-items:center;gap:7px}
-  .p1 .h i,.p2 .h i{font-style:normal;width:20px;text-align:right;font-weight:700;color:var(--sk-mut);font-size:12.5px}
-  .p2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .p2 .o{border:1px solid var(--sk-line);border-radius:12px;padding:7px 9px}
-  .p2 .o>b{display:flex;font-size:12px;margin-bottom:4px}
-  .p2 .o>b span{margin-left:auto;display:flex;gap:9px;font-weight:600;color:var(--sk-mut);font-size:10.5px}
-  .p2 .h{display:flex;align-items:center;gap:9px;margin:3px 0}
-  .p2 .h i{width:auto;flex:1;text-align:left}
-  .p3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-  .p3 .o{border:1px solid var(--sk-line);border-radius:12px;padding:6px 5px 8px;text-align:center}
-  .p3 .o>b{font-size:12px;display:block;margin-bottom:4px}
-  .p3 .viet{display:flex;gap:3px;justify-content:center;margin-bottom:5px}
-  .p3 .viet u{text-decoration:none;width:19px;height:22px;border:1px solid var(--sk-line);border-radius:4px;font-weight:700;font-size:13px;line-height:20px;background:var(--sk-sur)}
-  .p3 .luoi{display:grid;grid-template-columns:repeat(4,19px);gap:3px;justify-content:center}
-  .p3.lon{grid-template-columns:1fr}
-  .p3.lon .luoi{grid-template-columns:repeat(4,30px);gap:5px}
-  .p3.lon .bb.nho{width:30px;height:30px;font-size:13px}
-  .p3.lon .viet u{width:30px;height:34px;line-height:32px;font-size:18px}
+  .bb.to{width:27px;height:27px;font-size:12.5px}
+  .lc{border:1px solid var(--sk-line);border-radius:11px;padding:8px 11px;margin-top:6px;cursor:pointer}
+  .lc b{color:var(--sk-acc);margin-right:4px}
+  .lc.on{background:var(--sk-acc);color:var(--sk-acc-ink)}
+  .lc.on b{color:var(--sk-acc-ink)}
+  .ds{display:flex;align-items:center;gap:6px;padding:6px 0;border-top:1px solid var(--sk-line)}
+  .ds span{flex:1;font-size:13px}
+  .ds b{padding:4px 9px;border-radius:9px;border:1px solid var(--sk-line);font-size:12px;font-weight:650;color:var(--sk-mut);cursor:pointer}
+  .ds b.on{background:var(--sk-acc);color:var(--sk-acc-ink);border-color:var(--sk-acc)}
+  .tln{display:flex;align-items:center;gap:5px;cursor:pointer;padding:6px;margin:-2px -6px -6px;border-radius:12px}
+  .tln u{text-decoration:none;width:38px;height:44px;border:1.5px solid var(--sk-line);border-radius:9px;font-weight:700;font-size:21px;line-height:42px;text-align:center;background:var(--sk-bg)}
+  .tln i{font-style:normal;color:var(--sk-mut);font-size:12px;margin-left:6px}
+  .tln.chon{background:var(--sk-sur2)}
+  .tln.chon u{border-color:var(--sk-acc)}
+  .tam{position:sticky;bottom:-24px;margin:14px -14px -24px;background:#232c56;border-top:1px solid var(--sk-acc);border-radius:20px 20px 0 0;padding:12px 14px 20px;box-shadow:0 -12px 30px rgba(0,0,0,.45);z-index:3}
+  .tam-dau{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+  .tam-dau b{flex:1;font-size:14px}
+  .tam-dau .snut{padding:6px 14px}
+  .tam .luoi{display:grid;grid-template-columns:repeat(4,27px);gap:4px 22px;justify-content:center}
   .de{font-size:14px;line-height:1.55;margin:4px 0 10px}
   .dong{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--sk-line)}
   .dong:last-child{border-bottom:0}
@@ -114,7 +114,7 @@
 <div class="wrap">
 
 <div class="man-chon">
-  <button class="on" data-m="m1">📱 Phiếu tô — làm đề</button>
+  <button class="on" data-m="m1">📱 Làm đề — tô trả lời ngắn</button>
   <button data-m="m2">📱 Bài tập bổ trợ</button>
   <button data-m="m3">📱 Màn chính + Luyện đề</button>
   <button data-m="m4">🖥 Trợ giảng — nhóm đang treo</button>
@@ -123,42 +123,57 @@
 
 <!-- ============ M1: PHIẾU TÔ ============ -->
 <section id="m1">
-  <div class="note"><b>Phiếu tô trên điện thoại</b> — thay phiếu giấy. Bấm vào ô tròn để tô (mockup bấm được). Cùng một màn cho đề <b>trên lớp</b> (có đồng hồ, nộp mới hiện đáp án), đề <b>BTVN</b> và đề <b>thư viện</b>. Trả lời ngắn tô 4 cột như phiếu của Bộ: dấu − chỉ ở cột 1, dấu phẩy chỉ ở cột 2–3.</div>
+  <div class="note"><b>Màn làm đề</b> — giữ màn đang chạy. <b>Phần I, Phần II không đổi</b> (nút A–D, nút Đúng / Sai). <b>Chỉ Phần III đổi:</b> em bấm vào 4 ô đáp số thì <b>tấm tô</b> mới hiện lên (thay bàn phím số hiện tại), tô 4 cột như phiếu của Bộ — dấu − chỉ ở cột 1, dấu phẩy chỉ ở cột 2–3. Cùng một màn cho đề <b>trên lớp</b>, <b>BTVN</b> và <b>thư viện</b>.</div>
   <div class="day">
     <div class="may">
-      <h3>① Xem kiểu PHIẾU <span class="moi">MỚI</span></h3>
-      <p>Trên lớp em nhìn đề giấy, điện thoại chỉ là tờ phiếu. Cả 22 câu trên một màn cuộn.</p>
-      <div class="mh" id="phieu">
+      <h3>① Màn làm đề — như đang chạy</h3>
+      <p>Chưa bấm vào ô đáp số thì không có gì mới trên màn. Bấm thử 4 ô ở câu 1, câu 2 Phần III.</p>
+      <div class="mh" data-may>
         <div class="dau"><span class="lui">‹</span><div><h4>Đề số 9 · Sở Hà Nội 2026</h4><div class="phu">12A1 · Bài trên lớp · 04/12</div></div></div>
-        <div class="thanh"><span class="dongho">67:12</span><span class="phu" id="dem">Đã tô 0 / 22</span><span class="sseg"><b>Đề</b><b class="on">Phiếu</b></span></div>
-        <div class="phan">Phần I · chọn A B C D <span>12 câu × 0,25</span></div>
-        <div class="p1" id="p1"></div>
-        <div class="phan">Phần II · Đúng / Sai từng ý <span>4 câu · 0,1 – 0,25 – 0,5 – 1</span></div>
-        <div class="p2" id="p2"></div>
-        <div class="phan">Phần III · trả lời ngắn <span>6 câu × 0,5</span></div>
-        <div class="p3" id="p3"></div>
+        <div class="thanh"><span class="dongho">67:12</span><span class="phu">Đã làm 14 / 22</span></div>
+        <div class="phan">Phần I <span>không đổi</span></div>
+        <div class="sthe">
+          <span class="shuy">Câu 12 · 0,25</span>
+          <div class="de">Đồ thị hàm số y = (2x − 1)/(x + 3) có tiệm cận ngang là đường thẳng</div>
+          <div class="lc"><b>A.</b> y = −3</div><div class="lc on"><b>B.</b> y = 2</div><div class="lc"><b>C.</b> x = −3</div><div class="lc"><b>D.</b> y = −1/3</div>
+        </div>
+        <div class="phan">Phần II <span>không đổi</span></div>
+        <div class="sthe">
+          <span class="shuy">Câu 1 · tối đa 1 điểm</span>
+          <div class="de">Cho hàm số y = x³ − 3x + 1.</div>
+          <div class="ds"><span>a) Hàm số đồng biến trên (1; +∞)</span><b class="on">Đúng</b><b>Sai</b></div>
+          <div class="ds"><span>b) Giá trị cực đại bằng 3</span><b class="on">Đúng</b><b>Sai</b></div>
+          <div class="ds"><span>c) Đồ thị cắt trục hoành tại 2 điểm</span><b>Đúng</b><b class="on">Sai</b></div>
+          <div class="ds"><span>d) Tiếp tuyến tại x = 0 có hệ số góc −3</span><b>Đúng</b><b>Sai</b></div>
+        </div>
+        <div class="phan">Phần III <span>bấm vào 4 ô để tô</span></div>
+        <div class="sthe" style="margin-bottom:10px">
+          <span class="shuy">Câu 1 · 0,5</span>
+          <div class="de">Giá trị nhỏ nhất của hàm số y = x² + 5x + 3,75 trên ℝ bằng bao nhiêu?</div>
+          <div class="tln" data-ten="Câu 1" data-v="−2,5"></div>
+        </div>
+        <div class="sthe">
+          <span class="shuy">Câu 2 · 0,5</span>
+          <div class="de">Có bao nhiêu cách xếp 4 bạn vào một hàng ngang sao cho An và Bình đứng cạnh nhau?</div>
+          <div class="tln" data-ten="Câu 2" data-v=""></div>
+        </div>
         <div style="margin-top:16px"><span class="snut chinh to">Nộp bài</span></div>
-        <p class="phu" style="text-align:center;margin:8px 0 0">Còn câu chưa tô ⇒ hỏi lại một lần trước khi nộp.</p>
+        <div class="tam an"></div>
       </div>
     </div>
 
     <div class="may">
-      <h3>② Xem kiểu ĐỀ</h3>
-      <p>Ở nhà em đọc đề ngay trên máy; ô tô nằm dưới từng câu. Tô ở đây hay ở Phiếu là một.</p>
-      <div class="mh">
+      <h3>② Bấm vào ô → tấm tô hiện lên <span class="moi">MỚI</span></h3>
+      <p>Tấm trượt lên từ dưới, câu hỏi vẫn nhìn thấy ở trên. Tô xong bấm Xong, tấm đóng lại. (Bấm tô được.)</p>
+      <div class="mh" data-may>
         <div class="dau"><span class="lui">‹</span><div><h4>Đề số 9 · Sở Hà Nội 2026</h4><div class="phu">Phần III · Câu 3 / 6</div></div></div>
-        <div class="thanh"><span class="dongho">67:12</span><span class="phu">Đã tô 14 / 22</span><span class="sseg"><b class="on">Đề</b><b>Phiếu</b></span></div>
+        <div class="thanh"><span class="dongho">67:12</span><span class="phu">Đã làm 14 / 22</span></div>
         <div class="sthe">
-          <span class="shuy">Câu 3 · 0,5 điểm</span>
+          <span class="shuy">Câu 3 · 0,5</span>
           <div class="de">Một vật chuyển động với vận tốc v(t) = 3t² − 6t + 5 (m/s). Quãng đường vật đi được trong 2 giây đầu là bao nhiêu mét?</div>
-          <div class="p3 lon" id="p3lon"></div>
+          <div class="tln chon" data-ten="Câu 3" data-v="6" data-mo></div>
         </div>
-        <div class="sthe" style="margin-top:10px">
-          <span class="shuy">Phần II · Câu 2 · tối đa 1 điểm</span>
-          <div class="de">Cho hàm số y = x³ − 3x + 1.</div>
-          <div class="p2" style="grid-template-columns:1fr" id="p2de"></div>
-        </div>
-        <div style="display:flex;gap:8px;margin-top:12px"><span class="snut" style="flex:1;text-align:center">‹ Câu trước</span><span class="snut chinh" style="flex:1;text-align:center">Câu sau ›</span></div>
+        <div class="tam"></div>
       </div>
     </div>
 
@@ -176,8 +191,8 @@
         </div>
         <div class="phan">Phần I</div>
         <div class="sthe">
-          <div class="dong"><b style="width:26px">4</b><div class="t">Tiệm cận của đồ thị<div class="phu">Em tô C · đáp án B</div></div><span class="shuy do">Sai</span></div>
-          <div class="dong"><b style="width:26px">9</b><div class="t">Xác suất có điều kiện<div class="phu">Em tô A · đáp án D</div></div><span class="shuy do">Sai</span></div>
+          <div class="dong"><b style="width:26px">4</b><div class="t">Tiệm cận của đồ thị<div class="phu">Em chọn C · đáp án B</div></div><span class="shuy do">Sai</span></div>
+          <div class="dong"><b style="width:26px">9</b><div class="t">Xác suất có điều kiện<div class="phu">Em chọn A · đáp án D</div></div><span class="shuy do">Sai</span></div>
           <div class="dong"><b style="width:26px"> </b><div class="t phu">10 câu còn lại đúng · bấm để xem</div><span class="shuy xanh">Đúng 10</span></div>
         </div>
         <div class="phan">Phần II · từng ý</div>
@@ -196,7 +211,8 @@
     </div>
 
     <ul class="ghi the">
-      <li><b>Lưu từng lần tô</b> lên máy chủ — em thoát app, hết pin, đổi máy vẫn còn bài.</li>
+      <li><b>Chỉ Phần III đổi cách nhập</b>; Phần I, II và cả màn làm đề giữ nguyên (Thùy 04/12). Tấm tô chỉ hiện khi em bấm vào 4 ô đáp số.</li>
+      <li><b>Lưu từng lần tô, từng lần chọn</b> lên máy chủ — em thoát app, hết pin, đổi máy vẫn còn bài.</li>
       <li><b>Trên lớp:</b> hết giờ máy chủ tự thu; đáp án và điểm chỉ hiện sau khi nộp.</li>
       <li><b>BTVN:</b> cùng màn, không khoá giờ (vẫn ghi thời gian làm), hạn nộp trước buổi kế.</li>
       <li><b>Thư viện:</b> cùng màn; kết quả chỉ ghi nhận, không tính vào phần yếu.</li>
@@ -478,46 +494,37 @@ document.querySelectorAll('.man-chon button').forEach(b => b.onclick = () => {
   document.querySelectorAll('section').forEach(s => s.classList.toggle('an', s.id !== b.dataset.m))
 })
 const el = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d.firstElementChild }
-// Phần I
-const p1 = document.getElementById('p1'), san1 = { 1: 'B', 2: 'D', 3: 'A', 4: 'C', 5: 'A', 6: 'B', 7: 'D', 8: 'C' }
-for (let i = 1; i <= 12; i++) p1.appendChild(el(`<div class="h" data-cau><i>${i}</i>${'ABCD'.split('').map(c => `<span class="bb${san1[i] === c ? ' on' : ''}">${c}</span>`).join('')}</div>`))
-// Phần II
-const y2 = (san) => 'abcd'.split('').map((y, k) => `<div class="h" data-cau><i>${y})</i><span class="bb${san?.[k] === 'D' ? ' on' : ''}">Đ</span><span class="bb${san?.[k] === 'S' ? ' on' : ''}">S</span></div>`).join('')
-const p2 = document.getElementById('p2'), san2 = { 1: 'DSDD', 2: 'DD' }
-for (let i = 1; i <= 4; i++) p2.appendChild(el(`<div class="o"><b>Câu ${i}<span><u style="text-decoration:none">Đúng</u><u style="text-decoration:none">Sai</u></span></b>${y2(san2[i])}</div>`))
-document.getElementById('p2de').appendChild(el(`<div class="o"><div class="h" data-cau><i>a) Hàm số đồng biến trên (1; +∞)</i><span class="bb on">Đ</span><span class="bb">S</span></div><div class="h" data-cau><i>b) Giá trị cực đại bằng 3</i><span class="bb on">Đ</span><span class="bb">S</span></div><div class="h" data-cau><i>c) Đồ thị cắt trục hoành tại 2 điểm</i><span class="bb">Đ</span><span class="bb">S</span></div><div class="h" data-cau><i>d) Tiếp tuyến tại x = 0 có hệ số góc −3</i><span class="bb">Đ</span><span class="bb">S</span></div></div>`))
-// Phần III: lưới 4 cột — hàng "−" chỉ cột 1, hàng "," chỉ cột 2–3, rồi 0–9
-const HANG = ['−', ',', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9']
-function o3(so, san) {
-  const o = el(`<div class="o" data-p3><b>Câu ${so}</b><div class="viet"><u></u><u></u><u></u><u></u></div><div class="luoi"></div></div>`)
-  const luoi = o.querySelector('.luoi')
-  HANG.forEach(h => { for (let c = 0; c < 4; c++) {
-    const tat = (h === '−' && c !== 0) || (h === ',' && (c === 0 || c === 3))
-    const b = el(`<span class="bb nho${tat ? ' tat' : ''}${san?.[c] === h ? ' on' : ''}" data-c="${c}" data-h="${h}">${h}</span>`)
-    luoi.appendChild(b)
-  } })
-  capNhat3(o); return o
-}
-function capNhat3(o) { const u = o.querySelectorAll('.viet u'); u.forEach((x, c) => { const on = o.querySelector(`.bb.on[data-c="${c}"]`); x.textContent = on ? on.dataset.h : '' }) }
-const p3 = document.getElementById('p3'), san3 = { 1: ['−', '2', ',', '5'], 2: ['1', '2'] }
-for (let i = 1; i <= 6; i++) p3.appendChild(o3(i, san3[i]))
-document.getElementById('p3lon').appendChild(o3(3, ['6']))
-// tô / bỏ tô
+// Phần I, II (nút đang chạy — không đổi)
 document.addEventListener('click', (e) => {
-  const b = e.target.closest('.bb'); if (!b || b.classList.contains('tat')) return
-  const p = b.closest('[data-p3]')
-  if (p) { const dang = b.classList.contains('on'); p.querySelectorAll(`.bb[data-c="${b.dataset.c}"]`).forEach(x => x.classList.remove('on')); if (!dang) b.classList.add('on'); capNhat3(p) }
-  else { const h = b.closest('[data-cau]'); if (!h) return; const dang = b.classList.contains('on'); h.querySelectorAll('.bb').forEach(x => x.classList.remove('on')); if (!dang) b.classList.add('on') }
-  dem()
+  const lc = e.target.closest('.lc'); if (lc) { lc.parentElement.querySelectorAll('.lc').forEach(x => x.classList.toggle('on', x === lc && !lc.classList.contains('on'))); return }
+  const ds = e.target.closest('.ds b'); if (ds) { const dang = ds.classList.contains('on'); ds.parentElement.querySelectorAll('b').forEach(x => x.classList.remove('on')); if (!dang) ds.classList.add('on') }
 })
-function dem() {
-  const ph = document.getElementById('phieu')
-  const n1 = [...ph.querySelectorAll('#p1 [data-cau]')].filter(h => h.querySelector('.bb.on')).length
-  const n2 = [...ph.querySelectorAll('#p2 .o')].filter(o => [...o.querySelectorAll('[data-cau]')].every(h => h.querySelector('.bb.on'))).length
-  const n3 = [...ph.querySelectorAll('#p3 [data-p3]')].filter(o => o.querySelector('.bb.on')).length
-  document.getElementById('dem').textContent = `Đã tô ${n1 + n2 + n3} / 22`
+// Phần III: 4 ô đáp số; bấm vào thì TẤM TÔ hiện lên. Lưới 4 cột — hàng "−" chỉ cột 1, hàng "," chỉ cột 2–3, rồi 0–9
+const HANG = ['−', ',', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9']
+const veO = (t) => { const v = [...(t.dataset.v || '')]; t.innerHTML = [0, 1, 2, 3].map(c => `<u>${v[c] && v[c] !== ' ' ? v[c] : ''}</u>`).join('') + `<i>${t.dataset.v.trim() ? 'bấm để sửa' : 'bấm để tô'}</i>` }
+document.querySelectorAll('.tln').forEach(veO)
+function moTam(t, cuon) {
+  const may = t.closest('[data-may]'), tam = may.querySelector('.tam')
+  may.querySelectorAll('.tln').forEach(x => x.classList.toggle('chon', x === t))
+  const v = [...(t.dataset.v || '').padEnd(4, ' ')]
+  tam.innerHTML = `<div class="tam-dau"><b>${t.dataset.ten} · tô đáp số</b><span class="snut" data-xoa>Xoá</span><span class="snut chinh" data-xong>Xong</span></div><div class="luoi">` +
+    HANG.map(h => [0, 1, 2, 3].map(c => { const tat = (h === '−' && c !== 0) || (h === ',' && (c === 0 || c === 3)); return `<span class="bb to${tat ? ' tat' : ''}${v[c] === h ? ' on' : ''}" data-c="${c}" data-h="${h}">${h}</span>` }).join('')).join('') + '</div>'
+  tam.classList.remove('an'); tam._o = t
+  if (cuon) may.scrollTop = t.closest('.sthe').offsetTop - 70 // câu đang tô nằm ngay trên tấm
 }
-dem()
+document.addEventListener('click', (e) => {
+  const t = e.target.closest('.tln'); if (t) { moTam(t, true); return }
+  const tam = e.target.closest('.tam'); if (!tam) return
+  const o = tam._o
+  if (e.target.closest('[data-xong]')) { tam.classList.add('an'); o.classList.remove('chon'); return }
+  if (e.target.closest('[data-xoa]')) { o.dataset.v = ''; veO(o); moTam(o); return }
+  const b = e.target.closest('.bb'); if (!b || b.classList.contains('tat')) return
+  const dang = b.classList.contains('on')
+  tam.querySelectorAll(`.bb[data-c="${b.dataset.c}"]`).forEach(x => x.classList.remove('on')); if (!dang) b.classList.add('on')
+  o.dataset.v = [0, 1, 2, 3].map(c => tam.querySelector(`.bb.on[data-c="${c}"]`)?.dataset.h ?? ' ').join('').replace(/\s+$/, '')
+  veO(o)
+})
+document.querySelectorAll('.tln[data-mo]').forEach(t => moTam(t))
 </script>
 </body>
 </html>
