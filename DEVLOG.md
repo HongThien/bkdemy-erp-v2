@@ -82901,3 +82901,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Thùy: "Chỗ nhập ấy: chỉ cần khác biệt chỗ trả lời ngắn thôi. Và khi học sinh click vào chỗ nhập thì mới hiện ra cái nhập."
 - SAI của tôi ở bản nháp đầu: dựng hẳn một tờ "phiếu" gom cả 22 câu + hai cách xem Đề / Phiếu, đổi luôn cả Phần I, II sang ô tròn — Thùy chỉ nói tô cho phần trả lời ngắn. Đã bỏ.
 - SỬA: spec-luyen-de.md §3 viết lại ("Cách nhập trên màn làm đề": giữ màn đang chạy, Phần I, II không đổi; Phần III bấm vào 4 ô thì tấm tô 4 cột trượt lên thay bàn phím của ONhap4O; dữ liệu + cách chấm không đổi) + §2, §11, §12, §14 · mockup màn 1 dựng lại (bấm ô đáp số mở tấm tô, tô thử "12" và "−2,5" hiện đúng trong 4 ô, không lỗi console) · SPEC-INDEX sửa chữ. Việc đợt 1 nhỏ đi: chỉ thay bàn phím trong ONhap4O.
+
+## 04/12 — K6: nhập dạng "số nhỏ nhất chia a dư m, chia b dư n" từ ảnh bảng + 10 clone
+- Yêu cầu: đưa bài trên bảng vào nhóm NNB00932 (chuyên đề "Bài toán nâng cao về phép chia có dư") + clone khoảng 10 bài.
+- Nhóm chưa có dạng bài ⇒ tạo dạng bài NDB04104 cùng tên nhóm (mức 4, bậc A). Ghi 11 câu T1060000005287–5297 (1 gốc + 10 clone: 7 "nhỏ nhất" · 3 "lớn nhất"), đã duyệt (nguồn ai), kiểm đáp số bằng vét cạn.
+- Lời giải theo cách trên bảng (BCNN → a = BCNN.k + q → liệt kê q), KHÁC cách "phần còn thiếu" trong lý thuyết nhóm NNB00932 — chưa sửa lý thuyết.
+- Script: scripts/kho/clone/k6-chia-du-ghi.mjs.
