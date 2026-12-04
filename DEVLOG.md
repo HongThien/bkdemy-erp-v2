@@ -82919,3 +82919,4 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - NNB00932 + NDB04104: viết lại lý thuyết theo cách trên bảng (a = BCNN.k + q), 2 ví dụ chuyển sang ô ví dụ của dạng. Bản cũ: _luu-tru/du-lieu/k6-nnb00932-ly-thuyet-cu-04-12.md. Lệnh ghi bị ngắt giữa chừng nhưng đã commit đủ (kiểm lại bằng role đọc).
 - NNB00933: tạo dạng bài NDB04106 cùng tên nhóm (mức 5, bậc S), ghi 11 câu T1060000005298–5308 (1 gốc từ bảng + 10 clone, đều "nhỏ nhất": 8 ba chữ số, 2 bốn chữ số), đã duyệt (nguồn ai), kiểm bằng vét cạn. Cách giải bảng khớp lý thuyết nhóm; chỉ bỏ phần tử -2 vì a thuộc N.
 - NDB04106 chưa có lý thuyết / ví dụ ở cấp dạng (nhóm có).
+- 04/12 (tiếp): chuyển lý thuyết + 2 ví dụ sẵn của nhóm NNB00933 sang dạng NDB04106 (nguyên văn; nhóm giữ lý thuyết, bỏ ví dụ). Bản cũ: _luu-tru/du-lieu/k6-nnb00933-ly-thuyet-cu-04-12.md.
