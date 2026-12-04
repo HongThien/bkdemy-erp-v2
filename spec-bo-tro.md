@@ -33,6 +33,7 @@
 ### 0b.1 Vòng mỗi ngày — trưởng khối xem TỪNG em
 - **Mỗi ngày trưởng khối (đúng phạm vi môn × khối) xem Hồ sơ học tập của từng em có hoạt động mới và ghi một kết luận.** Xem hết từng em, không chỉ em có vấn đề — có chủ ý: *"đang muốn rèn luyện: cấp thấp nhất là phải view đến từng học sinh"* (Thùy 03/12). Em có vấn đề thì xem kỹ.
 - **Hoạt động mới** của (em × môn) = thứ xảy ra SAU kết luận gần nhất của em đó: buổi học chính (ET · BTVN được chấm · đánh giá) · ca bổ trợ (yếu · sau giờ · bù · đuổi) · báo động của GV / TA · ghi chú hồ sơ do người khác ghi (§0b.6).
+  **Cửa sổ tính = 14 ngày gần đây (Thùy 04/12):** hoạt động trong 14 ngày chưa có kết luận nào phủ lên = **chưa xem**; em chưa từng có kết luận ⇒ mọi hoạt động 14 ngày của em đều chưa xem. Không có "ngày bắt đầu tính" cố định (mốc 03/12 của bản build đầu làm lớp học buổi gần nhất 02/12 trông như không có gì — đã bỏ).
 - **Invariant R-RV** (CLAUDE §4, pure-derive — không bảng việc): ∀ (em × môn) có hoạt động mới ⇒ ∃ kết luận của trưởng khối sau hoạt động đó. Thiếu ⇒ **việc tồn của trưởng khối**, cộng dồn qua ngày; em tồn ghi "từ dd/mm" = ngày của hoạt động mới cũ nhất chưa được xem. Một kết luận xoá hết tồn của em đó.
 - **Kết luận là một dòng thật** (em × môn · người · giờ · loại), chỉ sinh khi người bấm (CLAUDE §1.5):
   em không có hoạt động đang mở ⇒ **Không cần bổ trợ** | **Chốt bổ trợ** (mở hoạt động, §0b.2) · em đang có hoạt động mở ⇒ **Giữ nguyên** | **Sửa mức / nhóm** | **Huỷ** (có lý do).
@@ -77,13 +78,13 @@
 
 | Cột trái (60) | Cột phải (40) |
 |---|---|
-| **Mới nhất** (MỚI) — buổi học · buổi bổ trợ · báo động · ghi chú kể từ lần xem trước; mỗi mục một dòng tiêu đề + các card nhỏ (ET, test, tag) | **Kế hoạch đang triển khai** (MỚI) — hoạt động đang mở (mức · ca · trạng thái · các bước Chốt → Xếp → Chờ ca → Có mặt → Kết quả) + nút **kết luận hôm nay** |
+| **Mới nhất** (MỚI) — buổi học · buổi bổ trợ · báo động · ghi chú của **14 ngày gần đây, hiện ĐỦ** (Thùy 04/12 — không chỉ phần chưa xem): dòng chưa xem có **chấm xanh**, dòng đã có kết luận phủ lên có **✓**; mỗi mục một dòng tiêu đề + các card nhỏ (ET, test, tag) | **Kế hoạch đang triển khai** (MỚI) — hoạt động đang mở (mức · ca · trạng thái · các bước Chốt → Xếp → Chờ ca → Có mặt → Kết quả) + nút **kết luận hôm nay** |
 | **Mastery theo nhóm bài** — như hiện tại, vẫn đủ **5 lần đo gần nhất**; nhãn bổ trợ nằm dưới tên nhóm | **Lịch sử bổ trợ** (MỚI) — tóm tắt: Gần nhất · 30 ngày qua mấy ca · sau các ca đó hết yếu x / y dạng + 2 ca gần nhất; **Xem chi tiết ▸** mở popup bảng đầy đủ (mọi hoạt động, gồm cả bù, đuổi, huỷ) |
 | **Ghi chú hồ sơ** (MỚI) — chỉ là chỗ nhập, nằm cuối (§0b.6) | **Từng buổi học** — chỉ **2 tuần gần đây**; mỗi buổi 2 dòng: tên buổi / các card nhỏ `ET 62%` · `BTVN 43%` (màu theo ngưỡng 80 / 50) + card tag khi có (Nộp muộn · Không làm · thái độ). **Không hiện cột điểm danh**; buổi em vắng hiện một card "Vắng · chưa bù / đã bù" thay ET |
 | | **MT theo tháng** — như hiện tại |
 
 - **Bỏ khỏi trang:** khối "Vấn đề cần để ý" · hàng số Chuyên cần / ET / BTVN / MT / Mastery · công tắc 2 tuần / 4 tuần · ô "Bổ trợ 2 tuần" cũ.
-- **Cột học sinh bên trái:** chấm màu như hiện tại + **✓ đã kết luận hôm nay** + nhãn tồn "từ dd/mm"; lọc Cần xem · Đã xem · Cả khối; đầu màn có "Hôm nay đã xem x / y em" và "Tồn từ hôm trước n em".
+- **Cột học sinh bên trái — LUÔN hiện đủ cả lớp / cả khối, có mới hay không (Thùy 04/12 "Có mới hay không thì vẫn cần hiện đầy đủ. Chỉ là xem rồi thì có dấu tích"):** mặc định lọc **Tất cả** (lọc thêm Chưa xem · Đã xem). Mỗi em: **✓ = đã xem** (đã có kết luận và từ đó chưa có gì mới — dấu bền, không chỉ "hôm nay") **hoặc** nhãn "từ dd/mm" = có hoạt động từ ngày đó chưa xem; nhãn L khi em có hoạt động bổ trợ mở. Đầu mỗi lớp "✓ x / y"; đầu màn "Đã xem x / y em · hôm nay n" và "Tồn từ hôm trước n em".
 
 **② Danh sách bổ trợ** — lá riêng, **tách khỏi hub Bù · Đuổi · Ôn thi** (nghiệp vụ khác nhau). Bốn tab:
 - **Tổng** — dữ liệu thô: **một dòng = một hoạt động** (em × môn × một lần chốt; lần trước là dòng khác), kể cả Xong và Huỷ. Cột: chốt ngày · học sinh · lớp · mức · nhóm · ưu tiên · trạng thái · ca · kết quả · người chốt. Lọc: môn · khối · lớp · mức · trạng thái · khoảng ngày chốt · người chốt · tên. **Chỉ để nhìn** — bấm dòng mở Hồ sơ.
@@ -134,6 +135,8 @@ Trước khi thiết kế bảng / hàm: đọc `spec-kien-truc.md` §9 (phiếu
 7. Màn: `src/screens/ketqua/HoSoHocSinh.tsx` (cột review) + `HoSoMotMan.tsx` · `src/screens/botro/DanhSachBoTroScreen.tsx` (lá `ds_bo_tro`, 4 tab) · hub Bổ trợ còn Dashboard · Đuổi · Bù · Ôn thi · Lịch phòng · Lịch khối · `src/lib/boTroNgay.ts`.
 8. Phần theo tuần: KHÔNG phải sửa hàm — báo cáo tuần, `fn_dbht_bang`, `fn_bt_hien_tai_hs` đọc case + `hs_level` nên vẫn đúng. **Còn lệch §0b.9(3):** Mục tiêu tuần Phần 2 (`_mtt_tinh`) vẫn chỉ lấy lượt chốt TRONG tuần — hoạt động chốt tuần trước còn mở chưa vào mục tiêu tuần này.
 9. Chuyển tiếp lúc bật: 661 lượt đã duyệt ⇒ **158 hoạt động giữ mở** (107 L1: 38 chờ khởi tạo · 68 đã xếp · 1 chờ kết quả; 48 L2 + 3 L3 chờ xếp) · 326 đóng "xong" · 21 "huỷ" · 156 "hết hiệu lực (luật tuần)". Không em nào đang có ca / case mở bị mất.
+
+**Sửa 04/12 — mig `202612041418_bt_review_moi_14_ngay_dau_da_xem` ĐÃ ÁP (14:21):** `_bt_review_hs` + `_ho_so_ngay` bỏ mốc cứng `_bt_moc_bat()` và cửa sổ 30 ngày, tính "chưa xem" theo 14 ngày (§0b.1); `fn_bt_review_hang` trả thêm `da_kl` (em · lớp · khối) + `kl` (ngày kết luận gần nhất). `_bt_moc_bat()` còn lại cho `fn_bt_dashboard` (ngày bắt đầu đo nhịp review). Màn: cột học sinh mặc định Tất cả + ✓ bền; Mới nhất hiện đủ 14 ngày. Đo K9: review ~168 ms (không đổi) · `fn_bt_dashboard` 254 → ~600 ms. **Hệ quả lúc đầu:** chưa ai kết luận lần nào (`bo_tro_ket_luan` 0 dòng) ⇒ mọi em có buổi trong 14 ngày đều "chưa xem" và "Tồn từ hôm trước" = gần cả khối (K9 74 / 74), tới khi trưởng khối kết luận lần đầu cho từng em.
 
 **Còn nợ / chờ Thùy xác nhận (03/12):**
 - `trg_btyeu_bao_dong_vao_case` GIỮ NGUYÊN (báo động vẫn tự thêm dạng vào case đang mở) — §0b.9(2) chưa làm.

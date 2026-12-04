@@ -1,6 +1,7 @@
 // HỒ SƠ HỌC TẬP — khung chọn em + HÀNG REVIEW HẰNG NGÀY (spec-bo-tro.md §0b.1, Thùy chốt 03/12; mockup `mockups/bo-tro-theo-ngay.html` màn A).
 // Dùng chung cho lá "Hồ sơ học tập" và tab "Từng học sinh" của Kết quả học tập (tách khỏi KetQuaScreen 03/12).
-// Cột trái = mọi em của MỘT khối × môn, gom theo lớp: em nào có hoạt động mới chưa kết luận (Cần xem) · tồn từ hôm trước · hôm nay đã kết luận.
+// Cột trái = LUÔN hiện đủ mọi em của MỘT khối × môn, gom theo lớp (Thùy 04/12: "có mới hay không vẫn hiện đầy đủ, xem rồi thì có dấu tích"):
+// ✓ = đã xem (đã kết luận, từ đó chưa có gì mới) · "từ dd/mm" = có hoạt động chưa xem từ ngày đó. Lọc Chưa xem / Đã xem chỉ là tuỳ chọn.
 // MỘT lượt gọi `fn_bt_review_hang` cho cột trái; mọi số đếm do DB trả. Kết luận xong 1 em ⇒ đọc lại hàng ở NỀN, không xoá danh sách,
 // em đang mở giữ nguyên (CLAUDE §2 React). Trang giãn hết bề ngang — không đặt max-width.
 import { useEffect, useRef, useState } from 'react'
@@ -18,8 +19,9 @@ import HoSoMotMan from './HoSoMotMan'
 
 type Seg = 'can' | 'da' | 'ca'
 // Nhớ trên từng máy: khối đang xem của từng môn + chế độ danh sách (giữ lâu) · em / lớp đang mở (trong ngày). Chỉ lựa chọn, không dữ liệu.
-const NHO = nhoBen<{ khoi: Record<string, string>; seg: Seg | null; lop: string; hs: { id: string; mon: string } | null }>(
-  'ho-so-review', { khoi: {}, seg: null, lop: '', hs: null }, { luu: ['khoi', 'seg'], trongNgay: ['lop', 'hs'] })
+// `che` (chế độ lọc cột trái) chỉ nhớ trong ngày — sáng hôm sau về "Tất cả". (Khoá cũ `seg` bỏ: bản 03/12 mặc định "Cần xem" làm lớp không có gì mới trông như trống.)
+const NHO = nhoBen<{ khoi: Record<string, string>; che: Seg; lop: string; hs: { id: string; mon: string } | null }>(
+  'ho-so-review', { khoi: {}, che: 'ca', lop: '', hs: null }, { luu: ['khoi'], trongNgay: ['che', 'lop', 'hs'] })
 const soKhoi = (k: string) => { const m = /^\d+/.exec(k); return m ? Number(m[0]) : 99 }
 
 // monDau / hsDau: mở sẵn 1 em (màn khác chuyển sang). monCoDinh: ẩn nút chọn môn khác.
@@ -34,8 +36,8 @@ export default function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }:
   const [khoiDs, setKhoiDs] = useState<string[]>([])
   const [lopLoc, setLopLocS] = useState(NHO.lop)
   const setLopLoc = (v: string) => { NHO.lop = v; setLopLocS(v) }
-  const [seg, setSegS] = useState<Seg | null>(NHO.seg)
-  const setSeg = (v: Seg) => { NHO.seg = v; setSegS(v) }
+  const [seg, setSegS] = useState<Seg>(NHO.che)
+  const setSeg = (v: Seg) => { NHO.che = v; setSegS(v) }
   const [hsOpts, setHsOpts] = useState<Opt[]>([])
   const [hang, setHang] = useState<ReviewHang | null>(null)
   const [khoaHang, setKhoaHang] = useState('')
@@ -83,9 +85,9 @@ export default function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }:
     } catch { /* không suy được khối thì giữ khối đang xem */ }
   }
 
-  const segHien: Seg = seg ?? (h?.quyen_chot ? 'can' : 'ca')
+  const segHien: Seg = seg
   // lọc theo lựa chọn đang mở trên màn (lớp · chế độ) — thuần hiển thị
-  const hien = (h?.hs ?? []).filter((e) => (!lopLoc || e.lop_id === lopLoc) && (segHien === 'ca' || (segHien === 'can' ? e.can_xem : e.da_xem)))
+  const hien = (h?.hs ?? []).filter((e) => (!lopLoc || e.lop_id === lopLoc) && (segHien === 'ca' || (segHien === 'can' ? e.can_xem : e.da_kl)))
   const tenHT = tenHienThiDs(hien.map((e) => e.ho_ten))
   const lopHien = (h?.lop ?? []).filter((l) => !lopLoc || l.lop_id === lopLoc)
   const O_LOC = 'h-9 rounded-lg border border-slate-200 bg-white px-3 text-[13px] font-medium text-slate-700 outline-none focus:border-indigo-400 disabled:opacity-100'
@@ -108,8 +110,8 @@ export default function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }:
           <option value="">Tất cả</option>
           {(h?.lop ?? []).map((l) => <option key={l.lop_id} value={l.lop_id}>{l.lop}</option>)}
         </select>
-        {h && <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[12.5px] text-emerald-700" title="Em cần xem = có buổi học, ca bổ trợ, báo động hoặc ghi chú mới chưa được kết luận (kể cả em hôm nay đã kết luận)">Hôm nay đã xem {h.da_xem} / {h.can_xem} em</span>}
-        {h && h.ton > 0 && <span className="rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-[12.5px] text-rose-700" title="Hoạt động mới xảy ra từ trước hôm qua mà chưa có kết luận">Tồn từ hôm trước {h.ton} em</span>}
+        {h && <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[12.5px] text-emerald-700" title="Đã xem = em đã có kết luận và từ đó chưa có buổi học, ca bổ trợ, báo động hay ghi chú nào mới. Tính trên hoạt động 14 ngày gần đây.">Đã xem {h.da_kl} / {h.so_hs} em · hôm nay {h.da_xem}</span>}
+        {h && h.ton > 0 && <span className="rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-[12.5px] text-rose-700" title="Em có hoạt động từ trước hôm qua (trong 14 ngày) mà chưa có kết luận">Tồn từ hôm trước {h.ton} em</span>}
         <div className="ml-auto w-72"><SearchSelect value={hsId} onChange={pickHS} options={hsOpts} placeholder="Tìm học sinh…" avatars /></div>
       </div>
       {loi && <p className="mb-3 rounded-xl bg-rose-50 px-4 py-2 text-[13px] text-rose-700">Không đọc được danh sách review: {loi}</p>}
@@ -120,14 +122,14 @@ export default function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }:
           <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
             <div className="border-b border-slate-200 bg-slate-50 p-1.5">
               <div className="flex rounded-[10px] bg-slate-200/70 p-0.5 text-[12px]">
-                {([['can', `Cần xem${h ? ` ${h.con_xem}` : ''}`], ['da', `Đã xem${h ? ` ${h.da_xem}` : ''}`], ['ca', 'Cả khối']] as [Seg, string][]).map(([k, t]) => (
+                {([['ca', 'Tất cả'], ['can', `Chưa xem${h ? ` ${h.con_xem}` : ''}`], ['da', `Đã xem${h ? ` ${h.da_kl}` : ''}`]] as [Seg, string][]).map(([k, t]) => (
                   <button key={k} onClick={() => setSeg(k)} className={`flex-1 whitespace-nowrap rounded-lg px-1.5 py-1 ${segHien === k ? 'bg-white font-medium text-slate-800 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}>{t}</button>
                 ))}
               </div>
             </div>
             <div className="max-h-[calc(100vh-230px)] overflow-auto">
               {!h ? <p className="px-3 py-3 text-[12px] text-slate-400">{!khoi ? (mon ? 'Môn này chưa có lớp đang học.' : 'Chưa có môn trong quyền của bạn.') : loi ? '' : 'Đang đọc danh sách…'}</p>
-                : hien.length === 0 ? <p className="px-3 py-4 text-[12.5px] leading-relaxed text-slate-400">{segHien === 'can' ? 'Không còn em nào có hoạt động mới chưa kết luận.' : segHien === 'da' ? 'Hôm nay chưa kết luận em nào.' : 'Không có học sinh.'}</p>
+                : hien.length === 0 ? <p className="px-3 py-4 text-[12.5px] leading-relaxed text-slate-400">{segHien === 'can' ? 'Không còn em nào chưa xem — mọi em đã có kết luận sau hoạt động gần nhất.' : segHien === 'da' ? 'Chưa em nào được kết luận.' : 'Không có học sinh.'}</p>
                   : lopHien.map((l) => {
                     const cuaLop = hien.map((e, i) => ({ e, ten: tenHT[i] })).filter((v) => v.e.lop_id === l.lop_id)
                     if (cuaLop.length === 0) return null
@@ -135,7 +137,7 @@ export default function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }:
                       <div key={l.lop_id}>
                         <div className="flex items-baseline justify-between border-b border-slate-100 bg-slate-50/70 px-3 py-1 text-[11px] uppercase tracking-wide text-slate-500">
                           <span className="font-semibold">{l.lop}</span>
-                          <span title={segHien === 'ca' ? 'Số học sinh của lớp' : 'Đã xem hôm nay / cần xem'}>{segHien === 'ca' ? `${l.so} em` : `${l.da_xem} / ${l.can_xem}`}</span>
+                          <span title="Đã xem / số học sinh của lớp">✓ {l.da_kl} / {l.so}</span>
                         </div>
                         {cuaLop.map(({ e, ten }) => <DongEm key={e.id} e={e} ten={ten} on={e.id === hsId} onChon={() => setHsId(e.id)} />)}
                       </div>
@@ -143,7 +145,7 @@ export default function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }:
                   })}
             </div>
           </div>
-          <p className="mt-2 px-1 text-[11.5px] leading-relaxed text-slate-400">✓ = hôm nay đã kết luận · “từ 01/12” = hoạt động mới từ ngày đó chưa xem · L1–L4 = em đang có hoạt động bổ trợ mở.</p>
+          <p className="mt-2 px-1 text-[11.5px] leading-relaxed text-slate-400">✓ = đã xem (đã kết luận, từ đó chưa có gì mới) · “từ 01/12” = có hoạt động từ ngày đó chưa xem, tính trong 14 ngày · L1–L4 = em đang có hoạt động bổ trợ mở.</p>
         </aside>
 
         {/* CỘT PHẢI: hồ sơ MỘT MÀN của em đang chọn */}
@@ -162,11 +164,11 @@ export default function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }:
 function DongEm({ e, ten, on, onChon }: { e: EmReview; ten: string; on: boolean; onChon: () => void }) {
   return (
     <button onClick={onChon} title={e.ho_ten}
-      className={`flex w-full items-center gap-1.5 px-3 py-1.5 text-left text-[13px] ${on ? 'bg-indigo-50 text-indigo-700' : e.da_xem ? 'text-slate-400 hover:bg-slate-50' : 'text-slate-700 hover:bg-slate-50'}`}>
+      className={`flex w-full items-center gap-1.5 px-3 py-1.5 text-left text-[13px] ${on ? 'bg-indigo-50 text-indigo-700' : e.da_kl ? 'text-slate-400 hover:bg-slate-50' : 'text-slate-700 hover:bg-slate-50'}`}>
       <span className={`min-w-0 flex-1 truncate ${on ? 'font-medium' : ''}`}>{ten}</span>
       {e.can_xem && e.moi_tu && <span className={`shrink-0 text-[11px] ${e.ton ? 'font-medium text-rose-600' : 'text-amber-600'}`}>từ {ddmmVN(e.moi_tu)}</span>}
       {e.hd && <span title={`Đang có hoạt động L${e.hd.muc} — ${TT_HD[e.hd.tt].t}`} className="shrink-0 rounded bg-indigo-50 px-1 text-[10.5px] font-medium text-indigo-700">L{e.hd.muc}</span>}
-      {e.da_xem && <span className="shrink-0 text-[12px] text-emerald-600">✓</span>}
+      {e.da_kl && <span title={`Đã xem — kết luận ${e.kl ? ddmmVN(e.kl) : ''}, từ đó chưa có gì mới`} className="shrink-0 text-[12px] font-semibold text-emerald-600">✓</span>}
     </button>
   )
 }

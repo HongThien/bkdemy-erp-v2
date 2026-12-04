@@ -81,13 +81,15 @@ export const themGhiChuHoSo = (hs: string, mon: string, nguon: NguonGhiChu, noiD
 
 // ── ĐỌC ──
 // Hàng review của một khối × môn (cột học sinh ở Hồ sơ học tập). Số đếm do DB trả — màn không tự đếm.
+// "Chưa xem" (can_xem) = em có hoạt động trong 14 ngày chưa được kết luận nào phủ lên; em chưa từng kết luận ⇒ mọi hoạt động 14 ngày đều chưa xem (Thùy 04/12).
 export type EmReview = {
   id: string; ho_ten: string; ma_hs: string | null; lop_id: string; lop: string
   can_xem: boolean; moi_tu: string | null; ton: boolean; da_xem: boolean; hd: { muc: number; tt: TtHoatDong } | null
+  da_kl: boolean; kl: string | null   // ĐÃ XEM (bền): đã kết luận và từ đó chưa có gì mới · ngày kết luận gần nhất (mig 202612041418)
 }
 export type ReviewHang = {
-  quyen_chot: boolean; so_hs: number; da_xem: number; can_xem: number; con_xem: number; ton: number
-  lop: { lop_id: string; lop: string; so: number; can_xem: number; con_xem: number; da_xem: number }[]
+  quyen_chot: boolean; so_hs: number; da_xem: number; da_kl: number; can_xem: number; con_xem: number; ton: number   // da_xem = kết luận HÔM NAY · da_kl = đã xem (bền)
+  lop: { lop_id: string; lop: string; so: number; can_xem: number; con_xem: number; da_xem: number; da_kl: number }[]
   hs: EmReview[]
 }
 export const reviewHang = (mon: string, khoi: string) => rpc<ReviewHang>('fn_bt_review_hang', { p_mon: mon, p_khoi: khoi })

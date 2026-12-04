@@ -171,7 +171,7 @@ function TheCa({ c }: { c: SuKienCa | CaLs }) {
     {tong === 0 && soDang === 0 && <Tag k="xam">{c.diem_danh === 'co_mat' ? 'Có mặt, chưa ghi kết quả' : 'Chưa ghi kết quả'}</Tag>}
   </>
 }
-function DongSuKien({ e, buoi }: { e: SuKienNgay; buoi: BuoiHoSo[] }) {
+function DongSuKien({ e, buoi, daXem }: { e: SuKienNgay; buoi: BuoiHoSo[]; daXem: boolean }) {
   let dau: ReactNode = null, the: ReactNode = null, loi: ReactNode = null
   if (e.loai === 'buoi') {
     const b = buoi.find((v) => v.id === e.id)
@@ -195,7 +195,8 @@ function DongSuKien({ e, buoi }: { e: SuKienNgay; buoi: BuoiHoSo[] }) {
   return (
     <div className="grid grid-cols-[50px_minmax(0,1fr)] gap-x-3 border-b border-slate-100 py-3 last:border-b-0">
       <div className="relative">
-        {e.moi && <span title="Xảy ra sau lần kết luận gần nhất" className="absolute -left-2 top-1.5 h-1.5 w-1.5 rounded-full bg-indigo-500" />}
+        {e.moi ? <span title="Chưa xem — xảy ra sau lần kết luận gần nhất (hoặc em chưa có kết luận nào)" className="absolute -left-2 top-1.5 h-1.5 w-1.5 rounded-full bg-indigo-500" />
+          : daXem && <span title="Đã xem — nằm trước lần kết luận gần nhất" className="absolute -left-2.5 top-0.5 text-[10px] font-semibold text-emerald-600">✓</span>}
         <b className="block text-[13px] font-semibold text-slate-800">{ddmmVN(e.ngay)}</b>
         <small className="block text-[11px] text-slate-400">{thuCuaNgay(e.ngay)}</small>
       </div>
@@ -208,15 +209,12 @@ function DongSuKien({ e, buoi }: { e: SuKienNgay; buoi: BuoiHoSo[] }) {
   )
 }
 function KhoiMoiNhat({ n, buoi }: { n: HoSoNgay; buoi: BuoiHoSo[] }) {
-  const [het, setHet] = useState(false)
-  const ds = n.su_kien
-  const hien = het ? ds : ds.filter((e, i) => e.moi || i < 5)   // sự kiện mới luôn hiện; phần đã xem chỉ hiện 5 dòng đầu
+  const ds = n.su_kien   // Thùy 04/12: mới hay không đều hiện đủ 14 ngày; dòng đã xem mang dấu ✓, dòng chưa xem mang chấm xanh
   return (
     <The className="border-l-4 border-indigo-400">
-      <Tieu phu={n.moi_tu ? `có hoạt động mới từ ${ddmmVN(n.moi_tu)} chưa kết luận · chấm xanh = mới` : n.ket_luan ? `đã kết luận ${n.ket_luan.hom_nay ? 'hôm nay' : ddmmVN(ngayCua(n.ket_luan.at))} · chưa có gì mới từ đó` : '14 ngày gần đây'}>Mới nhất</Tieu>
+      <Tieu phu={n.moi_tu ? `14 ngày gần đây · chưa xem từ ${ddmmVN(n.moi_tu)} · chấm xanh = chưa xem${n.ket_luan ? ' · ✓ = đã xem' : ''}` : n.ket_luan ? `đã kết luận ${n.ket_luan.hom_nay ? 'hôm nay' : ddmmVN(ngayCua(n.ket_luan.at))} · chưa có gì mới từ đó` : '14 ngày gần đây'}>Mới nhất</Tieu>
       {ds.length === 0 ? <p className="text-[13px] text-slate-400">14 ngày gần đây chưa có buổi học, ca bổ trợ hay ghi chú nào.</p> : <>
-        {hien.map((e) => <DongSuKien key={`${e.loai}${e.id}`} e={e} buoi={buoi} />)}
-        {ds.length > hien.length && <button onClick={() => setHet(true)} className="mt-2 text-[12.5px] text-indigo-600 hover:underline">▾ Xem cả {ds.length} mục của 14 ngày</button>}
+        {ds.map((e) => <DongSuKien key={`${e.loai}${e.id}`} e={e} buoi={buoi} daXem={!!n.ket_luan} />)}
       </>}
     </The>
   )
@@ -455,7 +453,7 @@ function KhoiKeHoach({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; 
       <div className="mt-3.5 border-t border-slate-100 pt-3">
         <div className="mb-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12.5px]">
           <span className="font-medium text-slate-700">Kết luận hôm nay</span>
-          {n.moi_tu ? <span className="text-amber-700">có hoạt động mới từ {ddmmVN(n.moi_tu)} — chưa kết luận</span>
+          {n.moi_tu ? <span className="text-amber-700">có hoạt động từ {ddmmVN(n.moi_tu)} chưa xem — chưa kết luận</span>
             : kl?.hom_nay ? <span className="text-emerald-700">✓ {gioCua(kl.at)} — {TEN_KET_LUAN[kl.kieu]}{kl.nguoi ? ` · ${kl.nguoi}` : ''}</span>
               : <span className="text-slate-400">{kl ? `lần gần nhất ${ddmmVN(ngayCua(kl.at))} — ${TEN_KET_LUAN[kl.kieu].toLowerCase()}; chưa có gì mới` : 'chưa có hoạt động mới'}</span>}
         </div>
