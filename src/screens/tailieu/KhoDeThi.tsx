@@ -49,7 +49,9 @@ const TEN_KY = Object.fromEntries(KY_DE.map((k) => [k.key, k.ten])) as Record<Ky
 const laDangCho = (m: string | null | undefined) => !m || m.endsWith('000000')
 const ngayVN = (s: string | null | undefined) => (s ? new Date(s).toLocaleDateString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' }) : '')
 // Phiếu trả lời trắc nghiệm của Bộ, phần Trả lời ngắn: 4 ô; dấu "−" chỉ ở ô 1; dấu "," chỉ ở ô 2 hoặc 3; còn lại chữ số.
-export function hopLePhieu4O(s: string): boolean {
+// Kho ghi "1.5" hay "1,5" đều là một đáp số (mig 202612041921 — nguồn quyết định là _de_thi_hop_le_4o ở DB).
+export function hopLePhieu4O(s0: string): boolean {
+  const s = (s0 ?? '').trim().replace(/\./g, ',').replace(/−/g, '-')
   if (!s || s.length > 4 || !/^[0-9,-]+$/.test(s)) return false
   if (s.includes('-') && s.lastIndexOf('-') !== 0) return false
   const ph = [...s].map((ch, i) => (ch === ',' ? i : -1)).filter((i) => i >= 0)

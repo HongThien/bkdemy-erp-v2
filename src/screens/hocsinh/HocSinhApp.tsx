@@ -6,6 +6,7 @@
 // ============================================================================
 import { batPoll } from '../../lib/poll'
 import { lazy, Suspense, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { createPortal } from 'react-dom'
 import { supabase } from '../../lib/supabase'
 import { MathText, ChuMon } from '../kho/ui'
 import { NguLieuHS } from './NguLieuHS'
@@ -224,45 +225,93 @@ const NUT_DS = (t: TtO): CSSProperties => ({
 // Ô trả lời ngắn — nền/viền skin, focus viền acc.
 const O_NHAP: CSSProperties = { background: MAU.surface2, color: MAU.ink, border: `1.5px solid ${MAU.line}`, borderRadius: R_TRONG }
 const O_NHAP_CLS = 'w-full px-4 py-3 outline-none placeholder:text-[color:var(--sk-muted)] focus:!border-[color:var(--sk-acc)] disabled:opacity-70'
-// ⭐ Ô TRẢ LỜI NGẮN KIỂU PHIẾU THI (bai_test_cau.kieu_nhap = 'phieu_4o', bài phát hành từ ĐỀ THI — spec-de-thi.md K5):
-// đúng 4 ô như phiếu trả lời của Bộ — chỉ chữ số, dấu "−" (chỉ ô 1), dấu "," (chỉ ô 2 hoặc 3). Bàn phím riêng trên
-// màn (bàn phím số của điện thoại không có dấu trừ) + gõ được bằng bàn phím thật. Giá trị = chuỗi như "-2,5".
+// ⭐ Ô TRẢ LỜI NGẮN KIỂU PHIẾU THI (bai_test_cau.kieu_nhap = 'phieu_4o', bài phát hành từ ĐỀ THI — spec-builder §8.4, spec-luyen-de §3):
+// đúng 4 ô như phiếu trả lời của Bộ. Thùy 04/12: "khi học sinh click vào chỗ nhập thì mới hiện ra cái nhập" + "tô màu giống hệt
+// tô trên giấy" ⇒ bấm vào 4 ô thì TẤM TÔ trượt lên từ đáy màn (thay bàn phím số cũ): lưới 4 cột, mỗi cột tô MỘT ô trong các hàng
+// − , 0…9; dấu "−" chỉ có ở cột 1, dấu "," chỉ ở cột 2–3. Bàn phím thật vẫn gõ được. Giá trị lưu KHÔNG đổi = chuỗi như "-2,5"
+// (các cột đã tô nối lại từ trái sang, bỏ cột trống) ⇒ cách chấm giữ nguyên.
 function them4O(v: string, k: string): string {
   if (v.length >= 4) return v
   if (k === '-') return v === '' ? '-' : v
   if (k === ',') return (v.length === 1 || v.length === 2) && !v.includes(',') ? v + ',' : v
   return /^[0-9]$/.test(k) ? v + k : v
 }
+const HANG_4O = ['-', ',', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9']
+const tat4O = (h: string, c: number) => (h === '-' && c !== 0) || (h === ',' && (c === 0 || c === 3))
+const cot4O = (v: string): string[] => { const a = [...v.slice(0, 4)]; return [0, 1, 2, 3].map((i) => a[i] ?? '') }
+/** Đáp số theo đúng cách em TÔ trên phiếu: dấu thập phân là phẩy, dấu trừ dài (kho ghi "1.5" ⇒ hiện "1,5"). */
+export const hien4O = (k: unknown): string => String(k ?? '').trim().replace(/\./g, ',').replace(/-/g, '−')
+let DONG_TAM_4O: (() => void) | null = null // mỗi lúc chỉ MỘT tấm tô mở (mở câu khác ⇒ tấm cũ tự đóng)
 export function ONhap4O({ value, onChange, disabled, co = 19 }: { value: string; onChange: (v: string) => void; disabled?: boolean; co?: number }) {
   const v = (value ?? '').slice(0, 4)
-  const bam = (k: string) => { if (!disabled) { const n = k === 'xoa' ? v.slice(0, -1) : them4O(v, k); if (n !== v) onChange(n) } }
-  const phim = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '-', '0', ',']
+  const [cot, setCot] = useState<string[]>(() => cot4O(v))
+  const [mo, setMo] = useState(false)
+  const [caoTam, setCaoTam] = useState(0)
+  const goc = useRef<HTMLButtonElement>(null)
+  const dong = useRef(() => setMo(false)).current
+  // Giá trị đổi từ ngoài (khôi phục bài đã lưu) ⇒ xếp lại từ trái; do chính tấm tô đổi thì giữ đúng cột em vừa tô.
+  useEffect(() => { setCot((c) => (c.join('') === v ? c : cot4O(v))) }, [v])
+  useEffect(() => { if (disabled) setMo(false) }, [disabled])
+  useEffect(() => () => { if (DONG_TAM_4O === dong) DONG_TAM_4O = null }, [dong])
+  // Mở tấm ⇒ kéo 4 ô của câu này lên ngay trên mép tấm (câu hỏi vẫn nhìn thấy phía trên).
+  useEffect(() => { if (mo && caoTam) goc.current?.scrollIntoView({ block: 'end', behavior: 'smooth' }) }, [mo, caoTam])
+  const dat = (n: string[]) => { setCot(n); const s = n.join(''); if (s !== v) onChange(s) }
+  const to = (h: string, c: number) => { if (!disabled && !tat4O(h, c)) dat(cot.map((x, i) => (i === c ? (x === h ? '' : h) : x))) }
+  const moTam = () => { if (disabled) return; if (DONG_TAM_4O && DONG_TAM_4O !== dong) DONG_TAM_4O(); DONG_TAM_4O = dong; setMo(true) }
+  const go = (k: string) => { // bàn phím thật: gõ nối tiếp từ trái như trước
+    if (disabled) return
+    const s = cot.join(''); const n = k === 'xoa' ? s.slice(0, -1) : them4O(s, k)
+    if (n !== s) dat(cot4O(n))
+  }
+  const oHien = (i: number, nho?: boolean) => (
+    <span key={i} className={`flex items-center justify-center font-semibold ${nho ? 'h-10 w-9' : 'h-14 w-12'}`}
+      style={{ ...O_NHAP, fontSize: nho ? co + 1 : co + 5, ...(mo && !disabled ? { border: `2px solid ${MAU.acc}` } : {}), opacity: disabled ? 0.7 : 1 }}>
+      {cot[i] === '-' ? '−' : cot[i]}
+    </span>
+  )
   return (
     <div tabIndex={disabled ? -1 : 0} className="outline-none"
       onKeyDown={(e) => {
         const k = e.key === '.' ? ',' : e.key === '−' ? '-' : e.key
-        if (k === 'Backspace') { e.preventDefault(); bam('xoa') } else if (/^[0-9,-]$/.test(k)) { e.preventDefault(); bam(k) }
+        if (k === 'Backspace') { e.preventDefault(); go('xoa') } else if (/^[0-9,-]$/.test(k)) { e.preventDefault(); go(k) }
       }}>
-      <div className="flex items-center gap-2">
-        {[0, 1, 2, 3].map((i) => (
-          <div key={i} className="flex h-14 w-12 items-center justify-center font-semibold"
-            style={{ ...O_NHAP, fontSize: co + 5, ...(i === v.length && !disabled ? { border: `2px solid ${MAU.acc}` } : {}), opacity: disabled ? 0.7 : 1 }}>
-            {v[i] === '-' ? '−' : v[i] ?? ''}
+      <button ref={goc} type="button" onClick={moTam} disabled={disabled} className="flex items-center gap-2 text-left" aria-label="Tô đáp số" style={{ scrollMarginBottom: mo ? caoTam + 16 : 0 }}>
+        {[0, 1, 2, 3].map((i) => oHien(i))}
+        {!disabled && !mo && <span className="ml-1 text-[13px]" style={{ color: MAU.muted }}>{v ? 'Bấm để sửa' : 'Bấm để tô đáp số'}</span>}
+      </button>
+      {mo && !disabled && <div style={{ height: caoTam }} aria-hidden />}
+      {mo && !disabled && createPortal(
+        <div ref={(el) => { if (el && el.offsetHeight !== caoTam) setCaoTam(el.offsetHeight) }} className="fixed inset-x-0 bottom-0 z-50 mx-auto max-w-[460px] px-4 pb-[calc(14px+env(safe-area-inset-bottom))] pt-3"
+          style={{ background: MAU.bg, color: MAU.ink, borderTop: `1.5px solid ${MAU.acc}`, borderRadius: 'calc(var(--sk-radius) * 1.2) calc(var(--sk-radius) * 1.2) 0 0', boxShadow: '0 -10px 30px rgba(0,0,0,0.35)', ['--o4' as string]: 'clamp(22px, calc((54dvh - 96px) / 12 - 4px), 31px)' }}>
+          <div className="mb-2 flex items-center gap-2">
+            <div className="flex flex-1 items-center gap-1.5">{[0, 1, 2, 3].map((i) => oHien(i, true))}</div>
+            {v && <button type="button" onClick={() => dat(['', '', '', ''])} className="px-3 py-2 text-[14.5px] font-medium active:scale-95" style={NUT_PHU}>Xoá</button>}
+            <button type="button" onClick={dong} className="px-4 py-2 text-[14.5px] font-semibold active:scale-95" style={NUT_CHINH}>Xong</button>
           </div>
-        ))}
-        {!disabled && v && <button onClick={() => bam('xoa')} className="ml-1 px-3 py-2 text-[16.5px] font-medium active:scale-95" style={NUT_PHU}>⌫</button>}
-      </div>
-      {!disabled && (
-        <div className="mt-3 grid max-w-[260px] grid-cols-3 gap-2">
-          {phim.map((k) => (
-            <button key={k} onClick={() => bam(k)} className="py-2.5 font-semibold active:scale-95" style={{ ...O_DAP_AN('thuong'), fontSize: co }}>
-              {k === '-' ? '−' : k}
-            </button>
-          ))}
-        </div>
-      )}
-      {!disabled && <p className="mt-2 text-[13px]" style={{ color: MAU.muted }}>Điền như phiếu thi: tối đa 4 ô — dấu − ở ô đầu, dấu phẩy ở ô 2 hoặc 3.</p>}
+          <div className="grid justify-center" style={{ gridTemplateColumns: 'repeat(4, var(--o4))', gap: '4px 22px' }}>
+            {HANG_4O.map((h) => [0, 1, 2, 3].map((c) => {
+              const an = tat4O(h, c), on = cot[c] === h
+              return (
+                <button key={h + c} type="button" onClick={() => to(h, c)} disabled={an} aria-label={`Cột ${c + 1}: ${h === '-' ? 'dấu trừ' : h === ',' ? 'dấu phẩy' : h}`} aria-pressed={on}
+                  className="flex items-center justify-center rounded-full font-semibold leading-none"
+                  style={{ width: 'var(--o4)', height: 'var(--o4)', fontSize: 13, visibility: an ? 'hidden' : 'visible', border: `1.6px solid ${on ? MAU.ink : MAU.muted}`, background: on ? MAU.ink : 'transparent', color: on ? MAU.bg : MAU.muted }}>
+                  {h === '-' ? '−' : h}
+                </button>
+              )
+            }))}
+          </div>
+          <p className="mt-2 text-center text-[12.5px]" style={{ color: MAU.muted }}>Tô như phiếu thi: mỗi cột một ô — dấu − ở cột đầu, dấu phẩy ở cột 2 hoặc 3.</p>
+        </div>, document.body)}
     </div>
+  )
+}
+/** 4 ô chỉ để HIỆN một đáp số (đáp án đúng sau khi nộp) — cùng dáng với ô em tô. */
+export function O4Hien({ gia, mau }: { gia: unknown; mau?: string }) {
+  const a = cot4O(hien4O(gia))
+  return (
+    <span className="inline-flex items-center gap-1 align-middle">
+      {a.map((x, i) => <span key={i} className="flex h-9 w-8 items-center justify-center text-[16.5px] font-semibold" style={{ ...O_NHAP, color: mau ?? MAU.ink }}>{x}</span>)}
+    </span>
   )
 }
 // Nút/hộp "Gợi ý" (cảnh báo = cam ngữ nghĩa).
@@ -1341,7 +1390,7 @@ export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, d
               <p className="text-[21px] font-semibold" style={{ color: MAU.canhBao }}>⏭ Đã bỏ qua — đây là đáp án</p>
               {laTN && correctOrigTN >= 0 && <p className="mt-1 text-[19px]" style={{ color: MAU.ink }}>Đáp án đúng: <b>{chuCaiChon(correctOrigTN)}</b></p>}
               {laDS && <p className="mt-1 text-[19px]" style={{ color: MAU.ink }}>Đáp án: {keyDS.map((k, i) => `${'abcd'[i] ?? i + 1}) ${String(k).toUpperCase() === 'D' ? 'Đúng' : 'Sai'}`).join(' · ')}</p>}
-              {!laTN && !laDS && !laKT && <p className="mt-1 text-[19px]" style={{ color: MAU.ink }}>Đáp án đúng: <b>{String(cau.dap_an_key)}</b></p>}
+              {!laTN && !laDS && !laKT && <p className="mt-1 text-[19px]" style={{ color: MAU.ink }}>Đáp án đúng: {cau.kieu_nhap === 'phieu_4o' ? <O4Hien gia={cau.dap_an_key} /> : <b>{String(cau.dap_an_key)}</b>}</p>}
               {cau.loi_giai && (
                 <div className="mt-2 pt-2 text-[20px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}>
                   <p className="mb-1 text-[16.5px] font-semibold uppercase" style={{ color: MAU.muted }}>Lời giải</p>
@@ -1360,7 +1409,7 @@ export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, d
                   : vd === 'correct' ? '🎉 Đúng hết!' : vd === 'partial' ? '👍 Đúng một phần' : cs?.daBo ? '⏭ Em đã bỏ qua — tính là chưa đúng' : '😔 Chưa đúng'}
                 {laDS && <span className="ml-1 text-[17.5px] font-normal">· {dsDung}/{menhDe.length} ý đúng</span>}
               </p>
-              {cau.loai_cau === 'tra_loi_ngan' && vd !== 'correct' && <p className="mt-1 text-[17.5px]" style={{ color: MAU.muted }}>Đáp án đúng: <b style={{ color: MAU.dung }}>{String(cau.dap_an_key)}</b></p>}
+              {cau.loai_cau === 'tra_loi_ngan' && vd !== 'correct' && <p className="mt-1 text-[17.5px]" style={{ color: MAU.muted }}>Đáp án đúng: {cau.kieu_nhap === 'phieu_4o' ? <O4Hien gia={cau.dap_an_key} mau={MAU.dung} /> : <b style={{ color: MAU.dung }}>{String(cau.dap_an_key)}</b>}</p>}
               {cau.loi_giai && (
                 <div className="mt-2 pt-2 text-[20px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}>
                   <p className="mb-1 text-[16.5px] font-semibold uppercase" style={{ color: nhung ? MAU.acc : MAU.muted }}>{nhung ? '📜 Lời giải chi tiết' : 'Lời giải'}</p>
@@ -2093,7 +2142,7 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
           {daNop && !(cau.loai_cau === 'tu_luan' && !rv?.verdict) && (
             <div className="mt-4 p-3" style={{ background: vd === 'correct' ? NEN_DUNG : vd === 'partial' ? NEN_CB : NEN_SAI, borderRadius: R_TRONG }}>
               <p className="text-[16.5px] font-semibold" style={{ color: vd === 'correct' ? MAU.dung : vd === 'partial' ? MAU.canhBao : MAU.sai }}>{vd === 'correct' ? '🎉 Đúng' : vd === 'partial' ? '👍 Đúng một phần' : '😔 Chưa đúng'}</p>
-              {cau.loai_cau === 'tra_loi_ngan' && vd !== 'correct' && <p className="mt-1 text-[14.5px]" style={{ color: MAU.muted }}>Đáp án đúng: <b style={{ color: MAU.dung }}>{String(rv?.dap_an_key)}</b></p>}
+              {cau.loai_cau === 'tra_loi_ngan' && vd !== 'correct' && <p className="mt-1 text-[14.5px]" style={{ color: MAU.muted }}>Đáp án đúng: {cau.kieu_nhap === 'phieu_4o' ? <O4Hien gia={rv?.dap_an_key} mau={MAU.dung} /> : <b style={{ color: MAU.dung }}>{String(rv?.dap_an_key)}</b>}</p>}
               {rv?.loi_giai && <div className="mt-2 pt-2 text-[15.5px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}><p className="mb-1 text-[13px] font-semibold uppercase" style={{ color: MAU.muted }}>Lời giải</p><ChuMon mon={test.mon}>{rv.loi_giai}</ChuMon></div>}
               {rv?.anh_dap_an && <img src={rv.anh_dap_an} alt="lời giải" className="mt-2 max-h-72 rounded-lg bg-white" style={{ border: `1px solid ${MAU.line}` }} />}
             </div>
