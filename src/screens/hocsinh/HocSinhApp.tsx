@@ -881,16 +881,19 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
   }
 
   const xongCua = (t: BaiTestCuaHS) => t.bai_lam?.trang_thai === 'da_nop'
+  // Bài nằm ở Ô nào: theo loại bài; riêng ĐỀ LÀM TRÊN LỚP của lớp luyện đề (bai_test.luyen_de = 'tren_lop', spec-luyen-de §2) là bài
+  // trên lớp của buổi ⇒ ô "Bài tập trên lớp", không phải ô "Làm đề thi thử". Nhãn do DB gắn lúc giao — app không tự suy.
+  const loaiO = (t: BaiTestCuaHS) => (t.luyen_de === 'tren_lop' ? 'giao_trinh' : t.loai)
   // Bài trên lớp/ET/BTVN/đề thi của MÔN đang chọn (bai_test.mon) — trước 01/10 hiện lẫn mọi môn.
   const cuaKhu = (id: KhuId) => {
     const loai = KHU.find((k) => k.id === id)?.loai
-    return loai ? (tests ?? []).filter((t) => t.loai === loai && (!monChon || t.mon === monChon)) : []
+    return loai ? (tests ?? []).filter((t) => loaiO(t) === loai && (!monChon || t.mon === monChon)) : []
   }
   // Số việc đang chờ của TỪNG môn (chấm số trên nút môn ở thanh chọn môn) = bài còn làm được ở các ô danh sách ĐANG HIỆN
   // (cấp 3; cấp 1–2 không có ô ET/BTVN) + buổi bổ trợ hôm nay. Đếm item hiển thị cho badge, không phải chỉ số nghiệp vụ.
   const loaiHien = new Set(cap1 || cap2 ? [] : KHU.filter((k) => !KHU_CHI_CAP1.has(k.id) && k.loai).map((k) => k.loai!))
   const demMon: Record<string, number> = Object.fromEntries(lopMons.map((m) => [m.mon,
-    (tests ?? []).filter((t) => t.mon === m.mon && loaiHien.has(t.loai) && !xongCua(t) && !daHetHan(t)).length
+    (tests ?? []).filter((t) => t.mon === m.mon && loaiHien.has(loaiO(t)) && !xongCua(t) && !daHetHan(t)).length
     + boTro.lich.filter((l) => l.mon === m.mon && l.hom_nay).length]))
   // Ô cần kho mà môn đang chọn chưa có kho ⇒ khoá + báo (đè sub/onClick của ô).
   const khoaThieuKho = (id: KhuId): Partial<HomeCard> => KHU_CAN_KHO.has(id) && !monCoKho

@@ -50,7 +50,9 @@ export type Team = { id: string; ma: string; ten: string; thu_tu: number }
 // GHẾ (vị trí) — xương sống tổ chức. Cây = cha_id giữa GHẾ; người chỉ là kẻ ngồi (nhan_su_id null = ghế trống).
 export type ViTri = { id: string; team_id: string; ten: string | null; cap: 'truong' | 'pho' | 'thanh_vien'; cha_id: string | null; nhan_su_id: string | null; vai_tro_id?: string | null; mon?: string | null }
 export type MucNangLuc = { id: string; ma: string; bac: string; muc: number; thu_tu: number; ten: string | null }
-export type Lop = { id: string; ten_lop: string; mon: string; khoi: string | null; bac: string | null; co_so: string | null; ngay_khai_giang: string | null; trang_thai: 'dang_hoc' | 'dong'; created_at?: string; muc_hoc_phi_id?: string | null; muc_hoc_lieu_id?: string | null }
+export type Lop = { id: string; ten_lop: string; mon: string; khoi: string | null; bac: string | null; co_so: string | null; ngay_khai_giang: string | null; trang_thai: 'dang_hoc' | 'dong'; created_at?: string; muc_hoc_phi_id?: string | null; muc_hoc_lieu_id?: string | null; giai_doan?: GiaiDoanLop }
+// Giai đoạn của lớp (spec-luyen-de.md §1): hoc = đang học chương trình · luyen_de = đã học xong, luyện đề.
+export type GiaiDoanLop = 'hoc' | 'luyen_de'
 
 // Bậc/hệ (S/A/B/C) + sĩ số tối đa MỖI LỚP của bậc (null = không giới hạn). Vd hệ S = 20.
 export type LopBac = { ma: string; ten: string; thu_tu: number; si_so_toi_da: number | null }
@@ -518,6 +520,12 @@ export async function createLop(p: Partial<Lop> & { ten_lop: string; mon: string
 export async function updateLop(id: string, patch: Partial<Lop>): Promise<void> {
   xoaCacheHoSo()
   const { error } = await supabase.from('lop').update({ ...patch, updated_at: new Date().toISOString() }).eq('id', id)
+  if (error) throw error
+}
+/** Đổi giai đoạn của lớp — chỉ trưởng khối đúng môn × khối / trưởng bộ môn (DB chặn); vết do trigger ghi. */
+export async function datGiaiDoanLop(id: string, giaiDoan: GiaiDoanLop): Promise<void> {
+  xoaCacheHoSo()
+  const { error } = await supabase.rpc('fn_lop_giai_doan_dat', { p_lop: id, p_giai_doan: giaiDoan })
   if (error) throw error
 }
 export async function deleteLop(id: string): Promise<void> {

@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react'
 import { KHOI_OPTIONS, DEFAULT_KHOI } from '../../lib/kho/api'
 import {
-  listLop, createLop, updateLop, deleteLop,
+  listLop, createLop, updateLop, deleteLop, datGiaiDoanLop,
   listPhanCongByLop, addPhanCong, removePhanCong,
   listTKB, dongTKB,
   listHSCuaLop, ghiDanh, roiLop, setBandGhiDanh, setNgayVao as setNgayVaoApi, listHSChuaCoLopMon, todayVN,
   listNhanSu, listMucNangLuc, thongKeLop, listLopBac,
-  type Lop, type PhanCongLop, type ThoiKhoaBieu, type HSTrongLop, type NhanSu, type HocSinh, type MucNangLuc, type LopThongKe,
+  type Lop, type PhanCongLop, type ThoiKhoaBieu, type HSTrongLop, type NhanSu, type HocSinh, type MucNangLuc, type LopThongKe, type GiaiDoanLop,
 } from '../../lib/nhansu'
 import { Shell, Field, inp, Seg, Actions, BacChip } from '../kho/ui'
 import SearchSelect from '../../components/SearchSelect'
@@ -236,6 +236,7 @@ function LopDetail({ id, onClose }: { id: string; onClose: () => void }) {
               {lop.ngay_khai_giang > todayVN() ? `khai giảng ${lop.ngay_khai_giang}` : 'đang học'}
             </span>
           : <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-500">chưa đặt khai giảng</span>}
+        <GiaiDoanNut lop={lop} onDoi={(g) => setLop((l) => (l ? { ...l, giai_doan: g } : l))} />
         <button onClick={() => setEditInfo(true)} className="ml-auto text-[13px] text-indigo-600 hover:underline">Sửa thông tin</button>
       </div>
 
@@ -260,6 +261,35 @@ function LopDetail({ id, onClose }: { id: string; onClose: () => void }) {
 
       {editInfo && <EditLopModal lop={lop} onClose={() => setEditInfo(false)} onSaved={() => { setEditInfo(false); reload() }} onDeleted={onClose} />}
     </div>
+  )
+}
+
+// Giai đoạn của lớp (spec-luyen-de.md §1): "luyện đề" ⇒ giao đề Trên lớp là làm cả đề trên app (đồng hồ, máy chấm, tính như bài test),
+// buổi luyện đề không cần ET. Chỉ trưởng khối đúng môn × khối / trưởng bộ môn đổi được — DB chặn và tự ghi vết; người khác bấm thấy lý do.
+function GiaiDoanNut({ lop, onDoi }: { lop: Lop; onDoi: (g: GiaiDoanLop) => void }) {
+  const [busy, setBusy] = useState(false)
+  const [loi, setLoi] = useState<string | null>(null)
+  const dang = lop.giai_doan === 'luyen_de'
+  async function doi() {
+    const moi: GiaiDoanLop = dang ? 'hoc' : 'luyen_de'
+    if (!confirm(dang
+      ? `Đưa lớp ${lop.ten_lop} về "đang học chương trình"?
+
+Bài đã giao trước đó giữ nguyên.`
+      : `Chuyển lớp ${lop.ten_lop} sang GIAI ĐOẠN LUYỆN ĐỀ?
+
+Từ lúc này, giao đề "Trên lớp" cho lớp là học sinh làm cả đề trên app (có đồng hồ, máy chấm, nộp xong thấy đáp án, tính như bài test); buổi luyện đề không cần ET.`)) return
+    setBusy(true); setLoi(null)
+    try { await datGiaiDoanLop(lop.id, moi); onDoi(moi) } catch (e: any) { setLoi(e.message ?? String(e)) } finally { setBusy(false) }
+  }
+  return (
+    <>
+      <button disabled={busy} onClick={doi} title="Giai đoạn của lớp — trưởng khối / trưởng bộ môn đổi được"
+        className={`rounded px-1.5 py-0.5 text-[11px] font-medium disabled:opacity-50 ${dang ? 'bg-violet-50 text-violet-700 hover:bg-violet-100' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}`}>
+        {dang ? '🎯 Giai đoạn: luyện đề' : 'Giai đoạn: học chương trình'}
+      </button>
+      {loi && <span className="text-[11px] text-rose-600">{loi}</span>}
+    </>
   )
 }
 

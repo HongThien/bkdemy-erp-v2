@@ -200,6 +200,25 @@ export async function ganDeThi(deId: string, lopId: string, ngay: string, loai: 
   if (error) throw error
   return { taiLieuId: data as string, doiTen: await renumberBuoiLop(lopId) }
 }
+// ── LỚP Ở GIAI ĐOẠN LUYỆN ĐỀ (spec-luyen-de.md §2, mig 202612041930) ──
+// Trên lớp = MỘT lượt gọi: bản gán Giáo trình buổi (in đề) + lượt làm cả đề trên app có đồng hồ, nộp xong thấy đáp án, tính như bài test.
+export type LoiLuyenDe = 'chua_duyet' | 'thieu_du_lieu' | 'sai_khuon' | 'dap_so_khong_to_duoc'
+export type KiemLuyenDe = {
+  hop_le: boolean; loi: LoiLuyenDe[]
+  so: { trac_nghiem: number; dung_sai: number; tra_loi_ngan: number; khac: number; dung_sai_khong_du_4_y: number }
+  khong_to_duoc: { stt: number; ma_cau: string; dap_an: string | null }[]
+}
+export async function kiemLuyenDe(deId: string): Promise<KiemLuyenDe> {
+  const { data, error } = await supabase.rpc('fn_luyen_de_kiem_de', { p_de: deId })
+  if (error) throw error
+  return data as KiemLuyenDe
+}
+export async function giaoLuyenDe(deId: string, lopId: string, ngay: string): Promise<{ taiLieuId: string; baiTestId: string; thoiGianPhut: number; doiTen: { id: string; loai: string }[] }> {
+  const { data, error } = await supabase.rpc('fn_luyen_de_giao', { p_de: deId, p_lop: lopId, p_ngay: ngay, p_duong: 'tren_lop' })
+  if (error) throw error
+  const r = data as { tai_lieu_id: string; bai_test_id: string; thoi_gian_phut: number }
+  return { taiLieuId: r.tai_lieu_id, baiTestId: r.bai_test_id, thoiGianPhut: r.thoi_gian_phut, doiTen: await renumberBuoiLop(lopId) }
+}
 export type DeDaGan = { tai_lieu_id: string; loai: LoaiGan; ten: string; lop_id: string; lop_ten: string; ngay: string; created_at: string; bai_test_id: string | null; so_da_lam: number }
 export async function listDeDaGan(deId: string): Promise<DeDaGan[]> {
   const { data, error } = await supabase.rpc('fn_de_thi_da_gan', { p_de: deId })
@@ -354,9 +373,9 @@ export async function luuFormTLN(mon: string, kho: Kho, maCau: string, luaChon: 
 }
 
 // ── Lượt thi (bai_test loai='de_thi') của 1 đề ──
-export type LuotThi = { id: string; lop_id: string; ngay: string; thoi_gian_phut: number | null; khoa_reveal: boolean; so_cau: number; created_at: string; lop_ten: string }
+export type LuotThi = { id: string; lop_id: string; ngay: string; thoi_gian_phut: number | null; khoa_reveal: boolean; so_cau: number; created_at: string; lop_ten: string; luyen_de: 'tren_lop' | 'btvn' | null }
 export async function listLuotThi(deId: string): Promise<LuotThi[]> {
-  const { data, error } = await supabase.from('bai_test').select('id, lop_id, ngay, thoi_gian_phut, khoa_reveal, so_cau, created_at, lop:lop_id(ten_lop)')
+  const { data, error } = await supabase.from('bai_test').select('id, lop_id, ngay, thoi_gian_phut, khoa_reveal, so_cau, created_at, luyen_de, lop:lop_id(ten_lop)')
     .eq('nguon_tai_lieu_id', deId).eq('loai', 'de_thi').order('created_at', { ascending: false }).limit(100)
   if (error) throw error
   return ((data ?? []) as any[]).map((r) => ({ ...r, lop_ten: r.lop?.ten_lop ?? '?' }))

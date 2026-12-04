@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-626 bảng · 43 view · 0 enum · 523 trigger · 2150 function
+627 bảng · 43 view · 0 enum · 524 trigger · 2154 function
 
 ## _app_secrets
 
@@ -269,6 +269,7 @@
 | thu_thach | boolean |  | false |  |  |
 | luyen_yeu | boolean |  | false |  |  |
 | cau_hinh_in | jsonb | Y |  |  |  |
+| luyen_de | text | Y |  |  | `tren_lop` · `btvn` |
 
 ## bai_test_cau
 
@@ -5981,6 +5982,7 @@ END |  |  |
 | muc_hoc_lieu_id | uuid | Y |  | FK→muc_hoc_lieu.id |  |
 | link_online | text | Y |  |  |  |
 | la_1_1 | boolean |  | false |  |  |
+| giai_doan | text |  | 'hoc'::text |  | `hoc` · `luyen_de` |
 
 ## lop_bac
 
@@ -6000,6 +6002,17 @@ END |  |  |
 | hs | uuid[] |  |  |  |  |
 | nh | jsonb |  |  |  |  |
 | tinh_at | timestamp with time zone |  |  |  |  |
+
+## lop_giai_doan_log
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | bigint |  |  | PK |  |
+| lop_id | uuid |  |  | FK→lop.id |  |
+| cu | text |  |  |  |  |
+| moi | text |  |  |  |  |
+| nguoi | uuid | Y |  |  |  |
+| luc | timestamp with time zone |  | now() |  |  |
 
 ## luyen_gioi_han
 
@@ -7128,7 +7141,7 @@ END |  |  |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
 | mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
-| khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
+| khoi | text |  |  | FK→sotay_ct_hinh.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
 | ten | text |  |  |  |  |
@@ -12137,6 +12150,7 @@ WITH luot AS (
 | lich_test_khung | trg_lich_test_khung_chan_trung | BEFORE | INSERT/UPDATE | _ts_khung_chan_trung |
 | lich_test_khung | trg_log_lich_test_khung | AFTER | INSERT/DELETE/UPDATE | _lich_test_ghi_log |
 | lich_test_khung | trg_updated_lich_test_khung | BEFORE | UPDATE | _lich_test_cham_updated |
+| lop | lop_giai_doan_vet | BEFORE | UPDATE | _lop_giai_doan_tg |
 | mtt_chot | mtt_chot_bat_bien_trg | BEFORE | DELETE/UPDATE | _mtt_chot_bat_bien |
 | mtt_cong_bo_lai | mtt_cong_bo_lai_bat_bien_trg | BEFORE | DELETE/UPDATE | _mtt_chot_bat_bien |
 | mtt_ke_hoach | mtt_ke_hoach_bat_bien_trg | BEFORE | DELETE/UPDATE | _mtt_chot_bat_bien |
@@ -12678,6 +12692,7 @@ WITH luot AS (
 - `_lich_test_cham_updated()` → trigger
 - `_lich_test_ghi_log()` → trigger
 - `_lop_dang_da_hoc_lam_moi(p_giay integer DEFAULT 20)` → integer
+- `_lop_giai_doan_tg()` → trigger
 - `_lop_nh_tinh(v_hs uuid[])` → TABLE(hoc_sinh_id uuid, goc text, nhom text)
 - `_luot_hoc_that(p_hs uuid, p_tu timestamp with time zone, p_den timestamp with time zone)` → TABLE(bai_lam_id uuid, mon text, nop_at timestamp with time zone, ngay date, thu_thach boolean, so_cau integer, dung integer, dung_moi integer, giay_tb numeric, tinh boolean, ly_do text)
 - `_luot_hoc_that_nguong()` → jsonb
@@ -13827,8 +13842,11 @@ WITH luot AS (
 - `fn_lich_truc_kiem_trung(p_thu integer, p_gio_bd time without time zone, p_gio_kt time without time zone, p_phong text, p_ns uuid, p_ns2 uuid, p_tu date DEFAULT NULL::date, p_den date DEFAULT NULL::date, p_bo_qua uuid DEFAULT NULL::uuid)` → jsonb
 - `fn_lich_truc_luu(p_id uuid, p_mon text, p_khoi text, p_bac text, p_thu integer, p_gio_bd time without time zone, p_gio_kt time without time zone, p_phong text, p_so_ta integer, p_ns uuid, p_ns2 uuid, p_suc_chua integer, p_hieu_luc_tu date, p_ghi_chu text, p_chap_nhan boolean DEFAULT false)` → jsonb
 - `fn_lich_truc_xoa(p_id uuid, p_xac_nhan boolean DEFAULT false)` → jsonb
+- `fn_lop_giai_doan_dat(p_lop uuid, p_giai_doan text)` → text
 - `fn_lop_hs_thang(p_ym text)` → TABLE(hoc_sinh_id uuid, mon text, khoi text, ten_lop text)
 - `fn_luot_hoc_that_ket_qua(p_bai_lam_id uuid)` → jsonb
+- `fn_luyen_de_giao(p_de uuid, p_lop uuid, p_ngay date, p_duong text DEFAULT 'tren_lop'::text)` → jsonb
+- `fn_luyen_de_kiem_de(p_de uuid)` → jsonb
 - `fn_luyen_gioi_han_dat(p_bat boolean DEFAULT NULL::boolean, p_muc_do_de_toi_da smallint DEFAULT NULL::smallint, p_tran_cau_ngay integer DEFAULT NULL::integer)` → jsonb
 - `fn_mastery_cells_bdm(p_hs uuid[], p_include_btvn boolean DEFAULT false, p_since timestamp with time zone DEFAULT NULL::timestamp with time zone, p_window integer DEFAULT 5, p_tin_cao integer DEFAULT 5, p_tin_tb integer DEFAULT 3, p_den timestamp with time zone DEFAULT NULL::timestamp with time zone)` → TABLE(hoc_sinh_id uuid, ma_dang text, score numeric, n bigint, muc text, tin text)
 - `fn_mastery_cells_hinh(p_hs uuid[], p_include_btvn boolean DEFAULT false, p_since timestamp with time zone DEFAULT NULL::timestamp with time zone)` → TABLE(hoc_sinh_id uuid, hinh_baitoan_id uuid, score numeric, n bigint, muc text, tin text)

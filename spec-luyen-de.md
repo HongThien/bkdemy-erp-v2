@@ -180,6 +180,16 @@ Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây
 6. Trợ giảng nhập thay (hàm ghi thay có vết) · màn theo dõi trong buổi.
 7. Kho đề thi: chặn giao đề không đúng khuôn / đáp số không tô được 4 ô.
 
+> **Đã build 04/12 (tối)** — mig `202612041921` · `202612041929` · `202612041930` · `202612041940`:
+> - **(4) xong.** Tấm tô 4 cột thay bàn phím ở `ONhap4O`, áp cho MỌI bài có `kieu_nhap='phieu_4o'` (mọi khối). Đáp số kho ghi dấu chấm ("1.5") giờ cũng được nhận là 4 ô (`_de_thi_hop_le_4o` soi sau khi đưa về cách ghi của phiếu); "Đáp án đúng" hiện bằng 4 ô.
+> - **(1) xong.** `lop.giai_doan` ('hoc' | 'luyen_de') + sổ vết `lop_giai_doan_log` (trigger ghi) + `fn_lop_giai_doan_dat`. Người đổi được = người chốt bổ trợ của (môn, khối) đó (`_bt_duoc_chot`). Màn: nút "Giai đoạn" ở đầu màn chi tiết lớp (Quản lý lớp).
+> - **(2) xong.** `fn_luyen_de_giao(đề, lớp, ngày)`: một lượt gọi = bản gán Giáo trình buổi (in) + lượt làm cả đề có đồng hồ (phút theo đề, mặc định 90), không khoá đáp án, nhãn `bai_test.luyen_de='tren_lop'`. Kho đề thi → Giao đề: chọn lớp luyện đề thì còn hai lựa chọn *Trên lớp · làm cả đề* và *BTVN*. App HS xếp bài này vào ô "Bài tập trên lớp". Một buổi một đề: bản gán của buổi đó không mở thêm được bản làm từng câu.
+> - **(7) xong.** `fn_luyen_de_kiem_de`: đã duyệt · không thiếu dữ liệu · đúng 12 – 4 – 6 (Đúng/Sai đủ 4 ý, không loại câu khác) · đáp số Phần III tô được. Hộp thoại giao nêu rõ câu vướng và khoá nút. Đo 40 đề mới duyệt nhất: 35 giao được, 3 sai khuôn, 2 vướng đáp số.
+> - **(5) KHÔNG sửa hàm việc — dùng cơ chế sẵn có.** Buổi không có tài liệu ET thì việc ET vốn tự đóng 1 giờ sau giờ tan (`_buoi_tu_dong_khong_et_btvn`, Thùy 28/10) ⇒ buổi luyện đề không để lại việc ET tồn, mọi nơi đọc mốc `et_dong_at` nhất quán. Lệch so với câu chữ §4: việc ET vẫn hiện trong danh sách tới 1 giờ sau tan ca rồi mới tự đóng. Phần "BTVN là đề ⇒ không sinh việc chấm" đi cùng (3).
+> - **(3) CHƯA.** BTVN từ đề của lớp luyện đề hiện vẫn đi đường cũ (gán + mở app, chấm từng câu). `fn_luyen_de_giao` đã nhận tham số đường, hiện từ chối 'btvn'.
+> - **(6) CHƯA** phần trợ giảng nhập thay. Theo dõi + thu bài trong buổi: dùng bảng "Các lượt thi trên app" của đề (đã có).
+> - **Chờ người sửa đáp số (không tự sửa):** 3 câu của đề đã duyệt không tô được trên 4 ô — `T11200000012087` (11664) · `T1120000001334` (65.41) · `T112020401371` (14.83).
+
 **Đợt 2 — Bài tập bổ trợ**
 1. `bo_tro_de_xuat`: thêm hình thức (`ca` / `tu_lam`); `muc` thành "không áp dụng" với `tu_lam` (hiện `NOT NULL`, CHECK 1–4); chỉ mục "một hoạt động mở" (`bo_tro_de_xuat_mo_uq`) thu về hình thức `ca`.
 2. Sổ nhóm treo: một bảng thường có `mon` (em × môn × nhóm; ngày giao · lần chốt gốc · đóng lúc nào, vì test hay huỷ) + danh sách dạng của nhóm; đóng bằng trigger khi bài test nộp. Đóng là trạng thái suy từ bảng khác ⇒ trigger, không cho app tự ghi.

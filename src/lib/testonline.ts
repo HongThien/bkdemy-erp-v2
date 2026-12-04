@@ -20,6 +20,7 @@ export type BaiTest = {
   id: string; nguon_tai_lieu_id: string | null; lop_id: string; hoc_sinh_id: string | null; ngay: string
   loai: TestLoai; mon: string; trang_thai: 'mo' | 'dong'; so_cau: number
   deadline: string | null; khoa_reveal: boolean; co_nhieu_ma_de: boolean; created_at: string
+  luyen_de?: 'tren_lop' | 'btvn' | null // bài thuộc đường luyện đề nào (mig 202612041929); null = không áp dụng
   thoi_gian_phut?: number | null // đề thi: giới hạn phút tính từ bai_lam.bat_dau_at (mig 202609272027) — null = không giới hạn
 }
 export type BaiTestCau = {
@@ -105,9 +106,9 @@ export const PHAT_HANH_DUOC = new Set(Object.keys(DOC_MAP))
 // các loại còn lại lấy lop_id/ngay sẵn có trên doc (như trước, override optional).
 export type CheDoPhatHanh = 'toan_bo' | 'tung_phan'
 export async function phatHanhTest(taiLieuId: string, override?: { lopId: string; ngay: string } | null, opts?: { cheDo?: CheDoPhatHanh }): Promise<PhatHanhKetQua> {
-  const { data: tl, error: e0 } = await supabase.from('tai_lieu').select('id, lop_id, ngay, mon, nhanh, loai, cau_hinh, khoi').eq('id', taiLieuId).single()
+  const { data: tl, error: e0 } = await supabase.from('tai_lieu').select('id, lop_id, ngay, mon, nhanh, loai, cau_hinh, khoi, nguon_id').eq('id', taiLieuId).single()
   if (e0) throw e0
-  const doc = tl as { id: string; lop_id: string | null; ngay: string | null; mon: string; nhanh: string | null; loai: string; cau_hinh: any; khoi: string | null }
+  const doc = tl as { id: string; lop_id: string | null; ngay: string | null; mon: string; nhanh: string | null; loai: string; cau_hinh: any; khoi: string | null; nguon_id: string | null }
   const map = DOC_MAP[doc.loai]
   if (!map) throw new Error('Chỉ phát hành online được BTVN, ET, giáo trình buổi hoặc đề thi.')
   const lopId = override?.lopId ?? doc.lop_id
@@ -116,6 +117,13 @@ export async function phatHanhTest(taiLieuId: string, override?: { lopId: string
 
   const existed = await getBaiTestByDoc(doc.id, lopId, ngay, map.testLoai)
   if (existed) throw new Error('Doc này đã phát hành rồi cho lớp+ngày này (1 doc×lớp×ngày = 1 test). Xoá test cũ nếu muốn phát lại.')
+
+  // Lớp luyện đề: Giáo trình buổi gán từ đề mà buổi đó ĐÃ có lượt làm cả đề trên lớp (fn_luyen_de_giao) ⇒ không mở thêm bản
+  // làm-từng-câu của cùng đề (một buổi, một đề, một lần đo).
+  if (doc.loai === 'giao_trinh_buoi' && doc.nguon_id) {
+    const luot = await getBaiTestByDoc(doc.nguon_id, lopId, ngay, 'de_thi')
+    if (luot?.luyen_de === 'tren_lop') throw new Error('Buổi này đang dùng đề làm BÀI LUYỆN ĐỀ TRÊN LỚP (học sinh làm cả đề rồi nộp trên app) — không mở thêm bản làm từng câu.')
+  }
 
   const caus = await map.getCaus(taiLieuId)
   // Snapshot LÝ THUYẾT dạng (HS ko đọc kho) — batch theo môn của doc.
