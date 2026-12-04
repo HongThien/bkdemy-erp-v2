@@ -210,7 +210,7 @@ Tổng sản phẩm = Năng suất × Thời gian.
 Theo kế hoạch, trong cùng một thời gian như nhau, đội I phải làm được 810 sản phẩm, đội II phải làm được 900 sản phẩm. Thực tế, đội I đã hoàn thành trước thời hạn 3 ngày, đội II hoàn thành trước thời hạn 6 ngày. Tính số sản phẩm mỗi đội làm được trong một ngày, biết rằng mỗi ngày đội II làm được nhiều hơn đội I 4 sản phẩm.
 Bài giải:
 Gọi số sản phẩm đội I làm được trong một ngày là $x$ (sản phẩm; $x > 0$). Khi đó mỗi ngày đội II làm được $x + 4$ (sản phẩm).
-$\def\arraystretch{2.2}\begin{array}{|l|c|c|c|}\hline & \text{Tổng sản phẩm} & \text{Năng suất} & \text{Thời gian làm thực tế} \\ \hline \text{Đội I} & 810 & x & \dfrac{810}{x} \\ \hline \text{Đội II} & 900 & x + 4 & \dfrac{900}{x + 4} \\ \hline \end{array}$
+$\def\arraystretch{1.5}\begin{array}{|l|c|c|c|}\hline & \text{Tổng sản phẩm} & \text{Năng suất} & \text{Thời gian làm thực tế} \\ \hline \text{Đội I} & 810 & x & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{810}{x} \\ \hline \text{Đội II} & 900 & x + 4 & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{900}{x + 4} \\ \hline \end{array}$
 Đội I xong trước thời hạn 3 ngày nên thời hạn là $\frac{810}{x} + 3$ (ngày). Đội II xong trước thời hạn 6 ngày nên thời hạn là $\frac{900}{x + 4} + 6$ (ngày).
 Hai đội có cùng thời hạn nên ta có phương trình: $\frac{810}{x} + 3 = \frac{900}{x + 4} + 6 \Leftrightarrow \frac{270}{x} - \frac{300}{x + 4} = 1$.
 Suy ra $270(x + 4) - 300x = x(x + 4) \Leftrightarrow x^2 + 34x - 1080 = 0 \Leftrightarrow (x - 20)(x + 54) = 0$.
@@ -227,7 +227,7 @@ Phương trình thường gặp: $t_{\text{chậm}} - t_{\text{nhanh}} = t_{\tex
 Một xe khách và một xe du lịch khởi hành cùng một lúc từ Hà Nội đi Hải Phòng. Xe du lịch có vận tốc lớn hơn vận tốc xe khách là 20 km/h, do đó đến Hải Phòng trước xe khách 25 phút. Tính vận tốc mỗi xe, biết khoảng cách giữa Hà Nội và Hải Phòng là 100 km.
 Bài giải:
 Gọi vận tốc của xe khách là $x$ (km/h; $x > 0$). Khi đó vận tốc của xe du lịch là $x + 20$ (km/h).
-$\def\arraystretch{2.2}\begin{array}{|l|c|c|c|}\hline & S \text{ (km)} & v \text{ (km/h)} & t \text{ (giờ)} \\ \hline \text{Xe khách} & 100 & x & \dfrac{100}{x} \\ \hline \text{Xe du lịch} & 100 & x + 20 & \dfrac{100}{x + 20} \\ \hline \end{array}$
+$\def\arraystretch{1.5}\begin{array}{|l|c|c|c|}\hline & S \text{ (km)} & v \text{ (km/h)} & t \text{ (giờ)} \\ \hline \text{Xe khách} & 100 & x & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{100}{x} \\ \hline \text{Xe du lịch} & 100 & x + 20 & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{100}{x + 20} \\ \hline \end{array}$
 Đổi: 25 phút $= \frac{25}{60}$ giờ $= \frac{5}{12}$ giờ.
 Xe du lịch đến trước xe khách 25 phút nên ta có phương trình: $\frac{100}{x} - \frac{100}{x + 20} = \frac{5}{12}$.
 Suy ra $1200(x + 20) - 1200x = 5x(x + 20) \Leftrightarrow x^2 + 20x - 4800 = 0 \Leftrightarrow (x - 60)(x + 80) = 0$.
@@ -300,7 +300,7 @@ Một xí nghiệp sản xuất nước mắm dự định thu mua 120 tấn cá
 Bài giải:
 Trong bài này: Số tấn cá thu mua = Số tấn cá mua mỗi tuần × Số tuần.
 Gọi số tấn cá xí nghiệp phải mua mỗi tuần theo kế hoạch là $x$ (tấn; $x > 0$).
-$\def\arraystretch{2.2}\begin{array}{|l|c|c|c|}\hline & \text{Số tấn cá thu mua} & \text{Số tấn mỗi tuần} & \text{Số tuần} \\ \hline \text{Kế hoạch} & 120 & x & \dfrac{120}{x} \\ \hline \text{Thực tế} & 120 + 10 = 130 & x + 6 & \dfrac{130}{x + 6} \\ \hline \end{array}$
+$\def\arraystretch{1.5}\begin{array}{|l|c|c|c|}\hline & \text{Số tấn cá thu mua} & \text{Số tấn mỗi tuần} & \text{Số tuần} \\ \hline \text{Kế hoạch} & 120 & x & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{120}{x} \\ \hline \text{Thực tế} & 120 + 10 = 130 & x + 6 & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{130}{x + 6} \\ \hline \end{array}$
 Xí nghiệp hoàn thành sớm hơn 1 tuần nên ta có phương trình: $\frac{120}{x} - \frac{130}{x + 6} = 1$.
 Suy ra $120(x + 6) - 130x = x(x + 6) \Leftrightarrow x^2 + 16x - 720 = 0 \Leftrightarrow (x - 20)(x + 36) = 0$.
 $x = 20$ (thoả mãn điều kiện); $x = -36$ (loại).
