@@ -7,13 +7,13 @@ import BaoCaoCaNhan, { type OChon } from '../troly/BaoCaoCaNhan'
 import WidgetDangYeu, { khoaO } from '../qlcl/WidgetDangYeu'
 import { tongQuanDangYeu, type OTongQuan } from '../../lib/qlcl'
 import { monTbm } from '../../lib/phongTk'
-import { DanhSachBoTro } from './ChatLuongPhong'
+import { DanhSachBoTro, HoSoTrongPhong, DsBoTroTrongPhong, moSauGioTrongPhong, MUC_CL, laMucCl, type MucCl, type HsMo } from './ChatLuongPhong'
 import DashboardHocTapScreen from '../danhgia/DashboardHocTapScreen'
 import { nhoBen } from '../../lib/nho'
 
-// Thùy 02/12: "Hồ sơ học tập" tách ra lá riêng (ho_so_hoc_tap) — bấm tên em ở đây chuyển sang lá đó.
-type MucTbm = 'dashboard' | 'chung' | 'bo_tro'
-const MUC_TBM: [MucTbm, string][] = [['dashboard', 'Dashboard học tập'], ['chung', 'Tình hình chung'], ['bo_tro', 'Danh sách bổ trợ']]
+// Thùy 04/12: Hồ sơ học tập + Danh sách bổ trợ (theo ngày) có ngay trong phòng — cùng thanh mục với phòng trưởng khối (ChatLuongPhong).
+type MucTbm = MucCl
+const MUC_TBM = MUC_CL
 const NHO = nhoBen<{ cacO: OTongQuan[] | null; qt: OChon | null; cl: OChon | null; clMuc: MucTbm }>('phan_viec_pgd', { cacO: null, qt: null, cl: null, clMuc: 'dashboard' }, { luu: ['qt', 'cl', 'clMuc'] })
 const tenO = (o: OChon) => `${o.mon === 'Toán' ? '' : `${o.mon} `}Khối ${o.khoi}`
 
@@ -55,11 +55,14 @@ export function QuanTriTbm() {
 }
 
 // Thùy 10/11: thêm mục "Danh sách bổ trợ" — trưởng khối gửi lên, trưởng bộ môn duyệt (= mở case) / trả lại.
-export function ChatLuongTbm({ onTaoCaNhe, onMoHoSo }: { onTaoCaNhe: () => void; onMoHoSo: (hs: string, mon: string) => void }) {
+// _p: lối nhảy ra sảnh cũ — từ 04/12 hồ sơ + danh sách bổ trợ mở ngay trong phòng; giữ chữ ký cho nơi gọi.
+export function ChatLuongTbm(_p: { onTaoCaNhe?: () => void; onMoHoSo?: (hs: string, mon: string) => void } = {}) {
   const cacO = useCacO()
-  const [muc, setMucS] = useState<MucTbm>(NHO.clMuc in { dashboard: 1, chung: 1, bo_tro: 1 } ? NHO.clMuc : 'dashboard')   // 'hoso' cũ đã lưu ở máy ⇒ về Dashboard
+  const [muc, setMucS] = useState<MucTbm>(laMucCl(NHO.clMuc) ? NHO.clMuc : 'dashboard')
   const setMuc = (m: MucTbm) => { NHO.clMuc = m; setMucS(m) }
-  const moHoSo = onMoHoSo
+  const [hsMo, setHsMo] = useState<HsMo>(null)
+  const moHoSo = (hs: string, mon: string) => { setHsMo({ hs, mon }); setMuc('hoso') }
+  const onTaoCaNhe = () => { moSauGioTrongPhong(); setMuc('ds') }
   const thanh = (on: boolean) => `whitespace-nowrap rounded-lg px-3 py-1 text-[12.5px] font-semibold ${on ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-600 hover:bg-slate-50'}`
   // Thùy 17/11: trưởng bộ môn / giám đốc có ĐỦ 4 mục như trưởng khối (kể cả Dashboard học tập + tab Mục tiêu tuần), chỉ khác phạm vi: mọi khối của môn (DB cấp ô).
   const thanhMuc = (
@@ -72,6 +75,8 @@ export function ChatLuongTbm({ onTaoCaNhe, onMoHoSo }: { onTaoCaNhe: () => void;
     <div className="space-y-4">
       {muc !== 'dashboard' && thanhMuc}
       {muc === 'dashboard' && (cacO ? <DashboardHocTapScreen phong={{ o: cacO.map((x) => ({ mon: x.mon, khoi: x.khoi })), onMoHoSo: moHoSo, dau: thanhMuc }} /> : <>{thanhMuc}{cho}</>)}
+      {muc === 'hoso' && <HoSoTrongPhong mo={hsMo} />}
+      {muc === 'ds' && <DsBoTroTrongPhong onMoHoSo={moHoSo} />}
       {muc === 'bo_tro' && (cacO ? <DanhSachBoTro che="tbm" cacO={cacO} onMoHoSo={moHoSo} /> : cho)}
       {muc === 'chung' && <ChatLuongTbmChung cacO={cacO} onTaoCaNhe={onTaoCaNhe} />}
     </div>

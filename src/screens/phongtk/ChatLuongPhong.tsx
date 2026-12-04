@@ -1,21 +1,40 @@
 // CHẤT LƯỢNG trong phòng (Thùy 10/11). Story: trưởng khối đọc Dashboard học tập, nắm tình hình chung và ra quyết định bổ trợ.
-//   Trưởng khối: thanh 4 mục — Dashboard học tập · Tình hình chung (màn cũ) · Hồ sơ học tập · Danh sách bổ trợ.
-//   Trưởng bộ môn: Danh sách bổ trợ ở chế độ DUYỆT (duyệt = mở case như cũ · trả lại có lý do).
+//   Thanh mục (Thùy 04/12): Dashboard học tập · Tình hình chung · HỒ SƠ HỌC TẬP · DANH SÁCH BỔ TRỢ (theo ngày, 4 tab) · Đề xuất cũ.
+//   Hồ sơ + Danh sách bổ trợ là ĐÚNG hai màn của sảnh (HoSoHocSinh · DanhSachBoTroScreen) đặt trong phòng — phòng là lối đi tắt, không có số / logic riêng.
+//   Bấm tên em ở Dashboard / Danh sách ⇒ mở tab Hồ sơ NGAY TRONG PHÒNG (không nhảy ra sảnh). Mở hồ sơ = đã xem (spec-bo-tro §0b.1).
+//   "Đề xuất cũ" = màn nháp → gửi → duyệt của luật tuần (DanhSachBoTro bên dưới), chỉ còn để xử các đề xuất treo từ trước 03/12.
 // Thay hẳn màn Duyệt bổ trợ cũ. Mọi luật ở DB (fn_btk_*, mig 202611101645); màn chỉ gọi + vá dòng vừa đổi tại chỗ.
 import { useEffect, useState } from 'react'
 import DashboardHocTapScreen from '../danhgia/DashboardHocTapScreen'
 import WidgetDangYeu from '../qlcl/WidgetDangYeu'
 import BaoCaoCaNhan from '../troly/BaoCaoCaNhan'
 import BoTroPopup from './BoTroPopup'
+import HoSoHocSinh from '../ketqua/HoSoHocSinh'
+import DanhSachBoTroScreen, { moDsBoTro } from '../botro/DanhSachBoTroScreen'
 import OLichSu from './OLichSuBoTro'
 import { tongQuanDangYeu, type OTongQuan } from '../../lib/qlcl'
 import { dsBoTro, boBoTro, guiBoTro, duyetBoTro, traLaiBoTro, NHAN_TT, TEN_MUC, TEN_UU_TIEN, type BaoDongBtk, type DongBtk } from '../../lib/boTroTk'
 import { ddmmVN } from '../../lib/tuan'
 import { nhoBen } from '../../lib/nho'
 
-// Thùy 02/12: "Hồ sơ học tập" tách ra lá riêng (ho_so_hoc_tap) — bấm tên em ở đây chuyển sang lá đó.
-type Muc = 'dashboard' | 'chung' | 'bo_tro'
-const MUC: [Muc, string][] = [['dashboard', 'Dashboard học tập'], ['chung', 'Tình hình chung'], ['bo_tro', 'Danh sách bổ trợ']]
+// Thùy 04/12: Hồ sơ học tập + Danh sách bổ trợ (theo ngày) có ngay trong phòng (lá riêng ở sảnh vẫn giữ — cùng màn).
+export type MucCl = 'dashboard' | 'chung' | 'hoso' | 'ds' | 'bo_tro'
+type Muc = MucCl
+export const MUC_CL: [MucCl, string][] = [['dashboard', 'Dashboard học tập'], ['chung', 'Tình hình chung'], ['hoso', 'Hồ sơ học tập'], ['ds', 'Danh sách bổ trợ'], ['bo_tro', 'Đề xuất cũ']]
+export const laMucCl = (m: unknown): m is MucCl => MUC_CL.some(([k]) => k === m)
+const MUC = MUC_CL
+export type HsMo = { hs: string; mon: string } | null
+
+// Hồ sơ học tập trong phòng: mo ≠ null = em vừa bấm ở Dashboard / Danh sách (mở đúng em đó); null = về em đang xem dở lần trước.
+export function HoSoTrongPhong({ mo }: { mo: HsMo }) {
+  return <HoSoHocSinh key={mo ? `${mo.hs}|${mo.mon}` : 'nho'} monDau={mo?.mon} hsDau={mo?.hs ?? null} />
+}
+// Danh sách bổ trợ (Tổng · Sau giờ · Yếu · Dashboard) trong phòng: màn gốc là màn trọn chiều cao ⇒ đặt trong khung cao cố định.
+export function DsBoTroTrongPhong({ onMoHoSo }: { onMoHoSo: (hs: string, mon: string) => void }) {
+  return <div className="flex h-[calc(100vh-225px)] min-h-[480px] flex-col overflow-hidden rounded-xl border border-slate-200"><DanhSachBoTroScreen onMoHoSo={onMoHoSo} /></div>
+}
+// "Tạo ca sau giờ" bấm trong phòng ⇒ sang tab Sau giờ của Danh sách bổ trợ trong phòng.
+export const moSauGioTrongPhong = () => moDsBoTro('saugio')
 // sống tới F5: rời phòng quay lại đúng mục (CLAUDE §React)
 // btO: môn × khối đang xem ở Danh sách bổ trợ, nhớ riêng cho từng ghế (Thùy 23/11: mở lại phải về đúng chỗ lần trước, không reset về khối đầu)
 const NHO = nhoBen<{ muc: Muc; o: OTongQuan[] | null; ds: Record<string, DongBtk[]>; btO: Partial<Record<'tk' | 'tbm', { mon: string; khoi: string | null; lop?: string | null }>> }>('chat_luong_tk', { muc: 'dashboard', o: null, ds: {}, btO: {} }, { luu: ['muc', 'btO'] })
@@ -29,11 +48,14 @@ function useOCuaToi() {
   return o
 }
 
-export function ChatLuongTK({ onTaoCaNhe, onMoHoSo }: { onTaoCaNhe: () => void; onMoHoSo: (hs: string, mon: string) => void }) {
-  const [muc, setMucS] = useState<Muc>(NHO.muc in { dashboard: 1, chung: 1, bo_tro: 1 } ? NHO.muc : 'dashboard')   // giá trị 'hoso' cũ đã lưu ở máy ⇒ về Dashboard
+// _p: lối nhảy ra sảnh cũ (onTaoCaNhe / onMoHoSo) — từ 04/12 mọi thứ mở ngay trong phòng nên không dùng nữa; giữ chữ ký cho nơi gọi.
+export function ChatLuongTK(_p: { onTaoCaNhe?: () => void; onMoHoSo?: (hs: string, mon: string) => void } = {}) {
+  const [muc, setMucS] = useState<Muc>(laMucCl(NHO.muc) ? NHO.muc : 'dashboard')
   const setMuc = (m: Muc) => { NHO.muc = m; setMucS(m) }
   const cacO = useOCuaToi()
-  const moHoSo = onMoHoSo
+  const [hsMo, setHsMo] = useState<HsMo>(null)
+  const moHoSo = (hs: string, mon: string) => { setHsMo({ hs, mon }); setMuc('hoso') }
+  const onTaoCaNhe = () => { moSauGioTrongPhong(); setMuc('ds') }
   const thanhMuc = (
     <div className="inline-flex rounded-xl border border-slate-200 bg-white p-0.5 shadow-sm">
       {MUC.map(([k, t]) => <button key={k} onClick={() => setMuc(k)} className={thanh(muc === k)}>{t}</button>)}
@@ -44,12 +66,15 @@ export function ChatLuongTK({ onTaoCaNhe, onMoHoSo }: { onTaoCaNhe: () => void; 
       {muc !== 'dashboard' && thanhMuc}
       {muc === 'dashboard' && (cacO ? <DashboardHocTapScreen phong={{ o: cacO.map((x) => ({ mon: x.mon, khoi: x.khoi })), onMoHoSo: moHoSo, dau: thanhMuc }} /> : <>{thanhMuc}<p className="text-[13px] text-slate-400">Đang tải các khối…</p></>)}
       {muc === 'chung' && <><WidgetDangYeu className="" onTaoCaNhe={onTaoCaNhe} theoNhom /><BaoCaoCaNhan chiMuc={['tuan']} /></>}
+      {muc === 'hoso' && <HoSoTrongPhong mo={hsMo} />}
+      {muc === 'ds' && <DsBoTroTrongPhong onMoHoSo={moHoSo} />}
       {muc === 'bo_tro' && (cacO ? <DanhSachBoTro che="tk" cacO={cacO} onMoHoSo={moHoSo} /> : null)}
     </div>
   )
 }
 
-// Danh sách bổ trợ — cùng 1 màn cho 2 ghế: tk (sửa · bỏ · chốt & gửi) · tbm (duyệt · trả lại). Chọn 1 ô (môn × khối) để xem.
+// ĐỀ XUẤT CŨ (luật tuần, trước 03/12) — cùng 1 màn cho 2 ghế: tk (sửa · bỏ · chốt & gửi) · tbm (duyệt · trả lại). Chọn 1 ô (môn × khối) để xem.
+// Từ 03/12 chốt ở Hồ sơ là hiệu lực ngay (spec-bo-tro §0b.2) — màn này chỉ còn cho các đề xuất treo từ trước; chưa gỡ (chờ lệnh Thùy).
 export function DanhSachBoTro({ che, cacO, onMoHoSo }: { che: 'tk' | 'tbm'; cacO: OTongQuan[]; onMoHoSo?: (hs: string, mon: string) => void }) {
   const mons = [...new Set(cacO.map((o) => o.mon))]
   // lần trước xem ô nào thì mở lại đúng ô đó — chỉ dùng khi ô còn nằm trong phạm vi hiện tại (đổi phân công / đổi tài khoản thì về mặc định)
@@ -123,7 +148,7 @@ export function DanhSachBoTro({ che, cacO, onMoHoSo }: { che: 'tk' | 'tbm'; cacO
       {loi && <p className="rounded-lg bg-rose-50 px-3 py-2 text-[13px] text-rose-700">{loi}</p>}
       {!ds ? <p className="text-[13px] text-slate-400">Đang tải…</p> : ds.length === 0 ? (
         <div className="rounded-xl border border-dashed border-slate-200 py-10 text-center text-[13px] text-slate-500">
-          {che === 'tk' ? 'Chưa có em nào. Bấm "Bổ trợ" ở Dashboard học tập để thêm.' : 'Không có em nào chờ duyệt.'}
+          {che === 'tk' ? 'Không còn đề xuất cũ nào. Từ 03/12 chốt bổ trợ ở Hồ sơ học tập — hiệu lực ngay.' : 'Không có em nào chờ duyệt.'}
         </div>
       ) : (
         <div className="overflow-auto rounded-xl border border-slate-200">

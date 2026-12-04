@@ -140,8 +140,8 @@ export default function HoSoMotMan({ hsId, mon, onDoi }: { hsId: string; mon: st
       </div>
       {loi && <p className="rounded-xl bg-rose-50 px-4 py-2 text-[13px] text-rose-700">Không tải lại được: {loi}</p>}
 
-      {/* HAI CỘT 60 / 40 theo bề ngang KHUNG CHỨA — hẹp hơn ~1000px thì xếp một cột */}
-      <div className="grid grid-cols-1 items-start gap-3 @min-[860px]:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+      {/* HAI CỘT 60 / 40 theo bề ngang KHUNG CHỨA — hẹp hơn 840px thì xếp một cột (840: vừa khung Hồ sơ trong Phòng làm việc ở màn 1440) */}
+      <div className="grid grid-cols-1 items-start gap-3 @min-[840px]:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         <div className="grid min-w-0 grid-cols-1 gap-3">
           {n && <KhoiMoiNhat n={n} buoi={x.buoi} />}
           <KhoiMastery x={x} hsId={hsId} mon={mon} />
