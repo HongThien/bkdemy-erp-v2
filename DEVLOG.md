@@ -82845,3 +82845,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 
 ## 04/12 (14:34) — Sổ tay kiến thức HK1 khối 9: bảng có phân số vẫn chật (Thùy soát lần 2) ⇒ thêm thanh chống trong ô — ĐÃ GHI DB
 - **Sai lần trước:** `arraystretch{2.2}` chỉ nhân chiều cao dòng chuẩn, mẫu số của `dfrac` vẫn chạm đường kẻ dưới (Thùy chụp lại). **Sửa:** `arraystretch{1.5}` + mỗi ô phân số thêm `ule[-3.2ex]{0pt}{7.6ex}` (thanh chống không bề rộng) ở 3 bảng mục 2.2 · 2.3 · 2.7. Đã nhìn lại trên bản xem thử: tử và mẫu cách đường kẻ rõ. Cập nhật 3 mục trong DB bằng `ghi.mjs --cap-nhat`. Vẫn chưa nhìn trên bản in / app HS thật.
+
+## 04/12 (14:52) — Sổ tay kiến thức HK1 khối 9: XUẤT PDF A4 có header / footer BK (Thùy: "Xuất thành pdf" + "phải có header của BK")
+- **Làm:** `kho-rules/dai/lo/k9-so-tay-hk1/xuat-pdf.mjs` — mở bản xem thử bằng Chrome trên máy (`puppeteer-core`), thêm CSS in (bìa riêng, mỗi Phần sang trang, khung không bị cắt đôi), header / footer chép từ `PrintView.pageChrome` (dải sóng hồng–cam–xanh, chip logo `public/Logo.png`, chữ "Sổ tay kiến thức học kì 1 · Khối 9", số trang n / tổng). Tự dừng nếu font công thức chưa tải. Kết quả: `reports/So-tay-kien-thuc-hoc-ki-1-Toan-9.pdf`, 23 trang, ~1 MB.
+- **Kiểm:** đã mở trang 1–4, 10, 22–23: header / footer đủ mọi trang, bảng có phân số không chạm kẻ, hình Phần 4 đúng. Chưa lật 16 trang còn lại.
+- **Lưu ý:** đây là PDF dựng từ bản xem thử, KHÔNG phải bản in của ERP (PrintView) — hai đường khác nhau về khung thẻ; nội dung cùng nguồn `so-tay-hk1.md`. Sửa nội dung trên builder thì PDF này không tự đổi.
