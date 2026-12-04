@@ -1,8 +1,8 @@
 // CHẤT LƯỢNG trong phòng (Thùy 10/11). Story: trưởng khối đọc Dashboard học tập, nắm tình hình chung và ra quyết định bổ trợ.
-//   Thanh mục (Thùy 04/12): Dashboard học tập · Tình hình chung · HỒ SƠ HỌC TẬP · DANH SÁCH BỔ TRỢ (theo ngày, 4 tab) · Đề xuất cũ.
+//   Thanh mục (Thùy 04/12): Dashboard học tập · Tình hình chung · HỒ SƠ HỌC TẬP · DANH SÁCH BỔ TRỢ (theo ngày, 4 tab).
 //   Hồ sơ + Danh sách bổ trợ là ĐÚNG hai màn của sảnh (HoSoHocSinh · DanhSachBoTroScreen) đặt trong phòng — phòng là lối đi tắt, không có số / logic riêng.
 //   Bấm tên em ở Dashboard / Danh sách ⇒ mở tab Hồ sơ NGAY TRONG PHÒNG (không nhảy ra sảnh). Mở hồ sơ = đã xem (spec-bo-tro §0b.1).
-//   "Đề xuất cũ" = màn nháp → gửi → duyệt của luật tuần (DanhSachBoTro bên dưới), chỉ còn để xử các đề xuất treo từ trước 03/12.
+//   Mục "Đề xuất cũ" (màn nháp → gửi → duyệt của luật tuần) ĐÃ GỠ khỏi thanh mục 04/12 (Thùy "Gỡ đi") — component DanhSachBoTro bên dưới còn nguyên nhưng không nơi nào gọi.
 // Thay hẳn màn Duyệt bổ trợ cũ. Mọi luật ở DB (fn_btk_*, mig 202611101645); màn chỉ gọi + vá dòng vừa đổi tại chỗ.
 import { useEffect, useState } from 'react'
 import DashboardHocTapScreen from '../danhgia/DashboardHocTapScreen'
@@ -18,9 +18,9 @@ import { ddmmVN } from '../../lib/tuan'
 import { nhoBen } from '../../lib/nho'
 
 // Thùy 04/12: Hồ sơ học tập + Danh sách bổ trợ (theo ngày) có ngay trong phòng (lá riêng ở sảnh vẫn giữ — cùng màn).
-export type MucCl = 'dashboard' | 'chung' | 'hoso' | 'ds' | 'bo_tro'
+export type MucCl = 'dashboard' | 'chung' | 'hoso' | 'ds'   // 'bo_tro' (Đề xuất cũ) đã gỡ 04/12 — máy còn nhớ giá trị đó thì về Dashboard
 type Muc = MucCl
-export const MUC_CL: [MucCl, string][] = [['dashboard', 'Dashboard học tập'], ['chung', 'Tình hình chung'], ['hoso', 'Hồ sơ học tập'], ['ds', 'Danh sách bổ trợ'], ['bo_tro', 'Đề xuất cũ']]
+export const MUC_CL: [MucCl, string][] = [['dashboard', 'Dashboard học tập'], ['chung', 'Tình hình chung'], ['hoso', 'Hồ sơ học tập'], ['ds', 'Danh sách bổ trợ']]
 export const laMucCl = (m: unknown): m is MucCl => MUC_CL.some(([k]) => k === m)
 const MUC = MUC_CL
 export type HsMo = { hs: string; mon: string } | null
@@ -68,13 +68,13 @@ export function ChatLuongTK(_p: { onTaoCaNhe?: () => void; onMoHoSo?: (hs: strin
       {muc === 'chung' && <><WidgetDangYeu className="" onTaoCaNhe={onTaoCaNhe} theoNhom /><BaoCaoCaNhan chiMuc={['tuan']} /></>}
       {muc === 'hoso' && <HoSoTrongPhong mo={hsMo} />}
       {muc === 'ds' && <DsBoTroTrongPhong onMoHoSo={moHoSo} />}
-      {muc === 'bo_tro' && (cacO ? <DanhSachBoTro che="tk" cacO={cacO} onMoHoSo={moHoSo} /> : null)}
     </div>
   )
 }
 
 // ĐỀ XUẤT CŨ (luật tuần, trước 03/12) — cùng 1 màn cho 2 ghế: tk (sửa · bỏ · chốt & gửi) · tbm (duyệt · trả lại). Chọn 1 ô (môn × khối) để xem.
-// Từ 03/12 chốt ở Hồ sơ là hiệu lực ngay (spec-bo-tro §0b.2) — màn này chỉ còn cho các đề xuất treo từ trước; chưa gỡ (chờ lệnh Thùy).
+// Từ 03/12 chốt ở Hồ sơ là hiệu lực ngay (spec-bo-tro §0b.2). 04/12 Thùy "Gỡ đi": KHÔNG còn nơi nào mở màn này (đã bỏ khỏi thanh mục của cả hai phòng);
+// giữ code + hàm DB fn_btk_* + các dòng đề xuất treo — xoá hẳn phải có lệnh riêng (Luật xoá).
 export function DanhSachBoTro({ che, cacO, onMoHoSo }: { che: 'tk' | 'tbm'; cacO: OTongQuan[]; onMoHoSo?: (hs: string, mon: string) => void }) {
   const mons = [...new Set(cacO.map((o) => o.mon))]
   // lần trước xem ô nào thì mở lại đúng ô đó — chỉ dùng khi ô còn nằm trong phạm vi hiện tại (đổi phân công / đổi tài khoản thì về mặc định)

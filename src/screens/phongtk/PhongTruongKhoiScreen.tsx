@@ -196,7 +196,7 @@ export default function PhongTruongKhoiScreen({ onTaoCaNhe, onMoHoSo }: { onTaoC
               {mo === 'bao_cao' && <div className="min-h-[calc(100vh-150px)] rounded-2xl bg-white p-4 shadow-sm">{cheDo === 'tbm' ? <BaoCaoTuanTBM /> : <BaoCaoTuanTK />}</div>}
               {mo === 'chat_luong' && (
                 <div className="space-y-4 min-h-[calc(100vh-150px)] rounded-2xl bg-white p-4 shadow-sm">
-                  {/* Thùy 04/12: cả hai phòng — Dashboard học tập · Tình hình chung · Hồ sơ học tập · Danh sách bổ trợ (theo ngày) · Đề xuất cũ; hồ sơ + danh sách mở NGAY TRONG PHÒNG */}
+                  {/* Thùy 04/12: cả hai phòng — Dashboard học tập · Tình hình chung · Hồ sơ học tập · Danh sách bổ trợ (theo ngày); hồ sơ + danh sách mở NGAY TRONG PHÒNG. Mục "Đề xuất cũ" đã gỡ 04/12 */}
                   {cheDo === 'tbm' ? <ChatLuongTbm onTaoCaNhe={onTaoCaNhe} onMoHoSo={onMoHoSo} /> : <ChatLuongTK onTaoCaNhe={onTaoCaNhe} onMoHoSo={onMoHoSo} />}
                 </div>
               )}

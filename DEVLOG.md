@@ -82877,3 +82877,12 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - CÁCH KIỂM KHÔNG GHI DB (rút từ lỗi lượt 2): trước khi tải app — đổi môn để bỏ "em đang xem" đã nhớ; sau khi tải — chặn riêng lệnh /rpc/fn_ho_so_da_xem ở tab thử (trả {ghi:false}); xong thì bỏ chọn em + tắt máy chủ dev. Lớp chặn giữ lại 3 lệnh, bảng ho_so_da_xem không có dòng nào của admin. Dòng duy nhất trong bảng (HS0588, Đào Xuân Thùy, 15:00) là Thùy mở thật trên bản đã deploy.
 - Vite tự tải lại trang giữa chừng ("optimized dependencies changed. reloading") làm mất lớp chặn — phải đặt lại sau mỗi lần trang tải lại.
 - tsc: chỉ lỗi có sẵn pdfRender.ts · check:kien-truc: chỉ ✗ có sẵn db_ham_noi_bo_mo 323 / 322.
+
+## 04/12 (chiều, lượt 4) — Gỡ mục "Đề xuất cũ" khỏi Phòng làm việc
+- Tôi hỏi sau lượt 3: có gỡ mục "Đề xuất cũ" (màn nháp → gửi → duyệt của luật tuần) khỏi phòng không. Thùy: "Gỡ đi".
+- LÀM (chỉ màn, không đụng DB): ChatLuongPhong.tsx bỏ 'bo_tro' khỏi kiểu MucCl + MUC_CL và bỏ nhánh render; PhanViecPgd.tsx bỏ import DanhSachBoTro + nhánh render. Thanh mục tranh Chất lượng của cả hai phòng còn 4: Dashboard học tập · Tình hình chung · Hồ sơ học tập · Danh sách bổ trợ. Máy còn nhớ mục 'bo_tro' ⇒ laMucCl trả false ⇒ về Dashboard.
+- KHÔNG XOÁ GÌ (Luật xoá — "Gỡ đi" là gỡ mục, chưa phải lệnh xoá code / dữ liệu): component DanhSachBoTro còn nguyên trong ChatLuongPhong.tsx nhưng không nơi nào gọi; hàm DB fn_btk_* còn; các dòng đề xuất treo (29 chờ duyệt · 3 trả lại · các nháp — số đếm 03/12) còn nguyên.
+- HỆ QUẢ: các dòng "chờ duyệt" cũ không còn nơi để trưởng bộ môn duyệt / trả lại theo luật tuần. Đường xử còn lại = Hồ sơ của từng em (hiện "đề xuất luật cũ còn treo", bấm Chốt là dùng luôn). Muốn dọn hẳn các dòng treo là việc riêng, chờ lệnh.
+- Spec: spec-quan-ly-chat-luong.md §5 (thanh 4 mục, mục cũ đã gỡ) · spec-bo-tro.md §0b.8 (dòng nợ "chưa gỡ" ⇒ đã gỡ lối vào).
+- KIỂM TRÊN APP (localhost, admin dev, phòng chế độ trưởng bộ môn; chỉ xem, có lớp chặn /rpc/fn_ho_so_da_xem — 0 lệnh bị giữ, không mở hồ sơ em nào): thanh mục còn đúng 4 nút, không còn chữ "Đề xuất cũ"; đặt máy nhớ clMuc = 'bo_tro' rồi mở lại ⇒ vào Dashboard học tập. Phòng chế độ trưởng khối dùng chung MUC_CL, CHƯA mở bằng tài khoản trưởng khối thật. Bẫy khi thử: app tự ghi lại lựa chọn đang nhớ lúc rời trang ⇒ sửa localStorage ngay trên trang app bị đè; phải sửa từ một trang tĩnh cùng địa chỉ (/vite.svg) rồi mới mở app.
+- tsc: chỉ lỗi có sẵn pdfRender.ts.

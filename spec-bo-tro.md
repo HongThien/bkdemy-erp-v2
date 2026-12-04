@@ -144,7 +144,7 @@ Trước khi thiết kế bảng / hàm: đọc `spec-kien-truc.md` §9 (phiếu
 
 **Còn nợ / chờ Thùy xác nhận (03/12):**
 - `trg_btyeu_bao_dong_vao_case` GIỮ NGUYÊN (báo động vẫn tự thêm dạng vào case đang mở) — §0b.9(2) chưa làm.
-- Đề xuất luật cũ còn treo (29 chờ duyệt · 3 trả lại · các nháp) không tự thành hoạt động; Hồ sơ hiện "đề xuất luật cũ còn treo", bấm Chốt là dùng luôn lựa chọn đó. Màn nháp → gửi → duyệt cũ trong Phòng trưởng khối chưa gỡ.
+- Đề xuất luật cũ còn treo (29 chờ duyệt · 3 trả lại · các nháp) không tự thành hoạt động; Hồ sơ hiện "đề xuất luật cũ còn treo", bấm Chốt là dùng luôn lựa chọn đó. **Màn nháp → gửi → duyệt cũ trong Phòng làm việc: ĐÃ GỠ LỐI VÀO 04/12 (Thùy "Gỡ đi")** — không còn mục nào mở nó ở phòng trưởng khối lẫn trưởng bộ môn; code màn + hàm `fn_btk_*` + các dòng treo còn nguyên (chưa có lệnh xoá). Hệ quả: các dòng "chờ duyệt" cũ không còn nơi để duyệt / trả lại theo luật tuần — đường xử duy nhất là Chốt ở Hồ sơ của từng em.
 - Phó khối: tạm chỉ xem Hồ sơ + ghi chú (§0b.9(6)).
 - Cột học sinh ở Hồ sơ: chưa có chấm màu đỏ / vàng — thay bằng "từ dd/mm" + nhãn L + ✓. Popup chốt chưa hiện "🚨 báo động / đã bổ trợ n lần" cạnh từng nhóm như mockup.
 - Ca khối đã xếp, quá ngày mà không điểm danh: đứng ở "Đã xếp" (cờ quá ngày) tới khi có người mở màn Xếp bổ trợ (màn tự huỷ buổi ⇒ về "Chờ xếp lại").

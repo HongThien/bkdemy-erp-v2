@@ -7,7 +7,7 @@ import BaoCaoCaNhan, { type OChon } from '../troly/BaoCaoCaNhan'
 import WidgetDangYeu, { khoaO } from '../qlcl/WidgetDangYeu'
 import { tongQuanDangYeu, type OTongQuan } from '../../lib/qlcl'
 import { monTbm } from '../../lib/phongTk'
-import { DanhSachBoTro, HoSoTrongPhong, DsBoTroTrongPhong, moSauGioTrongPhong, MUC_CL, laMucCl, type MucCl, type HsMo } from './ChatLuongPhong'
+import { HoSoTrongPhong, DsBoTroTrongPhong, moSauGioTrongPhong, MUC_CL, laMucCl, type MucCl, type HsMo } from './ChatLuongPhong'
 import DashboardHocTapScreen from '../danhgia/DashboardHocTapScreen'
 import { nhoBen } from '../../lib/nho'
 
@@ -77,7 +77,6 @@ export function ChatLuongTbm(_p: { onTaoCaNhe?: () => void; onMoHoSo?: (hs: stri
       {muc === 'dashboard' && (cacO ? <DashboardHocTapScreen phong={{ o: cacO.map((x) => ({ mon: x.mon, khoi: x.khoi })), onMoHoSo: moHoSo, dau: thanhMuc }} /> : <>{thanhMuc}{cho}</>)}
       {muc === 'hoso' && <HoSoTrongPhong mo={hsMo} />}
       {muc === 'ds' && <DsBoTroTrongPhong onMoHoSo={moHoSo} />}
-      {muc === 'bo_tro' && (cacO ? <DanhSachBoTro che="tbm" cacO={cacO} onMoHoSo={moHoSo} /> : cho)}
       {muc === 'chung' && <ChatLuongTbmChung cacO={cacO} onTaoCaNhe={onTaoCaNhe} />}
     </div>
   )
