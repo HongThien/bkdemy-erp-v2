@@ -1,0 +1,238 @@
+# spec-luyen-de.md — Lớp ở giai đoạn LUYỆN ĐỀ (đợt đầu: khối 12)
+
+> **Trạng thái: NHÁP 04/12/2026 — CHỜ THÙY DUYỆT. CHƯA build gì (không code, không migration).**
+> Nguồn: Thùy nêu đích + trả lời ba vòng hỏi ngày 04/12 (bảng §14). Chỗ CTO tự suy ghi ở §12; chỗ còn chờ Thùy ở §13.
+> Mockup: `mockups/luyen-de-k12.html` (5 màn: phiếu tô · Bài tập bổ trợ · màn chính + Luyện đề · trợ giảng · khối thêm ở Hồ sơ).
+> Spec liên quan — **không chép lại, lệch thì spec đó đúng cho phần của nó**: đề thi / giao đề / phát hành `spec-builder.md` §8, §10 ·
+> bổ trợ theo ngày `spec-bo-tro.md` §0b · lần đo, ngưỡng `spec-mastery.md` · việc trợ giảng `spec-tro-giang.md` · thời khoá biểu, điểm danh `spec-van-hanh-trung-tam.md` · app học sinh `spec-v1-app-hs.md`, `design/STYLE-HS.md`.
+
+---
+
+## 0. Đích
+
+> Thùy 04/12: *"Đã học xong chương trình, giờ đến đoạn luyện đề. Cứ luyện đề thì sẽ phát hiện thêm phần yếu và giao về cho học sinh tự khắc phục, không khắc phục được thì đến trung tâm trợ giúp. Lặp đi lặp lại quá trình này."*
+
+Vòng lặp của một lớp luyện đề:
+
+```
+Làm đề (trên lớp · BTVN) ──► máy chấm từng câu ──► lộ phần yếu (nhóm bài · Đúng/Sai theo chủ đề)
+      ▲                                                        │
+      │                                              trưởng khối xem hồ sơ mỗi ngày, giao
+      │                                                        ▼
+ đề sau đo lại ◄── em test xong (nhóm rời danh sách) ◄── BÀI TẬP BỔ TRỢ: em tự luyện → test ở nhà,
+                                                          chưa ra thì mang lên buổi bổ trợ của lớp
+```
+
+Ba thứ khác các lớp còn lại: **(1)** tài liệu trên lớp là đề thi, em trả lời bằng **phiếu tô trên điện thoại**, máy chấm, không ai nhập điểm;
+**(2)** bổ trợ là **bài tập phải làm, tự làm**, không xếp ca; **(3)** app học sinh chỉ còn các ô phục vụ vòng lặp này.
+
+## 1. "Lớp ở giai đoạn luyện đề"
+
+- Là **thuộc tính của LỚP** (lớp × môn), không phải của khối: hôm nay là 12A1 · 12B1 · 12C1 môn Toán (16 em đang học, đo 04/12). Lớp khác, khối khác, môn khác bật được y như vậy — code không có chỗ nào so `khối = 12` (CLAUDE.md §1.6 symmetry).
+- Bật / tắt do trưởng khối (hoặc trưởng bộ môn) làm trên màn; mỗi lần đổi có vết (ai · lúc nào) do trigger ghi.
+- Bật lên thì bốn thứ đổi cùng lúc cho lớp đó: cách giao đề (§2) · buổi không ET, MT (§4) · bổ trợ theo hình thức tự làm (§6) · bộ ô trên app học sinh (§9). Không bật lẻ từng thứ.
+- Em học nhiều môn: chế độ tính theo lớp của **môn đang chọn** trên app.
+
+## 2. Ba đường làm đề
+
+Chỉ dùng **đề khuôn Bộ 3 phần** (Thùy: *"Chỉ dùng form chuẩn"*): Phần I 12 câu A–D × 0,25 · Phần II 4 câu Đúng/Sai × 4 ý (0,1 · 0,25 · 0,5 · 1) · Phần III 6 câu trả lời ngắn × 0,5.
+Đề phải đã duyệt và không thiếu đáp án (luật sẵn có của Kho đề thi). Đề có câu tự luận, hoặc có đáp số Phần III không tô được trên 4 ô ⇒ không giao được theo ba đường này (màn đề báo rõ câu nào).
+
+| | **Trên lớp** | **BTVN** | **Thư viện (tự làm ở nhà)** |
+|---|---|---|---|
+| Ai mở | Giáo viên / trưởng khối giao đề vào buổi của lớp | Giao vào buổi của lớp, loại BTVN | Em tự chọn trong ô Luyện đề |
+| Đề nào | Đề đã duyệt trong Kho đề thi | như trái | Chỉ đề trưởng khối **bật "cho tự luyện"** |
+| Đồng hồ | 90 phút (theo đề), máy chủ là trọng tài, hết giờ tự thu | Không khoá giờ; vẫn ghi thời gian làm | 90 phút, tạm dừng được |
+| Hạn | trong buổi | trước buổi kế của lớp | không |
+| Hiện đáp án | sau khi em nộp | sau khi em nộp | sau khi em nộp |
+| Tính vào đo | **Có — như bài test** | **Có — như BTVN** | **Không** (Thùy: *"tự làm không tính"*) — chỉ ghi nhận điểm, hiện mờ ở Hồ sơ |
+| In giấy | In đề từ bản gán vào buổi (như hiện tại) | như trái | không |
+
+- Cả ba đường dùng **một màn phiếu tô** (§3). Trên lớp em vẫn có đề giấy để quen tay, nhưng **trả lời trên điện thoại**; không còn phiếu giấy, **không làm chấm từ file scan** (Thùy: *"Không làm giấy nữa"*).
+- Một lần nộp. Không "làm lại để lấy điểm"; xem lại đề + lời giải thì lúc nào cũng được.
+- Em vắng buổi luyện đề ⇒ nghĩa vụ bù như mọi buổi thường (R-BU, không đổi). Cách bù một buổi luyện đề: §13 câu 1.
+
+## 3. Phiếu tô
+
+> Thùy 04/12: *"Thay vì việc điền số trả lời ngắn như thông thường thì mỗi câu sẽ hiện cái tô màu giống hệt tô trên giấy."*
+
+- **Hai cách xem, một dữ liệu:** *Phiếu* (cả 22 câu trên một màn cuộn, giống tờ phiếu — dùng trên lớp khi có đề giấy) và *Đề* (từng câu kèm ô tô ngay dưới — dùng ở nhà). Tô ở đâu cũng là một.
+- **Phần I:** mỗi câu bốn ô tròn A B C D, tô một. **Phần II:** mỗi ý a–d hai ô Đ / S. **Phần III:** mỗi câu một lưới 4 cột; mỗi cột tô một ô trong các hàng `−` · `,` · `0`–`9`;
+  dấu `−` chỉ có ở cột 1, dấu `,` chỉ ở cột 2–3 (đúng phiếu của Bộ và đúng luật `_de_thi_hop_le_4o` đang chạy). Phía trên lưới có 4 ô hiện ký tự vừa tô.
+- Bấm lại ô đang tô = bỏ tô. Đổi đáp án tự do tới lúc nộp.
+- **Mỗi lần tô lưu ngay lên máy chủ**; thoát app, hết pin, đổi máy vẫn còn bài. Đầu màn có "Đã tô n / 22"; còn câu trống thì hỏi lại một lần trước khi nộp.
+- Thứ tự câu, đáp án giống hệt đề giấy, không xáo (luật 29/09).
+- **Em không có máy hôm đó:** trợ giảng mở đúng tờ phiếu này trên ERP và tô thay theo bài giấy của em; bài ghi rõ người nhập thay.
+- Sau nộp: điểm thang 10 · điểm từng phần · từng câu đúng / sai (Phần II hiện từng ý) · bấm câu mở lời giải.
+
+## 4. Buổi luyện đề
+
+- **Không ET, không MT** (Thùy: *"không còn ET MT nếu là luyện đề"*). Bài đề trên lớp là lần đo của buổi.
+- Việc của buổi đổi theo: buổi của lớp có bài đề trên lớp ⇒ **không sinh việc ET** cho trợ giảng; BTVN là đề làm trên app ⇒ **không sinh việc chấm BTVN** (máy đã chấm). Việc đánh giá buổi của giáo viên giữ nguyên.
+- Trong buổi, giáo viên / trợ giảng có màn theo dõi: em nào đã vào bài, đã tô mấy câu, đã nộp, điểm; nút thu bài (đã có sẵn cho lượt Kiểm tra).
+- Buổi nào của lớp luyện đề mà giáo viên không giao đề (dạy chữa, ôn chuyên đề) ⇒ là buổi thường, ET / BTVN như cũ. Vì vậy ô ET vẫn nằm trên app (§9).
+
+## 5. Đo — phần yếu lộ ra thế nào
+
+- **Phần I, III** (câu có dạng bài): mỗi câu là một lần đo của dạng → nhóm bài, đúng công thức đang chạy (`spec-mastery.md`: ≤ 5 lần / 30 ngày, ngưỡng 80 / 50). Không luật riêng cho khối 12.
+- **Phần II Đúng/Sai — phần riêng** (Thùy: *"Có. Khả năng hồ sơ học tập của khối 12 phải có riêng phần Đúng sai"*):
+  - Hiện câu Đúng/Sai **không vào mastery** ở các khối bản đồ mới (câu Đ/S không gán dạng bài, chỉ thuộc kho Đ/S của **chủ đề**). Giữ nguyên điều đó — không trộn Đ/S vào mastery nhóm bài.
+  - Thêm một phép đo riêng: **(em × môn × chủ đề)** — đếm theo **từng ý** (đúng / tổng) trên các câu Đ/S của 5 đề gần nhất có tính đo, kèm điểm từng câu (0,1 → 1) và số câu trọn 1 điểm.
+  - Ngưỡng dùng chung 80 / 50: dưới 50% ý đúng = yếu · 50–80% = cần luyện · từ 80% = đạt. Dưới 2 câu Đ/S của chủ đề ⇒ chưa đo (không gộp vào yếu).
+- Đề thư viện: lưu kết quả, **không** vào cả hai phép đo trên.
+- Câu em bỏ trống: không có dòng trả lời ⇒ không tính là một lần đo sai (đúng luật "thiếu = không có dòng"); điểm của đề thì vẫn mất phần đó.
+
+## 6. Bài tập bổ trợ — hình thức TỰ LÀM
+
+> Thùy 04/12: *"Cái này không phải tự luyện dạng yếu như các khối khác mà là thuộc kiểu Bài tập bổ trợ phải làm."* · *"Chỉ test xong thì nhóm mới rời. Không thì cứ treo tích luỹ ở đấy."*
+
+**6.1 Là một hình thức mới, không phải L2.** Hoạt động bổ trợ có thêm thuộc tính **hình thức**: `xếp ca` (L1–L4 như hiện tại) hoặc `tự làm` (mới).
+Lớp ở giai đoạn luyện đề ⇒ **chỉ có** hình thức tự làm; không L1, L3, L4 (Thùy: *"Chỉ còn L2"* — L2 đó chính là hình thức này, đổi tên cho khỏi lẫn).
+Hoạt động tự làm **không có mức L**, không vào hàng "Cần xếp" của Lộc, không ca, không suất, không phòng, không báo phụ huynh theo ca, không "chờ xếp lại".
+
+**6.2 Phát hiện và giao — dùng chung nửa đầu với các khối khác.** Trưởng khối xem Hồ sơ học tập từng em mỗi ngày (§0b `spec-bo-tro.md`), hệ đề xuất nhóm, **người chốt tự chọn, không tick sẵn**, hiệu lực ngay.
+Khác: popup không có ô mức L; danh sách đề xuất có thêm các mục **Đúng/Sai theo chủ đề** (§5); nhóm đang treo mà được chọn lại thì ghi "nhắc lại".
+
+**6.3 Đơn vị treo = (em × môn × NHÓM).**
+- Mỗi nhóm được giao thành một thẻ trên app của em. Nhiều lần chốt ⇒ các nhóm **cộng dồn**; không còn luật "mỗi em × môn tối đa một hoạt động mở" cho hình thức này.
+- Nhóm đang treo bị nêu lại ở lần chốt sau ⇒ **không sinh thẻ thứ hai**; thẻ cũ ghi "nhắc lại · lần n", số ngày chờ vẫn tính từ lần giao đầu.
+- **Nhóm chỉ rời danh sách khi em nộp bài TEST của nhóm đó.** Không hạn, không tự đóng, buổi bổ trợ đã qua cũng không đóng (Thùy sửa đề xuất của CTO ngày 04/12).
+- Test xong mà vẫn yếu ⇒ nhóm vẫn rời (hồ sơ không ghi "đạt / chưa đạt" — đọc từ đo, như luật bổ trợ hiện hành); đề sau lộ lại thì hệ đề xuất lại, kèm "đã bổ trợ 1 lần, test x / y".
+- **Huỷ tay** vẫn có (giao nhầm): trưởng khối, bắt buộc lý do, có vết.
+
+**6.4 Em làm gì.**
+- Mỗi thẻ nhóm: các dạng của nhóm (hệ gợi ý dạng lúc giao, người chốt sửa được — "nhóm quyết, dạng thực thi") → **Luyện** theo dạng, từng lô 3 câu, có lời giải ngay, luyện bao nhiêu cũng được → **Test** một lượt.
+- **Không khoá**: không cần ai mở, không cần có mặt ở trung tâm, làm lúc nào cũng được (Thùy: *"bài tập được giao này không khoá cứng như bổ trợ yếu"*).
+- Chọn câu dùng lại bộ chọn của bổ trợ yếu (**MCQ trước; dạng hết MCQ thì trả lời ngắn có đáp án**, `spec-kho-cau-hoi.md`); luyện chừa câu cho test.
+- Thẻ Đúng/Sai: luyện bằng câu Đ/S trong kho của chủ đề; test = 4 câu Đ/S (16 ý).
+- Thẻ cho em biết **vì sao có bài này**: các câu em sai ở đề nào, bấm xem lại câu + lời giải.
+- Test của bài tập bổ trợ **tính vào đo như bài test** (cùng kênh với test bổ trợ yếu hiện nay); luyện không tính.
+
+## 7. Buổi bổ trợ của lớp
+
+- Ngoài 2 buổi chính, mỗi lớp luyện đề có **một buổi bổ trợ mỗi tuần, riêng từng lớp** (Thùy: *"Đến riêng từng buổi"*), nằm trên thời khoá biểu như một ca cố định có phòng, giờ, người đứng.
+- **Tự nguyện** (Thùy: *"tự nguyện thôi"*): em không đến **không tính vắng, không sinh bù**, không báo phụ huynh. Buổi này không có ET, BTVN, đánh giá.
+- **Không mở ca, không khoá bài.** Người đứng buổi chỉ hỗ trợ; em vẫn thao tác trên app của em. Màn của người đứng (§8) chỉ để nhìn + tick em nào có đến (để biết ai đã được hỗ trợ và để tính công).
+- Buổi diễn ra **không làm nhóm nào rời danh sách** — chỉ test mới gỡ (§6.3).
+
+## 8. Trợ giảng — việc là GIẢM SỐ NHÓM ĐANG TREO
+
+> Thùy 04/12: *"Nhiệm vụ của TA là phải giảm số nhóm bài đang treo."*
+
+- Số đo chính của trợ giảng lớp luyện đề: **số nhóm đang treo của lớp** (tổng mọi em), kèm: số đầu tuần (máy chụp 00:00 thứ Hai) · gỡ được trong tuần (em test xong) · mới giao trong tuần · nhóm treo lâu nhất.
+- Màn trợ giảng: bảng **từng em** (số nhóm treo · lâu nhất · các nhóm kèm số ngày · lần luyện gần nhất · gỡ tuần này), em treo nhiều nhất ở trên; và bảng **theo nhóm** (nhóm nào nhiều em treo ⇒ nên giảng chung ở buổi bổ trợ).
+- Màu theo số ngày treo: dưới 5 ngày xám · 5–8 vàng · từ 9 ngày đỏ — **chỉ để nhìn**.
+- Cùng các số này hiện ở Hồ sơ (từng em), Danh sách bổ trợ và báo cáo tuần của trưởng khối.
+- Số nhóm treo có vào **hiệu suất / lương** trợ giảng hay không: chưa quyết — §13 câu 2. Bản đầu chỉ hiển thị.
+
+## 9. App học sinh của lớp luyện đề
+
+> Thùy 04/12: *"Bỏ toàn bộ các tính năng khác đi. Chỉ giữ lại các tính năng luyện đề, ET, Bài tập được giao… thôi."* · *"Thực ra là không cần hiển thị thôi chứ không bỏ tính toán."*
+
+**Hiện (sáu ô, khối Học tập):**
+
+| Ô | Nội dung |
+|---|---|
+| Bài trên lớp | Đề của buổi (đang mở / đã làm); buổi thường thì bài giáo trình như cũ |
+| BTVN | Đề về nhà + BTVN thường |
+| ET | Như cũ — chỉ có bài ở buổi không luyện đề |
+| **Bài tập bổ trợ** (mới — dùng lại chỗ của ô "Bài tập được giao" đang để "Sắp ra mắt") | Các nhóm đang treo, cũ nhất ở trên; số trên ô = số nhóm treo; lịch buổi bổ trợ của lớp; "đã xong gần đây" |
+| **Luyện đề** (mới — thay ô "Làm đề thi thử") | Tab *Thư viện* (đề bật cho tự luyện) · tab *Đã làm* (mọi đề: trên lớp, BTVN, tự luyện — kèm điểm) |
+| Thông tin học tập | Giữ; thêm điểm các đề gần nhất |
+
+**Ẩn (vẫn tính ngầm, bật lại là có):** Học tập / Tự luyện · Mục tiêu tuần · Sổ tay kiến thức (cũ) · cả khối Giải trí (Thế giới BK · Nhiệm vụ · Bảng xếp hạng · Thư viện BK · Trò chơi · Thành tựu · Ví xu · May mắn) · dải chuỗi · huy hiệu Rank · lịch ca bổ trợ.
+Sổ tay mới (sổ tay bài tập — `spec-builder.md` §7) xong thì thêm lại thành ô thứ bảy.
+
+- "Việc tiếp theo" ở đầu màn: đề trên lớp hôm nay → BTVN chưa nộp → nhóm bổ trợ treo lâu nhất.
+- Dựng bằng `skin/KhungHS` theo style em đang chọn; hai ô mới phải có icon ở **mọi** style (`npm run check:style-hs`).
+
+## 10. Màn nhân sự
+
+- **Hồ sơ học tập** của em lớp luyện đề — giữ màn đang chạy, đổi / thêm khối:
+  - thêm **Các đề đã làm** (ngày · đề · loại · điểm · Phần I / II / III · thời gian làm; đề tự luyện hiện mờ, ghi "không tính");
+  - thêm **Đúng/Sai theo chủ đề** (§5);
+  - khối "Kế hoạch đang triển khai" thay bằng **Bài tập bổ trợ đang treo** (nhóm · ngày giao · số ngày · lần nhắc · em đã luyện gì) + nút **Giao bài tập bổ trợ**;
+  - "Lịch sử bổ trợ" thêm dòng kiểu *Bài tập* (giao → test, sau mấy ngày, điểm test);
+  - "Từng buổi học": buổi luyện đề hiện card điểm đề thay card ET.
+- **Danh sách bổ trợ:** thêm tab thứ năm **Bài tập bổ trợ** (hình thức tự làm) — không lẫn vào tab Yếu L2–L4; tab Tổng thêm cột hình thức; Dashboard có khối số nhóm treo theo lớp.
+- **Kho đề thi:** công tắc "cho tự luyện" trên từng đề; nút Giao của lớp luyện đề còn hai lựa chọn *Trên lớp* · *BTVN* (lượt "Kiểm tra" gộp vào *Trên lớp*).
+- **Thời khoá biểu:** ca của lớp có loại *buổi thường* / *buổi bổ trợ*.
+
+## 11. Hiện trạng (dò 04/12) → việc phải làm
+
+Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây là hướng, chốt lúc viết migration (đọc `spec-kien-truc.md` §9, §12 trước).
+
+**Đã có sẵn — dùng lại, không dựng mới**
+- Màn làm đề kiểu thi `LamET`: lưu từng câu lên máy chủ ngay khi chọn (`luuDapAnET`), đồng hồ từ `bai_lam.bat_dau_at`, nộp + chấm ở máy chủ (`et_nop` → `_et_cham`: Đ/S bậc 0,1 / 0,25 / 0,5 / 1; trả lời ngắn so `fn_tln_normalize`), trigger chặn sửa sau nộp / quá giờ.
+- Ô 4 ký tự của Phần III (`kieu_nhap='phieu_4o'`, component `ONhap4O`) — phiếu tô là **giao diện mới cho đúng dữ liệu này**, cách chấm không đổi.
+- `fn_de_thi_mo` (lượt thi `bai_test.loai='de_thi'`, đã tính đo kênh test) · `fn_de_thi_gan` (bản gán vào buổi, in được) · `fn_de_thi_ket_qua` · `fn_de_thi_thu_bai` · `fn_de_thi_diem_cua_toi`.
+- Thi thử cá nhân `bai_test.loai='thi_thu'` (`fn_hs_thi_thu_bat_dau`, đang dùng ở Ôn thi) — **đã không tính mastery** ⇒ nền cho Thư viện.
+- Hệ đề xuất nhóm `fn_btk_goi_y` · popup chốt `BoTroPopup` · quyền chốt `_bt_duoc_chot` · bộ chọn câu `_btyeu_chon_cau_khac` (không phụ thuộc ca, gọi được cho em × dạng).
+- Loại buổi khác `thuong` vốn không sinh việc ET / BTVN / bù ⇒ buổi bổ trợ của lớp chỉ cần một loại buổi mới.
+- Công tắc tính năng theo lớp (`tinh_nang_lop`) và danh sách ô theo cấp trong `HocSinhApp.tsx`.
+
+**Đợt 1 — Phiếu tô + luyện đề trên lớp**
+1. Thuộc tính giai đoạn của lớp (+ vết) và màn bật / tắt.
+2. Giao *Trên lớp* cho lớp luyện đề: một lượt gọi tạo cả bản gán vào buổi (để in) lẫn lượt thi có đồng hồ, **không khoá đáp án sau nộp** (hiện `fn_de_thi_mo` mặc định khoá).
+3. BTVN từ đề: làm kiểu "cả đề rồi nộp" bằng phiếu tô nhưng vẫn là BTVN khi tính đo (hiện BTVN đi màn `LamBai`, chấm từng câu ở client) ⇒ cần tách "cách làm" khỏi "loại bài".
+4. Component phiếu tô (hai cách xem) thay ô nhập trong màn làm đề; màn kết quả theo phần.
+5. `fn_viec_buoi_thuong_loc`: buổi có bài đề trên lớp ⇒ bỏ việc ET; BTVN là đề ⇒ bỏ việc chấm BTVN.
+6. Trợ giảng tô thay (hàm ghi thay có vết) · màn theo dõi trong buổi.
+7. Kho đề thi: chặn giao đề không đúng khuôn / đáp số không tô được 4 ô.
+
+**Đợt 2 — Bài tập bổ trợ**
+1. `bo_tro_de_xuat`: thêm hình thức (`ca` / `tu_lam`); `muc` thành "không áp dụng" với `tu_lam` (hiện `NOT NULL`, CHECK 1–4); chỉ mục "một hoạt động mở" (`bo_tro_de_xuat_mo_uq`) thu về hình thức `ca`.
+2. Sổ nhóm treo: một bảng thường có `mon` (em × môn × nhóm; ngày giao · lần chốt gốc · đóng lúc nào, vì test hay huỷ) + danh sách dạng của nhóm; đóng bằng trigger khi bài test nộp. Đóng là trạng thái suy từ bảng khác ⇒ trigger, không cho app tự ghi.
+3. `fn_bt_chot` nhánh `tu_lam` (cộng dồn / nhắc lại) · `fn_bt_huy` cho từng nhóm · `bt_hoat_dong_v`, `fn_bt_ds`, `fn_bt_dashboard`, `_ho_so_ngay` đọc thêm hình thức mới.
+4. Hàm học sinh: danh sách nhóm treo (một lượt gọi) · sinh lô luyện · sinh test — security definer vì `_kho_snapshot_cau` đã thu quyền; không còn điều kiện "đúng ngày ca + có mặt".
+5. Màn app `BaiTapGiaoHS` (đang là "Sắp ra mắt") thành màn thật; ô `bai_tap_giao` vào bộ ô lớp luyện đề.
+6. Thời khoá biểu + `buoi_hoc.loai` thêm loại buổi bổ trợ của lớp (nới CHECK); tick có đến.
+7. Màn trợ giảng "nhóm đang treo" + số đầu tuần (đăng ký bộ điều phối `tinh_san_dang_ky`, không cron riêng).
+8. 15 đề xuất L2 khối 12 còn treo "chờ duyệt" theo luật cũ: liệt kê, hỏi Thùy rồi mới đóng (Luật xoá).
+
+**Đợt 3 — Dọn app + Hồ sơ Đúng/Sai + Thư viện**
+1. Bộ ô của lớp luyện đề (registry theo giai đoạn lớp, không `if khối`), ẩn chuỗi / Rank / Giải trí; icon hai ô mới cho mọi style.
+2. Ô Luyện đề: Thư viện (cờ "cho tự luyện" ở đề, đường `thi_thu`) + Đã làm.
+3. Đo Đúng/Sai theo chủ đề: từng ý suy từ `bai_lam_cau.dap_an_hs` so `bai_test_cau.dap_an_key`, chủ đề từ `dai_bdm_kho_ds` / `hgt_bdm_kho_ds`; **bảng lưu sẵn** theo (em × môn × chủ đề), làm mới theo nhịp cache mastery (K3) — không quét lịch sử mỗi lượt mở hồ sơ.
+4. Hồ sơ: ba khối mới (§10); hệ đề xuất + bài tập bổ trợ cho mục Đ/S.
+
+## 12. CTO tự suy — Thùy nói ngược thì đổi
+
+1. Chế độ bật theo **lớp**, bốn thứ đổi cùng lúc (§1).
+2. Đề trên lớp và BTVN đều **hiện đáp án ngay sau khi nộp**, không chờ giáo viên mở (để em xem lỗi luôn; chữa trên lớp vẫn chữa).
+3. BTVN từ đề **không khoá giờ**, chỉ ghi thời gian làm.
+4. Thư viện chỉ gồm đề **được bật**, để em không làm trước đề thầy định dùng trên lớp.
+5. Bài tập bổ trợ: **phải luyện ít nhất một lô ở mỗi dạng rồi mới mở Test** (giữ nhịp luyện → test của bổ trợ yếu; chặn bấm test bừa cho hết thẻ). Test khoảng 6–10 câu, ít nhất 2 câu mỗi dạng — số chính xác chốt sau khi đo kho.
+6. Đúng/Sai: ngưỡng 80 / 50 theo ý, cửa sổ 5 đề gần nhất, dưới 2 câu là chưa đo (§5).
+7. Câu bỏ trống không tính là lần đo sai (§5).
+8. Màu số ngày treo 5 / 9 ngày (§8) chỉ để nhìn.
+9. Buổi không giao đề vẫn là buổi thường có ET (§4).
+10. Trợ giảng tô thay khi em không có máy (§3).
+
+## 13. Việc chờ Thùy
+
+1. **Em vắng buổi luyện đề thì bù thế nào?** Đề xuất: bù = em làm chính đề đó ở nhà trên app (có đồng hồ), nộp xong là đóng nghĩa vụ bù, kết quả tính như bài trên lớp.
+2. **Số nhóm treo có vào hiệu suất / lương trợ giảng không**, và công người đứng buổi bổ trợ tính theo gì (`spec-luong-gay.md`). Bản đầu: chỉ hiển thị, công theo buổi.
+3. **Buổi bổ trợ:** thứ, giờ, phòng, người đứng của từng lớp — Lộc nhập thời khoá biểu khi đợt 2 xong.
+4. **Mốc chạy thật** của đợt 1.
+5. **Mục tiêu tuần** của lớp luyện đề phía nhân sự (ẩn trên app em rồi): còn công bố không, hay thay bằng số nhóm treo?
+6. **App phụ huynh:** điểm các đề có hiện như điểm buổi không (đề xuất: có, dùng đường "điểm từng buổi" sẵn có); bài tập bổ trợ đang treo thì không hiện (luật "không làm màn nhóm yếu cho PH").
+
+## 14. Nhật ký quyết định — Thùy 04/12/2026
+
+| Hỏi | Thùy trả lời |
+|---|---|
+| Làm trên giấy hay app | *"Trên lớp vẫn đang tô giấy cho quen tay. Nhưng vẫn làm luồng điền thẳng trên điện thoại."* · *"Khả năng chuyển hết về việc làm trên điện thoại đi… mỗi câu sẽ hiện cái tô màu giống hệt tô trên giấy."* |
+| Chấm từ scan | *"Không làm giấy."* ⇒ bỏ hẳn yêu cầu chấm tự động từ file scan nêu lúc đầu |
+| Đề ở nhà | Có, cũng nhập trên điện thoại |
+| ET, MT | *"Không còn ET MT nếu là luyện đề."* |
+| Loại đề | *"Chỉ dùng form chuẩn."* |
+| Buổi bổ trợ | Riêng từng lớp · tự nguyện |
+| Ai giao | Trưởng khối vẫn xem hằng ngày, hệ đề xuất sẵn |
+| Mức | *"Chỉ còn L2"* ⇒ tách thành hình thức riêng "Bài tập bổ trợ" (Thùy băn khoăn có nên sinh kiểu mới; CTO đề xuất tách, không mở ca cho trợ giảng) |
+| Khi nào nhóm rời | *"Chỉ test xong thì nhóm mới rời. Không thì cứ treo tích luỹ ở đấy. Nhiệm vụ của TA là phải giảm số nhóm bài đang treo."* |
+| Đúng/Sai | Tính vào phần yếu; Hồ sơ khối 12 có phần Đúng/Sai riêng |
+| Thư viện | Có thư viện làm ở nhà · *"tự làm không tính"* |
+| Sổ tay | *"Bỏ sổ tay cũ. Sắp tới có sổ tay mới rồi."* |
+| Giải trí, xu… | *"Không cần hiển thị thôi chứ không bỏ tính toán."* |
+| Thứ tự làm | Phiếu tô + luyện đề trên lớp → Bài tập bổ trợ → dọn app + Hồ sơ Đúng/Sai |

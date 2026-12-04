@@ -34,6 +34,7 @@
 
 **Không vào bộ 20 spec:**
 - **Anh, Văn — gác lại (Thùy 17/11):** `spec-anh-kho` · `spec-anh-ban-do-k9` · `nghien-cuu-mon-anh` giữ nguyên ở gốc, chưa gộp.
+- 📝 **`spec-luyen-de.md` — NHÁP 04/12, chờ Thùy duyệt, CHƯA build** — lớp ở giai đoạn luyện đề (đợt đầu khối 12): phiếu tô trên điện thoại · buổi luyện đề không ET / MT · **Bài tập bổ trợ** (hình thức tự làm, không ca, nhóm chỉ rời khi test xong) · buổi bổ trợ của lớp · app học sinh gọn · Hồ sơ có phần Đúng/Sai. Mockup `mockups/luyen-de-k12.html`. Chạm #4 builder · #18 bổ trợ · #20 mastery · #10 trợ giảng — duyệt xong mới ghi dòng trỏ vào các spec đó và CLAUDE.md §7.
 - `spec-lunar-cherry.md` — project riêng, ngoài ERP.
 - Handoff: `HANDOFF.md` · `HANDOFF-BAI-HOC.md` · `HANDOFF-ARCHIVE.md` · `DEVLOG.md` · `schema.md` (tự sinh) — rút HANDOFF ở đợt cuối.
 

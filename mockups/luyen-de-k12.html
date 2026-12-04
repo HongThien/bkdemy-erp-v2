@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mockup — Luyện đề khối 12 (phiếu tô · bài tập bổ trợ · app gọn)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{--bg:#f5f5f7;--line:#e5e7eb;--hair:#eef0f4;--txt:#1e293b;--mut:#64748b;--dim:#94a3b8;
+    --ind:#4f46e5;--ind-bg:#eef2ff;--em:#047857;--em-bg:#ecfdf5;--am:#b45309;--am-bg:#fffbeb;--ro:#be123c;--ro-bg:#fff1f2;
+    /* màu app HS — lấy theo style em đang chọn (ở đây: RPG tối) */
+    --sk-bg:#141a33;--sk-sur:#1c2447;--sk-sur2:rgba(233,199,123,.12);--sk-ink:#f3ead0;--sk-mut:#bfb08a;--sk-line:rgba(233,199,123,.3);--sk-acc:#e9c77b;--sk-acc-ink:#141a33}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font:13px/1.45 -apple-system,"Segoe UI",Inter,Roboto,sans-serif;color:var(--txt)}
+  .wrap{padding:14px 18px 60px}
+  button{font:inherit;cursor:pointer}
+  .man-chon{display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+  .man-chon button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:650;color:var(--mut);font-size:13.5px}
+  .man-chon button.on{background:var(--txt);color:#fff;border-color:var(--txt)}
+  .note{background:#fff;border:1px dashed #c7d2fe;border-radius:14px;padding:9px 14px;margin-bottom:12px;color:var(--mut);font-size:12.5px}
+  .note b{color:var(--ind)}
+  .moi{display:inline-block;background:var(--ind);color:#fff;font-size:10px;font-weight:700;letter-spacing:.05em;padding:1px 6px;border-radius:5px;vertical-align:1px;margin-left:4px}
+  .an{display:none!important}
+  .the{background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.06);padding:14px 16px}
+  .tieu{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:14px;font-weight:650;flex-wrap:wrap}
+  .tieu::before{content:"";width:4px;height:15px;border-radius:2px;background:var(--ind)}
+  .tieu small{font-weight:400;color:var(--dim);font-size:12px}
+  .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid transparent;white-space:nowrap}
+  .ok{background:var(--em-bg);color:var(--em);border-color:#a7f3d0}
+  .am{background:var(--am-bg);color:var(--am);border-color:#fde68a}
+  .ro{background:var(--ro-bg);color:var(--ro);border-color:#fecdd3}
+  .xam{background:#f1f5f9;color:var(--mut);border-color:#e2e8f0}
+  .indp{background:var(--ind-bg);color:var(--ind);border-color:#c7d2fe}
+  .c-ok{color:var(--em)}.c-am{color:var(--am)}.c-ro{color:var(--ro)}.c-mut{color:var(--mut)}.c-dim{color:var(--dim)}
+  .nb{padding:7px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;font-weight:650;color:#334155}
+  .nb.chinh{background:var(--ind);border-color:var(--ind);color:#fff}
+  .nb.nhe{padding:4px 10px;font-size:12px;border-radius:8px}
+  table{width:100%;border-collapse:collapse}
+  th{text-align:left;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:7px 8px;border-bottom:1px solid var(--hair);vertical-align:top}
+  td.so,th.so{text-align:right;font-variant-numeric:tabular-nums}
+  .so-lon{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+  .so-lon .the{flex:1;min-width:150px;padding:10px 14px}
+  .so-lon b{display:block;font-size:26px;font-weight:700;line-height:1.1}
+  .so-lon span{color:var(--mut);font-size:12px}
+  .hai-cot{display:grid;grid-template-columns:3fr 2fr;gap:12px;align-items:start}
+  .cot{display:grid;gap:12px}
+
+  /* ===== khung điện thoại ===== */
+  .day{display:flex;gap:26px;align-items:flex-start;flex-wrap:wrap}
+  .may{width:384px;flex-shrink:0}
+  .may>h3{margin:0 0 6px;font-size:13px;font-weight:650;color:var(--txt)}
+  .may>p{margin:0 0 8px;color:var(--mut);font-size:12px;min-height:34px}
+  .mh{height:770px;overflow:auto;border-radius:34px;border:8px solid #0b0f20;background:var(--sk-bg);color:var(--sk-ink);padding:16px 14px 24px;font-size:13.5px;scrollbar-width:thin}
+  .mh h4{margin:0;font-size:17px;font-weight:700}
+  .mh .phu{color:var(--sk-mut);font-size:12px}
+  .mh .dau{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .mh .lui{width:32px;height:32px;border-radius:10px;border:1px solid var(--sk-line);display:flex;align-items:center;justify-content:center;color:var(--sk-acc);flex-shrink:0}
+  .sthe{background:var(--sk-sur);border:1px solid var(--sk-line);border-radius:16px;padding:12px}
+  .snut{display:inline-block;padding:8px 14px;border-radius:11px;border:1px solid var(--sk-line);background:transparent;color:var(--sk-ink);font-weight:650;font-size:13px}
+  .snut.chinh{background:var(--sk-acc);color:var(--sk-acc-ink);border-color:var(--sk-acc)}
+  .snut.khoa{opacity:.45}
+  .snut.to{display:block;width:100%;text-align:center;padding:12px}
+  .shuy{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:700;background:var(--sk-sur2);color:var(--sk-acc);border:1px solid var(--sk-line)}
+  .shuy.do{background:rgba(244,114,128,.16);color:#fda4af;border-color:rgba(244,114,128,.4)}
+  .shuy.xanh{background:rgba(52,211,153,.14);color:#6ee7b7;border-color:rgba(52,211,153,.4)}
+  .thanh{display:flex;align-items:center;gap:8px;position:sticky;top:-16px;z-index:2;background:var(--sk-bg);padding:8px 0 10px;margin-top:-8px}
+  .dongho{font-variant-numeric:tabular-nums;font-weight:700;font-size:16px;color:var(--sk-acc)}
+  .sseg{display:inline-flex;border:1px solid var(--sk-line);border-radius:11px;padding:2px;margin-left:auto}
+  .sseg b{padding:4px 12px;border-radius:9px;font-size:12.5px;font-weight:650;color:var(--sk-mut)}
+  .sseg b.on{background:var(--sk-acc);color:var(--sk-acc-ink)}
+  .phan{margin:14px 0 6px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sk-acc);display:flex}
+  .phan span{margin-left:auto;font-weight:600;letter-spacing:0;text-transform:none;color:var(--sk-mut)}
+  /* ô tô */
+  .bb{width:26px;height:26px;border-radius:50%;border:1.6px solid var(--sk-mut);display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--sk-mut);cursor:pointer;user-select:none;flex-shrink:0}
+  .bb.on{background:var(--sk-ink);border-color:var(--sk-ink);color:var(--sk-bg)}
+  .bb.nho{width:19px;height:19px;font-size:9.5px;border-width:1.3px}
+  .bb.tat{visibility:hidden}
+  .p1{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+  .p1 .h{display:flex;align-items:center;gap:7px}
+  .p1 .h i,.p2 .h i{font-style:normal;width:20px;text-align:right;font-weight:700;color:var(--sk-mut);font-size:12.5px}
+  .p2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .p2 .o{border:1px solid var(--sk-line);border-radius:12px;padding:7px 9px}
+  .p2 .o>b{display:flex;font-size:12px;margin-bottom:4px}
+  .p2 .o>b span{margin-left:auto;display:flex;gap:9px;font-weight:600;color:var(--sk-mut);font-size:10.5px}
+  .p2 .h{display:flex;align-items:center;gap:9px;margin:3px 0}
+  .p2 .h i{width:auto;flex:1;text-align:left}
+  .p3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .p3 .o{border:1px solid var(--sk-line);border-radius:12px;padding:6px 5px 8px;text-align:center}
+  .p3 .o>b{font-size:12px;display:block;margin-bottom:4px}
+  .p3 .viet{display:flex;gap:3px;justify-content:center;margin-bottom:5px}
+  .p3 .viet u{text-decoration:none;width:19px;height:22px;border:1px solid var(--sk-line);border-radius:4px;font-weight:700;font-size:13px;line-height:20px;background:var(--sk-sur)}
+  .p3 .luoi{display:grid;grid-template-columns:repeat(4,19px);gap:3px;justify-content:center}
+  .p3.lon{grid-template-columns:1fr}
+  .p3.lon .luoi{grid-template-columns:repeat(4,30px);gap:5px}
+  .p3.lon .bb.nho{width:30px;height:30px;font-size:13px}
+  .p3.lon .viet u{width:30px;height:34px;line-height:32px;font-size:18px}
+  .de{font-size:14px;line-height:1.55;margin:4px 0 10px}
+  .dong{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--sk-line)}
+  .dong:last-child{border-bottom:0}
+  .dong .t{flex:1;min-width:0}
+  .luoi-o{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .luoi-o .o{background:var(--sk-sur2);border:1px solid var(--sk-line);border-radius:18px;padding:12px;min-height:104px;position:relative;display:flex;flex-direction:column;gap:6px}
+  .luoi-o .o .ic{width:38px;height:38px;border-radius:12px;background:var(--sk-sur);display:flex;align-items:center;justify-content:center;font-size:20px}
+  .luoi-o .o b{font-size:14px}
+  .luoi-o .o small{color:var(--sk-mut);font-size:11.5px}
+  .luoi-o .o em{position:absolute;top:10px;right:10px;font-style:normal;min-width:22px;height:22px;border-radius:999px;background:var(--sk-acc);color:var(--sk-acc-ink);font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;padding:0 6px}
+  .tien{height:6px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin:6px 0}
+  .tien i{display:block;height:100%;background:var(--sk-acc)}
+  .ghi{flex:1;min-width:260px;max-width:460px}
+  .ghi li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="man-chon">
+  <button class="on" data-m="m1">📱 Phiếu tô — làm đề</button>
+  <button data-m="m2">📱 Bài tập bổ trợ</button>
+  <button data-m="m3">📱 Màn chính + Luyện đề</button>
+  <button data-m="m4">🖥 Trợ giảng — nhóm đang treo</button>
+  <button data-m="m5">🖥 Hồ sơ học tập — khối thêm</button>
+</div>
+
+<!-- ============ M1: PHIẾU TÔ ============ -->
+<section id="m1">
+  <div class="note"><b>Phiếu tô trên điện thoại</b> — thay phiếu giấy. Bấm vào ô tròn để tô (mockup bấm được). Cùng một màn cho đề <b>trên lớp</b> (có đồng hồ, nộp mới hiện đáp án), đề <b>BTVN</b> và đề <b>thư viện</b>. Trả lời ngắn tô 4 cột như phiếu của Bộ: dấu − chỉ ở cột 1, dấu phẩy chỉ ở cột 2–3.</div>
+  <div class="day">
+    <div class="may">
+      <h3>① Xem kiểu PHIẾU <span class="moi">MỚI</span></h3>
+      <p>Trên lớp em nhìn đề giấy, điện thoại chỉ là tờ phiếu. Cả 22 câu trên một màn cuộn.</p>
+      <div class="mh" id="phieu">
+        <div class="dau"><span class="lui">‹</span><div><h4>Đề số 9 · Sở Hà Nội 2026</h4><div class="phu">12A1 · Bài trên lớp · 04/12</div></div></div>
+        <div class="thanh"><span class="dongho">67:12</span><span class="phu" id="dem">Đã tô 0 / 22</span><span class="sseg"><b>Đề</b><b class="on">Phiếu</b></span></div>
+        <div class="phan">Phần I · chọn A B C D <span>12 câu × 0,25</span></div>
+        <div class="p1" id="p1"></div>
+        <div class="phan">Phần II · Đúng / Sai từng ý <span>4 câu · 0,1 – 0,25 – 0,5 – 1</span></div>
+        <div class="p2" id="p2"></div>
+        <div class="phan">Phần III · trả lời ngắn <span>6 câu × 0,5</span></div>
+        <div class="p3" id="p3"></div>
+        <div style="margin-top:16px"><span class="snut chinh to">Nộp bài</span></div>
+        <p class="phu" style="text-align:center;margin:8px 0 0">Còn câu chưa tô ⇒ hỏi lại một lần trước khi nộp.</p>
+      </div>
+    </div>
+
+    <div class="may">
+      <h3>② Xem kiểu ĐỀ</h3>
+      <p>Ở nhà em đọc đề ngay trên máy; ô tô nằm dưới từng câu. Tô ở đây hay ở Phiếu là một.</p>
+      <div class="mh">
+        <div class="dau"><span class="lui">‹</span><div><h4>Đề số 9 · Sở Hà Nội 2026</h4><div class="phu">Phần III · Câu 3 / 6</div></div></div>
+        <div class="thanh"><span class="dongho">67:12</span><span class="phu">Đã tô 14 / 22</span><span class="sseg"><b class="on">Đề</b><b>Phiếu</b></span></div>
+        <div class="sthe">
+          <span class="shuy">Câu 3 · 0,5 điểm</span>
+          <div class="de">Một vật chuyển động với vận tốc v(t) = 3t² − 6t + 5 (m/s). Quãng đường vật đi được trong 2 giây đầu là bao nhiêu mét?</div>
+          <div class="p3 lon" id="p3lon"></div>
+        </div>
+        <div class="sthe" style="margin-top:10px">
+          <span class="shuy">Phần II · Câu 2 · tối đa 1 điểm</span>
+          <div class="de">Cho hàm số y = x³ − 3x + 1.</div>
+          <div class="p2" style="grid-template-columns:1fr" id="p2de"></div>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:12px"><span class="snut" style="flex:1;text-align:center">‹ Câu trước</span><span class="snut chinh" style="flex:1;text-align:center">Câu sau ›</span></div>
+      </div>
+    </div>
+
+    <div class="may">
+      <h3>③ Sau khi nộp</h3>
+      <p>Điểm theo khuôn Bộ, từng câu đúng / sai, bấm câu mở lời giải. Không tự giao bổ trợ — trưởng khối chốt ở Hồ sơ.</p>
+      <div class="mh">
+        <div class="dau"><span class="lui">‹</span><div><h4>Kết quả · Đề số 9</h4><div class="phu">Nộp 21:26 · làm 82 phút</div></div></div>
+        <div class="sthe" style="text-align:center">
+          <div class="phu">Điểm</div>
+          <div style="font-size:46px;font-weight:800;color:var(--sk-acc);line-height:1.1">7,35</div>
+          <div style="display:flex;gap:6px;justify-content:center;margin-top:8px;flex-wrap:wrap">
+            <span class="shuy">I · 10/12 · 2,5</span><span class="shuy">II · 2,35/4</span><span class="shuy">III · 5/6 · 2,5</span>
+          </div>
+        </div>
+        <div class="phan">Phần I</div>
+        <div class="sthe">
+          <div class="dong"><b style="width:26px">4</b><div class="t">Tiệm cận của đồ thị<div class="phu">Em tô C · đáp án B</div></div><span class="shuy do">Sai</span></div>
+          <div class="dong"><b style="width:26px">9</b><div class="t">Xác suất có điều kiện<div class="phu">Em tô A · đáp án D</div></div><span class="shuy do">Sai</span></div>
+          <div class="dong"><b style="width:26px"> </b><div class="t phu">10 câu còn lại đúng · bấm để xem</div><span class="shuy xanh">Đúng 10</span></div>
+        </div>
+        <div class="phan">Phần II · từng ý</div>
+        <div class="sthe">
+          <div class="dong"><b style="width:26px">1</b><div class="t">Khảo sát hàm bậc ba<div class="phu">a ✓ · b ✓ · c ✓ · d ✓</div></div><span class="shuy xanh">1,0</span></div>
+          <div class="dong"><b style="width:26px">2</b><div class="t">Nguyên hàm – tích phân<div class="phu">a ✓ · b ✓ · c ✗ · d ✓</div></div><span class="shuy">0,5</span></div>
+          <div class="dong"><b style="width:26px">3</b><div class="t">Toạ độ trong không gian<div class="phu">a ✓ · b ✗ · c ✓ · d ✓</div></div><span class="shuy">0,5</span></div>
+          <div class="dong"><b style="width:26px">4</b><div class="t">Xác suất<div class="phu">a ✓ · b ✗ · c ✗ · d ✓</div></div><span class="shuy do">0,25</span></div>
+        </div>
+        <div class="phan">Phần III</div>
+        <div class="sthe">
+          <div class="dong"><b style="width:26px">5</b><div class="t">Bài toán tối ưu thực tế<div class="phu">Em tô 12,5 · đáp án 13,5</div></div><span class="shuy do">Sai</span></div>
+          <div class="dong"><b style="width:26px"> </b><div class="t phu">5 câu còn lại đúng</div><span class="shuy xanh">Đúng 5</span></div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="ghi the">
+      <li><b>Lưu từng lần tô</b> lên máy chủ — em thoát app, hết pin, đổi máy vẫn còn bài.</li>
+      <li><b>Trên lớp:</b> hết giờ máy chủ tự thu; đáp án và điểm chỉ hiện sau khi nộp.</li>
+      <li><b>BTVN:</b> cùng màn, không khoá giờ (vẫn ghi thời gian làm), hạn nộp trước buổi kế.</li>
+      <li><b>Thư viện:</b> cùng màn; kết quả chỉ ghi nhận, không tính vào phần yếu.</li>
+      <li><b>Em không có máy hôm đó:</b> trợ giảng mở đúng tờ phiếu này trên ERP và tô thay theo bài giấy của em.</li>
+      <li>Buổi luyện đề <b>không có ET, MT</b>; bài đề là lần đo của buổi.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ M2: BÀI TẬP BỔ TRỢ (HS) ============ -->
+<section id="m2" class="an">
+  <div class="note"><b>Bài tập bổ trợ</b> — kiểu mới, không phải L2. Không ca, không khoá, không hạn. Nhóm <b>chỉ rời danh sách khi em làm xong bài test</b> của nhóm đó; chưa test thì treo và cộng dồn. Em làm ở nhà, hoặc mang lên buổi bổ trợ của lớp (tự nguyện).</div>
+  <div class="day">
+    <div class="may">
+      <h3>① Danh sách nhóm đang chờ <span class="moi">MỚI</span></h3>
+      <p>Ô "Bài tập bổ trợ" ở màn chính, số trên ô = số nhóm đang chờ. Cũ nhất nằm trên.</p>
+      <div class="mh">
+        <div class="dau"><span class="lui">‹</span><div><h4>Bài tập bổ trợ</h4><div class="phu">Toán · 4 nhóm đang chờ</div></div></div>
+        <div class="sthe" style="margin-bottom:10px;display:flex;gap:10px;align-items:center">
+          <div style="font-size:24px">🏫</div>
+          <div class="t" style="flex:1"><b>Buổi bổ trợ của lớp</b><div class="phu">Thứ Bảy 05/12 · 18:00 · Phòng 302<br>Làm chưa ra thì mang lên, có thầy cô hỗ trợ.</div></div>
+        </div>
+        <div class="sthe" style="margin-bottom:10px">
+          <div style="display:flex;gap:8px;align-items:flex-start"><b style="flex:1;font-size:15px">Tiệm cận của đồ thị hàm số</b><span class="shuy do">chờ 16 ngày</span></div>
+          <div class="phu">Giao 18/11 · nhắc lại 02/12 (lần 2) · 3 dạng</div>
+          <div class="tien"><i style="width:60%"></i></div>
+          <div class="phu" style="margin-bottom:8px">Đã luyện 15 câu · đủ 3 dạng · chưa test</div>
+          <div style="display:flex;gap:8px"><span class="snut" style="flex:1;text-align:center">Luyện tiếp</span><span class="snut chinh" style="flex:1;text-align:center">Làm test</span></div>
+        </div>
+        <div class="sthe" style="margin-bottom:10px">
+          <div style="display:flex;gap:8px;align-items:flex-start"><b style="flex:1;font-size:15px">Xác suất có điều kiện</b><span class="shuy">chờ 6 ngày</span></div>
+          <div class="phu">Giao 28/11 · 2 dạng</div>
+          <div class="tien"><i style="width:0"></i></div>
+          <div class="phu" style="margin-bottom:8px">Chưa luyện</div>
+          <div style="display:flex;gap:8px"><span class="snut chinh" style="flex:1;text-align:center">Luyện</span><span class="snut khoa" style="flex:1;text-align:center">Test · luyện trước</span></div>
+        </div>
+        <div class="sthe" style="margin-bottom:10px">
+          <div style="display:flex;gap:8px;align-items:flex-start"><b style="flex:1;font-size:15px">Đúng / Sai · Nguyên hàm – tích phân</b><span class="shuy">chờ 2 ngày</span></div>
+          <div class="phu">Giao 02/12 · luyện câu Đúng / Sai theo chủ đề</div>
+          <div style="display:flex;gap:8px;margin-top:8px"><span class="snut chinh" style="flex:1;text-align:center">Luyện</span><span class="snut khoa" style="flex:1;text-align:center">Test · luyện trước</span></div>
+        </div>
+        <div class="sthe" style="margin-bottom:10px">
+          <div style="display:flex;gap:8px;align-items:flex-start"><b style="flex:1;font-size:15px">Bài toán tối ưu thực tế</b><span class="shuy">chờ 2 ngày</span></div>
+          <div class="phu">Giao 02/12 · 2 dạng</div>
+          <div style="display:flex;gap:8px;margin-top:8px"><span class="snut chinh" style="flex:1;text-align:center">Luyện</span><span class="snut khoa" style="flex:1;text-align:center">Test · luyện trước</span></div>
+        </div>
+        <div class="phan">Đã xong gần đây</div>
+        <div class="sthe">
+          <div class="dong"><div class="t">Phương trình mặt phẳng<div class="phu">Test 01/12 · 9/10</div></div><span class="shuy xanh">Đã test</span></div>
+          <div class="dong"><div class="t">Cực trị của hàm số<div class="phu">Test 27/11 · 6/10</div></div><span class="shuy xanh">Đã test</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="may">
+      <h3>② Trong một nhóm</h3>
+      <p>Luyện bao nhiêu lần cũng được, có lời giải ngay. Test một lượt, nộp xong nhóm rời danh sách.</p>
+      <div class="mh">
+        <div class="dau"><span class="lui">‹</span><div><h4>Tiệm cận của đồ thị hàm số</h4><div class="phu">Giao 18/11 · từ Đề số 5 và Đề số 8</div></div></div>
+        <div class="sthe" style="margin-bottom:10px">
+          <b>Vì sao có bài này</b>
+          <div class="phu" style="margin-top:4px">Em sai câu 4 (Đề số 8) và câu 7 (Đề số 5). Bấm để xem lại câu và lời giải.</div>
+        </div>
+        <div class="phan">Luyện theo dạng</div>
+        <div class="sthe">
+          <div class="dong"><div class="t">Tiệm cận đứng, ngang của hàm phân thức<div class="phu">đã luyện 8 câu · đúng 6</div></div><span class="snut">Luyện</span></div>
+          <div class="dong"><div class="t">Đếm số tiệm cận từ bảng biến thiên<div class="phu">đã luyện 4 câu · đúng 2</div></div><span class="snut">Luyện</span></div>
+          <div class="dong"><div class="t">Tiệm cận xiên<div class="phu">đã luyện 3 câu · đúng 1</div></div><span class="snut">Luyện</span></div>
+        </div>
+        <div class="phan">Test</div>
+        <div class="sthe">
+          <div class="phu">10 câu thuộc 3 dạng trên. Nộp xong nhóm này rời danh sách; kết quả tính vào hồ sơ học tập của em.</div>
+          <div style="margin-top:10px"><span class="snut chinh to">Làm test</span></div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="ghi the">
+      <li>Cùng một nhóm bị nêu lại ở lần chốt sau ⇒ <b>không thành hai thẻ</b>; thẻ cũ ghi "nhắc lại · lần 2", ngày chờ vẫn tính từ lần giao đầu.</li>
+      <li>Test xong mà vẫn yếu ⇒ nhóm vẫn rời; đề sau lộ lại thì hệ đề xuất, trưởng khối giao lại, thẻ ghi "đã bổ trợ 1 lần".</li>
+      <li><b>Luyện ít nhất một lô ở mỗi dạng rồi mới mở Test</b> (giữ nhịp luyện → test, chặn bấm test bừa cho hết thẻ).</li>
+      <li>Chọn câu luyện / test dùng lại bộ chọn của bổ trợ yếu: MCQ trước, dạng hết MCQ thì trả lời ngắn.</li>
+      <li>Phần Đúng / Sai là một loại thẻ riêng, luyện bằng câu Đúng / Sai của chủ đề.</li>
+      <li>Không báo phụ huynh theo từng bài, không điểm danh vắng ở buổi bổ trợ.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ M3: MÀN CHÍNH + LUYỆN ĐỀ ============ -->
+<section id="m3" class="an">
+  <div class="note"><b>App của lớp đang luyện đề</b> — chỉ ẩn ô, không tắt tính toán: xu, chuỗi, rank, nhiệm vụ vẫn chạy ngầm. Bật theo <b>lớp</b> (một dòng cấu hình), không viết cứng "khối 12".</div>
+  <div class="day">
+    <div class="may">
+      <h3>① Màn chính</h3>
+      <p>Sáu ô, kiểu thẻ 2 (chỉ đầu thẻ). Việc tiếp theo: đề hôm nay → BTVN → nhóm bổ trợ chờ lâu nhất.</p>
+      <div class="mh">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">
+          <div style="width:44px;height:44px;border-radius:50%;background:var(--sk-sur2);border:1px solid var(--sk-line);display:flex;align-items:center;justify-content:center;font-weight:700">MA</div>
+          <span style="flex:1"></span><span class="lui">✉</span><span class="lui">⋯</span>
+        </div>
+        <h4 style="font-size:32px;line-height:1.05">Chào<br>Minh Anh!</h4>
+        <div class="phu" style="margin:4px 0 12px">HS1207 · 12A1 · Toán</div>
+        <div class="sthe" style="margin-bottom:12px;border-color:var(--sk-acc)">
+          <span class="shuy">Hôm nay · 20:00</span>
+          <div style="font-size:16px;font-weight:700;margin-top:6px">Đề số 9 · Sở Hà Nội 2026</div>
+          <div class="phu">Bài trên lớp · 90 phút · mang điện thoại đã sạc</div>
+        </div>
+        <div class="luoi-o">
+          <div class="o"><div class="ic">📓</div><b>Bài trên lớp</b><small>Đề số 9 · 20:00</small><em>1</em></div>
+          <div class="o"><div class="ic">🏠</div><b>BTVN</b><small>Đề số 8B · hạn 06/12</small><em>1</em></div>
+          <div class="o"><div class="ic">📋</div><b>ET</b><small>Không có bài mới</small></div>
+          <div class="o"><div class="ic">🎯</div><b>Bài tập bổ trợ</b><small>Chờ lâu nhất 16 ngày</small><em>4</em></div>
+          <div class="o"><div class="ic">📄</div><b>Luyện đề</b><small>12 đề trong thư viện</small></div>
+          <div class="o"><div class="ic">📈</div><b>Thông tin học tập</b><small>Điểm 5 đề gần nhất</small></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="may">
+      <h3>② Luyện đề <span class="moi">MỚI</span></h3>
+      <p>Thư viện = đề trưởng khối bật cho tự luyện. Đề đã làm trên lớp / BTVN nằm ở tab Đã làm.</p>
+      <div class="mh">
+        <div class="dau"><span class="lui">‹</span><div><h4>Luyện đề</h4><div class="phu">Toán 12</div></div><span class="sseg"><b class="on">Thư viện</b><b>Đã làm</b></span></div>
+        <div class="sthe" style="margin-bottom:10px">
+          <div class="dong"><div class="t"><b>Đề minh hoạ 2026 · Bộ GD</b><div class="phu">90 phút · chưa làm</div></div><span class="snut chinh">Làm</span></div>
+          <div class="dong"><div class="t"><b>Thi thử lần 1 · Chuyên KHTN</b><div class="phu">90 phút · chưa làm</div></div><span class="snut chinh">Làm</span></div>
+          <div class="dong"><div class="t"><b>Thi thử · Sở Bắc Ninh</b><div class="phu">Đã làm 30/11 · 6,85</div></div><span class="snut">Xem lại</span></div>
+          <div class="dong"><div class="t"><b>Thi thử lần 2 · Lương Thế Vinh</b><div class="phu">Đang làm dở · còn 41 phút</div></div><span class="snut chinh">Tiếp</span></div>
+        </div>
+        <div class="phan">Tab Đã làm — xem thử</div>
+        <div class="sthe">
+          <div class="dong"><div class="t">Đề số 8 · trên lớp · 01/12</div><b>6,60</b></div>
+          <div class="dong"><div class="t">Đề số 8B · BTVN · 02/12</div><b>7,10</b></div>
+          <div class="dong"><div class="t">Đề số 7 · trên lớp · 29/11</div><b>6,25</b></div>
+          <div class="dong"><div class="t phu">Thi thử · Sở Bắc Ninh · tự luyện · 30/11</div><b class="phu">6,85</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ghi the">
+      <b>Ẩn khỏi màn chính của lớp luyện đề</b>
+      <ul style="margin:8px 0 0;padding-left:18px">
+        <li>Học tập / Tự luyện (bản đồ phiêu lưu, 6 chế độ game)</li>
+        <li>Mục tiêu tuần · Sổ tay kiến thức (cũ) · "Làm đề thi thử" cũ (gộp vào Luyện đề)</li>
+        <li>Khối Giải trí: Thế giới BK · Nhiệm vụ · Bảng xếp hạng · Thư viện BK · Trò chơi · Thành tựu · Ví xu · May mắn</li>
+        <li>Dải chuỗi làm bài · huy hiệu Rank cạnh tên · lịch ca bổ trợ</li>
+      </ul>
+      <p class="c-mut" style="margin:8px 0 0">Sổ tay mới (sổ tay bài tập) làm xong thì thêm lại thành ô thứ bảy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ M4: TRỢ GIẢNG ============ -->
+<section id="m4" class="an">
+  <div class="note"><b>Việc của trợ giảng lớp luyện đề = giảm số nhóm đang treo.</b> Màn chỉ để nhìn và ghi nhận em đến buổi bổ trợ — không mở ca, không khoá bài; em tự làm trên app của em.</div>
+  <div class="so-lon">
+    <div class="the"><b class="c-ro">23</b><span>nhóm đang treo · 12A1 Toán</span></div>
+    <div class="the"><b>27</b><span>đầu tuần (00:00 thứ Hai)</span></div>
+    <div class="the"><b class="c-ok">−7</b><span>gỡ được tuần này (em test xong)</span></div>
+    <div class="the"><b class="c-am">+3</b><span>mới giao tuần này</span></div>
+    <div class="the"><b>16 ngày</b><span>nhóm treo lâu nhất</span></div>
+  </div>
+  <div class="hai-cot">
+    <div class="the">
+      <h2 class="tieu">Từng em · nhiều nhóm treo nhất ở trên <small>bấm tên mở Hồ sơ học tập</small></h2>
+      <table>
+        <tr><th>Học sinh</th><th class="so">Treo</th><th class="so">Lâu nhất</th><th>Nhóm đang treo</th><th>Luyện gần nhất</th><th class="so">Gỡ tuần này</th></tr>
+        <tr><td><b>Trần Minh Anh</b></td><td class="so"><b>4</b></td><td class="so c-ro">16 ngày</td><td><span class="pill ro">Tiệm cận · 16n · lần 2</span> <span class="pill am">XS có điều kiện · 6n</span> <span class="pill xam">Đ/S · NH–TP · 2n</span> <span class="pill xam">Tối ưu thực tế · 2n</span></td><td>hôm qua</td><td class="so c-ok">1</td></tr>
+        <tr><td><b>Lê Quốc Bảo</b></td><td class="so"><b>4</b></td><td class="so c-ro">13 ngày</td><td><span class="pill ro">Logarit · 13n</span> <span class="pill ro">Khoảng cách Oxyz · 9n</span> <span class="pill am">Tiệm cận · 6n</span> <span class="pill xam">Đ/S · Xác suất · 2n</span></td><td class="c-ro">chưa luyện</td><td class="so">0</td></tr>
+        <tr><td><b>Phạm Hà Chi</b></td><td class="so"><b>3</b></td><td class="so c-am">6 ngày</td><td><span class="pill am">Nguyên hàm từng phần · 6n</span> <span class="pill xam">Tối ưu thực tế · 2n</span> <span class="pill xam">Đ/S · Hàm số · 2n</span></td><td>02/12</td><td class="so c-ok">2</td></tr>
+        <tr><td><b>Đỗ Gia Huy</b></td><td class="so"><b>3</b></td><td class="so c-am">6 ngày</td><td><span class="pill am">XS có điều kiện · 6n</span> <span class="pill am">Mặt cầu · 6n</span> <span class="pill xam">Tiệm cận · 2n</span></td><td>hôm nay</td><td class="so c-ok">1</td></tr>
+        <tr><td><b>Vũ Khánh Linh</b></td><td class="so"><b>2</b></td><td class="so">2 ngày</td><td><span class="pill xam">Đ/S · NH–TP · 2n</span> <span class="pill xam">Logarit · 2n</span></td><td>01/12</td><td class="so c-ok">3</td></tr>
+        <tr><td class="c-dim">… 4 em nữa</td><td class="so c-dim">7</td><td></td><td></td><td></td><td></td></tr>
+      </table>
+      <p class="c-mut" style="margin:10px 0 0">Màu thẻ theo số ngày treo: xám dưới 5 ngày · vàng 5–8 · đỏ từ 9 ngày. Chỉ để nhìn, không tự đóng.</p>
+    </div>
+    <div class="cot">
+      <div class="the">
+        <h2 class="tieu">Buổi bổ trợ của lớp <small>Thứ Bảy 05/12 · 18:00 · P.302</small></h2>
+        <p class="c-mut" style="margin:0 0 8px">Tự nguyện. Chỉ tick em có đến; em không đến không tính vắng, không sinh bù.</p>
+        <table>
+          <tr><th>Em</th><th>Có đến</th><th>Đang treo</th></tr>
+          <tr><td>Trần Minh Anh</td><td>☑</td><td>4</td></tr>
+          <tr><td>Lê Quốc Bảo</td><td>☑</td><td>4</td></tr>
+          <tr><td>Phạm Hà Chi</td><td>☐</td><td>3</td></tr>
+          <tr><td>Đỗ Gia Huy</td><td>☐</td><td>3</td></tr>
+        </table>
+      </div>
+      <div class="the">
+        <h2 class="tieu">Theo nhóm <small>nhóm nào nhiều em treo</small></h2>
+        <table>
+          <tr><th>Nhóm</th><th class="so">Số em</th><th class="so">Lâu nhất</th></tr>
+          <tr><td>Tiệm cận của đồ thị hàm số</td><td class="so">5</td><td class="so c-ro">16 ngày</td></tr>
+          <tr><td>Xác suất có điều kiện</td><td class="so">4</td><td class="so c-am">6 ngày</td></tr>
+          <tr><td>Đúng / Sai · Nguyên hàm – tích phân</td><td class="so">4</td><td class="so">2 ngày</td></tr>
+          <tr><td>Bài toán tối ưu thực tế</td><td class="so">3</td><td class="so">2 ngày</td></tr>
+        </table>
+        <p class="c-mut" style="margin:10px 0 0">Nhóm nhiều em treo ⇒ người đứng buổi bổ trợ biết nên giảng chung phần nào.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ M5: HỒ SƠ — KHỐI THÊM ============ -->
+<section id="m5" class="an">
+  <div class="note"><b>Hồ sơ học tập của lớp luyện đề</b> — giữ nguyên màn đang chạy, chỉ đổi / thêm các khối dưới đây. Khối "Kế hoạch đang triển khai" (ca, các bước xếp) được thay bằng "Bài tập bổ trợ đang treo".</div>
+  <div class="hai-cot">
+    <div class="cot">
+      <div class="the">
+        <h2 class="tieu">Các đề đã làm <span class="moi">MỚI</span> <small>thay dòng ET / MT của từng buổi</small></h2>
+        <table>
+          <tr><th>Ngày</th><th>Đề</th><th>Loại</th><th class="so">Điểm</th><th class="so">Phần I</th><th class="so">Phần II</th><th class="so">Phần III</th><th class="so">Làm</th></tr>
+          <tr><td>04/12</td><td><b>Đề số 9 · Sở Hà Nội 2026</b></td><td><span class="pill indp">Trên lớp</span></td><td class="so"><b>7,35</b></td><td class="so">10 / 12</td><td class="so">2,35 / 4</td><td class="so">5 / 6</td><td class="so">82′</td></tr>
+          <tr><td>02/12</td><td>Đề số 8B</td><td><span class="pill xam">BTVN</span></td><td class="so"><b>7,10</b></td><td class="so">10 / 12</td><td class="so">2,60 / 4</td><td class="so">4 / 6</td><td class="so">95′</td></tr>
+          <tr><td>01/12</td><td>Đề số 8</td><td><span class="pill indp">Trên lớp</span></td><td class="so"><b class="c-am">6,60</b></td><td class="so">9 / 12</td><td class="so">1,85 / 4</td><td class="so">5 / 6</td><td class="so">90′</td></tr>
+          <tr><td>30/11</td><td class="c-mut">Thi thử · Sở Bắc Ninh</td><td><span class="pill xam">Tự luyện · không tính</span></td><td class="so c-mut">6,85</td><td class="so c-mut">10 / 12</td><td class="so c-mut">2,35 / 4</td><td class="so c-mut">4 / 6</td><td class="so c-mut">71′</td></tr>
+          <tr><td>29/11</td><td>Đề số 7</td><td><span class="pill indp">Trên lớp</span></td><td class="so"><b class="c-am">6,25</b></td><td class="so">9 / 12</td><td class="so">2,00 / 4</td><td class="so">4 / 6</td><td class="so">90′</td></tr>
+        </table>
+      </div>
+      <div class="the">
+        <h2 class="tieu">Đúng / Sai theo chủ đề <span class="moi">MỚI</span> <small>5 đề gần nhất · đếm theo từng ý</small></h2>
+        <table>
+          <tr><th>Chủ đề</th><th class="so">Ý đúng</th><th class="so">Tỉ lệ</th><th class="so">Câu trọn 1 điểm</th><th>5 câu gần nhất (điểm)</th><th></th></tr>
+          <tr><td><b>Nguyên hàm – tích phân</b></td><td class="so">11 / 20</td><td class="so"><span class="pill ro">55%</span></td><td class="so">0 / 5</td><td>0,5 · 0,25 · 0,5 · 0,25 · 0,5</td><td><span class="pill am">đang treo · 2n</span></td></tr>
+          <tr><td><b>Xác suất</b></td><td class="so">12 / 20</td><td class="so"><span class="pill am">60%</span></td><td class="so">1 / 5</td><td>0,25 · 0,5 · 1 · 0,25 · 0,25</td><td></td></tr>
+          <tr><td><b>Toạ độ trong không gian</b></td><td class="so">15 / 20</td><td class="so"><span class="pill am">75%</span></td><td class="so">1 / 5</td><td>0,5 · 0,5 · 1 · 0,5 · 0,5</td><td></td></tr>
+          <tr><td><b>Hàm số</b></td><td class="so">18 / 20</td><td class="so"><span class="pill ok">90%</span></td><td class="so">3 / 5</td><td>1 · 1 · 0,5 · 1 · 0,5</td><td></td></tr>
+        </table>
+        <p class="c-mut" style="margin:10px 0 0">Mất điểm nhiều nhất của câu Đúng / Sai là sai đúng 1 ý (1 → 0,5); cột "Câu trọn 1 điểm" cho thấy điều đó.</p>
+      </div>
+      <div class="the">
+        <h2 class="tieu">Mastery theo nhóm bài <small>như hiện tại — không đổi</small></h2>
+        <p class="c-dim" style="margin:0">(khối đang chạy; nhãn "đang treo · n ngày" nằm dưới tên nhóm thay nhãn mức L)</p>
+      </div>
+    </div>
+    <div class="cot">
+      <div class="the">
+        <h2 class="tieu">Bài tập bổ trợ đang treo <span class="moi">MỚI</span> <small>4 nhóm · lâu nhất 16 ngày</small></h2>
+        <table>
+          <tr><th>Nhóm</th><th>Giao</th><th class="so">Treo</th><th>Em đã làm</th></tr>
+          <tr><td><b>Tiệm cận của đồ thị hàm số</b><div class="c-mut">nhắc lại 02/12 · lần 2</div></td><td>18/11</td><td class="so c-ro">16 ngày</td><td>luyện 12 câu</td></tr>
+          <tr><td><b>Xác suất có điều kiện</b></td><td>28/11</td><td class="so c-am">6 ngày</td><td class="c-ro">chưa mở</td></tr>
+          <tr><td><b>Đ/S · Nguyên hàm – tích phân</b></td><td>02/12</td><td class="so">2 ngày</td><td class="c-mut">chưa mở</td></tr>
+          <tr><td><b>Bài toán tối ưu thực tế</b></td><td>02/12</td><td class="so">2 ngày</td><td class="c-mut">chưa mở</td></tr>
+        </table>
+        <div style="display:flex;gap:8px;margin-top:12px;align-items:center;flex-wrap:wrap">
+          <button class="nb chinh">Giao bài tập bổ trợ</button>
+          <span class="c-mut">Hệ đề xuất nhóm, người chốt tự chọn · không chọn mức L · hiệu lực ngay</span>
+        </div>
+      </div>
+      <div class="the">
+        <h2 class="tieu">Hệ đề xuất hôm nay <small>sau Đề số 9</small></h2>
+        <table>
+          <tr><th></th><th>Nhóm</th><th>Lý do</th></tr>
+          <tr><td>☐</td><td><b>Tiệm cận của đồ thị hàm số</b></td><td>sai 3 / 4 lần gần nhất · <span class="c-am">đang treo 16 ngày</span></td></tr>
+          <tr><td>☐</td><td><b>Xác suất có điều kiện</b></td><td>sai 2 / 3 lần · <span class="c-am">đang treo 6 ngày</span></td></tr>
+          <tr><td>☐</td><td><b>Đ/S · Xác suất</b></td><td>60% ý đúng · 5 đề</td></tr>
+          <tr><td>☐</td><td><b>Cực trị của hàm số</b></td><td>test bổ trợ 27/11 được 6 / 10 · đã bổ trợ 1 lần</td></tr>
+        </table>
+        <p class="c-mut" style="margin:10px 0 0">Nhóm đang treo mà tick lại ⇒ không thêm thẻ, chỉ ghi "nhắc lại · lần n".</p>
+      </div>
+      <div class="the">
+        <h2 class="tieu">Lịch sử bổ trợ <small>như hiện tại, thêm dòng kiểu "Bài tập"</small></h2>
+        <table>
+          <tr><th>Nhóm</th><th>Giao → Test</th><th class="so">Sau</th><th class="so">Test</th></tr>
+          <tr><td>Phương trình mặt phẳng</td><td>24/11 → 01/12</td><td class="so">7 ngày</td><td class="so c-ok">9 / 10</td></tr>
+          <tr><td>Cực trị của hàm số</td><td>20/11 → 27/11</td><td class="so">7 ngày</td><td class="so c-am">6 / 10</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+<script>
+// chuyển màn (chỉ của mockup)
+document.querySelectorAll('.man-chon button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.man-chon button').forEach(x => x.classList.toggle('on', x === b))
+  document.querySelectorAll('section').forEach(s => s.classList.toggle('an', s.id !== b.dataset.m))
+})
+const el = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d.firstElementChild }
+// Phần I
+const p1 = document.getElementById('p1'), san1 = { 1: 'B', 2: 'D', 3: 'A', 4: 'C', 5: 'A', 6: 'B', 7: 'D', 8: 'C' }
+for (let i = 1; i <= 12; i++) p1.appendChild(el(`<div class="h" data-cau><i>${i}</i>${'ABCD'.split('').map(c => `<span class="bb${san1[i] === c ? ' on' : ''}">${c}</span>`).join('')}</div>`))
+// Phần II
+const y2 = (san) => 'abcd'.split('').map((y, k) => `<div class="h" data-cau><i>${y})</i><span class="bb${san?.[k] === 'D' ? ' on' : ''}">Đ</span><span class="bb${san?.[k] === 'S' ? ' on' : ''}">S</span></div>`).join('')
+const p2 = document.getElementById('p2'), san2 = { 1: 'DSDD', 2: 'DD' }
+for (let i = 1; i <= 4; i++) p2.appendChild(el(`<div class="o"><b>Câu ${i}<span><u style="text-decoration:none">Đúng</u><u style="text-decoration:none">Sai</u></span></b>${y2(san2[i])}</div>`))
+document.getElementById('p2de').appendChild(el(`<div class="o"><div class="h" data-cau><i>a) Hàm số đồng biến trên (1; +∞)</i><span class="bb on">Đ</span><span class="bb">S</span></div><div class="h" data-cau><i>b) Giá trị cực đại bằng 3</i><span class="bb on">Đ</span><span class="bb">S</span></div><div class="h" data-cau><i>c) Đồ thị cắt trục hoành tại 2 điểm</i><span class="bb">Đ</span><span class="bb">S</span></div><div class="h" data-cau><i>d) Tiếp tuyến tại x = 0 có hệ số góc −3</i><span class="bb">Đ</span><span class="bb">S</span></div></div>`))
+// Phần III: lưới 4 cột — hàng "−" chỉ cột 1, hàng "," chỉ cột 2–3, rồi 0–9
+const HANG = ['−', ',', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9']
+function o3(so, san) {
+  const o = el(`<div class="o" data-p3><b>Câu ${so}</b><div class="viet"><u></u><u></u><u></u><u></u></div><div class="luoi"></div></div>`)
+  const luoi = o.querySelector('.luoi')
+  HANG.forEach(h => { for (let c = 0; c < 4; c++) {
+    const tat = (h === '−' && c !== 0) || (h === ',' && (c === 0 || c === 3))
+    const b = el(`<span class="bb nho${tat ? ' tat' : ''}${san?.[c] === h ? ' on' : ''}" data-c="${c}" data-h="${h}">${h}</span>`)
+    luoi.appendChild(b)
+  } })
+  capNhat3(o); return o
+}
+function capNhat3(o) { const u = o.querySelectorAll('.viet u'); u.forEach((x, c) => { const on = o.querySelector(`.bb.on[data-c="${c}"]`); x.textContent = on ? on.dataset.h : '' }) }
+const p3 = document.getElementById('p3'), san3 = { 1: ['−', '2', ',', '5'], 2: ['1', '2'] }
+for (let i = 1; i <= 6; i++) p3.appendChild(o3(i, san3[i]))
+document.getElementById('p3lon').appendChild(o3(3, ['6']))
+// tô / bỏ tô
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('.bb'); if (!b || b.classList.contains('tat')) return
+  const p = b.closest('[data-p3]')
+  if (p) { const dang = b.classList.contains('on'); p.querySelectorAll(`.bb[data-c="${b.dataset.c}"]`).forEach(x => x.classList.remove('on')); if (!dang) b.classList.add('on'); capNhat3(p) }
+  else { const h = b.closest('[data-cau]'); if (!h) return; const dang = b.classList.contains('on'); h.querySelectorAll('.bb').forEach(x => x.classList.remove('on')); if (!dang) b.classList.add('on') }
+  dem()
+})
+function dem() {
+  const ph = document.getElementById('phieu')
+  const n1 = [...ph.querySelectorAll('#p1 [data-cau]')].filter(h => h.querySelector('.bb.on')).length
+  const n2 = [...ph.querySelectorAll('#p2 .o')].filter(o => [...o.querySelectorAll('[data-cau]')].every(h => h.querySelector('.bb.on'))).length
+  const n3 = [...ph.querySelectorAll('#p3 [data-p3]')].filter(o => o.querySelector('.bb.on')).length
+  document.getElementById('dem').textContent = `Đã tô ${n1 + n2 + n3} / 22`
+}
+dem()
+</script>
+</body>
+</html>
