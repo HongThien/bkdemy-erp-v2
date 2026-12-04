@@ -110,8 +110,8 @@ export default function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }:
           <option value="">Tất cả</option>
           {(h?.lop ?? []).map((l) => <option key={l.lop_id} value={l.lop_id}>{l.lop}</option>)}
         </select>
-        {h && <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[12.5px] text-emerald-700" title="Đã xem = em đã có kết luận và từ đó chưa có buổi học, ca bổ trợ, báo động hay ghi chú nào mới. Tính trên hoạt động 14 ngày gần đây.">Đã xem {h.da_kl} / {h.so_hs} em · hôm nay {h.da_xem}</span>}
-        {h && h.ton > 0 && <span className="rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-[12.5px] text-rose-700" title="Em có hoạt động từ trước hôm qua (trong 14 ngày) mà chưa có kết luận">Tồn từ hôm trước {h.ton} em</span>}
+        {h && <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[12.5px] text-emerald-700" title="Đã xem = hồ sơ em đã được mở xem (hoặc đã kết luận) và từ đó chưa có buổi học, ca bổ trợ, báo động hay ghi chú nào mới. Tính trên hoạt động 7 ngày gần đây.">Đã xem {h.da_kl} / {h.so_hs} em · hôm nay {h.da_xem}</span>}
+        {h && h.ton > 0 && <span className="rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-[12.5px] text-rose-700" title="Em có hoạt động từ trước hôm qua (trong 7 ngày) mà chưa ai mở hồ sơ xem">Tồn từ hôm trước {h.ton} em</span>}
         <div className="ml-auto w-72"><SearchSelect value={hsId} onChange={pickHS} options={hsOpts} placeholder="Tìm học sinh…" avatars /></div>
       </div>
       {loi && <p className="mb-3 rounded-xl bg-rose-50 px-4 py-2 text-[13px] text-rose-700">Không đọc được danh sách review: {loi}</p>}
@@ -129,7 +129,7 @@ export default function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }:
             </div>
             <div className="max-h-[calc(100vh-230px)] overflow-auto">
               {!h ? <p className="px-3 py-3 text-[12px] text-slate-400">{!khoi ? (mon ? 'Môn này chưa có lớp đang học.' : 'Chưa có môn trong quyền của bạn.') : loi ? '' : 'Đang đọc danh sách…'}</p>
-                : hien.length === 0 ? <p className="px-3 py-4 text-[12.5px] leading-relaxed text-slate-400">{segHien === 'can' ? 'Không còn em nào chưa xem — mọi em đã có kết luận sau hoạt động gần nhất.' : segHien === 'da' ? 'Chưa em nào được kết luận.' : 'Không có học sinh.'}</p>
+                : hien.length === 0 ? <p className="px-3 py-4 text-[12.5px] leading-relaxed text-slate-400">{segHien === 'can' ? 'Không còn em nào chưa xem — mọi em đã được xem sau hoạt động gần nhất.' : segHien === 'da' ? 'Chưa em nào được xem.' : 'Không có học sinh.'}</p>
                   : lopHien.map((l) => {
                     const cuaLop = hien.map((e, i) => ({ e, ten: tenHT[i] })).filter((v) => v.e.lop_id === l.lop_id)
                     if (cuaLop.length === 0) return null
@@ -145,7 +145,7 @@ export default function HoSoHocSinh({ monDau, hsDau = null, monCoDinh = false }:
                   })}
             </div>
           </div>
-          <p className="mt-2 px-1 text-[11.5px] leading-relaxed text-slate-400">✓ = đã xem (đã kết luận, từ đó chưa có gì mới) · “từ 01/12” = có hoạt động từ ngày đó chưa xem, tính trong 14 ngày · L1–L4 = em đang có hoạt động bổ trợ mở.</p>
+          <p className="mt-2 px-1 text-[11.5px] leading-relaxed text-slate-400">✓ = đã xem (đã mở hồ sơ, từ đó chưa có gì mới) · “từ 01/12” = có hoạt động từ ngày đó chưa xem, tính trong 7 ngày · L1–L4 = em đang có hoạt động bổ trợ mở. Mở hồ sơ của em là tính đã xem (người có quyền chốt của khối).</p>
         </aside>
 
         {/* CỘT PHẢI: hồ sơ MỘT MÀN của em đang chọn */}
@@ -168,7 +168,7 @@ function DongEm({ e, ten, on, onChon }: { e: EmReview; ten: string; on: boolean;
       <span className={`min-w-0 flex-1 truncate ${on ? 'font-medium' : ''}`}>{ten}</span>
       {e.can_xem && e.moi_tu && <span className={`shrink-0 text-[11px] ${e.ton ? 'font-medium text-rose-600' : 'text-amber-600'}`}>từ {ddmmVN(e.moi_tu)}</span>}
       {e.hd && <span title={`Đang có hoạt động L${e.hd.muc} — ${TT_HD[e.hd.tt].t}`} className="shrink-0 rounded bg-indigo-50 px-1 text-[10.5px] font-medium text-indigo-700">L{e.hd.muc}</span>}
-      {e.da_kl && <span title={`Đã xem — kết luận ${e.kl ? ddmmVN(e.kl) : ''}, từ đó chưa có gì mới`} className="shrink-0 text-[12px] font-semibold text-emerald-600">✓</span>}
+      {e.da_kl && <span title={`Đã xem ${e.kl ? ddmmVN(e.kl) : ''} — từ đó chưa có gì mới`} className="shrink-0 text-[12px] font-semibold text-emerald-600">✓</span>}
     </button>
   )
 }

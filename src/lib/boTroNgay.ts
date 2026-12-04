@@ -56,8 +56,9 @@ export type GhiChuHoSo = { id: string; at: string; nguon: NguonGhiChu; noi_dung:
 export type HoSoNgay = {
   khoi: string | null; quyen_chot: boolean
   ket_luan: { at: string; kieu: KieuKetLuan; nguoi: string | null; ghi_chu: string; hom_nay: boolean } | null
-  moi_tu: string | null            // ngày của hoạt động mới sớm nhất chưa kết luận — null = không có việc tồn
-  su_kien: SuKienNgay[]            // 14 ngày, mới nhất trước
+  xem: { at: string; kieu: KieuKetLuan | 'xem'; nguoi: string | null; hom_nay: boolean } | null   // lần XEM (mở hồ sơ) / kết luận gần nhất — mốc "đã xem" (mig 202612041442)
+  moi_tu: string | null            // ngày của hoạt động sớm nhất chưa xem — null = không có việc tồn
+  su_kien: SuKienNgay[]            // 7 ngày (Thùy 04/12 "tối đa 1 tuần"), mới nhất trước; moi = xảy ra sau mốc đã xem
   ke_hoach: KeHoach | null
   cho_duyet: { id: string; tt: 'nhap' | 'cho_duyet' | 'tra_lai'; muc: number; nhom: NhomChon[]; uu_tien: number; ghi_chu: string } | null
   ls: {
@@ -76,19 +77,22 @@ export const chotBoTro = (x: { hs: string; mon: string; nhom: string[]; muc: num
 export const ketLuanBoTro = (hs: string, mon: string, kieu: 'khong_can' | 'giu', ghiChu = '') =>
   rpc<{ id: string; kieu: string }>('fn_bt_ket_luan', { p_hs: hs, p_mon: mon, p_kieu: kieu, p_ghi_chu: ghiChu })
 export const huyHoatDong = (id: string, lyDo: string) => rpc<{ id: string; ket_luan: boolean }>('fn_bt_huy', { p_id: id, p_ly_do: lyDo })
+// Mở hồ sơ = ĐÃ XEM (Thùy 04/12: "chỉ xem thôi thì vẫn phải thay đổi theo"). Gọi SAU khi hồ sơ đã hiện. DB chỉ ghi khi người gọi có quyền chốt
+// khối đó và em đang có hoạt động chưa xem; còn lại trả { ghi: false } (không lỗi).
+export const danhDauDaXem = (hs: string, mon: string) => rpc<{ ghi: boolean; at?: string; ngay?: string }>('fn_ho_so_da_xem', { p_hs: hs, p_mon: mon })
 export const themGhiChuHoSo = (hs: string, mon: string, nguon: NguonGhiChu, noiDung: string) =>
   rpc<GhiChuHoSo>('fn_ho_so_ghi_chu_them', { p_hs: hs, p_mon: mon, p_nguon: nguon, p_noi_dung: noiDung })
 
 // ── ĐỌC ──
 // Hàng review của một khối × môn (cột học sinh ở Hồ sơ học tập). Số đếm do DB trả — màn không tự đếm.
-// "Chưa xem" (can_xem) = em có hoạt động trong 14 ngày chưa được kết luận nào phủ lên; em chưa từng kết luận ⇒ mọi hoạt động 14 ngày đều chưa xem (Thùy 04/12).
+// "Chưa xem" (can_xem) = em có hoạt động trong 7 ngày xảy ra sau lần XEM gần nhất (mở hồ sơ bởi người có quyền chốt, hoặc một kết luận); em chưa ai xem ⇒ mọi hoạt động 7 ngày đều chưa xem (Thùy 04/12).
 export type EmReview = {
   id: string; ho_ten: string; ma_hs: string | null; lop_id: string; lop: string
   can_xem: boolean; moi_tu: string | null; ton: boolean; da_xem: boolean; hd: { muc: number; tt: TtHoatDong } | null
-  da_kl: boolean; kl: string | null   // ĐÃ XEM (bền): đã kết luận và từ đó chưa có gì mới · ngày kết luận gần nhất (mig 202612041418)
+  da_kl: boolean; kl: string | null   // ĐÃ XEM (bền): đã mở hồ sơ / kết luận và từ đó chưa có gì mới · ngày xem gần nhất (mig 202612041442)
 }
 export type ReviewHang = {
-  quyen_chot: boolean; so_hs: number; da_xem: number; da_kl: number; can_xem: number; con_xem: number; ton: number   // da_xem = kết luận HÔM NAY · da_kl = đã xem (bền)
+  quyen_chot: boolean; so_hs: number; da_xem: number; da_kl: number; can_xem: number; con_xem: number; ton: number   // da_xem = xem HÔM NAY · da_kl = đã xem (bền)
   lop: { lop_id: string; lop: string; so: number; can_xem: number; con_xem: number; da_xem: number; da_kl: number }[]
   hs: EmReview[]
 }
@@ -113,6 +117,6 @@ export const dsHoatDong = (x: { mon: string; khoi?: string | null; tu?: string |
 export type DashboardBt = {
   tinh_at: string
   so: { dang_mo: number; cho_khoi_tao: number; cho_xep: number; cho_xep_lai: number; da_xep: number; cho_ket_qua: number; cho_qua_7: number; xong_7: number; huy_7: number }
-  khoi: { khoi: string; so_hs: number; da_xem: number; can_xem: number; ton: number; nhip_dung: number; nhip_tong: number; chot: number; khong_can: number; giu: number; huy: number; truong: string | null; mo: number }[]
+  khoi: { khoi: string; so_hs: number; da_xem: number; can_xem: number; ton: number; nhip_dung: number; nhip_tong: number; chot: number; khong_can: number; giu: number; huy: number; xem: number; truong: string | null; mo: number }[]
 }
 export const dashboardBoTro = (mon: string) => rpc<DashboardBt>('fn_bt_dashboard', { p_mon: mon })

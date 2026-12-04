@@ -281,9 +281,9 @@ function DashboardTab() {
           <O nhan="Chờ quá 7 ngày" gia={s.cho_qua_7} phu={`7 ngày qua: xong ${s.xong_7} · huỷ ${s.huy_7}`} canh={s.cho_qua_7 > 0} />
         </div>
         <div className="mt-4 overflow-x-auto rounded-2xl bg-white shadow-sm">
-          <div className="px-4 pb-1 pt-3 text-[14px] font-semibold text-slate-800">Review hằng ngày theo khối <span className="text-[12px] font-normal text-slate-400">· trưởng khối xem từng em có hoạt động mới và kết luận ở Hồ sơ học tập</span></div>
+          <div className="px-4 pb-1 pt-3 text-[14px] font-semibold text-slate-800">Review hằng ngày theo khối <span className="text-[12px] font-normal text-slate-400">· trưởng khối mở Hồ sơ học tập của từng em có hoạt động mới (mở là tính đã xem), cần thì chốt bổ trợ</span></div>
           <table className="w-full min-w-[860px] border-collapse text-[13px] text-slate-700">
-            <thead><tr>{['Khối', 'Trưởng khối', 'Hôm nay đã xem', 'Tồn từ hôm trước', '7 ngày: xem đúng nhịp', '7 ngày: chốt · không cần · giữ · huỷ', 'Đang mở'].map((t) => <th key={t} className={TH}>{t}</th>)}</tr></thead>
+            <thead><tr>{['Khối', 'Trưởng khối', 'Hôm nay đã xem', 'Tồn từ hôm trước', '7 ngày: xem đúng nhịp', '7 ngày: chỉ xem · chốt · không cần · giữ · huỷ', 'Đang mở'].map((t) => <th key={t} className={TH}>{t}</th>)}</tr></thead>
             <tbody>
               {d!.khoi.length === 0 ? <tr><td colSpan={7} className="px-3 py-6 text-center text-slate-400">Môn này chưa có lớp đang học.</td></tr> : d!.khoi.map((k) => (
                 <tr key={k.khoi}>
@@ -291,8 +291,8 @@ function DashboardTab() {
                   <td className={TD}>{k.truong ?? <span className="text-slate-300">chưa phân công</span>}</td>
                   <td className={TD}><span className={k.can_xem > 0 && k.da_xem >= k.can_xem ? 'text-emerald-700' : ''}>{k.da_xem} / {k.can_xem}</span> <span className="text-[12px] text-slate-400">em</span></td>
                   <td className={`${TD} ${k.ton > 0 ? 'font-medium text-rose-700' : 'text-slate-400'}`}>{k.ton > 0 ? `${k.ton} em` : '—'}</td>
-                  <td className={TD} title="Số (em × ngày có buổi học) trong 7 ngày qua được kết luận muộn nhất hết ngày hôm sau">{k.nhip_tong > 0 ? `${k.nhip_dung} / ${k.nhip_tong}` : <span className="text-slate-300">—</span>}</td>
-                  <td className={TD}>{k.chot} · {k.khong_can} · {k.giu} · {k.huy}</td>
+                  <td className={TD} title="Số (em × ngày có buổi học) trong 7 ngày qua được xem (mở hồ sơ hoặc kết luận) muộn nhất hết ngày hôm sau">{k.nhip_tong > 0 ? `${k.nhip_dung} / ${k.nhip_tong}` : <span className="text-slate-300">—</span>}</td>
+                  <td className={TD}>{k.xem ?? 0} · {k.chot} · {k.khong_can} · {k.giu} · {k.huy}</td>
                   <td className={TD}>{k.mo}</td>
                 </tr>
               ))}
@@ -300,7 +300,7 @@ function DashboardTab() {
           </table>
         </div>
         <p className="mt-2 text-[11.5px] leading-relaxed text-slate-400">
-          “Cần xem” = em có buổi học, ca bổ trợ, báo động hoặc ghi chú mới chưa được kết luận. “Tồn” = hoạt động mới từ trước hôm qua vẫn chưa có kết luận.
+          “Cần xem” = em có buổi học, ca bổ trợ, báo động hoặc ghi chú mới (trong 7 ngày) mà chưa ai mở hồ sơ xem. “Tồn” = hoạt động mới từ trước hôm qua vẫn chưa được xem.
           Review theo ngày bắt đầu tính từ 03/12/2026. Báo cáo tuần và KPI vẫn theo tuần.
         </p>
       </>}

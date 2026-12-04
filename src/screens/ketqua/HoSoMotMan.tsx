@@ -9,7 +9,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { hoSoHocTap, type BoTroNhom, type BuoiHoSo, type HoSoHocTap, type MucMastery, type NhomHoSo } from '../../lib/hoSoHocTap'
 import { dangTrongNhom, TEN_UU_TIEN, NHAN_TT, type DangTrongNhom } from '../../lib/boTroTk'
 import {
-  ketLuanBoTro, huyHoatDong, themGhiChuHoSo, dsHoatDong, TT_HD, TEN_NGUON, TEN_KET_LUAN, TEN_DUONG,
+  ketLuanBoTro, huyHoatDong, themGhiChuHoSo, danhDauDaXem, dsHoatDong, TT_HD, TEN_NGUON, TEN_KET_LUAN, TEN_DUONG,
   type HoSoNgay, type KeHoach, type SuKienNgay, type SuKienCa, type NguonGhiChu, type DsHoatDong, type CaLs,
 } from '../../lib/boTroNgay'
 import { ddmmVN, thuCuaNgay, ngayCuaTs, homNayVN, soNgayGiua } from '../../lib/tuan'
@@ -92,7 +92,12 @@ export default function HoSoMotMan({ hsId, mon, onDoi }: { hsId: string; mon: st
     let song = true
     setLoi(null); setDangTai(true)
     hoSoHocTap(hsId, mon, SO_TUAN)
-      .then((x) => { if (song) { setD(x); setKhoa(`${hsId}|${mon}`) } })
+      .then((x) => {
+        if (!song) return
+        setD(x); setKhoa(`${hsId}|${mon}`)
+        // Mở hồ sơ = ĐÃ XEM (Thùy 04/12). Ghi SAU khi dữ liệu đã hiện ⇒ lượt này vẫn thấy chấm xanh ở dòng mới; cột học sinh bên trái đổi sang ✓.
+        if (x.ngay?.quyen_chot && x.ngay.moi_tu) danhDauDaXem(hsId, mon).then((r) => { if (r.ghi) onDoi?.() }).catch(() => { /* không ghi được dấu đã xem thì thôi — hồ sơ vẫn đọc bình thường */ })
+      })
       .catch((e) => { if (song) setLoi(e?.message ?? String(e)) })
       .finally(() => { if (song) setDangTai(false) })
     return () => { song = false }
@@ -153,7 +158,7 @@ export default function HoSoMotMan({ hsId, mon, onDoi }: { hsId: string; mon: st
   )
 }
 
-// ── ① MỚI NHẤT — buổi học · ca bổ trợ · báo động · ghi chú · lệnh huỷ, 14 ngày; chấm xanh = xảy ra sau lần kết luận gần nhất ──
+// ── ① MỚI NHẤT — buổi học · ca bổ trợ · báo động · ghi chú · lệnh huỷ, 7 ngày; chấm xanh = xảy ra sau lần xem gần nhất ──
 const TEN_CA: Record<string, string> = { bo_tro_nhe: 'Ca sau giờ', bo_tro_yeu: 'Ca khối', bu: 'Buổi bù', bo_tro_duoi: 'Ca đuổi' }
 const TEN_NGUON_BD: Record<string, string> = { et: 'lúc chấm ET', btvn: 'lúc chấm BTVN', mt: 'lúc chấm MT', danhgia: 'lúc đánh giá buổi' }
 const LOAI_CLS = { hoc: 'bg-slate-100 text-slate-600', bt: 'bg-indigo-50 text-indigo-700', bd: 'bg-rose-50 text-rose-700', gc: 'bg-amber-50 text-amber-800', huy: 'bg-slate-100 text-slate-500' } as const
@@ -195,8 +200,8 @@ function DongSuKien({ e, buoi, daXem }: { e: SuKienNgay; buoi: BuoiHoSo[]; daXem
   return (
     <div className="grid grid-cols-[50px_minmax(0,1fr)] gap-x-3 border-b border-slate-100 py-3 last:border-b-0">
       <div className="relative">
-        {e.moi ? <span title="Chưa xem — xảy ra sau lần kết luận gần nhất (hoặc em chưa có kết luận nào)" className="absolute -left-2 top-1.5 h-1.5 w-1.5 rounded-full bg-indigo-500" />
-          : daXem && <span title="Đã xem — nằm trước lần kết luận gần nhất" className="absolute -left-2.5 top-0.5 text-[10px] font-semibold text-emerald-600">✓</span>}
+        {e.moi ? <span title="Mới — xảy ra sau lần xem gần nhất (hoặc chưa ai xem hồ sơ em này)" className="absolute -left-2 top-1.5 h-1.5 w-1.5 rounded-full bg-indigo-500" />
+          : daXem && <span title="Đã xem — nằm trước lần xem gần nhất" className="absolute -left-2.5 top-0.5 text-[10px] font-semibold text-emerald-600">✓</span>}
         <b className="block text-[13px] font-semibold text-slate-800">{ddmmVN(e.ngay)}</b>
         <small className="block text-[11px] text-slate-400">{thuCuaNgay(e.ngay)}</small>
       </div>
@@ -209,12 +214,13 @@ function DongSuKien({ e, buoi, daXem }: { e: SuKienNgay; buoi: BuoiHoSo[]; daXem
   )
 }
 function KhoiMoiNhat({ n, buoi }: { n: HoSoNgay; buoi: BuoiHoSo[] }) {
-  const ds = n.su_kien   // Thùy 04/12: mới hay không đều hiện đủ 14 ngày; dòng đã xem mang dấu ✓, dòng chưa xem mang chấm xanh
+  const ds = n.su_kien   // Thùy 04/12: mới hay không đều hiện đủ 1 tuần gần đây; dòng đã xem mang dấu ✓, dòng mới mang chấm xanh
+  const lanTruoc = n.xem ? `xem lần trước ${n.xem.hom_nay ? `hôm nay ${gioCua(n.xem.at)}` : ddmmVN(ngayCua(n.xem.at))}${n.xem.nguoi ? ` · ${n.xem.nguoi}` : ''}` : 'chưa ai xem'
   return (
     <The className="border-l-4 border-indigo-400">
-      <Tieu phu={n.moi_tu ? `14 ngày gần đây · chưa xem từ ${ddmmVN(n.moi_tu)} · chấm xanh = chưa xem${n.ket_luan ? ' · ✓ = đã xem' : ''}` : n.ket_luan ? `đã kết luận ${n.ket_luan.hom_nay ? 'hôm nay' : ddmmVN(ngayCua(n.ket_luan.at))} · chưa có gì mới từ đó` : '14 ngày gần đây'}>Mới nhất</Tieu>
-      {ds.length === 0 ? <p className="text-[13px] text-slate-400">14 ngày gần đây chưa có buổi học, ca bổ trợ hay ghi chú nào.</p> : <>
-        {ds.map((e) => <DongSuKien key={`${e.loai}${e.id}`} e={e} buoi={buoi} daXem={!!n.ket_luan} />)}
+      <Tieu phu={n.moi_tu ? `1 tuần gần đây · ${lanTruoc} · chấm xanh = mới từ lần đó` : `1 tuần gần đây · ${lanTruoc}${n.xem ? ' · chưa có gì mới từ đó' : ''}`}>Mới nhất</Tieu>
+      {ds.length === 0 ? <p className="text-[13px] text-slate-400">1 tuần gần đây chưa có buổi học, ca bổ trợ hay ghi chú nào.</p> : <>
+        {ds.map((e) => <DongSuKien key={`${e.loai}${e.id}`} e={e} buoi={buoi} daXem={!!n.xem} />)}
       </>}
     </The>
   )
@@ -453,7 +459,7 @@ function KhoiKeHoach({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; 
       <div className="mt-3.5 border-t border-slate-100 pt-3">
         <div className="mb-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12.5px]">
           <span className="font-medium text-slate-700">Kết luận hôm nay</span>
-          {n.moi_tu ? <span className="text-amber-700">có hoạt động từ {ddmmVN(n.moi_tu)} chưa xem — chưa kết luận</span>
+          {n.moi_tu ? <span className="text-amber-700">có hoạt động mới từ {ddmmVN(n.moi_tu)} — chưa có kết luận</span>
             : kl?.hom_nay ? <span className="text-emerald-700">✓ {gioCua(kl.at)} — {TEN_KET_LUAN[kl.kieu]}{kl.nguoi ? ` · ${kl.nguoi}` : ''}</span>
               : <span className="text-slate-400">{kl ? `lần gần nhất ${ddmmVN(ngayCua(kl.at))} — ${TEN_KET_LUAN[kl.kieu].toLowerCase()}; chưa có gì mới` : 'chưa có hoạt động mới'}</span>}
         </div>

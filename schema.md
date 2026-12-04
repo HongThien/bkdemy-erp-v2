@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-625 bảng · 43 view · 0 enum · 523 trigger · 2147 function
+626 bảng · 43 view · 0 enum · 523 trigger · 2149 function
 
 ## _app_secrets
 
@@ -4134,6 +4134,17 @@ END |  |  |
 | nguoi_id | uuid | Y |  | FK→nhan_su.id |  |
 | created_at | timestamp with time zone |  | now() |  |  |
 
+## ho_so_da_xem
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | uuid |  | gen_random_uuid() | PK |  |
+| hoc_sinh_id | uuid |  |  | FK→hoc_sinh.id |  |
+| mon | text |  |  |  |  |
+| khoi | text |  |  |  |  |
+| nguoi | uuid |  |  | FK→nhan_su.id |  |
+| tao_at | timestamp with time zone |  | now() |  |  |
+
 ## ho_so_ghi_chu
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
@@ -7116,7 +7127,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
-| mon | text |  |  | FK→sotay_ct_hinh.mon |  |
+| mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
 | khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
@@ -12353,6 +12364,7 @@ WITH luot AS (
 - `_bt_em_da_co_mat(p_dx uuid)` → boolean
 - `_bt_lich_su_hs(p_hs uuid, p_mon text, p_tu date)` → jsonb
 - `_bt_moc_bat()` → timestamp with time zone
+- `_bt_moc_xem(p_hs uuid, p_mon text)` → TABLE(at timestamp with time zone, kieu text, nguoi uuid)
 - `_bt_muc_het_tuan()` → integer
 - `_bt_muc_ve_0(p_hs uuid, p_mon text, p_dx uuid, p_ly_do text)` → void
 - `_bt_review_hs(p_mon text, p_khoi text)` → TABLE(hoc_sinh_id uuid, lop_id uuid, ten_lop text, khoi text, kl_at timestamp with time zone, kl_kieu text, moi_tu timestamp with time zone, xem_hom_nay boolean)
@@ -13631,6 +13643,7 @@ WITH luot AS (
 - `fn_hl_y_nhan_dat(p_y uuid, p_loai text, p_nhan uuid, p_bat boolean)` → void
 - `fn_hl_y_nhan_hieu_luc(p_y uuid[])` → TABLE(y_id uuid, loai text, nhan_id uuid, gia_tri smallint, nguon text, tu_bai uuid)
 - `fn_hl_y_nhan_quyet(p_de_xuat bigint, p_nhan boolean, p_ly_do text DEFAULT ''::text)` → void
+- `fn_ho_so_da_xem(p_hs uuid, p_mon text)` → jsonb
 - `fn_ho_so_ghi_chu_them(p_hs uuid, p_mon text, p_nguon text, p_noi_dung text)` → jsonb
 - `fn_ho_so_hoc_tap(p_hs uuid, p_mon text, p_so_tuan integer)` → jsonb
 - `fn_hoa_don_cap_nhat_trang_thai()` → trigger
