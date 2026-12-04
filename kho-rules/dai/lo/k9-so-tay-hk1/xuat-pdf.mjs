@@ -49,9 +49,9 @@ p,li{overflow:visible}
 `
 const GOC = '<style>#header,#footer{padding:0!important;margin:0!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>'
 const headerTemplate = GOC + `<div style="width:100%;height:4mm;margin-top:-1px;background:${GRAD}"></div>`
-const footerTemplate = GOC + `<div style="position:relative;width:100%;height:15mm;margin-bottom:-1px;font-family:${SANS}">
+const footerTemplate = GOC + `<div style="position:relative;width:100%;height:18mm;margin-bottom:-1px;font-family:${SANS}">
   <div style="position:absolute;left:0;right:0;top:3.5mm;text-align:center;color:#6a7a93;font-weight:700;font-size:8pt;white-space:pre">BK Academy   ·   Tel: 0963.209.309   ·   17A10 KĐT Geleximco</div>
-  <div style="position:absolute;right:13mm;top:3.5mm;color:#233755;font-weight:900;font-size:8.5pt"><span class="pageNumber"></span> / <span class="totalPages"></span></div>
+  <div style="position:absolute;right:22mm;top:3.5mm;color:#233755;font-weight:900;font-size:8.5pt"><span class="pageNumber"></span> / <span class="totalPages"></span></div>
   <div style="position:absolute;left:0;right:0;bottom:0;height:3mm;background:${GRAD}"></div></div>`
 
 const trinhDuyet = await puppeteer.launch({ executablePath: CHROME, headless: true })
@@ -80,7 +80,8 @@ try {
   if (!fontCongThuc) throw new Error('Font công thức KaTeX chưa tải được (mất mạng?) — không xuất, tránh PDF sai phông.')
   await trang.pdf({
     path: DICH, format: 'A4', printBackground: true,
-    margin: { top: '11mm', bottom: '15mm', left: '13mm', right: '13mm' },
+    // Lề rộng hơn khung ERP (11 / 13 / 15 mm) — Thùy 04/12: in ra chữ sát mép giấy, không đẹp.
+    margin: { top: '20mm', bottom: '22mm', left: '22mm', right: '22mm' },
     displayHeaderFooter: true, headerTemplate, footerTemplate,
   })
   console.log('Đã xuất', DICH, '· font công thức đã tải:', fontCongThuc)

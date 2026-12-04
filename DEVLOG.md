@@ -82886,3 +82886,6 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Spec: spec-quan-ly-chat-luong.md §5 (thanh 4 mục, mục cũ đã gỡ) · spec-bo-tro.md §0b.8 (dòng nợ "chưa gỡ" ⇒ đã gỡ lối vào).
 - KIỂM TRÊN APP (localhost, admin dev, phòng chế độ trưởng bộ môn; chỉ xem, có lớp chặn /rpc/fn_ho_so_da_xem — 0 lệnh bị giữ, không mở hồ sơ em nào): thanh mục còn đúng 4 nút, không còn chữ "Đề xuất cũ"; đặt máy nhớ clMuc = 'bo_tro' rồi mở lại ⇒ vào Dashboard học tập. Phòng chế độ trưởng khối dùng chung MUC_CL, CHƯA mở bằng tài khoản trưởng khối thật. Bẫy khi thử: app tự ghi lại lựa chọn đang nhớ lúc rời trang ⇒ sửa localStorage ngay trên trang app bị đè; phải sửa từ một trang tĩnh cùng địa chỉ (/vite.svg) rồi mới mở app.
 - tsc: chỉ lỗi có sẵn pdfRender.ts.
+
+## 04/12 (17:49) — Sổ tay kiến thức HK1 khối 9: PDF nới lề giấy (Thùy: "sát viền giấy quá, in ra không đẹp")
+- Lề nội dung 11 / 13 / 15 mm (bằng khung ERP) ⇒ **20 mm trên · 22 mm trái phải · 22 mm dưới**; số trang lùi vào theo lề phải. PDF 21 → 23 trang. Đã mở trang 2–3. Hai dải màu vẫn nằm sát mép giấy như khung ERP (máy in không tràn lề sẽ cắt mất một phần dải) — chưa đổi, chờ Thùy xem bản in.
