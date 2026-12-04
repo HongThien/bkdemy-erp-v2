@@ -82914,3 +82914,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sửa:** mig `202612041921_de_thi_4o_nhan_dau_cham` — `_de_thi_hop_le_4o` soi đáp số sau khi đưa về cách ghi của phiếu (`.`→`,`, `−`→`-`); thêm `_de_thi_key_4o`. 7 chỗ đang gọi tự nhận, không sửa từng hàm. Kho KHÔNG bị sửa đáp số. Bài đã phát hành trước đó giữ ô cũ (đo: 1.215 câu / 119 bài, phần lớn `on_thi_luyen` — KHÔNG dò lại). `hopLePhieu4O` (KhoDeThi.tsx) sửa theo.
 - **Kiểm:** trang xem thử dữ liệu giả (không commit) ở 375×812: tô "12", "6", khôi phục "−2,5", mở câu khác tấm cũ đóng, nộp ⇒ đáp án hiện 4 ô "0,47"; console sạch. Thử mig trong giao dịch rollback 23 ca rồi mới áp (`--only`, sổ còn 32 file treo của phiên khác). `tsc` sạch.
 - **Chưa xong:** 3 câu trên chờ người sửa đáp số (không tự sửa). `check:style-hs` đang RỚT sẵn ở `CaBoTroHS.tsx` (3 màu gõ tay > mốc 2, file của commit 14/11 — không phải lượt này, chưa đụng).
+
+## 04/12 (tiếp) — K6 chia có dư: viết lại lý thuyết nhóm 2 số chia + nhập bài 3 số chia
+- NNB00932 + NDB04104: viết lại lý thuyết theo cách trên bảng (a = BCNN.k + q), 2 ví dụ chuyển sang ô ví dụ của dạng. Bản cũ: _luu-tru/du-lieu/k6-nnb00932-ly-thuyet-cu-04-12.md. Lệnh ghi bị ngắt giữa chừng nhưng đã commit đủ (kiểm lại bằng role đọc).
+- NNB00933: tạo dạng bài NDB04106 cùng tên nhóm (mức 5, bậc S), ghi 11 câu T1060000005298–5308 (1 gốc từ bảng + 10 clone, đều "nhỏ nhất": 8 ba chữ số, 2 bốn chữ số), đã duyệt (nguồn ai), kiểm bằng vét cạn. Cách giải bảng khớp lý thuyết nhóm; chỉ bỏ phần tử -2 vì a thuộc N.
+- NDB04106 chưa có lý thuyết / ví dụ ở cấp dạng (nhóm có).
