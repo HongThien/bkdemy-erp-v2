@@ -82836,3 +82836,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - KIỂM TRÊN APP (localhost, tài khoản admin dev, chỉ đọc): Toán · K9 · 9A1 hiện đủ 14 em, "✓ 0 / 14", mỗi em "từ 22/11"; mở 1 em thấy 4 buổi (22/11 · 25/11 · 29/11 · 02/12) đều chấm xanh.
 - HỆ QUẢ cần biết: `bo_tro_ket_luan` đang 0 dòng (chưa ai kết luận) ⇒ lúc này MỌI em có buổi trong 14 ngày đều "chưa xem" và "Tồn từ hôm trước" = gần cả khối (K9 74 em) cho tới khi trưởng khối kết luận lần đầu cho từng em. Số "tồn" trên Dashboard bổ trợ cũng nhảy theo.
 - schema.md không đổi (chỉ thân hàm đổi). check:kien-truc: ✗ duy nhất vẫn là `db_ham_noi_bo_mo` 323 / 322 có từ trước (hàm của phiên khác).
+
+## 04/12 (14:29) — Sổ tay kiến thức HK1 khối 9: giãn dòng bảng có phân số + thêm công thức viên phân (Thùy soát bản xem thử) — ĐÃ GHI DB
+- **Thùy:** bảng "Kế hoạch – Thực tế" phân số chạm đường kẻ · viên phân cho thêm công thức.
+- **Làm:** 3 bảng có phân số ở Phần 2 (mục 2.2, 2.3, 2.7) thêm `defarraystretch{2.2}` · mục 4.5 Hình viên phân: thêm công thức chu vi `πRn/180 + AB`, diện tích `πR²n/360 − ½·AB·OH`, ba trường hợp hay gặp (cung 60°, 90°, 120°); hình vẽ thêm đoạn OH. `ghi.mjs` thêm chế độ `--cap-nhat`: chỉ sửa NỘI DUNG mục đã có, khớp theo tên Phần + tên mục, lệch tên / thừa / thiếu ⇒ dừng; bump `tai_lieu.updated_at`.
+- **Dữ liệu đã đổi:** `noi_dung` của 4 mục thuộc tài liệu `16585007-59b5-4e6a-9ff0-88a4df39ac36` (2.2 · 2.3 · 2.7 · 4.5). Bản trước nằm ở git (`so-tay-hk1.md` commit 727bf4cb).
+- **Kiểm:** dựng lại `reports/so-tay-hk1-k9.html` 0 công thức lỗi, đã nhìn bảng 2.7 và mục 4.5 trên trình duyệt. **Chưa kiểm:** `defarraystretch` mới thử bằng KaTeX của bản xem thử — chưa nhìn trên bản in / app HS thật (cùng thư viện, nhưng đi qua `MathText` có bảng macro riêng).

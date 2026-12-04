@@ -47,11 +47,37 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
 for (const p of phans) for (const m of p.muc) { m.noi_dung = m.doan.join('\n\n'); if (!m.noi_dung.trim()) loi.push('Mục rỗng: ' + m.tieu_de) }
 console.log(phans.map((p) => `${p.tieu_de} — ${p.muc.length} mục`).join('\n'))
 if (loi.length) { console.error('❌ KHÔNG GHI — còn lỗi:\n' + loi.join('\n')); process.exit(1) }
-if (!GHI) { console.log('\nChỉ kiểm, CHƯA ghi. Thêm --ghi để ghi DB.'); process.exit(0) }
+const CAP_NHAT = process.argv.includes('--cap-nhat')
+if (!GHI && !CAP_NHAT) { console.log('\nChỉ kiểm, CHƯA ghi. Thêm --ghi (lần đầu) hoặc --cap-nhat (sửa nội dung mục đã có) để ghi DB.'); process.exit(0) }
 
 const env = Object.fromEntries(readFileSync('.env', 'utf8').split(/\r?\n/).filter((l) => l.includes('=') && !l.trim().startsWith('#')).map((l) => [l.slice(0, l.indexOf('=')).trim(), l.slice(l.indexOf('=') + 1).trim().replace(/^["']|["']$/g, '')]))
 const db = new pg.Client({ connectionString: process.env.DATABASE_URL ?? env.DATABASE_URL, ssl: { rejectUnauthorized: false } })
 await db.connect()
+if (CAP_NHAT) {
+  // Đồng bộ NỘI DUNG các mục đã có (khớp theo tên Phần + tên mục). Lệch tên / thừa / thiếu mục ⇒ dừng, không đoán, không thêm, không xoá.
+  try {
+    await db.query('begin')
+    const tl = (await db.query(`select id from tai_lieu where loai = 'chuyen_de' and ten = $1 and mon = $2 and khoi = $3`, [TEN, MON, KHOI])).rows
+    if (tl.length !== 1) throw new Error(`Cần đúng 1 tài liệu "${TEN}", đang có ${tl.length}`)
+    const trong = (await db.query(`select p.id, b.tieu_de phan, p.tieu_de, p.noi_dung from tai_lieu_phan p join tai_lieu_phan b on b.id = p.cha_id where p.tai_lieu_id = $1 and p.loai_phan = 'van_ban'`, [tl[0].id])).rows
+    const khoa = (ph, m) => ph + ' ‖ ' + m
+    const trongDb = new Map(trong.map((r) => [khoa(r.phan, r.tieu_de), r]))
+    const nguonMuc = phans.flatMap((p) => p.muc.map((m) => ({ k: khoa(p.tieu_de, m.tieu_de), m })))
+    const thieu = nguonMuc.filter((x) => !trongDb.has(x.k)).map((x) => x.k)
+    const thua = [...trongDb.keys()].filter((k) => !nguonMuc.some((x) => x.k === k))
+    if (thieu.length || thua.length) throw new Error('Mục không khớp tên — nguồn có mà DB không: ' + JSON.stringify(thieu) + ' · DB có mà nguồn không: ' + JSON.stringify(thua))
+    let doi = 0
+    for (const { k, m } of nguonMuc) {
+      const r = trongDb.get(k)
+      if (r.noi_dung === m.noi_dung) continue
+      await db.query(`update tai_lieu_phan set noi_dung = $2 where id = $1 and loai_phan = 'van_ban'`, [r.id, m.noi_dung]); doi++
+      console.log('  sửa:', k)
+    }
+    if (doi) await db.query('update tai_lieu set updated_at = now() where id = $1', [tl[0].id])
+    await db.query('commit'); console.log(`\n✔ Đã cập nhật ${doi} mục (tài liệu ${tl[0].id}).`)
+  } catch (e) { await db.query('rollback'); console.error('❌ ĐÃ ROLLBACK:', e.message); process.exitCode = 1 } finally { await db.end() }
+  process.exit()
+}
 try {
   await db.query('begin')
   const co = (await db.query(`select id from tai_lieu where loai = 'chuyen_de' and ten = $1 and mon = $2 and khoi = $3`, [TEN, MON, KHOI])).rows
