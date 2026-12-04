@@ -1,6 +1,6 @@
 # spec-luyen-de.md — Lớp ở giai đoạn LUYỆN ĐỀ (đợt đầu: khối 12)
 
-> **Trạng thái: NHÁP 04/12/2026 — CHỜ THÙY DUYỆT. CHƯA build gì (không code, không migration).**
+> **Trạng thái: Thùy ra lệnh làm 04/12/2026. ĐỢT 1 ĐÃ BUILD 04/12 (chi tiết + chỗ lệch ở §11) — chưa lớp nào được bật giai đoạn luyện đề, chưa thử bằng phiên đăng nhập thật. Đợt 2, 3 CHƯA build, chờ lệnh.**
 > Nguồn: Thùy nêu đích + trả lời ba vòng hỏi ngày 04/12 (bảng §14). Chỗ CTO tự suy ghi ở §12; chỗ còn chờ Thùy ở §13.
 > Mockup: `mockups/luyen-de-k12.html` (5 màn: làm đề — tô trả lời ngắn · Bài tập bổ trợ · màn chính + Luyện đề · trợ giảng · khối thêm ở Hồ sơ).
 > Spec liên quan — **không chép lại, lệch thì spec đó đúng cho phần của nó**: đề thi / giao đề / phát hành `spec-builder.md` §8, §10 ·
@@ -186,8 +186,8 @@ Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây
 > - **(2) xong.** `fn_luyen_de_giao(đề, lớp, ngày)`: một lượt gọi = bản gán Giáo trình buổi (in) + lượt làm cả đề có đồng hồ (phút theo đề, mặc định 90), không khoá đáp án, nhãn `bai_test.luyen_de='tren_lop'`. Kho đề thi → Giao đề: chọn lớp luyện đề thì còn hai lựa chọn *Trên lớp · làm cả đề* và *BTVN*. App HS xếp bài này vào ô "Bài tập trên lớp". Một buổi một đề: bản gán của buổi đó không mở thêm được bản làm từng câu.
 > - **(7) xong.** `fn_luyen_de_kiem_de`: đã duyệt · không thiếu dữ liệu · đúng 12 – 4 – 6 (Đúng/Sai đủ 4 ý, không loại câu khác) · đáp số Phần III tô được. Hộp thoại giao nêu rõ câu vướng và khoá nút. Đo 40 đề mới duyệt nhất: 35 giao được, 3 sai khuôn, 2 vướng đáp số.
 > - **(5) KHÔNG sửa hàm việc — dùng cơ chế sẵn có.** Buổi không có tài liệu ET thì việc ET vốn tự đóng 1 giờ sau giờ tan (`_buoi_tu_dong_khong_et_btvn`, Thùy 28/10) ⇒ buổi luyện đề không để lại việc ET tồn, mọi nơi đọc mốc `et_dong_at` nhất quán. Lệch so với câu chữ §4: việc ET vẫn hiện trong danh sách tới 1 giờ sau tan ca rồi mới tự đóng. Phần "BTVN là đề ⇒ không sinh việc chấm" đi cùng (3).
-> - **(3) CHƯA.** BTVN từ đề của lớp luyện đề hiện vẫn đi đường cũ (gán + mở app, chấm từng câu). `fn_luyen_de_giao` đã nhận tham số đường, hiện từ chối 'btvn'.
-> - **(6) CHƯA** phần trợ giảng nhập thay. Theo dõi + thu bài trong buổi: dùng bảng "Các lượt thi trên app" của đề (đã có).
+> - **(3) xong** (mig `202612041952` · `202612041953`). `fn_luyen_de_giao(…, 'btvn')`: một lượt gọi = bản gán BTVN của buổi (in) + bài làm cả đề rồi nộp một lần trên app, không khoá giờ, hạn = luật hạn BTVN đang chạy, nộp sau hạn vẫn nhận (tính nộp muộn). **Tách cách làm khỏi loại bài:** bài vẫn là `loai='btvn'` (đo, hạn, đóng việc đi đường BTVN), nhãn `luyen_de` quyết định *làm kiểu thi* — hai trigger ghi bài, `et_de` và policy đọc câu của học sinh nhận nhãn này (đáp án chỉ lộ sau khi nộp). App HS: bài ở ô BTVN, mở màn làm đề. **Việc chấm BTVN:** `_btvn_app_tu_dong` (tự đóng đúng giờ hết hạn, Thùy 04/11) nhận thêm BTVN là đề của lớp luyện đề ở mọi khối ⇒ không ai phải chấm; với bài làm kiểu thi "có làm" = **đã nộp** (bài tô dở chưa nộp tới hạn = chưa làm, nộp sau thành nộp muộn); **không tự gán thái độ "Chưa nghiêm túc"** khi em để trống câu (§13 câu 7). Còn nguyên luật cũ của hàm đó: tới hạn mà chưa em nào làm trên app thì máy không tự đóng (trợ giảng đóng tay).
+> - **(6) xong** (mig `202612041951` · `202612041953`). Trợ giảng nhập thay: Kho đề thi → "Các lượt thi trên app" → Kết quả → nút **✍ Nhập thay** ở em chưa nộp → phiếu 22 câu (nạp sẵn phần em đã tô dở trên máy) → Nộp thay. `fn_luyen_de_nhap_thay` kiểm dạng từng đáp án, nộp + chấm trong một giao dịch, ghi `bai_lam.nhap_thay_boi / nhap_thay_at`; bảng kết quả hiện "nhập thay · tên người nhập". **Chỉ cho đề làm trên lớp**; em đã nộp thì từ chối. Theo dõi + thu bài trong buổi: bảng "Các lượt thi trên app" (đã có); BTVN làm cả đề có bảng kết quả ngay ở dòng "Đã gán vào buổi" (không có nút thu bài).
 > - **Chờ người sửa đáp số (không tự sửa):** 3 câu của đề đã duyệt không tô được trên 4 ô — `T11200000012087` (11664) · `T1120000001334` (65.41) · `T112020401371` (14.83).
 
 **Đợt 2 — Bài tập bổ trợ**
@@ -227,6 +227,9 @@ Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây
 4. **Mốc chạy thật** của đợt 1.
 5. **Mục tiêu tuần** của lớp luyện đề phía nhân sự (ẩn trên app em rồi): còn công bố không, hay thay bằng số nhóm treo?
 6. **App phụ huynh:** điểm các đề có hiện như điểm buổi không (đề xuất: có, dùng đường "điểm từng buổi" sẵn có); bài tập bổ trợ đang treo thì không hiện (luật "không làm màn nhóm yếu cho PH").
+7. **BTVN là đề, em nộp mà để trống câu:** có ghi thái độ "Chưa nghiêm túc" như BTVN app thường không (luật 04/11)? Đang để: **không tự ghi** (bỏ trống câu khó ở một đề thi là chuyện thường; thà bỏ trống còn hơn đánh sai).
+8. **Nhập thay cho BTVN là đề** (em không có máy ở nhà, nộp bài giấy): có cho không? Đang để: chỉ nhập thay được đề làm trên lớp.
+9. **3 câu đáp số không tô được trên 4 ô** (§11) — ai sửa: người duyệt đề hay Claude theo luồng báo sai?
 
 ## 14. Nhật ký quyết định — Thùy 04/12/2026
 

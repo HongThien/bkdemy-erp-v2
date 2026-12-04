@@ -3,7 +3,7 @@
 // Giáo trình / BTVN, hoặc mở bài kiểm tra), bảng "đã gán vào buổi" và bảng kết quả từng lượt thi.
 // Snapshot + chấm + kết quả đều ở Postgres (fn_de_thi_*) — client chỉ gọi + hiển thị.
 import { useEffect, useState } from 'react'
-import { moDeThi, ganDeThi, listDeDaGan, listLuotThi, ketQuaLuot, thuBaiLuot, datKhoaDapAn, kiemLuyenDe, giaoLuyenDe, TEN_LOAI_GAN, type DeThi, type LuotThi, type KetQuaLuot, type LoaiGan, type DeDaGan, type KiemLuyenDe } from '../../lib/dethi'
+import { moDeThi, ganDeThi, listDeDaGan, listLuotThi, ketQuaLuot, thuBaiLuot, datKhoaDapAn, kiemLuyenDe, giaoLuyenDe, listLuotLuyenDe, phieuNhapThay, nhapThayLuyenDe, TEN_LOAI_GAN, type DeThi, type LuotThi, type KetQuaLuot, type KetQuaHS, type LoaiGan, type DeDaGan, type KiemLuyenDe, type DuongLuyenDe, type LuotLuyenDe, type PhieuNhapThay, type DapAnNhapThay } from '../../lib/dethi'
 import { phatHanhTest, moToanBo, type CheDoPhatHanh } from '../../lib/testonline'
 import { listLop, type Lop } from '../../lib/nhansu'
 import { useStore } from '../../store/useStore'
@@ -43,9 +43,11 @@ export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeTh
   const lopTen = lop?.ten_lop ?? ''
   // ⭐ Lớp ở giai đoạn LUYỆN ĐỀ (spec-luyen-de.md §2 — thuộc tính của lớp, không theo khối): "Trên lớp" = học sinh làm CẢ ĐỀ trên app
   // (đồng hồ, máy chủ chấm, nộp xong thấy đáp án, tính như bài test) + bản gán vào buổi để in — một lượt gọi fn_luyen_de_giao.
-  // Lượt "Kiểm tra" gộp vào đây nên ẩn; BTVN giữ đường cũ.
+  // "BTVN" = bản gán BTVN của buổi + bài làm cả đề rồi nộp một lần trên app, không khoá giờ, hạn và cách tính như mọi BTVN.
+  // Lượt "Kiểm tra" gộp vào "Trên lớp" nên ẩn. Cả hai chỉ nhận đề đúng khuôn 12 – 4 – 6 (fn_luyen_de_kiem_de).
   const lopLuyenDe = lop?.giai_doan === 'luyen_de'
-  const laLuyenDe = lopLuyenDe && cach !== 'btvn'
+  const laLuyenDe = lopLuyenDe
+  const duongLD: DuongLuyenDe = cach === 'btvn' ? 'btvn' : 'tren_lop'
   const laThi = cach === 'kiem_tra' && !lopLuyenDe
   const [kiem, setKiem] = useState<KiemLuyenDe | null>(null)
   useEffect(() => { if (lopLuyenDe && !kiem) kiemLuyenDe(de.id).then(setKiem).catch(() => {}) }, [lopLuyenDe, de.id]) // eslint-disable-line
@@ -54,11 +56,15 @@ export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeTh
     setBusy(true)
     try {
       if (laLuyenDe) {
-        const kq = await giaoLuyenDe(de.id, lopId, ngay)
+        const kq = await giaoLuyenDe(de.id, lopId, ngay, duongLD)
         const st = useStore.getState()
-        st.enqueueLinkGen(kq.taiLieuId, 'giao_trinh_buoi')
+        st.enqueueLinkGen(kq.taiLieuId, duongLD === 'btvn' ? 'btvn' : 'giao_trinh_buoi')
         for (const d of kq.doiTen) if (d.id !== kq.taiLieuId) st.enqueueLinkGen(d.id, d.loai)
-        setRes({ ok: true, inId: kq.taiLieuId, msg: `Đã giao đề cho buổi ${ngay.split('-').reverse().join('/')} của lớp ${lopTen}: học sinh làm cả đề trên app ở ô "Bài tập trên lớp" — ${kq.thoiGianPhut} phút, máy chấm, nộp xong thấy đáp án, tính như bài test. Buổi này không cần ET. Theo dõi và thu bài ở bảng "Các lượt thi trên app".` })
+        if (duongLD === 'btvn') {
+          const han = kq.hanNop ? `Hạn nộp ${new Date(kq.hanNop).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}; nộp sau hạn vẫn được, tính nộp muộn.`
+            : '⚠ Không tính được hạn nộp (lớp chưa có buổi kế tiếp trên thời khoá biểu) — bài sẽ không tự hết hạn, BTVN của buổi phải đóng tay.'
+          setRes({ ok: true, inId: kq.taiLieuId, msg: `Đã giao đề làm BTVN buổi ${ngay.split('-').reverse().join('/')} của lớp ${lopTen}: học sinh làm cả đề ở ô "BTVN" trên app — không khoá giờ, nộp một lần, máy chấm, nộp xong thấy đáp án. ${han} Tính như BTVN; không ai phải chấm.` })
+        } else setRes({ ok: true, inId: kq.taiLieuId, msg: `Đã giao đề cho buổi ${ngay.split('-').reverse().join('/')} của lớp ${lopTen}: học sinh làm cả đề trên app ở ô "Bài tập trên lớp" — ${kq.thoiGianPhut} phút, máy chấm, nộp xong thấy đáp án, tính như bài test. Buổi này không cần ET. Theo dõi và thu bài ở bảng "Các lượt thi trên app".` })
       } else if (laThi) {
         await moDeThi(de.id, lopId, ngay, phut.trim() ? Math.max(1, Math.round(+phut)) : null, khoa)
         setRes({ ok: true, msg: `Đã mở bài kiểm tra cho lớp ${lopTen} — học sinh thấy ở ô "Làm đề thi thử".` })
@@ -108,11 +114,13 @@ export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeTh
                 const dangChon = lopLuyenDe ? (c.v === 'btvn') === (cach === 'btvn') : cach === c.v
                 return (
                   <button key={c.v} onClick={() => { setCach(c.v); setNgay(c.v === 'kiem_tra' ? homNayVN() : '') }}
-                    className={`rounded-md px-2 py-1.5 text-[13px] font-medium ${dangChon ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}>{lopLuyenDe && c.v === 'giao_trinh_buoi' ? '📘 Trên lớp · làm cả đề' : c.ten}</button>
+                    className={`rounded-md px-2 py-1.5 text-[13px] font-medium ${dangChon ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}>{lopLuyenDe ? (c.v === 'btvn' ? '📝 BTVN · làm cả đề' : '📘 Trên lớp · làm cả đề') : c.ten}</button>
                 )
               })}
             </div>
-            <p className="mt-2 text-[12px] leading-relaxed text-slate-500">{laLuyenDe
+            <p className="mt-2 text-[12px] leading-relaxed text-slate-500">{laLuyenDe && duongLD === 'btvn'
+              ? `Lớp ${lopTen} đang ở giai đoạn luyện đề: đề thành BTVN của buổi (in đề giấy) và mở luôn trên app — học sinh làm cả đề rồi nộp một lần, không khoá giờ, máy chấm, nộp xong thấy đáp án. Hạn nộp và cách tính như mọi BTVN; không ai phải chấm.`
+              : laLuyenDe
               ? `Lớp ${lopTen} đang ở giai đoạn luyện đề: đề thành tài liệu của buổi (in đề giấy) và mở luôn trên app — học sinh làm cả đề, có đồng hồ theo đề, máy chấm, nộp xong thấy đáp án. Tính như bài test; buổi này không cần ET.`
               : CACH.find((c) => c.v === (lopLuyenDe ? 'btvn' : cach))!.mo_ta}</p>
             <label className="mt-3 block text-[12px] font-medium text-slate-600">Lớp <span className="font-normal text-slate-400">(môn {de.mon})</span></label>
@@ -152,7 +160,7 @@ export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeTh
             <p className="mt-3 text-[12px] text-slate-400">Trên app: trắc nghiệm, đúng/sai và trả lời ngắn (ô 4 ký tự như phiếu thi). Câu tự luận chỉ có trên phiếu in.</p>
             <div className="mt-4 flex justify-end gap-2">
               <button onClick={onClose} className="rounded-lg border border-slate-300 px-3 py-1.5 text-[13px] text-slate-600">Huỷ</button>
-              <button disabled={!lopId || !ngay || busy || (laLuyenDe && !kiem?.hop_le)} onClick={xacNhan} className="rounded-lg bg-emerald-600 px-4 py-1.5 text-[13px] font-medium text-white disabled:opacity-40">{busy ? 'Đang giao…' : laLuyenDe ? 'Giao làm trên lớp' : laThi ? 'Mở bài kiểm tra' : `Gán làm ${cach === 'btvn' ? 'BTVN' : 'bài trên lớp'}`}</button>
+              <button disabled={!lopId || !ngay || busy || (laLuyenDe && !kiem?.hop_le)} onClick={xacNhan} className="rounded-lg bg-emerald-600 px-4 py-1.5 text-[13px] font-medium text-white disabled:opacity-40">{busy ? 'Đang giao…' : laLuyenDe ? (duongLD === 'btvn' ? 'Giao BTVN · làm cả đề' : 'Giao làm trên lớp') : laThi ? 'Mở bài kiểm tra' : `Gán làm ${cach === 'btvn' ? 'BTVN' : 'bài trên lớp'}`}</button>
             </div>
           </>
         )}
@@ -186,11 +194,14 @@ export function DaGanPanel({ deId, lamMoi }: { deId: string; lamMoi: number }) {
   const [msg, setMsg] = useState<{ id: string; ok: boolean; text: string } | null>(null)
   const [inId, setInId] = useState<string | null>(null)
   useEffect(() => { listDeDaGan(deId).then(setRows).catch(() => setRows([])) }, [deId, lamMoi])
-  // Buổi luyện đề (fn_luyen_de_giao): lượt làm cả đề nối với bản gán bằng khoá tự nhiên (lớp, ngày) — hiện trạng thái, ẩn nút mở từng câu.
-  const [luyenDe, setLuyenDe] = useState<Set<string>>(new Set())
-  useEffect(() => { listLuotThi(deId).then((ls) => setLuyenDe(new Set(ls.filter((l) => l.luyen_de === 'tren_lop').map((l) => l.lop_id + '|' + l.ngay)))).catch(() => {}) }, [deId, lamMoi])
+  // Buổi luyện đề (fn_luyen_de_giao): bài làm cả đề nối với bản gán bằng MÃ TÀI LIỆU của buổi (fn_luyen_de_luot trả sẵn) —
+  // hiện trạng thái, ẩn nút mở từng câu; BTVN làm cả đề có bảng kết quả ngay tại dòng.
+  const [luyenDe, setLuyenDe] = useState<Map<string, LuotLuyenDe>>(new Map())
+  const [moKq, setMoKq] = useState<string | null>(null)
+  useEffect(() => { listLuotLuyenDe(deId).then((ls) => setLuyenDe(new Map(ls.filter((l) => l.tai_lieu_id).map((l) => [l.tai_lieu_id!, l])))).catch(() => {}) }, [deId, lamMoi])
   if (!rows || !rows.length) return null
-  const laLD = (r: DeDaGan) => r.loai !== 'btvn' && luyenDe.has(r.lop_id + '|' + r.ngay)
+  const ldCua = (r: DeDaGan) => luyenDe.get(r.tai_lieu_id)
+  const laLD = (r: DeDaGan) => !!ldCua(r)
   async function moApp(r: DeDaGan, cheDo: CheDoPhatHanh) {
     setBusy(r.tai_lieu_id); setMsg(null)
     try {
@@ -218,7 +229,9 @@ export function DaGanPanel({ deId, lamMoi }: { deId: string; lamMoi: number }) {
               <span className={`rounded px-1.5 py-0.5 text-[11px] font-medium ${r.loai === 'btvn' ? 'bg-violet-50 text-violet-700' : 'bg-sky-50 text-sky-700'}`}>{r.loai === 'btvn' ? 'BTVN' : 'Bài trên lớp'}</span>
               <span className="font-medium text-slate-800">{r.lop_ten}</span>
               <span className="text-slate-500">{r.ngay.split('-').reverse().join('/')}</span>
-              {laLD(r)
+              {ldCua(r)?.luyen_de === 'btvn'
+                ? <span className="rounded bg-emerald-50 px-1.5 py-0.5 text-[11px] text-emerald-700">luyện đề · làm cả đề rồi nộp · {ldCua(r)!.so_nop} em đã nộp{ldCua(r)!.so_dang_lam ? ` · ${ldCua(r)!.so_dang_lam} em đang làm` : ''}</span>
+                : laLD(r)
                 ? <span className="rounded bg-emerald-50 px-1.5 py-0.5 text-[11px] text-emerald-700">luyện đề · làm cả đề trên app (xem ở "Các lượt thi trên app")</span>
                 : r.bai_test_id
                 ? <span className="rounded bg-emerald-50 px-1.5 py-0.5 text-[11px] text-emerald-700">đang mở trên app · {r.so_da_lam} em đã làm</span>
@@ -230,11 +243,16 @@ export function DaGanPanel({ deId, lamMoi }: { deId: string; lamMoi: number }) {
                   <button disabled={busy === r.tai_lieu_id} onClick={() => moApp(r, 'tung_phan')} title="Buổi học: chỉ phần đầu mở, mở phần kế ở tab Live của buổi" className={nutMo}>{busy === r.tai_lieu_id ? '…' : '📱 Mở từng phần'}</button>
                   <button disabled={busy === r.tai_lieu_id} onClick={() => moApp(r, 'toan_bo')} title="Luyện tập: mở sẵn cả đề" className={nutMo}>📱 Mở toàn bộ</button>
                 </>}
+                {ldCua(r)?.luyen_de === 'btvn' && <button onClick={() => setMoKq(moKq === r.tai_lieu_id ? null : r.tai_lieu_id)} className="rounded border border-slate-300 px-2 py-0.5 text-[12px] text-slate-700 hover:border-indigo-300">{moKq === r.tai_lieu_id ? 'Ẩn kết quả' : 'Kết quả'}</button>}
                 {r.bai_test_id && r.loai !== 'btvn' && <button disabled={busy === r.tai_lieu_id} onClick={() => moHet(r)} title="Mở mọi câu của bài cho học sinh (bài đang mở từng phần)" className={nutMo}>{busy === r.tai_lieu_id ? '…' : '▶▶ Mở toàn bộ'}</button>}
                 <button onClick={() => setInId(r.tai_lieu_id)} className="rounded border border-slate-300 px-2 py-0.5 text-[12px] text-slate-700 hover:border-indigo-300">🖨 In phiếu</button>
               </span>
             </div>
             {msg?.id === r.tai_lieu_id && <p className={`mt-1 text-[12px] ${msg.ok ? 'text-emerald-700' : 'text-rose-600'}`}>{msg.text}</p>}
+            {moKq === r.tai_lieu_id && ldCua(r) && (
+              <KetQuaBang luot={{ id: ldCua(r)!.bai_test_id, khoa_reveal: ldCua(r)!.khoa_reveal }}
+                onKhoa={(k) => setLuyenDe((m) => new Map(m).set(r.tai_lieu_id, { ...ldCua(r)!, khoa_reveal: k }))} />
+            )}
           </div>
         ))}
       </div>
@@ -272,8 +290,9 @@ export function LuotThiPanel({ deId, lamMoi }: { deId: string; lamMoi: number })
   )
 }
 
-function KetQuaBang({ luot, onKhoa }: { luot: LuotThi; onKhoa: (khoa: boolean) => void }) {
+function KetQuaBang({ luot, onKhoa }: { luot: Pick<LuotThi, 'id' | 'khoa_reveal'>; onKhoa: (khoa: boolean) => void }) {
   const [kq, setKq] = useState<KetQuaLuot | null>(null)
+  const [nhap, setNhap] = useState<KetQuaHS | null>(null) // em đang được nhập thay
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState<string | null>(null)
   const tai = () => ketQuaLuot(luot.id).then(setKq).catch((e) => setMsg(e.message ?? String(e)))
@@ -294,25 +313,121 @@ function KetQuaBang({ luot, onKhoa }: { luot: LuotThi; onKhoa: (khoa: boolean) =
       <div className="mb-2 flex flex-wrap items-center gap-2 text-[12px]">
         <span className="text-slate-500">Tối đa {kq.toi_da} đ · quy về thang 10</span>
         {msg && <span className="text-indigo-600">{msg}</span>}
-        <button disabled={busy} onClick={thuBai} className="ml-auto rounded border border-slate-300 px-2 py-0.5 text-slate-700 disabled:opacity-40">📥 Thu bài</button>
+        <span className="ml-auto" />
+        {/* BTVN làm cả đề không khoá giờ, nộp muộn vẫn nhận ⇒ không có "thu bài" */}
+        {kq.luyen_de !== 'btvn' && <button disabled={busy} onClick={thuBai} className="rounded border border-slate-300 px-2 py-0.5 text-slate-700 disabled:opacity-40">📥 Thu bài</button>}
         <button disabled={busy} onClick={doiKhoa} className={`rounded px-2 py-0.5 font-medium text-white disabled:opacity-40 ${luot.khoa_reveal ? 'bg-emerald-600' : 'bg-slate-500'}`}>{luot.khoa_reveal ? '🔓 Mở đáp án cho HS' : '🔒 Khoá lại'}</button>
       </div>
       <table className="w-full text-[12px]">
         <thead><tr className="text-left text-slate-500">
           <th className="py-1 font-medium">Học sinh</th><th className="font-medium">Trạng thái</th><th className="font-medium">Điểm /10</th>
           {kq.phan.map((p) => <th key={p.phan} className="font-medium">{p.phan || 'Câu'} <span className="text-slate-400">/{p.toi_da}</span></th>)}
+          {kq.luyen_de === 'tren_lop' && <th />}
         </tr></thead>
         <tbody>
           {kq.hs.map((h) => (
             <tr key={h.hoc_sinh_id} className="border-t border-slate-100">
               <td className="py-1 text-slate-800">{h.ho_ten}</td>
-              <td className={h.trang_thai === 'da_nop' ? 'text-emerald-700' : h.trang_thai === 'dang_lam' ? 'text-amber-700' : 'text-slate-400'}>{tt[h.trang_thai]}</td>
+              <td className={h.trang_thai === 'da_nop' ? 'text-emerald-700' : h.trang_thai === 'dang_lam' ? 'text-amber-700' : 'text-slate-400'}>
+                {tt[h.trang_thai]}
+                {h.nhap_thay_at && <span className="ml-1.5 rounded bg-violet-50 px-1.5 py-0.5 text-[11px] text-violet-700" title="Bài nhập thay theo bài giấy của em">nhập thay · {h.nhap_thay ?? 'nhân sự'}</span>}
+              </td>
               <td className="font-semibold text-slate-800">{h.diem_10 ?? '—'}</td>
               {kq.phan.map((p) => <td key={p.phan} className="text-slate-600">{h.theo_phan ? h.theo_phan[p.phan] ?? 0 : '—'}</td>)}
+              {kq.luyen_de === 'tren_lop' && <td className="text-right">
+                {h.trang_thai !== 'da_nop' && <button onClick={() => setNhap(h)} title="Em không có máy: nhập đáp án theo bài giấy của em rồi nộp thay" className="rounded border border-violet-300 px-2 py-0.5 text-[11.5px] text-violet-700 hover:bg-violet-50">✍ Nhập thay</button>}
+              </td>}
             </tr>
           ))}
         </tbody>
       </table>
+      {nhap && <NhapThayModal baiTestId={luot.id} hs={nhap} onClose={() => setNhap(null)}
+        onXong={(r) => { setMsg(`Đã nộp thay cho ${nhap.ho_ten}: ${r.so_cau} câu, ${r.diem_10 ?? '—'}/10.`); setNhap(null); void tai() }} />}
+    </div>
+  )
+}
+
+// ═══════════ NHẬP THAY (spec-luyen-de.md §3) ═══════════
+// Em không có máy trong buổi luyện đề ⇒ trợ giảng nhập đáp án theo bài giấy của em rồi nộp thay. Phiếu = khung câu của bài (không đề,
+// không đáp án đúng) + phần em đã tô dở trên máy nếu có. Kiểm dạng, nộp, chấm và ghi người nhập đều ở Postgres (fn_luyen_de_nhap_thay).
+function NhapThayModal({ baiTestId, hs, onClose, onXong }: {
+  baiTestId: string; hs: KetQuaHS; onClose: () => void; onXong: (r: { so_cau: number; diem_10: number | null }) => void
+}) {
+  const [ph, setPh] = useState<PhieuNhapThay | null>(null)
+  const [da, setDa] = useState<Record<string, DapAnNhapThay>>({})
+  const [busy, setBusy] = useState(false)
+  const [loi, setLoi] = useState<string | null>(null)
+  useEffect(() => {
+    setPh(null); setDa({}); setLoi(null)
+    phieuNhapThay(baiTestId, hs.hoc_sinh_id).then((p) => { if (!p) throw new Error('Không mở được phiếu của bài này.'); setPh(p); setDa(p.da_luu ?? {}) }).catch((e) => setLoi(e.message ?? String(e)))
+  }, [baiTestId, hs.hoc_sinh_id])
+  const coDapAn = (v: DapAnNhapThay | undefined) => v != null && (Array.isArray(v) ? v.some((x) => x != null) : typeof v === 'string' ? v.trim() !== '' : true)
+  const caus = ph?.cau ?? []
+  const phans = [...new Set(caus.map((c) => c.phan ?? ''))]
+  const soDaNhap = caus.filter((c) => coDapAn(da[c.id])).length
+  async function nop() {
+    if (!ph || !soDaNhap) return
+    if (!confirm(`Nộp thay cho ${hs.ho_ten}: đã nhập ${soDaNhap}/${caus.length} câu. Nộp xong máy chấm ngay và KHÔNG sửa được nữa. Tiếp tục?`)) return
+    setBusy(true); setLoi(null)
+    try {
+      const gui: Record<string, DapAnNhapThay> = {}
+      for (const c of caus) { const v = da[c.id]; if (coDapAn(v)) gui[c.id] = typeof v === 'string' ? v.trim() : v! }
+      onXong(await nhapThayLuyenDe(baiTestId, hs.hoc_sinh_id, gui))
+    } catch (e: any) { setLoi(e.message ?? String(e)) } finally { setBusy(false) }
+  }
+  const nut = (on: boolean) => `h-7 min-w-7 rounded border px-1.5 text-[12.5px] font-medium ${on ? 'border-violet-600 bg-violet-600 text-white' : 'border-slate-300 bg-white text-slate-600 hover:border-violet-400'}`
+  return (
+    <div className="fixed inset-0 z-[80] flex items-center justify-center bg-black/30 px-4" onClick={onClose}>
+      <div className="flex max-h-[92vh] w-[640px] max-w-full flex-col rounded-2xl bg-white shadow-xl" onClick={(e) => e.stopPropagation()}>
+        <div className="border-b border-slate-100 px-5 py-3">
+          <p className="text-[15px] font-semibold text-slate-900">Nhập thay · {hs.ho_ten}</p>
+          <p className="mt-0.5 text-[12px] text-slate-500">Nhập đúng theo bài giấy của em. Bài sẽ ghi rõ người nhập thay.{ph?.trang_thai === 'dang_lam' && Object.keys(ph.da_luu ?? {}).length > 0 ? ` Em đã tô dở ${Object.keys(ph.da_luu).length} câu trên máy — đã nạp sẵn bên dưới.` : ''}</p>
+        </div>
+        <div className="flex-1 overflow-y-auto px-5 py-3">
+          {!ph ? <p className="text-[13px] text-slate-400">{loi ?? 'Đang tải phiếu…'}</p> : phans.map((pn) => {
+            const ds = caus.filter((c) => (c.phan ?? '') === pn)
+            return (
+              <div key={pn} className="mb-4">
+                <p className="mb-1.5 text-[12.5px] font-semibold text-slate-700">{pn || 'Câu hỏi'}</p>
+                <div className={ds[0]?.loai_cau === 'dung_sai' ? 'space-y-1.5' : 'grid grid-cols-1 gap-x-6 gap-y-1.5 sm:grid-cols-2'}>
+                  {ds.map((c, i) => (
+                    <div key={c.id} className="flex items-center gap-2 text-[12.5px]">
+                      <span className="w-12 shrink-0 text-slate-500">Câu {i + 1}</span>
+                      {c.loai_cau === 'trac_nghiem' ? (
+                        <span className="flex gap-1">{Array.from({ length: c.so_lua_chon ?? 4 }, (_, k) => (
+                          <button key={k} onClick={() => setDa((s) => ({ ...s, [c.id]: k }))} className={nut(da[c.id] === k)}>{'ABCDEF'[k]}</button>
+                        ))}</span>
+                      ) : c.loai_cau === 'dung_sai' ? (
+                        <span className="flex flex-wrap gap-x-4 gap-y-1">{Array.from({ length: c.so_y ?? 4 }, (_, k) => {
+                          const cur = (Array.isArray(da[c.id]) ? da[c.id] : Array.from({ length: c.so_y ?? 4 }, () => null)) as ('D' | 'S' | null)[]
+                          const dat = (v: 'D' | 'S') => setDa((s) => { const n = [...cur]; n[k] = v; return { ...s, [c.id]: n } })
+                          return (
+                            <span key={k} className="flex items-center gap-1">
+                              <span className="text-slate-400">{'abcdef'[k]})</span>
+                              <button onClick={() => dat('D')} className={nut(cur[k] === 'D')}>Đ</button>
+                              <button onClick={() => dat('S')} className={nut(cur[k] === 'S')}>S</button>
+                            </span>
+                          )
+                        })}</span>
+                      ) : c.loai_cau === 'tra_loi_ngan' ? (
+                        <input value={typeof da[c.id] === 'string' ? (da[c.id] as string) : ''} maxLength={c.kieu_nhap === 'phieu_4o' ? 4 : 40}
+                          onChange={(e) => setDa((s) => ({ ...s, [c.id]: e.target.value }))} placeholder={c.kieu_nhap === 'phieu_4o' ? '4 ô' : 'đáp số'}
+                          className={`${inp} w-24 font-mono`} />
+                      ) : <span className="text-slate-400">câu chỉ có trên giấy</span>}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )
+          })}
+        </div>
+        <div className="flex items-center gap-2 border-t border-slate-100 px-5 py-3">
+          <span className="text-[12.5px] text-slate-500">{ph ? `Đã nhập ${soDaNhap}/${caus.length} câu` : ''}</span>
+          {ph && loi && <span className="text-[12.5px] text-rose-600">{loi}</span>}
+          <button onClick={onClose} className="ml-auto rounded-lg border border-slate-300 px-3 py-1.5 text-[13px] text-slate-600">Huỷ</button>
+          <button disabled={!ph || !soDaNhap || busy} onClick={nop} className="rounded-lg bg-violet-600 px-4 py-1.5 text-[13px] font-medium text-white disabled:opacity-40">{busy ? 'Đang nộp…' : 'Nộp thay'}</button>
+        </div>
+      </div>
     </div>
   )
 }

@@ -108,6 +108,9 @@ const LOAI_TEN: Record<string, string> = { btvn: 'BTVN', et: 'ET', giao_trinh: '
 // Chế độ THI (giấu đáp án tới khi nộp, chấm server, chỉ tính lần nộp đầu) — ET, đề thi trường/sở, và 2 bài của
 // ca bổ trợ yếu (test cuối ca · retest) — PLAN-botro-yeu-ca.md.
 const THI_LOAI = new Set(['et', 'de_thi', 'bo_tro_test', 'retest', 'thi_thu'])
+// Làm KIỂU THI (cả bài rồi nộp một lần, máy chủ chấm, nộp xong mới thấy đáp án) = loại thi HOẶC bài luyện đề (spec-luyen-de §2:
+// BTVN từ đề của lớp luyện đề vẫn là loại btvn khi tính đo, chỉ CÁCH LÀM là kiểu thi — nhãn bai_test.luyen_de).
+const laBaiThi = (t: { loai: string; luyen_de?: string | null }) => THI_LOAI.has(t.loai) || !!t.luyen_de
 
 // ── MÀN CHÍNH = 6 Ô VUÔNG (Thùy chốt 17/08) ─────────────────────────────────
 // 3 ô đầu nối THẲNG với tài liệu trên lớp: mỗi ô = 1 loại doc phát hành từ Kho
@@ -875,7 +878,7 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
 
   if (active) {
     const back = () => { setActive(null); void taiBai() }
-    return THI_LOAI.has(active.loai)
+    return laBaiThi(active)
       ? <LamET test={active} hocSinhId={hocSinhId} onXong={back} />
       : <LamBai baiTestId={active.id} hocSinhId={hocSinhId} onXong={back} choLamLaiSai={active.loai === 'giao_trinh' && !cap1 && !cap2} />
   }
@@ -1066,8 +1069,8 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
     return {
       id: t.id,
       ten: `${LOAI_TEN[t.loai] ?? 'Bài'} ${t.mon} · ${t.lop_ten}`,
-      sub: `Buổi ${fmtNgay(t.ngay)} · ${t.so_cau} câu${t.thoi_gian_phut ? ` · ${t.thoi_gian_phut} phút` : ''}${THI_LOAI.has(t.loai) ? ' · nộp 1 lần' : ''}`,
-      laThi: THI_LOAI.has(t.loai),
+      sub: `Buổi ${fmtNgay(t.ngay)} · ${t.so_cau} câu${t.thoi_gian_phut ? ` · ${t.thoi_gian_phut} phút` : ''}${t.luyen_de ? ' · làm cả đề' : ''}${laBaiThi(t) ? ' · nộp 1 lần' : ''}`,
+      laThi: laBaiThi(t),
       trangThai: daNop ? 'xong' : khoa ? 'qua_han' : sapNopMuon ? 'qua_han_mo' : t.bai_lam ? 'dang_lam' : 'moi',
       han: dlMs !== null && !daNop && muc ? { text: `Hạn ${fmtHan(t.deadline!)} · ${nhanConLai(dlMs)}`, muc } : null,
       khoa,
@@ -1922,7 +1925,8 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
   // ĐỀ THI (spec-de-thi §9.4): giữ bố cục giấy (không xáo câu/ý, có tiêu đề phần) · đồng hồ đếm ngược
   // từ bai_lam.bat_dau_at (server đóng dấu, trigger trg_bai_lam_thi — HS không sửa được) · đáp án có thể
   // KHOÁ tới khi thầy/cô mở (et_nop trả {khoa:true}). Luật giờ/nộp thật sự nằm ở trigger DB; ở đây chỉ hiển thị.
-  const laDeThi = test.loai === 'de_thi' || test.loai === 'thi_thu'
+  const laDeThi = test.loai === 'de_thi' || test.loai === 'thi_thu' || !!test.luyen_de
+  const laBtvnDe = test.luyen_de === 'btvn' // BTVN từ đề (lớp luyện đề): bố cục đề, không đồng hồ, nộp một lần
   const [batDau, setBatDau] = useState<number | null>(null)
   const [conLai, setConLai] = useState<number | null>(null) // giây
   const [loi, setLoi] = useState<string | null>(null)
@@ -2053,7 +2057,7 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
         {dongHo && <span className="rounded-lg px-2 py-1 font-mono text-[14.5px] font-semibold"
           style={conLai! <= 300 ? { background: NEN_SAI, color: MAU.sai, border: `1px solid ${VIEN_SAI}` } : { ...THE_TRON, color: MAU.ink }}>⏱ {dongHo}</span>}
       </div>
-      {!daNop && <p className="px-4 pb-1 text-center text-[13px]" style={{ color: MAU.muted, textShadow: '0 1px 8px var(--sk-bg)' }}>📝 Bài THI · nộp xong mới hiện đáp án · đã trả lời {daTraLoi}/{total}</p>}
+      {!daNop && <p className="px-4 pb-1 text-center text-[13px]" style={{ color: MAU.muted, textShadow: '0 1px 8px var(--sk-bg)' }}>📝 {laBtvnDe ? 'BTVN · làm cả đề rồi nộp một lần' : 'Bài THI'} · nộp xong mới hiện đáp án · đã trả lời {daTraLoi}/{total}</p>}
       {loi && <p className="mx-4 mb-1 px-3 py-1.5 text-center text-[13px]" style={{ background: `linear-gradient(${NEN_SAI}, ${NEN_SAI}), var(--sk-surface)`, color: MAU.sai, borderRadius: R_TRONG }}>{loi}</p>}
       {daNop && diemTT && (
         <div className="mx-4 mb-2 p-3 text-center" style={THE}>
@@ -2064,7 +2068,7 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
       )}
       {daNop && diem && (
         <div className="mx-4 mb-2 p-3 text-center" style={THE}>
-          <p className="text-[13px]" style={{ color: MAU.muted }}>Điểm bài thi</p>
+          <p className="text-[13px]" style={{ color: MAU.muted }}>{laBtvnDe ? 'Điểm bài làm' : 'Điểm bài thi'}</p>
           <p className="text-[31px] font-bold" style={{ ...HEAD, color: MAU.ink }}>{diem.diem_10 ?? '—'}<span className="text-[16.5px]" style={{ color: MAU.muted }}>/10</span></p>
           <div className="mt-1 flex flex-wrap justify-center gap-x-3 text-[13px]" style={{ color: MAU.muted }}>
             {diem.phan.map((p) => <span key={p.phan}>{p.phan || 'Câu'}: <b style={{ color: MAU.ink }}>{p.diem}</b>/{p.toi_da}</span>)}
@@ -2165,7 +2169,7 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
       {confNop && (
         <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/50 px-4 pb-6" onClick={() => setConfNop(false)}>
           <div className="w-full max-w-md p-5" style={THE_TRON} onClick={(e) => e.stopPropagation()}>
-            <p className="text-[16.5px] font-semibold" style={{ ...HEAD, color: MAU.ink }}>Nộp bài thi?</p>
+            <p className="text-[16.5px] font-semibold" style={{ ...HEAD, color: MAU.ink }}>{laBtvnDe ? 'Nộp bài?' : 'Nộp bài thi?'}</p>
             <p className="mt-1 text-[14.5px]" style={{ color: MAU.muted }}>Đã trả lời {daTraLoi}/{total} câu. Nộp xong sẽ chấm và <b style={{ color: MAU.ink }}>không sửa được</b> nữa.</p>
             {soTLThieuAnh > 0 && <p className="mt-2 text-[14.5px] font-medium" style={{ color: MAU.canhBao }}>⚠ Còn {soTLThieuAnh} câu tự luận chưa nộp ảnh.</p>}
             <div className="mt-4 flex gap-2">

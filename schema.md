@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-627 bảng · 43 view · 0 enum · 524 trigger · 2154 function
+627 bảng · 43 view · 0 enum · 524 trigger · 2157 function
 
 ## _app_secrets
 
@@ -204,6 +204,8 @@
 | bat_dau_at | timestamp with time zone |  | now() |  |  |
 | nop_at | timestamp with time zone | Y |  |  |  |
 | bien_the | smallint |  | 1 |  |  |
+| nhap_thay_boi | uuid | Y |  |  |  |
+| nhap_thay_at | timestamp with time zone | Y |  |  |  |
 
 ## bai_lam_cau
 
@@ -7141,7 +7143,7 @@ END |  |  |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
 | mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
-| khoi | text |  |  | FK→sotay_ct_hinh.khoi |  |
+| khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
 | ten | text |  |  |  |  |
@@ -13847,6 +13849,9 @@ WITH luot AS (
 - `fn_luot_hoc_that_ket_qua(p_bai_lam_id uuid)` → jsonb
 - `fn_luyen_de_giao(p_de uuid, p_lop uuid, p_ngay date, p_duong text DEFAULT 'tren_lop'::text)` → jsonb
 - `fn_luyen_de_kiem_de(p_de uuid)` → jsonb
+- `fn_luyen_de_luot(p_de uuid)` → jsonb
+- `fn_luyen_de_nhap_thay(p_bai_test uuid, p_hoc_sinh uuid, p_dap_an jsonb)` → jsonb
+- `fn_luyen_de_phieu(p_bai_test uuid, p_hoc_sinh uuid)` → jsonb
 - `fn_luyen_gioi_han_dat(p_bat boolean DEFAULT NULL::boolean, p_muc_do_de_toi_da smallint DEFAULT NULL::smallint, p_tran_cau_ngay integer DEFAULT NULL::integer)` → jsonb
 - `fn_mastery_cells_bdm(p_hs uuid[], p_include_btvn boolean DEFAULT false, p_since timestamp with time zone DEFAULT NULL::timestamp with time zone, p_window integer DEFAULT 5, p_tin_cao integer DEFAULT 5, p_tin_tb integer DEFAULT 3, p_den timestamp with time zone DEFAULT NULL::timestamp with time zone)` → TABLE(hoc_sinh_id uuid, ma_dang text, score numeric, n bigint, muc text, tin text)
 - `fn_mastery_cells_hinh(p_hs uuid[], p_include_btvn boolean DEFAULT false, p_since timestamp with time zone DEFAULT NULL::timestamp with time zone)` → TABLE(hoc_sinh_id uuid, hinh_baitoan_id uuid, score numeric, n bigint, muc text, tin text)
@@ -14448,6 +14453,7 @@ WITH luot AS (
 | anh_cau_hoi | anh_cau_hoi_unit_sgk_check | `CHECK ((unit_sgk ~ '^L[6-9]U([1-9]\|1[0-2])$'::text))` |
 | bai_cau_bao_loi | bai_cau_bao_loi_co_nguoi_bao | `CHECK (((hoc_sinh_id IS NOT NULL) OR (nhan_su_id IS NOT NULL)))` |
 | bai_cau_bao_loi | bai_cau_bao_loi_ghi_chu_check | `CHECK (((ghi_chu IS NULL) OR (length(ghi_chu) <= 500)))` |
+| bai_lam | bai_lam_nhap_thay_chk | `CHECK (((nhap_thay_boi IS NULL) = (nhap_thay_at IS NULL)))` |
 | bai_test | bai_test_thoi_gian_phut_check | `CHECK (((thoi_gian_phut IS NULL) OR (thoi_gian_phut > 0)))` |
 | bai_test_cau | bai_test_cau_kieu_nhap_chk | `CHECK (((kieu_nhap IS NULL) OR (kieu_nhap = 'phieu_4o'::text)))` |
 | ban_be_loi_moi | ban_be_loi_moi_check | `CHECK ((nguoi_gui <> nguoi_nhan))` |

@@ -202,6 +202,7 @@ export async function ganDeThi(deId: string, lopId: string, ngay: string, loai: 
 }
 // ── LỚP Ở GIAI ĐOẠN LUYỆN ĐỀ (spec-luyen-de.md §2, mig 202612041930) ──
 // Trên lớp = MỘT lượt gọi: bản gán Giáo trình buổi (in đề) + lượt làm cả đề trên app có đồng hồ, nộp xong thấy đáp án, tính như bài test.
+// BTVN = MỘT lượt gọi: bản gán BTVN của buổi (in đề) + bài làm cả đề rồi nộp trên app, không khoá giờ, hạn + cách tính như mọi BTVN (mig 202612041953).
 export type LoiLuyenDe = 'chua_duyet' | 'thieu_du_lieu' | 'sai_khuon' | 'dap_so_khong_to_duoc'
 export type KiemLuyenDe = {
   hop_le: boolean; loi: LoiLuyenDe[]
@@ -213,11 +214,37 @@ export async function kiemLuyenDe(deId: string): Promise<KiemLuyenDe> {
   if (error) throw error
   return data as KiemLuyenDe
 }
-export async function giaoLuyenDe(deId: string, lopId: string, ngay: string): Promise<{ taiLieuId: string; baiTestId: string; thoiGianPhut: number; doiTen: { id: string; loai: string }[] }> {
-  const { data, error } = await supabase.rpc('fn_luyen_de_giao', { p_de: deId, p_lop: lopId, p_ngay: ngay, p_duong: 'tren_lop' })
+export type DuongLuyenDe = 'tren_lop' | 'btvn'
+export async function giaoLuyenDe(deId: string, lopId: string, ngay: string, duong: DuongLuyenDe = 'tren_lop'): Promise<{ taiLieuId: string; baiTestId: string; thoiGianPhut: number | null; hanNop: string | null; doiTen: { id: string; loai: string }[] }> {
+  const { data, error } = await supabase.rpc('fn_luyen_de_giao', { p_de: deId, p_lop: lopId, p_ngay: ngay, p_duong: duong })
   if (error) throw error
-  const r = data as { tai_lieu_id: string; bai_test_id: string; thoi_gian_phut: number }
-  return { taiLieuId: r.tai_lieu_id, baiTestId: r.bai_test_id, thoiGianPhut: r.thoi_gian_phut, doiTen: await renumberBuoiLop(lopId) }
+  const r = data as { tai_lieu_id: string; bai_test_id: string; thoi_gian_phut: number | null; han_nop?: string | null }
+  return { taiLieuId: r.tai_lieu_id, baiTestId: r.bai_test_id, thoiGianPhut: r.thoi_gian_phut, hanNop: r.han_nop ?? null, doiTen: await renumberBuoiLop(lopId) }
+}
+// Các lượt luyện đề của một đề (trên lớp + BTVN) — một lượt gọi cho bảng "Đã gán vào buổi".
+export type LuotLuyenDe = { bai_test_id: string; tai_lieu_id: string | null; luyen_de: DuongLuyenDe; lop_id: string; ngay: string; deadline: string | null; khoa_reveal: boolean; thoi_gian_phut: number | null; so_cau: number; so_nop: number; so_dang_lam: number }
+export async function listLuotLuyenDe(deId: string): Promise<LuotLuyenDe[]> {
+  const { data, error } = await supabase.rpc('fn_luyen_de_luot', { p_de: deId })
+  if (error) throw error
+  return (data ?? []) as LuotLuyenDe[]
+}
+// Trợ giảng NHẬP THAY bài đề trên lớp theo bài giấy của em (em không có máy hôm đó) — spec-luyen-de §3. Đáp án cùng dạng app học sinh lưu:
+// trắc nghiệm = số thứ tự lựa chọn (0..n−1) · đúng/sai = mảng 'D' | 'S' | null theo từng ý · trả lời ngắn = chuỗi (ô 4 ký tự).
+export type DapAnNhapThay = number | ('D' | 'S' | null)[] | string
+export type PhieuNhapThay = {
+  luyen_de: DuongLuyenDe | null; trang_thai: 'chua_lam' | 'dang_lam' | 'da_nop'
+  cau: { id: string; thu_tu: number; loai_cau: string; phan: string | null; kieu_nhap: string | null; so_lua_chon: number | null; so_y: number | null }[]
+  da_luu: Record<string, DapAnNhapThay>
+}
+export async function phieuNhapThay(baiTestId: string, hocSinhId: string): Promise<PhieuNhapThay | null> {
+  const { data, error } = await supabase.rpc('fn_luyen_de_phieu', { p_bai_test: baiTestId, p_hoc_sinh: hocSinhId })
+  if (error) throw error
+  return data as PhieuNhapThay | null
+}
+export async function nhapThayLuyenDe(baiTestId: string, hocSinhId: string, dapAn: Record<string, DapAnNhapThay>): Promise<{ so_cau: number; diem: number; toi_da: number; diem_10: number | null }> {
+  const { data, error } = await supabase.rpc('fn_luyen_de_nhap_thay', { p_bai_test: baiTestId, p_hoc_sinh: hocSinhId, p_dap_an: dapAn })
+  if (error) throw error
+  return data as { so_cau: number; diem: number; toi_da: number; diem_10: number | null }
 }
 export type DeDaGan = { tai_lieu_id: string; loai: LoaiGan; ten: string; lop_id: string; lop_ten: string; ngay: string; created_at: string; bai_test_id: string | null; so_da_lam: number }
 export async function listDeDaGan(deId: string): Promise<DeDaGan[]> {
@@ -383,8 +410,9 @@ export async function listLuotThi(deId: string): Promise<LuotThi[]> {
 export type KetQuaHS = {
   hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; trang_thai: 'chua_lam' | 'dang_lam' | 'da_nop'
   bat_dau_at: string | null; nop_at: string | null; diem: number | null; diem_10: number | null; theo_phan: Record<string, number> | null
+  nhap_thay?: string | null; nhap_thay_at?: string | null // người nhập thay theo bài giấy (NULL = em tự làm)
 }
-export type KetQuaLuot = { toi_da: number; thoi_gian_phut: number | null; khoa_reveal: boolean; phan: { phan: string; toi_da: number }[]; hs: KetQuaHS[] }
+export type KetQuaLuot = { toi_da: number; thoi_gian_phut: number | null; khoa_reveal: boolean; luyen_de?: 'tren_lop' | 'btvn' | null; deadline?: string | null; phan: { phan: string; toi_da: number }[]; hs: KetQuaHS[] }
 export async function ketQuaLuot(baiTestId: string): Promise<KetQuaLuot | null> {
   const { data, error } = await supabase.rpc('fn_de_thi_ket_qua', { p_bai_test: baiTestId })
   if (error) throw error
