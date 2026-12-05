@@ -25,32 +25,37 @@ const esc = (s) => s.split(DOLA).map((p, i) => {
 
 const THE = { '##PP': ['pp', 'Phương pháp'], '##VD': ['vd', 'Ví dụ'], '##TC': ['tc', 'Kiến thức cần nhớ'], '##CY': ['cy', 'Chú ý'], '##NX': ['nx', 'Nhận xét'] }
 let html = '', soVd = 0
+// Thùy 05/12: HÌNH BÊN PHẢI — chữ (đề bài / câu + gợi ý giải) BÊN TRÁI, đặt ngang nhau. Hình đứng ngay trước một khung ⇒ giữ lại, ghép với khung đó.
+let hinhCho = null
+const ra = (khoiHtml) => { if (hinhCho) { html += `<div class="hang"><div class="trai">${khoiHtml}</div><div class="phai">${hinhCho}</div></div>`; hinhCho = null } else html += khoiHtml }
+const xaHinh = () => { if (hinhCho) { html += `<div class="hinh">${hinhCho}</div>`; hinhCho = null } }
 const thieuThe = []
 for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean)) {
   const dong = doan.split('\n')
   // Thùy 05/12: khung ##VD gọi là "Câu", số đếm NỐI TIẾP cả sổ tay — không đếm lại khi sang phần / mục mới.
-  if (doan.startsWith('# ')) { html += `<h1>${esc(doan.slice(2))}</h1>`; continue }
-  if (doan.startsWith('### ')) { html += `<h3>${esc(doan.slice(4))}</h3>`; continue }
+  if (doan.startsWith('# ')) { xaHinh(); html += `<h1>${esc(doan.slice(2))}</h1>`; continue }
+  if (doan.startsWith('### ')) { xaHinh(); html += `<h3>${esc(doan.slice(4))}</h3>`; continue }
   const mh = doan.match(/^\[HÌNH: ([a-z0-9-]+)\]/)
-  if (mh) { html += `<div class="hinh">${HINH[mh[1]] ?? '(thiếu hình ' + mh[1] + ')'}</div>`; continue }
+  if (mh) { xaHinh(); hinhCho = HINH[mh[1]] ?? '(thiếu hình ' + mh[1] + ')'; continue }
   const ky = Object.keys(THE).find((k) => dong[0].startsWith(k))
-  if (!ky) { thieuThe.push(doan.slice(0, 60)); html += `<p class="thieu">${esc(doan)}</p>`; continue }
+  if (!ky) { xaHinh(); thieuThe.push(doan.slice(0, 60)); html += `<p class="thieu">${esc(doan)}</p>`; continue }
   const [cls, nhan] = THE[ky]
   const tieuDe = dong[0].slice(ky.length).trim()
   const than = dong.slice(1)
   if (cls === 'pp') {
-    html += `<div class="khoi pp"><span class="tag">${nhan}</span><ol>${than.map((l) => `<li>${esc(l)}</li>`).join('')}</ol></div>`
+    ra(`<div class="khoi pp"><span class="tag">${nhan}</span><ol>${than.map((l) => `<li>${esc(l)}</li>`).join('')}</ol></div>`)
   } else if (cls === 'vd') {
     soVd++
     const i = than.findIndex((l) => /^Bài giải:/.test(l))
     if (i < 0) thieuThe.push('Ví dụ thiếu "Bài giải": ' + than[0].slice(0, 50))
     const de = i < 0 ? than : than.slice(0, i), giai = i < 0 ? [] : than.slice(i + 1)
-    html += `<div class="khoi vd"><span class="tag">Câu ${soVd}</span>${de.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
-      + `<p class="bg">Bài giải:</p>${giai.map((l) => `<p>${esc(l)}</p>`).join('')}`
+    ra(`<div class="khoi vd"><span class="tag">Câu ${soVd}</span>${de.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
+      + `<p class="bg">Bài giải:</p>${giai.map((l) => `<p>${esc(l)}</p>`).join('')}`)
   } else {
-    html += `<div class="khoi ${cls}"><span class="tag">${esc(tieuDe || nhan)}</span>${than.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
+    ra(`<div class="khoi ${cls}"><span class="tag">${esc(tieuDe || nhan)}</span>${than.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`)
   }
 }
+xaHinh()
 if (loiCt.length) console.log('⚠ Công thức lỗi:', loiCt)
 if (thieuThe.length) console.log('⚠ Đoạn chưa đạt chuẩn thẻ:', thieuThe)
 
@@ -71,6 +76,11 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .nx{border-color:#1fa58c;background:#ecf9f6}.nx .tag{background:#1fa58c}
 .bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}
 .hinh{text-align:center;margin:8px 0}.thieu{background:#ffe3e6}
+/* Hình phải – chữ trái (Thùy 05/12). Màn hẹp (điện thoại) thì xếp chồng: hình trên, chữ dưới. */
+.hang{display:grid;grid-template-columns:minmax(0,1fr) 40%;gap:18px;align-items:start;margin:12px 0}
+.hang .phai{position:sticky;top:12px;padding-top:14px}.hang .phai svg{width:100%;height:auto}
+.hang .trai>.khoi:first-child{margin-top:12px}
+@media (max-width:640px){.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
 p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1.02em}
 </style></head><body>
 <div class="bia"><b>SỔ TAY KIẾN THỨC HỌC KÌ 1</b><span>Toán 9 · bản xem thử (chưa ghi vào hệ thống)</span></div>

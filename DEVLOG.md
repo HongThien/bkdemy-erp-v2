@@ -83136,3 +83136,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - `xuat-pdf.mjs` nhận `<html nguồn> <tên PDF>`; masthead đủ 7 phần. **Lề đóng quyển in 2 mặt** bằng `@page :right / :left`: lề gáy 30 mm (trang lẻ bên trái, trang chẵn bên phải), lề ngoài 15 mm, trên 26, dưới 22 mm. **Đầu trang đầy đủ:** dải màu BK + logo + "SỔ TAY KIẾN THỨC HỌC KÌ 1 · TOÁN 9" + gạch mảnh. Chân trang: số trang ở giữa (in 2 mặt không lệch) + dòng liên hệ + dải màu.
 - **Sai / sửa:** nhãn khung ("Câu N") nhô lên trên khung ⇒ khung bị đẩy sang trang mới thì phần nhô in sót cuối trang trước (trang 43 bản đầu) ⇒ khi in đưa nhãn vào trong khung; hình giữ liền câu đứng sau (`break-after: avoid`), khung đề bài không đứng trơ cuối trang.
 - Ra `reports/So-tay-kien-thuc-HK1-Toan-9-day-du.pdf` 62 trang. Đã mở trang 1–3, 44–47: lề gáy đổi bên đúng chẵn / lẻ, không còn nhãn sót. Phần 5–7 vẫn là nháp chưa ghi DB.
+
+### 05/12 — Sổ tay K9 bản xem thử: hình bên PHẢI, chữ bên TRÁI (Thùy)
+- Làm: `kho-rules/dai/lo/k9-so-tay-hk1/xem.mjs` — `[HÌNH]` đứng ngay trước một khung (đề bài / câu kèm gợi ý giải / phương pháp) thì ghép thành một hàng 2 cột: chữ trái, hình phải (40%, dính khi cuộn). Màn hẹp ≤ 640px xếp chồng, hình lên trên. Hình không có khung theo sau thì vẫn đứng giữa như cũ.
+- Dựng lại reports/so-tay-hinh-nang-cao-k9-m9.html · -m2t.html · so-tay-k9-day-du.html (0 công thức lỗi). Bản PDF CHƯA đổi bố cục — chờ Thùy xem HTML.
