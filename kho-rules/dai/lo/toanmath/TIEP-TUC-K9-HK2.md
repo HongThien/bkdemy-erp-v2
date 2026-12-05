@@ -65,6 +65,9 @@ Thay `TIEP-TUC-K9-GKII.md` (cũ, tạm dừng 21/11). Luật: `spec-giai-bai.md`
 
 - **ĐÃ GHI 67 ĐỀ XUẤT (05/12, Thùy: "Đề xuất cả 67 câu")** bằng `scripts/kho/bdm-k9-hsbac2-de-xuat.mjs` (mục A 38 câu vào NDB04113–04117 · mục B: 20 vào NDB03684, 4 vào NDB03675, 5 vào NDB00729), TẤT CẢ mức `vua` (phân đích bằng tay, chưa kiểm mù). Sách chương 6 giờ: 495 câu, 442 đề xuất (241 cao · 201 vừa), 53 câu không dạng = mục C. **Mô tả NDB03684 / 03675 / 00729 CHƯA nới** (chưa được bảo); mục D (8 câu đang đề xuất vào dạng lập hệ) CHƯA phân lại. Dòng "CHƯA đề xuất" ở bullet trên đã hết hiệu lực.
 
+- **ĐÃ NỚI MÔ TẢ + PHÂN LẠI (05/12, Thùy: "Làm cả hai")** bằng `scripts/kho/bdm-k9-hsbac2-noi-mo-ta.mjs`: nới `NDB03684` (khuyết, đưa về tích, nhẩm nghiệm) · `NDB03675` (đồng biến/nghịch biến; đồng thời KHÔI PHỤC mô tả bị cụt ở "theo" — ký hiệu |a| làm gãy bảng markdown lúc dựng 27/11) · `NDB00729` (đổi vận tốc, đường về khác). Chuyển 4 đề xuất bậc hai khỏi dạng lập hệ: T1090000003178 → NDB04115; 3151 · 3123 · 3152 → NDB04113; 4 câu bậc nhất (3009 · 3147 · 3150 · 3146) giữ ở dạng lập hệ. **Đã hết việc của bản đề xuất**; còn lại: duyệt mẫu / duyệt đề xuất (quản lý môn), lý thuyết + ví dụ cho NDB04113–04117.
+- **Bài học dựng bản đồ từ markdown:** ô mô tả chứa dấu `|` (trị tuyệt đối) bị cắt khi script tách cột — kiểm các dạng dựng bằng `bdm-*-dung.mjs` khác nếu mô tả có |…|.
+
 ## Bài học (còn hiệu lực)
 - **Lời giao cho trạm không được chép luật khối khác:** 27/11 mình chép "dấu nhân là dấu chấm" từ K7 sang lời giao K9 (K9 dùng `\cdot`); các trạm kiểm nhận ra nhờ đối chiếu spec dòng 336 + cổng. Luật chỉ ở spec/brief.
 - `chuan-bi-batch.mjs`, `ds-de-*.mjs`: poppler msys không mở được đường dẫn có chữ có dấu ("Thi thử vào 10", "Đề thi") ⇒ chép sang đường dẫn ASCII trước `pdfinfo` / `pdftotext` (`ds-de-k9.mjs` đã làm).
