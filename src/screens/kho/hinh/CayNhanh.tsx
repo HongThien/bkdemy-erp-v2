@@ -17,6 +17,9 @@ import ChuoiHinhPrintView, { type KhoiIn } from './ChuoiHinhPrintView'
 import { xepKhoiIn } from '../../../lib/kho/chuoiIn'
 import { useNhanLoc, doiNhan, ThanhNhan, NhanCuaBai, HopGanNhan, ThanhChonNhieu, OTickBai, QuanLyNhan } from '../NhanLoc'
 import { duNhan, type NhanLoc } from '../../../lib/kho/nhanLoc'
+import KhoTestModal from '../KhoTestModal'
+import { demKhoTest, type DemTest } from '../../../lib/kho/khoTest'
+import { layMonBdm, tinhNangBdm } from '../../../lib/kho/banDoMoi'
 
 type BaiX = BaiToan & { so: string }
 // ⭐ Thùy 19/10: danh sách mô hình MẶC ĐỊNH THU GỌN (chỉ hiện tên nhóm), người dùng tự mở; hệ thống NHỚ trạng thái các lần truy cập
@@ -95,6 +98,11 @@ export default function CayNhanh({ L, khoi, reload, chuDeId }: { L: Luoi; khoi: 
 
   const setGocId = (id: string | null) => { NHO.gocId = id; setGocIdRaw(id) }
   useEffect(() => { api.demKhoMoHinh(khoi).then(setDemKho).catch(() => {}) }, [khoi])
+  // KHO TEST của mô hình (Thùy 01/12 + 05/12, spec-kho-cau-hoi §16) — nút 🎯 cạnh các tab, popup riêng như kho trên lớp
+  const [demTest, setDemTest] = useState<Map<string, DemTest>>(new Map())
+  const [moTest, setMoTest] = useState(false)
+  const napDemTest = () => { if (tinhNangBdm().khoTest) demKhoTest(layMonBdm(), khoi).then(setDemTest).catch(() => { /* số đếm chỉ để xem */ }) }
+  useEffect(() => { setDemTest(new Map()); napDemTest() }, [khoi]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { NHO.tab = tab }, [tab])
   useEffect(() => { NHO.tim = tim }, [tim])
   useEffect(() => { luuNho() }, [tab, gocId])   // nhớ cho các lần truy cập sau (sau khi NHO đã cập nhật ở các effect trên)
@@ -363,6 +371,9 @@ export default function CayNhanh({ L, khoi, reload, chuDeId }: { L: Luoi; khoi: 
 
             <div className="mb-3 flex flex-wrap items-center gap-2">
               <Seg value={tab} onChange={setTab} options={[{ v: 'chuoi', label: '① Chuỗi' }, { v: 'nhom', label: '② Nhóm' }, { v: 'kho', label: `③ Kho bài · ${demKho.get(gocId!)?.so_chuoi ?? 0}` }]} />
+              {tinhNangBdm().khoTest && (() => { const n = demTest.get(`hinh_luyen:${gocId}`)?.so ?? 0; return (
+                <button onClick={() => setMoTest(true)} title="Kho Test của mô hình — bài tiêu biểu để ra bài test (ET · MT lấy ở đây trước)"
+                  className="h-8 rounded-lg border border-amber-200 bg-amber-50 px-2.5 text-[12.5px] font-semibold text-amber-700 hover:bg-amber-100">🎯 Kho Test · {n}</button>) })()}
               <Btn kind="pri" disabled={ban} onClick={() => setHopBai({ id: null, nhanh: (cur && baiById.get(cur)?.mo_hinh_id) || gocId! })}
                 title="Thêm bài vào một giả thiết. Bài tiếp theo của 1 bài: bấm vào bài đó ⇒ ＋ Bài tiếp theo">＋ Thêm bài</Btn>
               <Btn disabled={ban} onClick={() => { const g = (cur && baiById.get(cur)?.mo_hinh_id) || gocId!; setHopGT({ id: null, cha: g, ten: '', gt: '', chinh: false }) }}
@@ -400,6 +411,7 @@ export default function CayNhanh({ L, khoi, reload, chuDeId }: { L: Luoi; khoi: 
         )}
       </div>
 
+      {moTest && gocMH && <KhoTestModal loai="mo_hinh" id={gocMH.id} ten={`${gocMH.ma} · ${tron(gocMH.ten)}`} onDong={(doi) => { setMoTest(false); if (doi) napDemTest() }} />}
       {inChuoi && gocMH && (() => {
         // Khối in = giả thiết có bài, xếp theo CÂY (xepKhoiIn, Thùy 30/11): thành viên nhóm bài TRƯỚC, rồi đầu ra nhóm + bài đi tiếp, rồi các nhánh — không xếp theo số B nữa
         const khoiXep = xepKhoiIn(nhanhs.map((n) => ({ id: n.id, ma: n.ma, ten: n.ten, vai: n.vai ?? 'thuong', thu_tu: n.thu_tu ?? null })), gocId!, chaCua, (nid) => lan.get(nid)?.length ?? 0)

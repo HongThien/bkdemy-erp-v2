@@ -1,9 +1,6 @@
 -- ============================================================================
--- BẢN NHÁP đợt 2 Kho Test — CHƯA ÁP. Để ở docs/ (không ở supabase/migrations/): checkout dùng chung, phiên khác chạy
--- `npm run migrate` sẽ áp nhầm. Khi Thùy cho phép: chuyển vào supabase/migrations/<timestamp>_kho_test_doc.sql, chạy thử trong
--- giao dịch rồi ROLLBACK, áp bằng `node scripts/migrate.mjs --only <file>`.
--- ----------------------------------------------------------------------------
--- kho_test_doc  (đợt 2 của spec-kho-cau-hoi.md §16)
+-- 202612050958 — kho_test_doc  (đợt 2 của spec-kho-cau-hoi.md §16)
+-- Soạn nháp ở docs/kho-test/ (commit ab80b83e), Thùy cho áp 05/12; đã chạy thử trong giao dịch rồi ROLLBACK trước khi áp.
 -- ----------------------------------------------------------------------------
 -- VÌ SAO (không phải "làm gì" — đọc SQL là biết làm gì):
 --   Thùy 05/12: "kho test cũng phải có UI truy cập như kho trên lớp — kho câu hỏi hiện tại đấy" ⇒ mỗi dạng bài / bài học Hình–Học /

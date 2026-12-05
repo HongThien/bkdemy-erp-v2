@@ -15,9 +15,11 @@ import {
 } from '../../../lib/kho/hinhhoc'
 import type { MapRow, LyThuyet } from '../../../lib/kho/api'
 import type { BranchConfig, LyThuyetApi } from '../branches'
-import { getKhoCauHinh } from '../../../lib/kho/banDoMoi'
+import { getKhoCauHinh, layMonBdm, tinhNangBdm } from '../../../lib/kho/banDoMoi'
 import { demLopTheoDang } from '../../../lib/kho/khoTrenLop'
 import KhoTrenLopModal from '../KhoTrenLopModal'
+import KhoTestModal from '../KhoTestModal'
+import { demKhoTest, type DemTest } from '../../../lib/kho/khoTest'
 import DangHub from '../DangHub'
 import { LyThuyetModal } from '../BanDo'
 import { Code, inp, MathText } from '../ui'
@@ -74,6 +76,9 @@ export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, kho
   const [moTaBai, setMoTaBai] = useState<HinhHocBai | null>(null)               // Bài đang sửa MÔ TẢ
   const [demLop, setDemLop] = useState<Record<string, { giang: number; luyen: number }>>({})   // kho trên lớp theo bài (Thùy 05/11)
   const [lopBai, setLopBai] = useState<HinhHocBai | null>(null)                 // Bài đang mở KHO TRÊN LỚP
+  const [demTest, setDemTest] = useState<Map<string, DemTest>>(new Map())        // KHO TEST theo bài học (Thùy 01/12 + 05/12, spec-kho-cau-hoi §16)
+  const [testBai, setTestBai] = useState<HinhHocBai | null>(null)               // Bài đang mở KHO TEST
+  const napDemTest = () => { if (tinhNangBdm().khoTest) demKhoTest(layMonBdm(), khoi).then(setDemTest).catch(() => { /* số đếm chỉ để xem */ }) }
   const [loading, setLoading] = useState(true)
   const [err, setErr] = useState<string | null>(null)
   const [openBai, setOpenBai] = useState<HinhHocBai | null>(null)               // Bài đang mở DangHub
@@ -90,6 +95,7 @@ export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, kho
     finally { setLoading(false) }
   }
   useEffect(() => { reload() }, [khoi]) // eslint-disable-line
+  useEffect(() => { setDemTest(new Map()); napDemTest() }, [khoi]) // eslint-disable-line
   // số đếm 3 rổ của chủ đề (Đúng/Sai · AI đề xuất · chưa khớp) — nạp lại khi đóng popup Kho
   useEffect(() => {
     if (!chuDeId || khoMoi === false) return
@@ -170,6 +176,7 @@ export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, kho
                 soCau={counts[b.ma_bai] ?? 0} coLyThuyet={!!(lyThuyets[b.ma_bai]?.noi_dung?.trim() || lyThuyets[b.ma_bai]?.file_url)}
                 coViDu={!!(viDus[b.ma_bai]?.noi_dung?.trim() || viDus[b.ma_bai]?.file_url)}
                 soLop={demLop[b.ma_bai]} onKhoLop={() => setLopBai(b)}
+                soTest={tinhNangBdm().khoTest ? demTest.get(`hinh_hoc:${b.ma_bai}`)?.so ?? 0 : undefined} onKhoTest={() => setTestBai(b)}
                 onOpen={() => (onMoKho ? onMoKho({ loai: 'dang_bai', id: b.ma_bai, ten: b.ten_bai, bais: hien.map((x) => ({ id: x.ma_bai, ten: x.ten_bai })) }) : setOpenBai(b))}
                 onCongCu={() => setOpenBai(b)}
                 onLyThuyet={() => setLtBai(b)} onViDu={() => setVdBai(b)} onMoTa={() => setMoTaBai(b)}
@@ -219,6 +226,9 @@ export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, kho
         <KhoTrenLopModal nhanh="hinh_hoc" dangBaiId={lopBai.ma_bai} ten={lopBai.ten_bai}
           onDong={(doi) => { setLopBai(null); if (doi) demLopTheoDang(khoi, 'hinh_hoc').then(setDemLop).catch(() => { /* số đếm chỉ để xem */ }) }} />
       )}
+      {testBai && (
+        <KhoTestModal loai="bai_hoc" id={testBai.ma_bai} ten={testBai.ten_bai} onDong={(doi) => { setTestBai(null); if (doi) napDemTest() }} />
+      )}
       {vdBai && (
         <LyThuyetModal ma={vdBai.ma_bai} ten={`${vdBai.ten_bai} — ví dụ`} current={viDus[vdBai.ma_bai]}
           api={hinhHocViDuApi}
@@ -245,9 +255,10 @@ export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, kho
 // 1 bài học = chuyên đề = nhóm = dạng bài cùng tên (Thùy 28/10) ⇒ CHỈ vẽ tầng 4 (Thùy 05/11: "tầng 2-3-4 bản chất giống nhau").
 // Nút đi theo cặp như khung dạng bài Đại (ChiTiet ở BanDoMoi.tsx): 📖 Lý thuyết | 📝 Ví dụ · 🏫 Kho trên lớp | 📚 Kho bài tập.
 // 4 chấm ở đầu thẻ = mô tả · lý thuyết · ví dụ · kho trên lớp (giống DauTienDo của Đại).
-function BaiCard({ bai, thuTuHienThi, soCau, coLyThuyet, coViDu, soLop, onOpen, onCongCu, onLyThuyet, onViDu, onMoTa, onKhoLop, onToggleDuyet, onMucDo }: {
+function BaiCard({ bai, thuTuHienThi, soCau, coLyThuyet, coViDu, soLop, soTest, onOpen, onCongCu, onLyThuyet, onViDu, onMoTa, onKhoLop, onKhoTest, onToggleDuyet, onMucDo }: {
   bai: HinhHocBai; thuTuHienThi: number; soCau: number; coLyThuyet: boolean; coViDu: boolean; soLop?: { giang: number; luyen: number }
-  onOpen: () => void; onCongCu: () => void; onLyThuyet: () => void; onViDu: () => void; onMoTa: () => void; onKhoLop: () => void; onToggleDuyet: () => void
+  soTest?: number   // undefined = môn chưa có Kho Test ⇒ không hiện nút / chấm
+  onOpen: () => void; onCongCu: () => void; onLyThuyet: () => void; onViDu: () => void; onMoTa: () => void; onKhoLop: () => void; onKhoTest: () => void; onToggleDuyet: () => void
   onMucDo: (v: number | null) => void
 }) {
   const md = bai.muc_do
@@ -266,7 +277,7 @@ function BaiCard({ bai, thuTuHienThi, soCau, coLyThuyet, coViDu, soLop, onOpen, 
         <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/20 text-[12px] font-bold">{thuTuHienThi}</span>
         <h3 className="min-w-0 flex-1 truncate text-[14.5px] font-semibold" title={`${bai.ten_bai} · ${bai.ma_bai}`}>{bai.ten_bai}</h3>
         <span className="flex shrink-0 gap-0.5">
-          {cham(!!moTa, 'bg-emerald-300', 'mô tả')}{cham(coLyThuyet, 'bg-sky-300', 'lý thuyết')}{cham(coViDu, 'bg-fuchsia-300', 'ví dụ')}{cham(lop > 0, 'bg-teal-300', 'kho trên lớp')}
+          {cham(!!moTa, 'bg-emerald-300', 'mô tả')}{cham(coLyThuyet, 'bg-sky-300', 'lý thuyết')}{cham(coViDu, 'bg-fuchsia-300', 'ví dụ')}{cham(lop > 0, 'bg-teal-300', 'kho trên lớp')}{soTest !== undefined && cham(soTest > 0, 'bg-amber-300', 'bài Kho Test')}
         </span>
         <DoKhoChon muc={md} onMuc={onMucDo} />
         <button onClick={onToggleDuyet}
@@ -289,6 +300,7 @@ function BaiCard({ bai, thuTuHienThi, soCau, coLyThuyet, coViDu, soLop, onOpen, 
           {nut(onKhoLop, 'border-teal-200 bg-teal-50 text-teal-700 hover:bg-teal-100', '🏫 Kho trên lớp', lop ? `${soLop!.giang} giảng · ${soLop!.luyen} luyện` : 'chưa có — bấm để thêm')}
           {nut(onOpen, 'border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100', '📚 Kho bài tập', soCau ? `${soCau} câu — bấm để xem` : 'chưa có câu')}
         </div>
+        {soTest !== undefined && nut(onKhoTest, 'border-amber-200 bg-amber-50 text-amber-700 hover:bg-amber-100', '🎯 Kho Test', soTest ? `${soTest} bài — ET · MT lấy ở đây trước` : 'chưa có — bấm để chọn bài tiêu biểu')}
         <div className="flex items-center justify-between text-[11px] text-slate-400">
           <code>{bai.ma_bai}</code>
           <button onClick={onCongCu} title="Màn quản lý bài kiểu cũ: ✨ clone biến thể bằng AI · 📥 nhập chuỗi câu (văn bản / ảnh / PDF) · đổi tên · xoá bài"

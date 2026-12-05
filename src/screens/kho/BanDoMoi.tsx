@@ -17,7 +17,7 @@ import {
   getCay, themChuDe, suaChuDe, themChuyenDeVaoChuDe, suaChuyenDe, xoaChuDeTronGoi, xoaChuyenDeKhoiChuDe, xoaNhomTronGoi,
   themNhom, suaNhom, themDangBai, suaDangBai, xoaDangBai, sapXep, chuyenNhom, chuyenDangBai, chuyenO,
   nangDangBai, haNhom, gopChuyenDe, getLyThuyetNhom, getViDuDangBai, getLyThuyetDangBai, lyThuyetNhomApi, viDuDangBaiApi, lyThuyetDangBaiApi,
-  getDangCu, ganDangCu, goDoiUng, goDoiUngTheoDich, getCauChuaGan, ganCau, ganCum, getKhoCau, chuyenCauSangDang, xoaCauKho, getKhoCauHinh, chuyenCauHinhSangBai, xoaCauHinh, themYVaoBai, doiThuTuYCuaBai, suaYCuaBai, layCauDeSua, BDM_NHANH, PHAN_HINH, khuonCuaVung, datMonBdm, tinhNangBdm, type BdmNhanh, type BdmMon,
+  getDangCu, ganDangCu, goDoiUng, goDoiUngTheoDich, getCauChuaGan, ganCau, ganCum, getKhoCau, chuyenCauSangDang, xoaCauKho, getKhoCauHinh, chuyenCauHinhSangBai, xoaCauHinh, themYVaoBai, doiThuTuYCuaBai, suaYCuaBai, layCauDeSua, BDM_NHANH, PHAN_HINH, khuonCuaVung, datMonBdm, layMonBdm, tinhNangBdm, type BdmNhanh, type BdmMon,
   type KhoCauRow, type KhoCauLoc,
   type BdmCay, type BdmChuDe, type BdmO, type BdmNhom, type BdmDangBai, type BdmDangCu, type BdmDangCuRef, type BdmDich, type BdmCauChuaGan,
 } from '../../lib/kho/banDoMoi'
@@ -35,6 +35,8 @@ import HinhLuyenChuaPhanTab from '../duyetloigiai/HinhLuyenChuaPhanTab'
 import { demChuaPhanMoHinh } from '../../lib/kho/hinhCay'
 import { khopDem } from '../../lib/kho/bdmKhop'
 import KhoTrenLopModal from './KhoTrenLopModal'
+import KhoTestModal from './KhoTestModal'
+import { demKhoTest, demCuaDangBai, dauKhoTest, ganKhoTest, laCauTest, type DemTest, type DauTest, type NutTest } from '../../lib/kho/khoTest'
 import DangPickerOne from '../../components/DangPickerOne'
 import { useMonScope } from '../../hooks/useMonScope'
 import { demLopTheoDang } from '../../lib/kho/khoTrenLop'
@@ -56,6 +58,9 @@ let moKho: (m: KhoMo) => void = () => {}
 // KHO TRÊN LỚP (Thùy 22/10): mở từ card / popup dạng bài; số câu giảng · luyện theo dạng bài (đếm ở DB) qua context
 let moLop: (m: { id: string; ten: string }) => void = () => {}
 const DemLopCtx = createContext<Record<string, { giang: number; luyen: number }>>({})
+// KHO TEST (Thùy 01/12 + 05/12, spec-kho-cau-hoi §16): popup 🎯 riêng như kho trên lớp; số bài theo dạng bài (đếm ở DB, khoá `${kho}:${nút}`)
+let moTest: (m: { loai: NutTest; id: string; ten: string }) => void = () => {}
+const DemTestCtx = createContext<Map<string, DemTest>>(new Map())
 
 // Nhớ chủ đề / chuyên đề đang xem + ngăn bản đồ cũ — sống tới F5 (CLAUDE §2: rời màn quay lại đúng chỗ cũ)
 const NHO = nhoBen<{ chuDe: Record<string, string>; chuyenDe: Record<string, string>; nganCu: boolean; duyet: boolean }>('ban_do_moi', { chuDe: {}, chuyenDe: {}, nganCu: false, duyet: false }, { luu: ['chuDe', 'chuyenDe', 'nganCu', 'duyet'] })
@@ -101,6 +106,11 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
   useEffect(() => { moLop = setLopMo; return () => { moLop = () => {} } }, [])
   const tn = tinhNangBdm()   // tính năng của môn đang soạn (registry banDoMoi.ts) — không if theo tên môn
   useEffect(() => { setDemLop({}); if (tn.khoLop) demLopTheoDang(khoi).then(setDemLop).catch(() => { /* số đếm chỉ để xem — lỗi thì thôi */ }) }, [khoi]) // eslint-disable-line react-hooks/exhaustive-deps
+  const [testMo, setTestMo] = useState<{ loai: NutTest; id: string; ten: string } | null>(null)
+  const [demTest, setDemTest] = useState<Map<string, DemTest>>(new Map())
+  useEffect(() => { moTest = setTestMo; return () => { moTest = () => {} } }, [])
+  const napDemTest = () => { if (tn.khoTest) demKhoTest(layMonBdm(), khoi).then(setDemTest).catch(() => { /* số đếm chỉ để xem — lỗi thì thôi */ }) }
+  useEffect(() => { setDemTest(new Map()); napDemTest() }, [khoi]) // eslint-disable-line react-hooks/exhaustive-deps
   const [nganCu, setNganCu] = useState(NHO.nganCu)
   // B4 Duyệt khớp (Thùy 16/10): chế độ chia đôi — bản đồ bên trái, hàng đợi duyệt bên phải; số câu cần xem tính ở DB (fn_bdm_khop_dem)
   const [duyet, setDuyetRaw] = useState(NHO.duyet)
@@ -271,13 +281,13 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
 
   // Tiến độ soạn của khối — đếm thứ đang hiển thị (badge)
   const tienDo = useMemo(() => {
-    let nhom = 0, nhomMoTa = 0, nhomLt = 0, db = 0, dbMoTa = 0, dbLt = 0, dbVd = 0, dbLop = 0
+    let nhom = 0, nhomMoTa = 0, nhomLt = 0, db = 0, dbMoTa = 0, dbLt = 0, dbVd = 0, dbLop = 0, dbTest = 0
     for (const cd of cay?.chu_de ?? []) for (const x of cd.o) for (const n of x.nhom) {
       nhom++; if (n.mo_ta.trim()) nhomMoTa++; if (n.co_ly_thuyet) nhomLt++
-      for (const d of n.dang_bai) { db++; if (d.mo_ta.trim()) dbMoTa++; if (d.co_ly_thuyet) dbLt++; if (d.co_vi_du) dbVd++; const l = demLop[d.id]; if (l && l.giang + l.luyen) dbLop++ }
+      for (const d of n.dang_bai) { db++; if (d.mo_ta.trim()) dbMoTa++; if (d.co_ly_thuyet) dbLt++; if (d.co_vi_du) dbVd++; const l = demLop[d.id]; if (l && l.giang + l.luyen) dbLop++; if (demCuaDangBai(demTest, d.id)?.so) dbTest++ }
     }
-    return { nhom, nhomMoTa, nhomLt, db, dbMoTa, dbLt, dbVd, dbLop }
-  }, [cay, demLop])
+    return { nhom, nhomMoTa, nhomLt, db, dbMoTa, dbLt, dbVd, dbLop, dbTest }
+  }, [cay, demLop, demTest])
 
   if (loiTai) return <div className="p-8 text-sm text-rose-600">Không tải được bản đồ mới: {loiTai}</div>
   if (!cay) return <div className="flex h-full items-center justify-center text-sm text-slate-400">Đang tải bản đồ mới…</div>
@@ -286,6 +296,7 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
 
   return (
     <DemLopCtx.Provider value={demLop}>
+    <DemTestCtx.Provider value={demTest}>
     <div className="flex h-full min-h-0 flex-col">
       {/* Đầu màn: khối · CHỦ ĐỀ (dropdown, mỗi màn 1 chủ đề) · bản đồ cũ · tiến độ */}
       {/* MỘT dòng ở mọi khối (Thùy 17/10: K6 gãy dòng, K7 không): nút giữ cỡ, chỉ chữ tiến độ co lại */}
@@ -348,7 +359,7 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
         )}
         <span className={`ml-auto flex min-w-0 !shrink-[1000] flex-col items-end overflow-hidden text-[11px] leading-tight text-slate-500 max-md:hidden ${khuon === 'bon_tang' ? '' : 'invisible'}`}>
           <span className="max-w-full truncate">Nhóm <b>{tienDo.nhom}</b> · mô tả {tienDo.nhomMoTa} · lý thuyết {tienDo.nhomLt}</span>
-          <span className="max-w-full truncate">Dạng bài <b>{tienDo.db}</b> · mô tả {tienDo.dbMoTa} · lý thuyết {tienDo.dbLt} · ví dụ {tienDo.dbVd} · trên lớp {tienDo.dbLop}</span>
+          <span className="max-w-full truncate">Dạng bài <b>{tienDo.db}</b> · mô tả {tienDo.dbMoTa} · lý thuyết {tienDo.dbLt} · ví dụ {tienDo.dbVd} · trên lớp {tienDo.dbLop}{tn.khoTest ? <> · <span className="text-amber-700">Kho Test {tienDo.dbTest}</span></> : null}</span>
         </span>
       </div>
       {/* Khớp bản đồ cũ — luật: mọi câu phải thuộc 1 dạng bài. Khối xong khi cả 2 số về 0. */}
@@ -491,6 +502,7 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
 
       {khoMo && <KhoModal mo={khoMo} khoi={khoi} cay={cay} onDong={() => setKhoMo(null)} onDaDoi={() => void napLai()} onDoi={setKhoMo} />}
       {lopMo && <KhoTrenLopModal dangBaiId={lopMo.id} ten={lopMo.ten} onDong={(doi) => { setLopMo(null); if (doi) demLopTheoDang(khoi).then(setDemLop).catch(() => {}) }} />}
+      {testMo && <KhoTestModal loai={testMo.loai} id={testMo.id} ten={testMo.ten} onDong={(doi) => { setTestMo(null); if (doi) napDemTest() }} />}
       {lt && (
         <LyThuyetModal key={`${lt.loai}:${lt.id}:${lt.lan}`} ma={lt.id} ten={`${lt.loai === 'db_vd' ? 'Ví dụ' : 'Lý thuyết'} — ${lt.ten}`} current={lt.current}
           api={lt.loai === 'nhom' ? lyThuyetNhomApi : lt.loai === 'db_lt' ? lyThuyetDangBaiApi : viDuDangBaiApi}
@@ -505,6 +517,7 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
           )} />
       )}
     </div>
+    </DemTestCtx.Provider>
     </DemLopCtx.Provider>
   )
 }
@@ -683,6 +696,7 @@ function CardDangBai(p: {
   const { n, d, sang, vung, lam } = p
   const l = useContext(DemLopCtx)[d.id]
   const soLop = l ? l.giang + l.luyen : 0
+  const soTest = demCuaDangBai(useContext(DemTestCtx), d.id)?.so ?? 0
   return (
     <div draggable onDragStart={(e) => p.batDauKeo(e, { loai: 'dang_bai', id: d.id, nhomId: n.id })} onDragEnd={p.ketThucKeo}
       {...vung(`d:${d.id}`, (k) => (k.loai === 'dang_bai' && k.id !== d.id) || k.loai === 'dang_cu', (k) => {
@@ -709,8 +723,9 @@ function CardDangBai(p: {
             title="Mở KHO: các câu thuộc dạng bài này" className="shrink-0 rounded bg-white px-1.5 text-[10.5px] font-semibold text-violet-700 ring-1 ring-violet-200 hover:bg-violet-100">📚 {d.so_cau}</button>
         )}
         <BadgeLop d={d} />
+        <BadgeTest d={d} />
         <MucHe d={d} lam={lam} />
-        <span className="ml-auto"><DauTienDo moTa={!!d.mo_ta.trim()} noiDung={d.co_ly_thuyet} nhanNoiDung="lý thuyết" noiDung2={d.co_vi_du} nhanNoiDung2="ví dụ" lop={tinhNangBdm().khoLop ? soLop : undefined} /></span>
+        <span className="ml-auto"><DauTienDo moTa={!!d.mo_ta.trim()} noiDung={d.co_ly_thuyet} nhanNoiDung="lý thuyết" noiDung2={d.co_vi_du} nhanNoiDung2="ví dụ" lop={tinhNangBdm().khoLop ? soLop : undefined} test={tinhNangBdm().khoTest ? soTest : undefined} /></span>
       </span>
     </div>
   )
@@ -736,6 +751,15 @@ function BadgeLop({ d }: { d: BdmDangBai }) {
       title={`Kho trên lớp: ${n.giang} bài giảng · ${n.luyen} luyện trên lớp`} className="shrink-0 rounded bg-white px-1.5 text-[10.5px] font-semibold text-teal-700 ring-1 ring-teal-200 hover:bg-teal-50">🏫 {n.giang + n.luyen}</button>
   )
 }
+// Chip Kho Test trên thẻ dạng bài — chỉ hiện khi đã có bài (như 🏫); dạng chưa có thì mở từ khung chi tiết dạng bài.
+function BadgeTest({ d }: { d: BdmDangBai }) {
+  const n = demCuaDangBai(useContext(DemTestCtx), d.id)
+  if (!tinhNangBdm().khoTest || !n?.so) return null
+  return (
+    <button onClick={(e) => { e.stopPropagation(); moTest({ loai: 'dang_bai', id: d.id, ten: d.ten }) }} draggable={false}
+      title={`Kho Test: ${n.so} câu / họ câu (${n.so_chon} do người chọn)`} className="shrink-0 rounded bg-white px-1.5 text-[10.5px] font-semibold text-amber-700 ring-1 ring-amber-200 hover:bg-amber-50">🎯 {n.so}</button>
+  )
+}
 
 // Chấm tiến độ: mô tả · lý thuyết/ví dụ — xám = chưa có
 // ════════════════════════════════════════════════════════════════════════════
@@ -749,6 +773,7 @@ function ThanhDuyetDangBai({ chuoi, buoc, roiDuoc, onDi, onLuuMoTa }: {
   const laVd = buoc % 2 === 1
   const l = useContext(DemLopCtx)[c.d.id]
   const soLop = l ? l.giang + l.luyen : 0
+  const soTest = demCuaDangBai(useContext(DemTestCtx), c.d.id)?.so ?? 0
   const tong = chuoi.length * 2
   const di = (b: number) => { if (b >= 0 && b < tong && b !== buoc && roiDuoc()) onDi(b) }
   const [moTa, setMoTa] = useState(c.d.mo_ta)
@@ -789,7 +814,7 @@ function ThanhDuyetDangBai({ chuoi, buoc, roiDuoc, onDi, onLuuMoTa }: {
         <input value={moTa} onChange={(e) => setMoTa(e.target.value)} onBlur={() => { if (moTa.trim() !== c.d.mo_ta.trim()) onLuuMoTa(c.d.id, moTa.trim()) }}
           placeholder="— chưa có mô tả nhận biết (gõ để thêm, rời ô là lưu)"
           className={`${inp} h-8 min-w-0 flex-1 text-[13px] ${c.d.mo_ta.trim() ? '' : 'border-amber-300 bg-amber-50'}`} />
-        <div className="flex shrink-0 gap-3">{cham(!!c.d.mo_ta.trim(), 'mô tả')}{cham(c.d.co_ly_thuyet, 'lý thuyết')}{cham(c.d.co_vi_du, 'ví dụ')}{tinhNangBdm().khoLop && cham(!!soLop, 'kho trên lớp')}</div>
+        <div className="flex shrink-0 gap-3">{cham(!!c.d.mo_ta.trim(), 'mô tả')}{cham(c.d.co_ly_thuyet, 'lý thuyết')}{cham(c.d.co_vi_du, 'ví dụ')}{tinhNangBdm().khoLop && cham(!!soLop, 'kho trên lớp')}{tinhNangBdm().khoTest && cham(!!soTest, 'Kho Test')}</div>
       </div>
     </div>
   )
@@ -809,13 +834,15 @@ function NutChuyenDang({ huong, onBam }: { huong: 'truoc' | 'sau'; onBam: (() =>
 }
 
 // Dạng bài có chấm thứ 4 = KHO TRÊN LỚP (Thùy 27/10 "mỗi dạng bài sẽ có 4 dấu chấm tròn thay vì 3").
-function DauTienDo({ moTa, noiDung, nhanNoiDung, noiDung2, nhanNoiDung2, lop }: { moTa: boolean; noiDung: boolean; nhanNoiDung: string; noiDung2?: boolean; nhanNoiDung2?: string; lop?: number }) {
+// Chấm thứ 5 = KHO TEST (Thùy 01/12, mockup docs/mockup-kho-test.html) — chỉ môn có Kho Test.
+function DauTienDo({ moTa, noiDung, nhanNoiDung, noiDung2, nhanNoiDung2, lop, test }: { moTa: boolean; noiDung: boolean; nhanNoiDung: string; noiDung2?: boolean; nhanNoiDung2?: string; lop?: number; test?: number }) {
   return (
     <span className="flex shrink-0 gap-0.5">
       <span title={moTa ? 'Đã có mô tả' : 'Chưa có mô tả'} className={`h-2 w-2 rounded-full ${moTa ? 'bg-emerald-400' : 'bg-slate-300'}`} />
       <span title={noiDung ? `Đã có ${nhanNoiDung}` : `Chưa có ${nhanNoiDung}`} className={`h-2 w-2 rounded-full ${noiDung ? 'bg-sky-400' : 'bg-slate-300'}`} />
       {nhanNoiDung2 && <span title={noiDung2 ? `Đã có ${nhanNoiDung2}` : `Chưa có ${nhanNoiDung2}`} className={`h-2 w-2 rounded-full ${noiDung2 ? 'bg-violet-400' : 'bg-slate-300'}`} />}
       {lop !== undefined && <span title={lop ? `Kho trên lớp: ${lop} câu` : 'Chưa có câu kho trên lớp'} className={`h-2 w-2 rounded-full ${lop ? 'bg-teal-500' : 'bg-slate-300'}`} />}
+      {test !== undefined && <span title={test ? `Kho Test: ${test} câu / họ câu` : 'Chưa có bài trong Kho Test'} className={`h-2 w-2 rounded-full ${test ? 'bg-amber-500' : 'bg-slate-300'}`} />}
     </span>
   )
 }
@@ -1034,6 +1061,7 @@ function ChiTiet(p: {
       <span>📚 Kho câu</span><span className="text-[11.5px] font-normal">{d.so_cau > 0 ? `${d.so_cau} câu (kể cả bản sao) — bấm để xem` : 'chưa có câu nào thuộc dạng bài này'}</span>
     </button>
     {tinhNangBdm().khoLop && <NutKhoLop d={d} />}
+    {tinhNangBdm().khoTest && <NutKhoTest d={d} />}
     {HIEN_KHOP_CU && <DangCuChiTiet ds={d.dang_cu} chuaGan={0} truongHop="① mọi câu tự về dạng bài này (nếu dạng cũ chỉ gắn đúng chỗ này)"
       onGo={goCu({ dangBai: d.id })} />}
     <ChonDich nhan="⇄ Chuyển sang nhóm khác" moTa="Hoặc kéo card thả vào box nhóm khác (cùng chuyên đề)."
@@ -1055,6 +1083,16 @@ function NutKhoLop({ d }: { d: BdmDangBai }) {
       className="flex flex-col items-start rounded-md border border-teal-200 bg-teal-50 px-3 py-2 text-[13px] font-semibold text-teal-700 hover:bg-teal-100">
       <span>🏫 Kho trên lớp</span>
       <span className="text-[11.5px] font-normal">{n && n.giang + n.luyen ? `${n.giang} bài giảng · ${n.luyen} luyện trên lớp — bấm để soạn` : 'chưa có — bấm để thêm bài giảng / luyện trên lớp'}</span>
+    </button>
+  )
+}
+function NutKhoTest({ d }: { d: BdmDangBai }) {
+  const n = demCuaDangBai(useContext(DemTestCtx), d.id)
+  return (
+    <button onClick={() => moTest({ loai: 'dang_bai', id: d.id, ten: d.ten })}
+      className="flex flex-col items-start rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-[13px] font-semibold text-amber-700 hover:bg-amber-100">
+      <span>🎯 Kho Test</span>
+      <span className="text-[11.5px] font-normal">{n?.so ? `${n.so} câu / họ câu (${n.so_chon} do người chọn) — bấm để xem` : 'chưa có — bấm để chọn bài tiêu biểu cho ET · MT'}</span>
     </button>
   )
 }
@@ -1450,6 +1488,45 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
   const [dang, setDang] = useState(true)
   const [loi, setLoi] = useState<string | null>(null)
   const [tb, setTb] = useState<string | null>(null)
+  // ── KHO TEST (Thùy 01/12, spec-kho-cau-hoi §16): dấu ★ + nút ☆ / ★ trên câu GỐC của trang đang hiện. Dấu hỏi DB một lượt cho các mã
+  // chưa hỏi (fn_kho_test_cua_ma — kèm quyền + lý do chưa cho vào được); cho vào / bỏ ra đổi dấu cả họ ⇒ hỏi lại dấu cả trang.
+  const coTest = tinhNangBdm().khoTest
+  const khoHoi = mo.hinh ? 'hinh_hoc' as const : 'toan' as const
+  const [dauTest, setDauTest] = useState<Map<string, DauTest>>(new Map())
+  const daHoi = useRef<Set<string>>(new Set())
+  useEffect(() => {
+    if (!coTest) return
+    const thieu = rows.map((r) => r.ma_cau).filter((m) => !daHoi.current.has(m)).slice(0, 500)
+    if (!thieu.length) return
+    thieu.forEach((m) => daHoi.current.add(m))
+    dauKhoTest(khoHoi, thieu).then((m) => setDauTest((p) => { const n = new Map(p); m.forEach((v, k) => n.set(k, v)); return n })).catch(() => { /* dấu chỉ để xem — lỗi thì thôi */ })
+  }, [rows]) // eslint-disable-line react-hooks/exhaustive-deps
+  const doiTest = async (r: KhoCauRow, bat: boolean) => {
+    const d = dauTest.get(r.ma_cau); if (!d) return
+    try {
+      const kq = await ganKhoTest(d.kho, [r.ma_cau], bat)
+      if (kq.loi.length) { setLoi(kq.loi.map((x) => `${x.ma}: ${x.loi}`).join(' · ')); return }
+      setDauTest(await dauKhoTest(khoHoi, rows.map((x) => x.ma_cau).slice(0, 500)))
+      setTb(bat ? `Đã cho ${r.bai_y ?? r.ma_cau} vào Kho Test (kèm bản sao)` : `Đã bỏ ${r.bai_y ?? r.ma_cau} ra khỏi Kho Test`); setTimeout(() => setTb(null), 2500)
+    } catch (e) { setLoi(e instanceof Error ? e.message : String(e)) }
+  }
+  const dauCauTest = (r: KhoCauRow): ReactNode => {
+    const d = coTest ? dauTest.get(r.ma_cau) : undefined
+    if (!d) return null
+    const co = laCauTest(d)
+    return (<>
+      {co && <span title={d.chon ? 'Người chọn vào Kho Test (cả họ gốc–bản sao)' : 'Tự vào Kho Test vì đã nằm trong một bài test'}
+        className="rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10.5px] font-semibold text-amber-700">★ Kho Test{d.chon ? '' : ' · từ bài test'}</span>}
+      {d.duoc_sua && r.la_goc && (co
+        ? <button onClick={() => void doiTest(r, false)} title="Bỏ ra khỏi Kho Test — câu về lại kho bài tập" className="rounded border border-amber-300 bg-amber-50 px-1.5 py-0.5 text-[11px] font-semibold text-amber-700 hover:bg-amber-100">★ Bỏ ra</button>
+        : <button onClick={() => void doiTest(r, true)} disabled={!!d.loi} title={d.loi ? `Chưa cho vào được: ${d.loi}` : 'Cho vào Kho Test — cả câu gốc và bản sao; câu rời kho luyện của học sinh'}
+            className="rounded border border-amber-200 bg-white px-1.5 py-0.5 text-[11px] font-medium text-amber-700 hover:bg-amber-50 disabled:opacity-40">☆ Kho Test</button>)}
+    </>)
+  }
+  const dauThe = (r: KhoCauRow): { tick?: ReactNode; nhan?: ReactNode } => {
+    const x = dauNhan(r), t = dauCauTest(r)
+    return { tick: x.tick, nhan: x.nhan || t ? <>{x.nhan}{t}</> : undefined }
+  }
   const [chuyen, setChuyen] = useState<KhoCauRow | null>(null)   // câu đang chọn dạng bài đích
   // ✎ Sửa (Thùy 08/11 "kho câu cần cho sửa") — mở đúng màn sửa có sẵn: CauModal (câu thường) · DungSaiModal (Đúng/Sai)
   const [sua, setSua] = useState<{ cau: CauHoi; tbl: string } | null>(null)
@@ -1562,10 +1639,10 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
           {!dang && !loi && rows.length === 0 && <div className="py-10 text-center text-[13px] text-slate-400">{nhanBat.length ? 'Không bài nào có đủ các nhãn đang bật.' : `Không có câu nào${loc !== 'tat_ca' ? ' ở bộ lọc này' : ''}.`}</div>}
           {/* Hình–Học bài nhiều ý (Thùy 09/11): các ý CÙNG BÀI đứng liền nhau (DB xếp sẵn) ⇒ gom 1 thẻ kiểu kho Hình–Luyện; câu thường như cũ */}
           {gomBaiY(rows).map((g) => g.length > 1 || g[0].bai_y
-            ? <BaiYKho key={g[0].bai_y + ':' + g[0].ma_cau} ys={g} {...dauNhan(g[0])} onXoa={(r, ca) => void xoa(r, ca)} onDuyet={(r, d) => void doiDuyet(r, d)} onSua={(r) => void moSua(r)}
+            ? <BaiYKho key={g[0].bai_y + ':' + g[0].ma_cau} ys={g} {...dauThe(g[0])} onXoa={(r, ca) => void xoa(r, ca)} onDuyet={(r, d) => void doiDuyet(r, d)} onSua={(r) => void moSua(r)}
               onThemY={async (baiY, cauHoi, daBiet, sau) => { try { await themYVaoBai(baiY, cauHoi, daBiet, sau); setTb('Đã thêm ý mới'); setTimeout(() => setTb(null), 2500); tai(0); onDaDoi(); return true } catch (e) { setLoi(e instanceof Error ? e.message : String(e)); return false } }}
               onDoiThuTu={async (baiY, ds) => { try { await doiThuTuYCuaBai(baiY, ds); tai(0); onDaDoi() } catch (e) { setLoi(e instanceof Error ? e.message : String(e)) } }} />
-            : <CauKho key={g[0].ma_cau} r={g[0]} {...dauNhan(g[0])} nhom={mo.loai === 'nhom'} onChuyen={mo.loai === 'dung_sai' || g[0].loai_cau === 'dung_sai' ? undefined : () => setChuyen(g[0])} onXoa={(ca) => void xoa(g[0], ca)} onDuyet={(d) => void doiDuyet(g[0], d)} onSua={() => void moSua(g[0])} />)}
+            : <CauKho key={g[0].ma_cau} r={g[0]} {...dauThe(g[0])} nhom={mo.loai === 'nhom'} onChuyen={mo.loai === 'dung_sai' || g[0].loai_cau === 'dung_sai' ? undefined : () => setChuyen(g[0])} onXoa={(ca) => void xoa(g[0], ca)} onDuyet={(d) => void doiDuyet(g[0], d)} onSua={() => void moSua(g[0])} />)}
           {dang && <div className="py-3 text-center text-[12.5px] text-slate-400">Đang tải…</div>}
           {!dang && rows.length < tong && (
             <button onClick={() => tai(rows.length)} className="mx-auto block rounded-md border border-slate-300 bg-white px-4 py-1.5 text-[12.5px] font-medium text-slate-700 hover:border-indigo-300">Tải thêm {Math.min(TRANG, tong - rows.length)} câu</button>
