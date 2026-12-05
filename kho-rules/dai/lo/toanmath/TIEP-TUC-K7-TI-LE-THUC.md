@@ -5,7 +5,7 @@
 ## ✅ 05/12 — ĐÃ NẠP DB kết quả phân dạng K7 (Thùy: "Nạp, ax+b=c về 798")
 
 - **Ghi:** 733 gán dạng (`nguon='ai'`) · 115 đề xuất mức vừa (`dai_bdm_de_xuat`) · 88 thiếu dạng (`dai_bdm_cau_thieu_dang`). DB tự duyệt thêm **662 câu**. Đọc lại: 0 gán lệch kết quả. 33 câu người đã gán trong ngày 04–05/12 được giữ nguyên (không đè). Danh sách mã để truy / hoàn tác: `b3/k7-dt0312m/nap-0512.json` (xoá gán KHÔNG tự bỏ duyệt).
-- 12 câu ax+b=c máy xếp NDB00429 đã chuyển NDB00798 trước khi nạp. **ĐÃ CHỐT (Thùy 05/12: "Giữ NDB00798"): tìm x dạng ax+b=c ⇒ NDB00798.** Chưa sửa: sáng 05/12 có người gán T107000000967 (`3x−1,5=7,8`) và 968 (`2x−3/4=1/2`) vào **NDB00429** — ngược lệnh này. Ba câu người gán 21/10 (108, 158, 289) thì ở NDB00798.
+- 12 câu ax+b=c máy xếp NDB00429 đã chuyển NDB00798 trước khi nạp. **ĐÃ CHỐT (Thùy 05/12: "Giữ NDB00798"): tìm x dạng ax+b=c ⇒ NDB00798.** Đã chuyển 2 câu sang NDB00798 (Thùy: "Chuyển 2 câu", giữ `nguon='nguoi'`); trước đó sáng 05/12 có người gán T107000000967 (`3x−1,5=7,8`) và 968 (`2x−3/4=1/2`) vào **NDB00429** — ngược lệnh này. Ba câu người gán 21/10 (108, 158, 289) thì ở NDB00798.
 - Độ khớp thêm một mẫu độc lập: trong 32 câu máy mức cao mà người vừa gán tay, trùng 27.
 - Đề lỗi: T107000000949 (A không chia hết cho 13) · T1070000001302 (thiếu yêu cầu).
 - **Còn lại:** duyệt 115 đề xuất vừa · 88 câu thiếu dạng (chủ yếu thống kê) · 684 đề xuất mức cao của lượt đẩy 01/12 chưa thành gán · mô tả NDB00883 ("không có cộng trừ") trái ví dụ · mẫu 90 câu: mức cao đúng 66/75.
