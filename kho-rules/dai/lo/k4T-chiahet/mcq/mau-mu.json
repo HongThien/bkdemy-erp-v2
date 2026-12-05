@@ -1,0 +1,658 @@
+[
+ {
+  "stt": 1,
+  "de": "Tìm số $\\overline{a561b}$ thỏa mãn điều kiện đồng thời chia hết cho cả 2 ; 5 và 9.",
+  "A": "$55610$",
+  "B": "$65612$",
+  "C": "$65610$",
+  "D": "$35610$"
+ },
+ {
+  "stt": 2,
+  "de": "Tìm số lớn nhất có dạng $\\overline{2a0b}$ chia hết cho cả 2 ; 3 và 5.",
+  "A": "$2805$",
+  "B": "$2905$",
+  "C": "$2100$",
+  "D": "$2700$"
+ },
+ {
+  "stt": 3,
+  "de": "Tìm số $\\overline{3a10b}$ thỏa mãn điều kiện đồng thời chia hết cho cả 2 ; 5 và 9.",
+  "A": "$35100$",
+  "B": "$34100$",
+  "C": "$35102$",
+  "D": "$32100$"
+ },
+ {
+  "stt": 4,
+  "de": "Tìm số $\\overline{50ab}$ chia hết cho cả 5 và 9, biết chữ số hàng đơn vị của số đó khác 0.",
+  "A": "$5076$",
+  "B": "$5085$",
+  "C": "$5084$",
+  "D": "$5055$"
+ },
+ {
+  "stt": 5,
+  "de": "Tìm chữ số $a$ để số $\\overline{7591a}$ chia hết cho cả 3 và 4.",
+  "A": "$a=5$",
+  "B": "$a=8$",
+  "C": "$a=3$",
+  "D": "$a=2$"
+ },
+ {
+  "stt": 6,
+  "de": "Thay chữ số thích hợp vào dấu $*$ để số $\\overline{1802*}$ chia hết cho 6.",
+  "A": "$18024$",
+  "B": "$18022$",
+  "C": "$18025$",
+  "D": "$18026$"
+ },
+ {
+  "stt": 7,
+  "de": "Tìm chữ số $a$ để số $\\overline{79a7}$ chia hết cho 9.",
+  "A": "$a=1$",
+  "B": "$a=4$",
+  "C": "$a=5$",
+  "D": "$a=6$"
+ },
+ {
+  "stt": 8,
+  "de": "Cho biết $24\\times 25\\times 26\\times 27\\times 28=\\overline{11*93600}$. Không thực hiện phép tính, hãy tìm giá trị của chữ số $*$.",
+  "A": "$14$",
+  "B": "$7$",
+  "C": "$8$",
+  "D": "$6$"
+ },
+ {
+  "stt": 9,
+  "de": "Từ bốn chữ số 0 ; 4 ; 5 ; 6, hãy viết số bé nhất có bốn chữ số khác nhau chia hết cho 6.",
+  "A": "$4065$",
+  "B": "$4056$",
+  "C": "$6540$",
+  "D": "$4506$"
+ },
+ {
+  "stt": 10,
+  "de": "Tìm tất cả các chữ số $a$ để số $\\overline{74659a}$ chia hết cho 4.",
+  "A": "$a=0$ ; $a=4$ ; $a=8$",
+  "B": "$a=2$",
+  "C": "$a=0$ ; $a=2$ ; $a=6$",
+  "D": "$a=2$ ; $a=6$"
+ },
+ {
+  "stt": 11,
+  "de": "Viết thêm vào bên trái và bên phải số 7064 mỗi bên một chữ số để được số lớn nhất chia hết cho 15. Tìm số sau khi viết thêm.",
+  "A": "$970645$",
+  "B": "$870645$",
+  "C": "$570645$",
+  "D": "$970644$"
+ },
+ {
+  "stt": 12,
+  "de": "Tìm số bé nhất có dạng $\\overline{8x7y}$ chia hết cho 6.",
+  "A": "$8172$",
+  "B": "$8976$",
+  "C": "$8070$",
+  "D": "$8076$"
+ },
+ {
+  "stt": 13,
+  "de": "Không thực hiện phép chia, hãy tìm số dư của phép chia $72562:9$.",
+  "A": "$1$",
+  "B": "$2$",
+  "C": "$22$",
+  "D": "$4$"
+ },
+ {
+  "stt": 14,
+  "de": "Tìm số $\\overline{51ab}$ thỏa mãn điều kiện: chia cho 2 dư 1, chia cho 5 dư 1 và chia cho 9 dư 4.",
+  "A": "$5151$",
+  "B": "$5159$",
+  "C": "$5116$",
+  "D": "$5161$"
+ },
+ {
+  "stt": 15,
+  "de": "Biết số $\\overline{8a543}$ chia cho 9 dư 1. Tìm chữ số $a$.",
+  "A": "$a=8$",
+  "B": "$a=5$",
+  "C": "$a=7$",
+  "D": "$a=9$"
+ },
+ {
+  "stt": 16,
+  "de": "Tìm số lớn nhất có dạng $\\overline{5x34y}$, biết số đó chia hết cho 6 và chia cho 5 dư 3.",
+  "A": "$59343$",
+  "B": "$57348$",
+  "C": "$59348$",
+  "D": "$51348$"
+ },
+ {
+  "stt": 17,
+  "de": "Tìm số tự nhiên bé nhất khác 1 sao cho khi chia số đó cho 2; 3; 5 đều dư 1.",
+  "A": "$7$",
+  "B": "$30$",
+  "C": "$61$",
+  "D": "$31$"
+ },
+ {
+  "stt": 18,
+  "de": "Tìm số tự nhiên lớn nhất có ba chữ số sao cho khi chia số đó cho 2; 5; 7 có số dư lần lượt là 1; 4; 6.",
+  "A": "$979$",
+  "B": "$999$",
+  "C": "$909$",
+  "D": "$139$"
+ },
+ {
+  "stt": 19,
+  "de": "Tìm số tự nhiên có hai chữ số, biết nếu viết thêm chữ số 2 vào bên trái số đó thì được số mới gấp 6 lần số đã cho.",
+  "A": "$40$",
+  "B": "$80$",
+  "C": "$39$",
+  "D": "$38$"
+ },
+ {
+  "stt": 20,
+  "de": "Tìm một số có hai chữ số, biết rằng nếu viết thêm vào bên trái số đó một chữ số 4 thì được số mới mà tổng của số đã cho và số mới là 590.",
+  "A": "$96$",
+  "B": "$95$",
+  "C": "$94$",
+  "D": "$93$"
+ },
+ {
+  "stt": 21,
+  "de": "Tìm một số tự nhiên có hai chữ số, biết nếu viết thêm chữ số 0 vào bên phải số đó thì số đó tăng thêm 126 đơn vị.",
+  "A": "$28$",
+  "B": "$15$",
+  "C": "$14$",
+  "D": "$13$"
+ },
+ {
+  "stt": 22,
+  "de": "Tìm một số tự nhiên có hai chữ số, biết nếu viết thêm chữ số 1 vào bên phải số đó thì được số mới mà tổng của số mới và số đã cho là 1068.",
+  "A": "$98$",
+  "B": "$95$",
+  "C": "$96$",
+  "D": "$97$"
+ },
+ {
+  "stt": 23,
+  "de": "Tìm một số tự nhiên có hai chữ số, biết nếu viết thêm chữ số 8 vào bên trái số đó ta được số thứ nhất, viết thêm chữ số 8 vào bên phải số đó ta được số thứ hai, và số thứ nhất hơn số thứ hai 234 đơn vị.",
+  "A": "$62$",
+  "B": "$61$",
+  "C": "$60$",
+  "D": "$63$"
+ },
+ {
+  "stt": 24,
+  "de": "Tìm số tự nhiên có ba chữ số, biết nếu viết thêm chữ số 6 vào bên trái số đó thì được số mới gấp 61 lần số đã cho.",
+  "A": "$101$",
+  "B": "$100$",
+  "C": "$102$",
+  "D": "$200$"
+ },
+ {
+  "stt": 25,
+  "de": "Tìm một số có ba chữ số, biết rằng nếu viết thêm vào bên trái số đó một chữ số 3 thì được số mới mà tổng của số đã cho và số mới là 4842.",
+  "A": "$922$",
+  "B": "$920$",
+  "C": "$921$",
+  "D": "$923$"
+ },
+ {
+  "stt": 26,
+  "de": "Tìm một số tự nhiên có ba chữ số, biết nếu viết thêm chữ số 1 vào bên phải số đó thì số đó tăng thêm 7795 đơn vị.",
+  "A": "$867$",
+  "B": "$864$",
+  "C": "$865$",
+  "D": "$866$"
+ },
+ {
+  "stt": 27,
+  "de": "Tìm một số tự nhiên có ba chữ số, biết nếu viết thêm chữ số 1 vào bên phải số đó thì được số mới mà tổng của số mới và số đã cho là 7712.",
+  "A": "$701$",
+  "B": "$700$",
+  "C": "$699$",
+  "D": "$702$"
+ },
+ {
+  "stt": 28,
+  "de": "Tìm một số tự nhiên có ba chữ số, biết nếu viết thêm chữ số 9 vào bên trái số đó ta được số thứ nhất, viết thêm chữ số 9 vào bên phải số đó ta được số thứ hai, và số thứ nhất hơn số thứ hai 5913 đơn vị.",
+  "A": "$343$",
+  "B": "$342$",
+  "C": "$341$",
+  "D": "$340$"
+ },
+ {
+  "stt": 29,
+  "de": "Tìm một số tự nhiên có hai chữ số, biết nếu viết thêm chữ số 2 vào giữa hai chữ số của số đó ta được số mới bằng 9 lần số phải tìm.",
+  "A": "$26$",
+  "B": "$25$",
+  "C": "$24$",
+  "D": "$23$"
+ },
+ {
+  "stt": 30,
+  "de": "Tìm một số tự nhiên có ba chữ số, biết nếu viết thêm chữ số 0 vào giữa chữ số hàng trăm và chữ số hàng chục của số đó ta được số mới bằng 7 lần số phải tìm.",
+  "A": "$150$",
+  "B": "$300$",
+  "C": "$149$",
+  "D": "$148$"
+ },
+ {
+  "stt": 31,
+  "de": "Tìm một số tự nhiên có hai chữ số, biết nếu viết thêm chữ số 3 vào giữa hai chữ số của số đó thì được số mới mà tổng của số mới và số phải tìm là 484.",
+  "A": "$47$",
+  "B": "$94$",
+  "C": "$46$",
+  "D": "$45$"
+ },
+ {
+  "stt": 32,
+  "de": "Tìm một số tự nhiên có hai chữ số, biết tổng hai chữ số của số đó là 11 và nếu viết thêm chữ số 3 vào giữa hai chữ số của số đó thì được số mới hơn số phải tìm 660 đơn vị.",
+  "A": "$75$",
+  "B": "$74$",
+  "C": "$73$",
+  "D": "$72$"
+ },
+ {
+  "stt": 33,
+  "de": "Tìm một số tự nhiên, biết nếu xoá đi chữ số 3 ở hàng đơn vị của số đó thì được số mới giảm 552 đơn vị so với số ban đầu.",
+  "A": "$1226$",
+  "B": "$614$",
+  "C": "$611$",
+  "D": "$613$"
+ },
+ {
+  "stt": 34,
+  "de": "Tìm một số tự nhiên, biết nếu xoá chữ số hàng đơn vị của số đó thì số đó giảm đi 2717 đơn vị.",
+  "A": "$3018$",
+  "B": "$6036$",
+  "C": "$3017$",
+  "D": "$3016$"
+ },
+ {
+  "stt": 35,
+  "de": "Tìm số tự nhiên có ba chữ số, biết rằng nếu xoá đi chữ số 9 ở hàng trăm của số đó thì số đó giảm đi 16 lần.",
+  "A": "$961$",
+  "B": "$960$",
+  "C": "$959$",
+  "D": "$958$"
+ },
+ {
+  "stt": 36,
+  "de": "Tìm số tự nhiên có bốn chữ số, biết rằng nếu xoá đi chữ số 6 ở hàng nghìn của số đó thì số đó giảm đi 21 lần.",
+  "A": "$6301$",
+  "B": "$6299$",
+  "C": "$6300$",
+  "D": "$6302$"
+ },
+ {
+  "stt": 37,
+  "de": "Tìm một số tự nhiên, biết nếu xoá đi chữ số 0 ở hàng đơn vị của số đó thì được số mới mà tổng của số mới và số ban đầu là 6721.",
+  "A": "$12220$",
+  "B": "$6111$",
+  "C": "$6108$",
+  "D": "$6110$"
+ },
+ {
+  "stt": 38,
+  "de": "Tìm số có ba chữ số, biết nếu gạch chữ số hàng chục ta được số có hai chữ số mà nhân số này với 7 được số ban đầu.",
+  "A": "$210$",
+  "B": "$106$",
+  "C": "$103$",
+  "D": "$105$"
+ },
+ {
+  "stt": 39,
+  "de": "Tìm số có ba chữ số, biết nếu gạch chữ số hàng trăm ta được số có hai chữ số; lấy số ban đầu chia cho số có hai chữ số đó thì được thương là 7 và dư 38.",
+  "A": "$577$",
+  "B": "$576$",
+  "C": "$575$",
+  "D": "$578$"
+ },
+ {
+  "stt": 40,
+  "de": "Tìm số có ba chữ số, biết nếu gạch chữ số hàng trăm ta được số có hai chữ số mà nhân số này với 25 được số ban đầu.",
+  "A": "$626$",
+  "B": "$625$",
+  "C": "$624$",
+  "D": "$623$"
+ },
+ {
+  "stt": 41,
+  "de": "Cho một số tự nhiên có ba chữ số, chữ số hàng đơn vị là 7. Nếu chuyển chữ số 7 đó lên đầu (các chữ số còn lại giữ nguyên thứ tự) thì được số mới hơn số ban đầu 504 đơn vị. Tìm số ban đầu.",
+  "A": "$218$",
+  "B": "$217$",
+  "C": "$216$",
+  "D": "$215$"
+ },
+ {
+  "stt": 42,
+  "de": "Cho một số tự nhiên có bốn chữ số, chữ số hàng đơn vị là 4. Nếu chuyển chữ số 4 đó lên đầu (các chữ số còn lại giữ nguyên thứ tự) thì được số mới kém số ban đầu 207 đơn vị. Tìm số ban đầu.",
+  "A": "$9348$",
+  "B": "$4675$",
+  "C": "$4674$",
+  "D": "$4673$"
+ },
+ {
+  "stt": 43,
+  "de": "Cho một số tự nhiên có năm chữ số, chữ số hàng đơn vị là 9. Nếu chuyển chữ số 9 đó lên đầu (các chữ số còn lại giữ nguyên thứ tự) thì được số mới hơn số ban đầu 11916 đơn vị. Tìm số ban đầu.",
+  "A": "$173518$",
+  "B": "$86760$",
+  "C": "$86757$",
+  "D": "$86759$"
+ },
+ {
+  "stt": 44,
+  "de": "Cho một số tự nhiên có ba chữ số, chữ số hàng đơn vị là 1. Nếu chuyển chữ số 1 đó lên đầu (các chữ số còn lại giữ nguyên thứ tự) thì được số mới. Biết tổng của số mới và số ban đầu là 574, tìm số ban đầu.",
+  "A": "$431$",
+  "B": "$862$",
+  "C": "$430$",
+  "D": "$429$"
+ },
+ {
+  "stt": 45,
+  "de": "Cho một số tự nhiên có bốn chữ số, chữ số hàng đơn vị là 2. Nếu chuyển chữ số 2 đó lên đầu (các chữ số còn lại giữ nguyên thứ tự) thì được số mới. Biết tổng của số mới và số ban đầu là 7623, tìm số ban đầu.",
+  "A": "$5113$",
+  "B": "$5112$",
+  "C": "$5111$",
+  "D": "$5110$"
+ },
+ {
+  "stt": 46,
+  "de": "Tìm số có hai chữ số, biết chữ số hàng chục gấp 2 lần chữ số hàng đơn vị và nếu đổi chỗ hai chữ số cho nhau thì số đó giảm đi 9 đơn vị.",
+  "A": "$42$",
+  "B": "$22$",
+  "C": "$21$",
+  "D": "$20$"
+ },
+ {
+  "stt": 47,
+  "de": "Tìm số có hai chữ số, biết nếu đổi chỗ hai chữ số của số đó cho nhau thì được số mới; lấy số mới chia cho số ban đầu được thương là 2 và dư 2.",
+  "A": "$50$",
+  "B": "$26$",
+  "C": "$23$",
+  "D": "$25$"
+ },
+ {
+  "stt": 48,
+  "de": "Tìm số có ba chữ số có chữ số hàng trăm là 7, biết chữ số hàng đơn vị gấp 7 lần chữ số hàng chục và nếu đổi chỗ chữ số hàng chục với chữ số hàng đơn vị thì số đó tăng thêm 54 đơn vị.",
+  "A": "$717$",
+  "B": "$716$",
+  "C": "$715$",
+  "D": "$718$"
+ },
+ {
+  "stt": 49,
+  "de": "Tìm số có ba chữ số có chữ số hàng chục là 4, biết chữ số hàng trăm gấp 2 lần chữ số hàng đơn vị và nếu đổi chỗ chữ số hàng trăm với chữ số hàng đơn vị thì số đó giảm đi 198 đơn vị.",
+  "A": "$443$",
+  "B": "$442$",
+  "C": "$441$",
+  "D": "$440$"
+ },
+ {
+  "stt": 50,
+  "de": "Tìm một số tự nhiên khác 0, biết số đó bằng 77 lần chữ số hàng đơn vị của nó.",
+  "A": "$770$",
+  "B": "$386$",
+  "C": "$383$",
+  "D": "$385$"
+ },
+ {
+  "stt": 51,
+  "de": "Tìm một số tự nhiên có ba chữ số, biết số đó chia cho tổng các chữ số của nó được thương là 11 và dư 11.",
+  "A": "$374$",
+  "B": "$188$",
+  "C": "$187$",
+  "D": "$186$"
+ },
+ {
+  "stt": 52,
+  "de": "Tìm một số tự nhiên có hai chữ số, biết số đó chia cho tổng các chữ số của nó được thương là 8 (không dư).",
+  "A": "$73$",
+  "B": "$70$",
+  "C": "$71$",
+  "D": "$72$"
+ },
+ {
+  "stt": 53,
+  "de": "Tìm số tự nhiên có hai chữ số, biết số đó chia cho tích các chữ số của nó được thương là 4 và dư 1.",
+  "A": "$13$",
+  "B": "$26$",
+  "C": "$12$",
+  "D": "$11$"
+ },
+ {
+  "stt": 54,
+  "de": "Tìm số tự nhiên có hai chữ số, biết rằng số đó gấp 6 lần tích các chữ số của nó.",
+  "A": "$24$",
+  "B": "$13$",
+  "C": "$12$",
+  "D": "$11$"
+ },
+ {
+  "stt": 55,
+  "de": "Tìm số tự nhiên có hai chữ số, biết số đó bằng 2 lần tích các chữ số của nó cộng thêm 38.",
+  "A": "$62$",
+  "B": "$63$",
+  "C": "$61$",
+  "D": "$60$"
+ },
+ {
+  "stt": 56,
+  "de": "Tìm số $\\overline{abc}$, biết: $\\overline{abc}+\\overline{ab}+a=279$.",
+  "A": "$504$",
+  "B": "$252$",
+  "C": "$253$",
+  "D": "$251$"
+ },
+ {
+  "stt": 57,
+  "de": "Tìm số $\\overline{abcd}$, biết: $\\overline{abcd}+\\overline{abc}+\\overline{ab}+a=4236$.",
+  "A": "$7628$",
+  "B": "$3815$",
+  "C": "$3814$",
+  "D": "$3812$"
+ },
+ {
+  "stt": 58,
+  "de": "Tìm số $\\overline{abcde}$, biết: $\\overline{abcde}+\\overline{abcd}+\\overline{abc}+\\overline{ab}+a=20225$.",
+  "A": "$36408$",
+  "B": "$18203$",
+  "C": "$18202$",
+  "D": "$18204$"
+ },
+ {
+  "stt": 59,
+  "de": "Cho $a$, $b$, $c$ là các chữ số khác nhau thoả mãn: $\\overline{aaa}\\times \\overline{bc}=28416$. Tìm số $\\overline{abc}$.",
+  "A": "$833$",
+  "B": "$832$",
+  "C": "$831$",
+  "D": "$834$"
+ },
+ {
+  "stt": 60,
+  "de": "Cho $a$, $b$ là các chữ số, $a$ bé hơn $b$, thoả mãn: $\\overline{aa}\\times \\overline{bb}=6776$. Tìm số $\\overline{ab}$.",
+  "A": "$79$",
+  "B": "$76$",
+  "C": "$78$",
+  "D": "$77$"
+ },
+ {
+  "stt": 61,
+  "de": "Tìm số $\\overline{ab}$, biết: $a\\times \\overline{ab}=270$.",
+  "A": "$53$",
+  "B": "$52$",
+  "C": "$55$",
+  "D": "$54$"
+ },
+ {
+  "stt": 62,
+  "de": "Cho $a$, $b$, $c$ là các chữ số khác nhau thoả mãn: $\\overline{aa}\\times \\overline{bc}=1925$. Tìm số $\\overline{abc}$.",
+  "A": "$725$",
+  "B": "$726$",
+  "C": "$724$",
+  "D": "$723$"
+ },
+ {
+  "stt": 63,
+  "de": "Cho phép toán:\n$\\begin{array}{r} \\overline{ABC} \\\\ +\\ \\overline{ACB} \\\\ \\hline 888 \\end{array}$\nHãy tính tổng các chữ số $A+B+C$.",
+  "A": "$24$",
+  "B": "$13$",
+  "C": "$12$",
+  "D": "$10$"
+ },
+ {
+  "stt": 64,
+  "de": "Cho phép toán:\n$\\begin{array}{r} \\overline{AB} \\\\ +\\ \\overline{BC} \\\\ +\\ \\overline{CA} \\\\ \\hline 275 \\end{array}$\nHãy tính tổng các chữ số $A+B+C$.",
+  "A": "$50$",
+  "B": "$24$",
+  "C": "$23$",
+  "D": "$25$"
+ },
+ {
+  "stt": 65,
+  "de": "Cho phép toán:\n$\\begin{array}{r} \\overline{ABC} \\\\ +\\ \\overline{BCA} \\\\ +\\ \\overline{CAB} \\\\ \\hline 1665 \\end{array}$\nHãy tính tổng các chữ số $A+B+C$.",
+  "A": "$15$",
+  "B": "$16$",
+  "C": "$14$",
+  "D": "$13$"
+ },
+ {
+  "stt": 66,
+  "de": "Cho phép toán:\n$\\begin{array}{r} \\overline{ABC} \\\\ -\\ \\overline{CBA} \\\\ \\hline 792 \\end{array}$\nHãy tính hiệu $A-C$.",
+  "A": "$16$",
+  "B": "$8$",
+  "C": "$9$",
+  "D": "$7$"
+ },
+ {
+  "stt": 67,
+  "de": "Cho phép toán:\n$\\begin{array}{r} \\overline{AB} \\\\ +\\ \\overline{BA} \\\\ \\hline 55 \\end{array}$\nHãy tính tổng các chữ số $A+B$.",
+  "A": "$10$",
+  "B": "$6$",
+  "C": "$5$",
+  "D": "$3$"
+ },
+ {
+  "stt": 68,
+  "de": "Cho phép toán:\n$\\begin{array}{r} \\overline{ABC} \\\\ +\\ \\overline{BAC} \\\\ \\hline 1558 \\end{array}$\nHãy tính tổng các chữ số $A+B+C$.",
+  "A": "$46$",
+  "B": "$22$",
+  "C": "$21$",
+  "D": "$23$"
+ },
+ {
+  "stt": 69,
+  "de": "Tìm $x$ biết:\n$\\overline{xxxx}-\\overline{xxx}+\\overline{xx}+49=8137$",
+  "A": "$8$",
+  "B": "$9$",
+  "C": "$7$",
+  "D": "$6$"
+ },
+ {
+  "stt": 70,
+  "de": "Tìm $x$ biết:\n$\\overline{xxx}-\\overline{xx}-x-3=492$",
+  "A": "$6$",
+  "B": "$4$",
+  "C": "$3$",
+  "D": "$5$"
+ },
+ {
+  "stt": 71,
+  "de": "Tìm $x$ biết:\n$\\overline{xxx}+\\overline{xx}+x=492$",
+  "A": "$4$",
+  "B": "$8$",
+  "C": "$5$",
+  "D": "$2$"
+ },
+ {
+  "stt": 72,
+  "de": "Tìm $x$ biết:\n$\\overline{xxx}+\\overline{xx}+18=262$",
+  "A": "$4$",
+  "B": "$2$",
+  "C": "$1$",
+  "D": "$3$"
+ },
+ {
+  "stt": 73,
+  "de": "Tìm $x$ biết:\n$\\overline{xxx}-\\overline{xx}+36=536$",
+  "A": "$6$",
+  "B": "$4$",
+  "C": "$5$",
+  "D": "$3$"
+ },
+ {
+  "stt": 74,
+  "de": "Tìm $x$ biết:\n$\\overline{xxxx}+\\overline{xxx}+\\overline{xx}+x=7404$",
+  "A": "$7$",
+  "B": "$5$",
+  "C": "$8$",
+  "D": "$6$"
+ },
+ {
+  "stt": 75,
+  "de": "Tìm $x$ biết:\n$\\overline{xx}+\\overline{xx}+x-25=44$",
+  "A": "$3$",
+  "B": "$6$",
+  "C": "$4$",
+  "D": "$1$"
+ },
+ {
+  "stt": 76,
+  "de": "Tìm $x$ biết:\n$\\overline{xxx}-x-7=543$",
+  "A": "$4$",
+  "B": "$5$",
+  "C": "$3$",
+  "D": "$6$"
+ },
+ {
+  "stt": 77,
+  "de": "Tìm $x$ biết:\n$20250-\\overline{xxx}-\\overline{xx}-x=19266$",
+  "A": "$9$",
+  "B": "$7$",
+  "C": "$8$",
+  "D": "$6$"
+ },
+ {
+  "stt": 78,
+  "de": "Tìm $x$ biết:\n$\\overline{xx}+x+49=133$",
+  "A": "$8$",
+  "B": "$5$",
+  "C": "$6$",
+  "D": "$7$"
+ },
+ {
+  "stt": 79,
+  "de": "Tìm $x$ biết:\n$\\overline{xxx}+\\overline{xx}+x+x+x+36=286$",
+  "A": "$3$",
+  "B": "$2$",
+  "C": "$1$",
+  "D": "$4$"
+ },
+ {
+  "stt": 80,
+  "de": "Tính: $\\overline{abcd}-\\overline{dcba}$, biết:\n$a-d=4$; $c-b=7$",
+  "A": "$3366$",
+  "B": "$6732$",
+  "C": "$3367$",
+  "D": "$3365$"
+ },
+ {
+  "stt": 81,
+  "de": "Tính: $\\overline{abc}-\\overline{cba}$, biết:\n$a-c=1$",
+  "A": "$198$",
+  "B": "$99$",
+  "C": "$100$",
+  "D": "$97$"
+ },
+ {
+  "stt": 82,
+  "de": "Tính: $\\overline{abcde}-\\overline{edcba}$, biết:\n$a-e=8$; $b-d=7$",
+  "A": "$173844$",
+  "B": "$86921$",
+  "C": "$86922$",
+  "D": "$86920$"
+ }
+]

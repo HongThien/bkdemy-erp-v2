@@ -1,0 +1,494 @@
+[
+ {
+  "stt": 1,
+  "ma_cau": "T14T0000002890",
+  "mau": "a-dau-2-5-9",
+  "dap_an": "C"
+ },
+ {
+  "stt": 2,
+  "ma_cau": "T14T0000002891",
+  "mau": "ab-2-3-5-lon-be",
+  "dap_an": "D"
+ },
+ {
+  "stt": 3,
+  "ma_cau": "T14T0000002892",
+  "mau": "ab-2-5-9",
+  "dap_an": "A"
+ },
+ {
+  "stt": 4,
+  "ma_cau": "T14T0000002893",
+  "mau": "ab-5-9-khac0",
+  "dap_an": "B"
+ },
+ {
+  "stt": 5,
+  "ma_cau": "T14T0000002903",
+  "mau": "a-cuoi-3-4",
+  "dap_an": "D"
+ },
+ {
+  "stt": 6,
+  "ma_cau": "T14T0000002904",
+  "mau": "sao-6",
+  "dap_an": "A"
+ },
+ {
+  "stt": 7,
+  "ma_cau": "T14T0000002905",
+  "mau": "a-giua-9",
+  "dap_an": "B"
+ },
+ {
+  "stt": 8,
+  "ma_cau": "T14T0000002994",
+  "mau": "tich-mot-sao",
+  "dap_an": "B"
+ },
+ {
+  "stt": 9,
+  "ma_cau": "T14T0000003013",
+  "mau": "lon-be-bon-chu-so",
+  "dap_an": "B"
+ },
+ {
+  "stt": 10,
+  "ma_cau": "T14T0000002969",
+  "mau": "duoi-4-8-25-125",
+  "dap_an": "D"
+ },
+ {
+  "stt": 11,
+  "ma_cau": "T14T0000002921",
+  "mau": "viet-them-trai-phai",
+  "dap_an": "B"
+ },
+ {
+  "stt": 12,
+  "ma_cau": "T14T0000002922",
+  "mau": "xy-chia-D",
+  "dap_an": "C"
+ },
+ {
+  "stt": 13,
+  "ma_cau": "T14T0000003111",
+  "mau": "tim-so-du",
+  "dap_an": "D"
+ },
+ {
+  "stt": 14,
+  "ma_cau": "T14T0000002944",
+  "mau": "ab-du-2-5-9",
+  "dap_an": "D"
+ },
+ {
+  "stt": 15,
+  "ma_cau": "T14T0000002945",
+  "mau": "a-du-9",
+  "dap_an": "A"
+ },
+ {
+  "stt": 16,
+  "ma_cau": "T14T0000002946",
+  "mau": "xy-6-du5",
+  "dap_an": "B"
+ },
+ {
+  "stt": 17,
+  "ma_cau": "T14T0000003152",
+  "mau": "cung-du-nho-nhat",
+  "dap_an": "D"
+ },
+ {
+  "stt": 18,
+  "ma_cau": "T14T0000003153",
+  "mau": "du-kem-1",
+  "dap_an": "A"
+ },
+ {
+  "stt": 19,
+  "ma_cau": "T14T0000002430",
+  "mau": "trai-gap-2cs",
+  "dap_an": "A"
+ },
+ {
+  "stt": 20,
+  "ma_cau": "T14T0000002431",
+  "mau": "trai-tong-2cs",
+  "dap_an": "B"
+ },
+ {
+  "stt": 21,
+  "ma_cau": "T14T0000002432",
+  "mau": "phai-tang-2cs",
+  "dap_an": "C"
+ },
+ {
+  "stt": 22,
+  "ma_cau": "T14T0000002433",
+  "mau": "phai-tong-2cs",
+  "dap_an": "D"
+ },
+ {
+  "stt": 23,
+  "ma_cau": "T14T0000002434",
+  "mau": "trai-phai-hieu-2cs",
+  "dap_an": "A"
+ },
+ {
+  "stt": 24,
+  "ma_cau": "T14T0000002435",
+  "mau": "trai-gap-3cs",
+  "dap_an": "B"
+ },
+ {
+  "stt": 25,
+  "ma_cau": "T14T0000002436",
+  "mau": "trai-tong-3cs",
+  "dap_an": "C"
+ },
+ {
+  "stt": 26,
+  "ma_cau": "T14T0000002437",
+  "mau": "phai-tang-3cs",
+  "dap_an": "D"
+ },
+ {
+  "stt": 27,
+  "ma_cau": "T14T0000002438",
+  "mau": "phai-tong-3cs",
+  "dap_an": "A"
+ },
+ {
+  "stt": 28,
+  "ma_cau": "T14T0000002439",
+  "mau": "trai-phai-hieu-3cs",
+  "dap_an": "B"
+ },
+ {
+  "stt": 29,
+  "ma_cau": "T14T0000002447",
+  "mau": "giua-gap-2cs",
+  "dap_an": "B"
+ },
+ {
+  "stt": 30,
+  "ma_cau": "T14T0000002454",
+  "mau": "giua-gap-3cs",
+  "dap_an": "A"
+ },
+ {
+  "stt": 31,
+  "ma_cau": "T14T0000002462",
+  "mau": "giua-tong-2cs",
+  "dap_an": "A"
+ },
+ {
+  "stt": 32,
+  "ma_cau": "T14T0000002463",
+  "mau": "giua-hieu-tong-cs",
+  "dap_an": "B"
+ },
+ {
+  "stt": 33,
+  "ma_cau": "T14T0000002489",
+  "mau": "xoa-dv-giam",
+  "dap_an": "D"
+ },
+ {
+  "stt": 34,
+  "ma_cau": "T14T0000002490",
+  "mau": "xoa-dv-an",
+  "dap_an": "A"
+ },
+ {
+  "stt": 35,
+  "ma_cau": "T14T0000002491",
+  "mau": "xoa-dau-giam-lan-3cs",
+  "dap_an": "B"
+ },
+ {
+  "stt": 36,
+  "ma_cau": "T14T0000002492",
+  "mau": "xoa-dau-giam-lan-4cs",
+  "dap_an": "C"
+ },
+ {
+  "stt": 37,
+  "ma_cau": "T14T0000002493",
+  "mau": "xoa-dv-tong",
+  "dap_an": "D"
+ },
+ {
+  "stt": 38,
+  "ma_cau": "T14T0000002513",
+  "mau": "gach-chuc-nhan",
+  "dap_an": "D"
+ },
+ {
+  "stt": 39,
+  "ma_cau": "T14T0000002522",
+  "mau": "gach-tram-chia-du",
+  "dap_an": "A"
+ },
+ {
+  "stt": 40,
+  "ma_cau": "T14T0000002523",
+  "mau": "gach-tram-nhan",
+  "dap_an": "B"
+ },
+ {
+  "stt": 41,
+  "ma_cau": "T14T0000002551",
+  "mau": "chuyen-hieu-3cs",
+  "dap_an": "B"
+ },
+ {
+  "stt": 42,
+  "ma_cau": "T14T0000002552",
+  "mau": "chuyen-hieu-4cs",
+  "dap_an": "C"
+ },
+ {
+  "stt": 43,
+  "ma_cau": "T14T0000002553",
+  "mau": "chuyen-hieu-5cs",
+  "dap_an": "D"
+ },
+ {
+  "stt": 44,
+  "ma_cau": "T14T0000002554",
+  "mau": "chuyen-tong-3cs",
+  "dap_an": "A"
+ },
+ {
+  "stt": 45,
+  "ma_cau": "T14T0000002555",
+  "mau": "chuyen-tong-4cs",
+  "dap_an": "B"
+ },
+ {
+  "stt": 46,
+  "ma_cau": "T14T0000002584",
+  "mau": "doi-gap",
+  "dap_an": "C"
+ },
+ {
+  "stt": 47,
+  "ma_cau": "T14T0000002585",
+  "mau": "doi-chia-du",
+  "dap_an": "D"
+ },
+ {
+  "stt": 48,
+  "ma_cau": "T14T0000002586",
+  "mau": "doi-chuc-dv-3cs",
+  "dap_an": "A"
+ },
+ {
+  "stt": 49,
+  "ma_cau": "T14T0000002587",
+  "mau": "doi-tram-dv-3cs",
+  "dap_an": "B"
+ },
+ {
+  "stt": 50,
+  "ma_cau": "T14T0000002617",
+  "mau": "k-lan-dv",
+  "dap_an": "D"
+ },
+ {
+  "stt": 51,
+  "ma_cau": "T14T0000002644",
+  "mau": "chia-tong-3cs-11",
+  "dap_an": "C"
+ },
+ {
+  "stt": 52,
+  "ma_cau": "T14T0000002649",
+  "mau": "chia-tong-2cs",
+  "dap_an": "D"
+ },
+ {
+  "stt": 53,
+  "ma_cau": "T14T0000002662",
+  "mau": "chia-tich-2cs",
+  "dap_an": "A"
+ },
+ {
+  "stt": 54,
+  "ma_cau": "T14T0000002664",
+  "mau": "k-lan-tich-2cs",
+  "dap_an": "C"
+ },
+ {
+  "stt": 55,
+  "ma_cau": "T14T0000002679",
+  "mau": "cong-tich-2cs",
+  "dap_an": "A"
+ },
+ {
+  "stt": 56,
+  "ma_cau": "T14T0000002708",
+  "mau": "cong-hang-3cs",
+  "dap_an": "B"
+ },
+ {
+  "stt": 57,
+  "ma_cau": "T14T0000002709",
+  "mau": "cong-hang-4cs",
+  "dap_an": "C"
+ },
+ {
+  "stt": 58,
+  "ma_cau": "T14T0000002710",
+  "mau": "cong-hang-5cs",
+  "dap_an": "D"
+ },
+ {
+  "stt": 59,
+  "ma_cau": "T14T0000002736",
+  "mau": "aaa-bc",
+  "dap_an": "B"
+ },
+ {
+  "stt": 60,
+  "ma_cau": "T14T0000002737",
+  "mau": "aa-bb",
+  "dap_an": "C"
+ },
+ {
+  "stt": 61,
+  "ma_cau": "T14T0000002738",
+  "mau": "a-ab",
+  "dap_an": "D"
+ },
+ {
+  "stt": 62,
+  "ma_cau": "T14T0000002739",
+  "mau": "aa-bc",
+  "dap_an": "A"
+ },
+ {
+  "stt": 63,
+  "ma_cau": "T14T0000002765",
+  "mau": "ABC+ACB",
+  "dap_an": "C"
+ },
+ {
+  "stt": 64,
+  "ma_cau": "T14T0000002766",
+  "mau": "AB+BC+CA",
+  "dap_an": "D"
+ },
+ {
+  "stt": 65,
+  "ma_cau": "T14T0000002767",
+  "mau": "ABC+BCA+CAB",
+  "dap_an": "A"
+ },
+ {
+  "stt": 66,
+  "ma_cau": "T14T0000002768",
+  "mau": "ABC-CBA",
+  "dap_an": "B"
+ },
+ {
+  "stt": 67,
+  "ma_cau": "T14T0000002769",
+  "mau": "AB+BA",
+  "dap_an": "C"
+ },
+ {
+  "stt": 68,
+  "ma_cau": "T14T0000002770",
+  "mau": "ABC+BAC",
+  "dap_an": "D"
+ },
+ {
+  "stt": 69,
+  "ma_cau": "T14T0000002792",
+  "mau": "x:xxxx-xxx+xx+c",
+  "dap_an": "A"
+ },
+ {
+  "stt": 70,
+  "ma_cau": "T14T0000002795",
+  "mau": "x:xxx-xx-x-c",
+  "dap_an": "D"
+ },
+ {
+  "stt": 71,
+  "ma_cau": "T14T0000002797",
+  "mau": "x:xxx+xx+x",
+  "dap_an": "A"
+ },
+ {
+  "stt": 72,
+  "ma_cau": "T14T0000002798",
+  "mau": "x:xxx+xx+c",
+  "dap_an": "B"
+ },
+ {
+  "stt": 73,
+  "ma_cau": "T14T0000002799",
+  "mau": "x:xxx-xx+c",
+  "dap_an": "C"
+ },
+ {
+  "stt": 74,
+  "ma_cau": "T14T0000002800",
+  "mau": "x:xxxx+xxx+xx+x",
+  "dap_an": "D"
+ },
+ {
+  "stt": 75,
+  "ma_cau": "T14T0000002801",
+  "mau": "x:xx+xx+x-c",
+  "dap_an": "A"
+ },
+ {
+  "stt": 76,
+  "ma_cau": "T14T0000002802",
+  "mau": "x:xxx-x-c",
+  "dap_an": "B"
+ },
+ {
+  "stt": 77,
+  "ma_cau": "T14T0000002804",
+  "mau": "x:N-xxx-xx-x",
+  "dap_an": "C"
+ },
+ {
+  "stt": 78,
+  "ma_cau": "T14T0000002805",
+  "mau": "x:xx+x+c",
+  "dap_an": "D"
+ },
+ {
+  "stt": 79,
+  "ma_cau": "T14T0000002807",
+  "mau": "x:xxx+xx+x+x+x+c",
+  "dap_an": "B"
+ },
+ {
+  "stt": 80,
+  "ma_cau": "T14T0000002853",
+  "mau": "abcd-dcba",
+  "dap_an": "A"
+ },
+ {
+  "stt": 81,
+  "ma_cau": "T14T0000002854",
+  "mau": "abc-cba",
+  "dap_an": "B"
+ },
+ {
+  "stt": 82,
+  "ma_cau": "T14T0000002855",
+  "mau": "abcde-edcba",
+  "dap_an": "C"
+ }
+]

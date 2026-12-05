@@ -1,0 +1,331 @@
+[
+ {
+  "stt": 1,
+  "chon": "C"
+ },
+ {
+  "stt": 2,
+  "chon": "D"
+ },
+ {
+  "stt": 3,
+  "chon": "A"
+ },
+ {
+  "stt": 4,
+  "chon": "B"
+ },
+ {
+  "stt": 5,
+  "chon": "D"
+ },
+ {
+  "stt": 6,
+  "chon": "A"
+ },
+ {
+  "stt": 7,
+  "chon": "B"
+ },
+ {
+  "stt": 8,
+  "chon": "B"
+ },
+ {
+  "stt": 9,
+  "chon": "B"
+ },
+ {
+  "stt": 10,
+  "chon": "D",
+  "ghi_chu": "tap nghiem [2,6]"
+ },
+ {
+  "stt": 11,
+  "chon": "B"
+ },
+ {
+  "stt": 12,
+  "chon": "C"
+ },
+ {
+  "stt": 13,
+  "chon": "D"
+ },
+ {
+  "stt": 14,
+  "chon": "D"
+ },
+ {
+  "stt": 15,
+  "chon": "A"
+ },
+ {
+  "stt": 16,
+  "chon": "B"
+ },
+ {
+  "stt": 17,
+  "chon": "D"
+ },
+ {
+  "stt": 18,
+  "chon": "A"
+ },
+ {
+  "stt": 19,
+  "chon": "A"
+ },
+ {
+  "stt": 20,
+  "chon": "B"
+ },
+ {
+  "stt": 21,
+  "chon": "C"
+ },
+ {
+  "stt": 22,
+  "chon": "D"
+ },
+ {
+  "stt": 23,
+  "chon": "A"
+ },
+ {
+  "stt": 24,
+  "chon": "B"
+ },
+ {
+  "stt": 25,
+  "chon": "C"
+ },
+ {
+  "stt": 26,
+  "chon": "D"
+ },
+ {
+  "stt": 27,
+  "chon": "A"
+ },
+ {
+  "stt": 28,
+  "chon": "B"
+ },
+ {
+  "stt": 29,
+  "chon": "B"
+ },
+ {
+  "stt": 30,
+  "chon": "A"
+ },
+ {
+  "stt": 31,
+  "chon": "A"
+ },
+ {
+  "stt": 32,
+  "chon": "B"
+ },
+ {
+  "stt": 33,
+  "chon": "D"
+ },
+ {
+  "stt": 34,
+  "chon": "A"
+ },
+ {
+  "stt": 35,
+  "chon": "B"
+ },
+ {
+  "stt": 36,
+  "chon": "C"
+ },
+ {
+  "stt": 37,
+  "chon": "D"
+ },
+ {
+  "stt": 38,
+  "chon": "D"
+ },
+ {
+  "stt": 39,
+  "chon": "A"
+ },
+ {
+  "stt": 40,
+  "chon": "B"
+ },
+ {
+  "stt": 41,
+  "chon": "B"
+ },
+ {
+  "stt": 42,
+  "chon": "C"
+ },
+ {
+  "stt": 43,
+  "chon": "D"
+ },
+ {
+  "stt": 44,
+  "chon": "A"
+ },
+ {
+  "stt": 45,
+  "chon": "B"
+ },
+ {
+  "stt": 46,
+  "chon": "C"
+ },
+ {
+  "stt": 47,
+  "chon": "D"
+ },
+ {
+  "stt": 48,
+  "chon": "A"
+ },
+ {
+  "stt": 49,
+  "chon": "B"
+ },
+ {
+  "stt": 50,
+  "chon": "D"
+ },
+ {
+  "stt": 51,
+  "chon": "C"
+ },
+ {
+  "stt": 52,
+  "chon": "D"
+ },
+ {
+  "stt": 53,
+  "chon": "A"
+ },
+ {
+  "stt": 54,
+  "chon": "C"
+ },
+ {
+  "stt": 55,
+  "chon": "A"
+ },
+ {
+  "stt": 56,
+  "chon": "B"
+ },
+ {
+  "stt": 57,
+  "chon": "C"
+ },
+ {
+  "stt": 58,
+  "chon": "D"
+ },
+ {
+  "stt": 59,
+  "chon": "B"
+ },
+ {
+  "stt": 60,
+  "chon": "C"
+ },
+ {
+  "stt": 61,
+  "chon": "D"
+ },
+ {
+  "stt": 62,
+  "chon": "A"
+ },
+ {
+  "stt": 63,
+  "chon": "C"
+ },
+ {
+  "stt": 64,
+  "chon": "D"
+ },
+ {
+  "stt": 65,
+  "chon": "A"
+ },
+ {
+  "stt": 66,
+  "chon": "B"
+ },
+ {
+  "stt": 67,
+  "chon": "C"
+ },
+ {
+  "stt": 68,
+  "chon": "D"
+ },
+ {
+  "stt": 69,
+  "chon": "A"
+ },
+ {
+  "stt": 70,
+  "chon": "D"
+ },
+ {
+  "stt": 71,
+  "chon": "A"
+ },
+ {
+  "stt": 72,
+  "chon": "B"
+ },
+ {
+  "stt": 73,
+  "chon": "C"
+ },
+ {
+  "stt": 74,
+  "chon": "D"
+ },
+ {
+  "stt": 75,
+  "chon": "A"
+ },
+ {
+  "stt": 76,
+  "chon": "B"
+ },
+ {
+  "stt": 77,
+  "chon": "C"
+ },
+ {
+  "stt": 78,
+  "chon": "D"
+ },
+ {
+  "stt": 79,
+  "chon": "B"
+ },
+ {
+  "stt": 80,
+  "chon": "A"
+ },
+ {
+  "stt": 81,
+  "chon": "B"
+ },
+ {
+  "stt": 82,
+  "chon": "C"
+ }
+]
