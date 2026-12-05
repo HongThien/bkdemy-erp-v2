@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-632 bảng · 43 view · 0 enum · 528 trigger · 2183 function
+634 bảng · 43 view · 0 enum · 528 trigger · 2191 function
 
 ## _app_secrets
 
@@ -5183,7 +5183,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→huy_hieu.mon |  |
+| mon | text |  |  | PK FK→thanh_tuu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -5277,6 +5277,17 @@ END |  |  |
 | sau | jsonb | Y |  |  |  |
 | actor | uuid | Y |  |  |  |
 | ts | timestamp with time zone |  | now() |  |  |
+
+## kho_cau_tag
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| kho | text |  |  | PK | `dai` · `hgt` · `hinh_hoc` · `hinh_luyen` · `dai_lop` · `hinh_hoc_lop` |
+| ma | text |  |  | PK |  |
+| tag | text |  |  | PK |  |
+| mon | text |  |  |  |  |
+| boi | uuid |  |  |  |  |
+| at | timestamp with time zone |  | now() |  |  |
 
 ## kho_de_sau
 
@@ -5421,6 +5432,14 @@ END |  |  |
 | noi_dung | text |  |  |  |  |
 | man | text |  | ''::text |  |  |
 | nguoi | uuid | Y | current_nhan_su_id() | FK→nhan_su.id |  |
+| at | timestamp with time zone |  | now() |  |  |
+
+## kho_nhan_xet_hau_kiem
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| nhan_xet_id | bigint |  |  | PK FK→kho_nhan_xet.id |  |
+| nguoi | uuid |  |  |  |  |
 | at | timestamp with time zone |  | now() |  |  |
 
 ## kho_nhan_xet_xu_ly
@@ -12748,6 +12767,10 @@ WITH luot AS (
 - `_kho_nhanh_cua_dang(p_mon text, p_ma_dang text)` → text
 - `_kho_snapshot_cau(p_bt_id uuid, p_cautbl text, p_lttbl text, p_ma_cau text, p_thu_tu integer, p_ma_cum text DEFAULT NULL::text)` → void
 - `_kho_so_sanh_chuan(p text)` → text
+- `_kho_tag_don_vi(p_kho text, p_ma text, OUT goc text, OUT khoi text, OUT loi text, OUT song boolean, OUT nx_doi_tuong text, OUT nx_mon text, OUT nx_ma text[])` → record
+- `_kho_tag_mon(p_kho text)` → text
+- `_kho_tag_nx(p_doi_tuong text, p_mon text, p_ma text[], p_loai text)` → jsonb
+- `_kho_tag_tien_to(p_loai text)` → text
 - `_kho_ten_dang(p_mon text, p_ma_dang text)` → text
 - `_kho_test_don_vi(p_kho text, p_ma text, OUT goc text, OUT thi text, OUT khoi text, OUT loi text)` → record
 - `_kho_test_mon(p_kho text)` → text
@@ -13868,6 +13891,7 @@ WITH luot AS (
 - `fn_kho_bao_sai_ds(p_trang_thai text DEFAULT 'moi'::text)` → jsonb
 - `fn_kho_bao_sai_quyen(p_ma_cau text)` → boolean
 - `fn_kho_bao_sai_xu_ly(p_ma_cau text, p_hanh_dong text, p_ket_qua text, p_loai text DEFAULT NULL::text, p_ghi_chu text DEFAULT NULL::text, p_kho text DEFAULT NULL::text)` → jsonb
+- `fn_kho_can_lam_lai(p_kho text, p_ma text[], p_loai text, p_bat boolean, p_ghi_chu text DEFAULT NULL::text)` → jsonb
 - `fn_kho_cau_chua_giai(p_mon text, p_khoi text, p_limit integer DEFAULT 500)` → TABLE(ma_cau text, dang_chinh text, ten_dang text, ten_chuyen_de text, khoi text, loai_cau text, noi_dung text, lua_chon jsonb, menh_de jsonb, dap_an text, anh_de text, nguon text, created_at timestamp with time zone, yeu_cau_id uuid, yeu_cau_at timestamp with time zone, yeu_cau_ghi_chu text, yeu_cau_nguoi_giai uuid, yeu_cau_nguoi_giai_ten text, yeu_cau_trang_thai text)
 - `fn_kho_cau_chuyen_kho(p_ma_cau text[], p_kho_dich text)` → jsonb
 - `fn_kho_cau_dang_lech()` → TABLE(kho text, ma_cau text, luu text, dung text)
@@ -13894,6 +13918,9 @@ WITH luot AS (
 - `fn_kho_nhan_xet_trang_thai(p_doi_tuong text, p_mon text DEFAULT NULL::text)` → TABLE(doi_tuong text, mon text, ma text, trang_thai text, ds jsonb)
 - `fn_kho_pham_vi(p_ma_chuyen_de text)` → TABLE(ma_chuyen_de text, khoi text, thu_tu smallint)
 - `fn_kho_sua_tk(p_mon text, p_tu timestamp with time zone, p_den timestamp with time zone DEFAULT now())` → TABLE(khau text, so_cau_duyet bigint, so_cau_nguoi_sua bigint)
+- `fn_kho_tag_cua_ma(p_kho text, p_ma text[])` → TABLE(ma text, kho text, standard boolean, duoc_sua boolean, loi text, giai_lai jsonb, ve_lai jsonb)
+- `fn_kho_tag_da_xem(p_kho text, p_ma text[])` → jsonb
+- `fn_kho_tag_gan(p_kho text, p_ma text[], p_tag text, p_bat boolean)` → jsonb
 - `fn_kho_tbl(p_mon text)` → text
 - `fn_kho_test_cua_ma(p_kho text, p_ma text[])` → TABLE(ma text, kho text, chon boolean, bai_test boolean, duoc_sua boolean, loi text)
 - `fn_kho_test_cua_nut(p_loai text, p_id text)` → jsonb
@@ -14850,6 +14877,9 @@ WITH luot AS (
 | huy_hieu_thang_sao | huy_hieu_thang_sao_sao_check | `CHECK (((sao >= 1) AND (sao <= 5)))` |
 | kho_cau_chuyen_kho | kho_cau_chuyen_kho_check | `CHECK ((kho_cu <> kho_moi))` |
 | kho_cau_chuyen_kho | kho_cau_chuyen_kho_mon_check | `CHECK ((mon <> ''::text))` |
+| kho_cau_tag | kho_cau_tag_ma_check | `CHECK ((btrim(ma) <> ''::text))` |
+| kho_cau_tag | kho_cau_tag_mon_check | `CHECK ((mon <> ''::text))` |
+| kho_cau_tag | kho_cau_tag_tag_check | `CHECK ((tag = 'standard'::text))` |
 | kho_de_sau | kho_de_sau_ma_check | `CHECK ((btrim(ma) <> ''::text))` |
 | kho_hinh_lenh_ve | kho_hinh_lenh_ve_mon_check | `CHECK ((mon <> ''::text))` |
 | kho_hinh_nguon | kho_hinh_nguon_ma_loi_check | `CHECK ((ma_loi ~ '^[a-f]{1,6}$'::text))` |
