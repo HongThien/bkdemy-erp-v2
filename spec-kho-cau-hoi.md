@@ -12,7 +12,7 @@
 > Spec này chỉ mô tả **QUY TRÌNH + CÔNG CỤ + DỮ LIỆU**: bước nào · lệnh nào · ghi bảng nào · ai duyệt · tệp trung gian ở đâu — và trỏ đúng mục luật khi cần.
 >
 > **Mục lục.** Phần I (nháp lượt 1): §0 Đích · §1 Một câu gồm gì · §2 Vào kho · §3 MCQ · §4 Điền ô · §5 Clone (mở rộng lượt 2) · §6 Báo sai · §7 Bảng & hàm · §8 Chờ Thùy · §9 Lịch sử.
-> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)**.
+> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)** · **§17 Tag ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình + ⇄ Chuyển kho 3 kho (Thùy 05/12 — luật chốt, CHƯA build)**.
 > (Giữ số mục lượt 1 vì §8 và chỗ khác đã trỏ theo số.)
 >
 > **Lượt 2 đã sửa ở Phần I:** tiêu đề · khối "Không thuộc" (nhập kho chuyển vào spec này, luật vẫn ở `spec-giai-bai`) · §5 thêm §5.0 ba đường clone + hợp nhất `spec-clone-ai` · §7 thêm dòng nhập kho / đề thi / hiển thị / hình, bỏ `clone-batch-lap.mjs` (không tồn tại) · §8 thêm L14–L22, Q8–Q13 · §9 thêm dòng quyết định của phần mới.
@@ -734,3 +734,80 @@ nằm trong tài liệu thì **chỉ đề thi** (ET / BTVN / giáo trình có c
 - `spec-giai-bai` §C11 (bảng kho đích của "bài lẻ theo chỉ định") cần thêm dòng **Test** — CHƯA sửa: sửa Phần C là đổi mã `luat:` trong lúc các phiên khối đang có tệp soạn dở; gom vào lượt sửa luật kế tiếp.
 - Không lưu lịch sử bỏ ra (như nhãn lọc). Cần vết thì thêm trigger ghi sổ — chờ Thùy nói.
 - Câu Đúng/Sai (xếp theo chủ đề, không có dạng bài): cho vào Kho Test được, nhưng không vào số đếm theo dạng.
+
+## 17. Tag trên câu (⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình) + ⇄ Chuyển kho giữa 3 kho của một dạng (Thùy chốt 05/12/2026 — LUẬT đã chốt, CHƯA build)
+
+> Thùy 05/12: *"Kho câu hỏi hiện tại đã được AI duyệt, cơ bản là dùng được. Sau này đẩy thêm tài liệu thì càng nhiều câu, và thực tế khi dạy học luôn có một số câu kiểu 'Rất hay' — những câu này nên ưu tiên được dùng trước, khi nào dùng hết mới đến câu khác."* · *"Một số câu giải sai, không đúng ý — cần tag để sau này Claude đọc và giải lại."* · *"Vẽ lại hình — hình xấu cần vẽ lại."* · *"Một dạng có 3 kho: kho trên lớp, kho test, kho bài tập — cần một tính năng luân chuyển dễ dàng giữa 3 kho."*
+> Thùy trả lời 6 câu cùng ngày (bảng §17.6). Phần dưới là luật + thiết kế CTO tự quyết theo luật đã có (đánh dấu **CTO**) — Thùy sửa là thành luật của Thùy.
+
+### 17.1 Luật chung của 3 tag
+
+- **Phạm vi:** như Kho Test (§16.1) — Đại · Hình giải tích · Hình–Học · Hình–Luyện; ⭐ Standard có thêm Kho trên lớp (Đại `LOP…` · Hình–Học `HHL…`). KHTN / Lý / Hoá chưa mở (khuôn chung có cột `kho`, mở = nới CHECK + một dòng registry — CLAUDE §1.6).
+- **Quyền gắn / gỡ cả 3 tag: trưởng khối ĐÚNG KHỐI của câu trở lên** (trưởng bộ môn, quản trị) — Thùy 05/12. Phó khối, GV, TA không gắn; họ vẫn có 🚩 Báo sai và ✎ Cần sửa như cũ (§6). Cổng dùng lại `_truong_khoi_tro_len` (như `fn_kho_test_gan`).
+- **Gắn ở đâu:** trên thẻ câu ở cả 3 popup của dạng (📚 Kho câu · 🏫 Kho trên lớp · 🎯 Kho Test) + màn Duyệt kho; có "☑ Chọn nhiều" để gắn cả loạt (dùng lại `ThanhChonNhieu` / `OTickBai` của §14). Builder (hộp ✎ Chọn của ET / MT / giáo trình / BTVN) **chỉ hiện dấu**, không gắn (cùng luật nhãn lọc §14.1).
+
+### 17.2 ⭐ Standard — câu "rất hay", dùng trước
+
+- **Đơn vị gắn (CTO):** như dấu "người chọn" của Kho Test — **mã gốc HỌ** (`coalesce(parent_ma_cau, ma_cau)`; Hình–Học `coalesce(bai_y, parent_ma_cau, ma_cau)`; Hình–Luyện `ma_bai`) ⇒ bản sao (dùng cho mã đề 2 / 3) hưởng theo gốc. Kho trên lớp: đúng `ma_cau` (`LOP…` / `HHL…`, không có bản sao).
+- **Ưu tiên ở 3 nơi (Thùy 05/12):**
+
+  | Nơi | Ưu tiên thế nào | "Dùng hết" tính theo |
+  |---|---|---|
+  | **ET / MT sinh đề** (⚡ Sinh · ↻ Đổi · mã đề 2 / 3) | Thứ tự tầng: **Kho Test ⭐ → Kho Test → Kho bài tập ⭐ → Kho bài tập** (trong Kho Test vẫn "người chọn trước tự rơi", §16.1). Trong mỗi tầng giữ luật cũ (bài lớp chưa thi trước, `spec-builder` §2.3, §2.6) | LỚP: câu ⭐ lớp đó chưa thi xếp trước; lớp đã thi hết câu ⭐ của dạng ⇒ xuống câu không ⭐ (khác Kho Test: KHÔNG lặp câu ⭐ đã thi — "dùng hết mới đến câu khác") |
+  | **Giáo trình / BTVN / luyện lại** (gợi ý `fn_tl_bdm_goi_y` · `_tl_hh_goi_y`) | Câu ⭐ lên trước trong mỗi dạng, rồi luật gợi ý cũ (tránh tài liệu buổi gần nhất) | LỚP: câu ⭐ đã có trong tài liệu của lớp ⇒ xuống sau |
+  | **App HS + bổ trợ** (tự luyện · bổ trợ · bù · đuổi · đề trên app · bài in giấy — mọi hàm đi qua `_kho_dk_mcq_sql` / `_kho_dk_tln_sql`, `_btyeu_chon_cau`, `tu_luyen_chu_de_sinh`, `_btnhe_chon_loai`…) | Trong tập câu ĐỦ điều kiện (§3.6 không đổi), câu ⭐ **em chưa làm** chọn trước; điều kiện chọn câu không đổi — ⭐ chỉ đổi THỨ TỰ, không nới / siết tập câu | HỌC SINH: em đã làm câu ⭐ (có dòng `bai_test_cau` của em) ⇒ xuống sau |
+
+- **Kho trên lớp (CTO):** ⭐ **chỉ hiện dấu, không đổi thứ tự** — thứ tự trong kho trên lớp là chuỗi giảng do người xếp (`xepCauLop`), máy không được đảo.
+- **Không đo:** ⭐ không vào mastery, không vào phân dạng, không lên app HS / PH (học sinh không thấy dấu).
+- **Một nguồn công thức thứ tự (CTO):** mở rộng hàm bậc của Kho Test đợt 3 (`fn_kho_test_hang`, mig `202612051025` ĐÃ ÁP 05/12) bằng migration MỚI: thêm bậc ⭐ vào cùng hàm (giữ chữ ký cũ, thêm cột / tham số có mặc định), các cửa `fn_tl_bdm_goi_y_uu` · `_tl_hh_goi_y_uu` · `fn_tl_hh_goi_y_bai_uu` dùng bậc mới. Mọi hàm chọn câu gọi hàm này, không tự viết điều kiện ⭐ riêng (CLAUDE §2.0 "công thức tồn tại 2 nơi = sai").
+
+### 17.3 🔁 Giải lại · 🖼 Vẽ lại hình — nút một chạm, đổ vào hàng ✎ Cần sửa
+
+- **Không phải bảng tag riêng** — là một **nhận xét** trong luồng có sẵn `kho_nhan_xet` (`docs/quy-trinh-sua-theo-nhan-xet.md`, Thùy 05/12 chọn "đổ vào hàng ✎ Cần sửa"): 🔁 = `khau = 'loi_giai'`, 🖼 = `khau = 'hinh'`, `noi_dung` mở đầu bằng nhãn `[Giải lại]` / `[Vẽ lại hình]` + ghi chú tuỳ chọn (trống ⇒ chỉ nhãn — thoả CHECK `noi_dung <> ''`). **Tag đang bật = có nhận xét nhãn đó chưa xử lý** — trạng thái SUY, không lưu cờ (CLAUDE §4 pure-derive) ⇒ Claude ghi xử lý xong là tag tự tắt, không ai phải gỡ.
+- **Gỡ tay** (bấm nhầm): người gắn / trưởng khối ghi xử lý `khong_sua` "người gỡ tag" (bảng chỉ thêm, không xoá dòng nhận xét).
+- **Trong lúc chờ: câu VẪN dùng bình thường** (không rút khỏi HS, không rút khỏi sinh đề). Câu sai đáp số đến mức không dùng được ⇒ đó là 🚩 Báo sai loại "tính sai" (§6), không phải 🔁.
+- **Claude làm (mỗi tối + khi Thùy gọi "sửa theo nhận xét"):** `nhan-xet.mjs --ds` nhặt cùng hàng; nhãn `[Giải lại]` ⇒ **giải lại TOÀN BỘ** lời giải theo `spec-giai-bai` (Phần A + mục khối của câu; đổi đáp số ⇒ giải mù kiểm lại; form TN tự thu hồi bằng trigger `<kho>_thu_hoi_form_tn`); nhãn `[Vẽ lại hình]` ⇒ vẽ bằng code theo §13 (`ve_hinh_lib` → `gan_hinh.mjs --thay`), không cắt ảnh sách.
+- **Sửa xong có hiệu lực NGAY, người hậu kiểm** (Thùy 05/12 — cùng luật báo sai 18/11): Claude KHÔNG đụng `da_duyet` ⇒ câu đã duyệt dùng luôn bản mới; dòng `kho_nhan_xet_xu_ly` `da_sua` + "đã sửa gì" hiện ở thẻ câu (hộp xanh như ✎ Cần sửa) để trưởng khối hậu kiểm; sai thì gắn lại tag kèm ghi chú. Mọi đổi nội dung tự vào `kho_sua_log` (trigger) ⇒ xem được bản trước.
+- **Đếm việc tồn:** số câu đang 🔁 / 🖼 theo khối hiện ở hàng ✎ Cần sửa sẵn có (`fn_kho_nhan_xet_dem`); thêm lọc "🔁 / 🖼 đang chờ" trong popup 📚 (lọc ở DB — kho phân trang 40 câu).
+
+### 17.4 ⇄ Chuyển kho giữa Kho trên lớp · Kho bài tập · Kho Test
+
+Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép). Ba kho khác bản chất (§16.1) nên mỗi cặp đi một đường, nhưng **người dùng chỉ thấy một nút ⇄ Chuyển kho** (một hộp: chọn kho đích; sang Trên lớp thì chọn thêm vai 📘 Giảng / ✏ Luyện trên lớp), có ở thẻ câu của cả 3 popup + "☑ Chọn nhiều". Một RPC duy nhất `fn_kho_cau_chuyen_3kho(kho, ma[], dich, vai?)`, câu vướng bị từ chối RIÊNG kèm lý do, câu khác trong lô vẫn chuyển (cùng khuôn §15).
+
+| Từ → Đến | Cách làm ở DB | Mã câu |
+|---|---|---|
+| Bài tập ⇄ Test | bật / tắt dấu `kho_test_cau` `chon` (dùng lại lõi `fn_kho_test_gan`). Test → Bài tập với câu **tự rơi**: xoá dòng `bai_test`; bài test đó được lưu lại thì câu rơi lại (§16.1) | giữ nguyên |
+| Bài tập / Test → Trên lớp (Đại · Hình–Học) | tạo câu mới ở `dai_cau_lop` / `hinh_hoc_cau_lop` (lõi chép sẵn có `fn_dai_lop_chep_tu_kho` / `fn_hh_lop_chep_tu_kho`, nhớ `nguon_ma_cau`), xếp cuối chuỗi vai đã chọn ⇒ câu cũ vào **kho rác** ghi "đã sang Kho trên lớp mã … — KHÔNG khôi phục" + bỏ dấu Kho Test | mã mới (`LOP…` / `HHL…`) |
+| Trên lớp → Bài tập (Đại · Hình–Học) | tạo câu mới ở `dai_cau_hoi` / `hinh_hoc_cau_hoi` (mã cấp cùng khoá với `fn_bdm_nhap_cau`), gán dạng bài = dạng bài của câu lớp (`*_bdm_gan_cau` nguồn `nguoi`); **người chuyển = người duyệt** (Thùy 05/12): `da_duyet = true`, `duyet_nguon = 'nguoi'`, `duyet_boi` = người bấm ⇒ vào kho chuẩn ngay; form TN sinh sau theo dây chuyền thường ⇒ câu lớp cũ vào kho rác ghi mã mới | mã mới (`T1…` / `HHC…`) |
+| Trên lớp → Test | như dòng trên + bật dấu `chon` trong CÙNG giao dịch | mã mới |
+
+- **Rào (CTO, theo luật chuyển §15 — ngoại lệ mã gốc bất biến, Thùy đã gật thường trực 01/12):**
+  - Câu kho luyện (Bài tập / Test) đổi sang mã mới **chỉ khi chưa được dùng ở đâu** (cùng danh sách §15: bài trên app, ô chấm, ca test, tự luyện, đáp án chấp nhận, máy chấm, báo lỗi, đo lọt, tài liệu…), **không có bản sao**, không cụm, chưa có form TN / điền ô. Câu đã dùng ⇒ từ chối kèm lý do "đã dùng ở …", gợi ý dùng nút **📋 Chép lên Kho trên lớp** sẵn có (câu cũ ở lại). *Vì sao:* câu đã được đo mang lịch sử ở mã cũ; đưa vào rác thì lịch sử vẫn resolve nhưng câu biến khỏi kho luyện — chỉ chấp nhận khi chưa có gì bám vào.
+  - Câu Kho trên lớp → Bài tập / Test: **được chuyển cả khi đã dùng trong giáo trình** (kho trên lớp không đo; tài liệu trỏ mã `LOP…` vẫn resolve từ kho rác, `spec-builder` §1). Phải **đủ đáp án** theo `_bdm_du_dap_an` (vì người chuyển ký duyệt) — thiếu ⇒ từ chối "sửa ở Kho trên lớp trước".
+  - HGT và Hình–Luyện **chưa có Kho trên lớp** ⇒ chỉ có cặp Bài tập ⇄ Test.
+- **Đi theo câu (CTO):** dấu ⭐ (đổi khoá sang mã mới cùng giao dịch) · nhận xét 🔁 / 🖼 đang mở · nhãn nguồn hình · lệnh vẽ hình · nhãn lọc (§14) — như bước 3 §15.
+- **Sổ:** dùng lại `kho_cau_chuyen_kho` (mã cũ → mã mới, người) — **nới CHECK** `kho_cu` / `kho_moi` thêm `dai_lop` · `hinh_hoc` · `hinh_hoc_lop`. Bài tập ⇄ Test không đổi mã ⇒ không ghi sổ này (vết nằm ở `kho_test_cau`).
+
+### 17.5 Dữ liệu + việc theo đợt (mỗi đợt một migration, xin phép Thùy trước khi áp)
+
+- **Bảng mới DUY NHẤT:** `kho_cau_tag` — `kho` (CHECK `dai` · `hgt` · `hinh_hoc` · `hinh_luyen` · `dai_lop` · `hinh_hoc_lop`) · `ma` text (mã gốc họ, §17.2) · `tag` (CHECK `standard` — để cột, thêm tag về sau = nới CHECK, không đẻ bảng) · `mon` · `boi` · `at`. Khoá chính (`kho`, `ma`, `tag`). Gỡ = xoá dòng (CLAUDE §1.5). RLS: đọc nhân sự, không policy ghi. ⚠ Như §16.2: học sinh không đọc được bảng này ⇒ hàm chọn câu của HS phải đọc qua hàm `security definer` — kiểm từng hàm, đo trước–sau (K19).
+- 🔁 / 🖼 không cần bảng (dùng `kho_nhan_xet`).
+
+| Đợt | Việc | Tình trạng |
+|---|---|---|
+| T1 | Bảng `kho_cau_tag` + `fn_kho_tag_gan(kho, ma[], tag, bat)` · `fn_kho_can_lam_lai(kho, ma[], 'giai_lai'\|'ve_lai', ghi_chu?)` (ghi `kho_nhan_xet`, cổng trưởng khối đúng khối) · `fn_kho_tag_cua_ma(kho, ma[])` (dấu ⭐ / 🔁 / 🖼 của một trang câu, một lượt gọi) | chưa làm |
+| T2 | Màn: nút ⭐ 🔁 🖼 trên thẻ câu 3 popup + Duyệt kho, "☑ Chọn nhiều", lọc "⭐" và "🔁 / 🖼 đang chờ" ở DB; builder hiện dấu ⭐; `nhan-xet.mjs` nhận nhãn `[Giải lại]` / `[Vẽ lại hình]` | chưa làm |
+| T3 | ⇄ Chuyển kho: `fn_kho_cau_chuyen_3kho` + nới CHECK `kho_cau_chuyen_kho` + hộp ⇄ trên 3 popup | chưa làm |
+| T4 | ⭐ ưu tiên ở ET / MT + giáo trình / BTVN: thêm bậc ⭐ vào `fn_kho_test_hang` (Kho Test đợt 3 đã áp 05/12) · giáo trình / BTVN hiện gọi cửa cũ với `p_test = false` ⇒ thêm công tắc riêng cho ⭐ (giáo trình hưởng ⭐ nhưng KHÔNG hưởng Kho Test). So cũ–mới khi chưa có ⭐ nào phải 0 lệch | chưa làm |
+| T5 | ⭐ ưu tiên ở app HS + bổ trợ: cùng lượt với Kho Test đợt 5 (cùng các hàm chọn câu) | chưa làm — làm sau cùng |
+
+### 17.6 Thùy trả lời 05/12
+
+| Câu | Thùy chọn |
+|---|---|
+| ⭐ ưu tiên ở đâu | ET / MT sinh đề · Giáo trình / BTVN · App HS + bổ trợ (cả ba) |
+| Ai gắn / gỡ 3 tag | Cả 3: trưởng khối trở lên |
+| 🔁 / 🖼 chạy thế nào | Nút một chạm, đổ vào hàng ✎ Cần sửa; câu vẫn dùng trong lúc chờ |
+| Sửa xong | Có hiệu lực ngay, người hậu kiểm |
+| Chuyển kho | Di chuyển — rời kho cũ |
+| Trên lớp → Bài tập / Test | Người chuyển = người duyệt |
