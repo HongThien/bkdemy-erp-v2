@@ -82970,3 +82970,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Kiểm:** đáp số 12 bài bằng vét cạn / thử lân cận; 13 đẳng thức trong lời giải kiểm bằng máy trên dải giá trị (sai số < 1e-6). Dựng `reports/so-tay-nang-cao-dai-k9.html` 0 công thức lỗi, đã nhìn mục 5.2–5.4, 5.11–5.12.
 - **Công cụ:** `xem.mjs` nhận tham số `<file nguồn> <file ở reports/>` (mặc định vẫn là sổ tay HK1).
 - **Chưa làm:** ghi DB (chờ Thùy duyệt bản nháp) · phần Hình nâng cao (chờ Thùy làm xong Hình–Luyện).
+
+## 05/12 (10:40) — KHO TEST đợt 2: mở trên màn thật (phiên đăng nhập của Thùy) + sửa hộp chọn
+- **Đã xem (chỉ xem, không ghi — `kho_test_cau` vẫn 0 dòng):** bản đồ mới Toán K8 — chấm thứ 5 trên thẻ dạng bài; khung chi tiết có nút 🎯 Kho Test ngay dưới 🏫; popup 🎯 (trống, đúng chữ hướng dẫn); hộp 📥 liệt kê câu gốc kho chuẩn của dạng; popup 📚 Kho câu có nút ☆ Kho Test trên từng câu gốc; Hình–Học (Tứ giác) thẻ bài học có nút 🎯 + chấm thứ 5, popup mở được; Hình–Luyện mô hình MH.072 có nút "🎯 Kho Test · 0" cạnh tab, hộp 📥 liệt kê bài + ý + hình. Console không lỗi.
+- **Sửa:** hộp 📥 chỉ hiện đề, không hiện phương án ⇒ chọn câu trắc nghiệm tiêu biểu là chọn mù. Nay hiện đủ A–D + đáp án (tô xanh), câu không trắc nghiệm hiện đáp án.
+- **Chưa kiểm:** bấm cho vào / bỏ ra thật trên màn (đã kiểm ở DB trong giao dịch rồi huỷ) · hộp 📥 Hình–Luyện liệt kê cả bài chưa duyệt (chọn vào thì DB từ chối kèm lý do "bài chưa duyệt").

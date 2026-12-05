@@ -188,7 +188,7 @@ function LoiGiai({ dapAn, loiGiai, anh }: { dapAn: string | null; loiGiai: strin
 
 // 📥 Chọn bài từ kho bài tập (chỉ câu đã vào kho chuẩn — điều kiện thật ở DB). Đại / Hình–Học: chỉ câu GỐC (cả họ đi theo);
 // bài nhiều ý Hình–Học tick một lần cho cả bài. Bài người đã chọn rồi thì hiện "đã ở Kho Test".
-type MucChon = { ma: string; nhan: string; noiDung: string; anh: string | null; phu: string }
+type MucChon = { ma: string; nhan: string; noiDung: string; anh: string | null; phu: string; luaChon?: string[] | null; dapAn?: string | null }
 function ThemTuKho({ loai, id, daCo, onHuy, onThem }: { loai: NutTest; id: string; daCo: Set<string>; onHuy: () => void; onThem: (ma: string[]) => void }) {
   const [ds, setDs] = useState<MucChon[] | null>(null)
   const [loi, setLoi] = useState<string | null>(null)
@@ -200,7 +200,8 @@ function ThemTuKho({ loai, id, daCo, onHuy, onThem }: { loai: NutTest; id: strin
         const ma = r.bai_y ?? r.ma_cau
         const cu = m.get(ma)
         if (cu) { cu.soY++; continue }
-        m.set(ma, { ma, nhan: ma, noiDung: r.bai_y ? (r.loi_dan ?? r.noi_dung) : r.noi_dung, anh: r.anh_de, phu: NHAN_LOAI[r.loai_cau] ?? r.loai_cau, soY: r.bai_y ? 1 : 0 })
+        m.set(ma, { ma, nhan: ma, noiDung: r.bai_y ? (r.loi_dan ?? r.noi_dung) : r.noi_dung, anh: r.anh_de, phu: NHAN_LOAI[r.loai_cau] ?? r.loai_cau, soY: r.bai_y ? 1 : 0,
+          luaChon: r.bai_y ? null : r.lua_chon, dapAn: r.bai_y ? null : r.dap_an })
       }
       return [...m.values()].map(({ soY, ...x }) => (soY ? { ...x, phu: `bài nhiều ý · ${soY} ý` } : x))
     }
@@ -236,6 +237,13 @@ function ThemTuKho({ loai, id, daCo, onHuy, onThem }: { loai: NutTest; id: strin
                   </div>
                   <div className="text-[13px] leading-relaxed"><MathText>{r.noiDung}</MathText></div>
                   {r.anh && <img src={r.anh} alt="" className="mt-1 max-h-32 rounded border" />}
+                  {/* trắc nghiệm: chọn bài tiêu biểu cần thấy cả 4 phương án + đáp án (soi trên màn thật 05/12) */}
+                  {r.luaChon && r.luaChon.length > 0 && (
+                    <ul className="mt-1 grid grid-cols-1 gap-x-4 text-[12.5px] text-slate-700 sm:grid-cols-2">
+                      {r.luaChon.map((o, i) => <li key={i} className={r.dapAn === 'ABCD'[i] ? 'font-semibold text-emerald-700' : ''}><b className="mr-1 text-slate-500">{'ABCD'[i]}.</b><MathText>{o}</MathText></li>)}
+                    </ul>
+                  )}
+                  {!r.luaChon?.length && r.dapAn && <div className="mt-1 text-[12px] text-slate-600">Đáp án: <b className="text-emerald-700"><MathText>{r.dapAn}</MathText></b></div>}
                 </div>
               </label>
             )
