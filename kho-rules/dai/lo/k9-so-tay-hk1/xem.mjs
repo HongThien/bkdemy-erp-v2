@@ -30,7 +30,8 @@ let html = '', soVd = 0
 // Hình đứng trước khung lý thuyết (##TC khác "Đề bài", ##PP) ⇒ vẫn ghép ngang với khung đó.
 let hinhCho = null
 const ra = (khoiHtml) => { if (hinhCho) { html += `<div class="hang"><div class="trai">${khoiHtml}</div><div class="phai">${hinhCho}</div></div>`; hinhCho = null } else html += khoiHtml }
-const raGiai = (giaiHtml) => { if (hinhCho) { html += `<div class="hang"><div class="trai">${giaiHtml}</div><div class="phai">${hinhCho}</div></div>`; hinhCho = null } else html += giaiHtml }
+// Hình CHÈN GÓC TRÊN BÊN PHẢI lời giải (float): lời giải dài hơn hình thì phần dưới hình chạy full dòng như thường (Thùy 05/12).
+const raGiai = (giaiHtml) => { if (hinhCho) { html += `<div class="giai"><div class="hinh-phai">${hinhCho}</div>${giaiHtml}</div>`; hinhCho = null } else html += giaiHtml }
 const xaHinh = () => { if (hinhCho) { html += `<div class="hinh">${hinhCho}</div>`; hinhCho = null } }
 const thieuThe = []
 for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean)) {
@@ -85,7 +86,11 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .hang{display:grid;grid-template-columns:minmax(0,1fr) 40%;gap:18px;align-items:start;margin:12px 0}
 .hang .phai{position:sticky;top:12px;padding-top:14px}.hang .phai svg{width:100%;height:auto}
 .hang .trai>.khoi:first-child{margin-top:12px}.hang .trai>.bg:first-child{margin-top:0}.hang .phai{padding-top:4px}
-@media (max-width:640px){.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
+.giai::after{content:"";display:block;clear:both}
+/* p có overflow ⇒ cả đoạn né hình; trong lời giải bỏ overflow để chữ chảy TỪNG DÒNG quanh hình */
+.giai p{overflow:visible}
+.hinh-phai{float:right;width:40%;margin:2px 0 8px 18px}.hinh-phai svg{width:100%;height:auto}
+@media (max-width:640px){.hinh-phai{float:none;width:100%;margin:0 0 8px}.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
 p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1.02em}
 </style></head><body>
 <div class="bia"><b>SỔ TAY KIẾN THỨC HỌC KÌ 1</b><span>Toán 9 · bản xem thử (chưa ghi vào hệ thống)</span></div>
