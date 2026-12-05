@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup — Tag câu (⭐ · 🔁 · 🖼) + ⇄ Chuyển kho</title>
+<style>
+  :root{--ink:#0f172a;--ink2:#475569;--ink3:#94a3b8;--line:#e2e8f0;--bg:#f8fafc;--ac:#4338ca;
+        --st-bg:#fef9c3;--st-ink:#a16207;--st-line:#fde047;
+        --gl-bg:#fff7ed;--gl-ink:#c2410c;--gl-line:#fed7aa;
+        --vl-bg:#fdf4ff;--vl-ink:#a21caf;--vl-line:#f5d0fe;
+        --kt-bg:#fffbeb;--kt-ink:#b45309;--kt-line:#fde68a}
+  *{box-sizing:border-box}html,body{margin:0}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#eef0f4;font-size:14px;line-height:1.5}
+  .wrap{padding:20px 22px 80px}
+  h1{font-size:21px;font-weight:600;margin:0 0 4px}
+  .sub{color:var(--ink2);font-size:13.5px;margin:0 0 14px}
+  .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:10px}
+  .seg{display:inline-flex;flex-wrap:wrap;gap:2px;background:#e2e5eb;border-radius:11px;padding:3px}
+  .seg button{border:0;background:transparent;border-radius:9px;padding:7px 13px;font-size:13px;font-weight:500;color:var(--ink2);cursor:pointer}
+  .seg button.on{background:#fff;color:var(--ac);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+  .ghi{font-size:12.5px;color:var(--ink2);margin:0 0 12px}
+  .ghi b{color:var(--ink)}
+  /* popup giống KhoModal */
+  .man{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 10px 34px rgba(15,23,42,.13)}
+  .dau{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#fff;border-bottom:1px solid var(--line);padding:9px 16px}
+  .dau .t{font-size:14px;font-weight:600}
+  .dau .ten{flex:1;min-width:160px;color:var(--ink2);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .loc{display:inline-flex;gap:2px;background:#f1f5f9;border-radius:8px;padding:2px}
+  .loc span{padding:2px 9px;border-radius:6px;font-size:12px;color:#64748b;cursor:pointer;white-space:nowrap;font-weight:500}
+  .loc span.on{background:#fff;color:var(--ac);box-shadow:0 1px 2px rgba(0,0,0,.1)}
+  .dau2{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#fff;border-bottom:1px solid var(--line);padding:7px 16px;font-size:12px;color:var(--ink2)}
+  .moi{position:relative}
+  .moi::after{content:"MỚI";position:absolute;top:-7px;right:-6px;background:#4338ca;color:#fff;font-size:8.5px;font-weight:700;border-radius:4px;padding:0 3px;letter-spacing:.3px}
+  .than{padding:14px 16px;display:flex;flex-direction:column;gap:12px;min-height:200px}
+  /* thẻ câu = CauKho */
+  .the{background:#fff;border:1px solid var(--line);border-radius:9px;padding:11px 13px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+  .the.sao{margin-left:24px;border-style:dashed;border-color:#cbd5e1}
+  .the .h{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:6px}
+  code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;color:var(--ink3)}
+  .chip{border-radius:4px;padding:1px 6px;font-size:10.5px;font-weight:600;white-space:nowrap}
+  .c-xam{background:#f1f5f9;color:#475569}.c-luc{background:#d1fae5;color:#047857}.c-luc2{background:#ecfdf5;color:#047857}.c-tim{background:#f5f3ff;color:#6d28d9}
+  .pill{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:0 9px;font-size:10.5px;font-weight:600;border:1px solid;white-space:nowrap;line-height:18px}
+  .p-kt{background:var(--kt-bg);color:var(--kt-ink);border-color:var(--kt-line)}
+  .p-st{background:var(--st-bg);color:var(--st-ink);border-color:var(--st-line)}
+  .p-gl{background:var(--gl-bg);color:var(--gl-ink);border-color:var(--gl-line)}
+  .p-vl{background:var(--vl-bg);color:var(--vl-ink);border-color:var(--vl-line)}
+  .tt{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+  .b{border:1px solid var(--line);background:#fff;border-radius:5px;padding:1px 7px;font-size:11px;font-weight:500;color:#475569;cursor:pointer;white-space:nowrap;line-height:18px}
+  .b:hover{border-color:#a5b4fc;color:var(--ac)}
+  .b.duyet{border-color:#bae6fd;background:#f0f9ff;color:#0369a1}
+  .b.sua{border-color:#c7d2fe;background:#eef2ff;color:#4338ca;font-weight:600}
+  .b.kt{border-color:var(--kt-line);color:var(--kt-ink)}
+  .tach{width:1px;height:16px;background:var(--line);margin:0 3px}
+  /* nhóm tag mới */
+  .b.st{border-color:var(--st-line);color:var(--st-ink)} .b.st.on{background:var(--st-bg);font-weight:700}
+  .b.gl{border-color:var(--gl-line);color:var(--gl-ink)} .b.gl.on{background:var(--gl-bg);font-weight:700}
+  .b.vl{border-color:var(--vl-line);color:var(--vl-ink)} .b.vl.on{background:var(--vl-bg);font-weight:700}
+  .b.ck{border-color:#c7d2fe;color:#4338ca;font-weight:600}
+  .b[disabled]{opacity:.4;cursor:not-allowed}
+  .nd{font-size:13.5px}
+  .m{font-style:italic;font-family:"Cambria Math",Cambria,Georgia,serif}
+  .lc{display:grid;grid-template-columns:1fr 1fr;gap:1px 18px;margin-top:5px;font-size:13px;color:#334155}
+  .lc b{color:#64748b;margin-right:4px}
+  .da{margin-top:5px;font-size:12.5px;color:var(--ink2)} .da b{color:#047857}
+  .lg{margin-top:4px;font-size:12.5px;color:var(--ac)}
+  .hinh{margin-top:6px;width:170px;height:96px;border:1px solid var(--line);border-radius:6px;background:repeating-linear-gradient(135deg,#f8fafc 0 7px,#f1f5f9 7px 14px);display:flex;align-items:center;justify-content:center;color:#94a3b8;font-size:11px}
+  /* hộp nhận xét đang mở / đã xử lý */
+  .hop{margin:0 0 7px;border-radius:7px;padding:6px 10px;font-size:12px;display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap}
+  .hop.cho{background:var(--gl-bg);border:1px solid var(--gl-line);color:#9a3412}
+  .hop.chovl{background:var(--vl-bg);border:1px solid var(--vl-line);color:#86198f}
+  .hop.xong{background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46}
+  .hop .r{margin-left:auto;display:flex;gap:4px}
+  .hop small{opacity:.75}
+  /* popover ghi chú */
+  .pop{position:relative}
+  .pov{position:absolute;right:0;top:24px;z-index:5;width:310px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px rgba(15,23,42,.18);padding:10px 12px;font-size:12.5px}
+  .pov textarea{width:100%;height:58px;border:1px solid var(--line);border-radius:7px;padding:6px 8px;font:inherit;font-size:12.5px;resize:vertical}
+  .pov .row{display:flex;gap:6px;justify-content:flex-end;margin-top:7px}
+  .nut{border:1px solid var(--line);background:#fff;border-radius:7px;padding:4px 11px;font-size:12.5px;font-weight:500;color:var(--ink2);cursor:pointer}
+  .nut.chinh{background:var(--ac);border-color:var(--ac);color:#fff}
+  .nut.cam{background:#ea580c;border-color:#ea580c;color:#fff}
+  .nut.tim{background:#a21caf;border-color:#a21caf;color:#fff}
+  /* thanh chọn nhiều */
+  .cn{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:7px;align-items:center;background:#1e1b4b;color:#e0e7ff;border-radius:10px;padding:8px 12px;font-size:12.5px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  .cn .nut{padding:3px 10px;font-size:12px}
+  .tick{width:15px;height:15px;border:1.5px solid #94a3b8;border-radius:4px;display:inline-block;cursor:pointer;vertical-align:middle}
+  .tick.on{background:var(--ac);border-color:var(--ac);box-shadow:inset 0 0 0 2px #fff}
+  .tb{background:#ecfdf5;color:#047857;border-radius:6px;padding:6px 11px;font-size:12.5px}
+  .loi{background:#fff1f2;color:#be123c;border-radius:6px;padding:6px 11px;font-size:12.5px}
+  /* hộp chuyển kho */
+  .phu{position:fixed;inset:0;background:rgba(15,23,42,.4);display:none;align-items:center;justify-content:center;z-index:20;padding:20px}
+  .phu.on{display:flex}
+  .hck{background:#fff;border-radius:14px;width:720px;max-width:100%;box-shadow:0 20px 50px rgba(0,0,0,.3);overflow:hidden}
+  .hck .hd{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+  .hck .hd b{font-size:15px}
+  .hck .bd{padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+  .ba{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .kho{border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;background:#fff}
+  .kho .k1{font-size:14px;font-weight:600}
+  .kho .k2{font-size:11.5px;color:var(--ink2);margin-top:2px}
+  .kho.dang{background:#f1f5f9;cursor:default;border-style:dashed}
+  .kho.dang .k1::after{content:" · đang ở đây";font-size:11px;color:var(--ink3);font-weight:500}
+  .kho.chon{border-color:var(--ac);box-shadow:0 0 0 3px #e0e7ff}
+  .kho.khoa{opacity:.45;cursor:not-allowed}
+  .vai{display:flex;gap:8px;align-items:center;font-size:12.5px}
+  .kq{border-radius:10px;background:#f8fafc;border:1px solid var(--line);padding:9px 12px;font-size:12.5px;color:#334155}
+  .kq ol{margin:4px 0 0 18px;padding:0}
+  .kq .x{color:#be123c}
+  .hck .ft{padding:10px 16px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:8px;background:#fafafa}
+  /* builder */
+  .hang{background:#fff;border-radius:9px;padding:8px 12px;border:1px solid var(--line);display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center}
+  .hang .so{font-weight:700;color:#64748b;text-align:center}
+  .tong{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#fff;border-bottom:1px solid var(--line);padding:8px 16px;font-size:13px}
+  .nhom{font-size:11.5px;font-weight:700;color:#64748b;letter-spacing:.3px;margin-top:4px}
+  .chonc{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px}
+  .cot2{display:grid;grid-template-columns:3fr 2fr;gap:16px;align-items:start}
+  .luat{background:#fff;border-radius:12px;border:1px solid var(--line);padding:12px 14px;font-size:12.5px;color:#334155}
+  .luat h3{font-size:13px;margin:0 0 6px}
+  .luat ul{margin:0;padding-left:18px}
+  .luat li{margin:3px 0}
+  .an{display:none}
+  .vt{font-size:12px;color:var(--ink2)}
+</style>
+<body>
+<div class="wrap">
+  <h1>Mockup — Tag trên câu (⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình) + ⇄ Chuyển kho</h1>
+  <p class="sub">Luật: <code>spec-kho-cau-hoi.md</code> §17 (Thùy chốt 05/12). Chỉ THÊM vào màn đang chạy — thẻ câu y khuôn popup 📚 Kho câu hiện nay (<code>CauKho</code>), phần mới có nhãn <b style="background:#4338ca;color:#fff;border-radius:4px;padding:0 4px;font-size:10px">MỚI</b>. Bấm thử được: ⭐ · 🔁 · 🖼 · ⇄ · ☑ Chọn nhiều.</p>
+
+  <div class="bar">
+    <div class="seg" id="tab">
+      <button data-t="kho" class="on">① 📚 Kho câu (bài tập)</button>
+      <button data-t="lop">② 🏫 Kho trên lớp</button>
+      <button data-t="test">③ 🎯 Kho Test</button>
+      <button data-t="et">④ Builder ET — ⭐ lên trước</button>
+    </div>
+    <div class="seg" id="vai">
+      <button data-v="tk" class="on">Xem như: Trưởng khối</button>
+      <button data-v="gv">GV / TA / phó khối</button>
+    </div>
+  </div>
+  <p class="ghi" id="ghi"></p>
+
+  <div class="cot2">
+    <div>
+      <!-- ① KHO CÂU -->
+      <div class="man" data-view="kho">
+        <div class="dau">
+          <span class="t">📚 Kho của dạng bài</span>
+          <span class="b">◀ Dạng trước</span><span class="vt">1.4.2.3 · 3/12</span><span class="b">Dạng sau ▶</span>
+          <span class="ten">Tính giá trị biểu thức bằng hằng đẳng thức (K8)</span>
+          <span class="vt"><b>37</b> câu · đang hiện 4</span>
+          <span class="loc"><span class="on">Tất cả</span><span>Kho chuẩn</span><span>Chưa duyệt</span><span>Máy nghi</span></span>
+        </div>
+        <div class="dau2">
+          <span class="moi">Tag:</span>
+          <span class="loc" id="locTag"><span class="on" data-f="">Tất cả</span><span data-f="st">⭐ Standard · 2</span><span data-f="gl">🔁 Chờ giải lại · 1</span><span data-f="vl">🖼 Chờ vẽ lại · 1</span></span>
+          <span style="flex:1"></span>
+          <span class="b ck tkonly" id="btnCN">☑ Chọn nhiều</span>
+        </div>
+        <div class="than" id="dsKho"></div>
+      </div>
+
+      <!-- ② KHO TRÊN LỚP -->
+      <div class="man an" data-view="lop">
+        <div class="dau">
+          <span class="t">🏫 Kho trên lớp</span>
+          <span class="ten">Tính giá trị biểu thức bằng hằng đẳng thức (K8)</span>
+          <span class="loc"><span class="on">📘 Bài giảng · 3</span><span>✏ Luyện trên lớp · 4</span></span>
+        </div>
+        <div class="than" id="dsLop"></div>
+      </div>
+
+      <!-- ③ KHO TEST -->
+      <div class="man an" data-view="test">
+        <div class="dau">
+          <span class="t" style="color:var(--kt-ink)">🎯 Kho Test</span>
+          <span class="ten">Tính giá trị biểu thức bằng hằng đẳng thức (K8)</span>
+          <span class="vt"><b>5</b> câu · 3 do người chọn · 2 từ bài test</span>
+          <span class="b kt tkonly">📥 Thêm từ kho bài tập</span>
+        </div>
+        <div class="than" id="dsTest"></div>
+      </div>
+
+      <!-- ④ BUILDER ET -->
+      <div class="man an" data-view="et">
+        <div class="tong">
+          <b>ET 8A2 · buổi 09/12</b>
+          <span>12 câu: <span class="pill p-kt">★ 9 Kho Test</span> trong đó <span class="pill p-st">⭐ 5</span> · 3 kho bài tập (<span class="pill p-st">⭐ 2</span>)</span>
+          <span style="flex:1"></span><span class="b">⚡ Sinh lại</span>
+        </div>
+        <div class="than">
+          <div class="hang"><span class="so">1</span><span>Rút gọn <span class="m">(x+2)² − (x−2)²</span> rồi tính tại x = 1,5 <span class="pill p-kt">★ Kho Test</span> <span class="pill p-st">⭐</span></span><span class="b">↻ Đổi</span></div>
+          <div class="hang"><span class="so">2</span><span>Tính nhanh 101² − 99² <span class="pill p-kt">★ Kho Test</span> <span class="pill p-st">⭐</span></span><span class="b">↻ Đổi</span></div>
+          <div class="hang"><span class="so">3</span><span>Tính <span class="m">x³ + 3x² + 3x + 1</span> tại x = 99 <span class="pill p-kt">★ Kho Test · từ bài test</span></span><span class="b">↻ Đổi</span></div>
+          <div class="hang"><span class="so">4</span><span>Cho x + y = 5, xy = 6. Tính x² + y² <span class="pill p-st">⭐</span> <span class="chip c-xam">ngoài Kho Test</span></span><span class="b">↻ Đổi</span></div>
+          <div class="nhom">HỘP ✎ CHỌN CÂU — dạng "Tính giá trị biểu thức bằng HĐT" (thứ tự máy xếp)</div>
+          <div class="chonc"><span class="tick"></span><span class="pill p-kt">★</span><span class="pill p-st">⭐</span> Rút gọn (x+2)² − (x−2)² … <span class="vt" style="margin-left:auto">lớp chưa thi</span></div>
+          <div class="chonc"><span class="tick"></span><span class="pill p-kt">★</span><span class="pill p-st">⭐</span> Tính nhanh 101² − 99² <span class="vt" style="margin-left:auto">lớp chưa thi</span></div>
+          <div class="chonc"><span class="tick"></span><span class="pill p-kt">★</span> Tính x³ + 3x² + 3x + 1 tại x = 99 <span class="vt" style="margin-left:auto">lớp chưa thi</span></div>
+          <div class="chonc"><span class="tick"></span><span class="pill p-kt">★</span><span class="pill p-st">⭐</span> Tính 2023² − 2022·2024 <span class="vt" style="margin-left:auto">⟲ lớp đã thi 14/11</span></div>
+          <div class="chonc" style="opacity:.85"><span class="tick"></span><span class="pill p-st">⭐</span> Cho x + y = 5, xy = 6. Tính x² + y² <span class="vt" style="margin-left:auto">kho bài tập</span></div>
+          <div class="chonc" style="opacity:.85"><span class="tick"></span>Tính (a−b)² biết a + b = 7, ab = 10 <span class="vt" style="margin-left:auto">kho bài tập</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="luat" id="luat"></div>
+  </div>
+</div>
+
+<!-- HỘP CHUYỂN KHO -->
+<div class="phu" id="phu">
+  <div class="hck">
+    <div class="hd"><b>⇄ Chuyển kho</b><span class="vt" id="ckAi"></span><span style="flex:1"></span><span class="b" onclick="dongCK()">✕</span></div>
+    <div class="bd">
+      <div class="ba" id="ckBa"></div>
+      <div class="vai an" id="ckVai">Vào Kho trên lớp làm:
+        <label><input type="radio" name="vai" checked> 📘 Bài giảng</label>
+        <label><input type="radio" name="vai"> ✏ Luyện trên lớp</label>
+        <span class="vt">— xếp cuối chuỗi, kéo lại thứ tự trong 🏫</span></div>
+      <div class="kq" id="ckKq">Chọn kho đích.</div>
+    </div>
+    <div class="ft"><span class="nut" onclick="dongCK()">Huỷ</span><span class="nut chinh" id="ckOk" onclick="xongCK()">Chuyển</span></div>
+  </div>
+</div>
+
+<script>
+const S = { tab:'kho', vai:'tk', loc:'', cn:false, tick:new Set(), pop:null, tb:'' }
+// câu kho bài tập — trạng thái tag giả lập
+const KHO = [
+  { ma:'T1080412003', loai:'Trắc nghiệm', goc:true, st:true, nd:'Giá trị của biểu thức <span class="m">A = x² − 6x + 9</span> tại <span class="m">x = 103</span> là', lc:['10 000','10 609','9 409','10 300'], da:'A', dung:'ET 8A2 · 14/11' },
+  { ma:'T1080412003-S1', loai:'Trắc nghiệm', goc:false, st:true, nd:'Giá trị của biểu thức <span class="m">B = x² + 4x + 4</span> tại <span class="m">x = 98</span> là', lc:['10 000','9 604','10 404','9 800'], da:'A', banSao:true },
+  { ma:'T1080412017', loai:'Trả lời ngắn', goc:true, st:false, gl:{ai:'Hằng (TK8)', luc:'05/12 14:20', gc:'Lời giải đang khai triển cả hai vế — đúng ý dạng là dùng HĐT hiệu hai bình phương.'}, nd:'Tính nhanh: <span class="m">57² − 43²</span>', da:'1400' },
+  { ma:'T1080412021', loai:'Tự luận', goc:true, st:false, vl:{ai:'Hằng (TK8)', luc:'05/12 14:22', gc:''}, hinh:true, nd:'Một mảnh vườn hình vuông cạnh <span class="m">x</span> (m) được mở rộng mỗi cạnh thêm 3 m (hình vẽ). Tính phần diện tích tăng thêm khi <span class="m">x = 47</span>.', da:'291 m²' },
+  { ma:'T1080412030', loai:'Trả lời ngắn', goc:true, st:false, xong:{loai:'gl', luc:'04/12 21:40', gc:'Claude đã giải lại: Phần 1 nêu nhận dạng a² − 2ab + b² với a = 2x, b = 1; Phần 2 viết lại 3 dòng. Đáp số giữ nguyên.'}, nd:'Tính giá trị của <span class="m">4x² − 4x + 1</span> tại <span class="m">x = 50,5</span>', da:'10 000' },
+]
+const LOP = [
+  { ma:'LOP000412', vai:'📘 Bài giảng', st:true, nd:'Ví dụ dẫn: Tính <span class="m">99²</span> bằng cách viết <span class="m">99 = 100 − 1</span>.', da:'9801' },
+  { ma:'LOP000413', vai:'📘 Bài giảng', st:false, nd:'Tính <span class="m">(x+1)² − (x−1)²</span> tại <span class="m">x = 2025</span>.', da:'8100' },
+  { ma:'LOP000418', vai:'📘 Bài giảng', st:false, nd:'Tính nhanh <span class="m">35² + 65² + 70·65</span>.', da:'10 000' },
+]
+const TEST = [
+  { ma:'T1080412005', nguon:'chon', st:true, nd:'Rút gọn <span class="m">(x+2)² − (x−2)²</span> rồi tính tại <span class="m">x = 1,5</span>.', da:'12' },
+  { ma:'T1080412009', nguon:'chon', st:true, nd:'Tính nhanh <span class="m">101² − 99²</span>.', da:'400' },
+  { ma:'T1080412011', nguon:'bai_test', et:'ET 8A1 · 21/11', st:false, nd:'Tính <span class="m">x³ + 3x² + 3x + 1</span> tại <span class="m">x = 99</span>.', da:'1 000 000' },
+]
+const LUAT = {
+  kho: `<h3>📚 Kho câu — cái gì mới</h3><ul>
+   <li><b>Hàng nút thứ hai</b> trên thẻ câu gốc: <span class="pill p-st">⭐ Standard</span> <span class="pill p-gl">🔁 Giải lại</span> <span class="pill p-vl">🖼 Vẽ lại</span> <b>⇄ Chuyển kho</b>. Chỉ <b>trưởng khối đúng khối trở lên</b> thấy nút; người khác chỉ thấy dấu.</li>
+   <li><b>⭐</b> bấm là gắn / gỡ ngay, cho <b>cả họ</b> (bản sao có dấu theo, không bấm riêng). Học sinh không thấy dấu.</li>
+   <li><b>🔁 / 🖼</b> mở ô ghi chú (không bắt buộc) → "Gửi Claude". Thẻ hiện hộp cam / tím "chờ…"; <b>câu vẫn dùng bình thường</b>. Đi chung hàng ✎ Cần sửa — Claude nhặt mỗi tối.</li>
+   <li>Claude sửa xong ⇒ hộp xanh "đã giải lại / đã vẽ lại: sửa gì" — <b>có hiệu lực ngay</b>, trưởng khối hậu kiểm; chưa ưng thì <b>↶ Gắn lại</b> kèm ghi chú. Bấm <b>✓ Đã xem</b> để ẩn hộp.</li>
+   <li>Thanh <b>Tag</b> lọc ở DB (kho phân trang 40 câu) — số bên cạnh là số câu của dạng đang mở.</li>
+   <li><b>☑ Chọn nhiều</b>: tick nhiều câu → ⭐ / 🔁 / 🖼 / ⇄ cho cả loạt; câu vướng bị từ chối riêng, có lý do.</li></ul>`,
+  lop: `<h3>🏫 Kho trên lớp</h3><ul>
+   <li>Có <b>⭐</b> (giáo trình gợi ý câu ⭐ trước) và <b>⇄ Chuyển kho</b>. Không có 🔁 / 🖼 (kho trên lớp không đo — sửa thẳng bằng ✎ Sửa).</li>
+   <li><b>⭐ ở đây chỉ là dấu, KHÔNG đảo thứ tự</b> — thứ tự là chuỗi giảng người xếp.</li>
+   <li>⇄ sang Kho bài tập / Kho Test: câu nhận mã mới (T1…), <b>người chuyển = người duyệt</b> ⇒ vào kho chuẩn ngay; cần đủ đáp án. Câu đã nằm trong giáo trình vẫn chuyển được (tài liệu cũ vẫn mở được câu).</li></ul>`,
+  test: `<h3>🎯 Kho Test</h3><ul>
+   <li>Đủ 4 nút ⭐ 🔁 🖼 ⇄. ⇄ sang Kho bài tập = bỏ dấu Kho Test (giữ mã). Câu "từ bài test" bỏ ra rồi mà bài test đó được lưu lại thì câu rơi lại.</li>
+   <li>Thứ tự ET / MT lấy câu: <span class="pill p-kt">★</span><span class="pill p-st">⭐</span> → <span class="pill p-kt">★</span> → <span class="pill p-st">⭐</span> kho bài tập → kho bài tập.</li>
+   <li>⇄ sang Kho trên lớp: chỉ câu <b>chưa dùng ở đâu</b> — câu Kho Test gần như đều đã thi ⇒ thường bị từ chối, nút <b>📋 Chép lên Kho trên lớp</b> vẫn còn.</li></ul>`,
+  et: `<h3>④ Builder ET / MT — không có nút mới</h3><ul>
+   <li>Builder <b>chỉ hiện dấu</b>, không gắn tag.</li>
+   <li>⚡ Sinh / ↻ Đổi / mã đề 2–3 lấy theo tầng <span class="pill p-kt">★</span><span class="pill p-st">⭐</span> → <span class="pill p-kt">★</span> → <span class="pill p-st">⭐</span> → còn lại; trong tầng, câu lớp chưa thi trước.</li>
+   <li><b>⭐ "dùng hết rồi mới đến câu khác"</b>: lớp đã thi câu ⭐ ⇒ câu đó xuống sau (với Kho Test vẫn theo luật cũ: hết thì lặp câu thi lâu nhất ⟲).</li>
+   <li>Dòng tổng thêm số ⭐. Giáo trình / BTVN: ⭐ lên trước trong mỗi dạng (không dính Kho Test). App HS / bổ trợ: câu ⭐ em chưa làm chọn trước — không có gì hiện trên màn em.</li></ul>`,
+}
+const tk = () => S.vai === 'tk'
+const $ = (id) => document.getElementById(id)
+
+function nutTag(c, opt) {
+  if (!tk()) return ''
+  const p = []
+  p.push(`<span class="b st ${c.st?'on':''}" onclick="doiSt('${c.ma}','${opt.ds}')" title="${c.st?'Gỡ Standard':'Gắn Standard — câu rất hay, dùng trước (cả họ)'}">${c.st?'⭐ Standard':'☆ Standard'}</span>`)
+  if (opt.lamLai) {
+    p.push(`<span class="pop"><span class="b gl ${c.gl?'on':''}" ${c.gl?'disabled':`onclick="moPop('${c.ma}','gl','${opt.ds}')"`}>🔁 Giải lại</span>${S.pop&&S.pop.ma===c.ma&&S.pop.k==='gl'?popHtml(c,'gl',opt.ds):''}</span>`)
+    p.push(`<span class="pop"><span class="b vl ${c.vl?'on':''}" ${c.vl?'disabled':`onclick="moPop('${c.ma}','vl','${opt.ds}')"`}>🖼 Vẽ lại</span>${S.pop&&S.pop.ma===c.ma&&S.pop.k==='vl'?popHtml(c,'vl',opt.ds):''}</span>`)
+  }
+  p.push(`<span class="b ck" onclick="moCK('${c.ma}','${opt.tu}')">⇄ Chuyển kho</span>`)
+  return `<span class="tach"></span><span class="moi" style="display:inline-flex;gap:4px">${p.join('')}</span>`
+}
+function popHtml(c, k, ds) {
+  const gl = k==='gl'
+  return `<div class="pov" onclick="event.stopPropagation()"><b>${gl?'🔁 Nhờ Claude giải lại':'🖼 Nhờ Claude vẽ lại hình'}</b> <span class="vt">${c.ma}</span>
+    <div class="vt" style="margin:4px 0">${gl?'Claude giải lại TOÀN BỘ lời giải theo luật giải bài của khối. Ghi rõ sai ý chỗ nào thì giải trúng hơn.':'Vẽ lại bằng code, đúng dữ kiện đề.'}</div>
+    <textarea placeholder="Ghi chú (không bắt buộc)${gl?' — vd: phải dùng HĐT, chưa học định lý…':' — vd: hình méo, thiếu kí hiệu góc vuông…'}"></textarea>
+    <div class="row"><span class="nut" onclick="S.pop=null;ve()">Huỷ</span><span class="nut ${gl?'cam':'tim'}" onclick="guiLamLai('${c.ma}','${k}','${ds}',this)">Gửi Claude</span></div></div>`
+}
+function hopNX(c, ds) {
+  let h = ''
+  if (c.gl) h += `<div class="hop cho"><span>🔁 <b>Chờ Claude giải lại</b> <small>· ${c.gl.ai} · ${c.gl.luc}</small>${c.gl.gc?`<br>“${c.gl.gc}”`:''}</span>${tk()?`<span class="r"><span class="b" onclick="goLamLai('${c.ma}','gl','${ds}')" title="Bấm nhầm — gỡ (ghi 'người gỡ tag')">✕ Gỡ</span></span>`:''}</div>`
+  if (c.vl) h += `<div class="hop chovl"><span>🖼 <b>Chờ Claude vẽ lại hình</b> <small>· ${c.vl.ai} · ${c.vl.luc}</small>${c.vl.gc?`<br>“${c.vl.gc}”`:''}</span>${tk()?`<span class="r"><span class="b" onclick="goLamLai('${c.ma}','vl','${ds}')">✕ Gỡ</span></span>`:''}</div>`
+  if (c.xong) h += `<div class="hop xong"><span>✓ <b>${c.xong.loai==='gl'?'Claude đã giải lại':'Claude đã vẽ lại hình'}</b> <small>· ${c.xong.luc} · đang dùng bản mới</small><br>${c.xong.gc}</span>${tk()?`<span class="r"><span class="b">So bản trước</span><span class="b gl" onclick="moPop('${c.ma}','gl','${ds}')">↶ Gắn lại</span><span class="b" onclick="daXem('${c.ma}','${ds}')">✓ Đã xem</span></span>`:''}</div>`
+  return h
+}
+function theCau(c, opt) {
+  const tick = S.cn && c.goc!==false ? `<span class="tick ${S.tick.has(c.ma)?'on':''}" onclick="doiTick('${c.ma}')"></span>` : ''
+  const dau = [
+    c.st ? `<span class="pill p-st" title="Standard — câu rất hay, dùng trước">⭐ Standard</span>` : '',
+    opt.kt ? `<span class="pill p-kt">★ Kho Test${c.nguon==='bai_test'?' · từ '+c.et:''}</span>` : '',
+    c.gl ? `<span class="pill p-gl">🔁 chờ giải lại</span>` : '', c.vl ? `<span class="pill p-vl">🖼 chờ vẽ lại</span>` : '',
+  ].join('')
+  const coNut = c.goc !== false
+  const cu = opt.lop
+    ? `<span class="b">✎ Sửa</span><span class="b">▲▼</span><span class="b">🗑 Bỏ</span>`
+    : `<span class="b duyet">↩ Bỏ duyệt</span><span class="b sua">✎ Sửa</span><span class="b">↪ Chuyển dạng</span><span class="b">🗑 Xoá</span>${opt.kt&&tk()?'<span class="b kt">★ Bỏ ra</span>':(!opt.kt&&tk()&&coNut?'<span class="b kt">☆ Kho Test</span>':'')}`
+  return `<div class="the ${c.banSao?'sao':''}">
+    <div class="h">${tick}<code>${c.ma}</code>${opt.lop?`<span class="chip c-xam">${c.vai}</span>`:`<span class="chip c-xam">${c.loai||'Trả lời ngắn'}</span>`}${c.banSao?'<span class="chip c-xam">bản sao</span>':''}${opt.lop?'':'<span class="chip c-luc">kho chuẩn</span><span class="chip c-tim">AI gán</span>'}
+      <span class="moi" style="display:inline-flex;gap:4px">${dau}</span>
+      <span class="tt">${cu}${coNut?nutTag(c,opt):''}</span></div>
+    ${hopNX(c, opt.ds)}
+    <div class="nd">${c.nd}</div>${c.hinh?'<div class="hinh">[hình đề — sẽ vẽ lại]</div>':''}
+    ${c.lc?`<div class="lc">${c.lc.map((o,i)=>`<span><b>${'ABCD'[i]}.</b>${o}</span>`).join('')}</div>`:''}
+    <div class="da">Đáp án: <b>${c.da}</b></div><div class="lg">▸ Lời giải</div></div>`
+}
+function ds(ten) { return ten==='kho'?KHO:ten==='lop'?LOP:TEST }
+function tim(ma, d) { return ds(d).find(c=>c.ma===ma) }
+function veKho() {
+  let r = KHO
+  if (S.loc==='st') r = r.filter(c=>c.st); if (S.loc==='gl') r = r.filter(c=>c.gl); if (S.loc==='vl') r = r.filter(c=>c.vl)
+  const dem = { st: KHO.filter(c=>c.st&&c.goc).length, gl: KHO.filter(c=>c.gl).length, vl: KHO.filter(c=>c.vl).length }
+  $('locTag').innerHTML = [['','Tất cả'],['st',`⭐ Standard · ${dem.st}`],['gl',`🔁 Chờ giải lại · ${dem.gl}`],['vl',`🖼 Chờ vẽ lại · ${dem.vl}`]]
+    .map(([f,t])=>`<span class="${S.loc===f?'on':''}" onclick="S.loc='${f}';ve()">${t}</span>`).join('')
+  let h = S.tb ? `<div class="tb">✓ ${S.tb}</div>` : ''
+  h += r.map(c=>theCau(c,{ds:'kho',lamLai:true,tu:'bt'})).join('') || '<div class="vt" style="text-align:center;padding:30px">Không có câu nào ở bộ lọc này.</div>'
+  if (S.cn) h += `<div class="cn"><b>${S.tick.size} câu đã chọn</b><span class="vt" style="color:#c7d2fe">(câu gốc — bản sao đi theo)</span><span style="flex:1"></span>
+    <span class="nut" onclick="loat('st')">⭐ Gắn Standard</span><span class="nut" onclick="loat('gl')">🔁 Giải lại</span><span class="nut" onclick="loat('vl')">🖼 Vẽ lại</span><span class="nut chinh" onclick="moCK('__loat','bt')">⇄ Chuyển kho</span>
+    <span class="nut" onclick="S.cn=false;S.tick.clear();ve()">Xong</span></div>`
+  $('dsKho').innerHTML = h
+  $('btnCN').classList.toggle('on', S.cn); $('btnCN').style.display = tk() ? '' : 'none'
+}
+function ve() {
+  document.querySelectorAll('[data-view]').forEach(e=>e.classList.toggle('an', e.dataset.view!==S.tab))
+  document.querySelectorAll('#tab button').forEach(b=>b.classList.toggle('on', b.dataset.t===S.tab))
+  document.querySelectorAll('#vai button').forEach(b=>b.classList.toggle('on', b.dataset.v===S.vai))
+  document.querySelectorAll('.tkonly').forEach(e=>e.style.display = tk()?'':'none')
+  $('ghi').innerHTML = tk() ? '<b>Trưởng khối đúng khối trở lên</b>: thấy nút gắn / gỡ + ⇄ Chuyển kho.' : '<b>GV / TA / phó khối</b>: chỉ thấy dấu ⭐ / 🔁 / 🖼 và hộp trạng thái — không có nút (vẫn có 🚩 Báo sai và ✎ Cần sửa như cũ).'
+  veKho()
+  $('dsLop').innerHTML = LOP.map(c=>theCau(c,{ds:'lop',lop:true,tu:'lop'})).join('')
+  $('dsTest').innerHTML = TEST.map(c=>theCau(c,{ds:'test',kt:true,lamLai:true,tu:'test'})).join('')
+  $('luat').innerHTML = LUAT[S.tab]
+}
+function bao(t){ S.tb=t; ve(); clearTimeout(bao.h); bao.h=setTimeout(()=>{S.tb='';ve()},2600) }
+function doiSt(ma,d){ const c=tim(ma,d); c.st=!c.st; if(d==='kho'&&c.goc) KHO.filter(x=>x.ma.startsWith(ma+'-')).forEach(x=>x.st=c.st); bao(c.st?`Đã gắn ⭐ Standard cho ${ma}${d==='kho'?' (kèm bản sao)':''}`:`Đã gỡ ⭐ Standard khỏi ${ma}`) }
+function moPop(ma,k,d){ S.pop={ma,k}; ve() }
+function guiLamLai(ma,k,d,el){ const c=tim(ma,d); const gc=el.closest('.pov').querySelector('textarea').value.trim(); c[k]={ai:'Hằng (TK8)',luc:'05/12 15:02',gc}; if(c.xong&&c.xong.loai===k) delete c.xong; S.pop=null; bao(k==='gl'?`Đã gửi ${ma} vào hàng ✎ Cần sửa — Claude giải lại tối nay`:`Đã gửi ${ma} — Claude vẽ lại hình tối nay`) }
+function goLamLai(ma,k,d){ const c=tim(ma,d); delete c[k]; bao(`Đã gỡ ${k==='gl'?'🔁':'🖼'} khỏi ${ma}`) }
+function daXem(ma,d){ const c=tim(ma,d); delete c.xong; ve() }
+function doiTick(ma){ S.tick.has(ma)?S.tick.delete(ma):S.tick.add(ma); ve() }
+function loat(k){ if(!S.tick.size) return; const ma=[...S.tick]; ma.forEach(m=>{const c=tim(m,'kho'); if(k==='st'){c.st=true; KHO.filter(x=>x.ma.startsWith(m+'-')).forEach(x=>x.st=true)} else c[k]={ai:'Hằng (TK8)',luc:'05/12 15:04',gc:''}}); S.tick.clear(); bao(`${ma.length} câu: ${k==='st'?'đã gắn ⭐ Standard':k==='gl'?'đã gửi 🔁 Giải lại':'đã gửi 🖼 Vẽ lại'}`) }
+// ⇄ chuyển kho
+let CK = null
+const KHO3 = { lop:['🏫 Kho trên lớp','Giảng — không đo'], bt:['📚 Kho bài tập','Luyện — tới học sinh'], test:['🎯 Kho Test','Chỉ để ra bài test'] }
+function moCK(ma, tu){ CK = { ma, tu, dich:null }; $('ckAi').textContent = ma==='__loat' ? `${S.tick.size} câu đã chọn` : ma; veCK(); $('phu').classList.add('on') }
+function veCK(){
+  $('ckBa').innerHTML = Object.entries(KHO3).map(([k,[t,m]])=>`<div class="kho ${k===CK.tu?'dang':''} ${CK.dich===k?'chon':''}" onclick="${k===CK.tu?'':`CK.dich='${k}';veCK()`}"><div class="k1">${t}</div><div class="k2">${m}</div></div>`).join('')
+  $('ckVai').classList.toggle('an', CK.dich!=='lop')
+  let kq = 'Chọn kho đích.'
+  const loat = CK.ma==='__loat'
+  if (CK.dich) {
+    const cap = CK.tu+'>'+CK.dich
+    if (cap==='bt>test') kq = `<b>Giữ nguyên mã câu</b> — chỉ đánh dấu Kho Test (cả họ gốc–bản sao). Câu rời kho luyện của học sinh.`
+    else if (cap==='test>bt') kq = `<b>Giữ nguyên mã câu</b> — bỏ dấu Kho Test, câu về lại kho luyện. Câu "từ bài test": bài test đó được lưu lại thì câu rơi lại.`
+    else if (CK.dich==='lop') kq = loat
+      ? `<span class="vt">(ví dụ một lô 3 câu)</span> Sẽ chuyển <b>1 / 3</b> câu — câu vướng bị từ chối riêng, câu khác vẫn đi:<ol><li>T1080412030 → mã mới <code>LOP000431</code>; câu cũ vào kho rác (ghi "đã sang Kho trên lớp").</li><li class="x">T1080412003 — từ chối: đã dùng ở ET 8A2 · 14/11 và có 1 bản sao. Dùng 📋 Chép lên Kho trên lớp (câu cũ ở lại).</li><li class="x">T1080412017 — từ chối: đã có trong bài tự luyện của 12 học sinh.</li></ol>`
+      : (CK.tu==='test' ? `<span class="x">Từ chối: câu đã nằm trong bài test (đã được đo) — câu đã dùng không đổi mã. Dùng <b>📋 Chép lên Kho trên lớp</b> (câu ở lại Kho Test).</span>`
+      : `Câu nhận <b>mã mới</b> <code>LOP000431</code> ở Kho trên lớp, xếp cuối chuỗi; câu cũ vào kho rác (ghi "đã sang Kho trên lớp mã … — không khôi phục"). Dấu ⭐ và nhãn đi theo. <br><span class="vt">Chỉ làm được khi câu chưa dùng ở đâu, không có bản sao — vướng thì từ chối kèm lý do.</span>`)
+    else if (CK.tu==='lop') kq = `Câu nhận <b>mã mới</b> <code>T1080412038</code> ở kho bài tập, gán dạng bài này, <b>bạn ký duyệt</b> ⇒ vào kho chuẩn ngay${CK.dich==='test'?' và có dấu ★ Kho Test (người chọn)':''}. Câu lớp cũ vào kho rác; giáo trình đã dùng câu này vẫn mở được.<br><span class="vt">Cần đủ đáp án — thiếu thì sửa ở 🏫 trước.</span>`
+  }
+  $('ckKq').innerHTML = kq
+}
+function dongCK(){ $('phu').classList.remove('on') }
+function xongCK(){ if(!CK.dich) return; dongCK(); bao(`Đã chuyển ${CK.ma==='__loat'?'1 / 3 câu (2 câu bị từ chối — xem lý do)':CK.ma} sang ${KHO3[CK.dich][0]}`) }
+document.querySelectorAll('#tab button').forEach(b=>b.onclick=()=>{S.tab=b.dataset.t;S.pop=null;ve()})
+document.querySelectorAll('#vai button').forEach(b=>b.onclick=()=>{S.vai=b.dataset.v;S.pop=null;S.cn=false;ve()})
+$('btnCN').onclick=()=>{S.cn=!S.cn;S.tick.clear();ve()}
+document.addEventListener('click',e=>{ if(S.pop && !e.target.closest('.pop')){S.pop=null;ve()} })
+ve()
+</script>
+</body>
+</html>

@@ -738,7 +738,7 @@ nằm trong tài liệu thì **chỉ đề thi** (ET / BTVN / giáo trình có c
 ## 17. Tag trên câu (⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình) + ⇄ Chuyển kho giữa 3 kho của một dạng (Thùy chốt 05/12/2026 — LUẬT đã chốt, CHƯA build)
 
 > Thùy 05/12: *"Kho câu hỏi hiện tại đã được AI duyệt, cơ bản là dùng được. Sau này đẩy thêm tài liệu thì càng nhiều câu, và thực tế khi dạy học luôn có một số câu kiểu 'Rất hay' — những câu này nên ưu tiên được dùng trước, khi nào dùng hết mới đến câu khác."* · *"Một số câu giải sai, không đúng ý — cần tag để sau này Claude đọc và giải lại."* · *"Vẽ lại hình — hình xấu cần vẽ lại."* · *"Một dạng có 3 kho: kho trên lớp, kho test, kho bài tập — cần một tính năng luân chuyển dễ dàng giữa 3 kho."*
-> Thùy trả lời 6 câu cùng ngày (bảng §17.6). Phần dưới là luật + thiết kế CTO tự quyết theo luật đã có (đánh dấu **CTO**) — Thùy sửa là thành luật của Thùy.
+> Thùy trả lời 6 câu cùng ngày (bảng §17.6). Mockup (chờ duyệt): `docs/mockup-tag-chuyen-kho.html`. Phần dưới là luật + thiết kế CTO tự quyết theo luật đã có (đánh dấu **CTO**) — Thùy sửa là thành luật của Thùy.
 
 ### 17.1 Luật chung của 3 tag
 
