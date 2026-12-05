@@ -29,7 +29,7 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
   const dong = doan.split('\n')
   if (doan.startsWith('# ')) { html += `<h1>${esc(doan.slice(2))}</h1>`; soVd = 0; continue }
   if (doan.startsWith('### ')) { html += `<h3>${esc(doan.slice(4))}</h3>`; soVd = 0; continue }
-  const mh = doan.match(/^\[HÌNH: ([a-z-]+)\]/)
+  const mh = doan.match(/^\[HÌNH: ([a-z0-9-]+)\]/)
   if (mh) { html += `<div class="hinh">${HINH[mh[1]] ?? '(thiếu hình ' + mh[1] + ')'}</div>`; continue }
   const ky = Object.keys(THE).find((k) => dong[0].startsWith(k))
   if (!ky) { thieuThe.push(doan.slice(0, 60)); html += `<p class="thieu">${esc(doan)}</p>`; continue }

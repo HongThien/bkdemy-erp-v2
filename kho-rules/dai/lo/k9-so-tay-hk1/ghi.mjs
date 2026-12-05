@@ -32,7 +32,7 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
   if (doan.startsWith('### ')) { p.muc.push({ tieu_de: doan.slice(4).trim(), doan: [] }); continue }
   const m = p.muc[p.muc.length - 1]
   if (!m) { loi.push('Đoạn nằm ngoài mọi mục: ' + doan.slice(0, 50)); continue }
-  const mh = doan.match(/^\[HÌNH: ([a-z-]+)\]$/)
+  const mh = doan.match(/^\[HÌNH: ([a-z0-9-]+)\]$/)
   if (mh) {
     if (!HINH[mh[1]]) { loi.push('Thiếu hình ' + mh[1]); continue }
     m.doan.push(`![](data:image/svg+xml;base64,${Buffer.from(HINH[mh[1]], 'utf8').toString('base64')})`); continue

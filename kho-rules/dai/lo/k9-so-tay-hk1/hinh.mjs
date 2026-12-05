@@ -1,3 +1,4 @@
+import { HINH_M9 } from '../../../hinh/lo/k9-so-tay-mo-hinh/hinh-m9.mjs'
 // 5 hình của Phần 4 (đường tròn), vẽ bằng code. Dùng chung cho xem.mjs (bản xem thử) và ghi.mjs (ghi DB dưới dạng ảnh SVG nhúng).
 // ── 5 hình của Phần 4, vẽ bằng code (SVG) ──
 const NET = 'stroke="#1f3a5f" stroke-width="2" fill="none"'
@@ -17,4 +18,6 @@ export const HINH = {
   'hcn-tam-giac': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="240"><polygon points="95,25 25,195 235,195" fill="none" stroke="#1f3a5f" stroke-width="2"/><rect x="60" y="110" width="105" height="85" ${TO} stroke="#1f3a5f" stroke-width="2"/><line x1="95" y1="25" x2="95" y2="195" stroke="#1f3a5f" stroke-width="1.5" stroke-dasharray="5 4"/>${diem(95, 25)}${diem(25, 195)}${diem(235, 195)}${diem(60, 110)}${diem(165, 110)}${diem(60, 195)}${diem(165, 195)}${diem(95, 195)}${chu(89, 18, 'A')}${chu(8, 210, 'B')}${chu(240, 210, 'C')}${chu(42, 108, 'M')}${chu(170, 108, 'N')}${chu(53, 214, 'Q')}${chu(160, 214, 'P')}${chu(99, 214, 'H')}</svg>`,
   // Phần 5 — hộp trong góc tường (O), tấm vách MN đi qua đỉnh P của hộp; tô hai khoảng trống.
   'vach-goc': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 215" width="230"><polygon points="30,70 30,130 110,130" fill="#fde2c8" stroke="none"/><polygon points="110,130 110,190 190,190" fill="#fde2c8" stroke="none"/><rect x="30" y="130" width="80" height="60" ${TO} stroke="#1f3a5f" stroke-width="2"/><line x1="30" y1="20" x2="30" y2="190" stroke="#1f3a5f" stroke-width="3"/><line x1="30" y1="190" x2="235" y2="190" stroke="#1f3a5f" stroke-width="3"/><line x1="30" y1="70" x2="190" y2="190" stroke="#d1495b" stroke-width="2.5"/>${diem(30, 190)}${diem(30, 130)}${diem(110, 130)}${diem(110, 190)}${diem(30, 70)}${diem(190, 190)}${chu(14, 205, 'O')}${chu(12, 135, 'G')}${chu(114, 126, 'P')}${chu(104, 207, 'D')}${chu(12, 74, 'M')}${chu(186, 207, 'N')}${chu(14, 104, 'x')}${chu(146, 207, 'y')}${chu(60, 184, '40', false)}${chu(36, 166, '30', false)}</svg>`,
+  // Phần 6 (Hình nâng cao) — mô hình 9, mỗi bài toán một hình (kho-rules/hinh/lo/k9-so-tay-mo-hinh/hinh-m9.mjs).
+  ...HINH_M9,
 }
