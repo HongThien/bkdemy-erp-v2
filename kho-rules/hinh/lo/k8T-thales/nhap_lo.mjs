@@ -15,7 +15,7 @@ import { createClient } from '@supabase/supabase-js'
 process.loadEnvFile('.env')
 
 const argv = process.argv.slice(2)
-const TH = argv.find((a) => !a.startsWith('--') && !['--chi', '--bo', '--dir', '--html', '--lo', '--nguon', '--loc'].includes(argv[argv.indexOf(a) - 1]))
+const TH = argv.find((a) => !a.startsWith('--') && !['--chi', '--bo', '--dir', '--html', '--lo', '--nguon', '--loc', '--chu-de'].includes(argv[argv.indexOf(a) - 1]))
 const GHI = argv.includes('--ghi')
 const gt = (k) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : null }
 const CHI = gt('--chi') ? new Set(gt('--chi').split(',')) : null
@@ -24,7 +24,7 @@ const DIR = gt('--dir') || 'drafts'           // thư mục bản nháp trong <T
 const CHI_KIEM = argv.includes('--chi-kiem')  // chỉ đọc + kiểm bản nháp, KHÔNG mở DB (cho trạm tự kiểm)
 const HTML = gt('--html')                     // dựng trang duyệt rồi thoát (không DB)
 const TEN_LO = gt('--lo') || 'lô 1'
-const TEN_BAI = { HH00127: 'Định lí Thalès', HH00161: 'Đường trung bình', HH00128: 'Tính chất đường phân giác', HH00162: 'Bổ đề hình thang', HH00131: 'Mê-nê-la-uýt, Xê-va' }
+const TEN_BAI = { HH00127: 'Định lí Thalès', HH00161: 'Đường trung bình', HH00128: 'Tính chất đường phân giác', HH00162: 'Bổ đề hình thang', HH00131: 'Mê-nê-la-uýt, Xê-va', HH00129: 'Tam giác đồng dạng — ba trường hợp', HH00163: 'Đồng dạng tam giác vuông, hệ thức lượng', HH00164: 'Tỉ số đường cao, tỉ số diện tích' }
 if (!TH || !existsSync(join(TH, DIR))) { console.error('Dùng: node nhap_lo.mjs <TH> [--dir drafts_v2] [--chi-kiem] [--ghi]'); process.exit(2) }
 
 // Từ cấm theo bài: lời giải không được dùng kiến thức học SAU bài đó (bản đồ 14/11). Chỉ quét LỜI GIẢI (đề có thể nhắc phân giác… như dữ kiện).
@@ -35,6 +35,10 @@ const CAM = {
   HH00128: new RegExp(`${SAU_DONG_DANG}|Mê-nê-la|Xê-va|bổ đề hình thang`, 'i'),
   HH00162: new RegExp(`${SAU_DONG_DANG}|Mê-nê-la|Xê-va`, 'i'),
   HH00131: new RegExp(SAU_DONG_DANG, 'i'),
+  // Lô 4 (05/12, chủ đề Tam giác đồng dạng HH8T07): thứ tự 129 → 163 → 164, sau đó mới tới chuyên đề Đa giác và diện tích (HH00165/132/166).
+  HH00129: /hệ thức lượng|tỉ số diện tích|tỉ số hai đường cao|phương pháp diện tích|bình phương tỉ số đồng dạng/i,
+  HH00163: /tỉ số diện tích|tỉ số hai đường cao|phương pháp diện tích|bình phương tỉ số đồng dạng/i,
+  HH00164: /phương pháp diện tích/i,
 }
 const DICH = new Set(Object.keys(CAM))
 
@@ -234,7 +238,7 @@ async function dungTrang(ra) {
       ${b.nghi ? `<p class="nghi"><b>Ghi chú soát / nghi vấn:</b> ${toan(b.nghi)}</p>` : ''}${trangHtml}</section>`)
   }
   const dem = Object.entries(chon.reduce((a, b) => (a[b.dich] = (a[b.dich] || 0) + b.y.length, a), {})).map(([k, v]) => `${TEN_BAI[k] || k}: ${v} câu`).join(' · ')
-  writeFileSync(ra, `<title>Hình 8T Thalès ${TEN_LO}</title>
+  writeFileSync(ra, `<title>Hình 8T ${gt('--chu-de') || 'Thalès'} ${TEN_LO}</title>
 <meta name="description" content="Trang duyệt lô Hình–Học 8T chuyên đề Thalès (NĐT + TCHH): đề, hình vẽ lại, sơ đồ tư duy, lời giải, trang sách gốc.">
 <style>
 :root{--bg:#f5f3ee;--card:#fff;--fg:#1d2330;--muted:#5e6676;--line:#e2ddd0;--accent:#2f5d8c;--band:#e8f0fa;--warn:#a3561b;--warn-bg:#fbeee2}
@@ -251,7 +255,7 @@ main{max-width:900px;margin:0 auto}h1{font-size:24px;margin:0 0 6px}.sub{color:v
 .nghi{background:var(--warn-bg);color:var(--fg);border-radius:8px;padding:8px 12px;font-size:13.5px}.nghi b{color:var(--warn)}
 details{margin-top:8px}summary{cursor:pointer;color:var(--accent);font-size:13px}details img{max-width:100%;border:1px solid var(--line)}
 math{font-size:1.05em}
-</style><main><h1>Hình 8T — chuyên đề Thalès, ${TEN_LO}</h1>
+</style><main><h1>Hình 8T — chuyên đề ${gt('--chu-de') || 'Thalès'}, ${TEN_LO}</h1>
 <p class="sub">${gt('--nguon') || 'NĐT Hình I §3 (đường trung bình) + Hình III §1–2 (Thalès) · TCHH chuyên đề 5'}. ${dem}. Để riêng (không vào kho lô này): ${deSau.length} bài — xem các thẻ mờ cuối trang. Đã tự duyệt theo luật 8T; hình vẽ lại 100% bằng code. Mỗi thẻ: đề → hình → sơ đồ tư duy (câu chứng minh) → lời giải; bấm "Trang sách" để đối chiếu.</p>
 ${the.join('\n')}</main>`)
   console.log(`Trang duyệt: ${ra} (${the.length} thẻ, ${trang.size} trang sách)`)
@@ -261,7 +265,8 @@ const c = new pg.Client({ connectionString: process.env.DATABASE_URL_RW ?? proce
 await c.connect()
 try {
   // trùng với câu đã có trong các bài đích
-  const coSan = await c.query(`select ma_cau, dang_chinh, noi_dung from hinh_hoc_cau_hoi where dang_chinh = any($1) and xoa_at is null`, [[...DICH]])
+  // so trùng với MỌI câu Hình 8T (lô 4: bài đồng dạng có thể trùng câu đã vào chủ đề Thalès)
+  const coSan = await c.query(`select ma_cau, dang_chinh, coalesce(nullif(noi_dung,''), cau_hoi_y) noi_dung from hinh_hoc_cau_hoi where dang_chinh in (select ma_bai from hinh_hoc_bai where khoi='8T') and xoa_at is null`)
   for (const r of coSan.rows) { const k = chuanDe(r.noi_dung); if (thayDe.has(k)) loi.push(`${thayDe.get(k)}: TRÙNG đề với câu đã có ${r.ma_cau} (${r.dang_chinh})`) }
   if (loi.length && GHI) throw new Error(`${loi.length} lỗi kiểm — không ghi`)
 
