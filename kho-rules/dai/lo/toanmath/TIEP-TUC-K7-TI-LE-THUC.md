@@ -2,14 +2,13 @@
 
 **Bản đồ:** Thùy TỰ dựng 30/11 (không dùng bản đề xuất `ban-do-moi-k7-hk2-de-xuat.*` — Thùy: "không đạt"). Chủ đề `NCD00273` Tỉ lệ thức · 3 chuyên đề (`NCH00718/720/721`) · 10 nhóm (`NNB02343–02352`) · 27 dạng (`NDB03723–03749`). Dump: `ti-le-thuc-k7/ban-do.md`.
 
-## ⏸ 03/12 — PHÂN DẠNG 969 câu K7 chưa dạng: CÓ KẾT QUẢ, CHƯA NẠP DB (chờ Thùy cho phép)
+## ✅ 05/12 — ĐÃ NẠP DB kết quả phân dạng K7 (Thùy: "Nạp, ax+b=c về 798")
 
-- Thư mục: `kho-rules/dai/lo/b3/k7-dt0312m/` (brief, 16 lô, `ket_qua.json`); mẫu 90 câu người gán ở `b3/_mau/k7-dt0312m.json`. Thư mục `k7-dt0312` (không mẫu) là bản xuất bỏ, không dùng.
-- Câu thật: **cao 758 · vừa 123 · trống 88** (83 thiếu dạng · 3 ngoài chủ đề · 2 đề lỗi). Mẫu: mức cao đúng 66/75 = 88,0%. Đọc 9 câu lệch: 4 máy sai rõ (2 câu xoay vòng bị đẩy sang NDB03747, 1 câu NDB03743→03746, 1 câu NDB00789→00794) · 4 máy đúng theo mô tả hiện hành · 1 lưng chừng (nhận định của Claude, chưa ai chốt).
-- Cần chốt: tìm x dạng ax+b=c đang chia đôi NDB00429 (5 cao, 7 vừa) và NDB00798 (10 cao, 1 vừa). Theo mô tả NDB00798 ("có bước chuyển vế thì chuyển thẳng vào nhóm này") + 1 câu mẫu người gán ⇒ nên về NDB00798.
+- **Ghi:** 733 gán dạng (`nguon='ai'`) · 115 đề xuất mức vừa (`dai_bdm_de_xuat`) · 88 thiếu dạng (`dai_bdm_cau_thieu_dang`). DB tự duyệt thêm **662 câu**. Đọc lại: 0 gán lệch kết quả. 33 câu người đã gán trong ngày 04–05/12 được giữ nguyên (không đè). Danh sách mã để truy / hoàn tác: `b3/k7-dt0312m/nap-0512.json` (xoá gán KHÔNG tự bỏ duyệt).
+- 12 câu ax+b=c máy xếp NDB00429 đã chuyển NDB00798 trước khi nạp. ⚠ **Cần chốt lại:** sáng 05/12 có người gán T107000000967 (`3x−1,5=7,8`) và 968 (`2x−3/4=1/2`) vào **NDB00429** — ngược lệnh này. Ba câu người gán 21/10 (108, 158, 289) thì ở NDB00798.
+- Độ khớp thêm một mẫu độc lập: trong 32 câu máy mức cao mà người vừa gán tay, trùng 27.
 - Đề lỗi: T107000000949 (A không chia hết cho 13) · T1070000001302 (thiếu yêu cầu).
-- Chạy thử (ROLLBACK) cả hai: `node scripts/bdm-b3-ghi-de-xuat.mjs <repo> kho-rules/dai/lo/b3/k7-dt0312m 7` chèn 758 gán · `node scripts/bdm-b3-nap-de-xuat.mjs …/ket_qua.json --mau …/mau_kiem_dap_an.json` nạp 123 đề xuất + 88 thiếu dạng. ⚠ Gán mức cao có thể làm DB TỰ DUYỆT câu đủ điều kiện §C6. Script gán không tự tạo `ghi.lock` — tạo tay.
-- Còn riêng: 684 đề xuất mức cao của lượt đẩy 01/12 chưa thành gán.
+- **Còn lại:** duyệt 115 đề xuất vừa · 88 câu thiếu dạng (chủ yếu thống kê) · 684 đề xuất mức cao của lượt đẩy 01/12 chưa thành gán · mô tả NDB00883 ("không có cộng trừ") trái ví dụ · mẫu 90 câu: mức cao đúng 66/75.
 
 ## ✅ 02/12 — ĐÃ GHI DB: mô tả / lý thuyết / ví dụ cho 85 dạng K7 (Thùy: "ghi đi"); cổng B3 khối 7 thiếu 0 dạng
 

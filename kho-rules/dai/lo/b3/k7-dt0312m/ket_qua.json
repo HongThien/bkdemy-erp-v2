@@ -97,9 +97,9 @@
  },
  {
   "ma_cau": "T1070000001191",
-  "dang_bai_id": "NDB00429",
+  "dang_bai_id": "NDB00798",
   "chac": "cao",
-  "ly_do": "Cô lập thương rồi tìm số chia x, không ngoặc, x một vế."
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/cao)."
  },
  {
   "ma_cau": "T1070000002487",
@@ -157,9 +157,9 @@
  },
  {
   "ma_cau": "T1070000001572",
-  "dang_bai_id": "NDB00429",
+  "dang_bai_id": "NDB00798",
   "chac": "cao",
-  "ly_do": "Cô lập thương rồi tìm số chia chứa x."
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/cao)."
  },
  {
   "ma_cau": "T107000000433",
@@ -2341,9 +2341,9 @@
  },
  {
   "ma_cau": "T107000000994",
-  "dang_bai_id": "NDB00429",
+  "dang_bai_id": "NDB00798",
   "chac": "cao",
-  "ly_do": "Cô lập x qua cộng trừ rồi nhân chia, x một vế."
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/cao)."
  },
  {
   "ma_cau": "T1070000001508",
@@ -2383,9 +2383,9 @@
  },
  {
   "ma_cau": "T1070000001327",
-  "dang_bai_id": "NDB00429",
+  "dang_bai_id": "NDB00798",
   "chac": "cao",
-  "ly_do": "Cô lập x qua cộng trừ rồi chia, x một vế."
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/cao)."
  },
  {
   "ma_cau": "T1070000002320",
@@ -2449,9 +2449,9 @@
  },
  {
   "ma_cau": "T1070000001021",
-  "dang_bai_id": "NDB00429",
+  "dang_bai_id": "NDB00798",
   "chac": "cao",
-  "ly_do": "Cô lập x qua cộng trừ rồi chia hệ số."
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/cao)."
  },
  {
   "ma_cau": "T1070000001168",
@@ -4357,9 +4357,9 @@
  },
  {
   "ma_cau": "T1070000001360",
-  "dang_bai_id": "NDB00429",
-  "chac": "vua",
-  "ly_do": "x là số chia, phải chuyển số hạng trước; có thể xếp quy tắc chuyển vế."
+  "dang_bai_id": "NDB00798",
+  "chac": "cao",
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/vua)."
  },
  {
   "ma_cau": "T1070000001151",
@@ -5179,15 +5179,15 @@
  },
  {
   "ma_cau": "T1070000001105",
-  "dang_bai_id": "NDB00429",
-  "chac": "vua",
-  "ly_do": "Tìm x hai bước trừ rồi chia, không ngoặc; còn ranh giới với chuyển vế."
+  "dang_bai_id": "NDB00798",
+  "chac": "cao",
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/vua)."
  },
  {
   "ma_cau": "T107000000801",
-  "dang_bai_id": "NDB00429",
-  "chac": "vua",
-  "ly_do": "Tìm x hai bước cộng rồi chia, không ngoặc; còn ranh giới với chuyển vế."
+  "dang_bai_id": "NDB00798",
+  "chac": "cao",
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/vua)."
  },
  {
   "ma_cau": "T1070000001143",
@@ -5299,9 +5299,9 @@
  },
  {
   "ma_cau": "T1070000001574",
-  "dang_bai_id": "NDB00429",
-  "chac": "vua",
-  "ly_do": "Tìm x hai bước trừ rồi chia, không ngoặc; còn ranh giới với chuyển vế."
+  "dang_bai_id": "NDB00798",
+  "chac": "cao",
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/vua)."
  },
  {
   "ma_cau": "T1070000001590",
@@ -5503,9 +5503,9 @@
  },
  {
   "ma_cau": "T107000000918",
-  "dang_bai_id": "NDB00429",
-  "chac": "vua",
-  "ly_do": "Tìm x hai bước trừ rồi chia, không ngoặc; còn ranh giới với chuyển vế."
+  "dang_bai_id": "NDB00798",
+  "chac": "cao",
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/vua)."
  },
  {
   "ma_cau": "T1070000001603",
@@ -5833,9 +5833,9 @@
  },
  {
   "ma_cau": "T107000000816",
-  "dang_bai_id": "NDB00429",
-  "chac": "vua",
-  "ly_do": "Tìm x hai bước trừ rồi chia, không ngoặc; còn ranh giới với chuyển vế."
+  "dang_bai_id": "NDB00798",
+  "chac": "cao",
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/vua)."
  },
  {
   "ma_cau": "T1070000001464",
@@ -5857,9 +5857,9 @@
  },
  {
   "ma_cau": "T1070000002303",
-  "dang_bai_id": "NDB00429",
-  "chac": "vua",
-  "ly_do": "Tìm x hai bước cộng rồi chia, không ngoặc; còn ranh giới với chuyển vế."
+  "dang_bai_id": "NDB00798",
+  "chac": "cao",
+  "ly_do": "Thùy 05/12: ax+b=c về NDB00798 (máy xếp NDB00429/vua)."
  },
  {
   "ma_cau": "T1070000001480",

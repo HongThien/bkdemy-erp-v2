@@ -83078,3 +83078,6 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Câu 19** (I trung điểm CH, Bài toán 6): chuỗi tỉ số CI/BE = DC/DE = AI/AE = HI/BE, có diễn giải từng tỉ số.
 - **Câu 20 cũ bỏ** (AE, BD, CH đồng quy). **Bài toán 7 mới** "DE cắt đường thẳng AB tại S": câu 20 P, Q trung điểm AD, BE ⇒ S, P, Q thẳng hàng (gọi Q' = SP ∩ By, Thales hai lần); câu 21 R = BC ∩ Ax, T = AC ∩ By ⇒ S, R, T thẳng hàng (D, E trung điểm AR, BT; T' = SR ∩ By). Hình kéo khung sang trái tới S, lên trên tới T.
 - **Kiểm:** mọi tỉ số / khẳng định mới đúng bằng toạ độ trên 6 vị trí của C (sai số < 1e-13); `kiemSvg` 14 hình đang dùng không tên nào đè; đã nhìn hình câu 11, 20, 21. Phần 6 giờ 21 câu; sổ tay đủ 6 phần 56 câu.
+
+## 05/12 — K7: nạp kết quả phân dạng (Thùy cho phép)
+- 733 gán 'ai' · 115 đề xuất · 88 thiếu dạng · 662 câu DB tự duyệt; 12 câu ax+b=c về NDB00798. Mã câu đã ghi: `kho-rules/dai/lo/b3/k7-dt0312m/nap-0512.json`. Chi tiết + việc cần chốt: `TIEP-TUC-K7-TI-LE-THUC.md`.
