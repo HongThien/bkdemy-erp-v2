@@ -82975,3 +82975,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Đã xem (chỉ xem, không ghi — `kho_test_cau` vẫn 0 dòng):** bản đồ mới Toán K8 — chấm thứ 5 trên thẻ dạng bài; khung chi tiết có nút 🎯 Kho Test ngay dưới 🏫; popup 🎯 (trống, đúng chữ hướng dẫn); hộp 📥 liệt kê câu gốc kho chuẩn của dạng; popup 📚 Kho câu có nút ☆ Kho Test trên từng câu gốc; Hình–Học (Tứ giác) thẻ bài học có nút 🎯 + chấm thứ 5, popup mở được; Hình–Luyện mô hình MH.072 có nút "🎯 Kho Test · 0" cạnh tab, hộp 📥 liệt kê bài + ý + hình. Console không lỗi.
 - **Sửa:** hộp 📥 chỉ hiện đề, không hiện phương án ⇒ chọn câu trắc nghiệm tiêu biểu là chọn mù. Nay hiện đủ A–D + đáp án (tô xanh), câu không trắc nghiệm hiện đáp án.
 - **Chưa kiểm:** bấm cho vào / bỏ ra thật trên màn (đã kiểm ở DB trong giao dịch rồi huỷ) · hộp 📥 Hình–Luyện liệt kê cả bài chưa duyệt (chọn vào thì DB từ chối kèm lý do "bài chưa duyệt").
+
+## 05/12 (10:10) — Sổ tay K9 Phần 5 (Đại nâng cao): viết lại lời giải — ngắn nhưng ĐỦ, mỗi ý một dòng (Thùy: "bị cụt… đừng nhét vào 1 dòng, cần xuống dòng vẫn xuống dòng, cần diễn giải vẫn diễn giải")
+- Mỗi bài giờ 6–10 dòng: gọi ẩn (đủ chữ) → từng đại lượng một dòng → biểu thức → biến đổi → dấu "=" → kết luận. Điều kiện và dấu "=" có từ 2 phương trình trở lên viết bằng ngoặc hệ `egin{cases}`. Bài biến nguyên tách hai trường hợp thành hai dòng gạch đầu dòng. Vẫn chưa ghi DB.
+- Kiểm lại bằng máy các đẳng thức mới thêm (khai triển trung gian 5.1, 5.4, 5.5, 5.8, 5.10; hệ tìm a, b ở 5.11); dựng lại trang, đã nhìn 5.2 và 5.11.
