@@ -5,7 +5,8 @@
 // Khung hình TỰ TÍNH theo các điểm có mặt (điểm vẽ thêm có thể nằm xa, vd N = DB ∩ MA).
 import { boHinh } from '../../../../scripts/anh/nhan_khong_de.mjs'
 
-const R = 100, O = [130, 170], OM = 1.75 * R
+// R lớn so với cỡ chữ (15) để vùng chật quanh N, C, H còn chỗ đặt tên sát điểm (Thùy 05/12: tên N cách N hơi xa).
+const R = 130, O = [160, 200], OM = 1.75 * R
 // Thùy 05/12: M ở BÊN TRÁI, đường tròn bên phải.
 const M = [O[0] - OM, O[1]]
 const cs = R / OM, sn = Math.sqrt(1 - cs * cs)
