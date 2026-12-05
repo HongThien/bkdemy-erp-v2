@@ -1,9 +1,6 @@
 -- ============================================================================
--- BẢN NHÁP đợt 5 Kho Test — CHƯA ÁP. Để ở docs/ (không ở supabase/migrations/): checkout dùng chung, phiên khác chạy
--- `npm run migrate` sẽ áp nhầm. Khi Thùy cho phép: chuyển vào supabase/migrations/<timestamp>_kho_test_rut_khoi_luyen.sql, chạy thử
--- trong giao dịch (đo trước–sau K19 · câu Kho Test không còn ra cho học sinh · câu khác ra như cũ) rồi ROLLBACK, áp `--only`.
--- ----------------------------------------------------------------------------
--- kho_test_rut_khoi_luyen  (đợt 5 — cuối — của spec-kho-cau-hoi.md §16)
+-- 202612051206 — kho_test_rut_khoi_luyen  (đợt 5 — cuối — của spec-kho-cau-hoi.md §16)
+-- Soạn nháp ở docs/kho-test/ (commit 5969c306), Thùy cho áp 05/12; chạy thử trong giao dịch (đo trước–sau K19) rồi ROLLBACK trước khi áp.
 -- ----------------------------------------------------------------------------
 -- VÌ SAO (không phải "làm gì" — đọc SQL là biết làm gì):
 --   Thùy 01/12 (câu 1, chốt): vào Kho Test là RỜI kho bài tập — câu test không còn tới học sinh qua tự luyện · bổ trợ · bù · đuổi · đề trên
@@ -14,7 +11,7 @@
 --       câu in được của đuổi (`fn_duoi_so_cau_giay`) — đúng 5 hàm đang dùng `_kho_dk_du_hinh_sql` + 1 hàm tự chép điều kiện đó;
 --     · gợi ý giáo trình / BTVN: `fn_tl_bdm_goi_y_uu(p_test = false)` (fn_tl_bdm_goi_y gọi vào) · `_tl_hh_goi_y_uu(false)` · `_tl_hh_goi_y_nguyen_bai`.
 --   Điều kiện MỘT nguồn `fn_kho_dk_ngoai_test_sql()`, chỉ dùng cột ma_cau (cổng còn chạy trên view bdm_cau_hoi và bảng KHTN):
---     (a) dấu tự rơi trên đúng mã câu — tra chỉ mục (ma, nguon) mới;  (b) mã mở rộng `fn_kho_test_ma_mo_rong()`: họ gốc–bản sao do người chọn ·
+--     (a) dấu tự rơi trên đúng mã câu (băm bảng dấu một lần);  (b) mã mở rộng `fn_kho_test_ma_mo_rong()`: họ gốc–bản sao do người chọn ·
 --     mọi ý của bài nhiều ý Hình–Học. Không dùng một danh sách gộp cả 8.600 dấu: đo 05/12 mất ~65 ms mỗi lượt gọi — quá nặng cho tự luyện.
 --   Cổng chạy trong hàm quyền chủ (đã soát 05/12: mọi cửa của học sinh là security definer) ⇒ đọc được kho_test_cau dù RLS chỉ cho nhân sự.
 --   Dạng hết câu trắc nghiệm sau khi rút ⇒ luật cũ tự lo (spec-kho-cau-hoi §3.6: 0 MCQ ⇒ trả lời ngắn; không có cả hai ⇒ app báo, học giấy).
@@ -25,7 +22,8 @@
 --   không còn đưa ra câu Kho Test. Muốn trả lại: bỏ dấu câu ở popup 🎯 (trưởng khối) — câu về kho luyện ngay.
 -- ============================================================================
 
-create index if not exists kho_test_cau_ma_idx on public.kho_test_cau (ma, nguon);
+-- KHÔNG thêm chỉ mục (ma, nguon): đo 05/12 trong giao dịch — có chỉ mục thì planner tra TỪNG câu (cổng trên cả bảng Đại 272 → 512 ms),
+-- không có thì băm cả bảng dấu một lần (272 → 287 ms). Bảng dấu nhỏ (~8.700 dòng) ⇒ băm rẻ hơn.
 
 -- ── 1. Mã câu Kho Test phải MỞ RỘNG (không tra thẳng được bằng mã câu) ──────────────────────────────────────────────
 -- người chọn ⇒ cả họ gốc–bản sao (Đại · HGT · Hình–Học) · Hình–Học bài nhiều ý (mọi nguồn) ⇒ mọi ý của bài. Dấu tự rơi Đại / HGT và
