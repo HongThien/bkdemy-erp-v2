@@ -179,3 +179,16 @@ Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<ch
 - **Dữ liệu 12/48 ở `NDB03900` VD1:** với xác suất $\dfrac{1}{10}$ thì 12 lần trong 48 gần như không xảy ra (khoảng $0{,}2\%$); lời nhận xét đã đổi cho không bảo "chỉ vì ít lần", nhưng nếu muốn ví dụ thực tế hơn nên thay câu khác.
 - **Giáp ranh lớp 8, giữ theo lời giải nguồn:** `NDB03896` đếm cặp bằng "mỗi đối tượng ghép với các đối tượng còn lại rồi chia 2" (đã ghi điều kiện chọn cùng lúc), không dùng kí hiệu tổ hợp · `NDB03896` VD2 đếm trực tiếp 37 cặp khác quốc gia, không dùng "45 − 8" như lời giải nguồn (tránh biến cố đối).
 - `NDB03902` VD1: bảng thời gian quảng cáo có khoảng hở giữa 59 và 60 giây ngay trong đề thật; giữ nguyên. Lý thuyết viết theo trí nhớ SGK KNTT chương VIII (bài 30–32), máy này không có sách.
+
+### I.4 Hình chóp `NCD00283` — ĐỀ XUẤT 05/12, CHƯA GHI DB (chờ Thùy nói "ghi")
+
+- **Soạn:** lý thuyết 3 nhóm (`NNB02380–02382`) + 10 dạng (`NDB03904–03913`) · ví dụ 10 dạng × 2 = 20. Tệp nháp `k8-hk2-lt/hinh-chop.txt`, bản xem trước `hinh-chop.html`. Chạy thử chỉ đọc 05/12: sẽ ghi 23 ô, bỏ qua 0. Ghi bằng `lt-vd.mjs ghi hinh-chop.txt` sau khi Thùy nói "ghi".
+- **Dây chuyền:** 1 trạm Sonnet soạn cả 3 nhóm (giao việc `lt/_giao-lt-chop.md`) → cổng `lt-vd.mjs kiem` đạt → 1 trạm soát độc lập tính lại 20 ví dụ bằng máy, kiểm hình chóp dựng được với số đề cho và đề tự đủ khi không có hình (`lt/soat-chop.md`) → điều phối áp 5 chỗ sửa.
+- **Kết quả soát:** 19 ví dụ đúng, 1 sai (`NDB03907` VD2 — câu thật B012-04 Câu 12 có hai phương án đúng C và D), đã thay bằng ví dụ tự soạn phân biệt đường cao / trung đoạn / cạnh bên. Lý thuyết không sai công thức, sửa 3 chỗ câu chữ.
+
+**Cần Thùy xem:**
+- **Ví dụ TỰ SOẠN:** `NDB03909` Sxq chóp tứ giác đều (cả 2) · `NDB03910` Stp (cả 2) — kho chưa có câu tính toán thuần nào cho hai dạng này (các câu thật là bài thực tế, nằm ở `NDB03912`) · `NDB03911` VD1 · `NDB03907` VD2.
+- **Hình đã tả bằng lời** (ô ví dụ không gắn được hình): `NDB03904`, `03905`, `03906`, `03911`, `03912`, `03913`.
+- `NDB03906` VD2 (rubik): số đề là số làm tròn (đường cao đáy 67,5 mm cho cạnh 78 mm, đúng ra khoảng 67,55) — giữ nguyên số và đáp số nguồn.
+- Lý thuyết viết theo trí nhớ SGK KNTT chương X (bài 38–39), máy này không có sách.
+- **Câu trong tệp soạn có vấn đề (chưa ghi kho — sửa trước khi ghi đề):** B012-07 Câu 12 (A "tam giác cân" và C "tam giác nhọn" đều đúng, lời giải loại C là sai) · B012-04 Câu 12 (C và D đều đúng) · B012-04 Câu 8 ("đáy là hình gì": hình vuông cũng là hình bình hành, chữ nhật, thoi nên A, B, D cũng đúng).
