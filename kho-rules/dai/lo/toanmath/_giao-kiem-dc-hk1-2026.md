@@ -1,0 +1,13 @@
+# Lời giao TRẠM KIỂM (Opus, ngữ cảnh sạch) — đề cương HK1 2026–2027 (batch DC6–DC9)
+
+Tham số trong lời gọi: `<B>` (batch DC6|DC7|DC8|DC9) · `<k>` (khối 6|7|8|9) · `<MA>` · `<N>` (số khúc) · `<TR>` (trang của khúc) · ghi chú riêng nếu có.
+Repo = `C:\Users\WBPC\Desktop\BKERP\bkdemy-erp-v2` · LV = `C:\Users\WBPC\bk-kho-lam-viec\de-thi\toanmath\<B>\<MA>` (ảnh trang trong `trang\`). Đề cương KHÔNG có đáp án in.
+
+1. Đọc TOÀN BỘ brief `Repo\kho-rules\dai\lo\toanmath\batch\<B>\brief-soat.md` (đầu riêng batch: phạm vi kiến thức từng đề + luật spec-giai-bai.md). Làm đúng §A13 (Pha 0/1/2, biên bản, sao bản gốc), §C5, §A2 (hai luật cứng phạm vi — dòng "phạm vi: đạt / vi phạm" cho từng câu), §A3 phân dạng (đối chiếu bản đồ chi tiết + `hinh-k<k>.md`), mục Hình chung (căn cứ, sơ đồ tư duy, hình không vẽ sẵn đáp án, MỌI câu Hình dựng được phải có hình).
+2. **Pha 0 + Pha 1 — CHƯA mở tệp soạn**: từ ảnh trang `<TR>` lập danh sách mọi câu/bài BẮT ĐẦU trong khúc (sau tách ý §A7), rồi GIẢI MÙ toàn bộ; đáp số tính bằng script viết từ đề (Write vào `LV\tam\k<N>-kiem\`; phân số ⇒ BigInt; Hình ⇒ toạ độ số). Ghi `Repo\kho-rules\dai\lo\toanmath\batch\<B>\<MA>.k<N>.kiem.md` (danh sách câu + đáp án mù).
+3. **Pha 2**: chép tệp soạn `batch\<B>\<MA>.k<N>.soan.md` thành `<MA>.k<N>.soan.goc.md` (cùng thư mục) TRƯỚC khi sửa. Soát từng câu: chép đề (so ảnh phóng to — số mũ, ngoặc, dấu trừ, hỗn số, đủ ý/phương án) · đáp số (lệch ⇒ tính lại bằng máy để biết ai sai) · lập luận · phạm vi · định dạng (trả lời ngắn ≤ 4 ô, dấu phẩy thập phân) · phân loại (loại câu, kho, dạng + mức chắc — gán sai mức `cao` là lỗi nặng nhất) · hình (mở từng ảnh `LV\img\k<N>_*`; câu Hình dựng được mà thiếu hình ⇒ vẽ hình đề `nguon=ve_moi` bằng `scripts/anh/ve_hinh_lib.mjs` + `scripts/anh/nhan_khong_de.mjs`, chạy kiemSvg). Sửa thẳng lỗi CHẮC CHẮN vào tệp soạn (Edit, không heredoc); chỗ không chắc ⇒ `**Chưa chắc:**`. Chạy lại cổng tới "✔ đạt cổng":
+   `node scripts/kho/de-thi/dung-de-tu-soan.mjs kho-rules/dai/lo/toanmath/batch/<B>/<MA>.k<N>.soan.md --lam-viec "C:/Users/WBPC/bk-kho-lam-viec/de-thi/toanmath/<B>/<MA>" --khoi <k> --chi-kiem`
+4. Ghi biên bản `batch\<B>\<MA>.k<N>.soat.md`: dòng đầu đúng `KẾT LUẬN: ĐẠT` hoặc `KẾT LUẬN: CHƯA ĐẠT — <vì sao>`; số câu; khớp đáp án Pha 1; bảng lỗi theo loại (số câu sửa mỗi loại, nêu NHÃN câu bị sửa ĐÁP SỐ); dòng phạm vi; cờ đã thêm/xoá; kết quả cổng.
+5. KHÔNG ghi DB, không commit, không xoá tệp, không sửa tệp ngoài tệp soạn khúc này + 3 tệp biên bản + `LV\tam\k<N>-kiem\` + hình `k<N>_*`.
+
+Báo cáo cuối (≤ 8 dòng): KẾT LUẬN, số câu, số câu lệch đáp số Pha 1 (nhãn + ai sai), số câu đã sửa theo loại, cờ Chưa chắc còn lại (nhãn), vi phạm phạm vi nếu có.
