@@ -46,3 +46,9 @@ export async function daXemBanSua(kho: KhoTag, ma: string[]): Promise<KetQuaTag>
   if (error) throw error
   return data as KetQuaTag
 }
+/** Số câu mang từng tag của MỘT nút — thanh lọc Tag của popup 📚 (`toan`: dạng bài / nhóm · `hinh_hoc`: bài học). */
+export async function demTagNut(kho: 'toan' | 'hinh_hoc', loai: 'dang_bai' | 'nhom', id: string): Promise<{ standard: number; giai_lai: number; ve_lai: number }> {
+  const { data, error } = await supabase.rpc('fn_kho_tag_dem_nut', { p_kho: kho, p_loai: loai, p_id: id })
+  if (error) throw error
+  return data as { standard: number; giai_lai: number; ve_lai: number }
+}

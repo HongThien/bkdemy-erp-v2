@@ -1,6 +1,6 @@
 // KHO TRÊN LỚP của 1 dạng bài (Đại — Thùy 22/10; Hình–Học: bài học — Thùy 05/11, `nhanh="hinh_hoc"`): 2 chuỗi Bài giảng · Luyện trên lớp. Thêm / sửa / xếp thứ tự / đổi vai /
 // bỏ (kho rác) / chép từ kho luyện. Mutation vá tại chỗ (CLAUDE.md §2), không tải lại cả danh sách.
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { MathText, LoiGiaiXem, inp } from './ui'
 import { uploadKhoImage } from '../../lib/kho/api'
 import type { KhoCauRow } from '../../lib/kho/banDoMoi'
@@ -8,6 +8,7 @@ import {
   cauLopCuaDang, themCauLop, suaCauLop, boCauLop, xepCauLop, chepTuKhoLuyen, khoLuyenCuaDang, NHAN_VAI,
   type CauLop, type CauLopNhap, type VaiLop, type NhanhLop,
 } from '../../lib/kho/khoTrenLop'
+import { useTagCau, DauTagCau, NutTagCau } from './TagCau'
 
 const NHAN_LOAI: Record<string, string> = { tu_luan: 'Tự luận', trac_nghiem: 'Trắc nghiệm', tra_loi_ngan: 'Trả lời ngắn', dung_sai: 'Đúng/Sai' }
 const VAI: VaiLop[] = ['giang', 'luyen']
@@ -23,6 +24,11 @@ export default function KhoTrenLopModal({ dangBaiId, ten, onDong, nhanh = 'dai' 
   const [soan, setSoan] = useState<{ vai: VaiLop; cau: CauLop | null } | null>(null)   // cau null = thêm mới
   const [chep, setChep] = useState<VaiLop | null>(null)
   const [doi, setDoi] = useState(false)   // có ghi gì ⇒ báo cha tải lại số đếm
+  // ⭐ Standard (spec-kho-cau-hoi §17.2): Kho trên lớp chỉ có ⭐, chỉ là DẤU — thứ tự chuỗi giảng do người xếp, máy không đảo.
+  // 🔁 / 🖼 không có ở đây (sửa thẳng bằng ✎ Sửa).
+  const TC = useTagCau('lop', (rows ?? []).map((r) => r.ma_cau))
+  const [tb, setTb] = useState<string | null>(null)
+  const baoTb = (x: string) => { setTb(x); setTimeout(() => setTb(null), 2500) }
   useEffect(() => { setRows(null); cauLopCuaDang(dangBaiId, nhanh).then(setRows).catch((e) => setLoi(e.message ?? String(e))) }, [dangBaiId, nhanh])
   useEffect(() => {
     const f = (e: KeyboardEvent) => { if (e.key === 'Escape' && !soan && !chep) onDong(doi) }
@@ -58,6 +64,7 @@ export default function KhoTrenLopModal({ dangBaiId, ten, onDong, nhanh = 'dai' 
           <button onClick={() => onDong(doi)} className="rounded-md px-2 py-1 text-[13px] text-slate-500 hover:bg-slate-100">✕</button>
         </div>
         {loi && <div className="border-b border-rose-200 bg-rose-50 px-4 py-2 text-[12.5px] text-rose-700">⚠ {loi}</div>}
+        {tb && <div className="border-b border-emerald-200 bg-emerald-50 px-4 py-2 text-[12.5px] text-emerald-700">✓ {tb}</div>}
         {/* auto-rows-max + items-start (Thùy 09/11 "kho trên lớp ko có scroll"): cột có overflow-hidden (bo góc) ⇒ trong lưới được co
             về 0 ⇒ hàng lưới bị ép vừa khung, phần dư bị CẮT thay vì cuộn. Hàng cao theo nội dung ⇒ vùng này cuộn được. */}
         <div className="grid min-h-0 flex-1 auto-rows-max grid-cols-2 items-start gap-4 overflow-y-auto p-4 max-md:grid-cols-1 max-md:gap-3 max-md:p-2.5">
@@ -74,6 +81,7 @@ export default function KhoTrenLopModal({ dangBaiId, ten, onDong, nhanh = 'dai' 
                   {rows && ds.length === 0 && <div className="text-[12.5px] italic text-slate-400">Chưa có câu — thêm mới hoặc chép từ kho luyện.</div>}
                   {ds.map((c, i) => (
                     <TheCau key={c.ma_cau} c={c} so={i + 1}
+                      tag={<><DauTagCau d={TC.dau.get(c.ma_cau)} /><NutTagCau d={TC.dau.get(c.ma_cau)} ma={c.ma_cau} lamLai={false} api={TC} onLoi={setLoi} onTb={baoTb} /></>}
                       len={i > 0 ? () => doiCho(vai, i, i - 1) : null} xuong={i < ds.length - 1 ? () => doiCho(vai, i, i + 1) : null}
                       sua={() => setSoan({ vai, cau: c })} doiVai={() => doiVai(c)} bo={() => bo(c)} />
                   ))}
@@ -104,8 +112,8 @@ export default function KhoTrenLopModal({ dangBaiId, ten, onDong, nhanh = 'dai' 
   )
 }
 
-function TheCau({ c, so, len, xuong, sua, doiVai, bo }: {
-  c: CauLop; so: number; len: (() => void) | null; xuong: (() => void) | null; sua: () => void; doiVai: () => void; bo: () => void
+function TheCau({ c, so, tag, len, xuong, sua, doiVai, bo }: {
+  c: CauLop; so: number; tag?: ReactNode; len: (() => void) | null; xuong: (() => void) | null; sua: () => void; doiVai: () => void; bo: () => void
 }) {
   const chip = (cls: string, t: string) => <span className={`rounded px-1.5 py-0.5 text-[10.5px] font-semibold ${cls}`}>{t}</span>
   return (
@@ -119,6 +127,7 @@ function TheCau({ c, so, len, xuong, sua, doiVai, bo }: {
         <code className="text-[10.5px] text-slate-400">{c.ma_cau}</code>
         {chip('bg-slate-100 text-slate-600', NHAN_LOAI[c.loai_cau] ?? c.loai_cau)}
         {c.nguon_ma_cau && chip('bg-violet-50 text-violet-700', `từ kho luyện ${c.nguon_ma_cau}`)}
+        {tag}
         <span className="ml-auto flex items-center gap-2 text-[11.5px]">
           <button onClick={sua} className="text-indigo-600 hover:underline">✎ Sửa</button>
           <button onClick={doiVai} title={c.vai === 'giang' ? 'Chuyển sang Luyện trên lớp' : 'Chuyển sang Bài giảng'} className="text-slate-500 hover:text-indigo-600">⇄</button>

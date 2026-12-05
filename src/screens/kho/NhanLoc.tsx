@@ -186,7 +186,7 @@ export function ThanhChonNhieu({ so, soHien, onGan, onChonHet, onBo, onXong }: {
 /** Ô tick của một bài ở chế độ chọn nhiều. */
 export function OTickBai({ on, onDoi }: { on: boolean; onDoi: () => void }) {
   return (
-    <button type="button" onClick={(e) => { e.stopPropagation(); onDoi() }} title={on ? 'Bỏ chọn bài này' : 'Chọn bài này để gán nhãn hàng loạt'}
+    <button type="button" onClick={(e) => { e.stopPropagation(); onDoi() }} title={on ? 'Bỏ chọn' : 'Chọn để làm hàng loạt'}
       className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-md border text-[12px] font-bold ${on ? 'border-indigo-600 bg-indigo-600 text-white' : 'border-slate-300 bg-white text-transparent hover:border-indigo-400'}`}>✓</button>
   )
 }

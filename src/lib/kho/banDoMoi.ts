@@ -370,6 +370,19 @@ export async function getKhoCauHinh(loai: 'dang_bai' | 'dung_sai' | 'de_xuat' | 
   if (error) loi(error)
   return ((data ?? []) as (Omit<KhoCauRow, 'tong'> & { tong: number | string })[]).map((r) => ({ ...r, tong: Number(r.tong) }))
 }
+// ── Kho câu lọc theo TAG (spec-kho-cau-hoi §17, mig 202612051201): ⭐ Standard · 🔁 chờ giải lại · 🖼 chờ vẽ lại — lọc ở DB rồi mới cắt trang,
+// cùng hình dạng trả về + cùng thứ tự với getKhoCau / getKhoCauHinh. Chỉ một dạng bài / một nhóm (Đại, HGT) hoặc một bài học (Hình–Học).
+export type KhoCauTagLoc = 'standard' | 'giai_lai' | 've_lai'
+export async function getKhoCauTag(loai: 'dang_bai' | 'nhom', id: string, loc: KhoCauLoc, tag: KhoCauTagLoc, limit = 40, offset = 0): Promise<KhoCauRow[]> {
+  const { data, error } = await supabase.rpc('fn_bdm_kho_cau_tag', { p_loai: loai, p_id: id, p_loc: loc, p_tag: tag, p_limit: limit, p_offset: offset })
+  if (error) loi(error)
+  return ((data ?? []) as (Omit<KhoCauRow, 'tong'> & { tong: number | string })[]).map((r) => ({ ...r, tong: Number(r.tong) }))
+}
+export async function getKhoCauHinhTag(id: string, loc: KhoCauLoc, tag: KhoCauTagLoc, limit = 40, offset = 0, nhan: readonly string[] = []): Promise<KhoCauRow[]> {
+  const { data, error } = await supabase.rpc('fn_hh_kho_cau_tag', { p_loai: 'dang_bai', p_id: id, p_loc: loc, p_tag: tag, p_limit: limit, p_offset: offset, p_nhan: nhan.length ? nhan : null })
+  if (error) loi(error)
+  return ((data ?? []) as (Omit<KhoCauRow, 'tong'> & { tong: number | string })[]).map((r) => ({ ...r, tong: Number(r.tong) }))
+}
 // Sửa 1 ý của bài nhiều ý (Thùy 28/11): đề ý = lời dẫn (của BÀI, đổi là đổi mọi ý) + đã biết + câu hỏi ý — `noi_dung` do trigger ghép nên KHÔNG ghi thẳng.
 export async function suaYCuaBai(a: { maCau: string; baiY: string; cauHoiY: string; daBiet: string | null; dapAn: string | null; loiGiai: string | null; loiDan: string | null }): Promise<void> {
   const { error } = await supabase.from('hinh_hoc_cau_hoi').update({ cau_hoi_y: a.cauHoiY, da_biet: a.daBiet, dap_an: a.dapAn, loi_giai: a.loiGiai }).eq('ma_cau', a.maCau)

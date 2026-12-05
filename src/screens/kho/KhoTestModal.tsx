@@ -2,11 +2,12 @@
 // Dạng bài Đại · Hình giải tích (loai 'dang_bai') · bài học Hình–Học ('bai_hoc') · mô hình Hình–Luyện ('mo_hinh').
 // Xem câu đang ở Kho Test (ai chọn / bài test nào làm câu rơi vào) · ★ Bỏ ra · 📥 Thêm từ kho bài tập. Quyền + điều kiện ở DB (fn_kho_test_gan):
 // chỉ trưởng khối đúng khối trở lên thấy nút sửa. Sau mỗi lần ghi: tải lại NỀN danh sách của nút này, không xoá màn (CLAUDE.md §2 React).
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { MathText, LoiGiaiXem, DeY } from './ui'
 import { getKhoCau, getKhoCauHinh, type KhoCauRow } from '../../lib/kho/banDoMoi'
 import { khoCuaMoHinh, type ChuoiKho } from '../../lib/kho/hinhCay'
 import { khoTestCuaNut, ganKhoTest, nguonTest, type CauTest, type KhoTestCuaNut, type NutTest } from '../../lib/kho/khoTest'
+import { useTagCau, DauTagCau, NutTagCau, HopTagCau } from './TagCau'
 
 const NHAN_LOAI: Record<string, string> = { tu_luan: 'Tự luận', trac_nghiem: 'Trắc nghiệm', tra_loi_ngan: 'Trả lời ngắn', dung_sai: 'Đúng/Sai' }
 const chip = (cls: string, t: string) => <span className={`rounded px-1.5 py-0.5 text-[10.5px] font-semibold ${cls}`}>{t}</span>
@@ -45,6 +46,12 @@ export default function KhoTestModal({ loai, id, ten, onDong }: { loai: NutTest;
   }
   const khoiHien = useMemo(() => (kq ? gom(kq.cau, kq.kho === 'hinh_hoc' || kq.kho === 'hinh_luyen' ? 'don_vi' : 'goc') : []), [kq])
   const daCo = useMemo(() => new Set((kq?.cau ?? []).filter((c) => c.chon_at).map((c) => c.goc)), [kq])   // họ / bài người đã chọn
+  // TAG ⭐ / 🔁 / 🖼 (spec-kho-cau-hoi §17) trên mỗi đơn vị: Đại / HGT = câu gốc của họ · Hình–Học = bài (một ý đại diện) · Hình–Luyện = bài.
+  // 🔁 / 🖼 cho riêng một bản sao làm ở 📚 Kho câu.
+  const [tb, setTb] = useState<string | null>(null)
+  const maTag = (k: Khoi) => (kq?.kho === 'dai' || kq?.kho === 'hgt' ? k.ds[0].goc : k.ds[0].ma_cau)
+  const TC = useTagCau(!kq ? null : kq.kho === 'hinh_hoc' || kq.kho === 'hinh_luyen' ? kq.kho : 'toan', khoiHien.map(maTag))
+  const baoTb = (x: string) => { setTb(x); setTimeout(() => setTb(null), 2500) }
 
   return (
     <div className="fixed inset-0 z-[70] flex items-center justify-center bg-slate-900/40 p-6 max-md:p-0" onClick={() => onDong(doi)}>
@@ -59,6 +66,7 @@ export default function KhoTestModal({ loai, id, ten, onDong }: { loai: NutTest;
           <button onClick={() => onDong(doi)} className="rounded-md px-2 py-1 text-[13px] text-slate-500 hover:bg-slate-100">✕</button>
         </div>
         {loi && <div className="border-b border-rose-200 bg-rose-50 px-4 py-2 text-[12.5px] text-rose-700">⚠ {loi}</div>}
+        {tb && <div className="border-b border-emerald-200 bg-emerald-50 px-4 py-2 text-[12.5px] text-emerald-700">✓ {tb}</div>}
         {tuChoi.length > 0 && (
           <div className="border-b border-amber-200 bg-amber-50 px-4 py-2 text-[12.5px] text-amber-800">
             <b>Không làm được {tuChoi.length} bài:</b> {tuChoi.map((x) => `${x.ma} — ${x.loi}`).join(' · ')}
@@ -75,6 +83,8 @@ export default function KhoTestModal({ loai, id, ten, onDong }: { loai: NutTest;
           )}
           {kq && khoiHien.map((k) => (
             <TheTest key={k.khoa} kho={kq.kho} ds={k.ds} sua={kq.duoc_sua && !dangLam}
+              tag={<><DauTagCau d={TC.dau.get(maTag(k))} /><NutTagCau d={TC.dau.get(maTag(k))} ma={maTag(k)} api={TC} onLoi={setLoi} onTb={baoTb} /></>}
+              hop={<HopTagCau d={TC.dau.get(maTag(k))} ma={maTag(k)} api={TC} onLoi={setLoi} onTb={baoTb} />}
               onBo={(ma) => { if (window.confirm(`Bỏ ${ma} ra khỏi Kho Test?\n(Câu về lại kho bài tập; người chọn thì gỡ cả bản sao của câu gốc.)`)) void gan([ma], false) }} />
           ))}
         </div>
@@ -94,18 +104,20 @@ export default function KhoTestModal({ loai, id, ten, onDong }: { loai: NutTest;
 }
 
 // Một đơn vị Kho Test: Đại = câu gốc + bản sao (thụt vào) · Hình–Học = bài nhiều ý (lời dẫn + các ý) hoặc câu đơn · Hình–Luyện = bài + các ý.
-function TheTest({ kho, ds, sua, onBo }: { kho: KhoTestCuaNut['kho']; ds: CauTest[]; sua: boolean; onBo: (ma: string) => void }) {
+function TheTest({ kho, ds, sua, tag, hop, onBo }: { kho: KhoTestCuaNut['kho']; ds: CauTest[]; sua: boolean; tag?: ReactNode; hop?: ReactNode; onBo: (ma: string) => void }) {
   const dau = ds[0]
   const nguon = [...new Set(ds.flatMap((c) => nguonTest(c)))]
   const nutBo = sua && <button onClick={() => onBo(dau.ma_cau)} className="rounded-md border border-amber-300 bg-amber-50 px-2 py-0.5 text-[11.5px] font-semibold text-amber-700 hover:bg-amber-100">★ Bỏ ra</button>
-  const dauThe = (ma: string, phu?: string) => (
+  const dauThe = (ma: string, phu?: string) => (<>
     <div className="mb-1.5 flex flex-wrap items-center gap-1.5">
       <code className="text-[11px] text-slate-400">{ma}</code>
       {phu && <span className="text-[11.5px] text-slate-500">{phu}</span>}
       {nguon.map((n) => <span key={n} className="rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11px] font-semibold text-amber-700">★ {n}</span>)}
+      {tag}
       <span className="ml-auto">{nutBo}</span>
     </div>
-  )
+    {hop}
+  </>)
   if (kho === 'hinh_luyen') return (
     <div className="rounded-xl border-l-4 border-amber-400 bg-white p-3.5 shadow-sm">
       {dauThe(dau.ma_cau, `${dau.y?.length ?? 0} ý · đã dùng ${dau.so_lan_dung} lần`)}

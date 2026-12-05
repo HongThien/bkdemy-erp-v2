@@ -1,6 +1,8 @@
 // Nhận xét lúc duyệt — phía CLAUDE (Thùy 17/10). Quy trình: docs/quy-trinh-sua-theo-nhan-xet.md · mig 202610171123.
 //
-//   node scripts/kho/nhan-xet.mjs --ds [--ra <file.json>]      nhận xét ĐANG MỞ + nội dung đầy đủ của đối tượng (chỉ đọc)
+//   node scripts/kho/nhan-xet.mjs --ds [--ra <file.json>] [--tag giai_lai|ve_lai]
+//                                                               nhận xét ĐANG MỞ + nội dung đầy đủ của đối tượng (chỉ đọc);
+//                                                               --tag = chỉ nhận xét của nút 🔁 Giải lại / 🖼 Vẽ lại hình
 //   node scripts/kho/nhan-xet.mjs --sua <goi.json> [--ghi]      áp bản sửa + ghi "đã sửa gì" trong CÙNG 1 transaction
 //                                                               (mặc định chạy thử rồi ROLLBACK; --ghi mới commit)
 //   node scripts/kho/nhan-xet.mjs --khong <id,id> "lý do" [--ghi]  không sửa (không đồng ý / thiếu dữ kiện) — người duyệt thấy lý do
@@ -10,6 +12,10 @@
 //   { "nhan_xet": [12, 13], "ghi_chu": "Sửa bước 2: −3 → +3; đáp án 5 → 7",
 //     "thay": [ { "doi_tuong": "cau", "mon": "toan", "ma": "T109…", "cot": { "loi_giai": "…", "dap_an": "7" } },
 //               { "con": "hinh_y", "id": "<uuid>", "cot": { "loi_giai": "…" } } ] }
+// Nhận xét của TAG (Thùy 05/12, spec-kho-cau-hoi §17.3): noi_dung mở đầu "[Giải lại]" / "[Vẽ lại hình]" + ghi chú tuỳ chọn — `tag` trong --ds.
+//   [Giải lại]    ⇒ giải lại TOÀN BỘ lời giải theo spec-giai-bai (Phần A + mục khối); đổi đáp số ⇒ giải mù kiểm lại.
+//   [Vẽ lại hình] ⇒ vẽ lại bằng code (spec-kho-cau-hoi §13: ve_hinh_lib → gan_hinh.mjs --thay), không cắt ảnh sách.
+//   Sửa xong có hiệu lực NGAY (không đụng da_duyet), trưởng khối hậu kiểm trên thẻ câu. Bài nhiều ý Hình–Học: mỗi ý một nhận xét.
 // Chỉ sửa được các cột trong bảng DT bên dưới. KHÔNG đụng da_duyet — người duyệt lại mới duyệt (luật 28/09: không tự làm–tự kiểm–tự ghi).
 import pg from 'pg'
 import fs from 'node:fs'
@@ -63,6 +69,12 @@ if (co('--ds')) {
       from kho_nhan_xet n left join nhan_su ns on ns.id = n.nguoi
      where not exists (select 1 from kho_nhan_xet_xu_ly x where x.nhan_xet_id = n.id)
      order by n.at`)
+  const TAG = { giai_lai: '[Giải lại]', ve_lai: '[Vẽ lại hình]' }
+  const VIEC = { giai_lai: 'GIẢI LẠI toàn bộ lời giải theo spec-giai-bai', ve_lai: 'VẼ LẠI HÌNH bằng code (§13)' }
+  const chiTag = sau('--tag')
+  if (chiTag && !TAG[chiTag]) { console.log('--tag chỉ nhận giai_lai | ve_lai'); process.exit(1) }
+  for (const n of r.rows) n.tag = Object.keys(TAG).find((k) => n.noi_dung.startsWith(TAG[k])) ?? null
+  if (chiTag) r.rows = r.rows.filter((n) => n.tag === chiTag)
   const nhom = new Map()
   for (const n of r.rows) { const k = `${n.doi_tuong}|${n.mon}|${n.ma}`; if (!nhom.has(k)) nhom.set(k, []); nhom.get(k).push(n) }
   const ds = []
@@ -70,7 +82,7 @@ if (co('--ds')) {
   const ra = sau('--ra')
   if (ra) fs.writeFileSync(ra, JSON.stringify(ds, null, 1))
   console.log(`${r.rows.length} nhận xét đang mở · ${ds.length} đối tượng${ra ? ` ⇒ ${ra}` : ''}`)
-  for (const d of ds) for (const n of d.nhan_xet) console.log(`  #${n.id} [${d.doi_tuong}/${d.mon} ${d.ma}] ${n.khau}: ${n.noi_dung.replace(/\s+/g, ' ').slice(0, 140)} — ${n.nguoi}${d.loi ? `  ⚠ ${d.loi}` : ''}`)
+  for (const d of ds) for (const n of d.nhan_xet) console.log(`  #${n.id} [${d.doi_tuong}/${d.mon} ${d.ma}] ${n.tag ? `⟪${VIEC[n.tag]}⟫ ` : ''}${n.khau}: ${n.noi_dung.replace(/\s+/g, ' ').slice(0, 140)} — ${n.nguoi}${d.loi ? `  ⚠ ${d.loi}` : ''}`)
   if (!ra && ds.length) console.log('(thêm --ra <file.json> để lấy nội dung đầy đủ)')
 } else if (co('--sua') || co('--khong')) {
   await c.query('begin')

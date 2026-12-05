@@ -17,7 +17,7 @@ import {
   getCay, themChuDe, suaChuDe, themChuyenDeVaoChuDe, suaChuyenDe, xoaChuDeTronGoi, xoaChuyenDeKhoiChuDe, xoaNhomTronGoi,
   themNhom, suaNhom, themDangBai, suaDangBai, xoaDangBai, sapXep, chuyenNhom, chuyenDangBai, chuyenO,
   nangDangBai, haNhom, gopChuyenDe, getLyThuyetNhom, getViDuDangBai, getLyThuyetDangBai, lyThuyetNhomApi, viDuDangBaiApi, lyThuyetDangBaiApi,
-  getDangCu, ganDangCu, goDoiUng, goDoiUngTheoDich, getCauChuaGan, ganCau, ganCum, getKhoCau, chuyenCauSangDang, xoaCauKho, getKhoCauHinh, chuyenCauHinhSangBai, xoaCauHinh, themYVaoBai, doiThuTuYCuaBai, suaYCuaBai, layCauDeSua, BDM_NHANH, PHAN_HINH, khuonCuaVung, datMonBdm, layMonBdm, tinhNangBdm, type BdmNhanh, type BdmMon,
+  getDangCu, ganDangCu, goDoiUng, goDoiUngTheoDich, getCauChuaGan, ganCau, ganCum, getKhoCau, getKhoCauTag, getKhoCauHinhTag, chuyenCauSangDang, xoaCauKho, getKhoCauHinh, chuyenCauHinhSangBai, xoaCauHinh, themYVaoBai, doiThuTuYCuaBai, suaYCuaBai, layCauDeSua, BDM_NHANH, PHAN_HINH, khuonCuaVung, datMonBdm, layMonBdm, tinhNangBdm, type BdmNhanh, type BdmMon,
   type KhoCauRow, type KhoCauLoc,
   type BdmCay, type BdmChuDe, type BdmO, type BdmNhom, type BdmDangBai, type BdmDangCu, type BdmDangCuRef, type BdmDich, type BdmCauChuaGan,
 } from '../../lib/kho/banDoMoi'
@@ -45,6 +45,8 @@ import { NutBaoSai } from '../../components/BaoSaiCau'
 import { NutSoTay } from '../../components/SoTayDay'
 import { useNhanLoc, doiNhan, ThanhNhan, NhanCuaBai, HopGanNhan, ThanhChonNhieu, OTickBai, QuanLyNhan } from './NhanLoc'
 import type { NhanLoc } from '../../lib/kho/nhanLoc'
+import { useTagCau, DauTagCau, NutTagCau, HopTagCau, ThanhLocTag, ThanhChonTag, type TagLoc } from './TagCau'
+import { demTagNut, type KhoTag, type LoaiLamLai } from '../../lib/kho/tagCau'
 
 // ⭐ CEO 08/10: dựng bản đồ mới TỪ ĐẦU, không bám bản đồ cũ ⇒ TẮT mọi phần tham chiếu bản đồ cũ trên màn soạn
 // (ngăn 📦, nhãn dạng cũ, ⚠ câu chưa gán, dòng "Khớp bản đồ cũ", bảng gán câu). Bảng/hàm DB vẫn giữ: tới bước XẾP BÀI
@@ -1523,9 +1525,49 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
             className="rounded border border-amber-200 bg-white px-1.5 py-0.5 text-[11px] font-medium text-amber-700 hover:bg-amber-50 disabled:opacity-40">☆ Kho Test</button>)}
     </>)
   }
-  const dauThe = (r: KhoCauRow): { tick?: ReactNode; nhan?: ReactNode } => {
+  // ── TAG ⭐ / 🔁 / 🖼 (Thùy 05/12, spec-kho-cau-hoi §17): phạm vi như Kho Test (§17.1) ⇒ cùng cờ registry. Dấu hỏi DB một lượt cho trang
+  // đang hiện; nút chỉ khi DB nói được sửa (trưởng khối đúng khối trở lên). Lọc theo tag chạy ở DB (một dạng bài / nhóm / bài học).
+  const coTag = coTest
+  const TC = useTagCau(coTag ? khoHoi : null, rows.map((r) => r.ma_cau))
+  const coSuaTag = useMemo(() => [...TC.dau.values()].some((d) => d.duoc_sua), [TC.dau])
+  const coLocTag = coTag && (mo.loai === 'dang_bai' || (!mo.hinh && mo.loai === 'nhom'))
+  const [tagLoc, setTagLoc] = useState<{ id: string; t: TagLoc }>({ id: mo.id, t: '' })
+  const tagBat: TagLoc = coLocTag && tagLoc.id === mo.id ? tagLoc.t : ''   // đổi dạng (◀ ▶) ⇒ lọc tag về Tất cả
+  const [demTag, setDemTag] = useState<{ id: string; d: { standard: number; giai_lai: number; ve_lai: number } } | null>(null)
+  const demLai = () => {
+    if (!coLocTag) return
+    const id = mo.id
+    demTagNut(khoHoi, mo.loai as 'dang_bai' | 'nhom', id).then((d) => setDemTag({ id, d })).catch(() => { /* số trên thanh chỉ để xem */ })
+  }
+  useEffect(demLai, [mo.id, mo.loai, coLocTag]) // eslint-disable-line react-hooks/exhaustive-deps
+  const baoTb = (s: string) => { setTb(s); setTimeout(() => setTb(null), 2500); demLai() }
+  const baoLoi = (s: string) => setLoi(s)
+  const dauThe = (r: KhoCauRow): { tick?: ReactNode; nhan?: ReactNode; hop?: ReactNode } => {
     const x = dauNhan(r), t = dauCauTest(r)
-    return { tick: x.tick, nhan: x.nhan || t ? <>{x.nhan}{t}</> : undefined }
+    const d = coTag ? TC.dau.get(r.ma_cau) : undefined
+    const o = x.tick ?? (chonNhieu && coSuaTag && r.la_goc ? <OTickBai on={tick.has(khoaTick(r))} onDoi={() => doiTick(khoaTick(r))} /> : undefined)
+    return {
+      tick: o,
+      nhan: x.nhan || t || d ? <>{x.nhan}{t}<DauTagCau d={d} /><NutTagCau d={d} ma={r.ma_cau} laGoc={r.la_goc} api={TC} onLoi={baoLoi} onTb={baoTb} /></> : undefined,
+      hop: d ? <HopTagCau d={d} ma={r.ma_cau} api={TC} onLoi={baoLoi} onTb={baoTb} /> : undefined,
+    }
+  }
+  // Chọn nhiều dùng chung cho nhãn (§14) và tag: khoá = mã gốc của bài (nhãn) hoặc mã câu gốc (Đại / HGT)
+  const khoaTick = (r: KhoCauRow) => r.ma_nhan ?? r.ma_cau
+  const doiTick = (k: string) => setTick((s) => { const n = new Set(s); if (n.has(k)) n.delete(k); else n.add(k); return n })
+  const tagLoat = async (viec: 'st_bat' | 'st_go' | LoaiLamLai, ghiChu?: string) => {
+    const ma = [...tick].map((k) => rows.find((x) => x.la_goc && khoaTick(x) === k)?.ma_cau).filter((m): m is string => !!m)
+    const theoKho = new Map<KhoTag, string[]>()
+    for (const m of ma) { const k = TC.dau.get(m)?.kho; if (k) theoKho.set(k, [...(theoKho.get(k) ?? []), m]) }
+    const loi: string[] = []
+    try {
+      for (const [k, ds] of theoKho) {
+        const l = viec === 'st_bat' || viec === 'st_go' ? await TC.standard(k, ds, viec === 'st_bat') : await TC.lamLai(k, ds, viec, true, ghiChu)
+        if (l) loi.push(l)
+      }
+      if (loi.length) setLoi(loi.join(' · '))
+      else baoTb(viec === 'st_bat' ? `Đã gắn ⭐ Standard cho ${ma.length} câu` : viec === 'st_go' ? `Đã gỡ ⭐ Standard ở ${ma.length} câu` : `Đã gửi ${ma.length} câu vào hàng ✎ Cần sửa`)
+    } catch (e) { setLoi(e instanceof Error ? e.message : String(e)) }
   }
   const [chuyen, setChuyen] = useState<KhoCauRow | null>(null)   // câu đang chọn dạng bài đích
   // ✎ Sửa (Thùy 08/11 "kho câu cần cho sửa") — mở đúng màn sửa có sẵn: CauModal (câu thường) · DungSaiModal (Đúng/Sai)
@@ -1588,13 +1630,14 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
   const tai = (batDau: number) => {
     const my = ++req.current
     setDang(true); setLoi(null)
-    ;(mo.hinh ? getKhoCauHinh(mo.loai as 'dang_bai' | 'dung_sai' | 'de_xuat' | 'chua_khop', mo.id, loc, TRANG, batDau, nhanBat) : getKhoCau(mo.loai, mo.id, loc, TRANG, batDau))
+    ;(tagBat ? (mo.hinh ? getKhoCauHinhTag(mo.id, loc, tagBat, TRANG, batDau, nhanBat) : getKhoCauTag(mo.loai as 'dang_bai' | 'nhom', mo.id, loc, tagBat, TRANG, batDau))
+      : mo.hinh ? getKhoCauHinh(mo.loai as 'dang_bai' | 'dung_sai' | 'de_xuat' | 'chua_khop', mo.id, loc, TRANG, batDau, nhanBat) : getKhoCau(mo.loai, mo.id, loc, TRANG, batDau))
       .then((r) => { if (my !== req.current) return; setRows((a) => (batDau === 0 ? r : [...a, ...r])); if (r.length) setTong(r[0].tong) })
       .catch((e) => { if (my === req.current) setLoi(e instanceof Error ? e.message : String(e)) })
       .finally(() => { if (my === req.current) setDang(false) })
   }
   const khoaNhan = nhanBat.join(',')
-  useEffect(() => { setRows([]); setTong(0); tai(0) }, [mo.loai, mo.id, loc, khoaNhan]) // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { setRows([]); setTong(0); tai(0) }, [mo.loai, mo.id, loc, khoaNhan, tagBat]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     const f = (e: KeyboardEvent) => { if (e.key === 'Escape') onDong() }
     window.addEventListener('keydown', f); return () => window.removeEventListener('keydown', f)
@@ -1632,11 +1675,18 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
               <button onClick={() => setQuanLy(true)} title="Danh sách nhãn: đổi tên · đổi màu · xoá" className="rounded-md border border-slate-200 bg-white px-2 py-0.5 text-[12px] font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700">⚙ Nhãn</button>
             </>} />
         )}
+        {(coLocTag || (coSuaTag && !coNhan)) && (
+          <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 bg-white px-4 py-1.5 max-md:px-3">
+            {coLocTag && <ThanhLocTag loc={tagBat} dem={demTag?.id === mo.id ? demTag.d : null} onLoc={(t) => setTagLoc({ id: mo.id, t })} />}
+            {coSuaTag && !coNhan && <button onClick={() => { setChonNhieu((v) => !v); setTick(new Set()) }} title="Tick nhiều câu rồi gắn ⭐ / 🔁 / 🖼 cho cả loạt"
+              className={`ml-auto rounded-md border px-2 py-0.5 text-[12px] font-medium ${chonNhieu ? 'border-indigo-300 bg-indigo-50 text-indigo-700' : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700'}`}>☑ Chọn nhiều</button>}
+          </div>
+        )}
         <div className="min-h-0 flex-1 space-y-3 overflow-y-auto p-4 max-md:p-2.5">
           {loi && <div className="rounded-md bg-rose-50 px-3 py-2 text-[12.5px] text-rose-700">{loi} <button onClick={() => setLoi(null)} className="ml-2 underline">ẩn</button></div>}
           {NL.loi && coNhan && <div className="rounded-md bg-rose-50 px-3 py-2 text-[12.5px] text-rose-700">Nhãn lọc: {NL.loi}</div>}
           {tb && <div className="rounded-md bg-emerald-50 px-3 py-2 text-[12.5px] text-emerald-700">✓ {tb}</div>}
-          {!dang && !loi && rows.length === 0 && <div className="py-10 text-center text-[13px] text-slate-400">{nhanBat.length ? 'Không bài nào có đủ các nhãn đang bật.' : `Không có câu nào${loc !== 'tat_ca' ? ' ở bộ lọc này' : ''}.`}</div>}
+          {!dang && !loi && rows.length === 0 && <div className="py-10 text-center text-[13px] text-slate-400">{nhanBat.length ? 'Không bài nào có đủ các nhãn đang bật.' : `Không có câu nào${loc !== 'tat_ca' || tagBat ? ' ở bộ lọc này' : ''}.`}</div>}
           {/* Hình–Học bài nhiều ý (Thùy 09/11): các ý CÙNG BÀI đứng liền nhau (DB xếp sẵn) ⇒ gom 1 thẻ kiểu kho Hình–Luyện; câu thường như cũ */}
           {gomBaiY(rows).map((g) => g.length > 1 || g[0].bai_y
             ? <BaiYKho key={g[0].bai_y + ':' + g[0].ma_cau} ys={g} {...dauThe(g[0])} onXoa={(r, ca) => void xoa(r, ca)} onDuyet={(r, d) => void doiDuyet(r, d)} onSua={(r) => void moSua(r)}
@@ -1647,7 +1697,14 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
           {!dang && rows.length < tong && (
             <button onClick={() => tai(rows.length)} className="mx-auto block rounded-md border border-slate-300 bg-white px-4 py-1.5 text-[12.5px] font-medium text-slate-700 hover:border-indigo-300">Tải thêm {Math.min(TRANG, tong - rows.length)} câu</button>
           )}
-          {coNhan && chonNhieu && (() => {
+          {chonNhieu && coSuaTag && (() => {
+            const dangHien = [...new Set(rows.filter((x) => x.la_goc).map(khoaTick))]
+            return <ThanhChonTag so={tick.size} soHien={dangHien.length} lamLai onTag={tagLoat} onChonHet={() => setTick(new Set(dangHien))}
+              onBo={() => setTick(new Set())} onXong={() => { setChonNhieu(false); setTick(new Set()) }}
+              nhan={coNhan ? <button type="button" disabled={!tick.size} onClick={(e) => setHop({ neo: e.currentTarget.getBoundingClientRect(), ma: [...tick] })}
+                className="rounded-md bg-white px-2.5 py-1 text-[12.5px] font-semibold text-slate-900 hover:bg-slate-100 disabled:opacity-40">Gán / gỡ nhãn ▾</button> : undefined} />
+          })()}
+          {coNhan && chonNhieu && !coSuaTag && (() => {
             const dangHien = [...new Set(rows.filter((x) => x.la_goc && x.ma_nhan).map((x) => x.ma_nhan!))]
             return <ThanhChonNhieu so={tick.size} soHien={dangHien.length} onGan={(neo) => setHop({ neo, ma: [...tick] })} onChonHet={() => setTick(new Set(dangHien))}
               onBo={() => setTick(new Set())} onXong={() => { setChonNhieu(false); setTick(new Set()) }} />
@@ -1697,7 +1754,7 @@ function ThaoTacCau({ r, onChuyen, onXoa, onDuyet, onSua }: { r: KhoCauRow; onCh
     </span>
   )
 }
-function CauKho({ r, nhom, tick, nhan, onChuyen, onXoa, onDuyet, onSua }: { r: KhoCauRow; nhom: boolean; tick?: ReactNode; nhan?: ReactNode; onChuyen?: () => void; onXoa: (caBanSao: boolean) => void; onDuyet?: (duyet: boolean) => void; onSua?: () => void }) {
+function CauKho({ r, nhom, tick, nhan, hop, onChuyen, onXoa, onDuyet, onSua }: { r: KhoCauRow; nhom: boolean; tick?: ReactNode; nhan?: ReactNode; hop?: ReactNode; onChuyen?: () => void; onXoa: (caBanSao: boolean) => void; onDuyet?: (duyet: boolean) => void; onSua?: () => void }) {
   const nguonGan = r.nguon_gan === 'chua_khop' || r.nguon_gan === 'thieu_dang' || r.nguon_gan === 'dung_sai' ? null : r.nguon_gan.startsWith('de_xuat') ? 'AI đề xuất (chưa chắc)' : r.nguon_gan.endsWith(':ai') ? 'AI gán' : r.nguon_gan.endsWith(':nguoi') ? 'người gán' : (r.nguon_gan.startsWith('gan_cum') || r.nguon_gan.endsWith(':cum')) ? 'gán theo cụm' : r.nguon_gan.startsWith('doi_ung') ? 'theo dạng cũ' : r.nguon_gan
   const chip = (c: string, t: string) => <span className={`rounded px-1.5 py-0.5 text-[10.5px] font-semibold ${c}`}>{t}</span>
   return (
@@ -1716,6 +1773,7 @@ function CauKho({ r, nhom, tick, nhan, onChuyen, onXoa, onDuyet, onSua }: { r: K
         {nhan}
         <ThaoTacCau r={r} onChuyen={onChuyen} onXoa={onXoa} onDuyet={onDuyet} onSua={onSua} />
       </div>
+      {hop}
       {r.ly_do && <div className="mb-1.5 rounded bg-amber-50 px-2 py-1 text-[12px] text-amber-800">{r.nguon_gan.startsWith('de_xuat') ? 'Lý do đề xuất' : r.nguon_gan === 'thieu_dang' ? 'Vì sao thiếu dạng' : 'Vì sao chưa khớp'}: {r.ly_do}</div>}
       <div className="text-[13.5px] leading-relaxed text-slate-900"><MathText>{r.noi_dung}</MathText></div>
       {r.anh_de && <img src={r.anh_de} alt="" className="mt-2 max-h-56 rounded border border-slate-200" />}
@@ -1753,7 +1811,7 @@ function gomBaiY(rows: KhoCauRow[]): KhoCauRow[][] {
 // Thẻ BÀI NHIỀU Ý (Hình–Học) — khuôn thẻ kho Hình–Luyện (CayNhanh › Kho bài): mã bài · chuỗi ý a → b → c, hình trái, lời dẫn
 // dải xanh, mỗi ý 1 khung (câu hỏi ý + dòng "Đã biết" nếu có) kèm thao tác của câu ý đó; lời giải từng ý mở khi bấm.
 // Mỗi ý là 1 câu kho thật (mã HHC riêng) ⇒ duyệt / sửa / xoá theo ý; không "chuyển dạng" lẻ 1 ý (ý luôn thuộc bài học của bài).
-function BaiYKho({ ys, tick, nhan, onXoa, onDuyet, onSua, onThemY, onDoiThuTu }: { ys: KhoCauRow[]; tick?: ReactNode; nhan?: ReactNode; onXoa: (r: KhoCauRow, caBanSao: boolean) => void; onDuyet: (r: KhoCauRow, duyet: boolean) => void; onSua: (r: KhoCauRow) => void
+function BaiYKho({ ys, tick, nhan, hop, onXoa, onDuyet, onSua, onThemY, onDoiThuTu }: { ys: KhoCauRow[]; tick?: ReactNode; nhan?: ReactNode; hop?: ReactNode; onXoa: (r: KhoCauRow, caBanSao: boolean) => void; onDuyet: (r: KhoCauRow, duyet: boolean) => void; onSua: (r: KhoCauRow) => void
   onThemY: (baiY: string, cauHoi: string, daBiet: string | null, sau: string | null) => Promise<boolean>; onDoiThuTu: (baiY: string, dsMaCau: string[]) => Promise<void> }) {
   const [moLg, setMoLg] = useState(false)
   const [them, setThem] = useState<{ cauHoi: string; daBiet: string; sau: string } | null>(null)   // form thêm ý; sau = mã câu ý đứng trước ('' = cuối bài)
@@ -1778,6 +1836,7 @@ function BaiYKho({ ys, tick, nhan, onXoa, onDuyet, onSua, onThemY, onDoiThuTu }:
             </span>))}
         </span>
       </div>
+      {hop}
       <div className="flex gap-5 max-md:flex-col max-md:gap-3">
         {dau.anh_de
           ? <img src={dau.anh_de} alt="" className="h-48 w-64 shrink-0 self-start rounded-lg border border-slate-200 bg-white object-contain max-md:w-full" />
