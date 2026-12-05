@@ -1,10 +1,7 @@
 -- ============================================================================
--- BẢN NHÁP đợt 4 Kho Test — CHƯA ÁP. Để ở docs/ (không ở supabase/migrations/): checkout dùng chung, phiên khác chạy
--- `npm run migrate` sẽ áp nhầm. Khi Thùy cho phép: chuyển vào supabase/migrations/<timestamp>_kho_test_tu_roi.sql, chạy thử trong
--- giao dịch (lưu thử ET · gán thử MT · đo lệnh GHI trước–sau) rồi ROLLBACK, áp bằng `node scripts/migrate.mjs --only <file>`.
--- Migration này KHÔNG đánh dấu bài test cũ — lượt đó là file riêng `4b_danh_dau_bai_test_cu.sql`, xin phép riêng.
--- ----------------------------------------------------------------------------
--- kho_test_tu_roi  (đợt 4 của spec-kho-cau-hoi.md §16)
+-- 202612051059 — kho_test_tu_roi  (đợt 4 của spec-kho-cau-hoi.md §16)
+-- Soạn nháp ở docs/kho-test/ (commit 521ffa02), Thùy cho áp 05/12 ("Áp cả hai"); chạy thử trong giao dịch rồi ROLLBACK trước khi áp.
+-- Migration này KHÔNG đánh dấu bài test cũ — lượt đó là 202612051100_kho_test_danh_dau_bai_test_cu.sql.
 -- ----------------------------------------------------------------------------
 -- VÌ SAO (không phải "làm gì" — đọc SQL là biết làm gì):
 --   Thùy 01/12: "câu nào đã từng ở trong bài test thì rơi luôn vào kho test — giáo viên chọn 1 câu ở kho bài tập làm test thì câu đấy

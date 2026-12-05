@@ -83020,3 +83020,11 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
   - Bộ kiểm lặp vô hạn ở lượt đột biến (đề bị làm hỏng thành vô nghiệm, vòng `for(;;)`) ⇒ thêm cận 10^6.
   - Xé giấy: chỉ sinh ca "Không" — ca "Có" phụ thuộc cách hiểu lượt xé đầu (xé hết hay một phần); bộ kiểm xét cả hai cách hiểu.
 - **Chưa làm:** chưa sinh form MCQ cho lô này.
+
+## 05/12 (11:10) — KHO TEST đợt 4: câu vào bài test thì tự vào Kho Test + đánh dấu bài test cũ — mig `202612051059` + `202612051100` ĐÃ ÁP (bằng `--only`, đúng thứ tự)
+- **Lệnh:** Thùy 05/12 "Làm đợt 4" rồi "Áp cả hai". Luật: `spec-kho-cau-hoi.md` §16.1 (phương án B — chỉ đúng câu đã thi; Hình–Học cả bài nhiều ý).
+- **Trigger (`202612051059_kho_test_tu_roi`):** `trg_kho_test_roi_cau_ins` / `_upd` trên `tai_lieu_cau` (cấp câu lệnh, bảng chuyển tiếp) + `trg_kho_test_roi_ma_de` trên `tai_lieu` (khi `etMaDe` đổi) — chỉ tài liệu `et` · `mt_buoi` · `de_test_dau_vao`; MT mẫu không tính. Lõi `_kho_test_roi(jsonb)` chạy quyền chủ (bảng dấu không có policy ghi — quyền người lưu ET sẽ bị RLS chặn và hỏng lượt lưu), `on conflict do nothing` (giữ bài test đầu tiên). Không có trigger xoá dấu. Hình–Luyện chưa rơi.
+- **Ghi một lần (`202612051100_kho_test_danh_dau_bai_test_cu`):** mọi câu đã nằm trong ET (cũ + mới) · MT gán buổi · đề test đầu vào, cả mã đề 2/3 ⇒ `kho_test_cau` Đại 7.912 · HGT 385 · Hình–Học 347 (khớp số đếm báo Thùy trước khi xin phép).
+- **Kiểm trước khi áp (giao dịch rồi ROLLBACK):** lưu lại ET «ET 10B2 · 04/12» ⇒ dấu 6 câu đề 1; đặt lại etMaDe ⇒ thêm 12 câu đề 2/3; đổi cau_hinh mà etMaDe giữ ⇒ không chạy · MT gán buổi lưu lại ⇒ 8 câu · giáo trình buổi và MT mẫu ⇒ 0 dấu · xoá câu khỏi đề ⇒ dấu giữ · lượt lưu (xoá + chèn lại 6 câu) trước 97 ms / sau 98 ms; giáo trình 94 / 95 ms · lượt đánh dấu 399 ms, chạy lại không thêm dòng · 3 hàm mới không ai đăng nhập gọi thẳng được.
+- **Sau khi áp:** đếm lại = 7.912 / 385 / 347 · `schema.md` thêm đúng 3 trigger + 3 hàm · `check:kien-truc` CỨNG = 0, 2 mục TRẦN đỏ có từ trước.
+- **Hệ quả ngay:** ET / MT (đợt 3) giờ xếp câu đã từng thi lên trước trong mỗi dạng (bậc "tự rơi"); giáo trình / BTVN không đổi; học sinh chưa bị ảnh hưởng (đợt 5 chưa làm).

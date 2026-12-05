@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-632 bảng · 43 view · 0 enum · 525 trigger · 2179 function
+632 bảng · 43 view · 0 enum · 528 trigger · 2182 function
 
 ## _app_secrets
 
@@ -12273,8 +12273,11 @@ WITH luot AS (
 | tai_lieu | trg_de_test_chi_nguon_mt | BEFORE | INSERT/UPDATE | _de_test_chi_nguon_mt |
 | tai_lieu | trg_et_khong_tron_ban_do | BEFORE | INSERT/UPDATE | _et_khong_tron_ban_do |
 | tai_lieu | trg_gtt_theo_ngay_day | AFTER | INSERT/UPDATE | _gtt_theo_ngay_day |
+| tai_lieu | trg_kho_test_roi_ma_de | AFTER | INSERT/UPDATE | _trg_kho_test_roi_ma_de |
 | tai_lieu | trg_tai_lieu_duyet_log | AFTER | UPDATE | _trg_tai_lieu_duyet_log |
 | tai_lieu | trg_tl_dong_bo_cau_hinh_in | AFTER | UPDATE | _tl_dong_bo_cau_hinh_in |
+| tai_lieu_cau | trg_kho_test_roi_cau_ins | AFTER | INSERT | _trg_kho_test_roi_cau |
+| tai_lieu_cau | trg_kho_test_roi_cau_upd | AFTER | UPDATE | _trg_kho_test_roi_cau |
 | test_dau_vao_phan_cong | trg_log_test_dau_vao_phan_cong | BEFORE | INSERT/UPDATE | log_test_dau_vao_phan_cong |
 | test_dau_vao_thoi_luong | trg_log_test_dau_vao_thoi_luong | AFTER | INSERT/DELETE/UPDATE | _lich_test_ghi_log |
 | test_dau_vao_thoi_luong | trg_updated_test_dau_vao_thoi_luong | BEFORE | UPDATE | _lich_test_cham_updated |
@@ -12748,6 +12751,7 @@ WITH luot AS (
 - `_kho_ten_dang(p_mon text, p_ma_dang text)` → text
 - `_kho_test_don_vi(p_kho text, p_ma text, OUT goc text, OUT thi text, OUT khoi text, OUT loi text)` → record
 - `_kho_test_mon(p_kho text)` → text
+- `_kho_test_roi(p_cap jsonb)` → integer
 - `_khoi_nguoi_theo_doi(p_mon text, p_khoi text, p_ta uuid)` → TABLE(nhan_su_id uuid)
 - `_khoi_quan_ly()` → TABLE(mon text, khoi text, nhan_su_id uuid, cap text, vi_tri_id uuid)
 - `_khoi_so(p_khoi text)` → integer
@@ -13096,6 +13100,8 @@ WITH luot AS (
 - `_trg_kho_cau_dang()` → trigger
 - `_trg_kho_cau_dang_cau()` → trigger
 - `_trg_kho_cau_khuon_log()` → trigger
+- `_trg_kho_test_roi_cau()` → trigger
+- `_trg_kho_test_roi_ma_de()` → trigger
 - `_trg_log_doi_dang()` → trigger
 - `_trg_log_kho_sua()` → trigger
 - `_trg_nhan_su_chan_ghi()` → trigger

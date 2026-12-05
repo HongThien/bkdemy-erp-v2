@@ -1,10 +1,8 @@
 -- ============================================================================
--- BẢN NHÁP đợt 4b Kho Test — CHƯA ÁP. Lượt GHI DỮ LIỆU một lần: đánh dấu 'bai_test' cho mọi câu đã nằm trong bài test TRƯỚC khi có
--- trigger tự rơi (4_kho_test_tu_roi.sql). Áp SAU file 4 (câu lưu trong khoảng giữa đã được trigger đánh dấu; on conflict do nothing).
--- Khi Thùy cho phép: chuyển vào supabase/migrations/<timestamp>_kho_test_danh_dau_bai_test_cu.sql, chạy thử trong giao dịch (đếm
--- khớp số đã báo) rồi ROLLBACK, áp bằng `node scripts/migrate.mjs --only <file>`.
--- ----------------------------------------------------------------------------
--- kho_test_danh_dau_bai_test_cu  (đợt 4 của spec-kho-cau-hoi.md §16)
+-- 202612051100 — kho_test_danh_dau_bai_test_cu  (đợt 4 của spec-kho-cau-hoi.md §16)
+-- Lượt GHI DỮ LIỆU một lần: đánh dấu 'bai_test' cho mọi câu đã nằm trong bài test TRƯỚC khi có trigger tự rơi
+-- (202612051059_kho_test_tu_roi — áp trước file này; câu lưu trong khoảng giữa đã được trigger đánh dấu, on conflict do nothing).
+-- Soạn nháp ở docs/kho-test/ (commit 521ffa02), Thùy cho áp 05/12 ("Áp cả hai"); chạy thử trong giao dịch rồi ROLLBACK trước khi áp.
 -- ----------------------------------------------------------------------------
 -- VÌ SAO (không phải "làm gì" — đọc SQL là biết làm gì):
 --   Thùy 01/12 luật "câu đã từng ở trong bài test thì rơi vào Kho Test" + chọn phương án B cho bài test CŨ (chỉ đúng câu đã nằm trong đề,
