@@ -10,8 +10,8 @@ const ROOT = path.resolve(HERE, '../../../../..')
 const req = createRequire(path.join(ROOT, 'package.json'))
 const [CACH, TEP = 'phan-thuc.txt'] = process.argv.slice(2)
 if (!['kiem', 'html', 'thu', 'ghi'].includes(CACH)) { console.error('Dùng: lt-vd.mjs kiem|html|thu|ghi [tệp.txt]'); process.exit(2) }
-const CHU_DE = { 'phan-thuc.txt': 'NCD00280', 'pt-ham-so.txt': 'NCD00281', 'xac-suat.txt': 'NCD00282', 'hinh-chop.txt': 'NCD00283' }[TEP]
-const TEN_CHU_DE = { NCD00280: 'Phân thức đại số', NCD00281: 'Phương trình bậc nhất và hàm số bậc nhất', NCD00282: 'Xác suất', NCD00283: 'Hình chóp' }[CHU_DE]
+const CHU_DE = { 'phan-thuc.txt': 'NCD00280', 'pt-ham-so.txt': 'NCD00281', 'xac-suat.txt': 'NCD00282', 'hinh-chop.txt': 'NCD00283', 'du-lieu.txt': 'NCD00279' }[TEP]
+const TEN_CHU_DE = { NCD00280: 'Phân thức đại số', NCD00281: 'Phương trình bậc nhất và hàm số bậc nhất', NCD00282: 'Xác suất', NCD00283: 'Hình chóp', NCD00279: 'Dữ liệu và biểu đồ' }[CHU_DE]
 if (!CHU_DE) { console.error('Chưa khai báo chủ đề cho tệp ' + TEP); process.exit(2) }
 
 // ── đọc tệp nháp ──
@@ -114,7 +114,7 @@ code{background:#e9eaf0;border-radius:4px;padding:1px 5px;font-size:12px;font-we
 .tx{margin:4px 0 8px}.d{margin:3px 0}section,.k{overflow-x:auto}ol{margin:2px 0 0 0;padding-left:22px}li{margin:3px 0}math{font-size:1.08em}
 .dau{background:#fff8dc;border:1px solid #ecd98a;border-radius:10px;padding:10px 14px;font-size:14px}
 </style></head><body><h1>Khối 8 học kì II — chủ đề ${TEN_CHU_DE} <code>${CHU_DE}</code></h1>
-<div class="dau"><b>BẢN XEM TRƯỚC của tệp nháp</b> (đã ghi DB hay chưa: xem <code>kho-rules/dai/ban-do-moi-k8-ghi-chu.md</code> mục I; sau khi ghi thì DB là nguồn đúng). Lý thuyết ${dem('ly_thuyet', 'NNB')} nhóm + ${dem('ly_thuyet', 'NDB')} dạng, ví dụ ${dem('vi_du', 'NDB')} dạng × 2. Lý thuyết viết theo SGK Toán 8 Kết nối tri thức tập 2, ${{ NCD00280: 'chương VI (bài 21–24)', NCD00281: 'chương VII (bài 25–29)', NCD00282: 'chương VIII (bài 30–32)', NCD00283: 'chương X (bài 38–39)' }[CHU_DE]}; ví dụ lấy từ đề thi / đề cương thật đã soát ĐẠT + kiểm mù (mã đề ghi ở dòng "Nguồn đề"). Khung màu dựng bằng đúng parser thẻ của app. Tệp nháp: <code>kho-rules/dai/lo/toanmath/k8-hk2-lt/${TEP}</code>.</div>
+<div class="dau"><b>BẢN XEM TRƯỚC của tệp nháp</b> (đã ghi DB hay chưa: xem <code>kho-rules/dai/ban-do-moi-k8-ghi-chu.md</code> mục I; sau khi ghi thì DB là nguồn đúng). Lý thuyết ${dem('ly_thuyet', 'NNB')} nhóm + ${dem('ly_thuyet', 'NDB')} dạng, ví dụ ${dem('vi_du', 'NDB')} dạng × 2. Lý thuyết viết theo SGK Toán 8 Kết nối tri thức ${CHU_DE === 'NCD00279' ? '' : 'tập 2, '}${{ NCD00280: 'chương VI (bài 21–24)', NCD00281: 'chương VII (bài 25–29)', NCD00282: 'chương VIII (bài 30–32)', NCD00283: 'chương X (bài 38–39)', NCD00279: 'tập 1 chương V (bài 18–20)' }[CHU_DE]}; ví dụ lấy từ đề thi / đề cương thật đã soát ĐẠT + kiểm mù (mã đề ghi ở dòng "Nguồn đề"). Khung màu dựng bằng đúng parser thẻ của app. Tệp nháp: <code>kho-rules/dai/lo/toanmath/k8-hk2-lt/${TEP}</code>.</div>
 ${h}</body></html>`
   const ra = path.join(HERE, TEP.replace(/\.txt$/, '.html')); fs.writeFileSync(ra, out); console.log('✔ ' + ra); process.exit(0)
 }
