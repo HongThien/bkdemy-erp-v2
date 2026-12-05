@@ -10,7 +10,10 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 import puppeteer from 'puppeteer-core'
 
 const thuMuc = dirname(fileURLToPath(import.meta.url))
-const DICH = join(thuMuc, '../../../../reports/So-tay-kien-thuc-hoc-ki-1-Toan-9.pdf')
+// Tham số: <html nguồn, tính từ gốc repo> <tên PDF ở reports/>. Mặc định: sổ tay HK1 4 phần cơ bản.
+// Đủ 7 phần: node kho-rules/dai/lo/k9-so-tay-hk1/xuat-pdf.mjs reports/so-tay-k9-day-du.html So-tay-kien-thuc-HK1-Toan-9-day-du.pdf
+const NGUON = process.argv[2] ? join(thuMuc, '../../../..', process.argv[2]) : join(thuMuc, 'so-tay-hk1.html')
+const DICH = join(thuMuc, '../../../../reports/' + (process.argv[3] ?? 'So-tay-kien-thuc-hoc-ki-1-Toan-9.pdf'))
 const CHROME = ['C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'].find(existsSync)
 if (!CHROME) { console.error('Không thấy Chrome / Edge trên máy.'); process.exit(1) }
 
@@ -18,10 +21,17 @@ const SANS = "'Noto Sans','Segoe UI',Arial,sans-serif"
 const GRAD = 'linear-gradient(90deg,#1997d4 0%,#18a889 34%,#f0a63b 66%,#e83483 100%)'
 const LOGO = 'data:image/png;base64,' + readFileSync(join(thuMuc, '../../../../public/Logo.png')).toString('base64')
 // Tên Phần viết thường (masthead) — cùng bảng với ghi.mjs.
-const TEN_PHAN = ['Căn thức', 'Giải bài toán bằng cách lập phương trình, hệ phương trình', 'Giải bài toán bằng cách lập bất phương trình', 'Độ dài cung tròn. Diện tích hình quạt, hình vành khăn']
+const TEN_PHAN = ['Căn thức', 'Giải bài toán bằng cách lập phương trình, hệ phương trình', 'Giải bài toán bằng cách lập bất phương trình', 'Độ dài cung tròn. Diện tích hình quạt, hình vành khăn',
+  'Đại số nâng cao — Các mô hình toán thực tế', 'Hình học nâng cao — Nửa đường tròn và ba tiếp tuyến', 'Hình học nâng cao — Hai tiếp tuyến cắt nhau']
 
 // Masthead: chép số đo từ GT_BK_CSS (.gtbk-mh*) của PrintView.
+// LỀ ĐÓNG QUYỂN (Thùy 05/12: "đóng thành quyển, căn lề, đặc biệt lề trái chỗ ghim"): in 2 mặt ⇒ lề GÁY 30 mm ở mép đóng ghim —
+// trang lẻ (mặt trước) gáy bên TRÁI, trang chẵn (mặt sau) gáy bên PHẢI; lề ngoài 15 mm; trên 26 mm chừa đầu trang, dưới 22 mm chừa chân trang.
+const LE = { gay: 30, ngoai: 15, tren: 26, duoi: 22 }
 const CSS_IN = `
+@page{size:A4}
+@page :right{margin:${LE.tren}mm ${LE.ngoai}mm ${LE.duoi}mm ${LE.gay}mm}
+@page :left{margin:${LE.tren}mm ${LE.gay}mm ${LE.duoi}mm ${LE.ngoai}mm}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{max-width:none;margin:0;padding:0;font-size:12.5pt;line-height:1.6}
 .bia{margin:70mm 0 0;break-after:page;text-align:center}
@@ -43,21 +53,31 @@ body{max-width:none;margin:0;padding:0;font-size:12.5pt;line-height:1.6}
 .mh-badge small{font-family:${SANS};font-size:6.5pt;font-weight:800;letter-spacing:.12em;opacity:.86;margin-bottom:.5mm;text-transform:uppercase}
 .mh-badge strong{font-family:${SANS};font-size:22pt;line-height:.9;font-weight:900}
 h3{break-after:avoid;font-family:${SANS};font-size:12.5pt;font-weight:800;color:#142744;margin-top:7mm}
-.khoi,.hinh,.katex{break-inside:avoid}.khoi{margin:6mm 0 3mm}
+.khoi,.hinh,.katex{break-inside:avoid}.khoi{margin:5mm 0 3mm;padding-top:3mm}
+/* Nhãn khung (Câu N, Phương pháp…) nằm TRONG khung khi in: bản xem thử để nhãn nhô lên trên khung (top:-11px) ⇒ khung sang trang mới thì phần nhô in sót ở cuối trang trước (05/12). */
+.khoi .tag{position:static;display:inline-block;margin:0 0 2mm}
+/* Hình đi liền câu đứng sau nó; tiêu đề bài toán + khung đề không đứng trơ cuối trang. */
+.hinh{break-after:avoid}.khoi.tc{break-after:avoid}
 .bg{break-after:avoid}
 p,li{overflow:visible}
 `
 const GOC = '<style>#header,#footer{padding:0!important;margin:0!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>'
-const headerTemplate = GOC + `<div style="width:100%;height:4mm;margin-top:-1px;background:${GRAD}"></div>`
+// ĐẦU TRANG ĐẦY ĐỦ (Thùy 05/12): dải màu BK trên cùng + logo + tên sổ tay, gạch mảnh ngăn với nội dung.
+const headerTemplate = GOC + `<div style="position:relative;width:100%;height:24mm;margin-top:-1px;font-family:${SANS}">
+  <div style="position:absolute;left:0;right:0;top:0;height:4mm;background:${GRAD}"></div>
+  <div style="position:absolute;left:18mm;right:18mm;top:9mm;height:9mm;display:flex;align-items:center;justify-content:space-between;border-bottom:.3mm solid #dbe7f4">
+    <img src="${LOGO}" style="height:6mm"/>
+    <span style="color:#142744;font-weight:800;font-size:8.5pt;letter-spacing:.02em">SỔ TAY KIẾN THỨC HỌC KÌ 1  ·  TOÁN 9</span>
+  </div></div>`
 const footerTemplate = GOC + `<div style="position:relative;width:100%;height:18mm;margin-bottom:-1px;font-family:${SANS}">
-  <div style="position:absolute;left:0;right:0;top:3.5mm;text-align:center;color:#6a7a93;font-weight:700;font-size:8pt;white-space:pre">BK Academy   ·   Tel: 0963.209.309   ·   17A10 KĐT Geleximco</div>
-  <div style="position:absolute;right:22mm;top:3.5mm;color:#233755;font-weight:900;font-size:8.5pt"><span class="pageNumber"></span> / <span class="totalPages"></span></div>
+  <div style="position:absolute;left:0;right:0;top:2.5mm;text-align:center;color:#233755;font-weight:900;font-size:9pt">— <span class="pageNumber"></span> —</div>
+  <div style="position:absolute;left:0;right:0;top:8mm;text-align:center;color:#6a7a93;font-weight:700;font-size:7.5pt;white-space:pre">BK Academy   ·   Tel: 0963.209.309   ·   17A10 KĐT Geleximco</div>
   <div style="position:absolute;left:0;right:0;bottom:0;height:3mm;background:${GRAD}"></div></div>`
 
 const trinhDuyet = await puppeteer.launch({ executablePath: CHROME, headless: true })
 try {
   const trang = await trinhDuyet.newPage()
-  await trang.goto(pathToFileURL(join(thuMuc, 'so-tay-hk1.html')).href, { waitUntil: 'networkidle0' })
+  await trang.goto(pathToFileURL(NGUON).href, { waitUntil: 'networkidle0' })
   await trang.addStyleTag({ content: CSS_IN })
   const soPhan = await trang.evaluate((logo, tenPhan) => {
     const bia = document.querySelector('.bia')
@@ -74,14 +94,14 @@ try {
     })
     return ds.length
   }, LOGO, TEN_PHAN)
-  if (soPhan !== TEN_PHAN.length) throw new Error(`Số Phần trong bản xem thử (${soPhan}) khác bảng tên (${TEN_PHAN.length}) — sửa TEN_PHAN rồi xuất lại.`)
+  if (soPhan > TEN_PHAN.length) throw new Error(`Số Phần trong bản xem thử (${soPhan}) khác bảng tên (${TEN_PHAN.length}) — sửa TEN_PHAN rồi xuất lại.`)
   await trang.evaluate(() => document.fonts.ready)
   const fontCongThuc = await trang.evaluate(() => [...document.fonts].filter((f) => f.family.includes('KaTeX') && f.status === 'loaded').length)
   if (!fontCongThuc) throw new Error('Font công thức KaTeX chưa tải được (mất mạng?) — không xuất, tránh PDF sai phông.')
   await trang.pdf({
     path: DICH, format: 'A4', printBackground: true,
-    // Lề rộng hơn khung ERP (11 / 13 / 15 mm) — Thùy 04/12: in ra chữ sát mép giấy, không đẹp.
-    margin: { top: '20mm', bottom: '22mm', left: '22mm', right: '22mm' },
+    // Lề lấy từ @page :left / :right trong CSS_IN (lề gáy đổi bên theo trang chẵn / lẻ).
+    preferCSSPageSize: true,
     displayHeaderFooter: true, headerTemplate, footerTemplate,
   })
   console.log('Đã xuất', DICH, '· font công thức đã tải:', fontCongThuc)
