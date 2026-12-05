@@ -1,0 +1,441 @@
+[
+ {
+  "ma_cau": "T1080000002997",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức:\n$A=\\dfrac{x}{x+5}-\\dfrac{3}{x-5}+\\dfrac{40-2x}{x^2-25}$ và $B=\\dfrac{x-5}{x-2}$ với $x\\neq\\pm5$; $x\\neq2$.\na) Tính giá trị biểu thức $B$ khi $x=6$.\nb) Rút gọn $A$.\nc) Cho $P=A:B$. Tìm các giá trị nguyên của $x$ để biểu thức $P$ nhận giá trị nguyên lớn nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn $A$ bằng cách quy đồng; với $P$ thì viết $P$ thành một số nguyên cộng một phân thức có tử là hằng số rồi dùng ước của hằng số đó.\n**Bước 1.** Ý a: thay $x=6$ vào $B$ sau khi kiểm tra giá trị này thỏa mãn điều kiện của đề.\n**Bước 2.** Ý b: phân tích mẫu $x^2-25$ thành nhân tử, quy đồng ba phân thức về mẫu chung rồi cộng trừ các tử thức.\n**Bước 3.** Ý b: nhận ra tử thức sau khi thu gọn là bình phương của một hiệu rồi rút gọn nhân tử chung.\n**Bước 4.** Ý c: lập $P=A:B$ bằng cách nhân $A$ với phân thức nghịch đảo của $B$ rồi rút gọn.\n**Bước 5.** Ý c: tách $P$ thành số nguyên cộng phân thức có tử là hằng số, khi đó $P$ nguyên chỉ khi mẫu là ước của hằng …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002944",
+  "loai": "tu_luan",
+  "de": "Mười vận động viên tham gia cuộc thi đấu pickleball. Cứ hai người trong số họ chơi với nhau đúng một trận. Người thứ nhất thắng $x_1$ trận, thua $y_1$ trận, người thứ hai thắng $x_2$ trận, thua $y_2$ trận…, tương tự cho đến người thứ mười thắng $x_{10}$ trận, thua $y_{10}$ trận. Biết rằng trong các trận đấu, không có trận hoà. Chứng minh rằng tổng bình phương các trận thắng bằng tổng bình phương các trận thua.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi người đấu đúng $9$ trận và không hoà nên $x_i+y_i=9$; tổng số trận thắng bằng tổng số trận thua, rồi dùng hằng đẳng thức hiệu hai bình phương cho từng cặp $x_i^2-y_i^2$.\n**Bước 1.** Đếm số trận mỗi vận động viên phải đấu để viết được $x_i+y_i$ bằng một hằng số.\n**Bước 2.** Nhận xét mỗi trận có đúng một người thắng và một người thua để suy ra tổng số trận thắng bằng tổng số trận thua.\n**Bước 3.** Lập hiệu của hai tổng bình phương, ghép từng cặp $x_i^2-y_i^2$ và phân tích mỗi cặp bằng hiệu hai bình phương.\n**Bước 4.** Thay $x_i+y_i$ bằng hằng số, đặt hằng số ra ngoài rồi dùng kết quả ở bước 2 để kết luận hiệu bằng $0$.\n**Phần 2. Trình bày**\nMỗi vận động  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002981",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x+2=3(x-2)$.",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Bỏ ngoặc ở vế phải rồi chuyển các hạng tử chứa $x$ về một vế để đưa về dạng $ax=b$.\n**Bước 1.** Bỏ dấu ngoặc ở vế phải bằng cách nhân $3$ với từng hạng tử trong ngoặc.\n**Bước 2.** Chuyển các hạng tử chứa $x$ sang một vế và các số hạng tự do sang vế còn lại, nhớ đổi dấu.\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm $x$ rồi kết luận.\n**Chú ý:** Khi chuyển một hạng tử sang vế khác phải đổi dấu hạng tử đó.\n**Phần 2. Trình bày**\n$x+2=3(x-2)$\n$x+2=3x-6$\n$x-3x=-6-2$\n$-2x=-8$\n$x=4$.\nVậy $x=4$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002991",
+  "loai": "tu_luan",
+  "de": "Một nhân viên giao hàng đi giao một bưu kiện từ cửa hàng đến nhà khách dài $12$ km, gồm $2$ đoạn đường: $5$ km đầu đi xe đạp với vận tốc $x$ km/h và $7$ km sau đi xe máy với vận tốc gấp đôi vận tốc xe đạp.\na) Viết các phân thức theo $x$ biểu thị thời gian người giao hàng đi mỗi đoạn đường.\nb) Trong quá trình giao hàng, người giao hàng dừng tại bưu cục để kiểm tra đơn hàng trong $9$ phút, hãy tính tổng thời gian đi từ cửa hàng đến nhà khách (kể cả thời gian dừng) biết $x=10$ km/h.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Thời gian bằng quãng đường chia vận tốc nên biểu thị từng đoạn theo $x$; ý b thay $x$, cộng thời gian dừng và đổi về cùng đơn vị.\n**Bước 1.** Ý a: xác định vận tốc xe đạp là $x$ và vận tốc xe máy là $2x$ để lập thời gian mỗi đoạn.\n**Bước 2.** Ý b: thay $x=10$ vào hai phân thức rồi cộng hai thời gian bằng cách quy đồng.\n**Bước 3.** Ý b: đổi thời gian đi từ giờ sang phút để cộng được với thời gian dừng.\n**Bước 4.** Ý b: cộng thời gian dừng $9$ phút để có tổng thời gian cần tìm.\n**Phần 2. Trình bày**\na)\nVận tốc xe máy là $2x$ (km/h).\nThời gian đi $5$ km đầu bằng xe đạp là $\\dfrac{5}{x}$ (giờ).\nThời gian đi $7$ km sau bằng xe máy là $\\dfrac{7}{2x}$ (giờ).\nb)\nV …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002998",
+  "loai": "tu_luan",
+  "de": "Một xe ô tô di chuyển từ $A$ đến $B$ dài $x$ (km) với vận tốc $50$ km/h. Sau đó, ô tô từ $B$ quay trở về $A$ với vận tốc nhỏ hơn vận tốc lúc đi là $10$ km/h.\na) Viết phân thức biểu thị theo $x$ thời gian ô tô đi từ $A$ đến $B$ và thời gian ô tô đi từ $B$ về $A$.\nb) Viết phân thức biểu thị theo $x$ thời gian ô tô đi từ $A$ đến $B$ và quay trở về $A$. Biết quãng đường $AB$ dài $20$ km, hãy tính tổng thời gian cả đi lẫn về của người đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thời gian bằng quãng đường chia cho vận tốc; vận tốc lúc về bằng vận tốc lúc đi trừ $10$ km/h.\n**Bước 1.** Ý a: tính vận tốc lúc về bằng cách lấy vận tốc lúc đi trừ $10$ km/h.\n**Bước 2.** Ý a: viết thời gian lúc đi và lúc về theo công thức thời gian bằng quãng đường chia vận tốc.\n**Bước 3.** Ý b: cộng hai phân thức vừa lập để có biểu thức biểu thị tổng thời gian.\n**Bước 4.** Ý b: thay quãng đường đề cho vào biểu thức tổng rồi tính giá trị.\n**Chú ý:** quãng đường tính bằng km và vận tốc bằng km/h thì thời gian tính bằng giờ.\n**Phần 2. Trình bày**\na) Vận tốc lúc về là $50-10=40$ (km/h).\nThời gian ô tô đi từ $A$ đến $B$ là $\\dfrac{x}{50}$ (giờ).\nThời gian ô t …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002931",
+  "loai": "tu_luan",
+  "de": "Trong một trò chơi, $8$ người chơi đứng ở vị trí $8$ đỉnh của một hình bát giác đều như hình vẽ. Quản trò chọn ngẫu nhiên $3$ người trong số $8$ người chơi. Tính xác suất của biến cố “$3$ người được chọn đứng ở vị trí $3$ đỉnh của một tam giác vuông”.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** xác suất bằng số cách chọn thuận lợi chia cho tổng số cách chọn; điểm khó là đếm các tam giác vuông có ba đỉnh là đỉnh của bát giác, và tam giác như vậy vuông khi và chỉ khi có một cạnh là đường chéo đi qua tâm.\n**Bước 1.** Đếm tổng số cách chọn $3$ người từ $8$ người, tính số cách chọn có thứ tự rồi chia cho số thứ tự của $3$ người.\n**Bước 2.** Lập luận điều kiện để ba đỉnh tạo thành tam giác vuông: các đỉnh cách đều tâm $O$ và dùng tính chất tam giác cân, tổng ba góc, đường trung tuyến ứng với cạnh huyền.\n**Bước 3.** Đếm các đường chéo đi qua tâm và với mỗi đường chéo đếm số đỉnh còn lại có thể làm đỉnh góc vuông.\n**Bước 4.** Lập tỉ số của số cách chọn t …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002938",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $3x-1=-x+29$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phương trình có ẩn ở cả hai vế nên dùng quy tắc chuyển vế để dồn các hạng tử chứa $x$ về một vế, hằng số về vế còn lại.\n**Bước 1.** Chuyển hạng tử $-x$ sang vế trái và hằng số $-1$ sang vế phải, nhớ đổi dấu khi chuyển vế.\n**Bước 2.** Thu gọn hai vế để đưa phương trình về dạng $ax=b$ với $a\\neq0$.\n**Bước 3.** Chia hai vế cho hệ số $a$ để tìm nghiệm và viết kết luận.\n**Phần 2. Trình bày**\n$3x-1=-x+29$\n$3x+x=29+1$\n$4x=30$\n$x=\\dfrac{30}{4}=\\dfrac{15}{2}$.\nVậy phương trình có nghiệm $x=\\dfrac{15}{2}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002989",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{x^2}{x^2+2x}+\\dfrac{1}{x+2}\\right):\\dfrac{x+1}{x}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Rút gọn phân thức đầu trong ngoặc để hai phân thức cùng mẫu, cộng chúng rồi chia cho phân thức sau bằng cách nhân với nghịch đảo.\n**Bước 1.** Phân tích mẫu $x^2+2x$ thành $x(x+2)$ và đặt điều kiện để mọi mẫu và số chia khác $0$.\n**Bước 2.** Rút gọn phân thức thứ nhất trong ngoặc để hai phân thức cùng mẫu $x+2$ rồi cộng.\n**Bước 3.** Đổi phép chia thành phép nhân với phân thức nghịch đảo của số chia.\n**Bước 4.** Rút gọn các nhân tử chung ở tử và mẫu để có kết quả.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\neq0$, $x\\neq-2$ và $x\\neq-1$.\n$\\left(\\dfrac{x^2}{x^2+2x}+\\dfrac{1}{x+2}\\right):\\dfrac{x+1}{x}$\n$=\\left(\\dfrac{x^2}{x(x+2)}+\\dfrac{1}{x+2}\\right):\\dfrac{x+1}{x}$ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002946",
+  "loai": "trac_nghiem",
+  "de": "Đường thẳng $(d)$: $y=-2x+1$ song song với đường thẳng nào sau đây?",
+  "lua_chon": [
+   "$(d_1)$: $y=2x-1$",
+   "$(d_2)$: $y=x+1$",
+   "$(d_3)$: $y=-2x+3$",
+   "$(d_4)$: $y=3x-4$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai đường thẳng $y=ax+b$ và $y=a'x+b'$ song song khi hệ số góc bằng nhau và tung độ gốc khác nhau.\n**Bước 1.** Xác định hệ số góc và tung độ gốc của đường thẳng $(d)$.\n**Bước 2.** So sánh hệ số góc của $(d)$ với hệ số góc của từng đường thẳng ở bốn phương án để loại các phương án khác hệ số góc.\n**Bước 3.** Với đường thẳng cùng hệ số góc, kiểm tra tung độ gốc có khác nhau không rồi kết luận.\n**Phần 2. Trình bày**\nĐường thẳng $(d)$ có hệ số góc $-2$ và tung độ gốc $1$.\nCác đường thẳng $(d_1)$, $(d_2)$, $(d_4)$ có hệ số góc lần lượt là $2$, $1$, $3$, đều khác $-2$ nên không song song với $(d)$.\nĐường thẳng $(d_3)$ có hệ số góc $-2$ và tung độ gốc $3\\neq1$ nê …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002932",
+  "loai": "trac_nghiem",
+  "de": "Tung hai đồng xu cân đối trong $100$ lần ta được kết quả như sau:\nHai đồng sấp: $20$ lần\nMột đồng sấp, một đồng ngửa: $48$ lần\nHai đồng ngửa: $32$ lần\nXác suất của biến cố $E$: \"Có một đồng xu sấp, một đồng xu ngửa\" là",
+  "lua_chon": [
+   "$4{,}8\\%$.",
+   "$32\\%$.",
+   "$20\\%$.",
+   "$48\\%$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đây là xác suất thực nghiệm nên chỉ cần lấy số lần biến cố xảy ra chia cho tổng số lần thực hiện phép thử.\n**Bước 1.** Tìm trong bảng dòng ứng với biến cố $E$ để biết biến cố này xảy ra bao nhiêu lần.\n**Bước 2.** Lập tỉ số giữa số lần xảy ra của $E$ và tổng số lần tung đồng xu.\n**Bước 3.** Đổi tỉ số vừa tìm sang số phần trăm rồi đối chiếu với bốn phương án, loại các phương án ứng với biến cố khác.\n**Phần 2. Trình bày**\nBiến cố $E$ xảy ra $48$ lần trong tổng số $100$ lần tung.\nXác suất thực nghiệm của biến cố $E$ là $\\dfrac{48}{100}=0{,}48=48\\%$.\nPhương án $20\\%$ là xác suất thực nghiệm của \"hai đồng sấp\", phương án $32\\%$ là của \"hai đồng ngửa\", phương án  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002993",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{7x}{x+2}+\\dfrac{14}{x+2}$",
+  "dap_an": "7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai phân thức có cùng mẫu thì cộng hai tử thức, giữ nguyên mẫu, rồi rút gọn nhân tử chung của tử và mẫu.\n**Bước 1.** Tìm điều kiện để mẫu thức khác $0$ trước khi biến đổi.\n**Bước 2.** Nhận ra hai phân thức đã cùng mẫu nên cộng hai tử thức và giữ nguyên mẫu thức.\n**Bước 3.** Đặt thừa số chung ở tử thức để xuất hiện nhân tử giống mẫu thức, rồi rút gọn.\n**Chú ý:** kết quả sau rút gọn chỉ đúng với các giá trị của $x$ thỏa mãn điều kiện ban đầu.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\neq-2$.\n$\\dfrac{7x}{x+2}+\\dfrac{14}{x+2}$\n$=\\dfrac{7x+14}{x+2}$\n$=\\dfrac{7(x+2)}{x+2}$\n$=7$.\nVậy $\\dfrac{7x}{x+2}+\\dfrac{14}{x+2}=7$ với $x\\neq-2$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000003014",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(m-2)x+1-2m$, trong đó $m$ là tham số.\na) Tìm $m$ để đồ thị hàm số đi qua điểm $A(1;-2)$.\nb) Vẽ đồ thị hàm số với $m$ vừa tìm được.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điểm thuộc đồ thị thì toạ độ nghiệm đúng công thức hàm số; đồ thị hàm số bậc nhất là một đường thẳng vẽ qua hai điểm.\n**Bước 1.** Ý a: thay toạ độ điểm $A$ vào công thức hàm số để có phương trình ẩn $m$.\n**Bước 2.** Ý a: giải phương trình đó để tìm $m$.\n**Bước 3.** Ý b: thay giá trị $m$ tìm được để viết công thức hàm số cụ thể.\n**Bước 4.** Ý b: chọn hai điểm dễ tính, thường là giao điểm của đồ thị với hai trục toạ độ.\n**Bước 5.** Ý b: vẽ hệ trục toạ độ $Oxy$, biểu diễn hai điểm rồi vẽ đường thẳng đi qua chúng.\n**Phần 2. Trình bày**\na) Vì đồ thị đi qua $A(1;-2)$ nên thay $x=1$, $y=-2$ ta được:\n$-2=(m-2)\\cdot1+1-2m$\n$-2=m-2+1-2m$\n$-2=-m-1$\n$m=1$.\nVậy $m=1$.\n …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002966",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ hình 1 biểu diễn số máy cày trong năm xã A, B, C, D, E. Xã có số máy cày nhiều nhất là:",
+  "lua_chon": [
+   "Xã A",
+   "Xã B",
+   "Xã C",
+   "Xã D"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trong biểu đồ cột, cột nào cao nhất ứng với giá trị lớn nhất.\n**Bước 1.** Đọc số máy cày của từng xã trên đầu mỗi cột của biểu đồ.\n**Bước 2.** So sánh các số vừa đọc để tìm số lớn nhất.\n**Bước 3.** Xác định xã ứng với cột có số lớn nhất rồi đối chiếu phương án.\n**Phần 2. Trình bày**\nTheo biểu đồ, số máy cày của các xã là: Xã A có $20$, Xã B có $45$, Xã C có $25$, Xã D có $20$, Xã E có $15$.\nSố lớn nhất là $45$, ứng với Xã B.\nChọn B.",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002919",
+  "loai": "tu_luan",
+  "de": "Bạn An gieo một con xúc xắc $50$ lần liên tiếp và thống kê kết quả các lần gieo ở bảng sau:\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Mặt} & \\text{1 chấm} & \\text{2 chấm} & \\text{3 chấm} & \\text{4 chấm} & \\text{5 chấm} & \\text{6 chấm} \\\\ \\hline \\text{Số lần xuất hiện} & 10 & 8 & 6 & 12 & 4 & 10 \\\\ \\hline\\end{array}$\nTính xác suất thực nghiệm của biến cố:\na) “Mặt xuất hiện của xúc xắc là mặt có số chấm là số lẻ”\nb) “Mặt xuất hiện của xúc xắc là mặt có số chấm là số nguyên tố”",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** xác suất thực nghiệm của một biến cố bằng số lần biến cố xảy ra chia cho tổng số lần gieo, và số lần xảy ra là tổng các ô của bảng thỏa mãn biến cố.\n**Bước 1.** Kiểm tra tổng số lần gieo trong bảng để làm mẫu số chung cho hai ý.\n**Bước 2.** Ý a: tìm các mặt có số chấm lẻ rồi cộng số lần xuất hiện của các mặt đó.\n**Bước 3.** Ý b: tìm các mặt có số chấm là số nguyên tố, nhớ số $1$ không phải số nguyên tố, rồi cộng số lần xuất hiện của chúng.\n**Bước 4.** Lập tỉ số của mỗi ý với tổng số lần gieo rồi rút gọn về phân số tối giản.\n**Chú ý:** biến cố có thể gồm nhiều mặt nên phải cộng số lần của tất cả các mặt đó.\n**Phần 2. Trình bày**\nTổng số lần gieo là $50$ lần …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002924",
+  "loai": "trac_nghiem",
+  "de": "Bảng dưới đây thống kê số lượng học sinh yêu thích các môn thể thao của lớp 8A:\n$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Môn thể thao} & \\text{Bóng đá} & \\text{Cầu lông} & \\text{Bóng chuyền} & \\text{Bóng bàn} \\\\ \\hline \\text{Số học sinh} & 25 & 10 & 5 & 2 \\\\ \\hline\\end{array}$\nMôn thể thao được học sinh yêu thích nhất là:",
+  "lua_chon": [
+   "Bóng đá.",
+   "Cầu lông.",
+   "Bóng bàn.",
+   "Bóng chuyền."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** môn được yêu thích nhất là môn có số học sinh yêu thích lớn nhất trong bảng.\n**Bước 1.** Đọc hàng số học sinh trong bảng thống kê.\n**Bước 2.** So sánh các số trong hàng đó để tìm giá trị lớn nhất.\n**Bước 3.** Đọc tên môn thể thao ở cột chứa giá trị lớn nhất rồi chọn phương án tương ứng.\n**Chú ý:** câu hỏi cần tên môn thể thao, không phải số học sinh.\n**Phần 2. Trình bày**\nSố học sinh yêu thích các môn là $25$; $10$; $5$; $2$.\nSố lớn nhất là $25$, ứng với môn bóng đá.\nVậy môn thể thao được học sinh yêu thích nhất là bóng đá.\nChọn A.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002970",
+  "loai": "tra_loi_ngan",
+  "de": "Biểu đồ hình quạt tròn ở Hình 3 biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn loại quả yêu thích nhất trong năm loại: na, nho, bưởi, nhãn, xoài, của các học sinh khối lớp 7 một trường trung học cơ sở. Mỗi học sinh chỉ được chọn một loại quả khi được hỏi ý kiến. Giá trị của $x$ là: …",
+  "dap_an": "25",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi học sinh chỉ chọn một loại quả nên tổng các tỉ số phần trăm của năm hình quạt bằng $100\\%$.\n**Bước 1.** Đọc trên biểu đồ tỉ số phần trăm của bốn hình quạt đã biết.\n**Bước 2.** Cộng bốn tỉ số phần trăm đó lại.\n**Bước 3.** Lấy $100\\%$ trừ đi tổng vừa tìm để được phần trăm của hình quạt còn lại, tức giá trị $x$.\n**Phần 2. Trình bày**\nTổng các tỉ số phần trăm của năm loại quả bằng $100\\%$ nên:\n$x\\%=100\\%-(15\\%+35\\%+15\\%+10\\%)=100\\%-75\\%=25\\%$\nVậy $x=25$.",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002976",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $M=\\dfrac{x-1}{x+3}+\\dfrac{2}{x-3}+\\dfrac{x^2+3}{9-x^2}$ và $N=\\dfrac{-2}{x+6}$, với $x\\neq\\pm3$; $x\\neq-6$.\na) Tính giá trị của biểu thức $N$ khi $x=6$.\nb) Chứng minh $M=\\dfrac{-2}{x+3}$.\nc) Cho $A=M:N$. Tìm $x$ nguyên để biểu thức $A$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Rút gọn $M$ ở ý b rồi dùng kết quả đó lập $A$ ở ý c, đưa $A$ về dạng một số nguyên cộng một phân số có tử là hằng số.\n**Bước 1.** Ý a: thay $x=6$ vào $N$ sau khi kiểm tra giá trị này thỏa mãn điều kiện, rồi tính.\n**Bước 2.** Ý b: đổi mẫu $9-x^2$ thành $-(x^2-9)$ để ba phân thức có mẫu chung là $(x+3)(x-3)$.\n**Bước 3.** Ý b: quy đồng, cộng các tử thức, thu gọn rồi đặt nhân tử chung ở tử để rút gọn với mẫu.\n**Bước 4.** Ý c: viết $A=M:N$ thành phép nhân với phân thức nghịch đảo, rút gọn rồi tách phần nguyên của $A$.\n**Bước 5.** Ý c: tìm các ước nguyên của hằng số ở tử để suy ra $x$, rồi loại các giá trị không thỏa điều kiện.\n**Phần 2. Trình bày**\na)\nVới $x=6$ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002927",
+  "loai": "trac_nghiem",
+  "de": "Tổ 1, Tổ 2, Tổ 3, Tổ 4 của lớp 8C đều có tổng số học sinh tham gia Câu lạc bộ vẽ ở Học kì I và Học kì II không ít hơn 8 học sinh. Anh Khánh phụ trách Câu lạc bộ đã lập biểu đồ cột kép ở hình bên để biểu diễn số học sinh tham gia Câu lạc bộ vẽ ở Học kì I và Học kì II ở mỗi tổ. Anh Khánh đã ghi nhầm số liệu của một tổ là:",
+  "lua_chon": [
+   "Tổ 1.",
+   "Tổ 2.",
+   "Tổ 3.",
+   "Tổ 4."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tổ bị ghi nhầm là tổ mà tổng số học sinh hai học kì trên biểu đồ trái với điều kiện \"không ít hơn 8 học sinh\".\n**Bước 1.** Đọc số học sinh của mỗi tổ ở hai cột (Học kì I và Học kì II) trên biểu đồ cột kép.\n**Bước 2.** Cộng hai số của từng tổ để được tổng số học sinh tham gia cả hai học kì.\n**Bước 3.** So sánh từng tổng với mức $8$ rồi chọn tổ có tổng không thỏa điều kiện.\n**Chú ý:** \"không ít hơn $8$\" nghĩa là lớn hơn hoặc bằng $8$, nên tổng đúng bằng $8$ vẫn hợp lí.\n**Phần 2. Trình bày**\nTổng số học sinh của từng tổ ở hai học kì:\nTổ 1: $3+5=8$.\nTổ 2: $2+4=6$.\nTổ 3: $6+6=12$.\nTổ 4: $1+8=9$.\nChỉ có Tổ 2 có tổng $6<8$, trái với điều kiện của đề.\nVậy anh Khán …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002963",
+  "loai": "tu_luan",
+  "de": "Một công ty dịch vụ truyền hình thông báo chi phí lắp đặt và sử dụng truyền hình như sau: chi phí lắp đặt là 150 nghìn đồng, cước hàng tháng là 120 nghìn đồng / 1 tháng.\nGọi $y$ (nghìn đồng) là chi phí sử dụng truyền hình của công ty trên sau $x$ (tháng) (bao gồm cả công lắp đặt).\na) Viết công thức biểu diễn $y$ theo $x$.\nb) Nhà bạn An sử dụng dịch vụ truyền hình trên và sau một số thời gian sử dụng đã phải trả cho công ty 870 nghìn đồng. Hỏi nhà bạn An sử dụng dịch vụ trong bao nhiêu tháng?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chi phí gồm phần cố định (tiền lắp đặt) cộng phần thay đổi theo thời gian (cước tháng nhân số tháng), nên $y$ là hàm số bậc nhất của $x$.\n**Bước 1.** Ý a: xác định khoản chi phí chỉ trả một lần và khoản chi phí tính theo từng tháng.\n**Bước 2.** Ý a: biểu thị cước của $x$ tháng bằng cước một tháng nhân $x$, rồi cộng với tiền lắp đặt để được công thức của $y$.\n**Bước 3.** Ý b: cho $y$ bằng số tiền đã trả rồi giải phương trình bậc nhất để tìm $x$.\n**Phần 2. Trình bày**\na) Chi phí sử dụng sau $x$ tháng gồm tiền lắp đặt $150$ nghìn đồng và tiền cước $120x$ nghìn đồng.\nDo đó $y=120x+150$.\nb) Nhà bạn An đã trả $870$ nghìn đồng nên $y=870$, tức là:\n$120x+150=870$\n …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002902",
+  "loai": "trac_nghiem",
+  "de": "Dữ liệu nào không hợp lý trong dãy dữ liệu sau: Các môn học ưa thích của học sinh THCS là: Toán, Ngữ Văn, Hà Nội, Thể Dục, Tin học, Mỹ thuật.",
+  "lua_chon": [
+   "Ngữ Văn.",
+   "Hà Nội.",
+   "Thể dục.",
+   "Tin học."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dữ liệu hợp lý phải cùng loại với đối tượng thống kê, nghĩa là mỗi giá trị trong dãy phải là tên một môn học.\n**Bước 1.** Xác định đối tượng thống kê của dãy dữ liệu là các môn học ưa thích của học sinh THCS.\n**Bước 2.** Xét từng giá trị trong dãy xem có phải tên một môn học hay không.\n**Bước 3.** Chọn giá trị không cùng loại với các giá trị còn lại.\n**Chú ý:** chỉ cần một giá trị khác loại là dữ liệu không hợp lý, dù các giá trị khác đều đúng.\n**Phần 2. Trình bày**\nDãy dữ liệu nói về các môn học ưa thích nên mỗi giá trị phải là tên một môn học.\nToán, Ngữ Văn, Thể Dục, Tin học, Mỹ thuật đều là tên môn học.\nHà Nội là tên một thành phố, không phải tên môn họ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002910",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột biểu diễn trị giá xuất khẩu hàng hoá của ngành khai khoáng qua các năm $2018$; $2019$; $2020$; $2021$. (Nguồn: Tổng cục thống kê)\na) Lập bảng thống kê trị giá xuất khẩu hàng hoá ngành khai khoáng qua các năm trên (đơn vị: triệu đô la Mỹ) theo mẫu sau:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Năm} & 2018 & 2019 & 2020 & 2021 \\\\ \\hline \\text{Trị giá xuất khẩu (triệu đô la Mỹ)} & \\ldots & \\ldots & \\ldots & \\ldots \\\\ \\hline\\end{array}$\nb) Tính tổng trị giá xuất khẩu hàng hoá của ngành khai khoáng qua các năm $2018$; $2019$; $2020$; $2021$.\nc) Căn cứ vào số liệu thống kê trên một bài báo có nêu nhận định: “Năm $2021$ trị giá xuất khẩu hàng hoá ngành khai khoáng giảm $665{,}5$ triệu đô la Mỹ so với năm $2018$”. Em hãy cho biết nhận định của bài báo đó có chính xác không?\nd) Trị giá xuất khẩu hàng hoá ngành khai khoáng năm $2021$ tăng bao nhiêu phần trăm so với trị giá xuất khẩu hàng hoá ngành khai khoáng năm $2020$? (làm tròn đến hàng phần mười)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc đúng số liệu ghi trên đầu mỗi cột của biểu đồ rồi dùng chúng cho cả bốn ý; ý d tính phần trăm tăng so với năm trước làm mốc.\n**Bước 1.** Ý a: đọc giá trị ghi trên đầu từng cột theo từng năm và điền vào bảng mẫu.\n**Bước 2.** Ý b: cộng bốn giá trị vừa đọc, chú ý dấu phẩy thập phân khi đặt tính.\n**Bước 3.** Ý c: tính hiệu giữa trị giá năm $2018$ và năm $2021$ rồi so với con số mà bài báo nêu.\n**Bước 4.** Ý d: lấy phần tăng của năm $2021$ so với năm $2020$ chia cho trị giá năm $2020$, đổi sang phần trăm rồi làm tròn.\n**Chú ý:** ở ý d mốc so sánh là năm $2020$ nên chia cho trị giá năm $2020$.\n**Phần 2. Trình bày**\na) Bảng thống kê:\n$\\begin{array}{|c|c|c|c|c …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002992",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{4yz-x^2}{yz+2x^2}$; $B=\\dfrac{4zx-y^2}{zx+2y^2}$; $C=\\dfrac{4xy-z^2}{xy+2z^2}$.\nChứng minh rằng nếu $x+y+z=0$ và $x$, $y$, $z$ đôi một khác nhau thì tích $A\\cdot B\\cdot C$ là một hằng số.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Dùng $x+y+z=0$ để biến mỗi tử và mỗi mẫu thành tích hoặc bình phương của các hiệu hai biến, rồi nhân ba phân thức để các nhân tử triệt tiêu nhau.\n**Bước 1.** Thay $x^2=(y+z)^2$ vào tử của $A$ để đưa tử về dạng bình phương của một hiệu.\n**Bước 2.** Dùng $y+z=-x$ để biến đổi mẫu $yz+2x^2$ thành tích $(x-y)(x-z)$, rồi làm tương tự cho $B$ và $C$.\n**Bước 3.** Nhân ba phân thức, chú ý đổi dấu các hiệu như $y-x$ thành $-(x-y)$ để so sánh tử với mẫu.\n**Bước 4.** Rút gọn tử với mẫu và nêu rõ mẫu khác $0$ nhờ ba số đôi một khác nhau.\n**Phần 2. Trình bày**\nVì $x+y+z=0$ nên $y+z=-x$, $z+x=-y$, $x+y=-z$.\nXét $A$:\n$4yz-x^2=4yz-(y+z)^2=-(y-z)^2$.\n$yz+2x^2=x^2-x(y+z)+yz= …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002961",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x+1}{x+2}$ và $B=\\dfrac{x}{x-2}-\\dfrac{6}{x+2}+\\dfrac{8}{4-x^2}$ với $x\\neq 2$; $x\\neq -2$.\n1) Tính giá trị của biểu thức $A$ khi $x=-3$.\n2) Chứng minh $B=\\dfrac{x-2}{x+2}$.\n3) Xét biểu thức $P=A:B$. Tìm $x$ để $P=\\dfrac{-3x-4}{8}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý 2 quy đồng ba phân thức với mẫu chung $(x-2)(x+2)$, chú ý $4-x^2$ là số đối của $x^2-4$; ý 3 dùng kết quả ý 2 để rút gọn $P$ rồi giải phương trình.\n**Bước 1.** Ý 1: kiểm tra $x=-3$ thoả mãn điều kiện rồi thay vào biểu thức $A$.\n**Bước 2.** Ý 2: đổi mẫu của phân thức thứ ba thành $x^2-4$ bằng cách đổi dấu, phân tích $x^2-4$ thành tích rồi quy đồng.\n**Bước 3.** Ý 2: cộng trừ các tử thức, nhận ra tử là một bình phương rồi rút gọn với mẫu để được kết quả cần chứng minh.\n**Bước 4.** Ý 3: lập $P=A:B$ bằng cách nhân $A$ với phân thức nghịch đảo của $B$, rồi rút gọn.\n**Bước 5.** Ý 3: cho $P$ bằng giá trị đề bài, nhân chéo khử mẫu, đưa về phương trình tích và đối …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002958",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{2x-1}{4}-\\dfrac{x-2}{3}=\\dfrac{x+5}{12}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phương trình có các mẫu là số nên khử mẫu bằng cách nhân hai vế với mẫu chung nhỏ nhất.\n**Bước 1.** Tìm mẫu chung của các phân số ở hai vế rồi nhân cả hai vế với mẫu chung đó để khử mẫu.\n**Bước 2.** Phá ngoặc, chú ý dấu trừ đứng trước phân số thứ hai làm đổi dấu cả hai hạng tử trong ngoặc.\n**Bước 3.** Thu gọn rồi chuyển vế để tìm $x$, sau đó kết luận nghiệm.\n**Phần 2. Trình bày**\n$\\dfrac{2x-1}{4}-\\dfrac{x-2}{3}=\\dfrac{x+5}{12}$\nNhân hai vế với $12$, ta được:\n$3(2x-1)-4(x-2)=x+5$\n$6x-3-4x+8=x+5$\n$2x+5=x+5$\n$2x-x=5-5$\n$x=0$\nVậy phương trình có nghiệm $x=0$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002929",
+  "loai": "tu_luan",
+  "de": "Thống kê tổng số giờ nắng của các tháng trong năm $2022$ tại trạm quan trắc Nam Định từ tháng $1$ đến tháng $12$ lần lượt là:\n$34{,}4$; $27{,}5$; $49{,}4$; $108{,}2$; $88{,}8$; $186{,}6$; $190{,}7$; $151{,}7$; $133{,}2$; $165{,}0$; $126{,}2$; $102{,}1$\n(đơn vị: giờ) (Nguồn: Tổng cục thống kê).\na) Lập bảng số liệu thống kê số giờ nắng của các tháng trong năm $2022$ tại trạm quan trắc Nam Định theo mẫu sau:\n$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}\\hline \\text{Tháng} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\\\ \\hline \\text{Tổng số giờ nắng (h)} & ? & ? & ? & ? & ? & ? & ? & ? & ? & ? & ? & ? \\\\ \\hline\\end{array}$\nb) Tổng số giờ nắng tại trạm quan trắc Nam Định trong tháng nào cao nhất? Thấp nhất?\nc) Một bài báo có nêu thông tin: “So với tháng $9$, tổng số giờ nắng tại trạm quan trắc Nam Định trong tháng $10$ tăng lên xấp xỉ $44\\%$”. Thông tin của bài báo đó có chính xác không? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ghép đúng từng số liệu với số thứ tự tháng theo thứ tự đề liệt kê, rồi dùng bảng cho cả ba ý; ý c so sánh phần trăm tăng với tháng $9$ làm mốc.\n**Bước 1.** Ý a: điền lần lượt $12$ số liệu vào $12$ ô của bảng theo đúng thứ tự tháng, từ tháng $1$ đến tháng $12$.\n**Bước 2.** Ý b: tìm số lớn nhất và số bé nhất trong hàng số giờ nắng rồi đọc tháng tương ứng.\n**Bước 3.** Ý c: tính phần tăng của tháng $10$ so với tháng $9$, chia cho số giờ nắng tháng $9$ rồi đổi ra phần trăm.\n**Bước 4.** So sánh phần trăm vừa tính với con số mà bài báo nêu để kết luận thông tin chính xác hay không.\n**Chú ý:** mốc so sánh ở ý c là tháng $9$, nên chia cho số giờ nắng của tháng $9$. …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002939",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $A=\\dfrac{1}{x^2-6x+5}$ (với $x\\neq1$; $x\\neq5$) và $B=\\dfrac{x+5}{2x}-\\dfrac{x-6}{5-x}-\\dfrac{2x^2-2x-50}{2x^2-10x}$ (với $x\\neq0$; $x\\neq5$).\na) Tính giá trị của $A$ khi $x^2-3x=0$.\nb) Rút gọn $B$.\nc) Tính $P=A\\cdot B$. Tìm $x$ để $\\dfrac{1}{P}$ đạt giá trị nhỏ nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a có hai giá trị của $x$ nên phải tính $A$ ở cả hai; ý b đổi dấu mẫu $5-x$ để cùng mẫu chung $2x(x-5)$; ý c đưa $\\dfrac{1}{P}$ về dạng bình phương cộng hằng số.\n**Bước 1.** Ý a: giải $x^2-3x=0$ bằng cách đặt nhân tử chung, đối chiếu điều kiện của $A$ rồi thay từng giá trị vào $A$.\n**Bước 2.** Ý b: đổi $\\dfrac{x-6}{5-x}$ thành phân thức có mẫu $x-5$, phân tích mẫu $2x^2-10x$ để tìm mẫu chung của ba phân thức.\n**Bước 3.** Ý b: quy đồng, gộp tử số, nhận ra tử số là một bình phương rồi rút gọn cho nhân tử chung.\n**Bước 4.** Ý c: phân tích mẫu của $A$ thành tích rồi nhân với $B$ để $P$ chỉ còn một phân thức gọn.\n**Bước 5.** Ý c: viết $\\dfrac{1}{P}$ thành $a(x …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000003012",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $7-3(x-2)=-4x-1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc, chuyển các hạng tử chứa $x$ sang một vế và các số sang vế kia, rồi tìm $x$.\n**Bước 1.** Bỏ dấu ngoặc ở vế trái bằng cách nhân $-3$ với từng hạng tử trong ngoặc.\n**Bước 2.** Thu gọn từng vế rồi chuyển các hạng tử chứa $x$ về một vế, các số về vế còn lại.\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm nghiệm.\n**Phần 2. Trình bày**\n$7-3(x-2)=-4x-1$\n$7-3x+6=-4x-1$\n$13-3x=-4x-1$\n$-3x+4x=-1-13$\n$x=-14$.\nVậy phương trình có nghiệm $x=-14$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002915",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) kế hoạch chi tiêu hàng tháng của gia đình bác An. Số tiền chi tiêu hàng tháng của gia đình bác An dành cho chi phí sinh hoạt là bao nhiêu phần trăm?",
+  "lua_chon": [
+   "$15\\%$",
+   "$35\\%$",
+   "$20\\%$",
+   "$30\\%$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** muốn biết phần trăm của một khoản chi, ta tìm đúng khoản đó trong chú giải của biểu đồ rồi đọc số phần trăm ghi bên cạnh.\n**Bước 1.** Đọc phần chú giải của biểu đồ để biết mỗi kiểu tô ứng với khoản chi nào.\n**Bước 2.** Tìm khoản \"Chi phí sinh hoạt\" trong chú giải và đọc số phần trăm ghi cùng dòng.\n**Bước 3.** Đối chiếu với nhãn phần trăm trên hình quạt có cùng kiểu tô để chắc chắn đọc đúng.\n**Chú ý:** bốn tỉ lệ cộng lại bằng $100\\%$ nên có thể dùng tổng này để kiểm tra lại.\n**Phần 2. Trình bày**\nTheo chú giải của biểu đồ: tiết kiệm $20\\%$, ăn uống $35\\%$, chi phí sinh hoạt $30\\%$, đi lại $15\\%$.\nVậy số tiền chi tiêu hàng tháng dành cho chi phí sinh hoạt là …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002975",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x-2}{x}\\cdot\\dfrac{4xy}{x^2-4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Nhân hai phân thức bằng cách nhân tử với tử, mẫu với mẫu rồi phân tích để rút gọn nhân tử chung.\n**Bước 1.** Phân tích mẫu thức $x^2-4$ thành tích hai nhân tử để thấy các nhân tử có thể rút gọn.\n**Bước 2.** Viết tích hai phân thức thành một phân thức, đặt điều kiện để các mẫu khác $0$.\n**Bước 3.** Chia cả tử và mẫu cho các nhân tử chung $x$ và $x-2$ để được phân thức tối giản.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\neq0$ và $x\\neq\\pm2$.\n$\\dfrac{x-2}{x}\\cdot\\dfrac{4xy}{x^2-4}$\n$=\\dfrac{x-2}{x}\\cdot\\dfrac{4xy}{(x-2)(x+2)}$\n$=\\dfrac{4xy(x-2)}{x(x-2)(x+2)}$\n$=\\dfrac{4y}{x+2}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002983",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{2x}{3}-\\dfrac{x+1}{2}=\\dfrac{x}{6}-x+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Quy đồng các phân số về mẫu chung $6$ rồi khử mẫu để đưa về dạng bậc nhất $ax=b$.\n**Bước 1.** Tìm mẫu chung của các phân số trong hai vế, đó là $6$.\n**Bước 2.** Quy đồng mọi hạng tử về mẫu $6$ rồi bỏ mẫu, nhớ nhân cả các hạng tử nguyên với mẫu chung.\n**Bước 3.** Bỏ ngoặc, thu gọn, chuyển vế để đưa về dạng $ax=b$.\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm nghiệm rồi kết luận.\n**Phần 2. Trình bày**\n$\\dfrac{2x}{3}-\\dfrac{x+1}{2}=\\dfrac{x}{6}-x+1$\n$\\dfrac{4x}{6}-\\dfrac{3(x+1)}{6}=\\dfrac{x}{6}-\\dfrac{6x}{6}+\\dfrac{6}{6}$\n$4x-3(x+1)=x-6x+6$\n$4x-3x-3=-5x+6$\n$x-3=-5x+6$\n$x+5x=6+3$\n$6x=9$\n$x=\\dfrac{9}{6}=\\dfrac{3}{2}$.\nVậy $x=\\dfrac{3}{2}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002912",
+  "loai": "trac_nghiem",
+  "de": "Thống kê tỉ lệ % kết quả cuối năm của lớp 8A được cho trong bảng sau:\n$\\begin{array}{|l|c|}\\hline \\text{Xếp loại học lực} & \\text{Tỉ lệ }\\% \\\\ \\hline \\text{Tốt} & 40\\% \\\\ \\hline \\text{Khá} & 35\\% \\\\ \\hline \\text{Đạt} & 25\\% \\\\ \\hline\\end{array}$\nKết quả học sinh xếp loại học lực tốt nhiều hơn học sinh xếp loại học lực đạt là bao nhiêu %?",
+  "lua_chon": [
+   "$25\\%$",
+   "$40\\%$",
+   "$15\\%$",
+   "$70\\%$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** \"nhiều hơn bao nhiêu %\" là hiệu của hai tỉ lệ phần trăm trong bảng, vì cả hai cùng tính trên số học sinh của lớp.\n**Bước 1.** Đọc bảng để tìm tỉ lệ học sinh xếp loại tốt và tỉ lệ học sinh xếp loại đạt.\n**Bước 2.** Lấy tỉ lệ của loại tốt trừ tỉ lệ của loại đạt vì hai tỉ lệ cùng tính trên cả lớp.\n**Bước 3.** Đối chiếu kết quả với các phương án, loại những phương án trùng với một tỉ lệ có sẵn trong bảng.\n**Chú ý:** không lấy nguyên một tỉ lệ trong bảng làm đáp án, cũng không cộng các tỉ lệ.\n**Phần 2. Trình bày**\nTỉ lệ học sinh xếp loại học lực tốt là $40\\%$, xếp loại đạt là $25\\%$.\nHọc sinh xếp loại tốt nhiều hơn học sinh xếp loại đạt là $40\\%-25\\%=15\\%$.\nChọ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002977",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $-6+7x=1-(2+3x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Bỏ ngoặc, chuyển các hạng tử chứa $x$ về một vế rồi chia hai vế cho hệ số của $x$.\n**Bước 1.** Bỏ dấu ngoặc ở vế phải, chú ý đổi dấu mọi hạng tử trong ngoặc vì có dấu trừ đứng trước.\n**Bước 2.** Thu gọn hai vế, rồi chuyển hạng tử chứa $x$ sang một vế và số hạng tự do sang vế kia.\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm nghiệm và kết luận.\n**Chú ý:** Khi chuyển một hạng tử sang vế khác phải đổi dấu hạng tử đó.\n**Phần 2. Trình bày**\n$-6+7x=1-(2+3x)$\n$-6+7x=1-2-3x$\n$-6+7x=-1-3x$\n$7x+3x=-1+6$\n$10x=5$\n$x=\\dfrac{5}{10}=\\dfrac{1}{2}$.\nVậy phương trình có nghiệm $x=\\dfrac{1}{2}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002973",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $abc=2025$. Tính giá trị của biểu thức $A=\\dfrac{2025a}{ab+2025a+2025}+\\dfrac{b}{bc+b+2025}+\\dfrac{c}{ac+c+1}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thay số $2025$ bằng tích $abc$ để mỗi mẫu thức đều có thể đặt nhân tử chung, từ đó đưa ba phân thức về cùng một mẫu $ac+c+1$.\n**Bước 1.** Nhận xét $abc=2025$ nên $a$, $b$, $c$ đều khác $0$, rồi thay $2025$ bằng $abc$ ở phân thức thứ nhất.\n**Bước 2.** Đặt nhân tử chung ở mẫu và tử của phân thức thứ nhất rồi rút gọn để mẫu trở thành $ac+c+1$.\n**Bước 3.** Làm tương tự với phân thức thứ hai: thay $2025$ bằng $abc$, đặt nhân tử chung $b$ ở mẫu rồi rút gọn.\n**Bước 4.** Cộng ba phân thức đã có cùng mẫu thức và rút gọn kết quả.\n**Chú ý:** mẫu thức $ac+c+1$ phải khác $0$ vì biểu thức $A$ xác định.\n**Phần 2. Trình bày**\nVì $abc=2025$ nên $a$, $b$, $c$ đều khác $0$.\n …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002926",
+  "loai": "trac_nghiem",
+  "de": "Thống kê môn thể thao yêu thích của học sinh lớp 8A (mỗi em chọn 1 môn) được cho trong bảng sau:\n$\\begin{array}{|l|c|c|}\\hline \\text{Môn thể thao} & \\text{Nam} & \\text{Nữ} \\\\ \\hline \\text{Bóng đá} & 10 & 5 \\\\ \\hline \\text{Bóng rổ} & 6 & 2 \\\\ \\hline \\text{Cầu lông} & 3 & 5 \\\\ \\hline \\text{Bóng bàn} & 3 & 3 \\\\ \\hline\\end{array}$\nMôn thể thao chênh lệch giữa nam và nữ nhiều nhất là",
+  "lua_chon": [
+   "Bóng bàn",
+   "Bóng rổ",
+   "Bóng đá",
+   "Cầu lông"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** độ chênh lệch giữa nam và nữ của một môn là hiệu của số lớn trừ số bé trong hai ô của môn đó.\n**Bước 1.** Với mỗi môn, đọc số học sinh nam và số học sinh nữ ở hai cột của bảng.\n**Bước 2.** Tính độ chênh lệch của từng môn bằng cách lấy số lớn trừ số bé.\n**Bước 3.** So sánh các độ chênh lệch để tìm môn có giá trị lớn nhất rồi chọn phương án.\n**Chú ý:** môn có nhiều học sinh nhất chưa chắc là môn chênh lệch nhiều nhất, nên không so tổng số học sinh.\n**Phần 2. Trình bày**\nĐộ chênh lệch giữa nam và nữ của từng môn:\nBóng đá: $10-5=5$.\nBóng rổ: $6-2=4$.\nCầu lông: $5-3=2$.\nBóng bàn: $3-3=0$.\nGiá trị lớn nhất là $5$, ứng với môn bóng đá.\nChọn C.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002920",
+  "loai": "tu_luan",
+  "de": "Vẽ đồ thị của hàm số $y=x+2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đồ thị của hàm số bậc nhất là một đường thẳng nên chỉ cần hai điểm phân biệt thuộc đồ thị rồi vẽ đường thẳng đi qua chúng.\n**Bước 1.** Nhận ra $y=x+2$ là hàm số bậc nhất nên đồ thị là một đường thẳng.\n**Bước 2.** Chọn hai điểm dễ tính nhất, thường là giao điểm với trục tung và trục hoành.\n**Bước 3.** Đánh dấu hai điểm trên mặt phẳng tọa độ $Oxy$ rồi vẽ đường thẳng đi qua hai điểm đó.\n**Chú ý:** nhớ vẽ hệ trục có mũi tên, ghi gốc $O$ và chia đơn vị đều trên mỗi trục.\n**Phần 2. Trình bày**\nHàm số $y=x+2$ là hàm số bậc nhất nên đồ thị của nó là một đường thẳng.\nCho $x=0$ thì $y=2$, ta được điểm $(0;2)$.\nCho $y=0$ thì $x=-2$, ta được điểm $(-2;0)$.\n$\\begin{arr …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000003007",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số $x,y,z$ thỏa mãn $(1+x)(1+y)(1+z)=(x-1)(y-1)(z-1)\\neq0$. Tính giá trị của biểu thức\n$T=\\dfrac{(x-y)(x^2+y^2)}{(1+z)(1-z)}+\\dfrac{(y-z)(y^2+z^2)}{(1+x)(1-x)}+\\dfrac{(z-x)(z^2+x^2)}{(1+y)(1-y)}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển điều kiện để tìm $xy+yz+zx$, từ đó viết mỗi mẫu thức thành tích hai nhân tử rồi quy đồng để tính tổng ba phân thức.\n**Bước 1.** Khai triển hai vế của điều kiện và rút gọn để tìm giá trị của tổng $xy+yz+zx$.\n**Bước 2.** Thay số $1$ trong các mẫu thức bằng biểu thức đó để phân tích $1-z^2$, $1-x^2$, $1-y^2$ thành tích hai nhân tử.\n**Bước 3.** Đưa ba phân thức về cùng mẫu chung rồi cộng các tử thức.\n**Bước 4.** Biến đổi tử thức bằng hằng đẳng thức hiệu hai bình phương rồi thu gọn để tính $T$.\n**Chú ý:** giả thiết $\\neq0$ cho biết các thừa số $1+x$, $1-x$, $1+y$, $1-y$, $1+z$, $1-z$ đều khác $0$ nên các mẫu thức xác định.\n**Phần 2. Trình bày**\nKhai  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002913",
+  "loai": "trac_nghiem",
+  "de": "Lấy ngẫu nhiên $1$ thẻ từ $1$ hộp $30$ thẻ được đánh số từ $1$ đến $30$. Tính xác suất để thẻ được lấy ghi số $10$",
+  "lua_chon": [
+   "$\\dfrac{1}{30}$",
+   "$\\dfrac{1}{5}$",
+   "$6$",
+   "$\\dfrac{1}{6}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các thẻ được lấy ngẫu nhiên nên mỗi thẻ có khả năng như nhau, xác suất bằng số kết quả thuận lợi chia cho tổng số kết quả.\n**Bước 1.** Xác định tổng số kết quả có thể xảy ra, chính là tổng số thẻ trong hộp.\n**Bước 2.** Đếm số kết quả thuận lợi cho biến cố \"thẻ ghi số $10$\", chú ý mỗi số chỉ xuất hiện trên một thẻ.\n**Bước 3.** Lập tỉ số rồi loại phương án không phải là phân số nhỏ hơn $1$.\n**Chú ý:** xác suất của một biến cố luôn nằm trong khoảng từ $0$ đến $1$.\n**Phần 2. Trình bày**\nHộp có $30$ thẻ đánh số từ $1$ đến $30$ nên có $30$ kết quả đồng khả năng.\nChỉ có $1$ thẻ ghi số $10$ nên có $1$ kết quả thuận lợi.\nXác suất để thẻ được lấy ghi số $10$ là $\\df …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002928",
+  "loai": "tu_luan",
+  "de": "Bác Nhung đã trồng trong vườn các loại cây sau: cây ổi; cây ngải cứu; cây đu đủ; cây nhọ nồi;\nHãy giúp bác Nhung phân nhóm những cây đã trồng trong vườn theo những tiêu chí sau:\n$\\begin{array}{|l|l|}\\hline \\text{Nhóm 1} & \\text{Tên loại cây ăn quả (liệt kê cụ thể)} \\\\ \\hline \\text{Nhóm 2} & \\text{Tên loại cây thuốc dùng để trị bệnh (liệt kê cụ thể)} \\\\ \\hline\\end{array}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân nhóm dữ liệu là xếp mỗi đối tượng vào đúng một nhóm theo tiêu chí đề cho, nên phải biết công dụng của từng loại cây.\n**Bước 1.** Đọc hai tiêu chí của hai nhóm: cây ăn quả và cây thuốc dùng để trị bệnh.\n**Bước 2.** Xét lần lượt từng cây trong vườn xem cây đó cho quả để ăn hay dùng làm thuốc.\n**Bước 3.** Liệt kê cụ thể tên các cây vào từng nhóm, đảm bảo đủ bốn loại cây và không cây nào ở hai nhóm.\n**Chú ý:** mỗi loại cây chỉ thuộc đúng một nhóm trong hai nhóm của đề.\n**Phần 2. Trình bày**\nCây ổi và cây đu đủ cho quả để ăn; cây ngải cứu và cây nhọ nồi được dùng làm thuốc.\nVậy:\nNhóm 1 (cây ăn quả): cây ổi; cây đu đủ.\nNhóm 2 (cây thuốc dùng để trị bệnh): c …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000003003",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{x^2(x-y)^2}{xy(y-x)}$ bằng phân thức nào dưới đây?",
+  "lua_chon": [
+   "$\\dfrac{xy-x^2}{y}$.",
+   "$\\dfrac{x^2-xy}{y}$.",
+   "$\\dfrac{x-xy}{y}$.",
+   "$\\dfrac{xy+x^2}{-y}$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi dấu $y-x=-(x-y)$ để mẫu thức có nhân tử giống tử thức rồi rút gọn.\n**Bước 1.** Viết $y-x$ thành $-(x-y)$ để mẫu có nhân tử giống tử.\n**Bước 2.** Rút gọn các nhân tử chung $x$ và $x-y$ giữa tử thức và mẫu thức.\n**Bước 3.** Nhân phân phối ở tử thức của kết quả rồi đối chiếu với các phương án.\n**Chú ý:** đổi dấu một nhân tử ở mẫu thì phải đưa dấu trừ ra ngoài, không được bỏ sót.\n**Phần 2. Trình bày**\n$\\dfrac{x^2(x-y)^2}{xy(y-x)}=\\dfrac{x^2(x-y)^2}{-xy(x-y)}$\n$=\\dfrac{-x(x-y)}{y}$\n$=\\dfrac{xy-x^2}{y}$.\nPhương án B là phân thức đối của kết quả; phương án C và D có tử thức khác hẳn nên không bằng.\nChọn A.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000003009",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=2(m+1)x-8$, trong đó $m$ là tham số. Tìm $m$ biết đồ thị hàm số đi qua điểm $A(3;-5)$.",
+  "lua_chon": [
+   "$\\dfrac{-21}{10}$",
+   "$2$",
+   "$-\\dfrac{1}{2}$",
+   "$-2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điểm thuộc đồ thị thì toạ độ của nó nghiệm đúng công thức hàm số, nên thay vào sẽ được phương trình bậc nhất ẩn $m$.\n**Bước 1.** Thay hoành độ $x=3$ và tung độ $y=-5$ của điểm $A$ vào công thức hàm số.\n**Bước 2.** Chuyển vế và thu gọn để có phương trình bậc nhất ẩn $m$.\n**Bước 3.** Giải phương trình tìm $m$ rồi đối chiếu với các phương án.\n**Phần 2. Trình bày**\nVì đồ thị hàm số đi qua $A(3;-5)$ nên thay $x=3$, $y=-5$ ta được:\n$-5=2(m+1)\\cdot3-8$.\n$6(m+1)=3$.\n$m+1=\\dfrac{1}{2}$.\n$m=-\\dfrac{1}{2}$.\nChọn C.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002917",
+  "loai": "tu_luan",
+  "de": "Khẳng định sau đúng hay sai? Hai đường thẳng $(d)$: $y=2x+1$ và $(d')$: $y=2x-3$ cắt nhau.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai đường thẳng $y=ax+b$ và $y=a'x+b'$ có cùng hệ số góc thì hoặc song song hoặc trùng nhau, nên chúng không cắt nhau.\n**Bước 1.** Xác định hệ số góc và tung độ gốc của từng đường thẳng.\n**Bước 2.** So sánh hệ số góc của hai đường thẳng với nhau.\n**Bước 3.** Nếu hệ số góc bằng nhau thì xét tiếp tung độ gốc để biết hai đường thẳng song song hay trùng nhau, từ đó kết luận về khẳng định.\n**Chú ý:** chỉ khi hệ số góc khác nhau thì hai đường thẳng mới cắt nhau.\n**Phần 2. Trình bày**\nĐường thẳng $(d)$ có $a=2$, $b=1$.\nĐường thẳng $(d')$ có $a'=2$, $b'=-3$.\nVì $a=a'=2$ và $b\\neq b'$ nên $(d)\\parallel(d')$.\nHai đường thẳng song song thì không cắt nhau.\nVậy khẳng đ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002984",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+5}{x-3}$ và $B=\\dfrac{x}{x+3}-\\dfrac{3}{x-3}-\\dfrac{18}{9-x^2}$.\na) Tìm điều kiện xác định của $A$ rồi tính giá trị của $A$ khi $x=7$.\nb) Rút gọn biểu thức $B$ với $x\\neq3$; $x\\neq-3$.\nc) Tìm $x$ để $B=\\dfrac{1}{2}$.\nd) Tìm tất cả các giá trị nguyên của $x$ để $M=A\\cdot B$ là số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Rút gọn $B$ ở ý b rồi dùng kết quả đó cho ý c và ý d; ý d đưa $M$ về dạng số nguyên cộng phân số có tử là hằng số.\n**Bước 1.** Ý a: tìm điều kiện để mẫu của $A$ khác $0$, rồi thay $x=7$ và tính giá trị.\n**Bước 2.** Ý b: đổi mẫu $9-x^2$ thành $-(x^2-9)$ để quy đồng ba phân thức với mẫu chung $(x+3)(x-3)$.\n**Bước 3.** Ý b: cộng tử thức, thu gọn tử thành bình phương rồi rút gọn với mẫu.\n**Bước 4.** Ý c: thay kết quả rút gọn của $B$ vào đẳng thức, quy đồng nhân chéo để giải tìm $x$ rồi đối chiếu điều kiện.\n**Bước 5.** Ý d: nhân $A$ với $B$ đã rút gọn, tách phần nguyên của $M$, tìm các ước nguyên của hằng số ở tử để suy ra $x$.\n**Phần 2. Trình bày**\na)\nBiểu thứ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002979",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình.\nMột xe du lịch đi từ thành phố $A$ đến thành phố $B$ với vận tốc trung bình $70$ km/h, sau khi tham quan $2$ tiếng rưỡi tại $B$, xe du lịch trở về điểm xuất phát với vận tốc trung bình $80$ km/h. Tổng thời gian đi, thời gian tham quan và thời gian về là $17$ giờ $30$ phút. Tính quãng đường giữa thành phố $A$ và thành phố $B$ (đơn vị km).",
+  "dap_an": "560",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Chọn quãng đường $AB$ làm ẩn, biểu thị thời gian đi và thời gian về theo ẩn rồi lập phương trình từ tổng thời gian.\n**Bước 1.** Gọi quãng đường $AB$ là $x$ (km), đặt điều kiện cho $x$ và đổi các khoảng thời gian ra đơn vị giờ.\n**Bước 2.** Dùng công thức thời gian bằng quãng đường chia vận tốc để biểu thị thời gian đi và thời gian về theo $x$.\n**Bước 3.** Lập phương trình: thời gian đi cộng thời gian tham quan cộng thời gian về bằng tổng thời gian đề cho.\n**Bước 4.** Giải phương trình bằng cách quy đồng khử mẫu, đối chiếu điều kiện rồi kết luận quãng đường.\n**Chú ý:** Thời gian tham quan cũng nằm trong tổng thời gian nên phải đưa vào phương trình.\n**Phần 2. …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002953",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{x-5}{x^2-4}$ là:",
+  "lua_chon": [
+   "$x\\neq 4$",
+   "$x\\neq 2$",
+   "$x\\neq -2$",
+   "$x\\neq \\pm 2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức xác định khi mẫu thức khác $0$.\n**Bước 1.** Viết điều kiện mẫu thức $x^2-4$ phải khác $0$.\n**Bước 2.** Phân tích mẫu thức thành tích hai nhân tử bậc nhất để dễ tìm các giá trị làm mẫu bằng $0$.\n**Bước 3.** Tích khác $0$ khi cả hai nhân tử đều khác $0$, từ đó loại các phương án thiếu giá trị.\n**Chú ý:** mẫu thức bằng $0$ tại hai giá trị của $x$, nên điều kiện phải loại cả hai giá trị đó.\n**Phần 2. Trình bày**\nPhân thức xác định khi $x^2-4\\neq 0$.\n$x^2-4=(x-2)(x+2)$\nDo đó $x-2\\neq 0$ và $x+2\\neq 0$, tức là $x\\neq 2$ và $x\\neq -2$, hay $x\\neq \\pm 2$.\nCác phương án A, B, C chỉ loại một giá trị hoặc loại sai giá trị nên không đúng.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002957",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $3(x-1)+2=x+5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đây là phương trình bậc nhất một ẩn: phá ngoặc, chuyển các hạng tử chứa $x$ về một vế, hằng số về vế kia.\n**Bước 1.** Phá ngoặc bằng cách nhân $3$ với từng hạng tử trong ngoặc rồi thu gọn vế trái.\n**Bước 2.** Chuyển hạng tử chứa $x$ sang một vế, hạng tử tự do sang vế còn lại, nhớ đổi dấu khi chuyển vế.\n**Bước 3.** Chia hai vế cho hệ số của $x$ rồi kết luận nghiệm.\n**Phần 2. Trình bày**\n$3(x-1)+2=x+5$\n$3x-3+2=x+5$\n$3x-1=x+5$\n$3x-x=5+1$\n$2x=6$\n$x=3$\nVậy phương trình có nghiệm $x=3$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002916",
+  "loai": "tu_luan",
+  "de": "Khẳng định sau đúng hay sai? Hệ số góc của đường thẳng $y=-2x+5$ là $-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đường thẳng $y=ax+b$ có hệ số góc là số $a$ đứng trước $x$, kể cả dấu của nó.\n**Bước 1.** Nhớ dạng tổng quát của hàm số bậc nhất $y=ax+b$ và tên gọi của các hệ số $a$, $b$.\n**Bước 2.** Đối chiếu đường thẳng đã cho với dạng tổng quát để đọc số đứng trước $x$.\n**Bước 3.** So sánh số vừa đọc với giá trị mà khẳng định nêu rồi kết luận đúng hay sai.\n**Chú ý:** số hạng tự do là tung độ gốc, không phải hệ số góc.\n**Phần 2. Trình bày**\nĐường thẳng $y=-2x+5$ có dạng $y=ax+b$ với $a=-2$ và $b=5$.\nHệ số góc của đường thẳng là $a=-2$.\nVậy khẳng định đã cho là Đúng.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002901",
+  "loai": "trac_nghiem",
+  "de": "Điểm nào dưới đây thuộc đồ thị hàm số $y=-5x+3$?",
+  "lua_chon": [
+   "$M(2;13)$",
+   "$N(2;-7)$",
+   "$P(-2;-7)$",
+   "$Q(1;8)$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** một điểm thuộc đồ thị hàm số khi tọa độ của nó thỏa mãn công thức hàm số, tức là thay hoành độ vào công thức thì ra đúng tung độ của điểm.\n**Bước 1.** Nhắc lại điều kiện để điểm $(x_0;y_0)$ thuộc đồ thị hàm số $y=f(x)$ là $y_0=f(x_0)$.\n**Bước 2.** Với mỗi điểm, thay hoành độ vào công thức $y=-5x+3$ để tính tung độ mà đồ thị có tại hoành độ đó.\n**Bước 3.** So sánh tung độ vừa tính với tung độ của điểm đã cho rồi loại những điểm không khớp.\n**Chú ý:** khi nhân $-5$ với hoành độ âm thì kết quả đổi dấu, dễ nhầm.\n**Phần 2. Trình bày**\nThay $x=2$ vào $y=-5x+3$ ta được $y=-5\\cdot2+3=-7$.\nĐiểm $M(2;13)$ có tung độ $13\\neq-7$ nên không thuộc đồ thị.\nĐiểm $N(2;-7)$  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ }
+]

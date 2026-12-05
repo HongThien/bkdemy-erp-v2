@@ -21,7 +21,7 @@ const LO = so('--lo', 70), MAU = so('--mau', 90)
 const iDot = args.indexOf('--dot'), DOT = iDot >= 0 ? args[iDot + 1] : null
 const iLai = args.indexOf('--lai-ai'), LAI = iLai >= 0 ? new RegExp(args[iLai + 1], 'i') : null // ĐỢT KHỚP LẠI NHÃN AI: thêm câu đã có dạng bài do AI gán (nguon 'ai') mà đề khớp biểu thức chính quy này — khi bản đồ vừa có dạng mới (20/10)
 const iLd = args.indexOf('--lai-dang'), LAIDANG = iLd >= 0 ? new Set(args[iLd + 1].split(',')) : null // KHỚP LẠI THEO DẠNG: thêm câu AI-gán đang nằm ở các dạng bài này (vd NDB00799,NDB00800 khi Thùy đổi luật đơn giản/phức tạp, 21/10)
-const iCd = args.indexOf('--chu-de'), CHUDE = iCd >= 0 ? args[iCd + 1] : null // chỉ xuất bảng đích + kiểm cổng tài liệu cho MỘT chủ đề (vd NCD00186 = Giới hạn)
+const iCd = args.indexOf('--chu-de'), CHUDE = iCd >= 0 ? args[iCd + 1] : null // chỉ xuất bảng đích + kiểm cổng tài liệu cho một hay vài chủ đề, cách nhau dấu phẩy (vd NCD00186 = Giới hạn)
 const iMc = args.indexOf('--ma-cau-file'), MACAU = iMc >= 0 ? new Set(JSON.parse(fs.readFileSync(args[iMc + 1], 'utf8'))) : null // chỉ phân đúng các câu trong danh sách này (kể cả câu đang ở hàng duyệt)
 const HANG = args.includes('--hang') // ĐỢT KHỚP LẠI: lấy câu gốc ĐANG Ở hàng duyệt (de_xuat / thieu_dang) thay cho câu chưa gán — dùng khi người vừa sửa/thêm dạng bài (20/10)
 if (!khoi) { console.error('Dùng: node scripts/bdm-b3-xuat-lo.mjs <khoi> [--lo 70] [--mau 90]'); process.exit(2) }
@@ -40,8 +40,8 @@ const dich = (await c.query(`
     join dai_bdm_chu_de cd on cd.id = n.chu_de_id
     join dai_bdm_chuyen_de cdx on cdx.id = n.chuyen_de_id
     left join dai_bdm_o o on o.chu_de_id = n.chu_de_id and o.chuyen_de_id = n.chuyen_de_id
-   where cd.khoi = $1 and cd.nhanh = 'toan' and ($2::text is null or cd.id = $2)
-   order by cd.thu_tu, o.thu_tu, n.thu_tu, d.thu_tu`, [khoi, CHUDE])).rows
+   where cd.khoi = $1 and cd.nhanh = 'toan' and ($2::text[] is null or cd.id::text = any($2))
+   order by cd.thu_tu, o.thu_tu, n.thu_tu, d.thu_tu`, [khoi, CHUDE ? CHUDE.split(',') : null])).rows
 const ngoai = (await c.query(`select ten, nhanh from dai_bdm_chu_de where khoi = $1 and nhanh <> 'toan' order by thu_tu`, [khoi])).rows
 
 // 2) Câu gốc + mẫu

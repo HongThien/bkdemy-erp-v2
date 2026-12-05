@@ -204,3 +204,18 @@ Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<ch
 - **Đề đã sửa chữ:** B072-08 Đề 1 Câu 1 (`NDB03832` VD2) thêm "(tính theo số năm tròn)" ở phương án C để loại tranh cãi "tuổi nghề là liên tục" · B072-08 Đề 1 Câu 9 (`NDB03837` VD2) viết lại thành "vẽ biểu đồ phù hợp từ bảng".
 - `NDB03835` VD2 và `NDB03836` VD2 dùng chung bảng xuất nhập khẩu (B072-04), câu hỏi khác nhau.
 - Chủ đề này ở **tập 1 chương V** (trường kiểm tra vào học kì II) và lý thuyết viết theo trí nhớ SGK KNTT bài 18–20, máy này không có sách; thuật ngữ định tính / định lượng theo mô tả dạng trên bản đồ.
+
+## L. Phân dạng 117 câu B066 trên DB vào 82 dạng học kì II (05/12) — mới chạy thử, CHƯA ghi DB
+
+- **Cách làm (Thùy gật 05/12):** bảng đích chỉ 5 chủ đề HK2 (`bdm-b3-xuat-lo.mjs` nay nhận `--chu-de` nhiều mã, cách nhau dấu phẩy) · hai trạm Sonnet phân độc lập · cùng dạng và cùng `cao` ⇒ gán; còn lại ⇒ hàng đề xuất. **Không có câu mẫu** nên không đo được ngưỡng 97 %; thay bằng đối chiếu hai trạm + điều phối đọc lướt cả 90 câu đồng ý (đọc kĩ 18 câu), không thấy câu gán lệch.
+- **Kết quả:** gán mức cao **90** · hàng đề xuất **17** · thiếu dạng **4** · ngoài bảng đích để trống **6**. Tệp: `lo/b3/k8-b066/` (`ket_qua.json`, `tram-a/`, `tram-b/`, `bo-qua-ngoai-chu-de.json`).
+- **Gán không tự duyệt câu nào:** cả 117 câu thuộc lô mẫu chờ duyệt (`kho_lo_mau`); duyệt lô mẫu sau cũng không tự duyệt bù.
+- **Ghi (khi Thùy nói "Ghi")**, tạo `ghi.lock` trước vì hai script này không tự khoá:
+  `node scripts/bdm-b3-ghi-de-xuat.mjs <repo> kho-rules/dai/lo/b3/k8-b066 8 --ghi`
+  `node scripts/bdm-b3-nap-de-xuat.mjs kho-rules/dai/lo/b3/k8-b066/ket_qua.json --mau kho-rules/dai/lo/b3/k8-b066/bo-qua-ngoai-chu-de.json --ghi`
+
+**Cần Thùy xem**
+- **Ranh giới `NDB03856` / `NDB03857`:** phương trình ẩn ở hai vế, không ngoặc (`T1080000002933`, `…2938`) — hai trạm chọn khác nhau, đang đề xuất `NDB03856`.
+- **Thiếu dạng:** nhận biết / chọn phương pháp thu thập dữ liệu (`…2922`, `…2923`) · lập phương trình bài điểm thưởng – phạt (`…3011`) · xác suất chọn ba đối tượng, đếm tam giác từ đỉnh đa giác (`…2931`).
+- **Để trống vì ngoài bảng đích:** hằng đẳng thức (`…3017`, `…2999`, `…2951`, `…2944`) · phân tích đa thức thành nhân tử (`…2982`) · hình học (`…2960`).
+- **Nội dung câu:** `…2905`, `…2932` hỏi "xác suất của biến cố" nhưng đáp án là xác suất thực nghiệm · `…2973` và `…2986` trùng đề · `…2922` phương án "Quan sát trực tiếp" có thể bị tranh cãi. (Không giải lại toàn bộ 117 câu; câu có hình chưa đối chiếu hình.)

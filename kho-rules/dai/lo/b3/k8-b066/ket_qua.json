@@ -1,0 +1,704 @@
+[
+ {
+  "ma_cau": "T1080000002903",
+  "dang_bai_id": "NDB03892",
+  "chac": "vua",
+  "ly_do": "Quả cầu nhiều màu, không đánh số: phân vân NDB03892 (bi, quả cầu) và NDB03895 (chọn một đối tượng từ nhóm)."
+ },
+ {
+  "ma_cau": "T1080000002980",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Cho điều kiện ab+bc+ca=1, tính giá trị biểu thức phân thức."
+ },
+ {
+  "ma_cau": "T1080000002985",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức thời gian theo x trong bài thực tế rồi tính giá trị."
+ },
+ {
+  "ma_cau": "T1080000002911",
+  "dang_bai_id": "NDB03898",
+  "chac": "cao",
+  "ly_do": "Số bi lấy ít nhất để chắc chắn đủ, xét trường hợp xấu nhất."
+ },
+ {
+  "ma_cau": "T1080000003013",
+  "dang_bai_id": "NDB03858",
+  "chac": "cao",
+  "ly_do": "Giải phương trình có mẫu số, quy đồng khử mẫu."
+ },
+ {
+  "ma_cau": "T1080000002967",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ cột rồi tính tổng số máy cày."
+ },
+ {
+  "ma_cau": "T1080000002954",
+  "dang_bai_id": "NDB03856",
+  "chac": "cao",
+  "ly_do": "Giải phương trình dạng ax+b=0."
+ },
+ {
+  "ma_cau": "T1080000003015",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập hàm số rồi tính số tiền khi biết x; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000003001",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Tìm điều kiện xác định, mẫu phân tích thành tích."
+ },
+ {
+  "ma_cau": "T1080000002936",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Dùng điều kiện a+b+c=0 để thu gọn biểu thức phân thức nhiều biến."
+ },
+ {
+  "ma_cau": "T1080000002937",
+  "dang_bai_id": "NDB03850",
+  "chac": "cao",
+  "ly_do": "Chuỗi tính giá trị, rút gọn, tìm x nguyên để P nguyên dương; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002956",
+  "dang_bai_id": "NDB03849",
+  "chac": "cao",
+  "ly_do": "Rút gọn rồi tìm x để P=-2; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002987",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Trừ hai phân thức cùng mẫu rồi rút gọn."
+ },
+ {
+  "ma_cau": "T1080000002952",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Rút gọn phân thức có nhân tử đối nhau."
+ },
+ {
+  "ma_cau": "T1080000002914",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc bảng số liệu và tính tỉ số phần trăm."
+ },
+ {
+  "ma_cau": "T1080000002969",
+  "dang_bai_id": "NDB03892",
+  "chac": "vua",
+  "ly_do": "Xác suất rút thẻ số chẵn, nhưng trình bày kiểu Đúng/Sai (spec A3 gán chủ đề)."
+ },
+ {
+  "ma_cau": "T1080000002907",
+  "dang_bai_id": "NDB03877",
+  "chac": "cao",
+  "ly_do": "Vẽ đồ thị hàm số bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000002941",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "Hai ý đọc biểu đồ, một ý xác suất; còn phân vân NDB03903."
+ },
+ {
+  "ma_cau": "T1080000002990",
+  "dang_bai_id": "NDB03849",
+  "chac": "cao",
+  "ly_do": "Chứng minh rút gọn, tính giá trị, tìm x để P=1/2; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002978",
+  "dang_bai_id": "NDB03858",
+  "chac": "cao",
+  "ly_do": "Giải phương trình có mẫu số."
+ },
+ {
+  "ma_cau": "T1080000002962",
+  "dang_bai_id": "NDB03885",
+  "chac": "vua",
+  "ly_do": "Ý cuối tính MN, OI tam giác với hai trục; các ý khác NDB03876, NDB03877."
+ },
+ {
+  "ma_cau": "T1080000002908",
+  "dang_bai_id": "NDB03882",
+  "chac": "cao",
+  "ly_do": "Tìm m để hai đường thẳng song song."
+ },
+ {
+  "ma_cau": "T1080000002943",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập công thức lương rồi cho y tìm x; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002934",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "Phần lớn đọc biểu đồ tính lãi, tỉ số; ý a lập bảng (NDB03836)."
+ },
+ {
+  "ma_cau": "T1080000002950",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "Đọc biểu đồ quạt và tính tổng khối lượng; ý b lập bảng (NDB03836)."
+ },
+ {
+  "ma_cau": "T1080000002964",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Bài thực tế hàm bậc nhất: lập từ đồ thị rồi cho y tìm x."
+ },
+ {
+  "ma_cau": "T1080000002933",
+  "dang_bai_id": "NDB03856",
+  "chac": "vua",
+  "ly_do": "Ẩn ở hai vế, không ngoặc: phân vân NDB03856 và NDB03857."
+ },
+ {
+  "ma_cau": "T1080000002947",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "Nhận ra dữ liệu định lượng trong bảng."
+ },
+ {
+  "ma_cau": "T1080000003017",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Hằng đẳng thức, chứng minh tích đa thức là bình phương."
+ },
+ {
+  "ma_cau": "T1080000003011",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Giải bài toán lập phương trình về điểm số thưởng – phạt (hai loại kết quả)."
+ },
+ {
+  "ma_cau": "T1080000002960",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Hình học (tam giác đồng dạng) kết hợp tìm giá trị lớn nhất đa thức."
+ },
+ {
+  "ma_cau": "T1080000002995",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Nhân hai phân thức rồi rút gọn."
+ },
+ {
+  "ma_cau": "T1080000002968",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "Chọn ngẫu nhiên một bạn nữ trong lớp."
+ },
+ {
+  "ma_cau": "T1080000002923",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Nhận biết phương pháp thu thập dữ liệu (trực tiếp, gián tiếp)."
+ },
+ {
+  "ma_cau": "T1080000002955",
+  "dang_bai_id": "NDB03871",
+  "chac": "vua",
+  "ly_do": "Chỉ biểu diễn tuổi theo x, không lập phương trình; chưa có dạng biểu diễn đại lượng theo ẩn."
+ },
+ {
+  "ma_cau": "T1080000002996",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Chia hai phân thức."
+ },
+ {
+  "ma_cau": "T1080000002921",
+  "dang_bai_id": "NDB03882",
+  "chac": "cao",
+  "ly_do": "Tìm m để hai đường thẳng song song."
+ },
+ {
+  "ma_cau": "T1080000002986",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Cho abc=2025, tính tổng ba phân thức."
+ },
+ {
+  "ma_cau": "T1080000003006",
+  "dang_bai_id": "NDB03850",
+  "chac": "cao",
+  "ly_do": "Ý cuối tìm x nguyên để P nguyên tố, tách phần nguyên; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002974",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Trừ hai phân thức cùng mẫu."
+ },
+ {
+  "ma_cau": "T1080000002904",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc bảng số liệu, so sánh tìm yếu tố lớn nhất."
+ },
+ {
+  "ma_cau": "T1080000002906",
+  "dang_bai_id": "NDB03890",
+  "chac": "cao",
+  "ly_do": "Liệt kê kết quả có thể khi tung đồng xu."
+ },
+ {
+  "ma_cau": "T1080000002940",
+  "dang_bai_id": "NDB03858",
+  "chac": "cao",
+  "ly_do": "Giải phương trình có mẫu số."
+ },
+ {
+  "ma_cau": "T1080000003008",
+  "dang_bai_id": "NDB03884",
+  "chac": "cao",
+  "ly_do": "Giao điểm đồ thị với trục tung thuộc dạng tìm giao điểm."
+ },
+ {
+  "ma_cau": "T1080000002959",
+  "dang_bai_id": "NDB03864",
+  "chac": "cao",
+  "ly_do": "Toán năng suất kế hoạch và thực tế, lập phương trình."
+ },
+ {
+  "ma_cau": "T1080000002965",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "Phát hiện số liệu doanh thu không hợp lí."
+ },
+ {
+  "ma_cau": "T1080000002945",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(1) của hàm số."
+ },
+ {
+  "ma_cau": "T1080000003004",
+  "dang_bai_id": "NDB03891",
+  "chac": "cao",
+  "ly_do": "Đếm kết quả thuận lợi của biến cố."
+ },
+ {
+  "ma_cau": "T1080000002994",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Trừ hai phân thức cùng mẫu rồi rút gọn."
+ },
+ {
+  "ma_cau": "T1080000002942",
+  "dang_bai_id": "NDB03884",
+  "chac": "vua",
+  "ly_do": "Ba ý vẽ, song song, cắt trên trục hoành: dạng sau thắng là NDB03884; trạm khác chọn NDB03882."
+ },
+ {
+  "ma_cau": "T1080000002971",
+  "dang_bai_id": "NDB03894",
+  "chac": "cao",
+  "ly_do": "Xác suất vòng quay chia hình quạt, ý liệt kê chỉ bổ trợ."
+ },
+ {
+  "ma_cau": "T1080000002972",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "Ba ý đọc biểu đồ và tính; ý a lập bảng thống kê (NDB03836)."
+ },
+ {
+  "ma_cau": "T1080000002922",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chọn phương pháp thu thập dữ liệu phù hợp (phỏng vấn, quan sát, thí nghiệm)."
+ },
+ {
+  "ma_cau": "T1080000003010",
+  "dang_bai_id": "NDB03854",
+  "chac": "cao",
+  "ly_do": "Xét điều kiện hệ số của x để phương trình là bậc nhất một ẩn."
+ },
+ {
+  "ma_cau": "T1080000002988",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Nhân hai phân thức rồi rút gọn."
+ },
+ {
+  "ma_cau": "T1080000002949",
+  "dang_bai_id": "NDB03885",
+  "chac": "vua",
+  "ly_do": "Ý cuối xét tam giác OCD; các ý khác vẽ đồ thị (NDB03877), song song (NDB03882)."
+ },
+ {
+  "ma_cau": "T1080000002918",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc bảng, tính tổng, tìm lớn nhất, tỉ số phần trăm."
+ },
+ {
+  "ma_cau": "T1080000002935",
+  "dang_bai_id": "NDB03894",
+  "chac": "cao",
+  "ly_do": "Xác suất vòng quay chia tám hình quạt."
+ },
+ {
+  "ma_cau": "T1080000002909",
+  "dang_bai_id": "NDB03894",
+  "chac": "cao",
+  "ly_do": "Xác suất vòng quay chia tám hình quạt."
+ },
+ {
+  "ma_cau": "T1080000003005",
+  "dang_bai_id": "NDB03901",
+  "chac": "vua",
+  "ly_do": "Ý cuối ước lượng tổng thể; ý b đọc bảng còn có thể NDB03902."
+ },
+ {
+  "ma_cau": "T1080000002982",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Phân tích đa thức thành nhân tử (phương trình tích bậc ba)."
+ },
+ {
+  "ma_cau": "T1080000002930",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "Gieo xúc xắc nhiều lần, tính xác suất thực nghiệm."
+ },
+ {
+  "ma_cau": "T1080000002999",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Hằng đẳng thức, tìm giá trị lớn nhất của đa thức bậc hai."
+ },
+ {
+  "ma_cau": "T1080000003000",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Phân thức nghịch đảo là kiến thức của phép chia phân thức."
+ },
+ {
+  "ma_cau": "T1080000002925",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "Tìm số liệu vi phạm quy định, không hợp lí."
+ },
+ {
+  "ma_cau": "T1080000002951",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Hằng đẳng thức, tìm doanh thu lớn nhất bằng đa thức bậc hai."
+ },
+ {
+  "ma_cau": "T1080000003002",
+  "dang_bai_id": "NDB03845",
+  "chac": "vua",
+  "ly_do": "Cộng phân thức rồi đồng nhất hệ số; còn phân vân NDB03841."
+ },
+ {
+  "ma_cau": "T1080000002948",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "Số học sinh vượt sĩ số là dữ liệu không hợp lí."
+ },
+ {
+  "ma_cau": "T1080000003016",
+  "dang_bai_id": "NDB03861",
+  "chac": "cao",
+  "ly_do": "Đi rồi về đổi vận tốc, lập phương trình theo chênh thời gian."
+ },
+ {
+  "ma_cau": "T1080000002905",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "Tung đồng xu 20 lần, tính xác suất thực nghiệm mặt S."
+ },
+ {
+  "ma_cau": "T1080000002997",
+  "dang_bai_id": "NDB03850",
+  "chac": "cao",
+  "ly_do": "Ý cuối tìm x nguyên để P nguyên lớn nhất; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002944",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Hằng đẳng thức (hiệu hai bình phương) trong bài chứng minh suy luận."
+ },
+ {
+  "ma_cau": "T1080000002981",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Giải phương trình có ngoặc đưa về bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000002991",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức thời gian theo x trong bài thực tế."
+ },
+ {
+  "ma_cau": "T1080000002998",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức thời gian đi về theo x rồi tính."
+ },
+ {
+  "ma_cau": "T1080000002931",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tính xác suất chọn ba đối tượng, đếm tam giác vuông từ đỉnh đa giác."
+ },
+ {
+  "ma_cau": "T1080000002938",
+  "dang_bai_id": "NDB03856",
+  "chac": "vua",
+  "ly_do": "Ẩn ở hai vế, không ngoặc: phân vân NDB03856 và NDB03857."
+ },
+ {
+  "ma_cau": "T1080000002989",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Rút gọn biểu thức nhiều phép tính có ngoặc."
+ },
+ {
+  "ma_cau": "T1080000002946",
+  "dang_bai_id": "NDB03881",
+  "chac": "cao",
+  "ly_do": "Nhận biết đường thẳng song song với hệ số cụ thể."
+ },
+ {
+  "ma_cau": "T1080000002932",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "Tung đồng xu 100 lần, tính xác suất thực nghiệm."
+ },
+ {
+  "ma_cau": "T1080000002993",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Cộng hai phân thức cùng mẫu."
+ },
+ {
+  "ma_cau": "T1080000003014",
+  "dang_bai_id": "NDB03877",
+  "chac": "cao",
+  "ly_do": "Tìm m qua điểm rồi vẽ đồ thị; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002966",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ cột tìm giá trị lớn nhất."
+ },
+ {
+  "ma_cau": "T1080000002919",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "Gieo xúc xắc 50 lần, tính xác suất thực nghiệm."
+ },
+ {
+  "ma_cau": "T1080000002924",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc bảng số liệu tìm giá trị lớn nhất."
+ },
+ {
+  "ma_cau": "T1080000002970",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ quạt, tính phần trăm còn lại."
+ },
+ {
+  "ma_cau": "T1080000002976",
+  "dang_bai_id": "NDB03850",
+  "chac": "cao",
+  "ly_do": "Ý cuối tìm x nguyên để A nguyên; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002927",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "Phát hiện số liệu ghi nhầm trái điều kiện trên biểu đồ."
+ },
+ {
+  "ma_cau": "T1080000002963",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập công thức chi phí rồi cho y tìm x; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002902",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "Tìm dữ liệu không hợp lí trong dãy."
+ },
+ {
+  "ma_cau": "T1080000002910",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "Ba ý tính toán từ biểu đồ cột; ý a lập bảng thống kê (NDB03836)."
+ },
+ {
+  "ma_cau": "T1080000002992",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Dùng x+y+z=0 tính giá trị tích ba phân thức."
+ },
+ {
+  "ma_cau": "T1080000002961",
+  "dang_bai_id": "NDB03849",
+  "chac": "cao",
+  "ly_do": "Ý cuối tìm x để P bằng biểu thức cho trước; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002958",
+  "dang_bai_id": "NDB03858",
+  "chac": "cao",
+  "ly_do": "Giải phương trình có mẫu số."
+ },
+ {
+  "ma_cau": "T1080000002929",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "Hai ý đọc, tính số liệu; ý a lập bảng (NDB03836)."
+ },
+ {
+  "ma_cau": "T1080000002939",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "Ý cuối tìm giá trị nhỏ nhất của 1/P; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000003012",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Giải phương trình có ngoặc đưa về bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000002915",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc tỉ lệ trên biểu đồ quạt."
+ },
+ {
+  "ma_cau": "T1080000002975",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Nhân hai phân thức rồi rút gọn."
+ },
+ {
+  "ma_cau": "T1080000002983",
+  "dang_bai_id": "NDB03858",
+  "chac": "cao",
+  "ly_do": "Giải phương trình có mẫu số."
+ },
+ {
+  "ma_cau": "T1080000002912",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc bảng tỉ lệ rồi tính hiệu."
+ },
+ {
+  "ma_cau": "T1080000002977",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Giải phương trình có ngoặc đưa về bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000002973",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Cho abc=2025, tính tổng ba phân thức."
+ },
+ {
+  "ma_cau": "T1080000002926",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc bảng, tính chênh lệch nam nữ và so sánh."
+ },
+ {
+  "ma_cau": "T1080000002920",
+  "dang_bai_id": "NDB03877",
+  "chac": "cao",
+  "ly_do": "Vẽ đồ thị hàm số bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000003007",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Từ điều kiện giữa x, y, z tính giá trị biểu thức phân thức."
+ },
+ {
+  "ma_cau": "T1080000002913",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "Xác suất rút thẻ đánh số."
+ },
+ {
+  "ma_cau": "T1080000002928",
+  "dang_bai_id": "NDB03832",
+  "chac": "vua",
+  "ly_do": "Phân nhóm theo tiêu chí; mô tả dạng chỉ nêu định tính, định lượng."
+ },
+ {
+  "ma_cau": "T1080000003003",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Đổi dấu rồi rút gọn phân thức để chọn phân thức bằng nó; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000003009",
+  "dang_bai_id": "NDB03876",
+  "chac": "cao",
+  "ly_do": "Đồ thị đi qua điểm, tìm tham số m."
+ },
+ {
+  "ma_cau": "T1080000002917",
+  "dang_bai_id": "NDB03881",
+  "chac": "cao",
+  "ly_do": "Xét vị trí hai đường thẳng hệ số cụ thể."
+ },
+ {
+  "ma_cau": "T1080000002984",
+  "dang_bai_id": "NDB03850",
+  "chac": "cao",
+  "ly_do": "Ý cuối tìm x nguyên để M nguyên; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000002979",
+  "dang_bai_id": "NDB03861",
+  "chac": "cao",
+  "ly_do": "Đi, nghỉ tham quan, về; lập phương trình tổng thời gian."
+ },
+ {
+  "ma_cau": "T1080000002953",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Tìm điều kiện xác định của phân thức."
+ },
+ {
+  "ma_cau": "T1080000002957",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Giải phương trình có ngoặc đưa về bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000002916",
+  "dang_bai_id": "NDB03878",
+  "chac": "cao",
+  "ly_do": "Đọc hệ số góc từ phương trình đường thẳng."
+ },
+ {
+  "ma_cau": "T1080000002901",
+  "dang_bai_id": "NDB03876",
+  "chac": "cao",
+  "ly_do": "Chọn điểm thuộc đồ thị hàm số."
+ }
+]
