@@ -510,7 +510,7 @@ function DocTlMuc({ id, monMo, api, onMo, onBack }: { id: string; monMo: string 
         <>
           <TheDocHS tieuDe={d.tieu_de} chip={<><ChipDocHS dac>Sổ tay</ChipDocHS><ChipDocHS>Lớp {d.khoi}</ChipDocHS>{d.phan && <ChipDocHS>{d.phan}</ChipDocHS>}</>}>
             <style>{LT_CORE_CSS}</style>
-            <div className="overflow-x-auto text-[16.5px] leading-[1.8]"><LyThuyetBlocksPreview text={d.noi_dung} /></div>
+            <div className="overflow-x-auto text-[16.5px] leading-[1.8]"><LyThuyetBlocksPreview text={d.noi_dung} tuyChon={{ nhanViDu: 'Câu', viDuTruoc: d.cau_truoc ?? 0 }} /></div>
           </TheDocHS>
           {(d.truoc || d.sau) && (
             <div className="mt-4 flex gap-3">

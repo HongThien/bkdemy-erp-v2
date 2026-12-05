@@ -11,7 +11,8 @@ const thuMuc = dirname(fileURLToPath(import.meta.url))
 // Vd phần nâng cao: node kho-rules/dai/lo/k9-so-tay-hk1/xem.mjs nang-cao-dai.md so-tay-nang-cao-dai-k9.html
 const FILE_NGUON = process.argv[2] ?? 'so-tay-hk1.md'
 const FILE_RA = process.argv[3] ?? 'so-tay-hk1-k9.html'
-const nguon = readFileSync(join(thuMuc, FILE_NGUON), 'utf8').replace(/\r\n/g, '\n')
+// Nhiều file nối bằng dấu phẩy ⇒ ghép thành MỘT sổ tay (số câu đếm nối tiếp qua mọi phần).
+const nguon = FILE_NGUON.split(',').map((t) => readFileSync(join(thuMuc, t.trim()), 'utf8').replace(/\r\n/g, '\n').trim()).join('\n\n')
 const escTho = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 // Công thức dựng SẴN lúc build (khung xem file của app không chạy script). Phân số hiện cỡ lớn như MathText của app.
 const loiCt = []
@@ -27,8 +28,9 @@ let html = '', soVd = 0
 const thieuThe = []
 for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean)) {
   const dong = doan.split('\n')
-  if (doan.startsWith('# ')) { html += `<h1>${esc(doan.slice(2))}</h1>`; soVd = 0; continue }
-  if (doan.startsWith('### ')) { html += `<h3>${esc(doan.slice(4))}</h3>`; soVd = 0; continue }
+  // Thùy 05/12: khung ##VD gọi là "Câu", số đếm NỐI TIẾP cả sổ tay — không đếm lại khi sang phần / mục mới.
+  if (doan.startsWith('# ')) { html += `<h1>${esc(doan.slice(2))}</h1>`; continue }
+  if (doan.startsWith('### ')) { html += `<h3>${esc(doan.slice(4))}</h3>`; continue }
   const mh = doan.match(/^\[HÌNH: ([a-z0-9-]+)\]/)
   if (mh) { html += `<div class="hinh">${HINH[mh[1]] ?? '(thiếu hình ' + mh[1] + ')'}</div>`; continue }
   const ky = Object.keys(THE).find((k) => dong[0].startsWith(k))
@@ -43,7 +45,7 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
     const i = than.findIndex((l) => /^Bài giải:/.test(l))
     if (i < 0) thieuThe.push('Ví dụ thiếu "Bài giải": ' + than[0].slice(0, 50))
     const de = i < 0 ? than : than.slice(0, i), giai = i < 0 ? [] : than.slice(i + 1)
-    html += `<div class="khoi vd"><span class="tag">Ví dụ ${soVd}</span>${de.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
+    html += `<div class="khoi vd"><span class="tag">Câu ${soVd}</span>${de.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
       + `<p class="bg">Bài giải:</p>${giai.map((l) => `<p>${esc(l)}</p>`).join('')}`
   } else {
     html += `<div class="khoi ${cls}"><span class="tag">${esc(tieuDe || nhan)}</span>${than.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
@@ -74,7 +76,7 @@ p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1.02em}
 <div class="bia"><b>SỔ TAY KIẾN THỨC HỌC KÌ 1</b><span>Toán 9 · bản xem thử (chưa ghi vào hệ thống)</span></div>
 ${html}
 </body></html>`
-writeFileSync(join(thuMuc, FILE_NGUON.replace(/\.md$/, '.html')), trang, 'utf8')
+writeFileSync(join(thuMuc, FILE_NGUON.split(',')[0].trim().replace(/\.md$/, '.html')), trang, 'utf8')
 // Bản thứ hai ở reports/ để mở qua máy chủ xem thử 'reports' (cổng 5291) — khung xem file không mở được file lớn.
 writeFileSync(join(thuMuc, '../../../../reports/' + FILE_RA), trang, 'utf8')
 console.log('Đã dựng', FILE_RA, '—', (nguon.match(/^##VD/gm) || []).length, 'ví dụ,', (nguon.match(/^### /gm) || []).length, 'mục,', loiCt.length, 'công thức lỗi')

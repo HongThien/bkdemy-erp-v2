@@ -3,7 +3,7 @@ import { Fragment, useState, type ReactNode } from 'react'
 import katex from 'katex'
 import { katexMacros } from '../../lib/math/macros'
 import { fixAccentScript, widenSingleHat } from '../../lib/math/latex-fix'
-import { parseLyThuyetBlocks, splitPhuongPhapBuoc, splitViDu, splitLoiGiaiLabel, laDauNhomBaiTap, type LyThuyetBlock } from '../../lib/lythuyetBlocks'
+import { parseLyThuyetBlocks, splitPhuongPhapBuoc, splitViDu, splitLoiGiaiLabel, laDauNhomBaiTap, type LyThuyetBlock, type TuyChonViDu } from '../../lib/lythuyetBlocks'
 import { MON_CHU_THUONG } from '../../lib/mon'
 import { tachChuoiBuoc, type LoiGiaiBuoc } from '../../lib/loiGiaiBuoc'
 import { tachGiaThietCauHoi } from '../../lib/kho/giaThietY'
@@ -497,8 +497,8 @@ export function BaiTapHeader() {
 
 // Preview MÀN HÌNH (LyThuyetModal) — không cần chunk theo dòng như bản PDF (không phân trang), nên đoạn
 // 'text' render thẳng luôn.
-export function LyThuyetBlocksPreview({ text }: { text: string }) {
-  const blocks = parseLyThuyetBlocks(text)
+export function LyThuyetBlocksPreview({ text, tuyChon }: { text: string; tuyChon?: TuyChonViDu }) {
+  const blocks = parseLyThuyetBlocks(text, tuyChon)
   return <>{blocks.map((b, i) => (
     <Fragment key={i}>
       {laDauNhomBaiTap(blocks, i) && <BaiTapHeader />}

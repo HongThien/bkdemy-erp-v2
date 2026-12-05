@@ -4,14 +4,16 @@
 // Ghi qua RPC (fn_tl_vb_*), mỗi lệnh trả về dòng vừa ghi ⇒ cha vá đúng Phần đó tại chỗ, không tải lại tài liệu (CLAUDE §2).
 import { useState } from 'react'
 import { vbGhi, vbXoa, vbXep, loiDoc, type NdVanBan } from '../../../lib/tailieuBdm'
+import { demViDu } from '../../../lib/lythuyetBlocks'
 import { LT_CORE_CSS, LyThuyetBlocksPreview, inp } from '../../kho/ui'
 
 const GOI_Y = 'Gõ nội dung theo thẻ, mỗi khối cách nhau MỘT dòng trống:\n\n##PP\nBước thứ nhất (mỗi dòng là một bước, không gõ "Bước 1")\nBước thứ hai\n\n##VD\nĐề bài của ví dụ (viết liền, không dòng trống)\nBài giải:\nLời giải từng dòng… Công thức đặt trong $…$, ví dụ $\\frac{1}{2}$\n\n##TC Kiến thức cần nhớ · ##CY Chú ý · ##NX Nhận xét\nChèn hình: ![](đường dẫn ảnh) trên một dòng riêng'
 
 type Nhap = { phanId: string | null; tieuDe: string; noiDung: string }
 
-export default function MucVanBan({ buoiId, ds, chiXem, onDoi }: {
+export default function MucVanBan({ buoiId, ds, chiXem, onDoi, cauTruoc = 0 }: {
   buoiId: string; ds: NdVanBan[]; chiXem: boolean
+  cauTruoc?: number   // số câu (khung ##VD) của mọi mục đứng trước Phần này — đánh số "Câu N" nối tiếp cả tài liệu
   onDoi: (ds: NdVanBan[]) => void   // danh sách mục MỚI của Phần này (cha vá tại chỗ)
 }) {
   const [nhap, setNhap] = useState<Nhap | null>(null)      // mục đang soạn (phanId null = mục mới)
@@ -39,6 +41,9 @@ export default function MucVanBan({ buoiId, ds, chiXem, onDoi }: {
   }
   const batMo = (id: string) => setMo((s) => { const x = new Set(s); if (x.has(id)) x.delete(id); else x.add(id); return x })
   const thieu = !nhap?.tieuDe.trim() || !nhap?.noiDung.trim()
+  // Số câu đứng trước từng mục trong Phần này (chỉ đếm để hiện "Câu N" nối tiếp).
+  const truocMuc = (i: number) => cauTruoc + ds.slice(0, i).reduce((s, x) => s + demViDu(x.noi_dung), 0)
+  const idxNhap = nhap?.phanId ? ds.findIndex((x) => x.phan_id === nhap.phanId) : ds.length
 
   const khungSoan = nhap && (
     <div className="rounded-lg border border-teal-300 bg-white p-3 shadow-sm">
@@ -48,7 +53,7 @@ export default function MucVanBan({ buoiId, ds, chiXem, onDoi }: {
         <textarea value={nhap.noiDung} onChange={(e) => setNhap({ ...nhap, noiDung: e.target.value })} placeholder={GOI_Y}
           className="h-[420px] w-full resize-y rounded-md border border-slate-300 p-3 font-mono text-[13px] leading-relaxed outline-none focus:border-teal-500" />
         <div className="h-[420px] overflow-auto rounded-md border border-slate-200 bg-slate-50/50 p-3 text-[15px] leading-loose text-slate-800">
-          {nhap.noiDung.trim() ? <LyThuyetBlocksPreview text={nhap.noiDung} /> : <span className="text-[13px] text-slate-400">— Xem trước hiện ở đây</span>}
+          {nhap.noiDung.trim() ? <LyThuyetBlocksPreview text={nhap.noiDung} tuyChon={{ nhanViDu: 'Câu', viDuTruoc: truocMuc(idxNhap) }} /> : <span className="text-[13px] text-slate-400">— Xem trước hiện ở đây</span>}
         </div>
       </div>
       <div className="mt-2 flex items-center gap-2">
@@ -80,7 +85,7 @@ export default function MucVanBan({ buoiId, ds, chiXem, onDoi }: {
               <button onClick={() => xoa(m)} disabled={dang} title="Xoá mục" className="rounded border border-slate-200 bg-white px-1.5 py-0.5 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600">✕</button>
             </>}
           </div>
-          {mo.has(m.phan_id) && <div className="border-t border-teal-100 bg-white px-4 py-3 text-[15px] leading-loose text-slate-800"><LyThuyetBlocksPreview text={m.noi_dung} /></div>}
+          {mo.has(m.phan_id) && <div className="border-t border-teal-100 bg-white px-4 py-3 text-[15px] leading-loose text-slate-800"><LyThuyetBlocksPreview text={m.noi_dung} tuyChon={{ nhanViDu: 'Câu', viDuTruoc: truocMuc(i) }} /></div>}
         </div>
       ))}
       {nhap && nhap.phanId === null && khungSoan}

@@ -90,6 +90,7 @@ export type SoTayTlMuc = {
   id: string; tieu_de: string; noi_dung: string; phan?: string
   tai_lieu: string; khoi: string; mon: string; cap_nhat_at: string
   truoc?: string; sau?: string   // mục liền trước / liền sau trong cùng tài liệu (vắng = hết)
+  cau_truoc?: number             // số câu (khung ##VD) của các mục đứng trước — đánh số "Câu N" nối tiếp (mig 202612051138)
 }
 export async function soTayTaiLieuDs(mon: string): Promise<SoTayTaiLieu[]> {
   const { data, error } = await supabase.rpc('hs_sotay_tl_ds', { p_mon: mon })

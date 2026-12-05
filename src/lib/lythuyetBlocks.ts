@@ -53,9 +53,15 @@ function tachNhanGiai(doan: string): LyThuyetBlock[] {
   return out
 }
 
-export function parseLyThuyetBlocks(text: string): LyThuyetBlock[] {
+// Tuỳ chọn cho SỔ TAY (mục văn bản của Chuyên đề — Thùy 05/12): khung ##VD gọi là "Câu" thay "Ví dụ", và số ĐẾM NỐI TIẾP cả tài liệu
+// (viDuTruoc = số khung ##VD của các mục đứng trước). Không truyền ⇒ như cũ: "Ví dụ N", đếm lại từ 1 trong mỗi đoạn lý thuyết.
+export type TuyChonViDu = { nhanViDu?: string; viDuTruoc?: number }
+/** Số khung ##VD trong một đoạn văn bản theo thẻ (để đánh số nối tiếp ở mục sau). Chỉ đếm để HIỂN THỊ số thứ tự. */
+export const demViDu = (text: string | null | undefined): number => parseLyThuyetBlocks(text ?? '').filter((b) => b.loai === 'vi_du').length
+export function parseLyThuyetBlocks(text: string, tuyChon: TuyChonViDu = {}): LyThuyetBlock[] {
   const doans = (text || '').split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean)
-  let soViDu = 0
+  const nhanViDu = tuyChon.nhanViDu ?? 'Ví dụ'
+  let soViDu = tuyChon.viDuTruoc ?? 0
   let soBaiTap = 0
   return doans.flatMap((doan): LyThuyetBlock | LyThuyetBlock[] => {
     const lines = doan.split('\n')
@@ -73,7 +79,7 @@ export function parseLyThuyetBlocks(text: string): LyThuyetBlock[] {
       const reVd = LEADING_LABEL_RE.vi_du!
       const m = than.match(reVd)
       if (m) than = than.slice(m[0].length).trim()
-      return { loai, tieuDe: `Ví dụ ${soViDu}`, noiDung: than }
+      return { loai, tieuDe: `${nhanViDu} ${soViDu}`, noiDung: than }
     }
     // ##BT CHUẨN HOÁ y hệt ##VD (CEO chốt 26/09): tag LUÔN "Câu N" đánh số riêng (KHÁC bộ đếm Ví dụ) —
     // bài tập là đề để HS TỰ GIẢI (khác Ví dụ có lời giải), nên gộp nhóm dưới 1 tiêu đề "Bài tập tự

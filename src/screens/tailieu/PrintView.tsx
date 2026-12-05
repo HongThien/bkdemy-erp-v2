@@ -9,7 +9,7 @@ import { hsCoMatCuaBuoi, hsDangHocCuaLop, ngayBuoiHopLeCuaLop } from '../../lib/
 import { congNgay } from '../../lib/tuan'
 import { BK_CSS, BtvnBkHead } from './bkPrint'
 import { MathText, LT_CORE_CSS, LyThuyetBlockView, BaiTapHeader, loiGiaiBanIn } from '../kho/ui'
-import { parseLyThuyetBlocks, laDauNhomBaiTap } from '../../lib/lythuyetBlocks'
+import { parseLyThuyetBlocks, laDauNhomBaiTap, demViDu, type TuyChonViDu } from '../../lib/lythuyetBlocks'
 import { uploadKhoFile, khucY, deCuaY } from '../../lib/kho/api'
 import type { CauHoi } from '../../lib/kho/api'
 import { AnhMmCtx, AnhPhaiCtx } from './anhMmCtx'
@@ -639,6 +639,9 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
   )
   const pill = taiLieu.loai === 'chuyen_de' ? 'Bài tập' : 'Bài luyện'   // chuyên đề không có trên lớp / về nhà
   const coBtvn = (b: NoiDung['buoi'][number]) => b.nhom.some((n) => n.btvn?.caus.length) || (b.on_tap ?? []).some((o) => o.caus.length)
+  // Mục kiến thức (sổ tay): khung ##VD in là "Câu N", số NỐI TIẾP cả tài liệu, không đếm lại mỗi mục (Thùy 05/12).
+  const cauTruoc = new Map<string, number>()
+  { let dem = 0; for (const b of bdm.buoi) for (const v of b.van_ban ?? []) { cauTruoc.set(v.phan_id, dem); dem += demViDu(v.noi_dung) } }
   return (
     <div className={`pv-doc${scope === 'btvn' ? ' pv-doc-btvn' : ''}`} style={{ '--pv-accent': accent } as CSSProperties}>
       {!onlyBuoiId && scope !== 'btvn' && taiLieu.loai !== 'giao_trinh_buoi' && (
@@ -666,7 +669,7 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
             {lt && (b.van_ban ?? []).map((v) => (
               <section key={v.phan_id} className="pv-sec">
                 <h2 className="pv-h-bt">{v.tieu_de}</h2>
-                <LyThuyetBody text={v.noi_dung} />
+                <LyThuyetBody text={v.noi_dung} tuyChon={{ nhanViDu: 'Câu', viDuTruoc: cauTruoc.get(v.phan_id) ?? 0 }} />
               </section>
             ))}
             {b.nhom.map((n) => (
@@ -830,8 +833,8 @@ const LT_BLK_MAX = 3
 // (khung riêng, break-inside:avoid TUYỆT ĐỐI — không đi qua logic chẻ-theo-dòng bên dưới, khung phải
 // NGUYÊN VẸN, thà đẩy cả sang trang sau còn hơn vỡ giữa chừng). Đoạn KHÔNG kí hiệu (loai:'text') giữ
 // NGUYÊN VẸN logic né-mồ-côi cũ (comment gốc ở TextChunks) — không đổi hành vi cũ khi chưa dùng kí hiệu.
-function LyThuyetBody({ text }: { text: string }) {
-  const blocks = parseLyThuyetBlocks(text)
+function LyThuyetBody({ text, tuyChon }: { text: string; tuyChon?: TuyChonViDu }) {
+  const blocks = parseLyThuyetBlocks(text, tuyChon)
   if (blocks.length <= 1 && blocks[0]?.loai === 'text' && blocks[0].noiDung.split('\n').length <= LT_BLK_MAX) {
     return <div className="pv-math"><MathText>{text}</MathText></div>
   }

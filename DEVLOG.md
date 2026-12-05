@@ -83046,3 +83046,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Làm:** `scripts/anh/nhan_khong_de.mjs` — `boHinh()` dựng hình theo cảnh, tên điểm do bộ giải chọn chỗ (16 hướng × 6 khoảng cách, tránh mọi đoạn / cung / điểm / tên khác, trong khung) · `kiemSvg(svg)` kiểm SVG bất kỳ. `hinh-m9.mjs` viết lại bằng `boHinh`, thêm dấu góc vuông (tiếp tuyến tại A, B, C; CH ⊥ AB; góc dựng thêm) và gạch bằng nhau (AD = CD, BE = CE, I trung điểm CH, D trung điểm AF…). Hình đề Bài toán 2 bỏ ký hiệu góc vuông M, N, C (là kết luận câu 1 — luật "không vẽ sẵn điều phải chứng minh") ⇒ thêm hình lời giải `m9-bt2-c1`. Sửa chữ R ở 2 hình Phần 4.
 - **Kiểm:** `kiemSvg` 24/24 hình sổ tay K9 không đè. Đã nhìn hình bài 4, bài 4 câu 1, câu 2.
 - **Spec:** thêm 2 dòng vào `spec-giai-bai.md` › Vẽ hình › Ký hiệu (đổi băm mã `luat:` của Hình chung).
+
+## 05/12 (11:40) — Sổ tay: khung ##VD hiện "Câu N", số ĐẾM NỐI TIẾP cả tài liệu (Thùy: "ko dùng từ Ví dụ… KO reset số đếm vì lúc nói sẽ rất khó") — mig `202612051138` ĐÃ ÁP (bằng `--only`)
+- **App:** `parseLyThuyetBlocks(text, { nhanViDu, viDuTruoc })` + `demViDu` (mặc định vẫn "Ví dụ N" đếm lại — lý thuyết bản đồ không đổi) · `LyThuyetBlocksPreview` / `LyThuyetBody` nhận tuỳ chọn · builder Chuyên đề (`MucVanBan` nhận `cauTruoc` tính từ các Phần trước) · bản in `DocBdm` đếm nối tiếp qua mọi mục · app HS `DocTlMuc` dùng `cau_truoc`.
+- **DB:** `_sotay_dem_cau(text)` (đếm đoạn mở bằng ##VD, đã thu quyền gọi của người đăng nhập) · `hs_sotay_tl_muc` trả thêm `cau_truoc`. Thử trong giao dịch rồi rollback bằng HS khối 9: 33 mục, `cau_truoc` khớp cách đếm của app ở cả 33 mục (tổng 22 câu). `tsc` sạch (trừ lỗi cũ `pdfRender.ts`).
+- **Bản xem thử / PDF:** `xem.mjs` nhãn "Câu", không đếm lại ở phần / mục, nhận nhiều file ghép (dấu phẩy) ⇒ `reports/so-tay-k9-day-du.html` = 6 phần, Câu 1 → 55 liền mạch. PDF học kì 1 xuất lại.
+- **Cổng `check:kien-truc`:** CỨNG = 0. ✗ `code_mon_mac_dinh` 36 > trần 28 và ✗ K1 323 > 322 — không do phiên này (diff `src` không thêm chữ 'Toán' nào; `_sotay_dem_cau` đã thu quyền). Không sửa hộ.
+- **Chưa kiểm:** builder, bản in, app HS bằng phiên đăng nhập thật (cần deploy).

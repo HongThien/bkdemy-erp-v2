@@ -13,6 +13,7 @@ import {
   type NoiDung, type NdBuoi, type NdNhom, type ChonBuoi, type NdVanBan,
 } from '../../../lib/tailieuBdm'
 import MucVanBan from './MucVanBan'
+import { demViDu } from '../../../lib/lythuyetBlocks'
 import { LOAI_CAU, khucY, deCuaY, type CauHoi } from '../../../lib/kho/api'
 import type { CheDoHinh } from '../../../lib/kho/hinhGiaoTrinh'
 import { MathText, DeY, Shell, Field, inp } from '../../kho/ui'
@@ -313,7 +314,8 @@ export default function BuilderBanDoMoi({ id, onClose, laChuyenDe = false }: { i
                   </div>
                   <div className="space-y-4 p-4">
                     {/* Chuyên đề: MỤC KIẾN THỨC (văn bản) đứng trước các nhóm bài — Thùy 02/12, sổ tay kiến thức */}
-                    {laChuyenDe && <MucVanBan buoiId={b.id} ds={b.van_ban ?? []} chiXem={chiXem} onDoi={(ds) => vaVanBan(b.id, ds)} />}
+                    {laChuyenDe && <MucVanBan buoiId={b.id} ds={b.van_ban ?? []} chiXem={chiXem} onDoi={(ds) => vaVanBan(b.id, ds)}
+                      cauTruoc={nd.buoi.slice(0, nd.buoi.findIndex((x) => x.id === b.id)).reduce((s, x) => s + (x.van_ban ?? []).reduce((t, v) => t + demViDu(v.noi_dung), 0), 0)} />}
                     {b.nhom.length === 0 && !(laChuyenDe && (b.van_ban?.length ?? 0) > 0) && <div className="text-[12px] italic text-slate-400">Chưa có nhóm — bấm “+ Chọn nhóm / dạng bài”{laChuyenDe ? ', hoặc “＋ Thêm mục kiến thức” để soạn lý thuyết' : ''}.</div>}
                     {cheXem === 'btvn' && !laChuyenDe && b.nhom.length > 0 && <div className="text-[12px] font-bold uppercase tracking-wide text-orange-600">① Bài của buổi này</div>}
                     {b.nhom.map((n, i) => (
