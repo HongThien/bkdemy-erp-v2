@@ -27,6 +27,8 @@ const F2 = cat(A, C, B, [B[0], 0])         // AC cắt By (F')
 const K1 = [B[0], D[1]]                     // DK ⊥ By
 const K2 = giua(D, E)                       // tâm đường tròn ngoại tiếp ODE
 const rK2 = Math.hypot(D[0] - K2[0], D[1] - K2[1])
+const S = cat(D, E, A, B)                   // DE cắt đường thẳng AB (C không là điểm chính giữa)
+const P = giua(A, D), Q = giua(B, E)
 const DO = '#d1495b', XANH = '#1f3a5f'
 
 // ── ký hiệu ──
@@ -55,13 +57,15 @@ function dung(tren = 30) {
   h.ten([A[0], tren], 'x', { huong: 160 }).ten([B[0], tren], 'y', { huong: 20 })
   return h
 }
-function xong(h, tren = 30) {
+function xong(h, tren = 30, trai = 18) {
   h.diem(A, 'A', { huong: 200 }).diem(B, 'B', { huong: -20 }).diem(O, 'O', { huong: -90 }).diem(C, 'C', { huong: 100 })
     .diem(D, 'D', { huong: 180 }).diem(E, 'E', { huong: 0 })
   const y0 = tren - 16
-  return h.svg([18, y0, 270, 232 - y0], 380, O)
+  const rong = 288 - trai
+  return h.svg([trai, y0, rong, 232 - y0], Math.round(380 * rong / 270), O)
 }
-const lop = (...buoc) => (tren = 30) => { const h = dung(tren); for (const b of buoc) b(h); return xong(h, tren) }
+// tren = đỉnh hai tiếp tuyến (kéo lên khi có điểm cao như T); trai = mép trái khung (kéo sang khi có S nằm ngoài AB).
+const lop = (...buoc) => (tren = 30, trai = 18) => { const h = dung(tren); for (const b of buoc) b(h); return xong(h, tren, trai) }
 
 // ── các lớp giả thiết / vẽ thêm ──
 const tiepTuyenBang = (nD = 1, nE = 2, mau = XANH) => (h) => { gach(h, A, D, nD, mau); gach(h, D, C, nD, mau); gach(h, B, E, nE, mau); gach(h, E, C, nE, mau) }
@@ -76,6 +80,8 @@ const veF = (nD) => (h) => { h.doan(C, F, { mau: DO, dut: true }); h.diem(F, 'F'
 const veF2 = (nE) => (h) => { h.doan(C, F2, { mau: DO, dut: true }); h.diem(F2, "F'", { mau: DO, huong: 0 }); gach(h, E, F2, nE, DO); vuong(h, C, B, F2, DO) }
 const noi = (p, q) => (h) => h.doan(p, q, { mau: DO, dut: true })
 const TREN_F2 = Math.min(30, F2[1] - 30)
+// S nằm ngoài đoạn AB: kéo dài AB và DE tới S (đề cho).
+const veS = (h) => { h.doan(S, A).doan(S, D); h.diem(S, 'S', { huong: -90 }) }
 const TREN_K2 = Math.min(30, K2[1] - rK2 - 10)
 
 export const HINH_M9 = {
@@ -99,18 +105,22 @@ export const HINH_M9 = {
   // Bài toán 4: M, N + CH ⊥ AB, BD ∩ CH = I.
   'm9-bt4': lop(MNgt, CHgt, (h) => h.doan(B, D), diemI)(),
   'm9-bt4-c1': lop(MNgt, CHgt, (h) => h.doan(B, D), diemI, (h) => { gach(h, A, D, 1, DO); gach(h, D, C, 1, DO) }, veF(1))(),
-  'm9-bt4-c2': lop(MNgt, CHgt, (h) => h.doan(B, D), diemI, noi(A, E), (h) => { gach(h, B, E, 2, DO); gach(h, E, C, 2, DO) }, veF2(2))(TREN_F2),
+  // Câu A, I, E thẳng hàng: △AID ∽ △EIB (AD/BE = CD/CE = DI/BI) — nối AI, IE; ký hiệu AD = CD, BE = CE.
+  'm9-bt4-c2': lop(MNgt, CHgt, (h) => h.doan(B, D), diemI, noi(A, I), noi(I, E), tiepTuyenBang(1, 2, DO))(),
   'm9-bt4-c3': lop(MNgt, CHgt, (h) => h.doan(B, D), diemI, noi(M, N), (h) => { gach(h, A, M, 1); gach(h, M, C, 1); gach(h, B, N, 2); gach(h, N, C, 2) })(),
   // Bài toán 5: M, N + CH ⊥ AB, I là trung điểm CH (gạch đơn).
   'm9-bt5': lop(MNgt, CHgt, diemI, IgiuaCH(1))(),
   'm9-bt5-c1': lop(MNgt, CHgt, diemI, IgiuaCH(1), noi(B, D), (h) => { gach(h, A, D, 2, DO); gach(h, D, C, 2, DO) }, veF(2))(),
-  'm9-bt5-c2': lop(MNgt, CHgt, diemI, IgiuaCH(1), noi(A, E), (h) => { gach(h, B, E, 3, DO); gach(h, E, C, 3, DO) }, veF2(3))(TREN_F2),
+  'm9-bt5-c2': lop(MNgt, CHgt, diemI, IgiuaCH(1), (h) => h.doan(B, D), noi(A, I), noi(I, E), tiepTuyenBang(2, 3, DO))(),
   'm9-bt5-c3': lop(MNgt, CHgt, diemI, IgiuaCH(1), noi(M, N), (h) => { gach(h, A, M, 2); gach(h, M, C, 2); gach(h, B, N, 3); gach(h, N, C, 3) })(),
   // Bài toán 6: AE ∩ BD = I, CI ∩ AB = H (lời giải dùng AD = CD, BE = CE).
   'm9-bt6': lop((h) => { h.doan(A, E).doan(B, D).doan(C, H); h.diem(IAE, 'I', { huong: 0 }).diem(H, 'H', { huong: -90 }) }, tiepTuyenBang())(),
-  // Bài toán 7: CH ⊥ AB.
-  'm9-bt7': lop(CHgt)(),
-  'm9-bt7-c1': lop(CHgt, noi(B, D), noi(A, E), diemI, (h) => { gach(h, A, D, 1, DO); gach(h, D, C, 1, DO); gach(h, B, E, 2, DO); gach(h, E, C, 2, DO) }, veF(1), veF2(2))(TREN_F2),
+  // Bài toán 7: DE cắt đường thẳng AB tại S (đề chung); mỗi câu một hình, không vẽ hình riêng của bài.
+  'm9-bt7-c1': lop(veS, (h) => { gach(h, A, P, 1); gach(h, P, D, 1); gach(h, B, Q, 2); gach(h, Q, E, 2); h.diem(P, 'P').diem(Q, 'Q') },
+    (h) => h.doan(S, Q, { mau: DO, dut: true }))(30, S[0] - 22),
+  'm9-bt7-c2': lop(veS, (h) => { h.doan(B, F).doan(A, F2); h.diem(F, 'R', { huong: 180 }).diem(F2, 'T', { huong: 0 }) },
+    (h) => { h.doan(O, D, { mau: DO, dut: true }).doan(O, E, { mau: DO, dut: true }); gach(h, A, D, 1, DO); gach(h, D, F, 1, DO); gach(h, B, E, 2, DO); gach(h, E, F2, 2, DO) },
+    (h) => h.doan(S, F2, { mau: DO, dut: true }))(TREN_F2, S[0] - 22),
 }
 
 // Tự kiểm: giao AE ∩ BD phải là trung điểm CH (đúng mô hình) — lệch thì toạ độ sai.

@@ -83070,3 +83070,11 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Kiểm:** `mcq-sinh --verify --theo-dap-so` 548 OK · 0 FAIL · A/B/C/D = 137 mỗi chữ · cổng `loiHinhThuc` 0 lỗi · mẫu mù 82 câu (mỗi mẫu ≥ 1, Sonnet giải độc lập) khớp 82/82.
 - **Ghi:** `mcq-sinh --ghi` 548 form (ai_model `claude-opus-5-5 (k4T-chiahet-mcq)`) → máy ký `k4T-chiahet-mcq-duyet.mjs` 548/548. Lô + mẫu mù: `kho-rules/dai/lo/k4T-chiahet/mcq/`.
 - **Còn:** 195 câu clone không có MCQ (dạng NDB00656 · NDB01532 · NDB01537 · NDB01538 · NDB03474 · NDB03475 · NDB03488 = 0 form; đáp án chữ / Có–Không / so sánh / liệt kê) — trên app dùng trả lời ngắn. `check:kien-truc` sau migrate: 2 mục tăng KHÔNG do mig này (chỉ INSERT dữ liệu): 'Toán' gõ cứng ở file src phiên khác đang sửa dở · K1 hàm `_` +1.
+
+## 05/12 (11:54) — Sổ tay K9 Phần 6 (mô hình 9): sửa cách giải theo Thùy + Bài toán 7 mới (câu 20, 21) — CHƯA ghi DB
+- **Hình:** bỏ hình riêng của bài toán khi câu đầu có hình riêng đứng ngay sau (Bài toán 2, 4, 5, 7) — Thùy: "ko cần vẽ riêng hình của bài toán nếu các câu có hình riêng và đứng ngay cạnh nhau".
+- **Câu 11** (I trung điểm CH): D trung điểm AF chứng minh bằng O trung điểm AB + OD ∥ BF (cùng ⊥ AC); áp luôn cho câu B, I, D ở Bài toán 5.
+- **Câu 12** (A, I, E thẳng hàng): CI ∥ BE ⇒ DI/BI = DC/CE = AD/BE, góc so le ADI = EBI ⇒ △AID ∽ △EIB (c.g.c) ⇒ ∠AID = ∠EIB ⇒ thẳng hàng; bỏ cách dựng F'. Câu tương tự ở Bài toán 5 viết cùng cách. Hình câu: nối AI, IE, ký hiệu AD = CD, BE = CE.
+- **Câu 19** (I trung điểm CH, Bài toán 6): chuỗi tỉ số CI/BE = DC/DE = AI/AE = HI/BE, có diễn giải từng tỉ số.
+- **Câu 20 cũ bỏ** (AE, BD, CH đồng quy). **Bài toán 7 mới** "DE cắt đường thẳng AB tại S": câu 20 P, Q trung điểm AD, BE ⇒ S, P, Q thẳng hàng (gọi Q' = SP ∩ By, Thales hai lần); câu 21 R = BC ∩ Ax, T = AC ∩ By ⇒ S, R, T thẳng hàng (D, E trung điểm AR, BT; T' = SR ∩ By). Hình kéo khung sang trái tới S, lên trên tới T.
+- **Kiểm:** mọi tỉ số / khẳng định mới đúng bằng toạ độ trên 6 vị trí của C (sai số < 1e-13); `kiemSvg` 14 hình đang dùng không tên nào đè; đã nhìn hình câu 11, 20, 21. Phần 6 giờ 21 câu; sổ tay đủ 6 phần 56 câu.
