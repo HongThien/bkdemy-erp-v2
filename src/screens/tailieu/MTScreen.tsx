@@ -46,6 +46,7 @@ import { hhCayChon, hhGoiYBai, hhYMeta } from '../../lib/chuyenDeHinh'
 import { cayChon, goiYDangBai, etViTri, etMaDe, loiDoc, type ChonBuoi } from '../../lib/tailieuBdm'
 import { MON_CO_KHO } from '../../lib/mon'
 import { bdmCuaMon } from '../../lib/kho/banDoMoi'
+import { dauKhoTest, laCauTest, type DauTest } from '../../lib/kho/khoTest'
 
 const MONS = MON_CO_KHO
 const DEFAULT_ROWS_PER_PHAN = 3
@@ -514,6 +515,21 @@ export function MTEditor({ id, onClose, onMo }: { id: string; onClose: () => voi
     await deleteMT(id); onClose()
   }
 
+  // ── KHO TEST (spec-kho-cau-hoi §16): cờ "★ Kho Test / ngoài Kho Test" trên hàng câu — như ET. Dấu hỏi DB cho câu CHƯA hỏi;
+  // hàng Hình–Luyện (mã HINH:…) không có cờ (dấu theo bài kho, không theo hàng).
+  const coTestMT = !!bdmCuaMon(d?.mon)?.khoTest
+  const [dauTestMT, setDauTestMT] = useState<Map<string, DauTest>>(new Map())
+  const daHoiTestMT = useRef<Set<string>>(new Set())
+  useEffect(() => {
+    if (!coTestMT) return
+    const moi = Object.values(rowsByPhan).flat().filter((r) => r.maCau && r.nhanh !== 'hinh' && !daHoiTestMT.current.has(r.maCau))
+    if (!moi.length) return
+    moi.forEach((r) => daHoiTestMT.current.add(r.maCau!))
+    const hh = moi.filter((r) => r.nhanh === 'hinh_hoc').map((r) => r.maCau!), dai = moi.filter((r) => r.nhanh !== 'hinh_hoc').map((r) => r.maCau!)
+    void Promise.all([dauKhoTest('toan', dai), dauKhoTest('hinh_hoc', hh)])
+      .then(([a, b]) => setDauTestMT((p) => { const n = new Map(p); a.forEach((v, k) => n.set(k, v)); b.forEach((v, k) => n.set(k, v)); return n }))
+      .catch(() => { /* cờ chỉ để xem — lỗi thì thôi */ })
+  }, [rowsByPhan, coTestMT]) // eslint-disable-line react-hooks/exhaustive-deps
   // Câu ĐANG DÙNG xuyên MỌI PHẦN (không riêng phần đang sửa) — chống trùng câu trong 1 MT.
   const usedGlobal = (exceptPhan: string, exceptIdx: number) => {
     const s = new Set<string>()
@@ -1333,6 +1349,9 @@ export function MTEditor({ id, onClose, onMo }: { id: string; onClose: () => voi
                                 title="Chọn câu — tick NHIỀU câu được: câu thêm chèn ngay sau hàng này" className="rounded-md border border-slate-300 px-2 py-1 text-[12px] font-medium text-slate-600 hover:border-indigo-400">✎ Chọn</button>}
                             </div>
                           )}
+                          {coTestMT && r.maCau && dauTestMT.has(r.maCau) && (laCauTest(dauTestMT.get(r.maCau))
+                            ? <span title={dauTestMT.get(r.maCau)!.chon ? 'Bài trưởng khối chọn vào Kho Test' : 'Câu đã nằm trong một bài test trước'} className="h-6 shrink-0 self-start rounded-full border border-amber-200 bg-amber-50 px-2 pt-0.5 text-[11px] font-semibold text-amber-700 max-md:order-3">★ Kho Test</span>
+                            : <span title="Dạng này chưa đủ bài trong Kho Test — câu lấy từ kho bài tập" className="h-6 shrink-0 self-start rounded-full border border-orange-200 bg-orange-50 px-2 pt-0.5 text-[11px] font-medium text-orange-700 max-md:order-3">ngoài Kho Test</span>)}
                           {c && (
                             <label className="flex shrink-0 items-center gap-1 self-start pt-1.5 text-[11px] text-slate-500 max-md:order-3 max-md:self-center max-md:pt-0" title="Tích = in 2 cột — các câu 2 cột LIỀN NHAU tự xếp cạnh nhau">
                               <input type="checkbox" checked={(ch.colByCau?.[c.ma_cau] ?? 1) === 2} onChange={(e) => setColCau(c.ma_cau, e.target.checked ? 2 : 1)} className="h-3.5 w-3.5 accent-sky-600" />

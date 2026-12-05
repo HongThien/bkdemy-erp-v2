@@ -13,6 +13,7 @@ import { useStore } from '../../../store/useStore'
 import { cauItemParts, CauFlow, CHROME_CSS } from '../PrintView'
 import { KhoiCau, type CfgCau } from './BuilderBanDoMoi'
 import ChonCauBdm from './ChonCauBdm'
+import { bdmCuaMon } from '../../../lib/kho/banDoMoi'
 
 // Luyện lại + Ôn tập CÓ cấu hình in theo câu như mọi builder (Thùy 26/11, spec §2.7): dòng cả bài · cột · chế độ hình · cỡ ảnh · hình phải.
 // Khởi tạo từ cau_hinh của giáo trình gốc (câu cùng giáo trình đã có sẵn), sửa ở đây, GHI vào phiếu BTVN vừa tạo (cau_hinh của phiếu) lúc Xác nhận.
@@ -244,7 +245,7 @@ export default function BtvnOnTapBdm({ tl, masterId, buoiId, tenBuoi, lopId, ten
       {chonCau && (() => {
         const hien = chon.find((c) => c.nhom === chonCau)
         return hien ? (
-          <ChonCauBdm tl={tl} nhomId={chonCau} uuTien={null} selected={hien.caus} coKhoLop={false} macDinh="luyen"
+          <ChonCauBdm hienTest={!!bdmCuaMon(tl.mon)?.khoTest} tl={tl} nhomId={chonCau} uuTien={null} selected={hien.caus} coKhoLop={false} macDinh="luyen"
             khoa={tru(chonCau).filter((m) => !hien.caus.includes(m))}
             onClose={() => setChonCau(null)}
             onConfirm={async (ms) => { await datCau(chonCau, ms); setChonCau(null) }} />

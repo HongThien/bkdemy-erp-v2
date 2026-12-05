@@ -330,7 +330,7 @@ export default function ChuyenDeHinhBuilder({ id, onClose, laGiaoTrinh = false }
         const cua = (btvn ? h.btvn?.caus : h.caus) ?? []
         // câu đang ở phần KHÁC của buổi (luyện/BTVN bài khác, hoặc nửa kia của chính bài này) ⇒ khoá, DB cũng chặn
         const khoa = (p.hoc ?? []).flatMap((x) => [...(x.phan_id === h.phan_id && !btvn ? [] : x.caus), ...(x.phan_id === h.phan_id && btvn ? [] : x.btvn?.caus ?? [])]).map((c) => c.ma_cau)
-        return <ChonCauHoc maBai={h.ma_bai} ten={`${h.ten ?? h.ma_bai} · ${btvn ? 'BTVN' : 'Bài luyện'}`} daChon={cua.map((c) => c.ma_cau)} khoa={khoa}
+        return <ChonCauHoc hienTest maBai={h.ma_bai} ten={`${h.ten ?? h.ma_bai} · ${btvn ? 'BTVN' : 'Bài luyện'}`} daChon={cua.map((c) => c.ma_cau)} khoa={khoa}
           coKhoLop macDinh={btvn ? 'luyen' : 'lop'}
           onClose={() => setChonCauHoc(null)} onConfirm={async (mas) => { setChonCauHoc(null); await datCauHoc(p, phanId, mas) }} />
       })()}
@@ -668,9 +668,10 @@ function xepYCungBai(chon: string[], kho: { ma_cau: string; bai_y?: string | nul
 
 // ── Chọn câu của 1 bài học cho khối Bài luyện / BTVN (câu đã chọn giữ thứ tự, câu mới thêm cuối; câu đang ở phần khác của buổi bị khoá) ──
 // 2 NGUỒN như giáo trình Đại (ChonCauBdm): 🏫 Kho trên lớp · 📚 Kho luyện — chọn trộn, 1 danh sách. `coKhoLop` = false (ET: bài ĐO) ⇒ chỉ kho luyện.
-export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh = 'lop', uuTienTest = false, onClose, onConfirm }: {
+export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh = 'lop', uuTienTest = false, hienTest = false, onClose, onConfirm }: {
   maBai: string; ten: string; daChon: string[]; khoa: string[]; coKhoLop?: boolean; macDinh?: 'lop' | 'luyen'; onClose: () => void; onConfirm: (mas: string[]) => void
   uuTienTest?: boolean   // ET · MT (spec-kho-cau-hoi §16): bài ★ Kho Test lên đầu, có dấu ★; giáo trình không bật
+  hienTest?: boolean     // giáo trình: chỉ HIỆN dấu ★, không đổi thứ tự (§16.1 — chọn tay vẫn được)
 }) {
   type CauChon = HhCauKho & { vai?: 'giang' | 'luyen' }   // vai chỉ có ở câu kho trên lớp
   const [luyen, setLuyen] = useState<CauChon[] | null>(null)
@@ -682,7 +683,7 @@ export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh
   const laTest = (ma: string) => laCauTest(dauTest.get(ma))
   const chipTest = (ma: string) => laTest(ma) ? <span className="rounded-full border border-amber-200 bg-amber-50 px-1.5 font-semibold text-amber-700">★ Kho Test</span> : null
   useEffect(() => {
-    hhCau(maBai).then((ds) => { setLuyen(ds); if (uuTienTest) dauKhoTest('hinh_hoc', ds.map((x) => x.ma_cau)).then(setDauTest).catch(() => { /* dấu chỉ để xếp + xem */ }) }).catch((e) => setErr(loiDoc(e)))
+    hhCau(maBai).then((ds) => { setLuyen(ds); if (uuTienTest || hienTest) dauKhoTest('hinh_hoc', ds.map((x) => x.ma_cau)).then(setDauTest).catch(() => { /* dấu chỉ để xếp + xem */ }) }).catch((e) => setErr(loiDoc(e)))
     if (coKhoLop) hhCauLop(maBai).then((l) => { setLop(l.map((x) => ({ ...x, la_goc: true }))); if (!l.length) setNguon('luyen') }).catch((e) => setErr(loiDoc(e)))
   }, [maBai, coKhoLop])
   // Nhãn lọc của bài (Thùy 23/11, spec-kho-cau-hoi §14) — chỉ kho luyện mang nhãn; kho của bài học đã tải trọn ⇒ bật / tắt là lọc HIỂN THỊ,
@@ -714,7 +715,7 @@ export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh
         <div className="min-h-0 flex-1 space-y-2 overflow-auto px-6 py-4">
           {err ? <p className="text-sm text-rose-600">{err}</p> : !kho ? <p className="text-sm text-slate-400">Đang tải kho…</p>
             : kho.length === 0 ? <p className="text-sm text-slate-400">{coNL && batNL.length ? 'Không bài nào có đủ các nhãn đang bật.' : nguon === 'lop' ? 'Bài học này chưa có câu ở kho trên lớp — soạn ở Bản đồ mới › Hình – Học › 🏫 Kho trên lớp.' : 'Bài học này chưa có câu kho chuẩn.'}</p>
-            : (dauTest.size ? [...gomTheoBai(kho)].sort((a, b) => Number(laTest(b[0].ma_cau)) - Number(laTest(a[0].ma_cau))) : gomTheoBai(kho)).map((g) => {   // Kho Test lên đầu (sort ổn định)
+            : (uuTienTest && dauTest.size ? [...gomTheoBai(kho)].sort((a, b) => Number(laTest(b[0].ma_cau)) - Number(laTest(a[0].ma_cau))) : gomTheoBai(kho)).map((g) => {   // Kho Test lên đầu (sort ổn định)
               // Bài nhiều ý (Thùy 09/11): 1 THẺ = đề bài + hình 1 lần, mỗi ý 1 dòng chọn riêng (hệ vẫn hiểu là n câu, chấm từng ý)
               if (g[0].bai_y) {
                 const dau = g[0], so = (m: string) => chon.indexOf(m) + 1

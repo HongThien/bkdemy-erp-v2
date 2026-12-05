@@ -83110,3 +83110,11 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 
 ## 05/12 (12:22) — Sổ tay K9 Phần 7: lật hình — M bên TRÁI, đường tròn bên phải (Thùy)
 - `hinh-m2t.mjs`: M = O − OM, A, B, I, J lật theo; mọi điểm khác suy từ các điểm gốc nên tự lật. Hướng gợi ý tên điểm lật bằng lớp `latNgang` (góc h ⇒ 180° − h). Sửa khung hình ôm trọn đường tròn (bản đầu lấy mép trái hai lần ⇒ đường tròn bị cắt mép phải). `kiemSvg` 8 hình không đè; đã nhìn bài 8, 9, 13, 14.
+
+## 05/12 (12:45) — KHO TEST việc lẻ: cờ hàng câu MT · dấu ★ ở hộp chọn giáo trình (code màn, đã xem trên màn thật) + bản nháp SQL (chưa áp)
+- **Lệnh:** Thùy 05/12 "Làm nốt việc lẻ".
+- **Code màn:** `MTScreen.tsx` — cờ "★ Kho Test / ngoài Kho Test" trên hàng câu (bỏ qua hàng Hình–Luyện `HINH:…`) · `ChonCauBdm` / `ChonCauHoc` thêm prop `hienTest` (chỉ hiện dấu ★, không đổi thứ tự) — bật ở giáo trình Đại (chọn câu + luyện lại), BTVN ôn tập, giáo trình Hình. `tsc` sạch.
+- **Xem trên màn thật (phiên của Thùy, chỉ xem):** MT mẫu "Đề khảo sát tháng 11 - Khối 8" — hàng câu hiện "★ Kho Test" (MT đã gán cho lớp ⇒ câu tự rơi); giáo trình 8A1 › ✎ Chọn câu › Kho luyện tập — 20 dấu ★ trong dạng, thứ tự giữ nguyên. Không lưu / chọn gì.
+- **SQL (bản nháp `docs/kho-test/6_kho_test_viec_le.sql`, CHƯA áp):** `fn_kho_test_dem` chỉ đếm câu / bài còn sống (05/12: Đại 85 · HGT 1 · Hình–Học 13 dấu trên câu rác) · `_kho_test_roi` thêm nhánh Hình–Luyện + trigger `trg_kho_test_roi_hinh` (MT / đề test `cau_hinh.hinhByMa` loại `bai`) + đánh dấu 3 bài cũ (HLB00259 · HLB00458 · HLB00871).
+- **Không làm được bằng migration:** bài Hình–Luyện của ET — `hinh_gt_bai` / `hinh_gt_buoi` do role `postgres` sở hữu (tạo tay ở SQL Editor) ⇒ role migrate không đặt trigger được, cũng không đọc được dữ liệu.
+- Ghi nhận phụ: trigger tự rơi đang chạy thật — dấu Đại 7.912 → 7.929 sau vài lượt lưu ET trong buổi trưa.

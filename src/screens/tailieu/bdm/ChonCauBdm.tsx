@@ -14,7 +14,7 @@ import { dauKhoTest, laCauTest, type DauTest } from '../../../lib/kho/khoTest'
 
 const loaiLabel = (v: string) => LOAI_CAU.find((x) => x.value === v)?.label ?? v
 
-export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh = 'lop', coKhoLop = true, uuTienTest = false, onClose, onConfirm }: {
+export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh = 'lop', coKhoLop = true, uuTienTest = false, hienTest = false, onClose, onConfirm }: {
   tl: TaiLieuNhanhCtx
   nhomId: string
   uuTien: string | null                     // dạng bài đang soạn (lên đầu); null = cả nhóm
@@ -23,6 +23,7 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
   macDinh?: 'lop' | 'luyen'                 // tab mở đầu (BTVN ⇒ kho luyện); kho trên lớp của nhóm trống thì về kho luyện
   coKhoLop?: boolean                        // false = chỉ kho luyện (ET: bài ĐO — kho trên lớp không đo, không vào mastery)
   uuTienTest?: boolean                      // ET · MT (spec-kho-cau-hoi §16): câu ★ Kho Test lên đầu mỗi dạng, có dấu ★; giáo trình không bật
+  hienTest?: boolean                        // giáo trình / BTVN: chỉ HIỆN dấu ★ (câu Kho Test không được gợi ý nhưng chọn tay vẫn được — §16.1), không đổi thứ tự
   onClose: () => void
   onConfirm: (maCaus: string[]) => Promise<void> | void
 }) {
@@ -40,7 +41,7 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
   const [dauTest, setDauTest] = useState<Map<string, DauTest>>(new Map())
   const laTest = (ma: string) => laCauTest(dauTest.get(ma))
   // Kho Test lên đầu mỗi dạng (giữ thứ tự DB trong từng nhóm — sort ổn định), chỉ khi uuTienTest
-  const truocTest = <T extends { ma_cau: string }>(ds: T[]): T[] => (dauTest.size ? [...ds].sort((a, b) => Number(laTest(b.ma_cau)) - Number(laTest(a.ma_cau))) : ds)
+  const truocTest = <T extends { ma_cau: string }>(ds: T[]): T[] => (uuTienTest && dauTest.size ? [...ds].sort((a, b) => Number(laTest(b.ma_cau)) - Number(laTest(a.ma_cau))) : ds)
   const khoaSet = new Set(khoa.filter((m) => !selected.includes(m)))
 
   useEffect(() => {
@@ -49,7 +50,7 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
         const [k, l, ds] = await Promise.all([cauCuaNhom(nhomId), coKhoLop ? cauLopCuaNhom(nhomId) : Promise.resolve([] as CauLopKho[]), dangBaiCuaNhom(nhomId)])
         setKho(k); setLop(l); setDangBai(ds)
         if (!l.length) setNguon('luyen')
-        if (uuTienTest) dauKhoTest('toan', k.map((x) => x.ma_cau)).then(setDauTest).catch(() => { /* dấu chỉ để xếp + xem — lỗi thì như cũ */ })
+        if (uuTienTest || hienTest) dauKhoTest('toan', k.map((x) => x.ma_cau)).then(setDauTest).catch(() => { /* dấu chỉ để xếp + xem — lỗi thì như cũ */ })
         const rows = await fetchCausCuaTaiLieu(tl, [...l.map((x) => x.ma_cau), ...k.map((x) => x.ma_cau)])
         setNoiDung(new Map(rows.map((c) => [c.ma_cau, c])))
       } catch (e: any) { setErr(e.message ?? String(e)) }

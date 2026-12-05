@@ -355,14 +355,14 @@ export default function BuilderBanDoMoi({ id, onClose, laChuyenDe = false }: { i
             onConfirm={async (c) => { vaBuoi(await datBuoi(id, boChon.id, c)); setBoChon(null) }} />
         )}
         {chonCau && (
-          <ChonCauBdm tl={tl} nhomId={chonCau.nhom.id} uuTien={chonCau.uuTien} selected={chonCau.caus} coKhoLop={monBdm?.khoLop ?? false}
+          <ChonCauBdm hienTest={!!monBdm?.khoTest} tl={tl} nhomId={chonCau.nhom.id} uuTien={chonCau.uuTien} selected={chonCau.caus} coKhoLop={monBdm?.khoLop ?? false}
             macDinh={chonCau.nhom.btvn?.phan_id === chonCau.phanId ? 'luyen' : 'lop'}
             khoa={cauCuaBuoi(chonCau.buoi).filter((m) => !chonCau.caus.includes(m))}
             onClose={() => setChonCau(null)}
             onConfirm={async (ms) => { await datCau(chonCau.phanId, ms); vaCau(chonCau.phanId, ms); setChonCau(null) }} />
         )}
         {chonLui && (
-          <ChonCauBdm tl={tl} nhomId={chonLui.o.nhom} uuTien={null} selected={chonLui.o.caus} coKhoLop={false} macDinh="luyen"
+          <ChonCauBdm hienTest={!!monBdm?.khoTest} tl={tl} nhomId={chonLui.o.nhom} uuTien={null} selected={chonLui.o.caus} coKhoLop={false} macDinh="luyen"
             khoa={[...(khung?.tru ?? []), ...cauCuaBuoi(chonLui.buoi)].filter((m) => !chonLui.o.caus.includes(m))}
             onClose={() => setChonLui(null)}
             onConfirm={async (ms) => { await datCauLui(id, chonLui.buoi.id, chonLui.lui.buoi, chonLui.o.nhom, ms); setChonLui(null); await napKhung(); markSaved() }} />
