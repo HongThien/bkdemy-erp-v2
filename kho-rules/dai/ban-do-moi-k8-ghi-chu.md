@@ -193,13 +193,13 @@ Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<ch
 - Lý thuyết viết theo trí nhớ SGK KNTT chương X (bài 38–39), máy này không có sách.
 - **Câu trong tệp soạn có vấn đề (chưa ghi kho — sửa trước khi ghi đề):** B012-07 Câu 12 (A "tam giác cân" và C "tam giác nhọn" đều đúng, lời giải loại C là sai) · B012-04 Câu 12 (C và D đều đúng) · B012-04 Câu 8 ("đáy là hình gì": hình vuông cũng là hình bình hành, chữ nhật, thoi nên A, B, D cũng đúng).
 
-### I.5 Dữ liệu và biểu đồ `NCD00279` — ĐỀ XUẤT 05/12, CHƯA GHI DB (chờ Thùy nói "ghi")
+### I.5 Dữ liệu và biểu đồ `NCD00279` — ĐÃ GHI DB 05/12 (Thùy nói "Ghi")
 
-- **Soạn:** lý thuyết 2 nhóm (`NNB02368–02369`) + 6 dạng (`NDB03832–03837`) · ví dụ 6 dạng × 2 = 12. Tệp nháp `k8-hk2-lt/du-lieu.txt`, bản xem trước `du-lieu.html`. Chạy thử chỉ đọc 05/12: sẽ ghi 14 ô, bỏ qua 0. Ghi bằng `lt-vd.mjs ghi du-lieu.txt` sau khi Thùy nói "ghi".
+- **Soạn:** lý thuyết 2 nhóm (`NNB02368–02369`) + 6 dạng (`NDB03832–03837`) · ví dụ 6 dạng × 2 = 12. Tệp nháp `k8-hk2-lt/du-lieu.txt`, bản xem trước `du-lieu.html`. Ghi 05/12 12:27 bằng `lt-vd.mjs ghi du-lieu.txt` (chỉ ô đang trống, có `ghi.lock`): 14 ô · bỏ qua 0. Đọc lại DB: 14/14 khớp; bốn chủ đề ghi trước vẫn khớp (23/23 · 30/30 · 77/77 · 35/35). **Cả 5 chủ đề học kì II (82 dạng, 15 nhóm) đã đủ mô tả, lý thuyết, ví dụ.** Từ đây sửa nội dung thì sửa trên ERP.
 - **Dây chuyền:** 1 trạm Sonnet soạn cả 2 nhóm (giao việc `lt/_giao-lt-dl.md`) → cổng `lt-vd.mjs kiem` đạt → 1 trạm soát độc lập tính lại 12 ví dụ bằng máy và đối chiếu số đọc từ biểu đồ (`lt/soat-dulieu.md`) → điều phối áp 7 chỗ sửa.
 - **Kết quả soát:** 12/12 ví dụ đúng. Sửa ở lý thuyết: Chú ý của `NDB03836` nói "tỉ lệ phải cộng lại bằng 100%" như luật chung (sai với chính ví dụ 2 là bảng tỉ số) · mốc chia phần trăm ở `NDB03835` · "cùng một cột" ở `NDB03833` · chú giải ở `NDB03837` · "thứ tự hơn kém" ở nhóm 1 · thêm bước vẽ biểu đồ hình quạt.
 
-**Cần Thùy xem:**
+**Cần Thùy xem (đã lên DB, sửa trên ERP nếu cần):**
 - **CẦN HÌNH** (ô ví dụ không gắn được hình biểu đồ): `NDB03835`, `03836`, `03837`. Số đọc từ hình chỉ đối chiếu được với ghi chú / lời giải của câu nguồn, **chưa đối chiếu ảnh gốc** (máy này không có ảnh).
 - **Đề đã sửa chữ:** B072-08 Đề 1 Câu 1 (`NDB03832` VD2) thêm "(tính theo số năm tròn)" ở phương án C để loại tranh cãi "tuổi nghề là liên tục" · B072-08 Đề 1 Câu 9 (`NDB03837` VD2) viết lại thành "vẽ biểu đồ phù hợp từ bảng".
 - `NDB03835` VD2 và `NDB03836` VD2 dùng chung bảng xuất nhập khẩu (B072-04), câu hỏi khác nhau.
