@@ -20,6 +20,7 @@ import { useNhanLoc, ThanhNhan, NhanCuaBai } from '../../kho/NhanLoc'
 import { duNhan } from '../../../lib/kho/nhanLoc'
 import type { CauHoi } from '../../../lib/kho/api'
 import type { CheDoHinh } from '../../../lib/kho/hinhGiaoTrinh'
+import { dauKhoTest, laCauTest, type DauTest } from '../../../lib/kho/khoTest'
 
 // Nguồn từng bài (mã bài ⇒ "Đề cương cuối kì 1 năm … — THCS …", fn_tl_nguon_cau) — builder hiện cạnh bài, bản in dùng cùng nguồn (Thùy 23/11).
 const NguonBaiCtx = createContext<Record<string, string>>({})
@@ -667,8 +668,9 @@ function xepYCungBai(chon: string[], kho: { ma_cau: string; bai_y?: string | nul
 
 // ── Chọn câu của 1 bài học cho khối Bài luyện / BTVN (câu đã chọn giữ thứ tự, câu mới thêm cuối; câu đang ở phần khác của buổi bị khoá) ──
 // 2 NGUỒN như giáo trình Đại (ChonCauBdm): 🏫 Kho trên lớp · 📚 Kho luyện — chọn trộn, 1 danh sách. `coKhoLop` = false (ET: bài ĐO) ⇒ chỉ kho luyện.
-export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh = 'lop', onClose, onConfirm }: {
+export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh = 'lop', uuTienTest = false, onClose, onConfirm }: {
   maBai: string; ten: string; daChon: string[]; khoa: string[]; coKhoLop?: boolean; macDinh?: 'lop' | 'luyen'; onClose: () => void; onConfirm: (mas: string[]) => void
+  uuTienTest?: boolean   // ET · MT (spec-kho-cau-hoi §16): bài ★ Kho Test lên đầu, có dấu ★; giáo trình không bật
 }) {
   type CauChon = HhCauKho & { vai?: 'giang' | 'luyen' }   // vai chỉ có ở câu kho trên lớp
   const [luyen, setLuyen] = useState<CauChon[] | null>(null)
@@ -676,8 +678,11 @@ export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh
   const [nguon, setNguon] = useState<'lop' | 'luyen'>(coKhoLop ? macDinh : 'luyen')
   const [chon, setChon] = useState<string[]>(daChon)
   const [err, setErr] = useState<string | null>(null)
+  const [dauTest, setDauTest] = useState<Map<string, DauTest>>(new Map())
+  const laTest = (ma: string) => laCauTest(dauTest.get(ma))
+  const chipTest = (ma: string) => laTest(ma) ? <span className="rounded-full border border-amber-200 bg-amber-50 px-1.5 font-semibold text-amber-700">★ Kho Test</span> : null
   useEffect(() => {
-    hhCau(maBai).then(setLuyen).catch((e) => setErr(loiDoc(e)))
+    hhCau(maBai).then((ds) => { setLuyen(ds); if (uuTienTest) dauKhoTest('hinh_hoc', ds.map((x) => x.ma_cau)).then(setDauTest).catch(() => { /* dấu chỉ để xếp + xem */ }) }).catch((e) => setErr(loiDoc(e)))
     if (coKhoLop) hhCauLop(maBai).then((l) => { setLop(l.map((x) => ({ ...x, la_goc: true }))); if (!l.length) setNguon('luyen') }).catch((e) => setErr(loiDoc(e)))
   }, [maBai, coKhoLop])
   // Nhãn lọc của bài (Thùy 23/11, spec-kho-cau-hoi §14) — chỉ kho luyện mang nhãn; kho của bài học đã tải trọn ⇒ bật / tắt là lọc HIỂN THỊ,
@@ -709,7 +714,7 @@ export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh
         <div className="min-h-0 flex-1 space-y-2 overflow-auto px-6 py-4">
           {err ? <p className="text-sm text-rose-600">{err}</p> : !kho ? <p className="text-sm text-slate-400">Đang tải kho…</p>
             : kho.length === 0 ? <p className="text-sm text-slate-400">{coNL && batNL.length ? 'Không bài nào có đủ các nhãn đang bật.' : nguon === 'lop' ? 'Bài học này chưa có câu ở kho trên lớp — soạn ở Bản đồ mới › Hình – Học › 🏫 Kho trên lớp.' : 'Bài học này chưa có câu kho chuẩn.'}</p>
-            : gomTheoBai(kho).map((g) => {
+            : (dauTest.size ? [...gomTheoBai(kho)].sort((a, b) => Number(laTest(b[0].ma_cau)) - Number(laTest(a[0].ma_cau))) : gomTheoBai(kho)).map((g) => {   // Kho Test lên đầu (sort ổn định)
               // Bài nhiều ý (Thùy 09/11): 1 THẺ = đề bài + hình 1 lần, mỗi ý 1 dòng chọn riêng (hệ vẫn hiểu là n câu, chấm từng ý)
               if (g[0].bai_y) {
                 const dau = g[0], so = (m: string) => chon.indexOf(m) + 1
@@ -721,6 +726,7 @@ export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh
                     <div className="mb-2 flex flex-wrap items-center gap-2 text-[11px]">
                       <span className="font-mono font-semibold text-teal-700">{dau.bai_y}</span>
                       <span className="text-slate-400">bài {g.length} ý · chọn từng ý</span>
+                      {chipTest(dau.ma_cau)}
                       <NhanCuaBai ds={NL.ds} ids={dau.nhan_loc} nho />
                       <button onClick={chonBai} disabled={!moTat.length} className="ml-auto rounded border border-sky-300 px-2 py-0.5 font-medium text-sky-700 hover:bg-sky-50 disabled:opacity-40">{du ? 'Bỏ cả bài' : 'Chọn cả bài'}</button>
                     </div>
@@ -755,6 +761,7 @@ export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh
                   <div className="mb-1 flex items-center gap-2 text-[11px]">
                     <span className={`flex h-5 w-5 items-center justify-center rounded text-[11px] font-bold ${on ? 'bg-sky-600 text-white' : 'bg-slate-100 text-slate-400'}`}>{on ? chon.indexOf(c.ma_cau) + 1 : ''}</span>
                     <span className="font-mono text-slate-500">{c.ma_cau}</span>
+                    {chipTest(c.ma_cau)}
                     {!c.la_goc && <span className="rounded bg-slate-100 px-1.5 text-slate-500">bản sao</span>}
                     {c.vai && <span className="rounded bg-teal-50 px-1.5 text-teal-700">{c.vai === 'giang' ? '🎓 Bài giảng' : '✏️ Luyện trên lớp'}</span>}
                     <span className="text-slate-400">đã dùng {c.so_lan_dung} lần</span>

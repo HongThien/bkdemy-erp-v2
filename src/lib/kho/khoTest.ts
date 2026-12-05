@@ -45,12 +45,15 @@ export async function demKhoTest(mon: string, khoi: string): Promise<Map<string,
 }
 /** Số Kho Test của một dạng bài Toán — dạng bài vùng Đại hoặc Hình giải tích (một dạng bài chỉ ở một vùng). */
 export const demCuaDangBai = (m: Map<string, DemTest>, id: string): DemTest | undefined => m.get(`dai:${id}`) ?? m.get(`hgt:${id}`)
-/** Dấu Kho Test của một trang câu đang hiện ở popup kho bài tập (≤ 500 mã). */
+/** Dấu Kho Test của các câu đang hiện (popup kho bài tập, hàng câu ET, hộp ✎ Chọn) — DB nhận ≤ 500 mã một lượt ⇒ chia lượt. */
 export async function dauKhoTest(kho: KhoHoiDau, ma: string[]): Promise<Map<string, DauTest>> {
-  if (!ma.length) return new Map()
-  const { data, error } = await supabase.rpc('fn_kho_test_cua_ma', { p_kho: kho, p_ma: ma.slice(0, 500) }).limit(500)   // DB nhận ≤ 500 mã
-  if (error) throw error
-  return new Map(((data ?? []) as (DauTest & { ma: string })[]).map(({ ma: m, ...r }) => [m, r]))
+  const ra = new Map<string, DauTest>()
+  for (let i = 0; i < ma.length; i += 500) {
+    const { data, error } = await supabase.rpc('fn_kho_test_cua_ma', { p_kho: kho, p_ma: ma.slice(i, i + 500) }).limit(500)
+    if (error) throw error
+    for (const { ma: m, ...r } of (data ?? []) as (DauTest & { ma: string })[]) ra.set(m, r)
+  }
+  return ra
 }
 /** Câu này đang ở Kho Test (bất kể nguồn). */
 export const laCauTest = (d: DauTest | undefined): boolean => !!d && (d.chon || d.bai_test)

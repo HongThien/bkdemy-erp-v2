@@ -123,9 +123,9 @@ export async function hhGoiY(phanId: string, n: number): Promise<string[]> {
   if (error) throw error
   return (data ?? []) as string[]
 }
-/** N câu ít dùng nhất của 1 bài học (né `tru`) — hàng ET Hình học (mig 202610281911). */
-export async function hhGoiYBai(maBai: string, n: number, tru: string[]): Promise<string[]> {
-  const { data, error } = await supabase.rpc('fn_tl_hh_goi_y_bai', { p_bai: maBai, p_n: n, p_tru: tru })
+/** N câu cho BÀI TEST (ET · MT) của 1 bài học Hình (né `tru`) — Kho Test trước, rồi ít dùng nhất (spec-kho-cau-hoi §16); `lop` như goiYDangBai. */
+export async function hhGoiYBai(maBai: string, n: number, tru: string[], lop?: string | null): Promise<string[]> {
+  const { data, error } = await supabase.rpc('fn_tl_hh_goi_y_bai_uu', { p_bai: maBai, p_n: n, p_tru: tru, p_test: true, p_lop: lop ?? null })
   if (error) throw error
   return (data ?? []) as string[]
 }

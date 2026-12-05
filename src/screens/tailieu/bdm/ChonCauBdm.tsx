@@ -10,10 +10,11 @@ import { cauCuaNhom, cauLopCuaNhom, dangBaiCuaNhom, type CauKho, type CauLopKho 
 import { fetchCausCuaTaiLieu, type TaiLieuNhanhCtx } from '../../../lib/tailieu'
 import { LOAI_CAU, type CauHoi } from '../../../lib/kho/api'
 import { CauPreview } from '../../../components/KhoPicker'
+import { dauKhoTest, laCauTest, type DauTest } from '../../../lib/kho/khoTest'
 
 const loaiLabel = (v: string) => LOAI_CAU.find((x) => x.value === v)?.label ?? v
 
-export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh = 'lop', coKhoLop = true, onClose, onConfirm }: {
+export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh = 'lop', coKhoLop = true, uuTienTest = false, onClose, onConfirm }: {
   tl: TaiLieuNhanhCtx
   nhomId: string
   uuTien: string | null                     // dạng bài đang soạn (lên đầu); null = cả nhóm
@@ -21,6 +22,7 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
   khoa: string[]                            // câu đã dùng ở phần khác cùng buổi
   macDinh?: 'lop' | 'luyen'                 // tab mở đầu (BTVN ⇒ kho luyện); kho trên lớp của nhóm trống thì về kho luyện
   coKhoLop?: boolean                        // false = chỉ kho luyện (ET: bài ĐO — kho trên lớp không đo, không vào mastery)
+  uuTienTest?: boolean                      // ET · MT (spec-kho-cau-hoi §16): câu ★ Kho Test lên đầu mỗi dạng, có dấu ★; giáo trình không bật
   onClose: () => void
   onConfirm: (maCaus: string[]) => Promise<void> | void
 }) {
@@ -35,6 +37,10 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
   const [fDang, setFDang] = useState<string>(uuTien ?? '*')   // '*' = tất cả · '' = chưa phân dạng bài · còn lại = id dạng bài
   const [busy, setBusy] = useState(false)
   const [loiGhi, setLoiGhi] = useState<string | null>(null)
+  const [dauTest, setDauTest] = useState<Map<string, DauTest>>(new Map())
+  const laTest = (ma: string) => laCauTest(dauTest.get(ma))
+  // Kho Test lên đầu mỗi dạng (giữ thứ tự DB trong từng nhóm — sort ổn định), chỉ khi uuTienTest
+  const truocTest = <T extends { ma_cau: string }>(ds: T[]): T[] => (dauTest.size ? [...ds].sort((a, b) => Number(laTest(b.ma_cau)) - Number(laTest(a.ma_cau))) : ds)
   const khoaSet = new Set(khoa.filter((m) => !selected.includes(m)))
 
   useEffect(() => {
@@ -43,6 +49,7 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
         const [k, l, ds] = await Promise.all([cauCuaNhom(nhomId), coKhoLop ? cauLopCuaNhom(nhomId) : Promise.resolve([] as CauLopKho[]), dangBaiCuaNhom(nhomId)])
         setKho(k); setLop(l); setDangBai(ds)
         if (!l.length) setNguon('luyen')
+        if (uuTienTest) dauKhoTest('toan', k.map((x) => x.ma_cau)).then(setDauTest).catch(() => { /* dấu chỉ để xếp + xem — lỗi thì như cũ */ })
         const rows = await fetchCausCuaTaiLieu(tl, [...l.map((x) => x.ma_cau), ...k.map((x) => x.ma_cau)])
         setNoiDung(new Map(rows.map((c) => [c.ma_cau, c])))
       } catch (e: any) { setErr(e.message ?? String(e)) }
@@ -59,7 +66,7 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
   const loc = (kho ?? []).filter((c) => !fLoai.size || fLoai.has(c.loai_cau))
   const tenDb = (id: string | null) => (id ? dangBai.find((d) => d.id === id)?.ten ?? id : 'Chưa phân dạng bài')
   const nhomCau = nguon === 'luyen'
-    ? thuTu.map((id) => ({ id, ten: tenDb(id), caus: loc.filter((c) => c.dang_bai_id === id) })).filter((g) => g.caus.length > 0)
+    ? thuTu.map((id) => ({ id, ten: tenDb(id), caus: truocTest(loc.filter((c) => c.dang_bai_id === id)) })).filter((g) => g.caus.length > 0)
     // kho trên lớp: theo dạng bài, trong dạng: Bài giảng rồi Luyện trên lớp (đúng chuỗi thứ tự của kho)
     : thuTu.filter((id): id is string => !!id).flatMap((id) => (['giang', 'luyen'] as const).map((vai) => ({
         id, vai, ten: `${tenDb(id)} · ${vai === 'giang' ? '🎓 Bài giảng' : '✏️ Luyện trên lớp'}`,
@@ -121,6 +128,8 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
                 <div className="mb-1.5 flex items-center gap-2">
                   <span className={`text-[12.5px] font-semibold ${g.id ? 'text-indigo-700' : 'text-slate-400'}`}>{g.id === uuTien && g.id ? '★ ' : ''}{g.ten}</span>
                   <span className="text-[11px] text-slate-400">{g.caus.length} câu</span>
+                  {uuTienTest && dauTest.size > 0 && (() => { const n = g.caus.filter((x) => laTest(x.ma_cau)).length   // đếm câu đang hiện (badge)
+                    return <span className={`rounded-full px-2 text-[11px] font-semibold ${n ? 'border border-amber-200 bg-amber-50 text-amber-700' : 'text-slate-400'}`}>{n ? `★ ${n} Kho Test` : 'chưa có bài Kho Test'}</span> })()}
                 </div>
                 <div className="space-y-1">
                   {g.caus.map((k) => {
@@ -135,6 +144,7 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
                           <span className="ml-auto flex items-center gap-1.5">
                             {bi ? <span className="shrink-0 rounded bg-rose-100 px-1.5 text-[10px] font-semibold text-rose-600">đã dùng trong buổi</span>
                               : <span className={`shrink-0 rounded px-1.5 text-[10px] font-medium ${k.so_lan_dung > 0 ? 'bg-amber-50 text-amber-600' : 'bg-emerald-50 text-emerald-600'}`}>{k.so_lan_dung > 0 ? `dùng ${k.so_lan_dung}×` : 'chưa dùng'}</span>}
+                            {laTest(k.ma_cau) && <span className="shrink-0 rounded-full border border-amber-200 bg-amber-50 px-1.5 text-[10px] font-semibold text-amber-700">★ Kho Test</span>}
                             {!k.la_goc && <span className="shrink-0 rounded bg-slate-100 px-1.5 text-[10px] text-slate-400">bản sao</span>}
                             <span className="shrink-0 rounded bg-slate-100 px-1.5 text-[10px] font-medium text-slate-500">{loaiLabel(k.loai_cau)}</span>
                           </span>

@@ -1437,7 +1437,7 @@ export function MTEditor({ id, onClose, onMo }: { id: string; onClose: () => voi
         if (!r?.maDang) return null
         const { phanId, idx } = chonCauHoc
         return (
-          <ChonCauHoc maBai={r.maDang} ten={tenDang(r.maDang, 'hinh_hoc')} daChon={r.maCau ? [r.maCau] : []} khoa={[...usedGlobal(phanId, idx)]}
+          <ChonCauHoc uuTienTest={!!bdmCuaMon(d?.mon)?.khoTest} maBai={r.maDang} ten={tenDang(r.maDang, 'hinh_hoc')} daChon={r.maCau ? [r.maCau] : []} khoa={[...usedGlobal(phanId, idx)]}
             onClose={() => setChonCauHoc(null)}
             onConfirm={async (ms) => {
               try { if (ms.length) await napBdm(ms, 'hinh_hoc'); await chenNhieuCau(phanId, idx, ms, () => r.maDang, 'hinh_hoc') } catch (e) { setLoi(loiDoc(e)) }
@@ -1450,7 +1450,7 @@ export function MTEditor({ id, onClose, onMo }: { id: string; onClose: () => voi
         const info = r?.maDang ? dbs.get(r.maDang) : null
         if (!r || !info) return null
         return (
-          <ChonCauBdm tl={{ mon: d.mon, nhanh: 'bdm', cau_hinh: null }} coKhoLop={false} nhomId={info.nhom_id} uuTien={r.maDang}
+          <ChonCauBdm uuTienTest={!!bdmCuaMon(d.mon)?.khoTest} tl={{ mon: d.mon, nhanh: 'bdm', cau_hinh: null }} coKhoLop={false} nhomId={info.nhom_id} uuTien={r.maDang}
             selected={r.maCau ? [r.maCau] : []} khoa={[...usedGlobal(chonCauBdm.phanId, chonCauBdm.idx)]}
             onClose={() => setChonCauBdm(null)}
             onConfirm={async (ms) => {
@@ -1485,7 +1485,7 @@ export function MTEditor({ id, onClose, onMo }: { id: string; onClose: () => voi
       </>)}
       {varPicker && d && varPicker.nhanh === 'bdm' && dbs.get(varPicker.maDang) && (
         // Đề 2/3 của hàng bản đồ mới: chọn câu thay theo NHÓM (như ET mới) — KHTN/Lý/Hóa không đọc kho theo mã dạng được
-        <ChonCauBdm tl={{ mon: d.mon, nhanh: 'bdm', cau_hinh: null }} coKhoLop={false} nhomId={dbs.get(varPicker.maDang)!.nhom_id} uuTien={varPicker.maDang}
+        <ChonCauBdm uuTienTest={!!bdmCuaMon(d.mon)?.khoTest} tl={{ mon: d.mon, nhanh: 'bdm', cau_hinh: null }} coKhoLop={false} nhomId={dbs.get(varPicker.maDang)!.nhom_id} uuTien={varPicker.maDang}
           selected={ch.etMaDe?.[varPicker.baseMaCau]?.[varPicker.v] ? [ch.etMaDe[varPicker.baseMaCau][varPicker.v]!] : []}
           khoa={[...usedMoiDe()]} onClose={() => setVarPicker(null)}
           onConfirm={async (ms) => {

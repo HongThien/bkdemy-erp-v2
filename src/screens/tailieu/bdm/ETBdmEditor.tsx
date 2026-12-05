@@ -44,6 +44,7 @@ import ChonYTuCay from '../../kho/hinh/ChonYTuCay'
 import { banInTheoMoHinh, goiYMaDeChoBai, goiYMaDeBaiKho, DONG_BTVN, type Ban } from '../../kho/hinh/SoanTaiLieu'
 import type { MucIn } from '../../kho/hinh/HinhPrintView'
 import { bdmCuaMon, type BdmMon } from '../../../lib/kho/banDoMoi'
+import { dauKhoTest, laCauTest, type DauTest } from '../../../lib/kho/khoTest'
 import type { ETView } from '../ETScreen'
 
 const loaiLabel = (v: string) => LOAI_CAU.find((x) => x.value === v)?.label ?? v
@@ -112,6 +113,21 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
     const k = KHO_NH[nhCuaDb(db)]
     for (const m of mas) if (m) { if (k) nhRef.current[m] = k; else delete nhRef.current[m] }
   }
+  // ── KHO TEST (spec-kho-cau-hoi §16): cờ "★ Kho Test / ngoài Kho Test" trên từng hàng câu + dòng tổng. Dấu hỏi DB cho câu CHƯA hỏi
+  // (đổi câu ⇒ chỉ hỏi câu mới); Kho Test chỉ có ở môn bật cờ registry.
+  const coTest = !!bdmCuaMon(mon)?.khoTest
+  const [dauTest, setDauTest] = useState<Map<string, DauTest>>(new Map())
+  const daHoiTest = useRef<Set<string>>(new Set())
+  useEffect(() => {
+    if (!coTest) return
+    const moi = rows.filter((r) => r.maCau && !daHoiTest.current.has(r.maCau))
+    if (!moi.length) return
+    moi.forEach((r) => daHoiTest.current.add(r.maCau!))
+    const hh = moi.filter((r) => nhCuaDb(r.db) === 'hinh_hoc').map((r) => r.maCau!), dai = moi.filter((r) => nhCuaDb(r.db) !== 'hinh_hoc').map((r) => r.maCau!)
+    void Promise.all([dauKhoTest('toan', dai), dauKhoTest('hinh_hoc', hh)])
+      .then(([a, b]) => setDauTest((p) => { const n = new Map(p); a.forEach((v, k) => n.set(k, v)); b.forEach((v, k) => n.set(k, v)); return n }))
+      .catch(() => { /* cờ chỉ để xem — lỗi thì thôi */ })
+  }, [rows, coTest]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // ── nạp ── (câu nạp theo NHÁNH của từng câu: nhRef; câu không có key = kho Đại)
   async function napNoiDung(mas: string[], bank = cau): Promise<Record<string, CauHoi>> {
@@ -250,7 +266,8 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
   // gợi ý N câu ít dùng của 1 dạng bài (Hình học: theo bài học) — tính ở DB
   async function goiYN(db: string, n: number, tru: string[]): Promise<string[]> {
     const info = dbs.get(db); if (!info) return []
-    const ms = info.nh === 'hinh_hoc' ? await hhGoiYBai(db, n, tru) : await goiYDangBai(info.nhom_id, db, n, tru)
+    // Kho Test trước (spec-kho-cau-hoi §16) + bài lớp này chưa thi trước — xếp ở DB
+    const ms = info.nh === 'hinh_hoc' ? await hhGoiYBai(db, n, tru, lopId) : await goiYDangBai(info.nhom_id, db, n, tru, null, lopId)
     ghiNh(ms, db)
     return ms
   }
@@ -582,6 +599,15 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
                     : gen ? <span className="rounded bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-600">✓ đủ 3 mã đề</span> : null}
                 </div>
               ) })()}
+            {coTest && soCauDai > 0 && (() => {   // đếm hàng đang hiện (badge) — dấu lấy từ DB
+              const co = rows.filter((r) => r.maCau && dauTest.has(r.maCau)), test = co.filter((r) => laCauTest(dauTest.get(r.maCau!))).length
+              return co.length > 0 && (
+                <div className="mb-2 flex flex-wrap items-center gap-2 text-[12px] text-slate-600">
+                  <span>{co.length} câu:</span>
+                  <span className="rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 font-semibold text-amber-700">★ {test} Kho Test</span>
+                  {co.length - test > 0 && <span className="rounded-full border border-orange-200 bg-orange-50 px-2 py-0.5 font-medium text-orange-700">{co.length - test} ngoài Kho Test</span>}
+                </div>)
+            })()}
             <p className="mb-3 text-[11px] text-slate-400">🧱 Tích <b>2 cột</b> ở từng câu. Các câu tích 2 cột <b>liền nhau</b> tự xếp cạnh nhau; câu ngắn nên để 2 cột cho tiết kiệm giấy.</p>
 
             <div className="space-y-2">
@@ -605,10 +631,13 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
                       </button>
                       {r.db && (
                         <div className="flex shrink-0 gap-1">
-                          <button onClick={() => doiCau(i)} title="Đổi câu khác (ít dùng kế tiếp)" className="rounded-md bg-indigo-50 px-2 py-1 text-[12px] font-medium text-indigo-700 hover:bg-indigo-100">↻ Đổi</button>
+                          <button onClick={() => doiCau(i)} title="Đổi câu khác (Kho Test trước, rồi ít dùng kế tiếp)" className="rounded-md bg-indigo-50 px-2 py-1 text-[12px] font-medium text-indigo-700 hover:bg-indigo-100">↻ Đổi</button>
                           <button onClick={() => setChonCau(i)} className="rounded-md border border-slate-300 px-2 py-1 text-[12px] font-medium text-slate-600 hover:border-indigo-400">✎ Chọn</button>
                         </div>
                       )}
+                      {coTest && r.maCau && dauTest.has(r.maCau) && (laCauTest(dauTest.get(r.maCau))
+                        ? <span title={dauTest.get(r.maCau)!.chon ? 'Bài trưởng khối chọn vào Kho Test' : 'Câu đã nằm trong một bài test trước'} className="shrink-0 rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11px] font-semibold text-amber-700">★ Kho Test</span>
+                        : <span title="Dạng này chưa đủ bài trong Kho Test — câu lấy từ kho bài tập" className="shrink-0 rounded-full border border-orange-200 bg-orange-50 px-2 py-0.5 text-[11px] font-medium text-orange-700">ngoài Kho Test</span>)}
                       <div className="ml-auto flex flex-wrap items-center justify-end gap-2">
                         {c && form === 'tu_luan' && (
                           <label className="flex shrink-0 items-center gap-1 text-[11px] text-slate-400" title="Số dòng kẻ cho HS viết (bản in)">dòng
@@ -826,18 +855,18 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
               }} />}
       </>)}
       {chonCau !== null && rows[chonCau]?.db && dbs.get(rows[chonCau].db!) && (nhCuaDb(rows[chonCau].db) === 'hinh_hoc'
-        ? <ChonCauHoc maBai={rows[chonCau].db!} ten={tenDb(rows[chonCau].db)} daChon={rows[chonCau].maCau ? [rows[chonCau].maCau!] : []} khoa={usedExcept(chonCau)}
+        ? <ChonCauHoc uuTienTest={coTest} maBai={rows[chonCau].db!} ten={tenDb(rows[chonCau].db)} daChon={rows[chonCau].maCau ? [rows[chonCau].maCau!] : []} khoa={usedExcept(chonCau)}
             onClose={() => setChonCau(null)}
             onConfirm={async (ms) => { await chotCauHang(chonCau, ms) }} />
-        : <ChonCauBdm tl={tlCua(rows[chonCau].db)} coKhoLop={false} nhomId={dbs.get(rows[chonCau].db!)!.nhom_id} uuTien={rows[chonCau].db}
+        : <ChonCauBdm uuTienTest={coTest} tl={tlCua(rows[chonCau].db)} coKhoLop={false} nhomId={dbs.get(rows[chonCau].db!)!.nhom_id} uuTien={rows[chonCau].db}
             selected={rows[chonCau].maCau ? [rows[chonCau].maCau!] : []} khoa={usedExcept(chonCau)}
             onClose={() => setChonCau(null)}
             onConfirm={async (ms) => { await chotCauHang(chonCau, ms) }} />
       )}
       {chonVar && dbs.get(chonVar.db) && (nhCuaDb(chonVar.db) === 'hinh_hoc'
-        ? <ChonCauHoc maBai={chonVar.db} ten={`${tenDb(chonVar.db)} · đề ${chonVar.v + 2}`} daChon={ch.etMaDe?.[chonVar.base]?.[chonVar.v] ? [ch.etMaDe[chonVar.base][chonVar.v]!] : []}
+        ? <ChonCauHoc uuTienTest={coTest} maBai={chonVar.db} ten={`${tenDb(chonVar.db)} · đề ${chonVar.v + 2}`} daChon={ch.etMaDe?.[chonVar.base]?.[chonVar.v] ? [ch.etMaDe[chonVar.base][chonVar.v]!] : []}
             khoa={[...usedMoiDe()]} onClose={() => setChonVar(null)} onConfirm={async (ms) => { await chotCauDe(ms) }} />
-        : <ChonCauBdm tl={tlCua(chonVar.db)} coKhoLop={false} nhomId={dbs.get(chonVar.db)!.nhom_id} uuTien={chonVar.db}
+        : <ChonCauBdm uuTienTest={coTest} tl={tlCua(chonVar.db)} coKhoLop={false} nhomId={dbs.get(chonVar.db)!.nhom_id} uuTien={chonVar.db}
             selected={ch.etMaDe?.[chonVar.base]?.[chonVar.v] ? [ch.etMaDe[chonVar.base][chonVar.v]!] : []}
             khoa={[...usedMoiDe()]} onClose={() => setChonVar(null)} onConfirm={async (ms) => { await chotCauDe(ms) }} />
       )}

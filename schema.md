@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-632 bảng · 43 view · 0 enum · 525 trigger · 2175 function
+632 bảng · 43 view · 0 enum · 525 trigger · 2179 function
 
 ## _app_secrets
 
@@ -13052,6 +13052,7 @@ WITH luot AS (
 - `_tl_hh_cau_cua_buoi(p_buoi uuid, p_tru_phan uuid DEFAULT NULL::uuid)` → text[]
 - `_tl_hh_goi_y(p_bai text, p_n integer, p_tru text[])` → text[]
 - `_tl_hh_goi_y_nguyen_bai(p_bai text, p_n integer, p_tru text[])` → text[]
+- `_tl_hh_goi_y_uu(p_bai text, p_n integer, p_tru text[], p_test boolean, p_lop uuid)` → text[]
 - `_tl_hl_bai_mac_dinh(p_mo_hinh uuid)` → text[]
 - `_tl_hl_dong_bo_bai(p_tai_lieu uuid, p_ma_bai text)` → boolean
 - `_tl_hl_kiem(p_tai_lieu uuid, p_buoi uuid)` → void
@@ -13891,6 +13892,7 @@ WITH luot AS (
 - `fn_kho_test_cua_nut(p_loai text, p_id text)` → jsonb
 - `fn_kho_test_dem(p_mon text, p_khoi text)` → TABLE(kho text, nut text, so integer, so_chon integer)
 - `fn_kho_test_gan(p_kho text, p_ma text[], p_bat boolean)` → jsonb
+- `fn_kho_test_hang(p_ma text[])` → TABLE(ma_cau text, hang smallint)
 - `fn_kho_tu_choi_cau(p_mon text, p_ma_cau text, p_nguoi uuid, p_ly_do text)` → void
 - `fn_kho_yeu_cau_giai_cho(p_mon text)` → TABLE(yeu_cau_id uuid, yeu_cau_at timestamp with time zone, ghi_chu text, ma_cau text, dang_chinh text, ten_dang text, khoi text, loai_cau text, noi_dung text, lua_chon jsonb, menh_de jsonb, dap_an text, anh_de text, ma_cum text, da_co_loi_giai boolean)
 - `fn_khoi_cua_toi()` → TABLE(khoi text, mon text, cap text)
@@ -14272,6 +14274,7 @@ WITH luot AS (
 - `fn_tl_bdm_et_ma_de(p_khoi text, p_base jsonb)` → jsonb
 - `fn_tl_bdm_et_vi_tri(p_khoi text, p_ma text[])` → TABLE(ma_cau text, dang_bai_id text, nhom_id text)
 - `fn_tl_bdm_goi_y(p_nhom text, p_dang_bai text[], p_so jsonb, p_tru text[] DEFAULT '{}'::text[])` → text[]
+- `fn_tl_bdm_goi_y_uu(p_nhom text, p_dang_bai text[], p_so jsonb, p_tru text[], p_test boolean, p_lop uuid)` → text[]
 - `fn_tl_bdm_lui_goi_y(p_tai_lieu uuid, p_buoi uuid, p_lui_buoi uuid, p_nhom text, p_so jsonb DEFAULT NULL::jsonb)` → text[]
 - `fn_tl_bdm_lui_goi_y_buoi(p_tai_lieu uuid, p_buoi uuid)` → integer
 - `fn_tl_bdm_noi_dung(p_tai_lieu uuid, p_buoi uuid DEFAULT NULL::uuid)` → jsonb
@@ -14284,6 +14287,7 @@ WITH luot AS (
 - `fn_tl_hh_dat_cau(p_phan uuid, p_ma_caus text[])` → void
 - `fn_tl_hh_goi_y(p_phan uuid, p_n integer)` → text[]
 - `fn_tl_hh_goi_y_bai(p_bai text, p_n integer, p_tru text[] DEFAULT '{}'::text[])` → text[]
+- `fn_tl_hh_goi_y_bai_uu(p_bai text, p_n integer, p_tru text[], p_test boolean, p_lop uuid)` → text[]
 - `fn_tl_hinh_trich_buoi(p_master uuid, p_buoi uuid, p_den uuid, p_loai text, p_tieu_de text, p_on_tap jsonb DEFAULT '[]'::jsonb)` → void
 - `fn_tl_hl_dat_bai(p_phan uuid, p_ma_bai text[])` → void
 - `fn_tl_hl_dat_btvn(p_tai_lieu uuid, p_buoi uuid, p_mo_hinh uuid, p_ma_bai text[])` → void

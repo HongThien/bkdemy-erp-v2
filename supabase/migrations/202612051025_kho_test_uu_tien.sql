@@ -1,9 +1,6 @@
 -- ============================================================================
--- BẢN NHÁP đợt 3 Kho Test — CHƯA ÁP. Để ở docs/ (không ở supabase/migrations/): checkout dùng chung, phiên khác chạy
--- `npm run migrate` sẽ áp nhầm. Khi Thùy cho phép: chuyển vào supabase/migrations/<timestamp>_kho_test_uu_tien.sql, chạy thử
--- trong giao dịch (so cũ–mới khớp từng dòng khi Kho Test trống) rồi ROLLBACK, áp bằng `node scripts/migrate.mjs --only <file>`.
--- ----------------------------------------------------------------------------
--- kho_test_uu_tien  (đợt 3 của spec-kho-cau-hoi.md §16)
+-- 202612051025 — kho_test_uu_tien  (đợt 3 của spec-kho-cau-hoi.md §16)
+-- Soạn nháp ở docs/kho-test/ (commit 60429966), Thùy cho áp 05/12; chạy thử trong giao dịch (so cũ–mới từng dòng) rồi ROLLBACK trước khi áp.
 -- ----------------------------------------------------------------------------
 -- VÌ SAO (không phải "làm gì" — đọc SQL là biết làm gì):
 --   Thùy 01/12: "ET, MT sẽ ưu tiên lấy từ kho này trước" (Kho Test). Luật chốt (spec §16.1): ⚡ Sinh · ↻ Đổi · mã đề 2/3 lấy Kho Test
