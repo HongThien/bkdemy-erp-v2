@@ -3,6 +3,7 @@
 // Mọi luật (quyền chốt, một hoạt động mở / em × môn, trạng thái, việc tồn, số đếm) ở DB — file này chỉ gọi hàm + gõ kiểu.
 import { supabase } from './supabase'
 import type { NhomChon } from './boTroTk'
+import type { BaiTapDs } from './baiTapBoTro'
 
 const rpc = async <T,>(fn: string, args: Record<string, unknown>): Promise<T> => {
   const { data, error } = await supabase.rpc(fn, args)
@@ -55,6 +56,8 @@ export type CaLs = {
 export type GhiChuHoSo = { id: string; at: string; nguon: NguonGhiChu; noi_dung: string; nguoi: string | null }
 export type HoSoNgay = {
   khoi: string | null; quyen_chot: boolean
+  luyen_de?: boolean        // lớp của em ở giai đoạn luyện đề ⇒ bổ trợ = BÀI TẬP tự làm (spec-luyen-de §6), không xếp ca
+  bai_tap?: BaiTapDs        // nhóm đang treo + đã xong 14 ngày (mig 202612042141)
   ket_luan: { at: string; kieu: KieuKetLuan; nguoi: string | null; ghi_chu: string; hom_nay: boolean } | null
   xem: { at: string; kieu: KieuKetLuan | 'xem'; nguoi: string | null; hom_nay: boolean } | null   // lần XEM (mở hồ sơ) / kết luận gần nhất — mốc "đã xem" (mig 202612041442)
   moi_tu: string | null            // ngày của hoạt động sớm nhất chưa xem — null = không có việc tồn

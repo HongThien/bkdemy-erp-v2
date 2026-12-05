@@ -154,7 +154,8 @@ function DemoHome() {
   if (q.get('demo') === '912') return <Demo912 />
   if (q.get('demo') === 'sotay') return <SoTayHS gioiTinh={nu ? 'nu' : 'nam'} onXong={noopBack} api={MOCK_API} />
   if (q.get('demo') === 'thanhtuu') return <ThanhTuuHS gioiTinh={nu ? 'nu' : 'nam'} onXong={noopBack} />
-  if (q.get('demo') === 'baitapgiao') return <BaiTapGiaoHS gioiTinh={nu ? 'nu' : 'nam'} onXong={noopBack} />
+  // 04/12: màn thật (gọi DB) — demo chỉ còn xem khung; không có HS thật thì hiện lỗi quyền, LamBai/LamET để trống
+  if (q.get('demo') === 'baitapgiao') return <BaiTapGiaoHS hocSinhId="00000000-0000-0000-0000-000000000000" gioiTinh={nu ? 'nu' : 'nam'} onXong={noopBack} LamBai={() => null} LamET={() => null} />
   if (q.get('demo') === 'maymai') return <MayManHS gioiTinh={nu ? 'nu' : 'nam'} onXong={noopBack} />
   if (q.get('demo') === 'cap1') return <HomeCap1 hoTen="Nguyễn Minh Quân" maHS="hs0012" chuaDoc={2} onHopThu={noopBack} onOpen={noopBack} />
   if (q.get('demo') === 'thongtin') return <ThongTinHocTap hocSinhId="00000000-0000-0000-0000-000000000000" gioiTinh={nu ? 'nu' : 'nam'} onXong={noopBack} />

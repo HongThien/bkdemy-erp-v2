@@ -3,10 +3,12 @@
 //         Sau giờ  = L1: khởi tạo ca, in, nhập test (màn BoTroNheScreen bóc từ lá Bổ trợ)
 //         Yếu      = L2–L4: Nội dung · Xếp bổ trợ · Trạng thái ca · Đánh giá ca (4 màn bóc từ lá Bổ trợ)
 //         Dashboard= số hoạt động đang mở + review hằng ngày của trưởng khối theo khối (fn_bt_dashboard)
+//         Bài tập bổ trợ (04/12, spec-luyen-de §10) = hình thức TỰ LÀM của lớp luyện đề — nhóm đang treo theo lớp / em / nhóm (BaiTapBoTroTab)
 // Chốt KHÔNG ở đây — trưởng khối chốt ở Hồ sơ học tập; bấm một dòng ở tab Tổng là sang Hồ sơ của em.
 // Mọi số đếm do DB trả. Sau mutation (huỷ): đọc lại NỀN, giữ danh sách cũ tới khi có danh sách mới (CLAUDE §2 React).
 import { useEffect, useState, type ReactNode } from 'react'
 import BoTroNheScreen from './BoTroNheScreen'
+import BaiTapBoTroTab from './BaiTapBoTroTab'
 import XepLichBoTroYeuScreen from '../danhgia/XepLichBoTroYeuScreen'
 import NoiDungBoTroYeuScreen from '../danhgia/NoiDungBoTroYeuScreen'
 import TrangThaiCaBoTroScreen from '../danhgia/TrangThaiCaBoTroScreen'
@@ -20,12 +22,13 @@ import { useMonChon } from '../../hooks/useMonScope'
 import { ddmmVN, ngayCuaTs, homNayVN, congNgay } from '../../lib/tuan'
 import { nhoBen } from '../../lib/nho'
 
-export type DsBoTroTab = 'tong' | 'saugio' | 'yeu' | 'dashboard'
+export type DsBoTroTab = 'tong' | 'saugio' | 'yeu' | 'bai_tap' | 'dashboard'
 export type YeuSub = 'noidung' | 'xep' | 'trangthai' | 'danhgia'
 const TABS: { k: DsBoTroTab; ten: string; mo_ta: string }[] = [
   { k: 'tong', ten: 'Tổng', mo_ta: 'Mỗi hoạt động bổ trợ một dòng (em × môn × một lần chốt) — theo dõi từ lúc chốt tới lúc có kết quả' },
   { k: 'saugio', ten: 'Sau giờ', mo_ta: 'L1: khởi tạo ca 15–20 phút sau buổi cho em đã chốt — in lý thuyết / luyện / test, TA nhập test là xong' },
   { k: 'yeu', ten: 'Yếu', mo_ta: 'L2–L4 ca khối: nội dung → xếp → trạng thái → đánh giá ca' },
+  { k: 'bai_tap', ten: 'Bài tập bổ trợ', mo_ta: 'Lớp luyện đề: nhóm bài em tự làm đang treo — theo lớp, từng em, theo nhóm (không lẫn với Yếu L2–L4)' },
   { k: 'dashboard', ten: 'Dashboard', mo_ta: 'Số hoạt động đang mở và nhịp review hằng ngày của từng khối' },
 ]
 const YEU_SUB: [YeuSub, string][] = [['noidung', 'Nội dung'], ['xep', 'Xếp bổ trợ'], ['trangthai', 'Trạng thái ca'], ['danhgia', 'Đánh giá ca']]
@@ -57,7 +60,7 @@ export default function DanhSachBoTroScreen({ mo, onMoHoSo }: { mo?: { tab: DsBo
         ))}
         <span className="ml-auto hidden text-[11.5px] text-slate-400 md:inline">{TABS.find((t) => t.k === tab)?.mo_ta}</span>
       </div>
-      {tab === 'tong' ? <TongTab onMoHoSo={onMoHoSo} /> : tab === 'saugio' ? <BoTroNheScreen /> : tab === 'yeu' ? <YeuTab /> : <DashboardTab />}
+      {tab === 'tong' ? <TongTab onMoHoSo={onMoHoSo} /> : tab === 'saugio' ? <BoTroNheScreen /> : tab === 'yeu' ? <YeuTab /> : tab === 'bai_tap' ? <BaiTapBoTroTab onMoHoSo={onMoHoSo} /> : <DashboardTab />}
     </div>
   )
 }

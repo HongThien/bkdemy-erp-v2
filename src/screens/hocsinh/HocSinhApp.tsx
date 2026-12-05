@@ -70,6 +70,7 @@ import { ghiMoApp, thanhTuuChoNhan } from '../../lib/thanhtuu_moi'
 import BangXepHangHS from './bxh/BangXepHangHS'
 import ThanhTuuHS from './ThanhTuuHS'
 import BaiTapGiaoHS from './BaiTapGiaoHS'
+import { demBaiTapCuaToi } from '../../lib/baiTapBoTro'
 import ThongTinHocTap from './ThongTinHocTap'
 import { MucTieuTuanTheoMon } from './MucTieuTuanHS'
 import SoTayHS from './SoTayHS'
@@ -187,7 +188,7 @@ const KIT_O: Record<KhuId, Pick<HomeCard, 'ill' | 'emoji' | 'doodle' | 'tone'>> 
   the_gioi:     { ill: 'self_practice_target', emoji: '🌏', doodle: '', tone: 'blue' },
   xep_hang:     { ill: 'self_practice_target', doodle: 'Thi đua vui!', tone: 'green' },
   de_thi_thu:   { ill: 'orange_documents', emoji: '📄', doodle: 'Bình tĩnh, tự tin!', tone: 'blue' },
-  bai_tap_giao: { ill: 'mock_exam_locked', emoji: '📚', doodle: 'Sắp có nè!', tone: 'blue' },
+  bai_tap_giao: { ill: 'mock_exam_locked', emoji: '📚', doodle: 'Luyện thêm nè!', tone: 'blue' },
   thanh_tuu:    { ill: 'self_practice_target', emoji: '🏆', doodle: 'Đầy tự hào ♡', tone: 'orange' },
   may_man:      { ill: 'self_practice_target', emoji: '🎰', doodle: 'Luyện chăm là quay!', tone: 'pink' },
   vi_xu:        { ill: 'self_practice_target', emoji: '🪙', doodle: 'Tích xu đổi quà!', tone: 'orange' },
@@ -482,6 +483,7 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
   const [htdMo, setHtdMo] = useState(false)
   const [htdMon, setHtdMon] = useState<string | null>(null)
   const [duoiTT, setDuoiTT] = useState<{ xong: number; tong: number } | null>(null) // tiến trình Bổ trợ Đuổi hiện trên thẻ ngoài (15/10)
+  const [btTreo, setBtTreo] = useState(0) // 04/12 số nhóm BÀI TẬP BỔ TRỢ đang treo (spec-luyen-de §6) — thẻ chỉ hiện khi > 0 (Thùy 03/10: ô derive)
   const [htdChuDe, setHtdChuDe] = useState<ChuDeNhom | null>(null)
   const [htdChuyenDe, setHtdChuyenDe] = useState<ChuyenDeNhom | null>(null)
   const [htdDang, setHtdDang] = useState<{ ma_dang: string; ten_dang: string; xong: boolean } | null>(null)
@@ -676,6 +678,8 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
   }).catch(() => {})
   useEffect(() => { if (!direct && !khu) datMonTam(null) }, [direct, khu]) // TRƯỚC kiemHTD: về màn chính là về môn đã chọn
   useEffect(() => { if (!direct && !khu) kiemHTD() }, [direct, khu])
+  // Bài tập bổ trợ: hỏi lại mỗi lần về màn chính (nộp test xong quay ra là số giảm); lỗi mạng giữ số cũ.
+  useEffect(() => { if (!direct && !khu) demBaiTapCuaToi().then(setBtTreo).catch(() => {}) }, [direct, khu])
   function doiMon(m: string) {
     if (m === monChon) return
     chonMonHS(m); setMonChon(m)
@@ -871,7 +875,7 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
   if (direct === 'may_man') return <MayManHS gioiTinh={gt} onXong={() => setDirect(null)} onNhiemVu={() => { setTuHome(true); setDirect('nhiem_vu') }} />
   if (direct === 'thanh_tuu') return <ThanhTuuHS gioiTinh={gt} onXong={() => setDirect(null)} onAlbum={() => { setTuHoSo(false); setDirect('album') }} />
   if (direct === 'album') return <AlbumHS gioiTinh={gt} onBack={() => setDirect(tuHoSo ? 'ho_so' : 'thanh_tuu')} />
-  if (direct === 'bai_tap_giao') return <BaiTapGiaoHS gioiTinh={gt} onXong={() => setDirect(null)} />
+  if (direct === 'bai_tap_giao') return <BaiTapGiaoHS hocSinhId={hocSinhId} desktop={manRong} gioiTinh={gt} onXong={() => setDirect(null)} LamBai={LamBai} LamET={LamET} />
   if (direct === 'so_tay') return <SoTayHS gioiTinh={gt} onXong={() => setDirect(null)} />
   if (direct === 'vi_xu') return <ViXuHS gioiTinh={gt} onXong={() => setDirect(null)} />
   if (direct === 'the_gioi') return <TheGioiHS onBack={() => setDirect(null)} />
@@ -977,6 +981,10 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
         ill: 'self_practice_target', emoji: '🚀', icon: '🚀', doodle: 'Từng bước một!', tone: 'purple',
         onClick: () => { setDuoiLoTrinhMon(htdMon); setBuCa(null); setDirect('duoi_lo_trinh') } }]
     : []
+  const theCardBaiTap: HomeCard[] = btTreo > 0
+    ? [{ id: 'bai_tap_giao', ten: 'Bài tập bổ trợ', nhom: 'hoc' as const, sub: `${btTreo} nhóm đang chờ em`, subMau: 'ton' as const, badge: btTreo, icon: '📚',
+        ...KIT_O.bai_tap_giao, onClick: () => setDirect('bai_tap_giao') }]
+    : []
   const theCardOnThi: HomeCard[] = monChon
     ? [{ id: 'on_thi_gk1', ten: 'Ôn thi giữa kì I', nhom: 'hoc' as const, sub: 'Đề cương · Đề thi các trường', subMau: 'xam' as const,
         ill: 'orange_documents', emoji: '📝', icon: '📝', doodle: 'Ôn kĩ, thi vững!', tone: 'orange' as const,
@@ -989,7 +997,7 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
             k.sapCo ? ['Sắp có', 'xam']
             : k.id === 'thanh_tuu' ? ['Xem giải thưởng của em', 'xam']
             : k.id === 'may_man' ? (maymanCoLuot ? ['Có 1 lượt quay!', 'ton'] : ['Chưa có lượt hôm nay', 'xam'])
-            : k.id === 'bai_tap_giao' ? ['Đang phát triển', 'xam']
+            : k.id === 'bai_tap_giao' ? ['Nhóm bài thầy cô giao em luyện thêm', 'xam']   // 04/12 màn thật (spec-luyen-de §6.4); số nhóm treo trên ô: đợt 3 (bộ ô lớp luyện đề)
             : k.id === 'tu_luyen' ? [HOC_TAP ? 'Cùng BK chinh phục thế giới' : 'Luyện theo dạng yếu', 'xam']
             : k.id === 'thong_tin' ? ['Dạng đang yếu', 'xam']
             : k.id === 'muc_tieu' ? ['Tuần này em cần làm gì', 'xam']
@@ -1009,7 +1017,7 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
             ...khoaThieuKho(k.id),
             ...(oGami(k.id) ?? {}),
           } satisfies HomeCard
-        }), ...theCardHTD, ...theCardOnThi]
+        }), ...theCardHTD, ...theCardBaiTap, ...theCardOnThi]
       : [...KHU.filter((k) => !KHU_CHI_CAP1.has(k.id) && !anO.has(k.id)).map((k) => {
           const sapCo = !k.loai && !k.direct
           const ds = k.loai ? cuaKhu(k.id) : []
@@ -1028,7 +1036,7 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
             ...khoaThieuKho(k.id),
             ...(oGami(k.id) ?? {}),
           } satisfies HomeCard
-        }), ...theCardHTD, ...theCardOnThi])
+        }), ...theCardHTD, ...theCardBaiTap, ...theCardOnThi])
     // Lớp 9–12: cùng danh sách ô (giữ nguyên chức năng từng khối), khác màn vẽ — HomeHS912 + skin tự chọn.
     if (nhom912 && giaoDien !== undefined) return <>{moiQuay}<MungMocChuoi c={moTN('chuoi') ? chuoi : null} hsId={hocSinhId} /><HomeHS912 giaoDien={giaoDien} macDinh={gdMacDinh} onDaLuu={setGiaoDien} data={duLieu912}
       hoTen={hoTen} maHS={maHS} lopMon={lopMon} anhUrl={anhUrl} onAnhChanged={setAnhUrl} chuaDoc={chuaDoc}

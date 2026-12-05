@@ -38,7 +38,7 @@ const LEAF_ICON: Record<string, string> = {
   viec: '✅', myplan: '🗂',
   // Vận hành
   buoihoc: '🗓', ops_report: '📣', prep: '🧹', phancong_ops: '🧑‍🤝‍🧑', hs: '🎒', lop: '🏫', tuyensinh: '🎚', test_dau_vao: '📝',
-  botro: '🩹', ds_bo_tro: '📋', qlcl_team: '🧭', phong_tk: '🧑‍💼', phong_hoc: '🚪', tu_qua: '🎁', su_kien: '🎉', hs_moi: '📋',
+  botro: '🩹', ds_bo_tro: '📋', bt_nhom_treo: '📚', qlcl_team: '🧭', phong_tk: '🧑‍💼', phong_hoc: '🚪', tu_qua: '🎁', su_kien: '🎉', hs_moi: '📋',
   // Gamification
   diemso: '📈', thanhtich: '🥇', quanlylevel: '🪜', chotxu: '🪙', tinh_nang: '🎛', traogiai: '🏆',
   // Học thuật

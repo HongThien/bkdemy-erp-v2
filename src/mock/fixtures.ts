@@ -85,6 +85,7 @@ export const adminLeaves: AdminLeaf[] = [
   { id: 'botro',       nhom: 'Vận hành',  ten: 'Bổ trợ',                       founderOnly: false },
   // 03/12 (bổ trợ theo NGÀY, spec-bo-tro §0b.5): lá riêng — Tổng · Sau giờ (L1) · Yếu (L2–L4) · Dashboard; lá 'botro' còn Bù · Đuổi · Ôn thi · lịch.
   { id: 'ds_bo_tro',   nhom: 'Vận hành',  ten: 'Danh sách bổ trợ',             founderOnly: false },
+  { id: 'bt_nhom_treo', nhom: 'Vận hành', ten: 'Bài tập bổ trợ (lớp luyện đề)', founderOnly: false }, // 04/12 spec-luyen-de §8: nhóm đang treo — trợ giảng xem lớp mình phụ trách
   // Vận hành Ops (BKDEMY_OPS_SPEC_DETAIL.md, 07-06): Report/Báo tan (Story 1+2) + Prep phòng (Story 3)
   // + Phân công ca trực (spine). ET (Story 4) GÁC LẠI, không có leaf ở đây.
   { id: 'ops_report',  nhom: 'Vận hành',  ten: 'Report & Báo tan',             founderOnly: false },

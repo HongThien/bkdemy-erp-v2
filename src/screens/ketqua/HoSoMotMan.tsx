@@ -15,6 +15,7 @@ import {
 import { ddmmVN, thuCuaNgay, ngayCuaTs, homNayVN, soNgayGiua } from '../../lib/tuan'
 import { nhoBen } from '../../lib/nho'
 import BoTroPopup from '../phongtk/BoTroPopup'
+import { huyNhomTreo, mauNgayTreo, CLS_NGAY_TREO, type NhomTreo } from '../../lib/baiTapBoTro'
 
 // Nhớ khối "Đạt" đang mở trên từng máy — chỉ lựa chọn, không dữ liệu (CLAUDE §2 React).
 const NHO = nhoBen<{ moDat: boolean }>('ho-so-hoc-tap', { moDat: false }, { luu: ['moDat'] })
@@ -148,7 +149,7 @@ export default function HoSoMotMan({ hsId, mon, onDoi }: { hsId: string; mon: st
           {n && <KhoiGhiChu n={n} hsId={hsId} mon={mon} onXong={sauGhiChu} />}
         </div>
         <div className="grid min-w-0 grid-cols-1 gap-3">
-          {n && <KhoiKeHoach n={n} x={x} hsId={hsId} mon={mon} onXong={sauKeHoach} />}
+          {n && (n.luyen_de ? <KhoiBaiTap n={n} x={x} hsId={hsId} mon={mon} onXong={sauKeHoach} /> : <KhoiKeHoach n={n} x={x} hsId={hsId} mon={mon} onXong={sauKeHoach} />)}
           {n && <KhoiLichSu n={n} hs={{ id: hsId, ten: x.hs.ho_ten }} mon={mon} />}
           <KhoiBuoi buoi={x.buoi} />
           <KhoiMT x={x} />
@@ -493,6 +494,92 @@ function KhoiKeHoach({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; 
         <BoTroPopup cheDo="chot" hs={{ id: hsId, ten: x.hs.ho_ten, lop: x.hs.lop }} mon={mon} dau={k ? { nhom: k.nhom, muc: k.muc, uu_tien: k.uu_tien, ghi_chu: k.ghi_chu } : null}
           onDong={() => setPopup(false)}
           onChot={(kq) => { setPopup(false); onXong(kq.kieu === 'sua' ? `Đã sửa — L${kq.muc}, hiệu lực ngay` : `Đã chốt L${kq.muc} — hiệu lực ngay`) }} />
+      )}
+    </The>
+  )
+}
+
+// ── ④b BÀI TẬP BỔ TRỢ ĐANG TREO (lớp giai đoạn luyện đề — spec-luyen-de §6, §10) ──
+// Thay "Kế hoạch đang triển khai": mỗi nhóm một dòng (ngày giao · số ngày treo · lần nhắc · em đã luyện gì). Không mức L, không ca.
+// Nhóm chỉ rời khi em nộp test (DB tự đóng) hoặc trưởng khối huỷ (bắt buộc lý do). Màu số ngày chỉ để nhìn (§8).
+function DongNhomTreo({ t, quyen, dang, onHuy }: { t: NhomTreo; quyen: boolean; dang: boolean; onHuy: (lyDo: string) => void }) {
+  const [mo, setMo] = useState(false)
+  const [lyDo, setLyDo] = useState('')
+  return (
+    <div className="rounded-xl border border-slate-100 bg-white px-3 py-2">
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="min-w-0 flex-1 text-[13.5px] font-medium text-slate-800">{t.ten}</span>
+        {t.lan > 1 && <span className="rounded-full bg-indigo-50 px-1.5 py-px text-[11px] font-semibold text-indigo-700">nhắc lại · lần {t.lan}</span>}
+        <span className={`rounded-full px-2 py-px text-[11.5px] font-semibold tabular-nums ${CLS_NGAY_TREO[mauNgayTreo(t.so_ngay)]}`}>{t.so_ngay} ngày</span>
+      </div>
+      <div className="mt-0.5 text-[12px] leading-relaxed text-slate-500">
+        {[`giao ${ddmmVN(ngayCua(t.giao_at))}${t.giao_ten ? ` · ${t.giao_ten}` : ''}`, `${t.dang.length} dạng`,
+          t.so_dang_da_luyen ? `đã luyện ${t.so_dang_da_luyen}/${t.dang.length} dạng (${t.luyen_dung}/${t.luyen_tra_loi} câu đúng)` : 'chưa luyện',
+          t.test ? `đang làm test (${t.test.tra_loi}/${t.test.so_cau} câu)` : null].filter(Boolean).join(' · ')}
+      </div>
+      {quyen && !mo && <button disabled={dang} onClick={() => setMo(true)} className="mt-1 text-[11.5px] font-medium text-rose-600 hover:underline disabled:opacity-40">Huỷ nhóm này…</button>}
+      {mo && (
+        <div className="mt-2 rounded-lg bg-rose-50/70 p-2.5">
+          <textarea value={lyDo} onChange={(e) => setLyDo(e.target.value)} rows={2} placeholder="Lý do huỷ (bắt buộc — ví dụ: giao nhầm nhóm)…"
+            className="w-full resize-none rounded-lg border border-rose-200 bg-white px-2.5 py-1.5 text-[13px] outline-none focus:border-rose-400" />
+          <div className="mt-1.5 flex justify-end gap-2">
+            <button onClick={() => { setMo(false); setLyDo('') }} className={NUT}>Thôi</button>
+            <button disabled={dang || lyDo.trim() === ''} onClick={() => onHuy(lyDo)} className={NUT_DO}>Xác nhận huỷ</button>
+          </div>
+        </div>
+      )}
+    </div>
+  )
+}
+function KhoiBaiTap({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; hsId: string; mon: string; onXong: (tin: string) => void }) {
+  const bt = n.bai_tap ?? { treo: [], xong: [] }
+  const [popup, setPopup] = useState(false)
+  const [dang, setDang] = useState(false)
+  const [loi, setLoi] = useState<string | null>(null)
+  useEffect(() => { setPopup(false); setLoi(null) }, [hsId, mon])
+  async function lam(viec: () => Promise<unknown>, tin: string) {
+    setDang(true); setLoi(null)
+    try { await viec(); onXong(tin) } catch (e: any) { setLoi(e?.message ?? String(e)) } finally { setDang(false) }
+  }
+  const kl = n.ket_luan
+  const coTreo = bt.treo.length > 0
+  return (
+    <The className="border-l-4 border-indigo-400">
+      <Tieu phu="tự làm trên app · rời khi em nộp test">Bài tập bổ trợ đang treo{coTreo ? ` · ${bt.treo.length}` : ''}</Tieu>
+      {!coTreo ? <div className="text-[14px] text-slate-500">Không có nhóm nào đang treo.</div> : (
+        <div className="space-y-1.5">
+          {bt.treo.map((t) => <DongNhomTreo key={t.id} t={t} quyen={n.quyen_chot} dang={dang} onHuy={(ly) => lam(() => huyNhomTreo(t.id, ly), `Đã huỷ nhóm ${t.ten}`)} />)}
+        </div>
+      )}
+      {bt.xong.length > 0 && (
+        <div className="mt-2.5 text-[12px] leading-relaxed text-slate-500">
+          <span className="font-medium text-slate-600">Đã xong 14 ngày: </span>
+          {bt.xong.map((v, i) => <span key={v.id}>{i ? ' · ' : ''}{v.ten} — {v.dong_kieu === 'test' ? `test ${v.test_dung ?? 0}/${v.test_tong ?? 0} sau ${v.so_ngay} ngày` : <span className="text-rose-700">huỷ: {v.dong_ly_do}</span>}</span>)}
+        </div>
+      )}
+
+      {/* KẾT LUẬN HÔM NAY */}
+      <div className="mt-3.5 border-t border-slate-100 pt-3">
+        <div className="mb-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12.5px]">
+          <span className="font-medium text-slate-700">Kết luận hôm nay</span>
+          {n.moi_tu ? <span className="text-amber-700">có hoạt động mới từ {ddmmVN(n.moi_tu)} — chưa có kết luận</span>
+            : kl?.hom_nay ? <span className="text-emerald-700">✓ {gioCua(kl.at)} — {kl.kieu === 'chot' ? 'Giao bài tập bổ trợ' : TEN_KET_LUAN[kl.kieu]}{kl.nguoi ? ` · ${kl.nguoi}` : ''}</span>
+              : <span className="text-slate-400">{kl ? `lần gần nhất ${ddmmVN(ngayCua(kl.at))}; chưa có gì mới` : 'chưa có hoạt động mới'}</span>}
+        </div>
+        {!n.quyen_chot ? <p className="text-[12.5px] text-slate-400">Chỉ trưởng khối {n.khoi ?? ''} môn {mon} (hoặc trưởng bộ môn) kết luận và giao bài tập bổ trợ.</p> : (
+          <div className="flex flex-wrap gap-2">
+            {coTreo
+              ? <button disabled={dang} onClick={() => lam(() => ketLuanBoTro(hsId, mon, 'giu'), 'Đã kết luận: giữ nguyên')} className={NUT}>Giữ nguyên</button>
+              : <button disabled={dang} onClick={() => lam(() => ketLuanBoTro(hsId, mon, 'khong_can'), 'Đã kết luận: không cần bổ trợ')} className={NUT}>Không cần bổ trợ</button>}
+            <button disabled={dang} onClick={() => setPopup(true)} className={NUT_CHINH}>Giao bài tập bổ trợ ▸</button>
+          </div>
+        )}
+        {loi && <p className="mt-2 rounded-lg bg-rose-50 px-3 py-1.5 text-[12.5px] text-rose-700">{loi}</p>}
+      </div>
+      {popup && (
+        <BoTroPopup cheDo="bai_tap" hs={{ id: hsId, ten: x.hs.ho_ten, lop: x.hs.lop }} mon={mon} treo={bt.treo.map((t) => ({ ma: t.ma, lan: t.lan }))}
+          onDong={() => setPopup(false)}
+          onGiao={(kq) => { setPopup(false); onXong([kq.moi && `giao ${kq.moi} nhóm`, kq.nhac_lai && `nhắc lại ${kq.nhac_lai} nhóm`].filter(Boolean).join(' · ') + ' — hiệu lực ngay') }} />
       )}
     </The>
   )

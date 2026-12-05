@@ -84,6 +84,7 @@ const BoTroHubScreen = lazyMan(() => import('./botro/BoTroHubScreen'))
 const moBoTroTab = (t: 'duoi') => import('./botro/BoTroHubScreen').then((m) => m.moBoTroTab(t))
 // 03/12 — lá "Danh sách bổ trợ" (bổ trợ theo ngày): Tổng · Sau giờ · Yếu · Dashboard; tách khỏi lá Bổ trợ (Bù · Đuổi · Ôn thi)
 const DanhSachBoTroScreen = lazyMan(() => import('./botro/DanhSachBoTroScreen'))
+const BaiTapBoTroTab = lazyMan(() => import('./botro/BaiTapBoTroTab'))
 const moSauGio = () => import('./botro/DanhSachBoTroScreen').then((m) => m.moDsBoTro('saugio'))
 const HieuSuatTAScreen = lazyMan(() => import('./dashboard/HieuSuatTAScreen')) // thay ChatLuongVanHanhScreen (outdate, CEO 08/10)
 const PhDangNhapScreen = lazyMan(() => import('./dashboard/PhDangNhapScreen'))
@@ -777,6 +778,7 @@ export default function NhanSuHome({ user }: { user: User }) {
       : staffLeaf === 'db_cuoicap' ? <DanhGiaCuoiCapScreen />
       : staffLeaf === 'db_theodoi_app' ? <BangLamBaiScreen />
       // 03/12: bổ trợ yếu + sau giờ nằm ở lá "Danh sách bổ trợ". Link cũ 'botroyeu:*' mở đúng tab tương ứng ở lá mới.
+      : staffLeaf === 'bt_nhom_treo' ? <BaiTapBoTroTab cuaToi onMoHoSo={(hs, mon) => { guiMoHoSo(hs, mon); setStaffLeaf('ho_so_hoc_tap') }} />
       : staffLeaf === 'ds_bo_tro' ? <DanhSachBoTroScreen onMoHoSo={(hs, mon) => { guiMoHoSo(hs, mon); setStaffLeaf('ho_so_hoc_tap') }} />
       : (staffLeaf === 'botroyeu' || staffLeaf === 'botroyeu:duyet') ? <DanhSachBoTroScreen mo={{ tab: 'tong' }} onMoHoSo={(hs, mon) => { guiMoHoSo(hs, mon); setStaffLeaf('ho_so_hoc_tap') }} />
       : staffLeaf === 'botroyeu:noidung' ? <DanhSachBoTroScreen mo={{ tab: 'yeu', yeu: 'noidung' }} />
