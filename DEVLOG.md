@@ -83140,3 +83140,4 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ### 05/12 — Sổ tay K9 bản xem thử: hình bên PHẢI, chữ bên TRÁI (Thùy)
 - Làm: `kho-rules/dai/lo/k9-so-tay-hk1/xem.mjs` — `[HÌNH]` đứng ngay trước một khung (đề bài / câu kèm gợi ý giải / phương pháp) thì ghép thành một hàng 2 cột: chữ trái, hình phải (40%, dính khi cuộn). Màn hẹp ≤ 640px xếp chồng, hình lên trên. Hình không có khung theo sau thì vẫn đứng giữa như cũ.
 - Dựng lại reports/so-tay-hinh-nang-cao-k9-m9.html · -m2t.html · so-tay-k9-day-du.html (0 công thức lỗi). Bản PDF CHƯA đổi bố cục — chờ Thùy xem HTML.
+- Sửa theo Thùy (cùng ngày): khung ĐỀ BÀI và khung CÂU full dòng; chỉ phần LỜI GIẢI chia đôi với hình (giải trái, hình phải). Hình của đề bài ghép với lời giải câu ngay sau. Hình trước khung lý thuyết (Phần 1–4) vẫn ghép ngang với khung đó.

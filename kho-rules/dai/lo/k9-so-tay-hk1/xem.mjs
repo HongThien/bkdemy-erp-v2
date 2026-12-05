@@ -25,9 +25,12 @@ const esc = (s) => s.split(DOLA).map((p, i) => {
 
 const THE = { '##PP': ['pp', 'Phương pháp'], '##VD': ['vd', 'Ví dụ'], '##TC': ['tc', 'Kiến thức cần nhớ'], '##CY': ['cy', 'Chú ý'], '##NX': ['nx', 'Nhận xét'] }
 let html = '', soVd = 0
-// Thùy 05/12: HÌNH BÊN PHẢI — chữ (đề bài / câu + gợi ý giải) BÊN TRÁI, đặt ngang nhau. Hình đứng ngay trước một khung ⇒ giữ lại, ghép với khung đó.
+// Thùy 05/12: chỉ HÌNH và LỜI GIẢI chia đôi (giải trái, hình phải); khung ĐỀ BÀI và khung CÂU vẫn full dòng.
+// Hình đứng trước "Đề bài" ⇒ đề full dòng, hình giữ lại ghép với lời giải câu kế tiếp. Hình đứng trước một câu ⇒ câu full dòng, hình ghép với lời giải của câu.
+// Hình đứng trước khung lý thuyết (##TC khác "Đề bài", ##PP) ⇒ vẫn ghép ngang với khung đó.
 let hinhCho = null
 const ra = (khoiHtml) => { if (hinhCho) { html += `<div class="hang"><div class="trai">${khoiHtml}</div><div class="phai">${hinhCho}</div></div>`; hinhCho = null } else html += khoiHtml }
+const raGiai = (giaiHtml) => { if (hinhCho) { html += `<div class="hang"><div class="trai">${giaiHtml}</div><div class="phai">${hinhCho}</div></div>`; hinhCho = null } else html += giaiHtml }
 const xaHinh = () => { if (hinhCho) { html += `<div class="hinh">${hinhCho}</div>`; hinhCho = null } }
 const thieuThe = []
 for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean)) {
@@ -49,8 +52,10 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
     const i = than.findIndex((l) => /^Bài giải:/.test(l))
     if (i < 0) thieuThe.push('Ví dụ thiếu "Bài giải": ' + than[0].slice(0, 50))
     const de = i < 0 ? than : than.slice(0, i), giai = i < 0 ? [] : than.slice(i + 1)
-    ra(`<div class="khoi vd"><span class="tag">Câu ${soVd}</span>${de.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
-      + `<p class="bg">Bài giải:</p>${giai.map((l) => `<p>${esc(l)}</p>`).join('')}`)
+    html += `<div class="khoi vd"><span class="tag">Câu ${soVd}</span>${de.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
+    raGiai(`<p class="bg">Bài giải:</p>${giai.map((l) => `<p>${esc(l)}</p>`).join('')}`)
+  } else if (cls === 'tc' && tieuDe === 'Đề bài') {
+    html += `<div class="khoi tc"><span class="tag">Đề bài</span>${than.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
   } else {
     ra(`<div class="khoi ${cls}"><span class="tag">${esc(tieuDe || nhan)}</span>${than.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`)
   }
@@ -79,7 +84,7 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 /* Hình phải – chữ trái (Thùy 05/12). Màn hẹp (điện thoại) thì xếp chồng: hình trên, chữ dưới. */
 .hang{display:grid;grid-template-columns:minmax(0,1fr) 40%;gap:18px;align-items:start;margin:12px 0}
 .hang .phai{position:sticky;top:12px;padding-top:14px}.hang .phai svg{width:100%;height:auto}
-.hang .trai>.khoi:first-child{margin-top:12px}
+.hang .trai>.khoi:first-child{margin-top:12px}.hang .trai>.bg:first-child{margin-top:0}.hang .phai{padding-top:4px}
 @media (max-width:640px){.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
 p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1.02em}
 </style></head><body>
