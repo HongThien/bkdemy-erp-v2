@@ -3,6 +3,7 @@
 > Thùy chốt 17/10: người duyệt bấm **✎ Cần sửa** ở bất kỳ màn duyệt kho nào, ghi *sai ở khâu nào + cần sửa thế nào*.
 > Hệ thống lưu lại; Claude tự lấy việc và sửa — **không cần nhân sự gửi qua Thùy rồi Thùy gửi qua Claude nữa**.
 > Chạy theo **lịch mỗi tối** và **khi Thùy gọi** ("sửa theo nhận xét").
+> **Lịch:** tác vụ lịch của app Claude `sua-kho-theo-nhan-xet` (22:00 mỗi ngày, máy Thùy, thư mục repo; lời dặn ở `C:\Users\WBPC\.claude\scheduled-tasks\sua-kho-theo-nhan-xet\SKILL.md`, viết lại 05/12 cho cả báo sai + tag). **Phải để chế độ quyền Auto** — 17/10–05/12 tác vụ chạy 44 lượt mà 0 nhận xét được xử lý: lượt nào cũng dừng ở lệnh Bash đầu tiên vì chờ người bấm cho phép.
 
 ## Dữ liệu (mig `202610171123`)
 
