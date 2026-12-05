@@ -59,6 +59,8 @@ h3{break-after:avoid;font-family:${SANS};font-size:12.5pt;font-weight:800;color:
 /* Hình đi liền câu đứng sau nó; tiêu đề bài toán + khung đề không đứng trơ cuối trang. */
 .hinh{break-after:avoid}.khoi.tc{break-after:avoid}
 .bg{break-after:avoid}
+/* Hình chèn góc trên phải lời giải (Thùy 05/12): không cắt hình qua trang; câu dính với lời giải; hình lý thuyết không sticky khi in */
+.hinh-phai{break-inside:avoid;width:42%}.cau,.dau-bai{break-inside:avoid}.dau-bai .khoi.tc{break-after:auto}.hang .phai{position:static}.hang{break-inside:avoid}
 p,li{overflow:visible}
 `
 const GOC = '<style>#header,#footer{padding:0!important;margin:0!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>'

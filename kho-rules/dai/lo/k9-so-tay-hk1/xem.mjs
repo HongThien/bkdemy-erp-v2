@@ -33,12 +33,14 @@ const ra = (khoiHtml) => { if (hinhCho) { html += `<div class="hang"><div class=
 // Hình CHÈN GÓC TRÊN BÊN PHẢI lời giải (float): lời giải dài hơn hình thì phần dưới hình chạy full dòng như thường (Thùy 05/12).
 const raGiai = (giaiHtml) => { if (hinhCho) { html += `<div class="giai"><div class="hinh-phai">${hinhCho}</div>${giaiHtml}</div>`; hinhCho = null } else html += giaiHtml }
 const xaHinh = () => { if (hinhCho) { html += `<div class="hinh">${hinhCho}</div>`; hinhCho = null } }
+// Bản in: tiêu đề bài toán (### ) + Đề bài + câu đầu tiên gói trong .dau-bai — không để tiêu đề / đề / khung câu đứng trơ cuối trang.
+let viTriH3 = -1, choDongDauBai = false
 const thieuThe = []
 for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean)) {
   const dong = doan.split('\n')
   // Thùy 05/12: khung ##VD gọi là "Câu", số đếm NỐI TIẾP cả sổ tay — không đếm lại khi sang phần / mục mới.
   if (doan.startsWith('# ')) { xaHinh(); html += `<h1>${esc(doan.slice(2))}</h1>`; continue }
-  if (doan.startsWith('### ')) { xaHinh(); html += `<h3>${esc(doan.slice(4))}</h3>`; continue }
+  if (doan.startsWith('### ')) { xaHinh(); viTriH3 = html.length; html += `<h3>${esc(doan.slice(4))}</h3>`; continue }
   const mh = doan.match(/^\[HÌNH: ([a-z0-9-]+)\]/)
   if (mh) { xaHinh(); hinhCho = HINH[mh[1]] ?? '(thiếu hình ' + mh[1] + ')'; continue }
   const ky = Object.keys(THE).find((k) => dong[0].startsWith(k))
@@ -53,9 +55,13 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
     const i = than.findIndex((l) => /^Bài giải:/.test(l))
     if (i < 0) thieuThe.push('Ví dụ thiếu "Bài giải": ' + than[0].slice(0, 50))
     const de = i < 0 ? than : than.slice(0, i), giai = i < 0 ? [] : than.slice(i + 1)
-    html += `<div class="khoi vd"><span class="tag">Câu ${soVd}</span>${de.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
+    // Một câu = khung câu + lời giải gói trong .cau (bản in giữ cả câu trên một trang).
+    html += `<div class="cau"><div class="khoi vd"><span class="tag">Câu ${soVd}</span>${de.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
     raGiai(`<p class="bg">Bài giải:</p>${giai.map((l) => `<p>${esc(l)}</p>`).join('')}`)
+    html += '</div>'
+    if (choDongDauBai) { html += '</div>'; choDongDauBai = false }
   } else if (cls === 'tc' && tieuDe === 'Đề bài') {
+    if (viTriH3 >= 0 && !choDongDauBai) { html = html.slice(0, viTriH3) + '<div class="dau-bai">' + html.slice(viTriH3); choDongDauBai = true }
     html += `<div class="khoi tc"><span class="tag">Đề bài</span>${than.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
   } else {
     ra(`<div class="khoi ${cls}"><span class="tag">${esc(tieuDe || nhan)}</span>${than.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`)
