@@ -278,7 +278,9 @@ function GiaiDoanNut({ lop, onDoi }: { lop: Lop; onDoi: (g: GiaiDoanLop) => void
 Bài đã giao trước đó giữ nguyên.`
       : `Chuyển lớp ${lop.ten_lop} sang GIAI ĐOẠN LUYỆN ĐỀ?
 
-Từ lúc này, giao đề "Trên lớp" cho lớp là học sinh làm cả đề trên app (có đồng hồ, máy chấm, nộp xong thấy đáp án, tính như bài test); buổi luyện đề không cần ET.`)) return
+Từ lúc này, giao đề "Trên lớp" cho lớp là học sinh làm cả đề trên app (có đồng hồ, máy chấm, nộp xong thấy đáp án, tính như bài test); buổi luyện đề không cần ET.
+
+Bổ trợ của lớp chuyển sang BÀI TẬP TỰ LÀM: các đề xuất bổ trợ xếp ca (nháp / chờ duyệt / bị trả lại) của học sinh lớp này sẽ được ĐÓNG (ghi lý do, không xoá). Đề xuất đã duyệt giữ nguyên.`)) return
     setBusy(true); setLoi(null)
     try { await datGiaiDoanLop(lop.id, moi); onDoi(moi) } catch (e: any) { setLoi(e.message ?? String(e)) } finally { setBusy(false) }
   }
