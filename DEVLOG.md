@@ -83122,3 +83122,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ## 05/12 — K7: rà 682 đề xuất mức cao (chưa ghi)
 - Rà mù 140 câu trùng 139 (máy so máy); chạy thử duyệt cao ROLLBACK đủ 682; trang `kho-rules/dai/k7-de-xuat-dang-duyet.html`.
 - Sai sót của Claude ở lượt nạp 969 câu: gán thẳng mức cao khi mẫu chỉ đạt 88 % (ngưỡng spec §3.4 ≥ 97 %) mà không nêu ngưỡng lúc xin phép.
+
+## 05/12 (12:26) — Sổ tay K9 câu 13 (Bài toán 13): cách giải ngắn của Thùy + sửa bộ đặt tên điểm đặt tên quá xa điểm
+- **Lời giải mới (Thùy):** CP/BD = MP/MB (Thales △MBD) = HQ/HB (Thales △BMH, PQ ∥ MH) và HQ/HB = CQ/BD vì △CHQ ∽ △DHB (g.g: ∠CQH = ∠DBH = 90°, ∠CHQ = ∠DHB do HB phân giác ∠CHD) ⇒ CP = CQ. Bỏ điểm phụ G và tính chất phân giác. Hình câu: bỏ G, giữ HC, HD đỏ, thêm góc vuông tại Q và B. Kiểm toạ độ đủ bước trên 6 vị trí của M (cả Q nằm giữa H, B; P giữa M, B).
+- **Sai ở bộ đặt tên (`nhan_khong_de.mjs`):** coi chấm của CHÍNH điểm là vật cản lề 3,5 px ⇒ mọi chỗ sát điểm bị loại, tên C bị đẩy xa ~37 px (Thùy: "tên điểm C cách vị trí điểm C quá xa"). Sửa: chỉ cấm chữ đè lên chấm của nó; thử khoảng cách 2 → 34 px, 32 hướng, gần trước. `kiemSvg` chỉ báo chấm nằm TRONG khung chữ. 32 hình sổ tay không đè; tên xa điểm nhất còn ~24–26 px (M, I ở hai hình câu A, I, E — chỗ rất chật).

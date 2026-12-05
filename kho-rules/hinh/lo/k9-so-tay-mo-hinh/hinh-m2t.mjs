@@ -85,10 +85,10 @@ export const HINH_M2T = {
   'm2t-bt11': hinh(diemI, vuongH, ADvaC, (h) => { h.doan(H, C).doan(H, D).doan(O, D) }),
   // Bài toán 12: + CH cắt (O) tại E; nối DE.
   'm2t-bt12': hinh(diemI, vuongH, ADvaCgon, (h, ghi) => { h.doan(C, E12).doan(D, E12); h.diem(E12, 'E', { huong: 120 }); ghi(E12) }),
-  // Bài toán 13 (một câu — chỉ hình của câu): qua C kẻ song song với BD cắt MB, AB tại P, Q; vẽ thêm G = MD ∩ AB, nối HC, HD.
+  // Bài toán 13 (một câu — chỉ hình của câu): qua C kẻ song song với BD cắt MB, AB tại P, Q; nối HC, HD (△CHQ ∽ △DHB, cách giải Thùy 05/12).
   'm2t-bt13-c1': hinh(diemI, vuongH, ADvaCgon, (h, ghi) => {
     h.doan(B, D).doan(P13, Q13); h.diem(P13, 'P', { huong: -60 }).diem(Q13, 'Q', { huong: 180 }); ghi(P13, Q13)
-    h.doan(H, C, { mau: DO, dut: true }).doan(H, D, { mau: DO, dut: true }); h.diem(G13, 'G', { mau: DO, huong: 200 }); ghi(G13)
+    h.doan(H, C, { mau: DO, dut: true }).doan(H, D, { mau: DO, dut: true }); vuong(h, Q13, H, C, DO); vuong(h, B, H, D, DO)
   }),
   // Bài toán 14 (một câu): F trung điểm BD, OF cắt MB tại P; qua O kẻ ⊥ MD cắt AB tại Q. Vẽ thêm N = OQ ∩ MD, nối DP, DQ.
   'm2t-bt14-c1': hinh(diemI, vuongH, ADvaCgon, (h, ghi) => {

@@ -147,12 +147,11 @@ Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $
 ##VD
 Chứng minh $C$ là trung điểm của $PQ$.
 Bài giải:
-Gọi $G$ là giao điểm của $MD$ và $AB$.
-Tam giác $MBD$ có $PC\parallel BD$: $\dfrac{PC}{BD}=\dfrac{MC}{MD}$. Tam giác $GBD$ có $CQ\parallel BD$: $\dfrac{CQ}{BD}=\dfrac{GC}{GD}$.
-Như Bài toán 11: $HG$ là tia phân giác của $\widehat{CHD}$, nên $\dfrac{GC}{GD}=\dfrac{HC}{HD}$ (tính chất đường phân giác).
-Cũng từ Bài toán 11: $\triangle MCH\backsim\triangle MOD$ cho $HC=\dfrac{OD\cdot MC}{MO}$; $\triangle OHD\backsim\triangle ODM$ cho $HD=\dfrac{OD\cdot MD}{OM}$.
-Chia vế: $\dfrac{HC}{HD}=\dfrac{MC}{MD}$.
-Suy ra $\dfrac{PC}{BD}=\dfrac{CQ}{BD}$, tức là $PC=CQ$.
+Tam giác $MBD$ có $CP\parallel BD$, theo hệ quả định lí Thales: $\dfrac{CP}{BD}=\dfrac{MP}{MB}$.
+$PQ\parallel BD\parallel MH$ (vì $BD\parallel MO$), trong tam giác $BMH$: $\dfrac{MP}{MB}=\dfrac{HQ}{HB}$.
+Như Bài toán 11: $HB$ là tia phân giác của $\widehat{CHD}$, nên $\widehat{CHQ}=\widehat{DHB}$.
+$CQ\perp AB$ (vì $CQ\parallel BD$, $BD\perp AB$) nên $\widehat{CQH}=\widehat{DBH}=90^\circ$; do đó $\triangle CHQ\backsim\triangle DHB$ (g.g), suy ra $\dfrac{HQ}{HB}=\dfrac{CQ}{DB}$.
+Từ đó $\dfrac{CP}{BD}=\dfrac{MP}{MB}=\dfrac{HQ}{HB}=\dfrac{CQ}{BD}$, nên $CP=CQ$.
 Vậy $C$ là trung điểm của $PQ$.
 
 ### 7.7. Bài toán 14

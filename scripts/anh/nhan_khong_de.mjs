@@ -77,22 +77,25 @@ export function boHinh({ mau = '#1f3a5f', co = 15 } = {}) {
     svg(khung, rong, tam) {
       const [vx, vy, vw, vh] = khung
       const daDat = [], chu = []
-      const vatCan = (k) => doanHoc.some(([a, b]) => doanCatKhung(a, b, k)) || diemHoc.some((d) => trongKhung(d, { x0: k.x0 - 3.5, y0: k.y0 - 3.5, x1: k.x1 + 3.5, y1: k.y1 + 3.5 })) || daDat.some((o) => khungChong(o, k))
+      // Chấm của CHÍNH điểm được đặt tên: chỉ cấm chữ đè lên chấm (lề 1 px), không cấm đứng sát — bản đầu coi nó là vật cản lề 3,5 px
+      // nên mọi chỗ sát điểm bị loại, tên bị đẩy xa (Thùy 05/12: "tên điểm C cách vị trí điểm C quá xa").
+      const vatCan = (k, p) => doanHoc.some(([a, b]) => doanCatKhung(a, b, k)) || trongKhung(p, { x0: k.x0 - 1, y0: k.y0 - 1, x1: k.x1 + 1, y1: k.y1 + 1 })
+        || diemHoc.some((d) => (d[0] !== p[0] || d[1] !== p[1]) && trongKhung(d, { x0: k.x0 - 3.5, y0: k.y0 - 3.5, x1: k.x1 + 3.5, y1: k.y1 + 3.5 })) || daDat.some((o) => khungChong(o, k))
       const trongHinh = (k) => k.x0 >= vx + 1 && k.y0 >= vy + 1 && k.x1 <= vx + vw - 1 && k.y1 <= vy + vh - 1
       for (const n of nhan) {
         const w = BE_RONG(n.ten, co), hc = co * 0.9
         const goc0 = n.huong != null ? n.huong * Math.PI / 180
           : Math.atan2(-(n.p[1] - tam[1]), n.p[0] - tam[0]) || -Math.PI / 2
         let tot = null, itNhat = null
-        outer: for (const kc of [5, 9, 14, 20, 27, 34]) {
-          for (let i = 0; i < 16; i++) {
-            const lech = Math.ceil(i / 2) * (i % 2 ? 1 : -1) * Math.PI / 8   // 0, +22,5°, −22,5°, +45°…
+        outer: for (const kc of [2, 4, 6, 8, 11, 14, 18, 23, 28, 34]) { // ưu tiên chỗ GẦN điểm nhất, rồi mới tới hướng
+          for (let i = 0; i < 32; i++) {
+            const lech = Math.ceil(i / 2) * (i % 2 ? 1 : -1) * Math.PI / 16   // 0, +11,25°, −11,25°, +22,5°…
             const g = goc0 + lech, u = [Math.cos(g), -Math.sin(g)]
             const cx = n.p[0] + u[0] * (kc + w / 2 * Math.abs(u[0]) + 1), cy = n.p[1] + u[1] * (kc + hc / 2 * Math.abs(u[1]) + 1)
             const x = cx - w / 2, y = cy + hc / 2 - co * 0.18
             const k = khungChu(x, y, n.ten, co)
             if (!trongHinh(k)) continue
-            if (!vatCan(k)) { tot = { x, y, k }; break outer }
+            if (!vatCan(k, n.p)) { tot = { x, y, k }; break outer }
             if (!itNhat) itNhat = { x, y, k }
           }
         }
@@ -144,7 +147,7 @@ export function kiemSvg(svg) {
   const loi = []
   for (const c of chu) {
     const cat = doan.filter(([a, b]) => doanCatKhung(a, b, c.k, 0.5)).length
-    const cham = diem.filter((d) => trongKhung(d, { x0: c.k.x0 - 2, y0: c.k.y0 - 2, x1: c.k.x1 + 2, y1: c.k.y1 + 2 })).length
+    const cham = diem.filter((d) => trongKhung(d, c.k)).length
     const chong = chu.filter((o) => o !== c && khungChong(o.k, c.k, 0)).length
     if (cat || cham || chong) loi.push(`"${c.t}": ${cat ? `cắt ${cat} đoạn` : ''}${cham ? ` chạm ${cham} điểm` : ''}${chong ? ` chồng ${chong} tên` : ''}`.trim())
   }
