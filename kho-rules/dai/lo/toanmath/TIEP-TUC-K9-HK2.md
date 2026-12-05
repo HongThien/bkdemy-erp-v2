@@ -61,6 +61,8 @@ Thay `TIEP-TUC-K9-GKII.md` (cũ, tạm dừng 21/11). Luật: `spec-giai-bai.md`
 - **Đính chính các mục THIẾU DẠNG ghi ở B120/B121 phía trên:** phần lớn KHÔNG phải bản đồ thiếu — Thùy đã chốt 30/11 chỉ giữ dạng có trong đề thi và bỏ nhận biết / tổng–tích / nhẩm nghiệm / tính Δ / phân tích nhân tử. Đừng đề xuất lại; đầu brief B121 có liệt kê các kiểu đó là "bản đồ thiếu" là SAI, lượt sách sau bỏ đoạn ấy.
 - Đề xuất: A mở 5 dạng (38 câu: lập PT hình–diện tích, đường chéo, chia đều số xe/dãy ghế, bài về số, số giao điểm (P)–(d) theo m) · B xếp 29 câu vào NDB03684 / NDB03675 / NDB00729 (nới mô tả) · C 53 câu không xếp dạng · D 8 câu đang được đề xuất vào dạng lập HỆ cần phân lại nếu chốt A.
 
+- **ĐÃ GHI BẢN ĐỒ (05/12, Thùy: "Thêm cả 5 dạng")** bằng `scripts/kho/bdm-k9-hsbac2-dung.mjs`: nhóm `NNB02441` Bài toán Hình học (`NDB04113` diện tích · `NDB04114` đường chéo) · `NNB02442` Chia đều (`NDB04115`) · `NNB02443` Về Số (`NDB04116`) — cả ba ở chủ đề 2 `NCD00159` › `NCH00308`; `NNB02332` thêm `NDB04117` (số giao điểm theo m). Mỗi dạng đã có mô tả nhận biết; **CHƯA có lý thuyết / ví dụ**; **CHƯA đề xuất / gán câu nào vào 5 dạng** (38 câu mục A vẫn chưa có dạng); mục B, C, D chưa làm (chờ Thùy). Trước lượt soạn K9 sau phải dựng lại mục lục bản đồ trong `bk-kho-lam-viec/de-thi/toanmath/_ban-do-k9/`.
+
 ## Bài học (còn hiệu lực)
 - **Lời giao cho trạm không được chép luật khối khác:** 27/11 mình chép "dấu nhân là dấu chấm" từ K7 sang lời giao K9 (K9 dùng `\cdot`); các trạm kiểm nhận ra nhờ đối chiếu spec dòng 336 + cổng. Luật chỉ ở spec/brief.
 - `chuan-bi-batch.mjs`, `ds-de-*.mjs`: poppler msys không mở được đường dẫn có chữ có dấu ("Thi thử vào 10", "Đề thi") ⇒ chép sang đường dẫn ASCII trước `pdfinfo` / `pdftotext` (`ds-de-k9.mjs` đã làm).
