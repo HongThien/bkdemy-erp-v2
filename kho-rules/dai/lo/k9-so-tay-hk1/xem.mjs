@@ -7,7 +7,11 @@ import katex from 'katex'
 import { HINH } from './hinh.mjs'
 
 const thuMuc = dirname(fileURLToPath(import.meta.url))
-const nguon = readFileSync(join(thuMuc, 'so-tay-hk1.md'), 'utf8').replace(/\r\n/g, '\n')
+// Tham số tuỳ chọn: <file nguồn .md trong thư mục này> <tên file ở reports/> — mặc định là sổ tay HK1 (4 phần cơ bản).
+// Vd phần nâng cao: node kho-rules/dai/lo/k9-so-tay-hk1/xem.mjs nang-cao-dai.md so-tay-nang-cao-dai-k9.html
+const FILE_NGUON = process.argv[2] ?? 'so-tay-hk1.md'
+const FILE_RA = process.argv[3] ?? 'so-tay-hk1-k9.html'
+const nguon = readFileSync(join(thuMuc, FILE_NGUON), 'utf8').replace(/\r\n/g, '\n')
 const escTho = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 // Công thức dựng SẴN lúc build (khung xem file của app không chạy script). Phân số hiện cỡ lớn như MathText của app.
 const loiCt = []
@@ -70,7 +74,7 @@ p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1.02em}
 <div class="bia"><b>SỔ TAY KIẾN THỨC HỌC KÌ 1</b><span>Toán 9 · bản xem thử (chưa ghi vào hệ thống)</span></div>
 ${html}
 </body></html>`
-writeFileSync(join(thuMuc, 'so-tay-hk1.html'), trang, 'utf8')
+writeFileSync(join(thuMuc, FILE_NGUON.replace(/\.md$/, '.html')), trang, 'utf8')
 // Bản thứ hai ở reports/ để mở qua máy chủ xem thử 'reports' (cổng 5291) — khung xem file không mở được file lớn.
-writeFileSync(join(thuMuc, '../../../../reports/so-tay-hk1-k9.html'), trang, 'utf8')
-console.log('Đã dựng so-tay-hk1.html —', (nguon.match(/^##VD/gm) || []).length, 'ví dụ,', (nguon.match(/^### /gm) || []).length, 'mục,', loiCt.length, 'công thức lỗi')
+writeFileSync(join(thuMuc, '../../../../reports/' + FILE_RA), trang, 'utf8')
+console.log('Đã dựng', FILE_RA, '—', (nguon.match(/^##VD/gm) || []).length, 'ví dụ,', (nguon.match(/^### /gm) || []).length, 'mục,', loiCt.length, 'công thức lỗi')
