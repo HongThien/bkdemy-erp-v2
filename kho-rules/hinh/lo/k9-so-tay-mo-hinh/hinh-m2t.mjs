@@ -6,10 +6,11 @@
 import { boHinh } from '../../../../scripts/anh/nhan_khong_de.mjs'
 
 const R = 100, O = [130, 170], OM = 1.75 * R
-const M = [O[0] + OM, O[1]]
+// Thùy 05/12: M ở BÊN TRÁI, đường tròn bên phải.
+const M = [O[0] - OM, O[1]]
 const cs = R / OM, sn = Math.sqrt(1 - cs * cs)
-const A = [O[0] + R * cs, O[1] - R * sn], B = [O[0] + R * cs, O[1] + R * sn]
-const H = [A[0], O[1]], I = [O[0] + R, O[1]], J = [O[0] - R, O[1]]
+const A = [O[0] - R * cs, O[1] - R * sn], B = [O[0] - R * cs, O[1] + R * sn]
+const H = [A[0], O[1]], I = [O[0] - R, O[1]], J = [O[0] + R, O[1]]
 const D = [2 * O[0] - A[0], 2 * O[1] - A[1]]
 const sub = (p, q) => [p[0] - q[0], p[1] - q[1]], dot = (u, v) => u[0] * v[0] + u[1] * v[1]
 const giua = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]
@@ -46,9 +47,11 @@ const gach = (h, p, q, n, mau = XANH) => {
   }
 }
 
+// Hướng gợi ý tên điểm trong file viết theo bản cũ (M bên phải) ⇒ lật ngang khi M sang trái: góc h thành 180° − h.
+const latNgang = (h) => { const d0 = h.diem, t0 = h.ten; h.diem = (p, ten, o = {}) => d0(p, ten, o.huong == null ? o : { ...o, huong: 180 - o.huong }); h.ten = (p, ten, o = {}) => t0(p, ten, o.huong == null ? o : { ...o, huong: 180 - o.huong }); return h }
 // Dựng: đường tròn, hai tiếp tuyến, AB, OM; các lớp thêm vào; tên A, B, O, M, H cuối cùng. Khung = bao các điểm + lề.
 function hinh(...lop) {
-  const h = boHinh({ mau: XANH }), diemDung = [O, M, A, B, H, [O[0] - R, O[1] - R], [O[0] - R, O[1] + R]]
+  const h = latNgang(boHinh({ mau: XANH })), diemDung = [O, M, A, B, H, [O[0] - R, O[1] - R], [O[0] + R, O[1] + R]]   // ôm trọn đường tròn
   const ghi = (...ps) => diemDung.push(...ps)
   h.duongTron(O, R, { day: 2 })
   h.doan(M, A, { day: 2 }).doan(M, B, { day: 2 }).doan(A, B).doan(O, M).doan(O, A).doan(O, B)

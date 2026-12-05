@@ -83107,3 +83107,6 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sửa đề theo Thùy:** "CH cắt (O) tại E, chứng minh DE ∥ BC" SAI (kiểm toạ độ: E đối xứng D qua OM) ⇒ **DE ∥ AB**, Thùy xác nhận.
 - **Hướng giải tự chọn (không Cô-si, không góc tạo bởi tiếp tuyến và dây):** AI phân giác qua tam giác cân OAI + góc phụ; MI·OA = IH·MO qua tính chất phân giác + AH/AM = OA/OM; MI·HJ = MJ·HI qua OH·OM = R²; K trung điểm BE qua N = DB ∩ MA (M trung điểm AN); HB phân giác ∠CHD qua △MCH ∽ △MOD và △OHD ∽ △ODM; DE ∥ AB qua D' đối xứng D qua OM; C trung điểm PQ qua G = MD ∩ AB + phân giác + HC/HD = MC/MD; P trung điểm DQ qua N = OQ ∩ MD, ON·OQ = OD² ⇒ QD tiếp tuyến, tam giác PBQ cân.
 - **Kiểm:** mọi bước trung gian (cả thứ tự điểm) đúng bằng toạ độ trên 6 vị trí của M; `kiemSvg` 8 hình không đè; đã nhìn hình bài 8, câu cuối bài 9, bài 13, bài 14. Sổ tay đủ 7 phần: 70 câu liền mạch.
+
+## 05/12 (12:22) — Sổ tay K9 Phần 7: lật hình — M bên TRÁI, đường tròn bên phải (Thùy)
+- `hinh-m2t.mjs`: M = O − OM, A, B, I, J lật theo; mọi điểm khác suy từ các điểm gốc nên tự lật. Hướng gợi ý tên điểm lật bằng lớp `latNgang` (góc h ⇒ 180° − h). Sửa khung hình ôm trọn đường tròn (bản đầu lấy mép trái hai lần ⇒ đường tròn bị cắt mép phải). `kiemSvg` 8 hình không đè; đã nhìn bài 8, 9, 13, 14.
