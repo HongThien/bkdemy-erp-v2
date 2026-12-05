@@ -63,6 +63,8 @@ Thay `TIEP-TUC-K9-GKII.md` (cũ, tạm dừng 21/11). Luật: `spec-giai-bai.md`
 
 - **ĐÃ GHI BẢN ĐỒ (05/12, Thùy: "Thêm cả 5 dạng")** bằng `scripts/kho/bdm-k9-hsbac2-dung.mjs`: nhóm `NNB02441` Bài toán Hình học (`NDB04113` diện tích · `NDB04114` đường chéo) · `NNB02442` Chia đều (`NDB04115`) · `NNB02443` Về Số (`NDB04116`) — cả ba ở chủ đề 2 `NCD00159` › `NCH00308`; `NNB02332` thêm `NDB04117` (số giao điểm theo m). Mỗi dạng đã có mô tả nhận biết; **CHƯA có lý thuyết / ví dụ**; **CHƯA đề xuất / gán câu nào vào 5 dạng** (38 câu mục A vẫn chưa có dạng); mục B, C, D chưa làm (chờ Thùy). Trước lượt soạn K9 sau phải dựng lại mục lục bản đồ trong `bk-kho-lam-viec/de-thi/toanmath/_ban-do-k9/`.
 
+- **ĐÃ GHI 67 ĐỀ XUẤT (05/12, Thùy: "Đề xuất cả 67 câu")** bằng `scripts/kho/bdm-k9-hsbac2-de-xuat.mjs` (mục A 38 câu vào NDB04113–04117 · mục B: 20 vào NDB03684, 4 vào NDB03675, 5 vào NDB00729), TẤT CẢ mức `vua` (phân đích bằng tay, chưa kiểm mù). Sách chương 6 giờ: 495 câu, 442 đề xuất (241 cao · 201 vừa), 53 câu không dạng = mục C. **Mô tả NDB03684 / 03675 / 00729 CHƯA nới** (chưa được bảo); mục D (8 câu đang đề xuất vào dạng lập hệ) CHƯA phân lại. Dòng "CHƯA đề xuất" ở bullet trên đã hết hiệu lực.
+
 ## Bài học (còn hiệu lực)
 - **Lời giao cho trạm không được chép luật khối khác:** 27/11 mình chép "dấu nhân là dấu chấm" từ K7 sang lời giao K9 (K9 dùng `\cdot`); các trạm kiểm nhận ra nhờ đối chiếu spec dòng 336 + cổng. Luật chỉ ở spec/brief.
 - `chuan-bi-batch.mjs`, `ds-de-*.mjs`: poppler msys không mở được đường dẫn có chữ có dấu ("Thi thử vào 10", "Đề thi") ⇒ chép sang đường dẫn ASCII trước `pdfinfo` / `pdftotext` (`ds-de-k9.mjs` đã làm).
