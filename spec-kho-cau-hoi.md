@@ -816,8 +816,8 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 
 | Việc | Tình trạng |
 |---|---|
-| Cờ "★ Kho Test / ngoài Kho Test" trên hàng câu MT (như ET) | code màn (`MTScreen.tsx`) |
-| Hộp ✎ Chọn của giáo trình / BTVN / luyện lại / giáo trình Hình hiện dấu ★ (prop `hienTest` — chỉ hiện, không đổi thứ tự; câu Kho Test không được gợi ý nhưng chọn tay vẫn được) | code màn (`ChonCauBdm` · `ChonCauHoc` · `BuilderBanDoMoi` · `BtvnOnTapBdm` · `ChuyenDeHinhBuilder`) |
-| `fn_kho_test_dem` chỉ đếm câu / bài còn sống (chip 🎯 khớp popup); dấu trên câu rác giữ nguyên để khôi phục câu là về đúng Kho Test | bản nháp `docs/kho-test/6_kho_test_viec_le.sql` |
-| Bài Hình–Luyện của MT / đề test tự rơi (`cau_hinh.hinhByMa` loại `bai`; loại `ghep` từ nốt cây không phải bài kho) + đánh dấu 3 bài cũ | bản nháp như trên |
+| Cờ "★ Kho Test / ngoài Kho Test" trên hàng câu MT (như ET) | ✅ 05/12 — `MTScreen.tsx` (0e50d438; sửa K16 bằng `laMaHinh`), đã xem trên MT K8 |
+| Hộp ✎ Chọn của giáo trình / BTVN / luyện lại / giáo trình Hình hiện dấu ★ (prop `hienTest` — chỉ hiện, không đổi thứ tự; câu Kho Test không được gợi ý nhưng chọn tay vẫn được) | ✅ 05/12 — đã xem ở giáo trình 8A1 (20 dấu ★, thứ tự giữ) · (`ChonCauBdm` · `ChonCauHoc` · `BuilderBanDoMoi` · `BtvnOnTapBdm` · `ChuyenDeHinhBuilder`) |
+| `fn_kho_test_dem` chỉ đếm câu / bài còn sống (chip 🎯 khớp popup); dấu trên câu rác giữ nguyên để khôi phục câu là về đúng Kho Test | ✅ ĐÃ ÁP 05/12 — mig `202612051227_kho_test_viec_le`: chạy thử giảm 20 câu rác ở 12 dạng (khối 4 · 6 · 9 · 11), chip = popup ở cả 12; đếm một khối ~62 → ~90 ms |
+| Bài Hình–Luyện của MT / đề test tự rơi (`cau_hinh.hinhByMa` loại `bai`; loại `ghep` từ nốt cây không phải bài kho) + đánh dấu 3 bài cũ | ✅ ĐÃ ÁP cùng mig trên — `kho_test_cau` có 3 dòng `hinh_luyen` (HLB00259 · HLB00458 · HLB00871); chạy thử: MT gán buổi đặt lại hàng Hình ⇒ rơi đúng, MT mẫu ⇒ không rơi |
 | Bài Hình–Luyện của ET tự rơi | **chưa làm được bằng migration**: ET lưu bài Hình ở `hinh_gt_bai` / `hinh_gt_buoi` do role `postgres` sở hữu (tạo tay ở SQL Editor) — role migrate không đặt trigger được, cũng không đọc được dữ liệu (điểm mù `schema.md`). Cần chạy ở SQL Editor hoặc chuyển sở hữu bảng — việc riêng |

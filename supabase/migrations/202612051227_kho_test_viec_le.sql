@@ -1,9 +1,6 @@
 -- ============================================================================
--- BẢN NHÁP việc lẻ Kho Test — CHƯA ÁP. Để ở docs/ (không ở supabase/migrations/): checkout dùng chung, phiên khác chạy
--- `npm run migrate` sẽ áp nhầm. Khi Thùy cho phép: chuyển vào supabase/migrations/<timestamp>_kho_test_viec_le.sql, chạy thử trong
--- giao dịch rồi ROLLBACK, áp bằng `node scripts/migrate.mjs --only <file>`.
--- ----------------------------------------------------------------------------
--- kho_test_viec_le  (sau 5 đợt của spec-kho-cau-hoi.md §16)
+-- 202612051227 — kho_test_viec_le  (sau 5 đợt của spec-kho-cau-hoi.md §16)
+-- Soạn nháp ở docs/kho-test/ (commit 53a22ade), Thùy cho áp 05/12; chạy thử trong giao dịch rồi ROLLBACK trước khi áp.
 -- ----------------------------------------------------------------------------
 -- VÌ SAO (không phải "làm gì" — đọc SQL là biết làm gì):
 --   Thùy 05/12 "Làm nốt việc lẻ":

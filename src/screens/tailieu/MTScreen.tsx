@@ -522,7 +522,7 @@ export function MTEditor({ id, onClose, onMo }: { id: string; onClose: () => voi
   const daHoiTestMT = useRef<Set<string>>(new Set())
   useEffect(() => {
     if (!coTestMT) return
-    const moi = Object.values(rowsByPhan).flat().filter((r) => r.maCau && r.nhanh !== 'hinh' && !daHoiTestMT.current.has(r.maCau))
+    const moi = Object.values(rowsByPhan).flat().filter((r) => r.maCau && !laMaHinh(r.maCau) && !daHoiTestMT.current.has(r.maCau))
     if (!moi.length) return
     moi.forEach((r) => daHoiTestMT.current.add(r.maCau!))
     const hh = moi.filter((r) => r.nhanh === 'hinh_hoc').map((r) => r.maCau!), dai = moi.filter((r) => r.nhanh !== 'hinh_hoc').map((r) => r.maCau!)

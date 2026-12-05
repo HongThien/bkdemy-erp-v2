@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-634 bảng · 43 view · 0 enum · 528 trigger · 2198 function
+634 bảng · 43 view · 0 enum · 530 trigger · 2201 function
 
 ## _app_secrets
 
@@ -11879,6 +11879,7 @@ WITH luot AS (
 | bai_test | trg_ta_retest_push_badge | AFTER | INSERT | _trg_ta_retest_push |
 | bai_test | zz_hs_so_ban | BEFORE | UPDATE | _hs_so_ban_tg |
 | bai_test_cau | tg_bt_dang_ph_auto_dang1 | AFTER | INSERT | fn_bt_tu_phat_hanh_dang1 |
+| bai_test_cau | trg_bai_test_cau_chu_tn | BEFORE | INSERT/UPDATE | _trg_bai_test_cau_chu_tn |
 | bai_test_cau | trg_mastery_ban_upd | AFTER | UPDATE | _mastery_ban_tg |
 | bai_test_cau_phat_hanh | trg_btc_phat_hanh_log | AFTER | INSERT/UPDATE | _trg_btc_phat_hanh_log |
 | ban_be_loi_moi | ban_be_loi_moi_log | AFTER | INSERT/DELETE/UPDATE | _the_gioi_ghi_log |
@@ -12292,6 +12293,7 @@ WITH luot AS (
 | tai_lieu | trg_de_test_chi_nguon_mt | BEFORE | INSERT/UPDATE | _de_test_chi_nguon_mt |
 | tai_lieu | trg_et_khong_tron_ban_do | BEFORE | INSERT/UPDATE | _et_khong_tron_ban_do |
 | tai_lieu | trg_gtt_theo_ngay_day | AFTER | INSERT/UPDATE | _gtt_theo_ngay_day |
+| tai_lieu | trg_kho_test_roi_hinh | AFTER | INSERT/UPDATE | _trg_kho_test_roi_hinh |
 | tai_lieu | trg_kho_test_roi_ma_de | AFTER | INSERT/UPDATE | _trg_kho_test_roi_ma_de |
 | tai_lieu | trg_tai_lieu_duyet_log | AFTER | UPDATE | _trg_tai_lieu_duyet_log |
 | tai_lieu | trg_tl_dong_bo_cau_hinh_in | AFTER | UPDATE | _tl_dong_bo_cau_hinh_in |
@@ -13090,6 +13092,7 @@ WITH luot AS (
 - `_tq_dang_info(p_mon text, p_ma text[])` → TABLE(ma_dang text, nhom_bc text, muc_do_bc smallint)
 - `_trg_bai_lam_cau_thi()` → trigger
 - `_trg_bai_lam_thi()` → trigger
+- `_trg_bai_test_cau_chu_tn()` → trigger
 - `_trg_bdm_cay_ban()` → trigger
 - `_trg_bdm_chu_de_khoa_vung()` → trigger
 - `_trg_bt_hd_sau_case()` → trigger
@@ -13127,6 +13130,7 @@ WITH luot AS (
 - `_trg_kho_cau_dang_cau()` → trigger
 - `_trg_kho_cau_khuon_log()` → trigger
 - `_trg_kho_test_roi_cau()` → trigger
+- `_trg_kho_test_roi_hinh()` → trigger
 - `_trg_kho_test_roi_ma_de()` → trigger
 - `_trg_log_doi_dang()` → trigger
 - `_trg_log_kho_sua()` → trigger
@@ -13541,6 +13545,7 @@ WITH luot AS (
 - `fn_chi_thanh_toan_ghi_so(p_id uuid, p_so_tien numeric, p_muc_dich text, p_danh_muc_id uuid, p_ngay date, p_luu_y text DEFAULT NULL::text)` → uuid
 - `fn_chi_tong_quan()` → jsonb
 - `fn_chi_tu_choi(p_id uuid, p_ly_do text)` → void
+- `fn_chu_dap_an_tn(p_dap_an text, p_lua_chon jsonb)` → text
 - `fn_chuoi_cua_toi()` → jsonb
 - `fn_chuoi_ngay_nghi_ghi(p_tu date, p_den date, p_khoi text[], p_ly_do text)` → uuid
 - `fn_chuoi_ngay_nghi_go(p_id uuid)` → void
