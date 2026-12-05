@@ -68,7 +68,9 @@ if (CAP_NHAT) {
     const trong = (await db.query(`select p.id, b.tieu_de phan, p.tieu_de, p.noi_dung from tai_lieu_phan p join tai_lieu_phan b on b.id = p.cha_id where p.tai_lieu_id = $1 and p.loai_phan = 'van_ban'`, [tl[0].id])).rows
     const khoa = (ph, m) => ph + ' ‖ ' + m
     const trongDb = new Map(trong.map((r) => [khoa(r.phan, r.tieu_de), r]))
-    const nguonMuc = phans.flatMap((p) => p.muc.map((m) => ({ k: khoa(p.tieu_de, m.tieu_de), m })))
+    // Chỉ đối chiếu các Phần ĐÃ CÓ trong DB — Phần mới (chưa ghi) thêm bằng --them-phan.
+    const phanCo = new Set(trong.map((r) => r.phan))
+    const nguonMuc = phans.filter((p) => phanCo.has(p.tieu_de)).flatMap((p) => p.muc.map((m) => ({ k: khoa(p.tieu_de, m.tieu_de), m })))
     const thieu = nguonMuc.filter((x) => !trongDb.has(x.k)).map((x) => x.k)
     const thua = [...trongDb.keys()].filter((k) => !nguonMuc.some((x) => x.k === k))
     if (thieu.length || thua.length) throw new Error('Mục không khớp tên — nguồn có mà DB không: ' + JSON.stringify(thieu) + ' · DB có mà nguồn không: ' + JSON.stringify(thua))
