@@ -1,0 +1,647 @@
+[
+ {
+  "ma_cau": "T1070000003442",
+  "loai": "trac_nghiem",
+  "de": "Khi tính $2x^2+x^2$ ta được kết quả nào sau đây.",
+  "lua_chon": [
+   "$3x^4$",
+   "$2x^4$",
+   "$2x^2$",
+   "$3x^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cộng hai đơn thức đồng dạng thì cộng các hệ số và giữ nguyên phần biến.\n**Bước 1.** Nhận ra hai số hạng có cùng phần biến $x^2$ nên cộng được với nhau.\n**Bước 2.** Cộng các hệ số của hai số hạng.\n**Bước 3.** Giữ nguyên số mũ của biến, không cộng số mũ.\n**Phần 2. Trình bày**\n$2x^2+x^2=(2+1)x^2=3x^2$\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003347",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số trong tập hợp $\\{1;2;3;4;5;6;7;8;10\\}$. Xét biến cố $A$: \"Số được chọn là số nguyên tố\". Hỏi biến cố $A$ là biến cố chắc chắn, biến cố không thể hay biến cố ngẫu nhiên?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biến cố chắc chắn luôn xảy ra, biến cố không thể không bao giờ xảy ra, còn lại là biến cố ngẫu nhiên.\n**Bước 1.** Tìm trong tập hợp đã cho những số là số nguyên tố.\n**Bước 2.** Kiểm tra xem còn số nào trong tập hợp không phải số nguyên tố hay không.\n**Bước 3.** So sánh hai kết quả trên để xếp biến cố vào đúng loại.\n**Phần 2. Trình bày**\nCác số nguyên tố trong tập hợp là $2$; $3$; $5$; $7$ nên biến cố $A$ có thể xảy ra.\nCác số $1$; $4$; $6$; $8$; $10$ không là số nguyên tố nên biến cố $A$ không chắc chắn xảy ra.\nVậy $A$ là biến cố ngẫu nhiên.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003509",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép nhân: $6x(2x-1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân một đơn thức với một đa thức là nhân đơn thức với từng hạng tử rồi cộng các tích.\n**Bước 1.** Nhân hệ số và luỹ thừa của $x$ của đơn thức với hạng tử thứ nhất.\n**Bước 2.** Nhân đơn thức với hạng tử thứ hai, chú ý dấu của hạng tử.\n**Bước 3.** Cộng hai tích lại và kiểm tra số mũ của $x$ ở mỗi hạng tử.\n**Phần 2. Trình bày**\n$6x(2x-1)$\n$=6x.2x-6x.1$\n$=12x^2-6x$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002866",
+  "loai": "tu_luan",
+  "de": "Lập các tỉ lệ thức có thể từ đẳng thức: $4,4.1,89=9,9.0,84$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đẳng thức giữa hai tích của các số khác $0$ cho bốn tỉ lệ thức, số thập phân vẫn dùng như số bình thường.\n**Bước 1.** Tính hai tích để chắc chắn đẳng thức đề cho là đúng.\n**Bước 2.** Gọi tên bốn thừa số rồi hoán vị để viết bốn tỉ lệ thức.\n**Bước 3.** Thử lại mỗi tỉ lệ thức bằng cách nhân chéo.\n**Phần 2. Trình bày**\nTa có $4,4.1,89=8,316$ và $9,9.0,84=8,316$ nên đẳng thức đã cho đúng.\nTừ $4,4.1,89=9,9.0,84$ ta lập được các tỉ lệ thức:\n$\\dfrac{4,4}{9,9}=\\dfrac{0,84}{1,89}$\n$\\dfrac{4,4}{0,84}=\\dfrac{9,9}{1,89}$\n$\\dfrac{1,89}{9,9}=\\dfrac{0,84}{4,4}$\n$\\dfrac{1,89}{0,84}=\\dfrac{9,9}{4,4}$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002760",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết $\\dfrac{x-1}{3}=\\dfrac{x+3}{5}$.",
+  "dap_an": "7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân chéo để đưa về phương trình bậc nhất một ẩn.\n**Bước 1.** Viết đẳng thức tích chéo của hai phân số.\n**Bước 2.** Phá ngoặc rồi chuyển vế các hạng tử chứa $x$.\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm $x$.\n**Phần 2. Trình bày**\n$\\dfrac{x-1}{3}=\\dfrac{x+3}{5}$\n$5.(x-1)=3.(x+3)$\n$5x-5=3x+9$\n$2x=14$\n$x=7$.\nVậy $x=7$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003445",
+  "loai": "trac_nghiem",
+  "de": "Thu gọn và sắp xếp các hạng tử của đa thức $A(x)=x^3-3x^2+2x+x^2-3$ theo luỹ thừa giảm của biến.",
+  "lua_chon": [
+   "$A(x)=-3+2x-2x^2+x^3$",
+   "$A(x)=x^3-2x^2+2x-3$",
+   "$A(x)=x^3-3x^2+2x+x^2-3$",
+   "$A(x)=-3-2x^2+x^3+2x$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn là cộng các hạng tử đồng dạng, sau đó sắp xếp theo số mũ giảm dần.\n**Bước 1.** Nhóm các hạng tử có cùng phần biến.\n**Bước 2.** Cộng hệ số của các hạng tử đồng dạng.\n**Bước 3.** Viết đa thức theo số mũ giảm dần rồi loại các phương án chưa thu gọn hoặc sai thứ tự.\n**Phần 2. Trình bày**\n$A(x)=x^3+(-3x^2+x^2)+2x-3=x^3-2x^2+2x-3$\nPhương án A sắp xếp tăng dần; phương án C chưa thu gọn; phương án D không theo thứ tự giảm dần.\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003014",
+  "loai": "tu_luan",
+  "de": "Số kilogam giấy làm kế hoạch nhỏ của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $5$; $4$; $3$. Tìm số kilogam giấy làm kế hoạch nhỏ của mỗi lớp, biết số kilogam giấy làm kế hoạch nhỏ của lớp 7A nhiều hơn lớp 7C là $8$ kg.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt ẩn cho số giấy của từng lớp, lập dãy tỉ số bằng nhau theo $5$; $4$; $3$ rồi dùng hiệu $a-c$ đề cho.\n**Bước 1.** Gọi số ki-lô-gam giấy của lớp 7A, 7B, 7C là $a$, $b$, $c$ và ghi điều kiện.\n**Bước 2.** Viết dãy tỉ số bằng nhau và hệ thức về hiệu số giấy của 7A và 7C.\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau với tử là $a-c$ để tìm giá trị chung.\n**Bước 4.** Nhân giá trị chung với từng số để tìm số giấy của mỗi lớp.\n**Phần 2. Trình bày**\nGọi số kilôgam giấy của lớp 7A, 7B, 7C lần lượt là $a$, $b$, $c$ ($a,b,c>0$).\nVì số giấy của ba lớp tỉ lệ với $5$; $4$; $3$\nnên $\\dfrac{a}{5}=\\dfrac{b}{4}=\\dfrac{c}{3}$.\nVì lớp 7A nhiều hơn lớp 7C là $8$ kg nên $a …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003109",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A(t)=2t^2-3t+1$. Phần tử nào trong tập hợp $\\{-1;0;1;2\\}$ là nghiệm của $A(t)$?",
+  "lua_chon": [
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $a$ là nghiệm của đa thức $A(t)$ khi $A(a)=0$.\n**Bước 1.** Nhớ lại điều kiện để một số là nghiệm của đa thức.\n**Bước 2.** Thay lần lượt từng giá trị của tập hợp vào đa thức rồi tính.\n**Bước 3.** Chọn giá trị làm cho đa thức bằng $0$.\n**Phần 2. Trình bày**\nVới $t=-1$: $A(-1)=2.(-1)^2-3.(-1)+1=2+3+1=6\\ne0$.\nVới $t=0$: $A(0)=1\\ne0$.\nVới $t=1$: $A(1)=2.1^2-3.1+1=2-3+1=0$.\nVới $t=2$: $A(2)=2.2^2-3.2+1=8-6+1=3\\ne0$.\nVậy $t=1$ là nghiệm của $A(t)$.\nChọn C.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003222",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $3x.(x-2)+4x.(x-3)-6x^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức với từng hạng tử trong ngoặc rồi gộp các hạng tử đồng dạng.\n**Bước 1.** Nhân phân phối $3x$ với $(x-2)$ và $4x$ với $(x-3)$ để bỏ ngoặc.\n**Bước 2.** Viết lại biểu thức không còn ngoặc.\n**Bước 3.** Gộp các hạng tử có cùng số mũ.\n**Phần 2. Trình bày**\n$3x.(x-2)+4x.(x-3)-6x^2$\n$=3x^2-6x+4x^2-12x-6x^2$\n$=\\left(3x^2+4x^2-6x^2\\right)+\\left(-6x-12x\\right)$\n$=x^2-18x$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002966",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $F(x)=2x^2-3x-2$. Nghiệm của đa thức $F(x)$ là:",
+  "lua_chon": [
+   "$x=-1$",
+   "$x=0$",
+   "$x=1$",
+   "$x=2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $a$ là nghiệm của đa thức $F(x)$ khi $F(a)=0$.\n**Bước 1.** Thay lần lượt từng giá trị $x$ vào $F(x)$.\n**Bước 2.** Chọn giá trị nào làm cho đa thức bằng không.\n**Bước 3.** Đối chiếu kết quả với bốn phương án.\n**Phần 2. Trình bày**\n$F(-1)=2.1+3-2=3\\ne0$.\n$F(0)=-2\\ne0$.\n$F(1)=2-3-2=-3\\ne0$.\n$F(2)=2.4-6-2=0$ nên $x=2$ là nghiệm.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003446",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $A(x)=2x^3-x^2-2x^3+4x-15$ là.",
+  "lua_chon": [
+   "$3$",
+   "$2$",
+   "$1$",
+   "$0$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bậc của đa thức là số mũ lớn nhất của biến sau khi đã thu gọn.\n**Bước 1.** Thu gọn đa thức bằng cách cộng các hạng tử đồng dạng.\n**Bước 2.** Chú ý hai hạng tử có số mũ lớn nhất có thể triệt tiêu nhau.\n**Bước 3.** Tìm số mũ lớn nhất của các hạng tử còn lại.\n**Phần 2. Trình bày**\n$A(x)=(2x^3-2x^3)-x^2+4x-15=-x^2+4x-15$\nSố mũ lớn nhất của biến là $2$ nên bậc của $A(x)$ là $2$.\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002633",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$, biết: $\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{8}$ và $x-y+z=-36$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** áp dụng tính chất của dãy tỉ số bằng nhau để gộp ba tỉ số thành một tỉ số có tử là biểu thức đã cho tổng.\n**Bước 1.** Chọn tổ hợp $x-y+z$ ở tử, đúng như điều kiện đề cho.\n**Bước 2.** Lấy mẫu tương ứng với cùng các dấu rồi tính tỉ số chung.\n**Bước 3.** Nhân tỉ số chung với từng mẫu để tìm $x$, $y$, $z$.\n**Chú ý:** dấu trước mỗi số ở mẫu phải giống dấu trước biến tương ứng ở tử.\n**Phần 2. Trình bày**\n$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{8}$ và $x-y+z=-36$\nÁp dụng tính chất của dãy tỉ số bằng nhau, ta có:\n$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{8}=\\dfrac{x-y+z}{3-5+8}=\\dfrac{-36}{6}=-6$\nSuy ra:\n$x=(-6).3=-18$\n$y=(-6).5=-30$\n$z=(-6).8=-48$\nVậy $x=-18$; $y=-30$; $ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003423",
+  "loai": "tu_luan",
+  "de": "Tính $-5x(4x^3+2x-1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức $-5x$ với từng hạng tử của đa thức, chú ý quy tắc dấu khi nhân số âm.\n**Bước 1.** Nhân $-5x$ với từng hạng tử $4x^3$, $2x$ và $-1$.\n**Bước 2.** Xác định dấu của mỗi tích theo quy tắc dấu.\n**Bước 3.** Cộng các tích lại thành một đa thức.\n**Phần 2. Trình bày**\n$-5x(4x^3+2x-1)=-5x.4x^3-5x.2x-5x.(-1)$\n$=-20x^4-10x^2+5x$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002969",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong tỉ lệ thức sau: $\\dfrac{x}{16}=\\dfrac{-11}{12}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** từ tỉ lệ thức suy ra $x$ bằng tích hai số ở đường chéo chia cho số còn lại.\n**Bước 1.** Viết đẳng thức tích chéo của tỉ lệ thức đã cho.\n**Bước 2.** Chia hai vế cho số đứng cạnh $x$ trong tích.\n**Bước 3.** Rút gọn phân số để được giá trị của $x$.\n**Phần 2. Trình bày**\n$\\dfrac{x}{16}=\\dfrac{-11}{12}$\n$12.x=16.(-11)$\n$x=\\dfrac{-176}{12}=-\\dfrac{44}{3}$\nVậy $x=-\\dfrac{44}{3}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002817",
+  "loai": "trac_nghiem",
+  "de": "Cho biết đại lượng $x$ và $y$ tỉ lệ nghịch với nhau khi $x=4$ thì $y=20$. Giá trị của $y$ khi $x=8$ là",
+  "lua_chon": [
+   "$-40$",
+   "$-10$",
+   "$40$",
+   "$10$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** với hai đại lượng tỉ lệ nghịch, tích $x.y$ không đổi nên hai cặp giá trị có cùng tích.\n**Bước 1.** Tính hệ số tỉ lệ từ cặp giá trị đầu tiên.\n**Bước 2.** Dùng hệ số đó để tìm $y$ khi $x=8$.\n**Bước 3.** Kiểm tra giá trị tìm được phải nhỏ hơn $20$ vì $x$ đã tăng gấp đôi.\n**Phần 2. Trình bày**\nVì $x$ và $y$ tỉ lệ nghịch nên $x.y=4.20=80$.\nKhi $x=8$ thì $y=\\dfrac{80}{8}=10$.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003328",
+  "loai": "tu_luan",
+  "de": "Cho đa thức bậc hai: $P(x)=a.x^2+bx+c$, biết rằng $P(x)$ thỏa mãn cả hai điều kiện sau:\n$P(0)=-2$; $4P(x)-P(2x-1)=6x-6$. Chứng minh rằng $a+b+c=0$ và xác định đa thức $P(x)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Đẳng thức $4P(x)-P(2x-1)=6x-6$ đúng với mọi $x$ nên thay các giá trị $x$ đặc biệt để rút ra giá trị của $P$ tại những điểm cần dùng.\n**Bước 1.** Thay $x=1$ để cả hai biểu thức $P(x)$ và $P(2x-1)$ cùng tính tại một điểm, từ đó thấy ngay $a+b+c$ bằng bao nhiêu.\n**Bước 2.** Thay $x=0$ cùng điều kiện $P(0)=-2$ để tìm giá trị của $P$ tại $x=-1$.\n**Bước 3.** Đổi các giá trị tìm được thành phương trình theo $a,b,c$ rồi giải hệ để tìm các hệ số.\n**Bước 4.** Thay đa thức tìm được vào đẳng thức đầu để kiểm tra với mọi $x$.\n**Chú ý:** Đề nói $P(x)$ là đa thức bậc hai, nên hệ số $a$ phải khác $0$.\n**Phần 2. Trình bày**\nThay $x=1$ vào $4P(x)-P(2x-1)=6x-6$ ta được $4P(1 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003471",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(7x-2)(-2x+5)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân hai đa thức là nhân mỗi hạng tử của đa thức này với từng hạng tử của đa thức kia.\n**Bước 1.** Nhân $7x$ với từng hạng tử của đa thức thứ hai.\n**Bước 2.** Nhân $-2$ với từng hạng tử của đa thức thứ hai, chú ý quy tắc dấu.\n**Bước 3.** Cộng các hạng tử đồng dạng để thu gọn kết quả.\n**Phần 2. Trình bày**\n$(7x-2)(-2x+5)=7x.(-2x)+7x.5-2.(-2x)-2.5$\n$=-14x^2+35x+4x-10$\n$=-14x^2+39x-10$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003203",
+  "loai": "tu_luan",
+  "de": "Cuối học kì I, tổng số học sinh khối $7$ đạt loại giỏi và khá nhiều hơn số học sinh đạt trung bình là $45$ em. Biết rằng số học sinh đạt loại giỏi, khá, trung bình tỉ lệ với $2$; $5$; $6$. Tính số học sinh giỏi, khá, trung bình của khối $7$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lập dãy tỉ số bằng nhau theo $2$; $5$; $6$ và dùng đại lượng \"giỏi cộng khá trừ trung bình\" để tìm tỉ số chung.\n**Bước 1.** Đặt ẩn là số học sinh giỏi, khá, trung bình.\n**Bước 2.** Viết dãy tỉ số bằng nhau và hệ thức $x+y-z=45$ từ điều kiện \"nhiều hơn\".\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau với tổ hợp $x+y-z$ rồi tính từng số.\n**Phần 2. Trình bày**\nGọi số học sinh giỏi, khá, trung bình của khối $7$ lần lượt là $x$, $y$, $z$ ($x,y,z\\in\\mathbb{N}^*$).\nVì số học sinh giỏi, khá, trung bình tỉ lệ với $2$; $5$; $6$ nên $\\dfrac{x}{2}=\\dfrac{y}{5}=\\dfrac{z}{6}$.\nVì tổng số học sinh giỏi và khá nhiều hơn số học sinh trung bình là $45$ em nên $x+y-z=45$. …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003225",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $2x^3-x^2-x.\\left(2x^2-x+3\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân $x$ với từng hạng tử trong ngoặc, đổi dấu vì có dấu trừ đứng trước, rồi gộp hạng tử đồng dạng.\n**Bước 1.** Nhân $x$ với từng hạng tử của $\\left(2x^2-x+3\\right)$.\n**Bước 2.** Bỏ ngoặc và đổi dấu các tích.\n**Bước 3.** Gộp các hạng tử đồng dạng.\n**Phần 2. Trình bày**\n$2x^3-x^2-x.\\left(2x^2-x+3\\right)$\n$=2x^3-x^2-2x^3+x^2-3x$\n$=\\left(2x^3-2x^3\\right)+\\left(-x^2+x^2\\right)-3x$\n$=-3x$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003068",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc $1$ lần. Nêu những kết quả thuận lợi cho biến cố và tính xác suất của biến cố $B$: \"Mặt xuất hiện của xúc xắc có số chấm là hợp số\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hợp số là số tự nhiên lớn hơn $1$ có nhiều hơn hai ước, nên phải loại cả số $1$ và các số nguyên tố khi chọn kết quả thuận lợi.\n**Bước 1.** Liệt kê các kết quả có thể rồi xét từng số chấm xem có là hợp số hay không.\n**Bước 2.** Ghi lại những số chấm là hợp số để có các kết quả thuận lợi cho biến cố.\n**Bước 3.** Lập tỉ số giữa số kết quả thuận lợi và tổng số kết quả rồi rút gọn.\n**Chú ý:** số $1$ không phải số nguyên tố cũng không phải hợp số.\n**Phần 2. Trình bày**\nGieo xúc xắc một lần có $6$ kết quả đồng khả năng: mặt $1$; $2$; $3$; $4$; $5$; $6$ chấm.\nCác số $1$; $2$; $3$; $5$ không phải hợp số.\nCác số $4$ và $6$ là hợp số.\nCác kết quả thuận lợi cho biến  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003118",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $11x^7+x+5x^3-3x^4-11x^7-3x^5-6$ là",
+  "lua_chon": [
+   "$7$",
+   "$5$",
+   "$4$",
+   "$3$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** muốn tìm bậc của đa thức phải thu gọn trước, bậc là số mũ lớn nhất của biến còn hệ số khác $0$.\n**Bước 1.** Nhóm các số hạng có cùng số mũ của biến rồi cộng các hệ số của chúng.\n**Bước 2.** Bỏ những số hạng có hệ số bằng $0$ sau khi cộng.\n**Bước 3.** Tìm số mũ lớn nhất trong đa thức đã thu gọn rồi đối chiếu với các phương án.\n**Chú ý:** số mũ lớn nhất ban đầu chưa chắc là bậc vì các số hạng đó có thể triệt tiêu nhau.\n**Phần 2. Trình bày**\n$11x^7+x+5x^3-3x^4-11x^7-3x^5-6$\n$=(11x^7-11x^7)-3x^5-3x^4+5x^3+x-6$\n$=-3x^5-3x^4+5x^3+x-6$\nSố mũ lớn nhất của biến là $5$ nên đa thức có bậc $5$.\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003008",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết: $\\dfrac{x}{11}=\\dfrac{y}{4}$ và $x+y=20$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dùng tính chất của dãy tỉ số bằng nhau để gộp $\\dfrac{x}{11}=\\dfrac{y}{4}$ thành một tỉ số có tử là $x+y$.\n**Bước 1.** Viết tỉ số có tử là tổng $x+y$ và mẫu là tổng $11+4$.\n**Bước 2.** Thay $x+y=20$ để tính giá trị chung của các tỉ số.\n**Bước 3.** Nhân giá trị chung với $11$ và $4$ để tìm $x$, $y$.\n**Phần 2. Trình bày**\nÁp dụng tính chất của dãy tỉ số bằng nhau, ta có:\n$\\dfrac{x}{11}=\\dfrac{y}{4}=\\dfrac{x+y}{11+4}=\\dfrac{20}{15}=\\dfrac{4}{3}$\nSuy ra:\n$x=\\dfrac{4}{3}.11=\\dfrac{44}{3}$\n$y=\\dfrac{4}{3}.4=\\dfrac{16}{3}$\nVậy $x=\\dfrac{44}{3}$; $y=\\dfrac{16}{3}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003441",
+  "loai": "trac_nghiem",
+  "de": "Hệ số của đơn thức $-x^5$ là.",
+  "lua_chon": [
+   "$0$",
+   "$1$",
+   "$-1$",
+   "$5$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hệ số của đơn thức là số đứng nhân với luỹ thừa của biến.\n**Bước 1.** Viết đơn thức dưới dạng tích của một số với $x^5$.\n**Bước 2.** Đọc số nhân đứng trước luỹ thừa làm hệ số.\n**Bước 3.** Chú ý dấu trừ đứng trước $x^5$ cho biết hệ số là số âm.\n**Phần 2. Trình bày**\nTa có $-x^5=(-1).x^5$.\nVậy hệ số của đơn thức là $-1$.\nChọn C.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002628",
+  "loai": "trac_nghiem",
+  "de": "Cho $y$ tỉ lệ nghịch với $x$ theo công thức $y=\\dfrac{9}{x}$. Khi đó hệ số tỉ lệ là:",
+  "lua_chon": [
+   "$9$",
+   "$-9$",
+   "$\\dfrac{1}{9}$",
+   "$\\dfrac{-1}{9}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nếu $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$ thì $y=\\dfrac{a}{x}$, tức là $x.y=a$.\n**Bước 1.** Nhớ lại dạng công thức của hai đại lượng tỉ lệ nghịch.\n**Bước 2.** So sánh công thức đề cho với dạng đó để đọc ra hệ số ở tử số.\n**Bước 3.** Kiểm tra lại bằng cách tính tích $x.y$ với một giá trị của $x$.\n**Phần 2. Trình bày**\nVì $y=\\dfrac{9}{x}$ nên $x.y=9$.\nVậy $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $9$.\nChọn A.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002813",
+  "loai": "trac_nghiem",
+  "de": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $a$ và khi $x=0,8$ thì $y=-3,6$. Hệ số tỉ lệ $a$ bằng",
+  "lua_chon": [
+   "$\\dfrac{-2}{9}$",
+   "$4,5$",
+   "$-2,88$",
+   "$-4,5$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $y$ tỉ lệ thuận với $x$ theo hệ số $a$ nghĩa là $y=a.x$, tức $a=\\dfrac{y}{x}$.\n**Bước 1.** Viết công thức liên hệ giữa $y$ và $x$ khi hai đại lượng tỉ lệ thuận.\n**Bước 2.** Thay cặp giá trị đã cho vào công thức để tìm hệ số.\n**Bước 3.** Chú ý dấu của kết quả rồi chọn phương án đúng.\n**Phần 2. Trình bày**\nVì $y$ tỉ lệ thuận với $x$ theo hệ số $a$ nên $y=a.x$.\nSuy ra $a=\\dfrac{y}{x}=\\dfrac{-3,6}{0,8}=-4,5$.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002977",
+  "loai": "tu_luan",
+  "de": "Tìm các số $x$, $y$ biết: $\\dfrac{x}{8}=\\dfrac{y}{12}$ và $2x+3y=13$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** muốn có biểu thức $2x+3y$ ở tử thì nhân cả hai tỉ số với hệ số tương ứng.\n**Bước 1.** Nhân tử và mẫu của $\\dfrac{x}{8}$ với $2$, của $\\dfrac{y}{12}$ với $3$.\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng $2x+3y$.\n**Bước 3.** Tính giá trị chung rồi tìm $x$, $y$.\n**Phần 2. Trình bày**\nTa có $\\dfrac{x}{8}=\\dfrac{2x}{16}$ và $\\dfrac{y}{12}=\\dfrac{3y}{36}$.\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n$\\dfrac{2x}{16}=\\dfrac{3y}{36}=\\dfrac{2x+3y}{16+36}=\\dfrac{13}{52}=\\dfrac{1}{4}$\nSuy ra $\\dfrac{x}{8}=\\dfrac{1}{4}$ nên $x=2$; $\\dfrac{y}{12}=\\dfrac{1}{4}$ nên $y=3$.\nVậy $x=2$; $y=3$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003327",
+  "loai": "tra_loi_ngan",
+  "de": "Cho đa thức $f(x)=ax^2+bx+c$. Biết $f(-1)=2023,f(0)=2024,f(1)=2025$. Tính $f(2026)$?",
+  "dap_an": "4050",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Ba giá trị đã cho xác định đủ ba hệ số, nên tìm các hệ số trước rồi mới thay $x=2026$.\n**Bước 1.** Thay $x=0$ để tìm hệ số tự do $c$ ngay từ giá trị đã cho.\n**Bước 2.** Thay $x=1$ và $x=-1$ rồi thay $c$ vào để được tổng và hiệu của $a$ và $b$.\n**Bước 3.** Giải hai phương trình đó để tìm $a$ và $b$, rồi viết lại đa thức $f(x)$ cho gọn.\n**Bước 4.** Thay $x=2026$ vào đa thức vừa rút gọn để tính giá trị cần tìm.\n**Chú ý:** Có thể một hệ số bằng $0$, khi đó đa thức không còn là bậc hai; vẫn tính bình thường.\n**Phần 2. Trình bày**\nTa có $f(0)=c=2024$.\nTa có $f(1)=a+b+c=2025$ nên $a+b=1$ (1).\nTa có $f(-1)=a-b+c=2023$ nên $a-b=-1$ (2).\nCộng (1) và (2) vế theo vế t …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002990",
+  "loai": "tu_luan",
+  "de": "Bốn hộp bánh có giá bằng nhau và có tổng cộng $30$ gói bánh. Hỏi mỗi hộp chứa bao nhiêu gói bánh, biết giá mỗi gói bánh trong các hộp lần lượt là $4000$ đồng, $6000$ đồng, $8000$ đồng và $12000$ đồng?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các hộp có giá bằng nhau nên số gói và giá mỗi gói tỉ lệ nghịch, tức tích hai số này của bốn hộp bằng nhau.\n**Bước 1.** Đặt ẩn là số gói bánh của từng hộp.\n**Bước 2.** Lập đẳng thức các tích số gói nhân giá mỗi gói.\n**Bước 3.** Chia cho bội chung nhỏ nhất để đưa về dãy tỉ số bằng nhau rồi dùng tổng $30$.\n**Phần 2. Trình bày**\nGọi số gói bánh của bốn hộp lần lượt là $a$, $b$, $c$, $d$ (gói; $a,b,c,d\\in\\mathbb{N}^*$).\nVì giá tiền các hộp bằng nhau nên số gói và giá mỗi gói là hai đại lượng tỉ lệ nghịch.\nDo đó $4000a=6000b=8000c=12000d$, hay $4a=6b=8c=12d$.\nChia các vế cho $24$ (bội chung nhỏ nhất của $4$, $6$, $8$, $12$):\n$\\dfrac{a}{6}=\\dfrac{b}{4}=\\dfrac{c} …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002867",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong tỉ lệ thức sau: $\\dfrac{x}{16}=\\dfrac{-11}{12}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trong tỉ lệ thức, tích hai ngoại tỉ bằng tích hai trung tỉ nên đưa về phương trình bậc nhất.\n**Bước 1.** Viết đẳng thức tích chéo của hai phân số bằng nhau.\n**Bước 2.** Tính vế đã biết rồi chia cho hệ số của $x$.\n**Bước 3.** Rút gọn phân số kết quả về dạng tối giản.\n**Phần 2. Trình bày**\n$\\dfrac{x}{16}=\\dfrac{-11}{12}$\n$x.12=16.(-11)$\n$12x=-176$\n$x=-\\dfrac{176}{12}=-\\dfrac{44}{3}$\nVậy $x=-\\dfrac{44}{3}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002842",
+  "loai": "tra_loi_ngan",
+  "de": "Hai xe ôtô cùng khởi hành một lúc từ $A$ để đến $B$. Xe I đi với vận tốc $50$ km/h, xe II đi với vận tốc $45$ km/h. Do đó lúc xe I đến $B$ thì xe II mới đến $C$, còn cách $B$ là $5$ km. Tính quãng đường $AB$ (đơn vị: km).",
+  "dap_an": "50",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cùng thời gian đi thì quãng đường tỉ lệ thuận với vận tốc.\n**Bước 1.** Xác định hai quãng đường xe I và xe II đã đi trong cùng khoảng thời gian.\n**Bước 2.** Lập dãy tỉ số bằng nhau giữa quãng đường và vận tốc.\n**Bước 3.** Dùng hiệu hai quãng đường là $5$ km để tìm giá trị chung rồi tính $AB$.\n**Phần 2. Trình bày**\nKhi xe I đến $B$, xe II mới đến $C$ nên hai xe đi trong cùng một khoảng thời gian.\nQuãng đường tỉ lệ thuận với vận tốc nên $\\dfrac{AB}{50}=\\dfrac{AC}{45}$.\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n$\\dfrac{AB}{50}=\\dfrac{AC}{45}=\\dfrac{AB-AC}{50-45}=\\dfrac{5}{5}=1$.\nSuy ra $AB=50.1=50$ (km).\nVậy quãng đường $AB$ dài $50$ km.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002748",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $5x^6+6x^5+x^4-3x^2+7$ là:",
+  "lua_chon": [
+   "$6$",
+   "$7$",
+   "$4$",
+   "$5$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hệ số cao nhất là hệ số của hạng tử có số mũ lớn nhất.\n**Bước 1.** Tìm hạng tử có số mũ lớn nhất của đa thức.\n**Bước 2.** Lấy hệ số đứng trước biến của hạng tử đó.\n**Bước 3.** Đối chiếu với các phương án.\n**Phần 2. Trình bày**\nHạng tử có số mũ lớn nhất là $5x^6$.\nVậy hệ số cao nhất là $5$.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003210",
+  "loai": "tu_luan",
+  "de": "Cho $P(x)=-3x^5+\\dfrac{1}{2}x^4-8x^3+x^2-1009$ và $Q(x)=3x^5+\\dfrac{1}{2}x^4-2x^3+x-1010$\na) Tính $P(x)+Q(x)+2024$\nb) Tính $Q(x)-P(x)+1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cộng trừ các đa thức bằng cách cộng trừ các hạng tử đồng dạng, hằng số cộng thêm được gộp vào hệ số tự do.\n**Bước 1.** Ý a: cộng $P(x)$ với $Q(x)$ theo từng số mũ rồi cộng thêm $2024$ vào hệ số tự do.\n**Bước 2.** Ý b: viết $Q(x)-P(x)$ bằng cách đổi dấu các hạng tử của $P(x)$ rồi thu gọn.\n**Bước 3.** Cộng thêm $1$ vào hệ số tự do và kiểm tra các hạng tử triệt tiêu.\n**Phần 2. Trình bày**\na)\n$P(x)+Q(x)+2024$\n$=\\left(-3x^5+3x^5\\right)+\\left(\\dfrac{1}{2}x^4+\\dfrac{1}{2}x^4\\right)+\\left(-8x^3-2x^3\\right)+x^2+x+\\left(-1009-1010+2024\\right)$\n$=x^4-10x^3+x^2+x+5$\nb)\n$Q(x)-P(x)+1$\n$=\\left(3x^5+3x^5\\right)+\\left(\\dfrac{1}{2}x^4-\\dfrac{1}{2}x^4\\right)+\\left(-2x^3+8x^3 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002854",
+  "loai": "trac_nghiem",
+  "de": "Số $x$ thỏa mãn $\\dfrac{3}{4}=\\dfrac{-15}{x}$ là số:",
+  "lua_chon": [
+   "$14$.",
+   "$-20$.",
+   "$10$.",
+   "$15$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trong một tỉ lệ thức, tích hai ngoại tỉ bằng tích hai trung tỉ nên có thể đưa về phương trình bậc nhất một ẩn.\n**Bước 1.** Nhận ra mẫu số $x$ phải khác $0$ rồi viết đẳng thức hai tích chéo.\n**Bước 2.** Giải phương trình vừa lập để tìm giá trị của $x$.\n**Bước 3.** Đối chiếu giá trị tìm được với bốn phương án để chọn đáp án.\n**Phần 2. Trình bày**\nTừ $\\dfrac{3}{4}=\\dfrac{-15}{x}$ ($x\\ne0$) suy ra $3.x=4.(-15)$\n$3x=-60$\n$x=-20$\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003131",
+  "loai": "trac_nghiem",
+  "de": "Hệ số tự do của đa thức $P(x)=x^3-5x+4$ là:",
+  "lua_chon": [
+   "$1$",
+   "$2$",
+   "$4$",
+   "$-5$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hệ số tự do của đa thức một biến là số hạng không chứa biến.\n**Bước 1.** Nhận diện từng số hạng của đa thức và xem số hạng nào không có biến $x$.\n**Bước 2.** Lấy đúng số hạng đó, giữ nguyên dấu của nó.\n**Bước 3.** Phân biệt với hệ số của $x$ và hệ số của $x^3$ để loại các phương án còn lại.\n**Phần 2. Trình bày**\nCác số hạng của $P(x)$ là $x^3$; $-5x$; $4$.\nSố hạng không chứa biến là $4$ nên hệ số tự do của $P(x)$ là $4$.\n$1$ là hệ số của $x^3$ và $-5$ là hệ số của $x$ nên phương án A, D loại.\nĐa thức không có hệ số nào bằng $2$ nên phương án B loại.\nChọn C.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002919",
+  "loai": "tu_luan",
+  "de": "Tìm các số $x$, $y$ biết: $\\dfrac{x}{8}=\\dfrac{y}{12}$ và $2x+3y=13$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân tử và mẫu để tạo ra tử là $2x$ và $3y$, rồi dùng tính chất dãy tỉ số bằng nhau với tổ hợp $2x+3y$.\n**Bước 1.** Nhân cả hai vế của tỉ số thứ nhất với $2$ và của tỉ số thứ hai với $3$.\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng $2x+3y$.\n**Bước 3.** Từ giá trị chung tìm $x$, $y$ rồi thử lại điều kiện đề.\n**Phần 2. Trình bày**\n$\\dfrac{x}{8}=\\dfrac{y}{12}$ nên $\\dfrac{2x}{16}=\\dfrac{3y}{36}$.\nÁp dụng tính chất của dãy tỉ số bằng nhau, ta có:\n$\\dfrac{2x}{16}=\\dfrac{3y}{36}=\\dfrac{2x+3y}{16+36}=\\dfrac{13}{52}=\\dfrac{1}{4}$\nSuy ra:\n$x=\\dfrac{1}{4}.8=2$\n$y=\\dfrac{1}{4}.12=3$\nVậy $x=2$; $y=3$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002983",
+  "loai": "tu_luan",
+  "de": "Tìm các số $x$, $y$, $z$ biết: $4x=3y=2z$ và $x+y+z=65$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia ba tích bằng nhau cho bội chung nhỏ nhất của $4$, $3$, $2$ để có dãy tỉ số bằng nhau.\n**Bước 1.** Tìm bội chung nhỏ nhất của các hệ số $4$, $3$, $2$.\n**Bước 2.** Chia cả ba vế cho số đó để được dãy tỉ số bằng nhau.\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng $x+y+z$.\n**Phần 2. Trình bày**\nChia cả ba vế của $4x=3y=2z$ cho $12$ (bội chung nhỏ nhất của $4$, $3$, $2$):\n$\\dfrac{4x}{12}=\\dfrac{3y}{12}=\\dfrac{2z}{12}$\n$\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{6}$\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n$\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{6}=\\dfrac{x+y+z}{3+4+6}=\\dfrac{65}{13}=5$\nSuy ra $x=3.5=15$; $y=4.5=20$; $z=6.5=30$.\nVậy $x=15$; $y=20$; $z= …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003390",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức biểu thị quãng đường ô tô chạy trong $5$ (h), với vận tốc $x$ km/h là:",
+  "lua_chon": [
+   "$25x$.",
+   "$2,5x$.",
+   "$5x$.",
+   "$1,25x$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** quãng đường bằng vận tốc nhân với thời gian, với vận tốc là $x$ km/h và thời gian là $5$ giờ.\n**Bước 1.** Xác định đại lượng nào là vận tốc, đại lượng nào là thời gian.\n**Bước 2.** Viết công thức quãng đường bằng vận tốc nhân thời gian rồi thay dữ kiện của đề vào.\n**Bước 3.** Viết gọn biểu thức rồi chọn phương án trùng khớp.\n**Phần 2. Trình bày**\nQuãng đường bằng vận tốc nhân với thời gian nên quãng đường ô tô chạy trong $5$ giờ là $x.5=5x$ (km).\nChọn C.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002708",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Những kết quả thuận lợi của biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số nhỏ hơn $5$\" là:",
+  "lua_chon": [
+   "mặt 4 chấm, mặt 5 chấm, mặt 6 chấm.",
+   "mặt 3 chấm, mặt 4 chấm, mặt 5 chấm, mặt 6 chấm.",
+   "mặt 1 chấm, mặt 2 chấm, mặt 3 chấm, mặt 5 chấm.",
+   "mặt 1 chấm, mặt 2 chấm, mặt 3 chấm, mặt 4 chấm."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** kết quả thuận lợi của một biến cố là những kết quả có thể xảy ra làm cho biến cố đó xảy ra.\n**Bước 1.** Liệt kê mọi kết quả có thể khi gieo một xúc xắc.\n**Bước 2.** Chọn trong đó những kết quả có số chấm thoả điều kiện nhỏ hơn $5$.\n**Bước 3.** Đối chiếu với các phương án, chú ý số $5$ không nhỏ hơn $5$.\n**Phần 2. Trình bày**\nCác kết quả có thể khi gieo xúc xắc là mặt $1$, $2$, $3$, $4$, $5$, $6$ chấm.\nSố chấm nhỏ hơn $5$ là $1$; $2$; $3$; $4$.\nVậy các kết quả thuận lợi là mặt 1 chấm, mặt 2 chấm, mặt 3 chấm, mặt 4 chấm.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003040",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị: \"Tổng hai số $a$ và $b$ nhân với hiệu hai số $a$ và $b$\" là:",
+  "lua_chon": [
+   "$a+b.a-b$",
+   "$(a-b)(a+b)$",
+   "$(a^2+b^2).(a^2-b^2)$",
+   "$(a+b)^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** viết riêng biểu thức của tổng và của hiệu, đặt mỗi biểu thức trong dấu ngoặc rồi nhân với nhau.\n**Bước 1.** Viết biểu thức của \"tổng hai số $a$ và $b$\".\n**Bước 2.** Viết biểu thức của \"hiệu hai số $a$ và $b$\".\n**Bước 3.** Nhân hai biểu thức trong ngoặc rồi đối chiếu các phương án.\n**Phần 2. Trình bày**\nTổng hai số $a$ và $b$ là $a+b$; hiệu hai số $a$ và $b$ là $a-b$.\nTổng nhân với hiệu là $(a+b)(a-b)$, tức $(a-b)(a+b)$.\nPhương án A không có ngoặc nên là $a+(b.a)-b$, sai.\nPhương án C dùng bình phương của $a$, $b$ nên sai; phương án D là bình phương của tổng nên sai.\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003175",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị của $x$ biết: $(3x+2).2x-6x^2-x=-3$.",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đa thức ở vế trái rồi gộp hạng tử đồng dạng để đưa về phương trình bậc nhất.\n**Bước 1.** Nhân $(3x+2)$ với $2x$ rồi bỏ ngoặc ở vế trái.\n**Bước 2.** Gộp các hạng tử đồng dạng, các hạng tử bậc hai sẽ triệt tiêu nhau.\n**Bước 3.** Giải phương trình bậc nhất còn lại bằng quy tắc chuyển vế.\n**Phần 2. Trình bày**\n$(3x+2).2x-6x^2-x=-3$\n$6x^2+4x-6x^2-x=-3$\n$3x=-3$\n$x=-3:3$\n$x=-1$.\nVậy $x=-1$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003408",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị của biểu thức $A=2x-3y^2+2$ với $x=0,5$ và $y=-3$.",
+  "dap_an": "-24",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thay giá trị của các biến vào biểu thức rồi tính theo thứ tự luỹ thừa, nhân, cộng trừ.\n**Bước 1.** Thay $x$ và $y$ bằng các giá trị đã cho, đặt số âm trong ngoặc.\n**Bước 2.** Tính $y^2$ của số âm trước, chú ý bình phương của số âm là số dương.\n**Bước 3.** Thực hiện các phép nhân rồi cộng trừ.\n**Phần 2. Trình bày**\nThay $x=0,5$ và $y=-3$ vào biểu thức $A=2x-3y^2+2$ ta được:\n$A=2.0,5-3.(-3)^2+2$\n$=1-27+2$\n$=-24$\nVậy giá trị của biểu thức bằng $-24$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003157",
+  "loai": "trac_nghiem",
+  "de": "Viết ngẫu nhiên một số tự nhiên có một chữ số. Xét biến cố $A$: \"Số tự nhiên được viết ra là số lớn hơn $3$\". Số kết quả thuận lợi của biến cố $A$ là",
+  "lua_chon": [
+   "$5$",
+   "$6$",
+   "$7$",
+   "$\\dfrac{3}{5}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** kết quả thuận lợi cho biến cố là kết quả có thể xảy ra mà làm cho biến cố xảy ra.\n**Bước 1.** Liệt kê tất cả các số tự nhiên có một chữ số, đó là các kết quả có thể xảy ra.\n**Bước 2.** Chọn trong danh sách đó các số thoả điều kiện của biến cố $A$.\n**Bước 3.** Đếm số kết quả vừa chọn rồi đối chiếu với các phương án, chú ý đề hỏi số kết quả chứ không hỏi xác suất.\n**Phần 2. Trình bày**\nCác số tự nhiên có một chữ số là: $0$; $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$.\nCác số lớn hơn $3$ là: $4$; $5$; $6$; $7$; $8$; $9$.\nVậy có $6$ kết quả thuận lợi cho biến cố $A$.\nPhương án D là một phân số (giống một xác suất), không phải số kết quả nên loại.\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003260",
+  "loai": "tu_luan",
+  "de": "Thu gọn đa thức sau: $C=2x(3x^3-x)-4x^2(x-x^2+1)+(x-3x^2)x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ lần lượt ba ngoặc bằng phép nhân phân phối rồi gộp các hạng tử cùng bậc.\n**Bước 1.** Nhân $2x$, $-4x^2$ và $x$ với từng hạng tử của đa thức trong ngoặc tương ứng.\n**Bước 2.** Viết lại toàn bộ các hạng tử thu được, chú ý dấu trừ đứng trước $4x^2$.\n**Bước 3.** Gộp các hạng tử đồng dạng theo từng bậc rồi sắp xếp giảm dần.\n**Phần 2. Trình bày**\n$C=2x(3x^3-x)-4x^2(x-x^2+1)+(x-3x^2)x$\n$C=6x^4-2x^2-4x^3+4x^4-4x^2+x^2-3x^3$\n$C=(6x^4+4x^4)+(-4x^3-3x^3)+(-2x^2-4x^2+x^2)$\n$C=10x^4-7x^3-5x^2$\nVậy $C=10x^4-7x^3-5x^2$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003289",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $F(x)=ax^3+2bx^2+3cx+4d$ với các hệ số $a$, $b$, $c$, $d$ là các số nguyên. Chứng minh rằng không thể đồng thời tồn tại $F(7)=73$ và $F(3)=58$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính hiệu $F(7)-F(3)$, nó luôn chia hết cho $4$ với mọi hệ số nguyên, trong khi hiệu của hai giá trị đề cho thì không chia hết cho $4$.\n**Bước 1.** Viết $F(7)$ và $F(3)$ theo $a$, $b$, $c$, $d$ rồi trừ vế theo vế để số hạng $4d$ mất đi.\n**Bước 2.** Tính các hiệu $7^3-3^3$, $7^2-3^2$, $7-3$ và nhận ra mỗi hiệu đều chia hết cho $4$.\n**Bước 3.** Suy ra hiệu $F(7)-F(3)$ chia hết cho $4$ vì $a$, $b$, $c$ là các số nguyên.\n**Bước 4.** So sánh với hiệu $73-58$ để chỉ ra điều mâu thuẫn.\n**Chú ý:** bài này chứng minh bằng phản chứng, nên phải giả sử cả hai điều kiện cùng xảy ra.\n**Phần 2. Trình bày**\nGiả sử tồn tại các số nguyên $a$, $b$, $c$, $d$ để $F(7)=73$ và $ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003502",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức $C(x)=-\\dfrac{1}{2}-3x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cho đa thức bằng $0$ rồi cô lập hạng tử chứa $x$ bằng quy tắc chuyển vế.\n**Bước 1.** Lập phương trình $C(x)=0$ và nhận ra hệ số của $x$ là số âm.\n**Bước 2.** Chuyển $-\\dfrac{1}{2}$ sang vế phải để hạng tử chứa $x$ ở một vế.\n**Bước 3.** Chia hai vế cho hệ số của $x$ rồi kiểm tra dấu của kết quả.\n**Chú ý:** chia hai vế cho một số âm thì kết quả đổi dấu đúng một lần.\n**Phần 2. Trình bày**\nCho $C(x)=0$, ta có $-\\dfrac{1}{2}-3x=0$\n$-3x=\\dfrac{1}{2}$\n$x=\\dfrac{1}{2}:(-3)$\n$x=-\\dfrac{1}{6}$\nVậy nghiệm của đa thức $C(x)$ là $x=-\\dfrac{1}{6}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002885",
+  "loai": "tu_luan",
+  "de": "Tìm các số $x$, $y$, $z$ biết: $x:y:z=6:8:9$ và $x-y+z=21$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi $x:y:z=6:8:9$ thành dãy phân số rồi dùng tổng đại số $x-y+z$ với dấu đúng như đề.\n**Bước 1.** Viết dãy tỉ số bằng nhau $\\dfrac{x}{6}=\\dfrac{y}{8}=\\dfrac{z}{9}$.\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với dấu cộng trừ giống biểu thức đề cho.\n**Bước 3.** Tính tỉ số chung rồi suy ra ba số $x$, $y$, $z$.\n**Phần 2. Trình bày**\nVì $x:y:z=6:8:9$ nên $\\dfrac{x}{6}=\\dfrac{y}{8}=\\dfrac{z}{9}$\n$\\dfrac{x}{6}=\\dfrac{y}{8}=\\dfrac{z}{9}=\\dfrac{x-y+z}{6-8+9}=\\dfrac{21}{7}=3$\n$x=6.3=18$\n$y=8.3=24$\n$z=9.3=27$\nVậy $x=18$; $y=24$; $z=27$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002663",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $\\dfrac{x}{10}=\\dfrac{22}{5}$.",
+  "dap_an": "44",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai tỉ số bằng nhau thì tích chéo bằng nhau, từ đó tìm được số chưa biết.\n**Bước 1.** Nhận ra đề cho một tỉ lệ thức có một số hạng chưa biết là $x$.\n**Bước 2.** Viết tích hai số hạng ở hai đường chéo bằng nhau để có phép nhân chứa $x$.\n**Bước 3.** Chia hai vế cho hệ số của $x$ rồi kết luận.\n**Phần 2. Trình bày**\n$\\dfrac{x}{10}=\\dfrac{22}{5}$\nSuy ra $x.5=10.22$ (tính chất của tỉ lệ thức)\n$x.5=220$\n$x=220:5$\n$x=44$\nVậy $x=44$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002825",
+  "loai": "tu_luan",
+  "de": "Tìm hai số $x$, $y$ biết: $\\dfrac{x}{4}=\\dfrac{y}{8}$ và $x+y=48$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** áp dụng tính chất dãy tỉ số bằng nhau để có tỉ số chung của $x$, $y$ qua tổng $x+y$.\n**Bước 1.** Nhận ra điều kiện về tổng nên dùng tính chất cộng tử với tử, mẫu với mẫu.\n**Bước 2.** Tính giá trị chung của các tỉ số.\n**Bước 3.** Suy ra từng số bằng cách nhân giá trị chung với mẫu tương ứng.\n**Phần 2. Trình bày**\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n$\\dfrac{x}{4}=\\dfrac{y}{8}=\\dfrac{x+y}{4+8}=\\dfrac{48}{12}=4$.\nSuy ra $x=4.4=16$; $y=8.4=32$.\nVậy $x=16$; $y=32$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002692",
+  "loai": "trac_nghiem",
+  "de": "Từ đẳng thức $3.x=(-7).y$ ta có thể lập được tỉ lệ thức là:",
+  "lua_chon": [
+   "$\\dfrac{x}{3}=\\dfrac{y}{-7}$.",
+   "$\\dfrac{x}{-7}=\\dfrac{y}{3}$.",
+   "$\\dfrac{x}{y}=\\dfrac{3}{-7}$.",
+   "$\\dfrac{x}{3}=\\dfrac{-7}{y}$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** từ $a.d=b.c$ ta lập được tỉ lệ thức bằng cách chuyển hai thừa số của một vế làm tử và mẫu ở hai phân số.\n**Bước 1.** Xác định hai tích ở hai vế của đẳng thức đã cho để biết cặp thừa số nào nhân với nhau.\n**Bước 2.** Với mỗi phương án, nhân chéo tử của phân số này với mẫu của phân số kia để được đẳng thức mới.\n**Bước 3.** So sánh đẳng thức mới với $3.x=(-7).y$ rồi chọn phương án trùng khớp.\n**Phần 2. Trình bày**\nPhương án A: nhân chéo được $x.(-7)=3.y$, khác $3.x=(-7).y$ nên loại.\nPhương án B: nhân chéo được $x.3=(-7).y$, chính là $3.x=(-7).y$ nên nhận.\nPhương án C: nhân chéo được $x.(-7)=3.y$, khác đẳng thức đã cho nên loại.\nPhương án D: nhân chéo được $x. …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002773",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết $\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{4}$ và $2x+3y-5z=-21$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân tử và mẫu để tử là $2x$, $3y$, $5z$ rồi dùng tính chất dãy tỉ số bằng nhau.\n**Bước 1.** Biến đổi ba tỉ số thành $\\dfrac{2x}{4}$, $\\dfrac{3y}{9}$, $\\dfrac{5z}{20}$.\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với tử là $2x+3y-5z$.\n**Bước 3.** Tìm giá trị chung rồi suy ra $x$, $y$, $z$.\n**Phần 2. Trình bày**\nTừ $\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{4}$ ta có $\\dfrac{2x}{4}=\\dfrac{3y}{9}=\\dfrac{5z}{20}$.\nÁp dụng tính chất dãy tỉ số bằng nhau:\n$\\dfrac{2x}{4}=\\dfrac{3y}{9}=\\dfrac{5z}{20}=\\dfrac{2x+3y-5z}{4+9-20}=\\dfrac{-21}{-7}=3$\nSuy ra $x=2.3=6$; $y=3.3=9$; $z=4.3=12$.\nVậy $x=6$; $y=9$; $z=12$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003185",
+  "loai": "tu_luan",
+  "de": "Có $10$ tấm thẻ được đánh số từ $1$ đến $10$. Rút ngẫu nhiên một tấm thẻ từ $10$ tấm trên và kiểm tra xem số ghi trên thẻ đó là bao nhiêu. Tính xác suất của biến cố:\na) $A$: \"Trên thẻ rút ra có ghi số chẵn\".\nb) $B$: \"Trên thẻ rút ra có ghi số nguyên tố\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể, vì các thẻ đều có khả năng được rút như nhau.\n**Bước 1.** Ý a: liệt kê các số chẵn trong các số từ $1$ đến $10$ rồi đếm.\n**Bước 2.** Ý a: lập tỉ số số kết quả thuận lợi với tổng số thẻ và rút gọn phân số.\n**Bước 3.** Ý b: liệt kê các số nguyên tố trong các số từ $1$ đến $10$, nhớ rằng $1$ không phải số nguyên tố.\n**Bước 4.** Ý b: lập tỉ số với tổng số thẻ rồi rút gọn phân số.\n**Phần 2. Trình bày**\na)\nCó $10$ kết quả có thể xảy ra, đồng khả năng.\nCác số chẵn là: $2$; $4$; $6$; $8$; $10$ nên có $5$ kết quả thuận lợi cho biến cố $A$.\nXác suất của biến cố $A$ là $\\dfrac{5}{10}=\\dfr …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002678",
+  "loai": "tu_luan",
+  "de": "Trong đợt phát động phong trào \"Lớp học sạch – Trường học xanh\", ba lớp 7A, 7B, 7C cử ra mỗi lớp một nhóm học sinh để hoàn thiện ba công trình măng non giống nhau. Biết nhóm lớp 7A hoàn thiện trong $4$ ngày, nhóm lớp 7B hoàn thiện trong $8$ ngày, nhóm lớp 7C hoàn thiện trong $6$ ngày. Hỏi mỗi lớp cử ra bao nhiêu học sinh, biết nhóm lớp 7A nhiều hơn nhóm lớp 7C là $4$ bạn và năng suất của mỗi học sinh là như nhau.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** công việc giống nhau và năng suất mỗi học sinh như nhau nên số học sinh và số ngày hoàn thành là hai đại lượng tỉ lệ nghịch.\n**Bước 1.** Gọi số học sinh của ba nhóm rồi lập tích số học sinh với số ngày, các tích này bằng nhau.\n**Bước 2.** Chia các tích bằng nhau cho bội chung nhỏ nhất của các số ngày để đưa về dãy tỉ số bằng nhau.\n**Bước 3.** Dùng hiệu số học sinh của nhóm 7A và nhóm 7C và tính chất dãy tỉ số bằng nhau để tìm giá trị chung.\n**Bước 4.** Tính số học sinh từng nhóm rồi kiểm tra lại với đề bài.\n**Phần 2. Trình bày**\nGọi số học sinh của nhóm lớp 7A, 7B, 7C lần lượt là $a$, $b$, $c$ ($a,b,c\\in\\mathbb{N}^*$).\nVì ba công trình giống nhau và năng s …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003207",
+  "loai": "tu_luan",
+  "de": "Ba đội cùng chuyển một khối lượng gạch như nhau. Thời gian để đội thứ nhất, đội thứ hai và đội thứ ba làm xong công việc lần lượt là $2$ giờ, $3$ giờ, $4$ giờ. Tính số người tham gia làm việc của mỗi đội, biết rằng số người của đội thứ ba ít hơn số người của đội thứ hai là $5$ người.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cùng khối lượng công việc thì số người và thời gian làm xong là hai đại lượng tỉ lệ nghịch.\n**Bước 1.** Đặt ẩn là số người của ba đội.\n**Bước 2.** Lập $2x=3y=4z$ rồi chia cho $12$ để có dãy tỉ số bằng nhau.\n**Bước 3.** Dùng hiệu số người của đội hai và đội ba để tìm tỉ số chung rồi tính số người mỗi đội.\n**Phần 2. Trình bày**\nGọi số người của đội thứ nhất, thứ hai, thứ ba lần lượt là $x$, $y$, $z$ ($x,y,z\\in\\mathbb{N}^*$).\nVì ba đội chuyển cùng một khối lượng gạch nên số người và thời gian tỉ lệ nghịch với nhau.\nDo đó $2x=3y=4z$.\nChia cả ba vế cho $12$ (là bội chung nhỏ nhất của $2$, $3$, $4$) ta được $\\dfrac{x}{6}=\\dfrac{y}{4}=\\dfrac{z}{3}$.\nVì số người đ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002753",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đơn thức $\\dfrac{1}{3}x^2x^3$ là:",
+  "lua_chon": [
+   "$1$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn đơn thức rồi lấy số mũ của biến.\n**Bước 1.** Nhân các luỹ thừa cùng cơ số $x$ bằng cách cộng số mũ.\n**Bước 2.** Viết đơn thức dưới dạng thu gọn.\n**Bước 3.** Lấy số mũ của biến làm bậc.\n**Phần 2. Trình bày**\n$\\dfrac{1}{3}x^2x^3=\\dfrac{1}{3}x^{2+3}=\\dfrac{1}{3}x^5$\nnên bậc của đơn thức là $5$.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002998",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $C(x)=x^2-2x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt thừa số chung để đưa đa thức về tích; tích bằng $0$ khi có ít nhất một thừa số bằng $0$.\n**Bước 1.** Cho đa thức đã cho bằng không để lập phương trình.\n**Bước 2.** Đặt $x$ làm thừa số chung để viết thành tích.\n**Bước 3.** Cho từng thừa số bằng $0$ để tìm các nghiệm.\n**Phần 2. Trình bày**\nCho $C(x)=0$ thì $x^2-2x=0$.\n$x.(x-2)=0$\nSuy ra $x=0$ hoặc $x-2=0$, tức $x=2$.\nVậy nghiệm của $C(x)$ là $x=0$ và $x=2$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002830",
+  "loai": "tu_luan",
+  "de": "Tìm hai số $x$, $y$ biết: $\\dfrac{x}{2}=\\dfrac{y}{5}$ và $x.y=10$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt giá trị chung bằng $k$ rồi dùng điều kiện về tích $x.y$ để tìm $k^2$.\n**Bước 1.** Đặt giá trị chung của hai tỉ số bằng $k$ để có $x$ và $y$ theo $k$.\n**Bước 2.** Thay vào $x.y=10$ để lập phương trình chứa $k^2$.\n**Bước 3.** Giải để có hai giá trị của $k$ rồi tính từng cặp $(x;y)$.\n**Phần 2. Trình bày**\nĐặt $\\dfrac{x}{2}=\\dfrac{y}{5}=k$, suy ra $x=2k$; $y=5k$.\nTừ $x.y=10$ ta có $2k.5k=10$\n$10k^2=10$\n$k^2=1$ nên $k=1$ hoặc $k=-1$.\nVới $k=1$: $x=2$; $y=5$.\nVới $k=-1$: $x=-2$; $y=-5$.\nVậy $(x;y)\\in\\{(2;5);(-2;-5)\\}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002930",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong tỉ lệ thức sau: $\\dfrac{6}{-36}=\\dfrac{x}{-28}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trong một tỉ lệ thức, tích hai ngoại tỉ bằng tích hai trung tỉ.\n**Bước 1.** Viết đẳng thức tích chéo của tỉ lệ thức đã cho.\n**Bước 2.** Tính tích đã biết ở vế còn lại rồi chia cho thừa số đứng cạnh $x$.\n**Bước 3.** Rút gọn phân số vừa tìm được.\n**Chú ý:** hai mẫu số đều âm nên phải xét dấu cẩn thận khi nhân và chia.\n**Phần 2. Trình bày**\n$\\dfrac{6}{-36}=\\dfrac{x}{-28}$\nSuy ra $x.(-36)=6.(-28)$ (tính chất của tỉ lệ thức)\n$x.(-36)=-168$\n$x=\\dfrac{-168}{-36}=\\dfrac{14}{3}$.\nVậy $x=\\dfrac{14}{3}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003311",
+  "loai": "tu_luan",
+  "de": "Thu gọn đa thức $C=2x(3x^3-x)-4x^2(x-x^2+1)+(x-3x^2)x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân từng đơn thức với đa thức trong ngoặc, rồi nhóm các hạng tử theo bậc để cộng trừ.\n**Bước 1.** Phá cả ba tích, mỗi tích nhân đơn thức với từng hạng tử và giữ đúng dấu.\n**Bước 2.** Nhóm các hạng tử cùng bậc của biến thành từng cặp hoặc từng nhóm.\n**Bước 3.** Cộng trừ hệ số trong mỗi nhóm rồi sắp xếp theo bậc giảm dần.\n**Phần 2. Trình bày**\n$C=2x(3x^3-x)-4x^2(x-x^2+1)+(x-3x^2)x$\n$=6x^4-2x^2-4x^3+4x^4-4x^2+x^2-3x^3$\n$=(6x^4+4x^4)+(-4x^3-3x^3)+(-2x^2-4x^2+x^2)$\n$=10x^4-7x^3-5x^2$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003248",
+  "loai": "tu_luan",
+  "de": "Làm tính chia: $\\left(x^2+2x+x^2-4\\right):(x+2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn đa thức bị chia rồi chia từng bước hạng tử bậc cao nhất cho tới khi dư bằng $0$.\n**Bước 1.** Thu gọn đa thức bị chia và sắp xếp giảm dần.\n**Bước 2.** Chia hạng tử bậc cao nhất cho $x$, nhân lại với $(x+2)$ rồi trừ.\n**Bước 3.** Lặp lại với đa thức dư cho tới khi dư bằng $0$.\n**Phần 2. Trình bày**\n$x^2+2x+x^2-4=2x^2+2x-4$\n$2x^2+2x-4=2x(x+2)-2(x+2)$\n$=(x+2)(2x-2)$\nDo đó $\\left(2x^2+2x-4\\right):(x+2)=2x-2$.\nVậy thương là $2x-2$, dư $0$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003187",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $M(x)=x^3-x^2-5x+4$ và $N(x)=x-3$.\na) Tính $M(x):N(x)$.\nb) Tìm giá trị nguyên của $x$ để đa thức $M(x)$ chia hết cho đa thức $N(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia đa thức một biến theo từng bước, lấy hạng tử cao nhất của số bị chia chia cho hạng tử cao nhất của số chia, còn số dư dùng để tìm điều kiện chia hết.\n**Bước 1.** Ý a: chia hạng tử bậc cao nhất của $M(x)$ cho $x$, nhân kết quả với $x-3$ rồi trừ để được dư mới.\n**Bước 2.** Ý a: lặp lại cho đến khi dư có bậc nhỏ hơn bậc của $N(x)$, rồi viết $M(x)$ bằng thương nhân số chia cộng dư.\n**Bước 3.** Ý b: từ đẳng thức ở ý a nhận ra $M(x)$ chia hết cho $x-3$ khi và chỉ khi số dư chia hết cho $x-3$.\n**Bước 4.** Ý b: tìm các ước nguyên của số dư rồi suy ra $x$, nhớ loại $x$ làm $N(x)=0$.\n**Phần 2. Trình bày**\na)\n$M(x):N(x)=(x^3-x^2-5x+4):(x-3)$\nChia $x^3$ cho $x$ đ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003243",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $(12x-5)(4x-1)+(3x-7)(1-16x)=81$",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đa thức để bỏ ngoặc, hai hạng tử $x^2$ đối nhau triệt tiêu nên còn phương trình bậc nhất.\n**Bước 1.** Nhân từng cặp đa thức ở vế trái.\n**Bước 2.** Cộng hai kết quả và thu gọn.\n**Bước 3.** Chuyển hạng tử tự do sang vế phải rồi chia hai vế để tìm $x$.\n**Phần 2. Trình bày**\n$(12x-5)(4x-1)+(3x-7)(1-16x)=81$\n$48x^2-12x-20x+5+3x-48x^2-7+112x=81$\n$83x-2=81$\n$83x=83$\n$x=1$\nVậy $x=1$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002828",
+  "loai": "tu_luan",
+  "de": "Tìm hai số $x$, $y$ biết: $\\dfrac{x}{3}=\\dfrac{y}{7}$ và $x^2+y^2=58$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt giá trị chung của các tỉ số bằng $k$ rồi biểu diễn $x$, $y$ theo $k$ để dùng điều kiện về tổng bình phương.\n**Bước 1.** Đặt $\\dfrac{x}{3}=\\dfrac{y}{7}=k$ để viết $x$ và $y$ qua $k$.\n**Bước 2.** Thay vào điều kiện $x^2+y^2=58$ để tìm $k^2$.\n**Bước 3.** Xét cả hai giá trị của $k$ rồi tính các cặp $(x;y)$ tương ứng.\n**Chú ý:** $k^2=a$ có hai nghiệm $k$ đối nhau nên có hai cặp $(x;y)$.\n**Phần 2. Trình bày**\nĐặt $\\dfrac{x}{3}=\\dfrac{y}{7}=k$, suy ra $x=3k$; $y=7k$.\nTừ $x^2+y^2=58$ ta có $9k^2+49k^2=58$\n$58k^2=58$\n$k^2=1$ nên $k=1$ hoặc $k=-1$.\nVới $k=1$: $x=3$; $y=7$.\nVới $k=-1$: $x=-3$; $y=-7$.\nVậy $(x;y)\\in\\{(3;7);(-3;-7)\\}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003345",
+  "loai": "tu_luan",
+  "de": "Lớp $7A$ mở gian hàng tại Hội chợ Xuân với $3$ mặt hàng chính. Sau khi trừ chi phí nguyên liệu, số tiền lãi trên mỗi sản phẩm thu được như sau:\nMỗi cây Kẹo bông lãi $3000$ đồng.\nMỗi suất Bánh tráng lãi $4000$ đồng.\nMỗi ly Trà sữa lãi $6000$ đồng.\nCuối ngày, lớp trưởng tổng kết thấy rằng tổng số tiền lãi thu được từ mỗi loại mặt hàng là bằng nhau và cả ngày lớp đã bán được tổng cộng $180$ sản phẩm.\na) Tính số lượng mỗi loại sản phẩm lớp đã bán.\nb) Tổng số tiền lãi mà gian hàng thu được là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tiền lãi mỗi loại bằng nhau nên số sản phẩm tỉ lệ nghịch với tiền lãi trên mỗi sản phẩm.\n**Bước 1.** Ý a: gọi số lượng từng loại rồi viết đẳng thức tiền lãi của ba loại bằng nhau.\n**Bước 2.** Ý a: chia cho bội chung nhỏ nhất của các hệ số để được dãy tỉ số bằng nhau.\n**Bước 3.** Ý a: dùng tổng $180$ sản phẩm và tính chất dãy tỉ số bằng nhau để tìm số lượng.\n**Bước 4.** Ý b: tính tiền lãi của một loại rồi nhân với số loại hàng để được tổng lãi.\n**Phần 2. Trình bày**\na)\nGọi số cây kẹo bông, số suất bánh tráng, số ly trà sữa lần lượt là $a$, $b$, $c$ (sản phẩm), với $a$, $b$, $c$ nguyên dương.\nTheo đề bài, $a+b+c=180$ và $3000a=4000b=6000c$.\nBội chung nhỏ nhấ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003480",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức.\na) $A=(x-2)^2+(y+1)^2+1$\nb) $B=7-(x+3)^2$\nc) $C=\\left|2x-3\\right|-13$\nd) $D=11-\\left|2x-13\\right|$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bình phương và giá trị tuyệt đối luôn không âm, nên mỗi biểu thức bị chặn bởi một hằng số, dấu bằng xảy ra khi phần đó bằng $0$.\n**Bước 1.** Ý a: dùng việc mỗi bình phương luôn không âm để đánh giá tổng cộng thêm hằng số.\n**Bước 2.** Ý b: đổi chiều bất đẳng thức khi nhân hai vế với $-1$ rồi đánh giá hiệu của hằng số và một bình phương.\n**Bước 3.** Ý c và ý d: dùng giá trị tuyệt đối luôn không âm để đánh giá, chú ý dấu của giá trị tuyệt đối trong từng biểu thức.\n**Bước 4.** Với mỗi ý, tìm giá trị của biến làm dấu bằng xảy ra rồi mới kết luận giá trị nhỏ nhất hay lớn nhất.\n**Phần 2. Trình bày**\na)\nVì $(x-2)^2\\ge0$ và $(y+1)^2\\ge0$ với mọi $x$, $y$ nên $A=(x- …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003519",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $5x(x-3)=(x-2)(5x-1)-5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân phá ngoặc hai vế, hai hạng tử $5x^2$ triệt tiêu, còn phương trình bậc nhất.\n**Bước 1.** Nhân đơn thức với đa thức ở vế trái và nhân hai đa thức ở vế phải.\n**Bước 2.** Gộp hạng tử đồng dạng ở vế phải rồi chuyển các hạng tử chứa $x$ sang một vế.\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm $x$ rồi thử lại.\n**Phần 2. Trình bày**\n$5x(x-3)=(x-2)(5x-1)-5$\n$5x^2-15x=5x^2-x-10x+2-5$\n$5x^2-15x=5x^2-11x-3$\n$-15x+11x=-3$\n$-4x=-3$\n$x=\\dfrac{3}{4}$\nVậy $x=\\dfrac{3}{4}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003017",
+  "loai": "tra_loi_ngan",
+  "de": "Biết đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ là $a$ và $x=2$ khi $y=-4$. Ta có giá trị của hệ số $a$ bằng …",
+  "dap_an": "-8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$ thì $x.y=a$.\n**Bước 1.** Viết công thức liên hệ giữa hai đại lượng tỉ lệ nghịch.\n**Bước 2.** Thay cặp giá trị tương ứng $x=2$, $y=-4$ vào công thức.\n**Bước 3.** Tính tích để tìm hệ số tỉ lệ $a$.\n**Phần 2. Trình bày**\nVì $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$ nên $x.y=a$.\nVới $x=2$, $y=-4$ ta có $a=2.(-4)=-8$.\nVậy $a=-8$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003125",
+  "loai": "tu_luan",
+  "de": "Hưởng ứng \"Tuần lễ học tập suốt đời\", ba lớp 7A, 7B, 7C của một trường Trung học cơ sở đóng góp vào tủ sách của thư viện trường được tất cả $180$ quyển sách tham khảo. Hỏi mỗi lớp đã góp được bao nhiêu quyển sách, biết rằng số sách đóng góp của ba lớp 7A, 7B, 7C tương ứng tỉ lệ với $3$; $4$; $5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đại lượng tỉ lệ với các số cho trước tạo thành dãy tỉ số bằng nhau, kết hợp với tổng đã biết để tìm từng phần.\n**Bước 1.** Gọi số sách của mỗi lớp là một ẩn rồi viết điều kiện về tổng số sách.\n**Bước 2.** Viết dãy tỉ số bằng nhau thể hiện số sách tỉ lệ với $3$; $4$; $5$.\n**Bước 3.** Áp dụng tính chất của dãy tỉ số bằng nhau để tìm giá trị chung của các tỉ số.\n**Bước 4.** Từ giá trị chung tính số sách của từng lớp rồi kiểm tra tổng.\n**Phần 2. Trình bày**\nGọi số quyển sách đóng góp của ba lớp 7A, 7B, 7C lần lượt là $x$; $y$; $z$ ($x,y,z\\in\\mathbb{N}^*$).\nVì ba lớp góp tất cả $180$ quyển nên $x+y+z=180$.\nVì số sách tỉ lệ với $3$; $4$; $5$ nên $\\dfrac{x}{3}=\\d …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002670",
+  "loai": "trac_nghiem",
+  "de": "Bốc ngẫu nhiên một quả bóng từ một chiếc hộp đựng $9$ quả bóng cùng loại được đánh số: $1;2;3;4;5;6;7;8;9$ (hai quả bóng khác nhau thì đánh số khác nhau). Biến cố \"Bốc được quả bóng được đánh số là số nguyên tố\" có bao nhiêu kết quả thuận lợi?",
+  "lua_chon": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$6$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** kết quả thuận lợi cho biến cố là các số trên quả bóng thoả mãn điều kiện của biến cố, nên cần liệt kê rồi đếm.\n**Bước 1.** Nhớ lại số nguyên tố là số tự nhiên lớn hơn $1$ chỉ có hai ước là $1$ và chính nó.\n**Bước 2.** Xét từng số từ $1$ đến $9$ để chọn ra các số nguyên tố.\n**Bước 3.** Đếm các số tìm được rồi đối chiếu với các phương án.\n**Chú ý:** số $1$ không phải là số nguyên tố.\n**Phần 2. Trình bày**\nTrong các số $1;2;3;4;5;6;7;8;9$, các số nguyên tố là $2;3;5;7$.\nVậy biến cố có $4$ kết quả thuận lợi.\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003192",
+  "loai": "trac_nghiem",
+  "de": "Trong các sự kiện, hiện tượng sau: đâu là biến cố chắc chắn",
+  "lua_chon": [
+   "Mặt trời quay quanh Trái Đất",
+   "Khi gieo đồng xu thì được mặt ngửa",
+   "Khi gieo đồng xu thì được mặt sấp",
+   "Ngày mai, Mặt Trời mọc ở phía Đông"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biến cố chắc chắn là biến cố luôn xảy ra; biến cố không thể là biến cố không bao giờ xảy ra; còn lại là biến cố ngẫu nhiên.\n**Bước 1.** Xét từng sự kiện xem có luôn xảy ra, không bao giờ xảy ra hay có thể xảy ra hoặc không.\n**Bước 2.** Loại các sự kiện mà kết quả phụ thuộc may rủi.\n**Bước 3.** Chọn sự kiện luôn xảy ra.\n**Phần 2. Trình bày**\nPhương án A: Mặt Trời không quay quanh Trái Đất nên đây là biến cố không thể.\nPhương án B và C: gieo đồng xu có thể được mặt ngửa hoặc mặt sấp nên là biến cố ngẫu nhiên.\nPhương án D: mỗi ngày Mặt Trời đều mọc ở phía Đông nên đây là biến cố chắc chắn.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003092",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc $1$ lần. Nêu những kết quả thuận lợi cho biến cố và tính xác suất của biến cố:\na) $A$: \"Mặt xuất hiện của xúc xắc có số chấm là số lẻ\".\nb) $B$: \"Mặt xuất hiện của xúc xắc có số chấm là hợp số\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể xảy ra.\n**Bước 1.** Liệt kê tất cả các kết quả có thể xảy ra khi gieo một xúc xắc.\n**Bước 2.** Ý a: tìm các số chấm là số lẻ rồi đếm số kết quả thuận lợi.\n**Bước 3.** Ý b: nhớ định nghĩa hợp số rồi tìm các số chấm là hợp số và đếm.\n**Bước 4.** Lập tỉ số số kết quả thuận lợi trên số kết quả có thể rồi rút gọn.\n**Phần 2. Trình bày**\nKhi gieo một xúc xắc, có $6$ kết quả có thể xảy ra: $1$; $2$; $3$; $4$; $5$; $6$ và các kết quả này đồng khả năng.\na)\nCác kết quả thuận lợi cho biến cố $A$ là: $1$; $3$; $5$.\nCó $3$ kết quả thuận lợi.\nXác suất của biến cố $A$ là $\\dfrac{3}{6}=\\dfrac{1} …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ }
+]

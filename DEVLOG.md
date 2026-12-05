@@ -83118,3 +83118,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **SQL (bản nháp `docs/kho-test/6_kho_test_viec_le.sql`, CHƯA áp):** `fn_kho_test_dem` chỉ đếm câu / bài còn sống (05/12: Đại 85 · HGT 1 · Hình–Học 13 dấu trên câu rác) · `_kho_test_roi` thêm nhánh Hình–Luyện + trigger `trg_kho_test_roi_hinh` (MT / đề test `cau_hinh.hinhByMa` loại `bai`) + đánh dấu 3 bài cũ (HLB00259 · HLB00458 · HLB00871).
 - **Không làm được bằng migration:** bài Hình–Luyện của ET — `hinh_gt_bai` / `hinh_gt_buoi` do role `postgres` sở hữu (tạo tay ở SQL Editor) ⇒ role migrate không đặt trigger được, cũng không đọc được dữ liệu.
 - Ghi nhận phụ: trigger tự rơi đang chạy thật — dấu Đại 7.912 → 7.929 sau vài lượt lưu ET trong buổi trưa.
+
+## 05/12 — K7: rà 682 đề xuất mức cao (chưa ghi)
+- Rà mù 140 câu trùng 139 (máy so máy); chạy thử duyệt cao ROLLBACK đủ 682; trang `kho-rules/dai/k7-de-xuat-dang-duyet.html`.
+- Sai sót của Claude ở lượt nạp 969 câu: gán thẳng mức cao khi mẫu chỉ đạt 88 % (ngưỡng spec §3.4 ≥ 97 %) mà không nêu ngưỡng lúc xin phép.

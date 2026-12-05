@@ -2,6 +2,13 @@
 
 **Bản đồ:** Thùy TỰ dựng 30/11 (không dùng bản đề xuất `ban-do-moi-k7-hk2-de-xuat.*` — Thùy: "không đạt"). Chủ đề `NCD00273` Tỉ lệ thức · 3 chuyên đề (`NCH00718/720/721`) · 10 nhóm (`NNB02343–02352`) · 27 dạng (`NDB03723–03749`). Dump: `ti-le-thuc-k7/ban-do.md`.
 
+## ⏸ 05/12 — 682 ĐỀ XUẤT MỨC CAO: đã rà + chạy thử, CHƯA ghi (chờ Thùy xem trang rồi nói "ghi")
+
+- Còn chờ: **682** đề xuất cao K7 (câu đẩy 01/12: Tỉ lệ thức 271 · đa thức 337 · xác suất 70 · kì I 4). Trang xem: `kho-rules/dai/k7-de-xuat-dang-duyet.html` (cả hàng chờ: cao 682 · vừa 317 · thiếu dạng 88).
+- Rà mù 140 câu (`b3/k7-ra0512/`, mẫu `b3/_mau/k7-ra0512.json`): trùng 139. ⚠ Máy so máy, KHÔNG phải nhãn người.
+- Chạy thử `node scripts/bdm-b3-duyet-cao.mjs --kho dai --khoi 7` (ROLLBACK): gán +682, rút 682 đề xuất; cả 682 đủ điều kiện DB tự duyệt. `--tru T1…` để loại câu; thêm `--ghi` khi Thùy nói ghi (tạo `ghi.lock` tay).
+- ⚠ **Nợ lượt nạp 969 câu:** `spec-ban-do-toan.md` §3.4 đòi mức cao đúng **≥ 97 %** mới gán thẳng; lượt đó đo 88 % (≈ 93 % theo phân xử của Claude). 733 gán đã ghi mà lúc xin phép Claude không nêu ngưỡng. Cần soát lại 733 câu (rà mù lượt hai; lệch ⇒ người xem) hoặc hậu kiểm ở hàng Kiểm mẫu.
+
 ## ✅ 05/12 — ĐÃ NẠP DB kết quả phân dạng K7 (Thùy: "Nạp, ax+b=c về 798")
 
 - **Ghi:** 733 gán dạng (`nguon='ai'`) · 115 đề xuất mức vừa (`dai_bdm_de_xuat`) · 88 thiếu dạng (`dai_bdm_cau_thieu_dang`). DB tự duyệt thêm **662 câu**. Đọc lại: 0 gán lệch kết quả. 33 câu người đã gán trong ngày 04–05/12 được giữ nguyên (không đè). Danh sách mã để truy / hoàn tác: `b3/k7-dt0312m/nap-0512.json` (xoá gán KHÔNG tự bỏ duyệt).
