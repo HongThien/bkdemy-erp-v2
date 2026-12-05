@@ -53,7 +53,8 @@ export default function KhoTestModal({ loai, id, ten, onDong }: { loai: NutTest;
           <span className="text-[14px] font-semibold text-amber-700">🎯 Kho Test</span>
           <span className="min-w-0 flex-1 truncate text-[13px] text-slate-600"><MathText>{ten}</MathText></span>
           {dangLam && <span className="text-[12px] text-slate-400">đang lưu…</span>}
-          {kq && <span className="text-[12px] text-slate-500"><b>{khoiHien.length}</b> {loai === 'dang_bai' ? 'câu / họ câu' : 'bài'}</span>}
+          {/* đếm thẻ đang hiện (badge): Đại = họ câu (gốc + bản sao đã thi) · Hình = bài */}
+          {kq && <span className="text-[12px] text-slate-500">{loai === 'dang_bai' ? <><b>{khoiHien.length}</b> họ câu · <b>{kq.cau.length}</b> câu</> : <><b>{khoiHien.length}</b> bài</>}</span>}
           <span className="text-[11.5px] text-slate-400 max-md:hidden">ET · MT lấy ở đây trước · câu ở đây không giao cho học sinh luyện</span>
           <button onClick={() => onDong(doi)} className="rounded-md px-2 py-1 text-[13px] text-slate-500 hover:bg-slate-100">✕</button>
         </div>

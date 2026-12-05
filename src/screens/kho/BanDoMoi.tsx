@@ -757,7 +757,7 @@ function BadgeTest({ d }: { d: BdmDangBai }) {
   if (!tinhNangBdm().khoTest || !n?.so) return null
   return (
     <button onClick={(e) => { e.stopPropagation(); moTest({ loai: 'dang_bai', id: d.id, ten: d.ten }) }} draggable={false}
-      title={`Kho Test: ${n.so} câu / họ câu (${n.so_chon} do người chọn)`} className="shrink-0 rounded bg-white px-1.5 text-[10.5px] font-semibold text-amber-700 ring-1 ring-amber-200 hover:bg-amber-50">🎯 {n.so}</button>
+      title={`Kho Test: ${n.so} câu (${n.so_chon} họ do người chọn · còn lại tự rơi vì đã nằm trong bài test)`} className="shrink-0 rounded bg-white px-1.5 text-[10.5px] font-semibold text-amber-700 ring-1 ring-amber-200 hover:bg-amber-50">🎯 {n.so}</button>
   )
 }
 
@@ -842,7 +842,7 @@ function DauTienDo({ moTa, noiDung, nhanNoiDung, noiDung2, nhanNoiDung2, lop, te
       <span title={noiDung ? `Đã có ${nhanNoiDung}` : `Chưa có ${nhanNoiDung}`} className={`h-2 w-2 rounded-full ${noiDung ? 'bg-sky-400' : 'bg-slate-300'}`} />
       {nhanNoiDung2 && <span title={noiDung2 ? `Đã có ${nhanNoiDung2}` : `Chưa có ${nhanNoiDung2}`} className={`h-2 w-2 rounded-full ${noiDung2 ? 'bg-violet-400' : 'bg-slate-300'}`} />}
       {lop !== undefined && <span title={lop ? `Kho trên lớp: ${lop} câu` : 'Chưa có câu kho trên lớp'} className={`h-2 w-2 rounded-full ${lop ? 'bg-teal-500' : 'bg-slate-300'}`} />}
-      {test !== undefined && <span title={test ? `Kho Test: ${test} câu / họ câu` : 'Chưa có bài trong Kho Test'} className={`h-2 w-2 rounded-full ${test ? 'bg-amber-500' : 'bg-slate-300'}`} />}
+      {test !== undefined && <span title={test ? `Kho Test: ${test} câu` : 'Chưa có bài trong Kho Test'} className={`h-2 w-2 rounded-full ${test ? 'bg-amber-500' : 'bg-slate-300'}`} />}
     </span>
   )
 }
@@ -1092,7 +1092,7 @@ function NutKhoTest({ d }: { d: BdmDangBai }) {
     <button onClick={() => moTest({ loai: 'dang_bai', id: d.id, ten: d.ten })}
       className="flex flex-col items-start rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-[13px] font-semibold text-amber-700 hover:bg-amber-100">
       <span>🎯 Kho Test</span>
-      <span className="text-[11.5px] font-normal">{n?.so ? `${n.so} câu / họ câu (${n.so_chon} do người chọn) — bấm để xem` : 'chưa có — bấm để chọn bài tiêu biểu cho ET · MT'}</span>
+      <span className="text-[11.5px] font-normal">{n?.so ? `${n.so} câu${n.so_chon ? ` (${n.so_chon} họ do người chọn)` : ' — tự rơi từ bài test'} — bấm để xem` : 'chưa có — bấm để chọn bài tiêu biểu cho ET · MT'}</span>
     </button>
   )
 }
