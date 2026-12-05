@@ -83006,3 +83006,17 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Quyết định (CTO):** 🔁/🖼 KHÔNG có bảng tag — trạng thái suy từ nhận xét mở (pure-derive) · ⭐ gắn ở mã gốc họ (bản sao hưởng theo) · ⭐ ở Kho trên lớp chỉ hiện dấu, không đảo chuỗi giảng · "dùng hết" = theo lớp (ET/MT/giáo trình), theo em (app) · một bảng mới `kho_cau_tag` có cột `kho` + `tag` · một hàm bậc (mở rộng `fn_kho_test_hang` đã áp sáng nay) · chuyển kho đổi mã chỉ khi câu luyện chưa dùng ở đâu (rào §15); câu Trên lớp được chuyển dù đã vào giáo trình (không đo) · sổ `kho_cau_chuyen_kho` nới CHECK.
 - **Sai suýt mắc:** viết T4 "làm trước khi áp Kho Test đợt 3" trong lúc phiên khác đã áp đợt 3 (c1b46ba7) — đọc lại git log trước khi ghi tình trạng phụ thuộc.
 - **Tiếp:** 5 đợt T1–T5 ở §17.5, mỗi đợt xin phép trước khi áp; nên có mockup thẻ câu (nút ⭐ 🔁 🖼 ⇄) trước T2.
+
+## 05/12 (10:55) — 4T «Dấu hiệu chia hết» (NCH00512) + «Phép chia có dư» (NCH00513): clone đủ 30 câu / dạng — ĐÃ GHI 294 câu
+- **Lệnh Thùy:** "Có, làm tiếp" (sau Cấu tạo số NCH00514) — đưa mọi dạng của 2 chuyên đề lên ≥30 câu dùng được.
+- **Trước:** 17 dạng, 15 dạng thiếu (0–26 câu; NDB03472 «chia hết cho 4, 8, 25, 125» = 0, NDB01535 «nhận biết số dư» = 2). NDB00652 (42) và NDB00654 (36) đã đủ, không đụng.
+- **Làm:** cùng dây chuyền với NCH00514 — máy sinh theo mẫu `scripts/kho/clone/k4T-chiahet-sinh.mjs` (33 mẫu, bám câu gốc của dạng hoặc tên dạng; lõi chung "tìm chữ số theo điều kiện chia hết / chia có dư" dùng cho 5 dạng) → bộ kiểm độc lập `k4T-chiahet-kiem.mjs` (đọc số từ chữ của đề, vét cạn mọi bộ chữ số / mọi số trong khoảng / mọi cách xếp, nhân thật BigInt, mô phỏng xé giấy; 294/294 đạt; đột biến đáp án bắt 294/294, 36 đột biến đề lọt đều là tương đương) → giải mù 4 Sonnet (chỉ thấy đề) → `k4T-chiahet-ghi.mjs` qua cổng ghi, gán dạng nguon 'ai' ⇒ trigger tự duyệt. Lô + bản mù: `kho-rules/dai/lo/k4T-chiahet/`; trang duyệt `reports/k4T-chiahet-duyet.html`.
+- **Kết quả (đếm lại DB bằng role chỉ đọc):** 17/17 dạng ≥32 câu dùng được (15 dạng = 32, NDB00654 = 36, NDB00652 = 42). 294 câu chèn mới, tự duyệt 294, kho chuẩn 294, trùng đề 0, cổng từ chối 0. Tên đề gốc «Clone 4T CHD c1 · <mẫu> #<id>».
+- **Sai / sửa:**
+  - Giải mù lệch 5 câu thật (#16, #24 đọc sót/đảo chữ số trong khuôn; #108 xét sai ba chữ số cuối khi chia cho 8; #265 bỏ sót số 999; #100 ghi MƠ HỒ cho $\overline{45a}$ chia hết cho 25) — tự tính tay thì máy đúng cả 5; theo luật vẫn bắt người giải mù tự giải lại (không gợi ý đáp số), sau đó khớp hết.
+  - 4 câu `sao-6` mù ghi chữ số thay vì cả số ⇒ thêm luật khớp riêng (so chữ số ở đúng vị trí dấu *).
+  - Cổng chặn 4 câu vì câu gốc T14T000000981 nằm ở NDB01536 chứ không phải NDB00653 ⇒ đổi gốc sang T14T100102006 (cùng kiểu «tìm a để chia hết cho 9»).
+  - kiemPhepTinh đọc `$*=4$` là phép nhân ⇒ lời giải gọi chữ số bị che là $x$.
+  - Bộ kiểm lặp vô hạn ở lượt đột biến (đề bị làm hỏng thành vô nghiệm, vòng `for(;;)`) ⇒ thêm cận 10^6.
+  - Xé giấy: chỉ sinh ca "Không" — ca "Có" phụ thuộc cách hiểu lượt xé đầu (xé hết hay một phần); bộ kiểm xét cả hai cách hiểu.
+- **Chưa làm:** chưa sinh form MCQ cho lô này.
