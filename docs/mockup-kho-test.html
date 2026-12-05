@@ -84,6 +84,8 @@
   <p class="sub">Kho thứ ba bên cạnh Kho trên lớp và Kho bài tập. Câu vào Kho Test bằng hai đường: <b>người chọn</b> (trưởng khối trở lên bấm ☆) hoặc <b>tự rơi</b> vì đã nằm trong một bài test. Bấm thử các nút ☆ / ★ và bộ lọc — số đếm đổi theo.</p>
 
   <div class="seg" id="seg">
+    <button data-t="vao">⓪ Lối vào (05/12)</button>
+    <button data-t="popup">🎯 Popup Kho Test (05/12)</button>
     <button class="on" data-t="dai">① Kho câu · Đại</button>
     <button data-t="hh">② Kho bài tập · Hình–Học</button>
     <button data-t="hl">③ Kho bài · Hình–Luyện</button>
@@ -91,6 +93,64 @@
     <button data-t="et">⑤ Soạn ET / MT</button>
     <button data-t="chon">⑥ Hộp ✎ Chọn</button>
   </div>
+
+  <!-- ⓪ LỐI VÀO (Thùy 05/12: "kho test cũng phải có UI truy cập như kho trên lớp - kho câu hỏi") -->
+  <section data-p="vao" hidden>
+    <p class="ghi">Ba kho đứng cạnh nhau ở mọi chỗ đang có 🏫 Kho trên lớp và 📚 Kho câu. <b>Thẻ dạng bài:</b> chip 🎯 n (chỉ hiện khi đã có bài) + chấm thứ 5. <b>Khung chi tiết dạng bài:</b> nút 🎯 Kho Test (luôn có — dạng chưa có bài thì vào đây để chọn). <b>Thẻ bài học Hình–Học:</b> thêm nút 🎯 dưới cặp 🏫 / 📚. <b>Mô hình Hình–Luyện:</b> nút 🎯 Kho Test · n cạnh các tab ① ② ③.</p>
+    <div class="man">
+      <div class="luoi" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
+        <div>
+          <div class="nhomchon" style="margin-bottom:6px">Thẻ dạng bài trên bản đồ</div>
+          <div class="dang"><div class="ten">2.3 Tìm x sử dụng tính chất tỉ lệ thức</div>
+            <div class="duoi"><span class="chip c-xam">📚 51</span><span class="chip" style="background:#f0fdfa;color:#0f766e">🏫 4</span><span class="kt">🎯 2</span><span class="cham"><i class="x"></i><i class="x"></i><i class="x"></i><i class="l"></i><i class="k"></i></span></div></div>
+        </div>
+        <div>
+          <div class="nhomchon" style="margin-bottom:6px">Khung chi tiết dạng bài (bên phải)</div>
+          <div class="the" style="display:flex;flex-direction:column;gap:8px">
+            <div class="nut" style="text-align:left;padding:8px 12px;background:#ecfdf5;border-color:#a7f3d0;color:#047857"><b>📚 Kho câu</b><br><small>51 câu (kể cả bản sao) — bấm để xem</small></div>
+            <div class="nut" style="text-align:left;padding:8px 12px;background:#f0fdfa;border-color:#99f6e4;color:#0f766e"><b>🏫 Kho trên lớp</b><br><small>3 bài giảng · 1 luyện trên lớp — bấm để soạn</small></div>
+            <div class="nut" style="text-align:left;padding:8px 12px;background:var(--t-bg);border-color:var(--t-line);color:var(--t-ink)"><b>🎯 Kho Test</b><br><small>2 câu / họ câu (1 do người chọn) — bấm để xem</small></div>
+          </div>
+        </div>
+        <div>
+          <div class="nhomchon" style="margin-bottom:6px">Thẻ bài học Hình–Học</div>
+          <div class="the" style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+            <div class="nut" style="text-align:left;padding:8px 12px;background:#f0fdfa;border-color:#99f6e4;color:#0f766e"><b>🏫 Kho trên lớp</b><br><small>2 giảng · 1 luyện</small></div>
+            <div class="nut" style="text-align:left;padding:8px 12px;background:#ecfdf5;border-color:#a7f3d0;color:#047857"><b>📚 Kho bài tập</b><br><small>109 câu — bấm để xem</small></div>
+            <div class="nut" style="grid-column:1/-1;text-align:left;padding:8px 12px;background:var(--t-bg);border-color:var(--t-line);color:var(--t-ink)"><b>🎯 Kho Test</b><br><small>1 bài — ET · MT lấy ở đây trước</small></div>
+          </div>
+        </div>
+        <div>
+          <div class="nhomchon" style="margin-bottom:6px">Mô hình Hình–Luyện</div>
+          <div class="the" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">
+            <span class="loc"><span>① Chuỗi</span><span>② Nhóm</span><span class="on">③ Kho bài · 14</span></span>
+            <span class="nut" style="background:var(--t-bg);border-color:var(--t-line);color:var(--t-ink);font-weight:600">🎯 Kho Test · 1</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🎯 POPUP KHO TEST -->
+  <section data-p="popup" hidden>
+    <p class="ghi">Popup riêng, cùng khuôn với 🏫 Kho trên lớp. Mỗi thẻ là một <b>họ câu</b> (câu gốc + bản sao thụt vào) — hoặc một bài Hình. Dải ★ ghi ai chọn / bài test nào làm câu rơi vào. <b>★ Bỏ ra</b> và <b>📥 Thêm từ kho bài tập</b> chỉ hiện với trưởng khối đúng khối trở lên.</p>
+    <div class="man">
+      <div class="dau"><b class="t" style="color:var(--t-ink)">🎯 Kho Test</b><span class="ten">Tìm x sử dụng tính chất tỉ lệ thức</span><span style="font-size:12px;color:var(--ink2)"><b>2</b> câu / họ câu</span><span style="font-size:11.5px;color:var(--ink3)">ET · MT lấy ở đây trước · câu ở đây không giao cho học sinh luyện</span></div>
+      <div class="than">
+        <div class="the test">
+          <div class="h"><span class="ma">T1…0412</span><span style="font-size:11.5px;color:var(--ink2)">2 bản sao đi theo</span><span class="kt">★ Thùy chọn 01/12</span><span class="ph"><button class="nut ra">★ Bỏ ra</button></span></div>
+          <div class="nd"><span class="chip c-xam">Trả lời ngắn</span> <span style="font-size:11px;color:var(--ink3)">đã dùng 2 lần</span><br>Tìm <span class="m">x</span> biết <span class="m">x</span> : 6 = 7 : 3.</div>
+          <div class="the sao" style="margin-top:8px"><div class="h"><span class="ma">T1…0412-b1</span><span class="chip c-xam">bản sao</span></div><div class="nd">Tìm <span class="m">x</span> biết <span class="m">x</span> : 4 = 9 : 2.</div></div>
+        </div>
+        <div class="the test">
+          <div class="h"><span class="ma">T1…0388</span><span class="kt">★ từ bài test: ET 7A1 · 12/11</span><span class="ph"><button class="nut ra">★ Bỏ ra</button></span></div>
+          <div class="nd"><span class="chip c-xam">Trắc nghiệm</span> <span style="font-size:11px;color:var(--ink3)">đã dùng 1 lần</span><br>Cho <span class="m">x</span>/5 = 12/20. Giá trị của <span class="m">x</span> là: A. 2 · B. 3 · C. 4 · D. 6</div>
+        </div>
+      </div>
+      <div class="dau" style="border-top:1px solid var(--line);border-bottom:0"><span class="ten">Người chọn: cả câu gốc và bản sao vào Kho Test (bản sao dành cho mã đề 2 · 3).</span><button class="nut" style="background:#f59e0b;border-color:#f59e0b;color:#fff;font-weight:600">📥 Thêm từ kho bài tập</button></div>
+    </div>
+    <p class="ghi" style="margin-top:10px">📥 mở hộp tick các câu gốc đã vào kho chuẩn của dạng (bài nhiều ý Hình tick một lần cho cả bài); bài đã ở Kho Test hiện sẵn "★ đã ở Kho Test". Bài nào không đủ điều kiện thì DB từ chối riêng bài đó và popup ghi lý do.</p>
+  </section>
 
   <!-- ① ĐẠI -->
   <section data-p="dai">
