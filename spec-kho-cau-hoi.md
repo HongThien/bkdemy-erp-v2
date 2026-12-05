@@ -811,3 +811,13 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 | Sửa xong | Có hiệu lực ngay, người hậu kiểm |
 | Chuyển kho | Di chuyển — rời kho cũ |
 | Trên lớp → Bài tập / Test | Người chuyển = người duyệt |
+
+### 16.6 Việc lẻ sau 5 đợt (Thùy 05/12 "Làm nốt việc lẻ")
+
+| Việc | Tình trạng |
+|---|---|
+| Cờ "★ Kho Test / ngoài Kho Test" trên hàng câu MT (như ET) | code màn (`MTScreen.tsx`) |
+| Hộp ✎ Chọn của giáo trình / BTVN / luyện lại / giáo trình Hình hiện dấu ★ (prop `hienTest` — chỉ hiện, không đổi thứ tự; câu Kho Test không được gợi ý nhưng chọn tay vẫn được) | code màn (`ChonCauBdm` · `ChonCauHoc` · `BuilderBanDoMoi` · `BtvnOnTapBdm` · `ChuyenDeHinhBuilder`) |
+| `fn_kho_test_dem` chỉ đếm câu / bài còn sống (chip 🎯 khớp popup); dấu trên câu rác giữ nguyên để khôi phục câu là về đúng Kho Test | bản nháp `docs/kho-test/6_kho_test_viec_le.sql` |
+| Bài Hình–Luyện của MT / đề test tự rơi (`cau_hinh.hinhByMa` loại `bai`; loại `ghep` từ nốt cây không phải bài kho) + đánh dấu 3 bài cũ | bản nháp như trên |
+| Bài Hình–Luyện của ET tự rơi | **chưa làm được bằng migration**: ET lưu bài Hình ở `hinh_gt_bai` / `hinh_gt_buoi` do role `postgres` sở hữu (tạo tay ở SQL Editor) — role migrate không đặt trigger được, cũng không đọc được dữ liệu (điểm mù `schema.md`). Cần chạy ở SQL Editor hoặc chuyển sở hữu bảng — việc riêng |
