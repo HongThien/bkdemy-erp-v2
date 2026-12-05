@@ -121,7 +121,29 @@ Vì $x<9$ nên $12-x>0$, do đó hiệu $\ge0$, tức là $V\le4\cdot108=432$.
 Dấu "$=$" xảy ra khi $x=3$.
 Vậy cắt hình vuông cạnh $3$ cm, thể tích lớn nhất $432\ \text{cm}^3$.
 
-### 5.9. Hình chữ nhật trong góc — tấm vách tựa góc cho diện tích nhỏ nhất
+### 5.9. Hình chữ nhật nội tiếp tam giác — diện tích lớn nhất
+
+[HÌNH: hcn-tam-giac]
+
+##TC
+Hình chữ nhật $MNPQ$ nội tiếp tam giác $ABC$ ($M\in AB$, $N\in AC$, $P,Q\in BC$), $AH$ là đường cao.
+Vì $MN\parallel BC$ và $MQ\parallel AH$ (Thales): $\dfrac{MN}{BC}+\dfrac{MQ}{AH}=\dfrac{AM}{AB}+\dfrac{BM}{AB}=1$.
+Hai tỉ số có tổng bằng $1$ nên tích lớn nhất khi mỗi tỉ số bằng $\dfrac12$, suy ra $S_{MNPQ}\le\dfrac12S_{ABC}$.
+Dấu "$=$" khi $M$, $N$ là trung điểm của $AB$, $AC$.
+
+##VD
+Tam giác $ABC$ có $BC=12$ cm, đường cao $AH=8$ cm. Hình chữ nhật $MNPQ$ có $M\in AB$, $N\in AC$, $P,Q\in BC$. Tìm độ dài $MN$, $MQ$ để hình chữ nhật có diện tích lớn nhất.
+Bài giải:
+Gọi $MQ=x$ (cm), $0<x<8$.
+Vì $MN\parallel BC$ nên $\dfrac{MN}{BC}=\dfrac{AM}{AB}=\dfrac{8-x}{8}$, suy ra $MN=\dfrac{3}{2}(8-x)$.
+Diện tích: $S=MN\cdot MQ=\dfrac32x(8-x)=-\dfrac32x^2+12x$.
+Hoàn thành bình phương: $S=24-\dfrac32(x-4)^2\le24$.
+Dấu "$=$" xảy ra khi $x=4$, khi đó $MN=6$.
+Vậy $MN=6$ cm, $MQ=4$ cm, diện tích lớn nhất $24\ \text{cm}^2$ (bằng nửa diện tích tam giác).
+
+### 5.10. Hình chữ nhật trong góc — tấm vách tựa góc cho diện tích nhỏ nhất
+
+[HÌNH: vach-goc]
 
 ##VD
 Hộp kỹ thuật hình chữ nhật $40\ \text{cm}\times30\ \text{cm}$ đặt sát góc tường (cạnh $40$ dọc sàn, $30$ dọc tường). Tấm vách đi qua đỉnh của hộp đối diện góc tường, hai đầu chạm tường và sàn. Tính chiều dài vách để hai khoảng trống hai bên hộp có tổng diện tích nhỏ nhất.
@@ -135,7 +157,7 @@ Suy ra $T\ge1200$, dấu "$=$" khi $y=40$, khi đó $x=30$.
 Hai đầu vách cách góc tường $40+40=80$ (cm) và $30+30=60$ (cm).
 Vậy vách dài $\sqrt{80^2+60^2}=100$ (cm).
 
-### 5.10. Hình vuông nội tiếp hình vuông — tìm vị trí đỉnh
+### 5.11. Hình vuông nội tiếp hình vuông — tìm vị trí đỉnh
 
 ##VD
 Vườn hình vuông $ABCD$ cạnh $8$ m. Lấy $E,F,G,H$ trên $AB,BC,CD,DA$ với $AE=BF=CG=DH$. Bốn tam giác ở góc trồng hoa giá $100$ nghìn đồng/$\text{m}^2$, phần $EFGH$ lát gạch giá $300$ nghìn đồng/$\text{m}^2$. Tìm $AE$ để tổng chi phí nhỏ nhất.
@@ -149,7 +171,7 @@ Hoàn thành bình phương: $T=400(x-4)^2+12800\ge12800$.
 Dấu "$=$" xảy ra khi $x=4$, tức là $E$ là trung điểm của $AB$.
 Vậy $AE=4$ m, chi phí nhỏ nhất $12{,}8$ triệu đồng.
 
-### 5.11. Hai ẩn có điều kiện — tách biểu thức theo các điều kiện
+### 5.12. Hai ẩn có điều kiện — tách biểu thức theo các điều kiện
 
 ##TC
 Các điều kiện $\le$ (hoặc $\ge$) và biểu thức cần tìm đều bậc nhất hai ẩn: viết biểu thức $=a\cdot$(điều kiện 1)$\,+\,b\cdot$(điều kiện 2), tìm $a$, $b$ bằng hệ phương trình, rồi thay giới hạn của từng điều kiện.
@@ -166,7 +188,7 @@ Suy ra $P\le\dfrac{20}{3}\cdot100+\dfrac{50}{3}\cdot80=2000$.
 Dấu "$=$" xảy ra khi $\begin{cases}x+2y=100\\2x+y=80\end{cases}$ ⇒ $\begin{cases}x=20\\y=40\end{cases}$
 Vậy sản xuất $20$ kg loại I và $40$ kg loại II, lãi lớn nhất $2000$ nghìn đồng.
 
-### 5.12. Hai ẩn nguyên — đưa chi phí về một ẩn rồi xét giá trị nguyên
+### 5.13. Hai ẩn nguyên — đưa chi phí về một ẩn rồi xét giá trị nguyên
 
 ##VD
 Cần thuê xe chở vừa đủ $645$ người: xe $35$ chỗ giá $3{,}5$ triệu đồng, xe $50$ chỗ giá $5{,}2$ triệu đồng. Thuê mỗi loại bao nhiêu xe để chi phí ít nhất?

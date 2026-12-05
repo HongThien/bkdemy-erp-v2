@@ -82979,3 +82979,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ## 05/12 (10:10) — Sổ tay K9 Phần 5 (Đại nâng cao): viết lại lời giải — ngắn nhưng ĐỦ, mỗi ý một dòng (Thùy: "bị cụt… đừng nhét vào 1 dòng, cần xuống dòng vẫn xuống dòng, cần diễn giải vẫn diễn giải")
 - Mỗi bài giờ 6–10 dòng: gọi ẩn (đủ chữ) → từng đại lượng một dòng → biểu thức → biến đổi → dấu "=" → kết luận. Điều kiện và dấu "=" có từ 2 phương trình trở lên viết bằng ngoặc hệ `egin{cases}`. Bài biến nguyên tách hai trường hợp thành hai dòng gạch đầu dòng. Vẫn chưa ghi DB.
 - Kiểm lại bằng máy các đẳng thức mới thêm (khai triển trung gian 5.1, 5.4, 5.5, 5.8, 5.10; hệ tìm a, b ở 5.11); dựng lại trang, đã nhìn 5.2 và 5.11.
+
+## 05/12 (10:14) — Sổ tay K9 Phần 5: THÊM mục "Hình chữ nhật nội tiếp tam giác" (Thùy hỏi "cái hình chữ nhật nội tiếp tam giác đâu")
+- **Sai:** nhóm `NNB01087` "Hình chữ nhật nội tiếp hình tam giác" có lý thuyết là mô hình gốc ($S_{MNPQ}lerac12S_{ABC}$) nhưng dạng duy nhất `NDB01212` lại là bài tấm vách góc tường — lượt trước mình chỉ đi theo dạng nên bỏ mất mô hình gốc của nhóm.
+- **Sửa:** thêm 5.9 (kiến thức cần nhớ theo lý thuyết nhóm, chứng minh bằng tổng hai tỉ số = 1, KHÔNG Cô-si; ví dụ BC = 12, AH = 8 ⇒ MN = 6, MQ = 4, S = 24, kiểm bằng máy) + hình vẽ bằng code `hcn-tam-giac`; bài tấm vách thành 5.10, có hình `vach-goc`. Đánh lại số 5.10–5.13. Vẫn chưa ghi DB.
