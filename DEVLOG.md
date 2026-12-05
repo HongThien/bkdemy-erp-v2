@@ -83039,3 +83039,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ## 05/12 (11:16) — Sổ tay K9 Phần 6 (mô hình 9): câu nào giải phải vẽ thêm điểm thì CÓ HÌNH RIÊNG (Thùy: "phải tự động thêm hình mới")
 - 9 hình mới trong `hinh-m9.mjs`, đặt ngay trên câu: BT1 c5 (DK ⊥ By) · BT1 c7 (K trung điểm DE + đường tròn ngoại tiếp ODE + OK) · BT4 c1 (F = BC ∩ Ax) · BT4 c2 (F' = AC ∩ By, AE) · BT4 c3 (MN) · BT5 c1 (BD, F) · BT5 c2 (AE, F') · BT5 c3 (MN) · BT7 (BD, AE, F, F'). Phần vẽ thêm = nét đứt màu đỏ; hình có F' tự kéo cao khung (F' nằm trên E). 6.0 thêm một dòng chú ý giải thích nét đỏ. Tổng 16 hình. Đã nhìn BT1 c7, BT4 c1, BT4 c2, BT7. Vẫn chưa ghi DB.
 - **Luật làm tiếp các mô hình khác:** hình đề (chỉ giả thiết) mỗi bài toán một hình; câu nào lời giải "Gọi / Kẻ / Dựng" điểm, đường mới ⇒ thêm hình riêng có phần vẽ thêm màu đỏ, đặt trên câu đó.
+
+## 05/12 (11:28) — Vẽ hình: TÊN ĐIỂM KHÔNG ĐÈ ĐƯỜNG + ký hiệu vuông góc / bằng nhau (Thùy soát demo sổ tay Hình K9)
+- **Thùy:** "đường thẳng ko được đè lên tên điểm, phải căn chỉnh tên điểm" + "các chỗ có dùng vuông góc, bằng nhau cũng nên kí hiệu".
+- **Sai:** tên điểm đặt tay theo ước lượng; bộ kiểm mới bắt 16/23 hình đè (14 hình mô hình 9 + 2 hình Phần 4 sổ tay HK1 "cung tròn", "hình quạt": chữ R nằm trên bán kính).
+- **Làm:** `scripts/anh/nhan_khong_de.mjs` — `boHinh()` dựng hình theo cảnh, tên điểm do bộ giải chọn chỗ (16 hướng × 6 khoảng cách, tránh mọi đoạn / cung / điểm / tên khác, trong khung) · `kiemSvg(svg)` kiểm SVG bất kỳ. `hinh-m9.mjs` viết lại bằng `boHinh`, thêm dấu góc vuông (tiếp tuyến tại A, B, C; CH ⊥ AB; góc dựng thêm) và gạch bằng nhau (AD = CD, BE = CE, I trung điểm CH, D trung điểm AF…). Hình đề Bài toán 2 bỏ ký hiệu góc vuông M, N, C (là kết luận câu 1 — luật "không vẽ sẵn điều phải chứng minh") ⇒ thêm hình lời giải `m9-bt2-c1`. Sửa chữ R ở 2 hình Phần 4.
+- **Kiểm:** `kiemSvg` 24/24 hình sổ tay K9 không đè. Đã nhìn hình bài 4, bài 4 câu 1, câu 2.
+- **Spec:** thêm 2 dòng vào `spec-giai-bai.md` › Vẽ hình › Ký hiệu (đổi băm mã `luat:` của Hình chung).

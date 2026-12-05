@@ -393,6 +393,8 @@
 - Nét đen `#222` dày 2, nền trắng, không màu, không lưới. Tên điểm / tia chữ nghiêng (`label`); số đo chữ đứng (`num`/`angleText`/`sideText`); ẩn số chữ nghiêng (`bien`/`angleBien`). Điểm có tên có chấm `dot`; đầu mút tia không chấm. Chỉ tô xám khi ảnh gốc có tô.
 - Hai góc kề nhau cùng đánh dấu ⇒ hai bán kính khác nhau. Góc < 25° ⇒ tăng bán kính. Góc vuông dùng `rightAngle`.
 - Gạch bằng nhau tối đa 3 gạch; nhóm 4–6 dùng dấu × (+ gạch) qua `tick(a,b,n)`; n > 6 ⇒ hình quá rậm, tách hình theo ý. Nhóm quan trọng nhất dùng 1 gạch [14/10 · Thùy].
+- **Tên điểm KHÔNG được đè lên đường** (đoạn, tia, cung, dấu góc, gạch) và không chồng tên khác [05/12 · Thùy]. Hình dựng mới đặt tên bằng bộ giải `scripts/anh/nhan_khong_de.mjs` (`boHinh()` tự chọn chỗ trống quanh điểm, không đặt tay); hình nào cũng chạy `kiemSvg(svg)` trước khi gắn — còn báo đè thì chưa được gắn.
+- **Hình lời giải ký hiệu đủ vuông góc, bằng nhau mà lời giải dùng** [05/12 · Thùy]; câu phải vẽ thêm điểm / đường có hình riêng, phần vẽ thêm phân biệt rõ với hình đề. Hình đề vẫn theo luật "không vẽ sẵn điều phải chứng minh" ở trên.
 - Dấu phẩy trên `′` (U+2032); chỉ số dưới bằng `<tspan>`; độ `°`.
 - Nhiều hình con (a, b, c / phương án A–D) ⇒ MỘT ảnh, xếp ngang (nhiều thì 2 hàng), nhãn dưới mỗi hình con.
 
