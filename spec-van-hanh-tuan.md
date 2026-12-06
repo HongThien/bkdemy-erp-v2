@@ -120,6 +120,7 @@ Builder giáo trình CỦA LỚP ───────────────�
 
 - `_gtt_ke_tiep(giáo trình)` = buổi đầu tiên đứng **sau buổi đã dùng cuối cùng** (đã gán ngày dạy cho lớp hoặc đã gắn ca). Buổi bị bỏ qua giữa chừng coi là GV chủ ý bỏ ⇒ không đề xuất lại
   (đo 16/11: 23 buổi soạn trước chưa gán đứng sau buổi cuối · 9 buổi bị bỏ giữa chừng). Gắn xong một ca ⇒ buổi kế tiếp tự dịch.
+  Buổi **học chung trước khi tách lớp** (`tai_lieu_phan.hoc_chung`, chép bằng ⧉ Nhân bản giáo trình — `spec-builder` §3.2, Thùy 06/12) cũng tính là đã dùng ⇒ lớp tách ra không bị đề xuất dạy lại Buổi 1.
 - **Đã thử và BỎ (Thùy 16/11):** tự đoán giáo trình cho từng ca theo thứ trong tuần + nút "Nhận N đề xuất" (mig `1902`, hàm đã drop ở `1920`) — lớp Đại + Hình thì chỉ người biết ca đó dạy gì.
 
 ### 3.6 Bảng & hàm

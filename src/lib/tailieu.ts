@@ -425,6 +425,27 @@ export async function copyBuoiBdm(buoiPhanId: string, tlDichId: string, tenMoi?:
   if (!row?.buoi_moi_id) throw new Error('Copy buổi: RPC không trả về buoi_moi_id')
   return { buoiMoiId: row.buoi_moi_id as string, soPhan: Number(row.so_phan ?? 0), soCau: Number(row.so_cau ?? 0) }
 }
+// ⭐ Thùy 06/12 (11B1 tách khỏi 11B2): NHÂN BẢN giáo trình sang lớp khác cùng khối/môn/nhánh — mig 202612061153.
+// Một lượt gọi xem (buổi nguồn + ngày lớp nguồn dạy + lớp đích kèm giáo trình cùng nhánh đang có), một RPC ghi (một giao dịch).
+export type NhanBanXem = {
+  nguon: { id: string; ten: string; khoi: string; mon: string; nhanh: string | null; lop_id: string | null; ten_lop: string | null }
+  buoi: { id: string; tieu_de: string | null; stt: number; ngay: string | null; so_cau: number; hoc_chung: boolean }[]
+  lop: { id: string; ten_lop: string; bac: string | null; gt_id: string | null; gt_ten: string | null; gt_so_buoi: number | null }[]
+}
+export async function nhanBanXem(nguonId: string): Promise<NhanBanXem> {
+  const { data, error } = await supabase.rpc('fn_tl_nhan_ban_xem', { p_nguon: nguonId })
+  if (error) throw error
+  if (!data) throw new Error('Không thấy giáo trình nguồn')
+  return data as NhanBanXem
+}
+export type NhanBanKetQua = { tai_lieu_id: string; ten: string; tao_moi: boolean; nhanh: string | null; so_buoi: number; so_cau: number; hoc_chung: boolean }
+export async function nhanBanGiaoTrinh(nguonId: string, lopDichId: string, buoiIds: string[] | null, hocChung: boolean, moTa?: string | null): Promise<NhanBanKetQua> {
+  const { data, error } = await supabase.rpc('fn_tl_nhan_ban_giao_trinh', {
+    p_nguon: nguonId, p_lop_dich: lopDichId, p_buoi: buoiIds, p_hoc_chung: hocChung, p_mo_ta: moTa?.trim() || null,
+  })
+  if (error) throw error
+  return data as NhanBanKetQua
+}
 export async function updateTaiLieu(id: string, patch: Partial<Pick<TaiLieu, 'ten' | 'theme' | 'ma_chuyen_de' | 'cau_hinh' | 'nhanh'>>): Promise<void> {
   const { error } = await supabase.from('tai_lieu').update({ ...patch, updated_at: new Date().toISOString() }).eq('id', id)
   if (error) throw error

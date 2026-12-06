@@ -17,6 +17,7 @@ import { Shell, Field, inp } from '../../kho/ui'
 import BuilderBanDoMoi from './BuilderBanDoMoi'
 import { BDM_DS_MON, BDM_MON, type BdmMon } from '../../../lib/kho/banDoMoi'
 import ChuyenDeHinhBuilder from './ChuyenDeHinhBuilder'
+import NhanBanGiaoTrinh from './NhanBanGiaoTrinh'
 
 const PAGE = 20
 const ALL = '__all__'
@@ -36,6 +37,7 @@ export default function GiaoTrinhBdmScreen({ loai = 'giao_trinh' }: { loai?: Loa
   const [mon, setMonRaw] = useState<BdmMon>(monDaNho)
   const setMon = (m: BdmMon) => { setMonRaw(m); try { localStorage.setItem(KEY_MON, m) } catch { /* bỏ qua */ } }
   const [creating, setCreating] = useState(false)
+  const [nhanBanId, setNhanBanId] = useState<string | null>(null)   // ⧉ Nhân bản giáo trình sang lớp khác (Thùy 06/12)
   const [openId, setOpenIdRaw] = useState<string | null>(null)
   const [openHinh, setOpenHinh] = useState(false)   // nhánh Hình ⇒ builder Hình riêng (chuyên đề: Luyện · giáo trình: Học + Luyện)
   const setOpenId = (id: string | null, nhanh?: string | null) => { setOpenIdRaw(id); setOpenHinh(nhanh === 'hinh') }
@@ -56,6 +58,7 @@ export default function GiaoTrinhBdmScreen({ loai = 'giao_trinh' }: { loai?: Loa
   const [lopAll, setLopAll] = useState<Lop[]>([])
   useEffect(() => { listLop().then((ls) => setLopAll(ls.filter((l) => l.mon === mon))).catch(() => {}) }, [mon])
   const lopMap = useMemo(() => new Map(lopAll.map((l) => [l.id, l.ten_lop])), [lopAll])
+  const tenNhanhTL = (t: TaiLieu) => !BDM_MON[mon].coVung ? mon : t.nhanh === 'hinh' ? 'Hình' : t.nhanh === 'hinh_gt' ? 'Hình giải tích' : 'Đại số'
 
   const { rows: list, loading, loadingMore, hasMore, err, reload, loadMore } = usePagedList<TaiLieu>(
     // mọi nhánh (Đại · HGT · Hình) — cả giáo trình lẫn chuyên đề
@@ -117,11 +120,12 @@ export default function GiaoTrinhBdmScreen({ loai = 'giao_trinh' }: { loai?: Loa
                     </div>
                     <div className="mt-1 text-[12px] text-slate-500">
                       {t.lop_id && <span className="mr-1 rounded bg-sky-50 px-1.5 py-0.5 text-[10.5px] font-semibold text-sky-700">Lớp {lopMap.get(t.lop_id) ?? '…'}</span>}
-                      Khối {t.khoi} · {!BDM_MON[mon].coVung ? mon : t.nhanh === 'hinh' ? 'Hình' : t.nhanh === 'hinh_gt' ? 'Hình giải tích' : 'Đại số'}
+                      Khối {t.khoi} · {tenNhanhTL(t)}
                     </div>
                     <div className="mt-1 text-[11px] text-slate-400">Tạo {fmtNgay(t.created_at)}{t.updated_at && t.updated_at !== t.created_at ? ` · sửa ${fmtNgay(t.updated_at)}` : ''}</div>
                     <div className="mt-3 flex gap-2">
                       <button onClick={() => setOpenId(t.id, t.nhanh)} className="rounded-md bg-indigo-600 px-3 py-1.5 text-[13px] font-medium text-white hover:bg-indigo-500">Mở / Xuất</button>
+                      {loai === 'giao_trinh' && <button onClick={() => setNhanBanId(t.id)} title="Chép các buổi sang giáo trình của lớp khác (cùng khối, môn, nhánh) — vd tách lớp" className="rounded-md border border-violet-300 px-3 py-1.5 text-[13px] font-medium text-violet-700 hover:bg-violet-50">⧉ Nhân bản</button>}
                       <button onClick={async () => { if (confirm(`Xoá ${T.mot} "${t.ten}"?`)) { await deleteTaiLieu(t.id); reload() } }} className="rounded-md border border-slate-200 px-3 py-1.5 text-[13px] text-slate-500 hover:border-rose-300 hover:text-rose-600">Xoá</button>
                     </div>
                   </div>
@@ -136,6 +140,7 @@ export default function GiaoTrinhBdmScreen({ loai = 'giao_trinh' }: { loai?: Loa
           )}
       </div>
 
+      {nhanBanId && <NhanBanGiaoTrinh nguonId={nhanBanId} nhanhTen={(() => { const t = list.find((x) => x.id === nhanBanId); return t ? tenNhanhTL(t) : null })()} onClose={(da) => { setNhanBanId(null); if (da) reload() }} onMo={(id, nhanh) => { setNhanBanId(null); reload(); setOpenId(id, nhanh) }} />}
       {creating && <TaoMoi loai={loai} mon={mon} khoi={khoi === ALL ? DEFAULT_KHOI : khoi} lopAll={lopAll} onClose={() => setCreating(false)} onCreated={(id, nhanh) => { setCreating(false); reload(); setOpenId(id, nhanh) }} />}
     </div>
   )

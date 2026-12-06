@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-634 bảng · 43 view · 0 enum · 530 trigger · 2201 function
+634 bảng · 43 view · 0 enum · 530 trigger · 2208 function
 
 ## _app_secrets
 
@@ -5235,9 +5235,9 @@ END |  |  |
 | id | bigint |  |  | PK |  |
 | mon | text |  |  |  |  |
 | khoi | text |  |  |  |  |
-| kho_cu | text |  |  |  | `dai` · `hgt` |
+| kho_cu | text |  |  |  | `dai` · `hgt` · `dai_lop` · `hinh_hoc` · `hinh_hoc_lop` |
 | ma_cu | text |  |  |  |  |
-| kho_moi | text |  |  |  | `dai` · `hgt` |
+| kho_moi | text |  |  |  | `dai` · `hgt` · `dai_lop` · `hinh_hoc` · `hinh_hoc_lop` |
 | ma_moi | text |  |  |  |  |
 | nguoi | uuid | Y |  |  |  |
 | phien_id | uuid | Y |  |  |  |
@@ -5343,7 +5343,7 @@ END |  |  |
 |---|---|---|---|---|---|
 | id | bigint |  |  | PK |  |
 | mon | text |  | 'Toán'::text |  |  |
-| kho | text |  |  |  | `dai` · `hgt` · `hinh_hoc` · `hinh_hoc_lop` · `hinh_luyen` · `hinh_luyen_y` |
+| kho | text |  |  |  | `dai` · `hgt` · `dai_lop` · `hinh_hoc` · `hinh_hoc_lop` · `hinh_luyen` · `hinh_luyen_y` |
 | ma_cau | text |  |  |  |  |
 | url_luc_ra | text | Y |  |  |  |
 | ly_do | text | Y |  |  |  |
@@ -5356,7 +5356,7 @@ END |  |  |
 |---|---|---|---|---|---|
 | id | bigint |  |  | PK |  |
 | mon | text |  | 'Toán'::text |  |  |
-| kho | text |  |  |  | `dai` · `hgt` · `hinh_hoc` · `hinh_hoc_lop` · `hinh_luyen` · `hinh_luyen_y` |
+| kho | text |  |  |  | `dai` · `hgt` · `dai_lop` · `hinh_hoc` · `hinh_hoc_lop` · `hinh_luyen` · `hinh_luyen_y` |
 | ma_cau | text |  |  |  |  |
 | url | text |  |  |  |  |
 | nguon | text |  |  |  | `goc` · `ve_lai` · `ve_lenh` · `ve_moi` |
@@ -7560,6 +7560,7 @@ END |  |  |
 | hien_vi_du | boolean |  | true |  |  |
 | lui_bac | smallint | Y |  |  |  |
 | lui_buoi | uuid | Y |  | FK→tai_lieu_phan.id |  |
+| hoc_chung | boolean |  | false |  |  |
 
 ## task_nhac_han
 
@@ -12727,6 +12728,9 @@ WITH luot AS (
 - `_hsta_tru_moi_gay()` → integer
 - `_hsta_tru_tien_do(p_tre_gio numeric)` → integer
 - `_htd_chon_cau_bat_ky(p_cautbl text, p_ma_dang text, p_tru text[], p_n integer)` → text[]
+- `_kho3_ra_lop(p_kho text, p_ma text, p_test boolean, p_nguoi uuid)` → text
+- `_kho3_vao_lop(p_kho text, p_ma text, p_vai text, p_nguoi uuid, p_vuong jsonb, p_ds text[], p_goc text, p_khoi text)` → text[]
+- `_kho3_vuong(p_tbl text, p_ma text[])` → jsonb
 - `_kho_ban_do_dong(p_mon text, p_khoi text)` → TABLE(nhanh text, cautbl text, ma_chu_de text, ten_chu_de text, ma_chuyen_de text, ten_chuyen_de text, ma_dang text, ten_dang text, muc_do smallint)
 - `_kho_ban_do_tbl(p_mon text, p_nhanh text DEFAULT NULL::text)` → text
 - `_kho_cau_chuan(p_da_duyet boolean, p_kiem_may text, p_created_at timestamp with time zone, p_giai_method text)` → boolean
@@ -13070,6 +13074,7 @@ WITH luot AS (
 - `_tl_bdm_cau_da_dung(p_buoi uuid, p_tru_phan uuid DEFAULT NULL::uuid)` → text[]
 - `_tl_bdm_cau_vi_tri(p_khoi text)` → TABLE(ma_cau text, la_goc boolean, cum text, loai_cau text, dang_bai_id text, nhom_id text)
 - `_tl_bdm_cau_vi_tri(p_khoi text, p_mon text)` → TABLE(ma_cau text, la_goc boolean, cum text, loai_cau text, dang_bai_id text, nhom_id text)
+- `_tl_bdm_chep_buoi(p_buoi_nguon uuid, p_tai_lieu_dich uuid, p_ten_moi text, p_map_buoi jsonb)` → TABLE(buoi_moi_id uuid, so_phan integer, so_cau integer)
 - `_tl_bdm_dem(p_khoi text, p_mon text)` → TABLE(dem_db jsonb, dem_cp jsonb)
 - `_tl_bdm_ghi_cau(p_phan uuid, p_ma_caus text[])` → void
 - `_tl_bdm_khoi_nhom(p_nhom text)` → text
@@ -13902,6 +13907,7 @@ WITH luot AS (
 - `fn_kho_bao_sai_xu_ly(p_ma_cau text, p_hanh_dong text, p_ket_qua text, p_loai text DEFAULT NULL::text, p_ghi_chu text DEFAULT NULL::text, p_kho text DEFAULT NULL::text)` → jsonb
 - `fn_kho_can_lam_lai(p_kho text, p_ma text[], p_loai text, p_bat boolean, p_ghi_chu text DEFAULT NULL::text)` → jsonb
 - `fn_kho_cau_chua_giai(p_mon text, p_khoi text, p_limit integer DEFAULT 500)` → TABLE(ma_cau text, dang_chinh text, ten_dang text, ten_chuyen_de text, khoi text, loai_cau text, noi_dung text, lua_chon jsonb, menh_de jsonb, dap_an text, anh_de text, nguon text, created_at timestamp with time zone, yeu_cau_id uuid, yeu_cau_at timestamp with time zone, yeu_cau_ghi_chu text, yeu_cau_nguoi_giai uuid, yeu_cau_nguoi_giai_ten text, yeu_cau_trang_thai text)
+- `fn_kho_cau_chuyen_3kho(p_kho text, p_ma text[], p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
 - `fn_kho_cau_chuyen_kho(p_ma_cau text[], p_kho_dich text)` → jsonb
 - `fn_kho_cau_dang_lech()` → TABLE(kho text, ma_cau text, luu text, dung text)
 - `fn_kho_dat_giai(p_mon text, p_ma_cau text[], p_ghi_chu text, p_nguoi uuid)` → integer
@@ -14341,6 +14347,8 @@ WITH luot AS (
 - `fn_tl_hl_noi_dung(p_tai_lieu uuid, p_buoi uuid DEFAULT NULL::uuid)` → jsonb
 - `fn_tl_hl_them_khoi_khac(p_tai_lieu uuid, p_buoi uuid)` → uuid
 - `fn_tl_nguon_cau(p_tai_lieu uuid)` → TABLE(ma_cau text, nguon text)
+- `fn_tl_nhan_ban_giao_trinh(p_nguon uuid, p_lop_dich uuid, p_buoi uuid[] DEFAULT NULL::uuid[], p_hoc_chung boolean DEFAULT false, p_mo_ta text DEFAULT NULL::text)` → jsonb
+- `fn_tl_nhan_ban_xem(p_nguon uuid)` → jsonb
 - `fn_tl_vb_ghi(p_buoi uuid, p_phan uuid, p_tieu_de text, p_noi_dung text)` → jsonb
 - `fn_tl_vb_xep(p_buoi uuid, p_ids uuid[])` → void
 - `fn_tl_vb_xoa(p_phan uuid)` → void
