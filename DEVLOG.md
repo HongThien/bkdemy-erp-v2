@@ -83201,3 +83201,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Số đo từ transcript các phiên 10 ngày: lệnh ban-do.mjs dạng heredoc bị chặn 20/100; dạng JSON một tham số nháy đơn 0/396.
 - Sai rồi sửa: lần đầu viết luật "gặp bộ lọc thì gửi lại dạng khác" ⇒ bộ kiểm auto mode chặn (dạy agent lách rào) — đúng, đã trả 3 file về HEAD, hỏi Thùy.
 - Thùy chốt "dạng nháy đơn": CHUNG.md mục 10 (lệnh ghi = JSON một dòng trong nháy đơn, chạy trần; heredoc chỉ khi nội dung có dấu ' hoặc nhiều dòng; bị máy từ chối ≠ thiếu quyền ⇒ nói thật, báo Thùy, dừng) · loai/nhap_kho.md mẫu lệnh · ban-do.mjs tro-giup + câu báo lỗi · MOI.md 11:34 để phiên đang mở nhận ngay.
+
+## 2026-12-06 — Luật chuyển kho Hình: chuyển cả chuỗi (Thùy)
+- Thùy 06/12: "Kho Hình chưa có chức năng chuyển kho … ở kho hình chuyển là chuyển cả chuỗi". Ghi `spec-kho-cau-hoi.md` §17.4: Hình–Học đơn vị chuyển = cả bài nhiều ý (mọi ý, giữ thứ tự, ⇄ chỉ ở đầu thẻ bài) · Hình–Luyện = cả bài kho · một ý vướng ⇒ từ chối cả chuỗi · sang Kho trên lớp = các câu HHL liền nhau cùng vai (CTO; chiều ngược chốt ở mockup T3).
+- ⇄ Chuyển kho (đợt T3) CHƯA build ở kho nào (cả Đại) — chờ lệnh.
