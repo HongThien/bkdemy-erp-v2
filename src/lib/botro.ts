@@ -5,8 +5,6 @@ import { loadETForBuoi, listProblems } from './gami'
 import { monXemDuoc, locMon, inner } from './monQuyen'
 
 const LIMIT = 10000
-const TRANG = 1000   // PostgREST cắt cứng 1000 dòng/lượt ⇒ đọc theo trang
-const LO_ID = 150    // id mỗi lô `.in(...)` — 150 × 37 ký tự ≈ 5,5 KB URL, dưới xa trần gateway
 
 // L1 — 1 lần-nghỉ = (HS × buổi-mẹ). id = buoi_hoc_hs.id ở buổi mẹ.
 export type CanBuItem = { id: string; hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; buoi_me_id: string; ngay: string; lop: string; mon: string; khoi: string | null }
@@ -98,60 +96,24 @@ export async function listLanNghiCanXep(): Promise<LanNghi[]> {
 // gom vào `listCaBoTroTraVe()` — vẫn mở được để sửa nhầm (bấm lại "Có mặt") hoặc huỷ buổi cho sạch.
 // KHÔNG xoá âm thầm — đó là điểm khác với buổi 0-HS-từ-đầu (chưa ai bị vắng): loại đó vẫn nằm
 // trong `listCaBoTro` như cũ, chỉ không vẽ ra card (màn lọc `hs.some(...)`) — hành vi cũ, không đụng.
-const laVang = (d: string | null) => d === 'vang' || d === 'vang_phep'
+// ⇒ Luật này nay nằm ở DB: fn_bu_ca_bo_tro_ds (vắng = vang | vang_phep).
 
-type CaBoTroFull = CaBoTro & { xong: boolean; daTraVe: boolean }
-async function taiCaBoTro(): Promise<CaBoTroFull[]> {
-  // Tên GV/TA embed thẳng — buoi_hoc có HAI FK về nhan_su nên PHẢI đặt tên cột (`gv:nguoi_day`),
-  // để PostgREST tự đoán là nhập nhằng rồi rỗng âm thầm (HANDOFF §"nhiều FK cùng đích").
-  // ⚠ BUG 06/12 (Thùy: "Đã xếp với Hoàn thành không hiện danh sách"): bản cũ đọc HS bằng MỘT `.in('buoi_hoc_id', <mọi buổi bù>)`.
-  // 682 buổi × 37 ký tự ≈ 25 KB URL > trần gateway ⇒ lượt đọc lỗi, mà `error` không ai kiểm ⇒ `hs` rỗng ⇒ mọi card rụng im lặng.
-  // Giờ: buổi đọc theo trang (trần 1000 dòng PostgREST), HS đọc theo lô id, lỗi thì ném ra (màn hiện lỗi, không rỗng giả).
-  const buois: any[] = []
-  for (let tu = 0; ; tu += TRANG) {
-    const { data, error } = await supabase.from('buoi_hoc')
-      .select('id, ngay, gio_bat_dau, gio_ket_thuc, phong, trang_thai, et_dong_at, danh_gia_xong_at, nguoi_day, nguoi_day_tg, gv:nguoi_day(ho_ten), ta:nguoi_day_tg(ho_ten)')
-      .eq('loai', 'bu').neq('trang_thai', 'huy').order('ngay', { ascending: false }).order('id').range(tu, tu + TRANG - 1)
-    if (error) throw error
-    buois.push(...(data ?? []))
-    if ((data ?? []).length < TRANG) break
-  }
-  if (!buois.length) return []
-  const ids = buois.map((b: any) => b.id)
-  const ds = await monXemDuoc()   // 16/11: quyền môn
-  const lo: string[][] = []
-  for (let i = 0; i < ids.length; i += LO_ID) lo.push(ids.slice(i, i + LO_ID))
-  const kq = await Promise.all(lo.map((l) => locMon(supabase.from('buoi_hoc_hs')
-    .select(`buoi_hoc_id, hoc_sinh_id, diem_danh, hoc_sinh:hoc_sinh_id(ho_ten, ma_hs), bu_cho:bu_cho_buoi_id${inner(ds)}(ngay, lop:lop_id${inner(ds)}(ten_lop, mon, khoi))`)
-    .in('buoi_hoc_id', l), 'bu_cho.lop.mon', ds).limit(LIMIT)))
-  const by: Record<string, any[]> = {}
-  for (const { data: hs, error } of kq) {
-    if (error) throw error
-    for (const r of hs ?? []) (by[(r as any).buoi_hoc_id] ??= []).push(r)
-  }
-  // có lọc môn: buổi bù không có em nào thuộc môn được xem thì không hiện
-  return (buois ?? []).filter((b: any) => !ds || by[b.id]?.length).map((b: any) => {
-    const ros: CaBoTroHS[] = (by[b.id] ?? []).map((r: any) => ({
-      hoc_sinh_id: r.hoc_sinh_id, ho_ten: r.hoc_sinh?.ho_ten ?? '?', ma_hs: r.hoc_sinh?.ma_hs ?? null,
-      diem_danh: r.diem_danh, lop_bu: r.bu_cho?.lop?.ten_lop ?? '', mon: r.bu_cho?.lop?.mon ?? '', khoi: r.bu_cho?.lop?.khoi ?? null,
-      bu_cho: r.bu_cho ? `${r.bu_cho.lop?.ten_lop ?? ''} · ${r.bu_cho.ngay}` : '',
-    }))
-    const hsVang = ros.filter((r) => laVang(r.diem_danh))
-    const con = ros.filter((r) => !laVang(r.diem_danh))
-    return {
-      ...b, gv_ten: b.gv?.ho_ten ?? null, ta_ten: b.ta?.ho_ten ?? null,
-      hs: con, hsVang, xong: !!b.et_dong_at && !!b.danh_gia_xong_at, daTraVe: !con.length && hsVang.length > 0,
-    }
-  })
+// 06/12 (Thùy: "Làm hàm DB"): ghép buổi + HS · tách vắng · xong / trả về · lọc quyền môn đều ở DB — fn_bu_ca_bo_tro(p_tab)
+// (mig 202612062012, so khớp từng buổi với bản JS cũ: lệch 0 cả 3 tab, cả nhánh lọc môn). Client chỉ gọi đúng tab đang mở.
+// Bản JS cũ tải thô mọi buổi bù + mọi dòng HS rồi ghép — 06/12 gửi một `in.(682 id)` ≈ 25 KB URL vượt trần ⇒ hai tab trắng im lặng.
+async function caBoTroTab(tab: 'cho' | 'xong' | 'tra_ve'): Promise<CaBoTro[]> {
+  const { data, error } = await supabase.rpc('fn_bu_ca_bo_tro', { p_tab: tab })
+  if (error) throw error
+  return (data ?? []) as CaBoTro[]
 }
 
 // L2 (done=false) / L3 (done=true): ca bổ trợ (buổi bù) + danh sách HS còn ở buổi.
 export async function listCaBoTro(done: boolean): Promise<CaBoTro[]> {
-  return (await taiCaBoTro()).filter((c) => !c.daTraVe && (done ? c.xong : !c.xong))
+  return caBoTroTab(done ? 'xong' : 'cho')
 }
 // Buổi bù mà MỌI HS đã vắng — lần nghỉ của họ đã về "Cần bù", buổi này chỉ còn là vỏ cần dọn.
 export async function listCaBoTroTraVe(): Promise<CaBoTro[]> {
-  return (await taiCaBoTro()).filter((c) => c.daTraVe)
+  return caBoTroTab('tra_ve')
 }
 
 export async function listKhongBu(): Promise<{ id: string; absId: string; loai: string; ly_do: string | null; ho_ten: string; ma_hs: string | null; info: string }[]> {
@@ -295,11 +257,10 @@ export async function ensureBuoiBuETProblems(makeupId: string): Promise<void> {
 }
 
 export async function demTabBoTro(): Promise<Record<string, number>> {
-  const [l1, cas] = await Promise.all([listCanBu(), taiCaBoTro()])
-  const ds = await monXemDuoc(), n = inner(ds)   // 16/11: quyền môn
-  const { count } = await locMon(supabase.from('bang_khong_bu').select(`id, abs:buoi_hoc_hs_id${n}(buoi:buoi_hoc_id${n}(lop:lop_id${n}(mon)))`, { count: 'exact', head: true }), 'abs.buoi.lop.mon', ds)
-  const song = cas.filter((c) => !c.daTraVe)
-  return { canbu: l1.length, daxep: song.filter((c) => !c.xong).length, xong: song.filter((c) => c.xong).length, khongbu: count ?? 0 }
+  // 06/12: số 4 tab tính ở DB một lượt (fn_bu_dem_tab, cùng nguồn với fn_bu_ca_bo_tro + fn_bu_lan_nghi_can_xep).
+  const { data, error } = await supabase.rpc('fn_bu_dem_tab')
+  if (error) throw error
+  return (data ?? {}) as Record<string, number>
 }
 
 // ════════════════════════════════════════════════════════════════════════════
