@@ -31,7 +31,11 @@ let html = '', soVd = 0
 let hinhCho = null
 const ra = (khoiHtml) => { if (hinhCho) { html += `<div class="hang"><div class="trai">${khoiHtml}</div><div class="phai">${hinhCho}</div></div>`; hinhCho = null } else html += khoiHtml }
 // Hình CHÈN GÓC TRÊN BÊN PHẢI lời giải (float): lời giải dài hơn hình thì phần dưới hình chạy full dòng như thường (Thùy 05/12).
-const raGiai = (giaiHtml) => { if (hinhCho) { html += `<div class="giai"><div class="hinh-phai">${hinhCho}</div>${giaiHtml}</div>`; hinhCho = null } else html += giaiHtml }
+// .giu = khối GIỮ CHỖ vô hình cao đúng bằng hình (padding % tính theo bề rộng ⇒ cao = rộng hình × cao/rộng viewBox), tự trừ lại bằng margin âm
+// nên không chiếm chỗ. Bản in: nó không được cắt ⇒ chỗ bắt đầu lời giải không đủ cao cho hình thì lời giải sang trang mới cùng hình;
+// còn lời giải dài thì vẫn được chia 2 trang (Thùy 06/12: "sang trang vô tội vạ… một bài chia 2 phần ở 2 trang vẫn ok").
+const tiLe = (svg) => { const v = svg.match(/viewBox="([^"]*)"/); if (!v) return 0.8; const [, , w, h] = v[1].trim().split(/s+/).map(Number); return h / w }
+const raGiai = (giaiHtml) => { if (hinhCho) { html += `<div class="giai" style="--tl:${tiLe(hinhCho).toFixed(4)}"><div class="giu"></div><div class="hinh-phai">${hinhCho}</div>${giaiHtml}</div>`; hinhCho = null } else html += giaiHtml }
 const xaHinh = () => { if (hinhCho) { html += `<div class="hinh">${hinhCho}</div>`; hinhCho = null } }
 // Bản in: tiêu đề bài toán (### ) + Đề bài + câu đầu tiên gói trong .dau-bai — không để tiêu đề / đề / khung câu đứng trơ cuối trang.
 let viTriH3 = -1, choDongDauBai = false
@@ -57,7 +61,8 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
     const de = i < 0 ? than : than.slice(0, i), giai = i < 0 ? [] : than.slice(i + 1)
     // Một câu = khung câu + lời giải gói trong .cau (bản in giữ cả câu trên một trang).
     html += `<div class="cau"><div class="khoi vd"><span class="tag">Câu ${soVd}</span>${de.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
-    raGiai(`<p class="bg">Bài giải:</p>${giai.map((l) => `<p>${esc(l)}</p>`).join('')}`)
+    // Thùy 06/12: bỏ chữ "Bài giải:" cho đỡ tốn dòng — lời giải đi ngay dưới khung câu.
+    raGiai(`<div class="loi-giai">${giai.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`)
     html += '</div>'
     if (choDongDauBai) { html += '</div>'; choDongDauBai = false }
   } else if (cls === 'tc' && tieuDe === 'Đề bài') {
@@ -86,7 +91,7 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .tc{border-color:#2D9CDB;background:#eef7fd}.tc .tag{background:#2D9CDB}
 .cy{border-color:#e08a1e;background:#fff6e9}.cy .tag{background:#e08a1e}
 .nx{border-color:#1fa58c;background:#ecf9f6}.nx .tag{background:#1fa58c}
-.bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}
+.loi-giai{margin-top:8px}.bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}
 .hinh{text-align:center;margin:8px 0}.thieu{background:#ffe3e6}
 /* Hình phải – chữ trái (Thùy 05/12). Màn hẹp (điện thoại) thì xếp chồng: hình trên, chữ dưới. */
 .hang{display:grid;grid-template-columns:minmax(0,1fr) 40%;gap:18px;align-items:start;margin:12px 0}
@@ -95,8 +100,9 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .giai::after{content:"";display:block;clear:both}
 /* p có overflow ⇒ cả đoạn né hình; trong lời giải bỏ overflow để chữ chảy TỪNG DÒNG quanh hình */
 .giai p{overflow:visible}
-.hinh-phai{float:right;width:40%;margin:2px 0 8px 18px}.hinh-phai svg{width:100%;height:auto}
-@media (max-width:640px){.hinh-phai{float:none;width:100%;margin:0 0 8px}.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
+.giai{--w:40%}.giu{width:var(--w);height:0;padding-bottom:calc(var(--w) * var(--tl) + 10px);margin-bottom:calc(-1 * (var(--w) * var(--tl) + 10px))}
+.hinh-phai{float:right;width:var(--w);margin:2px 0 8px 18px}.hinh-phai svg{width:100%;height:auto}
+@media (max-width:640px){.hinh-phai{float:none;width:100%;margin:0 0 8px}.giu{display:none}.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
 p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1.02em}
 </style></head><body>
 <div class="bia"><b>SỔ TAY KIẾN THỨC HỌC KÌ 1</b><span>Toán 9 · bản xem thử (chưa ghi vào hệ thống)</span></div>

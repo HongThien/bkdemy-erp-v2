@@ -62,7 +62,7 @@ function xong(h, tren = 30, trai = 18) {
     .diem(D, 'D', { huong: 180 }).diem(E, 'E', { huong: 0 })
   const y0 = tren - 16
   const rong = 288 - trai
-  return h.svg([trai, y0, rong, 232 - y0], Math.round(380 * rong / 270), O)
+  return h.svg([trai, y0, rong, 232 - y0], Math.round(380 * rong / 270), O, 15 * Math.max(1, rong / 270))   // tên điểm to theo bề rộng (Thùy 06/12)
 }
 // tren = đỉnh hai tiếp tuyến (kéo lên khi có điểm cao như T); trai = mép trái khung (kéo sang khi có S nằm ngoài AB).
 const lop = (...buoc) => (tren = 30, trai = 18) => { const h = dung(tren); for (const b of buoc) b(h); return xong(h, tren, trai) }

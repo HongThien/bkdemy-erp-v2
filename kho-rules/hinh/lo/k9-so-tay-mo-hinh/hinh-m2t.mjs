@@ -61,7 +61,8 @@ function hinh(...lop) {
   h.diem(O, 'O', { huong: 225 }).diem(M, 'M', { huong: 0 }).diem(A, 'A', { huong: 90 }).diem(B, 'B', { huong: -90 }).diem(H, 'H', { huong: -45 })
   const xs = diemDung.map((p) => p[0]), ys = diemDung.map((p) => p[1])
   const x0 = Math.min(...xs) - 26, y0 = Math.min(...ys) - 24, w = Math.max(...xs) - x0 + 26, hh = Math.max(...ys) - y0 + 24
-  return h.svg([x0, y0, w, hh], Math.min(560, Math.round(w * 1.2)), O)
+  // Tên điểm to theo bề rộng khung (mốc: hình Phần 6 rộng 270, chữ 15) ⇒ in cùng bề ngang thì tên điểm cùng cỡ mọi hình (Thùy 06/12: "tên điểm bé quá").
+  return h.svg([x0, y0, w, hh], Math.min(560, Math.round(w * 1.2)), O, 15 * Math.max(1, w / 270))
 }
 const diemI = (h) => h.diem(I, 'I', { huong: 45 })
 const vuongH = (h) => vuong(h, H, M, A)                 // MO ⊥ AB (đã chứng minh ở Bài toán 8) — dùng làm điều đã biết

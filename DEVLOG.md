@@ -83162,3 +83162,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Sai 3 — `kiemSvg` báo nhầm tên đè: rect nền trắng nằm ngoài nhóm translate + chữ text-anchor middle tính từ mép trái ⇒ `lo4/kiem_nhan.mjs` bỏ rect nền, dời x. Chạy trên hình lý thuyết Thalès cũ còn 18 tên đè thật trong 44 hình (CHƯA sửa).
 - Quyết định: `nhap_lo.mjs` so trùng với MỌI câu Hình 8T (không chỉ đích lô) + cổng từ cấm cho 129/163/164. `--bo` 3 câu chờ Thùy: VHB2-279, TCHH-6.4, TCHH-6.6.
 - Còn: lý thuyết + ví dụ HH00129/163/164 chờ Thùy "ghi" (trang đề xuất https://claude.ai/artifact/6kQvkaSR6mU6pvHvqixPQY). 22 khối DE_SAU/KHAC/TRUNG chờ lô Diện tích / Cực trị / Dựng hình.
+
+### 06/12 — Sổ tay K9: tên điểm to theo hình · bớt sang trang · bỏ chữ "Bài giải" (Thùy)
+- Sai: hình Phần 7 (và 6.7) khung rộng 410–560 đơn vị, Phần 6 rộng 270 ⇒ in cùng bề ngang thì tên điểm cỡ 15 co còn ~2/3, khó đọc từ trang 50. Sửa: `boHinh().svg(khung, rong, tam, coChu)` nhận cỡ tên riêng; m9/m2t truyền `15 × max(1, rộng/270)`. Chỗ chật không đặt được (C ở hình câu 69) ⇒ thử nhỏ dần riêng tên đó tới 70% trước khi đặt tạm. 32 hình kiemSvg 0 lỗi.
+- Sai: gói cả câu / đầu bài toán `break-inside:avoid` (05/12) ⇒ sang trang vô tội vạ (60 trang). Thùy: một bài chia 2 trang vẫn được. Sửa: bỏ `.cau` / `.dau-bai` avoid và `tc break-after avoid`; thay bằng khối GIỮ CHỖ vô hình `.giu` cao đúng bằng hình (padding % theo tỉ lệ viewBox, margin âm trừ lại) không được cắt ⇒ chỉ khi chỗ đầu lời giải không đủ cao cho hình thì lời giải mới sang trang. Còn 53 trang; trang trống nhiều chỉ còn ở cuối mỗi Phần / trước mục lý thuyết có hình.
+- Bỏ dòng "Bài giải:" ở bản xem thử + PDF. App HS / bản in ERP VẪN hiện nhãn "Bài giải" (do bộ đọc thẻ `nhan_giai`) — chưa đổi.
+- PDF mới: reports/So-tay-kien-thuc-HK1-Toan-9-ban-06-12.pdf (bản -day-du.pdf đang bị Thùy mở, khoá, chưa đè). DB: --cap-nhat 8 mục (6.7 + Phần 7) lấy hình tên to.

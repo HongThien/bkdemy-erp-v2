@@ -42,7 +42,7 @@ function cungSvg(p1, r, lon, chieu, p2) {
 }
 
 // ── 1. DỰNG HÌNH THEO CẢNH ──
-export function boHinh({ mau = '#1f3a5f', co = 15 } = {}) {
+export function boHinh({ mau = '#1f3a5f', co: coGoc = 15 } = {}) {
   const ve = [], doanHoc = [], diemHoc = [], nhan = []
   const f = (n) => n.toFixed(1)
   const h = {
@@ -74,7 +74,9 @@ export function boHinh({ mau = '#1f3a5f', co = 15 } = {}) {
     // Tên đứng một mình (không chấm điểm), vd tên tia "x", "y" ở đầu tia.
     ten(p, ten, { mau: m = mau, huong = null, nghieng = true } = {}) { nhan.push({ p, ten, m, huong, nghieng }); return h },
     // Xuất SVG. khung = [x0, y0, rộng, cao]; tam = điểm làm gốc cho "hướng ra xa".
-    svg(khung, rong, tam) {
+    // coChu (tuỳ chọn) = cỡ tên điểm cho RIÊNG hình này: hình có khung rộng bị co nhỏ khi in cùng bề ngang ⇒ tên điểm phải to theo (Thùy 06/12).
+    svg(khung, rong, tam, coChu) {
+      const co = coChu ?? coGoc
       const [vx, vy, vw, vh] = khung
       const daDat = [], chu = []
       // Chấm của CHÍNH điểm được đặt tên: chỉ cấm chữ đè lên chấm (lề 1 px), không cấm đứng sát — bản đầu coi nó là vật cản lề 3,5 px
@@ -82,28 +84,38 @@ export function boHinh({ mau = '#1f3a5f', co = 15 } = {}) {
       const vatCan = (k, p) => doanHoc.some(([a, b]) => doanCatKhung(a, b, k)) || trongKhung(p, { x0: k.x0 - 1, y0: k.y0 - 1, x1: k.x1 + 1, y1: k.y1 + 1 })
         || diemHoc.some((d) => (d[0] !== p[0] || d[1] !== p[1]) && trongKhung(d, { x0: k.x0 - 3.5, y0: k.y0 - 3.5, x1: k.x1 + 3.5, y1: k.y1 + 3.5 })) || daDat.some((o) => khungChong(o, k))
       const trongHinh = (k) => k.x0 >= vx + 1 && k.y0 >= vy + 1 && k.x1 <= vx + vw - 1 && k.y1 <= vy + vh - 1
-      for (const n of nhan) {
-        const w = BE_RONG(n.ten, co), hc = co * 0.9
+      // Chỗ vừa chật: nếu cỡ chữ đang dùng không có chỗ trống, thử NHỎ DẦN riêng tên đó (tối đa còn 70%) trước khi phải đặt tạm (06/12).
+      const timCho = (n, c) => {
+        const w = BE_RONG(n.ten, c), hc = c * 0.9
         const goc0 = n.huong != null ? n.huong * Math.PI / 180
           : Math.atan2(-(n.p[1] - tam[1]), n.p[0] - tam[0]) || -Math.PI / 2
-        let tot = null, itNhat = null
-        outer: for (const kc of [2, 4, 6, 8, 11, 14, 18, 23, 28, 34]) { // ưu tiên chỗ GẦN điểm nhất, rồi mới tới hướng
+        let itNhat = null
+        for (const kc of [2, 4, 6, 8, 11, 14, 18, 23, 28, 34]) { // ưu tiên chỗ GẦN điểm nhất, rồi mới tới hướng
           for (let i = 0; i < 32; i++) {
             const lech = Math.ceil(i / 2) * (i % 2 ? 1 : -1) * Math.PI / 16   // 0, +11,25°, −11,25°, +22,5°…
             const g = goc0 + lech, u = [Math.cos(g), -Math.sin(g)]
             const cx = n.p[0] + u[0] * (kc + w / 2 * Math.abs(u[0]) + 1), cy = n.p[1] + u[1] * (kc + hc / 2 * Math.abs(u[1]) + 1)
-            const x = cx - w / 2, y = cy + hc / 2 - co * 0.18
-            const k = khungChu(x, y, n.ten, co)
+            const x = cx - w / 2, y = cy + hc / 2 - c * 0.18
+            const k = khungChu(x, y, n.ten, c)
             if (!trongHinh(k)) continue
-            if (!vatCan(k, n.p)) { tot = { x, y, k }; break outer }
-            if (!itNhat) itNhat = { x, y, k }
+            if (!vatCan(k, n.p)) return { tot: { x, y, k, c } }
+            if (!itNhat) itNhat = { x, y, k, c }
           }
         }
-        const chon = tot ?? itNhat ?? { x: n.p[0] + 5, y: n.p[1] - 5, k: khungChu(n.p[0] + 5, n.p[1] - 5, n.ten, co) }
+        return { itNhat }
+      }
+      for (const n of nhan) {
+        let tot = null, itNhat = null
+        for (const he of [1, 0.9, 0.8, 0.7]) {
+          const c = co * he; if (he < 1 && c < coGoc * 0.95) break
+          const r = timCho(n, c); if (!itNhat) itNhat = r.itNhat
+          if (r.tot) { tot = r.tot; break }
+        }
+        const chon = tot ?? itNhat ?? { x: n.p[0] + 5, y: n.p[1] - 5, k: khungChu(n.p[0] + 5, n.p[1] - 5, n.ten, co), c: co }
         if (!tot) console.warn(`⚠ nhan_khong_de: tên "${n.ten}" không tìm được chỗ trống, đặt tạm`)
         daDat.push(chon.k)
         const noiDung = n.ten.replace(/'/g, '′')
-        chu.push(`<text x="${f(chon.x)}" y="${f(chon.y)}" font-size="${co}" font-family="Times New Roman, serif"${n.nghieng ? ' font-style="italic"' : ''} fill="${n.m}">${noiDung}</text>`)
+        chu.push(`<text x="${f(chon.x)}" y="${f(chon.y)}" font-size="${+chon.c.toFixed(1)}" font-family="Times New Roman, serif"${n.nghieng ? ' font-style="italic"' : ''} fill="${n.m}">${noiDung}</text>`)
       }
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vx} ${f(vy)} ${vw} ${f(vh)}" width="${rong}">${ve.join('')}${chu.join('')}</svg>`
     },
