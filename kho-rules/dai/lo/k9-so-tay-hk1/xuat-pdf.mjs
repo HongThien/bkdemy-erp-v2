@@ -60,7 +60,7 @@ h3{break-after:avoid;font-family:${SANS};font-size:12.5pt;font-weight:800;color:
 .hinh{break-after:avoid}
 .bg{break-after:avoid}
 /* Hình chèn góc trên phải lời giải (Thùy 05/12): không cắt hình qua trang; câu dính với lời giải; hình lý thuyết không sticky khi in */
-.giai{--w:42%}.hinh-phai{break-inside:avoid}.giu{break-inside:avoid}.hang .phai{position:static}.hang{break-inside:avoid}
+.giai{--w:42%}.buoc{break-inside:avoid}.hinh-phai{break-inside:avoid}.giu{break-inside:avoid}.hang .phai{position:static}.hang{break-inside:avoid}
 p,li{overflow:visible}
 `
 const GOC = '<style>#header,#footer{padding:0!important;margin:0!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>'
