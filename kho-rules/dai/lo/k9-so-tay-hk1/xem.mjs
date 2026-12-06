@@ -111,7 +111,7 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .cy{border-color:#e08a1e;background:#fff6e9}.cy .tag{background:#e08a1e}
 .nx{border-color:#1fa58c;background:#ecf9f6}.nx .tag{background:#1fa58c}
 .loi-giai{margin-top:8px}
-.buoc{display:flow-root;margin:8px 0 6px;padding:6px 12px 4px;border:1px solid #d6e2ec;border-radius:8px;background:#f8fbfd}.buoc-dau{display:flex;align-items:baseline;gap:8px;margin:0 0 2px}
+.buoc{margin:8px 0 4px}.buoc-dau{display:flex;width:fit-content;max-width:100%;box-sizing:border-box;align-items:baseline;gap:8px;margin:0 0 3px;padding:4px 12px 4px 5px;border:1px solid #d6e2ec;border-radius:7px;background:#f5f9fc}
 .buoc-so{flex:none;font:700 12px/1 Arial,sans-serif;color:#fff;background:#1f5f8b;border-radius:4px;padding:4px 7px;letter-spacing:.02em}
 .buoc-ten{font-weight:bold;color:#1f3a5f}
 ul.gach{list-style:none;margin:2px 0 4px;padding-left:7px}ul.gach li{position:relative;margin:5px 0;padding-left:15px}
