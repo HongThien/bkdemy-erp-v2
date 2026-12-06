@@ -34,6 +34,7 @@ export default function BoTroScreen() {
   const [moTraVe, setMoTraVe] = useState(false)
   const [khongbu, setKhongbu] = useState<Awaited<ReturnType<typeof listKhongBu>>>([])
   const [loading, setLoading] = useState(true)
+  const [loi, setLoi] = useState<string | null>(null)   // lỗi đọc danh sách — trước đây bị nuốt, màn rỗng im lặng (bug 06/12)
   const [xepItem, setXepItem] = useState<CanBuItem | null>(null)
   const [khongModal, setKhongModal] = useState<{ item: CanBuItem } | null>(null)
   const [detail, setDetail] = useState<{ ca: CaBoTro; readOnly: boolean } | null>(null)
@@ -47,13 +48,13 @@ export default function BoTroScreen() {
 
   async function reloadCounts() { try { setCounts(await demTabBoTro()) } catch { /* */ } }
   async function reload() {
-    setLoading(true)
+    setLoading(true); setLoi(null)
     try {
       if (tab === 'canbu') setCanbu(await listLanNghiCanXep())
       else if (tab === 'daxep') { const [l, t] = await Promise.all([listCaBoTro(false), listCaBoTroTraVe()]); setCas(l); setTraVe(t) }
       else if (tab === 'xong') setCas(await listCaBoTro(true))
       else setKhongbu(await listKhongBu())
-    } catch { /* */ } finally { setLoading(false) }
+    } catch (e: any) { setLoi(e?.message ?? String(e)) } finally { setLoading(false) }
   }
   useEffect(() => { reload() }, [tab]) // eslint-disable-line
   useEffect(() => { reloadCounts(); listNhanSu().then(setNss).catch(() => {}) }, [])
@@ -120,6 +121,7 @@ export default function BoTroScreen() {
         </div>
 
         {loading ? <div className="p-8 text-[14px] text-slate-400">Đang tải…</div>
+          : loi ? <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-[14px] text-rose-700">Không tải được danh sách: {loi} <button onClick={() => reload()} className="ml-2 underline">Thử lại</button></div>
           : tab === 'canbu' ? (
             canbu.length === 0 ? <Empty t="Không có HS nghỉ nào cần bù." />
               : canbuShown.length === 0 ? <Empty t="Không có HS nào khớp bộ lọc." />

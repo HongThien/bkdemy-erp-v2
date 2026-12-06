@@ -5,6 +5,8 @@ import { loadETForBuoi, listProblems } from './gami'
 import { monXemDuoc, locMon, inner } from './monQuyen'
 
 const LIMIT = 10000
+const TRANG = 1000   // PostgREST cắt cứng 1000 dòng/lượt ⇒ đọc theo trang
+const LO_ID = 150    // id mỗi lô `.in(...)` — 150 × 37 ký tự ≈ 5,5 KB URL, dưới xa trần gateway
 
 // L1 — 1 lần-nghỉ = (HS × buổi-mẹ). id = buoi_hoc_hs.id ở buổi mẹ.
 export type CanBuItem = { id: string; hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; buoi_me_id: string; ngay: string; lop: string; mon: string; khoi: string | null }
@@ -102,17 +104,31 @@ type CaBoTroFull = CaBoTro & { xong: boolean; daTraVe: boolean }
 async function taiCaBoTro(): Promise<CaBoTroFull[]> {
   // Tên GV/TA embed thẳng — buoi_hoc có HAI FK về nhan_su nên PHẢI đặt tên cột (`gv:nguoi_day`),
   // để PostgREST tự đoán là nhập nhằng rồi rỗng âm thầm (HANDOFF §"nhiều FK cùng đích").
-  const { data: buois } = await supabase.from('buoi_hoc')
-    .select('id, ngay, gio_bat_dau, gio_ket_thuc, phong, trang_thai, et_dong_at, danh_gia_xong_at, nguoi_day, nguoi_day_tg, gv:nguoi_day(ho_ten), ta:nguoi_day_tg(ho_ten)')
-    .eq('loai', 'bu').neq('trang_thai', 'huy').order('ngay', { ascending: false }).limit(LIMIT)
-  if (!(buois ?? []).length) return []
-  const ids = (buois ?? []).map((b: any) => b.id)
+  // ⚠ BUG 06/12 (Thùy: "Đã xếp với Hoàn thành không hiện danh sách"): bản cũ đọc HS bằng MỘT `.in('buoi_hoc_id', <mọi buổi bù>)`.
+  // 682 buổi × 37 ký tự ≈ 25 KB URL > trần gateway ⇒ lượt đọc lỗi, mà `error` không ai kiểm ⇒ `hs` rỗng ⇒ mọi card rụng im lặng.
+  // Giờ: buổi đọc theo trang (trần 1000 dòng PostgREST), HS đọc theo lô id, lỗi thì ném ra (màn hiện lỗi, không rỗng giả).
+  const buois: any[] = []
+  for (let tu = 0; ; tu += TRANG) {
+    const { data, error } = await supabase.from('buoi_hoc')
+      .select('id, ngay, gio_bat_dau, gio_ket_thuc, phong, trang_thai, et_dong_at, danh_gia_xong_at, nguoi_day, nguoi_day_tg, gv:nguoi_day(ho_ten), ta:nguoi_day_tg(ho_ten)')
+      .eq('loai', 'bu').neq('trang_thai', 'huy').order('ngay', { ascending: false }).order('id').range(tu, tu + TRANG - 1)
+    if (error) throw error
+    buois.push(...(data ?? []))
+    if ((data ?? []).length < TRANG) break
+  }
+  if (!buois.length) return []
+  const ids = buois.map((b: any) => b.id)
   const ds = await monXemDuoc()   // 16/11: quyền môn
-  const { data: hs } = await locMon(supabase.from('buoi_hoc_hs')
+  const lo: string[][] = []
+  for (let i = 0; i < ids.length; i += LO_ID) lo.push(ids.slice(i, i + LO_ID))
+  const kq = await Promise.all(lo.map((l) => locMon(supabase.from('buoi_hoc_hs')
     .select(`buoi_hoc_id, hoc_sinh_id, diem_danh, hoc_sinh:hoc_sinh_id(ho_ten, ma_hs), bu_cho:bu_cho_buoi_id${inner(ds)}(ngay, lop:lop_id${inner(ds)}(ten_lop, mon, khoi))`)
-    .in('buoi_hoc_id', ids), 'bu_cho.lop.mon', ds).limit(LIMIT)
+    .in('buoi_hoc_id', l), 'bu_cho.lop.mon', ds).limit(LIMIT)))
   const by: Record<string, any[]> = {}
-  for (const r of hs ?? []) (by[(r as any).buoi_hoc_id] ??= []).push(r)
+  for (const { data: hs, error } of kq) {
+    if (error) throw error
+    for (const r of hs ?? []) (by[(r as any).buoi_hoc_id] ??= []).push(r)
+  }
   // có lọc môn: buổi bù không có em nào thuộc môn được xem thì không hiện
   return (buois ?? []).filter((b: any) => !ds || by[b.id]?.length).map((b: any) => {
     const ros: CaBoTroHS[] = (by[b.id] ?? []).map((r: any) => ({

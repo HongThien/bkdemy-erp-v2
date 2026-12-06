@@ -83227,3 +83227,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Đo dữ liệu thật: 50/50 câu Đại K8 kho chuẩn mới nhất đã dùng ⇒ sang lớp gần như luôn bị từ chối (đúng luật, đường dùng là 📋 Chép); Hình–Học K8 27/30 bài nhiều ý còn sạch. Phép đếm vướng cả kho bị DB cắt (statement timeout) ⇒ chỉ đo theo lô 50.
 - Màn: `HopChuyenKho` + nút ⇄ trong `TagCau.tsx`, gắn 📚 (thẻ + ☑ Chọn nhiều) · 🎯 · 🏫; vá tại chỗ sau khi chuyển. Kiểm trên app: hộp đúng mockup ở cả 3 popup; không bấm Chuyển trên câu thật. REST: hàm có trong schema cache, anon 401.
 - check:kien-truc: CỨNG = 0; 2 TRẦN đỏ là nợ có trước (K1 +1 do `_tl_bdm_chep_buoi` của phiên giáo trình, 'Toán' cứng +8 ở `_xem_bt.tsx` …) — không thuộc đợt này.
+
+### 06/12 — Bổ trợ Bù: tab Đã xếp / Hoàn thành trắng danh sách
+- **Sai:** `taiCaBoTro` (src/lib/botro.ts) đọc HS của MỌI buổi bù bằng một `.in('buoi_hoc_id', ids)` — 682 buổi ≈ 25 KB URL, vượt trần gateway ⇒ lượt đọc lỗi; `error` không kiểm + màn `catch {}` ⇒ `hs` rỗng, card rụng im lặng (badge đếm vẫn có).
+- **Sửa:** buổi đọc theo trang 1000 (trần PostgREST), HS đọc theo lô 150 id, lỗi ném ra; BoTroScreen hiện lỗi + nút Thử lại thay vì rỗng. Kiểm trên app local: Đã xếp 26, Hoàn thành 563 hiện đủ.
+- **Nợ:** vẫn là đọc thô + ghép ở JS (§2.0) — nên chuyển thành RPC `fn_bu_ca_bo_tro` theo tab.
