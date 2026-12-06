@@ -160,7 +160,9 @@ p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bol
 .giai{--w:40%}.giu{width:var(--w);height:0;padding-bottom:calc(var(--w) * var(--tl) + 10px);margin-bottom:calc(-1 * (var(--w) * var(--tl) + 10px))}
 .hinh-phai{float:right;width:var(--w);margin:2px 0 8px 18px}.hinh-phai svg{width:100%;height:auto}
 @media (max-width:640px){.hinh-phai{float:none;width:100%;margin:0 0 8px}.giu{display:none}.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
-p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:.94em}
+p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1em}
+/* Thùy 06/12: phông KaTeX (Computer Modern) bè, thấp cạnh Times ⇒ nhìn dẹt. Chữ cái + số trong công thức dùng Times như chữ thường; ký hiệu giữ phông KaTeX. */
+.katex .mathnormal{font-family:"Times New Roman",serif;font-style:italic}.katex .mord:not(.mathnormal):not(.accent),.katex .mathrm,.katex .text{font-family:"Times New Roman",serif}
 </style></head><body>
 <div class="bia"><b>SỔ TAY KIẾN THỨC HỌC KÌ 1</b><span>Toán 9 · bản xem thử (chưa ghi vào hệ thống)</span></div>
 ${html}
