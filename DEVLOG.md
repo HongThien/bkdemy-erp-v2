@@ -83237,3 +83237,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Làm:** mig 202612062012 — `fn_bu_ca_bo_tro_ds()` (nguồn chung: buổi bù còn sống + HS tách vắng + cờ xong / tra_ve + lọc `_mon_xem_ds()`), `fn_bu_ca_bo_tro(p_tab cho|xong|tra_ve)` (card cho đúng tab đang mở), `fn_bu_dem_tab()` (4 số tab một lượt). Invoker, không grant anon. botro.ts bỏ đọc thô + ghép JS, gọi 2 RPC.
 - **Kiểm:** thử trong ROLLBACK so từng buổi với bản JS cũ — lệch 0 ở cả 3 tab (25 / 564 / 93), cả nhánh lọc môn (tài khoản chỉ xem Hóa học + KHTN: 1 / 36 / 0, không lọt dòng môn khác); 76–170 ms ở DB. Trên app local: 3 lượt `rpc/fn_bu_ca_bo_tro` 200 OK 140–250 ms, khối "93 buổi đã trả HS về Cần bù" hiện đúng, số tab 37/25/564/572 khớp DB.
 - check:kien-truc: `.from` −4, LIMIT lớn −2; 2 mục đỏ (môn Toán cứng +8, K1 +1) là nợ có trước, không thuộc việc này.
+
+### 06/12 — Bổ trợ Bù: tab Hoàn thành chỉ hiện 1 tuần gần nhất (Thùy)
+- **Làm:** mig 202612062036 — lọc ở nguồn chung `fn_bu_ca_bo_tro_ds`: buổi HOÀN THÀNH chỉ giữ ngày trong 7 ngày (hôm nay + 6 ngày trước, giờ VN). Đã xếp + khối trả về Cần bù KHÔNG lọc theo ngày (việc tồn). Danh sách và số trên tab cùng một luật. Màn ghi "Chỉ hiện … 7 ngày gần nhất (từ dd/mm)".
+- **Kiểm:** ROLLBACK: Hoàn thành 564 → 27 (30/11→06/12), khớp đúng tập lọc từ bản cũ; Đã xếp 25 · trả về 93 không đổi; 62 ms. App local: tab 27, ghi chú "từ 30/11".

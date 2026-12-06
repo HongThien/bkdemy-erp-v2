@@ -12,7 +12,7 @@ import { getRoster, getBuoi, diemDanh, huyBuoi, xoaHSKhoiBuoi, listProblems, gra
 import SuaBuoiModal from './SuaBuoiModal'
 import { listNhanSu, type NhanSu } from '../../lib/nhansu'
 import { listPhong, type Phong } from '../../lib/phong'
-import { homNayVN } from '../../lib/tuan'
+import { homNayVN, congNgay } from '../../lib/tuan'
 import SearchSelect, { norm } from '../../components/SearchSelect'
 import { tenNganHS, tenHienThiDs } from '../../lib/hoten'
 import { CauCuaEmTA } from '../ta/CauCuaEmTA'
@@ -188,7 +188,9 @@ export default function BoTroScreen() {
             )
           ) : (
             <>
-              {cas.length === 0 ? <Empty t={tab === 'daxep' ? 'Chưa có ca bổ trợ nào đang chờ.' : 'Chưa có ca bổ trợ nào hoàn thành.'} />
+              {/* 06/12 (Thùy): Hoàn thành chỉ hiện 1 tuần gần nhất — lọc ở DB (fn_bu_ca_bo_tro_ds, mig 202612062036), số trên tab cùng luật. */}
+              {tab === 'xong' && <p className="mb-3 text-[13px] text-slate-500">Chỉ hiện buổi bù hoàn thành trong 7 ngày gần nhất (từ {ddmm(congNgay(homNayVN(), -6))}).</p>}
+              {cas.length === 0 ? <Empty t={tab === 'daxep' ? 'Chưa có ca bổ trợ nào đang chờ.' : 'Chưa có ca bổ trợ nào hoàn thành trong 7 ngày gần nhất.'} />
                 : casShown.length === 0 ? <Empty t="Không có buổi nào khớp bộ lọc." /> : (
                 (() => {
                   // Tab "Đã xếp" TÁCH 2 nhóm theo điểm danh THẬT (không theo trạng thái đóng buổi): buổi chưa có em nào
