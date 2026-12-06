@@ -52,3 +52,13 @@ export async function demTagNut(kho: 'toan' | 'hinh_hoc', loai: 'dang_bai' | 'nh
   if (error) throw error
   return data as { standard: number; giai_lai: number; ve_lai: number }
 }
+
+// ⇄ CHUYỂN KHO giữa Kho trên lớp · Kho bài tập · Kho Test (§17.4 — đợt T3). `kho` = kho NGUỒN (mã tag); đích Trên lớp phải kèm vai.
+// Bài tập ⇄ Test giữ mã (ma_moi rỗng); các đường khác câu nhận mã mới, câu cũ vào kho rác. Câu vướng bị từ chối riêng kèm lý do.
+export type DichKho = 'bai_tap' | 'test' | 'lop'
+export type KetQuaChuyen = { ok: { ma: string; ma_moi: string[] }[]; loi: { ma: string; loi: string }[] }
+export async function chuyenKho3(kho: KhoTag, ma: string[], dich: DichKho, vai?: 'giang' | 'luyen'): Promise<KetQuaChuyen> {
+  const { data, error } = await supabase.rpc('fn_kho_cau_chuyen_3kho', { p_kho: kho, p_ma: ma, p_dich: dich, p_vai: vai ?? null })
+  if (error) throw error
+  return data as KetQuaChuyen
+}

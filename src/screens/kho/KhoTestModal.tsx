@@ -7,7 +7,7 @@ import { MathText, LoiGiaiXem, DeY } from './ui'
 import { getKhoCau, getKhoCauHinh, type KhoCauRow } from '../../lib/kho/banDoMoi'
 import { khoCuaMoHinh, type ChuoiKho } from '../../lib/kho/hinhCay'
 import { khoTestCuaNut, ganKhoTest, nguonTest, type CauTest, type KhoTestCuaNut, type NutTest } from '../../lib/kho/khoTest'
-import { useTagCau, DauTagCau, NutTagCau, HopTagCau } from './TagCau'
+import { useTagCau, DauTagCau, NutTagCau, HopTagCau, HopChuyenKho } from './TagCau'
 
 const NHAN_LOAI: Record<string, string> = { tu_luan: 'Tự luận', trac_nghiem: 'Trắc nghiệm', tra_loi_ngan: 'Trả lời ngắn', dung_sai: 'Đúng/Sai' }
 const chip = (cls: string, t: string) => <span className={`rounded px-1.5 py-0.5 text-[10.5px] font-semibold ${cls}`}>{t}</span>
@@ -52,6 +52,9 @@ export default function KhoTestModal({ loai, id, ten, onDong }: { loai: NutTest;
   const maTag = (k: Khoi) => (kq?.kho === 'dai' || kq?.kho === 'hgt' ? k.ds[0].goc : k.ds[0].ma_cau)
   const TC = useTagCau(!kq ? null : kq.kho === 'hinh_hoc' || kq.kho === 'hinh_luyen' ? kq.kho : 'toan', khoiHien.map(maTag))
   const baoTb = (x: string) => { setTb(x); setTimeout(() => setTb(null), 2500) }
+  // ⇄ CHUYỂN KHO (§17.4) một đơn vị: về Kho bài tập (giữ mã) hoặc sang Kho trên lớp (mã mới — thường bị từ chối vì câu đã thi).
+  // Xong: tải lại NỀN danh sách (bỏ ra một họ đổi nhiều dòng).
+  const [ck, setCk] = useState<string | null>(null)
 
   return (
     <div className="fixed inset-0 z-[70] flex items-center justify-center bg-slate-900/40 p-6 max-md:p-0" onClick={() => onDong(doi)}>
@@ -83,7 +86,7 @@ export default function KhoTestModal({ loai, id, ten, onDong }: { loai: NutTest;
           )}
           {kq && khoiHien.map((k) => (
             <TheTest key={k.khoa} kho={kq.kho} ds={k.ds} sua={kq.duoc_sua && !dangLam}
-              tag={<><DauTagCau d={TC.dau.get(maTag(k))} /><NutTagCau d={TC.dau.get(maTag(k))} ma={maTag(k)} api={TC} onLoi={setLoi} onTb={baoTb} /></>}
+              tag={<><DauTagCau d={TC.dau.get(maTag(k))} /><NutTagCau d={TC.dau.get(maTag(k))} ma={maTag(k)} api={TC} onLoi={setLoi} onTb={baoTb} onChuyen={() => setCk(maTag(k))} /></>}
               hop={<HopTagCau d={TC.dau.get(maTag(k))} ma={maTag(k)} api={TC} onLoi={setLoi} onTb={baoTb} />}
               onBo={(ma) => { if (window.confirm(`Bỏ ${ma} ra khỏi Kho Test?\n(Câu về lại kho bài tập; người chọn thì gỡ cả bản sao của câu gốc.)`)) void gan([ma], false) }} />
           ))}
@@ -95,6 +98,10 @@ export default function KhoTestModal({ loai, id, ten, onDong }: { loai: NutTest;
           </div>
         )}
       </div>
+      {ck && kq && (
+        <HopChuyenKho lo={[{ kho: kq.kho, ma: [ck] }]} nhan={ck} tu="test" coLop={kq.kho === 'dai' || kq.kho === 'hinh_hoc'} onDong={() => setCk(null)}
+          onXong={(r, dich) => { if (r.ok.length) { setDoi(true); baoTb(`Đã chuyển ${ck} sang ${dich === 'lop' ? 'Kho trên lớp' : 'Kho bài tập'}`); void tai() } }} />
+      )}
       {them && kq && (
         <ThemTuKho loai={loai} id={id} daCo={daCo} onHuy={() => setThem(false)}
           onThem={(ma) => { setThem(false); void gan(ma, true) }} />

@@ -2,7 +2,7 @@
 // (📚 Kho câu · 🎯 Kho Test · 🏫 Kho trên lớp). ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình. Mọi người thấy DẤU; NÚT chỉ hiện khi DB nói
 // `duoc_sua` (trưởng khối đúng khối trở lên — DB kiểm lại lúc ghi). Ghi xong: hỏi lại dấu các mã đang hiện (một lượt), không tải lại danh sách.
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
-import { dauTag, ganStandard, canLamLai, daXemBanSua, type DauTag, type KhoHoiTag, type KhoTag, type KetQuaTag, type LoaiLamLai } from '../../lib/kho/tagCau'
+import { dauTag, ganStandard, canLamLai, daXemBanSua, chuyenKho3, type DauTag, type KhoHoiTag, type KhoTag, type KetQuaTag, type LoaiLamLai, type DichKho, type KetQuaChuyen } from '../../lib/kho/tagCau'
 
 const loiChu = (e: unknown) => (e instanceof Error ? e.message : typeof e === 'object' && e && 'message' in e ? String((e as { message: unknown }).message) : String(e))
 const ngay = (s: string) => { const d = new Date(s); return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}` }
@@ -83,8 +83,9 @@ function HopGhiChu({ loai, ma, tren, onGui, onHuy }: { loai: LoaiLamLai; ma: str
 }
 
 /** Nút gắn tag trên thẻ câu — chỉ khi `duoc_sua`. ⭐ chỉ ở câu gốc (bản sao hưởng theo); 🔁 / 🖼 ở mọi câu (`lamLai` = kho có 2 nút này). */
-export function NutTagCau({ d, ma, laGoc = true, lamLai = true, api, onLoi, onTb }: {
+export function NutTagCau({ d, ma, laGoc = true, lamLai = true, api, onLoi, onTb, onChuyen }: {
   d: DauTag | undefined; ma: string; laGoc?: boolean; lamLai?: boolean; api: TagCauApi; onLoi: (s: string) => void; onTb: (s: string) => void
+  onChuyen?: () => void   // ⇄ Chuyển kho (§17.4) — chỉ truyền ở đơn vị chuyển được (câu gốc / đầu thẻ bài Hình)
 }) {
   const [mo, setMo] = useState<LoaiLamLai | null>(null)
   const [dang, setDang] = useState(false)
@@ -111,6 +112,8 @@ export function NutTagCau({ d, ma, laGoc = true, lamLai = true, api, onLoi, onTb
             onGui={(gc) => chay(() => api.lamLai(d.kho, [ma], l, true, gc), `Đã gửi ${ma} vào hàng ✎ Cần sửa — câu vẫn dùng trong lúc chờ`).then(() => setMo(null))} />}
         </span>
       ))}
+      {onChuyen && <button type="button" disabled={dang} onClick={(e) => { e.stopPropagation(); onChuyen() }} title="Chuyển sang Kho trên lớp / Kho bài tập / Kho Test"
+        className={`${nut} border-indigo-200 bg-white text-indigo-700 hover:bg-indigo-50`}>⇄ Chuyển kho</button>}
     </span>
   )
 }
@@ -177,8 +180,8 @@ export function ThanhLocTag({ loc, dem, onLoc }: { loc: TagLoc; dem: { standard:
 }
 
 /** Thanh chọn nhiều cho tag (dính đáy danh sách). `nhan` = nút "Gán / gỡ nhãn" của §14 khi popup có nhãn. */
-export function ThanhChonTag({ so, soHien, lamLai, nhan, onTag, onChonHet, onBo, onXong }: {
-  so: number; soHien: number; lamLai: boolean; nhan?: ReactNode
+export function ThanhChonTag({ so, soHien, lamLai, nhan, onTag, onChonHet, onBo, onXong, onChuyen }: {
+  so: number; soHien: number; lamLai: boolean; nhan?: ReactNode; onChuyen?: () => void
   onTag: (viec: 'st_bat' | 'st_go' | LoaiLamLai, ghiChu?: string) => Promise<void>; onChonHet: () => void; onBo: () => void; onXong: () => void
 }) {
   const [mo, setMo] = useState<LoaiLamLai | null>(null)
@@ -194,10 +197,99 @@ export function ThanhChonTag({ so, soHien, lamLai, nhan, onTag, onChonHet, onBo,
           {mo === l && <HopGhiChu loai={l} ma={`${so} câu`} tren onHuy={() => setMo(null)} onGui={(gc) => onTag(l, gc).then(() => setMo(null))} />}
         </span>
       ))}
+      {onChuyen && <button type="button" disabled={!so} onClick={onChuyen} className="rounded-md bg-white px-2.5 py-1 text-[12.5px] font-semibold text-indigo-700 hover:bg-indigo-50 disabled:opacity-40">⇄ Chuyển kho</button>}
       {nhan}
       <button type="button" onClick={onChonHet} className={nut}>Chọn hết {soHien} đang hiện</button>
       <button type="button" disabled={!so} onClick={onBo} className={nut}>Bỏ chọn</button>
       <button type="button" onClick={onXong} className={`${nut} ml-auto`}>Xong</button>
+    </div>
+  )
+}
+
+// ⇄ CHUYỂN KHO (§17.4, mockup docs/mockup-tag-chuyen-kho.html): một hộp — chọn kho đích (sang Trên lớp thì chọn vai), bấm Chuyển.
+// DB làm tất (fn_kho_cau_chuyen_3kho); câu vướng bị từ chối RIÊNG kèm lý do, câu khác vẫn đi ⇒ có lỗi thì hộp ở lại hiện kết quả.
+// `lo` = các nhóm (kho nguồn, mã) — popup 📚 thường chỉ một kho. `tu` = kho đang đứng (null = lô lẫn Bài tập / Test).
+const KHO3: Record<DichKho, [string, string]> = { lop: ['🏫 Kho trên lớp', 'Giảng — không đo'], bai_tap: ['📚 Kho bài tập', 'Luyện — tới học sinh'], test: ['🎯 Kho Test', 'Chỉ để ra bài test'] }
+export function HopChuyenKho({ lo, nhan, tu, coLop, onXong, onDong }: {
+  lo: { kho: KhoTag; ma: string[] }[]; nhan: string; tu: DichKho | null; coLop: boolean
+  onXong: (kq: KetQuaChuyen, dich: DichKho) => void; onDong: () => void
+}) {
+  const [dich, setDich] = useState<DichKho | null>(null)
+  const [vai, setVai] = useState<'giang' | 'luyen'>('giang')
+  const [dang, setDang] = useState(false)
+  const [loi, setLoi] = useState<string | null>(null)
+  const [kq, setKq] = useState<KetQuaChuyen | null>(null)
+  const so = lo.reduce((n, x) => n + x.ma.length, 0)   // số mục đang chọn (đếm items render — badge)
+  const tuLop = tu === 'lop'
+  const giai = (): ReactNode => {
+    if (!dich) return 'Chọn kho đích.'
+    if (tu !== 'lop' && dich !== 'lop') return dich === 'test'
+      ? <><b>Giữ nguyên mã câu</b> — đánh dấu Kho Test (cả họ gốc–bản sao / cả bài). Câu rời kho luyện của học sinh.</>
+      : <><b>Giữ nguyên mã câu</b> — bỏ dấu Kho Test, câu về lại kho luyện. Câu "từ bài test": bài test đó được lưu lại thì câu rơi lại.</>
+    if (dich === 'lop') return <>Câu nhận <b>mã mới</b> ở Kho trên lớp, xếp cuối chuỗi; câu cũ vào kho rác (ghi "đã sang Kho trên lớp mã … — không khôi phục"). Dấu ⭐ đi theo.
+      Bài nhiều ý Hình: <b>cả chuỗi</b> thành các câu liền nhau, đúng thứ tự ý.<br /><span className="text-slate-500">Chỉ làm được khi câu chưa dùng ở đâu, không có bản sao — vướng thì từ chối kèm lý do (khi đó dùng 📥 Chép từ kho luyện ở 🏫, câu cũ ở lại).</span></>
+    return <>Câu nhận <b>mã mới</b> ở kho bài tập, gán dạng bài này, <b>bạn ký duyệt</b> ⇒ vào kho chuẩn ngay{dich === 'test' ? ' và có dấu ★ Kho Test (người chọn)' : ''}.
+      Câu lớp cũ vào kho rác; giáo trình đã dùng câu này vẫn mở được.<br /><span className="text-slate-500">Cần đủ đáp án — thiếu thì sửa ở 🏫 trước. Câu tách từ bài nhiều ý Hình chưa chuyển ngược được.</span></>
+  }
+  const chay = async () => {
+    if (!dich) return
+    setDang(true); setLoi(null)
+    const gop: KetQuaChuyen = { ok: [], loi: [] }
+    try {
+      for (const x of lo) {
+        if (!x.ma.length) continue
+        const r = await chuyenKho3(x.kho, x.ma, dich, dich === 'lop' ? vai : undefined)
+        gop.ok.push(...r.ok); gop.loi.push(...r.loi)
+      }
+      onXong(gop, dich)
+      if (gop.loi.length) setKq(gop); else onDong()
+    } catch (e) { setLoi(loiChu(e)) } finally { setDang(false) }
+  }
+  return (
+    <div className="fixed inset-0 z-[90] flex items-center justify-center bg-slate-900/40 p-6 max-md:p-0" onClick={(e) => { e.stopPropagation(); if (!dang) onDong() }}>
+      <div className="flex max-h-[90vh] w-full max-w-xl flex-col overflow-hidden rounded-xl bg-white shadow-2xl max-md:h-dvh max-md:max-h-none max-md:rounded-none" onClick={(e) => e.stopPropagation()}>
+        <div className="flex items-center gap-2 border-b border-slate-200 px-4 py-2.5">
+          <b className="text-[14px] text-slate-900">⇄ Chuyển kho</b><span className="truncate text-[12px] text-slate-400">{nhan}</span>
+          <button type="button" onClick={onDong} disabled={dang} className="ml-auto rounded-md px-2 py-1 text-[13px] text-slate-500 hover:bg-slate-100">✕</button>
+        </div>
+        <div className="min-h-0 flex-1 space-y-3 overflow-y-auto p-4 text-[12.5px] text-slate-700">
+          {kq ? (<>
+            <div><b>Chuyển được {kq.ok.length} / {kq.ok.length + kq.loi.length}</b> — mục vướng bị từ chối riêng, mục khác vẫn đi:</div>
+            <ol className="list-decimal space-y-1 pl-5">
+              {kq.ok.map((x) => <li key={'o' + x.ma} className="text-emerald-700">{x.ma}{x.ma_moi.length ? <> → mã mới <code>{x.ma_moi.join(', ')}</code></> : ' — xong'}</li>)}
+              {kq.loi.map((x) => <li key={'l' + x.ma} className="text-rose-700">{x.ma} — {x.loi}</li>)}
+            </ol>
+          </>) : (<>
+            <div className="grid grid-cols-3 gap-2">
+              {(['lop', 'bai_tap', 'test'] as const).map((k) => {
+                const dangO = k === tu, khong = k === 'lop' && !coLop, tat = dangO || khong || (tuLop && k === 'lop')
+                return (
+                  <button key={k} type="button" disabled={tat} onClick={() => setDich(k)}
+                    className={`rounded-lg border-2 px-2 py-2 text-left disabled:cursor-not-allowed ${dich === k ? 'border-indigo-500 bg-indigo-50' : tat ? 'border-slate-100 bg-slate-50 opacity-60' : 'border-slate-200 hover:border-indigo-300'}`}>
+                    <div className="text-[13px] font-semibold text-slate-900">{KHO3[k][0]}</div>
+                    <div className="text-[11px] text-slate-500">{dangO ? 'đang ở đây' : khong ? 'kho này chưa có' : KHO3[k][1]}</div>
+                  </button>)
+              })}
+            </div>
+            {dich === 'lop' && (
+              <div className="flex flex-wrap items-center gap-3 rounded-lg bg-slate-50 px-3 py-2">Vào Kho trên lớp làm:
+                {(['giang', 'luyen'] as const).map((v) => (
+                  <label key={v} className="flex items-center gap-1"><input type="radio" checked={vai === v} onChange={() => setVai(v)} /> {v === 'giang' ? '📘 Bài giảng' : '✏ Luyện trên lớp'}</label>))}
+                <span className="text-[11px] text-slate-400">— xếp cuối chuỗi, kéo lại thứ tự trong 🏫</span>
+              </div>
+            )}
+            <div className="rounded-lg border border-slate-200 px-3 py-2 leading-relaxed">{giai()}</div>
+            {loi && <div className="rounded bg-rose-50 px-3 py-2 text-rose-700">{loi}</div>}
+          </>)}
+        </div>
+        <div className="flex items-center justify-end gap-2 border-t border-slate-200 px-4 py-2.5">
+          <span className="mr-auto text-[12px] text-slate-500">{so} mục</span>
+          {kq ? <button type="button" onClick={onDong} className="rounded-md bg-slate-800 px-4 py-1.5 text-[13px] font-semibold text-white hover:bg-slate-700">Đóng</button> : (<>
+            <button type="button" onClick={onDong} disabled={dang} className="rounded-md border border-slate-300 px-3 py-1.5 text-[13px] text-slate-600 hover:bg-slate-50">Huỷ</button>
+            <button type="button" onClick={() => void chay()} disabled={!dich || dang || !so} className="rounded-md bg-indigo-600 px-4 py-1.5 text-[13px] font-semibold text-white hover:bg-indigo-700 disabled:opacity-40">{dang ? 'Đang chuyển…' : 'Chuyển'}</button>
+          </>)}
+        </div>
+      </div>
     </div>
   )
 }

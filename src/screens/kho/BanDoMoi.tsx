@@ -45,8 +45,8 @@ import { NutBaoSai } from '../../components/BaoSaiCau'
 import { NutSoTay } from '../../components/SoTayDay'
 import { useNhanLoc, doiNhan, ThanhNhan, NhanCuaBai, HopGanNhan, ThanhChonNhieu, OTickBai, QuanLyNhan } from './NhanLoc'
 import type { NhanLoc } from '../../lib/kho/nhanLoc'
-import { useTagCau, DauTagCau, NutTagCau, HopTagCau, ThanhLocTag, ThanhChonTag, type TagLoc } from './TagCau'
-import { demTagNut, type KhoTag, type LoaiLamLai } from '../../lib/kho/tagCau'
+import { useTagCau, DauTagCau, NutTagCau, HopTagCau, ThanhLocTag, ThanhChonTag, HopChuyenKho, type TagLoc } from './TagCau'
+import { demTagNut, type KhoTag, type LoaiLamLai, type DichKho, type KetQuaChuyen } from '../../lib/kho/tagCau'
 
 // ⭐ CEO 08/10: dựng bản đồ mới TỪ ĐẦU, không bám bản đồ cũ ⇒ TẮT mọi phần tham chiếu bản đồ cũ trên màn soạn
 // (ngăn 📦, nhãn dạng cũ, ⚠ câu chưa gán, dòng "Khớp bản đồ cũ", bảng gán câu). Bảng/hàm DB vẫn giữ: tới bước XẾP BÀI
@@ -1548,7 +1548,8 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
     const o = x.tick ?? (chonNhieu && coSuaTag && r.la_goc ? <OTickBai on={tick.has(khoaTick(r))} onDoi={() => doiTick(khoaTick(r))} /> : undefined)
     return {
       tick: o,
-      nhan: x.nhan || t || d ? <>{x.nhan}{t}<DauTagCau d={d} /><NutTagCau d={d} ma={r.ma_cau} laGoc={r.la_goc} api={TC} onLoi={baoLoi} onTb={baoTb} /></> : undefined,
+      nhan: x.nhan || t || d ? <>{x.nhan}{t}<DauTagCau d={d} /><NutTagCau d={d} ma={r.ma_cau} laGoc={r.la_goc} api={TC} onLoi={baoLoi} onTb={baoTb}
+        onChuyen={r.la_goc && d ? () => setCk({ lo: [{ kho: d.kho, ma: [r.ma_cau] }], nhan: r.bai_y ?? r.ma_cau, tu: laCauTest(dauTest.get(r.ma_cau)) ? 'test' : 'bai_tap' }) : undefined} /></> : undefined,
       hop: d ? <HopTagCau d={d} ma={r.ma_cau} api={TC} onLoi={baoLoi} onTb={baoTb} /> : undefined,
     }
   }
@@ -1568,6 +1569,28 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
       if (loi.length) setLoi(loi.join(' · '))
       else baoTb(viec === 'st_bat' ? `Đã gắn ⭐ Standard cho ${ma.length} câu` : viec === 'st_go' ? `Đã gỡ ⭐ Standard ở ${ma.length} câu` : `Đã gửi ${ma.length} câu vào hàng ✎ Cần sửa`)
     } catch (e) { setLoi(e instanceof Error ? e.message : String(e)) }
+  }
+  // ⇄ CHUYỂN KHO (§17.4): một câu (nút trên thẻ — bài nhiều ý Hình bấm ở đầu thẻ, cả chuỗi đi) hoặc cả loạt đang tick.
+  // Xong: câu sang Kho trên lớp ⇒ rời danh sách tại chỗ; Bài tập ⇄ Test ⇒ hỏi lại dấu ★ của trang (giữ mã, câu vẫn ở đây).
+  const [ck, setCk] = useState<{ lo: { kho: KhoTag; ma: string[] }[]; nhan: string; tu: DichKho | null } | null>(null)
+  const chuyenLoat = () => {
+    const ma = [...tick].map((k) => rows.find((x) => x.la_goc && khoaTick(x) === k)?.ma_cau).filter((m): m is string => !!m)
+    const theoKho = new Map<KhoTag, string[]>()
+    for (const m of ma) { const k = TC.dau.get(m)?.kho; if (k) theoKho.set(k, [...(theoKho.get(k) ?? []), m]) }
+    setCk({ lo: [...theoKho].map(([kho, ds]) => ({ kho, ma: ds })), nhan: `${ma.length} mục đã chọn`, tu: null })
+  }
+  const sauChuyen = (kq: KetQuaChuyen, dich: DichKho) => {
+    if (!kq.ok.length) return
+    setTick(new Set())
+    if (dich === 'lop') {
+      const roi = new Set(kq.ok.map((x) => { const r = rows.find((y) => y.ma_cau === x.ma); return r ? khoaTick(r) : x.ma }))
+      setTong((t) => Math.max(0, t - rows.filter((x) => roi.has(khoaTick(x))).length))
+      setRows((a) => a.filter((x) => !roi.has(khoaTick(x))))
+    } else {
+      dauKhoTest(khoHoi, rows.map((x) => x.ma_cau).slice(0, 500)).then(setDauTest).catch(() => { /* dấu chỉ để xem */ })
+    }
+    baoTb(`Đã chuyển ${kq.ok.length} mục sang ${dich === 'lop' ? 'Kho trên lớp' : dich === 'test' ? 'Kho Test' : 'Kho bài tập'}`)
+    onDaDoi()
   }
   const [chuyen, setChuyen] = useState<KhoCauRow | null>(null)   // câu đang chọn dạng bài đích
   // ✎ Sửa (Thùy 08/11 "kho câu cần cho sửa") — mở đúng màn sửa có sẵn: CauModal (câu thường) · DungSaiModal (Đúng/Sai)
@@ -1699,7 +1722,7 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
           )}
           {chonNhieu && coSuaTag && (() => {
             const dangHien = [...new Set(rows.filter((x) => x.la_goc).map(khoaTick))]
-            return <ThanhChonTag so={tick.size} soHien={dangHien.length} lamLai onTag={tagLoat} onChonHet={() => setTick(new Set(dangHien))}
+            return <ThanhChonTag so={tick.size} soHien={dangHien.length} lamLai onTag={tagLoat} onChonHet={() => setTick(new Set(dangHien))} onChuyen={chuyenLoat}
               onBo={() => setTick(new Set())} onXong={() => { setChonNhieu(false); setTick(new Set()) }}
               nhan={coNhan ? <button type="button" disabled={!tick.size} onClick={(e) => setHop({ neo: e.currentTarget.getBoundingClientRect(), ma: [...tick] })}
                 className="rounded-md bg-white px-2.5 py-1 text-[12.5px] font-semibold text-slate-900 hover:bg-slate-100 disabled:opacity-40">Gán / gỡ nhãn ▾</button> : undefined} />
@@ -1713,6 +1736,7 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
       </div>
       {hop && <HopGanNhan neo={hop.neo} ds={NL.ds} cua={hop.ma.map(nhanCua)} onDat={(n, bat) => datNhan(hop.ma, n, bat)} onTao={NL.tao} onDong={() => setHop(null)} />}
       {quanLy && <QuanLyNhan kho="hinh_hoc" onDong={() => setQuanLy(false)} onDoi={() => void NL.tai()} />}
+      {ck && <HopChuyenKho lo={ck.lo} nhan={ck.nhan} tu={ck.tu} coLop={ck.lo.every((x) => x.kho === 'dai' || x.kho === 'hinh_hoc')} onXong={sauChuyen} onDong={() => setCk(null)} />}
       {suaY && <SuaYModal r={suaY} onClose={() => setSuaY(null)}
         onXong={() => { setSuaY(null); setTb(`Đã lưu ý ${suaY.nhan_y} (${suaY.ma_cau})`); setTimeout(() => setTb(null), 2500); tai(0); onDaDoi() }} />}
       {sua && <div onClick={(e) => e.stopPropagation()}>{sua.cau.loai_cau === 'dung_sai'

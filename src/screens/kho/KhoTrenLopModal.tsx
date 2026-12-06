@@ -8,7 +8,7 @@ import {
   cauLopCuaDang, themCauLop, suaCauLop, boCauLop, xepCauLop, chepTuKhoLuyen, khoLuyenCuaDang, NHAN_VAI,
   type CauLop, type CauLopNhap, type VaiLop, type NhanhLop,
 } from '../../lib/kho/khoTrenLop'
-import { useTagCau, DauTagCau, NutTagCau } from './TagCau'
+import { useTagCau, DauTagCau, NutTagCau, HopChuyenKho } from './TagCau'
 
 const NHAN_LOAI: Record<string, string> = { tu_luan: 'Tự luận', trac_nghiem: 'Trắc nghiệm', tra_loi_ngan: 'Trả lời ngắn', dung_sai: 'Đúng/Sai' }
 const VAI: VaiLop[] = ['giang', 'luyen']
@@ -29,6 +29,8 @@ export default function KhoTrenLopModal({ dangBaiId, ten, onDong, nhanh = 'dai' 
   const TC = useTagCau('lop', (rows ?? []).map((r) => r.ma_cau))
   const [tb, setTb] = useState<string | null>(null)
   const baoTb = (x: string) => { setTb(x); setTimeout(() => setTb(null), 2500) }
+  // ⇄ CHUYỂN KHO (§17.4): câu lớp sang Kho bài tập / Kho Test — mã mới, người chuyển ký duyệt. Xong: câu rời chuỗi tại chỗ.
+  const [ck, setCk] = useState<CauLop | null>(null)
   useEffect(() => { setRows(null); cauLopCuaDang(dangBaiId, nhanh).then(setRows).catch((e) => setLoi(e.message ?? String(e))) }, [dangBaiId, nhanh])
   useEffect(() => {
     const f = (e: KeyboardEvent) => { if (e.key === 'Escape' && !soan && !chep) onDong(doi) }
@@ -81,7 +83,7 @@ export default function KhoTrenLopModal({ dangBaiId, ten, onDong, nhanh = 'dai' 
                   {rows && ds.length === 0 && <div className="text-[12.5px] italic text-slate-400">Chưa có câu — thêm mới hoặc chép từ kho luyện.</div>}
                   {ds.map((c, i) => (
                     <TheCau key={c.ma_cau} c={c} so={i + 1}
-                      tag={<><DauTagCau d={TC.dau.get(c.ma_cau)} /><NutTagCau d={TC.dau.get(c.ma_cau)} ma={c.ma_cau} lamLai={false} api={TC} onLoi={setLoi} onTb={baoTb} /></>}
+                      tag={<><DauTagCau d={TC.dau.get(c.ma_cau)} /><NutTagCau d={TC.dau.get(c.ma_cau)} ma={c.ma_cau} lamLai={false} api={TC} onLoi={setLoi} onTb={baoTb} onChuyen={() => setCk(c)} /></>}
                       len={i > 0 ? () => doiCho(vai, i, i - 1) : null} xuong={i < ds.length - 1 ? () => doiCho(vai, i, i + 1) : null}
                       sua={() => setSoan({ vai, cau: c })} doiVai={() => doiVai(c)} bo={() => bo(c)} />
                   ))}
@@ -102,6 +104,14 @@ export default function KhoTrenLopModal({ dangBaiId, ten, onDong, nhanh = 'dai' 
             else { const r = await themCauLop(dangBaiId, soan.vai, nhap, nhanh); setRows((prev) => [...(prev ?? []), r]) }
             setSoan(null)
           })} />
+      )}
+      {ck && (
+        <HopChuyenKho lo={[{ kho: nhanh === 'hinh_hoc' ? 'hinh_hoc_lop' : 'dai_lop', ma: [ck.ma_cau] }]} nhan={ck.ma_cau} tu="lop" coLop onDong={() => setCk(null)}
+          onXong={(r, dich) => {
+            if (!r.ok.length) return
+            setDoi(true); setRows((prev) => (prev ?? []).filter((x) => x.ma_cau !== ck.ma_cau))
+            baoTb(`Đã chuyển ${ck.ma_cau} sang ${dich === 'test' ? 'Kho Test' : 'Kho bài tập'} — mã mới ${r.ok[0].ma_moi.join(', ')}`)
+          }} />
       )}
       {chep && (
         <ChepTuKho dangBaiId={dangBaiId} nhanh={nhanh} vai={chep} daChep={new Set((rows ?? []).map((r) => r.nguon_ma_cau).filter(Boolean) as string[])}
