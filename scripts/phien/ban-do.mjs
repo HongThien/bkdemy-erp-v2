@@ -91,7 +91,11 @@
 //     Câu CÓ HÌNH (01/12): kho-cau / kho-dang tự tải ảnh đề + ảnh đáp án về thư mục tạm của phiên, in dòng "🖼 … <đường dẫn>" ⇒ Read để XEM hình rồi mới phân / duyệt.
 //   node scripts/phien/ban-do.mjs anh_xem '{"url":"<địa chỉ ảnh trên kho>"}'   xem ảnh bất kỳ đã nằm trên kho (câu Hình–Học, bài / mô hình Hình–Luyện, file kèm lý thuyết…;
 //                                                                              url lấy từ kết quả hinh · hh_xem · doc; nhiều ảnh: {"url":["…","…"]}) ⇒ in đường dẫn, Read để xem
-//   node scripts/phien/ban-do.mjs phan_dang <<'HET'                            phân một lô ≤ 50 câu:
+//   ⚠ LỆNH GHI (Thùy chốt 06/12): dữ liệu = JSON MỘT DÒNG trong dấu nháy đơn làm tham số, chạy trần (không 2>/dev/null, không |, không biến/for).
+//     Heredoc chỉ khi nội dung có dấu nháy đơn ' hoặc là văn bản nhiều dòng. Lệnh bị máy chạy phiên từ chối ≠ thiếu quyền (CHUNG.md mục 10).
+//   node scripts/phien/ban-do.mjs phan_dang '[{"ma_cau":"...","ket_qua":"cao","dang_bai_id":"NDB..."},{"ma_cau":"...","ket_qua":"vua","dang_bai_id":"NDB...","ly_do":"..."}]'
+//                                                                              phân một lô ≤ 50 câu; các trường (heredoc khi có dấu '):
+//   node scripts/phien/ban-do.mjs phan_dang <<'HET'
 //   [{"ma_cau":"...","ket_qua":"cao","dang_bai_id":"NDB..."},
 //    {"ma_cau":"...","ket_qua":"vua","dang_bai_id":"NDB...","ly_do":"phân vân với NDB... vì ..."},
 //    {"ma_cau":"...","ket_qua":"thieu","ly_do":"câu hỏi ... mà bản đồ chưa có dạng","chu_de_id":"NCD... (tuỳ chọn)"}]
@@ -363,7 +367,7 @@ if (lenh === 'thu') {
 
 let ts
 const thamSo = con[0] ?? (['phan_dang', 'them_cau', 'sua_cau', 'kho_rac', 'dung_hinh', 'gui_phieu'].includes(lenh) ? await docStdin() : '{}')
-try { ts = JSON.parse(thamSo) } catch { loi(`Tham số phải là JSON (trong dấu nháy đơn, hoặc qua heredoc với phan_dang), vd: node scripts/phien/ban-do.mjs ${lenh} '{"ten":"..."}'`) }
+try { ts = JSON.parse(thamSo) } catch { loi(`Tham số phải là JSON MỘT DÒNG trong dấu nháy đơn (heredoc chỉ khi nội dung có dấu nháy đơn), vd: node scripts/phien/ban-do.mjs ${lenh} '{"ten":"..."}'`) }
 
 if (lenh === 'doc') {
   const { data, error } = await svc.rpc('fn_phien_bd_doc', { p_phien: PHIEN, p_loai: ts.loai, p_id: ts.id })

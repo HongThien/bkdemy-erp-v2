@@ -40,22 +40,13 @@ node scripts/phien/ban-do.mjs xem                                        # bản
 node scripts/phien/ban-do.mjs doc '{"loai":"nhom","id":"NNB..."}'        # đủ lý thuyết/mô tả một nhóm khi cần soi kỹ
 node scripts/phien/ban-do.mjs kho-cau '{"hang":"trong","limit":20}'      # câu chưa có dạng (hàng khác: de_xuat · thieu · mau)
 node scripts/phien/ban-do.mjs kho-dang '{"dang_bai_id":"NDB..."}'        # câu đang nằm trong một dạng
-node scripts/phien/ban-do.mjs phan_dang <<'HET'
-[{"ma_cau":"T107...","ket_qua":"cao","dang_bai_id":"NDB..."},
- {"ma_cau":"T107...","ket_qua":"vua","dang_bai_id":"NDB...","ly_do":"..."},
- {"ma_cau":"T107...","ket_qua":"thieu","ly_do":"...","chu_de_id":"NCD..."}]
-HET
-node scripts/phien/ban-do.mjs them_cau <<'HET'                           # ≤ 20 bài tập MỚI vào kho (xem tro-giup để đủ trường)
-[{"nhanh":"dai","loai_cau":"tu_luan","noi_dung":"...","loi_giai":"...","dap_an":"...","ten_de_goc":"tên tài liệu",
-  "phan":{"ket_qua":"cao","dang_bai_id":"NDB..."}}]
-HET
-node scripts/phien/ban-do.mjs duyet_cau '{"nhom_id":"NNB…"}'          # duyệt câu (cả nhóm / cả dạng / danh sách mã) — bo_duyet_cau ngược lại
-node scripts/phien/ban-do.mjs sua_cau <<'HET'                          # sửa đề / phương án / đáp án / lời giải (chỉ trường có mặt)
-[{"ma_cau":"…","dap_an":"…","loi_giai":"…"}]
-HET
-node scripts/phien/ban-do.mjs kho_rac <<'HET'                          # câu hỏng ⇒ kho rác (khôi phục được) — hỏi người mở phiên trước
-[{"ma_cau":"…","ly_do":"…"}]
-HET
+# LỆNH GHI: JSON MỘT DÒNG trong dấu nháy đơn, chạy trần (Thùy chốt 06/12 — CHUNG.md mục 10).
+# Heredoc chỉ khi nội dung có dấu nháy đơn ' (vd $A'$) — mẫu heredoc ở tro-giup.
+node scripts/phien/ban-do.mjs phan_dang '[{"ma_cau":"T107...","ket_qua":"cao","dang_bai_id":"NDB..."},{"ma_cau":"T107...","ket_qua":"vua","dang_bai_id":"NDB...","ly_do":"..."},{"ma_cau":"T107...","ket_qua":"thieu","ly_do":"...","chu_de_id":"NCD..."}]'
+node scripts/phien/ban-do.mjs them_cau '[{"nhanh":"dai","loai_cau":"tu_luan","noi_dung":"...","loi_giai":"...","dap_an":"...","ten_de_goc":"tên tài liệu","phan":{"ket_qua":"cao","dang_bai_id":"NDB..."}}]'   # ≤ 20 bài MỚI (xem tro-giup đủ trường)
+node scripts/phien/ban-do.mjs duyet_cau '{"ma_cau":["T107...","T107..."]}'   # duyệt câu (danh sách mã · {"nhom_id":"NNB…"} · {"dang_bai_id":"NDB…"}) — bo_duyet_cau ngược lại
+node scripts/phien/ban-do.mjs sua_cau '[{"ma_cau":"…","dap_an":"…","loi_giai":"…"}]'   # sửa đề / phương án / đáp án / lời giải (chỉ trường có mặt)
+node scripts/phien/ban-do.mjs kho_rac '[{"ma_cau":"…","ly_do":"…"}]'                  # câu hỏng ⇒ kho rác (khôi phục được) — hỏi người mở phiên trước
 node scripts/phien/ban-do.mjs anh_pdf '{"file":"<pdf>","trang":3,"vung":[0.1,0.2,0.6,0.5],"ten":"cau12"}'   # cắt hình từ PDF
 node scripts/phien/ban-do.mjs anh_docx '{"file":"<docx>"}'                                                 # tách hình từ Word
 node scripts/phien/ban-do.mjs gan_anh '{"ma_cau":"…","file":"<png vừa cắt>","o":"de"}'                   # gắn hình vào câu

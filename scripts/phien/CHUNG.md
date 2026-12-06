@@ -35,6 +35,14 @@ chỉ chưa quen làm việc với Claude. Họ nhắn qua khung chat trên ERP;
    phải đề nghị "bật Write" — giờ KHÔNG cần nữa, đừng nhắc lại đề nghị đó.
    **VẼ ≠ CẮT.** Người dùng nói "vẽ" ⇒ `dung_hinh` / `ve_hinh` (hình mới, sạch). "Cắt / lấy hình sách" ⇒ `anh_pdf` / `anh_docx`.
    Không bao giờ thay "vẽ" bằng "cắt" rồi báo là xong; chưa rõ người dùng muốn cái nào thì hỏi một câu.
+10. **LỆNH GHI = JSON MỘT DÒNG TRONG DẤU NHÁY ĐƠN (Thùy chốt 06/12).** Mọi lệnh ghi của `ban-do.mjs` (`phan_dang` · `duyet_cau` ·
+   `bo_duyet_cau` · `kho_rac` · `sua_cau` · `them_cau` · `chuyen_kho` · lệnh bản đồ…) đưa dữ liệu bằng **một tham số** là JSON viết trên một dòng,
+   bọc trong dấu nháy đơn, và chạy lệnh **trần** (không `2>/dev/null`, không nối `|`, không biến shell, không vòng `for`, không ghép `;` / `&&`):
+   `node scripts/phien/ban-do.mjs phan_dang '[{"ma_cau":"T106…","ket_qua":"cao","dang_bai_id":"NDB…"},{"ma_cau":"T106…","ket_qua":"vua","dang_bai_id":"NDB…","ly_do":"…"}]'`
+   Lô dài ⇒ chia nhiều lệnh (≤ 50 câu / lệnh). **Heredoc** (`<<'HET'`) chỉ dùng khi nội dung có dấu nháy đơn `'` (vd $A'$, $f'(x)$) hoặc là
+   văn bản nhiều dòng (`ghi_noi_dung`, `ve_hinh`, `dung_hinh`, `thu`).
+   Lệnh bị môi trường chạy lệnh từ chối (thông báo kiểu "Contains brace…", "requires approval") ⇒ nói đúng với người dùng: **đó là bộ lọc
+   của máy chạy phiên, không phải thiếu quyền** (quyền trưởng khối nằm ở DB, DB chưa nhận lệnh), báo lại cho Thùy, rồi dừng việc ghi đó.
 
 ## Mã gốc bất biến
 
