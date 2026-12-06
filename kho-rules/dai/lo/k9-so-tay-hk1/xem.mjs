@@ -198,7 +198,9 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
   const tieuDe = dong[0].slice(ky.length).trim()
   const than = dong.slice(1)
   if (cls === 'pp') {
-    ra(`<div class="khoi pp"><span class="tag">${nhan}</span><ol>${than.map((l) => `<li>${esc(l)}</li>`).join('')}</ol></div>`)
+    // dòng đã ghi "Bước N: …" thì không đánh số tự động nữa (tránh "1. Bước 1:"), in đậm chữ "Bước N:"
+    const daCoBuoc = than.every((l) => /^Bước\s*\d+\s*:/.test(l))
+    ra(`<div class="khoi pp"><span class="tag">${nhan}</span><ol${daCoBuoc ? ' class="co-buoc"' : ''}>${than.map((l) => `<li>${daCoBuoc ? esc(l).replace(/^(Bước\s*\d+\s*:)/, '<b>$1</b>') : esc(l)}</li>`).join('')}</ol></div>`)
   } else if (cls === 'vd') {
     soVd++
     const i = than.findIndex((l) => /^Bài giải:/.test(l))
@@ -241,7 +243,7 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .buoc-so{flex:none;font:700 12px/1 Arial,sans-serif;color:#fff;background:#1f5f8b;border-radius:4px;padding:4px 7px;letter-spacing:.02em}
 .buoc-ten{font-weight:bold;color:#1f3a5f}
 ul.gach{list-style:none;margin:2px 0 4px;padding-left:7px}ul.gach li{position:relative;margin:5px 0;padding-left:15px}
-.ct-ngan{white-space:nowrap}ul.gach li.bang::before{display:none}ul.gach li.bang{margin:6px 0}.tiep{display:block;padding-left:1.4em}ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
+ol.co-buoc{list-style:none;padding-left:0}ol.co-buoc b{color:#1f5f8b}.ct-ngan{white-space:nowrap}ul.gach li.bang::before{display:none}ul.gach li.bang{margin:6px 0}.tiep{display:block;padding-left:1.4em}ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
 .buoc ul.gach{padding-left:15px}
 p.mo{margin:4px 0;font-style:italic;color:#33475b}p.ket{margin:8px 0 4px;font-weight:bold;color:#1f3a5f}
 p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}

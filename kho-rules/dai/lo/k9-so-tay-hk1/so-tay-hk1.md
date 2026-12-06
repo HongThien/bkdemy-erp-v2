@@ -401,9 +401,9 @@ Vậy bác Phương đầu tư khoản thứ nhất 500 triệu đồng, khoản
 ### 3.1. Các bước giải chung
 
 ##PP
-Lập bất phương trình: chọn ẩn, đặt điều kiện cho ẩn, biểu diễn các đại lượng qua ẩn.
-Giải bất phương trình vừa lập.
-Đối chiếu nghiệm của bất phương trình với điều kiện thực tế (thường là số nguyên, số dương…) rồi kết luận.
+Bước 1: Gọi ẩn và đặt điều kiện cho ẩn.
+Bước 2: Biểu diễn các đại lượng theo ẩn, lập bất phương trình theo yêu cầu của đề bài.
+Bước 3: Giải bất phương trình, đối chiếu điều kiện thực tế (thường là số nguyên, số dương…) và kết luận.
 
 ### 3.2. Các từ khoá để lập bất phương trình
 
@@ -419,10 +419,14 @@ Lập bất phương trình dạng $Ax + B \le$ Tổng tiền hoặc $Ax + B \ge
 ##VD
 Bạn An có 500 000 đồng để mua quà tặng bạn. An mua một con gấu bông giá 150 000 đồng và một số quyển truyện với giá 30 000 đồng/quyển. Hỏi An có thể mua tối đa bao nhiêu quyển truyện?
 Bài giải:
-Gọi số quyển truyện An mua là $x$ (quyển; $x \in \mathbb{N}^*$). Tổng số tiền An phải trả là $150\,000 + 30\,000x$ (đồng).
-Vì số tiền không quá 500 000 đồng nên ta có bất phương trình: $150\,000 + 30\,000x \le 500\,000$.
-Giải bất phương trình: $30\,000x \le 350\,000 \Leftrightarrow x \le \frac{35}{3} \approx 11{,}67$.
-Do $x \in \mathbb{N}^*$ nên giá trị lớn nhất của $x$ là 11.
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi số quyển truyện An mua là $x$ (quyển; $x \in \mathbb{N}^*$).
+Bước 2: Biểu diễn các bất phương trình theo yêu cầu của đề bài
+- Tổng số tiền An phải trả là $150\,000 + 30\,000x$ (đồng).
+- Số tiền không quá 500 000 đồng nên ta có bất phương trình: $150\,000 + 30\,000x \le 500\,000$.
+Bước 3: Giải bất phương trình và kết luận
+- $150\,000 + 30\,000x \le 500\,000 \Leftrightarrow 30\,000x \le 350\,000 \Leftrightarrow x \le \frac{35}{3} \approx 11{,}67$.
+- Do $x \in \mathbb{N}^*$ nên giá trị lớn nhất của $x$ là 11.
 Vậy An mua được tối đa 11 quyển truyện.
 
 ### 3.4. Dạng 2: Toán về điểm số và trung bình cộng
@@ -434,10 +438,14 @@ Lập bất phương trình dựa trên yêu cầu của đề (ví dụ đạt 
 ##VD
 Một học sinh có điểm 4 bài kiểm tra Toán là: 7; 8; 9; 8. Hỏi bài kiểm tra thứ 5 học sinh đó cần ít nhất bao nhiêu điểm để điểm trung bình của 5 bài đạt từ 8,0 trở lên?
 Bài giải:
-Gọi điểm bài thứ 5 là $x$ ($0 \le x \le 10$). Tổng điểm 5 bài là $7 + 8 + 9 + 8 + x = 32 + x$.
-Để điểm trung bình đạt từ 8,0 trở lên, ta có bất phương trình: $\frac{32 + x}{5} \ge 8$.
-Giải bất phương trình: $32 + x \ge 40 \Leftrightarrow x \ge 8$.
-Kết hợp điều kiện, ta được $8 \le x \le 10$.
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi điểm bài thứ 5 là $x$ ($0 \le x \le 10$).
+Bước 2: Biểu diễn các bất phương trình theo yêu cầu của đề bài
+- Tổng điểm 5 bài là $7 + 8 + 9 + 8 + x = 32 + x$.
+- Điểm trung bình đạt từ 8,0 trở lên nên ta có bất phương trình: $\frac{32 + x}{5} \ge 8$.
+Bước 3: Giải bất phương trình và kết luận
+- $\frac{32 + x}{5} \ge 8 \Leftrightarrow 32 + x \ge 40 \Leftrightarrow x \ge 8$.
+- Kết hợp điều kiện, ta được $8 \le x \le 10$.
 Vậy học sinh đó cần ít nhất 8 điểm.
 
 ### 3.5. Dạng 3: Toán có nội dung hình học (diện tích, chu vi)
@@ -448,10 +456,14 @@ Dùng công thức chu vi, diện tích hoặc giới hạn về kích thước 
 ##VD
 Một hình chữ nhật có chiều dài 15 cm. Chiều rộng phải là bao nhiêu để chu vi hình chữ nhật không vượt quá 50 cm?
 Bài giải:
-Gọi chiều rộng là $x$ (cm; $0 < x < 15$). Chu vi hình chữ nhật là $2(15 + x)$ (cm).
-Vì chu vi không vượt quá 50 cm nên ta có bất phương trình: $2(15 + x) \le 50$.
-Giải bất phương trình: $30 + 2x \le 50 \Leftrightarrow 2x \le 20 \Leftrightarrow x \le 10$.
-Kết hợp điều kiện, ta được $0 < x \le 10$.
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi chiều rộng là $x$ (cm; $0 < x < 15$).
+Bước 2: Biểu diễn các bất phương trình theo yêu cầu của đề bài
+- Chu vi hình chữ nhật là $2(15 + x)$ (cm).
+- Chu vi không vượt quá 50 cm nên ta có bất phương trình: $2(15 + x) \le 50$.
+Bước 3: Giải bất phương trình và kết luận
+- $2(15 + x) \le 50 \Leftrightarrow 30 + 2x \le 50 \Leftrightarrow x \le 10$.
+- Kết hợp điều kiện, ta được $0 < x \le 10$.
 Vậy chiều rộng lớn hơn 0 cm và không quá 10 cm.
 
 # PHẦN 4. ĐỘ DÀI CUNG TRÒN. DIỆN TÍCH HÌNH QUẠT, HÌNH VÀNH KHĂN
