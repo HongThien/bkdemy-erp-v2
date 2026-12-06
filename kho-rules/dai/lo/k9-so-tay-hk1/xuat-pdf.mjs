@@ -38,6 +38,10 @@ body{max-width:none;margin:0;padding:0;font-size:11.5pt;line-height:1.6}
 .bia img{height:13mm;display:block;margin:0 auto 14mm}
 .bia b{font-family:${SANS};font-size:30pt;font-weight:900;letter-spacing:-.02em;color:#142744}
 .bia span{display:block;margin-top:6mm;font-family:${SANS};font-size:14pt;font-weight:600;color:#6a7a93}
+/* Ô ghi tên HS (Thùy 06/12) */
+.bia .ten-hs{width:125mm;margin:38mm auto 0;padding:7mm 9mm 3mm;border:1.2px solid #c9d6e3;border-radius:5mm;text-align:left;font-family:${SANS};font-size:12.5pt;color:#142744}
+.bia .ten-hs div{display:flex;align-items:flex-end;gap:3mm;margin-bottom:6mm;font-weight:700}
+.bia .ten-hs i{flex:1;border-bottom:1.2px dotted #7d8ea6;height:6mm}
 .mh{position:relative;overflow:hidden;margin:2mm 0 5mm;min-height:40mm;padding:5mm 6mm;box-sizing:border-box;border:1px solid #dbe7f4;border-radius:5mm;background:linear-gradient(112deg,#f5fbff 0%,#f8fbff 42%,#fff7fb 100%);break-before:page;break-inside:avoid;break-after:avoid}
 .mh.dau{break-before:auto}
 .mh:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2.3mm;background:linear-gradient(180deg,#1997d4 0%,#18a889 36%,#f0a63b 68%,#e83483 100%)}
@@ -83,7 +87,7 @@ try {
   await trang.addStyleTag({ content: CSS_IN })
   const soPhan = await trang.evaluate((logo, tenPhan) => {
     const bia = document.querySelector('.bia')
-    bia.innerHTML = `<img src="${logo}" alt="BK Academy"/><b>SỔ TAY KIẾN THỨC HỌC KÌ 1</b><span>Toán 9</span>`
+    bia.innerHTML = `<img src="${logo}" alt="BK Academy"/><b>SỔ TAY KIẾN THỨC HỌC KÌ 1</b><span>Toán 9</span><div class="ten-hs"><div>Họ và tên:<i></i></div><div>Lớp:<i></i></div></div>`
     const ds = [...document.querySelectorAll('h1')]
     ds.forEach((h, i) => {
       const mh = document.createElement('div')
