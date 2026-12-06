@@ -2,10 +2,10 @@
 
 ### 7.1. Bài toán 8
 
-[HÌNH: m2t-bt8]
-
 ##TC Đề bài
 Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $M$ kẻ các tiếp tuyến $MA$, $MB$ với $(O)$ ($A$, $B$ là tiếp điểm). $OM$ cắt $AB$ tại $H$, cắt $(O)$ tại $I$.
+
+[HÌNH: m2t-bt8-c1]
 
 ##VD
 Chứng minh bốn điểm $M$, $A$, $O$, $B$ cùng thuộc một đường tròn.
@@ -13,6 +13,8 @@ Bài giải:
 $MA$, $MB$ là tiếp tuyến nên $\widehat{OAM}=\widehat{OBM}=90^\circ$.
 Hai điểm $A$, $B$ cùng nhìn đoạn $OM$ dưới một góc vuông.
 Vậy $M$, $A$, $O$, $B$ cùng thuộc đường tròn đường kính $OM$.
+
+[HÌNH: m2t-bt8-c2]
 
 ##VD
 Chứng minh $MO\perp AB$.
@@ -22,6 +24,8 @@ Lại có $OA=OB=R$.
 Do đó $M$, $O$ cùng cách đều $A$, $B$, nên $MO$ là đường trung trực của $AB$.
 Vậy $MO\perp AB$ (tại $H$, và $H$ là trung điểm của $AB$).
 
+[HÌNH: m2t-bt8-c3]
+
 ##VD
 Chứng minh $AI$ là tia phân giác của $\widehat{MAH}$.
 Bài giải:
@@ -30,6 +34,8 @@ $\widehat{MAI}=90^\circ-\widehat{OAI}$ (vì $\widehat{OAM}=90^\circ$).
 Tam giác $AHI$ vuông tại $H$ nên $\widehat{IAH}=90^\circ-\widehat{AIH}=90^\circ-\widehat{OIA}$.
 Suy ra $\widehat{MAI}=\widehat{IAH}$.
 Vậy $AI$ là tia phân giác của $\widehat{MAH}$.
+
+[HÌNH: m2t-bt8-c4]
 
 ##VD
 Chứng minh $MI\cdot OA=IH\cdot MO$.
@@ -41,10 +47,10 @@ Vậy $MI\cdot OA=IH\cdot MO$.
 
 ### 7.2. Bài toán 9
 
-[HÌNH: m2t-bt9]
-
 ##TC Đề bài
 Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $M$ kẻ các tiếp tuyến $MA$, $MB$ với $(O)$. $OM$ cắt $AB$ tại $H$, cắt $(O)$ tại $I$. Kẻ đường kính $AD$. $MD$ cắt $(O)$ tại $C$. Kẻ $BE\perp AD$ ($E\in AD$), $MD$ cắt $BE$ tại $K$.
+
+[HÌNH: m2t-bt9-c1]
 
 ##VD
 Chứng minh $BD\parallel MO$.
@@ -53,12 +59,16 @@ $\widehat{ABD}=90^\circ$ (góc nội tiếp chắn nửa đường tròn) nên $
 $MO\perp AB$ (tính chất hai tiếp tuyến cắt nhau: $MO$ là đường trung trực của $AB$).
 Vậy $BD\parallel MO$ (cùng vuông góc với $AB$).
 
+[HÌNH: m2t-bt9-c2]
+
 ##VD
 Chứng minh $MC\cdot MD=MA^2$.
 Bài giải:
 $\widehat{ACD}=90^\circ$ (góc nội tiếp chắn nửa đường tròn) nên $AC\perp MD$.
 Tam giác $MAD$ vuông tại $A$ (vì $MA\perp AD$) có đường cao $AC$.
 Hệ thức lượng trong tam giác vuông: $MC\cdot MD=MA^2$.
+
+[HÌNH: m2t-bt9-c3]
 
 ##VD
 Chứng minh $MC\cdot MD=MH\cdot MO$.
@@ -82,10 +92,10 @@ Vậy $K$ là trung điểm của $BE$.
 
 ### 7.3. Bài toán 10
 
-[HÌNH: m2t-bt10]
-
 ##TC Đề bài
 Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $M$ kẻ các tiếp tuyến $MA$, $MB$ với $(O)$. $OM$ cắt $AB$ tại $H$, cắt $(O)$ tại $I$ và $J$ ($I$ nằm giữa $O$ và $M$).
+
+[HÌNH: m2t-bt10]
 
 ##VD
 Chứng minh $MI\cdot HJ=MJ\cdot HI$.
@@ -98,10 +108,10 @@ Vậy $MI\cdot HJ=MJ\cdot HI$.
 
 ### 7.4. Bài toán 11
 
-[HÌNH: m2t-bt11]
-
 ##TC Đề bài
 Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $M$ kẻ các tiếp tuyến $MA$, $MB$ với $(O)$. $OM$ cắt $AB$ tại $H$, cắt $(O)$ tại $I$. Kẻ đường kính $AD$. $MD$ cắt $(O)$ tại $C$.
+
+[HÌNH: m2t-bt11]
 
 ##VD
 Chứng minh $\triangle MCH\backsim\triangle MOD$.
@@ -111,6 +121,8 @@ Tam giác $MAO$ vuông tại $A$, đường cao $AH$: $MH\cdot MO=MA^2$.
 Suy ra $MC\cdot MD=MH\cdot MO$, tức là $\dfrac{MC}{MO}=\dfrac{MH}{MD}$.
 Hai tam giác $MCH$ và $MOD$ có chung góc $M$.
 Vậy $\triangle MCH\backsim\triangle MOD$ (c.g.c).
+
+[HÌNH: m2t-bt11-c2]
 
 ##VD
 Chứng minh $HB$ là tia phân giác của $\widehat{CHD}$.
@@ -123,10 +135,10 @@ Vậy $HB$ là tia phân giác của $\widehat{CHD}$.
 
 ### 7.5. Bài toán 12
 
-[HÌNH: m2t-bt12]
-
 ##TC Đề bài
 Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $M$ kẻ các tiếp tuyến $MA$, $MB$ với $(O)$. $OM$ cắt $AB$ tại $H$, cắt $(O)$ tại $I$. Kẻ đường kính $AD$. $MD$ cắt $(O)$ tại $C$. $CH$ cắt $(O)$ tại $E$.
+
+[HÌNH: m2t-bt12]
 
 ##VD
 Chứng minh $DE\parallel AB$.

@@ -33,7 +33,7 @@ const CSS_IN = `
 @page :right{margin:${LE.tren}mm ${LE.ngoai}mm ${LE.duoi}mm ${LE.gay}mm}
 @page :left{margin:${LE.tren}mm ${LE.gay}mm ${LE.duoi}mm ${LE.ngoai}mm}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{max-width:none;margin:0;padding:0;font-size:12.5pt;line-height:1.6}
+body{max-width:none;margin:0;padding:0;font-size:11.5pt;line-height:1.6}
 .bia{margin:70mm 0 0;break-after:page;text-align:center}
 .bia img{height:13mm;display:block;margin:0 auto 14mm}
 .bia b{font-family:${SANS};font-size:30pt;font-weight:900;letter-spacing:-.02em;color:#142744}

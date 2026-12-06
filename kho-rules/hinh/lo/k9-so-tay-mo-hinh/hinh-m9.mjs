@@ -84,10 +84,24 @@ const TREN_F2 = Math.min(30, F2[1] - 30)
 const veS = (h) => { h.doan(S, A).doan(S, D); h.diem(S, 'S', { huong: -90 }) }
 const TREN_K2 = Math.min(30, K2[1] - rK2 - 10)
 
+// ⭐ Thùy 06/12: MỖI CÂU một hình riêng (id <bài>-c<k>) — câu không phải vẽ thêm thì hình = giả thiết của bài + ký hiệu đúng điều lời giải câu đó dùng
+//    (góc vuông, đoạn bằng nhau; điều vừa chứng minh ở câu đó tô đỏ). Hình bài (<bài>) chỉ còn để đối chiếu, sổ tay không đặt ở đề bài nữa.
+const BD = (h) => h.doan(B, D), AE = (h) => h.doan(A, E)
+const vuongDo = (p, q1, q2) => (h) => vuong(h, p, q1, q2, DO)
 export const HINH_M9 = {
   // Bài toán 1: giả thiết gốc (+ OD, OE, OC xuất hiện trong câu hỏi); AD = CD, BE = CE dùng xuyên suốt.
   'm9-bt1': lop(ODOE, OCdut, tiepTuyenBang())(),
+  // Câu 1 (A, C, D, O cùng đường tròn): hai góc vuông tại A, C; đường tròn đường kính OD.
+  'm9-bt1-c1': lop(ODOE, OCdut, (h) => h.duongTron(giua(O, D), Math.hypot(O[0] - D[0], O[1] - D[1]) / 2, { mau: DO, dut: true }))(),
+  // Câu 2 (B, O, C, E): hai góc vuông tại B, C; đường tròn đường kính OE.
+  'm9-bt1-c2': lop(ODOE, OCdut, (h) => h.duongTron(giua(O, E), Math.hypot(O[0] - E[0], O[1] - E[1]) / 2, { mau: DO, dut: true }))(TREN_K2),
+  // Câu 3 (∠DOE = 90°): OD, OE phân giác ⇒ AD = CD, BE = CE; kết luận góc vuông tại O tô đỏ.
+  'm9-bt1-c3': lop(ODOE, (h) => h.doan(O, C), tiepTuyenBang(), vuongDo(O, D, E))(),
+  // Câu 4 (AD·BE = R²): △DOE vuông tại O, đường cao OC; AD = CD, BE = CE.
+  'm9-bt1-c4': lop(ODOE, OCdut, tiepTuyenBang(), (h) => vuong(h, O, D, E))(),
   'm9-bt1-c5': lop(ODOE, OCdut, tiepTuyenBang(), (h) => { h.doan(D, K1, { mau: DO, dut: true }); vuong(h, K1, D, B, DO); h.diem(K1, 'K', { mau: DO, huong: 0 }) })(),
+  // Câu 6 (diện tích ADEB nhỏ nhất): hình thang vuông ADEB (AD ∥ BE ⊥ AB), DE ≥ 2R; C chính giữa thì DE ∥ AB.
+  'm9-bt1-c6': lop(tiepTuyenBang())(),
   'm9-bt1-c7': lop(ODOE, OCdut, (h) => {
     h.duongTron(K2, rK2, { mau: DO, dut: true }); h.doan(O, K2, { mau: DO, dut: true }); vuong(h, O, B, K2, DO)
     gach(h, D, K2, 1, DO); gach(h, K2, E, 1, DO); h.diem(K2, 'K', { mau: DO, huong: 90 })
@@ -97,6 +111,8 @@ export const HINH_M9 = {
   'm9-bt2': lop(MNgt, tiepTuyenBang())(),
   'm9-bt2-c1': lop(MNgt, tiepTuyenBang(), vuongMN, (h) => { gach(h, A, M, 3); gach(h, M, C, 3) })(),
   // Bài toán 3: OE ∩ BC = N, AN ∩ OC = G.
+  // Bài 2 câu 2 (MO·MD + NO·NE): AM ⊥ OD, BN ⊥ OE, M, N trung điểm AC, BC, góc ACB vuông.
+  'm9-bt2-c2': lop(MNgt, vuongMN, (h) => { gach(h, A, M, 3); gach(h, M, C, 3); gach(h, B, N, 2); gach(h, N, C, 2) })(),
   'm9-bt3': lop((h) => {
     h.doan(O, E).doan(B, C).doan(A, C, { dut: true }).doan(A, N).doan(O, C)
     gach(h, B, N, 2); gach(h, N, C, 2); gach(h, A, O, 1); gach(h, O, B, 1)
@@ -114,7 +130,13 @@ export const HINH_M9 = {
   'm9-bt5-c2': lop(MNgt, CHgt, diemI, IgiuaCH(1), (h) => h.doan(B, D), noi(A, I), noi(I, E), tiepTuyenBang(2, 3, DO))(),
   'm9-bt5-c3': lop(MNgt, CHgt, diemI, IgiuaCH(1), noi(M, N), (h) => { gach(h, A, M, 2); gach(h, M, C, 2); gach(h, B, N, 3); gach(h, N, C, 3) })(),
   // Bài toán 6: AE ∩ BD = I, CI ∩ AB = H (lời giải dùng AD = CD, BE = CE).
+  // Bài 5 câu 4 (AE, BD, CH, MN đồng quy tại I).
+  'm9-bt5-c4': lop(MNgt, CHgt, diemI, IgiuaCH(1), BD, AE, (h) => h.doan(M, N))(),
   'm9-bt6': lop((h) => { h.doan(A, E).doan(B, D).doan(C, H); h.diem(IAE, 'I', { huong: 0 }).diem(H, 'H', { huong: -90 }) }, tiepTuyenBang())(),
+  // Bài 6 câu 1 (CI ⊥ AB): AD ∥ BE, AD = CD, BE = CE ⇒ CI ∥ BE; kết luận CI ⊥ AB tô đỏ.
+  'm9-bt6-c1': lop((h) => { AE(h); BD(h); h.doan(C, H); h.diem(IAE, 'I', { huong: 0 }).diem(H, 'H', { huong: -90 }) }, tiepTuyenBang(), vuongDo(H, B, C))(),
+  // Bài 6 câu 2 (I trung điểm CH): CH ⊥ AB (câu 1); kết luận CI = IH tô đỏ.
+  'm9-bt6-c2': lop((h) => { AE(h); BD(h); h.doan(C, H); vuong(h, H, B, C); h.diem(IAE, 'I', { huong: 0 }).diem(H, 'H', { huong: -90 }) }, tiepTuyenBang(), (h) => { gach(h, C, I, 3, DO); gach(h, I, H, 3, DO) })(),
   // Bài toán 7: DE cắt đường thẳng AB tại S (đề chung); mỗi câu một hình, không vẽ hình riêng của bài.
   'm9-bt7-c1': lop(veS, (h) => { gach(h, A, P, 1); gach(h, P, D, 1); gach(h, B, Q, 2); gach(h, Q, E, 2); h.diem(P, 'P').diem(Q, 'Q') },
     (h) => h.doan(S, Q, { mau: DO, dut: true }))(30, S[0] - 22),

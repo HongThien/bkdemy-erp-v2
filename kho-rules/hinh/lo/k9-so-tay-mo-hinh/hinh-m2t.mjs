@@ -69,13 +69,29 @@ const vuongH = (h) => vuong(h, H, M, A)                 // MO ⊥ AB (đã chứ
 const ADvaC = (h, ghi) => { h.doan(A, D).doan(M, D); vuong(h, C, A, D); h.doan(A, C, { dut: true }); h.diem(D, 'D', { huong: 225 }).diem(C, 'C', { huong: 100 }); ghi(D, C) }
 const ADvaCgon = (h, ghi) => { h.doan(A, D).doan(M, D); h.diem(D, 'D', { huong: 225 }).diem(C, 'C', { huong: 100 }); ghi(D, C) }
 
+// ⭐ Thùy 06/12: MỖI CÂU một hình riêng (id <bài>-c<k>), cùng luật như hinh-m9.mjs.
+const tron = (p, q) => (h) => h.duongTron(giua(p, q), Math.hypot(p[0] - q[0], p[1] - q[1]) / 2, { mau: DO, dut: true })
 export const HINH_M2T = {
   // Bài toán 8: giả thiết gốc — OM cắt AB tại H, cắt (O) tại I. Nối AI (câu c nhắc tới).
   'm2t-bt8': hinh(diemI, (h) => h.doan(A, I)),
+  // Bài 8 câu 1 (M, A, O, B cùng đường tròn đường kính OM).
+  'm2t-bt8-c1': hinh(diemI, tron(O, M)),
+  // Câu 2 (MO ⊥ AB): MA = MB, OA = OB ⇒ MO trung trực AB; kết luận góc vuông tại H, AH = HB tô đỏ.
+  'm2t-bt8-c2': hinh(diemI, (h) => { gach(h, M, A, 1); gach(h, M, B, 1); gach(h, O, A, 2); gach(h, O, B, 2); vuong(h, H, M, A, DO); gach(h, A, H, 3, DO); gach(h, H, B, 3, DO) }),
+  // Câu 3 (AI phân giác ∠MAH): OA = OI, ∠OAM = 90°, AH ⊥ MO.
+  'm2t-bt8-c3': hinh(diemI, vuongH, (h) => { h.doan(A, I); gach(h, O, A, 1); gach(h, O, I, 1) }),
+  // Câu 4 (MI·OA = IH·MO): AI phân giác của △MAH (câu 3), △MAO vuông tại A đường cao AH.
+  'm2t-bt8-c4': hinh(diemI, vuongH, (h) => h.doan(A, I, { mau: DO, dut: true })),
   // Bài toán 9: + đường kính AD, MD cắt (O) tại C, BE ⊥ AD, MD cắt BE tại K.
   'm2t-bt9': hinh(diemI, vuongH, ADvaCgon, (h, ghi) => {
     h.doan(B, E9).doan(B, D); vuong(h, E9, B, A); h.diem(E9, 'E', { huong: 180 }).diem(K, 'K', { huong: 0 }); ghi(E9, K)
   }),
+  // Bài 9 câu 1 (BD ∥ MO): ∠ABD = 90° (chắn nửa đường tròn), MO ⊥ AB.
+  'm2t-bt9-c1': hinh(diemI, vuongH, ADvaCgon, (h) => { h.doan(B, D, { mau: DO, dut: true }); vuong(h, B, A, D, DO) }),
+  // Câu 2 (MC·MD = MA²): ∠ACD = 90°, △MAD vuông tại A, đường cao AC.
+  'm2t-bt9-c2': hinh(diemI, ADvaC),
+  // Câu 3 (MC·MD = MH·MO): thêm AH ⊥ MO trong △MAO vuông tại A.
+  'm2t-bt9-c3': hinh(diemI, vuongH, ADvaC),
   'm2t-bt9-c4': hinh(diemI, vuongH, ADvaCgon, (h, ghi) => {
     h.doan(B, E9).doan(B, D); vuong(h, E9, B, A); h.diem(E9, 'E', { huong: 180 }).diem(K, 'K', { huong: 0 }); ghi(E9, K)
     h.doan(B, N9, { mau: DO, dut: true }).doan(M, N9, { mau: DO, dut: true }); h.diem(N9, 'N', { mau: DO, huong: -45 })
@@ -85,6 +101,8 @@ export const HINH_M2T = {
   'm2t-bt10': hinh((h, ghi) => { h.doan(J, O); diemI(h); h.diem(J, 'J', { huong: 180 }); ghi(J) }),
   // Bài toán 11: + đường kính AD, MD cắt (O) tại C; nối HC, HD.
   'm2t-bt11': hinh(diemI, vuongH, ADvaC, (h) => { h.doan(H, C).doan(H, D).doan(O, D) }),
+  // Bài 11 câu 2 (HB phân giác ∠CHD): như câu 1 + OH·OM = OD² ⇒ △OHD ∽ △ODM; HB ⊥ MO.
+  'm2t-bt11-c2': hinh(diemI, vuongH, ADvaCgon, (h) => { h.doan(H, C).doan(H, D).doan(O, D); gach(h, O, A, 1); gach(h, O, D, 1) }),
   // Bài toán 12: + CH cắt (O) tại E; nối DE.
   'm2t-bt12': hinh(diemI, vuongH, ADvaCgon, (h, ghi) => { h.doan(C, E12).doan(D, E12); h.diem(E12, 'E', { huong: 120 }); ghi(E12) }),
   // Bài toán 13 (một câu — chỉ hình của câu): qua C kẻ song song với BD cắt MB, AB tại P, Q; nối HC, HD (△CHQ ∽ △DHB, cách giải Thùy 05/12).

@@ -45,6 +45,8 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
   // Thùy 05/12: khung ##VD gọi là "Câu", số đếm NỐI TIẾP cả sổ tay — không đếm lại khi sang phần / mục mới.
   if (doan.startsWith('# ')) { xaHinh(); html += `<h1>${esc(doan.slice(2))}</h1>`; continue }
   if (doan.startsWith('### ')) { xaHinh(); viTriH3 = html.length; html += `<h3>${esc(doan.slice(4))}</h3>`; continue }
+  // Thùy 06/12: phần Hình đếm câu RIÊNG với phần Đại — dòng [ĐẾM CÂU LẠI] ngay dưới tiêu đề Phần ⇒ câu kế tiếp là Câu 1.
+  if (doan === '[ĐẾM CÂU LẠI]') { soVd = 0; continue }
   const mh = doan.match(/^\[HÌNH: ([a-z0-9-]+)\]/)
   if (mh) { xaHinh(); hinhCho = HINH[mh[1]] ?? '(thiếu hình ' + mh[1] + ')'; continue }
   const ky = Object.keys(THE).find((k) => dong[0].startsWith(k))
@@ -80,7 +82,7 @@ const trang = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta 
 <title>Sổ tay kiến thức học kì 1 — Toán 9 (bản xem thử)</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.17.0/dist/katex.min.css">
 <style>
-body{font-family:"Times New Roman",serif;font-size:18px;line-height:1.75;color:#1c2733;max-width:860px;margin:0 auto;padding:24px 18px 80px;background:#fff}
+body{font-family:"Times New Roman",serif;font-size:17px;line-height:1.75;color:#1c2733;max-width:860px;margin:0 auto;padding:24px 18px 80px;background:#fff}
 .bia{text-align:center;margin:10px 0 34px}.bia b{display:block;font-size:30px;color:#1f3a5f;letter-spacing:.5px}.bia span{color:#5b6b7b}
 h1{font-size:23px;color:#1f3a5f;text-align:center;margin:44px 0 10px;padding-top:18px;border-top:3px double #1f3a5f}
 h3{font-size:19px;color:#1f5f8b;margin:28px 0 8px}
@@ -103,7 +105,7 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .giai{--w:40%}.giu{width:var(--w);height:0;padding-bottom:calc(var(--w) * var(--tl) + 10px);margin-bottom:calc(-1 * (var(--w) * var(--tl) + 10px))}
 .hinh-phai{float:right;width:var(--w);margin:2px 0 8px 18px}.hinh-phai svg{width:100%;height:auto}
 @media (max-width:640px){.hinh-phai{float:none;width:100%;margin:0 0 8px}.giu{display:none}.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
-p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1.02em}
+p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:.94em}
 </style></head><body>
 <div class="bia"><b>SỔ TAY KIẾN THỨC HỌC KÌ 1</b><span>Toán 9 · bản xem thử (chưa ghi vào hệ thống)</span></div>
 ${html}

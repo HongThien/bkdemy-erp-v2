@@ -1,0 +1,103 @@
+diff --git a/src/lib/lythuyetBlocks.ts b/src/lib/lythuyetBlocks.ts
+index 0102da7a..eb2f2b0b 100644
+--- a/src/lib/lythuyetBlocks.ts
++++ b/src/lib/lythuyetBlocks.ts
+@@ -5,7 +5,8 @@
+ // render PDF (LyThuyetBody, screens/tailieu/PrintView.tsx).
+ 
+ export type LyThuyetBlockLoai = 'text' | 'dinh_ly' | 'dinh_nghia' | 'tinh_chat' | 'chu_y' | 'phuong_phap' | 'vi_du' | 'nhan_xet' | 'bai_tap' | 'nhan_giai'
+-export type LyThuyetBlock = { loai: LyThuyetBlockLoai; tieuDe: string; noiDung: string }
++// anNhanGiai: khối ##VD không hiện dòng nhãn "Bài giải:" (sổ tay — Thùy 06/12 "bỏ cho đỡ tốn dòng"); lời giải vẫn tách khỏi khung đề như cũ.
++export type LyThuyetBlock = { loai: LyThuyetBlockLoai; tieuDe: string; noiDung: string; anNhanGiai?: boolean }
+ 
+ // Kí hiệu đứng đầu dòng đầu tiên của 1 đoạn (đoạn = tách bởi dòng trống, đúng quy ước ngắt đoạn lý
+ // thuyết đã có sẵn — không đổi thói quen soạn). Phần còn lại trên CÙNG dòng kí hiệu = tiêu đề (tuỳ chọn).
+@@ -55,7 +56,8 @@ function tachNhanGiai(doan: string): LyThuyetBlock[] {
+ 
+ // Tuỳ chọn cho SỔ TAY (mục văn bản của Chuyên đề — Thùy 05/12): khung ##VD gọi là "Câu" thay "Ví dụ", và số ĐẾM NỐI TIẾP cả tài liệu
+ // (viDuTruoc = số khung ##VD của các mục đứng trước). Không truyền ⇒ như cũ: "Ví dụ N", đếm lại từ 1 trong mỗi đoạn lý thuyết.
+-export type TuyChonViDu = { nhanViDu?: string; viDuTruoc?: number }
++// anNhanGiai (Thùy 06/12): sổ tay bỏ hẳn dòng nhãn "Bài giải:" — cả nhãn của ##VD lẫn dòng "Bài giải" đứng riêng trong đoạn thường.
++export type TuyChonViDu = { nhanViDu?: string; viDuTruoc?: number; anNhanGiai?: boolean }
+ /** Số khung ##VD trong một đoạn văn bản theo thẻ (để đánh số nối tiếp ở mục sau). Chỉ đếm để HIỂN THỊ số thứ tự. */
+ export const demViDu = (text: string | null | undefined): number => parseLyThuyetBlocks(text ?? '').filter((b) => b.loai === 'vi_du').length
+ export function parseLyThuyetBlocks(text: string, tuyChon: TuyChonViDu = {}): LyThuyetBlock[] {
+@@ -67,7 +69,7 @@ export function parseLyThuyetBlocks(text: string, tuyChon: TuyChonViDu = {}): Ly
+     const lines = doan.split('\n')
+     const dongDau = lines[0].trim()
+     const found = MARKER_LOAI.find(([ky]) => dongDau.toUpperCase().startsWith(ky.toUpperCase()))
+-    if (!found) return tachNhanGiai(doan)
++    if (!found) return tuyChon.anNhanGiai ? tachNhanGiai(doan).filter((b) => b.loai !== 'nhan_giai') : tachNhanGiai(doan)
+     const [ky, loai] = found
+     let tieuDe = dongDau.slice(ky.length).trim()
+     let than = lines.slice(1).join('\n').trim()
+@@ -79,7 +81,7 @@ export function parseLyThuyetBlocks(text: string, tuyChon: TuyChonViDu = {}): Ly
+       const reVd = LEADING_LABEL_RE.vi_du!
+       const m = than.match(reVd)
+       if (m) than = than.slice(m[0].length).trim()
+-      return { loai, tieuDe: `${nhanViDu} ${soViDu}`, noiDung: than }
++      return { loai, tieuDe: `${nhanViDu} ${soViDu}`, noiDung: than, ...(tuyChon.anNhanGiai ? { anNhanGiai: true } : {}) }
+     }
+     // ##BT CHUẨN HOÁ y hệt ##VD (CEO chốt 26/09): tag LUÔN "Câu N" đánh số riêng (KHÁC bộ đếm Ví dụ) —
+     // bài tập là đề để HS TỰ GIẢI (khác Ví dụ có lời giải), nên gộp nhóm dưới 1 tiêu đề "Bài tập tự
+diff --git a/src/screens/hocsinh/SoTayHS.tsx b/src/screens/hocsinh/SoTayHS.tsx
+index e6f4bcb4..c495d344 100644
+--- a/src/screens/hocsinh/SoTayHS.tsx
++++ b/src/screens/hocsinh/SoTayHS.tsx
+@@ -510,7 +510,7 @@ function DocTlMuc({ id, monMo, api, onMo, onBack }: { id: string; monMo: string
+         <>
+           <TheDocHS tieuDe={d.tieu_de} chip={<><ChipDocHS dac>Sổ tay</ChipDocHS><ChipDocHS>Lớp {d.khoi}</ChipDocHS>{d.phan && <ChipDocHS>{d.phan}</ChipDocHS>}</>}>
+             <style>{LT_CORE_CSS}</style>
+-            <div className="overflow-x-auto text-[16.5px] leading-[1.8]"><LyThuyetBlocksPreview text={d.noi_dung} tuyChon={{ nhanViDu: 'Câu', viDuTruoc: d.cau_truoc ?? 0 }} /></div>
++            <div className="overflow-x-auto text-[16.5px] leading-[1.8]"><LyThuyetBlocksPreview text={d.noi_dung} tuyChon={{ nhanViDu: 'Câu', anNhanGiai: true, viDuTruoc: d.cau_truoc ?? 0 }} /></div>
+           </TheDocHS>
+           {(d.truoc || d.sau) && (
+             <div className="mt-4 flex gap-3">
+diff --git a/src/screens/kho/ui.tsx b/src/screens/kho/ui.tsx
+index c2041cc9..0c3aaaae 100644
+--- a/src/screens/kho/ui.tsx
++++ b/src/screens/kho/ui.tsx
+@@ -466,7 +466,7 @@ export function LyThuyetBlockView({ b }: { b: LyThuyetBlock }) {
+           <div className="pv-lt-vd"><span className="pv-lt-tag">{tieuDe}</span><MathText>{de}</MathText></div>
+           {loiGiai && (
+             <div className="pv-lt-vd-giai">
+-              {nhan && <div className="pv-lt-vd-giai-nhan">{nhan}</div>}
++              {nhan && !b.anNhanGiai && <div className="pv-lt-vd-giai-nhan">{nhan}</div>}
+               {than && <MathText>{than}</MathText>}
+             </div>
+           )}
+diff --git a/src/screens/tailieu/PrintView.tsx b/src/screens/tailieu/PrintView.tsx
+index 4120e2bb..01e4c870 100644
+--- a/src/screens/tailieu/PrintView.tsx
++++ b/src/screens/tailieu/PrintView.tsx
+@@ -669,7 +669,7 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
+             {lt && (b.van_ban ?? []).map((v) => (
+               <section key={v.phan_id} className="pv-sec">
+                 <h2 className="pv-h-bt">{v.tieu_de}</h2>
+-                <LyThuyetBody text={v.noi_dung} tuyChon={{ nhanViDu: 'Câu', viDuTruoc: cauTruoc.get(v.phan_id) ?? 0 }} />
++                <LyThuyetBody text={v.noi_dung} tuyChon={{ nhanViDu: 'Câu', anNhanGiai: true, viDuTruoc: cauTruoc.get(v.phan_id) ?? 0 }} />
+               </section>
+             ))}
+             {b.nhom.map((n) => (
+diff --git a/src/screens/tailieu/bdm/MucVanBan.tsx b/src/screens/tailieu/bdm/MucVanBan.tsx
+index b2d1820c..d0451d35 100644
+--- a/src/screens/tailieu/bdm/MucVanBan.tsx
++++ b/src/screens/tailieu/bdm/MucVanBan.tsx
+@@ -53,7 +53,7 @@ export default function MucVanBan({ buoiId, ds, chiXem, onDoi, cauTruoc = 0 }: {
+         <textarea value={nhap.noiDung} onChange={(e) => setNhap({ ...nhap, noiDung: e.target.value })} placeholder={GOI_Y}
+           className="h-[420px] w-full resize-y rounded-md border border-slate-300 p-3 font-mono text-[13px] leading-relaxed outline-none focus:border-teal-500" />
+         <div className="h-[420px] overflow-auto rounded-md border border-slate-200 bg-slate-50/50 p-3 text-[15px] leading-loose text-slate-800">
+-          {nhap.noiDung.trim() ? <LyThuyetBlocksPreview text={nhap.noiDung} tuyChon={{ nhanViDu: 'Câu', viDuTruoc: truocMuc(idxNhap) }} /> : <span className="text-[13px] text-slate-400">— Xem trước hiện ở đây</span>}
++          {nhap.noiDung.trim() ? <LyThuyetBlocksPreview text={nhap.noiDung} tuyChon={{ nhanViDu: 'Câu', anNhanGiai: true, viDuTruoc: truocMuc(idxNhap) }} /> : <span className="text-[13px] text-slate-400">— Xem trước hiện ở đây</span>}
+         </div>
+       </div>
+       <div className="mt-2 flex items-center gap-2">
+@@ -85,7 +85,7 @@ export default function MucVanBan({ buoiId, ds, chiXem, onDoi, cauTruoc = 0 }: {
+               <button onClick={() => xoa(m)} disabled={dang} title="Xoá mục" className="rounded border border-slate-200 bg-white px-1.5 py-0.5 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600">✕</button>
+             </>}
+           </div>
+-          {mo.has(m.phan_id) && <div className="border-t border-teal-100 bg-white px-4 py-3 text-[15px] leading-loose text-slate-800"><LyThuyetBlocksPreview text={m.noi_dung} tuyChon={{ nhanViDu: 'Câu', viDuTruoc: truocMuc(i) }} /></div>}
++          {mo.has(m.phan_id) && <div className="border-t border-teal-100 bg-white px-4 py-3 text-[15px] leading-loose text-slate-800"><LyThuyetBlocksPreview text={m.noi_dung} tuyChon={{ nhanViDu: 'Câu', anNhanGiai: true, viDuTruoc: truocMuc(i) }} /></div>}
+         </div>
+       ))}
+       {nhap && nhap.phanId === null && khungSoan}
