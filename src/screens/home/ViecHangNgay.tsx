@@ -2,14 +2,15 @@
 // MỖI NGƯỜI TỰ CHỌN tab nào hiện + thứ tự (⚙ Tuỳ chỉnh → nhan_su.home_bo_cuc.notice — Thùy 16/10). Thêm loại tab mới = thêm 1 dòng
 // vào NOTICE_TAB + 1 nhánh render bên dưới. Các tab hiện có:
 //   ⚙ Vận hành  — việc ERP tự đo (chấm BTVN, ET, đánh giá…): là SHORTCUT sang "Việc của tôi". Ô tick do HỆ THỐNG
-//                 đánh (hết việc của khâu đó = xong), người dùng không tick tay được.
+//                 đánh (hết việc của khâu đó = xong), người dùng không tick tay được. Mỗi khâu báo "N quá hạn" (đỏ) và
+//                 "N sắp đến hạn" (vàng, hạn trong 24 giờ tới — kể cả việc của ngày mai) — Hoàng Đạt 06/12.
 //   📝 Nhắc việc — việc tôi TỰ GHI cho mình, tick tay, không liên quan hệ thống, reset mỗi ngày (lib/homeViec.ts).
 //   🗂 Kế hoạch  — MyPlan (Thùy 16/10, lib/myPlan.ts): ghi nhanh 1 dòng + các thẻ Đang làm / Sẽ làm gần hạn nhất, tick là xong;
 //                 màn đầy đủ 4 cột ở leaf 'myplan'. Đặt TRONG box này (không thêm box) để chạy được cả ở "cảnh" có ô cố định.
 import { useEffect, useMemo, useState } from 'react'
 import { useStore } from '../../store/useStore'
 import { getMyTasks, type MyTask } from '../../lib/gami'
-import { homNayVN } from '../../lib/tuan'
+import { homNayVN, nhanConLai } from '../../lib/tuan'
 import { listNhacViec, themNhacViec, xoaNhacViec, datXongHomNay, type NhacViec } from '../../lib/homeViec'
 import { listPlan, themThePlan, suaThePlan, type ThePlan } from '../../lib/myPlan'
 import { HEAD, THE } from './khung'
@@ -38,29 +39,42 @@ const Tick = ({ on, tuDong }: { on: boolean; tuDong?: boolean }) => (
     style={{ borderRadius: 5 }}>{on ? '✓' : ''}</span>
 )
 
+// "Sắp đến hạn" = chưa xong, chưa quá hạn, hạn rơi trong SAP_HAN_GIO giờ tới (Hoàng Đạt 06/12: Notice Board trước chỉ báo quá hạn).
+const SAP_HAN_GIO = 24
+
+type NhomVanHanh = { label: string; tong: number; xong: number; no: number; sap: number; hanGanNhat: number | null }
+/** Gom việc theo khâu cho tab ⚙ Vận hành (chỉ gom/đếm các dòng đang hiện — badge, §2.0). */
+export function gomVanHanh(tasks: MyTask[], hom: string, now: number): NhomVanHanh[] {
+  const m = new Map<string, NhomVanHanh>()
+  for (const t of tasks) {
+    const ngay = ngayCuaViec(t)
+    const quaHan = !t.done && (t.deadline != null ? t.deadline < now : ngay < hom)
+    const sapHan = !t.done && t.deadline != null && t.deadline >= now && t.deadline - now <= SAP_HAN_GIO * 3600000
+    if (t.done ? ngay !== hom : (ngay > hom && !sapHan && !quaHan)) continue
+    const g = m.get(t.label) ?? { label: t.label, tong: 0, xong: 0, no: 0, sap: 0, hanGanNhat: null }
+    g.tong++
+    if (t.done) g.xong++
+    else if (quaHan) g.no++
+    else if (sapHan) { g.sap++; if (g.hanGanNhat == null || t.deadline! < g.hanGanNhat) g.hanGanNhat = t.deadline }
+    m.set(t.label, g)
+  }
+  // Khâu có việc quá hạn lên đầu, rồi khâu có việc sắp hạn (hạn gần nhất trước), còn lại theo tên.
+  const hang = (g: NhomVanHanh) => (g.no > 0 ? 0 : g.sap > 0 ? 1 : 2)
+  return [...m.values()].sort((a, b) => hang(a) - hang(b) || (a.hanGanNhat ?? Infinity) - (b.hanGanNhat ?? Infinity) || a.label.localeCompare(b.label, 'vi'))
+}
+
 function VanHanh({ onMo, gioiHan }: { onMo: () => void; gioiHan?: number }) {
   const [tasks, setTasks] = useState<MyTask[] | null>(null)
   const [loi, setLoi] = useState(false)
   useEffect(() => { getMyTasks().then(setTasks).catch(() => { setLoi(true); setTasks([]) }) }, [])
   const hom = homNayVN()
-  // Theo khâu: việc tới hạn hôm nay + việc còn nợ từ ngày trước. Khâu xong khi hết việc chưa làm.
-  const nhom = useMemo(() => {
-    const m = new Map<string, { label: string; tong: number; xong: number; no: number }>()
-    for (const t of tasks ?? []) {
-      const ngay = ngayCuaViec(t)
-      if (ngay > hom || (t.done && ngay < hom)) continue
-      const g = m.get(t.label) ?? { label: t.label, tong: 0, xong: 0, no: 0 }
-      g.tong++
-      if (t.done) g.xong++
-      else if (ngay < hom) g.no++
-      m.set(t.label, g)
-    }
-    return [...m.values()].sort((a, b) => a.label.localeCompare(b.label, 'vi'))
-  }, [tasks, hom])
+  // Theo khâu: việc tới hạn hôm nay + việc quá hạn + việc SẮP đến hạn (kể cả buổi ngày mai). Khâu xong khi hết việc chưa làm.
+  // Quá hạn / sắp hạn đo theo GIỜ HẠN thật (cùng thước mucDeadline của "Việc của tôi"); việc không có giờ hạn ⇒ theo ngày như cũ.
+  const { nhom, now } = useMemo(() => { const now = Date.now(); return { nhom: gomVanHanh(tasks ?? [], hom, now), now } }, [tasks, hom])
 
   if (tasks === null) return <p className="text-[12.5px] text-[var(--sk-muted)]">Đang tải…</p>
   if (loi) return <p className="text-[12.5px] text-[var(--sk-muted)]">Chưa tải được việc vận hành.</p>
-  if (!nhom.length) return <p className="text-[12.5px] text-[var(--sk-muted)]">Hôm nay không có việc vận hành nào tới hạn. ✓</p>
+  if (!nhom.length) return <p className="text-[12.5px] text-[var(--sk-muted)]">Không có việc vận hành nào quá hạn, tới hạn hôm nay hay sắp đến hạn. ✓</p>
   const hien = gioiHan ? nhom.slice(0, gioiHan) : nhom
   return (
     <>
@@ -71,6 +85,7 @@ function VanHanh({ onMo, gioiHan }: { onMo: () => void; gioiHan?: number }) {
             <Tick on={g.xong === g.tong} tuDong />
             <span className={`min-w-0 flex-1 truncate text-[13.5px] font-semibold ${g.xong === g.tong ? 'text-[var(--sk-muted)] line-through' : 'text-[var(--sk-ink)]'}`}>{g.label}</span>
             {g.no > 0 && <span className="shrink-0 text-[11px] font-bold text-rose-500">{g.no} quá hạn</span>}
+            {g.sap > 0 && <span className="shrink-0 text-[11px] font-bold text-amber-600" title={`Hạn gần nhất: ${nhanConLai(g.hanGanNhat, now)}`}>{g.sap} sắp đến hạn</span>}
             <span className="shrink-0 text-[12.5px] font-bold tabular-nums text-[var(--sk-muted)]">{g.xong}/{g.tong}</span>
           </button>
         </li>

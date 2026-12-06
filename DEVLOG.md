@@ -83205,3 +83205,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ## 2026-12-06 — Luật chuyển kho Hình: chuyển cả chuỗi (Thùy)
 - Thùy 06/12: "Kho Hình chưa có chức năng chuyển kho … ở kho hình chuyển là chuyển cả chuỗi". Ghi `spec-kho-cau-hoi.md` §17.4: Hình–Học đơn vị chuyển = cả bài nhiều ý (mọi ý, giữ thứ tự, ⇄ chỉ ở đầu thẻ bài) · Hình–Luyện = cả bài kho · một ý vướng ⇒ từ chối cả chuỗi · sang Kho trên lớp = các câu HHL liền nhau cùng vai (CTO; chiều ngược chốt ở mockup T3).
 - ⇄ Chuyển kho (đợt T3) CHƯA build ở kho nào (cả Đại) — chờ lệnh.
+
+## 2026-12-06 — Notice Board tab Vận hành: thêm "sắp đến hạn" (Hoàng Đạt order)
+- Order Hoàng Đạt: Notice Board (Trang chính) tab ⚙ Vận hành chỉ báo việc quá hạn, muốn thêm việc sắp đến hạn.
+- `src/screens/home/ViecHangNgay.tsx`: gom theo khâu tách ra `gomVanHanh(tasks, hom, now)`. Mỗi khâu thêm badge vàng "N sắp đến hạn" = chưa xong, hạn trong 24 giờ tới (`SAP_HAN_GIO`), kể cả việc của ngày mai (trước chỉ lấy việc ngày ≤ hôm nay); rê chuột thấy hạn gần nhất còn bao lâu.
+- Đổi kèm: "quá hạn" đo theo GIỜ HẠN thật (cùng thước `mucDeadline` của Việc của tôi) — trước đo theo ngày buổi < hôm nay nên ET buổi hôm qua (hạn 12h trưa nay) bị báo quá hạn từ sáng. Việc không có giờ hạn vẫn theo ngày như cũ. Khâu có quá hạn lên đầu, rồi khâu sắp hạn (hạn gần trước), còn lại theo tên.
+- Không đụng DB. Kiểm: tsc sạch · gọi `gomVanHanh` trên app local với 8 việc giả (quá hạn / sắp hạn / hạn xa / xong hôm nay / không giờ hạn) ra đúng · admin không có việc ⇒ chỉ thấy câu trống mới. Chưa xem badge với tài khoản TA thật.
