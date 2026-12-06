@@ -64,7 +64,7 @@ h3{break-after:avoid;font-family:${SANS};font-size:12.5pt;font-weight:800;color:
 .hinh{break-after:avoid}
 .bg{break-after:avoid}
 /* Hình chèn góc trên phải lời giải (Thùy 05/12): không cắt hình qua trang; câu dính với lời giải; hình lý thuyết không sticky khi in */
-.giai{--w:42%}.buoc-dau{break-after:avoid}.hinh-phai{break-inside:avoid}.giu{break-inside:avoid}.hang .phai{position:static}.hang{break-inside:avoid}
+h3.sang-trang{break-before:page}.hang.gon{margin:2mm 0}.giai{--w:42%}.buoc-dau{break-after:avoid}.hinh-phai{break-inside:avoid}.giu{break-inside:avoid}.hang .phai{position:static}.hang{break-inside:avoid}
 p,li{overflow:visible}
 `
 const GOC = '<style>#header,#footer{padding:0!important;margin:0!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>'
@@ -102,6 +102,15 @@ try {
   }, LOGO, TEN_PHAN)
   if (soPhan > TEN_PHAN.length) throw new Error(`Số Phần trong bản xem thử (${soPhan}) khác bảng tên (${TEN_PHAN.length}) — sửa TEN_PHAN rồi xuất lại.`)
   await trang.evaluate(() => document.fonts.ready)
+  // Soát công thức bị trình duyệt tự gãy dòng (Thùy 06/12: biến đổi dài phải ngắt trước dấu bằng, không gãy giữa chừng).
+  // Dựng thử ở bề rộng vùng in thật, liệt kê công thức nào nằm trên ≥ 2 dòng.
+  await trang.emulateMediaType('print')
+  await trang.setViewport({ width: Math.round(((210 - LE.gay - LE.ngoai) / 25.4) * 96), height: 1100 })
+  const gay = await trang.evaluate(() => [...document.querySelectorAll('.katex')].filter((k) => {
+    const dong = new Set([...k.getClientRects()].filter((r) => r.width > 2).map((r) => Math.round(r.bottom / 6)))
+    return dong.size > 1
+  }).map((k) => '[' + k.textContent.slice(0, 50) + '] trong: ' + (k.closest('p,li,td') || k).textContent.replace(/\s+/g, ' ').slice(0, 60)))
+  if (gay.length) console.log(`⚠ ${gay.length} công thức bị gãy dòng:\n  ` + gay.join('\n  '))
   const fontCongThuc = await trang.evaluate(() => [...document.fonts].filter((f) => f.family.includes('KaTeX') && f.status === 'loaded').length)
   if (!fontCongThuc) throw new Error('Font công thức KaTeX chưa tải được (mất mạng?) — không xuất, tránh PDF sai phông.')
   await trang.pdf({

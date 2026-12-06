@@ -30,7 +30,8 @@ const esc = (s) => s.split(DOLA).map((p, i) => {
       if (!h.includes(ma)) throw new Error('mã giữ chỗ chữ Việt bị KaTeX tách: ' + t)
       h = h.split(ma).join(`<span class="vn">${escTho(t)}</span>`)
     })
-    return h
+    // công thức ngắn không cho trình duyệt bẻ ở dấu bằng cuối dòng (vd AE=BF=CG=DH) — cả cụm xuống dòng
+    return doDaiCT(p) < 30 ? `<span class="ct-ngan">${h}</span>` : h
   }
   catch (e) { loiCt.push(p.slice(0, 70) + ' → ' + e.message.slice(0, 80)); return '<b style="color:red">' + escTho(p) + '</b>' }
 }).join('')
@@ -41,7 +42,9 @@ let html = '', soVd = 0
 // Hình đứng trước "Đề bài" ⇒ đề full dòng, hình giữ lại ghép với lời giải câu kế tiếp. Hình đứng trước một câu ⇒ câu full dòng, hình ghép với lời giải của câu.
 // Hình đứng trước khung lý thuyết (##TC khác "Đề bài", ##PP) ⇒ vẫn ghép ngang với khung đó.
 let hinhCho = null
-const ra = (khoiHtml) => { if (hinhCho) { html += `<div class="hang"><div class="trai">${khoiHtml}</div><div class="phai">${hinhCho}</div></div>`; hinhCho = null } else html += khoiHtml }
+// Phần 4 (công thức hình tròn) gọn 2 trang (Thùy 06/12): hình nhỏ lại, trang 1 = 4.1–4.3, trang 2 = 4.4 Vành khăn + 4.5 Viên phân.
+let phanGon = false
+const ra = (khoiHtml) => { if (hinhCho) { html += `<div class="hang${phanGon ? ' gon' : ''}"><div class="trai">${khoiHtml}</div><div class="phai">${hinhCho}</div></div>`; hinhCho = null } else html += khoiHtml }
 // Hình CHÈN GÓC TRÊN BÊN PHẢI lời giải (float): lời giải dài hơn hình thì phần dưới hình chạy full dòng như thường (Thùy 05/12).
 // .giu = khối GIỮ CHỖ vô hình cao đúng bằng hình (padding % tính theo bề rộng ⇒ cao = rộng hình × cao/rộng viewBox), tự trừ lại bằng margin âm
 // nên không chiếm chỗ. Bản in: nó không được cắt ⇒ chỗ bắt đầu lời giải không đủ cao cho hình thì lời giải sang trang mới cùng hình;
@@ -62,7 +65,7 @@ function cucDonGian(l) {
   return ngoaiCT === '' && !/\\d?frac/.test(l) && l.length <= 70
 }
 function tachSuyRa(l) {
-  if (cucDonGian(l)) return esc(l)
+  if (cucDonGian(l)) return dongNgat(ngatBang(l))
   const manh = []
   let dau = 0, trongCT = false, gap = 0
   for (let i = 0; i < l.length; i++) {
@@ -80,11 +83,92 @@ function tachSuyRa(l) {
     if (manh[k] === null) { manh[k + 1] = '$' + manh[k + 1]; continue }
     out.push(manh[k])
   }
-  return out.map((m, k) => (k === 0 ? esc(m) : `<span class="tiep">${esc(m)}</span>`)).join('')
+  return dongNgat(out.flatMap(ngatBang))
 }
 
+// ---- Ngắt dòng biến đổi dài (Thùy 06/12): "A = B = C = D" dài quá khổ ⇒ xuống dòng TRƯỚC dấu bằng (hoặc ⇔ ⇒),
+// dòng sau bắt đầu bằng "= …". Xếp tham: dòng nào còn chỗ thì nhét thêm vế. Độ dài ước theo số ký tự HIỆN RA
+// (phân số tính theo tử/mẫu dài hơn), vì lúc dựng không đo được bề rộng thật.
+const RONG_DONG = 72
+function lienNgoac(s, i) { // s[i] === '{' ⇒ vị trí sau '}' khớp
+  let d = 0
+  for (let j = i; j < s.length; j++) { if (s[j] === '{') d++; else if (s[j] === '}' && --d === 0) return j + 1 }
+  return s.length
+}
+function doDaiCT(s) {
+  let n = 0
+  for (let i = 0; i < s.length;) {
+    const m = s.slice(i).match(/^\\(d?frac|tfrac)\s*/)
+    if (m) {
+      let j = i + m[0].length
+      const a0 = j, a1 = lienNgoac(s, j); j = a1
+      const b1 = lienNgoac(s, j)
+      n += Math.max(doDaiCT(s.slice(a0 + 1, a1 - 1)), doDaiCT(s.slice(j + 1, b1 - 1))) + 0.6
+      i = b1; continue
+    }
+    const c = s.slice(i).match(/^\\(left|right|displaystyle|limits|,|;|!|quad|qquad)/)
+    if (c) { n += c[1].includes('quad') ? 1.5 : 0; i += c[0].length; continue }
+    const lenh = s.slice(i).match(/^\\[a-zA-Z]+/)
+    if (lenh) { n += /^\\(sqrt|text|mathrm|overline|widehat|hat|vec|mathbb)$/.test(lenh[0]) ? 0.4 : 1.1; i += lenh[0].length; continue }
+    if ('{}'.includes(s[i])) { i++; continue }
+    if (s[i] === '^' || s[i] === '_') { i++; if (s[i] === '{') { const k = lienNgoac(s, i); n += doDaiCT(s.slice(i + 1, k - 1)) * 0.6; i = k } else { n += 0.6; i++ } continue }
+    n += /[=+\-<>]/.test(s[i]) ? 1.8 : s[i] === ' ' ? 0 : 1.05
+    i++
+  }
+  return n
+}
+function doDaiDong(l) { return l.split(DOLA).reduce((t, p, i) => t + (i % 2 ? doDaiCT(p) : p.length), 0) }
+// Cắt l thành các đơn vị: chữ (không cắt) và mảnh công thức tách ở quan hệ cấp ngoài cùng.
+function ngatBang(l) {
+  if (doDaiDong(l) <= RONG_DONG || /\\begin\{array\}/.test(l)) return [l]
+  const dv = [] // {s, ct: số hiệu đoạn công thức | -1, qh: mở đầu bằng quan hệ}
+  l.split(DOLA).forEach((p, i) => {
+    if (i % 2 === 0) { if (p) dv.push({ s: p, ct: -1, qh: false }); return }
+    // công thức ngắn: một khối, không cắt bên trong
+    if (doDaiCT(p) < 30) { dv.push({ s: p, ct: i, qh: false, dauCT: true }); return }
+    let d = 0, dau = 0, beg = 0
+    for (let j = 0; j < p.length; j++) {
+      if (p[j] === '{' || p[j] === '(' || p[j] === '[') d++
+      else if (p[j] === '}' || p[j] === ')' || p[j] === ']') d--
+      else if (p.startsWith('\\begin', j)) beg++
+      else if (p.startsWith('\\end', j)) beg--
+      if (d || beg) continue
+      const qh = /[=<>]/.test(p[j]) || /^\\(Leftrightarrow|Rightarrow|le|ge|leq|geq)(?![a-zA-Z])/.test(p.slice(j))
+      if (!qh || j === 0) continue
+      dv.push({ s: p.slice(dau, j), ct: i, qh: dau > 0, dauCT: dau === 0 })
+      dau = j
+    }
+    dv.push({ s: p.slice(dau), ct: i, qh: dau > 0, dauCT: dau === 0 })
+  })
+  // được xuống dòng trước một công thức DÀI đứng sau chữ (vd "… áp dụng Cô-si:" / công thức) — cả cụm công thức tính chung
+  dv.forEach((u, k) => {
+    if (!u.dauCT || k === 0 || dv[k - 1].ct >= 0) return
+    const ca = dv.filter((x) => x.ct === u.ct).reduce((t, x) => t + doDaiCT(x.s), 0)
+    if (ca > 15) u.qh = true
+  })
+  // xếp tham
+  const dongs = [[]]
+  let dai = 0
+  for (const u of dv) {
+    const w = u.ct < 0 ? u.s.length : doDaiCT(u.s)
+    if (u.qh && dongs.at(-1).length && dai + w > RONG_DONG) { dongs.push([]); dai = 0 }
+    dongs.at(-1).push(u); dai += w
+  }
+  return dongs.map((d) => {
+    let s = '', ctMo = null
+    for (const u of d) {
+      if (u.ct !== ctMo && ctMo !== null) { s += DOLA; ctMo = null }
+      if (u.ct >= 0 && ctMo === null) { s += DOLA; ctMo = u.ct }
+      s += u.s
+    }
+    if (ctMo !== null) s += DOLA
+    return s.trim()
+  })
+}
+const dongNgat = (manh) => manh.map((m, k) => (k === 0 ? esc(m) : `<span class="tiep">${esc(m)}</span>`)).join('')
+
 function dungLoiGiai(dong) {
-  if (!dong.some((l) => /^Bước\s*\d+\s*:/.test(l))) return dong.map((l) => `<p>${esc(l)}</p>`).join('')
+  if (!dong.some((l) => /^Bước\s*\d+\s*:/.test(l))) return dong.map((l) => `<p>${dongNgat(ngatBang(l))}</p>`).join('')
   let out = '', ul = false, trongBuoc = false
   const dongUl = () => { if (ul) { out += '</ul>'; ul = false } }
   const dongBuoc = () => { dongUl(); if (trongBuoc) { out += '</div>'; trongBuoc = false } }
@@ -102,8 +186,8 @@ const thieuThe = []
 for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean)) {
   const dong = doan.split('\n')
   // Thùy 05/12: khung ##VD gọi là "Câu", số đếm NỐI TIẾP cả sổ tay — không đếm lại khi sang phần / mục mới.
-  if (doan.startsWith('# ')) { xaHinh(); html += `<h1>${esc(doan.slice(2))}</h1>`; continue }
-  if (doan.startsWith('### ')) { xaHinh(); viTriH3 = html.length; html += `<h3>${esc(doan.slice(4))}</h3>`; continue }
+  if (doan.startsWith('# ')) { xaHinh(); phanGon = /^PHẦN 4./.test(doan.slice(2)); html += `<h1>${esc(doan.slice(2))}</h1>`; continue }
+  if (doan.startsWith('### ')) { xaHinh(); viTriH3 = html.length; html += `<h3${phanGon && /^4\.4\./.test(doan.slice(4)) ? ' class="sang-trang"' : ''}>${esc(doan.slice(4))}</h3>`; continue }
   // Thùy 06/12: phần Hình đếm câu RIÊNG với phần Đại — dòng [ĐẾM CÂU LẠI] ngay dưới tiêu đề Phần ⇒ câu kế tiếp là Câu 1.
   if (doan === '[ĐẾM CÂU LẠI]') { soVd = 0; continue }
   const mh = doan.match(/^\[HÌNH: ([a-z0-9-]+)\]/)
@@ -157,14 +241,14 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .buoc-so{flex:none;font:700 12px/1 Arial,sans-serif;color:#fff;background:#1f5f8b;border-radius:4px;padding:4px 7px;letter-spacing:.02em}
 .buoc-ten{font-weight:bold;color:#1f3a5f}
 ul.gach{list-style:none;margin:2px 0 4px;padding-left:7px}ul.gach li{position:relative;margin:5px 0;padding-left:15px}
-ul.gach li.bang::before{display:none}ul.gach li.bang{margin:6px 0}.tiep{display:block}ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
+.ct-ngan{white-space:nowrap}ul.gach li.bang::before{display:none}ul.gach li.bang{margin:6px 0}.tiep{display:block;padding-left:1.4em}ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
 .buoc ul.gach{padding-left:15px}
 p.mo{margin:4px 0;font-style:italic;color:#33475b}p.ket{margin:8px 0 4px;font-weight:bold;color:#1f3a5f}
 p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}
 .hinh{text-align:center;margin:8px 0}.thieu{background:#ffe3e6}
 /* Hình phải – chữ trái (Thùy 05/12). Màn hẹp (điện thoại) thì xếp chồng: hình trên, chữ dưới. */
 .hang{display:grid;grid-template-columns:minmax(0,1fr) 40%;gap:18px;align-items:start;margin:12px 0}
-.hang .phai{position:sticky;top:12px;padding-top:14px}.hang .phai svg{width:100%;height:auto}
+.hang.gon{grid-template-columns:minmax(0,1fr) 27%}.hang .phai{position:sticky;top:12px;padding-top:14px}.hang .phai svg{width:100%;height:auto}
 .hang .trai>.khoi:first-child{margin-top:12px}.hang .trai>.bg:first-child{margin-top:0}.hang .phai{padding-top:4px}
 .giai::after{content:"";display:block;clear:both}
 /* p có overflow ⇒ cả đoạn né hình; trong lời giải bỏ overflow để chữ chảy TỪNG DÒNG quanh hình */
