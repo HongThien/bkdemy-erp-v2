@@ -39,6 +39,23 @@ const raGiai = (giaiHtml) => { if (hinhCho) { html += `<div class="giai" style="
 const xaHinh = () => { if (hinhCho) { html += `<div class="hinh">${hinhCho}</div>`; hinhCho = null } }
 // Bản in: tiêu đề bài toán (### ) + Đề bài + câu đầu tiên gói trong .dau-bai — không để tiêu đề / đề / khung câu đứng trơ cuối trang.
 let viTriH3 = -1, choDongDauBai = false
+// Lời giải theo BƯỚC (Thùy 06/12, mẫu câu 11): "Bước N: <đích của bước>" = tiêu đề nhỏ; "- …" = một gạch đầu dòng (siêu ngắn);
+// dòng thường = câu mở đầu ("Gọi F là …") hoặc câu kết ("Vậy …"). Lời giải không theo khuôn này thì hiện từng dòng như cũ.
+function dungLoiGiai(dong) {
+  if (!dong.some((l) => /^Bước\s*\d+\s*:/.test(l))) return dong.map((l) => `<p>${esc(l)}</p>`).join('')
+  let out = '', ul = false, trongBuoc = false
+  const dongUl = () => { if (ul) { out += '</ul>'; ul = false } }
+  const dongBuoc = () => { dongUl(); if (trongBuoc) { out += '</div>'; trongBuoc = false } }
+  for (const l of dong) {
+    const mb = l.match(/^Bước\s*(\d+)\s*:\s*(.*)$/)
+    if (mb) { dongBuoc(); out += `<div class="buoc"><div class="buoc-dau"><span class="buoc-so">Bước ${mb[1]}</span><span class="buoc-ten">${esc(mb[2])}</span></div>`; trongBuoc = true; continue }
+    if (/^- /.test(l)) { if (!ul) { out += '<ul class="gach">'; ul = true } out += `<li>${esc(l.slice(2))}</li>`; continue }
+    const ket = /^Vậy\s/.test(l)
+    dongBuoc(); out += `<p class="${ket ? 'ket' : 'mo'}">${esc(l)}</p>`
+  }
+  dongBuoc()
+  return out
+}
 const thieuThe = []
 for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean)) {
   const dong = doan.split('\n')
@@ -64,7 +81,7 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
     // Một câu = khung câu + lời giải gói trong .cau (bản in giữ cả câu trên một trang).
     html += `<div class="cau"><div class="khoi vd"><span class="tag">Câu ${soVd}</span>${de.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
     // Thùy 06/12: bỏ chữ "Bài giải:" cho đỡ tốn dòng — lời giải đi ngay dưới khung câu.
-    raGiai(`<div class="loi-giai">${giai.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`)
+    raGiai(`<div class="loi-giai">${dungLoiGiai(giai)}</div>`)
     html += '</div>'
     if (choDongDauBai) { html += '</div>'; choDongDauBai = false }
   } else if (cls === 'tc' && tieuDe === 'Đề bài') {
@@ -93,7 +110,15 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .tc{border-color:#2D9CDB;background:#eef7fd}.tc .tag{background:#2D9CDB}
 .cy{border-color:#e08a1e;background:#fff6e9}.cy .tag{background:#e08a1e}
 .nx{border-color:#1fa58c;background:#ecf9f6}.nx .tag{background:#1fa58c}
-.loi-giai{margin-top:8px}.bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}
+.loi-giai{margin-top:8px}
+.buoc{margin:6px 0 4px}.buoc-dau{display:flex;align-items:baseline;gap:8px;margin:8px 0 2px}
+.buoc-so{flex:none;font:700 12px/1 Arial,sans-serif;color:#fff;background:#1f5f8b;border-radius:4px;padding:4px 7px;letter-spacing:.02em}
+.buoc-ten{font-weight:bold;color:#1f3a5f}
+ul.gach{list-style:none;margin:2px 0 4px;padding-left:7px}ul.gach li{position:relative;margin:5px 0;padding-left:15px}
+ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
+.buoc ul.gach{padding-left:15px}
+p.mo{margin:4px 0;font-style:italic;color:#33475b}p.ket{margin:8px 0 4px;font-weight:bold;color:#1f3a5f}
+p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}
 .hinh{text-align:center;margin:8px 0}.thieu{background:#ffe3e6}
 /* Hình phải – chữ trái (Thùy 05/12). Màn hẹp (điện thoại) thì xếp chồng: hình trên, chữ dưới. */
 .hang{display:grid;grid-template-columns:minmax(0,1fr) 40%;gap:18px;align-items:start;margin:12px 0}

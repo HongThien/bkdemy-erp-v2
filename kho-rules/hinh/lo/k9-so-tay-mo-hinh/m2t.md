@@ -10,40 +10,45 @@ Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $
 ##VD
 Chứng minh bốn điểm $M$, $A$, $O$, $B$ cùng thuộc một đường tròn.
 Bài giải:
-$MA$, $MB$ là tiếp tuyến nên $\widehat{OAM}=\widehat{OBM}=90^\circ$.
-Hai điểm $A$, $B$ cùng nhìn đoạn $OM$ dưới một góc vuông.
-Vậy $M$, $A$, $O$, $B$ cùng thuộc đường tròn đường kính $OM$.
+Gọi $K$ là trung điểm của $OM$.
+Bước 1: $KA=KO=KM$
+- $\widehat{OAM}=90^\circ$ (tiếp tuyến $MA$) $\Rightarrow KA=\dfrac{OM}{2}$ (trung tuyến ứng với cạnh huyền)
+Bước 2: $KB=KO=KM$
+- $\widehat{OBM}=90^\circ$ (tiếp tuyến $MB$) $\Rightarrow KB=\dfrac{OM}{2}$ (trung tuyến ứng với cạnh huyền)
+Vậy $KA=KB=KO=KM$ $\Rightarrow M, A, O, B\in(K)$.
 
 [HÌNH: m2t-bt8-c2]
 
 ##VD
 Chứng minh $MO\perp AB$.
 Bài giải:
-Theo tính chất hai tiếp tuyến cắt nhau: $MA=MB$.
-Lại có $OA=OB=R$.
-Do đó $M$, $O$ cùng cách đều $A$, $B$, nên $MO$ là đường trung trực của $AB$.
-Vậy $MO\perp AB$ (tại $H$, và $H$ là trung điểm của $AB$).
+Bước 1: $M$, $O$ cách đều $A$, $B$
+- $MA=MB$ (hai tiếp tuyến cắt nhau), $OA=OB=R$
+Bước 2: $MO\perp AB$
+- $\Rightarrow MO$ là trung trực của $AB$ $\Rightarrow MO\perp AB$ tại $H$, $HA=HB$
 
 [HÌNH: m2t-bt8-c3]
 
 ##VD
 Chứng minh $AI$ là tia phân giác của $\widehat{MAH}$.
 Bài giải:
-$OA=OI$ nên tam giác $OAI$ cân tại $O$, suy ra $\widehat{OAI}=\widehat{OIA}$.
-$\widehat{MAI}=90^\circ-\widehat{OAI}$ (vì $\widehat{OAM}=90^\circ$).
-Tam giác $AHI$ vuông tại $H$ nên $\widehat{IAH}=90^\circ-\widehat{AIH}=90^\circ-\widehat{OIA}$.
-Suy ra $\widehat{MAI}=\widehat{IAH}$.
-Vậy $AI$ là tia phân giác của $\widehat{MAH}$.
+Bước 1: $\widehat{OAI}=\widehat{OIA}$
+- $OA=OI=R$ $\Rightarrow\triangle OAI$ cân tại $O$
+Bước 2: $\widehat{MAI}=\widehat{IAH}$
+- $\widehat{OAM}=90^\circ$ $\Rightarrow\widehat{MAI}=90^\circ-\widehat{OAI}$
+- $AH\perp OM$ $\Rightarrow\widehat{IAH}=90^\circ-\widehat{OIA}$
+Vậy $\widehat{MAI}=\widehat{IAH}$ $\Rightarrow AI$ là tia phân giác của $\widehat{MAH}$.
 
 [HÌNH: m2t-bt8-c4]
 
 ##VD
 Chứng minh $MI\cdot OA=IH\cdot MO$.
 Bài giải:
-Trong tam giác $MAH$, $AI$ là đường phân giác (câu trên) nên $\dfrac{IH}{IM}=\dfrac{AH}{AM}$.
-Tam giác $MAO$ vuông tại $A$, đường cao $AH$: $\dfrac{AH}{AM}=\dfrac{OA}{OM}$ (cùng bằng $\sin\widehat{AMO}$).
-Suy ra $\dfrac{IH}{IM}=\dfrac{OA}{OM}$.
-Vậy $MI\cdot OA=IH\cdot MO$.
+Bước 1: $\dfrac{IH}{IM}=\dfrac{AH}{AM}$
+- $AI$ là phân giác của $\triangle MAH$ (câu 24) $\Rightarrow\dfrac{IH}{IM}=\dfrac{AH}{AM}$ (tính chất đường phân giác)
+Bước 2: $\dfrac{AH}{AM}=\dfrac{OA}{OM}$
+- $\triangle MAO$ vuông tại $A$, $AH\perp OM$ $\Rightarrow\dfrac{AH}{AM}=\dfrac{OA}{OM}=\sin\widehat{AMO}$
+Vậy $\dfrac{IH}{IM}=\dfrac{OA}{OM}$ $\Rightarrow MI\cdot OA=IH\cdot MO$.
 
 ### 7.2. Bài toán 9
 
@@ -55,27 +60,31 @@ Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $
 ##VD
 Chứng minh $BD\parallel MO$.
 Bài giải:
-$\widehat{ABD}=90^\circ$ (góc nội tiếp chắn nửa đường tròn) nên $BD\perp AB$.
-$MO\perp AB$ (tính chất hai tiếp tuyến cắt nhau: $MO$ là đường trung trực của $AB$).
-Vậy $BD\parallel MO$ (cùng vuông góc với $AB$).
+Bước 1: $BD\perp AB$
+- $\widehat{ABD}=90^\circ$ (góc nội tiếp chắn nửa đường tròn)
+Bước 2: $MO\perp AB$
+- Câu 23
+Vậy $BD\parallel MO$ (cùng $\perp AB$).
 
 [HÌNH: m2t-bt9-c2]
 
 ##VD
 Chứng minh $MC\cdot MD=MA^2$.
 Bài giải:
-$\widehat{ACD}=90^\circ$ (góc nội tiếp chắn nửa đường tròn) nên $AC\perp MD$.
-Tam giác $MAD$ vuông tại $A$ (vì $MA\perp AD$) có đường cao $AC$.
-Hệ thức lượng trong tam giác vuông: $MC\cdot MD=MA^2$.
+Bước 1: $AC\perp MD$
+- $\widehat{ACD}=90^\circ$ (góc nội tiếp chắn nửa đường tròn)
+Bước 2: $MC\cdot MD=MA^2$
+- $\triangle MAD$ vuông tại $A$, $AC\perp MD$ $\Rightarrow MC\cdot MD=MA^2$ (hệ thức lượng)
 
 [HÌNH: m2t-bt9-c3]
 
 ##VD
 Chứng minh $MC\cdot MD=MH\cdot MO$.
 Bài giải:
-Tam giác $MAO$ vuông tại $A$ có đường cao $AH$ (vì $AH\perp MO$).
-Hệ thức lượng: $MH\cdot MO=MA^2$.
-Theo câu trên $MC\cdot MD=MA^2$.
+Bước 1: $MH\cdot MO=MA^2$
+- $\triangle MAO$ vuông tại $A$, $AH\perp MO$ $\Rightarrow MH\cdot MO=MA^2$ (hệ thức lượng)
+Bước 2: $MC\cdot MD=MA^2$
+- Câu 27
 Vậy $MC\cdot MD=MH\cdot MO$.
 
 [HÌNH: m2t-bt9-c4]
@@ -83,12 +92,12 @@ Vậy $MC\cdot MD=MH\cdot MO$.
 ##VD
 Chứng minh $K$ là trung điểm của $BE$.
 Bài giải:
-Gọi $N$ là giao điểm của đường thẳng $DB$ với $MA$.
-Trong tam giác $ADN$: $O$ là trung điểm của $AD$ và $OM\parallel DN$ (câu đầu) nên $M$ là trung điểm của $AN$.
-$BE\parallel AN$ (cùng vuông góc với $AD$).
-Hệ quả định lí Thales: $\dfrac{KE}{MA}=\dfrac{DK}{DM}=\dfrac{KB}{MN}$.
-Vì $MA=MN$ nên $KE=KB$.
-Vậy $K$ là trung điểm của $BE$.
+Gọi $N$ là giao điểm của $DB$ và $MA$.
+Bước 1: $MA=MN$
+- $\triangle ADN$: $OA=OD$, $OM\parallel DN$ (câu 26) $\Rightarrow MA=MN$ (đường trung bình)
+Bước 2: $KE=KB$
+- $BE\parallel AN$ (cùng $\perp AD$) $\Rightarrow\dfrac{KE}{MA}=\dfrac{DK}{DM}=\dfrac{KB}{MN}$ (Thales)
+- $MA=MN$ $\Rightarrow KE=KB$
 
 ### 7.3. Bài toán 10
 
@@ -100,10 +109,12 @@ Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $
 ##VD
 Chứng minh $MI\cdot HJ=MJ\cdot HI$.
 Bài giải:
-Tam giác $MAO$ vuông tại $A$, đường cao $AH$: $OH\cdot OM=OA^2=R^2$.
-Theo hình vẽ: $HI=R-OH$, $MI=OM-R$, $HJ=R+OH$, $MJ=OM+R$.
-Xét hiệu: $MI\cdot HJ-MJ\cdot HI=(OM-R)(R+OH)-(OM+R)(R-OH)$.
-Khai triển và rút gọn: hiệu $=2(OM\cdot OH-R^2)=0$.
+Bước 1: $OH\cdot OM=R^2$
+- $\triangle MAO$ vuông tại $A$, $AH\perp OM$ $\Rightarrow OH\cdot OM=OA^2=R^2$ (hệ thức lượng)
+Bước 2: Viết các đoạn theo $R$, $OH$, $OM$
+- $HI=R-OH$, $HJ=R+OH$, $MI=OM-R$, $MJ=OM+R$
+Bước 3: Xét hiệu
+- $MI\cdot HJ-MJ\cdot HI=(OM-R)(R+OH)-(OM+R)(R-OH)=2(OM\cdot OH-R^2)=0$
 Vậy $MI\cdot HJ=MJ\cdot HI$.
 
 ### 7.4. Bài toán 11
@@ -116,21 +127,25 @@ Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $
 ##VD
 Chứng minh $\triangle MCH\backsim\triangle MOD$.
 Bài giải:
-$\widehat{ACD}=90^\circ$ nên $AC\perp MD$; tam giác $MAD$ vuông tại $A$, đường cao $AC$: $MC\cdot MD=MA^2$.
-Tam giác $MAO$ vuông tại $A$, đường cao $AH$: $MH\cdot MO=MA^2$.
-Suy ra $MC\cdot MD=MH\cdot MO$, tức là $\dfrac{MC}{MO}=\dfrac{MH}{MD}$.
-Hai tam giác $MCH$ và $MOD$ có chung góc $M$.
-Vậy $\triangle MCH\backsim\triangle MOD$ (c.g.c).
+Bước 1: $MC\cdot MD=MA^2$
+- $\widehat{ACD}=90^\circ$ $\Rightarrow AC\perp MD$ $\Rightarrow MC\cdot MD=MA^2$ (hệ thức lượng trong $\triangle MAD$)
+Bước 2: $MH\cdot MO=MA^2$
+- $AH\perp MO$ $\Rightarrow MH\cdot MO=MA^2$ (hệ thức lượng trong $\triangle MAO$)
+Bước 3: $\triangle MCH\backsim\triangle MOD$
+- $MC\cdot MD=MH\cdot MO$ $\Rightarrow\dfrac{MC}{MO}=\dfrac{MH}{MD}$, chung $\widehat{M}$ $\Rightarrow\triangle MCH\backsim\triangle MOD$ (c.g.c)
 
 [HÌNH: m2t-bt11-c2]
 
 ##VD
 Chứng minh $HB$ là tia phân giác của $\widehat{CHD}$.
 Bài giải:
-Từ câu trên: $\widehat{MHC}=\widehat{MDO}$.
-$OH\cdot OM=OA^2=OD^2$ nên $\dfrac{OH}{OD}=\dfrac{OD}{OM}$; hai tam giác $OHD$, $ODM$ chung góc $O$ nên $\triangle OHD\backsim\triangle ODM$ (c.g.c), suy ra $\widehat{OHD}=\widehat{ODM}$.
-Do đó $\widehat{MHC}=\widehat{OHD}$.
-Mà $\widehat{MHB}=\widehat{OHB}=90^\circ$ nên $\widehat{CHB}=90^\circ-\widehat{MHC}=90^\circ-\widehat{OHD}=\widehat{BHD}$.
+Bước 1: $\widehat{MHC}=\widehat{MDO}$
+- $\triangle MCH\backsim\triangle MOD$ (câu 31)
+Bước 2: $\widehat{OHD}=\widehat{ODM}$
+- $OH\cdot OM=OA^2=OD^2$ $\Rightarrow\dfrac{OH}{OD}=\dfrac{OD}{OM}$, chung $\widehat{O}$ $\Rightarrow\triangle OHD\backsim\triangle ODM$ (c.g.c)
+Bước 3: $\widehat{CHB}=\widehat{BHD}$
+- Bước 1, 2 $\Rightarrow\widehat{MHC}=\widehat{OHD}$
+- $HB\perp MO$ $\Rightarrow\widehat{CHB}=90^\circ-\widehat{MHC}=90^\circ-\widehat{OHD}=\widehat{BHD}$
 Vậy $HB$ là tia phân giác của $\widehat{CHD}$.
 
 ### 7.5. Bài toán 12
@@ -143,11 +158,13 @@ Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $
 ##VD
 Chứng minh $DE\parallel AB$.
 Bài giải:
-Như Bài toán 11: $HB$ là tia phân giác của $\widehat{CHD}$, nên $\widehat{BHD}=\widehat{BHC}=\widehat{AHE}$ (đối đỉnh).
-Suy ra $\widehat{OHD}=90^\circ-\widehat{BHD}=90^\circ-\widehat{AHE}=\widehat{OHE}$: hai tia $HD$, $HE$ đối xứng nhau qua $OM$.
-Gọi $D'$ là điểm đối xứng của $D$ qua $OM$: $D'$ thuộc $(O)$ và thuộc tia $HE$, nên $D'$ trùng $E$.
-Do đó $DE\perp OM$.
-Mà $AB\perp OM$, vậy $DE\parallel AB$.
+Bước 1: $\widehat{OHD}=\widehat{OHE}$
+- $\widehat{BHD}=\widehat{BHC}$ (câu 32), $\widehat{BHC}=\widehat{AHE}$ (đối đỉnh)
+- $AB\perp OM$ $\Rightarrow\widehat{OHD}=90^\circ-\widehat{BHD}=90^\circ-\widehat{AHE}=\widehat{OHE}$
+Bước 2: $DE\perp OM$
+- $D'$ đối xứng với $D$ qua $OM$ $\Rightarrow D'\in(O)$, $D'\in$ tia $HE$ $\Rightarrow D'\equiv E$
+Bước 3: $DE\parallel AB$
+- $DE\perp OM$, $AB\perp OM$
 
 ### 7.6. Bài toán 13
 
@@ -159,12 +176,14 @@ Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $
 ##VD
 Chứng minh $C$ là trung điểm của $PQ$.
 Bài giải:
-Tam giác $MBD$ có $CP\parallel BD$, theo hệ quả định lí Thales: $\dfrac{CP}{BD}=\dfrac{MP}{MB}$.
-$PQ\parallel BD\parallel MH$ (vì $BD\parallel MO$), trong tam giác $BMH$: $\dfrac{MP}{MB}=\dfrac{HQ}{HB}$.
-Như Bài toán 11: $HB$ là tia phân giác của $\widehat{CHD}$, nên $\widehat{CHQ}=\widehat{DHB}$.
-$CQ\perp AB$ (vì $CQ\parallel BD$, $BD\perp AB$) nên $\widehat{CQH}=\widehat{DBH}=90^\circ$; do đó $\triangle CHQ\backsim\triangle DHB$ (g.g), suy ra $\dfrac{HQ}{HB}=\dfrac{CQ}{DB}$.
-Từ đó $\dfrac{CP}{BD}=\dfrac{MP}{MB}=\dfrac{HQ}{HB}=\dfrac{CQ}{BD}$, nên $CP=CQ$.
-Vậy $C$ là trung điểm của $PQ$.
+Bước 1: $\dfrac{CP}{BD}=\dfrac{MP}{MB}$
+- $CP\parallel BD$ $\Rightarrow\triangle MPC\backsim\triangle MBD$
+Bước 2: $\dfrac{MP}{MB}=\dfrac{HQ}{HB}$
+- $PQ\parallel BD\parallel MH$ (câu 26) $\Rightarrow\dfrac{MP}{MB}=\dfrac{HQ}{HB}$ (Thales trong $\triangle BMH$)
+Bước 3: $\dfrac{HQ}{HB}=\dfrac{CQ}{BD}$
+- $\widehat{CHQ}=\widehat{DHB}$ ($HB$ phân giác $\widehat{CHD}$, câu 32)
+- $\widehat{CQH}=\widehat{DBH}=90^\circ$ $\Rightarrow\triangle CHQ\backsim\triangle DHB$ (g.g)
+Vậy $\dfrac{CP}{BD}=\dfrac{CQ}{BD}$ $\Rightarrow CP=CQ$.
 
 ### 7.7. Bài toán 14
 
@@ -176,9 +195,14 @@ Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $
 ##VD
 Chứng minh $P$ là trung điểm của $DQ$.
 Bài giải:
-$F$ là trung điểm dây $BD$ nên $OF\perp BD$, $OP$ là đường trung trực của $BD$: $PB=PD$ và $\triangle OBP=\triangle ODP$ (c.c.c), suy ra $\widehat{ODP}=\widehat{OBP}=90^\circ$.
-Gọi $N$ là giao điểm của $OQ$ và $MD$. Hai tam giác vuông $OHQ$, $ONM$ chung góc $O$ nên đồng dạng: $ON\cdot OQ=OH\cdot OM=OA^2=OD^2$.
-Suy ra $\dfrac{OD}{ON}=\dfrac{OQ}{OD}$, chung góc $O$ nên $\triangle ODQ\backsim\triangle OND$, do đó $\widehat{ODQ}=\widehat{OND}=90^\circ$.
-$PD$ và $QD$ cùng vuông góc với $OD$ tại $D$ nên $D$, $P$, $Q$ thẳng hàng, và $DQ\parallel MA$ (cùng vuông góc với $AD$).
-$\widehat{PQB}=\widehat{MAB}$ (so le trong), $\widehat{MAB}=\widehat{MBA}=\widehat{PBQ}$ ($MA=MB$; đối đỉnh) nên tam giác $PBQ$ cân tại $P$: $PB=PQ$.
-Vậy $PD=PB=PQ$, tức là $P$ là trung điểm của $DQ$.
+Gọi $N$ là giao điểm của $OQ$ và $MD$.
+Bước 1: $PB=PD$, $\widehat{ODP}=90^\circ$
+- $FB=FD$ $\Rightarrow OF\perp BD$ $\Rightarrow OP$ là trung trực của $BD$ $\Rightarrow PB=PD$
+- $\triangle OBP=\triangle ODP$ (c.c.c) $\Rightarrow\widehat{ODP}=\widehat{OBP}=90^\circ$
+Bước 2: $\widehat{ODQ}=90^\circ$
+- $\triangle OHQ\backsim\triangle ONM$ (g.g) $\Rightarrow ON\cdot OQ=OH\cdot OM=OD^2$
+- $\Rightarrow\dfrac{OD}{ON}=\dfrac{OQ}{OD}$, chung $\widehat{O}$ $\Rightarrow\triangle ODQ\backsim\triangle OND$ $\Rightarrow\widehat{ODQ}=\widehat{OND}=90^\circ$
+Bước 3: $PB=PQ$
+- $DP\perp OD$, $DQ\perp OD$ $\Rightarrow D, P, Q$ thẳng hàng, $DQ\parallel MA$ (cùng $\perp AD$)
+- $\widehat{PQB}=\widehat{MAB}$ (so le trong) $=\widehat{MBA}$ ($MA=MB$) $=\widehat{PBQ}$ (đối đỉnh) $\Rightarrow PB=PQ$
+Vậy $PD=PB=PQ$ $\Rightarrow P$ là trung điểm của $DQ$.

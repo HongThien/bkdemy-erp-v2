@@ -88,13 +88,19 @@ const TREN_K2 = Math.min(30, K2[1] - rK2 - 10)
 //    (góc vuông, đoạn bằng nhau; điều vừa chứng minh ở câu đó tô đỏ). Hình bài (<bài>) chỉ còn để đối chiếu, sổ tay không đặt ở đề bài nữa.
 const BD = (h) => h.doan(B, D), AE = (h) => h.doan(A, E)
 const vuongDo = (p, q1, q2) => (h) => vuong(h, p, q1, q2, DO)
+// Trung điểm T của cạnh huyền pq + nối T với các đỉnh góc vuông (đỏ đứt) + đường tròn tâm T (đỏ đứt); gạch bằng nhau Tp = Tq.
+const trungTuyen = (p, q, dinh, ten) => (h) => {
+  const T = giua(p, q), r = Math.hypot(p[0] - q[0], p[1] - q[1]) / 2
+  h.duongTron(T, r, { mau: DO, dut: true }); for (const d of dinh) h.doan(T, d, { mau: DO, dut: true })
+  gach(h, p, T, 1, DO); gach(h, T, q, 1, DO); h.diem(T, ten, { mau: DO })
+}
 export const HINH_M9 = {
   // Bài toán 1: giả thiết gốc (+ OD, OE, OC xuất hiện trong câu hỏi); AD = CD, BE = CE dùng xuyên suốt.
   'm9-bt1': lop(ODOE, OCdut, tiepTuyenBang())(),
-  // Câu 1 (A, C, D, O cùng đường tròn): hai góc vuông tại A, C; đường tròn đường kính OD.
-  'm9-bt1-c1': lop(ODOE, OCdut, (h) => h.duongTron(giua(O, D), Math.hypot(O[0] - D[0], O[1] - D[1]) / 2, { mau: DO, dut: true }))(),
-  // Câu 2 (B, O, C, E): hai góc vuông tại B, C; đường tròn đường kính OE.
-  'm9-bt1-c2': lop(ODOE, OCdut, (h) => h.duongTron(giua(O, E), Math.hypot(O[0] - E[0], O[1] - E[1]) / 2, { mau: DO, dut: true }))(TREN_K2),
+  // Câu 1 (A, C, D, O cùng đường tròn — cách trung tuyến ứng với cạnh huyền, Thùy 06/12): M trung điểm OD, MA = MC = MD = MO.
+  'm9-bt1-c1': lop(ODOE, OCdut, trungTuyen(O, D, [A, C], 'M'))(),
+  // Câu 2 (B, O, C, E): N trung điểm OE, NB = NC = NE = NO.
+  'm9-bt1-c2': lop(ODOE, OCdut, trungTuyen(O, E, [B, C], 'N'))(TREN_K2),
   // Câu 3 (∠DOE = 90°): OD, OE phân giác ⇒ AD = CD, BE = CE; kết luận góc vuông tại O tô đỏ.
   'm9-bt1-c3': lop(ODOE, (h) => h.doan(O, C), tiepTuyenBang(), vuongDo(O, D, E))(),
   // Câu 4 (AD·BE = R²): △DOE vuông tại O, đường cao OC; AD = CD, BE = CE.

@@ -75,7 +75,8 @@ export const HINH_M2T = {
   // Bài toán 8: giả thiết gốc — OM cắt AB tại H, cắt (O) tại I. Nối AI (câu c nhắc tới).
   'm2t-bt8': hinh(diemI, (h) => h.doan(A, I)),
   // Bài 8 câu 1 (M, A, O, B cùng đường tròn đường kính OM).
-  'm2t-bt8-c1': hinh(diemI, tron(O, M)),
+  // (Thùy 06/12: cách trung tuyến ứng với cạnh huyền) K trung điểm OM, KA = KB = KO = KM.
+  'm2t-bt8-c1': hinh(diemI, tron(O, M), (h, ghi) => { const K = giua(O, M); h.doan(K, A, { mau: DO, dut: true }).doan(K, B, { mau: DO, dut: true }); h.diem(K, 'K', { mau: DO, huong: 90 }); ghi(K) }),
   // Câu 2 (MO ⊥ AB): MA = MB, OA = OB ⇒ MO trung trực AB; kết luận góc vuông tại H, AH = HB tô đỏ.
   'm2t-bt8-c2': hinh(diemI, (h) => { gach(h, M, A, 1); gach(h, M, B, 1); gach(h, O, A, 2); gach(h, O, B, 2); vuong(h, H, M, A, DO); gach(h, A, H, 3, DO); gach(h, H, B, 3, DO) }),
   // Câu 3 (AI phân giác ∠MAH): OA = OI, ∠OAM = 90°, AH ⊥ MO.
