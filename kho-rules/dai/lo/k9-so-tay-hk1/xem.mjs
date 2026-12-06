@@ -19,7 +19,19 @@ const loiCt = []
 const DOLA = String.fromCharCode(36)
 const esc = (s) => s.split(DOLA).map((p, i) => {
   if (i % 2 === 0) return escTho(p)
-  try { return katex.renderToString(p.replace(/\\frac(?![a-zA-Z])/g, () => '\\dfrac'), { throwOnError: true, strict: false, output: 'html' }) }
+  // \text{chữ tiếng Việt}: KaTeX tự ghép dấu (ố = o + ˆ + ˊ, dấu sắc lệch phải) ⇒ xấu (Thùy 06/12, bảng trang 15).
+  // Thay bằng mã giữ chỗ ASCII, dựng xong mới trả lại chữ thật trong <span class="vn"> (phông Times, dấu chuẩn).
+  const vn = []
+  const q = p.replace(/\\text\{([^{}]*)\}/g, (m, t) => (/[^\x00-\x7f]/.test(t) ? (vn.push(t), `\\text{VNQ${vn.length - 1}Z}`) : m))
+  try {
+    let h = katex.renderToString(q.replace(/\\frac(?![a-zA-Z])/g, () => '\\dfrac'), { throwOnError: true, strict: false, output: 'html' })
+    vn.forEach((t, k) => {
+      const ma = `VNQ${k}Z`
+      if (!h.includes(ma)) throw new Error('mã giữ chỗ chữ Việt bị KaTeX tách: ' + t)
+      h = h.split(ma).join(`<span class="vn">${escTho(t)}</span>`)
+    })
+    return h
+  }
   catch (e) { loiCt.push(p.slice(0, 70) + ' → ' + e.message.slice(0, 80)); return '<b style="color:red">' + escTho(p) + '</b>' }
 }).join('')
 
@@ -79,7 +91,7 @@ function dungLoiGiai(dong) {
   for (const l of dong) {
     const mb = l.match(/^Bước\s*(\d+)\s*:\s*(.*)$/)
     if (mb) { dongBuoc(); out += `<div class="buoc"><div class="buoc-dau"><span class="buoc-so">Bước ${mb[1]}</span><span class="buoc-ten">${esc(mb[2])}</span></div>`; trongBuoc = true; continue }
-    if (/^- /.test(l)) { if (!ul) { out += '<ul class="gach">'; ul = true } out += `<li>${tachSuyRa(l.slice(2))}</li>`; continue }
+    if (/^- /.test(l)) { if (!ul) { out += '<ul class="gach">'; ul = true } out += /\\begin\{array\}/.test(l) ? `<li class="bang">${esc(l.slice(2))}</li>` : `<li>${tachSuyRa(l.slice(2))}</li>`; continue }
     const ket = /^Vậy\s/.test(l)
     dongBuoc(); out += `<p class="${ket ? 'ket' : 'mo'}">${tachSuyRa(l)}</p>`
   }
@@ -145,7 +157,7 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .buoc-so{flex:none;font:700 12px/1 Arial,sans-serif;color:#fff;background:#1f5f8b;border-radius:4px;padding:4px 7px;letter-spacing:.02em}
 .buoc-ten{font-weight:bold;color:#1f3a5f}
 ul.gach{list-style:none;margin:2px 0 4px;padding-left:7px}ul.gach li{position:relative;margin:5px 0;padding-left:15px}
-.tiep{display:block}ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
+ul.gach li.bang::before{display:none}ul.gach li.bang{margin:6px 0}.tiep{display:block}ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
 .buoc ul.gach{padding-left:15px}
 p.mo{margin:4px 0;font-style:italic;color:#33475b}p.ket{margin:8px 0 4px;font-weight:bold;color:#1f3a5f}
 p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}
@@ -163,6 +175,8 @@ p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bol
 p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1em}
 /* Thùy 06/12: phông KaTeX (Computer Modern) bè, thấp cạnh Times ⇒ nhìn dẹt. Chữ cái + số trong công thức dùng Times như chữ thường; ký hiệu giữ phông KaTeX. */
 .katex .mathnormal{font-family:"Times New Roman",serif;font-style:italic}.katex .mord:not(.mathnormal):not(.accent),.katex .mathrm,.katex .text{font-family:"Times New Roman",serif}
+/* 	ext{…} tiếng Việt: KaTeX tách "ố" = o + dấu và tự đặt dấu theo số đo phông KaTeX ⇒ đổi phông là dấu lệch (trang 15, bảng). Giữ phông KaTeX cho chữ trong 	ext. */
+.katex .text,.katex .text .mord{font-family:KaTeX_Main,"Times New Roman",serif !important}.katex .vn{font-family:"Times New Roman",serif !important;font-style:normal;white-space:nowrap}
 </style></head><body>
 <div class="bia"><b>SỔ TAY KIẾN THỨC HỌC KÌ 1</b><span>Toán 9 · bản xem thử (chưa ghi vào hệ thống)</span></div>
 ${html}

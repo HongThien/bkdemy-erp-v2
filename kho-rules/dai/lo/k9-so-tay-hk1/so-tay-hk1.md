@@ -196,9 +196,9 @@ Dạng này có thể đi kèm yêu cầu khác, ví dụ "$A$ là ước của 
 ### 2.1. Các bước giải chung
 
 ##PP
-Lập phương trình hoặc hệ phương trình: chọn ẩn, đặt điều kiện cho ẩn, biểu diễn các đại lượng qua ẩn.
-Giải phương trình hoặc hệ phương trình vừa lập.
-Đối chiếu giá trị tìm được với điều kiện của ẩn và với thực tế, rồi kết luận.
+Bước 1: Gọi ẩn và đặt điều kiện cho ẩn.
+Bước 2: Biểu diễn các đại lượng theo ẩn, lập phương trình (hệ phương trình) theo yêu cầu của đề bài.
+Bước 3: Giải phương trình (hệ phương trình), đối chiếu điều kiện và kết luận.
 
 ### 2.2. Dạng 1: Toán năng suất
 
@@ -209,12 +209,17 @@ Tổng sản phẩm = Năng suất × Thời gian.
 ##VD
 Theo kế hoạch, trong cùng một thời gian như nhau, đội I phải làm được 810 sản phẩm, đội II phải làm được 900 sản phẩm. Thực tế, đội I đã hoàn thành trước thời hạn 3 ngày, đội II hoàn thành trước thời hạn 6 ngày. Tính số sản phẩm mỗi đội làm được trong một ngày, biết rằng mỗi ngày đội II làm được nhiều hơn đội I 4 sản phẩm.
 Bài giải:
-Gọi số sản phẩm đội I làm được trong một ngày là $x$ (sản phẩm; $x > 0$). Khi đó mỗi ngày đội II làm được $x + 4$ (sản phẩm).
-$\def\arraystretch{1.5}\begin{array}{|l|c|c|c|}\hline & \text{Tổng sản phẩm} & \text{Năng suất} & \text{Thời gian làm thực tế} \\ \hline \text{Đội I} & 810 & x & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{810}{x} \\ \hline \text{Đội II} & 900 & x + 4 & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{900}{x + 4} \\ \hline \end{array}$
-Đội I xong trước thời hạn 3 ngày nên thời hạn là $\frac{810}{x} + 3$ (ngày). Đội II xong trước thời hạn 6 ngày nên thời hạn là $\frac{900}{x + 4} + 6$ (ngày).
-Hai đội có cùng thời hạn nên ta có phương trình: $\frac{810}{x} + 3 = \frac{900}{x + 4} + 6 \Leftrightarrow \frac{270}{x} - \frac{300}{x + 4} = 1$.
-Suy ra $270(x + 4) - 300x = x(x + 4) \Leftrightarrow x^2 + 34x - 1080 = 0 \Leftrightarrow (x - 20)(x + 54) = 0$.
-$x = 20$ (thoả mãn điều kiện); $x = -54$ (loại).
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi số sản phẩm đội I làm được trong một ngày là $x$ (sản phẩm; $x > 0$).
+- Mỗi ngày đội II làm được $x + 4$ (sản phẩm).
+Bước 2: Biểu diễn các phương trình theo yêu cầu của đề bài
+- $\def\arraystretch{1.5}\begin{array}{|l|c|c|c|}\hline & \text{Tổng sản phẩm} & \text{Năng suất} & \text{Thời gian làm thực tế} \\ \hline \text{Đội I} & 810 & x & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{810}{x} \\ \hline \text{Đội II} & 900 & x + 4 & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{900}{x + 4} \\ \hline \end{array}$
+- Đội I xong trước thời hạn 3 ngày nên thời hạn là $\frac{810}{x} + 3$ (ngày).
+- Đội II xong trước thời hạn 6 ngày nên thời hạn là $\frac{900}{x + 4} + 6$ (ngày).
+- Hai đội có cùng thời hạn nên ta có phương trình: $\frac{810}{x} + 3 = \frac{900}{x + 4} + 6$.
+Bước 3: Giải phương trình và kết luận
+- $\frac{810}{x} + 3 = \frac{900}{x + 4} + 6 \Leftrightarrow \frac{270}{x} - \frac{300}{x + 4} = 1 \Leftrightarrow 270(x + 4) - 300x = x(x + 4) \Leftrightarrow x^2 + 34x - 1080 = 0 \Leftrightarrow (x - 20)(x + 54) = 0$
+- $x = 20$ (thoả mãn điều kiện); $x = -54$ (loại).
 Vậy mỗi ngày đội I làm được 20 sản phẩm, đội II làm được 24 sản phẩm.
 
 ### 2.3. Dạng 2: Toán chuyển động cùng chiều
@@ -226,13 +231,17 @@ Phương trình thường gặp: $t_{\text{chậm}} - t_{\text{nhanh}} = t_{\tex
 ##VD
 Một xe khách và một xe du lịch khởi hành cùng một lúc từ Hà Nội đi Hải Phòng. Xe du lịch có vận tốc lớn hơn vận tốc xe khách là 20 km/h, do đó đến Hải Phòng trước xe khách 25 phút. Tính vận tốc mỗi xe, biết khoảng cách giữa Hà Nội và Hải Phòng là 100 km.
 Bài giải:
-Gọi vận tốc của xe khách là $x$ (km/h; $x > 0$). Khi đó vận tốc của xe du lịch là $x + 20$ (km/h).
-$\def\arraystretch{1.5}\begin{array}{|l|c|c|c|}\hline & S \text{ (km)} & v \text{ (km/h)} & t \text{ (giờ)} \\ \hline \text{Xe khách} & 100 & x & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{100}{x} \\ \hline \text{Xe du lịch} & 100 & x + 20 & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{100}{x + 20} \\ \hline \end{array}$
-Đổi: 25 phút $= \frac{25}{60}$ giờ $= \frac{5}{12}$ giờ.
-Xe du lịch đến trước xe khách 25 phút nên ta có phương trình: $\frac{100}{x} - \frac{100}{x + 20} = \frac{5}{12}$.
-Suy ra $1200(x + 20) - 1200x = 5x(x + 20) \Leftrightarrow x^2 + 20x - 4800 = 0 \Leftrightarrow (x - 60)(x + 80) = 0$.
-$x = 60$ (thoả mãn điều kiện); $x = -80$ (loại).
-Vậy vận tốc của xe khách là 60 km/h, vận tốc của xe du lịch là $60 + 20 = 80$ (km/h).
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi vận tốc của xe khách là $x$ (km/h; $x > 0$).
+- Vận tốc của xe du lịch là $x + 20$ (km/h).
+Bước 2: Biểu diễn các phương trình theo yêu cầu của đề bài
+- $\def\arraystretch{1.5}\begin{array}{|l|c|c|c|}\hline & S \text{ (km)} & v \text{ (km/h)} & t \text{ (giờ)} \\ \hline \text{Xe khách} & 100 & x & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{100}{x} \\ \hline \text{Xe du lịch} & 100 & x + 20 & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{100}{x + 20} \\ \hline \end{array}$
+- Đổi: 25 phút $= \frac{25}{60}$ giờ $= \frac{5}{12}$ giờ.
+- Xe du lịch đến trước xe khách 25 phút nên ta có phương trình: $\frac{100}{x} - \frac{100}{x + 20} = \frac{5}{12}$.
+Bước 3: Giải phương trình và kết luận
+- $\frac{100}{x} - \frac{100}{x + 20} = \frac{5}{12} \Leftrightarrow 1200(x + 20) - 1200x = 5x(x + 20) \Leftrightarrow x^2 + 20x - 4800 = 0 \Leftrightarrow (x - 60)(x + 80) = 0$
+- $x = 60$ (thoả mãn điều kiện); $x = -80$ (loại).
+Vậy vận tốc của xe khách là 60 km/h, vận tốc của xe du lịch là 80 km/h.
 
 ### 2.4. Dạng 3: Toán chuyển động ngược chiều
 
@@ -242,14 +251,18 @@ Hai xe đi ngược chiều gặp nhau khi tổng quãng đường hai xe đã �
 ##VD
 Hai người ở hai địa điểm A và B cách nhau 3,6 km, khởi hành cùng một lúc, đi ngược chiều nhau và gặp nhau ở một điểm cách A là 2 km. Nếu cả hai cùng giữ nguyên vận tốc như trường hợp trên, nhưng người đi chậm hơn xuất phát trước người kia 6 phút thì họ sẽ gặp nhau ở chính giữa quãng đường. Tính vận tốc của mỗi người.
 Bài giải:
-Gọi vận tốc của người đi từ A và người đi từ B lần lượt là $x$; $y$ (km/phút; $x, y > 0$).
-Lần thứ nhất (khởi hành cùng lúc): người đi từ A đi được 2 km, người đi từ B đi được $3{,}6 - 2 = 1{,}6$ (km). Thời gian đi của hai người lần lượt là $\frac{2}{x}$ (phút) và $\frac{1{,}6}{y}$ (phút).
-Vì thời gian đi của hai người bằng nhau nên: $\frac{2}{x} = \frac{1{,}6}{y} \Rightarrow \frac{x}{y} = \frac{2}{1{,}6} = 1{,}25 \Rightarrow x = 1{,}25y$.
-Vì $x = 1{,}25y$ nên người đi từ A nhanh hơn, người đi từ B là người đi chậm hơn.
-Lần thứ hai: người đi từ B xuất phát trước 6 phút, hai người gặp nhau ở chính giữa quãng đường, tức là mỗi người đi được $3{,}6 : 2 = 1{,}8$ (km). Thời gian đi của hai người lần lượt là $\frac{1{,}8}{x}$ (phút) và $\frac{1{,}8}{y}$ (phút).
-Thời gian đi của người đi từ B nhiều hơn người đi từ A là 6 phút nên: $\frac{1{,}8}{y} - \frac{1{,}8}{x} = 6$.
-Thay $x = 1{,}25y$: $\frac{1{,}8}{y} - \frac{1{,}8}{1{,}25y} = 6 \Leftrightarrow \frac{1{,}8}{y} - \frac{1{,}44}{y} = 6 \Leftrightarrow \frac{0{,}36}{y} = 6 \Leftrightarrow y = 0{,}06$ (thoả mãn).
-Đổi: $0{,}06$ km/phút $= 0{,}06 \cdot 60 = 3{,}6$ (km/h). Vận tốc của người đi từ A là $1{,}25 \cdot 3{,}6 = 4{,}5$ (km/h).
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi vận tốc của người đi từ A và người đi từ B lần lượt là $x$; $y$ (km/phút; $x, y > 0$).
+Bước 2: Biểu diễn các phương trình theo yêu cầu của đề bài
+- Lần thứ nhất, người đi từ A đi được 2 km, người đi từ B đi được $3{,}6 - 2 = 1{,}6$ (km).
+- Hai người đi cùng thời gian nên: $\frac{2}{x} = \frac{1{,}6}{y} \Rightarrow x = 1{,}25y$ (1).
+- Vì $x > y$ nên người đi từ B là người đi chậm hơn.
+- Lần thứ hai, hai người gặp nhau ở chính giữa quãng đường nên mỗi người đi được $3{,}6 : 2 = 1{,}8$ (km).
+- Người đi từ B xuất phát trước 6 phút nên: $\frac{1{,}8}{y} - \frac{1{,}8}{x} = 6$ (2).
+Bước 3: Giải phương trình và kết luận
+- Thay (1) vào (2): $\frac{1{,}8}{y} - \frac{1{,}8}{1{,}25y} = 6 \Leftrightarrow \frac{0{,}36}{y} = 6 \Leftrightarrow y = 0{,}06$ (thoả mãn).
+- $y = 0{,}06$ km/phút $= 3{,}6$ km/h.
+- $x = 1{,}25 \cdot 3{,}6 = 4{,}5$ (km/h).
 Vậy vận tốc của người đi từ A là 4,5 km/h, của người đi từ B là 3,6 km/h.
 
 ### 2.5. Dạng 4: Toán chuyển động dưới nước
@@ -263,13 +276,16 @@ Vận tốc dòng nước = (Vận tốc xuôi dòng − Vận tốc ngược d�
 ##VD
 Một ca nô chạy trên sông trong 8 giờ, xuôi dòng được 81 km và ngược dòng 105 km. Một lần khác, ca nô chạy trên sông trong 4 giờ, xuôi dòng 54 km và ngược dòng 42 km. Tính vận tốc riêng của ca nô và vận tốc dòng nước (biết vận tốc riêng của ca nô và vận tốc dòng nước không đổi).
 Bài giải:
-Gọi vận tốc riêng của ca nô và vận tốc dòng nước lần lượt là $x$; $y$ (km/h; $x > y > 0$).
-Vận tốc của ca nô khi xuôi dòng là $x + y$ (km/h), khi ngược dòng là $x - y$ (km/h).
-Lần thứ nhất, ca nô chạy 8 giờ, xuôi dòng 81 km và ngược dòng 105 km nên: $\frac{81}{x + y} + \frac{105}{x - y} = 8$ (1).
-Lần thứ hai, ca nô chạy 4 giờ, xuôi dòng 54 km và ngược dòng 42 km nên: $\frac{54}{x + y} + \frac{42}{x - y} = 4$ (2).
-Đặt $u = \frac{1}{x + y}$ và $v = \frac{1}{x - y}$ ($u, v > 0$). Từ (1) và (2) ta có hệ: $\begin{cases} 81u + 105v = 8 \\ 54u + 42v = 4 \end{cases} \Leftrightarrow \begin{cases} 162u + 210v = 16 \\ 162u + 126v = 12 \end{cases}$
-Trừ từng vế: $84v = 4 \Rightarrow v = \frac{1}{21}$, từ đó $u = \frac{1}{27}$.
-Suy ra $\begin{cases} x + y = 27 \\ x - y = 21 \end{cases} \Leftrightarrow \begin{cases} x = 24 \\ y = 3 \end{cases}$ (thoả mãn).
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi vận tốc riêng của ca nô và vận tốc dòng nước lần lượt là $x$; $y$ (km/h; $x > y > 0$).
+- Vận tốc xuôi dòng là $x + y$ (km/h), vận tốc ngược dòng là $x - y$ (km/h).
+Bước 2: Biểu diễn các phương trình theo yêu cầu của đề bài
+- Lần thứ nhất chạy 8 giờ, xuôi 81 km, ngược 105 km nên: $\frac{81}{x + y} + \frac{105}{x - y} = 8$ (1).
+- Lần thứ hai chạy 4 giờ, xuôi 54 km, ngược 42 km nên: $\frac{54}{x + y} + \frac{42}{x - y} = 4$ (2).
+Bước 3: Giải phương trình và kết luận
+- Đặt $u = \frac{1}{x + y}$, $v = \frac{1}{x - y}$ ($u, v > 0$).
+- Từ (1) và (2): $\begin{cases} 81u + 105v = 8 \\ 54u + 42v = 4 \end{cases} \Leftrightarrow \begin{cases} 162u + 210v = 16 \\ 162u + 126v = 12 \end{cases} \Leftrightarrow \begin{cases} u = \frac{1}{27} \\ v = \frac{1}{21} \end{cases}$
+- Suy ra $\begin{cases} x + y = 27 \\ x - y = 21 \end{cases} \Leftrightarrow \begin{cases} x = 24 \\ y = 3 \end{cases}$ (thoả mãn).
 Vậy vận tốc riêng của ca nô là 24 km/h, vận tốc dòng nước là 3 km/h.
 
 ### 2.6. Dạng 5: Toán làm chung, làm riêng
@@ -282,12 +298,18 @@ Năng suất chung = Năng suất đội I + Năng suất đội II.
 ##VD
 Hai đội công nhân cùng làm một đoạn đường trong 24 ngày thì xong. Mỗi ngày, đội I làm được nhiều gấp rưỡi đội II. Hỏi nếu làm một mình thì mỗi đội làm xong đoạn đường đó trong bao lâu? (Giả sử năng suất của mỗi đội là không đổi.)
 Bài giải:
-Coi toàn bộ đoạn đường cần làm là 1 đơn vị công việc.
-Gọi thời gian đội II làm một mình xong đoạn đường là $x$ (ngày; $x > 24$).
-Trong một ngày, đội II làm được $\frac{1}{x}$ (đoạn đường). Vì năng suất của đội I gấp rưỡi đội II nên trong một ngày đội I làm được $1{,}5 \cdot \frac{1}{x} = \frac{3}{2x}$ (đoạn đường).
-Cả hai đội cùng làm thì sau 24 ngày xong nên trong một ngày cả hai đội làm được $\frac{1}{24}$ (đoạn đường).
-Ta có phương trình: $\frac{3}{2x} + \frac{1}{x} = \frac{1}{24} \Leftrightarrow \frac{5}{2x} = \frac{1}{24} \Leftrightarrow x = 60$ (thoả mãn).
-Trong một ngày đội I làm được $\frac{3}{2 \cdot 60} = \frac{1}{40}$ (đoạn đường) nên đội I làm một mình xong trong 40 ngày.
+Bước 1: Gọi ẩn và đặt điều kiện
+- Coi toàn bộ đoạn đường cần làm là 1 đơn vị công việc.
+- Gọi thời gian đội II làm một mình xong đoạn đường là $x$ (ngày; $x > 24$).
+Bước 2: Biểu diễn các phương trình theo yêu cầu của đề bài
+- Trong một ngày, đội II làm được $\frac{1}{x}$ (đoạn đường).
+- Năng suất đội I gấp rưỡi đội II nên trong một ngày đội I làm được $\frac{3}{2x}$ (đoạn đường).
+- Hai đội cùng làm 24 ngày thì xong nên trong một ngày cả hai đội làm được $\frac{1}{24}$ (đoạn đường).
+- Ta có phương trình: $\frac{3}{2x} + \frac{1}{x} = \frac{1}{24}$.
+Bước 3: Giải phương trình và kết luận
+- $\frac{3}{2x} + \frac{1}{x} = \frac{1}{24} \Leftrightarrow \frac{5}{2x} = \frac{1}{24} \Leftrightarrow x = 60$ (thoả mãn).
+- Trong một ngày đội I làm được $\frac{3}{2 \cdot 60} = \frac{1}{40}$ (đoạn đường).
+- Đội I làm một mình xong trong 40 ngày.
 Vậy làm một mình thì đội I xong trong 40 ngày, đội II xong trong 60 ngày.
 
 ### 2.7. Dạng 6: Toán "kế hoạch – thực tế"
@@ -298,12 +320,15 @@ Dạng này gồm các bài không thuộc dạng năng suất, chuyển động
 ##VD
 Một xí nghiệp sản xuất nước mắm dự định thu mua 120 tấn cá trong một thời gian nhất định. Nhờ đổi mới phương pháp thu mua, xí nghiệp đã mua vượt mức 6 tấn mỗi tuần. Vì vậy xí nghiệp đã hoàn thành kế hoạch sớm hơn 1 tuần và vượt mức 10 tấn cá. Tính số tấn cá mà xí nghiệp phải mua mỗi tuần theo kế hoạch.
 Bài giải:
-Trong bài này: Số tấn cá thu mua = Số tấn cá mua mỗi tuần × Số tuần.
-Gọi số tấn cá xí nghiệp phải mua mỗi tuần theo kế hoạch là $x$ (tấn; $x > 0$).
-$\def\arraystretch{1.5}\begin{array}{|l|c|c|c|}\hline & \text{Số tấn cá thu mua} & \text{Số tấn mỗi tuần} & \text{Số tuần} \\ \hline \text{Kế hoạch} & 120 & x & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{120}{x} \\ \hline \text{Thực tế} & 120 + 10 = 130 & x + 6 & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{130}{x + 6} \\ \hline \end{array}$
-Xí nghiệp hoàn thành sớm hơn 1 tuần nên ta có phương trình: $\frac{120}{x} - \frac{130}{x + 6} = 1$.
-Suy ra $120(x + 6) - 130x = x(x + 6) \Leftrightarrow x^2 + 16x - 720 = 0 \Leftrightarrow (x - 20)(x + 36) = 0$.
-$x = 20$ (thoả mãn điều kiện); $x = -36$ (loại).
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi số tấn cá xí nghiệp phải mua mỗi tuần theo kế hoạch là $x$ (tấn; $x > 0$).
+Bước 2: Biểu diễn các phương trình theo yêu cầu của đề bài
+- Số tấn cá thu mua = Số tấn cá mua mỗi tuần × Số tuần.
+- $\def\arraystretch{1.5}\begin{array}{|l|c|c|c|}\hline & \text{Số tấn cá thu mua} & \text{Số tấn mỗi tuần} & \text{Số tuần} \\ \hline \text{Kế hoạch} & 120 & x & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{120}{x} \\ \hline \text{Thực tế} & 120 + 10 = 130 & x + 6 & \rule[-3.2ex]{0pt}{7.6ex}\dfrac{130}{x + 6} \\ \hline \end{array}$
+- Xí nghiệp hoàn thành sớm hơn 1 tuần nên ta có phương trình: $\frac{120}{x} - \frac{130}{x + 6} = 1$.
+Bước 3: Giải phương trình và kết luận
+- $\frac{120}{x} - \frac{130}{x + 6} = 1 \Leftrightarrow 120(x + 6) - 130x = x(x + 6) \Leftrightarrow x^2 + 16x - 720 = 0 \Leftrightarrow (x - 20)(x + 36) = 0$
+- $x = 20$ (thoả mãn điều kiện); $x = -36$ (loại).
 Vậy theo kế hoạch, mỗi tuần xí nghiệp phải mua 20 tấn cá.
 
 ### 2.8. Dạng 7: Toán có nội dung diện tích
@@ -319,10 +344,16 @@ Tam giác vuông có hai cạnh góc vuông $a$, $b$ và cạnh huyền $c$: $a^
 ##VD
 Một thửa ruộng hình chữ nhật. Nếu tăng chiều dài thêm 2 m và chiều rộng thêm 3 m thì diện tích tăng 100 m². Nếu cùng giảm chiều dài và chiều rộng 2 m thì diện tích giảm 68 m². Tính diện tích thửa ruộng đó.
 Bài giải:
-Gọi chiều dài của thửa ruộng là $x$ (m), chiều rộng là $y$ (m), điều kiện $x > y > 2$. Diện tích ban đầu của thửa ruộng là $xy$ (m²).
-Nếu tăng chiều dài thêm 2 m và chiều rộng thêm 3 m thì diện tích tăng 100 m² nên: $(x + 2)(y + 3) = xy + 100 \Leftrightarrow xy + 3x + 2y + 6 = xy + 100 \Leftrightarrow 3x + 2y = 94$ (1).
-Nếu cùng giảm chiều dài và chiều rộng 2 m thì diện tích giảm 68 m² nên: $(x - 2)(y - 2) = xy - 68 \Leftrightarrow xy - 2x - 2y + 4 = xy - 68 \Leftrightarrow x + y = 36$ (2).
-Từ (1) và (2) ta có hệ phương trình: $\begin{cases} 3x + 2y = 94 \\ x + y = 36 \end{cases} \Leftrightarrow \begin{cases} x = 22 \\ y = 14 \end{cases}$ (thoả mãn).
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi chiều dài của thửa ruộng là $x$ (m), chiều rộng là $y$ (m), điều kiện $x > y > 2$.
+- Diện tích ban đầu của thửa ruộng là $xy$ (m²).
+Bước 2: Biểu diễn các phương trình theo yêu cầu của đề bài
+- Tăng chiều dài 2 m, chiều rộng 3 m thì diện tích tăng 100 m² nên: $(x + 2)(y + 3) = xy + 100$ (1).
+- Cùng giảm chiều dài và chiều rộng 2 m thì diện tích giảm 68 m² nên: $(x - 2)(y - 2) = xy - 68$ (2).
+Bước 3: Giải phương trình và kết luận
+- $(1) \Leftrightarrow 3x + 2y = 94$.
+- $(2) \Leftrightarrow x + y = 36$.
+- Ta có hệ: $\begin{cases} 3x + 2y = 94 \\ x + y = 36 \end{cases} \Leftrightarrow \begin{cases} x = 22 \\ y = 14 \end{cases}$ (thoả mãn).
 Vậy diện tích thửa ruộng là $22 \cdot 14 = 308$ (m²).
 
 ### 2.9. Dạng 8: Toán tìm số
@@ -333,9 +364,14 @@ Số có hai chữ số: $\overline{ab} = 10a + b$ (với $a, b \in \mathbb{N}$;
 ##VD
 Tìm số tự nhiên có hai chữ số, biết tổng hai chữ số bằng 10. Nếu đổi chỗ hai chữ số thì số mới nhỏ hơn số cũ 18 đơn vị.
 Bài giải:
-Gọi chữ số hàng chục là $x$, chữ số hàng đơn vị là $y$ ($x \in \mathbb{N}^*$; $y \in \mathbb{N}$; $x, y \le 9$).
-Tổng hai chữ số bằng 10 nên $x + y = 10$. Số mới nhỏ hơn số cũ 18 đơn vị nên $(10x + y) - (10y + x) = 18$.
-Ta có hệ phương trình: $\begin{cases} x + y = 10 \\ (10x + y) - (10y + x) = 18 \end{cases} \Leftrightarrow \begin{cases} x + y = 10 \\ x - y = 2 \end{cases} \Leftrightarrow \begin{cases} x = 6 \\ y = 4 \end{cases}$ (thoả mãn).
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi chữ số hàng chục là $x$, chữ số hàng đơn vị là $y$ ($x \in \mathbb{N}^*$; $y \in \mathbb{N}$; $x, y \le 9$).
+Bước 2: Biểu diễn các phương trình theo yêu cầu của đề bài
+- Tổng hai chữ số bằng 10 nên: $x + y = 10$ (1).
+- Số mới nhỏ hơn số cũ 18 đơn vị nên: $(10x + y) - (10y + x) = 18$ (2).
+Bước 3: Giải phương trình và kết luận
+- $(2) \Leftrightarrow x - y = 2$.
+- Ta có hệ: $\begin{cases} x + y = 10 \\ x - y = 2 \end{cases} \Leftrightarrow \begin{cases} x = 6 \\ y = 4 \end{cases}$ (thoả mãn).
 Vậy số cần tìm là 64.
 
 ### 2.10. Dạng 9: Toán phần trăm (lãi suất, tăng giá – giảm giá)
@@ -347,12 +383,17 @@ Tổng số tiền thu về = Vốn gốc + Tiền lãi $= K \cdot (1 + r)$.
 ##VD
 Bác Phương chia số tiền 800 triệu đồng của mình cho hai khoản đầu tư. Sau một năm, tổng số tiền lãi thu được là 54 triệu đồng. Lãi suất cho khoản đầu tư thứ nhất là 6%/năm và khoản đầu tư thứ hai là 8%/năm. Tính số tiền bác Phương đầu tư cho mỗi khoản.
 Bài giải:
-Gọi số tiền bác Phương đầu tư cho khoản thứ nhất là $x$ (triệu đồng) và khoản thứ hai là $y$ (triệu đồng). Điều kiện: $0 < x, y < 800$.
-Tổng số tiền đầu tư cho hai khoản là 800 triệu đồng nên: $x + y = 800$ (1).
-Sau một năm, tiền lãi từ khoản thứ nhất là $6\% \cdot x = 0{,}06x$ (triệu đồng), từ khoản thứ hai là $8\% \cdot y = 0{,}08y$ (triệu đồng).
-Tổng số tiền lãi thu được là 54 triệu đồng nên: $0{,}06x + 0{,}08y = 54$ (2).
-Từ (1) có $y = 800 - x$. Thay vào (2): $0{,}06x + 0{,}08(800 - x) = 54 \Leftrightarrow 0{,}06x + 64 - 0{,}08x = 54 \Leftrightarrow -0{,}02x = -10 \Leftrightarrow x = 500$ (thoả mãn).
-Suy ra $y = 800 - 500 = 300$ (thoả mãn).
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi số tiền bác Phương đầu tư cho khoản thứ nhất là $x$ (triệu đồng), khoản thứ hai là $y$ (triệu đồng).
+- Điều kiện: $0 < x, y < 800$.
+Bước 2: Biểu diễn các phương trình theo yêu cầu của đề bài
+- Tổng số tiền đầu tư là 800 triệu đồng nên: $x + y = 800$ (1).
+- Tiền lãi khoản thứ nhất là $0{,}06x$ (triệu đồng), khoản thứ hai là $0{,}08y$ (triệu đồng).
+- Tổng tiền lãi là 54 triệu đồng nên: $0{,}06x + 0{,}08y = 54$ (2).
+Bước 3: Giải phương trình và kết luận
+- Từ (1): $y = 800 - x$.
+- Thay vào (2): $0{,}06x + 0{,}08(800 - x) = 54 \Leftrightarrow -0{,}02x = -10 \Leftrightarrow x = 500$ (thoả mãn).
+- $y = 800 - 500 = 300$ (thoả mãn).
 Vậy bác Phương đầu tư khoản thứ nhất 500 triệu đồng, khoản thứ hai 300 triệu đồng.
 
 # PHẦN 3. GIẢI BÀI TOÁN BẰNG CÁCH LẬP BẤT PHƯƠNG TRÌNH
