@@ -1,0 +1,1028 @@
+[
+ {
+  "id": "A21-01",
+  "dang": "NDB03021",
+  "mau": "nb_tg_chu_vi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác EGH có chu vi 23 cm, cạnh EG dài 8 cm, cạnh GH dài 7 cm và tam giác không có góc vuông. Hỏi tam giác EGH là tam giác gì?",
+  "dap_an": "Tam giác cân tại $E$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết chu vi và hai cạnh thì tìm được cạnh thứ ba; có đủ ba cạnh thì so sánh độ dài ba cạnh và xét góc vuông để gọi tên tam giác.\n\n**Bước 1.** Lấy chu vi trừ đi tổng hai cạnh EG và GH để được cạnh HE.\n\n**Bước 2.** So sánh độ dài ba cạnh EG, GH, HE: có hai cạnh nào bằng nhau không, ba cạnh có bằng nhau không.\n\n**Bước 3.** Đề cho tam giác không có góc vuông; đối chiếu định nghĩa để gọi tên tam giác.\n\n**Chú ý:** Tam giác cân có hai cạnh bằng nhau; hai cạnh bằng nhau ở đây là EG và HE, chung đỉnh E, nên tam giác cân tại E.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài cạnh HE là: $23-(8+7)=8\\,(cm)$\n\nTam giác EGH có hai cạnh EG và HE cùng dài 8 cm, cạnh còn lại dài 7 cm.\n\nVậy tam giác EGH là tam giác cân tại E.\n\nĐáp số: Tam giác cân tại $E$.",
+  "hinh": null
+ },
+ {
+  "id": "A21-02",
+  "dang": "NDB03021",
+  "mau": "nb_tg_chu_vi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác HIK có chu vi 43,5 cm, cạnh IK dài 14,5 cm, hai cạnh còn lại HI và HK dài bằng nhau. Hỏi tam giác HIK là tam giác gì?",
+  "dap_an": "Tam giác đều",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai cạnh HI và HK dài bằng nhau nên lấy chu vi trừ cạnh IK rồi chia đôi là được độ dài mỗi cạnh; sau đó so với cạnh IK để biết tam giác có hai hay ba cạnh bằng nhau.\n\n**Bước 1.** Tìm tổng hai cạnh HI và HK: lấy chu vi trừ đi cạnh IK.\n\n**Bước 2.** Hai cạnh này bằng nhau nên mỗi cạnh bằng tổng chia cho 2.\n\n**Bước 3.** So sánh độ dài mỗi cạnh vừa tìm với cạnh IK rồi đối chiếu định nghĩa tam giác cân, tam giác đều.\n\n**Chú ý:** Tam giác đều cũng là tam giác cân, nhưng khi ba cạnh bằng nhau thì gọi đúng tên là tam giác đều.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTổng độ dài hai cạnh HI và HK là: $43,5-14,5=29\\,(cm)$\n\nĐộ dài mỗi cạnh HI, HK là: $29:2=14,5\\,(cm)$\n\nBa cạnh HI, HK, IK cùng dài 14,5 cm.\n\nVậy tam giác HIK là tam giác đều.\n\nĐáp số: Tam giác đều.",
+  "hinh": null
+ },
+ {
+  "id": "A21-03",
+  "dang": "NDB03021",
+  "mau": "nb_tg_chu_vi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác EGH có chu vi 36 m, cạnh EG dài 13 m, cạnh GH dài 11 m và tam giác không có góc vuông. Hỏi tam giác EGH là tam giác gì?",
+  "dap_an": "Tam giác thường",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết chu vi và hai cạnh thì tìm được cạnh thứ ba; có đủ ba cạnh thì so sánh độ dài ba cạnh và xét góc vuông để gọi tên tam giác.\n\n**Bước 1.** Lấy chu vi trừ đi tổng hai cạnh EG và GH để được cạnh HE.\n\n**Bước 2.** So sánh độ dài ba cạnh EG, GH, HE: có hai cạnh nào bằng nhau không, ba cạnh có bằng nhau không.\n\n**Bước 3.** Đề cho tam giác không có góc vuông; đối chiếu định nghĩa để gọi tên tam giác.\n\n**Chú ý:** Chỉ kết luận \"cân\" khi có hai cạnh bằng nhau thật sự theo số đo; ở đây ba cạnh dài khác nhau.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài cạnh HE là: $36-(13+11)=12\\,(m)$\n\nBa cạnh EG, GH, HE dài lần lượt 13 m, 11 m, 12 m, không có hai cạnh nào bằng nhau; tam giác lại không có góc vuông.\n\nVậy tam giác EGH là tam giác thường.\n\nĐáp số: Tam giác thường.",
+  "hinh": null
+ },
+ {
+  "id": "A21-04",
+  "dang": "NDB03021",
+  "mau": "nb_tg_chu_vi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác EGH có chu vi 29 m, cạnh GH dài 8 m, hai cạnh còn lại EG và EH dài bằng nhau. Hỏi tam giác EGH là tam giác gì?",
+  "dap_an": "Tam giác cân tại $E$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai cạnh EG và EH dài bằng nhau nên lấy chu vi trừ cạnh GH rồi chia đôi là được độ dài mỗi cạnh; sau đó so với cạnh GH để biết tam giác có hai hay ba cạnh bằng nhau.\n\n**Bước 1.** Tìm tổng hai cạnh EG và EH: lấy chu vi trừ đi cạnh GH.\n\n**Bước 2.** Hai cạnh này bằng nhau nên mỗi cạnh bằng tổng chia cho 2.\n\n**Bước 3.** So sánh độ dài mỗi cạnh vừa tìm với cạnh GH rồi đối chiếu định nghĩa tam giác cân, tam giác đều.\n\n**Chú ý:** Tam giác cân tại E vì E là đỉnh chung của hai cạnh bằng nhau EG và EH; cạnh GH khác hai cạnh kia nên không phải tam giác đều.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTổng độ dài hai cạnh EG và EH là: $29-8=21\\,(m)$\n\nĐộ dài mỗi cạnh EG, EH là: $21:2=10,5\\,(m)$\n\nTam giác EGH có hai cạnh EG và EH cùng dài 10,5 m, cạnh GH dài 8 m.\n\nVậy tam giác EGH là tam giác cân tại E.\n\nĐáp số: Tam giác cân tại $E$.",
+  "hinh": null
+ },
+ {
+  "id": "A21-05",
+  "dang": "NDB03021",
+  "mau": "nb_tg_vuong",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác KPQ vuông tại Q, tổng độ dài hai cạnh góc vuông KQ và PQ là 30 cm và hai cạnh này dài bằng nhau.\na) Tam giác KPQ thuộc những loại tam giác nào?\nb) Đường cao hạ từ P xuống cạnh KQ là đoạn nào? Đường cao đó dài bao nhiêu xăng-ti-mét?",
+  "dap_an": "a) tam giác vuông cân; b) đoạn $PQ$, dài $15$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác vuông tại Q thì hai cạnh KQ, PQ là hai cạnh góc vuông, vuông góc với nhau tại Q; vì vậy mỗi cạnh góc vuông là đường cao ứng với cạnh góc vuông còn lại.\n\n**Bước 1.** Hai cạnh góc vuông bằng nhau nên mỗi cạnh bằng tổng chia cho 2.\n\n**Bước 2.** Tam giác có góc vuông ở Q nên là tam giác vuông; so sánh hai cạnh góc vuông để xem có còn là tam giác cân không.\n\n**Bước 3.** Cạnh PQ vuông góc với cạnh KQ tại Q nên PQ là đường cao hạ từ P xuống KQ; độ dài đường cao bằng độ dài cạnh PQ.\n\n**Chú ý:** Một tam giác có thể mang hai tên cùng lúc: vừa vuông vừa cân thì gọi là tam giác vuông cân.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Độ dài mỗi cạnh góc vuông KQ, PQ là: $30:2=15\\,(cm)$\n\nTam giác KPQ có góc vuông ở đỉnh Q nên là tam giác vuông.\n\nHai cạnh góc vuông KQ và PQ cùng dài 15 cm nên tam giác KPQ còn là tam giác cân.\n\nVậy tam giác KPQ là tam giác vuông cân.\n\nb) Cạnh PQ vuông góc với cạnh KQ tại Q nên đoạn PQ là đường cao hạ từ P xuống cạnh KQ.\n\nVậy đường cao hạ từ P xuống cạnh KQ là đoạn PQ, dài 15 cm.\n\nĐáp số: a) tam giác vuông cân; b) đoạn $PQ$, dài $15$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A21-06",
+  "dang": "NDB03021",
+  "mau": "nb_tg_vuong",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác DEG vuông tại E có cạnh DE dài 8 dm, cạnh EG ngắn hơn cạnh DE 2 dm.\na) Tam giác DEG thuộc những loại tam giác nào?\nb) Đường cao hạ từ D xuống cạnh EG là đoạn nào? Đường cao đó dài bao nhiêu đề-xi-mét?",
+  "dap_an": "a) tam giác vuông; b) đoạn $DE$, dài $8$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác vuông tại E thì hai cạnh DE, EG là hai cạnh góc vuông, vuông góc với nhau tại E; vì vậy mỗi cạnh góc vuông là đường cao ứng với cạnh góc vuông còn lại.\n\n**Bước 1.** Tìm độ dài cạnh EG từ cạnh DE.\n\n**Bước 2.** Tam giác có góc vuông ở E nên là tam giác vuông; so sánh hai cạnh góc vuông để xem có còn là tam giác cân không.\n\n**Bước 3.** Cạnh DE vuông góc với cạnh EG tại E nên DE là đường cao hạ từ D xuống EG; độ dài đường cao bằng độ dài cạnh DE.\n\n**Chú ý:** Hai cạnh góc vuông dài khác nhau nên tam giác DEG chỉ là tam giác vuông, không phải tam giác vuông cân.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Độ dài cạnh EG là: $8-2=6\\,(dm)$\n\nTam giác DEG có góc vuông ở đỉnh E nên là tam giác vuông.\n\nHai cạnh góc vuông DE (8 dm) và EG (6 dm) không bằng nhau nên tam giác DEG không phải tam giác vuông cân.\n\nVậy tam giác DEG là tam giác vuông.\n\nb) Cạnh DE vuông góc với cạnh EG tại E nên đoạn DE là đường cao hạ từ D xuống cạnh EG.\n\nVậy đường cao hạ từ D xuống cạnh EG là đoạn DE, dài 8 dm.\n\nĐáp số: a) tam giác vuông; b) đoạn $DE$, dài $8$ dm.",
+  "hinh": null
+ },
+ {
+  "id": "A21-07",
+  "dang": "NDB03021",
+  "mau": "nb_tg_vuong",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác MNP vuông tại N có cạnh MN dài 12 cm, cạnh NP bằng $\\dfrac{2}{3}$ cạnh MN.\na) Tam giác MNP thuộc những loại tam giác nào?\nb) Đường cao hạ từ M xuống cạnh NP là đoạn nào? Đường cao đó dài bao nhiêu xăng-ti-mét?",
+  "dap_an": "a) tam giác vuông; b) đoạn $MN$, dài $12$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác vuông tại N thì hai cạnh MN, NP là hai cạnh góc vuông, vuông góc với nhau tại N; vì vậy mỗi cạnh góc vuông là đường cao ứng với cạnh góc vuông còn lại.\n\n**Bước 1.** Tìm độ dài cạnh NP từ cạnh MN.\n\n**Bước 2.** Tam giác có góc vuông ở N nên là tam giác vuông; so sánh hai cạnh góc vuông để xem có còn là tam giác cân không.\n\n**Bước 3.** Cạnh MN vuông góc với cạnh NP tại N nên MN là đường cao hạ từ M xuống NP; độ dài đường cao bằng độ dài cạnh MN.\n\n**Chú ý:** Hai cạnh góc vuông dài khác nhau nên tam giác MNP chỉ là tam giác vuông, không phải tam giác vuông cân.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Độ dài cạnh NP là: $12\\times \\dfrac{2}{3}=8\\,(cm)$\n\nTam giác MNP có góc vuông ở đỉnh N nên là tam giác vuông.\n\nHai cạnh góc vuông MN (12 cm) và NP (8 cm) không bằng nhau nên tam giác MNP không phải tam giác vuông cân.\n\nVậy tam giác MNP là tam giác vuông.\n\nb) Cạnh MN vuông góc với cạnh NP tại N nên đoạn MN là đường cao hạ từ M xuống cạnh NP.\n\nVậy đường cao hạ từ M xuống cạnh NP là đoạn MN, dài 12 cm.\n\nĐáp số: a) tam giác vuông; b) đoạn $MN$, dài $12$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A21-08",
+  "dang": "NDB03021",
+  "mau": "nb_tg_vuong",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Tam giác HIK vuông tại H, tổng độ dài hai cạnh góc vuông HI và HK là 18 cm và hai cạnh này dài bằng nhau.\na) Tam giác HIK thuộc những loại tam giác nào?\nb) Đường cao hạ từ I xuống cạnh HK là đoạn nào? Đường cao đó dài bao nhiêu xăng-ti-mét?",
+  "dap_an": "a) tam giác vuông cân; b) đoạn $IH$, dài $9$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác vuông tại H thì hai cạnh HI, HK là hai cạnh góc vuông, vuông góc với nhau tại H; vì vậy mỗi cạnh góc vuông là đường cao ứng với cạnh góc vuông còn lại.\n\n**Bước 1.** Hai cạnh góc vuông bằng nhau nên mỗi cạnh bằng tổng chia cho 2.\n\n**Bước 2.** Tam giác có góc vuông ở H nên là tam giác vuông; so sánh hai cạnh góc vuông để xem có còn là tam giác cân không.\n\n**Bước 3.** Cạnh IH vuông góc với cạnh HK tại H nên IH là đường cao hạ từ I xuống HK; độ dài đường cao bằng độ dài cạnh HI.\n\n**Chú ý:** Một tam giác có thể mang hai tên cùng lúc: vừa vuông vừa cân thì gọi là tam giác vuông cân.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Độ dài mỗi cạnh góc vuông HI, HK là: $18:2=9\\,(cm)$\n\nTam giác HIK có góc vuông ở đỉnh H nên là tam giác vuông.\n\nHai cạnh góc vuông HI và HK cùng dài 9 cm nên tam giác HIK còn là tam giác cân.\n\nVậy tam giác HIK là tam giác vuông cân.\n\nb) Cạnh HI vuông góc với cạnh HK tại H nên đoạn IH là đường cao hạ từ I xuống cạnh HK.\n\nVậy đường cao hạ từ I xuống cạnh HK là đoạn IH, dài 9 cm.\n\nĐáp số: a) tam giác vuông cân; b) đoạn $IH$, dài $9$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A21-09",
+  "dang": "NDB03021",
+  "mau": "nb_th_chu_vi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Hình thang MNPQ có hai đáy MN và PQ, chu vi 29 m. Biết đáy MN dài 4 m, đáy PQ dài 9 m, cạnh bên MQ dài 8 m và không có cạnh bên nào vuông góc với hai đáy. Hỏi hình thang MNPQ là hình thang gì?",
+  "dap_an": "Hình thang cân",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chu vi hình thang là tổng bốn cạnh, nên lấy chu vi trừ ba cạnh đã biết thì được cạnh bên NP; rồi so sánh hai cạnh bên và xét cạnh bên có vuông góc với đáy không.\n\n**Bước 1.** Tính cạnh bên NP: lấy chu vi trừ đi tổng hai đáy và cạnh bên MQ.\n\n**Bước 2.** So sánh hai cạnh bên MQ và NP.\n\n**Bước 3.** Đề cho không có cạnh bên nào vuông góc với hai đáy; đối chiếu định nghĩa hình thang cân, hình thang vuông để gọi tên.\n\n**Chú ý:** Hình thang cân là hình thang có hai CẠNH BÊN bằng nhau (không phải hai đáy bằng nhau).\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài cạnh bên NP là: $29-(4+9+8)=8\\,(m)$\n\nHai cạnh bên MQ và NP cùng dài 8 m.\n\nVậy hình thang MNPQ là hình thang cân.\n\nĐáp số: Hình thang cân.",
+  "hinh": null
+ },
+ {
+  "id": "A21-10",
+  "dang": "NDB03021",
+  "mau": "nb_th_chu_vi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Hình thang IKMN có hai đáy IK và MN, chu vi 43,5 m. Biết đáy IK dài 7 m, đáy MN dài 18 m, cạnh bên IN dài 4,5 m và không có cạnh bên nào vuông góc với hai đáy. Hỏi hình thang IKMN là hình thang gì?",
+  "dap_an": "Hình thang thường",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chu vi hình thang là tổng bốn cạnh, nên lấy chu vi trừ ba cạnh đã biết thì được cạnh bên KM; rồi so sánh hai cạnh bên và xét cạnh bên có vuông góc với đáy không.\n\n**Bước 1.** Tính cạnh bên KM: lấy chu vi trừ đi tổng hai đáy và cạnh bên IN.\n\n**Bước 2.** So sánh hai cạnh bên IN và KM.\n\n**Bước 3.** Đề cho không có cạnh bên nào vuông góc với hai đáy; đối chiếu định nghĩa hình thang cân, hình thang vuông để gọi tên.\n\n**Chú ý:** Hình thang chỉ gọi là cân khi hai cạnh bên bằng nhau, gọi là vuông khi có một cạnh bên vuông góc với hai đáy; không có điều nào thì là hình thang thường.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài cạnh bên KM là: $43,5-(7+18+4,5)=14\\,(m)$\n\nHai cạnh bên IN (4,5 m) và KM (14 m) không bằng nhau, và không có cạnh bên nào vuông góc với hai đáy.\n\nVậy hình thang IKMN là hình thang thường.\n\nĐáp số: Hình thang thường.",
+  "hinh": null
+ },
+ {
+  "id": "A21-11",
+  "dang": "NDB03021",
+  "mau": "nb_th_chu_vi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Hình thang ABCD có hai đáy AB và CD, chu vi 60 m. Biết đáy AB dài 13 m, đáy CD dài 25 m, cạnh bên AD dài 11 m và không có cạnh bên nào vuông góc với hai đáy. Hỏi hình thang ABCD là hình thang gì?",
+  "dap_an": "Hình thang cân",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chu vi hình thang là tổng bốn cạnh, nên lấy chu vi trừ ba cạnh đã biết thì được cạnh bên BC; rồi so sánh hai cạnh bên và xét cạnh bên có vuông góc với đáy không.\n\n**Bước 1.** Tính cạnh bên BC: lấy chu vi trừ đi tổng hai đáy và cạnh bên AD.\n\n**Bước 2.** So sánh hai cạnh bên AD và BC.\n\n**Bước 3.** Đề cho không có cạnh bên nào vuông góc với hai đáy; đối chiếu định nghĩa hình thang cân, hình thang vuông để gọi tên.\n\n**Chú ý:** Hình thang cân là hình thang có hai CẠNH BÊN bằng nhau (không phải hai đáy bằng nhau).\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài cạnh bên BC là: $60-(13+25+11)=11\\,(m)$\n\nHai cạnh bên AD và BC cùng dài 11 m.\n\nVậy hình thang ABCD là hình thang cân.\n\nĐáp số: Hình thang cân.",
+  "hinh": null
+ },
+ {
+  "id": "A21-12",
+  "dang": "NDB03021",
+  "mau": "nb_th_chu_vi",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Hình thang DEGH có hai đáy DE và GH, chu vi 30,5 cm. Biết đáy DE dài 9 cm, đáy GH dài 13 cm, cạnh bên DH dài 4,5 cm và không có cạnh bên nào vuông góc với hai đáy. Hỏi hình thang DEGH là hình thang gì?",
+  "dap_an": "Hình thang thường",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chu vi hình thang là tổng bốn cạnh, nên lấy chu vi trừ ba cạnh đã biết thì được cạnh bên EG; rồi so sánh hai cạnh bên và xét cạnh bên có vuông góc với đáy không.\n\n**Bước 1.** Tính cạnh bên EG: lấy chu vi trừ đi tổng hai đáy và cạnh bên DH.\n\n**Bước 2.** So sánh hai cạnh bên DH và EG.\n\n**Bước 3.** Đề cho không có cạnh bên nào vuông góc với hai đáy; đối chiếu định nghĩa hình thang cân, hình thang vuông để gọi tên.\n\n**Chú ý:** Hình thang chỉ gọi là cân khi hai cạnh bên bằng nhau, gọi là vuông khi có một cạnh bên vuông góc với hai đáy; không có điều nào thì là hình thang thường.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài cạnh bên EG là: $30,5-(9+13+4,5)=4\\,(cm)$\n\nHai cạnh bên DH (4,5 cm) và EG (4 cm) không bằng nhau, và không có cạnh bên nào vuông góc với hai đáy.\n\nVậy hình thang DEGH là hình thang thường.\n\nĐáp số: Hình thang thường.",
+  "hinh": null
+ },
+ {
+  "id": "A21-13",
+  "dang": "NDB03021",
+  "mau": "nb_th_vuong",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Hình thang ABCD có hai đáy AB và CD, cạnh bên BC vuông góc với hai đáy. Biết đáy AB dài 8 cm, đáy CD dài 12 cm và cạnh BC dài bằng trung bình cộng độ dài hai đáy.\na) Hình thang ABCD là hình thang gì?\nb) Chiều cao của hình thang ABCD dài bao nhiêu xăng-ti-mét?",
+  "dap_an": "a) hình thang vuông; b) $10$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình thang có một cạnh bên vuông góc với hai đáy là hình thang vuông; cạnh bên đó cũng chính là chiều cao của hình thang.\n\n**Bước 1.** Đề cho cạnh bên BC vuông góc với hai đáy nên hình thang ABCD là hình thang vuông.\n\n**Bước 2.** Cạnh BC vuông góc với hai đáy nên BC chính là chiều cao của hình thang.\n\n**Bước 3.** Tính độ dài cạnh BC từ dữ kiện đề cho về hai đáy.\n\n**Chú ý:** Chiều cao của hình thang vuông là cạnh bên vuông góc với đáy, không phải cạnh bên còn lại (cạnh nghiêng).\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Hình thang ABCD có cạnh bên BC vuông góc với hai đáy nên là hình thang vuông.\n\nb) Cạnh BC vuông góc với hai đáy nên BC chính là chiều cao của hình thang ABCD.\n\nChiều cao của hình thang ABCD (độ dài cạnh BC) là: $(8+12):2=10\\,(cm)$\n\nĐáp số: a) hình thang vuông; b) $10$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A21-14",
+  "dang": "NDB03021",
+  "mau": "nb_th_vuong",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Hình thang EGHK có hai đáy EG và HK, cạnh bên EK vuông góc với hai đáy. Biết đáy EG dài 10 dm, đáy HK dài 17 dm và cạnh EK dài bằng $\\dfrac{2}{3}$ tổng độ dài hai đáy.\na) Hình thang EGHK là hình thang gì?\nb) Chiều cao của hình thang EGHK dài bao nhiêu đề-xi-mét?",
+  "dap_an": "a) hình thang vuông; b) $18$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình thang có một cạnh bên vuông góc với hai đáy là hình thang vuông; cạnh bên đó cũng chính là chiều cao của hình thang.\n\n**Bước 1.** Đề cho cạnh bên EK vuông góc với hai đáy nên hình thang EGHK là hình thang vuông.\n\n**Bước 2.** Cạnh EK vuông góc với hai đáy nên EK chính là chiều cao của hình thang.\n\n**Bước 3.** Tính độ dài cạnh EK từ dữ kiện đề cho về hai đáy.\n\n**Chú ý:** Chiều cao của hình thang vuông là cạnh bên vuông góc với đáy, không phải cạnh bên còn lại (cạnh nghiêng).\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Hình thang EGHK có cạnh bên EK vuông góc với hai đáy nên là hình thang vuông.\n\nb) Cạnh EK vuông góc với hai đáy nên EK chính là chiều cao của hình thang EGHK.\n\nChiều cao của hình thang EGHK (độ dài cạnh EK) là: $(10+17)\\times \\dfrac{2}{3}=18\\,(dm)$\n\nĐáp số: a) hình thang vuông; b) $18$ dm.",
+  "hinh": null
+ },
+ {
+  "id": "A21-15",
+  "dang": "NDB03021",
+  "mau": "nb_th_vuong",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Hình thang EGHK có hai đáy EG và HK, cạnh bên GH vuông góc với hai đáy. Biết đáy EG dài 6 cm, đáy HK dài 12 cm và cạnh GH ngắn hơn tổng hai đáy 12 cm.\na) Hình thang EGHK là hình thang gì?\nb) Chiều cao của hình thang EGHK dài bao nhiêu xăng-ti-mét?",
+  "dap_an": "a) hình thang vuông; b) $6$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình thang có một cạnh bên vuông góc với hai đáy là hình thang vuông; cạnh bên đó cũng chính là chiều cao của hình thang.\n\n**Bước 1.** Đề cho cạnh bên GH vuông góc với hai đáy nên hình thang EGHK là hình thang vuông.\n\n**Bước 2.** Cạnh GH vuông góc với hai đáy nên GH chính là chiều cao của hình thang.\n\n**Bước 3.** Tính độ dài cạnh GH từ dữ kiện đề cho về hai đáy.\n\n**Chú ý:** Chiều cao của hình thang vuông là cạnh bên vuông góc với đáy, không phải cạnh bên còn lại (cạnh nghiêng).\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Hình thang EGHK có cạnh bên GH vuông góc với hai đáy nên là hình thang vuông.\n\nb) Cạnh GH vuông góc với hai đáy nên GH chính là chiều cao của hình thang EGHK.\n\nChiều cao của hình thang EGHK (độ dài cạnh GH) là: $6+12-12=6\\,(cm)$\n\nĐáp số: a) hình thang vuông; b) $6$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A22-01",
+  "dang": "NDB03022",
+  "mau": "dt_tg_tong_hieu",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm bảng quảng cáo hình tam giác có tổng độ dài cạnh đáy và chiều cao tương ứng là 53 m, cạnh đáy dài hơn chiều cao 3 m. Tính diện tích tấm bảng quảng cáo đó.",
+  "dap_an": "$350\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết tổng (53 m) và hiệu (3 m) của cạnh đáy và chiều cao nên đây là bài tổng – hiệu: tìm hai số trước rồi mới tính diện tích.\n\n**Bước 1.** Xác định số bé: chiều cao ngắn hơn cạnh đáy 3 m.\n\n**Bước 2.** Tìm số bé: lấy tổng trừ hiệu rồi chia cho 2.\n\n**Bước 3.** Tìm số lớn: lấy số bé cộng với hiệu.\n\n**Bước 4.** Tính diện tích: cạnh đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Tổng 53 m chưa phải cạnh đáy; phải tách được cạnh đáy và chiều cao rồi mới dùng công thức diện tích.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTa có sơ đồ:\n\n(Chiều cao 1 đoạn; Cạnh đáy 1 đoạn và 3 m; tổng 53 m)\n\nChiều cao của tấm bảng quảng cáo là: $(53-3):2=25\\,(m)$\n\nCạnh đáy của tấm bảng quảng cáo là: $25+3=28\\,(m)$\n\nDiện tích tấm bảng quảng cáo là: $28\\times 25:2=350\\,(m^2)$\n\nĐáp số: $350\\,m^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 25,
+   "hang": [
+    {
+     "nhan": "Chiều cao",
+     "phan": 1
+    },
+    {
+     "nhan": "Cạnh đáy",
+     "phan": 1,
+     "them": "3 m"
+    }
+   ],
+   "tong": "53 m",
+   "dau_hoi": [
+    "Chiều cao",
+    "Cạnh đáy"
+   ]
+  }
+ },
+ {
+  "id": "A22-02",
+  "dang": "NDB03022",
+  "mau": "dt_tg_tong_hieu",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một lá cờ hình tam giác có tổng độ dài cạnh đáy và chiều cao tương ứng là 22 dm, cạnh đáy ngắn hơn chiều cao 2 dm. Tính diện tích lá cờ đó.",
+  "dap_an": "$60\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết tổng (22 dm) và hiệu (2 dm) của cạnh đáy và chiều cao nên đây là bài tổng – hiệu: tìm hai số trước rồi mới tính diện tích.\n\n**Bước 1.** Xác định số bé: cạnh đáy ngắn hơn chiều cao 2 dm.\n\n**Bước 2.** Tìm số bé: lấy tổng trừ hiệu rồi chia cho 2.\n\n**Bước 3.** Tìm số lớn: lấy số bé cộng với hiệu.\n\n**Bước 4.** Tính diện tích: cạnh đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Tổng 22 dm chưa phải cạnh đáy; phải tách được cạnh đáy và chiều cao rồi mới dùng công thức diện tích.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTa có sơ đồ:\n\n(Cạnh đáy 1 đoạn; Chiều cao 1 đoạn và 2 dm; tổng 22 dm)\n\nCạnh đáy của lá cờ là: $(22-2):2=10\\,(dm)$\n\nChiều cao của lá cờ là: $10+2=12\\,(dm)$\n\nDiện tích lá cờ là: $10\\times 12:2=60\\,(dm^2)$\n\nĐáp số: $60\\,dm^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 10,
+   "hang": [
+    {
+     "nhan": "Cạnh đáy",
+     "phan": 1
+    },
+    {
+     "nhan": "Chiều cao",
+     "phan": 1,
+     "them": "2 dm"
+    }
+   ],
+   "tong": "22 dm",
+   "dau_hoi": [
+    "Cạnh đáy",
+    "Chiều cao"
+   ]
+  }
+ },
+ {
+  "id": "A22-03",
+  "dang": "NDB03022",
+  "mau": "dt_tg_tong_hieu",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một miếng bìa hình tam giác có tổng độ dài cạnh đáy và chiều cao tương ứng là 67 cm, cạnh đáy dài hơn chiều cao 13 cm. Tính diện tích miếng bìa đó.",
+  "dap_an": "$540\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết tổng (67 cm) và hiệu (13 cm) của cạnh đáy và chiều cao nên đây là bài tổng – hiệu: tìm hai số trước rồi mới tính diện tích.\n\n**Bước 1.** Xác định số bé: chiều cao ngắn hơn cạnh đáy 13 cm.\n\n**Bước 2.** Tìm số bé: lấy tổng trừ hiệu rồi chia cho 2.\n\n**Bước 3.** Tìm số lớn: lấy số bé cộng với hiệu.\n\n**Bước 4.** Tính diện tích: cạnh đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Tổng 67 cm chưa phải cạnh đáy; phải tách được cạnh đáy và chiều cao rồi mới dùng công thức diện tích.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTa có sơ đồ:\n\n(Chiều cao 1 đoạn; Cạnh đáy 1 đoạn và 13 cm; tổng 67 cm)\n\nChiều cao của miếng bìa là: $(67-13):2=27\\,(cm)$\n\nCạnh đáy của miếng bìa là: $27+13=40\\,(cm)$\n\nDiện tích miếng bìa là: $40\\times 27:2=540\\,(cm^2)$\n\nĐáp số: $540\\,cm^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 27,
+   "hang": [
+    {
+     "nhan": "Chiều cao",
+     "phan": 1
+    },
+    {
+     "nhan": "Cạnh đáy",
+     "phan": 1,
+     "them": "13 cm"
+    }
+   ],
+   "tong": "67 cm",
+   "dau_hoi": [
+    "Chiều cao",
+    "Cạnh đáy"
+   ]
+  }
+ },
+ {
+  "id": "A22-04",
+  "dang": "NDB03022",
+  "mau": "dt_tg_vuong_tong_ti",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC vuông tại A. Biết tổng độ dài hai cạnh góc vuông là 10 dm và cạnh AB gấp rưỡi cạnh AC. Tính diện tích tam giác ABC.",
+  "dap_an": "$12\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác vuông tại A thì hai cạnh góc vuông AB, AC là đáy và đường cao của nhau, nên diện tích bằng AB nhân AC rồi chia 2. Hai cạnh này biết tổng và tỉ số nên tìm bằng cách giải bài toán tổng – tỉ.\n\n**Bước 1.** Đổi quan hệ giữa hai cạnh góc vuông thành số phần: AC là 2 phần thì AB là 3 phần như thế.\n\n**Bước 2.** Tính tổng số phần bằng nhau, rồi tìm AC bằng cách chia tổng cho số phần và nhân với 2.\n\n**Bước 3.** Tìm AB bằng cách lấy tổng trừ đi AC.\n\n**Bước 4.** Tính diện tích: tích hai cạnh góc vuông chia cho 2.\n\n**Chú ý:** Tổng 10 dm là tổng hai cạnh góc vuông, không phải chu vi tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nCạnh AB gấp rưỡi cạnh AC nên coi cạnh AC là 2 phần bằng nhau thì cạnh AB là 3 phần như thế.\n\nTa có sơ đồ:\n\n(Cạnh AC 2 phần; Cạnh AB 3 phần; tổng 10 dm)\n\nTổng số phần bằng nhau là: $3+2=5$ (phần)\n\nĐộ dài cạnh AC là: $10:5\\times 2=4\\,(dm)$\n\nĐộ dài cạnh AB là: $10-4=6\\,(dm)$\n\nDiện tích tam giác ABC là: $6\\times 4:2=12\\,(dm^2)$\n\nĐáp số: $12\\,dm^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 2,
+   "hang": [
+    {
+     "nhan": "Cạnh AC",
+     "phan": 2
+    },
+    {
+     "nhan": "Cạnh AB",
+     "phan": 3
+    }
+   ],
+   "tong": "10 dm",
+   "dau_hoi": [
+    "Cạnh AC",
+    "Cạnh AB"
+   ]
+  }
+ },
+ {
+  "id": "A22-05",
+  "dang": "NDB03022",
+  "mau": "dt_tg_vuong_tong_ti",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC vuông tại A. Biết tổng độ dài hai cạnh góc vuông là 24 m và cạnh AB gấp 3 lần cạnh AC. Tính diện tích tam giác ABC.",
+  "dap_an": "$54\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác vuông tại A thì hai cạnh góc vuông AB, AC là đáy và đường cao của nhau, nên diện tích bằng AB nhân AC rồi chia 2. Hai cạnh này biết tổng và tỉ số nên tìm bằng cách giải bài toán tổng – tỉ.\n\n**Bước 1.** Đổi quan hệ giữa hai cạnh góc vuông thành số phần: AC là 1 phần thì AB là 3 phần như thế.\n\n**Bước 2.** Tính tổng số phần bằng nhau, rồi tìm AC bằng cách chia tổng cho số phần và nhân với 1.\n\n**Bước 3.** Tìm AB bằng cách lấy tổng trừ đi AC.\n\n**Bước 4.** Tính diện tích: tích hai cạnh góc vuông chia cho 2.\n\n**Chú ý:** Tổng 24 m là tổng hai cạnh góc vuông, không phải chu vi tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nCoi cạnh AC là 1 phần bằng nhau thì cạnh AB là 3 phần như thế.\n\nTa có sơ đồ:\n\n(Cạnh AC 1 phần; Cạnh AB 3 phần; tổng 24 m)\n\nTổng số phần bằng nhau là: $3+1=4$ (phần)\n\nĐộ dài cạnh AC là: $24:4\\times 1=6\\,(m)$\n\nĐộ dài cạnh AB là: $24-6=18\\,(m)$\n\nDiện tích tam giác ABC là: $18\\times 6:2=54\\,(m^2)$\n\nĐáp số: $54\\,m^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 6,
+   "hang": [
+    {
+     "nhan": "Cạnh AC",
+     "phan": 1
+    },
+    {
+     "nhan": "Cạnh AB",
+     "phan": 3
+    }
+   ],
+   "tong": "24 m",
+   "dau_hoi": [
+    "Cạnh AC",
+    "Cạnh AB"
+   ]
+  }
+ },
+ {
+  "id": "A22-06",
+  "dang": "NDB03022",
+  "mau": "dt_tg_vuong_tong_ti",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác HIK vuông tại H. Biết tổng độ dài hai cạnh góc vuông là 40 m và cạnh HI bằng $\\dfrac{3}{5}$ cạnh HK. Tính diện tích tam giác HIK.",
+  "dap_an": "$187,5\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác vuông tại H thì hai cạnh góc vuông HI, HK là đáy và đường cao của nhau, nên diện tích bằng HI nhân HK rồi chia 2. Hai cạnh này biết tổng và tỉ số nên tìm bằng cách giải bài toán tổng – tỉ.\n\n**Bước 1.** Đổi quan hệ giữa hai cạnh góc vuông thành số phần: HK là 5 phần thì HI là 3 phần như thế.\n\n**Bước 2.** Tính tổng số phần bằng nhau, rồi tìm HK bằng cách chia tổng cho số phần và nhân với 5.\n\n**Bước 3.** Tìm HI bằng cách lấy tổng trừ đi HK.\n\n**Bước 4.** Tính diện tích: tích hai cạnh góc vuông chia cho 2.\n\n**Chú ý:** Tổng 40 m là tổng hai cạnh góc vuông, không phải chu vi tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nCoi cạnh HK là 5 phần bằng nhau thì cạnh HI là 3 phần như thế.\n\nTa có sơ đồ:\n\n(Cạnh HK 5 phần; Cạnh HI 3 phần; tổng 40 m)\n\nTổng số phần bằng nhau là: $3+5=8$ (phần)\n\nĐộ dài cạnh HK là: $40:8\\times 5=25\\,(m)$\n\nĐộ dài cạnh HI là: $40-25=15\\,(m)$\n\nDiện tích tam giác HIK là: $15\\times 25:2=187,5\\,(m^2)$\n\nĐáp số: $187,5\\,m^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 5,
+   "hang": [
+    {
+     "nhan": "Cạnh HK",
+     "phan": 5
+    },
+    {
+     "nhan": "Cạnh HI",
+     "phan": 3
+    }
+   ],
+   "tong": "40 m",
+   "dau_hoi": [
+    "Cạnh HK",
+    "Cạnh HI"
+   ]
+  }
+ },
+ {
+  "id": "A22-07",
+  "dang": "NDB03022",
+  "mau": "dt_th_phan_tram",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình thang có đáy lớn dài 20 cm, đáy bé bằng $\\dfrac{3}{4}$ đáy lớn, chiều cao bằng $125\\%$ đáy lớn. Tính diện tích hình thang đó.",
+  "dap_an": "$437,5\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình thang bằng tổng hai đáy nhân chiều cao rồi chia 2. Đề chỉ cho đáy lớn nên phải tìm đáy bé và chiều cao từ đáy lớn trước.\n\n**Bước 1.** Tìm đáy bé: đáy bé bằng $\\dfrac{3}{4}$ đáy lớn nên lấy đáy lớn nhân với $\\dfrac{3}{4}$.\n\n**Bước 2.** Tìm chiều cao: chiều cao bằng 125% đáy lớn nên lấy đáy lớn nhân với 125%.\n\n**Bước 3.** Áp dụng công thức: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Chiều cao tính theo đáy lớn, không tính theo đại lượng khác; nhớ cộng hai đáy trước khi nhân với chiều cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐáy bé của hình thang là: $20\\times \\dfrac{3}{4}=15\\,(cm)$\n\nChiều cao của hình thang là: $20\\times 125\\%=25\\,(cm)$\n\nDiện tích hình thang là: $(20+15)\\times 25:2=437,5\\,(cm^2)$\n\nĐáp số: $437,5\\,cm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A22-08",
+  "dang": "NDB03022",
+  "mau": "dt_th_phan_tram",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình thang có đáy lớn dài 15 m, đáy bé bằng $\\dfrac{3}{5}$ đáy lớn, chiều cao bằng $75\\%$ tổng độ dài hai đáy. Tính diện tích hình thang đó.",
+  "dap_an": "$216\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình thang bằng tổng hai đáy nhân chiều cao rồi chia 2. Đề chỉ cho đáy lớn nên phải tìm đáy bé và chiều cao từ đáy lớn trước.\n\n**Bước 1.** Tìm đáy bé: đáy bé bằng $\\dfrac{3}{5}$ đáy lớn nên lấy đáy lớn nhân với $\\dfrac{3}{5}$.\n\n**Bước 2.** Tính tổng hai đáy.\n\n**Bước 3.** Tìm chiều cao: chiều cao bằng 75% tổng độ dài hai đáy nên lấy tổng độ dài hai đáy nhân với 75%.\n\n**Bước 4.** Áp dụng công thức: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Chiều cao tính theo tổng độ dài hai đáy, không tính theo đại lượng khác; nhớ cộng hai đáy trước khi nhân với chiều cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐáy bé của hình thang là: $15\\times \\dfrac{3}{5}=9\\,(m)$\n\nTổng độ dài hai đáy là: $15+9=24\\,(m)$\n\nChiều cao của hình thang là: $24\\times 75\\%=18\\,(m)$\n\nDiện tích hình thang là: $24\\times 18:2=216\\,(m^2)$\n\nĐáp số: $216\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A22-09",
+  "dang": "NDB03022",
+  "mau": "dt_th_phan_tram",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình thang có đáy lớn dài 30 m, đáy bé bằng $\\dfrac{3}{5}$ đáy lớn, chiều cao bằng $125\\%$ đáy bé. Tính diện tích hình thang đó.",
+  "dap_an": "$540\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình thang bằng tổng hai đáy nhân chiều cao rồi chia 2. Đề chỉ cho đáy lớn nên phải tìm đáy bé và chiều cao từ đáy lớn trước.\n\n**Bước 1.** Tìm đáy bé: đáy bé bằng $\\dfrac{3}{5}$ đáy lớn nên lấy đáy lớn nhân với $\\dfrac{3}{5}$.\n\n**Bước 2.** Tìm chiều cao: chiều cao bằng 125% đáy bé nên lấy đáy bé nhân với 125%.\n\n**Bước 3.** Áp dụng công thức: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Chiều cao tính theo đáy bé, không tính theo đại lượng khác; nhớ cộng hai đáy trước khi nhân với chiều cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐáy bé của hình thang là: $30\\times \\dfrac{3}{5}=18\\,(m)$\n\nChiều cao của hình thang là: $18\\times 125\\%=22,5\\,(m)$\n\nDiện tích hình thang là: $(30+18)\\times 22,5:2=540\\,(m^2)$\n\nĐáp số: $540\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A22-10",
+  "dang": "NDB03022",
+  "mau": "dt_th_doi_dv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm kính hình thang có đáy lớn dài 2,8 m, đáy bé ngắn hơn đáy lớn 14 dm, chiều cao bằng trung bình cộng độ dài hai đáy. Tính diện tích tấm kính đó theo đơn vị đề-xi-mét vuông.",
+  "dap_an": "$441\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Các số đo cho ở hai đơn vị khác nhau và đề hỏi diện tích theo đề-xi-mét vuông, nên đổi đáy lớn ra đề-xi-mét trước; chiều cao phụ thuộc tổng hai đáy nên phải tìm đáy bé, rồi tổng hai đáy.\n\n**Bước 1.** Đổi đáy lớn 2,8 m ra đề-xi-mét.\n\n**Bước 2.** Tìm đáy bé: lấy đáy lớn trừ 14 dm.\n\n**Bước 3.** Tính tổng hai đáy rồi tìm chiều cao theo dữ kiện đề cho.\n\n**Bước 4.** Tính diện tích: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Phải đổi về cùng một đơn vị trước khi trừ; 2,8 m = 28 dm, không phải 2,8 dm.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐổi: $2,8\\,m=28\\,dm$.\n\nĐáy bé của tấm kính là: $28-14=14\\,(dm)$\n\nTổng độ dài hai đáy là: $28+14=42\\,(dm)$\n\nChiều cao của tấm kính là: $42:2=21\\,(dm)$\n\nDiện tích tấm kính là: $42\\times 21:2=441\\,(dm^2)$\n\nĐáp số: $441\\,dm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A22-11",
+  "dang": "NDB03022",
+  "mau": "dt_th_doi_dv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm bìa hình thang có đáy lớn dài 1,8 dm, đáy bé ngắn hơn đáy lớn 2 cm, chiều cao bằng $\\dfrac{1}{4}$ tổng độ dài hai đáy. Tính diện tích tấm bìa đó theo đơn vị xăng-ti-mét vuông.",
+  "dap_an": "$144,5\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Các số đo cho ở hai đơn vị khác nhau và đề hỏi diện tích theo xăng-ti-mét vuông, nên đổi đáy lớn ra xăng-ti-mét trước; chiều cao phụ thuộc tổng hai đáy nên phải tìm đáy bé, rồi tổng hai đáy.\n\n**Bước 1.** Đổi đáy lớn 1,8 dm ra xăng-ti-mét.\n\n**Bước 2.** Tìm đáy bé: lấy đáy lớn trừ 2 cm.\n\n**Bước 3.** Tính tổng hai đáy rồi tìm chiều cao theo dữ kiện đề cho.\n\n**Bước 4.** Tính diện tích: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Phải đổi về cùng một đơn vị trước khi trừ; 1,8 dm = 18 cm, không phải 1,8 cm.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐổi: $1,8\\,dm=18\\,cm$.\n\nĐáy bé của tấm bìa là: $18-2=16\\,(cm)$\n\nTổng độ dài hai đáy là: $18+16=34\\,(cm)$\n\nChiều cao của tấm bìa là: $34\\times \\dfrac{1}{4}=8,5\\,(cm)$\n\nDiện tích tấm bìa là: $34\\times 8,5:2=144,5\\,(cm^2)$\n\nĐáp số: $144,5\\,cm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A22-12",
+  "dang": "NDB03022",
+  "mau": "dt_th_doi_dv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một mặt bàn hình thang có đáy lớn dài 2,3 m, đáy bé ngắn hơn đáy lớn 13 dm, chiều cao bằng $\\dfrac{3}{5}$ tổng độ dài hai đáy. Tính diện tích mặt bàn đó theo đơn vị đề-xi-mét vuông.",
+  "dap_an": "$326,7\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Các số đo cho ở hai đơn vị khác nhau và đề hỏi diện tích theo đề-xi-mét vuông, nên đổi đáy lớn ra đề-xi-mét trước; chiều cao phụ thuộc tổng hai đáy nên phải tìm đáy bé, rồi tổng hai đáy.\n\n**Bước 1.** Đổi đáy lớn 2,3 m ra đề-xi-mét.\n\n**Bước 2.** Tìm đáy bé: lấy đáy lớn trừ 13 dm.\n\n**Bước 3.** Tính tổng hai đáy rồi tìm chiều cao theo dữ kiện đề cho.\n\n**Bước 4.** Tính diện tích: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Phải đổi về cùng một đơn vị trước khi trừ; 2,3 m = 23 dm, không phải 2,3 dm.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐổi: $2,3\\,m=23\\,dm$.\n\nĐáy bé của mặt bàn là: $23-13=10\\,(dm)$\n\nTổng độ dài hai đáy là: $23+10=33\\,(dm)$\n\nChiều cao của mặt bàn là: $33\\times \\dfrac{3}{5}=19,8\\,(dm)$\n\nDiện tích mặt bàn là: $33\\times 19,8:2=326,7\\,(dm^2)$\n\nĐáp số: $326,7\\,dm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A22-13",
+  "dang": "NDB03022",
+  "mau": "dt_th_con_lai",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một mảnh đất hình thang có đáy bé dài 30 m, đáy lớn bằng $\\dfrac{6}{5}$ đáy bé, chiều cao bằng độ dài đáy bé. Người ta dùng $25\\%$ diện tích mảnh đất để xây nhà, $42\\%$ diện tích mảnh đất để đào ao, phần còn lại để trồng cây. Tính diện tích phần đất trồng cây.",
+  "dap_an": "$326,7\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phải tính diện tích cả mảnh đất trước; phần còn lại chiếm 100% trừ đi các phần đã dùng, rồi lấy diện tích nhân với tỉ số phần trăm đó.\n\n**Bước 1.** Tìm đáy lớn: lấy đáy bé nhân với $\\dfrac{6}{5}$.\n\n**Bước 2.** Tìm chiều cao theo dữ kiện đề cho (độ dài đáy bé).\n\n**Bước 3.** Tính diện tích mảnh đất: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Bước 4.** Tìm tỉ số phần trăm của phần trồng cây rồi lấy diện tích mảnh đất nhân với tỉ số đó.\n\n**Chú ý:** Các tỉ số phần trăm đều tính trên diện tích cả mảnh đất, nên trừ thẳng từ 100%.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐáy lớn của mảnh đất là: $30\\times \\dfrac{6}{5}=36\\,(m)$\n\nChiều cao của mảnh đất bằng đáy bé nên dài 30 m.\n\nDiện tích mảnh đất là: $(30+36)\\times 30:2=990\\,(m^2)$\n\nPhần đất trồng cây chiếm số phần trăm diện tích mảnh đất là: $100\\%-25\\%-42\\%=33\\%$\n\nDiện tích phần đất trồng cây là: $990\\times 33\\%=326,7\\,(m^2)$\n\nĐáp số: $326,7\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A22-14",
+  "dang": "NDB03022",
+  "mau": "dt_th_con_lai",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một thửa ruộng hình thang có đáy bé dài 12 m, đáy lớn bằng $\\dfrac{4}{3}$ đáy bé, chiều cao bằng trung bình cộng độ dài hai đáy. Người ta dùng $15\\%$ diện tích thửa ruộng để làm lối đi, phần còn lại để cấy lúa. Tính diện tích phần đất cấy lúa.",
+  "dap_an": "$166,6\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phải tính diện tích cả thửa ruộng trước; phần còn lại chiếm 100% trừ đi các phần đã dùng, rồi lấy diện tích nhân với tỉ số phần trăm đó.\n\n**Bước 1.** Tìm đáy lớn: lấy đáy bé nhân với $\\dfrac{4}{3}$.\n\n**Bước 2.** Tìm chiều cao theo dữ kiện đề cho (trung bình cộng độ dài hai đáy).\n\n**Bước 3.** Tính diện tích thửa ruộng: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Bước 4.** Tìm tỉ số phần trăm của phần cấy lúa rồi lấy diện tích thửa ruộng nhân với tỉ số đó.\n\n**Chú ý:** Các tỉ số phần trăm đều tính trên diện tích cả thửa ruộng, nên trừ thẳng từ 100%.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐáy lớn của thửa ruộng là: $12\\times \\dfrac{4}{3}=16\\,(m)$\n\nChiều cao của thửa ruộng là: $(12+16):2=14\\,(m)$\n\nDiện tích thửa ruộng là: $(12+16)\\times 14:2=196\\,(m^2)$\n\nPhần đất cấy lúa chiếm số phần trăm diện tích thửa ruộng là: $100\\%-15\\%=85\\%$\n\nDiện tích phần đất cấy lúa là: $196\\times 85\\%=166,6\\,(m^2)$\n\nĐáp số: $166,6\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A22-15",
+  "dang": "NDB03022",
+  "mau": "dt_th_con_lai",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một khu vườn hình thang có đáy bé dài 27 m, đáy lớn bằng $\\dfrac{4}{3}$ đáy bé, chiều cao bằng độ dài đáy lớn. Người ta dùng $35\\%$ diện tích khu vườn để trồng rau, $20\\%$ diện tích khu vườn để làm chuồng gà, phần còn lại để trồng cây ăn quả. Tính diện tích phần đất trồng cây ăn quả.",
+  "dap_an": "$510,3\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phải tính diện tích cả khu vườn trước; phần còn lại chiếm 100% trừ đi các phần đã dùng, rồi lấy diện tích nhân với tỉ số phần trăm đó.\n\n**Bước 1.** Tìm đáy lớn: lấy đáy bé nhân với $\\dfrac{4}{3}$.\n\n**Bước 2.** Tìm chiều cao theo dữ kiện đề cho (độ dài đáy lớn).\n\n**Bước 3.** Tính diện tích khu vườn: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Bước 4.** Tìm tỉ số phần trăm của phần trồng cây ăn quả rồi lấy diện tích khu vườn nhân với tỉ số đó.\n\n**Chú ý:** Các tỉ số phần trăm đều tính trên diện tích cả khu vườn, nên trừ thẳng từ 100%.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐáy lớn của khu vườn là: $27\\times \\dfrac{4}{3}=36\\,(m)$\n\nChiều cao của khu vườn bằng đáy lớn nên dài 36 m.\n\nDiện tích khu vườn là: $(27+36)\\times 36:2=1134\\,(m^2)$\n\nPhần đất trồng cây ăn quả chiếm số phần trăm diện tích khu vườn là: $100\\%-35\\%-20\\%=45\\%$\n\nDiện tích phần đất trồng cây ăn quả là: $1134\\times 45\\%=510,3\\,(m^2)$\n\nĐáp số: $510,3\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A23-01",
+  "dang": "NDB03023",
+  "mau": "sn_tg_bang_hv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Hai tấm bìa có diện tích bằng nhau. Tấm bìa thứ nhất có dạng hình vuông với chu vi 60 cm. Tấm bìa thứ hai có dạng hình tam giác với cạnh đáy dài 30 cm. Tính chiều cao của tấm bìa hình tam giác đó.",
+  "dap_an": "$15$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích tấm bìa hình tam giác bằng diện tích tấm bìa hình vuông; tính được diện tích hình vuông thì lấy diện tích nhân 2 rồi chia cho cạnh đáy để ra chiều cao.\n\n**Bước 1.** Tìm cạnh hình vuông: lấy chu vi chia cho 4.\n\n**Bước 2.** Tính diện tích hình vuông: cạnh nhân cạnh; đó cũng là diện tích hình tam giác.\n\n**Bước 3.** Tìm chiều cao của hình tam giác: lấy diện tích nhân 2 rồi chia cho cạnh đáy.\n\n**Chú ý:** Quên nhân 2 thì chỉ được một nửa chiều cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nCạnh tấm bìa hình vuông là: $60:4=15\\,(cm)$\n\nDiện tích tấm bìa hình vuông (cũng là diện tích tấm bìa hình tam giác) là: $15\\times 15=225\\,(cm^2)$\n\nChiều cao của tấm bìa hình tam giác là: $225\\times 2:30=15\\,(cm)$\n\nĐáp số: $15$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A23-02",
+  "dang": "NDB03023",
+  "mau": "sn_tg_bang_hv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Hai mảnh đất có diện tích bằng nhau. Mảnh đất thứ nhất có dạng hình vuông với chu vi 72 m. Mảnh đất thứ hai có dạng hình tam giác với chiều cao dài 30 m. Tính cạnh đáy của mảnh đất hình tam giác đó.",
+  "dap_an": "$21,6$ m",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích mảnh đất hình tam giác bằng diện tích mảnh đất hình vuông; tính được diện tích hình vuông thì lấy diện tích nhân 2 rồi chia cho chiều cao để ra cạnh đáy.\n\n**Bước 1.** Tìm cạnh hình vuông: lấy chu vi chia cho 4.\n\n**Bước 2.** Tính diện tích hình vuông: cạnh nhân cạnh; đó cũng là diện tích hình tam giác.\n\n**Bước 3.** Tìm cạnh đáy của hình tam giác: lấy diện tích nhân 2 rồi chia cho chiều cao.\n\n**Chú ý:** Quên nhân 2 thì chỉ được một nửa cạnh đáy.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nCạnh mảnh đất hình vuông là: $72:4=18\\,(m)$\n\nDiện tích mảnh đất hình vuông (cũng là diện tích mảnh đất hình tam giác) là: $18\\times 18=324\\,(m^2)$\n\nCạnh đáy của mảnh đất hình tam giác là: $324\\times 2:30=21,6\\,(m)$\n\nĐáp số: $21,6$ m.",
+  "hinh": null
+ },
+ {
+  "id": "A23-03",
+  "dang": "NDB03023",
+  "mau": "sn_tg_bang_hv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Hai tấm gỗ có diện tích bằng nhau. Tấm gỗ thứ nhất có dạng hình vuông với chu vi 56 dm. Tấm gỗ thứ hai có dạng hình tam giác với cạnh đáy dài 16 dm. Tính chiều cao của tấm gỗ hình tam giác đó.",
+  "dap_an": "$24,5$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích tấm gỗ hình tam giác bằng diện tích tấm gỗ hình vuông; tính được diện tích hình vuông thì lấy diện tích nhân 2 rồi chia cho cạnh đáy để ra chiều cao.\n\n**Bước 1.** Tìm cạnh hình vuông: lấy chu vi chia cho 4.\n\n**Bước 2.** Tính diện tích hình vuông: cạnh nhân cạnh; đó cũng là diện tích hình tam giác.\n\n**Bước 3.** Tìm chiều cao của hình tam giác: lấy diện tích nhân 2 rồi chia cho cạnh đáy.\n\n**Chú ý:** Quên nhân 2 thì chỉ được một nửa chiều cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nCạnh tấm gỗ hình vuông là: $56:4=14\\,(dm)$\n\nDiện tích tấm gỗ hình vuông (cũng là diện tích tấm gỗ hình tam giác) là: $14\\times 14=196\\,(dm^2)$\n\nChiều cao của tấm gỗ hình tam giác là: $196\\times 2:16=24,5\\,(dm)$\n\nĐáp số: $24,5$ dm.",
+  "hinh": null
+ },
+ {
+  "id": "A23-04",
+  "dang": "NDB03023",
+  "mau": "sn_tg_phan_so",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm bìa hình chữ nhật có chiều dài 8 cm, chiều rộng 5 cm. Diện tích tấm bìa hình chữ nhật bằng $\\dfrac{4}{5}$ diện tích một tấm bìa hình tam giác. Tính cạnh đáy của tấm bìa hình tam giác, biết chiều cao tương ứng dài 8 cm.",
+  "dap_an": "$12,5$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình chữ nhật mới là $\\dfrac{4}{5}$ diện tích hình tam giác, nên diện tích hình tam giác bằng diện tích hình chữ nhật chia cho $\\dfrac{4}{5}$.\n\n**Bước 1.** Tính diện tích tấm bìa hình chữ nhật: chiều dài nhân chiều rộng.\n\n**Bước 2.** Biết $\\dfrac{4}{5}$ của diện tích hình tam giác là bao nhiêu thì tìm diện tích hình tam giác bằng phép chia cho $\\dfrac{4}{5}$.\n\n**Bước 3.** Tìm cạnh đáy: lấy diện tích hình tam giác nhân 2 rồi chia cho chiều cao.\n\n**Chú ý:** Hình chữ nhật chỉ bằng $\\dfrac{4}{5}$ hình tam giác, nên diện tích hình tam giác phải lớn hơn 40; phải chia cho $\\dfrac{4}{5}$, không nhân.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nDiện tích tấm bìa hình chữ nhật là: $8\\times 5=40\\,(cm^2)$\n\nDiện tích tấm bìa hình tam giác là: $40:\\dfrac{4}{5}=50\\,(cm^2)$\n\nCạnh đáy của tấm bìa hình tam giác là: $50\\times 2:8=12,5\\,(cm)$\n\nĐáp số: $12,5$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A23-05",
+  "dang": "NDB03023",
+  "mau": "sn_tg_phan_so",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm bìa hình chữ nhật có chiều dài 22 dm, chiều rộng 6 dm. Diện tích một tấm bìa hình tam giác bằng $\\dfrac{5}{6}$ diện tích tấm bìa hình chữ nhật. Tính chiều cao của tấm bìa hình tam giác, biết cạnh đáy tương ứng dài 11 dm.",
+  "dap_an": "$20$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình tam giác bằng $\\dfrac{5}{6}$ diện tích hình chữ nhật, nên lấy diện tích hình chữ nhật nhân với $\\dfrac{5}{6}$.\n\n**Bước 1.** Tính diện tích tấm bìa hình chữ nhật: chiều dài nhân chiều rộng.\n\n**Bước 2.** Tìm $\\dfrac{5}{6}$ của diện tích hình chữ nhật bằng phép nhân với $\\dfrac{5}{6}$.\n\n**Bước 3.** Tìm chiều cao: lấy diện tích hình tam giác nhân 2 rồi chia cho cạnh đáy.\n\n**Chú ý:** Hình tam giác chỉ bằng $\\dfrac{5}{6}$ hình chữ nhật nên diện tích của nó phải nhỏ hơn 132.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nDiện tích tấm bìa hình chữ nhật là: $22\\times 6=132\\,(dm^2)$\n\nDiện tích tấm bìa hình tam giác là: $132\\times \\dfrac{5}{6}=110\\,(dm^2)$\n\nChiều cao của tấm bìa hình tam giác là: $110\\times 2:11=20\\,(dm)$\n\nĐáp số: $20$ dm.",
+  "hinh": null
+ },
+ {
+  "id": "A23-06",
+  "dang": "NDB03023",
+  "mau": "sn_tg_phan_so",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm bìa hình chữ nhật có chiều dài 10 cm, chiều rộng 4 cm. Diện tích tấm bìa hình chữ nhật bằng $\\dfrac{5}{6}$ diện tích một tấm bìa hình tam giác. Tính chiều cao của tấm bìa hình tam giác, biết cạnh đáy tương ứng dài 12 cm.",
+  "dap_an": "$8$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình chữ nhật mới là $\\dfrac{5}{6}$ diện tích hình tam giác, nên diện tích hình tam giác bằng diện tích hình chữ nhật chia cho $\\dfrac{5}{6}$.\n\n**Bước 1.** Tính diện tích tấm bìa hình chữ nhật: chiều dài nhân chiều rộng.\n\n**Bước 2.** Biết $\\dfrac{5}{6}$ của diện tích hình tam giác là bao nhiêu thì tìm diện tích hình tam giác bằng phép chia cho $\\dfrac{5}{6}$.\n\n**Bước 3.** Tìm chiều cao: lấy diện tích hình tam giác nhân 2 rồi chia cho cạnh đáy.\n\n**Chú ý:** Hình chữ nhật chỉ bằng $\\dfrac{5}{6}$ hình tam giác, nên diện tích hình tam giác phải lớn hơn 40; phải chia cho $\\dfrac{5}{6}$, không nhân.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nDiện tích tấm bìa hình chữ nhật là: $10\\times 4=40\\,(cm^2)$\n\nDiện tích tấm bìa hình tam giác là: $40:\\dfrac{5}{6}=48\\,(cm^2)$\n\nChiều cao của tấm bìa hình tam giác là: $48\\times 2:12=8\\,(cm)$\n\nĐáp số: $8$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A23-07",
+  "dang": "NDB03023",
+  "mau": "sn_th_tong_ti",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Một hình thang có diện tích $90\\,cm^2$. Biết chiều cao bằng 6 cm và đáy lớn gấp rưỡi đáy bé. Tính độ dài hai đáy của hình thang đó.",
+  "dap_an": "Đáy bé: $12$ cm; đáy lớn: $18$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Lấy diện tích nhân 2 rồi chia cho chiều cao thì được TỔNG hai đáy; biết thêm tỉ số hai đáy nên tách ra từng đáy bằng bài toán tổng – tỉ.\n\n**Bước 1.** Tìm tổng hai đáy: diện tích nhân 2 rồi chia cho chiều cao.\n\n**Bước 2.** Đổi tỉ số thành số phần: đáy bé 2 phần, đáy lớn 3 phần.\n\n**Bước 3.** Tìm đáy bé: lấy tổng chia cho tổng số phần rồi nhân với 2.\n\n**Bước 4.** Tìm đáy lớn: lấy tổng hai đáy trừ đi đáy bé.\n\n**Chú ý:** Số tìm được từ diện tích nhân 2 chia chiều cao là tổng hai đáy, chưa phải đáy nào cả.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTổng độ dài hai đáy là: $90\\times 2:6=30\\,(cm)$\n\nĐáy lớn gấp rưỡi đáy bé nên coi đáy bé là 2 phần bằng nhau thì đáy lớn là 3 phần như thế.\n\nTa có sơ đồ:\n\n(Đáy bé 2 phần; Đáy lớn 3 phần; tổng 30 cm)\n\nTổng số phần bằng nhau là: $2+3=5$ (phần)\n\nĐộ dài đáy bé là: $30:5\\times 2=12\\,(cm)$\n\nĐộ dài đáy lớn là: $30-12=18\\,(cm)$\n\nĐáp số: Đáy bé: $12$ cm; đáy lớn: $18$ cm.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 6,
+   "hang": [
+    {
+     "nhan": "Đáy bé",
+     "phan": 2
+    },
+    {
+     "nhan": "Đáy lớn",
+     "phan": 3
+    }
+   ],
+   "tong": "30 cm",
+   "dau_hoi": [
+    "Đáy bé",
+    "Đáy lớn"
+   ]
+  }
+ },
+ {
+  "id": "A23-08",
+  "dang": "NDB03023",
+  "mau": "sn_th_tong_ti",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Một hình thang có diện tích $117\\,cm^2$. Biết chiều cao bằng 13 cm và đáy lớn gấp 3 lần đáy bé. Tính độ dài hai đáy của hình thang đó.",
+  "dap_an": "Đáy bé: $4,5$ cm; đáy lớn: $13,5$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Lấy diện tích nhân 2 rồi chia cho chiều cao thì được TỔNG hai đáy; biết thêm tỉ số hai đáy nên tách ra từng đáy bằng bài toán tổng – tỉ.\n\n**Bước 1.** Tìm tổng hai đáy: diện tích nhân 2 rồi chia cho chiều cao.\n\n**Bước 2.** Đổi tỉ số thành số phần: đáy bé 1 phần, đáy lớn 3 phần.\n\n**Bước 3.** Tìm đáy bé: lấy tổng chia cho tổng số phần rồi nhân với 1.\n\n**Bước 4.** Tìm đáy lớn: lấy tổng hai đáy trừ đi đáy bé.\n\n**Chú ý:** Số tìm được từ diện tích nhân 2 chia chiều cao là tổng hai đáy, chưa phải đáy nào cả.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTổng độ dài hai đáy là: $117\\times 2:13=18\\,(cm)$\n\nCoi đáy bé là 1 phần bằng nhau thì đáy lớn là 3 phần như thế.\n\nTa có sơ đồ:\n\n(Đáy bé 1 phần; Đáy lớn 3 phần; tổng 18 cm)\n\nTổng số phần bằng nhau là: $1+3=4$ (phần)\n\nĐộ dài đáy bé là: $18:4\\times 1=4,5\\,(cm)$\n\nĐộ dài đáy lớn là: $18-4,5=13,5\\,(cm)$\n\nĐáp số: Đáy bé: $4,5$ cm; đáy lớn: $13,5$ cm.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 4.5,
+   "hang": [
+    {
+     "nhan": "Đáy bé",
+     "phan": 1
+    },
+    {
+     "nhan": "Đáy lớn",
+     "phan": 3
+    }
+   ],
+   "tong": "18 cm",
+   "dau_hoi": [
+    "Đáy bé",
+    "Đáy lớn"
+   ]
+  }
+ },
+ {
+  "id": "A23-09",
+  "dang": "NDB03023",
+  "mau": "sn_th_tong_ti",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Một hình thang có diện tích $304\\,cm^2$. Biết chiều cao bằng 19 cm và đáy bé bằng $\\dfrac{3}{5}$ đáy lớn. Tính độ dài hai đáy của hình thang đó.",
+  "dap_an": "Đáy bé: $12$ cm; đáy lớn: $20$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Lấy diện tích nhân 2 rồi chia cho chiều cao thì được TỔNG hai đáy; biết thêm tỉ số hai đáy nên tách ra từng đáy bằng bài toán tổng – tỉ.\n\n**Bước 1.** Tìm tổng hai đáy: diện tích nhân 2 rồi chia cho chiều cao.\n\n**Bước 2.** Đổi tỉ số thành số phần: đáy bé 3 phần, đáy lớn 5 phần.\n\n**Bước 3.** Tìm đáy bé: lấy tổng chia cho tổng số phần rồi nhân với 3.\n\n**Bước 4.** Tìm đáy lớn: lấy tổng hai đáy trừ đi đáy bé.\n\n**Chú ý:** Số tìm được từ diện tích nhân 2 chia chiều cao là tổng hai đáy, chưa phải đáy nào cả.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTổng độ dài hai đáy là: $304\\times 2:19=32\\,(cm)$\n\nCoi đáy bé là 3 phần bằng nhau thì đáy lớn là 5 phần như thế.\n\nTa có sơ đồ:\n\n(Đáy bé 3 phần; Đáy lớn 5 phần; tổng 32 cm)\n\nTổng số phần bằng nhau là: $3+5=8$ (phần)\n\nĐộ dài đáy bé là: $32:8\\times 3=12\\,(cm)$\n\nĐộ dài đáy lớn là: $32-12=20\\,(cm)$\n\nĐáp số: Đáy bé: $12$ cm; đáy lớn: $20$ cm.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 4,
+   "hang": [
+    {
+     "nhan": "Đáy bé",
+     "phan": 3
+    },
+    {
+     "nhan": "Đáy lớn",
+     "phan": 5
+    }
+   ],
+   "tong": "32 cm",
+   "dau_hoi": [
+    "Đáy bé",
+    "Đáy lớn"
+   ]
+  }
+ },
+ {
+  "id": "A23-10",
+  "dang": "NDB03023",
+  "mau": "sn_th_cao",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một thửa ruộng hình thang có diện tích $390\\,m^2$, đáy lớn dài 20 m, đáy bé ngắn hơn đáy lớn 10 m. Tính chiều cao của thửa ruộng đó.",
+  "dap_an": "$26$ m",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chiều cao hình thang bằng diện tích nhân 2 rồi chia cho tổng hai đáy; vì vậy phải tìm được tổng hai đáy trước.\n\n**Bước 1.** Tìm đáy bé từ đáy lớn theo dữ kiện đề cho.\n\n**Bước 2.** Cộng hai đáy để được tổng hai đáy.\n\n**Bước 3.** Tìm chiều cao: diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Chú ý:** Chia cho TỔNG hai đáy, không chia cho riêng đáy lớn.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐáy bé của thửa ruộng là: $20-10=10\\,(m)$\n\nTổng độ dài hai đáy là: $20+10=30\\,(m)$\n\nChiều cao của thửa ruộng là: $390\\times 2:30=26\\,(m)$\n\nĐáp số: $26$ m.",
+  "hinh": null
+ },
+ {
+  "id": "A23-11",
+  "dang": "NDB03023",
+  "mau": "sn_th_cao",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm bìa hình thang có diện tích $696\\,cm^2$, đáy lớn dài 30 cm, đáy bé bằng $\\dfrac{3}{5}$ đáy lớn. Tính chiều cao của tấm bìa đó.",
+  "dap_an": "$29$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chiều cao hình thang bằng diện tích nhân 2 rồi chia cho tổng hai đáy; vì vậy phải tìm được tổng hai đáy trước.\n\n**Bước 1.** Tìm đáy bé từ đáy lớn theo dữ kiện đề cho.\n\n**Bước 2.** Cộng hai đáy để được tổng hai đáy.\n\n**Bước 3.** Tìm chiều cao: diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Chú ý:** Chia cho TỔNG hai đáy, không chia cho riêng đáy lớn.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐáy bé của tấm bìa là: $30\\times \\dfrac{3}{5}=18\\,(cm)$\n\nTổng độ dài hai đáy là: $30+18=48\\,(cm)$\n\nChiều cao của tấm bìa là: $696\\times 2:48=29\\,(cm)$\n\nĐáp số: $29$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A23-12",
+  "dang": "NDB03023",
+  "mau": "sn_th_cao",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một mặt bàn hình thang có diện tích $276\\,dm^2$, trung bình cộng độ dài hai đáy là 12 dm. Tính chiều cao của mặt bàn đó.",
+  "dap_an": "$23$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chiều cao hình thang bằng diện tích nhân 2 rồi chia cho tổng hai đáy; vì vậy phải tìm được tổng hai đáy trước.\n\n**Bước 1.** Tổng hai đáy gấp 2 lần trung bình cộng hai đáy.\n\n**Bước 2.** Lấy diện tích nhân 2.\n\n**Bước 3.** Chia kết quả cho tổng hai đáy để được chiều cao.\n\n**Chú ý:** Trung bình cộng hai đáy chưa phải tổng hai đáy — phải nhân 2 trước khi dùng công thức.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTổng độ dài hai đáy là: $12\\times 2=24\\,(dm)$\n\nChiều cao của mặt bàn là: $276\\times 2:24=23\\,(dm)$\n\nĐáp số: $23$ dm.",
+  "hinh": null
+ },
+ {
+  "id": "A23-13",
+  "dang": "NDB03023",
+  "mau": "sn_so_sanh_cao",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Hai hình thang có diện tích bằng nhau. Hình thang thứ nhất có hai đáy dài 6 cm và 16 cm, chiều cao 6 cm. Hình thang thứ hai có hai đáy dài 3 cm và 8 cm.\na) Tính chiều cao của hình thang thứ hai.\nb) Hình thang nào có chiều cao lớn hơn và lớn hơn bao nhiêu xăng-ti-mét?",
+  "dap_an": "a) $12$ cm; b) hình thang thứ hai, lớn hơn $6$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai hình thang có diện tích bằng nhau: tính diện tích hình thứ nhất là biết diện tích hình thứ hai, rồi lấy diện tích nhân 2 chia cho tổng hai đáy để ra chiều cao.\n\n**Bước 1.** Tính diện tích hình thang thứ nhất: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Bước 2.** Tính tổng hai đáy của hình thang thứ hai.\n\n**Bước 3.** Tìm chiều cao hình thang thứ hai: diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Bước 4.** So sánh hai chiều cao và tính phần chênh lệch.\n\n**Chú ý:** Hai hình có cùng diện tích thì hình nào có tổng hai đáy lớn hơn sẽ có chiều cao nhỏ hơn.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Diện tích hình thang thứ nhất là: $(6+16)\\times 6:2=66\\,(cm^2)$\n\nTổng độ dài hai đáy của hình thang thứ hai là: $3+8=11\\,(cm)$\n\nChiều cao của hình thang thứ hai là: $66\\times 2:11=12\\,(cm)$\n\nb) Vì 12 cm lớn hơn 6 cm nên hình thang thứ hai có chiều cao lớn hơn.\n\nChiều cao hình thang thứ hai lớn hơn chiều cao hình thang kia là: $12-6=6\\,(cm)$\n\nĐáp số: a) $12$ cm; b) hình thang thứ hai, lớn hơn $6$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A23-14",
+  "dang": "NDB03023",
+  "mau": "sn_so_sanh_cao",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Hai hình thang có diện tích bằng nhau. Hình thang thứ nhất có hai đáy dài 5 m và 13 m, chiều cao 12 m. Hình thang thứ hai có hai đáy dài 10 m và 20 m.\na) Tính chiều cao của hình thang thứ hai.\nb) Hình thang nào có chiều cao lớn hơn và lớn hơn bao nhiêu mét?",
+  "dap_an": "a) $7,2$ m; b) hình thang thứ nhất, lớn hơn $4,8$ m",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai hình thang có diện tích bằng nhau: tính diện tích hình thứ nhất là biết diện tích hình thứ hai, rồi lấy diện tích nhân 2 chia cho tổng hai đáy để ra chiều cao.\n\n**Bước 1.** Tính diện tích hình thang thứ nhất: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Bước 2.** Tính tổng hai đáy của hình thang thứ hai.\n\n**Bước 3.** Tìm chiều cao hình thang thứ hai: diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Bước 4.** So sánh hai chiều cao và tính phần chênh lệch.\n\n**Chú ý:** Hai hình có cùng diện tích thì hình nào có tổng hai đáy lớn hơn sẽ có chiều cao nhỏ hơn.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Diện tích hình thang thứ nhất là: $(5+13)\\times 12:2=108\\,(m^2)$\n\nTổng độ dài hai đáy của hình thang thứ hai là: $10+20=30\\,(m)$\n\nChiều cao của hình thang thứ hai là: $108\\times 2:30=7,2\\,(m)$\n\nb) Vì 12 m lớn hơn 7,2 m nên hình thang thứ nhất có chiều cao lớn hơn.\n\nChiều cao hình thang thứ nhất lớn hơn chiều cao hình thang kia là: $12-7,2=4,8\\,(m)$\n\nĐáp số: a) $7,2$ m; b) hình thang thứ nhất, lớn hơn $4,8$ m.",
+  "hinh": null
+ },
+ {
+  "id": "A23-15",
+  "dang": "NDB03023",
+  "mau": "sn_so_sanh_cao",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Hai hình thang có diện tích bằng nhau. Hình thang thứ nhất có hai đáy dài 7 m và 10 m, chiều cao 10 m. Hình thang thứ hai có hai đáy dài 9 m và 16 m.\na) Tính chiều cao của hình thang thứ hai.\nb) Hình thang nào có chiều cao lớn hơn và lớn hơn bao nhiêu mét?",
+  "dap_an": "a) $6,8$ m; b) hình thang thứ nhất, lớn hơn $3,2$ m",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai hình thang có diện tích bằng nhau: tính diện tích hình thứ nhất là biết diện tích hình thứ hai, rồi lấy diện tích nhân 2 chia cho tổng hai đáy để ra chiều cao.\n\n**Bước 1.** Tính diện tích hình thang thứ nhất: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Bước 2.** Tính tổng hai đáy của hình thang thứ hai.\n\n**Bước 3.** Tìm chiều cao hình thang thứ hai: diện tích nhân 2 rồi chia cho tổng hai đáy.\n\n**Bước 4.** So sánh hai chiều cao và tính phần chênh lệch.\n\n**Chú ý:** Hai hình có cùng diện tích thì hình nào có tổng hai đáy lớn hơn sẽ có chiều cao nhỏ hơn.\n\n**Phần 2. Trình bày**\n\nBài giải\n\na) Diện tích hình thang thứ nhất là: $(7+10)\\times 10:2=85\\,(m^2)$\n\nTổng độ dài hai đáy của hình thang thứ hai là: $9+16=25\\,(m)$\n\nChiều cao của hình thang thứ hai là: $85\\times 2:25=6,8\\,(m)$\n\nb) Vì 10 m lớn hơn 6,8 m nên hình thang thứ nhất có chiều cao lớn hơn.\n\nChiều cao hình thang thứ nhất lớn hơn chiều cao hình thang kia là: $10-6,8=3,2\\,(m)$\n\nĐáp số: a) $6,8$ m; b) hình thang thứ nhất, lớn hơn $3,2$ m.",
+  "hinh": null
+ },
+ {
+  "id": "A24-01",
+  "dang": "NDB03024",
+  "mau": "hcn_chu_vi_hieu",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một mảnh vườn hình chữ nhật có chu vi 54 m, chiều rộng kém chiều dài 30 dm. Tính diện tích mảnh vườn đó.",
+  "dap_an": "$180\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nửa chu vi hình chữ nhật chính là tổng chiều dài và chiều rộng; biết thêm hiệu của chúng nên đây là bài tổng – hiệu.\n\n**Bước 1.** Đổi hiệu 30 dm ra mét cho cùng đơn vị với chu vi.\n\n**Bước 2.** Tìm nửa chu vi: lấy chu vi chia cho 2.\n\n**Bước 3.** Tìm chiều rộng (số bé): lấy nửa chu vi trừ hiệu rồi chia cho 2; chiều dài bằng chiều rộng cộng hiệu.\n\n**Bước 4.** Tính diện tích: chiều dài nhân chiều rộng.\n\n**Chú ý:** Tổng của chiều dài và chiều rộng là NỬA chu vi, không phải cả chu vi.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐổi: $30\\,dm=3\\,m$.\n\nNửa chu vi mảnh vườn là: $54:2=27\\,(m)$\n\nTa có sơ đồ:\n\n(Chiều rộng 1 đoạn; Chiều dài 1 đoạn và 3 m; tổng 27 m)\n\nChiều rộng mảnh vườn là: $(27-3):2=12\\,(m)$\n\nChiều dài mảnh vườn là: $12+3=15\\,(m)$\n\nDiện tích mảnh vườn là: $15\\times 12=180\\,(m^2)$\n\nĐáp số: $180\\,m^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 12,
+   "hang": [
+    {
+     "nhan": "Chiều rộng",
+     "phan": 1
+    },
+    {
+     "nhan": "Chiều dài",
+     "phan": 1,
+     "them": "3 m"
+    }
+   ],
+   "tong": "27 m",
+   "dau_hoi": [
+    "Chiều rộng",
+    "Chiều dài"
+   ]
+  }
+ },
+ {
+  "id": "A24-02",
+  "dang": "NDB03024",
+  "mau": "hcn_chu_vi_hieu",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm bìa hình chữ nhật có chu vi 60 cm, chiều dài hơn chiều rộng 16 cm. Tính diện tích tấm bìa đó.",
+  "dap_an": "$161\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nửa chu vi hình chữ nhật chính là tổng chiều dài và chiều rộng; biết thêm hiệu của chúng nên đây là bài tổng – hiệu.\n\n**Bước 1.** Tìm nửa chu vi: lấy chu vi chia cho 2.\n\n**Bước 2.** Tìm chiều rộng (số bé): lấy nửa chu vi trừ hiệu rồi chia cho 2; chiều dài bằng chiều rộng cộng hiệu.\n\n**Bước 3.** Tính diện tích: chiều dài nhân chiều rộng.\n\n**Chú ý:** Tổng của chiều dài và chiều rộng là NỬA chu vi, không phải cả chu vi.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNửa chu vi tấm bìa là: $60:2=30\\,(cm)$\n\nTa có sơ đồ:\n\n(Chiều rộng 1 đoạn; Chiều dài 1 đoạn và 16 cm; tổng 30 cm)\n\nChiều rộng tấm bìa là: $(30-16):2=7\\,(cm)$\n\nChiều dài tấm bìa là: $7+16=23\\,(cm)$\n\nDiện tích tấm bìa là: $23\\times 7=161\\,(cm^2)$\n\nĐáp số: $161\\,cm^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 7,
+   "hang": [
+    {
+     "nhan": "Chiều rộng",
+     "phan": 1
+    },
+    {
+     "nhan": "Chiều dài",
+     "phan": 1,
+     "them": "16 cm"
+    }
+   ],
+   "tong": "30 cm",
+   "dau_hoi": [
+    "Chiều rộng",
+    "Chiều dài"
+   ]
+  }
+ },
+ {
+  "id": "A24-03",
+  "dang": "NDB03024",
+  "mau": "hcn_chu_vi_hieu",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một sân chơi hình chữ nhật có chu vi 136 m, chiều rộng kém chiều dài 8 m. Tính diện tích sân chơi đó.",
+  "dap_an": "$1140\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nửa chu vi hình chữ nhật chính là tổng chiều dài và chiều rộng; biết thêm hiệu của chúng nên đây là bài tổng – hiệu.\n\n**Bước 1.** Tìm nửa chu vi: lấy chu vi chia cho 2.\n\n**Bước 2.** Tìm chiều rộng (số bé): lấy nửa chu vi trừ hiệu rồi chia cho 2; chiều dài bằng chiều rộng cộng hiệu.\n\n**Bước 3.** Tính diện tích: chiều dài nhân chiều rộng.\n\n**Chú ý:** Tổng của chiều dài và chiều rộng là NỬA chu vi, không phải cả chu vi.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNửa chu vi sân chơi là: $136:2=68\\,(m)$\n\nTa có sơ đồ:\n\n(Chiều rộng 1 đoạn; Chiều dài 1 đoạn và 8 m; tổng 68 m)\n\nChiều rộng sân chơi là: $(68-8):2=30\\,(m)$\n\nChiều dài sân chơi là: $30+8=38\\,(m)$\n\nDiện tích sân chơi là: $38\\times 30=1140\\,(m^2)$\n\nĐáp số: $1140\\,m^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 30,
+   "hang": [
+    {
+     "nhan": "Chiều rộng",
+     "phan": 1
+    },
+    {
+     "nhan": "Chiều dài",
+     "phan": 1,
+     "them": "8 m"
+    }
+   ],
+   "tong": "68 m",
+   "dau_hoi": [
+    "Chiều rộng",
+    "Chiều dài"
+   ]
+  }
+ },
+ {
+  "id": "A24-04",
+  "dang": "NDB03024",
+  "mau": "hcn_chu_vi_hv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Chu vi một hình chữ nhật bằng chu vi một hình vuông có diện tích $25\\,cm^2$. Biết chiều dài hình chữ nhật là 8 cm, tính diện tích hình chữ nhật đó.",
+  "dap_an": "$16\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Từ diện tích hình vuông tìm được cạnh (số nhân với chính nó bằng 25), rồi ra chu vi; chu vi đó cũng là chu vi hình chữ nhật, nên nửa chu vi là tổng chiều dài và chiều rộng.\n\n**Bước 1.** Tìm cạnh hình vuông: tìm số nhân với chính nó được 25.\n\n**Bước 2.** Tính chu vi hình vuông (cũng là chu vi hình chữ nhật), rồi nửa chu vi.\n\n**Bước 3.** Tìm chiều rộng hình chữ nhật: lấy nửa chu vi trừ chiều dài.\n\n**Bước 4.** Tính diện tích hình chữ nhật: chiều dài nhân chiều rộng.\n\n**Chú ý:** Hai hình chỉ có CHU VI bằng nhau, diện tích thì khác nhau — không lấy 25 làm diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $5\\times 5=25$ nên cạnh hình vuông dài 5 cm.\n\nChu vi hình vuông (cũng là chu vi hình chữ nhật) là: $5\\times 4=20\\,(cm)$\n\nNửa chu vi hình chữ nhật là: $20:2=10\\,(cm)$\n\nChiều rộng hình chữ nhật là: $10-8=2\\,(cm)$\n\nDiện tích hình chữ nhật là: $8\\times 2=16\\,(cm^2)$\n\nĐáp số: $16\\,cm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A24-05",
+  "dang": "NDB03024",
+  "mau": "hcn_chu_vi_hv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Chu vi một hình chữ nhật bằng chu vi một hình vuông có diện tích $196\\,m^2$. Biết chiều rộng hình chữ nhật là 9 m, tính diện tích hình chữ nhật đó.",
+  "dap_an": "$171\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Từ diện tích hình vuông tìm được cạnh (số nhân với chính nó bằng 196), rồi ra chu vi; chu vi đó cũng là chu vi hình chữ nhật, nên nửa chu vi là tổng chiều dài và chiều rộng.\n\n**Bước 1.** Tìm cạnh hình vuông: tìm số nhân với chính nó được 196.\n\n**Bước 2.** Tính chu vi hình vuông (cũng là chu vi hình chữ nhật), rồi nửa chu vi.\n\n**Bước 3.** Tìm chiều dài hình chữ nhật: lấy nửa chu vi trừ chiều rộng.\n\n**Bước 4.** Tính diện tích hình chữ nhật: chiều dài nhân chiều rộng.\n\n**Chú ý:** Hai hình chỉ có CHU VI bằng nhau, diện tích thì khác nhau — không lấy 196 làm diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $14\\times 14=196$ nên cạnh hình vuông dài 14 m.\n\nChu vi hình vuông (cũng là chu vi hình chữ nhật) là: $14\\times 4=56\\,(m)$\n\nNửa chu vi hình chữ nhật là: $56:2=28\\,(m)$\n\nChiều dài hình chữ nhật là: $28-9=19\\,(m)$\n\nDiện tích hình chữ nhật là: $19\\times 9=171\\,(m^2)$\n\nĐáp số: $171\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A24-06",
+  "dang": "NDB03024",
+  "mau": "hcn_chu_vi_hv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Chu vi một hình chữ nhật bằng chu vi một hình vuông có diện tích $121\\,dm^2$. Biết chiều dài hình chữ nhật là 16 dm, tính diện tích hình chữ nhật đó.",
+  "dap_an": "$96\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Từ diện tích hình vuông tìm được cạnh (số nhân với chính nó bằng 121), rồi ra chu vi; chu vi đó cũng là chu vi hình chữ nhật, nên nửa chu vi là tổng chiều dài và chiều rộng.\n\n**Bước 1.** Tìm cạnh hình vuông: tìm số nhân với chính nó được 121.\n\n**Bước 2.** Tính chu vi hình vuông (cũng là chu vi hình chữ nhật), rồi nửa chu vi.\n\n**Bước 3.** Tìm chiều rộng hình chữ nhật: lấy nửa chu vi trừ chiều dài.\n\n**Bước 4.** Tính diện tích hình chữ nhật: chiều dài nhân chiều rộng.\n\n**Chú ý:** Hai hình chỉ có CHU VI bằng nhau, diện tích thì khác nhau — không lấy 121 làm diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $11\\times 11=121$ nên cạnh hình vuông dài 11 dm.\n\nChu vi hình vuông (cũng là chu vi hình chữ nhật) là: $11\\times 4=44\\,(dm)$\n\nNửa chu vi hình chữ nhật là: $44:2=22\\,(dm)$\n\nChiều rộng hình chữ nhật là: $22-16=6\\,(dm)$\n\nDiện tích hình chữ nhật là: $16\\times 6=96\\,(dm^2)$\n\nĐáp số: $96\\,dm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A24-07",
+  "dang": "NDB03024",
+  "mau": "bh_hv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình bình hành có độ dài đáy 0,9 m, chiều cao tương ứng 4 dm. Một hình vuông có diện tích bằng diện tích hình bình hành đó. Tính độ dài cạnh hình vuông.",
+  "dap_an": "$6$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình bình hành bằng đáy nhân chiều cao (không chia 2). Hình vuông có cùng diện tích, nên cạnh hình vuông là số nhân với chính nó bằng diện tích đó.\n\n**Bước 1.** Đổi độ dài đáy ra đề-xi-mét cho cùng đơn vị với chiều cao.\n\n**Bước 2.** Tính diện tích hình bình hành: đáy nhân chiều cao.\n\n**Bước 3.** Tìm số nhân với chính nó bằng diện tích vừa tính: đó là cạnh hình vuông.\n\n**Chú ý:** Hình bình hành không chia 2 như hình tam giác; và phải đổi cùng đơn vị trước khi nhân.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐổi: $0,9\\,m=9\\,dm$.\n\nDiện tích hình bình hành (cũng là diện tích hình vuông) là: $9\\times 4=36\\,(dm^2)$\n\nVì $6\\times 6=36$ nên cạnh hình vuông dài 6 dm.\n\nĐáp số: $6$ dm.",
+  "hinh": null
+ },
+ {
+  "id": "A24-08",
+  "dang": "NDB03024",
+  "mau": "bh_hv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình bình hành có độ dài đáy 1,8 dm, chiều cao tương ứng 8 cm. Một hình vuông có diện tích bằng diện tích hình bình hành đó. Tính độ dài cạnh hình vuông.",
+  "dap_an": "$12$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình bình hành bằng đáy nhân chiều cao (không chia 2). Hình vuông có cùng diện tích, nên cạnh hình vuông là số nhân với chính nó bằng diện tích đó.\n\n**Bước 1.** Đổi độ dài đáy ra xăng-ti-mét cho cùng đơn vị với chiều cao.\n\n**Bước 2.** Tính diện tích hình bình hành: đáy nhân chiều cao.\n\n**Bước 3.** Tìm số nhân với chính nó bằng diện tích vừa tính: đó là cạnh hình vuông.\n\n**Chú ý:** Hình bình hành không chia 2 như hình tam giác; và phải đổi cùng đơn vị trước khi nhân.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐổi: $1,8\\,dm=18\\,cm$.\n\nDiện tích hình bình hành (cũng là diện tích hình vuông) là: $18\\times 8=144\\,(cm^2)$\n\nVì $12\\times 12=144$ nên cạnh hình vuông dài 12 cm.\n\nĐáp số: $12$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A24-09",
+  "dang": "NDB03024",
+  "mau": "bh_hv",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình bình hành có độ dài đáy 2,5 m, chiều cao tương ứng 4 dm. Một hình vuông có diện tích bằng diện tích hình bình hành đó. Tính độ dài cạnh hình vuông.",
+  "dap_an": "$10$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình bình hành bằng đáy nhân chiều cao (không chia 2). Hình vuông có cùng diện tích, nên cạnh hình vuông là số nhân với chính nó bằng diện tích đó.\n\n**Bước 1.** Đổi độ dài đáy ra đề-xi-mét cho cùng đơn vị với chiều cao.\n\n**Bước 2.** Tính diện tích hình bình hành: đáy nhân chiều cao.\n\n**Bước 3.** Tìm số nhân với chính nó bằng diện tích vừa tính: đó là cạnh hình vuông.\n\n**Chú ý:** Hình bình hành không chia 2 như hình tam giác; và phải đổi cùng đơn vị trước khi nhân.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐổi: $2,5\\,m=25\\,dm$.\n\nDiện tích hình bình hành (cũng là diện tích hình vuông) là: $25\\times 4=100\\,(dm^2)$\n\nVì $10\\times 10=100$ nên cạnh hình vuông dài 10 dm.\n\nĐáp số: $10$ dm.",
+  "hinh": null
+ },
+ {
+  "id": "A24-10",
+  "dang": "NDB03024",
+  "mau": "thoi_hcn",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình thoi có diện tích bằng diện tích một hình chữ nhật có chu vi 54 cm và chiều rộng 7 cm. Biết một đường chéo của hình thoi dài 14 cm, tính độ dài đường chéo còn lại.",
+  "dap_an": "$20$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình thoi bằng tích hai đường chéo chia 2, nên đường chéo còn lại bằng diện tích nhân 2 rồi chia cho đường chéo đã biết; diện tích lấy từ hình chữ nhật.\n\n**Bước 1.** Tìm nửa chu vi hình chữ nhật, rồi chiều dài (nửa chu vi trừ chiều rộng).\n\n**Bước 2.** Tính diện tích hình chữ nhật; đó cũng là diện tích hình thoi.\n\n**Bước 3.** Tìm đường chéo còn lại: diện tích nhân 2 rồi chia cho đường chéo đã biết.\n\n**Chú ý:** Hình thoi có bước chia 2 (khác hình chữ nhật, hình bình hành), nên tìm ngược phải nhân 2 trước.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNửa chu vi hình chữ nhật là: $54:2=27\\,(cm)$\n\nChiều dài hình chữ nhật là: $27-7=20\\,(cm)$\n\nDiện tích hình chữ nhật (cũng là diện tích hình thoi) là: $20\\times 7=140\\,(cm^2)$\n\nĐộ dài đường chéo còn lại là: $140\\times 2:14=20\\,(cm)$\n\nĐáp số: $20$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A24-11",
+  "dang": "NDB03024",
+  "mau": "thoi_hcn",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình thoi có diện tích bằng diện tích một hình chữ nhật có chu vi 30 dm và chiều rộng 5 dm. Biết một đường chéo của hình thoi dài 8 dm, tính độ dài đường chéo còn lại.",
+  "dap_an": "$12,5$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình thoi bằng tích hai đường chéo chia 2, nên đường chéo còn lại bằng diện tích nhân 2 rồi chia cho đường chéo đã biết; diện tích lấy từ hình chữ nhật.\n\n**Bước 1.** Tìm nửa chu vi hình chữ nhật, rồi chiều dài (nửa chu vi trừ chiều rộng).\n\n**Bước 2.** Tính diện tích hình chữ nhật; đó cũng là diện tích hình thoi.\n\n**Bước 3.** Tìm đường chéo còn lại: diện tích nhân 2 rồi chia cho đường chéo đã biết.\n\n**Chú ý:** Hình thoi có bước chia 2 (khác hình chữ nhật, hình bình hành), nên tìm ngược phải nhân 2 trước.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNửa chu vi hình chữ nhật là: $30:2=15\\,(dm)$\n\nChiều dài hình chữ nhật là: $15-5=10\\,(dm)$\n\nDiện tích hình chữ nhật (cũng là diện tích hình thoi) là: $10\\times 5=50\\,(dm^2)$\n\nĐộ dài đường chéo còn lại là: $50\\times 2:8=12,5\\,(dm)$\n\nĐáp số: $12,5$ dm.",
+  "hinh": null
+ },
+ {
+  "id": "A24-12",
+  "dang": "NDB03024",
+  "mau": "thoi_hcn",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình thoi có diện tích bằng diện tích một hình chữ nhật có chu vi 64 m và chiều rộng 11 m. Biết một đường chéo của hình thoi dài 14 m, tính độ dài đường chéo còn lại.",
+  "dap_an": "$33$ m",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình thoi bằng tích hai đường chéo chia 2, nên đường chéo còn lại bằng diện tích nhân 2 rồi chia cho đường chéo đã biết; diện tích lấy từ hình chữ nhật.\n\n**Bước 1.** Tìm nửa chu vi hình chữ nhật, rồi chiều dài (nửa chu vi trừ chiều rộng).\n\n**Bước 2.** Tính diện tích hình chữ nhật; đó cũng là diện tích hình thoi.\n\n**Bước 3.** Tìm đường chéo còn lại: diện tích nhân 2 rồi chia cho đường chéo đã biết.\n\n**Chú ý:** Hình thoi có bước chia 2 (khác hình chữ nhật, hình bình hành), nên tìm ngược phải nhân 2 trước.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNửa chu vi hình chữ nhật là: $64:2=32\\,(m)$\n\nChiều dài hình chữ nhật là: $32-11=21\\,(m)$\n\nDiện tích hình chữ nhật (cũng là diện tích hình thoi) là: $21\\times 11=231\\,(m^2)$\n\nĐộ dài đường chéo còn lại là: $231\\times 2:14=33\\,(m)$\n\nĐáp số: $33$ m.",
+  "hinh": null
+ },
+ {
+  "id": "A24-13",
+  "dang": "NDB03024",
+  "mau": "bh_hcn_chu_vi",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình bình hành có độ dài đáy 15 cm, chiều cao bằng $\\dfrac{3}{5}$ độ dài đáy. Một hình chữ nhật có diện tích bằng diện tích hình bình hành đó và có chiều rộng 9 cm. Tính chu vi hình chữ nhật.",
+  "dap_an": "$48$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai hình có cùng diện tích: tính diện tích hình bình hành (đáy nhân chiều cao), rồi từ diện tích và chiều rộng tìm chiều dài hình chữ nhật.\n\n**Bước 1.** Tìm chiều cao hình bình hành: lấy đáy nhân với $\\dfrac{3}{5}$.\n\n**Bước 2.** Tính diện tích hình bình hành: đáy nhân chiều cao; đó cũng là diện tích hình chữ nhật.\n\n**Bước 3.** Tìm chiều dài hình chữ nhật: diện tích chia cho chiều rộng.\n\n**Bước 4.** Tính chu vi hình chữ nhật: (chiều dài cộng chiều rộng) nhân 2.\n\n**Chú ý:** Đề hỏi CHU VI hình chữ nhật, không dừng ở chiều dài hay diện tích.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao hình bình hành là: $15\\times \\dfrac{3}{5}=9\\,(cm)$\n\nDiện tích hình bình hành (cũng là diện tích hình chữ nhật) là: $15\\times 9=135\\,(cm^2)$\n\nChiều dài hình chữ nhật là: $135:9=15\\,(cm)$\n\nChu vi hình chữ nhật là: $(15+9)\\times 2=48\\,(cm)$\n\nĐáp số: $48$ cm.",
+  "hinh": null
+ },
+ {
+  "id": "A24-14",
+  "dang": "NDB03024",
+  "mau": "bh_hcn_chu_vi",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình bình hành có độ dài đáy 20 m, chiều cao bằng $\\dfrac{3}{5}$ độ dài đáy. Một hình chữ nhật có diện tích bằng diện tích hình bình hành đó và có chiều rộng 10 m. Tính chu vi hình chữ nhật.",
+  "dap_an": "$68$ m",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai hình có cùng diện tích: tính diện tích hình bình hành (đáy nhân chiều cao), rồi từ diện tích và chiều rộng tìm chiều dài hình chữ nhật.\n\n**Bước 1.** Tìm chiều cao hình bình hành: lấy đáy nhân với $\\dfrac{3}{5}$.\n\n**Bước 2.** Tính diện tích hình bình hành: đáy nhân chiều cao; đó cũng là diện tích hình chữ nhật.\n\n**Bước 3.** Tìm chiều dài hình chữ nhật: diện tích chia cho chiều rộng.\n\n**Bước 4.** Tính chu vi hình chữ nhật: (chiều dài cộng chiều rộng) nhân 2.\n\n**Chú ý:** Đề hỏi CHU VI hình chữ nhật, không dừng ở chiều dài hay diện tích.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao hình bình hành là: $20\\times \\dfrac{3}{5}=12\\,(m)$\n\nDiện tích hình bình hành (cũng là diện tích hình chữ nhật) là: $20\\times 12=240\\,(m^2)$\n\nChiều dài hình chữ nhật là: $240:10=24\\,(m)$\n\nChu vi hình chữ nhật là: $(24+10)\\times 2=68\\,(m)$\n\nĐáp số: $68$ m.",
+  "hinh": null
+ },
+ {
+  "id": "A24-15",
+  "dang": "NDB03024",
+  "mau": "bh_hcn_chu_vi",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình bình hành có độ dài đáy 12 dm, chiều cao bằng $\\dfrac{1}{2}$ độ dài đáy. Một hình chữ nhật có diện tích bằng diện tích hình bình hành đó và có chiều rộng 6 dm. Tính chu vi hình chữ nhật.",
+  "dap_an": "$36$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai hình có cùng diện tích: tính diện tích hình bình hành (đáy nhân chiều cao), rồi từ diện tích và chiều rộng tìm chiều dài hình chữ nhật.\n\n**Bước 1.** Tìm chiều cao hình bình hành: lấy đáy nhân với $\\dfrac{1}{2}$.\n\n**Bước 2.** Tính diện tích hình bình hành: đáy nhân chiều cao; đó cũng là diện tích hình chữ nhật.\n\n**Bước 3.** Tìm chiều dài hình chữ nhật: diện tích chia cho chiều rộng.\n\n**Bước 4.** Tính chu vi hình chữ nhật: (chiều dài cộng chiều rộng) nhân 2.\n\n**Chú ý:** Đề hỏi CHU VI hình chữ nhật, không dừng ở chiều dài hay diện tích.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao hình bình hành là: $12\\times \\dfrac{1}{2}=6\\,(dm)$\n\nDiện tích hình bình hành (cũng là diện tích hình chữ nhật) là: $12\\times 6=72\\,(dm^2)$\n\nChiều dài hình chữ nhật là: $72:6=12\\,(dm)$\n\nChu vi hình chữ nhật là: $(12+6)\\times 2=36\\,(dm)$\n\nĐáp số: $36$ dm.",
+  "hinh": null
+ },
+ {
+  "id": "A31-01",
+  "dang": "NDB03031",
+  "mau": "kd_day_lon_tbc",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một thửa ruộng hình thang có trung bình cộng độ dài hai đáy là 40 m. Sau khi tăng đáy lớn thêm 4 m thì diện tích thửa ruộng tăng thêm $30\\,m^2$. Tính diện tích thửa ruộng ban đầu.",
+  "dap_an": "$600\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phần diện tích tăng thêm là một hình tam giác có đáy 4 m (đoạn kéo dài) và chiều cao bằng chiều cao của thửa ruộng; từ đó tìm được chiều cao.\n\n**Bước 1.** Nhận ra phần tăng thêm là hình tam giác có đáy 4 m, chiều cao bằng chiều cao hình thang.\n\n**Bước 2.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 4 m.\n\n**Bước 3.** Tìm tổng hai đáy: trung bình cộng nhân 2.\n\n**Bước 4.** Tính diện tích ban đầu: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Trung bình cộng hai đáy chưa phải tổng hai đáy; và diện tích hỏi là của thửa ruộng BAN ĐẦU, không cộng phần tăng thêm.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là một hình tam giác có đáy 4 m và chiều cao bằng chiều cao của thửa ruộng.\n\nChiều cao của thửa ruộng là: $30\\times 2:4=15\\,(m)$\n\nTổng độ dài hai đáy là: $40\\times 2=80\\,(m)$\n\nDiện tích thửa ruộng ban đầu là: $80\\times 15:2=600\\,(m^2)$\n\nĐáp số: $600\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-02",
+  "dang": "NDB03031",
+  "mau": "kd_day_lon_tbc",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một mảnh vườn hình thang có trung bình cộng độ dài hai đáy là 20,5 m. Nếu kéo dài đáy lớn thêm 8 m thì diện tích mảnh vườn tăng thêm $68\\,m^2$. Tính diện tích mảnh vườn ban đầu.",
+  "dap_an": "$348,5\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phần diện tích tăng thêm là một hình tam giác có đáy 8 m (đoạn kéo dài) và chiều cao bằng chiều cao của mảnh vườn; từ đó tìm được chiều cao.\n\n**Bước 1.** Nhận ra phần tăng thêm là hình tam giác có đáy 8 m, chiều cao bằng chiều cao hình thang.\n\n**Bước 2.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 8 m.\n\n**Bước 3.** Tìm tổng hai đáy: trung bình cộng nhân 2.\n\n**Bước 4.** Tính diện tích ban đầu: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Trung bình cộng hai đáy chưa phải tổng hai đáy; và diện tích hỏi là của mảnh vườn BAN ĐẦU, không cộng phần tăng thêm.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là một hình tam giác có đáy 8 m và chiều cao bằng chiều cao của mảnh vườn.\n\nChiều cao của mảnh vườn là: $68\\times 2:8=17\\,(m)$\n\nTổng độ dài hai đáy là: $20,5\\times 2=41\\,(m)$\n\nDiện tích mảnh vườn ban đầu là: $41\\times 17:2=348,5\\,(m^2)$\n\nĐáp số: $348,5\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-03",
+  "dang": "NDB03031",
+  "mau": "kd_day_lon_tbc",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm bìa hình thang có trung bình cộng độ dài hai đáy là 28 cm. Nếu kéo dài đáy lớn thêm 9 cm thì diện tích tấm bìa tăng thêm $108\\,cm^2$. Tính diện tích tấm bìa ban đầu.",
+  "dap_an": "$672\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phần diện tích tăng thêm là một hình tam giác có đáy 9 cm (đoạn kéo dài) và chiều cao bằng chiều cao của tấm bìa; từ đó tìm được chiều cao.\n\n**Bước 1.** Nhận ra phần tăng thêm là hình tam giác có đáy 9 cm, chiều cao bằng chiều cao hình thang.\n\n**Bước 2.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 9 cm.\n\n**Bước 3.** Tìm tổng hai đáy: trung bình cộng nhân 2.\n\n**Bước 4.** Tính diện tích ban đầu: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Trung bình cộng hai đáy chưa phải tổng hai đáy; và diện tích hỏi là của tấm bìa BAN ĐẦU, không cộng phần tăng thêm.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là một hình tam giác có đáy 9 cm và chiều cao bằng chiều cao của tấm bìa.\n\nChiều cao của tấm bìa là: $108\\times 2:9=24\\,(cm)$\n\nTổng độ dài hai đáy là: $28\\times 2=56\\,(cm)$\n\nDiện tích tấm bìa ban đầu là: $56\\times 24:2=672\\,(cm^2)$\n\nĐáp số: $672\\,cm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-04",
+  "dang": "NDB03031",
+  "mau": "kd_day_be",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Hình thang MNPQ có tổng độ dài hai đáy MN và PQ là 42 m. Nếu mở rộng đáy bé MN thêm 5 m thì diện tích hình thang sẽ tăng thêm $42,5\\,m^2$. Tính diện tích hình thang MNPQ đã cho.",
+  "dap_an": "$357\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mở rộng đáy bé thêm 5 m thì phần thêm là một hình tam giác có đáy 5 m, đỉnh nằm trên đáy lớn, nên chiều cao của nó chính là chiều cao hình thang.\n\n**Bước 1.** Nhận ra phần tăng thêm là hình tam giác đáy 5 m, cùng chiều cao với hình thang.\n\n**Bước 2.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 5 m.\n\n**Bước 3.** Tính diện tích hình thang MNPQ: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Đáy của hình tam giác thêm vào là đoạn mở rộng 5 m, không phải đáy bé MN.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là một hình tam giác có đáy 5 m và chiều cao bằng chiều cao của hình thang MNPQ.\n\nChiều cao của hình thang MNPQ là: $42,5\\times 2:5=17\\,(m)$\n\nDiện tích hình thang MNPQ là: $42\\times 17:2=357\\,(m^2)$\n\nĐáp số: $357\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-05",
+  "dang": "NDB03031",
+  "mau": "kd_day_be",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Hình thang EGHK có đáy bé EG dài 22 dm, đáy lớn HK dài 32 dm. Nếu mở rộng đáy bé EG thêm 5 dm thì diện tích hình thang sẽ tăng thêm $35\\,dm^2$. Tính diện tích hình thang EGHK đã cho.",
+  "dap_an": "$378\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mở rộng đáy bé thêm 5 dm thì phần thêm là một hình tam giác có đáy 5 dm, đỉnh nằm trên đáy lớn, nên chiều cao của nó chính là chiều cao hình thang.\n\n**Bước 1.** Nhận ra phần tăng thêm là hình tam giác đáy 5 dm, cùng chiều cao với hình thang.\n\n**Bước 2.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 5 dm.\n\n**Bước 3.** Tìm tổng hai đáy của hình thang EGHK từ dữ kiện đề cho.\n\n**Bước 4.** Tính diện tích hình thang EGHK: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Đáy của hình tam giác thêm vào là đoạn mở rộng 5 dm, không phải đáy bé EG.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là một hình tam giác có đáy 5 dm và chiều cao bằng chiều cao của hình thang EGHK.\n\nChiều cao của hình thang EGHK là: $35\\times 2:5=14\\,(dm)$\n\nTổng độ dài hai đáy là: $22+32=54\\,(dm)$\n\nDiện tích hình thang EGHK là: $54\\times 14:2=378\\,(dm^2)$\n\nĐáp số: $378\\,dm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-06",
+  "dang": "NDB03031",
+  "mau": "kd_day_be",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Hình thang DEGH có đáy lớn GH dài 32 cm, đáy bé DE ngắn hơn đáy lớn 18 cm. Nếu mở rộng đáy bé DE thêm 4 cm thì diện tích hình thang sẽ tăng thêm $14\\,cm^2$. Tính diện tích hình thang DEGH đã cho.",
+  "dap_an": "$161\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mở rộng đáy bé thêm 4 cm thì phần thêm là một hình tam giác có đáy 4 cm, đỉnh nằm trên đáy lớn, nên chiều cao của nó chính là chiều cao hình thang.\n\n**Bước 1.** Nhận ra phần tăng thêm là hình tam giác đáy 4 cm, cùng chiều cao với hình thang.\n\n**Bước 2.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 4 cm.\n\n**Bước 3.** Tìm tổng hai đáy của hình thang DEGH từ dữ kiện đề cho.\n\n**Bước 4.** Tính diện tích hình thang DEGH: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Đáy của hình tam giác thêm vào là đoạn mở rộng 4 cm, không phải đáy bé DE.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần diện tích tăng thêm là một hình tam giác có đáy 4 cm và chiều cao bằng chiều cao của hình thang DEGH.\n\nChiều cao của hình thang DEGH là: $14\\times 2:4=7\\,(cm)$\n\nĐộ dài đáy bé DE là: $32-18=14\\,(cm)$\n\nTổng độ dài hai đáy là: $14+32=46\\,(cm)$\n\nDiện tích hình thang DEGH là: $46\\times 7:2=161\\,(cm^2)$\n\nĐáp số: $161\\,cm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-07",
+  "dang": "NDB03031",
+  "mau": "kd_hai_day",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một mảnh đất hình thang có tổng độ dài hai đáy là 52 m. Nếu kéo dài đáy bé thêm 7 m và đáy lớn thêm 15 m về cùng một phía thì diện tích mảnh đất sẽ tăng thêm $132\\,m^2$. Tính diện tích mảnh đất hình thang lúc đầu.",
+  "dap_an": "$312\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Kéo dài cả hai đáy về cùng một phía thì phần thêm là một hình thang nhỏ có hai đáy 7 m và 15 m, chiều cao bằng chiều cao mảnh đất.\n\n**Bước 1.** Nhận ra phần tăng thêm là hình thang có hai đáy là hai đoạn kéo dài.\n\n**Bước 2.** Tính tổng hai đáy của phần tăng thêm.\n\n**Bước 3.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho tổng đó.\n\n**Bước 4.** Tính diện tích mảnh đất lúc đầu: tổng hai đáy ban đầu nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Phần tăng thêm là hình thang (không phải tam giác) vì cả hai đáy đều được kéo dài; chia cho tổng hai đoạn kéo dài.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần tăng thêm là một hình thang có hai đáy dài 7 m và 15 m, chiều cao bằng chiều cao của mảnh đất.\n\nTổng độ dài hai đáy của phần tăng thêm là: $7+15=22\\,(m)$\n\nChiều cao của mảnh đất là: $132\\times 2:22=12\\,(m)$\n\nDiện tích mảnh đất lúc đầu là: $52\\times 12:2=312\\,(m^2)$\n\nĐáp số: $312\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-08",
+  "dang": "NDB03031",
+  "mau": "kd_hai_day",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một thửa ruộng hình thang có tổng độ dài hai đáy là 65 m. Nếu kéo dài đáy bé thêm 2,5 m và đáy lớn thêm 7,5 m về cùng một phía thì diện tích thửa ruộng sẽ tăng thêm $50\\,m^2$. Tính diện tích thửa ruộng hình thang lúc đầu.",
+  "dap_an": "$325\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Kéo dài cả hai đáy về cùng một phía thì phần thêm là một hình thang nhỏ có hai đáy 2,5 m và 7,5 m, chiều cao bằng chiều cao thửa ruộng.\n\n**Bước 1.** Nhận ra phần tăng thêm là hình thang có hai đáy là hai đoạn kéo dài.\n\n**Bước 2.** Tính tổng hai đáy của phần tăng thêm.\n\n**Bước 3.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho tổng đó.\n\n**Bước 4.** Tính diện tích thửa ruộng lúc đầu: tổng hai đáy ban đầu nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Phần tăng thêm là hình thang (không phải tam giác) vì cả hai đáy đều được kéo dài; chia cho tổng hai đoạn kéo dài.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần tăng thêm là một hình thang có hai đáy dài 2,5 m và 7,5 m, chiều cao bằng chiều cao của thửa ruộng.\n\nTổng độ dài hai đáy của phần tăng thêm là: $2,5+7,5=10\\,(m)$\n\nChiều cao của thửa ruộng là: $50\\times 2:10=10\\,(m)$\n\nDiện tích thửa ruộng lúc đầu là: $65\\times 10:2=325\\,(m^2)$\n\nĐáp số: $325\\,m^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-09",
+  "dang": "NDB03031",
+  "mau": "kd_hai_day",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm bìa hình thang có tổng độ dài hai đáy là 34 cm. Nếu kéo dài đáy bé thêm 7 cm và đáy lớn thêm 17 cm về cùng một phía thì diện tích tấm bìa sẽ tăng thêm $228\\,cm^2$. Tính diện tích tấm bìa hình thang lúc đầu.",
+  "dap_an": "$323\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Kéo dài cả hai đáy về cùng một phía thì phần thêm là một hình thang nhỏ có hai đáy 7 cm và 17 cm, chiều cao bằng chiều cao tấm bìa.\n\n**Bước 1.** Nhận ra phần tăng thêm là hình thang có hai đáy là hai đoạn kéo dài.\n\n**Bước 2.** Tính tổng hai đáy của phần tăng thêm.\n\n**Bước 3.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho tổng đó.\n\n**Bước 4.** Tính diện tích tấm bìa lúc đầu: tổng hai đáy ban đầu nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Phần tăng thêm là hình thang (không phải tam giác) vì cả hai đáy đều được kéo dài; chia cho tổng hai đoạn kéo dài.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần tăng thêm là một hình thang có hai đáy dài 7 cm và 17 cm, chiều cao bằng chiều cao của tấm bìa.\n\nTổng độ dài hai đáy của phần tăng thêm là: $7+17=24\\,(cm)$\n\nChiều cao của tấm bìa là: $228\\times 2:24=19\\,(cm)$\n\nDiện tích tấm bìa lúc đầu là: $34\\times 19:2=323\\,(cm^2)$\n\nĐáp số: $323\\,cm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-10",
+  "dang": "NDB03031",
+  "mau": "kd_thanh_hcn",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một mảnh vườn hình thang vuông có đáy bé bằng $\\dfrac{3}{5}$ đáy lớn. Để mảnh vườn đó trở thành hình chữ nhật cần kéo dài đáy bé thêm 12 m, khi đó diện tích tăng thêm $198\\,m^2$. Tính diện tích mảnh vườn hình thang lúc đầu.",
+  "dap_an": "$792\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Kéo dài đáy bé thêm 12 m thì được hình chữ nhật, nên đáy lớn dài hơn đáy bé đúng 12 m; phần thêm là tam giác vuông có một cạnh góc vuông 12 m, cạnh góc vuông kia là chiều cao. Biết hiệu và tỉ số hai đáy nên dùng bài hiệu – tỉ.\n\n**Bước 1.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 12 m.\n\n**Bước 2.** Nhận ra hiệu hai đáy là 12 m; đáy lớn 5 phần, đáy bé 3 phần.\n\n**Bước 3.** Tìm đáy lớn: hiệu chia cho hiệu số phần rồi nhân với 5; đáy bé bằng đáy lớn trừ 12 m.\n\n**Bước 4.** Tính diện tích hình thang lúc đầu: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Hỏi diện tích hình thang LÚC ĐẦU, không phải diện tích hình chữ nhật sau khi kéo dài.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nKéo dài đáy bé thêm 12 m thì được hình chữ nhật nên đáy lớn dài hơn đáy bé 12 m.\n\nPhần tăng thêm là một hình tam giác vuông có một cạnh góc vuông dài 12 m, cạnh góc vuông kia bằng chiều cao của mảnh vườn.\n\nChiều cao của mảnh vườn là: $198\\times 2:12=33\\,(m)$\n\nCoi đáy lớn là 5 phần bằng nhau thì đáy bé là 3 phần như thế.\n\nTa có sơ đồ:\n\n(Đáy lớn 5 phần; Đáy bé 3 phần; hiệu 12 m)\n\nHiệu số phần bằng nhau là: $5-3=2$ (phần)\n\nĐáy lớn của mảnh vườn là: $12:2\\times 5=30\\,(m)$\n\nĐáy bé của mảnh vườn là: $30-12=18\\,(m)$\n\nDiện tích mảnh vườn lúc đầu là: $(18+30)\\times 33:2=792\\,(m^2)$\n\nĐáp số: $792\\,m^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 6,
+   "hang": [
+    {
+     "nhan": "Đáy lớn",
+     "phan": 5
+    },
+    {
+     "nhan": "Đáy bé",
+     "phan": 3
+    }
+   ],
+   "hieu": "12 m",
+   "dau_hoi": [
+    "Đáy lớn",
+    "Đáy bé"
+   ]
+  }
+ },
+ {
+  "id": "A31-11",
+  "dang": "NDB03031",
+  "mau": "kd_thanh_hcn",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một tấm bìa hình thang vuông có đáy bé bằng $\\dfrac{2}{3}$ đáy lớn. Để tấm bìa đó trở thành hình chữ nhật cần kéo dài đáy bé thêm 9 cm, khi đó diện tích tăng thêm $27\\,cm^2$. Tính diện tích tấm bìa hình thang lúc đầu.",
+  "dap_an": "$135\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Kéo dài đáy bé thêm 9 cm thì được hình chữ nhật, nên đáy lớn dài hơn đáy bé đúng 9 cm; phần thêm là tam giác vuông có một cạnh góc vuông 9 cm, cạnh góc vuông kia là chiều cao. Biết hiệu và tỉ số hai đáy nên dùng bài hiệu – tỉ.\n\n**Bước 1.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 9 cm.\n\n**Bước 2.** Nhận ra hiệu hai đáy là 9 cm; đáy lớn 3 phần, đáy bé 2 phần.\n\n**Bước 3.** Tìm đáy lớn: hiệu chia cho hiệu số phần rồi nhân với 3; đáy bé bằng đáy lớn trừ 9 cm.\n\n**Bước 4.** Tính diện tích hình thang lúc đầu: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Hỏi diện tích hình thang LÚC ĐẦU, không phải diện tích hình chữ nhật sau khi kéo dài.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nKéo dài đáy bé thêm 9 cm thì được hình chữ nhật nên đáy lớn dài hơn đáy bé 9 cm.\n\nPhần tăng thêm là một hình tam giác vuông có một cạnh góc vuông dài 9 cm, cạnh góc vuông kia bằng chiều cao của tấm bìa.\n\nChiều cao của tấm bìa là: $27\\times 2:9=6\\,(cm)$\n\nCoi đáy lớn là 3 phần bằng nhau thì đáy bé là 2 phần như thế.\n\nTa có sơ đồ:\n\n(Đáy lớn 3 phần; Đáy bé 2 phần; hiệu 9 cm)\n\nHiệu số phần bằng nhau là: $3-2=1$ (phần)\n\nĐáy lớn của tấm bìa là: $9:1\\times 3=27\\,(cm)$\n\nĐáy bé của tấm bìa là: $27-9=18\\,(cm)$\n\nDiện tích tấm bìa lúc đầu là: $(18+27)\\times 6:2=135\\,(cm^2)$\n\nĐáp số: $135\\,cm^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 9,
+   "hang": [
+    {
+     "nhan": "Đáy lớn",
+     "phan": 3
+    },
+    {
+     "nhan": "Đáy bé",
+     "phan": 2
+    }
+   ],
+   "hieu": "9 cm",
+   "dau_hoi": [
+    "Đáy lớn",
+    "Đáy bé"
+   ]
+  }
+ },
+ {
+  "id": "A31-12",
+  "dang": "NDB03031",
+  "mau": "kd_thanh_hcn",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một thửa ruộng hình thang vuông có đáy bé bằng $\\dfrac{3}{4}$ đáy lớn. Để thửa ruộng đó trở thành hình chữ nhật cần kéo dài đáy bé thêm 13 m, khi đó diện tích tăng thêm $78\\,m^2$. Tính diện tích thửa ruộng hình thang lúc đầu.",
+  "dap_an": "$546\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Kéo dài đáy bé thêm 13 m thì được hình chữ nhật, nên đáy lớn dài hơn đáy bé đúng 13 m; phần thêm là tam giác vuông có một cạnh góc vuông 13 m, cạnh góc vuông kia là chiều cao. Biết hiệu và tỉ số hai đáy nên dùng bài hiệu – tỉ.\n\n**Bước 1.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 13 m.\n\n**Bước 2.** Nhận ra hiệu hai đáy là 13 m; đáy lớn 4 phần, đáy bé 3 phần.\n\n**Bước 3.** Tìm đáy lớn: hiệu chia cho hiệu số phần rồi nhân với 4; đáy bé bằng đáy lớn trừ 13 m.\n\n**Bước 4.** Tính diện tích hình thang lúc đầu: tổng hai đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Hỏi diện tích hình thang LÚC ĐẦU, không phải diện tích hình chữ nhật sau khi kéo dài.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nKéo dài đáy bé thêm 13 m thì được hình chữ nhật nên đáy lớn dài hơn đáy bé 13 m.\n\nPhần tăng thêm là một hình tam giác vuông có một cạnh góc vuông dài 13 m, cạnh góc vuông kia bằng chiều cao của thửa ruộng.\n\nChiều cao của thửa ruộng là: $78\\times 2:13=12\\,(m)$\n\nCoi đáy lớn là 4 phần bằng nhau thì đáy bé là 3 phần như thế.\n\nTa có sơ đồ:\n\n(Đáy lớn 4 phần; Đáy bé 3 phần; hiệu 13 m)\n\nHiệu số phần bằng nhau là: $4-3=1$ (phần)\n\nĐáy lớn của thửa ruộng là: $13:1\\times 4=52\\,(m)$\n\nĐáy bé của thửa ruộng là: $52-13=39\\,(m)$\n\nDiện tích thửa ruộng lúc đầu là: $(39+52)\\times 12:2=546\\,(m^2)$\n\nĐáp số: $546\\,m^2$.",
+  "hinh": null,
+  "so_do": {
+   "gia_tri_phan": 13,
+   "hang": [
+    {
+     "nhan": "Đáy lớn",
+     "phan": 4
+    },
+    {
+     "nhan": "Đáy bé",
+     "phan": 3
+    }
+   ],
+   "hieu": "13 m",
+   "dau_hoi": [
+    "Đáy lớn",
+    "Đáy bé"
+   ]
+  }
+ },
+ {
+  "id": "A31-13",
+  "dang": "NDB03031",
+  "mau": "kd_tg_keo_day",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình tam giác có cạnh đáy bằng $\\dfrac{7}{4}$ chiều cao. Nếu kéo dài cạnh đáy thêm 2 dm thì diện tích của hình tam giác tăng thêm $28\\,dm^2$. Tính diện tích hình tam giác đó.",
+  "dap_an": "$686\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Kéo dài cạnh đáy thêm 2 dm thì phần thêm là một hình tam giác có đáy 2 dm và chung đỉnh với tam giác cũ, nên có cùng chiều cao; tìm được chiều cao thì tìm được cạnh đáy.\n\n**Bước 1.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 2 dm.\n\n**Bước 2.** Tìm cạnh đáy từ chiều cao theo quan hệ đề cho.\n\n**Bước 3.** Tính diện tích tam giác ban đầu: cạnh đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Diện tích hỏi là của tam giác ban đầu, không cộng thêm phần $28\\,dm^2$.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần tăng thêm là một hình tam giác có đáy 2 dm và chiều cao bằng chiều cao của hình tam giác ban đầu.\n\nChiều cao của hình tam giác là: $28\\times 2:2=28\\,(dm)$\n\nCạnh đáy của hình tam giác là: $28\\times \\dfrac{7}{4}=49\\,(dm)$\n\nDiện tích hình tam giác là: $49\\times 28:2=686\\,(dm^2)$\n\nĐáp số: $686\\,dm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-14",
+  "dang": "NDB03031",
+  "mau": "kd_tg_keo_day",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình tam giác có cạnh đáy gấp 3 lần chiều cao. Nếu kéo dài cạnh đáy thêm 2 cm thì diện tích của hình tam giác tăng thêm $24\\,cm^2$. Tính diện tích hình tam giác đó.",
+  "dap_an": "$864\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Kéo dài cạnh đáy thêm 2 cm thì phần thêm là một hình tam giác có đáy 2 cm và chung đỉnh với tam giác cũ, nên có cùng chiều cao; tìm được chiều cao thì tìm được cạnh đáy.\n\n**Bước 1.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 2 cm.\n\n**Bước 2.** Tìm cạnh đáy từ chiều cao theo quan hệ đề cho.\n\n**Bước 3.** Tính diện tích tam giác ban đầu: cạnh đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Diện tích hỏi là của tam giác ban đầu, không cộng thêm phần $24\\,cm^2$.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần tăng thêm là một hình tam giác có đáy 2 cm và chiều cao bằng chiều cao của hình tam giác ban đầu.\n\nChiều cao của hình tam giác là: $24\\times 2:2=24\\,(cm)$\n\nCạnh đáy của hình tam giác là: $24\\times 3=72\\,(cm)$\n\nDiện tích hình tam giác là: $72\\times 24:2=864\\,(cm^2)$\n\nĐáp số: $864\\,cm^2$.",
+  "hinh": null
+ },
+ {
+  "id": "A31-15",
+  "dang": "NDB03031",
+  "mau": "kd_tg_keo_day",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một hình tam giác có chiều cao bằng $\\dfrac{2}{3}$ cạnh đáy. Nếu kéo dài cạnh đáy thêm 6 dm thì diện tích của hình tam giác tăng thêm $45\\,dm^2$. Tính diện tích hình tam giác đó.",
+  "dap_an": "$168,75\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Kéo dài cạnh đáy thêm 6 dm thì phần thêm là một hình tam giác có đáy 6 dm và chung đỉnh với tam giác cũ, nên có cùng chiều cao; tìm được chiều cao thì tìm được cạnh đáy.\n\n**Bước 1.** Tìm chiều cao: diện tích tăng thêm nhân 2 rồi chia cho 6 dm.\n\n**Bước 2.** Chiều cao bằng $\\dfrac{2}{3}$ cạnh đáy nên tìm cạnh đáy bằng cách lấy chiều cao chia cho $\\dfrac{2}{3}$.\n\n**Bước 3.** Tính diện tích tam giác ban đầu: cạnh đáy nhân chiều cao rồi chia cho 2.\n\n**Chú ý:** Diện tích hỏi là của tam giác ban đầu, không cộng thêm phần $45\\,dm^2$.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nPhần tăng thêm là một hình tam giác có đáy 6 dm và chiều cao bằng chiều cao của hình tam giác ban đầu.\n\nChiều cao của hình tam giác là: $45\\times 2:6=15\\,(dm)$\n\nCạnh đáy của hình tam giác là: $15:\\dfrac{2}{3}=22,5\\,(dm)$\n\nDiện tích hình tam giác là: $22,5\\times 15:2=168,75\\,(dm^2)$\n\nĐáp số: $168,75\\,dm^2$.",
+  "hinh": null
+ }
+]

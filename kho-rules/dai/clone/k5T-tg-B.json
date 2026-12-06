@@ -1,0 +1,3755 @@
+[
+ {
+  "id": "B25-01",
+  "dang": "NDB03025",
+  "mau": "canh_so_do",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC, điểm M nằm trên cạnh BC sao cho $BM=8$ cm và $MC=6$ cm (như hình vẽ). Biết diện tích tam giác ABM là $36\\,cm^2$. Tính diện tích tam giác AMC (phần tô màu).",
+  "dap_an": "$27\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác AMC và ABM có chung đỉnh A, hai đáy MC và BM cùng nằm trên BC nên có chung đường cao hạ từ A; tỉ số diện tích bằng tỉ số hai đáy.\n\n**Bước 1.** Chỉ ra hai tam giác AMC và ABM có chung đường cao hạ từ A xuống BC.\n\n**Bước 2.** Lập tỉ số hai đáy MC và BM từ hai số đo đề cho rồi rút gọn.\n\n**Bước 3.** Lấy diện tích tam giác ABM chia cho mẫu số rồi nhân với tử số của tỉ số vừa tìm.\n\n**Chú ý:** Tam giác cần tìm (AMC) đặt ở tử số, tam giác đã biết diện tích (ABM) đặt ở mẫu số.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác AMC và tam giác ABM có chung đường cao hạ từ A xuống BC, suy ra $\\dfrac{S_{AMC}}{S_{ABM}}=\\dfrac{MC}{BM}=\\dfrac{6}{8}=\\dfrac{3}{4}$\n\nDiện tích tam giác AMC là: $36:4\\times 3=27\\,(cm^2)$\n\nĐáp số: $27\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     14,
+     0
+    ],
+    "A": [
+     5.04,
+     9
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "B",
+      "C",
+      "4/7"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AM"
+   ],
+   "dut": [],
+   "to": [
+    "AMC"
+   ],
+   "nhan": [
+    {
+     "d": "BM",
+     "t": "8 cm"
+    },
+    {
+     "d": "MC",
+     "t": "6 cm"
+    },
+    {
+     "S": "ABM",
+     "t": "36 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": true
+  }
+ },
+ {
+  "id": "B25-02",
+  "dang": "NDB03025",
+  "mau": "canh_so_do",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác MNP, điểm K nằm trên cạnh NP sao cho $NK=5$ dm, $KP=7$ dm (như hình vẽ). Biết diện tích tam giác MNK là $20\\,dm^2$. Tính diện tích tam giác MNP.",
+  "dap_an": "$48\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác MNP và tam giác MNK có chung đường cao hạ từ M xuống NP; đáy của tam giác MNP là cả cạnh NP.\n\n**Bước 1.** Tính độ dài cạnh NP bằng tổng hai đoạn NK và KP.\n\n**Bước 2.** Chỉ ra tam giác MNP và tam giác MNK có chung đường cao hạ từ M, lập tỉ số hai đáy NP và NK.\n\n**Bước 3.** Nhân diện tích tam giác MNK với tỉ số đó.\n\n**Chú ý:** Đáy của tam giác MNP là cả cạnh NP, không phải đoạn KP.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài cạnh NP là: $5+7=12\\,(dm)$\n\nTam giác MNP và tam giác MNK có chung đường cao hạ từ M xuống NP, suy ra $\\dfrac{S_{MNP}}{S_{MNK}}=\\dfrac{NP}{NK}=\\dfrac{12}{5}$\n\nDiện tích tam giác MNP là: $20:5\\times 12=48\\,(dm^2)$\n\nĐáp số: $48\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "N": [
+     0,
+     0
+    ],
+    "P": [
+     12,
+     0
+    ],
+    "M": [
+     6.96,
+     8
+    ]
+   },
+   "dung": [
+    {
+     "P": "K",
+     "chia": [
+      "N",
+      "P",
+      "5/12"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NP",
+    "PM",
+    "MK"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "d": "NK",
+     "t": "5 dm"
+    },
+    {
+     "d": "KP",
+     "t": "7 dm"
+    },
+    {
+     "S": "MNK",
+     "t": "20 dm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": true
+  }
+ },
+ {
+  "id": "B25-03",
+  "dang": "NDB03025",
+  "mau": "canh_so_do",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác DEG có diện tích $48\\,cm^2$. Trên cạnh EG lấy điểm I sao cho $EI=4,5$ cm và $IG=7,5$ cm (như hình vẽ). Tính diện tích tam giác DIG.",
+  "dap_an": "$30\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác DIG và tam giác DEG có chung đường cao hạ từ D xuống EG; tỉ số diện tích bằng tỉ số hai đáy IG và EG.\n\n**Bước 1.** Tính độ dài cạnh EG bằng tổng hai đoạn EI và IG.\n\n**Bước 2.** Lập tỉ số hai đáy IG và EG rồi rút gọn.\n\n**Bước 3.** Lấy diện tích tam giác DEG chia cho mẫu số rồi nhân với tử số.\n\n**Chú ý:** So tam giác DIG với cả tam giác DEG thì phải so đáy IG với cả cạnh EG.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài cạnh EG là: $4,5+7,5=12\\,(cm)$\n\nTam giác DIG và tam giác DEG có chung đường cao hạ từ D xuống EG, suy ra $\\dfrac{S_{DIG}}{S_{DEG}}=\\dfrac{IG}{EG}=\\dfrac{7,5}{12}=\\dfrac{5}{8}$\n\nDiện tích tam giác DIG là: $48:8\\times 5=30\\,(cm^2)$\n\nĐáp số: $30\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "E": [
+     0,
+     0
+    ],
+    "G": [
+     12,
+     0
+    ],
+    "D": [
+     6.96,
+     8
+    ]
+   },
+   "dung": [
+    {
+     "P": "I",
+     "chia": [
+      "E",
+      "G",
+      "3/8"
+     ]
+    }
+   ],
+   "ve": [
+    "DE",
+    "EG",
+    "GD",
+    "DI"
+   ],
+   "dut": [],
+   "to": [
+    "DIG"
+   ],
+   "nhan": [
+    {
+     "d": "EI",
+     "t": "4,5 cm"
+    },
+    {
+     "d": "IG",
+     "t": "7,5 cm"
+    }
+   ],
+   "vuong": [],
+   "don_vi": true
+  }
+ },
+ {
+  "id": "B25-04",
+  "dang": "NDB03025",
+  "mau": "canh_so_do",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Mảnh vườn hình tam giác ABC được chia thành hai phần bởi lối đi thẳng AD (điểm D nằm trên cạnh BC): phần trồng rau là tam giác ABD, phần trồng hoa là tam giác ADC (như hình vẽ). Biết $BC=24$ m, $BD=10$ m và phần trồng rau có diện tích $80\\,m^2$. Tính diện tích phần trồng hoa (tam giác ADC).",
+  "dap_an": "$112\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phần trồng rau và phần trồng hoa là hai tam giác có chung đường cao hạ từ A xuống BC; muốn so hai diện tích thì so hai đáy DC và BD.\n\n**Bước 1.** Tìm độ dài đoạn DC: lấy BC trừ BD.\n\n**Bước 2.** Chỉ ra hai tam giác ADC và ABD có chung đường cao hạ từ A, lập tỉ số hai đáy DC và BD.\n\n**Bước 3.** Nhân diện tích phần trồng rau với tỉ số đó.\n\n**Chú ý:** Đề cho cả cạnh BC và đoạn BD; đáy của phần trồng hoa là đoạn DC còn lại.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐộ dài đoạn DC là: $24-10=14\\,(m)$\n\nTam giác ADC và tam giác ABD có chung đường cao hạ từ A xuống BC, suy ra $\\dfrac{S_{ADC}}{S_{ABD}}=\\dfrac{DC}{BD}=\\dfrac{14}{10}=\\dfrac{7}{5}$\n\nDiện tích phần trồng hoa là: $80:5\\times 7=112\\,(m^2)$\n\nĐáp số: $112\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     24,
+     0
+    ],
+    "A": [
+     13.92,
+     16
+    ]
+   },
+   "dung": [
+    {
+     "P": "D",
+     "chia": [
+      "B",
+      "C",
+      "5/12"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AD"
+   ],
+   "dut": [],
+   "to": [
+    "ADC"
+   ],
+   "nhan": [
+    {
+     "d": "BD",
+     "t": "10 m"
+    },
+    {
+     "S": "ABD",
+     "t": "80 m²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": true
+  }
+ },
+ {
+  "id": "B25-05",
+  "dang": "NDB03025",
+  "mau": "canh_ti_so",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC có diện tích $56\\,cm^2$. Điểm M nằm trên cạnh BC sao cho $BC=4\\times MC$ (như hình vẽ). Tính diện tích tam giác AMC.",
+  "dap_an": "$14\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác AMC và tam giác ABC có chung đường cao hạ từ A xuống BC; đề đã cho sẵn quan hệ giữa đáy MC và cả cạnh BC.\n\n**Bước 1.** Từ $BC=4\\times MC$ viết tỉ số $\\dfrac{MC}{BC}$.\n\n**Bước 2.** Hai tam giác chung đường cao hạ từ A nên tỉ số diện tích bằng tỉ số đó.\n\n**Bước 3.** Lấy diện tích tam giác ABC nhân với tỉ số vừa tìm.\n\n**Chú ý:** BC gấp 4 lần MC thì MC bằng $\\dfrac{1}{4}$ của BC, không phải $\\dfrac{1}{3}$.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $BC=4\\times MC$ nên $\\dfrac{MC}{BC}=\\dfrac{1}{4}$.\n\nTam giác AMC và tam giác ABC có chung đường cao hạ từ A xuống BC, suy ra $\\dfrac{S_{AMC}}{S_{ABC}}=\\dfrac{MC}{BC}=\\dfrac{1}{4}$\n\nDiện tích tam giác AMC là: $56:4=14\\,(cm^2)$\n\nĐáp số: $14\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ],
+    "A": [
+     4.2,
+     6.6
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "B",
+      "C",
+      "3/4"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AM"
+   ],
+   "dut": [],
+   "to": [
+    "AMC"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B25-06",
+  "dang": "NDB03025",
+  "mau": "canh_ti_so",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác PQR có diện tích $65\\,dm^2$. Điểm K nằm trên cạnh QR sao cho $\\dfrac{QK}{QR}=\\dfrac{2}{5}$ (như hình vẽ). Tính diện tích tam giác PKR.",
+  "dap_an": "$39\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác PKR và tam giác PQR có chung đường cao hạ từ P xuống QR; cần tỉ số giữa đáy KR và cả cạnh QR, mà đề cho tỉ số của đoạn QK.\n\n**Bước 1.** Đoạn KR là phần còn lại của cạnh QR nên $\\dfrac{KR}{QR}$ bằng $1$ trừ $\\dfrac{2}{5}$.\n\n**Bước 2.** Hai tam giác PKR và PQR chung đường cao hạ từ P nên tỉ số diện tích bằng tỉ số đó.\n\n**Bước 3.** Lấy diện tích tam giác PQR nhân với tỉ số vừa tìm.\n\n**Chú ý:** Phân số $\\dfrac{2}{5}$ là của đoạn QK; tam giác PKR ứng với đoạn KR.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $\\dfrac{QK}{QR}=\\dfrac{2}{5}$ nên $\\dfrac{KR}{QR}=1-\\dfrac{2}{5}=\\dfrac{3}{5}$.\n\nTam giác PKR và tam giác PQR có chung đường cao hạ từ P xuống QR, suy ra $\\dfrac{S_{PKR}}{S_{PQR}}=\\dfrac{KR}{QR}=\\dfrac{3}{5}$\n\nDiện tích tam giác PKR là: $65:5\\times 3=39\\,(dm^2)$\n\nĐáp số: $39\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "Q": [
+     0,
+     0
+    ],
+    "R": [
+     10,
+     0
+    ],
+    "P": [
+     5.8,
+     6.6
+    ]
+   },
+   "dung": [
+    {
+     "P": "K",
+     "chia": [
+      "Q",
+      "R",
+      "2/5"
+     ]
+    }
+   ],
+   "ve": [
+    "PQ",
+    "QR",
+    "RP",
+    "PK"
+   ],
+   "dut": [],
+   "to": [
+    "PKR"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B25-07",
+  "dang": "NDB03025",
+  "mau": "canh_ti_so",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác DEG, điểm M nằm trên cạnh EG sao cho $EG=5\\times EM$ (như hình vẽ). Biết diện tích tam giác DMG là $48\\,cm^2$. Tính diện tích tam giác DEG.",
+  "dap_an": "$60\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác DMG và tam giác DEG có chung đường cao hạ từ D xuống EG; biết MG bằng mấy phần của EG thì tính ngược ra diện tích cả tam giác.\n\n**Bước 1.** Từ $EG=5\\times EM$ suy ra EM bằng $\\dfrac{1}{5}$ cạnh EG, nên MG bằng $1-\\dfrac{1}{5}$ cạnh EG.\n\n**Bước 2.** Hai tam giác DMG và DEG chung đường cao hạ từ D nên tỉ số diện tích bằng $\\dfrac{MG}{EG}$.\n\n**Bước 3.** Biết diện tích tam giác DMG ứng với phân số đó, chia cho tử số rồi nhân với mẫu số để được diện tích tam giác DEG.\n\n**Chú ý:** Đề cho diện tích tam giác DMG (đáy MG), không phải tam giác DEM.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $EG=5\\times EM$ nên $\\dfrac{EM}{EG}=\\dfrac{1}{5}$, do đó $\\dfrac{MG}{EG}=1-\\dfrac{1}{5}=\\dfrac{4}{5}$.\n\nTam giác DMG và tam giác DEG có chung đường cao hạ từ D xuống EG, suy ra $\\dfrac{S_{DMG}}{S_{DEG}}=\\dfrac{MG}{EG}=\\dfrac{4}{5}$\n\nDiện tích tam giác DEG là: $48:4\\times 5=60\\,(cm^2)$\n\nĐáp số: $60\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "E": [
+     0,
+     0
+    ],
+    "G": [
+     10,
+     0
+    ],
+    "D": [
+     4.2,
+     6.6
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "E",
+      "G",
+      "1/5"
+     ]
+    }
+   ],
+   "ve": [
+    "DE",
+    "EG",
+    "GD",
+    "DM"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "DMG",
+     "t": "48 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B25-08",
+  "dang": "NDB03025",
+  "mau": "canh_ti_so",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC, điểm N nằm trên cạnh BC sao cho $\\dfrac{NC}{BC}=\\dfrac{3}{8}$ (như hình vẽ). Biết diện tích tam giác ABN là $35\\,m^2$. Tính diện tích tam giác ANC.",
+  "dap_an": "$21\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ABN có chung đường cao hạ từ A với cả tam giác ABC; tìm diện tích tam giác ABC trước rồi trừ đi phần đã biết.\n\n**Bước 1.** Đoạn BN là phần còn lại của cạnh BC nên $\\dfrac{BN}{BC}$ bằng $1$ trừ $\\dfrac{3}{8}$.\n\n**Bước 2.** Hai tam giác ABN và ABC chung đường cao hạ từ A nên tỉ số diện tích bằng $\\dfrac{BN}{BC}$; tính ngược ra diện tích tam giác ABC.\n\n**Bước 3.** Lấy diện tích tam giác ABC trừ diện tích tam giác ABN.\n\n**Chú ý:** Phân số $\\dfrac{3}{8}$ là của đoạn NC, còn diện tích đề cho là của tam giác ABN (đáy BN).\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $\\dfrac{NC}{BC}=\\dfrac{3}{8}$ nên $\\dfrac{BN}{BC}=1-\\dfrac{3}{8}=\\dfrac{5}{8}$.\n\nTam giác ABN và tam giác ABC có chung đường cao hạ từ A xuống BC, suy ra $\\dfrac{S_{ABN}}{S_{ABC}}=\\dfrac{BN}{BC}=\\dfrac{5}{8}$\n\nDiện tích tam giác ABC là: $35:5\\times 8=56\\,(m^2)$\n\nDiện tích tam giác ANC là: $56-35=21\\,(m^2)$\n\nĐáp số: $21\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ],
+    "A": [
+     4.2,
+     6.6
+    ]
+   },
+   "dung": [
+    {
+     "P": "N",
+     "chia": [
+      "B",
+      "C",
+      "5/8"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AN"
+   ],
+   "dut": [],
+   "to": [
+    "ANC"
+   ],
+   "nhan": [
+    {
+     "S": "ABN",
+     "t": "35 m²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B25-09",
+  "dang": "NDB03025",
+  "mau": "keo_dai",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC có diện tích $6\\,cm^2$. Kéo dài cạnh AB về phía B một đoạn BD sao cho $BD=AB$; kéo dài cạnh BC về phía C một đoạn CE sao cho $CE=2\\times BC$ (như hình vẽ). Tính diện tích tam giác ADE.",
+  "dap_an": "$36\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ADE và tam giác ABC không chung đường cao nên đi qua tam giác trung gian ABE: tam giác ABE chung đỉnh A với tam giác ABC (đáy BE và BC cùng nằm trên một đường thẳng), lại chung đỉnh E với tam giác ADE (đáy AB và AD cùng nằm trên một đường thẳng).\n\n**Bước 1.** Từ quan hệ đề cho, tìm BE gấp BC mấy lần và AD gấp AB mấy lần.\n\n**Bước 2.** So tam giác ABE với tam giác ABC (chung đường cao hạ từ A xuống BE), tính diện tích tam giác ABE.\n\n**Bước 3.** So tam giác ADE với tam giác ABE (chung đường cao hạ từ E xuống AD), tính diện tích tam giác ADE.\n\n**Chú ý:** Đoạn BE gồm cả BC và CE; đoạn AD gồm cả AB và BD — nhớ cộng cả hai đoạn.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $CE=2\\times BC$ nên $BE=BC+CE=3\\times BC$.\n\nTam giác ABE và tam giác ABC có chung đường cao hạ từ A xuống BE, suy ra $\\dfrac{S_{ABE}}{S_{ABC}}=\\dfrac{BE}{BC}=3$\n\nDiện tích tam giác ABE là: $6\\times 3=18\\,(cm^2)$\n\nVì $BD=AB$ nên $AD=AB+BD=2\\times AB$.\n\nTam giác ADE và tam giác ABE có chung đường cao hạ từ E xuống AD, suy ra $\\dfrac{S_{ADE}}{S_{ABE}}=\\dfrac{AD}{AB}=2$\n\nDiện tích tam giác ADE là: $18\\times 2=36\\,(cm^2)$\n\nĐáp số: $36\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     1.3,
+     3.4
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4.2,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "D",
+     "chia": [
+      "A",
+      "B",
+      "2/1"
+     ]
+    },
+    {
+     "P": "E",
+     "chia": [
+      "B",
+      "C",
+      "3/1"
+     ]
+    }
+   ],
+   "ve": [
+    "AD",
+    "BE",
+    "AC",
+    "AE",
+    "DE"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B25-10",
+  "dang": "NDB03025",
+  "mau": "keo_dai",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác MNP có diện tích $27\\,dm^2$. Kéo dài cạnh NP về phía P một đoạn PQ sao cho $PQ=\\dfrac{2}{3}\\times NP$ (như hình vẽ). Tính diện tích tam giác MNQ.",
+  "dap_an": "$45\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác MNQ và MNP chung đỉnh M, hai đáy NQ và NP cùng nằm trên một đường thẳng nên chung đường cao hạ từ M; tỉ số diện tích bằng tỉ số hai đáy.\n\n**Bước 1.** Đoạn NQ gồm NP và phần kéo dài PQ; từ quan hệ đề cho viết NQ bằng mấy phần NP.\n\n**Bước 2.** Hai tam giác MNQ và MNP chung đường cao hạ từ M nên tỉ số diện tích bằng $\\dfrac{NQ}{NP}$.\n\n**Bước 3.** Lấy diện tích tam giác MNP nhân với tỉ số đó.\n\n**Chú ý:** Tam giác MNQ gồm cả tam giác MNP và tam giác MPQ nên diện tích phải lớn hơn diện tích tam giác MNP.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $PQ=\\dfrac{2}{3}\\times NP$ nên $NQ=NP+PQ=\\dfrac{5}{3}\\times NP$.\n\nTam giác MNQ và tam giác MNP có chung đường cao hạ từ M xuống NQ, suy ra $\\dfrac{S_{MNQ}}{S_{MNP}}=\\dfrac{NQ}{NP}=\\dfrac{5}{3}$\n\nDiện tích tam giác MNQ là: $27:3\\times 5=45\\,(dm^2)$\n\nĐáp số: $45\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "M": [
+     2.6,
+     4.6
+    ],
+    "N": [
+     0,
+     0
+    ],
+    "P": [
+     6.4,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "Q",
+     "chia": [
+      "N",
+      "P",
+      "5/3"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NQ",
+    "MP",
+    "MQ"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B25-11",
+  "dang": "NDB03025",
+  "mau": "keo_dai",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC có diện tích $7\\,dm^2$. Kéo dài cạnh AB về phía B một đoạn BD sao cho $BD=2\\times AB$; kéo dài cạnh AC về phía C một đoạn CE sao cho $CE=AC$ (như hình vẽ). Tính diện tích tam giác ADE.",
+  "dap_an": "$42\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nối B với E để có tam giác trung gian ABE: tam giác ABE chung đường cao hạ từ B với tam giác ABC (đáy AE và AC), lại chung đường cao hạ từ E với tam giác ADE (đáy AB và AD).\n\n**Bước 1.** Nối B với E.\n\n**Bước 2.** Tìm AE gấp AC mấy lần, so tam giác ABE với tam giác ABC để tính diện tích tam giác ABE.\n\n**Bước 3.** Tìm AD gấp AB mấy lần, so tam giác ADE với tam giác ABE để tính diện tích tam giác ADE.\n\n**Chú ý:** AD gồm AB và BD; AE gồm AC và CE — đừng chỉ lấy phần kéo dài.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNối B với E.\n\nVì $CE=AC$ nên $AE=AC+CE=2\\times AC$.\n\nTam giác ABE và tam giác ABC có chung đường cao hạ từ B xuống AE, suy ra $\\dfrac{S_{ABE}}{S_{ABC}}=\\dfrac{AE}{AC}=2$\n\nDiện tích tam giác ABE là: $7\\times 2=14\\,(dm^2)$\n\nVì $BD=2\\times AB$ nên $AD=AB+BD=3\\times AB$.\n\nTam giác ADE và tam giác ABE có chung đường cao hạ từ E xuống AD, suy ra $\\dfrac{S_{ADE}}{S_{ABE}}=\\dfrac{AD}{AB}=3$\n\nDiện tích tam giác ADE là: $14\\times 3=42\\,(dm^2)$\n\nĐáp số: $42\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     2,
+     5
+    ],
+    "B": [
+     0,
+     3
+    ],
+    "C": [
+     5.2,
+     3.2
+    ]
+   },
+   "dung": [
+    {
+     "P": "D",
+     "chia": [
+      "A",
+      "B",
+      "3/1"
+     ]
+    },
+    {
+     "P": "E",
+     "chia": [
+      "A",
+      "C",
+      "2/1"
+     ]
+    }
+   ],
+   "ve": [
+    "AD",
+    "AE",
+    "BC",
+    "DE"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B25-12",
+  "dang": "NDB03025",
+  "mau": "keo_dai",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác DEG. Kéo dài cạnh DE về phía E một đoạn EM sao cho $EM=\\dfrac{1}{2}\\times DE$; kéo dài cạnh EG về phía G một đoạn GN sao cho $GN=EG$ (như hình vẽ). Biết diện tích tam giác DMN là $54\\,cm^2$. Tính diện tích tam giác DEG.",
+  "dap_an": "$18\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đi ngược từ tam giác DMN về tam giác DEG qua tam giác trung gian DEN: DMN và DEN chung đường cao hạ từ N (đáy DM và DE); DEN và DEG chung đường cao hạ từ D (đáy EN và EG).\n\n**Bước 1.** Tìm DM gấp DE mấy lần, EN gấp EG mấy lần.\n\n**Bước 2.** So tam giác DMN với tam giác DEN, tính ngược ra diện tích tam giác DEN.\n\n**Bước 3.** So tam giác DEN với tam giác DEG, tính ngược ra diện tích tam giác DEG.\n\n**Chú ý:** Đi ngược nên mỗi bước là phép chia cho tỉ số (chia cho tử số rồi nhân với mẫu số), diện tích nhỏ dần.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $EM=\\dfrac{1}{2}\\times DE$ nên $DM=DE+EM=\\dfrac{3}{2}\\times DE$.\n\nTam giác DMN và tam giác DEN có chung đường cao hạ từ N xuống DM, suy ra $\\dfrac{S_{DMN}}{S_{DEN}}=\\dfrac{DM}{DE}=\\dfrac{3}{2}$\n\nDiện tích tam giác DEN là: $54:3\\times 2=36\\,(cm^2)$\n\nVì $GN=EG$ nên $EN=EG+GN=2\\times EG$.\n\nTam giác DEN và tam giác DEG có chung đường cao hạ từ D xuống EN, suy ra $\\dfrac{S_{DEN}}{S_{DEG}}=\\dfrac{EN}{EG}=2$\n\nDiện tích tam giác DEG là: $36:2=18\\,(cm^2)$\n\nĐáp số: $18\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "D": [
+     1.2,
+     4.4
+    ],
+    "E": [
+     0,
+     0
+    ],
+    "G": [
+     5.4,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "D",
+      "E",
+      "3/2"
+     ]
+    },
+    {
+     "P": "N",
+     "chia": [
+      "E",
+      "G",
+      "2/1"
+     ]
+    }
+   ],
+   "ve": [
+    "DM",
+    "EN",
+    "DG",
+    "DN",
+    "MN"
+   ],
+   "dut": [],
+   "to": [
+    "DEG"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B25-13",
+  "dang": "NDB03025",
+  "mau": "hai_ti_so",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC có diện tích $60\\,cm^2$. Điểm Q nằm trên cạnh AB, điểm K nằm trên cạnh AC sao cho $\\dfrac{AQ}{AB}=\\dfrac{2}{3}$ và $\\dfrac{AK}{AC}=\\dfrac{3}{4}$ (như hình vẽ). Tính diện tích tam giác AQK.",
+  "dap_an": "$30\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác AQK và tam giác ABC chỉ chung góc A, không chung đường cao; nối B với K để có tam giác trung gian ABK chung đường cao với cả hai.\n\n**Bước 1.** Nối B với K.\n\n**Bước 2.** Tam giác ABK và tam giác ABC chung đường cao hạ từ B xuống AC: tính diện tích tam giác ABK.\n\n**Bước 3.** Tam giác AQK và tam giác ABK chung đường cao hạ từ K xuống AB: tính diện tích tam giác AQK.\n\n**Chú ý:** Mỗi lần so phải chỉ rõ đỉnh chung và hai đáy cùng nằm trên một đường thẳng.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNối B với K.\n\nTam giác ABK và tam giác ABC có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{S_{ABK}}{S_{ABC}}=\\dfrac{AK}{AC}=\\dfrac{3}{4}$\n\nDiện tích tam giác ABK là: $60:4\\times 3=45\\,(cm^2)$\n\nTam giác AQK và tam giác ABK có chung đường cao hạ từ K xuống AB, suy ra $\\dfrac{S_{AQK}}{S_{ABK}}=\\dfrac{AQ}{AB}=\\dfrac{2}{3}$\n\nDiện tích tam giác AQK là: $45:3\\times 2=30\\,(cm^2)$\n\nĐáp số: $30\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     3.6,
+     5.6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "Q",
+     "chia": [
+      "A",
+      "B",
+      "2/3"
+     ]
+    },
+    {
+     "P": "K",
+     "chia": [
+      "A",
+      "C",
+      "3/4"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "QK"
+   ],
+   "dut": [],
+   "to": [
+    "AQK"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B25-14",
+  "dang": "NDB03025",
+  "mau": "hai_ti_so",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác MNP. Điểm E nằm trên cạnh MN, điểm F nằm trên cạnh MP sao cho $\\dfrac{NE}{MN}=\\dfrac{1}{4}$ và $\\dfrac{MF}{MP}=\\dfrac{2}{5}$ (như hình vẽ). Biết diện tích tứ giác FENP là $56\\,cm^2$. Tính diện tích tam giác MEF.",
+  "dap_an": "$24\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tìm xem tam giác MEF bằng mấy phần tam giác MNP (nối N với F, dùng hai cặp tam giác chung đường cao); tứ giác FENP là phần còn lại nên cũng biết là mấy phần, từ đó tính ngược ra diện tích tam giác MNP.\n\n**Bước 1.** Từ $\\dfrac{NE}{MN}$ tìm $\\dfrac{ME}{MN}$ bằng cách lấy $1$ trừ đi.\n\n**Bước 2.** Nối N với F: so tam giác MNF với tam giác MNP (chung đường cao hạ từ N), so tam giác MEF với tam giác MNF (chung đường cao hạ từ F); nhân hai tỉ số.\n\n**Bước 3.** Tứ giác FENP bằng phần còn lại của tam giác MNP; dùng diện tích tứ giác tính ra diện tích tam giác MNP.\n\n**Bước 4.** Nhân diện tích tam giác MNP với phân số của tam giác MEF.\n\n**Chú ý:** Số 56 là diện tích tứ giác FENP, không phải diện tích tam giác MNP.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $\\dfrac{NE}{MN}=\\dfrac{1}{4}$ nên $\\dfrac{ME}{MN}=1-\\dfrac{1}{4}=\\dfrac{3}{4}$.\n\nNối N với F.\n\nTam giác MNF và tam giác MNP có chung đường cao hạ từ N xuống MP, suy ra $\\dfrac{S_{MNF}}{S_{MNP}}=\\dfrac{MF}{MP}=\\dfrac{2}{5}$\n\nTam giác MEF và tam giác MNF có chung đường cao hạ từ F xuống MN, suy ra $\\dfrac{S_{MEF}}{S_{MNF}}=\\dfrac{ME}{MN}=\\dfrac{3}{4}$\n\nVậy $S_{MEF}=\\dfrac{3}{4}\\times S_{MNF}=\\dfrac{3}{4}\\times \\dfrac{2}{5}\\times S_{MNP}=\\dfrac{3}{10}\\times S_{MNP}$\n\nTứ giác FENP là phần còn lại của tam giác MNP sau khi bỏ tam giác MEF.\n\nPhân số chỉ diện tích tứ giác FENP so với diện tích tam giác MNP là: $1-\\dfrac{3}{10}=\\dfrac{7}{10}$\n\nDiện tích tam giác MNP là: $56:7\\times 10=80\\,(cm^2)$\n\nDiện tích tam giác MEF là: $80:10\\times 3=24\\,(cm^2)$\n\nĐáp số: $24\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "M": [
+     6.6,
+     6.6
+    ],
+    "N": [
+     0,
+     0
+    ],
+    "P": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "E",
+     "chia": [
+      "M",
+      "N",
+      "3/4"
+     ]
+    },
+    {
+     "P": "F",
+     "chia": [
+      "M",
+      "P",
+      "2/5"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NP",
+    "PM",
+    "EF"
+   ],
+   "dut": [],
+   "to": [
+    "MEF"
+   ],
+   "nhan": [
+    {
+     "S": "FENP",
+     "t": "56 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B25-15",
+  "dang": "NDB03025",
+  "mau": "hai_ti_so",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác DEG có diện tích $72\\,dm^2$. Điểm P nằm trên cạnh DE, điểm Q nằm trên cạnh DG sao cho $\\dfrac{DP}{DE}=\\dfrac{4}{5}$ và $\\dfrac{DQ}{DG}=\\dfrac{5}{6}$ (như hình vẽ). Tính diện tích tứ giác PEGQ.",
+  "dap_an": "$24\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tứ giác PEGQ là phần còn lại của tam giác DEG sau khi bỏ tam giác DPQ; tìm diện tích tam giác DPQ bằng cách nối E với Q.\n\n**Bước 1.** Nối E với Q; so tam giác DEQ với tam giác DEG (chung đường cao hạ từ E xuống DG).\n\n**Bước 2.** So tam giác DPQ với tam giác DEQ (chung đường cao hạ từ Q xuống DE), tính diện tích tam giác DPQ.\n\n**Bước 3.** Lấy diện tích tam giác DEG trừ diện tích tam giác DPQ.\n\n**Chú ý:** Đề hỏi tứ giác PEGQ chứ không hỏi tam giác DPQ — còn một phép trừ ở cuối.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNối E với Q.\n\nTam giác DEQ và tam giác DEG có chung đường cao hạ từ E xuống DG, suy ra $\\dfrac{S_{DEQ}}{S_{DEG}}=\\dfrac{DQ}{DG}=\\dfrac{5}{6}$\n\nDiện tích tam giác DEQ là: $72:6\\times 5=60\\,(dm^2)$\n\nTam giác DPQ và tam giác DEQ có chung đường cao hạ từ Q xuống DE, suy ra $\\dfrac{S_{DPQ}}{S_{DEQ}}=\\dfrac{DP}{DE}=\\dfrac{4}{5}$\n\nDiện tích tam giác DPQ là: $60:5\\times 4=48\\,(dm^2)$\n\nDiện tích tứ giác PEGQ là: $72-48=24\\,(dm^2)$\n\nĐáp số: $24\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "D": [
+     3.4,
+     6.4
+    ],
+    "E": [
+     0,
+     0
+    ],
+    "G": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "P",
+     "chia": [
+      "D",
+      "E",
+      "4/5"
+     ]
+    },
+    {
+     "P": "Q",
+     "chia": [
+      "D",
+      "G",
+      "5/6"
+     ]
+    }
+   ],
+   "ve": [
+    "DE",
+    "EG",
+    "GD",
+    "PQ"
+   ],
+   "dut": [],
+   "to": [
+    "PEGQ"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B26-01",
+  "dang": "NDB03026",
+  "mau": "chung_day",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Hai tam giác ABC và DBC có chung đáy BC, đỉnh A và đỉnh D nằm về hai phía của BC. AH và DK là đường cao của hai tam giác đó (như hình vẽ). Biết $AH=6$ cm, $DK=4$ cm và diện tích tam giác ABC là $36\\,cm^2$. Tính diện tích tam giác DBC.",
+  "dap_an": "$24\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác ABC và DBC có chung đáy BC, nên tỉ số diện tích bằng tỉ số hai đường cao DK và AH hạ xuống BC.\n\n**Bước 1.** Chỉ ra hai tam giác DBC và ABC có chung đáy BC.\n\n**Bước 2.** Lập tỉ số hai đường cao DK và AH, rút gọn.\n\n**Bước 3.** Nhân diện tích tam giác ABC với tỉ số đó.\n\n**Chú ý:** Đường cao DK ngắn hơn AH nên diện tích tam giác DBC phải nhỏ hơn diện tích tam giác ABC.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác DBC và tam giác ABC có chung đáy BC, suy ra $\\dfrac{S_{DBC}}{S_{ABC}}=\\dfrac{DK}{AH}=\\dfrac{4}{6}=\\dfrac{2}{3}$\n\nDiện tích tam giác DBC là: $36:3\\times 2=24\\,(cm^2)$\n\nĐáp số: $24\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "A": [
+     2.64,
+     6
+    ],
+    "D": [
+     7.92,
+     -4
+    ]
+   },
+   "dung": [
+    {
+     "P": "H",
+     "chan": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "P": "K",
+     "chan": [
+      "D",
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "AC",
+    "BC",
+    "DB",
+    "DC"
+   ],
+   "dut": [
+    "AH",
+    "DK"
+   ],
+   "to": [
+    "DBC"
+   ],
+   "nhan": [
+    {
+     "d": "AH",
+     "t": "6 cm"
+    },
+    {
+     "d": "DK",
+     "t": "4 cm"
+    },
+    {
+     "S": "ABC",
+     "t": "36 cm²"
+    }
+   ],
+   "vuong": [
+    [
+     "H",
+     "C",
+     "A"
+    ],
+    [
+     "K",
+     "C",
+     "D"
+    ]
+   ],
+   "don_vi": true
+  }
+ },
+ {
+  "id": "B26-02",
+  "dang": "NDB03026",
+  "mau": "chung_day",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Hai tam giác MNP và QNP có chung đáy NP, đỉnh M và đỉnh Q nằm về hai phía của NP. MH và QK là đường cao của hai tam giác đó (như hình vẽ). Biết diện tích tam giác MNP là $60\\,dm^2$, diện tích tam giác QNP là $45\\,dm^2$ và $MH=8$ dm. Tính độ dài đường cao QK.",
+  "dap_an": "$6$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác MNP và QNP có chung đáy NP, nên tỉ số diện tích bằng tỉ số hai đường cao QK và MH hạ xuống NP.\n\n**Bước 1.** Chỉ ra hai tam giác QNP và MNP có chung đáy NP.\n\n**Bước 2.** Tỉ số hai đường cao QK và MH bằng tỉ số hai diện tích; lập tỉ số hai diện tích rồi rút gọn.\n\n**Bước 3.** Nhân độ dài MH với tỉ số đó.\n\n**Chú ý:** Ở đây biết hai diện tích, đi ngược lại: tỉ số diện tích cho ta tỉ số hai đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác QNP và tam giác MNP có chung đáy NP, suy ra $\\dfrac{QK}{MH}=\\dfrac{S_{QNP}}{S_{MNP}}=\\dfrac{45}{60}=\\dfrac{3}{4}$\n\nĐộ dài đường cao QK là: $8:4\\times 3=6\\,(dm)$\n\nĐáp số: $6$ dm.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "N": [
+     0,
+     0
+    ],
+    "P": [
+     15,
+     0
+    ],
+    "M": [
+     4.5,
+     8
+    ],
+    "Q": [
+     9.9,
+     -6
+    ]
+   },
+   "dung": [
+    {
+     "P": "H",
+     "chan": [
+      "M",
+      "N",
+      "P"
+     ]
+    },
+    {
+     "P": "K",
+     "chan": [
+      "Q",
+      "N",
+      "P"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "MP",
+    "NP",
+    "QN",
+    "QP"
+   ],
+   "dut": [
+    "MH",
+    "QK"
+   ],
+   "to": [],
+   "nhan": [
+    {
+     "d": "MH",
+     "t": "8 dm"
+    },
+    {
+     "S": "MNP",
+     "t": "60 dm²"
+    },
+    {
+     "S": "QNP",
+     "t": "45 dm²"
+    }
+   ],
+   "vuong": [
+    [
+     "H",
+     "P",
+     "M"
+    ],
+    [
+     "K",
+     "P",
+     "Q"
+    ]
+   ],
+   "don_vi": true
+  }
+ },
+ {
+  "id": "B26-03",
+  "dang": "NDB03026",
+  "mau": "chung_day",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Hai tam giác ABC và DBC có chung đáy BC, đỉnh A và đỉnh D nằm về hai phía của BC. AH và DK là đường cao của hai tam giác đó, đường cao DK bằng $\\dfrac{3}{4}$ đường cao AH (như hình vẽ). Biết diện tích tam giác DBC là $27\\,m^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$36\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác ABC và DBC có chung đáy BC, nên tỉ số diện tích bằng tỉ số hai đường cao DK và AH hạ xuống BC.\n\n**Bước 1.** Chỉ ra hai tam giác DBC và ABC có chung đáy BC.\n\n**Bước 2.** Tỉ số diện tích bằng tỉ số hai đường cao, tức bằng $\\dfrac{3}{4}$.\n\n**Bước 3.** Diện tích tam giác DBC ứng với $\\dfrac{3}{4}$ diện tích tam giác ABC: chia cho tử số rồi nhân với mẫu số.\n\n**Chú ý:** Biết $\\dfrac{3}{4}$ của một số thì tìm số đó bằng cách chia cho 3 rồi nhân với 4; tam giác ABC có đường cao dài hơn nên diện tích lớn hơn.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác DBC và tam giác ABC có chung đáy BC, suy ra $\\dfrac{S_{DBC}}{S_{ABC}}=\\dfrac{DK}{AH}=\\dfrac{3}{4}$\n\nDiện tích tam giác ABC là: $27:3\\times 4=36\\,(m^2)$\n\nĐáp số: $36\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     11,
+     0
+    ],
+    "A": [
+     2.42,
+     8
+    ],
+    "D": [
+     7.26,
+     -6
+    ]
+   },
+   "dung": [
+    {
+     "P": "H",
+     "chan": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "P": "K",
+     "chan": [
+      "D",
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "AC",
+    "BC",
+    "DB",
+    "DC"
+   ],
+   "dut": [
+    "AH",
+    "DK"
+   ],
+   "to": [
+    "ABC"
+   ],
+   "nhan": [
+    {
+     "S": "DBC",
+     "t": "27 m²"
+    }
+   ],
+   "vuong": [
+    [
+     "H",
+     "C",
+     "A"
+    ],
+    [
+     "K",
+     "C",
+     "D"
+    ]
+   ],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B26-04",
+  "dang": "NDB03026",
+  "mau": "chung_day",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Hai tam giác DEG và MEG có chung đáy EG, đỉnh D và đỉnh M nằm về hai phía của EG. DH và MK là đường cao của hai tam giác đó (như hình vẽ). Biết $DH=5$ cm, $MK=3$ cm và diện tích tam giác DEG là $30\\,cm^2$. Tính diện tích tứ giác DEMG.",
+  "dap_an": "$48\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác DEG và MEG có chung đáy EG, nên tỉ số diện tích bằng tỉ số hai đường cao MK và DH hạ xuống EG.\n\n**Bước 1.** Chỉ ra hai tam giác MEG và DEG có chung đáy EG, lập tỉ số hai đường cao.\n\n**Bước 2.** Tính diện tích tam giác MEG.\n\n**Bước 3.** Tứ giác DEMG gồm hai tam giác DEG và MEG: cộng hai diện tích.\n\n**Chú ý:** Đường chéo EG chia tứ giác DEMG thành hai tam giác chung đáy EG.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác MEG và tam giác DEG có chung đáy EG, suy ra $\\dfrac{S_{MEG}}{S_{DEG}}=\\dfrac{MK}{DH}=\\dfrac{3}{5}$\n\nDiện tích tam giác MEG là: $30:5\\times 3=18\\,(cm^2)$\n\nTứ giác DEMG gồm hai tam giác DEG và MEG nên diện tích tứ giác DEMG là: $30+18=48\\,(cm^2)$\n\nĐáp số: $48\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "E": [
+     0,
+     0
+    ],
+    "G": [
+     12,
+     0
+    ],
+    "D": [
+     4.56,
+     5
+    ],
+    "M": [
+     7.92,
+     -3
+    ]
+   },
+   "dung": [
+    {
+     "P": "H",
+     "chan": [
+      "D",
+      "E",
+      "G"
+     ]
+    },
+    {
+     "P": "K",
+     "chan": [
+      "M",
+      "E",
+      "G"
+     ]
+    }
+   ],
+   "ve": [
+    "DE",
+    "DG",
+    "EG",
+    "ME",
+    "MG"
+   ],
+   "dut": [
+    "DH",
+    "MK"
+   ],
+   "to": [],
+   "nhan": [
+    {
+     "d": "DH",
+     "t": "5 cm"
+    },
+    {
+     "d": "MK",
+     "t": "3 cm"
+    },
+    {
+     "S": "DEG",
+     "t": "30 cm²"
+    }
+   ],
+   "vuong": [
+    [
+     "H",
+     "G",
+     "D"
+    ],
+    [
+     "K",
+     "G",
+     "M"
+    ]
+   ],
+   "don_vi": true
+  }
+ },
+ {
+  "id": "B26-05",
+  "dang": "NDB03026",
+  "mau": "chung_day_AD",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC, điểm D nằm trên cạnh BC sao cho diện tích tam giác ABD gấp 3 lần diện tích tam giác ADC. Gọi BH và CK là đường cao hạ từ B và từ C xuống đường thẳng AD (như hình vẽ). Biết $CK=2,5$ cm. Tính độ dài BH.",
+  "dap_an": "$7,5$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác ABD và ADC có chung đáy AD; hai đường cao ứng với đáy chung đó là BH và CK, nên tỉ số hai đường cao bằng tỉ số hai diện tích.\n\n**Bước 1.** Nhận ra BH và CK là hai đường cao của hai tam giác ABD, ADC ứng với đáy chung AD.\n\n**Bước 2.** Hai tam giác chung đáy nên tỉ số diện tích bằng tỉ số hai đường cao: diện tích gấp 3 lần thì đường cao cũng gấp 3 lần.\n\n**Bước 3.** Nhân độ dài CK với 3.\n\n**Chú ý:** BH và CK hạ xuống đường thẳng AD (có thể phải kéo dài AD), không hạ xuống BC.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ABD và tam giác ADC có chung đáy AD, suy ra $\\dfrac{S_{ABD}}{S_{ADC}}=\\dfrac{BH}{CK}$\n\nMà diện tích tam giác ABD gấp 3 lần diện tích tam giác ADC nên BH gấp 3 lần CK.\n\nĐộ dài đường cao BH là: $2,5\\times 3=7,5\\,(cm)$\n\nĐáp số: $7,5$ cm.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ],
+    "A": [
+     3.2,
+     6
+    ]
+   },
+   "dung": [
+    {
+     "P": "D",
+     "chia": [
+      "B",
+      "C",
+      "3/4"
+     ]
+    },
+    {
+     "P": "H",
+     "chan": [
+      "B",
+      "A",
+      "D"
+     ]
+    },
+    {
+     "P": "K",
+     "chan": [
+      "C",
+      "A",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AD"
+   ],
+   "dut": [
+    "BH",
+    "CK"
+   ],
+   "to": [],
+   "nhan": [],
+   "vuong": [
+    [
+     "H",
+     "A",
+     "B"
+    ],
+    [
+     "K",
+     "A",
+     "C"
+    ]
+   ],
+   "don_vi": false,
+   "keo": [
+    "A",
+    "D"
+   ]
+  }
+ },
+ {
+  "id": "B26-06",
+  "dang": "NDB03026",
+  "mau": "chung_day_AD",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác MNP, điểm D nằm trên cạnh NP. Biết diện tích tam giác MND là $40\\,dm^2$ và diện tích tam giác MDP là $25\\,dm^2$. Gọi NH và PK là đường cao hạ từ N và từ P xuống đường thẳng MD (như hình vẽ). Biết $NH=6,4$ dm. Tính độ dài PK.",
+  "dap_an": "$4$ dm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác MND và MDP có chung đáy MD; hai đường cao ứng với đáy chung đó là NH và PK, nên tỉ số hai đường cao bằng tỉ số hai diện tích.\n\n**Bước 1.** Nhận ra NH và PK là hai đường cao của hai tam giác MND, MDP ứng với đáy chung MD.\n\n**Bước 2.** Lập tỉ số $\\dfrac{PK}{NH}$ bằng tỉ số hai diện tích, rút gọn.\n\n**Bước 3.** Nhân độ dài NH với tỉ số đó.\n\n**Chú ý:** Tam giác MDP có diện tích nhỏ hơn nên đường cao PK phải ngắn hơn NH.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác MDP và tam giác MND có chung đáy MD, suy ra $\\dfrac{PK}{NH}=\\dfrac{S_{MDP}}{S_{MND}}=\\dfrac{25}{40}=\\dfrac{5}{8}$\n\nĐộ dài đường cao PK là: $6,4:8\\times 5=4\\,(dm)$\n\nĐáp số: $4$ dm.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "N": [
+     0,
+     0
+    ],
+    "P": [
+     10,
+     0
+    ],
+    "M": [
+     3.2,
+     6
+    ]
+   },
+   "dung": [
+    {
+     "P": "D",
+     "chia": [
+      "N",
+      "P",
+      "8/13"
+     ]
+    },
+    {
+     "P": "H",
+     "chan": [
+      "N",
+      "M",
+      "D"
+     ]
+    },
+    {
+     "P": "K",
+     "chan": [
+      "P",
+      "M",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NP",
+    "PM",
+    "MD"
+   ],
+   "dut": [
+    "NH",
+    "PK"
+   ],
+   "to": [],
+   "nhan": [],
+   "vuong": [
+    [
+     "H",
+     "M",
+     "N"
+    ],
+    [
+     "K",
+     "M",
+     "P"
+    ]
+   ],
+   "don_vi": false,
+   "keo": [
+    "M",
+    "D"
+   ]
+  }
+ },
+ {
+  "id": "B26-07",
+  "dang": "NDB03026",
+  "mau": "chung_day_AD",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC, điểm D nằm trên cạnh BC sao cho $BD=10$ cm, $DC=4$ cm. Gọi BH và CK là đường cao hạ từ B và từ C xuống đường thẳng AD (như hình vẽ). Biết $CK=2,5$ cm. Tính độ dài BH.",
+  "dap_an": "$6,25$ cm",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác ABD và ADC có chung đáy AD; hai đường cao ứng với đáy chung đó là BH và CK, nên tỉ số hai đường cao bằng tỉ số hai diện tích.\n\n**Bước 1.** Hai tam giác ABD và ADC có chung đường cao hạ từ A xuống BC: tỉ số diện tích bằng tỉ số hai đáy BD và DC.\n\n**Bước 2.** Hai tam giác đó lại có chung đáy AD: tỉ số hai đường cao BH và CK bằng tỉ số diện tích vừa tìm.\n\n**Bước 3.** Nhân độ dài CK với tỉ số đó.\n\n**Chú ý:** Bài dùng cả hai cách nhìn: chung đường cao (đáy nằm trên BC) rồi chung đáy AD.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ABD và tam giác ADC có chung đường cao hạ từ A xuống BC, suy ra $\\dfrac{S_{ABD}}{S_{ADC}}=\\dfrac{BD}{DC}=\\dfrac{10}{4}=\\dfrac{5}{2}$\n\nTam giác ABD và tam giác ADC có chung đáy AD, suy ra $\\dfrac{BH}{CK}=\\dfrac{S_{ABD}}{S_{ADC}}=\\dfrac{5}{2}$\n\nĐộ dài đường cao BH là: $2,5:2\\times 5=6,25\\,(cm)$\n\nĐáp số: $6,25$ cm.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ],
+    "A": [
+     3.2,
+     6
+    ]
+   },
+   "dung": [
+    {
+     "P": "D",
+     "chia": [
+      "B",
+      "C",
+      "5/7"
+     ]
+    },
+    {
+     "P": "H",
+     "chan": [
+      "B",
+      "A",
+      "D"
+     ]
+    },
+    {
+     "P": "K",
+     "chan": [
+      "C",
+      "A",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AD"
+   ],
+   "dut": [
+    "BH",
+    "CK"
+   ],
+   "to": [],
+   "nhan": [],
+   "vuong": [
+    [
+     "H",
+     "A",
+     "B"
+    ],
+    [
+     "K",
+     "A",
+     "C"
+    ]
+   ],
+   "don_vi": false,
+   "keo": [
+    "A",
+    "D"
+   ]
+  }
+ },
+ {
+  "id": "B26-08",
+  "dang": "NDB03026",
+  "mau": "thang_doan_cheo",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có hai đáy AB và CD, hai đường chéo AC và BD cắt nhau tại O (như hình vẽ). Biết $AO=3$ cm, $OC=5$ cm và diện tích tam giác AOD là $15\\,cm^2$. Tính diện tích hình thang ABCD.",
+  "dap_an": "$64\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Hai tam giác có chung một đỉnh và hai đáy nằm trên cùng một đường chéo thì tỉ số diện tích bằng tỉ số hai đoạn đó; hai tam giác hai bên AOD và BOC có diện tích bằng nhau.\n\n**Bước 1.** Tam giác AOD và tam giác COD chung đường cao hạ từ D xuống AC: tính diện tích tam giác COD.\n\n**Bước 2.** Hai tam giác ACD và BCD chung đáy CD, đường cao bằng nhau nên bằng nhau; cùng bớt tam giác COD thì $S_{BOC}=S_{AOD}$.\n\n**Bước 3.** Tam giác AOB và tam giác BOC chung đường cao hạ từ B xuống AC: tính diện tích tam giác AOB.\n\n**Bước 4.** Cộng diện tích bốn tam giác.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) luôn bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác COD và tam giác AOD có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{COD}}{S_{AOD}}=\\dfrac{OC}{AO}=\\dfrac{5}{3}$\n\nDiện tích tam giác COD là: $15:3\\times 5=25\\,(cm^2)$\n\nTam giác ACD và tam giác BCD có chung đáy CD, hai đường cao hạ từ A và từ B xuống CD bằng nhau (vì AB song song với CD), nên $S_{ACD}=S_{BCD}$.\n\nCùng bớt $S_{COD}$ thì $S_{BOC}=S_{AOD}=15\\,(cm^2)$\n\nTam giác AOB và tam giác BOC có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{S_{AOB}}{S_{BOC}}=\\dfrac{AO}{OC}=\\dfrac{3}{5}$\n\nDiện tích tam giác AOB là: $15:5\\times 3=9\\,(cm^2)$\n\nDiện tích hình thang ABCD là: $15+25+15+9=64\\,(cm^2)$\n\nĐáp số: $64\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1.25,
+     7
+    ],
+    "B": [
+     8.45,
+     7
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "AOD",
+     "t": "15 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B26-09",
+  "dang": "NDB03026",
+  "mau": "thang_doan_cheo",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có hai đáy AB và CD, hai đường chéo AC và BD cắt nhau tại O (như hình vẽ). Biết $AO=6$ dm, $OC=9$ dm và diện tích tam giác AOB là $12\\,dm^2$. Tính diện tích hình thang ABCD.",
+  "dap_an": "$75\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Hai tam giác có chung một đỉnh và hai đáy nằm trên cùng một đường chéo thì tỉ số diện tích bằng tỉ số hai đoạn đó; hai tam giác hai bên AOD và BOC có diện tích bằng nhau.\n\n**Bước 1.** Tam giác AOB và tam giác BOC chung đường cao hạ từ B xuống AC: tính diện tích tam giác BOC.\n\n**Bước 2.** Hai tam giác ABD và ABC chung đáy AB, đường cao bằng nhau; cùng bớt tam giác AOB thì $S_{AOD}=S_{BOC}$.\n\n**Bước 3.** Tam giác AOD và tam giác COD chung đường cao hạ từ D xuống AC: tính diện tích tam giác COD.\n\n**Bước 4.** Cộng diện tích bốn tam giác.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) luôn bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác BOC và tam giác AOB có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{S_{BOC}}{S_{AOB}}=\\dfrac{OC}{AO}=\\dfrac{9}{6}=\\dfrac{3}{2}$\n\nDiện tích tam giác BOC là: $12:2\\times 3=18\\,(dm^2)$\n\nTam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$.\n\nCùng bớt $S_{AOB}$ thì $S_{AOD}=S_{BOC}=18\\,(dm^2)$\n\nTam giác COD và tam giác AOD có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{COD}}{S_{AOD}}=\\dfrac{OC}{AO}=\\dfrac{9}{6}=\\dfrac{3}{2}$\n\nDiện tích tam giác COD là: $18:2\\times 3=27\\,(dm^2)$\n\nDiện tích hình thang ABCD là: $18+27+18+12=75\\,(dm^2)$\n\nĐáp số: $75\\,dm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1,
+     6
+    ],
+    "B": [
+     9,
+     6
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "AOB",
+     "t": "12 dm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B26-10",
+  "dang": "NDB03026",
+  "mau": "thang_doan_cheo",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang MNPQ có hai đáy MN và PQ, hai đường chéo MP và NQ cắt nhau tại O (như hình vẽ). Biết $NO=5$ cm, $OQ=8$ cm và diện tích tam giác POQ là $32\\,cm^2$. Tính diện tích tam giác MON.",
+  "dap_an": "$12,5\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Hai tam giác có chung một đỉnh và hai đáy nằm trên cùng một đường chéo thì tỉ số diện tích bằng tỉ số hai đoạn đó; hai tam giác hai bên MOQ và NOP có diện tích bằng nhau.\n\n**Bước 1.** Tam giác NOP và tam giác POQ chung đường cao hạ từ P xuống NQ: tính diện tích tam giác NOP.\n\n**Bước 2.** Hai tam giác MPQ và NPQ chung đáy PQ, đường cao bằng nhau; cùng bớt tam giác POQ thì $S_{MOQ}=S_{NOP}$.\n\n**Bước 3.** Tam giác MON và tam giác MOQ chung đường cao hạ từ M xuống NQ: tính diện tích tam giác MON.\n\n**Chú ý:** Hai tam giác ở hai bên (MOQ, NOP) luôn bằng nhau; hai tam giác ở hai đáy (MON, POQ) thì không.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác NOP và tam giác POQ có chung đường cao hạ từ P xuống NQ, suy ra $\\dfrac{S_{NOP}}{S_{POQ}}=\\dfrac{NO}{OQ}=\\dfrac{5}{8}$\n\nDiện tích tam giác NOP là: $32:8\\times 5=20\\,(cm^2)$\n\nTam giác MPQ và tam giác NPQ có chung đáy PQ, hai đường cao hạ từ M và từ N xuống PQ bằng nhau (vì MN song song với PQ), nên $S_{MPQ}=S_{NPQ}$.\n\nCùng bớt $S_{POQ}$ thì $S_{MOQ}=S_{NOP}=20\\,(cm^2)$\n\nTam giác MON và tam giác MOQ có chung đường cao hạ từ M xuống NQ, suy ra $\\dfrac{S_{MON}}{S_{MOQ}}=\\dfrac{NO}{OQ}=\\dfrac{5}{8}$\n\nDiện tích tam giác MON là: $20:8\\times 5=12,5\\,(cm^2)$\n\nĐáp số: $12,5\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "M": [
+     1,
+     6
+    ],
+    "N": [
+     8.5,
+     6
+    ],
+    "P": [
+     12,
+     0
+    ],
+    "Q": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "M",
+      "P",
+      "N",
+      "Q"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NP",
+    "PQ",
+    "QM",
+    "MP",
+    "NQ"
+   ],
+   "dut": [],
+   "to": [
+    "MON"
+   ],
+   "nhan": [
+    {
+     "S": "POQ",
+     "t": "32 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B26-11",
+  "dang": "NDB03026",
+  "mau": "thang_doan_cheo",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có hai đáy AB và CD, hai đường chéo AC và BD cắt nhau tại I (như hình vẽ). Biết $AI=4$ m, $IC=10$ m và diện tích tam giác CID là $50\\,m^2$. Tính diện tích hình thang ABCD.",
+  "dap_an": "$98\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Hai tam giác có chung một đỉnh và hai đáy nằm trên cùng một đường chéo thì tỉ số diện tích bằng tỉ số hai đoạn đó; hai tam giác hai bên AID và BIC có diện tích bằng nhau.\n\n**Bước 1.** Tam giác AID và tam giác CID chung đường cao hạ từ D xuống AC: tính diện tích tam giác AID.\n\n**Bước 2.** Hai tam giác ACD và BCD chung đáy CD, đường cao bằng nhau; cùng bớt tam giác CID thì $S_{BIC}=S_{AID}$.\n\n**Bước 3.** Tam giác AIB và tam giác BIC chung đường cao hạ từ B xuống AC: tính diện tích tam giác AIB.\n\n**Bước 4.** Cộng diện tích bốn tam giác.\n\n**Chú ý:** Hai tam giác ở hai bên (AID, BIC) luôn bằng nhau; hai tam giác ở hai đáy (AIB, CID) thì không.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác AID và tam giác CID có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{AID}}{S_{CID}}=\\dfrac{AI}{IC}=\\dfrac{4}{10}=\\dfrac{2}{5}$\n\nDiện tích tam giác AID là: $50:5\\times 2=20\\,(m^2)$\n\nTam giác ACD và tam giác BCD có chung đáy CD, hai đường cao hạ từ A và từ B xuống CD bằng nhau (vì AB song song với CD), nên $S_{ACD}=S_{BCD}$.\n\nCùng bớt $S_{CID}$ thì $S_{AID}=S_{BIC}=20\\,(m^2)$\n\nTam giác AIB và tam giác BIC có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{S_{AIB}}{S_{BIC}}=\\dfrac{AI}{IC}=\\dfrac{4}{10}=\\dfrac{2}{5}$\n\nDiện tích tam giác AIB là: $20:5\\times 2=8\\,(m^2)$\n\nDiện tích hình thang ABCD là: $20+50+20+8=98\\,(m^2)$\n\nĐáp số: $98\\,m^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     6,
+     7
+    ],
+    "B": [
+     10.8,
+     7
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "I",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "CID",
+     "t": "50 m²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B26-12",
+  "dang": "NDB03026",
+  "mau": "thang_doan_cheo",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một mảnh đất hình thang ABCD (AB song song với CD) có hai lối đi thẳng AC và BD cắt nhau tại O, chia mảnh đất thành bốn phần hình tam giác (như hình vẽ). Biết $BO=6$ m, $OD=10$ m và phần đất tam giác BOC có diện tích $45\\,m^2$. Tính diện tích phần đất tam giác AOB.",
+  "dap_an": "$27\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Hai tam giác có chung một đỉnh và hai đáy nằm trên cùng một đường chéo thì tỉ số diện tích bằng tỉ số hai đoạn đó; hai tam giác hai bên AOD và BOC có diện tích bằng nhau.\n\n**Bước 1.** Hai tam giác ACD và BCD chung đáy CD, đường cao bằng nhau (AB song song với CD) nên bằng nhau.\n\n**Bước 2.** Cùng bớt tam giác COD thì phần đất AOD bằng phần đất BOC.\n\n**Bước 3.** Tam giác AOB và tam giác AOD chung đường cao hạ từ A xuống BD: tỉ số diện tích bằng $\\dfrac{BO}{OD}$.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) luôn bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ACD và tam giác BCD có chung đáy CD, hai đường cao hạ từ A và từ B xuống CD bằng nhau (vì AB song song với CD), nên $S_{ACD}=S_{BCD}$.\n\nCùng bớt $S_{COD}$ thì $S_{AOD}=S_{BOC}=45\\,(m^2)$\n\nTam giác AOB và tam giác AOD có chung đường cao hạ từ A xuống BD, suy ra $\\dfrac{S_{AOB}}{S_{AOD}}=\\dfrac{BO}{OD}=\\dfrac{6}{10}=\\dfrac{3}{5}$\n\nDiện tích phần đất tam giác AOB là: $45:5\\times 3=27\\,(m^2)$\n\nĐáp số: $27\\,m^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1.25,
+     7
+    ],
+    "B": [
+     8.45,
+     7
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [
+    "AOB"
+   ],
+   "nhan": [
+    {
+     "S": "BOC",
+     "t": "45 m²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B26-13",
+  "dang": "NDB03026",
+  "mau": "thang_MN",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có hai đáy AB và CD. Điểm M nằm trên cạnh AB, điểm N nằm trên cạnh CD. Đoạn AN cắt DM tại E, đoạn BN cắt CM tại F (như hình vẽ). Biết diện tích tam giác AED là $5\\,cm^2$ và diện tích tam giác BFC là $6\\,cm^2$. Tính diện tích tứ giác MENF.",
+  "dap_an": "$11\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Trong hình thang, hai tam giác chung một đáy nằm trên đáy này mà đỉnh còn lại cùng nằm trên đáy kia thì có diện tích bằng nhau (đường cao đều bằng chiều cao hình thang); cùng bớt phần chung thì được hai tam giác \"cánh\" bằng nhau.\n\n**Bước 1.** So hai tam giác ADN và MDN: chung đáy DN, đỉnh A và M cùng nằm trên AB nên bằng nhau.\n\n**Bước 2.** Cùng bớt tam giác EDN thì $S_{MEN}=S_{AED}$.\n\n**Bước 3.** Làm tương tự với hai tam giác MNC và BNC: $S_{MFN}=S_{BFC}$.\n\n**Bước 4.** Đoạn MN chia tứ giác MENF thành hai tam giác MEN và MFN; cộng lại.\n\n**Chú ý:** Không cần biết độ dài cạnh nào; chỉ cần hai diện tích đề cho.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ADN và tam giác MDN có chung đáy DN, hai đường cao hạ từ A và từ M xuống DC bằng nhau (vì AB song song với DC), nên $S_{ADN}=S_{MDN}$.\n\nVì E nằm trên AN và trên DM nên $S_{ADN}=S_{AED}+S_{EDN}$ và $S_{MDN}=S_{MEN}+S_{EDN}$.\n\nCùng bớt $S_{EDN}$ thì $S_{MEN}=S_{AED}=5\\,(cm^2)$\n\nTam giác MNC và tam giác BNC có chung đáy NC, hai đường cao hạ từ M và từ B xuống DC bằng nhau, nên $S_{MNC}=S_{BNC}$.\n\nVì F nằm trên MC và trên BN nên $S_{MNC}=S_{MFN}+S_{FNC}$ và $S_{BNC}=S_{BFC}+S_{FNC}$.\n\nCùng bớt $S_{FNC}$ thì $S_{MFN}=S_{BFC}=6\\,(cm^2)$\n\nTứ giác MENF gồm hai tam giác MEN và MFN nên diện tích tứ giác MENF là: $5+6=11\\,(cm^2)$\n\nĐáp số: $11\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "D": [
+     0,
+     0
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "A": [
+     1,
+     5
+    ],
+    "B": [
+     8,
+     5
+    ],
+    "M": [
+     4,
+     5
+    ],
+    "N": [
+     6,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "E",
+     "giao": [
+      "A",
+      "N",
+      "D",
+      "M"
+     ]
+    },
+    {
+     "P": "F",
+     "giao": [
+      "B",
+      "N",
+      "M",
+      "C"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AN",
+    "DM",
+    "BN",
+    "MC"
+   ],
+   "dut": [],
+   "to": [
+    "MENF"
+   ],
+   "nhan": [
+    {
+     "S": "AED",
+     "t": "5 cm²"
+    },
+    {
+     "S": "BFC",
+     "t": "6 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": true
+  }
+ },
+ {
+  "id": "B26-14",
+  "dang": "NDB03026",
+  "mau": "thang_MN",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có hai đáy AB và CD. Điểm M nằm trên cạnh AB, điểm N nằm trên cạnh CD. Đoạn AN cắt DM tại E, đoạn BN cắt CM tại F (như hình vẽ). Biết diện tích tam giác AED là $6\\,cm^2$ và diện tích tứ giác MENF là $11\\,cm^2$. Tính diện tích tam giác BFC.",
+  "dap_an": "$5\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Trong hình thang, hai tam giác chung một đáy nằm trên đáy này mà đỉnh còn lại cùng nằm trên đáy kia thì có diện tích bằng nhau; nhờ đó tam giác MEN bằng tam giác AED và tam giác MFN bằng tam giác BFC.\n\n**Bước 1.** Chứng tỏ $S_{MEN}=S_{AED}$: hai tam giác chung đáy trên DC, đỉnh cùng nằm trên AB, cùng bớt phần chung.\n\n**Bước 2.** Lấy diện tích tứ giác MENF trừ diện tích tam giác MEN được diện tích tam giác MFN.\n\n**Bước 3.** Chứng tỏ tương tự $S_{BFC}=S_{MFN}$.\n\n**Chú ý:** Tứ giác MENF gồm đúng hai tam giác MEN và MFN (chia bởi đoạn MN).\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ADN và tam giác MDN có chung đáy DN, hai đường cao hạ từ A và từ M xuống DC bằng nhau (vì AB song song với DC), nên $S_{ADN}=S_{MDN}$.\n\nVì E nằm trên AN và trên DM nên $S_{ADN}=S_{AED}+S_{EDN}$ và $S_{MDN}=S_{MEN}+S_{EDN}$.\n\nCùng bớt $S_{EDN}$ thì $S_{MEN}=S_{AED}=6\\,(cm^2)$\n\nTứ giác MENF gồm hai tam giác MEN và MFN nên diện tích tam giác MFN là: $11-6=5\\,(cm^2)$\n\nTam giác MNC và tam giác BNC có chung đáy NC, hai đường cao hạ từ M và từ B xuống DC bằng nhau, nên $S_{MNC}=S_{BNC}$.\n\nVì F nằm trên MC và trên BN nên $S_{MNC}=S_{MFN}+S_{FNC}$ và $S_{BNC}=S_{BFC}+S_{FNC}$.\n\nCùng bớt $S_{FNC}$ thì $S_{BFC}=S_{MFN}=5\\,(cm^2)$\n\nĐáp số: $5\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "D": [
+     0,
+     0
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "A": [
+     1,
+     5
+    ],
+    "B": [
+     8,
+     5
+    ],
+    "M": [
+     5,
+     5
+    ],
+    "N": [
+     6,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "E",
+     "giao": [
+      "A",
+      "N",
+      "D",
+      "M"
+     ]
+    },
+    {
+     "P": "F",
+     "giao": [
+      "B",
+      "N",
+      "M",
+      "C"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AN",
+    "DM",
+    "BN",
+    "MC"
+   ],
+   "dut": [],
+   "to": [
+    "BFC"
+   ],
+   "nhan": [
+    {
+     "S": "AED",
+     "t": "6 cm²"
+    },
+    {
+     "S": "MENF",
+     "t": "11 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": true
+  }
+ },
+ {
+  "id": "B26-15",
+  "dang": "NDB03026",
+  "mau": "thang_MN",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có hai đáy AB và CD. Điểm P nằm trên cạnh AB, điểm Q nằm trên cạnh CD. Đoạn AQ cắt DP tại I, đoạn BQ cắt CP tại K (như hình vẽ). Biết diện tích tam giác BKC là $10\\,dm^2$ và diện tích tứ giác PIQK là $14,2\\,dm^2$. Tính diện tích tam giác AID.",
+  "dap_an": "$4,2\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Trong hình thang, hai tam giác chung một đáy nằm trên đáy này mà đỉnh còn lại cùng nằm trên đáy kia thì có diện tích bằng nhau; nhờ đó tam giác PKQ bằng tam giác BKC và tam giác PIQ bằng tam giác AID.\n\n**Bước 1.** Chứng tỏ $S_{PKQ}=S_{BKC}$: hai tam giác chung đáy trên DC, đỉnh cùng nằm trên AB, cùng bớt phần chung.\n\n**Bước 2.** Lấy diện tích tứ giác PIQK trừ diện tích tam giác PKQ được diện tích tam giác PIQ.\n\n**Bước 3.** Chứng tỏ tương tự $S_{AID}=S_{PIQ}$.\n\n**Chú ý:** Tứ giác PIQK gồm đúng hai tam giác PIQ và PKQ (chia bởi đoạn PQ).\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác PQC và tam giác BQC có chung đáy QC, hai đường cao hạ từ P và từ B xuống DC bằng nhau, nên $S_{PQC}=S_{BQC}$.\n\nVì K nằm trên PC và trên BQ nên $S_{PQC}=S_{PKQ}+S_{KQC}$ và $S_{BQC}=S_{BKC}+S_{KQC}$.\n\nCùng bớt $S_{KQC}$ thì $S_{PKQ}=S_{BKC}=10\\,(dm^2)$\n\nTứ giác PIQK gồm hai tam giác PIQ và PKQ nên diện tích tam giác PIQ là: $14,2-10=4,2\\,(dm^2)$\n\nTam giác ADQ và tam giác PDQ có chung đáy DQ, hai đường cao hạ từ A và từ P xuống DC bằng nhau (vì AB song song với DC), nên $S_{ADQ}=S_{PDQ}$.\n\nVì I nằm trên AQ và trên DP nên $S_{ADQ}=S_{AID}+S_{IDQ}$ và $S_{PDQ}=S_{PIQ}+S_{IDQ}$.\n\nCùng bớt $S_{IDQ}$ thì $S_{AID}=S_{PIQ}=4,2\\,(dm^2)$\n\nĐáp số: $4,2\\,dm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "D": [
+     0,
+     0
+    ],
+    "C": [
+     13,
+     0
+    ],
+    "A": [
+     2,
+     7
+    ],
+    "B": [
+     8,
+     7
+    ],
+    "P": [
+     4,
+     7
+    ],
+    "Q": [
+     3,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "I",
+     "giao": [
+      "A",
+      "Q",
+      "D",
+      "P"
+     ]
+    },
+    {
+     "P": "K",
+     "giao": [
+      "B",
+      "Q",
+      "P",
+      "C"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AQ",
+    "DP",
+    "BQ",
+    "PC"
+   ],
+   "dut": [],
+   "to": [
+    "AID"
+   ],
+   "nhan": [
+    {
+     "S": "BKC",
+     "t": "10 dm²"
+    },
+    {
+     "S": "PIQK",
+     "t": "14,2 dm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": true
+  }
+ },
+ {
+  "id": "B27-01",
+  "dang": "NDB03027",
+  "mau": "mot_canh",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho tam giác ABC có diện tích $84\\,cm^2$. Điểm M nằm trên cạnh BC sao cho $BM=3\\times MC$ (như hình vẽ).\na) Tính diện tích tam giác ABM.\nb) Tính diện tích tam giác AMC.",
+  "dap_an": "a) $63\\,cm^2$; b) $21\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đổi \"BM = 3 × MC\" thành số phần của cả cạnh BC rồi dùng: hai tam giác chung đường cao hạ từ A thì tỉ số diện tích bằng tỉ số hai đáy.\n\n**Bước 1.** Coi MC là 1 phần thì BM là 3 phần, cả cạnh BC là 4 phần.\n\n**Bước 2.** Tam giác ABM và tam giác ABC chung đường cao hạ từ A xuống BC: $\\dfrac{S_{ABM}}{S_{ABC}}=\\dfrac{BM}{BC}$.\n\n**Bước 3.** Tính diện tích tam giác ABM, rồi lấy diện tích tam giác ABC trừ đi để được tam giác AMC.\n\n**Chú ý:** BM = 3 × MC thì BM chiếm $\\dfrac{3}{4}$ cạnh BC chứ không phải $\\dfrac{3}{1}$ hay $\\dfrac{1}{3}$.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $BM=3\\times MC$ nên BC gồm $3+1=4$ phần bằng nhau, BM chiếm 3 phần.\n\na) Tam giác ABM và tam giác ABC có chung đường cao hạ từ A xuống BC, suy ra $\\dfrac{S_{ABM}}{S_{ABC}}=\\dfrac{BM}{BC}=\\dfrac{3}{4}$\n\nDiện tích tam giác ABM là: $84:4\\times 3=63\\,(cm^2)$\n\nb) Diện tích tam giác AMC là: $84-63=21\\,(cm^2)$\n\nĐáp số: a) $63\\,cm^2$; b) $21\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ],
+    "A": [
+     4.2,
+     6.6
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "B",
+      "C",
+      "3/4"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AM"
+   ],
+   "dut": [],
+   "to": [
+    "AMC"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-02",
+  "dang": "NDB03027",
+  "mau": "mot_canh",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác MNP, điểm K nằm trên cạnh NP sao cho NK gấp 4 lần KP (như hình vẽ). Biết diện tích tam giác MKP là $13\\,dm^2$. Tính diện tích tam giác MNP.",
+  "dap_an": "$65\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đổi \"NK gấp 4 lần KP\" thành số phần của cả cạnh NP; tam giác MKP và tam giác MNP chung đường cao hạ từ M.\n\n**Bước 1.** Coi KP là 1 phần thì NK là 4 phần, NP là 5 phần.\n\n**Bước 2.** Tam giác MKP và tam giác MNP chung đường cao hạ từ M xuống NP nên $\\dfrac{S_{MKP}}{S_{MNP}}=\\dfrac{KP}{NP}=\\dfrac{1}{5}$.\n\n**Bước 3.** Diện tích tam giác MNP gấp 5 lần diện tích tam giác MKP.\n\n**Chú ý:** So KP với cả cạnh NP (5 phần), không so với NK (4 phần).\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì NK gấp 4 lần KP nên NP gồm $4+1=5$ phần bằng nhau, KP chiếm 1 phần.\n\nTam giác MKP và tam giác MNP có chung đường cao hạ từ M xuống NP, suy ra $\\dfrac{S_{MKP}}{S_{MNP}}=\\dfrac{KP}{NP}=\\dfrac{1}{5}$\n\nDiện tích tam giác MNP là: $13\\times 5=65\\,(dm^2)$\n\nĐáp số: $65\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "N": [
+     0,
+     0
+    ],
+    "P": [
+     10,
+     0
+    ],
+    "M": [
+     3.6,
+     6.4
+    ]
+   },
+   "dung": [
+    {
+     "P": "K",
+     "chia": [
+      "N",
+      "P",
+      "4/5"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NP",
+    "PM",
+    "MK"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "MKP",
+     "t": "13 dm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-03",
+  "dang": "NDB03027",
+  "mau": "mot_canh",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác DEG có diện tích $90\\,cm^2$. Trên cạnh EG lấy điểm H sao cho HG bằng $\\dfrac{2}{3}$ EH (như hình vẽ). Tính diện tích tam giác DEH.",
+  "dap_an": "$54\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"HG bằng $\\dfrac{2}{3}$ EH\" là so hai đoạn với nhau; phải đổi về số phần của cả cạnh EG rồi mới lập tỉ số với tam giác DEG.\n\n**Bước 1.** Coi EH là 3 phần thì HG là 2 phần, EG là 5 phần.\n\n**Bước 2.** Tam giác DEH và tam giác DEG chung đường cao hạ từ D xuống EG: $\\dfrac{S_{DEH}}{S_{DEG}}=\\dfrac{EH}{EG}$.\n\n**Bước 3.** Lấy diện tích tam giác DEG chia 5 rồi nhân 3.\n\n**Chú ý:** Phân số $\\dfrac{2}{3}$ so HG với EH, không phải với cả cạnh EG.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì HG bằng $\\dfrac{2}{3}$ EH nên coi EH là 3 phần thì HG là 2 phần như thế, EG gồm $3+2=5$ phần bằng nhau, EH chiếm 3 phần.\n\nTam giác DEH và tam giác DEG có chung đường cao hạ từ D xuống EG, suy ra $\\dfrac{S_{DEH}}{S_{DEG}}=\\dfrac{EH}{EG}=\\dfrac{3}{5}$\n\nDiện tích tam giác DEH là: $90:5\\times 3=54\\,(cm^2)$\n\nĐáp số: $54\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "E": [
+     0,
+     0
+    ],
+    "G": [
+     10,
+     0
+    ],
+    "D": [
+     4.2,
+     6.8
+    ]
+   },
+   "dung": [
+    {
+     "P": "H",
+     "chia": [
+      "E",
+      "G",
+      "3/5"
+     ]
+    }
+   ],
+   "ve": [
+    "DE",
+    "EG",
+    "GD",
+    "DH"
+   ],
+   "dut": [],
+   "to": [
+    "DEH"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-04",
+  "dang": "NDB03027",
+  "mau": "mot_canh",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC, điểm D nằm trên cạnh BC sao cho BD gấp rưỡi DC (như hình vẽ). Biết diện tích tam giác ABD là $36\\,m^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$60\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"Gấp rưỡi\" nghĩa là gấp $1\\dfrac{1}{2}$ lần: DC là 2 phần thì BD là 3 phần; đổi về phần của cả cạnh BC rồi tính ngược.\n\n**Bước 1.** Coi DC là 2 phần thì BD là 3 phần, BC là 5 phần.\n\n**Bước 2.** Tam giác ABD và tam giác ABC chung đường cao hạ từ A xuống BC: $\\dfrac{S_{ABD}}{S_{ABC}}=\\dfrac{3}{5}$.\n\n**Bước 3.** Diện tích tam giác ABD ứng với 3 phần: chia 3 rồi nhân 5.\n\n**Chú ý:** Gấp rưỡi không phải gấp 2; chọn DC là 2 phần để số phần là số tự nhiên.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì BD gấp rưỡi DC nên coi DC là 2 phần thì BD là 3 phần như thế, BC gồm $3+2=5$ phần bằng nhau, BD chiếm 3 phần.\n\nTam giác ABD và tam giác ABC có chung đường cao hạ từ A xuống BC, suy ra $\\dfrac{S_{ABD}}{S_{ABC}}=\\dfrac{BD}{BC}=\\dfrac{3}{5}$\n\nDiện tích tam giác ABC là: $36:3\\times 5=60\\,(m^2)$\n\nĐáp số: $60\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ],
+    "A": [
+     3.6,
+     6.4
+    ]
+   },
+   "dung": [
+    {
+     "P": "D",
+     "chia": [
+      "B",
+      "C",
+      "3/5"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AD"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "ABD",
+     "t": "36 m²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-05",
+  "dang": "NDB03027",
+  "mau": "hai_canh",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC có diện tích $120\\,cm^2$. D là điểm chính giữa cạnh AB. Trên cạnh AC lấy điểm E sao cho AE gấp 3 lần EC (như hình vẽ). Tính diện tích tam giác ADE.",
+  "dap_an": "$45\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ADE và tam giác ABC chỉ chung góc A; nối B với E để có tam giác trung gian ABE chung đường cao với cả hai.\n\n**Bước 1.** Nối B với E; đổi \"AE gấp 3 lần EC\" thành AE bằng 3 phần trong 4 phần của AC.\n\n**Bước 2.** Tam giác ABE và tam giác ABC chung đường cao hạ từ B xuống AC: tính diện tích tam giác ABE.\n\n**Bước 3.** D là điểm chính giữa AB nên AD bằng một nửa AB; tam giác ADE và tam giác ABE chung đường cao hạ từ E xuống AB: lấy một nửa diện tích tam giác ABE.\n\n**Chú ý:** AE gấp 3 lần EC thì AE bằng $\\dfrac{3}{4}$ AC (không phải $\\dfrac{3}{1}$).\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNối B với E.\n\nVì AE gấp 3 lần EC nên AC gồm $3+1=4$ phần bằng nhau, AE chiếm 3 phần.\n\nTam giác ABE và tam giác ABC có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{S_{ABE}}{S_{ABC}}=\\dfrac{AE}{AC}=\\dfrac{3}{4}$\n\nDiện tích tam giác ABE là: $120:4\\times 3=90\\,(cm^2)$\n\nVì D là điểm chính giữa cạnh AB nên $AD=\\dfrac{1}{2}\\times AB$.\n\nTam giác ADE và tam giác ABE có chung đường cao hạ từ E xuống AB, suy ra $\\dfrac{S_{ADE}}{S_{ABE}}=\\dfrac{AD}{AB}=\\dfrac{1}{2}$\n\nDiện tích tam giác ADE là: $90:2=45\\,(cm^2)$\n\nĐáp số: $45\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     3.8,
+     6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "D",
+     "chia": [
+      "A",
+      "B",
+      "1/2"
+     ]
+    },
+    {
+     "P": "E",
+     "chia": [
+      "A",
+      "C",
+      "3/4"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "DE"
+   ],
+   "dut": [],
+   "to": [
+    "ADE"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-06",
+  "dang": "NDB03027",
+  "mau": "hai_canh",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC. Trên cạnh AB lấy điểm M sao cho AM gấp rưỡi MB, trên cạnh AC lấy điểm N sao cho N là trung điểm của AC (như hình vẽ). Biết diện tích tam giác AMN là $27\\,dm^2$. Tính diện tích tứ giác BMNC.",
+  "dap_an": "$63\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nối B với N để có tam giác ABN làm cầu nối: nó chung đường cao với tam giác AMN (hạ từ N) và với tam giác ABC (hạ từ B). Tứ giác BMNC là tam giác ABC bỏ đi tam giác AMN.\n\n**Bước 1.** Đổi \"AM gấp rưỡi MB\" thành AM bằng 3 phần trong 5 phần của AB.\n\n**Bước 2.** Nối B với N; từ tam giác AMN tính ngược ra diện tích tam giác ABN.\n\n**Bước 3.** N là trung điểm của AC nên tam giác ABC gấp đôi tam giác ABN.\n\n**Bước 4.** Lấy diện tích tam giác ABC trừ diện tích tam giác AMN.\n\n**Chú ý:** Tứ giác BMNC là phần còn lại khi bỏ tam giác AMN, không phải bỏ tam giác ABN.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì AM gấp rưỡi MB nên coi MB là 2 phần thì AM là 3 phần như thế, AB gồm $3+2=5$ phần bằng nhau, AM chiếm 3 phần.\n\nNối B với N.\n\nTam giác AMN và tam giác ABN có chung đường cao hạ từ N xuống AB, suy ra $\\dfrac{S_{AMN}}{S_{ABN}}=\\dfrac{AM}{AB}=\\dfrac{3}{5}$\n\nDiện tích tam giác ABN là: $27:3\\times 5=45\\,(dm^2)$\n\nVì N là trung điểm của AC nên $AN=\\dfrac{1}{2}\\times AC$.\n\nTam giác ABN và tam giác ABC có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{S_{ABN}}{S_{ABC}}=\\dfrac{AN}{AC}=\\dfrac{1}{2}$\n\nDiện tích tam giác ABC là: $45\\times 2=90\\,(dm^2)$\n\nDiện tích tứ giác BMNC là: $90-27=63\\,(dm^2)$\n\nĐáp số: $63\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     6.6,
+     6.6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "A",
+      "B",
+      "3/5"
+     ]
+    },
+    {
+     "P": "N",
+     "chia": [
+      "A",
+      "C",
+      "1/2"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "MN"
+   ],
+   "dut": [],
+   "to": [
+    "BMNC"
+   ],
+   "nhan": [
+    {
+     "S": "AMN",
+     "t": "27 dm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-07",
+  "dang": "NDB03027",
+  "mau": "hai_canh",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác MNP có diện tích $96\\,m^2$. Trên cạnh MN lấy điểm E sao cho NE gấp 3 lần ME, trên cạnh MP lấy điểm F sao cho PF bằng một nửa MF (như hình vẽ). Tính diện tích tam giác MEF.",
+  "dap_an": "$16\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nối N với F để có tam giác trung gian MNF; đổi hai câu nói bằng lời thành phân số của cả cạnh MP và cả cạnh MN.\n\n**Bước 1.** Nối N với F; đổi \"PF bằng một nửa MF\" thành MF bằng 2 phần trong 3 phần của MP.\n\n**Bước 2.** Tam giác MNF và tam giác MNP chung đường cao hạ từ N xuống MP: tính diện tích tam giác MNF.\n\n**Bước 3.** Đổi \"NE gấp 3 lần ME\" thành ME bằng 1 phần trong 4 phần của MN.\n\n**Bước 4.** Tam giác MEF và tam giác MNF chung đường cao hạ từ F xuống MN: tính diện tích tam giác MEF.\n\n**Chú ý:** Đề nói \"NE gấp 3 lần ME\" nên ME là đoạn ngắn (1 phần), đừng đọc ngược.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNối N với F.\n\nVì PF bằng một nửa MF nên coi PF là 1 phần thì MF là 2 phần như thế, MP gồm $2+1=3$ phần bằng nhau, MF chiếm 2 phần.\n\nTam giác MNF và tam giác MNP có chung đường cao hạ từ N xuống MP, suy ra $\\dfrac{S_{MNF}}{S_{MNP}}=\\dfrac{MF}{MP}=\\dfrac{2}{3}$\n\nDiện tích tam giác MNF là: $96:3\\times 2=64\\,(m^2)$\n\nVì NE gấp 3 lần ME nên MN gồm $3+1=4$ phần bằng nhau, ME chiếm 1 phần.\n\nTam giác MEF và tam giác MNF có chung đường cao hạ từ F xuống MN, suy ra $\\dfrac{S_{MEF}}{S_{MNF}}=\\dfrac{ME}{MN}=\\dfrac{1}{4}$\n\nDiện tích tam giác MEF là: $64:4=16\\,(m^2)$\n\nĐáp số: $16\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "M": [
+     3.4,
+     6.6
+    ],
+    "N": [
+     0,
+     0
+    ],
+    "P": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "E",
+     "chia": [
+      "M",
+      "N",
+      "1/4"
+     ]
+    },
+    {
+     "P": "F",
+     "chia": [
+      "M",
+      "P",
+      "2/3"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NP",
+    "PM",
+    "EF"
+   ],
+   "dut": [],
+   "to": [
+    "MEF"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-08",
+  "dang": "NDB03027",
+  "mau": "hai_canh",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác DEG. Gọi P là trung điểm của cạnh DE, Q là điểm nằm trên cạnh DG sao cho $DQ=3\\times QG$ (như hình vẽ). Biết diện tích tam giác DPQ là $27\\,cm^2$. Tính diện tích tam giác DEG.",
+  "dap_an": "$72\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đi ngược từ tam giác DPQ về tam giác DEG qua tam giác trung gian DEQ (nối E với Q).\n\n**Bước 1.** Nối E với Q.\n\n**Bước 2.** P là trung điểm của DE: tam giác DEQ gấp đôi tam giác DPQ (chung đường cao hạ từ Q).\n\n**Bước 3.** Đổi \"DQ = 3 × QG\" thành DQ bằng 3 phần trong 4 phần của DG.\n\n**Bước 4.** Tam giác DEQ và tam giác DEG chung đường cao hạ từ E: diện tích tam giác DEQ ứng với 3 phần, chia 3 rồi nhân 4.\n\n**Chú ý:** Đi ngược nên ở mỗi bước diện tích lớn dần: nhân 2, rồi chia 3 nhân 4.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nNối E với Q.\n\nVì P là trung điểm của DE nên $DP=\\dfrac{1}{2}\\times DE$.\n\nTam giác DPQ và tam giác DEQ có chung đường cao hạ từ Q xuống DE, suy ra $\\dfrac{S_{DPQ}}{S_{DEQ}}=\\dfrac{DP}{DE}=\\dfrac{1}{2}$\n\nDiện tích tam giác DEQ là: $27\\times 2=54\\,(cm^2)$\n\nVì $DQ=3\\times QG$ nên DG gồm $3+1=4$ phần bằng nhau, DQ chiếm 3 phần.\n\nTam giác DEQ và tam giác DEG có chung đường cao hạ từ E xuống DG, suy ra $\\dfrac{S_{DEQ}}{S_{DEG}}=\\dfrac{DQ}{DG}=\\dfrac{3}{4}$\n\nDiện tích tam giác DEG là: $54:3\\times 4=72\\,(cm^2)$\n\nĐáp số: $72\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "D": [
+     6.4,
+     6.8
+    ],
+    "E": [
+     0,
+     0
+    ],
+    "G": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "P",
+     "chia": [
+      "D",
+      "E",
+      "1/2"
+     ]
+    },
+    {
+     "P": "Q",
+     "chia": [
+      "D",
+      "G",
+      "3/4"
+     ]
+    }
+   ],
+   "ve": [
+    "DE",
+    "EG",
+    "GD",
+    "PQ"
+   ],
+   "dut": [],
+   "to": [
+    "DEG"
+   ],
+   "nhan": [
+    {
+     "S": "DPQ",
+     "t": "27 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-09",
+  "dang": "NDB03027",
+  "mau": "tren_doan_noi",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC có diện tích $54\\,cm^2$. M là một điểm bất kì trên cạnh BC. Trên đoạn AM lấy điểm N sao cho AN gấp đôi NM (như hình vẽ). Tính diện tích tam giác NBC.",
+  "dap_an": "$18\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đoạn AM chia tam giác ABC thành hai tam giác ABM, ACM; đoạn NM chia tam giác NBC thành NBM, NCM. Mỗi cặp chung đường cao (hạ từ B, từ C xuống AM) và có đáy NM bằng $\\dfrac{1}{3}$ AM, dù M nằm ở đâu trên BC.\n\n**Bước 1.** Đổi \"AN gấp đôi NM\" thành NM bằng 1 phần trong 3 phần của AM.\n\n**Bước 2.** So tam giác NBM với tam giác ABM (chung đường cao hạ từ B xuống AM).\n\n**Bước 3.** So tam giác NCM với tam giác ACM (chung đường cao hạ từ C xuống AM).\n\n**Bước 4.** Cộng hai tam giác nhỏ: tam giác NBC bằng $\\dfrac{1}{3}$ tam giác ABC.\n\n**Chú ý:** Không cần biết M chia BC theo tỉ số nào; tam giác NBC luôn bằng $\\dfrac{1}{3}$ tam giác ABC.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì AN gấp đôi NM nên AM gồm $2+1=3$ phần bằng nhau, NM chiếm 1 phần.\n\nTam giác NBM và tam giác ABM có chung đường cao hạ từ B xuống AM, suy ra $\\dfrac{S_{NBM}}{S_{ABM}}=\\dfrac{NM}{AM}=\\dfrac{1}{3}$\n\nTam giác NCM và tam giác ACM có chung đường cao hạ từ C xuống AM, suy ra $\\dfrac{S_{NCM}}{S_{ACM}}=\\dfrac{NM}{AM}=\\dfrac{1}{3}$\n\nDo đó $S_{NBC}=S_{NBM}+S_{NCM}=\\dfrac{1}{3}\\times\\left(S_{ABM}+S_{ACM}\\right)=\\dfrac{1}{3}\\times S_{ABC}$\n\nDiện tích tam giác NBC là: $54:3=18\\,(cm^2)$\n\nĐáp số: $18\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     3.6,
+     5.6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "B",
+      "C",
+      "3/5"
+     ]
+    },
+    {
+     "P": "N",
+     "chia": [
+      "A",
+      "M",
+      "2/3"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AM",
+    "NB",
+    "NC"
+   ],
+   "dut": [],
+   "to": [
+    "NBC"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-10",
+  "dang": "NDB03027",
+  "mau": "tren_doan_noi",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC có diện tích $64\\,dm^2$. Trên cạnh BC lấy điểm M sao cho MC gấp 3 lần BM. Gọi N là trung điểm của đoạn AM (như hình vẽ). Tính diện tích tam giác ACN.",
+  "dap_an": "$24\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ACN nằm trong tam giác AMC; đi từ tam giác ABC sang tam giác AMC (chung đường cao hạ từ A), rồi sang tam giác ACN (chung đường cao hạ từ C xuống AM).\n\n**Bước 1.** Đổi \"MC gấp 3 lần BM\" thành MC bằng 3 phần trong 4 phần của BC.\n\n**Bước 2.** Tính diện tích tam giác AMC.\n\n**Bước 3.** N là trung điểm của AM nên tam giác ACN bằng một nửa tam giác AMC.\n\n**Chú ý:** Tam giác ACN có đáy AN nằm trên AM, đường cao hạ từ C xuống AM.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì MC gấp 3 lần BM nên BC gồm $3+1=4$ phần bằng nhau, MC chiếm 3 phần.\n\nTam giác AMC và tam giác ABC có chung đường cao hạ từ A xuống BC, suy ra $\\dfrac{S_{AMC}}{S_{ABC}}=\\dfrac{MC}{BC}=\\dfrac{3}{4}$\n\nDiện tích tam giác AMC là: $64:4\\times 3=48\\,(dm^2)$\n\nVì N là trung điểm của AM nên $AN=\\dfrac{1}{2}\\times AM$.\n\nTam giác ACN và tam giác AMC có chung đường cao hạ từ C xuống AM, suy ra $\\dfrac{S_{ACN}}{S_{AMC}}=\\dfrac{AN}{AM}=\\dfrac{1}{2}$\n\nDiện tích tam giác ACN là: $48:2=24\\,(dm^2)$\n\nĐáp số: $24\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     6.8,
+     6.6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "B",
+      "C",
+      "1/4"
+     ]
+    },
+    {
+     "P": "N",
+     "chia": [
+      "A",
+      "M",
+      "1/2"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AM",
+    "CN"
+   ],
+   "dut": [],
+   "to": [
+    "ACN"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-11",
+  "dang": "NDB03027",
+  "mau": "tren_doan_noi",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác DEG có diện tích $72\\,cm^2$. M là trung điểm của cạnh EG, I là điểm nằm trên đoạn DM sao cho DI bằng một phần tư DM (như hình vẽ). Tính diện tích tam giác DEI.",
+  "dap_an": "$9\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đoạn trung tuyến DM chia tam giác DEG thành hai tam giác bằng nhau; điểm I trên DM thì so tam giác DEI với tam giác DEM (chung đường cao hạ từ E xuống DM).\n\n**Bước 1.** M là trung điểm của EG nên tam giác DEM bằng một nửa tam giác DEG.\n\n**Bước 2.** \"DI bằng một phần tư DM\" nghĩa là $\\dfrac{DI}{DM}=\\dfrac{1}{4}$.\n\n**Bước 3.** Tam giác DEI và tam giác DEM chung đường cao hạ từ E: lấy diện tích tam giác DEM chia 4.\n\n**Chú ý:** Đường cao của tam giác DEI là đường cao hạ từ E xuống đường thẳng DM, không phải xuống EG.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì M là trung điểm của EG nên $EM=\\dfrac{1}{2}\\times EG$.\n\nTam giác DEM và tam giác DEG có chung đường cao hạ từ D xuống EG, suy ra $\\dfrac{S_{DEM}}{S_{DEG}}=\\dfrac{EM}{EG}=\\dfrac{1}{2}$\n\nDiện tích tam giác DEM là: $72:2=36\\,(cm^2)$\n\nTam giác DEI và tam giác DEM có chung đường cao hạ từ E xuống DM, suy ra $\\dfrac{S_{DEI}}{S_{DEM}}=\\dfrac{DI}{DM}=\\dfrac{1}{4}$\n\nDiện tích tam giác DEI là: $36:4=9\\,(cm^2)$\n\nĐáp số: $9\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "D": [
+     3.8,
+     6
+    ],
+    "E": [
+     0,
+     0
+    ],
+    "G": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "E",
+      "G",
+      "1/2"
+     ]
+    },
+    {
+     "P": "I",
+     "chia": [
+      "D",
+      "M",
+      "1/4"
+     ]
+    }
+   ],
+   "ve": [
+    "DE",
+    "EG",
+    "GD",
+    "DM",
+    "EI"
+   ],
+   "dut": [],
+   "to": [
+    "DEI"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-12",
+  "dang": "NDB03027",
+  "mau": "tren_doan_noi",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC, điểm M nằm trên cạnh BC sao cho BM gấp đôi MC. Trên đoạn AM lấy điểm N sao cho NM gấp 3 lần AN (như hình vẽ). Biết diện tích tam giác ABN là $6\\,m^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$36\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đi ngược hai bước: tam giác ABN sang tam giác ABM (chung đường cao hạ từ B xuống AM), rồi tam giác ABM sang tam giác ABC (chung đường cao hạ từ A xuống BC).\n\n**Bước 1.** Đổi \"NM gấp 3 lần AN\" thành AN bằng 1 phần trong 4 phần của AM.\n\n**Bước 2.** Tam giác ABM gấp 4 lần tam giác ABN.\n\n**Bước 3.** Đổi \"BM gấp đôi MC\" thành BM bằng 2 phần trong 3 phần của BC.\n\n**Bước 4.** Diện tích tam giác ABM ứng với 2 phần: chia 2 rồi nhân 3 được diện tích tam giác ABC.\n\n**Chú ý:** AN là đoạn ngắn (1 phần), NM là đoạn dài (3 phần).\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì NM gấp 3 lần AN nên AM gồm $3+1=4$ phần bằng nhau, AN chiếm 1 phần.\n\nTam giác ABN và tam giác ABM có chung đường cao hạ từ B xuống AM, suy ra $\\dfrac{S_{ABN}}{S_{ABM}}=\\dfrac{AN}{AM}=\\dfrac{1}{4}$\n\nDiện tích tam giác ABM là: $6\\times 4=24\\,(m^2)$\n\nVì BM gấp đôi MC nên BC gồm $2+1=3$ phần bằng nhau, BM chiếm 2 phần.\n\nTam giác ABM và tam giác ABC có chung đường cao hạ từ A xuống BC, suy ra $\\dfrac{S_{ABM}}{S_{ABC}}=\\dfrac{BM}{BC}=\\dfrac{2}{3}$\n\nDiện tích tam giác ABC là: $24:2\\times 3=36\\,(m^2)$\n\nĐáp số: $36\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     3.6,
+     5.6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "B",
+      "C",
+      "2/3"
+     ]
+    },
+    {
+     "P": "N",
+     "chia": [
+      "A",
+      "M",
+      "1/4"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "AM",
+    "BN"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "ABN",
+     "t": "6 m²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-13",
+  "dang": "NDB03027",
+  "mau": "chuoi_ba",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC. Trên cạnh AB lấy điểm M sao cho MB gấp 3 lần AM, trên cạnh BC lấy điểm N sao cho BN gấp đôi NC. Nối M với C, trên đoạn MC lấy điểm P sao cho MP gấp đôi PC (như hình vẽ). Biết diện tích tam giác NPC là $4\\,cm^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$48\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đi ngược từ tam giác NPC về tam giác ABC qua dãy tam giác NPC, MNC, MBC, ABC; mỗi bước hai tam giác chung đỉnh và hai đáy nằm trên cùng một đường thẳng.\n\n**Bước 1.** Đổi \"MP gấp đôi PC\" thành PC bằng $\\dfrac{1}{3}$ MC; tam giác MNC gấp 3 lần tam giác NPC (chung đường cao hạ từ N).\n\n**Bước 2.** Đổi \"BN gấp đôi NC\" thành NC bằng $\\dfrac{1}{3}$ BC; tam giác MBC gấp 3 lần tam giác MNC (chung đường cao hạ từ M).\n\n**Bước 3.** Đổi \"MB gấp 3 lần AM\" thành MB bằng $\\dfrac{3}{4}$ AB; tam giác MBC bằng $\\dfrac{3}{4}$ tam giác ABC (chung đường cao hạ từ C).\n\n**Bước 4.** Tính ngược ra diện tích tam giác ABC.\n\n**Chú ý:** Đề cho MP, BN, MB nhưng các tam giác dùng đáy PC, NC, MB — đổi đúng đoạn trước khi lập tỉ số.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì MP gấp đôi PC nên MC gồm $2+1=3$ phần bằng nhau, PC chiếm 1 phần.\n\nTam giác NPC và tam giác MNC có chung đường cao hạ từ N xuống MC, suy ra $\\dfrac{S_{NPC}}{S_{MNC}}=\\dfrac{PC}{MC}=\\dfrac{1}{3}$\n\nDiện tích tam giác MNC là: $4\\times 3=12\\,(cm^2)$\n\nVì BN gấp đôi NC nên BC gồm $2+1=3$ phần bằng nhau, NC chiếm 1 phần.\n\nTam giác MNC và tam giác MBC có chung đường cao hạ từ M xuống BC, suy ra $\\dfrac{S_{MNC}}{S_{MBC}}=\\dfrac{NC}{BC}=\\dfrac{1}{3}$\n\nDiện tích tam giác MBC là: $12\\times 3=36\\,(cm^2)$\n\nVì MB gấp 3 lần AM nên AB gồm $3+1=4$ phần bằng nhau, MB chiếm 3 phần.\n\nTam giác MBC và tam giác ABC có chung đường cao hạ từ C xuống AB, suy ra $\\dfrac{S_{MBC}}{S_{ABC}}=\\dfrac{MB}{AB}=\\dfrac{3}{4}$\n\nDiện tích tam giác ABC là: $36:3\\times 4=48\\,(cm^2)$\n\nĐáp số: $48\\,cm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     3.6,
+     6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "A",
+      "B",
+      "1/4"
+     ]
+    },
+    {
+     "P": "N",
+     "chia": [
+      "B",
+      "C",
+      "2/3"
+     ]
+    },
+    {
+     "P": "P",
+     "chia": [
+      "M",
+      "C",
+      "2/3"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "MC",
+    "NP"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "NPC",
+     "t": "4 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-14",
+  "dang": "NDB03027",
+  "mau": "chuoi_ba",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC có diện tích $84\\,dm^2$. M là trung điểm của cạnh AB, N là điểm chính giữa cạnh BC. Nối M với C, trên đoạn MC lấy điểm P sao cho PC gấp đôi MP (như hình vẽ). Tính diện tích tam giác NPC.",
+  "dap_an": "$14\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đi xuôi từ tam giác ABC đến tam giác NPC qua dãy ABC, MBC, MNC, NPC; mỗi bước hai tam giác chung đỉnh, hai đáy nằm trên cùng một đường thẳng.\n\n**Bước 1.** M là trung điểm của AB: tam giác MBC bằng một nửa tam giác ABC (chung đường cao hạ từ C).\n\n**Bước 2.** N là điểm chính giữa BC: tam giác MNC bằng một nửa tam giác MBC (chung đường cao hạ từ M).\n\n**Bước 3.** Đổi \"PC gấp đôi MP\" thành PC bằng $\\dfrac{2}{3}$ MC: tam giác NPC bằng $\\dfrac{2}{3}$ tam giác MNC (chung đường cao hạ từ N).\n\n**Chú ý:** PC là đoạn dài (2 phần) vì PC gấp đôi MP.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì M là trung điểm của AB nên $MB=\\dfrac{1}{2}\\times AB$.\n\nTam giác MBC và tam giác ABC có chung đường cao hạ từ C xuống AB, suy ra $\\dfrac{S_{MBC}}{S_{ABC}}=\\dfrac{MB}{AB}=\\dfrac{1}{2}$\n\nDiện tích tam giác MBC là: $84:2=42\\,(dm^2)$\n\nVì N là điểm chính giữa cạnh BC nên $NC=\\dfrac{1}{2}\\times BC$.\n\nTam giác MNC và tam giác MBC có chung đường cao hạ từ M xuống BC, suy ra $\\dfrac{S_{MNC}}{S_{MBC}}=\\dfrac{NC}{BC}=\\dfrac{1}{2}$\n\nDiện tích tam giác MNC là: $42:2=21\\,(dm^2)$\n\nVì PC gấp đôi MP nên MC gồm $2+1=3$ phần bằng nhau, PC chiếm 2 phần.\n\nTam giác NPC và tam giác MNC có chung đường cao hạ từ N xuống MC, suy ra $\\dfrac{S_{NPC}}{S_{MNC}}=\\dfrac{PC}{MC}=\\dfrac{2}{3}$\n\nDiện tích tam giác NPC là: $21:3\\times 2=14\\,(dm^2)$\n\nĐáp số: $14\\,dm^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     6.2,
+     5.8
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "A",
+      "B",
+      "1/2"
+     ]
+    },
+    {
+     "P": "N",
+     "chia": [
+      "B",
+      "C",
+      "1/2"
+     ]
+    },
+    {
+     "P": "P",
+     "chia": [
+      "M",
+      "C",
+      "1/3"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "MC",
+    "NP"
+   ],
+   "dut": [],
+   "to": [
+    "NPC"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B27-15",
+  "dang": "NDB03027",
+  "mau": "chuoi_ba",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho tam giác ABC. Trên cạnh BC lấy điểm M sao cho CM gấp 3 lần BM, trên cạnh AC lấy điểm N sao cho $2\\times AN=3\\times CN$. Nối M với N, trên đoạn MN lấy điểm P sao cho PN gấp đôi MP (như hình vẽ). Biết diện tích tam giác PNC là $16\\,m^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$80\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đi ngược từ tam giác PNC về tam giác ABC qua dãy PNC, MNC, MAC, ABC (nối A với M để có tam giác MAC); mỗi bước hai tam giác chung đỉnh, hai đáy nằm trên cùng một đường thẳng.\n\n**Bước 1.** Đổi \"PN gấp đôi MP\" thành PN bằng $\\dfrac{2}{3}$ MN; tam giác PNC và tam giác MNC chung đường cao hạ từ C xuống MN: tính diện tích tam giác MNC.\n\n**Bước 2.** Nối A với M; đổi \"$2\\times AN=3\\times CN$\" thành AN là 3 phần, CN là 2 phần, AC là 5 phần.\n\n**Bước 3.** Tam giác MNC ứng với 2 phần trong 5 phần của tam giác MAC (chung đường cao hạ từ M): tính ngược ra diện tích tam giác MAC.\n\n**Bước 4.** Đổi \"CM gấp 3 lần BM\" thành CM bằng $\\dfrac{3}{4}$ BC; tam giác MAC và tam giác ABC chung đường cao hạ từ A: tính ngược ra diện tích tam giác ABC.\n\n**Chú ý:** $2\\times AN=3\\times CN$ thì AN dài hơn CN: AN là 3 phần, CN là 2 phần (không phải ngược lại).\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì PN gấp đôi MP nên MN gồm $2+1=3$ phần bằng nhau, PN chiếm 2 phần.\n\nTam giác PNC và tam giác MNC có chung đường cao hạ từ C xuống MN, suy ra $\\dfrac{S_{PNC}}{S_{MNC}}=\\dfrac{PN}{MN}=\\dfrac{2}{3}$\n\nDiện tích tam giác MNC là: $16:2\\times 3=24\\,(m^2)$\n\nNối A với M.\n\nVì $2\\times AN=3\\times CN$ nên coi AN là 3 phần thì CN là 2 phần như thế, AC gồm $3+2=5$ phần bằng nhau, CN chiếm 2 phần.\n\nTam giác MNC và tam giác MAC có chung đường cao hạ từ M xuống AC, suy ra $\\dfrac{S_{MNC}}{S_{MAC}}=\\dfrac{CN}{AC}=\\dfrac{2}{5}$\n\nDiện tích tam giác MAC là: $24:2\\times 5=60\\,(m^2)$\n\nVì CM gấp 3 lần BM nên BC gồm $3+1=4$ phần bằng nhau, CM chiếm 3 phần.\n\nTam giác MAC và tam giác ABC có chung đường cao hạ từ A xuống BC, suy ra $\\dfrac{S_{MAC}}{S_{ABC}}=\\dfrac{CM}{BC}=\\dfrac{3}{4}$\n\nDiện tích tam giác ABC là: $60:3\\times 4=80\\,(m^2)$\n\nĐáp số: $80\\,m^2$.",
+  "hinh": {
+   "loai": "tg",
+   "goc": {
+    "A": [
+     3.8,
+     6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "M",
+     "chia": [
+      "B",
+      "C",
+      "1/4"
+     ]
+    },
+    {
+     "P": "N",
+     "chia": [
+      "A",
+      "C",
+      "3/5"
+     ]
+    },
+    {
+     "P": "P",
+     "chia": [
+      "M",
+      "N",
+      "1/3"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CA",
+    "MN",
+    "PC"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "PNC",
+     "t": "16 m²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-01",
+  "dang": "NDB03362",
+  "mau": "canh_buom_S_thang",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB và đáy lớn CD, $CD=3\\times AB$. Hai đường chéo AC và BD cắt nhau tại O (như hình vẽ). Biết diện tích tam giác AOB là $5\\,cm^2$. Tính diện tích hình thang ABCD.",
+  "dap_an": "$80\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ A và C xuống BD, rồi tỉ số $AO:OC$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên AOD và BOC có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác ABD và CBD: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy BD nên suy ra tỉ số hai đường cao hạ từ A và từ C xuống BD.\n\n**Bước 2.** Tam giác AOB và COB chung đáy OB: tỉ số diện tích bằng tỉ số hai đường cao vừa tìm; tính diện tích tam giác BOC.\n\n**Bước 3.** Hai tam giác AOB, COB còn chung đường cao hạ từ B xuống AC, nên $AO:OC$ cũng bằng tỉ số đó.\n\n**Bước 4.** Hai tam giác ABD và ABC bằng nhau; cùng bớt tam giác AOB thì $S_{AOD}=S_{BOC}$.\n\n**Bước 5.** Tam giác COD và AOD chung đường cao hạ từ D xuống AC: dùng $OC:AO$ tính diện tích tam giác COD.\n\n**Bước 6.** Cộng diện tích bốn tam giác.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $CD=3\\times AB$ nên $\\dfrac{AB}{CD}=\\dfrac{1}{3}$.\n\nTam giác ABD và tam giác CBD có đường cao bằng nhau (đều bằng chiều cao của hình thang ABCD), suy ra $\\dfrac{S_{ABD}}{S_{CBD}}=\\dfrac{AB}{CD}=\\dfrac{1}{3}$\n\nHai tam giác này có chung đáy BD nên đường cao hạ từ A xuống BD bằng $\\dfrac{1}{3}$ đường cao hạ từ C xuống BD.\n\nTam giác AOB và tam giác COB có chung đáy OB nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{1}{3}$\n\nDiện tích tam giác BOC là: $5\\times 3=15\\,(cm^2)$\n\nTam giác AOB và tam giác COB có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{AO}{OC}=\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{1}{3}$\n\nTam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$. Cùng bớt $S_{AOB}$ thì $S_{AOD}=S_{BOC}=15\\,(cm^2)$\n\nTam giác COD và tam giác AOD có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{COD}}{S_{AOD}}=\\dfrac{OC}{AO}=3$\n\nDiện tích tam giác COD là: $15\\times 3=45\\,(cm^2)$\n\nDiện tích hình thang ABCD là: $5+15+15+45=80\\,(cm^2)$\n\nĐáp số: $80\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1.75,
+     7
+    ],
+    "B": [
+     5.75,
+     7
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "AOB",
+     "t": "5 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-02",
+  "dang": "NDB03362",
+  "mau": "canh_buom_S_thang",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang MNPQ có hai đáy MN và PQ, $\\dfrac{MN}{PQ}=\\dfrac{2}{3}$. Hai đường chéo MP và NQ cắt nhau tại O (như hình vẽ). Biết diện tích tam giác MON là $16\\,dm^2$. Tính diện tích hình thang MNPQ.",
+  "dap_an": "$100\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ M và P xuống NQ, rồi tỉ số $MO:OP$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên MOQ và NOP có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác MNQ và PNQ: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy NQ nên suy ra tỉ số hai đường cao hạ từ M và từ P xuống NQ.\n\n**Bước 2.** Tam giác MON và PON chung đáy ON: tỉ số diện tích bằng tỉ số hai đường cao vừa tìm; tính diện tích tam giác NOP.\n\n**Bước 3.** Hai tam giác MON, PON còn chung đường cao hạ từ N xuống MP, nên $MO:OP$ cũng bằng tỉ số đó.\n\n**Bước 4.** Hai tam giác MNQ và MNP bằng nhau; cùng bớt tam giác MON thì $S_{MOQ}=S_{NOP}$.\n\n**Bước 5.** Tam giác POQ và MOQ chung đường cao hạ từ Q xuống MP: dùng $OP:MO$ tính diện tích tam giác POQ.\n\n**Bước 6.** Cộng diện tích bốn tam giác.\n\n**Chú ý:** Hai tam giác ở hai bên (MOQ, NOP) bằng nhau; hai tam giác ở hai đáy (MON, POQ) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác MNQ và tam giác PNQ có đường cao bằng nhau (đều bằng chiều cao của hình thang MNPQ), suy ra $\\dfrac{S_{MNQ}}{S_{PNQ}}=\\dfrac{MN}{PQ}=\\dfrac{2}{3}$\n\nHai tam giác này có chung đáy NQ nên đường cao hạ từ M xuống NQ bằng $\\dfrac{2}{3}$ đường cao hạ từ P xuống NQ.\n\nTam giác MON và tam giác PON có chung đáy ON nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{MON}}{S_{PON}}=\\dfrac{2}{3}$\n\nDiện tích tam giác NOP là: $16:2\\times 3=24\\,(dm^2)$\n\nTam giác MON và tam giác PON có chung đường cao hạ từ N xuống MP, suy ra $\\dfrac{MO}{OP}=\\dfrac{S_{MON}}{S_{PON}}=\\dfrac{2}{3}$\n\nTam giác MNQ và tam giác MNP có chung đáy MN, hai đường cao hạ từ Q và từ P xuống MN bằng nhau, nên $S_{MNQ}=S_{MNP}$. Cùng bớt $S_{MON}$ thì $S_{MOQ}=S_{NOP}=24\\,(dm^2)$\n\nTam giác POQ và tam giác MOQ có chung đường cao hạ từ Q xuống MP, suy ra $\\dfrac{S_{POQ}}{S_{MOQ}}=\\dfrac{OP}{MO}=\\dfrac{3}{2}$\n\nDiện tích tam giác POQ là: $24:2\\times 3=36\\,(dm^2)$\n\nDiện tích hình thang MNPQ là: $16+24+24+36=100\\,(dm^2)$\n\nĐáp số: $100\\,dm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "M": [
+     1,
+     6
+    ],
+    "N": [
+     9,
+     6
+    ],
+    "P": [
+     12,
+     0
+    ],
+    "Q": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "M",
+      "P",
+      "N",
+      "Q"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NP",
+    "PQ",
+    "QM",
+    "MP",
+    "NQ"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "MON",
+     "t": "16 dm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-03",
+  "dang": "NDB03362",
+  "mau": "canh_buom_S_thang",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB bằng $\\dfrac{3}{5}$ đáy lớn CD. Hai đường chéo AC và BD cắt nhau tại I (như hình vẽ). Biết diện tích tam giác AIB là $27\\,cm^2$. Tính diện tích hình thang ABCD.",
+  "dap_an": "$192\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ A và C xuống BD, rồi tỉ số $AI:IC$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên AID và BIC có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác ABD và CBD: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy BD nên suy ra tỉ số hai đường cao hạ từ A và từ C xuống BD.\n\n**Bước 2.** Tam giác AIB và CIB chung đáy IB: tỉ số diện tích bằng tỉ số hai đường cao vừa tìm; tính diện tích tam giác BIC.\n\n**Bước 3.** Hai tam giác AIB, CIB còn chung đường cao hạ từ B xuống AC, nên $AI:IC$ cũng bằng tỉ số đó.\n\n**Bước 4.** Hai tam giác ABD và ABC bằng nhau; cùng bớt tam giác AIB thì $S_{AID}=S_{BIC}$.\n\n**Bước 5.** Tam giác CID và AID chung đường cao hạ từ D xuống AC: dùng $IC:AI$ tính diện tích tam giác CID.\n\n**Bước 6.** Cộng diện tích bốn tam giác.\n\n**Chú ý:** Hai tam giác ở hai bên (AID, BIC) bằng nhau; hai tam giác ở hai đáy (AIB, CID) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ABD và tam giác CBD có đường cao bằng nhau (đều bằng chiều cao của hình thang ABCD), suy ra $\\dfrac{S_{ABD}}{S_{CBD}}=\\dfrac{AB}{CD}=\\dfrac{3}{5}$\n\nHai tam giác này có chung đáy BD nên đường cao hạ từ A xuống BD bằng $\\dfrac{3}{5}$ đường cao hạ từ C xuống BD.\n\nTam giác AIB và tam giác CIB có chung đáy IB nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{AIB}}{S_{CIB}}=\\dfrac{3}{5}$\n\nDiện tích tam giác BIC là: $27:3\\times 5=45\\,(cm^2)$\n\nTam giác AIB và tam giác CIB có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{AI}{IC}=\\dfrac{S_{AIB}}{S_{CIB}}=\\dfrac{3}{5}$\n\nTam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$. Cùng bớt $S_{AIB}$ thì $S_{AID}=S_{BIC}=45\\,(cm^2)$\n\nTam giác CID và tam giác AID có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{CID}}{S_{AID}}=\\dfrac{IC}{AI}=\\dfrac{5}{3}$\n\nDiện tích tam giác CID là: $45:3\\times 5=75\\,(cm^2)$\n\nDiện tích hình thang ABCD là: $27+45+45+75=192\\,(cm^2)$\n\nĐáp số: $192\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1.25,
+     7
+    ],
+    "B": [
+     8.45,
+     7
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "I",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "AIB",
+     "t": "27 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-04",
+  "dang": "NDB03362",
+  "mau": "canh_buom_S_thang",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang EGHK có đáy bé $EG=6$ dm, đáy lớn $HK=10$ dm. Hai đường chéo EH và GK cắt nhau tại O (như hình vẽ). Biết diện tích tam giác EOG là $9\\,dm^2$. Tính diện tích hình thang EGHK.",
+  "dap_an": "$64\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ E và H xuống GK, rồi tỉ số $EO:OH$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên EOK và GOH có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác EGK và HGK: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy GK nên suy ra tỉ số hai đường cao hạ từ E và từ H xuống GK.\n\n**Bước 2.** Tam giác EOG và HOG chung đáy OG: tỉ số diện tích bằng tỉ số hai đường cao vừa tìm; tính diện tích tam giác GOH.\n\n**Bước 3.** Hai tam giác EOG, HOG còn chung đường cao hạ từ G xuống EH, nên $EO:OH$ cũng bằng tỉ số đó.\n\n**Bước 4.** Hai tam giác EGK và EGH bằng nhau; cùng bớt tam giác EOG thì $S_{EOK}=S_{GOH}$.\n\n**Bước 5.** Tam giác HOK và EOK chung đường cao hạ từ K xuống EH: dùng $OH:EO$ tính diện tích tam giác HOK.\n\n**Bước 6.** Cộng diện tích bốn tam giác.\n\n**Chú ý:** Hai tam giác ở hai bên (EOK, GOH) bằng nhau; hai tam giác ở hai đáy (EOG, HOK) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác EGK và tam giác HGK có đường cao bằng nhau (đều bằng chiều cao của hình thang EGHK), suy ra $\\dfrac{S_{EGK}}{S_{HGK}}=\\dfrac{EG}{HK}=\\dfrac{6}{10}=\\dfrac{3}{5}$\n\nHai tam giác này có chung đáy GK nên đường cao hạ từ E xuống GK bằng $\\dfrac{3}{5}$ đường cao hạ từ H xuống GK.\n\nTam giác EOG và tam giác HOG có chung đáy OG nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{EOG}}{S_{HOG}}=\\dfrac{3}{5}$\n\nDiện tích tam giác GOH là: $9:3\\times 5=15\\,(dm^2)$\n\nTam giác EOG và tam giác HOG có chung đường cao hạ từ G xuống EH, suy ra $\\dfrac{EO}{OH}=\\dfrac{S_{EOG}}{S_{HOG}}=\\dfrac{3}{5}$\n\nTam giác EGK và tam giác EGH có chung đáy EG, hai đường cao hạ từ K và từ H xuống EG bằng nhau, nên $S_{EGK}=S_{EGH}$. Cùng bớt $S_{EOG}$ thì $S_{EOK}=S_{GOH}=15\\,(dm^2)$\n\nTam giác HOK và tam giác EOK có chung đường cao hạ từ K xuống EH, suy ra $\\dfrac{S_{HOK}}{S_{EOK}}=\\dfrac{OH}{EO}=\\dfrac{5}{3}$\n\nDiện tích tam giác HOK là: $15:3\\times 5=25\\,(dm^2)$\n\nDiện tích hình thang EGHK là: $9+15+15+25=64\\,(dm^2)$\n\nĐáp số: $64\\,dm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "E": [
+     1.25,
+     7
+    ],
+    "G": [
+     8.45,
+     7
+    ],
+    "H": [
+     12,
+     0
+    ],
+    "K": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "E",
+      "H",
+      "G",
+      "K"
+     ]
+    }
+   ],
+   "ve": [
+    "EG",
+    "GH",
+    "HK",
+    "KE",
+    "EH",
+    "GK"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "EOG",
+     "t": "9 dm²"
+    },
+    {
+     "d": "EG",
+     "t": "6 dm"
+    },
+    {
+     "d": "HK",
+     "t": "10 dm"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-05",
+  "dang": "NDB03362",
+  "mau": "canh_buom_hai_y",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có hai đáy AB và CD, $\\dfrac{AB}{CD}=\\dfrac{3}{4}$. Hai đường chéo AC và BD cắt nhau tại O (như hình vẽ). Biết diện tích tam giác AOB là $36\\,cm^2$.\na) Tính diện tích tam giác COD.\nb) Tính diện tích hình thang ABCD.",
+  "dap_an": "a) $64\\,cm^2$; b) $196\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ A và C xuống BD, rồi tỉ số $AO:OC$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên AOD và BOC có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác ABD và CBD: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy BD nên suy ra tỉ số hai đường cao hạ từ A và từ C xuống BD.\n\n**Bước 2.** Tam giác AOB và COB chung đáy OB: tỉ số diện tích bằng tỉ số hai đường cao vừa tìm; tính diện tích tam giác BOC.\n\n**Bước 3.** Hai tam giác AOB, COB còn chung đường cao hạ từ B xuống AC, nên $AO:OC$ cũng bằng tỉ số đó.\n\n**Bước 4.** Hai tam giác ABD và ABC bằng nhau; cùng bớt tam giác AOB thì $S_{AOD}=S_{BOC}$.\n\n**Bước 5.** Tam giác COD và AOD chung đường cao hạ từ D xuống AC: dùng $OC:AO$ tính diện tích tam giác COD.\n\n**Bước 6.** Cộng diện tích bốn tam giác được diện tích hình thang.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ABD và tam giác CBD có đường cao bằng nhau (đều bằng chiều cao của hình thang ABCD), suy ra $\\dfrac{S_{ABD}}{S_{CBD}}=\\dfrac{AB}{CD}=\\dfrac{3}{4}$\n\nHai tam giác này có chung đáy BD nên đường cao hạ từ A xuống BD bằng $\\dfrac{3}{4}$ đường cao hạ từ C xuống BD.\n\nTam giác AOB và tam giác COB có chung đáy OB nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{3}{4}$\n\nDiện tích tam giác BOC là: $36:3\\times 4=48\\,(cm^2)$\n\nTam giác AOB và tam giác COB có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{AO}{OC}=\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{3}{4}$\n\nTam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$. Cùng bớt $S_{AOB}$ thì $S_{AOD}=S_{BOC}=48\\,(cm^2)$\n\nTam giác COD và tam giác AOD có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{COD}}{S_{AOD}}=\\dfrac{OC}{AO}=\\dfrac{4}{3}$\n\na) Diện tích tam giác COD là: $48:3\\times 4=64\\,(cm^2)$\n\nb) Diện tích hình thang ABCD là: $36+48+48+64=196\\,(cm^2)$\n\nĐáp số: a) $64\\,cm^2$; b) $196\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     0.75,
+     4.5
+    ],
+    "B": [
+     9.75,
+     4.5
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "AOB",
+     "t": "36 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-06",
+  "dang": "NDB03362",
+  "mau": "canh_buom_hai_y",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB và đáy lớn CD, $CD=2\\times AB$. Hai đường chéo AC và BD cắt nhau tại O (như hình vẽ). Biết diện tích tam giác AOB là $7,5\\,m^2$.\na) Tính diện tích tam giác AOD.\nb) Tính diện tích hình thang ABCD.",
+  "dap_an": "a) $15\\,m^2$; b) $67,5\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ A và C xuống BD, rồi tỉ số $AO:OC$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên AOD và BOC có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác ABD và CBD: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy BD nên suy ra tỉ số hai đường cao hạ từ A và từ C xuống BD.\n\n**Bước 2.** Tam giác AOB và COB chung đáy OB: tỉ số diện tích bằng tỉ số hai đường cao vừa tìm; tính diện tích tam giác BOC.\n\n**Bước 3.** Hai tam giác AOB, COB còn chung đường cao hạ từ B xuống AC, nên $AO:OC$ cũng bằng tỉ số đó.\n\n**Bước 4.** Hai tam giác ABD và ABC bằng nhau; cùng bớt tam giác AOB thì $S_{AOD}=S_{BOC}$.\n\n**Bước 5.** Tam giác COD và AOD chung đường cao hạ từ D xuống AC: dùng $OC:AO$ tính diện tích tam giác COD.\n\n**Bước 6.** Cộng diện tích bốn tam giác được diện tích hình thang.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $CD=2\\times AB$ nên $\\dfrac{AB}{CD}=\\dfrac{1}{2}$.\n\nTam giác ABD và tam giác CBD có đường cao bằng nhau (đều bằng chiều cao của hình thang ABCD), suy ra $\\dfrac{S_{ABD}}{S_{CBD}}=\\dfrac{AB}{CD}=\\dfrac{1}{2}$\n\nHai tam giác này có chung đáy BD nên đường cao hạ từ A xuống BD bằng $\\dfrac{1}{2}$ đường cao hạ từ C xuống BD.\n\nTam giác AOB và tam giác COB có chung đáy OB nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{1}{2}$\n\nDiện tích tam giác BOC là: $7,5\\times 2=15\\,(m^2)$\n\nTam giác AOB và tam giác COB có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{AO}{OC}=\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{1}{2}$\n\na) Tam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$. Cùng bớt $S_{AOB}$ thì $S_{AOD}=S_{BOC}=15\\,(m^2)$\n\nTam giác COD và tam giác AOD có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{COD}}{S_{AOD}}=\\dfrac{OC}{AO}=2$\n\nDiện tích tam giác COD là: $15\\times 2=30\\,(m^2)$\n\nb) Diện tích hình thang ABCD là: $7,5+15+15+30=67,5\\,(m^2)$\n\nĐáp số: a) $15\\,m^2$; b) $67,5\\,m^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1.25,
+     7
+    ],
+    "B": [
+     7.25,
+     7
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "AOB",
+     "t": "7,5 m²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-07",
+  "dang": "NDB03362",
+  "mau": "canh_buom_hai_y",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang MNPQ có đáy bé MN bằng $\\dfrac{4}{5}$ đáy lớn PQ. Hai đường chéo MP và NQ cắt nhau tại I (như hình vẽ). Biết diện tích tam giác MIN là $32\\,dm^2$.\na) Tính diện tích tam giác PIQ.\nb) Tính diện tích hình thang MNPQ.",
+  "dap_an": "a) $50\\,dm^2$; b) $162\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ M và P xuống NQ, rồi tỉ số $MI:IP$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên MIQ và NIP có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác MNQ và PNQ: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy NQ nên suy ra tỉ số hai đường cao hạ từ M và từ P xuống NQ.\n\n**Bước 2.** Tam giác MIN và PIN chung đáy IN: tỉ số diện tích bằng tỉ số hai đường cao vừa tìm; tính diện tích tam giác NIP.\n\n**Bước 3.** Hai tam giác MIN, PIN còn chung đường cao hạ từ N xuống MP, nên $MI:IP$ cũng bằng tỉ số đó.\n\n**Bước 4.** Hai tam giác MNQ và MNP bằng nhau; cùng bớt tam giác MIN thì $S_{MIQ}=S_{NIP}$.\n\n**Bước 5.** Tam giác PIQ và MIQ chung đường cao hạ từ Q xuống MP: dùng $IP:MI$ tính diện tích tam giác PIQ.\n\n**Bước 6.** Cộng diện tích bốn tam giác được diện tích hình thang.\n\n**Chú ý:** Hai tam giác ở hai bên (MIQ, NIP) bằng nhau; hai tam giác ở hai đáy (MIN, PIQ) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác MNQ và tam giác PNQ có đường cao bằng nhau (đều bằng chiều cao của hình thang MNPQ), suy ra $\\dfrac{S_{MNQ}}{S_{PNQ}}=\\dfrac{MN}{PQ}=\\dfrac{4}{5}$\n\nHai tam giác này có chung đáy NQ nên đường cao hạ từ M xuống NQ bằng $\\dfrac{4}{5}$ đường cao hạ từ P xuống NQ.\n\nTam giác MIN và tam giác PIN có chung đáy IN nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{MIN}}{S_{PIN}}=\\dfrac{4}{5}$\n\nDiện tích tam giác NIP là: $32:4\\times 5=40\\,(dm^2)$\n\nTam giác MIN và tam giác PIN có chung đường cao hạ từ N xuống MP, suy ra $\\dfrac{MI}{IP}=\\dfrac{S_{MIN}}{S_{PIN}}=\\dfrac{4}{5}$\n\nTam giác MNQ và tam giác MNP có chung đáy MN, hai đường cao hạ từ Q và từ P xuống MN bằng nhau, nên $S_{MNQ}=S_{MNP}$. Cùng bớt $S_{MIN}$ thì $S_{MIQ}=S_{NIP}=40\\,(dm^2)$\n\nTam giác PIQ và tam giác MIQ có chung đường cao hạ từ Q xuống MP, suy ra $\\dfrac{S_{PIQ}}{S_{MIQ}}=\\dfrac{IP}{MI}=\\dfrac{5}{4}$\n\na) Diện tích tam giác PIQ là: $40:4\\times 5=50\\,(dm^2)$\n\nb) Diện tích hình thang MNPQ là: $32+40+40+50=162\\,(dm^2)$\n\nĐáp số: a) $50\\,dm^2$; b) $162\\,dm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "M": [
+     5.25,
+     7
+    ],
+    "N": [
+     14.85,
+     7
+    ],
+    "P": [
+     12,
+     0
+    ],
+    "Q": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "I",
+     "giao": [
+      "M",
+      "P",
+      "N",
+      "Q"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NP",
+    "PQ",
+    "QM",
+    "MP",
+    "NQ"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "MIN",
+     "t": "32 dm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-08",
+  "dang": "NDB03362",
+  "mau": "canh_buom_biet_tg",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB và đáy lớn CD, $CD=2\\times AB$. Hai đường chéo AC và BD cắt nhau tại O (như hình vẽ). Biết diện tích tam giác AOD là $20\\,cm^2$. Tính diện tích hình thang ABCD.",
+  "dap_an": "$90\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ A và C xuống BD, rồi tỉ số $AO:OC$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên AOD và BOC có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác ABD và CBD: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy BD nên suy ra tỉ số hai đường cao hạ từ A và từ C xuống BD.\n\n**Bước 2.** Hai tam giác ABD và ABC bằng nhau; cùng bớt tam giác AOB thì $S_{AOD}=S_{BOC}$.\n\n**Bước 3.** Tam giác AOB và COB chung đáy OB: tính diện tích tam giác AOB; chúng còn chung đường cao hạ từ B xuống AC nên biết $AO:OC$.\n\n**Bước 4.** Tam giác COD và AOD chung đường cao hạ từ D xuống AC: tính diện tích tam giác COD.\n\n**Bước 5.** Cộng diện tích bốn tam giác.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $CD=2\\times AB$ nên $\\dfrac{AB}{CD}=\\dfrac{1}{2}$.\n\nTam giác ABD và tam giác CBD có đường cao bằng nhau (đều bằng chiều cao của hình thang ABCD), suy ra $\\dfrac{S_{ABD}}{S_{CBD}}=\\dfrac{AB}{CD}=\\dfrac{1}{2}$\n\nHai tam giác này có chung đáy BD nên đường cao hạ từ A xuống BD bằng $\\dfrac{1}{2}$ đường cao hạ từ C xuống BD.\n\nTam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$. Cùng bớt $S_{AOB}$ thì $S_{BOC}=S_{AOD}=20\\,(cm^2)$\n\nTam giác AOB và tam giác COB có chung đáy OB nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{1}{2}$\n\nDiện tích tam giác AOB là: $20:2=10\\,(cm^2)$\n\nTam giác AOB và tam giác COB có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{AO}{OC}=\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{1}{2}$\n\nTam giác COD và tam giác AOD có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{COD}}{S_{AOD}}=\\dfrac{OC}{AO}=2$\n\nDiện tích tam giác COD là: $20\\times 2=40\\,(cm^2)$\n\nDiện tích hình thang ABCD là: $10+20+20+40=90\\,(cm^2)$\n\nĐáp số: $90\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1.25,
+     7
+    ],
+    "B": [
+     7.25,
+     7
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "AOD",
+     "t": "20 cm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-09",
+  "dang": "NDB03362",
+  "mau": "canh_buom_biet_tg",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có hai đáy AB và CD, $\\dfrac{AB}{CD}=\\dfrac{3}{5}$. Hai đường chéo AC và BD cắt nhau tại O (như hình vẽ). Biết diện tích tam giác COD là $50\\,dm^2$. Tính diện tích tam giác AOB.",
+  "dap_an": "$18\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ A và C xuống BD, rồi tỉ số $AO:OC$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên AOD và BOC có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác ABD và CBD: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy BD nên suy ra tỉ số hai đường cao hạ từ A và từ C xuống BD.\n\n**Bước 2.** Tam giác AOD và COD chung đáy OD: tỉ số diện tích bằng tỉ số hai đường cao vừa tìm; tính diện tích tam giác AOD, suy ra cả $AO:OC$.\n\n**Bước 3.** Hai tam giác ABD và ABC bằng nhau; cùng bớt tam giác AOB thì $S_{BOC}=S_{AOD}$.\n\n**Bước 4.** Tam giác AOB và BOC chung đường cao hạ từ B xuống AC: dùng $AO:OC$ tính diện tích tam giác AOB.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ABD và tam giác CBD có đường cao bằng nhau (đều bằng chiều cao của hình thang ABCD), suy ra $\\dfrac{S_{ABD}}{S_{CBD}}=\\dfrac{AB}{CD}=\\dfrac{3}{5}$\n\nHai tam giác này có chung đáy BD nên đường cao hạ từ A xuống BD bằng $\\dfrac{3}{5}$ đường cao hạ từ C xuống BD.\n\nTam giác AOD và tam giác COD có chung đáy OD nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{AOD}}{S_{COD}}=\\dfrac{3}{5}$\n\nDiện tích tam giác AOD là: $50:5\\times 3=30\\,(dm^2)$\n\nTam giác AOD và tam giác COD có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{AO}{OC}=\\dfrac{S_{AOD}}{S_{COD}}=\\dfrac{3}{5}$\n\nTam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$. Cùng bớt $S_{AOB}$ thì $S_{BOC}=S_{AOD}=30\\,(dm^2)$\n\nTam giác AOB và tam giác BOC có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{S_{AOB}}{S_{BOC}}=\\dfrac{AO}{OC}=\\dfrac{3}{5}$\n\nDiện tích tam giác AOB là: $30:5\\times 3=18\\,(dm^2)$\n\nĐáp số: $18\\,dm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1.25,
+     7
+    ],
+    "B": [
+     8.45,
+     7
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [
+    "AOB"
+   ],
+   "nhan": [
+    {
+     "S": "COD",
+     "t": "50 dm²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-10",
+  "dang": "NDB03362",
+  "mau": "canh_buom_biet_tg",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang MNPQ có đáy bé $MN=8$ cm, đáy lớn $PQ=12$ cm. Hai đường chéo MP và NQ cắt nhau tại O (như hình vẽ). Biết diện tích tam giác NOP là $36\\,cm^2$. Tính diện tích hình thang MNPQ.",
+  "dap_an": "$150\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ M và P xuống NQ, rồi tỉ số $MO:OP$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên MOQ và NOP có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác MNQ và PNQ: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy NQ nên suy ra tỉ số hai đường cao hạ từ M và từ P xuống NQ.\n\n**Bước 2.** Hai tam giác MNQ và MNP bằng nhau; cùng bớt tam giác MON thì $S_{MOQ}=S_{NOP}$.\n\n**Bước 3.** Tam giác MON và PON chung đáy ON: tính diện tích tam giác MON; chúng còn chung đường cao hạ từ N xuống MP nên biết $MO:OP$.\n\n**Bước 4.** Tam giác POQ và MOQ chung đường cao hạ từ Q xuống MP: tính diện tích tam giác POQ.\n\n**Bước 5.** Cộng diện tích bốn tam giác.\n\n**Chú ý:** Hai tam giác ở hai bên (MOQ, NOP) bằng nhau; hai tam giác ở hai đáy (MON, POQ) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác MNQ và tam giác PNQ có đường cao bằng nhau (đều bằng chiều cao của hình thang MNPQ), suy ra $\\dfrac{S_{MNQ}}{S_{PNQ}}=\\dfrac{MN}{PQ}=\\dfrac{8}{12}=\\dfrac{2}{3}$\n\nHai tam giác này có chung đáy NQ nên đường cao hạ từ M xuống NQ bằng $\\dfrac{2}{3}$ đường cao hạ từ P xuống NQ.\n\nTam giác MNQ và tam giác MNP có chung đáy MN, hai đường cao hạ từ Q và từ P xuống MN bằng nhau, nên $S_{MNQ}=S_{MNP}$. Cùng bớt $S_{MON}$ thì $S_{MOQ}=S_{NOP}=36\\,(cm^2)$\n\nTam giác MON và tam giác PON có chung đáy ON nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{MON}}{S_{PON}}=\\dfrac{2}{3}$\n\nDiện tích tam giác MON là: $36:3\\times 2=24\\,(cm^2)$\n\nTam giác MON và tam giác PON có chung đường cao hạ từ N xuống MP, suy ra $\\dfrac{MO}{OP}=\\dfrac{S_{MON}}{S_{PON}}=\\dfrac{2}{3}$\n\nTam giác POQ và tam giác MOQ có chung đường cao hạ từ Q xuống MP, suy ra $\\dfrac{S_{POQ}}{S_{MOQ}}=\\dfrac{OP}{MO}=\\dfrac{3}{2}$\n\nDiện tích tam giác POQ là: $36:2\\times 3=54\\,(cm^2)$\n\nDiện tích hình thang MNPQ là: $24+36+36+54=150\\,(cm^2)$\n\nĐáp số: $150\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "M": [
+     1,
+     6
+    ],
+    "N": [
+     9,
+     6
+    ],
+    "P": [
+     12,
+     0
+    ],
+    "Q": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "M",
+      "P",
+      "N",
+      "Q"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NP",
+    "PQ",
+    "QM",
+    "MP",
+    "NQ"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "NOP",
+     "t": "36 cm²"
+    },
+    {
+     "d": "MN",
+     "t": "8 cm"
+    },
+    {
+     "d": "PQ",
+     "t": "12 cm"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-11",
+  "dang": "NDB03362",
+  "mau": "canh_buom_biet_tg",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Một thửa ruộng hình thang ABCD có đáy bé AB bằng $\\dfrac{2}{3}$ đáy lớn CD. Hai bờ ruộng chạy theo hai đường chéo AC và BD, cắt nhau tại O (như hình vẽ). Biết phần ruộng tam giác COD có diện tích $72\\,m^2$. Tính diện tích cả thửa ruộng ABCD.",
+  "dap_an": "$200\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường chéo chia hình thang thành bốn tam giác. Từ tỉ số hai đáy suy ra tỉ số hai đường cao hạ từ A và C xuống BD, rồi tỉ số $AO:OC$; mỗi bước so hai tam giác chung đáy hoặc chung đường cao. Hai tam giác hai bên AOD và BOC có diện tích bằng nhau.\n\n**Bước 1.** So hai tam giác ABD và CBD: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy BD nên suy ra tỉ số hai đường cao hạ từ A và từ C xuống BD.\n\n**Bước 2.** Tam giác AOD và COD chung đáy OD: tỉ số diện tích bằng tỉ số hai đường cao vừa tìm; tính diện tích tam giác AOD, suy ra cả $AO:OC$.\n\n**Bước 3.** Hai tam giác ABD và ABC bằng nhau; cùng bớt tam giác AOB thì $S_{BOC}=S_{AOD}$.\n\n**Bước 4.** Tam giác AOB và BOC chung đường cao hạ từ B xuống AC: dùng $AO:OC$ tính diện tích tam giác AOB.\n\n**Bước 5.** Cộng diện tích bốn tam giác.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ABD và tam giác CBD có đường cao bằng nhau (đều bằng chiều cao của hình thang ABCD), suy ra $\\dfrac{S_{ABD}}{S_{CBD}}=\\dfrac{AB}{CD}=\\dfrac{2}{3}$\n\nHai tam giác này có chung đáy BD nên đường cao hạ từ A xuống BD bằng $\\dfrac{2}{3}$ đường cao hạ từ C xuống BD.\n\nTam giác AOD và tam giác COD có chung đáy OD nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{AOD}}{S_{COD}}=\\dfrac{2}{3}$\n\nDiện tích tam giác AOD là: $72:3\\times 2=48\\,(m^2)$\n\nTam giác AOD và tam giác COD có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{AO}{OC}=\\dfrac{S_{AOD}}{S_{COD}}=\\dfrac{2}{3}$\n\nTam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$. Cùng bớt $S_{AOB}$ thì $S_{BOC}=S_{AOD}=48\\,(m^2)$\n\nTam giác AOB và tam giác BOC có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{S_{AOB}}{S_{BOC}}=\\dfrac{AO}{OC}=\\dfrac{2}{3}$\n\nDiện tích tam giác AOB là: $48:3\\times 2=32\\,(m^2)$\n\nDiện tích thửa ruộng ABCD là: $32+48+48+72=200\\,(m^2)$\n\nĐáp số: $200\\,m^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1,
+     6
+    ],
+    "B": [
+     9,
+     6
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [],
+   "nhan": [
+    {
+     "S": "COD",
+     "t": "72 m²"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-12",
+  "dang": "NDB03362",
+  "mau": "canh_buom_tu_S",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có hai đáy AB và CD, $\\dfrac{AB}{CD}=\\dfrac{2}{3}$, diện tích hình thang ABCD là $100\\,cm^2$. Hai đường chéo AC và BD cắt nhau tại O (như hình vẽ). Tính diện tích tam giác AOB.",
+  "dap_an": "$16\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết diện tích cả hình thang nên đổi bốn tam giác ra số phần bằng nhau: từ tỉ số hai đáy suy ra tỉ số giữa các tam giác kề nhau (chung đáy hoặc chung đường cao), hai tam giác hai bên bằng nhau.\n\n**Bước 1.** So hai tam giác ABD và CBD: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy BD nên suy ra tỉ số hai đường cao hạ từ A và từ C xuống BD.\n\n**Bước 2.** Suy ra $\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{2}{3}$ (chung đáy OB), rồi $AO:OC=2:3$ (chung đường cao hạ từ B xuống AC).\n\n**Bước 3.** Hai tam giác hai bên AOD và BOC bằng nhau; tam giác AOD và COD chung đường cao hạ từ D xuống AC.\n\n**Bước 4.** Chọn số phần của tam giác AOB là 4 (chia hết cho 2) để mọi tam giác đều là số phần tự nhiên; cộng số phần, tìm giá trị một phần.\n\n**Bước 5.** Nhân giá trị một phần với số phần của tam giác cần tìm.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ABD và tam giác CBD có đường cao bằng nhau (đều bằng chiều cao của hình thang ABCD), suy ra $\\dfrac{S_{ABD}}{S_{CBD}}=\\dfrac{AB}{CD}=\\dfrac{2}{3}$\n\nHai tam giác này có chung đáy BD nên đường cao hạ từ A xuống BD bằng $\\dfrac{2}{3}$ đường cao hạ từ C xuống BD.\n\nTam giác AOB và tam giác COB có chung đáy OB nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{2}{3}$\n\nTam giác AOB và tam giác COB có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{AO}{OC}=\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{2}{3}$\n\nTam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$. Cùng bớt $S_{AOB}$ thì $S_{AOD}=S_{BOC}$\n\nTam giác AOD và tam giác COD có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{AOD}}{S_{COD}}=\\dfrac{AO}{OC}=\\dfrac{2}{3}$\n\nCoi diện tích tam giác AOB là 4 phần thì diện tích tam giác BOC là $4:2\\times 3=6$ (phần), diện tích tam giác AOD cũng là 6 phần, diện tích tam giác COD là $6:2\\times 3=9$ (phần).\n\nDiện tích hình thang ABCD ứng với số phần bằng nhau là: $4+6+6+9=25$ (phần)\n\nDiện tích một phần là: $100:25=4\\,(cm^2)$\n\nDiện tích tam giác AOB là: $4\\times 4=16\\,(cm^2)$\n\nĐáp số: $16\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1,
+     6
+    ],
+    "B": [
+     9,
+     6
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [
+    "AOB"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-13",
+  "dang": "NDB03362",
+  "mau": "canh_buom_tu_S",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB và đáy lớn CD, $CD=3\\times AB$, diện tích hình thang ABCD là $64\\,dm^2$. Hai đường chéo AC và BD cắt nhau tại I (như hình vẽ). Tính diện tích tam giác CID.",
+  "dap_an": "$36\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết diện tích cả hình thang nên đổi bốn tam giác ra số phần bằng nhau: từ tỉ số hai đáy suy ra tỉ số giữa các tam giác kề nhau (chung đáy hoặc chung đường cao), hai tam giác hai bên bằng nhau.\n\n**Bước 1.** So hai tam giác ABD và CBD: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy BD nên suy ra tỉ số hai đường cao hạ từ A và từ C xuống BD.\n\n**Bước 2.** Suy ra $\\dfrac{S_{AIB}}{S_{CIB}}=\\dfrac{1}{3}$ (chung đáy IB), rồi $AI:IC=1:3$ (chung đường cao hạ từ B xuống AC).\n\n**Bước 3.** Hai tam giác hai bên AID và BIC bằng nhau; tam giác AID và CID chung đường cao hạ từ D xuống AC.\n\n**Bước 4.** Coi tam giác AIB là 1 phần, tính số phần của ba tam giác còn lại; cộng số phần, tìm giá trị một phần.\n\n**Bước 5.** Nhân giá trị một phần với số phần của tam giác cần tìm.\n\n**Chú ý:** Hai tam giác ở hai bên (AID, BIC) bằng nhau; hai tam giác ở hai đáy (AIB, CID) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nVì $CD=3\\times AB$ nên $\\dfrac{AB}{CD}=\\dfrac{1}{3}$.\n\nTam giác ABD và tam giác CBD có đường cao bằng nhau (đều bằng chiều cao của hình thang ABCD), suy ra $\\dfrac{S_{ABD}}{S_{CBD}}=\\dfrac{AB}{CD}=\\dfrac{1}{3}$\n\nHai tam giác này có chung đáy BD nên đường cao hạ từ A xuống BD bằng $\\dfrac{1}{3}$ đường cao hạ từ C xuống BD.\n\nTam giác AIB và tam giác CIB có chung đáy IB nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{AIB}}{S_{CIB}}=\\dfrac{1}{3}$\n\nTam giác AIB và tam giác CIB có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{AI}{IC}=\\dfrac{S_{AIB}}{S_{CIB}}=\\dfrac{1}{3}$\n\nTam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$. Cùng bớt $S_{AIB}$ thì $S_{AID}=S_{BIC}$\n\nTam giác AID và tam giác CID có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{AID}}{S_{CID}}=\\dfrac{AI}{IC}=\\dfrac{1}{3}$\n\nCoi diện tích tam giác AIB là 1 phần thì diện tích tam giác BIC là $1\\times 3=3$ (phần), diện tích tam giác AID cũng là 3 phần, diện tích tam giác CID là $3\\times 3=9$ (phần).\n\nDiện tích hình thang ABCD ứng với số phần bằng nhau là: $1+3+3+9=16$ (phần)\n\nDiện tích một phần là: $64:16=4\\,(dm^2)$\n\nDiện tích tam giác CID là: $4\\times 9=36\\,(dm^2)$\n\nĐáp số: $36\\,dm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     1.75,
+     7
+    ],
+    "B": [
+     5.75,
+     7
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "I",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [
+    "CID"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-14",
+  "dang": "NDB03362",
+  "mau": "canh_buom_tu_S",
+  "loai_cau": "tra_loi_ngan",
+  "noi_dung": "Cho hình thang MNPQ có đáy bé $MN=6$ m, đáy lớn $PQ=9$ m, diện tích hình thang MNPQ là $75\\,m^2$. Hai đường chéo MP và NQ cắt nhau tại O (như hình vẽ). Tính diện tích tam giác MOQ.",
+  "dap_an": "$18\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết diện tích cả hình thang nên đổi bốn tam giác ra số phần bằng nhau: từ tỉ số hai đáy suy ra tỉ số giữa các tam giác kề nhau (chung đáy hoặc chung đường cao), hai tam giác hai bên bằng nhau.\n\n**Bước 1.** So hai tam giác MNQ và PNQ: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy NQ nên suy ra tỉ số hai đường cao hạ từ M và từ P xuống NQ.\n\n**Bước 2.** Suy ra $\\dfrac{S_{MON}}{S_{PON}}=\\dfrac{2}{3}$ (chung đáy ON), rồi $MO:OP=2:3$ (chung đường cao hạ từ N xuống MP).\n\n**Bước 3.** Hai tam giác hai bên MOQ và NOP bằng nhau; tam giác MOQ và POQ chung đường cao hạ từ Q xuống MP.\n\n**Bước 4.** Chọn số phần của tam giác MON là 4 (chia hết cho 2) để mọi tam giác đều là số phần tự nhiên; cộng số phần, tìm giá trị một phần.\n\n**Bước 5.** Nhân giá trị một phần với số phần của tam giác cần tìm.\n\n**Chú ý:** Hai tam giác ở hai bên (MOQ, NOP) bằng nhau; hai tam giác ở hai đáy (MON, POQ) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác MNQ và tam giác PNQ có đường cao bằng nhau (đều bằng chiều cao của hình thang MNPQ), suy ra $\\dfrac{S_{MNQ}}{S_{PNQ}}=\\dfrac{MN}{PQ}=\\dfrac{6}{9}=\\dfrac{2}{3}$\n\nHai tam giác này có chung đáy NQ nên đường cao hạ từ M xuống NQ bằng $\\dfrac{2}{3}$ đường cao hạ từ P xuống NQ.\n\nTam giác MON và tam giác PON có chung đáy ON nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{MON}}{S_{PON}}=\\dfrac{2}{3}$\n\nTam giác MON và tam giác PON có chung đường cao hạ từ N xuống MP, suy ra $\\dfrac{MO}{OP}=\\dfrac{S_{MON}}{S_{PON}}=\\dfrac{2}{3}$\n\nTam giác MNQ và tam giác MNP có chung đáy MN, hai đường cao hạ từ Q và từ P xuống MN bằng nhau, nên $S_{MNQ}=S_{MNP}$. Cùng bớt $S_{MON}$ thì $S_{MOQ}=S_{NOP}$\n\nTam giác MOQ và tam giác POQ có chung đường cao hạ từ Q xuống MP, suy ra $\\dfrac{S_{MOQ}}{S_{POQ}}=\\dfrac{MO}{OP}=\\dfrac{2}{3}$\n\nCoi diện tích tam giác MON là 4 phần thì diện tích tam giác NOP là $4:2\\times 3=6$ (phần), diện tích tam giác MOQ cũng là 6 phần, diện tích tam giác POQ là $6:2\\times 3=9$ (phần).\n\nDiện tích hình thang MNPQ ứng với số phần bằng nhau là: $4+6+6+9=25$ (phần)\n\nDiện tích một phần là: $75:25=3\\,(m^2)$\n\nDiện tích tam giác MOQ là: $3\\times 6=18\\,(m^2)$\n\nĐáp số: $18\\,m^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "M": [
+     1,
+     6
+    ],
+    "N": [
+     9,
+     6
+    ],
+    "P": [
+     12,
+     0
+    ],
+    "Q": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "M",
+      "P",
+      "N",
+      "Q"
+     ]
+    }
+   ],
+   "ve": [
+    "MN",
+    "NP",
+    "PQ",
+    "QM",
+    "MP",
+    "NQ"
+   ],
+   "dut": [],
+   "to": [
+    "MOQ"
+   ],
+   "nhan": [
+    {
+     "d": "MN",
+     "t": "6 m"
+    },
+    {
+     "d": "PQ",
+     "t": "9 m"
+    }
+   ],
+   "vuong": [],
+   "don_vi": false
+  }
+ },
+ {
+  "id": "B362-15",
+  "dang": "NDB03362",
+  "mau": "canh_buom_tu_S",
+  "loai_cau": "tu_luan",
+  "noi_dung": "Cho hình thang ABCD có đáy bé AB bằng $\\dfrac{3}{4}$ đáy lớn CD, diện tích hình thang ABCD là $147\\,cm^2$. Hai đường chéo AC và BD cắt nhau tại O (như hình vẽ).\na) Tính diện tích tam giác AOB.\nb) Tính diện tích tam giác COD.",
+  "dap_an": "a) $27\\,cm^2$; b) $48\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết diện tích cả hình thang nên đổi bốn tam giác ra số phần bằng nhau: từ tỉ số hai đáy suy ra tỉ số giữa các tam giác kề nhau (chung đáy hoặc chung đường cao), hai tam giác hai bên bằng nhau.\n\n**Bước 1.** So hai tam giác ABD và CBD: cùng chiều cao hình thang nên tỉ số diện tích bằng tỉ số hai đáy; chúng chung đáy BD nên suy ra tỉ số hai đường cao hạ từ A và từ C xuống BD.\n\n**Bước 2.** Suy ra $\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{3}{4}$ (chung đáy OB), rồi $AO:OC=3:4$ (chung đường cao hạ từ B xuống AC).\n\n**Bước 3.** Hai tam giác hai bên AOD và BOC bằng nhau; tam giác AOD và COD chung đường cao hạ từ D xuống AC.\n\n**Bước 4.** Chọn số phần của tam giác AOB là 9 (chia hết cho 3) để mọi tam giác đều là số phần tự nhiên; cộng số phần, tìm giá trị một phần.\n\n**Bước 5.** Nhân giá trị một phần với số phần của tam giác cần tìm.\n\n**Chú ý:** Hai tam giác ở hai bên (AOD, BOC) bằng nhau; hai tam giác ở hai đáy (AOB, COD) thì không bằng nhau. Mỗi bước chỉ so hai tam giác chung đáy hoặc chung đường cao.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nTam giác ABD và tam giác CBD có đường cao bằng nhau (đều bằng chiều cao của hình thang ABCD), suy ra $\\dfrac{S_{ABD}}{S_{CBD}}=\\dfrac{AB}{CD}=\\dfrac{3}{4}$\n\nHai tam giác này có chung đáy BD nên đường cao hạ từ A xuống BD bằng $\\dfrac{3}{4}$ đường cao hạ từ C xuống BD.\n\nTam giác AOB và tam giác COB có chung đáy OB nên tỉ số diện tích bằng tỉ số hai đường cao đó, suy ra $\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{3}{4}$\n\nTam giác AOB và tam giác COB có chung đường cao hạ từ B xuống AC, suy ra $\\dfrac{AO}{OC}=\\dfrac{S_{AOB}}{S_{COB}}=\\dfrac{3}{4}$\n\nTam giác ABD và tam giác ABC có chung đáy AB, hai đường cao hạ từ D và từ C xuống AB bằng nhau, nên $S_{ABD}=S_{ABC}$. Cùng bớt $S_{AOB}$ thì $S_{AOD}=S_{BOC}$\n\nTam giác AOD và tam giác COD có chung đường cao hạ từ D xuống AC, suy ra $\\dfrac{S_{AOD}}{S_{COD}}=\\dfrac{AO}{OC}=\\dfrac{3}{4}$\n\nCoi diện tích tam giác AOB là 9 phần thì diện tích tam giác BOC là $9:3\\times 4=12$ (phần), diện tích tam giác AOD cũng là 12 phần, diện tích tam giác COD là $12:3\\times 4=16$ (phần).\n\nDiện tích hình thang ABCD ứng với số phần bằng nhau là: $9+12+12+16=49$ (phần)\n\nDiện tích một phần là: $147:49=3\\,(cm^2)$\n\na) Diện tích tam giác AOB là: $3\\times 9=27\\,(cm^2)$\n\nb) Diện tích tam giác COD là: $3\\times 16=48\\,(cm^2)$\n\nĐáp số: a) $27\\,cm^2$; b) $48\\,cm^2$.",
+  "hinh": {
+   "loai": "thang",
+   "goc": {
+    "A": [
+     0.75,
+     4.5
+    ],
+    "B": [
+     9.75,
+     4.5
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "P": "O",
+     "giao": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ]
+    }
+   ],
+   "ve": [
+    "AB",
+    "BC",
+    "CD",
+    "DA",
+    "AC",
+    "BD"
+   ],
+   "dut": [],
+   "to": [
+    "AOB",
+    "COD"
+   ],
+   "nhan": [],
+   "vuong": [],
+   "don_vi": false
+  }
+ }
+]
