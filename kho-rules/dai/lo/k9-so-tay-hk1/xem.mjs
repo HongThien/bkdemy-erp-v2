@@ -41,6 +41,36 @@ const xaHinh = () => { if (hinhCho) { html += `<div class="hinh">${hinhCho}</div
 let viTriH3 = -1, choDongDauBai = false
 // Lời giải theo BƯỚC (Thùy 06/12, mẫu câu 11): "Bước N: <đích của bước>" = tiêu đề nhỏ; "- …" = một gạch đầu dòng (siêu ngắn);
 // dòng thường = câu mở đầu ("Gọi F là …") hoặc câu kết ("Vậy …"). Lời giải không theo khuôn này thì hiện từng dòng như cũ.
+// MỘT dòng chỉ suy ra MỘT lần (Thùy 06/12): "A ⇒ B ⇒ C" hiện thành "A ⇒ B" / xuống dòng "⇒ C".
+// Cắt tại mọi \Rightarrow trừ cái đầu tiên; cắt giữa công thức thì đóng $ rồi mở lại $.
+// Ngoại lệ (Thùy 06/12): chuỗi CỰC ĐƠN GIẢN thì giữ một dòng A ⇒ B ⇒ C — toàn ký hiệu (ngoài công thức không có chữ / lý do),
+// không phân số, ngắn.
+function cucDonGian(l) {
+  const ngoaiCT = l.replace(/\$[^$]*\$/g, '').replace(/[\s,.;]/g, '')
+  return ngoaiCT === '' && !/\\d?frac/.test(l) && l.length <= 70
+}
+function tachSuyRa(l) {
+  if (cucDonGian(l)) return esc(l)
+  const manh = []
+  let dau = 0, trongCT = false, gap = 0
+  for (let i = 0; i < l.length; i++) {
+    if (l[i] === '$' && l[i - 1] !== '\\') { trongCT = !trongCT; continue }
+    if (!l.startsWith('\\Rightarrow', i) && !l.startsWith('\\Leftrightarrow', i)) continue
+    if (gap++ === 0) continue
+    if (trongCT && l[i - 1] === '$') { manh.push(l.slice(dau, i - 1).trimEnd()); dau = i - 1 }
+    else if (trongCT) { manh.push(l.slice(dau, i).trimEnd() + '$'); manh.push(null); dau = i }
+    else { manh.push(l.slice(dau, i).trimEnd()); dau = i }
+  }
+  manh.push(l.slice(dau))
+  // null = mảnh sau phải mở lại công thức
+  const out = []
+  for (let k = 0; k < manh.length; k++) {
+    if (manh[k] === null) { manh[k + 1] = '$' + manh[k + 1]; continue }
+    out.push(manh[k])
+  }
+  return out.map((m, k) => (k === 0 ? esc(m) : `<span class="tiep">${esc(m)}</span>`)).join('')
+}
+
 function dungLoiGiai(dong) {
   if (!dong.some((l) => /^Bước\s*\d+\s*:/.test(l))) return dong.map((l) => `<p>${esc(l)}</p>`).join('')
   let out = '', ul = false, trongBuoc = false
@@ -49,9 +79,9 @@ function dungLoiGiai(dong) {
   for (const l of dong) {
     const mb = l.match(/^Bước\s*(\d+)\s*:\s*(.*)$/)
     if (mb) { dongBuoc(); out += `<div class="buoc"><div class="buoc-dau"><span class="buoc-so">Bước ${mb[1]}</span><span class="buoc-ten">${esc(mb[2])}</span></div>`; trongBuoc = true; continue }
-    if (/^- /.test(l)) { if (!ul) { out += '<ul class="gach">'; ul = true } out += `<li>${esc(l.slice(2))}</li>`; continue }
+    if (/^- /.test(l)) { if (!ul) { out += '<ul class="gach">'; ul = true } out += `<li>${tachSuyRa(l.slice(2))}</li>`; continue }
     const ket = /^Vậy\s/.test(l)
-    dongBuoc(); out += `<p class="${ket ? 'ket' : 'mo'}">${esc(l)}</p>`
+    dongBuoc(); out += `<p class="${ket ? 'ket' : 'mo'}">${tachSuyRa(l)}</p>`
   }
   dongBuoc()
   return out
@@ -115,7 +145,7 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 .buoc-so{flex:none;font:700 12px/1 Arial,sans-serif;color:#fff;background:#1f5f8b;border-radius:4px;padding:4px 7px;letter-spacing:.02em}
 .buoc-ten{font-weight:bold;color:#1f3a5f}
 ul.gach{list-style:none;margin:2px 0 4px;padding-left:7px}ul.gach li{position:relative;margin:5px 0;padding-left:15px}
-ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
+.tiep{display:block}ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
 .buoc ul.gach{padding-left:15px}
 p.mo{margin:4px 0;font-style:italic;color:#33475b}p.ket{margin:8px 0 4px;font-weight:bold;color:#1f3a5f}
 p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}
