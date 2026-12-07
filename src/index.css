@@ -86,6 +86,31 @@ html { touch-action: manipulation; -webkit-text-size-adjust: 100%; text-size-adj
 @container (min-width: 780px) { .lg-chuoi[data-n="3"] { flex-direction: row; } .lg-chuoi[data-n="3"] > .lg-cb { flex: 1 1 0; } .lg-chuoi[data-n="3"] > .lg-chuoi-mui { padding: 0 .35em; } .lg-chuoi[data-n="3"] > .lg-chuoi-mui > span { transform: rotate(-90deg); } }
 @container (min-width: 1040px) { .lg-chuoi[data-n="4"] { flex-direction: row; } .lg-chuoi[data-n="4"] > .lg-cb { flex: 1 1 0; } .lg-chuoi[data-n="4"] > .lg-chuoi-mui { padding: 0 .35em; } .lg-chuoi[data-n="4"] > .lg-chuoi-mui > span { transform: rotate(-90deg); } }
 @container (min-width: 1300px) { .lg-chuoi[data-n="5"] { flex-direction: row; } .lg-chuoi[data-n="5"] > .lg-cb { flex: 1 1 0; } .lg-chuoi[data-n="5"] > .lg-chuoi-mui { padding: 0 .35em; } .lg-chuoi[data-n="5"] > .lg-chuoi-mui > span { transform: rotate(-90deg); } }
+
+/* Lời giải KHUÔN BƯỚC (ui.tsx htmlKhuonBuoc — Thùy 07/12, như sổ tay K9 spec-so-tay-kien-thuc §3.2, §5):
+   tiêu đề bước có khung mờ · dòng mệnh đề gạch ◆ · dòng nối thụt vào · kết luận đậm có ⟹.
+   Chữ thường và chữ cái/số trong công thức CÙNG phông Times, cùng cỡ ⇒ dòng thẳng, không lệch cỡ; ký hiệu giữ phông công thức. */
+.lgb { font-family: "Times New Roman", Times, serif; font-size: 1.08em; line-height: 1.7; white-space: normal; }
+.lgb .katex .mathnormal { font-family: "Times New Roman", Times, serif; font-style: italic; }
+.lgb .katex .mord:not(.mathnormal):not(.accent), .lgb .katex .mathrm, .lgb .katex .text { font-family: "Times New Roman", Times, serif; }
+.lgb-buoc { margin: .5em 0 .25em; }
+.lgb-dau { display: flex; width: fit-content; max-width: 100%; box-sizing: border-box; align-items: baseline; gap: .5em; margin: 0 0 .15em; padding: .22em .75em .22em .3em; border: 1px solid rgba(31,95,139,.22); border-radius: 7px; background: rgba(31,95,139,.06); }
+.lgb-so { flex: none; font: 700 .7em/1 Arial, sans-serif; color: #fff; background: #1f5f8b; border-radius: 4px; padding: .35em .55em; letter-spacing: .02em; }
+.lgb-ten { font-weight: 700; color: #1f3a5f; }
+.lgb-gach { list-style: none; margin: .1em 0 .2em; padding-left: 1.3em; }
+.lgb-gach > li { position: relative; margin: .3em 0; padding-left: .95em; }
+.lgb-gach > li::before { content: ""; position: absolute; left: 1px; top: .62em; width: 7px; height: 7px; background: #e08a1e; transform: rotate(45deg); border-radius: 1.5px; }
+.lgb-tiep { display: block; padding-left: 1.4em; }
+.lgb-mo { margin: .25em 0; font-style: italic; opacity: .85; }
+.lgb-ket { margin: .6em 0 .2em; font-weight: 700; color: #1f3a5f; }
+.lgb-kd + .lgb-kd { padding-left: 1.4em; }
+.lgb-y { margin: .9em 0 .2em; font-family: Arial, sans-serif; font-size: .9em; }
+.lgb-y:first-child { margin-top: 0; }
+.lgb-ket > .lgb-kd:first-child::before { content: "⟹ "; color: #b23a72; }
+/* hình riêng của lời giải: góc trên phải, chữ chảy quanh; màn hẹp thì hình nằm trên */
+.lgb-hinh { float: right; width: 40%; max-width: 320px; margin: .2em 0 .5em 1em; background: #fff; border-radius: 6px; }
+.lgb-khung::after { content: ""; display: block; clear: both; }
+@media (max-width: 640px) { .lgb-hinh { float: none; display: block; width: 100%; max-width: 360px; margin: 0 auto .5em; } }
 /* App HS: style gắn biến --sk-* lên <html> (KhungHS ganBien) ⇒ card lời giải ăn màu style — skin tối không còn chữ sáng trên card sáng.
    ERP không có biến ⇒ khớp 0 rule dưới, giữ nguyên màu ở trên. */
 :root[style*="--sk-surface"] :is(.lg-the, .lg-cb, .lg-node, .lg-buoc-the) { background: var(--sk-surface); border-color: var(--sk-line); color: var(--sk-ink); }
@@ -95,6 +120,9 @@ html { touch-action: manipulation; -webkit-text-size-adjust: 100%; text-size-adj
 :root[style*="--sk-surface"] .lg-node.lg-dan { background: transparent; }
 :root[style*="--sk-surface"] :is(.lg-chuoi-mui, .lg-mui-ky, .lg-buoc-noi) { color: var(--sk-acc); }
 :root[style*="--sk-surface"] .lg-so { background: var(--sk-acc); color: var(--sk-acc-ink); }
+:root[style*="--sk-surface"] .lgb-dau { background: var(--sk-surface); border-color: var(--sk-line); }
+:root[style*="--sk-surface"] :is(.lgb-ten, .lgb-ket) { color: var(--sk-ink); }
+:root[style*="--sk-surface"] .lgb-so { background: var(--sk-acc); color: var(--sk-acc-ink); }
 
 /* Phóng to mật độ staff desktop, VỪA-KHÍT theo bề rộng màn. JS (main.tsx fitZoom) hạ --app-z
    xuống nếu màn HẸP (MacBook…) để layout KHÔNG tràn mép phải (bug Mac 08-01); tối đa 1.15 trên

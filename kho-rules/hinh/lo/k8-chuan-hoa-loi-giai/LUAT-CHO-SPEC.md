@@ -16,3 +16,10 @@
   cộng mọi thứ đã học trước (chương Tứ giác, lớp 7). Vẫn ngoài chủ đề: đồng dạng, Pythagore, đường trung bình hình thang (chương sau / luôn cấm theo [K8-15]).
 - Hệ quả: lời giải các bài này KHÔNG được ghi chú kiểu "chưa dùng đường trung bình", không vòng qua hình bình hành / Thalès đảo chỉ để né đường trung bình.
 - Nhân chứng DB 07/12 (11 bài, 677 câu): 10 câu có ghi chú né đường trung bình (HH00173: 2 · HH00175: 4 · HH00176: 4); 45 câu dùng Thalès đảo (một phần là đúng chỗ, phải xét từng câu).
+
+## Trạng thái ERP (07/12 tối)
+- Trình hiển thị chung đã hiểu khuôn Bước: `src/screens/kho/ui.tsx` `htmlKhuonBuoc` (qua `tach2Phan` › Phần 2 và `MathText` — kể cả bản in dùng `loiGiaiBanIn`), CSS `.lgb*` ở `src/index.css`
+  (Times cho chữ + chữ cái / số trong công thức, cùng cỡ). Lời giải không có dòng `Bước N:` hiện y như cũ.
+- `LoiGiaiXem` nhận `hinh` (anh_dap_an): khuôn Bước ⇒ hình góc trên phải lời giải; kiểu cũ ⇒ dưới lời giải. Đang truyền ở màn kho BanDoMoi (thẻ câu + thẻ bài nhiều ý).
+  CHƯA: bản in (tài liệu / đề thi) và app HS vẫn đặt ảnh lời giải dưới lời giải.
+- Công cụ một bài: `hinh-<BAI>.mjs` (vẽ) → `xuat-anh.mjs` (PNG, kiemSvg) → `scripts/anh/gan_hinh.mjs anh/<BAI> --thay --ghi` (anh_dap_an) → `ghi.mjs <BAI> --ghi` (loi_giai, biên bản cũ ở `bien-ban/`).

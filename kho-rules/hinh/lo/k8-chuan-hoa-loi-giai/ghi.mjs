@@ -1,0 +1,55 @@
+// Ghi lời giải chuẩn hoá khuôn Bước của MỘT bài nhiều ý (nguồn <BAI>.md, khối "=== <ma_cau>") vào hinh_hoc_cau_hoi.loi_giai.
+// Mặc định CHẠY THỬ (chỉ kiểm). --ghi: một transaction; lời giải cũ lưu biên bản TRƯỚC khi đè; bump updated_at của bài (hinh_hoc_bai_y).
+// Chạy từ gốc repo: node kho-rules/hinh/lo/k8-chuan-hoa-loi-giai/ghi.mjs HHB000941 [--ghi]
+import pg from 'pg'
+import fs from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const BAI = process.argv[2]
+const GHI = process.argv.includes('--ghi')
+if (!BAI || !/^HHB\d+$/.test(BAI)) { console.error('Dùng: ghi.mjs <HHB…> [--ghi]'); process.exit(2) }
+const thuMuc = dirname(fileURLToPath(import.meta.url))
+const env = Object.fromEntries(fs.readFileSync('.env', 'utf8').split(/\r?\n/).filter((l) => l.includes('=') && !l.startsWith('#'))
+  .map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1).replace(/^"|"$/g, '')]))
+
+const nguon = fs.readFileSync(join(thuMuc, `${BAI}.md`), 'utf8').replace(/\r\n/g, '\n')
+const moi = {}
+for (const k of nguon.split(/^=== /m).slice(1)) { const i = k.indexOf('\n'); moi[k.slice(0, i).trim()] = k.slice(i + 1).trim() }
+
+// kiểm khuôn: đủ hai phần, có dòng "Bước N:" ở Phần 2, có dòng "Vậy", số $ chẵn, không ký tự điều khiển
+const loi = []
+for (const [ma, lg] of Object.entries(moi)) {
+  const i2 = lg.indexOf('**Phần 2. Trình bày**')
+  if (!lg.startsWith('**Phần 1. Hướng dẫn**') || i2 < 0) loi.push(`${ma}: thiếu Phần 1 / Phần 2`)
+  const p2 = lg.slice(i2)
+  if (!/^Bước\s*\d+\s*:/m.test(p2)) loi.push(`${ma}: Phần 2 không có dòng "Bước N:"`)
+  if (!/^Vậy\s/m.test(p2)) loi.push(`${ma}: Phần 2 không có dòng "Vậy …"`)
+  if ((lg.match(/(?<!\\)\$/g) || []).length % 2) loi.push(`${ma}: số dấu $ lẻ`)
+  if (/[\x00-\x08\x0b\x0c\x0e-\x1f]/.test(lg)) loi.push(`${ma}: có ký tự điều khiển (LaTeX bị hỏng?)`)
+}
+
+const c = new pg.Client({ connectionString: env.DATABASE_URL }); await c.connect()
+const cu = (await c.query(`select ma_cau, bai_y, loi_giai from hinh_hoc_cau_hoi where ma_cau = any($1) and xoa_at is null`, [Object.keys(moi)])).rows
+for (const ma of Object.keys(moi)) {
+  const r = cu.find((x) => x.ma_cau === ma)
+  if (!r) loi.push(`${ma}: không có trong kho (hoặc đã xoá)`)
+  else if (r.bai_y !== BAI) loi.push(`${ma}: thuộc bài ${r.bai_y}, không phải ${BAI}`)
+}
+if (loi.length) { console.error('❌ Dừng:\n  ' + loi.join('\n  ')); await c.end(); process.exit(1) }
+for (const r of cu) console.log(`  ${r.ma_cau}: ${r.loi_giai === moi[r.ma_cau] ? 'không đổi' : `${(r.loi_giai || '').length} → ${moi[r.ma_cau].length} ký tự`}`)
+if (!GHI) { console.log(`CHẠY THỬ ${cu.length} câu — thêm --ghi để ghi.`); await c.end(); process.exit(0) }
+
+const bb = join(thuMuc, 'bien-ban'); fs.mkdirSync(bb, { recursive: true })
+const tep = join(bb, `${BAI}-${new Date().toISOString().replace(/[:.]/g, '-')}.json`)
+fs.writeFileSync(tep, JSON.stringify(cu.map((r) => ({ ma_cau: r.ma_cau, loi_giai_cu: r.loi_giai })), null, 1))
+try {
+  await c.query('begin')
+  for (const r of cu) await c.query(`update hinh_hoc_cau_hoi set loi_giai = $2 where ma_cau = $1`, [r.ma_cau, moi[r.ma_cau]])
+  await c.query(`update hinh_hoc_bai_y set updated_at = now() where ma_bai_y = $1`, [BAI])
+  const kt = (await c.query(`select count(*)::int n from hinh_hoc_cau_hoi where ma_cau = any($1) and loi_giai like '%Bước 1:%'`, [cu.map((r) => r.ma_cau)])).rows[0].n
+  if (kt !== cu.length) throw new Error(`kiểm sau ghi: ${kt}/${cu.length} câu có khuôn Bước`)
+  await c.query('commit')
+  console.log(`✔ Đã ghi ${cu.length} câu · biên bản lời giải cũ: ${tep}`)
+} catch (e) { await c.query('rollback'); console.error('❌ Huỷ, không ghi gì:', e.message); process.exitCode = 1 }
+await c.end()

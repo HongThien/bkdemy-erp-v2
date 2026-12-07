@@ -1815,8 +1815,7 @@ function CauKho({ r, nhom, tick, nhan, hop, onChuyen, onXoa, onDuyet, onSua }: {
       {r.loi_giai && (
         <details className="mt-1.5 text-[12.5px] text-slate-600">
           <summary className="cursor-pointer text-indigo-600">Lời giải</summary>
-          <LoiGiaiXem raw={r.loi_giai} className="mt-1 whitespace-pre-wrap leading-relaxed" />
-          {r.anh_dap_an && <img src={r.anh_dap_an} alt="" className="mt-2 max-h-56 rounded border border-slate-200" />}
+          <LoiGiaiXem raw={r.loi_giai} hinh={r.anh_dap_an} className="mt-1 whitespace-pre-wrap leading-relaxed" />
         </details>
       )}
     </div>
@@ -1868,7 +1867,8 @@ function BaiYKho({ ys, tick, nhan, hop, onXoa, onDuyet, onSua, onThemY, onDoiThu
           ? <img src={dau.anh_de} alt="" className="h-48 w-64 shrink-0 self-start rounded-lg border border-slate-200 bg-white object-contain max-md:w-full" />
           : <div className="flex h-48 w-64 shrink-0 items-center justify-center rounded-lg border border-dashed border-slate-200 text-[12px] text-slate-300 max-md:hidden">chưa có hình</div>}
         <div className="min-w-0 flex-1 space-y-2">
-          {dau.loi_dan && <div className="rounded-lg bg-teal-600 px-3.5 py-2.5 text-[15px] leading-relaxed text-white"><MathText>{dau.loi_dan}</MathText></div>}
+          {/* đề bài chung trong card tông nhạt (Thùy 07/12, như sổ tay) — vẫn tông xanh của giả thiết (GiaThietY) */}
+          {dau.loi_dan && <div className="rounded-lg border-l-4 border-teal-500 bg-teal-50 px-3.5 py-2.5 text-[15px] leading-relaxed text-slate-800"><MathText>{dau.loi_dan}</MathText></div>}
           {ys.map((y, i) => (
             <div key={y.ma_cau} className="rounded-lg border border-slate-200 bg-slate-50/50 px-3 py-2">
               <div className="mb-1 flex flex-wrap items-center gap-1.5">
@@ -1889,8 +1889,8 @@ function BaiYKho({ ys, tick, nhan, hop, onXoa, onDuyet, onSua, onThemY, onDoiThu
               {moLg && (y.dap_an || y.loi_giai || y.anh_dap_an) && (
                 <div className="mt-2 border-t border-slate-200 pt-2 text-[14px] leading-relaxed text-slate-700">
                   {y.dap_an && <div>Đáp án: <b className="text-emerald-700"><MathText>{y.dap_an}</MathText></b></div>}
-                  {y.loi_giai && <LoiGiaiXem raw={y.loi_giai} className="whitespace-pre-wrap leading-relaxed" />}
-                  {y.anh_dap_an && <img src={y.anh_dap_an} alt="" className="mt-2 max-h-64 rounded border border-violet-200 bg-white object-contain" />}
+                  {/* ảnh lời giải đi cùng lời giải: khuôn Bước ⇒ góc trên phải (như sổ tay K9), kiểu cũ ⇒ dưới lời giải */}
+                  <LoiGiaiXem raw={y.loi_giai ?? ''} hinh={y.anh_dap_an} className="whitespace-pre-wrap leading-relaxed" />
                 </div>)}
             </div>))}
           {them && (

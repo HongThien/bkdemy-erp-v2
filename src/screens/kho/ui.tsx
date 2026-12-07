@@ -269,7 +269,7 @@ export function tach2Phan(raw: unknown): { truoc_html: string; p1_html: string; 
   return {
     truoc_html: truoc ? htmlDongLienTiep(truoc) : '',
     p1_html: htmlPhan1(p1),
-    p2_html: htmlDongLienTiep(p2),
+    p2_html: htmlPhan2(p2),
   }
 }
 // Toggle Lời giải / Hướng dẫn / Cả 2 — mặc định "Lời giải" (p2). Nhớ chọn tab qua localStorage theo người dùng.
@@ -286,19 +286,27 @@ const docTab = (mac_dinh: LoiGiaiTab): LoiGiaiTab => {
 }
 // chiLoiGiai=true: ẨN hẳn Hướng dẫn, chỉ hiện Lời giải (Phần 2), không thanh tab — màn Duyệt không cần hướng dẫn (Thùy 22/11).
 // caHai=false: chỉ 2 tab Lời giải · Hướng dẫn; nho=false: luôn mở đúng mac_dinh, không đọc/ghi lựa chọn đã nhớ
-export function LoiGiaiXem({ raw, className, mac_dinh = 'loi_giai', caHai = true, nho = true, chiLoiGiai = false }: { raw: unknown; className?: string; mac_dinh?: LoiGiaiTab; caHai?: boolean; nho?: boolean; chiLoiGiai?: boolean }) {
+// hinh = ảnh lời giải (anh_dap_an): lời giải khuôn Bước ⇒ đặt góc trên phải lời giải, chữ chảy quanh (như sổ tay K9);
+// lời giải kiểu cũ ⇒ ảnh nằm dưới lời giải như trước.
+export function LoiGiaiXem({ raw, className, mac_dinh = 'loi_giai', caHai = true, nho = true, chiLoiGiai = false, hinh }: { raw: unknown; className?: string; mac_dinh?: LoiGiaiTab; caHai?: boolean; nho?: boolean; chiLoiGiai?: boolean; hinh?: string | null }) {
   const [tab, setTab] = useState<LoiGiaiTab>(() => (nho ? docTab(mac_dinh) : mac_dinh))
   const text = epChuoi(raw)
-  if (!text.trim()) return null
+  const anhDuoi = (url: string) => <img src={url} alt="" className="mt-2 max-h-64 rounded border border-slate-200 bg-white object-contain" />
+  if (!text.trim()) return hinh ? anhDuoi(hinh) : null
+  const buoc = coKhuonBuoc(text)
+  const hinhDuoi = hinh && !buoc ? anhDuoi(hinh) : null
+  const hinhPhai = hinh && buoc ? htmlHinhPhai(hinh) : ''
   const t = tach2Phan(text)
-  if (!t) return <MathText className={className}>{text}</MathText>
-  if (chiLoiGiai) return <div className={className}><div className="katex-text" dangerouslySetInnerHTML={{ __html: t.truoc_html + t.p2_html }} /></div>
+  if (!t) return buoc
+    ? <div className={className}><div className="katex-text lgb-khung" dangerouslySetInnerHTML={{ __html: hinhPhai + htmlKhuonBuoc(text) }} /></div>
+    : <><MathText className={className}>{text}</MathText>{hinhDuoi}</>
+  if (chiLoiGiai) return <div className={className}><div className="katex-text lgb-khung" dangerouslySetInnerHTML={{ __html: t.truoc_html + hinhPhai + t.p2_html }} />{hinhDuoi}</div>
   const chon = (k: LoiGiaiTab) => { setTab(k); if (nho) { try { localStorage.setItem(LS_LG_TAB, k) } catch { /* bỏ qua */ } } }
   const html = tab === 'huong_dan'
     ? t.truoc_html + `<div class="lg-tieude">Phần 1. Hướng dẫn</div><div class="lg-p1">${t.p1_html}</div>`
     : tab === 'loi_giai'
-      ? t.truoc_html + `<div class="lg-tieude">Phần 2. Trình bày</div>${t.p2_html}`
-      : t.truoc_html + `<div class="lg-tieude">Phần 1. Hướng dẫn</div><div class="lg-p1">${t.p1_html}</div><div class="lg-tieude lg-tieude2">Phần 2. Trình bày</div>${t.p2_html}`
+      ? t.truoc_html + `<div class="lg-tieude">Phần 2. Trình bày</div>${hinhPhai}${t.p2_html}`
+      : t.truoc_html + `<div class="lg-tieude">Phần 1. Hướng dẫn</div><div class="lg-p1">${t.p1_html}</div><div class="lg-tieude lg-tieude2">Phần 2. Trình bày</div>${hinhPhai}${t.p2_html}`
   return (
     <div className={className}>
       <div className="mb-1.5 flex w-fit gap-0.5 rounded-lg bg-slate-100 p-0.5 text-[11.5px]">
@@ -307,7 +315,8 @@ export function LoiGiaiXem({ raw, className, mac_dinh = 'loi_giai', caHai = true
             className={`rounded px-2 py-0.5 font-semibold ${tab === k ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'}`}>{nhan}</button>
         ))}
       </div>
-      <div className="katex-text" dangerouslySetInnerHTML={{ __html: html }} />
+      <div className="katex-text lgb-khung" dangerouslySetInnerHTML={{ __html: html }} />
+      {tab !== 'huong_dan' && hinhDuoi}
     </div>
   )
 }
@@ -319,11 +328,56 @@ function htmlDongLienTiep(t: string): string {
     `<div class="mline${i && Y_HTML_RE.test(l.replace(/<[^>]*>/g, '').trim()) ? ' lg-cach-y' : ''}">${l}</div>`).join('')
 }
 
+// ── KHUÔN BƯỚC của lời giải (Thùy 07/12, như sổ tay K9 — spec-so-tay-kien-thuc §3.2; mẫu kho Hình K8 HHB000941) ──
+// Dữ liệu: dòng "Bước N: <đích của bước>" = tiêu đề bước (khung mờ) · các dòng sau = chi tiết · từ dòng "Vậy …" = kết luận (đậm, ⟹).
+// Trong bước: dòng mở một mệnh đề có gạch ◆; dòng nối ("nên / và / hay / suy ra …") và các điều kiện sau dòng "… có:" thụt vào dưới gạch trước.
+// Chữ + chữ cái/số trong công thức cùng phông Times (.lgb ở index.css). Lời giải không có dòng "Bước N:" ⇒ hiện như cũ.
+const BUOC_DONG_RE = /^\s*(?:\*\*)?Bước\s*(\d+)\s*:\s*/
+const NOI_DONG_RE = /^(nên|và|hay|suy ra)\s/i
+export const coKhuonBuoc = (t: string | null | undefined): boolean => !!t && t.split(/\r?\n|\\n/).some((l) => BUOC_DONG_RE.test(l))
+function htmlKhuonBuoc(t: string): string {
+  const dong = epChuoi(t).split(/\r\n?|\n|\\n/).map((l) => l.trim()).filter(Boolean)
+  let out = '', buoc = false, ul = false, ket = false, dieuKien = false
+  const dongUl = () => { if (ul) { out += '</li></ul>'; ul = false } }
+  const dongBuoc = () => { dongUl(); if (buoc) { out += '</div></div>'; buoc = false } }
+  const dongKet = () => { if (ket) { out += '</div>'; ket = false } }
+  for (const l of dong) {
+    // ý mới (câu gộp nhiều ý: "a)", "b) …") ⇒ đóng hết khối của ý trước
+    const my = l.match(/^\*{0,2}([a-h])\)\*{0,2}\s*(.*)$/)
+    if (my) {
+      dongBuoc(); dongKet()
+      out += `<div class="lgb-y"><span class="lg-ynhan">${my[1]})</span>${my[2] ? ` ${htmlDoan(my[2])}` : ''}</div>`
+      continue
+    }
+    const mb = l.match(BUOC_DONG_RE)
+    if (mb) {
+      dongBuoc(); dongKet()
+      const ten = l.slice(mb[0].length).replace(/^\*\*|\*\*$/g, '').trim()
+      out += `<div class="lgb-buoc"><div class="lgb-dau"><span class="lgb-so">Bước ${mb[1]}</span><span class="lgb-ten">${htmlDoan(ten)}</span></div><div class="lgb-than">`
+      buoc = true; dieuKien = false; continue
+    }
+    if (ket || /^Vậy\s/.test(l)) { if (!ket) { dongBuoc(); out += '<div class="lgb-ket">'; ket = true } out += `<div class="lgb-kd">${htmlDoan(l)}</div>`; continue }
+    if (!buoc) { out += `<div class="lgb-mo">${htmlDoan(l)}</div>`; continue }
+    if (dieuKien && /^(Do đó|Suy ra|Vì|Mà)\s/i.test(l)) dieuKien = false
+    if (ul && (NOI_DONG_RE.test(l) || dieuKien)) out += `<span class="lgb-tiep">${htmlDoan(l)}</span>`
+    else { out += ul ? '</li><li>' : '<ul class="lgb-gach"><li>'; ul = true; out += htmlDoan(l) }
+    if (/có:\s*$/.test(l.replace(/\$[^$]*\$/g, ''))) dieuKien = true
+  }
+  dongBuoc(); dongKet()
+  return `<div class="lgb">${out}</div>`
+}
+/** Phần 2 (hoặc lời giải không chia phần): khuôn Bước nếu có dòng "Bước N:", ngược lại các dòng liền như cũ. */
+const htmlPhan2 = (t: string) => (coKhuonBuoc(t) ? htmlKhuonBuoc(t) : htmlDongLienTiep(t))
+/** Hình riêng của lời giải đặt góc trên phải, chữ chảy quanh (như sổ tay K9). */
+const htmlHinhPhai = (url: string) => `<img class="lgb-hinh" src="${esc(url)}" alt="Hình lời giải" />`
+
 // `prefix` = HTML nhét vào ĐẦU dòng 1 (vd nhãn "Câu N.") → luôn cùng dòng với đề, kể cả đề nhiều dòng.
 export function MathText({ children, className, prefix, editable }: { children: string | null | undefined; className?: string; prefix?: string; editable?: boolean }) {
   if (!editable && !prefix) {
     const h = html2Phan(epChuoi(children))
     if (h) return <div className={`katex-text ${className ?? ''}`} dangerouslySetInnerHTML={{ __html: h }} />
+    // lời giải khuôn Bước không kèm "Phần 1/Phần 2" (bản in: loiGiaiBanIn đã bỏ Phần 1)
+    if (coKhuonBuoc(epChuoi(children))) return <div className={`katex-text ${className ?? ''}`} dangerouslySetInnerHTML={{ __html: htmlKhuonBuoc(epChuoi(children)) }} />
   }
   const lines = buildLines(children ?? '', editable)
   const head = prefix ?? ''

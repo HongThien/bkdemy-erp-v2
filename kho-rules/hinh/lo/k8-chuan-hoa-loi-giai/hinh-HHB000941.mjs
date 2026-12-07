@@ -7,8 +7,8 @@ const XANH = '#1f3a5f', DO = '#d1495b'
 const giua = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]
 const donVi = (p, q) => { const d = Math.hypot(q[0] - p[0], q[1] - p[1]); return [(q[0] - p[0]) / d, (q[1] - p[1]) / d] }
 
-// A(0;0) C(8;0) B(4;6) — đơn vị 30 px, y màn hình hướng xuống
-const A = [30, 220], C = [270, 220], B = [150, 40]
+// A(0;0) C(12;0) B(6;5) — đơn vị 20 px, y màn hình hướng xuống. Tam giác dẹt để CE tách hẳn khỏi BC (cao quá thì CE gần trùng BC)
+const A = [30, 200], C = [270, 200], B = [150, 100]
 const H = giua(A, C), M = giua(B, C), K = [2 * M[0] - H[0], 2 * M[1] - H[1]]
 const uAK = donVi(A, K), tE = (C[0] - A[0]) * uAK[0] + (C[1] - A[1]) * uAK[1]
 const E = [A[0] + uAK[0] * tE, A[1] + uAK[1] * tE], N = giua(A, E)
@@ -25,7 +25,7 @@ const gach = (h, p, q, n, mau = XANH) => {
     h.doan([c[0] - v[0] * 4.5, c[1] - v[1] * 4.5], [c[0] + v[0] * 4.5, c[1] + v[1] * 4.5], { mau, day: 1.3 })
   }
 }
-const xong = (h) => h.svg([6, 16, 292, 230], 380, [150, 140], 15 * Math.max(1, 292 / 270))
+const xong = (h) => h.svg([6, B[1] - 26, 292, A[1] - B[1] + 52], 380, [150, (A[1] + B[1]) / 2], 15 * Math.max(1, 292 / 270))
 
 // a) HM ∥ AB — kết luận HM tô đỏ
 function yA() {
