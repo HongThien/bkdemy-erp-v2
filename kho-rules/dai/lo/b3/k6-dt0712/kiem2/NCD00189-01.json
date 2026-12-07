@@ -1,0 +1,211 @@
+[
+ {
+  "ma_cau": "T1060000002817",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $n$ sao cho: $(n^2+3n+1)\\vdots(n+1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $n^2+3n+1$ thành các tích có thừa số $n+1$ rồi trừ đi một số, đưa bài toán về tìm ước.\n\n**Bước 1.** Tách $n^2+3n=n.n+n+2n$ để ghép được $n.(n+1)$ và $2.(n+1)$ (tính chất phân phối), phần còn lại là $-1$.\n\n**Bước 2.** Suy ra $1$ phải chia hết cho $n+1$ nên $n+1$ là ước của $1$.\n\n**Bước 3.** Tìm $n$ từ ước của $1$ rồi thử lại.\n\n**Phần 2. Trình bày**\n\n$n^2+3n+1=n.(n+1)+2.(n+1)-1$\n\nVì $n.(n+1)\\vdots(n+1)$ và $2.(n+1)\\vdots(n+1)$ nên $(n^2+3n+1)\\vdots(n+1)$ khi $1\\vdots(n+1)$.\n\nSuy ra $n+1\\in\\text{Ư}(1)=\\{1\\}$ (vì $n+1\\ge 1$) nên $n=0$.\n\nThử lại: $n=0$ thì $1\\vdots 1$.\n\nVậy $n=0$."
+ },
+ {
+  "ma_cau": "T1060000005339",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $210:[16+3.(6+3.2^2)]+(-2027)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính từ ngoặc tròn ra ngoặc vuông, làm luỹ thừa, nhân rồi cộng, chia xong mới cộng với số âm.\n\n**Bước 1.** Trong ngoặc tròn tính luỹ thừa $2^2$, nhân với $3$ rồi cộng với $6$.\n\n**Bước 2.** Trong ngoặc vuông nhân $3$ với kết quả ngoặc tròn rồi cộng với $16$.\n\n**Bước 3.** Chia $210$ cho kết quả ngoặc vuông.\n\n**Bước 4.** Cộng thương với số $-2027$ theo quy tắc cộng hai số khác dấu.\n\n**Chú ý:** số hạng cuối $(-2027)$ là số âm nên phải dùng quy tắc cộng hai số khác dấu.\n\n**Phần 2. Trình bày**\n\n$210:[16+3.(6+3.2^2)]+(-2027)$\n\n$=210:[16+3.(6+3.4)]+(-2027)$\n\n$=210:[16+3.(6+12)]+(-2027)$\n\n$=210:[16+3.18]+(-2027)$\n\n$=210:[16+54]+(-2027)$\n\n$=210:70+(-2027)$\n\n$=3+(-2027)$\n\n$=-2024$"
+ },
+ {
+  "ma_cau": "T1060000005437",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(x-1)=x-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ hai vế cho $x-1$ để vế phải bằng 0, rồi đặt nhân tử chung để được tích bằng 0.\n\n**Bước 1.** Trừ cả hai vế cho $x-1$ để vế phải bằng 0.\n\n**Bước 2.** Đặt nhân tử chung $x-1$ ở vế trái để đưa về một tích hai thừa số.\n\n**Bước 3.** Dùng tính chất tích bằng 0 thì có một thừa số bằng 0 để chia hai trường hợp.\n\n**Bước 4.** Ở mỗi trường hợp, nêu giá trị của biến đã xác định và nhận xét biến còn lại.\n\n**Chú ý:** ở mỗi trường hợp biến còn lại nhận mọi giá trị nguyên, không phải một giá trị cụ thể.\n\n**Phần 2. Trình bày**\n\nTrừ hai vế cho $x-1$: $y.(x-1)-(x-1)=0$.\n\nĐặt nhân tử chung: $(x-1).(y-1)=0$.\n\nTích bằng 0 nên $x-1=0$ hoặc $y-1=0$.\n\nNếu $x-1=0$ thì $x=1$, khi đó $y$ là số nguyên bất kì.\n\nNếu $y-1=0$ thì $y=1$, khi đó $x$ là số nguyên bất kì.\n\nVậy $x=1$ ($y$ tuỳ ý) hoặc $y=1$ ($x$ tuỳ ý)."
+ },
+ {
+  "ma_cau": "T1060000005438",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(x-1)=x+10$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ hai vế cho $x-1$ để đưa về một tích hai thừa số bằng một số nguyên, rồi liệt kê các ước của số đó.\n\n**Bước 1.** Trừ cả hai vế cho $x-1$ để vế trái có thể đặt nhân tử chung.\n\n**Bước 2.** Đặt nhân tử chung $x-1$ để được tích $(x-1).(y-1)$ bằng một số nguyên cố định.\n\n**Bước 3.** Suy ra $x-1$ là ước của số đó, liệt kê cả ước âm và ước dương.\n\n**Bước 4.** Với mỗi ước, tìm $x$ rồi tính $y-1$ và $y$, kết luận các cặp $(x;y)$.\n\n**Chú ý:** cặp $(x;y)$ có thứ tự nên mỗi ước cho đúng một cặp.\n\n**Phần 2. Trình bày**\n\nTrừ hai vế cho $x-1$: $y.(x-1)-(x-1)=x+10-(x-1)$.\n\nĐặt nhân tử chung vế trái, tính vế phải: $(x-1).(y-1)=11$.\n\nSuy ra $x-1\\in\\text{Ư}(11)=\\{-11;-1;1;11\\}$.\n\nNếu $x-1=-11$ thì $x=-10$ và $y-1=11:(-11)=-1$ nên $y=0$.\n\nNếu $x-1=-1$ thì $x=0$ và $y-1=11:(-1)=-11$ nên $y=-10$.\n\nNếu $x-1=1$ thì $x=2$ và $y-1=11:1=11$ nên $y=12$.\n\nNếu $x-1=11$ thì $x=12$ và $y-1=11:11=1$ nên $y=2$.\n\nVậy $(x;y)\\in\\{(-10;0);(0;-10);(2;12);(12;2)\\}$."
+ },
+ {
+  "ma_cau": "T1060000005439",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(x+2)=3x+5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ hai vế cho $3.(x+2)$ để đưa về một tích hai thừa số bằng một số nguyên, rồi liệt kê các ước của số đó.\n\n**Bước 1.** Nhân $x+2$ với 3 rồi trừ cả hai vế cho tích này để vế phải chỉ còn một số.\n\n**Bước 2.** Đặt nhân tử chung $x+2$ ở vế trái để được tích $(x+2).(y-3)$ bằng một số nguyên.\n\n**Bước 3.** Suy ra $x+2$ là ước của số đó, liệt kê cả ước âm và ước dương.\n\n**Bước 4.** Với mỗi ước, tìm $x$ rồi tính $y-3$ và $y$, kết luận các cặp $(x;y)$.\n\n**Chú ý:** số nguyên cố định này nhỏ nên số ước ít, đừng quên ước âm.\n\n**Phần 2. Trình bày**\n\nTrừ hai vế cho $3.(x+2)$: $y.(x+2)-3.(x+2)=3x+5-3.(x+2)$.\n\nĐặt nhân tử chung vế trái, tính vế phải: $(x+2).(y-3)=-1$.\n\nSuy ra $x+2\\in\\text{Ư}(-1)=\\{-1;1\\}$.\n\nNếu $x+2=-1$ thì $x=-3$ và $y-3=(-1):(-1)=1$ nên $y=4$.\n\nNếu $x+2=1$ thì $x=-1$ và $y-3=(-1):1=-1$ nên $y=2$.\n\nVậy $(x;y)\\in\\{(-3;4);(-1;2)\\}$."
+ },
+ {
+  "ma_cau": "T1060000005440",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(3x+1)=x+2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hệ số của $x$ ở hai vế khác nhau nên nhân hai vế với 3 trước, rồi trừ đi $3x+1$ để đưa về một tích bằng một số.\n\n**Bước 1.** Nhân cả hai vế với 3 để số hạng chứa $x$ ở vế phải xuất hiện thừa số $3x+1$.\n\n**Bước 2.** Tách vế phải thành $3x+1$ cộng một số, rồi trừ hai vế cho $3x+1$.\n\n**Bước 3.** Đặt nhân tử chung $3x+1$ để được tích $(3x+1).(3y-1)$ bằng một số nguyên.\n\n**Bước 4.** Liệt kê ước của số đó, tìm $x$ (loại giá trị không nguyên) rồi tìm $y$.\n\n**Chú ý:** hệ số của $x$ lớn hơn 1 nên có ước làm $x$ không nguyên, phải loại.\n\n**Phần 2. Trình bày**\n\nNhân hai vế với 3: $3y.(3x+1)=3x+6=(3x+1)+5$.\n\nTrừ hai vế cho $3x+1$: $3y.(3x+1)-(3x+1)=5$.\n\nĐặt nhân tử chung: $(3x+1).(3y-1)=5$.\n\nSuy ra $3x+1\\in\\text{Ư}(5)=\\{-5;-1;1;5\\}$.\n\nNếu $3x+1=-5$ thì $3x=-6$ nên $x=-2$, và $3y-1=5:(-5)=-1$ nên $y=0$.\n\nNếu $3x+1=-1$ thì $3x=-2$: không có số nguyên $x$, loại.\n\nNếu $3x+1=1$ thì $x=0$, và $3y-1=5:1=5$ nên $y=2$.\n\nNếu $3x+1=5$ thì $3x=4$: không có số nguyên $x$, loại.\n\nVậy $(x;y)\\in\\{(-2;0);(0;2)\\}$."
+ },
+ {
+  "ma_cau": "T1060000005452",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $x+5-(-11)=31-48$",
+  "dap_an": "-33",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn hai vế bằng cách bỏ dấu ngoặc, rồi tìm số hạng chưa biết.\n\n**Bước 1.** Bỏ ngoặc ở vế trái bằng cách đổi trừ số âm thành cộng số đối.\n\n**Bước 2.** Tính hiệu ở vế phải và gộp các số hạng đã biết ở vế trái.\n\n**Bước 3.** Tìm $x$ là số hạng bằng cách lấy tổng trừ đi số hạng đã biết.\n\n**Chú ý:** hiệu ở vế phải là số âm, nên khi trừ phải cẩn thận với dấu.\n\n**Phần 2. Trình bày**\n\n$x+5-(-11)=31-48$\n\n$x+5+11=-17$\n\n$x+16=-17$\n\n$x=-17-16$\n\n$x=-33$"
+ },
+ {
+  "ma_cau": "T1060000005474",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $x+5-(-11)=31+2.(-24)$",
+  "dap_an": "-33",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính vế phải thành một số, bỏ ngoặc ở vế trái rồi tìm $x$ là số hạng chưa biết.\n\n**Bước 1.** Tính vế phải theo thứ tự thực hiện phép tính: nhân trước, cộng sau.\n\n**Bước 2.** Bỏ dấu ngoặc ở vế trái rồi cộng các số đã biết với nhau.\n\n**Bước 3.** Tìm $x$ là số hạng chưa biết bằng cách lấy tổng trừ số hạng đã biết.\n\n**Phần 2. Trình bày**\n\n$x+5-(-11)=31+2.(-24)$\n\n$x+5-(-11)=31+(-48)$\n\n$x+5+11=-17$\n\n$x+16=-17$\n\n$x=-17-16$\n\n$x=-33$\n\nVậy $x=-33$."
+ },
+ {
+  "ma_cau": "T1060000005506",
+  "loai": "trac_nghiem",
+  "de": "Tìm chữ số thích hợp ở dấu $*$ sao cho: $-12345>-\\overline{123*2}>-12361$.",
+  "lua_chon": [
+   "$4$",
+   "$5$",
+   "$6$",
+   "Không tìm được."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** với hai số nguyên âm, số nào có phần số tự nhiên lớn hơn thì nhỏ hơn.\n\n**Bước 1.** Bỏ dấu \"$-$\" của ba số âm để so sánh các phần số tự nhiên, nhớ đổi chiều dấu so sánh.\n\n**Bước 2.** Xác định số $\\overline{123*2}$ phải nằm giữa hai số tự nhiên nào.\n\n**Bước 3.** Xét chữ số hàng chục $*$ từ 0 đến 9 để chọn chữ số làm số nằm đúng khoảng đó.\n\n**Chú ý:** khi bỏ dấu \"$-$\" của các số âm thì dấu $>$ đổi thành dấu $<$.\n\n**Phần 2. Trình bày**\n\nVì $-12345>-\\overline{123*2}>-12361$ nên $12345<\\overline{123*2}<12361$.\n\nSố $\\overline{123*2}$ có chữ số hàng chục là $*$, các chữ số còn lại đã biết.\n\nNếu $*\\le 4$ thì $\\overline{123*2}\\le 12342<12345$ (loại).\n\nNếu $*\\ge 6$ thì $\\overline{123*2}\\ge 12362>12361$ (loại).\n\nVới $*=5$ thì $12345<12352<12361$ (thỏa mãn).\n\nVậy $*=5$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1060000005509",
+  "loai": "trac_nghiem",
+  "de": "Tổng các số nguyên $x$ thỏa mãn $-24<x\\le 20$ là",
+  "lua_chon": [
+   "$-66$",
+   "$66$",
+   "$-90$",
+   "$90$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép các cặp số đối có tổng bằng 0, chỉ còn lại các số không có số đối.\n\n**Bước 1.** Liệt kê khoảng các số nguyên $x$ thỏa mãn, chú ý đầu mút nào lấy, đầu mút nào bỏ.\n\n**Bước 2.** Ghép từng cặp số đối nhau trong dãy, mỗi cặp có tổng bằng 0.\n\n**Bước 3.** Cộng các số còn lại không có số đối để được tổng.\n\n**Chú ý:** số $-24$ không thuộc tập hợp vì đề cho $-24<x$.\n\n**Phần 2. Trình bày**\n\nVì $-24<x\\le 20$ nên $x\\in\\{-23;-22;-21;-20;\\dots;-1;0;1;\\dots;20\\}$.\n\nCác cặp số đối $(-20;20)$, $(-19;19)$, $\\dots$, $(-1;1)$ đều có tổng bằng $0$.\n\nSố $0$ cộng thêm không đổi.\n\nCòn lại các số không có số đối là $-23$, $-22$, $-21$.\n\nTổng cần tìm là $-23+(-22)+(-21)=-66$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1060000005513",
+  "loai": "trac_nghiem",
+  "de": "Số nguyên âm lớn nhất có $4$ chữ số khác nhau là",
+  "lua_chon": [
+   "$-1000$",
+   "$-1023$",
+   "$-9999$",
+   "$-9876$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số nguyên âm càng lớn khi phần số tự nhiên của nó càng nhỏ.\n\n**Bước 1.** Đổi bài toán thành tìm số tự nhiên có 4 chữ số khác nhau nhỏ nhất.\n\n**Bước 2.** Chọn chữ số hàng nghìn nhỏ nhất khác 0, rồi các chữ số còn lại nhỏ nhất và khác nhau.\n\n**Bước 3.** Đặt dấu trừ đằng trước số vừa tìm và loại các phương án có chữ số lặp.\n\n**Chú ý:** $-1000$ có ba chữ số $0$ giống nhau nên không thỏa mãn.\n\n**Phần 2. Trình bày**\n\nSố nguyên âm lớn nhất tương ứng với số tự nhiên có $4$ chữ số khác nhau nhỏ nhất.\n\nChữ số hàng nghìn nhỏ nhất là $1$, rồi hàng trăm là $0$, hàng chục là $2$, hàng đơn vị là $3$.\n\nSố đó là $1023$.\n\nVậy số nguyên âm cần tìm là $-1023$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1060000005515",
+  "loai": "trac_nghiem",
+  "de": "Cho biết năm sinh của một số nhà toán học:\nArchimedes: 287 TCN\nDescartes: 1596\nFermat: 1601\nPythagore: 570 TCN\nThales: 624 TCN\nLương Thế Vinh: 1441\nSắp xếp tên các nhà toán học theo thứ tự giảm dần của năm sinh ta được",
+  "lua_chon": [
+   "Fermat; Descartes; Lương Thế Vinh; Archimedes; Pythagore; Thales.",
+   "Fermat; Thales; Lương Thế Vinh; Descartes; Archimedes; Pythagore.",
+   "Thales; Lương Thế Vinh; Descartes; Archimedes; Pythagore; Fermat.",
+   "Lương Thế Vinh; Thales; Descartes; Archimedes; Pythagore; Fermat."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** năm trước Công nguyên (TCN) được biểu diễn bằng số nguyên âm, năm càng gần hiện tại thì số càng lớn.\n\n**Bước 1.** Viết các năm TCN thành số nguyên âm, các năm sau Công nguyên là số nguyên dương.\n\n**Bước 2.** So sánh để xếp các số theo thứ tự giảm dần, chú ý với số âm thì phần số lớn hơn lại nhỏ hơn.\n\n**Bước 3.** Ghi tên nhà toán học tương ứng theo thứ tự đó rồi đối chiếu phương án.\n\n**Chú ý:** \"giảm dần\" là xếp từ lớn đến bé.\n\n**Phần 2. Trình bày**\n\nĐổi năm sinh thành số nguyên: Archimedes $-287$; Descartes $1596$; Fermat $1601$; Pythagore $-570$; Thales $-624$; Lương Thế Vinh $1441$.\n\nTa có $1601>1596>1441>-287>-570>-624$.\n\nThứ tự giảm dần của năm sinh là Fermat; Descartes; Lương Thế Vinh; Archimedes; Pythagore; Thales.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1060000005520",
+  "loai": "trac_nghiem",
+  "de": "Một công nhân được trả lương theo sản phẩm, mỗi sản phẩm đúng tiêu chuẩn được trả $4000$ đồng nhưng nếu sản phẩm chưa đạt sẽ bị trừ $2000$ đồng. Sau một tháng công nhân đó làm được $1900$ sản phẩm đúng tiêu chuẩn và $42$ sản phẩm chưa đạt. Tiền lương tháng này của công nhân đó là",
+  "lua_chon": [
+   "$7600000$ đồng.",
+   "$7568000$ đồng.",
+   "$7516000$ đồng.",
+   "$7700000$ đồng."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền lương bằng tiền thưởng từ sản phẩm đạt cộng với tiền bị trừ, tiền bị trừ viết là số âm.\n\n**Bước 1.** Tính số tiền nhận được từ các sản phẩm đúng tiêu chuẩn.\n\n**Bước 2.** Tính số tiền bị trừ vì sản phẩm chưa đạt, viết bằng số âm.\n\n**Bước 3.** Cộng hai số tiền với nhau để được tiền lương rồi đối chiếu phương án.\n\n**Chú ý:** sản phẩm chưa đạt làm giảm lương, không được cộng vào.\n\n**Phần 2. Trình bày**\n\nTiền được trả cho sản phẩm đúng tiêu chuẩn là: $1900.4000=7600000$ (đồng).\n\nTiền bị trừ vì sản phẩm chưa đạt là: $42.(-2000)=-84000$ (đồng).\n\nTiền lương tháng này là: $7600000+(-84000)=7516000$ (đồng).\n\nVậy tiền lương tháng này của công nhân là $7516000$ đồng.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1060000005527",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $-128+207-72+93$.",
+  "dap_an": "100",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các số hạng cùng dấu có tổng là số tròn trăm để tính nhanh.\n\n**Bước 1.** Xác định các số hạng âm và các số hạng dương của biểu thức.\n\n**Bước 2.** Ghép các số hạng sao cho tổng của chúng là số tròn chục hoặc tròn trăm.\n\n**Bước 3.** Cộng các kết quả theo quy tắc cộng hai số nguyên khác dấu.\n\n**Chú ý:** khi nhóm số hạng phải giữ nguyên dấu của từng số hạng.\n\n**Phần 2. Trình bày**\n\n$-128+207-72+93$\n\n$=(-128-72)+(207+93)$\n\n$=-200+300$\n\n$=100$"
+ },
+ {
+  "ma_cau": "T1060000005528",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $-45+393+245-693$.",
+  "dap_an": "-100",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các cặp số hạng có hiệu hoặc tổng là số tròn trăm.\n\n**Bước 1.** Quan sát các chữ số đuôi để tìm cặp số hạng ghép được thành số tròn trăm.\n\n**Bước 2.** Ghép cặp thích hợp rồi tính từng nhóm.\n\n**Bước 3.** Cộng các kết quả của các nhóm với nhau.\n\n**Chú ý:** ghép số hạng cùng dấu của nó, số trừ coi là số hạng âm.\n\n**Phần 2. Trình bày**\n\n$-45+393+245-693$\n\n$=(-45+245)+(393-693)$\n\n$=200+(-300)$\n\n$=-100$"
+ },
+ {
+  "ma_cau": "T1060000005529",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $-474+(245-26)-(45-350)$.",
+  "dap_an": "50",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bỏ dấu ngoặc theo quy tắc rồi nhóm các số hạng để được số tròn trăm.\n\n**Bước 1.** Bỏ ngoặc, chú ý ngoặc có dấu trừ phía trước thì đổi dấu các số hạng trong ngoặc.\n\n**Bước 2.** Nhóm các số hạng có tổng hoặc hiệu là số tròn chục, tròn trăm.\n\n**Bước 3.** Tính từng nhóm rồi cộng các kết quả lại.\n\n**Chú ý:** dấu trừ trước ngoặc làm đổi dấu cả hai số hạng bên trong.\n\n**Phần 2. Trình bày**\n\n$-474+(245-26)-(45-350)$\n\n$=-474+245-26-45+350$\n\n$=(-474-26)+(245-45)+350$\n\n$=-500+200+350$\n\n$=50$"
+ },
+ {
+  "ma_cau": "T1060000005548",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức: $B=\\dfrac{(-28).49+(-28).51}{14.135-14.35}$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút thừa số chung ở tử và ở mẫu để được các số tròn trăm, rồi chia.\n\n**Bước 1.** Rút thừa số chung $(-28)$ ở tử số và tính tổng trong ngoặc.\n\n**Bước 2.** Rút thừa số chung $14$ ở mẫu số và tính hiệu trong ngoặc.\n\n**Bước 3.** Chia số nguyên âm ở tử cho số ở mẫu theo quy tắc chia số nguyên.\n\n**Chú ý:** chia hai số nguyên khác dấu cho thương âm.\n\n**Phần 2. Trình bày**\n\nTử số: $(-28).49+(-28).51=(-28).(49+51)=(-28).100=-2800$.\n\nMẫu số: $14.135-14.35=14.(135-35)=14.100=1400$.\n\nDo đó $B=-2800:1400=-2$."
+ },
+ {
+  "ma_cau": "T1060000005612",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y\\in\\mathbb{Z}$, biết: $(x+1).xy-(x+1)=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt thừa số chung $(x+1)$ để đưa vế trái về một tích rồi liệt kê các cặp ước của $3$.\n\n**Bước 1.** Nhận ra hai số hạng ở vế trái cùng có thừa số $(x+1)$ và đặt nó ra ngoài.\n\n**Bước 2.** Viết lại đẳng thức thành tích hai thừa số nguyên bằng $3$.\n\n**Bước 3.** Lập các cặp ước của $3$ rồi tìm $x$, sau đó tìm $y$ từ thừa số còn lại.\n\n**Chú ý:** khi $x=0$ thì $xy=0$, phải kiểm tra trường hợp này có thỏa mãn không.\n\n**Phần 2. Trình bày**\n\n$(x+1).xy-(x+1)=3$\n\n$(x+1).(xy-1)=3$\n\nVì $x,y$ là số nguyên nên $x+1$ và $xy-1$ là các ước của $3$.\n\nTa có $\\text{Ư}(3)=\\{-3;-1;1;3\\}$.\n\nNếu $x+1=1$ thì $x=0$ và $xy-1=3$ nên $xy=4$.\n\nNhưng $x=0$ thì $xy=0\\ne 4$. Loại.\n\nNếu $x+1=3$ thì $x=2$ và $xy-1=1$ nên $xy=2$, suy ra $2y=2$ và $y=1$.\n\nNếu $x+1=-1$ thì $x=-2$ và $xy-1=-3$ nên $xy=-2$, suy ra $-2y=-2$ và $y=1$.\n\nNếu $x+1=-3$ thì $x=-4$ và $xy-1=-1$ nên $xy=0$, suy ra $-4y=0$ và $y=0$.\n\nVậy $(x;y)\\in\\{(-4;0);(-2;1);(2;1)\\}$."
+ },
+ {
+  "ma_cau": "T106000000435",
+  "loai": "tra_loi_ngan",
+  "de": "Tính: $-67+47-70$",
+  "dap_an": "-90",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng trừ lần lượt từ trái sang phải, mỗi lần là một phép tính với số nguyên.\n\n**Bước 1.** Làm phép tính đầu tiên $-67+47$: hai số khác dấu nên lấy phần số tự nhiên lớn trừ phần số tự nhiên nhỏ rồi đặt trước kết quả dấu của số có phần số tự nhiên lớn hơn.\n\n**Bước 2.** Lấy kết quả vừa có trừ đi 70, tức là cộng với số đối của 70.\n\n**Bước 3.** Cộng hai số nguyên âm: cộng hai phần số tự nhiên rồi đặt dấu trừ trước kết quả.\n\n**Phần 2. Trình bày**\n\n$-67+47-70$\n\n$=(-20)-70$\n\n$=-90$"
+ },
+ {
+  "ma_cau": "T1060000001506",
+  "loai": "tra_loi_ngan",
+  "de": "Tính: $-(-348)+(-218)+402-8$.",
+  "dap_an": "524",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ một số nguyên là cộng với số đối của nó; sau đó cộng trừ lần lượt từ trái sang phải.\n\n**Bước 1.** Nhìn các dấu trừ đứng trước số (có −(−348)): áp dụng quy tắc trừ, tức là trừ đi một số bằng cộng với số đối của nó, nên hai dấu trừ liền nhau thành dấu cộng.\n\n**Bước 2.** Viết lại biểu thức không còn ngoặc, giữ nguyên thứ tự các số hạng.\n\n**Bước 3.** Cộng trừ lần lượt từ trái sang phải; hai số khác dấu thì bỏ dấu \"−\" của số âm, lấy số lớn trừ số nhỏ rồi đặt dấu của số lớn hơn trước kết quả.\n\n**Bước 4.** Soát lại dấu ở mỗi bước trung gian trước khi viết kết quả cuối.\n\n**Chú ý:** trừ cho một số âm thì được cộng với số đối của nó: $-(-a)=a$.\n\n**Phần 2. Trình bày**\n\n$-(-348)+(-218)+402-8$\n\n$=348-218+402-8$\n\n$=130+402-8$\n\n$=532-8$\n\n$=524$"
+ },
+ {
+  "ma_cau": "T106000000304",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính (tính hợp lí nếu có thể): $2025-(122+2025)+(122-325)$",
+  "dap_an": "-325",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bỏ dấu ngoặc rồi gom các cặp số đối nhau ($2025$ với $-2025$, $122$ với $-122$) cho tổng bằng 0.\n\n**Bước 1.** Nhận ra các số 2025 và 122 xuất hiện hai lần với dấu trái nhau, nên có thể triệt tiêu cho nhau.\n\n**Bước 2.** Bỏ ngoặc theo quy tắc dấu ngoặc: ngoặc có dấu trừ đứng trước thì đổi dấu từng số hạng trong ngoặc, ngoặc có dấu cộng thì giữ nguyên.\n\n**Bước 3.** Nhóm các cặp số đối nhau lại với nhau, mỗi cặp có tổng bằng 0.\n\n**Bước 4.** Số hạng còn lại sau khi triệt tiêu chính là kết quả của phép tính.\n\n**Chú ý:** dấu trừ đứng trước ngoặc làm đổi dấu **mọi** số hạng trong ngoặc, kể cả số hạng thứ hai.\n\n**Phần 2. Trình bày**\n\n$2025-(122+2025)+(122-325)$\n\n$=2025-122-2025+122-325$\n\n$=(2025-2025)+(122-122)-325$\n\n$=0+0-325$\n\n$=-325$"
+ },
+ {
+  "ma_cau": "T1060000001555",
+  "loai": "tu_luan",
+  "de": "Tính: $(-41).(-15).6.7$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đếm số thừa số âm để biết dấu của tích, rồi nhân các phần số tự nhiên với nhau.\n\n**Bước 1.** Xác định dấu của tích (hai thừa số âm): có số lẻ thừa số âm thì tích âm, số chẵn thừa số âm thì tích dương, có thừa số 0 thì tích bằng 0.\n\n**Bước 2.** Nhân lần lượt từ trái sang phải; mỗi lần nhân hai số: cùng dấu cho tích dương, khác dấu cho tích âm.\n\n**Bước 3.** Đối chiếu dấu của kết quả với dấu đã xác định ở bước 1.\n\n**Chú ý:** chỉ cần một thừa số bằng 0 thì cả tích bằng 0.\n\n**Phần 2. Trình bày**\n\n$(-41).(-15).6.7$\n\n$=615.6.7$\n\n$=3690.7$\n\n$=25830$"
+ },
+ {
+  "ma_cau": "T1060000001441",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $x(x+2)(7-x)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tích bằng 0 khi có ít nhất một thừa số bằng 0: xét từng thừa số chứa $x$ bằng 0 rồi gộp các giá trị tìm được.\n\n**Bước 1.** Xác định ba thừa số của tích: $x$, $(x+2)$ và $(7-x)$.\n\n**Bước 2.** Một tích bằng 0 khi ít nhất một thừa số bằng 0, nên xét từng thừa số bằng 0.\n\n**Bước 3.** Giải ba trường hợp (tìm thành phần chưa biết) rồi viết đủ các giá trị của $x$.\n\n**Chú ý:** Phải xét đủ MỌI thừa số chứa $x$ và liệt kê đủ các giá trị của $x$, không bỏ sót trường hợp nào.\n\n**Phần 2. Trình bày**\n\n$x(x+2)(7-x)=0$\n\nSuy ra $x=0$ hoặc $x+2=0$ hoặc $7-x=0$.\n\n$x+2=0$ thì $x=0-2=-2$.\n\n$7-x=0$ thì $x=7-0=7$.\n\nVậy $x=0$; $x=-2$ hoặc $x=7$."
+ },
+ {
+  "ma_cau": "T1060000001322",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $(-135)+[128+(-28)+(-47)]$",
+  "dap_an": "-82",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất **giao hoán** và **kết hợp** của phép cộng để nhóm các số thuận tiện: làm trong ngoặc vuông trước, trong đó ghép $128$ với $-28$ để ra số tròn trăm.\n\n**Bước 1.** Đổi các phép trừ thành phép cộng với số đối (nếu có) rồi quan sát kĩ các số hạng.\n\n**Bước 2.** Tìm các số hạng ghép được với nhau cho kết quả đẹp (hai số đối nhau, hoặc tổng tròn chục, tròn trăm).\n\n**Bước 3.** Dùng giao hoán, kết hợp để nhóm chúng lại, tính từng nhóm rồi cộng các kết quả.\n\n**Chú ý:** khi đổi phép trừ thành cộng, nhớ đổi dấu số đứng sau phép trừ.\n\n**Phần 2. Trình bày**\n\n$(-135)+[128+(-28)+(-47)]$\n\n$=(-135)+[100+(-47)]$\n\n$=(-135)+53$\n\n$=-82$"
+ },
+ {
+  "ma_cau": "T106000000620",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $71-(24-3x)=23$",
+  "dap_an": "-8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bóc từng lớp từ ngoài vào trong: coi $(24-3x)$ là số trừ, rồi $3x$ là số trừ ở lớp kế tiếp.\n\n**Bước 1.** Lớp ngoài cùng: trong phép trừ $71-(24-3x)=23$, cụm $(24-3x)$ là số trừ nên bằng số bị trừ trừ đi hiệu.\n\n**Bước 2.** Lớp kế tiếp: trong phép trừ $24-3x$, cụm $3x$ là số trừ nên bằng số bị trừ trừ đi hiệu vừa tìm được (kết quả là số âm).\n\n**Bước 3.** Cuối cùng $x$ là thừa số chưa biết của tích $3x$: lấy tích chia cho thừa số đã biết, chia số nguyên âm cho số nguyên dương.\n\n**Chú ý:** chia số nguyên âm cho số nguyên dương thì được số âm.\n\nThử lại: $71-(24-3.(-8))=71-48=23$ (đúng).\n\n**Phần 2. Trình bày**\n\n$71-(24-3x)=23$\n\n$24-3x=71-23$\n\n$24-3x=48$\n\n$3x=24-48$\n\n$3x=-24$\n\n$x=(-24):3$\n\n$x=-8$"
+ },
+ {
+  "ma_cau": "T1060000001523",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $B=-x+y-z$ biết $x=-7$; $y=-10$; $z=4$.",
+  "dap_an": "-7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay giá trị của các chữ vào biểu thức (số âm đặt trong ngoặc), rồi tính theo thứ tự thực hiện phép tính.\n\n**Bước 1.** Chép biểu thức rồi thay mỗi chữ bằng giá trị đã cho; số âm phải đặt trong ngoặc để không lẫn với dấu phép tính.\n\n**Bước 2.** Thực hiện luỹ thừa, nhân, chia trước.\n\n**Bước 3.** Cộng trừ lần lượt từ trái sang phải, chú ý quy tắc trừ cho số âm.\n\n**Chú ý:** viết rõ \"với ... thì ...\" trước khi thay số.\n\n**Phần 2. Trình bày**\n\nVới $x=-7$; $y=-10$; $z=4$ ta có:\n\n$B=-x+y-z=-(-7)+(-10)-4$\n\n$=7-10-4$\n\n$=-3-4$\n\n$=-7$"
+ },
+ {
+  "ma_cau": "T106000000607",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính (Tính hợp lí nếu có thể): $(-25).64+36.(-25)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích có chung thừa số $-25$ nên đặt thừa số chung (tính chất phân phối).\n\n**Bước 1.** Quan sát hai tích $(-25).64$ và $36.(-25)$: cả hai cùng có thừa số $-25$.\n\n**Bước 2.** Đặt thừa số chung $-25$ ra ngoài ngoặc, trong ngoặc còn tổng $64+36$.\n\n**Bước 3.** Tính tổng trong ngoặc (được số tròn trăm) rồi nhân với $-25$, nhớ dấu của tích.\n\n**Chú ý:** số nguyên âm nhân số nguyên dương cho tích là số âm.\n\n**Phần 2. Trình bày**\n\n$(-25).64+36.(-25)$\n\n$=(-25).(64+36)$\n\n$=(-25).100$\n\n$=-2500$"
+ }
+]

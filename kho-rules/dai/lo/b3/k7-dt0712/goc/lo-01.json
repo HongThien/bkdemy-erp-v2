@@ -1,0 +1,607 @@
+[
+ {
+  "ma_cau": "T1070000001041",
+  "loai": "trac_nghiem",
+  "de": "Chọn câu trả lời sai: Biểu đồ đoạn thẳng biểu diễn sự thay đổi của một đối tượng theo thời gian thì:",
+  "lua_chon": [
+   "Trục đứng biểu diễn đại lượng ta đang quan tâm.",
+   "Trục ngang biểu diễn thời gian.",
+   "Trục đứng biểu diễn các tiêu chí thống kê.",
+   "Các đoạn thẳng nối nhau tạo thành một đường gấp khúc."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cần nhớ vai trò hai trục và hình dạng của biểu đồ đoạn thẳng.\n\n**Bước 1.** Nhớ lại cách đọc biểu đồ đoạn thẳng: trục ngang nói về thời gian, trục đứng nói về số liệu.\n\n**Bước 2.** Xét từng phương án xem có đúng với cấu trúc đó không.\n\n**Bước 3.** Chọn phương án nói không đúng vì đề yêu cầu chọn câu sai.\n\n**Phần 2. Trình bày**\n\nTrục đứng biểu diễn đại lượng ta quan tâm nên A đúng.\n\nTrục ngang biểu diễn thời gian nên B đúng.\n\nCác đoạn thẳng nối nhau tạo thành đường gấp khúc nên D đúng.\n\nTiêu chí thống kê được ghi ở trục ngang (mốc thời gian) chứ không phải trục đứng nên C sai.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ"
+ },
+ {
+  "ma_cau": "T1070000001056",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị của biểu thức: $C=\\left(\\dfrac{1}{3}-2\\dfrac{1}{6}\\right)^2:\\left(-3\\dfrac{13}{36}\\right)$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi hỗn số ra phân số, tính ngoặc, bình phương rồi chia.\n\n**Bước 1.** Đổi $2\\dfrac{1}{6}$ và $3\\dfrac{13}{36}$ ra phân số rồi trừ trong ngoặc thứ nhất.\n\n**Bước 2.** Bình phương kết quả trong ngoặc.\n\n**Bước 3.** Chia cho số thứ hai, nhận thấy hai số có cùng giá trị tuyệt đối.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{1}{3}-2\\dfrac{1}{6}=\\dfrac{2}{6}-\\dfrac{13}{6}=\\dfrac{-11}{6}$\n\n$\\left(\\dfrac{-11}{6}\\right)^2=\\dfrac{121}{36}$\n\n$-3\\dfrac{13}{36}=\\dfrac{-121}{36}$\n\n$C=\\dfrac{121}{36}:\\dfrac{-121}{36}=-1$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ"
+ },
+ {
+  "ma_cau": "T1070000001063",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách tính hợp lí: $25.\\left(-\\dfrac{2}{3}\\right)^2-\\dfrac{4}{3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** luỹ thừa trước, rồi nhân, cuối cùng quy đồng mẫu để trừ.\n\n**Bước 1.** Tính luỹ thừa trước tiên: bình phương của $-\\dfrac{2}{3}$ là một số dương.\n\n**Bước 2.** Nhân $25$ với kết quả đó.\n\n**Bước 3.** Quy đồng mẫu rồi trừ $\\dfrac{4}{3}$.\n\n**Phần 2. Trình bày**\n\n$25.\\left(-\\dfrac{2}{3}\\right)^2-\\dfrac{4}{3}=25.\\dfrac{4}{9}-\\dfrac{4}{3}$\n\n$=\\dfrac{100}{9}-\\dfrac{12}{9}$\n\n$=\\dfrac{88}{9}$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ"
+ },
+ {
+  "ma_cau": "T1070000001071",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách tính hợp lí: $\\dfrac{4^6.9^5+6^9.120}{8^4.3^{12}-6^{11}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích mọi thừa số thành luỹ thừa của $2$, $3$, $5$ để đặt thừa số chung ở tử và mẫu.\n\n**Bước 1.** Phân tích các cơ số thành thừa số nguyên tố: $4^6=2^{12}$, $9^5=3^{10}$, $8^4=2^{12}$, $6^9=2^9.3^9$, $120=2^3.3.5$.\n\n**Bước 2.** Ở tử đặt thừa số chung $2^{12}.3^{10}$, ở mẫu đặt thừa số chung $2^{11}.3^{11}$.\n\n**Bước 3.** Rút gọn các luỹ thừa chung giữa tử và mẫu.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{4^6.9^5+6^9.120}{8^4.3^{12}-6^{11}}=\\dfrac{2^{12}.3^{10}+2^9.3^9.2^3.3.5}{2^{12}.3^{12}-2^{11}.3^{11}}$\n\n$=\\dfrac{2^{12}.3^{10}+2^{12}.3^{10}.5}{2^{12}.3^{12}-2^{11}.3^{11}}$\n\n$=\\dfrac{2^{12}.3^{10}.(1+5)}{2^{11}.3^{11}.(2.3-1)}$\n\n$=\\dfrac{2^{12}.3^{10}.6}{2^{11}.3^{11}.5}=\\dfrac{2.6}{3.5}=\\dfrac{4}{5}$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ"
+ },
+ {
+  "ma_cau": "T1070000001081",
+  "loai": "tu_luan",
+  "de": "Cho các dãy dữ liệu:\n(1) Mã số định danh của các học sinh trong lớp 7A\n(2) Số lượng học sinh của các lớp 7 không đội mũ bảo hiểm khi đến trường bằng xe máy trong một tuần\n(3) Số điện thoại của các thành viên trong một gia đình.\n(4) Số nhà của mỗi bạn học sinh lớp 7B.\nTrong các dãy dữ liệu trên, dãy nào là dãy số liệu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dãy số liệu là dữ liệu mà các giá trị là số có ý nghĩa đếm hoặc đo, có thể so sánh, tính toán được.\n\n**Bước 1.** Nhớ lại: dữ liệu là số chia thành số liệu (đo, đếm được) và dữ liệu dùng làm mã, nhãn.\n\n**Bước 2.** Với từng dãy, hỏi xem các con số có biểu thị số lượng hay chỉ để gọi tên, định danh.\n\n**Bước 3.** Chọn dãy mà các con số cho biết số lượng thật sự.\n\n**Phần 2. Trình bày**\n\nDãy (1) là mã số định danh, chỉ dùng để phân biệt từng học sinh, không phải số liệu.\n\nDãy (3) là số điện thoại, chỉ dùng để liên lạc, không phải số liệu.\n\nDãy (4) là số nhà, chỉ dùng để chỉ địa chỉ, không phải số liệu.\n\nDãy (2) là số lượng học sinh, đếm được nên là dãy số liệu.\n\nVậy dãy (2) là dãy số liệu.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ"
+ },
+ {
+  "ma_cau": "T1070000001087",
+  "loai": "tu_luan",
+  "de": "Bảng biểu diễn sau cho biết số ổ bánh kem bán được ở tiệm bánh vào các ngày trong tuần vừa qua. Em hãy vẽ biểu đồ đoạn thẳng biểu diễn bảng dữ liệu này\nBảng (ngày — số ổ bánh kem bán được ở tiệm bánh): Thứ Hai: $40$; Thứ Ba: $20$; Thứ Tư: $50$; Thứ Năm: $25$; Thứ Sáu: $60$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu đồ đoạn thẳng gồm các điểm (ngày, số bánh) nối với nhau bằng các đoạn thẳng liên tiếp.\n\n**Bước 1.** Vẽ trục ngang ghi các ngày và trục đứng ghi số ổ bánh với vạch chia đều.\n\n**Bước 2.** Chấm các điểm ứng với từng ngày theo số bánh bán được.\n\n**Bước 3.** Nối các điểm liên tiếp bằng đoạn thẳng, ghi tiêu đề và số liệu lên biểu đồ.\n\n**Phần 2. Trình bày**\n\nVẽ hệ trục: trục ngang ghi các ngày Thứ Hai, Thứ Ba, Thứ Tư, Thứ Năm, Thứ Sáu; trục đứng ghi số ổ bánh từ $0$ đến $60$ (mỗi vạch cách $10$).\n\nChấm các điểm: $(\\text{Thứ Hai};40)$, $(\\text{Thứ Ba};20)$, $(\\text{Thứ Tư};50)$, $(\\text{Thứ Năm};25)$, $(\\text{Thứ Sáu};60)$.\n\nNối các điểm liên tiếp bằng các đoạn thẳng ta được biểu đồ đoạn thẳng cần vẽ.\n\nĐặt tên biểu đồ: \"Số ổ bánh kem bán được trong tuần của tiệm bánh\".",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ"
+ },
+ {
+  "ma_cau": "T1070000001088",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê dưới đây cho biết tổng trị giá xuất khẩu, nhập khẩu của Việt Nam với các nền kinh tế APEC trong giai đoạn từ năm 2012 đến 2016. Hãy vẽ biểu đồ đoạn thẳng thể hiện kim ngạch xuất khẩu, nhập khẩu và cho biết chênh lệch xuất nhập khẩu năm nào nhỏ nhất.\nBảng (tỉ USD): năm 2012: xuất khẩu $77$, nhập khẩu $94$; năm 2013: $87$ và $109$; năm 2014: $98$ và $123$; năm 2015: $107$ và $138$; năm 2016: $120$ và $147$. (Nguồn: Tổng cục Hải quan)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vẽ hai đường gấp khúc (xuất khẩu và nhập khẩu) trên cùng một hệ trục, rồi tính chênh lệch từng năm.\n\n**Bước 1.** Vẽ trục ngang ghi các năm và trục đứng ghi tỉ USD, chấm điểm cho từng dãy số.\n\n**Bước 2.** Nối các điểm của mỗi dãy bằng đoạn thẳng, dùng hai màu hoặc hai nét khác nhau.\n\n**Bước 3.** Tính hiệu giữa nhập khẩu và xuất khẩu từng năm rồi so sánh.\n\n**Phần 2. Trình bày**\n\nVẽ hệ trục với trục ngang là năm $2012$ đến $2016$, trục đứng là tỉ USD; chấm và nối hai đường gấp khúc xuất khẩu, nhập khẩu rồi chú thích.\n\nChênh lệch xuất nhập khẩu từng năm (tỉ USD):\n\nNăm 2012: $94-77=17$\n\nNăm 2013: $109-87=22$\n\nNăm 2014: $123-98=25$\n\nNăm 2015: $138-107=31$\n\nNăm 2016: $147-120=27$\n\nVì $17<22<25<27<31$ nên chênh lệch xuất nhập khẩu nhỏ nhất vào năm $2012$ (bằng $17$ tỉ USD).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ"
+ },
+ {
+  "ma_cau": "T1070000001090",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $A=\\dfrac{2^{12}.3^5-4^6.9^2}{\\left(2^2.3\\right)^6+8^4.3^5}-\\dfrac{5^{10}.7^3-25^5.49^2}{(125.7)^3+5^9.14^3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa mọi thừa số về luỹ thừa của các số nguyên tố rồi đặt thừa số chung ở tử và mẫu của từng phân số.\n\n**Bước 1.** Viết $4^6$, $9^2$, $8^4$, $25^5$, $49^2$, $14^3$, $125$ thành luỹ thừa của $2$, $3$, $5$, $7$.\n\n**Bước 2.** Ở mỗi phân số, đặt thừa số chung của hai số hạng ở tử và ở mẫu ra ngoài ngoặc.\n\n**Bước 3.** Rút gọn từng phân số rồi trừ hai kết quả bằng cách quy đồng mẫu.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2^{12}.3^5-4^6.9^2}{\\left(2^2.3\\right)^6+8^4.3^5}=\\dfrac{2^{12}.3^5-2^{12}.3^4}{2^{12}.3^6+2^{12}.3^5}$\n\n$=\\dfrac{2^{12}.3^4.(3-1)}{2^{12}.3^5.(3+1)}=\\dfrac{2}{3.4}=\\dfrac{1}{6}$\n\n$\\dfrac{5^{10}.7^3-25^5.49^2}{(125.7)^3+5^9.14^3}=\\dfrac{5^{10}.7^3-5^{10}.7^4}{5^9.7^3+5^9.2^3.7^3}$\n\n$=\\dfrac{5^{10}.7^3.(1-7)}{5^9.7^3.(1+8)}=\\dfrac{5.(-6)}{9}=\\dfrac{-10}{3}$\n\n$A=\\dfrac{1}{6}-\\dfrac{-10}{3}=\\dfrac{1}{6}+\\dfrac{20}{6}$\n\n$=\\dfrac{21}{6}=\\dfrac{7}{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ"
+ },
+ {
+  "ma_cau": "T1070000001091",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $B=\\dfrac{155-\\dfrac{10}{7}-\\dfrac{5}{11}+\\dfrac{5}{23}}{403-\\dfrac{26}{7}-\\dfrac{13}{11}+\\dfrac{13}{23}}+\\dfrac{\\dfrac{3}{5}+\\dfrac{3}{13}-0,9}{\\dfrac{7}{91}+0,2-\\dfrac{3}{10}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ở mỗi phân số, tử và mẫu có các số hạng tỉ lệ với nhau nên đặt thừa số chung để rút gọn.\n\n**Bước 1.** Ở phân số thứ nhất, nhận ra tử bằng $5$ lần một biểu thức còn mẫu bằng $13$ lần đúng biểu thức đó.\n\n**Bước 2.** Ở phân số thứ hai, đặt thừa số $3$ ở tử và đưa $\\dfrac{7}{91}=\\dfrac{1}{13}$ ở mẫu.\n\n**Bước 3.** Rút gọn từng phân số rồi cộng hai kết quả.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{155-\\dfrac{10}{7}-\\dfrac{5}{11}+\\dfrac{5}{23}}{403-\\dfrac{26}{7}-\\dfrac{13}{11}+\\dfrac{13}{23}}=\\dfrac{5.\\left(31-\\dfrac{2}{7}-\\dfrac{1}{11}+\\dfrac{1}{23}\\right)}{13.\\left(31-\\dfrac{2}{7}-\\dfrac{1}{11}+\\dfrac{1}{23}\\right)}=\\dfrac{5}{13}$\n\n$\\dfrac{3}{5}+\\dfrac{3}{13}-0,9=3.\\left(\\dfrac{1}{5}+\\dfrac{1}{13}-0,3\\right)$\n\n$\\dfrac{7}{91}+0,2-\\dfrac{3}{10}=\\dfrac{1}{13}+\\dfrac{1}{5}-\\dfrac{3}{10}$\n\n$\\dfrac{\\dfrac{3}{5}+\\dfrac{3}{13}-0,9}{\\dfrac{7}{91}+0,2-\\dfrac{3}{10}}=\\dfrac{3.\\left(\\dfrac{1}{5}+\\dfrac{1}{13}-0,3\\right)}{\\dfrac{1}{13}+\\dfrac{1}{5}-0,3}=3$\n\n$B=\\dfrac{5}{13}+3=\\dfrac{5}{13}+\\dfrac{39}{13}=\\dfrac{44}{13}$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ"
+ },
+ {
+  "ma_cau": "T1070000001116",
+  "loai": "tu_luan",
+  "de": "Một ô tô xuất phát từ $A$ lúc đến $B$ mất $\\dfrac{5}{3}$ h với vận tốc $60$ km/h.\na) Tính quãng đường $AB$.\nb) Nếu vận tốc ô tô giảm đi $10$ km/h thì ô tô đi từ $A$ đến $B$ hết bao lâu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quãng đường bằng vận tốc nhân thời gian, thời gian bằng quãng đường chia vận tốc.\n\n**Bước 1.** Ý a) Nhân vận tốc $60$ km/h với thời gian $\\dfrac{5}{3}$ h để được quãng đường $AB$.\n\n**Bước 2.** Ý b) Tính vận tốc mới bằng cách lấy $60$ trừ $10$.\n\n**Bước 3.** Ý b) Chia quãng đường $AB$ cho vận tốc mới để được thời gian đi.\n\n**Phần 2. Trình bày**\n\na) Quãng đường $AB$ là:\n\n$60.\\dfrac{5}{3}=100$ (km)\n\nb) Vận tốc mới của ô tô là:\n\n$60-10=50$ (km/h)\n\nThời gian ô tô đi từ $A$ đến $B$ là:\n\n$100:50=2$ (giờ)\n\nVậy quãng đường $AB$ dài $100$ km và với vận tốc mới ô tô đi hết $2$ giờ.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1070000001125",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{n-6}{n-2}$ với $n$ là số nguyên.\na) Tìm điều kiện của $n$ để $A$ là phân số.\nb) Tìm $n$ để $A$ nhận giá trị là số nguyên âm lớn nhất.\nc) Tìm $n$ để $A$ nhận giá trị là số tự nhiên.\nd) Tìm giá trị lớn nhất và giá trị nhỏ nhất của $A$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $A=1-\\dfrac{4}{n-2}$ để mọi câu hỏi về giá trị của $A$ quy về ước của $4$ và độ lớn của $\\dfrac{4}{n-2}$.\n\n**Bước 1.** Ý a) Phân số cần mẫu khác $0$ nên tìm điều kiện của $n-2$.\n\n**Bước 2.** Tách $A=1-\\dfrac{4}{n-2}$, rồi ở ý b) c) để $A$ nguyên thì $n-2$ phải là ước của $4$.\n\n**Bước 3.** Lập bảng các ước của $4$, tính $A$ tương ứng rồi chọn giá trị nguyên âm lớn nhất (ý b) và giá trị tự nhiên (ý c).\n\n**Bước 4.** Ý d) So sánh $\\dfrac{4}{n-2}$ khi $n-2$ dương và khi $n-2$ âm để tìm giá trị lớn nhất, nhỏ nhất.\n\n**Phần 2. Trình bày**\n\na) $A$ là phân số khi $n-2\\ne0$, tức $n\\ne2$.\n\nTa có $A=\\dfrac{n-6}{n-2}=\\dfrac{(n-2)-4}{n-2}=1-\\dfrac{4}{n-2}$.\n\nb) Để $A$ nguyên thì $\\dfrac{4}{n-2}$ nguyên, tức $(n-2)\\in\\text{Ư}(4)=\\{\\pm1;\\pm2;\\pm4\\}$.\n\nTa có bảng:\n\n$n-2=1$ thì $n=3$, $A=-3$.\n\n$n-2=-1$ thì $n=1$, $A=5$.\n\n$n-2=2$ thì $n=4$, $A=-1$.\n\n$n-2=-2$ thì $n=0$, $A=3$.\n\n$n-2=4$ thì $n=6$, $A=0$.\n\n$n-2=-4$ thì $n=-2$, $A=2$.\n\nCác giá trị nguyên âm của $A$ là $-3$ và $-1$, lớn nhất là $-1$ khi $n=4$.\n\nVậy $n=4$.\n\nc) $A$ là số tự nhiên khi $A\\in\\{5;3;0;2\\}$, tức $n\\in\\{1;0;6;-2\\}$.\n\nVậy $n\\in\\{-2;0;1;6\\}$.\n\nd) Với $n-2>0$ thì $\\dfrac{4}{n-2}>0$ và $\\dfrac{4}{n-2}\\le4$ (vì $n-2\\ge1$), nên $A=1-\\dfrac{4}{n-2}\\ge1-4=-3$.\n\nVới $n-2<0$ thì $\\dfrac{4}{n-2}<0$ và $\\dfrac{4}{n-2}\\ge-4$ (vì $n-2\\le-1$), nên $A=1-\\dfrac{4}{n-2}\\le1+4=5$.\n\nVậy giá trị nhỏ nhất của $A$ là $-3$ khi $n=3$, giá trị lớn nhất của $A$ là $5$ khi $n=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1070000001127",
+  "loai": "tu_luan",
+  "de": "Cho bảng thống kê sau. Hãy vẽ biểu đồ hình quạt tròn thể hiện dữ liệu trên.\nLợi nhuận sản phẩm trên mỗi mặt hàng (doanh số): Xe đạp $30\\%$ · Xe máy điện $40\\%$ · Pin $25\\%$ · Phụ kiện đi kèm $5\\%$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả hình tròn ứng với $100\\%$ và $360^\\circ$, nên hình quạt $p\\%$ có góc ở tâm bằng $p.360^\\circ:100$.\n\n**Bước 1.** Kiểm tra tổng các phần trăm trong bảng có bằng $100\\%$ không.\n\n**Bước 2.** Tính góc ở tâm của từng hình quạt bằng phần trăm nhân $360^\\circ$.\n\n**Bước 3.** Vẽ đường tròn, chia thành các hình quạt theo góc vừa tính, ghi tên và phần trăm rồi tô màu.\n\n**Phần 2. Trình bày**\n\nTổng các tỉ lệ: $30\\%+40\\%+25\\%+5\\%=100\\%$.\n\nGóc ở tâm của hình quạt xe đạp: $30\\%.360^\\circ=108^\\circ$.\n\nGóc ở tâm của hình quạt xe máy điện: $40\\%.360^\\circ=144^\\circ$.\n\nGóc ở tâm của hình quạt pin: $25\\%.360^\\circ=90^\\circ$.\n\nGóc ở tâm của hình quạt phụ kiện đi kèm: $5\\%.360^\\circ=18^\\circ$.\n\nCách vẽ: vẽ đường tròn tâm $O$, vẽ một bán kính rồi dùng thước đo độ lần lượt vẽ các góc $108^\\circ$, $144^\\circ$, $90^\\circ$, $18^\\circ$ nối tiếp nhau; ghi tên mặt hàng và tỉ lệ vào từng hình quạt, tô màu khác nhau và đặt tên biểu đồ.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1070000001128",
+  "loai": "tu_luan",
+  "de": "Xếp loại học lực năm học $2022-2023$ của học sinh khối $7$ trường THCS A được thống kê trong bảng dưới đây. Hãy vẽ biểu đồ hình quạt tròn biểu diễn số liệu này.\nXếp loại học lực (số học sinh): Hoàn thành xuất sắc $50$ · Hoàn thành tốt $288$ · Hoàn thành $52$ · Chưa hoàn thành $10$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi số học sinh thành phần trăm của tổng số rồi tính góc ở tâm của từng hình quạt.\n\n**Bước 1.** Cộng số học sinh các loại để được tổng số học sinh khối $7$.\n\n**Bước 2.** Tính tỉ lệ phần trăm của từng loại bằng số học sinh chia tổng số.\n\n**Bước 3.** Tính góc ở tâm của từng hình quạt rồi vẽ biểu đồ và ghi chú thích.\n\n**Phần 2. Trình bày**\n\nTổng số học sinh khối $7$ là: $50+288+52+10=400$ (học sinh).\n\nHoàn thành xuất sắc: $\\dfrac{50}{400}=12,5\\%$, góc ở tâm $12,5\\%.360^\\circ=45^\\circ$.\n\nHoàn thành tốt: $\\dfrac{288}{400}=72\\%$, góc ở tâm $72\\%.360^\\circ=259,2^\\circ$.\n\nHoàn thành: $\\dfrac{52}{400}=13\\%$, góc ở tâm $13\\%.360^\\circ=46,8^\\circ$.\n\nChưa hoàn thành: $\\dfrac{10}{400}=2,5\\%$, góc ở tâm $2,5\\%.360^\\circ=9^\\circ$.\n\nKiểm tra: $12,5\\%+72\\%+13\\%+2,5\\%=100\\%$ và $45^\\circ+259,2^\\circ+46,8^\\circ+9^\\circ=360^\\circ$.\n\nCách vẽ: vẽ đường tròn, dùng thước đo độ vẽ lần lượt các hình quạt có góc ở tâm $45^\\circ$, $259,2^\\circ$, $46,8^\\circ$, $9^\\circ$; ghi tên xếp loại và tỉ lệ, tô màu khác nhau và đặt tên biểu đồ.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1070000001129",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ đoạn thẳng \"Nhiệt độ trung bình tháng ở Hà Nội\" (trục ngang: tháng $1$ đến tháng $12$; trục dọc: nhiệt độ ($^\\circ C$)). Nhiệt độ các tháng $1$ đến $12$ lần lượt là $17$; $17$; $20$; $24$; $27$; $28$; $29$; $28$; $27$; $25$; $21$; $18$.\na) Lập bảng thống kê thể hiện biểu đồ trên.\nb) Tháng nào trong năm có nhiệt độ trung bình cao nhất? thấp nhất? là bao nhiêu độ?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi điểm trên biểu đồ đoạn thẳng cho nhiệt độ của một tháng, nên đọc lần lượt các số ghi trên điểm rồi lập bảng và so sánh.\n\n**Bước 1.** Ý a) Đọc nhiệt độ ghi tại điểm ứng với từng tháng từ $1$ đến $12$.\n\n**Bước 2.** Ý a) Lập bảng hai hàng gồm tháng và nhiệt độ tương ứng.\n\n**Bước 3.** Ý b) Tìm số lớn nhất và nhỏ nhất trong dãy nhiệt độ rồi chỉ ra tháng tương ứng.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê nhiệt độ trung bình tháng ở Hà Nội:\n\n| Tháng | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |\n| Nhiệt độ ($^\\circ C$) | 17 | 17 | 20 | 24 | 27 | 28 | 29 | 28 | 27 | 25 | 21 | 18 |\n\nb) Nhiệt độ cao nhất là $29^\\circ C$, ở tháng $7$.\n\nNhiệt độ thấp nhất là $17^\\circ C$, ở tháng $1$ và tháng $2$.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1070000001130",
+  "loai": "tu_luan",
+  "de": "Vẽ biểu đồ đoạn thẳng biểu diễn dữ liệu của bảng thống kê sau.\nThời gian giải một bài toán của $10$ em học sinh tổ $1$ lớp $7A$: thời gian $5$ phút có $1$ học sinh · $7$ phút có $2$ học sinh · $12$ phút có $5$ học sinh · $14$ phút có $2$ học sinh.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu đồ đoạn thẳng gồm các điểm (thời gian; số học sinh) được nối bằng các đoạn thẳng liên tiếp.\n\n**Bước 1.** Chọn hai trục: trục ngang ghi thời gian (phút), trục dọc ghi số học sinh, và chọn đơn vị chia.\n\n**Bước 2.** Xác định bốn điểm ứng với bốn cặp dữ liệu trong bảng.\n\n**Bước 3.** Nối các điểm theo thứ tự thời gian tăng dần rồi ghi số liệu và tên biểu đồ.\n\n**Phần 2. Trình bày**\n\nCác điểm cần vẽ: $(5;1)$, $(7;2)$, $(12;5)$, $(14;2)$.\n\nCách vẽ: vẽ trục ngang ghi thời gian (phút) với các vạch $5$; $7$; $12$; $14$, vẽ trục dọc ghi số học sinh với các vạch $0$ đến $5$; chấm bốn điểm trên rồi nối $(5;1)$ với $(7;2)$, nối $(7;2)$ với $(12;5)$, nối $(12;5)$ với $(14;2)$; ghi số liệu cạnh các điểm và đặt tên biểu đồ \"Thời gian giải một bài toán của $10$ em học sinh tổ $1$ lớp $7A$\".",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1070000001133",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân $-0,375$ được viết dưới dạng phân số tối giản là",
+  "lua_chon": [
+   "$\\dfrac{-375}{1000}$.",
+   "$\\dfrac{-3}{8}$.",
+   "$\\dfrac{-71}{200}$.",
+   "$\\dfrac{-125}{1273}$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân thành phân số thập phân rồi rút gọn tới tối giản.\n\n**Bước 1.** Viết $-0,375$ thành phân số có mẫu là $1000$ vì có ba chữ số thập phân.\n\n**Bước 2.** Tìm ước chung lớn nhất của tử và mẫu để rút gọn.\n\n**Bước 3.** Chọn phương án là phân số đã tối giản, không còn ước chung khác $1$.\n\n**Phần 2. Trình bày**\n\n$-0,375=\\dfrac{-375}{1000}=\\dfrac{-375:125}{1000:125}=\\dfrac{-3}{8}$.\n\nPhân số $\\dfrac{-3}{8}$ tối giản.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001214",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x+2x+3x+\\ldots+2011x=2011.2012$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $x$ làm thừa số chung, tổng $1+2+\\ldots+2011$ tính theo công thức tổng các số tự nhiên liên tiếp.\n\n**Bước 1.** Đặt $x$ ra ngoài ngoặc ở vế trái.\n\n**Bước 2.** Tính tổng $1+2+\\ldots+2011$ bằng cách ghép cặp đầu cuối.\n\n**Bước 3.** Chia hai vế cho tổng đó để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x.(1+2+3+\\ldots+2011)=2011.2012$\n\n$1+2+\\ldots+2011=\\dfrac{2011.2012}{2}$ (có $2011$ số, ghép cặp đầu cuối).\n\n$x.\\dfrac{2011.2012}{2}=2011.2012$\n\n$x=2$.\n\nVậy $x=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001217",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $\\left|x+\\dfrac{1}{101}\\right|+\\left|x+\\dfrac{2}{101}\\right|+\\left|x+\\dfrac{3}{101}\\right|+\\ldots+\\left|x+\\dfrac{100}{101}\\right|=101x$",
+  "dap_an": "50",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái không âm nên $101x\\ge0$, từ đó mọi biểu thức trong dấu giá trị tuyệt đối đều dương và bỏ được dấu.\n\n**Bước 1.** Nhận ra vế trái là tổng các giá trị tuyệt đối nên $\\ge0$, suy ra $x\\ge0$.\n\n**Bước 2.** Với $x\\ge0$ mọi số trong dấu giá trị tuyệt đối đều dương, bỏ dấu và cộng các số hạng.\n\n**Bước 3.** Tính tổng $1+2+\\ldots+100$ rồi giải phương trình tìm $x$.\n\n**Phần 2. Trình bày**\n\nVế trái $\\ge0$ nên $101x\\ge0$, suy ra $x\\ge0$.\n\nKhi đó $x+\\dfrac{k}{101}>0$ với $k=1;2;\\ldots;100$ nên $\\left|x+\\dfrac{k}{101}\\right|=x+\\dfrac{k}{101}$.\n\nVế trái $=100x+\\dfrac{1+2+\\ldots+100}{101}=100x+\\dfrac{5050}{101}=100x+50$.\n\n$100x+50=101x$\n\n$x=50$ (thoả $x\\ge0$).\n\nVậy $x=50$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001218",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\left|x-1\\right|+\\left|x-3\\right|=2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lập bảng xét dấu hai biểu thức $x-1$ và $x-3$ để chia thành ba khoảng của $x$ rồi bỏ dấu giá trị tuyệt đối.\n\n**Bước 1.** Tìm hai mốc $x=1$ và $x=3$ chia trục số thành ba khoảng.\n\n**Bước 2.** Trong mỗi khoảng, bỏ dấu giá trị tuyệt đối theo dấu của từng biểu thức.\n\n**Bước 3.** Giải phương trình ở mỗi khoảng và đối chiếu nghiệm với khoảng đang xét.\n\n**Phần 2. Trình bày**\n\nTH1: $x<1$ thì $\\left|x-1\\right|=1-x$, $\\left|x-3\\right|=3-x$, ta có $4-2x=2$ nên $x=1$ (không thoả $x<1$).\n\nTH2: $1\\le x\\le3$ thì $\\left|x-1\\right|=x-1$, $\\left|x-3\\right|=3-x$, ta có $\\left(x-1\\right)+\\left(3-x\\right)=2$ luôn đúng.\n\nTH3: $x>3$ thì $\\left|x-1\\right|=x-1$, $\\left|x-3\\right|=x-3$, ta có $2x-4=2$ nên $x=3$ (không thoả $x>3$).\n\nVậy mọi số $x$ thoả mãn $1\\le x\\le3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001219",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\left|2x-1\\right|+\\left|2x+1\\right|=2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai mốc đổi dấu là $x=\\dfrac{1}{2}$ và $x=-\\dfrac{1}{2}$, chia trục số thành ba khoảng để bỏ dấu giá trị tuyệt đối.\n\n**Bước 1.** Tìm mốc đổi dấu của $2x-1$ và $2x+1$.\n\n**Bước 2.** Trong mỗi khoảng, bỏ dấu giá trị tuyệt đối theo dấu của từng biểu thức.\n\n**Bước 3.** Giải phương trình ở mỗi khoảng và đối chiếu nghiệm với khoảng đang xét.\n\n**Phần 2. Trình bày**\n\nTH1: $x<-\\dfrac{1}{2}$ thì $\\left|2x-1\\right|=1-2x$, $\\left|2x+1\\right|=-2x-1$, ta có $-4x=2$ nên $x=-\\dfrac{1}{2}$ (không thoả $x<-\\dfrac{1}{2}$).\n\nTH2: $-\\dfrac{1}{2}\\le x\\le\\dfrac{1}{2}$ thì $\\left|2x-1\\right|=1-2x$, $\\left|2x+1\\right|=2x+1$, ta có $\\left(1-2x\\right)+\\left(2x+1\\right)=2$ luôn đúng.\n\nTH3: $x>\\dfrac{1}{2}$ thì $\\left|2x-1\\right|=2x-1$, $\\left|2x+1\\right|=2x+1$, ta có $4x=2$ nên $x=\\dfrac{1}{2}$ (không thoả $x>\\dfrac{1}{2}$).\n\nVậy mọi số $x$ thoả mãn $-\\dfrac{1}{2}\\le x\\le\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001291",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các số tự nhiên $n<100$ sao cho phân số $M=\\dfrac{8}{n+1}$ là phân số tối giản và có thể viết được dưới dạng số thập phân hữu hạn.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân số tối giản viết được thành số thập phân hữu hạn khi và chỉ khi mẫu số chỉ có ước nguyên tố là $2$ và $5$.\n\n**Bước 1.** Phân số $\\dfrac{8}{n+1}$ tối giản nên $n+1$ không có ước chung nào khác $1$ với $8$, tức $n+1$ là số lẻ.\n\n**Bước 2.** Mẫu số lẻ mà chỉ chứa ước nguyên tố $2$ và $5$ thì chỉ còn thừa số $5$, nên $n+1$ là luỹ thừa của $5$.\n\n**Bước 3.** Liệt kê các luỹ thừa của $5$ không vượt quá $100$ rồi suy ra $n$.\n\n**Phần 2. Trình bày**\n\nVì $M$ tối giản nên $n+1$ và $8$ không có ước chung lớn hơn $1$, mà $8=2^3$ nên $n+1$ là số lẻ.\n\nVì $M$ viết được dưới dạng số thập phân hữu hạn nên mẫu $n+1$ chỉ có ước nguyên tố là $2$ hoặc $5$.\n\nMà $n+1$ lẻ nên $n+1$ chỉ có ước nguyên tố là $5$, tức $n+1=5^k$ ($k\\in\\mathbb{N}$).\n\nVì $n<100$ nên $1\\le n+1\\le100$, do đó $n+1\\in\\{1;5;25\\}$ (vì $5^3=125>100$).\n\nSuy ra $n\\in\\{0;4;24\\}$.\n\nVậy $n\\in\\{0;4;24\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001297",
+  "loai": "tu_luan",
+  "de": "Cho các số thực $a,b,c$ thỏa mãn $abc=1$.\nTính giá trị biểu thức $\\dfrac{1}{ab+a+1}+\\dfrac{1}{bc+b+1}+\\dfrac{1}{ca+c+1}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân tử và mẫu của phân số thứ hai với $a$, phân số thứ ba với $ab$ để cả ba phân số có cùng mẫu $ab+a+1$.\n\n**Bước 1.** Dùng $abc=1$ để biến đổi phân số thứ hai: nhân tử và mẫu với $a$.\n\n**Bước 2.** Làm tương tự cho phân số thứ ba bằng cách nhân tử và mẫu với $ab$.\n\n**Bước 3.** Cộng ba phân số cùng mẫu rồi rút gọn.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{1}{bc+b+1}=\\dfrac{a}{abc+ab+a}=\\dfrac{a}{1+ab+a}$ (vì $abc=1$)\n\n$\\dfrac{1}{ca+c+1}=\\dfrac{ab}{ab.ca+ab.c+ab}=\\dfrac{ab}{a.abc+abc+ab}=\\dfrac{ab}{a+1+ab}$ (vì $abc=1$)\n\nDo đó biểu thức bằng $\\dfrac{1}{ab+a+1}+\\dfrac{a}{ab+a+1}+\\dfrac{ab}{ab+a+1}=\\dfrac{1+a+ab}{ab+a+1}=1$.\n\nVậy giá trị biểu thức bằng $1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001298",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số thực $a,b,c$ thỏa mãn $a+b+c=2024$ và $\\dfrac{1}{a+b}+\\dfrac{1}{b+c}+\\dfrac{1}{c+a}=\\dfrac{1}{4}$.\nTính giá trị biểu thức $S=\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}$.",
+  "dap_an": "503",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay $a=2024-(b+c)$ để mỗi phân số tách thành một số trừ đi $1$, rồi dùng tổng các nghịch đảo đã cho.\n\n**Bước 1.** Từ $a+b+c=2024$ viết $a=2024-(b+c)$ rồi tách phân số thứ nhất.\n\n**Bước 2.** Làm tương tự với hai phân số còn lại.\n\n**Bước 3.** Đặt $2024$ làm thừa số chung và thay tổng ba nghịch đảo đã cho.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{a}{b+c}=\\dfrac{2024-(b+c)}{b+c}=\\dfrac{2024}{b+c}-1$\n\nTương tự $\\dfrac{b}{c+a}=\\dfrac{2024}{c+a}-1$ và $\\dfrac{c}{a+b}=\\dfrac{2024}{a+b}-1$.\n\n$S=2024.\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)-3$\n\n$=2024.\\dfrac{1}{4}-3=506-3=503$\n\nVậy $S=503$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001299",
+  "loai": "tu_luan",
+  "de": "Cho các số thực $a,b,c$ thỏa mãn $\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}=1$.\nChứng minh rằng $\\dfrac{a^2}{b+c}+\\dfrac{b^2}{c+a}+\\dfrac{c^2}{a+b}=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế của điều kiện với $a+b+c$, vì $a(a+b+c)=a(b+c)+a^2$ nên tách được $\\dfrac{a^2}{b+c}$.\n\n**Bước 1.** Nhân cả hai vế của điều kiện đã cho với $a+b+c$.\n\n**Bước 2.** Tách từng số hạng thành $a+\\dfrac{a^2}{b+c}$ và các số hạng tương tự.\n\n**Bước 3.** Gom lại để thấy tổng cần chứng minh bằng $0$.\n\n**Phần 2. Trình bày**\n\nNhân hai vế của điều kiện với $a+b+c$:\n\n$(a+b+c).\\dfrac{a}{b+c}+(a+b+c).\\dfrac{b}{c+a}+(a+b+c).\\dfrac{c}{a+b}=a+b+c$\n\nTa có $(a+b+c).\\dfrac{a}{b+c}=\\dfrac{a(b+c)+a^2}{b+c}=a+\\dfrac{a^2}{b+c}$, tương tự cho hai số hạng còn lại.\n\nDo đó $(a+b+c)+\\dfrac{a^2}{b+c}+\\dfrac{b^2}{c+a}+\\dfrac{c^2}{a+b}=a+b+c$\n\nSuy ra $\\dfrac{a^2}{b+c}+\\dfrac{b^2}{c+a}+\\dfrac{c^2}{a+b}=0$ (điều phải chứng minh).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001356",
+  "loai": "tu_luan",
+  "de": "Tính hợp lí (nếu có thể): $15.\\left(\\dfrac{-1}{5}\\right)^2+\\dfrac{1}{5}-2\\left(\\dfrac{-1}{2}\\right)^3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính luỹ thừa trước, sau đó nhân, rồi cộng trừ.\n\n**Bước 1.** Tính hai luỹ thừa: số mũ chẵn cho kết quả dương, số mũ lẻ giữ dấu âm.\n\n**Bước 2.** Thực hiện các phép nhân $15.\\dfrac{1}{25}$ và $2.\\dfrac{-1}{8}$.\n\n**Bước 3.** Cộng trừ các phân số, quy đồng về cùng mẫu dương rồi rút gọn.\n\n**Phần 2. Trình bày**\n\n$15.\\left(\\dfrac{-1}{5}\\right)^2+\\dfrac{1}{5}-2\\left(\\dfrac{-1}{2}\\right)^3$\n\n$=15.\\dfrac{1}{25}+\\dfrac{1}{5}-2.\\dfrac{-1}{8}$\n\n$=\\dfrac{3}{5}+\\dfrac{1}{5}+\\dfrac{1}{4}$\n\n$=\\dfrac{4}{5}+\\dfrac{1}{4}$\n\n$=\\dfrac{16}{20}+\\dfrac{5}{20}$\n\n$=\\dfrac{21}{20}$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thăng Long"
+ },
+ {
+  "ma_cau": "T1070000001371",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của các biểu thức sau:\na) $A=\\left|2x-3\\right|+2022$\nb) $B=\\left|x+5\\right|+\\left|x-7\\right|$\nc) $B=\\sqrt{3x+8,4}+(y-2)^2-14,2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị tuyệt đối, căn bậc hai và bình phương đều không âm nên biểu thức không nhỏ hơn phần hằng số còn lại.\n\n**Bước 1.** Ý a và c: đánh giá từng đại lượng không âm rồi cộng hằng số, tìm $x$, $y$ để dấu bằng xảy ra.\n\n**Bước 2.** Ý b: viết $\\left|x-7\\right|=\\left|7-x\\right|$ rồi cộng hai bất đẳng thức $\\left|a\\right|\\ge a$ để hai biến $x$ triệt tiêu.\n\n**Bước 3.** Tìm điều kiện để mọi dấu bằng cùng xảy ra rồi kết luận giá trị nhỏ nhất.\n\n**Phần 2. Trình bày**\n\na) Vì $\\left|2x-3\\right|\\ge0$ nên $A=\\left|2x-3\\right|+2022\\ge2022$.\nDấu \"$=$\" xảy ra khi $2x-3=0$, tức là $x=\\dfrac{3}{2}$.\nVậy giá trị nhỏ nhất của $A$ là $2022$ khi $x=\\dfrac{3}{2}$.\n\nb) Ta có $\\left|x+5\\right|\\ge x+5$ và $\\left|x-7\\right|=\\left|7-x\\right|\\ge7-x$.\nCộng hai bất đẳng thức:\n$B=\\left|x+5\\right|+\\left|7-x\\right|\\ge(x+5)+(7-x)=12$.\nDấu \"$=$\" xảy ra khi $x+5\\ge0$ và $7-x\\ge0$, tức là $-5\\le x\\le7$.\nVậy giá trị nhỏ nhất của $B$ là $12$ khi $-5\\le x\\le7$.\n\nc) Vì $\\sqrt{3x+8,4}\\ge0$ và $(y-2)^2\\ge0$ nên $B\\ge0+0-14,2=-14,2$.\nDấu \"$=$\" xảy ra khi $3x+8,4=0$ và $y-2=0$, tức là $x=-2,8$ và $y=2$.\nVậy giá trị nhỏ nhất của $B$ là $-14,2$ khi $x=-2,8$ và $y=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thăng Long"
+ },
+ {
+  "ma_cau": "T1070000001412",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $2^{-1}+\\left(5^2\\right)^3.5^{-6}+4^{-3}.32-2\\left(-3\\right)^2.\\dfrac{1}{9}$",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** luỹ thừa số mũ âm là nghịch đảo của luỹ thừa số mũ dương, rồi tính luỹ thừa trước nhân chia trước cộng trừ.\n\n**Bước 1.** Đổi các luỹ thừa số mũ âm thành phân số và rút gọn $\\left(5^2\\right)^3=5^6$.\n\n**Bước 2.** Tính từng tích $5^6.5^{-6}$, $4^{-3}.32$ và $2.9.\\dfrac{1}{9}$ trước khi làm các phép tính còn lại.\n\n**Bước 3.** Cộng trừ các kết quả vừa tính, làm từ trái sang phải.\n\n**Phần 2. Trình bày**\n\n$2^{-1}+\\left(5^2\\right)^3.5^{-6}+4^{-3}.32-2\\left(-3\\right)^2.\\dfrac{1}{9}$\n\n$=\\dfrac{1}{2^1}+5^6.\\dfrac{1}{5^6}+\\dfrac{1}{4^3}.32-2.9.\\dfrac{1}{9}$\n\n$=\\dfrac{1}{2}+1+\\dfrac{1}{64}.32-2$\n\n$=\\dfrac{1}{2}+1+\\dfrac{1}{2}-2$\n\n$=0$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001435",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $\\left[(0,1)^2\\right]^0+\\left[\\left(\\dfrac{1}{7}\\right)^{-1}\\right]^2.\\dfrac{1}{49}\\left[\\left(2^2\\right)^3:2^5\\right]$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $\\left(\\dfrac{1}{7}\\right)^{-1}=7$ và luỹ thừa của luỹ thừa thì nhân hai số mũ.\n\n**Bước 1.** Tính $\\left[(0,1)^2\\right]^0=1$ và $\\left(\\dfrac{1}{7}\\right)^{-1}=7$ trước khi làm các phép tính còn lại.\n\n**Bước 2.** Tính $\\left(2^2\\right)^3:2^5=2^6:2^5$ bằng quy tắc chia luỹ thừa cùng cơ số.\n\n**Bước 3.** Nhân các kết quả rồi cộng với $1$.\n\n**Phần 2. Trình bày**\n\n$\\left[(0,1)^2\\right]^0+\\left[\\left(\\dfrac{1}{7}\\right)^{-1}\\right]^2.\\dfrac{1}{49}\\left[\\left(2^2\\right)^3:2^5\\right]$\n\n$=1+\\left(1:\\dfrac{1}{7}\\right)^2.\\dfrac{1}{49}.\\left(2^6:2^5\\right)$\n\n$=1+7^2.\\dfrac{1}{49}.\\left(2^6:2^5\\right)$\n\n$=1+49.\\dfrac{1}{49}.2$\n\n$=1+2=3$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001437",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách hợp lí: $1\\dfrac{5}{13}-1,(6)-\\left(1\\dfrac{4}{9}+\\dfrac{18}{13}-\\dfrac{5}{3}\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $1,(6)=\\dfrac{5}{3}$ nên sau khi phá ngoặc các số hạng $\\dfrac{18}{13}$ và $\\dfrac{5}{3}$ triệt tiêu.\n\n**Bước 1.** Đổi số thập phân tuần hoàn $1,(6)$ ra phân số.\n\n**Bước 2.** Đổi hỗn số ra phân số và phá ngoặc bằng cách đổi dấu.\n\n**Bước 3.** Nhóm các cặp số đối nhau để triệt tiêu.\n\n**Phần 2. Trình bày**\n\nĐặt $a=1,(6)$ thì $10a=16,(6)$ nên $10a-a=15$, suy ra $a=\\dfrac{15}{9}=\\dfrac{5}{3}$.\n\n$1\\dfrac{5}{13}-1,(6)-\\left(1\\dfrac{4}{9}+\\dfrac{18}{13}-\\dfrac{5}{3}\\right)$\n\n$=\\dfrac{18}{13}-\\dfrac{5}{3}-\\dfrac{13}{9}-\\dfrac{18}{13}+\\dfrac{5}{3}$\n\n$=\\left(\\dfrac{18}{13}-\\dfrac{18}{13}\\right)+\\left(-\\dfrac{5}{3}+\\dfrac{5}{3}\\right)-\\dfrac{13}{9}$\n\n$=\\dfrac{-13}{9}$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001441",
+  "loai": "tra_loi_ngan",
+  "de": "Tính bằng cách hợp lí: $\\left(\\dfrac{1}{2021}+\\dfrac{9}{2023}+\\dfrac{-2}{2024}\\right)\\left(\\dfrac{1}{3}-\\dfrac{1}{4}-\\dfrac{1}{12}\\right)$",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** không cần tính ngoặc thứ nhất vì ngoặc thứ hai bằng $0$, mà tích có một thừa số $0$ thì bằng $0$.\n\n**Bước 1.** Quy đồng mẫu $12$ để tính ngoặc thứ hai.\n\n**Bước 2.** Nhận ra ngoặc thứ hai bằng $0$.\n\n**Bước 3.** Nhân thừa số còn lại với giá trị của ngoặc thứ hai để kết luận.\n\n**Phần 2. Trình bày**\n\nTa có: $\\dfrac{1}{3}-\\dfrac{1}{4}-\\dfrac{1}{12}=\\dfrac{4}{12}-\\dfrac{3}{12}-\\dfrac{1}{12}=0$\n\nNên $\\left(\\dfrac{1}{2021}+\\dfrac{9}{2023}+\\dfrac{-2}{2024}\\right).0=0$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001469",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $\\left(\\dfrac{2}{5}\\right)^x=\\left(2.\\sqrt{\\dfrac{1}{25}}\\right)^{2x+1}$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính $2.\\sqrt{\\dfrac{1}{25}}=\\dfrac{2}{5}$ để hai vế có cùng cơ số rồi so sánh số mũ.\n\n**Bước 1.** Khai căn $\\sqrt{\\dfrac{1}{25}}=\\dfrac{1}{5}$ và tính cơ số vế phải.\n\n**Bước 2.** Hai luỹ thừa cùng cơ số $\\dfrac{2}{5}$ bằng nhau nên số mũ bằng nhau.\n\n**Bước 3.** Giải phương trình $x=2x+1$ bằng quy tắc chuyển vế.\n\n**Phần 2. Trình bày**\n\n$\\left(\\dfrac{2}{5}\\right)^x=\\left(2.\\dfrac{1}{5}\\right)^{2x+1}=\\left(\\dfrac{2}{5}\\right)^{2x+1}$\n\n$x=2x+1$\n\n$x=-1$\n\nVậy $x=-1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001484",
+  "loai": "tu_luan",
+  "de": "Biểu đồ doanh thu một số dòng sản phẩm của một cửa hàng điện máy trong một tháng được cho bởi bảng sau:\nCác loại sản phẩm: Tivi, Laptop, Máy giặt, Tủ lạnh\nDoanh số (triệu đồng): $60$, $90$, $45$, $30$\nVẽ biểu đồ hình quạt tròn thể hiện bảng số liệu trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn vẽ biểu đồ hình quạt tròn phải đổi từng doanh số thành tỉ lệ phần trăm của tổng, rồi thành số đo cung.\n\n**Bước 1.** Tính tổng doanh số của bốn sản phẩm.\n\n**Bước 2.** Tính tỉ lệ phần trăm của từng loại bằng doanh số chia tổng.\n\n**Bước 3.** Tính số đo góc ở tâm của mỗi hình quạt rồi mô tả cách vẽ.\n\n**Phần 2. Trình bày**\n\nTổng doanh số là: $60+90+45+30=225$ (triệu đồng).\n\nTỉ lệ của Tivi: $\\dfrac{60}{225}.100\\%\\approx26,7\\%$\n\nTỉ lệ của Laptop: $\\dfrac{90}{225}.100\\%=40\\%$\n\nTỉ lệ của Máy giặt: $\\dfrac{45}{225}.100\\%=20\\%$\n\nTỉ lệ của Tủ lạnh: $\\dfrac{30}{225}.100\\%\\approx13,3\\%$\n\nSố đo cung của mỗi hình quạt: Tivi $\\dfrac{60}{225}.360^\\circ=96^\\circ$; Laptop $\\dfrac{90}{225}.360^\\circ=144^\\circ$; Máy giặt $\\dfrac{45}{225}.360^\\circ=72^\\circ$; Tủ lạnh $\\dfrac{30}{225}.360^\\circ=48^\\circ$.\n\nVẽ hình tròn rồi chia thành $4$ hình quạt có góc ở tâm $96^\\circ$, $144^\\circ$, $72^\\circ$, $48^\\circ$; ghi tên và tỉ lệ phần trăm vào từng hình quạt, đặt tên cho biểu đồ.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001485",
+  "loai": "tu_luan",
+  "de": "Học sinh khối 7 của một trường THCS có $240$ học sinh đăng ký thực đơn ăn sáng gồm $4$ món: Bánh mì, Phở, Bún, Xôi.\nSố học sinh chọn Bánh mì là $20\\%$.\nSố học sinh chọn Phở là $25\\%$.\nSố học sinh chọn Bún gấp đôi số học sinh chọn Xôi.\nTính:\n1. Tỉ số phần trăm số học sinh chọn Bún và Xôi.\n2. Lập bảng số liệu số học sinh chọn từng món ăn sáng (đơn vị: học sinh).\n3. Vẽ biểu đồ hình quạt tròn thể hiện số liệu trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng bốn tỉ lệ phần trăm là $100\\%$ nên tìm được phần của Bún và Xôi cộng lại, rồi chia theo tỉ lệ $2:1$.\n\n**Bước 1.** Lấy $100\\%$ trừ tỉ lệ Bánh mì và Phở để có tỉ lệ chung của Bún và Xôi.\n\n**Bước 2.** Tính số học sinh từng món từ phần trăm, rồi chia số học sinh Bún và Xôi theo quan hệ Bún gấp đôi Xôi.\n\n**Bước 3.** Lập bảng và tính số đo cung để vẽ biểu đồ quạt.\n\n**Phần 2. Trình bày**\n\n1) Tỉ số phần trăm số học sinh chọn Bún và Xôi là: $100\\%-20\\%-25\\%=55\\%$.\n\n2) Số học sinh chọn Bánh mì: $240.20\\%=48$ (học sinh).\n\nSố học sinh chọn Phở: $240.25\\%=60$ (học sinh).\n\nSố học sinh chọn Bún và Xôi: $240.55\\%=132$ (học sinh).\n\nVì số học sinh chọn Bún gấp đôi số học sinh chọn Xôi nên số học sinh chọn Xôi là $132:3=44$ và số học sinh chọn Bún là $44.2=88$.\n\nBảng số liệu: Bánh mì $48$; Phở $60$; Bún $88$; Xôi $44$ (tổng $240$ học sinh).\n\n3) Tỉ lệ: Bánh mì $20\\%$; Phở $25\\%$; Bún $\\dfrac{88}{240}.100\\%\\approx36,7\\%$; Xôi $\\dfrac{44}{240}.100\\%\\approx18,3\\%$.\n\nGóc ở tâm: Bánh mì $72^\\circ$; Phở $90^\\circ$; Bún $132^\\circ$; Xôi $66^\\circ$ (tổng $360^\\circ$).\n\nVẽ hình tròn rồi chia thành $4$ hình quạt có góc ở tâm như trên, ghi tên món và tỉ lệ phần trăm vào từng hình quạt.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001486",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê sau cho biết nhiệt độ trung bình tháng ở Đà Nẵng.\nTháng: $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$, $9$, $10$, $11$, $12$\nNhiệt độ ($^\\circ C$): $22$, $23$, $25$, $28$, $30$, $32$, $33$, $33$, $31$, $28$, $26$, $24$\n– Vẽ biểu đồ đoạn thẳng biểu diễn bảng thống kê trên.\n– Tháng nào có nhiệt độ trung bình cao nhất?\n– Nhiệt độ trung bình tháng cao nhất hơn tháng thấp nhất bao nhiêu độ?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu đồ đoạn thẳng có trục ngang là tháng, trục dọc là nhiệt độ, nối các điểm liên tiếp bằng đoạn thẳng.\n\n**Bước 1.** Xác định trục ngang, trục dọc và chọn đơn vị chia hợp lí cho nhiệt độ.\n\n**Bước 2.** Đánh dấu từng điểm (tháng, nhiệt độ) rồi nối các điểm liên tiếp.\n\n**Bước 3.** Đọc bảng để tìm nhiệt độ lớn nhất, nhỏ nhất rồi tính hiệu.\n\n**Phần 2. Trình bày**\n\nCách vẽ: vẽ trục ngang ghi các tháng $1$ đến $12$, trục dọc ghi nhiệt độ ($^\\circ C$) từ $20$ đến $35$; đánh dấu các điểm $(1;22)$, $(2;23)$, $(3;25)$, $(4;28)$, $(5;30)$, $(6;32)$, $(7;33)$, $(8;33)$, $(9;31)$, $(10;28)$, $(11;26)$, $(12;24)$ rồi nối các điểm liên tiếp bằng đoạn thẳng, ghi tên biểu đồ.\n\nNhiệt độ trung bình cao nhất là $33^\\circ C$ ở tháng $7$ và tháng $8$.\n\nNhiệt độ trung bình thấp nhất là $22^\\circ C$ ở tháng $1$.\n\nNhiệt độ cao nhất hơn nhiệt độ thấp nhất là: $33-22=11$ ($^\\circ C$).\n\nVậy tháng $7$ và tháng $8$ có nhiệt độ cao nhất, hơn tháng thấp nhất $11^\\circ C$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001487",
+  "loai": "tu_luan",
+  "de": "Vẽ biểu đồ đoạn thẳng biểu diễn dữ liệu sau và trả lời câu hỏi.\nSố học sinh đạt điểm giỏi môn Toán của lớp 7B trong học kì I:\nTháng: $9$, $10$, $11$, $12$\nSố học sinh: $5$, $10$, $14$, $12$\n– Xác định tên biểu đồ, các trục, đơn vị.\n– Tháng nào số học sinh đạt điểm giỏi tăng mạnh nhất?\n– Nhận xét xu hướng học tập môn Toán của lớp 7B trong học kì I.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn biết tháng nào tăng mạnh nhất phải tính mức thay đổi giữa hai tháng liên tiếp rồi so sánh.\n\n**Bước 1.** Đặt tên biểu đồ, xác định trục ngang là tháng và trục dọc là số học sinh.\n\n**Bước 2.** Tính mức tăng của số học sinh giữa các tháng liên tiếp.\n\n**Bước 3.** Dựa vào các mức thay đổi để nhận xét xu hướng.\n\n**Phần 2. Trình bày**\n\nTên biểu đồ: Số học sinh đạt điểm giỏi môn Toán của lớp 7B trong học kì I. Trục ngang: tháng ($9$, $10$, $11$, $12$). Trục dọc: số học sinh (đơn vị: học sinh). Các điểm cần vẽ: $(9;5)$, $(10;10)$, $(11;14)$, $(12;12)$, nối liên tiếp bằng đoạn thẳng.\n\nMức thay đổi: tháng $10$ so với tháng $9$: $10-5=5$ (học sinh); tháng $11$ so với tháng $10$: $14-10=4$ (học sinh); tháng $12$ so với tháng $11$: $12-14=-2$ (giảm $2$ học sinh).\n\nSố học sinh giỏi tăng mạnh nhất ở tháng $10$ (tăng $5$ học sinh so với tháng $9$).\n\nNhận xét: số học sinh giỏi tăng liên tục từ tháng $9$ đến tháng $11$ (từ $5$ lên $14$), sang tháng $12$ giảm nhẹ còn $12$; nhìn chung học tập môn Toán của lớp $7B$ có xu hướng tiến bộ.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001488",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột bên dưới biểu diễn doanh thu bán hàng và dịch vụ công viên nước Đầm Sen trong các năm 2018, 2019, 2020, 2021 (đơn vị: tỷ đồng). Số liệu đọc từ biểu đồ: năm $2018$: $216,7$; năm $2019$: $219,5$; năm $2020$: $84,3$; năm $2021$: $25,2$.\na) Lập bảng thống kê doanh thu bán hàng và dịch vụ công viên nước Đầm Sen.\nb) Doanh thu bán hàng và dịch vụ năm 2019 tăng bao nhiêu phần trăm so với năm 2018?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc số liệu ghi trên đầu mỗi cột để lập bảng, tỉ lệ tăng là hiệu hai năm chia cho năm gốc.\n\n**Bước 1.** Đọc số liệu trên đầu từng cột và ghi vào bảng theo năm.\n\n**Bước 2.** Tính mức tăng tuyệt đối của năm $2019$ so với $2018$.\n\n**Bước 3.** Chia mức tăng cho doanh thu năm $2018$ rồi đổi ra phần trăm.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê (đơn vị: tỷ đồng):\n\nNăm $2018$: $216,7$; năm $2019$: $219,5$; năm $2020$: $84,3$; năm $2021$: $25,2$.\n\nb) Doanh thu năm $2019$ tăng so với năm $2018$ là: $219,5-216,7=2,8$ (tỷ đồng).\n\nTỉ lệ tăng là: $\\dfrac{2,8}{216,7}.100\\%\\approx1,3\\%$.\n\nVậy doanh thu năm $2019$ tăng khoảng $1,3\\%$ so với năm $2018$.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001494",
+  "loai": "tu_luan",
+  "de": "Tìm GTNN hoặc GTLN của biểu thức sau: $F=3\\left|x-1\\right|+4-3x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** với mọi số $a$ có $\\left|a\\right|\\ge a$, áp dụng cho $a=x-1$ thì $3\\left|x-1\\right|\\ge3(x-1)$ làm mất $x$.\n\n**Bước 1.** Dùng $\\left|x-1\\right|\\ge x-1$ với mọi $x$ để chặn dưới $F$ bằng một số.\n\n**Bước 2.** Nhân hai vế với $3$ rồi cộng $4-3x$ để $x$ triệt tiêu.\n\n**Bước 3.** Tìm điều kiện dấu bằng: $x-1\\ge0$.\n\n**Phần 2. Trình bày**\n\nVì $\\left|x-1\\right|\\ge x-1$ với mọi $x$ nên $3\\left|x-1\\right|\\ge3x-3$.\n\nSuy ra $F=3\\left|x-1\\right|+4-3x\\ge3x-3+4-3x=1$.\n\nDấu \"$=$\" xảy ra khi $\\left|x-1\\right|=x-1$, tức là $x\\ge1$.\n\nVậy $F$ có giá trị nhỏ nhất là $1$ khi $x\\ge1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001496",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y$ nguyên thỏa mãn $\\left|x-5\\right|^{2024}+2y^2=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $\\left|x-5\\right|^{2024}$ và $2y^2$ đều là số tự nhiên (với $x,y$ nguyên) và có tổng bằng $3$ nên mỗi số chỉ nhận vài giá trị nhỏ.\n\n**Bước 1.** Nhận ra $2y^2$ là số chẵn nên $\\left|x-5\\right|^{2024}$ phải là số lẻ nhỏ hơn hoặc bằng $3$.\n\n**Bước 2.** Xét các giá trị của $\\left|x-5\\right|$ làm luỹ thừa $2024$ không vượt quá $3$.\n\n**Bước 3.** Với mỗi trường hợp tìm $y$ rồi $x$.\n\n**Phần 2. Trình bày**\n\nVì $\\left|x-5\\right|^{2024}\\ge0$ và $2y^2\\ge0$ có tổng bằng $3$ nên $\\left|x-5\\right|^{2024}\\le3$.\n\nNếu $\\left|x-5\\right|\\ge2$ thì $\\left|x-5\\right|^{2024}\\ge2^{2024}>3$ (loại), nên $\\left|x-5\\right|\\in\\{0;1\\}$.\n\nTH1: $\\left|x-5\\right|=0$ thì $2y^2=3$, suy ra $y^2=\\dfrac{3}{2}$ không là số chính phương nguyên (loại).\n\nTH2: $\\left|x-5\\right|=1$ thì $2y^2=2$, suy ra $y^2=1$ nên $y=1$ hoặc $y=-1$; còn $x-5=1$ hoặc $x-5=-1$ nên $x=6$ hoặc $x=4$.\n\nVậy $(x;y)\\in\\{(6;1);(6;-1);(4;1);(4;-1)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001500",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê số ly trà sữa bán trong một tuần của cửa hàng như sau:\nThứ: Hai, Ba, Tư, Năm, Sáu, Bảy, Chủ nhật\nSố lượng: $45$, $40$, $25$, $40$, $50$, $65$, $55$\na) Em hãy vẽ biểu đồ đoạn thẳng biểu diễn bảng dữ liệu trên.\nb) Trong tuần này, trung bình mỗi ngày cửa hàng bán được bao nhiêu ly trà sữa?\nc) Tính tỉ lệ phần trăm số ly trà sữa bán được trong hai ngày cuối tuần thứ Bảy và Chủ nhật so với số ly trà sữa bán được của cả tuần.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trung bình là tổng số ly chia số ngày, tỉ lệ phần trăm là số ly hai ngày chia tổng cả tuần.\n\n**Bước 1.** Mô tả các điểm cần đánh dấu trên biểu đồ đoạn thẳng rồi nối chúng.\n\n**Bước 2.** Tính tổng số ly bán trong cả tuần.\n\n**Bước 3.** Chia tổng cho $7$ ngày và tính tỉ lệ phần trăm của thứ Bảy, Chủ nhật.\n\n**Phần 2. Trình bày**\n\na) Vẽ trục ngang ghi các thứ từ Hai đến Chủ nhật, trục dọc ghi số ly (từ $0$ đến $70$); đánh dấu các điểm $(\\text{Hai};45)$, $(\\text{Ba};40)$, $(\\text{Tư};25)$, $(\\text{Năm};40)$, $(\\text{Sáu};50)$, $(\\text{Bảy};65)$, $(\\text{Chủ nhật};55)$ rồi nối các điểm liên tiếp bằng đoạn thẳng, ghi tên biểu đồ.\n\nb) Tổng số ly bán trong tuần: $45+40+25+40+50+65+55=320$ (ly).\n\nTrung bình mỗi ngày bán được: $320:7\\approx45,7$ (ly).\n\nc) Số ly bán thứ Bảy và Chủ nhật: $65+55=120$ (ly).\n\nTỉ lệ phần trăm: $\\dfrac{120}{320}.100\\%=37,5\\%$.\n\nVậy hai ngày cuối tuần bán được $37,5\\%$ số ly của cả tuần.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001501",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức: $A=\\left|x-1\\right|+\\left|2x-1\\right|+\\left|3x+1\\right|$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bỏ giá trị tuyệt đối bằng cách chia theo các điểm $-\\dfrac{1}{3}$, $\\dfrac{1}{2}$, $1$ làm đổi dấu các biểu thức.\n\n**Bước 1.** Xác định các giá trị của $x$ làm mỗi biểu thức trong giá trị tuyệt đối bằng $0$.\n\n**Bước 2.** Xét từng khoảng của $x$ và viết $A$ không còn giá trị tuyệt đối.\n\n**Bước 3.** So sánh giá trị nhỏ nhất của $A$ trên các khoảng.\n\n**Phần 2. Trình bày**\n\nNếu $x<-\\dfrac{1}{3}$ thì $A=(1-x)+(1-2x)+(-3x-1)=1-6x>3$.\n\nNếu $-\\dfrac{1}{3}\\le x\\le\\dfrac{1}{2}$ thì $A=(1-x)+(1-2x)+(3x+1)=3$.\n\nNếu $\\dfrac{1}{2}<x<1$ thì $A=(1-x)+(2x-1)+(3x+1)=4x+1>3$.\n\nNếu $x\\ge1$ thì $A=(x-1)+(2x-1)+(3x+1)=6x-1\\ge5>3$.\n\nVậy $A$ có giá trị nhỏ nhất là $3$ khi $-\\dfrac{1}{3}\\le x\\le\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School"
+ },
+ {
+  "ma_cau": "T1070000001522",
+  "loai": "trac_nghiem",
+  "de": "Kết quả kiểm tra môn Toán của học sinh lớp 7A được cho trong bảng sau:\nĐiểm: $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$\nSố HS: $0$; $0$; $3$; $1$; $6$; $8$; $12$; $5$; $6$; $2$\nTừ bảng thống kê trên hãy cho biết: Lớp 7A có bao nhiêu học sinh?",
+  "lua_chon": [
+   "$40$ học sinh.",
+   "$42$ học sinh.",
+   "$43$ học sinh.",
+   "$44$ học sinh."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh của cả lớp bằng tổng các số học sinh ở mọi mức điểm trong bảng.\n\n**Bước 1.** Đọc dòng số học sinh ứng với từng mức điểm.\n\n**Bước 2.** Cộng tất cả các số ở dòng đó.\n\n**Bước 3.** Đối chiếu tổng với các phương án.\n\n**Phần 2. Trình bày**\n\nSố học sinh của lớp $7A$ là:\n\n$0+0+3+1+6+8+12+5+6+2=43$ (học sinh)\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001523",
+  "loai": "trac_nghiem",
+  "de": "Kết quả kiểm tra môn Toán của học sinh lớp 7A được cho trong bảng sau:\nĐiểm: $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$\nSố HS: $0$; $0$; $3$; $1$; $6$; $8$; $12$; $5$; $6$; $2$\nSố học sinh đạt điểm $6$ là bao nhiêu?",
+  "lua_chon": [
+   "$40$ học sinh.",
+   "$42$ học sinh.",
+   "$8$ học sinh.",
+   "$44$ học sinh."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh đạt một mức điểm là số ở ô cùng cột với mức điểm đó.\n\n**Bước 1.** Tìm cột có điểm bằng $6$ ở dòng trên của bảng.\n\n**Bước 2.** Đọc số học sinh nằm ngay dưới ô đó.\n\n**Bước 3.** Đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nỞ cột điểm $6$, số học sinh là $8$.\n\nVậy có $8$ học sinh đạt điểm $6$.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001524",
+  "loai": "trac_nghiem",
+  "de": "Kết quả kiểm tra môn Toán của học sinh lớp 7A được cho trong bảng sau:\nĐiểm: $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$\nSố HS: $0$; $0$; $3$; $1$; $6$; $8$; $12$; $5$; $6$; $2$\nĐiểm nào nhiều học sinh đạt nhất?",
+  "lua_chon": [
+   "Điểm $5$.",
+   "Điểm $6$.",
+   "Điểm $7$.",
+   "Điểm $9$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** điểm có nhiều học sinh đạt nhất là điểm ứng với số học sinh lớn nhất trong bảng.\n\n**Bước 1.** Đọc số học sinh ở mọi mức điểm.\n\n**Bước 2.** Tìm số lớn nhất trong dòng số học sinh.\n\n**Bước 3.** Xác định mức điểm ở cùng cột với số đó.\n\n**Phần 2. Trình bày**\n\nSố học sinh lớn nhất là $12$, ứng với điểm $7$.\n\nVậy điểm $7$ có nhiều học sinh đạt nhất.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001525",
+  "loai": "trac_nghiem",
+  "de": "Một cửa hàng bán nước hoa quả đã khảo sát về các loại nước mà khách hàng ưa chuộng và thu được bảng dữ liệu sau:\nLoại nước uống: Nước cam; Nước dứa; Nước chanh; Nước ổi\nSố người chọn: $12$; $8$; $17$; $10$\nTừ bảng thống kê trên, hãy cho biết: Có bao nhiêu người tham gia cuộc khảo sát?",
+  "lua_chon": [
+   "$12$ người.",
+   "$20$ người.",
+   "$37$ người.",
+   "$47$ người."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi người chỉ chọn một loại nước, nên số người khảo sát bằng tổng số người chọn của bốn loại.\n\n**Bước 1.** Đọc số người chọn ở từng loại nước.\n\n**Bước 2.** Cộng bốn số đó với nhau.\n\n**Bước 3.** Đối chiếu tổng với các phương án.\n\n**Phần 2. Trình bày**\n\nSố người tham gia khảo sát là:\n\n$12+8+17+10=47$ (người)\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001526",
+  "loai": "trac_nghiem",
+  "de": "Một cửa hàng bán nước hoa quả đã khảo sát về các loại nước mà khách hàng ưa chuộng và thu được bảng dữ liệu sau:\nLoại nước uống: Nước cam; Nước dứa; Nước chanh; Nước ổi\nSố người chọn: $12$; $8$; $17$; $10$\nLoại nước nào ít người ưa chuộng nhất?",
+  "lua_chon": [
+   "Nước cam.",
+   "Nước dứa.",
+   "Nước chanh.",
+   "Nước ổi."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** loại nước ít người ưa chuộng nhất là loại có số người chọn nhỏ nhất.\n\n**Bước 1.** Đọc số người chọn của từng loại nước.\n\n**Bước 2.** Tìm số nhỏ nhất trong bốn số đó.\n\n**Bước 3.** Xác định loại nước ứng với số nhỏ nhất.\n\n**Phần 2. Trình bày**\n\nSố người chọn nhỏ nhất là $8$, ứng với nước dứa.\n\nVậy nước dứa ít người ưa chuộng nhất.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001536",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $\\dfrac{\\left|-\\dfrac{4}{16}\\right|-0,(2)+\\dfrac{2}{11}}{\\sqrt{\\dfrac{49}{64}}-\\dfrac{7}{9}+0,(63)}-\\dfrac{\\left(-\\sqrt{\\dfrac{1}{3}}\\right)^2-0,25+\\dfrac{1}{5}}{1\\dfrac{1}{6}-0,875+\\dfrac{7}{10}}$",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tử và mẫu của mỗi phân thức lớn đều có dạng một số nhân với cùng một tổng, nên rút được thừa số chung.\n\n**Bước 1.** Đổi các số thập phân tuần hoàn $0,(2)$ và $0,(63)$ thành phân số.\n\n**Bước 2.** Khai căn, bỏ giá trị tuyệt đối và đưa mọi số hạng về phân số.\n\n**Bước 3.** Đặt thừa số chung ở tử và mẫu của từng phân thức rồi rút gọn.\n\n**Bước 4.** Tính hiệu hai kết quả thu được.\n\n**Phần 2. Trình bày**\n\n$0,(2)=\\dfrac{2}{9}$ (đặt $A=0,(2)$, $10A-A=2$) và $0,(63)=\\dfrac{63}{99}=\\dfrac{7}{11}$ (đặt $B=0,(63)$, $100B-B=63$).\n\nTử của phân thức thứ nhất: $\\left|-\\dfrac{4}{16}\\right|-0,(2)+\\dfrac{2}{11}=\\dfrac{1}{4}-\\dfrac{2}{9}+\\dfrac{2}{11}$.\n\nMẫu của phân thức thứ nhất: $\\sqrt{\\dfrac{49}{64}}-\\dfrac{7}{9}+0,(63)=\\dfrac{7}{8}-\\dfrac{7}{9}+\\dfrac{7}{11}=7.\\left(\\dfrac{1}{8}-\\dfrac{1}{9}+\\dfrac{1}{11}\\right)$.\n\nVì $\\dfrac{1}{4}-\\dfrac{2}{9}+\\dfrac{2}{11}=2.\\left(\\dfrac{1}{8}-\\dfrac{1}{9}+\\dfrac{1}{11}\\right)$ nên phân thức thứ nhất bằng $\\dfrac{2}{7}$.\n\nTử của phân thức thứ hai: $\\left(-\\sqrt{\\dfrac{1}{3}}\\right)^2-0,25+\\dfrac{1}{5}=\\dfrac{1}{3}-\\dfrac{1}{4}+\\dfrac{1}{5}$.\n\nMẫu của phân thức thứ hai: $1\\dfrac{1}{6}-0,875+\\dfrac{7}{10}=\\dfrac{7}{6}-\\dfrac{7}{8}+\\dfrac{7}{10}=7.\\left(\\dfrac{1}{6}-\\dfrac{1}{8}+\\dfrac{1}{10}\\right)$.\n\nVì $\\dfrac{1}{3}-\\dfrac{1}{4}+\\dfrac{1}{5}=2.\\left(\\dfrac{1}{6}-\\dfrac{1}{8}+\\dfrac{1}{10}\\right)$ nên phân thức thứ hai cũng bằng $\\dfrac{2}{7}$.\n\nVậy biểu thức bằng $\\dfrac{2}{7}-\\dfrac{2}{7}=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001538",
+  "loai": "tu_luan",
+  "de": "An đã hỏi một số bạn trong trường về hoạt động chiếm nhiều thời gian nhất trong tuần đầu tháng 6 vừa qua và thu được dữ liệu sau (D: Đi du lịch, C: Chơi thể thao, H: Học thêm, L: Làm việc nhà):\nHDHDDCDDHDCDCCDHDHDCDDCLDCLDLDLDDLCCDDCD\na) An đã dùng phương pháp thu thập dữ liệu nào: quan sát, làm thí nghiệm, lập bảng hay hỏi phỏng vấn?\nb) Dữ liệu thu được thuộc loại nào?\nc) Hoàn thiện bảng thống kê sau vào vở.\nHoạt động: Đi du lịch; Chơi thể thao; Học thêm; Làm việc nhà\nSố bạn: $20$; ?; ?; ?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phải nhận ra cách An lấy dữ liệu, xét dữ liệu là số hay không là số, rồi đếm số lần xuất hiện của từng chữ cái.\n\n**Bước 1.** Ý a) Đọc đề: An đi hỏi các bạn, từ đó chọn phương pháp thu thập tương ứng.\n\n**Bước 2.** Ý b) Xem các giá trị D, C, H, L có phải là số hay không để phân loại dữ liệu.\n\n**Bước 3.** Ý c) Đếm lần lượt số chữ cái C, H, L trong dãy và đối chiếu số D đã cho.\n\n**Bước 4.** Ý c) Cộng các số vừa đếm để kiểm tra đủ tổng số chữ cái của dãy.\n\n**Phần 2. Trình bày**\n\na) An hỏi trực tiếp một số bạn nên An đã dùng phương pháp hỏi phỏng vấn.\n\nb) Các giá trị D, C, H, L biểu thị các hoạt động, không phải là số nên dữ liệu thu được là dữ liệu không là số (dữ liệu định tính).\n\nc) Dãy có $40$ chữ cái. Đếm từng chữ cái ta được: chữ D có $20$ lần (khớp với bảng), chữ C có $10$ lần, chữ H có $5$ lần, chữ L có $5$ lần.\n\nKiểm tra: $20+10+5+5=40$.\n\nBảng thống kê:\n\nHoạt động: Đi du lịch; Chơi thể thao; Học thêm; Làm việc nhà\n\nSố bạn: $20$; $10$; $5$; $5$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001539",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ sau: biểu đồ hình quạt tròn \"Tỉ lệ phần trăm loại thức uống yêu thích của học sinh khối 7\" gồm nước chanh $13\\%$, nước cam $13\\%$, nước suối $34\\%$, trà sữa $40\\%$.\na) Lập bảng thống kê tỉ lệ phần trăm loại thức uống yêu thích của học sinh khối 7.\nb) Dựa theo sự phân tích biểu đồ trên, trong buổi liên hoan cuối năm khối 7 nên mua những loại nước uống nào?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đối chiếu hoa văn từng phần của biểu đồ với chú thích để biết tỉ lệ của mỗi loại, rồi chọn loại có tỉ lệ cao.\n\n**Bước 1.** Ý a) Đọc tỉ lệ phần trăm của từng phần và đối chiếu hoa văn với bảng chú thích.\n\n**Bước 2.** Ý a) Lập bảng gồm hai dòng: loại thức uống và tỉ lệ phần trăm.\n\n**Bước 3.** Ý b) So sánh các tỉ lệ để tìm hai loại được yêu thích nhiều nhất.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê tỉ lệ phần trăm:\n\nThức uống: Nước chanh; Nước cam; Nước suối; Trà sữa\n\nTỉ lệ: $13\\%$; $13\\%$; $34\\%$; $40\\%$\n\nb) Trà sữa có tỉ lệ cao nhất ($40\\%$), tiếp đến là nước suối ($34\\%$), còn nước chanh và nước cam chỉ $13\\%$ mỗi loại.\n\nVậy trong buổi liên hoan cuối năm khối 7 nên mua trà sữa và nước suối.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001542",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x-2)^6=4+2^2+2^3+2^4+\\ldots+2^{2021}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính tổng $T=2^2+2^3+\\ldots+2^{2021}$ bằng cách nhân $T$ với $2$ rồi trừ đi $T$, sau đó đưa vế phải về luỹ thừa bậc $6$.\n\n**Bước 1.** Viết số $4$ dưới dạng $2^2$ và đặt tổng $T=2^2+2^3+\\ldots+2^{2021}$.\n\n**Bước 2.** Nhân $T$ với $2$ rồi lấy $2T-T$ để tìm $T$ rồi tìm vế phải.\n\n**Bước 3.** Đưa $2^{2022}$ về luỹ thừa bậc $6$ bằng cách phân tích số mũ $2022=6.337$.\n\n**Bước 4.** Vì số mũ chẵn nên tách hai trường hợp $x-2$ bằng $2^{337}$ và bằng $-2^{337}$.\n\n**Phần 2. Trình bày**\n\nĐặt $T=2^2+2^3+2^4+\\ldots+2^{2021}$ thì $2T=2^3+2^4+\\ldots+2^{2021}+2^{2022}$.\n\n$2T-T=2^{2022}-2^2$ nên $T=2^{2022}-2^2$.\n\nVế phải bằng $4+T=2^2+2^{2022}-2^2=2^{2022}$.\n\nVì $2022=6.337$ nên $2^{2022}=\\left(2^{337}\\right)^6$.\n\n$(x-2)^6=\\left(2^{337}\\right)^6$\n\nTH1: $x-2=2^{337}$ nên $x=2+2^{337}$.\n\nTH2: $x-2=-2^{337}$ nên $x=2-2^{337}$.\n\nVậy $x\\in\\left\\{2+2^{337};2-2^{337}\\right\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001543",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$ biết: $\\left(2x-\\dfrac{1}{6}\\right)^2+\\sqrt{3y+12}\\le0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là tổng hai số không âm mà lại không lớn hơn $0$, nên vế trái bằng $0$ và từng số hạng bằng $0$.\n\n**Bước 1.** Chỉ ra $\\left(2x-\\dfrac{1}{6}\\right)^2\\ge0$ và $\\sqrt{3y+12}\\ge0$ nên tổng $\\ge0$.\n\n**Bước 2.** Kết hợp với điều kiện tổng $\\le0$ để suy ra tổng bằng $0$ và hai số hạng cùng bằng $0$.\n\n**Bước 3.** Giải từng phương trình để tìm $x$ và $y$ (đề không có $z$).\n\n**Phần 2. Trình bày**\n\nVì $\\left(2x-\\dfrac{1}{6}\\right)^2\\ge0$ và $\\sqrt{3y+12}\\ge0$ nên $\\left(2x-\\dfrac{1}{6}\\right)^2+\\sqrt{3y+12}\\ge0$.\n\nMà $\\left(2x-\\dfrac{1}{6}\\right)^2+\\sqrt{3y+12}\\le0$ nên dấu bằng xảy ra:\n\n$\\left(2x-\\dfrac{1}{6}\\right)^2=0$ nên $2x=\\dfrac{1}{6}$, $x=\\dfrac{1}{12}$.\n\n$\\sqrt{3y+12}=0$ nên $3y+12=0$, $y=-4$.\n\nVậy $x=\\dfrac{1}{12}$; $y=-4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001545",
+  "loai": "tu_luan",
+  "de": "Tìm GTNN của biểu thức:\na) $A=3.\\left|2x+1\\right|-4$.\nb) $B=(x-2)^{2022}+(y+1)^{2024}-2023$.\nc) $C=\\left|2x-1\\right|+\\left|2x-5\\right|$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đánh giá từng biểu thức nhờ giá trị tuyệt đối và luỹ thừa số mũ chẵn luôn không âm, rồi chỉ ra khi nào dấu bằng xảy ra.\n\n**Bước 1.** Ý a) và b) Dùng $\\left|A\\right|\\ge0$ và luỹ thừa mũ chẵn $\\ge0$ để chặn dưới biểu thức.\n\n**Bước 2.** Ý c) Hai biểu thức $2x-1$ và $2x-5$ đổi dấu tại $x=\\dfrac{1}{2}$ và $x=\\dfrac{5}{2}$, nên xét ba khoảng để bỏ dấu giá trị tuyệt đối rồi so $C$ với $4$.\n\n**Bước 3.** Tìm giá trị của biến để dấu bằng xảy ra rồi kết luận giá trị nhỏ nhất.\n\n**Phần 2. Trình bày**\n\na) Vì $\\left|2x+1\\right|\\ge0$ nên $3.\\left|2x+1\\right|\\ge0$, do đó $A\\ge-4$.\n\nDấu bằng xảy ra khi $2x+1=0$ hay $x=-\\dfrac{1}{2}$.\n\nVậy giá trị nhỏ nhất của $A$ là $-4$ khi $x=-\\dfrac{1}{2}$.\n\nb) Vì $2022$ và $2024$ là số chẵn nên $(x-2)^{2022}\\ge0$ và $(y+1)^{2024}\\ge0$, do đó $B\\ge-2023$.\n\nDấu bằng xảy ra khi $x-2=0$ và $y+1=0$ hay $x=2$ và $y=-1$.\n\nVậy giá trị nhỏ nhất của $B$ là $-2023$ khi $x=2$ và $y=-1$.\n\nc) TH1: $x<\\dfrac{1}{2}$ thì $C=(1-2x)+(5-2x)=6-4x>6-4.\\dfrac{1}{2}=4$.\n\nTH2: $\\dfrac{1}{2}\\le x\\le\\dfrac{5}{2}$ thì $C=(2x-1)+(5-2x)=4$.\n\nTH3: $x>\\dfrac{5}{2}$ thì $C=(2x-1)+(2x-5)=4x-6>4.\\dfrac{5}{2}-6=4$.\n\nDo đó $C\\ge4$ với mọi $x$, dấu bằng xảy ra khi $\\dfrac{1}{2}\\le x\\le\\dfrac{5}{2}$.\n\nVậy giá trị nhỏ nhất của $C$ là $4$ khi $\\dfrac{1}{2}\\le x\\le\\dfrac{5}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001546",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN của biểu thức:\na) $A=\\dfrac{3}{(2x-3)^4+5}$.\nb) $B=-\\dfrac{1}{2}(x-1)^2-2\\left|y+1\\right|-11$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm mẫu số nhỏ nhất (câu a) hoặc làm các số hạng trừ nhỏ nhất (câu b) nhờ luỹ thừa mũ chẵn và giá trị tuyệt đối không âm.\n\n**Bước 1.** Ý a) Chặn dưới mẫu số $(2x-3)^4+5\\ge5$ rồi suy ra chặn trên của phân số.\n\n**Bước 2.** Ý b) Chỉ ra $-\\dfrac{1}{2}(x-1)^2\\le0$ và $-2\\left|y+1\\right|\\le0$ để chặn trên $B$.\n\n**Bước 3.** Tìm giá trị biến để dấu bằng xảy ra rồi kết luận giá trị lớn nhất.\n\n**Phần 2. Trình bày**\n\na) Vì $(2x-3)^4\\ge0$ nên $(2x-3)^4+5\\ge5>0$.\n\nSuy ra $A=\\dfrac{3}{(2x-3)^4+5}\\le\\dfrac{3}{5}$.\n\nDấu bằng xảy ra khi $2x-3=0$ hay $x=\\dfrac{3}{2}$.\n\nVậy giá trị lớn nhất của $A$ là $\\dfrac{3}{5}$ khi $x=\\dfrac{3}{2}$.\n\nb) Vì $(x-1)^2\\ge0$ nên $-\\dfrac{1}{2}(x-1)^2\\le0$, và vì $\\left|y+1\\right|\\ge0$ nên $-2\\left|y+1\\right|\\le0$.\n\nDo đó $B\\le-11$.\n\nDấu bằng xảy ra khi $x-1=0$ và $y+1=0$ hay $x=1$ và $y=-1$.\n\nVậy giá trị lớn nhất của $B$ là $-11$ khi $x=1$ và $y=-1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T1070000001553",
+  "loai": "trac_nghiem",
+  "de": "Trong các dãy dữ liệu sau, đâu là dãy số liệu?",
+  "lua_chon": [
+   "Các môn thể thao yêu thích của lớp 7A: đá bóng, bóng rổ, cầu lông, bơi.",
+   "Đánh giá của 4 bạn học sinh về chất lượng bài giảng: Tốt, Xuất sắc, Khá, Trung bình.",
+   "Cân nặng (đơn vị kilogam) của 5 bạn trong lớp: 43, 42, 45, 48, 50.",
+   "Tên một số môn học của khối 7: Toán, Ngữ văn, Địa lí, …"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dãy số liệu là dãy dữ liệu mà mỗi giá trị đều là một con số.\n\n**Bước 1.** Nhớ lại: dữ liệu là số gọi là số liệu, dữ liệu không phải số thì không là số liệu.\n\n**Bước 2.** Xem từng phương án xem các giá trị liệt kê là chữ hay là số.\n\n**Bước 3.** Loại các phương án chỉ gồm tên gọi hay mức đánh giá bằng chữ, giữ lại dãy toàn là số.\n\n**Phần 2. Trình bày**\n\nPhương án A gồm tên các môn thể thao nên không phải số liệu.\n\nPhương án B gồm các mức đánh giá bằng chữ nên không phải số liệu.\n\nPhương án C gồm các số $43; 42; 45; 48; 50$ nên là dãy số liệu.\n\nPhương án D gồm tên các môn học nên không phải số liệu.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn"
+ },
+ {
+  "ma_cau": "T1070000001554",
+  "loai": "trac_nghiem",
+  "de": "Để đánh giá mức độ phù hợp của đề thi môn Toán 7, nhà trường có thể sử dụng cách nào để đảm bảo tính đại diện?",
+  "lua_chon": [
+   "Cho các bạn trong câu lạc bộ Toán học làm bài.",
+   "Cho các bạn học sinh giỏi làm bài.",
+   "Cho các bạn nữ làm bài.",
+   "Chọn 10 học sinh bất kì của các lớp làm bài."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dữ liệu có tính đại diện khi nhóm được chọn phản ánh đúng đặc điểm của toàn thể học sinh.\n\n**Bước 1.** Xác định đối tượng cần đánh giá là toàn bộ học sinh khối 7, không riêng nhóm nào.\n\n**Bước 2.** Xem từng phương án có chỉ chọn một nhóm đặc biệt (giỏi, yêu thích Toán, cùng giới) hay không.\n\n**Bước 3.** Chọn phương án lấy học sinh ngẫu nhiên từ nhiều lớp.\n\n**Phần 2. Trình bày**\n\nCác nhóm ở phương án A, B, C chỉ gồm học sinh có đặc điểm riêng (thích Toán, học giỏi, cùng giới nữ) nên không đại diện cho cả khối.\n\nChọn $10$ học sinh bất kì của các lớp thì đại diện được cho cả khối $7$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn"
+ },
+ {
+  "ma_cau": "T1070000001555",
+  "loai": "trac_nghiem",
+  "de": "Dãy dữ liệu nào là dữ liệu định tính?",
+  "lua_chon": [
+   "Cân nặng của năm bạn trong lớp: 41, 43, 45, 40, 50.",
+   "Điểm trung bình môn Toán của một số bạn học sinh: 5,5; 6,5; 7,8; …",
+   "Tên của một số bạn học sinh giỏi lớp 7A: An, Bình, Cường, …",
+   "Số lượng học sinh giỏi của lớp 7A."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dữ liệu định tính không là số, còn dữ liệu định lượng là số.\n\n**Bước 1.** Nhớ lại: dữ liệu định lượng biểu diễn bằng số, dữ liệu định tính biểu diễn bằng chữ hay tên gọi.\n\n**Bước 2.** Xét từng dãy xem các giá trị là số hay là tên gọi.\n\n**Bước 3.** Chọn dãy gồm các giá trị không là số.\n\n**Phần 2. Trình bày**\n\nCân nặng, điểm trung bình, số lượng học sinh giỏi đều là số nên là dữ liệu định lượng.\n\nTên của các bạn học sinh giỏi không là số nên là dữ liệu định tính.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn"
+ },
+ {
+  "ma_cau": "T1070000001581",
+  "loai": "tu_luan",
+  "de": "Mật độ dân số là số người sinh sống trên một đơn vị diện tích. Monaco là một đất nước ở khu vực Tây Âu, nằm ở một eo biển nhỏ phía nam nước Pháp, bên bờ biển Côte d'Azur. Đây là đất nước có mật độ dân số cao nhất thế giới. Monaco có diện tích khoảng $2,1$ $km^2$. Năm 2020, ước tính dân số của Monaco là $38900$ người. Hỏi mật độ dân số trên $1$ $km^2$ của Monaco khoảng bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mật độ dân số bằng số dân chia cho diện tích.\n\n**Bước 1.** Xác định số dân và diện tích đã cho trong đề, chú ý đơn vị của diện tích là $km^2$.\n\n**Bước 2.** Lập phép chia số dân cho diện tích để tính số người trên mỗi $km^2$.\n\n**Bước 3.** Làm tròn kết quả đến hàng đơn vị vì số người phải là số nguyên.\n\n**Phần 2. Trình bày**\n\nMật độ dân số của Monaco là:\n\n$38900:2,1=18523,8\\ldots\\approx18524$ (người/$km^2$)\n\nVậy mật độ dân số của Monaco khoảng $18524$ người trên $1$ $km^2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn"
+ },
+ {
+  "ma_cau": "T1070000001584",
+  "loai": "tra_loi_ngan",
+  "de": "Pao (pound) kí hiệu \"lb\" còn gọi là cân Anh, là đơn vị đo khối lượng của Anh, $1$ lb $\\approx0,45$ kg. Hỏi $1$ kg gần bằng bao nhiêu pao (làm tròn đến chữ số thập phân thứ hai)?",
+  "dap_an": "2,22",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $0,45$ kg ứng với $1$ pao nên $1$ kg ứng với $1:0,45$ pao.\n\n**Bước 1.** Xác định mối quan hệ $1$ pao bằng khoảng $0,45$ kg.\n\n**Bước 2.** Chia $1$ cho $0,45$ để biết $1$ kg bằng bao nhiêu pao.\n\n**Bước 3.** Làm tròn kết quả đến chữ số thập phân thứ hai bằng cách so sánh chữ số thứ ba với $5$.\n\n**Phần 2. Trình bày**\n\nVì $1$ lb $\\approx0,45$ kg nên $1$ kg gần bằng:\n\n$1:0,45=2,2222\\ldots$ (pao)\n\nĐể làm tròn đến chữ số thập phân thứ hai, ta so sánh chữ số thập phân thứ ba với $5$. Vì $2<5$ nên giữ nguyên chữ số thứ hai.\n\nVậy $1$ kg $\\approx2,22$ pao.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn"
+ },
+ {
+  "ma_cau": "T1070000001585",
+  "loai": "tu_luan",
+  "de": "Kết quả thu thập thông tin về các môn thể thao yêu thích của các học sinh lớp 7 ở một trường trung học cơ sở A được ghi nhận như sau:\n+) Các môn thể thao yêu thích là: Bóng đá, Bơi, Cầu lông, Chạy bộ, Đá cầu.\n+) Số lượng học sinh yêu thích mỗi môn thể thao đó lần lượt là: $83$, $46$, $53$, $73$, $30$.\nTrong hai loại dữ liệu thống kê thu thập được ở trên, dữ liệu thống kê nào là dữ liệu số? Dữ liệu thống kê nào không phải là số liệu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dữ liệu là số thì gọi là dữ liệu số (số liệu), còn dữ liệu là tên gọi bằng chữ thì không phải số liệu.\n\n**Bước 1.** Xem hai loại dữ liệu trong đề: loại thứ nhất là tên môn thể thao, loại thứ hai là số lượng học sinh.\n\n**Bước 2.** Kiểm tra từng loại xem các giá trị có phải là con số hay không.\n\n**Bước 3.** Kết luận loại nào là dữ liệu số, loại nào không phải số liệu.\n\n**Phần 2. Trình bày**\n\nDữ liệu về các môn thể thao yêu thích (Bóng đá, Bơi, Cầu lông, Chạy bộ, Đá cầu) là tên gọi, không phải là số nên không phải là số liệu.\n\nDữ liệu về số lượng học sinh yêu thích mỗi môn ($83$, $46$, $53$, $73$, $30$) là các số nên là dữ liệu số.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn"
+ },
+ {
+  "ma_cau": "T1070000001586",
+  "loai": "tu_luan",
+  "de": "Phân loại các dãy dữ liệu sau dựa trên các tiêu chí định tính và định lượng.\na) Các loại xe ô tô được sản xuất A, B, C.\nb) Chiều cao (tính theo cm) của một số học sinh lớp 7C: $142$; $148$; $153$; …\nc) Danh sách các môn thể thao được học sinh yêu thích: bóng đá, cầu lông, bóng chuyền, …\nd) Điểm trung bình môn Toán của một số bạn học sinh: $5,5$; $6,5$; $8,2$; …",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dữ liệu định lượng là số đo được, dữ liệu định tính là tên gọi hay tính chất không phải là số.\n\n**Bước 1.** Xem từng dãy dữ liệu gồm các giá trị là chữ hay là số.\n\n**Bước 2.** Dãy gồm các tên gọi thì xếp là định tính, dãy gồm các số đo thì xếp là định lượng.\n\n**Bước 3.** Ghi kết luận cho cả bốn dãy theo thứ tự a, b, c, d.\n\n**Phần 2. Trình bày**\n\na) Các loại xe ô tô A, B, C là tên gọi nên là dữ liệu định tính.\n\nb) Chiều cao của học sinh là các số nên là dữ liệu định lượng.\n\nc) Danh sách các môn thể thao là tên gọi nên là dữ liệu định tính.\n\nd) Điểm trung bình môn Toán là các số nên là dữ liệu định lượng.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn"
+ },
+ {
+  "ma_cau": "T1070000001589",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn dân số của Thủ đô Hà Nội trong năm 2016 đến năm 2020 (đơn vị: nghìn người; đọc từ biểu đồ): năm 2016: $7328$; năm 2017: $7420$; năm 2018: $7520$; năm 2019: $8093$; năm 2020: $8246$.\nLập bảng số liệu theo mẫu sau: dòng Năm gồm $2016$, $2017$, $2018$, $2019$, $2020$; dòng Dân số (nghìn người) gồm năm ô trống (?).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi điểm trên biểu đồ đoạn thẳng cho một cặp (năm, dân số) và số ghi cạnh điểm là dân số của năm đó.\n\n**Bước 1.** Đọc trục ngang để biết các năm từ $2016$ đến $2020$.\n\n**Bước 2.** Với mỗi năm, đọc số ghi bên cạnh điểm tương ứng trên đoạn thẳng.\n\n**Bước 3.** Ghi các số vừa đọc vào ô tương ứng của bảng theo thứ tự năm.\n\n**Phần 2. Trình bày**\n\nBảng số liệu:\n\nNăm: $2016$; $2017$; $2018$; $2019$; $2020$\n\nDân số (nghìn người): $7328$; $7420$; $7520$; $8093$; $8246$",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn"
+ },
+ {
+  "ma_cau": "T1070000001590",
+  "loai": "tu_luan",
+  "de": "Vẽ biểu đồ đoạn thẳng biểu diễn dữ liệu của bảng thống kê sau: Số học sinh lớp 7A đạt điểm tốt môn Toán trong 3 tháng: tháng $9$: $8$ học sinh; tháng $10$: $6$ học sinh; tháng $11$: $11$ học sinh.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu đồ đoạn thẳng gồm các điểm (tháng, số học sinh) được nối với nhau theo thứ tự thời gian.\n\n**Bước 1.** Vẽ hai trục: trục ngang ghi các tháng, trục đứng ghi số học sinh và chia đều các vạch.\n\n**Bước 2.** Đánh dấu từng điểm ứng với mỗi tháng theo số học sinh đã cho trong bảng.\n\n**Bước 3.** Nối các điểm liên tiếp bằng đoạn thẳng rồi ghi tên biểu đồ và số liệu bên cạnh mỗi điểm.\n\n**Phần 2. Trình bày**\n\nCác điểm cần biểu diễn: $(9;8)$, $(10;6)$, $(11;11)$.\n\nCách vẽ: vẽ trục ngang ghi các tháng $9$, $10$, $11$; vẽ trục đứng ghi số học sinh, chia vạch từ $0$ đến $12$ (mỗi vạch ứng với $2$ học sinh).\n\nChấm ba điểm ứng với tháng $9$ (cao $8$), tháng $10$ (cao $6$), tháng $11$ (cao $11$) rồi nối các điểm liên tiếp bằng đoạn thẳng.\n\nGhi tên biểu đồ \"Số học sinh lớp 7A đạt điểm tốt môn Toán trong 3 tháng\" và ghi số liệu $8$, $6$, $11$ cạnh các điểm.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn"
+ },
+ {
+  "ma_cau": "T1070000001592",
+  "loai": "tu_luan",
+  "de": "So sánh $A$ và $B$, biết $A=2^0+2^1+2^2+2^3+\\ldots+2^{50}$ và $B=2^{51}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân $A$ với $2$ rồi trừ đi $A$ để các số hạng ở giữa triệt tiêu và tính được $A$ theo $2^{51}$.\n\n**Bước 1.** Nhân hai vế của $A$ với $2$ để mỗi số mũ tăng thêm $1$ và hầu hết các số hạng trùng với $A$.\n\n**Bước 2.** Lấy $2A$ trừ $A$ để triệt tiêu các số hạng giống nhau, chỉ còn hai số hạng ở hai đầu.\n\n**Bước 3.** Viết $A$ theo $2^{51}$ rồi so sánh với $B$.\n\n**Phần 2. Trình bày**\n\nTa có $A=2^0+2^1+2^2+\\ldots+2^{50}$.\n\n$2A=2^1+2^2+2^3+\\ldots+2^{51}$\n\n$2A-A=2^{51}-2^0$\n\n$A=2^{51}-1$\n\nVì $2^{51}-1<2^{51}$ nên $A<B$.\n\nVậy $A<B$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn"
+ },
+ {
+  "ma_cau": "T1070000001595",
+  "loai": "tu_luan",
+  "de": "Cho các số $7,1$; $-3,(1)$; $0,5$; $\\dfrac{4}{0}$; $\\sqrt{2}$; $\\sqrt{4}$; $\\dfrac{1}{3}$; $\\pi$.\na) Trong các số trên, số nào là hữu tỉ?\nb) Trong các số trên, số nào là vô tỉ?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số hữu tỉ viết được dưới dạng $\\dfrac{a}{b}$ với $a,b$ nguyên, $b\\ne0$; số vô tỉ là số thập phân vô hạn không tuần hoàn.\n\n**Bước 1.** Xét từng số xem có đưa được về phân số có mẫu khác $0$ hay không, chú ý số thập phân hữu hạn và vô hạn tuần hoàn đều là số hữu tỉ.\n\n**Bước 2.** Với các số có dấu căn, kiểm tra số dưới căn có phải số chính phương hay không để biết căn là số hữu tỉ hay vô tỉ.\n\n**Bước 3.** Loại các biểu thức không có nghĩa, rồi liệt kê các số hữu tỉ ở ý a) và các số vô tỉ ở ý b).\n\n**Chú ý:** $\\dfrac{4}{0}$ có mẫu bằng $0$ nên không xác định, không thuộc tập nào trong hai tập trên.\n\n**Phần 2. Trình bày**\n\na) $7,1=\\dfrac{71}{10}$ là số hữu tỉ.\n\n$-3,(1)$ là số thập phân vô hạn tuần hoàn nên là số hữu tỉ.\n\n$0,5=\\dfrac{1}{2}$ là số hữu tỉ.\n\n$\\sqrt{4}=2$ là số hữu tỉ.\n\n$\\dfrac{1}{3}$ là số hữu tỉ.\n\n$\\dfrac{4}{0}$ có mẫu bằng $0$ nên không xác định, không là số hữu tỉ.\n\nVậy các số hữu tỉ là: $7,1$; $-3,(1)$; $0,5$; $\\sqrt{4}$; $\\dfrac{1}{3}$.\n\nb) $\\sqrt{2}$ và $\\pi$ là các số thập phân vô hạn không tuần hoàn nên là số vô tỉ.\n\nVậy các số vô tỉ là: $\\sqrt{2}$; $\\pi$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thăng Long"
+ },
+ {
+  "ma_cau": "T1070000001598",
+  "loai": "tu_luan",
+  "de": "Tính hợp lí (nếu có thể): $0,(3)-1,(3)+\\dfrac{2}{7}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai số thập phân vô hạn tuần hoàn cùng phần thập phân nên trừ nhau được số nguyên.\n\n**Bước 1.** Nhận ra $0,(3)$ và $1,(3)$ có cùng chu kì nên hiệu của chúng chỉ còn phần nguyên.\n\n**Bước 2.** Tính hiệu hai số tuần hoàn trước, không cần đổi ra phân số.\n\n**Bước 3.** Cộng kết quả với $\\dfrac{2}{7}$ và quy đồng.\n\n**Phần 2. Trình bày**\n\n$0,(3)-1,(3)+\\dfrac{2}{7}$\n\n$=-1+\\dfrac{2}{7}$\n\n$=\\dfrac{-7}{7}+\\dfrac{2}{7}$\n\n$=\\dfrac{-5}{7}$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thăng Long"
+ },
+ {
+  "ma_cau": "T1070000001600",
+  "loai": "tu_luan",
+  "de": "Cho các dãy dữ liệu sau, đâu là dữ liệu số, dữ liệu nào có thể sắp thứ tự được?\na) Áo trắng, quần đen, giày thể thao, mũ trắng.\nb) $50\\%$; $30\\%$; $17\\%$; $3\\%$.\nc) Vở, sách, bút, thước, cục tẩy.\nd) $2h$; $3h$; $4h$; $5h$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dữ liệu số là dữ liệu cho bằng số; dữ liệu có thể sắp thứ tự khi so sánh được \"lớn hơn, nhỏ hơn\" giữa các giá trị.\n\n**Bước 1.** Xem từng dãy gồm chữ hay gồm số để xác định dữ liệu số.\n\n**Bước 2.** Dữ liệu số thì luôn so sánh, sắp thứ tự được; còn dữ liệu chữ thì xét xem các giá trị có hơn kém nhau không.\n\n**Bước 3.** Kết luận riêng cho từng dãy a), b), c), d).\n\n**Phần 2. Trình bày**\n\na) Dữ liệu gồm tên các món đồ (không là số), không sắp thứ tự được.\n\nb) Dữ liệu là các số phần trăm nên là dữ liệu số, sắp thứ tự được.\n\nc) Dữ liệu gồm tên các đồ dùng (không là số), không sắp thứ tự được.\n\nd) Dữ liệu là các số đo thời gian nên là dữ liệu số, sắp thứ tự được.\n\nVậy dữ liệu số là các dãy b) và d); các dãy b) và d) sắp thứ tự được, các dãy a) và c) không sắp thứ tự được.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thăng Long"
+ },
+ {
+  "ma_cau": "T1070000001601",
+  "loai": "tu_luan",
+  "de": "Tỉ lệ các loại sách trong thư viện của một trường được cho ở Hình 1.\nTheo biểu đồ hình quạt tròn: sách giáo khoa $40\\%$; sách tham khảo $25\\%$; truyện tranh $20\\%$; một số sách khác $15\\%$.\na) Sách giáo khoa chiếm bao nhiêu phần trăm.\nb) Sách nào có nhiều nhất, ít nhất trong thư viện.\nc) Lập bảng thống kê thể hiện biểu đồ ở Hình 1.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng phần trăm ghi trên từng hình quạt rồi đối chiếu với chú giải màu.\n\n**Bước 1.** Ý a) Tìm hình quạt ứng với sách giáo khoa trong chú giải và đọc số phần trăm ghi trên đó.\n\n**Bước 2.** Ý b) So sánh bốn số phần trăm để tìm loại lớn nhất và loại nhỏ nhất.\n\n**Bước 3.** Ý c) Lập bảng gồm hai dòng: loại sách và tỉ lệ phần trăm tương ứng, kiểm tra tổng bằng $100\\%$.\n\n**Phần 2. Trình bày**\n\na) Sách giáo khoa chiếm $40\\%$.\n\nb) Vì $15\\%<20\\%<25\\%<40\\%$ nên sách giáo khoa có nhiều nhất, sách khác có ít nhất.\n\nc) Bảng thống kê (loại sách: tỉ lệ):\n\nSách giáo khoa: $40\\%$\n\nSách tham khảo: $25\\%$\n\nTruyện tranh: $20\\%$\n\nMột số sách khác: $15\\%$\n\n(Kiểm tra: $40\\%+25\\%+20\\%+15\\%=100\\%$.)",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thăng Long"
+ },
+ {
+  "ma_cau": "T1070000002323",
+  "loai": "trac_nghiem",
+  "de": "Trong các phát biểu sau, dữ liệu nào không phải là dữ liệu số?",
+  "lua_chon": [
+   "Số lượng bài tập Toán mà mỗi bạn học sinh lớp 7 làm được trong một tuần.",
+   "Chiều cao (đơn vị cm) của các bạn học sinh lớp 7A.",
+   "Tên các loại hình học sinh yêu thích nhất trong chương trình Toán 7.",
+   "Số lượng học sinh tham gia câu lạc bộ Toán của mỗi lớp khối 7."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Dữ liệu số là dữ liệu cho bằng số (đếm hoặc đo được); dữ liệu cho bằng tên gọi, màu sắc, xếp loại thì không phải dữ liệu số.\n\n**Bước 1.** Đọc từng phương án và xác định đối tượng được thống kê là gì.\n\n**Bước 2.** Với mỗi phương án, hỏi xem giá trị thu được là một con số hay là một tên gọi.\n\n**Bước 3.** Loại các phương án có giá trị là số lượng hoặc số đo, giữ lại phương án có giá trị là tên.\n\n**Phần 2. Trình bày**\n\nPhương án A: số bài tập là số đếm nên là dữ liệu số.\n\nPhương án B: chiều cao tính bằng cm là số đo nên là dữ liệu số.\n\nPhương án C: tên các loại hình là tên gọi, không phải số nên không phải dữ liệu số.\n\nPhương án D: số học sinh của mỗi lớp là số đếm nên là dữ liệu số.\n\nChọn C.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — Trường THCS Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1070000002324",
+  "loai": "trac_nghiem",
+  "de": "Tháng nào có lượng mưa cao nhất?",
+  "lua_chon": [
+   "Tháng 1.",
+   "Tháng 3.",
+   "Tháng 5.",
+   "Tháng 6."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tháng có lượng mưa cao nhất ứng với điểm có giá trị lớn nhất trên biểu đồ đoạn thẳng.\n\n**Bước 1.** Đọc tiêu đề và hai trục để biết trục ngang là tháng, trục đứng là lượng mưa tính bằng mm.\n\n**Bước 2.** Đọc số liệu ghi trên từng điểm của biểu đồ.\n\n**Bước 3.** So sánh các số liệu để tìm giá trị lớn nhất rồi chọn tháng tương ứng với điểm đó.\n\n**Phần 2. Trình bày**\n\nTừ biểu đồ, lượng mưa các tháng 1, 2, 3, 4, 5, 6 lần lượt là $15$; $10$; $8$; $60$; $225$; $206$ (mm).\n\nTa có $225>206>60>15>10>8$.\n\nDo đó lượng mưa cao nhất là $225$ mm, ở tháng $5$.\n\nChọn C.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — Trường THCS Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1070000002325",
+  "loai": "trac_nghiem",
+  "de": "Một cuộc khảo sát cho kết quả về tỉ lệ học sinh khối 7 của một trường THCS yêu thích các thể loại phim như sau.\nThể loại phim: Hài; Khoa học viễn tưởng; Hành động; Hoạt hình.\nTỉ lệ yêu thích: $40\\%$; $10\\%$; $30\\%$; $20\\%$.\nNếu số học sinh tham gia khảo sát yêu thích thể loại phim Khoa học viễn tưởng là 7 học sinh thì tổng số học sinh tham gia khảo sát là",
+  "lua_chon": [
+   "280 học sinh.",
+   "70 học sinh.",
+   "140 học sinh.",
+   "210 học sinh."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết số lượng của một phần và tỉ lệ phần trăm của phần đó thì lấy số lượng chia cho tỉ lệ để tìm tổng.\n\n**Bước 1.** Tìm trong bảng tỉ lệ phần trăm của thể loại phim Khoa học viễn tưởng.\n\n**Bước 2.** Xác định số học sinh ứng với tỉ lệ đó theo đề bài.\n\n**Bước 3.** Chia số học sinh cho tỉ lệ (đổi ra số thập phân) để tìm tổng số học sinh khảo sát.\n\n**Chú ý:** kiểm tra lại bằng cách lấy tổng nhân với tỉ lệ rồi so với số học sinh đã biết.\n\n**Phần 2. Trình bày**\n\nThể loại Khoa học viễn tưởng chiếm $10\\%$ và có $7$ học sinh.\n\nTổng số học sinh tham gia khảo sát là:\n\n$7:10\\%=7:0,1=70$ (học sinh).\n\nChọn B.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — Trường THCS Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1070000002331",
+  "loai": "trac_nghiem",
+  "de": "Cho bảng dữ liệu dưới đây: Thân nhiệt của các bạn trong tổ 3 lớp 7A (°C)\n$36,5$; $-5$; $0$; $37$; $38,1$; $36,3$; $36,7$; $58,8$.\nCó bao nhiêu dữ liệu không hợp lý?",
+  "lua_chon": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Dữ liệu hợp lí là dữ liệu có thể xảy ra trong thực tế của đối tượng được thống kê; ở đây là thân nhiệt của người.\n\n**Bước 1.** Xác định đối tượng thống kê là thân nhiệt của các bạn học sinh, tính bằng °C.\n\n**Bước 2.** Nhớ lại thân nhiệt của người bình thường hoặc khi sốt nằm trong một khoảng nhất định.\n\n**Bước 3.** Kiểm từng giá trị trong bảng xem có nằm trong khoảng đó hay không rồi đếm các giá trị ngoài khoảng.\n\n**Phần 2. Trình bày**\n\nThân nhiệt của người sống nằm trong khoảng từ khoảng $34^\\circ$C đến $42^\\circ$C.\n\nCác giá trị $36,5$; $37$; $38,1$; $36,3$; $36,7$ nằm trong khoảng đó nên hợp lí.\n\nGiá trị $-5$ và $0$ không thể là thân nhiệt của người, giá trị $58,8$ quá cao nên cũng không hợp lí.\n\nVậy có $3$ dữ liệu không hợp lí.\n\nChọn C.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 7 năm 2025-2026 — Trường THCS Chương Dương, phường Hồng Hà, Hà Nội (đề chính thức, ngày 14/3/2026)"
+ }
+]

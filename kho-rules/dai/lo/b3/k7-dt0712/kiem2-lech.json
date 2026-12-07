@@ -1,0 +1,30 @@
+[
+ {
+  "ma_cau": "T1070000001485",
+  "tram": "NDB01349",
+  "kiem": "NDB01349",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Lập bảng, vẽ biểu đồ quạt; nhưng ý 2 phải chia 132 theo tỉ lệ 2:1 (gần chia tỉ lệ NCD00273)."
+ },
+ {
+  "ma_cau": "T1070000003615",
+  "tram": "NDB01349",
+  "kiem": "NDB01349",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Lập bảng, vẽ biểu đồ quạt; nhưng phải chia 132 theo tỉ lệ 2:1 (gần chia tỉ lệ NCD00273)."
+ },
+ {
+  "ma_cau": "T1070000002487",
+  "tram": "NDB03744",
+  "kiem": "NDB03744",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Dãy vòng kín a/b=b/c=c/d=d/a rồi tính M; gần cả 03747 (dãy đối xứng vòng, tính biểu thức)."
+ },
+ {
+  "ma_cau": "T1070000002437",
+  "tram": "NDB01206",
+  "kiem": "NDB01206",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Hỏi loại (đếm phân số là STP tuần hoàn) ⇒ 01206; ranh giới 01206/00443 còn ở C#3 chưa chốt."
+ }
+]

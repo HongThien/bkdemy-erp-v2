@@ -1,0 +1,348 @@
+[
+ {
+  "ma_cau": "T106000000435",
+  "loai": "tra_loi_ngan",
+  "de": "Tính: $-67+47-70$",
+  "dap_an": "-90",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng trừ lần lượt từ trái sang phải, mỗi lần là một phép tính với số nguyên.\n\n**Bước 1.** Làm phép tính đầu tiên $-67+47$: hai số khác dấu nên lấy phần số tự nhiên lớn trừ phần số tự nhiên nhỏ rồi đặt trước kết quả dấu của số có phần số tự nhiên lớn hơn.\n\n**Bước 2.** Lấy kết quả vừa có trừ đi 70, tức là cộng với số đối của 70.\n\n**Bước 3.** Cộng hai số nguyên âm: cộng hai phần số tự nhiên rồi đặt dấu trừ trước kết quả.\n\n**Phần 2. Trình bày**\n\n$-67+47-70$\n\n$=(-20)-70$\n\n$=-90$"
+ },
+ {
+  "ma_cau": "T1060000005017",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $x$, biết: $3^{x+2} \\cdot 5^{x+1} \\cdot 6^x=32805000$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách mỗi luỹ thừa $a^{x+k}$ thành $a^x.a^k$ để mọi luỹ thừa chứa $x$ có **cùng số mũ $x$**, gộp thành một luỹ thừa $(a.b.c)^x$ rồi so sánh hai luỹ thừa cùng cơ số.\n\n**Bước 1.** Tách các luỹ thừa $a^{x+k}=a^x.a^k$.\n\n**Bước 2.** Gom các hệ số (các luỹ thừa không chứa $x$) ra ngoài, các luỹ thừa $a^x$ vào trong ngoặc.\n\n**Bước 3.** Gộp $a^x.b^x.c^x=(a.b.c)^x$.\n\n**Bước 4.** Chia hai vế cho hệ số, viết vế phải thành luỹ thừa cùng cơ số rồi suy ra $x$.\n\n**Phần 2. Trình bày**\n\n$3^{x+2}.5^{x+1}.6^x=3^x.3^2.5^x.5^1.6^x$\n\n$=9.5.(3^x.5^x.6^x)$\n\n$=45.(3.5.6)^x$\n\n$=45.90^x$\n\nDo đó $45.90^x=32805000$, suy ra $90^x=32805000:45=729000$.\n\nMà $729000=90^3$ nên $90^x=90^3$, suy ra $x=3$.\n\nVậy $x=3$."
+ },
+ {
+  "ma_cau": "T106000000855",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên nhỏ nhất có bốn chữ số, biết rằng khi chia số đó cho 12, 15 và 18 đều có cùng một số dư khác 0.",
+  "dap_an": "1081",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bớt số dư chung đi thì số còn lại chia hết cho cả 12, 15, 18, tức là một bội chung của ba số; số dư phải nhỏ hơn 12 và khác 0.\n\n**Bước 1.** Gọi số cần tìm là $n$, số dư chung là $r$; số dư khi chia cho 12 phải nhỏ hơn 12 nên $r$ chỉ nhận các giá trị từ 1 đến 11.\n\n**Bước 2.** Vì $n$ chia cho 12, 15, 18 đều dư $r$ nên $n-r$ chia hết cho cả ba số, tức $n-r$ là bội chung của 12, 15, 18.\n\n**Bước 3.** Tìm BCNN của ba số bằng cách phân tích ra thừa số nguyên tố, rồi liệt kê các bội của BCNN để có mọi bội chung.\n\n**Bước 4.** Từ $n=(n-r)+r$ với $1\\le r\\le11$, xét các bội chung lớn dần để tìm số có bốn chữ số nhỏ nhất, chọn $r$ nhỏ nhất.\n\n**Bước 5.** Thử lại số tìm được bằng cách chia lần lượt cho 12, 15, 18.\n\n**Chú ý:** số dư lớn nhất chỉ là 11, nên một bội chung có ba chữ số cộng thêm số dư vẫn có thể chưa đủ bốn chữ số — phải kiểm tra bội chung lớn nhất có ba chữ số trước.\n\n**Phần 2. Trình bày**\n\nGọi số cần tìm là $n$ và số dư chung là $r$. Vì số dư nhỏ hơn số chia 12 và khác 0 nên $1\\le r\\le11$.\n\nVì $n$ chia cho 12, 15, 18 đều dư $r$ nên $(n-r)\\vdots12$, $(n-r)\\vdots15$, $(n-r)\\vdots18$.\n\n$\\Rightarrow n-r\\in\\text{BC}(12,15,18)$\n\n$12=2^2.3$; $15=3.5$; $18=2.3^2$\n\n$\\text{BCNN}(12,15,18)=2^2.3^2.5=180$\n\n$\\text{BC}(12,15,18)=\\text{B}(180)=\\{0;180;360;540;720;900;1080;\\dots\\}$\n\nNếu $n-r\\le900$ thì $n\\le900+11=911$, không có bốn chữ số nên loại.\n\nNếu $n-r=1080$ thì $n=1080+r$, có bốn chữ số.\n\n$n$ nhỏ nhất khi $r$ nhỏ nhất, tức $r=1$, khi đó $n=1080+1=1081$.\n\nThử lại: $1081=12.90+1=15.72+1=18.60+1$ nên 1081 chia cho 12, 15, 18 đều dư 1.\n\nVậy số cần tìm là 1081."
+ },
+ {
+  "ma_cau": "T106000000444",
+  "loai": "trac_nghiem",
+  "de": "Chữ số thích hợp ở dấu $*$ để số $\\overline{37*}$ chia hết cho cả 2 và 9 là:",
+  "lua_chon": [
+   "9",
+   "0",
+   "6",
+   "8"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét chia hết cho 2 **trước** để thu hẹp các chữ số có thể chọn, rồi mới dùng dấu hiệu chia hết cho 9.\n\n**Bước 1.** Dùng dấu hiệu chia hết cho 2: chữ số tận cùng $*$ phải là chữ số chẵn, nên chỉ còn năm khả năng.\n\n**Bước 2.** Dùng dấu hiệu chia hết cho 9: tổng các chữ số $3+7+*$ phải chia hết cho 9.\n\n**Bước 3.** Thử từng chữ số chẵn ở bước 1 vào tổng để chọn chữ số thoả mãn cả hai điều kiện cùng lúc.\n\n**Chú ý:** chữ số phải thoả cả hai điều kiện, chỉ thoả một điều kiện là chưa đủ (chữ số 0 chia hết cho 2 nhưng làm tổng các chữ số bằng 10).\n\nThử lại: $378:2=189$ và $378:9=42$ (đúng).\n\n**Phần 2. Trình bày**\n\nVì $\\overline{37*}$ chia hết cho 2 nên $*\\in\\{0;2;4;6;8\\}$.\n\nVì $\\overline{37*}$ chia hết cho 9 nên $(3+7+*)\\vdots 9$ hay $(10+*)\\vdots 9$.\n\nTrong các chữ số chẵn trên, chỉ có $*=8$ thoả mãn vì $10+8=18\\vdots 9$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1060000001003",
+  "loai": "tra_loi_ngan",
+  "de": "Số phần tử của tập hợp $M=\\{x\\in\\mathbb{N}\\mid x+2<8\\}$ là …",
+  "dap_an": "6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa điều kiện $x+2<8$ về dạng $x<$ một số rồi liệt kê các số tự nhiên thoả mãn.\n\n**Bước 1.** Tìm số lớn nhất mà $x+2$ còn nhỏ hơn 8 để biết $x$ nhỏ hơn số nào.\n\n**Bước 2.** Liệt kê các số tự nhiên $x$ thoả mãn, nhớ rằng số tự nhiên bắt đầu từ 0.\n\n**Bước 3.** Đếm số phần tử vừa liệt kê.\n\n**Chú ý:** $\\mathbb{N}$ có số 0 nên đừng bỏ sót phần tử 0.\n\n**Phần 2. Trình bày**\n\nVì $x+2<8$ mà $6+2=8$ nên $x<6$.\n\nDo $x\\in\\mathbb{N}$ nên $M=\\{0; 1; 2; 3; 4; 5\\}$.\n\nTập hợp $M$ có 6 phần tử."
+ },
+ {
+  "ma_cau": "T1060000001506",
+  "loai": "tra_loi_ngan",
+  "de": "Tính: $-(-348)+(-218)+402-8$.",
+  "dap_an": "524",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ một số nguyên là cộng với số đối của nó; sau đó cộng trừ lần lượt từ trái sang phải.\n\n**Bước 1.** Nhìn các dấu trừ đứng trước số (có −(−348)): áp dụng quy tắc trừ, tức là trừ đi một số bằng cộng với số đối của nó, nên hai dấu trừ liền nhau thành dấu cộng.\n\n**Bước 2.** Viết lại biểu thức không còn ngoặc, giữ nguyên thứ tự các số hạng.\n\n**Bước 3.** Cộng trừ lần lượt từ trái sang phải; hai số khác dấu thì bỏ dấu \"−\" của số âm, lấy số lớn trừ số nhỏ rồi đặt dấu của số lớn hơn trước kết quả.\n\n**Bước 4.** Soát lại dấu ở mỗi bước trung gian trước khi viết kết quả cuối.\n\n**Chú ý:** trừ cho một số âm thì được cộng với số đối của nó: $-(-a)=a$.\n\n**Phần 2. Trình bày**\n\n$-(-348)+(-218)+402-8$\n\n$=348-218+402-8$\n\n$=130+402-8$\n\n$=532-8$\n\n$=524$"
+ },
+ {
+  "ma_cau": "T106000000510",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $56:(x-3)=8$",
+  "dap_an": "10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** coi cả cụm $(x-3)$ là **số chia** chưa biết.\n\n**Bước 1.** Xác định vai trò: trong phép chia $56:(x-3)=8$, cụm $(x-3)$ là số chia.\n\n**Bước 2.** Tìm số chia bằng cách lấy số bị chia chia cho thương.\n\n**Bước 3.** Biết giá trị của $x-3$ rồi thì $x$ là số bị trừ: lấy hiệu cộng với số trừ.\n\nThử lại: $56:(10-3)=56:7=8$ (đúng).\n\n**Phần 2. Trình bày**\n\n$56:(x-3)=8$\n\n$x-3=56:8$\n\n$x-3=7$\n\n$x=7+3$\n\n$x=10$"
+ },
+ {
+  "ma_cau": "T1060000005288",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên nhỏ nhất có ba chữ số, biết rằng số đó chia $7$ dư $3$ và chia $11$ dư $5$.",
+  "dap_an": "115",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa số cần tìm về dạng bội của $\\text{BCNN}(7,11)$ cộng với một số dư $q$ rồi đi tìm $q$.\n\n**Bước 1.** Tính $\\text{BCNN}(7,11)$, gọi $q$ là số dư khi chia số cần tìm $a$ cho bội chung nhỏ nhất đó, rồi viết $a$ theo $k$ và $q$.\n\n**Bước 2.** Số hạng chứa $k$ chia hết cho $7$ nên $q$ chia $7$ cũng dư $3$: liệt kê các giá trị $q$ có thể.\n\n**Bước 3.** Làm tương tự với số chia $11$, rồi chọn giá trị $q$ có mặt trong cả hai tập hợp.\n\n**Bước 4.** Cho $k$ nhận các giá trị từ nhỏ đến lớn, lấy số đầu tiên có đủ ba chữ số.\n\n**Chú ý:** số dư $q$ phải nhỏ hơn số chia $77$; số tìm được phải có đúng ba chữ số.\n\n**Phần 2. Trình bày**\n\nGọi số cần tìm là $a$ ($a\\in\\mathbb{N}$).\n\nTa có $\\text{BCNN}(7,11)=77$.\n\nCoi $a$ chia $77$ dư $q$.\n\nSuy ra $a=77k+q$ với $k\\in\\mathbb{N}$, $0\\le q\\le 76$.\n\nVì $a$ chia $7$ dư $3$ mà $77k\\vdots 7$\n\nnên $q$ chia $7$ dư $3$.\n\nSuy ra $q\\in\\{3;10;17;24;31;38;45;52;59;66;73\\}$.\n\nVì $a$ chia $11$ dư $5$ mà $77k\\vdots 11$\n\nnên $q$ chia $11$ dư $5$.\n\nSuy ra $q\\in\\{5;16;27;38;49;60;71\\}$.\n\nDo đó $q=38$.\n\nSuy ra $a=77k+38$.\n\nĐể $a$ nhỏ nhất thì $k$ nhỏ nhất.\n\nVới $k=0$ thì $a=38$ (loại).\n\nVới $k=1$ thì $a=115$ (thỏa mãn).\n\nVậy số cần tìm là $115$."
+ },
+ {
+  "ma_cau": "T106000000153",
+  "loai": "trac_nghiem",
+  "de": "Chọn khẳng định đúng trong các khẳng định sau",
+  "lua_chon": [
+   "Hợp số là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó.",
+   "Số 3 là số nguyên tố nhỏ nhất.",
+   "Số nguyên tố là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó.",
+   "Mọi số nguyên tố đều là số lẻ."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đối chiếu từng khẳng định với **định nghĩa** số nguyên tố và hợp số.\n\n**Bước 1.** Nhớ định nghĩa: số nguyên tố có đúng hai ước, còn hợp số có nhiều hơn hai ước.\n\n**Bước 2.** Xét khẳng định A: đối chiếu mô tả \"chỉ có hai ước\" với định nghĩa hợp số ở bước 1.\n\n**Bước 3.** Xét khẳng định B và D bằng cách tìm số nguyên tố nhỏ hơn 3 và số nguyên tố chẵn, rồi xét khẳng định C.\n\n**Chú ý:** số 2 vừa là số nguyên tố nhỏ nhất vừa là số nguyên tố chẵn duy nhất.\n\n**Phần 2. Trình bày**\n\nKhẳng định A sai vì hợp số có nhiều hơn hai ước (chỉ có hai ước là định nghĩa của số nguyên tố).\n\nKhẳng định B sai vì số 2 là số nguyên tố và 2 nhỏ hơn 3.\n\nKhẳng định D sai vì số 2 là số nguyên tố nhưng là số chẵn.\n\nKhẳng định C đúng theo định nghĩa số nguyên tố.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T106000000346",
+  "loai": "tu_luan",
+  "de": "a) Viết tập hợp $M$ các số tự nhiên chẵn nhỏ hơn 20 bằng cách liệt kê các phần tử của tập hợp.\nb) Cho tập hợp $N=\\{0;5;10;15;20;25;30\\}$. Hãy viết tập hợp $N$ bằng cách chỉ ra tính chất đặc trưng của tập hợp.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a liệt kê **từng phần tử một lần**, nhớ số 0 cũng là số tự nhiên chẵn; ý b tìm **điều chung** của mọi phần tử.\n\n**Bước 1.** Ý a: liệt kê các số tự nhiên chẵn bắt đầu từ 0 và dừng ở số chẵn lớn nhất còn nhỏ hơn 20.\n\n**Bước 2.** Viết các phần tử trong dấu ngoặc nhọn, cách nhau bởi dấu chấm phẩy.\n\n**Bước 3.** Ý b: quan sát các phần tử của $N$ để tìm điều chung, thấy chúng cách đều nhau và cùng một dạng chia hết.\n\n**Bước 4.** Xác định phần tử nhỏ nhất và lớn nhất của $N$ để đặt điều kiện giới hạn, rồi viết theo dạng $x\\in\\mathbb{N}$ cùng điều kiện.\n\n**Chú ý:** $0$ là số tự nhiên chẵn nên phải có mặt trong $M$.\n\n**Phần 2. Trình bày**\n\na) Các số tự nhiên chẵn nhỏ hơn 20 là $0;2;4;6;8;10;12;14;16;18$.\n\nVậy $M=\\{0;2;4;6;8;10;12;14;16;18\\}$.\n\nb) Các phần tử của $N$ đều là số tự nhiên chia hết cho 5 và không vượt quá 30.\n\nVậy $N=\\{x\\in\\mathbb{N}\\mid x\\vdots 5\\text{ và }x\\le 30\\}$."
+ },
+ {
+  "ma_cau": "T106000000304",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính (tính hợp lí nếu có thể): $2025-(122+2025)+(122-325)$",
+  "dap_an": "-325",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bỏ dấu ngoặc rồi gom các cặp số đối nhau ($2025$ với $-2025$, $122$ với $-122$) cho tổng bằng 0.\n\n**Bước 1.** Nhận ra các số 2025 và 122 xuất hiện hai lần với dấu trái nhau, nên có thể triệt tiêu cho nhau.\n\n**Bước 2.** Bỏ ngoặc theo quy tắc dấu ngoặc: ngoặc có dấu trừ đứng trước thì đổi dấu từng số hạng trong ngoặc, ngoặc có dấu cộng thì giữ nguyên.\n\n**Bước 3.** Nhóm các cặp số đối nhau lại với nhau, mỗi cặp có tổng bằng 0.\n\n**Bước 4.** Số hạng còn lại sau khi triệt tiêu chính là kết quả của phép tính.\n\n**Chú ý:** dấu trừ đứng trước ngoặc làm đổi dấu **mọi** số hạng trong ngoặc, kể cả số hạng thứ hai.\n\n**Phần 2. Trình bày**\n\n$2025-(122+2025)+(122-325)$\n\n$=2025-122-2025+122-325$\n\n$=(2025-2025)+(122-122)-325$\n\n$=0+0-325$\n\n$=-325$"
+ },
+ {
+  "ma_cau": "T106000000313",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $4^3.4$ bằng",
+  "lua_chon": [
+   "$4^4$",
+   "$4$",
+   "$4^2$",
+   "$4^3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai thừa số cùng cơ số 4 nên nhân bằng cách cộng số mũ, và $4=4^1$.\n\n**Bước 1.** Nhận ra hai thừa số $4^3$ và $4$ có cùng cơ số là 4, nên dùng quy tắc nhân hai luỹ thừa cùng cơ số.\n\n**Bước 2.** Viết thừa số $4$ dưới dạng luỹ thừa có số mũ 1 để áp dụng được quy tắc.\n\n**Bước 3.** Giữ nguyên cơ số, cộng hai số mũ rồi đối chiếu với các phương án.\n\n**Chú ý:** số mũ của $4$ là 1 chứ không phải 0, nên đừng cộng thiếu số mũ.\n\n**Phần 2. Trình bày**\n\n$4^3.4$\n\n$=4^3.4^1$\n\n$=4^4$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1060000005303",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên nhỏ nhất có ba chữ số, biết rằng số đó chia $6$ dư $1$, chia $10$ dư $5$ và chia $15$ dư $10$.",
+  "dap_an": "115",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng thêm cùng một số vào số cần tìm thì được số chia hết cho cả $6$, $10$ và $15$.\n\n**Bước 1.** Lấy từng số chia trừ đi số dư tương ứng: cả ba phép chia đều thiếu cùng $5$ đơn vị.\n\n**Bước 2.** Cộng thêm $5$ vào số cần tìm $a$ thì được số chia hết cho cả ba số chia, tức là một bội chung của chúng.\n\n**Bước 3.** Tính $\\text{BCNN}(6,10,15)$ rồi viết tập hợp các bội chung.\n\n**Bước 4.** Chọn bội chung nhỏ nhất sao cho $a$ có đủ ba chữ số, sau đó trừ đi phần đã cộng thêm.\n\n**Chú ý:** điều kiện ba chữ số là của $a$, không phải của $a+5$.\n\n**Phần 2. Trình bày**\n\nGọi số cần tìm là $a$ ($a\\in\\mathbb{N}$).\n\nVì $a$ chia $6$ dư $1$ nên $a+5\\vdots 6$.\n\nVì $a$ chia $10$ dư $5$ nên $a+5\\vdots 10$.\n\nVì $a$ chia $15$ dư $10$ nên $a+5\\vdots 15$.\n\nSuy ra $a+5\\in\\text{BC}(6,10,15)$.\n\nTa có $6=2.3$, $10=2.5$, $15=3.5$.\n\nSuy ra $\\text{BCNN}(6,10,15)=2.3.5=30$.\n\nSuy ra $\\text{BC}(6,10,15)=\\text{B}(30)=\\{0;30;60;90;120;150;\\dots\\}$\n\nDo đó $a+5\\in\\{0;30;60;90;120;150;\\dots\\}$\n\nVì $a$ có ba chữ số nên $a\\ge 100$, suy ra $a+5\\ge 105$.\n\nMà $a$ nhỏ nhất nên $a+5=120$.\n\n$a=120-5$\n\n$a=115$\n\nVậy số cần tìm là $115$."
+ },
+ {
+  "ma_cau": "T106000000043",
+  "loai": "trac_nghiem",
+  "de": "Trong các số sau số nào chia hết cho cả 2, 3, 5 và 9:",
+  "lua_chon": [
+   "1089",
+   "2430",
+   "1830",
+   "1035"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét dấu hiệu chia hết cho 2 và 5 trước vì nó chốt ngay chữ số tận cùng, rồi mới xét dấu hiệu chia hết cho 9.\n\n**Bước 1.** Số chia hết cho cả 2 và 5 thì có chữ số tận cùng là 0, nên loại các số không tận cùng bằng 0.\n\n**Bước 2.** Với các số còn lại, tính tổng các chữ số rồi xét xem tổng đó có chia hết cho 9 hay không.\n\n**Bước 3.** Số chia hết cho 9 thì cũng chia hết cho 3, nên chỉ cần số còn lại thoả mãn dấu hiệu chia hết cho 9.\n\n**Chú ý:** chia hết cho 3 chưa chắc chia hết cho 9, nên số có tổng chữ số chia hết cho 3 mà không chia hết cho 9 là bẫy.\n\n**Phần 2. Trình bày**\n\nCác số 1089 và 1035 có chữ số tận cùng là 9 và 5, không phải 0 nên không chia hết cho cả 2 và 5.\n\nCác số 2430 và 1830 có chữ số tận cùng là 0 nên chia hết cho cả 2 và 5.\n\nSố 2430 có tổng các chữ số là $2+4+3+0=9$, mà $9\\vdots9$ nên $2430\\vdots9$ và $2430\\vdots3$.\n\nSố 1830 có tổng các chữ số là $1+8+3+0=12$, mà $12\\not\\vdots9$ nên $1830\\not\\vdots9$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T106000000655",
+  "loai": "tu_luan",
+  "de": "Viết lại tập hợp sau theo hai cách: Tập hợp $B$ gồm các số tự nhiên lớn hơn 6, nhỏ hơn 40 và chia hết cho 4.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số cần tìm vừa là **bội của 4** vừa nằm giữa 6 và 40 nên tìm các bội của 4 rồi lọc theo khoảng.\n\n**Bước 1.** Đổi \"chia hết cho 4\" thành \"là bội của 4\" rồi liệt kê các bội của 4 bằng cách nhân 4 lần lượt với $0;1;2;3;\\dots$\n\n**Bước 2.** Lọc các bội theo khoảng $6<x<40$: bỏ các bội không lớn hơn 6 và bỏ các bội không nhỏ hơn 40.\n\n**Bước 3.** Cách liệt kê: viết các bội còn lại trong dấu ngoặc nhọn, mỗi phần tử một lần.\n\n**Bước 4.** Cách chỉ ra tính chất đặc trưng: giữ nguyên hai điều kiện $6<x<40$ và \"chia hết cho 4\" sau dấu gạch đứng.\n\n**Chú ý:** 40 cũng là bội của 4 nhưng đề viết \"nhỏ hơn 40\" nên không lấy.\n\n**Phần 2. Trình bày**\n\nVì $x$ chia hết cho 4 nên $x\\in\\text{B}(4)=\\{0;4;8;12;16;20;24;28;32;36;40;\\dots\\}$\n\nVì $6<x<40$ nên $x\\in\\{8;12;16;20;24;28;32;36\\}$.\n\nCách 1 (liệt kê các phần tử): $B=\\{8;12;16;20;24;28;32;36\\}$\n\nCách 2 (chỉ ra tính chất đặc trưng): $B=\\{x\\in\\mathbb{N}\\mid 6<x<40,\\ x\\vdots 4\\}$"
+ },
+ {
+  "ma_cau": "T1060000001555",
+  "loai": "tu_luan",
+  "de": "Tính: $(-41).(-15).6.7$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đếm số thừa số âm để biết dấu của tích, rồi nhân các phần số tự nhiên với nhau.\n\n**Bước 1.** Xác định dấu của tích (hai thừa số âm): có số lẻ thừa số âm thì tích âm, số chẵn thừa số âm thì tích dương, có thừa số 0 thì tích bằng 0.\n\n**Bước 2.** Nhân lần lượt từ trái sang phải; mỗi lần nhân hai số: cùng dấu cho tích dương, khác dấu cho tích âm.\n\n**Bước 3.** Đối chiếu dấu của kết quả với dấu đã xác định ở bước 1.\n\n**Chú ý:** chỉ cần một thừa số bằng 0 thì cả tích bằng 0.\n\n**Phần 2. Trình bày**\n\n$(-41).(-15).6.7$\n\n$=615.6.7$\n\n$=3690.7$\n\n$=25830$"
+ },
+ {
+  "ma_cau": "T1060000005126",
+  "loai": "tra_loi_ngan",
+  "de": "Có bao nhiêu số tự nhiên $x$ thỏa mãn $75 \\le x < 120$?",
+  "dap_an": "45",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số tự nhiên liên tiếp từ số đầu đến số cuối: đếm bằng hiệu hai đầu (lưu ý đầu nào được lấy).\n\n**Bước 1.** Xác định số đầu và số cuối thực sự được lấy.\n\n**Bước 2.** Số các số tự nhiên liên tiếp từ $m$ đến $n$ là $n-m+1$.\n\n**Phần 2. Trình bày**\n\nVì $75\\le x<120$ nên $x$ chạy từ $75$ đến $119$.\n\nSố giá trị của $x$ là $119-75+1=45$.\n\nVậy có 45 số."
+ },
+ {
+  "ma_cau": "T1060000004945",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm hai số tự nhiên $a$ và $b$ với $a<b$, biết $\\text{BCNN}(a,b)=216$ và $a.b=2592$.",
+  "dap_an": "$(a;b)\\in\\{(12;216);(24;108)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ để tìm UCLN, rồi đặt $a=d.m$, $b=d.n$ với $m,n$ nguyên tố cùng nhau.\n\n**Bước 1.** Tính $\\text{UCLN}(a,b)=a.b:\\text{BCNN}(a,b)$.\n\n**Bước 2.** Đặt $a=d.m$, $b=d.n$ với $\\text{UCLN}(m,n)=1$ và $m<n$; thay vào tích $a.b$ để tìm $m.n$.\n\n**Bước 3.** Liệt kê các cặp $(m;n)$ có tích $m.n$ vừa tìm, $m<n$, rồi loại cặp không nguyên tố cùng nhau.\n\n**Bước 4.** Tính lại $a=d.m$, $b=d.n$ và kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ nên $\\text{UCLN}(a,b)=2592:216=12$.\n\nĐặt $a=12.m$, $b=12.n$ với $m,n\\in\\mathbb{N}^*$, $\\text{UCLN}(m,n)=1$ và $m<n$ (vì $a<b$).\n\nKhi đó $a.b=12.m.12.n=144.m.n=2592$ nên $m.n=2592:144=18$.\n\nCác cặp $(m;n)$ với $m<n$ và $m.n=18$:\n\nVới $m=1$, $n=18$: $\\text{UCLN}(1,18)=1$ nên nhận, khi đó $a=12.1=12$, $b=12.18=216$.\n\nVới $m=2$, $n=9$: $\\text{UCLN}(2,9)=1$ nên nhận, khi đó $a=12.2=24$, $b=12.9=108$.\n\nVới $m=3$, $n=6$: $\\text{UCLN}(3,6)=3\\ne 1$ nên loại.\n\nVậy $(a;b)\\in\\{(12;216);(24;108)\\}$."
+ },
+ {
+  "ma_cau": "T106000000344",
+  "loai": "trac_nghiem",
+  "de": "Số nào sau đây chia hết cho cả 2; 5 và 9?",
+  "lua_chon": [
+   "1032",
+   "1260",
+   "210",
+   "503"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia hết cho cả 2 và 5 thì chữ số tận cùng phải là 0; rồi mới xét tổng các chữ số cho 9.\n\n**Bước 1.** Dùng dấu hiệu chia hết cho 2 và 5 để loại các số không tận cùng bằng 0.\n\n**Bước 2.** Với các số còn lại, tính tổng các chữ số của từng số.\n\n**Bước 3.** Chọn số có tổng các chữ số chia hết cho 9 theo dấu hiệu chia hết cho 9.\n\n**Chú ý:** số chia hết cho 2 và 5 chưa chắc chia hết cho 9, nên không dừng lại sau bước đầu.\n\n**Phần 2. Trình bày**\n\nCác số chia hết cho cả 2 và 5 phải có chữ số tận cùng bằng 0, nên chỉ còn 1260 và 210.\n\nTa có $1+2+6+0=9$ chia hết cho 9 nên $1260\\vdots 9$.\n\nTa có $2+1+0=3$ không chia hết cho 9 nên $210\\not\\vdots 9$.\n\nVậy số chia hết cho cả 2; 5 và 9 là 1260.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T106000000471",
+  "loai": "trac_nghiem",
+  "de": "Cho tập hợp $M$ các số nguyên tố nhỏ hơn 6. Cách viết nào sau đây là đúng:",
+  "lua_chon": [
+   "$M=\\{2;3;5\\}$",
+   "$M=\\{2,3,5\\}$",
+   "$M=(2;3;5)$",
+   "$M=(2,3,5)$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm đúng các phần tử của $M$ rồi chọn cách viết tập hợp đúng quy ước: dấu ngoặc nhọn, các phần tử cách nhau bởi dấu chấm phẩy.\n\n**Bước 1.** Liệt kê các số nguyên tố nhỏ hơn 6: chỉ kiểm các số 2, 3, 4, 5 vì 0 và 1 không phải số nguyên tố.\n\n**Bước 2.** Loại phương án viết bằng dấu ngoặc tròn, vì tập hợp phải viết trong dấu ngoặc nhọn.\n\n**Bước 3.** Trong hai phương án còn lại, chọn cách viết dùng dấu chấm phẩy để ngăn cách các phần tử.\n\n**Chú ý:** 4 là hợp số (chia hết cho 2) nên không thuộc tập $M$.\n\n**Phần 2. Trình bày**\n\nCác số nguyên tố nhỏ hơn 6 là $2;3;5$.\n\nVậy $M=\\{2;3;5\\}$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1060000001441",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $x(x+2)(7-x)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tích bằng 0 khi có ít nhất một thừa số bằng 0: xét từng thừa số chứa $x$ bằng 0 rồi gộp các giá trị tìm được.\n\n**Bước 1.** Xác định ba thừa số của tích: $x$, $(x+2)$ và $(7-x)$.\n\n**Bước 2.** Một tích bằng 0 khi ít nhất một thừa số bằng 0, nên xét từng thừa số bằng 0.\n\n**Bước 3.** Giải ba trường hợp (tìm thành phần chưa biết) rồi viết đủ các giá trị của $x$.\n\n**Chú ý:** Phải xét đủ MỌI thừa số chứa $x$ và liệt kê đủ các giá trị của $x$, không bỏ sót trường hợp nào.\n\n**Phần 2. Trình bày**\n\n$x(x+2)(7-x)=0$\n\nSuy ra $x=0$ hoặc $x+2=0$ hoặc $7-x=0$.\n\n$x+2=0$ thì $x=0-2=-2$.\n\n$7-x=0$ thì $x=7-0=7$.\n\nVậy $x=0$; $x=-2$ hoặc $x=7$."
+ },
+ {
+  "ma_cau": "T106000000052",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính (tính nhanh nếu có thể): $120-(136-6^2):4+2025^0$",
+  "dap_an": "96",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trong ngoặc làm luỹ thừa trước rồi mới trừ, ngoài ngoặc chia trước rồi cộng trừ từ trái sang phải.\n\n**Bước 1.** Trong ngoặc, tính luỹ thừa $6^2$ trước rồi mới thực hiện phép trừ.\n\n**Bước 2.** Thay $2025^0$ bằng giá trị của luỹ thừa số mũ 0, và thực hiện phép chia $:4$ cho kết quả ngoặc.\n\n**Bước 3.** Tính cộng trừ lần lượt từ trái sang phải với các số còn lại.\n\n**Chú ý:** $2025^0=1$, không phải 0 cũng không phải 2025.\n\n**Phần 2. Trình bày**\n\n$120-(136-6^2):4+2025^0$\n\n$=120-(136-36):4+1$\n\n$=120-100:4+1$\n\n$=120-25+1$\n\n$=96$"
+ },
+ {
+  "ma_cau": "T1060000004924",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm các số tự nhiên $a,\\ b$ ($a<b$) biết $a.b=1050$ và $\\text{BCNN}(a,b)=210$.",
+  "dap_an": "$(a;b)\\in\\{(5;210);(10;105);(15;70);(30;35)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ để tìm UCLN, rồi đặt $a=d.m$, $b=d.n$ với $m,n$ nguyên tố cùng nhau.\n\n**Bước 1.** Tính $\\text{UCLN}(a,b)=a.b:\\text{BCNN}(a,b)$.\n\n**Bước 2.** Đặt $a=d.m$, $b=d.n$ với $\\text{UCLN}(m,n)=1$ và $m<n$; thay vào tích $a.b$ để tìm $m.n$.\n\n**Bước 3.** Liệt kê các cặp $(m;n)$ có tích $m.n$ vừa tìm, $m<n$, rồi loại cặp không nguyên tố cùng nhau.\n\n**Bước 4.** Tính lại $a=d.m$, $b=d.n$ và kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ nên $\\text{UCLN}(a,b)=1050:210=5$.\n\nĐặt $a=5.m$, $b=5.n$ với $m,n\\in\\mathbb{N}^*$, $\\text{UCLN}(m,n)=1$ và $m<n$ (vì $a<b$).\n\nKhi đó $a.b=5.m.5.n=25.m.n=1050$ nên $m.n=1050:25=42$.\n\nCác cặp $(m;n)$ với $m<n$ và $m.n=42$:\n\nVới $m=1$, $n=42$: $\\text{UCLN}(1,42)=1$ nên nhận, khi đó $a=5.1=5$, $b=5.42=210$.\n\nVới $m=2$, $n=21$: $\\text{UCLN}(2,21)=1$ nên nhận, khi đó $a=5.2=10$, $b=5.21=105$.\n\nVới $m=3$, $n=14$: $\\text{UCLN}(3,14)=1$ nên nhận, khi đó $a=5.3=15$, $b=5.14=70$.\n\nVới $m=6$, $n=7$: $\\text{UCLN}(6,7)=1$ nên nhận, khi đó $a=5.6=30$, $b=5.7=35$.\n\nVậy $(a;b)\\in\\{(5;210);(10;105);(15;70);(30;35)\\}$."
+ },
+ {
+  "ma_cau": "T106000000389",
+  "loai": "trac_nghiem",
+  "de": "Trong các số sau đây, số nào chia hết cho cả 3 và 5?",
+  "lua_chon": [
+   "2015",
+   "2020",
+   "2030",
+   "2025"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia hết cho 5 xét **chữ số tận cùng**, chia hết cho 3 xét **tổng các chữ số**.\n\n**Bước 1.** Xét dấu hiệu chia hết cho 5: số có chữ số tận cùng là 0 hoặc 5.\n\n**Bước 2.** Với các số thoả mãn bước 1, tính tổng các chữ số rồi xét dấu hiệu chia hết cho 3.\n\n**Bước 3.** Chọn số thoả mãn cả hai dấu hiệu.\n\n**Chú ý:** cả bốn số đều chia hết cho 5, nên phải xét dấu hiệu chia hết cho 3 mới phân biệt được.\n\n**Phần 2. Trình bày**\n\nCả bốn số $2015;2020;2030;2025$ đều có chữ số tận cùng là 0 hoặc 5 nên đều chia hết cho 5.\n\n$2+0+1+5=8$ không chia hết cho 3 nên $2015\\not\\vdots 3$.\n\n$2+0+2+0=4$ không chia hết cho 3 nên $2020\\not\\vdots 3$.\n\n$2+0+3+0=5$ không chia hết cho 3 nên $2030\\not\\vdots 3$.\n\n$2+0+2+5=9$ chia hết cho 3 nên $2025\\vdots 3$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T106000000654",
+  "loai": "tu_luan",
+  "de": "Viết lại tập hợp sau theo hai cách: Tập hợp $A$ bao gồm các số tự nhiên lớn hơn 5 và không vượt quá 9.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"lớn hơn 5\" **không** lấy số 5, còn \"không vượt quá 9\" **có** lấy số 9.\n\n**Bước 1.** Đổi hai điều kiện của đề thành bất đẳng thức: \"lớn hơn 5\" là $x>5$, \"không vượt quá 9\" là $x\\le 9$.\n\n**Bước 2.** Cách liệt kê: viết lần lượt các số tự nhiên thoả mãn cả hai điều kiện, nhớ loại số 5 và giữ số 9.\n\n**Bước 3.** Cách chỉ ra tính chất đặc trưng: viết $x\\in\\mathbb{N}$ rồi ghép hai điều kiện vào sau dấu gạch đứng.\n\n**Chú ý:** \"không vượt quá 9\" có nghĩa là nhỏ hơn hoặc bằng 9.\n\n**Phần 2. Trình bày**\n\nCách 1 (liệt kê các phần tử): $A=\\{6;7;8;9\\}$\n\nCách 2 (chỉ ra tính chất đặc trưng): $A=\\{x\\in\\mathbb{N}\\mid 5<x\\le 9\\}$"
+ },
+ {
+  "ma_cau": "T1060000001322",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $(-135)+[128+(-28)+(-47)]$",
+  "dap_an": "-82",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất **giao hoán** và **kết hợp** của phép cộng để nhóm các số thuận tiện: làm trong ngoặc vuông trước, trong đó ghép $128$ với $-28$ để ra số tròn trăm.\n\n**Bước 1.** Đổi các phép trừ thành phép cộng với số đối (nếu có) rồi quan sát kĩ các số hạng.\n\n**Bước 2.** Tìm các số hạng ghép được với nhau cho kết quả đẹp (hai số đối nhau, hoặc tổng tròn chục, tròn trăm).\n\n**Bước 3.** Dùng giao hoán, kết hợp để nhóm chúng lại, tính từng nhóm rồi cộng các kết quả.\n\n**Chú ý:** khi đổi phép trừ thành cộng, nhớ đổi dấu số đứng sau phép trừ.\n\n**Phần 2. Trình bày**\n\n$(-135)+[128+(-28)+(-47)]$\n\n$=(-135)+[100+(-47)]$\n\n$=(-135)+53$\n\n$=-82$"
+ },
+ {
+  "ma_cau": "T1060000005014",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $x$, biết: $2^{x+3} \\cdot 5^{x+2}=200000$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách mỗi luỹ thừa $a^{x+k}$ thành $a^x.a^k$ để mọi luỹ thừa chứa $x$ có **cùng số mũ $x$**, gộp thành một luỹ thừa $(a.b.c)^x$ rồi so sánh hai luỹ thừa cùng cơ số.\n\n**Bước 1.** Tách các luỹ thừa $a^{x+k}=a^x.a^k$.\n\n**Bước 2.** Gom các hệ số (các luỹ thừa không chứa $x$) ra ngoài, các luỹ thừa $a^x$ vào trong ngoặc.\n\n**Bước 3.** Gộp $a^x.b^x.c^x=(a.b.c)^x$.\n\n**Bước 4.** Chia hai vế cho hệ số, viết vế phải thành luỹ thừa cùng cơ số rồi suy ra $x$.\n\n**Phần 2. Trình bày**\n\n$2^{x+3}.5^{x+2}=2^x.2^3.5^x.5^2$\n\n$=8.25.(2^x.5^x)$\n\n$=200.(2.5)^x$\n\n$=200.10^x$\n\nDo đó $200.10^x=200000$, suy ra $10^x=200000:200=1000$.\n\nMà $1000=10^3$ nên $10^x=10^3$, suy ra $x=3$.\n\nVậy $x=3$."
+ },
+ {
+  "ma_cau": "T106000000637",
+  "loai": "tra_loi_ngan",
+  "de": "Trong buổi lễ sơ kết học kì I của trường A, số phần thưởng của học sinh khối lớp 6 là số tự nhiên nhỏ nhất thỏa mãn khi chia cho 3 thì dư 2, khi chia cho 5 thì dư 3, khi chia cho 7 dư 4. Tính số phần thưởng của học sinh khối lớp 6?",
+  "dap_an": "53",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gấp đôi các số dư 2, 3, 4 thì được 4, 6, 8 — mỗi số hơn số chia tương ứng đúng 1 đơn vị, nên $2n$ chia cho 3, 5, 7 đều dư 1, tức $2n-1$ chia hết cho cả ba số.\n\n**Bước 1.** Gọi số cần tìm là $n$ rồi viết ba điều kiện: $n-2$ chia hết cho 3, $n-3$ chia hết cho 5, $n-4$ chia hết cho 7.\n\n**Bước 2.** Nhân đôi từng hiệu rồi cộng thêm đúng số chia, ví dụ $2.(n-2)+3$, để cả ba biểu thức cùng trở thành $2n-1$.\n\n**Bước 3.** Dùng tính chất chia hết của tổng để kết luận $2n-1$ chia hết cho cả 3, 5, 7, tức là bội chung của ba số.\n\n**Bước 4.** Tìm bội chung nhỏ nhất khác 0 của 3, 5, 7 rồi suy ra $n$ nhỏ nhất, nhớ thử lại với cả ba điều kiện.\n\n**Chú ý:** $2n-1$ là số dương vì $n$ không nhỏ hơn 4 (chia cho 7 dư 4); tìm được $n$ rồi phải thử lại cả ba phép chia.\n\n**Phần 2. Trình bày**\n\nGọi số phần thưởng của học sinh khối 6 là $n$ ($n\\in\\mathbb{N}$).\n\nVì $n$ chia 3 dư 2 nên $(n-2)\\vdots 3$, suy ra $[2.(n-2)+3]\\vdots 3$ hay $(2n-1)\\vdots 3$.\n\nVì $n$ chia 5 dư 3 nên $(n-3)\\vdots 5$, suy ra $[2.(n-3)+5]\\vdots 5$ hay $(2n-1)\\vdots 5$.\n\nVì $n$ chia 7 dư 4 nên $(n-4)\\vdots 7$, suy ra $[2.(n-4)+7]\\vdots 7$ hay $(2n-1)\\vdots 7$.\n\nDo đó $2n-1\\in\\text{BC}(3;5;7)$.\n\n$\\text{BCNN}(3;5;7)=3.5.7=105$ nên $\\text{BC}(3;5;7)=\\text{B}(105)=\\{0;105;210;315;\\dots\\}$.\n\nVì $n\\ge 4$ nên $2n-1>0$, mà $n$ nhỏ nhất nên $2n-1$ nhỏ nhất, tức $2n-1=105$.\n\nSuy ra $2n=106$, do đó $n=53$.\n\nThử lại: $53=3.17+2=5.10+3=7.7+4$ (thỏa mãn).\n\nVậy số phần thưởng của học sinh khối lớp 6 là 53."
+ },
+ {
+  "ma_cau": "T106000000376",
+  "loai": "trac_nghiem",
+  "de": "Số nào trong các số sau đây là bội của 6?",
+  "lua_chon": [
+   "1",
+   "2",
+   "12",
+   "3"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bội của 6 là số nhận được khi nhân 6 với một số tự nhiên.\n\n**Bước 1.** Nhớ định nghĩa: bội của 6 là các số $6.0;6.1;6.2;\\dots$\n\n**Bước 2.** Loại các số 1, 2, 3 vì chúng nhỏ hơn 6 và khác 0 nên không thể là bội của 6.\n\n**Bước 3.** Kiểm tra số còn lại xem có viết được dưới dạng 6 nhân một số tự nhiên hay không.\n\n**Phần 2. Trình bày**\n\n$\\text{B}(6)=\\{0;6;12;18;\\dots\\}$\n\nTrong các số đã cho chỉ có 12 là bội của 6 vì $12=6.2$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T106000000328",
+  "loai": "trac_nghiem",
+  "de": "Cho tập hợp $A$ gồm 5 số tự nhiên liên tiếp. Nếu phần tử nhỏ nhất của $A$ là 2025 thì phần tử lớn nhất của $A$ là",
+  "lua_chon": [
+   "2027",
+   "2028",
+   "2029",
+   "2030"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số tự nhiên liên tiếp hơn kém nhau **1 đơn vị**, nên chỉ cần viết lần lượt đủ 5 số kể từ số nhỏ nhất.\n\n**Bước 1.** Đọc đề: tập hợp $A$ có đúng 5 phần tử và các phần tử là số tự nhiên liên tiếp.\n\n**Bước 2.** Bắt đầu từ phần tử nhỏ nhất 2025, mỗi số kế tiếp bằng số liền trước cộng thêm 1.\n\n**Bước 3.** Dừng lại khi đã viết đủ 5 số, số cuối cùng là phần tử lớn nhất rồi đối chiếu với bốn phương án.\n\n**Chú ý:** 5 số liên tiếp thì số lớn nhất hơn số nhỏ nhất 4 đơn vị chứ không phải 5 đơn vị — phương án D là bẫy.\n\n**Phần 2. Trình bày**\n\nNăm số tự nhiên liên tiếp kể từ 2025 là $2025;2026;2027;2028;2029$.\n\nDo đó $A=\\{2025;2026;2027;2028;2029\\}$ và phần tử lớn nhất của $A$ là 2029.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T106000000620",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $71-(24-3x)=23$",
+  "dap_an": "-8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bóc từng lớp từ ngoài vào trong: coi $(24-3x)$ là số trừ, rồi $3x$ là số trừ ở lớp kế tiếp.\n\n**Bước 1.** Lớp ngoài cùng: trong phép trừ $71-(24-3x)=23$, cụm $(24-3x)$ là số trừ nên bằng số bị trừ trừ đi hiệu.\n\n**Bước 2.** Lớp kế tiếp: trong phép trừ $24-3x$, cụm $3x$ là số trừ nên bằng số bị trừ trừ đi hiệu vừa tìm được (kết quả là số âm).\n\n**Bước 3.** Cuối cùng $x$ là thừa số chưa biết của tích $3x$: lấy tích chia cho thừa số đã biết, chia số nguyên âm cho số nguyên dương.\n\n**Chú ý:** chia số nguyên âm cho số nguyên dương thì được số âm.\n\nThử lại: $71-(24-3.(-8))=71-48=23$ (đúng).\n\n**Phần 2. Trình bày**\n\n$71-(24-3x)=23$\n\n$24-3x=71-23$\n\n$24-3x=48$\n\n$3x=24-48$\n\n$3x=-24$\n\n$x=(-24):3$\n\n$x=-8$"
+ },
+ {
+  "ma_cau": "T106000000700",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $x$, biết: $274-(9.x+18)=4$.",
+  "dap_an": "28",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** coi cả cụm $(9.x+18)$ là **số trừ**, sau đó $9.x$ là một **số hạng** và $x$ là một **thừa số**.\n\n**Bước 1.** Xác định vai trò: trong phép trừ $274-(9.x+18)=4$, cụm trong ngoặc là số trừ; tìm số trừ bằng cách lấy số bị trừ trừ đi hiệu.\n\n**Bước 2.** Cụm trong ngoặc là một tổng, $9.x$ là số hạng chưa biết: lấy tổng trừ đi số hạng đã biết.\n\n**Bước 3.** Lúc này $x$ là thừa số chưa biết của tích $9.x$: lấy tích chia cho thừa số đã biết.\n\nThử lại: $274-(9.28+18)=274-270=4$ (đúng).\n\n**Phần 2. Trình bày**\n\n$274-(9.x+18)=4$\n\n$9.x+18=274-4$\n\n$9.x+18=270$\n\n$9.x=270-18$\n\n$9.x=252$\n\n$x=252:9$\n\n$x=28$\n\nVậy $x=28$."
+ },
+ {
+  "ma_cau": "T1060000004933",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm hai số tự nhiên $a$ và $b$ với $a<b$, biết $\\text{BCNN}(a,b)=288$ và $a.b=1152$.",
+  "dap_an": "$(a;b)\\in\\{(4;288);(32;36)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ để tìm UCLN, rồi đặt $a=d.m$, $b=d.n$ với $m,n$ nguyên tố cùng nhau.\n\n**Bước 1.** Tính $\\text{UCLN}(a,b)=a.b:\\text{BCNN}(a,b)$.\n\n**Bước 2.** Đặt $a=d.m$, $b=d.n$ với $\\text{UCLN}(m,n)=1$ và $m<n$; thay vào tích $a.b$ để tìm $m.n$.\n\n**Bước 3.** Liệt kê các cặp $(m;n)$ có tích $m.n$ vừa tìm, $m<n$, rồi loại cặp không nguyên tố cùng nhau.\n\n**Bước 4.** Tính lại $a=d.m$, $b=d.n$ và kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ nên $\\text{UCLN}(a,b)=1152:288=4$.\n\nĐặt $a=4.m$, $b=4.n$ với $m,n\\in\\mathbb{N}^*$, $\\text{UCLN}(m,n)=1$ và $m<n$ (vì $a<b$).\n\nKhi đó $a.b=4.m.4.n=16.m.n=1152$ nên $m.n=1152:16=72$.\n\nCác cặp $(m;n)$ với $m<n$ và $m.n=72$:\n\nVới $m=1$, $n=72$: $\\text{UCLN}(1,72)=1$ nên nhận, khi đó $a=4.1=4$, $b=4.72=288$.\n\nVới $m=2$, $n=36$: $\\text{UCLN}(2,36)=2\\ne 1$ nên loại.\n\nVới $m=3$, $n=24$: $\\text{UCLN}(3,24)=3\\ne 1$ nên loại.\n\nVới $m=4$, $n=18$: $\\text{UCLN}(4,18)=2\\ne 1$ nên loại.\n\nVới $m=6$, $n=12$: $\\text{UCLN}(6,12)=6\\ne 1$ nên loại.\n\nVới $m=8$, $n=9$: $\\text{UCLN}(8,9)=1$ nên nhận, khi đó $a=4.8=32$, $b=4.9=36$.\n\nVậy $(a;b)\\in\\{(4;288);(32;36)\\}$."
+ },
+ {
+  "ma_cau": "T106000000168",
+  "loai": "trac_nghiem",
+  "de": "Trong các số 3; 7; 12; 14; 24; 31, có bao nhiêu số là bội của 3?",
+  "lua_chon": [
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bội của 3 là số **chia hết cho 3**, nên xét từng số xem có chia hết cho 3 không rồi đếm.\n\n**Bước 1.** Hiểu đề: một số là bội của 3 khi số đó chia hết cho 3.\n\n**Bước 2.** Xét lần lượt từng số trong sáu số đề cho: số nhỏ thì chia thử, số hai chữ số thì dùng dấu hiệu chia hết cho 3 (tổng các chữ số chia hết cho 3).\n\n**Bước 3.** Đếm các số chia hết cho 3 rồi đối chiếu với bốn phương án.\n\n**Chú ý:** số 3 cũng là bội của 3 (vì $3=3.1$), đừng bỏ sót.\n\n**Phần 2. Trình bày**\n\nTa có $3\\vdots 3$; $7\\not\\vdots 3$; $14\\not\\vdots 3$; $31\\not\\vdots 3$.\n\nSố $12$ có tổng các chữ số là $1+2=3$ chia hết cho 3 nên $12\\vdots 3$.\n\nSố $24$ có tổng các chữ số là $2+4=6$ chia hết cho 3 nên $24\\vdots 3$.\n\nVậy trong sáu số đã cho có ba số là bội của 3, đó là $3$; $12$; $24$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1060000001523",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $B=-x+y-z$ biết $x=-7$; $y=-10$; $z=4$.",
+  "dap_an": "-7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay giá trị của các chữ vào biểu thức (số âm đặt trong ngoặc), rồi tính theo thứ tự thực hiện phép tính.\n\n**Bước 1.** Chép biểu thức rồi thay mỗi chữ bằng giá trị đã cho; số âm phải đặt trong ngoặc để không lẫn với dấu phép tính.\n\n**Bước 2.** Thực hiện luỹ thừa, nhân, chia trước.\n\n**Bước 3.** Cộng trừ lần lượt từ trái sang phải, chú ý quy tắc trừ cho số âm.\n\n**Chú ý:** viết rõ \"với ... thì ...\" trước khi thay số.\n\n**Phần 2. Trình bày**\n\nVới $x=-7$; $y=-10$; $z=4$ ta có:\n\n$B=-x+y-z=-(-7)+(-10)-4$\n\n$=7-10-4$\n\n$=-3-4$\n\n$=-7$"
+ },
+ {
+  "ma_cau": "T106000000257",
+  "loai": "trac_nghiem",
+  "de": "Đối với các biểu thức có dấu ngoặc, thứ tự thực hiện phép tính là",
+  "lua_chon": [
+   "$(\\ )\\to[\\ ]\\to\\{\\ \\}$",
+   "$\\{\\ \\}\\to[\\ ]\\to(\\ )$",
+   "$(\\ )\\to\\{\\ \\}\\to[\\ ]$",
+   "$\\{\\ \\}\\to(\\ )\\to[\\ ]$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm từ ngoặc nằm trong cùng ra ngoặc nằm ngoài cùng.\n\n**Bước 1.** Nhớ lại thứ tự các loại ngoặc trong một biểu thức: ngoặc tròn nằm trong cùng, rồi tới ngoặc vuông, ngoài cùng là ngoặc nhọn.\n\n**Bước 2.** Thực hiện phép tính từ ngoặc trong cùng ra ngoài, nên làm ngoặc tròn trước.\n\n**Bước 3.** Sau ngoặc tròn làm tiếp ngoặc vuông, cuối cùng mới làm ngoặc nhọn, rồi chọn phương án đúng thứ tự đó.\n\n**Phần 2. Trình bày**\n\nĐối với biểu thức có dấu ngoặc, ta thực hiện phép tính trong ngoặc tròn $(\\ )$ trước, rồi đến ngoặc vuông $[\\ ]$, cuối cùng đến ngoặc nhọn $\\{\\ \\}$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1060000004927",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm hai số tự nhiên $a$ và $b$ với $a<b$, biết $\\text{BCNN}(a,b)=144$ và $a.b=1152$.",
+  "dap_an": "$(a;b)\\in\\{(8;144);(16;72)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ để tìm UCLN, rồi đặt $a=d.m$, $b=d.n$ với $m,n$ nguyên tố cùng nhau.\n\n**Bước 1.** Tính $\\text{UCLN}(a,b)=a.b:\\text{BCNN}(a,b)$.\n\n**Bước 2.** Đặt $a=d.m$, $b=d.n$ với $\\text{UCLN}(m,n)=1$ và $m<n$; thay vào tích $a.b$ để tìm $m.n$.\n\n**Bước 3.** Liệt kê các cặp $(m;n)$ có tích $m.n$ vừa tìm, $m<n$, rồi loại cặp không nguyên tố cùng nhau.\n\n**Bước 4.** Tính lại $a=d.m$, $b=d.n$ và kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ nên $\\text{UCLN}(a,b)=1152:144=8$.\n\nĐặt $a=8.m$, $b=8.n$ với $m,n\\in\\mathbb{N}^*$, $\\text{UCLN}(m,n)=1$ và $m<n$ (vì $a<b$).\n\nKhi đó $a.b=8.m.8.n=64.m.n=1152$ nên $m.n=1152:64=18$.\n\nCác cặp $(m;n)$ với $m<n$ và $m.n=18$:\n\nVới $m=1$, $n=18$: $\\text{UCLN}(1,18)=1$ nên nhận, khi đó $a=8.1=8$, $b=8.18=144$.\n\nVới $m=2$, $n=9$: $\\text{UCLN}(2,9)=1$ nên nhận, khi đó $a=8.2=16$, $b=8.9=72$.\n\nVới $m=3$, $n=6$: $\\text{UCLN}(3,6)=3\\ne 1$ nên loại.\n\nVậy $(a;b)\\in\\{(8;144);(16;72)\\}$."
+ },
+ {
+  "ma_cau": "T106000000046",
+  "loai": "trac_nghiem",
+  "de": "Khẳng định nào sau đây sai?",
+  "lua_chon": [
+   "Số 5 chỉ có 2 ước tự nhiên.",
+   "Số 19 là số nguyên tố.",
+   "Các số nguyên tố đều là số lẻ.",
+   "Số 24 là hợp số."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đề hỏi khẳng định **sai**, nên phải kiểm từng khẳng định bằng định nghĩa số nguyên tố và hợp số.\n\n**Bước 1.** Nhớ lại: số nguyên tố là số tự nhiên lớn hơn 1 chỉ có hai ước là 1 và chính nó, hợp số có nhiều hơn hai ước.\n\n**Bước 2.** Liệt kê ước của 5, của 19 và của 24 để kiểm khẳng định A, B và D.\n\n**Bước 3.** Với khẳng định C, tìm xem có số nguyên tố chẵn nào làm khẳng định này không đúng hay không.\n\n**Chú ý:** số 2 là số nguyên tố nhỏ nhất và là số nguyên tố chẵn duy nhất.\n\n**Phần 2. Trình bày**\n\nSố 5 chỉ có hai ước tự nhiên là 1 và 5 nên A đúng.\n\nSố 19 chỉ có hai ước là 1 và 19 nên 19 là số nguyên tố, B đúng.\n\nSố 2 là số nguyên tố nhưng 2 là số chẵn nên khẳng định các số nguyên tố đều là số lẻ là sai, C sai.\n\nSố 24 chia hết cho 1, 2, 3, 4, 6, 8, 12, 24 nên có nhiều hơn hai ước, vậy 24 là hợp số, D đúng.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T106000000607",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính (Tính hợp lí nếu có thể): $(-25).64+36.(-25)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích có chung thừa số $-25$ nên đặt thừa số chung (tính chất phân phối).\n\n**Bước 1.** Quan sát hai tích $(-25).64$ và $36.(-25)$: cả hai cùng có thừa số $-25$.\n\n**Bước 2.** Đặt thừa số chung $-25$ ra ngoài ngoặc, trong ngoặc còn tổng $64+36$.\n\n**Bước 3.** Tính tổng trong ngoặc (được số tròn trăm) rồi nhân với $-25$, nhớ dấu của tích.\n\n**Chú ý:** số nguyên âm nhân số nguyên dương cho tích là số âm.\n\n**Phần 2. Trình bày**\n\n$(-25).64+36.(-25)$\n\n$=(-25).(64+36)$\n\n$=(-25).100$\n\n$=-2500$"
+ },
+ {
+  "ma_cau": "T1060000005117",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm chữ số thích hợp ở dấu $*$ sao cho: $32147<\\overline{3*147}<36147$",
+  "dap_an": "$*\\in\\{3;4;5\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** so sánh từng hàng từ trái sang phải với hai số hai đầu để thu hẹp chữ số cần tìm, rồi thử các chữ số còn lại.\n\n**Bước 1.** Viết số có dấu $*$ dưới dạng $\\overline{\\dots}$.\n\n**Bước 2.** So sánh với số nhỏ hơn và số lớn hơn ở hai đầu để tìm các chữ số $*$ có thể.\n\n**Bước 3.** Thử lần lượt từng chữ số và kiểm tra cả hai bất đẳng thức.\n\n**Phần 2. Trình bày**\n\nTa cần $32147<\\overline{3*147}<36147$.\n\nVới $*=3$ thì số là $33147$, thoả mãn vì $32147<33147<36147$.\n\nVới $*=4$ thì số là $34147$, thoả mãn vì $32147<34147<36147$.\n\nVới $*=5$ thì số là $35147$, thoả mãn vì $32147<35147<36147$.\n\nCác chữ số khác không thoả mãn một trong hai bất đẳng thức.\n\nVậy $*\\in\\{3;4;5\\}$."
+ }
+]

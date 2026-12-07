@@ -1,0 +1,53 @@
+[
+ {
+  "ma_cau": "T1080000002932",
+  "loai": "trac_nghiem",
+  "de": "Tung hai đồng xu cân đối trong $100$ lần ta được kết quả như sau:\nHai đồng sấp: $20$ lần\nMột đồng sấp, một đồng ngửa: $48$ lần\nHai đồng ngửa: $32$ lần\nXác suất của biến cố $E$: \"Có một đồng xu sấp, một đồng xu ngửa\" là",
+  "lua_chon": [
+   "$4{,}8\\%$.",
+   "$32\\%$.",
+   "$20\\%$.",
+   "$48\\%$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là xác suất thực nghiệm nên chỉ cần lấy số lần biến cố xảy ra chia cho tổng số lần thực hiện phép thử.\n\n**Bước 1.** Tìm trong bảng dòng ứng với biến cố $E$ để biết biến cố này xảy ra bao nhiêu lần.\n\n**Bước 2.** Lập tỉ số giữa số lần xảy ra của $E$ và tổng số lần tung đồng xu.\n\n**Bước 3.** Đổi tỉ số vừa tìm sang số phần trăm rồi đối chiếu với bốn phương án, loại các phương án ứng với biến cố khác.\n\n**Phần 2. Trình bày**\n\nBiến cố $E$ xảy ra $48$ lần trong tổng số $100$ lần tung.\n\nXác suất thực nghiệm của biến cố $E$ là $\\dfrac{48}{100}=0{,}48=48\\%$.\n\nPhương án $20\\%$ là xác suất thực nghiệm của \"hai đồng sấp\", phương án $32\\%$ là của \"hai đồng ngửa\", phương án $4{,}8\\%=0{,}048$ khác $0{,}48$ nên các phương án này bị loại.\n\nChọn D.",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1080000002935",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần ngẫu nhiên.\nTính xác suất của các biến cố sau:\na) \"Mũi tên chỉ vào hình quạt ghi số lớn hơn $3$\".\nb) \"Mũi tên chỉ vào hình quạt ghi số nguyên tố\".\nc) \"Mũi tên chỉ vào hình quạt ghi số là ước của $10$\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tám hình quạt bằng nhau nên tám kết quả đồng khả năng, và xác suất mỗi biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả.\n\n**Bước 1.** Liệt kê tập hợp các kết quả có thể xảy ra khi quay đĩa một lần và nói rõ vì sao chúng đồng khả năng.\n\n**Bước 2.** Ý a: chọn trong các số trên đĩa những số lớn hơn $3$ rồi đếm số kết quả thuận lợi.\n\n**Bước 3.** Ý b: nhớ số nguyên tố là số lớn hơn $1$ chỉ có hai ước là $1$ và chính nó, rồi lọc các số trên đĩa thoả mãn.\n\n**Bước 4.** Ý c: liệt kê các ước của $10$ rồi chỉ giữ những ước có mặt trên đĩa, chú ý số $10$ không có trên đĩa.\n\n**Phần 2. Trình bày**\n\nTập hợp các kết quả có thể xảy ra khi quay đĩa một lần là $\\{1;2;3;4;5;6;7;8\\}$, có $8$ kết quả.\n\nVì tám hình quạt bằng nhau nên $8$ kết quả này đồng khả năng.\n\na) Các kết quả thuận lợi cho biến cố \"số lớn hơn $3$\" là $4$; $5$; $6$; $7$; $8$, có $5$ kết quả.\n\nXác suất của biến cố là $\\dfrac{5}{8}$.\n\nb) Các kết quả thuận lợi cho biến cố \"số nguyên tố\" là $2$; $3$; $5$; $7$, có $4$ kết quả.\n\nXác suất của biến cố là $\\dfrac{4}{8}=\\dfrac{1}{2}$.\n\nc) Các ước của $10$ là $1$; $2$; $5$; $10$, trong đó số $10$ không có trên đĩa.\n\nCác kết quả thuận lợi cho biến cố \"số là ước của $10$\" là $1$; $2$; $5$, có $3$ kết quả.\n\nXác suất của biến cố là $\\dfrac{3}{8}$.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1080000002968",
+  "loai": "trac_nghiem",
+  "de": "Lớp 8A có 24 nam và 18 nữ. Lớp phó lao động chọn một bạn để trực nhật trong một buổi học. Xác suất của biến cố \"Một bạn nữ trực nhật lớp trong một buổi học\" là:",
+  "lua_chon": [
+   "$\\dfrac{3}{7}$",
+   "$\\dfrac{4}{3}$",
+   "$\\dfrac{3}{4}$",
+   "$1$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** việc chọn một bạn trong lớp là ngẫu nhiên, mỗi bạn có khả năng được chọn như nhau, nên xác suất bằng số kết quả thuận lợi chia cho tổng số kết quả có thể.\n\n**Bước 1.** Tính số kết quả có thể xảy ra, tức là tổng số học sinh của lớp.\n\n**Bước 2.** Tìm số kết quả thuận lợi cho biến cố \"chọn được một bạn nữ\".\n\n**Bước 3.** Lập tỉ số rồi rút gọn, sau đó loại các phương án không hợp lý.\n\n**Chú ý:** xác suất của một biến cố luôn nằm trong đoạn từ $0$ đến $1$.\n\n**Phần 2. Trình bày**\n\nSố kết quả có thể xảy ra là $24+18=42$ (bạn).\n\nSố kết quả thuận lợi cho biến cố là số bạn nữ, bằng $18$.\n\nXác suất của biến cố là $\\dfrac{18}{42}=\\dfrac{3}{7}$.\n\nChọn A.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002969",
+  "loai": "tu_luan",
+  "de": "Ghi chữ cái Đ hoặc S ở mỗi ý A, B. Trong hộp có 6 tấm thẻ cùng loại được đánh số lần lượt là $2$; $3$; $5$; $6$; $11$; $17$. Lấy ngẫu nhiên một tấm thẻ từ hộp. Xác suất của biến cố \"Số ghi trên thẻ là số chẵn\" là:\nA. $\\dfrac{1}{3}$\nB. $\\dfrac{2}{3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể, mỗi tấm thẻ có khả năng được lấy như nhau.\n\n**Bước 1.** Đếm tổng số tấm thẻ trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Liệt kê các số chẵn trong sáu số đã cho để biết số kết quả thuận lợi.\n\n**Bước 3.** Lập tỉ số rồi rút gọn, sau đó so sánh với từng ý A, B để kết luận Đúng hay Sai.\n\n**Phần 2. Trình bày**\n\nCó $6$ kết quả có thể xảy ra, đó là các số $2$; $3$; $5$; $6$; $11$; $17$.\n\nCác kết quả thuận lợi cho biến cố \"Số ghi trên thẻ là số chẵn\" là $2$ và $6$, tức là có $2$ kết quả.\n\nXác suất của biến cố là $\\dfrac{2}{6}=\\dfrac{1}{3}$.\n\nÝ A: $\\dfrac{1}{3}$ là xác suất đúng. Đúng.\n\nÝ B: $\\dfrac{2}{3}$ khác $\\dfrac{1}{3}$. Sai.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002971",
+  "loai": "tu_luan",
+  "de": "Hình 5 mô tả một đĩa tròn bằng bìa cứng được chia thành tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$, chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\na) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại.\nb) Tính xác suất của biến cố $B$: \"Chiếc kim chỉ vào hình quạt ghi số nhỏ hơn $3$\".\nc) Tính xác suất của biến cố $C$: \"Chiếc kim chỉ vào hình quạt ghi số là ước của $8$\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tám hình quạt bằng nhau nên mỗi số có khả năng được chỉ vào như nhau; xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể.\n\n**Bước 1.** Ý a: liệt kê tất cả các số ghi trên đĩa thành một tập hợp.\n\n**Bước 2.** Ý b: tìm các số nhỏ hơn $3$ trong tập hợp $A$ để đếm số kết quả thuận lợi.\n\n**Bước 3.** Ý c: liệt kê các ước của $8$ nằm trong tập hợp $A$ rồi đếm số kết quả thuận lợi.\n\n**Bước 4.** Ý b, c: lập tỉ số số kết quả thuận lợi trên tổng số kết quả có thể rồi rút gọn.\n\n**Phần 2. Trình bày**\n\na) Các kết quả có thể xảy ra là các số ghi trên đĩa, nên $A=\\{1;2;3;4;5;6;7;8\\}$.\n\nb) Có $8$ kết quả có thể xảy ra với khả năng như nhau.\n\nCác kết quả thuận lợi cho biến cố $B$ là $1$; $2$, tức là có $2$ kết quả.\n\nDo đó $P(B)=\\dfrac{2}{8}=\\dfrac{1}{4}$.\n\nc) Các ước của $8$ là $1$; $2$; $4$; $8$.\n\nCác kết quả thuận lợi cho biến cố $C$ là $1$; $2$; $4$; $8$, tức là có $4$ kết quả.\n\nDo đó $P(C)=\\dfrac{4}{8}=\\dfrac{1}{2}$.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ }
+]

@@ -1,0 +1,4177 @@
+[
+ {
+  "ma_cau": "T109000000014",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000020",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000022",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000051",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000052",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000059",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001023",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001035",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001039",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001041",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "PT chứa căn tổng hai bình phương; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T1090000001063",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001064",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001065",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001066",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001067",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001068",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001069",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001070",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001071",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001072",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001073",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001074",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001075",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001076",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001077",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001078",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001079",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001080",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001081",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001137",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001175",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": "",
+  "cd_b1": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001179",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001525",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001577",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001587",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001588",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001591",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001592",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001593",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001594",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001595",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001596",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001597",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001599",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001600",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001603",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001604",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001605",
+  "cd": "NCD00158",
+  "chac": "vua",
+  "ly_do": "hai ẩn vận tốc; có thể giải một ẩn NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001757",
+  "cd": "NCD00161",
+  "chac": "vua",
+  "ly_do": "A^2=25 khuyết b; hoặc NCD00159 phân tích tích"
+ },
+ {
+  "ma_cau": "T1090000001760",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001897",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001900",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000001905",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002021",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002022",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002023",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002024",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002025",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002026",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002027",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002028",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002029",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002030",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002031",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002032",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002033",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002034",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002035",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002036",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002037",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002038",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002039",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002040",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002041",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002042",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002043",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002044",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002045",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002046",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002047",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002048",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002049",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002050",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002051",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002052",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002053",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002054",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002055",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002056",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002057",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002058",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002059",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002060",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002061",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002062",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002063",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002064",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002065",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002066",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002067",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002068",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002069",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002070",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002071",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002072",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002073",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002076",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002077",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002078",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002079",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002080",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002081",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002082",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002083",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002084",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002085",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002086",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002087",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002088",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002089",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002090",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002091",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002092",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002093",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002094",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002095",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002096",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002097",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002098",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002099",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002100",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002101",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002102",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002103",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002104",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "PT chứa √x ở mẫu; hoặc NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002105",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002106",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002107",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002108",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002109",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002110",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002111",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002112",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002113",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002114",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "nghiệm nguyên PT hai ẩn phi tuyến, không chủ đề rõ"
+ },
+ {
+  "ma_cau": "T1090000002115",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "nghiệm nguyên PT hai ẩn phi tuyến, không chủ đề rõ"
+ },
+ {
+  "ma_cau": "T1090000002116",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "nghiệm nguyên PT hai ẩn phi tuyến, không chủ đề rõ"
+ },
+ {
+  "ma_cau": "T1090000002117",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "cực trị biểu thức √x; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002118",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "cực trị biểu thức căn đặt ẩn phụ; hoặc NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002119",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "cực trị biểu thức căn bình phương; hoặc NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002120",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "cực trị biểu thức √x; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002121",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "cực trị tổng hai căn; hoặc NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002122",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "cực trị biểu thức căn; hoặc NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002123",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "cực trị biểu thức √x; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002124",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "PT chứa căn khó nhân liên hợp; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002125",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "PT chứa căn tổng hai bình phương; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002126",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "PT chứa căn đặt ẩn phụ khó; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002127",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "PT ba ẩn chứa căn tổng bình phương; hoặc NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002128",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002129",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002130",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002131",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": "",
+  "cd_b1": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002132",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002133",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002134",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002135",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002136",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002137",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002138",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002139",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002140",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002141",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002142",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002143",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002144",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002145",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002146",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002147",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002148",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002149",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002150",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002151",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002152",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002153",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002154",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002155",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002156",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002157",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002158",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002159",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002160",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002161",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002162",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002163",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002164",
+  "cd": "NCD00158",
+  "chac": "vua",
+  "ly_do": "hai ẩn vận tốc; có thể giải một ẩn NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002165",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002166",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002167",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002168",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002169",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002170",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002171",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002172",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002173",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002174",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002175",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002176",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002177",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002178",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002179",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002180",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002181",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002182",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002183",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002184",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002185",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002186",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002187",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002188",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002189",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002190",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002191",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002192",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002193",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002194",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002195",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002196",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002197",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002198",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002199",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002200",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002201",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002202",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002203",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002204",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002205",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002206",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002207",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002208",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002209",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002210",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002211",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002212",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002213",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002214",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002215",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002216",
+  "cd": "NCD00158",
+  "chac": "vua",
+  "ly_do": "chọn ẩn một vận tốc; có thể lập hệ NCD00158",
+  "cd_b1": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002217",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002218",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002219",
+  "cd": "NCD00158",
+  "chac": "vua",
+  "ly_do": "nghiệm nguyên ax+by=c; gần nhất NDB00701"
+ },
+ {
+  "ma_cau": "T1090000002220",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "nghiệm nguyên PT hai ẩn phi tuyến, không chủ đề rõ"
+ },
+ {
+  "ma_cau": "T1090000002221",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "nghiệm nguyên PT hai ẩn phi tuyến, không chủ đề rõ"
+ },
+ {
+  "ma_cau": "T1090000002222",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "nghiệm nguyên PT hai ẩn phi tuyến, không chủ đề rõ"
+ },
+ {
+  "ma_cau": "T1090000002223",
+  "cd": "NCD00192",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002224",
+  "cd": "NCD00192",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002225",
+  "cd": "NCD00192",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002226",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "PT chứa căn bình phương; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002227",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "PT chứa căn đặt ẩn phụ; hoặc NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002228",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002229",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002230",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002231",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002232",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002233",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002234",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002235",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002236",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002237",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002238",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002239",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002240",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002241",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002242",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002243",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002244",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002245",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002246",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002247",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002248",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002249",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002250",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002251",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002252",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002253",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002254",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002255",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002256",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002257",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002258",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002259",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002260",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002261",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002262",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002263",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002264",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002265",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002266",
+  "cd": "NCD00192",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002267",
+  "cd": "NCD00192",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002268",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002269",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002270",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002271",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002272",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002273",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002274",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002275",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002276",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002277",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002278",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002279",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002280",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002281",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002282",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002283",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002284",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002285",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002286",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002287",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002288",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002289",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002290",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002291",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002292",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002293",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002294",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002295",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002296",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002297",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002298",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002299",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000230",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002300",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002301",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002302",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002303",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002304",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002305",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002306",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002307",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002308",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002309",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002310",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002311",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002312",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002313",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002314",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002315",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002316",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002317",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002318",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002319",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002320",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002321",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002322",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002323",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002324",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002325",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002326",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002327",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002328",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002329",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002330",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002331",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002332",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002333",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002334",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002335",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002336",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002337",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002338",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002339",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002340",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002341",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002342",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002343",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002344",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002345",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002346",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002347",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002348",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002349",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002350",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002351",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002352",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002353",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002354",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002355",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002356",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002357",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002358",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002359",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002360",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002361",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002362",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002363",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002364",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002365",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002366",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002367",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002368",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002369",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002370",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002371",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002372",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002373",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002374",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002375",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002376",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002377",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002378",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002379",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002380",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002381",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002382",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002383",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002384",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002385",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002386",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002387",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002388",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002389",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002390",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002391",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002392",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002393",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002394",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002395",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002396",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002397",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002398",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002399",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002400",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002401",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002402",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002403",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002404",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002405",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002406",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002407",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002408",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002409",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002410",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002411",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002412",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002413",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002414",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002415",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002416",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002417",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002418",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002419",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002420",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002421",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002422",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002423",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002424",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002425",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002426",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002427",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002428",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002429",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002430",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002431",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002432",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002433",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002434",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002435",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002436",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002437",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002438",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002439",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002440",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002441",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002442",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002443",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002444",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002445",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002446",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002447",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002448",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002491",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002494",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002496",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002498",
+  "cd": "NCD00162",
+  "chac": "vua",
+  "ly_do": "ý 1 thống kê, ý 2 xác suất NCD00163; phần lớn thống kê"
+ },
+ {
+  "ma_cau": "T1090000002500",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002502",
+  "cd": "NCD00162",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002503",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002504",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002507",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002508",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002509",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002512",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002513",
+  "cd": "NCD00162",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002516",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002517",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002521",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002522",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002524",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002526",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002527",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002529",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002532",
+  "cd": "NCD00192",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002555",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002556",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002557",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002559",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002568",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002569",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002572",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002573",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002574",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002575",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002578",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002581",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002582",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002621",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002624",
+  "cd": "NCD00158",
+  "chac": "vua",
+  "ly_do": "nhiều đại lượng nguyên, hệ tuyến tính; không khớp rõ chủ đề"
+ },
+ {
+  "ma_cau": "T1090000002626",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002627",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002628",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002630",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "PT chứa căn đặt ẩn phụ khó; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002633",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002634",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002635",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002641",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002643",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002646",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002648",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002649",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002650",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002651",
+  "cd": "NCD00162",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002653",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002656",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002657",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002658",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002659",
+  "cd": "NCD00161",
+  "chac": "vua",
+  "ly_do": "chứng minh nghiệm bằng biệt thức; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002663",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002664",
+  "cd": "NCD00165",
+  "chac": "vua",
+  "ly_do": "cực trị thể tích hình chóp; có thể KHAC hình không gian"
+ },
+ {
+  "ma_cau": "T1090000002683",
+  "cd": "NCD00162",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002684",
+  "cd": "NCD00163",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002685",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002686",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002687",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002688",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000002689",
+  "cd": "NCD00165",
+  "chac": "vua",
+  "ly_do": "tích lớn nhất hai số nguyên có tổng cố định; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T109000000275",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000298",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000305",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000313",
+  "cd": "NCD00162",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000314",
+  "cd": "NCD00163",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003185",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003186",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003187",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003188",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003189",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003190",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003191",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003192",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003193",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003194",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003195",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003196",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003197",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003198",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003199",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003200",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003201",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003202",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003203",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003204",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003205",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003206",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003207",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003208",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003209",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": "",
+  "cd_b1": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000321",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003210",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003211",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003212",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003213",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003214",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003215",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003216",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003217",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003218",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003219",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003220",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003221",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1090000003222",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000338",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000365",
+  "cd": "NCD00165",
+  "chac": "vua",
+  "ly_do": "so sánh BĐT trong bối cảnh lời văn; hoặc NCD00165",
+  "cd_b1": "NCD00192"
+ },
+ {
+  "ma_cau": "T109000000416",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000449",
+  "cd": "NCD00192",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000494",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000507",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000519",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000531",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "thay số công thức căn bằng máy tính; gần KHAC"
+ },
+ {
+  "ma_cau": "T109000000539",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "thay số công thức căn bậc ba; gần KHAC"
+ },
+ {
+  "ma_cau": "T109000000540",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000547",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000554",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000565",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000583",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000590",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000596",
+  "cd": "NCD00162",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000597",
+  "cd": "NCD00163",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000600",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000607",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000619",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000658",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000667",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000668",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000679",
+  "cd": "NCD00192",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000695",
+  "cd": "NCD00159",
+  "chac": "vua",
+  "ly_do": "viết bất đẳng thức mô tả tình huống; không thuộc chủ đề rõ"
+ },
+ {
+  "ma_cau": "T109000000696",
+  "cd": "NCD00159",
+  "chac": "vua",
+  "ly_do": "viết bất đẳng thức mô tả tình huống; không thuộc chủ đề rõ"
+ },
+ {
+  "ma_cau": "T109000000697",
+  "cd": "NCD00159",
+  "chac": "vua",
+  "ly_do": "viết bất đẳng thức mô tả tình huống; không thuộc chủ đề rõ"
+ },
+ {
+  "ma_cau": "T109000000698",
+  "cd": "NCD00159",
+  "chac": "vua",
+  "ly_do": "viết bất đẳng thức mô tả tình huống; không thuộc chủ đề rõ"
+ },
+ {
+  "ma_cau": "T109000000700",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "cực trị biểu thức có căn đặt ẩn phụ; hoặc NCD00160"
+ },
+ {
+  "ma_cau": "T109000000705",
+  "cd": "NCD00192",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000755",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000756",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000757",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000758",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000767",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000774",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "nghiệm nguyên PT hai ẩn phi tuyến, không chủ đề rõ"
+ },
+ {
+  "ma_cau": "T109000000776",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000777",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000784",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000799",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000804",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000805",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "diện tích xung quanh hình chóp, hình không gian"
+ },
+ {
+  "ma_cau": "T109000000807",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000808",
+  "cd": "NCD00158",
+  "chac": "vua",
+  "ly_do": "nghiệm nguyên dương ax+by=c thực tế; gần nhất NDB00701"
+ },
+ {
+  "ma_cau": "T109000000813",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000815",
+  "cd": "NCD00165",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000862",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000863",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000864",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000865",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000866",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000867",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000868",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000869",
+  "cd": "NCD00192",
+  "chac": "vua",
+  "ly_do": "đẳng thức căn liên hợp thuần ký hiệu; hoặc NCD00160"
+ },
+ {
+  "ma_cau": "T109000000870",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000871",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000872",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000873",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000874",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000875",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000876",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000877",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "PT chứa căn tổng bình phương; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T109000000896",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000897",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000980",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000998",
+  "cd": "NCD00160",
+  "chac": "vua",
+  "ly_do": "PT chứa căn đánh giá hai vế; hoặc NCD00192"
+ },
+ {
+  "ma_cau": "T109000000018",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000523",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000530",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000229",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000528",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000534",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000060",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000027",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000514",
+  "cd": "NCD00160",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109010302017",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000508",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000415",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000645",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000058",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000303",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000161",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000653",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000356",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000460",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000094",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000649",
+  "cd": "NCD00161",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000017",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000520",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109010306001",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000031",
+  "cd": "NCD00159",
+  "chac": "vua",
+  "ly_do": "PT bậc bốn phân tích nhân tử; hoặc NCD00161"
+ },
+ {
+  "ma_cau": "T109000000168",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000510",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000155",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000156",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109010301011",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000652",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000273",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000053",
+  "cd": "NCD00159",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109010302001",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000097",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000250",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109010302006",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000246",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000435",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T109000000002",
+  "cd": "NCD00158",
+  "chac": "cao",
+  "ly_do": ""
+ }
+]

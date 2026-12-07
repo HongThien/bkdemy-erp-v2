@@ -1,0 +1,537 @@
+[
+ {
+  "ma_cau": "T1090000002038",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $(x+1)(2x-1)<2x^2-4x+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi khai triển vế trái, hạng tử $2x^2$ xuất hiện ở cả hai vế nên triệt tiêu, bất phương trình trở thành bậc nhất.\n\n**Bước 1.** Khai triển tích ở vế trái thành đa thức.\n\n**Bước 2.** Chuyển các hạng tử về hai vế sao cho hạng tử bậc hai triệt tiêu.\n\n**Bước 3.** Gom hạng tử chứa $x$ và các số rồi chia hai vế cho hệ số dương để kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $(x+1)(2x-1)<2x^2-4x+1$.\n\n$2x^2-x+2x-1<2x^2-4x+1$\n\n$2x^2+x-1<2x^2-4x+1$\n\nChuyển vế, ta được $x+4x<1+1$.\n\n$5x<2$\n\nChia hai vế cho $5>0$, ta được $x<\\dfrac{2}{5}$.\n\nVậy nghiệm của bất phương trình là $x<\\dfrac{2}{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002039",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-6}{3}\\le\\dfrac{2x+1}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế với mẫu chung dương để khử mẫu, rồi giải như bất phương trình bậc nhất; khi chia cho số âm phải đổi chiều.\n\n**Bước 1.** Tìm mẫu chung của các phân số và nhân hai vế với số dương đó để khử mẫu, chiều bất đẳng thức giữ nguyên.\n\n**Bước 2.** Phá ngoặc và chuyển các hạng tử chứa $x$ sang một vế, các số sang vế còn lại.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$; hệ số này âm nên phải đổi chiều rồi kết luận.\n\n**Chú ý:** chia hai vế cho một số âm thì dấu bất đẳng thức đổi chiều.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{x-6}{3}\\le\\dfrac{2x+1}{4}$.\n\nNhân hai vế với $12>0$ (chiều bất đẳng thức giữ nguyên), ta được $4(x-6)\\le3(2x+1)$.\n\n$4x-24\\le6x+3$\n\nChuyển vế, ta được $4x-6x\\le3+24$.\n\n$-2x\\le27$\n\nChia hai vế cho $-2<0$ nên đổi chiều, ta được $x\\ge-\\dfrac{27}{2}$.\n\nVậy nghiệm của bất phương trình là $x\\ge-\\dfrac{27}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002040",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{2x-3}{2}>\\dfrac{8x-11}{6}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế với mẫu chung $6>0$ để khử mẫu rồi giải bất phương trình bậc nhất; chia cho số âm thì đổi chiều.\n\n**Bước 1.** Nhân hai vế với mẫu chung dương để khử mẫu mà không đổi chiều bất đẳng thức.\n\n**Bước 2.** Phá ngoặc rồi chuyển các hạng tử chứa $x$ về một vế, các số về vế còn lại.\n\n**Bước 3.** Chia hai vế cho hệ số âm của $x$, nhớ đổi chiều, rồi kết luận nghiệm.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{2x-3}{2}>\\dfrac{8x-11}{6}$.\n\nNhân hai vế với $6>0$ (chiều bất đẳng thức giữ nguyên), ta được $3(2x-3)>8x-11$.\n\n$6x-9>8x-11$\n\nChuyển vế, ta được $6x-8x>-11+9$.\n\n$-2x>-2$\n\nChia hai vế cho $-2<0$ nên đổi chiều, ta được $x<1$.\n\nVậy nghiệm của bất phương trình là $x<1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002041",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-2}{3}-\\dfrac{x+1}{4}\\le\\dfrac{x-2}{6}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung của ba phân số là $12$, nhân hai vế với $12>0$ để khử mẫu; chú ý dấu trừ đứng trước phân số $\\dfrac{x+1}{4}$.\n\n**Bước 1.** Tìm mẫu chung của ba phân số rồi nhân hai vế với số dương đó để khử mẫu.\n\n**Bước 2.** Phá ngoặc cẩn thận, nhất là phần có dấu trừ đứng trước ngoặc, rồi thu gọn.\n\n**Bước 3.** Chuyển vế và chia hai vế cho hệ số âm của $x$, nhớ đổi chiều, rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{x-2}{3}-\\dfrac{x+1}{4}\\le\\dfrac{x-2}{6}$.\n\nNhân hai vế với $12>0$ (chiều bất đẳng thức giữ nguyên), ta được $4(x-2)-3(x+1)\\le2(x-2)$.\n\n$4x-8-3x-3\\le2x-4$\n\n$x-11\\le2x-4$\n\nChuyển vế, ta được $x-2x\\le-4+11$.\n\n$-x\\le7$\n\nNhân hai vế với $-1<0$ nên đổi chiều, ta được $x\\ge-7$.\n\nVậy nghiệm của bất phương trình là $x\\ge-7$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002042",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-1}{2}+\\dfrac{2-x}{3}\\le\\dfrac{3x-3}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung của ba phân số là $12$, nhân hai vế với $12>0$ để khử mẫu rồi đưa về bất phương trình bậc nhất.\n\n**Bước 1.** Tìm mẫu chung của ba phân số rồi nhân hai vế với số dương đó để khử mẫu.\n\n**Bước 2.** Phá ngoặc và thu gọn từng vế để được bất phương trình bậc nhất.\n\n**Bước 3.** Chuyển vế, chia hai vế cho hệ số âm của $x$ và đổi chiều bất đẳng thức rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{x-1}{2}+\\dfrac{2-x}{3}\\le\\dfrac{3x-3}{4}$.\n\nNhân hai vế với $12>0$ (chiều bất đẳng thức giữ nguyên), ta được $6(x-1)+4(2-x)\\le3(3x-3)$.\n\n$6x-6+8-4x\\le9x-9$\n\n$2x+2\\le9x-9$\n\nChuyển vế, ta được $2x-9x\\le-9-2$.\n\n$-7x\\le-11$\n\nChia hai vế cho $-7<0$ nên đổi chiều, ta được $x\\ge\\dfrac{11}{7}$.\n\nVậy nghiệm của bất phương trình là $x\\ge\\dfrac{11}{7}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002043",
+  "loai": "tu_luan",
+  "de": "Tìm hai số tự nhiên, biết rằng tổng của chúng bằng $2021$ và hiệu của số lớn và số bé bằng $15$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng cần tìm là hai số, đề cho tổng và hiệu của chúng nên lập được ngay hệ hai phương trình bậc nhất hai ẩn.\n\n**Bước 1.** Chọn ẩn là hai số cần tìm, gọi rõ số lớn và số bé, rồi nêu điều kiện của ẩn.\n\n**Bước 2.** Viết hai phương trình từ hai dữ kiện: tổng của hai số và hiệu của số lớn với số bé.\n\n**Bước 3.** Giải hệ bằng cách cộng từng vế vì hai hệ số của $y$ đối nhau.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện của ẩn rồi trả lời cho cả hai số.\n\n**Phần 2. Trình bày**\n\nGọi số lớn là $x$ và số bé là $y$ ($x,y\\in\\mathbb{N}$, $x>y$).\n\nVì tổng hai số bằng $2021$ nên $x+y=2021$.\n\nVì hiệu của số lớn và số bé bằng $15$ nên $x-y=15$.\n\nTa có hệ phương trình $\\begin{cases} x+y=2021 \\\\ x-y=15 \\end{cases}$.\n\nCộng từng vế hai phương trình, ta được $2x=2036$.\n\nSuy ra $x=1018$.\n\nThay $x=1018$ vào phương trình $x+y=2021$, ta được $y=2021-1018=1003$.\n\nCặp $(x;y)=(1018;1003)$ thoả mãn điều kiện của ẩn.\n\nVậy hai số cần tìm là $1018$ và $1003$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002044",
+  "loai": "tra_loi_ngan",
+  "de": "Một thửa ruộng hình chữ nhật có chiều rộng ngắn hơn chiều dài $45\\ \\text{m}$. Tính diện tích thửa ruộng, biết rằng nếu chiều dài giảm đi $2$ lần và chiều rộng tăng lên $3$ lần thì chu vi thửa ruộng không thay đổi.",
+  "dap_an": "900",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn tính diện tích phải biết hai kích thước, nên đặt chiều dài, chiều rộng làm ẩn rồi lập hệ từ hai dữ kiện của đề.\n\n**Bước 1.** Gọi chiều dài, chiều rộng là hai ẩn và nêu điều kiện của chúng.\n\n**Bước 2.** Lập phương trình thứ nhất từ việc chiều rộng ngắn hơn chiều dài $45\\ \\text{m}$.\n\n**Bước 3.** Lập phương trình thứ hai từ việc chu vi mới bằng chu vi cũ sau khi chiều dài giảm $2$ lần và chiều rộng tăng $3$ lần.\n\n**Bước 4.** Giải hệ, đối chiếu điều kiện rồi tính diện tích theo yêu cầu của đề.\n\n**Phần 2. Trình bày**\n\nGọi chiều dài thửa ruộng là $x$ (m) và chiều rộng là $y$ (m) ($x>y>0$).\n\nVì chiều rộng ngắn hơn chiều dài $45\\ \\text{m}$ nên $x-y=45$.\n\nChu vi ban đầu là $2(x+y)$.\n\nSau khi chiều dài giảm $2$ lần và chiều rộng tăng $3$ lần, chiều dài mới là $\\dfrac{x}{2}$ và chiều rộng mới là $3y$.\n\nChu vi mới là $2\\left(\\dfrac{x}{2}+3y\\right)$.\n\nVì chu vi không thay đổi nên $\\dfrac{x}{2}+3y=x+y$.\n\n$2y=\\dfrac{x}{2}$\n\n$x=4y$\n\nTa có hệ phương trình $\\begin{cases} x-y=45 \\\\ x=4y \\end{cases}$.\n\nThế $x=4y$ vào phương trình thứ nhất, ta được $4y-y=45$.\n\n$3y=45$\n\n$y=15$\n\nSuy ra $x=4\\cdot15=60$.\n\nCặp $(x;y)=(60;15)$ thoả mãn điều kiện của ẩn.\n\nDiện tích thửa ruộng là $60\\cdot15=900\\ (\\text{m}^2)$.\n\nVậy diện tích thửa ruộng là $900\\ \\text{m}^2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002045",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chu vi bằng $34\\ \\text{m}$. Nếu tăng thêm chiều dài $3\\ \\text{m}$ và chiều rộng $2\\ \\text{m}$ thì diện tích tăng thêm $45\\ \\text{m}^2$. Hãy tính chiều dài và chiều rộng của mảnh vườn.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chu vi cho tổng chiều dài và chiều rộng; diện tích mới trừ diện tích cũ cho một phương trình bậc nhất sau khi các hạng tử $xy$ triệt tiêu.\n\n**Bước 1.** Gọi chiều dài và chiều rộng là hai ẩn rồi nêu điều kiện.\n\n**Bước 2.** Lập phương trình thứ nhất từ chu vi của mảnh vườn.\n\n**Bước 3.** Lập phương trình thứ hai từ việc diện tích mới lớn hơn diện tích cũ $45\\ \\text{m}^2$ rồi khai triển và thu gọn.\n\n**Bước 4.** Giải hệ bằng phương pháp thế, đối chiếu điều kiện rồi trả lời.\n\n**Phần 2. Trình bày**\n\nGọi chiều dài mảnh vườn là $x$ (m) và chiều rộng là $y$ (m) ($x>y>0$).\n\nVì chu vi bằng $34\\ \\text{m}$ nên $2(x+y)=34$, suy ra $x+y=17$ (1).\n\nDiện tích ban đầu là $xy\\ (\\text{m}^2)$.\n\nSau khi tăng, chiều dài là $x+3$ (m), chiều rộng là $y+2$ (m) nên diện tích mới là $(x+3)(y+2)\\ (\\text{m}^2)$.\n\nVì diện tích tăng thêm $45\\ \\text{m}^2$ nên $(x+3)(y+2)=xy+45$.\n\n$xy+2x+3y+6=xy+45$\n\n$2x+3y=39$ (2)\n\nTừ (1), ta có $x=17-y$.\n\nThế vào (2), ta được $2(17-y)+3y=39$.\n\n$34+y=39$\n\n$y=5$\n\nSuy ra $x=17-5=12$.\n\nCặp $(x;y)=(12;5)$ thoả mãn điều kiện của ẩn.\n\nVậy mảnh vườn có chiều dài $12\\ \\text{m}$ và chiều rộng $5\\ \\text{m}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002046",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có độ dài đường chéo là $13\\ \\text{m}$ và chiều dài lớn hơn chiều rộng là $7\\ \\text{m}$. Tính chiều dài và chiều rộng của mảnh đất đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đường chéo chia hình chữ nhật thành hai tam giác vuông, nên chiều dài, chiều rộng và đường chéo liên hệ bằng định lí Pythagore.\n\n**Bước 1.** Gọi chiều rộng là ẩn rồi biểu diễn chiều dài theo ẩn đó bằng dữ kiện hơn kém $7\\ \\text{m}$.\n\n**Bước 2.** Áp dụng định lí Pythagore cho tam giác vuông tạo bởi hai cạnh và đường chéo để lập phương trình.\n\n**Bước 3.** Thu gọn rồi phân tích vế trái thành nhân tử để giải phương trình.\n\n**Bước 4.** Loại nghiệm không thoả điều kiện rồi tính chiều dài.\n\n**Phần 2. Trình bày**\n\nGọi chiều rộng mảnh đất là $x$ (m), $x>0$.\n\nChiều dài mảnh đất là $x+7$ (m).\n\nĐường chéo chia hình chữ nhật thành hai tam giác vuông có hai cạnh góc vuông là chiều dài, chiều rộng và cạnh huyền là đường chéo.\n\nTheo định lí Pythagore, ta có $x^2+(x+7)^2=13^2$.\n\n$x^2+x^2+14x+49=169$\n\n$2x^2+14x-120=0$\n\n$x^2+7x-60=0$\n\n$(x-5)(x+12)=0$\n\nSuy ra $x-5=0$ hoặc $x+12=0$.\n\n• $x-5=0$ suy ra $x=5$ (thoả mãn điều kiện).\n\n• $x+12=0$ suy ra $x=-12$ (không thoả mãn điều kiện, loại).\n\nKhi đó chiều dài là $5+7=12$ (m).\n\nVậy mảnh đất có chiều rộng $5\\ \\text{m}$ và chiều dài $12\\ \\text{m}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002047",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có diện tích là $168\\ \\text{m}^2$. Nếu giảm chiều dài đi $1\\ \\text{m}$ và tăng chiều rộng thêm $1\\ \\text{m}$ thì mảnh vườn đó trở thành hình vuông. Tính chiều dài, chiều rộng của mảnh vườn.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hình vuông có hai cạnh bằng nhau, nên chiều dài sau khi giảm $1\\ \\text{m}$ bằng chiều rộng sau khi tăng $1\\ \\text{m}$, từ đó biết chiều dài hơn chiều rộng bao nhiêu.\n\n**Bước 1.** Gọi chiều rộng là ẩn rồi dùng điều kiện thành hình vuông để biểu diễn chiều dài theo ẩn.\n\n**Bước 2.** Lập phương trình từ diện tích hình chữ nhật bằng chiều dài nhân chiều rộng.\n\n**Bước 3.** Chuyển vế rồi phân tích vế trái thành nhân tử để giải phương trình.\n\n**Bước 4.** Loại nghiệm không thoả điều kiện rồi tính chiều dài.\n\n**Phần 2. Trình bày**\n\nGọi chiều rộng mảnh vườn là $x$ (m), $x>0$.\n\nSau khi tăng chiều rộng thêm $1\\ \\text{m}$, chiều rộng là $x+1$ (m).\n\nVì sau khi giảm chiều dài $1\\ \\text{m}$ mảnh vườn là hình vuông nên cạnh hình vuông là $x+1$ (m) và chiều dài ban đầu hơn cạnh hình vuông $1\\ \\text{m}$.\n\nSuy ra chiều dài ban đầu là $x+2$ (m).\n\nVì diện tích mảnh vườn là $168\\ \\text{m}^2$ nên $x(x+2)=168$.\n\n$x^2+2x-168=0$\n\n$(x-12)(x+14)=0$\n\nSuy ra $x-12=0$ hoặc $x+14=0$.\n\n• $x-12=0$ suy ra $x=12$ (thoả mãn điều kiện).\n\n• $x+14=0$ suy ra $x=-14$ (không thoả mãn điều kiện, loại).\n\nKhi đó chiều dài là $12+2=14$ (m).\n\nVậy mảnh vườn có chiều rộng $12\\ \\text{m}$ và chiều dài $14\\ \\text{m}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002048",
+  "loai": "tra_loi_ngan",
+  "de": "Một ô tô đi từ $A$ đến $B$ với vận tốc dự định trong một thời gian dự định. Nếu ô tô tăng vận tốc thêm $3\\ \\text{km/h}$ thì thời gian rút ngắn được $2$ giờ so với dự định. Nếu ô tô giảm vận tốc đi $3\\ \\text{km/h}$ thì thời gian đi tăng hơn $3$ giờ so với dự định. Tính độ dài quãng đường $AB$.",
+  "dap_an": "180",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quãng đường không đổi trong cả ba trường hợp, nên viết quãng đường bằng vận tốc nhân thời gian ở mỗi trường hợp rồi cho bằng nhau.\n\n**Bước 1.** Gọi vận tốc dự định và thời gian dự định là hai ẩn rồi nêu điều kiện của chúng.\n\n**Bước 2.** Biểu diễn quãng đường $AB$ theo vận tốc nhân thời gian ở trường hợp tăng vận tốc và lập phương trình.\n\n**Bước 3.** Làm tương tự với trường hợp giảm vận tốc để có phương trình thứ hai rồi thu gọn cả hai phương trình.\n\n**Bước 4.** Giải hệ, đối chiếu điều kiện rồi tính quãng đường $AB$.\n\n**Phần 2. Trình bày**\n\nGọi vận tốc dự định của ô tô là $x$ (km/h) và thời gian dự định là $y$ (giờ) ($x>3$, $y>2$).\n\nQuãng đường $AB$ là $xy$ (km).\n\nNếu tăng vận tốc thêm $3\\ \\text{km/h}$ thì vận tốc là $x+3$ (km/h) và thời gian là $y-2$ (giờ) nên $(x+3)(y-2)=xy$.\n\n$xy-2x+3y-6=xy$\n\n$-2x+3y=6$ (1)\n\nNếu giảm vận tốc đi $3\\ \\text{km/h}$ thì vận tốc là $x-3$ (km/h) và thời gian là $y+3$ (giờ) nên $(x-3)(y+3)=xy$.\n\n$xy+3x-3y-9=xy$\n\n$x-y=3$ (2)\n\nTừ (2), ta có $x=y+3$.\n\nThế vào (1), ta được $-2(y+3)+3y=6$.\n\n$y-6=6$\n\n$y=12$\n\nSuy ra $x=12+3=15$.\n\nCặp $(x;y)=(15;12)$ thoả mãn điều kiện của ẩn.\n\nQuãng đường $AB$ là $15\\cdot12=180$ (km).\n\nVậy quãng đường $AB$ dài $180\\ \\text{km}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002049",
+  "loai": "tu_luan",
+  "de": "Một ca nô chạy trên sông trong $8$ giờ, xuôi dòng $81\\ \\text{km}$ và ngược dòng $105\\ \\text{km}$. Một lần khác cũng chạy trên khúc sông đó, ca nô này chạy trong $4$ giờ, xuôi dòng $54\\ \\text{km}$ và ngược dòng $42\\ \\text{km}$. Hãy tính vận tốc khi xuôi dòng và ngược dòng của ca nô, biết vận tốc của dòng nước và vận tốc riêng của ca nô không đổi.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vì vận tốc riêng và vận tốc dòng nước không đổi nên vận tốc xuôi dòng và vận tốc ngược dòng cũng không đổi ở cả hai lần chạy, và thời gian bằng quãng đường chia vận tốc.\n\n**Bước 1.** Gọi vận tốc xuôi dòng và vận tốc ngược dòng là hai ẩn rồi nêu điều kiện của chúng.\n\n**Bước 2.** Biểu diễn thời gian chạy xuôi dòng và ngược dòng ở mỗi lần bằng quãng đường chia vận tốc rồi lập hai phương trình từ tổng thời gian.\n\n**Bước 3.** Đặt hai ẩn phụ là nghịch đảo của hai vận tốc để hệ trở thành hệ bậc nhất rồi giải.\n\n**Bước 4.** Trả lại hai vận tốc ban đầu, đối chiếu điều kiện rồi trả lời.\n\n**Phần 2. Trình bày**\n\nGọi vận tốc xuôi dòng của ca nô là $x$ (km/h) và vận tốc ngược dòng là $y$ (km/h) ($x>y>0$).\n\nThời gian xuôi dòng $81\\ \\text{km}$ là $\\dfrac{81}{x}$ (giờ), thời gian ngược dòng $105\\ \\text{km}$ là $\\dfrac{105}{y}$ (giờ).\n\nLần thứ nhất chạy hết $8$ giờ nên $\\dfrac{81}{x}+\\dfrac{105}{y}=8$.\n\nLần thứ hai chạy hết $4$ giờ nên $\\dfrac{54}{x}+\\dfrac{42}{y}=4$.\n\nĐặt $u=\\dfrac{1}{x}$, $v=\\dfrac{1}{y}$.\n\nTa có hệ phương trình $\\begin{cases} 81u+105v=8 \\\\ 54u+42v=4 \\end{cases}$.\n\nChia hai vế của phương trình thứ hai cho $2$, ta được $27u+21v=2$.\n\nNhân hai vế với $3$, ta được $81u+63v=6$.\n\nTrừ từng vế phương trình thứ nhất cho phương trình này, ta được $42v=2$.\n\nSuy ra $v=\\dfrac{1}{21}$.\n\nThay $v=\\dfrac{1}{21}$ vào phương trình $27u+21v=2$, ta được $27u+1=2$.\n\nSuy ra $u=\\dfrac{1}{27}$.\n\nVới $u=\\dfrac{1}{27}$, ta có $x=27$.\n\nVới $v=\\dfrac{1}{21}$, ta có $y=21$.\n\nCặp $(x;y)=(27;21)$ thoả mãn điều kiện của ẩn.\n\nVậy vận tốc xuôi dòng của ca nô là $27\\ \\text{km/h}$ và vận tốc ngược dòng là $21\\ \\text{km/h}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002050",
+  "loai": "tu_luan",
+  "de": "Hai bạn An và Bình cùng may khẩu trang để ủng hộ địa phương đang có dịch bệnh Covid-19, thì mất $2$ ngày mới hoàn thành công việc. Nếu chỉ có một mình bạn An làm việc trong $4$ ngày rồi nghỉ và bạn Bình làm tiếp trong $1$ ngày nữa thì hoàn thành công việc. Hỏi mỗi người làm riêng một mình thì sau bao lâu sẽ hoàn thành công việc?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** coi cả công việc là $1$, năng suất một ngày của mỗi người bằng nghịch đảo số ngày làm riêng xong, và khối lượng công việc bằng năng suất nhân thời gian.\n\n**Bước 1.** Gọi số ngày mỗi bạn làm riêng xong là hai ẩn, nêu điều kiện, rồi viết năng suất một ngày của từng bạn.\n\n**Bước 2.** Lập phương trình thứ nhất từ việc hai bạn cùng làm $2$ ngày thì xong công việc.\n\n**Bước 3.** Lập phương trình thứ hai từ việc An làm $4$ ngày và Bình làm $1$ ngày thì xong công việc.\n\n**Bước 4.** Đặt ẩn phụ là năng suất một ngày để giải hệ bậc nhất, rồi suy ra số ngày làm riêng.\n\n**Phần 2. Trình bày**\n\nGọi số ngày bạn An làm một mình xong công việc là $x$ (ngày) và số ngày bạn Bình làm một mình xong công việc là $y$ (ngày) ($x,y>2$).\n\nMỗi ngày bạn An làm được $\\dfrac{1}{x}$ công việc, bạn Bình làm được $\\dfrac{1}{y}$ công việc.\n\nHai bạn cùng làm $2$ ngày thì xong nên $2\\left(\\dfrac{1}{x}+\\dfrac{1}{y}\\right)=1$, tức là $\\dfrac{1}{x}+\\dfrac{1}{y}=\\dfrac{1}{2}$.\n\nBạn An làm $4$ ngày và bạn Bình làm $1$ ngày thì xong nên $\\dfrac{4}{x}+\\dfrac{1}{y}=1$.\n\nĐặt $u=\\dfrac{1}{x}$, $v=\\dfrac{1}{y}$.\n\nTa có hệ phương trình $\\begin{cases} u+v=\\dfrac{1}{2} \\\\ 4u+v=1 \\end{cases}$.\n\nTrừ từng vế phương trình thứ hai cho phương trình thứ nhất, ta được $3u=\\dfrac{1}{2}$.\n\nSuy ra $u=\\dfrac{1}{6}$.\n\nThay $u=\\dfrac{1}{6}$ vào phương trình $u+v=\\dfrac{1}{2}$, ta được $v=\\dfrac{1}{2}-\\dfrac{1}{6}=\\dfrac{1}{3}$.\n\nVới $u=\\dfrac{1}{6}$, ta có $x=6$.\n\nVới $v=\\dfrac{1}{3}$, ta có $y=3$.\n\nCặp $(x;y)=(6;3)$ thoả mãn điều kiện của ẩn.\n\nVậy bạn An làm một mình xong công việc sau $6$ ngày, bạn Bình làm một mình xong công việc sau $3$ ngày.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002051",
+  "loai": "tu_luan",
+  "de": "Một đội công nhân $A$ và $B$ làm chung một công việc và dự định hoàn thành trong $12$ ngày. Khi làm chung được $8$ ngày thì đội $A$ được điều động đi làm việc khác, đội $B$ tiếp tục làm phần việc còn lại. Kể từ khi làm một mình, do cải tiến cách làm nên năng suất của đội $B$ tăng gấp đôi, do đó đội $B$ đã hoàn thành phần việc còn lại trong $8$ ngày tiếp theo. Hỏi với năng suất ban đầu thì mỗi đội làm một mình sẽ hoàn thành công việc đó trong bao lâu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm chung $8$ trong $12$ ngày dự định thì đã xong $\\dfrac{8}{12}$ công việc, phần còn lại do đội $B$ làm với năng suất gấp đôi.\n\n**Bước 1.** Gọi số ngày mỗi đội làm riêng xong là hai ẩn rồi viết năng suất một ngày của từng đội.\n\n**Bước 2.** Lập phương trình thứ nhất từ việc hai đội làm chung xong công việc trong $12$ ngày.\n\n**Bước 3.** Tính phần việc đã làm chung trong $8$ ngày rồi suy ra phần việc còn lại cho đội $B$.\n\n**Bước 4.** Lập phương trình thứ hai từ việc đội $B$ với năng suất gấp đôi làm xong phần còn lại trong $8$ ngày rồi giải hệ.\n\n**Phần 2. Trình bày**\n\nGọi số ngày đội $A$ làm một mình xong công việc là $x$ (ngày) và số ngày đội $B$ làm một mình xong công việc là $y$ (ngày) ($x,y>12$).\n\nMỗi ngày đội $A$ làm được $\\dfrac{1}{x}$ công việc, đội $B$ làm được $\\dfrac{1}{y}$ công việc.\n\nHai đội làm chung xong công việc trong $12$ ngày nên $\\dfrac{1}{x}+\\dfrac{1}{y}=\\dfrac{1}{12}$ (1).\n\nHai đội làm chung $8$ ngày được $8\\cdot\\dfrac{1}{12}=\\dfrac{2}{3}$ công việc.\n\nPhần việc còn lại là $1-\\dfrac{2}{3}=\\dfrac{1}{3}$ công việc.\n\nSau khi tăng gấp đôi, mỗi ngày đội $B$ làm được $\\dfrac{2}{y}$ công việc.\n\nĐội $B$ làm xong phần còn lại trong $8$ ngày nên $8\\cdot\\dfrac{2}{y}=\\dfrac{1}{3}$ (2).\n\nTừ (2), ta có $\\dfrac{16}{y}=\\dfrac{1}{3}$, suy ra $y=48$ (thoả mãn điều kiện).\n\nThay $y=48$ vào (1), ta được $\\dfrac{1}{x}=\\dfrac{1}{12}-\\dfrac{1}{48}=\\dfrac{3}{48}=\\dfrac{1}{16}$.\n\nSuy ra $x=16$ (thoả mãn điều kiện).\n\nVậy đội $A$ làm một mình xong công việc sau $16$ ngày, đội $B$ làm một mình xong công việc sau $48$ ngày.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002052",
+  "loai": "tu_luan",
+  "de": "Nhằm đáp ứng nhu cầu sử dụng khẩu trang chống dịch COVID-19, theo kế hoạch, $2$ tổ sản xuất của một nhà máy dự định làm $720\\,000$ khẩu trang. Do áp dụng kĩ thuật mới nên tổ I đã sản xuất vượt kế hoạch $15\\%$ và tổ II vượt kế hoạch $12\\%$, vì vậy họ đã làm được $819\\,000$ khẩu trang. Hỏi theo kế hoạch số khẩu trang của mỗi tổ sản xuất là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vượt kế hoạch $15\\%$ nghĩa là làm được $115\\%$ kế hoạch, nên số khẩu trang thực làm của mỗi tổ bằng số theo kế hoạch nhân $1{,}15$ hoặc $1{,}12$.\n\n**Bước 1.** Gọi số khẩu trang theo kế hoạch của mỗi tổ là hai ẩn rồi nêu điều kiện của chúng.\n\n**Bước 2.** Lập phương trình thứ nhất từ tổng số khẩu trang theo kế hoạch của hai tổ.\n\n**Bước 3.** Biểu diễn số khẩu trang thực làm của mỗi tổ rồi lập phương trình thứ hai từ tổng số khẩu trang thực làm.\n\n**Bước 4.** Giải hệ bằng phương pháp cộng đại số rồi đối chiếu điều kiện và trả lời.\n\n**Phần 2. Trình bày**\n\nGọi số khẩu trang theo kế hoạch của tổ I là $x$ (chiếc) và của tổ II là $y$ (chiếc) ($x,y\\in\\mathbb{N}^*$, $x,y<720\\,000$).\n\nTheo kế hoạch hai tổ làm $720\\,000$ khẩu trang nên $x+y=720\\,000$ (1).\n\nTổ I vượt kế hoạch $15\\%$ nên thực làm được $x+0{,}15x=1{,}15x$ (chiếc).\n\nTổ II vượt kế hoạch $12\\%$ nên thực làm được $y+0{,}12y=1{,}12y$ (chiếc).\n\nThực tế hai tổ làm được $819\\,000$ khẩu trang nên $1{,}15x+1{,}12y=819\\,000$ (2).\n\nNhân hai vế của (1) với $1{,}12$, ta được $1{,}12x+1{,}12y=806\\,400$.\n\nTrừ từng vế (2) cho phương trình này, ta được $0{,}03x=12\\,600$.\n\nSuy ra $x=420\\,000$.\n\nThay $x=420\\,000$ vào (1), ta được $y=720\\,000-420\\,000=300\\,000$.\n\nCặp $(x;y)=(420\\,000;300\\,000)$ thoả mãn điều kiện của ẩn.\n\nVậy theo kế hoạch tổ I làm $420\\,000$ khẩu trang và tổ II làm $300\\,000$ khẩu trang.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002053",
+  "loai": "tu_luan",
+  "de": "Hai tổ sản xuất được giao làm $800$ sản phẩm trong $1$ thời gian quy định, nhờ tăng năng suất lao động, tổ $1$ vượt mức $10\\%$, tổ hai vượt mức $20\\%$ nên cả hai tổ đã làm được $910$ sản phẩm. Tính số sản phẩm phải làm theo kế hoạch của mỗi tổ.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vượt mức $10\\%$ nghĩa là làm được $110\\%$ số sản phẩm theo kế hoạch, nên số sản phẩm thực làm bằng số theo kế hoạch nhân $1{,}1$ hoặc $1{,}2$.\n\n**Bước 1.** Gọi số sản phẩm theo kế hoạch của mỗi tổ là hai ẩn rồi nêu điều kiện.\n\n**Bước 2.** Lập phương trình thứ nhất từ tổng số sản phẩm theo kế hoạch của hai tổ.\n\n**Bước 3.** Biểu diễn số sản phẩm thực làm của mỗi tổ rồi lập phương trình thứ hai từ tổng thực tế.\n\n**Bước 4.** Giải hệ, đối chiếu điều kiện rồi trả lời.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm theo kế hoạch của tổ $1$ là $x$ (sản phẩm) và của tổ $2$ là $y$ (sản phẩm) ($x,y\\in\\mathbb{N}^*$, $x,y<800$).\n\nTheo kế hoạch hai tổ làm $800$ sản phẩm nên $x+y=800$ (1).\n\nTổ $1$ vượt mức $10\\%$ nên thực làm được $1{,}1x$ (sản phẩm).\n\nTổ $2$ vượt mức $20\\%$ nên thực làm được $1{,}2y$ (sản phẩm).\n\nThực tế hai tổ làm được $910$ sản phẩm nên $1{,}1x+1{,}2y=910$ (2).\n\nNhân hai vế của (1) với $1{,}1$, ta được $1{,}1x+1{,}1y=880$.\n\nTrừ từng vế (2) cho phương trình này, ta được $0{,}1y=30$.\n\nSuy ra $y=300$.\n\nThay $y=300$ vào (1), ta được $x=800-300=500$.\n\nCặp $(x;y)=(500;300)$ thoả mãn điều kiện của ẩn.\n\nVậy theo kế hoạch tổ $1$ phải làm $500$ sản phẩm và tổ $2$ phải làm $300$ sản phẩm.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002054",
+  "loai": "tu_luan",
+  "de": "Trong một kỳ thi, hai trường $A$, $B$ có tổng cộng $350$ học sinh dự thi. Kết quả là hai trường có tổng cộng $338$ học sinh trúng tuyển. Tính ra thì trường $A$ có $97\\%$ và trường $B$ có $96\\%$ học sinh dự thi trúng tuyển. Hỏi mỗi trường có bao nhiêu thí sinh dự thi?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh trúng tuyển của mỗi trường bằng tỉ lệ phần trăm nhân số học sinh dự thi của trường đó.\n\n**Bước 1.** Gọi số học sinh dự thi của mỗi trường là hai ẩn rồi nêu điều kiện.\n\n**Bước 2.** Lập phương trình thứ nhất từ tổng số học sinh dự thi của hai trường.\n\n**Bước 3.** Biểu diễn số học sinh trúng tuyển của mỗi trường theo tỉ lệ phần trăm rồi lập phương trình thứ hai từ tổng số trúng tuyển.\n\n**Bước 4.** Giải hệ, đối chiếu điều kiện rồi trả lời.\n\n**Phần 2. Trình bày**\n\nGọi số học sinh dự thi của trường $A$ là $x$ (học sinh) và của trường $B$ là $y$ (học sinh) ($x,y\\in\\mathbb{N}^*$, $x,y<350$).\n\nHai trường có tổng cộng $350$ học sinh dự thi nên $x+y=350$ (1).\n\nTrường $A$ có $97\\%$ học sinh trúng tuyển nên số học sinh trúng tuyển của trường $A$ là $0{,}97x$.\n\nTrường $B$ có $96\\%$ học sinh trúng tuyển nên số học sinh trúng tuyển của trường $B$ là $0{,}96y$.\n\nHai trường có tổng cộng $338$ học sinh trúng tuyển nên $0{,}97x+0{,}96y=338$ (2).\n\nNhân hai vế của (1) với $0{,}96$, ta được $0{,}96x+0{,}96y=336$.\n\nTrừ từng vế (2) cho phương trình này, ta được $0{,}01x=2$.\n\nSuy ra $x=200$.\n\nThay $x=200$ vào (1), ta được $y=350-200=150$.\n\nCặp $(x;y)=(200;150)$ thoả mãn điều kiện của ẩn.\n\nVậy trường $A$ có $200$ học sinh dự thi và trường $B$ có $150$ học sinh dự thi.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002055",
+  "loai": "tu_luan",
+  "de": "Chú Hùng đầu tư $600$ triệu đồng vào hai khoản: mua trái phiếu doanh nghiệp với lãi suất $7\\%$ một năm và mua trái phiếu chính phủ với lãi suất $6\\%$ một năm. Cuối năm Chú Hùng nhận được $40{,}5$ triệu đồng tiền lãi. Hỏi Chú Hùng đã đầu tư mỗi khoản bao nhiêu tiền.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền lãi của mỗi khoản bằng lãi suất nhân số tiền đầu tư vào khoản đó, và tổng tiền đầu tư là $600$ triệu đồng.\n\n**Bước 1.** Gọi số tiền đầu tư vào mỗi loại trái phiếu là hai ẩn rồi nêu điều kiện.\n\n**Bước 2.** Lập phương trình thứ nhất từ tổng số tiền đầu tư.\n\n**Bước 3.** Biểu diễn tiền lãi của từng khoản theo lãi suất rồi lập phương trình thứ hai từ tổng tiền lãi.\n\n**Bước 4.** Giải hệ, đối chiếu điều kiện rồi trả lời.\n\n**Phần 2. Trình bày**\n\nGọi số tiền Chú Hùng đầu tư vào trái phiếu doanh nghiệp là $x$ (triệu đồng) và vào trái phiếu chính phủ là $y$ (triệu đồng) ($x,y>0$).\n\nTổng số tiền đầu tư là $600$ triệu đồng nên $x+y=600$ (1).\n\nTiền lãi của trái phiếu doanh nghiệp là $0{,}07x$ (triệu đồng).\n\nTiền lãi của trái phiếu chính phủ là $0{,}06y$ (triệu đồng).\n\nTổng tiền lãi là $40{,}5$ triệu đồng nên $0{,}07x+0{,}06y=40{,}5$ (2).\n\nNhân hai vế của (1) với $0{,}06$, ta được $0{,}06x+0{,}06y=36$.\n\nTrừ từng vế (2) cho phương trình này, ta được $0{,}01x=4{,}5$.\n\nSuy ra $x=450$.\n\nThay $x=450$ vào (1), ta được $y=600-450=150$.\n\nCặp $(x;y)=(450;150)$ thoả mãn điều kiện của ẩn.\n\nVậy Chú Hùng đầu tư $450$ triệu đồng vào trái phiếu doanh nghiệp và $150$ triệu đồng vào trái phiếu chính phủ.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002056",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng thời trang trong một quý đã nhập hàng với tổng số vốn là $800$ triệu và bán hết hàng trong quý đó. Cửa hàng gồm $2$ loại thời trang nam và thời trang nữ. Biết thời trang nam lãi $15\\%$ và thời trang nữ lãi $20\\%$, tổng số tiền lãi của quý đó là $145$ triệu đồng. Tính số vốn cửa hàng đã nhập cho mỗi loại thời trang trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền lãi của mỗi loại hàng bằng tỉ lệ lãi nhân số vốn nhập loại hàng đó, và tổng vốn là $800$ triệu đồng.\n\n**Bước 1.** Gọi số vốn nhập thời trang nam và thời trang nữ là hai ẩn rồi nêu điều kiện.\n\n**Bước 2.** Lập phương trình thứ nhất từ tổng số vốn đã nhập.\n\n**Bước 3.** Biểu diễn tiền lãi của từng loại theo tỉ lệ lãi rồi lập phương trình thứ hai từ tổng tiền lãi.\n\n**Bước 4.** Giải hệ, đối chiếu điều kiện rồi trả lời.\n\n**Phần 2. Trình bày**\n\nGọi số vốn nhập thời trang nam là $x$ (triệu đồng) và thời trang nữ là $y$ (triệu đồng) ($x,y>0$).\n\nTổng số vốn là $800$ triệu đồng nên $x+y=800$ (1).\n\nTiền lãi của thời trang nam là $0{,}15x$ (triệu đồng).\n\nTiền lãi của thời trang nữ là $0{,}2y$ (triệu đồng).\n\nTổng tiền lãi là $145$ triệu đồng nên $0{,}15x+0{,}2y=145$ (2).\n\nNhân hai vế của (1) với $0{,}15$, ta được $0{,}15x+0{,}15y=120$.\n\nTrừ từng vế (2) cho phương trình này, ta được $0{,}05y=25$.\n\nSuy ra $y=500$.\n\nThay $y=500$ vào (1), ta được $x=800-500=300$.\n\nCặp $(x;y)=(300;500)$ thoả mãn điều kiện của ẩn.\n\nVậy số vốn nhập thời trang nam là $300$ triệu đồng và thời trang nữ là $500$ triệu đồng.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002057",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $A=3\\sqrt{\\dfrac{1}{3}}+\\dfrac{1}{2}\\sqrt{48}+\\sqrt{75}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa mọi số hạng về dạng một số nhân với cùng một căn $\\sqrt{3}$ rồi cộng trừ các số hạng cùng chứa căn đó.\n\n**Bước 1.** Biến đổi căn của phân số để đưa về căn có mẫu là số nguyên, tức là khử mẫu trong dấu căn.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn ở $\\sqrt{48}$ và $\\sqrt{75}$.\n\n**Bước 3.** Cộng các số hạng cùng chứa $\\sqrt{3}$ để được kết quả gọn nhất.\n\n**Phần 2. Trình bày**\n\n$A=3\\sqrt{\\dfrac{1}{3}}+\\dfrac{1}{2}\\sqrt{48}+\\sqrt{75}$\n\n$=3\\cdot\\dfrac{\\sqrt{3}}{3}+\\dfrac{1}{2}\\cdot4\\sqrt{3}+5\\sqrt{3}$\n\n$=\\sqrt{3}+2\\sqrt{3}+5\\sqrt{3}$\n\n$=8\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002058",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $B=3\\sqrt{20}-20\\sqrt{\\dfrac{1}{5}}-\\dfrac{4}{\\sqrt{5}+\\sqrt{3}}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân thức có mẫu chứa căn nên trục căn thức ở mẫu bằng biểu thức liên hợp, các số hạng còn lại đưa về cùng chứa $\\sqrt{5}$ rồi cộng trừ.\n\n**Bước 1.** Đưa thừa số ra ngoài dấu căn ở $\\sqrt{20}$ và khử mẫu trong $\\sqrt{\\dfrac{1}{5}}$.\n\n**Bước 2.** Trục căn thức ở mẫu của phân thức bằng cách nhân tử và mẫu với biểu thức liên hợp của mẫu.\n\n**Bước 3.** Gom các số hạng cùng chứa $\\sqrt{5}$ rồi cộng trừ để rút gọn.\n\n**Phần 2. Trình bày**\n\n$B=3\\sqrt{20}-20\\sqrt{\\dfrac{1}{5}}-\\dfrac{4}{\\sqrt{5}+\\sqrt{3}}$\n\n$=3\\cdot2\\sqrt{5}-20\\cdot\\dfrac{\\sqrt{5}}{5}-\\dfrac{4(\\sqrt{5}-\\sqrt{3})}{(\\sqrt{5}+\\sqrt{3})(\\sqrt{5}-\\sqrt{3})}$\n\n$=6\\sqrt{5}-4\\sqrt{5}-\\dfrac{4(\\sqrt{5}-\\sqrt{3})}{5-3}$\n\n$=6\\sqrt{5}-4\\sqrt{5}-2(\\sqrt{5}-\\sqrt{3})$\n\n$=6\\sqrt{5}-4\\sqrt{5}-2\\sqrt{5}+2\\sqrt{3}$\n\n$=2\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002059",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $T=\\left(\\sqrt{\\dfrac{1}{2}}+\\sqrt{4{,}5}+\\sqrt{12{,}5}\\right)\\cdot\\sqrt{2}$.",
+  "dap_an": "9",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân $\\sqrt{2}$ vào từng số hạng trong ngoặc, dùng $\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{ab}$ để mỗi số hạng trở thành căn của một số chính phương.\n\n**Bước 1.** Phân phối phép nhân với $\\sqrt{2}$ cho từng số hạng trong ngoặc.\n\n**Bước 2.** Dùng quy tắc nhân các căn bậc hai để viết mỗi tích thành một căn duy nhất.\n\n**Bước 3.** Khai căn các số chính phương nhận được rồi cộng lại.\n\n**Phần 2. Trình bày**\n\n$T=\\left(\\sqrt{\\dfrac{1}{2}}+\\sqrt{4{,}5}+\\sqrt{12{,}5}\\right)\\cdot\\sqrt{2}$\n\n$=\\sqrt{\\dfrac{1}{2}}\\cdot\\sqrt{2}+\\sqrt{4{,}5}\\cdot\\sqrt{2}+\\sqrt{12{,}5}\\cdot\\sqrt{2}$\n\n$=\\sqrt{\\dfrac{1}{2}\\cdot2}+\\sqrt{4{,}5\\cdot2}+\\sqrt{12{,}5\\cdot2}$\n\n$=\\sqrt{1}+\\sqrt{9}+\\sqrt{25}$\n\n$=1+3+5$\n\n$=9$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002060",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $C=\\sqrt{20}-3\\sqrt{125}-5\\sqrt{45}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa thừa số chính phương ra ngoài dấu căn ở cả ba số hạng để chúng cùng chứa $\\sqrt{5}$ rồi cộng trừ.\n\n**Bước 1.** Phân tích các số dưới dấu căn thành tích của một số chính phương với $5$.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn ở từng số hạng.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{5}$ để rút gọn.\n\n**Phần 2. Trình bày**\n\n$C=\\sqrt{20}-3\\sqrt{125}-5\\sqrt{45}$\n\n$=\\sqrt{4\\cdot5}-3\\sqrt{25\\cdot5}-5\\sqrt{9\\cdot5}$\n\n$=2\\sqrt{5}-3\\cdot5\\sqrt{5}-5\\cdot3\\sqrt{5}$\n\n$=2\\sqrt{5}-15\\sqrt{5}-15\\sqrt{5}$\n\n$=-28\\sqrt{5}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002061",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $D=\\dfrac{3}{\\sqrt{3}-\\sqrt{2}}-2\\sqrt{(\\sqrt{2}-\\sqrt{3})^2}-5\\sqrt{2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trục căn thức ở mẫu của phân thức, và dùng $\\sqrt{A^2}=|A|$ rồi xét dấu của $\\sqrt{2}-\\sqrt{3}$ để bỏ dấu giá trị tuyệt đối.\n\n**Bước 1.** Trục căn thức ở mẫu bằng cách nhân tử và mẫu với biểu thức liên hợp của mẫu.\n\n**Bước 2.** Dùng hằng đẳng thức $\\sqrt{A^2}=|A|$ cho căn thứ hai rồi so sánh $\\sqrt{2}$ với $\\sqrt{3}$ để bỏ dấu giá trị tuyệt đối.\n\n**Bước 3.** Phá ngoặc rồi cộng trừ các số hạng cùng chứa $\\sqrt{3}$ và cùng chứa $\\sqrt{2}$.\n\n**Chú ý:** vì $\\sqrt{2}<\\sqrt{3}$ nên $|\\sqrt{2}-\\sqrt{3}|=\\sqrt{3}-\\sqrt{2}$, không phải $\\sqrt{2}-\\sqrt{3}$.\n\n**Phần 2. Trình bày**\n\n$D=\\dfrac{3}{\\sqrt{3}-\\sqrt{2}}-2\\sqrt{(\\sqrt{2}-\\sqrt{3})^2}-5\\sqrt{2}$\n\n$=\\dfrac{3(\\sqrt{3}+\\sqrt{2})}{(\\sqrt{3}-\\sqrt{2})(\\sqrt{3}+\\sqrt{2})}-2|\\sqrt{2}-\\sqrt{3}|-5\\sqrt{2}$\n\n$=\\dfrac{3(\\sqrt{3}+\\sqrt{2})}{3-2}-2(\\sqrt{3}-\\sqrt{2})-5\\sqrt{2}$ (vì $\\sqrt{2}<\\sqrt{3}$ nên $|\\sqrt{2}-\\sqrt{3}|=\\sqrt{3}-\\sqrt{2}$)\n\n$=3\\sqrt{3}+3\\sqrt{2}-2\\sqrt{3}+2\\sqrt{2}-5\\sqrt{2}$\n\n$=\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002062",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $E=-3\\sqrt{80}+7\\sqrt{45}-\\sqrt{500}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa thừa số chính phương ra ngoài dấu căn ở cả ba số hạng để chúng cùng chứa $\\sqrt{5}$ rồi cộng trừ.\n\n**Bước 1.** Phân tích các số dưới dấu căn thành tích của một số chính phương với $5$.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn ở từng số hạng, giữ nguyên dấu của mỗi số hạng.\n\n**Bước 3.** Cộng trừ các hệ số của $\\sqrt{5}$ để rút gọn.\n\n**Phần 2. Trình bày**\n\n$E=-3\\sqrt{80}+7\\sqrt{45}-\\sqrt{500}$\n\n$=-3\\sqrt{16\\cdot5}+7\\sqrt{9\\cdot5}-\\sqrt{100\\cdot5}$\n\n$=-3\\cdot4\\sqrt{5}+7\\cdot3\\sqrt{5}-10\\sqrt{5}$\n\n$=-12\\sqrt{5}+21\\sqrt{5}-10\\sqrt{5}$\n\n$=-\\sqrt{5}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002063",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $F=\\sqrt{(\\sqrt{3}-2)^2}+\\sqrt{19+8\\sqrt{3}}$.",
+  "dap_an": "6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** căn thứ nhất dùng $\\sqrt{A^2}=|A|$ và xét dấu; căn thứ hai có biểu thức dưới căn là bình phương của một tổng nên viết lại $19+8\\sqrt{3}$ dưới dạng bình phương.\n\n**Bước 1.** Dùng hằng đẳng thức $\\sqrt{A^2}=|A|$ cho căn thứ nhất rồi so sánh $\\sqrt{3}$ với $2$ để bỏ dấu giá trị tuyệt đối.\n\n**Bước 2.** Viết $19+8\\sqrt{3}$ thành bình phương của một tổng dạng $(a+\\sqrt{3})^2$ bằng cách tìm $a$ phù hợp.\n\n**Bước 3.** Khai căn, phá ngoặc rồi cộng trừ để rút gọn.\n\n**Phần 2. Trình bày**\n\nTa có $\\sqrt{3}<2$ nên $\\sqrt{(\\sqrt{3}-2)^2}=|\\sqrt{3}-2|=2-\\sqrt{3}$.\n\nTa có $19+8\\sqrt{3}=16+8\\sqrt{3}+3=4^2+2\\cdot4\\cdot\\sqrt{3}+(\\sqrt{3})^2=(4+\\sqrt{3})^2$.\n\nSuy ra $\\sqrt{19+8\\sqrt{3}}=\\sqrt{(4+\\sqrt{3})^2}=|4+\\sqrt{3}|=4+\\sqrt{3}$.\n\n$F=2-\\sqrt{3}+4+\\sqrt{3}$\n\n$=6$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002064",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $G=\\dfrac{\\sqrt{14}}{\\sqrt{7}}-\\dfrac{5}{1+\\sqrt{2}}+\\dfrac{\\sqrt{28}-2\\sqrt{3}}{\\sqrt{7}-\\sqrt{3}}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi phân thức xử lí một cách riêng: khai căn thương ở số hạng đầu, trục căn thức ở số hạng thứ hai, đưa thừa số ra ngoài rồi rút gọn nhân tử chung ở số hạng thứ ba.\n\n**Bước 1.** Rút gọn phân thức thứ nhất bằng quy tắc khai căn một thương.\n\n**Bước 2.** Trục căn thức ở mẫu của phân thức thứ hai bằng biểu thức liên hợp.\n\n**Bước 3.** Đưa $\\sqrt{28}$ về dạng số nhân với $\\sqrt{7}$ để tử số có nhân tử chung với mẫu rồi rút gọn phân thức thứ ba.\n\n**Bước 4.** Cộng trừ các kết quả để có biểu thức rút gọn.\n\n**Phần 2. Trình bày**\n\n$G=\\dfrac{\\sqrt{14}}{\\sqrt{7}}-\\dfrac{5}{1+\\sqrt{2}}+\\dfrac{\\sqrt{28}-2\\sqrt{3}}{\\sqrt{7}-\\sqrt{3}}$\n\n$=\\sqrt{\\dfrac{14}{7}}-\\dfrac{5(\\sqrt{2}-1)}{(1+\\sqrt{2})(\\sqrt{2}-1)}+\\dfrac{2\\sqrt{7}-2\\sqrt{3}}{\\sqrt{7}-\\sqrt{3}}$\n\n$=\\sqrt{2}-\\dfrac{5(\\sqrt{2}-1)}{2-1}+\\dfrac{2(\\sqrt{7}-\\sqrt{3})}{\\sqrt{7}-\\sqrt{3}}$\n\n$=\\sqrt{2}-5\\sqrt{2}+5+2$\n\n$=7-4\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002065",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $H=\\dfrac{5+2\\sqrt{5}}{\\sqrt{5}}-\\dfrac{1}{\\sqrt{5}-2}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân thức thứ nhất rút gọn được bằng cách đặt $\\sqrt{5}$ làm nhân tử chung ở tử, phân thức thứ hai trục căn thức ở mẫu; hai kết quả bằng nhau.\n\n**Bước 1.** Đặt $\\sqrt{5}$ làm nhân tử chung ở tử số của phân thức thứ nhất rồi rút gọn.\n\n**Bước 2.** Trục căn thức ở mẫu của phân thức thứ hai bằng biểu thức liên hợp.\n\n**Bước 3.** Trừ hai kết quả để được biểu thức rút gọn.\n\n**Phần 2. Trình bày**\n\n$H=\\dfrac{5+2\\sqrt{5}}{\\sqrt{5}}-\\dfrac{1}{\\sqrt{5}-2}$\n\n$=\\dfrac{\\sqrt{5}(\\sqrt{5}+2)}{\\sqrt{5}}-\\dfrac{\\sqrt{5}+2}{(\\sqrt{5}-2)(\\sqrt{5}+2)}$\n\n$=\\sqrt{5}+2-\\dfrac{\\sqrt{5}+2}{5-4}$\n\n$=\\sqrt{5}+2-(\\sqrt{5}+2)$\n\n$=0$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002066",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$; $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}+\\dfrac{2-3\\sqrt{x}}{x-4}$ với $x>0$ và $x\\ne4$.\n1) Tính giá trị của $A$ khi $x=9$.\n2) Rút gọn biểu thức $B$.\n3) Tìm các giá trị nguyên của $x$ để $\\dfrac{B}{A}>\\dfrac{5}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn giải ý 3 cần rút gọn $B$ ở ý 2 trước, rồi lập $\\dfrac{B}{A}$ và đưa bất phương trình về dạng so sánh $\\sqrt{x}$ với một số.\n\n**Bước 1.** Ý 1: thay $x=9$ vào $A$ rồi tính căn bậc hai.\n\n**Bước 2.** Ý 2: phân tích mẫu $x-4$ thành $(\\sqrt{x}-2)(\\sqrt{x}+2)$ để quy đồng mẫu hai phân thức rồi rút gọn tử và mẫu.\n\n**Bước 3.** Ý 3: lập $\\dfrac{B}{A}$ bằng cách nhân $B$ với phân thức nghịch đảo của $A$ rồi rút gọn.\n\n**Bước 4.** Ý 3: khử mẫu bằng cách nhân hai vế với số dương rồi suy ra điều kiện của $\\sqrt{x}$, từ đó có điều kiện của $x$.\n\n**Bước 5.** Ý 3: kết hợp điều kiện xác định và tìm các giá trị nguyên của $x$.\n\n**Chú ý:** nhân hai vế của bất phương trình với biểu thức chứa ẩn chỉ giữ nguyên chiều khi biết biểu thức đó dương.\n\n**Phần 2. Trình bày**\n\n1) Với $x=9$ (thoả mãn điều kiện), ta có\n\n$A=\\dfrac{\\sqrt{9}}{\\sqrt{9}+3}=\\dfrac{3}{3+3}=\\dfrac{1}{2}$.\n\nVậy khi $x=9$ thì $A=\\dfrac{1}{2}$.\n\n2) Với $x>0$, $x\\ne4$, ta có $x-4=(\\sqrt{x}-2)(\\sqrt{x}+2)$.\n\n$B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}+\\dfrac{2-3\\sqrt{x}}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{(\\sqrt{x}-1)(\\sqrt{x}+2)+2-3\\sqrt{x}}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{x+2\\sqrt{x}-\\sqrt{x}-2+2-3\\sqrt{x}}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{x-2\\sqrt{x}}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{\\sqrt{x}(\\sqrt{x}-2)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$\n\nVậy $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$.\n\n3) Với $x>0$, $x\\ne4$, ta có\n\n$\\dfrac{B}{A}=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}\\cdot\\dfrac{\\sqrt{x}+3}{\\sqrt{x}}=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+2}$.\n\nĐể $\\dfrac{B}{A}>\\dfrac{5}{4}$ thì $\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+2}>\\dfrac{5}{4}$.\n\nVì $\\sqrt{x}+2>0$ nên nhân hai vế với $4(\\sqrt{x}+2)>0$, ta được $4(\\sqrt{x}+3)>5(\\sqrt{x}+2)$.\n\n$4\\sqrt{x}+12>5\\sqrt{x}+10$\n\n$2>\\sqrt{x}$\n\nSuy ra $\\sqrt{x}<2$, do đó $x<4$.\n\nKết hợp điều kiện $x>0$, $x\\ne4$, ta được $0<x<4$.\n\nVì $x$ nguyên nên $x\\in\\{1;2;3\\}$.\n\nVậy các giá trị nguyên của $x$ cần tìm là $x=1$, $x=2$, $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002067",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{2\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-3}+\\dfrac{3-11\\sqrt{x}}{9-x}$; $B=\\dfrac{\\sqrt{x}-3}{\\sqrt{x}+1}$ với $0\\le x\\ne9$.\na) Tính giá trị của $B$ tại $x=36$.\nb) Rút gọn $A$.\nc) Tìm số nguyên $x$ để $P=A\\cdot B$ là số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý c dùng kết quả rút gọn $A$ ở ý b; sau khi nhân với $B$, tích $P$ viết được dưới dạng một số trừ một phân thức, từ đó chặn được các giá trị nguyên của $P$.\n\n**Bước 1.** Ý a: thay $x=36$ vào $B$ rồi tính căn bậc hai.\n\n**Bước 2.** Ý b: đổi mẫu $9-x$ thành $-(x-9)$ rồi quy đồng mẫu ba phân thức với mẫu chung $(\\sqrt{x}-3)(\\sqrt{x}+3)$.\n\n**Bước 3.** Ý b: rút gọn tử số, phân tích thành nhân tử rồi giản ước với mẫu số.\n\n**Bước 4.** Ý c: tính $P=A\\cdot B$ rồi viết $P=3-\\dfrac{3}{\\sqrt{x}+1}$ để đánh giá khoảng giá trị của $P$.\n\n**Bước 5.** Ý c: liệt kê các giá trị nguyên có thể có của $P$, giải từng trường hợp rồi chọn các giá trị $x$ nguyên.\n\n**Chú ý:** phải chọn $x$ nguyên và thoả mãn điều kiện $0\\le x\\ne9$.\n\n**Phần 2. Trình bày**\n\na) Với $x=36$ (thoả mãn điều kiện), ta có\n\n$B=\\dfrac{\\sqrt{36}-3}{\\sqrt{36}+1}=\\dfrac{6-3}{6+1}=\\dfrac{3}{7}$.\n\nVậy khi $x=36$ thì $B=\\dfrac{3}{7}$.\n\nb) Với $0\\le x\\ne9$, ta có $9-x=-(x-9)=-(\\sqrt{x}-3)(\\sqrt{x}+3)$.\n\n$A=\\dfrac{2\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-3}+\\dfrac{11\\sqrt{x}-3}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{2\\sqrt{x}(\\sqrt{x}-3)+(\\sqrt{x}+1)(\\sqrt{x}+3)+11\\sqrt{x}-3}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{2x-6\\sqrt{x}+x+4\\sqrt{x}+3+11\\sqrt{x}-3}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{3x+9\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{3\\sqrt{x}(\\sqrt{x}+3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{3\\sqrt{x}}{\\sqrt{x}-3}$\n\nVậy $A=\\dfrac{3\\sqrt{x}}{\\sqrt{x}-3}$.\n\nc) Với $0\\le x\\ne9$, ta có\n\n$P=A\\cdot B=\\dfrac{3\\sqrt{x}}{\\sqrt{x}-3}\\cdot\\dfrac{\\sqrt{x}-3}{\\sqrt{x}+1}=\\dfrac{3\\sqrt{x}}{\\sqrt{x}+1}$.\n\n$P=\\dfrac{3(\\sqrt{x}+1)-3}{\\sqrt{x}+1}=3-\\dfrac{3}{\\sqrt{x}+1}$.\n\nVì $\\sqrt{x}\\ge0$ nên $\\sqrt{x}+1\\ge1$, suy ra $0<\\dfrac{3}{\\sqrt{x}+1}\\le3$.\n\nDo đó $0\\le P<3$.\n\nVì $P$ là số nguyên nên $P\\in\\{0;1;2\\}$.\n\n• $P=0$ thì $3\\sqrt{x}=0$, suy ra $x=0$ (là số nguyên, thoả mãn điều kiện).\n\n• $P=1$ thì $3\\sqrt{x}=\\sqrt{x}+1$, suy ra $\\sqrt{x}=\\dfrac{1}{2}$, do đó $x=\\dfrac{1}{4}$ (không là số nguyên, loại).\n\n• $P=2$ thì $3\\sqrt{x}=2(\\sqrt{x}+1)$, suy ra $\\sqrt{x}=2$, do đó $x=4$ (là số nguyên, thoả mãn điều kiện).\n\nVậy các giá trị nguyên của $x$ cần tìm là $x=0$ và $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002068",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+2}$; $B=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}-\\dfrac{3}{\\sqrt{x}+2}+\\dfrac{12}{4-x}$ ($x\\ge0$; $x\\ne4$).\na) Tính giá trị biểu thức $A$ tại $x=25$.\nb) Chứng minh: $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}$.\nc) Biết $P=A\\cdot B$; tìm giá trị của $x$ để $|P|>P$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý c dùng kết quả của ý b để tính $P$ gọn, rồi nhận ra $|P|>P$ chỉ xảy ra khi $P$ âm.\n\n**Bước 1.** Ý a: thay $x=25$ vào $A$ rồi tính căn bậc hai.\n\n**Bước 2.** Ý b: đổi mẫu $4-x$ thành $-(x-4)$ rồi quy đồng mẫu ba phân thức với mẫu chung $(\\sqrt{x}-2)(\\sqrt{x}+2)$.\n\n**Bước 3.** Ý b: rút gọn tử số, phân tích thành nhân tử rồi giản ước với mẫu số để ra đúng biểu thức cần chứng minh.\n\n**Bước 4.** Ý c: tính $P=A\\cdot B$ rồi giản ước nhân tử chung.\n\n**Bước 5.** Ý c: xét hai trường hợp $P\\ge0$ và $P<0$ để biết khi nào $|P|>P$, rồi giải bất phương trình nhận được.\n\n**Chú ý:** kết quả phải thoả mãn điều kiện $x\\ge0$ và $x\\ne4$.\n\n**Phần 2. Trình bày**\n\na) Với $x=25$ (thoả mãn điều kiện), ta có\n\n$A=\\dfrac{\\sqrt{25}-2}{\\sqrt{25}+2}=\\dfrac{5-2}{5+2}=\\dfrac{3}{7}$.\n\nVậy khi $x=25$ thì $A=\\dfrac{3}{7}$.\n\nb) Với $x\\ge0$, $x\\ne4$, ta có $4-x=-(x-4)=-(\\sqrt{x}-2)(\\sqrt{x}+2)$.\n\n$B=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}-\\dfrac{3}{\\sqrt{x}+2}-\\dfrac{12}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{(\\sqrt{x}+2)^2-3(\\sqrt{x}-2)-12}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{x+4\\sqrt{x}+4-3\\sqrt{x}+6-12}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{x+\\sqrt{x}-2}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{(\\sqrt{x}-1)(\\sqrt{x}+2)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}$\n\nVậy $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}$.\n\nc) Với $x\\ge0$, $x\\ne4$, ta có\n\n$P=A\\cdot B=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+2}\\cdot\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+2}$.\n\n• Nếu $P\\ge0$ thì $|P|=P$, không thoả mãn $|P|>P$.\n\n• Nếu $P<0$ thì $|P|=-P>0>P$, thoả mãn $|P|>P$.\n\nDo đó $|P|>P$ khi và chỉ khi $P<0$.\n\nTa có $\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+2}<0$.\n\nVì $\\sqrt{x}+2>0$ nên $\\sqrt{x}-1<0$.\n\nSuy ra $\\sqrt{x}<1$, do đó $x<1$.\n\nKết hợp điều kiện $x\\ge0$, $x\\ne4$, ta được $0\\le x<1$.\n\nVậy $|P|>P$ khi $0\\le x<1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002069",
+  "loai": "trac_nghiem",
+  "de": "Bạn Nga có $100$ nghìn đồng. Nga muốn mua một cái bút giá $15$ nghìn đồng và một số quyển vở, mỗi quyển giá $8$ nghìn đồng. Hỏi bạn Nga có thể mua được nhiều nhất bao nhiêu quyển vở?",
+  "lua_chon": [
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền phải trả cho bút và vở không được vượt quá số tiền Nga có, nên bài toán dẫn tới một bất phương trình bậc nhất.\n\n**Bước 1.** Gọi số quyển vở cần tìm là ẩn và biểu diễn tổng số tiền phải trả theo ẩn đó (tiền bút cộng tiền các quyển vở).\n\n**Bước 2.** Lập bất phương trình từ điều kiện tổng tiền không vượt quá $100$ nghìn đồng rồi giải bằng cách chuyển vế và chia hai vế.\n\n**Bước 3.** Vì số quyển vở là số tự nhiên nên chọn số tự nhiên lớn nhất thoả bất phương trình rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số quyển vở Nga mua được ($x\\in\\mathbb{N}$).\n\nSố tiền phải trả là $15+8x$ (nghìn đồng).\n\nVì Nga có $100$ nghìn đồng nên $15+8x\\le100$.\n\n$8x\\le85$\n\n$x\\le10{,}625$\n\nVì $x$ là số tự nhiên nên $x$ lớn nhất là $10$.\n\nVậy Nga mua được nhiều nhất $10$ quyển vở.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002070",
+  "loai": "trac_nghiem",
+  "de": "Hệ phương trình $\\begin{cases} x+2y=1 \\\\ 2x-y=2 \\end{cases}$ có nghiệm $(x;y)=(a;b)$, khi đó $a^{2025}+b^{2026}$ có giá trị bằng:",
+  "lua_chon": [
+   "$1$",
+   "$2025$",
+   "$2026$",
+   "$2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phải giải hệ để tìm đúng cặp $(a;b)$ trước, rồi mới thay vào biểu thức có số mũ lớn.\n\n**Bước 1.** Chọn phương trình có ẩn với hệ số $-1$ để rút ẩn đó theo ẩn còn lại, tránh xuất hiện phân số.\n\n**Bước 2.** Thế biểu thức vừa rút vào phương trình còn lại, giải phương trình bậc nhất một ẩn rồi thay ngược để tìm ẩn kia.\n\n**Bước 3.** Thay cặp $(a;b)$ vào biểu thức, chú ý luỹ thừa của $0$ và của $1$ với số mũ dương đều giữ nguyên giá trị.\n\n**Phần 2. Trình bày**\n\nTừ phương trình thứ hai, ta có $y=2x-2$ (1).\n\nThế (1) vào phương trình thứ nhất, ta được $x+2(2x-2)=1$.\n\n$x+4x-4=1$\n\n$5x=5$\n\n$x=1$\n\nThay $x=1$ vào (1), ta được $y=2\\cdot1-2=0$.\n\nSuy ra $(a;b)=(1;0)$.\n\nKhi đó $a^{2025}+b^{2026}=1^{2025}+0^{2026}=1+0=1$.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002071",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $x$ thoả mãn $\\sqrt{2x-3}=3$ là:",
+  "lua_chon": [
+   "$3$",
+   "$6$",
+   "$9$",
+   "$12$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có ẩn trong dấu căn, hai vế đều không âm nên bình phương hai vế để khử căn.\n\n**Bước 1.** Nêu điều kiện để biểu thức dưới dấu căn không âm, vì vế phải $3$ là số dương nên phép bình phương là hợp lệ.\n\n**Bước 2.** Bình phương hai vế để được phương trình bậc nhất rồi giải tìm $x$.\n\n**Bước 3.** Đối chiếu giá trị tìm được với điều kiện và với các phương án.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $2x-3\\ge0$.\n\nBình phương hai vế (hai vế không âm), ta được $2x-3=9$.\n\n$2x=12$\n\n$x=6$\n\nGiá trị $x=6$ thoả mãn điều kiện $2x-3\\ge0$.\n\nVậy $x=6$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002072",
+  "loai": "trac_nghiem",
+  "de": "Rút gọn biểu thức $\\sqrt{2x}+\\sqrt{8x}-\\sqrt{18x}$ với $x\\ge0$ được kết quả là:",
+  "lua_chon": [
+   "$-10\\sqrt{x}$",
+   "$\\sqrt{x}$",
+   "$0$",
+   "$10\\sqrt{2x}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa thừa số chính phương ra ngoài dấu căn để cả ba số hạng cùng chứa một căn giống nhau rồi cộng trừ các hệ số.\n\n**Bước 1.** Phân tích $8x$ và $18x$ thành tích của một số chính phương với $2x$.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn bằng phép khai căn một tích.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{2x}$ bằng cách cộng trừ hệ số, rồi chọn phương án.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{2x}+\\sqrt{8x}-\\sqrt{18x}$\n\n$=\\sqrt{2x}+\\sqrt{4\\cdot2x}-\\sqrt{9\\cdot2x}$\n\n$=\\sqrt{2x}+2\\sqrt{2x}-3\\sqrt{2x}$\n\n$=(1+2-3)\\sqrt{2x}$\n\n$=0$\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002073",
+  "loai": "trac_nghiem",
+  "de": "Giá trị biểu thức $A=\\left(45-\\sqrt{2024}\\right)\\left(45+2\\sqrt{506}\\right)$ bằng:",
+  "lua_chon": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhận ra $2\\sqrt{506}$ chính là $\\sqrt{2024}$ nên hai thừa số có dạng hiệu và tổng của cùng hai số, áp dụng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 1.** Đưa số $2$ vào trong dấu căn để so sánh $2\\sqrt{506}$ với $\\sqrt{2024}$.\n\n**Bước 2.** Viết lại tích thành $(a-b)(a+b)$ với $a=45$ và $b=\\sqrt{2024}$.\n\n**Bước 3.** Áp dụng hằng đẳng thức rồi tính $45^2$ và trừ đi $2024$.\n\n**Phần 2. Trình bày**\n\nTa có $2\\sqrt{506}=\\sqrt{4\\cdot506}=\\sqrt{2024}$.\n\nDo đó $A=\\left(45-\\sqrt{2024}\\right)\\left(45+\\sqrt{2024}\\right)$.\n\n$A=45^2-\\left(\\sqrt{2024}\\right)^2$\n\n$A=2025-2024$\n\n$A=1$\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002076",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}\\right)\\cdot\\dfrac{x-1}{x+1}$ với $x\\ge0$, $x\\ne1$.\nRút gọn biểu thức được $A=\\dfrac{a\\sqrt{x}}{x+b}$. Tính $a+b$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quy đồng hai phân thức trong ngoặc với mẫu chung $x-1$, rồi nhân với phân thức còn lại để các nhân tử $x-1$ triệt tiêu.\n\n**Bước 1.** Nhận ra mẫu chung của hai phân thức trong ngoặc là $\\left(\\sqrt{x}-1\\right)\\left(\\sqrt{x}+1\\right)=x-1$.\n\n**Bước 2.** Quy đồng, trừ hai phân thức và rút gọn tử số để còn một phân thức đơn giản.\n\n**Bước 3.** Nhân với $\\dfrac{x-1}{x+1}$, triệt tiêu nhân tử chung rồi đối chiếu với dạng $\\dfrac{a\\sqrt{x}}{x+b}$ để đọc $a$ và $b$.\n\n**Phần 2. Trình bày**\n\nVới $x\\ge0$, $x\\ne1$, ta có:\n\n$A=\\left(\\dfrac{\\sqrt{x}\\left(\\sqrt{x}+1\\right)}{\\left(\\sqrt{x}-1\\right)\\left(\\sqrt{x}+1\\right)}-\\dfrac{\\sqrt{x}\\left(\\sqrt{x}-1\\right)}{\\left(\\sqrt{x}-1\\right)\\left(\\sqrt{x}+1\\right)}\\right)\\cdot\\dfrac{x-1}{x+1}$\n\n$=\\dfrac{x+\\sqrt{x}-x+\\sqrt{x}}{x-1}\\cdot\\dfrac{x-1}{x+1}$\n\n$=\\dfrac{2\\sqrt{x}}{x-1}\\cdot\\dfrac{x-1}{x+1}$\n\n$=\\dfrac{2\\sqrt{x}}{x+1}$\n\nĐồng nhất với $A=\\dfrac{a\\sqrt{x}}{x+b}$, ta được $a=2$, $b=1$.\n\nVậy $a+b=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002077",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}\\right)\\cdot\\dfrac{x-1}{x+1}$ với $x\\ge0$, $x\\ne1$.\nCho biểu thức $B=\\dfrac{x+1}{\\sqrt{x}+2}$. Tìm giá trị nguyên dương của $x$ để $P=A\\cdot B$ có giá trị nguyên.",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi nhân $A$ với $B$ thì $P$ chỉ còn một phân thức theo $\\sqrt{x}$, tách thành \"một số trừ một phân thức\" để chặn $P$ giữa hai số nguyên liên tiếp.\n\n**Bước 1.** Rút gọn $A$ về dạng $\\dfrac{2\\sqrt{x}}{x+1}$ rồi nhân với $B$ để các nhân tử $x+1$ triệt tiêu.\n\n**Bước 2.** Tách $P$ thành $2-\\dfrac{4}{\\sqrt{x}+2}$ bằng cách chia tử cho mẫu.\n\n**Bước 3.** Với $x$ nguyên dương, đánh giá $\\dfrac{4}{\\sqrt{x}+2}$ để chặn $P$ trong khoảng giữa hai số nguyên, chỉ còn một giá trị nguyên khả dĩ.\n\n**Bước 4.** Giải phương trình $P$ bằng giá trị đó, tìm $x$ và đối chiếu điều kiện $x$ nguyên dương, $x\\ne1$.\n\n**Phần 2. Trình bày**\n\nTa có $A=\\dfrac{2\\sqrt{x}}{x+1}$ (câu 15).\n\n$P=A\\cdot B=\\dfrac{2\\sqrt{x}}{x+1}\\cdot\\dfrac{x+1}{\\sqrt{x}+2}=\\dfrac{2\\sqrt{x}}{\\sqrt{x}+2}$\n\n$P=\\dfrac{2\\left(\\sqrt{x}+2\\right)-4}{\\sqrt{x}+2}=2-\\dfrac{4}{\\sqrt{x}+2}$\n\nVì $x$ là số nguyên dương nên $\\sqrt{x}>0$, suy ra $\\sqrt{x}+2>2$ và $0<\\dfrac{4}{\\sqrt{x}+2}<2$.\n\nDo đó $0<P<2$.\n\nMà $P$ là số nguyên nên $P=1$.\n\nVới $P=1$, ta có $2\\sqrt{x}=\\sqrt{x}+2$.\n\n$\\sqrt{x}=2$\n\n$x=4$\n\nGiá trị $x=4$ là số nguyên dương, thoả mãn $x\\ne1$.\n\nVậy $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002078",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}\\right)\\cdot\\dfrac{x-1}{x+1}$ với $x\\ge0$, $x\\ne1$.\nCó bao nhiêu giá trị của $x$ để $A=1$?",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa phương trình $A=1$ về dạng bình phương một biểu thức bằng $0$, rồi nhớ đối chiếu nghiệm tìm được với điều kiện $x\\ne1$ của đề.\n\n**Bước 1.** Rút gọn $A$ về $\\dfrac{2\\sqrt{x}}{x+1}$ rồi viết phương trình $A=1$ dưới dạng không còn mẫu.\n\n**Bước 2.** Chuyển mọi hạng tử về một vế và nhận ra hằng đẳng thức bình phương của một hiệu.\n\n**Bước 3.** Giải phương trình tìm $x$, rồi đối chiếu với điều kiện xác định để biết có bao nhiêu giá trị được nhận.\n\n**Phần 2. Trình bày**\n\nVới $x\\ge0$, $x\\ne1$, ta có $A=\\dfrac{2\\sqrt{x}}{x+1}$ (câu 15).\n\n$A=1$ nên $\\dfrac{2\\sqrt{x}}{x+1}=1$.\n\n$2\\sqrt{x}=x+1$\n\n$x-2\\sqrt{x}+1=0$\n\n$\\left(\\sqrt{x}-1\\right)^2=0$\n\n$\\sqrt{x}=1$\n\n$x=1$\n\nGiá trị $x=1$ không thoả mãn điều kiện $x\\ne1$ nên bị loại.\n\nVậy không có giá trị nào của $x$ để $A=1$, đáp số là $0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002079",
+  "loai": "tra_loi_ngan",
+  "de": "Một khu vườn hình chữ nhật có chu vi là $50\\ \\text{m}$. Nếu giảm chiều rộng $3\\ \\text{m}$ và giữ nguyên chiều dài thì ta được một hình chữ nhật mới có diện tích nhỏ hơn diện tích lúc đầu là $45\\ \\text{m}^2$. Tính diện tích khu vườn lúc đầu.",
+  "dap_an": "150",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai dữ kiện (chu vi và độ giảm diện tích) cho hai phương trình, trong đó độ giảm diện tích chỉ còn phụ thuộc vào chiều dài.\n\n**Bước 1.** Gọi chiều dài và chiều rộng là hai ẩn, nêu đơn vị và điều kiện, rồi lập phương trình từ chu vi.\n\n**Bước 2.** Biểu diễn diện tích lúc đầu và diện tích sau khi giảm chiều rộng rồi lập phương trình từ độ chênh lệch.\n\n**Bước 3.** Rút gọn phương trình diện tích để tìm ngay một ẩn, sau đó tìm ẩn còn lại từ phương trình chu vi.\n\n**Bước 4.** Tính diện tích lúc đầu theo đúng yêu cầu của đề và đối chiếu điều kiện.\n\n**Phần 2. Trình bày**\n\nGọi chiều dài và chiều rộng của khu vườn lúc đầu lần lượt là $x$ (m) và $y$ (m) ($x>0$, $y>3$).\n\nVì chu vi là $50\\ \\text{m}$ nên $2(x+y)=50$, tức là $x+y=25$ (1).\n\nDiện tích lúc đầu là $xy$ ($\\text{m}^2$).\n\nSau khi giảm chiều rộng $3\\ \\text{m}$, diện tích mới là $x(y-3)$ ($\\text{m}^2$).\n\nVì diện tích mới nhỏ hơn diện tích lúc đầu $45\\ \\text{m}^2$ nên $xy-x(y-3)=45$.\n\n$xy-xy+3x=45$\n\n$3x=45$\n\n$x=15$\n\nThay $x=15$ vào (1), ta được $y=25-15=10$.\n\nCác giá trị $x=15$, $y=10$ thoả mãn điều kiện.\n\nDiện tích khu vườn lúc đầu là $15\\cdot10=150$ ($\\text{m}^2$).\n\nVậy diện tích khu vườn lúc đầu là $150\\ \\text{m}^2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002080",
+  "loai": "tra_loi_ngan",
+  "de": "Một xí nghiệp dự định chia đều $49\\,000\\,000$ đồng để thưởng cho các công nhân tham gia hội thảo nhân ngày thành lập xí nghiệp. Khi đến ngày hội thảo chỉ có $70\\%$ số công nhân tham gia, vì thế mỗi người tham gia hội thảo được nhận thêm $100000$ đồng. Tính số công nhân dự định tham gia lúc đầu.",
+  "dap_an": "210",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng tiền thưởng không đổi, nên tiền mỗi người bằng tổng tiền chia cho số người; số người giảm còn $70\\%$ nên tiền mỗi người tăng lên, và hiệu hai khoản tiền đó là $100000$ đồng.\n\n**Bước 1.** Gọi số công nhân dự định là ẩn, nêu điều kiện và biểu diễn tiền mỗi người nhận theo dự định.\n\n**Bước 2.** Biểu diễn số công nhân thực tế tham gia và tiền mỗi người thực nhận.\n\n**Bước 3.** Lập phương trình từ chênh lệch tiền mỗi người, chia hai vế cho $100000$ để số liệu gọn rồi quy đồng.\n\n**Bước 4.** Giải phương trình, đối chiếu điều kiện và trả lời đúng đại lượng đề hỏi.\n\n**Phần 2. Trình bày**\n\nGọi số công nhân dự định tham gia lúc đầu là $x$ (người; $x\\in\\mathbb{N}^*$).\n\nTiền thưởng mỗi người theo dự định là $\\dfrac{49\\,000\\,000}{x}$ (đồng).\n\nSố công nhân thực tế tham gia là $70\\%x=0{,}7x$ (người), nên mỗi người thực nhận $\\dfrac{49\\,000\\,000}{0{,}7x}$ (đồng).\n\nVì mỗi người được nhận thêm $100000$ đồng nên $\\dfrac{49\\,000\\,000}{0{,}7x}-\\dfrac{49\\,000\\,000}{x}=100000$.\n\nChia hai vế cho $100000$, ta được $\\dfrac{490}{0{,}7x}-\\dfrac{490}{x}=1$.\n\n$\\dfrac{700}{x}-\\dfrac{490}{x}=1$\n\n$\\dfrac{210}{x}=1$\n\n$x=210$\n\nGiá trị $x=210$ thoả mãn điều kiện (khi đó có $0{,}7\\cdot210=147$ người tham gia).\n\nVậy số công nhân dự định tham gia lúc đầu là $210$ người.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002081",
+  "loai": "tu_luan",
+  "de": "Bạn Giang dự định dùng hết số tiền $900$ nghìn đồng để mua một số chiếc áo đồng giá tặng các bạn có hoàn cảnh khó khăn. Khi đến cửa hàng, loại áo mà bạn Giang dự định mua được giảm giá $50$ nghìn đồng/chiếc. Do vậy, bạn Giang đã mua được số lượng áo gấp rưỡi so với số lượng dự định. Tính giá tiền của mỗi chiếc áo bạn Giang đã mua?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số áo bằng tổng tiền chia cho giá một chiếc, và \"gấp rưỡi\" nghĩa là số áo thực tế bằng $1{,}5$ lần số áo dự định, từ đó lập được phương trình có ẩn ở mẫu.\n\n**Bước 1.** Gọi giá một chiếc áo theo dự định là ẩn, nêu đơn vị và điều kiện rồi biểu diễn số áo dự định mua.\n\n**Bước 2.** Biểu diễn giá và số áo thực tế sau khi giảm giá.\n\n**Bước 3.** Lập phương trình từ quan hệ \"gấp rưỡi\", khử mẫu và giải phương trình bậc nhất.\n\n**Bước 4.** Đối chiếu điều kiện rồi tính giá mỗi chiếc áo thực tế mà đề hỏi.\n\n**Phần 2. Trình bày**\n\nGọi giá tiền mỗi chiếc áo theo dự định là $x$ (nghìn đồng; $x>50$).\n\nSố áo dự định mua là $\\dfrac{900}{x}$ (chiếc).\n\nGiá tiền mỗi chiếc áo thực tế là $x-50$ (nghìn đồng), nên số áo thực tế mua được là $\\dfrac{900}{x-50}$ (chiếc).\n\nVì số áo thực tế gấp rưỡi số áo dự định nên $\\dfrac{900}{x-50}=1{,}5\\cdot\\dfrac{900}{x}$.\n\nChia hai vế cho $900$, ta được $\\dfrac{1}{x-50}=\\dfrac{1{,}5}{x}$.\n\n$x=1{,}5(x-50)$\n\n$x=1{,}5x-75$\n\n$0{,}5x=75$\n\n$x=150$ (thoả mãn điều kiện)\n\nGiá tiền mỗi chiếc áo bạn Giang đã mua là $150-50=100$ (nghìn đồng).\n\nVậy giá tiền mỗi chiếc áo bạn Giang đã mua là $100$ nghìn đồng.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002082",
+  "loai": "tu_luan",
+  "de": "Một ca nô đi xuôi dòng $12\\ \\text{km}$ rồi ngược dòng $12\\ \\text{km}$ mất tổng thời gian là $2$ giờ $30$ phút. Nếu cũng trên con sông ấy, ca nô xuôi dòng $4\\ \\text{km}$ rồi ngược dòng $8\\ \\text{km}$ thì hết tổng thời gian $1$ giờ $20$ phút. Biết rằng vận tốc riêng của ca nô và vận tốc của dòng nước là không đổi, tính vận tốc riêng của ca nô và vận tốc của dòng nước.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vận tốc xuôi dòng bằng vận tốc riêng cộng vận tốc dòng nước, ngược dòng bằng hiệu của chúng; hai tình huống cho hệ phương trình có ẩn ở mẫu.\n\n**Bước 1.** Gọi vận tốc riêng và vận tốc dòng nước là hai ẩn, nêu điều kiện, đổi thời gian ra giờ rồi biểu diễn vận tốc xuôi dòng và ngược dòng.\n\n**Bước 2.** Lập hai phương trình từ hai tình huống, mỗi vế là tổng thời gian xuôi dòng và ngược dòng.\n\n**Bước 3.** Đặt ẩn phụ là nghịch đảo của vận tốc xuôi dòng và ngược dòng rồi giải hệ bậc nhất bằng phương pháp cộng đại số.\n\n**Bước 4.** Từ các ẩn phụ tìm vận tốc xuôi dòng và ngược dòng, rồi tìm vận tốc riêng và vận tốc dòng nước.\n\n**Phần 2. Trình bày**\n\nGọi vận tốc riêng của ca nô là $x$ (km/h) và vận tốc của dòng nước là $y$ (km/h) ($x>y>0$).\n\nVận tốc xuôi dòng là $x+y$ (km/h), vận tốc ngược dòng là $x-y$ (km/h).\n\nĐổi $2$ giờ $30$ phút $=\\dfrac{5}{2}$ giờ, $1$ giờ $20$ phút $=\\dfrac{4}{3}$ giờ.\n\nTheo đề bài, ta có hệ phương trình $\\begin{cases} \\dfrac{12}{x+y}+\\dfrac{12}{x-y}=\\dfrac{5}{2} \\\\ \\dfrac{4}{x+y}+\\dfrac{8}{x-y}=\\dfrac{4}{3} \\end{cases}$.\n\nĐặt $u=\\dfrac{1}{x+y}$, $v=\\dfrac{1}{x-y}$, hệ trở thành $\\begin{cases} 12u+12v=\\dfrac{5}{2} \\\\ 4u+8v=\\dfrac{4}{3} \\end{cases}$.\n\nNhân hai vế của phương trình thứ nhất với $2$ và của phương trình thứ hai với $6$, ta được $\\begin{cases} 24u+24v=5 \\\\ 24u+48v=8 \\end{cases}$.\n\nTrừ từng vế phương trình thứ hai cho phương trình thứ nhất, ta được $24v=3$.\n\n$v=\\dfrac{1}{8}$\n\nThay $v=\\dfrac{1}{8}$ vào $24u+24v=5$, ta được $24u+3=5$.\n\n$u=\\dfrac{1}{12}$\n\nSuy ra $x+y=12$ và $x-y=8$.\n\nCộng từng vế hai phương trình, ta được $2x=20$ nên $x=10$.\n\nSuy ra $y=12-10=2$.\n\nCác giá trị $x=10$, $y=2$ thoả mãn điều kiện $x>y>0$.\n\nVậy vận tốc riêng của ca nô là $10\\ \\text{km/h}$ và vận tốc của dòng nước là $2\\ \\text{km/h}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002083",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{200}-\\sqrt{32}+\\sqrt{72}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa thừa số chính phương ra ngoài dấu căn để các căn đều có dạng một số nhân với cùng một căn $\\sqrt{2}$, rồi cộng trừ các hệ số.\n\n**Bước 1.** Phân tích $200$, $32$, $72$ thành tích của một số chính phương với $2$.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn bằng phép khai căn một tích.\n\n**Bước 3.** Cộng trừ các hệ số của $\\sqrt{2}$ để được kết quả gọn.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{200}-\\sqrt{32}+\\sqrt{72}$\n\n$=\\sqrt{100\\cdot2}-\\sqrt{16\\cdot2}+\\sqrt{36\\cdot2}$\n\n$=10\\sqrt{2}-4\\sqrt{2}+6\\sqrt{2}$\n\n$=(10-4+6)\\sqrt{2}$\n\n$=12\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002084",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{12}+\\sqrt{27}-\\sqrt{48}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba số $12$, $27$, $48$ đều chứa thừa số chính phương nhân với $3$, nên đưa ra ngoài căn để còn cùng căn $\\sqrt{3}$.\n\n**Bước 1.** Phân tích từng số dưới dấu căn thành tích của một số chính phương với $3$.\n\n**Bước 2.** Khai căn phần chính phương để đưa ra ngoài dấu căn.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{3}$ bằng cách cộng trừ hệ số.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{12}+\\sqrt{27}-\\sqrt{48}$\n\n$=\\sqrt{4\\cdot3}+\\sqrt{9\\cdot3}-\\sqrt{16\\cdot3}$\n\n$=2\\sqrt{3}+3\\sqrt{3}-4\\sqrt{3}$\n\n$=(2+3-4)\\sqrt{3}$\n\n$=\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002085",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{18}-\\sqrt{50}+\\sqrt{98}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số $18$, $50$, $98$ đều là bình phương của một số nhân với $2$, nên sau khi đưa ra ngoài căn chúng có cùng căn $\\sqrt{2}$.\n\n**Bước 1.** Phân tích $18$, $50$, $98$ thành tích của một số chính phương với $2$.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn.\n\n**Bước 3.** Cộng trừ các hệ số của $\\sqrt{2}$.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{18}-\\sqrt{50}+\\sqrt{98}$\n\n$=\\sqrt{9\\cdot2}-\\sqrt{25\\cdot2}+\\sqrt{49\\cdot2}$\n\n$=3\\sqrt{2}-5\\sqrt{2}+7\\sqrt{2}$\n\n$=(3-5+7)\\sqrt{2}$\n\n$=5\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002086",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $40\\sqrt{\\dfrac{25}{6}}-10\\sqrt{\\dfrac{3}{2}}-12\\sqrt{\\dfrac{98}{3}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khử mẫu trong từng căn bằng cách nhân tử và mẫu để mẫu thành số chính phương, khi đó cả ba số hạng đều có dạng một số nhân với $\\sqrt{6}$.\n\n**Bước 1.** Viết mỗi căn của một phân số thành thương hai căn rồi trục căn ở mẫu, nhận ra căn chung là $\\sqrt{6}$.\n\n**Bước 2.** Nhân các hệ số ngoài căn với kết quả vừa rút gọn ở từng số hạng.\n\n**Bước 3.** Cộng trừ các hệ số của $\\sqrt{6}$ bằng cách quy đồng.\n\n**Phần 2. Trình bày**\n\nTa có $\\sqrt{\\dfrac{25}{6}}=\\dfrac{5}{\\sqrt{6}}=\\dfrac{5\\sqrt{6}}{6}$, $\\sqrt{\\dfrac{3}{2}}=\\dfrac{\\sqrt{6}}{2}$, $\\sqrt{\\dfrac{98}{3}}=\\dfrac{7\\sqrt{2}}{\\sqrt{3}}=\\dfrac{7\\sqrt{6}}{3}$.\n\n$40\\sqrt{\\dfrac{25}{6}}-10\\sqrt{\\dfrac{3}{2}}-12\\sqrt{\\dfrac{98}{3}}$\n\n$=40\\cdot\\dfrac{5\\sqrt{6}}{6}-10\\cdot\\dfrac{\\sqrt{6}}{2}-12\\cdot\\dfrac{7\\sqrt{6}}{3}$\n\n$=\\dfrac{100\\sqrt{6}}{3}-5\\sqrt{6}-28\\sqrt{6}$\n\n$=\\left(\\dfrac{100}{3}-33\\right)\\sqrt{6}$\n\n$=\\dfrac{\\sqrt{6}}{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002087",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\left(\\sqrt{8}+\\sqrt{3}\\right)\\sqrt{6}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân $\\sqrt{6}$ vào từng số hạng trong ngoặc rồi dùng quy tắc nhân các căn bậc hai và đưa thừa số ra ngoài.\n\n**Bước 1.** Phân phối $\\sqrt{6}$ cho hai số hạng trong ngoặc.\n\n**Bước 2.** Nhân hai căn thành một căn của tích bằng quy tắc nhân các căn bậc hai.\n\n**Bước 3.** Đưa thừa số chính phương ra ngoài dấu căn để được kết quả gọn.\n\n**Phần 2. Trình bày**\n\n$\\left(\\sqrt{8}+\\sqrt{3}\\right)\\sqrt{6}$\n\n$=\\sqrt{8}\\cdot\\sqrt{6}+\\sqrt{3}\\cdot\\sqrt{6}$\n\n$=\\sqrt{48}+\\sqrt{18}$\n\n$=\\sqrt{16\\cdot3}+\\sqrt{9\\cdot2}$\n\n$=4\\sqrt{3}+3\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002088",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{4{,}5}-\\dfrac{1}{2}\\sqrt{72}+5\\sqrt{\\dfrac{1}{2}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $4{,}5$ thành phân số $\\dfrac{9}{2}$ và khử mẫu để cả ba số hạng đều có dạng một số nhân với $\\sqrt{2}$.\n\n**Bước 1.** Đổi $4{,}5=\\dfrac{9}{2}$ rồi khử mẫu ở $\\sqrt{\\dfrac{9}{2}}$ và $\\sqrt{\\dfrac{1}{2}}$.\n\n**Bước 2.** Đưa thừa số ra ngoài căn ở $\\sqrt{72}$.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{2}$ bằng cách cộng trừ hệ số.\n\n**Phần 2. Trình bày**\n\nTa có $\\sqrt{4{,}5}=\\sqrt{\\dfrac{9}{2}}=\\dfrac{3}{\\sqrt{2}}=\\dfrac{3\\sqrt{2}}{2}$, $\\sqrt{72}=\\sqrt{36\\cdot2}=6\\sqrt{2}$, $\\sqrt{\\dfrac{1}{2}}=\\dfrac{\\sqrt{2}}{2}$.\n\n$\\sqrt{4{,}5}-\\dfrac{1}{2}\\sqrt{72}+5\\sqrt{\\dfrac{1}{2}}$\n\n$=\\dfrac{3\\sqrt{2}}{2}-\\dfrac{1}{2}\\cdot6\\sqrt{2}+5\\cdot\\dfrac{\\sqrt{2}}{2}$\n\n$=\\dfrac{3\\sqrt{2}}{2}-3\\sqrt{2}+\\dfrac{5\\sqrt{2}}{2}$\n\n$=\\left(\\dfrac{3}{2}-3+\\dfrac{5}{2}\\right)\\sqrt{2}$\n\n$=\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002089",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $3\\sqrt{5}-\\sqrt{\\left(1-\\sqrt{5}\\right)^2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** căn của một bình phương bằng giá trị tuyệt đối của biểu thức trong căn, nên phải xét dấu của $1-\\sqrt{5}$.\n\n**Bước 1.** Dùng $\\sqrt{A^2}=|A|$ để bỏ dấu căn ngoài.\n\n**Bước 2.** So sánh $1$ với $\\sqrt{5}$ để xác định dấu rồi bỏ dấu giá trị tuyệt đối.\n\n**Bước 3.** Phá ngoặc và cộng trừ các số hạng cùng chứa $\\sqrt{5}$ với nhau.\n\n**Phần 2. Trình bày**\n\n$3\\sqrt{5}-\\sqrt{\\left(1-\\sqrt{5}\\right)^2}$\n\n$=3\\sqrt{5}-\\left|1-\\sqrt{5}\\right|$\n\nVì $\\sqrt{5}>1$ nên $1-\\sqrt{5}<0$, suy ra $\\left|1-\\sqrt{5}\\right|=\\sqrt{5}-1$.\n\n$=3\\sqrt{5}-\\left(\\sqrt{5}-1\\right)$\n\n$=2\\sqrt{5}+1$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002090",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{\\left(\\sqrt{3}-\\sqrt{2}\\right)^2}+\\sqrt{2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $\\sqrt{A^2}=|A|$ nên cần biết $\\sqrt{3}-\\sqrt{2}$ dương hay âm trước khi bỏ căn.\n\n**Bước 1.** Bỏ dấu căn ngoài bằng giá trị tuyệt đối.\n\n**Bước 2.** So sánh $\\sqrt{3}$ với $\\sqrt{2}$ để bỏ dấu giá trị tuyệt đối.\n\n**Bước 3.** Cộng các số hạng, chú ý hai căn $\\sqrt{2}$ triệt tiêu.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{\\left(\\sqrt{3}-\\sqrt{2}\\right)^2}+\\sqrt{2}$\n\n$=\\left|\\sqrt{3}-\\sqrt{2}\\right|+\\sqrt{2}$\n\nVì $\\sqrt{3}>\\sqrt{2}$ nên $\\left|\\sqrt{3}-\\sqrt{2}\\right|=\\sqrt{3}-\\sqrt{2}$.\n\n$=\\sqrt{3}-\\sqrt{2}+\\sqrt{2}$\n\n$=\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002091",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{6-4\\sqrt{2}}+\\sqrt{22-12\\sqrt{2}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi biểu thức dưới căn có thể viết thành bình phương của một hiệu có dạng $a-b\\sqrt{2}$ nhờ hằng đẳng thức $(A-B)^2$.\n\n**Bước 1.** Với $6-4\\sqrt{2}$, tách $4\\sqrt{2}=2\\cdot2\\cdot\\sqrt{2}$ để thấy $A=2$, $B=\\sqrt{2}$ và kiểm tra $A^2+B^2=6$.\n\n**Bước 2.** Với $22-12\\sqrt{2}$, tách $12\\sqrt{2}=2\\cdot3\\sqrt{2}\\cdot2$ để thấy $A=3\\sqrt{2}$, $B=2$ và kiểm tra $A^2+B^2=22$.\n\n**Bước 3.** Bỏ căn bằng giá trị tuyệt đối, xét dấu từng hiệu rồi cộng lại.\n\n**Phần 2. Trình bày**\n\nTa có $6-4\\sqrt{2}=4-4\\sqrt{2}+2=\\left(2-\\sqrt{2}\\right)^2$.\n\nTa có $22-12\\sqrt{2}=18-12\\sqrt{2}+4=\\left(3\\sqrt{2}-2\\right)^2$.\n\n$\\sqrt{6-4\\sqrt{2}}+\\sqrt{22-12\\sqrt{2}}$\n\n$=\\left|2-\\sqrt{2}\\right|+\\left|3\\sqrt{2}-2\\right|$\n\nVì $2>\\sqrt{2}$ và $3\\sqrt{2}>2$ nên hai hiệu đều dương.\n\n$=2-\\sqrt{2}+3\\sqrt{2}-2$\n\n$=2\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002092",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{17-12\\sqrt{2}}+\\sqrt{9+4\\sqrt{2}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết mỗi biểu thức dưới căn thành bình phương của một tổng hoặc một hiệu có chứa $\\sqrt{2}$.\n\n**Bước 1.** Với $17-12\\sqrt{2}$, tách $12\\sqrt{2}=2\\cdot3\\cdot2\\sqrt{2}$ để thấy hiệu hai số $3$ và $2\\sqrt{2}$.\n\n**Bước 2.** Với $9+4\\sqrt{2}$, tách $4\\sqrt{2}=2\\cdot1\\cdot2\\sqrt{2}$ để thấy tổng hai số $1$ và $2\\sqrt{2}$.\n\n**Bước 3.** Bỏ căn bằng giá trị tuyệt đối, xét dấu rồi cộng hai kết quả.\n\n**Phần 2. Trình bày**\n\nTa có $17-12\\sqrt{2}=9-12\\sqrt{2}+8=\\left(3-2\\sqrt{2}\\right)^2$.\n\nTa có $9+4\\sqrt{2}=1+4\\sqrt{2}+8=\\left(1+2\\sqrt{2}\\right)^2$.\n\n$\\sqrt{17-12\\sqrt{2}}+\\sqrt{9+4\\sqrt{2}}$\n\n$=\\left|3-2\\sqrt{2}\\right|+\\left|1+2\\sqrt{2}\\right|$\n\nVì $3=\\sqrt{9}>\\sqrt{8}=2\\sqrt{2}$ nên $3-2\\sqrt{2}>0$; hiển nhiên $1+2\\sqrt{2}>0$.\n\n$=3-2\\sqrt{2}+1+2\\sqrt{2}$\n\n$=4$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002093",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{11+6\\sqrt{2}}-\\sqrt{11-6\\sqrt{2}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai biểu thức dưới căn là bình phương của $3+\\sqrt{2}$ và $3-\\sqrt{2}$, nên bỏ được cả hai căn.\n\n**Bước 1.** Tách $6\\sqrt{2}=2\\cdot3\\cdot\\sqrt{2}$ để nhận ra hai số $3$ và $\\sqrt{2}$ có $3^2+\\left(\\sqrt{2}\\right)^2=11$.\n\n**Bước 2.** Viết $11\\pm6\\sqrt{2}$ thành bình phương của tổng và của hiệu.\n\n**Bước 3.** Bỏ căn bằng giá trị tuyệt đối, xét dấu rồi trừ hai kết quả.\n\n**Phần 2. Trình bày**\n\nTa có $11+6\\sqrt{2}=9+6\\sqrt{2}+2=\\left(3+\\sqrt{2}\\right)^2$.\n\nTa có $11-6\\sqrt{2}=9-6\\sqrt{2}+2=\\left(3-\\sqrt{2}\\right)^2$.\n\n$\\sqrt{11+6\\sqrt{2}}-\\sqrt{11-6\\sqrt{2}}$\n\n$=\\left|3+\\sqrt{2}\\right|-\\left|3-\\sqrt{2}\\right|$\n\nVì $3>\\sqrt{2}$ nên cả hai biểu thức trong dấu giá trị tuyệt đối đều dương.\n\n$=3+\\sqrt{2}-3+\\sqrt{2}$\n\n$=2\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002094",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{29+12\\sqrt{5}}-\\sqrt{29-12\\sqrt{5}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $12\\sqrt{5}=2\\cdot3\\cdot2\\sqrt{5}$ để $29=3^2+\\left(2\\sqrt{5}\\right)^2$, từ đó mỗi biểu thức dưới căn là một bình phương.\n\n**Bước 1.** Nhận ra hai số $3$ và $2\\sqrt{5}$ có tổng bình phương bằng $29$ và hai lần tích bằng $12\\sqrt{5}$.\n\n**Bước 2.** Viết hai biểu thức dưới căn thành bình phương của tổng và của hiệu hai số đó.\n\n**Bước 3.** Bỏ căn bằng giá trị tuyệt đối, so sánh $2\\sqrt{5}$ với $3$ để xét dấu rồi trừ hai kết quả.\n\n**Phần 2. Trình bày**\n\nTa có $29+12\\sqrt{5}=9+12\\sqrt{5}+20=\\left(3+2\\sqrt{5}\\right)^2$.\n\nTa có $29-12\\sqrt{5}=20-12\\sqrt{5}+9=\\left(2\\sqrt{5}-3\\right)^2$.\n\n$\\sqrt{29+12\\sqrt{5}}-\\sqrt{29-12\\sqrt{5}}$\n\n$=\\left|3+2\\sqrt{5}\\right|-\\left|2\\sqrt{5}-3\\right|$\n\nVì $2\\sqrt{5}=\\sqrt{20}>3$ nên $2\\sqrt{5}-3>0$.\n\n$=3+2\\sqrt{5}-2\\sqrt{5}+3$\n\n$=6$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002095",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{5+\\sqrt{5}}{5-\\sqrt{5}}+\\dfrac{5-\\sqrt{5}}{5+\\sqrt{5}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai phân thức có mẫu là hai biểu thức liên hợp nên quy đồng với mẫu chung $(5-\\sqrt{5})(5+\\sqrt{5})=25-5$.\n\n**Bước 1.** Quy đồng hai phân thức với mẫu chung là tích của hai mẫu.\n\n**Bước 2.** Khai triển hai bình phương ở tử số và cộng lại, các số hạng chứa $\\sqrt{5}$ triệt tiêu.\n\n**Bước 3.** Tính mẫu bằng hiệu hai bình phương rồi rút gọn.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{5+\\sqrt{5}}{5-\\sqrt{5}}+\\dfrac{5-\\sqrt{5}}{5+\\sqrt{5}}$\n\n$=\\dfrac{\\left(5+\\sqrt{5}\\right)^2+\\left(5-\\sqrt{5}\\right)^2}{\\left(5-\\sqrt{5}\\right)\\left(5+\\sqrt{5}\\right)}$\n\n$=\\dfrac{30+10\\sqrt{5}+30-10\\sqrt{5}}{25-5}$\n\n$=\\dfrac{60}{20}$\n\n$=3$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002096",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{3+2\\sqrt{3}}{\\sqrt{3}}+\\dfrac{2\\sqrt{2}}{\\sqrt{2}+1}-\\left(3+\\sqrt{3}-2\\sqrt{2}\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn từng phân thức riêng (phân tích tử thành nhân tử ở phân thức đầu, trục căn ở mẫu ở phân thức thứ hai) rồi mới cộng trừ.\n\n**Bước 1.** Phân thức thứ nhất: đặt $\\sqrt{3}$ làm nhân tử chung ở tử số để rút gọn với mẫu.\n\n**Bước 2.** Phân thức thứ hai: nhân tử và mẫu với biểu thức liên hợp của mẫu để khử căn ở mẫu.\n\n**Bước 3.** Phá ngoặc phần cuối, cộng trừ các số hạng cùng loại.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{3+2\\sqrt{3}}{\\sqrt{3}}=\\dfrac{\\sqrt{3}\\left(\\sqrt{3}+2\\right)}{\\sqrt{3}}=\\sqrt{3}+2$.\n\nTa có $\\dfrac{2\\sqrt{2}}{\\sqrt{2}+1}=\\dfrac{2\\sqrt{2}\\left(\\sqrt{2}-1\\right)}{\\left(\\sqrt{2}+1\\right)\\left(\\sqrt{2}-1\\right)}=\\dfrac{4-2\\sqrt{2}}{1}=4-2\\sqrt{2}$.\n\n$\\dfrac{3+2\\sqrt{3}}{\\sqrt{3}}+\\dfrac{2\\sqrt{2}}{\\sqrt{2}+1}-\\left(3+\\sqrt{3}-2\\sqrt{2}\\right)$\n\n$=\\sqrt{3}+2+4-2\\sqrt{2}-3-\\sqrt{3}+2\\sqrt{2}$\n\n$=3$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002097",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{4}{\\sqrt{7}-\\sqrt{3}}-\\dfrac{4}{\\sqrt{7}+\\sqrt{3}}+2\\sqrt{3}-1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai mẫu là hai biểu thức liên hợp, trục căn ở mẫu từng phân thức hoặc quy đồng rồi dùng hiệu hai bình phương.\n\n**Bước 1.** Trục căn ở mẫu của phân thức thứ nhất bằng cách nhân tử và mẫu với $\\sqrt{7}+\\sqrt{3}$.\n\n**Bước 2.** Làm tương tự với phân thức thứ hai, nhân với $\\sqrt{7}-\\sqrt{3}$.\n\n**Bước 3.** Trừ hai kết quả rồi cộng với phần còn lại.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{4}{\\sqrt{7}-\\sqrt{3}}=\\dfrac{4\\left(\\sqrt{7}+\\sqrt{3}\\right)}{7-3}=\\sqrt{7}+\\sqrt{3}$.\n\nTa có $\\dfrac{4}{\\sqrt{7}+\\sqrt{3}}=\\dfrac{4\\left(\\sqrt{7}-\\sqrt{3}\\right)}{7-3}=\\sqrt{7}-\\sqrt{3}$.\n\n$\\dfrac{4}{\\sqrt{7}-\\sqrt{3}}-\\dfrac{4}{\\sqrt{7}+\\sqrt{3}}+2\\sqrt{3}-1$\n\n$=\\sqrt{7}+\\sqrt{3}-\\sqrt{7}+\\sqrt{3}+2\\sqrt{3}-1$\n\n$=4\\sqrt{3}-1$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002098",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{53}{9-2\\sqrt{7}}+2\\sqrt{7}-5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trục căn ở mẫu bằng biểu thức liên hợp $9+2\\sqrt{7}$ rồi cộng với các số hạng còn lại.\n\n**Bước 1.** Nhân tử và mẫu của phân thức với $9+2\\sqrt{7}$ để dùng hiệu hai bình phương ở mẫu.\n\n**Bước 2.** Tính mẫu $81-28$ rồi rút gọn phân thức.\n\n**Bước 3.** Cộng với $2\\sqrt{7}-5$ để được kết quả.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{53}{9-2\\sqrt{7}}+2\\sqrt{7}-5$\n\n$=\\dfrac{53\\left(9+2\\sqrt{7}\\right)}{81-28}+2\\sqrt{7}-5$\n\n$=\\dfrac{53\\left(9+2\\sqrt{7}\\right)}{53}+2\\sqrt{7}-5$\n\n$=9+2\\sqrt{7}+2\\sqrt{7}-5$\n\n$=4+4\\sqrt{7}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002099",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{2}{\\sqrt{3}+1}-\\dfrac{1}{\\sqrt{3}-2}+\\dfrac{6}{\\sqrt{3}+3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trục căn ở mẫu từng phân thức bằng biểu thức liên hợp của nó, rồi cộng trừ các kết quả.\n\n**Bước 1.** Nhân tử và mẫu của phân thức thứ nhất với $\\sqrt{3}-1$.\n\n**Bước 2.** Nhân tử và mẫu của phân thức thứ hai với $\\sqrt{3}+2$, chú ý mẫu mới là một số âm.\n\n**Bước 3.** Nhân tử và mẫu của phân thức thứ ba với $3-\\sqrt{3}$ rồi cộng trừ ba kết quả.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{2}{\\sqrt{3}+1}=\\dfrac{2\\left(\\sqrt{3}-1\\right)}{3-1}=\\sqrt{3}-1$.\n\nTa có $\\dfrac{1}{\\sqrt{3}-2}=\\dfrac{\\sqrt{3}+2}{3-4}=-\\left(\\sqrt{3}+2\\right)$.\n\nTa có $\\dfrac{6}{\\sqrt{3}+3}=\\dfrac{6\\left(3-\\sqrt{3}\\right)}{9-3}=3-\\sqrt{3}$.\n\n$\\dfrac{2}{\\sqrt{3}+1}-\\dfrac{1}{\\sqrt{3}-2}+\\dfrac{6}{\\sqrt{3}+3}$\n\n$=\\sqrt{3}-1+\\sqrt{3}+2+3-\\sqrt{3}$\n\n$=\\sqrt{3}+4$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002100",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{6}{4+\\sqrt{4-2\\sqrt{3}}}-\\dfrac{6}{4-\\sqrt{4+2\\sqrt{3}}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các căn lồng $\\sqrt{4\\mp2\\sqrt{3}}$ là căn của bình phương $\\left(\\sqrt{3}\\mp1\\right)^2$, nên đơn giản hoá chúng trước rồi mới quy đồng.\n\n**Bước 1.** Viết $4-2\\sqrt{3}$ và $4+2\\sqrt{3}$ thành bình phương rồi bỏ căn trong.\n\n**Bước 2.** Thay vào để hai mẫu trở thành $3+\\sqrt{3}$ và $3-\\sqrt{3}$.\n\n**Bước 3.** Quy đồng hai phân thức với mẫu chung $9-3$, rồi rút gọn tử số.\n\n**Phần 2. Trình bày**\n\nTa có $4-2\\sqrt{3}=3-2\\sqrt{3}+1=\\left(\\sqrt{3}-1\\right)^2$ nên $\\sqrt{4-2\\sqrt{3}}=\\sqrt{3}-1$ (vì $\\sqrt{3}>1$).\n\nTa có $4+2\\sqrt{3}=3+2\\sqrt{3}+1=\\left(\\sqrt{3}+1\\right)^2$ nên $\\sqrt{4+2\\sqrt{3}}=\\sqrt{3}+1$.\n\n$\\dfrac{6}{4+\\sqrt{4-2\\sqrt{3}}}-\\dfrac{6}{4-\\sqrt{4+2\\sqrt{3}}}$\n\n$=\\dfrac{6}{4+\\sqrt{3}-1}-\\dfrac{6}{4-\\sqrt{3}-1}$\n\n$=\\dfrac{6}{3+\\sqrt{3}}-\\dfrac{6}{3-\\sqrt{3}}$\n\n$=\\dfrac{6\\left(3-\\sqrt{3}\\right)-6\\left(3+\\sqrt{3}\\right)}{\\left(3+\\sqrt{3}\\right)\\left(3-\\sqrt{3}\\right)}$\n\n$=\\dfrac{-12\\sqrt{3}}{9-3}$\n\n$=-2\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002101",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{18x+9}-\\sqrt{8x+4}+\\dfrac{1}{3}\\sqrt{2x+1}=4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $18x+9$ và $8x+4$ đều chia hết thành thừa số chính phương nhân với $2x+1$, nên ba căn cùng chứa $\\sqrt{2x+1}$ và gộp được.\n\n**Bước 1.** Nêu điều kiện để biểu thức dưới căn không âm.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài căn rồi gộp ba số hạng cùng chứa $\\sqrt{2x+1}$.\n\n**Bước 3.** Cô lập $\\sqrt{2x+1}$, bình phương hai vế rồi giải phương trình bậc nhất.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $2x+1\\ge0$.\n\nTa có $\\sqrt{18x+9}=3\\sqrt{2x+1}$ và $\\sqrt{8x+4}=2\\sqrt{2x+1}$.\n\nPhương trình trở thành $3\\sqrt{2x+1}-2\\sqrt{2x+1}+\\dfrac{1}{3}\\sqrt{2x+1}=4$.\n\n$\\dfrac{4}{3}\\sqrt{2x+1}=4$\n\n$\\sqrt{2x+1}=3$\n\nBình phương hai vế (hai vế không âm), ta được $2x+1=9$.\n\n$x=4$\n\nGiá trị $x=4$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002102",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{3}{2}\\sqrt{4x-8}-9\\sqrt{\\dfrac{x-2}{81}}=6$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa $4$ và $81$ ra ngoài căn để cả hai căn đều là $\\sqrt{x-2}$ rồi gộp lại.\n\n**Bước 1.** Nêu điều kiện để biểu thức dưới các dấu căn có nghĩa, tức là $x-2\\ge0$.\n\n**Bước 2.** Khai căn một tích và một thương để đưa thừa số chính phương ra ngoài căn, rồi gộp hai số hạng cùng chứa $\\sqrt{x-2}$.\n\n**Bước 3.** Cô lập $\\sqrt{x-2}$, bình phương hai vế để tìm $x$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge2$.\n\nTa có $\\sqrt{4x-8}=2\\sqrt{x-2}$ và $\\sqrt{\\dfrac{x-2}{81}}=\\dfrac{\\sqrt{x-2}}{9}$.\n\nPhương trình trở thành $3\\sqrt{x-2}-\\sqrt{x-2}=6$.\n\n$2\\sqrt{x-2}=6$\n\n$\\sqrt{x-2}=3$\n\nBình phương hai vế (hai vế không âm), ta được $x-2=9$.\n\n$x=11$\n\nGiá trị $x=11$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=11$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002103",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{9x-9}-\\sqrt{4x-4}+\\sqrt{16x-16}-3\\sqrt{x-1}=16$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả bốn căn đều đưa được về dạng một số nhân với $\\sqrt{x-1}$ nên gộp thành một số hạng duy nhất.\n\n**Bước 1.** Nêu điều kiện để biểu thức dưới các dấu căn có nghĩa, tức là $x-1\\ge0$.\n\n**Bước 2.** Đưa các thừa số chính phương $9$, $4$, $16$ ra ngoài căn rồi gộp các số hạng cùng chứa $\\sqrt{x-1}$.\n\n**Bước 3.** Cô lập $\\sqrt{x-1}$ và bình phương hai vế để tìm $x$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge1$.\n\nTa có $\\sqrt{9x-9}=3\\sqrt{x-1}$, $\\sqrt{4x-4}=2\\sqrt{x-1}$, $\\sqrt{16x-16}=4\\sqrt{x-1}$.\n\nPhương trình trở thành $3\\sqrt{x-1}-2\\sqrt{x-1}+4\\sqrt{x-1}-3\\sqrt{x-1}=16$.\n\n$2\\sqrt{x-1}=16$\n\n$\\sqrt{x-1}=8$\n\nBình phương hai vế (hai vế không âm), ta được $x-1=64$.\n\n$x=65$\n\nGiá trị $x=65$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=65$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002104",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{\\sqrt{x}-3}{\\sqrt{x}-1}=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có ẩn ở mẫu nên phải đặt điều kiện, sau đó nhân chéo để hai vế đều có dạng bình phương hoặc hiệu hai bình phương của $\\sqrt{x}$ với một số.\n\n**Bước 1.** Nêu điều kiện để căn có nghĩa và mẫu khác $0$.\n\n**Bước 2.** Nhân chéo, khai triển hai vế bằng hằng đẳng thức.\n\n**Bước 3.** Rút gọn các số hạng $x$ hai vế, giải phương trình bậc nhất theo $\\sqrt{x}$ rồi bình phương để tìm $x$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge0$, $x\\ne1$ (vì $\\sqrt{x}+3>0$ với mọi $x\\ge0$).\n\nNhân chéo, ta được $\\left(\\sqrt{x}-3\\right)\\left(\\sqrt{x}+3\\right)=\\left(\\sqrt{x}-1\\right)^2$.\n\n$x-9=x-2\\sqrt{x}+1$\n\n$2\\sqrt{x}=10$\n\n$\\sqrt{x}=5$\n\n$x=25$\n\nGiá trị $x=25$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=25$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002105",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{9x^2-6x+1}=2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $9x^2-6x+1$ là một bình phương hoàn chỉnh nên căn của nó là giá trị tuyệt đối, và phương trình giá trị tuyệt đối có hai trường hợp.\n\n**Bước 1.** Nhận ra biểu thức dưới căn là một bình phương hoàn chỉnh: $9x^2-6x+1=(3x-1)^2$.\n\n**Bước 2.** Dùng $\\sqrt{A^2}=|A|$ để đưa phương trình về dạng $|3x-1|=2$.\n\n**Bước 3.** Xét hai trường hợp $3x-1=2$ và $3x-1=-2$ rồi giải từng phương trình bậc nhất.\n\n**Phần 2. Trình bày**\n\nTa có $9x^2-6x+1=(3x-1)^2$.\n\nPhương trình trở thành $\\sqrt{(3x-1)^2}=2$, tức là $|3x-1|=2$.\n\nTrường hợp 1: $3x-1=2$, suy ra $3x=3$ nên $x=1$.\n\nTrường hợp 2: $3x-1=-2$, suy ra $3x=-1$ nên $x=-\\dfrac{1}{3}$.\n\nVậy phương trình có hai nghiệm $x=1$ và $x=-\\dfrac{1}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002106",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{4x^2+4x+1}=\\sqrt{x^2-6x+9}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả hai biểu thức dưới căn đều là bình phương hoàn chỉnh, nên hai vế là hai giá trị tuyệt đối và phương trình có hai trường hợp.\n\n**Bước 1.** Nhận ra hai biểu thức dưới căn đều là bình phương hoàn chỉnh: $4x^2+4x+1=(2x+1)^2$ và $x^2-6x+9=(x-3)^2$.\n\n**Bước 2.** Dùng $\\sqrt{A^2}=|A|$ để đưa phương trình về $|2x+1|=|x-3|$.\n\n**Bước 3.** Hai giá trị tuyệt đối bằng nhau thì hai biểu thức bằng nhau hoặc đối nhau, giải từng trường hợp.\n\n**Phần 2. Trình bày**\n\nTa có $4x^2+4x+1=(2x+1)^2$ và $x^2-6x+9=(x-3)^2$.\n\nPhương trình trở thành $|2x+1|=|x-3|$.\n\nTrường hợp 1: $2x+1=x-3$, suy ra $x=-4$.\n\nTrường hợp 2: $2x+1=-(x-3)$, tức là $2x+1=3-x$, suy ra $3x=2$ nên $x=\\dfrac{2}{3}$.\n\nVậy phương trình có hai nghiệm $x=-4$ và $x=\\dfrac{2}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002107",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{x+4\\sqrt{x-4}}=2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $t=\\sqrt{x-4}$ thì $x=t^2+4$ và biểu thức dưới căn ngoài trở thành bình phương hoàn chỉnh $(t+2)^2$.\n\n**Bước 1.** Nêu điều kiện $x\\ge4$ rồi đặt $t=\\sqrt{x-4}$ với $t\\ge0$.\n\n**Bước 2.** Biểu diễn $x$ theo $t$ và nhận ra biểu thức dưới căn là $(t+2)^2$.\n\n**Bước 3.** Bỏ căn ngoài, giải phương trình theo $t$ rồi tìm lại $x$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge4$.\n\nĐặt $t=\\sqrt{x-4}$ ($t\\ge0$), suy ra $x=t^2+4$.\n\nKhi đó $x+4\\sqrt{x-4}=t^2+4+4t=(t+2)^2$.\n\nPhương trình trở thành $\\sqrt{(t+2)^2}=2$, tức là $|t+2|=2$.\n\nVì $t\\ge0$ nên $t+2>0$, do đó $t+2=2$ và $t=0$.\n\nSuy ra $\\sqrt{x-4}=0$ nên $x=4$.\n\nGiá trị $x=4$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002108",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{x^2-3x+2}=x-1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là một căn nên không âm, do đó vế phải phải không âm; sau đó bình phương hai vế để khử căn và nhớ đối chiếu điều kiện này.\n\n**Bước 1.** Đặt điều kiện vế phải không âm.\n\n**Bước 2.** Bình phương hai vế để được phương trình bậc nhất sau khi các số hạng $x^2$ triệt tiêu.\n\n**Bước 3.** Giải phương trình rồi đối chiếu nghiệm với điều kiện.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x-1\\ge0$, tức là $x\\ge1$.\n\nBình phương hai vế (hai vế không âm), ta được $x^2-3x+2=(x-1)^2$.\n\n$x^2-3x+2=x^2-2x+1$\n\n$-x=-1$\n\n$x=1$\n\nGiá trị $x=1$ thoả mãn điều kiện $x\\ge1$ (khi đó biểu thức dưới căn bằng $0$).\n\nVậy phương trình có nghiệm $x=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002109",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $M=\\left(\\dfrac{1}{a-\\sqrt{a}}+\\dfrac{1}{\\sqrt{a}-1}\\right):\\dfrac{\\sqrt{a}+1}{a-2\\sqrt{a}+1}$ với $a\\ge0$, $a\\ne1$.\na) Rút gọn biểu thức $M$.\nb) Tính giá trị của biểu thức $M$ khi $a=16$.\nc) Tìm giá trị nguyên của $a$ để biểu thức $M$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích mọi mẫu thành nhân tử theo $\\sqrt{a}$ rồi quy đồng, chia phân thức bằng cách nhân với phân thức nghịch đảo; kết quả $M$ có dạng \"một trừ một phân thức\" để xét giá trị nguyên.\n\n**Bước 1.** Ý a: phân tích $a-\\sqrt{a}=\\sqrt{a}\\left(\\sqrt{a}-1\\right)$ và $a-2\\sqrt{a}+1=\\left(\\sqrt{a}-1\\right)^2$.\n\n**Bước 2.** Ý a: quy đồng hai phân thức trong ngoặc rồi nhân với nghịch đảo của phân thức chia để rút gọn nhân tử chung.\n\n**Bước 3.** Ý b: kiểm tra $a=16$ thoả mãn điều kiện rồi thay vào biểu thức đã rút gọn.\n\n**Bước 4.** Ý c: viết $M$ dưới dạng $1-\\dfrac{1}{\\sqrt{a}}$, với $a$ nguyên và $a\\ge2$ đánh giá $\\dfrac{1}{\\sqrt{a}}$ để biết $M$ nằm giữa hai số nguyên nào.\n\n**Phần 2. Trình bày**\n\na) Với $a>0$, $a\\ne1$, ta có $a-\\sqrt{a}=\\sqrt{a}\\left(\\sqrt{a}-1\\right)$ và $a-2\\sqrt{a}+1=\\left(\\sqrt{a}-1\\right)^2$.\n\n$M=\\left(\\dfrac{1}{\\sqrt{a}\\left(\\sqrt{a}-1\\right)}+\\dfrac{\\sqrt{a}}{\\sqrt{a}\\left(\\sqrt{a}-1\\right)}\\right):\\dfrac{\\sqrt{a}+1}{\\left(\\sqrt{a}-1\\right)^2}$\n\n$=\\dfrac{\\sqrt{a}+1}{\\sqrt{a}\\left(\\sqrt{a}-1\\right)}\\cdot\\dfrac{\\left(\\sqrt{a}-1\\right)^2}{\\sqrt{a}+1}$\n\n$=\\dfrac{\\sqrt{a}-1}{\\sqrt{a}}$\n\nb) Với $a=16$ (thoả mãn điều kiện) thì $\\sqrt{a}=4$.\n\n$M=\\dfrac{4-1}{4}=\\dfrac{3}{4}$\n\nc) Ta có $M=\\dfrac{\\sqrt{a}-1}{\\sqrt{a}}=1-\\dfrac{1}{\\sqrt{a}}$.\n\nVới $a$ nguyên, $a>0$, $a\\ne1$ thì $a\\ge2$, suy ra $\\sqrt{a}>1$ nên $0<\\dfrac{1}{\\sqrt{a}}<1$.\n\nDo đó $0<M<1$, nên $M$ không là số nguyên.\n\nVậy không có giá trị nguyên nào của $a$ để $M$ nhận giá trị nguyên.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ }
+]

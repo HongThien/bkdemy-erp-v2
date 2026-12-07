@@ -1,0 +1,574 @@
+[
+ {
+  "ma_cau": "T1060000002744",
+  "loai": "tu_luan",
+  "de": "Điền số nguyên vào ô trống sao cho bốn số liền nhau trong bảng có tổng bằng $2$. (Bảng gồm $13$ ô, các ô đầu lần lượt là $5$; $-1$; (ô trống); $-4$; các ô còn lại để trống.)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai nhóm bốn số liền nhau chỉ khác nhau ở hai đầu, mà tổng đều bằng $2$, nên hai số cách nhau $4$ ô phải bằng nhau.\n\n**Bước 1.** Dùng bốn ô đầu để tìm số ở ô trống thứ ba.\n\n**Bước 2.** So sánh hai nhóm bốn số liền nhau chồng lên nhau để suy ra ô thứ năm bằng ô thứ nhất.\n\n**Bước 3.** Lặp lại cách đó để điền cả dãy $13$ ô, rồi kiểm tra tổng bốn số liền nhau.\n\n**Chú ý:** các số cách nhau $4$ ô thì bằng nhau nên dãy lặp lại theo chu kì $4$.\n\n**Phần 2. Trình bày**\n\nGọi số ở ô thứ ba là $a$. Bốn ô đầu có tổng bằng $2$ nên $5+(-1)+a+(-4)=2$.\n\n$a+0=2$ nên $a=2$.\n\nGọi $a_1;a_2;\\dots;a_{13}$ là các số ở $13$ ô.\n\nVì $a_1+a_2+a_3+a_4=2$ và $a_2+a_3+a_4+a_5=2$ nên $a_5=a_1=5$.\n\nTương tự $a_6=a_2=-1$; $a_7=a_3=2$; $a_8=a_4=-4$; $a_9=a_5=5$; $a_{10}=-1$; $a_{11}=2$; $a_{12}=-4$; $a_{13}=5$.\n\nVậy các ô điền là: $5;-1;2;-4;5;-1;2;-4;5;-1;2;-4;5$.\n\nThử lại: $5+(-1)+2+(-4)=2$ và mọi nhóm bốn ô liền nhau đều có tổng bằng $2$.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002756",
+  "loai": "tu_luan",
+  "de": "Tìm $a,b\\in\\mathbb{N}$ biết: $\\text{BCNN}(a,b)+\\text{ƯCLN}(a,b)=15$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** BCNN là bội của $a$, mà $a$ chia hết cho ƯCLN, nên BCNN cũng chia hết cho ƯCLN; do đó ƯCLN là ước của tổng $15$.\n\n**Bước 1.** Gọi $d=\\text{ƯCLN}(a,b)$ và lập luận $\\text{BCNN}(a,b)\\vdots d$, từ đó $15\\vdots d$.\n\n**Bước 2.** Với mỗi ước $d$ của $15$, tính $\\text{BCNN}(a,b)=15-d$.\n\n**Bước 3.** Khi đó $a$, $b$ vừa là bội của $d$ vừa là ước của BCNN: liệt kê rồi phân tích ra thừa số nguyên tố để kiểm tra đúng ƯCLN và BCNN.\n\n**Chú ý:** xét $a$, $b$ khác $0$ (BCNN chỉ xét cho các số khác $0$).\n\n**Phần 2. Trình bày**\n\nXét $a,b\\in\\mathbb{N}^*$. Gọi $d=\\text{ƯCLN}(a,b)$ và $m=\\text{BCNN}(a,b)$, ta có $m+d=15$.\n\nVì $m$ là bội của $a$ và $a\\vdots d$ nên $m\\vdots d$. Suy ra $(m+d)\\vdots d$ hay $15\\vdots d$, tức $d\\in\\text{Ư}(15)=\\{1;3;5;15\\}$.\n\nVới $d=15$ thì $m=0$ (loại vì $m\\ge 1$).\n\nVới $d=1$ thì $m=14=2.7$; $a,b\\in\\text{Ư}(14)=\\{1;2;7;14\\}$. Các cặp có $\\text{ƯCLN}=1$ và $\\text{BCNN}=2.7=14$ là $\\{1;14\\}$ và $\\{2;7\\}$ (các cặp khác: $\\{1;2\\}$, $\\{1;7\\}$ có BCNN nhỏ hơn $14$; $\\{2;14\\}$, $\\{7;14\\}$ có ƯCLN khác $1$).\n\nVới $d=3$ thì $m=12=2^2.3$; $a,b$ là ước của $12$ chia hết cho $3$: $3;6;12$. Cặp có $\\text{ƯCLN}=3$ và $\\text{BCNN}=12$ là $\\{3;12\\}$ (vì $\\text{BCNN}(3,6)=6$, $\\text{ƯCLN}(6,12)=6$).\n\nVới $d=5$ thì $m=10=2.5$; $a,b$ là ước của $10$ chia hết cho $5$: $5;10$. Cặp có $\\text{ƯCLN}=5$ và $\\text{BCNN}=10$ là $\\{5;10\\}$.\n\nVậy $(a;b)\\in\\{(1;14);(2;7);(3;12);(5;10)\\}$ và các cặp hoán vị.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002758",
+  "loai": "tu_luan",
+  "de": "Tìm $\\text{ƯCLN}(2n+1;9n+6)$ ($n\\in\\mathbb{N}$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi $d$ là ước chung rồi cho hệ số của $n$ bằng nhau để thu được một số, từ đó $d$ chỉ có thể nhận vài giá trị.\n\n**Bước 1.** Gọi $d$ là ước chung của hai biểu thức và nhân để hệ số của $n$ bằng nhau.\n\n**Bước 2.** Trừ hai biểu thức vừa nhân để suy ra $d$ là ước của một số nhỏ, từ đó liệt kê các giá trị có thể của $d$.\n\n**Bước 3.** Xét khi nào $d$ nhận giá trị lớn nhất bằng cách xét số dư của $n$ khi chia cho $3$.\n\n**Phần 2. Trình bày**\n\nGọi $d=\\text{ƯCLN}(2n+1;9n+6)$.\n\nSuy ra $(2n+1)\\vdots d$ và $(9n+6)\\vdots d$.\n\nDo đó $9.(2n+1)=18n+9\\vdots d$ và $2.(9n+6)=18n+12\\vdots d$.\n\nSuy ra $(18n+12)-(18n+9)=3\\vdots d$, nên $d\\in\\{1;3\\}$.\n\nNếu $n$ chia cho $3$ dư $1$, tức $n=3k+1$, thì $2n+1=6k+3\\vdots 3$ và $9n+6\\vdots 3$, nên $d=3$.\n\nNếu $n$ chia cho $3$ dư $0$, tức $n=3k$, thì $2n+1=6k+1$ chia $3$ dư $1$; nếu $n$ chia cho $3$ dư $2$, tức $n=3k+2$, thì $2n+1=6k+5$ chia $3$ dư $2$. Khi đó $2n+1$ không chia hết cho $3$, nên $d=1$.\n\nVậy $\\text{ƯCLN}(2n+1;9n+6)=3$ khi $n$ chia $3$ dư $1$ và bằng $1$ trong các trường hợp còn lại.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002759",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng: $\\text{ƯCLN}(a,b)=\\text{ƯCLN}(5a+2b,7a+3b)$ ($a,b\\in\\mathbb{N}$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chứng minh ƯCLN bên trái chia hết ƯCLN bên phải và ngược lại, từ đó hai số bằng nhau.\n\n**Bước 1.** Gọi $d$ và $e$ là hai ƯCLN rồi chứng minh $d$ là ước của $e$ bằng tính chất ước chung.\n\n**Bước 2.** Biểu diễn $a$ và $b$ qua $5a+2b$ và $7a+3b$ bằng cách nhân và trừ để chứng minh $e$ là ước của $d$.\n\n**Bước 3.** Hai số nguyên dương chia hết nhau hai chiều thì bằng nhau.\n\n**Phần 2. Trình bày**\n\nGọi $d=\\text{ƯCLN}(a,b)$ và $e=\\text{ƯCLN}(5a+2b,7a+3b)$ (với $a,b$ không đồng thời bằng $0$).\n\nVì $a\\vdots d$ và $b\\vdots d$ nên $(5a+2b)\\vdots d$ và $(7a+3b)\\vdots d$, suy ra $d$ là ước chung của $5a+2b$ và $7a+3b$, do đó $e\\vdots d$.\n\nVì $(5a+2b)\\vdots e$ và $(7a+3b)\\vdots e$ nên:\n\n$3.(5a+2b)-2.(7a+3b)=a\\vdots e$\n\n$5.(7a+3b)-7.(5a+2b)=b\\vdots e$\n\nSuy ra $e$ là ước chung của $a$ và $b$, do đó $d\\vdots e$.\n\nVì $e\\vdots d$ và $d\\vdots e$ nên $d=e$.\n\nVậy $\\text{ƯCLN}(a,b)=\\text{ƯCLN}(5a+2b,7a+3b)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002760",
+  "loai": "tu_luan",
+  "de": "So sánh $2$ số $A=2^{99}$ và $B=5^{47}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $99=9.11$, nên $2^{99}$ là tích của $11$ thừa số $2^9=512$; mỗi thừa số đó nhỏ hơn $5^4=625$.\n\n**Bước 1.** Tìm một luỹ thừa nhỏ của $2$ có số mũ là ước của $99$ và so với một luỹ thừa nhỏ của $5$: $2^9=512$ còn $5^4=625$.\n\n**Bước 2.** Dùng quy tắc nhân hai luỹ thừa cùng cơ số để viết $2^{99}$ thành tích $11$ thừa số $2^9$, và $5^{44}$ thành tích $11$ thừa số $5^4$.\n\n**Bước 3.** So sánh hai tích có cùng số thừa số, mỗi thừa số của tích này nhỏ hơn thừa số tương ứng của tích kia.\n\n**Bước 4.** So sánh $5^{44}$ với $5^{47}$ (cùng cơ số, số mũ lớn hơn thì lớn hơn).\n\n**Phần 2. Trình bày**\n\nTa có $2^9=512$ và $5^4=625$ nên $2^9<5^4$.\n\n$2^{99}=2^9.2^9.\\dots.2^9$ ($11$ thừa số $2^9$).\n\n$5^{44}=5^4.5^4.\\dots.5^4$ ($11$ thừa số $5^4$).\n\nHai tích có cùng $11$ thừa số, mỗi thừa số $2^9$ nhỏ hơn $5^4$ nên $2^{99}<5^{44}$.\n\nMà $5^{44}<5^{47}$ nên $2^{99}<5^{47}$.\n\nVậy $A<B$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002761",
+  "loai": "tu_luan",
+  "de": "Chứng minh $\\text{BCNN}(6n+1;n)=6n^2+n$ (với $n\\in\\mathbb{N}$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $6n+1$ và $n$ nguyên tố cùng nhau, nên chúng không có thừa số nguyên tố chung và BCNN chính là tích hai số.\n\n**Bước 1.** Chứng minh $6n+1$ và $n$ nguyên tố cùng nhau bằng cách xét một ước chung $d$.\n\n**Bước 2.** Lập luận $d$ là ước của cả $n$ và $6n$, từ đó $1$ chia hết cho $d$ nên $d=1$.\n\n**Bước 3.** Vì không có thừa số nguyên tố chung, BCNN lấy mọi thừa số nguyên tố của cả hai số, tức bằng tích hai số; nhân ra để được $6n^2+n$.\n\n**Phần 2. Trình bày**\n\nXét $n\\ge 1$. Gọi $d$ là ước chung của $6n+1$ và $n$.\n\nVì $n\\vdots d$ nên $6n\\vdots d$. Mà $(6n+1)\\vdots d$ nên $[(6n+1)-6n]=1\\vdots d$, suy ra $d=1$.\n\nDo đó $\\text{ƯCLN}(6n+1;n)=1$, tức $6n+1$ và $n$ nguyên tố cùng nhau.\n\nVì $\\text{ƯCLN}(6n+1;n)=1$ nên $6n+1$ và $n$ không có thừa số nguyên tố chung. Khi phân tích ra thừa số nguyên tố, BCNN lấy mọi thừa số nguyên tố riêng của từng số với đúng số mũ của nó, nên BCNN bằng tích hai số.\n\n$\\text{BCNN}(6n+1;n)=(6n+1).n=6n^2+n$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002762",
+  "loai": "tu_luan",
+  "de": "Cho tổng $S=3^1+3^2+3^3+\\dots+3^{20}$. Chứng tỏ\na) $S\\vdots 12$\nb) $S\\vdots 120$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các số hạng liên tiếp sao cho mỗi nhóm có tổng bằng $12$ hoặc $120$, rồi đặt thừa số chung.\n\n**Bước 1.** Đếm số số hạng của $S$ để biết chia thành bao nhiêu nhóm vừa đủ.\n\n**Bước 2.** Câu a): nhóm hai số hạng liền nhau, mỗi nhóm có tổng chia hết cho $12$.\n\n**Bước 3.** Câu b): nhóm bốn số hạng liền nhau, tính tổng một nhóm đầu tiên để thấy nó bằng $120$ rồi đặt thừa số chung.\n\n**Chú ý:** $S$ có $20$ số hạng nên chia vừa đủ cho cả $2$ và $4$.\n\n**Phần 2. Trình bày**\n\na) $S$ có $20$ số hạng, nhóm thành $10$ nhóm, mỗi nhóm hai số hạng:\n\n$S=(3+3^2)+(3^3+3^4)+\\dots+(3^{19}+3^{20})$\n\n$=3.(1+3)+3^3.(1+3)+\\dots+3^{19}.(1+3)$\n\n$=12.(1+3^2+3^4+\\dots+3^{18})$\n\nVậy $S\\vdots 12$.\n\nb) Nhóm thành $5$ nhóm, mỗi nhóm bốn số hạng:\n\n$S=(3+3^2+3^3+3^4)+(3^5+3^6+3^7+3^8)+\\dots+(3^{17}+3^{18}+3^{19}+3^{20})$\n\n$=3.(1+3+3^2+3^3)+3^5.(1+3+3^2+3^3)+\\dots+3^{17}.(1+3+3^2+3^3)$\n\nVì $1+3+9+27=40$ nên $3.(1+3+3^2+3^3)=3.40=120$.\n\n$S=120.(1+3^4+3^8+3^{12}+3^{16})$\n\nVậy $S\\vdots 120$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002766",
+  "loai": "tra_loi_ngan",
+  "de": "Có bao nhiêu số tự nhiên có $4$ chữ số chia hết cho $3$ và có tận cùng bằng $5$?",
+  "dap_an": "300",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số có tận cùng bằng $5$ và chia hết cho $3$ thì chúng lập thành một dãy cách đều nhau, đếm số số hạng bằng công thức.\n\n**Bước 1.** Tìm số nhỏ nhất và số lớn nhất có $4$ chữ số, tận cùng $5$, chia hết cho $3$.\n\n**Bước 2.** Tìm khoảng cách giữa hai số liên tiếp của dãy (các số chia hết cho $3$ và tận cùng $5$).\n\n**Bước 3.** Đếm số số hạng theo công thức: (số cuối − số đầu) : khoảng cách + 1.\n\n**Chú ý:** hai số cùng tận cùng $5$ và cùng chia hết cho $3$ hơn kém nhau $30$.\n\n**Phần 2. Trình bày**\n\nSố nhỏ nhất có $4$ chữ số, tận cùng $5$ và chia hết cho $3$ là $1005$ (vì $1+0+0+5=6\\vdots 3$).\n\nSố lớn nhất là $9975$ (vì $9+9+7+5=30\\vdots 3$, còn $9995$ có $9+9+9+5=32$ không chia hết cho $3$).\n\nHai số liên tiếp trong dãy hơn kém nhau $30$ (vì phải cùng chia hết cho $3$ và cùng tận cùng $5$, tức hơn kém bội của $3$ và của $10$).\n\nSố số hạng là $(9975-1005):30+1=299+1=300$.\n\nVậy có $300$ số.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002767",
+  "loai": "tu_luan",
+  "de": "Trong số $100$ học sinh có $75$ học sinh thích học Toán, $60$ học sinh thích Văn.\na) Nếu có $5$ học sinh không thích cả Toán lẫn Văn thì có bao nhiêu học sinh thích cả hai môn Văn và Toán?\nb) Có nhiều nhất bao nhiêu học sinh thích cả hai môn Văn và Toán?\nc) Có ít nhất bao nhiêu học sinh không thích cả hai môn Văn và Toán?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng số em thích Toán và số em thích Văn đếm hai lần những em thích cả hai, nên lấy tổng đó trừ số em thích ít nhất một môn.\n\n**Bước 1.** Câu a): tìm số em thích ít nhất một môn, rồi lấy $75+60$ trừ số đó để ra số em đếm hai lần.\n\n**Bước 2.** Câu b): số em thích cả hai không thể vượt quá số em thích môn ít người thích hơn, rồi kiểm tra có xảy ra được không.\n\n**Bước 3.** Câu c): số em không thích môn nào nhỏ nhất khi nhiều em thích ít nhất một môn nhất có thể, so sánh $75+60$ với $100$.\n\n**Chú ý:** $75+60=135$ lớn hơn $100$ nên vẫn có thể mọi em đều thích ít nhất một môn.\n\n**Phần 2. Trình bày**\n\na) Số học sinh thích ít nhất một môn là $100-5=95$ (học sinh).\n\nTổng số em thích Toán và số em thích Văn là $75+60=135$ (học sinh), trong đó các em thích cả hai môn được đếm hai lần.\n\nSố em thích cả hai môn là $135-95=40$ (học sinh).\n\nb) Số em thích cả hai môn không thể nhiều hơn số em thích Văn, tức không quá $60$ em.\n\nCó thể xảy ra $60$ em: khi mọi em thích Văn đều thích Toán thì có $60$ em thích cả hai, $15$ em chỉ thích Toán và $100-75=25$ em không thích môn nào.\n\nVậy nhiều nhất có $60$ học sinh thích cả hai môn.\n\nc) Vì $75+60=135>100$ nên có thể mọi học sinh đều thích ít nhất một môn, khi đó có $135-100=35$ em thích cả hai và $0$ em không thích môn nào.\n\nSố em không thích môn nào không thể âm, nên ít nhất là $0$ học sinh.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002768",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của tổng $M=1+3+5+7+\\dots+97+99$ là:",
+  "lua_chon": [
+   "$5050$",
+   "$2500$",
+   "$5000$",
+   "$2450$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là tổng các số lẻ liên tiếp nên đếm số số hạng rồi ghép cặp đầu với cuối.\n\n**Bước 1.** Đếm số số hạng của dãy: lấy (số cuối trừ số đầu) chia cho khoảng cách giữa hai số liền nhau rồi cộng thêm một.\n\n**Bước 2.** Ghép số hạng đầu với số hạng cuối, số thứ hai với số thứ hai từ cuối, và nhận ra mỗi cặp có cùng một tổng.\n\n**Bước 3.** Lấy số cặp nhân với tổng mỗi cặp rồi đối chiếu với bốn phương án.\n\n**Phần 2. Trình bày**\n\nSố số hạng của $M$ là: $(99-1):2+1=50$ (số hạng).\n\n$M=(1+99)+(3+97)+\\dots$ gồm $50:2=25$ cặp, mỗi cặp có tổng bằng $100$.\n\n$M=25.100=2500$\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002769",
+  "loai": "trac_nghiem",
+  "de": "Cho số $M=\\overline{16*0}$. Chữ số thích hợp để $M$ chia hết cho $3$, $5$ và $7$ là:",
+  "lua_chon": [
+   "$2$",
+   "$8$",
+   "$4$",
+   "$5$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng dấu hiệu chia hết cho 3 để thu hẹp chữ số, rồi thử từng số với 7.\n\n**Bước 1.** Nhận ra chữ số tận cùng là 0 nên $M$ đã chia hết cho 5, chỉ còn phải lo điều kiện chia hết cho 3 và 7.\n\n**Bước 2.** Áp dụng dấu hiệu chia hết cho 3 (tổng các chữ số chia hết cho 3) để tìm các chữ số $*$ có thể.\n\n**Bước 3.** Thử chia các số còn lại cho 7 và giữ số nào chia hết.\n\n**Phần 2. Trình bày**\n\n$M$ chia hết cho $3$ khi $(1+6+*+0)=7+*$ chia hết cho $3$, suy ra $*\\in\\{2;5;8\\}$.\n\n$1620:7$ không chia hết; $1650:7$ không chia hết; $1680:7=240$ chia hết.\n\nVậy $*=8$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002771",
+  "loai": "trac_nghiem",
+  "de": "$m$ là số tự nhiên nhỏ nhất khác $0$ mà $m$ đều chia hết cho cả $a$ và $b$ thì:",
+  "lua_chon": [
+   "$m\\in\\text{BC}(a,b)$",
+   "$m\\in\\text{ƯC}(a,b)$",
+   "$m=\\text{ƯCLN}(a,b)$",
+   "$m=\\text{BCNN}(a,b)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đề mô tả đúng định nghĩa của bội chung nhỏ nhất.\n\n**Bước 1.** Hiểu \"$m$ chia hết cho cả $a$ và $b$\" là $m$ là bội chung của $a$ và $b$.\n\n**Bước 2.** Chú ý thêm hai điều kiện \"nhỏ nhất\" và \"khác 0\" để chọn đúng một bội chung đặc biệt.\n\n**Bước 3.** Đối chiếu với định nghĩa BCNN rồi loại phương án chỉ nói là bội chung hoặc là ước.\n\n**Phần 2. Trình bày**\n\n$m$ chia hết cho $a$ và $b$ nên $m\\in\\text{BC}(a,b)$.\n\nVì $m$ là số nhỏ nhất khác $0$ trong các bội chung nên $m=\\text{BCNN}(a,b)$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002775",
+  "loai": "trac_nghiem",
+  "de": "Trong hai số sau, hai số nào là hai số nguyên tố cùng nhau?",
+  "lua_chon": [
+   "$2$ và $6$",
+   "$3$ và $10$",
+   "$6$ và $9$",
+   "$15$ và $33$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai số nguyên tố cùng nhau là hai số có ƯCLN bằng 1.\n\n**Bước 1.** Nhớ định nghĩa: hai số nguyên tố cùng nhau khi chúng không có ước chung nào lớn hơn 1.\n\n**Bước 2.** Tìm ƯCLN của từng cặp số ở bốn phương án.\n\n**Bước 3.** Chọn cặp có ƯCLN bằng 1.\n\n**Phần 2. Trình bày**\n\n$\\text{ƯCLN}(2;6)=2$; $\\text{ƯCLN}(6;9)=3$; $\\text{ƯCLN}(15;33)=3$.\n\n$\\text{ƯCLN}(3;10)=1$ nên $3$ và $10$ nguyên tố cùng nhau.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002784",
+  "loai": "trac_nghiem",
+  "de": "Cho $a$ là số nguyên âm, khẳng định nào sau đây là sai?",
+  "lua_chon": [
+   "$-a>0$",
+   "$-a<0$",
+   "$a^2>0$",
+   "$a^3<0$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thử bằng một số nguyên âm cụ thể để xét dấu từng biểu thức.\n\n**Bước 1.** Chọn một số nguyên âm làm ví dụ, chẳng hạn $a=-2$.\n\n**Bước 2.** Tính $-a$, $a^2$, $a^3$ và xác định dấu của mỗi số.\n\n**Bước 3.** Chọn khẳng định không khớp với dấu vừa tìm.\n\n**Phần 2. Trình bày**\n\nVới $a=-2$: $-a=2>0$ nên A đúng, B sai.\n\n$a^2=(-2).(-2)=4>0$ nên C đúng.\n\n$a^3=(-2).(-2).(-2)=-8<0$ nên D đúng.\n\nKhẳng định sai là B.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002803",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ sao cho: $x\\vdots 15$; $x\\vdots 20$ và $50<x<70$",
+  "dap_an": "60",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x$ là bội chung của $15$ và $20$, rồi lọc theo khoảng cho trước.\n\n**Bước 1.** Hiểu hai điều kiện chia hết là $x$ thuộc bội chung của $15$ và $20$.\n\n**Bước 2.** Phân tích $15$ và $20$ ra thừa số nguyên tố để tìm BCNN, rồi lấy các bội của BCNN.\n\n**Bước 3.** Lọc các bội nằm trong khoảng $50<x<70$.\n\n**Phần 2. Trình bày**\n\n$15=3.5;\\ 20=2^2.5$\n\n$\\text{BCNN}(15;20)=2^2.3.5=60$\n\n$\\text{BC}(15;20)=\\text{B}(60)=\\{0;60;120;\\dots\\}$\n\nVì $50<x<70$ nên $x=60$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002804",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ sao cho: $30\\vdots x$; $45\\vdots x$ và $x>10$",
+  "dap_an": "15",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x$ là ước chung của $30$ và $45$, rồi lọc điều kiện $x>10$.\n\n**Bước 1.** Hiểu $30\\vdots x$ và $45\\vdots x$ là $x$ thuộc ước chung của $30$ và $45$.\n\n**Bước 2.** Tìm ƯCLN rồi lấy các ước của ƯCLN, vì ước chung chính là ước của ƯCLN.\n\n**Bước 3.** Lọc các ước lớn hơn $10$.\n\n**Phần 2. Trình bày**\n\n$30=2.3.5;\\ 45=3^2.5$\n\n$\\text{ƯCLN}(30;45)=3.5=15$\n\n$\\text{ƯC}(30;45)=\\text{Ư}(15)=\\{1;3;5;15\\}$\n\nVì $x>10$ nên $x=15$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002809",
+  "loai": "tu_luan",
+  "de": "Chuẩn bị cho năm học mới, Mai được mẹ mua cho một số bút và một số quyển vở hết tất cả $165$ nghìn đồng. Biết một chiếc bút giá $17$ nghìn đồng, một quyển vở giá $5$ nghìn đồng. Hỏi mẹ đã mua cho Mai bao nhiêu cái bút, bao nhiêu quyển vở?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền vở luôn chia hết cho $5$, tổng tiền cũng chia hết cho $5$, nên tiền bút phải chia hết cho $5$.\n\n**Bước 1.** Gọi số bút là $a$, số vở là $b$ (mỗi thứ ít nhất một vì mẹ mua \"một số bút và một số quyển vở\") rồi viết đẳng thức về tổng số tiền.\n\n**Bước 2.** Dùng tính chất chia hết của một hiệu: $165$ và $5b$ đều chia hết cho $5$ nên tiền bút $17a$ cũng chia hết cho $5$.\n\n**Bước 3.** Tiền bút nhỏ hơn $165$ nên số bút ít hơn $10$; liệt kê tiền bút ứng với từng số bút, giữ số có chữ số tận cùng là $0$ hoặc $5$.\n\n**Bước 4.** Từ số bút tìm được, tính tiền vở rồi chia cho giá một quyển để ra số vở.\n\n**Phần 2. Trình bày**\n\nGọi số bút là $a$ (cái), số quyển vở là $b$ (quyển) ($a,b\\in\\mathbb{N}^*$).\n\nTa có $17a+5b=165$.\n\nVì $165\\vdots 5$ và $5b\\vdots 5$ nên $17a\\vdots 5$.\n\nVì $5b>0$ nên $17a<165$, mà $17.10=170>165$ nên $a<10$.\n\nVới $a$ lần lượt từ $1$ đến $9$ thì $17a$ lần lượt là $17;34;51;68;85;102;119;136;153$; chỉ có $85$ chia hết cho $5$ nên $a=5$.\n\nKhi đó $5b=165-17.5=165-85=80$ nên $b=80:5=16$.\n\nVậy mẹ đã mua cho Mai $5$ cái bút và $16$ quyển vở.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002815",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng với mọi số tự nhiên $n$, các số sau đây là hai số nguyên tố cùng nhau: a) $n+2$ và $n+3$; b) $2n+3$ và $3n+5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi $d$ là ước chung của hai số, rồi biến đổi để chỉ ra $d$ là ước của $1$.\n\n**Bước 1.** Gọi $d$ là ước chung lớn nhất của hai số, nên cả hai số đều chia hết cho $d$.\n\n**Bước 2.** Nhân (nếu cần) để hệ số của $n$ ở hai biểu thức bằng nhau rồi lấy hiệu.\n\n**Bước 3.** Suy ra $1$ chia hết cho $d$ nên $d=1$, tức hai số nguyên tố cùng nhau.\n\n**Phần 2. Trình bày**\n\na) Gọi $d=\\text{ƯCLN}(n+2;n+3)$.\n\nVì $(n+2)\\vdots d$ và $(n+3)\\vdots d$ nên $[(n+3)-(n+2)]\\vdots d$, tức $1\\vdots d$.\n\nSuy ra $d=1$. Vậy $n+2$ và $n+3$ là hai số nguyên tố cùng nhau.\n\nb) Gọi $d=\\text{ƯCLN}(2n+3;3n+5)$.\n\nVì $(2n+3)\\vdots d$ nên $3.(2n+3)=6n+9$ chia hết cho $d$.\n\nVì $(3n+5)\\vdots d$ nên $2.(3n+5)=6n+10$ chia hết cho $d$.\n\nSuy ra $[(6n+10)-(6n+9)]\\vdots d$, tức $1\\vdots d$ nên $d=1$.\n\nVậy $2n+3$ và $3n+5$ là hai số nguyên tố cùng nhau.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002817",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $n$ sao cho: $(n^2+3n+1)\\vdots(n+1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $n^2+3n+1$ thành các tích có thừa số $n+1$ rồi trừ đi một số, đưa bài toán về tìm ước.\n\n**Bước 1.** Tách $n^2+3n=n.n+n+2n$ để ghép được $n.(n+1)$ và $2.(n+1)$ (tính chất phân phối), phần còn lại là $-1$.\n\n**Bước 2.** Suy ra $1$ phải chia hết cho $n+1$ nên $n+1$ là ước của $1$.\n\n**Bước 3.** Tìm $n$ từ ước của $1$ rồi thử lại.\n\n**Phần 2. Trình bày**\n\n$n^2+3n+1=n.(n+1)+2.(n+1)-1$\n\nVì $n.(n+1)\\vdots(n+1)$ và $2.(n+1)\\vdots(n+1)$ nên $(n^2+3n+1)\\vdots(n+1)$ khi $1\\vdots(n+1)$.\n\nSuy ra $n+1\\in\\text{Ư}(1)=\\{1\\}$ (vì $n+1\\ge 1$) nên $n=0$.\n\nThử lại: $n=0$ thì $1\\vdots 1$.\n\nVậy $n=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002887",
+  "loai": "tra_loi_ngan",
+  "de": "Giá trị của tổng $A=2+4+6+\\dots+20$ là:",
+  "dap_an": "110",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số hạng là số chẵn liên tiếp, nên ghép số hạng đầu với số hạng cuối, số thứ hai với số thứ hai tính từ cuối để mỗi cặp có tổng bằng nhau.\n\n**Bước 1.** Đếm số số hạng của dãy: lấy hiệu số cuối trừ số đầu, chia cho khoảng cách 2 rồi cộng thêm 1.\n\n**Bước 2.** Số số hạng là số chẵn nên ghép vừa đủ thành từng cặp, số cặp bằng một nửa số số hạng.\n\n**Bước 3.** Mỗi cặp có tổng bằng số đầu cộng số cuối, nên lấy tổng một cặp nhân với số cặp.\n\n**Phần 2. Trình bày**\n\nDãy có $(20-2):2+1=10$ số hạng.\n\n$A=(2+20)+(4+18)+(6+16)+(8+14)+(10+12)$\n\n$=22.5$\n\n$=110$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002889",
+  "loai": "trac_nghiem",
+  "de": "Cho số $M=\\overline{16*0}$. Chữ số $*$ thích hợp để $M$ chia hết cho 3, 5, 7 là:",
+  "lua_chon": [
+   "2",
+   "8",
+   "4",
+   "5"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng dấu hiệu chia hết cho 5 và cho 3 để thu hẹp các giá trị của $*$, rồi mới thử chia cho 7.\n\n**Bước 1.** Nhìn chữ số tận cùng của $M$ để biết $M$ có chia hết cho 5 hay không.\n\n**Bước 2.** Dùng dấu hiệu chia hết cho 3: tổng các chữ số của $M$ phải chia hết cho 3, từ đó lập danh sách các giá trị có thể của $*$.\n\n**Bước 3.** Với từng giá trị còn lại, viết ra số $M$ rồi thử chia cho 7 để chọn giá trị thích hợp.\n\n**Phần 2. Trình bày**\n\nVì $M=\\overline{16*0}$ có chữ số tận cùng là 0 nên $M\\vdots 5$.\n\n$M\\vdots 3$ khi $(1+6+*+0)\\vdots 3$ hay $(7+*)\\vdots 3$, mà $*$ là chữ số nên $*\\in\\{2;5;8\\}$.\n\nThử: $1620\\not\\vdots 7$, $1650\\not\\vdots 7$, $1680=7.240$ nên $1680\\vdots 7$.\n\nVậy $*=8$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002893",
+  "loai": "trac_nghiem",
+  "de": "Cho $m$ là số tự nhiên nhỏ nhất khác 0 mà $m$ đều chia hết cho cả $a$ và $b$ thì:",
+  "lua_chon": [
+   "$m\\notin\\text{BC}(a;b)$",
+   "$m\\in\\text{ƯC}(a;b)$",
+   "$m=\\text{ƯCLN}(a;b)$",
+   "$m=\\text{BCNN}(a;b)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cụm \"nhỏ nhất khác 0\" là dấu hiệu nhận ra bội chung nhỏ nhất.\n\n**Bước 1.** Đọc điều kiện $m$ chia hết cho cả $a$ và $b$ để biết $m$ thuộc loại số nào.\n\n**Bước 2.** Thêm điều kiện \"nhỏ nhất khác 0\" để chọn số đặc biệt trong các số đó.\n\n**Bước 3.** So với bốn phương án: loại hai phương án nói về ước, loại phương án nói $m$ không là bội chung.\n\n**Phần 2. Trình bày**\n\nVì $m$ chia hết cho cả $a$ và $b$ nên $m\\in\\text{BC}(a;b)$, do đó A sai.\n\nMà $m$ là số nhỏ nhất khác 0 trong các bội chung đó nên $m=\\text{BCNN}(a;b)$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002916",
+  "loai": "tu_luan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ biết: $40\\vdots x$, $24\\vdots x$, $36\\vdots x$ và $1<x\\le 20$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x$ là ước chung của ba số; tìm ƯCLN rồi liệt kê các ước và lọc theo $1<x\\le 20$.\n\n**Bước 1.** Đọc điều kiện chia hết để biết $x$ là ước chung của 40, 24 và 36.\n\n**Bước 2.** Phân tích ba số ra thừa số nguyên tố để tìm ƯCLN rồi liệt kê ước chung.\n\n**Bước 3.** Chọn các ước chung thoả $1<x\\le 20$ và viết kết quả thành tập hợp.\n\n**Phần 2. Trình bày**\n\nVì $40\\vdots x$, $24\\vdots x$, $36\\vdots x$ nên $x\\in\\text{ƯC}(40;24;36)$.\n\n$40=2^3.5$; $24=2^3.3$; $36=2^2.3^2$\n\n$\\text{ƯCLN}(40;24;36)=2^2=4$\n\n$\\text{ƯC}(40;24;36)=\\text{Ư}(4)=\\{1;2;4\\}$\n\nVì $1<x\\le 20$ nên $x\\in\\{2;4\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002917",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ biết: $x\\vdots 28$, $x\\vdots 56$, $x\\vdots 70$ và $500<x<600$",
+  "dap_an": "560",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x$ chia hết cho cả ba số nên $x$ là bội chung; tìm BCNN rồi liệt kê bội trong khoảng đề cho.\n\n**Bước 1.** Đọc điều kiện chia hết để biết $x$ là bội chung của 28, 56, 70.\n\n**Bước 2.** Phân tích ba số ra thừa số nguyên tố để tìm BCNN, các bội chung là bội của BCNN.\n\n**Bước 3.** Liệt kê các bội đó rồi chọn số nằm trong khoảng $500<x<600$.\n\n**Phần 2. Trình bày**\n\nVì $x\\vdots 28$, $x\\vdots 56$, $x\\vdots 70$ nên $x\\in\\text{BC}(28;56;70)$.\n\n$28=2^2.7$; $56=2^3.7$; $70=2.5.7$\n\n$\\text{BCNN}(28;56;70)=2^3.5.7=280$\n\n$\\text{BC}(28;56;70)=\\text{B}(280)=\\{0;280;560;840;\\dots\\}$\n\nVì $500<x<600$ nên $x=560$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T106000000327",
+  "loai": "tu_luan",
+  "de": "Các khẳng định sau đúng hay sai?\na) $0\\notin\\mathbb{N}^*$.\nb) Mọi số tự nhiên khác 5 và chia hết cho 5 đều là hợp số.\nc) Nếu $a\\not\\vdots m$ và $b\\not\\vdots m$ thì $(a+b)\\not\\vdots m$.\nd) Diện tích hình thoi bằng tích độ dài hai đường chéo của hình thoi đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét **từng mệnh đề riêng**; mệnh đề sai thì chỉ ra được một ví dụ phản bác, mệnh đề đúng thì dựa được vào định nghĩa hoặc tính chất.\n\n**Bước 1.** Mệnh đề a): nhớ lại tập $\\mathbb{N}^*$ gồm những số tự nhiên nào rồi xem số 0 có thuộc tập đó không.\n\n**Bước 2.** Mệnh đề b): tìm thử một số tự nhiên khác 5, chia hết cho 5 mà không phải hợp số (nhớ hợp số là số lớn hơn 1 và có nhiều hơn hai ước).\n\n**Bước 3.** Mệnh đề c): hai số hạng cùng **không** chia hết cho $m$ thì chưa kết luận được gì về tổng, nên thử tìm hai số như vậy mà tổng lại chia hết cho $m$.\n\n**Bước 4.** Mệnh đề d): nhớ công thức tính diện tích hình thoi theo hai đường chéo rồi so với khẳng định đề cho.\n\n**Chú ý:** ở mệnh đề b) dễ chọn nhầm vì quên mất số 0 cũng là số tự nhiên chia hết cho 5; ở mệnh đề c) kí hiệu là $\\not\\vdots$ (không chia hết), đừng đọc nhầm thành $\\vdots$.\n\n**Phần 2. Trình bày**\n\na) Vì $\\mathbb{N}^*$ là tập hợp các số tự nhiên khác 0 nên $0\\notin\\mathbb{N}^*$. Khẳng định a) **đúng**.\n\nb) Số 0 là số tự nhiên khác 5 và chia hết cho 5 nhưng 0 không là hợp số. Khẳng định b) **sai**.\n\nc) Lấy $a=1$, $b=2$, $m=3$. Ta có $1\\not\\vdots 3$ và $2\\not\\vdots 3$ nhưng $1+2=3$ mà $3\\vdots 3$. Khẳng định c) **sai**.\n\nd) Diện tích hình thoi bằng nửa tích độ dài hai đường chéo, không phải bằng tích. Khẳng định d) **sai**.\n\nVậy: a) Đúng; b) Sai; c) Sai; d) Sai.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 6 năm 2025-2026 — THCS Trưng Vương (đề chính thức)"
+ },
+ {
+  "ma_cau": "T106000000429",
+  "loai": "tra_loi_ngan",
+  "de": "Các số được chọn ra từ 48 số tự nhiên từ 1 đến 48. Hỏi cần chọn ngẫu nhiên ít nhất bao nhiêu số để chắc chắn rằng có hai số mà có tổng bằng 30?",
+  "dap_an": "35",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm số lượng số **nhiều nhất** có thể chọn mà **chưa** có hai số nào có tổng bằng 30, rồi cộng thêm 1.\n\n**Bước 1.** Ghép các số thành cặp có tổng bằng 30: $1$ với $29$, $2$ với $28$, và cứ thế đến $14$ với $16$.\n\n**Bước 2.** Tìm các số không có số ghép: số 15 (vì $15+15$ cần hai số 15), số 30 và các số từ 31 đến 48 (số ghép sẽ không còn là số tự nhiên từ 1 đến 48).\n\n**Bước 3.** Tình huống xấu nhất: chọn hết các số không có số ghép và chỉ lấy một số trong mỗi cặp.\n\n**Bước 4.** Chọn nhiều hơn mức đó một số thì số các số nằm trong các cặp nhiều hơn số cặp, nên phải có hai số ở chung một cặp, tức có hai số tổng bằng 30.\n\n**Chú ý:** hai số phải khác nhau, nên số 15 không tự ghép được với chính nó.\n\n**Phần 2. Trình bày**\n\nCác cặp số có tổng bằng 30 là $(1;29)$, $(2;28)$, $\\dots$, $(14;16)$ nên có 14 cặp.\n\nCác số không thuộc cặp nào là $15$, $30$, $31$, $32$, $\\dots$, $48$, có $1+19=20$ số.\n\nNếu chọn cả 20 số này và mỗi cặp chọn một số thì được $20+14=34$ số mà chưa có hai số nào có tổng bằng 30. Do đó chọn 34 số thì chưa chắc chắn.\n\nNếu chọn 35 số thì trong đó có nhiều nhất 20 số không thuộc cặp nào, nên có ít nhất $35-20=15$ số thuộc 14 cặp trên.\n\nVì $15>14$ nên có hai số thuộc cùng một cặp, hai số đó có tổng bằng 30.\n\nVậy cần chọn ít nhất 35 số.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 6 năm 2025-2026 — THCS Nghĩa Tân, phường Nghĩa Đô (đề minh hoạ, đề số 3)"
+ },
+ {
+  "ma_cau": "T106000000456",
+  "loai": "tu_luan",
+  "de": "Bạn An viết các số tự nhiên liên tiếp từ 1 đến 30 lên bảng sau đó thực hiện trò chơi như sau: Mỗi lần xoá hai số $a$, $b$ bất kì trên bảng và viết một số mới bằng $a+b+2$ lên bảng. Việc làm này của An được thực hiện lặp lại liên tục, hỏi sau 29 bước số cuối cùng còn lại trên bảng là bao nhiêu? Tại sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** không theo dõi từng số cụ thể mà theo dõi **tổng các số trên bảng** sau mỗi lần thay đổi.\n\n**Bước 1.** Tính tổng các số trên bảng lúc đầu bằng cách tính tổng dãy số liên tiếp từ 1 đến 30.\n\n**Bước 2.** Xét một lần xoá $a$, $b$ rồi viết $a+b+2$: so sánh tổng trước và sau để biết tổng tăng thêm bao nhiêu.\n\n**Bước 3.** Tính tổng tăng thêm sau 29 bước và đếm xem sau 29 bước trên bảng còn lại mấy số.\n\n**Bước 4.** Số còn lại duy nhất chính là tổng các số trên bảng lúc đó, cộng lại để ra kết quả.\n\n**Phần 2. Trình bày**\n\nTổng các số trên bảng lúc đầu là:\n\n$1+2+3+\\dots+30=(30+1).30:2=465$\n\nMỗi lần thực hiện, hai số $a$ và $b$ (tổng bằng $a+b$) bị xoá và thay bằng số $a+b+2$ nên tổng các số trên bảng tăng thêm 2.\n\nSau 29 bước, tổng các số trên bảng tăng thêm:\n\n$29.2=58$\n\nMỗi bước làm bảng bớt đi 1 số nên sau 29 bước còn lại $30-29=1$ số, số đó bằng tổng các số trên bảng.\n\nSố cuối cùng còn lại trên bảng là:\n\n$465+58=523$",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 6 năm 2025-2026 — THCS Nghĩa Tân, phường Nghĩa Đô (đề minh hoạ số 4)"
+ },
+ {
+  "ma_cau": "T1060000005271",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ bên cho biết số cây xanh được trồng chăm sóc của hai khối 8 và 9 của Trường THCS Ban Mai. Từ biểu đồ hãy cho biết khối 8 trồng chăm sóc nhiều hơn khối 9 bao nhiêu cây",
+  "lua_chon": [
+   "20",
+   "5",
+   "10",
+   "15"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc chú giải để biết một biểu tượng ứng với bao nhiêu cây, rồi đếm biểu tượng ở mỗi hàng.\n\n**Bước 1.** Đọc chú giải dưới biểu đồ: biết hình cây đầy đủ và hình nửa cây mỗi hình ứng với bao nhiêu cây.\n\n**Bước 2.** Đếm số hình cây đầy đủ và số hình nửa cây ở hàng Khối 8, rồi tính tổng số cây của khối 8.\n\n**Bước 3.** Làm tương tự để tính tổng số cây của khối 9.\n\n**Bước 4.** Lấy số cây khối 8 trừ số cây khối 9 để biết khối 8 trồng nhiều hơn bao nhiêu cây.\n\n**Chú ý:** hình nửa cây chỉ ứng với một nửa của hình cây đầy đủ, đừng tính thành 20 cây.\n\n**Phần 2. Trình bày**\n\nĐọc hình: một hình cây đầy đủ là 20 cây, một nửa hình cây là 10 cây.\n\nKhối 8 có 4 hình cây đầy đủ và 1 nửa hình cây, số cây là $4 . 20+10=90$ (cây).\n\nKhối 9 có 4 hình cây đầy đủ, số cây là $4 . 20=80$ (cây).\n\nKhối 8 trồng nhiều hơn khối 9 số cây là $90-80=10$ (cây).\n\nChọn C.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 6 năm 2025-2026 — Ban Mai School, Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1060000005278",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép ở hình dưới đây biểu diễn số học sinh nam và số học sinh nữ của lớp 6A có sở thích chơi một số môn thể thao: bóng đá, bóng rổ và bơi. Biết rằng mỗi học sinh chỉ nêu một môn thể thao yêu thích nhất.\na) Nêu đối tượng thống kê và tiêu chí thống kê.\nb) Tính tổng số học sinh lớp 6A.\nc) Môn thể thao nào có nhiều học sinh thích chơi nhất? Tính tỉ số phần trăm số lượng học sinh thích chơi môn thể thao đó so với tổng số học sinh lớp 6A.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng số liệu từng cột, phân biệt đối tượng (được thống kê) với tiêu chí (đặc điểm đem ra đếm).\n\n**Bước 1.** Ý a: xác định đối tượng thống kê là cái được đem ra so sánh giữa các nhóm, và tiêu chí thống kê là số liệu đếm cho mỗi nhóm.\n\n**Bước 2.** Ý b: đọc số học sinh nam và nữ của từng môn rồi cộng tất cả lại; vì mỗi học sinh chỉ chọn một môn nên không đếm trùng.\n\n**Bước 3.** Ý c: cộng số học sinh nam và nữ của từng môn, so sánh ba tổng để tìm môn nhiều học sinh nhất.\n\n**Bước 4.** Ý c: lập tỉ số phần trăm bằng cách lấy số học sinh của môn đó chia cho tổng số học sinh rồi nhân với $100\\%$.\n\n**Chú ý:** phải cộng cả cột nam và cột nữ của cùng một môn; chỉ nhìn một cột cao nhất sẽ dễ nhầm.\n\n**Phần 2. Trình bày**\n\na) Đối tượng thống kê: các môn thể thao (bóng đá, bóng rổ, bơi).\n\nTiêu chí thống kê: số học sinh nam và số học sinh nữ của lớp 6A thích chơi mỗi môn.\n\nb) Đọc hình: nữ lần lượt là $9$, $4$, $5$ học sinh; nam lần lượt là $12$, $6$, $6$ học sinh.\n\nTổng số học sinh lớp 6A là:\n\n$9+12+4+6+5+6=42$ (học sinh).\n\nc) Số học sinh thích bóng đá là $9+12=21$ (học sinh).\n\nSố học sinh thích bóng rổ là $4+6=10$ (học sinh).\n\nSố học sinh thích bơi là $5+6=11$ (học sinh).\n\nVì $21>11>10$ nên môn bóng đá có nhiều học sinh thích chơi nhất.\n\nTỉ số phần trăm số học sinh thích bóng đá so với tổng số học sinh lớp 6A là:\n\n$\\dfrac{21 . 100}{42}\\%=50\\%$.\n\nVậy môn bóng đá có nhiều học sinh thích nhất, chiếm $50\\%$ số học sinh lớp 6A.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 6 năm 2025-2026 — Ban Mai School, Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1060000005279",
+  "loai": "tu_luan",
+  "de": "Nếu tung đồng xu 24 lần liên tiếp, có 10 xuất hiện mặt $S$ thì xác suất thực nghiệm xuất hiện mặt $S$ là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất thực nghiệm của một sự kiện bằng số lần sự kiện xảy ra chia cho tổng số lần thực hiện.\n\n**Bước 1.** Xác định sự kiện cần tính là xuất hiện mặt $S$ và số lần nó xảy ra.\n\n**Bước 2.** Xác định tổng số lần tung đồng xu.\n\n**Bước 3.** Lập tỉ số của hai số trên rồi rút gọn về phân số tối giản.\n\n**Phần 2. Trình bày**\n\nXác suất thực nghiệm xuất hiện mặt $S$ là:\n\n$\\dfrac{10}{24}=\\dfrac{5}{12}$.\n\nVậy xác suất thực nghiệm xuất hiện mặt $S$ là $\\dfrac{5}{12}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 6 năm 2025-2026 — Ban Mai School, Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1060000005280",
+  "loai": "tu_luan",
+  "de": "Nếu tung đồng xu 30 lần liên tiếp, có 6 xuất hiện mặt $S$ thì xác suất thực nghiệm xuất hiện mặt $N$ là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đồng xu chỉ có hai mặt, mỗi lần tung hoặc ra $S$ hoặc ra $N$, nên số lần ra $N$ bằng tổng số lần trừ số lần ra $S$.\n\n**Bước 1.** Tính số lần xuất hiện mặt $N$ từ tổng số lần tung và số lần ra mặt $S$.\n\n**Bước 2.** Lập tỉ số của số lần ra mặt $N$ với tổng số lần tung.\n\n**Bước 3.** Rút gọn tỉ số vừa lập về phân số tối giản.\n\n**Phần 2. Trình bày**\n\nSố lần xuất hiện mặt $N$ là $30-6=24$ (lần).\n\nXác suất thực nghiệm xuất hiện mặt $N$ là:\n\n$\\dfrac{24}{30}=\\dfrac{4}{5}$.\n\nVậy xác suất thực nghiệm xuất hiện mặt $N$ là $\\dfrac{4}{5}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 6 năm 2025-2026 — Ban Mai School, Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1060000005325",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí (nếu có thể): $42.(16-35)-35.(16-42)$",
+  "dap_an": "112",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai ngoặc đều tính được ngay nên tính trong ngoặc trước rồi nhân, trừ số nguyên.\n\n**Bước 1.** Tính các hiệu trong hai ngoặc, hiệu nào số trừ lớn hơn thì cho số âm.\n\n**Bước 2.** Nhân các số nguyên, tích của hai số khác dấu là số âm, tích của hai số cùng dấu là số dương.\n\n**Bước 3.** Trừ hai tích vừa tìm bằng cách cộng với số đối của số trừ.\n\n**Chú ý:** trừ đi một số âm thì cộng với số đối của nó, ví dụ $a-(-b)=a+b$.\n\n**Phần 2. Trình bày**\n\n$42.(16-35)-35.(16-42)$\n\n$=42.(-19)-35.(-26)$\n\n$=-798-(-910)$\n\n$=-798+910$\n\n$=112$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005326",
+  "loai": "tu_luan",
+  "de": "Tính hợp lí (nếu có thể): $7^3.98-7^3.46-52.143$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút luỹ thừa $7^3$ ở hai tích đầu, kết quả hiện ra thừa số $52$ chung với tích cuối.\n\n**Bước 1.** Hai tích đầu cùng có thừa số $7^3$ nên rút luỹ thừa này ra ngoài và tính hiệu trong ngoặc.\n\n**Bước 2.** Tính $7^3$ ra số, khi đó số $52$ trùng với thừa số của tích cuối.\n\n**Bước 3.** Rút thừa số chung $52$, tính ngoặc ra số tròn trăm rồi nhân.\n\n**Chú ý:** rút cả luỹ thừa $7^3$ ra ngoài rồi mới tính nó ra số.\n\n**Phần 2. Trình bày**\n\n$7^3.98-7^3.46-52.143$\n\n$=7^3.(98-46)-52.143$\n\n$=343.52-52.143$\n\n$=52.(343-143)$\n\n$=52.200$\n\n$=10400$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005328",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí (nếu có thể): $512:2^3+512:2^5+360:3$",
+  "dap_an": "200",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính các luỹ thừa ra số trước, sau đó thực hiện các phép chia rồi cộng.\n\n**Bước 1.** Tính giá trị hai luỹ thừa $2^3$ và $2^5$ rồi thay vào biểu thức.\n\n**Bước 2.** Thực hiện các phép chia từ trái sang phải, các phép chia đều chia hết.\n\n**Bước 3.** Cộng các thương với nhau theo thứ tự từ trái sang phải.\n\n**Chú ý:** phép chia và phép cộng khác cấp nên chia trước, cộng sau.\n\n**Phần 2. Trình bày**\n\n$512:2^3+512:2^5+360:3$\n\n$=512:8+512:32+360:3$\n\n$=64+16+120$\n\n$=200$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005339",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $210:[16+3.(6+3.2^2)]+(-2027)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính từ ngoặc tròn ra ngoặc vuông, làm luỹ thừa, nhân rồi cộng, chia xong mới cộng với số âm.\n\n**Bước 1.** Trong ngoặc tròn tính luỹ thừa $2^2$, nhân với $3$ rồi cộng với $6$.\n\n**Bước 2.** Trong ngoặc vuông nhân $3$ với kết quả ngoặc tròn rồi cộng với $16$.\n\n**Bước 3.** Chia $210$ cho kết quả ngoặc vuông.\n\n**Bước 4.** Cộng thương với số $-2027$ theo quy tắc cộng hai số khác dấu.\n\n**Chú ý:** số hạng cuối $(-2027)$ là số âm nên phải dùng quy tắc cộng hai số khác dấu.\n\n**Phần 2. Trình bày**\n\n$210:[16+3.(6+3.2^2)]+(-2027)$\n\n$=210:[16+3.(6+3.4)]+(-2027)$\n\n$=210:[16+3.(6+12)]+(-2027)$\n\n$=210:[16+3.18]+(-2027)$\n\n$=210:[16+54]+(-2027)$\n\n$=210:70+(-2027)$\n\n$=3+(-2027)$\n\n$=-2024$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005340",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $400:\\{5.[360-(290+2.5^2)]\\}$",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính lần lượt ngoặc tròn, ngoặc vuông, ngoặc nhọn rồi cuối cùng thực hiện phép chia.\n\n**Bước 1.** Trong ngoặc tròn tính luỹ thừa $5^2$, nhân với $2$ rồi cộng với $290$.\n\n**Bước 2.** Trừ kết quả ngoặc tròn khỏi $360$ để được giá trị ngoặc vuông.\n\n**Bước 3.** Nhân ngoặc vuông với $5$ để hoàn thành ngoặc nhọn rồi chia $400$ cho kết quả.\n\n**Chú ý:** biểu thức chỉ có số tự nhiên, cứ làm ngoặc trong cùng trước.\n\n**Phần 2. Trình bày**\n\n$400:\\{5.[360-(290+2.5^2)]\\}$\n\n$=400:\\{5.[360-(290+2.25)]\\}$\n\n$=400:\\{5.[360-(290+50)]\\}$\n\n$=400:\\{5.[360-340]\\}$\n\n$=400:\\{5.20\\}$\n\n$=400:100$\n\n$=4$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005341",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $5.2^3+7^{11}:7^9-(-2026)^0.1^{2027}$",
+  "dap_an": "88",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm luỹ thừa trước, chia hai luỹ thừa cùng cơ số bằng cách trừ số mũ, rồi nhân và cộng trừ.\n\n**Bước 1.** Tính $2^3$ và gộp $7^{11}:7^9$ bằng cách giữ cơ số và trừ hai số mũ.\n\n**Bước 2.** Nhớ luỹ thừa số mũ $0$ của số khác $0$ bằng $1$ và $1$ mũ bao nhiêu cũng bằng $1$.\n\n**Bước 3.** Thực hiện các phép nhân rồi cộng trừ từ trái sang phải.\n\n**Chú ý:** $(-2026)^0$ và $1^{2027}$ đều bằng $1$ nên tích của chúng bằng $1$.\n\n**Phần 2. Trình bày**\n\n$5.2^3+7^{11}:7^9-(-2026)^0.1^{2027}$\n\n$=5.8+7^2-1.1$\n\n$=40+49-1$\n\n$=88$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005342",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $2^2.2^3-3^5:[(-1)^{2026}+8]+95$",
+  "dap_an": "100",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai luỹ thừa cùng cơ số bằng cách cộng số mũ, tính ngoặc vuông rồi chia, cộng trừ sau.\n\n**Bước 1.** Gộp $2^2.2^3$ bằng cách giữ cơ số $2$ và cộng hai số mũ lại với nhau.\n\n**Bước 2.** Xác định dấu của $(-1)^{2026}$ theo số mũ chẵn rồi tính ngoặc vuông.\n\n**Bước 3.** Tính $3^5$ rồi chia cho kết quả ngoặc vuông.\n\n**Bước 4.** Thực hiện các phép trừ và cộng từ trái sang phải.\n\n**Chú ý:** luỹ thừa của $-1$ với số mũ chẵn bằng $1$.\n\n**Phần 2. Trình bày**\n\n$2^2.2^3-3^5:[(-1)^{2026}+8]+95$\n\n$=2^5-3^5:[1+8]+95$\n\n$=32-243:9+95$\n\n$=32-27+95$\n\n$=5+95$\n\n$=100$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005343",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $(3^{2026}+24.3^{2027}):3^{2026}-(-1)^{2027}$",
+  "dap_an": "74",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $3^{2027}=3^{2026}.3$ để rút $3^{2026}$ ra ngoài ngoặc rồi chia, không tính luỹ thừa lớn.\n\n**Bước 1.** Tách $3^{2027}$ thành tích của $3^{2026}$ với $3$ bằng quy tắc nhân hai luỹ thừa cùng cơ số.\n\n**Bước 2.** Rút $3^{2026}$ ra ngoài làm thừa số chung rồi chia cho chính $3^{2026}$.\n\n**Bước 3.** Xác định dấu của $(-1)^{2027}$ theo số mũ lẻ rồi thực hiện phép trừ cuối cùng.\n\n**Chú ý:** không tính từng luỹ thừa lớn, hãy rút thừa số chung.\n\n**Phần 2. Trình bày**\n\n$(3^{2026}+24.3^{2027}):3^{2026}-(-1)^{2027}$\n\n$=(3^{2026}+24.3.3^{2026}):3^{2026}-(-1)$\n\n$=[3^{2026}.(1+72)]:3^{2026}+1$\n\n$=[3^{2026}.73]:3^{2026}+1$\n\n$=73+1$\n\n$=74$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005349",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-1)+(-3)+\\dots+(-199)+(-201)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dãy cách đều có số số hạng lẻ nên ghép số đầu với số cuối, các cặp cùng tổng và còn một số ở giữa.\n\n**Bước 1.** Bỏ dấu rồi đếm số số hạng của dãy cách đều, nhận ra số số hạng là số lẻ.\n\n**Bước 2.** Ghép số đầu với số cuối, số thứ hai với số thứ hai từ cuối, các cặp có tổng bằng nhau.\n\n**Bước 3.** Tìm số hạng đứng giữa không có cặp rồi cộng riêng vào kết quả.\n\n**Chú ý:** phải đếm đúng số cặp và nhớ cộng thêm số hạng ở giữa.\n\n**Phần 2. Trình bày**\n\nBỏ dấu, các số hạng là $1; 3; 5; \\dots; 201$ cách đều nhau $2$ đơn vị nên có $(201-1):2+1=101$ số hạng.\n\nGhép được $50$ cặp và còn số hạng ở giữa là $-101$.\n\n$(-1)+(-3)+\\dots+(-199)+(-201)$\n\n$=[(-1)+(-201)]+[(-3)+(-199)]+\\dots+[(-99)+(-103)]+(-101)$\n\n$=50.(-202)+(-101)$\n\n$=-10100+(-101)$\n\n$=-10201$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005350",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-2)+(-4)+(-6)+\\dots+(-98)+(-100)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép số đầu với số cuối của dãy cách đều, mỗi cặp có cùng tổng nên nhân số cặp với tổng một cặp.\n\n**Bước 1.** Bỏ dấu rồi đếm số số hạng của dãy cách đều.\n\n**Bước 2.** Số số hạng chẵn nên ghép số đầu với số cuối, số thứ hai với số thứ hai từ cuối.\n\n**Bước 3.** Tính tổng một cặp rồi nhân với số cặp để ra kết quả.\n\n**Phần 2. Trình bày**\n\nBỏ dấu, các số hạng là $2; 4; 6; \\dots; 100$ cách đều nhau $2$ đơn vị nên có $(100-2):2+1=50$ số hạng, ghép được $25$ cặp.\n\n$(-2)+(-4)+(-6)+\\dots+(-98)+(-100)$\n\n$=[(-2)+(-100)]+[(-4)+(-98)]+\\dots+[(-50)+(-52)]$\n\n$=25.(-102)$\n\n$=-2550$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005351",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-5-10-15-\\dots-195-200$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép số đầu với số cuối của dãy cách đều, mỗi cặp có tổng bằng nhau rồi nhân với số cặp.\n\n**Bước 1.** Bỏ dấu và đếm số số hạng theo khoảng cách giữa hai số liên tiếp.\n\n**Bước 2.** Số số hạng chẵn nên ghép số đầu với số cuối, các cặp có tổng bằng nhau.\n\n**Bước 3.** Nhân tổng một cặp với số cặp, nhớ kết quả mang dấu âm.\n\n**Phần 2. Trình bày**\n\nBỏ dấu, các số hạng là $5; 10; 15; \\dots; 200$ cách đều nhau $5$ đơn vị nên có $(200-5):5+1=40$ số hạng, ghép được $20$ cặp.\n\n$-5-10-15-\\dots-195-200$\n\n$=[(-5)+(-200)]+[(-10)+(-195)]+\\dots+[(-100)+(-105)]$\n\n$=20.(-205)$\n\n$=-4100$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005352",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-1-4-7-\\dots-97-100$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép số đầu với số cuối của dãy cách đều ba đơn vị, các cặp có tổng bằng nhau.\n\n**Bước 1.** Bỏ dấu và đếm số số hạng, khoảng cách giữa hai số liên tiếp là $3$ đơn vị.\n\n**Bước 2.** Số số hạng chẵn nên ghép số đầu với số cuối và các cặp tiếp theo từ hai đầu vào.\n\n**Bước 3.** Nhân tổng một cặp với số cặp rồi ghi kết quả mang dấu âm.\n\n**Phần 2. Trình bày**\n\nBỏ dấu, các số hạng là $1; 4; 7; \\dots; 100$ cách đều nhau $3$ đơn vị nên có $(100-1):3+1=34$ số hạng, ghép được $17$ cặp.\n\n$-1-4-7-\\dots-97-100$\n\n$=[(-1)+(-100)]+[(-4)+(-97)]+\\dots+[(-49)+(-52)]$\n\n$=17.(-101)$\n\n$=-1717$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005354",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $3^{100}-3^{99}-3^{98}-\\dots-3^2-3-1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gom các số hạng bị trừ thành một tổng các luỹ thừa cùng cơ số, nhân tổng với cơ số rồi trừ để triệt tiêu.\n\n**Bước 1.** Đặt $B$ là tổng $1+3+3^2+\\dots+3^{99}$ rồi viết biểu thức cần tính theo $B$.\n\n**Bước 2.** Nhân hai vế của $B$ với cơ số $3$ để các số hạng giữa trùng với số hạng của $B$.\n\n**Bước 3.** Lấy $3B$ trừ $B$ để các luỹ thừa ở giữa triệt tiêu, từ đó tìm $B$.\n\n**Bước 4.** Thay $B$ vào biểu thức ban đầu, nhân hai vế với $2$ để tránh phép chia dở.\n\n**Phần 2. Trình bày**\n\nĐặt $B=1+3+3^2+\\dots+3^{99}$.\n\nKhi đó biểu thức cần tính là $A=3^{100}-B$.\n\n$3B=3+3^2+3^3+\\dots+3^{100}$\n\n$3B-B=3^{100}-1$\n\n$2B=3^{100}-1$\n\n$2A=2.3^{100}-2B$\n\n$=2.3^{100}-(3^{100}-1)$\n\n$=3^{100}+1$\n\nSuy ra $A=(3^{100}+1):2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005368",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $x-(36-x)=-48-12+112$",
+  "dap_an": "44",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính vế phải, bỏ ngoặc có dấu trừ đứng trước ở vế trái rồi gộp các số hạng chứa $x$.\n\n**Bước 1.** Tính vế phải bằng cách cộng trừ các số nguyên từ trái sang phải.\n\n**Bước 2.** Bỏ ngoặc có dấu trừ đứng trước nên đổi dấu mọi số hạng trong ngoặc rồi gộp các số hạng chứa $x$.\n\n**Bước 3.** Tìm $2x$ là số bị trừ, sau đó tìm thừa số $x$ bằng phép chia.\n\n**Chú ý:** $x+x=2x$ nên vế trái có dạng $2x-36$.\n\n**Phần 2. Trình bày**\n\n$x-(36-x)=-48-12+112$\n\n$x-36+x=52$\n\n$2x-36=52$\n\n$2x=52+36$\n\n$2x=88$\n\n$x=88:2$\n\n$x=44$\n\nVậy $x=44$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005369",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $145-x+23=58-(-x+10)$",
+  "dap_an": "60",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn mỗi vế thành dạng một số cộng hoặc trừ $x$, rồi cộng hai vế với cùng một số để dồn $x$ về một phía.\n\n**Bước 1.** Thu gọn vế trái bằng cách cộng hai số hạng đã biết.\n\n**Bước 2.** Bỏ ngoặc có dấu trừ đứng trước ở vế phải bằng cách đổi dấu mọi số hạng trong ngoặc rồi cộng trừ các số.\n\n**Bước 3.** Cộng cả hai vế với $x$ để chỉ còn một vế chứa $x$.\n\n**Bước 4.** Tìm số hạng $2x$ rồi tìm $x$ bằng phép chia.\n\n**Chú ý:** cộng hai vế với cùng một số thì đẳng thức vẫn đúng.\n\n**Phần 2. Trình bày**\n\n$145-x+23=58-(-x+10)$\n\n$168-x=58+x-10$\n\n$168-x=48+x$\n\nCộng cả hai vế với $x$ ta được $168=48+2x$.\n\n$2x=168-48$\n\n$2x=120$\n\n$x=120:2$\n\n$x=60$\n\nVậy $x=60$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005375",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $20.4^x-4^{x+2}=256$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $4^{x+2}$ thành tích hai luỹ thừa cùng cơ số để rút $4^x$ làm thừa số chung.\n\n**Bước 1.** Viết $4^{x+2}$ thành $4^x.4^2$ bằng quy tắc nhân hai luỹ thừa cùng cơ số.\n\n**Bước 2.** Rút $4^x$ làm thừa số chung rồi tính trong ngoặc.\n\n**Bước 3.** Tìm $4^x$ bằng cách lấy tích chia cho thừa số đã biết rồi viết thành luỹ thừa cơ số $4$.\n\n**Bước 4.** Cho hai số mũ bằng nhau để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$20.4^x-4^{x+2}=256$\n\n$20.4^x-4^x.4^2=256$\n\n$20.4^x-4^x.16=256$\n\n$4^x.(20-16)=256$\n\n$4^x.4=256$\n\n$4^x=256:4$\n\n$4^x=64$\n\n$4^x=4^3$\n\n$x=3$\n\nVậy $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005376",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $3.5^{x+1}+5^x=400$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $5^{x+1}=5^x.5$ để cả hai số hạng cùng chứa $5^x$, rồi rút làm thừa số chung.\n\n**Bước 1.** Viết $5^{x+1}$ thành tích của $5^x$ với $5$ rồi nhân với hệ số $3$.\n\n**Bước 2.** Coi $5^x=5^x.1$ rồi rút $5^x$ làm thừa số chung và tính trong ngoặc.\n\n**Bước 3.** Tìm $5^x$ bằng cách lấy tích chia cho thừa số đã biết rồi viết thành luỹ thừa cơ số $5$.\n\n**Bước 4.** Cho hai số mũ bằng nhau để tìm $x$.\n\n**Chú ý:** nhớ $5^x$ khi rút thừa số chung còn lại số $1$ trong ngoặc.\n\n**Phần 2. Trình bày**\n\n$3.5^{x+1}+5^x=400$\n\n$3.5^x.5+5^x=400$\n\n$15.5^x+1.5^x=400$\n\n$5^x.(15+1)=400$\n\n$5^x.16=400$\n\n$5^x=400:16$\n\n$5^x=25$\n\n$5^x=5^2$\n\n$x=2$\n\nVậy $x=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005377",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $3^{x-1}+3^x-3^{x+1}=-45$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa cả ba luỹ thừa về cùng thừa số $3^{x-1}$ rồi rút thừa số chung, hệ số trong ngoặc là số âm.\n\n**Bước 1.** Chọn luỹ thừa có số mũ nhỏ nhất là $3^{x-1}$ làm thừa số chung.\n\n**Bước 2.** Tách $3^x$ và $3^{x+1}$ thành tích của $3^{x-1}$ với luỹ thừa của $3$ bằng quy tắc nhân luỹ thừa cùng cơ số.\n\n**Bước 3.** Rút $3^{x-1}$ ra ngoài, tính trong ngoặc rồi tìm $3^{x-1}$ bằng phép chia hai số âm.\n\n**Bước 4.** Viết kết quả thành luỹ thừa cơ số $3$ để tìm $x$.\n\n**Chú ý:** số mũ $x-1$ phải là số tự nhiên nên $x$ không nhỏ hơn $1$.\n\n**Phần 2. Trình bày**\n\n$3^{x-1}+3^x-3^{x+1}=-45$\n\n$3^{x-1}+3^{x-1}.3-3^{x-1}.9=-45$\n\n$3^{x-1}.(1+3-9)=-45$\n\n$3^{x-1}.(-5)=-45$\n\n$3^{x-1}=(-45):(-5)$\n\n$3^{x-1}=9$\n\n$3^{x-1}=3^2$\n\n$x-1=2$\n\n$x=2+1$\n\n$x=3$\n\nVậy $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005391",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $x$, biết: $x$ chia cho 12; 16; 18 đều dư 4 và $x<300$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia cho mỗi số đều dư 4 thì bớt 4 đi sẽ được số chia hết cho cả ba số, tức là một bội chung.\n\n**Bước 1.** Từ điều kiện đều dư 4, suy ra $x-4$ chia hết cho từng số chia.\n\n**Bước 2.** Phân tích các số chia ra thừa số nguyên tố để tìm $\\text{BCNN}$ rồi lập $\\text{BC}$.\n\n**Bước 3.** Đổi khoảng giới hạn của $x$ thành khoảng giới hạn của $x-4$.\n\n**Bước 4.** Chọn các bội chung trong khoảng, rồi tính ngược lại để được các giá trị $x$.\n\n**Chú ý:** số 0 cũng là bội chung; kết luận phải trả lời theo $x$, không phải theo $x-4$.\n\n**Phần 2. Trình bày**\n\nVì $x$ chia cho 12; 16; 18 đều dư 4 nên $x-4\\vdots 12$; $x-4\\vdots 16$; $x-4\\vdots 18$.\n\nSuy ra $x-4\\in\\text{BC}(12;16;18)$.\n\n$12=2^2.3$\n\n$16=2^4$\n\n$18=2.3^2$\n\n$\\text{BCNN}(12;16;18)=2^4.3^2=144$\n\n$\\text{BC}(12;16;18)=\\text{B}(144)=\\{0;144;288;432;\\dots\\}$\n\nVì $x<300$ nên $x-4<296$, suy ra $x-4\\in\\{0;144;288\\}$.\n\nDo đó $x\\in\\{4;148;292\\}$.\n\nVới $x=4$ thì $4=12.0+4=16.0+4=18.0+4$ nên $x=4$ cũng thỏa mãn.\n\nVậy $x\\in\\{4;148;292\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005392",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $x$, biết: $x$ chia cho 10 dư 6, chia cho 12 dư 8, chia cho 15 dư 11 và $400<x<500$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số dư khác nhau nhưng phần còn thiếu để chia hết đều bằng nhau, nên thêm phần thiếu vào $x$ sẽ được một bội chung.\n\n**Bước 1.** Tính phần còn thiếu ở mỗi phép chia bằng số chia trừ số dư và nhận ra chúng bằng nhau.\n\n**Bước 2.** Suy ra tổng của $x$ với phần thiếu đó chia hết cho cả ba số chia.\n\n**Bước 3.** Tìm $\\text{BCNN}$ rồi lập $\\text{BC}$, đổi khoảng giới hạn của $x$ thành khoảng giới hạn của tổng đó.\n\n**Bước 4.** Chọn các bội chung trong khoảng rồi tính ngược lại để có $x$.\n\n**Chú ý:** nhớ trừ lại phần thiếu khi kết luận giá trị của $x$.\n\n**Phần 2. Trình bày**\n\nVì $x$ chia cho 10 dư 6 nên $x+4\\vdots 10$.\n\nVì $x$ chia cho 12 dư 8 nên $x+4\\vdots 12$.\n\nVì $x$ chia cho 15 dư 11 nên $x+4\\vdots 15$.\n\nSuy ra $x+4\\in\\text{BC}(10;12;15)$.\n\n$10=2.5$\n\n$12=2^2.3$\n\n$15=3.5$\n\n$\\text{BCNN}(10;12;15)=2^2.3.5=60$\n\n$\\text{BC}(10;12;15)=\\text{B}(60)=\\{0;60;\\dots;420;480;540;\\dots\\}$\n\nVì $400<x<500$ nên $404<x+4<504$, suy ra $x+4\\in\\{420;480\\}$.\n\nDo đó $x\\in\\{416;476\\}$.\n\nVậy $x\\in\\{416;476\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005400",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $(x+5)\\vdots(3x+1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hệ số của $x$ ở số bị chia nhỏ hơn ở số chia nên nhân số bị chia lên trước để hệ số bằng nhau, rồi lấy hiệu và nhớ thử lại.\n\n**Bước 1.** Nhân số bị chia với một số thích hợp để hệ số của $x$ bằng hệ số của $x$ ở số chia, điều kiện chia hết vẫn giữ nguyên.\n\n**Bước 2.** Lấy tích vừa nhân trừ đi số chia để chỉ còn một số nguyên cố định.\n\n**Bước 3.** Suy ra $3x+1$ là ước của số đó, xét từng ước và loại các giá trị $x$ không nguyên.\n\n**Bước 4.** Vì đã nhân thêm, thử lại từng giá trị $x$ còn lại vào đề bài rồi mới kết luận.\n\n**Chú ý:** số $0$ chia hết cho mọi số khác $0$, nên trường hợp số bị chia bằng $0$ vẫn thỏa mãn.\n\n**Phần 2. Trình bày**\n\nVì $(x+5)\\vdots(3x+1)$ nên $3(x+5)=3x+15$ cũng chia hết cho $(3x+1)$.\n\nVì $(3x+1)\\vdots(3x+1)$ nên hiệu $(3x+15)-(3x+1)=14$ chia hết cho $(3x+1)$.\n\nSuy ra $3x+1\\in\\text{Ư}(14)=\\{-14;-7;-2;-1;1;2;7;14\\}$.\n\n$3x+1=-14$ thì $3x=-15$ nên $x=-5$\n\n$3x+1=-7$ thì $3x=-8$: không có số nguyên $x$, loại\n\n$3x+1=-2$ thì $3x=-3$ nên $x=-1$\n\n$3x+1=-1$ thì $3x=-2$: không có số nguyên $x$, loại\n\n$3x+1=1$ thì $3x=0$ nên $x=0$\n\n$3x+1=2$ thì $3x=1$: không có số nguyên $x$, loại\n\n$3x+1=7$ thì $3x=6$ nên $x=2$\n\n$3x+1=14$ thì $3x=13$: không có số nguyên $x$, loại\n\nThử lại: $x=-5$ thì $x+5=0$ và $0\\vdots(-14)$.\n\nThử lại: $x=-1$ thì $x+5=4$, $3x+1=-2$ và $4\\vdots(-2)$.\n\nThử lại: $x=0$ thì $x+5=5$, $3x+1=1$ và $5\\vdots 1$.\n\nThử lại: $x=2$ thì $x+5=7$, $3x+1=7$ và $7\\vdots 7$.\n\nVậy $x\\in\\{-5;-1;0;2\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005401",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $2x+1$ là ước của $3x+9$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $2x+1$ là ước của $3x+9$ nghĩa là $(3x+9)\\vdots(2x+1)$; nhân số bị chia lên để hệ số của $x$ bằng bội của hệ số ở số chia rồi lấy hiệu, cuối cùng thử lại.\n\n**Bước 1.** Đổi \"là ước của\" thành điều kiện chia hết $(3x+9)\\vdots(2x+1)$.\n\n**Bước 2.** Nhân số bị chia với một số thích hợp rồi trừ đi một bội của số chia để mất $x$ và chỉ còn một số nguyên.\n\n**Bước 3.** Suy ra $2x+1$ là ước của số đó, xét từng ước và tìm $x$.\n\n**Bước 4.** Vì đã nhân thêm, thử lại từng giá trị $x$ vào đề bài rồi mới kết luận.\n\n**Chú ý:** $2x+1$ là số lẻ nên không cần xét ước chẵn, nhưng vẫn phải lấy cả ước âm.\n\n**Phần 2. Trình bày**\n\nVì $(3x+9)\\vdots(2x+1)$ nên $2(3x+9)=6x+18$ cũng chia hết cho $(2x+1)$.\n\nTa có $3(2x+1)=6x+3\\vdots(2x+1)$.\n\nSuy ra hiệu $(6x+18)-(6x+3)=15$ chia hết cho $(2x+1)$.\n\nDo đó $2x+1\\in\\text{Ư}(15)=\\{-15;-5;-3;-1;1;3;5;15\\}$.\n\n$2x+1=-15$ thì $2x=-16$ nên $x=-8$\n\n$2x+1=-5$ thì $2x=-6$ nên $x=-3$\n\n$2x+1=-3$ thì $2x=-4$ nên $x=-2$\n\n$2x+1=-1$ thì $2x=-2$ nên $x=-1$\n\n$2x+1=1$ thì $2x=0$ nên $x=0$\n\n$2x+1=3$ thì $2x=2$ nên $x=1$\n\n$2x+1=5$ thì $2x=4$ nên $x=2$\n\n$2x+1=15$ thì $2x=14$ nên $x=7$\n\nThử lại: $x=-8$ thì $3x+9=-15$, $2x+1=-15$ và $(-15)\\vdots(-15)$.\n\nThử lại: $x=-3$ thì $3x+9=0$ và $0\\vdots(-5)$.\n\nThử lại: $x=-2$ thì $3x+9=3$, $2x+1=-3$ và $3\\vdots(-3)$.\n\nThử lại: $x=-1$ thì $3x+9=6$, $2x+1=-1$ và $6\\vdots(-1)$.\n\nThử lại: $x=0$ thì $3x+9=9$, $2x+1=1$ và $9\\vdots 1$.\n\nThử lại: $x=1$ thì $3x+9=12$, $2x+1=3$ và $12\\vdots 3$.\n\nThử lại: $x=2$ thì $3x+9=15$, $2x+1=5$ và $15\\vdots 5$.\n\nThử lại: $x=7$ thì $3x+9=30$, $2x+1=15$ và $30\\vdots 15$.\n\nVậy $x\\in\\{-8;-3;-2;-1;0;1;2;7\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005402",
+  "loai": "tra_loi_ngan",
+  "de": "Trong một chuyến tham quan khu du lịch sinh thái, một trường học tổ chức cho học sinh tham gia hoạt động khám phá thiên nhiên. Khi xếp hàng 18, hàng 24 hoặc hàng 30 thì đều thừa 6 học sinh. Tính số học sinh tham gia chuyến tham quan, biết số học sinh trong khoảng từ 1000 đến 1200.",
+  "dap_an": "1086",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xếp hàng nào cũng thừa 6 học sinh thì bớt 6 học sinh đi sẽ xếp vừa đủ mọi hàng, nên số còn lại là một bội chung.\n\n**Bước 1.** Gọi ẩn là số học sinh và đặt điều kiện theo khoảng giới hạn của đề.\n\n**Bước 2.** Bớt số học sinh thừa để đưa về điều kiện chia hết cho cả ba số hàng, tức là bội chung.\n\n**Bước 3.** Tìm $\\text{BCNN}$ bằng cách phân tích ra thừa số nguyên tố rồi lập $\\text{BC}$.\n\n**Bước 4.** Đổi khoảng giới hạn cho số đã bớt, chọn bội chung trong khoảng rồi cộng lại số thừa.\n\n**Chú ý:** kết luận phải trả lời số học sinh, không phải số đã bớt đi 6.\n\n**Phần 2. Trình bày**\n\nGọi số học sinh tham gia chuyến tham quan là $x$ (học sinh) ($x\\in\\mathbb{N}^*$, $1000\\le x\\le 1200$).\n\nVì khi xếp hàng 18, 24, 30 đều thừa 6 học sinh nên $x-6\\vdots 18$; $x-6\\vdots 24$; $x-6\\vdots 30$.\n\nSuy ra $x-6\\in\\text{BC}(18,24,30)$.\n\n$18=2.3^2$\n\n$24=2^3.3$\n\n$30=2.3.5$\n\n$\\text{BCNN}(18,24,30)=2^3.3^2.5=360$\n\n$\\text{BC}(18,24,30)=\\text{B}(360)=\\{0;360;720;1080;1440;\\dots\\}$\n\nVì $1000\\le x\\le 1200$ nên $994\\le x-6\\le 1194$, suy ra $x-6=1080$.\n\nDo đó $x=1080+6=1086$.\n\nVậy số học sinh tham gia chuyến tham quan là 1086 học sinh.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005403",
+  "loai": "tra_loi_ngan",
+  "de": "Để phủ xanh khuôn viên trường học, học sinh khối 6 được giao chăm sóc một số cây xanh. Số cây cần chăm sóc trong khoảng từ 300 đến 400 cây. Biết rằng nếu chia đều số cây cho các nhóm gồm 5, 8 hoặc 12 học sinh phụ trách thì mỗi cách chia đều thiếu 1 cây để đủ số lượng. Tính số cây xanh cần chăm sóc.",
+  "dap_an": "359",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi cách chia đều thiếu 1 cây nên thêm 1 cây vào thì chia đều được cho cả ba loại nhóm, tức là được một bội chung.\n\n**Bước 1.** Gọi ẩn là số cây và đặt điều kiện theo khoảng giới hạn của đề.\n\n**Bước 2.** Thêm số cây còn thiếu để đưa về điều kiện chia hết cho 5, 8 và 12.\n\n**Bước 3.** Tìm $\\text{BCNN}$ bằng cách phân tích ra thừa số nguyên tố rồi lập $\\text{BC}$.\n\n**Bước 4.** Đổi khoảng giới hạn cho số đã thêm, chọn bội chung trong khoảng rồi trừ lại số thêm vào.\n\n**Chú ý:** kết luận phải trả lời số cây, không phải số đã thêm 1.\n\n**Phần 2. Trình bày**\n\nGọi số cây xanh cần chăm sóc là $x$ (cây) ($x\\in\\mathbb{N}^*$, $300\\le x\\le 400$).\n\nVì chia đều cho các nhóm 5, 8, 12 học sinh đều thiếu 1 cây nên $x+1\\vdots 5$; $x+1\\vdots 8$; $x+1\\vdots 12$.\n\nSuy ra $x+1\\in\\text{BC}(5,8,12)$.\n\n$5=5$\n\n$8=2^3$\n\n$12=2^2.3$\n\n$\\text{BCNN}(5,8,12)=2^3.3.5=120$\n\n$\\text{BC}(5,8,12)=\\text{B}(120)=\\{0;120;240;360;480;\\dots\\}$\n\nVì $300\\le x\\le 400$ nên $301\\le x+1\\le 401$, suy ra $x+1=360$.\n\nDo đó $x=360-1=359$.\n\nVậy số cây xanh cần chăm sóc là 359 cây.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005404",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội tình nguyện tham gia trồng cây gây rừng tại một khu đồi trọc. Khi chia thành các nhóm 20 người, 25 người hoặc 30 người thì đều dư 15 người; nhưng khi chia thành các nhóm 41 người thì vừa đủ. Tính số người của đội tình nguyện, biết số người chưa đến 1000.",
+  "dap_an": "615",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai điều kiện cùng lúc: bớt 15 người thì chia hết cho 20, 25, 30 nên là bội chung; và số người chia hết cho 41.\n\n**Bước 1.** Gọi ẩn là số người và đặt điều kiện theo giới hạn của đề.\n\n**Bước 2.** Từ ba cách chia đều dư 15, bớt 15 để đưa về bội chung rồi tìm $\\text{BCNN}$ và lập $\\text{BC}$.\n\n**Bước 3.** Đổi giới hạn cho số đã bớt, liệt kê các bội chung trong khoảng rồi cộng lại 15 để có các giá trị có thể của số người.\n\n**Bước 4.** Dùng điều kiện chia thành các nhóm 41 người vừa đủ để chọn đúng một giá trị.\n\n**Chú ý:** phải kiểm tra điều kiện chia hết cho 41 với từng giá trị vừa liệt kê.\n\n**Phần 2. Trình bày**\n\nGọi số người của đội tình nguyện là $x$ (người) ($x\\in\\mathbb{N}^*$, $x<1000$).\n\nVì chia thành các nhóm 20, 25, 30 người đều dư 15 người nên $x-15\\vdots 20$; $x-15\\vdots 25$; $x-15\\vdots 30$.\n\nSuy ra $x-15\\in\\text{BC}(20,25,30)$.\n\n$20=2^2.5$\n\n$25=5^2$\n\n$30=2.3.5$\n\n$\\text{BCNN}(20,25,30)=2^2.3.5^2=300$\n\n$\\text{BC}(20,25,30)=\\text{B}(300)=\\{0;300;600;900;1200;\\dots\\}$\n\nVì $x<1000$ nên $x-15<985$, suy ra $x-15\\in\\{0;300;600;900\\}$.\n\nDo đó $x\\in\\{15;315;615;915\\}$.\n\nVì chia thành các nhóm 41 người thì vừa đủ nên $x\\vdots 41$.\n\n$15$ không chia hết cho $41$.\n\n$315=41.7+28$ nên $315$ không chia hết cho $41$.\n\n$615=41.15$ nên $615\\vdots 41$.\n\n$915=41.22+13$ nên $915$ không chia hết cho $41$.\n\nVậy số người của đội tình nguyện là 615 người.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005405",
+  "loai": "tra_loi_ngan",
+  "de": "Nhà trường tổ chức cho học sinh khối 6 tham gia hoạt động chăm sóc vườn hoa. Số học sinh tham gia ít hơn 350. Biết rằng nếu chia thành các nhóm 3, 4 hoặc 5 học sinh thì đều thiếu 1 học sinh để đủ nhóm; còn nếu chia thành các nhóm 7 học sinh thì vừa đủ. Tính số học sinh khối 6 tham gia hoạt động.",
+  "dap_an": "119",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai điều kiện cùng lúc: thêm 1 học sinh thì chia hết cho 3, 4, 5 nên là bội chung; và số học sinh chia hết cho 7.\n\n**Bước 1.** Gọi ẩn là số học sinh và đặt điều kiện theo giới hạn của đề.\n\n**Bước 2.** Từ ba cách chia đều thiếu 1, thêm 1 để đưa về bội chung rồi tìm $\\text{BCNN}$ và lập $\\text{BC}$.\n\n**Bước 3.** Đổi giới hạn cho số đã thêm, liệt kê các bội chung trong khoảng rồi trừ 1 để có các giá trị có thể của số học sinh.\n\n**Bước 4.** Dùng điều kiện chia thành các nhóm 7 học sinh vừa đủ để chọn đúng một giá trị.\n\n**Chú ý:** số học sinh là số tự nhiên dương nên loại bội chung bằng 0.\n\n**Phần 2. Trình bày**\n\nGọi số học sinh khối 6 tham gia là $x$ (học sinh) ($x\\in\\mathbb{N}^*$, $x<350$).\n\nVì chia thành các nhóm 3, 4, 5 học sinh đều thiếu 1 học sinh nên $x+1\\vdots 3$; $x+1\\vdots 4$; $x+1\\vdots 5$.\n\nSuy ra $x+1\\in\\text{BC}(3,4,5)$.\n\n$3=3$\n\n$4=2^2$\n\n$5=5$\n\n$\\text{BCNN}(3,4,5)=2^2.3.5=60$\n\n$\\text{BC}(3,4,5)=\\text{B}(60)=\\{0;60;120;180;240;300;360;\\dots\\}$\n\nVì $1\\le x<350$ nên $2\\le x+1<351$, suy ra $x+1\\in\\{60;120;180;240;300\\}$.\n\nDo đó $x\\in\\{59;119;179;239;299\\}$.\n\nVì chia thành các nhóm 7 học sinh thì vừa đủ nên $x\\vdots 7$.\n\n$59=7.8+3$ nên $59$ không chia hết cho $7$.\n\n$119=7.17$ nên $119\\vdots 7$.\n\n$179=7.25+4$ nên $179$ không chia hết cho $7$.\n\n$239=7.34+1$ nên $239$ không chia hết cho $7$.\n\n$299=7.42+5$ nên $299$ không chia hết cho $7$.\n\nVậy số học sinh khối 6 tham gia là 119 học sinh.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005406",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội thiếu niên tham gia hoạt động trồng cây tại công viên. Khi xếp thành các hàng 2, hàng 3, hàng 4, hàng 5 hoặc hàng 6 thì đều thiếu 1 người để đủ hàng; còn khi xếp thành hàng 7 thì vừa đủ. Biết số đội viên của đội chưa đến 300. Tính số đội viên của đội thiếu niên.",
+  "dap_an": "119",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai điều kiện cùng lúc: thêm 1 người thì xếp đủ các hàng 2, 3, 4, 5, 6 nên là bội chung; và số đội viên chia hết cho 7.\n\n**Bước 1.** Gọi ẩn là số đội viên và đặt điều kiện theo giới hạn của đề.\n\n**Bước 2.** Từ các cách xếp đều thiếu 1, thêm 1 để đưa về bội chung rồi tìm $\\text{BCNN}$ và lập $\\text{BC}$.\n\n**Bước 3.** Đổi giới hạn cho số đã thêm, liệt kê các bội chung trong khoảng rồi trừ 1 để có các giá trị có thể của số đội viên.\n\n**Bước 4.** Dùng điều kiện xếp thành hàng 7 vừa đủ để chọn đúng một giá trị.\n\n**Chú ý:** số đội viên là số tự nhiên dương nên loại bội chung bằng 0.\n\n**Phần 2. Trình bày**\n\nGọi số đội viên của đội thiếu niên là $x$ (người) ($x\\in\\mathbb{N}^*$, $x<300$).\n\nVì xếp thành các hàng 2, 3, 4, 5, 6 đều thiếu 1 người nên $x+1\\vdots 2$; $x+1\\vdots 3$; $x+1\\vdots 4$; $x+1\\vdots 5$; $x+1\\vdots 6$.\n\nSuy ra $x+1\\in\\text{BC}(2,3,4,5,6)$.\n\n$2=2$\n\n$3=3$\n\n$4=2^2$\n\n$5=5$\n\n$6=2.3$\n\n$\\text{BCNN}(2,3,4,5,6)=2^2.3.5=60$\n\n$\\text{BC}(2,3,4,5,6)=\\text{B}(60)=\\{0;60;120;180;240;300;\\dots\\}$\n\nVì $1\\le x<300$ nên $2\\le x+1<301$, suy ra $x+1\\in\\{60;120;180;240;300\\}$.\n\nDo đó $x\\in\\{59;119;179;239;299\\}$.\n\nVì xếp thành hàng 7 thì vừa đủ nên $x\\vdots 7$.\n\n$59=7.8+3$ nên $59$ không chia hết cho $7$.\n\n$119=7.17$ nên $119\\vdots 7$.\n\n$179=7.25+4$ nên $179$ không chia hết cho $7$.\n\n$239=7.34+1$ nên $239$ không chia hết cho $7$.\n\n$299=7.42+5$ nên $299$ không chia hết cho $7$.\n\nVậy số đội viên của đội thiếu niên là 119 người.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005407",
+  "loai": "tra_loi_ngan",
+  "de": "Số học sinh khối 6 của một trường là số có ba chữ số không vượt quá 250. Khi xếp thành các hàng 8, 12 hay 18 học sinh đều thừa 4 em. Khi xếp thành hàng 20 thì vừa đủ. Tính số học sinh khối 6 của trường đó.",
+  "dap_an": "220",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai điều kiện cùng lúc: bớt 4 em thì xếp vừa đủ các hàng 8, 12, 18 nên là bội chung; và số học sinh chia hết cho 20.\n\n**Bước 1.** Gọi ẩn là số học sinh và đặt điều kiện theo giới hạn của đề: số có ba chữ số không vượt quá 250.\n\n**Bước 2.** Từ ba cách xếp đều thừa 4, bớt 4 để đưa về bội chung rồi tìm $\\text{BCNN}$ và lập $\\text{BC}$.\n\n**Bước 3.** Đổi giới hạn cho số đã bớt, liệt kê các bội chung trong khoảng rồi cộng lại 4 để có các giá trị có thể của số học sinh.\n\n**Bước 4.** Dùng điều kiện xếp thành hàng 20 vừa đủ để chọn đúng một giá trị.\n\n**Chú ý:** số có ba chữ số thì không nhỏ hơn 100, nên phải đổi cả cận dưới của khoảng.\n\n**Phần 2. Trình bày**\n\nGọi số học sinh khối 6 của trường là $x$ (học sinh) ($x\\in\\mathbb{N}^*$, $100\\le x\\le 250$).\n\nVì xếp thành các hàng 8, 12, 18 đều thừa 4 em nên $x-4\\vdots 8$; $x-4\\vdots 12$; $x-4\\vdots 18$.\n\nSuy ra $x-4\\in\\text{BC}(8,12,18)$.\n\n$8=2^3$\n\n$12=2^2.3$\n\n$18=2.3^2$\n\n$\\text{BCNN}(8,12,18)=2^3.3^2=72$\n\n$\\text{BC}(8,12,18)=\\text{B}(72)=\\{0;72;144;216;288;\\dots\\}$\n\nVì $100\\le x\\le 250$ nên $96\\le x-4\\le 246$, suy ra $x-4\\in\\{144;216\\}$.\n\nDo đó $x\\in\\{148;220\\}$.\n\nVì xếp thành hàng 20 thì vừa đủ nên $x\\vdots 20$.\n\n$148=20.7+8$ nên $148$ không chia hết cho $20$.\n\n$220=20.11$ nên $220\\vdots 20$.\n\nVậy số học sinh khối 6 của trường là 220 học sinh.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005417",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $x$, $y$ biết: $2^x+3^y=82$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét tính chẵn lẻ của hai luỹ thừa để chốt số mũ $x$, rồi tìm nốt số mũ $y$.\n\n**Bước 1.** Nhận xét $3^y$ luôn là số lẻ với mọi $y$ tự nhiên, còn 82 là số chẵn.\n\n**Bước 2.** Từ đó suy ra $2^x$ phải là số lẻ, rồi tìm số mũ $x$ làm cho $2^x$ là số lẻ.\n\n**Bước 3.** Thay giá trị $x$ vừa tìm vào đề để được đẳng thức chỉ còn chứa $3^y$.\n\n**Bước 4.** Viết vế phải thành luỹ thừa của 3 rồi so sánh số mũ để tìm $y$.\n\n**Chú ý:** số mũ tự nhiên có thể bằng 0, nhớ xét cả trường hợp này.\n\n**Phần 2. Trình bày**\n\nVì $3^y$ là tích của các thừa số 3 (hoặc $3^0=1$) nên $3^y$ là số lẻ.\n\nVì $82$ là số chẵn nên $2^x=82-3^y$ là số lẻ.\n\nNếu $x\\ge1$ thì $2^x$ chia hết cho 2 nên là số chẵn, mâu thuẫn.\n\nDo đó $x=0$.\n\nKhi đó $2^0+3^y=82$ nên $1+3^y=82$.\n\nSuy ra $3^y=81=3^4$ nên $y=4$.\n\nVậy $x=0$ và $y=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005418",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $x$, $y$ biết: $2.3^x+5^y=511$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chặn $5^y$ bởi 511 để chỉ còn vài giá trị của $y$, rồi thử từng giá trị và kiểm tra $3^x$.\n\n**Bước 1.** Vì $2.3^x$ là số dương nên $5^y$ nhỏ hơn 511, từ đó giới hạn các giá trị của $y$.\n\n**Bước 2.** Liệt kê các luỹ thừa của 5 không vượt quá 511 để lập danh sách giá trị $y$ cần xét.\n\n**Bước 3.** Với mỗi giá trị $y$, tính $2.3^x$ rồi tính $3^x$ bằng cách chia cho 2.\n\n**Bước 4.** Chọn các trường hợp mà $3^x$ là một luỹ thừa của 3, rồi suy ra $x$.\n\n**Chú ý:** luỹ thừa của 3 chỉ nhận các giá trị 1; 3; 9; 27; 81; 243;… nên số nằm giữa hai giá trị liên tiếp bị loại.\n\n**Phần 2. Trình bày**\n\nVì $2.3^x\\ge 2$ nên $5^y=511-2.3^x\\le 509$.\n\nTa có $5^0=1$; $5^1=5$; $5^2=25$; $5^3=125$; $5^4=625>509$.\n\nNên $y\\in\\{0;1;2;3\\}$.\n\nVới $y=0$: $2.3^x=510$ nên $3^x=255$.\n\nVì $3^5=243<255<729=3^6$ nên không có $x$.\n\nVới $y=1$: $2.3^x=506$ nên $3^x=253$.\n\nVì $3^5=243<253<729=3^6$ nên không có $x$.\n\nVới $y=2$: $2.3^x=486$ nên $3^x=243=3^5$, suy ra $x=5$.\n\nVới $y=3$: $2.3^x=386$ nên $3^x=193$.\n\nVì $3^4=81<193<243=3^5$ nên không có $x$.\n\nVậy $x=5$ và $y=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005419",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $x$, $y$ biết: $3^{x+1}+2^{2y}=283$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chặn $2^{2y}$ bởi 283 để chỉ còn vài giá trị của $y$, rồi thử từng giá trị và kiểm tra $3^{x+1}$.\n\n**Bước 1.** Vì $3^{x+1}$ là số dương nên $2^{2y}$ nhỏ hơn 283, từ đó giới hạn số mũ $2y$.\n\n**Bước 2.** Liệt kê các luỹ thừa của 2 có số mũ chẵn không vượt quá 283 để lập danh sách giá trị $y$.\n\n**Bước 3.** Với mỗi giá trị $y$, tính $3^{x+1}$ bằng cách tìm số hạng chưa biết.\n\n**Bước 4.** Chọn các trường hợp mà $3^{x+1}$ là một luỹ thừa của 3, rồi suy ra $x$.\n\n**Chú ý:** số mũ của luỹ thừa 3 là $x+1$ nên sau khi tìm được số mũ phải trừ đi 1 để có $x$.\n\n**Phần 2. Trình bày**\n\nVì $3^{x+1}\\ge 3$ nên $2^{2y}=283-3^{x+1}\\le 280$.\n\nTa có $2^0=1$; $2^2=4$; $2^4=16$; $2^6=64$; $2^8=256$; $2^{10}=1024>280$.\n\nNên $2y\\in\\{0;2;4;6;8\\}$ hay $y\\in\\{0;1;2;3;4\\}$.\n\nVới $y=0$: $3^{x+1}=283-1=282$.\n\nVì $3^5=243<282<729=3^6$ nên không có $x$.\n\nVới $y=1$: $3^{x+1}=283-4=279$.\n\nVì $3^5=243<279<729=3^6$ nên không có $x$.\n\nVới $y=2$: $3^{x+1}=283-16=267$.\n\nVì $3^5=243<267<729=3^6$ nên không có $x$.\n\nVới $y=3$: $3^{x+1}=283-64=219$.\n\nVì $3^4=81<219<243=3^5$ nên không có $x$.\n\nVới $y=4$: $3^{x+1}=283-256=27=3^3$.\n\nSuy ra $x+1=3$ nên $x=2$.\n\nVậy $x=2$ và $y=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005420",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $x$, $y$ biết: $3^{2x}=145-2^{3y}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa về tổng hai luỹ thừa bằng 145, chặn $2^{3y}$ để còn vài giá trị của $y$, rồi kiểm tra $3^{2x}$.\n\n**Bước 1.** Coi 145 là số bị trừ, dùng quy tắc số bị trừ bằng hiệu cộng số trừ để được tổng của hai luỹ thừa bằng 145.\n\n**Bước 2.** Vì $3^{2x}$ là số dương nên $2^{3y}$ nhỏ hơn 145, từ đó giới hạn các giá trị của $y$.\n\n**Bước 3.** Với mỗi giá trị $y$, tính $3^{2x}$ rồi so với các luỹ thừa của 3 có số mũ chẵn.\n\n**Bước 4.** Chọn trường hợp $3^{2x}$ là luỹ thừa của 3, rồi suy ra số mũ $2x$ và $x$.\n\n**Chú ý:** số mũ của luỹ thừa 3 là $2x$ nên phải chia số mũ cho 2 để có $x$.\n\n**Phần 2. Trình bày**\n\nVì $145$ là số bị trừ nên $145=3^{2x}+2^{3y}$.\n\nVì $3^{2x}\\ge 1$ nên $2^{3y}\\le 144$.\n\nTa có $2^0=1$; $2^3=8$; $2^6=64$; $2^9=512>144$.\n\nNên $3y\\in\\{0;3;6\\}$ hay $y\\in\\{0;1;2\\}$.\n\nVới $y=0$: $3^{2x}=145-1=144$.\n\nVì $3^4=81<144<243=3^5$ nên không có $x$.\n\nVới $y=1$: $3^{2x}=145-8=137$.\n\nVì $3^4=81<137<243=3^5$ nên không có $x$.\n\nVới $y=2$: $3^{2x}=145-64=81=3^4$.\n\nSuy ra $2x=4$ nên $x=2$.\n\nVậy $x=2$ và $y=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005421",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $7.(x-2026)^2=23-y^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương của số nguyên không âm nên chặn được $(x-2026)^2$, chỉ còn vài giá trị để thử.\n\n**Bước 1.** Cộng hai vế với $y^2$ để đưa về tổng của hai số không âm bằng 23.\n\n**Bước 2.** Dùng $y^2\\ge 0$ để chỉ ra $(x-2026)^2$ không thể lớn, rồi liệt kê các bình phương thoả điều kiện.\n\n**Bước 3.** Với mỗi giá trị của $(x-2026)^2$, tính $y^2$ rồi tìm $y$ (nhớ có hai giá trị đối nhau).\n\n**Bước 4.** Từ $(x-2026)^2$ suy ra $x-2026$ rồi tìm $x$, ghép thành các cặp $(x;y)$.\n\n**Chú ý:** bình phương bằng một số dương thì cơ số có hai giá trị đối nhau; nếu số đó không là bình phương của số nguyên nào thì loại.\n\n**Phần 2. Trình bày**\n\nCộng hai vế với $y^2$: $7.(x-2026)^2+y^2=23$.\n\nVì $y^2\\ge 0$ nên $7.(x-2026)^2\\le 23$.\n\nNếu $(x-2026)^2\\ge 4$ thì $7.(x-2026)^2\\ge 28>23$, mâu thuẫn.\n\nNên $(x-2026)^2\\le 3$, mà bình phương của số nguyên chỉ nhận các giá trị $0;1;4;\\dots$\n\nDo đó $(x-2026)^2\\in\\{0;1\\}$.\n\nVới $(x-2026)^2=0$: $y^2=23$.\n\nVì $4^2=16<23<25=5^2$ nên không có số nguyên $y$.\n\nVới $(x-2026)^2=1$: $y^2=23-7=16=4^2=(-4)^2$ nên $y=4$ hoặc $y=-4$.\n\nMà $(x-2026)^2=1$ nên $x-2026=1$ hoặc $x-2026=-1$, suy ra $x=2027$ hoặc $x=2025$.\n\nVậy $(x;y)\\in\\{(2025;-4);(2025;4);(2027;-4);(2027;4)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005422",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $36-y^2=8.(x-15)^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương của số nguyên không âm nên chặn được $(x-15)^2$, chỉ còn vài giá trị để thử.\n\n**Bước 1.** Cộng hai vế với $y^2$ để đưa về tổng của hai số không âm bằng 36.\n\n**Bước 2.** Dùng $y^2\\ge 0$ để chặn $(x-15)^2$ rồi liệt kê các bình phương thoả điều kiện.\n\n**Bước 3.** Với mỗi giá trị của $(x-15)^2$, tính $y^2$ rồi tìm $y$, loại trường hợp $y^2$ không là bình phương của số nguyên.\n\n**Bước 4.** Từ $(x-15)^2$ suy ra $x-15$ (có thể hai giá trị đối nhau) rồi tìm $x$.\n\n**Chú ý:** mỗi bình phương dương cho hai giá trị đối nhau của cơ số, nhớ ghép đủ các cặp $(x;y)$.\n\n**Phần 2. Trình bày**\n\nCộng hai vế với $y^2$: $36=8.(x-15)^2+y^2$.\n\nVì $y^2\\ge 0$ nên $8.(x-15)^2\\le 36$.\n\nNếu $(x-15)^2\\ge 5$ thì $8.(x-15)^2\\ge 40>36$, mâu thuẫn.\n\nNên $(x-15)^2\\le 4$, suy ra $(x-15)^2\\in\\{0;1;4\\}$.\n\nVới $(x-15)^2=0$: $y^2=36=6^2=(-6)^2$ nên $y=6$ hoặc $y=-6$, và $x=15$.\n\nVới $(x-15)^2=1$: $y^2=36-8=28$.\n\nVì $5^2=25<28<36=6^2$ nên không có số nguyên $y$.\n\nVới $(x-15)^2=4$: $y^2=36-32=4$ nên $y=2$ hoặc $y=-2$.\n\nMà $(x-15)^2=4$ nên $x-15=2$ hoặc $x-15=-2$, suy ra $x=17$ hoặc $x=13$.\n\nVậy $(x;y)\\in\\{(13;-2);(13;2);(15;-6);(15;6);(17;-2);(17;2)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005423",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $(x-2y)^2+(y-2027)^{2026}=1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả hai số hạng ở vế trái đều không âm và là số nguyên, nên tổng bằng 1 chỉ xảy ra khi một số bằng 0 còn số kia bằng 1.\n\n**Bước 1.** Nhận ra số mũ 2 và số mũ 2026 đều chẵn nên cả hai luỹ thừa đều không âm.\n\n**Bước 2.** Hai số nguyên không âm có tổng bằng 1 thì chia thành hai trường hợp: số thứ nhất bằng 0 hoặc số thứ hai bằng 0.\n\n**Bước 3.** Xét từng trường hợp để tìm $y$ từ luỹ thừa có số mũ 2026, chú ý cả hai giá trị đối nhau của cơ số.\n\n**Bước 4.** Với mỗi giá trị $y$, tìm $x$ từ điều kiện của $(x-2y)^2$ rồi ghép các cặp.\n\n**Chú ý:** luỹ thừa mũ chẵn của một số nguyên lớn hơn hoặc bằng 2, hay nhỏ hơn hoặc bằng $-2$, luôn lớn hơn 1.\n\n**Phần 2. Trình bày**\n\nVì $2$ và $2026$ là các số mũ chẵn nên $(x-2y)^2\\ge 0$ và $(y-2027)^{2026}\\ge 0$.\n\nHai số nguyên không âm có tổng bằng 1 nên một số bằng 0 và số còn lại bằng 1.\n\nTrường hợp 1: $(x-2y)^2=0$ và $(y-2027)^{2026}=1$.\n\nNếu $y-2027=0$ thì $(y-2027)^{2026}=0$, không thoả.\n\nNếu $y-2027\\ge 2$ thì $(y-2027)^{2026}\\ge 2^{2026}>1$, không thoả.\n\nNếu $y-2027\\le -2$ thì $2027-y\\ge 2$, mà số mũ 2026 chẵn nên $(y-2027)^{2026}=(2027-y)^{2026}\\ge 2^{2026}>1$, không thoả.\n\nNên $y-2027=1$ hoặc $y-2027=-1$, suy ra $y=2028$ hoặc $y=2026$.\n\nVì $(x-2y)^2=0$ nên $x-2y=0$ hay $x=2y$.\n\nVới $y=2028$ thì $x=4056$. Với $y=2026$ thì $x=4052$.\n\nTrường hợp 2: $(x-2y)^2=1$ và $(y-2027)^{2026}=0$.\n\nTừ $(y-2027)^{2026}=0$ ta có $y-2027=0$ nên $y=2027$.\n\nTừ $(x-2y)^2=1$ ta có $x-2y=1$ hoặc $x-2y=-1$.\n\nMà $2y=4054$ nên $x=4054+1=4055$ hoặc $x=4054-1=4053$.\n\nVậy $(x;y)\\in\\{(4052;2026);(4053;2027);(4055;2027);(4056;2028)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005424",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $(x+1)^4+(y-1)^2=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả hai số hạng không âm và là số nguyên, nên số hạng chứa luỹ thừa bậc 4 chỉ nhận vài giá trị nhỏ.\n\n**Bước 1.** Nhận ra số mũ 4 và số mũ 2 đều chẵn nên hai số hạng đều không âm.\n\n**Bước 2.** Liệt kê các luỹ thừa bậc 4 của số nguyên không vượt quá 2 để chia trường hợp.\n\n**Bước 3.** Với mỗi trường hợp, tính $(y-1)^2$ rồi tìm $y$, loại trường hợp không là bình phương của số nguyên.\n\n**Bước 4.** Từ giá trị của $(x+1)^4$ tìm $x+1$ rồi tìm $x$, ghép đủ các cặp $(x;y)$.\n\n**Chú ý:** cơ số có thể nhận hai giá trị đối nhau cho cùng một luỹ thừa mũ chẵn.\n\n**Phần 2. Trình bày**\n\nVì $4$ và $2$ là các số mũ chẵn nên $(x+1)^4\\ge 0$ và $(y-1)^2\\ge 0$.\n\nTa có $0^4=0$; $(\\pm1)^4=1$; $(\\pm2)^4=16>2$.\n\nNên $(x+1)^4\\in\\{0;1\\}$.\n\nVới $(x+1)^4=0$: $(y-1)^2=2$.\n\nVì $1^2=1<2<4=2^2$ nên không có số nguyên $y$.\n\nVới $(x+1)^4=1$: $(y-1)^2=2-1=1$.\n\nTừ $(x+1)^4=1$ ta có $x+1=1$ hoặc $x+1=-1$, suy ra $x=0$ hoặc $x=-2$.\n\nTừ $(y-1)^2=1$ ta có $y-1=1$ hoặc $y-1=-1$, suy ra $y=2$ hoặc $y=0$.\n\nVậy $(x;y)\\in\\{(-2;0);(-2;2);(0;0);(0;2)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005425",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $11p^2+81=q^3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số nguyên tố chẵn duy nhất là 2, nên xét tính chẵn lẻ của $p$ để chốt $p$ rồi tính $q$.\n\n**Bước 1.** Xét trường hợp $p$ là số nguyên tố lẻ và tìm tính chẵn lẻ của vế trái.\n\n**Bước 2.** Từ tính chẵn lẻ của vế trái suy ra $q$ chẵn, mà $q$ nguyên tố nên $q$ chỉ có thể là một giá trị rất nhỏ; so sánh hai vế để loại.\n\n**Bước 3.** Khi $p$ chẵn thì $p$ nhận giá trị nguyên tố chẵn duy nhất, thay vào để tính $q^3$.\n\n**Bước 4.** Viết giá trị của $q^3$ thành luỹ thừa bậc 3 của một số rồi suy ra $q$.\n\n**Chú ý:** sau khi tính được $q$ phải kiểm tra $q$ có là số nguyên tố không.\n\n**Phần 2. Trình bày**\n\nXét $p$ là số nguyên tố lẻ.\n\nKhi đó $p^2$ lẻ nên $11p^2$ lẻ, và $11p^2+81$ là tổng hai số lẻ nên là số chẵn.\n\nSuy ra $q^3$ chẵn.\n\nNếu $q$ lẻ thì $q^3=q.q.q$ là tích của các số lẻ nên lẻ, do đó $q$ chẵn.\n\nMà $q$ nguyên tố nên $q=2$, khi đó $q^3=8$.\n\nNhưng $11p^2+81>8$, mâu thuẫn.\n\nVậy $p$ không lẻ, mà $p$ nguyên tố nên $p=2$.\n\nKhi đó $q^3=11.2^2+81=44+81=125=5^3$.\n\nSuy ra $q=5$ (số nguyên tố).\n\nVậy $p=2$ và $q=5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005426",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $p^2+705=q$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nếu $p$ lẻ thì $q$ là số chẵn lớn hơn 2 nên không nguyên tố, nên $p$ phải là số nguyên tố chẵn.\n\n**Bước 1.** Xét trường hợp $p$ lẻ và tìm tính chẵn lẻ của $q=p^2+705$.\n\n**Bước 2.** Dùng nhận xét số chẵn lớn hơn 2 là hợp số để loại trường hợp này.\n\n**Bước 3.** Với $p$ chẵn, tính $q$ rồi kiểm tra $q$ có phải số nguyên tố không.\n\n**Bước 4.** Kiểm tra bằng cách thử chia $q$ cho các số nguyên tố có bình phương không vượt quá $q$.\n\n**Chú ý:** không bỏ bước kiểm tra $q$ là số nguyên tố.\n\n**Phần 2. Trình bày**\n\nXét $p$ là số nguyên tố lẻ.\n\nKhi đó $p^2$ lẻ nên $q=p^2+705$ là tổng hai số lẻ, tức là số chẵn.\n\nMà $q>2$ nên $q$ chia hết cho 2 và $q>2$ là hợp số, mâu thuẫn với $q$ nguyên tố.\n\nVậy $p$ không lẻ, mà $p$ nguyên tố nên $p=2$.\n\nKhi đó $q=2^2+705=709$.\n\nKiểm tra $709$ là số nguyên tố: $709$ không chia hết cho 2, 3 (tổng các chữ số là 16), 5.\n\n$709=7.101+2$; $709=11.64+5$; $709=13.54+7$.\n\n$709=17.41+12$; $709=19.37+6$; $709=23.30+19$.\n\nVì $29^2=841>709$ nên không cần thử thêm số nguyên tố nào.\n\nDo đó $709$ là số nguyên tố.\n\nVậy $p=2$ và $q=709$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005427",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $34p-51q=28r$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt thừa số chung 17 ở vế trái, từ đó vế phải chia hết cho 17 nên chốt được $r$ rồi tìm $p$, $q$.\n\n**Bước 1.** Đặt thừa số chung ở vế trái để thấy vế trái chia hết cho một số nguyên tố nào đó.\n\n**Bước 2.** Phân tích $28r$ ra thừa số nguyên tố, rồi dùng điều kiện chia hết để chốt $r$.\n\n**Bước 3.** Thay $r$ vào, chia hai vế cho thừa số chung để được đẳng thức đơn giản giữa $p$ và $q$.\n\n**Bước 4.** Xét tính chẵn lẻ của đẳng thức này để chốt $q$ rồi tìm $p$.\n\n**Chú ý:** cuối cùng phải kiểm tra $p$ có là số nguyên tố không.\n\n**Phần 2. Trình bày**\n\nTa có $34p-51q=17.2p-17.3q=17.(2p-3q)$.\n\nNên $17.(2p-3q)=28r$, suy ra $28r\\vdots 17$.\n\nTa có $28r=2^2.7.r$ chỉ có các thừa số nguyên tố là $2$, $7$ và $r$.\n\nMà $17$ là số nguyên tố khác $2$ và $7$, nên để $28r\\vdots 17$ thì $r=17$.\n\nKhi đó $17.(2p-3q)=28.17$ nên $2p-3q=28$.\n\nSuy ra $3q=2p-28$ là số chẵn nên $q$ chẵn.\n\nMà $q$ nguyên tố nên $q=2$.\n\nKhi đó $2p=28+3.2=34$ nên $p=17$, là số nguyên tố.\n\nVậy $p=17$; $q=2$; $r=17$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ }
+]

@@ -1,0 +1,410 @@
+[
+ {
+  "ma_cau": "T108000000901",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "tổng hai lập phương"
+ },
+ {
+  "ma_cau": "T108000000902",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "x²−4 HĐT rồi chung (x+2); dạng sau thắng"
+ },
+ {
+  "ma_cau": "T108000000903",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "hiệu hai bình phương (ax+by)²−(ay+bx)²"
+ },
+ {
+  "ma_cau": "T108000000904",
+  "dang_bai_id": "NDB00475",
+  "chac": "vua",
+  "ly_do": "bài thực tế; ý b phân tích x²−5x+6 rồi tính giá trị"
+ },
+ {
+  "ma_cau": "T108000000905",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "nhóm rồi hiệu hai bình phương 4x²−1"
+ },
+ {
+  "ma_cau": "T108000000906",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "gom 3–1: (x−2y)²−3²"
+ },
+ {
+  "ma_cau": "T108000000907",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "khai triển rồi gom (x²−3)²−x²"
+ },
+ {
+  "ma_cau": "T108000000908",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "nhóm hiệu hai bình phương x²−4y²"
+ },
+ {
+  "ma_cau": "T108000000909",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "nhóm theo bậc: (x+y)² rồi chung"
+ },
+ {
+  "ma_cau": "T108000000910",
+  "dang_bai_id": "NDB00478",
+  "chac": "cao",
+  "ly_do": "bậc ba, ±1 không nghiệm, nghiệm −2"
+ },
+ {
+  "ma_cau": "T108000000911",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "rút x rồi gom 3–1 hiệu hai bình phương; có thể 00470"
+ },
+ {
+  "ma_cau": "T108000000912",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "lập phương hiệu + nhóm"
+ },
+ {
+  "ma_cau": "T108000000913",
+  "dang_bai_id": "NDB00475",
+  "chac": "vua",
+  "ly_do": "đề ghi nhẩm nghiệm nhưng tam thức hệ số 1; có thể 00477"
+ },
+ {
+  "ma_cau": "T108000000914",
+  "dang_bai_id": "NDB00475",
+  "chac": "vua",
+  "ly_do": "đề ghi nhẩm nghiệm nhưng tam thức hệ số 1; có thể 00478"
+ },
+ {
+  "ma_cau": "T108000000915",
+  "dang_bai_id": "NDB00476",
+  "chac": "vua",
+  "ly_do": "đề ghi nhẩm nghiệm nhưng tam thức hệ số 2; có thể 00478"
+ },
+ {
+  "ma_cau": "T108000000916",
+  "dang_bai_id": "NDB00476",
+  "chac": "vua",
+  "ly_do": "đề ghi nhẩm nghiệm, rút 3 rồi tam thức hệ số 3; có thể 00477"
+ },
+ {
+  "ma_cau": "T108000000917",
+  "dang_bai_id": "NDB00478",
+  "chac": "cao",
+  "ly_do": "bậc ba nhẩm nghiệm 1/2, không ±1"
+ },
+ {
+  "ma_cau": "T108000000918",
+  "dang_bai_id": "NDB00477",
+  "chac": "cao",
+  "ly_do": "bậc ba nhẩm nghiệm 1"
+ },
+ {
+  "ma_cau": "T108000000919",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "khai triển thành 4 hạng tử rồi nhóm; có thể 00982"
+ },
+ {
+  "ma_cau": "T108000000920",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "chuyển vế, rút 3x rồi nhóm 2–2; có thể 00979"
+ },
+ {
+  "ma_cau": "T108000000921",
+  "dang_bai_id": "NDB00981",
+  "chac": "cao",
+  "ly_do": "tìm x: khai triển ra tam thức phải tách (C#4)"
+ },
+ {
+  "ma_cau": "T108000000923",
+  "dang_bai_id": "NDB00978",
+  "chac": "cao",
+  "ly_do": "cụm x²−2x lặp lại, đặt t"
+ },
+ {
+  "ma_cau": "T108000000924",
+  "dang_bai_id": "NDB04107",
+  "chac": "vua",
+  "ly_do": "chứng minh số chính phương bằng đặt ẩn phụ (C#9)"
+ },
+ {
+  "ma_cau": "T108000000925",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "nhóm hiệu hai bình phương x²−4y²"
+ },
+ {
+  "ma_cau": "T108000000926",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "(x−1)² rồi chung (x−1); HĐT trước, dạng sau thắng"
+ },
+ {
+  "ma_cau": "T108000000927",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "hai bình phương đúng, hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T108000000928",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "5 hạng tử nhóm theo bậc (x²+x+1) theo sổ"
+ },
+ {
+  "ma_cau": "T108000000929",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "HĐT mở rộng a³+b³+c³−3abc"
+ },
+ {
+  "ma_cau": "T108000000930",
+  "dang_bai_id": "NDB00978",
+  "chac": "vua",
+  "ly_do": "đặt a,b,c có a+b+c=0 rồi 3abc"
+ },
+ {
+  "ma_cau": "T108000000931",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chung (x+3)"
+ },
+ {
+  "ma_cau": "T108000000932",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: đổi dấu, chung (x²−2)"
+ },
+ {
+  "ma_cau": "T108000000933",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: đổi dấu, chung (x−2013)"
+ },
+ {
+  "ma_cau": "T108000000934",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chuyển vế, chung (x+1)"
+ },
+ {
+  "ma_cau": "T108000000935",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "4 hạng tử nhóm 2–2 sau rút chung; có thể 00979"
+ },
+ {
+  "ma_cau": "T108000000936",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "bài thực tế; S là hiệu hai bình phương, ý b tính giá trị"
+ },
+ {
+  "ma_cau": "T108000000945",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "rút x² rồi x²−4 nhìn thấy ngay (C#1)"
+ },
+ {
+  "ma_cau": "T108000000957",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "rút đơn thức chung 3xy"
+ },
+ {
+  "ma_cau": "T108000000958",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "đổi dấu, ngoặc chung (x−y)"
+ },
+ {
+  "ma_cau": "T108000000959",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "hiệu hai bình phương 3(x−y), 2(x+y)"
+ },
+ {
+  "ma_cau": "T108000000960",
+  "dang_bai_id": "NDB00976",
+  "chac": "vua",
+  "ly_do": "rút y rồi nhóm; đề có chung ở mọi hạng tử, có thể 00470"
+ },
+ {
+  "ma_cau": "T108000000961",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "nhóm hiệu hai bình phương 4x²−9y²"
+ },
+ {
+  "ma_cau": "T108000000962",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "gom 3–1: (x+2y)²−z²"
+ },
+ {
+  "ma_cau": "T108000000963",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "rút x rồi gom 3–1 hiệu hai bình phương; có thể 00470"
+ },
+ {
+  "ma_cau": "T108000000964",
+  "dang_bai_id": "NDB00476",
+  "chac": "cao",
+  "ly_do": "2x²−x−15 hệ số x²≠1, tách"
+ },
+ {
+  "ma_cau": "T108000000965",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐỀ LỖI: +8 không phân tích được trên Z, nghi in nhầm −8"
+ },
+ {
+  "ma_cau": "T108000000967",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "tìm x: A²−B²=0, B=x−1 chứa x"
+ },
+ {
+  "ma_cau": "T108000000972",
+  "dang_bai_id": "NDB00979",
+  "chac": "vua",
+  "ly_do": "rút x rồi (x−1)³ lập phương; có thể 00980"
+ },
+ {
+  "ma_cau": "T108000000973",
+  "dang_bai_id": "NDB00981",
+  "chac": "cao",
+  "ly_do": "tìm x: tam thức x²−3x+2 phải tách"
+ },
+ {
+  "ma_cau": "T108000000990",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: chứng minh đẳng thức nhờ phân tích nhân tử"
+ },
+ {
+  "ma_cau": "T108000000994",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "hiệu hai bình phương 9x²−16y²"
+ },
+ {
+  "ma_cau": "T108000000995",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "gom 3–1: (x+2)²−y²"
+ },
+ {
+  "ma_cau": "T108000000996",
+  "dang_bai_id": "NDB00976",
+  "chac": "cao",
+  "ly_do": "nhóm 2–2 đặt chung, không HĐT"
+ },
+ {
+  "ma_cau": "T108000000997",
+  "dang_bai_id": "NDB00476",
+  "chac": "cao",
+  "ly_do": "2x²−3x+1 hệ số x²≠1, tách"
+ },
+ {
+  "ma_cau": "T108000000999",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: đổi dấu, chung (x−5) rồi x²−4 (C#7)"
+ },
+ {
+  "ma_cau": "T1080000002517",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "chứng minh chia hết cho 8, phân tích rồi lập luận số lẻ"
+ },
+ {
+  "ma_cau": "T1080000003035",
+  "dang_bai_id": "NDB01427",
+  "chac": "vua",
+  "ly_do": "tìm x,y nguyên: tích =13"
+ },
+ {
+  "ma_cau": "T108050102001",
+  "dang_bai_id": "NDB04107",
+  "chac": "vua",
+  "ly_do": "chứng minh số chính phương bằng phân tích; theo C#9"
+ },
+ {
+  "ma_cau": "T1080000002510",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "chứng minh chia hết cho 48, phân tích rồi lập luận số lẻ"
+ },
+ {
+  "ma_cau": "T108000000205",
+  "dang_bai_id": "NDB01427",
+  "chac": "vua",
+  "ly_do": "tìm x,y nguyên: tích =13"
+ },
+ {
+  "ma_cau": "T1080000002511",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "chứng minh chia hết cho 384, phân tích rồi lập luận số chẵn"
+ },
+ {
+  "ma_cau": "T1080000002508",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "chứng minh chia hết cho 48 với n chẵn"
+ },
+ {
+  "ma_cau": "T1080000003021",
+  "dang_bai_id": "NDB00982",
+  "chac": "cao",
+  "ly_do": "tìm x: bậc ba nhẩm nghiệm 1 rồi tách"
+ },
+ {
+  "ma_cau": "T108030603055",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "x³−3x²−x+3 nhóm ngay được, lời giải nhẩm nghiệm; có thể 00982"
+ },
+ {
+  "ma_cau": "T1080000002509",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "chứng minh n³−n chia hết cho 24, n lẻ"
+ },
+ {
+  "ma_cau": "T1080000003024",
+  "dang_bai_id": "NDB00982",
+  "chac": "cao",
+  "ly_do": "tìm x: bậc ba nhẩm nghiệm 1 rồi tách"
+ },
+ {
+  "ma_cau": "T108030603067",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "x³−5x²−4x+20 nhóm ngay được, lời giải nhẩm nghiệm; có thể 00982"
+ },
+ {
+  "ma_cau": "T1080000002512",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "chứng minh chia hết cho 384, phân tích rồi lập luận"
+ },
+ {
+  "ma_cau": "T1080000003023",
+  "dang_bai_id": "NDB00982",
+  "chac": "cao",
+  "ly_do": "tìm x: bậc ba nhẩm nghiệm −1, không nhóm được"
+ }
+]

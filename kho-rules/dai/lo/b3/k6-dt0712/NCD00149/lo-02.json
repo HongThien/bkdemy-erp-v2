@@ -1,0 +1,41 @@
+[
+ {
+  "ma_cau": "T106000000376",
+  "loai": "trac_nghiem",
+  "de": "Số nào trong các số sau đây là bội của 6?",
+  "lua_chon": [
+   "1",
+   "2",
+   "12",
+   "3"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bội của 6 là số nhận được khi nhân 6 với một số tự nhiên.\n\n**Bước 1.** Nhớ định nghĩa: bội của 6 là các số $6.0;6.1;6.2;\\dots$\n\n**Bước 2.** Loại các số 1, 2, 3 vì chúng nhỏ hơn 6 và khác 0 nên không thể là bội của 6.\n\n**Bước 3.** Kiểm tra số còn lại xem có viết được dưới dạng 6 nhân một số tự nhiên hay không.\n\n**Phần 2. Trình bày**\n\n$\\text{B}(6)=\\{0;6;12;18;\\dots\\}$\n\nTrong các số đã cho chỉ có 12 là bội của 6 vì $12=6.2$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T106000000168",
+  "loai": "trac_nghiem",
+  "de": "Trong các số 3; 7; 12; 14; 24; 31, có bao nhiêu số là bội của 3?",
+  "lua_chon": [
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bội của 3 là số **chia hết cho 3**, nên xét từng số xem có chia hết cho 3 không rồi đếm.\n\n**Bước 1.** Hiểu đề: một số là bội của 3 khi số đó chia hết cho 3.\n\n**Bước 2.** Xét lần lượt từng số trong sáu số đề cho: số nhỏ thì chia thử, số hai chữ số thì dùng dấu hiệu chia hết cho 3 (tổng các chữ số chia hết cho 3).\n\n**Bước 3.** Đếm các số chia hết cho 3 rồi đối chiếu với bốn phương án.\n\n**Chú ý:** số 3 cũng là bội của 3 (vì $3=3.1$), đừng bỏ sót.\n\n**Phần 2. Trình bày**\n\nTa có $3\\vdots 3$; $7\\not\\vdots 3$; $14\\not\\vdots 3$; $31\\not\\vdots 3$.\n\nSố $12$ có tổng các chữ số là $1+2=3$ chia hết cho 3 nên $12\\vdots 3$.\n\nSố $24$ có tổng các chữ số là $2+4=6$ chia hết cho 3 nên $24\\vdots 3$.\n\nVậy trong sáu số đã cho có ba số là bội của 3, đó là $3$; $12$; $24$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T106000000046",
+  "loai": "trac_nghiem",
+  "de": "Khẳng định nào sau đây sai?",
+  "lua_chon": [
+   "Số 5 chỉ có 2 ước tự nhiên.",
+   "Số 19 là số nguyên tố.",
+   "Các số nguyên tố đều là số lẻ.",
+   "Số 24 là hợp số."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đề hỏi khẳng định **sai**, nên phải kiểm từng khẳng định bằng định nghĩa số nguyên tố và hợp số.\n\n**Bước 1.** Nhớ lại: số nguyên tố là số tự nhiên lớn hơn 1 chỉ có hai ước là 1 và chính nó, hợp số có nhiều hơn hai ước.\n\n**Bước 2.** Liệt kê ước của 5, của 19 và của 24 để kiểm khẳng định A, B và D.\n\n**Bước 3.** Với khẳng định C, tìm xem có số nguyên tố chẵn nào làm khẳng định này không đúng hay không.\n\n**Chú ý:** số 2 là số nguyên tố nhỏ nhất và là số nguyên tố chẵn duy nhất.\n\n**Phần 2. Trình bày**\n\nSố 5 chỉ có hai ước tự nhiên là 1 và 5 nên A đúng.\n\nSố 19 chỉ có hai ước là 1 và 19 nên 19 là số nguyên tố, B đúng.\n\nSố 2 là số nguyên tố nhưng 2 là số chẵn nên khẳng định các số nguyên tố đều là số lẻ là sai, C sai.\n\nSố 24 chia hết cho 1, 2, 3, 4, 6, 8, 12, 24 nên có nhiều hơn hai ước, vậy 24 là hợp số, D đúng.\n\nChọn C."
+ }
+]

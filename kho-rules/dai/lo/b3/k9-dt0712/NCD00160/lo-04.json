@@ -1,0 +1,9 @@
+[
+ {
+  "ma_cau": "T109000000514",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $A=\\sqrt{20}+\\dfrac{1}{3}\\sqrt{45}-0{,}75\\sqrt{80}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa cả ba căn về cùng dạng bội của $\\sqrt{5}$ thì các số hạng cùng chứa $\\sqrt{5}$ cộng trừ với nhau được.\n\n**Bước 1.** Phân tích từng số dưới dấu căn thành tích của một số chính phương và một thừa số còn lại.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn, nhớ nhân thêm hệ số đứng trước mỗi căn.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{5}$ bằng cách cộng trừ các hệ số của chúng.\n\n**Phần 2. Trình bày**\n\n$A=\\sqrt{20}+\\dfrac{1}{3}\\sqrt{45}-0{,}75\\sqrt{80}$\n\n$=\\sqrt{2^2 \\cdot 5}+\\dfrac{1}{3}\\sqrt{3^2 \\cdot 5}-0{,}75\\sqrt{4^2 \\cdot 5}$\n\n$=2\\sqrt{5}+\\dfrac{1}{3} \\cdot 3\\sqrt{5}-0{,}75 \\cdot 4\\sqrt{5}$\n\n$=2\\sqrt{5}+\\sqrt{5}-3\\sqrt{5}$\n\n$=0$\n\nVậy $A=0$."
+ }
+]

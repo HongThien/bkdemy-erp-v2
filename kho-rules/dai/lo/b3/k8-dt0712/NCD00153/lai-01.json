@@ -1,0 +1,9 @@
+[
+ {
+  "ma_cau": "T108000000635",
+  "loai": "tra_loi_ngan",
+  "de": "Vận dụng hằng đẳng thức: Tính $C=-x^4+18x^3+18x^2+18x-161$ tại $x=19$.",
+  "dap_an": "-180",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** với $x=19$ thì hệ số 18 chính là $x-1$, nên viết thay mỗi hệ số 18 bằng $x-1$ để các luỹ thừa của $x$ triệt tiêu lẫn nhau.\n\n**Bước 1.** Nhận ra thay trực tiếp $x=19$ sẽ phải tính $19^4$ và $19^3$ rất lớn, nên tìm mối liên hệ giữa hệ số 18 và giá trị $x=19$.\n\n**Bước 2.** Vì $18=19-1=x-1$ nên thay ba hệ số 18 bằng $x-1$ rồi nhân $(x-1)$ với từng luỹ thừa của $x$ để bỏ ngoặc.\n\n**Bước 3.** Thu gọn: các hạng tử bậc cao đối nhau nên triệt tiêu từng đôi một, chỉ còn một hạng tử chứa $x$ và số hạng tự do.\n\n**Bước 4.** Thay $x=19$ vào biểu thức rất gọn vừa nhận được rồi tính.\n\n**Phần 2. Trình bày**\n\nVì $x=19$ nên $18=x-1$. Khi đó:\n\n$C=-x^4+(x-1)x^3+(x-1)x^2+(x-1)x-161$\n\n$=-x^4+x^4-x^3+x^3-x^2+x^2-x-161$\n\n$=-x-161$.\n\nThay $x=19$ ta được:\n\n$C=-19-161=-180$.\n\nVậy $C=-180$."
+ }
+]

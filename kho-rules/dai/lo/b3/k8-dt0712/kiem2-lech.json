@@ -1,0 +1,44 @@
+[
+ {
+  "ma_cau": "T1080000002932",
+  "tram": "NDB03899",
+  "kiem": "NDB03902",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Kết quả 100 lần tung, dạng liệt kê như bảng; đề không rõ bảng hay lời (C #3: 03902/03899)."
+ },
+ {
+  "ma_cau": "T108000000811",
+  "tram": "NDB00974",
+  "kiem": "NDB00974",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Bốn ý rút gọn, tính giá trị, CM không đổi, tìm x; theo ý cuối nhưng ý rải nhiều dạng."
+ },
+ {
+  "ma_cau": "T108000000812",
+  "tram": "NDB00696",
+  "kiem": "NDB00696",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Ý cuối GTNN hai biến độc lập; ý a, b là rút gọn và tính giá trị, khác dạng."
+ },
+ {
+  "ma_cau": "T108000000905",
+  "tram": "NDB00977",
+  "kiem": "NDB00977",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Nhóm 2–2 tạo tích, HĐT chỉ ở nhân tử cuối; 00976 vs 00977 lẫn."
+ },
+ {
+  "ma_cau": "T108000000917",
+  "tram": "NDB00478",
+  "kiem": "NDB00478",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Bậc ba, ±1 không nghiệm, nghiệm 1/2 không phải ước hệ số tự do như sổ ghi."
+ },
+ {
+  "ma_cau": "T108000000928",
+  "tram": "NDB00977",
+  "kiem": "NDB00976",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Phải tách 2x^2 rồi mới nhóm; sổ không có dạng tách–nhóm đa thức bậc bốn."
+ }
+]

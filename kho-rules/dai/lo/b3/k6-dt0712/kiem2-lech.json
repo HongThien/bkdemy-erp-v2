@@ -1,0 +1,30 @@
+[
+ {
+  "ma_cau": "T1060000005548",
+  "tram": "NDB01307",
+  "kiem": "NDB01307",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Rút thừa số chung giống hệt ở tử, mẫu; lệnh chỉ 'tính giá trị', dựa C#5 chưa chốt."
+ },
+ {
+  "ma_cau": "T106000000313",
+  "tram": "NDB00354",
+  "kiem": "NDB00354",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Nhân cùng cơ số 4^3.4 nhưng 4 là số thường; ranh giới C#6 chưa chốt."
+ },
+ {
+  "ma_cau": "T1060000001555",
+  "tram": "NDB01303",
+  "kiem": "NDB01303",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Tích bốn thừa số tính lần lượt; 15.6=90 có thể coi ghép tròn (C#7 chưa chốt)."
+ },
+ {
+  "ma_cau": "T106000000376",
+  "tram": "NDB00368",
+  "kiem": "NDB00368",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Kiểm số là bội của 6 theo định nghĩa; 6 có thể xét dấu hiệu 2, 3 (00374)."
+ }
+]

@@ -1,0 +1,522 @@
+[
+ {
+  "ma_cau": "T1090000001023",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\sqrt{4x+8}-\\sqrt{x+2}+\\dfrac{3}{2}\\sqrt{16x+32}=14$.",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $4x+8=4(x+2)$ và $16x+32=16(x+2)$ nên mọi căn đều đưa được về bội của $\\sqrt{x+2}$.\n\n**Bước 1.** Tìm điều kiện để cả ba căn thức có nghĩa: biểu thức dưới mỗi căn phải không âm.\n\n**Bước 2.** Đưa thừa số ra ngoài dấu căn ở hai căn đầu và cuối, để cả ba hạng tử cùng chứa $\\sqrt{x+2}$.\n\n**Bước 3.** Cộng các số hạng cùng chứa $\\sqrt{x+2}$ rồi tìm $\\sqrt{x+2}$.\n\n**Bước 4.** Bình phương hai vế (hai vế không âm) để tìm $x$, rồi đối chiếu với điều kiện xác định.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $4x+8 \\ge 0$, $x+2 \\ge 0$ và $16x+32 \\ge 0$, tức là $x \\ge -2$.\n\nVới $x \\ge -2$, ta có $\\sqrt{4x+8}=\\sqrt{4(x+2)}=2\\sqrt{x+2}$ và $\\sqrt{16x+32}=\\sqrt{16(x+2)}=4\\sqrt{x+2}$.\n\nPhương trình trở thành:\n\n$2\\sqrt{x+2}-\\sqrt{x+2}+\\dfrac{3}{2} \\cdot 4\\sqrt{x+2}=14$\n\n$2\\sqrt{x+2}-\\sqrt{x+2}+6\\sqrt{x+2}=14$\n\n$7\\sqrt{x+2}=14$\n\n$\\sqrt{x+2}=2$\n\n$x+2=4$ (bình phương hai vế, hai vế không âm)\n\n$x=2$ (thoả mãn điều kiện $x \\ge -2$)\n\nVậy phương trình đã cho có nghiệm là $x=2$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Giang Biên, Hà Nội (Đề 01)"
+ },
+ {
+  "ma_cau": "T1090000001039",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x+7}{3\\sqrt{x}}$ và $B=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-3}+\\dfrac{2\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{7\\sqrt{x}+3}{9-x}$ với $x>0$, $x\\ne9$.\n1) Tính giá trị của biểu thức $A$ khi $x=4$.\n2) Chứng minh $B=\\dfrac{3\\sqrt{x}}{\\sqrt{x}+3}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý 1 chỉ cần thay $x=4$ (nhớ lấy căn của $4$ trước); ý 2 phải nhận ra $9-x=-(\\sqrt{x}-3)(\\sqrt{x}+3)$ để quy đồng ba phân thức cùng một mẫu chung.\n\n**Bước 1.** Ý 1: kiểm tra $x=4$ thoả điều kiện $x>0$, $x\\ne9$, tính $\\sqrt{4}$ rồi thay vào biểu thức $A$.\n\n**Bước 2.** Ý 2: phân tích $9-x$ thành tích có chứa $\\sqrt{x}-3$ và $\\sqrt{x}+3$ để thấy mẫu chung của cả ba phân thức là $(\\sqrt{x}-3)(\\sqrt{x}+3)$.\n\n**Bước 3.** Ý 2: quy đồng, đổi dấu phân thức thứ ba cho đúng, rồi cộng ba tử thức lại với nhau.\n\n**Bước 4.** Ý 2: thu gọn tử thức, đặt nhân tử chung $\\sqrt{x}-3$ ở tử rồi rút gọn với mẫu để được vế phải cần chứng minh.\n\n**Chú ý:** phân thức thứ ba có mẫu $9-x$ ngược dấu với $x-9$, nên khi quy đồng tử thức $7\\sqrt{x}+3$ mang dấu trừ.\n\n**Phần 2. Trình bày**\n\n1) Với $x=4$ (thoả mãn điều kiện) thì $\\sqrt{x}=2$.\n\nKhi đó $A=\\dfrac{4+7}{3 \\cdot 2}=\\dfrac{11}{6}$.\n\nVậy khi $x=4$ thì $A=\\dfrac{11}{6}$.\n\n2) Với $x>0$, $x\\ne9$, ta có $9-x=-(x-9)=-(\\sqrt{x}-3)(\\sqrt{x}+3)$.\n\n$B=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-3}+\\dfrac{2\\sqrt{x}}{\\sqrt{x}+3}-\\dfrac{7\\sqrt{x}+3}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{(\\sqrt{x}+1)(\\sqrt{x}+3)+2\\sqrt{x}(\\sqrt{x}-3)-(7\\sqrt{x}+3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{x+4\\sqrt{x}+3+2x-6\\sqrt{x}-7\\sqrt{x}-3}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{3x-9\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{3\\sqrt{x}(\\sqrt{x}-3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{3\\sqrt{x}}{\\sqrt{x}+3}$ (vì $\\sqrt{x}-3\\ne0$).\n\nVậy $B=\\dfrac{3\\sqrt{x}}{\\sqrt{x}+3}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Ngô Gia Tự, phường Việt Hưng, Hà Nội (mã đề 01)"
+ },
+ {
+  "ma_cau": "T1090000001041",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $x^2+9x+20=2\\sqrt{3x+10}$.",
+  "dap_an": "-3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $x^2+9x+20=(x+3)^2+(3x+10)+1$ để chuyển phương trình về dạng \"tổng hai bình phương bằng $0$\".\n\n**Bước 1.** Nêu điều kiện xác định của căn thức ở vế phải.\n\n**Bước 2.** Tách vế trái thành bình phương của $x+3$ cộng với chính biểu thức dưới dấu căn cộng thêm $1$, rồi chuyển $2\\sqrt{3x+10}$ sang vế trái.\n\n**Bước 3.** Nhận ra các hạng tử còn lại với $\\sqrt{3x+10}$ tạo thành bình phương $(\\sqrt{3x+10}-1)^2$, nên cả phương trình là tổng của hai bình phương.\n\n**Bước 4.** Vì tổng hai số không âm bằng $0$ khi từng số bằng $0$, giải hai phương trình, đối chiếu điều kiện và thử lại.\n\n**Chú ý:** phải có cả hai bình phương cùng bằng $0$ thì dấu bằng mới xảy ra, nên hai giá trị tìm được từ hai phương trình đó phải trùng nhau.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $3x+10\\ge0$, tức là $x\\ge-\\dfrac{10}{3}$.\n\nTa có $x^2+9x+20=(x^2+6x+9)+(3x+10)+1=(x+3)^2+(3x+10)+1$.\n\nPhương trình đã cho trở thành\n\n$(x+3)^2+(3x+10)+1-2\\sqrt{3x+10}=0$\n\n$(x+3)^2+\\left(\\sqrt{3x+10}\\right)^2-2\\sqrt{3x+10}+1=0$\n\n$(x+3)^2+\\left(\\sqrt{3x+10}-1\\right)^2=0$.\n\nVì $(x+3)^2\\ge0$ và $\\left(\\sqrt{3x+10}-1\\right)^2\\ge0$ nên tổng của chúng bằng $0$ khi và chỉ khi cả hai cùng bằng $0$:\n\n$x+3=0$ suy ra $x=-3$.\n\n$\\sqrt{3x+10}-1=0$ suy ra $\\sqrt{3x+10}=1$, nên $3x+10=1$, suy ra $x=-3$.\n\nCả hai cùng cho $x=-3$, và $x=-3$ thoả mãn điều kiện $x\\ge-\\dfrac{10}{3}$.\n\nThử lại: với $x=-3$, vế trái là $9-27+20=2$, vế phải là $2\\sqrt{-9+10}=2$ (đúng).\n\nVậy phương trình đã cho có nghiệm là $x=-3$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Ngô Gia Tự, phường Việt Hưng, Hà Nội (mã đề 01)"
+ },
+ {
+  "ma_cau": "T1090000001070",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $2\\sqrt{x^2-6x+9}-1=5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức dưới căn là một bình phương, nên căn thức trở thành giá trị tuyệt đối.\n\n**Bước 1.** Nhận ra $x^2-6x+9$ là hằng đẳng thức bình phương của một hiệu, nên điều kiện xác định luôn thoả với mọi $x$.\n\n**Bước 2.** Dùng $\\sqrt{A^2}=|A|$ để bỏ dấu căn, nhớ đây là giá trị tuyệt đối chứ không phải chính biểu thức $A$.\n\n**Bước 3.** Cô lập $|x-3|$ về một vế rồi chia hai vế cho hệ số.\n\n**Bước 4.** Phá giá trị tuyệt đối bằng hai trường hợp biểu thức bên trong bằng số đó hoặc bằng số đối của nó.\n\n**Chú ý:** nếu quên giá trị tuyệt đối mà viết $\\sqrt{(x-3)^2}=x-3$ thì mất một nghiệm.\n\n**Phần 2. Trình bày**\n\nTa có $x^2-6x+9=(x-3)^2\\ge0$ với mọi $x$ nên căn thức luôn xác định.\n\n$2\\sqrt{(x-3)^2}-1=5$\n\n$2|x-3|-1=5$\n\n$2|x-3|=6$\n\n$|x-3|=3$\n\nSuy ra $x-3=3$ hoặc $x-3=-3$.\n\n• $x-3=3$ suy ra $x=6$.\n\n• $x-3=-3$ suy ra $x=0$.\n\nVậy phương trình đã cho có hai nghiệm là $x=0$ và $x=6$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Đức Giang, phường Việt Hưng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001072",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+1}$ và $B=\\dfrac{x+15}{x-9}+\\dfrac{1}{\\sqrt{x}+3}-\\dfrac{4}{\\sqrt{x}-3}$ với $x\\ge0$, $x\\ne9$.\n1) Tính giá trị của biểu thức $A$ khi $x=25$.\n2) Chứng minh: $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$.\n3) Cho $P=A \\cdot B$. Tìm số nguyên $x$ lớn nhất để $P<\\dfrac{3}{5}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung của $B$ là $x-9=(\\sqrt{x}-3)(\\sqrt{x}+3)$; rút gọn $B$ xong thì tích $P=A \\cdot B$ gọn lại rất nhiều và ý 3 trở thành một bất phương trình đơn giản.\n\n**Bước 1.** Ý 1: $x=25$ thoả điều kiện, lấy căn bậc hai của $25$ rồi thay vào $A$ và tính.\n\n**Bước 2.** Ý 2: phân tích mẫu $x-9$ thành tích, quy đồng ba phân thức của $B$ về mẫu chung đó rồi cộng, trừ các tử (chú ý dấu trừ trước phân thức cuối).\n\n**Bước 3.** Ý 2: thu gọn tử, đặt $\\sqrt{x}$ làm nhân tử chung rồi triệt tiêu nhân tử $\\sqrt{x}-3$ (khác $0$ do điều kiện).\n\n**Bước 4.** Ý 3: nhân $A$ với $B$ đã rút gọn, các nhân tử $\\sqrt{x}+3$ ở tử và mẫu triệt tiêu nhau; sau đó giải bất phương trình theo $\\sqrt{x}$.\n\n**Bước 5.** Ý 3: nhân hai vế với số dương $5(\\sqrt{x}+1)$ nên giữ nguyên chiều, bình phương hai vế không âm, rồi đối chiếu điều kiện và chọn số nguyên lớn nhất.\n\n**Chú ý:** nghiệm tìm được của bất phương trình phải kết hợp với điều kiện $x\\ge0$, $x\\ne9$ trước khi chọn số nguyên.\n\n**Phần 2. Trình bày**\n\n1) Với $x=25$ (thoả mãn điều kiện) ta có $\\sqrt{x}=5$.\n\n$A=\\dfrac{5+3}{5+1}$\n\n$A=\\dfrac{8}{6}$\n\n$A=\\dfrac{4}{3}$\n\nVậy $A=\\dfrac{4}{3}$ khi $x=25$.\n\n2) Với $x\\ge0$, $x\\ne9$ ta có $x-9=(\\sqrt{x}-3)(\\sqrt{x}+3)$.\n\n$B=\\dfrac{x+15}{(\\sqrt{x}-3)(\\sqrt{x}+3)}+\\dfrac{\\sqrt{x}-3}{(\\sqrt{x}-3)(\\sqrt{x}+3)}-\\dfrac{4(\\sqrt{x}+3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{x+15+\\sqrt{x}-3-4\\sqrt{x}-12}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{x-3\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{\\sqrt{x}(\\sqrt{x}-3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$\n\nVậy $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$.\n\n3) Với $x\\ge0$, $x\\ne9$ ta có:\n\n$P=A \\cdot B=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+1} \\cdot \\dfrac{\\sqrt{x}}{\\sqrt{x}+3}=\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}$\n\n$P<\\dfrac{3}{5}$ nên $\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}<\\dfrac{3}{5}$.\n\nVì $5(\\sqrt{x}+1)>0$ nên nhân hai vế với $5(\\sqrt{x}+1)$ ta được $5\\sqrt{x}<3(\\sqrt{x}+1)$.\n\n$5\\sqrt{x}<3\\sqrt{x}+3$\n\n$2\\sqrt{x}<3$\n\n$\\sqrt{x}<\\dfrac{3}{2}$\n\nVì hai vế đều không âm nên bình phương hai vế ta được $x<\\dfrac{9}{4}$.\n\nKết hợp điều kiện $x\\ge0$, $x\\ne9$ ta có $0\\le x<\\dfrac{9}{4}$, tức $0\\le x<2{,}25$.\n\nCác số nguyên thoả mãn là $x=0$; $x=1$; $x=2$ nên số nguyên $x$ lớn nhất là $x=2$.\n\nVậy $x=2$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Đức Giang, phường Việt Hưng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001076",
+  "loai": "tu_luan",
+  "de": "Tính: $\\sqrt{12}-10\\sqrt{\\dfrac{3}{25}}+\\sqrt{75}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi căn đều đưa được về dạng (một số) nhân $\\sqrt{3}$ nên cộng trừ được với nhau.\n\n**Bước 1.** Đưa thừa số ra ngoài dấu căn ở $\\sqrt{12}$ và $\\sqrt{75}$ bằng cách tách thành tích của một số chính phương với $3$.\n\n**Bước 2.** Khai căn thương ở số hạng giữa: căn của phân số bằng căn tử chia căn mẫu, rồi nhân với $10$.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{3}$ bằng cách cộng trừ các hệ số của chúng.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{12}-10\\sqrt{\\dfrac{3}{25}}+\\sqrt{75}$\n\n$=\\sqrt{4 \\cdot 3}-10 \\cdot \\dfrac{\\sqrt{3}}{\\sqrt{25}}+\\sqrt{25 \\cdot 3}$\n\n$=2\\sqrt{3}-10 \\cdot \\dfrac{\\sqrt{3}}{5}+5\\sqrt{3}$\n\n$=2\\sqrt{3}-2\\sqrt{3}+5\\sqrt{3}$\n\n$=5\\sqrt{3}$",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 901)"
+ },
+ {
+  "ma_cau": "T1090000001079",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+1}$ và $B=\\dfrac{x+15}{x-9}+\\dfrac{1}{\\sqrt{x}+3}-\\dfrac{4}{\\sqrt{x}-3}$ với $x\\ge0$, $x\\ne9$.\n1) Tính giá trị của biểu thức $A$ khi $x=25$.\n2) Chứng minh: $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$.\n3) Cho $P=A \\cdot B$. Tìm $x$ để $P=\\dfrac{1}{3}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ở ý 2 phải nhận ra $x-9=(\\sqrt{x}-3)(\\sqrt{x}+3)$ để chọn đúng mẫu chung; ở ý 3 dùng kết quả hai ý trước để $P$ gọn đi nhiều.\n\n**Bước 1.** Ý 1: kiểm tra $x=25$ thoả điều kiện, tính $\\sqrt{25}$ rồi thay vào $A$.\n\n**Bước 2.** Ý 2: phân tích mẫu $x-9$ thành tích hai nhân tử, dùng nó làm mẫu chung rồi quy đồng ba phân số của $B$.\n\n**Bước 3.** Ý 2: cộng các tử, thu gọn rồi phân tích tử thành nhân tử để rút gọn nhân tử chung với mẫu.\n\n**Bước 4.** Ý 3: nhân $A$ với $B$ đã rút gọn, các nhân tử $\\sqrt{x}+3$ ở tử và mẫu triệt tiêu nhau.\n\n**Bước 5.** Ý 3: cho $P$ bằng $\\dfrac{1}{3}$, nhân chéo (mẫu dương) để được phương trình bậc nhất theo $\\sqrt{x}$, giải rồi đối chiếu điều kiện.\n\n**Phần 2. Trình bày**\n\n1) Với $x=25$ (thoả mãn điều kiện) thì $\\sqrt{x}=5$.\n\nKhi đó $A=\\dfrac{5+3}{5+1}=\\dfrac{8}{6}=\\dfrac{4}{3}$.\n\nVậy $A=\\dfrac{4}{3}$ khi $x=25$.\n\n2) Với $x\\ge0$, $x\\ne9$, ta có $x-9=(\\sqrt{x}-3)(\\sqrt{x}+3)$ nên:\n\n$B=\\dfrac{x+15}{(\\sqrt{x}-3)(\\sqrt{x}+3)}+\\dfrac{\\sqrt{x}-3}{(\\sqrt{x}-3)(\\sqrt{x}+3)}-\\dfrac{4(\\sqrt{x}+3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{x+15+\\sqrt{x}-3-4\\sqrt{x}-12}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{x-3\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{\\sqrt{x}(\\sqrt{x}-3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$\n\nVậy $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$ (điều phải chứng minh).\n\n3) Với $x\\ge0$, $x\\ne9$, ta có:\n\n$P=A \\cdot B=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+1} \\cdot \\dfrac{\\sqrt{x}}{\\sqrt{x}+3}=\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}$\n\nĐể $P=\\dfrac{1}{3}$ thì $\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}=\\dfrac{1}{3}$.\n\nVì $\\sqrt{x}+1>0$ nên nhân chéo, ta được:\n\n$3\\sqrt{x}=\\sqrt{x}+1$\n\n$2\\sqrt{x}=1$\n\n$\\sqrt{x}=\\dfrac{1}{2}$\n\n$x=\\dfrac{1}{4}$ (thoả mãn điều kiện $x\\ge0$, $x\\ne9$)\n\nVậy $x=\\dfrac{1}{4}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 901)"
+ },
+ {
+  "ma_cau": "T1090000001897",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-3}$; $B=\\dfrac{7}{\\sqrt{x}+1}-\\dfrac{12}{(\\sqrt{x}+1)(3-\\sqrt{x})}$ với $x\\ge0$; $x\\ne9$.\na) Tính giá trị của $A$ khi $x=\\dfrac{9}{4}$.\nb) Rút gọn $M=A-B$.\nc) Tìm các giá trị của $x$ sao cho $M^2<\\dfrac{25}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi dấu phân thức có mẫu chứa $3-\\sqrt{x}$ để mẫu chung là $(\\sqrt{x}+1)(\\sqrt{x}-3)$; ở ý c, $M^2<\\dfrac{25}{4}$ nghĩa là $-\\dfrac{5}{2}<M<\\dfrac{5}{2}$.\n\n**Bước 1.** Ý a: thay $x=\\dfrac{9}{4}$ để có $\\sqrt{x}=\\dfrac{3}{2}$ rồi tính $A$.\n\n**Bước 2.** Ý b: đổi dấu phân thức thứ hai của $B$, quy đồng $B$ và $A$ về mẫu chung rồi trừ.\n\n**Bước 3.** Ý b: phân tích tử thành bình phương và giản ước để được $M$ gọn.\n\n**Bước 4.** Ý c: đổi $M^2<\\dfrac{25}{4}$ thành hai bất đẳng thức cho $M$ và nhận xét $M<1$ nên chỉ cần xét vế còn lại.\n\n**Bước 5.** Ý c: giải bất phương trình $M>-\\dfrac{5}{2}$ bằng cách nhân hai vế với số dương rồi kết hợp điều kiện.\n\n**Phần 2. Trình bày**\n\na) Với $x=\\dfrac{9}{4}$ ta có $\\sqrt{x}=\\dfrac{3}{2}$ nên $A=\\dfrac{\\frac{3}{2}}{\\frac{3}{2}-3}=\\dfrac{\\frac{3}{2}}{-\\frac{3}{2}}=-1$.\n\nb) Với $x\\ge0$, $x\\ne9$:\n\n$B=\\dfrac{7}{\\sqrt{x}+1}+\\dfrac{12}{(\\sqrt{x}+1)(\\sqrt{x}-3)}=\\dfrac{7(\\sqrt{x}-3)+12}{(\\sqrt{x}+1)(\\sqrt{x}-3)}=\\dfrac{7\\sqrt{x}-9}{(\\sqrt{x}+1)(\\sqrt{x}-3)}$.\n\n$A=\\dfrac{\\sqrt{x}(\\sqrt{x}+1)}{(\\sqrt{x}+1)(\\sqrt{x}-3)}=\\dfrac{x+\\sqrt{x}}{(\\sqrt{x}+1)(\\sqrt{x}-3)}$.\n\nDo đó $M=A-B=\\dfrac{x+\\sqrt{x}-7\\sqrt{x}+9}{(\\sqrt{x}+1)(\\sqrt{x}-3)}$\n\n$=\\dfrac{x-6\\sqrt{x}+9}{(\\sqrt{x}+1)(\\sqrt{x}-3)}$\n\n$=\\dfrac{(\\sqrt{x}-3)^2}{(\\sqrt{x}+1)(\\sqrt{x}-3)}$\n\n$=\\dfrac{\\sqrt{x}-3}{\\sqrt{x}+1}$\n\nc) $M^2<\\dfrac{25}{4}$ khi và chỉ khi $-\\dfrac{5}{2}<M<\\dfrac{5}{2}$.\n\nTa có $M-1=\\dfrac{\\sqrt{x}-3-(\\sqrt{x}+1)}{\\sqrt{x}+1}=\\dfrac{-4}{\\sqrt{x}+1}<0$ nên $M<1<\\dfrac{5}{2}$ với mọi $x$ thuộc điều kiện.\n\nDo đó chỉ cần $M>-\\dfrac{5}{2}$, tức là $\\dfrac{\\sqrt{x}-3}{\\sqrt{x}+1}>-\\dfrac{5}{2}$.\n\nVì $2(\\sqrt{x}+1)>0$ nên $2(\\sqrt{x}-3)>-5(\\sqrt{x}+1)$.\n\n$2\\sqrt{x}-6>-5\\sqrt{x}-5$\n\n$7\\sqrt{x}>1$\n\n$\\sqrt{x}>\\dfrac{1}{7}$\n\nDo đó $x>\\dfrac{1}{49}$.\n\nKết hợp điều kiện $x\\ne9$, ta được $x>\\dfrac{1}{49}$ và $x\\ne9$.\n\nVậy $x>\\dfrac{1}{49}$ và $x\\ne9$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thành Công (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000001900",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}+1}{x+\\sqrt{x}+1}$ và $B=\\dfrac{\\sqrt{x}}{x\\sqrt{x}-1}+\\dfrac{1}{\\sqrt{x}-1}$ với $x\\ge0$, $x\\ne1$.\na) Tính giá trị của biểu thức $A$ khi $x=4$.\nb) Rút gọn biểu thức $C=\\dfrac{A}{B}$.\nc) Tìm các giá trị của $x$ để biểu thức $C$ đạt giá trị nhỏ nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu $x\\sqrt{x}-1$ phân tích được thành $(\\sqrt{x}-1)(x+\\sqrt{x}+1)$ nên là mẫu chung của $B$; sau khi chia, $C$ tách được thành $1-\\dfrac{2}{\\sqrt{x}+1}$ để tìm giá trị nhỏ nhất.\n\n**Bước 1.** Ý a: thay $x=4$, tức $\\sqrt{x}=2$, vào $A$.\n\n**Bước 2.** Ý b: phân tích $x\\sqrt{x}-1$, quy đồng hai phân thức của $B$ rồi thu gọn tử thành bình phương của một tổng.\n\n**Bước 3.** Ý b: tính $C=A:B$ bằng cách nhân $A$ với nghịch đảo của $B$ rồi giản ước.\n\n**Bước 4.** Ý c: tách $C=1-\\dfrac{2}{\\sqrt{x}+1}$ và dùng $\\sqrt{x}+1\\ge1$ để chặn giá trị của $\\dfrac{2}{\\sqrt{x}+1}$.\n\n**Phần 2. Trình bày**\n\na) Với $x=4$ ta có $\\sqrt{x}=2$ nên $A=\\dfrac{2+1}{4+2+1}=\\dfrac{3}{7}$.\n\nb) Ta có $x\\sqrt{x}-1=(\\sqrt{x}-1)(x+\\sqrt{x}+1)$. Với $x\\ge0$, $x\\ne1$:\n\n$B=\\dfrac{\\sqrt{x}}{(\\sqrt{x}-1)(x+\\sqrt{x}+1)}+\\dfrac{x+\\sqrt{x}+1}{(\\sqrt{x}-1)(x+\\sqrt{x}+1)}$\n\n$=\\dfrac{x+2\\sqrt{x}+1}{(\\sqrt{x}-1)(x+\\sqrt{x}+1)}$\n\n$=\\dfrac{(\\sqrt{x}+1)^2}{(\\sqrt{x}-1)(x+\\sqrt{x}+1)}$\n\nDo đó\n\n$C=\\dfrac{A}{B}=\\dfrac{\\sqrt{x}+1}{x+\\sqrt{x}+1}\\cdot\\dfrac{(\\sqrt{x}-1)(x+\\sqrt{x}+1)}{(\\sqrt{x}+1)^2}$\n\n$=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+1}$\n\nc) Ta có $C=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+1}=\\dfrac{(\\sqrt{x}+1)-2}{\\sqrt{x}+1}=1-\\dfrac{2}{\\sqrt{x}+1}$.\n\nVì $\\sqrt{x}\\ge0$ nên $\\sqrt{x}+1\\ge1$, suy ra $0<\\dfrac{2}{\\sqrt{x}+1}\\le2$.\n\nDo đó $C=1-\\dfrac{2}{\\sqrt{x}+1}\\ge1-2=-1$.\n\nDấu bằng xảy ra khi $\\sqrt{x}+1=1$, tức $x=0$ (thoả mãn điều kiện).\n\nVậy $C$ đạt giá trị nhỏ nhất bằng $-1$ khi $x=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thành Công (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000001905",
+  "loai": "tu_luan",
+  "de": "Cho các biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}+\\dfrac{2}{x-\\sqrt{x}}$ và $B=\\dfrac{1}{\\sqrt{x}-1}$ với $x>0$; $x\\ne1$.\na) Tính giá trị của biểu thức $B$ khi $x=9$.\nb) Đặt $C=A:B$, rút gọn biểu thức $C$.\nc) Tìm giá trị của $x$ để $C=3$.\nd) So sánh $C$ với $\\dfrac{1}{4}$.\ne) Chứng minh $C>2$.\nf) Tìm $x$ nguyên để biểu thức $C$ có giá trị nguyên.\ng) Tìm giá trị nhỏ nhất của biểu thức $C$.\nh) Tìm các giá trị của $m$ để $x$ thoả mãn bất phương trình $-\\sqrt{x}\\cdot C>\\sqrt{x}+m-3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi rút gọn $C=\\dfrac{x+2}{\\sqrt{x}}=\\sqrt{x}+\\dfrac{2}{\\sqrt{x}}$, các ý c đến g đều dùng dạng này; ý h có $-\\sqrt{x}\\cdot C=-(x+2)$ nên bất phương trình chỉ còn $m<1-x-\\sqrt{x}$.\n\n**Bước 1.** Ý a: thay $\\sqrt{x}=3$ vào biểu thức $B$ rồi tính.\n\n**Bước 2.** Ý b: phân tích $x-\\sqrt{x}=\\sqrt{x}(\\sqrt{x}-1)$, quy đồng $A$ rồi nhân $A$ với nghịch đảo của $B$.\n\n**Bước 3.** Ý c: giải $x+2=3\\sqrt{x}$ bằng cách đặt $\\sqrt{x}$ làm ẩn và phân tích nhân tử.\n\n**Bước 4.** Ý d, e: xét hiệu $C-2$ bằng cách đưa về bình phương của một hiệu cộng một số dương.\n\n**Bước 5.** Ý f: chỉ ra $\\sqrt{x}$ phải là số nguyên (vì $x$ nguyên) rồi tìm các ước.\n\n**Bước 6.** Ý g, h: xét hiệu $C-2\\sqrt{2}$ để được một bình phương không âm; rút gọn $-\\sqrt{x}\\cdot C$ rồi xét xem $m$ nào làm bất phương trình có nghiệm.\n\n**Phần 2. Trình bày**\n\na) Với $x=9$ ta có $\\sqrt{x}=3$ nên $B=\\dfrac{1}{3-1}=\\dfrac{1}{2}$.\n\nb) Với $x>0$, $x\\ne1$:\n\n$A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}+\\dfrac{2}{\\sqrt{x}(\\sqrt{x}-1)}=\\dfrac{x+2}{\\sqrt{x}(\\sqrt{x}-1)}$.\n\nDo đó\n\n$C=A:B=\\dfrac{x+2}{\\sqrt{x}(\\sqrt{x}-1)}\\cdot(\\sqrt{x}-1)=\\dfrac{x+2}{\\sqrt{x}}$.\n\nc) $C=3$ khi và chỉ khi $\\dfrac{x+2}{\\sqrt{x}}=3$, tức $x+2=3\\sqrt{x}$.\n\nSuy ra $x-3\\sqrt{x}+2=0$, hay $(\\sqrt{x}-1)(\\sqrt{x}-2)=0$.\n\nDo đó $\\sqrt{x}=1$ (loại vì $x\\ne1$) hoặc $\\sqrt{x}=2$, suy ra $x=4$ (thoả mãn điều kiện).\n\nVậy $x=4$.\n\nd) Ta có $C=\\dfrac{x+2}{\\sqrt{x}}$ và $C-2=\\dfrac{x-2\\sqrt{x}+2}{\\sqrt{x}}=\\dfrac{(\\sqrt{x}-1)^2+1}{\\sqrt{x}}>0$ (xem ý e), nên $C>2>\\dfrac{1}{4}$.\n\nVậy $C>\\dfrac{1}{4}$.\n\ne) Với $x>0$: $C-2=\\dfrac{x-2\\sqrt{x}+2}{\\sqrt{x}}=\\dfrac{(\\sqrt{x}-1)^2+1}{\\sqrt{x}}$.\n\nVì $(\\sqrt{x}-1)^2+1\\ge1>0$ và $\\sqrt{x}>0$ nên $C-2>0$.\n\nVậy $C>2$.\n\nf) Ta có $C=\\sqrt{x}+\\dfrac{2}{\\sqrt{x}}$. Vì $x$ là số nguyên dương nên $\\sqrt{x}$ hoặc là số nguyên hoặc là số vô tỉ.\n\nNếu $\\sqrt{x}$ vô tỉ và $C=k$ nguyên thì $x+2=k\\sqrt{x}$, suy ra $\\sqrt{x}=\\dfrac{x+2}{k}$ là số hữu tỉ, vô lí. Vậy $\\sqrt{x}$ là số nguyên.\n\nĐặt $\\sqrt{x}=n$ ($n$ nguyên dương, $n\\ne1$). Khi đó $C=n+\\dfrac{2}{n}$ nguyên khi và chỉ khi $n$ là ước của $2$, mà $n\\ne1$ nên $n=2$.\n\nSuy ra $x=4$ và $C=3$.\n\nVậy $x=4$.\n\ng) Với $x>0$: $C-2\\sqrt{2}=\\dfrac{x-2\\sqrt{2}\\sqrt{x}+2}{\\sqrt{x}}=\\dfrac{(\\sqrt{x}-\\sqrt{2})^2}{\\sqrt{x}}\\ge0$.\n\nDo đó $C\\ge2\\sqrt{2}$.\n\nDấu bằng xảy ra khi $\\sqrt{x}=\\sqrt{2}$, tức $x=2$ (thoả mãn điều kiện).\n\nVậy giá trị nhỏ nhất của $C$ bằng $2\\sqrt{2}$, đạt khi $x=2$.\n\nh) Ta có $-\\sqrt{x}\\cdot C=-\\sqrt{x}\\cdot\\dfrac{x+2}{\\sqrt{x}}=-(x+2)$.\n\nBất phương trình trở thành $-x-2>\\sqrt{x}+m-3$, tức $m<1-x-\\sqrt{x}$.\n\nVới mọi $x>0$ thì $x+\\sqrt{x}>0$ nên $1-x-\\sqrt{x}<1$.\n\n• Nếu $m\\ge1$ thì $m\\ge1>1-x-\\sqrt{x}$, bất phương trình vô nghiệm.\n\n• Nếu $m<1$: chọn $x>0$, $x\\ne1$ đủ nhỏ để $x+\\sqrt{x}<1-m$ (chẳng hạn $0<\\sqrt{x}<\\min\\left\\{\\dfrac{1-m}{2};\\dfrac{1}{2}\\right\\}$ thì $\\sqrt{x}<\\dfrac{1-m}{2}$ và $x\\le\\sqrt{x}<\\dfrac{1-m}{2}$, nên $x+\\sqrt{x}<1-m$). Khi đó bất phương trình có nghiệm.\n\nVậy $m<1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thành Công (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002057",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $A=3\\sqrt{\\dfrac{1}{3}}+\\dfrac{1}{2}\\sqrt{48}+\\sqrt{75}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa mọi số hạng về dạng một số nhân với cùng một căn $\\sqrt{3}$ rồi cộng trừ các số hạng cùng chứa căn đó.\n\n**Bước 1.** Biến đổi căn của phân số để đưa về căn có mẫu là số nguyên, tức là khử mẫu trong dấu căn.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn ở $\\sqrt{48}$ và $\\sqrt{75}$.\n\n**Bước 3.** Cộng các số hạng cùng chứa $\\sqrt{3}$ để được kết quả gọn nhất.\n\n**Phần 2. Trình bày**\n\n$A=3\\sqrt{\\dfrac{1}{3}}+\\dfrac{1}{2}\\sqrt{48}+\\sqrt{75}$\n\n$=3\\cdot\\dfrac{\\sqrt{3}}{3}+\\dfrac{1}{2}\\cdot4\\sqrt{3}+5\\sqrt{3}$\n\n$=\\sqrt{3}+2\\sqrt{3}+5\\sqrt{3}$\n\n$=8\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002058",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $B=3\\sqrt{20}-20\\sqrt{\\dfrac{1}{5}}-\\dfrac{4}{\\sqrt{5}+\\sqrt{3}}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân thức có mẫu chứa căn nên trục căn thức ở mẫu bằng biểu thức liên hợp, các số hạng còn lại đưa về cùng chứa $\\sqrt{5}$ rồi cộng trừ.\n\n**Bước 1.** Đưa thừa số ra ngoài dấu căn ở $\\sqrt{20}$ và khử mẫu trong $\\sqrt{\\dfrac{1}{5}}$.\n\n**Bước 2.** Trục căn thức ở mẫu của phân thức bằng cách nhân tử và mẫu với biểu thức liên hợp của mẫu.\n\n**Bước 3.** Gom các số hạng cùng chứa $\\sqrt{5}$ rồi cộng trừ để rút gọn.\n\n**Phần 2. Trình bày**\n\n$B=3\\sqrt{20}-20\\sqrt{\\dfrac{1}{5}}-\\dfrac{4}{\\sqrt{5}+\\sqrt{3}}$\n\n$=3\\cdot2\\sqrt{5}-20\\cdot\\dfrac{\\sqrt{5}}{5}-\\dfrac{4(\\sqrt{5}-\\sqrt{3})}{(\\sqrt{5}+\\sqrt{3})(\\sqrt{5}-\\sqrt{3})}$\n\n$=6\\sqrt{5}-4\\sqrt{5}-\\dfrac{4(\\sqrt{5}-\\sqrt{3})}{5-3}$\n\n$=6\\sqrt{5}-4\\sqrt{5}-2(\\sqrt{5}-\\sqrt{3})$\n\n$=6\\sqrt{5}-4\\sqrt{5}-2\\sqrt{5}+2\\sqrt{3}$\n\n$=2\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002059",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $T=\\left(\\sqrt{\\dfrac{1}{2}}+\\sqrt{4{,}5}+\\sqrt{12{,}5}\\right)\\cdot\\sqrt{2}$.",
+  "dap_an": "9",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân $\\sqrt{2}$ vào từng số hạng trong ngoặc, dùng $\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{ab}$ để mỗi số hạng trở thành căn của một số chính phương.\n\n**Bước 1.** Phân phối phép nhân với $\\sqrt{2}$ cho từng số hạng trong ngoặc.\n\n**Bước 2.** Dùng quy tắc nhân các căn bậc hai để viết mỗi tích thành một căn duy nhất.\n\n**Bước 3.** Khai căn các số chính phương nhận được rồi cộng lại.\n\n**Phần 2. Trình bày**\n\n$T=\\left(\\sqrt{\\dfrac{1}{2}}+\\sqrt{4{,}5}+\\sqrt{12{,}5}\\right)\\cdot\\sqrt{2}$\n\n$=\\sqrt{\\dfrac{1}{2}}\\cdot\\sqrt{2}+\\sqrt{4{,}5}\\cdot\\sqrt{2}+\\sqrt{12{,}5}\\cdot\\sqrt{2}$\n\n$=\\sqrt{\\dfrac{1}{2}\\cdot2}+\\sqrt{4{,}5\\cdot2}+\\sqrt{12{,}5\\cdot2}$\n\n$=\\sqrt{1}+\\sqrt{9}+\\sqrt{25}$\n\n$=1+3+5$\n\n$=9$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002060",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $C=\\sqrt{20}-3\\sqrt{125}-5\\sqrt{45}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa thừa số chính phương ra ngoài dấu căn ở cả ba số hạng để chúng cùng chứa $\\sqrt{5}$ rồi cộng trừ.\n\n**Bước 1.** Phân tích các số dưới dấu căn thành tích của một số chính phương với $5$.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn ở từng số hạng.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{5}$ để rút gọn.\n\n**Phần 2. Trình bày**\n\n$C=\\sqrt{20}-3\\sqrt{125}-5\\sqrt{45}$\n\n$=\\sqrt{4\\cdot5}-3\\sqrt{25\\cdot5}-5\\sqrt{9\\cdot5}$\n\n$=2\\sqrt{5}-3\\cdot5\\sqrt{5}-5\\cdot3\\sqrt{5}$\n\n$=2\\sqrt{5}-15\\sqrt{5}-15\\sqrt{5}$\n\n$=-28\\sqrt{5}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002061",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $D=\\dfrac{3}{\\sqrt{3}-\\sqrt{2}}-2\\sqrt{(\\sqrt{2}-\\sqrt{3})^2}-5\\sqrt{2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trục căn thức ở mẫu của phân thức, và dùng $\\sqrt{A^2}=|A|$ rồi xét dấu của $\\sqrt{2}-\\sqrt{3}$ để bỏ dấu giá trị tuyệt đối.\n\n**Bước 1.** Trục căn thức ở mẫu bằng cách nhân tử và mẫu với biểu thức liên hợp của mẫu.\n\n**Bước 2.** Dùng hằng đẳng thức $\\sqrt{A^2}=|A|$ cho căn thứ hai rồi so sánh $\\sqrt{2}$ với $\\sqrt{3}$ để bỏ dấu giá trị tuyệt đối.\n\n**Bước 3.** Phá ngoặc rồi cộng trừ các số hạng cùng chứa $\\sqrt{3}$ và cùng chứa $\\sqrt{2}$.\n\n**Chú ý:** vì $\\sqrt{2}<\\sqrt{3}$ nên $|\\sqrt{2}-\\sqrt{3}|=\\sqrt{3}-\\sqrt{2}$, không phải $\\sqrt{2}-\\sqrt{3}$.\n\n**Phần 2. Trình bày**\n\n$D=\\dfrac{3}{\\sqrt{3}-\\sqrt{2}}-2\\sqrt{(\\sqrt{2}-\\sqrt{3})^2}-5\\sqrt{2}$\n\n$=\\dfrac{3(\\sqrt{3}+\\sqrt{2})}{(\\sqrt{3}-\\sqrt{2})(\\sqrt{3}+\\sqrt{2})}-2|\\sqrt{2}-\\sqrt{3}|-5\\sqrt{2}$\n\n$=\\dfrac{3(\\sqrt{3}+\\sqrt{2})}{3-2}-2(\\sqrt{3}-\\sqrt{2})-5\\sqrt{2}$ (vì $\\sqrt{2}<\\sqrt{3}$ nên $|\\sqrt{2}-\\sqrt{3}|=\\sqrt{3}-\\sqrt{2}$)\n\n$=3\\sqrt{3}+3\\sqrt{2}-2\\sqrt{3}+2\\sqrt{2}-5\\sqrt{2}$\n\n$=\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002062",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $E=-3\\sqrt{80}+7\\sqrt{45}-\\sqrt{500}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa thừa số chính phương ra ngoài dấu căn ở cả ba số hạng để chúng cùng chứa $\\sqrt{5}$ rồi cộng trừ.\n\n**Bước 1.** Phân tích các số dưới dấu căn thành tích của một số chính phương với $5$.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn ở từng số hạng, giữ nguyên dấu của mỗi số hạng.\n\n**Bước 3.** Cộng trừ các hệ số của $\\sqrt{5}$ để rút gọn.\n\n**Phần 2. Trình bày**\n\n$E=-3\\sqrt{80}+7\\sqrt{45}-\\sqrt{500}$\n\n$=-3\\sqrt{16\\cdot5}+7\\sqrt{9\\cdot5}-\\sqrt{100\\cdot5}$\n\n$=-3\\cdot4\\sqrt{5}+7\\cdot3\\sqrt{5}-10\\sqrt{5}$\n\n$=-12\\sqrt{5}+21\\sqrt{5}-10\\sqrt{5}$\n\n$=-\\sqrt{5}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002063",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $F=\\sqrt{(\\sqrt{3}-2)^2}+\\sqrt{19+8\\sqrt{3}}$.",
+  "dap_an": "6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** căn thứ nhất dùng $\\sqrt{A^2}=|A|$ và xét dấu; căn thứ hai có biểu thức dưới căn là bình phương của một tổng nên viết lại $19+8\\sqrt{3}$ dưới dạng bình phương.\n\n**Bước 1.** Dùng hằng đẳng thức $\\sqrt{A^2}=|A|$ cho căn thứ nhất rồi so sánh $\\sqrt{3}$ với $2$ để bỏ dấu giá trị tuyệt đối.\n\n**Bước 2.** Viết $19+8\\sqrt{3}$ thành bình phương của một tổng dạng $(a+\\sqrt{3})^2$ bằng cách tìm $a$ phù hợp.\n\n**Bước 3.** Khai căn, phá ngoặc rồi cộng trừ để rút gọn.\n\n**Phần 2. Trình bày**\n\nTa có $\\sqrt{3}<2$ nên $\\sqrt{(\\sqrt{3}-2)^2}=|\\sqrt{3}-2|=2-\\sqrt{3}$.\n\nTa có $19+8\\sqrt{3}=16+8\\sqrt{3}+3=4^2+2\\cdot4\\cdot\\sqrt{3}+(\\sqrt{3})^2=(4+\\sqrt{3})^2$.\n\nSuy ra $\\sqrt{19+8\\sqrt{3}}=\\sqrt{(4+\\sqrt{3})^2}=|4+\\sqrt{3}|=4+\\sqrt{3}$.\n\n$F=2-\\sqrt{3}+4+\\sqrt{3}$\n\n$=6$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002064",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $G=\\dfrac{\\sqrt{14}}{\\sqrt{7}}-\\dfrac{5}{1+\\sqrt{2}}+\\dfrac{\\sqrt{28}-2\\sqrt{3}}{\\sqrt{7}-\\sqrt{3}}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi phân thức xử lí một cách riêng: khai căn thương ở số hạng đầu, trục căn thức ở số hạng thứ hai, đưa thừa số ra ngoài rồi rút gọn nhân tử chung ở số hạng thứ ba.\n\n**Bước 1.** Rút gọn phân thức thứ nhất bằng quy tắc khai căn một thương.\n\n**Bước 2.** Trục căn thức ở mẫu của phân thức thứ hai bằng biểu thức liên hợp.\n\n**Bước 3.** Đưa $\\sqrt{28}$ về dạng số nhân với $\\sqrt{7}$ để tử số có nhân tử chung với mẫu rồi rút gọn phân thức thứ ba.\n\n**Bước 4.** Cộng trừ các kết quả để có biểu thức rút gọn.\n\n**Phần 2. Trình bày**\n\n$G=\\dfrac{\\sqrt{14}}{\\sqrt{7}}-\\dfrac{5}{1+\\sqrt{2}}+\\dfrac{\\sqrt{28}-2\\sqrt{3}}{\\sqrt{7}-\\sqrt{3}}$\n\n$=\\sqrt{\\dfrac{14}{7}}-\\dfrac{5(\\sqrt{2}-1)}{(1+\\sqrt{2})(\\sqrt{2}-1)}+\\dfrac{2\\sqrt{7}-2\\sqrt{3}}{\\sqrt{7}-\\sqrt{3}}$\n\n$=\\sqrt{2}-\\dfrac{5(\\sqrt{2}-1)}{2-1}+\\dfrac{2(\\sqrt{7}-\\sqrt{3})}{\\sqrt{7}-\\sqrt{3}}$\n\n$=\\sqrt{2}-5\\sqrt{2}+5+2$\n\n$=7-4\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002065",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $H=\\dfrac{5+2\\sqrt{5}}{\\sqrt{5}}-\\dfrac{1}{\\sqrt{5}-2}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân thức thứ nhất rút gọn được bằng cách đặt $\\sqrt{5}$ làm nhân tử chung ở tử, phân thức thứ hai trục căn thức ở mẫu; hai kết quả bằng nhau.\n\n**Bước 1.** Đặt $\\sqrt{5}$ làm nhân tử chung ở tử số của phân thức thứ nhất rồi rút gọn.\n\n**Bước 2.** Trục căn thức ở mẫu của phân thức thứ hai bằng biểu thức liên hợp.\n\n**Bước 3.** Trừ hai kết quả để được biểu thức rút gọn.\n\n**Phần 2. Trình bày**\n\n$H=\\dfrac{5+2\\sqrt{5}}{\\sqrt{5}}-\\dfrac{1}{\\sqrt{5}-2}$\n\n$=\\dfrac{\\sqrt{5}(\\sqrt{5}+2)}{\\sqrt{5}}-\\dfrac{\\sqrt{5}+2}{(\\sqrt{5}-2)(\\sqrt{5}+2)}$\n\n$=\\sqrt{5}+2-\\dfrac{\\sqrt{5}+2}{5-4}$\n\n$=\\sqrt{5}+2-(\\sqrt{5}+2)$\n\n$=0$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002066",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$; $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}+\\dfrac{2-3\\sqrt{x}}{x-4}$ với $x>0$ và $x\\ne4$.\n1) Tính giá trị của $A$ khi $x=9$.\n2) Rút gọn biểu thức $B$.\n3) Tìm các giá trị nguyên của $x$ để $\\dfrac{B}{A}>\\dfrac{5}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn giải ý 3 cần rút gọn $B$ ở ý 2 trước, rồi lập $\\dfrac{B}{A}$ và đưa bất phương trình về dạng so sánh $\\sqrt{x}$ với một số.\n\n**Bước 1.** Ý 1: thay $x=9$ vào $A$ rồi tính căn bậc hai.\n\n**Bước 2.** Ý 2: phân tích mẫu $x-4$ thành $(\\sqrt{x}-2)(\\sqrt{x}+2)$ để quy đồng mẫu hai phân thức rồi rút gọn tử và mẫu.\n\n**Bước 3.** Ý 3: lập $\\dfrac{B}{A}$ bằng cách nhân $B$ với phân thức nghịch đảo của $A$ rồi rút gọn.\n\n**Bước 4.** Ý 3: khử mẫu bằng cách nhân hai vế với số dương rồi suy ra điều kiện của $\\sqrt{x}$, từ đó có điều kiện của $x$.\n\n**Bước 5.** Ý 3: kết hợp điều kiện xác định và tìm các giá trị nguyên của $x$.\n\n**Chú ý:** nhân hai vế của bất phương trình với biểu thức chứa ẩn chỉ giữ nguyên chiều khi biết biểu thức đó dương.\n\n**Phần 2. Trình bày**\n\n1) Với $x=9$ (thoả mãn điều kiện), ta có\n\n$A=\\dfrac{\\sqrt{9}}{\\sqrt{9}+3}=\\dfrac{3}{3+3}=\\dfrac{1}{2}$.\n\nVậy khi $x=9$ thì $A=\\dfrac{1}{2}$.\n\n2) Với $x>0$, $x\\ne4$, ta có $x-4=(\\sqrt{x}-2)(\\sqrt{x}+2)$.\n\n$B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}+\\dfrac{2-3\\sqrt{x}}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{(\\sqrt{x}-1)(\\sqrt{x}+2)+2-3\\sqrt{x}}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{x+2\\sqrt{x}-\\sqrt{x}-2+2-3\\sqrt{x}}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{x-2\\sqrt{x}}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{\\sqrt{x}(\\sqrt{x}-2)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$\n\nVậy $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$.\n\n3) Với $x>0$, $x\\ne4$, ta có\n\n$\\dfrac{B}{A}=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}\\cdot\\dfrac{\\sqrt{x}+3}{\\sqrt{x}}=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+2}$.\n\nĐể $\\dfrac{B}{A}>\\dfrac{5}{4}$ thì $\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+2}>\\dfrac{5}{4}$.\n\nVì $\\sqrt{x}+2>0$ nên nhân hai vế với $4(\\sqrt{x}+2)>0$, ta được $4(\\sqrt{x}+3)>5(\\sqrt{x}+2)$.\n\n$4\\sqrt{x}+12>5\\sqrt{x}+10$\n\n$2>\\sqrt{x}$\n\nSuy ra $\\sqrt{x}<2$, do đó $x<4$.\n\nKết hợp điều kiện $x>0$, $x\\ne4$, ta được $0<x<4$.\n\nVì $x$ nguyên nên $x\\in\\{1;2;3\\}$.\n\nVậy các giá trị nguyên của $x$ cần tìm là $x=1$, $x=2$, $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002067",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{2\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-3}+\\dfrac{3-11\\sqrt{x}}{9-x}$; $B=\\dfrac{\\sqrt{x}-3}{\\sqrt{x}+1}$ với $0\\le x\\ne9$.\na) Tính giá trị của $B$ tại $x=36$.\nb) Rút gọn $A$.\nc) Tìm số nguyên $x$ để $P=A\\cdot B$ là số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý c dùng kết quả rút gọn $A$ ở ý b; sau khi nhân với $B$, tích $P$ viết được dưới dạng một số trừ một phân thức, từ đó chặn được các giá trị nguyên của $P$.\n\n**Bước 1.** Ý a: thay $x=36$ vào $B$ rồi tính căn bậc hai.\n\n**Bước 2.** Ý b: đổi mẫu $9-x$ thành $-(x-9)$ rồi quy đồng mẫu ba phân thức với mẫu chung $(\\sqrt{x}-3)(\\sqrt{x}+3)$.\n\n**Bước 3.** Ý b: rút gọn tử số, phân tích thành nhân tử rồi giản ước với mẫu số.\n\n**Bước 4.** Ý c: tính $P=A\\cdot B$ rồi viết $P=3-\\dfrac{3}{\\sqrt{x}+1}$ để đánh giá khoảng giá trị của $P$.\n\n**Bước 5.** Ý c: liệt kê các giá trị nguyên có thể có của $P$, giải từng trường hợp rồi chọn các giá trị $x$ nguyên.\n\n**Chú ý:** phải chọn $x$ nguyên và thoả mãn điều kiện $0\\le x\\ne9$.\n\n**Phần 2. Trình bày**\n\na) Với $x=36$ (thoả mãn điều kiện), ta có\n\n$B=\\dfrac{\\sqrt{36}-3}{\\sqrt{36}+1}=\\dfrac{6-3}{6+1}=\\dfrac{3}{7}$.\n\nVậy khi $x=36$ thì $B=\\dfrac{3}{7}$.\n\nb) Với $0\\le x\\ne9$, ta có $9-x=-(x-9)=-(\\sqrt{x}-3)(\\sqrt{x}+3)$.\n\n$A=\\dfrac{2\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-3}+\\dfrac{11\\sqrt{x}-3}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{2\\sqrt{x}(\\sqrt{x}-3)+(\\sqrt{x}+1)(\\sqrt{x}+3)+11\\sqrt{x}-3}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{2x-6\\sqrt{x}+x+4\\sqrt{x}+3+11\\sqrt{x}-3}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{3x+9\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{3\\sqrt{x}(\\sqrt{x}+3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{3\\sqrt{x}}{\\sqrt{x}-3}$\n\nVậy $A=\\dfrac{3\\sqrt{x}}{\\sqrt{x}-3}$.\n\nc) Với $0\\le x\\ne9$, ta có\n\n$P=A\\cdot B=\\dfrac{3\\sqrt{x}}{\\sqrt{x}-3}\\cdot\\dfrac{\\sqrt{x}-3}{\\sqrt{x}+1}=\\dfrac{3\\sqrt{x}}{\\sqrt{x}+1}$.\n\n$P=\\dfrac{3(\\sqrt{x}+1)-3}{\\sqrt{x}+1}=3-\\dfrac{3}{\\sqrt{x}+1}$.\n\nVì $\\sqrt{x}\\ge0$ nên $\\sqrt{x}+1\\ge1$, suy ra $0<\\dfrac{3}{\\sqrt{x}+1}\\le3$.\n\nDo đó $0\\le P<3$.\n\nVì $P$ là số nguyên nên $P\\in\\{0;1;2\\}$.\n\n• $P=0$ thì $3\\sqrt{x}=0$, suy ra $x=0$ (là số nguyên, thoả mãn điều kiện).\n\n• $P=1$ thì $3\\sqrt{x}=\\sqrt{x}+1$, suy ra $\\sqrt{x}=\\dfrac{1}{2}$, do đó $x=\\dfrac{1}{4}$ (không là số nguyên, loại).\n\n• $P=2$ thì $3\\sqrt{x}=2(\\sqrt{x}+1)$, suy ra $\\sqrt{x}=2$, do đó $x=4$ (là số nguyên, thoả mãn điều kiện).\n\nVậy các giá trị nguyên của $x$ cần tìm là $x=0$ và $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002068",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+2}$; $B=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}-\\dfrac{3}{\\sqrt{x}+2}+\\dfrac{12}{4-x}$ ($x\\ge0$; $x\\ne4$).\na) Tính giá trị biểu thức $A$ tại $x=25$.\nb) Chứng minh: $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}$.\nc) Biết $P=A\\cdot B$; tìm giá trị của $x$ để $|P|>P$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý c dùng kết quả của ý b để tính $P$ gọn, rồi nhận ra $|P|>P$ chỉ xảy ra khi $P$ âm.\n\n**Bước 1.** Ý a: thay $x=25$ vào $A$ rồi tính căn bậc hai.\n\n**Bước 2.** Ý b: đổi mẫu $4-x$ thành $-(x-4)$ rồi quy đồng mẫu ba phân thức với mẫu chung $(\\sqrt{x}-2)(\\sqrt{x}+2)$.\n\n**Bước 3.** Ý b: rút gọn tử số, phân tích thành nhân tử rồi giản ước với mẫu số để ra đúng biểu thức cần chứng minh.\n\n**Bước 4.** Ý c: tính $P=A\\cdot B$ rồi giản ước nhân tử chung.\n\n**Bước 5.** Ý c: xét hai trường hợp $P\\ge0$ và $P<0$ để biết khi nào $|P|>P$, rồi giải bất phương trình nhận được.\n\n**Chú ý:** kết quả phải thoả mãn điều kiện $x\\ge0$ và $x\\ne4$.\n\n**Phần 2. Trình bày**\n\na) Với $x=25$ (thoả mãn điều kiện), ta có\n\n$A=\\dfrac{\\sqrt{25}-2}{\\sqrt{25}+2}=\\dfrac{5-2}{5+2}=\\dfrac{3}{7}$.\n\nVậy khi $x=25$ thì $A=\\dfrac{3}{7}$.\n\nb) Với $x\\ge0$, $x\\ne4$, ta có $4-x=-(x-4)=-(\\sqrt{x}-2)(\\sqrt{x}+2)$.\n\n$B=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}-\\dfrac{3}{\\sqrt{x}+2}-\\dfrac{12}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{(\\sqrt{x}+2)^2-3(\\sqrt{x}-2)-12}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{x+4\\sqrt{x}+4-3\\sqrt{x}+6-12}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{x+\\sqrt{x}-2}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{(\\sqrt{x}-1)(\\sqrt{x}+2)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}$\n\nVậy $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}$.\n\nc) Với $x\\ge0$, $x\\ne4$, ta có\n\n$P=A\\cdot B=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+2}\\cdot\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+2}$.\n\n• Nếu $P\\ge0$ thì $|P|=P$, không thoả mãn $|P|>P$.\n\n• Nếu $P<0$ thì $|P|=-P>0>P$, thoả mãn $|P|>P$.\n\nDo đó $|P|>P$ khi và chỉ khi $P<0$.\n\nTa có $\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+2}<0$.\n\nVì $\\sqrt{x}+2>0$ nên $\\sqrt{x}-1<0$.\n\nSuy ra $\\sqrt{x}<1$, do đó $x<1$.\n\nKết hợp điều kiện $x\\ge0$, $x\\ne4$, ta được $0\\le x<1$.\n\nVậy $|P|>P$ khi $0\\le x<1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002071",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $x$ thoả mãn $\\sqrt{2x-3}=3$ là:",
+  "lua_chon": [
+   "$3$",
+   "$6$",
+   "$9$",
+   "$12$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có ẩn trong dấu căn, hai vế đều không âm nên bình phương hai vế để khử căn.\n\n**Bước 1.** Nêu điều kiện để biểu thức dưới dấu căn không âm, vì vế phải $3$ là số dương nên phép bình phương là hợp lệ.\n\n**Bước 2.** Bình phương hai vế để được phương trình bậc nhất rồi giải tìm $x$.\n\n**Bước 3.** Đối chiếu giá trị tìm được với điều kiện và với các phương án.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $2x-3\\ge0$.\n\nBình phương hai vế (hai vế không âm), ta được $2x-3=9$.\n\n$2x=12$\n\n$x=6$\n\nGiá trị $x=6$ thoả mãn điều kiện $2x-3\\ge0$.\n\nVậy $x=6$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002072",
+  "loai": "trac_nghiem",
+  "de": "Rút gọn biểu thức $\\sqrt{2x}+\\sqrt{8x}-\\sqrt{18x}$ với $x\\ge0$ được kết quả là:",
+  "lua_chon": [
+   "$-10\\sqrt{x}$",
+   "$\\sqrt{x}$",
+   "$0$",
+   "$10\\sqrt{2x}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa thừa số chính phương ra ngoài dấu căn để cả ba số hạng cùng chứa một căn giống nhau rồi cộng trừ các hệ số.\n\n**Bước 1.** Phân tích $8x$ và $18x$ thành tích của một số chính phương với $2x$.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn bằng phép khai căn một tích.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{2x}$ bằng cách cộng trừ hệ số, rồi chọn phương án.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{2x}+\\sqrt{8x}-\\sqrt{18x}$\n\n$=\\sqrt{2x}+\\sqrt{4\\cdot2x}-\\sqrt{9\\cdot2x}$\n\n$=\\sqrt{2x}+2\\sqrt{2x}-3\\sqrt{2x}$\n\n$=(1+2-3)\\sqrt{2x}$\n\n$=0$\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002073",
+  "loai": "trac_nghiem",
+  "de": "Giá trị biểu thức $A=\\left(45-\\sqrt{2024}\\right)\\left(45+2\\sqrt{506}\\right)$ bằng:",
+  "lua_chon": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhận ra $2\\sqrt{506}$ chính là $\\sqrt{2024}$ nên hai thừa số có dạng hiệu và tổng của cùng hai số, áp dụng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 1.** Đưa số $2$ vào trong dấu căn để so sánh $2\\sqrt{506}$ với $\\sqrt{2024}$.\n\n**Bước 2.** Viết lại tích thành $(a-b)(a+b)$ với $a=45$ và $b=\\sqrt{2024}$.\n\n**Bước 3.** Áp dụng hằng đẳng thức rồi tính $45^2$ và trừ đi $2024$.\n\n**Phần 2. Trình bày**\n\nTa có $2\\sqrt{506}=\\sqrt{4\\cdot506}=\\sqrt{2024}$.\n\nDo đó $A=\\left(45-\\sqrt{2024}\\right)\\left(45+\\sqrt{2024}\\right)$.\n\n$A=45^2-\\left(\\sqrt{2024}\\right)^2$\n\n$A=2025-2024$\n\n$A=1$\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002076",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}\\right)\\cdot\\dfrac{x-1}{x+1}$ với $x\\ge0$, $x\\ne1$.\nRút gọn biểu thức được $A=\\dfrac{a\\sqrt{x}}{x+b}$. Tính $a+b$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quy đồng hai phân thức trong ngoặc với mẫu chung $x-1$, rồi nhân với phân thức còn lại để các nhân tử $x-1$ triệt tiêu.\n\n**Bước 1.** Nhận ra mẫu chung của hai phân thức trong ngoặc là $\\left(\\sqrt{x}-1\\right)\\left(\\sqrt{x}+1\\right)=x-1$.\n\n**Bước 2.** Quy đồng, trừ hai phân thức và rút gọn tử số để còn một phân thức đơn giản.\n\n**Bước 3.** Nhân với $\\dfrac{x-1}{x+1}$, triệt tiêu nhân tử chung rồi đối chiếu với dạng $\\dfrac{a\\sqrt{x}}{x+b}$ để đọc $a$ và $b$.\n\n**Phần 2. Trình bày**\n\nVới $x\\ge0$, $x\\ne1$, ta có:\n\n$A=\\left(\\dfrac{\\sqrt{x}\\left(\\sqrt{x}+1\\right)}{\\left(\\sqrt{x}-1\\right)\\left(\\sqrt{x}+1\\right)}-\\dfrac{\\sqrt{x}\\left(\\sqrt{x}-1\\right)}{\\left(\\sqrt{x}-1\\right)\\left(\\sqrt{x}+1\\right)}\\right)\\cdot\\dfrac{x-1}{x+1}$\n\n$=\\dfrac{x+\\sqrt{x}-x+\\sqrt{x}}{x-1}\\cdot\\dfrac{x-1}{x+1}$\n\n$=\\dfrac{2\\sqrt{x}}{x-1}\\cdot\\dfrac{x-1}{x+1}$\n\n$=\\dfrac{2\\sqrt{x}}{x+1}$\n\nĐồng nhất với $A=\\dfrac{a\\sqrt{x}}{x+b}$, ta được $a=2$, $b=1$.\n\nVậy $a+b=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002077",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}\\right)\\cdot\\dfrac{x-1}{x+1}$ với $x\\ge0$, $x\\ne1$.\nCho biểu thức $B=\\dfrac{x+1}{\\sqrt{x}+2}$. Tìm giá trị nguyên dương của $x$ để $P=A\\cdot B$ có giá trị nguyên.",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi nhân $A$ với $B$ thì $P$ chỉ còn một phân thức theo $\\sqrt{x}$, tách thành \"một số trừ một phân thức\" để chặn $P$ giữa hai số nguyên liên tiếp.\n\n**Bước 1.** Rút gọn $A$ về dạng $\\dfrac{2\\sqrt{x}}{x+1}$ rồi nhân với $B$ để các nhân tử $x+1$ triệt tiêu.\n\n**Bước 2.** Tách $P$ thành $2-\\dfrac{4}{\\sqrt{x}+2}$ bằng cách chia tử cho mẫu.\n\n**Bước 3.** Với $x$ nguyên dương, đánh giá $\\dfrac{4}{\\sqrt{x}+2}$ để chặn $P$ trong khoảng giữa hai số nguyên, chỉ còn một giá trị nguyên khả dĩ.\n\n**Bước 4.** Giải phương trình $P$ bằng giá trị đó, tìm $x$ và đối chiếu điều kiện $x$ nguyên dương, $x\\ne1$.\n\n**Phần 2. Trình bày**\n\nTa có $A=\\dfrac{2\\sqrt{x}}{x+1}$ (câu 15).\n\n$P=A\\cdot B=\\dfrac{2\\sqrt{x}}{x+1}\\cdot\\dfrac{x+1}{\\sqrt{x}+2}=\\dfrac{2\\sqrt{x}}{\\sqrt{x}+2}$\n\n$P=\\dfrac{2\\left(\\sqrt{x}+2\\right)-4}{\\sqrt{x}+2}=2-\\dfrac{4}{\\sqrt{x}+2}$\n\nVì $x$ là số nguyên dương nên $\\sqrt{x}>0$, suy ra $\\sqrt{x}+2>2$ và $0<\\dfrac{4}{\\sqrt{x}+2}<2$.\n\nDo đó $0<P<2$.\n\nMà $P$ là số nguyên nên $P=1$.\n\nVới $P=1$, ta có $2\\sqrt{x}=\\sqrt{x}+2$.\n\n$\\sqrt{x}=2$\n\n$x=4$\n\nGiá trị $x=4$ là số nguyên dương, thoả mãn $x\\ne1$.\n\nVậy $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002078",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}\\right)\\cdot\\dfrac{x-1}{x+1}$ với $x\\ge0$, $x\\ne1$.\nCó bao nhiêu giá trị của $x$ để $A=1$?",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa phương trình $A=1$ về dạng bình phương một biểu thức bằng $0$, rồi nhớ đối chiếu nghiệm tìm được với điều kiện $x\\ne1$ của đề.\n\n**Bước 1.** Rút gọn $A$ về $\\dfrac{2\\sqrt{x}}{x+1}$ rồi viết phương trình $A=1$ dưới dạng không còn mẫu.\n\n**Bước 2.** Chuyển mọi hạng tử về một vế và nhận ra hằng đẳng thức bình phương của một hiệu.\n\n**Bước 3.** Giải phương trình tìm $x$, rồi đối chiếu với điều kiện xác định để biết có bao nhiêu giá trị được nhận.\n\n**Phần 2. Trình bày**\n\nVới $x\\ge0$, $x\\ne1$, ta có $A=\\dfrac{2\\sqrt{x}}{x+1}$ (câu 15).\n\n$A=1$ nên $\\dfrac{2\\sqrt{x}}{x+1}=1$.\n\n$2\\sqrt{x}=x+1$\n\n$x-2\\sqrt{x}+1=0$\n\n$\\left(\\sqrt{x}-1\\right)^2=0$\n\n$\\sqrt{x}=1$\n\n$x=1$\n\nGiá trị $x=1$ không thoả mãn điều kiện $x\\ne1$ nên bị loại.\n\nVậy không có giá trị nào của $x$ để $A=1$, đáp số là $0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002083",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{200}-\\sqrt{32}+\\sqrt{72}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa thừa số chính phương ra ngoài dấu căn để các căn đều có dạng một số nhân với cùng một căn $\\sqrt{2}$, rồi cộng trừ các hệ số.\n\n**Bước 1.** Phân tích $200$, $32$, $72$ thành tích của một số chính phương với $2$.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn bằng phép khai căn một tích.\n\n**Bước 3.** Cộng trừ các hệ số của $\\sqrt{2}$ để được kết quả gọn.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{200}-\\sqrt{32}+\\sqrt{72}$\n\n$=\\sqrt{100\\cdot2}-\\sqrt{16\\cdot2}+\\sqrt{36\\cdot2}$\n\n$=10\\sqrt{2}-4\\sqrt{2}+6\\sqrt{2}$\n\n$=(10-4+6)\\sqrt{2}$\n\n$=12\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002084",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{12}+\\sqrt{27}-\\sqrt{48}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba số $12$, $27$, $48$ đều chứa thừa số chính phương nhân với $3$, nên đưa ra ngoài căn để còn cùng căn $\\sqrt{3}$.\n\n**Bước 1.** Phân tích từng số dưới dấu căn thành tích của một số chính phương với $3$.\n\n**Bước 2.** Khai căn phần chính phương để đưa ra ngoài dấu căn.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{3}$ bằng cách cộng trừ hệ số.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{12}+\\sqrt{27}-\\sqrt{48}$\n\n$=\\sqrt{4\\cdot3}+\\sqrt{9\\cdot3}-\\sqrt{16\\cdot3}$\n\n$=2\\sqrt{3}+3\\sqrt{3}-4\\sqrt{3}$\n\n$=(2+3-4)\\sqrt{3}$\n\n$=\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002085",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{18}-\\sqrt{50}+\\sqrt{98}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số $18$, $50$, $98$ đều là bình phương của một số nhân với $2$, nên sau khi đưa ra ngoài căn chúng có cùng căn $\\sqrt{2}$.\n\n**Bước 1.** Phân tích $18$, $50$, $98$ thành tích của một số chính phương với $2$.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài dấu căn.\n\n**Bước 3.** Cộng trừ các hệ số của $\\sqrt{2}$.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{18}-\\sqrt{50}+\\sqrt{98}$\n\n$=\\sqrt{9\\cdot2}-\\sqrt{25\\cdot2}+\\sqrt{49\\cdot2}$\n\n$=3\\sqrt{2}-5\\sqrt{2}+7\\sqrt{2}$\n\n$=(3-5+7)\\sqrt{2}$\n\n$=5\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002086",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $40\\sqrt{\\dfrac{25}{6}}-10\\sqrt{\\dfrac{3}{2}}-12\\sqrt{\\dfrac{98}{3}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khử mẫu trong từng căn bằng cách nhân tử và mẫu để mẫu thành số chính phương, khi đó cả ba số hạng đều có dạng một số nhân với $\\sqrt{6}$.\n\n**Bước 1.** Viết mỗi căn của một phân số thành thương hai căn rồi trục căn ở mẫu, nhận ra căn chung là $\\sqrt{6}$.\n\n**Bước 2.** Nhân các hệ số ngoài căn với kết quả vừa rút gọn ở từng số hạng.\n\n**Bước 3.** Cộng trừ các hệ số của $\\sqrt{6}$ bằng cách quy đồng.\n\n**Phần 2. Trình bày**\n\nTa có $\\sqrt{\\dfrac{25}{6}}=\\dfrac{5}{\\sqrt{6}}=\\dfrac{5\\sqrt{6}}{6}$, $\\sqrt{\\dfrac{3}{2}}=\\dfrac{\\sqrt{6}}{2}$, $\\sqrt{\\dfrac{98}{3}}=\\dfrac{7\\sqrt{2}}{\\sqrt{3}}=\\dfrac{7\\sqrt{6}}{3}$.\n\n$40\\sqrt{\\dfrac{25}{6}}-10\\sqrt{\\dfrac{3}{2}}-12\\sqrt{\\dfrac{98}{3}}$\n\n$=40\\cdot\\dfrac{5\\sqrt{6}}{6}-10\\cdot\\dfrac{\\sqrt{6}}{2}-12\\cdot\\dfrac{7\\sqrt{6}}{3}$\n\n$=\\dfrac{100\\sqrt{6}}{3}-5\\sqrt{6}-28\\sqrt{6}$\n\n$=\\left(\\dfrac{100}{3}-33\\right)\\sqrt{6}$\n\n$=\\dfrac{\\sqrt{6}}{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002087",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\left(\\sqrt{8}+\\sqrt{3}\\right)\\sqrt{6}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân $\\sqrt{6}$ vào từng số hạng trong ngoặc rồi dùng quy tắc nhân các căn bậc hai và đưa thừa số ra ngoài.\n\n**Bước 1.** Phân phối $\\sqrt{6}$ cho hai số hạng trong ngoặc.\n\n**Bước 2.** Nhân hai căn thành một căn của tích bằng quy tắc nhân các căn bậc hai.\n\n**Bước 3.** Đưa thừa số chính phương ra ngoài dấu căn để được kết quả gọn.\n\n**Phần 2. Trình bày**\n\n$\\left(\\sqrt{8}+\\sqrt{3}\\right)\\sqrt{6}$\n\n$=\\sqrt{8}\\cdot\\sqrt{6}+\\sqrt{3}\\cdot\\sqrt{6}$\n\n$=\\sqrt{48}+\\sqrt{18}$\n\n$=\\sqrt{16\\cdot3}+\\sqrt{9\\cdot2}$\n\n$=4\\sqrt{3}+3\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002088",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{4{,}5}-\\dfrac{1}{2}\\sqrt{72}+5\\sqrt{\\dfrac{1}{2}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $4{,}5$ thành phân số $\\dfrac{9}{2}$ và khử mẫu để cả ba số hạng đều có dạng một số nhân với $\\sqrt{2}$.\n\n**Bước 1.** Đổi $4{,}5=\\dfrac{9}{2}$ rồi khử mẫu ở $\\sqrt{\\dfrac{9}{2}}$ và $\\sqrt{\\dfrac{1}{2}}$.\n\n**Bước 2.** Đưa thừa số ra ngoài căn ở $\\sqrt{72}$.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{2}$ bằng cách cộng trừ hệ số.\n\n**Phần 2. Trình bày**\n\nTa có $\\sqrt{4{,}5}=\\sqrt{\\dfrac{9}{2}}=\\dfrac{3}{\\sqrt{2}}=\\dfrac{3\\sqrt{2}}{2}$, $\\sqrt{72}=\\sqrt{36\\cdot2}=6\\sqrt{2}$, $\\sqrt{\\dfrac{1}{2}}=\\dfrac{\\sqrt{2}}{2}$.\n\n$\\sqrt{4{,}5}-\\dfrac{1}{2}\\sqrt{72}+5\\sqrt{\\dfrac{1}{2}}$\n\n$=\\dfrac{3\\sqrt{2}}{2}-\\dfrac{1}{2}\\cdot6\\sqrt{2}+5\\cdot\\dfrac{\\sqrt{2}}{2}$\n\n$=\\dfrac{3\\sqrt{2}}{2}-3\\sqrt{2}+\\dfrac{5\\sqrt{2}}{2}$\n\n$=\\left(\\dfrac{3}{2}-3+\\dfrac{5}{2}\\right)\\sqrt{2}$\n\n$=\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002089",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $3\\sqrt{5}-\\sqrt{\\left(1-\\sqrt{5}\\right)^2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** căn của một bình phương bằng giá trị tuyệt đối của biểu thức trong căn, nên phải xét dấu của $1-\\sqrt{5}$.\n\n**Bước 1.** Dùng $\\sqrt{A^2}=|A|$ để bỏ dấu căn ngoài.\n\n**Bước 2.** So sánh $1$ với $\\sqrt{5}$ để xác định dấu rồi bỏ dấu giá trị tuyệt đối.\n\n**Bước 3.** Phá ngoặc và cộng trừ các số hạng cùng chứa $\\sqrt{5}$ với nhau.\n\n**Phần 2. Trình bày**\n\n$3\\sqrt{5}-\\sqrt{\\left(1-\\sqrt{5}\\right)^2}$\n\n$=3\\sqrt{5}-\\left|1-\\sqrt{5}\\right|$\n\nVì $\\sqrt{5}>1$ nên $1-\\sqrt{5}<0$, suy ra $\\left|1-\\sqrt{5}\\right|=\\sqrt{5}-1$.\n\n$=3\\sqrt{5}-\\left(\\sqrt{5}-1\\right)$\n\n$=2\\sqrt{5}+1$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002090",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{\\left(\\sqrt{3}-\\sqrt{2}\\right)^2}+\\sqrt{2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $\\sqrt{A^2}=|A|$ nên cần biết $\\sqrt{3}-\\sqrt{2}$ dương hay âm trước khi bỏ căn.\n\n**Bước 1.** Bỏ dấu căn ngoài bằng giá trị tuyệt đối.\n\n**Bước 2.** So sánh $\\sqrt{3}$ với $\\sqrt{2}$ để bỏ dấu giá trị tuyệt đối.\n\n**Bước 3.** Cộng các số hạng, chú ý hai căn $\\sqrt{2}$ triệt tiêu.\n\n**Phần 2. Trình bày**\n\n$\\sqrt{\\left(\\sqrt{3}-\\sqrt{2}\\right)^2}+\\sqrt{2}$\n\n$=\\left|\\sqrt{3}-\\sqrt{2}\\right|+\\sqrt{2}$\n\nVì $\\sqrt{3}>\\sqrt{2}$ nên $\\left|\\sqrt{3}-\\sqrt{2}\\right|=\\sqrt{3}-\\sqrt{2}$.\n\n$=\\sqrt{3}-\\sqrt{2}+\\sqrt{2}$\n\n$=\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002091",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{6-4\\sqrt{2}}+\\sqrt{22-12\\sqrt{2}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi biểu thức dưới căn có thể viết thành bình phương của một hiệu có dạng $a-b\\sqrt{2}$ nhờ hằng đẳng thức $(A-B)^2$.\n\n**Bước 1.** Với $6-4\\sqrt{2}$, tách $4\\sqrt{2}=2\\cdot2\\cdot\\sqrt{2}$ để thấy $A=2$, $B=\\sqrt{2}$ và kiểm tra $A^2+B^2=6$.\n\n**Bước 2.** Với $22-12\\sqrt{2}$, tách $12\\sqrt{2}=2\\cdot3\\sqrt{2}\\cdot2$ để thấy $A=3\\sqrt{2}$, $B=2$ và kiểm tra $A^2+B^2=22$.\n\n**Bước 3.** Bỏ căn bằng giá trị tuyệt đối, xét dấu từng hiệu rồi cộng lại.\n\n**Phần 2. Trình bày**\n\nTa có $6-4\\sqrt{2}=4-4\\sqrt{2}+2=\\left(2-\\sqrt{2}\\right)^2$.\n\nTa có $22-12\\sqrt{2}=18-12\\sqrt{2}+4=\\left(3\\sqrt{2}-2\\right)^2$.\n\n$\\sqrt{6-4\\sqrt{2}}+\\sqrt{22-12\\sqrt{2}}$\n\n$=\\left|2-\\sqrt{2}\\right|+\\left|3\\sqrt{2}-2\\right|$\n\nVì $2>\\sqrt{2}$ và $3\\sqrt{2}>2$ nên hai hiệu đều dương.\n\n$=2-\\sqrt{2}+3\\sqrt{2}-2$\n\n$=2\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002092",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{17-12\\sqrt{2}}+\\sqrt{9+4\\sqrt{2}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết mỗi biểu thức dưới căn thành bình phương của một tổng hoặc một hiệu có chứa $\\sqrt{2}$.\n\n**Bước 1.** Với $17-12\\sqrt{2}$, tách $12\\sqrt{2}=2\\cdot3\\cdot2\\sqrt{2}$ để thấy hiệu hai số $3$ và $2\\sqrt{2}$.\n\n**Bước 2.** Với $9+4\\sqrt{2}$, tách $4\\sqrt{2}=2\\cdot1\\cdot2\\sqrt{2}$ để thấy tổng hai số $1$ và $2\\sqrt{2}$.\n\n**Bước 3.** Bỏ căn bằng giá trị tuyệt đối, xét dấu rồi cộng hai kết quả.\n\n**Phần 2. Trình bày**\n\nTa có $17-12\\sqrt{2}=9-12\\sqrt{2}+8=\\left(3-2\\sqrt{2}\\right)^2$.\n\nTa có $9+4\\sqrt{2}=1+4\\sqrt{2}+8=\\left(1+2\\sqrt{2}\\right)^2$.\n\n$\\sqrt{17-12\\sqrt{2}}+\\sqrt{9+4\\sqrt{2}}$\n\n$=\\left|3-2\\sqrt{2}\\right|+\\left|1+2\\sqrt{2}\\right|$\n\nVì $3=\\sqrt{9}>\\sqrt{8}=2\\sqrt{2}$ nên $3-2\\sqrt{2}>0$; hiển nhiên $1+2\\sqrt{2}>0$.\n\n$=3-2\\sqrt{2}+1+2\\sqrt{2}$\n\n$=4$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002093",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{11+6\\sqrt{2}}-\\sqrt{11-6\\sqrt{2}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai biểu thức dưới căn là bình phương của $3+\\sqrt{2}$ và $3-\\sqrt{2}$, nên bỏ được cả hai căn.\n\n**Bước 1.** Tách $6\\sqrt{2}=2\\cdot3\\cdot\\sqrt{2}$ để nhận ra hai số $3$ và $\\sqrt{2}$ có $3^2+\\left(\\sqrt{2}\\right)^2=11$.\n\n**Bước 2.** Viết $11\\pm6\\sqrt{2}$ thành bình phương của tổng và của hiệu.\n\n**Bước 3.** Bỏ căn bằng giá trị tuyệt đối, xét dấu rồi trừ hai kết quả.\n\n**Phần 2. Trình bày**\n\nTa có $11+6\\sqrt{2}=9+6\\sqrt{2}+2=\\left(3+\\sqrt{2}\\right)^2$.\n\nTa có $11-6\\sqrt{2}=9-6\\sqrt{2}+2=\\left(3-\\sqrt{2}\\right)^2$.\n\n$\\sqrt{11+6\\sqrt{2}}-\\sqrt{11-6\\sqrt{2}}$\n\n$=\\left|3+\\sqrt{2}\\right|-\\left|3-\\sqrt{2}\\right|$\n\nVì $3>\\sqrt{2}$ nên cả hai biểu thức trong dấu giá trị tuyệt đối đều dương.\n\n$=3+\\sqrt{2}-3+\\sqrt{2}$\n\n$=2\\sqrt{2}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002094",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{29+12\\sqrt{5}}-\\sqrt{29-12\\sqrt{5}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $12\\sqrt{5}=2\\cdot3\\cdot2\\sqrt{5}$ để $29=3^2+\\left(2\\sqrt{5}\\right)^2$, từ đó mỗi biểu thức dưới căn là một bình phương.\n\n**Bước 1.** Nhận ra hai số $3$ và $2\\sqrt{5}$ có tổng bình phương bằng $29$ và hai lần tích bằng $12\\sqrt{5}$.\n\n**Bước 2.** Viết hai biểu thức dưới căn thành bình phương của tổng và của hiệu hai số đó.\n\n**Bước 3.** Bỏ căn bằng giá trị tuyệt đối, so sánh $2\\sqrt{5}$ với $3$ để xét dấu rồi trừ hai kết quả.\n\n**Phần 2. Trình bày**\n\nTa có $29+12\\sqrt{5}=9+12\\sqrt{5}+20=\\left(3+2\\sqrt{5}\\right)^2$.\n\nTa có $29-12\\sqrt{5}=20-12\\sqrt{5}+9=\\left(2\\sqrt{5}-3\\right)^2$.\n\n$\\sqrt{29+12\\sqrt{5}}-\\sqrt{29-12\\sqrt{5}}$\n\n$=\\left|3+2\\sqrt{5}\\right|-\\left|2\\sqrt{5}-3\\right|$\n\nVì $2\\sqrt{5}=\\sqrt{20}>3$ nên $2\\sqrt{5}-3>0$.\n\n$=3+2\\sqrt{5}-2\\sqrt{5}+3$\n\n$=6$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002095",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{5+\\sqrt{5}}{5-\\sqrt{5}}+\\dfrac{5-\\sqrt{5}}{5+\\sqrt{5}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai phân thức có mẫu là hai biểu thức liên hợp nên quy đồng với mẫu chung $(5-\\sqrt{5})(5+\\sqrt{5})=25-5$.\n\n**Bước 1.** Quy đồng hai phân thức với mẫu chung là tích của hai mẫu.\n\n**Bước 2.** Khai triển hai bình phương ở tử số và cộng lại, các số hạng chứa $\\sqrt{5}$ triệt tiêu.\n\n**Bước 3.** Tính mẫu bằng hiệu hai bình phương rồi rút gọn.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{5+\\sqrt{5}}{5-\\sqrt{5}}+\\dfrac{5-\\sqrt{5}}{5+\\sqrt{5}}$\n\n$=\\dfrac{\\left(5+\\sqrt{5}\\right)^2+\\left(5-\\sqrt{5}\\right)^2}{\\left(5-\\sqrt{5}\\right)\\left(5+\\sqrt{5}\\right)}$\n\n$=\\dfrac{30+10\\sqrt{5}+30-10\\sqrt{5}}{25-5}$\n\n$=\\dfrac{60}{20}$\n\n$=3$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002096",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{3+2\\sqrt{3}}{\\sqrt{3}}+\\dfrac{2\\sqrt{2}}{\\sqrt{2}+1}-\\left(3+\\sqrt{3}-2\\sqrt{2}\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn từng phân thức riêng (phân tích tử thành nhân tử ở phân thức đầu, trục căn ở mẫu ở phân thức thứ hai) rồi mới cộng trừ.\n\n**Bước 1.** Phân thức thứ nhất: đặt $\\sqrt{3}$ làm nhân tử chung ở tử số để rút gọn với mẫu.\n\n**Bước 2.** Phân thức thứ hai: nhân tử và mẫu với biểu thức liên hợp của mẫu để khử căn ở mẫu.\n\n**Bước 3.** Phá ngoặc phần cuối, cộng trừ các số hạng cùng loại.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{3+2\\sqrt{3}}{\\sqrt{3}}=\\dfrac{\\sqrt{3}\\left(\\sqrt{3}+2\\right)}{\\sqrt{3}}=\\sqrt{3}+2$.\n\nTa có $\\dfrac{2\\sqrt{2}}{\\sqrt{2}+1}=\\dfrac{2\\sqrt{2}\\left(\\sqrt{2}-1\\right)}{\\left(\\sqrt{2}+1\\right)\\left(\\sqrt{2}-1\\right)}=\\dfrac{4-2\\sqrt{2}}{1}=4-2\\sqrt{2}$.\n\n$\\dfrac{3+2\\sqrt{3}}{\\sqrt{3}}+\\dfrac{2\\sqrt{2}}{\\sqrt{2}+1}-\\left(3+\\sqrt{3}-2\\sqrt{2}\\right)$\n\n$=\\sqrt{3}+2+4-2\\sqrt{2}-3-\\sqrt{3}+2\\sqrt{2}$\n\n$=3$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002097",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{4}{\\sqrt{7}-\\sqrt{3}}-\\dfrac{4}{\\sqrt{7}+\\sqrt{3}}+2\\sqrt{3}-1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai mẫu là hai biểu thức liên hợp, trục căn ở mẫu từng phân thức hoặc quy đồng rồi dùng hiệu hai bình phương.\n\n**Bước 1.** Trục căn ở mẫu của phân thức thứ nhất bằng cách nhân tử và mẫu với $\\sqrt{7}+\\sqrt{3}$.\n\n**Bước 2.** Làm tương tự với phân thức thứ hai, nhân với $\\sqrt{7}-\\sqrt{3}$.\n\n**Bước 3.** Trừ hai kết quả rồi cộng với phần còn lại.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{4}{\\sqrt{7}-\\sqrt{3}}=\\dfrac{4\\left(\\sqrt{7}+\\sqrt{3}\\right)}{7-3}=\\sqrt{7}+\\sqrt{3}$.\n\nTa có $\\dfrac{4}{\\sqrt{7}+\\sqrt{3}}=\\dfrac{4\\left(\\sqrt{7}-\\sqrt{3}\\right)}{7-3}=\\sqrt{7}-\\sqrt{3}$.\n\n$\\dfrac{4}{\\sqrt{7}-\\sqrt{3}}-\\dfrac{4}{\\sqrt{7}+\\sqrt{3}}+2\\sqrt{3}-1$\n\n$=\\sqrt{7}+\\sqrt{3}-\\sqrt{7}+\\sqrt{3}+2\\sqrt{3}-1$\n\n$=4\\sqrt{3}-1$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002098",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{53}{9-2\\sqrt{7}}+2\\sqrt{7}-5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trục căn ở mẫu bằng biểu thức liên hợp $9+2\\sqrt{7}$ rồi cộng với các số hạng còn lại.\n\n**Bước 1.** Nhân tử và mẫu của phân thức với $9+2\\sqrt{7}$ để dùng hiệu hai bình phương ở mẫu.\n\n**Bước 2.** Tính mẫu $81-28$ rồi rút gọn phân thức.\n\n**Bước 3.** Cộng với $2\\sqrt{7}-5$ để được kết quả.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{53}{9-2\\sqrt{7}}+2\\sqrt{7}-5$\n\n$=\\dfrac{53\\left(9+2\\sqrt{7}\\right)}{81-28}+2\\sqrt{7}-5$\n\n$=\\dfrac{53\\left(9+2\\sqrt{7}\\right)}{53}+2\\sqrt{7}-5$\n\n$=9+2\\sqrt{7}+2\\sqrt{7}-5$\n\n$=4+4\\sqrt{7}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002099",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{2}{\\sqrt{3}+1}-\\dfrac{1}{\\sqrt{3}-2}+\\dfrac{6}{\\sqrt{3}+3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trục căn ở mẫu từng phân thức bằng biểu thức liên hợp của nó, rồi cộng trừ các kết quả.\n\n**Bước 1.** Nhân tử và mẫu của phân thức thứ nhất với $\\sqrt{3}-1$.\n\n**Bước 2.** Nhân tử và mẫu của phân thức thứ hai với $\\sqrt{3}+2$, chú ý mẫu mới là một số âm.\n\n**Bước 3.** Nhân tử và mẫu của phân thức thứ ba với $3-\\sqrt{3}$ rồi cộng trừ ba kết quả.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{2}{\\sqrt{3}+1}=\\dfrac{2\\left(\\sqrt{3}-1\\right)}{3-1}=\\sqrt{3}-1$.\n\nTa có $\\dfrac{1}{\\sqrt{3}-2}=\\dfrac{\\sqrt{3}+2}{3-4}=-\\left(\\sqrt{3}+2\\right)$.\n\nTa có $\\dfrac{6}{\\sqrt{3}+3}=\\dfrac{6\\left(3-\\sqrt{3}\\right)}{9-3}=3-\\sqrt{3}$.\n\n$\\dfrac{2}{\\sqrt{3}+1}-\\dfrac{1}{\\sqrt{3}-2}+\\dfrac{6}{\\sqrt{3}+3}$\n\n$=\\sqrt{3}-1+\\sqrt{3}+2+3-\\sqrt{3}$\n\n$=\\sqrt{3}+4$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002100",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{6}{4+\\sqrt{4-2\\sqrt{3}}}-\\dfrac{6}{4-\\sqrt{4+2\\sqrt{3}}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các căn lồng $\\sqrt{4\\mp2\\sqrt{3}}$ là căn của bình phương $\\left(\\sqrt{3}\\mp1\\right)^2$, nên đơn giản hoá chúng trước rồi mới quy đồng.\n\n**Bước 1.** Viết $4-2\\sqrt{3}$ và $4+2\\sqrt{3}$ thành bình phương rồi bỏ căn trong.\n\n**Bước 2.** Thay vào để hai mẫu trở thành $3+\\sqrt{3}$ và $3-\\sqrt{3}$.\n\n**Bước 3.** Quy đồng hai phân thức với mẫu chung $9-3$, rồi rút gọn tử số.\n\n**Phần 2. Trình bày**\n\nTa có $4-2\\sqrt{3}=3-2\\sqrt{3}+1=\\left(\\sqrt{3}-1\\right)^2$ nên $\\sqrt{4-2\\sqrt{3}}=\\sqrt{3}-1$ (vì $\\sqrt{3}>1$).\n\nTa có $4+2\\sqrt{3}=3+2\\sqrt{3}+1=\\left(\\sqrt{3}+1\\right)^2$ nên $\\sqrt{4+2\\sqrt{3}}=\\sqrt{3}+1$.\n\n$\\dfrac{6}{4+\\sqrt{4-2\\sqrt{3}}}-\\dfrac{6}{4-\\sqrt{4+2\\sqrt{3}}}$\n\n$=\\dfrac{6}{4+\\sqrt{3}-1}-\\dfrac{6}{4-\\sqrt{3}-1}$\n\n$=\\dfrac{6}{3+\\sqrt{3}}-\\dfrac{6}{3-\\sqrt{3}}$\n\n$=\\dfrac{6\\left(3-\\sqrt{3}\\right)-6\\left(3+\\sqrt{3}\\right)}{\\left(3+\\sqrt{3}\\right)\\left(3-\\sqrt{3}\\right)}$\n\n$=\\dfrac{-12\\sqrt{3}}{9-3}$\n\n$=-2\\sqrt{3}$",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002101",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{18x+9}-\\sqrt{8x+4}+\\dfrac{1}{3}\\sqrt{2x+1}=4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $18x+9$ và $8x+4$ đều chia hết thành thừa số chính phương nhân với $2x+1$, nên ba căn cùng chứa $\\sqrt{2x+1}$ và gộp được.\n\n**Bước 1.** Nêu điều kiện để biểu thức dưới căn không âm.\n\n**Bước 2.** Đưa thừa số chính phương ra ngoài căn rồi gộp ba số hạng cùng chứa $\\sqrt{2x+1}$.\n\n**Bước 3.** Cô lập $\\sqrt{2x+1}$, bình phương hai vế rồi giải phương trình bậc nhất.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $2x+1\\ge0$.\n\nTa có $\\sqrt{18x+9}=3\\sqrt{2x+1}$ và $\\sqrt{8x+4}=2\\sqrt{2x+1}$.\n\nPhương trình trở thành $3\\sqrt{2x+1}-2\\sqrt{2x+1}+\\dfrac{1}{3}\\sqrt{2x+1}=4$.\n\n$\\dfrac{4}{3}\\sqrt{2x+1}=4$\n\n$\\sqrt{2x+1}=3$\n\nBình phương hai vế (hai vế không âm), ta được $2x+1=9$.\n\n$x=4$\n\nGiá trị $x=4$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002102",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{3}{2}\\sqrt{4x-8}-9\\sqrt{\\dfrac{x-2}{81}}=6$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa $4$ và $81$ ra ngoài căn để cả hai căn đều là $\\sqrt{x-2}$ rồi gộp lại.\n\n**Bước 1.** Nêu điều kiện để biểu thức dưới các dấu căn có nghĩa, tức là $x-2\\ge0$.\n\n**Bước 2.** Khai căn một tích và một thương để đưa thừa số chính phương ra ngoài căn, rồi gộp hai số hạng cùng chứa $\\sqrt{x-2}$.\n\n**Bước 3.** Cô lập $\\sqrt{x-2}$, bình phương hai vế để tìm $x$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge2$.\n\nTa có $\\sqrt{4x-8}=2\\sqrt{x-2}$ và $\\sqrt{\\dfrac{x-2}{81}}=\\dfrac{\\sqrt{x-2}}{9}$.\n\nPhương trình trở thành $3\\sqrt{x-2}-\\sqrt{x-2}=6$.\n\n$2\\sqrt{x-2}=6$\n\n$\\sqrt{x-2}=3$\n\nBình phương hai vế (hai vế không âm), ta được $x-2=9$.\n\n$x=11$\n\nGiá trị $x=11$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=11$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002103",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{9x-9}-\\sqrt{4x-4}+\\sqrt{16x-16}-3\\sqrt{x-1}=16$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả bốn căn đều đưa được về dạng một số nhân với $\\sqrt{x-1}$ nên gộp thành một số hạng duy nhất.\n\n**Bước 1.** Nêu điều kiện để biểu thức dưới các dấu căn có nghĩa, tức là $x-1\\ge0$.\n\n**Bước 2.** Đưa các thừa số chính phương $9$, $4$, $16$ ra ngoài căn rồi gộp các số hạng cùng chứa $\\sqrt{x-1}$.\n\n**Bước 3.** Cô lập $\\sqrt{x-1}$ và bình phương hai vế để tìm $x$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge1$.\n\nTa có $\\sqrt{9x-9}=3\\sqrt{x-1}$, $\\sqrt{4x-4}=2\\sqrt{x-1}$, $\\sqrt{16x-16}=4\\sqrt{x-1}$.\n\nPhương trình trở thành $3\\sqrt{x-1}-2\\sqrt{x-1}+4\\sqrt{x-1}-3\\sqrt{x-1}=16$.\n\n$2\\sqrt{x-1}=16$\n\n$\\sqrt{x-1}=8$\n\nBình phương hai vế (hai vế không âm), ta được $x-1=64$.\n\n$x=65$\n\nGiá trị $x=65$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=65$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002104",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{\\sqrt{x}-3}{\\sqrt{x}-1}=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có ẩn ở mẫu nên phải đặt điều kiện, sau đó nhân chéo để hai vế đều có dạng bình phương hoặc hiệu hai bình phương của $\\sqrt{x}$ với một số.\n\n**Bước 1.** Nêu điều kiện để căn có nghĩa và mẫu khác $0$.\n\n**Bước 2.** Nhân chéo, khai triển hai vế bằng hằng đẳng thức.\n\n**Bước 3.** Rút gọn các số hạng $x$ hai vế, giải phương trình bậc nhất theo $\\sqrt{x}$ rồi bình phương để tìm $x$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge0$, $x\\ne1$ (vì $\\sqrt{x}+3>0$ với mọi $x\\ge0$).\n\nNhân chéo, ta được $\\left(\\sqrt{x}-3\\right)\\left(\\sqrt{x}+3\\right)=\\left(\\sqrt{x}-1\\right)^2$.\n\n$x-9=x-2\\sqrt{x}+1$\n\n$2\\sqrt{x}=10$\n\n$\\sqrt{x}=5$\n\n$x=25$\n\nGiá trị $x=25$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=25$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002105",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{9x^2-6x+1}=2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $9x^2-6x+1$ là một bình phương hoàn chỉnh nên căn của nó là giá trị tuyệt đối, và phương trình giá trị tuyệt đối có hai trường hợp.\n\n**Bước 1.** Nhận ra biểu thức dưới căn là một bình phương hoàn chỉnh: $9x^2-6x+1=(3x-1)^2$.\n\n**Bước 2.** Dùng $\\sqrt{A^2}=|A|$ để đưa phương trình về dạng $|3x-1|=2$.\n\n**Bước 3.** Xét hai trường hợp $3x-1=2$ và $3x-1=-2$ rồi giải từng phương trình bậc nhất.\n\n**Phần 2. Trình bày**\n\nTa có $9x^2-6x+1=(3x-1)^2$.\n\nPhương trình trở thành $\\sqrt{(3x-1)^2}=2$, tức là $|3x-1|=2$.\n\nTrường hợp 1: $3x-1=2$, suy ra $3x=3$ nên $x=1$.\n\nTrường hợp 2: $3x-1=-2$, suy ra $3x=-1$ nên $x=-\\dfrac{1}{3}$.\n\nVậy phương trình có hai nghiệm $x=1$ và $x=-\\dfrac{1}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002106",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{4x^2+4x+1}=\\sqrt{x^2-6x+9}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả hai biểu thức dưới căn đều là bình phương hoàn chỉnh, nên hai vế là hai giá trị tuyệt đối và phương trình có hai trường hợp.\n\n**Bước 1.** Nhận ra hai biểu thức dưới căn đều là bình phương hoàn chỉnh: $4x^2+4x+1=(2x+1)^2$ và $x^2-6x+9=(x-3)^2$.\n\n**Bước 2.** Dùng $\\sqrt{A^2}=|A|$ để đưa phương trình về $|2x+1|=|x-3|$.\n\n**Bước 3.** Hai giá trị tuyệt đối bằng nhau thì hai biểu thức bằng nhau hoặc đối nhau, giải từng trường hợp.\n\n**Phần 2. Trình bày**\n\nTa có $4x^2+4x+1=(2x+1)^2$ và $x^2-6x+9=(x-3)^2$.\n\nPhương trình trở thành $|2x+1|=|x-3|$.\n\nTrường hợp 1: $2x+1=x-3$, suy ra $x=-4$.\n\nTrường hợp 2: $2x+1=-(x-3)$, tức là $2x+1=3-x$, suy ra $3x=2$ nên $x=\\dfrac{2}{3}$.\n\nVậy phương trình có hai nghiệm $x=-4$ và $x=\\dfrac{2}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002107",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{x+4\\sqrt{x-4}}=2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $t=\\sqrt{x-4}$ thì $x=t^2+4$ và biểu thức dưới căn ngoài trở thành bình phương hoàn chỉnh $(t+2)^2$.\n\n**Bước 1.** Nêu điều kiện $x\\ge4$ rồi đặt $t=\\sqrt{x-4}$ với $t\\ge0$.\n\n**Bước 2.** Biểu diễn $x$ theo $t$ và nhận ra biểu thức dưới căn là $(t+2)^2$.\n\n**Bước 3.** Bỏ căn ngoài, giải phương trình theo $t$ rồi tìm lại $x$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge4$.\n\nĐặt $t=\\sqrt{x-4}$ ($t\\ge0$), suy ra $x=t^2+4$.\n\nKhi đó $x+4\\sqrt{x-4}=t^2+4+4t=(t+2)^2$.\n\nPhương trình trở thành $\\sqrt{(t+2)^2}=2$, tức là $|t+2|=2$.\n\nVì $t\\ge0$ nên $t+2>0$, do đó $t+2=2$ và $t=0$.\n\nSuy ra $\\sqrt{x-4}=0$ nên $x=4$.\n\nGiá trị $x=4$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002108",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{x^2-3x+2}=x-1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là một căn nên không âm, do đó vế phải phải không âm; sau đó bình phương hai vế để khử căn và nhớ đối chiếu điều kiện này.\n\n**Bước 1.** Đặt điều kiện vế phải không âm.\n\n**Bước 2.** Bình phương hai vế để được phương trình bậc nhất sau khi các số hạng $x^2$ triệt tiêu.\n\n**Bước 3.** Giải phương trình rồi đối chiếu nghiệm với điều kiện.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x-1\\ge0$, tức là $x\\ge1$.\n\nBình phương hai vế (hai vế không âm), ta được $x^2-3x+2=(x-1)^2$.\n\n$x^2-3x+2=x^2-2x+1$\n\n$-x=-1$\n\n$x=1$\n\nGiá trị $x=1$ thoả mãn điều kiện $x\\ge1$ (khi đó biểu thức dưới căn bằng $0$).\n\nVậy phương trình có nghiệm $x=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002109",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $M=\\left(\\dfrac{1}{a-\\sqrt{a}}+\\dfrac{1}{\\sqrt{a}-1}\\right):\\dfrac{\\sqrt{a}+1}{a-2\\sqrt{a}+1}$ với $a\\ge0$, $a\\ne1$.\na) Rút gọn biểu thức $M$.\nb) Tính giá trị của biểu thức $M$ khi $a=16$.\nc) Tìm giá trị nguyên của $a$ để biểu thức $M$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích mọi mẫu thành nhân tử theo $\\sqrt{a}$ rồi quy đồng, chia phân thức bằng cách nhân với phân thức nghịch đảo; kết quả $M$ có dạng \"một trừ một phân thức\" để xét giá trị nguyên.\n\n**Bước 1.** Ý a: phân tích $a-\\sqrt{a}=\\sqrt{a}\\left(\\sqrt{a}-1\\right)$ và $a-2\\sqrt{a}+1=\\left(\\sqrt{a}-1\\right)^2$.\n\n**Bước 2.** Ý a: quy đồng hai phân thức trong ngoặc rồi nhân với nghịch đảo của phân thức chia để rút gọn nhân tử chung.\n\n**Bước 3.** Ý b: kiểm tra $a=16$ thoả mãn điều kiện rồi thay vào biểu thức đã rút gọn.\n\n**Bước 4.** Ý c: viết $M$ dưới dạng $1-\\dfrac{1}{\\sqrt{a}}$, với $a$ nguyên và $a\\ge2$ đánh giá $\\dfrac{1}{\\sqrt{a}}$ để biết $M$ nằm giữa hai số nguyên nào.\n\n**Phần 2. Trình bày**\n\na) Với $a>0$, $a\\ne1$, ta có $a-\\sqrt{a}=\\sqrt{a}\\left(\\sqrt{a}-1\\right)$ và $a-2\\sqrt{a}+1=\\left(\\sqrt{a}-1\\right)^2$.\n\n$M=\\left(\\dfrac{1}{\\sqrt{a}\\left(\\sqrt{a}-1\\right)}+\\dfrac{\\sqrt{a}}{\\sqrt{a}\\left(\\sqrt{a}-1\\right)}\\right):\\dfrac{\\sqrt{a}+1}{\\left(\\sqrt{a}-1\\right)^2}$\n\n$=\\dfrac{\\sqrt{a}+1}{\\sqrt{a}\\left(\\sqrt{a}-1\\right)}\\cdot\\dfrac{\\left(\\sqrt{a}-1\\right)^2}{\\sqrt{a}+1}$\n\n$=\\dfrac{\\sqrt{a}-1}{\\sqrt{a}}$\n\nb) Với $a=16$ (thoả mãn điều kiện) thì $\\sqrt{a}=4$.\n\n$M=\\dfrac{4-1}{4}=\\dfrac{3}{4}$\n\nc) Ta có $M=\\dfrac{\\sqrt{a}-1}{\\sqrt{a}}=1-\\dfrac{1}{\\sqrt{a}}$.\n\nVới $a$ nguyên, $a>0$, $a\\ne1$ thì $a\\ge2$, suy ra $\\sqrt{a}>1$ nên $0<\\dfrac{1}{\\sqrt{a}}<1$.\n\nDo đó $0<M<1$, nên $M$ không là số nguyên.\n\nVậy không có giá trị nguyên nào của $a$ để $M$ nhận giá trị nguyên.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002110",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{2\\sqrt{x}}{3+\\sqrt{x}}$ và $B=\\left(\\dfrac{15-\\sqrt{x}}{x-25}+\\dfrac{2}{\\sqrt{x}+5}\\right):\\dfrac{\\sqrt{x}+3}{\\sqrt{x}-5}$ với $x\\ge0$, $x\\ne25$.\na) Khi $x=7-4\\sqrt{3}$, tính giá trị biểu thức $A$.\nb) Rút gọn biểu thức $B$.\nc) Tìm $x$ để $A+B$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x=7-4\\sqrt{3}$ là bình phương của $2-\\sqrt{3}$ nên tính được $\\sqrt{x}$; ở ý c, tách $A+B$ thành \"hằng số trừ phân thức\" để chặn giá trị trong một khoảng chứa đúng một số nguyên.\n\n**Bước 1.** Ý a: viết $7-4\\sqrt{3}$ thành bình phương, suy ra $\\sqrt{x}$ rồi thay vào $A$ và trục căn ở mẫu.\n\n**Bước 2.** Ý b: phân tích $x-25=\\left(\\sqrt{x}-5\\right)\\left(\\sqrt{x}+5\\right)$, quy đồng trong ngoặc, rồi chia bằng cách nhân phân thức nghịch đảo.\n\n**Bước 3.** Ý c: cộng $A$ với $B$ đã rút gọn rồi tách thành $2-\\dfrac{5}{\\sqrt{x}+3}$.\n\n**Bước 4.** Ý c: dùng $\\sqrt{x}\\ge0$ để chặn $A+B$ giữa hai số, tìm số nguyên duy nhất khả dĩ rồi giải ra $x$.\n\n**Phần 2. Trình bày**\n\na) Ta có $x=7-4\\sqrt{3}=4-4\\sqrt{3}+3=\\left(2-\\sqrt{3}\\right)^2$, thoả mãn điều kiện.\n\nSuy ra $\\sqrt{x}=\\left|2-\\sqrt{3}\\right|=2-\\sqrt{3}$.\n\n$A=\\dfrac{2\\left(2-\\sqrt{3}\\right)}{3+2-\\sqrt{3}}=\\dfrac{4-2\\sqrt{3}}{5-\\sqrt{3}}$\n\n$=\\dfrac{\\left(4-2\\sqrt{3}\\right)\\left(5+\\sqrt{3}\\right)}{\\left(5-\\sqrt{3}\\right)\\left(5+\\sqrt{3}\\right)}$\n\n$=\\dfrac{20+4\\sqrt{3}-10\\sqrt{3}-6}{25-3}$\n\n$=\\dfrac{14-6\\sqrt{3}}{22}$\n\n$=\\dfrac{7-3\\sqrt{3}}{11}$\n\nb) Với $x\\ge0$, $x\\ne25$, ta có $x-25=\\left(\\sqrt{x}-5\\right)\\left(\\sqrt{x}+5\\right)$.\n\n$B=\\left(\\dfrac{15-\\sqrt{x}}{\\left(\\sqrt{x}-5\\right)\\left(\\sqrt{x}+5\\right)}+\\dfrac{2\\left(\\sqrt{x}-5\\right)}{\\left(\\sqrt{x}-5\\right)\\left(\\sqrt{x}+5\\right)}\\right):\\dfrac{\\sqrt{x}+3}{\\sqrt{x}-5}$\n\n$=\\dfrac{15-\\sqrt{x}+2\\sqrt{x}-10}{\\left(\\sqrt{x}-5\\right)\\left(\\sqrt{x}+5\\right)}\\cdot\\dfrac{\\sqrt{x}-5}{\\sqrt{x}+3}$\n\n$=\\dfrac{\\sqrt{x}+5}{\\left(\\sqrt{x}-5\\right)\\left(\\sqrt{x}+5\\right)}\\cdot\\dfrac{\\sqrt{x}-5}{\\sqrt{x}+3}$\n\n$=\\dfrac{1}{\\sqrt{x}+3}$\n\nc) Ta có $A+B=\\dfrac{2\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{1}{\\sqrt{x}+3}=\\dfrac{2\\sqrt{x}+1}{\\sqrt{x}+3}$.\n\n$A+B=\\dfrac{2\\left(\\sqrt{x}+3\\right)-5}{\\sqrt{x}+3}=2-\\dfrac{5}{\\sqrt{x}+3}$\n\nVì $\\sqrt{x}\\ge0$ nên $\\sqrt{x}+3\\ge3$, suy ra $0<\\dfrac{5}{\\sqrt{x}+3}\\le\\dfrac{5}{3}$.\n\nDo đó $\\dfrac{1}{3}\\le A+B<2$.\n\nMà $A+B$ là số nguyên nên $A+B=1$.\n\n$2\\sqrt{x}+1=\\sqrt{x}+3$\n\n$\\sqrt{x}=2$\n\n$x=4$\n\nGiá trị $x=4$ thoả mãn điều kiện.\n\nVậy $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002111",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{2\\sqrt{x}}{\\sqrt{x}-3}-\\dfrac{3x+9}{x-9}$, với $x\\ge0$, $x\\ne9$.\na) Rút gọn $P$.\nb) Tính giá trị của biểu thức $P$ khi $|x-5|=2$.\nc) Tìm giá trị lớn nhất của $P$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quy đồng với mẫu chung $x-9=\\left(\\sqrt{x}-3\\right)\\left(\\sqrt{x}+3\\right)$, tử số rút gọn được thừa số $\\sqrt{x}-3$ để $P$ có dạng $\\dfrac{3}{\\sqrt{x}+3}$.\n\n**Bước 1.** Ý a: quy đồng ba phân thức với mẫu chung $x-9$ rồi rút gọn tử số.\n\n**Bước 2.** Ý a: phân tích tử số thành nhân tử để triệt tiêu với mẫu.\n\n**Bước 3.** Ý b: giải phương trình giá trị tuyệt đối được hai giá trị của $x$, kiểm tra điều kiện rồi thay vào biểu thức đã rút gọn và trục căn ở mẫu.\n\n**Bước 4.** Ý c: đánh giá mẫu $\\sqrt{x}+3\\ge3$ để chặn $P$ từ phía trên và tìm khi nào dấu bằng xảy ra.\n\n**Phần 2. Trình bày**\n\na) Với $x\\ge0$, $x\\ne9$, ta có:\n\n$P=\\dfrac{\\sqrt{x}\\left(\\sqrt{x}-3\\right)+2\\sqrt{x}\\left(\\sqrt{x}+3\\right)-\\left(3x+9\\right)}{\\left(\\sqrt{x}+3\\right)\\left(\\sqrt{x}-3\\right)}$\n\n$=\\dfrac{x-3\\sqrt{x}+2x+6\\sqrt{x}-3x-9}{x-9}$\n\n$=\\dfrac{3\\sqrt{x}-9}{x-9}$\n\n$=\\dfrac{3\\left(\\sqrt{x}-3\\right)}{\\left(\\sqrt{x}-3\\right)\\left(\\sqrt{x}+3\\right)}$\n\n$=\\dfrac{3}{\\sqrt{x}+3}$\n\nb) Từ $|x-5|=2$, ta có $x-5=2$ hoặc $x-5=-2$, suy ra $x=7$ hoặc $x=3$.\n\nCả hai giá trị đều thoả mãn điều kiện $x\\ge0$, $x\\ne9$.\n\nVới $x=7$: $P=\\dfrac{3}{\\sqrt{7}+3}=\\dfrac{3\\left(3-\\sqrt{7}\\right)}{9-7}=\\dfrac{9-3\\sqrt{7}}{2}$.\n\nVới $x=3$: $P=\\dfrac{3}{\\sqrt{3}+3}=\\dfrac{3\\left(3-\\sqrt{3}\\right)}{9-3}=\\dfrac{3-\\sqrt{3}}{2}$.\n\nVậy $P=\\dfrac{9-3\\sqrt{7}}{2}$ khi $x=7$ và $P=\\dfrac{3-\\sqrt{3}}{2}$ khi $x=3$.\n\nc) Vì $\\sqrt{x}\\ge0$ nên $\\sqrt{x}+3\\ge3$, suy ra $P=\\dfrac{3}{\\sqrt{x}+3}\\le\\dfrac{3}{3}=1$.\n\nDấu bằng xảy ra khi $\\sqrt{x}=0$, tức là $x=0$ (thoả mãn điều kiện).\n\nVậy giá trị lớn nhất của $P$ là $1$, đạt được khi $x=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002112",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\left(\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-1}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}+\\dfrac{\\sqrt{x}}{1-x}\\right):\\left(\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-1}+\\dfrac{1-\\sqrt{x}}{\\sqrt{x}+1}\\right)$.\na) Rút gọn $P$.\nb) Tính giá trị của $P$ khi $x=\\dfrac{2-\\sqrt{3}}{2}$.\nc) So sánh $P$ với $\\dfrac{1}{2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi $1-x=-\\left(\\sqrt{x}-1\\right)\\left(\\sqrt{x}+1\\right)$ để mọi mẫu cùng quy về $x-1$; mỗi ngoặc rút gọn thành một phân thức đơn giản rồi chia cho nhau.\n\n**Bước 1.** Ý a: quy đồng ngoặc thứ nhất với mẫu chung $x-1$ rồi rút gọn tử số.\n\n**Bước 2.** Ý a: quy đồng ngoặc thứ hai cũng với mẫu chung $x-1$, rồi chia hai kết quả bằng cách nhân nghịch đảo.\n\n**Bước 3.** Ý b: viết $x=\\dfrac{2-\\sqrt{3}}{2}$ thành bình phương để tìm $\\sqrt{x}$, sau đó thay vào biểu thức rút gọn.\n\n**Bước 4.** Ý c: lập hiệu $P-\\dfrac{1}{2}$, quy đồng và biến đổi tử số thành tổng một số dương với một bình phương để xét dấu.\n\n**Phần 2. Trình bày**\n\na) Với $x>0$, $x\\ne1$, ta có $1-x=-\\left(\\sqrt{x}-1\\right)\\left(\\sqrt{x}+1\\right)$.\n\nNgoặc thứ nhất: $\\dfrac{\\left(\\sqrt{x}+1\\right)^2+\\sqrt{x}\\left(\\sqrt{x}-1\\right)-\\sqrt{x}}{x-1}=\\dfrac{x+2\\sqrt{x}+1+x-\\sqrt{x}-\\sqrt{x}}{x-1}=\\dfrac{2x+1}{x-1}$.\n\nNgoặc thứ hai: $\\dfrac{\\left(\\sqrt{x}+1\\right)^2-\\left(\\sqrt{x}-1\\right)^2}{x-1}=\\dfrac{4\\sqrt{x}}{x-1}$.\n\n$P=\\dfrac{2x+1}{x-1}:\\dfrac{4\\sqrt{x}}{x-1}$\n\n$=\\dfrac{2x+1}{x-1}\\cdot\\dfrac{x-1}{4\\sqrt{x}}$\n\n$=\\dfrac{2x+1}{4\\sqrt{x}}$\n\nb) Ta có $x=\\dfrac{2-\\sqrt{3}}{2}=\\dfrac{4-2\\sqrt{3}}{4}=\\dfrac{\\left(\\sqrt{3}-1\\right)^2}{4}$ (thoả mãn điều kiện), suy ra $\\sqrt{x}=\\dfrac{\\sqrt{3}-1}{2}$.\n\nKhi đó $2x+1=2-\\sqrt{3}+1=3-\\sqrt{3}=\\sqrt{3}\\left(\\sqrt{3}-1\\right)$.\n\n$P=\\dfrac{\\sqrt{3}\\left(\\sqrt{3}-1\\right)}{4\\cdot\\dfrac{\\sqrt{3}-1}{2}}=\\dfrac{\\sqrt{3}\\left(\\sqrt{3}-1\\right)}{2\\left(\\sqrt{3}-1\\right)}=\\dfrac{\\sqrt{3}}{2}$\n\nc) $P-\\dfrac{1}{2}=\\dfrac{2x+1}{4\\sqrt{x}}-\\dfrac{2\\sqrt{x}}{4\\sqrt{x}}=\\dfrac{2x-2\\sqrt{x}+1}{4\\sqrt{x}}$.\n\nTa có $2x-2\\sqrt{x}+1=x+\\left(x-2\\sqrt{x}+1\\right)=x+\\left(\\sqrt{x}-1\\right)^2>0$ vì $x>0$.\n\nMà $4\\sqrt{x}>0$ nên $P-\\dfrac{1}{2}>0$.\n\nVậy $P>\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002113",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=1-\\dfrac{\\sqrt{x}}{1+\\sqrt{x}}$ và $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}+\\dfrac{\\sqrt{x}+2}{3-\\sqrt{x}}-\\dfrac{10-5\\sqrt{x}}{\\left(\\sqrt{x}-2\\right)\\left(\\sqrt{x}-3\\right)}$ với $x\\ge0$, $x\\ne4$, $x\\ne9$.\na) Tính giá trị của $A$, biết $x=6-2\\sqrt{5}$.\nb) Rút gọn $P=A:B$.\nc) Tìm giá trị nhỏ nhất của $P$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn $A$ và $B$ riêng rồi chia; ở ý c, viết $P$ dưới dạng \"một trừ một phân thức\" để đánh giá giá trị nhỏ nhất theo $\\sqrt{x}\\ge0$.\n\n**Bước 1.** Ý a: viết $6-2\\sqrt{5}$ thành bình phương của một hiệu để tìm $\\sqrt{x}$, rồi rút gọn $A$ trước khi thay số.\n\n**Bước 2.** Ý b: đổi $\\dfrac{\\sqrt{x}+2}{3-\\sqrt{x}}=-\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-3}$ rồi quy đồng $B$ với mẫu chung $\\left(\\sqrt{x}-2\\right)\\left(\\sqrt{x}-3\\right)$.\n\n**Bước 3.** Ý b: rút gọn $B$, rồi chia $A$ cho $B$ bằng cách nhân với nghịch đảo.\n\n**Bước 4.** Ý c: tách $P$ thành $1-\\dfrac{3}{\\sqrt{x}+1}$ và dùng $\\sqrt{x}+1\\ge1$ để chặn $P$ từ phía dưới.\n\n**Phần 2. Trình bày**\n\na) Ta có $A=1-\\dfrac{\\sqrt{x}}{1+\\sqrt{x}}=\\dfrac{1+\\sqrt{x}-\\sqrt{x}}{1+\\sqrt{x}}=\\dfrac{1}{1+\\sqrt{x}}$.\n\nTa có $x=6-2\\sqrt{5}=5-2\\sqrt{5}+1=\\left(\\sqrt{5}-1\\right)^2$ (thoả mãn điều kiện), suy ra $\\sqrt{x}=\\sqrt{5}-1$.\n\n$A=\\dfrac{1}{1+\\sqrt{5}-1}=\\dfrac{1}{\\sqrt{5}}=\\dfrac{\\sqrt{5}}{5}$\n\nb) Với $x\\ge0$, $x\\ne4$, $x\\ne9$, ta có:\n\n$B=\\dfrac{\\left(\\sqrt{x}-1\\right)\\left(\\sqrt{x}-3\\right)-\\left(\\sqrt{x}+2\\right)\\left(\\sqrt{x}-2\\right)-\\left(10-5\\sqrt{x}\\right)}{\\left(\\sqrt{x}-2\\right)\\left(\\sqrt{x}-3\\right)}$\n\n$=\\dfrac{x-4\\sqrt{x}+3-x+4-10+5\\sqrt{x}}{\\left(\\sqrt{x}-2\\right)\\left(\\sqrt{x}-3\\right)}$\n\n$=\\dfrac{\\sqrt{x}-3}{\\left(\\sqrt{x}-2\\right)\\left(\\sqrt{x}-3\\right)}$\n\n$=\\dfrac{1}{\\sqrt{x}-2}$\n\n$P=A:B=\\dfrac{1}{\\sqrt{x}+1}\\cdot\\left(\\sqrt{x}-2\\right)=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+1}$\n\nc) Ta có $P=\\dfrac{\\sqrt{x}+1-3}{\\sqrt{x}+1}=1-\\dfrac{3}{\\sqrt{x}+1}$.\n\nVì $\\sqrt{x}\\ge0$ nên $\\sqrt{x}+1\\ge1$, suy ra $\\dfrac{3}{\\sqrt{x}+1}\\le3$.\n\nDo đó $P\\ge1-3=-2$.\n\nDấu bằng xảy ra khi $\\sqrt{x}=0$, tức là $x=0$ (thoả mãn điều kiện).\n\nVậy giá trị nhỏ nhất của $P$ là $-2$, đạt được khi $x=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002117",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất hoặc giá trị nhỏ nhất (nếu có) của biểu thức sau: $D=\\dfrac{\\sqrt{x}+4}{\\sqrt{x}+3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $D=1+\\dfrac{1}{\\sqrt{x}+3}$ để phần phân thức là thứ duy nhất thay đổi, rồi chặn nó bằng $\\sqrt{x}\\ge0$.\n\n**Bước 1.** Nêu điều kiện $x\\ge0$ và tách tử số để $D$ bằng một cộng một phân thức.\n\n**Bước 2.** Dùng $\\sqrt{x}+3\\ge3$ để chặn phân thức từ phía trên, suy ra giá trị lớn nhất và khi nào đạt.\n\n**Bước 3.** Chỉ ra phân thức luôn dương nhưng có thể nhỏ tuỳ ý, để kết luận $D$ không có giá trị nhỏ nhất.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge0$.\n\nTa có $D=\\dfrac{\\left(\\sqrt{x}+3\\right)+1}{\\sqrt{x}+3}=1+\\dfrac{1}{\\sqrt{x}+3}$.\n\nVì $\\sqrt{x}\\ge0$ nên $\\sqrt{x}+3\\ge3$, suy ra $\\dfrac{1}{\\sqrt{x}+3}\\le\\dfrac{1}{3}$.\n\nDo đó $D\\le1+\\dfrac{1}{3}=\\dfrac{4}{3}$, dấu bằng xảy ra khi $\\sqrt{x}=0$, tức là $x=0$.\n\nMặt khác $\\dfrac{1}{\\sqrt{x}+3}>0$ nên $D>1$ với mọi $x\\ge0$, và khi $x$ càng lớn thì $\\dfrac{1}{\\sqrt{x}+3}$ càng gần $0$ nhưng không bao giờ bằng $0$, nên $D$ không đạt giá trị nhỏ nhất.\n\nVậy giá trị lớn nhất của $D$ là $\\dfrac{4}{3}$ khi $x=0$; $D$ không có giá trị nhỏ nhất.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002120",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất hoặc giá trị nhỏ nhất (nếu có) của biểu thức sau: $C=\\dfrac{x-\\sqrt{x}+7}{\\sqrt{x}+1}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $t=\\sqrt{x}$ rồi so $C$ với số $3$: hiệu $C-3$ có tử số là bình phương hoàn chỉnh nên không âm.\n\n**Bước 1.** Nêu điều kiện $x\\ge0$, đặt $t=\\sqrt{x}\\ge0$ và viết $C$ theo $t$.\n\n**Bước 2.** Lập hiệu $C-3$, quy đồng và phân tích tử số thành bình phương.\n\n**Bước 3.** Suy ra $C\\ge3$ và tìm khi nào dấu bằng xảy ra, rồi nhận xét $C$ có bị chặn trên không.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge0$.\n\nĐặt $t=\\sqrt{x}$ ($t\\ge0$), khi đó $C=\\dfrac{t^2-t+7}{t+1}$.\n\n$C-3=\\dfrac{t^2-t+7-3\\left(t+1\\right)}{t+1}=\\dfrac{t^2-4t+4}{t+1}=\\dfrac{\\left(t-2\\right)^2}{t+1}\\ge0$\n\nDo đó $C\\ge3$, dấu bằng xảy ra khi $t=2$, tức là $\\sqrt{x}=2$, suy ra $x=4$ (thoả mãn điều kiện).\n\nMặt khác $C=\\dfrac{t^2-t+7}{t+1}=t-2+\\dfrac{9}{t+1}>t-2$, mà $t-2$ lớn tuỳ ý khi $t$ lớn, nên $C$ không có giá trị lớn nhất.\n\nVậy giá trị nhỏ nhất của $C$ là $3$ khi $x=4$; $C$ không có giá trị lớn nhất.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002123",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất và giá trị lớn nhất của biểu thức sau: $K=\\dfrac{x-\\sqrt{x}+1}{x+\\sqrt{x}+1}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $t=\\sqrt{x}$, so $K$ với $1$ để tìm giá trị lớn nhất, và so $K$ với $\\dfrac{1}{3}$ để tìm giá trị nhỏ nhất (tử số của hiệu là bình phương hoàn chỉnh).\n\n**Bước 1.** Nêu điều kiện $x\\ge0$, đặt $t=\\sqrt{x}\\ge0$ và nhận xét mẫu $t^2+t+1$ luôn dương.\n\n**Bước 2.** Lập hiệu $1-K$, quy đồng để thấy $K\\le1$ và tìm khi dấu bằng xảy ra.\n\n**Bước 3.** Lập hiệu $K-\\dfrac{1}{3}$, quy đồng và phân tích tử số thành bình phương để thấy $K\\ge\\dfrac{1}{3}$ rồi tìm khi dấu bằng xảy ra.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge0$.\n\nĐặt $t=\\sqrt{x}$ ($t\\ge0$), khi đó $K=\\dfrac{t^2-t+1}{t^2+t+1}$ và $t^2+t+1>0$.\n\nTa có $1-K=\\dfrac{t^2+t+1-t^2+t-1}{t^2+t+1}=\\dfrac{2t}{t^2+t+1}\\ge0$, nên $K\\le1$.\n\nDấu bằng xảy ra khi $t=0$, tức là $x=0$.\n\nTa có $K-\\dfrac{1}{3}=\\dfrac{3\\left(t^2-t+1\\right)-\\left(t^2+t+1\\right)}{3\\left(t^2+t+1\\right)}=\\dfrac{2t^2-4t+2}{3\\left(t^2+t+1\\right)}=\\dfrac{2\\left(t-1\\right)^2}{3\\left(t^2+t+1\\right)}\\ge0$, nên $K\\ge\\dfrac{1}{3}$.\n\nDấu bằng xảy ra khi $t=1$, tức là $x=1$.\n\nVậy giá trị nhỏ nhất của $K$ là $\\dfrac{1}{3}$ khi $x=1$; giá trị lớn nhất của $K$ là $1$ khi $x=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002124",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{x-2}-\\sqrt{4-x}=2x^2-5x-3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân liên hợp vế trái thì tử số là $(x-2)-(4-x)=2(x-3)$, còn vế phải $2x^2-5x-3=(2x+1)(x-3)$, cả hai vế cùng có nhân tử $x-3$.\n\n**Bước 1.** Tìm điều kiện xác định rồi nhân và chia vế trái với biểu thức liên hợp để xuất hiện nhân tử $x-3$.\n\n**Bước 2.** Phân tích vế phải thành $(2x+1)(x-3)$ và chuyển vế để đặt $x-3$ làm nhân tử chung.\n\n**Bước 3.** Chứng minh thừa số còn lại luôn khác $0$ bằng cách đánh giá tổng hai căn từ phía dưới, rồi kết luận nghiệm.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x-2\\ge0$ và $4-x\\ge0$, tức là $2\\le x\\le4$.\n\nVì $\\sqrt{x-2}+\\sqrt{4-x}>0$ nên ta nhân và chia vế trái với $\\sqrt{x-2}+\\sqrt{4-x}$:\n\n$\\sqrt{x-2}-\\sqrt{4-x}=\\dfrac{\\left(x-2\\right)-\\left(4-x\\right)}{\\sqrt{x-2}+\\sqrt{4-x}}=\\dfrac{2\\left(x-3\\right)}{\\sqrt{x-2}+\\sqrt{4-x}}$.\n\nTa có $2x^2-5x-3=\\left(2x+1\\right)\\left(x-3\\right)$.\n\nĐặt $S=\\sqrt{x-2}+\\sqrt{4-x}$. Phương trình trở thành $\\dfrac{2\\left(x-3\\right)}{S}=\\left(2x+1\\right)\\left(x-3\\right)$.\n\n$\\left(x-3\\right)\\left(\\dfrac{2}{S}-\\left(2x+1\\right)\\right)=0$\n\nTa có $S^2=2+2\\sqrt{\\left(x-2\\right)\\left(4-x\\right)}\\ge2$ nên $S\\ge\\sqrt{2}$, suy ra $\\dfrac{2}{S}\\le\\sqrt{2}<2$.\n\nMặt khác $x\\ge2$ nên $2x+1\\ge5$. Do đó $\\dfrac{2}{S}-\\left(2x+1\\right)<0$, thừa số này luôn khác $0$.\n\nSuy ra $x-3=0$ nên $x=3$.\n\nGiá trị $x=3$ thoả mãn điều kiện (thử lại: $\\sqrt{1}-\\sqrt{1}=0=2\\cdot9-15-3$).\n\nVậy phương trình có nghiệm $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002125",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $4x^2+3x+3=4x\\sqrt{x+3}+2\\sqrt{2x-1}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chuyển mọi số hạng về một vế rồi tách thành tổng hai bình phương $\\left(2x-\\sqrt{x+3}\\right)^2+\\left(\\sqrt{2x-1}-1\\right)^2$; tổng hai bình phương bằng $0$ khi cả hai bằng $0$.\n\n**Bước 1.** Nêu điều kiện xác định và chuyển các số hạng chứa căn sang vế trái.\n\n**Bước 2.** Nhận ra $4x^2-4x\\sqrt{x+3}+\\left(x+3\\right)$ là bình phương của $2x-\\sqrt{x+3}$, phần còn dư là $2x-2\\sqrt{2x-1}$.\n\n**Bước 3.** Viết phần dư dưới dạng $\\left(\\sqrt{2x-1}-1\\right)^2$ rồi cho từng bình phương bằng $0$ và tìm $x$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ge\\dfrac{1}{2}$.\n\nPhương trình tương đương với $4x^2+3x+3-4x\\sqrt{x+3}-2\\sqrt{2x-1}=0$.\n\nTa có $4x^2+3x+3-4x\\sqrt{x+3}=\\left(4x^2-4x\\sqrt{x+3}+x+3\\right)+2x=\\left(2x-\\sqrt{x+3}\\right)^2+2x$.\n\nTa có $2x-2\\sqrt{2x-1}=\\left(2x-1\\right)-2\\sqrt{2x-1}+1=\\left(\\sqrt{2x-1}-1\\right)^2$.\n\nDo đó phương trình trở thành $\\left(2x-\\sqrt{x+3}\\right)^2+\\left(\\sqrt{2x-1}-1\\right)^2=0$.\n\nVì mỗi bình phương không âm nên phương trình tương đương với hai điều kiện đồng thời: $2x-\\sqrt{x+3}=0$ và $\\sqrt{2x-1}-1=0$.\n\nTừ $\\sqrt{2x-1}=1$, ta có $2x-1=1$ nên $x=1$.\n\nThử lại với $x=1$: $2\\cdot1-\\sqrt{1+3}=2-2=0$ (đúng).\n\nVậy phương trình có nghiệm $x=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002126",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{3x-8}-\\sqrt{x+1}=\\dfrac{2x-11}{5}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $v=\\sqrt{x+1}$ thì $x=v^2-1$ và $3x-8=3v^2-11$, nhờ vậy chỉ còn một căn $\\sqrt{3v^2-11}$ cô lập được, bình phương lên rồi phân tích nhân tử.\n\n**Bước 1.** Nêu điều kiện, đặt $v=\\sqrt{x+1}$ và biểu diễn mọi thứ theo $v$ rồi cô lập căn còn lại.\n\n**Bước 2.** Bình phương hai vế, khai triển và quy về phương trình bậc bốn theo $v$ có hệ số nguyên.\n\n**Bước 3.** Phân tích phương trình bậc bốn thành tích hai tam thức, chỉ ra tam thức thứ hai luôn dương với $v>0$.\n\n**Bước 4.** Giải tam thức còn lại, tìm lại $x$ và thử vào phương trình ban đầu.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $3x-8\\ge0$ và $x+1\\ge0$, tức là $x\\ge\\dfrac{8}{3}$.\n\nĐặt $v=\\sqrt{x+1}$ ($v>0$), suy ra $x=v^2-1$, $3x-8=3v^2-11$ và $2x-11=2v^2-13$.\n\nPhương trình trở thành $\\sqrt{3v^2-11}-v=\\dfrac{2v^2-13}{5}$, tức là $\\sqrt{3v^2-11}=\\dfrac{2v^2+5v-13}{5}$.\n\nVế trái không âm nên vế phải cũng không âm. Bình phương hai vế, ta được $25\\left(3v^2-11\\right)=\\left(2v^2+5v-13\\right)^2$.\n\n$75v^2-275=4v^4+20v^3-27v^2-130v+169$\n\n$4v^4+20v^3-102v^2-130v+444=0$\n\n$2v^4+10v^3-51v^2-65v+222=0$\n\nPhân tích thành nhân tử: $\\left(v^2-5v+6\\right)\\left(2v^2+20v+37\\right)=0$, tức là $\\left(v-2\\right)\\left(v-3\\right)\\left(2v^2+20v+37\\right)=0$.\n\nVới $v>0$ thì $2v^2+20v+37>0$, nên $v=2$ hoặc $v=3$.\n\nVới $v=2$: $x=v^2-1=3$.\n\nVới $v=3$: $x=v^2-1=8$.\n\nThử lại: $x=3$ thì $\\sqrt{1}-\\sqrt{4}=-1$ và $\\dfrac{6-11}{5}=-1$ (đúng); $x=8$ thì $\\sqrt{16}-\\sqrt{9}=1$ và $\\dfrac{16-11}{5}=1$ (đúng). Cả hai giá trị thoả mãn điều kiện $x\\ge\\dfrac{8}{3}$.\n\nVậy phương trình có hai nghiệm $x=3$ và $x=8$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002130",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}+\\dfrac{x-2\\sqrt{x}}{4-x}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$ và $B=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}$ với $x\\ge0$; $x\\ne4$.\na) Tính giá trị của biểu thức $B$ khi $x=25$.\nb) Rút gọn biểu thức $A$.\nc) Biết $M=\\dfrac{A}{B}$. Tìm giá trị nguyên của $x$ để $M<\\dfrac{1}{2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai biểu thức cùng có mẫu $\\sqrt{x}-2$ và $\\sqrt{x}+2$; phân tích $4-x$ và tử $x-2\\sqrt{x}$ thành nhân tử thì hai phân thức cuối của $A$ đối nhau một phần và $A$ rút về một phân thức đơn giản.\n\n**Bước 1.** Ý a: kiểm tra $x=25$ thoả điều kiện, tính $\\sqrt{x}$ rồi thay vào $B$.\n\n**Bước 2.** Ý b: phân tích tử $x-2\\sqrt{x}$ và mẫu $4-x$ thành nhân tử, rút gọn phân thức ở giữa rồi cộng các phân thức cùng mẫu.\n\n**Bước 3.** Ý c: chia $A$ cho $B$ bằng cách nhân $A$ với phân thức nghịch đảo của $B$ để được biểu thức $M$ gọn.\n\n**Bước 4.** Ý c: chuyển $M<\\dfrac{1}{2}$ về bất phương trình theo $\\sqrt{x}$, chú ý mẫu số dương nên không đổi chiều, rồi giải ra $x$.\n\n**Bước 5.** Ý c: kết hợp với điều kiện $x\\ge0$, $x\\ne4$ rồi liệt kê các giá trị nguyên của $x$.\n\n**Phần 2. Trình bày**\n\na) Với $x=25$ (thoả mãn $x\\ge0$, $x\\ne4$) ta có $\\sqrt{x}=5$.\n\nKhi đó $B=\\dfrac{5+2}{5-2}=\\dfrac{7}{3}$.\n\nVậy khi $x=25$ thì $B=\\dfrac{7}{3}$.\n\nb) Với $x\\ge0$, $x\\ne4$ ta có $x-2\\sqrt{x}=\\sqrt{x}(\\sqrt{x}-2)$ và $4-x=(2-\\sqrt{x})(2+\\sqrt{x})$.\n\nDo đó $\\dfrac{x-2\\sqrt{x}}{4-x}=\\dfrac{\\sqrt{x}(\\sqrt{x}-2)}{(2-\\sqrt{x})(2+\\sqrt{x})}=-\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$.\n\nSuy ra $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$\n\n$A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}$.\n\nVậy $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}$ với $x\\ge0$, $x\\ne4$.\n\nc) Ta có $M=\\dfrac{A}{B}=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}:\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}$\n\n$M=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}\\cdot\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+2}=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$.\n\nVì $M<\\dfrac{1}{2}$ nên $\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}<\\dfrac{1}{2}$.\n\nVì $\\sqrt{x}+2>0$ nên nhân hai vế với $2(\\sqrt{x}+2)>0$, ta được $2\\sqrt{x}<\\sqrt{x}+2$.\n\nSuy ra $\\sqrt{x}<2$.\n\nDo đó $x<4$.\n\nKết hợp với điều kiện $x\\ge0$, $x\\ne4$ ta có $0\\le x<4$.\n\nMà $x$ là số nguyên nên $x=0$, $x=1$, $x=2$ hoặc $x=3$.\n\nVậy các giá trị nguyên của $x$ cần tìm là $0$; $1$; $2$; $3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Bỉnh Khiêm (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002168",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức: $A=\\sqrt{8}-2\\sqrt{18}+5\\sqrt{32}-\\sqrt{(\\sqrt{2}-1)^2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa thừa số ra ngoài dấu căn để các căn bậc hai của $8$, $18$, $32$ đều có chung thừa số $\\sqrt{2}$, và căn của bình phương bằng giá trị tuyệt đối nên phải xét dấu để bỏ dấu giá trị tuyệt đối.\n\n**Bước 1.** Đưa thừa số ra ngoài dấu căn ở ba căn bậc hai đầu để cùng chứa $\\sqrt{2}$.\n\n**Bước 2.** Dùng $\\sqrt{A^2}=|A|$ cho căn cuối rồi xét dấu của $\\sqrt{2}-1$ để bỏ dấu giá trị tuyệt đối.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{2}$ và các hằng số để được kết quả.\n\n**Phần 2. Trình bày**\n\n$A=\\sqrt{8}-2\\sqrt{18}+5\\sqrt{32}-\\sqrt{(\\sqrt{2}-1)^2}$\n\n$=2\\sqrt{2}-2 \\cdot 3\\sqrt{2}+5 \\cdot 4\\sqrt{2}-|\\sqrt{2}-1|$\n\n$=2\\sqrt{2}-6\\sqrt{2}+20\\sqrt{2}-|\\sqrt{2}-1|$\n\n$=16\\sqrt{2}-|\\sqrt{2}-1|$.\n\nVì $\\sqrt{2}>1$ nên $|\\sqrt{2}-1|=\\sqrt{2}-1$.\n\nDo đó $A=16\\sqrt{2}-(\\sqrt{2}-1)$\n\n$=16\\sqrt{2}-\\sqrt{2}+1$\n\n$=15\\sqrt{2}+1$.\n\nVậy $A=15\\sqrt{2}+1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002169",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức: $B=(\\sqrt{7}-3) \\cdot \\sqrt{(3+\\sqrt{7})^2}$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** căn của bình phương bằng giá trị tuyệt đối, mà $3+\\sqrt{7}$ dương nên căn thức bằng chính nó, rồi hai thừa số còn lại là tích của hiệu và tổng.\n\n**Bước 1.** Dùng $\\sqrt{A^2}=|A|$ cho căn thức rồi xét dấu của biểu thức bên trong.\n\n**Bước 2.** Nhận ra tích còn lại có dạng $(a-b)(a+b)$ để dùng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 3.** Tính các căn bậc hai bình phương rồi rút gọn kết quả.\n\n**Phần 2. Trình bày**\n\n$B=(\\sqrt{7}-3) \\cdot \\sqrt{(3+\\sqrt{7})^2}$\n\n$=(\\sqrt{7}-3) \\cdot |3+\\sqrt{7}|$.\n\nVì $3+\\sqrt{7}>0$ nên $|3+\\sqrt{7}|=3+\\sqrt{7}$.\n\nDo đó $B=(\\sqrt{7}-3)(\\sqrt{7}+3)$\n\n$=(\\sqrt{7})^2-3^2$\n\n$=7-9$\n\n$=-2$.\n\nVậy $B=-2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002170",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức: $C=\\sqrt{(1-\\sqrt{5})^2}-6\\sqrt{5}-\\dfrac{\\sqrt{55}}{\\sqrt{11}}+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** căn của bình phương bằng giá trị tuyệt đối nên phải xét dấu của $1-\\sqrt{5}$, và thương của hai căn bằng căn của thương nên $\\dfrac{\\sqrt{55}}{\\sqrt{11}}$ rút gọn được.\n\n**Bước 1.** Dùng $\\sqrt{A^2}=|A|$ cho căn đầu rồi xét dấu của $1-\\sqrt{5}$ để bỏ dấu giá trị tuyệt đối.\n\n**Bước 2.** Dùng quy tắc khai căn một thương để rút gọn phân thức chứa hai căn.\n\n**Bước 3.** Cộng trừ các số hạng cùng chứa $\\sqrt{5}$ và các hằng số.\n\n**Phần 2. Trình bày**\n\n$C=\\sqrt{(1-\\sqrt{5})^2}-6\\sqrt{5}-\\dfrac{\\sqrt{55}}{\\sqrt{11}}+1$\n\n$=|1-\\sqrt{5}|-6\\sqrt{5}-\\sqrt{\\dfrac{55}{11}}+1$.\n\nVì $\\sqrt{5}>1$ nên $1-\\sqrt{5}<0$, suy ra $|1-\\sqrt{5}|=\\sqrt{5}-1$.\n\nDo đó $C=\\sqrt{5}-1-6\\sqrt{5}-\\sqrt{5}+1$\n\n$=-6\\sqrt{5}$.\n\nVậy $C=-6\\sqrt{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002171",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức: $D=\\dfrac{3+2\\sqrt{3}}{\\sqrt{3}}+\\dfrac{2+\\sqrt{2}}{\\sqrt{2}+1}-(2+\\sqrt{3})$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tử của mỗi phân thức đều đặt được nhân tử chung bằng căn ở mẫu, nên mỗi phân thức rút gọn được mà không cần trục căn thức.\n\n**Bước 1.** Đặt nhân tử chung ở tử của phân thức thứ nhất sao cho xuất hiện $\\sqrt{3}$ rồi rút gọn với mẫu.\n\n**Bước 2.** Làm tương tự với phân thức thứ hai để tử xuất hiện thừa số $\\sqrt{2}+1$ giống mẫu.\n\n**Bước 3.** Phá ngoặc ở số hạng cuối rồi cộng trừ các số hạng cùng loại.\n\n**Phần 2. Trình bày**\n\n$D=\\dfrac{3+2\\sqrt{3}}{\\sqrt{3}}+\\dfrac{2+\\sqrt{2}}{\\sqrt{2}+1}-(2+\\sqrt{3})$\n\n$=\\dfrac{\\sqrt{3}(\\sqrt{3}+2)}{\\sqrt{3}}+\\dfrac{\\sqrt{2}(\\sqrt{2}+1)}{\\sqrt{2}+1}-(2+\\sqrt{3})$\n\n$=\\sqrt{3}+2+\\sqrt{2}-2-\\sqrt{3}$\n\n$=\\sqrt{2}$.\n\nVậy $D=\\sqrt{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ }
+]

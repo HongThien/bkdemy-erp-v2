@@ -1,0 +1,298 @@
+[
+ {
+  "ma_cau": "T1070000001071",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách tính hợp lí: $\\dfrac{4^6.9^5+6^9.120}{8^4.3^{12}-6^{11}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích mọi thừa số thành luỹ thừa của $2$, $3$, $5$ để đặt thừa số chung ở tử và mẫu.\n\n**Bước 1.** Phân tích các cơ số thành thừa số nguyên tố: $4^6=2^{12}$, $9^5=3^{10}$, $8^4=2^{12}$, $6^9=2^9.3^9$, $120=2^3.3.5$.\n\n**Bước 2.** Ở tử đặt thừa số chung $2^{12}.3^{10}$, ở mẫu đặt thừa số chung $2^{11}.3^{11}$.\n\n**Bước 3.** Rút gọn các luỹ thừa chung giữa tử và mẫu.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{4^6.9^5+6^9.120}{8^4.3^{12}-6^{11}}=\\dfrac{2^{12}.3^{10}+2^9.3^9.2^3.3.5}{2^{12}.3^{12}-2^{11}.3^{11}}$\n\n$=\\dfrac{2^{12}.3^{10}+2^{12}.3^{10}.5}{2^{12}.3^{12}-2^{11}.3^{11}}$\n\n$=\\dfrac{2^{12}.3^{10}.(1+5)}{2^{11}.3^{11}.(2.3-1)}$\n\n$=\\dfrac{2^{12}.3^{10}.6}{2^{11}.3^{11}.5}=\\dfrac{2.6}{3.5}=\\dfrac{4}{5}$"
+ },
+ {
+  "ma_cau": "T1070000001087",
+  "loai": "tu_luan",
+  "de": "Bảng biểu diễn sau cho biết số ổ bánh kem bán được ở tiệm bánh vào các ngày trong tuần vừa qua. Em hãy vẽ biểu đồ đoạn thẳng biểu diễn bảng dữ liệu này\nBảng (ngày — số ổ bánh kem bán được ở tiệm bánh): Thứ Hai: $40$; Thứ Ba: $20$; Thứ Tư: $50$; Thứ Năm: $25$; Thứ Sáu: $60$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu đồ đoạn thẳng gồm các điểm (ngày, số bánh) nối với nhau bằng các đoạn thẳng liên tiếp.\n\n**Bước 1.** Vẽ trục ngang ghi các ngày và trục đứng ghi số ổ bánh với vạch chia đều.\n\n**Bước 2.** Chấm các điểm ứng với từng ngày theo số bánh bán được.\n\n**Bước 3.** Nối các điểm liên tiếp bằng đoạn thẳng, ghi tiêu đề và số liệu lên biểu đồ.\n\n**Phần 2. Trình bày**\n\nVẽ hệ trục: trục ngang ghi các ngày Thứ Hai, Thứ Ba, Thứ Tư, Thứ Năm, Thứ Sáu; trục đứng ghi số ổ bánh từ $0$ đến $60$ (mỗi vạch cách $10$).\n\nChấm các điểm: $(\\text{Thứ Hai};40)$, $(\\text{Thứ Ba};20)$, $(\\text{Thứ Tư};50)$, $(\\text{Thứ Năm};25)$, $(\\text{Thứ Sáu};60)$.\n\nNối các điểm liên tiếp bằng các đoạn thẳng ta được biểu đồ đoạn thẳng cần vẽ.\n\nĐặt tên biểu đồ: \"Số ổ bánh kem bán được trong tuần của tiệm bánh\"."
+ },
+ {
+  "ma_cau": "T1070000001088",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê dưới đây cho biết tổng trị giá xuất khẩu, nhập khẩu của Việt Nam với các nền kinh tế APEC trong giai đoạn từ năm 2012 đến 2016. Hãy vẽ biểu đồ đoạn thẳng thể hiện kim ngạch xuất khẩu, nhập khẩu và cho biết chênh lệch xuất nhập khẩu năm nào nhỏ nhất.\nBảng (tỉ USD): năm 2012: xuất khẩu $77$, nhập khẩu $94$; năm 2013: $87$ và $109$; năm 2014: $98$ và $123$; năm 2015: $107$ và $138$; năm 2016: $120$ và $147$. (Nguồn: Tổng cục Hải quan)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vẽ hai đường gấp khúc (xuất khẩu và nhập khẩu) trên cùng một hệ trục, rồi tính chênh lệch từng năm.\n\n**Bước 1.** Vẽ trục ngang ghi các năm và trục đứng ghi tỉ USD, chấm điểm cho từng dãy số.\n\n**Bước 2.** Nối các điểm của mỗi dãy bằng đoạn thẳng, dùng hai màu hoặc hai nét khác nhau.\n\n**Bước 3.** Tính hiệu giữa nhập khẩu và xuất khẩu từng năm rồi so sánh.\n\n**Phần 2. Trình bày**\n\nVẽ hệ trục với trục ngang là năm $2012$ đến $2016$, trục đứng là tỉ USD; chấm và nối hai đường gấp khúc xuất khẩu, nhập khẩu rồi chú thích.\n\nChênh lệch xuất nhập khẩu từng năm (tỉ USD):\n\nNăm 2012: $94-77=17$\n\nNăm 2013: $109-87=22$\n\nNăm 2014: $123-98=25$\n\nNăm 2015: $138-107=31$\n\nNăm 2016: $147-120=27$\n\nVì $17<22<25<27<31$ nên chênh lệch xuất nhập khẩu nhỏ nhất vào năm $2012$ (bằng $17$ tỉ USD)."
+ },
+ {
+  "ma_cau": "T1070000001127",
+  "loai": "tu_luan",
+  "de": "Cho bảng thống kê sau. Hãy vẽ biểu đồ hình quạt tròn thể hiện dữ liệu trên.\nLợi nhuận sản phẩm trên mỗi mặt hàng (doanh số): Xe đạp $30\\%$ · Xe máy điện $40\\%$ · Pin $25\\%$ · Phụ kiện đi kèm $5\\%$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả hình tròn ứng với $100\\%$ và $360^\\circ$, nên hình quạt $p\\%$ có góc ở tâm bằng $p.360^\\circ:100$.\n\n**Bước 1.** Kiểm tra tổng các phần trăm trong bảng có bằng $100\\%$ không.\n\n**Bước 2.** Tính góc ở tâm của từng hình quạt bằng phần trăm nhân $360^\\circ$.\n\n**Bước 3.** Vẽ đường tròn, chia thành các hình quạt theo góc vừa tính, ghi tên và phần trăm rồi tô màu.\n\n**Phần 2. Trình bày**\n\nTổng các tỉ lệ: $30\\%+40\\%+25\\%+5\\%=100\\%$.\n\nGóc ở tâm của hình quạt xe đạp: $30\\%.360^\\circ=108^\\circ$.\n\nGóc ở tâm của hình quạt xe máy điện: $40\\%.360^\\circ=144^\\circ$.\n\nGóc ở tâm của hình quạt pin: $25\\%.360^\\circ=90^\\circ$.\n\nGóc ở tâm của hình quạt phụ kiện đi kèm: $5\\%.360^\\circ=18^\\circ$.\n\nCách vẽ: vẽ đường tròn tâm $O$, vẽ một bán kính rồi dùng thước đo độ lần lượt vẽ các góc $108^\\circ$, $144^\\circ$, $90^\\circ$, $18^\\circ$ nối tiếp nhau; ghi tên mặt hàng và tỉ lệ vào từng hình quạt, tô màu khác nhau và đặt tên biểu đồ."
+ },
+ {
+  "ma_cau": "T1070000001128",
+  "loai": "tu_luan",
+  "de": "Xếp loại học lực năm học $2022-2023$ của học sinh khối $7$ trường THCS A được thống kê trong bảng dưới đây. Hãy vẽ biểu đồ hình quạt tròn biểu diễn số liệu này.\nXếp loại học lực (số học sinh): Hoàn thành xuất sắc $50$ · Hoàn thành tốt $288$ · Hoàn thành $52$ · Chưa hoàn thành $10$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi số học sinh thành phần trăm của tổng số rồi tính góc ở tâm của từng hình quạt.\n\n**Bước 1.** Cộng số học sinh các loại để được tổng số học sinh khối $7$.\n\n**Bước 2.** Tính tỉ lệ phần trăm của từng loại bằng số học sinh chia tổng số.\n\n**Bước 3.** Tính góc ở tâm của từng hình quạt rồi vẽ biểu đồ và ghi chú thích.\n\n**Phần 2. Trình bày**\n\nTổng số học sinh khối $7$ là: $50+288+52+10=400$ (học sinh).\n\nHoàn thành xuất sắc: $\\dfrac{50}{400}=12,5\\%$, góc ở tâm $12,5\\%.360^\\circ=45^\\circ$.\n\nHoàn thành tốt: $\\dfrac{288}{400}=72\\%$, góc ở tâm $72\\%.360^\\circ=259,2^\\circ$.\n\nHoàn thành: $\\dfrac{52}{400}=13\\%$, góc ở tâm $13\\%.360^\\circ=46,8^\\circ$.\n\nChưa hoàn thành: $\\dfrac{10}{400}=2,5\\%$, góc ở tâm $2,5\\%.360^\\circ=9^\\circ$.\n\nKiểm tra: $12,5\\%+72\\%+13\\%+2,5\\%=100\\%$ và $45^\\circ+259,2^\\circ+46,8^\\circ+9^\\circ=360^\\circ$.\n\nCách vẽ: vẽ đường tròn, dùng thước đo độ vẽ lần lượt các hình quạt có góc ở tâm $45^\\circ$, $259,2^\\circ$, $46,8^\\circ$, $9^\\circ$; ghi tên xếp loại và tỉ lệ, tô màu khác nhau và đặt tên biểu đồ."
+ },
+ {
+  "ma_cau": "T1070000001129",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ đoạn thẳng \"Nhiệt độ trung bình tháng ở Hà Nội\" (trục ngang: tháng $1$ đến tháng $12$; trục dọc: nhiệt độ ($^\\circ C$)). Nhiệt độ các tháng $1$ đến $12$ lần lượt là $17$; $17$; $20$; $24$; $27$; $28$; $29$; $28$; $27$; $25$; $21$; $18$.\na) Lập bảng thống kê thể hiện biểu đồ trên.\nb) Tháng nào trong năm có nhiệt độ trung bình cao nhất? thấp nhất? là bao nhiêu độ?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi điểm trên biểu đồ đoạn thẳng cho nhiệt độ của một tháng, nên đọc lần lượt các số ghi trên điểm rồi lập bảng và so sánh.\n\n**Bước 1.** Ý a) Đọc nhiệt độ ghi tại điểm ứng với từng tháng từ $1$ đến $12$.\n\n**Bước 2.** Ý a) Lập bảng hai hàng gồm tháng và nhiệt độ tương ứng.\n\n**Bước 3.** Ý b) Tìm số lớn nhất và nhỏ nhất trong dãy nhiệt độ rồi chỉ ra tháng tương ứng.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê nhiệt độ trung bình tháng ở Hà Nội:\n\n| Tháng | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |\n| Nhiệt độ ($^\\circ C$) | 17 | 17 | 20 | 24 | 27 | 28 | 29 | 28 | 27 | 25 | 21 | 18 |\n\nb) Nhiệt độ cao nhất là $29^\\circ C$, ở tháng $7$.\n\nNhiệt độ thấp nhất là $17^\\circ C$, ở tháng $1$ và tháng $2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000001130",
+  "loai": "tu_luan",
+  "de": "Vẽ biểu đồ đoạn thẳng biểu diễn dữ liệu của bảng thống kê sau.\nThời gian giải một bài toán của $10$ em học sinh tổ $1$ lớp $7A$: thời gian $5$ phút có $1$ học sinh · $7$ phút có $2$ học sinh · $12$ phút có $5$ học sinh · $14$ phút có $2$ học sinh.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu đồ đoạn thẳng gồm các điểm (thời gian; số học sinh) được nối bằng các đoạn thẳng liên tiếp.\n\n**Bước 1.** Chọn hai trục: trục ngang ghi thời gian (phút), trục dọc ghi số học sinh, và chọn đơn vị chia.\n\n**Bước 2.** Xác định bốn điểm ứng với bốn cặp dữ liệu trong bảng.\n\n**Bước 3.** Nối các điểm theo thứ tự thời gian tăng dần rồi ghi số liệu và tên biểu đồ.\n\n**Phần 2. Trình bày**\n\nCác điểm cần vẽ: $(5;1)$, $(7;2)$, $(12;5)$, $(14;2)$.\n\nCách vẽ: vẽ trục ngang ghi thời gian (phút) với các vạch $5$; $7$; $12$; $14$, vẽ trục dọc ghi số học sinh với các vạch $0$ đến $5$; chấm bốn điểm trên rồi nối $(5;1)$ với $(7;2)$, nối $(7;2)$ với $(12;5)$, nối $(12;5)$ với $(14;2)$; ghi số liệu cạnh các điểm và đặt tên biểu đồ \"Thời gian giải một bài toán của $10$ em học sinh tổ $1$ lớp $7A$\"."
+ },
+ {
+  "ma_cau": "T1070000001133",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân $-0,375$ được viết dưới dạng phân số tối giản là",
+  "lua_chon": [
+   "$\\dfrac{-375}{1000}$.",
+   "$\\dfrac{-3}{8}$.",
+   "$\\dfrac{-71}{200}$.",
+   "$\\dfrac{-125}{1273}$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân thành phân số thập phân rồi rút gọn tới tối giản.\n\n**Bước 1.** Viết $-0,375$ thành phân số có mẫu là $1000$ vì có ba chữ số thập phân.\n\n**Bước 2.** Tìm ước chung lớn nhất của tử và mẫu để rút gọn.\n\n**Bước 3.** Chọn phương án là phân số đã tối giản, không còn ước chung khác $1$.\n\n**Phần 2. Trình bày**\n\n$-0,375=\\dfrac{-375}{1000}=\\dfrac{-375:125}{1000:125}=\\dfrac{-3}{8}$.\n\nPhân số $\\dfrac{-3}{8}$ tối giản.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000001484",
+  "loai": "tu_luan",
+  "de": "Biểu đồ doanh thu một số dòng sản phẩm của một cửa hàng điện máy trong một tháng được cho bởi bảng sau:\nCác loại sản phẩm: Tivi, Laptop, Máy giặt, Tủ lạnh\nDoanh số (triệu đồng): $60$, $90$, $45$, $30$\nVẽ biểu đồ hình quạt tròn thể hiện bảng số liệu trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn vẽ biểu đồ hình quạt tròn phải đổi từng doanh số thành tỉ lệ phần trăm của tổng, rồi thành số đo cung.\n\n**Bước 1.** Tính tổng doanh số của bốn sản phẩm.\n\n**Bước 2.** Tính tỉ lệ phần trăm của từng loại bằng doanh số chia tổng.\n\n**Bước 3.** Tính số đo góc ở tâm của mỗi hình quạt rồi mô tả cách vẽ.\n\n**Phần 2. Trình bày**\n\nTổng doanh số là: $60+90+45+30=225$ (triệu đồng).\n\nTỉ lệ của Tivi: $\\dfrac{60}{225}.100\\%\\approx26,7\\%$\n\nTỉ lệ của Laptop: $\\dfrac{90}{225}.100\\%=40\\%$\n\nTỉ lệ của Máy giặt: $\\dfrac{45}{225}.100\\%=20\\%$\n\nTỉ lệ của Tủ lạnh: $\\dfrac{30}{225}.100\\%\\approx13,3\\%$\n\nSố đo cung của mỗi hình quạt: Tivi $\\dfrac{60}{225}.360^\\circ=96^\\circ$; Laptop $\\dfrac{90}{225}.360^\\circ=144^\\circ$; Máy giặt $\\dfrac{45}{225}.360^\\circ=72^\\circ$; Tủ lạnh $\\dfrac{30}{225}.360^\\circ=48^\\circ$.\n\nVẽ hình tròn rồi chia thành $4$ hình quạt có góc ở tâm $96^\\circ$, $144^\\circ$, $72^\\circ$, $48^\\circ$; ghi tên và tỉ lệ phần trăm vào từng hình quạt, đặt tên cho biểu đồ."
+ },
+ {
+  "ma_cau": "T1070000001485",
+  "loai": "tu_luan",
+  "de": "Học sinh khối 7 của một trường THCS có $240$ học sinh đăng ký thực đơn ăn sáng gồm $4$ món: Bánh mì, Phở, Bún, Xôi.\nSố học sinh chọn Bánh mì là $20\\%$.\nSố học sinh chọn Phở là $25\\%$.\nSố học sinh chọn Bún gấp đôi số học sinh chọn Xôi.\nTính:\n1. Tỉ số phần trăm số học sinh chọn Bún và Xôi.\n2. Lập bảng số liệu số học sinh chọn từng món ăn sáng (đơn vị: học sinh).\n3. Vẽ biểu đồ hình quạt tròn thể hiện số liệu trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng bốn tỉ lệ phần trăm là $100\\%$ nên tìm được phần của Bún và Xôi cộng lại, rồi chia theo tỉ lệ $2:1$.\n\n**Bước 1.** Lấy $100\\%$ trừ tỉ lệ Bánh mì và Phở để có tỉ lệ chung của Bún và Xôi.\n\n**Bước 2.** Tính số học sinh từng món từ phần trăm, rồi chia số học sinh Bún và Xôi theo quan hệ Bún gấp đôi Xôi.\n\n**Bước 3.** Lập bảng và tính số đo cung để vẽ biểu đồ quạt.\n\n**Phần 2. Trình bày**\n\n1) Tỉ số phần trăm số học sinh chọn Bún và Xôi là: $100\\%-20\\%-25\\%=55\\%$.\n\n2) Số học sinh chọn Bánh mì: $240.20\\%=48$ (học sinh).\n\nSố học sinh chọn Phở: $240.25\\%=60$ (học sinh).\n\nSố học sinh chọn Bún và Xôi: $240.55\\%=132$ (học sinh).\n\nVì số học sinh chọn Bún gấp đôi số học sinh chọn Xôi nên số học sinh chọn Xôi là $132:3=44$ và số học sinh chọn Bún là $44.2=88$.\n\nBảng số liệu: Bánh mì $48$; Phở $60$; Bún $88$; Xôi $44$ (tổng $240$ học sinh).\n\n3) Tỉ lệ: Bánh mì $20\\%$; Phở $25\\%$; Bún $\\dfrac{88}{240}.100\\%\\approx36,7\\%$; Xôi $\\dfrac{44}{240}.100\\%\\approx18,3\\%$.\n\nGóc ở tâm: Bánh mì $72^\\circ$; Phở $90^\\circ$; Bún $132^\\circ$; Xôi $66^\\circ$ (tổng $360^\\circ$).\n\nVẽ hình tròn rồi chia thành $4$ hình quạt có góc ở tâm như trên, ghi tên món và tỉ lệ phần trăm vào từng hình quạt."
+ },
+ {
+  "ma_cau": "T1070000001486",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê sau cho biết nhiệt độ trung bình tháng ở Đà Nẵng.\nTháng: $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$, $9$, $10$, $11$, $12$\nNhiệt độ ($^\\circ C$): $22$, $23$, $25$, $28$, $30$, $32$, $33$, $33$, $31$, $28$, $26$, $24$\n– Vẽ biểu đồ đoạn thẳng biểu diễn bảng thống kê trên.\n– Tháng nào có nhiệt độ trung bình cao nhất?\n– Nhiệt độ trung bình tháng cao nhất hơn tháng thấp nhất bao nhiêu độ?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu đồ đoạn thẳng có trục ngang là tháng, trục dọc là nhiệt độ, nối các điểm liên tiếp bằng đoạn thẳng.\n\n**Bước 1.** Xác định trục ngang, trục dọc và chọn đơn vị chia hợp lí cho nhiệt độ.\n\n**Bước 2.** Đánh dấu từng điểm (tháng, nhiệt độ) rồi nối các điểm liên tiếp.\n\n**Bước 3.** Đọc bảng để tìm nhiệt độ lớn nhất, nhỏ nhất rồi tính hiệu.\n\n**Phần 2. Trình bày**\n\nCách vẽ: vẽ trục ngang ghi các tháng $1$ đến $12$, trục dọc ghi nhiệt độ ($^\\circ C$) từ $20$ đến $35$; đánh dấu các điểm $(1;22)$, $(2;23)$, $(3;25)$, $(4;28)$, $(5;30)$, $(6;32)$, $(7;33)$, $(8;33)$, $(9;31)$, $(10;28)$, $(11;26)$, $(12;24)$ rồi nối các điểm liên tiếp bằng đoạn thẳng, ghi tên biểu đồ.\n\nNhiệt độ trung bình cao nhất là $33^\\circ C$ ở tháng $7$ và tháng $8$.\n\nNhiệt độ trung bình thấp nhất là $22^\\circ C$ ở tháng $1$.\n\nNhiệt độ cao nhất hơn nhiệt độ thấp nhất là: $33-22=11$ ($^\\circ C$).\n\nVậy tháng $7$ và tháng $8$ có nhiệt độ cao nhất, hơn tháng thấp nhất $11^\\circ C$."
+ },
+ {
+  "ma_cau": "T1070000001487",
+  "loai": "tu_luan",
+  "de": "Vẽ biểu đồ đoạn thẳng biểu diễn dữ liệu sau và trả lời câu hỏi.\nSố học sinh đạt điểm giỏi môn Toán của lớp 7B trong học kì I:\nTháng: $9$, $10$, $11$, $12$\nSố học sinh: $5$, $10$, $14$, $12$\n– Xác định tên biểu đồ, các trục, đơn vị.\n– Tháng nào số học sinh đạt điểm giỏi tăng mạnh nhất?\n– Nhận xét xu hướng học tập môn Toán của lớp 7B trong học kì I.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn biết tháng nào tăng mạnh nhất phải tính mức thay đổi giữa hai tháng liên tiếp rồi so sánh.\n\n**Bước 1.** Đặt tên biểu đồ, xác định trục ngang là tháng và trục dọc là số học sinh.\n\n**Bước 2.** Tính mức tăng của số học sinh giữa các tháng liên tiếp.\n\n**Bước 3.** Dựa vào các mức thay đổi để nhận xét xu hướng.\n\n**Phần 2. Trình bày**\n\nTên biểu đồ: Số học sinh đạt điểm giỏi môn Toán của lớp 7B trong học kì I. Trục ngang: tháng ($9$, $10$, $11$, $12$). Trục dọc: số học sinh (đơn vị: học sinh). Các điểm cần vẽ: $(9;5)$, $(10;10)$, $(11;14)$, $(12;12)$, nối liên tiếp bằng đoạn thẳng.\n\nMức thay đổi: tháng $10$ so với tháng $9$: $10-5=5$ (học sinh); tháng $11$ so với tháng $10$: $14-10=4$ (học sinh); tháng $12$ so với tháng $11$: $12-14=-2$ (giảm $2$ học sinh).\n\nSố học sinh giỏi tăng mạnh nhất ở tháng $10$ (tăng $5$ học sinh so với tháng $9$).\n\nNhận xét: số học sinh giỏi tăng liên tục từ tháng $9$ đến tháng $11$ (từ $5$ lên $14$), sang tháng $12$ giảm nhẹ còn $12$; nhìn chung học tập môn Toán của lớp $7B$ có xu hướng tiến bộ."
+ },
+ {
+  "ma_cau": "T1070000001488",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột bên dưới biểu diễn doanh thu bán hàng và dịch vụ công viên nước Đầm Sen trong các năm 2018, 2019, 2020, 2021 (đơn vị: tỷ đồng). Số liệu đọc từ biểu đồ: năm $2018$: $216,7$; năm $2019$: $219,5$; năm $2020$: $84,3$; năm $2021$: $25,2$.\na) Lập bảng thống kê doanh thu bán hàng và dịch vụ công viên nước Đầm Sen.\nb) Doanh thu bán hàng và dịch vụ năm 2019 tăng bao nhiêu phần trăm so với năm 2018?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc số liệu ghi trên đầu mỗi cột để lập bảng, tỉ lệ tăng là hiệu hai năm chia cho năm gốc.\n\n**Bước 1.** Đọc số liệu trên đầu từng cột và ghi vào bảng theo năm.\n\n**Bước 2.** Tính mức tăng tuyệt đối của năm $2019$ so với $2018$.\n\n**Bước 3.** Chia mức tăng cho doanh thu năm $2018$ rồi đổi ra phần trăm.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê (đơn vị: tỷ đồng):\n\nNăm $2018$: $216,7$; năm $2019$: $219,5$; năm $2020$: $84,3$; năm $2021$: $25,2$.\n\nb) Doanh thu năm $2019$ tăng so với năm $2018$ là: $219,5-216,7=2,8$ (tỷ đồng).\n\nTỉ lệ tăng là: $\\dfrac{2,8}{216,7}.100\\%\\approx1,3\\%$.\n\nVậy doanh thu năm $2019$ tăng khoảng $1,3\\%$ so với năm $2018$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000001500",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê số ly trà sữa bán trong một tuần của cửa hàng như sau:\nThứ: Hai, Ba, Tư, Năm, Sáu, Bảy, Chủ nhật\nSố lượng: $45$, $40$, $25$, $40$, $50$, $65$, $55$\na) Em hãy vẽ biểu đồ đoạn thẳng biểu diễn bảng dữ liệu trên.\nb) Trong tuần này, trung bình mỗi ngày cửa hàng bán được bao nhiêu ly trà sữa?\nc) Tính tỉ lệ phần trăm số ly trà sữa bán được trong hai ngày cuối tuần thứ Bảy và Chủ nhật so với số ly trà sữa bán được của cả tuần.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trung bình là tổng số ly chia số ngày, tỉ lệ phần trăm là số ly hai ngày chia tổng cả tuần.\n\n**Bước 1.** Mô tả các điểm cần đánh dấu trên biểu đồ đoạn thẳng rồi nối chúng.\n\n**Bước 2.** Tính tổng số ly bán trong cả tuần.\n\n**Bước 3.** Chia tổng cho $7$ ngày và tính tỉ lệ phần trăm của thứ Bảy, Chủ nhật.\n\n**Phần 2. Trình bày**\n\na) Vẽ trục ngang ghi các thứ từ Hai đến Chủ nhật, trục dọc ghi số ly (từ $0$ đến $70$); đánh dấu các điểm $(\\text{Hai};45)$, $(\\text{Ba};40)$, $(\\text{Tư};25)$, $(\\text{Năm};40)$, $(\\text{Sáu};50)$, $(\\text{Bảy};65)$, $(\\text{Chủ nhật};55)$ rồi nối các điểm liên tiếp bằng đoạn thẳng, ghi tên biểu đồ.\n\nb) Tổng số ly bán trong tuần: $45+40+25+40+50+65+55=320$ (ly).\n\nTrung bình mỗi ngày bán được: $320:7\\approx45,7$ (ly).\n\nc) Số ly bán thứ Bảy và Chủ nhật: $65+55=120$ (ly).\n\nTỉ lệ phần trăm: $\\dfrac{120}{320}.100\\%=37,5\\%$.\n\nVậy hai ngày cuối tuần bán được $37,5\\%$ số ly của cả tuần."
+ },
+ {
+  "ma_cau": "T1070000001522",
+  "loai": "trac_nghiem",
+  "de": "Kết quả kiểm tra môn Toán của học sinh lớp 7A được cho trong bảng sau:\nĐiểm: $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$\nSố HS: $0$; $0$; $3$; $1$; $6$; $8$; $12$; $5$; $6$; $2$\nTừ bảng thống kê trên hãy cho biết: Lớp 7A có bao nhiêu học sinh?",
+  "lua_chon": [
+   "$40$ học sinh.",
+   "$42$ học sinh.",
+   "$43$ học sinh.",
+   "$44$ học sinh."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh của cả lớp bằng tổng các số học sinh ở mọi mức điểm trong bảng.\n\n**Bước 1.** Đọc dòng số học sinh ứng với từng mức điểm.\n\n**Bước 2.** Cộng tất cả các số ở dòng đó.\n\n**Bước 3.** Đối chiếu tổng với các phương án.\n\n**Phần 2. Trình bày**\n\nSố học sinh của lớp $7A$ là:\n\n$0+0+3+1+6+8+12+5+6+2=43$ (học sinh)\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000001523",
+  "loai": "trac_nghiem",
+  "de": "Kết quả kiểm tra môn Toán của học sinh lớp 7A được cho trong bảng sau:\nĐiểm: $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$\nSố HS: $0$; $0$; $3$; $1$; $6$; $8$; $12$; $5$; $6$; $2$\nSố học sinh đạt điểm $6$ là bao nhiêu?",
+  "lua_chon": [
+   "$40$ học sinh.",
+   "$42$ học sinh.",
+   "$8$ học sinh.",
+   "$44$ học sinh."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh đạt một mức điểm là số ở ô cùng cột với mức điểm đó.\n\n**Bước 1.** Tìm cột có điểm bằng $6$ ở dòng trên của bảng.\n\n**Bước 2.** Đọc số học sinh nằm ngay dưới ô đó.\n\n**Bước 3.** Đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nỞ cột điểm $6$, số học sinh là $8$.\n\nVậy có $8$ học sinh đạt điểm $6$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000001524",
+  "loai": "trac_nghiem",
+  "de": "Kết quả kiểm tra môn Toán của học sinh lớp 7A được cho trong bảng sau:\nĐiểm: $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$\nSố HS: $0$; $0$; $3$; $1$; $6$; $8$; $12$; $5$; $6$; $2$\nĐiểm nào nhiều học sinh đạt nhất?",
+  "lua_chon": [
+   "Điểm $5$.",
+   "Điểm $6$.",
+   "Điểm $7$.",
+   "Điểm $9$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** điểm có nhiều học sinh đạt nhất là điểm ứng với số học sinh lớn nhất trong bảng.\n\n**Bước 1.** Đọc số học sinh ở mọi mức điểm.\n\n**Bước 2.** Tìm số lớn nhất trong dòng số học sinh.\n\n**Bước 3.** Xác định mức điểm ở cùng cột với số đó.\n\n**Phần 2. Trình bày**\n\nSố học sinh lớn nhất là $12$, ứng với điểm $7$.\n\nVậy điểm $7$ có nhiều học sinh đạt nhất.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000001525",
+  "loai": "trac_nghiem",
+  "de": "Một cửa hàng bán nước hoa quả đã khảo sát về các loại nước mà khách hàng ưa chuộng và thu được bảng dữ liệu sau:\nLoại nước uống: Nước cam; Nước dứa; Nước chanh; Nước ổi\nSố người chọn: $12$; $8$; $17$; $10$\nTừ bảng thống kê trên, hãy cho biết: Có bao nhiêu người tham gia cuộc khảo sát?",
+  "lua_chon": [
+   "$12$ người.",
+   "$20$ người.",
+   "$37$ người.",
+   "$47$ người."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi người chỉ chọn một loại nước, nên số người khảo sát bằng tổng số người chọn của bốn loại.\n\n**Bước 1.** Đọc số người chọn ở từng loại nước.\n\n**Bước 2.** Cộng bốn số đó với nhau.\n\n**Bước 3.** Đối chiếu tổng với các phương án.\n\n**Phần 2. Trình bày**\n\nSố người tham gia khảo sát là:\n\n$12+8+17+10=47$ (người)\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000001526",
+  "loai": "trac_nghiem",
+  "de": "Một cửa hàng bán nước hoa quả đã khảo sát về các loại nước mà khách hàng ưa chuộng và thu được bảng dữ liệu sau:\nLoại nước uống: Nước cam; Nước dứa; Nước chanh; Nước ổi\nSố người chọn: $12$; $8$; $17$; $10$\nLoại nước nào ít người ưa chuộng nhất?",
+  "lua_chon": [
+   "Nước cam.",
+   "Nước dứa.",
+   "Nước chanh.",
+   "Nước ổi."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** loại nước ít người ưa chuộng nhất là loại có số người chọn nhỏ nhất.\n\n**Bước 1.** Đọc số người chọn của từng loại nước.\n\n**Bước 2.** Tìm số nhỏ nhất trong bốn số đó.\n\n**Bước 3.** Xác định loại nước ứng với số nhỏ nhất.\n\n**Phần 2. Trình bày**\n\nSố người chọn nhỏ nhất là $8$, ứng với nước dứa.\n\nVậy nước dứa ít người ưa chuộng nhất.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000001539",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ sau: biểu đồ hình quạt tròn \"Tỉ lệ phần trăm loại thức uống yêu thích của học sinh khối 7\" gồm nước chanh $13\\%$, nước cam $13\\%$, nước suối $34\\%$, trà sữa $40\\%$.\na) Lập bảng thống kê tỉ lệ phần trăm loại thức uống yêu thích của học sinh khối 7.\nb) Dựa theo sự phân tích biểu đồ trên, trong buổi liên hoan cuối năm khối 7 nên mua những loại nước uống nào?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đối chiếu hoa văn từng phần của biểu đồ với chú thích để biết tỉ lệ của mỗi loại, rồi chọn loại có tỉ lệ cao.\n\n**Bước 1.** Ý a) Đọc tỉ lệ phần trăm của từng phần và đối chiếu hoa văn với bảng chú thích.\n\n**Bước 2.** Ý a) Lập bảng gồm hai dòng: loại thức uống và tỉ lệ phần trăm.\n\n**Bước 3.** Ý b) So sánh các tỉ lệ để tìm hai loại được yêu thích nhiều nhất.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê tỉ lệ phần trăm:\n\nThức uống: Nước chanh; Nước cam; Nước suối; Trà sữa\n\nTỉ lệ: $13\\%$; $13\\%$; $34\\%$; $40\\%$\n\nb) Trà sữa có tỉ lệ cao nhất ($40\\%$), tiếp đến là nước suối ($34\\%$), còn nước chanh và nước cam chỉ $13\\%$ mỗi loại.\n\nVậy trong buổi liên hoan cuối năm khối 7 nên mua trà sữa và nước suối.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000001589",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn dân số của Thủ đô Hà Nội trong năm 2016 đến năm 2020 (đơn vị: nghìn người; đọc từ biểu đồ): năm 2016: $7328$; năm 2017: $7420$; năm 2018: $7520$; năm 2019: $8093$; năm 2020: $8246$.\nLập bảng số liệu theo mẫu sau: dòng Năm gồm $2016$, $2017$, $2018$, $2019$, $2020$; dòng Dân số (nghìn người) gồm năm ô trống (?).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi điểm trên biểu đồ đoạn thẳng cho một cặp (năm, dân số) và số ghi cạnh điểm là dân số của năm đó.\n\n**Bước 1.** Đọc trục ngang để biết các năm từ $2016$ đến $2020$.\n\n**Bước 2.** Với mỗi năm, đọc số ghi bên cạnh điểm tương ứng trên đoạn thẳng.\n\n**Bước 3.** Ghi các số vừa đọc vào ô tương ứng của bảng theo thứ tự năm.\n\n**Phần 2. Trình bày**\n\nBảng số liệu:\n\nNăm: $2016$; $2017$; $2018$; $2019$; $2020$\n\nDân số (nghìn người): $7328$; $7420$; $7520$; $8093$; $8246$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000001590",
+  "loai": "tu_luan",
+  "de": "Vẽ biểu đồ đoạn thẳng biểu diễn dữ liệu của bảng thống kê sau: Số học sinh lớp 7A đạt điểm tốt môn Toán trong 3 tháng: tháng $9$: $8$ học sinh; tháng $10$: $6$ học sinh; tháng $11$: $11$ học sinh.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu đồ đoạn thẳng gồm các điểm (tháng, số học sinh) được nối với nhau theo thứ tự thời gian.\n\n**Bước 1.** Vẽ hai trục: trục ngang ghi các tháng, trục đứng ghi số học sinh và chia đều các vạch.\n\n**Bước 2.** Đánh dấu từng điểm ứng với mỗi tháng theo số học sinh đã cho trong bảng.\n\n**Bước 3.** Nối các điểm liên tiếp bằng đoạn thẳng rồi ghi tên biểu đồ và số liệu bên cạnh mỗi điểm.\n\n**Phần 2. Trình bày**\n\nCác điểm cần biểu diễn: $(9;8)$, $(10;6)$, $(11;11)$.\n\nCách vẽ: vẽ trục ngang ghi các tháng $9$, $10$, $11$; vẽ trục đứng ghi số học sinh, chia vạch từ $0$ đến $12$ (mỗi vạch ứng với $2$ học sinh).\n\nChấm ba điểm ứng với tháng $9$ (cao $8$), tháng $10$ (cao $6$), tháng $11$ (cao $11$) rồi nối các điểm liên tiếp bằng đoạn thẳng.\n\nGhi tên biểu đồ \"Số học sinh lớp 7A đạt điểm tốt môn Toán trong 3 tháng\" và ghi số liệu $8$, $6$, $11$ cạnh các điểm."
+ },
+ {
+  "ma_cau": "T1070000001601",
+  "loai": "tu_luan",
+  "de": "Tỉ lệ các loại sách trong thư viện của một trường được cho ở Hình 1.\nTheo biểu đồ hình quạt tròn: sách giáo khoa $40\\%$; sách tham khảo $25\\%$; truyện tranh $20\\%$; một số sách khác $15\\%$.\na) Sách giáo khoa chiếm bao nhiêu phần trăm.\nb) Sách nào có nhiều nhất, ít nhất trong thư viện.\nc) Lập bảng thống kê thể hiện biểu đồ ở Hình 1.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng phần trăm ghi trên từng hình quạt rồi đối chiếu với chú giải màu.\n\n**Bước 1.** Ý a) Tìm hình quạt ứng với sách giáo khoa trong chú giải và đọc số phần trăm ghi trên đó.\n\n**Bước 2.** Ý b) So sánh bốn số phần trăm để tìm loại lớn nhất và loại nhỏ nhất.\n\n**Bước 3.** Ý c) Lập bảng gồm hai dòng: loại sách và tỉ lệ phần trăm tương ứng, kiểm tra tổng bằng $100\\%$.\n\n**Phần 2. Trình bày**\n\na) Sách giáo khoa chiếm $40\\%$.\n\nb) Vì $15\\%<20\\%<25\\%<40\\%$ nên sách giáo khoa có nhiều nhất, sách khác có ít nhất.\n\nc) Bảng thống kê (loại sách: tỉ lệ):\n\nSách giáo khoa: $40\\%$\n\nSách tham khảo: $25\\%$\n\nTruyện tranh: $20\\%$\n\nMột số sách khác: $15\\%$\n\n(Kiểm tra: $40\\%+25\\%+20\\%+15\\%=100\\%$.)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000002325",
+  "loai": "trac_nghiem",
+  "de": "Một cuộc khảo sát cho kết quả về tỉ lệ học sinh khối 7 của một trường THCS yêu thích các thể loại phim như sau.\nThể loại phim: Hài; Khoa học viễn tưởng; Hành động; Hoạt hình.\nTỉ lệ yêu thích: $40\\%$; $10\\%$; $30\\%$; $20\\%$.\nNếu số học sinh tham gia khảo sát yêu thích thể loại phim Khoa học viễn tưởng là 7 học sinh thì tổng số học sinh tham gia khảo sát là",
+  "lua_chon": [
+   "280 học sinh.",
+   "70 học sinh.",
+   "140 học sinh.",
+   "210 học sinh."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Biết số lượng của một phần và tỉ lệ phần trăm của phần đó thì lấy số lượng chia cho tỉ lệ để tìm tổng.\n\n**Bước 1.** Tìm trong bảng tỉ lệ phần trăm của thể loại phim Khoa học viễn tưởng.\n\n**Bước 2.** Xác định số học sinh ứng với tỉ lệ đó theo đề bài.\n\n**Bước 3.** Chia số học sinh cho tỉ lệ (đổi ra số thập phân) để tìm tổng số học sinh khảo sát.\n\n**Chú ý:** kiểm tra lại bằng cách lấy tổng nhân với tỉ lệ rồi so với số học sinh đã biết.\n\n**Phần 2. Trình bày**\n\nThể loại Khoa học viễn tưởng chiếm $10\\%$ và có $7$ học sinh.\n\nTổng số học sinh tham gia khảo sát là:\n\n$7:10\\%=7:0,1=70$ (học sinh).\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000003589",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép biểu diễn số lượng học sinh lớp 7A, 7B mà trong gia đình có bốn loại xe máy: Vision, Air Blade, Lead, Wave. Theo biểu đồ, lớp 7A có lần lượt $6$; $9$; $10$; $11$ học sinh và lớp 7B có lần lượt $7$; $6$; $13$; $10$ học sinh có xe Vision, Air Blade, Lead, Wave.\n\na) Lập bảng thống kê số lượng học sinh lớp 7A và 7B mà trong gia đình có xe máy theo mẫu sau (bảng gồm hai hàng Lớp 7A, Lớp 7B và bốn cột Vision, Air Blade, Lead, Wave).\nb) Số học sinh mà gia đình có xe Vision của hai lớp 7A, 7B chiếm bao nhiêu phần trăm so với tổng số học sinh của hai lớp đó (làm tròn kết quả đến hàng phần mười)? Biết tổng số học sinh 2 lớp là $89$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc chiều cao từng cột trên biểu đồ để lập bảng, sau đó tính tỉ số phần trăm của số liệu cần tìm so với tổng cho trước.\n\n**Bước 1.** Ý a: đọc chiều cao cột của từng loại xe cho lớp 7A và lớp 7B rồi điền vào bảng.\n\n**Bước 2.** Ý b: cộng số học sinh có xe Vision của hai lớp để biết số lượng cần so sánh.\n\n**Bước 3.** Ý b: chia số đó cho tổng số học sinh hai lớp rồi nhân với $100\\%$ và làm tròn đến hàng phần mười.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê số lượng học sinh có xe máy:\n\nLớp 7A: Vision $6$; Air Blade $9$; Lead $10$; Wave $11$.\n\nLớp 7B: Vision $7$; Air Blade $6$; Lead $13$; Wave $10$.\n\nb) Số học sinh có xe Vision của hai lớp là:\n\n$6+7=13$ (học sinh)\n\nTỉ lệ phần trăm so với tổng số học sinh của hai lớp là:\n\n$\\dfrac{13}{89}.100\\%\\approx14,6\\%$\n\nVậy số học sinh có xe Vision của hai lớp chiếm khoảng $14,6\\%$ tổng số học sinh của hai lớp.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000003614",
+  "loai": "tu_luan",
+  "de": "Biểu đồ doanh thu một số dòng sản phẩm của một cửa hàng điện máy trong một tháng được cho bởi bảng sau:\nDoanh số (triệu đồng): Tivi: $60$; Laptop: $90$; Máy giặt: $45$; Tủ lạnh: $30$.\nVẽ biểu đồ hình quạt tròn thể hiện bảng số liệu trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính tỉ lệ phần trăm của từng sản phẩm so với tổng doanh số, rồi tính góc ở tâm của mỗi hình quạt.\n\n**Bước 1.** Cộng doanh số của bốn sản phẩm để tìm tổng, tổng này ứng với cả hình tròn.\n\n**Bước 2.** Tính tỉ lệ phần trăm của từng sản phẩm bằng cách chia doanh số cho tổng rồi nhân với $100\\%$.\n\n**Bước 3.** Tính góc ở tâm của mỗi hình quạt bằng cách nhân tỉ lệ phần trăm với $360^\\circ$.\n\n**Bước 4.** Vẽ đường tròn, chia thành các hình quạt có góc ở tâm vừa tính rồi ghi tên và tỉ lệ vào từng hình quạt.\n\n**Phần 2. Trình bày**\n\nTổng doanh số của bốn loại sản phẩm là:\n\n$60+90+45+30=225$ (triệu đồng)\n\nTỉ lệ phần trăm của từng loại sản phẩm:\n\nTivi: $\\dfrac{60}{225}.100\\%\\approx26,67\\%$\n\nLaptop: $\\dfrac{90}{225}.100\\%=40\\%$\n\nMáy giặt: $\\dfrac{45}{225}.100\\%=20\\%$\n\nTủ lạnh: $\\dfrac{30}{225}.100\\%\\approx13,33\\%$\n\nGóc ở tâm của từng hình quạt:\n\nTivi: $\\dfrac{60}{225}.360^\\circ=96^\\circ$\n\nLaptop: $\\dfrac{90}{225}.360^\\circ=144^\\circ$\n\nMáy giặt: $\\dfrac{45}{225}.360^\\circ=72^\\circ$\n\nTủ lạnh: $\\dfrac{30}{225}.360^\\circ=48^\\circ$\n\nKiểm tra: $96^\\circ+144^\\circ+72^\\circ+48^\\circ=360^\\circ$.\n\nCách vẽ: vẽ một đường tròn, chia thành bốn hình quạt có góc ở tâm lần lượt là $96^\\circ$; $144^\\circ$; $72^\\circ$; $48^\\circ$.\n\nGhi tên sản phẩm và tỉ lệ phần trăm vào từng hình quạt, đặt tên biểu đồ.\n\nVậy ta được biểu đồ hình quạt tròn như hình vẽ."
+ },
+ {
+  "ma_cau": "T1070000003615",
+  "loai": "tu_luan",
+  "de": "Học sinh khối $7$ của một trường THCS có $240$ học sinh đăng ký thực đơn ăn sáng gồm $4$ món: Bánh mì, Phở, Bún, Xôi.\nSố học sinh chọn Bánh mì là $20\\%$.\nSố học sinh chọn Phở là $25\\%$.\nSố học sinh chọn Bún gấp đôi số học sinh chọn Xôi.\nTính:\n1. Tỉ số phần trăm số học sinh chọn Bún và Xôi.\n2. Lập bảng số liệu số học sinh chọn từng món ăn sáng (đơn vị: học sinh).\n3. Vẽ biểu đồ hình quạt tròn thể hiện số liệu trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính số học sinh của từng món từ tỉ lệ phần trăm đã cho, rồi dùng điều kiện Bún gấp đôi Xôi để chia phần còn lại.\n\n**Bước 1.** Tính số học sinh chọn Bánh mì và Phở bằng cách lấy tổng số nhân với tỉ lệ phần trăm.\n\n**Bước 2.** Lấy tổng số trừ đi hai món vừa tính để biết số học sinh chọn Bún và Xôi cộng lại.\n\n**Bước 3.** Coi số học sinh chọn Xôi là một phần thì Bún là hai phần, rồi chia số học sinh còn lại theo các phần đó.\n\n**Bước 4.** Tính tỉ lệ phần trăm của từng món so với tổng, lập bảng số liệu rồi tính góc ở tâm để vẽ biểu đồ hình quạt.\n\n**Phần 2. Trình bày**\n\nSố học sinh chọn Bánh mì là:\n\n$240.20\\%=48$ (học sinh)\n\nSố học sinh chọn Phở là:\n\n$240.25\\%=60$ (học sinh)\n\nSố học sinh chọn Bún và Xôi cộng lại là:\n\n$240-48-60=132$ (học sinh)\n\nVì số học sinh chọn Bún gấp đôi số học sinh chọn Xôi\n\nnên số học sinh chọn Bún và Xôi chia thành $2+1=3$ phần, Bún chiếm $2$ phần, Xôi chiếm $1$ phần.\n\nSố học sinh chọn Xôi là:\n\n$132:3=44$ (học sinh)\n\nSố học sinh chọn Bún là:\n\n$44.2=88$ (học sinh)\n\n1. Tỉ số phần trăm của từng món so với $240$ học sinh:\n\nBún: $\\dfrac{88}{240}.100\\%=\\dfrac{110}{3}\\%\\approx36,67\\%$\n\nXôi: $\\dfrac{44}{240}.100\\%=\\dfrac{55}{3}\\%\\approx18,33\\%$\n\n2. Bảng số liệu số học sinh chọn từng món ăn sáng (đơn vị: học sinh):\n\nBánh mì: $48$; Phở: $60$; Bún: $88$; Xôi: $44$.\n\nKiểm tra: $48+60+88+44=240$.\n\n3. Góc ở tâm của từng hình quạt:\n\nBánh mì: $20\\%.360^\\circ=72^\\circ$\n\nPhở: $25\\%.360^\\circ=90^\\circ$\n\nBún: $\\dfrac{88}{240}.360^\\circ=132^\\circ$\n\nXôi: $\\dfrac{44}{240}.360^\\circ=66^\\circ$\n\nCách vẽ: vẽ một đường tròn, chia thành bốn hình quạt có góc ở tâm lần lượt là $72^\\circ$; $90^\\circ$; $132^\\circ$; $66^\\circ$.\n\nGhi tên món ăn và tỉ lệ phần trăm vào từng hình quạt, đặt tên biểu đồ.\n\nVậy ta được biểu đồ hình quạt tròn như hình vẽ."
+ },
+ {
+  "ma_cau": "T1070000003616",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê sau cho biết nhiệt độ trung bình tháng ở Đà Nẵng.\nNhiệt độ trung bình ($^\\circ C$) của các tháng $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$; $11$; $12$ lần lượt là: $22$; $23$; $25$; $28$; $30$; $32$; $33$; $33$; $31$; $28$; $26$; $24$.\na) Vẽ biểu đồ đoạn thẳng biểu diễn bảng thống kê trên.\nb) Tháng nào có nhiệt độ trung bình cao nhất?\nc) Nhiệt độ trung bình tháng cao nhất hơn tháng thấp nhất bao nhiêu độ?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng số liệu trong bảng, vẽ các điểm rồi nối bằng đoạn thẳng; tìm số lớn nhất và nhỏ nhất rồi lấy hiệu.\n\n**Bước 1.** Ý a: xác định trục ngang là tháng, trục đứng là nhiệt độ, rồi chấm điểm tương ứng từng tháng.\n\n**Bước 2.** Ý b: so sánh các giá trị nhiệt độ để tìm giá trị lớn nhất, chú ý có thể có nhiều tháng cùng giá trị.\n\n**Bước 3.** Ý c: tìm giá trị nhỏ nhất rồi lấy giá trị lớn nhất trừ đi giá trị nhỏ nhất.\n\n**Phần 2. Trình bày**\n\na)\n\nVẽ hệ trục: trục ngang ghi các tháng từ $1$ đến $12$, trục đứng ghi nhiệt độ ($^\\circ C$).\n\nTại mỗi tháng trên trục ngang, chấm một điểm có độ cao bằng nhiệt độ của tháng đó: tháng $1$: $22$; tháng $2$: $23$; tháng $3$: $25$; tháng $4$: $28$; tháng $5$: $30$; tháng $6$: $32$; tháng $7$: $33$; tháng $8$: $33$; tháng $9$: $31$; tháng $10$: $28$; tháng $11$: $26$; tháng $12$: $24$.\n\nNối các điểm liên tiếp bằng các đoạn thẳng, ghi tên biểu đồ.\n\nTa được biểu đồ đoạn thẳng như hình vẽ.\n\nb)\n\nNhiệt độ trung bình cao nhất là $33^\\circ C$.\n\nNhiệt độ này ở tháng $7$ và tháng $8$.\n\nVậy tháng $7$ và tháng $8$ có nhiệt độ trung bình cao nhất.\n\nc)\n\nNhiệt độ trung bình thấp nhất là $22^\\circ C$ (tháng $1$).\n\nNhiệt độ cao nhất hơn nhiệt độ thấp nhất là:\n\n$33-22=11$ ($^\\circ C$)\n\nVậy nhiệt độ trung bình tháng cao nhất hơn tháng thấp nhất $11^\\circ C$."
+ },
+ {
+  "ma_cau": "T107000000838",
+  "loai": "tu_luan",
+  "de": "Viết các số thập phân sau dưới dạng phân số tối giản: $-0,25$; $0,36$; $0,76$; $-2,245$; $12,34$; $-0,245$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số thập phân hữu hạn viết được thành phân số có mẫu là luỹ thừa của $10$, sau đó rút gọn đến tối giản.\n\n**Bước 1.** Đếm số chữ số sau dấu phẩy để biết mẫu là $10$, $100$ hay $1000$.\n\n**Bước 2.** Viết số thập phân thành phân số có tử là số bỏ dấu phẩy và mẫu vừa tìm được, giữ nguyên dấu của số.\n\n**Bước 3.** Tìm ước chung lớn nhất của tử và mẫu rồi chia cả hai cho số đó để được phân số tối giản.\n\n**Phần 2. Trình bày**\n\n$-0,25=\\dfrac{-25}{100}=\\dfrac{-1}{4}$\n\n$0,36=\\dfrac{36}{100}=\\dfrac{9}{25}$\n\n$0,76=\\dfrac{76}{100}=\\dfrac{19}{25}$\n\n$-2,245=\\dfrac{-2245}{1000}=\\dfrac{-449}{200}$\n\n$12,34=\\dfrac{1234}{100}=\\dfrac{617}{50}$\n\n$-0,245=\\dfrac{-245}{1000}=\\dfrac{-49}{200}$"
+ },
+ {
+  "ma_cau": "T107000000842",
+  "loai": "tu_luan",
+  "de": "Viết mỗi số thập phân hữu hạn sau dưới dạng phân số tối giản: $0,12$; $0,136$; $-7,2625$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân thành phân số thập phân có mẫu là luỹ thừa của $10$ rồi rút gọn đến tối giản.\n\n**Bước 1.** Đếm số chữ số sau dấu phẩy để chọn mẫu là $100$, $1000$ hay $10000$.\n\n**Bước 2.** Viết tử là số bỏ dấu phẩy, giữ nguyên dấu âm của số cuối cùng.\n\n**Bước 3.** Chia cả tử và mẫu cho ước chung lớn nhất để được phân số tối giản, nhận ra bằng cách tìm các thừa số $5$ và $2$ chung.\n\n**Phần 2. Trình bày**\n\n$0,12=\\dfrac{12}{100}=\\dfrac{3}{25}$\n\n$0,136=\\dfrac{136}{1000}=\\dfrac{17}{125}$\n\n$-7,2625=\\dfrac{-72625}{10000}=\\dfrac{-581}{80}$"
+ },
+ {
+  "ma_cau": "T107000000893",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị của $x$, biết: $\\dfrac{8}{5}x-\\dfrac{4}{3}x=\\left(-\\dfrac{5}{16}\\right).1\\dfrac{2}{5}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái có hai số hạng cùng chứa $x$ nên đặt $x$ làm thừa số chung, vế phải là một số cụ thể cần đổi hỗn số rồi nhân.\n\n**Bước 1.** Đặt $x$ làm thừa số chung ở vế trái rồi tính hiệu hai hệ số bằng cách quy đồng.\n\n**Bước 2.** Đổi hỗn số $1\\dfrac{2}{5}$ thành phân số và tính tích ở vế phải, rút gọn kết quả.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$, tức nhân với phân số nghịch đảo, để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{8}{5}x-\\dfrac{4}{3}x=\\left(-\\dfrac{5}{16}\\right).1\\dfrac{2}{5}$\n\n$x.\\left(\\dfrac{8}{5}-\\dfrac{4}{3}\\right)=\\dfrac{-5}{16}.\\dfrac{7}{5}$\n\n$x.\\dfrac{4}{15}=\\dfrac{-7}{16}$\n\n$x=\\dfrac{-7}{16}:\\dfrac{4}{15}$\n\n$x=\\dfrac{-7}{16}.\\dfrac{15}{4}$\n\n$x=\\dfrac{-105}{64}$\n\nVậy $x=\\dfrac{-105}{64}$."
+ },
+ {
+  "ma_cau": "T107000000415",
+  "loai": "trac_nghiem",
+  "de": "Nhìn biểu đồ (biểu đồ đường \"Tỉ lệ học sinh THCS nghiện điện thoại di động\", tỉ lệ các năm: $2017$: $5\\%$; $2018$: $7\\%$; $2019$: $8\\%$; $2020$: $10\\%$; $2021$: $15\\%$). Năm nào có tỉ lệ học sinh THCS nghiện điện thoại thấp nhất?",
+  "lua_chon": [
+   "$2020$.",
+   "$2019$.",
+   "$2021$.",
+   "$2017$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm điểm thấp nhất trên đường biểu diễn rồi đọc năm tương ứng ở trục ngang.\n\n**Bước 1.** Đọc tỉ lệ ở từng năm trên biểu đồ đường.\n\n**Bước 2.** So sánh các tỉ lệ này với nhau để tìm tỉ lệ nhỏ nhất.\n\n**Bước 3.** Xác định năm có tỉ lệ nhỏ nhất rồi đối chiếu bốn phương án.\n\n**Phần 2. Trình bày**\n\nCác tỉ lệ là $5\\%$; $7\\%$; $8\\%$; $10\\%$; $15\\%$ ứng với các năm $2017$; $2018$; $2019$; $2020$; $2021$.\n\nTrong đó $5\\%$ nhỏ nhất nên năm $2017$ có tỉ lệ thấp nhất.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000002400",
+  "loai": "tra_loi_ngan",
+  "de": "So sánh $A=\\dfrac{5^{40}-2}{5^{40}+1}$ và $B=\\dfrac{5^{41}-2}{5^{41}+1}$.",
+  "dap_an": "$A<B$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết mỗi phân thức thành $1$ cộng (hoặc trừ) một phân số \"phần dư\" cùng tử, rồi so sánh các mẫu.\n\n**Bước 1.** Tách $A$ và $B$ thành $1-$ phân số có tử 3.\n\n**Bước 2.** So sánh hai mẫu: số mũ lớn hơn thì mẫu lớn hơn; cùng tử dương, mẫu lớn hơn thì phân số bé hơn.\n\n**Bước 3.** Chú ý dấu cộng hay trừ trước phần dư để suy ra chiều so sánh của $A$ và $B$.\n\n**Phần 2. Trình bày**\n\nTa có $A=1-\\dfrac{3}{5^{40}+1}$; $B=1-\\dfrac{3}{5^{41}+1}$.\n\nVì $5^{40}+1<5^{41}+1$ nên $\\dfrac{3}{5^{40}+1}>\\dfrac{3}{5^{41}+1}$.\n\nSuy ra $1-\\dfrac{3}{5^{40}+1}<1-\\dfrac{3}{5^{41}+1}$ (vì trừ đi phân số lớn hơn thì được số bé hơn), tức $A<B$.\n\nVậy $A<B$."
+ },
+ {
+  "ma_cau": "T1070000002371",
+  "loai": "tra_loi_ngan",
+  "de": "Tính $A=5\\cdot6+6\\cdot7+7\\cdot8+\\dots+100\\cdot101$.",
+  "dap_an": "343360",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân tổng với 3 rồi viết mỗi số hạng thành hiệu hai tích liên tiếp để các số hạng triệt tiêu nhau.\n\n**Bước 1.** Nhân hai vế với 3.\n\n**Bước 2.** Viết thừa số 3 thành hiệu hai thừa số để mỗi số hạng tách thành hiệu hai tích.\n\n**Bước 3.** Cộng lại: các số hạng ở giữa triệt tiêu, chỉ còn số hạng cuối trừ số hạng đầu.\n\n**Bước 4.** Chia cho 3 để tìm $A$.\n\n**Phần 2. Trình bày**\n\nTa có $3.k(k+1)=k(k+1).[(k+2)-(k-1)]=k(k+1)(k+2)-(k-1)k(k+1)$.\n\nDo đó $3A=(5\\cdot6\\cdot7-4\\cdot5\\cdot6)+(6\\cdot7\\cdot8-5\\cdot6\\cdot7)+\\dots+(100\\cdot101\\cdot102-99\\cdot100\\cdot101)$.\n\nCác số hạng ở giữa triệt tiêu nhau nên $3A=100\\cdot101\\cdot102-4\\cdot5\\cdot6=1030200-120=1030080$.\n\nSuy ra $A=1030080:3=343360$.\n\nVậy $A=343360$."
+ },
+ {
+  "ma_cau": "T107000000390",
+  "loai": "trac_nghiem",
+  "de": "Bảng số liệu sau cho biết tỉ lệ các loại sách ở một thư viện trường học: sách giáo khoa $40\\%$; sách tham khảo $25\\%$; sách khác $15\\%$; sách truyện $20\\%$. Hỏi loại sách nào có nhiều nhất trong thư viện?",
+  "lua_chon": [
+   "Sách tham khảo.",
+   "Sách giáo khoa.",
+   "Sách truyện.",
+   "Sách khác."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cùng một tổng thể thì loại có tỉ lệ phần trăm lớn nhất là loại có nhiều nhất.\n\n**Bước 1.** Đọc từng cặp (loại sách, tỉ lệ) trong bảng số liệu.\n\n**Bước 2.** So sánh bốn tỉ lệ phần trăm với nhau để tìm tỉ lệ lớn nhất.\n\n**Bước 3.** Chọn loại sách ứng với tỉ lệ lớn nhất và đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nTa có $15\\%<20\\%<25\\%<40\\%$.\n\nTỉ lệ lớn nhất là $40\\%$ ứng với sách giáo khoa nên sách giáo khoa có nhiều nhất.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T107000000414",
+  "loai": "trac_nghiem",
+  "de": "Nhìn biểu đồ (biểu đồ đường \"Tỉ lệ học sinh THCS nghiện điện thoại di động\", tỉ lệ các năm: $2017$: $5\\%$; $2018$: $7\\%$; $2019$: $8\\%$; $2020$: $10\\%$; $2021$: $15\\%$). Năm nào có tỉ lệ học sinh THCS nghiện điện thoại $10\\%$?",
+  "lua_chon": [
+   "$2020$.",
+   "$2019$.",
+   "$2021$.",
+   "$2017$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng giá trị tương ứng với từng năm trên biểu đồ đường, so với mức $10\\%$ cần tìm.\n\n**Bước 1.** Xác định trục ngang là năm và trục dọc là tỉ lệ phần trăm.\n\n**Bước 2.** Tìm điểm trên đường biểu diễn ứng với tỉ lệ $10\\%$ (đọc nhãn số ở từng điểm).\n\n**Bước 3.** Chiếu điểm đó xuống trục ngang để biết năm tương ứng rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nTheo biểu đồ, tỉ lệ học sinh nghiện điện thoại năm $2020$ là $10\\%$.\n\nChọn A.",
+  "co_hinh": true
+ }
+]

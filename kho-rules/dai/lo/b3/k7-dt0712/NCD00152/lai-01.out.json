@@ -1,0 +1,5 @@
+[
+ {"ma_cau": "T107000000900", "dang_bai_id": "NDB01222", "chac": "vua", "ly_do": "(c) C#8 chưa chốt; x cơ số luỹ thừa có thể thuộc NCD00151 NDB00795"},
+ {"ma_cau": "T107000000903", "dang_bai_id": "NDB01355", "chac": "vua", "ly_do": "Bài nhiều ý, chỉ ý c dùng căn; ý a, b chỉ tính số hữu tỉ"},
+ {"ma_cau": "T107000000404", "dang_bai_id": "NDB01355", "chac": "vua", "ly_do": "Chỉ ý a dùng căn (cạnh ô từ diện tích); ý b chi phí, làm tròn số hữu tỉ"}
+]

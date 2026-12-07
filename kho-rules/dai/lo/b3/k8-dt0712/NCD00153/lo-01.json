@@ -1,0 +1,626 @@
+[
+ {
+  "ma_cau": "T108000000092",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $A=x^2+6xy-4y^2$ và $B=-3x^2-2xy+3y^2$.\na) Tính $A+B$.\nb) Tính giá trị của đa thức $A+B$ tại $x=-1$, $y=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý b dùng đa thức $A+B$ đã thu gọn ở ý a, nên thay số vào đa thức thu gọn cho gọn và ít nhầm dấu.\n\n**Bước 1.** Ý a: viết tổng hai đa thức, bỏ ngoặc (trước ngoặc là dấu cộng nên giữ nguyên dấu các hạng tử).\n\n**Bước 2.** Ý a: nhóm các hạng tử đồng dạng (cùng phần biến $x^2$, $xy$, $y^2$) rồi cộng hệ số.\n\n**Bước 3.** Ý b: thay $x=-1$, $y=3$ vào đa thức $A+B$ đã thu gọn ở ý a, dùng ngoặc cho số âm.\n\n**Bước 4.** Ý b: tính luỹ thừa trước, rồi nhân, rồi cộng trừ theo thứ tự.\n\n**Chú ý:** $x^2$ với $x=-1$ là $(-1)^2=1$ chứ không phải $-1$.\n\n**Phần 2. Trình bày**\n\na) $A+B=(x^2+6xy-4y^2)+(-3x^2-2xy+3y^2)$\n\n$=x^2+6xy-4y^2-3x^2-2xy+3y^2$\n\n$=(x^2-3x^2)+(6xy-2xy)+(-4y^2+3y^2)$\n\n$=-2x^2+4xy-y^2$\n\nb) Thay $x=-1$, $y=3$ vào $A+B=-2x^2+4xy-y^2$ ta được:\n\n$A+B=-2 \\cdot (-1)^2+4 \\cdot (-1) \\cdot 3-3^2$\n\n$=-2-12-9$\n\n$=-23$\n\nVậy giá trị của $A+B$ tại $x=-1$, $y=3$ là $-23$.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 8 năm 2025-2026 — THCS Phương Đông, xã Trà Liên"
+ },
+ {
+  "ma_cau": "T1080000001001",
+  "loai": "tu_luan",
+  "de": "Bạn Thành dùng một miếng bìa hình chữ nhật để làm một chiếc hộp (không nắp) bằng cách cắt bốn hình vuông cạnh $x$ cm ở bốn góc rồi gấp lại. Biết rằng miếng bìa có chiều dài là $y$ cm, chiều rộng là $z$ cm.\na) Tìm đa thức biểu thị thể tích của chiếc hộp.\nb) Xác định bậc của đa thức đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gấp bốn mép lên thì hộp là hình hộp chữ nhật có chiều cao bằng cạnh hình vuông, còn mỗi chiều của đáy bị bớt đi hai lần cạnh hình vuông.\n\n**Bước 1.** Ý a: đọc hình để xác định ba kích thước của hộp: chiều cao là $x$, hai kích thước đáy là chiều dài và chiều rộng miếng bìa trừ đi phần bị cắt ở hai đầu mỗi chiều.\n\n**Bước 2.** Ý a: thể tích hình hộp chữ nhật bằng tích ba kích thước, nên viết thể tích là tích của một đơn thức với hai đa thức rồi nhân đa thức với đa thức, nhân với đơn thức.\n\n**Bước 3.** Ý a: thu gọn kết quả, sắp các hạng tử theo thứ tự quen thuộc để được đa thức thu gọn.\n\n**Bước 4.** Ý b: tính bậc từng hạng tử bằng tổng số mũ của tất cả các biến trong hạng tử, bậc của đa thức là bậc cao nhất trong các hạng tử.\n\n**Chú ý:** để làm được hộp cần $2x<z$ và $2x<y$; bậc của đa thức không phải số mũ lớn nhất của một biến.\n\n**Phần 2. Trình bày**\n\nTheo hình, hộp có:\n\nchiều cao $x$ (cm);\n\nchiều dài đáy $y-2x$ (cm);\n\nchiều rộng đáy $z-2x$ (cm).\n\na) Thể tích của chiếc hộp là:\n\n$V=x(y-2x)(z-2x)$\n\n$=x(yz-2xy-2xz+4x^2)$\n\n$=xyz-2x^2y-2x^2z+4x^3$\n\n$=4x^3-2x^2y-2x^2z+xyz$ $(\\text{cm}^3)$.\n\nb) Đa thức $V=4x^3-2x^2y-2x^2z+xyz$ đã thu gọn, bậc từng hạng tử là:\n\n$4x^3$ có bậc $3$;\n\n$-2x^2y$ có bậc $2+1=3$;\n\n$-2x^2z$ có bậc $2+1=3$;\n\n$xyz$ có bậc $1+1+1=3$.\n\nVậy đa thức $V$ có bậc là $3$.",
+  "co_hinh": true,
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001003",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức sau, biểu thức nào là đơn thức?",
+  "lua_chon": [
+   "$3-2x^2yz^3$",
+   "$\\dfrac{1}{5}xyz^2$",
+   "$\\dfrac{1}{2}x(x-y)$",
+   "$x^2+y^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đơn thức chỉ gồm số và biến nối với nhau bằng phép **nhân**; hễ có phép cộng hay trừ giữa các hạng tử thì đó là tổng, không còn là đơn thức.\n\n**Bước 1.** Nhắc lại định nghĩa: đơn thức là biểu thức chỉ gồm một số, một biến, hoặc tích của những số và biến.\n\n**Bước 2.** Phương án nào có dấu cộng hoặc dấu trừ nối các hạng tử với nhau thì loại ngay vì đó là tổng hoặc hiệu.\n\n**Bước 3.** Với phương án có tích chứa dấu ngoặc, nhân phá ngoặc ra rồi xem kết quả có còn là một hạng tử duy nhất hay không.\n\n**Bước 4.** Phương án còn lại chỉ gồm tích của một số với các luỹ thừa của biến nên thoả định nghĩa.\n\n**Chú ý:** thừa số $(x-y)$ không phải là một biến, nó là một hiệu nên không thể coi tích có chứa nó là \"tích của các số và biến\".\n\n**Phần 2. Trình bày**\n\n$3-2x^2yz^3$ là hiệu của hai hạng tử; $x^2+y^2$ là tổng của hai hạng tử nên cả hai không phải là đơn thức.\n\n$\\dfrac{1}{2}x(x-y)=\\dfrac{1}{2}x^2-\\dfrac{1}{2}xy$ là hiệu của hai hạng tử nên không phải là đơn thức.\n\n$\\dfrac{1}{5}xyz^2$ là tích của số $\\dfrac{1}{5}$ với các biến $x$, $y$, $z$ nên là đơn thức.\n\nChọn B.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001014",
+  "loai": "tu_luan",
+  "de": "Một sân bóng hình chữ nhật có chiều dài $15x+5y$ (m) và chiều rộng là $10x-5y$ (m). Mỗi cạnh chừa lại $3$ m làm lối đi. Phần trong là sân trồng cỏ phục vụ cho các trận đấu.\na) Viết biểu thức biểu thị biểu diễn diện tích của mặt sân trồng cỏ.\nb) Diện tích của mặt sân trồng cỏ khi $x=9$ m, $y=3$ m.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chừa lối đi $3$ m ở mỗi cạnh nghĩa là ở mỗi chiều bị lấy mất lối đi ở cả hai đầu, nên mỗi kích thước của sân trồng cỏ ngắn hơn kích thước sân một đoạn bằng hai lần lối đi.\n\n**Bước 1.** Ý a: tính chiều dài và chiều rộng của phần sân trồng cỏ bằng cách trừ đi hai lối đi ở hai đầu của mỗi chiều.\n\n**Bước 2.** Ý a: diện tích hình chữ nhật bằng chiều dài nhân chiều rộng, nên viết tích hai đa thức rồi nhân đa thức với đa thức và thu gọn.\n\n**Bước 3.** Ý b: thay $x$ và $y$ vào biểu thức đã khai triển ở ý a; để chắc chắn, tính thêm chiều dài, chiều rộng bằng số rồi nhân lại để đối chiếu.\n\n**Chú ý:** lời đề và hình vẽ ghi chiều dài khác nhau; ta làm theo lời đề.\n\n**Phần 2. Trình bày**\n\nLưu ý: đề in sai, lời đề ghi chiều dài sân là $15x+5y$ (m) nhưng hình vẽ ghi $10x+5y$ (m). Ta giải theo lời đề; nếu theo hình thì ý a được $100x^2-25y^2-120x+36$, ý b được $6831\\ \\text{m}^2$.\n\na) Mỗi cạnh chừa lại $3$ m làm lối đi nên mỗi chiều của sân trồng cỏ ngắn đi $2 \\cdot 3=6$ (m).\n\nChiều dài sân trồng cỏ là $15x+5y-6$ (m).\n\nChiều rộng sân trồng cỏ là $10x-5y-6$ (m).\n\nDiện tích sân trồng cỏ là:\n\n$S=(15x+5y-6)(10x-5y-6)$\n\n$S=150x^2-75xy-90x+50xy-25y^2-30y-60x+30y+36$\n\n$S=150x^2+(-75xy+50xy)-25y^2+(-90x-60x)+(-30y+30y)+36$\n\n$S=150x^2-25xy-25y^2-150x+36$\n\nVậy diện tích sân trồng cỏ là $S=150x^2-25xy-25y^2-150x+36\\ \\left(\\text{m}^2\\right)$.\n\nb) Thay $x=9$, $y=3$ vào biểu thức $S$ ở ý a:\n\n$S=150 \\cdot 9^2-25 \\cdot 9 \\cdot 3-25 \\cdot 3^2-150 \\cdot 9+36$\n\n$S=12150-675-225-1350+36$\n\n$S=9936$\n\nVậy diện tích mặt sân trồng cỏ là $9936\\ \\text{m}^2$.",
+  "co_hinh": true,
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001017",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức đại số sau, biểu thức đại số nào là đơn thức?",
+  "lua_chon": [
+   "$1-xy$",
+   "$99x^{100}y^{101}$",
+   "$2x+y$",
+   "$4y(1-x)$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đơn thức chỉ gồm một số, một biến, hoặc **tích** của các số và biến (kể cả luỹ thừa của biến); không có phép cộng, trừ giữa các hạng tử.\n\n**Bước 1.** Nhắc lại định nghĩa đơn thức để có tiêu chí loại phương án: biểu thức chỉ chứa phép nhân giữa số và biến.\n\n**Bước 2.** Soát từng phương án xem có dấu cộng hay dấu trừ nối hai hạng tử không; có thì đó là tổng hoặc hiệu, không phải đơn thức.\n\n**Bước 3.** Với phương án có ngoặc, nhân phân phối để khai triển ra rồi mới kết luận, vì ngoặc có thể che một phép cộng, trừ.\n\n**Bước 4.** Phương án còn lại chỉ gồm tích của một số với các luỹ thừa của biến nên là đơn thức.\n\n**Phần 2. Trình bày**\n\n$1-xy$ là hiệu của hai hạng tử, $2x+y$ là tổng của hai hạng tử nên cả hai không phải đơn thức.\n\n$4y(1-x)=4y-4xy$ là hiệu của hai hạng tử nên không phải đơn thức.\n\n$99x^{100}y^{101}$ là tích của số $99$ với luỹ thừa của các biến $x$, $y$ nên là đơn thức.\n\nChọn B.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001019",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phép tính $\\left(8x^3y^2-6x^2y^3\\right):(-2xy)$ ta được kết quả:",
+  "lua_chon": [
+   "$-4x^2y+3xy^2$",
+   "$-4xy^2+3x^2y$",
+   "$-10x^2y+4xy^2$",
+   "$-10x^2y+4xy^2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia một đa thức cho một đơn thức = chia **từng hạng tử** của đa thức cho đơn thức đó rồi cộng các thương.\n\n**Bước 1.** Tách phép chia thành hai phép chia đơn thức cho đơn thức, mỗi hạng tử một phép.\n\n**Bước 2.** Với mỗi phép chia, chia riêng hệ số (chú ý dấu của $-2$), rồi chia riêng từng biến bằng cách trừ số mũ.\n\n**Bước 3.** Cộng hai thương lại và đối chiếu từng phương án, chú ý số mũ của $x$ và $y$ trong mỗi hạng tử.\n\n**Chú ý:** phép chia cho số âm làm đổi dấu; hạng tử thứ hai đang là $-6$ chia cho $-2$ nên ra dấu dương.\n\n**Phần 2. Trình bày**\n\nLưu ý: đề in hai phương án C và D giống hệt nhau (đều là $-10x^2y+4xy^2$, đều sai); kết quả đúng của phép tính trùng với phương án A.\n\n$\\left(8x^3y^2-6x^2y^3\\right):(-2xy)$\n\n$=8x^3y^2:(-2xy)-6x^2y^3:(-2xy)$\n\n$=-4x^2y+3xy^2$\n\nChọn A.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001020",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A=x^5y+3x^4+5x^2y,\\ B=2x^2y-3x^4+9$\na) Tính giá trị của $B$ tại $x=-1,\\ y=2$\nb) Tính $A+B$ và $A-B$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a là **thay số** vào $B$ (chú ý số âm đặt trong ngoặc và luỹ thừa chẵn); ý b là **cộng, trừ đa thức** bằng cách bỏ ngoặc rồi nhóm các hạng tử đồng dạng.\n\n**Bước 1.** Ý a: $B$ chỉ có hai biến $x$, $y$, nên thay $x=-1$, $y=2$ vào từng hạng tử và viết số âm trong ngoặc để không sai dấu.\n\n**Bước 2.** Ý a: tính các luỹ thừa của $-1$ trước (luỹ thừa chẵn của số âm là số dương) rồi nhân, cộng.\n\n**Bước 3.** Ý b: với $A+B$, trước ngoặc là dấu cộng nên bỏ ngoặc giữ nguyên dấu; nhóm các hạng tử có cùng phần biến để cộng hệ số.\n\n**Bước 4.** Ý b: với $A-B$, trước ngoặc là dấu trừ nên phải đổi dấu **tất cả** hạng tử của $B$ khi bỏ ngoặc, rồi nhóm và thu gọn như trên.\n\n**Chú ý:** ở $A+B$ hai hạng tử $3x^4$ và $-3x^4$ triệt tiêu, còn ở $A-B$ chúng lại cộng lại thành $6x^4$.\n\n**Phần 2. Trình bày**\n\na) Thay $x=-1$; $y=2$ vào $B$ ta được:\n\n$B=2 \\cdot (-1)^2 \\cdot 2-3 \\cdot (-1)^4+9$\n\n$B=2 \\cdot 1 \\cdot 2-3 \\cdot 1+9$\n\n$B=4-3+9$\n\n$B=10$\n\nVậy $B=10$ tại $x=-1$; $y=2$.\n\nb) $A+B=(x^5y+3x^4+5x^2y)+(2x^2y-3x^4+9)$\n\n$=x^5y+3x^4+5x^2y+2x^2y-3x^4+9$\n\n$=x^5y+(3x^4-3x^4)+(5x^2y+2x^2y)+9$\n\n$=x^5y+7x^2y+9$\n\n$A-B=(x^5y+3x^4+5x^2y)-(2x^2y-3x^4+9)$\n\n$=x^5y+3x^4+5x^2y-2x^2y+3x^4-9$\n\n$=x^5y+(3x^4+3x^4)+(5x^2y-2x^2y)-9$\n\n$=x^5y+6x^4+3x^2y-9$",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001038",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x(x+4)-(x+2)(x+3)=5$",
+  "dap_an": "-11",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi bỏ ngoặc, hai hạng tử $x^2$ ở hai tích trừ nhau triệt tiêu, chỉ còn một biểu thức bậc nhất theo $x$.\n\n**Bước 1.** Nhân đơn thức với đa thức và nhân hai đa thức để khai triển hai tích ở vế trái.\n\n**Bước 2.** Bỏ ngoặc phía sau dấu trừ bằng cách đổi dấu tất cả các hạng tử trong ngoặc, rồi thu gọn vế trái.\n\n**Bước 3.** Chuyển vế để tìm thành phần chưa biết $x$, mỗi phép biến đổi viết một dòng.\n\n**Chú ý:** dấu trừ đứng trước $(x+2)(x+3)$ nên sau khi khai triển phải đổi dấu cả ba hạng tử của tích đó.\n\n**Phần 2. Trình bày**\n\n$x(x+4)-(x+2)(x+3)=5$\n\n$x^2+4x-(x^2+3x+2x+6)=5$\n\n$x^2+4x-x^2-3x-2x-6=5$\n\n$-x-6=5$\n\n$-x=11$\n\n$x=-11$\n\nVậy $x=-11$.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001042",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây là đơn thức?",
+  "lua_chon": [
+   "$y(y-1)$",
+   "$\\dfrac{2}{3}x^2y$",
+   "$x-5x^2y$",
+   "$\\dfrac{5}{x}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đơn thức chỉ gồm một số, một biến, hoặc **tích** của số và các luỹ thừa của biến — không có phép cộng, trừ giữa các hạng tử và không có biến ở mẫu.\n\n**Bước 1.** Nhắc lại định nghĩa đơn thức.\n\n**Bước 2.** Soát từng phương án: biểu thức nào có dấu cộng, trừ nối các hạng tử (kể cả khi bỏ ngoặc ra mới thấy) thì là đa thức chứ không phải đơn thức.\n\n**Bước 3.** Biểu thức có biến nằm ở mẫu cũng không phải đơn thức; phương án còn lại chỉ là tích của một số với các biến.\n\n**Chú ý:** $\\dfrac{2}{3}$ là hệ số (một số), không phải biến ở mẫu.\n\n**Phần 2. Trình bày**\n\n$y(y-1)=y^2-y$ là hiệu của hai hạng tử nên không phải đơn thức.\n\n$x-5x^2y$ là hiệu của hai hạng tử nên không phải đơn thức.\n\n$\\dfrac{5}{x}$ có biến $x$ ở mẫu nên không phải đơn thức.\n\n$\\dfrac{2}{3}x^2y$ là tích của số $\\dfrac{2}{3}$ với các biến $x$, $y$ nên là đơn thức.\n\nChọn B.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 8 năm 2025-2026 — THCS Đỗ Ngọc Du, xã Đại Thanh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001043",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phép nhân $-5x(2x-5)$ ta được kết quả là:",
+  "lua_chon": [
+   "$10x^2+25x$",
+   "$10x^2-25x$",
+   "$-10x^2+25x$",
+   "$-10x^2-25x$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức với đa thức = nhân đơn thức với **từng hạng tử** của đa thức rồi cộng các tích; hệ số $-5$ mang dấu âm nên đổi dấu cả hai tích.\n\n**Bước 1.** Nhân $-5x$ lần lượt với từng hạng tử trong ngoặc: $-5x\\cdot 2x+(-5x)\\cdot(-5)$.\n\n**Bước 2.** Tính từng tích: nhân hệ số với hệ số, nhân phần biến với phần biến ($x\\cdot x=x^2$).\n\n**Bước 3.** Cộng hai kết quả rồi so với các phương án.\n\n**Chú ý:** âm nhân âm ra dương — hạng tử thứ hai mang dấu $+$.\n\n**Phần 2. Trình bày**\n\n$-5x(2x-5)=-5x\\cdot 2x+(-5x)\\cdot(-5)$\n\n$=-10x^2+25x$\n\nChọn C.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 8 năm 2025-2026 — THCS Đỗ Ngọc Du, xã Đại Thanh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001044",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $x^7-x^4y^5-x^2y+x^2y^6-x^4y^5$ là:",
+  "lua_chon": [
+   "9",
+   "8",
+   "7",
+   "3"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn tìm bậc phải **thu gọn đa thức trước**, rồi lấy bậc của hạng tử có bậc cao nhất; bậc của một hạng tử là tổng số mũ của các biến.\n\n**Bước 1.** Tìm các hạng tử đồng dạng và gộp chúng lại.\n\n**Bước 2.** Tính bậc từng hạng tử của đa thức đã thu gọn.\n\n**Bước 3.** Chọn bậc lớn nhất trong các bậc vừa tính làm bậc của đa thức.\n\n**Chú ý:** hai hạng tử $-x^4y^5$ giống hệt nhau nên cộng lại thành $-2x^4y^5$; việc gộp không làm đổi bậc nhưng cần làm để đúng định nghĩa.\n\n**Phần 2. Trình bày**\n\nThu gọn: $x^7-x^4y^5-x^2y+x^2y^6-x^4y^5=x^7-2x^4y^5-x^2y+x^2y^6$.\n\nBậc của $x^7$ là $7$; bậc của $-2x^4y^5$ là $4+5=9$; bậc của $-x^2y$ là $2+1=3$; bậc của $x^2y^6$ là $2+6=8$.\n\nHạng tử có bậc cao nhất là $-2x^4y^5$ nên bậc của đa thức là $9$.\n\nChọn A.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 8 năm 2025-2026 — THCS Đỗ Ngọc Du, xã Đại Thanh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001045",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $x^3y^5-x^{3-m}y^2$ chia hết cho đơn thức $x^3y^2$. Số tự nhiên $m$ cần tìm là:",
+  "lua_chon": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức chia hết cho đơn thức khi **mọi hạng tử** của nó chia hết cho đơn thức đó; một hạng tử chia hết khi mỗi biến có số mũ **không nhỏ hơn** số mũ của biến đó trong đơn thức chia.\n\n**Bước 1.** Xét hạng tử $x^3y^5$: so số mũ của $x$ và $y$ với $x^3y^2$.\n\n**Bước 2.** Xét hạng tử $x^{3-m}y^2$: số mũ của $y$ đủ rồi, còn số mũ của $x$ là $3-m$ phải thoả $3-m\\ge 3$.\n\n**Bước 3.** Từ bất đẳng thức đó tìm $m$ rồi đối chiếu điều kiện $m$ là số tự nhiên.\n\n**Chú ý:** $m$ càng lớn thì số mũ của $x$ càng nhỏ — nên $m$ lớn làm phép chia không còn chia hết.\n\n**Phần 2. Trình bày**\n\nHạng tử $x^3y^5$ có số mũ của $x$ là $3\\ge 3$ và của $y$ là $5\\ge 2$ nên chia hết cho $x^3y^2$.\n\nHạng tử $x^{3-m}y^2$ chia hết cho $x^3y^2$ khi $3-m\\ge 3$, tức là $m\\le 0$.\n\nMà $m$ là số tự nhiên nên $m=0$.\n\nChọn D.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 8 năm 2025-2026 — THCS Đỗ Ngọc Du, xã Đại Thanh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001046",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$A=2x^6-x^2y^3-4x^3y^2-3$\n$B=x^6-3x^3y^2+xy^3+1$\na) Tìm đa thức $C$ và tìm bậc của đa thức $C$, biết $C=A-B$.\nb) Tính giá trị biểu thức $A$ khi $x=-1$; $y=2$.\nc) Chứng tỏ biểu thức $A+x^2y^3+4x^3y^2-2x^6+5$ không phụ thuộc vào biến.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba ý đều dùng phép **cộng, trừ đa thức**: ý a khi trừ phải đổi dấu **tất cả** các hạng tử của $B$; ý c thì các hạng tử chứa biến triệt tiêu hết, chỉ còn một số.\n\n**Bước 1.** Ý a: viết $C=A-B$, bỏ ngoặc quanh $B$ (đổi dấu mọi hạng tử), nhóm các hạng tử đồng dạng rồi thu gọn; bậc là bậc cao nhất trong các hạng tử.\n\n**Bước 2.** Ý b: thay $x=-1$, $y=2$ vào $A$ rồi tính từng hạng tử, chú ý luỹ thừa của số âm.\n\n**Bước 3.** Ý c: thay $A$ bằng biểu thức của nó, nhóm các hạng tử đồng dạng.\n\n**Bước 4.** Nếu sau khi thu gọn không còn biến nào thì biểu thức không phụ thuộc vào biến.\n\n**Chú ý:** ở ý b, $(-1)^2=1$ nhưng $(-1)^3=-1$, nên hạng tử $-4x^3y^2$ trở thành $+16$.\n\n**Phần 2. Trình bày**\n\na) $C=A-B$\n\n$=(2x^6-x^2y^3-4x^3y^2-3)-(x^6-3x^3y^2+xy^3+1)$\n\n$=2x^6-x^2y^3-4x^3y^2-3-x^6+3x^3y^2-xy^3-1$\n\n$=(2x^6-x^6)-x^2y^3+(-4x^3y^2+3x^3y^2)-xy^3+(-3-1)$\n\n$=x^6-x^2y^3-x^3y^2-xy^3-4$\n\nCác hạng tử có bậc lần lượt là $6$; $2+3=5$; $3+2=5$; $1+3=4$; $0$. Bậc của đa thức $C$ là $6$.\n\nb) Thay $x=-1$; $y=2$ vào $A$ ta được:\n\n$A=2\\cdot(-1)^6-(-1)^2\\cdot 2^3-4\\cdot(-1)^3\\cdot 2^2-3$\n\n$=2\\cdot 1-1\\cdot 8-4\\cdot(-1)\\cdot 4-3$\n\n$=2-8+16-3$\n\n$=7$\n\nc) $A+x^2y^3+4x^3y^2-2x^6+5$\n\n$=(2x^6-x^2y^3-4x^3y^2-3)+x^2y^3+4x^3y^2-2x^6+5$\n\n$=(2x^6-2x^6)+(-x^2y^3+x^2y^3)+(-4x^3y^2+4x^3y^2)+(-3+5)$\n\n$=2$\n\nBiểu thức luôn bằng $2$ với mọi $x$, $y$ nên không phụ thuộc vào biến.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 8 năm 2025-2026 — THCS Đỗ Ngọc Du, xã Đại Thanh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001049",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(5x-3)(2x+3)-(2x+1)(4x-5)-2x^2=-3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân **đa thức với đa thức** ở hai tích, nhớ dấu trừ đứng trước tích thứ hai; các hạng tử $x^2$ triệt tiêu nên chỉ còn bài tìm $x$ quen thuộc của lớp 7.\n\n**Bước 1.** Khai triển $(5x-3)(2x+3)$ và $(2x+1)(4x-5)$, mỗi hạng tử của đa thức này nhân với từng hạng tử của đa thức kia.\n\n**Bước 2.** Thu gọn từng tích rồi ghép vào vế trái; dấu trừ trước tích thứ hai đổi dấu mọi hạng tử của nó.\n\n**Bước 3.** Gộp các hạng tử đồng dạng, chuyển vế và tìm $x$.\n\n**Chú ý:** kiểm tra lại các hệ số: các hạng tử $x^2$ có $10-8-2=0$ nên chỉ còn lại hạng tử chứa $x$ và số.\n\n**Phần 2. Trình bày**\n\n$(5x-3)(2x+3)-(2x+1)(4x-5)-2x^2=-3$\n\n$(10x^2+15x-6x-9)-(8x^2-10x+4x-5)-2x^2=-3$\n\n$(10x^2+9x-9)-(8x^2-6x-5)-2x^2=-3$\n\n$10x^2+9x-9-8x^2+6x+5-2x^2=-3$\n\n$15x-4=-3$\n\n$15x=1$\n\n$x=\\dfrac{1}{15}$\n\nVậy $x=\\dfrac{1}{15}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 8 năm 2025-2026 — THCS Đỗ Ngọc Du, xã Đại Thanh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001050",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chiều dài là $x$ (m), chiều rộng là $y$ (m).\na) Viết đa thức biểu thị diện tích mảnh vườn.\nb) Nếu tăng chiều dài $2$ m, giảm chiều rộng $3$ m thì được mảnh vườn mới. Viết đa thức biểu thị diện tích mảnh vườn mới và tính diện tích mới nếu $x=10$ (m) và $y=4$ (m).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích hình chữ nhật $=$ chiều dài $\\cdot$ chiều rộng; mảnh vườn mới có kích thước mới là $x+2$ và $y-3$.\n\n**Bước 1.** Ý a: nhân chiều dài với chiều rộng.\n\n**Bước 2.** Ý b: viết kích thước mới (tăng thì cộng, giảm thì trừ), nhân hai kích thước, nhân đa thức với đa thức để được đa thức biểu thị diện tích.\n\n**Bước 3.** Thay $x=10$, $y=4$ vào đa thức vừa tìm (có thể thay vào dạng tích cho nhanh).\n\n**Chú ý:** đơn vị diện tích là $\\text{m}^2$.\n\n**Phần 2. Trình bày**\n\na) Diện tích mảnh vườn là $S=xy$ ($\\text{m}^2$).\n\nb) Chiều dài mới là $x+2$ (m), chiều rộng mới là $y-3$ (m).\n\nDiện tích mảnh vườn mới là $S'=(x+2)(y-3)=xy-3x+2y-6$ ($\\text{m}^2$).\n\nVới $x=10$; $y=4$: $S'=(10+2)(4-3)=12\\cdot 1=12$ ($\\text{m}^2$).\n\nVậy diện tích mới là $12\\ \\text{m}^2$.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 8 năm 2025-2026 — THCS Đỗ Ngọc Du, xã Đại Thanh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001051",
+  "loai": "tu_luan",
+  "de": "Đa thức $f(x)$ nếu chia cho $x-1$ được số dư bằng $4$, nếu chia cho $x-3$ được số dư bằng $14$. Tìm đa thức dư của phép chia $f(x)$ cho $(x-1)(x-3)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phép chia có dư cho ta một **đẳng thức đúng với mọi $x$**: số bị chia $=$ số chia $\\cdot$ thương $+$ số dư; đa thức dư khi chia cho một đa thức bậc 2 thì có bậc nhỏ hơn 2, tức là dạng $ax+b$. Thay $x$ bằng nghiệm của số chia sẽ làm mất thương.\n\n**Bước 1.** Viết hai phép chia đã cho thành hai đẳng thức: $f(x)=(x-1)\\cdot A(x)+4$ và $f(x)=(x-3)\\cdot B(x)+14$.\n\n**Bước 2.** Viết phép chia cần tìm: $f(x)=(x-1)(x-3)\\cdot C(x)+ax+b$ (dư có bậc nhỏ hơn 2).\n\n**Bước 3.** Thay $x=1$ vào đẳng thức thứ nhất và đẳng thức thứ ba để tìm $f(1)$ theo hai cách, rồi làm tương tự với $x=3$.\n\n**Bước 4.** Từ hai đẳng thức chứa $a$, $b$ vừa thu được, trừ vế với vế để khử $b$, tìm $a$ rồi tìm $b$.\n\n**Chú ý:** hai đẳng thức đúng với **mọi** $x$ nên thay $x=1$, $x=3$ là hợp lệ, và khi đó các tích chứa $(x-1)$ hoặc $(x-3)$ đều bằng $0$.\n\n**Phần 2. Trình bày**\n\nGọi thương của phép chia $f(x)$ cho $x-1$ và cho $x-3$ lần lượt là $A(x)$ và $B(x)$. Ta có:\n\n$f(x)=(x-1)A(x)+4$ với mọi $x$ (1)\n\n$f(x)=(x-3)B(x)+14$ với mọi $x$ (2)\n\nGọi thương và dư của phép chia $f(x)$ cho $(x-1)(x-3)$ lần lượt là $C(x)$ và $R(x)$. Vì số chia có bậc $2$ nên $R(x)$ có bậc nhỏ hơn $2$, tức là $R(x)=ax+b$:\n\n$f(x)=(x-1)(x-3)C(x)+ax+b$ với mọi $x$ (3)\n\nThay $x=1$ vào (1) và (3): $f(1)=4$ và $f(1)=a+b$, suy ra $a+b=4$.\n\nThay $x=3$ vào (2) và (3): $f(3)=14$ và $f(3)=3a+b$, suy ra $3a+b=14$.\n\nTrừ hai vế của hai đẳng thức: $(3a+b)-(a+b)=14-4$, tức là $2a=10$, suy ra $a=5$.\n\nThay $a=5$ vào $a+b=4$ được $b=-1$.\n\nVậy đa thức dư của phép chia $f(x)$ cho $(x-1)(x-3)$ là $5x-1$.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 8 năm 2025-2026 — THCS Đỗ Ngọc Du, xã Đại Thanh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T108000000132",
+  "loai": "tu_luan",
+  "de": "Cho 2 đa thức $A=x^2y+x^3-xy^2+3$ và $B=x^3+xy^2-xy-6$.\na) Tìm đa thức $M=A+B$ và bậc của đa thức $M$.\nb) Tìm đa thức $N=B-A$ và tính giá trị của đa thức $N$ khi $x=1$ và $y=-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng, trừ đa thức là bỏ ngoặc rồi gom các hạng tử đồng dạng; khi bỏ ngoặc sau dấu trừ phải đổi dấu **mọi** hạng tử trong ngoặc.\n\n**Bước 1.** Ý a: viết $A+B$ rồi bỏ ngoặc (trước ngoặc là dấu cộng nên giữ nguyên dấu), sau đó gom các hạng tử đồng dạng, tức là có cùng phần biến.\n\n**Bước 2.** Ý a: bậc của đa thức là bậc lớn nhất trong các hạng tử của đa thức đã thu gọn, còn bậc của một hạng tử là tổng số mũ của các biến.\n\n**Bước 3.** Ý b: viết $B-A$ rồi bỏ ngoặc của $A$ bằng cách đổi dấu tất cả các hạng tử của $A$, sau đó gom các hạng tử đồng dạng.\n\n**Bước 4.** Ý b: thay $x=1$, $y=-2$ vào đa thức $N$ đã thu gọn rồi tính, nhớ đặt số âm trong ngoặc khi có luỹ thừa.\n\n**Chú ý:** lỗi hay gặp là chỉ đổi dấu hạng tử đầu của $A$ khi tính $B-A$.\n\n**Phần 2. Trình bày**\n\na) $M=A+B=(x^2y+x^3-xy^2+3)+(x^3+xy^2-xy-6)$\n\n$=x^2y+x^3-xy^2+3+x^3+xy^2-xy-6$\n\n$=(x^3+x^3)+x^2y+(-xy^2+xy^2)-xy+(3-6)$\n\n$=2x^3+x^2y-xy-3$\n\nCác hạng tử $2x^3$ và $x^2y$ đều có bậc 3 (bậc cao nhất) nên đa thức $M$ có bậc là 3.\n\nb) $N=B-A=(x^3+xy^2-xy-6)-(x^2y+x^3-xy^2+3)$\n\n$=x^3+xy^2-xy-6-x^2y-x^3+xy^2-3$\n\n$=(x^3-x^3)+(xy^2+xy^2)-x^2y-xy+(-6-3)$\n\n$=2xy^2-x^2y-xy-9$\n\nThay $x=1$, $y=-2$ vào $N$ ta được:\n\n$N=2 \\cdot 1 \\cdot (-2)^2-1^2 \\cdot (-2)-1 \\cdot (-2)-9$\n\n$=8+2+2-9$\n\n$=3$\n\nVậy giá trị của $N$ là $3$ khi $x=1$ và $y=-2$.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Trãi (mã đề 2)"
+ },
+ {
+  "ma_cau": "T1080000002955",
+  "loai": "trac_nghiem",
+  "de": "Hiện nay, mẹ Lan hơn Lan 20 tuổi. Nếu số tuổi của Lan là $x$ (tuổi) thì số tuổi của mẹ Lan hiện nay là",
+  "lua_chon": [
+   "$20-x$",
+   "$x+20$",
+   "$x+25$",
+   "$x-20$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"hơn\" nghĩa là lớn hơn, nên số tuổi của người lớn tuổi hơn bằng số tuổi người nhỏ cộng thêm số tuổi chênh lệch.\n\n**Bước 1.** Xác định ai là người lớn tuổi hơn và số tuổi chênh lệch giữa hai người.\n\n**Bước 2.** Viết số tuổi cần tìm bằng số tuổi đã biết theo $x$ cộng với số tuổi chênh lệch.\n\n**Bước 3.** Đối chiếu biểu thức vừa lập với các phương án.\n\n**Phần 2. Trình bày**\n\nMẹ Lan hơn Lan 20 tuổi nên số tuổi của mẹ Lan bằng số tuổi của Lan cộng thêm 20 tuổi.\n\nSố tuổi của Lan là $x$ (tuổi) nên số tuổi của mẹ Lan là $x+20$ (tuổi).\n\nChọn B.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)"
+ },
+ {
+  "ma_cau": "T1080000003042",
+  "loai": "trac_nghiem",
+  "de": "Tích của đa thức $(3x^2-2x)$ và đa thức $(x-3)$ là",
+  "lua_chon": [
+   "$3x^3-11x^2-6x$.",
+   "$3x^3+7x^2-6x$.",
+   "$3x^3-11x^2+6x$.",
+   "$3x^3-7x^2-6x$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nhân từng hạng tử của đa thức thứ nhất với từng hạng tử của đa thức thứ hai rồi gộp các hạng tử đồng dạng.\n\n**Bước 1.** Lấy từng hạng tử của đa thức thứ nhất nhân với cả đa thức thứ hai, chú ý dấu của từng hạng tử.\n\n**Bước 2.** Viết đủ bốn tích riêng rồi nhân hệ số và cộng số mũ của các luỹ thừa cùng biến.\n\n**Bước 3.** Gộp các hạng tử đồng dạng, sắp theo luỹ thừa giảm dần rồi đối chiếu với bốn phương án.\n\n**Phần 2. Trình bày**\n\n$(3x^2-2x)(x-3)$\n\n$=3x^2\\cdot x-3x^2\\cdot 3-2x\\cdot x+2x\\cdot 3$\n\n$=3x^3-9x^2-2x^2+6x$\n\n$=3x^3-11x^2+6x$\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003071",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(3x-5)(2x-1)-(x+2)(6x-1)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nhân hai tích ở vế trái, bỏ ngoặc đúng dấu thì các hạng tử bậc hai triệt tiêu nhau.\n\n**Bước 1.** Khai triển từng tích bằng quy tắc nhân đa thức với đa thức.\n\n**Bước 2.** Bỏ ngoặc ở phần trừ, nhớ đổi dấu tất cả các hạng tử trong ngoặc.\n\n**Bước 3.** Gộp các hạng tử đồng dạng rồi chuyển vế để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$(3x-5)(2x-1)-(x+2)(6x-1)=0$\n\n$(6x^2-3x-10x+5)-(6x^2-x+12x-2)=0$\n\n$6x^2-13x+5-6x^2-11x+2=0$\n\n$-24x+7=0$\n\n$24x=7$\n\n$x=\\dfrac{7}{24}$.\n\nVậy $x=\\dfrac{7}{24}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000473",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P=y(x-3y)+2x^2+2y^2$.\na) Rút gọn đa thức $P$.\nb) Tính giá trị của đa thức $P$ tại $x=2;\\ y=-1$.\nc) Cho đa thức $Q=P-(x+y)^2$. Tìm các số nguyên $x,\\ y$ để $Q=-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a và ý b cùng làm trên $P$ đã rút gọn; ý c đưa $Q$ về **tích hai thừa số nguyên** bằng $-2$ rồi liệt kê các cặp ước của $2$.\n\n**Bước 1.** Ý a: nhân $y$ với từng hạng tử trong ngoặc để bỏ ngoặc, rồi nhóm các hạng tử đồng dạng (cùng phần biến) và cộng hệ số.\n\n**Bước 2.** Ý b: thay $x=2$, $y=-1$ vào đa thức đã rút gọn ở ý a cho đỡ phép tính; số âm đem luỹ thừa phải đặt trong ngoặc.\n\n**Bước 3.** Ý c: thay $P$ ở ý a vào $Q$, khai triển $(x+y)^2$ bằng hằng đẳng thức bình phương của một tổng rồi bỏ ngoặc, thu gọn thành đa thức ba hạng tử.\n\n**Bước 4.** Ý c: tách hạng tử $-xy$ thành $xy-2xy$ để nhóm hạng tử và đặt nhân tử chung, đưa $Q$ về tích của hai đa thức bậc nhất.\n\n**Bước 5.** Ý c: vì $x,\\ y$ nguyên nên hai thừa số là hai số nguyên có tích bằng $-2$; liệt kê đủ các cặp ước của $2$ (kể cả cặp dấu), mỗi cặp cho ra một $y$ rồi một $x$.\n\n**Chú ý:** ở ý c phải xét đủ bốn cặp (ước dương cho thừa số thứ nhất và ước âm cho thừa số thứ hai, rồi đổi lại); dùng hiệu hai thừa số bằng $3y$ để tính $y$ cho nhanh.\n\nThử lại: thay từng cặp $(x;y)$ tìm được vào $Q=x^2-xy-2y^2$ đều ra $-2$.\n\n**Phần 2. Trình bày**\n\na) $P=y(x-3y)+2x^2+2y^2$\n\n$=xy-3y^2+2x^2+2y^2$\n\n$=2x^2+xy+(2y^2-3y^2)$\n\n$=2x^2+xy-y^2$\n\nb) Thay $x=2$; $y=-1$ vào $P=2x^2+xy-y^2$ ta được:\n\n$P=2 \\cdot 2^2+2 \\cdot (-1)-(-1)^2$\n\n$P=8-2-1$\n\n$P=5$\n\nVậy $P=5$ tại $x=2$; $y=-1$.\n\nc) $Q=P-(x+y)^2$\n\n$Q=2x^2+xy-y^2-(x^2+2xy+y^2)$\n\n$Q=2x^2+xy-y^2-x^2-2xy-y^2$\n\n$Q=(2x^2-x^2)+(xy-2xy)+(-y^2-y^2)$\n\n$Q=x^2-xy-2y^2$\n\n$Q=x^2+xy-2xy-2y^2$\n\n$Q=x(x+y)-2y(x+y)$\n\n$Q=(x+y)(x-2y)$\n\nĐể $Q=-2$ thì $(x+y)(x-2y)=-2$.\n\nVì $x,\\ y$ là các số nguyên nên $x+y$ và $x-2y$ là các số nguyên có tích bằng $-2$, do đó $x+y$ là ước của $2$.\n\nTa có $(x+y)-(x-2y)=3y$.\n\nTrường hợp 1: $x+y=1$ và $x-2y=-2$. Khi đó $3y=1-(-2)=3$ nên $y=1$, $x=1-y=0$.\n\nTrường hợp 2: $x+y=-1$ và $x-2y=2$. Khi đó $3y=-1-2=-3$ nên $y=-1$, $x=-1-y=0$.\n\nTrường hợp 3: $x+y=2$ và $x-2y=-1$. Khi đó $3y=2-(-1)=3$ nên $y=1$, $x=2-y=1$.\n\nTrường hợp 4: $x+y=-2$ và $x-2y=1$. Khi đó $3y=-2-1=-3$ nên $y=-1$, $x=-2-y=-1$.\n\nVậy các cặp số nguyên $(x;y)$ cần tìm là $(0;1)$, $(0;-1)$, $(1;1)$, $(-1;-1)$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T108000000474",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A=x(x-y)+2y(x+y)-y^2$.\na) Rút gọn đa thức $A$.\nb) Tính giá trị của đa thức $A$ tại $x=4;\\ y=-2$.\nc) Cho biểu thức $B=\\dfrac{3}{A+2xy+y^2}$. Tìm các số nguyên $x,\\ y$ để $B$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ở ý c, mẫu của $B$ thu gọn được thành **tích hai thừa số nguyên**; $B$ nguyên khi mẫu khác $0$ và là **ước nguyên của $3$**.\n\n**Bước 1.** Ý a: nhân $x$ và $2y$ với từng hạng tử trong ngoặc để bỏ ngoặc, rồi nhóm các hạng tử đồng dạng; chú ý dấu trừ đứng trước $y^2$.\n\n**Bước 2.** Ý b: thay $x=4$, $y=-2$ vào đa thức đã rút gọn ở ý a; số âm đem luỹ thừa phải đặt trong ngoặc.\n\n**Bước 3.** Ý c: thay $A$ vào mẫu, cộng với $2xy+y^2$ rồi thu gọn mẫu thành đa thức ba hạng tử.\n\n**Bước 4.** Ý c: tách hạng tử $3xy$ thành $xy+2xy$ để nhóm hạng tử và đặt nhân tử chung, đưa mẫu về tích của hai đa thức bậc nhất; đặt tên hai thừa số cho dễ xét.\n\n**Bước 5.** Ý c: $B=3:\\text{mẫu}$ nguyên thì mẫu phải là ước của $3$ và khác $0$ (để $B$ có nghĩa); xét đủ các cặp thừa số có tích là ước của $3$, rồi từ hai thừa số suy ngược ra $y$ và $x$.\n\n**Chú ý:** ước nguyên của $3$ gồm cả số âm: $1,\\ -1,\\ 3,\\ -3$, nên có tới $12$ cặp thừa số; thiếu số âm là mất nghiệm.\n\nThử lại: thay một cặp $(x;y)$ tìm được vào mẫu $x^2+3xy+2y^2$ thì ra một trong bốn số $1,\\ -1,\\ 3,\\ -3$.\n\n**Phần 2. Trình bày**\n\na) $A=x(x-y)+2y(x+y)-y^2$\n\n$=x^2-xy+2xy+2y^2-y^2$\n\n$=x^2+(-xy+2xy)+(2y^2-y^2)$\n\n$=x^2+xy+y^2$\n\nb) Thay $x=4$; $y=-2$ vào $A=x^2+xy+y^2$ ta được:\n\n$A=4^2+4 \\cdot (-2)+(-2)^2$\n\n$A=16-8+4$\n\n$A=12$\n\nVậy $A=12$ tại $x=4$; $y=-2$.\n\nc) Mẫu của $B$ là:\n\n$A+2xy+y^2=x^2+xy+y^2+2xy+y^2$\n\n$=x^2+3xy+2y^2$\n\n$=x^2+xy+2xy+2y^2$\n\n$=x(x+y)+2y(x+y)$\n\n$=(x+y)(x+2y)$\n\nĐặt $u=x+y$; $v=x+2y$. Vì $x,\\ y$ là các số nguyên nên $u,\\ v$ là các số nguyên, và mẫu của $B$ bằng $uv$.\n\nĐể $B$ có nghĩa thì $uv\\ne 0$. Khi đó $B=\\dfrac{3}{uv}$ nguyên khi và chỉ khi $uv$ là ước của $3$, tức là $uv\\in\\{1;\\ -1;\\ 3;\\ -3\\}$.\n\nTừ $u=x+y$ và $v=x+2y$ ta có $y=v-u$ và $x=u-y=2u-v$.\n\nTrường hợp $uv=1$:\n\n$u=1$; $v=1$: $y=v-u=0$, $x=2u-v=1$.\n\n$u=-1$; $v=-1$: $y=v-u=0$, $x=2u-v=-1$.\n\nTrường hợp $uv=-1$:\n\n$u=1$; $v=-1$: $y=v-u=-2$, $x=2u-v=3$.\n\n$u=-1$; $v=1$: $y=v-u=2$, $x=2u-v=-3$.\n\nTrường hợp $uv=3$:\n\n$u=1$; $v=3$: $y=v-u=2$, $x=2u-v=-1$.\n\n$u=3$; $v=1$: $y=v-u=-2$, $x=2u-v=5$.\n\n$u=-1$; $v=-3$: $y=v-u=-2$, $x=2u-v=1$.\n\n$u=-3$; $v=-1$: $y=v-u=2$, $x=2u-v=-5$.\n\nTrường hợp $uv=-3$:\n\n$u=1$; $v=-3$: $y=v-u=-4$, $x=2u-v=5$.\n\n$u=-3$; $v=1$: $y=v-u=4$, $x=2u-v=-7$.\n\n$u=-1$; $v=3$: $y=v-u=4$, $x=2u-v=-5$.\n\n$u=3$; $v=-1$: $y=v-u=-4$, $x=2u-v=7$.\n\nVậy các cặp số nguyên $(x;y)$ cần tìm là $(1;0)$, $(-1;0)$, $(3;-2)$, $(-3;2)$, $(-1;2)$, $(5;-2)$, $(1;-2)$, $(-5;2)$, $(5;-4)$, $(-7;4)$, $(-5;4)$, $(7;-4)$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T108000000475",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $M=3x(x-y)-2x^2+4y^2$.\na) Rút gọn đa thức $M$.\nb) Tính giá trị của đa thức $M$ tại $x=3;\\ y=1$.\nc) Cho đa thức $N=2M+y^2+4x-3$. Tìm các số nguyên $x,\\ y$ để $N=-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý b và ý c đều dùng đa thức $M$ đã rút gọn ở ý a; ở ý c ta ghép $N$ thành **tổng của hai bình phương** trừ đi một số, vì bình phương của số nguyên chỉ nhận ít giá trị nhỏ nên liệt kê được hết.\n\n**Bước 1.** Ý a: nhân đơn thức $3x$ với từng hạng tử trong ngoặc để bỏ ngoặc, rồi nhóm các hạng tử đồng dạng và thu gọn.\n\n**Bước 2.** Ý b: thay $x=3$, $y=1$ vào đa thức $M$ đã rút gọn ở ý a chứ không thay vào đề gốc, vì biểu thức ngắn hơn nên ít sai dấu hơn.\n\n**Bước 3.** Ý c: thay $M$ đã rút gọn vào $N$ rồi thu gọn, được $N$ là đa thức hai biến $x$, $y$ có các hạng tử bậc hai và bậc nhất.\n\n**Bước 4.** Ý c: nhận ra hạng tử $-6xy$ cùng $9y^2$ cần thêm $x^2$ để thành $(x-3y)^2$; phần $x^2$ còn lại cùng $4x$ cần thêm một số để thành $(x+2)^2$. Ghép như vậy rồi bù lại phần đã thêm vào.\n\n**Bước 5.** Ý c: từ điều kiện $N=-2$ suy ra tổng hai số chính phương bằng một số nhỏ nên mỗi số chỉ có vài giá trị; liệt kê các cặp có thể, giải $x$ rồi $y$ từ từng cặp và chỉ nhận cặp cho số nguyên.\n\n**Chú ý:** bình phương của một số bằng 1 thì số đó là $1$ hoặc $-1$ (tương tự với 4), đừng bỏ sót trường hợp số âm; $x$, $y$ phải là số nguyên nên loại các giá trị phân số.\n\n**Phần 2. Trình bày**\n\na) $M=3x(x-y)-2x^2+4y^2$\n\n$=3x^2-3xy-2x^2+4y^2$\n\n$=x^2-3xy+4y^2$\n\nb) Thay $x=3;\\ y=1$ vào $M=x^2-3xy+4y^2$ ta được:\n\n$M=3^2-3 \\cdot 3 \\cdot 1+4 \\cdot 1^2$\n\n$=9-9+4$\n\n$=4$\n\nVậy $M=4$ tại $x=3;\\ y=1$.\n\nc) $N=2M+y^2+4x-3$\n\n$=2(x^2-3xy+4y^2)+y^2+4x-3$\n\n$=2x^2-6xy+8y^2+y^2+4x-3$\n\n$=2x^2-6xy+9y^2+4x-3$\n\n$=(x^2-6xy+9y^2)+(x^2+4x+4)-7$\n\n$=(x-3y)^2+(x+2)^2-7$\n\nVì $N=-2$ nên $(x-3y)^2+(x+2)^2-7=-2$, do đó $(x-3y)^2+(x+2)^2=5$.\n\nVì $x,\\ y$ là số nguyên nên $(x-3y)^2$ và $(x+2)^2$ là các số chính phương, mỗi số không vượt quá 5 nên chỉ có thể bằng $0$; $1$ hoặc $4$.\n\nHai số này có tổng bằng 5 nên chỉ có hai khả năng: $1+4$ hoặc $4+1$ (số $0$ phải đi với $5$, mà $5$ không là số chính phương).\n\nTrường hợp 1: $(x+2)^2=1$ và $(x-3y)^2=4$.\n\nTừ $(x+2)^2=1$ suy ra $x+2=1$ hoặc $x+2=-1$, tức là $x=-1$ hoặc $x=-3$.\n\nVới $x=-1$: $(-1-3y)^2=4$ nên $-1-3y=2$ hoặc $-1-3y=-2$, tức là $y=-1$ hoặc $y=\\dfrac{1}{3}$. Chỉ $y=-1$ là số nguyên.\n\nVới $x=-3$: $(-3-3y)^2=4$ nên $-3-3y=2$ hoặc $-3-3y=-2$, tức là $y=-\\dfrac{5}{3}$ hoặc $y=-\\dfrac{1}{3}$. Cả hai đều không là số nguyên nên loại.\n\nTrường hợp 2: $(x+2)^2=4$ và $(x-3y)^2=1$.\n\nTừ $(x+2)^2=4$ suy ra $x+2=2$ hoặc $x+2=-2$, tức là $x=0$ hoặc $x=-4$.\n\nVới $x=0$: $(-3y)^2=1$ nên $-3y=1$ hoặc $-3y=-1$, tức là $y=-\\dfrac{1}{3}$ hoặc $y=\\dfrac{1}{3}$. Cả hai đều không là số nguyên nên loại.\n\nVới $x=-4$: $(-4-3y)^2=1$ nên $-4-3y=1$ hoặc $-4-3y=-1$, tức là $y=-\\dfrac{5}{3}$ hoặc $y=-1$. Chỉ $y=-1$ là số nguyên.\n\nThử lại: với $x=-1;\\ y=-1$ thì $(x-3y)^2+(x+2)^2=2^2+1^2=5$; với $x=-4;\\ y=-1$ thì $(x-3y)^2+(x+2)^2=(-1)^2+(-2)^2=5$.\n\nVậy các cặp số nguyên cần tìm là $x=-1;\\ y=-1$ hoặc $x=-4;\\ y=-1$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T108000000476",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $G=x(3x-2y)-2x^2+y^2$.\na) Rút gọn đa thức $G$.\nb) Tính giá trị của đa thức $G$ tại $x=5;\\ y=2$.\nc) Cho đa thức $K=G-y^2+3y-5x$. Tìm các số nguyên $x,\\ y$ để $K=-7$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý b và ý c đều dùng $G$ đã rút gọn ở ý a; ở ý c ta đưa điều kiện $K=-7$ về dạng **tích của hai số nguyên bằng một số cho trước** rồi liệt kê các ước của số đó.\n\n**Bước 1.** Ý a: nhân đơn thức $x$ với từng hạng tử trong ngoặc, nhóm các hạng tử đồng dạng; kết quả có dạng của một hằng đẳng thức nên viết gọn thành bình phương.\n\n**Bước 2.** Ý b: thay $x=5$, $y=2$ vào dạng gọn đã có ở ý a để ít phép tính nhất.\n\n**Bước 3.** Ý c: thay $G$ đã rút gọn vào $K$ rồi thu gọn; các hạng tử $y^2$ đối nhau nên triệt tiêu, chỉ còn $x^2$, $xy$ và các hạng tử bậc nhất.\n\n**Bước 4.** Ý c: từ $K=-7$ chuyển mọi hạng tử về một vế, nhóm các hạng tử chứa $y$ để tách thừa số $2x-3$ (hệ số của $y$); nhân hai vế với 4 để phần còn lại của vế trái ghép được với thừa số đó.\n\n**Bước 5.** Ý c: đưa về dạng tích của hai thừa số nguyên bằng 7, liệt kê mọi cách viết 7 thành tích hai số nguyên (kể cả hai số âm), giải $x$ rồi $y$ từ từng cách.\n\n**Chú ý:** số 7 có ước âm là $-1$ và $-7$ nên có tất cả 4 cách viết thành tích; bỏ sót hai cách có số âm là lỗi hay gặp.\n\n**Phần 2. Trình bày**\n\na) $G=x(3x-2y)-2x^2+y^2$\n\n$=3x^2-2xy-2x^2+y^2$\n\n$=x^2-2xy+y^2$\n\n$=(x-y)^2$\n\nb) Thay $x=5;\\ y=2$ vào $G=(x-y)^2$ ta được:\n\n$G=(5-2)^2$\n\n$=3^2$\n\n$=9$\n\nVậy $G=9$ tại $x=5;\\ y=2$.\n\nc) $K=G-y^2+3y-5x$\n\n$=x^2-2xy+y^2-y^2+3y-5x$\n\n$=x^2-2xy+3y-5x$\n\nVì $K=-7$ nên $x^2-2xy+3y-5x=-7$, hay $x^2-2xy+3y-5x+7=0$.\n\nNhân hai vế với 4 ta được $4x^2-8xy+12y-20x+28=0$.\n\n$(4x^2-20x+21)+7-4y(2x-3)=0$\n\n$(2x-3)(2x-7)+7-4y(2x-3)=0$\n\n$7=4y(2x-3)-(2x-3)(2x-7)$\n\n$7=(2x-3)(4y-2x+7)$\n\nVì $x,\\ y$ là số nguyên nên $2x-3$ và $4y-2x+7$ là các số nguyên có tích bằng 7.\n\nSố 7 chỉ viết được thành tích của hai số nguyên theo bốn cách: $1 \\cdot 7$; $7 \\cdot 1$; $(-1)(-7)$; $(-7)(-1)$.\n\nTrường hợp 1: $2x-3=1$ và $4y-2x+7=7$. Từ $2x-3=1$ có $x=2$; thay vào được $4y-4+7=7$ nên $y=1$.\n\nTrường hợp 2: $2x-3=7$ và $4y-2x+7=1$. Từ $2x-3=7$ có $x=5$; thay vào được $4y-10+7=1$ nên $y=1$.\n\nTrường hợp 3: $2x-3=-1$ và $4y-2x+7=-7$. Từ $2x-3=-1$ có $x=1$; thay vào được $4y-2+7=-7$ nên $y=-3$.\n\nTrường hợp 4: $2x-3=-7$ và $4y-2x+7=-1$. Từ $2x-3=-7$ có $x=-2$; thay vào được $4y+4+7=-1$ nên $y=-3$.\n\nThử lại với $x=2;\\ y=1$: $K=2^2-2 \\cdot 2 \\cdot 1+3 \\cdot 1-5 \\cdot 2=4-4+3-10=-7$.\n\nVậy các cặp số nguyên cần tìm là $x=2;\\ y=1$ hoặc $x=5;\\ y=1$ hoặc $x=1;\\ y=-3$ hoặc $x=-2;\\ y=-3$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T108000000534",
+  "loai": "tu_luan",
+  "de": "Cho đơn thức $A=2xy^2\\left(\\dfrac{1}{2}x^2y^2x\\right)$.\na) Thu gọn đơn thức $A$.\nb) Tìm bậc của đơn thức thu gọn.\nc) Tính giá trị của đơn thức tại $x=1$ và $y=-1$.\nd) Chứng minh rằng $A$ luôn nhận giá trị dương với mọi $x\\neq 0$ và $y\\neq 0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý b, c, d đều làm trên đơn thức đã thu gọn ở ý a; ý d dựa vào việc luỹ thừa bậc chẵn của một số khác $0$ luôn dương.\n\n**Bước 1.** Ý a: nhân các hệ số với nhau, cộng số mũ các luỹ thừa cùng biến $x$ và cùng biến $y$ (biến không ghi số mũ là số mũ $1$).\n\n**Bước 2.** Ý b: bậc của đơn thức thu gọn là tổng số mũ của tất cả các biến.\n\n**Bước 3.** Ý c: thay $x=1$, $y=-1$ vào đơn thức đã thu gọn ở ý a cho đỡ phép tính; số âm đem luỹ thừa phải đặt trong ngoặc.\n\n**Bước 4.** Ý d: viết mỗi luỹ thừa bậc chẵn của biến dưới dạng bình phương, dùng việc bình phương của số khác $0$ là số dương, rồi lấy tích hai số dương.\n\n**Phần 2. Trình bày**\n\na) $A=2xy^2\\left(\\dfrac{1}{2}x^2y^2x\\right)$\n\n$=\\left(2 \\cdot \\dfrac{1}{2}\\right)(x \\cdot x^2 \\cdot x)(y^2 \\cdot y^2)$\n\n$=x^4y^4$\n\nb) Đơn thức $A=x^4y^4$ có bậc là $4+4=8$.\n\nc) Thay $x=1$; $y=-1$ vào $A=x^4y^4$ ta được:\n\n$A=1^4 \\cdot (-1)^4$\n\n$A=1 \\cdot 1=1$\n\nVậy $A=1$ tại $x=1$; $y=-1$.\n\nd) Với $x\\ne 0$ thì $x^2>0$, suy ra $x^4=(x^2)^2>0$.\n\nVới $y\\ne 0$ thì $y^2>0$, suy ra $y^4=(y^2)^2>0$.\n\nDo đó $A=x^4y^4>0$ (tích của hai số dương là số dương).\n\nVậy $A$ luôn nhận giá trị dương với mọi $x\\ne 0$ và $y\\ne 0$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Đoàn Thị Điểm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000571",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị của mỗi đa thức sau biết $x+y-2=0$: $C=x^4+2x^3y-2x^3+x^2y^2-2x^2y-x(x+y)+2x+3$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giả thiết cho biết $x+y-2=0$; nếu gom các hạng tử của $C$ thành những nhóm mà mỗi nhóm đều có thừa số $x+y-2$ thì cả nhóm bằng $0$, chỉ còn lại số hạng tự do.\n\n**Bước 1.** Nhân $-x$ với $(x+y)$ để bỏ ngoặc, khi đó mọi hạng tử của $C$ đều là đơn thức và dễ ghép nhóm.\n\n**Bước 2.** Tách $2x^3y$ thành $x^3y+x^3y$, rồi ghép thành ba nhóm: $x^4+x^3y-2x^3$, $x^3y+x^2y^2-2x^2y$ và $-x^2-xy+2x$.\n\n**Bước 3.** Đặt từng đơn thức ra ngoài ở mỗi nhóm (tính chất phân phối viết ngược) để cả ba nhóm cùng lộ ra thừa số $x+y-2$, rồi đặt tiếp thừa số này ra ngoài.\n\n**Bước 4.** Thay $x+y-2=0$: một tích có thừa số bằng $0$ thì bằng $0$, nên chỉ còn lại số hạng tự do.\n\n**Chú ý:** dấu trừ đứng trước $x(x+y)$ nên nhóm thứ ba phải là $-x(x+y-2)$, đừng viết thành dấu cộng.\n\nThử lại: với $x=1;\\ y=1$ thì $C=1+2-2+1-2-2+2+3=3$.\n\n**Phần 2. Trình bày**\n\n$C=x^4+2x^3y-2x^3+x^2y^2-2x^2y-x(x+y)+2x+3$\n\n$C=x^4+2x^3y-2x^3+x^2y^2-2x^2y-x^2-xy+2x+3$\n\n$C=(x^4+x^3y-2x^3)+(x^3y+x^2y^2-2x^2y)+(-x^2-xy+2x)+3$\n\n$C=x^3(x+y-2)+x^2y(x+y-2)-x(x+y-2)+3$\n\n$C=(x+y-2)(x^3+x^2y-x)+3$\n\nVì $x+y-2=0$ nên:\n\n$C=0\\cdot(x^3+x^2y-x)+3$\n\n$C=3$\n\nVậy $C=3$ khi $x+y-2=0$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Đoàn Thị Điểm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000598",
+  "loai": "tu_luan",
+  "de": "Cho hai đơn thức $A=-\\dfrac{5}{72}x^2y^3z,\\ B=\\dfrac{2}{5}x^3yz^2$.\na) Tìm bậc, hệ số và phần biến của đơn thức $A$.\nb) Tính giá trị của $A$ tại $x=-2,\\ y=3,\\ z=-4$.\nc) Thu gọn đơn thức $C=A\\cdot B$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đơn thức thu gọn thì đọc thẳng hệ số, phần biến và bậc; nhân hai đơn thức thì nhân hệ số với hệ số và cộng số mũ của từng biến chung.\n\n**Bước 1.** Ý a: nhận ra $A$ đã là đơn thức thu gọn (mỗi biến chỉ xuất hiện một lần), nên hệ số là phần số đứng trước, phần biến là tích các luỹ thừa của biến, còn bậc là tổng số mũ của mọi biến.\n\n**Bước 2.** Ý b: thay từng giá trị đã cho vào phần biến của $A$, đặt số âm trong ngoặc rồi mới luỹ thừa, chú ý luỹ thừa bậc chẵn của số âm là số dương.\n\n**Bước 3.** Ý c: nhân hệ số với hệ số (rút gọn thừa số chung ở tử và mẫu), sau đó nhân các luỹ thừa của cùng một biến bằng cách cộng số mũ.\n\n**Chú ý:** biến $z$ trong $A$ không ghi số mũ thì số mũ của nó là 1; ở ý c, biến $y$ của $B$ cũng có số mũ ngầm là 1.\n\n**Phần 2. Trình bày**\n\na) Đơn thức $A=-\\dfrac{5}{72}x^2y^3z$ có:\n\nHệ số là $-\\dfrac{5}{72}$.\n\nPhần biến là $x^2y^3z$.\n\nBậc của đơn thức là $2+3+1=6$.\n\nb) Thay $x=-2,\\ y=3,\\ z=-4$ vào $A$ ta được:\n\n$A=-\\dfrac{5}{72} \\cdot (-2)^2 \\cdot 3^3 \\cdot (-4)$\n\n$=-\\dfrac{5}{72} \\cdot 4 \\cdot 27 \\cdot (-4)$\n\n$=\\dfrac{5 \\cdot 4 \\cdot 27 \\cdot 4}{72}$\n\n$=\\dfrac{2160}{72}=30$\n\nVậy $A=30$ tại $x=-2,\\ y=3,\\ z=-4$.\n\nc) $C=A\\cdot B=\\left(-\\dfrac{5}{72}x^2y^3z\\right)\\left(\\dfrac{2}{5}x^3yz^2\\right)$\n\n$=\\left(-\\dfrac{5}{72} \\cdot \\dfrac{2}{5}\\right)(x^2 \\cdot x^3)(y^3 \\cdot y)(z \\cdot z^2)$\n\n$=-\\dfrac{1}{36}x^5y^4z^3$",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS & THPT Lương Thế Vinh, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000603",
+  "loai": "tu_luan",
+  "de": "Cho $M=(3x-4)(3x+4)-2(x^2-5)-(6x^4y^3+6x^3y^3):(-3x^3y^2)$.\na) Thu gọn đa thức $M$.\nb) Tính giá trị của $M$ tại $x=-2,\\ y=3$.\nc) Tìm các số nguyên $x,\\ y$ để $M=4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $M$ trước; ý b thay số vào đa thức đã thu gọn; ý c đưa về một tích hai thừa số nguyên bằng một số nguyên rồi xét các ước của số đó.\n\n**Bước 1.** Ý a: tính riêng từng phần của $M$: nhân hai nhị thức (nhận ra hiệu hai bình phương), nhân $-2$ vào ngoặc, chia từng hạng tử của ngoặc cuối cho đơn thức.\n\n**Bước 2.** Ý a: bỏ ngoặc rồi gom các hạng tử đồng dạng; chú ý dấu trừ đứng trước phép chia nên phải đổi dấu cả thương.\n\n**Bước 3.** Ý b: thay $x=-2,\\ y=3$ vào đa thức đã thu gọn ở ý a, không thay vào biểu thức ban đầu; đặt số âm trong ngoặc.\n\n**Bước 4.** Ý c: cho đa thức thu gọn bằng 4, chuyển vế rồi nhóm hạng tử để xuất hiện thừa số chung $x+1$: các hạng tử bậc hai viết được dưới dạng hiệu hai bình phương.\n\n**Bước 5.** Ý c: đặt thừa số chung để được tích của hai biểu thức nguyên bằng một số nguyên, rồi liệt kê mọi ước của số đó cho thừa số $x+1$.\n\n**Bước 6.** Ý c: với mỗi ước, tìm $x$ rồi tìm $y$ từ thừa số còn lại, và xét đủ các ước dương lẫn âm để không bỏ sót cặp nào.\n\n**Chú ý:** ở ý c phải xét cả ước âm; các phép biến đổi đều tương đương nên mỗi cặp tìm được đều thoả mãn đề.\n\n**Phần 2. Trình bày**\n\na) Ta có $(3x-4)(3x+4)=(3x)^2-4^2=9x^2-16$.\n\n$-2(x^2-5)=-2x^2+10$.\n\n$(6x^4y^3+6x^3y^3):(-3x^3y^2)=6x^4y^3:(-3x^3y^2)+6x^3y^3:(-3x^3y^2)=-2xy-2y$.\n\nDo đó:\n\n$M=9x^2-16-2x^2+10-(-2xy-2y)$\n\n$=9x^2-16-2x^2+10+2xy+2y$\n\n$=(9x^2-2x^2)+2xy+2y+(-16+10)$\n\n$=7x^2+2xy+2y-6$\n\nb) Thay $x=-2,\\ y=3$ vào $M=7x^2+2xy+2y-6$ ta được:\n\n$M=7 \\cdot (-2)^2+2 \\cdot (-2) \\cdot 3+2 \\cdot 3-6$\n\n$=28-12+6-6$\n\n$=16$\n\nVậy $M=16$ tại $x=-2,\\ y=3$.\n\nc) Để $M=4$ thì:\n\n$7x^2+2xy+2y-6=4$\n\n$7x^2+2xy+2y=10$\n\n$(7x^2-7)+(2xy+2y)=10-7$\n\n$7(x-1)(x+1)+2y(x+1)=3$\n\n$(x+1)(7x-7+2y)=3$\n\nVì $x,\\ y$ là các số nguyên nên $x+1$ và $7x-7+2y$ là các số nguyên, và $x+1$ là ước của 3, tức là $x+1\\in\\{-3;\\ -1;\\ 1;\\ 3\\}$.\n\nVới $x+1=1$ thì $x=0$ và $7x-7+2y=3$, suy ra $-7+2y=3$, do đó $y=5$.\n\nVới $x+1=-1$ thì $x=-2$ và $7x-7+2y=-3$, suy ra $-21+2y=-3$, do đó $y=9$.\n\nVới $x+1=3$ thì $x=2$ và $7x-7+2y=1$, suy ra $7+2y=1$, do đó $y=-3$.\n\nVới $x+1=-3$ thì $x=-4$ và $7x-7+2y=-1$, suy ra $-35+2y=-1$, do đó $y=17$.\n\nCác phép biến đổi trên đều tương đương nên cả bốn cặp đều thoả mãn.\n\nVậy $(x;\\ y)\\in\\{(0;\\ 5),\\ (-2;\\ 9),\\ (2;\\ -3),\\ (-4;\\ 17)\\}$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS & THPT Lương Thế Vinh, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000772",
+  "loai": "tu_luan",
+  "de": "Cho các đơn thức đồng dạng: $A=2x^4;\\ B=-5x^3\\cdot x;\\ C=-7x\\cdot x^3$.\na) Tính $M$ biết $M=A+B-C$ rồi tìm hệ số, phần biến, bậc của $M$.\nb) Tính giá trị của $M$ tại $x=0;\\ -1;\\ 2$.\nc) Tính giá trị của $x$ để giá trị tương ứng của $M$ là $4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $B$ và $C$ chưa thu gọn; thu gọn chúng về cùng phần biến với $A$ thì $M$ chỉ còn là cộng, trừ các hệ số, và mọi ý sau đều làm trên dạng thu gọn của $M$.\n\n**Bước 1.** Ý a: thu gọn $B$ và $C$ bằng cách nhân các luỹ thừa cùng cơ số (cộng số mũ) để thấy cả ba đơn thức đều có cùng phần biến.\n\n**Bước 2.** Ý a: lập $M=A+B-C$ rồi cộng trừ các hệ số, giữ nguyên phần biến; dấu trừ trước $C$ làm đổi dấu hệ số của $C$. Sau đó đọc hệ số, phần biến, bậc của $M$.\n\n**Bước 3.** Ý b: thay lần lượt từng giá trị của $x$ vào dạng thu gọn của $M$ (ngắn hơn thay vào ba đơn thức ban đầu); số âm phải đặt trong ngoặc trước khi luỹ thừa.\n\n**Bước 4.** Ý c: cho giá trị của $M$ bằng 4, chia hai vế cho hệ số của $M$ để tìm luỹ thừa của $x$, như tìm thành phần chưa biết của một tích.\n\n**Bước 5.** Ý c: từ luỹ thừa bậc chẵn của $x$ tìm $x$; một số và số đối của nó có luỹ thừa bậc chẵn bằng nhau, và luỹ thừa bậc chẵn không bao giờ âm, nên phải xét hết các khả năng rồi thử lại.\n\n**Phần 2. Trình bày**\n\na) $B=-5x^3 \\cdot x=-5x^4$\n\n$C=-7x \\cdot x^3=-7x^4$\n\n$M=A+B-C=2x^4+(-5x^4)-(-7x^4)$\n\n$=2x^4-5x^4+7x^4$\n\n$=(2-5+7)x^4$\n\n$=4x^4$\n\nĐơn thức $M=4x^4$ có hệ số là $4$, phần biến là $x^4$, bậc là $4$.\n\nb) Tại $x=0$: $M=4 \\cdot 0^4=0$.\n\nTại $x=-1$: $M=4 \\cdot (-1)^4=4 \\cdot 1=4$.\n\nTại $x=2$: $M=4 \\cdot 2^4=4 \\cdot 16=64$.\n\nc) Giá trị của $M$ bằng $4$ khi $4x^4=4$.\n\n$x^4=4:4$\n\n$x^4=1$\n\n$(x^2)^2=1$\n\nDo đó $x^2=1$ hoặc $x^2=-1$. Mà $x^2\\ge 0$ với mọi $x$ nên $x^2=1$.\n\nSuy ra $x=1$ hoặc $x=-1$.\n\nThử lại: $4 \\cdot 1^4=4$ và $4 \\cdot (-1)^4=4$ (thoả mãn).\n\nVậy giá trị cần tìm là $x=1$ hoặc $x=-1$.",
+  "de_thi": "Nội dung ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Ngọc Thụy, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000797",
+  "loai": "tu_luan",
+  "de": "Cho đơn thức $A=\\left(\\dfrac{2}{3}x^2y^2\\right)\\left(\\dfrac{-6}{5}x^4y^3\\right)$.\na) Thu gọn rồi tìm bậc của đơn thức $A$.\nb) Tính giá trị của đơn thức $A$ tại $x=-1,\\ y=-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đơn thức bằng cách nhân hệ số với hệ số và nhân các luỹ thừa của cùng một biến; bậc của đơn thức thu gọn là tổng các số mũ của mọi biến.\n\n**Bước 1.** Ý a: nhóm các hệ số lại với nhau, nhóm các luỹ thừa của cùng một biến lại với nhau, rồi nhân hệ số với hệ số.\n\n**Bước 2.** Ý a: nhân các luỹ thừa cùng cơ số bằng cách giữ cơ số và cộng các số mũ để được đơn thức thu gọn, sau đó cộng số mũ của hai biến để tìm bậc.\n\n**Bước 3.** Ý b: thay $x$, $y$ vào đơn thức đã thu gọn ở ý a (không thay vào dạng ban đầu) cho đỡ phải tính nhiều.\n\n**Bước 4.** Ý b: đặt số âm trong ngoặc khi thay vào luỹ thừa, rồi tính từng luỹ thừa trước khi nhân với hệ số.\n\n**Chú ý:** luỹ thừa bậc chẵn của số âm là số dương, luỹ thừa bậc lẻ của số âm là số âm.\n\n**Phần 2. Trình bày**\n\na) $A=\\left(\\dfrac{2}{3}x^2y^2\\right)\\left(\\dfrac{-6}{5}x^4y^3\\right)$\n\n$=\\left[\\dfrac{2}{3} \\cdot \\dfrac{-6}{5}\\right]\\left(x^2 \\cdot x^4\\right)\\left(y^2 \\cdot y^3\\right)$\n\n$=-\\dfrac{4}{5}x^6y^5$\n\nĐơn thức $A$ thu gọn có hệ số là $-\\dfrac{4}{5}$, phần biến là $x^6y^5$.\n\nBậc của đơn thức $A$ là $6+5=11$.\n\nb) Thay $x=-1,\\ y=-2$ vào $A=-\\dfrac{4}{5}x^6y^5$ ta được:\n\n$A=-\\dfrac{4}{5} \\cdot (-1)^6 \\cdot (-2)^5$\n\n$=-\\dfrac{4}{5} \\cdot 1 \\cdot (-32)$\n\n$=\\dfrac{128}{5}$\n\nVậy $A=\\dfrac{128}{5}$ tại $x=-1,\\ y=-2$.",
+  "de_thi": "Nội dung ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000798",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A=x^5y+3x^4+5x^2y,\\ B=2xy-3x^4-2xy+9+2x^2y$.\na) Tính $C=A+B$.\nb) Tính giá trị của $C$ tại $x=-1,\\ y=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a là cộng hai đa thức: bỏ ngoặc rồi gộp các hạng tử đồng dạng (cùng phần biến); ý b dùng đa thức $C$ đã thu gọn để thay số.\n\n**Bước 1.** Ý a: viết tổng $A+B$ với mỗi đa thức đặt trong ngoặc, vì trước ngoặc là dấu cộng nên khi bỏ ngoặc giữ nguyên dấu các hạng tử.\n\n**Bước 2.** Ý a: nhóm các hạng tử có cùng phần biến vào một ngoặc; để ý có những cặp hạng tử đối nhau sẽ triệt tiêu nhau.\n\n**Bước 3.** Ý b: thay $x$, $y$ vào đa thức $C$ đã thu gọn ở ý a, vì có ít hạng tử hơn nên ít phải tính hơn.\n\n**Chú ý:** khi thay số âm vào luỹ thừa phải đặt trong ngoặc, ví dụ $(-1)^5$ chứ không viết $-1^5$.\n\n**Phần 2. Trình bày**\n\na) $C=A+B=(x^5y+3x^4+5x^2y)+(2xy-3x^4-2xy+9+2x^2y)$\n\n$=x^5y+3x^4+5x^2y+2xy-3x^4-2xy+9+2x^2y$\n\n$=x^5y+(3x^4-3x^4)+(5x^2y+2x^2y)+(2xy-2xy)+9$\n\n$=x^5y+7x^2y+9$\n\nb) Thay $x=-1,\\ y=2$ vào $C=x^5y+7x^2y+9$ ta được:\n\n$C=(-1)^5 \\cdot 2+7 \\cdot (-1)^2 \\cdot 2+9$\n\n$=-2+14+9$\n\n$=21$\n\nVậy $C=21$ tại $x=-1,\\ y=2$.",
+  "de_thi": "Nội dung ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000805",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $n$ để phép chia sau đây là phép chia hết: $\\left(\\dfrac{1}{2}x^5y^{7-n}\\right):\\left(-2x^ny^3\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đơn thức $A$ chia hết cho đơn thức $B$ khi mỗi biến của $B$ đều có trong $A$ với số mũ không nhỏ hơn số mũ trong $B$; mỗi biến cho một điều kiện đối với $n$.\n\n**Bước 1.** Nhắc lại điều kiện chia hết giữa hai đơn thức: xét từng biến, số mũ trong đơn thức bị chia phải lớn hơn hoặc bằng số mũ trong đơn thức chia.\n\n**Bước 2.** Áp dụng cho từng biến: biến $x$ so số mũ $5$ với số mũ chứa $n$; biến $y$ so số mũ chứa $n$ với số mũ $3$; mỗi lần so sánh cho một bất đẳng thức đối với $n$.\n\n**Bước 3.** Kết hợp các điều kiện, rồi liệt kê các số tự nhiên $n$ thoả mãn tất cả; nhớ rằng $0$ cũng là số tự nhiên.\n\n**Chú ý:** phải xét xem $n=0$ có thoả điều kiện hay không, đừng mặc định bỏ nó.\n\n**Phần 2. Trình bày**\n\nĐơn thức $\\dfrac{1}{2}x^5y^{7-n}$ chia hết cho đơn thức $-2x^ny^3$ khi và chỉ khi số mũ của mỗi biến trong đơn thức bị chia không nhỏ hơn số mũ của biến đó trong đơn thức chia.\n\nVới biến $x$: $5\\ge n$, tức $n\\le5$.\n\nVới biến $y$: $7-n\\ge3$, tức $n\\le4$.\n\nKết hợp hai điều kiện được $n\\le4$. Vì $n$ là số tự nhiên nên $n \\in \\{0;\\ 1;\\ 2;\\ 3;\\ 4\\}$.\n\nThử lại: với các giá trị đó, thương là $-\\dfrac{1}{4}x^{5-n}y^{4-n}$ có các số mũ $5-n$ và $4-n$ đều là số tự nhiên.\n\nVậy $n \\in \\{0;\\ 1;\\ 2;\\ 3;\\ 4\\}$.",
+  "de_thi": "Nội dung ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000807",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $n$ để phép chia sau đây là phép chia hết: $\\left(2x^{n-1}y^7+6x^{n+1}y^8\\right):\\left(\\dfrac{1}{2}x^3y^n\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức chia hết cho đơn thức khi mọi hạng tử chia hết cho đơn thức đó; mỗi hạng tử cho một nhóm bất đẳng thức đối với $n$, rồi lấy phần chung.\n\n**Bước 1.** Nhắc lại điều kiện chia hết giữa đơn thức cho đơn thức và quy tắc chia đa thức cho đơn thức, từ đó lập điều kiện riêng cho từng hạng tử của đa thức bị chia.\n\n**Bước 2.** Với hạng tử thứ nhất, so sánh số mũ của $x$ và của $y$ với số mũ trong đơn thức chia để được hai bất đẳng thức; làm tương tự với hạng tử thứ hai.\n\n**Bước 3.** Lấy phần chung của tất cả các bất đẳng thức, vì cả hai hạng tử phải cùng chia hết.\n\n**Bước 4.** Chọn các số tự nhiên $n$ trong phần chung đó và kiểm tra các số mũ $n-1$, $n+1$ của đa thức bị chia đều không âm.\n\n**Chú ý:** số mũ nào chứa $n$ cũng phải không âm, nhất là số mũ $n-1$.\n\n**Phần 2. Trình bày**\n\nĐa thức (đã thu gọn) chia hết cho đơn thức khi và chỉ khi mỗi hạng tử của đa thức chia hết cho đơn thức đó.\n\nHạng tử $2x^{n-1}y^7$ chia hết cho $\\dfrac{1}{2}x^3y^n$ khi $n-1\\ge3$ và $7\\ge n$, tức $n\\ge4$ và $n\\le7$.\n\nHạng tử $6x^{n+1}y^8$ chia hết cho $\\dfrac{1}{2}x^3y^n$ khi $n+1\\ge3$ và $8\\ge n$, tức $n\\ge2$ và $n\\le8$.\n\nĐể cả hai hạng tử cùng chia hết thì $4\\le n\\le7$.\n\nVì $n$ là số tự nhiên nên $n \\in \\{4;\\ 5;\\ 6;\\ 7\\}$. Các giá trị này làm các số mũ $n-1$ và $n+1$ đều không âm.\n\nThử lại: với $n=4$ thương là $4y^3+12x^2y^4$; với $n=7$ thương là $4x^3+12x^5y$, đều là đa thức.\n\nVậy $n \\in \\{4;\\ 5;\\ 6;\\ 7\\}$.",
+  "de_thi": "Nội dung ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000808",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=(2n-1)(2n+3)$ và $B=(4n-5)(n+1)-3$.\na) Tính: $Q=A-B$.\nb) Chứng minh $Q$ luôn chia hết cho $5$ với mọi số nguyên $n$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn chứng minh một biểu thức chia hết cho $5$ thì viết nó thành $5$ nhân với một biểu thức nguyên; ý a chính là bước rút gọn để đạt được dạng đó.\n\n**Bước 1.** Ý a: nhân đa thức với đa thức để khai triển riêng $A$ và $B$, rồi thu gọn các hạng tử đồng dạng của từng biểu thức.\n\n**Bước 2.** Ý a: tính $A-B$ với chú ý dấu trừ đứng trước ngoặc, khi bỏ ngoặc phải đổi dấu tất cả hạng tử của $B$; quan sát xem hạng tử bậc hai có triệt tiêu không.\n\n**Bước 3.** Ý b: nhìn vào $Q$ đã rút gọn, thấy các hệ số đều chia hết cho $5$ nên đặt thừa số chung (tính chất phân phối) để $Q$ thành tích của $5$ với một biểu thức.\n\n**Bước 4.** Ý b: $n$ là số nguyên thì thừa số còn lại cũng là số nguyên, từ đó kết luận $Q$ là bội của $5$.\n\n**Chú ý:** ở ý b không thử từng giá trị của $n$ vì $n$ nhận vô hạn giá trị; phải chứng minh bằng biểu thức tổng quát.\n\n**Phần 2. Trình bày**\n\na) $A=(2n-1)(2n+3)$\n\n$=4n^2+6n-2n-3$\n\n$=4n^2+4n-3$\n\n$B=(4n-5)(n+1)-3$\n\n$=4n^2+4n-5n-5-3$\n\n$=4n^2-n-8$\n\n$Q=A-B=(4n^2+4n-3)-(4n^2-n-8)$\n\n$=4n^2+4n-3-4n^2+n+8$\n\n$=(4n^2-4n^2)+(4n+n)+(-3+8)$\n\n$=5n+5$\n\nb) Ta có $Q=5n+5=5(n+1)$.\n\nVì $n$ là số nguyên nên $n+1$ là số nguyên.\n\nDo đó $5(n+1)$ chia hết cho $5$.\n\nVậy $Q$ luôn chia hết cho $5$ với mọi số nguyên $n$.",
+  "de_thi": "Nội dung ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000809",
+  "loai": "tu_luan",
+  "de": "Cho 2 đa thức: $A=3x^2y^4-5xy^3-\\dfrac{3}{2}x^2y^4$ và $B=3xy^3+2xy^3+1$.\na) Tính tổng $M=A+B$.\nb) Tính giá trị của $M$ khi $x=1;\\ y=-1$.\nc) Chứng minh rằng $M$ luôn dương với mọi $x;\\ y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $M$ trước, sau đó dùng chính dạng thu gọn để tính giá trị ở ý b và để so sánh với số $0$ ở ý c; một luỹ thừa có số mũ chẵn của một số thì không bao giờ âm.\n\n**Bước 1.** Ý a: thu gọn từng đa thức, vì $A$ có hai hạng tử cùng phần biến $x^2y^4$ và $B$ có hai hạng tử cùng phần biến $xy^3$, rồi mới cộng.\n\n**Bước 2.** Ý a: cộng $A$ với $B$, bỏ ngoặc (trước ngoặc là dấu cộng nên giữ nguyên dấu), nhóm các hạng tử đồng dạng và để ý các hạng tử chứa $xy^3$ có đối nhau không.\n\n**Bước 3.** Ý b: thay $x=1$, $y=-1$ vào $M$ đã thu gọn, chú ý luỹ thừa bậc chẵn của $-1$ rồi tính.\n\n**Bước 4.** Ý c: chỉ ra hạng tử chứa biến của $M$ luôn không âm vì có $x^2$ và $y^4=(y^2)^2$, rồi cộng với hạng tử còn lại để so sánh $M$ với một số dương.\n\n**Phần 2. Trình bày**\n\na) $A=3x^2y^4-5xy^3-\\dfrac{3}{2}x^2y^4$\n\n$=\\left(3-\\dfrac{3}{2}\\right)x^2y^4-5xy^3$\n\n$=\\dfrac{3}{2}x^2y^4-5xy^3$\n\n$B=3xy^3+2xy^3+1=5xy^3+1$\n\n$M=A+B=\\left(\\dfrac{3}{2}x^2y^4-5xy^3\\right)+(5xy^3+1)$\n\n$=\\dfrac{3}{2}x^2y^4-5xy^3+5xy^3+1$\n\n$=\\dfrac{3}{2}x^2y^4+(-5xy^3+5xy^3)+1$\n\n$=\\dfrac{3}{2}x^2y^4+1$\n\nb) Thay $x=1;\\ y=-1$ vào $M$ ta được:\n\n$M=\\dfrac{3}{2} \\cdot 1^2 \\cdot (-1)^4+1$\n\n$=\\dfrac{3}{2} \\cdot 1 \\cdot 1+1$\n\n$=\\dfrac{5}{2}$\n\nVậy $M=\\dfrac{5}{2}$ khi $x=1;\\ y=-1$.\n\nc) Với mọi $x;\\ y$ ta có $x^2 \\ge 0$ và $y^4=(y^2)^2 \\ge 0$ nên $x^2y^4 \\ge 0$.\n\nSuy ra $\\dfrac{3}{2}x^2y^4 \\ge 0$.\n\nDo đó $M=\\dfrac{3}{2}x^2y^4+1 \\ge 0+1=1>0$.\n\nVậy $M$ luôn dương với mọi $x;\\ y$.",
+  "de_thi": "Nội dung ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000820",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $2x(x-5)-(2x-1)(x+2)=28$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tích hai đa thức phải nhân từng hạng tử với từng hạng tử, rồi bỏ ngoặc có dấu trừ đứng trước bằng cách **đổi dấu mọi hạng tử** trong ngoặc đó.\n\n**Bước 1.** Khai triển $2x(x-5)$ bằng tính chất phân phối và khai triển $(2x-1)(x+2)$ bằng cách nhân từng hạng tử của ngoặc này với từng hạng tử của ngoặc kia.\n\n**Bước 2.** Thu gọn tích thứ hai, viết nó trong ngoặc để thấy rõ dấu trừ đứng trước tác động lên mọi hạng tử.\n\n**Bước 3.** Bỏ ngoặc (đổi dấu), gom các hạng tử đồng dạng; phần bậc hai triệt tiêu và chỉ còn phần bậc nhất.\n\n**Bước 4.** Chuyển số tự do sang vế phải rồi chia hai vế cho hệ số của $x$.\n\n**Chú ý:** quên đổi dấu hạng tử cuối của ngoặc là lỗi hay gặp nhất ở dạng này.\n\n**Phần 2. Trình bày**\n\n$2x(x-5)-(2x-1)(x+2)=28$\n\n$2x^2-10x-(2x^2+4x-x-2)=28$\n\n$2x^2-10x-(2x^2+3x-2)=28$\n\n$2x^2-10x-2x^2-3x+2=28$\n\n$(2x^2-2x^2)+(-10x-3x)+2=28$\n\n$-13x+2=28$\n\n$-13x=28-2$\n\n$-13x=26$\n\n$x=26:(-13)$\n\n$x=-2$\n\nVậy $x=-2$.",
+  "de_thi": "Nội dung ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000821",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(12x-5)(4x-1)-(3x-1)(16x-1)=81$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển hai tích rồi trừ; hai hạng tử bậc hai bằng nhau nên khi trừ sẽ **triệt tiêu**, chỉ còn phần bậc nhất.\n\n**Bước 1.** Khai triển $(12x-5)(4x-1)$ bằng cách nhân từng hạng tử của ngoặc này với từng hạng tử của ngoặc kia, rồi thu gọn.\n\n**Bước 2.** Làm tương tự với $(3x-1)(16x-1)$ và viết kết quả trong ngoặc vì có dấu trừ đứng trước.\n\n**Bước 3.** Bỏ ngoặc (đổi dấu mọi hạng tử), gom các hạng tử đồng dạng cho phần bậc hai mất đi.\n\n**Bước 4.** Chuyển số tự do sang vế phải rồi chia hai vế cho hệ số của $x$; hệ số này không chia hết số còn lại nên kết quả là phân số.\n\n**Chú ý:** kết quả là phân số vẫn là kết quả đúng, không phải dấu hiệu sai.\n\n**Phần 2. Trình bày**\n\n$(12x-5)(4x-1)-(3x-1)(16x-1)=81$\n\n$(48x^2-12x-20x+5)-(48x^2-3x-16x+1)=81$\n\n$(48x^2-32x+5)-(48x^2-19x+1)=81$\n\n$48x^2-32x+5-48x^2+19x-1=81$\n\n$(48x^2-48x^2)+(-32x+19x)+(5-1)=81$\n\n$-13x+4=81$\n\n$-13x=81-4$\n\n$-13x=77$\n\n$x=77:(-13)$\n\n$x=-\\dfrac{77}{13}$\n\nVậy $x=-\\dfrac{77}{13}$.",
+  "de_thi": "Nội dung ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000822",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $(5x+3)(x-4)+(x-5)(x-2)=(3x-5)(2x-4)$.",
+  "dap_an": "-11",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển ba tích ở hai vế, hạng tử $6x^2$ xuất hiện ở cả hai vế nên khi gom sẽ **triệt tiêu**, còn lại phần bậc nhất.\n\n**Bước 1.** Khai triển $(5x+3)(x-4)$ và $(x-5)(x-2)$ ở vế trái, nhân từng hạng tử với từng hạng tử rồi thu gọn.\n\n**Bước 2.** Cộng hai kết quả để được đa thức vế trái, rồi khai triển $(3x-5)(2x-4)$ ở vế phải.\n\n**Bước 3.** Chuyển các hạng tử chứa $x$ về một vế và số tự do về vế còn lại; hạng tử bậc hai mất đi.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Chú ý:** khi chuyển vế phải đổi dấu hạng tử, đặc biệt các hạng tử chứa $x$ ở vế phải.\n\n**Phần 2. Trình bày**\n\n$(5x+3)(x-4)+(x-5)(x-2)=(3x-5)(2x-4)$\n\n$5x^2-20x+3x-12+x^2-2x-5x+10=6x^2-12x-10x+20$\n\n$6x^2-24x-2=6x^2-22x+20$\n\n$6x^2-24x-6x^2+22x=20+2$\n\n$(6x^2-6x^2)+(-24x+22x)=22$\n\n$-2x=22$\n\n$x=22:(-2)$\n\n$x=-11$\n\nVậy $x=-11$.",
+  "de_thi": "Nội dung ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000840",
+  "loai": "tu_luan",
+  "de": "a) Xác định hệ số, phần biến, bậc của các đơn thức:\n1) $Q=-x^2y^5\\cdot(-xy)$\n2) $P=\\dfrac{-3}{4}x^2y\\cdot\\left(\\dfrac{2}{3}xy^2z\\right)$\n3) $A=\\left(\\dfrac{2}{3}x^2y^2\\right)\\left(\\dfrac{-6}{5}x^4y^3\\right)$\n4) $C=\\left(-5xy^3z\\right)\\cdot\\left(-4x^2\\right)^2$\nb) Tính giá trị của đơn thức $A$ tại $x=-1,\\ y=-2$.\nc) Tính giá trị của đơn thức $C$ tại $x=-1,\\ y=2,\\ z=\\dfrac{-1}{2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn đọc được hệ số, phần biến, bậc thì đơn thức phải **thu gọn trước** (mỗi biến chỉ xuất hiện một lần); ý b và ý c lại dùng đúng dạng thu gọn đó để thay số cho nhẹ.\n\n**Bước 1.** Ý a: với từng đơn thức, nhân các thừa số bằng cách nhóm hệ số với hệ số, các luỹ thừa của cùng một biến với nhau (cộng số mũ); riêng đơn thức $C$ phải tính luỹ thừa $\\left(-4x^2\\right)^2$ trước rồi mới nhân.\n\n**Bước 2.** Ý a: đọc kết quả thu gọn, hệ số là số đứng trước phần biến, phần biến là các biến cùng số mũ, bậc là tổng số mũ của tất cả các biến.\n\n**Bước 3.** Ý b: dùng dạng thu gọn của $A$ ở ý a, thay $x$ và $y$ bằng số, mỗi số âm đặt trong ngoặc rồi mới nâng lên luỹ thừa.\n\n**Bước 4.** Ý c: dùng dạng thu gọn của $C$ ở ý a, thay ba giá trị của $x$, $y$, $z$ vào, tính từng luỹ thừa riêng rồi nhân các kết quả.\n\n**Chú ý:** đơn thức thu gọn mà không có số viết trước phần biến thì hệ số là $1$; bậc của đơn thức không tính hệ số, và số thừa số âm là số chẵn thì tích dương.\n\n**Phần 2. Trình bày**\n\na) 1) $Q=-x^2y^5 \\cdot (-xy)=\\left[(-1) \\cdot (-1)\\right]\\left(x^2y^5 \\cdot xy\\right)=x^3y^6$\n\nHệ số của $Q$ là $1$, phần biến là $x^3y^6$, bậc là $3+6=9$.\n\n2) $P=\\dfrac{-3}{4}x^2y \\cdot \\left(\\dfrac{2}{3}xy^2z\\right)=\\left[\\dfrac{-3}{4} \\cdot \\dfrac{2}{3}\\right]\\left(x^2y \\cdot xy^2z\\right)=\\dfrac{-1}{2}x^3y^3z$\n\nHệ số của $P$ là $\\dfrac{-1}{2}$, phần biến là $x^3y^3z$, bậc là $3+3+1=7$.\n\n3) $A=\\left(\\dfrac{2}{3}x^2y^2\\right)\\left(\\dfrac{-6}{5}x^4y^3\\right)=\\left[\\dfrac{2}{3} \\cdot \\dfrac{-6}{5}\\right]\\left(x^2y^2 \\cdot x^4y^3\\right)=\\dfrac{-4}{5}x^6y^5$\n\nHệ số của $A$ là $\\dfrac{-4}{5}$, phần biến là $x^6y^5$, bậc là $6+5=11$.\n\n4) $C=\\left(-5xy^3z\\right) \\cdot \\left(-4x^2\\right)^2=\\left(-5xy^3z\\right) \\cdot 16x^4=\\left[(-5) \\cdot 16\\right]\\left(x \\cdot x^4\\right)y^3z=-80x^5y^3z$\n\nHệ số của $C$ là $-80$, phần biến là $x^5y^3z$, bậc là $5+3+1=9$.\n\nb) Thay $x=-1$, $y=-2$ vào $A=\\dfrac{-4}{5}x^6y^5$ ta được:\n\n$A=\\dfrac{-4}{5} \\cdot (-1)^6 \\cdot (-2)^5$\n\n$A=\\dfrac{-4}{5} \\cdot 1 \\cdot (-32)$\n\n$A=\\dfrac{128}{5}$\n\nVậy giá trị của $A$ tại $x=-1$, $y=-2$ là $\\dfrac{128}{5}$.\n\nc) Thay $x=-1$, $y=2$, $z=\\dfrac{-1}{2}$ vào $C=-80x^5y^3z$ ta được:\n\n$C=-80 \\cdot (-1)^5 \\cdot 2^3 \\cdot \\left(\\dfrac{-1}{2}\\right)$\n\n$C=-80 \\cdot (-1) \\cdot 8 \\cdot \\left(\\dfrac{-1}{2}\\right)$\n\n$C=640 \\cdot \\left(\\dfrac{-1}{2}\\right)$\n\n$C=-320$\n\nVậy giá trị của $C$ tại $x=-1$, $y=2$, $z=\\dfrac{-1}{2}$ là $-320$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000841",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $2xy\\left(x+3y^2\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là nhân một đơn thức với một đa thức, nên nhân đơn thức đó **lần lượt với từng hạng tử** trong ngoặc rồi cộng các tích lại.\n\n**Bước 1.** Nhận ra biểu thức có dạng đơn thức nhân với tổng trong ngoặc, nên dùng tính chất phân phối của phép nhân đối với phép cộng.\n\n**Bước 2.** Nhân $2xy$ với từng hạng tử trong ngoặc: nhân hệ số với hệ số, và với mỗi biến thì cộng số mũ của hai thừa số.\n\n**Bước 3.** Viết các tích vừa tìm thành một tổng và kiểm tra hai hạng tử có phần biến khác nhau nên không thu gọn thêm được.\n\n**Chú ý:** biến viết không có số mũ thì số mũ là $1$, chẳng hạn $x$ nhân $x$ cho luỹ thừa bậc hai của $x$.\n\n**Phần 2. Trình bày**\n\n$2xy\\left(x+3y^2\\right)=2xy \\cdot x+2xy \\cdot 3y^2$\n\n$=2x^2y+6xy^3$",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000842",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-7x^2(3x-4y)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức $-7x^2$ với **từng hạng tử** trong ngoặc, giữ nguyên dấu của hạng tử và nhân cả dấu của hệ số $-7$.\n\n**Bước 1.** Nhận ra đây là đơn thức nhân với một hiệu, nên nhân đơn thức với từng hạng tử $3x$ và $-4y$ theo tính chất phân phối.\n\n**Bước 2.** Với mỗi tích, xét dấu trước: một thừa số âm nhân với số dương cho tích âm, hai thừa số âm nhân nhau cho tích dương.\n\n**Bước 3.** Nhân hệ số với hệ số, cộng số mũ của cùng một biến, rồi viết các tích thành tổng; hai hạng tử có phần biến khác nhau nên dừng ở đó.\n\n**Chú ý:** hạng tử thứ hai trong ngoặc mang dấu trừ, nên tích của nó với $-7x^2$ là một số hạng dương.\n\n**Phần 2. Trình bày**\n\n$-7x^2(3x-4y)=-7x^2 \\cdot 3x+\\left(-7x^2\\right) \\cdot (-4y)$\n\n$=-21x^3+28x^2y$",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000843",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(3x^2-4\\right)(x+3y)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai đa thức thì nhân **mỗi hạng tử của đa thức này với từng hạng tử của đa thức kia** rồi cộng lại, nên có $2 \\cdot 2=4$ tích.\n\n**Bước 1.** Nhận ra tích của hai đa thức có hai hạng tử, nên dùng quy tắc nhân đa thức với đa thức và viết rõ cả bốn tích.\n\n**Bước 2.** Lần lượt nhân $3x^2$ rồi nhân $-4$ với từng hạng tử của ngoặc thứ hai, nhớ đưa dấu của mỗi hạng tử vào tích.\n\n**Bước 3.** Cộng bốn tích lại và kiểm tra xem có hạng tử đồng dạng cần thu gọn hay không.\n\n**Chú ý:** hạng tử $-4$ nhân với $3y$ cho tích âm, đừng bỏ sót dấu trừ của $-4$ ở bước khai triển.\n\n**Phần 2. Trình bày**\n\n$\\left(3x^2-4\\right)(x+3y)=3x^2 \\cdot x+3x^2 \\cdot 3y+(-4) \\cdot x+(-4) \\cdot 3y$\n\n$=3x^3+9x^2y-4x-12y$",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000844",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $2x(1-x)-(2x-1)(x+1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có hai tích, ta **khai triển từng tích trước**, rồi mới trừ; dấu trừ đứng trước tích thứ hai phải đổi dấu **mọi** hạng tử của nó.\n\n**Bước 1.** Khai triển tích thứ nhất bằng cách nhân đơn thức $2x$ với từng hạng tử của $(1-x)$.\n\n**Bước 2.** Khai triển tích thứ hai bằng quy tắc nhân đa thức với đa thức và đặt kết quả trong ngoặc, vì phía trước nó có dấu trừ.\n\n**Bước 3.** Bỏ ngoặc ở tích thứ hai bằng cách đổi dấu tất cả các hạng tử bên trong, rồi nhóm các hạng tử đồng dạng và thu gọn.\n\n**Chú ý:** lỗi hay gặp là chỉ đổi dấu hạng tử đầu của tích thứ hai; hạng tử $-1$ trong tích đó sẽ trở thành số dương.\n\n**Phần 2. Trình bày**\n\n$2x(1-x)-(2x-1)(x+1)$\n\n$=2x-2x^2-\\left(2x^2+2x-x-1\\right)$\n\n$=2x-2x^2-2x^2-2x+x+1$\n\n$=\\left(-2x^2-2x^2\\right)+(2x-2x+x)+1$\n\n$=-4x^2+x+1$",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000845",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $x^2y(xy+1)-(xy-1)\\left(x^2y+1\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm đúng như bài trước: **khai triển riêng từng tích**, bỏ ngoặc có dấu trừ phía trước, rồi gom hạng tử đồng dạng — hai hạng tử bậc cao sẽ triệt tiêu nhau.\n\n**Bước 1.** Khai triển tích thứ nhất, đơn thức $x^2y$ nhân với từng hạng tử trong ngoặc, chú ý cộng đúng số mũ của $x$ và của $y$.\n\n**Bước 2.** Khai triển tích thứ hai theo quy tắc nhân đa thức với đa thức, viết đủ bốn tích và đặt trong ngoặc vì trước nó có dấu trừ.\n\n**Bước 3.** Bỏ ngoặc bằng cách đổi dấu mọi hạng tử, rồi nhóm các hạng tử có cùng phần biến để thu gọn.\n\n**Chú ý:** hạng tử đầu của hai tích có cùng phần biến nên đối nhau sau khi đổi dấu; hai hạng tử chứa $x^2y$ thì lại cộng lại với nhau.\n\n**Phần 2. Trình bày**\n\n$x^2y(xy+1)-(xy-1)\\left(x^2y+1\\right)$\n\n$=x^3y^2+x^2y-\\left(x^3y^2+xy-x^2y-1\\right)$\n\n$=x^3y^2+x^2y-x^3y^2-xy+x^2y+1$\n\n$=\\left(x^3y^2-x^3y^2\\right)+\\left(x^2y+x^2y\\right)-xy+1$\n\n$=2x^2y-xy+1$",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000846",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(4x^4-8x^2y^2+12x^5y\\right):\\left(-4x^2\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia đa thức cho đơn thức thì **chia từng hạng tử** của đa thức cho đơn thức đó rồi cộng các thương lại; phép chia thực hiện được vì mọi hạng tử đều chứa $x^2$.\n\n**Bước 1.** Kiểm tra điều kiện chia hết: đơn thức chia là $-4x^2$, mỗi hạng tử của đa thức bị chia đều chứa biến $x$ với số mũ không nhỏ hơn $2$.\n\n**Bước 2.** Viết tổng của ba thương, mỗi thương là một hạng tử bị chia cho $-4x^2$.\n\n**Bước 3.** Tính từng thương: chia hệ số cho hệ số (chú ý dấu), với mỗi biến thì lấy số mũ ở số bị chia trừ số mũ ở số chia.\n\n**Chú ý:** chia hai số cùng dấu cho thương dương, khác dấu cho thương âm; biến $y$ không có trong số chia nên giữ nguyên ở thương.\n\n**Phần 2. Trình bày**\n\n$\\left(4x^4-8x^2y^2+12x^5y\\right):\\left(-4x^2\\right)$\n\n$=4x^4:\\left(-4x^2\\right)+\\left(-8x^2y^2\\right):\\left(-4x^2\\right)+12x^5y:\\left(-4x^2\\right)$\n\n$=-x^2+2y^2-3x^3y$",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000858",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $x(x-7)-(x-2)(x+5)=0$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi khai triển cả hai tích, các hạng tử bậc hai triệt tiêu nhau, chỉ còn một đẳng thức bậc nhất theo $x$.\n\n**Bước 1.** Nhân đơn thức $x$ với từng hạng tử của $(x-7)$ và nhân đa thức $(x-2)$ với đa thức $(x+5)$ bằng cách nhân từng hạng tử với từng hạng tử.\n\n**Bước 2.** Bỏ ngoặc có dấu trừ đứng trước: đổi dấu tất cả hạng tử trong ngoặc, rồi nhóm và cộng các hạng tử đồng dạng.\n\n**Bước 3.** Đưa về dạng một số nhân với $x$ bằng một số, rồi chia hai vế cho hệ số của $x$.\n\n**Chú ý:** trong $(x-2)(x+5)$ có hai hạng tử chứa $x$ là $5x$ và $-2x$, phải cộng chúng lại trước khi bỏ ngoặc.\n\n**Phần 2. Trình bày**\n\n$x(x-7)-(x-2)(x+5)=0$\n\n$x^2-7x-(x^2+5x-2x-10)=0$\n\n$x^2-7x-x^2-5x+2x+10=0$\n\n$-10x+10=0$\n\n$-10x=-10$\n\n$x=(-10):(-10)$\n\n$x=1$\n\nVậy $x=1$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000859",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $(12x-5)(4x-1)+(3x-7)(1-16x)=81$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích đa thức cho hai hạng tử bậc hai đối nhau, nên sau khi khai triển và thu gọn chỉ còn dạng bậc nhất theo $x$.\n\n**Bước 1.** Khai triển $(12x-5)(4x-1)$: nhân từng hạng tử của ngoặc đầu với từng hạng tử của ngoặc sau, chú ý dấu của mỗi tích.\n\n**Bước 2.** Khai triển tương tự $(3x-7)(1-16x)$, cẩn thận với dấu khi nhân $3x$ và $-7$ với $-16x$.\n\n**Bước 3.** Cộng hai kết quả, nhóm các hạng tử đồng dạng theo bậc; hạng tử bậc hai sẽ mất đi.\n\n**Bước 4.** Chuyển số hạng tự do sang vế phải rồi chia hai vế cho hệ số của $x$.\n\n**Phần 2. Trình bày**\n\n$(12x-5)(4x-1)+(3x-7)(1-16x)=81$\n\n$(48x^2-12x-20x+5)+(3x-48x^2-7+112x)=81$\n\n$48x^2-12x-20x+5+3x-48x^2-7+112x=81$\n\n$(48x^2-48x^2)+(-12x-20x+3x+112x)+(5-7)=81$\n\n$83x-2=81$\n\n$83x=81+2$\n\n$83x=83$\n\n$x=83:83$\n\n$x=1$\n\nVậy $x=1$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000860",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $(2x+1)(x-3)-(3+x)(2x-1)=0$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích đa thức có cùng hạng tử bậc hai nên khi trừ nhau sẽ triệt tiêu, phần còn lại chỉ chứa $x$ ở bậc nhất.\n\n**Bước 1.** Khai triển $(2x+1)(x-3)$ bằng cách nhân từng hạng tử của ngoặc đầu với từng hạng tử của ngoặc sau.\n\n**Bước 2.** Khai triển $(3+x)(2x-1)$ tương tự, rồi bỏ ngoặc phía sau dấu trừ bằng cách đổi dấu mọi hạng tử.\n\n**Bước 3.** Nhóm các hạng tử đồng dạng; kiểm tra xem số hạng tự do còn lại hay mất đi.\n\n**Bước 4.** Từ đẳng thức chỉ còn một số hạng chứa $x$, chia hai vế cho hệ số của $x$.\n\n**Chú ý:** sau khi bỏ ngoặc có bốn hạng tử chứa $x$, phải cộng đủ cả bốn, đừng bỏ sót hạng tử $-x$ vừa đổi dấu.\n\n**Phần 2. Trình bày**\n\n$(2x+1)(x-3)-(3+x)(2x-1)=0$\n\n$(2x^2-6x+x-3)-(6x-3+2x^2-x)=0$\n\n$2x^2-6x+x-3-6x+3-2x^2+x=0$\n\n$-10x=0$\n\n$x=0:(-10)$\n\n$x=0$\n\nVậy $x=0$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000861",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $(3x-1)(2x+7)-(x+1)(6x-5)=16$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển hai tích đa thức, hạng tử $6x^2$ ở hai tích triệt tiêu khi trừ nhau và để lại một đẳng thức bậc nhất.\n\n**Bước 1.** Nhân từng hạng tử của $(3x-1)$ với từng hạng tử của $(2x+7)$ và ghi đủ bốn tích.\n\n**Bước 2.** Nhân từng hạng tử của $(x+1)$ với từng hạng tử của $(6x-5)$, rồi bỏ ngoặc có dấu trừ phía trước bằng cách đổi dấu tất cả hạng tử.\n\n**Bước 3.** Gom các hạng tử đồng dạng, đưa về dạng một số nhân với $x$ cộng một số hằng, rồi chuyển vế để tìm $x$.\n\n**Chú ý:** với $(x+1)(6x-5)$, hai hạng tử chứa $x$ là $-5x$ và $6x$ cộng lại thành một hạng tử, đừng bỏ sót.\n\n**Phần 2. Trình bày**\n\n$(3x-1)(2x+7)-(x+1)(6x-5)=16$\n\n$(6x^2+21x-2x-7)-(6x^2-5x+6x-5)=16$\n\n$6x^2+21x-2x-7-6x^2+5x-6x+5=16$\n\n$18x-2=16$\n\n$18x=16+2$\n\n$18x=18$\n\n$x=18:18$\n\n$x=1$\n\nVậy $x=1$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000862",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(3x-4)(x-2)=3x(x-9)-3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai vế đều có hạng tử $3x^2$; khai triển cả hai vế rồi chuyển vế thì $3x^2$ mất đi và còn một đẳng thức bậc nhất.\n\n**Bước 1.** Khai triển vế trái $(3x-4)(x-2)$ bằng cách nhân từng hạng tử với từng hạng tử.\n\n**Bước 2.** Khai triển vế phải: nhân $3x$ với từng hạng tử của $(x-9)$ rồi trừ $3$.\n\n**Bước 3.** Đưa tất cả về một vế (hoặc chuyển vế đổi dấu), bỏ ngoặc cẩn thận và gom các hạng tử đồng dạng.\n\n**Bước 4.** Giải đẳng thức bậc nhất còn lại; hệ số của $x$ không chia hết số hạng tự do nên đáp số là một phân số.\n\n**Phần 2. Trình bày**\n\n$(3x-4)(x-2)=3x(x-9)-3$\n\n$3x^2-6x-4x+8=3x^2-27x-3$\n\n$3x^2-10x+8-(3x^2-27x-3)=0$\n\n$3x^2-10x+8-3x^2+27x+3=0$\n\n$17x+11=0$\n\n$17x=-11$\n\n$x=-\\dfrac{11}{17}$\n\nVậy $x=-\\dfrac{11}{17}$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000863",
+  "loai": "tu_luan",
+  "de": "Một xe khách đi từ Quảng Ninh lên Hà Nội với vận tốc $(9x+15)$ km/h trong thời gian $(x-2)$ giờ.\na) Viết biểu thức đại số tính quãng đường Quảng Ninh – Hà Nội theo $x$.\nb) Tính quãng đường Quảng Ninh – Hà Nội khi $x=5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quãng đường bằng vận tốc nhân thời gian; vận tốc và thời gian đều là biểu thức theo $x$ nên quãng đường là tích của hai đa thức.\n\n**Bước 1.** Ý a: nhớ công thức quãng đường bằng vận tốc nhân thời gian, rồi thay hai biểu thức đề cho vào để viết thành một tích.\n\n**Bước 2.** Ý a: nhân đa thức với đa thức, tức nhân từng hạng tử của ngoặc đầu với từng hạng tử của ngoặc sau, rồi gom hạng tử đồng dạng.\n\n**Bước 3.** Ý b: thay $x=5$ vào biểu thức vừa lập rồi tính, ghi kèm đơn vị km.\n\n**Chú ý:** thời gian $x-2$ phải dương nên $x$ phải lớn hơn $2$; giá trị $x=5$ đề cho thoả điều kiện này.\n\nThử lại: tính giá trị theo dạng tích và theo dạng đã khai triển, hai kết quả phải bằng nhau.\n\n**Phần 2. Trình bày**\n\na) Quãng đường Quảng Ninh – Hà Nội (đơn vị km) là:\n\n$S=(9x+15)(x-2)$\n\n$S=9x \\cdot x-9x \\cdot 2+15 \\cdot x-15 \\cdot 2$\n\n$S=9x^2-18x+15x-30$\n\n$S=9x^2-3x-30$\n\nVậy biểu thức tính quãng đường là $9x^2-3x-30$ (km).\n\nb) Với $x=5$ thì:\n\n$S=(9 \\cdot 5+15)(5-2)$\n\n$S=60 \\cdot 3$\n\n$S=180$\n\nVậy khi $x=5$ thì quãng đường Quảng Ninh – Hà Nội là $180$ km.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000864",
+  "loai": "tu_luan",
+  "de": "Thầy An dự định mua $x$ quyển vở để trao thưởng cho những học sinh tiến bộ cuối năm học, mỗi quyển vở giá $y$ đồng. Nhưng khi đến cửa hàng thầy An thấy giá vở đã giảm $2000$ đồng mỗi quyển nên quyết định mua thêm $30$ quyển.\na) Tìm đa thức biểu thị số tiền thầy An phải trả cho cửa hàng.\nb) Em hãy cho biết bậc của đa thức vừa tìm được ở câu a.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền bằng số quyển thực mua nhân giá mới của mỗi quyển; cả hai thừa số đều là đa thức nên phải nhân đa thức với đa thức rồi thu gọn.\n\n**Bước 1.** Ý a: xác định số quyển thực mua, là số quyển dự định cộng thêm số quyển mua thêm.\n\n**Bước 2.** Ý a: xác định giá mới của mỗi quyển, là giá cũ trừ đi số tiền giảm; rồi viết số tiền phải trả bằng tích của hai biểu thức đó.\n\n**Bước 3.** Ý a: nhân từng hạng tử của ngoặc đầu với từng hạng tử của ngoặc sau, rồi thu gọn thành đa thức.\n\n**Bước 4.** Ý b: bậc của một hạng tử là tổng số mũ của các biến trong hạng tử đó; bậc của đa thức đã thu gọn là bậc cao nhất trong các hạng tử.\n\n**Chú ý:** trước khi tìm bậc phải chắc đa thức đã thu gọn, nghĩa là không còn hai hạng tử đồng dạng.\n\n**Phần 2. Trình bày**\n\na) Số quyển vở thầy An thực tế mua là $x+30$ (quyển).\n\nGiá mới của mỗi quyển vở là $y-2000$ (đồng).\n\nSố tiền thầy An phải trả cho cửa hàng là:\n\n$(x+30)(y-2000)$\n\n$=x \\cdot y+x \\cdot (-2000)+30 \\cdot y+30 \\cdot (-2000)$\n\n$=xy-2000x+30y-60000$\n\nVậy đa thức biểu thị số tiền thầy An phải trả là $xy-2000x+30y-60000$ (đồng).\n\nb) Đa thức $xy-2000x+30y-60000$ đã thu gọn vì bốn hạng tử không đồng dạng.\n\nHạng tử $xy$ có bậc là $1+1=2$.\n\nHạng tử $-2000x$ và $30y$ đều có bậc $1$; hạng tử $-60000$ có bậc $0$.\n\nBậc cao nhất trong các hạng tử là $2$.\n\nVậy đa thức vừa tìm có bậc là $2$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000865",
+  "loai": "tu_luan",
+  "de": "Bác Nam có một mảnh vườn hình chữ nhật. Bác chia mảnh vườn này ra làm hai khu đất hình chữ nhật: Khu thứ nhất dùng để trồng cỏ. Khu thứ hai dùng để trồng hoa. (Với các kích thước có trong hình vẽ).\na) Tính diện tích khu đất dùng để trồng cỏ theo $x,\\ y$.\nb) Tính diện tích đất dùng để trồng cỏ với $x=4$ và $y=4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khu cỏ là phần còn lại của mảnh vườn sau khi bớt khu hoa; hai khu cùng bề rộng $2x$ và nối nhau theo chiều dài, nên chiều dài khu cỏ bằng chiều dài cả vườn trừ chiều dài khu hoa.\n\n**Bước 1.** Ý a: đọc hình để biết đoạn nào mang kích thước nào: cạnh dài của cả vườn, cạnh ngắn của cả vườn, và cạnh dài của khu hoa; đoạn chia song song với cạnh ngắn.\n\n**Bước 2.** Ý a: suy ra khu cỏ có bề rộng bằng cạnh ngắn của vườn, còn chiều dài bằng chiều dài cả vườn trừ chiều dài khu hoa; viết và thu gọn hiệu này.\n\n**Bước 3.** Ý a: diện tích hình chữ nhật bằng chiều rộng nhân chiều dài, đây là phép nhân đơn thức với đa thức nên nhân với từng hạng tử.\n\n**Bước 4.** Ý b: thay $x=4$, $y=4$ vào biểu thức diện tích vừa tìm rồi tính, ghi đơn vị $\\text{m}^2$.\n\n**Chú ý:** hai khu không nối nhau theo chiều rộng nên không được lấy chiều rộng cả vườn trừ đi một số nào.\n\n**Phần 2. Trình bày**\n\na) Theo hình, khu trồng cỏ và khu trồng hoa là hai hình chữ nhật nối nhau theo chiều dài của mảnh vườn.\n\nChiều rộng khu trồng cỏ là $2x$ (m).\n\nChiều dài khu trồng cỏ là $(2y+12)-(y+1)=2y+12-y-1=y+11$ (m).\n\nDiện tích khu đất trồng cỏ là:\n\n$S=2x(y+11)$\n\n$S=2x \\cdot y+2x \\cdot 11$\n\n$S=2xy+22x$\n\nVậy diện tích khu đất trồng cỏ là $2xy+22x$ ($\\text{m}^2$).\n\nb) Với $x=4$ và $y=4$ thì:\n\n$S=2 \\cdot 4 \\cdot 4+22 \\cdot 4$\n\n$S=32+88$\n\n$S=120$\n\nVậy diện tích đất trồng cỏ là $120\\ \\text{m}^2$.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000866",
+  "loai": "tu_luan",
+  "de": "Giá của một cái bánh ngọt là $a$ (nghìn đồng), bạn Hà dự định mua $b$ cái bánh ngọt để tổ chức liên hoan. Nhân dịp kỷ niệm $70$ năm ngày Giải phóng Thủ Đô $10/10/2024$, chủ cửa hàng bánh đã giảm giá $2$ nghìn đồng một cái nên bạn Hà đã mua thêm $7$ cái nữa.\na) Viết đa thức biểu thị số tiền mà bạn Hà phải trả cho cửa hàng?\nb) Tính số tiền bạn Hà trả cửa hàng khi $a=12;\\ b=48$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền bằng số bánh thực mua nhân giá bán mới của mỗi cái; cả hai đều là biểu thức chứa chữ nên cần nhân đa thức với đa thức.\n\n**Bước 1.** Ý a: xác định số bánh thực tế mua, là số bánh dự định cộng thêm số bánh mua thêm.\n\n**Bước 2.** Ý a: xác định giá mới của mỗi cái bánh, là giá cũ trừ đi mức giảm; viết số tiền phải trả thành tích của hai biểu thức đó.\n\n**Bước 3.** Ý a: nhân từng hạng tử của ngoặc đầu với từng hạng tử của ngoặc sau rồi thu gọn thành đa thức.\n\n**Bước 4.** Ý b: thay $a=12$ và $b=48$ vào đa thức vừa lập, ghi đơn vị là nghìn đồng.\n\n**Chú ý:** mức giảm giá chỉ làm đổi giá một cái bánh, không làm đổi số lượng; số lượng chỉ đổi do bạn Hà mua thêm.\n\nThử lại: tính theo dạng tích $(a-2)(b+7)$ và theo dạng đã khai triển, hai kết quả phải bằng nhau.\n\n**Phần 2. Trình bày**\n\na) Số bánh bạn Hà thực tế mua là $b+7$ (cái).\n\nGiá mới của một cái bánh là $a-2$ (nghìn đồng).\n\nSố tiền bạn Hà phải trả cho cửa hàng là:\n\n$(a-2)(b+7)$\n\n$=a \\cdot b+a \\cdot 7-2 \\cdot b-2 \\cdot 7$\n\n$=ab+7a-2b-14$\n\nVậy đa thức biểu thị số tiền bạn Hà phải trả là $ab+7a-2b-14$ (nghìn đồng).\n\nb) Với $a=12$ và $b=48$ thì:\n\n$ab+7a-2b-14=12 \\cdot 48+7 \\cdot 12-2 \\cdot 48-14$\n\n$=576+84-96-14$\n\n$=550$\n\nVậy bạn Hà trả cho cửa hàng $550$ nghìn đồng.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000867",
+  "loai": "tu_luan",
+  "de": "Xác định dấu của $c$, biết rằng $2a^3bc$ trái dấu với $-3a^5b^3c^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai số trái dấu thì tích của chúng là một số âm, mà tích của hai đơn thức này nhân được thành một đơn thức có dấu dễ đọc.\n\n**Bước 1.** Hiểu \"trái dấu\" nghĩa là một biểu thức dương, một biểu thức âm, nên cả hai khác $0$ và các số $a,\\ b,\\ c$ đều khác $0$.\n\n**Bước 2.** Nhân hai đơn thức đã cho: nhân hệ số với hệ số, nhân các phần biến cùng tên bằng cách cộng số mũ.\n\n**Bước 3.** Vì hai đơn thức trái dấu nên tích vừa tìm phải âm; từ đó suy ra dấu của phần còn lại sau khi bỏ hệ số âm.\n\n**Bước 4.** Xét dấu từng thừa số: luỹ thừa số mũ chẵn của một số khác $0$ luôn dương, còn luỹ thừa số mũ lẻ cùng dấu với cơ số; dùng hai điều này để kết luận về dấu của $c$.\n\n**Chú ý:** phải nhớ $a,\\ b,\\ c\\neq 0$ ở Bước 1, vì có dấu để so sánh chỉ khi giá trị khác $0$; nhờ vậy $a^8>0$ và $b^4>0$ với mọi $a,\\ b$ thoả đề.\n\n**Phần 2. Trình bày**\n\nHai đơn thức trái dấu nên giá trị của chúng đều khác $0$, do đó $a\\neq 0$, $b\\neq 0$, $c\\neq 0$.\n\nTích của hai đơn thức là:\n\n$(2a^3bc) \\cdot (-3a^5b^3c^2)=\\left[2 \\cdot (-3)\\right](a^3 \\cdot a^5)(b \\cdot b^3)(c \\cdot c^2)$\n\n$=-6a^8b^4c^3$\n\nVì hai đơn thức trái dấu nên tích của chúng âm, tức là $-6a^8b^4c^3<0$.\n\nSuy ra $a^8b^4c^3>0$.\n\nVì $a\\neq 0$, $b\\neq 0$ nên $a^8>0$ và $b^4>0$ (luỹ thừa bậc chẵn của một số khác $0$).\n\nDo đó $c^3>0$.\n\nLuỹ thừa bậc lẻ của một số cùng dấu với số đó nên $c>0$.\n\nVậy $c$ là số dương.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000868",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng ba đơn thức $\\dfrac{-1}{4}x^3y^4;\\ \\dfrac{-4}{5}x^4y^3;\\ \\dfrac{1}{2}xy$ không thể cùng có giá trị âm.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nếu ba số đều âm thì tích của chúng âm; vậy chỉ cần chứng tỏ tích của ba đơn thức này không bao giờ âm.\n\n**Bước 1.** Chọn cách chứng minh phản chứng: giả sử tồn tại $x,\\ y$ để cả ba đơn thức cùng có giá trị âm, rồi tìm điều vô lí.\n\n**Bước 2.** Tìm một đại lượng mà dấu của nó luôn xác định dù $x,\\ y$ lấy giá trị nào: đó là tích của ba đơn thức, vì các số mũ cộng lại có thể thành số chẵn.\n\n**Bước 3.** Nhân ba đơn thức: nhân ba hệ số với nhau, nhân các phần biến cùng tên bằng cách cộng số mũ, rồi viết phần biến dưới dạng một luỹ thừa của $xy$.\n\n**Bước 4.** So sánh dấu của tích vừa tìm với dấu của tích ba số âm để chỉ ra mâu thuẫn và kết luận.\n\n**Chú ý:** luỹ thừa bậc chẵn của mọi số thực đều không âm, kể cả khi $x$ hoặc $y$ bằng $0$; còn tích ba số âm luôn âm.\n\n**Phần 2. Trình bày**\n\nĐặt $A=\\dfrac{-1}{4}x^3y^4$; $B=\\dfrac{-4}{5}x^4y^3$; $C=\\dfrac{1}{2}xy$.\n\nTa có:\n\n$A \\cdot B \\cdot C=\\left(\\dfrac{-1}{4} \\cdot \\dfrac{-4}{5} \\cdot \\dfrac{1}{2}\\right)(x^3y^4 \\cdot x^4y^3 \\cdot xy)$\n\n$=\\dfrac{1}{10}x^8y^8$\n\n$=\\dfrac{1}{10}(xy)^8$\n\nVì $(xy)^8$ là luỹ thừa bậc chẵn nên $(xy)^8\\ge 0$, do đó $A \\cdot B \\cdot C\\ge 0$.\n\nGiả sử có giá trị của $x,\\ y$ để cả ba đơn thức cùng âm, tức là $A<0$, $B<0$, $C<0$.\n\nKhi đó tích của ba số âm là một số âm, tức là $A \\cdot B \\cdot C<0$.\n\nĐiều này mâu thuẫn với $A \\cdot B \\cdot C\\ge 0$.\n\nVậy ba đơn thức đã cho không thể cùng có giá trị âm.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000872",
+  "loai": "tra_loi_ngan",
+  "de": "Cho đa thức $P(x)=x^3+ax^2+bx+c$, trong đó $a,\\ b,\\ c$ là hằng số. Biết $P(2)=0$ và $P(3)=0$. Tính $P(5)-P(0)$.",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba hằng số $a$, $b$, $c$ mà chỉ có hai điều kiện nên không tìm riêng từng số được, nhưng $P(5)-P(0)$ làm mất $c$ và chỉ còn phụ thuộc vào tổ hợp $5a+b$ — tổ hợp đó suy ra được từ hai điều kiện.\n\n**Bước 1.** Tính giá trị đa thức tại $x=2$ và $x=3$, rồi dùng $P(2)=0$, $P(3)=0$ để có hai đẳng thức chứa $a$, $b$, $c$.\n\n**Bước 2.** Quan sát thấy cả hai đẳng thức đều chứa $c$ với hệ số 1, nên lấy đẳng thức này trừ đẳng thức kia vế theo vế để $c$ biến mất, còn lại quan hệ giữa $a$ và $b$.\n\n**Bước 3.** Tính riêng $P(5)$ và $P(0)$ rồi lấy hiệu: hạng tử $c$ ở hai giá trị triệt tiêu nhau, kết quả chỉ còn $a$ và $b$.\n\n**Bước 4.** Đặt thừa số chung ở hai hạng tử chứa $a$, $b$ để xuất hiện đúng tổ hợp $5a+b$ ở bước 2, rồi thay giá trị đã biết vào.\n\n**Chú ý:** hai điều kiện không đủ để tìm riêng từng hằng số $a$, $b$, $c$, và cũng không cần tìm; $P(0)=c$ vì mọi hạng tử chứa $x$ đều bằng 0 khi $x=0$.\n\n**Phần 2. Trình bày**\n\nTa có:\n\n$P(2)=8+4a+2b+c$\n\n$P(3)=27+9a+3b+c$\n\nVì $P(2)=0$ nên $8+4a+2b+c=0$.\n\nVì $P(3)=0$ nên $27+9a+3b+c=0$.\n\nLấy đẳng thức thứ hai trừ đẳng thức thứ nhất, vế theo vế:\n\n$(27+9a+3b+c)-(8+4a+2b+c)=0$\n\n$27+9a+3b+c-8-4a-2b-c=0$\n\n$19+5a+b=0$\n\nSuy ra $5a+b=-19$.\n\nLại có:\n\n$P(5)=125+25a+5b+c$\n\n$P(0)=c$\n\nDo đó:\n\n$P(5)-P(0)=125+25a+5b+c-c$\n\n$=125+25a+5b$\n\n$=125+5(5a+b)$\n\n$=125+5 \\cdot (-19)$\n\n$=125-95$\n\n$=30$\n\nVậy $P(5)-P(0)=30$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000874",
+  "loai": "tu_luan",
+  "de": "Cho $a+b+c=0$. Chứng minh rằng $M=N=P$, với $M=a(a+b)(a+c);\\ N=b(b+c)(b+a);\\ P=c(c+a)(c+b)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ $a+b+c=0$, tổng của hai số bất kì bằng số đối của số còn lại; thay vào các ngoặc thì cả ba biểu thức $M$, $N$, $P$ rút về cùng một tích.\n\n**Bước 1.** Từ giả thiết $a+b+c=0$, chuyển vế để viết từng tổng hai số ($a+b$, $b+c$, $a+c$) theo số còn lại.\n\n**Bước 2.** Thay vào $M$: hai ngoặc trở thành $-c$ và $-b$; tích $(-c)(-b)$ có hai dấu trừ nên bằng $bc$, do đó $M$ chỉ còn tích ba chữ cái.\n\n**Bước 3.** Làm tương tự cho $N$ và $P$, chú ý các ngoặc viết theo thứ tự khác nhau, như $(b+a)$ chính là $(a+b)$ và $(c+b)$ chính là $(b+c)$.\n\n**Bước 4.** So sánh ba kết quả: nếu cả ba cùng bằng một biểu thức thì $M=N=P$ theo tính chất bắc cầu của đẳng thức.\n\n**Chú ý:** chỉ cần chứng minh mỗi biểu thức bằng cùng một tích; không cần nhân hết các ngoặc ra.\n\n**Phần 2. Trình bày**\n\nVì $a+b+c=0$ nên:\n\n$a+b=-c$\n\n$b+c=-a$\n\n$a+c=-b$\n\nTa có:\n\n$M=a(a+b)(a+c)=a \\cdot (-c) \\cdot (-b)=abc$\n\n$N=b(b+c)(b+a)=b \\cdot (-a) \\cdot (-c)=abc$\n\n$P=c(c+a)(c+b)=c \\cdot (-b) \\cdot (-a)=abc$\n\nDo đó $M=N=P\\ (=abc)$.\n\nVậy $M=N=P$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — tuyển tập đề cương (Trọng tâm ôn tập + Bài tập minh hoạ, tr. 30–34; không ghi tên trường)"
+ },
+ {
+  "ma_cau": "T108000000937",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đơn thức $2xy^2\\cdot\\dfrac{4}{3}x^2y^3\\cdot 6x$ là?",
+  "lua_chon": [
+   "$7$",
+   "$8$",
+   "$9$",
+   "$12$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn tìm bậc phải thu gọn đơn thức trước (mỗi biến chỉ xuất hiện một lần), rồi cộng số mũ của mọi biến.\n\n**Bước 1.** Nhận ra ba thừa số được nhân với nhau nên chưa phải đơn thức thu gọn, cần nhóm hệ số và nhóm từng biến.\n\n**Bước 2.** Nhân các hệ số với nhau, còn các luỹ thừa của cùng một biến thì cộng số mũ; nhớ biến không ghi số mũ là có số mũ 1.\n\n**Bước 3.** Cộng số mũ của $x$ và số mũ của $y$ trong đơn thức đã thu gọn để được bậc, không tính hệ số.\n\n**Chú ý:** bậc không phải là số mũ lớn nhất của một biến, cũng không phải tổng các hệ số.\n\n**Phần 2. Trình bày**\n\n$2xy^2 \\cdot \\dfrac{4}{3}x^2y^3 \\cdot 6x=\\left(2 \\cdot \\dfrac{4}{3} \\cdot 6\\right)(x \\cdot x^2 \\cdot x)(y^2 \\cdot y^3)$\n\n$=16x^4y^5$\n\nBậc của đơn thức là $4+5=9$ nên loại A, B, D.\n\nChọn C.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000938",
+  "loai": "trac_nghiem",
+  "de": "Tích của hai đơn thức $-7x^2yz$ và $\\dfrac{3}{7}xy^2z^3$ bằng:",
+  "lua_chon": [
+   "$3x^3y^3z^4$",
+   "$-3x^3y^3z^4$",
+   "$-3x^4y^3z^3$",
+   "$3x^3y^4z^3$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai đơn thức thì nhân phần hệ số với nhau, rồi nhân từng biến bằng cách cộng số mũ.\n\n**Bước 1.** Viết tích hai đơn thức và nhóm riêng phần hệ số, phần biến $x$, phần biến $y$, phần biến $z$.\n\n**Bước 2.** Nhân hai hệ số, chú ý dấu của tích: hai hệ số trái dấu thì tích mang dấu âm.\n\n**Bước 3.** Với mỗi biến, cộng số mũ ở hai đơn thức (biến không ghi số mũ có số mũ 1) rồi so từng phương án.\n\n**Phần 2. Trình bày**\n\n$\\left(-7x^2yz\\right)\\left(\\dfrac{3}{7}xy^2z^3\\right)=\\left(-7 \\cdot \\dfrac{3}{7}\\right)(x^2 \\cdot x)(y \\cdot y^2)(z \\cdot z^3)$\n\n$=-3x^3y^3z^4$\n\nPhương án A sai dấu; phương án C sai số mũ của $x$ và của $z$; phương án D sai số mũ của $y$ và của $z$, đồng thời sai dấu.\n\nChọn B.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000939",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $\\left(1{,}6x^2+1{,}7y^2+2xy\\right)-\\left(0{,}5x^2-0{,}3y^2-2xy\\right)$ có bậc là :",
+  "lua_chon": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$6$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn tìm bậc phải thu gọn đa thức trước, vì các hạng tử bậc cao có thể triệt tiêu.\n\n**Bước 1.** Bỏ dấu ngoặc, nhớ đổi dấu **tất cả** các hạng tử trong ngoặc đứng sau dấu trừ.\n\n**Bước 2.** Nhóm các hạng tử đồng dạng (cùng phần biến) rồi cộng trừ hệ số để thu gọn.\n\n**Bước 3.** Tính bậc của từng hạng tử còn lại bằng tổng số mũ các biến, lấy bậc lớn nhất làm bậc của đa thức.\n\n**Phần 2. Trình bày**\n\n$\\left(1{,}6x^2+1{,}7y^2+2xy\\right)-\\left(0{,}5x^2-0{,}3y^2-2xy\\right)$\n\n$=1{,}6x^2+1{,}7y^2+2xy-0{,}5x^2+0{,}3y^2+2xy$\n\n$=\\left(1{,}6x^2-0{,}5x^2\\right)+\\left(1{,}7y^2+0{,}3y^2\\right)+\\left(2xy+2xy\\right)$\n\n$=1{,}1x^2+2y^2+4xy$\n\nCác hạng tử $1{,}1x^2$, $2y^2$, $4xy$ đều có bậc $2$ nên đa thức có bậc $2$.\n\nĐa thức không có hạng tử nào bậc $3$, $4$ hay $6$ nên loại B, C, D.\n\nChọn A.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000940",
+  "loai": "trac_nghiem",
+  "de": "Thu gọn đa thức $\\left(-3x^2y-2xy^2+16\\right)+\\left(-2x^2y+5xy^2-10\\right)$ ta được",
+  "lua_chon": [
+   "$-x^2y-7xy^2+26$",
+   "$-5x^2y+3xy^2+6$",
+   "$5x^2y+3xy^2+6$",
+   "$5x^2y+3xy^2-6$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng hai đa thức là bỏ ngoặc (giữ nguyên dấu) rồi cộng hệ số của các hạng tử đồng dạng.\n\n**Bước 1.** Trước ngoặc là dấu cộng nên bỏ ngoặc và giữ nguyên dấu của mọi hạng tử.\n\n**Bước 2.** Nhóm ba loại hạng tử đồng dạng: loại chứa $x^2y$, loại chứa $xy^2$ và các số tự do.\n\n**Bước 3.** Cộng hệ số trong từng nhóm rồi đối chiếu kết quả với bốn phương án, chú ý cả dấu lẫn giá trị của hằng số.\n\n**Phần 2. Trình bày**\n\n$\\left(-3x^2y-2xy^2+16\\right)+\\left(-2x^2y+5xy^2-10\\right)$\n\n$=-3x^2y-2xy^2+16-2x^2y+5xy^2-10$\n\n$=\\left(-3x^2y-2x^2y\\right)+\\left(-2xy^2+5xy^2\\right)+\\left(16-10\\right)$\n\n$=-5x^2y+3xy^2+6$\n\nPhương án A có hệ số của $x^2y$, $xy^2$ và hằng số đều sai; phương án C sai dấu của hệ số $x^2y$; phương án D sai dấu cả hệ số $x^2y$ lẫn hạng tử hằng số.\n\nChọn B.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000941",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép nhân $-\\dfrac{3}{4}x(4x-8)$ là:",
+  "lua_chon": [
+   "$-3x^2+6x$",
+   "$-3x^2-6x$",
+   "$3x^2+6x$",
+   "$3x^2-6x$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức với đa thức là nhân đơn thức với từng hạng tử của đa thức, giữ đúng dấu của từng tích.\n\n**Bước 1.** Viết hệ số $-\\dfrac{3}{4}$ cùng biến $x$ thành một đơn thức rồi nhân với hạng tử thứ nhất trong ngoặc.\n\n**Bước 2.** Nhân tiếp đơn thức đó với hạng tử thứ hai trong ngoặc; hạng tử này mang dấu âm nên cần xét kĩ dấu của tích.\n\n**Bước 3.** Cộng hai tích lại rồi đối chiếu với các phương án về dấu của từng hạng tử.\n\n**Phần 2. Trình bày**\n\n$-\\dfrac{3}{4}x(4x-8)=-\\dfrac{3}{4}x \\cdot 4x-\\dfrac{3}{4}x \\cdot (-8)$\n\n$=-3x^2+6x$\n\nPhương án B sai dấu hạng tử $6x$ (tích hai số âm là số dương); phương án C sai dấu hạng tử $3x^2$ (số âm nhân số dương là số âm); phương án D sai dấu cả hai hạng tử.\n\nChọn A.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000942",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phép tính nhân $(2x-y)(x-y)$ ta được:",
+  "lua_chon": [
+   "$2x^2+3xy-y^2$",
+   "$2x^2+xy-y^2$",
+   "$2x^2-xy+y^2$",
+   "$2x^2-3xy+y^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đa thức với đa thức là nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia rồi thu gọn.\n\n**Bước 1.** Nhân hạng tử $2x$ của ngoặc thứ nhất với cả hai hạng tử của ngoặc thứ hai.\n\n**Bước 2.** Nhân hạng tử $-y$ của ngoặc thứ nhất với cả hai hạng tử của ngoặc thứ hai, cẩn thận với dấu của tích hai số âm.\n\n**Bước 3.** Cộng bốn tích, gom hai hạng tử đồng dạng chứa $xy$ rồi so với bốn phương án.\n\n**Phần 2. Trình bày**\n\n$(2x-y)(x-y)=2x \\cdot x+2x \\cdot (-y)+(-y) \\cdot x+(-y) \\cdot (-y)$\n\n$=2x^2-2xy-xy+y^2$\n\n$=2x^2-3xy+y^2$\n\nPhương án A, B, C có hệ số của $xy$ hoặc dấu của $y^2$ không đúng: hạng tử $(-y)(-y)=y^2$ phải dương và hệ số của $xy$ là $-2-1=-3$.\n\nChọn D.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000943",
+  "loai": "trac_nghiem",
+  "de": "Tính $\\left(\\dfrac{1}{3}x^3y^3+2x^2y^4\\right):\\left(xy^2\\right)$ ta được :",
+  "lua_chon": [
+   "$\\dfrac{1}{3}x^2y+2x^2y$",
+   "$\\dfrac{1}{2}x^2y+2xy$",
+   "$\\dfrac{1}{2}x^2y+xy^2$",
+   "$\\dfrac{1}{3}x^2y+2xy^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia đa thức cho đơn thức là chia từng hạng tử của đa thức cho đơn thức đó rồi cộng các thương lại.\n\n**Bước 1.** Viết phép chia thành tổng của hai phép chia, mỗi phép chia một hạng tử cho $xy^2$.\n\n**Bước 2.** Với mỗi hạng tử, chia hệ số cho hệ số (hệ số của $xy^2$ là 1) và chia từng biến bằng cách trừ số mũ.\n\n**Bước 3.** Cộng hai thương, rồi loại các phương án có hệ số hoặc số mũ khác với kết quả vừa tính.\n\n**Phần 2. Trình bày**\n\n$\\left(\\dfrac{1}{3}x^3y^3+2x^2y^4\\right):\\left(xy^2\\right)=\\dfrac{1}{3}x^3y^3:\\left(xy^2\\right)+2x^2y^4:\\left(xy^2\\right)$\n\n$=\\dfrac{1}{3}x^{3-1}y^{3-2}+2x^{2-1}y^{4-2}$\n\n$=\\dfrac{1}{3}x^2y+2xy^2$\n\nPhương án A sai ở hạng tử thứ hai ($2x^2y$ thay vì $2xy^2$); phương án B, C sai ngay hệ số $\\dfrac{1}{2}$ ở hạng tử thứ nhất (đúng phải là $\\dfrac{1}{3}$).\n\nChọn D.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000944",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không phải là đa thức bậc $4$?",
+  "lua_chon": [
+   "$2x^2yz$",
+   "$x^4-\\dfrac{3}{2}x^3y^2$",
+   "$x^2y+xyzt$",
+   "$x^4-2^5$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bậc của đa thức là bậc của hạng tử có bậc cao nhất; muốn biết một biểu thức có phải bậc 4 không, phải tính bậc từng hạng tử.\n\n**Bước 1.** Với mỗi phương án, tách biểu thức thành các hạng tử rồi tính bậc từng hạng tử bằng tổng số mũ các biến.\n\n**Bước 2.** Lấy bậc lớn nhất trong các hạng tử của mỗi phương án làm bậc của đa thức đó.\n\n**Bước 3.** Chọn phương án có bậc khác 4, vì đề hỏi biểu thức **không** phải là đa thức bậc 4.\n\n**Chú ý:** số như $2^5$ là hằng số nên có bậc $0$; một đơn thức cũng được coi là đa thức.\n\n**Phần 2. Trình bày**\n\nA. $2x^2yz$ có bậc $2+1+1=4$.\n\nB. $x^4$ có bậc $4$ nhưng $\\dfrac{3}{2}x^3y^2$ có bậc $3+2=5$ nên đa thức có bậc $5$.\n\nC. $x^2y$ có bậc $2+1=3$ và $xyzt$ có bậc $1+1+1+1=4$ nên đa thức có bậc $4$.\n\nD. $x^4$ có bậc $4$ và $2^5=32$ là hằng số nên đa thức có bậc $4$.\n\nNhư vậy A, C, D đều là đa thức bậc $4$, chỉ có B không phải.\n\nChọn B.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000948",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính $E=\\left(12x^4y^3+6x^2y^4-4x^3y\\right):(2xy)-\\left(2xy^2+3\\right)\\left(y+x^2\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia từng hạng tử của đa thức cho đơn thức $2xy$, nhân hai đa thức ở tích sau, rồi gộp các hạng tử đồng dạng.\n\n**Bước 1.** Chia đa thức cho đơn thức: lấy từng hạng tử của đa thức chia cho $2xy$, chia hệ số cho hệ số và chia từng luỹ thừa của cùng một biến cho nhau.\n\n**Bước 2.** Nhân đa thức $\\left(2xy^2+3\\right)$ với đa thức $\\left(y+x^2\\right)$ bằng cách nhân từng hạng tử của ngoặc này với từng hạng tử của ngoặc kia.\n\n**Bước 3.** Bỏ ngoặc của tích thứ hai: vì đứng sau dấu trừ nên phải đổi dấu mọi hạng tử trong ngoặc.\n\n**Bước 4.** Nhóm các hạng tử đồng dạng, tức là các hạng tử có cùng phần biến, rồi cộng trừ hệ số của chúng.\n\n**Chú ý:** $x^2$ và $x^3y^2$ có phần biến khác nhau nên không cộng với nhau được; chỉ gộp hai hạng tử khi phần biến giống hệt nhau.\n\n**Phần 2. Trình bày**\n\n$E=\\left(12x^4y^3+6x^2y^4-4x^3y\\right):(2xy)-\\left(2xy^2+3\\right)\\left(y+x^2\\right)$\n\n$=6x^3y^2+3xy^3-2x^2-\\left(2xy^2 \\cdot y+2xy^2 \\cdot x^2+3y+3x^2\\right)$\n\n$=6x^3y^2+3xy^3-2x^2-\\left(2xy^3+2x^3y^2+3y+3x^2\\right)$\n\n$=6x^3y^2+3xy^3-2x^2-2xy^3-2x^3y^2-3y-3x^2$\n\n$=\\left(6x^3y^2-2x^3y^2\\right)+\\left(3xy^3-2xy^3\\right)+\\left(-2x^2-3x^2\\right)-3y$\n\n$=4x^3y^2+xy^3-5x^2-3y$\n\nVậy $E=4x^3y^2+xy^3-5x^2-3y$.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000949",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị của biểu thức: $B=6x(2x-7)-(3x-5)(4x+7)$ tại $x=-2$.",
+  "dap_an": "121",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn biểu thức trước cho gọn, vì hai hạng tử bậc hai có hệ số đối nhau nên biến mất, rồi mới thay giá trị của $x$.\n\n**Bước 1.** Nhân đơn thức $6x$ với từng hạng tử của $(2x-7)$, và nhân từng hạng tử của $(3x-5)$ với từng hạng tử của $(4x+7)$.\n\n**Bước 2.** Bỏ ngoặc sau dấu trừ bằng cách đổi dấu mọi hạng tử, rồi nhóm các hạng tử đồng dạng để được một biểu thức bậc nhất theo $x$.\n\n**Bước 3.** Thay $x=-2$ vào biểu thức đã thu gọn, đặt số âm trong ngoặc để không nhầm dấu khi nhân.\n\n**Chú ý:** nếu thay số trước khi thu gọn thì phải tính cả hai tích với số âm, rất dễ sai dấu; thu gọn trước ngắn và an toàn hơn.\n\n**Phần 2. Trình bày**\n\n$B=6x(2x-7)-(3x-5)(4x+7)$\n\n$=12x^2-42x-\\left(12x^2+21x-20x-35\\right)$\n\n$=12x^2-42x-12x^2-21x+20x+35$\n\n$=\\left(12x^2-12x^2\\right)+(-42x-21x+20x)+35$\n\n$=-43x+35$\n\nVới $x=-2$ thì $B=-43 \\cdot (-2)+35=86+35=121$.\n\nVậy giá trị của $B$ tại $x=-2$ là $121$.",
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000982",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật ở bên trong vườn người ta đào 1 cái ao cũng là hình chữ nhật có kích thước như hình dưới, phần đất còn lại dùng để trồng rau (phần tô đậm).\na) Viết biểu thức tính diện tích phần đất trồng rau.\nb) Tính diện tích phần đất trồng rau biết $x=5$ (m) và $y=3$ (m).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần đất trồng rau là phần của mảnh vườn còn lại sau khi bỏ ao đi, nên diện tích của nó bằng diện tích mảnh vườn trừ diện tích ao.\n\n**Bước 1.** Ý a: đọc kích thước trên hình rồi viết diện tích mảnh vườn và diện tích ao, mỗi diện tích bằng chiều dài nhân chiều rộng của hình chữ nhật tương ứng.\n\n**Bước 2.** Ý a: lập hiệu hai diện tích, nhân đơn thức với đa thức để bỏ ngoặc và đổi dấu cả ngoặc đứng sau dấu trừ.\n\n**Bước 3.** Ý a: thu gọn các hạng tử đồng dạng để được biểu thức diện tích gọn nhất, sắp theo bậc của $x$ cho dễ đọc.\n\n**Bước 4.** Ý b: thay $x=5$, $y=3$ vào biểu thức đã thu gọn ở ý a, tính từng hạng tử rồi cộng lại, nhớ ghi đơn vị diện tích là mét vuông.\n\n**Chú ý:** khi thay số, luỹ thừa của $x$ và $y$ phải tính trước phép nhân; nếu muốn kiểm tra, tính thử kích thước thật của mảnh vườn và của ao rồi trừ hai diện tích.\n\n**Phần 2. Trình bày**\n\na) Diện tích mảnh vườn là:\n\n$5y(2x+3y)=10xy+15y^2$\n\nDiện tích ao là:\n\n$x(x+y)=x^2+xy$\n\nDiện tích phần đất trồng rau là:\n\n$S=\\left(10xy+15y^2\\right)-\\left(x^2+xy\\right)$\n\n$S=10xy+15y^2-x^2-xy$\n\n$S=-x^2+9xy+15y^2$\n\nVậy biểu thức tính diện tích phần đất trồng rau là $-x^2+9xy+15y^2$ (đơn vị $\\text{m}^2$).\n\nb) Thay $x=5$, $y=3$ vào biểu thức ở ý a ta được:\n\n$S=-5^2+9 \\cdot 5 \\cdot 3+15 \\cdot 3^2$\n\n$S=-25+135+135$\n\n$S=245$\n\nVậy diện tích phần đất trồng rau là $245\\ \\text{m}^2$.",
+  "co_hinh": true,
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000983",
+  "loai": "tu_luan",
+  "de": "Tại một công trình xây dựng, người ta dùng ba loại tấm kính chống nắng $A$, $B$ và $C$ với kích thước như Hình 1 (tính bằng m). Giá tiền các tấm kính được tính theo diện tích với đơn giá $a$ (đồng/$\\text{m}^2$). Tại đây có hai lần nhập vật liệu như bảng sau:\n$\\begin{array}{|c|c|c|c|}\\hline \\text{Số tấm mỗi loại} & A & B & C \\\\ \\hline \\text{Lần 1} & 2 & 4 & 5 \\\\ \\hline \\text{Lần 2} & 4 & 3 & 6 \\\\ \\hline \\end{array}$\nLập đa thức tính tổng số tiền mua tất cả các loại kính của cả 2 lần.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền bằng đơn giá nhân diện tích, nên cần tính diện tích từng loại tấm kính, nhân với số tấm của từng lần rồi cộng lại và nhân với đơn giá $a$.\n\n**Bước 1.** Đọc kích thước ba loại tấm trên Hình 1 và tính diện tích mỗi tấm bằng chiều dài nhân chiều rộng.\n\n**Bước 2.** Dựa vào bảng, viết đa thức diện tích của tất cả các tấm trong lần 1 và trong lần 2, mỗi hạng tử là số tấm nhân diện tích một tấm.\n\n**Bước 3.** Cộng hai đa thức diện tích của hai lần, gom các hạng tử đồng dạng cùng phần biến để được tổng diện tích gọn nhất.\n\n**Bước 4.** Nhân tổng diện tích với đơn giá $a$ bằng cách nhân đơn thức với đa thức, rồi kết luận đa thức tính tổng số tiền.\n\n**Chú ý:** đơn giá $a$ tính trên mỗi mét vuông nên chỉ nhân $a$ vào sau khi đã có tổng diện tích; ba hạng tử $x^2$, $x$ và $xy$ không đồng dạng nên không cộng gộp với nhau.\n\n**Phần 2. Trình bày**\n\nTheo Hình 1, diện tích mỗi tấm kính là:\n\nTấm $A$: $x \\cdot x=x^2$ ($\\text{m}^2$).\n\nTấm $B$: $x \\cdot 1=x$ ($\\text{m}^2$).\n\nTấm $C$: $x \\cdot y=xy$ ($\\text{m}^2$).\n\nTổng diện tích kính của lần 1 là:\n\n$2x^2+4x+5xy$ ($\\text{m}^2$)\n\nTổng diện tích kính của lần 2 là:\n\n$4x^2+3x+6xy$ ($\\text{m}^2$)\n\nTổng diện tích kính của cả hai lần là:\n\n$\\left(2x^2+4x+5xy\\right)+\\left(4x^2+3x+6xy\\right)$\n\n$=(2x^2+4x^2)+(4x+3x)+(5xy+6xy)$\n\n$=6x^2+7x+11xy$ ($\\text{m}^2$)\n\nTổng số tiền mua kính của cả hai lần là:\n\n$a\\left(6x^2+7x+11xy\\right)=6ax^2+7ax+11axy$ (đồng)\n\nVậy đa thức tính tổng số tiền mua tất cả các loại kính của cả 2 lần là $6ax^2+7ax+11axy$ (đồng).",
+  "co_hinh": true,
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ }
+]

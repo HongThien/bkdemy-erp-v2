@@ -1,0 +1,20 @@
+[
+ {"ma_cau": "T1080000002934", "dang_bai_id": "NDB03836", "chac": "cao", "ly_do": "Ý a lập bảng từ biểu đồ tranh, các ý sau tính; không vẽ ⇒ lập bảng (C #1)."},
+ {"ma_cau": "T1080000002947", "dang_bai_id": "NDB03832", "chac": "cao", "ly_do": "Hỏi dữ liệu định lượng trong bảng — phân loại định tính / định lượng."},
+ {"ma_cau": "T1080000002948", "dang_bai_id": "NDB03833", "chac": "cao", "ly_do": "Chỉ ra số liệu vượt sĩ số lớp — số liệu không hợp lí."},
+ {"ma_cau": "T1080000002950", "dang_bai_id": "NDB03836", "chac": "cao", "ly_do": "Đọc quạt tròn, ý b lập bảng khối lượng, không vẽ ⇒ lập bảng (C #1)."},
+ {"ma_cau": "T1080000002965", "dang_bai_id": "NDB03833", "chac": "cao", "ly_do": "Doanh thu vượt mức tối đa theo điều kiện giá xe — số liệu không hợp lí."},
+ {"ma_cau": "T1080000002966", "dang_bai_id": "NDB03835", "chac": "cao", "ly_do": "Đọc biểu đồ cột tìm giá trị lớn nhất."},
+ {"ma_cau": "T1080000002967", "dang_bai_id": "NDB03835", "chac": "cao", "ly_do": "Đọc biểu đồ cột rồi tính tổng."},
+ {"ma_cau": "T1080000002970", "dang_bai_id": "NDB03835", "chac": "cao", "ly_do": "Đọc quạt tròn, tính phần trăm còn thiếu từ tổng 100%."},
+ {"ma_cau": "T1080000002972", "dang_bai_id": "NDB03836", "chac": "cao", "ly_do": "Ý a lập bảng từ biểu đồ đoạn thẳng, các ý sau tính; không vẽ (C #1)."},
+ {"ma_cau": "T1080000003048", "dang_bai_id": "NDB03835", "chac": "cao", "ly_do": "Đọc một giá trị trên biểu đồ cột."},
+ {"ma_cau": "T1080000003049", "dang_bai_id": "NDB03835", "chac": "cao", "ly_do": "Đọc biểu đồ đoạn thẳng kép, kiểm tra khẳng định đúng."},
+ {"ma_cau": "T1080000003051", "dang_bai_id": "NDB03835", "chac": "cao", "ly_do": "Chọn biểu đồ rồi nhận xét xu thế ⇒ đọc–nhận xét thắng (C #1)."},
+ {"ma_cau": "T1080000003052", "dang_bai_id": "NDB03836", "chac": "cao", "ly_do": "Ý a lập bảng từ biểu đồ cột, ý sau đọc–kiểm nhận định; không vẽ."},
+ {"ma_cau": "T1080000003053", "dang_bai_id": "NDB03835", "chac": "cao", "ly_do": "Đọc biểu đồ cột kép: tổng, lớn nhất/nhỏ nhất, xu thế; không lập bảng, không vẽ."},
+ {"ma_cau": "T1080000003054", "dang_bai_id": "NDB03836", "chac": "cao", "ly_do": "Từ quạt tròn đổi % ra số thật lập bảng, ý b tính; không vẽ."},
+ {"ma_cau": "T1080000003058", "dang_bai_id": "NDB03834", "chac": "cao", "ly_do": "Chọn biểu đồ cho tỉ lệ các phần của tổng, chỉ chọn không vẽ."},
+ {"ma_cau": "T1080000003059", "dang_bai_id": "NDB03835", "chac": "cao", "ly_do": "Đọc % trên biểu đồ, tính tỉ số gấp bao nhiêu lần."},
+ {"ma_cau": "T1080000003060", "dang_bai_id": "NDB03833", "chac": "cao", "ly_do": "Tìm kho ghi nhầm: tổng xuất và tồn khác 50 tấn — số liệu vô lí từ biểu đồ."}
+]

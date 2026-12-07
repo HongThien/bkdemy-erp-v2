@@ -1,0 +1,4867 @@
+[
+ {
+  "ma_cau": "T109000000014",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) qua hai điểm tìm a,b dựa C#2 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000020",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) ba đường đồng quy dựa C#2 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000022",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "(c) khai triển hết ra tam thức phụ thuộc C#1 chưa chốt.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T109000000051",
+  "dang_bai_id": "NDB00709",
+  "chac": "vua",
+  "ly_do": "(c) hệ thức thoả điều kiện, có mẫu m²-4; dựa C#5 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000052",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: PT bậc nhất chứa tham số m, tìm m để nghiệm dương",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000059",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "Tổng tiền chia đều, số người đổi làm mỗi phần đổi; dạng có ⚠ nên tối đa vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001023",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng, đưa các căn về cùng √(x+2) rồi gộp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000001035",
+  "dang_bai_id": "NDB01212",
+  "chac": "vua",
+  "ly_do": "(c) HCN nội tiếp tam giác đều cho sẵn, dựa C#7 chưa chốt; bài lượng giác, không đồng dạng",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000001039",
+  "dang_bai_id": "NDB00817",
+  "chac": "vua",
+  "ly_do": "(c) bài rút gọn không ý Câu C dựa C#1 chưa chốt; tử quy đồng bậc hai theo √x",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000001041",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình chứa căn dạng tổng bình phương bằng 0",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000001063",
+  "dang_bai_id": "NDB01205",
+  "chac": "vua",
+  "ly_do": "[(c) sổ NCD00165: dòng B có chữ đề xuất (C#1–C#10 chưa chốt)] Chi phí máy + giám sát theo giờ, 200n+51200/n, điểm rơi nguyên",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000001064",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt nhân tử chung (x-6) giữa hai hạng tử",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001065",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, các mẫu là nhị thức và tích có sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001066",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, giải cộng đại số",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001067",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT có phân thức tử đa thức, khử mẫu 10",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001068",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] tổng số xe và tổng tấn hàng, sức chở xe hàng",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001069",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Hiệu hai bình phương, chuyển vế đặt nhân tử chung (3x+1)",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001070",
+  "dang_bai_id": "NDB00824",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Dưới căn x²−6x+9=(x−3)² ⇒ |x−3|=3",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000001071",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT hai vế bậc nhất gọn sẵn, chuyển vế rồi chia số âm",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001072",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) bài rút gọn nhiều ý dựa C#1 chưa chốt; ý cuối P<3/5, x nguyên lớn nhất",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000001073",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] làm chung 18 ngày, I 6 ngày + II 8 ngày được 40%",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001074",
+  "dang_bai_id": "NDB00731",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ca nô biết vận tốc dòng nước, một ẩn, hiệu thời gian xuôi ngược",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001075",
+  "dang_bai_id": "NDB01210",
+  "chac": "vua",
+  "ly_do": "[(c) sổ NCD00165: dòng B có chữ đề xuất (C#1–C#10 chưa chốt)] Hộp đáy vuông thể tích cố định, diện tích mạ nhỏ nhất x²+16/x",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000001076",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Biểu thức số: đưa thừa số ra ngoài, khai căn thương mẫu chính phương",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000001077",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 12",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001078",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu (2x-1),(x+2) có sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001079",
+  "dang_bai_id": "NDB00499",
+  "chac": "vua",
+  "ly_do": "(c) bài rút gọn nhiều ý dựa C#1 chưa chốt; ý cuối P=1/3",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000001080",
+  "dang_bai_id": "NDB00736",
+  "chac": "vua",
+  "ly_do": "(c) hơn kém 5 + một lần đổi kích thước, dựa C#15",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001081",
+  "dang_bai_id": "NDB01210",
+  "chac": "vua",
+  "ly_do": "[(c) sổ NCD00165: dòng B có chữ đề xuất (C#1–C#10 chưa chốt)] Bể không nắp thể tích 400, dài gấp 4 rộng, diện tích xây nhỏ nhất",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000001137",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "Bất phương trình đối xứng theo nghiệm, không phải hệ thức; (c) C#2 chưa chốt.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000001175",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00159 (làm chung rồi nghỉ + A nhanh hơn B 6 giờ, một ẩn, NDB00733)",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001179",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "Thêm 5 xe, mỗi xe chở ít hơn; dạng có ⚠ nên tối đa vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001525",
+  "dang_bai_id": "NDB00719",
+  "chac": "vua",
+  "ly_do": "(c) số hai chữ số đổi chỗ, dựa C#12 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001577",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "VAT hai loại: tổng + % khác nhau, có thể 00715 hoặc 00718",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001587",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, giải thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001588",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ hệ số thập phân, giải thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001591",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] cụm (x+2y),(2x-4y) không ở mẫu, ngoặc",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001592",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt 1/x, 1/y",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001593",
+  "dang_bai_id": "NDB00706",
+  "chac": "vua",
+  "ly_do": "(c) ẩn phụ là căn, dựa C#4 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001594",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt 1/(x-3), 1/(y+1)",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001595",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "mẫu chứa căn √x-7, có thể 00706",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001596",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt 1/(2x+y), 1/(x-y)",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001597",
+  "dang_bai_id": "NDB00706",
+  "chac": "vua",
+  "ly_do": "ẩn phụ t=(x-1)² không có dạng sát; gần 00706",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001599",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] tháng sau vượt 15%, 10% so với tháng đầu, tổng đã biết",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001600",
+  "dang_bai_id": "NDB00719",
+  "chac": "vua",
+  "ly_do": "(c) hai kịch bản nếu A làm.. B làm.., C#12",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001603",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "VAT 10%,8% và 9%: có thể 00715 hoặc 00718",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001604",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "(c) hai xe cùng đi A→B dựa C#6 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001605",
+  "dang_bai_id": "NDB00711",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: hai ẩn vận tốc; có thể giải một ẩn NCD00159] hai xe ngược chiều gặp nhau",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000001757",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "(c) $A^2=25$ dựa C#1 chưa chốt; có thể sang NCD00159.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000001760",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] A²=B² với B chứa x, chuyển vế phân tích",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000001897",
+  "dang_bai_id": "NDB00503",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#10 chưa chốt; ý cuối M²<25/4",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000001900",
+  "dang_bai_id": "NDB00832",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; ý cuối GTNN của C=1−2/(√x+1)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000001905",
+  "dang_bai_id": "NDB00834",
+  "chac": "vua",
+  "ly_do": "8 ý rải nhiều dạng khác nhau, ý h tham số m không có dạng; ý g Cô-si",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002021",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, giải thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002022",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ thập phân, giải cộng",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002023",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ hệ số đối nhau, cộng",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002024",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] phá ngoặc thu gọn về ax+by=c",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002025",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] ngoặc, phải khai triển thu gọn",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002026",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] tích khai triển, xy triệt tiêu",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002027",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt 1/(x-2), 1/(y+1)",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002028",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt 1/(x-1), 1/(y+3)",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002029",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "ẩn phụ 1/(x-2) và y+3, chỉ một phân thức",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002030",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích hai nhân tử bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002031",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Chuyển vế, đặt nhân tử chung x-3 ở hai vế",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002032",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] A²-B²=0 với A,B chứa x",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002033",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x²-2x, dựa C#3 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002034",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu x, x-7, x(x-7) có sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002035",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT bậc nhất gọn sẵn, chỉ chuyển vế",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002036",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT hai vế bậc nhất gọn sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002037",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Phải khai triển ngoặc rồi về bậc nhất",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002038",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển, x² khử nhau",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002039",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 12",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002040",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 6",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002041",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT ba phân thức, khử mẫu 12",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002042",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT ba phân thức, khử mẫu 12",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002043",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] tổng và hiệu hai số trực tiếp",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002044",
+  "dang_bai_id": "NDB00720",
+  "chac": "vua",
+  "ly_do": "quan hệ hai cạnh + đổi kích thước giữ chu vi, không khớp rõ",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002045",
+  "dang_bai_id": "NDB00736",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chu vi cho sẵn + một lần đổi kích thước đổi diện tích",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002046",
+  "dang_bai_id": "NDB04114",
+  "chac": "vua",
+  "ly_do": "Đường chéo hình chữ nhật, Pythagore; dạng có ⚠ nên tối đa vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002047",
+  "dang_bai_id": "NDB04113",
+  "chac": "vua",
+  "ly_do": "Hình biết diện tích, đổi cạnh thành hình vuông; dạng ⚠ nên tối đa vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002048",
+  "dang_bai_id": "NDB00710",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vận tốc + thời gian dự định hai kịch bản",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002049",
+  "dang_bai_id": "NDB00712",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] xuôi ngược hai lần, hai ẩn",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002050",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] làm chung 2 ngày; A 4 ngày rồi B 1 ngày",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002051",
+  "dang_bai_id": "NDB00714",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] làm chung 8 ngày rồi A rời, B tăng năng suất",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002052",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vượt kế hoạch 15%, 12%, tổng kế hoạch",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002053",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vượt mức 10%, 20% so kế hoạch",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002054",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "tổng thí sinh + tỉ lệ trúng tuyển khác nhau; không phải tăng giảm",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002055",
+  "dang_bai_id": "NDB00717",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hai khoản trái phiếu lãi 7% và 6%, tổng vốn, tổng lãi",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002056",
+  "dang_bai_id": "NDB00717",
+  "chac": "vua",
+  "ly_do": "vốn kinh doanh lãi 15%,20%, không phải gửi/đầu tư tài chính",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002057",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "3√(1/3) phải khử mẫu căn; ranh giới 00480/00482 qua C#2 chưa chốt",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002058",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Có phân thức mẫu √5+√3 phải trục căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002059",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Nhân phân phối √2 vào từng căn, khai căn tích, không trục",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002060",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài rồi cộng trừ số hạng cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002061",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn 3/(√3−√2) cộng √A²; dạng sau thắng 00482",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002062",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài rồi cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002063",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(19+8√3) viết thành (4+√3)²; dạng sau thắng so với √A²",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002064",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn 5/(1+√2) và rút gọn phân thức mẫu chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002065",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt nhân tử chung tử–mẫu và trục căn 1/(√5−2)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002066",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; ý cuối B/A>5/4, x nguyên",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002067",
+  "dang_bai_id": "NDB00506",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#6 chưa chốt; P=3−3/(√x+1) tử chứa căn, x nguyên",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002068",
+  "dang_bai_id": "NDB00503",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#10 chưa chốt; ý cuối |P|>P",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002069",
+  "dang_bai_id": "NDB00936",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Tiền hạn chế, đã mua sẵn bút, tìm số vở tối đa",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002070",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] giải hệ hệ nguyên rồi tính biểu thức",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002071",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng √(2x−3)=3, bình phương hai vế",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002072",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "(a) biểu thức chữ x chứ không phải biểu thức số, đưa thừa số ra ngoài",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002073",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa 2 vào trong căn √2024 rồi phá ngoặc dạng hiệu hai bình phương",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002076",
+  "dang_bai_id": "NDB00816",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#5 chưa chốt; tử quy đồng 2√x bậc nhất theo √x",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002077",
+  "dang_bai_id": "NDB00506",
+  "chac": "vua",
+  "ly_do": "(c) C#6 chưa chốt; x nguyên dương, P=2−4/(√x+2) tử chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002078",
+  "dang_bai_id": "NDB00499",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] A=k với k số: khử mẫu ra (√x−1)²=0, lọc ĐKXĐ",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002079",
+  "dang_bai_id": "NDB00736",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chu vi 50 + giảm rộng, diện tích giảm 45",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002080",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "Chia đều tiền, số người đổi; dạng có ⚠ nên tối đa vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002081",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "Tiền cố định, giá đổi số lượng đổi (đề xuất của dạng); ⚠ nên vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002082",
+  "dang_bai_id": "NDB00712",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] xuôi ngược hai tình huống, hai ẩn, ẩn ở mẫu",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002083",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài rồi cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002084",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài rồi cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002085",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài rồi cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002086",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "Khai căn thương √(25/6) phải khử mẫu căn; ranh giới 00480/00482 qua C#2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002087",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Phá ngoặc nhân √6, khai căn tích",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002088",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "√4,5 và √(1/2) phải khử mẫu căn; ranh giới 00480/00482 qua C#2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002089",
+  "dang_bai_id": "NDB00481",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đúng ví dụ sổ: √(1−√5)² ⇒ |...|, xét dấu",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002090",
+  "dang_bai_id": "NDB00481",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(√3−√2)² ⇒ |...|, xét dấu",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002091",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] 6−4√2 và 22−12√2 viết thành bình phương (dạng m±2√n)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002092",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đúng ví dụ sổ: 17−12√2 và 9+4√2 thành bình phương",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002093",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "(c) cặp liên hợp 11±6√2 (k chẵn) dựa C#3 chưa chốt, có thể 00485",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002094",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "(c) cặp liên hợp 29±12√5 (k chẵn) dựa C#3 chưa chốt, có thể 00485",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002095",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Phân thức mẫu 5±√5 quy đồng, trục căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002096",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt nhân tử chung tử–mẫu và trục căn 2√2/(√2+1)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002097",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn hai phân thức mẫu √7±√3",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002098",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn 53/(9−2√7)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002099",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn ba phân thức mẫu chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002100",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(4±2√3) thành bình phương rồi trục căn; dạng sau thắng 00483",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002101",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng, đưa các căn về √(2x+1) rồi gộp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002102",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng, đưa các căn về √(x−2) rồi gộp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002103",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng, đưa các căn về √(x−1) rồi gộp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002104",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình phân thức chứa √x, nhân chéo đưa về bậc nhất theo √x",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002105",
+  "dang_bai_id": "NDB00824",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] 9x²−6x+1=(3x−1)² ⇒ |3x−1|=2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002106",
+  "dang_bai_id": "NDB00824",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đúng ví dụ sổ: hai căn bình phương đúng ⇒ |A|=|B|",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002107",
+  "dang_bai_id": "NDB00824",
+  "chac": "vua",
+  "ly_do": "(a) phải đặt ẩn phụ mới thấy bình phương đúng, có thể là dạng thiếu",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002108",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình √A=B (B chứa x), bình phương, đối chiếu điều kiện",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002109",
+  "dang_bai_id": "NDB00506",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#6 chưa chốt; M=1−1/√a, a nguyên, tử chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002110",
+  "dang_bai_id": "NDB00510",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#7 chưa chốt; A+B=2−5/(√x+3), x thực",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002111",
+  "dang_bai_id": "NDB01013",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; ý cuối GTLN của P=3/(√x+3) tử hằng",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002112",
+  "dang_bai_id": "NDB00504",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#9 chưa chốt; ý cuối so sánh P với 1/2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002113",
+  "dang_bai_id": "NDB00832",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; ý cuối GTNN của P=1−3/(√x+1)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002114",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình bậc hai hai ẩn, không cực trị; gần NCD00158)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002115",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình bậc hai hai ẩn, không cực trị; gần NCD00158)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002116",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình hai ẩn, không cực trị; gần NCD00158)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002117",
+  "dang_bai_id": "NDB00831",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: cực trị biểu thức √x; hoặc NCD00192] D=1+1/(√x+3), hỏi GTLN hoặc GTNN nếu có, đúng mẫu sổ",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002118",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị biểu thức một biến chứa căn (đặt ẩn phụ t=√, hoàn thành bình phương)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002119",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị biểu thức một biến chứa căn (bình phương để mất căn)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002120",
+  "dang_bai_id": "NDB00834",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: cực trị biểu thức √x; hoặc NCD00192] Đúng mẫu sổ: tử bậc lớn hơn mẫu, tách t−2+9/(t+1)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002121",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị tổng hai căn một biến (bình phương, chặn tích dưới căn)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002122",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị biểu thức một biến chứa căn ở mẫu (chặn căn theo miền)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002123",
+  "dang_bai_id": "NDB00833",
+  "chac": "vua",
+  "ly_do": "Hỏi cả GTLN và GTNN, tử mẫu cùng bậc hai; không rõ 00831 hay 00833",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002124",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình hai căn dùng liên hợp / đánh giá",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002125",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình căn đưa về tổng các bình phương bằng 0",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002126",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình hai căn đặt ẩn phụ, bình phương bậc bốn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002127",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (giải phương trình chứa căn bằng tổng bình phương)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002128",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "(c) rào đủ 4 cạnh, dây 400 m, dựa C#5 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002129",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu x-2, x-1 có sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002130",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; ý cuối M<1/2 với x nguyên",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002131",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00159 (cùng quãng đường, hai thời gian cho sẵn, một ẩn)",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002132",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "[(c) sổ NCD00165: dòng B có chữ đề xuất (C#1–C#10 chưa chốt)] Phần chữ 384 cm² có lề, diện tích trang nhỏ nhất, k+ax+b/x",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002133",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, giải thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002134",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ số x bằng nhau, trừ",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002135",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, nhân rồi trừ",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002136",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "hệ ba phương trình hai ẩn có ngoặc, cần kiểm tra",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002137",
+  "dang_bai_id": "NDB00706",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt ẩn phụ |x|",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002138",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt 1/x, 1/y",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002139",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đã là tích, x²-4 là HĐT nhìn thấy ngay",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002140",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "Đã là tích nhưng x³+1 phải phân tích, có thể 00726",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002141",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Bậc 3, nhóm hạng tử đặt nhân tử chung",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002142",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT bậc hai gọn sẵn, tách hạng tử đưa về tích.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002143",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Bậc 3, x³-8 và (x-2)(2x+1) đặt chung x-2",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002144",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "Đặt chung 3x-2 có đổi dấu, hoặc cụm lặp 00724",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002145",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x²-4, dựa C#3 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002146",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu tích có sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002147",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x²-5x, dựa C#3 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002148",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 5",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002149",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 8",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002150",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 6",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002151",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 12",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002152",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển ngoặc rồi về bậc nhất",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002153",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển tích, x² khử nhau",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002154",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển HĐT, x³ khử nhau về bậc nhất",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002155",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển HĐT, x² khử nhau",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002156",
+  "dang_bai_id": "NDB00714",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] làm chung 2 giờ rồi tổ hai rời, tổ một làm nốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002157",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hai vòi chung 1h20; vòi 1 10 phút + vòi 2 12 phút",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002158",
+  "dang_bai_id": "NDB00717",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đầu tư hai khoản, lãi 8%, 7,5%, tổng gốc+lãi",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002159",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] giá niêm yết, giảm 40%, 25%, tổng đã biết",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002160",
+  "dang_bai_id": "NDB00710",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vận tốc + thời gian dự định hai kịch bản",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002161",
+  "dang_bai_id": "NDB04116",
+  "chac": "vua",
+  "ly_do": "Hai số tự nhiên liên tiếp, tích hơn tổng; dạng ⚠ nên vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002162",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Kế hoạch, thực tế nhiều hơn mỗi giờ, xong sớm 1 giờ",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002163",
+  "dang_bai_id": "NDB04113",
+  "chac": "vua",
+  "ly_do": "Đổi hai cạnh, diện tích bằng nửa; dạng ⚠ nên vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002164",
+  "dang_bai_id": "NDB00711",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: hai ẩn vận tốc; có thể giải một ẩn NCD00159] hai xe ngược chiều gặp nhau",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002165",
+  "dang_bai_id": "NDB00718",
+  "chac": "vua",
+  "ly_do": "(c) vé hai loại, C#10 chưa chốt vs 01338",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002166",
+  "dang_bai_id": "NDB00939",
+  "chac": "vua",
+  "ly_do": "(c) gửi tiết kiệm ít nhất, ranh giới với 01635 dựa C#4",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002167",
+  "dang_bai_id": "NDB00937",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Giới hạn trọng tải xe, đổi tấn kg",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002168",
+  "dang_bai_id": "NDB00481",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài cộng √(√2−1)² ⇒ |...|; dạng sau thắng",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002169",
+  "dang_bai_id": "NDB00481",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(3+√7)² ⇒ |...| rồi nhân (√7−3)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002170",
+  "dang_bai_id": "NDB00481",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(1−√5)² ⇒ |...|; √55/√11 gộp gọn không trục",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002171",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt nhân tử chung tử–mẫu rút gọn phân thức mẫu chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002172",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt nhân tử chung tử rồi rút với mẫu 1−√2, 1−√3",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002173",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt nhân tử chung và trục căn 2/(√3−1)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002174",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: rút gọn biểu thức chứa căn bậc ba",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002175",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn ba phân thức mẫu chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002176",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng, đưa các căn về √(3x) rồi gộp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002177",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng, đưa các căn về √(y−5) rồi gộp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002178",
+  "dang_bai_id": "NDB00824",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(3−x)²=|3−x|, dạng |A|=B xét trường hợp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002179",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình √A=√B (A, B chứa x), bình phương hai vế",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002180",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình √A=B (B chứa x), bình phương, đối chiếu điều kiện",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002181",
+  "dang_bai_id": "NDB00824",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Hai căn bình phương đúng ⇒ |3x−2|=|x|",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002182",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình chứa căn bậc ba",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002183",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình chứa căn bậc ba",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002184",
+  "dang_bai_id": "NDB00510",
+  "chac": "vua",
+  "ly_do": "3 ý Câu C rải dạng (Q²=2Q, BĐT, so sánh, nguyên); ý d Q=1−9/(√x+4)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002185",
+  "dang_bai_id": "NDB00503",
+  "chac": "vua",
+  "ly_do": "Nhiều ý Câu C rải dạng; ý cuối |P|=−P kèm x nguyên tố",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002186",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002187",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002188",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đã là tích, x²+2025 vô nghiệm",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002189",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đã là tích, x²-9 là HĐT nhìn thấy ngay",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002190",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt nhân tử chung x-6 giữa hai hạng tử",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002191",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] A²-B²=0 với A,B chứa x",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002192",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "Đặt chung x-5 hoặc khai triển x² khử nhau (00721)",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002193",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] x²-9 phân tích, đặt chung x+3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002194",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu x, x+5 có sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002195",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu tích có sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002196",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x²-9, dựa C#3 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002197",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) mẫu 16-x² cần đổi dấu/phân tích, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002198",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x³+1, dựa C#3 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002199",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x²-4, dựa C#3 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002200",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu 9x²-1, dựa C#3 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002201",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu 50-2x², 6x+30, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002202",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, rút thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002203",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ thập phân giải cộng, ra vô số nghiệm",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002204",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên giải cộng, vô số nghiệm",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002205",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "(c) hệ số phân số, C#3 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002206",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] phá ngoặc thu gọn rồi cộng",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002207",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài, chia cho √6, cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002208",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(7−4√3) thành bình phương, kèm trục căn; dạng sau thắng 00483",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002209",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt nhân tử chung tử–mẫu rút gọn phân thức mẫu chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002210",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; ý cuối A/B≥−2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002211",
+  "dang_bai_id": "NDB00508",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; ý cuối giá trị nguyên nhỏ nhất của A=2−13/(√x+3)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002212",
+  "dang_bai_id": "NDB00510",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#7 chưa chốt; Q=2−4/(√x+2), x thực",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002213",
+  "dang_bai_id": "NDB00503",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#10 chưa chốt; ý cuối |P|=P",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002214",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Cùng quãng AB, đổi vận tốc giữa chừng, đến đúng dự định",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002215",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "hơn kém + quan hệ hai lần; hình chữ nhật không đổi kích thước",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002216",
+  "dang_bai_id": "NDB00710",
+  "chac": "vua",
+  "ly_do": "Hai ẩn, hai kịch bản đi/về nhưng ra bậc hai; không chắc 00710 hay chuyển động khác.",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002217",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] năm nay vượt 15%, 12% so năm ngoái",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002218",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] giá niêm yết giảm 40%, 25%",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002219",
+  "dang_bai_id": "NDB00702",
+  "chac": "vua",
+  "ly_do": "tìm mọi nghiệm nguyên 4x+7y=23, không dạng khớp rõ",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002220",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình bậc hai hai ẩn, không cực trị; gần NCD00158)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002221",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình hai ẩn, không cực trị; gần NCD00158)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002222",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình hai ẩn, không cực trị; gần NCD00158)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002223",
+  "dang_bai_id": "NDB01396",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Lệnh chứng minh, bất đẳng thức có biến ở mẫu (Nesbitt), không căn, không trị tuyệt đối",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002224",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị ba biến, phân thức có căn ở mẫu (ba biến đối xứng vòng)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002225",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị đối xứng hai biến với điều kiện bậc hai a²+b²=4 (mục D), P phân thức",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002226",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình chứa căn x²−x, đưa về √A=B rồi bình phương bậc bốn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002227",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình chứa căn đặt ẩn phụ t=√(6x−x²)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002228",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] A²=B² với B chứa x",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002229",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt chung x-2 sau đổi dấu, x²-4 là HĐT",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002230",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) mẫu 4-x² phân tích đổi dấu, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002231",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng, đưa các căn về √(2x+1) rồi gộp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002232",
+  "dang_bai_id": "NDB00824",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] x²+6x+9=(x+3)² ⇒ |x+3|=3",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002233",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình √A=√B (A, B chứa x), bình phương hai vế",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002234",
+  "dang_bai_id": "NDB00824",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] 9x²+6x+1=(3x+1)² ⇒ |3x+1|=số; dạng sau thắng so với 00483",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002235",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Phải khai triển ngoặc rồi về bậc nhất",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002236",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển, 4x² khử nhau",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002237",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức, khử mẫu 6",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002238",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT bốn phân thức, khử mẫu 30",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002239",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, nhân rồi cộng",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002240",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] tích khai triển, xy triệt tiêu",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002241",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "hệ số vô tỉ căn, không khớp rõ hệ nguyên/thập phân",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002242",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "(c) hệ số phân số, C#3 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002243",
+  "dang_bai_id": "NDB00706",
+  "chac": "vua",
+  "ly_do": "(c) phân thức trộn căn, C#4 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002244",
+  "dang_bai_id": "NDB00706",
+  "chac": "vua",
+  "ly_do": "(c) ẩn phụ là căn, C#4 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002245",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài rồi cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002246",
+  "dang_bai_id": "NDB00481",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đúng ví dụ sổ: 3√5−√(1−√5)²",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002247",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn 2/(√3−1), khai triển HĐT",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002248",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn hai phân thức mẫu √7−2, 4+√7",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002249",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn 1/(√2−1), rút gọn thêm √A²; dạng sau thắng",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002250",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: rút gọn biểu thức chứa căn bậc ba",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002251",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; ý cuối P≤6, x nguyên",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002252",
+  "dang_bai_id": "NDB00504",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#9 chưa chốt; so sánh P với P²; đề in sai ĐK x≠9",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002253",
+  "dang_bai_id": "NDB00503",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#10 chưa chốt; ý cuối M²<1/4",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002254",
+  "dang_bai_id": "NDB00510",
+  "chac": "vua",
+  "ly_do": "7 ý rải nhiều dạng; ý cuối P nguyên, P=2−1/(√x+1)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002255",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] số HS giỏi/tiên tiến, tổng và số vở, không phải giá tiền",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002256",
+  "dang_bai_id": "NDB00719",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] tăng/bớt 10 công nhân thì sớm/muộn, hai kịch bản",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002257",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "Thêm dãy và thêm ghế mỗi dãy, tổng đổi; ⚠ và gần 00716 nên vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002258",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "giá niêm yết + mua thêm 1 quạt, lẫn 00715 / 00718",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002259",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "Chia đều tiền, số người đổi; dạng ⚠ nên vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002260",
+  "dang_bai_id": "NDB00733",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Biết thời gian chảy chung và hiệu thời gian riêng",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002261",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Cùng quãng AB, đổi vận tốc giữa chừng, đến muộn 18 phút",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002262",
+  "dang_bai_id": "NDB00939",
+  "chac": "vua",
+  "ly_do": "(c) gửi tiết kiệm ít nhất, ranh giới với 01635 dựa C#4",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002263",
+  "dang_bai_id": "NDB00936",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Lợi nhuận = doanh thu trừ chi phí cố định, so mục tiêu",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002264",
+  "dang_bai_id": "NDB00936",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Lợi nhuận = doanh thu trừ chi phí, so mục tiêu",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002265",
+  "dang_bai_id": "NDB00938",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đúng cộng sai trừ, có điểm sẵn, đạt ngưỡng",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002266",
+  "dang_bai_id": "NDB01382",
+  "chac": "vua",
+  "ly_do": "Gần 01382 (px²+q/x, hiệu có bình phương) nhưng thêm hạng tử bậc nhất −5x; sổ không nói",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002267",
+  "dang_bai_id": "NDB01396",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Lệnh chứng minh, biến x,y>0 ở mẫu; xét hiệu quy đồng, tử bình phương",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002268",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, cộng đại số",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002269",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ số x bằng nhau, trừ",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002270",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] cụm (x+2y),(2x-4y) không ở mẫu, ngoặc",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002271",
+  "dang_bai_id": "NDB00706",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt ẩn phụ |x|",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002272",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ thập phân giải cộng/thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002273",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "(c) hệ số phân số, C#3 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002274",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt 1/x, 1/y",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002275",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "mẫu chứa căn √x-7, có thể 00706",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002276",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT bậc nhất gọn sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002277",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Phải khai triển ngoặc",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002278",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển HĐT, x² khử nhau",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002279",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức, khử mẫu 12",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002280",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 6",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002281",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT ba phân thức, khử mẫu 21",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002282",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đã là tích, x²-4 là HĐT nhìn thấy ngay",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002283",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] x²-25 phân tích, đặt chung x+5 hai vế",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002284",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Bậc 3, nhóm hạng tử đặt nhân tử chung",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002285",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt chung 2x+5 giữa hai hạng tử",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002286",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x²-5x, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002287",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu 4x²-9, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002288",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng √(x+9)=3, bình phương hai vế",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002289",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng, đưa các căn về √(x−1) rồi gộp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002290",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai căn tích √15·√33·√55",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002291",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài rồi cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002292",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài, chia cho √3",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002293",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "√(4/3) phải khử mẫu căn; ranh giới 00480/00482 qua C#2 chưa chốt",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002294",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "√(8/3), √(50/3) phải khử mẫu căn; ranh giới 00480/00482 qua C#2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002295",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "(c) cặp liên hợp 5±2√6 dựa C#3 chưa chốt",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002296",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] 7+4√3, 21−8√5 thành bình phương, kèm √A²; dạng sau thắng",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002297",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn hai phân thức mẫu √5−2, √5+1",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002298",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt nhân tử chung và trục căn các phân thức mẫu chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002299",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(13−4√3) thành bình phương, kèm trục căn; dạng sau thắng 00483",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000230",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: kiểm tra một giá trị có là nghiệm của BPT (thay số)",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002300",
+  "dang_bai_id": "NDB00503",
+  "chac": "vua",
+  "ly_do": "Nhiều ý Câu C rải dạng; ý cuối |P|=−P kèm x nguyên tố",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002301",
+  "dang_bai_id": "NDB00499",
+  "chac": "vua",
+  "ly_do": "12 ý rải nhiều dạng; ý cuối √A=1/3 quy về A=k",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002302",
+  "dang_bai_id": "NDB00510",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#7 chưa chốt; P=3−15/(√x+5), x thực",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002303",
+  "dang_bai_id": "NDB00506",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#6 chưa chốt; x nguyên, P=x/(√x−1) tử chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002304",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "(c) hai xe cùng đi A→B dựa C#6 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002305",
+  "dang_bai_id": "NDB00711",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hai xe ngược chiều khởi hành cùng lúc gặp nhau",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002306",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: hình chữ nhật biết chu vi và tỉ lệ cạnh (bậc nhất)",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002307",
+  "dang_bai_id": "NDB00720",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hai lần đổi kích thước, không cho chu vi",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002308",
+  "dang_bai_id": "NDB00714",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] làm chung 4 giờ rồi tổ I rời",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002309",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vượt mức 20%, 15% so kế hoạch",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002310",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] tăng giá 11%, 10%, tổng giá hai lần",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002311",
+  "dang_bai_id": "NDB00719",
+  "chac": "vua",
+  "ly_do": "(c) số hai chữ số đổi chỗ, C#12 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002312",
+  "dang_bai_id": "NDB00716",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] xếp bàn: thừa người / thừa bàn, hai cách xếp",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002313",
+  "dang_bai_id": "NDB00939",
+  "chac": "vua",
+  "ly_do": "(c) gửi tiết kiệm lãi ít nhất, ranh giới với 01635 dựa C#4",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002314",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "(c) tăng giá bội 10 nghìn, số lần phải nguyên, dựa C#3 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002315",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài rồi cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002316",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài rồi cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002317",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn 5/(1+√2) và rút gọn mẫu √7−√3",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002318",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn hai phân thức mẫu √2+1, 3+√2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002319",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(9−4√5) thành bình phương (dạng m±2√n)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002320",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(19+8√3) thành bình phương, kèm √A²; dạng sau thắng",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002321",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng √(−2x+1)=3, bình phương hai vế",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002322",
+  "dang_bai_id": "NDB00824",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] x²−2x+1=(x−1)² ⇒ |x−1|=3",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002323",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình chứa căn bậc ba",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002324",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT cho thẳng, đưa các căn về √(x−2) rồi gộp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002325",
+  "dang_bai_id": "NDB00506",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#6 chưa chốt; ý cuối x nguyên, P=1−4/(√x+2) tử chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002326",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; ý cuối A·B<1",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002327",
+  "dang_bai_id": "NDB00718",
+  "chac": "vua",
+  "ly_do": "(c) mua vở bút giảm giá, ẩn đơn giá, C#10/C#11",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002328",
+  "dang_bai_id": "NDB00718",
+  "chac": "vua",
+  "ly_do": "(c) 1500 vở hai giá, C#10 chưa chốt vs 01338",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002329",
+  "dang_bai_id": "NDB00718",
+  "chac": "vua",
+  "ly_do": "(c) vé hai loại hai lần mua, C#10 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002330",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] giá niêm yết giảm 15%, 18%, tổng đã biết",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002331",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "(c) ẩn là x% tăng giá chứ không phải số lần; dựa C#3",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002332",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích ba nhân tử bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002333",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích có lũy thừa bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002334",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt chung 2x-1 giữa hai hạng tử",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002335",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Nhóm: -6x-10 = -2(3x+5), đặt chung",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002336",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] 4x-4=4(x-1), đặt chung x-1",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002337",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Chuyển vế, đặt chung 3x+1 hai vế",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002338",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đổi dấu 7-6x, đặt nhân tử chung 6x-7",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002339",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] x²-1 phân tích, đặt chung x-1",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002340",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu x và 2 là đơn thức",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002341",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu x+5 là nhị thức",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002342",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu x-3 là nhị thức",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002343",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, cùng mẫu 2x-3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002344",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, hai nhị thức",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002345",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu x(x-1) có sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002346",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x²-4, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002347",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x²-4x, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002348",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x³+1, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002349",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT bậc nhất gọn sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002350",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT hệ số thập phân, gọn sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002351",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT gọn sẵn, hệ số phân số",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002352",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 5",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002353",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT hai phân thức tử đa thức, khử mẫu 15",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002354",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, nhân mẫu chung 22",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002355",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT có ngoặc và phân thức, khử mẫu 12",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002356",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Phải khai triển ngoặc",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002357",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Phải khai triển ngoặc",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002358",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Phải khai triển ngoặc",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002359",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển HĐT, x³ khử nhau về bậc nhất",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002360",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển HĐT, x² khử nhau",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002361",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển HĐT, x² khử nhau",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002362",
+  "dang_bai_id": "NDB00717",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hai khoản đầu tư lãi 6%, 8%, tổng lãi",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002363",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chung 1h30; vòi I 15 phút + vòi II 20 phút",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002364",
+  "dang_bai_id": "NDB00736",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chu vi 64 + tăng hai kích thước, diện tích tăng",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002365",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài rồi cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002366",
+  "dang_bai_id": "NDB00481",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Hai căn √A² ⇒ |...|, xét dấu",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002367",
+  "dang_bai_id": "NDB00481",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(√5−1)² ⇒ |...| rồi nhân liên hợp",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002368",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(6−2√5) thành bình phương (dạng m±2√n)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002369",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] 6−2√5, 9−4√5 thành bình phương",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002370",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Hai phân thức mẫu chứa căn liên hợp, quy đồng rút gọn mẫu",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002371",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt: rút gọn phân thức mẫu căn trộn √(A²)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002372",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn mẫu 8/(√5+1) và rút gọn phân thức mẫu chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002373",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] √(bậc nhất)=3, bình phương hai vế",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002374",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Gộp các căn cùng √(15x) thành k√A=m",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002375",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình √A=B với A bậc hai không là bình phương",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002376",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài về cùng √(3x), gộp hệ số",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002377",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình hai căn khác nhau, so sánh đánh giá vô nghiệm",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002378",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài về cùng √(x+2)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002379",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài về cùng √(x-2)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002380",
+  "dang_bai_id": "NDB00504",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: bài nhiều ý, ý cuối chứng minh S≤3/2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002381",
+  "dang_bai_id": "NDB00503",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý cuối |P|+P=0",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002382",
+  "dang_bai_id": "NDB00503",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý cuối |P|=P, B≠0 phải loại x=4",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002383",
+  "dang_bai_id": "NDB00506",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#6 chưa chốt: x nguyên, M tử chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002384",
+  "dang_bai_id": "NDB00741",
+  "chac": "vua",
+  "ly_do": "Bốn ý rải 00486/00741/00487; chọn dạng sau 00741",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002385",
+  "dang_bai_id": "NDB00502",
+  "chac": "vua",
+  "ly_do": "Năm ý rải 00499/00500/00501/00502; ý cuối A≤biểu thức chứa x",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002386",
+  "dang_bai_id": "NDB00504",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Chứng minh A<2 với mọi x thoả ĐK, không tìm x",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002387",
+  "dang_bai_id": "NDB00832",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] GTNN của A=2-6/(√x+1), dạng a-k/A",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002388",
+  "dang_bai_id": "NDB00831",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] GTLN của B=2+3/(√x+1), dạng a+k/B",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002389",
+  "dang_bai_id": "NDB00506",
+  "chac": "vua",
+  "ly_do": "(c) C#6 chưa chốt: x tự nhiên, A=2-6/(√x+1) tử chứa căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002390",
+  "dang_bai_id": "NDB00936",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Tiền hạn chế, đã mua gạo, tìm số thùng mì tối đa",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002391",
+  "dang_bai_id": "NDB00938",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Điểm trung bình có hệ số, tìm điểm tối thiểu môn còn lại",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002392",
+  "dang_bai_id": "NDB00938",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Vào rổ cộng, ra ngoài trừ, đạt ngưỡng điểm",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002393",
+  "dang_bai_id": "NDB00939",
+  "chac": "vua",
+  "ly_do": "Tiết kiệm theo ngày (00939) hoặc tiền cố định cộng đơn giá (00936)",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002394",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002395",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002396",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002397",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002398",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích có lũy thừa bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002399",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Chuyển vế, đặt chung 4x-1 hai vế",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002400",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT bậc hai gọn sẵn, tách hạng tử đưa về tích.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002401",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu đơn thức x, 2x",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002402",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu nhị thức 4x-3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002403",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu đơn thức 8x, 2x, x²",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002404",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, cùng mẫu x-2",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002405",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, hai nhị thức",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002406",
+  "dang_bai_id": "NDB00723",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Ẩn ở mẫu, mẫu x(x+1) có sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002407",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x²-3x, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002408",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) đổi dấu mẫu 4x-x², dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002409",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu x²-4, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002410",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT bậc nhất gọn sẵn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002411",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT bậc nhất gọn sẵn, đổi chiều",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002412",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Phải khai triển ngoặc",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002413",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Phải khai triển ngoặc",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002414",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển, x² khử nhau",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002415",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển, x² khử nhau, kết quả vô nghiệm",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002416",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển, x² khử nhau",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002417",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai triển HĐT, x² khử nhau",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002418",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức, khử mẫu 6",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002419",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT ba phân thức tử đa thức, khử mẫu 6",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002420",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, giải thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002421",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, giải thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002422",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, giải thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002423",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, giải thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002424",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt 1/x, 1/y",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002425",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt 1/x, 1/y",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002426",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "có xy, phải chia xy rồi đặt ẩn phụ; biến đổi thêm",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002427",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] đặt 1/(2x-y), 1/(x+y)",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002428",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "ẩn phụ x/(x+1), y/(y-3), không phải dạng 1/A",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002429",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) qua hai điểm tìm a,b dựa C#2 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002430",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) qua hai điểm tìm a,b dựa C#2 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002431",
+  "dang_bai_id": "NDB00719",
+  "chac": "vua",
+  "ly_do": "(c) thêm chữ số 0, chia có dư; C#12 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002432",
+  "dang_bai_id": "NDB00710",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vận tốc + thời gian dự định hai kịch bản",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002433",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hai vòi chung 1h20; vòi 1 10 phút + vòi 2 12 phút",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002434",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vượt kế hoạch 18%, 21% so kế hoạch",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002435",
+  "dang_bai_id": "NDB00712",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] xuôi ngược, hai ẩn, vận tốc dòng nước",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002436",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài, cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002437",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "Biểu thức chữ √(a²+3), sổ 00480 chỉ nói biểu thức số",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002438",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "√(1/5) cần khử mẫu 5/√5; nghi 00480 hay 00482",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002439",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "√(1/2), √4,5 cần khử mẫu; nghi 00480 hay 00482",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002440",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài, cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002441",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Số thập phân, đưa thừa số ra ngoài rồi cộng",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002442",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Hai phân thức mẫu √5±√3, quy đồng rút gọn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002443",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Dưới căn 4-2√3 viết thành bình phương rồi rút gọn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002444",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] 127±48√7 hệ số chẵn, thành bình phương (8±3√7)²",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002445",
+  "dang_bai_id": "NDB00483",
+  "chac": "vua",
+  "ly_do": "Rút gọn phân thức trong căn rồi (4+2√3)/4; trộn 00482",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002446",
+  "dang_bai_id": "NDB00499",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: bài ba ý, ý cuối A=2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002447",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "Ý b A dương là 00501; ý c GTLN của √x-x chưa có dạng",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002448",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý cuối A<1",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002491",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Kế hoạch/thực tế mỗi giờ nhiều hơn, xong sớm 1 giờ",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002494",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT bậc hai gọn sẵn giải bằng Δ.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002496",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "(c) phải khai triển, chuyển vế phụ thuộc C#1 chưa chốt.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002498",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "(c)(f) bảng ghép nhóm cho sẵn, ý 2 xác suất cổ điển thuộc NCD00163; C#1/C#4 chưa chốt.",
+  "cd": "NCD00162"
+ },
+ {
+  "ma_cau": "T1090000002500",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Cùng quãng, đổi vận tốc giữa chừng có nghỉ, đến đúng giờ",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002502",
+  "dang_bai_id": "NDB03701",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Dãy thô giá trị rời, lập bảng tần số rồi tính tần số tương đối.",
+  "cd": "NCD00162"
+ },
+ {
+  "ma_cau": "T1090000002503",
+  "dang_bai_id": "NDB00504",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#9 chưa chốt: ý cuối so sánh M với 2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002504",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Cùng quãng, bị chặn rồi tăng vận tốc, đến đúng hạn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002507",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: gập tấm chữ nhật thành lăng trụ tam giác, thể tích lớn nhất (bậc ba)",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002508",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý cuối P≥1",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002509",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Kế hoạch/thực tế mỗi ngày nhiều hơn, xong sớm 2 ngày",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002512",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "(c) tam giác diện tích cố định trong hình vuông, dựa C#6",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002513",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "(c) bảng ghép nhóm cho sẵn, đề nói lập bảng; dựa C#2 chưa chốt.",
+  "cd": "NCD00162"
+ },
+ {
+  "ma_cau": "T1090000002516",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] giá niêm yết giảm 20%, 10%, tổng đã biết",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002517",
+  "dang_bai_id": "NDB01212",
+  "chac": "vua",
+  "ly_do": "(c) HCN nội tiếp tam giác cho sẵn (Thalès), dựa C#7 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002521",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "Bớt 5 xe, mỗi xe chở thêm; dạng ⚠ nên vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002522",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "Hệ thức đối xứng sau biến đổi, tìm a rồi tính K; (b) không rõ.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002524",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "(c)(d) thuê xe, nghiệm hệ hai ràng buộc; 00513 có ⚠, C#10, C#1",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002526",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT gọn sẵn giải bằng Δ'.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002527",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "Nhẩm a+b+c nhưng hệ số chứa căn, có thể nghi sang NCD00160.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002529",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Chở vượt mức mỗi ngày, xong sớm 1 ngày và thêm 10 tấn",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002532",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị ba biến với tổng cố định, tổng ba căn bậc hai biểu thức đối xứng",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T1090000002555",
+  "dang_bai_id": "NDB00500",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#11 chưa chốt: A/B=x/4+5",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002556",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT gọn sẵn, nhẩm a+b+c=0.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002557",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT gọn sẵn giải bằng Δ.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002559",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đi–về cùng quãng AB, hai vận tốc, chênh 6 phút",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002568",
+  "dang_bai_id": "NDB00832",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#12 chưa chốt: GTNN P=1-3/(√x+1), x nguyên dương",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002569",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] năm ngoái, vượt 15%, 12% so năm ngoái",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002572",
+  "dang_bai_id": "NDB00831",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#12 chưa chốt: GTLN P=1+1/(√x+1), x nguyên dương",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002573",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT gọn sẵn, nhẩm a+b+c=0.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002574",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT gọn sẵn giải bằng Δ.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002575",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "(c) hai xe cùng đi A→B dựa C#6 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002578",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "(c)(d) hai loại gói, nghiệm hệ nguyên sẵn (8;10); 00513 có ⚠, C#10",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002581",
+  "dang_bai_id": "NDB00737",
+  "chac": "vua",
+  "ly_do": "Đổi vận tốc giữa chừng cho TỔNG thời gian, ranh giới C#7 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002582",
+  "dang_bai_id": "NDB00509",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: x thực, A+B=2+5/(√x+2)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002621",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đi–về cùng quãng AB, về chậm hơn 30 phút",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002624",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "ba ẩn (táo,lê,mận,nho) quan hệ trực tiếp, nhiều hơn hai ẩn",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002626",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Dự định/thực tế mỗi ngày nhiều hơn, xong sớm 2 ngày",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002627",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT gọn sẵn, nhẩm a+b+c=0.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002628",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT gọn sẵn giải bằng Δ.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002630",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình vô tỉ nâng cao đặt ẩn phụ",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002633",
+  "dang_bai_id": "NDB00832",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#12 chưa chốt: GTNN P=1-8/(√x+3), x tự nhiên",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002634",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Làm thêm mỗi giờ, xong sớm 30 phút và thêm 3 sản phẩm",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002635",
+  "dang_bai_id": "NDB04114",
+  "chac": "vua",
+  "ly_do": "Chu vi và đường chéo hình chữ nhật; dạng ⚠ nên vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002641",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] calo/phút × số phút, không phải giá tiền",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002643",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: HCN nội tiếp nửa hình tròn, diện tích lớn nhất",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002646",
+  "dang_bai_id": "NDB00499",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý cuối M=-1/2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002648",
+  "dang_bai_id": "NDB00716",
+  "chac": "vua",
+  "ly_do": "(c) thuê hai loại xe theo chỗ ngồi, C#13 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002649",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: gập tấm chữ nhật thành lăng trụ tam giác cân, thể tích lớn nhất (bậc ba)",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002650",
+  "dang_bai_id": "NDB00503",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#10 chưa chốt: ý cuối M²<1/4",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002651",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "(c) bảng ghép nhóm cho sẵn, đề nói lập bảng; dựa C#2 chưa chốt.",
+  "cd": "NCD00162"
+ },
+ {
+  "ma_cau": "T1090000002653",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] học kì I, vượt 12%, 10% so học kì I",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002656",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "Ý c hệ thức đối xứng; (c) bài nhiều ý C#2 chưa chốt.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002657",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Cùng quãng AB, tăng vận tốc đến sớm 45 phút",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002658",
+  "dang_bai_id": "NDB00736",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chu vi 124 + mở rộng hai kích thước, diện tích tăng",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002659",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chứng minh ít nhất một trong hai PT có nghiệm (tổng biệt thức)",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002663",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] giá niêm yết giảm 15%, 10%, tổng đã biết",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000002664",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: gấp tờ giấy vuông thành hình chóp đều, thể tích lớn nhất",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000002683",
+  "dang_bai_id": "NDB03706",
+  "chac": "vua",
+  "ly_do": "(e) đề cho biểu đồ ghép nhóm nhưng hình không có trong đề, số liệu chỉ ở lời giải.",
+  "cd": "NCD00162"
+ },
+ {
+  "ma_cau": "T1090000002684",
+  "dang_bai_id": "NDB03708",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Lấy một thẻ, biến cố số chính phương: một hành động.",
+  "cd": "NCD00163"
+ },
+ {
+  "ma_cau": "T1090000002685",
+  "dang_bai_id": "NDB00507",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: chứng minh P²/4 không nguyên",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000002686",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "(c) hai xe cùng đi A→B dựa C#6 chưa chốt",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002687",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Tăng năng suất mỗi ngày, xong sớm 1 ngày và làm thêm",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000002688",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "Hai nghiệm dương + hệ thức có mẫu, đối xứng sau nhân x2; đề tính P.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000002689",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "(c) vòng dây xếp ô nguyên, dựa C#5 và C#1 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000275",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "[(c) sổ NCD00165: dòng B có chữ đề xuất (C#1–C#10 chưa chốt)] Phần ảnh 384 cm² có viền, diện tích tấm bìa nhỏ nhất, k+ax+b/x",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000298",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "(d) ba loại cơm, phải xét giá trị nguyên; 00514 có ⚠, C#10",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000305",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "(c) máng gập hai mép, dựa C#5 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000313",
+  "dang_bai_id": "NDB03703",
+  "chac": "vua",
+  "ly_do": "(e) đề cho biểu đồ cột nhưng hình không có trong đề, không đọc được số liệu.",
+  "cd": "NCD00162"
+ },
+ {
+  "ma_cau": "T109000000314",
+  "dang_bai_id": "NDB03708",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Chọn một quả cầu, biến cố số có hai chữ số: một hành động.",
+  "cd": "NCD00163"
+ },
+ {
+  "ma_cau": "T1090000003185",
+  "dang_bai_id": "NDB00507",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: x thực, P=8/(√x+3) tử hằng nguyên",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003186",
+  "dang_bai_id": "NDB00502",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#8 chưa chốt: A-B<3/2 hai biểu thức chứa x",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003187",
+  "dang_bai_id": "NDB00500",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#11 chưa chốt: A/B=x+2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003188",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: A/B<1/2 một biểu thức so với số",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003189",
+  "dang_bai_id": "NDB00510",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: x thực, P=1-3/(√x+1)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003190",
+  "dang_bai_id": "NDB00834",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: P=4/(√x+2)+√x, Cô-si",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003191",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) bài nhiều ý, dựa C#2 chưa chốt.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000003192",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) bài nhiều ý, dựa C#2 chưa chốt.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000003193",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) bài nhiều ý, dựa C#2 chưa chốt.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000003194",
+  "dang_bai_id": "NDB03698",
+  "chac": "vua",
+  "ly_do": "(c) bài nhiều ý, dựa C#2 chưa chốt; hệ thức 9x1+2x2 không đối xứng.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000003195",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Tăng mỗi giờ, làm thêm khối lượng, xong sớm 24 phút",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000003196",
+  "dang_bai_id": "NDB00710",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vận tốc + thời gian dự định hai kịch bản",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000003197",
+  "dang_bai_id": "NDB00720",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hai lần đổi kích thước, không cho chu vi",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000003198",
+  "dang_bai_id": "NDB00712",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] xuôi/ngược cùng quãng, hai ẩn",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000003199",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vượt mức 20%, 10% so kế hoạch",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000003200",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "làm chung 9 ngày + quan hệ năng suất; không phải tổ hợp phần việc",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000003201",
+  "dang_bai_id": "NDB00714",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] làm chung 2 giờ rồi khoá vòi 1, vòi 2 chảy tiếp",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000003202",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "(c) tăng giá bội 5000, số lần nguyên, dựa C#3 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000003203",
+  "dang_bai_id": "NDB01210",
+  "chac": "vua",
+  "ly_do": "[(c) sổ NCD00165: dòng B có chữ đề xuất (C#1–C#10 chưa chốt)] Bể không nắp thể tích 18, dài gấp 3 rộng, vật liệu ít nhất",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000003204",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Biết tổng độ dài, tìm tổng diện tích NHỎ nhất (cắt dây hai hình, mục D)",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000003205",
+  "dang_bai_id": "NDB01211",
+  "chac": "vua",
+  "ly_do": "(c) cắt bốn tam giác vuông cân rồi gấp hộp, dựa C#9 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000003206",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "(c) chu vi cố định kèm miền x, C#5 và C#1 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000003207",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: A/B<1/2, x nguyên lớn nhất",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003208",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tìm m để biểu thức của hai nghiệm đạt GTLN / GTNN",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000003209",
+  "dang_bai_id": "NDB00711",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Hai xe ngược chiều gặp nhau; sổ nói rõ kể cả bài một ẩn thuộc 00711.",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000321",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "Khớp 01209 nhưng là câu làm chứng C#1 (máy gán 01384), chờ Thùy chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000003210",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: GTLN của P với x nguyên khi mẫu đổi dấu (mục D)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003211",
+  "dang_bai_id": "NDB03698",
+  "chac": "vua",
+  "ly_do": "(c) bài nhiều ý, dựa C#2 chưa chốt; hệ thức x1²-2x2 không đối xứng.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000003212",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Cùng quãng, sửa xe nghỉ rồi tăng vận tốc, đến đúng giờ",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T1090000003213",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "(c) hỏi lợi nhuận có giá vốn, dựa C#3 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000003214",
+  "dang_bai_id": "NDB00510",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: C=-AB=1-1/(√x+1), x thực",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003215",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) bài nhiều ý, dựa C#2 chưa chốt.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000003216",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "(c) quạt tròn chu vi cố định, dựa C#5 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000003217",
+  "dang_bai_id": "NDB00502",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#8 chưa chốt: A<B hai biểu thức chứa x",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003218",
+  "dang_bai_id": "NDB03698",
+  "chac": "vua",
+  "ly_do": "(c) bài nhiều ý, dựa C#2 chưa chốt; hệ thức 2x1-x2 không đối xứng.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T1090000003219",
+  "dang_bai_id": "NDB00718",
+  "chac": "vua",
+  "ly_do": "(c) giá xe đạp/xe máy hai lần mua, C#10 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T1090000003220",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "(c) hỏi lợi nhuận có giá nhập, dựa C#3 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T1090000003221",
+  "dang_bai_id": "NDB00504",
+  "chac": "vua",
+  "ly_do": "(c) C#1, C#9 chưa chốt: so sánh P và √P",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T1090000003222",
+  "dang_bai_id": "NDB01204",
+  "chac": "vua",
+  "ly_do": "(c) thêm xe, lợi nhuận mỗi xe giảm; 01204 vs 01207 dựa C#2",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000338",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "(d) vừa đủ chỗ, phương trình nghiệm nguyên 7x+10y=129; 00514 có ⚠",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000365",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chia vật thành nhiều phần, giá tỉ lệ bình phương, tìm GTNN tổng tiền (gần nhất NDB01208, không khớp)",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000416",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "(c) tăng giá bội 10 nghìn, số lần nguyên, dựa C#3 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000449",
+  "dang_bai_id": "NDB01389",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] a+b=1, GTNN (1+1/a)²+(1+1/b)², đúng ví dụ tổng bình phương đối xứng",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T109000000494",
+  "dang_bai_id": "NDB01630",
+  "chac": "vua",
+  "ly_do": "[(c) sổ NCD00165: dòng B có chữ đề xuất (C#1–C#10 chưa chốt)] Hình vuông nội tiếp, AE=BF=CG=DH=x, chu vi EFGH nhỏ nhất x²+(a-x)²",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000507",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "(d) một ràng buộc 15a+10b≥76, xét nguyên; 00514 có ⚠",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000519",
+  "dang_bai_id": "NDB01212",
+  "chac": "vua",
+  "ly_do": "(c) đồng dạng cho tích cố định (vườn chữ U), dựa C#7 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000531",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: bài thực tế tính giá trị công thức chứa căn bằng máy",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000539",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: bài thực tế công thức căn bậc ba",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000540",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị hai biến a+b+6/a+24/b với a+b≤6 (tối ưu năng lượng)",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000547",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "[(c) sổ NCD00165: dòng B có chữ đề xuất (C#1–C#10 chưa chốt)] Phần chữ 384 cm² có lề, diện tích trang nhỏ nhất, k+ax+b/x",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000554",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "(d) vừa đủ 645 chỗ, xét x nguyên; 00514 có ⚠",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000565",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị 3a+7b với a²+b²=5 và miền 1≤a,b≤2 (hai hình vuông)",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000583",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "(d) hai loại thịt, biến thực, cận y≤1,1 và protein; 00513 có ⚠",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000590",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: HCN nội tiếp nửa hình tròn, diện tích lớn nhất",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000596",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Bảng ghép nhóm cho sẵn, đọc hợp nhóm và tần số tương đối một nhóm.",
+  "cd": "NCD00162"
+ },
+ {
+  "ma_cau": "T109000000597",
+  "dang_bai_id": "NDB03709",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Lấy đồng thời hai bút, biến cố khác màu: kết quả là cặp.",
+  "cd": "NCD00163"
+ },
+ {
+  "ma_cau": "T109000000600",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "(c) máng gập hai mép tôn 60 cm, dựa C#5 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000607",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "√A=hằng, bình phương hai vế nhưng A bậc hai, ngoài mô tả",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000619",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "[(c) sổ NCD00165: dòng B có chữ đề xuất (C#1–C#10 chưa chốt)] Phần chữ 384 cm² có lề, diện tích trang nhỏ nhất, k+ax+b/x",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000658",
+  "dang_bai_id": "NDB00725",
+  "chac": "vua",
+  "ly_do": "(c) phải phân tích mẫu 4x-6, dựa C#3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000667",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "Tiền cố định, giá giảm số thùng tăng (đề xuất C#8); ⚠ nên vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000668",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "Đường về dài hơn, thời gian về bằng 3/2 lượt đi, không hiệu",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000679",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị đối xứng hai biến với điều kiện bậc hai x²-xy+y²=9 (mục D)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T109000000695",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (viết bất đẳng thức mô tả tình huống, không giải)",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000696",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (viết bất đẳng thức mô tả tình huống, không giải)",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000697",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (viết bất đẳng thức mô tả tình huống, không giải)",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000698",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (viết bất đẳng thức mô tả tình huống, không giải)",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000700",
+  "dang_bai_id": "NDB01382",
+  "chac": "vua",
+  "ly_do": "Đặt t=√x ra px²+q/x bậc ba kiểu 01382 nhưng thêm −t, −√2 và có căn; sổ không nói",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T109000000705",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị ba biến phân thức a³/(a²+b²) với a+b+c=3 (tách, chặn từng số hạng)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T109000000755",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) qua hai điểm tìm a,b dựa C#2 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000756",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) viết phương trình đường thẳng qua hai điểm, C#2",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000757",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) giao điểm hai đường thẳng, C#2 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000758",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) ba đường đồng quy, C#2 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000767",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Bài toán pha trộn",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000774",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình hai ẩn bằng phân tích nhân tử; gần NCD00158)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T109000000776",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "(c) rào chu vi 60 m, diện tích lớn nhất, dựa C#5 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000777",
+  "dang_bai_id": "NDB01212",
+  "chac": "vua",
+  "ly_do": "(c) HCN nội tiếp tam giác vuông cho sẵn, dựa C#7 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000784",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT gọn sẵn, tách hạng tử đưa về tích.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T109000000799",
+  "dang_bai_id": "NDB00719",
+  "chac": "vua",
+  "ly_do": "(c) thêm chữ số 0 vào giữa, C#12 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000804",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "(c) hỏi lợi nhuận có giá vốn, dựa C#3 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000805",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K9 — diện tích xung quanh hình chóp, hình không gian",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T109000000807",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "(d) ba loại hàng, nghiệm biên nguyên sẵn (7;1;1); 00513 có ⚠, C#10",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000808",
+  "dang_bai_id": "NDB00701",
+  "chac": "vua",
+  "ly_do": "phương trình 15000x+8000y=4000000 nghiệm nguyên dương, hỏi mọi nghiệm",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000813",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] tổng 1006, chia có dư: mẫu của 01338",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000815",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "(c) hỏi lợi nhuận có giá nhập, dựa C#3 chưa chốt",
+  "cd": "NCD00165"
+ },
+ {
+  "ma_cau": "T109000000862",
+  "dang_bai_id": "NDB00501",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: P<1/2 với x nguyên tố lớn nhất",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000863",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tính biểu thức căn bậc ba",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000864",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Khai căn số và căn thương ra gọn, tính biểu thức số",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000865",
+  "dang_bai_id": "NDB00738",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Một căn bậc nhất không ở mẫu, giải 3x-24≥0",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000866",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] A²-B²=0 với A,B chứa x",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000867",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 21",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000868",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hai quan hệ trực tiếp, sản phẩm/ngày hơn kém 10",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000869",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính x+y từ điều kiện liên hợp, không cực trị, không chứng minh)",
+  "cd": "NCD00192"
+ },
+ {
+  "ma_cau": "T109000000870",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài, cộng trừ cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000871",
+  "dang_bai_id": "NDB00481",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Có √((√3-2)²) bình phương sẵn, xét dấu bỏ trị tuyệt đối",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000872",
+  "dang_bai_id": "NDB00482",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Trục căn mẫu 2/(√2-1) và 3/√2",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000873",
+  "dang_bai_id": "NDB00822",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa 9x-18=9(x-2) ra ngoài về cùng √(x-2)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000874",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, giải cộng",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000875",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 15",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000876",
+  "dang_bai_id": "NDB00717",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hai khoản gửi ngân hàng 5% và vàng 7%, tổng lãi",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000877",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình chứa căn đặt ẩn phụ √(x+1)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000896",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ nguyên, giải thế",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000897",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT có phân thức tử đa thức, khử mẫu 3",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000980",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chung 18 ngày; I 6 ngày rồi nghỉ, II 8 ngày",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000998",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: phương trình hai căn đánh giá hai vế (Bunyakovsky)",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000018",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) giao điểm hai đường thẳng, C#2 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000523",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT phân thức tử đa thức, khử mẫu 2",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000530",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài, phá ngoặc, cộng cùng căn",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000229",
+  "dang_bai_id": "NDB00706",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] mẫu chứa |x|, ẩn phụ, nhãn người 00705 Khác",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000528",
+  "dang_bai_id": "NDB00727",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT bậc nhất gọn sẵn, chỉ chuyển vế",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000534",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài, gộp rồi nhân √3",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109000000060",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "Tiền cố định, giá giảm số áo tăng; dạng ⚠ nên vua",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000027",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT gọn sẵn, tách hạng tử đưa về tích.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T109000000514",
+  "dang_bai_id": "NDB00480",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đưa thừa số ra ngoài về bội của √5, cộng trừ",
+  "cd": "NCD00160"
+ },
+ {
+  "ma_cau": "T109010302017",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] A làm một mình 9 ngày rồi B đến làm cùng",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000508",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000415",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chung 6 giờ; đội I 4 giờ nghỉ, đội II 12 giờ",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000645",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Nhóm: -3x+12=-3(x-4), đặt chung x-4",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000058",
+  "dang_bai_id": "NDB00710",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hai vận tốc, sớm/muộn, vận tốc + thời gian dự định",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000303",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Kế hoạch/thực tế mỗi ngày, xong sớm 1 ngày làm thêm",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000161",
+  "dang_bai_id": "NDB00701",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] viết phương trình tiền vở bút, kiểm tra cặp số",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000653",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] A²=B² với B chứa x",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000356",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chung 18 giờ; I 6 giờ + II 8 giờ được 2/5",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000460",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Dự định/thực tế mỗi ngày, xong sớm 2 ngày dư áo",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000094",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vượt mức 15%, 20% so kế hoạch",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000649",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] PT khuyết c, đặt nhân tử chung.",
+  "cd": "NCD00161"
+ },
+ {
+  "ma_cau": "T109000000017",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) giao điểm hai đường thẳng, C#2 chưa chốt",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000520",
+  "dang_bai_id": "NDB00722",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đề đã là tích bằng 0",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109010306001",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "sản phẩm/giờ hơn kém 100; nhãn người từng gán 00716 (C#9)",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000031",
+  "dang_bai_id": "NDB00724",
+  "chac": "vua",
+  "ly_do": "Bậc 4, có thể ẩn phụ t=x²+x hoặc nhẩm nghiệm",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000168",
+  "dang_bai_id": "NDB00701",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] viết phương trình tiền sách bút, kiểm tra cặp số",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000510",
+  "dang_bai_id": "NDB00728",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] BPT ba phân thức tử đa thức, khử mẫu 12",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000155",
+  "dang_bai_id": "NDB00736",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chu vi 92 + một lần đổi kích thước, diện tích tăng",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000156",
+  "dang_bai_id": "NDB00732",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Dự định/thực tế mỗi ngày, xong sớm 2 ngày làm thêm",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109010301011",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] tăng 15%, 25% so kế hoạch, tổng kế hoạch",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000652",
+  "dang_bai_id": "NDB00726",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] Đặt chung x-1 hai vế (3x²-3x=3x(x-1))",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109000000273",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] tăng 15%, 25% so kế hoạch, tổng kế hoạch",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000053",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU HÌNH: bài sân vườn phụ thuộc hình, đề không tả đủ",
+  "cd": "NCD00159"
+ },
+ {
+  "ma_cau": "T109010302001",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chung 8 ngày; đội 1 6 ngày rồi đội 2 làm tiếp 9 ngày",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000097",
+  "dang_bai_id": "NDB00736",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chu vi 80 + một lần đổi kích thước, diện tích",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000250",
+  "dang_bai_id": "NDB00710",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vận tốc ±10, sớm/muộn, vận tốc + thời gian",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109010302006",
+  "dang_bai_id": "NDB00713",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] chung 4 giờ; vòi 1 15 phút + vòi 2 45 phút",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000246",
+  "dang_bai_id": "NDB00710",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vận tốc +14/-4, sớm/muộn hai kịch bản",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000435",
+  "dang_bai_id": "NDB00710",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] vận tốc ±10, sớm/muộn hai kịch bản",
+  "cd": "NCD00158"
+ },
+ {
+  "ma_cau": "T109000000002",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "[K9 mẫu 26/34 < 97% ⇒ người duyệt] hệ thập phân, giải cộng",
+  "cd": "NCD00158"
+ }
+]

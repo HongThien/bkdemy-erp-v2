@@ -1,0 +1,23 @@
+[
+{"ma_cau":"T1080000002934","dang_bai_id":"NDB03836","chac":"cao","ly_do":"Có ý lập bảng, không vẽ; còn đọc–tính (C#1)."},
+{"ma_cau":"T1080000002941","dang_bai_id":"NDB03835","chac":"vua","ly_do":"(f) ý 1–2 đọc–tính nhưng ý 3 là xác suất (NCD00282)."},
+{"ma_cau":"T1080000002947","dang_bai_id":"NDB03832","chac":"cao","ly_do":"Hỏi dữ liệu định lượng trong bảng."},
+{"ma_cau":"T1080000002948","dang_bai_id":"NDB03833","chac":"cao","ly_do":"Chỉ số liệu 42 vượt sĩ số 40."},
+{"ma_cau":"T1080000002950","dang_bai_id":"NDB03836","chac":"cao","ly_do":"Có ý lập bảng thống kê từ biểu đồ quạt; còn đọc–tính."},
+{"ma_cau":"T1080000002965","dang_bai_id":"NDB03833","chac":"cao","ly_do":"Tìm doanh thu vô lí so với giá xe dưới 50 triệu."},
+{"ma_cau":"T1080000002966","dang_bai_id":"NDB03835","chac":"cao","ly_do":"Đọc biểu đồ cột, tìm giá trị lớn nhất."},
+{"ma_cau":"T1080000002967","dang_bai_id":"NDB03835","chac":"cao","ly_do":"Đọc biểu đồ cột rồi cộng tổng."},
+{"ma_cau":"T1080000002970","dang_bai_id":"NDB03835","chac":"cao","ly_do":"Đọc biểu đồ quạt, tổng 100% tìm x."},
+{"ma_cau":"T1080000002972","dang_bai_id":"NDB03836","chac":"cao","ly_do":"Có ý lập bảng từ biểu đồ, không vẽ; còn đọc–tính (C#1)."},
+{"ma_cau":"T1080000003048","dang_bai_id":"NDB03835","chac":"cao","ly_do":"Đọc giá trị một cột trên biểu đồ cột."},
+{"ma_cau":"T1080000003049","dang_bai_id":"NDB03835","chac":"cao","ly_do":"Đọc biểu đồ đoạn thẳng, kiểm tra khẳng định đúng."},
+{"ma_cau":"T1080000003051","dang_bai_id":"NDB03835","chac":"cao","ly_do":"Chọn biểu đồ rồi nhận xét xu thế ⇒ dạng sau thắng."},
+{"ma_cau":"T1080000003052","dang_bai_id":"NDB03836","chac":"cao","ly_do":"Có ý lập bảng từ biểu đồ cột; còn đọc–tính, kiểm nhận định."},
+{"ma_cau":"T1080000003053","dang_bai_id":"NDB03835","chac":"cao","ly_do":"Đọc biểu đồ cột kép, tổng, so sánh, xu thế."},
+{"ma_cau":"T1080000003054","dang_bai_id":"NDB03836","chac":"cao","ly_do":"Có ý lập bảng số học sinh từ biểu đồ quạt."},
+{"ma_cau":"T1080000003058","dang_bai_id":"NDB03834","chac":"cao","ly_do":"Chọn biểu đồ cho tỉ lệ các phần của tổng, không vẽ."},
+{"ma_cau":"T1080000003059","dang_bai_id":"NDB03835","chac":"cao","ly_do":"Đọc biểu đồ quạt, tính tỉ số hai phần trăm."},
+{"ma_cau":"T1080000003060","dang_bai_id":"NDB03833","chac":"cao","ly_do":"Tìm kho ghi nhầm vì tổng khác 50 tấn."},
+{"ma_cau":"T1080000003082","dang_bai_id":"NDB03837","chac":"vua","ly_do":"Có ý hoàn thành biểu đồ (vẽ) nhưng chỉ điền ô; còn lập bảng."},
+{"ma_cau":"T1080000003083","dang_bai_id":"NDB03837","chac":"vua","ly_do":"Có ý hoàn thành biểu đồ cột kép (vẽ) nhưng chỉ điền ô; còn đọc–tính."}
+]

@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T109000000014",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) qua hai điểm tìm a,b dựa C#2 chưa chốt"
+ },
+ {
+  "ma_cau": "T109000000020",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) ba đường đồng quy dựa C#2 chưa chốt"
+ },
+ {
+  "ma_cau": "T109000000051",
+  "dang_bai_id": "NDB00709",
+  "chac": "vua",
+  "ly_do": "(c) hệ thức thoả điều kiện, có mẫu m²-4; dựa C#5 chưa chốt"
+ },
+ {
+  "ma_cau": "T1090000001066",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ nguyên, giải cộng đại số"
+ },
+ {
+  "ma_cau": "T1090000001068",
+  "dang_bai_id": "NDB01338",
+  "chac": "cao",
+  "ly_do": "tổng số xe và tổng tấn hàng, sức chở xe hàng"
+ },
+ {
+  "ma_cau": "T1090000001073",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "làm chung 18 ngày, I 6 ngày + II 8 ngày được 40%"
+ },
+ {
+  "ma_cau": "T1090000001080",
+  "dang_bai_id": "NDB00736",
+  "chac": "vua",
+  "ly_do": "(c) hơn kém 5 + một lần đổi kích thước, dựa C#15"
+ },
+ {
+  "ma_cau": "T1090000001525",
+  "dang_bai_id": "NDB00719",
+  "chac": "vua",
+  "ly_do": "(c) số hai chữ số đổi chỗ, dựa C#12 chưa chốt"
+ },
+ {
+  "ma_cau": "T1090000001577",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "VAT hai loại: tổng + % khác nhau, có thể 00715 hoặc 00718"
+ },
+ {
+  "ma_cau": "T1090000001587",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ nguyên, giải thế"
+ },
+ {
+  "ma_cau": "T1090000001588",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ hệ số thập phân, giải thế"
+ },
+ {
+  "ma_cau": "T1090000001591",
+  "dang_bai_id": "NDB00704",
+  "chac": "cao",
+  "ly_do": "cụm (x+2y),(2x-4y) không ở mẫu, ngoặc"
+ },
+ {
+  "ma_cau": "T1090000001592",
+  "dang_bai_id": "NDB00705",
+  "chac": "cao",
+  "ly_do": "đặt 1/x, 1/y"
+ },
+ {
+  "ma_cau": "T1090000001593",
+  "dang_bai_id": "NDB00706",
+  "chac": "vua",
+  "ly_do": "(c) ẩn phụ là căn, dựa C#4 chưa chốt"
+ },
+ {
+  "ma_cau": "T1090000001594",
+  "dang_bai_id": "NDB00705",
+  "chac": "cao",
+  "ly_do": "đặt 1/(x-3), 1/(y+1)"
+ },
+ {
+  "ma_cau": "T1090000001595",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "mẫu chứa căn √x-7, có thể 00706"
+ },
+ {
+  "ma_cau": "T1090000001596",
+  "dang_bai_id": "NDB00705",
+  "chac": "cao",
+  "ly_do": "đặt 1/(2x+y), 1/(x-y)"
+ },
+ {
+  "ma_cau": "T1090000001597",
+  "dang_bai_id": "NDB00706",
+  "chac": "vua",
+  "ly_do": "ẩn phụ t=(x-1)² không có dạng sát; gần 00706"
+ },
+ {
+  "ma_cau": "T1090000001599",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "tháng sau vượt 15%, 10% so với tháng đầu, tổng đã biết"
+ },
+ {
+  "ma_cau": "T1090000001600",
+  "dang_bai_id": "NDB00719",
+  "chac": "vua",
+  "ly_do": "(c) hai kịch bản nếu A làm.. B làm.., C#12"
+ },
+ {
+  "ma_cau": "T1090000001603",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "VAT 10%,8% và 9%: có thể 00715 hoặc 00718"
+ },
+ {
+  "ma_cau": "T1090000001605",
+  "dang_bai_id": "NDB00711",
+  "chac": "cao",
+  "ly_do": "hai xe ngược chiều gặp nhau"
+ },
+ {
+  "ma_cau": "T1090000002021",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ nguyên, giải thế"
+ },
+ {
+  "ma_cau": "T1090000002022",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ thập phân, giải cộng"
+ },
+ {
+  "ma_cau": "T1090000002023",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ hệ số đối nhau, cộng"
+ },
+ {
+  "ma_cau": "T1090000002024",
+  "dang_bai_id": "NDB00704",
+  "chac": "cao",
+  "ly_do": "phá ngoặc thu gọn về ax+by=c"
+ },
+ {
+  "ma_cau": "T1090000002025",
+  "dang_bai_id": "NDB00704",
+  "chac": "cao",
+  "ly_do": "ngoặc, phải khai triển thu gọn"
+ },
+ {
+  "ma_cau": "T1090000002026",
+  "dang_bai_id": "NDB00704",
+  "chac": "cao",
+  "ly_do": "tích khai triển, xy triệt tiêu"
+ },
+ {
+  "ma_cau": "T1090000002027",
+  "dang_bai_id": "NDB00705",
+  "chac": "cao",
+  "ly_do": "đặt 1/(x-2), 1/(y+1)"
+ },
+ {
+  "ma_cau": "T1090000002028",
+  "dang_bai_id": "NDB00705",
+  "chac": "cao",
+  "ly_do": "đặt 1/(x-1), 1/(y+3)"
+ },
+ {
+  "ma_cau": "T1090000002029",
+  "dang_bai_id": "NDB00705",
+  "chac": "vua",
+  "ly_do": "ẩn phụ 1/(x-2) và y+3, chỉ một phân thức"
+ },
+ {
+  "ma_cau": "T1090000002043",
+  "dang_bai_id": "NDB01338",
+  "chac": "cao",
+  "ly_do": "tổng và hiệu hai số trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000002044",
+  "dang_bai_id": "NDB00720",
+  "chac": "vua",
+  "ly_do": "quan hệ hai cạnh + đổi kích thước giữ chu vi, không khớp rõ"
+ },
+ {
+  "ma_cau": "T1090000002045",
+  "dang_bai_id": "NDB00736",
+  "chac": "cao",
+  "ly_do": "chu vi cho sẵn + một lần đổi kích thước đổi diện tích"
+ },
+ {
+  "ma_cau": "T1090000002048",
+  "dang_bai_id": "NDB00710",
+  "chac": "cao",
+  "ly_do": "vận tốc + thời gian dự định hai kịch bản"
+ },
+ {
+  "ma_cau": "T1090000002049",
+  "dang_bai_id": "NDB00712",
+  "chac": "cao",
+  "ly_do": "xuôi ngược hai lần, hai ẩn"
+ },
+ {
+  "ma_cau": "T1090000002050",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "làm chung 2 ngày; A 4 ngày rồi B 1 ngày"
+ },
+ {
+  "ma_cau": "T1090000002051",
+  "dang_bai_id": "NDB00714",
+  "chac": "cao",
+  "ly_do": "làm chung 8 ngày rồi A rời, B tăng năng suất"
+ },
+ {
+  "ma_cau": "T1090000002052",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "vượt kế hoạch 15%, 12%, tổng kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000002053",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "vượt mức 10%, 20% so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000002054",
+  "dang_bai_id": "NDB00715",
+  "chac": "vua",
+  "ly_do": "tổng thí sinh + tỉ lệ trúng tuyển khác nhau; không phải tăng giảm"
+ },
+ {
+  "ma_cau": "T1090000002055",
+  "dang_bai_id": "NDB00717",
+  "chac": "cao",
+  "ly_do": "hai khoản trái phiếu lãi 7% và 6%, tổng vốn, tổng lãi"
+ },
+ {
+  "ma_cau": "T1090000002056",
+  "dang_bai_id": "NDB00717",
+  "chac": "vua",
+  "ly_do": "vốn kinh doanh lãi 15%,20%, không phải gửi/đầu tư tài chính"
+ },
+ {
+  "ma_cau": "T1090000002070",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "giải hệ hệ nguyên rồi tính biểu thức"
+ },
+ {
+  "ma_cau": "T1090000002079",
+  "dang_bai_id": "NDB00736",
+  "chac": "cao",
+  "ly_do": "chu vi 50 + giảm rộng, diện tích giảm 45"
+ },
+ {
+  "ma_cau": "T1090000002082",
+  "dang_bai_id": "NDB00712",
+  "chac": "cao",
+  "ly_do": "xuôi ngược hai tình huống, hai ẩn, ẩn ở mẫu"
+ },
+ {
+  "ma_cau": "T1090000002133",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ nguyên, giải thế"
+ },
+ {
+  "ma_cau": "T1090000002134",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ số x bằng nhau, trừ"
+ },
+ {
+  "ma_cau": "T1090000002135",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ nguyên, nhân rồi trừ"
+ },
+ {
+  "ma_cau": "T1090000002136",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "hệ ba phương trình hai ẩn có ngoặc, cần kiểm tra"
+ },
+ {
+  "ma_cau": "T1090000002137",
+  "dang_bai_id": "NDB00706",
+  "chac": "cao",
+  "ly_do": "đặt ẩn phụ |x|"
+ },
+ {
+  "ma_cau": "T1090000002138",
+  "dang_bai_id": "NDB00705",
+  "chac": "cao",
+  "ly_do": "đặt 1/x, 1/y"
+ },
+ {
+  "ma_cau": "T1090000002156",
+  "dang_bai_id": "NDB00714",
+  "chac": "cao",
+  "ly_do": "làm chung 2 giờ rồi tổ hai rời, tổ một làm nốt"
+ },
+ {
+  "ma_cau": "T1090000002157",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "hai vòi chung 1h20; vòi 1 10 phút + vòi 2 12 phút"
+ },
+ {
+  "ma_cau": "T1090000002158",
+  "dang_bai_id": "NDB00717",
+  "chac": "cao",
+  "ly_do": "đầu tư hai khoản, lãi 8%, 7,5%, tổng gốc+lãi"
+ },
+ {
+  "ma_cau": "T1090000002159",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "giá niêm yết, giảm 40%, 25%, tổng đã biết"
+ },
+ {
+  "ma_cau": "T1090000002160",
+  "dang_bai_id": "NDB00710",
+  "chac": "cao",
+  "ly_do": "vận tốc + thời gian dự định hai kịch bản"
+ },
+ {
+  "ma_cau": "T1090000002164",
+  "dang_bai_id": "NDB00711",
+  "chac": "cao",
+  "ly_do": "hai xe ngược chiều gặp nhau"
+ },
+ {
+  "ma_cau": "T1090000002165",
+  "dang_bai_id": "NDB00718",
+  "chac": "vua",
+  "ly_do": "(c) vé hai loại, C#10 chưa chốt vs 01338"
+ },
+ {
+  "ma_cau": "T1090000002202",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ nguyên, rút thế"
+ },
+ {
+  "ma_cau": "T1090000002203",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ thập phân giải cộng, ra vô số nghiệm"
+ },
+ {
+  "ma_cau": "T1090000002204",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ nguyên giải cộng, vô số nghiệm"
+ },
+ {
+  "ma_cau": "T1090000002205",
+  "dang_bai_id": "NDB00704",
+  "chac": "vua",
+  "ly_do": "(c) hệ số phân số, C#3 chưa chốt"
+ },
+ {
+  "ma_cau": "T1090000002206",
+  "dang_bai_id": "NDB00704",
+  "chac": "cao",
+  "ly_do": "phá ngoặc thu gọn rồi cộng"
+ },
+ {
+  "ma_cau": "T1090000002215",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "hơn kém + quan hệ hai lần; hình chữ nhật không đổi kích thước"
+ },
+ {
+  "ma_cau": "T1090000002217",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "năm nay vượt 15%, 12% so năm ngoái"
+ },
+ {
+  "ma_cau": "T1090000002218",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "giá niêm yết giảm 40%, 25%"
+ },
+ {
+  "ma_cau": "T1090000002219",
+  "dang_bai_id": "NDB00702",
+  "chac": "vua",
+  "ly_do": "tìm mọi nghiệm nguyên 4x+7y=23, không dạng khớp rõ"
+ },
+ {
+  "ma_cau": "T1090000002239",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ nguyên, nhân rồi cộng"
+ },
+ {
+  "ma_cau": "T1090000002240",
+  "dang_bai_id": "NDB00704",
+  "chac": "cao",
+  "ly_do": "tích khai triển, xy triệt tiêu"
+ }
+]

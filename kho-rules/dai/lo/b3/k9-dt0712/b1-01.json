@@ -1,0 +1,1273 @@
+[
+ {
+  "ma_cau": "T109000000014",
+  "loai": "tu_luan",
+  "de": "Xác định $a,\\ b$ để đồ thị của hàm số $y=ax+b$ đi qua hai điểm $A$ và $B$, biết: $A(2;1)$ và $B(4;-2)$.",
+  "moc": "điểm nằm trên đồ thị thì toạ độ của nó nghiệm đúng công thức hàm số, nên mỗi điểm cho một phương trình bậc nhất của hai ẩn $a,\\ b$."
+ },
+ {
+  "ma_cau": "T109000000020",
+  "loai": "tu_luan",
+  "de": "Cho ba đường thẳng $(d_1)\\colon x-2y=-3$; $(d_2)\\colon \\sqrt{2}x+y=\\sqrt{2}+2$; $(d_3)\\colon mx-(1-2m)y=5-m$. Xác định tham số $m$ để ba đường thẳng đồng quy.",
+  "moc": "ba đường thẳng đồng quy khi chúng cùng đi qua một điểm; nên tìm giao điểm của hai đường thẳng không chứa tham số rồi bắt $(d_3)$ đi qua điểm đó."
+ },
+ {
+  "ma_cau": "T109000000022",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $3(x-5)(x+2)-x^2-5x=0$.",
+  "moc": "sau khi khai triển và thu gọn, vế trái là tam thức bậc hai không phân tích được thành tích hai nhân tử hữu tỉ, nên phải hoàn thành bình phương."
+ },
+ {
+  "ma_cau": "T109000000051",
+  "loai": "tu_luan",
+  "de": "Cho hệ phương trình $\\begin{cases} mx+4y=9 \\\\ x+my=8 \\end{cases}$. Với giá trị nào của $m$ thì hệ phương trình có nghiệm $(x;y)$ thoả mãn $2x+y+\\dfrac{38}{m^2-4}=3$?",
+  "moc": "biểu thức $\\dfrac{38}{m^2-4}$ chỉ có nghĩa khi mẫu khác $0$, nên phải xét riêng các giá trị của $m$ làm mẫu bằng $0$ trước rồi mới tìm nghiệm của hệ theo $m$."
+ },
+ {
+  "ma_cau": "T109000000052",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $5x-4=3m+2$ $(1)$, trong đó $x$ là ẩn số, $m$ là một số cho trước. Tìm giá trị của $m$ để phương trình $(1)$ có nghiệm dương.",
+  "moc": "coi $m$ như một số cho trước, giải phương trình bậc nhất theo $x$ rồi đòi nghiệm vừa tìm lớn hơn $0$ để có bất phương trình theo $m$."
+ },
+ {
+  "ma_cau": "T109000000059",
+  "loai": "tra_loi_ngan",
+  "de": "Một xí nghiệp dự định chia đều 12 600 000 đồng để thưởng cho các công nhân tham gia hội thao nhân ngày thành lập xí nghiệp. Khi đến ngày hội thao chỉ có $80\\%$ số công nhân tham gia, vì thế mỗi người tham gia hội thao được nhận thêm 105 000 đồng. Tính số công nhân dự định tham gia lúc đầu.",
+  "dap_an": "30",
+  "moc": "tổng tiền thưởng không đổi nên tiền mỗi người bằng tổng tiền chia cho số người; mức thưởng thực tế lớn hơn mức dự định vì số người giảm."
+ },
+ {
+  "ma_cau": "T1090000001023",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\sqrt{4x+8}-\\sqrt{x+2}+\\dfrac{3}{2}\\sqrt{16x+32}=14$.",
+  "dap_an": "2",
+  "moc": "$4x+8=4(x+2)$ và $16x+32=16(x+2)$ nên mọi căn đều đưa được về bội của $\\sqrt{x+2}$."
+ },
+ {
+  "ma_cau": "T1090000001035",
+  "loai": "tu_luan",
+  "de": "Đoàn Thanh niên của một phường trong thành phố tham dự làm trại hè năm $2025$ cần trang trí cổng trại hình tam giác đều $ABC$ có cạnh $6$ m. Các đoàn viên cần làm cửa ra vào hình chữ nhật $MNPQ$ sao cho đỉnh $M$ và đỉnh $N$ nằm trên cạnh $BC$, đỉnh $P$ và đỉnh $Q$ theo thứ tự nằm trên cạnh $AC$ và cạnh $AB$ (hình vẽ). Hỏi có thể làm cửa ra vào hình chữ nhật $MNPQ$ với diện tích lớn nhất là bao nhiêu?",
+  "moc": "đặt chiều cao $MQ$ của hình chữ nhật làm ẩn, tính chiều rộng $MN$ theo ẩn đó bằng tỉ số lượng giác ở hai tam giác vuông ở hai bên, rồi tìm giá trị lớn nhất của diện tích (một biểu thức bậc hai) bằng cách hoàn thành bình phương.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000001039",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x+7}{3\\sqrt{x}}$ và $B=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-3}+\\dfrac{2\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{7\\sqrt{x}+3}{9-x}$ với $x>0$, $x\\ne9$.\n1) Tính giá trị của biểu thức $A$ khi $x=4$.\n2) Chứng minh $B=\\dfrac{3\\sqrt{x}}{\\sqrt{x}+3}$.",
+  "moc": "ý 1 chỉ cần thay $x=4$ (nhớ lấy căn của $4$ trước); ý 2 phải nhận ra $9-x=-(\\sqrt{x}-3)(\\sqrt{x}+3)$ để quy đồng ba phân thức cùng một mẫu chung."
+ },
+ {
+  "ma_cau": "T1090000001041",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $x^2+9x+20=2\\sqrt{3x+10}$.",
+  "dap_an": "-3",
+  "moc": "viết $x^2+9x+20=(x+3)^2+(3x+10)+1$ để chuyển phương trình về dạng \"tổng hai bình phương bằng $0$\"."
+ },
+ {
+  "ma_cau": "T1090000001063",
+  "loai": "tra_loi_ngan",
+  "de": "Một công ty sản xuất dụng cụ thể thao nhận được một đơn đặt hàng sản xuất 8000 quả bóng tennis. Công ty này sở hữu một số máy móc, mỗi máy móc có thể sản xuất 30 quả bóng trong một giờ. Chi phí thiết lập các máy này là 200 nghìn đồng cho mỗi máy. Khi được thiết lập, hoạt động sản xuất sẽ hoàn toàn diễn ra tự động dưới sự giám sát. Số tiền phải trả cho người giám sát là 192 nghìn đồng một giờ (người này sẽ giám sát tất cả các máy hoạt động). Số máy móc công ty nên sử dụng là bao nhiêu để chi phí sản xuất là thấp nhất?",
+  "dap_an": "16",
+  "moc": "viết **tổng chi phí** theo số máy $n$ (chi phí thiết lập tăng theo $n$, chi phí giám sát giảm theo $n$), rồi tìm giá trị nhỏ nhất bằng cách đưa về dạng \"hằng số cộng với một biểu thức không âm\"."
+ },
+ {
+  "ma_cau": "T1090000001064",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $x(x-6)+2(x-6)=0$.",
+  "moc": "hai hạng tử ở vế trái cùng chứa thừa số $x-6$, nên đặt thừa số chung đó ra ngoài là đưa được về phương trình tích."
+ },
+ {
+  "ma_cau": "T1090000001065",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{2}{x+1}=\\dfrac{3x-11}{(x+1)(x-2)}$.",
+  "dap_an": "7",
+  "moc": "đây là phương trình chứa ẩn ở mẫu, phải nêu điều kiện xác định trước và đối chiếu nghiệm với điều kiện đó ở cuối."
+ },
+ {
+  "ma_cau": "T1090000001066",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} x-3y=-5 \\\\ 2x+5y=12 \\end{cases}$.",
+  "moc": "nhân phương trình thứ nhất với $2$ để hệ số của $x$ ở hai phương trình bằng nhau, rồi trừ từng vế để mất $x$."
+ },
+ {
+  "ma_cau": "T1090000001067",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình sau: $\\dfrac{x-2}{5}+3\\le\\dfrac{x}{10}-\\dfrac{2x-1}{2}$.",
+  "moc": "nhân hai vế với mẫu chung dương là $10$ để khử mẫu, chiều của bất đẳng thức giữ nguyên."
+ },
+ {
+  "ma_cau": "T1090000001068",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình:\nTrong một chuyến đi ủng hộ đồng bào miền Trung chịu ảnh hưởng bởi bão lũ, một tổ chức từ thiện đã thuê $20$ chiếc xe để vận chuyển hàng hóa cứu trợ. Tổ chức đó thuê hai loại phương tiện: xe tải lớn có thể chở được tối đa $7$ tấn và xe bán tải có thể chở được tối đa $3$ tấn mỗi xe. Biết rằng các xe đều chở tối đa khối lượng hàng cho phép và sau một chuyến vận chuyển, số hàng cứu trợ được chở đi là $112$ tấn. Hỏi tổ chức đã thuê bao nhiêu chiếc xe mỗi loại?",
+  "moc": "có hai đại lượng chưa biết (số xe mỗi loại) và hai dữ kiện (tổng số xe, tổng số tấn hàng), nên lập hệ hai phương trình bậc nhất hai ẩn."
+ },
+ {
+  "ma_cau": "T1090000001069",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $9x^2-1=(3x+1)(3x-5)$.",
+  "moc": "vế trái $9x^2-1$ là hiệu hai bình phương nên phân tích được, và sẽ xuất hiện nhân tử chung $(3x+1)$ với vế phải."
+ },
+ {
+  "ma_cau": "T1090000001070",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $2\\sqrt{x^2-6x+9}-1=5$.",
+  "moc": "biểu thức dưới căn là một bình phương, nên căn thức trở thành giá trị tuyệt đối."
+ },
+ {
+  "ma_cau": "T1090000001071",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $4x-7\\le7x+1$.",
+  "moc": "đây là bất phương trình bậc nhất một ẩn; điểm cần nhớ là đổi chiều khi chia cho số âm."
+ },
+ {
+  "ma_cau": "T1090000001072",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+1}$ và $B=\\dfrac{x+15}{x-9}+\\dfrac{1}{\\sqrt{x}+3}-\\dfrac{4}{\\sqrt{x}-3}$ với $x\\ge0$, $x\\ne9$.\n1) Tính giá trị của biểu thức $A$ khi $x=25$.\n2) Chứng minh: $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$.\n3) Cho $P=A \\cdot B$. Tìm số nguyên $x$ lớn nhất để $P<\\dfrac{3}{5}$.",
+  "moc": "mẫu chung của $B$ là $x-9=(\\sqrt{x}-3)(\\sqrt{x}+3)$; rút gọn $B$ xong thì tích $P=A \\cdot B$ gọn lại rất nhiều và ý 3 trở thành một bất phương trình đơn giản."
+ },
+ {
+  "ma_cau": "T1090000001073",
+  "loai": "tu_luan",
+  "de": "Hai đội xe chở cát để san lấp một khu đất. Nếu hai đội cùng làm thì trong 18 ngày là xong. Nếu đội I làm trong 6 ngày, đội II làm trong 8 ngày thì xong được 40% công việc. Hỏi nếu mỗi đội làm một mình thì sau bao lâu xong công việc đó.",
+  "moc": "bài toán làm chung, làm riêng: lấy toàn bộ công việc là $1$, năng suất mỗi ngày của một đội bằng $1$ chia cho số ngày đội đó làm một mình."
+ },
+ {
+  "ma_cau": "T1090000001074",
+  "loai": "tra_loi_ngan",
+  "de": "Một ca nô đi xuôi một khúc sông $AB$ với vận tốc $30$ km/h sau đó đi ngược lại khúc sông đó. Tính chiều dài khúc sông $AB$ biết thời gian đi xuôi ít hơn thời gian đi ngược là $30$ phút; vận tốc của dòng nước là $3$ km/h và vận tốc riêng của ca nô không đổi.",
+  "dap_an": "60",
+  "moc": "vận tốc xuôi dòng bằng vận tốc riêng cộng vận tốc dòng nước, vận tốc ngược dòng bằng vận tốc riêng trừ vận tốc dòng nước; cùng một quãng đường $AB$ nên thời gian tỉ lệ nghịch với vận tốc."
+ },
+ {
+  "ma_cau": "T1090000001075",
+  "loai": "tu_luan",
+  "de": "Bác Minh đặt đóng một chiếc hộp đựng quà lưu niệm dạng hình hộp chữ nhật có thể tích là $4$ $dm^3$; mặt đáy $MNPQ$ là hình vuông. Để món quà trở nên đặc biệt, bác Minh muốn mạ bốn mặt xung quanh và mặt đáy trên $ABCD$ của chiếc hộp bằng kim loại quý. Tìm độ dài cạnh $MN$ và chiều cao $AM$ của hộp quà để tổng diện tích các mặt được mạ kim loại là nhỏ nhất.",
+  "moc": "thể tích cố định nên chiều cao biểu diễn được qua cạnh đáy, đưa diện tích cần mạ về một biểu thức theo một biến; sau đó chứng minh biểu thức đó không nhỏ hơn một hằng số bằng cách đưa hiệu về dạng có chứa một bình phương.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000001076",
+  "loai": "tu_luan",
+  "de": "Tính: $\\sqrt{12}-10\\sqrt{\\dfrac{3}{25}}+\\sqrt{75}$.",
+  "moc": "mỗi căn đều đưa được về dạng (một số) nhân $\\sqrt{3}$ nên cộng trừ được với nhau."
+ },
+ {
+  "ma_cau": "T1090000001077",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{x-2}{3}-x+5\\le\\dfrac{x+4}{4}+\\dfrac{2x-5}{3}$.",
+  "moc": "quy đồng rồi nhân hai vế với mẫu chung **dương** để khử mẫu mà không phải đổi chiều bất đẳng thức."
+ },
+ {
+  "ma_cau": "T1090000001078",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{2x}{2x-1}-\\dfrac{3-x}{(2x-1)(x+2)}=\\dfrac{3}{x+2}$.",
+  "dap_an": "0",
+  "moc": "phương trình có ẩn ở mẫu nên phải đặt điều kiện xác định trước và đối chiếu nghiệm sau khi giải."
+ },
+ {
+  "ma_cau": "T1090000001079",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+1}$ và $B=\\dfrac{x+15}{x-9}+\\dfrac{1}{\\sqrt{x}+3}-\\dfrac{4}{\\sqrt{x}-3}$ với $x\\ge0$, $x\\ne9$.\n1) Tính giá trị của biểu thức $A$ khi $x=25$.\n2) Chứng minh: $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$.\n3) Cho $P=A \\cdot B$. Tìm $x$ để $P=\\dfrac{1}{3}$.",
+  "moc": "ở ý 2 phải nhận ra $x-9=(\\sqrt{x}-3)(\\sqrt{x}+3)$ để chọn đúng mẫu chung; ở ý 3 dùng kết quả hai ý trước để $P$ gọn đi nhiều."
+ },
+ {
+  "ma_cau": "T1090000001080",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:\nCho hình chữ nhật có chiều dài hơn chiều rộng $5$ mét. Nếu tăng chiều dài thêm $3$ mét, tăng chiều rộng thêm $2$ mét thì diện tích tăng $91$ ($m^2$). Tìm chiều dài và chiều rộng ban đầu của hình chữ nhật.",
+  "moc": "diện tích tăng thêm là hiệu của diện tích hình mới và diện tích hình cũ; khi lập hiệu thì $x^2$ triệt tiêu, còn lại phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000001081",
+  "loai": "tra_loi_ngan",
+  "de": "Một doanh nghiệp dự định xây dựng $1$ bể lọc nước phục vụ sản xuất có dạng hình hộp chữ nhật không nắp với thể tích $400$ ($m^3$). Đáy bể dạng hình chữ nhật với chiều dài gấp $4$ lần chiều rộng. Giá thuê nhân công để xây bể được tính theo mét vuông (gồm đáy bể và các mặt xung quanh thành bể). Để chi phí thuê nhân công thấp nhất thì cần xây bể lọc nước có chiều rộng là bao nhiêu (m)?",
+  "dap_an": "5",
+  "moc": "chi phí tỉ lệ với diện tích xây, nên bài toán là tìm giá trị nhỏ nhất của diện tích đáy cộng bốn mặt bên khi thể tích cố định; nhỏ nhất được chứng minh bằng cách đưa hiệu về dạng có bình phương."
+ },
+ {
+  "ma_cau": "T1090000001137",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-(m-1)x-m=0$ (1) (với $x$ là ẩn số, $m$ là tham số). Xác định các giá trị của $m$ để phương trình (1) có hai nghiệm phân biệt $x_1$; $x_2$ thoả mãn điều kiện $x_1(3-x_2)+20\\ge3(3-x_2)$.",
+  "moc": "vế trái của phương trình phân tích được thành $(x+1)(x-m)$ nên hai nghiệm là $-1$ và $m$; điều kiện đề cho chỉ phụ thuộc tổng và tích hai nghiệm nên không phụ thuộc cách gọi $x_1$, $x_2$."
+ },
+ {
+  "ma_cau": "T1090000001175",
+  "loai": "tu_luan",
+  "de": "Hai người cùng xây một bức tường. Sau khi làm chung được $4$ giờ người thứ nhất nghỉ, người thứ hai làm thêm $8$ giờ nữa thì hoàn thành một bức tường. Hỏi ngay từ đầu nếu chỉ có một người xây thì sau bao lâu hoàn thành được bức tường? Biết người thứ nhất xây bức tường đó một mình nhanh hơn người thứ hai làm một mình là $6$ giờ.",
+  "moc": "người thứ hai làm tổng cộng $4+8=12$ giờ, người thứ nhất làm $4$ giờ, và phần việc hai người hoàn thành cộng lại bằng cả bức tường."
+ },
+ {
+  "ma_cau": "T1090000001179",
+  "loai": "tu_luan",
+  "de": "Để chở hết $120$ tấn hàng, một đội xe dự định dùng một số xe cùng loại. Lúc sắp khởi hành, đội xe được bổ sung thêm $5$ xe cùng loại, nhờ vậy so với dự định ban đầu mỗi xe phải chở ít hơn $2$ tấn hàng. Hỏi lúc đầu, đội có bao nhiêu xe ? (biết rằng khối lượng hàng mỗi xe phải chở bằng nhau)",
+  "moc": "số tấn mỗi xe chở bằng $120$ chia cho số xe, và sau khi thêm xe thì mỗi xe chở ít hơn $2$ tấn."
+ },
+ {
+  "ma_cau": "T1090000001525",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm một số tự nhiên có hai chữ số, tổng các chữ số của nó bằng $11$, nếu đổi chỗ hai chữ số hàng chục và hàng đơn vị cho nhau thì số đó tăng thêm $27$ đơn vị.",
+  "dap_an": "47",
+  "moc": "số có hai chữ số $\\overline{ab}$ bằng $10a+b$, nên đổi chỗ hai chữ số chính là thay $10a+b$ bằng $10b+a$."
+ },
+ {
+  "ma_cau": "T1090000001577",
+  "loai": "tu_luan",
+  "de": "Minh mua hai loại hàng và phải trả tổng cộng $165\\,000$ đồng, trong đó đã bao gồm $15\\,000$ đồng là tiền thuế giá trị gia tăng (viết tắt là VAT). Biết thuế VAT với loại hàng thứ nhất là $12\\%$ và thuế VAT với loại hàng thứ hai là $9\\%$. Hỏi giá tiền của mỗi loại hàng khi chưa niêm yết là bao nhiêu?",
+  "moc": "tiền thuế bằng phần trăm của giá chưa thuế, nên tổng giá chưa thuế bằng tổng số tiền phải trả trừ đi tiền thuế."
+ },
+ {
+  "ma_cau": "T1090000001587",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình sau:\n$\\begin{cases} 2x+y=7 \\\\ -x+4y=10 \\end{cases}$",
+  "moc": "phương trình thứ nhất có hệ số của $y$ bằng $1$ nên rút $y$ theo $x$ rồi thế là gọn nhất."
+ },
+ {
+  "ma_cau": "T1090000001588",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình sau:\n$\\begin{cases} 0{,}3x+0{,}5y=31{,}5 \\\\ x-2y=1{,}5 \\end{cases}$",
+  "moc": "phương trình thứ hai có hệ số của $x$ bằng $1$ nên rút $x$ theo $y$ rồi thế, làm việc với số thập phân cẩn thận."
+ },
+ {
+  "ma_cau": "T1090000001591",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình sau:\n$\\begin{cases} 2(x+2y)-3(2x-4y)=5 \\\\ 3(x+2y)+2(2x-4y)=1 \\end{cases}$",
+  "moc": "hai nhóm $x+2y$ và $2x-4y$ lặp lại ở cả hai phương trình nên đặt chúng làm ẩn phụ."
+ },
+ {
+  "ma_cau": "T1090000001592",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình sau:\n$\\begin{cases} \\dfrac{15}{x}-\\dfrac{7}{y}=9 \\\\ \\dfrac{4}{x}+\\dfrac{9}{y}=35 \\end{cases}$",
+  "moc": "ẩn nằm ở mẫu và chỉ xuất hiện dưới dạng $\\dfrac{1}{x}$, $\\dfrac{1}{y}$ nên đặt hai biểu thức này làm ẩn phụ."
+ },
+ {
+  "ma_cau": "T1090000001593",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình sau:\n$\\begin{cases} 3\\sqrt{x-1}+2\\sqrt{y+2}=13 \\\\ 2\\sqrt{x-1}-\\sqrt{y+2}=4 \\end{cases}$",
+  "moc": "hai căn $\\sqrt{x-1}$ và $\\sqrt{y+2}$ đóng vai ẩn phụ nên hệ trở thành hệ bậc nhất hai ẩn."
+ },
+ {
+  "ma_cau": "T1090000001594",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình sau:\n$\\begin{cases} \\dfrac{2}{x-3}-\\dfrac{7}{y+1}=25 \\\\ \\dfrac{3}{x-3}+\\dfrac{5}{y+1}=-9 \\end{cases}$",
+  "moc": "hai biểu thức $\\dfrac{1}{x-3}$ và $\\dfrac{1}{y+1}$ lặp lại ở cả hai phương trình nên đặt làm ẩn phụ."
+ },
+ {
+  "ma_cau": "T1090000001595",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình sau:\n$\\begin{cases} \\dfrac{7}{\\sqrt{x}-7}-\\dfrac{4}{\\sqrt{y}+6}=\\dfrac{5}{3} \\\\ \\dfrac{5}{\\sqrt{x}-7}+\\dfrac{3}{\\sqrt{y}+6}=2\\dfrac{1}{6} \\end{cases}$",
+  "moc": "hai phân thức $\\dfrac{1}{\\sqrt{x}-7}$ và $\\dfrac{1}{\\sqrt{y}+6}$ lặp lại ở cả hai phương trình nên đặt làm ẩn phụ, trước đó phải đổi hỗn số $2\\dfrac{1}{6}$ thành phân số."
+ },
+ {
+  "ma_cau": "T1090000001596",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình sau:\n$\\begin{cases} \\dfrac{1}{2x+y}-\\dfrac{3}{x-y}=1 \\\\ \\dfrac{5}{2x+y}+\\dfrac{2}{x-y}=22 \\end{cases}$",
+  "moc": "hai biểu thức $\\dfrac{1}{2x+y}$ và $\\dfrac{1}{x-y}$ lặp lại ở cả hai phương trình nên đặt làm ẩn phụ."
+ },
+ {
+  "ma_cau": "T1090000001597",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình sau:\n$\\begin{cases} x^2-2x-2y=1 \\\\ 3(x-1)^2+3y=1 \\end{cases}$",
+  "moc": "chỉ có $x$ dưới dạng $(x-1)^2$ nếu viết $x^2-2x=(x-1)^2-1$, nên đặt $t=(x-1)^2$ để được hệ bậc nhất hai ẩn $t$, $y$."
+ },
+ {
+  "ma_cau": "T1090000001599",
+  "loai": "tu_luan",
+  "de": "Trong tháng thứ nhất, hai tổ sản xuất được $750$ chi tiết máy. So với tháng thứ nhất, trong tháng thứ hai, tổ một sản xuất vượt $15\\%$, tổ hai sản xuất vượt $10\\%$ nên trong tháng này, cả hai tổ đã sản xuất được $845$ chi tiết máy. Hỏi trong tháng thứ nhất mỗi tổ sản xuất được bao nhiêu chi tiết máy?",
+  "moc": "tháng thứ hai, tổ một làm $115\\%$ và tổ hai làm $110\\%$ số chi tiết của tháng thứ nhất, nên cần hai ẩn là số chi tiết tháng thứ nhất của từng tổ."
+ },
+ {
+  "ma_cau": "T1090000001600",
+  "loai": "tra_loi_ngan",
+  "de": "Lớp 9A và lớp 9B của một trường THCS dự định làm $90$ chiếc đèn ông sao để tặng các em thiếu nhi nhân dịp Tết Trung Thu. Nếu lớp 9A làm trong $2$ ngày và lớp 9B làm trong $1$ ngày thì được $23$ chiếc đèn; nếu lớp 9A làm trong $1$ ngày và lớp 9B làm trong $2$ ngày thì được $22$ chiếc đèn. Biết rằng năng suất làm việc của từng lớp là không đổi, hỏi nếu cả hai lớp cùng làm thì hết bao nhiêu ngày để hoàn thành công việc đã dự định?",
+  "dap_an": "6",
+  "moc": "cần năng suất mỗi ngày của từng lớp (số đèn làm được trong một ngày), sau đó lấy tổng số đèn chia cho năng suất chung của hai lớp."
+ },
+ {
+  "ma_cau": "T1090000001603",
+  "loai": "tu_luan",
+  "de": "Một người mua hai loại hàng và phải trả tổng cộng $21{,}7$ triệu đồng, kể cả thuế giá trị gia tăng (VAT) với mức $10\\%$ đối với loại hàng thứ nhất và $8\\%$ đối với loại hàng thứ hai. Nếu thuế VAT là $9\\%$ đối với cả hai loại hàng thì người đó phải trả tổng cộng $21{,}8$ triệu đồng. Hỏi nếu không kể thuế VAT thì người đó phải trả bao nhiêu tiền cho mỗi loại hàng?",
+  "moc": "số tiền khi chưa tính VAT của mỗi loại hàng không đổi giữa hai trường hợp, còn số tiền phải trả bằng giá chưa thuế nhân với một cộng mức VAT (đổi phần trăm ra số thập phân)."
+ },
+ {
+  "ma_cau": "T1090000001604",
+  "loai": "tu_luan",
+  "de": "Một người đi xe đạp từ $A$ đến $B$ cách nhau $60\\ \\text{km}$. Sau $1$ giờ $45$ phút, một xe máy cũng xuất phát từ $A$ và đến $B$ sớm hơn xe đạp $2$ giờ. Tính tốc độ của mỗi xe, biết rằng tốc độ của xe máy gấp $4$ lần tốc độ của xe đạp.",
+  "moc": "xe máy xuất phát muộn $1$ giờ $45$ phút nhưng đến sớm hơn $2$ giờ, nên thời gian đi của xe đạp nhiều hơn thời gian đi của xe máy đúng $3$ giờ $45$ phút."
+ },
+ {
+  "ma_cau": "T1090000001605",
+  "loai": "tu_luan",
+  "de": "Một chiếc xe khách đi từ Thành phố Hồ Chí Minh đến Cần Thơ, quãng đường dài $170\\ \\text{km}$. Sau khi xe khách xuất phát $15$ phút, một chiếc xe tải bắt đầu đi từ Cần Thơ về Thành phố Hồ Chí Minh và gặp xe khách sau đó $1$ giờ $45$ phút. Tính vận tốc của mỗi xe, biết rằng mỗi giờ xe khách đi nhanh hơn xe tải $10\\ \\text{km}$.",
+  "moc": "hai xe đi ngược chiều và gặp nhau nên tổng quãng đường hai xe đã đi bằng $170\\ \\text{km}$; xe khách đã đi lâu hơn xe tải $15$ phút."
+ },
+ {
+  "ma_cau": "T1090000001757",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(3x-2)^2-25=0$.",
+  "moc": "vế trái là hiệu của hai bình phương nên phân tích được thành tích."
+ },
+ {
+  "ma_cau": "T1090000001760",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(2x+3)^2=(x-5)^2$.",
+  "moc": "hai vế là hai bình phương nên chuyển vế sẽ được hiệu hai bình phương, phân tích được thành tích."
+ },
+ {
+  "ma_cau": "T1090000001897",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-3}$; $B=\\dfrac{7}{\\sqrt{x}+1}-\\dfrac{12}{(\\sqrt{x}+1)(3-\\sqrt{x})}$ với $x\\ge0$; $x\\ne9$.\na) Tính giá trị của $A$ khi $x=\\dfrac{9}{4}$.\nb) Rút gọn $M=A-B$.\nc) Tìm các giá trị của $x$ sao cho $M^2<\\dfrac{25}{4}$.",
+  "moc": "đổi dấu phân thức có mẫu chứa $3-\\sqrt{x}$ để mẫu chung là $(\\sqrt{x}+1)(\\sqrt{x}-3)$; ở ý c, $M^2<\\dfrac{25}{4}$ nghĩa là $-\\dfrac{5}{2}<M<\\dfrac{5}{2}$."
+ },
+ {
+  "ma_cau": "T1090000001900",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}+1}{x+\\sqrt{x}+1}$ và $B=\\dfrac{\\sqrt{x}}{x\\sqrt{x}-1}+\\dfrac{1}{\\sqrt{x}-1}$ với $x\\ge0$, $x\\ne1$.\na) Tính giá trị của biểu thức $A$ khi $x=4$.\nb) Rút gọn biểu thức $C=\\dfrac{A}{B}$.\nc) Tìm các giá trị của $x$ để biểu thức $C$ đạt giá trị nhỏ nhất.",
+  "moc": "mẫu $x\\sqrt{x}-1$ phân tích được thành $(\\sqrt{x}-1)(x+\\sqrt{x}+1)$ nên là mẫu chung của $B$; sau khi chia, $C$ tách được thành $1-\\dfrac{2}{\\sqrt{x}+1}$ để tìm giá trị nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1090000001905",
+  "loai": "tu_luan",
+  "de": "Cho các biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}+\\dfrac{2}{x-\\sqrt{x}}$ và $B=\\dfrac{1}{\\sqrt{x}-1}$ với $x>0$; $x\\ne1$.\na) Tính giá trị của biểu thức $B$ khi $x=9$.\nb) Đặt $C=A:B$, rút gọn biểu thức $C$.\nc) Tìm giá trị của $x$ để $C=3$.\nd) So sánh $C$ với $\\dfrac{1}{4}$.\ne) Chứng minh $C>2$.\nf) Tìm $x$ nguyên để biểu thức $C$ có giá trị nguyên.\ng) Tìm giá trị nhỏ nhất của biểu thức $C$.\nh) Tìm các giá trị của $m$ để $x$ thoả mãn bất phương trình $-\\sqrt{x}\\cdot C>\\sqrt{x}+m-3$.",
+  "moc": "sau khi rút gọn $C=\\dfrac{x+2}{\\sqrt{x}}=\\sqrt{x}+\\dfrac{2}{\\sqrt{x}}$, các ý c đến g đều dùng dạng này; ý h có $-\\sqrt{x}\\cdot C=-(x+2)$ nên bất phương trình chỉ còn $m<1-x-\\sqrt{x}$."
+ },
+ {
+  "ma_cau": "T1090000002021",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} x-y=3 \\\\ 3x-4y=2 \\end{cases}$.",
+  "moc": "phương trình thứ nhất có hệ số của $x$ bằng $1$, nên rút $x$ theo $y$ rồi thế vào phương trình thứ hai là gọn nhất."
+ },
+ {
+  "ma_cau": "T1090000002022",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} 2x-3y=11 \\\\ 0{,}8x+1{,}2y=1 \\end{cases}$.",
+  "moc": "hai hệ số của $y$ là $-3$ và $1{,}2$, nhân phương trình thứ hai với $5$ sẽ bỏ được số thập phân và nhân phương trình thứ nhất với $2$ sẽ được hai hệ số của $y$ đối nhau để cộng đại số."
+ },
+ {
+  "ma_cau": "T1090000002023",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} 2x-y=5 \\\\ 3x+y=10 \\end{cases}$.",
+  "moc": "hai hệ số của $y$ là $-1$ và $1$ đối nhau, nên cộng từng vế hai phương trình là khử ngay được $y$."
+ },
+ {
+  "ma_cau": "T1090000002024",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} 3x=-2(y-5) \\\\ 5x+3y=-5 \\end{cases}$.",
+  "moc": "phải phá ngoặc và chuyển vế để phương trình thứ nhất về dạng $ax+by=c$ trước khi dùng phương pháp cộng đại số."
+ },
+ {
+  "ma_cau": "T1090000002025",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} 2(x+y)=3x-y+7 \\\\ 3(x-2y)=x+y+8 \\end{cases}$.",
+  "moc": "hệ có ngoặc nên phải phá ngoặc, chuyển vế, thu gọn từng phương trình về dạng $ax+by=c$ rồi mới giải."
+ },
+ {
+  "ma_cau": "T1090000002026",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} (x-1)(y+1)=xy+4 \\\\ (x+2)(y-1)=xy-10 \\end{cases}$.",
+  "moc": "khi nhân đa thức ở mỗi vế xuất hiện hạng tử $xy$ giống nhau ở hai vế nên triệt tiêu, hệ trở thành hệ bậc nhất hai ẩn."
+ },
+ {
+  "ma_cau": "T1090000002027",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} \\dfrac{2}{x-2}+\\dfrac{1}{y+1}=3 \\\\ \\dfrac{4}{x-2}-\\dfrac{3}{y+1}=1 \\end{cases}$.",
+  "moc": "ẩn $x$, $y$ nằm ở mẫu nhưng luôn xuất hiện dưới dạng $\\dfrac{1}{x-2}$ và $\\dfrac{1}{y+1}$, nên đặt hai biểu thức này làm ẩn phụ để được hệ bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002028",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} \\dfrac{1}{x-1}-\\dfrac{2}{y+3}=7 \\\\ \\dfrac{3}{x-1}+\\dfrac{4}{y+3}=1 \\end{cases}$.",
+  "moc": "đặt $u=\\dfrac{1}{x-1}$ và $v=\\dfrac{1}{y+3}$ để hệ trở thành hệ bậc nhất hai ẩn $u$, $v$."
+ },
+ {
+  "ma_cau": "T1090000002029",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases} \\dfrac{1}{x-2}+3(y+3)=7 \\\\ \\dfrac{-3}{x-2}+2(y+3)=1 \\end{cases}$.",
+  "moc": "hai phương trình chỉ chứa hai biểu thức $\\dfrac{1}{x-2}$ và $y+3$, nên đặt hai biểu thức này làm ẩn phụ để được hệ bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002030",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(x+2)(x-1)=0$.",
+  "moc": "vế trái đã là tích của hai nhân tử và vế phải bằng $0$, nên chỉ cần cho từng nhân tử bằng $0$."
+ },
+ {
+  "ma_cau": "T1090000002031",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $2x(x-3)=x-3$.",
+  "moc": "hai vế có chung nhân tử $x-3$, không được chia hai vế cho $x-3$ vì sẽ mất nghiệm; phải chuyển vế rồi đặt nhân tử chung."
+ },
+ {
+  "ma_cau": "T1090000002032",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(5x-4)^2-(3x-2)^2=0$.",
+  "moc": "vế trái là hiệu hai bình phương, dùng hằng đẳng thức $A^2-B^2=(A-B)(A+B)$ để đưa về phương trình tích."
+ },
+ {
+  "ma_cau": "T1090000002033",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x+2}{x-2}-\\dfrac{5}{x}=\\dfrac{8}{x^2-2x}$.",
+  "dap_an": "1",
+  "moc": "phương trình có ẩn ở mẫu nên phải tìm điều kiện xác định trước, quy đồng khử mẫu rồi loại các nghiệm không thoả điều kiện."
+ },
+ {
+  "ma_cau": "T1090000002034",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x-7}{x}=\\dfrac{49}{x(x-7)}+\\dfrac{3x}{x-7}$.",
+  "dap_an": "-7",
+  "moc": "mẫu chung của ba phân thức là $x(x-7)$; sau khi khử mẫu phải loại nghiệm làm mẫu bằng $0$."
+ },
+ {
+  "ma_cau": "T1090000002035",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $x+3>5$.",
+  "moc": "chuyển hạng tử tự do sang vế phải; cộng hoặc trừ cùng một số vào hai vế thì chiều bất đẳng thức không đổi."
+ },
+ {
+  "ma_cau": "T1090000002036",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $2x-7>8-x$.",
+  "moc": "gom các hạng tử chứa $x$ về một vế và các số về vế còn lại, rồi chia hai vế cho hệ số dương của $x$."
+ },
+ {
+  "ma_cau": "T1090000002037",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $2x+3(x+1)>5x-(2x-4)$.",
+  "moc": "phá ngoặc ở cả hai vế (chú ý dấu trừ đứng trước ngoặc ở vế phải) rồi thu gọn để về bất phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002038",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $(x+1)(2x-1)<2x^2-4x+1$.",
+  "moc": "sau khi khai triển vế trái, hạng tử $2x^2$ xuất hiện ở cả hai vế nên triệt tiêu, bất phương trình trở thành bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002039",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-6}{3}\\le\\dfrac{2x+1}{4}$.",
+  "moc": "nhân hai vế với mẫu chung dương để khử mẫu, rồi giải như bất phương trình bậc nhất; khi chia cho số âm phải đổi chiều."
+ },
+ {
+  "ma_cau": "T1090000002040",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{2x-3}{2}>\\dfrac{8x-11}{6}$.",
+  "moc": "nhân hai vế với mẫu chung $6>0$ để khử mẫu rồi giải bất phương trình bậc nhất; chia cho số âm thì đổi chiều."
+ },
+ {
+  "ma_cau": "T1090000002041",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-2}{3}-\\dfrac{x+1}{4}\\le\\dfrac{x-2}{6}$.",
+  "moc": "mẫu chung của ba phân số là $12$, nhân hai vế với $12>0$ để khử mẫu; chú ý dấu trừ đứng trước phân số $\\dfrac{x+1}{4}$."
+ },
+ {
+  "ma_cau": "T1090000002042",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-1}{2}+\\dfrac{2-x}{3}\\le\\dfrac{3x-3}{4}$.",
+  "moc": "mẫu chung của ba phân số là $12$, nhân hai vế với $12>0$ để khử mẫu rồi đưa về bất phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002043",
+  "loai": "tu_luan",
+  "de": "Tìm hai số tự nhiên, biết rằng tổng của chúng bằng $2021$ và hiệu của số lớn và số bé bằng $15$.",
+  "moc": "hai đại lượng cần tìm là hai số, đề cho tổng và hiệu của chúng nên lập được ngay hệ hai phương trình bậc nhất hai ẩn."
+ },
+ {
+  "ma_cau": "T1090000002044",
+  "loai": "tra_loi_ngan",
+  "de": "Một thửa ruộng hình chữ nhật có chiều rộng ngắn hơn chiều dài $45\\ \\text{m}$. Tính diện tích thửa ruộng, biết rằng nếu chiều dài giảm đi $2$ lần và chiều rộng tăng lên $3$ lần thì chu vi thửa ruộng không thay đổi.",
+  "dap_an": "900",
+  "moc": "muốn tính diện tích phải biết hai kích thước, nên đặt chiều dài, chiều rộng làm ẩn rồi lập hệ từ hai dữ kiện của đề."
+ },
+ {
+  "ma_cau": "T1090000002045",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chu vi bằng $34\\ \\text{m}$. Nếu tăng thêm chiều dài $3\\ \\text{m}$ và chiều rộng $2\\ \\text{m}$ thì diện tích tăng thêm $45\\ \\text{m}^2$. Hãy tính chiều dài và chiều rộng của mảnh vườn.",
+  "moc": "chu vi cho tổng chiều dài và chiều rộng; diện tích mới trừ diện tích cũ cho một phương trình bậc nhất sau khi các hạng tử $xy$ triệt tiêu."
+ },
+ {
+  "ma_cau": "T1090000002046",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có độ dài đường chéo là $13\\ \\text{m}$ và chiều dài lớn hơn chiều rộng là $7\\ \\text{m}$. Tính chiều dài và chiều rộng của mảnh đất đó.",
+  "moc": "đường chéo chia hình chữ nhật thành hai tam giác vuông, nên chiều dài, chiều rộng và đường chéo liên hệ bằng định lí Pythagore."
+ },
+ {
+  "ma_cau": "T1090000002047",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có diện tích là $168\\ \\text{m}^2$. Nếu giảm chiều dài đi $1\\ \\text{m}$ và tăng chiều rộng thêm $1\\ \\text{m}$ thì mảnh vườn đó trở thành hình vuông. Tính chiều dài, chiều rộng của mảnh vườn.",
+  "moc": "hình vuông có hai cạnh bằng nhau, nên chiều dài sau khi giảm $1\\ \\text{m}$ bằng chiều rộng sau khi tăng $1\\ \\text{m}$, từ đó biết chiều dài hơn chiều rộng bao nhiêu."
+ },
+ {
+  "ma_cau": "T1090000002048",
+  "loai": "tra_loi_ngan",
+  "de": "Một ô tô đi từ $A$ đến $B$ với vận tốc dự định trong một thời gian dự định. Nếu ô tô tăng vận tốc thêm $3\\ \\text{km/h}$ thì thời gian rút ngắn được $2$ giờ so với dự định. Nếu ô tô giảm vận tốc đi $3\\ \\text{km/h}$ thì thời gian đi tăng hơn $3$ giờ so với dự định. Tính độ dài quãng đường $AB$.",
+  "dap_an": "180",
+  "moc": "quãng đường không đổi trong cả ba trường hợp, nên viết quãng đường bằng vận tốc nhân thời gian ở mỗi trường hợp rồi cho bằng nhau."
+ },
+ {
+  "ma_cau": "T1090000002049",
+  "loai": "tu_luan",
+  "de": "Một ca nô chạy trên sông trong $8$ giờ, xuôi dòng $81\\ \\text{km}$ và ngược dòng $105\\ \\text{km}$. Một lần khác cũng chạy trên khúc sông đó, ca nô này chạy trong $4$ giờ, xuôi dòng $54\\ \\text{km}$ và ngược dòng $42\\ \\text{km}$. Hãy tính vận tốc khi xuôi dòng và ngược dòng của ca nô, biết vận tốc của dòng nước và vận tốc riêng của ca nô không đổi.",
+  "moc": "vì vận tốc riêng và vận tốc dòng nước không đổi nên vận tốc xuôi dòng và vận tốc ngược dòng cũng không đổi ở cả hai lần chạy, và thời gian bằng quãng đường chia vận tốc."
+ },
+ {
+  "ma_cau": "T1090000002050",
+  "loai": "tu_luan",
+  "de": "Hai bạn An và Bình cùng may khẩu trang để ủng hộ địa phương đang có dịch bệnh Covid-19, thì mất $2$ ngày mới hoàn thành công việc. Nếu chỉ có một mình bạn An làm việc trong $4$ ngày rồi nghỉ và bạn Bình làm tiếp trong $1$ ngày nữa thì hoàn thành công việc. Hỏi mỗi người làm riêng một mình thì sau bao lâu sẽ hoàn thành công việc?",
+  "moc": "coi cả công việc là $1$, năng suất một ngày của mỗi người bằng nghịch đảo số ngày làm riêng xong, và khối lượng công việc bằng năng suất nhân thời gian."
+ },
+ {
+  "ma_cau": "T1090000002051",
+  "loai": "tu_luan",
+  "de": "Một đội công nhân $A$ và $B$ làm chung một công việc và dự định hoàn thành trong $12$ ngày. Khi làm chung được $8$ ngày thì đội $A$ được điều động đi làm việc khác, đội $B$ tiếp tục làm phần việc còn lại. Kể từ khi làm một mình, do cải tiến cách làm nên năng suất của đội $B$ tăng gấp đôi, do đó đội $B$ đã hoàn thành phần việc còn lại trong $8$ ngày tiếp theo. Hỏi với năng suất ban đầu thì mỗi đội làm một mình sẽ hoàn thành công việc đó trong bao lâu?",
+  "moc": "làm chung $8$ trong $12$ ngày dự định thì đã xong $\\dfrac{8}{12}$ công việc, phần còn lại do đội $B$ làm với năng suất gấp đôi."
+ },
+ {
+  "ma_cau": "T1090000002052",
+  "loai": "tu_luan",
+  "de": "Nhằm đáp ứng nhu cầu sử dụng khẩu trang chống dịch COVID-19, theo kế hoạch, $2$ tổ sản xuất của một nhà máy dự định làm $720\\,000$ khẩu trang. Do áp dụng kĩ thuật mới nên tổ I đã sản xuất vượt kế hoạch $15\\%$ và tổ II vượt kế hoạch $12\\%$, vì vậy họ đã làm được $819\\,000$ khẩu trang. Hỏi theo kế hoạch số khẩu trang của mỗi tổ sản xuất là bao nhiêu?",
+  "moc": "vượt kế hoạch $15\\%$ nghĩa là làm được $115\\%$ kế hoạch, nên số khẩu trang thực làm của mỗi tổ bằng số theo kế hoạch nhân $1{,}15$ hoặc $1{,}12$."
+ },
+ {
+  "ma_cau": "T1090000002053",
+  "loai": "tu_luan",
+  "de": "Hai tổ sản xuất được giao làm $800$ sản phẩm trong $1$ thời gian quy định, nhờ tăng năng suất lao động, tổ $1$ vượt mức $10\\%$, tổ hai vượt mức $20\\%$ nên cả hai tổ đã làm được $910$ sản phẩm. Tính số sản phẩm phải làm theo kế hoạch của mỗi tổ.",
+  "moc": "vượt mức $10\\%$ nghĩa là làm được $110\\%$ số sản phẩm theo kế hoạch, nên số sản phẩm thực làm bằng số theo kế hoạch nhân $1{,}1$ hoặc $1{,}2$."
+ },
+ {
+  "ma_cau": "T1090000002054",
+  "loai": "tu_luan",
+  "de": "Trong một kỳ thi, hai trường $A$, $B$ có tổng cộng $350$ học sinh dự thi. Kết quả là hai trường có tổng cộng $338$ học sinh trúng tuyển. Tính ra thì trường $A$ có $97\\%$ và trường $B$ có $96\\%$ học sinh dự thi trúng tuyển. Hỏi mỗi trường có bao nhiêu thí sinh dự thi?",
+  "moc": "số học sinh trúng tuyển của mỗi trường bằng tỉ lệ phần trăm nhân số học sinh dự thi của trường đó."
+ },
+ {
+  "ma_cau": "T1090000002055",
+  "loai": "tu_luan",
+  "de": "Chú Hùng đầu tư $600$ triệu đồng vào hai khoản: mua trái phiếu doanh nghiệp với lãi suất $7\\%$ một năm và mua trái phiếu chính phủ với lãi suất $6\\%$ một năm. Cuối năm Chú Hùng nhận được $40{,}5$ triệu đồng tiền lãi. Hỏi Chú Hùng đã đầu tư mỗi khoản bao nhiêu tiền.",
+  "moc": "tiền lãi của mỗi khoản bằng lãi suất nhân số tiền đầu tư vào khoản đó, và tổng tiền đầu tư là $600$ triệu đồng."
+ },
+ {
+  "ma_cau": "T1090000002056",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng thời trang trong một quý đã nhập hàng với tổng số vốn là $800$ triệu và bán hết hàng trong quý đó. Cửa hàng gồm $2$ loại thời trang nam và thời trang nữ. Biết thời trang nam lãi $15\\%$ và thời trang nữ lãi $20\\%$, tổng số tiền lãi của quý đó là $145$ triệu đồng. Tính số vốn cửa hàng đã nhập cho mỗi loại thời trang trên.",
+  "moc": "tiền lãi của mỗi loại hàng bằng tỉ lệ lãi nhân số vốn nhập loại hàng đó, và tổng vốn là $800$ triệu đồng."
+ },
+ {
+  "ma_cau": "T1090000002057",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $A=3\\sqrt{\\dfrac{1}{3}}+\\dfrac{1}{2}\\sqrt{48}+\\sqrt{75}$.",
+  "moc": "đưa mọi số hạng về dạng một số nhân với cùng một căn $\\sqrt{3}$ rồi cộng trừ các số hạng cùng chứa căn đó."
+ },
+ {
+  "ma_cau": "T1090000002058",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $B=3\\sqrt{20}-20\\sqrt{\\dfrac{1}{5}}-\\dfrac{4}{\\sqrt{5}+\\sqrt{3}}$.",
+  "moc": "phân thức có mẫu chứa căn nên trục căn thức ở mẫu bằng biểu thức liên hợp, các số hạng còn lại đưa về cùng chứa $\\sqrt{5}$ rồi cộng trừ."
+ },
+ {
+  "ma_cau": "T1090000002059",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $T=\\left(\\sqrt{\\dfrac{1}{2}}+\\sqrt{4{,}5}+\\sqrt{12{,}5}\\right)\\cdot\\sqrt{2}$.",
+  "dap_an": "9",
+  "moc": "nhân $\\sqrt{2}$ vào từng số hạng trong ngoặc, dùng $\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{ab}$ để mỗi số hạng trở thành căn của một số chính phương."
+ },
+ {
+  "ma_cau": "T1090000002060",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $C=\\sqrt{20}-3\\sqrt{125}-5\\sqrt{45}$.",
+  "moc": "đưa thừa số chính phương ra ngoài dấu căn ở cả ba số hạng để chúng cùng chứa $\\sqrt{5}$ rồi cộng trừ."
+ },
+ {
+  "ma_cau": "T1090000002061",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $D=\\dfrac{3}{\\sqrt{3}-\\sqrt{2}}-2\\sqrt{(\\sqrt{2}-\\sqrt{3})^2}-5\\sqrt{2}$.",
+  "moc": "trục căn thức ở mẫu của phân thức, và dùng $\\sqrt{A^2}=|A|$ rồi xét dấu của $\\sqrt{2}-\\sqrt{3}$ để bỏ dấu giá trị tuyệt đối."
+ },
+ {
+  "ma_cau": "T1090000002062",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $E=-3\\sqrt{80}+7\\sqrt{45}-\\sqrt{500}$.",
+  "moc": "đưa thừa số chính phương ra ngoài dấu căn ở cả ba số hạng để chúng cùng chứa $\\sqrt{5}$ rồi cộng trừ."
+ },
+ {
+  "ma_cau": "T1090000002063",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $F=\\sqrt{(\\sqrt{3}-2)^2}+\\sqrt{19+8\\sqrt{3}}$.",
+  "dap_an": "6",
+  "moc": "căn thứ nhất dùng $\\sqrt{A^2}=|A|$ và xét dấu; căn thứ hai có biểu thức dưới căn là bình phương của một tổng nên viết lại $19+8\\sqrt{3}$ dưới dạng bình phương."
+ },
+ {
+  "ma_cau": "T1090000002064",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $G=\\dfrac{\\sqrt{14}}{\\sqrt{7}}-\\dfrac{5}{1+\\sqrt{2}}+\\dfrac{\\sqrt{28}-2\\sqrt{3}}{\\sqrt{7}-\\sqrt{3}}$.",
+  "moc": "mỗi phân thức xử lí một cách riêng: khai căn thương ở số hạng đầu, trục căn thức ở số hạng thứ hai, đưa thừa số ra ngoài rồi rút gọn nhân tử chung ở số hạng thứ ba."
+ },
+ {
+  "ma_cau": "T1090000002065",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $H=\\dfrac{5+2\\sqrt{5}}{\\sqrt{5}}-\\dfrac{1}{\\sqrt{5}-2}$.",
+  "dap_an": "0",
+  "moc": "phân thức thứ nhất rút gọn được bằng cách đặt $\\sqrt{5}$ làm nhân tử chung ở tử, phân thức thứ hai trục căn thức ở mẫu; hai kết quả bằng nhau."
+ },
+ {
+  "ma_cau": "T1090000002066",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$; $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}+\\dfrac{2-3\\sqrt{x}}{x-4}$ với $x>0$ và $x\\ne4$.\n1) Tính giá trị của $A$ khi $x=9$.\n2) Rút gọn biểu thức $B$.\n3) Tìm các giá trị nguyên của $x$ để $\\dfrac{B}{A}>\\dfrac{5}{4}$.",
+  "moc": "muốn giải ý 3 cần rút gọn $B$ ở ý 2 trước, rồi lập $\\dfrac{B}{A}$ và đưa bất phương trình về dạng so sánh $\\sqrt{x}$ với một số."
+ },
+ {
+  "ma_cau": "T1090000002067",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{2\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-3}+\\dfrac{3-11\\sqrt{x}}{9-x}$; $B=\\dfrac{\\sqrt{x}-3}{\\sqrt{x}+1}$ với $0\\le x\\ne9$.\na) Tính giá trị của $B$ tại $x=36$.\nb) Rút gọn $A$.\nc) Tìm số nguyên $x$ để $P=A\\cdot B$ là số nguyên.",
+  "moc": "ý c dùng kết quả rút gọn $A$ ở ý b; sau khi nhân với $B$, tích $P$ viết được dưới dạng một số trừ một phân thức, từ đó chặn được các giá trị nguyên của $P$."
+ },
+ {
+  "ma_cau": "T1090000002068",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+2}$; $B=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}-\\dfrac{3}{\\sqrt{x}+2}+\\dfrac{12}{4-x}$ ($x\\ge0$; $x\\ne4$).\na) Tính giá trị biểu thức $A$ tại $x=25$.\nb) Chứng minh: $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}$.\nc) Biết $P=A\\cdot B$; tìm giá trị của $x$ để $|P|>P$.",
+  "moc": "ý c dùng kết quả của ý b để tính $P$ gọn, rồi nhận ra $|P|>P$ chỉ xảy ra khi $P$ âm."
+ },
+ {
+  "ma_cau": "T1090000002069",
+  "loai": "trac_nghiem",
+  "de": "Bạn Nga có $100$ nghìn đồng. Nga muốn mua một cái bút giá $15$ nghìn đồng và một số quyển vở, mỗi quyển giá $8$ nghìn đồng. Hỏi bạn Nga có thể mua được nhiều nhất bao nhiêu quyển vở?",
+  "lua_chon": [
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$"
+  ],
+  "dap_an": "B",
+  "moc": "số tiền phải trả cho bút và vở không được vượt quá số tiền Nga có, nên bài toán dẫn tới một bất phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002070",
+  "loai": "trac_nghiem",
+  "de": "Hệ phương trình $\\begin{cases} x+2y=1 \\\\ 2x-y=2 \\end{cases}$ có nghiệm $(x;y)=(a;b)$, khi đó $a^{2025}+b^{2026}$ có giá trị bằng:",
+  "lua_chon": [
+   "$1$",
+   "$2025$",
+   "$2026$",
+   "$2$"
+  ],
+  "dap_an": "A",
+  "moc": "phải giải hệ để tìm đúng cặp $(a;b)$ trước, rồi mới thay vào biểu thức có số mũ lớn."
+ },
+ {
+  "ma_cau": "T1090000002071",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $x$ thoả mãn $\\sqrt{2x-3}=3$ là:",
+  "lua_chon": [
+   "$3$",
+   "$6$",
+   "$9$",
+   "$12$"
+  ],
+  "dap_an": "B",
+  "moc": "phương trình có ẩn trong dấu căn, hai vế đều không âm nên bình phương hai vế để khử căn."
+ },
+ {
+  "ma_cau": "T1090000002072",
+  "loai": "trac_nghiem",
+  "de": "Rút gọn biểu thức $\\sqrt{2x}+\\sqrt{8x}-\\sqrt{18x}$ với $x\\ge0$ được kết quả là:",
+  "lua_chon": [
+   "$-10\\sqrt{x}$",
+   "$\\sqrt{x}$",
+   "$0$",
+   "$10\\sqrt{2x}$"
+  ],
+  "dap_an": "C",
+  "moc": "đưa thừa số chính phương ra ngoài dấu căn để cả ba số hạng cùng chứa một căn giống nhau rồi cộng trừ các hệ số."
+ },
+ {
+  "ma_cau": "T1090000002073",
+  "loai": "trac_nghiem",
+  "de": "Giá trị biểu thức $A=\\left(45-\\sqrt{2024}\\right)\\left(45+2\\sqrt{506}\\right)$ bằng:",
+  "lua_chon": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ],
+  "dap_an": "B",
+  "moc": "nhận ra $2\\sqrt{506}$ chính là $\\sqrt{2024}$ nên hai thừa số có dạng hiệu và tổng của cùng hai số, áp dụng hằng đẳng thức hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1090000002076",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}\\right)\\cdot\\dfrac{x-1}{x+1}$ với $x\\ge0$, $x\\ne1$.\nRút gọn biểu thức được $A=\\dfrac{a\\sqrt{x}}{x+b}$. Tính $a+b$.",
+  "dap_an": "3",
+  "moc": "quy đồng hai phân thức trong ngoặc với mẫu chung $x-1$, rồi nhân với phân thức còn lại để các nhân tử $x-1$ triệt tiêu."
+ },
+ {
+  "ma_cau": "T1090000002077",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}\\right)\\cdot\\dfrac{x-1}{x+1}$ với $x\\ge0$, $x\\ne1$.\nCho biểu thức $B=\\dfrac{x+1}{\\sqrt{x}+2}$. Tìm giá trị nguyên dương của $x$ để $P=A\\cdot B$ có giá trị nguyên.",
+  "dap_an": "4",
+  "moc": "sau khi nhân $A$ với $B$ thì $P$ chỉ còn một phân thức theo $\\sqrt{x}$, tách thành \"một số trừ một phân thức\" để chặn $P$ giữa hai số nguyên liên tiếp."
+ },
+ {
+  "ma_cau": "T1090000002078",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}\\right)\\cdot\\dfrac{x-1}{x+1}$ với $x\\ge0$, $x\\ne1$.\nCó bao nhiêu giá trị của $x$ để $A=1$?",
+  "dap_an": "0",
+  "moc": "đưa phương trình $A=1$ về dạng bình phương một biểu thức bằng $0$, rồi nhớ đối chiếu nghiệm tìm được với điều kiện $x\\ne1$ của đề."
+ },
+ {
+  "ma_cau": "T1090000002079",
+  "loai": "tra_loi_ngan",
+  "de": "Một khu vườn hình chữ nhật có chu vi là $50\\ \\text{m}$. Nếu giảm chiều rộng $3\\ \\text{m}$ và giữ nguyên chiều dài thì ta được một hình chữ nhật mới có diện tích nhỏ hơn diện tích lúc đầu là $45\\ \\text{m}^2$. Tính diện tích khu vườn lúc đầu.",
+  "dap_an": "150",
+  "moc": "hai dữ kiện (chu vi và độ giảm diện tích) cho hai phương trình, trong đó độ giảm diện tích chỉ còn phụ thuộc vào chiều dài."
+ },
+ {
+  "ma_cau": "T1090000002080",
+  "loai": "tra_loi_ngan",
+  "de": "Một xí nghiệp dự định chia đều $49\\,000\\,000$ đồng để thưởng cho các công nhân tham gia hội thảo nhân ngày thành lập xí nghiệp. Khi đến ngày hội thảo chỉ có $70\\%$ số công nhân tham gia, vì thế mỗi người tham gia hội thảo được nhận thêm $100000$ đồng. Tính số công nhân dự định tham gia lúc đầu.",
+  "dap_an": "210",
+  "moc": "tổng tiền thưởng không đổi, nên tiền mỗi người bằng tổng tiền chia cho số người; số người giảm còn $70\\%$ nên tiền mỗi người tăng lên, và hiệu hai khoản tiền đó là $100000$ đồng."
+ },
+ {
+  "ma_cau": "T1090000002081",
+  "loai": "tu_luan",
+  "de": "Bạn Giang dự định dùng hết số tiền $900$ nghìn đồng để mua một số chiếc áo đồng giá tặng các bạn có hoàn cảnh khó khăn. Khi đến cửa hàng, loại áo mà bạn Giang dự định mua được giảm giá $50$ nghìn đồng/chiếc. Do vậy, bạn Giang đã mua được số lượng áo gấp rưỡi so với số lượng dự định. Tính giá tiền của mỗi chiếc áo bạn Giang đã mua?",
+  "moc": "số áo bằng tổng tiền chia cho giá một chiếc, và \"gấp rưỡi\" nghĩa là số áo thực tế bằng $1{,}5$ lần số áo dự định, từ đó lập được phương trình có ẩn ở mẫu."
+ },
+ {
+  "ma_cau": "T1090000002082",
+  "loai": "tu_luan",
+  "de": "Một ca nô đi xuôi dòng $12\\ \\text{km}$ rồi ngược dòng $12\\ \\text{km}$ mất tổng thời gian là $2$ giờ $30$ phút. Nếu cũng trên con sông ấy, ca nô xuôi dòng $4\\ \\text{km}$ rồi ngược dòng $8\\ \\text{km}$ thì hết tổng thời gian $1$ giờ $20$ phút. Biết rằng vận tốc riêng của ca nô và vận tốc của dòng nước là không đổi, tính vận tốc riêng của ca nô và vận tốc của dòng nước.",
+  "moc": "vận tốc xuôi dòng bằng vận tốc riêng cộng vận tốc dòng nước, ngược dòng bằng hiệu của chúng; hai tình huống cho hệ phương trình có ẩn ở mẫu."
+ },
+ {
+  "ma_cau": "T1090000002083",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{200}-\\sqrt{32}+\\sqrt{72}$",
+  "moc": "đưa thừa số chính phương ra ngoài dấu căn để các căn đều có dạng một số nhân với cùng một căn $\\sqrt{2}$, rồi cộng trừ các hệ số."
+ },
+ {
+  "ma_cau": "T1090000002084",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{12}+\\sqrt{27}-\\sqrt{48}$",
+  "moc": "ba số $12$, $27$, $48$ đều chứa thừa số chính phương nhân với $3$, nên đưa ra ngoài căn để còn cùng căn $\\sqrt{3}$."
+ },
+ {
+  "ma_cau": "T1090000002085",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{18}-\\sqrt{50}+\\sqrt{98}$",
+  "moc": "các số $18$, $50$, $98$ đều là bình phương của một số nhân với $2$, nên sau khi đưa ra ngoài căn chúng có cùng căn $\\sqrt{2}$."
+ },
+ {
+  "ma_cau": "T1090000002086",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $40\\sqrt{\\dfrac{25}{6}}-10\\sqrt{\\dfrac{3}{2}}-12\\sqrt{\\dfrac{98}{3}}$",
+  "moc": "khử mẫu trong từng căn bằng cách nhân tử và mẫu để mẫu thành số chính phương, khi đó cả ba số hạng đều có dạng một số nhân với $\\sqrt{6}$."
+ },
+ {
+  "ma_cau": "T1090000002087",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\left(\\sqrt{8}+\\sqrt{3}\\right)\\sqrt{6}$",
+  "moc": "nhân $\\sqrt{6}$ vào từng số hạng trong ngoặc rồi dùng quy tắc nhân các căn bậc hai và đưa thừa số ra ngoài."
+ },
+ {
+  "ma_cau": "T1090000002088",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{4{,}5}-\\dfrac{1}{2}\\sqrt{72}+5\\sqrt{\\dfrac{1}{2}}$",
+  "moc": "viết $4{,}5$ thành phân số $\\dfrac{9}{2}$ và khử mẫu để cả ba số hạng đều có dạng một số nhân với $\\sqrt{2}$."
+ },
+ {
+  "ma_cau": "T1090000002089",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $3\\sqrt{5}-\\sqrt{\\left(1-\\sqrt{5}\\right)^2}$",
+  "moc": "căn của một bình phương bằng giá trị tuyệt đối của biểu thức trong căn, nên phải xét dấu của $1-\\sqrt{5}$."
+ },
+ {
+  "ma_cau": "T1090000002090",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{\\left(\\sqrt{3}-\\sqrt{2}\\right)^2}+\\sqrt{2}$",
+  "moc": "$\\sqrt{A^2}=|A|$ nên cần biết $\\sqrt{3}-\\sqrt{2}$ dương hay âm trước khi bỏ căn."
+ },
+ {
+  "ma_cau": "T1090000002091",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{6-4\\sqrt{2}}+\\sqrt{22-12\\sqrt{2}}$",
+  "moc": "mỗi biểu thức dưới căn có thể viết thành bình phương của một hiệu có dạng $a-b\\sqrt{2}$ nhờ hằng đẳng thức $(A-B)^2$."
+ },
+ {
+  "ma_cau": "T1090000002092",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{17-12\\sqrt{2}}+\\sqrt{9+4\\sqrt{2}}$",
+  "moc": "viết mỗi biểu thức dưới căn thành bình phương của một tổng hoặc một hiệu có chứa $\\sqrt{2}$."
+ },
+ {
+  "ma_cau": "T1090000002093",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{11+6\\sqrt{2}}-\\sqrt{11-6\\sqrt{2}}$",
+  "moc": "hai biểu thức dưới căn là bình phương của $3+\\sqrt{2}$ và $3-\\sqrt{2}$, nên bỏ được cả hai căn."
+ },
+ {
+  "ma_cau": "T1090000002094",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\sqrt{29+12\\sqrt{5}}-\\sqrt{29-12\\sqrt{5}}$",
+  "moc": "viết $12\\sqrt{5}=2\\cdot3\\cdot2\\sqrt{5}$ để $29=3^2+\\left(2\\sqrt{5}\\right)^2$, từ đó mỗi biểu thức dưới căn là một bình phương."
+ },
+ {
+  "ma_cau": "T1090000002095",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{5+\\sqrt{5}}{5-\\sqrt{5}}+\\dfrac{5-\\sqrt{5}}{5+\\sqrt{5}}$",
+  "moc": "hai phân thức có mẫu là hai biểu thức liên hợp nên quy đồng với mẫu chung $(5-\\sqrt{5})(5+\\sqrt{5})=25-5$."
+ },
+ {
+  "ma_cau": "T1090000002096",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{3+2\\sqrt{3}}{\\sqrt{3}}+\\dfrac{2\\sqrt{2}}{\\sqrt{2}+1}-\\left(3+\\sqrt{3}-2\\sqrt{2}\\right)$",
+  "moc": "rút gọn từng phân thức riêng (phân tích tử thành nhân tử ở phân thức đầu, trục căn ở mẫu ở phân thức thứ hai) rồi mới cộng trừ."
+ },
+ {
+  "ma_cau": "T1090000002097",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{4}{\\sqrt{7}-\\sqrt{3}}-\\dfrac{4}{\\sqrt{7}+\\sqrt{3}}+2\\sqrt{3}-1$",
+  "moc": "hai mẫu là hai biểu thức liên hợp, trục căn ở mẫu từng phân thức hoặc quy đồng rồi dùng hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1090000002098",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{53}{9-2\\sqrt{7}}+2\\sqrt{7}-5$",
+  "moc": "trục căn ở mẫu bằng biểu thức liên hợp $9+2\\sqrt{7}$ rồi cộng với các số hạng còn lại."
+ },
+ {
+  "ma_cau": "T1090000002099",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{2}{\\sqrt{3}+1}-\\dfrac{1}{\\sqrt{3}-2}+\\dfrac{6}{\\sqrt{3}+3}$",
+  "moc": "trục căn ở mẫu từng phân thức bằng biểu thức liên hợp của nó, rồi cộng trừ các kết quả."
+ },
+ {
+  "ma_cau": "T1090000002100",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{6}{4+\\sqrt{4-2\\sqrt{3}}}-\\dfrac{6}{4-\\sqrt{4+2\\sqrt{3}}}$",
+  "moc": "các căn lồng $\\sqrt{4\\mp2\\sqrt{3}}$ là căn của bình phương $\\left(\\sqrt{3}\\mp1\\right)^2$, nên đơn giản hoá chúng trước rồi mới quy đồng."
+ },
+ {
+  "ma_cau": "T1090000002101",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{18x+9}-\\sqrt{8x+4}+\\dfrac{1}{3}\\sqrt{2x+1}=4$",
+  "moc": "$18x+9$ và $8x+4$ đều chia hết thành thừa số chính phương nhân với $2x+1$, nên ba căn cùng chứa $\\sqrt{2x+1}$ và gộp được."
+ },
+ {
+  "ma_cau": "T1090000002102",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{3}{2}\\sqrt{4x-8}-9\\sqrt{\\dfrac{x-2}{81}}=6$",
+  "moc": "đưa $4$ và $81$ ra ngoài căn để cả hai căn đều là $\\sqrt{x-2}$ rồi gộp lại."
+ },
+ {
+  "ma_cau": "T1090000002103",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{9x-9}-\\sqrt{4x-4}+\\sqrt{16x-16}-3\\sqrt{x-1}=16$",
+  "moc": "cả bốn căn đều đưa được về dạng một số nhân với $\\sqrt{x-1}$ nên gộp thành một số hạng duy nhất."
+ },
+ {
+  "ma_cau": "T1090000002104",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{\\sqrt{x}-3}{\\sqrt{x}-1}=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+3}$",
+  "moc": "phương trình có ẩn ở mẫu nên phải đặt điều kiện, sau đó nhân chéo để hai vế đều có dạng bình phương hoặc hiệu hai bình phương của $\\sqrt{x}$ với một số."
+ },
+ {
+  "ma_cau": "T1090000002105",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{9x^2-6x+1}=2$",
+  "moc": "$9x^2-6x+1$ là một bình phương hoàn chỉnh nên căn của nó là giá trị tuyệt đối, và phương trình giá trị tuyệt đối có hai trường hợp."
+ },
+ {
+  "ma_cau": "T1090000002106",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{4x^2+4x+1}=\\sqrt{x^2-6x+9}$",
+  "moc": "cả hai biểu thức dưới căn đều là bình phương hoàn chỉnh, nên hai vế là hai giá trị tuyệt đối và phương trình có hai trường hợp."
+ },
+ {
+  "ma_cau": "T1090000002107",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{x+4\\sqrt{x-4}}=2$",
+  "moc": "đặt $t=\\sqrt{x-4}$ thì $x=t^2+4$ và biểu thức dưới căn ngoài trở thành bình phương hoàn chỉnh $(t+2)^2$."
+ },
+ {
+  "ma_cau": "T1090000002108",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{x^2-3x+2}=x-1$",
+  "moc": "vế trái là một căn nên không âm, do đó vế phải phải không âm; sau đó bình phương hai vế để khử căn và nhớ đối chiếu điều kiện này."
+ },
+ {
+  "ma_cau": "T1090000002109",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $M=\\left(\\dfrac{1}{a-\\sqrt{a}}+\\dfrac{1}{\\sqrt{a}-1}\\right):\\dfrac{\\sqrt{a}+1}{a-2\\sqrt{a}+1}$ với $a\\ge0$, $a\\ne1$.\na) Rút gọn biểu thức $M$.\nb) Tính giá trị của biểu thức $M$ khi $a=16$.\nc) Tìm giá trị nguyên của $a$ để biểu thức $M$ nhận giá trị nguyên.",
+  "moc": "phân tích mọi mẫu thành nhân tử theo $\\sqrt{a}$ rồi quy đồng, chia phân thức bằng cách nhân với phân thức nghịch đảo; kết quả $M$ có dạng \"một trừ một phân thức\" để xét giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1090000002110",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{2\\sqrt{x}}{3+\\sqrt{x}}$ và $B=\\left(\\dfrac{15-\\sqrt{x}}{x-25}+\\dfrac{2}{\\sqrt{x}+5}\\right):\\dfrac{\\sqrt{x}+3}{\\sqrt{x}-5}$ với $x\\ge0$, $x\\ne25$.\na) Khi $x=7-4\\sqrt{3}$, tính giá trị biểu thức $A$.\nb) Rút gọn biểu thức $B$.\nc) Tìm $x$ để $A+B$ nhận giá trị nguyên.",
+  "moc": "$x=7-4\\sqrt{3}$ là bình phương của $2-\\sqrt{3}$ nên tính được $\\sqrt{x}$; ở ý c, tách $A+B$ thành \"hằng số trừ phân thức\" để chặn giá trị trong một khoảng chứa đúng một số nguyên."
+ },
+ {
+  "ma_cau": "T1090000002111",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{2\\sqrt{x}}{\\sqrt{x}-3}-\\dfrac{3x+9}{x-9}$, với $x\\ge0$, $x\\ne9$.\na) Rút gọn $P$.\nb) Tính giá trị của biểu thức $P$ khi $|x-5|=2$.\nc) Tìm giá trị lớn nhất của $P$.",
+  "moc": "quy đồng với mẫu chung $x-9=\\left(\\sqrt{x}-3\\right)\\left(\\sqrt{x}+3\\right)$, tử số rút gọn được thừa số $\\sqrt{x}-3$ để $P$ có dạng $\\dfrac{3}{\\sqrt{x}+3}$."
+ },
+ {
+  "ma_cau": "T1090000002112",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\left(\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-1}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}+\\dfrac{\\sqrt{x}}{1-x}\\right):\\left(\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-1}+\\dfrac{1-\\sqrt{x}}{\\sqrt{x}+1}\\right)$.\na) Rút gọn $P$.\nb) Tính giá trị của $P$ khi $x=\\dfrac{2-\\sqrt{3}}{2}$.\nc) So sánh $P$ với $\\dfrac{1}{2}$.",
+  "moc": "đổi $1-x=-\\left(\\sqrt{x}-1\\right)\\left(\\sqrt{x}+1\\right)$ để mọi mẫu cùng quy về $x-1$; mỗi ngoặc rút gọn thành một phân thức đơn giản rồi chia cho nhau."
+ },
+ {
+  "ma_cau": "T1090000002113",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=1-\\dfrac{\\sqrt{x}}{1+\\sqrt{x}}$ và $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}+\\dfrac{\\sqrt{x}+2}{3-\\sqrt{x}}-\\dfrac{10-5\\sqrt{x}}{\\left(\\sqrt{x}-2\\right)\\left(\\sqrt{x}-3\\right)}$ với $x\\ge0$, $x\\ne4$, $x\\ne9$.\na) Tính giá trị của $A$, biết $x=6-2\\sqrt{5}$.\nb) Rút gọn $P=A:B$.\nc) Tìm giá trị nhỏ nhất của $P$.",
+  "moc": "rút gọn $A$ và $B$ riêng rồi chia; ở ý c, viết $P$ dưới dạng \"một trừ một phân thức\" để đánh giá giá trị nhỏ nhất theo $\\sqrt{x}\\ge0$."
+ },
+ {
+  "ma_cau": "T1090000002114",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các nghiệm nguyên của phương trình sau: $x^2-xy+3x-4y=11$",
+  "moc": "gom các số hạng chứa $y$ để rút $y$ theo $x$, rồi tách phân thức để thấy $x+4$ phải là ước của một số cụ thể."
+ },
+ {
+  "ma_cau": "T1090000002115",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các nghiệm nguyên của phương trình sau: $2x^2-xy+x-y-y^2=5$",
+  "moc": "vế trái phân tích được thành tích hai nhân tử nguyên, và vế phải là số $5$ chỉ có vài cách viết thành tích hai số nguyên."
+ },
+ {
+  "ma_cau": "T1090000002116",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các nghiệm nguyên của phương trình sau: $(y+2)x^2+1=y^2$",
+  "moc": "rút $x^2$ theo $y$ và tách phân thức để thấy $y+2$ phải là ước của một số cụ thể; sau đó kiểm tra $x^2$ có là số chính phương không."
+ },
+ {
+  "ma_cau": "T1090000002117",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất hoặc giá trị nhỏ nhất (nếu có) của biểu thức sau: $D=\\dfrac{\\sqrt{x}+4}{\\sqrt{x}+3}$",
+  "moc": "tách $D=1+\\dfrac{1}{\\sqrt{x}+3}$ để phần phân thức là thứ duy nhất thay đổi, rồi chặn nó bằng $\\sqrt{x}\\ge0$."
+ },
+ {
+  "ma_cau": "T1090000002118",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất hoặc giá trị nhỏ nhất (nếu có) của biểu thức sau: $E=1+2\\sqrt{x-5}-x$",
+  "moc": "đặt $t=\\sqrt{x-5}$ thì $x=t^2+5$ và $E$ trở thành tam thức bậc hai theo $t$, đưa được về \"hằng số trừ một bình phương\"."
+ },
+ {
+  "ma_cau": "T1090000002119",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất hoặc giá trị nhỏ nhất (nếu có) của biểu thức sau: $F=x\\sqrt{4-x^2}$",
+  "moc": "bình phương $F$ để mất căn, được $F^2=x^2\\left(4-x^2\\right)$ rồi đưa về \"$4$ trừ một bình phương\" để biết $|F|$ nhiều nhất bằng bao nhiêu."
+ },
+ {
+  "ma_cau": "T1090000002120",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất hoặc giá trị nhỏ nhất (nếu có) của biểu thức sau: $C=\\dfrac{x-\\sqrt{x}+7}{\\sqrt{x}+1}$",
+  "moc": "đặt $t=\\sqrt{x}$ rồi so $C$ với số $3$: hiệu $C-3$ có tử số là bình phương hoàn chỉnh nên không âm."
+ },
+ {
+  "ma_cau": "T1090000002121",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất và giá trị lớn nhất của biểu thức sau: $G=\\sqrt{x-5}+\\sqrt{9-x}$",
+  "moc": "bình phương $G$ thì hai căn thành tổng $4$ cộng hai lần căn của tích $(x-5)(9-x)$, và tích này viết được thành \"$4$ trừ một bình phương\" nên bị chặn giữa $0$ và $4$."
+ },
+ {
+  "ma_cau": "T1090000002122",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất và giá trị lớn nhất của biểu thức sau: $H=\\dfrac{1}{4-\\sqrt{9-x^2}}$",
+  "moc": "đặt $t=\\sqrt{9-x^2}$ nằm giữa $0$ và $3$ nên mẫu $4-t$ nằm giữa $1$ và $4$; phân số có tử dương nên đảo chiều bất đẳng thức."
+ },
+ {
+  "ma_cau": "T1090000002123",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất và giá trị lớn nhất của biểu thức sau: $K=\\dfrac{x-\\sqrt{x}+1}{x+\\sqrt{x}+1}$",
+  "moc": "đặt $t=\\sqrt{x}$, so $K$ với $1$ để tìm giá trị lớn nhất, và so $K$ với $\\dfrac{1}{3}$ để tìm giá trị nhỏ nhất (tử số của hiệu là bình phương hoàn chỉnh)."
+ },
+ {
+  "ma_cau": "T1090000002124",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{x-2}-\\sqrt{4-x}=2x^2-5x-3$",
+  "moc": "nhân liên hợp vế trái thì tử số là $(x-2)-(4-x)=2(x-3)$, còn vế phải $2x^2-5x-3=(2x+1)(x-3)$, cả hai vế cùng có nhân tử $x-3$."
+ },
+ {
+  "ma_cau": "T1090000002125",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $4x^2+3x+3=4x\\sqrt{x+3}+2\\sqrt{2x-1}$",
+  "moc": "chuyển mọi số hạng về một vế rồi tách thành tổng hai bình phương $\\left(2x-\\sqrt{x+3}\\right)^2+\\left(\\sqrt{2x-1}-1\\right)^2$; tổng hai bình phương bằng $0$ khi cả hai bằng $0$."
+ },
+ {
+  "ma_cau": "T1090000002126",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{3x-8}-\\sqrt{x+1}=\\dfrac{2x-11}{5}$",
+  "moc": "đặt $v=\\sqrt{x+1}$ thì $x=v^2-1$ và $3x-8=3v^2-11$, nhờ vậy chỉ còn một căn $\\sqrt{3v^2-11}$ cô lập được, bình phương lên rồi phân tích nhân tử."
+ },
+ {
+  "ma_cau": "T1090000002127",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $x+2y+z-4\\sqrt{x-1}-2\\sqrt{2y-1}-6\\sqrt{z+2}+14=0$",
+  "moc": "đặt ba căn làm ba ẩn phụ thì $x$, $2y$, $z$ đều biểu diễn theo bình phương của chúng, và vế trái thành tổng ba bình phương cộng một hằng số bằng $0$."
+ },
+ {
+  "ma_cau": "T1090000002128",
+  "loai": "tu_luan",
+  "de": "Ngày xưa có một vị tể tướng nổi tiếng thông thái. Đến khi tể tướng muốn cáo quan về quê, nhà vua liền ban thưởng cho tể tướng một đoạn dây dài $400$ mét và nói: \"Ngươi hãy căng sợi dây này thành một hình chữ nhật, sao cho hai đầu dây chạm vào nhau. Mảnh đất bên trong hình chữ nhật đó sẽ thuộc về ngươi\". Hỏi tể tướng sẽ căng sợi dây như thế nào để mảnh đất có diện tích lớn nhất?",
+  "moc": "hai kích thước có tổng cố định bằng nửa chu vi, và tích của chúng lớn nhất khi hai số bằng nhau, chứng minh được từ $(a-b)^2\\ge0$."
+ },
+ {
+  "ma_cau": "T1090000002129",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $1+\\dfrac{2x-5}{x-2}-\\dfrac{3x-5}{x-1}=0$ (với $x\\ne1$; $x\\ne2$)",
+  "dap_an": "3",
+  "moc": "phương trình chứa ẩn ở mẫu nên quy đồng với mẫu chung $(x-2)(x-1)$ rồi khử mẫu; sau khi khử mẫu các hạng tử $x^2$ triệt tiêu, còn phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002130",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}+\\dfrac{x-2\\sqrt{x}}{4-x}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$ và $B=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}$ với $x\\ge0$; $x\\ne4$.\na) Tính giá trị của biểu thức $B$ khi $x=25$.\nb) Rút gọn biểu thức $A$.\nc) Biết $M=\\dfrac{A}{B}$. Tìm giá trị nguyên của $x$ để $M<\\dfrac{1}{2}$.",
+  "moc": "hai biểu thức cùng có mẫu $\\sqrt{x}-2$ và $\\sqrt{x}+2$; phân tích $4-x$ và tử $x-2\\sqrt{x}$ thành nhân tử thì hai phân thức cuối của $A$ đối nhau một phần và $A$ rút về một phân thức đơn giản."
+ },
+ {
+  "ma_cau": "T1090000002131",
+  "loai": "tu_luan",
+  "de": "Hai xe máy cùng xuất phát đi quãng đường từ Hà Nội đến Thái Nguyên. Xe máy thứ nhất đi hết $2$ giờ $20$ phút. Xe máy thứ hai đi hết $2$ giờ $40$ phút. Mỗi giờ xe máy thứ nhất đi nhanh hơn xe máy thứ hai là $5\\ \\text{km}$. Tính vận tốc của mỗi xe máy và quãng đường từ Hà Nội đến Thái Nguyên (kết quả làm tròn đến hàng đơn vị).",
+  "moc": "hai xe đi cùng một quãng đường nên quãng đường tính theo xe thứ nhất bằng quãng đường tính theo xe thứ hai; từ đó lập được một phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002132",
+  "loai": "tu_luan",
+  "de": "Cho một trang giấy biết phần màu xám (phần chứa văn bản) có diện tích $384\\ \\text{cm}^2$. Biết rằng trang giấy được căn lề trái $2\\ \\text{cm}$, lề phải $2\\ \\text{cm}$, lề trên $3\\ \\text{cm}$ và lề dưới $3\\ \\text{cm}$. Tìm chiều dài và chiều rộng của trang giấy để trang giấy có diện tích nhỏ nhất.",
+  "moc": "gọi hai kích thước của phần văn bản rồi cộng thêm các lề để được kích thước trang giấy; diện tích trang giấy là một hằng số cộng với một biểu thức có dạng $pa+\\dfrac{q}{a}$ cần tìm giá trị nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1090000002133",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình: $\\begin{cases} x-y=3 \\\\ 3x-4y=2 \\end{cases}$.",
+  "moc": "ở phương trình thứ nhất hệ số của $x$ và của $y$ đều bằng $\\pm1$ nên rút một ẩn theo ẩn kia rất gọn, hợp với phương pháp thế."
+ },
+ {
+  "ma_cau": "T1090000002134",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình: $\\begin{cases} 3x-2y=3 \\\\ 3x-4y=2 \\end{cases}$.",
+  "moc": "hai phương trình có cùng hệ số $3$ của $x$ nên trừ từng vế hai phương trình sẽ khử được $x$ ngay, không cần nhân thêm."
+ },
+ {
+  "ma_cau": "T1090000002135",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình: $\\begin{cases} 2x-5y=1 \\\\ 5x-2y=3 \\end{cases}$.",
+  "moc": "hệ số của hai ẩn đều không bằng nhau cũng không đối nhau nên phải nhân hai vế của từng phương trình với một số thích hợp để làm hệ số của một ẩn bằng nhau."
+ },
+ {
+  "ma_cau": "T1090000002136",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình: $\\begin{cases} 5(x+2y)-3(x-y)=99 \\\\ x-3y=7x-4y-17 \\\\ 3x-4y=2 \\end{cases}$.",
+  "moc": "hệ có ba phương trình nhưng chỉ có hai ẩn nên phải tìm nghiệm chung của hai phương trình đầu rồi kiểm tra nghiệm đó có thoả phương trình còn lại hay không."
+ },
+ {
+  "ma_cau": "T1090000002137",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình: $\\begin{cases} 2|x|-3y=1 \\\\ |x|+2y=3 \\end{cases}$.",
+  "moc": "ẩn $x$ chỉ xuất hiện dưới dạng $|x|$ nên đặt $|x|$ làm ẩn phụ thì hệ trở thành hệ bậc nhất hai ẩn quen thuộc."
+ },
+ {
+  "ma_cau": "T1090000002138",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình: $\\begin{cases} \\dfrac{1}{x}+\\dfrac{3}{y}=2 \\\\ \\dfrac{2}{x}-\\dfrac{4}{y}=1 \\end{cases}$.",
+  "moc": "hai ẩn $x$, $y$ nằm ở mẫu nhưng chỉ xuất hiện dưới dạng $\\dfrac{1}{x}$ và $\\dfrac{1}{y}$, nên đặt hai biểu thức này làm ẩn phụ thì hệ trở thành hệ bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002139",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(2x-5)(x^2-4)=0$.",
+  "moc": "vế trái là tích của hai biểu thức mà vế phải bằng $0$, nên chỉ cần cho từng thừa số bằng $0$; thừa số $x^2-4$ còn phân tích tiếp được bằng hằng đẳng thức."
+ },
+ {
+  "ma_cau": "T1090000002140",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $(x^2+1)(x^3+1)=0$.",
+  "dap_an": "-1",
+  "moc": "thừa số $x^2+1$ luôn dương nên không thể bằng $0$, chỉ còn thừa số $x^3+1$ cho nghiệm; thừa số này phân tích được bằng hằng đẳng thức tổng hai lập phương."
+ },
+ {
+  "ma_cau": "T1090000002141",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x^3-2x^2+3x-6=0$.",
+  "dap_an": "2",
+  "moc": "vế trái có bốn hạng tử, nhóm hai hạng tử đầu và hai hạng tử cuối sẽ xuất hiện nhân tử chung $x-2$ để đưa về phương trình tích."
+ },
+ {
+  "ma_cau": "T1090000002142",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^2+9x+20=0$.",
+  "moc": "tam thức $x^2+9x+20$ phân tích được thành tích hai nhị thức vì tìm được hai số có tổng $9$ và tích $20$."
+ },
+ {
+  "ma_cau": "T1090000002143",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x^3+(x-2)(2x+1)=8$.",
+  "dap_an": "2",
+  "moc": "chuyển $8$ sang vế trái thì $x^3-8=x^3-2^3$ phân tích được và xuất hiện nhân tử chung $x-2$ với số hạng $(x-2)(2x+1)$."
+ },
+ {
+  "ma_cau": "T1090000002144",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $4(3x-2)+(2-3x)^3=0$.",
+  "moc": "$2-3x$ là số đối của $3x-2$ nên đặt $t=3x-2$ thì phương trình chỉ còn một biến $t$ và phân tích được thành tích."
+ },
+ {
+  "ma_cau": "T1090000002145",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{2x-1}{x-2}-\\dfrac{2x+9}{x+2}=\\dfrac{12}{x^2-4}$.",
+  "moc": "mẫu chung của các phân thức là $x^2-4=(x-2)(x+2)$, và phải loại nghiệm nào làm mẫu bằng $0$."
+ },
+ {
+  "ma_cau": "T1090000002146",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x}{x-4}-\\dfrac{1}{x-2}=\\dfrac{2}{(x-2)(x-4)}$.",
+  "dap_an": "1",
+  "moc": "mẫu chung là $(x-2)(x-4)$; sau khi khử mẫu được phương trình bậc hai, phải phân tích thành tích và loại nghiệm làm mẫu bằng $0$."
+ },
+ {
+  "ma_cau": "T1090000002147",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x-3}{x-5}+\\dfrac{1}{x}=\\dfrac{-5}{x^2-5x}$.",
+  "dap_an": "2",
+  "moc": "mẫu $x^2-5x=x(x-5)$ chính là mẫu chung của hai phân thức bên trái, nên khử mẫu xong chỉ còn phương trình đơn giản, nhưng phải loại nghiệm làm mẫu bằng $0$."
+ },
+ {
+  "ma_cau": "T1090000002148",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{7x-11}{5}\\le1-2x$.",
+  "moc": "mẫu số $5$ dương nên nhân hai vế với $5$ để khử mẫu mà không đổi chiều bất đẳng thức."
+ },
+ {
+  "ma_cau": "T1090000002149",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{1-2x}{4}-2<\\dfrac{1-5x}{8}$.",
+  "moc": "hai mẫu $4$ và $8$ có mẫu chung là $8$ dương nên nhân hai vế với $8$ để khử mẫu mà không đổi chiều."
+ },
+ {
+  "ma_cau": "T1090000002150",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{x}{3}-\\dfrac{2x+1}{2}\\ge\\dfrac{x}{6}-x$.",
+  "moc": "mẫu chung của $3$, $2$, $6$ là $6$ dương nên nhân hai vế với $6$ để khử mẫu mà không đổi chiều."
+ },
+ {
+  "ma_cau": "T1090000002151",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{x-1}{4}-9>\\dfrac{x+1}{3}$.",
+  "moc": "mẫu chung của $4$ và $3$ là $12$ dương nên nhân hai vế với $12$, nhớ nhân cả số hạng $-9$."
+ },
+ {
+  "ma_cau": "T1090000002152",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $10x-3(x-5)>3x-2(x-4)$.",
+  "moc": "bất phương trình không có mẫu nên chỉ cần phá ngoặc cẩn thận (dấu trừ trước ngoặc đổi dấu) rồi chuyển vế."
+ },
+ {
+  "ma_cau": "T1090000002153",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $2x(6x-1)>(3x-2)(4x+3)$.",
+  "moc": "hai vế khai triển đều có hạng tử $12x^2$ nên triệt tiêu khi chuyển vế, bất phương trình trở về bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002154",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $(x-2)^3+6x^2\\ge x^3+7(2x-1)$.",
+  "moc": "khai triển $(x-2)^3$ bằng hằng đẳng thức thì các hạng tử $x^3$ và $x^2$ hai vế triệt tiêu, bất phương trình trở về bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002155",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $(x+2)^2-4(x-3)\\le(x+1)(x-1)$.",
+  "moc": "khai triển bằng hằng đẳng thức thì hạng tử $x^2$ và $x$ ở hai vế triệt tiêu hết, còn lại một bất đẳng thức giữa hai số không chứa $x$."
+ },
+ {
+  "ma_cau": "T1090000002156",
+  "loai": "tu_luan",
+  "de": "Để hoàn thành một công việc, nếu hai tổ cùng làm chung thì hết $6$ giờ. Sau $2$ giờ làm chung thì tổ hai được điều đi làm việc khác, tổ một tiếp tục làm và đã hoàn thành công việc còn lại trong $10$ giờ. Hỏi nếu làm riêng thì mỗi tổ sẽ hoàn thành công việc này trong thời gian bao nhiêu?",
+  "moc": "coi cả công việc là $1$ thì phần việc mỗi giờ của một tổ bằng nghịch đảo thời gian làm riêng; phần việc còn lại sau $2$ giờ làm chung do tổ một làm trong $10$ giờ cho biết ngay năng suất của tổ một."
+ },
+ {
+  "ma_cau": "T1090000002157",
+  "loai": "tu_luan",
+  "de": "Nếu hai vòi nước cùng chảy vào một bể không có nước thì bể sẽ đầy trong $1$ giờ $20$ phút. Nếu mở riêng vòi thứ nhất trong $10$ phút và vòi thứ hai trong $12$ phút thì chỉ được $\\dfrac{2}{15}$ bể nước. Hỏi nếu mở riêng từng vòi thì thời gian để mỗi vòi chảy đầy bể nước là bao nhiêu phút?",
+  "moc": "coi cả bể là $1$ thì phần bể mỗi phút một vòi chảy được bằng nghịch đảo thời gian chảy đầy bể của vòi đó, nên hai tình huống của đề đều là phương trình bậc nhất đối với các nghịch đảo ấy."
+ },
+ {
+  "ma_cau": "T1090000002158",
+  "loai": "tu_luan",
+  "de": "Cô Hồng đầu tư $400$ triệu đồng vào hai khoản: mua trái phiếu doanh nghiệp với lãi suất $8\\%$ một năm và gửi tiết kiệm ngân hàng với lãi suất $7{,}5\\%$ một năm. Cuối năm, cô Hồng nhận về $431{,}4$ triệu đồng tiền gốc và lãi. Hỏi cô Hồng đã đầu tư vào mỗi khoản bao nhiêu tiền?",
+  "moc": "số tiền cuối năm của mỗi khoản bằng số tiền gốc nhân với $1$ cộng lãi suất, và tổng hai khoản gốc là $400$ triệu, nên có hai phương trình bậc nhất với hai ẩn là hai khoản đầu tư."
+ },
+ {
+  "ma_cau": "T1090000002159",
+  "loai": "tu_luan",
+  "de": "Nhân ngày Quốc Khánh $2/9$, một siêu thị điện máy đã giảm giá nhiều mặt hàng để kích cầu mua sắm. Giá niêm yết của một chiếc máy giặt và một chiếc máy rửa bát có tổng số tiền là $25{,}4$ triệu đồng. Tuy nhiên, trong dịp này máy giặt giảm $40\\%$ giá niêm yết và máy rửa bát giảm $25\\%$ giá niêm yết. Vì thế tổng số tiền mua hai sản phẩm này chỉ còn là $16{,}77$ triệu đồng. Tính số tiền khi mua mỗi mặt hàng trên (sau khi đã được giảm giá)?",
+  "moc": "sau khi giảm $40\\%$ thì máy giặt chỉ còn $60\\%$ giá niêm yết, sau khi giảm $25\\%$ thì máy rửa bát còn $75\\%$ giá niêm yết; hai tổng tiền cho hai phương trình bậc nhất của hai giá niêm yết."
+ },
+ {
+  "ma_cau": "T1090000002160",
+  "loai": "tra_loi_ngan",
+  "de": "Một ô tô đi từ $A$ đến $B$ trong một thời gian dự định. Nếu vận tốc tăng thêm $14\\ \\text{km/h}$ thì đến $B$ sớm hơn dự định $2$ giờ. Nếu vận tốc giảm đi $4\\ \\text{km/h}$ thì sẽ đến $B$ muộn hơn $1$ giờ. Tính thời gian dự định của ô tô (đơn vị: giờ).",
+  "dap_an": "6",
+  "moc": "quãng đường $AB$ không đổi ở cả ba tình huống nên quãng đường bằng vận tốc nhân thời gian của mỗi tình huống đều bằng nhau, từ đó lập được hai phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002161",
+  "loai": "tra_loi_ngan",
+  "de": "Tích của hai số tự nhiên liên tiếp lớn hơn tổng của chúng là $109$. Tìm số bé hơn.",
+  "dap_an": "11",
+  "moc": "hai số tự nhiên liên tiếp có thể viết bằng một ẩn là $x$ và $x+1$, nên \"tích lớn hơn tổng $109$\" là một phương trình bậc hai một ẩn đưa được về phương trình tích."
+ },
+ {
+  "ma_cau": "T1090000002162",
+  "loai": "tra_loi_ngan",
+  "de": "Một người công nhân phải hoàn thành $168$ sản phẩm theo kế hoạch. Do cải tiến kỹ thuật nên thực tế mỗi giờ người đó đã làm nhiều hơn $4$ sản phẩm so với số sản phẩm làm trong một giờ theo kế hoạch. Vì vậy, người đó hoàn thành công việc sớm hơn $1$ giờ so với dự định. Hỏi theo kế hoạch, mỗi giờ người công nhân phải hoàn thành bao nhiêu sản phẩm?",
+  "dap_an": "24",
+  "moc": "thời gian bằng số sản phẩm chia cho năng suất, nên hiệu giữa thời gian theo kế hoạch và thời gian thực tế bằng $1$ giờ là một phương trình chứa ẩn ở mẫu."
+ },
+ {
+  "ma_cau": "T1090000002163",
+  "loai": "tra_loi_ngan",
+  "de": "Một miếng bìa hình chữ nhật có chiều rộng bằng $\\dfrac{5}{6}$ chiều dài. Nếu chiều rộng giảm đi $6\\ \\text{cm}$ và chiều dài giảm đi $3\\ \\text{cm}$ thì ta được hình chữ nhật mới có diện tích bằng nửa hình chữ nhật ban đầu. Tính chu vi miếng bìa (đơn vị: cm).",
+  "dap_an": "66",
+  "moc": "chiều rộng bằng $\\dfrac{5}{6}$ chiều dài nên gọi chiều dài là $6k$ thì chiều rộng là $5k$, chỉ còn một ẩn $k$; diện tích mới bằng nửa diện tích cũ cho một phương trình bậc hai đưa được về phương trình tích."
+ },
+ {
+  "ma_cau": "T1090000002164",
+  "loai": "tu_luan",
+  "de": "Một chiếc xe khách đi từ thành phố Hồ Chí Minh đến Cần Thơ, quãng đường dài $170\\ \\text{km}$. Sau khi xe khách xuất phát $1$ giờ $40$ phút, một chiếc xe tải bắt đầu đi từ Cần Thơ về thành phố Hồ Chí Minh (trên cùng một tuyến đường với xe khách) và gặp xe khách sau đó $40$ phút. Tính vận tốc của mỗi xe, biết rằng mỗi giờ xe khách đi nhanh hơn xe tải $15\\ \\text{km}$.",
+  "moc": "hai xe đi ngược chiều nên khi gặp nhau, tổng quãng đường hai xe đã đi bằng cả quãng đường $170\\ \\text{km}$; thời gian xe khách đi nhiều hơn xe tải $1$ giờ $40$ phút."
+ },
+ {
+  "ma_cau": "T1090000002165",
+  "loai": "tu_luan",
+  "de": "Tại một buổi biểu diễn nhằm gây quỹ từ thiện, ban tổ chức đã bán được $500$ vé. Trong đó có hai loại vé: vé loại I giá $100\\ 000$ đồng; vé loại II giá $75\\ 000$ đồng. Tổng số tiền thu được từ bán vé là $44\\ 500\\ 000$ đồng. Tính số vé bán ra của mỗi loại.",
+  "moc": "hai đại lượng cần tìm là số vé mỗi loại, đề cho tổng số vé và tổng số tiền thu được nên lập được hai phương trình bậc nhất hai ẩn."
+ },
+ {
+  "ma_cau": "T1090000002166",
+  "loai": "tu_luan",
+  "de": "Bác An gửi tiền tiết kiệm kỳ hạn $1$ năm với lãi suất $6{,}5\\%$/năm. Sau $12$ tháng, bác An muốn nhận được tổng cộng ít nhất là $53\\ 950\\ 000$ đồng. Hỏi bác An phải gửi ít nhất bao nhiêu tiền để đạt được số tiền đó?",
+  "moc": "sau một năm cả gốc và lãi là số tiền gửi nhân với $1$ cộng lãi suất, và \"ít nhất\" nghĩa là số này lớn hơn hoặc bằng $53\\ 950\\ 000$, nên ta lập một bất phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1090000002167",
+  "loai": "tra_loi_ngan",
+  "de": "Người ta dùng một loại xe tải để chở nước ngọt cho một nhà máy. Mỗi thùng nước ngọt $24$ lon nặng trung bình $8\\ \\text{kg}$. Theo khuyến nghị, trọng tải của xe (tức là tổng khối lượng tối đa cho phép mà xe có thể chở) là $5{,}25$ tấn. Hỏi mỗi xe có thể chở tối đa bao nhiêu thùng nước ngọt, biết bác tài nặng $82\\ \\text{kg}$?",
+  "dap_an": "646",
+  "moc": "tổng khối lượng của bác tài và các thùng nước phải không vượt quá trọng tải của xe, nên ta lập một bất phương trình bậc nhất; cần đổi tấn ra kilôgam trước khi so sánh."
+ },
+ {
+  "ma_cau": "T1090000002168",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức: $A=\\sqrt{8}-2\\sqrt{18}+5\\sqrt{32}-\\sqrt{(\\sqrt{2}-1)^2}$.",
+  "moc": "đưa thừa số ra ngoài dấu căn để các căn bậc hai của $8$, $18$, $32$ đều có chung thừa số $\\sqrt{2}$, và căn của bình phương bằng giá trị tuyệt đối nên phải xét dấu để bỏ dấu giá trị tuyệt đối."
+ },
+ {
+  "ma_cau": "T1090000002169",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức: $B=(\\sqrt{7}-3) \\cdot \\sqrt{(3+\\sqrt{7})^2}$.",
+  "dap_an": "-2",
+  "moc": "căn của bình phương bằng giá trị tuyệt đối, mà $3+\\sqrt{7}$ dương nên căn thức bằng chính nó, rồi hai thừa số còn lại là tích của hiệu và tổng."
+ }
+]

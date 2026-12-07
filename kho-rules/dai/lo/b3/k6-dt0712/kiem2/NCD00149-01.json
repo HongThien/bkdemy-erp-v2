@@ -1,0 +1,122 @@
+[
+ {
+  "ma_cau": "T1060000001064",
+  "loai": "tu_luan",
+  "de": "Không thực hiện phép tính, chứng minh số sau là hợp số:\n$A=2020.2021+5$ ; $B=10^{2020}-1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hợp số là số lớn hơn 1 có **ít nhất 3 ước**, nên chỉ cần chỉ ra một ước khác 1 và khác chính nó.\n\n**Bước 1.** Với $A$, xét chữ số tận cùng của từng số hạng: tích có thừa số 2020 tận cùng bằng 0, còn số hạng sau là 5, từ đó dùng dấu hiệu chia hết cho 5.\n\n**Bước 2.** Với $B$, nhận ra $10^{2020}$ là số gồm chữ số 1 đứng đầu và toàn chữ số 0 phía sau, nên trừ đi 1 thì mọi chữ số đều thành chữ số 9.\n\n**Bước 3.** Tính tổng các chữ số của $B$ rồi dùng dấu hiệu chia hết cho 9 để tìm ước của $B$.\n\n**Bước 4.** Với mỗi số, so sánh với ước vừa tìm để thấy số đó lớn hơn ước ấy, rồi kết luận số đó có ít nhất 3 ước.\n\n**Chú ý:** phải nói thêm số đó lớn hơn ước tìm được, nếu không thì chưa loại được trường hợp số đó chính là số nguyên tố.\n\n**Phần 2. Trình bày**\n\nTa có $2020.2021$ có chữ số tận cùng là 0 nên $2020.2021\\vdots 5$ và $5\\vdots 5$.\n\nSuy ra $A=2020.2021+5\\vdots 5$.\n\nMà $A>5$ nên $A$ có ít nhất ba ước là $1$, $5$ và $A$. Vậy $A$ là hợp số.\n\nTa có $10^{2020}$ gồm chữ số 1 và 2020 chữ số 0, nên $B=10^{2020}-1$ gồm 2020 chữ số 9.\n\nTổng các chữ số của $B$ là $9.2020$, mà $9.2020\\vdots 9$ nên $B\\vdots 9$.\n\nMà $B>9$ nên $B$ có ít nhất ba ước là $1$, $9$ và $B$. Vậy $B$ là hợp số."
+ },
+ {
+  "ma_cau": "T1060000001957",
+  "loai": "tu_luan",
+  "de": "Cho $A=4+4^2+4^3+\\dots+4^{23}+4^{24}$. Chứng minh: $A\\vdots 20$; $A\\vdots 21$; $A\\vdots 420$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các số hạng liên tiếp sao cho mỗi nhóm có tổng chia hết cho số cần chứng minh; với 420 thì tách thành hai số nguyên tố cùng nhau.\n\n**Bước 1.** Đếm số số hạng của $A$ (số mũ từ 1 đến 24) để biết nhóm hai hoặc nhóm ba số hạng thì vừa đủ.\n\n**Bước 2.** Để chứng minh $A\\vdots 20$: nhóm hai số hạng, vì $4+4^2=20$; để chứng minh $A\\vdots 21$: nhóm ba số hạng, vì $4+4^2+4^3=84=21.4$.\n\n**Bước 3.** Mỗi nhóm đều bằng một số chia hết nhân với một luỹ thừa của 4 nên đặt thừa số chung ra ngoài để thấy $A$ chia hết.\n\n**Bước 4.** Vì $420=20.21$ và $\\text{ƯCLN}(20,21)=1$, mà $A$ chia hết cho cả 20 và 21 nên $A$ chia hết cho 420.\n\n**Phần 2. Trình bày**\n\n$A$ có 24 số hạng.\n\nChứng minh $A\\vdots 20$: nhóm hai số hạng liên tiếp, có $24:2=12$ nhóm.\n\n$A=(4+4^2)+(4^3+4^4)+\\dots+(4^{23}+4^{24})$\n\n$A=(4+4^2)+4^2.(4+4^2)+\\dots+4^{22}.(4+4^2)$\n\n$A=20+4^2.20+\\dots+4^{22}.20$\n\n$A=20.(1+4^2+\\dots+4^{22})$\n\nVậy $A\\vdots 20$.\n\nChứng minh $A\\vdots 21$: nhóm ba số hạng liên tiếp, có $24:3=8$ nhóm.\n\n$A=(4+4^2+4^3)+(4^4+4^5+4^6)+\\dots+(4^{22}+4^{23}+4^{24})$\n\n$A=(4+4^2+4^3)+4^3.(4+4^2+4^3)+\\dots+4^{21}.(4+4^2+4^3)$\n\n$A=84+4^3.84+\\dots+4^{21}.84$\n\n$A=84.(1+4^3+\\dots+4^{21})$\n\nVì $84=21.4$ nên $84\\vdots 21$, suy ra $A\\vdots 21$.\n\nChứng minh $A\\vdots 420$: ta có $A\\vdots 20$ và $A\\vdots 21$; mà $\\text{ƯCLN}(20,21)=1$ nên $A\\vdots(20.21)$, tức $A\\vdots 420$."
+ },
+ {
+  "ma_cau": "T1060000001965",
+  "loai": "tra_loi_ngan",
+  "de": "Năm sinh của Giáo sư Hoàng Tụy, người viết cuốn sách giáo khoa Hình học đầu tiên trong giai đoạn kháng chiến có dạng $\\overline{19xy}$. Biết năm sinh của ông là một số không chia hết cho 2, chia cho 5 dư 2, chia cho 9 dư 1. Em hãy tìm năm sinh của ông?",
+  "dap_an": "1927",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chữ số tận cùng $y$ quyết định tính chia hết cho 2 và số dư khi chia cho 5; tổng các chữ số quyết định số dư khi chia cho 9.\n\n**Bước 1.** Từ điều kiện không chia hết cho 2, suy ra $y$ là chữ số lẻ.\n\n**Bước 2.** Từ điều kiện chia cho 5 dư 2, suy ra chữ số tận cùng chỉ có thể là hai giá trị; kết hợp với $y$ lẻ để chọn đúng một giá trị.\n\n**Bước 3.** Số chia cho 9 dư bao nhiêu thì tổng các chữ số chia cho 9 cũng dư bấy nhiêu; lập tổng $1+9+x+y$ rồi tìm $x$ với $0\\le x\\le 9$.\n\n**Phần 2. Trình bày**\n\nVì số $\\overline{19xy}$ không chia hết cho 2 nên $y$ là chữ số lẻ.\n\nVì số đó chia cho 5 dư 2 nên chữ số tận cùng là 2 hoặc 7. Mà $y$ lẻ nên $y=7$.\n\nVì số đó chia cho 9 dư 1 nên tổng các chữ số chia cho 9 dư 1.\n\nTổng các chữ số là $1+9+x+7=17+x$ với $0\\le x\\le 9$ nên $17\\le 17+x\\le 26$.\n\nTrong khoảng đó chỉ có số 19 chia cho 9 dư 1, nên $17+x=19$ và $x=2$.\n\nVậy năm sinh của Giáo sư Hoàng Tụy là $1927$."
+ },
+ {
+  "ma_cau": "T1060000002132",
+  "loai": "tu_luan",
+  "de": "Tìm các chữ số $x$, $y$ sao cho: $\\overline{x459y}$ chia cho 2; 5; 9 đều dư 1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số trừ đi 1 thì chia hết cho cả 2, 5 và 9, nên dùng các dấu hiệu chia hết cho số $\\overline{x459y}-1$.\n\n**Bước 1.** Chia cho 2, 5, 9 đều dư 1 nên khi trừ số đi 1 thì được số chia hết cho cả ba số đó.\n\n**Bước 2.** Dùng dấu hiệu chia hết cho 2 và 5 để xác định chữ số tận cùng của số đã trừ 1, từ đó tìm $y$.\n\n**Bước 3.** Dùng dấu hiệu chia hết cho 9 để tìm $x$, nhớ chữ số đầu tiên của một số không thể bằng 0.\n\n**Phần 2. Trình bày**\n\nVì $\\overline{x459y}$ chia cho 2, 5, 9 đều dư 1 nên $\\overline{x459y}-1$ chia hết cho 2, 5 và 9.\n\nSố $\\overline{x459y}-1$ chia hết cho 2 và 5 nên có chữ số tận cùng là 0, suy ra $y-1=0$ nên $y=1$.\n\nKhi đó $\\overline{x459y}-1=\\overline{x4590}$ chia hết cho 9 nên $(x+4+5+9+0)\\vdots 9$, tức $(x+18)\\vdots 9$, suy ra $x\\vdots 9$.\n\nVì $x$ là chữ số đầu tiên nên $x\\neq 0$, do đó $x=9$.\n\nVậy $x=9$ và $y=1$ (số cần tìm là $94591$)."
+ },
+ {
+  "ma_cau": "T1060000002133",
+  "loai": "tu_luan",
+  "de": "Tổng (hiệu) sau là số nguyên tố hay hợp số, vì sao?\n1) $A=4.5.6+9.11.13$\n2) $B=7+7^2+7^3+7^4+7^5$\n3) $C=11.12.13+39$\n4) $D=\\overline{abab}+101$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm một số lớn hơn 1 là ước chung của mọi số hạng; tổng chia hết cho số đó và lớn hơn nó thì là hợp số.\n\n**Bước 1.** Với mỗi tổng, tìm một số chia hết cho mọi số hạng: thường là một thừa số có sẵn trong các tích.\n\n**Bước 2.** Dùng tính chất chia hết của một tổng để kết luận cả tổng chia hết cho số đó.\n\n**Bước 3.** So sánh tổng với ước vừa tìm: tổng lớn hơn ước thì có thêm ước khác 1 và khác chính nó nên là hợp số.\n\n**Chú ý:** ở ý 4 cần viết $\\overline{abab}=\\overline{ab}.100+\\overline{ab}$ để thấy thừa số 101.\n\n**Phần 2. Trình bày**\n\n1) $4.5.6\\vdots 3$ (vì $6\\vdots 3$) và $9.11.13\\vdots 3$ (vì $9\\vdots 3$) nên $A\\vdots 3$. Vì $A>3$ nên $A$ có ước khác 1 và khác chính nó, do đó $A$ là hợp số.\n\n2) Mỗi số hạng $7;7^2;7^3;7^4;7^5$ đều chia hết cho 7 nên $B\\vdots 7$. Vì $B>7$ nên $B$ là hợp số.\n\n3) $11.12.13\\vdots 13$ và $39\\vdots 13$ nên $C\\vdots 13$. Vì $C>13$ nên $C$ là hợp số.\n\n4) $\\overline{abab}=\\overline{ab}.100+\\overline{ab}=\\overline{ab}.101\\vdots 101$ và $101\\vdots 101$ nên $D\\vdots 101$. Vì $D>101$ nên $D$ là hợp số."
+ },
+ {
+  "ma_cau": "T1060000002268",
+  "loai": "tu_luan",
+  "de": "Cho $A=4+4^2+4^3+\\dots+4^{23}+4^{24}$ chứng minh $A\\vdots 20$; $A\\vdots 21$; $A\\vdots 420$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các số hạng liên tiếp thành từng nhóm có tổng chia hết cho số cần chứng minh, và nhóm sao cho vừa đủ.\n\n**Bước 1.** Đếm số số hạng của $A$ để biết chia thành các nhóm 2 số hạng hay 3 số hạng cho vừa.\n\n**Bước 2.** Nhóm 2 số hạng để thấy tổng mỗi nhóm có thừa số $20$, nhóm 3 số hạng để thấy tổng mỗi nhóm có thừa số $21$.\n\n**Bước 3.** Với $420$, dùng BCNN của $20$ và $21$ để chuyển hai kết quả trên thành kết luận.\n\n**Phần 2. Trình bày**\n\n$A$ có $24$ số hạng.\n\nChia thành $12$ nhóm, mỗi nhóm $2$ số hạng:\n\n$A=(4+4^2)+(4^3+4^4)+\\dots+(4^{23}+4^{24})$\n\n$=20+4^2.(4+4^2)+\\dots+4^{22}.(4+4^2)$\n\n$=20.(1+4^2+\\dots+4^{22})\\vdots 20$.\n\nChia thành $8$ nhóm, mỗi nhóm $3$ số hạng:\n\n$A=(4+4^2+4^3)+(4^4+4^5+4^6)+\\dots+(4^{22}+4^{23}+4^{24})$\n\n$=84+4^3.(4+4^2+4^3)+\\dots+4^{21}.(4+4^2+4^3)$\n\n$=84.(1+4^3+\\dots+4^{21})$\n\nVì $84=21.4\\vdots 21$ nên $A\\vdots 21$.\n\nVì $A\\vdots 20$ và $A\\vdots 21$ nên $A\\in\\text{BC}(20,21)$.\n\n$20=2^2.5$; $21=3.7$ nên $\\text{BCNN}(20,21)=2^2.3.5.7=420$.\n\n$\\text{BC}(20,21)=\\text{B}(420)$ nên $A\\vdots 420$."
+ },
+ {
+  "ma_cau": "T1060000005631",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng $A=1+5^2+5^4+5^6+\\dots+5^{40}+5^{42}$ chia hết cho $26$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép hai số hạng liên tiếp của dãy để xuất hiện thừa số $1+5^2$ bằng $26$.\n\n**Bước 1.** Đếm số số hạng của tổng, chú ý các số mũ cách đều $2$ đơn vị.\n\n**Bước 2.** Tính $1+5^2$ và so với $26$ để chọn cách ghép nhóm.\n\n**Bước 3.** Ghép từng cặp hai số hạng liên tiếp rồi đặt thừa số chung ở mỗi nhóm.\n\n**Bước 4.** Đặt $26$ ra ngoài rồi kết luận bằng tính chất chia hết của một tổng.\n\n**Chú ý:** số số hạng phải chẵn thì mới ghép đôi hết được.\n\n**Phần 2. Trình bày**\n\nCác số mũ $0;2;4;\\dots;42$ cách đều $2$ đơn vị nên $A$ có $(42-0):2+1=22$ số hạng.\n\nGhép hai số hạng liên tiếp thành $22:2=11$ nhóm:\n\n$A=(1+5^2)+(5^4+5^6)+\\dots+(5^{40}+5^{42})$\n\n$=(1+5^2)+5^4.(1+5^2)+\\dots+5^{40}.(1+5^2)$\n\nVì $1+5^2=26$ nên $A=26+5^4.26+\\dots+5^{40}.26$.\n\n$A=26.(1+5^4+\\dots+5^{40})$\n\nMỗi số hạng đều chia hết cho $26$.\n\nVậy $A\\vdots 26$."
+ },
+ {
+  "ma_cau": "T1060000005632",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng $B=1+3^2+3^4+3^6+\\dots+3^{100}+3^{102}$ chia hết cho $82$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhận ra $82=1+3^4$ rồi ghép các số hạng cách nhau một số hạng thành nhóm bốn số.\n\n**Bước 1.** Đếm số số hạng của tổng và kiểm tra có chia hết cho $4$ để ghép nhóm bốn.\n\n**Bước 2.** Tính $1+3^4$ và so với $82$ để thấy cách ghép hai số hạng cách nhau.\n\n**Bước 3.** Chứng minh mỗi nhóm bốn số hạng liên tiếp có tổng chia hết cho $82$.\n\n**Bước 4.** Đặt tổng của nhóm đầu làm thừa số chung rồi kết luận.\n\n**Chú ý:** ghép hai số hạng liền nhau chỉ được $1+3^2=10$, không chia hết cho $82$.\n\n**Phần 2. Trình bày**\n\nCác số mũ $0;2;4;\\dots;102$ cách đều $2$ đơn vị nên $B$ có $(102-0):2+1=52$ số hạng.\n\nGhép bốn số hạng liên tiếp thành $52:4=13$ nhóm:\n\n$B=(1+3^2+3^4+3^6)+(3^8+3^{10}+3^{12}+3^{14})+\\dots+(3^{96}+3^{98}+3^{100}+3^{102})$\n\nTa có $1+3^2+3^4+3^6=(1+3^4)+3^2.(1+3^4)=82+9.82=82.10=820$.\n\nNhóm tiếp theo: $3^8+3^{10}+3^{12}+3^{14}=3^8.(1+3^2+3^4+3^6)=3^8.820$.\n\nTương tự các nhóm sau đều có thừa số $820$.\n\n$B=820+3^8.820+\\dots+3^{96}.820=820.(1+3^8+\\dots+3^{96})$\n\nVì $820=82.10$ nên $B=82.[10.(1+3^8+\\dots+3^{96})]$.\n\nVậy $B\\vdots 82$."
+ },
+ {
+  "ma_cau": "T1060000005633",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng $C=7+7^3+7^5+\\dots+7^{101}$ chia hết cho $19$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép ba số hạng liên tiếp của dãy rồi đặt thừa số chung $1+7^2+7^4$ có chứa thừa số $19$.\n\n**Bước 1.** Đếm số số hạng của tổng, chú ý các số mũ lẻ cách đều $2$ đơn vị.\n\n**Bước 2.** Thử ghép hai rồi ba số hạng và tính tổng thừa số chung để tìm cách chia hết cho $19$.\n\n**Bước 3.** Ghép từng nhóm ba số hạng liên tiếp và đặt thừa số chung ở mỗi nhóm.\n\n**Bước 4.** Tách thừa số $19$ ra ngoài rồi kết luận.\n\n**Chú ý:** số số hạng phải chia hết cho $3$ thì mới ghép nhóm ba hết được.\n\n**Phần 2. Trình bày**\n\nCác số mũ $1;3;5;\\dots;101$ cách đều $2$ đơn vị nên $C$ có $(101-1):2+1=51$ số hạng.\n\nGhép ba số hạng liên tiếp thành $51:3=17$ nhóm:\n\n$C=(7+7^3+7^5)+(7^7+7^9+7^{11})+\\dots+(7^{97}+7^{99}+7^{101})$\n\n$=7.(1+7^2+7^4)+7^7.(1+7^2+7^4)+\\dots+7^{97}.(1+7^2+7^4)$\n\nTa có $1+7^2+7^4=1+49+2401=2451=19.129$.\n\n$C=7.19.129+7^7.19.129+\\dots+7^{97}.19.129$\n\n$C=19.(7.129+7^7.129+\\dots+7^{97}.129)$\n\nVậy $C\\vdots 19$."
+ },
+ {
+  "ma_cau": "T106000000444",
+  "loai": "trac_nghiem",
+  "de": "Chữ số thích hợp ở dấu $*$ để số $\\overline{37*}$ chia hết cho cả 2 và 9 là:",
+  "lua_chon": [
+   "9",
+   "0",
+   "6",
+   "8"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét chia hết cho 2 **trước** để thu hẹp các chữ số có thể chọn, rồi mới dùng dấu hiệu chia hết cho 9.\n\n**Bước 1.** Dùng dấu hiệu chia hết cho 2: chữ số tận cùng $*$ phải là chữ số chẵn, nên chỉ còn năm khả năng.\n\n**Bước 2.** Dùng dấu hiệu chia hết cho 9: tổng các chữ số $3+7+*$ phải chia hết cho 9.\n\n**Bước 3.** Thử từng chữ số chẵn ở bước 1 vào tổng để chọn chữ số thoả mãn cả hai điều kiện cùng lúc.\n\n**Chú ý:** chữ số phải thoả cả hai điều kiện, chỉ thoả một điều kiện là chưa đủ (chữ số 0 chia hết cho 2 nhưng làm tổng các chữ số bằng 10).\n\nThử lại: $378:2=189$ và $378:9=42$ (đúng).\n\n**Phần 2. Trình bày**\n\nVì $\\overline{37*}$ chia hết cho 2 nên $*\\in\\{0;2;4;6;8\\}$.\n\nVì $\\overline{37*}$ chia hết cho 9 nên $(3+7+*)\\vdots 9$ hay $(10+*)\\vdots 9$.\n\nTrong các chữ số chẵn trên, chỉ có $*=8$ thoả mãn vì $10+8=18\\vdots 9$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T106000000043",
+  "loai": "trac_nghiem",
+  "de": "Trong các số sau số nào chia hết cho cả 2, 3, 5 và 9:",
+  "lua_chon": [
+   "1089",
+   "2430",
+   "1830",
+   "1035"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét dấu hiệu chia hết cho 2 và 5 trước vì nó chốt ngay chữ số tận cùng, rồi mới xét dấu hiệu chia hết cho 9.\n\n**Bước 1.** Số chia hết cho cả 2 và 5 thì có chữ số tận cùng là 0, nên loại các số không tận cùng bằng 0.\n\n**Bước 2.** Với các số còn lại, tính tổng các chữ số rồi xét xem tổng đó có chia hết cho 9 hay không.\n\n**Bước 3.** Số chia hết cho 9 thì cũng chia hết cho 3, nên chỉ cần số còn lại thoả mãn dấu hiệu chia hết cho 9.\n\n**Chú ý:** chia hết cho 3 chưa chắc chia hết cho 9, nên số có tổng chữ số chia hết cho 3 mà không chia hết cho 9 là bẫy.\n\n**Phần 2. Trình bày**\n\nCác số 1089 và 1035 có chữ số tận cùng là 9 và 5, không phải 0 nên không chia hết cho cả 2 và 5.\n\nCác số 2430 và 1830 có chữ số tận cùng là 0 nên chia hết cho cả 2 và 5.\n\nSố 2430 có tổng các chữ số là $2+4+3+0=9$, mà $9\\vdots9$ nên $2430\\vdots9$ và $2430\\vdots3$.\n\nSố 1830 có tổng các chữ số là $1+8+3+0=12$, mà $12\\not\\vdots9$ nên $1830\\not\\vdots9$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T106000000344",
+  "loai": "trac_nghiem",
+  "de": "Số nào sau đây chia hết cho cả 2; 5 và 9?",
+  "lua_chon": [
+   "1032",
+   "1260",
+   "210",
+   "503"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia hết cho cả 2 và 5 thì chữ số tận cùng phải là 0; rồi mới xét tổng các chữ số cho 9.\n\n**Bước 1.** Dùng dấu hiệu chia hết cho 2 và 5 để loại các số không tận cùng bằng 0.\n\n**Bước 2.** Với các số còn lại, tính tổng các chữ số của từng số.\n\n**Bước 3.** Chọn số có tổng các chữ số chia hết cho 9 theo dấu hiệu chia hết cho 9.\n\n**Chú ý:** số chia hết cho 2 và 5 chưa chắc chia hết cho 9, nên không dừng lại sau bước đầu.\n\n**Phần 2. Trình bày**\n\nCác số chia hết cho cả 2 và 5 phải có chữ số tận cùng bằng 0, nên chỉ còn 1260 và 210.\n\nTa có $1+2+6+0=9$ chia hết cho 9 nên $1260\\vdots 9$.\n\nTa có $2+1+0=3$ không chia hết cho 9 nên $210\\not\\vdots 9$.\n\nVậy số chia hết cho cả 2; 5 và 9 là 1260.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T106000000389",
+  "loai": "trac_nghiem",
+  "de": "Trong các số sau đây, số nào chia hết cho cả 3 và 5?",
+  "lua_chon": [
+   "2015",
+   "2020",
+   "2030",
+   "2025"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia hết cho 5 xét **chữ số tận cùng**, chia hết cho 3 xét **tổng các chữ số**.\n\n**Bước 1.** Xét dấu hiệu chia hết cho 5: số có chữ số tận cùng là 0 hoặc 5.\n\n**Bước 2.** Với các số thoả mãn bước 1, tính tổng các chữ số rồi xét dấu hiệu chia hết cho 3.\n\n**Bước 3.** Chọn số thoả mãn cả hai dấu hiệu.\n\n**Chú ý:** cả bốn số đều chia hết cho 5, nên phải xét dấu hiệu chia hết cho 3 mới phân biệt được.\n\n**Phần 2. Trình bày**\n\nCả bốn số $2015;2020;2030;2025$ đều có chữ số tận cùng là 0 hoặc 5 nên đều chia hết cho 5.\n\n$2+0+1+5=8$ không chia hết cho 3 nên $2015\\not\\vdots 3$.\n\n$2+0+2+0=4$ không chia hết cho 3 nên $2020\\not\\vdots 3$.\n\n$2+0+3+0=5$ không chia hết cho 3 nên $2030\\not\\vdots 3$.\n\n$2+0+2+5=9$ chia hết cho 3 nên $2025\\vdots 3$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T106000000376",
+  "loai": "trac_nghiem",
+  "de": "Số nào trong các số sau đây là bội của 6?",
+  "lua_chon": [
+   "1",
+   "2",
+   "12",
+   "3"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bội của 6 là số nhận được khi nhân 6 với một số tự nhiên.\n\n**Bước 1.** Nhớ định nghĩa: bội của 6 là các số $6.0;6.1;6.2;\\dots$\n\n**Bước 2.** Loại các số 1, 2, 3 vì chúng nhỏ hơn 6 và khác 0 nên không thể là bội của 6.\n\n**Bước 3.** Kiểm tra số còn lại xem có viết được dưới dạng 6 nhân một số tự nhiên hay không.\n\n**Phần 2. Trình bày**\n\n$\\text{B}(6)=\\{0;6;12;18;\\dots\\}$\n\nTrong các số đã cho chỉ có 12 là bội của 6 vì $12=6.2$.\n\nChọn C."
+ }
+]

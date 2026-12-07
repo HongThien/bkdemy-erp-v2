@@ -1,0 +1,231 @@
+[
+ {
+  "ma_cau": "T1080000001021",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm các giá trị của $x$, biết: $3(5x-1)+x(x+2)-x^2=14$",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân phân phối để bỏ ngoặc; hai hạng tử $x^2$ trái dấu nên **triệt tiêu**, vế trái chỉ còn bậc nhất theo $x$.\n\n**Bước 1.** Bỏ ngoặc bằng tính chất phân phối: nhân $3$ với từng hạng tử trong ngoặc thứ nhất và nhân $x$ với từng hạng tử trong ngoặc thứ hai.\n\n**Bước 2.** Thu gọn vế trái: gom các hạng tử chứa $x^2$, các hạng tử chứa $x$ và các số.\n\n**Bước 3.** Chuyển số hạng tự do sang vế phải rồi chia hai vế cho hệ số của $x$.\n\n**Chú ý:** nếu sau khi thu gọn vẫn còn $x^2$ thì bước nhân hoặc dấu đã bị sai.\n\n**Phần 2. Trình bày**\n\n$3(5x-1)+x(x+2)-x^2=14$\n\n$15x-3+x^2+2x-x^2=14$\n\n$17x-3=14$\n\n$17x=14+3$\n\n$17x=17$\n\n$x=1$\n\nVậy $x=1$."
+ },
+ {
+  "ma_cau": "T1080000001047",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $4x-2(x-2)=0$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bỏ ngoặc trước, thu gọn về dạng $ax+b=0$, rồi chuyển vế (lớp 6–7); số $-2$ đứng trước ngoặc nhân vào cả hai hạng tử trong ngoặc.\n\n**Bước 1.** Nhân $-2$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n\n**Bước 2.** Gộp các hạng tử chứa $x$ ở một vế, hạng tử tự do ở vế kia.\n\n**Bước 3.** Tìm $x$ và có thể thử lại bằng cách thay vào đề.\n\n**Chú ý:** $-2\\cdot(-2)=+4$, không phải $-4$.\n\n**Phần 2. Trình bày**\n\n$4x-2(x-2)=0$\n\n$4x-2x+4=0$\n\n$2x=-4$\n\n$x=-2$\n\nVậy $x=-2$."
+ },
+ {
+  "ma_cau": "T1080000001048",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x^2-x(3x-4)+2(4+x^2)=0$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức với đa thức để bỏ ngoặc; các hạng tử $x^2$ sẽ triệt tiêu, chỉ còn bài tìm $x$ quen thuộc của lớp 7.\n\n**Bước 1.** Bỏ hai ngoặc: nhân $-x$ với $(3x-4)$ và $2$ với $(4+x^2)$.\n\n**Bước 2.** Gộp các hạng tử đồng dạng — chú ý xem các hạng tử $x^2$ cộng lại bằng bao nhiêu.\n\n**Bước 3.** Tìm $x$ từ đẳng thức còn lại bằng quy tắc chuyển vế.\n\n**Chú ý:** $-x\\cdot(-4)=+4x$.\n\n**Phần 2. Trình bày**\n\n$x^2-x(3x-4)+2(4+x^2)=0$\n\n$x^2-3x^2+4x+8+2x^2=0$\n\n$(x^2-3x^2+2x^2)+4x+8=0$\n\n$4x+8=0$\n\n$4x=-8$\n\n$x=-2$\n\nVậy $x=-2$."
+ },
+ {
+  "ma_cau": "T1080000002933",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của phương trình $3x-6=x-2$ là",
+  "lua_chon": [
+   "$x=2$.",
+   "$x=-2$.",
+   "$x=4$.",
+   "$x=-4$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có ẩn ở hai vế nên chuyển các hạng tử chứa $x$ về một vế, hằng số về vế còn lại rồi đưa về dạng $ax=b$.\n\n**Bước 1.** Chuyển hạng tử $x$ ở vế phải sang vế trái và đổi dấu hạng tử đó.\n\n**Bước 2.** Chuyển hằng số $-6$ sang vế phải và đổi dấu, rồi thu gọn hai vế.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm nghiệm và đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\n$3x-6=x-2$\n\n$3x-x=-2+6$\n\n$2x=4$\n\n$x=2$.\n\nVậy nghiệm của phương trình là $x=2$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000002938",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $3x-1=-x+29$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có ẩn ở cả hai vế nên dùng quy tắc chuyển vế để dồn các hạng tử chứa $x$ về một vế, hằng số về vế còn lại.\n\n**Bước 1.** Chuyển hạng tử $-x$ sang vế trái và hằng số $-1$ sang vế phải, nhớ đổi dấu khi chuyển vế.\n\n**Bước 2.** Thu gọn hai vế để đưa phương trình về dạng $ax=b$ với $a\\neq0$.\n\n**Bước 3.** Chia hai vế cho hệ số $a$ để tìm nghiệm và viết kết luận.\n\n**Phần 2. Trình bày**\n\n$3x-1=-x+29$\n\n$3x+x=29+1$\n\n$4x=30$\n\n$x=\\dfrac{30}{4}=\\dfrac{15}{2}$.\n\nVậy phương trình có nghiệm $x=\\dfrac{15}{2}$."
+ },
+ {
+  "ma_cau": "T1080000002940",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{x+3}{5}-\\dfrac{2}{3}x=\\dfrac{3}{10}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình chứa các phân số nên quy đồng rồi nhân hai vế với mẫu chung để khử mẫu, đưa về phương trình bậc nhất.\n\n**Bước 1.** Tìm mẫu chung nhỏ nhất của các mẫu $5$, $3$ và $10$ để quy đồng các phân số.\n\n**Bước 2.** Nhân hai vế với mẫu chung để khử mẫu, chú ý nhân cả hạng tử chứa $x$.\n\n**Bước 3.** Bỏ ngoặc, thu gọn và chuyển vế để đưa về dạng $ax=b$ rồi tìm nghiệm.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x+3}{5}-\\dfrac{2}{3}x=\\dfrac{3}{10}$\n\n$\\dfrac{6(x+3)}{30}-\\dfrac{20x}{30}=\\dfrac{9}{30}$\n\n$6(x+3)-20x=9$\n\n$6x+18-20x=9$\n\n$-14x=9-18$\n\n$-14x=-9$\n\n$x=\\dfrac{9}{14}$.\n\nVậy phương trình có nghiệm $x=\\dfrac{9}{14}$."
+ },
+ {
+  "ma_cau": "T1080000002943",
+  "loai": "tu_luan",
+  "de": "Anh Bình là công nhân của công ty may mặc. Lương mỗi tháng mà anh nhận được gồm $5000000$ đồng tiền lương cơ bản và cứ hoàn thành một cái áo anh sẽ nhận thêm $20000$ đồng tiền công.\n1) Viết công thức biểu diễn $y$ (đồng) anh Bình nhận được sau một tháng nếu trong tháng đó anh Bình hoàn thành được $x$ (cái áo).\n2) Hết tháng 3, anh Bình muốn nhận $10000000$ đồng tiền lương. Hỏi trong tháng 3, anh Bình phải hoàn thành bao nhiêu cái áo?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền nhận được bằng tiền lương cơ bản cộng tiền công của từng cái áo, nên $y$ là hàm số bậc nhất của $x$; ý 2 là tìm $x$ khi biết $y$.\n\n**Bước 1.** Ý 1: tính tiền công khi hoàn thành $x$ cái áo rồi cộng với tiền lương cơ bản để viết công thức của $y$.\n\n**Bước 2.** Ý 2: thay giá trị $y$ mà anh Bình muốn nhận vào công thức ở ý 1 để được phương trình ẩn $x$.\n\n**Bước 3.** Ý 2: giải phương trình bậc nhất đó rồi kết luận số cái áo phải hoàn thành.\n\n**Phần 2. Trình bày**\n\n1) Tiền công khi hoàn thành $x$ cái áo là $20000x$ (đồng).\n\nSố tiền lương anh Bình nhận được là $y=20000x+5000000$ (đồng).\n\n2) Để nhận $10000000$ đồng thì $y=10000000$.\n\nTa có $20000x+5000000=10000000$.\n\n$20000x=5000000$\n\n$x=250$.\n\nVậy trong tháng 3 anh Bình phải hoàn thành $250$ cái áo."
+ },
+ {
+  "ma_cau": "T1080000002945",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=f(x)=2x-4$ thì $f(1)=$?",
+  "lua_chon": [
+   "$-2$",
+   "$2$",
+   "$0$",
+   "$4$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $f(1)$ là giá trị của hàm số khi biến $x$ nhận giá trị $1$, nên chỉ cần thay $x=1$ vào công thức của $f(x)$.\n\n**Bước 1.** Hiểu kí hiệu $f(1)$ là giá trị của hàm số tại điểm $x=1$.\n\n**Bước 2.** Thay $x=1$ vào biểu thức $2x-4$ rồi thực hiện phép tính.\n\n**Bước 3.** Đối chiếu kết quả với bốn phương án để chọn đáp án.\n\n**Phần 2. Trình bày**\n\n$f(1)=2\\cdot1-4=-2$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000002946",
+  "loai": "trac_nghiem",
+  "de": "Đường thẳng $(d)$: $y=-2x+1$ song song với đường thẳng nào sau đây?",
+  "lua_chon": [
+   "$(d_1)$: $y=2x-1$",
+   "$(d_2)$: $y=x+1$",
+   "$(d_3)$: $y=-2x+3$",
+   "$(d_4)$: $y=3x-4$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đường thẳng $y=ax+b$ và $y=a'x+b'$ song song khi hệ số góc bằng nhau và tung độ gốc khác nhau.\n\n**Bước 1.** Xác định hệ số góc và tung độ gốc của đường thẳng $(d)$.\n\n**Bước 2.** So sánh hệ số góc của $(d)$ với hệ số góc của từng đường thẳng ở bốn phương án để loại các phương án khác hệ số góc.\n\n**Bước 3.** Với đường thẳng cùng hệ số góc, kiểm tra tung độ gốc có khác nhau không rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐường thẳng $(d)$ có hệ số góc $-2$ và tung độ gốc $1$.\n\nCác đường thẳng $(d_1)$, $(d_2)$, $(d_4)$ có hệ số góc lần lượt là $2$, $1$, $3$, đều khác $-2$ nên không song song với $(d)$.\n\nĐường thẳng $(d_3)$ có hệ số góc $-2$ và tung độ gốc $3\\neq1$ nên $(d_3)\\parallel(d)$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002954",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của phương trình $3x-6=0$ là:",
+  "lua_chon": [
+   "$x=\\dfrac{1}{2}$",
+   "$x=\\dfrac{-1}{2}$",
+   "$x=2$",
+   "$x=-2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình bậc nhất $ax+b=0$ được giải bằng chuyển vế rồi chia hai vế cho hệ số của $x$.\n\n**Bước 1.** Chuyển hạng tử tự do $-6$ sang vế phải và nhớ đổi dấu.\n\n**Bước 2.** Chia hai vế cho hệ số của $x$ để tìm nghiệm.\n\n**Bước 3.** Đối chiếu giá trị vừa tìm với bốn phương án.\n\n**Phần 2. Trình bày**\n\n$3x-6=0$\n\n$3x=6$\n\n$x=2$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002957",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $3(x-1)+2=x+5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là phương trình bậc nhất một ẩn: phá ngoặc, chuyển các hạng tử chứa $x$ về một vế, hằng số về vế kia.\n\n**Bước 1.** Phá ngoặc bằng cách nhân $3$ với từng hạng tử trong ngoặc rồi thu gọn vế trái.\n\n**Bước 2.** Chuyển hạng tử chứa $x$ sang một vế, hạng tử tự do sang vế còn lại, nhớ đổi dấu khi chuyển vế.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ rồi kết luận nghiệm.\n\n**Phần 2. Trình bày**\n\n$3(x-1)+2=x+5$\n\n$3x-3+2=x+5$\n\n$3x-1=x+5$\n\n$3x-x=5+1$\n\n$2x=6$\n\n$x=3$\n\nVậy phương trình có nghiệm $x=3$."
+ },
+ {
+  "ma_cau": "T1080000002958",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{2x-1}{4}-\\dfrac{x-2}{3}=\\dfrac{x+5}{12}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có các mẫu là số nên khử mẫu bằng cách nhân hai vế với mẫu chung nhỏ nhất.\n\n**Bước 1.** Tìm mẫu chung của các phân số ở hai vế rồi nhân cả hai vế với mẫu chung đó để khử mẫu.\n\n**Bước 2.** Phá ngoặc, chú ý dấu trừ đứng trước phân số thứ hai làm đổi dấu cả hai hạng tử trong ngoặc.\n\n**Bước 3.** Thu gọn rồi chuyển vế để tìm $x$, sau đó kết luận nghiệm.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2x-1}{4}-\\dfrac{x-2}{3}=\\dfrac{x+5}{12}$\n\nNhân hai vế với $12$, ta được:\n\n$3(2x-1)-4(x-2)=x+5$\n\n$6x-3-4x+8=x+5$\n\n$2x+5=x+5$\n\n$2x-x=5-5$\n\n$x=0$\n\nVậy phương trình có nghiệm $x=0$."
+ },
+ {
+  "ma_cau": "T1080000002959",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình\nMột tổ sản xuất theo kế hoạch mỗi ngày phải sản xuất 50 sản phẩm. Khi thực hiện, mỗi ngày tổ sản xuất được 60 sản phẩm, do đó tổ đã hoàn thành trước kế hoạch 2 ngày. Hỏi theo kế hoạch tổ phải sản xuất bao nhiêu sản phẩm?",
+  "dap_an": "600",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng số sản phẩm không đổi nên thời gian = số sản phẩm : năng suất mỗi ngày; thời gian theo kế hoạch lớn hơn thời gian thực tế đúng 2 ngày.\n\n**Bước 1.** Chọn ẩn là tổng số sản phẩm theo kế hoạch và nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu thị thời gian theo kế hoạch và thời gian thực tế qua ẩn, dùng năng suất mỗi ngày tương ứng.\n\n**Bước 3.** Lập phương trình từ quan hệ thời gian kế hoạch hơn thời gian thực tế $2$ ngày.\n\n**Bước 4.** Giải phương trình, đối chiếu điều kiện rồi trả lời đúng câu hỏi.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm tổ phải sản xuất theo kế hoạch là $x$ (sản phẩm), $x>0$.\n\nThời gian sản xuất theo kế hoạch là $\\dfrac{x}{50}$ (ngày).\n\nThời gian sản xuất theo thực tế là $\\dfrac{x}{60}$ (ngày).\n\nVì tổ hoàn thành trước kế hoạch 2 ngày nên ta có phương trình:\n\n$\\dfrac{x}{50}-\\dfrac{x}{60}=2$\n\nNhân hai vế với $300$, ta được:\n\n$6x-5x=600$\n\n$x=600$\n\nGiá trị $x=600$ thoả mãn điều kiện.\n\nVậy theo kế hoạch tổ phải sản xuất 600 sản phẩm."
+ },
+ {
+  "ma_cau": "T1080000002963",
+  "loai": "tu_luan",
+  "de": "Một công ty dịch vụ truyền hình thông báo chi phí lắp đặt và sử dụng truyền hình như sau: chi phí lắp đặt là 150 nghìn đồng, cước hàng tháng là 120 nghìn đồng / 1 tháng.\nGọi $y$ (nghìn đồng) là chi phí sử dụng truyền hình của công ty trên sau $x$ (tháng) (bao gồm cả công lắp đặt).\na) Viết công thức biểu diễn $y$ theo $x$.\nb) Nhà bạn An sử dụng dịch vụ truyền hình trên và sau một số thời gian sử dụng đã phải trả cho công ty 870 nghìn đồng. Hỏi nhà bạn An sử dụng dịch vụ trong bao nhiêu tháng?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chi phí gồm phần cố định (tiền lắp đặt) cộng phần thay đổi theo thời gian (cước tháng nhân số tháng), nên $y$ là hàm số bậc nhất của $x$.\n\n**Bước 1.** Ý a: xác định khoản chi phí chỉ trả một lần và khoản chi phí tính theo từng tháng.\n\n**Bước 2.** Ý a: biểu thị cước của $x$ tháng bằng cước một tháng nhân $x$, rồi cộng với tiền lắp đặt để được công thức của $y$.\n\n**Bước 3.** Ý b: cho $y$ bằng số tiền đã trả rồi giải phương trình bậc nhất để tìm $x$.\n\n**Phần 2. Trình bày**\n\na) Chi phí sử dụng sau $x$ tháng gồm tiền lắp đặt $150$ nghìn đồng và tiền cước $120x$ nghìn đồng.\n\nDo đó $y=120x+150$.\n\nb) Nhà bạn An đã trả $870$ nghìn đồng nên $y=870$, tức là:\n\n$120x+150=870$\n\n$120x=720$\n\n$x=6$\n\nVậy nhà bạn An sử dụng dịch vụ trong 6 tháng."
+ },
+ {
+  "ma_cau": "T1080000002977",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $-6+7x=1-(2+3x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bỏ ngoặc, chuyển các hạng tử chứa $x$ về một vế rồi chia hai vế cho hệ số của $x$.\n\n**Bước 1.** Bỏ dấu ngoặc ở vế phải, chú ý đổi dấu mọi hạng tử trong ngoặc vì có dấu trừ đứng trước.\n\n**Bước 2.** Thu gọn hai vế, rồi chuyển hạng tử chứa $x$ sang một vế và số hạng tự do sang vế kia.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm nghiệm và kết luận.\n\n**Chú ý:** Khi chuyển một hạng tử sang vế khác phải đổi dấu hạng tử đó.\n\n**Phần 2. Trình bày**\n\n$-6+7x=1-(2+3x)$\n\n$-6+7x=1-2-3x$\n\n$-6+7x=-1-3x$\n\n$7x+3x=-1+6$\n\n$10x=5$\n\n$x=\\dfrac{5}{10}=\\dfrac{1}{2}$.\n\nVậy phương trình có nghiệm $x=\\dfrac{1}{2}$."
+ },
+ {
+  "ma_cau": "T1080000002978",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{3x+2}{5}-\\dfrac{x+1}{15}=\\dfrac{5}{3}+2x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Quy đồng mẫu hai vế rồi khử mẫu để đưa phương trình về dạng bậc nhất $ax=b$.\n\n**Bước 1.** Tìm mẫu chung của các phân số trong phương trình, đó là $15$.\n\n**Bước 2.** Quy đồng mọi hạng tử về mẫu $15$ rồi nhân hai vế với $15$ để khử mẫu.\n\n**Bước 3.** Bỏ ngoặc, thu gọn, chuyển vế để đưa về dạng $ax=b$.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm nghiệm rồi kết luận.\n\n**Chú ý:** Khi khử mẫu phải nhân cả hạng tử $2x$ (không có mẫu) với mẫu chung.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{3x+2}{5}-\\dfrac{x+1}{15}=\\dfrac{5}{3}+2x$\n\n$\\dfrac{3(3x+2)}{15}-\\dfrac{x+1}{15}=\\dfrac{25}{15}+\\dfrac{30x}{15}$\n\n$3(3x+2)-(x+1)=25+30x$\n\n$9x+6-x-1=25+30x$\n\n$8x+5=25+30x$\n\n$8x-30x=25-5$\n\n$-22x=20$\n\n$x=-\\dfrac{20}{22}=-\\dfrac{10}{11}$.\n\nVậy phương trình có nghiệm $x=-\\dfrac{10}{11}$."
+ },
+ {
+  "ma_cau": "T1080000002979",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình.\nMột xe du lịch đi từ thành phố $A$ đến thành phố $B$ với vận tốc trung bình $70$ km/h, sau khi tham quan $2$ tiếng rưỡi tại $B$, xe du lịch trở về điểm xuất phát với vận tốc trung bình $80$ km/h. Tổng thời gian đi, thời gian tham quan và thời gian về là $17$ giờ $30$ phút. Tính quãng đường giữa thành phố $A$ và thành phố $B$ (đơn vị km).",
+  "dap_an": "560",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chọn quãng đường $AB$ làm ẩn, biểu thị thời gian đi và thời gian về theo ẩn rồi lập phương trình từ tổng thời gian.\n\n**Bước 1.** Gọi quãng đường $AB$ là $x$ (km), đặt điều kiện cho $x$ và đổi các khoảng thời gian ra đơn vị giờ.\n\n**Bước 2.** Dùng công thức thời gian bằng quãng đường chia vận tốc để biểu thị thời gian đi và thời gian về theo $x$.\n\n**Bước 3.** Lập phương trình: thời gian đi cộng thời gian tham quan cộng thời gian về bằng tổng thời gian đề cho.\n\n**Bước 4.** Giải phương trình bằng cách quy đồng khử mẫu, đối chiếu điều kiện rồi kết luận quãng đường.\n\n**Chú ý:** Thời gian tham quan cũng nằm trong tổng thời gian nên phải đưa vào phương trình.\n\n**Phần 2. Trình bày**\n\nGọi quãng đường giữa thành phố $A$ và $B$ là $x$ (km), $x>0$.\n\nThời gian đi từ $A$ đến $B$ là $\\dfrac{x}{70}$ (giờ).\n\nThời gian về từ $B$ đến $A$ là $\\dfrac{x}{80}$ (giờ).\n\nThời gian tham quan là $2$ giờ $30$ phút $=\\dfrac{5}{2}$ giờ.\n\nTổng thời gian là $17$ giờ $30$ phút $=\\dfrac{35}{2}$ giờ.\n\nTa có phương trình:\n\n$\\dfrac{x}{70}+\\dfrac{5}{2}+\\dfrac{x}{80}=\\dfrac{35}{2}$\n\n$\\dfrac{8x}{560}+\\dfrac{1400}{560}+\\dfrac{7x}{560}=\\dfrac{9800}{560}$\n\n$8x+1400+7x=9800$\n\n$15x=8400$\n\n$x=560$ (thỏa mãn điều kiện).\n\nVậy quãng đường giữa thành phố $A$ và thành phố $B$ là $560$ km."
+ },
+ {
+  "ma_cau": "T1080000002981",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x+2=3(x-2)$.",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bỏ ngoặc ở vế phải rồi chuyển các hạng tử chứa $x$ về một vế để đưa về dạng $ax=b$.\n\n**Bước 1.** Bỏ dấu ngoặc ở vế phải bằng cách nhân $3$ với từng hạng tử trong ngoặc.\n\n**Bước 2.** Chuyển các hạng tử chứa $x$ sang một vế và các số hạng tự do sang vế còn lại, nhớ đổi dấu.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm $x$ rồi kết luận.\n\n**Chú ý:** Khi chuyển một hạng tử sang vế khác phải đổi dấu hạng tử đó.\n\n**Phần 2. Trình bày**\n\n$x+2=3(x-2)$\n\n$x+2=3x-6$\n\n$x-3x=-6-2$\n\n$-2x=-8$\n\n$x=4$.\n\nVậy $x=4$."
+ },
+ {
+  "ma_cau": "T1080000002983",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{2x}{3}-\\dfrac{x+1}{2}=\\dfrac{x}{6}-x+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Quy đồng các phân số về mẫu chung $6$ rồi khử mẫu để đưa về dạng bậc nhất $ax=b$.\n\n**Bước 1.** Tìm mẫu chung của các phân số trong hai vế, đó là $6$.\n\n**Bước 2.** Quy đồng mọi hạng tử về mẫu $6$ rồi bỏ mẫu, nhớ nhân cả các hạng tử nguyên với mẫu chung.\n\n**Bước 3.** Bỏ ngoặc, thu gọn, chuyển vế để đưa về dạng $ax=b$.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm nghiệm rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2x}{3}-\\dfrac{x+1}{2}=\\dfrac{x}{6}-x+1$\n\n$\\dfrac{4x}{6}-\\dfrac{3(x+1)}{6}=\\dfrac{x}{6}-\\dfrac{6x}{6}+\\dfrac{6}{6}$\n\n$4x-3(x+1)=x-6x+6$\n\n$4x-3x-3=-5x+6$\n\n$x-3=-5x+6$\n\n$x+5x=6+3$\n\n$6x=9$\n\n$x=\\dfrac{9}{6}=\\dfrac{3}{2}$.\n\nVậy $x=\\dfrac{3}{2}$."
+ },
+ {
+  "ma_cau": "T1080000003070",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $4x(x-7)-4x^2=56$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bỏ ngoặc ở vế trái thì hai hạng tử bậc hai triệt tiêu nhau, chỉ còn một hạng tử chứa $x$.\n\n**Bước 1.** Nhân đơn thức $4x$ với từng hạng tử trong ngoặc.\n\n**Bước 2.** Gộp các hạng tử đồng dạng ở vế trái để thu gọn.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm giá trị cần tìm.\n\n**Phần 2. Trình bày**\n\n$4x(x-7)-4x^2=56$\n\n$4x^2-28x-4x^2=56$\n\n$-28x=56$\n\n$x=56:(-28)$\n\n$x=-2$.\n\nVậy $x=-2$."
+ },
+ {
+  "ma_cau": "T108000000817",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $2(5x-1)-x(3x-2)+3x^2-15x=8$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức vào từng ngoặc thì hai hạng tử bậc hai đối nhau sẽ **triệt tiêu**, chỉ còn một hạng tử chứa $x$ ở bậc nhất.\n\n**Bước 1.** Bỏ ngoặc ở vế trái bằng tính chất phân phối: nhân $2$ vào ngoặc thứ nhất và nhân $-x$ vào ngoặc thứ hai, viết rõ từng tích nhỏ.\n\n**Bước 2.** Gom các hạng tử đồng dạng: hạng tử chứa $x^2$ với nhau, hạng tử chứa $x$ với nhau, số tự do với nhau.\n\n**Bước 3.** Nhận ra hai hạng tử bậc hai là hai số đối nhau nên bỏ đi, đưa vế trái về dạng \"hạng tử chứa $x$ cộng số tự do\".\n\n**Bước 4.** Chuyển số tự do sang vế phải (đổi dấu) rồi chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Chú ý:** dấu trừ đứng trước $x(3x-2)$ làm đổi dấu cả hai hạng tử của ngoặc đó, và hệ số của $x$ sau khi thu gọn là số âm nên khi chia phải chú ý dấu.\n\n**Phần 2. Trình bày**\n\n$2(5x-1)-x(3x-2)+3x^2-15x=8$\n\n$10x-2-3x^2+2x+3x^2-15x=8$\n\n$(-3x^2+3x^2)+(10x+2x-15x)-2=8$\n\n$-3x-2=8$\n\n$-3x=8+2$\n\n$-3x=10$\n\n$x=10:(-3)$\n\n$x=-\\dfrac{10}{3}$\n\nVậy $x=-\\dfrac{10}{3}$."
+ },
+ {
+  "ma_cau": "T108000000818",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $3x(8x-4)-6x(4x-3)=30$.",
+  "dap_an": "5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích đều sinh ra hạng tử bậc hai và hai hạng tử đó là hai số đối nhau, nên sau khi bỏ ngoặc phần bậc hai **triệt tiêu** hết.\n\n**Bước 1.** Nhân $3x$ với từng hạng tử của ngoặc thứ nhất và nhân $-6x$ với từng hạng tử của ngoặc thứ hai.\n\n**Bước 2.** Thu gọn vế trái bằng cách gom hạng tử chứa $x^2$ và gom hạng tử chứa $x$.\n\n**Bước 3.** Khi phần bậc hai đã mất, chỉ còn một hạng tử chứa $x$ ở vế trái; chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Chú ý:** nhân $-6x$ với $-3$ cho hạng tử dương, đừng làm mất dấu ở ngoặc đứng sau dấu trừ.\n\n**Phần 2. Trình bày**\n\n$3x(8x-4)-6x(4x-3)=30$\n\n$24x^2-12x-24x^2+18x=30$\n\n$(24x^2-24x^2)+(-12x+18x)=30$\n\n$6x=30$\n\n$x=30:6$\n\n$x=5$\n\nVậy $x=5$."
+ },
+ {
+  "ma_cau": "T108000000819",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $3x(5-2x)+2x(3x-5)=20$.",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích có hạng tử bậc hai đối nhau, nên phép cộng hai tích chỉ còn lại phần bậc nhất.\n\n**Bước 1.** Nhân $3x$ vào ngoặc thứ nhất và nhân $2x$ vào ngoặc thứ hai, chú ý ngoặc thứ nhất viết số hạng $5$ đứng trước $-2x$.\n\n**Bước 2.** Thu gọn vế trái: hạng tử chứa $x^2$ gom với nhau, hạng tử chứa $x$ gom với nhau.\n\n**Bước 3.** Sau khi phần bậc hai triệt tiêu, chia hai vế cho hệ số của $x$ ở vế trái để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$3x(5-2x)+2x(3x-5)=20$\n\n$15x-6x^2+6x^2-10x=20$\n\n$(-6x^2+6x^2)+(15x-10x)=20$\n\n$5x=20$\n\n$x=20:5$\n\n$x=4$\n\nVậy $x=4$."
+ },
+ {
+  "ma_cau": "T108000000847",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $2(x+5)-4x=1$.",
+  "dap_an": "4,5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bỏ ngoặc bằng tính chất phân phối, gom các hạng tử chứa $x$ về một nhóm rồi chuyển vế để tìm $x$.\n\n**Bước 1.** Nhân số đứng ngoài ngoặc với từng hạng tử trong ngoặc để bỏ ngoặc ở vế trái.\n\n**Bước 2.** Nhóm các hạng tử chứa $x$ lại với nhau và thu gọn vế trái thành một hạng tử chứa $x$ cộng một số.\n\n**Bước 3.** Chuyển số hạng tự do sang vế phải và đổi dấu số hạng đó.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm được $x$, rồi đổi sang số thập phân.\n\n**Chú ý:** hệ số của $x$ sau khi thu gọn là một số âm, nên chia hai số âm cho nhau phải ra số dương.\n\n**Phần 2. Trình bày**\n\n$2(x+5)-4x=1$\n\n$2x+10-4x=1$\n\n$-2x+10=1$\n\n$-2x=1-10$\n\n$-2x=-9$\n\n$x=-9:(-2)$\n\n$x=\\dfrac{9}{2}$\n\n$x=4{,}5$\n\nVậy $x=4{,}5$."
+ },
+ {
+  "ma_cau": "T108000000848",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $3(x-2)+2(x-3)=5$.",
+  "dap_an": "3,4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi tích có một số nhân với một ngoặc nên nhân vào từng hạng tử trong ngoặc, sau đó gom các hạng tử chứa $x$.\n\n**Bước 1.** Nhân $3$ với từng hạng tử của ngoặc thứ nhất và nhân $2$ với từng hạng tử của ngoặc thứ hai, chú ý dấu trừ trong ngoặc.\n\n**Bước 2.** Cộng các hạng tử chứa $x$ với nhau và cộng các số với nhau để thu gọn vế trái.\n\n**Bước 3.** Chuyển số hạng tự do sang vế phải, đổi dấu rồi cộng lại.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ và viết kết quả dưới dạng số thập phân.\n\n**Chú ý:** $3 \\cdot (-2)$ và $2 \\cdot (-3)$ đều mang dấu trừ, đừng bỏ sót dấu khi nhân.\n\n**Phần 2. Trình bày**\n\n$3(x-2)+2(x-3)=5$\n\n$3x-6+2x-6=5$\n\n$5x-12=5$\n\n$5x=5+12$\n\n$5x=17$\n\n$x=17:5$\n\n$x=\\dfrac{17}{5}$\n\n$x=3{,}4$\n\nVậy $x=3{,}4$."
+ },
+ {
+  "ma_cau": "T108000000851",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x(5-2x)+2x(x-1)=13$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi nhân vào ngoặc, hai hạng tử chứa $x^2$ là hai số đối nhau nên triệt tiêu, chỉ còn các hạng tử bậc nhất.\n\n**Bước 1.** Nhân $x$ với từng hạng tử của ngoặc thứ nhất và nhân $2x$ với từng hạng tử của ngoặc thứ hai.\n\n**Bước 2.** Nhóm riêng các hạng tử chứa $x^2$ và các hạng tử chứa $x$ để thu gọn vế trái.\n\n**Bước 3.** Quan sát xem hạng tử chứa $x^2$ còn lại không, từ đó xác định vế trái còn lại là dạng gì.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Chú ý:** $x \\cdot (-2x)=-2x^2$ và $2x \\cdot x=2x^2$, đừng quên $x \\cdot x=x^2$ khi nhân.\n\n**Phần 2. Trình bày**\n\n$x(5-2x)+2x(x-1)=13$\n\n$5x-2x^2+2x^2-2x=13$\n\n$(-2x^2+2x^2)+(5x-2x)=13$\n\n$3x=13$\n\n$x=13:3$\n\n$x=\\dfrac{13}{3}$\n\nVậy $x=\\dfrac{13}{3}$."
+ },
+ {
+  "ma_cau": "T108000000852",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $5\\left(x^2-3x+1\\right)+x(1-5x)=x-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử bậc hai ở vế trái là hai số đối nhau nên triệt tiêu, bài còn lại là chuyển vế các hạng tử chứa $x$.\n\n**Bước 1.** Nhân $5$ với từng hạng tử của ngoặc thứ nhất và nhân $x$ với từng hạng tử của ngoặc thứ hai.\n\n**Bước 2.** Nhóm các hạng tử chứa $x^2$, các hạng tử chứa $x$ và các số ở vế trái để thu gọn.\n\n**Bước 3.** Chuyển các hạng tử chứa $x$ về một vế và các số về vế còn lại, nhớ đổi dấu khi chuyển.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Chú ý:** hệ số của $x$ ở vế phải là $1$, nên khi chuyển sang vế trái nó vẫn phải đổi dấu thành $-x$.\n\n**Phần 2. Trình bày**\n\n$5\\left(x^2-3x+1\\right)+x(1-5x)=x-2$\n\n$5x^2-15x+5+x-5x^2=x-2$\n\n$(5x^2-5x^2)+(-15x+x)+5=x-2$\n\n$-14x+5=x-2$\n\n$-14x-x=-2-5$\n\n$-15x=-7$\n\n$x=-7:(-15)$\n\n$x=\\dfrac{7}{15}$\n\nVậy $x=\\dfrac{7}{15}$."
+ },
+ {
+  "ma_cau": "T108000000853",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $12x^2-4x(3x-5)=10x-17$.",
+  "dap_an": "-1,7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân $-4x$ vào ngoặc, hạng tử bậc hai thu được là số đối của $12x^2$ nên hai hạng tử này triệt tiêu.\n\n**Bước 1.** Nhân $-4x$ với từng hạng tử trong ngoặc, chú ý dấu của từng tích.\n\n**Bước 2.** Thu gọn vế trái bằng cách cộng các hạng tử đồng dạng.\n\n**Bước 3.** Chuyển hạng tử chứa $x$ ở vế phải sang vế trái, đổi dấu rồi thu gọn.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ và viết kết quả dưới dạng số thập phân.\n\n**Chú ý:** $-4x \\cdot (-5)=+20x$ vì nhân hai số âm cho kết quả dương.\n\n**Phần 2. Trình bày**\n\n$12x^2-4x(3x-5)=10x-17$\n\n$12x^2-12x^2+20x=10x-17$\n\n$20x=10x-17$\n\n$20x-10x=-17$\n\n$10x=-17$\n\n$x=-17:10$\n\n$x=-\\dfrac{17}{10}$\n\n$x=-1{,}7$\n\nVậy $x=-1{,}7$."
+ },
+ {
+  "ma_cau": "T108000000854",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $4(2-x)+x(x+6)=x^2$.",
+  "dap_an": "-4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hạng tử $x^2$ xuất hiện ở cả hai vế nên khi chuyển vế chúng triệt tiêu nhau, chỉ còn lại hạng tử bậc nhất.\n\n**Bước 1.** Nhân $4$ với từng hạng tử của ngoặc thứ nhất và nhân $x$ với từng hạng tử của ngoặc thứ hai.\n\n**Bước 2.** Thu gọn vế trái bằng cách cộng các hạng tử đồng dạng.\n\n**Bước 3.** Chuyển $x^2$ ở vế phải sang vế trái để hai hạng tử bậc hai trừ nhau.\n\n**Bước 4.** Chuyển số hạng tự do sang vế phải rồi chia hai vế cho hệ số của $x$.\n\n**Chú ý:** $4 \\cdot (-x)=-4x$, đừng viết nhầm thành $+4x$.\n\n**Phần 2. Trình bày**\n\n$4(2-x)+x(x+6)=x^2$\n\n$8-4x+x^2+6x=x^2$\n\n$x^2+2x+8=x^2$\n\n$x^2+2x+8-x^2=0$\n\n$2x+8=0$\n\n$2x=-8$\n\n$x=-8:2$\n\n$x=-4$\n\nVậy $x=-4$."
+ },
+ {
+  "ma_cau": "T108000000855",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $3x(12x-4)-9x(4x-3)=30$.",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi nhân, hai hạng tử bậc hai là hai số đối nhau nên triệt tiêu, chỉ còn một hạng tử chứa $x$.\n\n**Bước 1.** Nhân $3x$ với từng hạng tử của ngoặc thứ nhất để bỏ ngoặc đầu tiên.\n\n**Bước 2.** Nhân $9x$ với từng hạng tử của ngoặc thứ hai; vì đứng trước là dấu trừ nên đổi dấu cả hai tích thu được.\n\n**Bước 3.** Nhóm các hạng tử chứa $x^2$ và các hạng tử chứa $x$ rồi thu gọn vế trái.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$3x(12x-4)-9x(4x-3)=30$\n\n$36x^2-12x-36x^2+27x=30$\n\n$(36x^2-36x^2)+(-12x+27x)=30$\n\n$15x=30$\n\n$x=30:15$\n\n$x=2$\n\nVậy $x=2$."
+ },
+ {
+  "ma_cau": "T108000000966",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm các giá trị của $x$, biết: $-2x(x-3)+x(2x-1)=10$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân phân phối để bỏ ngoặc, hai hạng tử bậc hai đối nhau triệt tiêu nên chỉ còn lại một hạng tử chứa $x$.\n\n**Bước 1.** Nhân $-2x$ với từng hạng tử trong ngoặc thứ nhất và nhân $x$ với từng hạng tử trong ngoặc thứ hai, chú ý dấu của $-2x$.\n\n**Bước 2.** Nhóm các hạng tử đồng dạng ở vế trái: hạng tử chứa $x^2$ sẽ đối nhau và mất đi.\n\n**Bước 3.** Khi chỉ còn một hạng tử chứa $x$, chia hai vế cho hệ số của $x$ để tìm giá trị cần tìm.\n\n**Chú ý:** $-2x \\cdot (-3)$ cho dấu cộng, đừng viết nhầm thành dấu trừ.\n\n**Phần 2. Trình bày**\n\n$-2x(x-3)+x(2x-1)=10$\n\n$-2x^2+6x+2x^2-x=10$\n\n$\\left(-2x^2+2x^2\\right)+(6x-x)=10$\n\n$5x=10$\n\n$x=10:5$\n\n$x=2$\n\nVậy $x=2$."
+ }
+]

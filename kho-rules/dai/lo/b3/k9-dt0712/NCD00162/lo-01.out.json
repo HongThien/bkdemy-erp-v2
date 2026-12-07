@@ -1,0 +1,9 @@
+[
+{"ma_cau":"T1090000002498","dang_bai_id":"NDB03705","chac":"vua","ly_do":"(c)(f) bảng ghép nhóm cho sẵn, ý 2 xác suất cổ điển thuộc NCD00163; C#1/C#4 chưa chốt."},
+{"ma_cau":"T1090000002502","dang_bai_id":"NDB03701","chac":"cao","ly_do":"Dãy thô giá trị rời, lập bảng tần số rồi tính tần số tương đối."},
+{"ma_cau":"T1090000002513","dang_bai_id":"NDB03705","chac":"vua","ly_do":"(c) bảng ghép nhóm cho sẵn, đề nói lập bảng; dựa C#2 chưa chốt."},
+{"ma_cau":"T1090000002651","dang_bai_id":"NDB03705","chac":"vua","ly_do":"(c) bảng ghép nhóm cho sẵn, đề nói lập bảng; dựa C#2 chưa chốt."},
+{"ma_cau":"T1090000002683","dang_bai_id":"NDB03706","chac":"vua","ly_do":"(e) đề cho biểu đồ ghép nhóm nhưng hình không có trong đề, số liệu chỉ ở lời giải."},
+{"ma_cau":"T109000000313","dang_bai_id":"NDB03703","chac":"vua","ly_do":"(e) đề cho biểu đồ cột nhưng hình không có trong đề, không đọc được số liệu."},
+{"ma_cau":"T109000000596","dang_bai_id":"NDB03705","chac":"cao","ly_do":"Bảng ghép nhóm cho sẵn, đọc hợp nhóm và tần số tương đối một nhóm."}
+]

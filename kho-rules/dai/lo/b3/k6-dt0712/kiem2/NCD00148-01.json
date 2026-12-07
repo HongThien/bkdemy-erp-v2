@@ -1,0 +1,76 @@
+[
+ {
+  "ma_cau": "T1060000001223",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $a$ và $b$ thỏa mãn $(100a+3b+1)(2^a+10a+b)=225$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nếu $a$ lớn thì tích rất lớn, vượt quá 225; nên chặn $a$ trước, sau đó chỉ còn một ẩn $b$ và dùng ước của 225.\n\n**Bước 1.** Thử $a\\ge 1$: ước lượng nhỏ nhất của từng thừa số rồi nhân lại để xem tích có thể bằng 225 hay không.\n\n**Bước 2.** Loại $a\\ge 1$ thì chỉ còn $a=0$; thay vào và nhớ $2^0=1$ để đưa về một đẳng thức chỉ còn chữ $b$.\n\n**Bước 3.** Hai thừa số $3b+1$ và $b+1$ có tích bằng 225, trong đó $3b+1$ không nhỏ hơn $b+1$, từ đó chặn được $b+1$ không quá 15.\n\n**Bước 4.** Vì tích bằng 225 nên $b+1$ phải là ước của 225; liệt kê các ước của 225 không quá 15 rồi thử từng giá trị của $b$.\n\n**Chú ý:** số tự nhiên có cả số 0, nên $a=0$ là giá trị hợp lệ.\n\n**Phần 2. Trình bày**\n\nNếu $a\\ge 1$ thì $100a+3b+1\\ge 101$ và $2^a+10a+b\\ge 2+10=12$.\n\nSuy ra $(100a+3b+1)(2^a+10a+b)\\ge 101.12=1212>225$ (không thoả mãn).\n\nVậy $a=0$. Khi đó $2^0=1$ và ta có $(3b+1)(b+1)=225$.\n\nVì $3b+1\\ge b+1$ nên $(b+1).(b+1)\\le 225=15.15$, suy ra $b+1\\le 15$.\n\nMặt khác $b+1\\in\\text{Ư}(225)=\\{1;3;5;9;15;25;45;75;225\\}$ nên $b+1\\in\\{1;3;5;9;15\\}$, tức là $b\\in\\{0;2;4;8;14\\}$.\n\nVới $b=0$: $(3.0+1)(0+1)=1.1=1\\ne 225$ (loại).\n\nVới $b=2$: $(3.2+1)(2+1)=7.3=21\\ne 225$ (loại).\n\nVới $b=4$: $(3.4+1)(4+1)=13.5=65\\ne 225$ (loại).\n\nVới $b=8$: $(3.8+1)(8+1)=25.9=225$ (thoả mãn).\n\nVới $b=14$: $(3.14+1)(14+1)=43.15=645\\ne 225$ (loại).\n\nVậy $a=0$ và $b=8$."
+ },
+ {
+  "ma_cau": "T1060000002760",
+  "loai": "tu_luan",
+  "de": "So sánh $2$ số $A=2^{99}$ và $B=5^{47}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $99=9.11$, nên $2^{99}$ là tích của $11$ thừa số $2^9=512$; mỗi thừa số đó nhỏ hơn $5^4=625$.\n\n**Bước 1.** Tìm một luỹ thừa nhỏ của $2$ có số mũ là ước của $99$ và so với một luỹ thừa nhỏ của $5$: $2^9=512$ còn $5^4=625$.\n\n**Bước 2.** Dùng quy tắc nhân hai luỹ thừa cùng cơ số để viết $2^{99}$ thành tích $11$ thừa số $2^9$, và $5^{44}$ thành tích $11$ thừa số $5^4$.\n\n**Bước 3.** So sánh hai tích có cùng số thừa số, mỗi thừa số của tích này nhỏ hơn thừa số tương ứng của tích kia.\n\n**Bước 4.** So sánh $5^{44}$ với $5^{47}$ (cùng cơ số, số mũ lớn hơn thì lớn hơn).\n\n**Phần 2. Trình bày**\n\nTa có $2^9=512$ và $5^4=625$ nên $2^9<5^4$.\n\n$2^{99}=2^9.2^9.\\dots.2^9$ ($11$ thừa số $2^9$).\n\n$5^{44}=5^4.5^4.\\dots.5^4$ ($11$ thừa số $5^4$).\n\nHai tích có cùng $11$ thừa số, mỗi thừa số $2^9$ nhỏ hơn $5^4$ nên $2^{99}<5^{44}$.\n\nMà $5^{44}<5^{47}$ nên $2^{99}<5^{47}$.\n\nVậy $A<B$."
+ },
+ {
+  "ma_cau": "T1060000005340",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $400:\\{5.[360-(290+2.5^2)]\\}$",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính lần lượt ngoặc tròn, ngoặc vuông, ngoặc nhọn rồi cuối cùng thực hiện phép chia.\n\n**Bước 1.** Trong ngoặc tròn tính luỹ thừa $5^2$, nhân với $2$ rồi cộng với $290$.\n\n**Bước 2.** Trừ kết quả ngoặc tròn khỏi $360$ để được giá trị ngoặc vuông.\n\n**Bước 3.** Nhân ngoặc vuông với $5$ để hoàn thành ngoặc nhọn rồi chia $400$ cho kết quả.\n\n**Chú ý:** biểu thức chỉ có số tự nhiên, cứ làm ngoặc trong cùng trước.\n\n**Phần 2. Trình bày**\n\n$400:\\{5.[360-(290+2.5^2)]\\}$\n\n$=400:\\{5.[360-(290+2.25)]\\}$\n\n$=400:\\{5.[360-(290+50)]\\}$\n\n$=400:\\{5.[360-340]\\}$\n\n$=400:\\{5.20\\}$\n\n$=400:100$\n\n$=4$"
+ },
+ {
+  "ma_cau": "T1060000005546",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính (tính hợp lí nếu có thể): $4^{12}+8^8-2^{25}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa các luỹ thừa về cùng cơ số $2$ bằng cách đếm số thừa số $2$ trong mỗi luỹ thừa.\n\n**Bước 1.** Viết $4=2.2$ và đếm xem $4^{12}$ chứa bao nhiêu thừa số $2$.\n\n**Bước 2.** Viết $8=2.2.2$ và đếm xem $8^8$ chứa bao nhiêu thừa số $2$.\n\n**Bước 3.** Cộng hai luỹ thừa cơ số $2$ rồi so sánh với $2^{25}$.\n\n**Chú ý:** hai luỹ thừa cùng cơ số $2$ và cùng số mũ khi cộng lại thì bằng $2$ nhân luỹ thừa đó.\n\n**Phần 2. Trình bày**\n\n$4^{12}$ gồm $12$ thừa số $4$, mỗi thừa số $4=2.2$ gồm hai thừa số $2$.\n\nNên $4^{12}$ gồm $12.2=24$ thừa số $2$, tức $4^{12}=2^{24}$.\n\n$8^8$ gồm $8$ thừa số $8$, mỗi thừa số $8=2.2.2$ gồm ba thừa số $2$.\n\nNên $8^8$ gồm $8.3=24$ thừa số $2$, tức $8^8=2^{24}$.\n\nDo đó $4^{12}+8^8-2^{25}=2^{24}+2^{24}-2^{25}$.\n\n$=2^{24}.(1+1)-2^{25}$\n\n$=2^{24}.2-2^{25}$\n\n$=2^{25}-2^{25}$\n\n$=0$"
+ },
+ {
+  "ma_cau": "T1060000005017",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $x$, biết: $3^{x+2} \\cdot 5^{x+1} \\cdot 6^x=32805000$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách mỗi luỹ thừa $a^{x+k}$ thành $a^x.a^k$ để mọi luỹ thừa chứa $x$ có **cùng số mũ $x$**, gộp thành một luỹ thừa $(a.b.c)^x$ rồi so sánh hai luỹ thừa cùng cơ số.\n\n**Bước 1.** Tách các luỹ thừa $a^{x+k}=a^x.a^k$.\n\n**Bước 2.** Gom các hệ số (các luỹ thừa không chứa $x$) ra ngoài, các luỹ thừa $a^x$ vào trong ngoặc.\n\n**Bước 3.** Gộp $a^x.b^x.c^x=(a.b.c)^x$.\n\n**Bước 4.** Chia hai vế cho hệ số, viết vế phải thành luỹ thừa cùng cơ số rồi suy ra $x$.\n\n**Phần 2. Trình bày**\n\n$3^{x+2}.5^{x+1}.6^x=3^x.3^2.5^x.5^1.6^x$\n\n$=9.5.(3^x.5^x.6^x)$\n\n$=45.(3.5.6)^x$\n\n$=45.90^x$\n\nDo đó $45.90^x=32805000$, suy ra $90^x=32805000:45=729000$.\n\nMà $729000=90^3$ nên $90^x=90^3$, suy ra $x=3$.\n\nVậy $x=3$."
+ },
+ {
+  "ma_cau": "T106000000313",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $4^3.4$ bằng",
+  "lua_chon": [
+   "$4^4$",
+   "$4$",
+   "$4^2$",
+   "$4^3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai thừa số cùng cơ số 4 nên nhân bằng cách cộng số mũ, và $4=4^1$.\n\n**Bước 1.** Nhận ra hai thừa số $4^3$ và $4$ có cùng cơ số là 4, nên dùng quy tắc nhân hai luỹ thừa cùng cơ số.\n\n**Bước 2.** Viết thừa số $4$ dưới dạng luỹ thừa có số mũ 1 để áp dụng được quy tắc.\n\n**Bước 3.** Giữ nguyên cơ số, cộng hai số mũ rồi đối chiếu với các phương án.\n\n**Chú ý:** số mũ của $4$ là 1 chứ không phải 0, nên đừng cộng thiếu số mũ.\n\n**Phần 2. Trình bày**\n\n$4^3.4$\n\n$=4^3.4^1$\n\n$=4^4$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1060000005126",
+  "loai": "tra_loi_ngan",
+  "de": "Có bao nhiêu số tự nhiên $x$ thỏa mãn $75 \\le x < 120$?",
+  "dap_an": "45",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số tự nhiên liên tiếp từ số đầu đến số cuối: đếm bằng hiệu hai đầu (lưu ý đầu nào được lấy).\n\n**Bước 1.** Xác định số đầu và số cuối thực sự được lấy.\n\n**Bước 2.** Số các số tự nhiên liên tiếp từ $m$ đến $n$ là $n-m+1$.\n\n**Phần 2. Trình bày**\n\nVì $75\\le x<120$ nên $x$ chạy từ $75$ đến $119$.\n\nSố giá trị của $x$ là $119-75+1=45$.\n\nVậy có 45 số."
+ },
+ {
+  "ma_cau": "T106000000052",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính (tính nhanh nếu có thể): $120-(136-6^2):4+2025^0$",
+  "dap_an": "96",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trong ngoặc làm luỹ thừa trước rồi mới trừ, ngoài ngoặc chia trước rồi cộng trừ từ trái sang phải.\n\n**Bước 1.** Trong ngoặc, tính luỹ thừa $6^2$ trước rồi mới thực hiện phép trừ.\n\n**Bước 2.** Thay $2025^0$ bằng giá trị của luỹ thừa số mũ 0, và thực hiện phép chia $:4$ cho kết quả ngoặc.\n\n**Bước 3.** Tính cộng trừ lần lượt từ trái sang phải với các số còn lại.\n\n**Chú ý:** $2025^0=1$, không phải 0 cũng không phải 2025.\n\n**Phần 2. Trình bày**\n\n$120-(136-6^2):4+2025^0$\n\n$=120-(136-36):4+1$\n\n$=120-100:4+1$\n\n$=120-25+1$\n\n$=96$"
+ },
+ {
+  "ma_cau": "T1060000005014",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $x$, biết: $2^{x+3} \\cdot 5^{x+2}=200000$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách mỗi luỹ thừa $a^{x+k}$ thành $a^x.a^k$ để mọi luỹ thừa chứa $x$ có **cùng số mũ $x$**, gộp thành một luỹ thừa $(a.b.c)^x$ rồi so sánh hai luỹ thừa cùng cơ số.\n\n**Bước 1.** Tách các luỹ thừa $a^{x+k}=a^x.a^k$.\n\n**Bước 2.** Gom các hệ số (các luỹ thừa không chứa $x$) ra ngoài, các luỹ thừa $a^x$ vào trong ngoặc.\n\n**Bước 3.** Gộp $a^x.b^x.c^x=(a.b.c)^x$.\n\n**Bước 4.** Chia hai vế cho hệ số, viết vế phải thành luỹ thừa cùng cơ số rồi suy ra $x$.\n\n**Phần 2. Trình bày**\n\n$2^{x+3}.5^{x+2}=2^x.2^3.5^x.5^2$\n\n$=8.25.(2^x.5^x)$\n\n$=200.(2.5)^x$\n\n$=200.10^x$\n\nDo đó $200.10^x=200000$, suy ra $10^x=200000:200=1000$.\n\nMà $1000=10^3$ nên $10^x=10^3$, suy ra $x=3$.\n\nVậy $x=3$."
+ },
+ {
+  "ma_cau": "T106000000700",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $x$, biết: $274-(9.x+18)=4$.",
+  "dap_an": "28",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** coi cả cụm $(9.x+18)$ là **số trừ**, sau đó $9.x$ là một **số hạng** và $x$ là một **thừa số**.\n\n**Bước 1.** Xác định vai trò: trong phép trừ $274-(9.x+18)=4$, cụm trong ngoặc là số trừ; tìm số trừ bằng cách lấy số bị trừ trừ đi hiệu.\n\n**Bước 2.** Cụm trong ngoặc là một tổng, $9.x$ là số hạng chưa biết: lấy tổng trừ đi số hạng đã biết.\n\n**Bước 3.** Lúc này $x$ là thừa số chưa biết của tích $9.x$: lấy tích chia cho thừa số đã biết.\n\nThử lại: $274-(9.28+18)=274-270=4$ (đúng).\n\n**Phần 2. Trình bày**\n\n$274-(9.x+18)=4$\n\n$9.x+18=274-4$\n\n$9.x+18=270$\n\n$9.x=270-18$\n\n$9.x=252$\n\n$x=252:9$\n\n$x=28$\n\nVậy $x=28$."
+ }
+]

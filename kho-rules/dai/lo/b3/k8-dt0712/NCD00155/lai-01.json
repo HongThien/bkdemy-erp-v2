@@ -1,0 +1,10 @@
+[
+ {
+  "ma_cau": "T108000000922",
+  "loai": "tu_luan",
+  "de": "Một hình vuông được chia thành các hình vuông và hình chữ nhật (hình vẽ). Tính diện tích mỗi hình vuông và mỗi hình chữ nhật được chia theo $x$ và $y$ rồi tính tổng của chúng và phân tích kết quả vừa tìm được thành nhân tử.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích hình chữ nhật bằng chiều dài nhân chiều rộng; tổng bốn diện tích sẽ cho một đa thức mà ta nhận ra dạng hằng đẳng thức quen thuộc.\n\n**Bước 1.** Đọc các độ dài ghi trên hình: hai cạnh của hình vuông lớn được chia thành hai đoạn $x$ và $y$ theo cả chiều ngang lẫn chiều dọc.\n\n**Bước 2.** Xác định kích thước từng phần trong bốn phần rồi tính diện tích của mỗi phần theo $x$ và $y$.\n\n**Bước 3.** Cộng bốn diện tích lại rồi thu gọn các hạng tử đồng dạng để được một đa thức.\n\n**Bước 4.** Nhận ra đa thức vừa thu gọn có dạng hằng đẳng thức bình phương của một tổng, rồi viết thành tích hai nhân tử giống nhau.\n\n**Chú ý:** kết quả cũng khớp với diện tích hình vuông lớn có cạnh bằng tổng hai đoạn trên một cạnh, dùng để tự kiểm tra.\n\n**Phần 2. Trình bày**\n\nHình vuông cạnh $x$ có diện tích là $x \\cdot x=x^2$.\n\nHình vuông cạnh $y$ có diện tích là $y \\cdot y=y^2$.\n\nHai hình chữ nhật có kích thước $x$ và $y$ nên mỗi hình có diện tích là $x \\cdot y=xy$.\n\nTổng diện tích của bốn hình là:\n\n$x^2+y^2+xy+xy=x^2+2xy+y^2$\n\nPhân tích thành nhân tử:\n\n$x^2+2xy+y^2=(x+y)^2=(x+y)(x+y)$\n\nVậy tổng diện tích bằng $x^2+2xy+y^2=(x+y)^2$, đúng bằng diện tích hình vuông lớn có cạnh $x+y$.",
+  "co_hinh": true,
+  "de_thi": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+ }
+]

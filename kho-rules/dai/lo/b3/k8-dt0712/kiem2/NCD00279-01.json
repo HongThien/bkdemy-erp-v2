@@ -1,0 +1,194 @@
+[
+ {
+  "ma_cau": "T1080000002934",
+  "loai": "tu_luan",
+  "de": "Số lượng giỏ trái cây bán được trong mùa hè vừa qua của sáu cửa hàng được biểu diễn trong biểu đồ sau (mỗi biểu tượng giỏ nguyên là $100$ giỏ trái cây, mỗi biểu tượng nửa giỏ là $50$ giỏ trái cây):\na) Lập bảng số liệu theo biểu đồ tranh trên.\nb) Nếu mỗi giỏ trái cây cửa hàng bán được thu lãi $100000$ đồng thì cửa hàng Bốn mùa thu lãi bao nhiêu tiền trong mùa hè?\nc) Tính tỉ số phần trăm số tiền lãi của cửa hàng Quả Ngọt thu được so với số tiền lãi của cửa hàng Phù Sa thu được? (làm tròn kết quả đến hàng phần mười).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số giỏ của mỗi cửa hàng bằng $100$ nhân số biểu tượng nguyên cộng $50$ cho mỗi biểu tượng nửa; các ý b và c đều dùng lại số liệu của bảng ở ý a.\n\n**Bước 1.** Ý a: đếm biểu tượng nguyên và nửa của từng cửa hàng rồi đổi ra số giỏ trái cây theo chú thích.\n\n**Bước 2.** Ý b: lấy số giỏ của cửa hàng Bốn mùa nhân với tiền lãi của mỗi giỏ.\n\n**Bước 3.** Ý c: số tiền lãi tỉ lệ với số giỏ bán được, nên tỉ số phần trăm cần tìm bằng tỉ số phần trăm của hai số giỏ tương ứng.\n\n**Bước 4.** Ý c: thực hiện phép chia, nhân với $100\\%$ rồi làm tròn kết quả đến hàng phần mười.\n\n**Phần 2. Trình bày**\n\na) Mỗi biểu tượng nguyên là $100$ giỏ, mỗi biểu tượng nửa là $50$ giỏ nên ta có bảng số liệu:\n\nBốn mùa: $7\\cdot100+50=750$ giỏ.\n\nTươi xanh: $4\\cdot100=400$ giỏ.\n\nMiệt Vườn: $3\\cdot100=300$ giỏ.\n\nPhù Sa: $3\\cdot100+50=350$ giỏ.\n\nXanh Sạch: $1\\cdot100=100$ giỏ.\n\nQuả Ngọt: $6\\cdot100=600$ giỏ.\n\nb) Số tiền lãi của cửa hàng Bốn mùa trong mùa hè là:\n\n$750\\cdot100000=75000000$ (đồng).\n\nVậy cửa hàng Bốn mùa thu lãi $75000000$ đồng trong mùa hè.\n\nc) Vì mỗi giỏ thu lãi như nhau nên tỉ số phần trăm số tiền lãi của cửa hàng Quả Ngọt so với cửa hàng Phù Sa bằng tỉ số phần trăm số giỏ bán được:\n\n$\\dfrac{600}{350}\\cdot100\\%\\approx171{,}4\\%$.\n\nVậy số tiền lãi của cửa hàng Quả Ngọt bằng khoảng $171{,}4\\%$ số tiền lãi của cửa hàng Phù Sa.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002947",
+  "loai": "trac_nghiem",
+  "de": "Các món ăn yêu thích của học sinh lớp 8A được ghi lại trong bảng sau:\nMón ăn: Gà rán; Bánh mì; Mì trộn; Kimbap\nSố bạn yêu thích: $15$; $8$; $12$; $10$\nDữ liệu định lượng trong bảng là:",
+  "lua_chon": [
+   "Món ăn yêu thích: Gà rán, bánh mì, mì trộn, kimbap.",
+   "Số bạn yêu thích: $15$; $8$; $12$; $10$",
+   "Gà rán, bánh mì, mì trộn, kimbap, $15$, $8$, $12$, $10$.",
+   "Gà rán, bánh mì, mì trộn, kimbap."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dữ liệu định lượng là dữ liệu cho bởi số (đếm hoặc đo được), còn dữ liệu định tính là dữ liệu không phải số, thường là tên hay loại.\n\n**Bước 1.** Xác định từng hàng của bảng cho dữ liệu loại nào: tên món ăn hay số bạn yêu thích.\n\n**Bước 2.** Phân loại: hàng nào cho tên gọi thì là dữ liệu định tính, hàng nào cho số thì là dữ liệu định lượng.\n\n**Bước 3.** Chọn phương án chỉ gồm các số liệu và loại các phương án có chứa tên món ăn.\n\n**Phần 2. Trình bày**\n\nHàng \"Món ăn\" cho các tên gọi (gà rán, bánh mì, mì trộn, kimbap) nên là dữ liệu định tính.\n\nHàng \"Số bạn yêu thích\" cho các số $15$; $8$; $12$; $10$ nên là dữ liệu định lượng.\n\nPhương án A và D chỉ gồm tên món ăn, phương án C lẫn cả tên món ăn nên cả ba phương án này bị loại.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002948",
+  "loai": "trac_nghiem",
+  "de": "Lớp 8B có $40$ học sinh, kết quả học tập cuối học kì 1 được thống kê trong bảng sau:\nXếp loại học lực: Tốt; Khá; Đạt; Chưa đạt\nSố học sinh: $12$; $20$; $42$; $3$\nDữ liệu KHÔNG hợp lí trong bảng là:",
+  "lua_chon": [
+   "$12$",
+   "$20$",
+   "$42$",
+   "$3$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh của một loại không thể lớn hơn sĩ số cả lớp, và tổng số học sinh các loại phải đúng bằng sĩ số của lớp.\n\n**Bước 1.** Ghi lại sĩ số của lớp để làm mốc kiểm tra dữ liệu.\n\n**Bước 2.** So sánh số học sinh của từng loại với sĩ số để tìm số liệu vô lí.\n\n**Bước 3.** Cộng các số liệu còn lại để kiểm tra xem số liệu nghi ngờ có phải là chỗ gây mâu thuẫn hay không rồi chọn đáp án.\n\n**Phần 2. Trình bày**\n\nLớp $8B$ có $40$ học sinh nên số học sinh của mỗi loại không thể lớn hơn $40$.\n\nSố học sinh xếp loại Đạt là $42>40$ nên số liệu này không hợp lí.\n\nCác số liệu $12$, $20$, $3$ đều nhỏ hơn $40$ và có tổng $12+20+3=35<40$ nên có thể hợp lí.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002950",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn bên cho biết tỉ lệ mỗi loại quả bán được của một cửa hàng.\na) Loại quả nào được bán nhiều nhất? Loại quả nào được bán ít nhất?\nb) Giả sử cửa hàng bán được $300$ kg quả các loại. Lập bảng thống kê cho biết khối lượng mỗi loại quả cửa hàng bán được.\nQuả: Lê; Cam; Ổi; Táo\nKhối lượng (kg): ?; ?; ?; ?\nc) Nếu cửa hàng thu được $9$ triệu đồng từ việc bán cam (biết giá cam là $30000$ đồng/kg) thì tổng khối lượng quả cửa hàng đã bán là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tỉ lệ phần trăm trên biểu đồ cho biết mỗi loại quả chiếm bao nhiêu phần của tổng khối lượng, nên khối lượng của một loại bằng tổng nhân tỉ lệ của loại đó.\n\n**Bước 1.** Ý a: đọc tỉ lệ của từng loại quả trên biểu đồ nhờ chú thích rồi so sánh các tỉ lệ để tìm loại nhiều nhất và ít nhất.\n\n**Bước 2.** Ý b: lấy tổng khối lượng nhân với tỉ lệ phần trăm của từng loại quả rồi điền vào bảng.\n\n**Bước 3.** Ý c: tính khối lượng cam bán được từ số tiền thu được và giá mỗi ki-lô-gam.\n\n**Bước 4.** Ý c: cam chiếm một tỉ lệ đã biết trong tổng khối lượng nên lấy khối lượng cam chia cho tỉ lệ đó để tìm tổng khối lượng.\n\n**Phần 2. Trình bày**\n\na) Theo biểu đồ, tỉ lệ các loại quả là Lê $20\\%$, Cam $30\\%$, Ổi $35\\%$, Táo $15\\%$.\n\nVì $15\\%<20\\%<30\\%<35\\%$ nên ổi được bán nhiều nhất và táo được bán ít nhất.\n\nb) Khối lượng lê là $300\\cdot20\\%=60$ (kg).\n\nKhối lượng cam là $300\\cdot30\\%=90$ (kg).\n\nKhối lượng ổi là $300\\cdot35\\%=105$ (kg).\n\nKhối lượng táo là $300\\cdot15\\%=45$ (kg).\n\nTa có bảng thống kê:\n\nQuả: Lê; Cam; Ổi; Táo\n\nKhối lượng (kg): $60$; $90$; $105$; $45$\n\nc) Số ki-lô-gam cam bán được là $9000000:30000=300$ (kg).\n\nCam chiếm $30\\%$ tổng khối lượng quả nên tổng khối lượng quả cửa hàng đã bán là $300:30\\%=300:0{,}3=1000$ (kg).\n\nVậy cửa hàng đã bán tất cả $1000$ kg quả.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002965",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số lượng xe máy bán được (loại xe có giá chưa đến 50 triệu đồng/xe) và doanh thu mỗi ngày của một cửa hàng được ghi ở bảng sau:\nNgày 1: bán 8 xe, doanh thu 230 triệu đồng.\nNgày 2: bán 7 xe, doanh thu 300 triệu đồng.\nNgày 3: bán 6 xe, doanh thu 380 triệu đồng.\nNgày 4: bán 10 xe, doanh thu 480 triệu đồng.\nSố liệu trong bảng không hợp lý là:",
+  "lua_chon": [
+   "Doanh thu ngày 1",
+   "Doanh thu ngày 3",
+   "Doanh thu ngày 2",
+   "Doanh thu ngày 4"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi xe có giá chưa đến $50$ triệu đồng nên doanh thu mỗi ngày phải nhỏ hơn $50$ triệu đồng nhân với số xe bán được trong ngày.\n\n**Bước 1.** Từ điều kiện giá mỗi xe chưa đến $50$ triệu đồng, suy ra mức doanh thu tối đa có thể có của mỗi ngày theo số xe bán được.\n\n**Bước 2.** Tính mức doanh thu tối đa đó cho từng ngày trong bảng.\n\n**Bước 3.** So sánh doanh thu ghi trong bảng với mức tối đa để tìm ngày có số liệu vô lí.\n\n**Phần 2. Trình bày**\n\nVì mỗi xe có giá chưa đến $50$ triệu đồng nên doanh thu mỗi ngày phải nhỏ hơn $50\\cdot(\\text{số xe})$ triệu đồng.\n\nNgày 1: $50\\cdot 8=400>230$ nên hợp lý.\n\nNgày 2: $50\\cdot 7=350>300$ nên hợp lý.\n\nNgày 3: $50\\cdot 6=300<380$ nên không hợp lý.\n\nNgày 4: $50\\cdot 10=500>480$ nên hợp lý.\n\nVậy số liệu không hợp lý là doanh thu ngày 3.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002966",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ hình 1 biểu diễn số máy cày trong năm xã A, B, C, D, E. Xã có số máy cày nhiều nhất là:",
+  "lua_chon": [
+   "Xã A",
+   "Xã B",
+   "Xã C",
+   "Xã D"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trong biểu đồ cột, cột nào cao nhất ứng với giá trị lớn nhất.\n\n**Bước 1.** Đọc số máy cày của từng xã trên đầu mỗi cột của biểu đồ.\n\n**Bước 2.** So sánh các số vừa đọc để tìm số lớn nhất.\n\n**Bước 3.** Xác định xã ứng với cột có số lớn nhất rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nTheo biểu đồ, số máy cày của các xã là: Xã A có $20$, Xã B có $45$, Xã C có $25$, Xã D có $20$, Xã E có $15$.\n\nSố lớn nhất là $45$, ứng với Xã B.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002967",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ hình 1 biểu diễn số máy cày trong năm xã A, B, C, D, E. Tổng số máy cày ở năm xã là:",
+  "lua_chon": [
+   "$110$",
+   "$115$",
+   "$120$",
+   "$125$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng số máy cày của năm xã là tổng các số ghi trên đầu năm cột của biểu đồ.\n\n**Bước 1.** Đọc số máy cày của từng xã trên biểu đồ.\n\n**Bước 2.** Cộng năm số vừa đọc để được tổng số máy cày.\n\n**Bước 3.** Đối chiếu kết quả với các phương án.\n\n**Phần 2. Trình bày**\n\nTổng số máy cày ở năm xã là:\n\n$20+45+25+20+15=125$\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002970",
+  "loai": "tra_loi_ngan",
+  "de": "Biểu đồ hình quạt tròn ở Hình 3 biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn loại quả yêu thích nhất trong năm loại: na, nho, bưởi, nhãn, xoài, của các học sinh khối lớp 7 một trường trung học cơ sở. Mỗi học sinh chỉ được chọn một loại quả khi được hỏi ý kiến. Giá trị của $x$ là: …",
+  "dap_an": "25",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi học sinh chỉ chọn một loại quả nên tổng các tỉ số phần trăm của năm hình quạt bằng $100\\%$.\n\n**Bước 1.** Đọc trên biểu đồ tỉ số phần trăm của bốn hình quạt đã biết.\n\n**Bước 2.** Cộng bốn tỉ số phần trăm đó lại.\n\n**Bước 3.** Lấy $100\\%$ trừ đi tổng vừa tìm để được phần trăm của hình quạt còn lại, tức giá trị $x$.\n\n**Phần 2. Trình bày**\n\nTổng các tỉ số phần trăm của năm loại quả bằng $100\\%$ nên:\n\n$x\\%=100\\%-(15\\%+35\\%+15\\%+10\\%)=100\\%-75\\%=25\\%$\n\nVậy $x=25$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002972",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây cho thông tin về số vé đã bán được vào các ngày trong tuần từ 13/2 đến 19/2 (từ thứ Hai đến Chủ nhật) tại một phòng chiếu phim:\na) Lập bảng thống kê số lượng vé bán ra trong các ngày theo mẫu sau (hàng \"Thứ\" gồm: Thứ hai, Thứ ba, Thứ tư, Thứ năm, Thứ sáu, Thứ bảy, Chủ nhật; hàng \"Số vé (vé)\" để trống cần điền): …\nb) Chênh lệch giữa ngày bán được nhiều nhất so với ngày ít nhất là bao nhiêu vé?\nc) Tính tỉ số phần trăm của số vé bán được trong ngày thứ tư và số vé bán được trong ngày thứ 3 (làm tròn đến chữ số thập phân thứ nhất).\nd) Theo tính toán, nếu trong tuần trung bình mỗi ngày bán được trên 145 vé thì việc kinh doanh sẽ có lãi. Trưởng phòng thông báo: \"Trong tuần từ 13/2 đến 19/2 việc kinh doanh của phòng chiếu có lãi\". Theo em thông báo của trưởng phòng đó đúng hay sai?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng số liệu ghi trên từng điểm của biểu đồ đường, sau đó lập bảng và tính chênh lệch, tỉ số phần trăm và số trung bình từ bảng.\n\n**Bước 1.** Ý a: đọc số vé ghi trên mỗi điểm của biểu đồ và điền vào bảng theo thứ tự các ngày trong tuần.\n\n**Bước 2.** Ý b: tìm số vé nhiều nhất và ít nhất trong bảng rồi lấy hiệu hai số này.\n\n**Bước 3.** Ý c: lập tỉ số hai số vé của hai ngày theo đúng thứ tự đề bài, nhân với $100\\%$ và làm tròn đến chữ số thập phân thứ nhất.\n\n**Bước 4.** Ý d: tính tổng số vé cả tuần, chia cho $7$ để được trung bình mỗi ngày rồi so với $145$.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê số vé bán được trong các ngày (hàng \"Số vé (vé)\" điền lần lượt):\n\nThứ hai: $123$; Thứ ba: $105$; Thứ tư: $151$; Thứ năm: $129$; Thứ sáu: $166$; Thứ bảy: $187$; Chủ nhật: $175$.\n\nb) Ngày bán được nhiều nhất là Thứ bảy với $187$ vé, ngày bán được ít nhất là Thứ ba với $105$ vé.\n\nChênh lệch là $187-105=82$ (vé).\n\nc) Tỉ số phần trăm của số vé bán được trong ngày Thứ tư và ngày Thứ ba là:\n\n$\\dfrac{151}{105}\\cdot 100\\%\\approx 143{,}8\\%$\n\nd) Tổng số vé bán được trong tuần là $123+105+151+129+166+187+175=1036$ (vé).\n\nSố vé trung bình mỗi ngày là $1036:7=148$ (vé).\n\nVì $148>145$ nên việc kinh doanh trong tuần có lãi.\n\nVậy thông báo của trưởng phòng là đúng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003048",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột biểu diễn số học sinh chọn các loại nước trong buổi liên hoan để uống gồm: nước cam, nước dừa, nước chanh, nước mía, mỗi học sinh đều đã uống đúng một loại nước:\nTrong biểu đồ trên, số người thích nước dừa là:",
+  "lua_chon": [
+   "$12$ người",
+   "$8$ người",
+   "$11$ người",
+   "$5$ người"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Số liệu của mỗi loại nước là con số ghi trên đầu cột tương ứng với loại nước đó.\n\n**Bước 1.** Tìm cột có tên nước dừa ở trục nằm ngang của biểu đồ.\n\n**Bước 2.** Đọc con số ghi trên đầu cột đó hoặc gióng sang trục đứng để xác định số người.\n\n**Bước 3.** Đối chiếu với các phương án, chú ý đừng nhầm với cột của loại nước khác.\n\n**Phần 2. Trình bày**\n\nTrên biểu đồ, cột nước cam ghi $12$, cột nước dừa ghi $8$, cột nước chanh ghi $11$, cột nước mía ghi $5$.\n\nVậy số người thích nước dừa là $8$ người.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003049",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng sau đây cho biết kết quả xếp hạng thế giới của đội tuyển bóng đá nam Việt Nam và Thái Lan vào tháng 10 trong 10 năm từ năm 2013 đến năm 2022.\nTrong các khẳng định sau, khẳng định nào là đúng?",
+  "lua_chon": [
+   "Từ năm 2013 đến năm 2022, thành tích của đội tuyển bóng đá nam Thái Lan tốt hơn thành tích của đội tuyển bóng đá nam Việt Nam.",
+   "Năm 2015, thứ hạng của đội tuyển bóng đá nam Thái Lan thấp hơn thứ hạng của đội tuyển bóng đá nam Việt Nam.",
+   "Trong 10 năm, thứ hạng cao nhất của đội tuyển bóng đá nam Việt Nam là hạng 149 thế giới, đạt được vào năm 2015.",
+   "Trong 10 năm, thứ hạng cao nhất của đội tuyển bóng đá nam Việt Nam là hạng 94 thế giới, đạt được vào năm 2020."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thứ hạng càng nhỏ thì đội xếp càng cao, nên \"cao nhất\" ứng với số hạng nhỏ nhất.\n\n**Bước 1.** Đọc số liệu của hai đội trong từng năm trên biểu đồ đoạn thẳng, ghi lại hai dãy số.\n\n**Bước 2.** Nhớ rằng hạng có số nhỏ hơn nghĩa là xếp trên, rồi đối chiếu từng khẳng định với số liệu.\n\n**Bước 3.** Với khẳng định về thứ hạng cao nhất, tìm giá trị nhỏ nhất của dãy số rồi xác định năm đạt được.\n\n**Phần 2. Trình bày**\n\nHạng của hai đội từ năm 2013 đến năm 2022:\n\nViệt Nam: $144, 136, 149, 136, 121, 102, 97, 94, 98, 96$.\n\nThái Lan: $146, 165, 145, 146, 138, 121, 109, 113, 117, 111$.\n\nPhương án A: năm 2013 Thái Lan hạng $146$, Việt Nam hạng $144$ nên Thái Lan xếp dưới Việt Nam, khẳng định thành tích Thái Lan tốt hơn trong cả 10 năm là sai.\n\nPhương án B: năm 2015 Thái Lan hạng $145$, Việt Nam hạng $149$ nên Thái Lan xếp trên Việt Nam, không phải xếp dưới. Phương án B sai.\n\nPhương án C: hạng $149$ là hạng thấp nhất của Việt Nam (năm 2015), không phải hạng cao nhất. Phương án C sai.\n\nPhương án D: hạng nhỏ nhất của Việt Nam là $94$, đạt được vào năm 2020, nên đó là thứ hạng cao nhất. Phương án D đúng.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003051",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê sau cho biết tỉ lệ đóng góp vào GDP toàn cầu của Việt Nam trong một số năm.\nNăm: $2011$; $2012$; $2013$; $2014$; $2015$; $2016$; $2017$; $2018$\nTỉ lệ ($\\%$): $0{,}16$; $0{,}18$; $0{,}19$; $0{,}20$; $0{,}23$; $0{,}24$; $0{,}24$; $0{,}25$\n(Theo theglobaleconomy.com)\na) Chọn biểu đồ phù hợp để biểu diễn bảng thống kê này.\nb) Cho biết xu thế về tỉ lệ đóng góp của Việt Nam vào GDP toàn cầu.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số liệu của cùng một đại lượng qua các năm liên tiếp cần biểu đồ cho thấy sự thay đổi theo thời gian.\n\n**Bước 1.** Xác định đại lượng được theo dõi và mục đích của việc biểu diễn: so sánh các đại lượng, thể hiện tỉ lệ phần trăm của một tổng hay theo dõi thay đổi theo thời gian.\n\n**Bước 2.** Đối chiếu mục đích với công dụng của từng loại biểu đồ (cột, cột kép, hình quạt tròn, đoạn thẳng) để chọn loại phù hợp.\n\n**Bước 3.** Ý b: so sánh các giá trị liên tiếp từ năm đầu đến năm cuối để biết mỗi năm tăng, giảm hay giữ nguyên.\n\n**Bước 4.** Nêu nhận xét chung về xu thế kèm hai số liệu đầu và cuối làm dẫn chứng.\n\n**Chú ý:** biểu đồ hình quạt tròn chỉ hợp khi cần so sánh các phần trong một tổng, không dùng được cho dãy số theo năm.\n\n**Phần 2. Trình bày**\n\na) Bảng cho tỉ lệ đóng góp của cùng một đại lượng qua các năm liên tiếp\n\nnên cần biểu đồ thể hiện sự thay đổi theo thời gian.\n\nVậy chọn biểu đồ đoạn thẳng.\n\nb) Từ năm $2011$ đến năm $2018$, tỉ lệ tăng từ $0{,}16\\%$ lên $0{,}25\\%$.\n\nTỉ lệ tăng ở mọi năm, chỉ riêng năm $2017$ giữ nguyên so với năm $2016$ ($0{,}24\\%$).\n\nVậy tỉ lệ đóng góp của Việt Nam vào GDP toàn cầu có xu thế tăng."
+ },
+ {
+  "ma_cau": "T1080000003052",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột ở hình vẽ bên biểu diễn tỉ lệ về giá trị đạt được của khoáng sản xuất khẩu nước ngoài của nước ta (tính theo tỉ số phần trăm).\na) Lập bảng thống kê tỉ lệ về giá trị đạt được của khoáng sản xuất khẩu nước ngoài của nước ta theo mẫu sau:\nKhoáng sản: Dầu; Than đá; Sắt; Vàng\nTỉ lệ phần trăm ($\\%$): …; …; …; …\nb) Khoáng sản nào có tỉ lệ phần trăm xuất khẩu ngoài cao nhất? thấp nhất?\nc) Dựa vào biểu đồ trên người ta có một nhận định cho rằng tỉ lệ than đá xuất khẩu ngoài gấp $5$ lần so với vàng. Theo em nhận định đó đúng không? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mọi con số cần dùng đều ghi ở đầu mỗi cột của biểu đồ, chỉ việc đọc rồi so sánh.\n\n**Bước 1.** Ý a: đọc số ghi trên đầu từng cột theo thứ tự các khoáng sản rồi điền vào bảng mẫu.\n\n**Bước 2.** Ý b: so sánh bốn số vừa đọc để tìm số lớn nhất và số nhỏ nhất, rồi nêu tên khoáng sản tương ứng.\n\n**Bước 3.** Ý c: tính tỉ số giữa tỉ lệ của than đá và tỉ lệ của vàng rồi đối chiếu với con số $5$ trong nhận định.\n\n**Phần 2. Trình bày**\n\na) Đọc biểu đồ ta có bảng sau:\n\nKhoáng sản: Dầu; Than đá; Sắt; Vàng\n\nTỉ lệ phần trăm ($\\%$): $60$; $25$; $10$; $5$\n\nb) Ta có $60>25>10>5$.\n\nVậy dầu có tỉ lệ phần trăm xuất khẩu ngoài cao nhất, vàng có tỉ lệ thấp nhất.\n\nc) Tỉ lệ của than đá là $25\\%$, tỉ lệ của vàng là $5\\%$.\n\nTa có $25:5=5$.\n\nVậy tỉ lệ than đá xuất khẩu ngoài gấp $5$ lần so với vàng, nhận định đó là đúng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003053",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép ở hình bên biểu diễn trị giá xuất khẩu của các mặt hàng điện thoại và linh kiện; hàng dệt, may; Giày dép; Gỗ và sp gỗ trong $15$ ngày đầu năm $2023$ và cùng kỳ năm $2022$. (Nguồn: Tổng cục hải quan)\na) $1/1/2022$ – $15/1/2022$ tổng trị giá xuất khẩu lớn của các mặt hàng điện thoại và linh kiện; hàng dệt, may; Giày dép; Gỗ và sp gỗ là bao nhiêu tỷ USD?\nb) $1/1/2023$ – $15/1/2023$ tổng trị giá xuất khẩu lớn của các mặt hàng điện thoại và linh kiện; hàng dệt, may; Giày dép; Gỗ và sp gỗ là bao nhiêu tỷ USD?\nc) Trong $15$ ngày đầu năm $2023$ và cùng kỳ năm $2022$ mặt hàng nào có giá trị xuất khẩu cao nhất? Mặt hàng nào có giá trị xuất khẩu thấp nhất?\nd) Phân tích xu thế về trị giá xuất khẩu của các mặt hàng trên. Trong năm tới nên xuất khẩu nhiều mặt hàng nào?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng hai dãy số ở hai kì (cột trắng và cột cam) của bốn mặt hàng rồi mới cộng, so sánh.\n\n**Bước 1.** Đọc từ biểu đồ giá trị của bốn mặt hàng trong kì $2022$ và trong kì $2023$, ghi thành hai dãy số riêng.\n\n**Bước 2.** Ý a và ý b: cộng bốn giá trị của từng kì để được tổng trị giá xuất khẩu.\n\n**Bước 3.** Ý c: so sánh các giá trị trong từng kì để tìm mặt hàng cao nhất và thấp nhất.\n\n**Bước 4.** Ý d: lấy giá trị kì $2023$ trừ giá trị kì $2022$ của từng mặt hàng để biết mặt hàng nào tăng, giảm và tăng nhiều nhất, từ đó đề xuất.\n\n**Chú ý:** khi so sánh hai kì phải trừ giá trị cùng một mặt hàng, không trừ giữa các mặt hàng khác nhau.\n\n**Phần 2. Trình bày**\n\na) Kì $1/1/2022$ – $15/1/2022$: các giá trị là $2{,}28$; $1{,}51$; $0{,}89$; $0{,}67$ (tỷ USD).\n\nTổng trị giá xuất khẩu là $2{,}28+1{,}51+0{,}89+0{,}67=5{,}35$ (tỷ USD).\n\nb) Kì $1/1/2023$ – $15/1/2023$: các giá trị là $2{,}68$; $1{,}57$; $1{,}02$; $0{,}59$ (tỷ USD).\n\nTổng trị giá xuất khẩu là $2{,}68+1{,}57+1{,}02+0{,}59=5{,}86$ (tỷ USD).\n\nc) Ở cả hai kì, mặt hàng điện thoại và linh kiện có giá trị cao nhất ($2{,}28$ và $2{,}68$ tỷ USD).\n\nỞ cả hai kì, mặt hàng Gỗ và sp gỗ có giá trị thấp nhất ($0{,}67$ và $0{,}59$ tỷ USD).\n\nd) Hiệu giữa kì $2023$ và kì $2022$ của từng mặt hàng:\n\nĐiện thoại và linh kiện: $2{,}68-2{,}28=0{,}4$ (tăng).\n\nHàng dệt, may: $1{,}57-1{,}51=0{,}06$ (tăng).\n\nGiày dép: $1{,}02-0{,}89=0{,}13$ (tăng).\n\nGỗ và sp gỗ: $0{,}59-0{,}67=-0{,}08$ (giảm).\n\nVậy ba mặt hàng có xu thế tăng, riêng Gỗ và sp gỗ có xu thế giảm.\n\nMặt hàng điện thoại và linh kiện có giá trị lớn nhất và tăng nhiều nhất\n\nnên trong năm tới nên xuất khẩu nhiều mặt hàng điện thoại và linh kiện.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003054",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê tỉ lệ phần trăm các trái cây yêu thích của $40$ học sinh lớp $8A$ theo mỗi loại trái cây: Chuối; Cam; Lê; Măng cụt.\na) Lập bảng thống kê số học sinh $8A$ yêu thích từng loại trái cây: Chuối; Cam; Lê; Măng cụt theo mẫu sau:\nLoại trái cây: Chuối; Cam; Lê; Măng cụt\nSố học sinh: ?; ?; ?; ?\nb) Số học sinh yêu thích Lê ít hơn tổng số học sinh yêu thích các loại trái cây còn lại là bao nhiêu học sinh?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh của mỗi loại bằng tổng số học sinh nhân với tỉ lệ phần trăm đọc trên biểu đồ.\n\n**Bước 1.** Đọc tỉ lệ phần trăm ghi cạnh từng hình quạt rồi kiểm tra tổng các tỉ lệ có đủ trọn vẹn không.\n\n**Bước 2.** Ý a: lấy tổng số học sinh nhân với tỉ lệ của từng loại để tính số học sinh, rồi điền vào bảng mẫu.\n\n**Bước 3.** Ý b: tính tổng số học sinh yêu thích các loại còn lại ngoài Lê.\n\n**Bước 4.** Ý b: lấy tổng vừa tính trừ số học sinh yêu thích Lê để biết Lê ít hơn bao nhiêu.\n\n**Phần 2. Trình bày**\n\na) Các tỉ lệ ghi trên biểu đồ là $20\\%$; $20\\%$; $30\\%$; $30\\%$ và có tổng bằng $100\\%$.\n\nSố học sinh yêu thích Chuối là $40\\cdot\\dfrac{20}{100}=8$ (học sinh).\n\nSố học sinh yêu thích Cam là $40\\cdot\\dfrac{20}{100}=8$ (học sinh).\n\nSố học sinh yêu thích Lê là $40\\cdot\\dfrac{30}{100}=12$ (học sinh).\n\nSố học sinh yêu thích Măng cụt là $40\\cdot\\dfrac{30}{100}=12$ (học sinh).\n\nTa có bảng:\n\nLoại trái cây: Chuối; Cam; Lê; Măng cụt\n\nSố học sinh: $8$; $8$; $12$; $12$\n\nb) Số học sinh yêu thích các loại còn lại là $8+8+12=28$ (học sinh).\n\nSố học sinh yêu thích Lê ít hơn số đó là $28-12=16$ (học sinh).\n\nVậy số học sinh yêu thích Lê ít hơn tổng số học sinh yêu thích các loại còn lại là $16$ học sinh.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003058",
+  "loai": "trac_nghiem",
+  "de": "Khi muốn lập biểu đồ về tỉ lệ số học sinh của lớp 8B xếp loại học lực Tốt, Khá, Đạt, Chưa đạt vào cuối học kì 1, ta nên sử dụng loại biểu đồ nào dưới đây?",
+  "lua_chon": [
+   "Biểu đồ tranh.",
+   "Biểu đồ cột.",
+   "Biểu đồ hình quạt tròn.",
+   "Biểu đồ đoạn thẳng."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chọn loại biểu đồ theo mục đích: loại nào thể hiện tốt tỉ lệ các phần trong một tổng.\n\n**Bước 1.** Xác định đề muốn biểu diễn điều gì: tỉ lệ từng loại học lực so với cả lớp.\n\n**Bước 2.** Nhớ lại công dụng của mỗi loại biểu đồ trong bốn phương án.\n\n**Bước 3.** Chọn loại biểu đồ cho thấy rõ mỗi phần chiếm bao nhiêu phần của cả lớp.\n\n**Phần 2. Trình bày**\n\nCần biểu diễn tỉ lệ số học sinh từng loại so với cả lớp, tức là các phần của một tổng.\n\nBiểu đồ hình quạt tròn dùng để biểu diễn tỉ lệ các phần trong một tổng.\n\nBiểu đồ cột và biểu đồ tranh dùng để so sánh số liệu giữa các đối tượng.\n\nBiểu đồ đoạn thẳng dùng để biểu diễn sự thay đổi của số liệu theo thời gian.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000003059",
+  "loai": "trac_nghiem",
+  "de": "Quan sát biểu đồ dưới đây, sản lượng gạo xuất khẩu của Việt Nam sang Italy gấp bao nhiêu lần sản lượng gạo xuất khẩu sang Ba Lan?",
+  "lua_chon": [
+   "$7$ lần.",
+   "$7{,}8$ lần.",
+   "$8$ lần.",
+   "$8{,}7$ lần."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đọc phần trăm của hai nước trên biểu đồ rồi lập tỉ số của hai phần trăm đó.\n\n**Bước 1.** Tìm trên biểu đồ phần trăm tương ứng với Italy (Ý) và với Ba Lan.\n\n**Bước 2.** Vì cả hai đều là phần trăm của cùng một tổng nên tỉ số sản lượng bằng tỉ số hai phần trăm.\n\n**Bước 3.** Chia phần trăm của Italy cho phần trăm của Ba Lan rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nTừ biểu đồ: Italy (Ý) chiếm $39\\%$, Ba Lan chiếm $5\\%$ tổng sản lượng.\n\nSản lượng sang Italy gấp sản lượng sang Ba Lan số lần là:\n\n$39\\%:5\\%=39:5=7{,}8$ (lần).\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003060",
+  "loai": "trac_nghiem",
+  "de": "Một công ty kinh doanh vật liệu xây dựng có bốn kho, mỗi kho có $50$ tấn hàng. Kế toán của công ty lập biểu đồ cột kép bên dưới biểu diễn số lượng vật liệu đã xuất bán và số lượng vật liệu tồn kho sau tuần kinh doanh đầu tiên. Kế toán đã ghi nhầm số liệu của một kho trong biểu đồ cột kép đó. Theo em, số liệu của kho nào đã bị ghi nhầm?",
+  "lua_chon": [
+   "Kho 1.",
+   "Kho 2.",
+   "Kho 3.",
+   "Kho 4."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mỗi kho có đúng $50$ tấn, nên số tấn xuất bán cộng số tấn tồn lại của kho nào cũng phải bằng $50$.\n\n**Bước 1.** Đọc hai số liệu của từng kho trên biểu đồ cột kép.\n\n**Bước 2.** Cộng số tấn xuất bán với số tấn tồn lại ở mỗi kho.\n\n**Bước 3.** So sánh từng tổng với $50$ tấn để tìm kho có số liệu không hợp lí.\n\n**Phần 2. Trình bày**\n\nMỗi kho có $50$ tấn hàng nên số tấn xuất bán cộng số tấn tồn lại phải bằng $50$.\n\nKho 1: $30+20=50$ (hợp lí).\n\nKho 2: $35+15=50$ (hợp lí).\n\nKho 3: $30+20=50$ (hợp lí).\n\nKho 4: $30+15=45\\ne50$ (không hợp lí).\n\nVậy số liệu của Kho 4 bị ghi nhầm.\n\nChọn D.",
+  "co_hinh": true
+ }
+]

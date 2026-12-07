@@ -1,0 +1,89 @@
+[
+ {
+  "ma_cau": "T1060000001104",
+  "loai": "trac_nghiem",
+  "de": "Cho hai tập hợp $A=\\{a; b\\}$ và $B=\\{c; d\\}$. Có thể viết được bao nhiêu tập hợp, mỗi tập hợp gồm một phần tử của tập hợp $A$ và một phần tử của tập hợp $B$",
+  "lua_chon": [
+   "$8$",
+   "$4$",
+   "$3$",
+   "$2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi tập hợp cần lập gồm đúng hai phần tử, một phần tử lấy từ $A$ và một phần tử lấy từ $B$, nên ta ghép lần lượt từng phần tử của $A$ với từng phần tử của $B$.\n\n**Bước 1.** Cố định phần tử $a$ của $A$ rồi ghép với lần lượt từng phần tử của $B$ để viết các tập hợp có chứa $a$.\n\n**Bước 2.** Làm tương tự với phần tử $b$ của $A$ để viết các tập hợp có chứa $b$.\n\n**Bước 3.** Gộp hai nhóm rồi đếm tổng số tập hợp, chú ý không viết trùng.\n\n**Chú ý:** tập hợp không phân biệt thứ tự phần tử nên $\\{a; c\\}$ và $\\{c; a\\}$ là cùng một tập hợp, không đếm hai lần.\n\n**Phần 2. Trình bày**\n\nCác tập hợp chứa $a$ là $\\{a; c\\}$ và $\\{a; d\\}$.\n\nCác tập hợp chứa $b$ là $\\{b; c\\}$ và $\\{b; d\\}$.\n\nCó tất cả $2+2=4$ tập hợp.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001196",
+  "loai": "tra_loi_ngan",
+  "de": "Abel, Ben and Charlie took part in a competition which contained 30 questions. They had correctly answered 26, 23 and 18 questions, respectively. What is the least possible number of questions that were answered correctly by all 3 students?",
+  "dap_an": "7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** để số câu cả ba bạn cùng đúng là ÍT NHẤT thì số câu có ít nhất một bạn làm sai phải NHIỀU NHẤT.\n\n**Bước 1.** Từ số câu mỗi bạn làm đúng trong 30 câu, tính số câu mỗi bạn làm sai.\n\n**Bước 2.** Số câu có ít nhất một bạn sai nhiều nhất khi các câu sai của ba bạn không trùng nhau, lúc đó bằng tổng số câu sai của ba bạn.\n\n**Bước 3.** Số câu cả ba bạn cùng đúng bằng 30 trừ đi số câu có ít nhất một bạn sai, nên lấy số câu sai nhiều nhất ở bước 2 để tìm số nhỏ nhất.\n\n**Bước 4.** Kiểm tra giá trị tìm được có đạt được thật không bằng cách xem tổng số câu sai có không vượt quá 30.\n\n**Phần 2. Trình bày**\n\nSố câu Abel làm sai là: $30-26=4$ (câu)\n\nSố câu Ben làm sai là: $30-23=7$ (câu)\n\nSố câu Charlie làm sai là: $30-18=12$ (câu)\n\nSố câu có ít nhất một bạn làm sai nhiều nhất là khi các câu sai của ba bạn đôi một khác nhau:\n\n$4+7+12=23$ (câu)\n\nVì $23<30$ nên trường hợp này xảy ra được.\n\nSố câu cả ba bạn cùng đúng ít nhất là:\n\n$30-23=7$ (câu)\n\nVậy có ít nhất $7$ câu mà cả ba bạn cùng làm đúng.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001210",
+  "loai": "tu_luan",
+  "de": "The results of a survey in class 6A showed that: 20 students like soccer (set A), 17 students like swimming (set B), and 36 students like volleyball (set C). In addition, 14 students like both soccer and swimming, 13 students like both swimming and volleyball, 15 students like both soccer and volleyball, 10 students like all three subjects, and 12 students don't like any of the subjects.\na) Represent the sets above using a Venn diagram.\nb) Calculate the total number of students in class 6A.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia ba tập hợp thành các miền không giao nhau, điền số học sinh từ miền chung của cả ba tập ra ngoài rồi cộng tất cả các miền.\n\n**Bước 1.** Vẽ ba hình tròn $A$, $B$, $C$ đôi một giao nhau và có phần chung của cả ba, rồi đặt trong một hình chữ nhật biểu thị cả lớp 6A.\n\n**Bước 2.** Điền số vào miền chung của cả ba tập trước, rồi điền các miền chỉ thuộc đúng hai tập: lấy số học sinh thích cả hai môn trừ đi số học sinh thích cả ba môn.\n\n**Bước 3.** Điền các miền chỉ thuộc một tập: lấy số học sinh của tập đó trừ đi các số đã điền trong chính hình tròn ấy.\n\n**Bước 4.** Cộng các số trong ba hình tròn rồi cộng thêm số học sinh không thích môn nào (nằm ngoài ba hình tròn) để ra sĩ số cả lớp.\n\n**Chú ý:** kiểm tra lại bằng cách cộng các miền trong mỗi hình tròn, kết quả phải bằng số học sinh của tập đó.\n\n**Phần 2. Trình bày**\n\na) Số học sinh thích cả ba môn là 10.\n\nSố học sinh chỉ thích bóng đá và bơi là: $14-10=4$ (học sinh)\n\nSố học sinh chỉ thích bơi và bóng chuyền là: $13-10=3$ (học sinh)\n\nSố học sinh chỉ thích bóng đá và bóng chuyền là: $15-10=5$ (học sinh)\n\nSố học sinh chỉ thích bóng đá là: $20-(4+5+10)=1$ (học sinh)\n\nSố học sinh chỉ thích bơi là: $17-(4+3+10)=0$ (học sinh)\n\nSố học sinh chỉ thích bóng chuyền là: $36-(5+3+10)=18$ (học sinh)\n\nBiểu diễn bằng sơ đồ Ven như hình, ngoài ba hình tròn có 12 học sinh không thích môn nào.\n\nb) Số học sinh thích ít nhất một trong ba môn là:\n\n$1+0+18+4+3+5+10=41$ (học sinh)\n\nSố học sinh của lớp 6A là:\n\n$41+12=53$ (học sinh)\n\nVậy lớp 6A có 53 học sinh.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000002767",
+  "loai": "tu_luan",
+  "de": "Trong số $100$ học sinh có $75$ học sinh thích học Toán, $60$ học sinh thích Văn.\na) Nếu có $5$ học sinh không thích cả Toán lẫn Văn thì có bao nhiêu học sinh thích cả hai môn Văn và Toán?\nb) Có nhiều nhất bao nhiêu học sinh thích cả hai môn Văn và Toán?\nc) Có ít nhất bao nhiêu học sinh không thích cả hai môn Văn và Toán?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng số em thích Toán và số em thích Văn đếm hai lần những em thích cả hai, nên lấy tổng đó trừ số em thích ít nhất một môn.\n\n**Bước 1.** Câu a): tìm số em thích ít nhất một môn, rồi lấy $75+60$ trừ số đó để ra số em đếm hai lần.\n\n**Bước 2.** Câu b): số em thích cả hai không thể vượt quá số em thích môn ít người thích hơn, rồi kiểm tra có xảy ra được không.\n\n**Bước 3.** Câu c): số em không thích môn nào nhỏ nhất khi nhiều em thích ít nhất một môn nhất có thể, so sánh $75+60$ với $100$.\n\n**Chú ý:** $75+60=135$ lớn hơn $100$ nên vẫn có thể mọi em đều thích ít nhất một môn.\n\n**Phần 2. Trình bày**\n\na) Số học sinh thích ít nhất một môn là $100-5=95$ (học sinh).\n\nTổng số em thích Toán và số em thích Văn là $75+60=135$ (học sinh), trong đó các em thích cả hai môn được đếm hai lần.\n\nSố em thích cả hai môn là $135-95=40$ (học sinh).\n\nb) Số em thích cả hai môn không thể nhiều hơn số em thích Văn, tức không quá $60$ em.\n\nCó thể xảy ra $60$ em: khi mọi em thích Văn đều thích Toán thì có $60$ em thích cả hai, $15$ em chỉ thích Toán và $100-75=25$ em không thích môn nào.\n\nVậy nhiều nhất có $60$ học sinh thích cả hai môn.\n\nc) Vì $75+60=135>100$ nên có thể mọi học sinh đều thích ít nhất một môn, khi đó có $135-100=35$ em thích cả hai và $0$ em không thích môn nào.\n\nSố em không thích môn nào không thể âm, nên ít nhất là $0$ học sinh.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000001003",
+  "loai": "tra_loi_ngan",
+  "de": "Số phần tử của tập hợp $M=\\{x\\in\\mathbb{N}\\mid x+2<8\\}$ là …",
+  "dap_an": "6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa điều kiện $x+2<8$ về dạng $x<$ một số rồi liệt kê các số tự nhiên thoả mãn.\n\n**Bước 1.** Tìm số lớn nhất mà $x+2$ còn nhỏ hơn 8 để biết $x$ nhỏ hơn số nào.\n\n**Bước 2.** Liệt kê các số tự nhiên $x$ thoả mãn, nhớ rằng số tự nhiên bắt đầu từ 0.\n\n**Bước 3.** Đếm số phần tử vừa liệt kê.\n\n**Chú ý:** $\\mathbb{N}$ có số 0 nên đừng bỏ sót phần tử 0.\n\n**Phần 2. Trình bày**\n\nVì $x+2<8$ mà $6+2=8$ nên $x<6$.\n\nDo $x\\in\\mathbb{N}$ nên $M=\\{0; 1; 2; 3; 4; 5\\}$.\n\nTập hợp $M$ có 6 phần tử."
+ },
+ {
+  "ma_cau": "T106000000346",
+  "loai": "tu_luan",
+  "de": "a) Viết tập hợp $M$ các số tự nhiên chẵn nhỏ hơn 20 bằng cách liệt kê các phần tử của tập hợp.\nb) Cho tập hợp $N=\\{0;5;10;15;20;25;30\\}$. Hãy viết tập hợp $N$ bằng cách chỉ ra tính chất đặc trưng của tập hợp.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a liệt kê **từng phần tử một lần**, nhớ số 0 cũng là số tự nhiên chẵn; ý b tìm **điều chung** của mọi phần tử.\n\n**Bước 1.** Ý a: liệt kê các số tự nhiên chẵn bắt đầu từ 0 và dừng ở số chẵn lớn nhất còn nhỏ hơn 20.\n\n**Bước 2.** Viết các phần tử trong dấu ngoặc nhọn, cách nhau bởi dấu chấm phẩy.\n\n**Bước 3.** Ý b: quan sát các phần tử của $N$ để tìm điều chung, thấy chúng cách đều nhau và cùng một dạng chia hết.\n\n**Bước 4.** Xác định phần tử nhỏ nhất và lớn nhất của $N$ để đặt điều kiện giới hạn, rồi viết theo dạng $x\\in\\mathbb{N}$ cùng điều kiện.\n\n**Chú ý:** $0$ là số tự nhiên chẵn nên phải có mặt trong $M$.\n\n**Phần 2. Trình bày**\n\na) Các số tự nhiên chẵn nhỏ hơn 20 là $0;2;4;6;8;10;12;14;16;18$.\n\nVậy $M=\\{0;2;4;6;8;10;12;14;16;18\\}$.\n\nb) Các phần tử của $N$ đều là số tự nhiên chia hết cho 5 và không vượt quá 30.\n\nVậy $N=\\{x\\in\\mathbb{N}\\mid x\\vdots 5\\text{ và }x\\le 30\\}$."
+ },
+ {
+  "ma_cau": "T106000000655",
+  "loai": "tu_luan",
+  "de": "Viết lại tập hợp sau theo hai cách: Tập hợp $B$ gồm các số tự nhiên lớn hơn 6, nhỏ hơn 40 và chia hết cho 4.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số cần tìm vừa là **bội của 4** vừa nằm giữa 6 và 40 nên tìm các bội của 4 rồi lọc theo khoảng.\n\n**Bước 1.** Đổi \"chia hết cho 4\" thành \"là bội của 4\" rồi liệt kê các bội của 4 bằng cách nhân 4 lần lượt với $0;1;2;3;\\dots$\n\n**Bước 2.** Lọc các bội theo khoảng $6<x<40$: bỏ các bội không lớn hơn 6 và bỏ các bội không nhỏ hơn 40.\n\n**Bước 3.** Cách liệt kê: viết các bội còn lại trong dấu ngoặc nhọn, mỗi phần tử một lần.\n\n**Bước 4.** Cách chỉ ra tính chất đặc trưng: giữ nguyên hai điều kiện $6<x<40$ và \"chia hết cho 4\" sau dấu gạch đứng.\n\n**Chú ý:** 40 cũng là bội của 4 nhưng đề viết \"nhỏ hơn 40\" nên không lấy.\n\n**Phần 2. Trình bày**\n\nVì $x$ chia hết cho 4 nên $x\\in\\text{B}(4)=\\{0;4;8;12;16;20;24;28;32;36;40;\\dots\\}$\n\nVì $6<x<40$ nên $x\\in\\{8;12;16;20;24;28;32;36\\}$.\n\nCách 1 (liệt kê các phần tử): $B=\\{8;12;16;20;24;28;32;36\\}$\n\nCách 2 (chỉ ra tính chất đặc trưng): $B=\\{x\\in\\mathbb{N}\\mid 6<x<40,\\ x\\vdots 4\\}$"
+ },
+ {
+  "ma_cau": "T106000000471",
+  "loai": "trac_nghiem",
+  "de": "Cho tập hợp $M$ các số nguyên tố nhỏ hơn 6. Cách viết nào sau đây là đúng:",
+  "lua_chon": [
+   "$M=\\{2;3;5\\}$",
+   "$M=\\{2,3,5\\}$",
+   "$M=(2;3;5)$",
+   "$M=(2,3,5)$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm đúng các phần tử của $M$ rồi chọn cách viết tập hợp đúng quy ước: dấu ngoặc nhọn, các phần tử cách nhau bởi dấu chấm phẩy.\n\n**Bước 1.** Liệt kê các số nguyên tố nhỏ hơn 6: chỉ kiểm các số 2, 3, 4, 5 vì 0 và 1 không phải số nguyên tố.\n\n**Bước 2.** Loại phương án viết bằng dấu ngoặc tròn, vì tập hợp phải viết trong dấu ngoặc nhọn.\n\n**Bước 3.** Trong hai phương án còn lại, chọn cách viết dùng dấu chấm phẩy để ngăn cách các phần tử.\n\n**Chú ý:** 4 là hợp số (chia hết cho 2) nên không thuộc tập $M$.\n\n**Phần 2. Trình bày**\n\nCác số nguyên tố nhỏ hơn 6 là $2;3;5$.\n\nVậy $M=\\{2;3;5\\}$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T106000000654",
+  "loai": "tu_luan",
+  "de": "Viết lại tập hợp sau theo hai cách: Tập hợp $A$ bao gồm các số tự nhiên lớn hơn 5 và không vượt quá 9.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"lớn hơn 5\" **không** lấy số 5, còn \"không vượt quá 9\" **có** lấy số 9.\n\n**Bước 1.** Đổi hai điều kiện của đề thành bất đẳng thức: \"lớn hơn 5\" là $x>5$, \"không vượt quá 9\" là $x\\le 9$.\n\n**Bước 2.** Cách liệt kê: viết lần lượt các số tự nhiên thoả mãn cả hai điều kiện, nhớ loại số 5 và giữ số 9.\n\n**Bước 3.** Cách chỉ ra tính chất đặc trưng: viết $x\\in\\mathbb{N}$ rồi ghép hai điều kiện vào sau dấu gạch đứng.\n\n**Chú ý:** \"không vượt quá 9\" có nghĩa là nhỏ hơn hoặc bằng 9.\n\n**Phần 2. Trình bày**\n\nCách 1 (liệt kê các phần tử): $A=\\{6;7;8;9\\}$\n\nCách 2 (chỉ ra tính chất đặc trưng): $A=\\{x\\in\\mathbb{N}\\mid 5<x\\le 9\\}$"
+ },
+ {
+  "ma_cau": "T106000000328",
+  "loai": "trac_nghiem",
+  "de": "Cho tập hợp $A$ gồm 5 số tự nhiên liên tiếp. Nếu phần tử nhỏ nhất của $A$ là 2025 thì phần tử lớn nhất của $A$ là",
+  "lua_chon": [
+   "2027",
+   "2028",
+   "2029",
+   "2030"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số tự nhiên liên tiếp hơn kém nhau **1 đơn vị**, nên chỉ cần viết lần lượt đủ 5 số kể từ số nhỏ nhất.\n\n**Bước 1.** Đọc đề: tập hợp $A$ có đúng 5 phần tử và các phần tử là số tự nhiên liên tiếp.\n\n**Bước 2.** Bắt đầu từ phần tử nhỏ nhất 2025, mỗi số kế tiếp bằng số liền trước cộng thêm 1.\n\n**Bước 3.** Dừng lại khi đã viết đủ 5 số, số cuối cùng là phần tử lớn nhất rồi đối chiếu với bốn phương án.\n\n**Chú ý:** 5 số liên tiếp thì số lớn nhất hơn số nhỏ nhất 4 đơn vị chứ không phải 5 đơn vị — phương án D là bẫy.\n\n**Phần 2. Trình bày**\n\nNăm số tự nhiên liên tiếp kể từ 2025 là $2025;2026;2027;2028;2029$.\n\nDo đó $A=\\{2025;2026;2027;2028;2029\\}$ và phần tử lớn nhất của $A$ là 2029.\n\nChọn C."
+ }
+]

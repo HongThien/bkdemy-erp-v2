@@ -1,0 +1,9 @@
+[
+ {
+  "ma_cau": "T1060000001003",
+  "loai": "tra_loi_ngan",
+  "de": "Số phần tử của tập hợp $M=\\{x\\in\\mathbb{N}\\mid x+2<8\\}$ là …",
+  "dap_an": "6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa điều kiện $x+2<8$ về dạng $x<$ một số rồi liệt kê các số tự nhiên thoả mãn.\n\n**Bước 1.** Tìm số lớn nhất mà $x+2$ còn nhỏ hơn 8 để biết $x$ nhỏ hơn số nào.\n\n**Bước 2.** Liệt kê các số tự nhiên $x$ thoả mãn, nhớ rằng số tự nhiên bắt đầu từ 0.\n\n**Bước 3.** Đếm số phần tử vừa liệt kê.\n\n**Chú ý:** $\\mathbb{N}$ có số 0 nên đừng bỏ sót phần tử 0.\n\n**Phần 2. Trình bày**\n\nVì $x+2<8$ mà $6+2=8$ nên $x<6$.\n\nDo $x\\in\\mathbb{N}$ nên $M=\\{0; 1; 2; 3; 4; 5\\}$.\n\nTập hợp $M$ có 6 phần tử."
+ }
+]

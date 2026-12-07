@@ -1,0 +1,92 @@
+[
+ {
+  "ma_cau": "T1090000001175",
+  "tu": "NCD00158",
+  "ve": "NCD00159",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00159 (làm chung rồi nghỉ + A nhanh hơn B 6 giờ, một ẩn, NDB00733)"
+ },
+ {
+  "ma_cau": "T1090000002114",
+  "tu": "NCD00192",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình bậc hai hai ẩn, không cực trị; gần NCD00158)"
+ },
+ {
+  "ma_cau": "T1090000002115",
+  "tu": "NCD00192",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình bậc hai hai ẩn, không cực trị; gần NCD00158)"
+ },
+ {
+  "ma_cau": "T1090000002116",
+  "tu": "NCD00192",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình hai ẩn, không cực trị; gần NCD00158)"
+ },
+ {
+  "ma_cau": "T1090000002127",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (giải phương trình chứa căn bằng tổng bình phương)"
+ },
+ {
+  "ma_cau": "T1090000002131",
+  "tu": "NCD00158",
+  "ve": "NCD00159",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00159 (cùng quãng đường, hai thời gian cho sẵn, một ẩn)"
+ },
+ {
+  "ma_cau": "T1090000002220",
+  "tu": "NCD00192",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình bậc hai hai ẩn, không cực trị; gần NCD00158)"
+ },
+ {
+  "ma_cau": "T1090000002221",
+  "tu": "NCD00192",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình hai ẩn, không cực trị; gần NCD00158)"
+ },
+ {
+  "ma_cau": "T1090000002222",
+  "tu": "NCD00192",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình hai ẩn, không cực trị; gần NCD00158)"
+ },
+ {
+  "ma_cau": "T109000000695",
+  "tu": "NCD00159",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (viết bất đẳng thức mô tả tình huống, không giải)"
+ },
+ {
+  "ma_cau": "T109000000696",
+  "tu": "NCD00159",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (viết bất đẳng thức mô tả tình huống, không giải)"
+ },
+ {
+  "ma_cau": "T109000000697",
+  "tu": "NCD00159",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (viết bất đẳng thức mô tả tình huống, không giải)"
+ },
+ {
+  "ma_cau": "T109000000698",
+  "tu": "NCD00159",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (viết bất đẳng thức mô tả tình huống, không giải)"
+ },
+ {
+  "ma_cau": "T109000000774",
+  "tu": "NCD00192",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tìm nghiệm nguyên phương trình hai ẩn bằng phân tích nhân tử; gần NCD00158)"
+ },
+ {
+  "ma_cau": "T109000000869",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính x+y từ điều kiện liên hợp, không cực trị, không chứng minh)"
+ }
+]

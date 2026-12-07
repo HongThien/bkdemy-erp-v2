@@ -1,0 +1,605 @@
+[
+ {
+  "ma_cau": "T109000000554",
+  "loai": "tu_luan",
+  "de": "Một trường THCS dự định tổ chức cho 645 người gồm giáo viên và học sinh hai khối 8 và 9 tham gia hoạt động trải nghiệm. Nhà trường đã liên hệ với công ty du lịch để thuê 2 loại xe. Loại 35 chỗ ngồi và loại xe 50 chỗ ngồi (không kể lái xe). Biết rằng giá thuê xe loại 35 chỗ ngồi là 3 500 000 đồng/chiếc; loại xe 50 chỗ ngồi là 5 200 000 đồng/chiếc. Hỏi nhà trường cần thuê mỗi loại bao nhiêu chiếc để vừa đủ số chỗ ngồi cho 645 người và chi phí thuê xe là ít nhất?",
+  "moc": "chi phí viết được thành $0{,}1 \\cdot (\\text{số chỗ})$ cộng thêm $0{,}2$ cho mỗi xe $50$ chỗ, nên số chỗ càng sát $645$ và số xe $50$ chỗ càng ít thì chi phí càng thấp."
+ },
+ {
+  "ma_cau": "T109000000565",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chiều dài $20$ m, chiều rộng $15$ m. Bố An muốn phân hai khu vực hình vuông ở hai góc đối của mảnh vườn để thiết kế trang trí (hình minh họa). Để vừa đảm bảo tính thẩm mĩ, vừa tiết kiệm chi phí, mỗi khu vực có diện tích không nhỏ hơn $1\\ \\text{m}^2$ và tổng diện tích hai khu vực là $5\\ \\text{m}^2$. Ngoài ra để phân rõ hai khu vực trên với phần diện tích còn lại, bố An trồng hoa bao quanh cả bốn cạnh của mỗi khu vực:\n- Khu vực I trồng hoa mười giờ với chi phí $30\\,000$ đồng/mét.\n- Khu vực II trồng hoa ngũ sắc với chi phí $70\\,000$ đồng/mét.\nHỏi chi phí trồng hoa dao động từ ít nhất bao nhiêu tiền và nhiều nhất bao nhiêu tiền, để bố An có thể chủ động?",
+  "moc": "gọi cạnh hai hình vuông là $a$, $b$ thì chi phí là một biểu thức bậc nhất của $a$ và $b$, trong khi điều kiện $a^2+b^2=5$ cùng hai diện tích không nhỏ hơn $1$ giới hạn $a$, $b$ trong một đoạn; bài toán thành tìm giá trị nhỏ nhất và lớn nhất của biểu thức đó.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T109000000583",
+  "loai": "tu_luan",
+  "de": "Một gia đình cần ít nhất $900$ đơn vị protein và $400$ đơn vị lipit trong thức ăn mỗi ngày. Mỗi kilôgam thịt bò chứa $800$ đơn vị protein và $200$ đơn vị lipit. Mỗi kilôgam thịt lợn chứa $600$ đơn vị protein và $400$ đơn vị lipit. Biết rằng gia đình này chỉ mua nhiều nhất là $1{,}6$ kg thịt bò và $1{,}1$ kg thịt lợn; giá tiền $1$ kg thịt bò là $250$ nghìn đồng; $1$ kg thịt lợn là $160$ nghìn đồng. Tìm khối lượng thịt mỗi loại mà gia đình cần mua để đảm bảo yêu cầu về lượng protein và lipit nhưng chi phí là ít nhất.",
+  "moc": "viết chi phí $T$ thành \"một bội của vế trái bất phương trình protein\" trừ một bội của $y$; khi đó hai điều kiện $8x+6y\\ge9$ và $y\\le1{,}1$ chặn được $T$ từ dưới, và dấu bằng xảy ra khi cả hai điều kiện đạt dấu bằng."
+ },
+ {
+  "ma_cau": "T109000000590",
+  "loai": "tu_luan",
+  "de": "Từ một miếng bìa có dạng nửa hình tròn tâm $O$, bán kính $10$ cm, bạn An muốn cắt một phần bìa có dạng hình chữ nhật $ABCD$ (như hình vẽ). Tính độ dài đoạn $AB$ để diện tích của hình chữ nhật cắt được là lớn nhất.",
+  "moc": "đặt $AB=x$, dùng Pythagore để viết $BC$ theo $x$ rồi lập diện tích là biểu thức của $x$; đánh giá giá trị lớn nhất bằng cách biến đổi hiệu thành một bình phương.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T109000000596",
+  "loai": "tu_luan",
+  "de": "Để tìm hiểu về thói quen tự học nhằm chuẩn bị cho kỳ thi vào lớp 10, giáo viên chủ nhiệm lớp 9A đã khảo sát thời gian tự học tại nhà trong một ngày (bao gồm cả làm bài tập về nhà và tự ôn luyện) của một nhóm học sinh. Kết quả được ghi lại trong bảng tần số ghép nhóm sau (đơn vị: giờ):\n$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Thời gian (giờ)} & [0;2) & [2;4) & [4;6) & [6;8) & [8;10) \\\\ \\hline \\text{Số học sinh} & 7 & 14 & 18 & 6 & 5 \\\\ \\hline\\end{array}$\na) Giáo viên khuyến khích học sinh nên dành ít nhất 6 giờ mỗi ngày cho việc tự học trong giai đoạn ôn thi cao điểm này. Hỏi trong nhóm khảo sát, có bao nhiêu bạn đạt được chỉ tiêu thời gian đó (từ 6 giờ trở lên)?\nb) Tính tần số tương đối ghép nhóm của nhóm học sinh có thời gian tự học từ 4 giờ đến dưới 6 giờ.",
+  "moc": "\"từ 6 giờ trở lên\" là gộp hai nhóm cuối của bảng; còn tần số tương đối ghép nhóm của một nhóm là tần số của nhóm đó chia cho tổng số học sinh (rồi đổi ra phần trăm)."
+ },
+ {
+  "ma_cau": "T109000000597",
+  "loai": "tu_luan",
+  "de": "Bạn An lấy ngẫu nhiên đồng thời hai chiếc bút từ trong một hộp đựng ba chiếc bút màu xanh và một chiếc bút màu đỏ cùng loại (các chiếc bút giống nhau về hình dáng và kích thước). Tính xác suất của biến cố $A$ \"Bạn An lấy được hai chiếc bút khác màu\".",
+  "moc": "các chiếc bút giống nhau về hình dáng nên mỗi cách lấy hai chiếc đều đồng khả năng; phải đặt tên từng chiếc bút để liệt kê đủ các cách lấy, không đếm sót."
+ },
+ {
+  "ma_cau": "T109000000600",
+  "loai": "tra_loi_ngan",
+  "de": "Bác Ba có một tấm tôn phẳng dài, bề ngang (chiều rộng) của tấm tôn là 60 cm. Bác muốn uốn tấm tôn này thành một cái máng dẫn nước hình chữ nhật (như hình vẽ) bằng cách bẻ gập hai bên mép lên vuông góc với đáy. Em hãy tính xem bác Ba nên bẻ hai bên mép lên một đoạn cao bao nhiêu cm để máng có thể thoát được lượng nước lớn nhất (tức là diện tích mặt cắt ngang của máng là lớn nhất)?",
+  "dap_an": "15",
+  "moc": "mặt cắt ngang của máng là hình chữ nhật có chiều cao bằng đoạn bẻ lên; diện tích của nó là một biểu thức bậc hai của đoạn đó, nên viết thành \"một số trừ đi bình phương\" để tìm giá trị lớn nhất.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T109000000607",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\sqrt{x^2-3x}=2$.",
+  "moc": "căn bậc hai số học của một biểu thức bằng $2$ khi biểu thức dưới căn bằng $2^2=4$, nên bình phương hai vế để bỏ dấu căn."
+ },
+ {
+  "ma_cau": "T109000000619",
+  "loai": "tu_luan",
+  "de": "Một trang chữ của một tạp chí cần diện tích là $384$ $cm^2$. Biết rằng trang giấy được căn lề trên là $3$ cm, lề dưới là $3$ cm; lề phải là $2$ cm, lề trái là $2$ cm. Hỏi chiều ngang và chiều dọc tối ưu của trang giấy lần lượt là bao nhiêu để diện tích trang giấy là nhỏ nhất?",
+  "moc": "diện tích trang giấy phụ thuộc hai ẩn nhưng tích hai kích thước của phần chữ cố định bằng $384$, nên đưa về một ẩn rồi so sánh diện tích với giá trị nhỏ nhất dự đoán bằng hằng đẳng thức bình phương."
+ },
+ {
+  "ma_cau": "T109000000658",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $\\dfrac{2x+3}{2x-3}-\\dfrac{3}{4x-6}=\\dfrac{2}{5}$.",
+  "moc": "mẫu $4x-6$ chia hết cho $2x-3$ nên nhận ra mẫu chung là $2(2x-3)$ thì phép quy đồng gọn hơn nhiều."
+ },
+ {
+  "ma_cau": "T109000000667",
+  "loai": "tu_luan",
+  "de": "Bạn Lan dự định dùng hết số tiền 900 000 đồng để mua mỳ tôm ủng hộ đồng bào chịu ảnh hưởng của bão Yagi. Khi đến cửa hàng, loại mỳ tôm bạn Lan dự định mua được giảm giá 15 000 đồng/thùng. Do vậy, bạn Lan đã mua được nhiều hơn so với dự định là $2$ thùng mỳ. Tính giá tiền của mỗi thùng mỳ tôm mà bạn Lan đã mua?",
+  "moc": "hai lần mua đều tiêu hết cùng số tiền, nên số thùng mua được bằng số tiền chia cho giá một thùng; chênh lệch số thùng cho ta phương trình."
+ },
+ {
+  "ma_cau": "T109000000668",
+  "loai": "tu_luan",
+  "de": "Một người đi xe gắn máy, đi từ địa điểm $A$ đến địa điểm $B$ trên một quãng đường dài $35\\ \\text{km}$. Lúc trở về người đó đi theo con đường khác dài $42\\ \\text{km}$ với vận tốc kém hơn vận tốc lượt đi là $6\\ \\text{km/h}$. Thời gian lượt về bằng $\\dfrac{3}{2}$ thời gian lượt đi. Tìm vận tốc lượt đi và lượt về.",
+  "moc": "thời gian bằng quãng đường chia vận tốc, và đề cho tỉ số giữa hai thời gian nên chỉ cần một ẩn là vận tốc lượt đi."
+ },
+ {
+  "ma_cau": "T109000000679",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số thực $x$, $y$ thỏa mãn $x^2-xy+y^2=9$. Tìm giá trị lớn nhất của biểu thức $P=x^2+y^2$.",
+  "dap_an": "18",
+  "moc": "biểu thức $P$ và điều kiện đề đều chứa $x^2+y^2$, chỉ khác nhau số hạng $xy$, nên dùng bình phương của một hiệu để so sánh $xy$ với $x^2+y^2$ rồi chặn $P$."
+ },
+ {
+  "ma_cau": "T109000000695",
+  "loai": "tu_luan",
+  "de": "Viết bất đẳng thức để mô tả tình huống sau: Bạn An ít nhất $18$ tuổi mới được đi bầu cử đại biểu Quốc hội.",
+  "moc": "cụm từ \"ít nhất\" cho biết đại lượng không được nhỏ hơn mốc đã cho, còn đúng bằng mốc thì vẫn thoả mãn."
+ },
+ {
+  "ma_cau": "T109000000696",
+  "loai": "tu_luan",
+  "de": "Viết bất đẳng thức để mô tả tình huống sau: Một thang máy chở được tối đa $700\\ \\text{kg}$.",
+  "moc": "cụm từ \"tối đa\" cho biết đại lượng không được vượt quá mốc đã cho, còn đúng bằng mốc thì vẫn thoả mãn."
+ },
+ {
+  "ma_cau": "T109000000697",
+  "loai": "tu_luan",
+  "de": "Viết bất đẳng thức để mô tả tình huống sau: Bạn phải mua hàng có tổng trị giá ít nhất $1$ triệu đồng mới được giảm giá.",
+  "moc": "cụm từ \"ít nhất\" cho biết đại lượng không được nhỏ hơn mốc đã cho, còn đúng bằng mốc thì vẫn thoả mãn."
+ },
+ {
+  "ma_cau": "T109000000698",
+  "loai": "tu_luan",
+  "de": "Viết bất đẳng thức để mô tả tình huống sau: Bạn ném vào rổ ít nhất $5$ quả bóng mới vào được đội tuyển bóng rổ.",
+  "moc": "cụm từ \"ít nhất\" cho biết đại lượng không được nhỏ hơn mốc đã cho, còn đúng bằng mốc thì vẫn thoả mãn."
+ },
+ {
+  "ma_cau": "T109000000700",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức sau: $E=\\dfrac{x}{\\sqrt{2}}+\\dfrac{2}{\\sqrt{x}}-\\sqrt{x}-\\sqrt{2}$.",
+  "dap_an": "0",
+  "moc": "đặt $t=\\sqrt{x}$ rồi quy đồng để biểu thức thành một phân thức có tử phân tích được thành tích chứa một bình phương, từ đó xét dấu."
+ },
+ {
+  "ma_cau": "T109000000705",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a$, $b$, $c$ là các số thực dương thỏa mãn điều kiện $a+b+c=3$. Tìm giá trị nhỏ nhất của biểu thức $P=\\dfrac{a^3}{a^2+b^2}+\\dfrac{b^3}{b^2+c^2}+\\dfrac{c^3}{c^2+a^2}$.",
+  "dap_an": "1,5",
+  "moc": "tách mỗi phân thức thành một biến trừ đi một phân thức khác, rồi chặn phân thức bị trừ từ trên bằng $a^2+b^2\\ge2ab$ để các mẫu biến mất."
+ },
+ {
+  "ma_cau": "T109000000755",
+  "loai": "tu_luan",
+  "de": "Tìm $a$, $b$ để đường thẳng $y=ax+b$ đi qua hai điểm $A(-5;3)$ và $B\\left(\\dfrac{3}{2};-1\\right)$.",
+  "moc": "điểm nằm trên đường thẳng thì toạ độ của nó nghiệm đúng phương trình đường thẳng, nên mỗi điểm cho một phương trình bậc nhất hai ẩn $a$, $b$."
+ },
+ {
+  "ma_cau": "T109000000756",
+  "loai": "tu_luan",
+  "de": "Viết phương trình đường thẳng đi qua hai điểm $M(2;1)$ và $N(5;-1)$.",
+  "moc": "đường thẳng không song song với trục tung có dạng $y=ax+b$; mỗi điểm đã cho cho một phương trình theo $a$ và $b$."
+ },
+ {
+  "ma_cau": "T109000000757",
+  "loai": "tu_luan",
+  "de": "Tìm tọa độ giao điểm của đường thẳng $(d)$: $2x-3y=-5$ và đường thẳng $(d')$: $-3x+4y=2$.",
+  "moc": "giao điểm của hai đường thẳng nằm trên cả hai đường nên toạ độ của nó là nghiệm của hệ gồm hai phương trình của hai đường thẳng."
+ },
+ {
+  "ma_cau": "T109000000758",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $d_1: y=x-4$, $d_2: y=2x+3$ và $d_3: y=mx+m+1$. Tìm $m$ để ba đường thẳng trên đồng quy.",
+  "dap_an": "2",
+  "moc": "ba đường thẳng đồng quy khi cả ba cùng đi qua một điểm, mà $d_1$ và $d_2$ đã cắt nhau tại một điểm xác định nên chỉ cần $d_3$ đi qua điểm đó."
+ },
+ {
+  "ma_cau": "T109000000767",
+  "loai": "tu_luan",
+  "de": "Dung dịch oxi già chứa chất tan là hydrogen peroxide, có tác dụng làm sạch vết thương, làm sạch hốc tủy hay ống chân răng, vệ sinh loại bỏ ráy tai… Hỏi cần phải trộn bao nhiêu gam dung dịch hydrogen peroxide $30\\%$ với dung dịch hydrogen peroxide $1{,}5\\%$ để được $300\\ \\text{g}$ dung dịch hydrogen peroxide $15\\%$.",
+  "moc": "khi trộn hai dung dịch thì cả khối lượng dung dịch lẫn khối lượng chất tan đều được bảo toàn, mỗi đại lượng cho một phương trình."
+ },
+ {
+  "ma_cau": "T109000000774",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$ và $y$ thỏa mãn phương trình $x^2+xy-2y-x-5=0$.",
+  "moc": "đưa vế trái về dạng tích của hai nhân tử nguyên bằng một số nguyên cho trước, rồi xét các ước của số đó."
+ },
+ {
+  "ma_cau": "T109000000776",
+  "loai": "tra_loi_ngan",
+  "de": "Một người nông dân muốn rào một khu đất hình chữ nhật có chu vi $60\\ \\text{m}$ để xây dựng một vườn hoa. Với chiều rộng của khu đất là $x$ ($\\text{m}$), tìm $x$ để diện tích vườn hoa xây được lớn nhất.",
+  "dap_an": "15",
+  "moc": "biểu diễn diện tích theo $x$ rồi viết thành một số trừ đi một bình phương để thấy giá trị lớn nhất."
+ },
+ {
+  "ma_cau": "T109000000777",
+  "loai": "tu_luan",
+  "de": "Mảnh đất của nhà bác An có dạng hình tam giác vuông với hai cạnh góc vuông dài $60\\ \\text{m}$ và $40\\ \\text{m}$ (như hình vẽ bên). Bác An muốn làm một khu vườn có dạng hình chữ nhật để trồng hoa, sao cho một đỉnh của hình chữ nhật trùng với đỉnh góc vuông, hai cạnh nằm trên hai cạnh góc vuông của tam giác và đỉnh đối diện với đỉnh đó nằm trên cạnh huyền. Tìm kích thước của khu vườn hình chữ nhật để diện tích của nó đạt giá trị lớn nhất.",
+  "moc": "dùng tam giác đồng dạng để tìm mối quan hệ giữa hai cạnh của hình chữ nhật, đưa diện tích về một ẩn rồi hoàn thành bình phương.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T109000000784",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^2-x-20=0$.",
+  "moc": "phương trình bậc hai này chưa dùng được công thức nghiệm, nên phân tích vế trái thành nhân tử bằng cách tách hạng tử giữa rồi đưa về phương trình tích."
+ },
+ {
+  "ma_cau": "T109000000799",
+  "loai": "tra_loi_ngan",
+  "de": "Cho một số tự nhiên có hai chữ số. Biết rằng tổng của chữ số hàng chục và hai lần chữ số hàng đơn vị là $12$. Nếu thêm chữ số $0$ vào giữa hai chữ số của số đó thì ta được một số mới có ba chữ số lớn hơn số ban đầu $180$ đơn vị. Tìm số ban đầu.",
+  "dap_an": "25",
+  "moc": "viết số hai chữ số và số ba chữ số mới theo hai chữ số chưa biết, rồi dịch hai dữ kiện của đề thành hai phương trình."
+ },
+ {
+  "ma_cau": "T109000000804",
+  "loai": "tra_loi_ngan",
+  "de": "Nhân dịp Tết Trung Thu, một Câu lạc bộ Viên ngọc xanh trường THCS Giảng Võ 2 muốn kinh doanh đèn ông sao để gây quỹ thiện nguyện. Chi phí để hoàn thiện mỗi chiếc đèn ông sao là $7$ nghìn đồng. Với mức giá bán $25$ nghìn đồng cho mỗi chiếc đèn ông sao, câu lạc bộ bán được $200$ chiếc đèn. Cứ với mỗi nghìn đồng giảm giá, số lượng đèn bán ra tăng thêm $20$ chiếc. Hỏi Câu lạc bộ Viên ngọc xanh nên bán mỗi chiếc đèn ông sao với giá khuyến mãi là bao nhiêu để thu được tổng lợi nhuận lớn nhất?",
+  "dap_an": "21",
+  "moc": "tổng lợi nhuận là tích của lãi mỗi chiếc với số chiếc bán được, cả hai đều phụ thuộc số nghìn đồng giảm giá nên đưa về một biểu thức theo một ẩn rồi tìm giá trị lớn nhất bằng hoàn thành bình phương."
+ },
+ {
+  "ma_cau": "T109000000805",
+  "loai": "tu_luan",
+  "de": "Người ta muốn lợp ngói cho mái nhà dạng hình chóp tứ giác đều (như hình vẽ). Mặt trần nhà có dạng hình vuông $ABCD$ cạnh dài $8\\ \\text{m}$. Khoảng cách $SA=\\sqrt{41}\\ \\text{m}$. Số tiền mà người đó phải trả để mua ngói lợp phần mái hình chóp tứ giác trên là bao nhiêu? Biết giá mỗi viên ngói là $17\\,000$ (VNĐ) và cứ $10$ viên ngói lợp được $1\\ \\text{m}^2$.",
+  "moc": "phần mái gồm bốn mặt bên bằng nhau, mỗi mặt là một tam giác cân; cần chiều cao của một mặt bên, tìm bằng định lí Pythagore trong tam giác vuông.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T109000000807",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng bán $3$ loại trái cây: táo, cam và quýt. Mỗi ngày, số lượng hộp quả táo, hộp quả cam và hộp quả quýt nhập về được ký hiệu lần lượt là $x$, $y$, $z$ ($x$, $y$, $z$ là các số tự nhiên). Cửa hàng có các thông tin và điều kiện như sau:\n1) Chi phí nhập mỗi hộp quả táo là $100\\,000$ đồng, mỗi hộp quả cam là $200\\,000$ đồng và mỗi hộp quả quýt là $100\\,000$ đồng.\n2) Tổng chi phí nhập không được vượt quá $1\\,000\\,000$ đồng.\n3) Cửa hàng phải nhập đủ cả $3$ loại trái cây.\n4) Cửa hàng cần nhập ít nhất $3$ hộp quả táo và cam cộng lại.\nLợi nhuận (lãi) thu về từ việc bán mỗi loại trái cây là: $200\\,000$ đồng cho mỗi hộp quả táo, $300\\,000$ đồng cho mỗi hộp quả cam và $100\\,000$ đồng cho mỗi hộp quả quýt.\nGiả định rằng tất cả số trái cây nhập về đều được bán hết trong ngày, hãy chỉ ra phương án nhập hàng giúp người bán hàng có được lợi nhuận cao nhất.",
+  "moc": "viết lợi nhuận bằng \"gấp đôi tổng chi phí\" trừ đi phần còn lại, rồi chặn trên bằng điều kiện chi phí và số hộp tối thiểu của từng loại."
+ },
+ {
+  "ma_cau": "T109000000808",
+  "loai": "tu_luan",
+  "de": "Trong những ngày đầu tháng $9$ năm $2024$, cơn bão số $3$ (có tên quốc tế là Yagi) với cường độ rất mạnh, kèm theo mưa lũ rất lớn đã ảnh hưởng đến các tỉnh miền Bắc nước ta. Với truyền thống đoàn kết, \"tương thân, tương ái\", \"lá lành đùm lá rách\". Tập thể lớp $9A$ đã không tổ chức một buổi Trung thu vui vẻ mà thay vào đó là một buổi chia sẻ và quyên góp ủng hộ các bạn nhỏ trong cùng thành phố mà chịu hậu quả của bão lũ. Số tiền lớp $9A$ quyên góp được là $4\\,000\\,000$ đồng. Các bạn quyết định dành hết số tiền quyên góp được để mua cả vở và bút tặng cho các bạn nhỏ. Gọi $x$, $y$ lần lượt là số vở và số bút các bạn lớp $9A$ có thể mua được ($x>0$; $x\\in\\mathbb{Z}$; $y>0$; $y\\in\\mathbb{Z}$). Biết vở có giá là $15\\,000$ đồng/quyển, bút có giá là $8\\,000$ đồng/chiếc. Em hãy giúp các bạn lớp $9A$ tìm số vở và số bút các bạn có thể mua được thỏa mãn yêu cầu trên với tổng số tiền đúng bằng $4\\,000\\,000$ đồng.",
+  "moc": "đây là phương trình bậc nhất hai ẩn lấy nghiệm nguyên dương; dùng tính chia hết để thấy một ẩn phải là bội của một số cố định, từ đó biểu diễn mọi nghiệm bằng một tham số nguyên."
+ },
+ {
+  "ma_cau": "T109000000813",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc lập hệ phương trình: Tìm hai số tự nhiên biết rằng tổng của chúng bằng $1006$ và nếu lấy số lớn chia cho số nhỏ thì được thương là $2$ và số dư là $124$.",
+  "moc": "phép chia có dư được viết thành đẳng thức \"số bị chia $=$ số chia $\\cdot$ thương $+$ số dư\", và số dư luôn nhỏ hơn số chia."
+ },
+ {
+  "ma_cau": "T109000000815",
+  "loai": "tra_loi_ngan",
+  "de": "Cửa hàng nhà bác Dũng chuyên kinh doanh máy tính tại Hà Nội. Một loại máy tính có giá nhập vào mỗi chiếc là $18$ triệu đồng và bán ra với giá $22$ triệu đồng. Với giá bán như trên thì một năm số lượng máy tính bán được dự kiến là $500$ chiếc. Để tăng thêm lượng tiêu thụ dòng máy tính này, bác Dũng dự định giảm giá bán và ước lượng cứ giảm $200$ nghìn đồng một chiếc thì số lượng máy tính bán ra trong một năm sẽ tăng $50$ chiếc. Vậy bác Dũng phải bán với giá bao nhiêu để sau khi giảm giá lợi nhuận thu được sẽ cao nhất?",
+  "dap_an": "21",
+  "moc": "lợi nhuận cả năm là tích của lợi nhuận mỗi chiếc và số chiếc bán được, mà cả hai đều viết được theo giá bán mới, nên lợi nhuận là một biểu thức bậc hai của giá bán."
+ },
+ {
+  "ma_cau": "T109000000862",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}-1}$ và $B=\\dfrac{x-5}{x-1}-\\dfrac{2}{\\sqrt{x}+1}+\\dfrac{4}{\\sqrt{x}-1}$ với $x\\ge0$; $x\\ne1$.\na) Tính giá trị của biểu thức $A$ tại $x=25$.\nb) Chứng minh rằng $B=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-1}$.\nc) Đặt $P=\\dfrac{A}{B}$. Tìm giá trị $x$ là số nguyên tố lớn nhất để $P<\\dfrac{1}{2}$.",
+  "moc": "ở ý b, mẫu $x-1$ phân tích được thành $(\\sqrt{x}-1)(\\sqrt{x}+1)$ nên dùng làm mẫu chung; ở ý c, rút gọn $P$ rồi đưa bất phương trình về dạng một phân thức nhỏ hơn $0$."
+ },
+ {
+  "ma_cau": "T109000000863",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức sau: $A=\\sqrt[3]{-125}-\\sqrt[3]{8}-2\\sqrt[3]{64}$",
+  "dap_an": "-15",
+  "moc": "căn bậc ba của một số âm là số âm; mỗi số dưới dấu căn là lập phương của một số nguyên quen thuộc."
+ },
+ {
+  "ma_cau": "T109000000864",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức sau: $B=\\dfrac{2}{3}\\sqrt{9}-\\dfrac{5}{2}\\sqrt{\\dfrac{4}{25}}+\\sqrt{225}$",
+  "dap_an": "16",
+  "moc": "mỗi số dưới dấu căn đều là bình phương của một số hữu tỉ, nên khai căn xong chỉ còn phép tính với phân số và số nguyên."
+ },
+ {
+  "ma_cau": "T109000000865",
+  "loai": "tu_luan",
+  "de": "Với giá trị nào của $x$ thì căn thức $\\sqrt{3x-24}$ xác định?",
+  "moc": "căn bậc hai chỉ xác định khi biểu thức dưới dấu căn không âm."
+ },
+ {
+  "ma_cau": "T109000000866",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(3x-4)^2-(x+2)^2=0$",
+  "moc": "vế trái là hiệu của hai bình phương nên phân tích thành tích hai nhân tử, rồi cho từng nhân tử bằng $0$."
+ },
+ {
+  "ma_cau": "T109000000867",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{3x+2}{3}-\\dfrac{3x-1}{7}<2$",
+  "moc": "nhân hai vế với bội chung của các mẫu (số dương) để khử mẫu mà không đổi chiều bất đẳng thức."
+ },
+ {
+  "ma_cau": "T109000000868",
+  "loai": "tu_luan",
+  "de": "Hai tổ sản xuất cùng may một loại áo. Nếu tổ thứ nhất may trong $3$ ngày, tổ thứ hai may trong $5$ ngày thì cả hai tổ may được $1310$ chiếc áo. Biết rằng trong mỗi ngày tổ thứ nhất may được nhiều hơn tổ thứ hai $10$ chiếc áo. Hỏi mỗi tổ may trong một ngày được bao nhiêu chiếc áo?",
+  "moc": "gọi số áo may được trong một ngày của mỗi tổ làm hai ẩn; hai dữ kiện của đề cho hai phương trình bậc nhất, giải bằng phương pháp thế."
+ },
+ {
+  "ma_cau": "T109000000869",
+  "loai": "tra_loi_ngan",
+  "de": "Tính $x+y$ biết $\\left(x+\\sqrt{x^2+2026}\\right)\\left(y+\\sqrt{y^2+2026}\\right)=2026$.",
+  "dap_an": "0",
+  "moc": "nhân $x+\\sqrt{x^2+2026}$ với biểu thức liên hợp $\\sqrt{x^2+2026}-x$ được đúng $2026$; do đó điều kiện của đề cho biết một nhân tử bằng liên hợp của nhân tử kia."
+ },
+ {
+  "ma_cau": "T109000000870",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\sqrt{32}-3\\sqrt{8}+2\\sqrt{50}$",
+  "moc": "ba căn có số dưới dấu căn đều chứa thừa số chính phương nhân với $2$, nên đưa thừa số ra ngoài dấu căn rồi cộng trừ các số hạng cùng chứa $\\sqrt{2}$."
+ },
+ {
+  "ma_cau": "T109000000871",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $5-2\\sqrt{27}+\\sqrt{(\\sqrt{3}-2)^2}$",
+  "moc": "căn của một bình phương bằng giá trị tuyệt đối của biểu thức trong bình phương, nên phải xét dấu của $\\sqrt{3}-2$ trước khi bỏ dấu căn."
+ },
+ {
+  "ma_cau": "T109000000872",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\sqrt{9}-\\dfrac{2}{\\sqrt{2}-1}+\\dfrac{3}{\\sqrt{2}}$",
+  "moc": "hai phân số có căn ở mẫu nên trục căn thức ở mẫu bằng cách nhân tử và mẫu với biểu thức liên hợp, rồi gộp các số hạng cùng loại."
+ },
+ {
+  "ma_cau": "T109000000873",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\sqrt{x-2}+3\\sqrt{9x-18}=10$",
+  "dap_an": "3",
+  "moc": "$9x-18=9(x-2)$ nên hai căn cùng chứa $\\sqrt{x-2}$, đưa về phương trình bậc nhất đối với $\\sqrt{x-2}$."
+ },
+ {
+  "ma_cau": "T109000000874",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình: $\\begin{cases} 2x-3y=-5 \\\\ -x+2y=3 \\end{cases}$",
+  "moc": "hệ hai phương trình bậc nhất hai ẩn có thể giải bằng cách cộng đại số sau khi làm cho hệ số của $x$ đối nhau."
+ },
+ {
+  "ma_cau": "T109000000875",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{x-1}{3}+\\dfrac{3-x}{5}\\ge2$",
+  "moc": "quy đồng khử mẫu bằng cách nhân hai vế với số dương $15$ nên chiều bất phương trình không đổi, rồi giải như bất phương trình bậc nhất một ẩn."
+ },
+ {
+  "ma_cau": "T109000000876",
+  "loai": "tu_luan",
+  "de": "Bác Huy đầu tư $250$ triệu đồng cho hai khoản: gửi ngân hàng với lãi suất $5\\%$/năm và mua vàng. Sau một năm bác Huy tính được lãi vàng là $7\\%$/năm và tổng tiền lãi của cả hai khoản là $15$ triệu đồng. Vậy bác Huy đầu tư mỗi khoản là bao nhiêu tiền?",
+  "moc": "hai ẩn là số tiền gửi ngân hàng và số tiền mua vàng; có hai điều kiện (tổng vốn và tổng lãi) nên lập được hệ hai phương trình bậc nhất hai ẩn."
+ },
+ {
+  "ma_cau": "T109000000877",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x^2+x+2-2\\sqrt{x+1}=0$.",
+  "dap_an": "0",
+  "moc": "tách $x^2+x+2-2\\sqrt{x+1}$ thành tổng của $x^2$ và một bình phương $\\left(\\sqrt{x+1}-1\\right)^2$; tổng hai số không âm bằng $0$ khi cả hai bằng $0$."
+ },
+ {
+  "ma_cau": "T109000000896",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình: $\\begin{cases} 3x+y=7 \\\\ x-7y=-13 \\end{cases}$",
+  "moc": "hệ có hệ số của $x$ ở phương trình thứ hai là $1$ và hệ số của $y$ ở phương trình thứ nhất là $1$, nên dùng phép cộng đại số hoặc phép thế đều gọn."
+ },
+ {
+  "ma_cau": "T109000000897",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $3-2x-\\dfrac{6+9x}{3}>0$",
+  "moc": "rút gọn phân số $\\dfrac{6+9x}{3}$ bằng cách chia từng hạng tử cho $3$, rồi đưa về bất phương trình bậc nhất một ẩn; chia cho số âm thì đổi chiều."
+ },
+ {
+  "ma_cau": "T109000000980",
+  "loai": "tu_luan",
+  "de": "Hai đội cùng sửa một đoạn đường thì sau 18 ngày thì làm xong. Nếu lúc đầu, đội I làm trong 6 ngày rồi nghỉ, đội II làm trong 8 ngày thì cả hai đội làm được 40% đoạn đường. Tính thời gian mỗi đội làm một mình sửa xong đoạn đường đó.",
+  "moc": "coi cả đoạn đường là 1 công việc, gọi năng suất mỗi ngày của từng đội là hai ẩn rồi lập hệ phương trình bậc nhất hai ẩn."
+ },
+ {
+  "ma_cau": "T109000000998",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $\\sqrt{x-3}+\\sqrt{5-x}=x^2-8x+18$.",
+  "moc": "vế trái có giá trị lớn nhất là $2$ còn vế phải có giá trị nhỏ nhất là $2$, nên phương trình chỉ đúng khi cả hai vế cùng bằng $2$."
+ },
+ {
+  "ma_cau": "T109000000018",
+  "loai": "tu_luan",
+  "de": "Xác định toạ độ giao điểm của hai đường thẳng: $(d)\\colon x+y+1=0$ và $(d')\\colon x-2y+4=0$.",
+  "moc": "giao điểm của hai đường thẳng có toạ độ là nghiệm chung của hai phương trình, nên đưa bài toán về giải một hệ."
+ },
+ {
+  "ma_cau": "T109000000523",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{8-3x}{2}-x<5$.",
+  "moc": "nhân hai vế với số dương thì giữ nguyên chiều bất đẳng thức, còn chia hai vế cho số âm thì phải đổi chiều."
+ },
+ {
+  "ma_cau": "T109000000530",
+  "loai": "tra_loi_ngan",
+  "de": "Tính: $\\sqrt{98}-\\sqrt{32}+\\sqrt{2}(\\sqrt{8}-3)$",
+  "dap_an": "4",
+  "moc": "đưa các căn về cùng căn cơ sở $\\sqrt{2}$ bằng cách đưa thừa số ra ngoài dấu căn, rồi cộng trừ các số hạng chứa $\\sqrt{2}$."
+ },
+ {
+  "ma_cau": "T109000000229",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình sau: $\\begin{cases} \\dfrac{5}{|x|-2}-\\dfrac{4}{y-6}=6 \\\\ \\dfrac{-3}{|x|-2}+\\dfrac{8}{y-6}=-5 \\end{cases}$",
+  "moc": "hệ chưa phải bậc nhất theo $x$, $y$ nhưng là bậc nhất theo hai biểu thức $\\dfrac{1}{|x|-2}$ và $\\dfrac{1}{y-6}$, nên đặt hai biểu thức đó làm ẩn phụ."
+ },
+ {
+  "ma_cau": "T109000000528",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $3x-5-2x>25+4x$",
+  "moc": "thu gọn hai vế rồi chuyển các hạng tử chứa $x$ về một vế; khi chia cho số âm thì đổi chiều bất đẳng thức."
+ },
+ {
+  "ma_cau": "T109000000534",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị của biểu thức sau: $A=(8\\sqrt{3}-2\\sqrt{75}+\\sqrt{27}) \\cdot \\sqrt{3}$.",
+  "dap_an": "3",
+  "moc": "đưa các căn trong ngoặc về cùng một dạng $k\\sqrt{3}$ bằng cách đưa thừa số ra ngoài dấu căn, rồi cộng trừ các hệ số."
+ },
+ {
+  "ma_cau": "T109000000060",
+  "loai": "tu_luan",
+  "de": "Bạn Hoa dự định dùng hết số tiền $600$ nghìn đồng để mua một số chiếc áo đồng giá tặng các bạn có hoàn cảnh khó khăn. Khi đến cửa hàng, loại áo mà bạn Hoa dự định mua được giảm giá $30$ nghìn đồng/chiếc. Do vậy bạn Hoa đã mua số lượng áo gấp $1{,}25$ lần so với số lượng dự định. Tính giá tiền mỗi chiếc áo mà bạn Hoa đã mua.",
+  "moc": "số áo mua được bằng tổng tiền chia giá một chiếc; giá thực mua thấp hơn giá dự định $30$ nghìn đồng và số áo thực mua bằng $1{,}25$ lần số áo dự định."
+ },
+ {
+  "ma_cau": "T109000000027",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $3x^2-11x+6=0$.",
+  "moc": "vế trái là tam thức bậc hai, tách hạng tử bậc nhất thành hai hạng tử thích hợp thì nhóm được và phân tích vế trái thành tích."
+ },
+ {
+  "ma_cau": "T109000000514",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức $A=\\sqrt{20}+\\dfrac{1}{3}\\sqrt{45}-0{,}75\\sqrt{80}$.",
+  "dap_an": "0",
+  "moc": "đưa cả ba căn về cùng dạng bội của $\\sqrt{5}$ thì các số hạng cùng chứa $\\sqrt{5}$ cộng trừ với nhau được."
+ },
+ {
+  "ma_cau": "T109010302017",
+  "loai": "tra_loi_ngan",
+  "de": "Hai công nhân cùng sơn cửa cho một công trình trong 4 ngày thì xong việc. Nếu người thứ nhất làm một mình trong 9 ngày, sau đó có thêm người thứ hai đến làm tiếp trong 1 ngày nữa thì xong việc. Hỏi mỗi người nếu làm một mình thì mất bao lâu để xong việc.",
+  "dap_an": "12; 6",
+  "moc": "Gọi số ngày mà người thứ nhất và người thứ hai làm một mình xong công việc lần lượt là $x,y$ (ngày) ($x,y > 4$). Mỗi ngày người thợ thứ nhất làm được $\\dfrac{1}{x}$ công việc. Mỗi ngày người thợ thứ hai làm được $\\dfrac{1}{y}$ công việc. Hai người cùng làm thì"
+ },
+ {
+  "ma_cau": "T109000000508",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(x+1)(2x-3)=0$.",
+  "moc": "vế trái đã là một **tích** của hai thừa số còn vế phải bằng $0$, nên tích bằng $0$ khi có ít nhất một thừa số bằng $0$."
+ },
+ {
+  "ma_cau": "T109000000415",
+  "loai": "tu_luan",
+  "de": "Ban tổ chức Chương trình nghệ thuật quốc gia “80 năm hành trình Độc lập – Tự do – Hạnh phúc” thuê hai đội kỹ thuật (Đội I và Đội II) cùng lắp đặt hệ thống âm thanh và ánh sáng. Nếu cả hai đội cùng làm việc thì sau 6 giờ sẽ hoàn thành công việc. Thực tế, đội I làm trong 4 giờ rồi nghỉ thì đội II phải làm trong 12 giờ để hoàn thành công việc. Hỏi nếu mỗi đội làm một mình thì bao lâu xong việc?",
+  "moc": "coi cả công việc là $1$; mỗi đội trong một giờ làm được một phần công việc bằng nghịch đảo của số giờ làm một mình xong việc, nên đặt ẩn là phần việc làm trong một giờ để ra hệ bậc nhất."
+ },
+ {
+  "ma_cau": "T109000000645",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x(x-4)-3x+12=0$.",
+  "moc": "vế trái có thể đưa về một tích nhờ nhân tử chung giữa hai nhóm hạng tử, khi đó phương trình trở thành phương trình tích."
+ },
+ {
+  "ma_cau": "T109000000058",
+  "loai": "tu_luan",
+  "de": "Một xe máy đi từ $A$ đến $B$ trong thời gian dự định. Nếu đi với vận tốc $45\\ \\text{km/h}$ thì sẽ tới $B$ chậm mất nửa giờ. Nếu đi với vận tốc $60\\ \\text{km/h}$ thì sẽ đến $B$ sớm hơn $45$ phút. Tính quãng đường $AB$ và thời gian dự định.",
+  "moc": "quãng đường $AB$ không đổi nên viết nó theo hai cách (vận tốc nhân thời gian thực tế ở mỗi trường hợp) rồi cho bằng nhau."
+ },
+ {
+  "ma_cau": "T109000000303",
+  "loai": "tra_loi_ngan",
+  "de": "Một nhóm học sinh lập kế hoạch làm một số sản phẩm thủ công để bán nhằm gây quỹ ủng hộ đồng bào bị thiệt hại do hai cơn bão Bualoi và Matmo gây ra. Theo kế hoạch đó, mỗi ngày nhóm phải làm $15$ sản phẩm. Trên thực tế, mỗi ngày nhóm đã làm được $20$ sản phẩm nên không những nhóm đã hoàn thành kế hoạch trước thời hạn $1$ ngày và còn làm được thêm $5$ sản phẩm nữa. Hỏi theo kế hoạch nhóm học sinh đó phải làm bao nhiêu sản phẩm?",
+  "dap_an": "75",
+  "moc": "hai cách làm (kế hoạch và thực tế) cùng nói về một tổng số sản phẩm, chỉ khác nhau $5$ sản phẩm, nên lập phương trình bằng cách so sánh số sản phẩm thực tế làm được với số sản phẩm theo kế hoạch."
+ },
+ {
+  "ma_cau": "T109000000161",
+  "loai": "tu_luan",
+  "de": "Bạn Minh đã dùng 145 nghìn đồng để mua 5 quyển vở Campus với giá mỗi quyển là $x$ (nghìn đồng) và 3 chiếc bút bi Deli với giá mỗi chiếc bút là $y$ (nghìn đồng).\na) Hãy viết phương trình bậc nhất hai ẩn cho số tiền mà bạn Minh đã dùng để mua vở và bút.\nb) Cặp số $(x;y)=(20;15)$ có phải là nghiệm của phương trình ở câu a) không?",
+  "moc": "số tiền mua mỗi loại bằng số lượng nhân giá một cái; tổng hai khoản phải bằng $145$ nghìn đồng, đó chính là phương trình bậc nhất hai ẩn cần tìm."
+ },
+ {
+  "ma_cau": "T109000000653",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $(4y+14)^2=(7y+21)^2$.",
+  "moc": "hai vế là hai bình phương nên chuyển vế rồi dùng hằng đẳng thức hiệu hai bình phương để đưa về phương trình tích."
+ },
+ {
+  "ma_cau": "T109000000356",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập hệ phương trình:\nHai người cùng làm chung một công việc thì sau 18 giờ thì xong. Nếu một mình người thứ nhất làm trong 6 giờ, sau đó một mình người thứ hai làm trong 8 giờ thì cả hai người làm được $\\dfrac{2}{5}$ công việc. Hỏi nếu mỗi người làm một mình thì sau bao nhiêu giờ xong công việc?",
+  "moc": "gọi ẩn là phần công việc mỗi người làm được trong $1$ giờ (năng suất); khi đó cả hai phương trình đều là phương trình bậc nhất hai ẩn."
+ },
+ {
+  "ma_cau": "T109000000460",
+  "loai": "tra_loi_ngan",
+  "de": "Một tổ dự định mỗi ngày may $50$ cái áo. Khi thực hiện, do cải tiến kĩ thuật, mỗi ngày tổ may được $55$ chiếc áo. Vì vậy tổ đã may xong trước thời hạn $2$ ngày và còn dư ra $15$ chiếc áo. Tính số áo mà tổ phải may theo dự định.",
+  "dap_an": "1250",
+  "moc": "thời gian bằng số áo chia cho số áo may mỗi ngày; thời gian dự định hơn thời gian thực tế đúng $2$ ngày nên lập được phương trình bậc nhất (mẫu là các số $50$, $55$)."
+ },
+ {
+  "ma_cau": "T109000000094",
+  "loai": "tu_luan",
+  "de": "Theo kế hoạch hai tổ sản xuất được $800$ sản phẩm trong một thời gian nhất định. Do cải tiến kỹ thuật nên tổ 1 sản xuất vượt mức $15\\%$, tổ 2 vượt mức $20\\%$, vì vậy trong thời gian quy định họ đã hoàn thành vượt mức $145$ sản phẩm. Hỏi số sản phẩm được giao của mỗi tổ theo kế hoạch?",
+  "moc": "chọn hai ẩn là số sản phẩm theo kế hoạch của hai tổ, rồi lập một phương trình cho tổng kế hoạch và một phương trình cho tổng phần vượt mức."
+ },
+ {
+  "ma_cau": "T109000000649",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $5x^2-8x=0$.",
+  "moc": "vế trái là tổng hai hạng tử cùng chứa biến $x$, nên đặt nhân tử chung để đưa về phương trình tích."
+ },
+ {
+  "ma_cau": "T109000000017",
+  "loai": "tu_luan",
+  "de": "Xác định toạ độ giao điểm của hai đường thẳng: $(d)\\colon y=x-2$ và $(d')\\colon y=2x+1$.",
+  "moc": "giao điểm là điểm thuộc cả hai đường thẳng, nên toạ độ của nó nghiệm đúng đồng thời cả hai phương trình, tức là nghiệm của một hệ."
+ },
+ {
+  "ma_cau": "T109000000520",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(-x+5)(x-7)=0$.",
+  "moc": "vế trái đã là tích của hai biểu thức và vế phải bằng $0$; một tích bằng $0$ khi có ít nhất một thừa số bằng $0$."
+ },
+ {
+  "ma_cau": "T109010306001",
+  "loai": "tra_loi_ngan",
+  "de": "Trong một xưởng có hai chiếc máy sản xuất cốc giấy. Mỗi giờ máy thứ nhất làm được nhiều hơn máy thứ hai 100 chiếc cốc giấy. Nếu máy thứ nhất làm trong 3 giờ và máy thứ hai làm trong 4 giờ thì cả hai máy làm được 1700 chiếc cốc giấy. Hỏi mỗi giờ mỗi máy làm được bao nhiêu chiếc cốc giấy?",
+  "dap_an": "300; 200",
+  "moc": "Gọi số cốc giấy mà máy thứ nhất và máy thứ hai làm được trong 1 giờ lần lượt là $x,y$ (cốc) ($x,y>0$). Vì mỗi giờ máy thứ nhất làm được nhiều hơn máy thứ hai 100 chiếc cốc giấy nên ta có PT: $x-y=100$ (1) Máy thứ nhất làm trong 3 giờ thì được số cốc giấy là: $"
+ },
+ {
+  "ma_cau": "T109000000031",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^4+2x^3+5x^2+4x-12=0$.",
+  "moc": "tách $5x^2$ thành $x^2+4x^2$ để ba hạng tử đầu tạo thành bình phương của $x^2+x$, khi đó vế trái viết được theo biểu thức $x^2+x$."
+ },
+ {
+  "ma_cau": "T109000000168",
+  "loai": "tu_luan",
+  "de": "Bạn An đã dùng 180 nghìn đồng để mua 4 quyển sách với giá mỗi quyển là $x$ (nghìn đồng) và 6 chiếc bút chì với giá mỗi chiếc bút là $y$ (nghìn đồng).\na) Hãy viết phương trình bậc nhất hai ẩn cho số tiền mà bạn An đã dùng để mua sách và bút.\nb) Cặp số $(x;y)=(30;5)$ có phải là nghiệm của phương trình ở câu a) không?",
+  "moc": "số tiền mua mỗi loại bằng số lượng nhân giá một đơn vị; tổng hai khoản bằng $180$ nghìn đồng, và kiểm tra nghiệm là thay cặp số vào phương trình."
+ },
+ {
+  "ma_cau": "T109000000510",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-3}{2}-\\dfrac{2x-1}{3}>\\dfrac{x}{4}$.",
+  "moc": "khử mẫu bằng cách nhân hai vế với **số dương** (mẫu chung), nhờ vậy chiều của bất phương trình giữ nguyên."
+ },
+ {
+  "ma_cau": "T109000000155",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chu vi bằng $92$ m. Nếu giảm chiều dài đi $5$ m và tăng chiều rộng lên $4$ m thì diện tích mảnh vườn tăng lên $20$ $m^2$. Tìm chiều dài và chiều rộng ban đầu của mảnh vườn.",
+  "moc": "chu vi cho biết tổng chiều dài và chiều rộng, còn điều kiện về diện tích cho phương trình thứ hai; hai phương trình bậc nhất hai ẩn này lập thành một hệ."
+ },
+ {
+  "ma_cau": "T109000000156",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội sản xuất dự định mỗi ngày làm $48$ sản phẩm. Khi thực hiện, mỗi ngày đội làm được $60$ sản phẩm. Vì vậy không những hoàn thành xong trước kế hoạch $2$ ngày mà còn làm thêm được $24$ sản phẩm. Tính số sản phẩm mà đội phải làm theo kế hoạch?",
+  "dap_an": "576",
+  "moc": "thời gian làm việc bằng số sản phẩm chia cho số sản phẩm làm mỗi ngày, và thời gian theo kế hoạch lớn hơn thời gian thực tế đúng $2$ ngày."
+ },
+ {
+  "ma_cau": "T109010301011",
+  "loai": "tra_loi_ngan",
+  "de": "Hai tổ sản xuất được giao kế hoạch làm 500 bộ quần áo trong một thời gian nhất định. Do số lượng đơn hàng nhiều nên khi thực hiện, tổ I đã tăng năng suất thêm 15%, tổ ll tăng thêm 25% so với dự định. Vì vậy trong thời gian quy định, họ đã vượt chỉ tiêu 95 bộ quần áo. Tính số bộ quần áo mỗi tổ phải làm theo kế hoạch ban đầu.",
+  "dap_an": "300; 200",
+  "moc": "Gọi số quần áo mà Tổ 1 và Tổ 2 được giao lần lượt là $x, y$ (bộ) ($x, y \\in \\mathbb{N^*}$). Hai tổ được giao sản xuất 500 bộ quần áo nên ta có PT: $x + y = 500$ (1) Số áo Tổ 1 sản xuất được thêm: $15\\%x = 0,15x$ (bộ). Số áo Tổ 2 sản xuất được thêm: $25\\%y = 0,"
+ },
+ {
+  "ma_cau": "T109000000652",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $3x^2-3x=(x-1)(x+3)$.",
+  "moc": "chuyển mọi hạng tử về một vế rồi tìm nhân tử chung $x-1$ xuất hiện ở cả hai nhóm, để đưa về phương trình tích."
+ },
+ {
+  "ma_cau": "T109000000273",
+  "loai": "tu_luan",
+  "de": "Hai tổ sản xuất được giao kế hoạch làm $500$ bộ quần áo trong một thời gian nhất định. Do số lượng đơn hàng nhiều nên khi thực hiện, tổ I đã tăng năng suất thêm $15\\%$, tổ II tăng thêm $25\\%$ so với dự định. Vì vậy trong thời gian quy định, họ đã vượt chỉ tiêu $95$ bộ quần áo. Tính số bộ quần áo mỗi tổ phải làm theo kế hoạch ban đầu.",
+  "moc": "thời gian không đổi nên số bộ làm được tỉ lệ với năng suất; tổng kế hoạch là $500$ bộ, tổng thực hiện là $500+95$ bộ."
+ },
+ {
+  "ma_cau": "T109000000053",
+  "loai": "tu_luan",
+  "de": "Bác An có một mảnh đất hình chữ nhật với chiều dài $14\\ \\text{m}$ và chiều rộng $12\\ \\text{m}$. Bác dự định xây nhà trên mảnh đất đó và dành một phần diện tích để làm sân vườn như hình vẽ. Biết diện tích đất làm nhà là $100\\ \\text{m}^2$. Hỏi $x$ bằng bao nhiêu mét?",
+  "moc": "phần đất làm nhà là hình chữ nhật có chiều rộng bằng cả chiều rộng mảnh đất, còn chiều dài bằng chiều dài mảnh đất bớt đi bề ngang $x$ của sân vườn.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T109010302001",
+  "loai": "tra_loi_ngan",
+  "de": "Hai đội xe chở cát để san lấp một khu đất. Nếu hai đội cùng làm thì sau 8 ngày xong công việc.\nĐội thứ nhất làm 6 ngày thì bị điều đi làm việc khác sau đó đội thứ hai làm tiếp trong 9 ngày thì xong công việc. Hỏi mỗi đội làm một mình bao lâu xong công việc?",
+  "dap_an": "24; 12",
+  "moc": "Gọi số ngày mà đội thứ nhất và đội thứ hai làm một mình xong công việc lần lượt là $x,y$ (ngày) $(x,y > 8)$. Mỗi ngày đội thứ nhất làm được: $\\dfrac{1}{x}$ (công việc). Mỗi ngày đội thứ hai làm được: $\\dfrac{1}{y}$ (công việc). Mỗi ngày cả hai đội làm được: $\\"
+ },
+ {
+  "ma_cau": "T109000000097",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có chu vi bằng $80\\ \\text{m}$. Nếu giảm chiều rộng $3\\ \\text{m}$ và tăng chiều dài $8\\ \\text{m}$ thì diện tích tăng thêm $32\\ \\text{m}^2$. Tính chiều dài và chiều rộng mảnh đất ban đầu.",
+  "moc": "chu vi cho phương trình thứ nhất, còn diện tích mới trừ diện tích cũ bằng phần tăng thêm cho phương trình thứ hai; hạng tử $xy$ ở hai vế triệt tiêu nên phương trình thứ hai là bậc nhất."
+ },
+ {
+  "ma_cau": "T109000000250",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một ô tô đi từ A đến B với vận tốc và thời gian quy định. Nếu tăng vận tốc lên 10 km/giờ thì đến B sớm hơn quy định 2 giờ. Nếu giảm vận tốc 10 km/giờ thì đến B chậm hơn quy định 3 giờ. Tính quãng đường AB.",
+  "dap_an": "600",
+  "moc": "quãng đường không đổi, bằng vận tốc nhân thời gian; hai tình huống \"tăng\" và \"giảm\" vận tốc cho hai phương trình cùng bằng quãng đường quy định."
+ },
+ {
+  "ma_cau": "T109010302006",
+  "loai": "tra_loi_ngan",
+  "de": "Hai vòi nước cùng chảy vào một bể không có nước thì sau 4 giờ đầy bể. Nếu mở vòi 1 chảy một mình trong 15 phút rồi khóa lại, mở tiếp vòi 2 chảy trong 45 phút thì cả hai vòi chảy được $\\dfrac{1}{6}$ bể. Tính thời gian mỗi vòi chảy một mình đầy bể.",
+  "dap_an": "24; 4,8",
+  "moc": "Đổi 15 phút = $\\dfrac{1}{4}$ giờ, 45 phút = $\\dfrac{3}{4}$ giờ. Gọi thời gian mà vòi thứ nhất và vòi thứ hai chảy một mình đầy bể lần lượt là $x, y$ (giờ) ($x,y > 4$). Mỗi giờ vòi thứ nhất chảy được $\\dfrac{1}{x}$ (bể). Mỗi giờ vòi thứ hai chảy được $\\dfrac{1}"
+ },
+ {
+  "ma_cau": "T109000000246",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình.\nMột xe máy đi từ tỉnh A đến tỉnh B trong một thời gian dự định. Nếu tăng vận tốc thêm 14 km/h thì đến sớm 2 giờ. Nếu giảm vận tốc đi 4 km/h thì đến muộn 1 giờ. Tính vận tốc và thời gian dự định của xe máy?",
+  "moc": "quãng đường AB không đổi, nên tích (vận tốc) $\\cdot$ (thời gian) ở dự định và ở hai trường hợp thay đổi đều bằng nhau; chọn hai ẩn rồi lập hệ."
+ },
+ {
+  "ma_cau": "T109000000435",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập hệ phương trình:\nMột ô tô dự định đi từ $A$ đến $B$ trong khoảng thời gian nhất định. Nếu ô tô chạy nhanh 10 km mỗi giờ thì đến nơi sớm hơn dự định là 3 giờ. Nếu ô tô chạy chậm lại 10 km mỗi giờ thì đến nơi chậm hơn so với dự định là 5 giờ. Tính độ dài quãng đường $AB$.",
+  "dap_an": "600",
+  "moc": "quãng đường $AB$ không đổi, nên viết nó bằng ba cách (vận tốc nhân thời gian của dự định, của trường hợp nhanh, của trường hợp chậm) rồi cho bằng nhau."
+ },
+ {
+  "ma_cau": "T109000000002",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình: $\\begin{cases} 0{,}3x+0{,}5y=3 \\\\ 1{,}5x-2y=1{,}5 \\end{cases}$.",
+  "moc": "hệ số thập phân làm phép tính dễ sai, nên nhân từng phương trình với một số thích hợp để đưa về hệ số nguyên rồi mới khử ẩn."
+ }
+]

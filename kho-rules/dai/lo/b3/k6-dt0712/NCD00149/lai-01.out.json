@@ -1,0 +1,6 @@
+[
+ {"ma_cau": "T1060000002758", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: Tìm ƯCLN của hai biểu thức chứa n (mục D)"},
+ {"ma_cau": "T1060000002759", "dang_bai_id": "NDB00399", "chac": "vua", "ly_do": "(c) C#16 chưa chốt; đẳng thức ƯCLN hai ẩn, nhân hai lần theo C#16"},
+ {"ma_cau": "T1060000002761", "dang_bai_id": "NDB00389", "chac": "vua", "ly_do": "(c) C#15 chưa chốt; chứng minh nguyên tố cùng nhau nhân 1 biểu thức rồi BCNN"},
+ {"ma_cau": "T106000000471", "dang_bai_id": "NDB00376", "chac": "vua", "ly_do": "Liệt kê số nguyên tố <6 nhưng trọng tâm là cách viết tập hợp, có thể thuộc chủ đề tập hợp"}
+]

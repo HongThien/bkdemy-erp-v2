@@ -1,0 +1,146 @@
+[
+ {
+  "ma_cau": "T109000000876",
+  "dang_bai_id": "NDB00717",
+  "chac": "cao",
+  "ly_do": "hai khoản gửi ngân hàng 5% và vàng 7%, tổng lãi"
+ },
+ {
+  "ma_cau": "T109000000896",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ nguyên, giải thế"
+ },
+ {
+  "ma_cau": "T109000000980",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "chung 18 ngày; I 6 ngày rồi nghỉ, II 8 ngày"
+ },
+ {
+  "ma_cau": "T109000000018",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) giao điểm hai đường thẳng, C#2 chưa chốt"
+ },
+ {
+  "ma_cau": "T109000000229",
+  "dang_bai_id": "NDB00706",
+  "chac": "cao",
+  "ly_do": "mẫu chứa |x|, ẩn phụ, nhãn người 00705 Khác"
+ },
+ {
+  "ma_cau": "T109010302017",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "A làm một mình 9 ngày rồi B đến làm cùng"
+ },
+ {
+  "ma_cau": "T109000000415",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "chung 6 giờ; đội I 4 giờ nghỉ, đội II 12 giờ"
+ },
+ {
+  "ma_cau": "T109000000058",
+  "dang_bai_id": "NDB00710",
+  "chac": "cao",
+  "ly_do": "hai vận tốc, sớm/muộn, vận tốc + thời gian dự định"
+ },
+ {
+  "ma_cau": "T109000000161",
+  "dang_bai_id": "NDB00701",
+  "chac": "cao",
+  "ly_do": "viết phương trình tiền vở bút, kiểm tra cặp số"
+ },
+ {
+  "ma_cau": "T109000000356",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "chung 18 giờ; I 6 giờ + II 8 giờ được 2/5"
+ },
+ {
+  "ma_cau": "T109000000094",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "vượt mức 15%, 20% so kế hoạch"
+ },
+ {
+  "ma_cau": "T109000000017",
+  "dang_bai_id": "NDB00703",
+  "chac": "vua",
+  "ly_do": "(c) giao điểm hai đường thẳng, C#2 chưa chốt"
+ },
+ {
+  "ma_cau": "T109010306001",
+  "dang_bai_id": "NDB01338",
+  "chac": "vua",
+  "ly_do": "sản phẩm/giờ hơn kém 100; nhãn người từng gán 00716 (C#9)"
+ },
+ {
+  "ma_cau": "T109000000168",
+  "dang_bai_id": "NDB00701",
+  "chac": "cao",
+  "ly_do": "viết phương trình tiền sách bút, kiểm tra cặp số"
+ },
+ {
+  "ma_cau": "T109000000155",
+  "dang_bai_id": "NDB00736",
+  "chac": "cao",
+  "ly_do": "chu vi 92 + một lần đổi kích thước, diện tích tăng"
+ },
+ {
+  "ma_cau": "T109010301011",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "tăng 15%, 25% so kế hoạch, tổng kế hoạch"
+ },
+ {
+  "ma_cau": "T109000000273",
+  "dang_bai_id": "NDB00715",
+  "chac": "cao",
+  "ly_do": "tăng 15%, 25% so kế hoạch, tổng kế hoạch"
+ },
+ {
+  "ma_cau": "T109010302001",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "chung 8 ngày; đội 1 6 ngày rồi đội 2 làm tiếp 9 ngày"
+ },
+ {
+  "ma_cau": "T109000000097",
+  "dang_bai_id": "NDB00736",
+  "chac": "cao",
+  "ly_do": "chu vi 80 + một lần đổi kích thước, diện tích"
+ },
+ {
+  "ma_cau": "T109000000250",
+  "dang_bai_id": "NDB00710",
+  "chac": "cao",
+  "ly_do": "vận tốc ±10, sớm/muộn, vận tốc + thời gian"
+ },
+ {
+  "ma_cau": "T109010302006",
+  "dang_bai_id": "NDB00713",
+  "chac": "cao",
+  "ly_do": "chung 4 giờ; vòi 1 15 phút + vòi 2 45 phút"
+ },
+ {
+  "ma_cau": "T109000000246",
+  "dang_bai_id": "NDB00710",
+  "chac": "cao",
+  "ly_do": "vận tốc +14/-4, sớm/muộn hai kịch bản"
+ },
+ {
+  "ma_cau": "T109000000435",
+  "dang_bai_id": "NDB00710",
+  "chac": "cao",
+  "ly_do": "vận tốc ±10, sớm/muộn hai kịch bản"
+ },
+ {
+  "ma_cau": "T109000000002",
+  "dang_bai_id": "NDB00703",
+  "chac": "cao",
+  "ly_do": "hệ thập phân, giải cộng"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {"ma_cau": "T1070000003612", "dang_bai_id": "NDB03725", "chac": "cao", "ly_do": "Tìm x, hai vế đều là tỉ số, nhân chéo; đúng ví dụ Nhận."},
+ {"ma_cau": "T1070000002622", "dang_bai_id": "NDB03741", "chac": "cao", "ly_do": "Lời văn góc tam giác tỉ lệ với 5;6;7, lập thương bằng nhau, cần tìm giá trị."},
+ {"ma_cau": "T1070000002485", "dang_bai_id": "NDB03744", "chac": "cao", "ly_do": "b²=ac, c²=bd thành dãy nối đuôi a/b=b/c=c/d rồi chứng minh."},
+ {"ma_cau": "T1070000002482", "dang_bai_id": "NDB03743", "chac": "vua", "ly_do": "(c) C#9 chưa chốt: đặt k chứng minh đẳng thức bậc cao; dạng thứ hai NDB03745."},
+ {"ma_cau": "T1070000002553", "dang_bai_id": "NDB03741", "chac": "cao", "ly_do": "Chia 84 bút tỉ lệ thuận 1;2;4, lập thương bằng nhau tìm giá trị."},
+ {"ma_cau": "T1070000002548", "dang_bai_id": "NDB03732", "chac": "cao", "ly_do": "Bảng giá trị, hỏi có tỉ lệ thuận không (xét y/x)."},
+ {"ma_cau": "T1070000002615", "dang_bai_id": "NDB03742", "chac": "cao", "ly_do": "Cùng khối lượng việc, thời gian và năng suất tỉ lệ nghịch; lời văn tìm giá trị."},
+ {"ma_cau": "T1070000002597", "dang_bai_id": "NDB03741", "chac": "cao", "ly_do": "Chia 1 tấn gạo tỉ lệ thuận 2;3;5, lập thương bằng nhau cùng tổng."},
+ {"ma_cau": "T1070000002504", "dang_bai_id": "NDB03747", "chac": "vua", "ly_do": "(c) C#10 chưa chốt: dãy đối xứng 4 ẩn; dạng sau 03749 có thể kéo về."},
+ {"ma_cau": "T1070000002516", "dang_bai_id": "NDB03748", "chac": "vua", "ly_do": "(c) C#10 chưa chốt: tử là hiệu tích chéo, tổng tử =0; dạng sau 03749."},
+ {"ma_cau": "T1070000002487", "dang_bai_id": "NDB03744", "chac": "cao", "ly_do": "Dãy vòng kín a/b=b/c=c/d=d/a, tổng tử/tổng mẫu =1 rồi tính biểu thức."},
+ {"ma_cau": "T1070000002568", "dang_bai_id": "NDB03741", "chac": "cao", "ly_do": "Lời văn góc tam giác tỉ lệ với 2;3;4, lập thương bằng nhau, cần tìm giá trị."},
+ {"ma_cau": "T1070000002521", "dang_bai_id": "NDB03749", "chac": "cao", "ly_do": "Tử là tích ab/(a+b), phải lấy nghịch đảo trước; đúng ví dụ Nhận."},
+ {"ma_cau": "T1070000002494", "dang_bai_id": "NDB03746", "chac": "vua", "ly_do": "(c) C#9 chưa chốt: mỗi tỉ số ≥2 chữ nhưng lời giải nhân chéo; dạng thứ hai NDB03745."}
+]

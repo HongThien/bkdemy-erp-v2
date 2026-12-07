@@ -1,0 +1,5 @@
+[
+ {"ma_cau": "T106000000695", "dang_bai_id": "NDB04054", "chac": "cao", "ly_do": "Rút gọn phân số tử là tổng lũy thừa, đưa về cơ số 3, đặt chung rồi rút gọn."},
+ {"ma_cau": "T106000000696", "dang_bai_id": "NDB04054", "chac": "cao", "ly_do": "Rút gọn phân số chứa lũy thừa cơ số 3, tử là tổng phải đặt chung."},
+ {"ma_cau": "T106000000697", "dang_bai_id": "NDB04054", "chac": "cao", "ly_do": "Rút gọn phân số chứa lũy thừa cơ số 2, tử là tổng phải đặt chung."}
+]

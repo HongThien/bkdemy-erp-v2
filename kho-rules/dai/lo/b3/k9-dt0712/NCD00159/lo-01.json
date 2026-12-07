@@ -1,0 +1,520 @@
+[
+ {
+  "ma_cau": "T109000000052",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $5x-4=3m+2$ $(1)$, trong đó $x$ là ẩn số, $m$ là một số cho trước. Tìm giá trị của $m$ để phương trình $(1)$ có nghiệm dương.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** coi $m$ như một số cho trước, giải phương trình bậc nhất theo $x$ rồi đòi nghiệm vừa tìm lớn hơn $0$ để có bất phương trình theo $m$.\n\n**Bước 1.** Giải phương trình $(1)$ theo ẩn $x$: chuyển số hạng tự do sang vế phải rồi chia hai vế cho hệ số của $x$, được nghiệm viết theo $m$.\n\n**Bước 2.** Nghiệm dương nghĩa là biểu thức nghiệm vừa tìm phải lớn hơn $0$, từ đó lập bất phương trình ẩn $m$.\n\n**Bước 3.** Giải bất phương trình theo $m$ (mẫu số dương nên nhân hai vế không đổi chiều) rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$5x-4=3m+2$\n\nChuyển vế, ta được $5x=3m+2+4$.\n\n$5x=3m+6$\n\nChia hai vế cho $5$, ta được $x=\\dfrac{3m+6}{5}$.\n\nPhương trình $(1)$ có nghiệm dương khi $\\dfrac{3m+6}{5}>0$.\n\nNhân hai vế với $5>0$, ta được $3m+6>0$.\n\n$3m>-6$\n\nChia hai vế cho $3>0$, ta được $m>-2$.\n\nVậy phương trình $(1)$ có nghiệm dương khi $m>-2$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027"
+ },
+ {
+  "ma_cau": "T109000000059",
+  "loai": "tra_loi_ngan",
+  "de": "Một xí nghiệp dự định chia đều 12 600 000 đồng để thưởng cho các công nhân tham gia hội thao nhân ngày thành lập xí nghiệp. Khi đến ngày hội thao chỉ có $80\\%$ số công nhân tham gia, vì thế mỗi người tham gia hội thao được nhận thêm 105 000 đồng. Tính số công nhân dự định tham gia lúc đầu.",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng tiền thưởng không đổi nên tiền mỗi người bằng tổng tiền chia cho số người; mức thưởng thực tế lớn hơn mức dự định vì số người giảm.\n\n**Bước 1.** Gọi số công nhân dự định là ẩn (số nguyên dương) rồi tính số công nhân thực tế bằng $80\\%$ của ẩn.\n\n**Bước 2.** Đổi tiền sang đơn vị nghìn đồng cho số nhỏ gọn, rồi biểu diễn tiền mỗi người nhận theo dự định và theo thực tế (cùng chia một tổng tiền).\n\n**Bước 3.** Mỗi người thực tế nhận hơn dự định một khoản đã cho nên lập được phương trình chứa ẩn ở mẫu; thu gọn hiệu hai phân số cùng mẫu.\n\n**Bước 4.** Giải phương trình, kiểm tra ẩn thoả điều kiện (cả số công nhân thực tế cũng phải nguyên) rồi trả lời.\n\n**Phần 2. Trình bày**\n\nĐổi 12 600 000 đồng $=12600$ nghìn đồng; 105 000 đồng $=105$ nghìn đồng.\n\nGọi số công nhân dự định tham gia lúc đầu là $x$ (người), $x$ là số nguyên dương.\n\nSố công nhân thực tế tham gia là $80\\%\\cdot x=\\dfrac{4x}{5}$ (người).\n\nSố tiền mỗi người dự định nhận là $\\dfrac{12600}{x}$ (nghìn đồng).\n\nSố tiền mỗi người thực tế nhận là $12600:\\dfrac{4x}{5}=\\dfrac{12600\\cdot5}{4x}=\\dfrac{15750}{x}$ (nghìn đồng).\n\nTheo đề bài ta có phương trình $\\dfrac{15750}{x}-\\dfrac{12600}{x}=105$.\n\nSuy ra $\\dfrac{3150}{x}=105$.\n\nSuy ra $x=3150:105$.\n\nSuy ra $x=30$ (thoả mãn: là số nguyên dương và $80\\%$ của $30$ là $24$ người).\n\nVậy số công nhân dự định tham gia lúc đầu là $30$ người.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027"
+ },
+ {
+  "ma_cau": "T1090000001064",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $x(x-6)+2(x-6)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử ở vế trái cùng chứa thừa số $x-6$, nên đặt thừa số chung đó ra ngoài là đưa được về phương trình tích.\n\n**Bước 1.** Nhìn vế trái, nhận ra hai hạng tử $x(x-6)$ và $2(x-6)$ có chung nhân tử $x-6$, nên không cần nhân phá ngoặc.\n\n**Bước 2.** Đặt nhân tử chung $x-6$ ra ngoài ngoặc để vế trái trở thành tích của hai biểu thức bậc nhất, vế phải vẫn bằng $0$.\n\n**Bước 3.** Một tích bằng $0$ khi ít nhất một thừa số bằng $0$, nên giải riêng từng phương trình bậc nhất rồi nêu cả hai nghiệm.\n\n**Chú ý:** không chia hai vế cho $x-6$ vì như vậy sẽ làm mất một nghiệm.\n\n**Phần 2. Trình bày**\n\n$x(x-6)+2(x-6)=0$\n\n$(x-6)(x+2)=0$\n\nSuy ra $x-6=0$ hoặc $x+2=0$.\n\nVới $x-6=0$ suy ra $x=6$.\n\nVới $x+2=0$ suy ra $x=-2$.\n\nVậy phương trình đã cho có hai nghiệm là $x=6$ và $x=-2$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — Phòng Văn hóa – Xã hội phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001065",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{2}{x+1}=\\dfrac{3x-11}{(x+1)(x-2)}$.",
+  "dap_an": "7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là phương trình chứa ẩn ở mẫu, phải nêu điều kiện xác định trước và đối chiếu nghiệm với điều kiện đó ở cuối.\n\n**Bước 1.** Tìm các giá trị của $x$ làm một mẫu bằng $0$ để nêu điều kiện xác định của phương trình.\n\n**Bước 2.** Quy đồng vế trái về mẫu chung $(x+1)(x-2)$, khi đó hai vế có cùng mẫu nên có thể khử mẫu.\n\n**Bước 3.** Khử mẫu, được phương trình bậc nhất một ẩn, rồi chuyển vế để tìm $x$.\n\n**Bước 4.** Đối chiếu giá trị tìm được với điều kiện xác định để quyết định nhận hay loại.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne-1$ và $x\\ne2$.\n\nQuy đồng vế trái, ta có:\n\n$\\dfrac{2(x-2)}{(x+1)(x-2)}=\\dfrac{3x-11}{(x+1)(x-2)}$\n\nKhử mẫu, ta được:\n\n$2(x-2)=3x-11$\n\n$2x-4=3x-11$\n\n$2x-3x=-11+4$\n\n$-x=-7$\n\n$x=7$\n\nGiá trị $x=7$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm là $x=7$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — Phòng Văn hóa – Xã hội phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001067",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình sau: $\\dfrac{x-2}{5}+3\\le\\dfrac{x}{10}-\\dfrac{2x-1}{2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế với mẫu chung dương là $10$ để khử mẫu, chiều của bất đẳng thức giữ nguyên.\n\n**Bước 1.** Tìm mẫu chung của các phân số ($5$, $10$, $2$) rồi nhân hai vế với số dương đó, nhớ nhân cả số hạng $3$ không có mẫu.\n\n**Bước 2.** Bỏ ngoặc, chú ý dấu trừ đứng trước phân số cuối nên khi nhân xong phải đổi dấu cả hai hạng tử trong ngoặc.\n\n**Bước 3.** Chuyển các hạng tử chứa $x$ sang một vế, số hạng tự do sang vế kia rồi thu gọn.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ (một số dương nên không đổi chiều) và kết luận nghiệm bằng lời.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x-2}{5}+3\\le\\dfrac{x}{10}-\\dfrac{2x-1}{2}$\n\nNhân hai vế với $10>0$, ta được:\n\n$2(x-2)+30\\le x-5(2x-1)$\n\n$2x-4+30\\le x-10x+5$\n\n$2x+26\\le-9x+5$\n\n$2x+9x\\le5-26$ (chuyển vế)\n\n$11x\\le-21$\n\nChia hai vế cho $11>0$, ta được:\n\n$x\\le-\\dfrac{21}{11}$\n\nVậy nghiệm của bất phương trình là $x\\le-\\dfrac{21}{11}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — Phòng Văn hóa – Xã hội phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001069",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $9x^2-1=(3x+1)(3x-5)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái $9x^2-1$ là hiệu hai bình phương nên phân tích được, và sẽ xuất hiện nhân tử chung $(3x+1)$ với vế phải.\n\n**Bước 1.** Nhận ra $9x^2=(3x)^2$ để viết vế trái thành tích bằng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 2.** Chuyển cả vế phải sang vế trái để vế phải bằng $0$, vì phương trình tích chỉ giải được khi một vế là $0$.\n\n**Bước 3.** Đặt nhân tử chung $(3x+1)$ ra ngoài, thu gọn biểu thức trong ngoặc vuông.\n\n**Bước 4.** Cho từng nhân tử bằng $0$ rồi giải, chú ý nhân tử nào là hằng số khác $0$ thì không cho nghiệm.\n\n**Chú ý:** không chia hai vế cho $3x+1$ vì có thể làm mất nghiệm.\n\n**Phần 2. Trình bày**\n\n$9x^2-1=(3x+1)(3x-5)$\n\n$(3x-1)(3x+1)=(3x+1)(3x-5)$\n\n$(3x-1)(3x+1)-(3x+1)(3x-5)=0$\n\n$(3x+1)[(3x-1)-(3x-5)]=0$\n\n$(3x+1)(3x-1-3x+5)=0$\n\n$(3x+1) \\cdot 4=0$\n\n$3x+1=0$\n\n$3x=-1$\n\n$x=-\\dfrac{1}{3}$\n\nVậy phương trình đã cho có nghiệm là $x=-\\dfrac{1}{3}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Đức Giang, phường Việt Hưng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001071",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $4x-7\\le7x+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là bất phương trình bậc nhất một ẩn; điểm cần nhớ là đổi chiều khi chia cho số âm.\n\n**Bước 1.** Chuyển các hạng tử chứa $x$ sang một vế và các số tự do sang vế còn lại, nhớ đổi dấu khi chuyển vế.\n\n**Bước 2.** Thu gọn hai vế để được dạng $ax\\le b$ với hệ số $a$ là số âm.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$; vì hệ số này âm nên phải đổi chiều bất đẳng thức.\n\n**Chú ý:** quên đổi chiều khi chia cho số âm là lỗi hay gặp nhất của dạng này.\n\n**Phần 2. Trình bày**\n\n$4x-7\\le7x+1$\n\n$4x-7x\\le1+7$\n\n$-3x\\le8$\n\n$x\\ge-\\dfrac{8}{3}$ (chia hai vế cho $-3<0$ nên đổi chiều).\n\nVậy nghiệm của bất phương trình là $x\\ge-\\dfrac{8}{3}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Đức Giang, phường Việt Hưng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001074",
+  "loai": "tra_loi_ngan",
+  "de": "Một ca nô đi xuôi một khúc sông $AB$ với vận tốc $30$ km/h sau đó đi ngược lại khúc sông đó. Tính chiều dài khúc sông $AB$ biết thời gian đi xuôi ít hơn thời gian đi ngược là $30$ phút; vận tốc của dòng nước là $3$ km/h và vận tốc riêng của ca nô không đổi.",
+  "dap_an": "60",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vận tốc xuôi dòng bằng vận tốc riêng cộng vận tốc dòng nước, vận tốc ngược dòng bằng vận tốc riêng trừ vận tốc dòng nước; cùng một quãng đường $AB$ nên thời gian tỉ lệ nghịch với vận tốc.\n\n**Bước 1.** Đọc đề để biết vận tốc $30$ km/h là vận tốc lúc xuôi dòng, từ đó tìm vận tốc riêng của ca nô rồi vận tốc lúc ngược dòng.\n\n**Bước 2.** Chọn ẩn là chiều dài $AB$ (km), nêu điều kiện của ẩn và đổi $30$ phút ra giờ để cùng đơn vị với vận tốc.\n\n**Bước 3.** Biểu diễn thời gian đi xuôi và thời gian đi ngược bằng quãng đường chia cho vận tốc, rồi lập phương trình từ dữ kiện thời gian đi xuôi ít hơn đi ngược.\n\n**Bước 4.** Giải phương trình bậc nhất một ẩn bằng cách quy đồng mẫu, đối chiếu điều kiện rồi trả lời.\n\n**Phần 2. Trình bày**\n\nVận tốc xuôi dòng của ca nô là $30$ km/h, vận tốc dòng nước là $3$ km/h nên vận tốc riêng của ca nô là $30-3=27$ (km/h).\n\nVận tốc ngược dòng của ca nô là $27-3=24$ (km/h).\n\nĐổi $30$ phút $=\\dfrac{1}{2}$ giờ.\n\nGọi chiều dài khúc sông $AB$ là $x$ (km), điều kiện $x>0$.\n\nThời gian ca nô đi xuôi dòng là $\\dfrac{x}{30}$ (giờ), thời gian đi ngược dòng là $\\dfrac{x}{24}$ (giờ).\n\nVì thời gian đi xuôi ít hơn thời gian đi ngược là $\\dfrac{1}{2}$ giờ nên ta có phương trình:\n\n$\\dfrac{x}{24}-\\dfrac{x}{30}=\\dfrac{1}{2}$\n\n$\\dfrac{5x}{120}-\\dfrac{4x}{120}=\\dfrac{60}{120}$\n\n$5x-4x=60$\n\n$x=60$ (thoả mãn điều kiện).\n\nVậy chiều dài khúc sông $AB$ là $60$ km.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Đức Giang, phường Việt Hưng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001077",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{x-2}{3}-x+5\\le\\dfrac{x+4}{4}+\\dfrac{2x-5}{3}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quy đồng rồi nhân hai vế với mẫu chung **dương** để khử mẫu mà không phải đổi chiều bất đẳng thức.\n\n**Bước 1.** Tìm mẫu chung của các phân số ($3$ và $4$) rồi nhân cả hai vế với số đó; số nhân dương nên giữ nguyên chiều.\n\n**Bước 2.** Bỏ ngoặc, thu gọn từng vế; nhớ nhân số nhân vào **cả** các số hạng không có mẫu như $-x$ và $5$.\n\n**Bước 3.** Chuyển các số hạng chứa $x$ sang một vế, số hạng tự do sang vế kia.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$; hệ số dương nên giữ nguyên chiều, rồi kết luận.\n\n**Chú ý:** chỉ khi nhân hoặc chia hai vế cho số âm mới đổi chiều bất đẳng thức.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x-2}{3}-x+5\\le\\dfrac{x+4}{4}+\\dfrac{2x-5}{3}$\n\nNhân hai vế với $12>0$, ta được:\n\n$4(x-2)-12x+60\\le3(x+4)+4(2x-5)$\n\n$4x-8-12x+60\\le3x+12+8x-20$\n\n$-8x+52\\le11x-8$\n\nChuyển vế, ta được:\n\n$52+8\\le11x+8x$\n\n$60\\le19x$\n\nChia hai vế cho $19>0$, ta được:\n\n$x\\ge\\dfrac{60}{19}$\n\nVậy nghiệm của bất phương trình là $x\\ge\\dfrac{60}{19}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 901)"
+ },
+ {
+  "ma_cau": "T1090000001078",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{2x}{2x-1}-\\dfrac{3-x}{(2x-1)(x+2)}=\\dfrac{3}{x+2}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có ẩn ở mẫu nên phải đặt điều kiện xác định trước và đối chiếu nghiệm sau khi giải.\n\n**Bước 1.** Tìm điều kiện để các mẫu $2x-1$ và $x+2$ khác $0$.\n\n**Bước 2.** Quy đồng, khử mẫu bằng mẫu chung $(2x-1)(x+2)$ rồi bỏ ngoặc, thu gọn về phương trình bậc hai khuyết hạng tử tự do.\n\n**Bước 3.** Phân tích vế trái thành nhân tử để đưa về phương trình tích rồi giải từng nhân tử.\n\n**Bước 4.** Đối chiếu từng nghiệm với điều kiện xác định, loại nghiệm làm mẫu bằng $0$.\n\n**Chú ý:** nghiệm $x=\\dfrac{1}{2}$ làm mẫu $2x-1$ bằng $0$ nên là nghiệm ngoại lai, không nhận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $2x-1\\ne0$ và $x+2\\ne0$, tức là $x\\ne\\dfrac{1}{2}$ và $x\\ne-2$.\n\nQuy đồng mẫu hai vế với mẫu chung $(2x-1)(x+2)$ rồi khử mẫu, ta được:\n\n$2x(x+2)-(3-x)=3(2x-1)$\n\n$2x^2+4x-3+x=6x-3$\n\n$2x^2+5x-3-6x+3=0$\n\n$2x^2-x=0$\n\n$x(2x-1)=0$\n\n$x=0$ hoặc $2x-1=0$\n\n• $x=0$ thoả mãn điều kiện xác định.\n\n• $2x-1=0$ suy ra $x=\\dfrac{1}{2}$, không thoả mãn điều kiện xác định nên bị loại.\n\nVậy phương trình đã cho có nghiệm là $x=0$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 901)"
+ },
+ {
+  "ma_cau": "T1090000001175",
+  "loai": "tu_luan",
+  "de": "Hai người cùng xây một bức tường. Sau khi làm chung được $4$ giờ người thứ nhất nghỉ, người thứ hai làm thêm $8$ giờ nữa thì hoàn thành một bức tường. Hỏi ngay từ đầu nếu chỉ có một người xây thì sau bao lâu hoàn thành được bức tường? Biết người thứ nhất xây bức tường đó một mình nhanh hơn người thứ hai làm một mình là $6$ giờ.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** người thứ hai làm tổng cộng $4+8=12$ giờ, người thứ nhất làm $4$ giờ, và phần việc hai người hoàn thành cộng lại bằng cả bức tường.\n\n**Bước 1.** Chọn ẩn là thời gian người thứ nhất xây một mình, suy ra thời gian người thứ hai rồi đặt điều kiện dương.\n\n**Bước 2.** Biểu diễn phần việc mỗi người làm trong một giờ rồi tính phần việc làm chung $4$ giờ và phần việc người thứ hai làm thêm $8$ giờ.\n\n**Bước 3.** Lập phương trình tổng các phần việc bằng $1$ rồi quy đồng khử mẫu.\n\n**Bước 4.** Phân tích thành nhân tử để giải, loại nghiệm âm rồi tính thời gian người thứ hai.\n\n**Phần 2. Trình bày**\n\nGọi thời gian người thứ nhất xây một mình xong bức tường là $x$ (giờ), $x>0$. Thời gian người thứ hai xây một mình là $x+6$ (giờ).\n\nTrong $1$ giờ, người thứ nhất làm được $\\dfrac{1}{x}$ bức tường, người thứ hai làm được $\\dfrac{1}{x+6}$ bức tường.\n\nHai người làm chung $4$ giờ được $4\\left(\\dfrac{1}{x}+\\dfrac{1}{x+6}\\right)$ bức tường, người thứ hai làm thêm $8$ giờ được $\\dfrac{8}{x+6}$ bức tường. Ta có phương trình:\n\n$4\\left(\\dfrac{1}{x}+\\dfrac{1}{x+6}\\right)+\\dfrac{8}{x+6}=1$\n\n$\\dfrac{4}{x}+\\dfrac{12}{x+6}=1$\n\n$4(x+6)+12x=x(x+6)$\n\n$16x+24=x^2+6x$\n\n$x^2-10x-24=0$\n\n$(x-12)(x+2)=0$\n\nSuy ra $x=12$ (thoả mãn) hoặc $x=-2$ (loại vì $x>0$).\n\nVậy nếu chỉ có một người xây thì người thứ nhất hoàn thành bức tường sau $12$ giờ, người thứ hai sau $18$ giờ.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001179",
+  "loai": "tu_luan",
+  "de": "Để chở hết $120$ tấn hàng, một đội xe dự định dùng một số xe cùng loại. Lúc sắp khởi hành, đội xe được bổ sung thêm $5$ xe cùng loại, nhờ vậy so với dự định ban đầu mỗi xe phải chở ít hơn $2$ tấn hàng. Hỏi lúc đầu, đội có bao nhiêu xe ? (biết rằng khối lượng hàng mỗi xe phải chở bằng nhau)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tấn mỗi xe chở bằng $120$ chia cho số xe, và sau khi thêm xe thì mỗi xe chở ít hơn $2$ tấn.\n\n**Bước 1.** Chọn ẩn là số xe lúc đầu, suy ra số xe sau khi bổ sung và đặt điều kiện.\n\n**Bước 2.** Biểu diễn số tấn mỗi xe chở lúc đầu và sau khi bổ sung bằng $120$ chia cho số xe.\n\n**Bước 3.** Lập phương trình hiệu hai số tấn bằng $2$ rồi quy đồng khử mẫu.\n\n**Bước 4.** Phân tích thành nhân tử để giải và loại nghiệm âm.\n\n**Phần 2. Trình bày**\n\nGọi số xe lúc đầu của đội là $x$ (xe), $x$ nguyên dương. Sau khi bổ sung có $x+5$ xe.\n\nLúc đầu mỗi xe chở $\\dfrac{120}{x}$ tấn, sau khi bổ sung mỗi xe chở $\\dfrac{120}{x+5}$ tấn.\n\nTa có phương trình $\\dfrac{120}{x}-\\dfrac{120}{x+5}=2$.\n\n$60(x+5)-60x=x(x+5)$\n\n$300=x^2+5x$\n\n$x^2+5x-300=0$\n\n$(x-15)(x+20)=0$\n\nSuy ra $x=15$ (thoả mãn) hoặc $x=-20$ (loại).\n\nVậy lúc đầu đội có $15$ xe.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001604",
+  "loai": "tu_luan",
+  "de": "Một người đi xe đạp từ $A$ đến $B$ cách nhau $60\\ \\text{km}$. Sau $1$ giờ $45$ phút, một xe máy cũng xuất phát từ $A$ và đến $B$ sớm hơn xe đạp $2$ giờ. Tính tốc độ của mỗi xe, biết rằng tốc độ của xe máy gấp $4$ lần tốc độ của xe đạp.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xe máy xuất phát muộn $1$ giờ $45$ phút nhưng đến sớm hơn $2$ giờ, nên thời gian đi của xe đạp nhiều hơn thời gian đi của xe máy đúng $3$ giờ $45$ phút.\n\n**Bước 1.** Gọi tốc độ xe đạp là $x$ rồi biểu diễn tốc độ xe máy theo $x$, đổi thời gian ra đơn vị giờ.\n\n**Bước 2.** Viết thời gian đi của mỗi xe bằng quãng đường chia cho tốc độ, rồi lập phương trình về hiệu hai thời gian.\n\n**Bước 3.** Giải phương trình, đối chiếu điều kiện $x>0$ rồi tính tốc độ xe máy.\n\n**Phần 2. Trình bày**\n\nGọi tốc độ của xe đạp là $x$ ($\\text{km/h}$; $x>0$), khi đó tốc độ của xe máy là $4x\\ (\\text{km/h})$.\n\nThời gian xe đạp đi từ $A$ đến $B$ là $\\dfrac{60}{x}$ (giờ); thời gian xe máy đi là $\\dfrac{60}{4x}=\\dfrac{15}{x}$ (giờ).\n\nĐổi $1$ giờ $45$ phút $=\\dfrac{7}{4}$ giờ.\n\nXe máy xuất phát sau $\\dfrac{7}{4}$ giờ và đến sớm hơn $2$ giờ nên thời gian xe đạp đi nhiều hơn thời gian xe máy đi là $\\dfrac{7}{4}+2=\\dfrac{15}{4}$ (giờ).\n\nDo đó $\\dfrac{60}{x}-\\dfrac{15}{x}=\\dfrac{15}{4}$.\n\n$\\dfrac{45}{x}=\\dfrac{15}{4}$\n\n$x=12$ (thoả mãn điều kiện).\n\nTốc độ của xe máy là $4 \\cdot 12=48\\ (\\text{km/h})$.\n\nVậy tốc độ của xe đạp là $12\\ \\text{km/h}$ và tốc độ của xe máy là $48\\ \\text{km/h}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000001760",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(2x+3)^2=(x-5)^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai vế là hai bình phương nên chuyển vế sẽ được hiệu hai bình phương, phân tích được thành tích.\n\n**Bước 1.** Chuyển vế phải sang vế trái để vế trái là hiệu của hai bình phương.\n\n**Bước 2.** Dùng hằng đẳng thức hiệu hai bình phương, rồi rút gọn từng nhân tử.\n\n**Bước 3.** Giải hai phương trình bậc nhất của phương trình tích và kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $(2x+3)^2=(x-5)^2$.\n\n$(2x+3)^2-(x-5)^2=0$\n\n$(2x+3-x+5)(2x+3+x-5)=0$\n\n$(x+8)(3x-2)=0$\n\nSuy ra $x+8=0$ hoặc $3x-2=0$.\n\n• $x+8=0$ suy ra $x=-8$.\n\n• $3x-2=0$ suy ra $x=\\dfrac{2}{3}$.\n\nVậy phương trình đã cho có hai nghiệm là $x=-8$ và $x=\\dfrac{2}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thành Công (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002030",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(x+2)(x-1)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái đã là tích của hai nhân tử và vế phải bằng $0$, nên chỉ cần cho từng nhân tử bằng $0$.\n\n**Bước 1.** Nhận ra phương trình đã ở dạng phương trình tích nên không cần khai triển vế trái.\n\n**Bước 2.** Dựa vào tính chất tích bằng $0$ khi có ít nhất một thừa số bằng $0$ để tách thành hai phương trình bậc nhất.\n\n**Bước 3.** Giải từng phương trình bậc nhất vừa nhận được rồi gộp các nghiệm lại để kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $(x+2)(x-1)=0$.\n\nSuy ra $x+2=0$ hoặc $x-1=0$.\n\n• $x+2=0$ suy ra $x=-2$.\n\n• $x-1=0$ suy ra $x=1$.\n\nVậy phương trình đã cho có hai nghiệm là $x=-2$ và $x=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002031",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $2x(x-3)=x-3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai vế có chung nhân tử $x-3$, không được chia hai vế cho $x-3$ vì sẽ mất nghiệm; phải chuyển vế rồi đặt nhân tử chung.\n\n**Bước 1.** Chuyển tất cả các hạng tử về vế trái để vế phải bằng $0$.\n\n**Bước 2.** Đặt nhân tử chung $x-3$ để đưa vế trái về tích của hai nhân tử.\n\n**Bước 3.** Cho từng nhân tử bằng $0$, giải hai phương trình bậc nhất rồi kết luận hai nghiệm.\n\n**Chú ý:** không chia hai vế cho biểu thức chứa ẩn $x-3$ vì khi $x=3$ biểu thức đó bằng $0$.\n\n**Phần 2. Trình bày**\n\nTa có $2x(x-3)=x-3$\n\n$2x(x-3)-(x-3)=0$\n\n$(x-3)(2x-1)=0$\n\nSuy ra $x-3=0$ hoặc $2x-1=0$.\n\n• $x-3=0$ suy ra $x=3$.\n\n• $2x-1=0$ suy ra $x=\\dfrac{1}{2}$.\n\nVậy phương trình đã cho có hai nghiệm là $x=3$ và $x=\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002032",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(5x-4)^2-(3x-2)^2=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là hiệu hai bình phương, dùng hằng đẳng thức $A^2-B^2=(A-B)(A+B)$ để đưa về phương trình tích.\n\n**Bước 1.** Nhận ra vế trái có dạng hiệu của hai bình phương với $A=5x-4$ và $B=3x-2$.\n\n**Bước 2.** Phân tích vế trái thành tích bằng hằng đẳng thức rồi thu gọn từng nhân tử.\n\n**Bước 3.** Cho từng nhân tử bằng $0$, giải hai phương trình bậc nhất rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $(5x-4)^2-(3x-2)^2=0$\n\n$\\left[(5x-4)-(3x-2)\\right]\\left[(5x-4)+(3x-2)\\right]=0$\n\n$(2x-2)(8x-6)=0$\n\nSuy ra $2x-2=0$ hoặc $8x-6=0$.\n\n• $2x-2=0$ suy ra $x=1$.\n\n• $8x-6=0$ suy ra $x=\\dfrac{3}{4}$.\n\nVậy phương trình đã cho có hai nghiệm là $x=1$ và $x=\\dfrac{3}{4}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002033",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x+2}{x-2}-\\dfrac{5}{x}=\\dfrac{8}{x^2-2x}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có ẩn ở mẫu nên phải tìm điều kiện xác định trước, quy đồng khử mẫu rồi loại các nghiệm không thoả điều kiện.\n\n**Bước 1.** Phân tích mẫu $x^2-2x$ thành nhân tử để tìm mẫu chung và điều kiện xác định.\n\n**Bước 2.** Quy đồng mẫu hai vế rồi khử mẫu để được phương trình không còn ẩn ở mẫu.\n\n**Bước 3.** Chuyển vế, thu gọn và phân tích vế trái thành nhân tử để giải phương trình.\n\n**Bước 4.** Đối chiếu từng nghiệm với điều kiện xác định để loại nghiệm không hợp lệ rồi kết luận.\n\n**Chú ý:** quên đối chiếu điều kiện xác định sẽ nhận nhầm nghiệm ngoại lai $x=2$.\n\n**Phần 2. Trình bày**\n\nTa có $x^2-2x=x(x-2)$.\n\nĐiều kiện xác định: $x\\ne0$ và $x\\ne2$.\n\nQuy đồng mẫu hai vế, ta được $\\dfrac{x(x+2)}{x(x-2)}-\\dfrac{5(x-2)}{x(x-2)}=\\dfrac{8}{x(x-2)}$.\n\nSuy ra $x(x+2)-5(x-2)=8$.\n\n$x^2+2x-5x+10=8$\n\n$x^2-3x+2=0$\n\n$(x-1)(x-2)=0$\n\nSuy ra $x-1=0$ hoặc $x-2=0$.\n\n• $x-1=0$ suy ra $x=1$ (thoả mãn điều kiện xác định).\n\n• $x-2=0$ suy ra $x=2$ (không thoả mãn điều kiện xác định, loại).\n\nVậy phương trình đã cho có nghiệm là $x=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002034",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x-7}{x}=\\dfrac{49}{x(x-7)}+\\dfrac{3x}{x-7}$.",
+  "dap_an": "-7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung của ba phân thức là $x(x-7)$; sau khi khử mẫu phải loại nghiệm làm mẫu bằng $0$.\n\n**Bước 1.** Tìm điều kiện xác định từ các mẫu $x$ và $x-7$.\n\n**Bước 2.** Quy đồng mẫu hai vế với mẫu chung $x(x-7)$ rồi khử mẫu.\n\n**Bước 3.** Chuyển vế, thu gọn và đặt nhân tử chung để giải phương trình tích nhận được.\n\n**Bước 4.** Đối chiếu từng nghiệm với điều kiện xác định để loại nghiệm không hợp lệ rồi kết luận.\n\n**Chú ý:** nghiệm $x=0$ làm mẫu bằng $0$ nên phải loại.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne0$ và $x\\ne7$.\n\nQuy đồng mẫu hai vế, ta được $\\dfrac{(x-7)^2}{x(x-7)}=\\dfrac{49}{x(x-7)}+\\dfrac{3x\\cdot x}{x(x-7)}$.\n\nSuy ra $(x-7)^2=49+3x^2$.\n\n$x^2-14x+49=49+3x^2$\n\n$2x^2+14x=0$\n\n$2x(x+7)=0$\n\nSuy ra $x=0$ hoặc $x+7=0$.\n\n• $x=0$ (không thoả mãn điều kiện xác định, loại).\n\n• $x+7=0$ suy ra $x=-7$ (thoả mãn điều kiện xác định).\n\nVậy phương trình đã cho có nghiệm là $x=-7$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002035",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $x+3>5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chuyển hạng tử tự do sang vế phải; cộng hoặc trừ cùng một số vào hai vế thì chiều bất đẳng thức không đổi.\n\n**Bước 1.** Chuyển hạng tử $3$ sang vế phải và đổi dấu nó.\n\n**Bước 2.** Thu gọn hai vế để được nghiệm dưới dạng $x$ so với một số.\n\n**Bước 3.** Kết luận nghiệm của bất phương trình bằng lời.\n\n**Phần 2. Trình bày**\n\nTa có $x+3>5$.\n\nChuyển vế, ta được $x>5-3$.\n\n$x>2$\n\nVậy nghiệm của bất phương trình là $x>2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002036",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $2x-7>8-x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gom các hạng tử chứa $x$ về một vế và các số về vế còn lại, rồi chia hai vế cho hệ số dương của $x$.\n\n**Bước 1.** Chuyển hạng tử chứa $x$ ở vế phải sang vế trái và hạng tử $-7$ sang vế phải, nhớ đổi dấu.\n\n**Bước 2.** Thu gọn hai vế để được dạng $ax>b$ với $a>0$.\n\n**Bước 3.** Chia hai vế cho $a>0$ nên chiều bất đẳng thức giữ nguyên rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $2x-7>8-x$.\n\nChuyển vế, ta được $2x+x>8+7$.\n\n$3x>15$\n\nChia hai vế cho $3>0$, ta được $x>5$.\n\nVậy nghiệm của bất phương trình là $x>5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002037",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $2x+3(x+1)>5x-(2x-4)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phá ngoặc ở cả hai vế (chú ý dấu trừ đứng trước ngoặc ở vế phải) rồi thu gọn để về bất phương trình bậc nhất.\n\n**Bước 1.** Phá ngoặc ở cả hai vế, nhớ đổi dấu các hạng tử trong ngoặc có dấu trừ đứng trước.\n\n**Bước 2.** Thu gọn từng vế bằng cách cộng trừ các hạng tử đồng dạng.\n\n**Bước 3.** Chuyển các hạng tử chứa $x$ sang một vế, các số sang vế còn lại rồi chia hai vế cho hệ số dương của $x$.\n\n**Chú ý:** dấu trừ đứng trước ngoặc $(2x-4)$ làm cả hai hạng tử trong ngoặc đổi dấu.\n\n**Phần 2. Trình bày**\n\nTa có $2x+3(x+1)>5x-(2x-4)$.\n\n$2x+3x+3>5x-2x+4$\n\n$5x+3>3x+4$\n\nChuyển vế, ta được $5x-3x>4-3$.\n\n$2x>1$\n\nChia hai vế cho $2>0$, ta được $x>\\dfrac{1}{2}$.\n\nVậy nghiệm của bất phương trình là $x>\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002038",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $(x+1)(2x-1)<2x^2-4x+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi khai triển vế trái, hạng tử $2x^2$ xuất hiện ở cả hai vế nên triệt tiêu, bất phương trình trở thành bậc nhất.\n\n**Bước 1.** Khai triển tích ở vế trái thành đa thức.\n\n**Bước 2.** Chuyển các hạng tử về hai vế sao cho hạng tử bậc hai triệt tiêu.\n\n**Bước 3.** Gom hạng tử chứa $x$ và các số rồi chia hai vế cho hệ số dương để kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $(x+1)(2x-1)<2x^2-4x+1$.\n\n$2x^2-x+2x-1<2x^2-4x+1$\n\n$2x^2+x-1<2x^2-4x+1$\n\nChuyển vế, ta được $x+4x<1+1$.\n\n$5x<2$\n\nChia hai vế cho $5>0$, ta được $x<\\dfrac{2}{5}$.\n\nVậy nghiệm của bất phương trình là $x<\\dfrac{2}{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002039",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-6}{3}\\le\\dfrac{2x+1}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế với mẫu chung dương để khử mẫu, rồi giải như bất phương trình bậc nhất; khi chia cho số âm phải đổi chiều.\n\n**Bước 1.** Tìm mẫu chung của các phân số và nhân hai vế với số dương đó để khử mẫu, chiều bất đẳng thức giữ nguyên.\n\n**Bước 2.** Phá ngoặc và chuyển các hạng tử chứa $x$ sang một vế, các số sang vế còn lại.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$; hệ số này âm nên phải đổi chiều rồi kết luận.\n\n**Chú ý:** chia hai vế cho một số âm thì dấu bất đẳng thức đổi chiều.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{x-6}{3}\\le\\dfrac{2x+1}{4}$.\n\nNhân hai vế với $12>0$ (chiều bất đẳng thức giữ nguyên), ta được $4(x-6)\\le3(2x+1)$.\n\n$4x-24\\le6x+3$\n\nChuyển vế, ta được $4x-6x\\le3+24$.\n\n$-2x\\le27$\n\nChia hai vế cho $-2<0$ nên đổi chiều, ta được $x\\ge-\\dfrac{27}{2}$.\n\nVậy nghiệm của bất phương trình là $x\\ge-\\dfrac{27}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002040",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{2x-3}{2}>\\dfrac{8x-11}{6}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế với mẫu chung $6>0$ để khử mẫu rồi giải bất phương trình bậc nhất; chia cho số âm thì đổi chiều.\n\n**Bước 1.** Nhân hai vế với mẫu chung dương để khử mẫu mà không đổi chiều bất đẳng thức.\n\n**Bước 2.** Phá ngoặc rồi chuyển các hạng tử chứa $x$ về một vế, các số về vế còn lại.\n\n**Bước 3.** Chia hai vế cho hệ số âm của $x$, nhớ đổi chiều, rồi kết luận nghiệm.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{2x-3}{2}>\\dfrac{8x-11}{6}$.\n\nNhân hai vế với $6>0$ (chiều bất đẳng thức giữ nguyên), ta được $3(2x-3)>8x-11$.\n\n$6x-9>8x-11$\n\nChuyển vế, ta được $6x-8x>-11+9$.\n\n$-2x>-2$\n\nChia hai vế cho $-2<0$ nên đổi chiều, ta được $x<1$.\n\nVậy nghiệm của bất phương trình là $x<1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002041",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-2}{3}-\\dfrac{x+1}{4}\\le\\dfrac{x-2}{6}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung của ba phân số là $12$, nhân hai vế với $12>0$ để khử mẫu; chú ý dấu trừ đứng trước phân số $\\dfrac{x+1}{4}$.\n\n**Bước 1.** Tìm mẫu chung của ba phân số rồi nhân hai vế với số dương đó để khử mẫu.\n\n**Bước 2.** Phá ngoặc cẩn thận, nhất là phần có dấu trừ đứng trước ngoặc, rồi thu gọn.\n\n**Bước 3.** Chuyển vế và chia hai vế cho hệ số âm của $x$, nhớ đổi chiều, rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{x-2}{3}-\\dfrac{x+1}{4}\\le\\dfrac{x-2}{6}$.\n\nNhân hai vế với $12>0$ (chiều bất đẳng thức giữ nguyên), ta được $4(x-2)-3(x+1)\\le2(x-2)$.\n\n$4x-8-3x-3\\le2x-4$\n\n$x-11\\le2x-4$\n\nChuyển vế, ta được $x-2x\\le-4+11$.\n\n$-x\\le7$\n\nNhân hai vế với $-1<0$ nên đổi chiều, ta được $x\\ge-7$.\n\nVậy nghiệm của bất phương trình là $x\\ge-7$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002042",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-1}{2}+\\dfrac{2-x}{3}\\le\\dfrac{3x-3}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung của ba phân số là $12$, nhân hai vế với $12>0$ để khử mẫu rồi đưa về bất phương trình bậc nhất.\n\n**Bước 1.** Tìm mẫu chung của ba phân số rồi nhân hai vế với số dương đó để khử mẫu.\n\n**Bước 2.** Phá ngoặc và thu gọn từng vế để được bất phương trình bậc nhất.\n\n**Bước 3.** Chuyển vế, chia hai vế cho hệ số âm của $x$ và đổi chiều bất đẳng thức rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{x-1}{2}+\\dfrac{2-x}{3}\\le\\dfrac{3x-3}{4}$.\n\nNhân hai vế với $12>0$ (chiều bất đẳng thức giữ nguyên), ta được $6(x-1)+4(2-x)\\le3(3x-3)$.\n\n$6x-6+8-4x\\le9x-9$\n\n$2x+2\\le9x-9$\n\nChuyển vế, ta được $2x-9x\\le-9-2$.\n\n$-7x\\le-11$\n\nChia hai vế cho $-7<0$ nên đổi chiều, ta được $x\\ge\\dfrac{11}{7}$.\n\nVậy nghiệm của bất phương trình là $x\\ge\\dfrac{11}{7}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002046",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có độ dài đường chéo là $13\\ \\text{m}$ và chiều dài lớn hơn chiều rộng là $7\\ \\text{m}$. Tính chiều dài và chiều rộng của mảnh đất đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đường chéo chia hình chữ nhật thành hai tam giác vuông, nên chiều dài, chiều rộng và đường chéo liên hệ bằng định lí Pythagore.\n\n**Bước 1.** Gọi chiều rộng là ẩn rồi biểu diễn chiều dài theo ẩn đó bằng dữ kiện hơn kém $7\\ \\text{m}$.\n\n**Bước 2.** Áp dụng định lí Pythagore cho tam giác vuông tạo bởi hai cạnh và đường chéo để lập phương trình.\n\n**Bước 3.** Thu gọn rồi phân tích vế trái thành nhân tử để giải phương trình.\n\n**Bước 4.** Loại nghiệm không thoả điều kiện rồi tính chiều dài.\n\n**Phần 2. Trình bày**\n\nGọi chiều rộng mảnh đất là $x$ (m), $x>0$.\n\nChiều dài mảnh đất là $x+7$ (m).\n\nĐường chéo chia hình chữ nhật thành hai tam giác vuông có hai cạnh góc vuông là chiều dài, chiều rộng và cạnh huyền là đường chéo.\n\nTheo định lí Pythagore, ta có $x^2+(x+7)^2=13^2$.\n\n$x^2+x^2+14x+49=169$\n\n$2x^2+14x-120=0$\n\n$x^2+7x-60=0$\n\n$(x-5)(x+12)=0$\n\nSuy ra $x-5=0$ hoặc $x+12=0$.\n\n• $x-5=0$ suy ra $x=5$ (thoả mãn điều kiện).\n\n• $x+12=0$ suy ra $x=-12$ (không thoả mãn điều kiện, loại).\n\nKhi đó chiều dài là $5+7=12$ (m).\n\nVậy mảnh đất có chiều rộng $5\\ \\text{m}$ và chiều dài $12\\ \\text{m}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002047",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có diện tích là $168\\ \\text{m}^2$. Nếu giảm chiều dài đi $1\\ \\text{m}$ và tăng chiều rộng thêm $1\\ \\text{m}$ thì mảnh vườn đó trở thành hình vuông. Tính chiều dài, chiều rộng của mảnh vườn.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hình vuông có hai cạnh bằng nhau, nên chiều dài sau khi giảm $1\\ \\text{m}$ bằng chiều rộng sau khi tăng $1\\ \\text{m}$, từ đó biết chiều dài hơn chiều rộng bao nhiêu.\n\n**Bước 1.** Gọi chiều rộng là ẩn rồi dùng điều kiện thành hình vuông để biểu diễn chiều dài theo ẩn.\n\n**Bước 2.** Lập phương trình từ diện tích hình chữ nhật bằng chiều dài nhân chiều rộng.\n\n**Bước 3.** Chuyển vế rồi phân tích vế trái thành nhân tử để giải phương trình.\n\n**Bước 4.** Loại nghiệm không thoả điều kiện rồi tính chiều dài.\n\n**Phần 2. Trình bày**\n\nGọi chiều rộng mảnh vườn là $x$ (m), $x>0$.\n\nSau khi tăng chiều rộng thêm $1\\ \\text{m}$, chiều rộng là $x+1$ (m).\n\nVì sau khi giảm chiều dài $1\\ \\text{m}$ mảnh vườn là hình vuông nên cạnh hình vuông là $x+1$ (m) và chiều dài ban đầu hơn cạnh hình vuông $1\\ \\text{m}$.\n\nSuy ra chiều dài ban đầu là $x+2$ (m).\n\nVì diện tích mảnh vườn là $168\\ \\text{m}^2$ nên $x(x+2)=168$.\n\n$x^2+2x-168=0$\n\n$(x-12)(x+14)=0$\n\nSuy ra $x-12=0$ hoặc $x+14=0$.\n\n• $x-12=0$ suy ra $x=12$ (thoả mãn điều kiện).\n\n• $x+14=0$ suy ra $x=-14$ (không thoả mãn điều kiện, loại).\n\nKhi đó chiều dài là $12+2=14$ (m).\n\nVậy mảnh vườn có chiều rộng $12\\ \\text{m}$ và chiều dài $14\\ \\text{m}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ái Mộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002069",
+  "loai": "trac_nghiem",
+  "de": "Bạn Nga có $100$ nghìn đồng. Nga muốn mua một cái bút giá $15$ nghìn đồng và một số quyển vở, mỗi quyển giá $8$ nghìn đồng. Hỏi bạn Nga có thể mua được nhiều nhất bao nhiêu quyển vở?",
+  "lua_chon": [
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền phải trả cho bút và vở không được vượt quá số tiền Nga có, nên bài toán dẫn tới một bất phương trình bậc nhất.\n\n**Bước 1.** Gọi số quyển vở cần tìm là ẩn và biểu diễn tổng số tiền phải trả theo ẩn đó (tiền bút cộng tiền các quyển vở).\n\n**Bước 2.** Lập bất phương trình từ điều kiện tổng tiền không vượt quá $100$ nghìn đồng rồi giải bằng cách chuyển vế và chia hai vế.\n\n**Bước 3.** Vì số quyển vở là số tự nhiên nên chọn số tự nhiên lớn nhất thoả bất phương trình rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số quyển vở Nga mua được ($x\\in\\mathbb{N}$).\n\nSố tiền phải trả là $15+8x$ (nghìn đồng).\n\nVì Nga có $100$ nghìn đồng nên $15+8x\\le100$.\n\n$8x\\le85$\n\n$x\\le10{,}625$\n\nVì $x$ là số tự nhiên nên $x$ lớn nhất là $10$.\n\nVậy Nga mua được nhiều nhất $10$ quyển vở.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002080",
+  "loai": "tra_loi_ngan",
+  "de": "Một xí nghiệp dự định chia đều $49\\,000\\,000$ đồng để thưởng cho các công nhân tham gia hội thảo nhân ngày thành lập xí nghiệp. Khi đến ngày hội thảo chỉ có $70\\%$ số công nhân tham gia, vì thế mỗi người tham gia hội thảo được nhận thêm $100000$ đồng. Tính số công nhân dự định tham gia lúc đầu.",
+  "dap_an": "210",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng tiền thưởng không đổi, nên tiền mỗi người bằng tổng tiền chia cho số người; số người giảm còn $70\\%$ nên tiền mỗi người tăng lên, và hiệu hai khoản tiền đó là $100000$ đồng.\n\n**Bước 1.** Gọi số công nhân dự định là ẩn, nêu điều kiện và biểu diễn tiền mỗi người nhận theo dự định.\n\n**Bước 2.** Biểu diễn số công nhân thực tế tham gia và tiền mỗi người thực nhận.\n\n**Bước 3.** Lập phương trình từ chênh lệch tiền mỗi người, chia hai vế cho $100000$ để số liệu gọn rồi quy đồng.\n\n**Bước 4.** Giải phương trình, đối chiếu điều kiện và trả lời đúng đại lượng đề hỏi.\n\n**Phần 2. Trình bày**\n\nGọi số công nhân dự định tham gia lúc đầu là $x$ (người; $x\\in\\mathbb{N}^*$).\n\nTiền thưởng mỗi người theo dự định là $\\dfrac{49\\,000\\,000}{x}$ (đồng).\n\nSố công nhân thực tế tham gia là $70\\%x=0{,}7x$ (người), nên mỗi người thực nhận $\\dfrac{49\\,000\\,000}{0{,}7x}$ (đồng).\n\nVì mỗi người được nhận thêm $100000$ đồng nên $\\dfrac{49\\,000\\,000}{0{,}7x}-\\dfrac{49\\,000\\,000}{x}=100000$.\n\nChia hai vế cho $100000$, ta được $\\dfrac{490}{0{,}7x}-\\dfrac{490}{x}=1$.\n\n$\\dfrac{700}{x}-\\dfrac{490}{x}=1$\n\n$\\dfrac{210}{x}=1$\n\n$x=210$\n\nGiá trị $x=210$ thoả mãn điều kiện (khi đó có $0{,}7\\cdot210=147$ người tham gia).\n\nVậy số công nhân dự định tham gia lúc đầu là $210$ người.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002081",
+  "loai": "tu_luan",
+  "de": "Bạn Giang dự định dùng hết số tiền $900$ nghìn đồng để mua một số chiếc áo đồng giá tặng các bạn có hoàn cảnh khó khăn. Khi đến cửa hàng, loại áo mà bạn Giang dự định mua được giảm giá $50$ nghìn đồng/chiếc. Do vậy, bạn Giang đã mua được số lượng áo gấp rưỡi so với số lượng dự định. Tính giá tiền của mỗi chiếc áo bạn Giang đã mua?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số áo bằng tổng tiền chia cho giá một chiếc, và \"gấp rưỡi\" nghĩa là số áo thực tế bằng $1{,}5$ lần số áo dự định, từ đó lập được phương trình có ẩn ở mẫu.\n\n**Bước 1.** Gọi giá một chiếc áo theo dự định là ẩn, nêu đơn vị và điều kiện rồi biểu diễn số áo dự định mua.\n\n**Bước 2.** Biểu diễn giá và số áo thực tế sau khi giảm giá.\n\n**Bước 3.** Lập phương trình từ quan hệ \"gấp rưỡi\", khử mẫu và giải phương trình bậc nhất.\n\n**Bước 4.** Đối chiếu điều kiện rồi tính giá mỗi chiếc áo thực tế mà đề hỏi.\n\n**Phần 2. Trình bày**\n\nGọi giá tiền mỗi chiếc áo theo dự định là $x$ (nghìn đồng; $x>50$).\n\nSố áo dự định mua là $\\dfrac{900}{x}$ (chiếc).\n\nGiá tiền mỗi chiếc áo thực tế là $x-50$ (nghìn đồng), nên số áo thực tế mua được là $\\dfrac{900}{x-50}$ (chiếc).\n\nVì số áo thực tế gấp rưỡi số áo dự định nên $\\dfrac{900}{x-50}=1{,}5\\cdot\\dfrac{900}{x}$.\n\nChia hai vế cho $900$, ta được $\\dfrac{1}{x-50}=\\dfrac{1{,}5}{x}$.\n\n$x=1{,}5(x-50)$\n\n$x=1{,}5x-75$\n\n$0{,}5x=75$\n\n$x=150$ (thoả mãn điều kiện)\n\nGiá tiền mỗi chiếc áo bạn Giang đã mua là $150-50=100$ (nghìn đồng).\n\nVậy giá tiền mỗi chiếc áo bạn Giang đã mua là $100$ nghìn đồng.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002129",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $1+\\dfrac{2x-5}{x-2}-\\dfrac{3x-5}{x-1}=0$ (với $x\\ne1$; $x\\ne2$)",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình chứa ẩn ở mẫu nên quy đồng với mẫu chung $(x-2)(x-1)$ rồi khử mẫu; sau khi khử mẫu các hạng tử $x^2$ triệt tiêu, còn phương trình bậc nhất.\n\n**Bước 1.** Nhận ra điều kiện xác định $x\\ne1$, $x\\ne2$ đã cho sẵn, rồi tìm mẫu chung của các phân thức.\n\n**Bước 2.** Quy đồng mẫu ba hạng tử của vế trái rồi khử mẫu, giữ lại phương trình chỉ còn tử.\n\n**Bước 3.** Khai triển từng tích, thu gọn các hạng tử đồng dạng để được phương trình bậc nhất một ẩn rồi giải.\n\n**Bước 4.** Đối chiếu nghiệm tìm được với điều kiện xác định để kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne1$ và $x\\ne2$.\n\nQuy đồng mẫu số, ta có $\\dfrac{(x-1)(x-2)+(2x-5)(x-1)-(3x-5)(x-2)}{(x-2)(x-1)}=0$.\n\nSuy ra $(x-1)(x-2)+(2x-5)(x-1)-(3x-5)(x-2)=0$.\n\n$(x^2-3x+2)+(2x^2-7x+5)-(3x^2-11x+10)=0$\n\n$x^2-3x+2+2x^2-7x+5-3x^2+11x-10=0$\n\n$x-3=0$\n\n$x=3$\n\nTa thấy $x=3$ thoả mãn điều kiện.\n\nVậy phương trình có nghiệm $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Bỉnh Khiêm (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002131",
+  "loai": "tu_luan",
+  "de": "Hai xe máy cùng xuất phát đi quãng đường từ Hà Nội đến Thái Nguyên. Xe máy thứ nhất đi hết $2$ giờ $20$ phút. Xe máy thứ hai đi hết $2$ giờ $40$ phút. Mỗi giờ xe máy thứ nhất đi nhanh hơn xe máy thứ hai là $5\\ \\text{km}$. Tính vận tốc của mỗi xe máy và quãng đường từ Hà Nội đến Thái Nguyên (kết quả làm tròn đến hàng đơn vị).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai xe đi cùng một quãng đường nên quãng đường tính theo xe thứ nhất bằng quãng đường tính theo xe thứ hai; từ đó lập được một phương trình bậc nhất.\n\n**Bước 1.** Đổi thời gian của hai xe từ giờ và phút sang giờ dưới dạng phân số, chọn vận tốc xe thứ hai làm ẩn và biểu diễn vận tốc xe thứ nhất qua ẩn đó.\n\n**Bước 2.** Biểu diễn quãng đường theo từng xe bằng công thức quãng đường bằng vận tốc nhân thời gian rồi cho hai biểu thức bằng nhau.\n\n**Bước 3.** Giải phương trình bậc nhất vừa lập, đối chiếu điều kiện vận tốc dương rồi tìm vận tốc xe còn lại.\n\n**Bước 4.** Tính quãng đường theo một trong hai xe rồi làm tròn đến hàng đơn vị theo yêu cầu của đề.\n\n**Phần 2. Trình bày**\n\nĐổi $2$ giờ $20$ phút $=\\dfrac{7}{3}$ giờ và $2$ giờ $40$ phút $=\\dfrac{8}{3}$ giờ.\n\nGọi vận tốc của xe máy thứ hai là $x$ ($\\text{km/h}$), điều kiện $x>0$.\n\nVì mỗi giờ xe máy thứ nhất đi nhanh hơn xe máy thứ hai $5\\ \\text{km}$ nên vận tốc của xe máy thứ nhất là $x+5$ ($\\text{km/h}$).\n\nQuãng đường xe máy thứ nhất đi là $\\dfrac{7}{3}(x+5)$ ($\\text{km}$).\n\nQuãng đường xe máy thứ hai đi là $\\dfrac{8}{3}x$ ($\\text{km}$).\n\nHai xe đi cùng một quãng đường nên $\\dfrac{7}{3}(x+5)=\\dfrac{8}{3}x$.\n\nSuy ra $7(x+5)=8x$.\n\n$7x+35=8x$\n\n$x=35$ (thoả mãn điều kiện).\n\nVận tốc của xe máy thứ hai là $35\\ \\text{km/h}$.\n\nVận tốc của xe máy thứ nhất là $35+5=40\\ \\text{km/h}$.\n\nQuãng đường từ Hà Nội đến Thái Nguyên là $\\dfrac{8}{3}\\cdot35=\\dfrac{280}{3}\\approx93\\ \\text{km}$.\n\nVậy vận tốc xe máy thứ nhất là $40\\ \\text{km/h}$, vận tốc xe máy thứ hai là $35\\ \\text{km/h}$ và quãng đường từ Hà Nội đến Thái Nguyên dài khoảng $93\\ \\text{km}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Bỉnh Khiêm (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002139",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(2x-5)(x^2-4)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là tích của hai biểu thức mà vế phải bằng $0$, nên chỉ cần cho từng thừa số bằng $0$; thừa số $x^2-4$ còn phân tích tiếp được bằng hằng đẳng thức.\n\n**Bước 1.** Nhận ra phương trình đã ở dạng tích $A \\cdot B=0$ nên suy ra $A=0$ hoặc $B=0$.\n\n**Bước 2.** Phân tích $x^2-4$ thành tích hai nhị thức bằng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 3.** Giải từng phương trình bậc nhất nhận được rồi kết luận mọi nghiệm.\n\n**Phần 2. Trình bày**\n\nTa có $(2x-5)(x^2-4)=0$.\n\nSuy ra $(2x-5)(x-2)(x+2)=0$.\n\nDo đó $2x-5=0$ hoặc $x-2=0$ hoặc $x+2=0$.\n\n• $2x-5=0$ suy ra $x=\\dfrac{5}{2}$.\n\n• $x-2=0$ suy ra $x=2$.\n\n• $x+2=0$ suy ra $x=-2$.\n\nVậy phương trình đã cho có ba nghiệm là $x=\\dfrac{5}{2}$, $x=2$ và $x=-2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002140",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $(x^2+1)(x^3+1)=0$.",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thừa số $x^2+1$ luôn dương nên không thể bằng $0$, chỉ còn thừa số $x^3+1$ cho nghiệm; thừa số này phân tích được bằng hằng đẳng thức tổng hai lập phương.\n\n**Bước 1.** Nhận ra phương trình ở dạng tích nên cho từng thừa số bằng $0$.\n\n**Bước 2.** Chỉ ra $x^2+1$ không thể bằng $0$ vì $x^2\\ge0$.\n\n**Bước 3.** Phân tích $x^3+1$ bằng hằng đẳng thức rồi xét thừa số còn lại có thể bằng $0$ hay không để tìm nghiệm.\n\n**Phần 2. Trình bày**\n\nTa có $(x^2+1)(x^3+1)=0$.\n\nSuy ra $x^2+1=0$ hoặc $x^3+1=0$.\n\n• Vì $x^2\\ge0$ nên $x^2+1\\ge1>0$, do đó $x^2+1=0$ vô nghiệm.\n\n• Ta có $x^3+1=(x+1)(x^2-x+1)$.\n\nMà $x^2-x+1=\\left(x-\\dfrac{1}{2}\\right)^2+\\dfrac{3}{4}>0$ nên $x^3+1=0$ khi và chỉ khi $x+1=0$, suy ra $x=-1$.\n\nVậy phương trình đã cho có nghiệm $x=-1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002141",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x^3-2x^2+3x-6=0$.",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái có bốn hạng tử, nhóm hai hạng tử đầu và hai hạng tử cuối sẽ xuất hiện nhân tử chung $x-2$ để đưa về phương trình tích.\n\n**Bước 1.** Nhóm hạng tử thành hai cặp sao cho mỗi cặp đặt được nhân tử chung ra ngoài.\n\n**Bước 2.** Đặt nhân tử chung của cả hai nhóm để phân tích vế trái thành tích.\n\n**Bước 3.** Cho từng thừa số bằng $0$, chú ý thừa số vô nghiệm, rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $x^3-2x^2+3x-6=0$.\n\nSuy ra $x^2(x-2)+3(x-2)=0$.\n\nSuy ra $(x-2)(x^2+3)=0$.\n\nVì $x^2\\ge0$ nên $x^2+3\\ge3>0$, do đó $x^2+3\\ne0$.\n\nSuy ra $x-2=0$, tức là $x=2$.\n\nVậy phương trình đã cho có nghiệm $x=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002143",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x^3+(x-2)(2x+1)=8$.",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chuyển $8$ sang vế trái thì $x^3-8=x^3-2^3$ phân tích được và xuất hiện nhân tử chung $x-2$ với số hạng $(x-2)(2x+1)$.\n\n**Bước 1.** Chuyển $8$ sang vế trái rồi viết $x^3-8$ dưới dạng hiệu hai lập phương để phân tích.\n\n**Bước 2.** Đặt nhân tử chung $x-2$ ra ngoài để đưa vế trái về tích.\n\n**Bước 3.** Cho từng thừa số bằng $0$ và chỉ ra thừa số bậc hai luôn dương bằng cách viết thành bình phương cộng một số dương.\n\n**Phần 2. Trình bày**\n\nTa có $x^3+(x-2)(2x+1)=8$.\n\nSuy ra $x^3-8+(x-2)(2x+1)=0$.\n\nSuy ra $(x-2)(x^2+2x+4)+(x-2)(2x+1)=0$.\n\nSuy ra $(x-2)(x^2+2x+4+2x+1)=0$.\n\nSuy ra $(x-2)(x^2+4x+5)=0$.\n\nTa có $x^2+4x+5=(x+2)^2+1\\ge1>0$.\n\nDo đó $x-2=0$, suy ra $x=2$.\n\nVậy phương trình đã cho có nghiệm $x=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002144",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $4(3x-2)+(2-3x)^3=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $2-3x$ là số đối của $3x-2$ nên đặt $t=3x-2$ thì phương trình chỉ còn một biến $t$ và phân tích được thành tích.\n\n**Bước 1.** Nhận ra hai biểu thức trong phương trình là hai số đối nhau rồi đặt ẩn phụ $t$ cho một trong hai.\n\n**Bước 2.** Viết lại phương trình theo $t$ rồi đặt nhân tử chung và dùng hằng đẳng thức hiệu hai bình phương để phân tích thành tích.\n\n**Bước 3.** Giải từng phương trình theo $t$, trả về ẩn $x$ và kết luận mọi nghiệm.\n\n**Phần 2. Trình bày**\n\nĐặt $t=3x-2$, khi đó $2-3x=-t$.\n\nPhương trình đã cho trở thành $4t+(-t)^3=0$.\n\nSuy ra $4t-t^3=0$.\n\nSuy ra $t(4-t^2)=0$.\n\nSuy ra $t(2-t)(2+t)=0$.\n\nDo đó $t=0$ hoặc $t=2$ hoặc $t=-2$.\n\n• $t=0$ thì $3x-2=0$, suy ra $x=\\dfrac{2}{3}$.\n\n• $t=2$ thì $3x-2=2$, suy ra $x=\\dfrac{4}{3}$.\n\n• $t=-2$ thì $3x-2=-2$, suy ra $x=0$.\n\nVậy phương trình đã cho có ba nghiệm là $x=\\dfrac{2}{3}$, $x=\\dfrac{4}{3}$ và $x=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002145",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{2x-1}{x-2}-\\dfrac{2x+9}{x+2}=\\dfrac{12}{x^2-4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung của các phân thức là $x^2-4=(x-2)(x+2)$, và phải loại nghiệm nào làm mẫu bằng $0$.\n\n**Bước 1.** Phân tích mẫu của phân thức bên phải để tìm điều kiện xác định và mẫu chung của cả phương trình.\n\n**Bước 2.** Quy đồng và khử mẫu để được phương trình bậc nhất, thu gọn rồi giải.\n\n**Bước 3.** Đối chiếu nghiệm tìm được với điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne2$ và $x\\ne-2$.\n\nQuy đồng khử mẫu, ta được $(2x-1)(x+2)-(2x+9)(x-2)=12$.\n\nSuy ra $2x^2+4x-x-2-(2x^2-4x+9x-18)=12$.\n\nSuy ra $2x^2+3x-2-2x^2-5x+18=12$.\n\nSuy ra $-2x+16=12$.\n\nSuy ra $x=2$.\n\nGiá trị $x=2$ không thoả mãn điều kiện xác định nên bị loại.\n\nVậy phương trình đã cho vô nghiệm.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002146",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x}{x-4}-\\dfrac{1}{x-2}=\\dfrac{2}{(x-2)(x-4)}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung là $(x-2)(x-4)$; sau khi khử mẫu được phương trình bậc hai, phải phân tích thành tích và loại nghiệm làm mẫu bằng $0$.\n\n**Bước 1.** Tìm điều kiện xác định từ các mẫu rồi xác định mẫu chung.\n\n**Bước 2.** Quy đồng và khử mẫu để được phương trình đa thức, thu gọn và phân tích vế trái thành tích.\n\n**Bước 3.** Giải phương trình tích rồi đối chiếu từng nghiệm với điều kiện xác định.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne2$ và $x\\ne4$.\n\nQuy đồng khử mẫu, ta được $x(x-2)-(x-4)=2$.\n\nSuy ra $x^2-2x-x+4=2$.\n\nSuy ra $x^2-3x+2=0$.\n\nSuy ra $(x-1)(x-2)=0$.\n\nDo đó $x=1$ hoặc $x=2$.\n\n• $x=1$ thoả mãn điều kiện xác định.\n\n• $x=2$ không thoả mãn điều kiện xác định nên bị loại.\n\nVậy phương trình đã cho có nghiệm $x=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002147",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x-3}{x-5}+\\dfrac{1}{x}=\\dfrac{-5}{x^2-5x}$.",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu $x^2-5x=x(x-5)$ chính là mẫu chung của hai phân thức bên trái, nên khử mẫu xong chỉ còn phương trình đơn giản, nhưng phải loại nghiệm làm mẫu bằng $0$.\n\n**Bước 1.** Phân tích $x^2-5x$ để tìm điều kiện xác định và mẫu chung.\n\n**Bước 2.** Quy đồng, khử mẫu rồi thu gọn thành phương trình tích.\n\n**Bước 3.** Giải phương trình tích và đối chiếu từng nghiệm với điều kiện xác định.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne0$ và $x\\ne5$.\n\nQuy đồng khử mẫu, ta được $x(x-3)+(x-5)=-5$.\n\nSuy ra $x^2-3x+x-5=-5$.\n\nSuy ra $x^2-2x=0$.\n\nSuy ra $x(x-2)=0$.\n\nDo đó $x=0$ hoặc $x=2$.\n\n• $x=0$ không thoả mãn điều kiện xác định nên bị loại.\n\n• $x=2$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm $x=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002148",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{7x-11}{5}\\le1-2x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu số $5$ dương nên nhân hai vế với $5$ để khử mẫu mà không đổi chiều bất đẳng thức.\n\n**Bước 1.** Nhân hai vế với mẫu dương để khử mẫu.\n\n**Bước 2.** Chuyển các hạng tử chứa $x$ sang một vế, hằng số sang vế kia rồi thu gọn.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ (là số dương) và kết luận nghiệm.\n\n**Phần 2. Trình bày**\n\nNhân hai vế với $5$ (dương nên giữ nguyên chiều), ta được $7x-11\\le5(1-2x)$.\n\nSuy ra $7x-11\\le5-10x$.\n\nChuyển vế, ta được $7x+10x\\le5+11$.\n\nSuy ra $17x\\le16$.\n\nChia hai vế cho $17>0$, ta được $x\\le\\dfrac{16}{17}$.\n\nVậy nghiệm của bất phương trình là $x\\le\\dfrac{16}{17}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002149",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{1-2x}{4}-2<\\dfrac{1-5x}{8}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai mẫu $4$ và $8$ có mẫu chung là $8$ dương nên nhân hai vế với $8$ để khử mẫu mà không đổi chiều.\n\n**Bước 1.** Chọn mẫu chung dương của các phân thức rồi nhân hai vế để khử mẫu.\n\n**Bước 2.** Khai triển, thu gọn rồi chuyển vế để các hạng tử chứa $x$ về cùng một vế.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ và kết luận nghiệm của bất phương trình.\n\n**Phần 2. Trình bày**\n\nNhân hai vế với $8$ (dương nên giữ nguyên chiều), ta được $2(1-2x)-16<1-5x$.\n\nSuy ra $2-4x-16<1-5x$.\n\nSuy ra $-4x-14<1-5x$.\n\nChuyển vế, ta được $-4x+5x<1+14$.\n\nSuy ra $x<15$.\n\nVậy nghiệm của bất phương trình là $x<15$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002150",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{x}{3}-\\dfrac{2x+1}{2}\\ge\\dfrac{x}{6}-x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung của $3$, $2$, $6$ là $6$ dương nên nhân hai vế với $6$ để khử mẫu mà không đổi chiều.\n\n**Bước 1.** Chọn mẫu chung dương rồi nhân hai vế để khử mẫu ở mọi phân thức.\n\n**Bước 2.** Khai triển và thu gọn từng vế.\n\n**Bước 3.** Chuyển vế, chú ý đổi dấu, rồi kết luận nghiệm.\n\n**Phần 2. Trình bày**\n\nNhân hai vế với $6$ (dương nên giữ nguyên chiều), ta được $2x-3(2x+1)\\ge x-6x$.\n\nSuy ra $2x-6x-3\\ge-5x$.\n\nSuy ra $-4x-3\\ge-5x$.\n\nChuyển vế, ta được $-4x+5x\\ge3$.\n\nSuy ra $x\\ge3$.\n\nVậy nghiệm của bất phương trình là $x\\ge3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002151",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{x-1}{4}-9>\\dfrac{x+1}{3}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung của $4$ và $3$ là $12$ dương nên nhân hai vế với $12$, nhớ nhân cả số hạng $-9$.\n\n**Bước 1.** Chọn mẫu chung dương rồi nhân cả hai vế, kể cả số hạng không có mẫu, để khử mẫu.\n\n**Bước 2.** Khai triển ngoặc và thu gọn rồi chuyển vế đưa các hạng tử chứa $x$ về một vế.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$, chú ý chiều bất đẳng thức, rồi kết luận.\n\n**Phần 2. Trình bày**\n\nNhân hai vế với $12$ (dương nên giữ nguyên chiều), ta được $3(x-1)-108>4(x+1)$.\n\nSuy ra $3x-3-108>4x+4$.\n\nSuy ra $3x-111>4x+4$.\n\nChuyển vế, ta được $3x-4x>4+111$.\n\nSuy ra $-x>115$.\n\nNhân hai vế với $-1<0$ nên đổi chiều, ta được $x<-115$.\n\nVậy nghiệm của bất phương trình là $x<-115$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002152",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $10x-3(x-5)>3x-2(x-4)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bất phương trình không có mẫu nên chỉ cần phá ngoặc cẩn thận (dấu trừ trước ngoặc đổi dấu) rồi chuyển vế.\n\n**Bước 1.** Phá ngoặc ở cả hai vế, chú ý đổi dấu các hạng tử trong ngoặc có dấu trừ đứng trước.\n\n**Bước 2.** Thu gọn từng vế rồi chuyển các hạng tử chứa $x$ về một vế.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ và kết luận nghiệm.\n\n**Phần 2. Trình bày**\n\nTa có $10x-3(x-5)>3x-2(x-4)$.\n\nSuy ra $10x-3x+15>3x-2x+8$.\n\nSuy ra $7x+15>x+8$.\n\nChuyển vế, ta được $7x-x>8-15$.\n\nSuy ra $6x>-7$.\n\nChia hai vế cho $6>0$, ta được $x>-\\dfrac{7}{6}$.\n\nVậy nghiệm của bất phương trình là $x>-\\dfrac{7}{6}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002153",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $2x(6x-1)>(3x-2)(4x+3)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai vế khai triển đều có hạng tử $12x^2$ nên triệt tiêu khi chuyển vế, bất phương trình trở về bậc nhất.\n\n**Bước 1.** Khai triển tích ở cả hai vế để thấy các hạng tử bậc hai giống nhau.\n\n**Bước 2.** Chuyển vế để triệt tiêu hạng tử bậc hai rồi thu gọn.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$, đổi chiều nếu hệ số âm, rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $2x(6x-1)>(3x-2)(4x+3)$.\n\nSuy ra $12x^2-2x>12x^2+9x-8x-6$.\n\nSuy ra $12x^2-2x>12x^2+x-6$.\n\nChuyển vế, ta được $-2x-x>-6$.\n\nSuy ra $-3x>-6$.\n\nChia hai vế cho $-3<0$ nên đổi chiều, ta được $x<2$.\n\nVậy nghiệm của bất phương trình là $x<2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002154",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $(x-2)^3+6x^2\\ge x^3+7(2x-1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển $(x-2)^3$ bằng hằng đẳng thức thì các hạng tử $x^3$ và $x^2$ hai vế triệt tiêu, bất phương trình trở về bậc nhất.\n\n**Bước 1.** Khai triển lập phương của hiệu bằng hằng đẳng thức và phá ngoặc ở vế phải.\n\n**Bước 2.** Chuyển vế để triệt tiêu các hạng tử bậc cao rồi thu gọn.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$, đổi chiều nếu hệ số âm, rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $(x-2)^3+6x^2\\ge x^3+7(2x-1)$.\n\nSuy ra $x^3-6x^2+12x-8+6x^2\\ge x^3+14x-7$.\n\nSuy ra $x^3+12x-8\\ge x^3+14x-7$.\n\nChuyển vế, ta được $12x-14x\\ge-7+8$.\n\nSuy ra $-2x\\ge1$.\n\nChia hai vế cho $-2<0$ nên đổi chiều, ta được $x\\le-\\dfrac{1}{2}$.\n\nVậy nghiệm của bất phương trình là $x\\le-\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002155",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $(x+2)^2-4(x-3)\\le(x+1)(x-1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển bằng hằng đẳng thức thì hạng tử $x^2$ và $x$ ở hai vế triệt tiêu hết, còn lại một bất đẳng thức giữa hai số không chứa $x$.\n\n**Bước 1.** Khai triển bình phương của tổng, phá ngoặc và dùng hằng đẳng thức hiệu hai bình phương ở vế phải.\n\n**Bước 2.** Thu gọn mỗi vế rồi chuyển vế để các hạng tử chứa $x$ triệt tiêu.\n\n**Bước 3.** Xét bất đẳng thức giữa hai số còn lại đúng hay sai để kết luận bất phương trình có nghiệm hay vô nghiệm.\n\n**Phần 2. Trình bày**\n\nTa có $(x+2)^2-4(x-3)\\le(x+1)(x-1)$.\n\nSuy ra $x^2+4x+4-4x+12\\le x^2-1$.\n\nSuy ra $x^2+16\\le x^2-1$.\n\nChuyển vế, ta được $16\\le-1$.\n\nBất đẳng thức $16\\le-1$ sai với mọi $x$.\n\nVậy bất phương trình đã cho vô nghiệm.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002161",
+  "loai": "tra_loi_ngan",
+  "de": "Tích của hai số tự nhiên liên tiếp lớn hơn tổng của chúng là $109$. Tìm số bé hơn.",
+  "dap_an": "11",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai số tự nhiên liên tiếp có thể viết bằng một ẩn là $x$ và $x+1$, nên \"tích lớn hơn tổng $109$\" là một phương trình bậc hai một ẩn đưa được về phương trình tích.\n\n**Bước 1.** Gọi số bé là $x$ rồi viết số lớn theo $x$ và nêu điều kiện $x$ là số tự nhiên.\n\n**Bước 2.** Lập phương trình từ điều kiện tích hơn tổng $109$.\n\n**Bước 3.** Thu gọn rồi phân tích vế trái thành tích bằng cách tách hạng tử để giải phương trình.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện số tự nhiên rồi kết luận.\n\n**Phần 2. Trình bày**\n\nGọi số bé là $x$ ($x\\in\\mathbb{N}$), khi đó số lớn là $x+1$.\n\nTích của hai số là $x(x+1)$, tổng của hai số là $x+(x+1)=2x+1$.\n\nTheo đề bài, ta có phương trình $x(x+1)-(2x+1)=109$.\n\nSuy ra $x^2+x-2x-1=109$.\n\nSuy ra $x^2-x-110=0$.\n\nSuy ra $x^2+10x-11x-110=0$.\n\nSuy ra $x(x+10)-11(x+10)=0$.\n\nSuy ra $(x+10)(x-11)=0$.\n\nDo đó $x=-10$ hoặc $x=11$.\n\n• $x=-10$ không phải số tự nhiên nên bị loại.\n\n• $x=11$ thoả mãn điều kiện.\n\nVậy số bé hơn là $11$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002162",
+  "loai": "tra_loi_ngan",
+  "de": "Một người công nhân phải hoàn thành $168$ sản phẩm theo kế hoạch. Do cải tiến kỹ thuật nên thực tế mỗi giờ người đó đã làm nhiều hơn $4$ sản phẩm so với số sản phẩm làm trong một giờ theo kế hoạch. Vì vậy, người đó hoàn thành công việc sớm hơn $1$ giờ so với dự định. Hỏi theo kế hoạch, mỗi giờ người công nhân phải hoàn thành bao nhiêu sản phẩm?",
+  "dap_an": "24",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng số sản phẩm chia cho năng suất, nên hiệu giữa thời gian theo kế hoạch và thời gian thực tế bằng $1$ giờ là một phương trình chứa ẩn ở mẫu.\n\n**Bước 1.** Gọi năng suất theo kế hoạch là $x$ rồi biểu diễn năng suất thực tế theo $x$.\n\n**Bước 2.** Biểu diễn thời gian làm theo kế hoạch và thời gian làm thực tế bằng cách lấy $168$ chia cho năng suất tương ứng.\n\n**Bước 3.** Lập phương trình từ việc thời gian thực tế ít hơn $1$ giờ, khử mẫu để được phương trình bậc hai.\n\n**Bước 4.** Phân tích thành tích để giải rồi đối chiếu điều kiện $x>0$ và kết luận.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm mỗi giờ người công nhân phải làm theo kế hoạch là $x$ (sản phẩm; $x>0$).\n\nThực tế mỗi giờ người đó làm được $x+4$ sản phẩm.\n\nThời gian làm theo kế hoạch là $\\dfrac{168}{x}$ (giờ), thời gian làm thực tế là $\\dfrac{168}{x+4}$ (giờ).\n\nNgười đó hoàn thành sớm hơn $1$ giờ nên ta có $\\dfrac{168}{x}-\\dfrac{168}{x+4}=1$.\n\nQuy đồng khử mẫu, ta được $168(x+4)-168x=x(x+4)$.\n\nSuy ra $672=x^2+4x$.\n\nSuy ra $x^2+4x-672=0$.\n\nSuy ra $x^2+28x-24x-672=0$.\n\nSuy ra $x(x+28)-24(x+28)=0$.\n\nSuy ra $(x+28)(x-24)=0$.\n\nDo đó $x=-28$ hoặc $x=24$.\n\n• $x=-28$ không thoả mãn điều kiện $x>0$ nên bị loại.\n\n• $x=24$ thoả mãn điều kiện.\n\nVậy theo kế hoạch, mỗi giờ người công nhân phải hoàn thành $24$ sản phẩm.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002163",
+  "loai": "tra_loi_ngan",
+  "de": "Một miếng bìa hình chữ nhật có chiều rộng bằng $\\dfrac{5}{6}$ chiều dài. Nếu chiều rộng giảm đi $6\\ \\text{cm}$ và chiều dài giảm đi $3\\ \\text{cm}$ thì ta được hình chữ nhật mới có diện tích bằng nửa hình chữ nhật ban đầu. Tính chu vi miếng bìa (đơn vị: cm).",
+  "dap_an": "66",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chiều rộng bằng $\\dfrac{5}{6}$ chiều dài nên gọi chiều dài là $6k$ thì chiều rộng là $5k$, chỉ còn một ẩn $k$; diện tích mới bằng nửa diện tích cũ cho một phương trình bậc hai đưa được về phương trình tích.\n\n**Bước 1.** Gọi hai kích thước theo cùng một ẩn dựa vào tỉ số $\\dfrac{5}{6}$ và nêu điều kiện để các kích thước mới còn dương.\n\n**Bước 2.** Viết kích thước mới và lập phương trình từ việc diện tích mới bằng một nửa diện tích ban đầu.\n\n**Bước 3.** Khai triển, thu gọn rồi phân tích vế trái thành tích để giải phương trình.\n\n**Bước 4.** Loại nghiệm không thoả điều kiện, tính hai kích thước rồi tính chu vi.\n\n**Phần 2. Trình bày**\n\nGọi chiều dài miếng bìa là $6k$ (cm), khi đó chiều rộng là $5k$ (cm).\n\nKích thước mới phải dương nên $5k-6>0$ và $6k-3>0$, suy ra $k>\\dfrac{6}{5}$.\n\nDiện tích ban đầu là $6k \\cdot 5k=30k^2$ ($\\text{cm}^2$).\n\nDiện tích hình chữ nhật mới là $(5k-6)(6k-3)$ ($\\text{cm}^2$).\n\nTheo đề bài, ta có $(5k-6)(6k-3)=\\dfrac{1}{2} \\cdot 30k^2$.\n\nSuy ra $30k^2-15k-36k+18=15k^2$.\n\nSuy ra $15k^2-51k+18=0$.\n\nChia hai vế cho $3$, ta được $5k^2-17k+6=0$.\n\nSuy ra $5k^2-15k-2k+6=0$.\n\nSuy ra $5k(k-3)-2(k-3)=0$.\n\nSuy ra $(k-3)(5k-2)=0$.\n\nDo đó $k=3$ hoặc $k=\\dfrac{2}{5}$.\n\n• $k=\\dfrac{2}{5}$ không thoả mãn điều kiện $k>\\dfrac{6}{5}$ nên bị loại.\n\n• $k=3$ thoả mãn điều kiện.\n\nVới $k=3$, chiều dài là $18\\ \\text{cm}$, chiều rộng là $15\\ \\text{cm}$.\n\nChu vi miếng bìa là $2(18+15)=66$ (cm).\n\nVậy chu vi miếng bìa là $66\\ \\text{cm}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002166",
+  "loai": "tu_luan",
+  "de": "Bác An gửi tiền tiết kiệm kỳ hạn $1$ năm với lãi suất $6{,}5\\%$/năm. Sau $12$ tháng, bác An muốn nhận được tổng cộng ít nhất là $53\\ 950\\ 000$ đồng. Hỏi bác An phải gửi ít nhất bao nhiêu tiền để đạt được số tiền đó?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau một năm cả gốc và lãi là số tiền gửi nhân với $1$ cộng lãi suất, và \"ít nhất\" nghĩa là số này lớn hơn hoặc bằng $53\\ 950\\ 000$, nên ta lập một bất phương trình bậc nhất.\n\n**Bước 1.** Gọi số tiền gửi ban đầu là ẩn rồi viết số tiền cả gốc và lãi sau $12$ tháng theo ẩn đó.\n\n**Bước 2.** Lập bất phương trình từ điều kiện số tiền nhận được ít nhất là $53\\ 950\\ 000$ đồng.\n\n**Bước 3.** Giải bất phương trình rồi chọn số tiền nguyên nhỏ nhất thoả mãn để trả lời câu hỏi \"ít nhất\".\n\n**Phần 2. Trình bày**\n\nGọi số tiền bác An gửi là $x$ (đồng; $x>0$).\n\nSau $12$ tháng, cả gốc và lãi là $x+6{,}5\\% \\cdot x=1{,}065x$ (đồng).\n\nBác An muốn nhận ít nhất $53\\ 950\\ 000$ đồng nên ta có $1{,}065x\\ge53\\ 950\\ 000$.\n\nChia hai vế cho $1{,}065>0$, ta được $x\\ge\\dfrac{53\\ 950\\ 000}{1{,}065}=50\\ 657\\ 276{,}99\\ldots$\n\nVì số tiền gửi là số nguyên đồng nên số tiền ít nhất thoả mãn là $50\\ 657\\ 277$ đồng.\n\nVậy bác An phải gửi ít nhất $50\\ 657\\ 277$ đồng.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002167",
+  "loai": "tra_loi_ngan",
+  "de": "Người ta dùng một loại xe tải để chở nước ngọt cho một nhà máy. Mỗi thùng nước ngọt $24$ lon nặng trung bình $8\\ \\text{kg}$. Theo khuyến nghị, trọng tải của xe (tức là tổng khối lượng tối đa cho phép mà xe có thể chở) là $5{,}25$ tấn. Hỏi mỗi xe có thể chở tối đa bao nhiêu thùng nước ngọt, biết bác tài nặng $82\\ \\text{kg}$?",
+  "dap_an": "646",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng khối lượng của bác tài và các thùng nước phải không vượt quá trọng tải của xe, nên ta lập một bất phương trình bậc nhất; cần đổi tấn ra kilôgam trước khi so sánh.\n\n**Bước 1.** Đổi trọng tải của xe từ tấn sang kilôgam để mọi đại lượng cùng đơn vị.\n\n**Bước 2.** Gọi số thùng nước ngọt chở được là ẩn rồi viết tổng khối lượng của các thùng cộng với bác tài.\n\n**Bước 3.** Lập bất phương trình từ điều kiện tổng khối lượng không vượt quá trọng tải rồi giải.\n\n**Bước 4.** Chọn số thùng nguyên lớn nhất thoả mãn bất phương trình để trả lời câu hỏi \"tối đa\".\n\n**Phần 2. Trình bày**\n\nĐổi $5{,}25$ tấn $=5\\ 250\\ \\text{kg}$.\n\nGọi số thùng nước ngọt xe chở được là $x$ (thùng; $x\\in\\mathbb{N}$).\n\nKhối lượng của $x$ thùng nước ngọt là $8x$ ($\\text{kg}$).\n\nTổng khối lượng xe chở, kể cả bác tài, là $8x+82$ ($\\text{kg}$).\n\nTổng khối lượng này không vượt quá trọng tải của xe nên ta có $8x+82\\le5\\ 250$.\n\nSuy ra $8x\\le5\\ 168$.\n\nSuy ra $x\\le646$.\n\nVì $x$ là số tự nhiên nên $x$ lớn nhất thoả mãn là $646$.\n\nVậy mỗi xe có thể chở tối đa $646$ thùng nước ngọt.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Du (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002186",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $(x-3)(3x+2)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái đã là tích hai thừa số, vế phải bằng $0$, nên có thể cho từng thừa số bằng $0$.\n\n**Bước 1.** Nhận ra phương trình đã ở dạng phương trình tích $A\\cdot B=0$.\n\n**Bước 2.** Cho từng thừa số bằng $0$ rồi giải hai phương trình bậc nhất một ẩn nhận được.\n\n**Bước 3.** Kết luận đủ cả hai nghiệm.\n\n**Phần 2. Trình bày**\n\n$(x-3)(3x+2)=0$\n\nSuy ra $x-3=0$ hoặc $3x+2=0$.\n\n• $x-3=0$ suy ra $x=3$\n\n• $3x+2=0$ suy ra $x=-\\dfrac{2}{3}$\n\nVậy phương trình đã cho có hai nghiệm là $x=3$ và $x=-\\dfrac{2}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002187",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $2x(-x+3)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là tích của ba thừa số, chỉ cần một thừa số bằng $0$ là cả tích bằng $0$.\n\n**Bước 1.** Nhận ra tích $2x\\cdot(-x+3)$ nên chỉ xét hai thừa số chứa ẩn là $x$ và $-x+3$ (thừa số $2$ khác $0$).\n\n**Bước 2.** Cho từng thừa số chứa ẩn bằng $0$ rồi giải.\n\n**Bước 3.** Kết luận đủ hai nghiệm.\n\n**Phần 2. Trình bày**\n\n$2x(-x+3)=0$\n\nSuy ra $x=0$ hoặc $-x+3=0$.\n\n• $x=0$\n\n• $-x+3=0$ suy ra $x=3$\n\nVậy phương trình đã cho có hai nghiệm là $x=0$ và $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002188",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $(x^2+2025)(3-6x)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thừa số $x^2+2025$ luôn dương nên không thể bằng $0$, chỉ còn thừa số kia cho nghiệm.\n\n**Bước 1.** Nhận ra phương trình tích và xét xem thừa số $x^2+2025$ có thể bằng $0$ hay không.\n\n**Bước 2.** Loại thừa số vô nghiệm, cho thừa số còn lại bằng $0$ rồi giải phương trình bậc nhất.\n\n**Bước 3.** Kết luận phương trình có nghiệm duy nhất.\n\n**Phần 2. Trình bày**\n\n$(x^2+2025)(3-6x)=0$\n\nVì $x^2\\ge0$ nên $x^2+2025\\ge2025>0$ với mọi $x$, do đó $x^2+2025\\ne0$.\n\nSuy ra $3-6x=0$\n\n$6x=3$\n\n$x=\\dfrac{1}{2}$\n\nVậy phương trình đã cho có nghiệm là $x=\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002189",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $(x^2-9)(-3x-2)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thừa số $x^2-9$ là hiệu hai bình phương nên còn phân tích tiếp được, phương trình thành tích của ba thừa số bậc nhất.\n\n**Bước 1.** Phân tích $x^2-9$ thành tích hai nhị thức bằng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 2.** Cho từng thừa số bậc nhất bằng $0$ rồi giải ba phương trình.\n\n**Bước 3.** Kết luận đủ ba nghiệm.\n\n**Phần 2. Trình bày**\n\n$(x^2-9)(-3x-2)=0$\n\n$(x-3)(x+3)(-3x-2)=0$\n\nSuy ra $x-3=0$ hoặc $x+3=0$ hoặc $-3x-2=0$.\n\n• $x-3=0$ suy ra $x=3$\n\n• $x+3=0$ suy ra $x=-3$\n\n• $-3x-2=0$ suy ra $x=-\\dfrac{2}{3}$\n\nVậy phương trình đã cho có ba nghiệm là $x=3$, $x=-3$ và $x=-\\dfrac{2}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002190",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $3x(x-6)+8(x-6)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử cùng chứa thừa số $x-6$, nên đặt nhân tử chung để đưa về phương trình tích.\n\n**Bước 1.** Nhìn ra thừa số chung $x-6$ của hai hạng tử ở vế trái.\n\n**Bước 2.** Đặt $x-6$ làm nhân tử chung, được phương trình tích.\n\n**Bước 3.** Giải từng phương trình bậc nhất rồi kết luận đủ hai nghiệm.\n\n**Chú ý:** không chia hai vế cho $x-6$ vì sẽ làm mất nghiệm.\n\n**Phần 2. Trình bày**\n\n$3x(x-6)+8(x-6)=0$\n\n$(x-6)(3x+8)=0$\n\nSuy ra $x-6=0$ hoặc $3x+8=0$.\n\n• $x-6=0$ suy ra $x=6$\n\n• $3x+8=0$ suy ra $x=-\\dfrac{8}{3}$\n\nVậy phương trình đã cho có hai nghiệm là $x=6$ và $x=-\\dfrac{8}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002191",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $(2x-7)^2-(3x+1)^2=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là hiệu hai bình phương, phân tích được thành tích hai nhị thức.\n\n**Bước 1.** Nhận ra dạng $A^2-B^2$ với $A=2x-7$ và $B=3x+1$.\n\n**Bước 2.** Phân tích thành $(A-B)(A+B)$ rồi thu gọn từng thừa số.\n\n**Bước 3.** Cho từng thừa số bằng $0$, giải rồi kết luận đủ hai nghiệm.\n\n**Phần 2. Trình bày**\n\n$(2x-7)^2-(3x+1)^2=0$\n\n$[(2x-7)-(3x+1)][(2x-7)+(3x+1)]=0$\n\n$(-x-8)(5x-6)=0$\n\nSuy ra $-x-8=0$ hoặc $5x-6=0$.\n\n• $-x-8=0$ suy ra $x=-8$\n\n• $5x-6=0$ suy ra $x=\\dfrac{6}{5}$\n\nVậy phương trình đã cho có hai nghiệm là $x=-8$ và $x=\\dfrac{6}{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002192",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $(x-5)(x+2)=x^2-5x$.",
+  "dap_an": "5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai vế đều có $x^2$, nên khi khai triển và chuyển vế các số hạng bậc hai triệt tiêu, còn phương trình bậc nhất.\n\n**Bước 1.** Khai triển tích ở vế trái.\n\n**Bước 2.** Chuyển các hạng tử chứa $x$ sang một vế, hạng tử tự do sang vế kia, thu gọn.\n\n**Bước 3.** Giải phương trình bậc nhất nhận được rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$(x-5)(x+2)=x^2-5x$\n\n$x^2+2x-5x-10=x^2-5x$\n\n$x^2-3x-10=x^2-5x$\n\n$-3x+5x=10$\n\n$2x=10$\n\n$x=5$\n\nVậy phương trình đã cho có nghiệm là $x=5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002193",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $x^2-9-(x+3)(3x+1)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x^2-9=(x-3)(x+3)$ và hạng tử kia cũng chứa thừa số $x+3$, nên đặt nhân tử chung $x+3$.\n\n**Bước 1.** Phân tích $x^2-9$ thành tích để thấy thừa số chung $x+3$.\n\n**Bước 2.** Đặt $x+3$ làm nhân tử chung rồi thu gọn biểu thức trong ngoặc còn lại.\n\n**Bước 3.** Cho từng thừa số bằng $0$, giải rồi kết luận đủ hai nghiệm.\n\n**Phần 2. Trình bày**\n\n$x^2-9-(x+3)(3x+1)=0$\n\n$(x-3)(x+3)-(x+3)(3x+1)=0$\n\n$(x+3)[(x-3)-(3x+1)]=0$\n\n$(x+3)(-2x-4)=0$\n\nSuy ra $x+3=0$ hoặc $-2x-4=0$.\n\n• $x+3=0$ suy ra $x=-3$\n\n• $-2x-4=0$ suy ra $x=-2$\n\nVậy phương trình đã cho có hai nghiệm là $x=-3$ và $x=-2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002194",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình chứa ẩn ở mẫu: $\\dfrac{9}{x}+\\dfrac{2x}{x+5}=2$.",
+  "dap_an": "45",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có ẩn ở mẫu, phải nêu điều kiện xác định, quy đồng khử mẫu rồi đối chiếu nghiệm với điều kiện.\n\n**Bước 1.** Tìm điều kiện để các mẫu $x$ và $x+5$ khác $0$.\n\n**Bước 2.** Quy đồng hai phân thức ở vế trái về mẫu chung $x(x+5)$ rồi khử mẫu.\n\n**Bước 3.** Khai triển, thu gọn thành phương trình bậc nhất và giải.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne0$ và $x\\ne-5$.\n\nQuy đồng mẫu về $x(x+5)$, ta được $\\dfrac{9(x+5)+2x\\cdot x}{x(x+5)}=\\dfrac{2x(x+5)}{x(x+5)}$.\n\nKhử mẫu, ta được $9(x+5)+2x^2=2x(x+5)$.\n\n$9x+45+2x^2=2x^2+10x$\n\n$9x+45=10x$\n\n$x=45$\n\nGiá trị $x=45$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm là $x=45$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002195",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình chứa ẩn ở mẫu: $\\dfrac{2}{2x+1}+\\dfrac{1}{x+1}=\\dfrac{3x-2}{(2x+1)(x+1)}$.",
+  "dap_an": "-5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu của vế phải chính là tích hai mẫu ở vế trái, nên chọn nó làm mẫu chung.\n\n**Bước 1.** Nêu điều kiện để $2x+1$ và $x+1$ khác $0$.\n\n**Bước 2.** Quy đồng vế trái về mẫu chung $(2x+1)(x+1)$ rồi khử mẫu.\n\n**Bước 3.** Giải phương trình bậc nhất thu được.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne-\\dfrac{1}{2}$ và $x\\ne-1$.\n\nQuy đồng vế trái, ta được $\\dfrac{2(x+1)+(2x+1)}{(2x+1)(x+1)}=\\dfrac{3x-2}{(2x+1)(x+1)}$.\n\nKhử mẫu, ta được $2(x+1)+(2x+1)=3x-2$.\n\n$4x+3=3x-2$\n\n$x=-5$\n\nGiá trị $x=-5$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm là $x=-5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002196",
+  "loai": "tu_luan",
+  "de": "Giải phương trình chứa ẩn ở mẫu: $\\dfrac{x}{x+3}+\\dfrac{2}{x-3}=\\dfrac{-2x-6}{x^2-9}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x^2-9=(x-3)(x+3)$ là mẫu chung; sau khi khử mẫu được phương trình bậc hai, đưa vế trái về dạng bình phương cộng một số để xét.\n\n**Bước 1.** Phân tích $x^2-9$ thành tích và nêu điều kiện xác định.\n\n**Bước 2.** Quy đồng vế trái về mẫu chung $(x-3)(x+3)$ rồi khử mẫu.\n\n**Bước 3.** Thu gọn về dạng $x^2+x+12=0$ và biến đổi vế trái thành bình phương cộng một số dương.\n\n**Bước 4.** So sánh vế trái với $0$ (dựa vào bình phương luôn không âm) rồi kết luận về nghiệm của phương trình.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne3$ và $x\\ne-3$.\n\nTa có $x^2-9=(x-3)(x+3)$, quy đồng vế trái, ta được $\\dfrac{x(x-3)+2(x+3)}{(x-3)(x+3)}=\\dfrac{-2x-6}{(x-3)(x+3)}$.\n\nKhử mẫu, ta được $x(x-3)+2(x+3)=-2x-6$.\n\n$x^2-3x+2x+6=-2x-6$\n\n$x^2-x+6+2x+6=0$\n\n$x^2+x+12=0$\n\n$\\left(x+\\dfrac{1}{2}\\right)^2+\\dfrac{47}{4}=0$\n\nVì $\\left(x+\\dfrac{1}{2}\\right)^2\\ge0$ nên $\\left(x+\\dfrac{1}{2}\\right)^2+\\dfrac{47}{4}\\ge\\dfrac{47}{4}>0$ với mọi $x$.\n\nVậy phương trình đã cho vô nghiệm.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002197",
+  "loai": "tu_luan",
+  "de": "Giải phương trình chứa ẩn ở mẫu: $\\dfrac{3}{x+4}+\\dfrac{x-12}{16-x^2}=\\dfrac{-2x}{x-4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $16-x^2=-(x-4)(x+4)$, đổi dấu mẫu để mọi phân thức cùng có mẫu chung $(x-4)(x+4)$.\n\n**Bước 1.** Phân tích $16-x^2$ thành tích và nêu điều kiện xác định.\n\n**Bước 2.** Đổi dấu phân thức thứ hai, quy đồng rồi khử mẫu.\n\n**Bước 3.** Đưa về phương trình bậc hai khuyết hạng tử tự do, phân tích thành nhân tử và giải.\n\n**Bước 4.** Đối chiếu từng nghiệm với điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne4$ và $x\\ne-4$.\n\nTa có $16-x^2=-(x-4)(x+4)$ nên phương trình trở thành\n\n$\\dfrac{3}{x+4}-\\dfrac{x-12}{(x-4)(x+4)}=\\dfrac{-2x}{x-4}$\n\nQuy đồng mẫu về $(x-4)(x+4)$, ta được $\\dfrac{3(x-4)-(x-12)}{(x-4)(x+4)}=\\dfrac{-2x(x+4)}{(x-4)(x+4)}$.\n\nKhử mẫu, ta được $3(x-4)-(x-12)=-2x(x+4)$.\n\n$3x-12-x+12=-2x^2-8x$\n\n$2x=-2x^2-8x$\n\n$2x^2+10x=0$\n\n$2x(x+5)=0$\n\nSuy ra $x=0$ hoặc $x+5=0$, tức là $x=0$ hoặc $x=-5$.\n\nCả hai giá trị đều thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có hai nghiệm là $x=0$ và $x=-5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002198",
+  "loai": "tu_luan",
+  "de": "Giải phương trình chứa ẩn ở mẫu: $\\dfrac{1}{x+1}=\\dfrac{3x}{x^3+1}+\\dfrac{x}{x^2-x+1}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x^3+1=(x+1)(x^2-x+1)$ chứa cả hai mẫu còn lại nên là mẫu chung.\n\n**Bước 1.** Phân tích $x^3+1$ bằng hằng đẳng thức tổng hai lập phương và nêu điều kiện xác định.\n\n**Bước 2.** Quy đồng ba phân thức về mẫu chung $(x+1)(x^2-x+1)$ rồi khử mẫu.\n\n**Bước 3.** Triệt tiêu $x^2$ hai vế, giải phương trình bậc nhất còn lại.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne-1$ (vì $x^2-x+1=\\left(x-\\dfrac{1}{2}\\right)^2+\\dfrac{3}{4}>0$ với mọi $x$).\n\nTa có $x^3+1=(x+1)(x^2-x+1)$, quy đồng mẫu về $(x+1)(x^2-x+1)$, ta được\n\n$\\dfrac{x^2-x+1}{(x+1)(x^2-x+1)}=\\dfrac{3x}{(x+1)(x^2-x+1)}+\\dfrac{x(x+1)}{(x+1)(x^2-x+1)}$\n\nKhử mẫu, ta được $x^2-x+1=3x+x(x+1)$.\n\n$x^2-x+1=x^2+4x$\n\n$-x-4x=-1$\n\n$-5x=-1$\n\n$x=\\dfrac{1}{5}$\n\nGiá trị $x=\\dfrac{1}{5}$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm là $x=\\dfrac{1}{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002199",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình chứa ẩn ở mẫu: $\\dfrac{2}{x^2-4}-\\dfrac{1}{x(x-2)}+\\dfrac{x-4}{x(x+2)}=0$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu chung là $x(x-2)(x+2)$; sau khi khử mẫu được phương trình bậc hai, một nghiệm có thể vi phạm điều kiện xác định.\n\n**Bước 1.** Phân tích $x^2-4$ thành tích và nêu điều kiện để mọi mẫu khác $0$.\n\n**Bước 2.** Quy đồng ba phân thức về mẫu chung $x(x-2)(x+2)$ rồi khử mẫu.\n\n**Bước 3.** Thu gọn thành phương trình bậc hai, phân tích thành nhân tử và giải.\n\n**Bước 4.** Loại giá trị vi phạm điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne0$, $x\\ne2$ và $x\\ne-2$.\n\nTa có $x^2-4=(x-2)(x+2)$, quy đồng mẫu về $x(x-2)(x+2)$ và khử mẫu, ta được\n\n$2x-(x+2)+(x-4)(x-2)=0$\n\n$2x-x-2+x^2-6x+8=0$\n\n$x^2-5x+6=0$\n\n$(x-2)(x-3)=0$\n\nSuy ra $x-2=0$ hoặc $x-3=0$, tức là $x=2$ hoặc $x=3$.\n\nGiá trị $x=2$ không thoả mãn điều kiện xác định nên bị loại; giá trị $x=3$ thoả mãn.\n\nVậy phương trình đã cho có nghiệm là $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002200",
+  "loai": "tu_luan",
+  "de": "Giải phương trình chứa ẩn ở mẫu: $\\dfrac{12x+1}{6x-2}-\\dfrac{9x-5}{3x+1}=\\dfrac{108x-36x^2-9}{4(9x^2-1)}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $6x-2=2(3x-1)$ và $9x^2-1=(3x-1)(3x+1)$, nên mẫu chung là $4(3x-1)(3x+1)$.\n\n**Bước 1.** Phân tích các mẫu thành nhân tử và nêu điều kiện xác định.\n\n**Bước 2.** Quy đồng ba phân thức về mẫu chung $4(3x-1)(3x+1)$ rồi khử mẫu.\n\n**Bước 3.** Khai triển, thu gọn: các hạng tử bậc hai triệt tiêu, còn phương trình bậc nhất.\n\n**Bước 4.** Giải, đối chiếu điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne\\dfrac{1}{3}$ và $x\\ne-\\dfrac{1}{3}$.\n\nTa có $6x-2=2(3x-1)$ và $4(9x^2-1)=4(3x-1)(3x+1)$, quy đồng mẫu về $4(3x-1)(3x+1)$ và khử mẫu, ta được\n\n$2(12x+1)(3x+1)-4(9x-5)(3x-1)=108x-36x^2-9$\n\n$2(36x^2+15x+1)-4(27x^2-24x+5)=108x-36x^2-9$\n\n$72x^2+30x+2-108x^2+96x-20=108x-36x^2-9$\n\n$-36x^2+126x-18=108x-36x^2-9$\n\n$126x-108x=18-9$\n\n$18x=9$\n\n$x=\\dfrac{1}{2}$\n\nGiá trị $x=\\dfrac{1}{2}$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm là $x=\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+ }
+]

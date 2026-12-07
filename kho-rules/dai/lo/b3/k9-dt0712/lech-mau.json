@@ -1,0 +1,50 @@
+[
+ {
+  "ma_cau": "T109000000528",
+  "may": "NDB00727",
+  "nguoi": "NDB00728",
+  "ly_do": "BPT bậc nhất gọn sẵn, chỉ chuyển vế"
+ },
+ {
+  "ma_cau": "T109000000027",
+  "may": "NDB03684",
+  "nguoi": "NDB00726",
+  "ly_do": "PT gọn sẵn, tách hạng tử đưa về tích."
+ },
+ {
+  "ma_cau": "T109000000094",
+  "may": "NDB00715",
+  "nguoi": "NDB00719",
+  "ly_do": "vượt mức 15%, 20% so kế hoạch"
+ },
+ {
+  "ma_cau": "T109000000649",
+  "may": "NDB03684",
+  "nguoi": "NDB00726",
+  "ly_do": "PT khuyết c, đặt nhân tử chung."
+ },
+ {
+  "ma_cau": "T109000000155",
+  "may": "NDB00736",
+  "nguoi": "NDB00720",
+  "ly_do": "chu vi 92 + một lần đổi kích thước, diện tích tăng"
+ },
+ {
+  "ma_cau": "T109010301011",
+  "may": "NDB00715",
+  "nguoi": "NDB00719",
+  "ly_do": "tăng 15%, 25% so kế hoạch, tổng kế hoạch"
+ },
+ {
+  "ma_cau": "T109000000273",
+  "may": "NDB00715",
+  "nguoi": "NDB00714",
+  "ly_do": "tăng 15%, 25% so kế hoạch, tổng kế hoạch"
+ },
+ {
+  "ma_cau": "T109000000097",
+  "may": "NDB00736",
+  "nguoi": "NDB00720",
+  "ly_do": "chu vi 80 + một lần đổi kích thước, diện tích"
+ }
+]

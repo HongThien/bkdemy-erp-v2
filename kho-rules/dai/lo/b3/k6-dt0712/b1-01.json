@@ -1,0 +1,1511 @@
+[
+ {
+  "ma_cau": "T1060000001046",
+  "loai": "tu_luan",
+  "de": "Cho $A=2+2^1+2^2+2^3+\\ldots+2^{60}$. Chứng minh rằng $A\\vdots 7,\\ A\\vdots 42$.",
+  "moc": "gom sáu số hạng liền nhau thành một nhóm: $2+2^2+\\dots+2^6$ cho một số vừa chia hết cho 7 vừa chia hết cho 42, và 60 chia hết cho 6 nên gom vừa đủ."
+ },
+ {
+  "ma_cau": "T1060000001053",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $a$ nhỏ nhất sao cho $a+1$ chia hết cho 2; $a$ chia hết cho tích của hai số nguyên tố liên tiếp và tích $2023a$ là số chính phương.",
+  "dap_an": "175",
+  "moc": "số chính phương có **mọi thừa số nguyên tố với số mũ chẵn**; dùng tính chất đó để biết $a$ bắt buộc có những thừa số nguyên tố nào, rồi chọn $a$ nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1060000001063",
+  "loai": "tu_luan",
+  "de": "Viết các số sau thành dạng tổng hai số nguyên tố: $43;30;32$.",
+  "moc": "thử tách số đã cho thành hai số nguyên tố, và nhớ rằng 2 là số nguyên tố chẵn duy nhất."
+ },
+ {
+  "ma_cau": "T1060000001064",
+  "loai": "tu_luan",
+  "de": "Không thực hiện phép tính, chứng minh số sau là hợp số:\n$A=2020.2021+5$ ; $B=10^{2020}-1$",
+  "moc": "hợp số là số lớn hơn 1 có **ít nhất 3 ước**, nên chỉ cần chỉ ra một ước khác 1 và khác chính nó."
+ },
+ {
+  "ma_cau": "T1060000001067",
+  "loai": "tu_luan",
+  "de": "Tìm tập hợp ước của mỗi số sau, sau đó chỉ ra những ước nào là số nguyên tố? $40$",
+  "moc": "tìm đủ các ước của số đã cho theo từng cặp, rồi chọn trong đó những ước chỉ có đúng hai ước."
+ },
+ {
+  "ma_cau": "T1060000001068",
+  "loai": "tu_luan",
+  "de": "Tìm tập hợp ước của mỗi số sau, sau đó chỉ ra những ước nào là số nguyên tố? $85$",
+  "moc": "tìm đủ các ước của số đã cho theo từng cặp, rồi chọn trong đó những ước chỉ có đúng hai ước."
+ },
+ {
+  "ma_cau": "T1060000001075",
+  "loai": "trac_nghiem",
+  "de": "Khẳng định nào sau đây là sai?",
+  "lua_chon": [
+   "Số $2$ là số nguyên tố chẵn duy nhất.",
+   "Các số tự nhiên có $1$ chữ số là số nguyên tố là $2;3;5;7$.",
+   "Phân tích số $20$ ra thừa số nguyên tố ta được $20=4.5$",
+   "Các số nguyên tố lớn hơn $2$ đều là số lẻ."
+  ],
+  "dap_an": "C",
+  "moc": "kiểm từng khẳng định, khẳng định nào có chỗ không đúng thì đó là câu cần chọn."
+ },
+ {
+  "ma_cau": "T1060000001091",
+  "loai": "tu_luan",
+  "de": "Thay dấu $*$ bởi chữ số thích hợp: $*.\\overline{**}=106$.",
+  "moc": "tích hai thừa số bằng 106 nên mỗi thừa số là một **ước** của 106; đối chiếu với số chữ số của từng thừa số."
+ },
+ {
+  "ma_cau": "T1060000001092",
+  "loai": "tu_luan",
+  "de": "Thay dấu $*$ bởi chữ số thích hợp: $\\overline{**}.\\overline{**}=377$.",
+  "moc": "hai thừa số hai chữ số có tích 377 nên cả hai đều là ước của 377 nằm trong khoảng từ 10 đến 99."
+ },
+ {
+  "ma_cau": "T1060000001094",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $a$ biết $1+2+3+\\dots+a=820$.",
+  "dap_an": "40",
+  "moc": "viết tổng theo thứ tự ngược lại rồi cộng từng cặp thẳng hàng, mỗi cặp có cùng một giá trị."
+ },
+ {
+  "ma_cau": "T1060000001104",
+  "loai": "trac_nghiem",
+  "de": "Cho hai tập hợp $A=\\{a; b\\}$ và $B=\\{c; d\\}$. Có thể viết được bao nhiêu tập hợp, mỗi tập hợp gồm một phần tử của tập hợp $A$ và một phần tử của tập hợp $B$",
+  "lua_chon": [
+   "$8$",
+   "$4$",
+   "$3$",
+   "$2$"
+  ],
+  "dap_an": "B",
+  "moc": "mỗi tập hợp cần lập gồm đúng hai phần tử, một phần tử lấy từ $A$ và một phần tử lấy từ $B$, nên ta ghép lần lượt từng phần tử của $A$ với từng phần tử của $B$."
+ },
+ {
+  "ma_cau": "T1060000001119",
+  "loai": "trac_nghiem",
+  "de": "Số dư trong phép chia $13456789$ cho $5$ là:",
+  "lua_chon": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "dap_an": "D",
+  "moc": "số dư khi chia cho 5 chỉ phụ thuộc **chữ số tận cùng**, nên tách số đã cho thành một số chia hết cho 5 cộng với một số nhỏ hơn 5."
+ },
+ {
+  "ma_cau": "T1060000001166",
+  "loai": "tu_luan",
+  "de": "Để chuẩn bị cho Hội khỏe Phù Đổng của trường, cô Tổng phụ trách mua một số chai nước khoáng cho các vận động viên. Biết số chai nước cô mua nhiều hơn $50$ chai và ít hơn $100$ chai.\na) Nếu xếp số chai nước đó vào các thùng, mỗi thùng $12$ chai thì vừa đủ, không thừa chai nào. Hỏi cô có thể đã mua bao nhiêu chai nước?\nb) Biết thêm rằng nếu chia đều số chai nước đó cho các đội, mỗi đội $9$ chai thì cũng vừa hết. Hỏi cô đã mua bao nhiêu chai nước?",
+  "moc": "\"xếp vào thùng vừa đủ\" nghĩa là số chai là **bội** của $12$; thêm điều kiện chia hết cho $9$ thì số chai là **bội chung** của $12$ và $9$."
+ },
+ {
+  "ma_cau": "T1060000001194",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng có hai loại khay nướng bánh. Loại khay thứ nhất chứa được $4$ chiếc bánh, loại khay thứ hai chứa được $6$ chiếc bánh.\na) Hôm qua cửa hàng dùng cả hai loại khay trên nướng bánh $11$ lần, mỗi khay đủ số bánh. Cửa hàng đã bán hết, giá mỗi bánh là 6000 đồng/1 chiếc. Hỏi cửa hàng thu về bao nhiêu tiền?\nb) Hôm nay, sau một số lần nướng bánh bằng cả hai loại khay trên, người bán hàng đếm được số bánh làm ra là $123$ chiếc. Hỏi người bán hàng đếm đúng hay sai? Biết mỗi lần nướng, mỗi khay đều xếp đủ số bánh.",
+  "moc": "ý a là bài toán nhân chia thường; ý b là chia hết của một tổng: mỗi khay luôn có số bánh chẵn nên tổng số bánh phải là số chẵn."
+ },
+ {
+  "ma_cau": "T1060000001195",
+  "loai": "tu_luan",
+  "de": "Cho $S=2.2^2+3.2^3+4.2^4+\\dots+2024.2^{2024}$. Chứng tỏ rằng tổng $S$ chia hết cho $2023$.",
+  "moc": "nhân $S$ với 2 rồi lấy $2S-S$ để các số hạng cùng luỹ thừa trừ được với nhau, chỉ còn tổng các luỹ thừa của 2."
+ },
+ {
+  "ma_cau": "T1060000001196",
+  "loai": "tra_loi_ngan",
+  "de": "Abel, Ben and Charlie took part in a competition which contained 30 questions. They had correctly answered 26, 23 and 18 questions, respectively. What is the least possible number of questions that were answered correctly by all 3 students?",
+  "dap_an": "7",
+  "moc": "để số câu cả ba bạn cùng đúng là ÍT NHẤT thì số câu có ít nhất một bạn làm sai phải NHIỀU NHẤT."
+ },
+ {
+  "ma_cau": "T1060000001209",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các số nguyên tố $p,\\ q$ sao cho $7p+q$ và $pq+11$ cũng là số nguyên tố.",
+  "moc": "tổng của hai số lẻ là số chẵn lớn hơn 2 nên không nguyên tố, do đó phải có một số bằng 2; sau đó xét số dư khi chia cho 3."
+ },
+ {
+  "ma_cau": "T1060000001210",
+  "loai": "tu_luan",
+  "de": "The results of a survey in class 6A showed that: 20 students like soccer (set A), 17 students like swimming (set B), and 36 students like volleyball (set C). In addition, 14 students like both soccer and swimming, 13 students like both swimming and volleyball, 15 students like both soccer and volleyball, 10 students like all three subjects, and 12 students don't like any of the subjects.\na) Represent the sets above using a Venn diagram.\nb) Calculate the total number of students in class 6A.",
+  "moc": "chia ba tập hợp thành các miền không giao nhau, điền số học sinh từ miền chung của cả ba tập ra ngoài rồi cộng tất cả các miền."
+ },
+ {
+  "ma_cau": "T1060000001223",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $a$ và $b$ thỏa mãn $(100a+3b+1)(2^a+10a+b)=225$.",
+  "moc": "nếu $a$ lớn thì tích rất lớn, vượt quá 225; nên chặn $a$ trước, sau đó chỉ còn một ẩn $b$ và dùng ước của 225."
+ },
+ {
+  "ma_cau": "T1060000001224",
+  "loai": "tu_luan",
+  "de": "A number sequence is shown below.\n$3,7,2,1,5,2,3,7,2,1,5,2,\\dots$\na) What is the sum of the first 122 numbers?\nb) What is the $140^{th}$ number?",
+  "moc": "dãy lặp lại theo từng nhóm 6 số $3;7;2;1;5;2$, nên chia số thứ tự cho 6 để biết có mấy nhóm đủ và còn thừa mấy số."
+ },
+ {
+  "ma_cau": "T1060000001631",
+  "loai": "tu_luan",
+  "de": "Cho $P$ là tập hợp các số nguyên lớn hơn $-3$ và nhỏ hơn 3. Khi đó\na) $P=\\{-2;-1;0;1;2\\}$\nb) $P=\\{x\\in\\mathbb{Z}\\mid -3<x\\le 3\\}$\nc) Tập hợp $P$ có 6 phần tử\nd) Tổng các phần tử của tập hợp $P$ bằng 0",
+  "moc": "liệt kê đúng tập $P$ trước rồi đối chiếu từng mệnh đề với tập đó."
+ },
+ {
+  "ma_cau": "T1060000001654",
+  "loai": "tu_luan",
+  "de": "a) Sắp xếp các số nguyên sau theo thứ tự tăng dần: $34$; $0$; $-23$; $-8$; $16$.\nb) Tìm $\\text{ƯCLN}(15,40)$.\nc) Viết tập hợp $B$ các số tự nhiên là bội chung của $15$ và $20$ nhỏ hơn $150$.",
+  "moc": "ý a so sánh số nguyên (âm nhỏ hơn 0, nhỏ hơn dương), ý b lấy thừa số chung mũ nhỏ nhất, ý c đưa về bội của BCNN."
+ },
+ {
+  "ma_cau": "T1060000001781",
+  "loai": "tu_luan",
+  "de": "Xét tính đúng sai của các khẳng định sau:\na) Số 250 chia hết cho cả 2, 3 và 5\nb) Phân tích số 20 ra thừa số nguyên tố ta được: $20=2^2.5$\nc) $\\text{ƯCLN}(28,42)=14$.\nd) $\\text{BCNN}(28,42)=84$.\ne) Tập hợp các số nguyên kí hiệu là $\\mathbb{Z}$\nf) Các số tự nhiên còn gọi là số nguyên dương\ng) Số nguyên âm nhỏ hơn số tự nhiên\nh) Hình bình hành có 2 trục đối xứng\ni) Đoạn thẳng AB, tam giác đều ABC, hình tròn tâm O đều có tâm đối xứng",
+  "moc": "xét từng khẳng định một, dùng đúng định nghĩa hoặc dấu hiệu tương ứng."
+ },
+ {
+  "ma_cau": "T1060000001813",
+  "loai": "tu_luan",
+  "de": "Cho $A=1+2+2^2+2^3+\\dots+2^{2019}$. Chứng tỏ: $A$ chia hết cho 3; 5; 31",
+  "moc": "nhóm các số hạng liên tiếp thành từng nhóm có tổng chia hết cho số cần chứng minh: nhóm 2 số (tổng 3), nhóm 4 số (tổng 15), nhóm 5 số (tổng 31)."
+ },
+ {
+  "ma_cau": "T1060000001814",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $(x+1)+(x+3)+(x+5)+\\dots+(x+99)=0$",
+  "dap_an": "-50",
+  "moc": "gom tất cả các $x$ lại và tính tổng các số lẻ từ 1 đến 99 bằng cách ghép cặp."
+ },
+ {
+  "ma_cau": "T1060000001950",
+  "loai": "tu_luan",
+  "de": "a) Tìm số đối của các số sau: $25$; $-7$; $-(-3)$; $0$; $-2-5$\nb) Sắp xếp theo thứ tự tăng dần của số nguyên sau: $3$; $-3$; $7$; $0$; $-5$; $-2018$\nc) Sắp xếp theo thứ tự giảm dần của số nguyên sau: $-13$; $0$; $21$; $-(-37)$; $-40+56$",
+  "moc": "viết mỗi số về dạng gọn nhất trước; số đối đổi dấu, còn so sánh thì số âm luôn nhỏ hơn số dương."
+ },
+ {
+  "ma_cau": "T1060000001955",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $n$ nhỏ nhất biết khi chia cho $11;17;29$ thì có số dư lần lượt là $6;12;24$.",
+  "dap_an": "5418",
+  "moc": "mỗi số chia hơn số dư đúng 5 đơn vị, nên cộng thêm 5 vào $n$ thì cả ba phép chia đều hết."
+ },
+ {
+  "ma_cau": "T1060000001957",
+  "loai": "tu_luan",
+  "de": "Cho $A=4+4^2+4^3+\\dots+4^{23}+4^{24}$. Chứng minh: $A\\vdots 20$; $A\\vdots 21$; $A\\vdots 420$.",
+  "moc": "nhóm các số hạng liên tiếp sao cho mỗi nhóm có tổng chia hết cho số cần chứng minh; với 420 thì tách thành hai số nguyên tố cùng nhau."
+ },
+ {
+  "ma_cau": "T1060000001959",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng với mọi số tự nhiên $n$, các số sau đây là hai số nguyên tố cùng nhau:\na) $n+2$ và $n+3$\nb) $2n+3$ và $3n+5$.",
+  "moc": "gọi $d$ là ước chung của hai số, rồi tạo hiệu để $n$ triệt tiêu, suy ra $d$ chia hết 1."
+ },
+ {
+  "ma_cau": "T1060000001965",
+  "loai": "tra_loi_ngan",
+  "de": "Năm sinh của Giáo sư Hoàng Tụy, người viết cuốn sách giáo khoa Hình học đầu tiên trong giai đoạn kháng chiến có dạng $\\overline{19xy}$. Biết năm sinh của ông là một số không chia hết cho 2, chia cho 5 dư 2, chia cho 9 dư 1. Em hãy tìm năm sinh của ông?",
+  "dap_an": "1927",
+  "moc": "chữ số tận cùng $y$ quyết định tính chia hết cho 2 và số dư khi chia cho 5; tổng các chữ số quyết định số dư khi chia cho 9."
+ },
+ {
+  "ma_cau": "T1060000001967",
+  "loai": "tu_luan",
+  "de": "Tìm 2 số tự nhiên $a,b$ biết rằng:\na) $\\text{ƯCLN}(a,b)=8$ và $a+b=32$.\nb) $\\text{ƯCLN}(a,b)=8$ và $ab=192$.\nc) $\\text{ƯCLN}(a,b)=15$ và $\\text{BCNN}(a,b)=300$",
+  "moc": "ý a), b): ƯCLN bằng 8 thì đặt $a=8m$, $b=8n$ với $m$, $n$ nguyên tố cùng nhau; ý c): $a$, $b$ đều là ước của 300 và bội của 15, rồi lọc theo thừa số nguyên tố."
+ },
+ {
+  "ma_cau": "T1060000002005",
+  "loai": "trac_nghiem",
+  "de": "Chọn khẳng định đúng trong các câu sau:",
+  "lua_chon": [
+   "$\\text{BCNN}$ của $a$ và $b$ là số nhỏ nhất trong tập hợp bội chung của $a$ và $b$.",
+   "$\\text{BCNN}(a,b,1)=\\text{BCNN}(a,b)$",
+   "Nếu $m\\vdots n$ thì $\\text{BCNN}(m,n)=n$",
+   "Nếu $\\text{ƯCLN}(x,y)=1$ thì $\\text{BCNN}(x,y)=1$."
+  ],
+  "dap_an": "B",
+  "moc": "kiểm từng phương án với định nghĩa $\\text{BCNN}$ là bội chung nhỏ nhất **khác 0**."
+ },
+ {
+  "ma_cau": "T1060000002016",
+  "loai": "tu_luan",
+  "de": "Điền dấu $>$, $<$, $=$ thích hợp vào ô trống:\na. $(-2)+(-3)\\ \\square\\ -4$\nb. $-10\\ \\square\\ (-3)+8$\nc. $18-(-13)\\ \\square\\ 5$\nd. $(-13)-3\\ \\square\\ -16$\ne. $(-8)-(-11)\\ \\square\\ (-8)+(-11)$\nf. $43-75\\ \\square\\ -33$\ng. $(-76).(-2)\\ \\square\\ 2.76$\nh. $-144\\ \\square\\ 12.(-12).11$",
+  "moc": "tính giá trị mỗi vế thành một số nguyên rồi so sánh hai số."
+ },
+ {
+  "ma_cau": "T1060000002017",
+  "loai": "tu_luan",
+  "de": "Hãy ghép mỗi ý của cột bên trái với một ý của cột bên phải sao cho được một khẳng định đúng:\n1. Trong tập hợp số tự nhiên, phép toán $a-b$ thực hiện được với\n2. Trong tập hợp số nguyên, phép toán $a-b$ thực hiện được với\n3. $a+c=b+c$\n4. $a+c=b$\n5. $a-c=b$\n6. Nếu $a.b>0$ thì\n7. Nếu $a.b<0$ thì\n8. Nếu $a.b=0$ thì\n9. Số đối của $a$\n10. Số chia hết cho cả $6$ và $8$\nA. $a$ và $b$ là hai số khác dấu\nB. $a=b$\nC. mọi $a,b$\nD. mọi $a,b$ trong đó $b\\ne 0$\nE. $c=a-b$\nF. điều kiện $a\\ge b$\nG. $c=a+b$\nH. $c=b-a$\nI. chia hết cho $24$\nJ. là khoảng cách từ $a$ tới $0$.\nK. là $-a$\nL. điều kiện $a>b$\nM. $a$ và $b$ là hai số cùng dấu\nN. $a=0$ hoặc $b=0$\nO. $a=0$ và $b=0$",
+  "moc": "ghép từng ý bằng cách nhớ lại quy tắc về phép trừ, số đối, dấu của tích và chia hết."
+ },
+ {
+  "ma_cau": "T1060000002018",
+  "loai": "tu_luan",
+  "de": "Các khẳng định sau đúng hay sai?\n1. Tập hợp các số nguyên được kí hiệu là $\\mathbb{Z}$.\n2. Các số tự nhiên còn được gọi là số nguyên dương.\n3. Tập hợp các số nguyên không âm bao gồm các số nguyên lớn hơn $0$.\n4. Tổng các số nguyên $x$ thỏa mãn $-6\\le x<4$ là $-9$.\n5. Số nguyên âm nhỏ hơn số tự nhiên.\n6. Nếu tổng $2$ số nguyên bằng $0$ thì cả hai số đó đều bằng $0$.\n7. Hình bình hành có $2$ trục đối xứng.\n8. Đoạn thẳng $AB$, tam giác đều $ABC$, hình tròn tâm $O$ đều có tâm đối xứng.",
+  "moc": "đối chiếu từng mệnh đề với khái niệm số nguyên, quy tắc cộng và tính đối xứng, tìm một ví dụ phản bác nếu mệnh đề sai."
+ },
+ {
+  "ma_cau": "T1060000002050",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $n$ nhỏ nhất biết $n$ chia cho $3;5;6$ lần lượt có số dư là $1;3;4$.",
+  "dap_an": "28",
+  "moc": "mỗi số dư đều kém số chia đúng $2$ đơn vị, nên cộng $n$ thêm $2$ thì chia hết cho cả ba số."
+ },
+ {
+  "ma_cau": "T1060000002056",
+  "loai": "tu_luan",
+  "de": "Cho $n\\in\\mathbb{N}^*$. Chứng minh rằng:\na. $n+3$ và $2n+5$ là hai số nguyên tố cùng nhau.\nb. $3n+3$ và $4n+9$ là hai số nguyên tố cùng nhau.\nc. $\\dfrac{2n+5}{2n+3}$ là phân số tối giản.",
+  "moc": "gọi $d$ là ước chung của hai số, rồi tạo hiệu hai số sao cho mất $n$ để thấy $d$ là ước của một số cụ thể."
+ },
+ {
+  "ma_cau": "T1060000002059",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất của biểu thức: $A=-(3x-1)^2+2$.",
+  "moc": "bình phương luôn không âm nên $-(3x-1)^2$ luôn không dương, từ đó $A$ có cận trên."
+ },
+ {
+  "ma_cau": "T1060000002130",
+  "loai": "tu_luan",
+  "de": "Tìm các chữ số $x$, $y$ sao cho: $\\overline{7x49y}\\vdots 5$ và $7$",
+  "moc": "chốt $y$ bằng điều kiện chia hết cho 5, rồi tách số thành các phần chia hết cho 7 cộng với một phần nhỏ để xét điều kiện chia hết cho 7."
+ },
+ {
+  "ma_cau": "T1060000002132",
+  "loai": "tu_luan",
+  "de": "Tìm các chữ số $x$, $y$ sao cho: $\\overline{x459y}$ chia cho 2; 5; 9 đều dư 1",
+  "moc": "số trừ đi 1 thì chia hết cho cả 2, 5 và 9, nên dùng các dấu hiệu chia hết cho số $\\overline{x459y}-1$."
+ },
+ {
+  "ma_cau": "T1060000002133",
+  "loai": "tu_luan",
+  "de": "Tổng (hiệu) sau là số nguyên tố hay hợp số, vì sao?\n1) $A=4.5.6+9.11.13$\n2) $B=7+7^2+7^3+7^4+7^5$\n3) $C=11.12.13+39$\n4) $D=\\overline{abab}+101$",
+  "moc": "tìm một số lớn hơn 1 là ước chung của mọi số hạng; tổng chia hết cho số đó và lớn hơn nó thì là hợp số."
+ },
+ {
+  "ma_cau": "T1060000002134",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng:\n1) $(13.12+26.27)\\vdots 13.33$\n2) $(6^5.5-3^5)\\vdots 53$\n3) $2+2^2+2^3+2^4+\\dots+2^{120}$ chia hết cho 7, 31, 17\n4) $(3^{4n+1}+2^{4n+1})\\vdots 5$",
+  "moc": "biến đổi biểu thức thành một tích có thừa số cần chia hết; với tổng nhiều luỹ thừa thì nhóm các số hạng liên tiếp theo số chia."
+ },
+ {
+  "ma_cau": "T1060000002136",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên nhỏ nhất chia 11; 17; 29 thì có dư lần lượt là 6; 12; 24.",
+  "dap_an": "5418",
+  "moc": "mỗi số chia thiếu đúng 5 đơn vị để chia hết, nên cộng số cần tìm thêm 5 thì chia hết cho cả ba số."
+ },
+ {
+  "ma_cau": "T1060000002138",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng với mọi số tự nhiên $n$, các số sau đây là hai số nguyên tố cùng nhau:\n1) $n+2$ và $n+3$\n2) $2n+1$ và $4n+3$\n3) $2n+3$ và $3n+5$",
+  "moc": "gọi $d$ là ước chung của hai số rồi chỉ ra $d$ chia hết cho 1, nên $d=1$."
+ },
+ {
+  "ma_cau": "T106000000214",
+  "loai": "tu_luan",
+  "de": "Cho $p$ và $p+2$ là các số nguyên tố ($p>3$). Chứng minh rằng $(p+1)\\vdots6$.",
+  "moc": "chứng minh $p+1$ chia hết cho **cả 2 và 3**, trong đó điều kiện \"$p+2$ cũng là số nguyên tố\" dùng để loại một trường hợp của phép chia $p$ cho 3."
+ },
+ {
+  "ma_cau": "T1060000002151",
+  "loai": "tu_luan",
+  "de": "Cho 12 quả bóng có ghi số và chia thành 4 rổ như hình vẽ (Rổ 1: $-3;19;-2$ · Rổ 2: $9;6;-4$ · Rổ 3: $-5;25;-7$ · Rổ 4: $-6;-2;22$). Hãy đổi chỗ các quả bóng từ rổ này sang rổ khác sao cho tổng các số ghi trên bóng ở các rổ bằng nhau. Em hãy giải thích cách làm.",
+  "moc": "tính tổng từng rổ và tổng chung, suy ra tổng mỗi rổ cần đạt, rồi tìm các cặp bóng đổi chỗ để rổ thừa giảm, rổ thiếu tăng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1060000002166",
+  "loai": "tu_luan",
+  "de": "Có 168 hạt vòng chất liệu và kích thước như nhau được xâu lại thành chuỗi các màu có quy luật như sau: 5 hạt đen, 4 hạt xanh, 3 hạt trắng; 5 hạt đen, 4 hạt xanh, 3 hạt trắng và cứ như vậy. Hỏi hạt thứ 150 có màu gì?",
+  "moc": "màu hạt lặp lại theo từng nhóm cố định, nên chia số thứ tự của hạt cho số hạt trong một nhóm rồi xem số dư."
+ },
+ {
+  "ma_cau": "T1060000002168",
+  "loai": "tu_luan",
+  "de": "Cho các số nguyên sau: $-7;5;-3;4;-1;2$\na) Biểu diễn các số nguyên trên trục số\nb) Sắp xếp các số nguyên sau theo thứ tự tăng dần:",
+  "moc": "trên trục nằm ngang, số nguyên âm nằm bên trái điểm 0, số nguyên dương nằm bên phải; số nằm bên trái thì nhỏ hơn số nằm bên phải."
+ },
+ {
+  "ma_cau": "T106000000217",
+  "loai": "trac_nghiem",
+  "de": "Trong các khẳng định sau, khẳng định đúng là:",
+  "lua_chon": [
+   "Có 5 số nguyên tố bé hơn 10.",
+   "Mọi số chẵn đều không là số nguyên tố.",
+   "Các số chia hết cho 3 thì chia hết cho 9.",
+   "Số 1 là ước của mọi số tự nhiên."
+  ],
+  "dap_an": "D",
+  "moc": "xét **từng** khẳng định và tìm phản ví dụ cho các khẳng định sai."
+ },
+ {
+  "ma_cau": "T1060000002184",
+  "loai": "tu_luan",
+  "de": "Cho các số nguyên sau: $-6;5;-2;3;-1;0;2;7$\na) Sắp xếp các số nguyên sau theo thứ tự giảm dần.\nb) Viết tập hợp $B$ gồm các phần tử là các số nguyên âm trong dãy số trên.\nc) Viết tập hợp $C$ gồm các phần tử là số đối của các phần tử thuộc tập hợp $B$.",
+  "moc": "sắp xếp bằng cách so sánh số âm, số 0, số dương; tập $C$ gồm các số đối của từng phần tử của $B$."
+ },
+ {
+  "ma_cau": "T1060000002198",
+  "loai": "trac_nghiem",
+  "de": "Cho số $M=\\overline{16*0}$. Chữ số thích hợp để $M$ chia hết cho $3,5,7$ là:",
+  "lua_chon": [
+   "$2$.",
+   "$8$.",
+   "$4$.",
+   "$5$."
+  ],
+  "dap_an": "B",
+  "moc": "chữ số $*$ phải thoả cả điều kiện chia hết cho 3 lẫn chia hết cho 7 nên thử từng phương án."
+ },
+ {
+  "ma_cau": "T1060000002200",
+  "loai": "trac_nghiem",
+  "de": "Nếu $a\\vdots m$ và $b\\vdots m$ và $m\\in\\mathbb{N}^*$ thì:",
+  "lua_chon": [
+   "$m$ là bội chung của $a$ và $b$.",
+   "$m$ là ước chung của $a$ và $b$.",
+   "$m=\\text{ƯCLN}(a,b)$.",
+   "$m=\\text{BCNN}(a,b)$."
+  ],
+  "dap_an": "B",
+  "moc": "\"$a$ chia hết cho $m$\" nghĩa là $m$ là ước của $a$."
+ },
+ {
+  "ma_cau": "T1060000002201",
+  "loai": "trac_nghiem",
+  "de": "$m$ là số tự nhiên nhỏ nhất khác 0 mà $m$ đều chia hết cho cả $a$ và $b$ thì:",
+  "lua_chon": [
+   "$m\\in\\text{BC}(a,b)$.",
+   "$m\\in\\text{ƯC}(a,b)$.",
+   "$m=\\text{ƯCLN}(a,b)$.",
+   "$m=\\text{BCNN}(a,b)$."
+  ],
+  "dap_an": "D",
+  "moc": "số đều chia hết cho cả $a$ và $b$ là bội chung, mà nhỏ nhất khác 0 thì là bội chung nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1060000002205",
+  "loai": "trac_nghiem",
+  "de": "Trong hai số sau, hai số nào là hai số nguyên tố cùng nhau?",
+  "lua_chon": [
+   "$2$ và $6$.",
+   "$3$ và $10$.",
+   "$6$ và $9$.",
+   "$15$ và $33$."
+  ],
+  "dap_an": "B",
+  "moc": "hai số nguyên tố cùng nhau khi ƯCLN của chúng bằng 1."
+ },
+ {
+  "ma_cau": "T1060000002211",
+  "loai": "trac_nghiem",
+  "de": "Trong các khẳng định sau, khẳng định nào đúng?",
+  "lua_chon": [
+   "$\\text{BCNN}$ của $a$ và $b$ là số lớn nhất trong tập hợp bội chung của $a$ và $b$.",
+   "$\\text{BCNN}(a,b,1)=\\text{BCNN}(a,b)$.",
+   "Nếu $m\\vdots n$ thì $\\text{BCNN}(m,n)=n$.",
+   "Nếu $\\text{ƯCLN}(x,y)=1$ thì $\\text{BCNN}(x,y)=1$."
+  ],
+  "dap_an": "B",
+  "moc": "kiểm từng khẳng định bằng định nghĩa BCNN và bằng ví dụ số cụ thể."
+ },
+ {
+  "ma_cau": "T1060000002228",
+  "loai": "trac_nghiem",
+  "de": "Có bao nhiêu số nguyên $x$ thỏa mãn $(x-7)(x+5)<0$?",
+  "lua_chon": [
+   "$4$.",
+   "$5$.",
+   "$6$.",
+   "$11$."
+  ],
+  "dap_an": "D",
+  "moc": "tích của hai số nguyên là số âm khi hai thừa số khác dấu, mà $x-7<x+5$ nên thừa số nhỏ hơn phải âm."
+ },
+ {
+  "ma_cau": "T1060000002230",
+  "loai": "tu_luan",
+  "de": "Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?\n1. Nếu mỗi số hạng của tổng chia hết cho $5$ thì tổng chia hết cho $5$.\n2. Nếu mỗi số hạng của tổng không chia hết cho $7$ thì tổng không chia hết cho $7$.\n3. Nếu tổng của hai số chia hết cho $7$ và một trong hai số đó chia hết cho $7$ thì số còn lại cũng chia hết cho $7$.\n4. Nếu hiệu của hai số chia hết cho $5$ và một trong hai số đó chia hết cho $5$ thì số còn lại chia hết cho $5$.\n5. Số chẵn không là số nguyên tố.\n6. Số nguyên tố lớn hơn $5$ thì không chia hết cho $5$.\n7. Ước chung lớn nhất của hai số lớn hơn $1$ là số nguyên tố.\n8. Số chia hết cho $3$ thì chia hết cho $9$.\n9. Nếu một thừa số của tích chia hết cho $7$ thì tích chia hết cho $7$.\n10. Tổng $673+957$ chia hết cho $2$ và $5$.\n11. Số $(2.5.6-2.29)$ là hợp số.\n12. $\\text{ƯCLN}(15,45,60)=15$.\n13. $\\text{BCNN}(4,45,60)=15$.\n14. Hai số $237$ và $873$ là hai số nguyên tố cùng nhau.\n15. Mọi số nguyên tố lớn hơn $5$ chỉ có thể tận cùng là $1;3;7;9$.\n16. Tổng của hai số nguyên đối nhau là $0$.\n17. Nếu tích của hai số nguyên là một số nguyên dương thì hai số đó trái dấu nhau.\n18. $5$ là ước của $15$ nhưng $-5$ không phải là ước của $15$.\n19. $(-a)^2$ là một số nguyên âm (với $a\\in\\mathbb{Z}$).\n20. Nếu $a$ là bội của $b$ thì $-a$ cũng là bội của $b$.",
+  "moc": "mỗi phát biểu đúng phải đúng với mọi trường hợp; chỉ cần một ví dụ ngược lại là kết luận phát biểu sai."
+ },
+ {
+  "ma_cau": "T1060000002264",
+  "loai": "tra_loi_ngan",
+  "de": "Học sinh khối $6$ của trường Nguyễn Trãi xếp hàng $20$, $25$, $30$ đều dư $13$ học sinh nhưng xếp hàng $45$ thì còn thừa $28$ học sinh. Tính số học sinh khối $6$ của trường Nguyễn Trãi. Biết rằng số học sinh chưa đến $1000$ học sinh.",
+  "dap_an": "613",
+  "moc": "số học sinh bớt 13 thì chia hết cho 20, 25 và 30, còn xếp hàng 45 phải dư đúng 28."
+ },
+ {
+  "ma_cau": "T1060000002265",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $n$ có $3$ chữ số, biết rằng số đó chia $20$; $25$; $30$ đều dư $15$ nhưng chia $41$ thì không dư.",
+  "dap_an": "615",
+  "moc": "số $n-15$ chia hết cho 20, 25, 30 nên là bội chung; rồi lọc điều kiện chia hết cho 41."
+ },
+ {
+  "ma_cau": "T1060000002266",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $n$ nhỏ nhất biết khi chia cho $11$; $17$, $29$ thì có số dư lần lượt là $6$; $12$; $24$",
+  "dap_an": "5418",
+  "moc": "mỗi số chia hơn số dư đúng 5 đơn vị, nên thêm 5 vào $n$ thì chia hết cho cả ba số."
+ },
+ {
+  "ma_cau": "T1060000002268",
+  "loai": "tu_luan",
+  "de": "Cho $A=4+4^2+4^3+\\dots+4^{23}+4^{24}$ chứng minh $A\\vdots 20$; $A\\vdots 21$; $A\\vdots 420$.",
+  "moc": "nhóm các số hạng liên tiếp thành từng nhóm có tổng chia hết cho số cần chứng minh, và nhóm sao cho vừa đủ."
+ },
+ {
+  "ma_cau": "T1060000002269",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng với mọi số tự nhiên $n$, các số sau đây là hai số nguyên tố cùng nhau\na) $n+2$ và $n+3$\nb) $2n+3$ và $3n+5$",
+  "moc": "gọi $d$ là ước chung của hai số rồi biến đổi để suy ra $d$ chia hết cho $1$."
+ },
+ {
+  "ma_cau": "T106000000227",
+  "loai": "tu_luan",
+  "de": "Trong giải bóng đá của trường Lương Thế Vinh, khối 6 có 10 đội tham gia, các đội thi đấu theo thể thức vòng tròn một lượt (mỗi đội đấu đúng một trận với mỗi đội khác). Tại một thời điểm của giải đấu, bạn Huy thống kê số trận đã đấu của mỗi đội thì thấy không có hai đội nào có số trận đã đấu giống nhau. Nhưng bạn Dũng khẳng định ngay là kết quả thống kê của bạn Huy bị sai, vì ở bất cứ thời điểm nào luôn có ít nhất hai đội có cùng số trận đã đấu. Theo em, kết quả của bạn Huy đúng hay khẳng định của bạn Dũng đúng? Vì sao?",
+  "moc": "nếu 10 đội có số trận đã đấu **đôi một khác nhau** thì số trận phải là $0;1;\\dots;9$, mỗi giá trị đúng một lần — rồi tìm **mâu thuẫn**."
+ },
+ {
+  "ma_cau": "T1060000002272",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ sao cho:\na) $4n-5\\vdots 2n-1$\nb) $n^2+3n+1\\vdots n-1$",
+  "moc": "tách biểu thức ở số bị chia thành bội của số chia cộng một số, khi đó số chia phải là ước của số đó."
+ },
+ {
+  "ma_cau": "T1060000002333",
+  "loai": "tu_luan",
+  "de": "Cho 31 số nguyên trong đó tổng của 5 số bất kỳ là một số dương. Chứng minh rằng tổng của 31 số đó là số dương.",
+  "moc": "sắp xếp các số từ bé đến lớn, chỉ ra từ số thứ năm trở đi đều là số dương."
+ },
+ {
+  "ma_cau": "T1060000002473",
+  "loai": "trac_nghiem",
+  "de": "Nếu $a\\vdots m$ và $b\\vdots m$ và $m\\in\\mathbb{N}^*$ thì:",
+  "lua_chon": [
+   "$m$ là bội chung của $a$ và $b$.",
+   "$m$ là ước chung của $a$ và $b$.",
+   "$m=\\text{ƯCLN}(a;b)$.",
+   "$m=\\text{BCNN}(a;b)$."
+  ],
+  "dap_an": "B",
+  "moc": "$a\\vdots m$ nghĩa là $m$ là ước của $a$."
+ },
+ {
+  "ma_cau": "T1060000002478",
+  "loai": "trac_nghiem",
+  "de": "Trong hai số sau, hai số nào là hai số nguyên tố cùng nhau?",
+  "lua_chon": [
+   "2 và 6",
+   "3 và 10",
+   "6 và 9",
+   "15 và 33"
+  ],
+  "dap_an": "B",
+  "moc": "hai số nguyên tố cùng nhau là hai số có ƯCLN bằng 1."
+ },
+ {
+  "ma_cau": "T1060000002491",
+  "loai": "trac_nghiem",
+  "de": "Các ước nguyên tố $a$ của 18 là",
+  "lua_chon": [
+   "$a\\in\\{1;2;3;6;9;18\\}$",
+   "$a\\in\\{1;3;9\\}$",
+   "$a\\in\\{1;2;3\\}$",
+   "$a\\in\\{2;3\\}$"
+  ],
+  "dap_an": "D",
+  "moc": "ước nguyên tố là ước của 18 đồng thời là số nguyên tố."
+ },
+ {
+  "ma_cau": "T1060000002687",
+  "loai": "trac_nghiem",
+  "de": "Trong hai số sau, hai số nào là hai số nguyên tố cùng nhau?",
+  "lua_chon": [
+   "$7$ và $8$",
+   "$4$ và $10$",
+   "$12$ và $15$",
+   "$13$ và $26$"
+  ],
+  "dap_an": "A",
+  "moc": "hai số nguyên tố cùng nhau là hai số có ƯCLN bằng $1$, tức không có ước chung nào lớn hơn $1$."
+ },
+ {
+  "ma_cau": "T1060000002694",
+  "loai": "trac_nghiem",
+  "de": "Trong các phát biểu sau đây phát biểu nào đúng?",
+  "lua_chon": [
+   "Tổng của hai số nguyên cùng dấu là một số nguyên âm.",
+   "Tổng của hai số nguyên âm là một số nguyên âm.",
+   "Tổng của hai số nguyên cùng dấu là một số nguyên dương.",
+   "Tổng của hai số nguyên dương là một số nguyên âm."
+  ],
+  "dap_an": "B",
+  "moc": "cộng hai số nguyên cùng dấu thì giữ nguyên dấu chung và cộng hai phần số."
+ },
+ {
+  "ma_cau": "T1060000002744",
+  "loai": "tu_luan",
+  "de": "Điền số nguyên vào ô trống sao cho bốn số liền nhau trong bảng có tổng bằng $2$. (Bảng gồm $13$ ô, các ô đầu lần lượt là $5$; $-1$; (ô trống); $-4$; các ô còn lại để trống.)",
+  "moc": "hai nhóm bốn số liền nhau chỉ khác nhau ở hai đầu, mà tổng đều bằng $2$, nên hai số cách nhau $4$ ô phải bằng nhau.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1060000002756",
+  "loai": "tu_luan",
+  "de": "Tìm $a,b\\in\\mathbb{N}$ biết: $\\text{BCNN}(a,b)+\\text{ƯCLN}(a,b)=15$",
+  "moc": "BCNN là bội của $a$, mà $a$ chia hết cho ƯCLN, nên BCNN cũng chia hết cho ƯCLN; do đó ƯCLN là ước của tổng $15$."
+ },
+ {
+  "ma_cau": "T1060000002758",
+  "loai": "tu_luan",
+  "de": "Tìm $\\text{ƯCLN}(2n+1;9n+6)$ ($n\\in\\mathbb{N}$)",
+  "moc": "gọi $d$ là ước chung rồi cho hệ số của $n$ bằng nhau để thu được một số, từ đó $d$ chỉ có thể nhận vài giá trị."
+ },
+ {
+  "ma_cau": "T1060000002759",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng: $\\text{ƯCLN}(a,b)=\\text{ƯCLN}(5a+2b,7a+3b)$ ($a,b\\in\\mathbb{N}$)",
+  "moc": "chứng minh ƯCLN bên trái chia hết ƯCLN bên phải và ngược lại, từ đó hai số bằng nhau."
+ },
+ {
+  "ma_cau": "T1060000002760",
+  "loai": "tu_luan",
+  "de": "So sánh $2$ số $A=2^{99}$ và $B=5^{47}$",
+  "moc": "$99=9.11$, nên $2^{99}$ là tích của $11$ thừa số $2^9=512$; mỗi thừa số đó nhỏ hơn $5^4=625$."
+ },
+ {
+  "ma_cau": "T1060000002761",
+  "loai": "tu_luan",
+  "de": "Chứng minh $\\text{BCNN}(6n+1;n)=6n^2+n$ (với $n\\in\\mathbb{N}$)",
+  "moc": "$6n+1$ và $n$ nguyên tố cùng nhau, nên chúng không có thừa số nguyên tố chung và BCNN chính là tích hai số."
+ },
+ {
+  "ma_cau": "T1060000002762",
+  "loai": "tu_luan",
+  "de": "Cho tổng $S=3^1+3^2+3^3+\\dots+3^{20}$. Chứng tỏ\na) $S\\vdots 12$\nb) $S\\vdots 120$",
+  "moc": "nhóm các số hạng liên tiếp sao cho mỗi nhóm có tổng bằng $12$ hoặc $120$, rồi đặt thừa số chung."
+ },
+ {
+  "ma_cau": "T1060000002766",
+  "loai": "tra_loi_ngan",
+  "de": "Có bao nhiêu số tự nhiên có $4$ chữ số chia hết cho $3$ và có tận cùng bằng $5$?",
+  "dap_an": "300",
+  "moc": "số có tận cùng bằng $5$ và chia hết cho $3$ thì chúng lập thành một dãy cách đều nhau, đếm số số hạng bằng công thức."
+ },
+ {
+  "ma_cau": "T1060000002767",
+  "loai": "tu_luan",
+  "de": "Trong số $100$ học sinh có $75$ học sinh thích học Toán, $60$ học sinh thích Văn.\na) Nếu có $5$ học sinh không thích cả Toán lẫn Văn thì có bao nhiêu học sinh thích cả hai môn Văn và Toán?\nb) Có nhiều nhất bao nhiêu học sinh thích cả hai môn Văn và Toán?\nc) Có ít nhất bao nhiêu học sinh không thích cả hai môn Văn và Toán?",
+  "moc": "tổng số em thích Toán và số em thích Văn đếm hai lần những em thích cả hai, nên lấy tổng đó trừ số em thích ít nhất một môn."
+ },
+ {
+  "ma_cau": "T1060000002768",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của tổng $M=1+3+5+7+\\dots+97+99$ là:",
+  "lua_chon": [
+   "$5050$",
+   "$2500$",
+   "$5000$",
+   "$2450$"
+  ],
+  "dap_an": "B",
+  "moc": "đây là tổng các số lẻ liên tiếp nên đếm số số hạng rồi ghép cặp đầu với cuối."
+ },
+ {
+  "ma_cau": "T1060000002769",
+  "loai": "trac_nghiem",
+  "de": "Cho số $M=\\overline{16*0}$. Chữ số thích hợp để $M$ chia hết cho $3$, $5$ và $7$ là:",
+  "lua_chon": [
+   "$2$",
+   "$8$",
+   "$4$",
+   "$5$"
+  ],
+  "dap_an": "B",
+  "moc": "dùng dấu hiệu chia hết cho 3 để thu hẹp chữ số, rồi thử từng số với 7."
+ },
+ {
+  "ma_cau": "T1060000002771",
+  "loai": "trac_nghiem",
+  "de": "$m$ là số tự nhiên nhỏ nhất khác $0$ mà $m$ đều chia hết cho cả $a$ và $b$ thì:",
+  "lua_chon": [
+   "$m\\in\\text{BC}(a,b)$",
+   "$m\\in\\text{ƯC}(a,b)$",
+   "$m=\\text{ƯCLN}(a,b)$",
+   "$m=\\text{BCNN}(a,b)$"
+  ],
+  "dap_an": "D",
+  "moc": "đề mô tả đúng định nghĩa của bội chung nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1060000002775",
+  "loai": "trac_nghiem",
+  "de": "Trong hai số sau, hai số nào là hai số nguyên tố cùng nhau?",
+  "lua_chon": [
+   "$2$ và $6$",
+   "$3$ và $10$",
+   "$6$ và $9$",
+   "$15$ và $33$"
+  ],
+  "dap_an": "B",
+  "moc": "hai số nguyên tố cùng nhau là hai số có ƯCLN bằng 1."
+ },
+ {
+  "ma_cau": "T1060000002784",
+  "loai": "trac_nghiem",
+  "de": "Cho $a$ là số nguyên âm, khẳng định nào sau đây là sai?",
+  "lua_chon": [
+   "$-a>0$",
+   "$-a<0$",
+   "$a^2>0$",
+   "$a^3<0$"
+  ],
+  "dap_an": "B",
+  "moc": "thử bằng một số nguyên âm cụ thể để xét dấu từng biểu thức."
+ },
+ {
+  "ma_cau": "T1060000002803",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ sao cho: $x\\vdots 15$; $x\\vdots 20$ và $50<x<70$",
+  "dap_an": "60",
+  "moc": "$x$ là bội chung của $15$ và $20$, rồi lọc theo khoảng cho trước."
+ },
+ {
+  "ma_cau": "T1060000002804",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ sao cho: $30\\vdots x$; $45\\vdots x$ và $x>10$",
+  "dap_an": "15",
+  "moc": "$x$ là ước chung của $30$ và $45$, rồi lọc điều kiện $x>10$."
+ },
+ {
+  "ma_cau": "T1060000002809",
+  "loai": "tu_luan",
+  "de": "Chuẩn bị cho năm học mới, Mai được mẹ mua cho một số bút và một số quyển vở hết tất cả $165$ nghìn đồng. Biết một chiếc bút giá $17$ nghìn đồng, một quyển vở giá $5$ nghìn đồng. Hỏi mẹ đã mua cho Mai bao nhiêu cái bút, bao nhiêu quyển vở?",
+  "moc": "tiền vở luôn chia hết cho $5$, tổng tiền cũng chia hết cho $5$, nên tiền bút phải chia hết cho $5$."
+ },
+ {
+  "ma_cau": "T1060000002815",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng với mọi số tự nhiên $n$, các số sau đây là hai số nguyên tố cùng nhau: a) $n+2$ và $n+3$; b) $2n+3$ và $3n+5$.",
+  "moc": "gọi $d$ là ước chung của hai số, rồi biến đổi để chỉ ra $d$ là ước của $1$."
+ },
+ {
+  "ma_cau": "T1060000002817",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $n$ sao cho: $(n^2+3n+1)\\vdots(n+1)$",
+  "moc": "tách $n^2+3n+1$ thành các tích có thừa số $n+1$ rồi trừ đi một số, đưa bài toán về tìm ước."
+ },
+ {
+  "ma_cau": "T1060000002887",
+  "loai": "tra_loi_ngan",
+  "de": "Giá trị của tổng $A=2+4+6+\\dots+20$ là:",
+  "dap_an": "110",
+  "moc": "các số hạng là số chẵn liên tiếp, nên ghép số hạng đầu với số hạng cuối, số thứ hai với số thứ hai tính từ cuối để mỗi cặp có tổng bằng nhau."
+ },
+ {
+  "ma_cau": "T1060000002889",
+  "loai": "trac_nghiem",
+  "de": "Cho số $M=\\overline{16*0}$. Chữ số $*$ thích hợp để $M$ chia hết cho 3, 5, 7 là:",
+  "lua_chon": [
+   "2",
+   "8",
+   "4",
+   "5"
+  ],
+  "dap_an": "B",
+  "moc": "dùng dấu hiệu chia hết cho 5 và cho 3 để thu hẹp các giá trị của $*$, rồi mới thử chia cho 7."
+ },
+ {
+  "ma_cau": "T1060000002893",
+  "loai": "trac_nghiem",
+  "de": "Cho $m$ là số tự nhiên nhỏ nhất khác 0 mà $m$ đều chia hết cho cả $a$ và $b$ thì:",
+  "lua_chon": [
+   "$m\\notin\\text{BC}(a;b)$",
+   "$m\\in\\text{ƯC}(a;b)$",
+   "$m=\\text{ƯCLN}(a;b)$",
+   "$m=\\text{BCNN}(a;b)$"
+  ],
+  "dap_an": "D",
+  "moc": "cụm \"nhỏ nhất khác 0\" là dấu hiệu nhận ra bội chung nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1060000002916",
+  "loai": "tu_luan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ biết: $40\\vdots x$, $24\\vdots x$, $36\\vdots x$ và $1<x\\le 20$",
+  "moc": "$x$ là ước chung của ba số; tìm ƯCLN rồi liệt kê các ước và lọc theo $1<x\\le 20$."
+ },
+ {
+  "ma_cau": "T1060000002917",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ biết: $x\\vdots 28$, $x\\vdots 56$, $x\\vdots 70$ và $500<x<600$",
+  "dap_an": "560",
+  "moc": "$x$ chia hết cho cả ba số nên $x$ là bội chung; tìm BCNN rồi liệt kê bội trong khoảng đề cho."
+ },
+ {
+  "ma_cau": "T106000000327",
+  "loai": "tu_luan",
+  "de": "Các khẳng định sau đúng hay sai?\na) $0\\notin\\mathbb{N}^*$.\nb) Mọi số tự nhiên khác 5 và chia hết cho 5 đều là hợp số.\nc) Nếu $a\\not\\vdots m$ và $b\\not\\vdots m$ thì $(a+b)\\not\\vdots m$.\nd) Diện tích hình thoi bằng tích độ dài hai đường chéo của hình thoi đó.",
+  "moc": "xét **từng mệnh đề riêng**; mệnh đề sai thì chỉ ra được một ví dụ phản bác, mệnh đề đúng thì dựa được vào định nghĩa hoặc tính chất."
+ },
+ {
+  "ma_cau": "T106000000429",
+  "loai": "tra_loi_ngan",
+  "de": "Các số được chọn ra từ 48 số tự nhiên từ 1 đến 48. Hỏi cần chọn ngẫu nhiên ít nhất bao nhiêu số để chắc chắn rằng có hai số mà có tổng bằng 30?",
+  "dap_an": "35",
+  "moc": "tìm số lượng số **nhiều nhất** có thể chọn mà **chưa** có hai số nào có tổng bằng 30, rồi cộng thêm 1."
+ },
+ {
+  "ma_cau": "T106000000456",
+  "loai": "tu_luan",
+  "de": "Bạn An viết các số tự nhiên liên tiếp từ 1 đến 30 lên bảng sau đó thực hiện trò chơi như sau: Mỗi lần xoá hai số $a$, $b$ bất kì trên bảng và viết một số mới bằng $a+b+2$ lên bảng. Việc làm này của An được thực hiện lặp lại liên tục, hỏi sau 29 bước số cuối cùng còn lại trên bảng là bao nhiêu? Tại sao?",
+  "moc": "không theo dõi từng số cụ thể mà theo dõi **tổng các số trên bảng** sau mỗi lần thay đổi."
+ },
+ {
+  "ma_cau": "T1060000005271",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ bên cho biết số cây xanh được trồng chăm sóc của hai khối 8 và 9 của Trường THCS Ban Mai. Từ biểu đồ hãy cho biết khối 8 trồng chăm sóc nhiều hơn khối 9 bao nhiêu cây",
+  "lua_chon": [
+   "20",
+   "5",
+   "10",
+   "15"
+  ],
+  "dap_an": "C",
+  "moc": "đọc chú giải để biết một biểu tượng ứng với bao nhiêu cây, rồi đếm biểu tượng ở mỗi hàng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1060000005278",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép ở hình dưới đây biểu diễn số học sinh nam và số học sinh nữ của lớp 6A có sở thích chơi một số môn thể thao: bóng đá, bóng rổ và bơi. Biết rằng mỗi học sinh chỉ nêu một môn thể thao yêu thích nhất.\na) Nêu đối tượng thống kê và tiêu chí thống kê.\nb) Tính tổng số học sinh lớp 6A.\nc) Môn thể thao nào có nhiều học sinh thích chơi nhất? Tính tỉ số phần trăm số lượng học sinh thích chơi môn thể thao đó so với tổng số học sinh lớp 6A.",
+  "moc": "đọc đúng số liệu từng cột, phân biệt đối tượng (được thống kê) với tiêu chí (đặc điểm đem ra đếm).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1060000005279",
+  "loai": "tu_luan",
+  "de": "Nếu tung đồng xu 24 lần liên tiếp, có 10 xuất hiện mặt $S$ thì xác suất thực nghiệm xuất hiện mặt $S$ là bao nhiêu?",
+  "moc": "xác suất thực nghiệm của một sự kiện bằng số lần sự kiện xảy ra chia cho tổng số lần thực hiện."
+ },
+ {
+  "ma_cau": "T1060000005280",
+  "loai": "tu_luan",
+  "de": "Nếu tung đồng xu 30 lần liên tiếp, có 6 xuất hiện mặt $S$ thì xác suất thực nghiệm xuất hiện mặt $N$ là bao nhiêu?",
+  "moc": "đồng xu chỉ có hai mặt, mỗi lần tung hoặc ra $S$ hoặc ra $N$, nên số lần ra $N$ bằng tổng số lần trừ số lần ra $S$."
+ },
+ {
+  "ma_cau": "T1060000005325",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí (nếu có thể): $42.(16-35)-35.(16-42)$",
+  "dap_an": "112",
+  "moc": "hai ngoặc đều tính được ngay nên tính trong ngoặc trước rồi nhân, trừ số nguyên."
+ },
+ {
+  "ma_cau": "T1060000005326",
+  "loai": "tu_luan",
+  "de": "Tính hợp lí (nếu có thể): $7^3.98-7^3.46-52.143$",
+  "moc": "rút luỹ thừa $7^3$ ở hai tích đầu, kết quả hiện ra thừa số $52$ chung với tích cuối."
+ },
+ {
+  "ma_cau": "T1060000005328",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí (nếu có thể): $512:2^3+512:2^5+360:3$",
+  "dap_an": "200",
+  "moc": "tính các luỹ thừa ra số trước, sau đó thực hiện các phép chia rồi cộng."
+ },
+ {
+  "ma_cau": "T1060000005339",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $210:[16+3.(6+3.2^2)]+(-2027)$",
+  "moc": "tính từ ngoặc tròn ra ngoặc vuông, làm luỹ thừa, nhân rồi cộng, chia xong mới cộng với số âm."
+ },
+ {
+  "ma_cau": "T1060000005340",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $400:\\{5.[360-(290+2.5^2)]\\}$",
+  "dap_an": "4",
+  "moc": "tính lần lượt ngoặc tròn, ngoặc vuông, ngoặc nhọn rồi cuối cùng thực hiện phép chia."
+ },
+ {
+  "ma_cau": "T1060000005341",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $5.2^3+7^{11}:7^9-(-2026)^0.1^{2027}$",
+  "dap_an": "88",
+  "moc": "làm luỹ thừa trước, chia hai luỹ thừa cùng cơ số bằng cách trừ số mũ, rồi nhân và cộng trừ."
+ },
+ {
+  "ma_cau": "T1060000005342",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $2^2.2^3-3^5:[(-1)^{2026}+8]+95$",
+  "dap_an": "100",
+  "moc": "nhân hai luỹ thừa cùng cơ số bằng cách cộng số mũ, tính ngoặc vuông rồi chia, cộng trừ sau."
+ },
+ {
+  "ma_cau": "T1060000005343",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $(3^{2026}+24.3^{2027}):3^{2026}-(-1)^{2027}$",
+  "dap_an": "74",
+  "moc": "viết $3^{2027}=3^{2026}.3$ để rút $3^{2026}$ ra ngoài ngoặc rồi chia, không tính luỹ thừa lớn."
+ },
+ {
+  "ma_cau": "T1060000005349",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-1)+(-3)+\\dots+(-199)+(-201)$",
+  "moc": "dãy cách đều có số số hạng lẻ nên ghép số đầu với số cuối, các cặp cùng tổng và còn một số ở giữa."
+ },
+ {
+  "ma_cau": "T1060000005350",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-2)+(-4)+(-6)+\\dots+(-98)+(-100)$",
+  "moc": "ghép số đầu với số cuối của dãy cách đều, mỗi cặp có cùng tổng nên nhân số cặp với tổng một cặp."
+ },
+ {
+  "ma_cau": "T1060000005351",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-5-10-15-\\dots-195-200$",
+  "moc": "ghép số đầu với số cuối của dãy cách đều, mỗi cặp có tổng bằng nhau rồi nhân với số cặp."
+ },
+ {
+  "ma_cau": "T1060000005352",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-1-4-7-\\dots-97-100$",
+  "moc": "ghép số đầu với số cuối của dãy cách đều ba đơn vị, các cặp có tổng bằng nhau."
+ },
+ {
+  "ma_cau": "T1060000005354",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $3^{100}-3^{99}-3^{98}-\\dots-3^2-3-1$",
+  "moc": "gom các số hạng bị trừ thành một tổng các luỹ thừa cùng cơ số, nhân tổng với cơ số rồi trừ để triệt tiêu."
+ },
+ {
+  "ma_cau": "T1060000005368",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $x-(36-x)=-48-12+112$",
+  "dap_an": "44",
+  "moc": "tính vế phải, bỏ ngoặc có dấu trừ đứng trước ở vế trái rồi gộp các số hạng chứa $x$."
+ },
+ {
+  "ma_cau": "T1060000005369",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $145-x+23=58-(-x+10)$",
+  "dap_an": "60",
+  "moc": "thu gọn mỗi vế thành dạng một số cộng hoặc trừ $x$, rồi cộng hai vế với cùng một số để dồn $x$ về một phía."
+ },
+ {
+  "ma_cau": "T1060000005375",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $20.4^x-4^{x+2}=256$",
+  "dap_an": "3",
+  "moc": "tách $4^{x+2}$ thành tích hai luỹ thừa cùng cơ số để rút $4^x$ làm thừa số chung."
+ },
+ {
+  "ma_cau": "T1060000005376",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $3.5^{x+1}+5^x=400$",
+  "dap_an": "2",
+  "moc": "tách $5^{x+1}=5^x.5$ để cả hai số hạng cùng chứa $5^x$, rồi rút làm thừa số chung."
+ },
+ {
+  "ma_cau": "T1060000005377",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $3^{x-1}+3^x-3^{x+1}=-45$",
+  "dap_an": "3",
+  "moc": "đưa cả ba luỹ thừa về cùng thừa số $3^{x-1}$ rồi rút thừa số chung, hệ số trong ngoặc là số âm."
+ },
+ {
+  "ma_cau": "T1060000005391",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $x$, biết: $x$ chia cho 12; 16; 18 đều dư 4 và $x<300$.",
+  "moc": "chia cho mỗi số đều dư 4 thì bớt 4 đi sẽ được số chia hết cho cả ba số, tức là một bội chung."
+ },
+ {
+  "ma_cau": "T1060000005392",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $x$, biết: $x$ chia cho 10 dư 6, chia cho 12 dư 8, chia cho 15 dư 11 và $400<x<500$.",
+  "moc": "các số dư khác nhau nhưng phần còn thiếu để chia hết đều bằng nhau, nên thêm phần thiếu vào $x$ sẽ được một bội chung."
+ },
+ {
+  "ma_cau": "T1060000005400",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $(x+5)\\vdots(3x+1)$",
+  "moc": "hệ số của $x$ ở số bị chia nhỏ hơn ở số chia nên nhân số bị chia lên trước để hệ số bằng nhau, rồi lấy hiệu và nhớ thử lại."
+ },
+ {
+  "ma_cau": "T1060000005401",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $2x+1$ là ước của $3x+9$",
+  "moc": "$2x+1$ là ước của $3x+9$ nghĩa là $(3x+9)\\vdots(2x+1)$; nhân số bị chia lên để hệ số của $x$ bằng bội của hệ số ở số chia rồi lấy hiệu, cuối cùng thử lại."
+ },
+ {
+  "ma_cau": "T1060000005402",
+  "loai": "tra_loi_ngan",
+  "de": "Trong một chuyến tham quan khu du lịch sinh thái, một trường học tổ chức cho học sinh tham gia hoạt động khám phá thiên nhiên. Khi xếp hàng 18, hàng 24 hoặc hàng 30 thì đều thừa 6 học sinh. Tính số học sinh tham gia chuyến tham quan, biết số học sinh trong khoảng từ 1000 đến 1200.",
+  "dap_an": "1086",
+  "moc": "xếp hàng nào cũng thừa 6 học sinh thì bớt 6 học sinh đi sẽ xếp vừa đủ mọi hàng, nên số còn lại là một bội chung."
+ },
+ {
+  "ma_cau": "T1060000005403",
+  "loai": "tra_loi_ngan",
+  "de": "Để phủ xanh khuôn viên trường học, học sinh khối 6 được giao chăm sóc một số cây xanh. Số cây cần chăm sóc trong khoảng từ 300 đến 400 cây. Biết rằng nếu chia đều số cây cho các nhóm gồm 5, 8 hoặc 12 học sinh phụ trách thì mỗi cách chia đều thiếu 1 cây để đủ số lượng. Tính số cây xanh cần chăm sóc.",
+  "dap_an": "359",
+  "moc": "mỗi cách chia đều thiếu 1 cây nên thêm 1 cây vào thì chia đều được cho cả ba loại nhóm, tức là được một bội chung."
+ },
+ {
+  "ma_cau": "T1060000005404",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội tình nguyện tham gia trồng cây gây rừng tại một khu đồi trọc. Khi chia thành các nhóm 20 người, 25 người hoặc 30 người thì đều dư 15 người; nhưng khi chia thành các nhóm 41 người thì vừa đủ. Tính số người của đội tình nguyện, biết số người chưa đến 1000.",
+  "dap_an": "615",
+  "moc": "hai điều kiện cùng lúc: bớt 15 người thì chia hết cho 20, 25, 30 nên là bội chung; và số người chia hết cho 41."
+ },
+ {
+  "ma_cau": "T1060000005405",
+  "loai": "tra_loi_ngan",
+  "de": "Nhà trường tổ chức cho học sinh khối 6 tham gia hoạt động chăm sóc vườn hoa. Số học sinh tham gia ít hơn 350. Biết rằng nếu chia thành các nhóm 3, 4 hoặc 5 học sinh thì đều thiếu 1 học sinh để đủ nhóm; còn nếu chia thành các nhóm 7 học sinh thì vừa đủ. Tính số học sinh khối 6 tham gia hoạt động.",
+  "dap_an": "119",
+  "moc": "hai điều kiện cùng lúc: thêm 1 học sinh thì chia hết cho 3, 4, 5 nên là bội chung; và số học sinh chia hết cho 7."
+ },
+ {
+  "ma_cau": "T1060000005406",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội thiếu niên tham gia hoạt động trồng cây tại công viên. Khi xếp thành các hàng 2, hàng 3, hàng 4, hàng 5 hoặc hàng 6 thì đều thiếu 1 người để đủ hàng; còn khi xếp thành hàng 7 thì vừa đủ. Biết số đội viên của đội chưa đến 300. Tính số đội viên của đội thiếu niên.",
+  "dap_an": "119",
+  "moc": "hai điều kiện cùng lúc: thêm 1 người thì xếp đủ các hàng 2, 3, 4, 5, 6 nên là bội chung; và số đội viên chia hết cho 7."
+ },
+ {
+  "ma_cau": "T1060000005407",
+  "loai": "tra_loi_ngan",
+  "de": "Số học sinh khối 6 của một trường là số có ba chữ số không vượt quá 250. Khi xếp thành các hàng 8, 12 hay 18 học sinh đều thừa 4 em. Khi xếp thành hàng 20 thì vừa đủ. Tính số học sinh khối 6 của trường đó.",
+  "dap_an": "220",
+  "moc": "hai điều kiện cùng lúc: bớt 4 em thì xếp vừa đủ các hàng 8, 12, 18 nên là bội chung; và số học sinh chia hết cho 20."
+ },
+ {
+  "ma_cau": "T1060000005417",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $x$, $y$ biết: $2^x+3^y=82$.",
+  "moc": "xét tính chẵn lẻ của hai luỹ thừa để chốt số mũ $x$, rồi tìm nốt số mũ $y$."
+ },
+ {
+  "ma_cau": "T1060000005418",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $x$, $y$ biết: $2.3^x+5^y=511$.",
+  "moc": "chặn $5^y$ bởi 511 để chỉ còn vài giá trị của $y$, rồi thử từng giá trị và kiểm tra $3^x$."
+ },
+ {
+  "ma_cau": "T1060000005419",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $x$, $y$ biết: $3^{x+1}+2^{2y}=283$.",
+  "moc": "chặn $2^{2y}$ bởi 283 để chỉ còn vài giá trị của $y$, rồi thử từng giá trị và kiểm tra $3^{x+1}$."
+ },
+ {
+  "ma_cau": "T1060000005420",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $x$, $y$ biết: $3^{2x}=145-2^{3y}$.",
+  "moc": "đưa về tổng hai luỹ thừa bằng 145, chặn $2^{3y}$ để còn vài giá trị của $y$, rồi kiểm tra $3^{2x}$."
+ },
+ {
+  "ma_cau": "T1060000005421",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $7.(x-2026)^2=23-y^2$.",
+  "moc": "bình phương của số nguyên không âm nên chặn được $(x-2026)^2$, chỉ còn vài giá trị để thử."
+ },
+ {
+  "ma_cau": "T1060000005422",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $36-y^2=8.(x-15)^2$.",
+  "moc": "bình phương của số nguyên không âm nên chặn được $(x-15)^2$, chỉ còn vài giá trị để thử."
+ },
+ {
+  "ma_cau": "T1060000005423",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $(x-2y)^2+(y-2027)^{2026}=1$.",
+  "moc": "cả hai số hạng ở vế trái đều không âm và là số nguyên, nên tổng bằng 1 chỉ xảy ra khi một số bằng 0 còn số kia bằng 1."
+ },
+ {
+  "ma_cau": "T1060000005424",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $(x+1)^4+(y-1)^2=2$.",
+  "moc": "cả hai số hạng không âm và là số nguyên, nên số hạng chứa luỹ thừa bậc 4 chỉ nhận vài giá trị nhỏ."
+ },
+ {
+  "ma_cau": "T1060000005425",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $11p^2+81=q^3$.",
+  "moc": "số nguyên tố chẵn duy nhất là 2, nên xét tính chẵn lẻ của $p$ để chốt $p$ rồi tính $q$."
+ },
+ {
+  "ma_cau": "T1060000005426",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $p^2+705=q$.",
+  "moc": "nếu $p$ lẻ thì $q$ là số chẵn lớn hơn 2 nên không nguyên tố, nên $p$ phải là số nguyên tố chẵn."
+ },
+ {
+  "ma_cau": "T1060000005427",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $34p-51q=28r$.",
+  "moc": "đặt thừa số chung 17 ở vế trái, từ đó vế phải chia hết cho 17 nên chốt được $r$ rồi tìm $p$, $q$."
+ },
+ {
+  "ma_cau": "T1060000005428",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $15p+25q=21r$.",
+  "moc": "đặt thừa số chung 5 ở vế trái, từ đó vế phải chia hết cho 5 nên chốt được $r$ rồi tìm $p$, $q$."
+ },
+ {
+  "ma_cau": "T1060000005429",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $5^n+35=4p^2$.",
+  "moc": "tách hai trường hợp $n=0$ và $n\\ge 1$; khi $n\\ge 1$ vế trái chia hết cho 5 nên chốt được $p$."
+ },
+ {
+  "ma_cau": "T1060000005430",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $2^n=p^8-254$.",
+  "moc": "xét $p$ chẵn và $p$ lẻ; khi $p$ lẻ thì $2^n$ lẻ nên $n$ chỉ có thể là 0, rồi so sánh để loại."
+ },
+ {
+  "ma_cau": "T1060000005431",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $5.3^n-p^4=-66$.",
+  "moc": "đưa về $p^4=5.3^n+66$ rồi tách hai trường hợp $n=0$ và $n\\ge 1$; khi $n\\ge 1$ vế phải chia hết cho 3 nên chốt được $p$."
+ },
+ {
+  "ma_cau": "T1060000005432",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $7p^2=2.5^n+125$.",
+  "moc": "tách hai trường hợp $n=0$ và $n\\ge 1$; khi $n\\ge 1$ vế phải chia hết cho 5 nên chốt được $p$."
+ },
+ {
+  "ma_cau": "T1060000005433",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $p=(n-1).(n+5)$.",
+  "moc": "số nguyên tố chỉ có hai ước là 1 và chính nó, nên khi viết thành tích hai số tự nhiên thì một thừa số phải bằng 1."
+ },
+ {
+  "ma_cau": "T1060000005434",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $p=(n-1).(n^2+n+1)$.",
+  "moc": "số nguyên tố chỉ có hai ước là 1 và chính nó, nên khi viết thành tích hai số tự nhiên thì một thừa số phải bằng 1."
+ },
+ {
+  "ma_cau": "T1060000005435",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $p^2=n^2+12n$.",
+  "moc": "viết vế phải thành tích $n.(n+12)$ rồi dùng các ước của $p^2$ để chỉ ra các giá trị có thể của $n$."
+ },
+ {
+  "ma_cau": "T1060000005436",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $p=(n-2).(n^2-n-1)$.",
+  "moc": "thử riêng các giá trị $n$ nhỏ vì khi đó thừa số có thể âm hoặc bằng 0; với $n$ lớn hơn thì dùng việc số nguyên tố chỉ có hai ước."
+ },
+ {
+  "ma_cau": "T1060000005437",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(x-1)=x-1$.",
+  "moc": "trừ hai vế cho $x-1$ để vế phải bằng 0, rồi đặt nhân tử chung để được tích bằng 0."
+ },
+ {
+  "ma_cau": "T1060000005438",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(x-1)=x+10$.",
+  "moc": "trừ hai vế cho $x-1$ để đưa về một tích hai thừa số bằng một số nguyên, rồi liệt kê các ước của số đó."
+ },
+ {
+  "ma_cau": "T1060000005439",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(x+2)=3x+5$.",
+  "moc": "trừ hai vế cho $3.(x+2)$ để đưa về một tích hai thừa số bằng một số nguyên, rồi liệt kê các ước của số đó."
+ },
+ {
+  "ma_cau": "T1060000005440",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(3x+1)=x+2$.",
+  "moc": "hệ số của $x$ ở hai vế khác nhau nên nhân hai vế với 3 trước, rồi trừ đi $3x+1$ để đưa về một tích bằng một số."
+ },
+ {
+  "ma_cau": "T1060000005450",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-4^3.71+32.29-13.(-32)$",
+  "moc": "tính luỹ thừa trước, rồi thực hiện các phép nhân và cuối cùng cộng trừ các số nguyên."
+ },
+ {
+  "ma_cau": "T1060000005452",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $x+5-(-11)=31-48$",
+  "dap_an": "-33",
+  "moc": "rút gọn hai vế bằng cách bỏ dấu ngoặc, rồi tìm số hạng chưa biết."
+ },
+ {
+  "ma_cau": "T1060000005456",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $(3x-9)\\vdots(2x+1)$",
+  "moc": "nhân số bị chia lên để hệ số của $x$ bằng bội của hệ số ở số chia rồi lấy hiệu để mất $x$, cuối cùng thử lại vì đã nhân thêm."
+ },
+ {
+  "ma_cau": "T1060000005459",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $-27.(-66)+27.34-10^2$",
+  "dap_an": "2600",
+  "moc": "đổi tích của hai số âm thành tích hai số dương để hai tích đầu có thừa số chung $27$, rồi đặt thừa số chung ra ngoài."
+ },
+ {
+  "ma_cau": "T1060000005461",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $2025+2023+2021+\\dots+3+1-2026-2024-\\dots-2$",
+  "moc": "ghép mỗi số lẻ với số chẵn liền sau nó, mỗi cặp có hiệu bằng nhau, rồi nhân với số cặp."
+ },
+ {
+  "ma_cau": "T1060000005462",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $-7+2x=x-37-(-26)$",
+  "dap_an": "-4",
+  "moc": "$x$ có mặt ở cả hai vế nên cộng hoặc trừ hai vế cùng một số để dồn các số hạng chứa $x$ về một vế."
+ },
+ {
+  "ma_cau": "T1060000005464",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $3^{x-1}+3^x+3^{x+1}=351$",
+  "dap_an": "4",
+  "moc": "viết cả ba luỹ thừa qua luỹ thừa có số mũ nhỏ nhất rồi đặt luỹ thừa đó làm thừa số chung."
+ },
+ {
+  "ma_cau": "T1060000005468",
+  "loai": "tu_luan",
+  "de": "Cho 2026 số nguyên trong đó tổng của 4 số bất kì là số nguyên dương. Chứng tỏ rằng tổng của 2026 số đó là số nguyên dương.",
+  "moc": "sắp xếp các số tăng dần để chỉ ra mọi số từ số thứ tư trở đi đều dương, rồi tách tổng thành nhóm bốn số nhỏ nhất cộng với các số còn lại."
+ },
+ {
+  "ma_cau": "T1060000005474",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $x+5-(-11)=31+2.(-24)$",
+  "dap_an": "-33",
+  "moc": "tính vế phải thành một số, bỏ ngoặc ở vế trái rồi tìm $x$ là số hạng chưa biết."
+ },
+ {
+  "ma_cau": "T1060000005479",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các số tự nhiên $x$, $y$ thỏa mãn: $5^x-624=2026^y$.",
+  "moc": "xét tính chẵn lẻ của hai vế để loại trường hợp $y\\ge 1$, rồi giải riêng trường hợp còn lại."
+ },
+ {
+  "ma_cau": "T1060000005485",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $(x+4)^4=(x+4)^2$",
+  "moc": "xét riêng trường hợp cụm $x+4$ bằng 0, trường hợp còn lại đưa hai vế về cùng một thừa số khác 0 rồi tìm thừa số chưa biết."
+ },
+ {
+  "ma_cau": "T1060000005494",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính (tính hợp lý nếu có): $1-5+9-13+\\dots+2025-2029$",
+  "moc": "các số hạng cách đều nhau và mang dấu xen kẽ, nên ghép hai số hạng liền nhau thành cặp có tổng bằng nhau."
+ },
+ {
+  "ma_cau": "T1060000005497",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $(x+1)^5=(x+1)^3$",
+  "moc": "xét riêng trường hợp cụm $x+1$ bằng 0, trường hợp còn lại đưa hai vế về cùng một thừa số khác 0 rồi tìm thừa số chưa biết."
+ },
+ {
+  "ma_cau": "T1060000005501",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng số $E=3^{4^n}+10$ chia hết cho 13 với mọi số nguyên dương $n$.",
+  "moc": "chứng minh số mũ $4^n$ chia 3 dư 1, rồi dùng $3^3=27$ chia 13 dư 1 để suy ra số dư của $3^{4^n}$ khi chia cho 13."
+ },
+ {
+  "ma_cau": "T1060000005502",
+  "loai": "tu_luan",
+  "de": "Tìm các cặp số nguyên $(x;y)$ thoả mãn: $3x^2-20y=25$.",
+  "moc": "so sánh số dư khi chia cho 4 của hai số $3x^2$ và $25+20y$, hai số dư khác nhau nên không có cặp nào."
+ },
+ {
+  "ma_cau": "T1060000005505",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu thức $A=(-7).2^3+(-4).2^3+4.6$. Giá trị của $A$ là",
+  "lua_chon": [
+   "$-64$",
+   "$0$",
+   "$150$",
+   "$156$"
+  ],
+  "dap_an": "A",
+  "moc": "tính lũy thừa trước, rồi nhân, cuối cùng cộng các số nguyên."
+ },
+ {
+  "ma_cau": "T1060000005506",
+  "loai": "trac_nghiem",
+  "de": "Tìm chữ số thích hợp ở dấu $*$ sao cho: $-12345>-\\overline{123*2}>-12361$.",
+  "lua_chon": [
+   "$4$",
+   "$5$",
+   "$6$",
+   "Không tìm được."
+  ],
+  "dap_an": "B",
+  "moc": "với hai số nguyên âm, số nào có phần số tự nhiên lớn hơn thì nhỏ hơn."
+ },
+ {
+  "ma_cau": "T1060000005508",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $-11+27-15-(17-11)$ bằng",
+  "lua_chon": [
+   "$25$",
+   "$-10$",
+   "$-5$",
+   "$10$"
+  ],
+  "dap_an": "C",
+  "moc": "bỏ dấu ngoặc theo quy tắc dấu ngoặc, rồi cộng trừ các số nguyên lần lượt từ trái sang phải."
+ },
+ {
+  "ma_cau": "T1060000005509",
+  "loai": "trac_nghiem",
+  "de": "Tổng các số nguyên $x$ thỏa mãn $-24<x\\le 20$ là",
+  "lua_chon": [
+   "$-66$",
+   "$66$",
+   "$-90$",
+   "$90$"
+  ],
+  "dap_an": "A",
+  "moc": "ghép các cặp số đối có tổng bằng 0, chỉ còn lại các số không có số đối."
+ },
+ {
+  "ma_cau": "T1060000005510",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $(-2).(-8).(-125).7$ là",
+  "lua_chon": [
+   "$14000$",
+   "$-14000$",
+   "$2000$",
+   "$-2000$"
+  ],
+  "dap_an": "B",
+  "moc": "xác định dấu của tích theo số thừa số âm, rồi nhân các phần số tự nhiên, nhóm các thừa số cho dễ tính."
+ },
+ {
+  "ma_cau": "T1060000005513",
+  "loai": "trac_nghiem",
+  "de": "Số nguyên âm lớn nhất có $4$ chữ số khác nhau là",
+  "lua_chon": [
+   "$-1000$",
+   "$-1023$",
+   "$-9999$",
+   "$-9876$"
+  ],
+  "dap_an": "B",
+  "moc": "số nguyên âm càng lớn khi phần số tự nhiên của nó càng nhỏ."
+ },
+ {
+  "ma_cau": "T1060000005515",
+  "loai": "trac_nghiem",
+  "de": "Cho biết năm sinh của một số nhà toán học:\nArchimedes: 287 TCN\nDescartes: 1596\nFermat: 1601\nPythagore: 570 TCN\nThales: 624 TCN\nLương Thế Vinh: 1441\nSắp xếp tên các nhà toán học theo thứ tự giảm dần của năm sinh ta được",
+  "lua_chon": [
+   "Fermat; Descartes; Lương Thế Vinh; Archimedes; Pythagore; Thales.",
+   "Fermat; Thales; Lương Thế Vinh; Descartes; Archimedes; Pythagore.",
+   "Thales; Lương Thế Vinh; Descartes; Archimedes; Pythagore; Fermat.",
+   "Lương Thế Vinh; Thales; Descartes; Archimedes; Pythagore; Fermat."
+  ],
+  "dap_an": "A",
+  "moc": "năm trước Công nguyên (TCN) được biểu diễn bằng số nguyên âm, năm càng gần hiện tại thì số càng lớn."
+ },
+ {
+  "ma_cau": "T1060000005517",
+  "loai": "trac_nghiem",
+  "de": "Báo cáo kinh doanh 6 tháng đầu năm của cửa hàng An Bình được thống kê như sau (lợi nhuận tính theo triệu đồng):\nTháng 1: $45$\nTháng 2: $-10$\nTháng 3: $55$\nTháng 4: $40$\nTháng 5: $-20$\nTháng 6: $-10$\nTrong 6 tháng đầu năm, tháng nào cửa hàng có lợi nhuận cao nhất?",
+  "lua_chon": [
+   "Tháng 1.",
+   "Tháng 3.",
+   "Tháng 5.",
+   "Tháng 6."
+  ],
+  "dap_an": "B",
+  "moc": "số dương lớn hơn số âm, trong các số dương số nào lớn hơn thì lợi nhuận cao hơn."
+ },
+ {
+  "ma_cau": "T1060000005519",
+  "loai": "trac_nghiem",
+  "de": "Nam, An và Long chọn ba số nguyên. Tổng hai số của Nam và An bằng $11$, tổng hai số của An và Long bằng $3$ và tổng hai số của Nam và Long bằng $2$. Số nguyên mà Nam đã chọn là",
+  "lua_chon": [
+   "$11$",
+   "$-3$",
+   "$6$",
+   "$5$"
+  ],
+  "dap_an": "D",
+  "moc": "cộng ba tổng từng cặp để được hai lần tổng ba số, từ đó suy ra từng số."
+ },
+ {
+  "ma_cau": "T1060000005520",
+  "loai": "trac_nghiem",
+  "de": "Một công nhân được trả lương theo sản phẩm, mỗi sản phẩm đúng tiêu chuẩn được trả $4000$ đồng nhưng nếu sản phẩm chưa đạt sẽ bị trừ $2000$ đồng. Sau một tháng công nhân đó làm được $1900$ sản phẩm đúng tiêu chuẩn và $42$ sản phẩm chưa đạt. Tiền lương tháng này của công nhân đó là",
+  "lua_chon": [
+   "$7600000$ đồng.",
+   "$7568000$ đồng.",
+   "$7516000$ đồng.",
+   "$7700000$ đồng."
+  ],
+  "dap_an": "C",
+  "moc": "tiền lương bằng tiền thưởng từ sản phẩm đạt cộng với tiền bị trừ, tiền bị trừ viết là số âm."
+ },
+ {
+  "ma_cau": "T1060000005522",
+  "loai": "trac_nghiem",
+  "de": "Biến đổi biểu thức $(-75).(33-12)+33.75$, ta có thể thu được",
+  "lua_chon": [
+   "$(-75).12$",
+   "$(-75).(-22)$",
+   "$75.12$",
+   "$(-72).33$"
+  ],
+  "dap_an": "C",
+  "moc": "phá ngoặc bằng tính chất phân phối rồi nhóm các tích có thừa số $75$ giống nhau (kể cả dấu)."
+ },
+ {
+  "ma_cau": "T1060000005526",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $S=1+2-3-4+5+6-7-8+9+10-\\dots+2018-2019-2020+2021$ là",
+  "lua_chon": [
+   "$2020$",
+   "$2021$",
+   "$1$",
+   "$-1$"
+  ],
+  "dap_an": "C",
+  "moc": "tách số hạng đầu ra riêng, các số hạng còn lại ghép thành từng nhóm bốn số liên tiếp có tổng bằng nhau."
+ },
+ {
+  "ma_cau": "T1060000005527",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $-128+207-72+93$.",
+  "dap_an": "100",
+  "moc": "nhóm các số hạng cùng dấu có tổng là số tròn trăm để tính nhanh."
+ },
+ {
+  "ma_cau": "T1060000005528",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $-45+393+245-693$.",
+  "dap_an": "-100",
+  "moc": "nhóm các cặp số hạng có hiệu hoặc tổng là số tròn trăm."
+ },
+ {
+  "ma_cau": "T1060000005529",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $-474+(245-26)-(45-350)$.",
+  "dap_an": "50",
+  "moc": "bỏ dấu ngoặc theo quy tắc rồi nhóm các số hạng để được số tròn trăm."
+ },
+ {
+  "ma_cau": "T1060000005536",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $15.13+45-5.2^4$.",
+  "dap_an": "160",
+  "moc": "đổi số $45$ thành tích $15.3$ và tính $2^4$ để thấy thừa số chung $16$."
+ },
+ {
+  "ma_cau": "T1060000005546",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính (tính hợp lí nếu có thể): $4^{12}+8^8-2^{25}$.",
+  "dap_an": "0",
+  "moc": "đưa các luỹ thừa về cùng cơ số $2$ bằng cách đếm số thừa số $2$ trong mỗi luỹ thừa."
+ },
+ {
+  "ma_cau": "T1060000005547",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức: $A=\\dfrac{24.37+24.63}{8.65+8.35}$.",
+  "dap_an": "3",
+  "moc": "rút thừa số chung ở tử và ở mẫu để được các tổng tròn trăm, rồi thực hiện phép chia."
+ },
+ {
+  "ma_cau": "T1060000005548",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức: $B=\\dfrac{(-28).49+(-28).51}{14.135-14.35}$.",
+  "dap_an": "-2",
+  "moc": "rút thừa số chung ở tử và ở mẫu để được các số tròn trăm, rồi chia."
+ },
+ {
+  "ma_cau": "T1060000005549",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức: $C=\\dfrac{5^7-5^6+5^5}{5^5-5^4+5^3}$.",
+  "dap_an": "25",
+  "moc": "viết các luỹ thừa của $5$ theo luỹ thừa nhỏ nhất ở mỗi vế để rút thừa số chung giống nhau."
+ },
+ {
+  "ma_cau": "T1060000005550",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức: $D=\\dfrac{7.3^{12}-5.3^{11}+2.3^{10}}{3^{11}+7.3^{10}}$.",
+  "dap_an": "5",
+  "moc": "rút thừa số chung $3^{10}$ ở cả tử và mẫu, các luỹ thừa còn lại đổi thành số."
+ },
+ {
+  "ma_cau": "T1060000005562",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $5^2.(2x+1)+(-13)=12(3x-1)$.",
+  "moc": "tính luỹ thừa và phá ngoặc hai vế, rồi bớt hai vế cùng một số để các số hạng chứa $x$ về cùng một vế."
+ },
+ {
+  "ma_cau": "T1060000005565",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $3^x+3^{x+2}=270$.",
+  "dap_an": "3",
+  "moc": "tách $3^{x+2}$ thành tích để đặt thừa số chung $3^x$."
+ },
+ {
+  "ma_cau": "T1060000005566",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $7^{x-1}+7^{x+1}=350$.",
+  "dap_an": "2",
+  "moc": "đưa hai lũy thừa về cùng $7^{x-1}$ rồi đặt làm thừa số chung."
+ },
+ {
+  "ma_cau": "T1060000005567",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $2^x+2^{x+1}+2^{x+2}=56$.",
+  "dap_an": "3",
+  "moc": "viết cả ba lũy thừa thành tích có thừa số chung $2^x$."
+ },
+ {
+  "ma_cau": "T1060000005570",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $(x-3)^4=(x-3)^6$.",
+  "moc": "viết $(x-3)^6$ qua $(x-3)^4$ rồi xét riêng trường hợp $(x-3)^4=0$ và $(x-3)^4\\ne 0$."
+ },
+ {
+  "ma_cau": "T1060000005573",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x\\in\\mathbb{Z}$, biết: $(x-1)^2=0$.",
+  "dap_an": "1",
+  "moc": "viết bình phương thành tích hai thừa số giống nhau rồi dùng tính chất tích bằng $0$."
+ },
+ {
+  "ma_cau": "T1060000005575",
+  "loai": "tu_luan",
+  "de": "Tìm $x\\in\\mathbb{Z}$, biết: $(x+1)^2-(x+1)=0$.",
+  "moc": "đặt $x+1$ làm thừa số chung để vế trái thành một tích."
+ },
+ {
+  "ma_cau": "T1060000005576",
+  "loai": "tu_luan",
+  "de": "Tìm $x\\in\\mathbb{Z}$, biết: $(x-3)^2-4x+12=0$.",
+  "moc": "nhận ra $-4x+12$ chứa thừa số $x-3$ để đặt thừa số chung."
+ },
+ {
+  "ma_cau": "T1060000005581",
+  "loai": "tu_luan",
+  "de": "Trên một đoạn đường có các cột mốc cách nhau 20m được đánh số lần lượt là 1, 2, 3, …, 16. Nay người ta cần trồng lại và thêm vào các cột mốc sao cho hai cột mốc liên tiếp chỉ cách nhau 15m. Cột ghi số 1 không phải trồng lại. Hỏi cột gần cột số 1 nhất mà không phải trồng lại là cột số mấy? Sau khi trồng lại thì cột đó sẽ có số thứ tự là bao nhiêu?",
+  "moc": "cột không phải trồng lại là cột có khoảng cách tới cột số $1$ chia hết cho cả $20$ và $15$."
+ },
+ {
+  "ma_cau": "T1060000005592",
+  "loai": "tu_luan",
+  "de": "Tính tổng sau: $H=1.3^2+3.5^2+\\dots+221.223^2+223.225^2$.",
+  "moc": "tách mỗi số hạng thành tích ba số lẻ liên tiếp trừ đi hai lần tích hai số lẻ liên tiếp rồi dùng cách nhân để triệt tiêu."
+ },
+ {
+  "ma_cau": "T1060000005594",
+  "loai": "tra_loi_ngan",
+  "de": "Tính tổng sau: $K=-1^2+2^2-3^2+4^2-\\dots-19^2+20^2$.",
+  "dap_an": "210",
+  "moc": "ghép từng cặp hai số hạng liên tiếp rồi tính giá trị mỗi cặp."
+ }
+]

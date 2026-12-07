@@ -1,0 +1,574 @@
+[
+ {
+  "ma_cau": "T1060000001046",
+  "loai": "tu_luan",
+  "de": "Cho $A=2+2^1+2^2+2^3+\\ldots+2^{60}$. Chứng minh rằng $A\\vdots 7,\\ A\\vdots 42$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gom sáu số hạng liền nhau thành một nhóm: $2+2^2+\\dots+2^6$ cho một số vừa chia hết cho 7 vừa chia hết cho 42, và 60 chia hết cho 6 nên gom vừa đủ.\n\n**Bước 1.** Nhận ra số hạng $2$ ở đầu trùng với $2^1$, nên cách hiểu hợp lí là tổng chạy từ $2^1$ đến $2^{60}$ (đề in lỗi, đã ghi ở phần Chưa chắc).\n\n**Bước 2.** Đếm số số hạng rồi chọn kích thước nhóm: cần nhóm có tổng chia hết cho 7 và cho 42, nên thử nhóm sáu số hạng liền nhau $2^1,\\dots,2^6$ và tính tổng của nhóm.\n\n**Bước 3.** Với các nhóm sau, đặt luỹ thừa $2^6$, $2^{12}$, $\\dots$ làm thừa số chung bằng quy tắc nhân hai luỹ thừa cùng cơ số để nhóm nào cũng lộ ra cùng một tổng.\n\n**Bước 4.** Đặt tổng chung đó ra ngoài cả biểu thức, rồi phân tích nó thành tích có thừa số 7 và thừa số 42 để kết luận cả hai ý.\n\n**Chú ý:** nếu giữ nguyên tổng như in thì $2+2^1=2^2$, cộng dồn thì cả tổng bằng $2^{61}$ không chia hết cho 7, nên đề chỉ đúng với cách hiểu ở Bước 1.\n\n**Phần 2. Trình bày**\n\nĐề in có hai số hạng $2$ và $2^1$ trùng nhau; ta hiểu $A=2^1+2^2+2^3+\\dots+2^{60}$.\n\nTổng $A$ có $60-1+1=60$ số hạng, ghép sáu số hạng liền nhau thành 10 nhóm:\n\n$A=(2^1+2^2+\\dots+2^6)+(2^7+2^8+\\dots+2^{12})+\\dots+(2^{55}+2^{56}+\\dots+2^{60})$\n\n$=(2^1+2^2+\\dots+2^6)+2^6.(2^1+2^2+\\dots+2^6)+\\dots+2^{54}.(2^1+2^2+\\dots+2^6)$\n\nVì $2^1+2^2+\\dots+2^6=2+4+8+16+32+64=126$ nên\n\n$A=126+2^6.126+2^{12}.126+\\dots+2^{54}.126$\n\n$=126.(1+2^6+2^{12}+\\dots+2^{54})$\n\nVì $126=7.18$ nên $A=7.[18.(1+2^6+\\dots+2^{54})]$, suy ra $A\\vdots 7$.\n\nVì $126=42.3$ nên $A=42.[3.(1+2^6+\\dots+2^{54})]$, suy ra $A\\vdots 42$.",
+  "de_thi": "Đề cương ôn tập giữa kì I Toán 6 năm 2026–2027 — Trường THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000001053",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $a$ nhỏ nhất sao cho $a+1$ chia hết cho 2; $a$ chia hết cho tích của hai số nguyên tố liên tiếp và tích $2023a$ là số chính phương.",
+  "dap_an": "175",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số chính phương có **mọi thừa số nguyên tố với số mũ chẵn**; dùng tính chất đó để biết $a$ bắt buộc có những thừa số nguyên tố nào, rồi chọn $a$ nhỏ nhất.\n\n**Bước 1.** Từ điều kiện $a+1$ chia hết cho 2, suy ra $a$ là số lẻ; vì vậy hai số nguyên tố liên tiếp trong tích đều khác 2 và cặp nhỏ nhất $(2;3)$ bị loại.\n\n**Bước 2.** Phân tích 2023 ra thừa số nguyên tố bằng cách chia lần lượt cho các số nguyên tố nhỏ, để thấy thừa số nào của 2023 có số mũ lẻ.\n\n**Bước 3.** Dùng tính chất của số chính phương (mọi số mũ trong phân tích ra thừa số nguyên tố đều chẵn) để suy ra: thừa số nguyên tố nào bắt buộc có trong $a$, và các số nguyên tố còn lại nếu có thì phải có số mũ chẵn.\n\n**Bước 4.** Xét lần lượt từng cặp số nguyên tố lẻ liên tiếp; với mỗi cặp, tìm số nhỏ nhất mà $a$ buộc phải chia hết, rồi so sánh các cặp với nhau để chọn $a$ nhỏ nhất.\n\n**Bước 5.** Thử lại số tìm được với cả ba điều kiện của đề.\n\n**Chú ý:** số nguyên tố khác 7 đã có trong $a$ thì phải có mặt với số mũ chẵn, tức là $a$ chia hết cho bình phương của nó.\n\n**Phần 2. Trình bày**\n\nVì $a+1$ chia hết cho 2 nên $a$ là số lẻ, do đó $a\\ne 0$.\n\nDo $a$ lẻ nên $a$ không chia hết cho 2. Vậy hai số nguyên tố liên tiếp $p<q$ mà $a\\vdots p.q$ đều khác 2, tức là đều lẻ.\n\nTa có $2023=7.17^2$ nên $2023a=7.17^2.a$.\n\nVì $2023a$ là số chính phương nên $2023a=n.n$ với $n$ là số tự nhiên. Phân tích $n$ ra thừa số nguyên tố; mỗi luỹ thừa $p^e$ có trong $n$ thì trong $n.n$ thành $p^e.p^e=p^{e+e}$, số mũ là số chẵn. Vậy khi phân tích $2023a$ ra thừa số nguyên tố, mọi thừa số đều có số mũ chẵn.\n\nSố mũ của 7 trong $2023a$ bằng 1 cộng số mũ của 7 trong $a$, mà số này chẵn nên số mũ của 7 trong $a$ là số lẻ. Suy ra $a\\vdots 7$.\n\nSố mũ của mỗi số nguyên tố khác 7 trong $a$ là số chẵn (với 17: số mũ trong $2023a$ bằng 2 cộng số mũ trong $a$, mà số này chẵn nên số mũ trong $a$ cũng chẵn). Vậy nếu số nguyên tố $r\\ne 7$ chia hết $a$ thì $a\\vdots r^2$.\n\nXét các cặp số nguyên tố lẻ liên tiếp $(p;q)$:\n\nCặp $(3;5)$: phân tích ra thừa số nguyên tố của $a$ có thừa số 7, có $3^2$ và có $5^2$ nên $a\\vdots 7.3^2.5^2=1575$, suy ra $a\\ge 1575$.\n\nCặp $(5;7)$: phân tích ra thừa số nguyên tố của $a$ có thừa số 7 và có $5^2$ nên $a\\vdots 7.5^2=175$, suy ra $a\\ge 175$.\n\nCặp $(7;11)$: phân tích ra thừa số nguyên tố của $a$ có thừa số 7 và có $11^2$ nên $a\\vdots 7.11^2=847$, suy ra $a\\ge 847$.\n\nCặp $(p;q)$ với $p\\ge 11$: phân tích ra thừa số nguyên tố của $a$ có thừa số 7 và có $p^2$ với $p^2\\ge 121$ nên $a\\ge 7.121=847$.\n\nTrong các trường hợp trên, giá trị nhỏ nhất là $a=175$ (ứng với cặp $(5;7)$).\n\nThử lại: $175+1=176\\vdots 2$; $175=35.5\\vdots 5.7$; $2023.175=7.17^2.5^2.7=(7.17.5).(7.17.5)=595.595$ là số chính phương.\n\nVậy $a=175$.",
+  "de_thi": "Đề cương ôn tập giữa kì I Toán 6 năm 2026–2027 — Trường THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000001063",
+  "loai": "tu_luan",
+  "de": "Viết các số sau thành dạng tổng hai số nguyên tố: $43;30;32$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thử tách số đã cho thành hai số nguyên tố, và nhớ rằng 2 là số nguyên tố chẵn duy nhất.\n\n**Bước 1.** Với số lẻ, nhận xét: tổng hai số lẻ là số chẵn, nên để ra số lẻ thì một trong hai số hạng buộc phải là số chẵn, tức là số nguyên tố 2.\n\n**Bước 2.** Với số chẵn, thử lần lượt các số nguyên tố nhỏ (2, 3, 5, 7, ...) làm số hạng thứ nhất rồi tính số hạng còn lại.\n\n**Bước 3.** Mỗi lần thử, kiểm tra số hạng còn lại có phải số nguyên tố không (không chia hết cho các số nguyên tố nhỏ hơn nó) rồi dừng khi tìm được một cách tách.\n\n**Chú ý:** các số chẵn có nhiều cách tách khác nhau, chỉ cần viết một cách đúng.\n\n**Phần 2. Trình bày**\n\nVì 43 là số lẻ nên một số hạng phải bằng 2, số kia là $43-2=41$ cũng là số nguyên tố.\n\n$43=2+41$\n\n$30=7+23$\n\n$32=3+29$",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001064",
+  "loai": "tu_luan",
+  "de": "Không thực hiện phép tính, chứng minh số sau là hợp số:\n$A=2020.2021+5$ ; $B=10^{2020}-1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hợp số là số lớn hơn 1 có **ít nhất 3 ước**, nên chỉ cần chỉ ra một ước khác 1 và khác chính nó.\n\n**Bước 1.** Với $A$, xét chữ số tận cùng của từng số hạng: tích có thừa số 2020 tận cùng bằng 0, còn số hạng sau là 5, từ đó dùng dấu hiệu chia hết cho 5.\n\n**Bước 2.** Với $B$, nhận ra $10^{2020}$ là số gồm chữ số 1 đứng đầu và toàn chữ số 0 phía sau, nên trừ đi 1 thì mọi chữ số đều thành chữ số 9.\n\n**Bước 3.** Tính tổng các chữ số của $B$ rồi dùng dấu hiệu chia hết cho 9 để tìm ước của $B$.\n\n**Bước 4.** Với mỗi số, so sánh với ước vừa tìm để thấy số đó lớn hơn ước ấy, rồi kết luận số đó có ít nhất 3 ước.\n\n**Chú ý:** phải nói thêm số đó lớn hơn ước tìm được, nếu không thì chưa loại được trường hợp số đó chính là số nguyên tố.\n\n**Phần 2. Trình bày**\n\nTa có $2020.2021$ có chữ số tận cùng là 0 nên $2020.2021\\vdots 5$ và $5\\vdots 5$.\n\nSuy ra $A=2020.2021+5\\vdots 5$.\n\nMà $A>5$ nên $A$ có ít nhất ba ước là $1$, $5$ và $A$. Vậy $A$ là hợp số.\n\nTa có $10^{2020}$ gồm chữ số 1 và 2020 chữ số 0, nên $B=10^{2020}-1$ gồm 2020 chữ số 9.\n\nTổng các chữ số của $B$ là $9.2020$, mà $9.2020\\vdots 9$ nên $B\\vdots 9$.\n\nMà $B>9$ nên $B$ có ít nhất ba ước là $1$, $9$ và $B$. Vậy $B$ là hợp số.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001067",
+  "loai": "tu_luan",
+  "de": "Tìm tập hợp ước của mỗi số sau, sau đó chỉ ra những ước nào là số nguyên tố? $40$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm đủ các ước của số đã cho theo từng cặp, rồi chọn trong đó những ước chỉ có đúng hai ước.\n\n**Bước 1.** Lần lượt chia số đã cho cho 1, 2, 3, ... và ghi lại mỗi phép chia hết cùng thương của nó, vì thương cũng là một ước.\n\n**Bước 2.** Dừng khi số chia vượt quá thương, rồi viết tập hợp ước theo thứ tự tăng dần.\n\n**Bước 3.** Xét từng ước: ước nào lớn hơn 1 và chỉ chia hết cho 1 và chính nó thì là số nguyên tố.\n\n**Chú ý:** số 1 là ước nhưng không phải số nguyên tố.\n\n**Phần 2. Trình bày**\n\n$\\text{Ư}(40)=\\{1;2;4;5;8;10;20;40\\}$\n\nTrong các ước trên, các số nguyên tố là $2$ và $5$.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001068",
+  "loai": "tu_luan",
+  "de": "Tìm tập hợp ước của mỗi số sau, sau đó chỉ ra những ước nào là số nguyên tố? $85$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm đủ các ước của số đã cho theo từng cặp, rồi chọn trong đó những ước chỉ có đúng hai ước.\n\n**Bước 1.** Số đã cho tận cùng bằng 5 nên dùng dấu hiệu chia hết cho 5 để tìm ngay một cặp ước.\n\n**Bước 2.** Phân tích thương vừa tìm xem có chia hết cho số nào khác 1 không, rồi viết đủ tập hợp ước theo thứ tự tăng dần.\n\n**Bước 3.** Xét từng ước: ước nào lớn hơn 1 và chỉ chia hết cho 1 và chính nó thì là số nguyên tố.\n\n**Chú ý:** số 1 là ước nhưng không phải số nguyên tố.\n\n**Phần 2. Trình bày**\n\n$\\text{Ư}(85)=\\{1;5;17;85\\}$\n\nTrong các ước trên, các số nguyên tố là $5$ và $17$.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001075",
+  "loai": "trac_nghiem",
+  "de": "Khẳng định nào sau đây là sai?",
+  "lua_chon": [
+   "Số $2$ là số nguyên tố chẵn duy nhất.",
+   "Các số tự nhiên có $1$ chữ số là số nguyên tố là $2;3;5;7$.",
+   "Phân tích số $20$ ra thừa số nguyên tố ta được $20=4.5$",
+   "Các số nguyên tố lớn hơn $2$ đều là số lẻ."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kiểm từng khẳng định, khẳng định nào có chỗ không đúng thì đó là câu cần chọn.\n\n**Bước 1.** Với khẳng định A và D: nhớ rằng mọi số chẵn lớn hơn 2 đều có ước là 2 nên không là số nguyên tố.\n\n**Bước 2.** Với khẳng định B: lần lượt xét các số từ 0 đến 9 và giữ lại những số chỉ có hai ước là 1 và chính nó.\n\n**Bước 3.** Với khẳng định C: soát xem mọi thừa số trong tích đã là số nguyên tố hay chưa, vì phân tích ra thừa số nguyên tố đòi hỏi điều đó.\n\n**Bước 4.** Chọn khẳng định có thừa số không phải là số nguyên tố.\n\n**Chú ý:** đề hỏi khẳng định **sai** nên phải chọn câu sai, không chọn câu đúng.\n\n**Phần 2. Trình bày**\n\nA đúng: số chẵn lớn hơn 2 có ước là 2 nên không là số nguyên tố, vậy 2 là số nguyên tố chẵn duy nhất.\n\nB đúng: trong các số có một chữ số, chỉ có $2;3;5;7$ là số nguyên tố.\n\nC sai: $4$ là hợp số ($4=2.2$) nên $20=4.5$ chưa phải là phân tích ra thừa số nguyên tố; phân tích đúng là $20=2^2.5$.\n\nD đúng: số nguyên tố lớn hơn 2 không chia hết cho 2 nên là số lẻ.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001091",
+  "loai": "tu_luan",
+  "de": "Thay dấu $*$ bởi chữ số thích hợp: $*.\\overline{**}=106$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tích hai thừa số bằng 106 nên mỗi thừa số là một **ước** của 106; đối chiếu với số chữ số của từng thừa số.\n\n**Bước 1.** Phân tích 106 ra thừa số nguyên tố để biết 106 chia hết cho những số nào.\n\n**Bước 2.** Liệt kê các ước của 106 từ phép phân tích đó.\n\n**Bước 3.** Chọn một ước có một chữ số và một ước có hai chữ số sao cho tích bằng 106, loại các cặp có thừa số ba chữ số.\n\n**Chú ý:** $\\overline{**}$ là số có hai chữ số, còn dấu $*$ đứng riêng là một chữ số.\n\n**Phần 2. Trình bày**\n\nTa có $106=2.53$ và 53 là số nguyên tố.\n\nSuy ra $\\text{Ư}(106)=\\{1;2;53;106\\}$.\n\nThừa số $*$ là chữ số nên $*\\in\\{1;2\\}$.\n\nNếu $*=1$ thì $\\overline{**}=106$ có ba chữ số, loại.\n\nNếu $*=2$ thì $\\overline{**}=106:2=53$ có hai chữ số, thoả mãn.\n\nVậy $2.53=106$.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001092",
+  "loai": "tu_luan",
+  "de": "Thay dấu $*$ bởi chữ số thích hợp: $\\overline{**}.\\overline{**}=377$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai thừa số hai chữ số có tích 377 nên cả hai đều là ước của 377 nằm trong khoảng từ 10 đến 99.\n\n**Bước 1.** Thử chia 377 cho các số nguyên tố nhỏ (2, 3, 5, 7, 11, 13) để tìm ước nhỏ nhất.\n\n**Bước 2.** Chia 377 cho ước tìm được để ra thừa số còn lại rồi phân tích 377 ra thừa số nguyên tố.\n\n**Bước 3.** Liệt kê các ước của 377 và chọn các ước có đúng hai chữ số.\n\n**Chú ý:** hai thừa số có thể đổi chỗ cho nhau vì phép nhân có tính chất giao hoán.\n\n**Phần 2. Trình bày**\n\nTa có 377 không chia hết cho 2, 3, 5, 7, 11 và $377:13=29$.\n\nSuy ra $377=13.29$ với 13 và 29 đều là số nguyên tố.\n\n$\\text{Ư}(377)=\\{1;13;29;377\\}$.\n\nHai thừa số đều có hai chữ số nên hai thừa số là 13 và 29.\n\nVậy $13.29=377$ (hoặc $29.13=377$).",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001119",
+  "loai": "trac_nghiem",
+  "de": "Số dư trong phép chia $13456789$ cho $5$ là:",
+  "lua_chon": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số dư khi chia cho 5 chỉ phụ thuộc **chữ số tận cùng**, nên tách số đã cho thành một số chia hết cho 5 cộng với một số nhỏ hơn 5.\n\n**Bước 1.** Nhớ dấu hiệu chia hết cho 5: số có chữ số tận cùng là 0 hoặc 5 thì chia hết cho 5.\n\n**Bước 2.** Viết $13456789$ thành tổng của một số có tận cùng là 5 (hoặc 0) và một số nhỏ.\n\n**Bước 3.** Số hạng thứ hai phải nhỏ hơn 5 thì mới là số dư, rồi đối chiếu với bốn phương án.\n\n**Chú ý:** số dư luôn nhỏ hơn số chia, nên khi chia cho 5 số dư chỉ có thể là 0, 1, 2, 3, 4.\n\n**Phần 2. Trình bày**\n\nTa có $13456789=13456785+4$.\n\nVì $13456785$ có chữ số tận cùng là 5 nên $13456785\\vdots 5$.\n\nMà $4<5$ nên số dư trong phép chia $13456789$ cho 5 là $4$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001194",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng có hai loại khay nướng bánh. Loại khay thứ nhất chứa được $4$ chiếc bánh, loại khay thứ hai chứa được $6$ chiếc bánh.\na) Hôm qua cửa hàng dùng cả hai loại khay trên nướng bánh $11$ lần, mỗi khay đủ số bánh. Cửa hàng đã bán hết, giá mỗi bánh là 6000 đồng/1 chiếc. Hỏi cửa hàng thu về bao nhiêu tiền?\nb) Hôm nay, sau một số lần nướng bánh bằng cả hai loại khay trên, người bán hàng đếm được số bánh làm ra là $123$ chiếc. Hỏi người bán hàng đếm đúng hay sai? Biết mỗi lần nướng, mỗi khay đều xếp đủ số bánh.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a là bài toán nhân chia thường; ý b là chia hết của một tổng: mỗi khay luôn có số bánh chẵn nên tổng số bánh phải là số chẵn.\n\n**Bước 1.** Ý a: mỗi lần nướng dùng cả hai loại khay, tính số bánh nướng được trong một lần bằng cách cộng sức chứa của hai loại khay.\n\n**Bước 2.** Nhân số bánh của một lần với số lần nướng để ra tổng số bánh, rồi nhân với giá mỗi chiếc để ra số tiền thu về.\n\n**Bước 3.** Ý b: số bánh làm ra là tổng của nhiều khay 4 chiếc và nhiều khay 6 chiếc, tức là có dạng $4.a+6.b$.\n\n**Bước 4.** Cả 4 và 6 đều chia hết cho 2 nên tổng đó chia hết cho 2; dùng dấu hiệu chia hết cho 2 để xem số bánh người bán đếm được có thoả mãn không rồi kết luận.\n\n**Chú ý:** cách làm ở ý b đúng dù mỗi lần dùng một khay hay cả hai khay, vì khay nào cũng có số bánh chẵn.\n\n**Phần 2. Trình bày**\n\na) Mỗi lần nướng, cả hai khay nướng được số bánh là:\n\n$4+6=10$ (chiếc)\n\nSố bánh nướng được sau $11$ lần là:\n\n$10.11=110$ (chiếc)\n\nSố tiền cửa hàng thu về là:\n\n$110.6000=660000$ (đồng)\n\nb) Gọi $a$ là số khay loại thứ nhất và $b$ là số khay loại thứ hai đã dùng trong các lần nướng ($a,b\\in\\mathbb{N}$). Số bánh làm ra là $4.a+6.b$ chiếc.\n\nVì $4\\vdots 2$ nên $4.a\\vdots 2$; vì $6\\vdots 2$ nên $6.b\\vdots 2$.\n\nSuy ra $(4.a+6.b)\\vdots 2$, tức là số bánh làm ra phải là số chẵn.\n\nMà $123$ có chữ số tận cùng là $3$ nên $123\\not\\vdots 2$.\n\nVậy người bán hàng đếm sai.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001195",
+  "loai": "tu_luan",
+  "de": "Cho $S=2.2^2+3.2^3+4.2^4+\\dots+2024.2^{2024}$. Chứng tỏ rằng tổng $S$ chia hết cho $2023$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân $S$ với 2 rồi lấy $2S-S$ để các số hạng cùng luỹ thừa trừ được với nhau, chỉ còn tổng các luỹ thừa của 2.\n\n**Bước 1.** Nhân hai vế của $S$ với 2 để mỗi số hạng $k.2^k$ thành $k.2^{k+1}$, dãy mới lệch sang phải một luỹ thừa so với dãy cũ.\n\n**Bước 2.** Lấy $2S-S$: các số hạng cùng luỹ thừa của 2 trừ nhau, hệ số giảm đi 1 nên chỉ còn lại tổng $2^3+2^4+\\dots+2^{2024}$ cùng hai số hạng ở hai đầu.\n\n**Bước 3.** Tính tổng luỹ thừa của 2 vừa xuất hiện bằng cách nhân với 2 rồi trừ như ở dãy luỹ thừa cùng cơ số.\n\n**Bước 4.** Thay vào, rút gọn để $S$ chỉ còn một tích có thừa số 2023, từ đó kết luận $S$ chia hết cho 2023.\n\n**Chú ý:** số mũ chạy từ 2 đến 2024 nên số hạng cuối của $2S$ là $2024.2^{2025}$.\n\n**Phần 2. Trình bày**\n\n$S=2.2^2+3.2^3+4.2^4+\\dots+2024.2^{2024}$\n\n$2S=2.2^3+3.2^4+\\dots+2023.2^{2024}+2024.2^{2025}$\n\nSuy ra $S=2S-S=(2.2^3+3.2^4+\\dots+2024.2^{2025})-(2.2^2+3.2^3+\\dots+2024.2^{2024})$\n\n$S=2024.2^{2025}-2.2^2-[(3-2).2^3+(4-3).2^4+\\dots+(2024-2023).2^{2024}]$\n\n$S=2024.2^{2025}-2.2^2-(2^3+2^4+\\dots+2^{2024})$\n\nĐặt $B=2^3+2^4+\\dots+2^{2024}$.\n\nTa có $2B=2^4+2^5+\\dots+2^{2025}$\n\nSuy ra $2B-B=2^{2025}-2^3$ hay $B=2^{2025}-8$.\n\nDo đó $S=2024.2^{2025}-8-(2^{2025}-8)$\n\n$S=2024.2^{2025}-2^{2025}$\n\n$S=(2024-1).2^{2025}$\n\n$S=2023.2^{2025}$\n\nSuy ra $S$ chia hết cho $2023$.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001209",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các số nguyên tố $p,\\ q$ sao cho $7p+q$ và $pq+11$ cũng là số nguyên tố.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng của hai số lẻ là số chẵn lớn hơn 2 nên không nguyên tố, do đó phải có một số bằng 2; sau đó xét số dư khi chia cho 3.\n\n**Bước 1.** Xét trường hợp $p$ và $q$ đều lẻ: khi đó $7p+q$ là tổng của hai số lẻ nên chẵn và lớn hơn 2, suy ra không nguyên tố.\n\n**Bước 2.** Vậy có một trong hai số bằng 2; hai số $p$, $q$ không có vai trò giống nhau trong đề nên xét riêng hai trường hợp $p=2$ và $q=2$.\n\n**Bước 3.** Trong mỗi trường hợp, chia số nguyên tố còn lại cho 3: nó chia hết cho 3 (khi đó nó chính là số 3), hoặc chia cho 3 dư 1, hoặc dư 2. Trường hợp chia hết thì thay số vào kiểm trực tiếp hai biểu thức.\n\n**Bước 4.** Với số dư 1 hoặc 2, viết số đó dạng $3k+1$ hoặc $3k+2$ ($k\\in\\mathbb{N}$) rồi tìm biểu thức nào trong hai biểu thức đề cho chia hết cho 3 và lớn hơn 3 (tức là hợp số) để loại.\n\n**Chú ý:** số nguyên tố chia hết cho 3 chỉ có thể là chính số 3; mọi số chia hết cho 3 và lớn hơn 3 đều là hợp số.\n\n**Phần 2. Trình bày**\n\nTrường hợp 1: $p$ và $q$ đều là số nguyên tố lẻ. Khi đó $7p$ là tích của hai số lẻ nên lẻ, $q$ lẻ nên $7p+q$ là số chẵn. Mà $7p+q>2$ nên $7p+q$ là hợp số (loại).\n\nVậy trong hai số $p$, $q$ có ít nhất một số bằng 2.\n\nTrường hợp 2: $p=2$. Khi đó $7p+q=14+q$ và $pq+11=2q+11$.\n\nNếu $q=3$ thì $14+3=17$ và $2.3+11=17$ đều là số nguyên tố (thoả mãn).\n\nNếu $q\\ne 3$ thì $q$ không chia hết cho 3 nên $q$ chia cho 3 dư 1 hoặc dư 2.\n\nVới $q=3k+1$ ($k\\in\\mathbb{N}$): $14+q=14+3k+1=3k+15=3.(k+5)$ chia hết cho 3 và lớn hơn 3 nên là hợp số (loại).\n\nVới $q=3k+2$ ($k\\in\\mathbb{N}$): $2q+11=2.(3k+2)+11=6k+4+11=6k+15=3.(2k+5)$ chia hết cho 3 và lớn hơn 3 nên là hợp số (loại).\n\nVậy ở trường hợp này chỉ có $q=3$.\n\nTrường hợp 3: $q=2$. Khi đó $7p+q=7p+2$ và $pq+11=2p+11$.\n\nNếu $p=3$ thì $7.3+2=23$ và $2.3+11=17$ đều là số nguyên tố (thoả mãn).\n\nNếu $p\\ne 3$ thì $p$ không chia hết cho 3 nên $p$ chia cho 3 dư 1 hoặc dư 2.\n\nVới $p=3k+1$ ($k\\in\\mathbb{N}$): $7p+2=7.(3k+1)+2=21k+7+2=21k+9=3.(7k+3)$ chia hết cho 3 và lớn hơn 3 nên là hợp số (loại).\n\nVới $p=3k+2$ ($k\\in\\mathbb{N}$): $2p+11=2.(3k+2)+11=6k+4+11=6k+15=3.(2k+5)$ chia hết cho 3 và lớn hơn 3 nên là hợp số (loại).\n\nVậy ở trường hợp này chỉ có $p=3$.\n\nVậy $(p;q)\\in\\{(2;3);(3;2)\\}$.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001781",
+  "loai": "tu_luan",
+  "de": "Xét tính đúng sai của các khẳng định sau:\na) Số 250 chia hết cho cả 2, 3 và 5\nb) Phân tích số 20 ra thừa số nguyên tố ta được: $20=2^2.5$\nc) $\\text{ƯCLN}(28,42)=14$.\nd) $\\text{BCNN}(28,42)=84$.\ne) Tập hợp các số nguyên kí hiệu là $\\mathbb{Z}$\nf) Các số tự nhiên còn gọi là số nguyên dương\ng) Số nguyên âm nhỏ hơn số tự nhiên\nh) Hình bình hành có 2 trục đối xứng\ni) Đoạn thẳng AB, tam giác đều ABC, hình tròn tâm O đều có tâm đối xứng",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét từng khẳng định một, dùng đúng định nghĩa hoặc dấu hiệu tương ứng.\n\n**Bước 1.** Với a), b), c), d): kiểm tra dấu hiệu chia hết, phân tích ra thừa số nguyên tố và tìm ƯCLN, BCNN.\n\n**Bước 2.** Với e), f), g): nhớ tập hợp số nguyên $\\mathbb{Z}$, số tự nhiên $\\mathbb{N}$ và số nguyên dương gồm những số nào.\n\n**Bước 3.** Với h), i): hình dung gấp hình hoặc quay nửa vòng để tìm trục đối xứng và tâm đối xứng của từng hình.\n\n**Phần 2. Trình bày**\n\na) Tổng các chữ số của 250 là $2+5+0=7$ không chia hết cho 3 nên 250 không chia hết cho 3. Vậy a) sai.\n\nb) $20=2^2.5$ nên b) đúng.\n\nc) $28=2^2.7$; $42=2.3.7$ nên $\\text{ƯCLN}(28,42)=2.7=14$. Vậy c) đúng.\n\nd) $\\text{BCNN}(28,42)=2^2.3.7=84$. Vậy d) đúng.\n\ne) Tập hợp các số nguyên kí hiệu là $\\mathbb{Z}$ nên e) đúng.\n\nf) Số 0 là số tự nhiên nhưng không là số nguyên dương nên f) sai.\n\ng) Mọi số nguyên âm đều nhỏ hơn 0 nên nhỏ hơn mọi số tự nhiên. Vậy g) đúng.\n\nh) Hình bình hành không có trục đối xứng nên h) sai.\n\ni) Tam giác đều không có tâm đối xứng nên i) sai.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000001813",
+  "loai": "tu_luan",
+  "de": "Cho $A=1+2+2^2+2^3+\\dots+2^{2019}$. Chứng tỏ: $A$ chia hết cho 3; 5; 31",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các số hạng liên tiếp thành từng nhóm có tổng chia hết cho số cần chứng minh: nhóm 2 số (tổng 3), nhóm 4 số (tổng 15), nhóm 5 số (tổng 31).\n\n**Bước 1.** Đếm số số hạng: số mũ chạy từ 0 đến 2019 nên có $2019-0+1=2020$ số hạng.\n\n**Bước 2.** Với số 3: ghép hai số hạng liên tiếp, $2020$ chia hết cho 2 nên nhóm vừa đủ.\n\n**Bước 3.** Với số 5: ghép bốn số hạng liên tiếp có tổng chia hết cho 5, $2020$ chia hết cho 4 nên nhóm vừa đủ.\n\n**Bước 4.** Với số 31: ghép năm số hạng liên tiếp có tổng bằng 31, $2020$ chia hết cho 5 nên nhóm vừa đủ.\n\n**Phần 2. Trình bày**\n\n$A$ có $2020$ số hạng.\n\nChia hết cho 3:\n\n$A=(1+2)+(2^2+2^3)+\\dots+(2^{2018}+2^{2019})$\n\n$A=3+2^2.3+\\dots+2^{2018}.3$\n\n$A=3.(1+2^2+\\dots+2^{2018})$\n\nSuy ra $A$ chia hết cho 3.\n\nChia hết cho 5:\n\n$A=(1+2+2^2+2^3)+(2^4+2^5+2^6+2^7)+\\dots+(2^{2016}+2^{2017}+2^{2018}+2^{2019})$\n\n$A=15+2^4.15+\\dots+2^{2016}.15$\n\n$A=15.(1+2^4+\\dots+2^{2016})$\n\nVì $15\\vdots 5$ nên $A$ chia hết cho 5.\n\nChia hết cho 31:\n\n$A=(1+2+2^2+2^3+2^4)+(2^5+2^6+2^7+2^8+2^9)+\\dots+(2^{2015}+2^{2016}+2^{2017}+2^{2018}+2^{2019})$\n\n$A=31+2^5.31+\\dots+2^{2015}.31$\n\n$A=31.(1+2^5+\\dots+2^{2015})$\n\nSuy ra $A$ chia hết cho 31.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000001957",
+  "loai": "tu_luan",
+  "de": "Cho $A=4+4^2+4^3+\\dots+4^{23}+4^{24}$. Chứng minh: $A\\vdots 20$; $A\\vdots 21$; $A\\vdots 420$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các số hạng liên tiếp sao cho mỗi nhóm có tổng chia hết cho số cần chứng minh; với 420 thì tách thành hai số nguyên tố cùng nhau.\n\n**Bước 1.** Đếm số số hạng của $A$ (số mũ từ 1 đến 24) để biết nhóm hai hoặc nhóm ba số hạng thì vừa đủ.\n\n**Bước 2.** Để chứng minh $A\\vdots 20$: nhóm hai số hạng, vì $4+4^2=20$; để chứng minh $A\\vdots 21$: nhóm ba số hạng, vì $4+4^2+4^3=84=21.4$.\n\n**Bước 3.** Mỗi nhóm đều bằng một số chia hết nhân với một luỹ thừa của 4 nên đặt thừa số chung ra ngoài để thấy $A$ chia hết.\n\n**Bước 4.** Vì $420=20.21$ và $\\text{ƯCLN}(20,21)=1$, mà $A$ chia hết cho cả 20 và 21 nên $A$ chia hết cho 420.\n\n**Phần 2. Trình bày**\n\n$A$ có 24 số hạng.\n\nChứng minh $A\\vdots 20$: nhóm hai số hạng liên tiếp, có $24:2=12$ nhóm.\n\n$A=(4+4^2)+(4^3+4^4)+\\dots+(4^{23}+4^{24})$\n\n$A=(4+4^2)+4^2.(4+4^2)+\\dots+4^{22}.(4+4^2)$\n\n$A=20+4^2.20+\\dots+4^{22}.20$\n\n$A=20.(1+4^2+\\dots+4^{22})$\n\nVậy $A\\vdots 20$.\n\nChứng minh $A\\vdots 21$: nhóm ba số hạng liên tiếp, có $24:3=8$ nhóm.\n\n$A=(4+4^2+4^3)+(4^4+4^5+4^6)+\\dots+(4^{22}+4^{23}+4^{24})$\n\n$A=(4+4^2+4^3)+4^3.(4+4^2+4^3)+\\dots+4^{21}.(4+4^2+4^3)$\n\n$A=84+4^3.84+\\dots+4^{21}.84$\n\n$A=84.(1+4^3+\\dots+4^{21})$\n\nVì $84=21.4$ nên $84\\vdots 21$, suy ra $A\\vdots 21$.\n\nChứng minh $A\\vdots 420$: ta có $A\\vdots 20$ và $A\\vdots 21$; mà $\\text{ƯCLN}(20,21)=1$ nên $A\\vdots(20.21)$, tức $A\\vdots 420$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000001959",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng với mọi số tự nhiên $n$, các số sau đây là hai số nguyên tố cùng nhau:\na) $n+2$ và $n+3$\nb) $2n+3$ và $3n+5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi $d$ là ước chung của hai số, rồi tạo hiệu để $n$ triệt tiêu, suy ra $d$ chia hết 1.\n\n**Bước 1.** Gọi $d$ là ước chung của hai số đã cho; khi đó cả hai số đều chia hết cho $d$.\n\n**Bước 2.** Nhân hai số với hệ số thích hợp để hệ số của $n$ bằng nhau (ý a) đã bằng nhau sẵn), rồi lấy hiệu để $n$ triệt tiêu.\n\n**Bước 3.** Hiệu là một số tự nhiên cố định chia hết cho $d$, từ đó suy ra $d$ chỉ có thể bằng 1, tức hai số nguyên tố cùng nhau.\n\n**Phần 2. Trình bày**\n\na) Gọi $d=\\text{ƯCLN}(n+2,n+3)$.\n\nKhi đó $(n+2)\\vdots d$ và $(n+3)\\vdots d$.\n\nSuy ra $[(n+3)-(n+2)]\\vdots d$ hay $1\\vdots d$.\n\nDo đó $d=1$.\n\nVậy $n+2$ và $n+3$ là hai số nguyên tố cùng nhau.\n\nb) Gọi $d=\\text{ƯCLN}(2n+3,3n+5)$.\n\nKhi đó $(2n+3)\\vdots d$ và $(3n+5)\\vdots d$.\n\nSuy ra $3.(2n+3)=6n+9\\vdots d$ và $2.(3n+5)=6n+10\\vdots d$.\n\nSuy ra $[(6n+10)-(6n+9)]\\vdots d$ hay $1\\vdots d$.\n\nDo đó $d=1$.\n\nVậy $2n+3$ và $3n+5$ là hai số nguyên tố cùng nhau.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thọ Lộc, xã Phúc Thọ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000001965",
+  "loai": "tra_loi_ngan",
+  "de": "Năm sinh của Giáo sư Hoàng Tụy, người viết cuốn sách giáo khoa Hình học đầu tiên trong giai đoạn kháng chiến có dạng $\\overline{19xy}$. Biết năm sinh của ông là một số không chia hết cho 2, chia cho 5 dư 2, chia cho 9 dư 1. Em hãy tìm năm sinh của ông?",
+  "dap_an": "1927",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chữ số tận cùng $y$ quyết định tính chia hết cho 2 và số dư khi chia cho 5; tổng các chữ số quyết định số dư khi chia cho 9.\n\n**Bước 1.** Từ điều kiện không chia hết cho 2, suy ra $y$ là chữ số lẻ.\n\n**Bước 2.** Từ điều kiện chia cho 5 dư 2, suy ra chữ số tận cùng chỉ có thể là hai giá trị; kết hợp với $y$ lẻ để chọn đúng một giá trị.\n\n**Bước 3.** Số chia cho 9 dư bao nhiêu thì tổng các chữ số chia cho 9 cũng dư bấy nhiêu; lập tổng $1+9+x+y$ rồi tìm $x$ với $0\\le x\\le 9$.\n\n**Phần 2. Trình bày**\n\nVì số $\\overline{19xy}$ không chia hết cho 2 nên $y$ là chữ số lẻ.\n\nVì số đó chia cho 5 dư 2 nên chữ số tận cùng là 2 hoặc 7. Mà $y$ lẻ nên $y=7$.\n\nVì số đó chia cho 9 dư 1 nên tổng các chữ số chia cho 9 dư 1.\n\nTổng các chữ số là $1+9+x+7=17+x$ với $0\\le x\\le 9$ nên $17\\le 17+x\\le 26$.\n\nTrong khoảng đó chỉ có số 19 chia cho 9 dư 1, nên $17+x=19$ và $x=2$.\n\nVậy năm sinh của Giáo sư Hoàng Tụy là $1927$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thọ Lộc, xã Phúc Thọ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002056",
+  "loai": "tu_luan",
+  "de": "Cho $n\\in\\mathbb{N}^*$. Chứng minh rằng:\na. $n+3$ và $2n+5$ là hai số nguyên tố cùng nhau.\nb. $3n+3$ và $4n+9$ là hai số nguyên tố cùng nhau.\nc. $\\dfrac{2n+5}{2n+3}$ là phân số tối giản.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi $d$ là ước chung của hai số, rồi tạo hiệu hai số sao cho mất $n$ để thấy $d$ là ước của một số cụ thể.\n\n**Bước 1.** Gọi $d$ là một ước chung của hai biểu thức và viết hai điều kiện chia hết cho $d$.\n\n**Bước 2.** Nhân mỗi biểu thức với một số thích hợp để hệ số của $n$ ở hai biểu thức bằng nhau.\n\n**Bước 3.** Trừ hai biểu thức đã nhân để triệt tiêu $n$, thu được một số cụ thể chia hết cho $d$.\n\n**Bước 4.** Từ số cụ thể đó suy ra $d$, rồi kiểm tra điều kiện kèm theo (số lẻ hay chẵn) nếu cần.\n\n**Phần 2. Trình bày**\n\na) Gọi $d=\\text{ƯCLN}(n+3,2n+5)$.\n\nKhi đó $n+3\\vdots d$ và $2n+5\\vdots d$.\n\nSuy ra $2.(n+3)=2n+6\\vdots d$.\n\nSuy ra $(2n+6)-(2n+5)\\vdots d$ hay $1\\vdots d$.\n\nDo đó $d=1$. Vậy $n+3$ và $2n+5$ là hai số nguyên tố cùng nhau.\n\nb) Gọi $d=\\text{ƯCLN}(3n+3,4n+9)$.\n\nKhi đó $3n+3\\vdots d$ và $4n+9\\vdots d$.\n\nSuy ra $4.(3n+3)=12n+12\\vdots d$ và $3.(4n+9)=12n+27\\vdots d$.\n\nSuy ra $(12n+27)-(12n+12)=15\\vdots d$, tức là $d\\in\\text{Ư}(15)$, chưa suy ra được $d=1$.\n\nThật vậy, với $n=3$ thì $3n+3=12$ và $4n+9=21$, mà $12=2^2.3$, $21=3.7$ nên $\\text{ƯCLN}(12,21)=3\\ne 1$.\n\nVậy khẳng định ở ý b không đúng với mọi $n\\in\\mathbb{N}^*$.\n\nc) Gọi $d=\\text{ƯCLN}(2n+5,2n+3)$.\n\nKhi đó $2n+5\\vdots d$ và $2n+3\\vdots d$.\n\nSuy ra $(2n+5)-(2n+3)=2\\vdots d$ nên $d\\in\\{1;2\\}$.\n\nVì $2n+3$ là số lẻ nên $d$ không thể là $2$. Do đó $d=1$.\n\nVậy $\\dfrac{2n+5}{2n+3}$ là phân số tối giản.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002130",
+  "loai": "tu_luan",
+  "de": "Tìm các chữ số $x$, $y$ sao cho: $\\overline{7x49y}\\vdots 5$ và $7$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chốt $y$ bằng điều kiện chia hết cho 5, rồi tách số thành các phần chia hết cho 7 cộng với một phần nhỏ để xét điều kiện chia hết cho 7.\n\n**Bước 1.** Chia hết cho 5 nên chữ số tận cùng $y$ chỉ nhận hai giá trị.\n\n**Bước 2.** Viết số thành tổng, tách các số hạng thành một nhóm chắc chắn chia hết cho 7 và một nhóm còn lại.\n\n**Bước 3.** Dùng tính chất chia hết của một tổng để quy về điều kiện của nhóm còn lại, rồi thử từng chữ số $x$.\n\n**Phần 2. Trình bày**\n\nVì $\\overline{7x49y}\\vdots 5$ nên $y\\in\\{0;5\\}$.\n\n$\\overline{7x49y}=70000+1000x+490+y=(70000+994x+490)+(6x+y)$\n\nVì $70000\\vdots 7$, $994x\\vdots 7$ ($994=7.142$), $490\\vdots 7$ nên $\\overline{7x49y}\\vdots 7$ khi và chỉ khi $(6x+y)\\vdots 7$.\n\nVới $y=0$: $6x\\vdots 7$ mà $x\\le 9$ nên $6x\\in\\{0;42\\}$, tức $x\\in\\{0;7\\}$.\n\nVới $y=5$: $6x+5\\in\\{5;11;17;23;29;35;41;47;53;59\\}$, chỉ có 35 chia hết cho 7 nên $x=5$.\n\nVậy $(x;y)\\in\\{(0;0);(7;0);(5;5)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002132",
+  "loai": "tu_luan",
+  "de": "Tìm các chữ số $x$, $y$ sao cho: $\\overline{x459y}$ chia cho 2; 5; 9 đều dư 1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số trừ đi 1 thì chia hết cho cả 2, 5 và 9, nên dùng các dấu hiệu chia hết cho số $\\overline{x459y}-1$.\n\n**Bước 1.** Chia cho 2, 5, 9 đều dư 1 nên khi trừ số đi 1 thì được số chia hết cho cả ba số đó.\n\n**Bước 2.** Dùng dấu hiệu chia hết cho 2 và 5 để xác định chữ số tận cùng của số đã trừ 1, từ đó tìm $y$.\n\n**Bước 3.** Dùng dấu hiệu chia hết cho 9 để tìm $x$, nhớ chữ số đầu tiên của một số không thể bằng 0.\n\n**Phần 2. Trình bày**\n\nVì $\\overline{x459y}$ chia cho 2, 5, 9 đều dư 1 nên $\\overline{x459y}-1$ chia hết cho 2, 5 và 9.\n\nSố $\\overline{x459y}-1$ chia hết cho 2 và 5 nên có chữ số tận cùng là 0, suy ra $y-1=0$ nên $y=1$.\n\nKhi đó $\\overline{x459y}-1=\\overline{x4590}$ chia hết cho 9 nên $(x+4+5+9+0)\\vdots 9$, tức $(x+18)\\vdots 9$, suy ra $x\\vdots 9$.\n\nVì $x$ là chữ số đầu tiên nên $x\\neq 0$, do đó $x=9$.\n\nVậy $x=9$ và $y=1$ (số cần tìm là $94591$).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002133",
+  "loai": "tu_luan",
+  "de": "Tổng (hiệu) sau là số nguyên tố hay hợp số, vì sao?\n1) $A=4.5.6+9.11.13$\n2) $B=7+7^2+7^3+7^4+7^5$\n3) $C=11.12.13+39$\n4) $D=\\overline{abab}+101$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm một số lớn hơn 1 là ước chung của mọi số hạng; tổng chia hết cho số đó và lớn hơn nó thì là hợp số.\n\n**Bước 1.** Với mỗi tổng, tìm một số chia hết cho mọi số hạng: thường là một thừa số có sẵn trong các tích.\n\n**Bước 2.** Dùng tính chất chia hết của một tổng để kết luận cả tổng chia hết cho số đó.\n\n**Bước 3.** So sánh tổng với ước vừa tìm: tổng lớn hơn ước thì có thêm ước khác 1 và khác chính nó nên là hợp số.\n\n**Chú ý:** ở ý 4 cần viết $\\overline{abab}=\\overline{ab}.100+\\overline{ab}$ để thấy thừa số 101.\n\n**Phần 2. Trình bày**\n\n1) $4.5.6\\vdots 3$ (vì $6\\vdots 3$) và $9.11.13\\vdots 3$ (vì $9\\vdots 3$) nên $A\\vdots 3$. Vì $A>3$ nên $A$ có ước khác 1 và khác chính nó, do đó $A$ là hợp số.\n\n2) Mỗi số hạng $7;7^2;7^3;7^4;7^5$ đều chia hết cho 7 nên $B\\vdots 7$. Vì $B>7$ nên $B$ là hợp số.\n\n3) $11.12.13\\vdots 13$ và $39\\vdots 13$ nên $C\\vdots 13$. Vì $C>13$ nên $C$ là hợp số.\n\n4) $\\overline{abab}=\\overline{ab}.100+\\overline{ab}=\\overline{ab}.101\\vdots 101$ và $101\\vdots 101$ nên $D\\vdots 101$. Vì $D>101$ nên $D$ là hợp số.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002134",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng:\n1) $(13.12+26.27)\\vdots 13.33$\n2) $(6^5.5-3^5)\\vdots 53$\n3) $2+2^2+2^3+2^4+\\dots+2^{120}$ chia hết cho 7, 31, 17\n4) $(3^{4n+1}+2^{4n+1})\\vdots 5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biến đổi biểu thức thành một tích có thừa số cần chia hết; với tổng nhiều luỹ thừa thì nhóm các số hạng liên tiếp theo số chia.\n\n**Bước 1.** Với ý 1 và 2, tách hoặc tính ra các thừa số để thấy thừa số 13.33 hoặc 53 xuất hiện.\n\n**Bước 2.** Với ý 3, đếm số số hạng rồi nhóm mỗi nhóm 3, 5 hoặc 8 số hạng liên tiếp để mỗi nhóm chia hết cho 7, 31 hoặc 17.\n\n**Bước 3.** Với ý 4, dùng chu kì 4 của chữ số tận cùng các luỹ thừa của 3 và của 2: số mũ $4n+1$ chia 4 dư 1, từ đó suy ra chữ số tận cùng của từng luỹ thừa và của tổng.\n\n**Phần 2. Trình bày**\n\n1) $13.12+26.27=13.12+13.54=13.(12+54)=13.66=13.33.2$.\n\nVì $13.33.2\\vdots 13.33$ nên $(13.12+26.27)\\vdots 13.33$.\n\n2) $6^5=7776$ nên $6^5.5-3^5=7776.5-243=38880-243=38637=53.729$.\n\nVậy $(6^5.5-3^5)\\vdots 53$.\n\n3) Gọi $S=2+2^2+2^3+\\dots+2^{120}$ (120 số hạng).\n\nChia hết cho 7: nhóm 3 số hạng liên tiếp (120 chia hết cho 3, được 40 nhóm):\n\n$S=(2+2^2+2^3)+(2^4+2^5+2^6)+\\dots+(2^{118}+2^{119}+2^{120})$\n\n$=14+2^3.14+\\dots+2^{117}.14=14.(1+2^3+\\dots+2^{117})$\n\nVì $14\\vdots 7$ nên $S\\vdots 7$.\n\nChia hết cho 31: nhóm 5 số hạng liên tiếp (120 chia hết cho 5, được 24 nhóm):\n\n$S=(2+2^2+2^3+2^4+2^5)+\\dots=62+2^5.62+\\dots=62.(1+2^5+\\dots+2^{115})$\n\nVì $62\\vdots 31$ nên $S\\vdots 31$.\n\nChia hết cho 17: nhóm 8 số hạng liên tiếp (120 chia hết cho 8, được 15 nhóm):\n\n$S=(2+2^2+\\dots+2^8)+\\dots=510+2^8.510+\\dots=510.(1+2^8+\\dots+2^{112})$\n\nVì $510=17.30\\vdots 17$ nên $S\\vdots 17$.\n\nVậy $S$ chia hết cho 7, 31 và 17.\n\n4) Chữ số tận cùng của $3^1;3^2;3^3;3^4;\\dots$ lặp lại $3;9;7;1$ (chu kì 4). Vì $4n+1$ chia 4 dư 1 nên $3^{4n+1}$ có chữ số tận cùng giống $3^1$, là 3.\n\nChữ số tận cùng của $2^1;2^2;2^3;2^4;\\dots$ lặp lại $2;4;8;6$ (chu kì 4). Vì $4n+1$ chia 4 dư 1 nên $2^{4n+1}$ có chữ số tận cùng giống $2^1$, là 2.\n\nChữ số tận cùng của $3^{4n+1}+2^{4n+1}$ bằng chữ số tận cùng của $3+2=5$, tức là 5.\n\nVậy $(3^{4n+1}+2^{4n+1})\\vdots 5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002138",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng với mọi số tự nhiên $n$, các số sau đây là hai số nguyên tố cùng nhau:\n1) $n+2$ và $n+3$\n2) $2n+1$ và $4n+3$\n3) $2n+3$ và $3n+5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi $d$ là ước chung của hai số rồi chỉ ra $d$ chia hết cho 1, nên $d=1$.\n\n**Bước 1.** Gọi $d$ là một ước chung của hai số đã cho; khi đó cả hai số đều chia hết cho $d$.\n\n**Bước 2.** Nhân hai số với các hệ số thích hợp để hệ số của $n$ bằng nhau, rồi trừ để mất $n$.\n\n**Bước 3.** Suy ra $d$ là ước của một số tự nhiên rất nhỏ, từ đó kết luận ƯCLN bằng 1.\n\n**Phần 2. Trình bày**\n\n1) Gọi $d$ là ước chung của $n+2$ và $n+3$. Khi đó $(n+2)\\vdots d$ và $(n+3)\\vdots d$ nên $[(n+3)-(n+2)]\\vdots d$, tức $1\\vdots d$. Suy ra $d=1$.\n\nVậy $n+2$ và $n+3$ nguyên tố cùng nhau.\n\n2) Gọi $d$ là ước chung của $2n+1$ và $4n+3$. Khi đó $(2n+1)\\vdots d$ và $(4n+3)\\vdots d$ nên $2.(2n+1)=4n+2$ cũng chia hết cho $d$, suy ra $[(4n+3)-(4n+2)]\\vdots d$, tức $1\\vdots d$. Suy ra $d=1$.\n\nVậy $2n+1$ và $4n+3$ nguyên tố cùng nhau.\n\n3) Gọi $d$ là ước chung của $2n+3$ và $3n+5$. Khi đó $(2n+3)\\vdots d$ và $(3n+5)\\vdots d$ nên $3.(2n+3)=6n+9$ và $2.(3n+5)=6n+10$ đều chia hết cho $d$, suy ra $[(6n+10)-(6n+9)]\\vdots d$, tức $1\\vdots d$. Suy ra $d=1$.\n\nVậy $2n+3$ và $3n+5$ nguyên tố cùng nhau.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T106000000214",
+  "loai": "tu_luan",
+  "de": "Cho $p$ và $p+2$ là các số nguyên tố ($p>3$). Chứng minh rằng $(p+1)\\vdots6$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chứng minh $p+1$ chia hết cho **cả 2 và 3**, trong đó điều kiện \"$p+2$ cũng là số nguyên tố\" dùng để loại một trường hợp của phép chia $p$ cho 3.\n\n**Bước 1.** Vì $p$ là số nguyên tố lớn hơn 3 nên $p$ là số lẻ, suy ra $p+1$ là số chẵn.\n\n**Bước 2.** $p$ không chia hết cho 3 nên khi chia $p$ cho 3 chỉ có hai khả năng của số dư: dư 1 hoặc dư 2.\n\n**Bước 3.** Xét trường hợp dư 1: khi đó $p+2$ chia hết cho 3 và lớn hơn 3, trái với việc $p+2$ là số nguyên tố, nên chỉ còn trường hợp dư 2.\n\n**Bước 4.** Với trường hợp còn lại, $p+1$ chia hết cho 3; kết hợp với $p+1$ là số chẵn để viết $p+1$ thành 6 nhân một số tự nhiên.\n\n**Phần 2. Trình bày**\n\nVì $p$ là số nguyên tố và $p>3$ nên $p$ là số lẻ, suy ra $p+1$ là số chẵn.\n\nVì $p$ là số nguyên tố và $p>3$ nên $p$ không chia hết cho 3, do đó $p$ chia cho 3 dư 1 hoặc dư 2.\n\nNếu $p$ chia cho 3 dư 1 thì $p=3k+1$ ($k\\in\\mathbb{N}^*$), khi đó $p+2=3k+3=3.(k+1)$ chia hết cho 3 và lớn hơn 3 nên $p+2$ là hợp số, trái với đề bài.\n\nDo đó $p$ chia cho 3 dư 2, tức là $p=3k+2$ ($k\\in\\mathbb{N}^*$), suy ra $p+1=3k+3=3.(k+1)$.\n\nĐặt $m=k+1$ thì $p+1=3.m$. Vì $p+1$ là số chẵn mà 3 là số lẻ nên $m$ là số chẵn, tức $m=2n$ ($n\\in\\mathbb{N}^*$).\n\nSuy ra $p+1=3.2n=6n$, vậy $(p+1)\\vdots6$.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 6 năm 2025-2026 — Trường TH, THCS & THPT Đa Trí Tuệ, Hà Nội (mã đề 02)"
+ },
+ {
+  "ma_cau": "T106000000217",
+  "loai": "trac_nghiem",
+  "de": "Trong các khẳng định sau, khẳng định đúng là:",
+  "lua_chon": [
+   "Có 5 số nguyên tố bé hơn 10.",
+   "Mọi số chẵn đều không là số nguyên tố.",
+   "Các số chia hết cho 3 thì chia hết cho 9.",
+   "Số 1 là ước của mọi số tự nhiên."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét **từng** khẳng định và tìm phản ví dụ cho các khẳng định sai.\n\n**Bước 1.** Với khẳng định A, liệt kê các số nguyên tố nhỏ hơn 10 rồi đếm xem có đủ 5 số không.\n\n**Bước 2.** Với khẳng định B và C, thử tìm một số cụ thể làm khẳng định đó sai (số chẵn nào là số nguyên tố, số nào chia hết cho 3 mà không chia hết cho 9).\n\n**Bước 3.** Với khẳng định D, nhớ định nghĩa ước rồi kiểm xem 1 có chia hết được mọi số tự nhiên không.\n\n**Phần 2. Trình bày**\n\nA sai vì các số nguyên tố bé hơn 10 là $2;3;5;7$, chỉ có 4 số.\n\nB sai vì 2 là số chẵn nhưng là số nguyên tố.\n\nC sai vì $3\\vdots3$ nhưng $3\\not\\vdots9$.\n\nD đúng vì mọi số tự nhiên đều chia hết cho 1.\n\nChọn D.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 6 năm 2025-2026 — Trường THCS & THPT Lương Thế Vinh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002198",
+  "loai": "trac_nghiem",
+  "de": "Cho số $M=\\overline{16*0}$. Chữ số thích hợp để $M$ chia hết cho $3,5,7$ là:",
+  "lua_chon": [
+   "$2$.",
+   "$8$.",
+   "$4$.",
+   "$5$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chữ số $*$ phải thoả cả điều kiện chia hết cho 3 lẫn chia hết cho 7 nên thử từng phương án.\n\n**Bước 1.** Số $M$ tận cùng bằng 0 nên đã chia hết cho 5, chỉ còn xét chia hết cho 3 và cho 7.\n\n**Bước 2.** Dùng dấu hiệu chia hết cho 3 (tổng các chữ số chia hết cho 3) để loại bớt phương án.\n\n**Bước 3.** Với các phương án còn lại, tính ra số $M$ rồi thử chia cho 7 để chọn phương án đúng.\n\n**Phần 2. Trình bày**\n\n$M$ chia hết cho 3 nên $(1+6+*+0)\\vdots 3$, tức $(7+*)\\vdots 3$.\n\nTrong bốn phương án: $*=4$ cho $7+4=11$ không chia hết cho 3 (loại). Còn $*=2$, $*=5$, $*=8$ cho $9$, $12$, $15$ đều chia hết cho 3.\n\nThử chia cho 7: $1620=7.231+3$ nên $1620\\not\\vdots 7$; $1650=7.235+5$ nên $1650\\not\\vdots 7$; $1680=7.240$ nên $1680\\vdots 7$.\n\nVậy $*=8$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002230",
+  "loai": "tu_luan",
+  "de": "Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?\n1. Nếu mỗi số hạng của tổng chia hết cho $5$ thì tổng chia hết cho $5$.\n2. Nếu mỗi số hạng của tổng không chia hết cho $7$ thì tổng không chia hết cho $7$.\n3. Nếu tổng của hai số chia hết cho $7$ và một trong hai số đó chia hết cho $7$ thì số còn lại cũng chia hết cho $7$.\n4. Nếu hiệu của hai số chia hết cho $5$ và một trong hai số đó chia hết cho $5$ thì số còn lại chia hết cho $5$.\n5. Số chẵn không là số nguyên tố.\n6. Số nguyên tố lớn hơn $5$ thì không chia hết cho $5$.\n7. Ước chung lớn nhất của hai số lớn hơn $1$ là số nguyên tố.\n8. Số chia hết cho $3$ thì chia hết cho $9$.\n9. Nếu một thừa số của tích chia hết cho $7$ thì tích chia hết cho $7$.\n10. Tổng $673+957$ chia hết cho $2$ và $5$.\n11. Số $(2.5.6-2.29)$ là hợp số.\n12. $\\text{ƯCLN}(15,45,60)=15$.\n13. $\\text{BCNN}(4,45,60)=15$.\n14. Hai số $237$ và $873$ là hai số nguyên tố cùng nhau.\n15. Mọi số nguyên tố lớn hơn $5$ chỉ có thể tận cùng là $1;3;7;9$.\n16. Tổng của hai số nguyên đối nhau là $0$.\n17. Nếu tích của hai số nguyên là một số nguyên dương thì hai số đó trái dấu nhau.\n18. $5$ là ước của $15$ nhưng $-5$ không phải là ước của $15$.\n19. $(-a)^2$ là một số nguyên âm (với $a\\in\\mathbb{Z}$).\n20. Nếu $a$ là bội của $b$ thì $-a$ cũng là bội của $b$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi phát biểu đúng phải đúng với mọi trường hợp; chỉ cần một ví dụ ngược lại là kết luận phát biểu sai.\n\n**Bước 1.** Với phát biểu về chia hết, đối chiếu với tính chất chia hết của tổng, hiệu và tích.\n\n**Bước 2.** Với phát biểu về số nguyên tố, ƯCLN, BCNN, hãy tính cụ thể hoặc lấy ví dụ nhỏ như $2$, $3$, $12$, $18$.\n\n**Bước 3.** Với phát biểu về số nguyên, nhớ quy tắc dấu, số đối, ước và bội trong $\\mathbb{Z}$.\n\n**Bước 4.** Phát biểu nào sai thì ghi một ví dụ chứng tỏ nó sai, phát biểu nào đúng thì nêu lí do ngắn.\n\n**Phần 2. Trình bày**\n\n1. Đúng (tính chất chia hết của một tổng).\n\n2. Sai. Ví dụ $3$ và $4$ đều không chia hết cho $7$ nhưng $3+4=7\\vdots 7$.\n\n3. Đúng. Tổng chia hết cho $7$ và một số hạng chia hết cho $7$ thì số hạng còn lại chia hết cho $7$.\n\n4. Đúng. Tương tự với hiệu: hai số mà hiệu và một số chia hết cho $5$ thì số còn lại chia hết cho $5$.\n\n5. Sai. Số $2$ là số chẵn và là số nguyên tố.\n\n6. Đúng. Số nguyên tố lớn hơn $5$ chia hết cho $5$ thì có thêm ước $5$ ngoài $1$ và chính nó, vô lí.\n\n7. Sai. $\\text{ƯCLN}(12,18)=6$ là hợp số.\n\n8. Sai. $3\\vdots 3$ nhưng $3\\not\\vdots 9$.\n\n9. Đúng (một thừa số chia hết cho $7$ thì tích chia hết cho $7$).\n\n10. Đúng. $673+957=1630$ có chữ số tận cùng là $0$ nên chia hết cho $2$ và $5$.\n\n11. Sai. $2.5.6-2.29=60-58=2$ là số nguyên tố.\n\n12. Đúng. $45\\vdots 15$ và $60\\vdots 15$ nên $\\text{ƯCLN}(15,45,60)=15$.\n\n13. Sai. $4=2^2$; $45=3^2.5$; $60=2^2.3.5$ nên $\\text{BCNN}(4,45,60)=2^2.3^2.5=180$.\n\n14. Sai. $2+3+7=12\\vdots 3$ và $8+7+3=18\\vdots 3$ nên cả hai số cùng chia hết cho $3$.\n\n15. Đúng. Số nguyên tố lớn hơn $5$ không chẵn và không chia hết cho $5$ nên không tận cùng bằng $0;2;4;5;6;8$.\n\n16. Đúng. Hai số đối nhau có tổng bằng $0$.\n\n17. Sai. Hai số cùng âm hoặc cùng dương thì tích dương, ví dụ $(-2).(-3)=6$.\n\n18. Sai. Trong $\\mathbb{Z}$, $15=(-5).(-3)$ nên $-5$ cũng là ước của $15$.\n\n19. Sai. $(-a)^2$ không âm (với $a=0$ bằng $0$, còn lại là số dương).\n\n20. Đúng. Nếu $a=b.k$ thì $-a=b.(-k)$ nên $-a$ cũng là bội của $b$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002268",
+  "loai": "tu_luan",
+  "de": "Cho $A=4+4^2+4^3+\\dots+4^{23}+4^{24}$ chứng minh $A\\vdots 20$; $A\\vdots 21$; $A\\vdots 420$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các số hạng liên tiếp thành từng nhóm có tổng chia hết cho số cần chứng minh, và nhóm sao cho vừa đủ.\n\n**Bước 1.** Đếm số số hạng của $A$ để biết chia thành các nhóm 2 số hạng hay 3 số hạng cho vừa.\n\n**Bước 2.** Nhóm 2 số hạng để thấy tổng mỗi nhóm có thừa số $20$, nhóm 3 số hạng để thấy tổng mỗi nhóm có thừa số $21$.\n\n**Bước 3.** Với $420$, dùng BCNN của $20$ và $21$ để chuyển hai kết quả trên thành kết luận.\n\n**Phần 2. Trình bày**\n\n$A$ có $24$ số hạng.\n\nChia thành $12$ nhóm, mỗi nhóm $2$ số hạng:\n\n$A=(4+4^2)+(4^3+4^4)+\\dots+(4^{23}+4^{24})$\n\n$=20+4^2.(4+4^2)+\\dots+4^{22}.(4+4^2)$\n\n$=20.(1+4^2+\\dots+4^{22})\\vdots 20$.\n\nChia thành $8$ nhóm, mỗi nhóm $3$ số hạng:\n\n$A=(4+4^2+4^3)+(4^4+4^5+4^6)+\\dots+(4^{22}+4^{23}+4^{24})$\n\n$=84+4^3.(4+4^2+4^3)+\\dots+4^{21}.(4+4^2+4^3)$\n\n$=84.(1+4^3+\\dots+4^{21})$\n\nVì $84=21.4\\vdots 21$ nên $A\\vdots 21$.\n\nVì $A\\vdots 20$ và $A\\vdots 21$ nên $A\\in\\text{BC}(20,21)$.\n\n$20=2^2.5$; $21=3.7$ nên $\\text{BCNN}(20,21)=2^2.3.5.7=420$.\n\n$\\text{BC}(20,21)=\\text{B}(420)$ nên $A\\vdots 420$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002269",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng với mọi số tự nhiên $n$, các số sau đây là hai số nguyên tố cùng nhau\na) $n+2$ và $n+3$\nb) $2n+3$ và $3n+5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi $d$ là ước chung của hai số rồi biến đổi để suy ra $d$ chia hết cho $1$.\n\n**Bước 1.** Gọi $d$ là một ước chung của hai số và viết hai điều kiện chia hết.\n\n**Bước 2.** Nhân (nếu cần) để hệ số của $n$ ở hai số bằng nhau, rồi trừ vế theo vế để mất $n$.\n\n**Bước 3.** Suy ra $d$ là ước của một số rất nhỏ, từ đó kết luận ƯCLN bằng 1.\n\n**Phần 2. Trình bày**\n\na) Gọi $d$ là một ước chung của $n+2$ và $n+3$.\n\n$\\begin{cases}(n+2)\\vdots d\\\\(n+3)\\vdots d\\end{cases}$\n\n$\\Rightarrow[(n+3)-(n+2)]\\vdots d$\n\n$\\Rightarrow 1\\vdots d\\Rightarrow d=1$.\n\nVậy $n+2$ và $n+3$ là hai số nguyên tố cùng nhau.\n\nb) Gọi $d$ là một ước chung của $2n+3$ và $3n+5$.\n\n$\\begin{cases}(2n+3)\\vdots d\\\\(3n+5)\\vdots d\\end{cases}\\Rightarrow\\begin{cases}3.(2n+3)\\vdots d\\\\2.(3n+5)\\vdots d\\end{cases}\\Rightarrow\\begin{cases}(6n+9)\\vdots d\\\\(6n+10)\\vdots d\\end{cases}$\n\n$\\Rightarrow[(6n+10)-(6n+9)]\\vdots d$\n\n$\\Rightarrow 1\\vdots d\\Rightarrow d=1$.\n\nVậy $2n+3$ và $3n+5$ là hai số nguyên tố cùng nhau.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002272",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ sao cho:\na) $4n-5\\vdots 2n-1$\nb) $n^2+3n+1\\vdots n-1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách biểu thức ở số bị chia thành bội của số chia cộng một số, khi đó số chia phải là ước của số đó.\n\n**Bước 1.** Viết số bị chia thành tích của số chia với một thừa số rồi cộng với phần dư.\n\n**Bước 2.** Suy ra số chia là ước của phần dư (kể cả ước âm).\n\n**Bước 3.** Liệt kê các ước, tìm $n$ rồi chỉ giữ lại các số tự nhiên.\n\n**Phần 2. Trình bày**\n\na) $4n-5=2.(2n-1)-3$.\n\nVì $(4n-5)\\vdots(2n-1)$ và $2.(2n-1)\\vdots(2n-1)$ nên $3\\vdots(2n-1)$.\n\n$\\Rightarrow 2n-1\\in\\text{Ư}(3)=\\{-3;-1;1;3\\}$\n\n$\\Rightarrow 2n\\in\\{-2;0;2;4\\}\\Rightarrow n\\in\\{-1;0;1;2\\}$\n\nVì $n\\in\\mathbb{N}$ nên $n\\in\\{0;1;2\\}$ (với $n=0$: $4n-5=-5$ chia hết cho $2n-1=-1$).\n\nb) $n^2+3n+1=(n-1).(n+4)+5$.\n\nVì $(n^2+3n+1)\\vdots(n-1)$ và $(n-1).(n+4)\\vdots(n-1)$ nên $5\\vdots(n-1)$.\n\n$\\Rightarrow n-1\\in\\text{Ư}(5)=\\{-5;-1;1;5\\}$\n\n$\\Rightarrow n\\in\\{-4;0;2;6\\}$\n\nVì $n\\in\\mathbb{N}$ nên $n\\in\\{0;2;6\\}$ (với $n=0$: $n^2+3n+1=1$ chia hết cho $n-1=-1$).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002491",
+  "loai": "trac_nghiem",
+  "de": "Các ước nguyên tố $a$ của 18 là",
+  "lua_chon": [
+   "$a\\in\\{1;2;3;6;9;18\\}$",
+   "$a\\in\\{1;3;9\\}$",
+   "$a\\in\\{1;2;3\\}$",
+   "$a\\in\\{2;3\\}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ước nguyên tố là ước của 18 đồng thời là số nguyên tố.\n\n**Bước 1.** Liệt kê tất cả các ước của 18.\n\n**Bước 2.** Loại số 1 vì 1 không là số nguyên tố, và loại các ước là hợp số.\n\n**Bước 3.** Các số còn lại là các ước nguyên tố cần tìm.\n\n**Phần 2. Trình bày**\n\n$\\text{Ư}(18)=\\{1;2;3;6;9;18\\}$\n\nTrong đó 1 không là số nguyên tố; $6=2.3$, $9=3^2$, $18=2.3^2$ là hợp số.\n\nVậy các ước nguyên tố của 18 là $a\\in\\{2;3\\}$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002762",
+  "loai": "tu_luan",
+  "de": "Cho tổng $S=3^1+3^2+3^3+\\dots+3^{20}$. Chứng tỏ\na) $S\\vdots 12$\nb) $S\\vdots 120$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các số hạng liên tiếp sao cho mỗi nhóm có tổng bằng $12$ hoặc $120$, rồi đặt thừa số chung.\n\n**Bước 1.** Đếm số số hạng của $S$ để biết chia thành bao nhiêu nhóm vừa đủ.\n\n**Bước 2.** Câu a): nhóm hai số hạng liền nhau, mỗi nhóm có tổng chia hết cho $12$.\n\n**Bước 3.** Câu b): nhóm bốn số hạng liền nhau, tính tổng một nhóm đầu tiên để thấy nó bằng $120$ rồi đặt thừa số chung.\n\n**Chú ý:** $S$ có $20$ số hạng nên chia vừa đủ cho cả $2$ và $4$.\n\n**Phần 2. Trình bày**\n\na) $S$ có $20$ số hạng, nhóm thành $10$ nhóm, mỗi nhóm hai số hạng:\n\n$S=(3+3^2)+(3^3+3^4)+\\dots+(3^{19}+3^{20})$\n\n$=3.(1+3)+3^3.(1+3)+\\dots+3^{19}.(1+3)$\n\n$=12.(1+3^2+3^4+\\dots+3^{18})$\n\nVậy $S\\vdots 12$.\n\nb) Nhóm thành $5$ nhóm, mỗi nhóm bốn số hạng:\n\n$S=(3+3^2+3^3+3^4)+(3^5+3^6+3^7+3^8)+\\dots+(3^{17}+3^{18}+3^{19}+3^{20})$\n\n$=3.(1+3+3^2+3^3)+3^5.(1+3+3^2+3^3)+\\dots+3^{17}.(1+3+3^2+3^3)$\n\nVì $1+3+9+27=40$ nên $3.(1+3+3^2+3^3)=3.40=120$.\n\n$S=120.(1+3^4+3^8+3^{12}+3^{16})$\n\nVậy $S\\vdots 120$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002766",
+  "loai": "tra_loi_ngan",
+  "de": "Có bao nhiêu số tự nhiên có $4$ chữ số chia hết cho $3$ và có tận cùng bằng $5$?",
+  "dap_an": "300",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số có tận cùng bằng $5$ và chia hết cho $3$ thì chúng lập thành một dãy cách đều nhau, đếm số số hạng bằng công thức.\n\n**Bước 1.** Tìm số nhỏ nhất và số lớn nhất có $4$ chữ số, tận cùng $5$, chia hết cho $3$.\n\n**Bước 2.** Tìm khoảng cách giữa hai số liên tiếp của dãy (các số chia hết cho $3$ và tận cùng $5$).\n\n**Bước 3.** Đếm số số hạng theo công thức: (số cuối − số đầu) : khoảng cách + 1.\n\n**Chú ý:** hai số cùng tận cùng $5$ và cùng chia hết cho $3$ hơn kém nhau $30$.\n\n**Phần 2. Trình bày**\n\nSố nhỏ nhất có $4$ chữ số, tận cùng $5$ và chia hết cho $3$ là $1005$ (vì $1+0+0+5=6\\vdots 3$).\n\nSố lớn nhất là $9975$ (vì $9+9+7+5=30\\vdots 3$, còn $9995$ có $9+9+9+5=32$ không chia hết cho $3$).\n\nHai số liên tiếp trong dãy hơn kém nhau $30$ (vì phải cùng chia hết cho $3$ và cùng tận cùng $5$, tức hơn kém bội của $3$ và của $10$).\n\nSố số hạng là $(9975-1005):30+1=299+1=300$.\n\nVậy có $300$ số.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002769",
+  "loai": "trac_nghiem",
+  "de": "Cho số $M=\\overline{16*0}$. Chữ số thích hợp để $M$ chia hết cho $3$, $5$ và $7$ là:",
+  "lua_chon": [
+   "$2$",
+   "$8$",
+   "$4$",
+   "$5$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng dấu hiệu chia hết cho 3 để thu hẹp chữ số, rồi thử từng số với 7.\n\n**Bước 1.** Nhận ra chữ số tận cùng là 0 nên $M$ đã chia hết cho 5, chỉ còn phải lo điều kiện chia hết cho 3 và 7.\n\n**Bước 2.** Áp dụng dấu hiệu chia hết cho 3 (tổng các chữ số chia hết cho 3) để tìm các chữ số $*$ có thể.\n\n**Bước 3.** Thử chia các số còn lại cho 7 và giữ số nào chia hết.\n\n**Phần 2. Trình bày**\n\n$M$ chia hết cho $3$ khi $(1+6+*+0)=7+*$ chia hết cho $3$, suy ra $*\\in\\{2;5;8\\}$.\n\n$1620:7$ không chia hết; $1650:7$ không chia hết; $1680:7=240$ chia hết.\n\nVậy $*=8$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002809",
+  "loai": "tu_luan",
+  "de": "Chuẩn bị cho năm học mới, Mai được mẹ mua cho một số bút và một số quyển vở hết tất cả $165$ nghìn đồng. Biết một chiếc bút giá $17$ nghìn đồng, một quyển vở giá $5$ nghìn đồng. Hỏi mẹ đã mua cho Mai bao nhiêu cái bút, bao nhiêu quyển vở?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền vở luôn chia hết cho $5$, tổng tiền cũng chia hết cho $5$, nên tiền bút phải chia hết cho $5$.\n\n**Bước 1.** Gọi số bút là $a$, số vở là $b$ (mỗi thứ ít nhất một vì mẹ mua \"một số bút và một số quyển vở\") rồi viết đẳng thức về tổng số tiền.\n\n**Bước 2.** Dùng tính chất chia hết của một hiệu: $165$ và $5b$ đều chia hết cho $5$ nên tiền bút $17a$ cũng chia hết cho $5$.\n\n**Bước 3.** Tiền bút nhỏ hơn $165$ nên số bút ít hơn $10$; liệt kê tiền bút ứng với từng số bút, giữ số có chữ số tận cùng là $0$ hoặc $5$.\n\n**Bước 4.** Từ số bút tìm được, tính tiền vở rồi chia cho giá một quyển để ra số vở.\n\n**Phần 2. Trình bày**\n\nGọi số bút là $a$ (cái), số quyển vở là $b$ (quyển) ($a,b\\in\\mathbb{N}^*$).\n\nTa có $17a+5b=165$.\n\nVì $165\\vdots 5$ và $5b\\vdots 5$ nên $17a\\vdots 5$.\n\nVì $5b>0$ nên $17a<165$, mà $17.10=170>165$ nên $a<10$.\n\nVới $a$ lần lượt từ $1$ đến $9$ thì $17a$ lần lượt là $17;34;51;68;85;102;119;136;153$; chỉ có $85$ chia hết cho $5$ nên $a=5$.\n\nKhi đó $5b=165-17.5=165-85=80$ nên $b=80:5=16$.\n\nVậy mẹ đã mua cho Mai $5$ cái bút và $16$ quyển vở.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002815",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng với mọi số tự nhiên $n$, các số sau đây là hai số nguyên tố cùng nhau: a) $n+2$ và $n+3$; b) $2n+3$ và $3n+5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi $d$ là ước chung của hai số, rồi biến đổi để chỉ ra $d$ là ước của $1$.\n\n**Bước 1.** Gọi $d$ là ước chung lớn nhất của hai số, nên cả hai số đều chia hết cho $d$.\n\n**Bước 2.** Nhân (nếu cần) để hệ số của $n$ ở hai biểu thức bằng nhau rồi lấy hiệu.\n\n**Bước 3.** Suy ra $1$ chia hết cho $d$ nên $d=1$, tức hai số nguyên tố cùng nhau.\n\n**Phần 2. Trình bày**\n\na) Gọi $d=\\text{ƯCLN}(n+2;n+3)$.\n\nVì $(n+2)\\vdots d$ và $(n+3)\\vdots d$ nên $[(n+3)-(n+2)]\\vdots d$, tức $1\\vdots d$.\n\nSuy ra $d=1$. Vậy $n+2$ và $n+3$ là hai số nguyên tố cùng nhau.\n\nb) Gọi $d=\\text{ƯCLN}(2n+3;3n+5)$.\n\nVì $(2n+3)\\vdots d$ nên $3.(2n+3)=6n+9$ chia hết cho $d$.\n\nVì $(3n+5)\\vdots d$ nên $2.(3n+5)=6n+10$ chia hết cho $d$.\n\nSuy ra $[(6n+10)-(6n+9)]\\vdots d$, tức $1\\vdots d$ nên $d=1$.\n\nVậy $2n+3$ và $3n+5$ là hai số nguyên tố cùng nhau.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002889",
+  "loai": "trac_nghiem",
+  "de": "Cho số $M=\\overline{16*0}$. Chữ số $*$ thích hợp để $M$ chia hết cho 3, 5, 7 là:",
+  "lua_chon": [
+   "2",
+   "8",
+   "4",
+   "5"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng dấu hiệu chia hết cho 5 và cho 3 để thu hẹp các giá trị của $*$, rồi mới thử chia cho 7.\n\n**Bước 1.** Nhìn chữ số tận cùng của $M$ để biết $M$ có chia hết cho 5 hay không.\n\n**Bước 2.** Dùng dấu hiệu chia hết cho 3: tổng các chữ số của $M$ phải chia hết cho 3, từ đó lập danh sách các giá trị có thể của $*$.\n\n**Bước 3.** Với từng giá trị còn lại, viết ra số $M$ rồi thử chia cho 7 để chọn giá trị thích hợp.\n\n**Phần 2. Trình bày**\n\nVì $M=\\overline{16*0}$ có chữ số tận cùng là 0 nên $M\\vdots 5$.\n\n$M\\vdots 3$ khi $(1+6+*+0)\\vdots 3$ hay $(7+*)\\vdots 3$, mà $*$ là chữ số nên $*\\in\\{2;5;8\\}$.\n\nThử: $1620\\not\\vdots 7$, $1650\\not\\vdots 7$, $1680=7.240$ nên $1680\\vdots 7$.\n\nVậy $*=8$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T106000000327",
+  "loai": "tu_luan",
+  "de": "Các khẳng định sau đúng hay sai?\na) $0\\notin\\mathbb{N}^*$.\nb) Mọi số tự nhiên khác 5 và chia hết cho 5 đều là hợp số.\nc) Nếu $a\\not\\vdots m$ và $b\\not\\vdots m$ thì $(a+b)\\not\\vdots m$.\nd) Diện tích hình thoi bằng tích độ dài hai đường chéo của hình thoi đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét **từng mệnh đề riêng**; mệnh đề sai thì chỉ ra được một ví dụ phản bác, mệnh đề đúng thì dựa được vào định nghĩa hoặc tính chất.\n\n**Bước 1.** Mệnh đề a): nhớ lại tập $\\mathbb{N}^*$ gồm những số tự nhiên nào rồi xem số 0 có thuộc tập đó không.\n\n**Bước 2.** Mệnh đề b): tìm thử một số tự nhiên khác 5, chia hết cho 5 mà không phải hợp số (nhớ hợp số là số lớn hơn 1 và có nhiều hơn hai ước).\n\n**Bước 3.** Mệnh đề c): hai số hạng cùng **không** chia hết cho $m$ thì chưa kết luận được gì về tổng, nên thử tìm hai số như vậy mà tổng lại chia hết cho $m$.\n\n**Bước 4.** Mệnh đề d): nhớ công thức tính diện tích hình thoi theo hai đường chéo rồi so với khẳng định đề cho.\n\n**Chú ý:** ở mệnh đề b) dễ chọn nhầm vì quên mất số 0 cũng là số tự nhiên chia hết cho 5; ở mệnh đề c) kí hiệu là $\\not\\vdots$ (không chia hết), đừng đọc nhầm thành $\\vdots$.\n\n**Phần 2. Trình bày**\n\na) Vì $\\mathbb{N}^*$ là tập hợp các số tự nhiên khác 0 nên $0\\notin\\mathbb{N}^*$. Khẳng định a) **đúng**.\n\nb) Số 0 là số tự nhiên khác 5 và chia hết cho 5 nhưng 0 không là hợp số. Khẳng định b) **sai**.\n\nc) Lấy $a=1$, $b=2$, $m=3$. Ta có $1\\not\\vdots 3$ và $2\\not\\vdots 3$ nhưng $1+2=3$ mà $3\\vdots 3$. Khẳng định c) **sai**.\n\nd) Diện tích hình thoi bằng nửa tích độ dài hai đường chéo, không phải bằng tích. Khẳng định d) **sai**.\n\nVậy: a) Đúng; b) Sai; c) Sai; d) Sai.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 6 năm 2025-2026 — THCS Trưng Vương (đề chính thức)"
+ },
+ {
+  "ma_cau": "T1060000005425",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $11p^2+81=q^3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số nguyên tố chẵn duy nhất là 2, nên xét tính chẵn lẻ của $p$ để chốt $p$ rồi tính $q$.\n\n**Bước 1.** Xét trường hợp $p$ là số nguyên tố lẻ và tìm tính chẵn lẻ của vế trái.\n\n**Bước 2.** Từ tính chẵn lẻ của vế trái suy ra $q$ chẵn, mà $q$ nguyên tố nên $q$ chỉ có thể là một giá trị rất nhỏ; so sánh hai vế để loại.\n\n**Bước 3.** Khi $p$ chẵn thì $p$ nhận giá trị nguyên tố chẵn duy nhất, thay vào để tính $q^3$.\n\n**Bước 4.** Viết giá trị của $q^3$ thành luỹ thừa bậc 3 của một số rồi suy ra $q$.\n\n**Chú ý:** sau khi tính được $q$ phải kiểm tra $q$ có là số nguyên tố không.\n\n**Phần 2. Trình bày**\n\nXét $p$ là số nguyên tố lẻ.\n\nKhi đó $p^2$ lẻ nên $11p^2$ lẻ, và $11p^2+81$ là tổng hai số lẻ nên là số chẵn.\n\nSuy ra $q^3$ chẵn.\n\nNếu $q$ lẻ thì $q^3=q.q.q$ là tích của các số lẻ nên lẻ, do đó $q$ chẵn.\n\nMà $q$ nguyên tố nên $q=2$, khi đó $q^3=8$.\n\nNhưng $11p^2+81>8$, mâu thuẫn.\n\nVậy $p$ không lẻ, mà $p$ nguyên tố nên $p=2$.\n\nKhi đó $q^3=11.2^2+81=44+81=125=5^3$.\n\nSuy ra $q=5$ (số nguyên tố).\n\nVậy $p=2$ và $q=5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005426",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $p^2+705=q$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nếu $p$ lẻ thì $q$ là số chẵn lớn hơn 2 nên không nguyên tố, nên $p$ phải là số nguyên tố chẵn.\n\n**Bước 1.** Xét trường hợp $p$ lẻ và tìm tính chẵn lẻ của $q=p^2+705$.\n\n**Bước 2.** Dùng nhận xét số chẵn lớn hơn 2 là hợp số để loại trường hợp này.\n\n**Bước 3.** Với $p$ chẵn, tính $q$ rồi kiểm tra $q$ có phải số nguyên tố không.\n\n**Bước 4.** Kiểm tra bằng cách thử chia $q$ cho các số nguyên tố có bình phương không vượt quá $q$.\n\n**Chú ý:** không bỏ bước kiểm tra $q$ là số nguyên tố.\n\n**Phần 2. Trình bày**\n\nXét $p$ là số nguyên tố lẻ.\n\nKhi đó $p^2$ lẻ nên $q=p^2+705$ là tổng hai số lẻ, tức là số chẵn.\n\nMà $q>2$ nên $q$ chia hết cho 2 và $q>2$ là hợp số, mâu thuẫn với $q$ nguyên tố.\n\nVậy $p$ không lẻ, mà $p$ nguyên tố nên $p=2$.\n\nKhi đó $q=2^2+705=709$.\n\nKiểm tra $709$ là số nguyên tố: $709$ không chia hết cho 2, 3 (tổng các chữ số là 16), 5.\n\n$709=7.101+2$; $709=11.64+5$; $709=13.54+7$.\n\n$709=17.41+12$; $709=19.37+6$; $709=23.30+19$.\n\nVì $29^2=841>709$ nên không cần thử thêm số nguyên tố nào.\n\nDo đó $709$ là số nguyên tố.\n\nVậy $p=2$ và $q=709$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005427",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $34p-51q=28r$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt thừa số chung 17 ở vế trái, từ đó vế phải chia hết cho 17 nên chốt được $r$ rồi tìm $p$, $q$.\n\n**Bước 1.** Đặt thừa số chung ở vế trái để thấy vế trái chia hết cho một số nguyên tố nào đó.\n\n**Bước 2.** Phân tích $28r$ ra thừa số nguyên tố, rồi dùng điều kiện chia hết để chốt $r$.\n\n**Bước 3.** Thay $r$ vào, chia hai vế cho thừa số chung để được đẳng thức đơn giản giữa $p$ và $q$.\n\n**Bước 4.** Xét tính chẵn lẻ của đẳng thức này để chốt $q$ rồi tìm $p$.\n\n**Chú ý:** cuối cùng phải kiểm tra $p$ có là số nguyên tố không.\n\n**Phần 2. Trình bày**\n\nTa có $34p-51q=17.2p-17.3q=17.(2p-3q)$.\n\nNên $17.(2p-3q)=28r$, suy ra $28r\\vdots 17$.\n\nTa có $28r=2^2.7.r$ chỉ có các thừa số nguyên tố là $2$, $7$ và $r$.\n\nMà $17$ là số nguyên tố khác $2$ và $7$, nên để $28r\\vdots 17$ thì $r=17$.\n\nKhi đó $17.(2p-3q)=28.17$ nên $2p-3q=28$.\n\nSuy ra $3q=2p-28$ là số chẵn nên $q$ chẵn.\n\nMà $q$ nguyên tố nên $q=2$.\n\nKhi đó $2p=28+3.2=34$ nên $p=17$, là số nguyên tố.\n\nVậy $p=17$; $q=2$; $r=17$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005428",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$, $r$ sao cho: $15p+25q=21r$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt thừa số chung 5 ở vế trái, từ đó vế phải chia hết cho 5 nên chốt được $r$ rồi tìm $p$, $q$.\n\n**Bước 1.** Đặt thừa số chung ở vế trái để thấy vế trái chia hết cho một số nguyên tố nào đó.\n\n**Bước 2.** Phân tích $21r$ ra thừa số nguyên tố, rồi dùng điều kiện chia hết để chốt $r$.\n\n**Bước 3.** Thay $r$ vào, chia hai vế cho thừa số chung để được đẳng thức đơn giản giữa $p$ và $q$.\n\n**Bước 4.** Chặn $q$ bằng đẳng thức đó rồi thử từng số nguyên tố $q$ để tìm $p$.\n\n**Chú ý:** $p$ tìm được cũng phải là số nguyên tố.\n\n**Phần 2. Trình bày**\n\nTa có $15p+25q=5.3p+5.5q=5.(3p+5q)$.\n\nNên $5.(3p+5q)=21r$, suy ra $21r\\vdots 5$.\n\nTa có $21r=3.7.r$ chỉ có các thừa số nguyên tố là $3$, $7$ và $r$.\n\nMà $5$ là số nguyên tố khác $3$ và $7$, nên để $21r\\vdots 5$ thì $r=5$.\n\nKhi đó $5.(3p+5q)=21.5$ nên $3p+5q=21$.\n\nVì $3p>0$ nên $5q<21$, suy ra $q\\le 4$.\n\nMà $q$ nguyên tố nên $q\\in\\{2;3\\}$.\n\nVới $q=2$: $3p=21-10=11$, mà $11$ không chia hết cho $3$ nên không có $p$.\n\nVới $q=3$: $3p=21-15=6$ nên $p=2$, là số nguyên tố.\n\nVậy $p=2$; $q=3$; $r=5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005429",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $5^n+35=4p^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách hai trường hợp $n=0$ và $n\\ge 1$; khi $n\\ge 1$ vế trái chia hết cho 5 nên chốt được $p$.\n\n**Bước 1.** Xét riêng trường hợp $n=0$ rồi tính $p^2$ để tìm $p$.\n\n**Bước 2.** Với $n\\ge 1$, đặt thừa số chung 5 ở vế trái để thấy vế trái chia hết cho 5.\n\n**Bước 3.** Phân tích $4p^2$ ra thừa số nguyên tố rồi dùng điều kiện chia hết cho 5 để chốt $p$.\n\n**Bước 4.** Thay $p$ vào để tính $5^n$ và kiểm tra có là luỹ thừa của 5 không.\n\n**Chú ý:** số tự nhiên $n$ có thể bằng 0 nên đừng bỏ trường hợp này.\n\n**Phần 2. Trình bày**\n\nTrường hợp $n=0$: $5^0+35=1+35=36=4p^2$ nên $p^2=9=3^2$, suy ra $p=3$ (nguyên tố).\n\nTrường hợp $n\\ge 1$: $5^n=5.5^{n-1}$ nên $5^n+35=5.(5^{n-1}+7)\\vdots 5$.\n\nSuy ra $4p^2\\vdots 5$.\n\nTa có $4p^2=2^2.p.p$ chỉ có các thừa số nguyên tố là $2$ và $p$.\n\nMà $5$ là số nguyên tố khác $2$ nên $p=5$.\n\nKhi đó $5^n+35=4.25=100$ nên $5^n=65$.\n\nVì $5^2=25<65<125=5^3$ nên không có $n$.\n\nVậy $n=0$ và $p=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005430",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $2^n=p^8-254$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét $p$ chẵn và $p$ lẻ; khi $p$ lẻ thì $2^n$ lẻ nên $n$ chỉ có thể là 0, rồi so sánh để loại.\n\n**Bước 1.** Xét $p$ là số nguyên tố chẵn duy nhất rồi tính $2^n$ để tìm $n$.\n\n**Bước 2.** Xét $p$ là số nguyên tố lẻ và tìm tính chẵn lẻ của $p^8-254$.\n\n**Bước 3.** Từ tính chẵn lẻ suy ra số mũ $n$ chỉ có thể nhận giá trị nào để $2^n$ lẻ.\n\n**Bước 4.** Thay giá trị $n$ đó vào và so sánh hai vế để chỉ ra mâu thuẫn.\n\n**Chú ý:** số nguyên tố lẻ nhỏ nhất là 3, dùng nó để so sánh độ lớn.\n\n**Phần 2. Trình bày**\n\nTrường hợp $p=2$: $2^n=2^8-254=256-254=2=2^1$ nên $n=1$.\n\nTrường hợp $p$ là số nguyên tố lẻ: $p^8$ lẻ nên $p^8-254$ là số lẻ.\n\nSuy ra $2^n$ lẻ, mà $2^n$ chẵn với $n\\ge 1$ nên $n=0$.\n\nKhi đó $p^8=254+1=255$.\n\nNhưng $p\\ge 3$ nên $p^8\\ge 3^8=6561>255$, mâu thuẫn.\n\nVậy $n=1$ và $p=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005431",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $5.3^n-p^4=-66$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa về $p^4=5.3^n+66$ rồi tách hai trường hợp $n=0$ và $n\\ge 1$; khi $n\\ge 1$ vế phải chia hết cho 3 nên chốt được $p$.\n\n**Bước 1.** Coi $p^4$ là số trừ, tìm số trừ bằng số bị trừ trừ đi hiệu để viết $p^4$ theo $n$.\n\n**Bước 2.** Xét riêng $n=0$ rồi so sánh giá trị vế phải với các luỹ thừa bậc 4 nhỏ.\n\n**Bước 3.** Với $n\\ge 1$, chỉ ra vế phải chia hết cho 3 rồi dùng $p^4$ là tích các thừa số $p$ để chốt $p$.\n\n**Bước 4.** Thay $p$ vào để tính $3^n$ rồi tìm $n$.\n\n**Chú ý:** số tự nhiên $n$ có thể bằng 0 nên đừng bỏ trường hợp này.\n\n**Phần 2. Trình bày**\n\nVì $p^4$ là số trừ nên $p^4=5.3^n-(-66)=5.3^n+66$.\n\nTrường hợp $n=0$: $p^4=5+66=71$.\n\nVì $2^4=16<71<81=3^4$ nên không có $p$.\n\nTrường hợp $n\\ge 1$: $5.3^n\\vdots 3$ và $66\\vdots 3$ nên $p^4\\vdots 3$.\n\nTa có $p^4=p.p.p.p$ chỉ có thừa số nguyên tố là $p$.\n\nMà $3$ là số nguyên tố chia hết $p^4$ nên $p=3$.\n\nKhi đó $5.3^n=3^4-66=81-66=15$ nên $3^n=3$, suy ra $n=1$.\n\nVậy $n=1$ và $p=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005432",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $7p^2=2.5^n+125$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách hai trường hợp $n=0$ và $n\\ge 1$; khi $n\\ge 1$ vế phải chia hết cho 5 nên chốt được $p$.\n\n**Bước 1.** Xét riêng $n=0$ rồi kiểm tra vế phải có chia hết cho 7 không.\n\n**Bước 2.** Với $n\\ge 1$, chỉ ra vế phải chia hết cho 5 nên $7p^2$ chia hết cho 5.\n\n**Bước 3.** Phân tích $7p^2$ ra thừa số nguyên tố rồi dùng điều kiện chia hết cho 5 để chốt $p$.\n\n**Bước 4.** Thay $p$ vào để tính $5^n$ rồi tìm $n$.\n\n**Chú ý:** số tự nhiên $n$ có thể bằng 0 nên đừng bỏ trường hợp này.\n\n**Phần 2. Trình bày**\n\nTrường hợp $n=0$: $7p^2=2.1+125=127$.\n\nTa có $127=7.18+1$ nên $127$ không chia hết cho 7, không có $p$.\n\nTrường hợp $n\\ge 1$: $2.5^n\\vdots 5$ và $125\\vdots 5$ nên $7p^2\\vdots 5$.\n\nTa có $7p^2=7.p.p$ chỉ có các thừa số nguyên tố là $7$ và $p$.\n\nMà $5$ là số nguyên tố khác $7$ nên $p=5$.\n\nKhi đó $2.5^n+125=7.25=175$ nên $2.5^n=50$, suy ra $5^n=25=5^2$.\n\nDo đó $n=2$.\n\nVậy $n=2$ và $p=5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005433",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $p=(n-1).(n+5)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số nguyên tố chỉ có hai ước là 1 và chính nó, nên khi viết thành tích hai số tự nhiên thì một thừa số phải bằng 1.\n\n**Bước 1.** Xét riêng các giá trị $n$ nhỏ làm thừa số $n-1$ âm hoặc bằng 0.\n\n**Bước 2.** Với các $n$ còn lại, cả hai thừa số là số tự nhiên nên một thừa số phải bằng 1.\n\n**Bước 3.** Chỉ ra thừa số nào không thể bằng 1 rồi cho thừa số còn lại bằng 1 để tìm $n$.\n\n**Bước 4.** Tính $p$ rồi kiểm tra $p$ có là số nguyên tố không.\n\n**Chú ý:** số nguyên tố là số tự nhiên lớn hơn 1, nên số âm hoặc bằng 0 đều không là số nguyên tố.\n\n**Phần 2. Trình bày**\n\nVới $n=0$: $p=(-1).5=-5$, không là số nguyên tố.\n\nVới $n=1$: $p=0.6=0$, không là số nguyên tố.\n\nVới $n\\ge 2$: $n-1\\ge 1$ và $n+5\\ge 7$ là các số tự nhiên.\n\nVì $p$ nguyên tố chỉ có hai ước là $1$ và $p$ nên một trong hai thừa số bằng 1.\n\nMà $n+5\\ge 7>1$ nên $n-1=1$, suy ra $n=2$.\n\nKhi đó $p=1.7=7$, là số nguyên tố.\n\nVậy $n=2$ và $p=7$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005434",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $p=(n-1).(n^2+n+1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số nguyên tố chỉ có hai ước là 1 và chính nó, nên khi viết thành tích hai số tự nhiên thì một thừa số phải bằng 1.\n\n**Bước 1.** Xét riêng các giá trị $n$ nhỏ làm thừa số $n-1$ âm hoặc bằng 0.\n\n**Bước 2.** Với các $n$ còn lại, cả hai thừa số là số tự nhiên nên một thừa số phải bằng 1.\n\n**Bước 3.** Chỉ ra thừa số $n^2+n+1$ lớn hơn 1 rồi cho thừa số còn lại bằng 1 để tìm $n$.\n\n**Bước 4.** Tính $p$ rồi kiểm tra $p$ có là số nguyên tố không.\n\n**Chú ý:** số nguyên tố là số tự nhiên lớn hơn 1, nên số âm hoặc bằng 0 đều không là số nguyên tố.\n\n**Phần 2. Trình bày**\n\nVới $n=0$: $p=(-1).1=-1$, không là số nguyên tố.\n\nVới $n=1$: $p=0.3=0$, không là số nguyên tố.\n\nVới $n\\ge 2$: $n-1\\ge 1$ và $n^2+n+1\\ge 7$ là các số tự nhiên.\n\nVì $p$ nguyên tố chỉ có hai ước là $1$ và $p$ nên một trong hai thừa số bằng 1.\n\nMà $n^2+n+1\\ge 7>1$ nên $n-1=1$, suy ra $n=2$.\n\nKhi đó $p=1.7=7$, là số nguyên tố.\n\nVậy $n=2$ và $p=7$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005435",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $p^2=n^2+12n$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết vế phải thành tích $n.(n+12)$ rồi dùng các ước của $p^2$ để chỉ ra các giá trị có thể của $n$.\n\n**Bước 1.** Đặt $n$ làm thừa số chung ở vế phải để được một tích hai số tự nhiên.\n\n**Bước 2.** Liệt kê các ước của $p^2$ với $p$ là số nguyên tố, rồi chỉ ra $n$ phải là một ước của $p^2$.\n\n**Bước 3.** Xét từng ước có thể của $n$ và tính $n+12$ tương ứng.\n\n**Bước 4.** Đối chiếu từng trường hợp với đẳng thức $n.(n+12)=p^2$ để loại hoặc nhận.\n\n**Chú ý:** nhớ xét riêng $n=0$ vì lúc đó không thể chia để lấy ước.\n\n**Phần 2. Trình bày**\n\nTa có $p^2=n^2+12n=n.(n+12)$.\n\nVới $n=0$: $p^2=0$, không có số nguyên tố $p$ nào.\n\nVới $n\\ge 1$: $n$ là ước của $p^2$.\n\nVì $p$ nguyên tố nên các ước của $p^2$ chỉ gồm $1$; $p$; $p^2$.\n\nNên $n\\in\\{1;p;p^2\\}$.\n\nVới $n=1$: $p^2=1.13=13$.\n\nVì $3^2=9<13<16=4^2$ nên không có $p$.\n\nVới $n=p$: $p^2=p.(p+12)$ nên $p+12=p$, vô lí.\n\nVới $n=p^2$: $p^2=p^2.(p^2+12)$ nên $p^2+12=1$, vô lí.\n\nVậy không có số tự nhiên $n$ và số nguyên tố $p$ nào thoả mãn.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005436",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên $n$ và số nguyên tố $p$ sao cho: $p=(n-2).(n^2-n-1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thử riêng các giá trị $n$ nhỏ vì khi đó thừa số có thể âm hoặc bằng 0; với $n$ lớn hơn thì dùng việc số nguyên tố chỉ có hai ước.\n\n**Bước 1.** Tính giá trị của $p$ khi $n$ nhận từng giá trị nhỏ làm thừa số $n-2$ không dương.\n\n**Bước 2.** Với các $n$ còn lại, cả hai thừa số là số tự nhiên nên một thừa số phải bằng 1.\n\n**Bước 3.** Chỉ ra thừa số $n^2-n-1$ lớn hơn 1 rồi cho thừa số còn lại bằng 1 để tìm $n$.\n\n**Bước 4.** Tính $p$ ở mỗi trường hợp rồi kiểm tra $p$ có là số nguyên tố không.\n\n**Chú ý:** tích hai số nguyên âm là số dương nên các giá trị $n$ nhỏ vẫn có thể cho số nguyên tố.\n\n**Phần 2. Trình bày**\n\nVới $n=0$: $p=(-2).(-1)=2$, là số nguyên tố.\n\nVới $n=1$: $p=(-1).(-1)=1$, không là số nguyên tố.\n\nVới $n=2$: $p=0.1=0$, không là số nguyên tố.\n\nVới $n\\ge 3$: $n-2\\ge 1$ và $n^2-n-1=n.(n-1)-1\\ge 3.2-1=5$ là các số tự nhiên.\n\nVì $p$ nguyên tố chỉ có hai ước là $1$ và $p$ nên một trong hai thừa số bằng 1.\n\nMà $n^2-n-1\\ge 5>1$ nên $n-2=1$, suy ra $n=3$.\n\nKhi đó $p=1.5=5$, là số nguyên tố.\n\nVậy $(n;p)\\in\\{(0;2);(3;5)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005501",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng số $E=3^{4^n}+10$ chia hết cho 13 với mọi số nguyên dương $n$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chứng minh số mũ $4^n$ chia 3 dư 1, rồi dùng $3^3=27$ chia 13 dư 1 để suy ra số dư của $3^{4^n}$ khi chia cho 13.\n\n**Bước 1.** Chứng minh tích của hai số chia 3 dư 1 vẫn chia 3 dư 1, từ đó suy ra số mũ $4^n$ chia 3 dư 1.\n\n**Bước 2.** Viết số mũ dưới dạng $3k+1$ để tách $3^{4^n}$ thành tích của luỹ thừa mũ $3k$ với một số.\n\n**Bước 3.** Viết luỹ thừa mũ $3k$ thành tích của $k$ thừa số 27 và dùng nhận xét 27 chia 13 dư 1.\n\n**Bước 4.** Cộng thêm 10 và đặt thừa số 13 ra ngoài để kết luận.\n\n**Chú ý:** cần chứng minh cho mọi $n$ nguyên dương, không chỉ thử vài giá trị.\n\n**Phần 2. Trình bày**\n\nTa có $4=3.1+1$ chia 3 dư 1.\n\nVới hai số tự nhiên bất kì chia 3 dư 1 là $3a+1$ và $3b+1$:\n\n$(3a+1).(3b+1)=9ab+3a+3b+1=3.(3ab+a+b)+1$,\n\nnên tích của chúng cũng chia 3 dư 1.\n\nSố $4^n$ là tích của $n$ thừa số 4, mỗi thừa số chia 3 dư 1 nên $4^n$ chia 3 dư 1.\n\nVì $4^n\\ge 4$ nên $4^n=3k+1$ với $k\\in\\mathbb{N}^*$.\n\nKhi đó $3^{4^n}=3^{3k+1}=3^{3k}.3$.\n\nTa có $3^{3k}=3^3.3^3.\\dots.3^3=27.27.\\dots.27$ ($k$ thừa số 27).\n\nTa có $27=13.2+1$ chia 13 dư 1.\n\nTương tự, $(13a+1).(13b+1)=13.(13ab+a+b)+1$ nên tích của các số chia 13 dư 1 vẫn chia 13 dư 1.\n\nSuy ra $3^{3k}=13q+1$ với $q\\in\\mathbb{N}$.\n\nDo đó $3^{4^n}=(13q+1).3=39q+3$.\n\nVậy $E=39q+3+10=39q+13=13.(3q+1)$.\n\nVì $13.(3q+1)\\vdots 13$ nên $E\\vdots 13$ với mọi số nguyên dương $n$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005631",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng $A=1+5^2+5^4+5^6+\\dots+5^{40}+5^{42}$ chia hết cho $26$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép hai số hạng liên tiếp của dãy để xuất hiện thừa số $1+5^2$ bằng $26$.\n\n**Bước 1.** Đếm số số hạng của tổng, chú ý các số mũ cách đều $2$ đơn vị.\n\n**Bước 2.** Tính $1+5^2$ và so với $26$ để chọn cách ghép nhóm.\n\n**Bước 3.** Ghép từng cặp hai số hạng liên tiếp rồi đặt thừa số chung ở mỗi nhóm.\n\n**Bước 4.** Đặt $26$ ra ngoài rồi kết luận bằng tính chất chia hết của một tổng.\n\n**Chú ý:** số số hạng phải chẵn thì mới ghép đôi hết được.\n\n**Phần 2. Trình bày**\n\nCác số mũ $0;2;4;\\dots;42$ cách đều $2$ đơn vị nên $A$ có $(42-0):2+1=22$ số hạng.\n\nGhép hai số hạng liên tiếp thành $22:2=11$ nhóm:\n\n$A=(1+5^2)+(5^4+5^6)+\\dots+(5^{40}+5^{42})$\n\n$=(1+5^2)+5^4.(1+5^2)+\\dots+5^{40}.(1+5^2)$\n\nVì $1+5^2=26$ nên $A=26+5^4.26+\\dots+5^{40}.26$.\n\n$A=26.(1+5^4+\\dots+5^{40})$\n\nMỗi số hạng đều chia hết cho $26$.\n\nVậy $A\\vdots 26$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005632",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng $B=1+3^2+3^4+3^6+\\dots+3^{100}+3^{102}$ chia hết cho $82$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhận ra $82=1+3^4$ rồi ghép các số hạng cách nhau một số hạng thành nhóm bốn số.\n\n**Bước 1.** Đếm số số hạng của tổng và kiểm tra có chia hết cho $4$ để ghép nhóm bốn.\n\n**Bước 2.** Tính $1+3^4$ và so với $82$ để thấy cách ghép hai số hạng cách nhau.\n\n**Bước 3.** Chứng minh mỗi nhóm bốn số hạng liên tiếp có tổng chia hết cho $82$.\n\n**Bước 4.** Đặt tổng của nhóm đầu làm thừa số chung rồi kết luận.\n\n**Chú ý:** ghép hai số hạng liền nhau chỉ được $1+3^2=10$, không chia hết cho $82$.\n\n**Phần 2. Trình bày**\n\nCác số mũ $0;2;4;\\dots;102$ cách đều $2$ đơn vị nên $B$ có $(102-0):2+1=52$ số hạng.\n\nGhép bốn số hạng liên tiếp thành $52:4=13$ nhóm:\n\n$B=(1+3^2+3^4+3^6)+(3^8+3^{10}+3^{12}+3^{14})+\\dots+(3^{96}+3^{98}+3^{100}+3^{102})$\n\nTa có $1+3^2+3^4+3^6=(1+3^4)+3^2.(1+3^4)=82+9.82=82.10=820$.\n\nNhóm tiếp theo: $3^8+3^{10}+3^{12}+3^{14}=3^8.(1+3^2+3^4+3^6)=3^8.820$.\n\nTương tự các nhóm sau đều có thừa số $820$.\n\n$B=820+3^8.820+\\dots+3^{96}.820=820.(1+3^8+\\dots+3^{96})$\n\nVì $820=82.10$ nên $B=82.[10.(1+3^8+\\dots+3^{96})]$.\n\nVậy $B\\vdots 82$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005633",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng $C=7+7^3+7^5+\\dots+7^{101}$ chia hết cho $19$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép ba số hạng liên tiếp của dãy rồi đặt thừa số chung $1+7^2+7^4$ có chứa thừa số $19$.\n\n**Bước 1.** Đếm số số hạng của tổng, chú ý các số mũ lẻ cách đều $2$ đơn vị.\n\n**Bước 2.** Thử ghép hai rồi ba số hạng và tính tổng thừa số chung để tìm cách chia hết cho $19$.\n\n**Bước 3.** Ghép từng nhóm ba số hạng liên tiếp và đặt thừa số chung ở mỗi nhóm.\n\n**Bước 4.** Tách thừa số $19$ ra ngoài rồi kết luận.\n\n**Chú ý:** số số hạng phải chia hết cho $3$ thì mới ghép nhóm ba hết được.\n\n**Phần 2. Trình bày**\n\nCác số mũ $1;3;5;\\dots;101$ cách đều $2$ đơn vị nên $C$ có $(101-1):2+1=51$ số hạng.\n\nGhép ba số hạng liên tiếp thành $51:3=17$ nhóm:\n\n$C=(7+7^3+7^5)+(7^7+7^9+7^{11})+\\dots+(7^{97}+7^{99}+7^{101})$\n\n$=7.(1+7^2+7^4)+7^7.(1+7^2+7^4)+\\dots+7^{97}.(1+7^2+7^4)$\n\nTa có $1+7^2+7^4=1+49+2401=2451=19.129$.\n\n$C=7.19.129+7^7.19.129+\\dots+7^{97}.19.129$\n\n$C=19.(7.129+7^7.129+\\dots+7^{97}.129)$\n\nVậy $C\\vdots 19$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005634",
+  "loai": "tu_luan",
+  "de": "Cho tổng $S=1+\\dfrac{1}{2}+\\dfrac{1}{3}+\\dots+\\dfrac{1}{96}$. Viết $S$ dưới dạng phân số tối giản $\\dfrac{a}{b}$ ($a,b\\in\\mathbb{N}^*$). Chứng minh rằng $a\\vdots 97$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân $S$ với tích $N$ của $96$ số tự nhiên đầu để mất mẫu, rồi ghép $k$ với $97-k$ để lộ thừa số $97$.\n\n**Bước 1.** Đặt $N$ là tích các số từ $1$ đến $96$ để $N.S$ là một số tự nhiên.\n\n**Bước 2.** Ghép số hạng $\\dfrac{1}{k}$ với $\\dfrac{1}{97-k}$ để tổng mỗi cặp có thừa số $97$.\n\n**Bước 3.** Suy ra $N.S$ chia hết cho $97$ rồi viết $S=\\dfrac{a}{b}$ để có $N.a$ chia hết cho $97$.\n\n**Bước 4.** Phân tích $N$ ra thừa số nguyên tố chỉ gặp các số nguyên tố nhỏ hơn $97$, rồi so sánh với phân tích của $N.a$ để kết luận về $a$.\n\n**Chú ý:** $k$ và $97-k$ luôn là hai số khác nhau vì $97$ là số lẻ.\n\n**Phần 2. Trình bày**\n\nĐặt $N=1.2.3.\\dots.96$. Mỗi số $k$ từ $1$ đến $96$ là một thừa số của $N$ nên $N:k$ là số tự nhiên.\n\nDo đó $N.S=N+\\dfrac{N}{2}+\\dots+\\dfrac{N}{96}$ là một số tự nhiên.\n\nChia các số $1;2;\\dots;96$ thành $48$ cặp $(1;96)$, $(2;95)$, …, $(48;49)$, mỗi cặp có dạng $(k;97-k)$ với $k=1;2;\\dots;48$.\n\nHai số $k$ và $97-k$ khác nhau và đều là thừa số của $N$.\n\nNên $M_k=N:[k.(97-k)]$ là số tự nhiên.\n\nTa có $\\dfrac{N}{k}=M_k.(97-k)$ và $\\dfrac{N}{97-k}=M_k.k$.\n\nSuy ra $\\dfrac{N}{k}+\\dfrac{N}{97-k}=M_k.[(97-k)+k]=M_k.97$.\n\nVậy $N.S=97.(M_1+M_2+\\dots+M_{48})$ chia hết cho $97$.\n\nViết $S=\\dfrac{a}{b}$ thì $N.S=\\dfrac{N.a}{b}$ nên $N.a=b.(N.S)$, suy ra $N.a$ chia hết cho $97$.\n\nMỗi số $2;3;\\dots;96$ phân tích ra thừa số nguyên tố chỉ gồm các số nguyên tố không lớn hơn $96$.\n\nDo đó phân tích $N$ ra thừa số nguyên tố không có thừa số $97$.\n\nGiả sử $a$ không chia hết cho $97$ thì phân tích $a$ ra thừa số nguyên tố cũng không có thừa số $97$ (vì $97$ là số nguyên tố).\n\nGhép hai phân tích lại được phân tích của $N.a$, trong đó không có thừa số $97$.\n\nMặt khác $N.a\\vdots 97$ nên $N.a=97.m$ với $m$ là số tự nhiên khác $0$, phân tích ra thừa số nguyên tố theo cách này có thừa số $97$.\n\nĐiều này vô lí vì phân tích một số ra thừa số nguyên tố bằng cách nào cũng được cùng một kết quả.\n\nVậy $a\\vdots 97$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T106000000590",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên tố $p$, $q$ sao cho: $8.(2p-1)+3q^3=2.(3p+q^3+25)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phá ngoặc rồi tách hai vế thành hai tổng có chung một nhóm số hạng để rút gọn, dẫn đến $10p+q^3$ bằng một số cụ thể.\n\n**Bước 1.** Phá ngoặc ở cả hai vế bằng tính chất phân phối của phép nhân đối với phép cộng và phép trừ.\n\n**Bước 2.** Tách các số hạng ở vế trái thành hai nhóm sao cho một nhóm chính là nhóm $6p+2q^3$ đang có ở vế phải.\n\n**Bước 3.** Hai vế có chung một nhóm nên phần còn lại bằng nhau, từ đó tìm được giá trị của $10p+q^3$.\n\n**Bước 4.** Vì $q$ là số nguyên tố và $q^3$ không vượt quá giá trị đó nên chỉ còn vài giá trị của $q$ để thử.\n\n**Bước 5.** Với mỗi giá trị của $q$, tìm $p$ rồi kiểm tra $p$ có là số nguyên tố hay không.\n\nThử lại: $8.(2.5-1)+3.2^3=96$ và $2.(3.5+2^3+25)=96$ (đúng).\n\n**Phần 2. Trình bày**\n\n$8.(2p-1)+3q^3=2.(3p+q^3+25)$\n\n$16p-8+3q^3=6p+2q^3+50$\n\n$(6p+2q^3)+(10p+q^3)-8=(6p+2q^3)+50$\n\nHai vế có chung số hạng $(6p+2q^3)$ nên $(10p+q^3)-8=50$.\n\n$10p+q^3=50+8$\n\n$10p+q^3=58$\n\nVì $q^3<58$ và $q$ là số nguyên tố nên $q\\in\\{2;3\\}$ (vì $5^3=125>58$).\n\nNếu $q=2$ thì $10p=58-8=50$, suy ra $p=5$ (là số nguyên tố, thoả mãn).\n\nNếu $q=3$ thì $10p=58-27=31$, mà 31 không chia hết cho 10 nên không có $p$ (loại).\n\nVậy $p=5$, $q=2$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ngô Sĩ Liên, phường Cửa Nam, Hà Nội (đề chính thức)"
+ },
+ {
+  "ma_cau": "T106000000737",
+  "loai": "tu_luan",
+  "de": "a) Viết các số 7; 8; 9; 10 thành tổng của hai số nguyên tố cùng nhau lớn hơn 1.\nb) Chứng minh rằng mọi số tự nhiên $n$ lớn hơn 6 đều biểu diễn được dưới dạng tổng của hai số nguyên tố cùng nhau lớn hơn 1.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai số nguyên tố cùng nhau là hai số có ƯCLN bằng 1; số 2 với một số lẻ, hay hai số lẻ hơn kém nhau 2 hoặc 4, thì luôn có ƯCLN bằng 1.\n\n**Bước 1.** Ý a: thử tách từng số 7; 8; 9; 10 thành tổng của hai số nhỏ (ưu tiên các số nguyên tố 2, 3, 5, 7) rồi kiểm tra ƯCLN của hai số có bằng 1 hay không.\n\n**Bước 2.** Ý b: chia hai trường hợp theo tính chẵn lẻ của $n$; nếu $n$ lẻ thì tách $n$ thành 2 cộng với số lẻ còn lại, vì ước của 2 chỉ có 1 và 2 mà số lẻ không chia hết cho 2.\n\n**Bước 3.** Nếu $n$ chẵn thì đặt $n=2m$ rồi tách thành hai số đối xứng quanh $m$: chọn hai số lẻ hơn kém nhau 2 khi $m$ chẵn, hơn kém nhau 4 khi $m$ lẻ.\n\n**Bước 4.** Chứng minh hai số vừa tách là nguyên tố cùng nhau: một ước chung của hai số thì chia hết hiệu của chúng, mà hiệu chỉ là 2 hoặc 4 còn hai số đều lẻ nên ước chung chỉ có thể là 1.\n\n**Bước 5.** Dùng điều kiện $n>6$ để chỉ ra mỗi số hạng tách được đều lớn hơn 1, đúng yêu cầu của đề.\n\n**Chú ý:** ý a có nhiều cách viết đúng (ví dụ 9 còn bằng 4+5), chỉ cần chỉ ra một cách và kiểm ƯCLN bằng 1.\n\n**Phần 2. Trình bày**\n\na) $7=2+5$ vì $\\text{ƯCLN}(2,5)=1$\n\n$8=3+5$ vì $\\text{ƯCLN}(3,5)=1$\n\n$9=2+7$ vì $\\text{ƯCLN}(2,7)=1$\n\n$10=3+7$ vì $\\text{ƯCLN}(3,7)=1$\n\nCác số hạng ở mỗi tổng đều lớn hơn 1 và là hai số nguyên tố khác nhau nên nguyên tố cùng nhau.\n\nb) Trường hợp 1: $n$ là số lẻ.\n\nTa viết $n=2+(n-2)$. Vì $n>6$ nên $n-2>1$.\n\nƯớc chung của 2 và $n-2$ là ước của 2, tức là 1 hoặc 2. Mà $n-2$ là số lẻ nên không chia hết cho 2. Do đó ước chung chỉ là 1, nghĩa là $\\text{ƯCLN}(2,n-2)=1$.\n\nTrường hợp 2: $n$ là số chẵn. Đặt $n=2m$. Vì $n>6$ nên $n\\ge 8$, suy ra $m\\ge 4$.\n\nTrường hợp 2.1: $m$ chẵn. Ta viết $n=(m-1)+(m+1)$. Vì $m\\ge 4$ nên $m-1\\ge 3>1$.\n\nGọi $d$ là một ước chung của $m-1$ và $m+1$. Khi đó $(m+1)\\vdots d$ và $(m-1)\\vdots d$ nên hiệu $(m+1)-(m-1)=2$ chia hết cho $d$.\n\nVì $m$ chẵn nên $m-1$ lẻ, không chia hết cho 2, suy ra $d\\neq 2$. Mà $d$ là ước của 2 nên $d=1$. Vậy $m-1$ và $m+1$ nguyên tố cùng nhau.\n\nTrường hợp 2.2: $m$ lẻ. Ta viết $n=(m-2)+(m+2)$. Vì $m$ lẻ và $m\\ge 4$ nên $m\\ge 5$, suy ra $m-2\\ge 3>1$.\n\nGọi $d$ là một ước chung của $m-2$ và $m+2$. Khi đó hiệu $(m+2)-(m-2)=4$ chia hết cho $d$, nên $d\\in\\{1;2;4\\}$.\n\nVì $m$ lẻ nên $m-2$ lẻ, không chia hết cho 2 và cũng không chia hết cho 4, suy ra $d=1$. Vậy $m-2$ và $m+2$ nguyên tố cùng nhau.\n\nVậy mọi số tự nhiên $n>6$ đều viết được thành tổng của hai số nguyên tố cùng nhau lớn hơn 1.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 6 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T106000000738",
+  "loai": "tu_luan",
+  "de": "Cho số tự nhiên $n$ có 39 ước. Chứng minh rằng:\na) $n$ là bình phương của một số tự nhiên $a$.\nb) Tích các ước của $n$ bằng $a^3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các ước của $n$ đi thành từng cặp $d$ và $n:d$ có tích bằng $n$; số ước là số lẻ nên phải có một ước đứng riêng, chính là số $a$ cần tìm.\n\n**Bước 1.** Ghép mỗi ước $d$ của $n$ với ước $n:d$ để được một cặp có tích đúng bằng $n$.\n\n**Bước 2.** Ý a: số ước là 39 (số lẻ) nên không thể chia hết các ước thành những cặp hai số khác nhau, vậy phải có một ước ghép với chính nó, tức ước đó nhân với chính nó ra $n$.\n\n**Bước 3.** Ý b: ước ghép với chính nó là $a$, các ước còn lại chia thành từng cặp; số cặp bằng số ước còn lại chia cho 2.\n\n**Bước 4.** Mỗi cặp có tích bằng $n=a^2$; nhân tất cả các cặp rồi nhân thêm ước $a$ đứng riêng, gom thành một luỹ thừa của $a$ bằng quy tắc nhân hai luỹ thừa cùng cơ số.\n\n**Chú ý:** số mũ của kết quả ý b chính là số ước của $n$, hãy đối chiếu với số mũ in trong đề.\n\n**Phần 2. Trình bày**\n\na) Với mỗi ước $d$ của $n$, số $n:d$ cũng là ước của $n$ và $d.(n:d)=n$. Ta ghép ước $d$ với ước $n:d$ thành một cặp.\n\nNếu không có ước nào thoả $d=n:d$ thì mỗi ước đều ghép với một ước khác nó, các ước chia hết thành từng cặp nên số ước là số chẵn. Điều này trái với đề bài ($n$ có 39 ước, là số lẻ).\n\nDo đó có một ước $a$ sao cho $a=n:a$. Suy ra $n=a.a=a^2$.\n\nVậy $n$ là bình phương của số tự nhiên $a$.\n\nb) Nếu một ước $d$ ghép với chính nó thì $d.d=n=a.a$. Nếu $d<a$ thì $d.d<a.a$, nếu $d>a$ thì $d.d>a.a$, nên $d=a$. Vì vậy chỉ có ước $a$ ghép với chính nó, còn $39-1=38$ ước khác chia thành từng cặp.\n\nSố cặp là $38:2=19$ (cặp).\n\nTích hai ước trong mỗi cặp bằng $n=a^2$.\n\nTích tất cả các ước của $n$ là:\n\n$a.\\left(a^2.a^2.\\dots.a^2\\right)$ (có 19 thừa số $a^2$)\n\n$=a^{1+2+2+\\dots+2}$ (có 19 số 2)\n\n$=a^{1+38}$\n\n$=a^{39}$\n\nVậy tích các ước của $n$ bằng $a^{39}$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 6 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T106000000740",
+  "loai": "tu_luan",
+  "de": "Cho $A=10^{2012}+10^{2011}+10^{2010}+10^{2009}+8$.\na) Chứng minh rằng $A$ chia hết cho 24.\nb) Chứng minh rằng $A$ không phải là số chính phương.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $24=8.3$ với 8 và 3 nguyên tố cùng nhau nên chứng minh $A$ chia hết cho 8 và cho 3 riêng rẽ; còn số chính phương thì không bao giờ tận cùng bằng chữ số tận cùng của $A$.\n\n**Bước 1.** Ý a: phân tích $24=8.3$, thấy ƯCLN(8, 3) bằng 1 nên đủ chứng minh $A$ chia hết cho 8 và chia hết cho 3.\n\n**Bước 2.** Chia hết cho 8: mọi luỹ thừa của 10 từ $10^3$ trở lên đều chứa thừa số $1000$, mà 1000 chia hết cho 8, còn số hạng 8 cũng chia hết cho 8 nên tổng chia hết cho 8.\n\n**Bước 3.** Chia hết cho 3: viết $A$ ra dạng số cụ thể (bốn chữ số 1 đứng đầu, nhiều chữ số 0, tận cùng là 8) rồi dùng dấu hiệu chia hết cho 3 qua tổng các chữ số.\n\n**Bước 4.** Kết luận ý a bằng cách dùng ƯCLN bằng 1: số chia hết cho cả 8 và 3 thì chia hết cho tích $8.3$.\n\n**Bước 5.** Ý b: tìm chữ số tận cùng của $A$ từ cách viết $A$ ở bước 3.\n\n**Bước 6.** Lập bảng chữ số tận cùng của bình phương các số tự nhiên rồi đối chiếu với chữ số tận cùng của $A$.\n\n**Chú ý:** ở ý b, $A$ chia hết cho 3 không giúp kết luận gì về số chính phương; dùng chữ số tận cùng mới nhanh.\n\n**Phần 2. Trình bày**\n\na) Ta có $24=8.3$ và $\\text{ƯCLN}(8,3)=1$. Ta chứng minh $A\\vdots 8$ và $A\\vdots 3$.\n\nChia hết cho 8: với $k\\ge 3$ thì $10^k=1000.10^{k-3}$, mà $1000=8.125$ nên $10^k\\vdots 8$.\n\nDo đó $10^{2012}$, $10^{2011}$, $10^{2010}$, $10^{2009}$ đều chia hết cho 8. Mà $8\\vdots 8$ nên $A\\vdots 8$.\n\nChia hết cho 3: $A$ là số có 2013 chữ số, gồm bốn chữ số 1 đứng đầu, 2008 chữ số 0 ở giữa và chữ số tận cùng là 8.\n\nTổng các chữ số của $A$ là $1+1+1+1+8=12$.\n\nVì $12\\vdots 3$ nên $A\\vdots 3$.\n\nMà $A\\vdots 8$, $A\\vdots 3$ và $\\text{ƯCLN}(8,3)=1$ nên $A\\vdots 8.3$, tức là $A\\vdots 24$.\n\nb) Các số $10^{2012}$, $10^{2011}$, $10^{2010}$, $10^{2009}$ đều có chữ số tận cùng là 0 nên $A$ có chữ số tận cùng là 8.\n\nSố tự nhiên $m$ có chữ số tận cùng là $c$ thì $m=10q+c$, nên $m^2=m.(10q+c)=10qm+c.(10q+c)=10qm+10qc+c^2=10.(qm+qc)+c^2$.\n\nVì $10.(qm+qc)$ có chữ số tận cùng là 0 nên chữ số tận cùng của $m^2$ giống chữ số tận cùng của $c^2$.\n\nXét $c=0;1;2;\\dots;9$ ta có $c^2=0;1;4;9;16;25;36;49;64;81$, tận cùng lần lượt là $0;1;4;9;6;5;6;9;4;1$.\n\nVậy số chính phương chỉ có chữ số tận cùng là $0;1;4;5;6;9$, không bao giờ tận cùng bằng 8.\n\nDo đó $A$ không phải là số chính phương.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 6 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T106000000741",
+  "loai": "tu_luan",
+  "de": "Tìm ba số nguyên tố $a,\\ b,\\ c$ khác nhau sao cho $abc<ab+bc+ca$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba số khác nhau nên xếp được $a<b<c$; thay các tích ở vế phải bằng tích lớn hơn để \"kẹp\" lần lượt $a$, rồi $b$, rồi $c$ vào những khoảng rất nhỏ.\n\n**Bước 1.** Vì vai trò của $a$, $b$, $c$ như nhau và ba số khác nhau, ta sắp xếp thứ tự $a<b<c$ để so sánh được các tích.\n\n**Bước 2.** So sánh từng số hạng của vế phải với tích $bc$: cả $ab$ và $ca$ đều nhỏ hơn $bc$, nên vế phải nhỏ hơn ba lần $bc$; từ đó kẹp được $a$ rồi chọn số nguyên tố.\n\n**Bước 3.** Với $a$ đã biết, bớt $bc$ ở cả hai vế để bất đẳng thức chỉ còn $b$ và $c$; thay $2b$ bằng số lớn hơn là $2c$ để kẹp $b$.\n\n**Bước 4.** Biết $b$ thì thay vào, bớt hai vế cho gọn để kẹp $c$, rồi chọn số nguyên tố thoả điều kiện lớn hơn $b$.\n\n**Bước 5.** Thử lại bộ ba tìm được vào điều kiện của đề.\n\n**Chú ý:** đề gọi $a,b,c$ ở vai trò như nhau, nên đáp số là một bộ ba số, thứ tự các số không quan trọng.\n\n**Phần 2. Trình bày**\n\nVì vai trò của $a$, $b$, $c$ như nhau và ba số khác nhau nên giả sử $a<b<c$.\n\nVì $a<c$ nên $ab<cb$, tức $ab<bc$. Vì $a<b$ nên $ca<cb$, tức $ca<bc$.\n\nDo đó $ab+bc+ca<bc+bc+bc=3bc$.\n\nMà $abc<ab+bc+ca$ nên $abc<3bc$, suy ra $a<3$.\n\nVì $a$ là số nguyên tố nên $a=2$.\n\nThay $a=2$ vào đề ta có $2bc<2b+bc+2c$, tức $bc+bc<bc+(2b+2c)$, suy ra $bc<2b+2c$.\n\nVì $b<c$ nên $2b<2c$, do đó $2b+2c<2c+2c=4c$.\n\nSuy ra $bc<4c$ nên $b<4$.\n\nVì $b$ là số nguyên tố và $b>a=2$ nên $b=3$.\n\nThay $b=3$ vào $bc<2b+2c$ ta có $3c<2.3+2c=6+2c$, tức $c+2c<6+2c$, suy ra $c<6$.\n\nVì $c$ là số nguyên tố và $c>b=3$ nên $c=5$.\n\nThử lại: $abc=2.3.5=30$ và $ab+bc+ca=2.3+3.5+5.2=6+15+10=31$. Vì $30<31$ nên thoả mãn đề.\n\nVậy ba số nguyên tố cần tìm là $2;\\ 3;\\ 5$ (thứ tự bất kì).",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 6 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T106000000762",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $n$ biết $3n+11$ chia cho $n+2$ dư 1.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia có dư 1 thì số bị chia bớt đi 1 sẽ **chia hết** cho số chia; sau đó tách $3n+10$ thành bội của $n+2$ cộng với một số cố định.\n\n**Bước 1.** Dùng quan hệ số bị chia = số chia nhân thương cộng số dư, suy ra $3n+11$ trừ đi số dư 1 là số chia hết cho $n+2$.\n\n**Bước 2.** Tách $3n+10=3.(n+2)+4$: số hạng $3.(n+2)$ đã chia hết cho $n+2$, nên chỉ cần xét phần dư lại là 4.\n\n**Bước 3.** Dùng tính chất chia hết của tổng: tổng và một số hạng cùng chia hết cho $n+2$ thì số hạng còn lại cũng chia hết, tức $4\\vdots(n+2)$.\n\n**Bước 4.** Liệt kê các ước của 4, chỉ giữ ước thoả mãn điều kiện $n+2\\ge 2$ và số chia phải lớn hơn số dư rồi suy ra $n$.\n\n**Chú ý:** số chia $n+2$ phải lớn hơn số dư 1; thử lại từng giá trị $n$ tìm được để chắc chắn.\n\n**Phần 2. Trình bày**\n\nVì $3n+11$ chia cho $n+2$ dư 1 nên $3n+11-1$ chia hết cho $n+2$, hay $(3n+10)\\vdots(n+2)$.\n\nTa có $3n+10=3n+6+4=3.(n+2)+4$.\n\nVì $3.(n+2)\\vdots(n+2)$ và $(3n+10)\\vdots(n+2)$ nên $4\\vdots(n+2)$.\n\n$\\Rightarrow n+2\\in\\text{Ư}(4)=\\{1;2;4\\}$\n\nVì $n\\in\\mathbb{N}$ nên $n+2\\ge 2$, do đó $n+2\\in\\{2;4\\}$.\n\n$\\Rightarrow n\\in\\{0;2\\}$\n\nThử lại: $n=0$ thì $3.0+11=11$ chia cho $2$ dư $1$ (đúng); $n=2$ thì $3.2+11=17$ chia cho $4$ dư $1$ (đúng).\n\nVậy $n\\in\\{0;2\\}$.",
+  "de_thi": "Đề cương ôn tập giữa kì I Toán 6 năm 2026–2027 — Trường THCS Ngô Quyền, Hà Nội"
+ },
+ {
+  "ma_cau": "T106000000961",
+  "loai": "tu_luan",
+  "de": "Có 6 hộp bút máy với số lượng bút bên trong lần lượt là: 31 chiếc, 20 chiếc, 19 chiếc, 18 chiếc, 16 chiếc, 15 chiếc. Ba bạn Lan, Tùng và Mai đem chia các hộp bút này cho nhau sao cho mỗi bạn đều nhận được nguyên hộp (không chia lẻ từng chiếc bút). Biết rằng tổng số hộp mà Lan và Tùng nhận được là 5 hộp, và tổng số bút máy của Lan gấp đôi tổng số bút máy của Tùng. Hỏi mỗi bạn nhận được tất cả bao nhiêu chiếc bút máy?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Lan và Tùng nhận 5 trong 6 hộp nên Mai nhận đúng **1 hộp**; số bút của Lan và Tùng cộng lại là **3 lần số bút của Tùng** nên chia hết cho 3.\n\n**Bước 1.** Tính tổng số bút của cả 6 hộp, rồi dựa vào \"Lan và Tùng nhận 5 hộp\" để suy ra Mai chỉ nhận 1 hộp.\n\n**Bước 2.** Vì bút của Lan gấp đôi bút của Tùng nên bút của Lan và Tùng cộng lại bằng 3 lần bút của Tùng, tức là số chia hết cho 3.\n\n**Bước 3.** Thử lần lượt từng hộp làm phần của Mai: lấy tổng trừ số bút hộp đó rồi dùng dấu hiệu chia hết cho 3 để loại các trường hợp không phù hợp.\n\n**Bước 4.** Với hộp của Mai tìm được, tính số bút của Tùng (bằng một phần ba tổng Lan và Tùng) rồi số bút của Lan.\n\n**Bước 5.** Kiểm tra cách chia thật: ghép các hộp còn lại cho Tùng và cho Lan sao cho khớp số bút và tổng số hộp là 5.\n\n**Chú ý:** tìm ra số bút chưa đủ, phải chỉ ra một cách chia hộp cụ thể để chứng tỏ bài toán có nghiệm.\n\n**Phần 2. Trình bày**\n\nTổng số bút của 6 hộp là:\n\n$31+20+19+18+16+15=119$ (chiếc)\n\nLan và Tùng nhận 5 hộp nên Mai nhận đúng 1 hộp.\n\nSố bút của Lan gấp đôi số bút của Tùng nên số bút của Lan và Tùng bằng 3 lần số bút của Tùng, do đó số bút của hai bạn chia hết cho 3.\n\nSố bút của Lan và Tùng bằng $119$ trừ số bút hộp của Mai. Ta xét:\n\n$119-31=88$, có $8+8=16$ không chia hết cho 3, loại.\n\n$119-20=99$, có $9+9=18$ chia hết cho 3, nhận.\n\n$119-19=100$, có $1+0+0=1$ không chia hết cho 3, loại.\n\n$119-18=101$, có $1+0+1=2$ không chia hết cho 3, loại.\n\n$119-16=103$, có $1+0+3=4$ không chia hết cho 3, loại.\n\n$119-15=104$, có $1+0+4=5$ không chia hết cho 3, loại.\n\nDo đó Mai nhận hộp 20 chiếc, nên Mai có 20 chiếc.\n\nSố bút của Lan và Tùng là $99$ chiếc, nên số bút của Tùng là $99:3=33$ (chiếc) và số bút của Lan là $33.2=66$ (chiếc).\n\nCách chia thoả mãn: Tùng nhận hộp 18 chiếc và hộp 15 chiếc ($18+15=33$); Lan nhận hộp 31 chiếc, 19 chiếc và 16 chiếc ($31+19+16=66$). Hai bạn nhận $2+3=5$ hộp, đúng đề.\n\nVậy Lan nhận 66 chiếc bút, Tùng nhận 33 chiếc bút, Mai nhận 20 chiếc bút.",
+  "de_thi": "Đề cương ôn tập giữa kì I Toán 6 năm 2026–2027 — Trường THCS Giảng Võ 2, Hà Nội"
+ },
+ {
+  "ma_cau": "T106000000962",
+  "loai": "tu_luan",
+  "de": "Từ một tờ giấy ban đầu, bạn An đem cắt thành 6 mảnh hoặc 11 mảnh. Sau đó, An lại lấy một mảnh giấy bất kỳ thu được để tiếp tục cắt thành 6 mảnh hoặc 11 mảnh nhỏ hơn. Cứ làm như vậy, hỏi An có thể thu được đúng 2072 mảnh giấy không?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét xem **mỗi lần cắt làm số mảnh giấy tăng thêm bao nhiêu**; nếu lần nào cũng tăng thêm một bội của 5 thì tổng số mảnh có dạng cố định.\n\n**Bước 1.** Lấy một mảnh cắt thành 6 mảnh thì mảnh đó biến mất và thay bằng 6 mảnh, nên tổng số mảnh tăng thêm $6-1$ mảnh.\n\n**Bước 2.** Tương tự, cắt một mảnh thành 11 mảnh thì tổng số mảnh tăng thêm $11-1$ mảnh; so sánh hai số vừa tìm được để thấy điểm chung.\n\n**Bước 3.** Lúc đầu có đúng 1 tờ giấy, rồi mỗi lần cắt cộng thêm một bội của 5, nên suy ra dạng của số mảnh sau bất kì số lần cắt nào (xét số dư khi chia cho 5).\n\n**Bước 4.** So sánh dạng đó với số 2072: tìm số dư của 2072 khi chia cho 5 hoặc nhìn chữ số tận cùng rồi kết luận.\n\n**Chú ý:** trả lời \"không\" phải có lí do tổng quát cho mọi cách cắt, không chỉ thử vài cách.\n\n**Phần 2. Trình bày**\n\nMỗi lần cắt một mảnh thành 6 mảnh thì số mảnh giấy tăng thêm $6-1=5$ (mảnh).\n\nMỗi lần cắt một mảnh thành 11 mảnh thì số mảnh giấy tăng thêm $11-1=10$ (mảnh).\n\nLúc đầu có 1 tờ giấy, nên sau một số lần cắt bất kì, số mảnh giấy bằng 1 cộng với tổng các số mảnh đã tăng thêm, mỗi số hạng của tổng đó là 5 hoặc 10.\n\nVì $5\\vdots 5$ và $10\\vdots 5$ nên tổng các số mảnh đã tăng thêm chia hết cho 5 (tính chất chia hết của một tổng).\n\nDo đó số mảnh giấy luôn bằng một số chia hết cho 5 cộng thêm 1, tức là chia cho 5 dư 1, có chữ số tận cùng là 1 hoặc 6.\n\nMà $2072=5.414+2$ chia cho 5 dư 2 (chữ số tận cùng là 2).\n\nVậy An không thể thu được đúng 2072 mảnh giấy.",
+  "de_thi": "Đề cương ôn tập giữa kì I Toán 6 năm 2026–2027 — Trường THCS Giảng Võ 2, Hà Nội"
+ },
+ {
+  "ma_cau": "T106000000999",
+  "loai": "tu_luan",
+  "de": "Một người bán năm giỏ táo và lê. Mỗi giỏ chỉ đựng một loại quả táo hoặc lê, với số lượng trong năm giỏ như sau: 20 quả, 25 quả, 30 quả, 35 quả và 40 quả. Sau khi bán một giỏ lê trong năm giỏ, người ấy thấy số táo còn lại gấp 2 lần số lê còn lại.\na) Tổng số táo và lê ban đầu là 150 quả\nb) Số quả lê trong giỏ đã bán phải chia hết cho 3\nc) Người đó đã bán đi giỏ 30 quả lê và số quả còn lại là 120 quả\nd) Số quả táo ban đầu là 50 quả",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi bán, số táo gấp 2 lần số lê nên tổng số quả còn lại gấp 3 lần số lê còn lại, tức là chia hết cho 3.\n\n**Bước 1.** Cộng số quả của cả năm giỏ để kiểm tra mệnh đề a.\n\n**Bước 2.** Gọi tổng còn lại là hiệu của tổng ban đầu và giỏ đã bán, rồi dùng tính chất chia hết của một hiệu để biết giỏ đã bán phải có tính chất gì.\n\n**Bước 3.** Trong năm giỏ, tìm giỏ thoả mãn tính chất đó để xét mệnh đề b và c.\n\n**Bước 4.** Chia số quả còn lại thành phần táo và phần lê, rồi đối chiếu với các giỏ để tìm số táo ban đầu và xét mệnh đề d.\n\n**Thử lại:** số táo còn lại có đúng gấp 2 lần số lê còn lại hay không.\n\n**Phần 2. Trình bày**\n\na) Tổng số quả ban đầu là $20+25+30+35+40=150$ (quả). Vậy a) Đúng.\n\nGọi $m$ là số quả của giỏ lê đã bán. Số quả còn lại là $150-m$.\n\nSau khi bán, số táo gấp 2 lần số lê nên số quả còn lại gấp 3 lần số lê còn lại, do đó $150-m$ chia hết cho 3.\n\nVì $150\\vdots 3$ và $150-m\\vdots 3$ nên $m\\vdots 3$.\n\nTrong các số $20; 25; 30; 35; 40$ chỉ có $30$ chia hết cho 3 nên $m=30$.\n\nb) Số quả lê trong giỏ đã bán chia hết cho 3. Vậy b) Đúng.\n\nc) Giỏ lê đã bán có 30 quả, số quả còn lại là $150-30=120$ (quả). Vậy c) Đúng.\n\nd) Số lê còn lại là $120:3=40$ (quả), số táo còn lại là $120-40=80$ (quả).\n\nCác giỏ còn lại là $20; 25; 35; 40$. Giỏ lê còn lại phải có tổng 40 quả: một giỏ $40$ thì được, còn hai giỏ trở lên có tổng ít nhất là $20+25=45$ quả, lớn hơn 40.\n\nVậy giỏ 40 quả là giỏ lê, ba giỏ $20; 25; 35$ là giỏ táo và $20+25+35=80$ (quả).\n\nDo đó số táo ban đầu là 80 quả, không phải 50 quả. Vậy d) Sai.",
+  "de_thi": "Đề cương ôn tập giữa kì I Toán 6 năm 2026–2027 — Trường THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T106000000444",
+  "loai": "trac_nghiem",
+  "de": "Chữ số thích hợp ở dấu $*$ để số $\\overline{37*}$ chia hết cho cả 2 và 9 là:",
+  "lua_chon": [
+   "9",
+   "0",
+   "6",
+   "8"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét chia hết cho 2 **trước** để thu hẹp các chữ số có thể chọn, rồi mới dùng dấu hiệu chia hết cho 9.\n\n**Bước 1.** Dùng dấu hiệu chia hết cho 2: chữ số tận cùng $*$ phải là chữ số chẵn, nên chỉ còn năm khả năng.\n\n**Bước 2.** Dùng dấu hiệu chia hết cho 9: tổng các chữ số $3+7+*$ phải chia hết cho 9.\n\n**Bước 3.** Thử từng chữ số chẵn ở bước 1 vào tổng để chọn chữ số thoả mãn cả hai điều kiện cùng lúc.\n\n**Chú ý:** chữ số phải thoả cả hai điều kiện, chỉ thoả một điều kiện là chưa đủ (chữ số 0 chia hết cho 2 nhưng làm tổng các chữ số bằng 10).\n\nThử lại: $378:2=189$ và $378:9=42$ (đúng).\n\n**Phần 2. Trình bày**\n\nVì $\\overline{37*}$ chia hết cho 2 nên $*\\in\\{0;2;4;6;8\\}$.\n\nVì $\\overline{37*}$ chia hết cho 9 nên $(3+7+*)\\vdots 9$ hay $(10+*)\\vdots 9$.\n\nTrong các chữ số chẵn trên, chỉ có $*=8$ thoả mãn vì $10+8=18\\vdots 9$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T106000000153",
+  "loai": "trac_nghiem",
+  "de": "Chọn khẳng định đúng trong các khẳng định sau",
+  "lua_chon": [
+   "Hợp số là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó.",
+   "Số 3 là số nguyên tố nhỏ nhất.",
+   "Số nguyên tố là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó.",
+   "Mọi số nguyên tố đều là số lẻ."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đối chiếu từng khẳng định với **định nghĩa** số nguyên tố và hợp số.\n\n**Bước 1.** Nhớ định nghĩa: số nguyên tố có đúng hai ước, còn hợp số có nhiều hơn hai ước.\n\n**Bước 2.** Xét khẳng định A: đối chiếu mô tả \"chỉ có hai ước\" với định nghĩa hợp số ở bước 1.\n\n**Bước 3.** Xét khẳng định B và D bằng cách tìm số nguyên tố nhỏ hơn 3 và số nguyên tố chẵn, rồi xét khẳng định C.\n\n**Chú ý:** số 2 vừa là số nguyên tố nhỏ nhất vừa là số nguyên tố chẵn duy nhất.\n\n**Phần 2. Trình bày**\n\nKhẳng định A sai vì hợp số có nhiều hơn hai ước (chỉ có hai ước là định nghĩa của số nguyên tố).\n\nKhẳng định B sai vì số 2 là số nguyên tố và 2 nhỏ hơn 3.\n\nKhẳng định D sai vì số 2 là số nguyên tố nhưng là số chẵn.\n\nKhẳng định C đúng theo định nghĩa số nguyên tố.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T106000000043",
+  "loai": "trac_nghiem",
+  "de": "Trong các số sau số nào chia hết cho cả 2, 3, 5 và 9:",
+  "lua_chon": [
+   "1089",
+   "2430",
+   "1830",
+   "1035"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét dấu hiệu chia hết cho 2 và 5 trước vì nó chốt ngay chữ số tận cùng, rồi mới xét dấu hiệu chia hết cho 9.\n\n**Bước 1.** Số chia hết cho cả 2 và 5 thì có chữ số tận cùng là 0, nên loại các số không tận cùng bằng 0.\n\n**Bước 2.** Với các số còn lại, tính tổng các chữ số rồi xét xem tổng đó có chia hết cho 9 hay không.\n\n**Bước 3.** Số chia hết cho 9 thì cũng chia hết cho 3, nên chỉ cần số còn lại thoả mãn dấu hiệu chia hết cho 9.\n\n**Chú ý:** chia hết cho 3 chưa chắc chia hết cho 9, nên số có tổng chữ số chia hết cho 3 mà không chia hết cho 9 là bẫy.\n\n**Phần 2. Trình bày**\n\nCác số 1089 và 1035 có chữ số tận cùng là 9 và 5, không phải 0 nên không chia hết cho cả 2 và 5.\n\nCác số 2430 và 1830 có chữ số tận cùng là 0 nên chia hết cho cả 2 và 5.\n\nSố 2430 có tổng các chữ số là $2+4+3+0=9$, mà $9\\vdots9$ nên $2430\\vdots9$ và $2430\\vdots3$.\n\nSố 1830 có tổng các chữ số là $1+8+3+0=12$, mà $12\\not\\vdots9$ nên $1830\\not\\vdots9$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T106000000344",
+  "loai": "trac_nghiem",
+  "de": "Số nào sau đây chia hết cho cả 2; 5 và 9?",
+  "lua_chon": [
+   "1032",
+   "1260",
+   "210",
+   "503"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia hết cho cả 2 và 5 thì chữ số tận cùng phải là 0; rồi mới xét tổng các chữ số cho 9.\n\n**Bước 1.** Dùng dấu hiệu chia hết cho 2 và 5 để loại các số không tận cùng bằng 0.\n\n**Bước 2.** Với các số còn lại, tính tổng các chữ số của từng số.\n\n**Bước 3.** Chọn số có tổng các chữ số chia hết cho 9 theo dấu hiệu chia hết cho 9.\n\n**Chú ý:** số chia hết cho 2 và 5 chưa chắc chia hết cho 9, nên không dừng lại sau bước đầu.\n\n**Phần 2. Trình bày**\n\nCác số chia hết cho cả 2 và 5 phải có chữ số tận cùng bằng 0, nên chỉ còn 1260 và 210.\n\nTa có $1+2+6+0=9$ chia hết cho 9 nên $1260\\vdots 9$.\n\nTa có $2+1+0=3$ không chia hết cho 9 nên $210\\not\\vdots 9$.\n\nVậy số chia hết cho cả 2; 5 và 9 là 1260.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T106000000389",
+  "loai": "trac_nghiem",
+  "de": "Trong các số sau đây, số nào chia hết cho cả 3 và 5?",
+  "lua_chon": [
+   "2015",
+   "2020",
+   "2030",
+   "2025"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia hết cho 5 xét **chữ số tận cùng**, chia hết cho 3 xét **tổng các chữ số**.\n\n**Bước 1.** Xét dấu hiệu chia hết cho 5: số có chữ số tận cùng là 0 hoặc 5.\n\n**Bước 2.** Với các số thoả mãn bước 1, tính tổng các chữ số rồi xét dấu hiệu chia hết cho 3.\n\n**Bước 3.** Chọn số thoả mãn cả hai dấu hiệu.\n\n**Chú ý:** cả bốn số đều chia hết cho 5, nên phải xét dấu hiệu chia hết cho 3 mới phân biệt được.\n\n**Phần 2. Trình bày**\n\nCả bốn số $2015;2020;2030;2025$ đều có chữ số tận cùng là 0 hoặc 5 nên đều chia hết cho 5.\n\n$2+0+1+5=8$ không chia hết cho 3 nên $2015\\not\\vdots 3$.\n\n$2+0+2+0=4$ không chia hết cho 3 nên $2020\\not\\vdots 3$.\n\n$2+0+3+0=5$ không chia hết cho 3 nên $2030\\not\\vdots 3$.\n\n$2+0+2+5=9$ chia hết cho 3 nên $2025\\vdots 3$.\n\nChọn D."
+ }
+]

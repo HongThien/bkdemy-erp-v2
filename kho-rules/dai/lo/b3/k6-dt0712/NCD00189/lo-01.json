@@ -1,0 +1,618 @@
+[
+ {
+  "ma_cau": "T1060000001631",
+  "loai": "tu_luan",
+  "de": "Cho $P$ là tập hợp các số nguyên lớn hơn $-3$ và nhỏ hơn 3. Khi đó\na) $P=\\{-2;-1;0;1;2\\}$\nb) $P=\\{x\\in\\mathbb{Z}\\mid -3<x\\le 3\\}$\nc) Tập hợp $P$ có 6 phần tử\nd) Tổng các phần tử của tập hợp $P$ bằng 0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** liệt kê đúng tập $P$ trước rồi đối chiếu từng mệnh đề với tập đó.\n\n**Bước 1.** Đọc điều kiện của $P$: số nguyên lớn hơn $-3$ và nhỏ hơn 3, cả hai đầu đều không lấy.\n\n**Bước 2.** Liệt kê các số nguyên thoả điều kiện, nhớ có cả số 0 và số âm.\n\n**Bước 3.** Xét ý a) và b) bằng cách so danh sách với tập đã cho, chú ý dấu $<$ hay $\\le$ ở đầu phải.\n\n**Bước 4.** Xét ý c) bằng cách đếm phần tử, ý d) bằng cách cộng các số đối nhau.\n\n**Phần 2. Trình bày**\n\nCác số nguyên lớn hơn $-3$ và nhỏ hơn 3 là $-2;-1;0;1;2$ nên $P=\\{-2;-1;0;1;2\\}$.\n\na) Đúng.\n\nb) Sai, vì $x\\le 3$ lấy thêm số 3, còn $P$ không có số 3.\n\nc) Sai, vì $P$ có 5 phần tử.\n\nd) Đúng, vì $(-2)+(-1)+0+1+2=[(-2)+2]+[(-1)+1]+0=0$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Hát Môn, xã Hát Môn, Hà Nội (đề chính thức)"
+ },
+ {
+  "ma_cau": "T1060000001814",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $(x+1)+(x+3)+(x+5)+\\dots+(x+99)=0$",
+  "dap_an": "-50",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gom tất cả các $x$ lại và tính tổng các số lẻ từ 1 đến 99 bằng cách ghép cặp.\n\n**Bước 1.** Đếm số hạng của dãy: các số 1; 3; 5; …; 99 có $(99-1):2+1=50$ số hạng, nên có 50 số $x$.\n\n**Bước 2.** Tính tổng các số lẻ $1+3+\\dots+99$ bằng cách ghép cặp đầu với cuối, mỗi cặp có cùng tổng.\n\n**Bước 3.** Đưa đẳng thức về dạng $50x+$ (tổng vừa tính) $=0$, coi $50x$ là số hạng chưa biết của tổng.\n\n**Bước 4.** Tìm số hạng chưa biết $50x$ rồi tìm thừa số chưa biết $x$ bằng phép chia số nguyên.\n\n**Phần 2. Trình bày**\n\nVế trái có 50 số hạng, trong đó có 50 số $x$.\n\n$1+3+5+\\dots+99=(1+99)+(3+97)+\\dots+(49+51)=100.25=2500$\n\n$(x+1)+(x+3)+\\dots+(x+99)=(x+x+\\dots+x)+(1+3+\\dots+99)=50x+2500$\n\n$50x+2500=0$\n\n$50x=0-2500$\n\n$50x=-2500$\n\n$x=-2500:50$\n\n$x=-50$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000001950",
+  "loai": "tu_luan",
+  "de": "a) Tìm số đối của các số sau: $25$; $-7$; $-(-3)$; $0$; $-2-5$\nb) Sắp xếp theo thứ tự tăng dần của số nguyên sau: $3$; $-3$; $7$; $0$; $-5$; $-2018$\nc) Sắp xếp theo thứ tự giảm dần của số nguyên sau: $-13$; $0$; $21$; $-(-37)$; $-40+56$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết mỗi số về dạng gọn nhất trước; số đối đổi dấu, còn so sánh thì số âm luôn nhỏ hơn số dương.\n\n**Bước 1.** Rút gọn các số còn dạng biểu thức như $-(-3)$, $-2-5$, $-(-37)$, $-40+56$ thành một số nguyên.\n\n**Bước 2.** Ý a): số đối của $a$ là $-a$, riêng số đối của 0 là 0.\n\n**Bước 3.** Ý b), c): so sánh các số nguyên (số âm nhỏ hơn 0, nhỏ hơn số dương; hai số âm thì số nào có phần số tự nhiên lớn hơn lại nhỏ hơn) rồi xếp thứ tự.\n\n**Chú ý:** $-2018$ là số âm có phần số tự nhiên rất lớn nên nhỏ nhất trong ý b).\n\n**Phần 2. Trình bày**\n\na) Số đối của $25$ là $-25$.\n\nSố đối của $-7$ là $7$.\n\nTa có $-(-3)=3$ nên số đối của $-(-3)$ là $-3$.\n\nSố đối của $0$ là $0$.\n\nTa có $-2-5=-7$ nên số đối của $-2-5$ là $7$.\n\nb) Các số theo thứ tự tăng dần là: $-2018$; $-5$; $-3$; $0$; $3$; $7$.\n\nc) Ta có $-(-37)=37$; $-40+56=16$.\n\nCác số theo thứ tự giảm dần là: $37$; $21$; $16$; $0$; $-13$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thọ Lộc, xã Phúc Thọ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002016",
+  "loai": "tu_luan",
+  "de": "Điền dấu $>$, $<$, $=$ thích hợp vào ô trống:\na. $(-2)+(-3)\\ \\square\\ -4$\nb. $-10\\ \\square\\ (-3)+8$\nc. $18-(-13)\\ \\square\\ 5$\nd. $(-13)-3\\ \\square\\ -16$\ne. $(-8)-(-11)\\ \\square\\ (-8)+(-11)$\nf. $43-75\\ \\square\\ -33$\ng. $(-76).(-2)\\ \\square\\ 2.76$\nh. $-144\\ \\square\\ 12.(-12).11$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính giá trị mỗi vế thành một số nguyên rồi so sánh hai số.\n\n**Bước 1.** Tính vế có phép tính bằng quy tắc cộng, trừ, nhân số nguyên.\n\n**Bước 2.** So sánh hai số nguyên: số dương lớn hơn số âm, hai số âm thì số có phần số bỏ dấu nhỏ hơn là số lớn hơn.\n\n**Bước 3.** Điền dấu thích hợp vào từng ô rồi rà soát lại từng ý.\n\n**Phần 2. Trình bày**\n\na. $(-2)+(-3)=-5$; $-5<-4$ nên điền dấu $<$.\n\nb. $(-3)+8=5$; $-10<5$ nên điền dấu $<$.\n\nc. $18-(-13)=18+13=31$; $31>5$ nên điền dấu $>$.\n\nd. $(-13)-3=-16$ nên điền dấu $=$.\n\ne. $(-8)-(-11)=-8+11=3$; $(-8)+(-11)=-19$; $3>-19$ nên điền dấu $>$.\n\nf. $43-75=-32$; $-32>-33$ nên điền dấu $>$.\n\ng. $(-76).(-2)=152$; $2.76=152$ nên điền dấu $=$.\n\nh. $12.(-12).11=-1584$; $-144>-1584$ nên điền dấu $>$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002017",
+  "loai": "tu_luan",
+  "de": "Hãy ghép mỗi ý của cột bên trái với một ý của cột bên phải sao cho được một khẳng định đúng:\n1. Trong tập hợp số tự nhiên, phép toán $a-b$ thực hiện được với\n2. Trong tập hợp số nguyên, phép toán $a-b$ thực hiện được với\n3. $a+c=b+c$\n4. $a+c=b$\n5. $a-c=b$\n6. Nếu $a.b>0$ thì\n7. Nếu $a.b<0$ thì\n8. Nếu $a.b=0$ thì\n9. Số đối của $a$\n10. Số chia hết cho cả $6$ và $8$\nA. $a$ và $b$ là hai số khác dấu\nB. $a=b$\nC. mọi $a,b$\nD. mọi $a,b$ trong đó $b\\ne 0$\nE. $c=a-b$\nF. điều kiện $a\\ge b$\nG. $c=a+b$\nH. $c=b-a$\nI. chia hết cho $24$\nJ. là khoảng cách từ $a$ tới $0$.\nK. là $-a$\nL. điều kiện $a>b$\nM. $a$ và $b$ là hai số cùng dấu\nN. $a=0$ hoặc $b=0$\nO. $a=0$ và $b=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép từng ý bằng cách nhớ lại quy tắc về phép trừ, số đối, dấu của tích và chia hết.\n\n**Bước 1.** Ghép các ý về phép trừ trong $\\mathbb{N}$ và $\\mathbb{Z}$ bằng cách nhớ khi nào hiệu là số tự nhiên.\n\n**Bước 2.** Ghép các ý đẳng thức bằng cách chuyển về dạng tìm thành phần chưa biết của phép cộng, phép trừ.\n\n**Bước 3.** Ghép các ý về dấu của tích hai số: tích dương, tích âm, tích bằng $0$.\n\n**Bước 4.** Ghép ý về số đối và số chia hết cho cả hai số bằng cách dùng $\\text{BCNN}(6,8)$.\n\n**Phần 2. Trình bày**\n\n1 – F: trong $\\mathbb{N}$, hiệu $a-b$ chỉ thực hiện được khi $a\\ge b$.\n\n2 – C: trong $\\mathbb{Z}$, hiệu $a-b$ thực hiện được với mọi $a,b$.\n\n3 – B: từ $a+c=b+c$ suy ra $a=b$.\n\n4 – H: từ $a+c=b$ suy ra $c=b-a$.\n\n5 – E: từ $a-c=b$ suy ra $c=a-b$.\n\n6 – M: tích hai số dương hoặc hai số âm đều dương, nên $a$, $b$ cùng dấu.\n\n7 – A: tích âm thì hai số khác dấu.\n\n8 – N: tích bằng $0$ thì có một thừa số bằng $0$.\n\n9 – K: số đối của $a$ là $-a$.\n\n10 – I: $\\text{BCNN}(6,8)=24$ nên số chia hết cho cả $6$ và $8$ là số chia hết cho $24$.\n\nĐáp án: 1-F, 2-C, 3-B, 4-H, 5-E, 6-M, 7-A, 8-N, 9-K, 10-I.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002018",
+  "loai": "tu_luan",
+  "de": "Các khẳng định sau đúng hay sai?\n1. Tập hợp các số nguyên được kí hiệu là $\\mathbb{Z}$.\n2. Các số tự nhiên còn được gọi là số nguyên dương.\n3. Tập hợp các số nguyên không âm bao gồm các số nguyên lớn hơn $0$.\n4. Tổng các số nguyên $x$ thỏa mãn $-6\\le x<4$ là $-9$.\n5. Số nguyên âm nhỏ hơn số tự nhiên.\n6. Nếu tổng $2$ số nguyên bằng $0$ thì cả hai số đó đều bằng $0$.\n7. Hình bình hành có $2$ trục đối xứng.\n8. Đoạn thẳng $AB$, tam giác đều $ABC$, hình tròn tâm $O$ đều có tâm đối xứng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đối chiếu từng mệnh đề với khái niệm số nguyên, quy tắc cộng và tính đối xứng, tìm một ví dụ phản bác nếu mệnh đề sai.\n\n**Bước 1.** Với mệnh đề 1 đến 3 và 5, nhớ lại tập $\\mathbb{Z}$, tập $\\mathbb{N}$, số nguyên dương và số nguyên không âm.\n\n**Bước 2.** Với mệnh đề 4, liệt kê các số nguyên $x$ thỏa mãn điều kiện rồi tính tổng.\n\n**Bước 3.** Với mệnh đề 6, thử một cặp số đối nhau khác $0$ để xem có phản bác được không.\n\n**Bước 4.** Với mệnh đề 7 và 8, nhớ lại hình bình hành có trục đối xứng không, tam giác đều có tâm đối xứng không.\n\n**Phần 2. Trình bày**\n\n1. Đúng.\n\n2. Sai, vì số $0$ là số tự nhiên nhưng không là số nguyên dương.\n\n3. Sai, vì số nguyên không âm còn có số $0$.\n\n4. Các số nguyên $x$ là $-6;-5;-4;-3;-2;-1;0;1;2;3$.\n\nTổng: $(-6)+(-5)+(-4)+[(-3)+3]+[(-2)+2]+[(-1)+1]+0=-15$, khác $-9$ nên mệnh đề Sai.\n\n5. Đúng, vì mọi số nguyên âm đều nhỏ hơn $0$ và nhỏ hơn mọi số tự nhiên.\n\n6. Sai, ví dụ $3+(-3)=0$ nhưng hai số đó khác $0$.\n\n7. Sai, hình bình hành (không là hình thoi, hình chữ nhật) không có trục đối xứng.\n\n8. Sai, vì tam giác đều không có tâm đối xứng.\n\nĐáp án: 1 Đúng, 2 Sai, 3 Sai, 4 Sai, 5 Đúng, 6 Sai, 7 Sai, 8 Sai.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002059",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất của biểu thức: $A=-(3x-1)^2+2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương luôn không âm nên $-(3x-1)^2$ luôn không dương, từ đó $A$ có cận trên.\n\n**Bước 1.** Nhận ra phần thay đổi của $A$ là $-(3x-1)^2$ và số $2$ không đổi.\n\n**Bước 2.** Dùng bình phương không âm để đánh giá $A$ từ trên.\n\n**Bước 3.** Tìm $x$ để dấu bằng xảy ra, rồi kiểm tra $x$ đó có thuộc tập số của đề không.\n\n**Phần 2. Trình bày**\n\nVì $(3x-1)^2\\ge 0$ với mọi $x$ nên $-(3x-1)^2\\le 0$.\n\nSuy ra $A=-(3x-1)^2+2\\le 2$.\n\nDấu \"=\" xảy ra khi $3x-1=0$, tức là $x=\\dfrac{1}{3}$.\n\nVậy giá trị lớn nhất của $A$ là $2$ khi $x=\\dfrac{1}{3}$.\n\nNếu $x$ chỉ lấy giá trị nguyên thì $3x-1\\ne 0$; giá trị nhỏ nhất của $(3x-1)^2$ là $1$ khi $x=0$, khi đó $A$ lớn nhất bằng $-1+2=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002151",
+  "loai": "tu_luan",
+  "de": "Cho 12 quả bóng có ghi số và chia thành 4 rổ như hình vẽ (Rổ 1: $-3;19;-2$ · Rổ 2: $9;6;-4$ · Rổ 3: $-5;25;-7$ · Rổ 4: $-6;-2;22$). Hãy đổi chỗ các quả bóng từ rổ này sang rổ khác sao cho tổng các số ghi trên bóng ở các rổ bằng nhau. Em hãy giải thích cách làm.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính tổng từng rổ và tổng chung, suy ra tổng mỗi rổ cần đạt, rồi tìm các cặp bóng đổi chỗ để rổ thừa giảm, rổ thiếu tăng.\n\n**Bước 1.** Tính tổng các số trong từng rổ bằng quy tắc cộng số nguyên.\n\n**Bước 2.** Cộng bốn tổng rồi chia cho 4 để biết tổng mỗi rổ cần đạt, từ đó biết rổ nào thừa, rổ nào thiếu và thiếu bao nhiêu.\n\n**Bước 3.** Chọn từng cặp bóng ở hai rổ có hiệu hai số ghi trên bóng đúng bằng lượng cần chỉnh, đổi chỗ rồi kiểm tra lại tổng.\n\n**Phần 2. Trình bày**\n\nTổng các số ở từng rổ: Rổ 1: $(-3)+19+(-2)=14$; Rổ 2: $9+6+(-4)=11$; Rổ 3: $(-5)+25+(-7)=13$; Rổ 4: $(-6)+(-2)+22=14$.\n\nTổng tất cả các quả bóng là: $14+11+13+14=52$.\n\nĐể 4 rổ có tổng bằng nhau thì mỗi rổ phải có tổng là: $52:4=13$.\n\nVậy Rổ 1 cần giảm 1, Rổ 2 cần tăng 2, Rổ 3 giữ nguyên, Rổ 4 cần giảm 1.\n\nĐổi chỗ lần 1: đổi quả bóng $-3$ ở Rổ 1 với quả bóng $-4$ ở Rổ 2.\n\nRổ 1 có $19;-4;-2$, tổng $=13$. Rổ 2 có $9;6;-3$, tổng $=12$.\n\nĐổi chỗ lần 2: đổi quả bóng $-2$ ở Rổ 4 với quả bóng $-3$ ở Rổ 2.\n\nRổ 4 có $-6;-3;22$, tổng $=13$. Rổ 2 có $9;6;-2$, tổng $=13$.\n\nRổ 3 giữ nguyên có tổng $(-5)+25+(-7)=13$.\n\nVậy sau hai lần đổi chỗ, tổng các số ở cả 4 rổ đều bằng 13.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002168",
+  "loai": "tu_luan",
+  "de": "Cho các số nguyên sau: $-7;5;-3;4;-1;2$\na) Biểu diễn các số nguyên trên trục số\nb) Sắp xếp các số nguyên sau theo thứ tự tăng dần:",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trên trục nằm ngang, số nguyên âm nằm bên trái điểm 0, số nguyên dương nằm bên phải; số nằm bên trái thì nhỏ hơn số nằm bên phải.\n\n**Bước 1.** Vẽ trục số nằm ngang, chọn điểm gốc 0 và đơn vị dài, đánh dấu các số nguyên liên tiếp.\n\n**Bước 2.** Đặt mỗi số đã cho vào đúng vị trí: số âm ở bên trái 0, số dương ở bên phải 0.\n\n**Bước 3.** Đọc các điểm trên trục từ trái sang phải để được thứ tự từ nhỏ đến lớn.\n\n**Phần 2. Trình bày**\n\na) Vẽ trục số nằm ngang có điểm gốc 0 và chiều dương từ trái sang phải. Các điểm biểu diễn $-7;-3;-1$ nằm bên trái điểm 0, lần lượt cách điểm 0 là 7, 3, 1 đơn vị. Các điểm biểu diễn $2;4;5$ nằm bên phải điểm 0, lần lượt cách điểm 0 là 2, 4, 5 đơn vị.\n\nb) Đọc các điểm trên trục số từ trái sang phải ta có thứ tự tăng dần: $-7<-3<-1<2<4<5$.\n\nVậy các số xếp theo thứ tự tăng dần là $-7;-3;-1;2;4;5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002184",
+  "loai": "tu_luan",
+  "de": "Cho các số nguyên sau: $-6;5;-2;3;-1;0;2;7$\na) Sắp xếp các số nguyên sau theo thứ tự giảm dần.\nb) Viết tập hợp $B$ gồm các phần tử là các số nguyên âm trong dãy số trên.\nc) Viết tập hợp $C$ gồm các phần tử là số đối của các phần tử thuộc tập hợp $B$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sắp xếp bằng cách so sánh số âm, số 0, số dương; tập $C$ gồm các số đối của từng phần tử của $B$.\n\n**Bước 1.** Tách dãy số thành nhóm số âm, số 0 và nhóm số dương rồi sắp xếp từng nhóm theo thứ tự giảm dần.\n\n**Bước 2.** Chọn ra các số nguyên âm trong dãy để viết tập hợp $B$.\n\n**Bước 3.** Tìm số đối của từng phần tử của $B$ để viết tập hợp $C$.\n\n**Phần 2. Trình bày**\n\na) Theo thứ tự giảm dần: $7>5>3>2>0>-1>-2>-6$.\n\nb) Các số nguyên âm trong dãy là $-6;-2;-1$ nên $B=\\{-6;-2;-1\\}$.\n\nc) Số đối của $-6$ là 6, của $-2$ là 2, của $-1$ là 1 nên $C=\\{6;2;1\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002228",
+  "loai": "trac_nghiem",
+  "de": "Có bao nhiêu số nguyên $x$ thỏa mãn $(x-7)(x+5)<0$?",
+  "lua_chon": [
+   "$4$.",
+   "$5$.",
+   "$6$.",
+   "$11$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tích của hai số nguyên là số âm khi hai thừa số khác dấu, mà $x-7<x+5$ nên thừa số nhỏ hơn phải âm.\n\n**Bước 1.** Nhận ra tích âm khi hai thừa số trái dấu.\n\n**Bước 2.** So sánh hai thừa số để biết thừa số nào âm, thừa số nào dương.\n\n**Bước 3.** Giải hai bất đẳng thức đơn giản, liệt kê các số nguyên rồi đếm.\n\n**Phần 2. Trình bày**\n\nVì $(x-7)(x+5)<0$ nên hai thừa số trái dấu. Mà $x-7<x+5$ nên $x-7<0$ và $x+5>0$.\n\nSuy ra $x<7$ và $x>-5$, tức $-5<x<7$.\n\n$x\\in\\{-4;-3;-2;-1;0;1;2;3;4;5;6\\}$ có $11$ số.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002333",
+  "loai": "tu_luan",
+  "de": "Cho 31 số nguyên trong đó tổng của 5 số bất kỳ là một số dương. Chứng minh rằng tổng của 31 số đó là số dương.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sắp xếp các số từ bé đến lớn, chỉ ra từ số thứ năm trở đi đều là số dương.\n\n**Bước 1.** Sắp xếp 31 số nguyên theo thứ tự tăng dần.\n\n**Bước 2.** Dùng giả thiết cho năm số bé nhất để chỉ ra số thứ năm là số dương.\n\n**Bước 3.** Suy ra các số đứng sau số thứ năm đều dương, rồi tách tổng thành hai phần.\n\n**Chú ý:** giả thiết đúng với 5 số bất kỳ nên áp dụng được cho năm số bé nhất.\n\n**Phần 2. Trình bày**\n\nSắp xếp 31 số theo thứ tự tăng dần: $a_1\\le a_2\\le\\dots\\le a_{31}$.\n\nTổng của 5 số bất kỳ là số dương nên $a_1+a_2+a_3+a_4+a_5>0$.\n\nNếu $a_5\\le 0$ thì $a_1,a_2,a_3,a_4$ cũng không dương, khi đó $a_1+a_2+a_3+a_4+a_5\\le 0$, mâu thuẫn. Do đó $a_5>0$.\n\nSuy ra $a_6;a_7;\\dots;a_{31}$ đều không bé hơn $a_5$ nên đều là số dương.\n\nTổng 31 số là $(a_1+a_2+a_3+a_4+a_5)+(a_6+a_7+\\dots+a_{31})$.\n\nPhần trong ngoặc đầu dương, phần thứ hai là tổng các số dương nên cũng dương.\n\nVậy tổng của 31 số đó là số dương.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002694",
+  "loai": "trac_nghiem",
+  "de": "Trong các phát biểu sau đây phát biểu nào đúng?",
+  "lua_chon": [
+   "Tổng của hai số nguyên cùng dấu là một số nguyên âm.",
+   "Tổng của hai số nguyên âm là một số nguyên âm.",
+   "Tổng của hai số nguyên cùng dấu là một số nguyên dương.",
+   "Tổng của hai số nguyên dương là một số nguyên âm."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng hai số nguyên cùng dấu thì giữ nguyên dấu chung và cộng hai phần số.\n\n**Bước 1.** Nhớ quy tắc: tổng hai số nguyên cùng dấu mang dấu chung của hai số.\n\n**Bước 2.** Lấy ví dụ cụ thể cho từng phát biểu để thử đúng sai.\n\n**Bước 3.** Chọn phát biểu không có ví dụ nào làm nó sai.\n\n**Chú ý:** hai số cùng dấu có thể cùng dương hoặc cùng âm nên phát biểu A và C không đúng cho mọi trường hợp.\n\n**Phần 2. Trình bày**\n\nHai số nguyên cùng dấu có thể cùng dương hoặc cùng âm.\n\nPhát biểu A sai vì $2+3=5$ là số nguyên dương.\n\nPhát biểu C sai vì $(-2)+(-3)=-5$ là số nguyên âm.\n\nPhát biểu D sai vì $2+3=5$ là số nguyên dương.\n\nPhát biểu B đúng vì tổng của hai số nguyên âm là số nguyên âm.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002744",
+  "loai": "tu_luan",
+  "de": "Điền số nguyên vào ô trống sao cho bốn số liền nhau trong bảng có tổng bằng $2$. (Bảng gồm $13$ ô, các ô đầu lần lượt là $5$; $-1$; (ô trống); $-4$; các ô còn lại để trống.)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai nhóm bốn số liền nhau chỉ khác nhau ở hai đầu, mà tổng đều bằng $2$, nên hai số cách nhau $4$ ô phải bằng nhau.\n\n**Bước 1.** Dùng bốn ô đầu để tìm số ở ô trống thứ ba.\n\n**Bước 2.** So sánh hai nhóm bốn số liền nhau chồng lên nhau để suy ra ô thứ năm bằng ô thứ nhất.\n\n**Bước 3.** Lặp lại cách đó để điền cả dãy $13$ ô, rồi kiểm tra tổng bốn số liền nhau.\n\n**Chú ý:** các số cách nhau $4$ ô thì bằng nhau nên dãy lặp lại theo chu kì $4$.\n\n**Phần 2. Trình bày**\n\nGọi số ở ô thứ ba là $a$. Bốn ô đầu có tổng bằng $2$ nên $5+(-1)+a+(-4)=2$.\n\n$a+0=2$ nên $a=2$.\n\nGọi $a_1;a_2;\\dots;a_{13}$ là các số ở $13$ ô.\n\nVì $a_1+a_2+a_3+a_4=2$ và $a_2+a_3+a_4+a_5=2$ nên $a_5=a_1=5$.\n\nTương tự $a_6=a_2=-1$; $a_7=a_3=2$; $a_8=a_4=-4$; $a_9=a_5=5$; $a_{10}=-1$; $a_{11}=2$; $a_{12}=-4$; $a_{13}=5$.\n\nVậy các ô điền là: $5;-1;2;-4;5;-1;2;-4;5;-1;2;-4;5$.\n\nThử lại: $5+(-1)+2+(-4)=2$ và mọi nhóm bốn ô liền nhau đều có tổng bằng $2$.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002784",
+  "loai": "trac_nghiem",
+  "de": "Cho $a$ là số nguyên âm, khẳng định nào sau đây là sai?",
+  "lua_chon": [
+   "$-a>0$",
+   "$-a<0$",
+   "$a^2>0$",
+   "$a^3<0$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thử bằng một số nguyên âm cụ thể để xét dấu từng biểu thức.\n\n**Bước 1.** Chọn một số nguyên âm làm ví dụ, chẳng hạn $a=-2$.\n\n**Bước 2.** Tính $-a$, $a^2$, $a^3$ và xác định dấu của mỗi số.\n\n**Bước 3.** Chọn khẳng định không khớp với dấu vừa tìm.\n\n**Phần 2. Trình bày**\n\nVới $a=-2$: $-a=2>0$ nên A đúng, B sai.\n\n$a^2=(-2).(-2)=4>0$ nên C đúng.\n\n$a^3=(-2).(-2).(-2)=-8<0$ nên D đúng.\n\nKhẳng định sai là B.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002803",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ sao cho: $x\\vdots 15$; $x\\vdots 20$ và $50<x<70$",
+  "dap_an": "60",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x$ là bội chung của $15$ và $20$, rồi lọc theo khoảng cho trước.\n\n**Bước 1.** Hiểu hai điều kiện chia hết là $x$ thuộc bội chung của $15$ và $20$.\n\n**Bước 2.** Phân tích $15$ và $20$ ra thừa số nguyên tố để tìm BCNN, rồi lấy các bội của BCNN.\n\n**Bước 3.** Lọc các bội nằm trong khoảng $50<x<70$.\n\n**Phần 2. Trình bày**\n\n$15=3.5;\\ 20=2^2.5$\n\n$\\text{BCNN}(15;20)=2^2.3.5=60$\n\n$\\text{BC}(15;20)=\\text{B}(60)=\\{0;60;120;\\dots\\}$\n\nVì $50<x<70$ nên $x=60$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002804",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ sao cho: $30\\vdots x$; $45\\vdots x$ và $x>10$",
+  "dap_an": "15",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x$ là ước chung của $30$ và $45$, rồi lọc điều kiện $x>10$.\n\n**Bước 1.** Hiểu $30\\vdots x$ và $45\\vdots x$ là $x$ thuộc ước chung của $30$ và $45$.\n\n**Bước 2.** Tìm ƯCLN rồi lấy các ước của ƯCLN, vì ước chung chính là ước của ƯCLN.\n\n**Bước 3.** Lọc các ước lớn hơn $10$.\n\n**Phần 2. Trình bày**\n\n$30=2.3.5;\\ 45=3^2.5$\n\n$\\text{ƯCLN}(30;45)=3.5=15$\n\n$\\text{ƯC}(30;45)=\\text{Ư}(15)=\\{1;3;5;15\\}$\n\nVì $x>10$ nên $x=15$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002817",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $n$ sao cho: $(n^2+3n+1)\\vdots(n+1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $n^2+3n+1$ thành các tích có thừa số $n+1$ rồi trừ đi một số, đưa bài toán về tìm ước.\n\n**Bước 1.** Tách $n^2+3n=n.n+n+2n$ để ghép được $n.(n+1)$ và $2.(n+1)$ (tính chất phân phối), phần còn lại là $-1$.\n\n**Bước 2.** Suy ra $1$ phải chia hết cho $n+1$ nên $n+1$ là ước của $1$.\n\n**Bước 3.** Tìm $n$ từ ước của $1$ rồi thử lại.\n\n**Phần 2. Trình bày**\n\n$n^2+3n+1=n.(n+1)+2.(n+1)-1$\n\nVì $n.(n+1)\\vdots(n+1)$ và $2.(n+1)\\vdots(n+1)$ nên $(n^2+3n+1)\\vdots(n+1)$ khi $1\\vdots(n+1)$.\n\nSuy ra $n+1\\in\\text{Ư}(1)=\\{1\\}$ (vì $n+1\\ge 1$) nên $n=0$.\n\nThử lại: $n=0$ thì $1\\vdots 1$.\n\nVậy $n=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002916",
+  "loai": "tu_luan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ biết: $40\\vdots x$, $24\\vdots x$, $36\\vdots x$ và $1<x\\le 20$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x$ là ước chung của ba số; tìm ƯCLN rồi liệt kê các ước và lọc theo $1<x\\le 20$.\n\n**Bước 1.** Đọc điều kiện chia hết để biết $x$ là ước chung của 40, 24 và 36.\n\n**Bước 2.** Phân tích ba số ra thừa số nguyên tố để tìm ƯCLN rồi liệt kê ước chung.\n\n**Bước 3.** Chọn các ước chung thoả $1<x\\le 20$ và viết kết quả thành tập hợp.\n\n**Phần 2. Trình bày**\n\nVì $40\\vdots x$, $24\\vdots x$, $36\\vdots x$ nên $x\\in\\text{ƯC}(40;24;36)$.\n\n$40=2^3.5$; $24=2^3.3$; $36=2^2.3^2$\n\n$\\text{ƯCLN}(40;24;36)=2^2=4$\n\n$\\text{ƯC}(40;24;36)=\\text{Ư}(4)=\\{1;2;4\\}$\n\nVì $1<x\\le 20$ nên $x\\in\\{2;4\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002917",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x\\in\\mathbb{Z}$ biết: $x\\vdots 28$, $x\\vdots 56$, $x\\vdots 70$ và $500<x<600$",
+  "dap_an": "560",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x$ chia hết cho cả ba số nên $x$ là bội chung; tìm BCNN rồi liệt kê bội trong khoảng đề cho.\n\n**Bước 1.** Đọc điều kiện chia hết để biết $x$ là bội chung của 28, 56, 70.\n\n**Bước 2.** Phân tích ba số ra thừa số nguyên tố để tìm BCNN, các bội chung là bội của BCNN.\n\n**Bước 3.** Liệt kê các bội đó rồi chọn số nằm trong khoảng $500<x<600$.\n\n**Phần 2. Trình bày**\n\nVì $x\\vdots 28$, $x\\vdots 56$, $x\\vdots 70$ nên $x\\in\\text{BC}(28;56;70)$.\n\n$28=2^2.7$; $56=2^3.7$; $70=2.5.7$\n\n$\\text{BCNN}(28;56;70)=2^3.5.7=280$\n\n$\\text{BC}(28;56;70)=\\text{B}(280)=\\{0;280;560;840;\\dots\\}$\n\nVì $500<x<600$ nên $x=560$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005325",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí (nếu có thể): $42.(16-35)-35.(16-42)$",
+  "dap_an": "112",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai ngoặc đều tính được ngay nên tính trong ngoặc trước rồi nhân, trừ số nguyên.\n\n**Bước 1.** Tính các hiệu trong hai ngoặc, hiệu nào số trừ lớn hơn thì cho số âm.\n\n**Bước 2.** Nhân các số nguyên, tích của hai số khác dấu là số âm, tích của hai số cùng dấu là số dương.\n\n**Bước 3.** Trừ hai tích vừa tìm bằng cách cộng với số đối của số trừ.\n\n**Chú ý:** trừ đi một số âm thì cộng với số đối của nó, ví dụ $a-(-b)=a+b$.\n\n**Phần 2. Trình bày**\n\n$42.(16-35)-35.(16-42)$\n\n$=42.(-19)-35.(-26)$\n\n$=-798-(-910)$\n\n$=-798+910$\n\n$=112$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005339",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau (Tính nhanh nếu có thể): $210:[16+3.(6+3.2^2)]+(-2027)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính từ ngoặc tròn ra ngoặc vuông, làm luỹ thừa, nhân rồi cộng, chia xong mới cộng với số âm.\n\n**Bước 1.** Trong ngoặc tròn tính luỹ thừa $2^2$, nhân với $3$ rồi cộng với $6$.\n\n**Bước 2.** Trong ngoặc vuông nhân $3$ với kết quả ngoặc tròn rồi cộng với $16$.\n\n**Bước 3.** Chia $210$ cho kết quả ngoặc vuông.\n\n**Bước 4.** Cộng thương với số $-2027$ theo quy tắc cộng hai số khác dấu.\n\n**Chú ý:** số hạng cuối $(-2027)$ là số âm nên phải dùng quy tắc cộng hai số khác dấu.\n\n**Phần 2. Trình bày**\n\n$210:[16+3.(6+3.2^2)]+(-2027)$\n\n$=210:[16+3.(6+3.4)]+(-2027)$\n\n$=210:[16+3.(6+12)]+(-2027)$\n\n$=210:[16+3.18]+(-2027)$\n\n$=210:[16+54]+(-2027)$\n\n$=210:70+(-2027)$\n\n$=3+(-2027)$\n\n$=-2024$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005349",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-1)+(-3)+\\dots+(-199)+(-201)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dãy cách đều có số số hạng lẻ nên ghép số đầu với số cuối, các cặp cùng tổng và còn một số ở giữa.\n\n**Bước 1.** Bỏ dấu rồi đếm số số hạng của dãy cách đều, nhận ra số số hạng là số lẻ.\n\n**Bước 2.** Ghép số đầu với số cuối, số thứ hai với số thứ hai từ cuối, các cặp có tổng bằng nhau.\n\n**Bước 3.** Tìm số hạng đứng giữa không có cặp rồi cộng riêng vào kết quả.\n\n**Chú ý:** phải đếm đúng số cặp và nhớ cộng thêm số hạng ở giữa.\n\n**Phần 2. Trình bày**\n\nBỏ dấu, các số hạng là $1; 3; 5; \\dots; 201$ cách đều nhau $2$ đơn vị nên có $(201-1):2+1=101$ số hạng.\n\nGhép được $50$ cặp và còn số hạng ở giữa là $-101$.\n\n$(-1)+(-3)+\\dots+(-199)+(-201)$\n\n$=[(-1)+(-201)]+[(-3)+(-199)]+\\dots+[(-99)+(-103)]+(-101)$\n\n$=50.(-202)+(-101)$\n\n$=-10100+(-101)$\n\n$=-10201$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005350",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-2)+(-4)+(-6)+\\dots+(-98)+(-100)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép số đầu với số cuối của dãy cách đều, mỗi cặp có cùng tổng nên nhân số cặp với tổng một cặp.\n\n**Bước 1.** Bỏ dấu rồi đếm số số hạng của dãy cách đều.\n\n**Bước 2.** Số số hạng chẵn nên ghép số đầu với số cuối, số thứ hai với số thứ hai từ cuối.\n\n**Bước 3.** Tính tổng một cặp rồi nhân với số cặp để ra kết quả.\n\n**Phần 2. Trình bày**\n\nBỏ dấu, các số hạng là $2; 4; 6; \\dots; 100$ cách đều nhau $2$ đơn vị nên có $(100-2):2+1=50$ số hạng, ghép được $25$ cặp.\n\n$(-2)+(-4)+(-6)+\\dots+(-98)+(-100)$\n\n$=[(-2)+(-100)]+[(-4)+(-98)]+\\dots+[(-50)+(-52)]$\n\n$=25.(-102)$\n\n$=-2550$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005351",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-5-10-15-\\dots-195-200$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép số đầu với số cuối của dãy cách đều, mỗi cặp có tổng bằng nhau rồi nhân với số cặp.\n\n**Bước 1.** Bỏ dấu và đếm số số hạng theo khoảng cách giữa hai số liên tiếp.\n\n**Bước 2.** Số số hạng chẵn nên ghép số đầu với số cuối, các cặp có tổng bằng nhau.\n\n**Bước 3.** Nhân tổng một cặp với số cặp, nhớ kết quả mang dấu âm.\n\n**Phần 2. Trình bày**\n\nBỏ dấu, các số hạng là $5; 10; 15; \\dots; 200$ cách đều nhau $5$ đơn vị nên có $(200-5):5+1=40$ số hạng, ghép được $20$ cặp.\n\n$-5-10-15-\\dots-195-200$\n\n$=[(-5)+(-200)]+[(-10)+(-195)]+\\dots+[(-100)+(-105)]$\n\n$=20.(-205)$\n\n$=-4100$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005352",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-1-4-7-\\dots-97-100$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép số đầu với số cuối của dãy cách đều ba đơn vị, các cặp có tổng bằng nhau.\n\n**Bước 1.** Bỏ dấu và đếm số số hạng, khoảng cách giữa hai số liên tiếp là $3$ đơn vị.\n\n**Bước 2.** Số số hạng chẵn nên ghép số đầu với số cuối và các cặp tiếp theo từ hai đầu vào.\n\n**Bước 3.** Nhân tổng một cặp với số cặp rồi ghi kết quả mang dấu âm.\n\n**Phần 2. Trình bày**\n\nBỏ dấu, các số hạng là $1; 4; 7; \\dots; 100$ cách đều nhau $3$ đơn vị nên có $(100-1):3+1=34$ số hạng, ghép được $17$ cặp.\n\n$-1-4-7-\\dots-97-100$\n\n$=[(-1)+(-100)]+[(-4)+(-97)]+\\dots+[(-49)+(-52)]$\n\n$=17.(-101)$\n\n$=-1717$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005368",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $x-(36-x)=-48-12+112$",
+  "dap_an": "44",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính vế phải, bỏ ngoặc có dấu trừ đứng trước ở vế trái rồi gộp các số hạng chứa $x$.\n\n**Bước 1.** Tính vế phải bằng cách cộng trừ các số nguyên từ trái sang phải.\n\n**Bước 2.** Bỏ ngoặc có dấu trừ đứng trước nên đổi dấu mọi số hạng trong ngoặc rồi gộp các số hạng chứa $x$.\n\n**Bước 3.** Tìm $2x$ là số bị trừ, sau đó tìm thừa số $x$ bằng phép chia.\n\n**Chú ý:** $x+x=2x$ nên vế trái có dạng $2x-36$.\n\n**Phần 2. Trình bày**\n\n$x-(36-x)=-48-12+112$\n\n$x-36+x=52$\n\n$2x-36=52$\n\n$2x=52+36$\n\n$2x=88$\n\n$x=88:2$\n\n$x=44$\n\nVậy $x=44$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005369",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $145-x+23=58-(-x+10)$",
+  "dap_an": "60",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn mỗi vế thành dạng một số cộng hoặc trừ $x$, rồi cộng hai vế với cùng một số để dồn $x$ về một phía.\n\n**Bước 1.** Thu gọn vế trái bằng cách cộng hai số hạng đã biết.\n\n**Bước 2.** Bỏ ngoặc có dấu trừ đứng trước ở vế phải bằng cách đổi dấu mọi số hạng trong ngoặc rồi cộng trừ các số.\n\n**Bước 3.** Cộng cả hai vế với $x$ để chỉ còn một vế chứa $x$.\n\n**Bước 4.** Tìm số hạng $2x$ rồi tìm $x$ bằng phép chia.\n\n**Chú ý:** cộng hai vế với cùng một số thì đẳng thức vẫn đúng.\n\n**Phần 2. Trình bày**\n\n$145-x+23=58-(-x+10)$\n\n$168-x=58+x-10$\n\n$168-x=48+x$\n\nCộng cả hai vế với $x$ ta được $168=48+2x$.\n\n$2x=168-48$\n\n$2x=120$\n\n$x=120:2$\n\n$x=60$\n\nVậy $x=60$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005375",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $20.4^x-4^{x+2}=256$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $4^{x+2}$ thành tích hai luỹ thừa cùng cơ số để rút $4^x$ làm thừa số chung.\n\n**Bước 1.** Viết $4^{x+2}$ thành $4^x.4^2$ bằng quy tắc nhân hai luỹ thừa cùng cơ số.\n\n**Bước 2.** Rút $4^x$ làm thừa số chung rồi tính trong ngoặc.\n\n**Bước 3.** Tìm $4^x$ bằng cách lấy tích chia cho thừa số đã biết rồi viết thành luỹ thừa cơ số $4$.\n\n**Bước 4.** Cho hai số mũ bằng nhau để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$20.4^x-4^{x+2}=256$\n\n$20.4^x-4^x.4^2=256$\n\n$20.4^x-4^x.16=256$\n\n$4^x.(20-16)=256$\n\n$4^x.4=256$\n\n$4^x=256:4$\n\n$4^x=64$\n\n$4^x=4^3$\n\n$x=3$\n\nVậy $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005376",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $3.5^{x+1}+5^x=400$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $5^{x+1}=5^x.5$ để cả hai số hạng cùng chứa $5^x$, rồi rút làm thừa số chung.\n\n**Bước 1.** Viết $5^{x+1}$ thành tích của $5^x$ với $5$ rồi nhân với hệ số $3$.\n\n**Bước 2.** Coi $5^x=5^x.1$ rồi rút $5^x$ làm thừa số chung và tính trong ngoặc.\n\n**Bước 3.** Tìm $5^x$ bằng cách lấy tích chia cho thừa số đã biết rồi viết thành luỹ thừa cơ số $5$.\n\n**Bước 4.** Cho hai số mũ bằng nhau để tìm $x$.\n\n**Chú ý:** nhớ $5^x$ khi rút thừa số chung còn lại số $1$ trong ngoặc.\n\n**Phần 2. Trình bày**\n\n$3.5^{x+1}+5^x=400$\n\n$3.5^x.5+5^x=400$\n\n$15.5^x+1.5^x=400$\n\n$5^x.(15+1)=400$\n\n$5^x.16=400$\n\n$5^x=400:16$\n\n$5^x=25$\n\n$5^x=5^2$\n\n$x=2$\n\nVậy $x=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005377",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $3^{x-1}+3^x-3^{x+1}=-45$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa cả ba luỹ thừa về cùng thừa số $3^{x-1}$ rồi rút thừa số chung, hệ số trong ngoặc là số âm.\n\n**Bước 1.** Chọn luỹ thừa có số mũ nhỏ nhất là $3^{x-1}$ làm thừa số chung.\n\n**Bước 2.** Tách $3^x$ và $3^{x+1}$ thành tích của $3^{x-1}$ với luỹ thừa của $3$ bằng quy tắc nhân luỹ thừa cùng cơ số.\n\n**Bước 3.** Rút $3^{x-1}$ ra ngoài, tính trong ngoặc rồi tìm $3^{x-1}$ bằng phép chia hai số âm.\n\n**Bước 4.** Viết kết quả thành luỹ thừa cơ số $3$ để tìm $x$.\n\n**Chú ý:** số mũ $x-1$ phải là số tự nhiên nên $x$ không nhỏ hơn $1$.\n\n**Phần 2. Trình bày**\n\n$3^{x-1}+3^x-3^{x+1}=-45$\n\n$3^{x-1}+3^{x-1}.3-3^{x-1}.9=-45$\n\n$3^{x-1}.(1+3-9)=-45$\n\n$3^{x-1}.(-5)=-45$\n\n$3^{x-1}=(-45):(-5)$\n\n$3^{x-1}=9$\n\n$3^{x-1}=3^2$\n\n$x-1=2$\n\n$x=2+1$\n\n$x=3$\n\nVậy $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005400",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $(x+5)\\vdots(3x+1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hệ số của $x$ ở số bị chia nhỏ hơn ở số chia nên nhân số bị chia lên trước để hệ số bằng nhau, rồi lấy hiệu và nhớ thử lại.\n\n**Bước 1.** Nhân số bị chia với một số thích hợp để hệ số của $x$ bằng hệ số của $x$ ở số chia, điều kiện chia hết vẫn giữ nguyên.\n\n**Bước 2.** Lấy tích vừa nhân trừ đi số chia để chỉ còn một số nguyên cố định.\n\n**Bước 3.** Suy ra $3x+1$ là ước của số đó, xét từng ước và loại các giá trị $x$ không nguyên.\n\n**Bước 4.** Vì đã nhân thêm, thử lại từng giá trị $x$ còn lại vào đề bài rồi mới kết luận.\n\n**Chú ý:** số $0$ chia hết cho mọi số khác $0$, nên trường hợp số bị chia bằng $0$ vẫn thỏa mãn.\n\n**Phần 2. Trình bày**\n\nVì $(x+5)\\vdots(3x+1)$ nên $3(x+5)=3x+15$ cũng chia hết cho $(3x+1)$.\n\nVì $(3x+1)\\vdots(3x+1)$ nên hiệu $(3x+15)-(3x+1)=14$ chia hết cho $(3x+1)$.\n\nSuy ra $3x+1\\in\\text{Ư}(14)=\\{-14;-7;-2;-1;1;2;7;14\\}$.\n\n$3x+1=-14$ thì $3x=-15$ nên $x=-5$\n\n$3x+1=-7$ thì $3x=-8$: không có số nguyên $x$, loại\n\n$3x+1=-2$ thì $3x=-3$ nên $x=-1$\n\n$3x+1=-1$ thì $3x=-2$: không có số nguyên $x$, loại\n\n$3x+1=1$ thì $3x=0$ nên $x=0$\n\n$3x+1=2$ thì $3x=1$: không có số nguyên $x$, loại\n\n$3x+1=7$ thì $3x=6$ nên $x=2$\n\n$3x+1=14$ thì $3x=13$: không có số nguyên $x$, loại\n\nThử lại: $x=-5$ thì $x+5=0$ và $0\\vdots(-14)$.\n\nThử lại: $x=-1$ thì $x+5=4$, $3x+1=-2$ và $4\\vdots(-2)$.\n\nThử lại: $x=0$ thì $x+5=5$, $3x+1=1$ và $5\\vdots 1$.\n\nThử lại: $x=2$ thì $x+5=7$, $3x+1=7$ và $7\\vdots 7$.\n\nVậy $x\\in\\{-5;-1;0;2\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005401",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $2x+1$ là ước của $3x+9$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $2x+1$ là ước của $3x+9$ nghĩa là $(3x+9)\\vdots(2x+1)$; nhân số bị chia lên để hệ số của $x$ bằng bội của hệ số ở số chia rồi lấy hiệu, cuối cùng thử lại.\n\n**Bước 1.** Đổi \"là ước của\" thành điều kiện chia hết $(3x+9)\\vdots(2x+1)$.\n\n**Bước 2.** Nhân số bị chia với một số thích hợp rồi trừ đi một bội của số chia để mất $x$ và chỉ còn một số nguyên.\n\n**Bước 3.** Suy ra $2x+1$ là ước của số đó, xét từng ước và tìm $x$.\n\n**Bước 4.** Vì đã nhân thêm, thử lại từng giá trị $x$ vào đề bài rồi mới kết luận.\n\n**Chú ý:** $2x+1$ là số lẻ nên không cần xét ước chẵn, nhưng vẫn phải lấy cả ước âm.\n\n**Phần 2. Trình bày**\n\nVì $(3x+9)\\vdots(2x+1)$ nên $2(3x+9)=6x+18$ cũng chia hết cho $(2x+1)$.\n\nTa có $3(2x+1)=6x+3\\vdots(2x+1)$.\n\nSuy ra hiệu $(6x+18)-(6x+3)=15$ chia hết cho $(2x+1)$.\n\nDo đó $2x+1\\in\\text{Ư}(15)=\\{-15;-5;-3;-1;1;3;5;15\\}$.\n\n$2x+1=-15$ thì $2x=-16$ nên $x=-8$\n\n$2x+1=-5$ thì $2x=-6$ nên $x=-3$\n\n$2x+1=-3$ thì $2x=-4$ nên $x=-2$\n\n$2x+1=-1$ thì $2x=-2$ nên $x=-1$\n\n$2x+1=1$ thì $2x=0$ nên $x=0$\n\n$2x+1=3$ thì $2x=2$ nên $x=1$\n\n$2x+1=5$ thì $2x=4$ nên $x=2$\n\n$2x+1=15$ thì $2x=14$ nên $x=7$\n\nThử lại: $x=-8$ thì $3x+9=-15$, $2x+1=-15$ và $(-15)\\vdots(-15)$.\n\nThử lại: $x=-3$ thì $3x+9=0$ và $0\\vdots(-5)$.\n\nThử lại: $x=-2$ thì $3x+9=3$, $2x+1=-3$ và $3\\vdots(-3)$.\n\nThử lại: $x=-1$ thì $3x+9=6$, $2x+1=-1$ và $6\\vdots(-1)$.\n\nThử lại: $x=0$ thì $3x+9=9$, $2x+1=1$ và $9\\vdots 1$.\n\nThử lại: $x=1$ thì $3x+9=12$, $2x+1=3$ và $12\\vdots 3$.\n\nThử lại: $x=2$ thì $3x+9=15$, $2x+1=5$ và $15\\vdots 5$.\n\nThử lại: $x=7$ thì $3x+9=30$, $2x+1=15$ và $30\\vdots 15$.\n\nVậy $x\\in\\{-8;-3;-2;-1;0;1;2;7\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005421",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $7.(x-2026)^2=23-y^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương của số nguyên không âm nên chặn được $(x-2026)^2$, chỉ còn vài giá trị để thử.\n\n**Bước 1.** Cộng hai vế với $y^2$ để đưa về tổng của hai số không âm bằng 23.\n\n**Bước 2.** Dùng $y^2\\ge 0$ để chỉ ra $(x-2026)^2$ không thể lớn, rồi liệt kê các bình phương thoả điều kiện.\n\n**Bước 3.** Với mỗi giá trị của $(x-2026)^2$, tính $y^2$ rồi tìm $y$ (nhớ có hai giá trị đối nhau).\n\n**Bước 4.** Từ $(x-2026)^2$ suy ra $x-2026$ rồi tìm $x$, ghép thành các cặp $(x;y)$.\n\n**Chú ý:** bình phương bằng một số dương thì cơ số có hai giá trị đối nhau; nếu số đó không là bình phương của số nguyên nào thì loại.\n\n**Phần 2. Trình bày**\n\nCộng hai vế với $y^2$: $7.(x-2026)^2+y^2=23$.\n\nVì $y^2\\ge 0$ nên $7.(x-2026)^2\\le 23$.\n\nNếu $(x-2026)^2\\ge 4$ thì $7.(x-2026)^2\\ge 28>23$, mâu thuẫn.\n\nNên $(x-2026)^2\\le 3$, mà bình phương của số nguyên chỉ nhận các giá trị $0;1;4;\\dots$\n\nDo đó $(x-2026)^2\\in\\{0;1\\}$.\n\nVới $(x-2026)^2=0$: $y^2=23$.\n\nVì $4^2=16<23<25=5^2$ nên không có số nguyên $y$.\n\nVới $(x-2026)^2=1$: $y^2=23-7=16=4^2=(-4)^2$ nên $y=4$ hoặc $y=-4$.\n\nMà $(x-2026)^2=1$ nên $x-2026=1$ hoặc $x-2026=-1$, suy ra $x=2027$ hoặc $x=2025$.\n\nVậy $(x;y)\\in\\{(2025;-4);(2025;4);(2027;-4);(2027;4)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005422",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $36-y^2=8.(x-15)^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương của số nguyên không âm nên chặn được $(x-15)^2$, chỉ còn vài giá trị để thử.\n\n**Bước 1.** Cộng hai vế với $y^2$ để đưa về tổng của hai số không âm bằng 36.\n\n**Bước 2.** Dùng $y^2\\ge 0$ để chặn $(x-15)^2$ rồi liệt kê các bình phương thoả điều kiện.\n\n**Bước 3.** Với mỗi giá trị của $(x-15)^2$, tính $y^2$ rồi tìm $y$, loại trường hợp $y^2$ không là bình phương của số nguyên.\n\n**Bước 4.** Từ $(x-15)^2$ suy ra $x-15$ (có thể hai giá trị đối nhau) rồi tìm $x$.\n\n**Chú ý:** mỗi bình phương dương cho hai giá trị đối nhau của cơ số, nhớ ghép đủ các cặp $(x;y)$.\n\n**Phần 2. Trình bày**\n\nCộng hai vế với $y^2$: $36=8.(x-15)^2+y^2$.\n\nVì $y^2\\ge 0$ nên $8.(x-15)^2\\le 36$.\n\nNếu $(x-15)^2\\ge 5$ thì $8.(x-15)^2\\ge 40>36$, mâu thuẫn.\n\nNên $(x-15)^2\\le 4$, suy ra $(x-15)^2\\in\\{0;1;4\\}$.\n\nVới $(x-15)^2=0$: $y^2=36=6^2=(-6)^2$ nên $y=6$ hoặc $y=-6$, và $x=15$.\n\nVới $(x-15)^2=1$: $y^2=36-8=28$.\n\nVì $5^2=25<28<36=6^2$ nên không có số nguyên $y$.\n\nVới $(x-15)^2=4$: $y^2=36-32=4$ nên $y=2$ hoặc $y=-2$.\n\nMà $(x-15)^2=4$ nên $x-15=2$ hoặc $x-15=-2$, suy ra $x=17$ hoặc $x=13$.\n\nVậy $(x;y)\\in\\{(13;-2);(13;2);(15;-6);(15;6);(17;-2);(17;2)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005423",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $(x-2y)^2+(y-2027)^{2026}=1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả hai số hạng ở vế trái đều không âm và là số nguyên, nên tổng bằng 1 chỉ xảy ra khi một số bằng 0 còn số kia bằng 1.\n\n**Bước 1.** Nhận ra số mũ 2 và số mũ 2026 đều chẵn nên cả hai luỹ thừa đều không âm.\n\n**Bước 2.** Hai số nguyên không âm có tổng bằng 1 thì chia thành hai trường hợp: số thứ nhất bằng 0 hoặc số thứ hai bằng 0.\n\n**Bước 3.** Xét từng trường hợp để tìm $y$ từ luỹ thừa có số mũ 2026, chú ý cả hai giá trị đối nhau của cơ số.\n\n**Bước 4.** Với mỗi giá trị $y$, tìm $x$ từ điều kiện của $(x-2y)^2$ rồi ghép các cặp.\n\n**Chú ý:** luỹ thừa mũ chẵn của một số nguyên lớn hơn hoặc bằng 2, hay nhỏ hơn hoặc bằng $-2$, luôn lớn hơn 1.\n\n**Phần 2. Trình bày**\n\nVì $2$ và $2026$ là các số mũ chẵn nên $(x-2y)^2\\ge 0$ và $(y-2027)^{2026}\\ge 0$.\n\nHai số nguyên không âm có tổng bằng 1 nên một số bằng 0 và số còn lại bằng 1.\n\nTrường hợp 1: $(x-2y)^2=0$ và $(y-2027)^{2026}=1$.\n\nNếu $y-2027=0$ thì $(y-2027)^{2026}=0$, không thoả.\n\nNếu $y-2027\\ge 2$ thì $(y-2027)^{2026}\\ge 2^{2026}>1$, không thoả.\n\nNếu $y-2027\\le -2$ thì $2027-y\\ge 2$, mà số mũ 2026 chẵn nên $(y-2027)^{2026}=(2027-y)^{2026}\\ge 2^{2026}>1$, không thoả.\n\nNên $y-2027=1$ hoặc $y-2027=-1$, suy ra $y=2028$ hoặc $y=2026$.\n\nVì $(x-2y)^2=0$ nên $x-2y=0$ hay $x=2y$.\n\nVới $y=2028$ thì $x=4056$. Với $y=2026$ thì $x=4052$.\n\nTrường hợp 2: $(x-2y)^2=1$ và $(y-2027)^{2026}=0$.\n\nTừ $(y-2027)^{2026}=0$ ta có $y-2027=0$ nên $y=2027$.\n\nTừ $(x-2y)^2=1$ ta có $x-2y=1$ hoặc $x-2y=-1$.\n\nMà $2y=4054$ nên $x=4054+1=4055$ hoặc $x=4054-1=4053$.\n\nVậy $(x;y)\\in\\{(4052;2026);(4053;2027);(4055;2027);(4056;2028)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005424",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $(x+1)^4+(y-1)^2=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả hai số hạng không âm và là số nguyên, nên số hạng chứa luỹ thừa bậc 4 chỉ nhận vài giá trị nhỏ.\n\n**Bước 1.** Nhận ra số mũ 4 và số mũ 2 đều chẵn nên hai số hạng đều không âm.\n\n**Bước 2.** Liệt kê các luỹ thừa bậc 4 của số nguyên không vượt quá 2 để chia trường hợp.\n\n**Bước 3.** Với mỗi trường hợp, tính $(y-1)^2$ rồi tìm $y$, loại trường hợp không là bình phương của số nguyên.\n\n**Bước 4.** Từ giá trị của $(x+1)^4$ tìm $x+1$ rồi tìm $x$, ghép đủ các cặp $(x;y)$.\n\n**Chú ý:** cơ số có thể nhận hai giá trị đối nhau cho cùng một luỹ thừa mũ chẵn.\n\n**Phần 2. Trình bày**\n\nVì $4$ và $2$ là các số mũ chẵn nên $(x+1)^4\\ge 0$ và $(y-1)^2\\ge 0$.\n\nTa có $0^4=0$; $(\\pm1)^4=1$; $(\\pm2)^4=16>2$.\n\nNên $(x+1)^4\\in\\{0;1\\}$.\n\nVới $(x+1)^4=0$: $(y-1)^2=2$.\n\nVì $1^2=1<2<4=2^2$ nên không có số nguyên $y$.\n\nVới $(x+1)^4=1$: $(y-1)^2=2-1=1$.\n\nTừ $(x+1)^4=1$ ta có $x+1=1$ hoặc $x+1=-1$, suy ra $x=0$ hoặc $x=-2$.\n\nTừ $(y-1)^2=1$ ta có $y-1=1$ hoặc $y-1=-1$, suy ra $y=2$ hoặc $y=0$.\n\nVậy $(x;y)\\in\\{(-2;0);(-2;2);(0;0);(0;2)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005437",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(x-1)=x-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ hai vế cho $x-1$ để vế phải bằng 0, rồi đặt nhân tử chung để được tích bằng 0.\n\n**Bước 1.** Trừ cả hai vế cho $x-1$ để vế phải bằng 0.\n\n**Bước 2.** Đặt nhân tử chung $x-1$ ở vế trái để đưa về một tích hai thừa số.\n\n**Bước 3.** Dùng tính chất tích bằng 0 thì có một thừa số bằng 0 để chia hai trường hợp.\n\n**Bước 4.** Ở mỗi trường hợp, nêu giá trị của biến đã xác định và nhận xét biến còn lại.\n\n**Chú ý:** ở mỗi trường hợp biến còn lại nhận mọi giá trị nguyên, không phải một giá trị cụ thể.\n\n**Phần 2. Trình bày**\n\nTrừ hai vế cho $x-1$: $y.(x-1)-(x-1)=0$.\n\nĐặt nhân tử chung: $(x-1).(y-1)=0$.\n\nTích bằng 0 nên $x-1=0$ hoặc $y-1=0$.\n\nNếu $x-1=0$ thì $x=1$, khi đó $y$ là số nguyên bất kì.\n\nNếu $y-1=0$ thì $y=1$, khi đó $x$ là số nguyên bất kì.\n\nVậy $x=1$ ($y$ tuỳ ý) hoặc $y=1$ ($x$ tuỳ ý).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005438",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(x-1)=x+10$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ hai vế cho $x-1$ để đưa về một tích hai thừa số bằng một số nguyên, rồi liệt kê các ước của số đó.\n\n**Bước 1.** Trừ cả hai vế cho $x-1$ để vế trái có thể đặt nhân tử chung.\n\n**Bước 2.** Đặt nhân tử chung $x-1$ để được tích $(x-1).(y-1)$ bằng một số nguyên cố định.\n\n**Bước 3.** Suy ra $x-1$ là ước của số đó, liệt kê cả ước âm và ước dương.\n\n**Bước 4.** Với mỗi ước, tìm $x$ rồi tính $y-1$ và $y$, kết luận các cặp $(x;y)$.\n\n**Chú ý:** cặp $(x;y)$ có thứ tự nên mỗi ước cho đúng một cặp.\n\n**Phần 2. Trình bày**\n\nTrừ hai vế cho $x-1$: $y.(x-1)-(x-1)=x+10-(x-1)$.\n\nĐặt nhân tử chung vế trái, tính vế phải: $(x-1).(y-1)=11$.\n\nSuy ra $x-1\\in\\text{Ư}(11)=\\{-11;-1;1;11\\}$.\n\nNếu $x-1=-11$ thì $x=-10$ và $y-1=11:(-11)=-1$ nên $y=0$.\n\nNếu $x-1=-1$ thì $x=0$ và $y-1=11:(-1)=-11$ nên $y=-10$.\n\nNếu $x-1=1$ thì $x=2$ và $y-1=11:1=11$ nên $y=12$.\n\nNếu $x-1=11$ thì $x=12$ và $y-1=11:11=1$ nên $y=2$.\n\nVậy $(x;y)\\in\\{(-10;0);(0;-10);(2;12);(12;2)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005439",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(x+2)=3x+5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ hai vế cho $3.(x+2)$ để đưa về một tích hai thừa số bằng một số nguyên, rồi liệt kê các ước của số đó.\n\n**Bước 1.** Nhân $x+2$ với 3 rồi trừ cả hai vế cho tích này để vế phải chỉ còn một số.\n\n**Bước 2.** Đặt nhân tử chung $x+2$ ở vế trái để được tích $(x+2).(y-3)$ bằng một số nguyên.\n\n**Bước 3.** Suy ra $x+2$ là ước của số đó, liệt kê cả ước âm và ước dương.\n\n**Bước 4.** Với mỗi ước, tìm $x$ rồi tính $y-3$ và $y$, kết luận các cặp $(x;y)$.\n\n**Chú ý:** số nguyên cố định này nhỏ nên số ước ít, đừng quên ước âm.\n\n**Phần 2. Trình bày**\n\nTrừ hai vế cho $3.(x+2)$: $y.(x+2)-3.(x+2)=3x+5-3.(x+2)$.\n\nĐặt nhân tử chung vế trái, tính vế phải: $(x+2).(y-3)=-1$.\n\nSuy ra $x+2\\in\\text{Ư}(-1)=\\{-1;1\\}$.\n\nNếu $x+2=-1$ thì $x=-3$ và $y-3=(-1):(-1)=1$ nên $y=4$.\n\nNếu $x+2=1$ thì $x=-1$ và $y-3=(-1):1=-1$ nên $y=2$.\n\nVậy $(x;y)\\in\\{(-3;4);(-1;2)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005440",
+  "loai": "tu_luan",
+  "de": "Tìm các số nguyên $x$, $y$ biết: $y.(3x+1)=x+2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hệ số của $x$ ở hai vế khác nhau nên nhân hai vế với 3 trước, rồi trừ đi $3x+1$ để đưa về một tích bằng một số.\n\n**Bước 1.** Nhân cả hai vế với 3 để số hạng chứa $x$ ở vế phải xuất hiện thừa số $3x+1$.\n\n**Bước 2.** Tách vế phải thành $3x+1$ cộng một số, rồi trừ hai vế cho $3x+1$.\n\n**Bước 3.** Đặt nhân tử chung $3x+1$ để được tích $(3x+1).(3y-1)$ bằng một số nguyên.\n\n**Bước 4.** Liệt kê ước của số đó, tìm $x$ (loại giá trị không nguyên) rồi tìm $y$.\n\n**Chú ý:** hệ số của $x$ lớn hơn 1 nên có ước làm $x$ không nguyên, phải loại.\n\n**Phần 2. Trình bày**\n\nNhân hai vế với 3: $3y.(3x+1)=3x+6=(3x+1)+5$.\n\nTrừ hai vế cho $3x+1$: $3y.(3x+1)-(3x+1)=5$.\n\nĐặt nhân tử chung: $(3x+1).(3y-1)=5$.\n\nSuy ra $3x+1\\in\\text{Ư}(5)=\\{-5;-1;1;5\\}$.\n\nNếu $3x+1=-5$ thì $3x=-6$ nên $x=-2$, và $3y-1=5:(-5)=-1$ nên $y=0$.\n\nNếu $3x+1=-1$ thì $3x=-2$: không có số nguyên $x$, loại.\n\nNếu $3x+1=1$ thì $x=0$, và $3y-1=5:1=5$ nên $y=2$.\n\nNếu $3x+1=5$ thì $3x=4$: không có số nguyên $x$, loại.\n\nVậy $(x;y)\\in\\{(-2;0);(0;2)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005450",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-4^3.71+32.29-13.(-32)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính luỹ thừa trước, rồi thực hiện các phép nhân và cuối cùng cộng trừ các số nguyên.\n\n**Bước 1.** Tính luỹ thừa $4^3$ rồi viết số đối của nó cho số hạng đầu tiên.\n\n**Bước 2.** Thực hiện lần lượt các phép nhân ở từng số hạng, chú ý nhân với số âm.\n\n**Bước 3.** Đổi trừ số âm thành cộng số đối rồi gộp các số hạng dương trước.\n\n**Bước 4.** Cộng số âm với số dương bằng cách lấy phần số tự nhiên lớn trừ phần số tự nhiên nhỏ rồi đặt dấu của số có phần số tự nhiên lớn hơn.\n\n**Chú ý:** $-4^3$ là số đối của $4^3$, khác với $(-4)^3$ ở cách viết nhưng cùng giá trị.\n\n**Phần 2. Trình bày**\n\n$-4^3.71+32.29-13.(-32)$\n\n$=-64.71+32.29-(-416)$\n\n$=-4544+928+416$\n\n$=-4544+1344$\n\n$=-3200$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005452",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $x+5-(-11)=31-48$",
+  "dap_an": "-33",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn hai vế bằng cách bỏ dấu ngoặc, rồi tìm số hạng chưa biết.\n\n**Bước 1.** Bỏ ngoặc ở vế trái bằng cách đổi trừ số âm thành cộng số đối.\n\n**Bước 2.** Tính hiệu ở vế phải và gộp các số hạng đã biết ở vế trái.\n\n**Bước 3.** Tìm $x$ là số hạng bằng cách lấy tổng trừ đi số hạng đã biết.\n\n**Chú ý:** hiệu ở vế phải là số âm, nên khi trừ phải cẩn thận với dấu.\n\n**Phần 2. Trình bày**\n\n$x+5-(-11)=31-48$\n\n$x+5+11=-17$\n\n$x+16=-17$\n\n$x=-17-16$\n\n$x=-33$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005456",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $(3x-9)\\vdots(2x+1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân số bị chia lên để hệ số của $x$ bằng bội của hệ số ở số chia rồi lấy hiệu để mất $x$, cuối cùng thử lại vì đã nhân thêm.\n\n**Bước 1.** Nhân số bị chia với một số thích hợp, điều kiện chia hết vẫn được giữ nguyên.\n\n**Bước 2.** Nhân số chia với một số khác để hệ số của $x$ bằng nhau rồi lấy hiệu, chỉ còn một số nguyên cố định.\n\n**Bước 3.** Suy ra $2x+1$ là ước của số đó, liệt kê cả ước âm rồi tìm $x$.\n\n**Bước 4.** Thử lại từng giá trị $x$ vào đề bài rồi mới kết luận.\n\n**Chú ý:** $2x+1$ là số lẻ nên mọi ước chẵn (nếu có) đều không cần xét, nhưng vẫn phải lấy cả ước âm.\n\n**Phần 2. Trình bày**\n\nVì $(3x-9)\\vdots(2x+1)$ nên $2.(3x-9)=6x-18$ cũng chia hết cho $(2x+1)$.\n\nTa có $3.(2x+1)=6x+3\\vdots(2x+1)$.\n\nSuy ra hiệu $(6x+3)-(6x-18)=21$ chia hết cho $(2x+1)$.\n\nDo đó $2x+1\\in\\text{Ư}(21)=\\{-21;-7;-3;-1;1;3;7;21\\}$.\n\n$2x+1=-21$ thì $2x=-22$ nên $x=-11$\n\n$2x+1=-7$ thì $2x=-8$ nên $x=-4$\n\n$2x+1=-3$ thì $2x=-4$ nên $x=-2$\n\n$2x+1=-1$ thì $2x=-2$ nên $x=-1$\n\n$2x+1=1$ thì $2x=0$ nên $x=0$\n\n$2x+1=3$ thì $2x=2$ nên $x=1$\n\n$2x+1=7$ thì $2x=6$ nên $x=3$\n\n$2x+1=21$ thì $2x=20$ nên $x=10$\n\nThử lại: $x=-11$ thì $3x-9=-42$, $2x+1=-21$ và $(-42)\\vdots(-21)$.\n\nThử lại: $x=-4$ thì $3x-9=-21$, $2x+1=-7$ và $(-21)\\vdots(-7)$.\n\nThử lại: $x=-2$ thì $3x-9=-15$, $2x+1=-3$ và $(-15)\\vdots(-3)$.\n\nThử lại: $x=-1$ thì $3x-9=-12$, $2x+1=-1$ và $(-12)\\vdots(-1)$.\n\nThử lại: $x=0$ thì $3x-9=-9$, $2x+1=1$ và $(-9)\\vdots 1$.\n\nThử lại: $x=1$ thì $3x-9=-6$, $2x+1=3$ và $(-6)\\vdots 3$.\n\nThử lại: $x=3$ thì $3x-9=0$ và $0\\vdots 7$.\n\nThử lại: $x=10$ thì $3x-9=21$, $2x+1=21$ và $21\\vdots 21$.\n\nVậy $x\\in\\{-11;-4;-2;-1;0;1;3;10\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005459",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $-27.(-66)+27.34-10^2$",
+  "dap_an": "2600",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi tích của hai số âm thành tích hai số dương để hai tích đầu có thừa số chung $27$, rồi đặt thừa số chung ra ngoài.\n\n**Bước 1.** Dùng quy tắc nhân hai số âm để viết $-27.(-66)$ thành một tích của hai số dương.\n\n**Bước 2.** Nhận ra hai tích đầu có cùng thừa số $27$ rồi đặt thừa số chung ra ngoài dấu ngoặc.\n\n**Bước 3.** Tính tổng trong ngoặc, thường được số tròn chục hoặc tròn trăm.\n\n**Bước 4.** Tính luỹ thừa $10^2$ rồi thực hiện phép nhân, phép trừ còn lại.\n\n**Phần 2. Trình bày**\n\n$-27.(-66)+27.34-10^2$\n\nVì tích của hai số âm là số dương nên $(-27).(-66)=27.66$.\n\n$=27.66+27.34-10^2$\n\n$=27.(66+34)-10^2$\n\n$=27.100-100$\n\n$=2700-100$\n\n$=2600$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005461",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $2025+2023+2021+\\dots+3+1-2026-2024-\\dots-2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép mỗi số lẻ với số chẵn liền sau nó, mỗi cặp có hiệu bằng nhau, rồi nhân với số cặp.\n\n**Bước 1.** Đếm số các số lẻ từ $1$ đến $2025$ và số các số chẵn từ $2$ đến $2026$.\n\n**Bước 2.** Ghép mỗi số lẻ ở phần cộng với số chẵn liền sau nó ở phần trừ để được các cặp.\n\n**Bước 3.** Tính hiệu của một cặp và kiểm tra mọi cặp có hiệu như nhau.\n\n**Bước 4.** Lấy hiệu của một cặp nhân với số cặp.\n\n**Chú ý:** cặp phải gồm hai số liên tiếp và mang đúng dấu của từng số.\n\n**Phần 2. Trình bày**\n\n$2025+2023+2021+\\dots+3+1-2026-2024-\\dots-2$\n\nCác số lẻ từ $1$ đến $2025$ có $(2025-1):2+1=1013$ số.\n\nCác số chẵn từ $2$ đến $2026$ có $(2026-2):2+1=1013$ số.\n\nGhép mỗi số lẻ với số chẵn liền sau nó:\n\n$=(2025-2026)+(2023-2024)+\\dots+(3-4)+(1-2)$\n\nMỗi cặp có hiệu bằng $-1$ và có $1013$ cặp.\n\n$=1013.(-1)$\n\n$=-1013$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005462",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $-7+2x=x-37-(-26)$",
+  "dap_an": "-4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x$ có mặt ở cả hai vế nên cộng hoặc trừ hai vế cùng một số để dồn các số hạng chứa $x$ về một vế.\n\n**Bước 1.** Bỏ dấu ngoặc ở vế phải theo quy tắc dấu ngoặc rồi tính các số ở vế phải.\n\n**Bước 2.** Cộng hai vế với cùng một số để vế trái chỉ còn số hạng chứa $x$.\n\n**Bước 3.** Trừ hai vế cho cùng số $x$ để các số hạng chứa $x$ chỉ còn lại ở một vế.\n\n**Bước 4.** Đọc giá trị của $x$ từ đẳng thức cuối cùng.\n\n**Phần 2. Trình bày**\n\n$-7+2x=x-37-(-26)$\n\n$-7+2x=x-37+26$\n\n$-7+2x=x-11$\n\nCộng hai vế với $7$:\n\n$2x=x-4$\n\nTrừ hai vế cho $x$:\n\n$2x-x=-4$\n\n$x=-4$\n\nVậy $x=-4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005464",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $3^{x-1}+3^x+3^{x+1}=351$",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết cả ba luỹ thừa qua luỹ thừa có số mũ nhỏ nhất rồi đặt luỹ thừa đó làm thừa số chung.\n\n**Bước 1.** Dùng quy tắc nhân hai luỹ thừa cùng cơ số để viết $3^x$ và $3^{x+1}$ qua $3^{x-1}$.\n\n**Bước 2.** Đặt $3^{x-1}$ làm thừa số chung và tính tổng trong ngoặc.\n\n**Bước 3.** Tìm $3^{x-1}$ là thừa số chưa biết bằng phép chia, rồi viết kết quả thành luỹ thừa của $3$.\n\n**Bước 4.** Cho hai số mũ bằng nhau vì hai luỹ thừa cùng cơ số $3$ bằng nhau, rồi tìm $x$.\n\n**Chú ý:** chỉ so sánh số mũ khi hai vế đã cùng cơ số.\n\n**Phần 2. Trình bày**\n\n$3^{x-1}+3^x+3^{x+1}=351$\n\nVì $3^x=3^{x-1}.3$ và $3^{x+1}=3^{x-1}.3^2=3^{x-1}.9$ nên:\n\n$3^{x-1}+3^{x-1}.3+3^{x-1}.9=351$\n\n$3^{x-1}.(1+3+9)=351$\n\n$3^{x-1}.13=351$\n\n$3^{x-1}=351:13$\n\n$3^{x-1}=27$\n\n$3^{x-1}=3^3$\n\nSuy ra $x-1=3$ nên $x=3+1=4$.\n\nVậy $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005468",
+  "loai": "tu_luan",
+  "de": "Cho 2026 số nguyên trong đó tổng của 4 số bất kì là số nguyên dương. Chứng tỏ rằng tổng của 2026 số đó là số nguyên dương.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sắp xếp các số tăng dần để chỉ ra mọi số từ số thứ tư trở đi đều dương, rồi tách tổng thành nhóm bốn số nhỏ nhất cộng với các số còn lại.\n\n**Bước 1.** Sắp xếp $2026$ số nguyên theo thứ tự tăng dần để dùng được quan hệ lớn hơn, nhỏ hơn giữa các số.\n\n**Bước 2.** Dùng giả thiết cho bốn số nhỏ nhất, giả sử số thứ tư không dương rồi chỉ ra điều mâu thuẫn.\n\n**Bước 3.** Suy ra số thứ tư dương, rồi nhờ thứ tự đã sắp xếp suy ra mọi số đứng sau nó cũng dương.\n\n**Bước 4.** Tách tổng thành tổng bốn số nhỏ nhất cộng với tổng các số còn lại, xét dấu từng tổng rồi kết luận.\n\n**Chú ý:** giả thiết chỉ cho tổng của bốn số, không cho từng số dương nên phải tự chứng minh các số đứng sau dương.\n\n**Phần 2. Trình bày**\n\nSắp xếp $2026$ số nguyên theo thứ tự tăng dần: $a_1\\le a_2\\le a_3\\le\\dots\\le a_{2026}$.\n\nXét bốn số nhỏ nhất $a_1$, $a_2$, $a_3$, $a_4$.\n\nTheo đề $a_1+a_2+a_3+a_4>0$ (gt).\n\nGiả sử $a_4\\le 0$.\n\nVì $a_1\\le a_2\\le a_3\\le a_4$ nên $a_1\\le 0$, $a_2\\le 0$, $a_3\\le 0$.\n\nSuy ra $a_1+a_2+a_3+a_4\\le 0$.\n\nĐiều này mâu thuẫn với $a_1+a_2+a_3+a_4>0$.\n\nDo đó $a_4>0$.\n\nVì $a_4\\le a_5\\le\\dots\\le a_{2026}$ nên $a_5$, $a_6$, $\\dots$, $a_{2026}$ đều lớn hơn $0$.\n\nSuy ra $a_5+a_6+\\dots+a_{2026}>0$.\n\nTổng của $2026$ số là $S=(a_1+a_2+a_3+a_4)+(a_5+a_6+\\dots+a_{2026})$.\n\nVì $a_1+a_2+a_3+a_4>0$ và $a_5+a_6+\\dots+a_{2026}>0$ nên $S>0$.\n\nVậy tổng của $2026$ số nguyên đó là số nguyên dương.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005474",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số nguyên $x$, biết: $x+5-(-11)=31+2.(-24)$",
+  "dap_an": "-33",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính vế phải thành một số, bỏ ngoặc ở vế trái rồi tìm $x$ là số hạng chưa biết.\n\n**Bước 1.** Tính vế phải theo thứ tự thực hiện phép tính: nhân trước, cộng sau.\n\n**Bước 2.** Bỏ dấu ngoặc ở vế trái rồi cộng các số đã biết với nhau.\n\n**Bước 3.** Tìm $x$ là số hạng chưa biết bằng cách lấy tổng trừ số hạng đã biết.\n\n**Phần 2. Trình bày**\n\n$x+5-(-11)=31+2.(-24)$\n\n$x+5-(-11)=31+(-48)$\n\n$x+5+11=-17$\n\n$x+16=-17$\n\n$x=-17-16$\n\n$x=-33$\n\nVậy $x=-33$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005485",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $(x+4)^4=(x+4)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét riêng trường hợp cụm $x+4$ bằng 0, trường hợp còn lại đưa hai vế về cùng một thừa số khác 0 rồi tìm thừa số chưa biết.\n\n**Bước 1.** Viết luỹ thừa mũ 4 thành tích của hai luỹ thừa mũ 2 để thấy thừa số chung của hai vế.\n\n**Bước 2.** Xét trường hợp $x+4=0$ xem có thoả mãn đẳng thức không.\n\n**Bước 3.** Khi $x+4\\ne 0$, thừa số chung khác 0 nên tìm thừa số chưa biết bằng phép chia, được luỹ thừa bậc hai bằng một số cụ thể.\n\n**Bước 4.** Tìm các số nguyên có bình phương bằng số đó (kể cả số âm) rồi suy ra $x$.\n\n**Chú ý:** không chia hai vế cho $(x+4)^2$ khi chưa xét trường hợp bằng 0, nếu không sẽ mất một nghiệm.\n\n**Phần 2. Trình bày**\n\n$(x+4)^4=(x+4)^2$\n\nTrường hợp 1: $x+4=0$.\n\nKhi đó $(x+4)^4=0$ và $(x+4)^2=0$ nên hai vế bằng nhau.\n\nSuy ra $x=-4$ thoả mãn.\n\nTrường hợp 2: $x+4\\ne 0$.\n\nTa có $(x+4)^4=(x+4)^2.(x+4)^2$ và $(x+4)^2=(x+4)^2.1$.\n\nĐẳng thức trở thành $(x+4)^2.(x+4)^2=(x+4)^2.1$.\n\nVì $(x+4)^2\\ne 0$ nên $(x+4)^2=1$.\n\nCác số nguyên có bình phương bằng 1 chỉ gồm $1$ và $-1$ (số nguyên khác $0$, $1$, $-1$ có bình phương từ 4 trở lên).\n\nNên $x+4=1$ hoặc $x+4=-1$.\n\nVới $x+4=1$ thì $x=1-4=-3$.\n\nVới $x+4=-1$ thì $x=-1-4=-5$.\n\nVậy $x\\in\\{-5;-4;-3\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005494",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính (tính hợp lý nếu có): $1-5+9-13+\\dots+2025-2029$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số hạng cách đều nhau và mang dấu xen kẽ, nên ghép hai số hạng liền nhau thành cặp có tổng bằng nhau.\n\n**Bước 1.** Tìm quy luật: hai số hạng liên tiếp hơn kém nhau một khoảng không đổi, dấu cộng trừ xen kẽ.\n\n**Bước 2.** Tính số số hạng của dãy bằng (số cuối trừ số đầu) chia khoảng cách rồi cộng 1.\n\n**Bước 3.** Số số hạng chẵn nên ghép hai số hạng liền nhau, tính tổng mỗi cặp và số cặp.\n\n**Bước 4.** Nhân tổng mỗi cặp với số cặp.\n\n**Chú ý:** khi tính số số hạng chỉ lấy các số 1; 5; 9; …; 2029, không để dấu trừ lẫn vào phép tính.\n\n**Phần 2. Trình bày**\n\nCác số 1; 5; 9; 13; …; 2025; 2029 cách đều nhau 4 đơn vị.\n\nSố số hạng của tổng là $(2029-1):4+1=508$ (số hạng).\n\nVì 508 là số chẵn nên ghép hai số hạng liền nhau thành $508:2=254$ cặp.\n\n$1-5+9-13+\\dots+2025-2029$\n\n$=(1-5)+(9-13)+\\dots+(2025-2029)$\n\nMỗi cặp có tổng bằng $-4$ nên:\n\n$=254.(-4)$\n\n$=-1016$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005497",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$, biết: $(x+1)^5=(x+1)^3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét riêng trường hợp cụm $x+1$ bằng 0, trường hợp còn lại đưa hai vế về cùng một thừa số khác 0 rồi tìm thừa số chưa biết.\n\n**Bước 1.** Viết luỹ thừa mũ 5 thành tích của luỹ thừa mũ 3 với luỹ thừa mũ 2 để thấy thừa số chung của hai vế.\n\n**Bước 2.** Xét trường hợp $x+1=0$ xem có thoả mãn đẳng thức không.\n\n**Bước 3.** Khi $x+1\\ne 0$, thừa số chung khác 0 nên tìm thừa số chưa biết bằng phép chia, được một luỹ thừa bậc hai bằng một số cụ thể.\n\n**Bước 4.** Tìm các số nguyên có bình phương bằng số đó (kể cả số âm) rồi suy ra $x$.\n\n**Chú ý:** không chia hai vế cho $(x+1)^3$ khi chưa xét trường hợp bằng 0, nếu không sẽ mất một nghiệm.\n\n**Phần 2. Trình bày**\n\n$(x+1)^5=(x+1)^3$\n\nTrường hợp 1: $x+1=0$.\n\nKhi đó $(x+1)^5=0$ và $(x+1)^3=0$ nên hai vế bằng nhau.\n\nSuy ra $x=-1$ thoả mãn.\n\nTrường hợp 2: $x+1\\ne 0$.\n\nTa có $(x+1)^5=(x+1)^3.(x+1)^2$ và $(x+1)^3=(x+1)^3.1$.\n\nĐẳng thức trở thành $(x+1)^3.(x+1)^2=(x+1)^3.1$.\n\nVì $(x+1)^3\\ne 0$ nên $(x+1)^2=1$.\n\nCác số nguyên có bình phương bằng 1 chỉ gồm $1$ và $-1$ (số nguyên khác $0$, $1$, $-1$ có bình phương từ 4 trở lên).\n\nNên $x+1=1$ hoặc $x+1=-1$.\n\nVới $x+1=1$ thì $x=1-1=0$.\n\nVới $x+1=-1$ thì $x=-1-1=-2$.\n\nVậy $x\\in\\{-2;-1;0\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005502",
+  "loai": "tu_luan",
+  "de": "Tìm các cặp số nguyên $(x;y)$ thoả mãn: $3x^2-20y=25$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** so sánh số dư khi chia cho 4 của hai số $3x^2$ và $25+20y$, hai số dư khác nhau nên không có cặp nào.\n\n**Bước 1.** Coi $3x^2$ là số bị trừ, tìm nó bằng hiệu cộng số trừ để được $3x^2=25+20y$, rồi tìm số dư của $25+20y$ khi chia cho 4.\n\n**Bước 2.** Xét hai trường hợp $x$ chẵn và $x$ lẻ, tìm số dư của $3x^2$ khi chia cho 4 trong mỗi trường hợp.\n\n**Bước 3.** So sánh số dư của hai vế: nếu không có trường hợp nào khớp thì kết luận không có cặp số nguyên nào.\n\n**Chú ý:** $x$ có thể là số nguyên âm nên đặt $x=2k$ hoặc $x=2k+1$ với $k$ là số nguyên.\n\n**Phần 2. Trình bày**\n\n$3x^2-20y=25$\n\nTa có $3x^2=25+20y$.\n\nVì $25=4.6+1$ chia 4 dư 1 và $20y\\vdots 4$\n\nnên $25+20y$ chia 4 dư 1.\n\nDo đó $3x^2$ phải chia 4 dư 1.\n\nXét $x$ chẵn, $x=2k$ ($k\\in\\mathbb{Z}$):\n\n$x^2=2k.2k=4k^2\\vdots 4$ nên $3x^2\\vdots 4$, tức là $3x^2$ chia 4 dư 0.\n\nKhông thoả mãn.\n\nXét $x$ lẻ, $x=2k+1$ ($k\\in\\mathbb{Z}$):\n\n$x^2=(2k+1).(2k+1)=2k.(2k+1)+(2k+1)=4k^2+4k+1=4.(k^2+k)+1$.\n\nSuy ra $3x^2=12.(k^2+k)+3=4.(3k^2+3k)+3$ chia 4 dư 3.\n\nKhông thoả mãn.\n\nCả hai trường hợp đều không cho số dư 1.\n\nVậy không có cặp số nguyên $(x;y)$ nào thoả mãn đề bài.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005505",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu thức $A=(-7).2^3+(-4).2^3+4.6$. Giá trị của $A$ là",
+  "lua_chon": [
+   "$-64$",
+   "$0$",
+   "$150$",
+   "$156$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính lũy thừa trước, rồi nhân, cuối cùng cộng các số nguyên.\n\n**Bước 1.** Tính $2^3$ để biểu thức chỉ còn các phép nhân và phép cộng.\n\n**Bước 2.** Thực hiện các phép nhân số nguyên, chú ý dấu của tích một số âm với một số dương.\n\n**Bước 3.** Cộng các kết quả theo quy tắc cộng số nguyên khác dấu và cùng dấu rồi đối chiếu phương án.\n\n**Chú ý:** tích của số âm và số dương là số âm.\n\n**Phần 2. Trình bày**\n\n$A=(-7).2^3+(-4).2^3+4.6$\n\n$A=(-7).8+(-4).8+24$\n\n$A=(-56)+(-32)+24$\n\n$A=-88+24$\n\n$A=-64$\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005506",
+  "loai": "trac_nghiem",
+  "de": "Tìm chữ số thích hợp ở dấu $*$ sao cho: $-12345>-\\overline{123*2}>-12361$.",
+  "lua_chon": [
+   "$4$",
+   "$5$",
+   "$6$",
+   "Không tìm được."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** với hai số nguyên âm, số nào có phần số tự nhiên lớn hơn thì nhỏ hơn.\n\n**Bước 1.** Bỏ dấu \"$-$\" của ba số âm để so sánh các phần số tự nhiên, nhớ đổi chiều dấu so sánh.\n\n**Bước 2.** Xác định số $\\overline{123*2}$ phải nằm giữa hai số tự nhiên nào.\n\n**Bước 3.** Xét chữ số hàng chục $*$ từ 0 đến 9 để chọn chữ số làm số nằm đúng khoảng đó.\n\n**Chú ý:** khi bỏ dấu \"$-$\" của các số âm thì dấu $>$ đổi thành dấu $<$.\n\n**Phần 2. Trình bày**\n\nVì $-12345>-\\overline{123*2}>-12361$ nên $12345<\\overline{123*2}<12361$.\n\nSố $\\overline{123*2}$ có chữ số hàng chục là $*$, các chữ số còn lại đã biết.\n\nNếu $*\\le 4$ thì $\\overline{123*2}\\le 12342<12345$ (loại).\n\nNếu $*\\ge 6$ thì $\\overline{123*2}\\ge 12362>12361$ (loại).\n\nVới $*=5$ thì $12345<12352<12361$ (thỏa mãn).\n\nVậy $*=5$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005508",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $-11+27-15-(17-11)$ bằng",
+  "lua_chon": [
+   "$25$",
+   "$-10$",
+   "$-5$",
+   "$10$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bỏ dấu ngoặc theo quy tắc dấu ngoặc, rồi cộng trừ các số nguyên lần lượt từ trái sang phải.\n\n**Bước 1.** Nhìn dấu đứng trước ngoặc $(17-11)$ là dấu \"$-$\" nên đổi dấu các số hạng trong ngoặc khi bỏ ngoặc.\n\n**Bước 2.** Cộng trừ các số nguyên theo thứ tự từ trái sang phải, giữ dấu của mỗi kết quả trung gian.\n\n**Bước 3.** Đối chiếu kết quả với bốn phương án.\n\n**Chú ý:** phải đổi dấu cả hai số hạng $17$ và $-11$ trong ngoặc.\n\n**Phần 2. Trình bày**\n\n$-11+27-15-(17-11)$\n\n$=-11+27-15-17+11$\n\n$=16-15-17+11$\n\n$=1-17+11$\n\n$=-16+11$\n\n$=-5$\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005509",
+  "loai": "trac_nghiem",
+  "de": "Tổng các số nguyên $x$ thỏa mãn $-24<x\\le 20$ là",
+  "lua_chon": [
+   "$-66$",
+   "$66$",
+   "$-90$",
+   "$90$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép các cặp số đối có tổng bằng 0, chỉ còn lại các số không có số đối.\n\n**Bước 1.** Liệt kê khoảng các số nguyên $x$ thỏa mãn, chú ý đầu mút nào lấy, đầu mút nào bỏ.\n\n**Bước 2.** Ghép từng cặp số đối nhau trong dãy, mỗi cặp có tổng bằng 0.\n\n**Bước 3.** Cộng các số còn lại không có số đối để được tổng.\n\n**Chú ý:** số $-24$ không thuộc tập hợp vì đề cho $-24<x$.\n\n**Phần 2. Trình bày**\n\nVì $-24<x\\le 20$ nên $x\\in\\{-23;-22;-21;-20;\\dots;-1;0;1;\\dots;20\\}$.\n\nCác cặp số đối $(-20;20)$, $(-19;19)$, $\\dots$, $(-1;1)$ đều có tổng bằng $0$.\n\nSố $0$ cộng thêm không đổi.\n\nCòn lại các số không có số đối là $-23$, $-22$, $-21$.\n\nTổng cần tìm là $-23+(-22)+(-21)=-66$.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005510",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $(-2).(-8).(-125).7$ là",
+  "lua_chon": [
+   "$14000$",
+   "$-14000$",
+   "$2000$",
+   "$-2000$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác định dấu của tích theo số thừa số âm, rồi nhân các phần số tự nhiên, nhóm các thừa số cho dễ tính.\n\n**Bước 1.** Đếm số thừa số âm để biết tích mang dấu gì.\n\n**Bước 2.** Nhân các phần số tự nhiên, ghép các thừa số để được số tròn như $8.125$.\n\n**Bước 3.** Đặt dấu cho kết quả rồi đối chiếu phương án.\n\n**Chú ý:** tích có số lẻ thừa số âm thì mang dấu âm.\n\n**Phần 2. Trình bày**\n\n$(-2).(-8).(-125).7$\n\n$=\\left[(-2).(-8)\\right].(-125).7$\n\n$=16.(-125).7$\n\n$=(-2000).7$\n\n$=-14000$\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005513",
+  "loai": "trac_nghiem",
+  "de": "Số nguyên âm lớn nhất có $4$ chữ số khác nhau là",
+  "lua_chon": [
+   "$-1000$",
+   "$-1023$",
+   "$-9999$",
+   "$-9876$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số nguyên âm càng lớn khi phần số tự nhiên của nó càng nhỏ.\n\n**Bước 1.** Đổi bài toán thành tìm số tự nhiên có 4 chữ số khác nhau nhỏ nhất.\n\n**Bước 2.** Chọn chữ số hàng nghìn nhỏ nhất khác 0, rồi các chữ số còn lại nhỏ nhất và khác nhau.\n\n**Bước 3.** Đặt dấu trừ đằng trước số vừa tìm và loại các phương án có chữ số lặp.\n\n**Chú ý:** $-1000$ có ba chữ số $0$ giống nhau nên không thỏa mãn.\n\n**Phần 2. Trình bày**\n\nSố nguyên âm lớn nhất tương ứng với số tự nhiên có $4$ chữ số khác nhau nhỏ nhất.\n\nChữ số hàng nghìn nhỏ nhất là $1$, rồi hàng trăm là $0$, hàng chục là $2$, hàng đơn vị là $3$.\n\nSố đó là $1023$.\n\nVậy số nguyên âm cần tìm là $-1023$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005515",
+  "loai": "trac_nghiem",
+  "de": "Cho biết năm sinh của một số nhà toán học:\nArchimedes: 287 TCN\nDescartes: 1596\nFermat: 1601\nPythagore: 570 TCN\nThales: 624 TCN\nLương Thế Vinh: 1441\nSắp xếp tên các nhà toán học theo thứ tự giảm dần của năm sinh ta được",
+  "lua_chon": [
+   "Fermat; Descartes; Lương Thế Vinh; Archimedes; Pythagore; Thales.",
+   "Fermat; Thales; Lương Thế Vinh; Descartes; Archimedes; Pythagore.",
+   "Thales; Lương Thế Vinh; Descartes; Archimedes; Pythagore; Fermat.",
+   "Lương Thế Vinh; Thales; Descartes; Archimedes; Pythagore; Fermat."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** năm trước Công nguyên (TCN) được biểu diễn bằng số nguyên âm, năm càng gần hiện tại thì số càng lớn.\n\n**Bước 1.** Viết các năm TCN thành số nguyên âm, các năm sau Công nguyên là số nguyên dương.\n\n**Bước 2.** So sánh để xếp các số theo thứ tự giảm dần, chú ý với số âm thì phần số lớn hơn lại nhỏ hơn.\n\n**Bước 3.** Ghi tên nhà toán học tương ứng theo thứ tự đó rồi đối chiếu phương án.\n\n**Chú ý:** \"giảm dần\" là xếp từ lớn đến bé.\n\n**Phần 2. Trình bày**\n\nĐổi năm sinh thành số nguyên: Archimedes $-287$; Descartes $1596$; Fermat $1601$; Pythagore $-570$; Thales $-624$; Lương Thế Vinh $1441$.\n\nTa có $1601>1596>1441>-287>-570>-624$.\n\nThứ tự giảm dần của năm sinh là Fermat; Descartes; Lương Thế Vinh; Archimedes; Pythagore; Thales.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005517",
+  "loai": "trac_nghiem",
+  "de": "Báo cáo kinh doanh 6 tháng đầu năm của cửa hàng An Bình được thống kê như sau (lợi nhuận tính theo triệu đồng):\nTháng 1: $45$\nTháng 2: $-10$\nTháng 3: $55$\nTháng 4: $40$\nTháng 5: $-20$\nTháng 6: $-10$\nTrong 6 tháng đầu năm, tháng nào cửa hàng có lợi nhuận cao nhất?",
+  "lua_chon": [
+   "Tháng 1.",
+   "Tháng 3.",
+   "Tháng 5.",
+   "Tháng 6."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số dương lớn hơn số âm, trong các số dương số nào lớn hơn thì lợi nhuận cao hơn.\n\n**Bước 1.** Chia các tháng thành nhóm có lãi (số dương) và nhóm bị lỗ (số âm).\n\n**Bước 2.** So sánh các số dương với nhau để tìm số lớn nhất.\n\n**Bước 3.** Tìm tháng ứng với số đó rồi đối chiếu với bốn phương án.\n\n**Chú ý:** tháng bị lỗ không thể có lợi nhuận cao nhất khi vẫn còn tháng có lãi.\n\n**Phần 2. Trình bày**\n\nCác tháng có lãi là Tháng 1: $45$; Tháng 3: $55$; Tháng 4: $40$.\n\nTa có $55>45>40$.\n\nCác tháng 2, 5, 6 có lợi nhuận âm nên nhỏ hơn các số trên.\n\nVậy lợi nhuận cao nhất là $55$ triệu đồng, ở Tháng 3.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005519",
+  "loai": "trac_nghiem",
+  "de": "Nam, An và Long chọn ba số nguyên. Tổng hai số của Nam và An bằng $11$, tổng hai số của An và Long bằng $3$ và tổng hai số của Nam và Long bằng $2$. Số nguyên mà Nam đã chọn là",
+  "lua_chon": [
+   "$11$",
+   "$-3$",
+   "$6$",
+   "$5$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng ba tổng từng cặp để được hai lần tổng ba số, từ đó suy ra từng số.\n\n**Bước 1.** Gọi ba số nguyên của Nam, An, Long rồi viết ba đẳng thức theo đề.\n\n**Bước 2.** Cộng vế với vế của ba đẳng thức để tìm tổng của cả ba số.\n\n**Bước 3.** Lấy tổng ba số trừ đi tổng hai số còn lại để tìm số của Nam.\n\n**Chú ý:** số của Nam là số hạng chung của hai tổng đã cho, nên trừ đúng tổng của An và Long.\n\n**Phần 2. Trình bày**\n\nGọi số của Nam, An, Long lần lượt là $a$, $b$, $c$.\n\nTheo đề: $a+b=11$; $b+c=3$; $a+c=2$.\n\nCộng ba đẳng thức theo vế ta được $(a+b)+(b+c)+(a+c)=11+3+2$.\n\nMà $(a+b)+(b+c)+(a+c)=2a+2b+2c=2.(a+b+c)$ nên $2.(a+b+c)=16$.\n\nSuy ra $a+b+c=16:2=8$.\n\nDo đó $a=(a+b+c)-(b+c)=8-3=5$.\n\nVậy Nam đã chọn số $5$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005520",
+  "loai": "trac_nghiem",
+  "de": "Một công nhân được trả lương theo sản phẩm, mỗi sản phẩm đúng tiêu chuẩn được trả $4000$ đồng nhưng nếu sản phẩm chưa đạt sẽ bị trừ $2000$ đồng. Sau một tháng công nhân đó làm được $1900$ sản phẩm đúng tiêu chuẩn và $42$ sản phẩm chưa đạt. Tiền lương tháng này của công nhân đó là",
+  "lua_chon": [
+   "$7600000$ đồng.",
+   "$7568000$ đồng.",
+   "$7516000$ đồng.",
+   "$7700000$ đồng."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền lương bằng tiền thưởng từ sản phẩm đạt cộng với tiền bị trừ, tiền bị trừ viết là số âm.\n\n**Bước 1.** Tính số tiền nhận được từ các sản phẩm đúng tiêu chuẩn.\n\n**Bước 2.** Tính số tiền bị trừ vì sản phẩm chưa đạt, viết bằng số âm.\n\n**Bước 3.** Cộng hai số tiền với nhau để được tiền lương rồi đối chiếu phương án.\n\n**Chú ý:** sản phẩm chưa đạt làm giảm lương, không được cộng vào.\n\n**Phần 2. Trình bày**\n\nTiền được trả cho sản phẩm đúng tiêu chuẩn là: $1900.4000=7600000$ (đồng).\n\nTiền bị trừ vì sản phẩm chưa đạt là: $42.(-2000)=-84000$ (đồng).\n\nTiền lương tháng này là: $7600000+(-84000)=7516000$ (đồng).\n\nVậy tiền lương tháng này của công nhân là $7516000$ đồng.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005522",
+  "loai": "trac_nghiem",
+  "de": "Biến đổi biểu thức $(-75).(33-12)+33.75$, ta có thể thu được",
+  "lua_chon": [
+   "$(-75).12$",
+   "$(-75).(-22)$",
+   "$75.12$",
+   "$(-72).33$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phá ngoặc bằng tính chất phân phối rồi nhóm các tích có thừa số $75$ giống nhau (kể cả dấu).\n\n**Bước 1.** Áp dụng tính chất phân phối của phép nhân đối với phép trừ để phá ngoặc.\n\n**Bước 2.** Nhận ra các tích có chung thừa số $75$ và cặp tích đối nhau.\n\n**Bước 3.** Rút gọn các tích đối nhau rồi so sánh với bốn phương án.\n\n**Chú ý:** $(-75).33$ và $33.75$ là hai số đối nhau nên cộng lại bằng $0$.\n\n**Phần 2. Trình bày**\n\n$(-75).(33-12)+33.75$\n\n$=(-75).33-(-75).12+33.75$\n\n$=-(75.33)+75.12+75.33$\n\n$=75.12$\n\nVậy biểu thức thu được là $75.12$.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005526",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $S=1+2-3-4+5+6-7-8+9+10-\\dots+2018-2019-2020+2021$ là",
+  "lua_chon": [
+   "$2020$",
+   "$2021$",
+   "$1$",
+   "$-1$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách số hạng đầu ra riêng, các số hạng còn lại ghép thành từng nhóm bốn số liên tiếp có tổng bằng nhau.\n\n**Bước 1.** Nhận ra quy luật dấu lặp lại sau mỗi bốn số hạng liên tiếp.\n\n**Bước 2.** Tách số hạng $1$ ra riêng để các số hạng còn lại chia vừa đủ thành nhóm bốn số.\n\n**Bước 3.** Tính tổng của một nhóm, đếm số nhóm rồi cộng với số hạng đã tách.\n\n**Chú ý:** kiểm tra nhóm cuối cùng có đúng dạng $2018-2019-2020+2021$ để khẳng định chia vừa đủ.\n\n**Phần 2. Trình bày**\n\n$S=1+(2-3-4+5)+(6-7-8+9)+\\dots+(2018-2019-2020+2021)$\n\nMỗi nhóm có tổng $2-3-4+5=0$, $6-7-8+9=0$, $\\dots$ nên mỗi nhóm bằng $0$.\n\nCác số hạng từ $2$ đến $2021$ có $2020$ số hạng nên có $2020:4=505$ nhóm.\n\nDo đó $S=1+0+0+\\dots+0=1$.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005527",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $-128+207-72+93$.",
+  "dap_an": "100",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các số hạng cùng dấu có tổng là số tròn trăm để tính nhanh.\n\n**Bước 1.** Xác định các số hạng âm và các số hạng dương của biểu thức.\n\n**Bước 2.** Ghép các số hạng sao cho tổng của chúng là số tròn chục hoặc tròn trăm.\n\n**Bước 3.** Cộng các kết quả theo quy tắc cộng hai số nguyên khác dấu.\n\n**Chú ý:** khi nhóm số hạng phải giữ nguyên dấu của từng số hạng.\n\n**Phần 2. Trình bày**\n\n$-128+207-72+93$\n\n$=(-128-72)+(207+93)$\n\n$=-200+300$\n\n$=100$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005528",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $-45+393+245-693$.",
+  "dap_an": "-100",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các cặp số hạng có hiệu hoặc tổng là số tròn trăm.\n\n**Bước 1.** Quan sát các chữ số đuôi để tìm cặp số hạng ghép được thành số tròn trăm.\n\n**Bước 2.** Ghép cặp thích hợp rồi tính từng nhóm.\n\n**Bước 3.** Cộng các kết quả của các nhóm với nhau.\n\n**Chú ý:** ghép số hạng cùng dấu của nó, số trừ coi là số hạng âm.\n\n**Phần 2. Trình bày**\n\n$-45+393+245-693$\n\n$=(-45+245)+(393-693)$\n\n$=200+(-300)$\n\n$=-100$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005529",
+  "loai": "tra_loi_ngan",
+  "de": "Tính hợp lí: $-474+(245-26)-(45-350)$.",
+  "dap_an": "50",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bỏ dấu ngoặc theo quy tắc rồi nhóm các số hạng để được số tròn trăm.\n\n**Bước 1.** Bỏ ngoặc, chú ý ngoặc có dấu trừ phía trước thì đổi dấu các số hạng trong ngoặc.\n\n**Bước 2.** Nhóm các số hạng có tổng hoặc hiệu là số tròn chục, tròn trăm.\n\n**Bước 3.** Tính từng nhóm rồi cộng các kết quả lại.\n\n**Chú ý:** dấu trừ trước ngoặc làm đổi dấu cả hai số hạng bên trong.\n\n**Phần 2. Trình bày**\n\n$-474+(245-26)-(45-350)$\n\n$=-474+245-26-45+350$\n\n$=(-474-26)+(245-45)+350$\n\n$=-500+200+350$\n\n$=50$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005547",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức: $A=\\dfrac{24.37+24.63}{8.65+8.35}$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút thừa số chung ở tử và ở mẫu để được các tổng tròn trăm, rồi thực hiện phép chia.\n\n**Bước 1.** Nhìn tử số, tìm thừa số chung và rút ra ngoài.\n\n**Bước 2.** Làm tương tự với mẫu số, tính các tổng tròn trăm trong ngoặc.\n\n**Bước 3.** Chia kết quả của tử cho kết quả của mẫu.\n\n**Chú ý:** biểu thức có gạch ngang là phép chia tử số cho mẫu số.\n\n**Phần 2. Trình bày**\n\nTử số: $24.37+24.63=24.(37+63)=24.100=2400$.\n\nMẫu số: $8.65+8.35=8.(65+35)=8.100=800$.\n\nDo đó $A=2400:800=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ }
+]

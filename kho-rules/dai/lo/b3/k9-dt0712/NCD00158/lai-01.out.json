@@ -1,0 +1,6 @@
+[
+ {"ma_cau": "T1090000001175", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00159 (làm chung rồi nghỉ + A nhanh hơn B 6 giờ, một ẩn, NDB00733)"},
+ {"ma_cau": "T1090000002131", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00159 (cùng quãng đường, hai thời gian cho sẵn, một ẩn)"},
+ {"ma_cau": "T1090000002216", "dang_bai_id": "NDB00710", "chac": "vua", "ly_do": "Hai ẩn, hai kịch bản đi/về nhưng ra bậc hai; không chắc 00710 hay chuyển động khác."},
+ {"ma_cau": "T1090000003209", "dang_bai_id": "NDB00711", "chac": "cao", "ly_do": "Hai xe ngược chiều gặp nhau; sổ nói rõ kể cả bài một ẩn thuộc 00711."}
+]

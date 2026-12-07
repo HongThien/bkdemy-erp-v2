@@ -1,0 +1,140 @@
+[
+ {
+  "ma_cau": "T1070000001496",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y$ nguyên thỏa mãn $\\left|x-5\\right|^{2024}+2y^2=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $\\left|x-5\\right|^{2024}$ và $2y^2$ đều là số tự nhiên (với $x,y$ nguyên) và có tổng bằng $3$ nên mỗi số chỉ nhận vài giá trị nhỏ.\n\n**Bước 1.** Nhận ra $2y^2$ là số chẵn nên $\\left|x-5\\right|^{2024}$ phải là số lẻ nhỏ hơn hoặc bằng $3$.\n\n**Bước 2.** Xét các giá trị của $\\left|x-5\\right|$ làm luỹ thừa $2024$ không vượt quá $3$.\n\n**Bước 3.** Với mỗi trường hợp tìm $y$ rồi $x$.\n\n**Phần 2. Trình bày**\n\nVì $\\left|x-5\\right|^{2024}\\ge0$ và $2y^2\\ge0$ có tổng bằng $3$ nên $\\left|x-5\\right|^{2024}\\le3$.\n\nNếu $\\left|x-5\\right|\\ge2$ thì $\\left|x-5\\right|^{2024}\\ge2^{2024}>3$ (loại), nên $\\left|x-5\\right|\\in\\{0;1\\}$.\n\nTH1: $\\left|x-5\\right|=0$ thì $2y^2=3$, suy ra $y^2=\\dfrac{3}{2}$ không là số chính phương nguyên (loại).\n\nTH2: $\\left|x-5\\right|=1$ thì $2y^2=2$, suy ra $y^2=1$ nên $y=1$ hoặc $y=-1$; còn $x-5=1$ hoặc $x-5=-1$ nên $x=6$ hoặc $x=4$.\n\nVậy $(x;y)\\in\\{(6;1);(6;-1);(4;1);(4;-1)\\}$."
+ },
+ {
+  "ma_cau": "T1070000001536",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $\\dfrac{\\left|-\\dfrac{4}{16}\\right|-0,(2)+\\dfrac{2}{11}}{\\sqrt{\\dfrac{49}{64}}-\\dfrac{7}{9}+0,(63)}-\\dfrac{\\left(-\\sqrt{\\dfrac{1}{3}}\\right)^2-0,25+\\dfrac{1}{5}}{1\\dfrac{1}{6}-0,875+\\dfrac{7}{10}}$",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tử và mẫu của mỗi phân thức lớn đều có dạng một số nhân với cùng một tổng, nên rút được thừa số chung.\n\n**Bước 1.** Đổi các số thập phân tuần hoàn $0,(2)$ và $0,(63)$ thành phân số.\n\n**Bước 2.** Khai căn, bỏ giá trị tuyệt đối và đưa mọi số hạng về phân số.\n\n**Bước 3.** Đặt thừa số chung ở tử và mẫu của từng phân thức rồi rút gọn.\n\n**Bước 4.** Tính hiệu hai kết quả thu được.\n\n**Phần 2. Trình bày**\n\n$0,(2)=\\dfrac{2}{9}$ (đặt $A=0,(2)$, $10A-A=2$) và $0,(63)=\\dfrac{63}{99}=\\dfrac{7}{11}$ (đặt $B=0,(63)$, $100B-B=63$).\n\nTử của phân thức thứ nhất: $\\left|-\\dfrac{4}{16}\\right|-0,(2)+\\dfrac{2}{11}=\\dfrac{1}{4}-\\dfrac{2}{9}+\\dfrac{2}{11}$.\n\nMẫu của phân thức thứ nhất: $\\sqrt{\\dfrac{49}{64}}-\\dfrac{7}{9}+0,(63)=\\dfrac{7}{8}-\\dfrac{7}{9}+\\dfrac{7}{11}=7.\\left(\\dfrac{1}{8}-\\dfrac{1}{9}+\\dfrac{1}{11}\\right)$.\n\nVì $\\dfrac{1}{4}-\\dfrac{2}{9}+\\dfrac{2}{11}=2.\\left(\\dfrac{1}{8}-\\dfrac{1}{9}+\\dfrac{1}{11}\\right)$ nên phân thức thứ nhất bằng $\\dfrac{2}{7}$.\n\nTử của phân thức thứ hai: $\\left(-\\sqrt{\\dfrac{1}{3}}\\right)^2-0,25+\\dfrac{1}{5}=\\dfrac{1}{3}-\\dfrac{1}{4}+\\dfrac{1}{5}$.\n\nMẫu của phân thức thứ hai: $1\\dfrac{1}{6}-0,875+\\dfrac{7}{10}=\\dfrac{7}{6}-\\dfrac{7}{8}+\\dfrac{7}{10}=7.\\left(\\dfrac{1}{6}-\\dfrac{1}{8}+\\dfrac{1}{10}\\right)$.\n\nVì $\\dfrac{1}{3}-\\dfrac{1}{4}+\\dfrac{1}{5}=2.\\left(\\dfrac{1}{6}-\\dfrac{1}{8}+\\dfrac{1}{10}\\right)$ nên phân thức thứ hai cũng bằng $\\dfrac{2}{7}$.\n\nVậy biểu thức bằng $\\dfrac{2}{7}-\\dfrac{2}{7}=0$."
+ },
+ {
+  "ma_cau": "T1070000003598",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{1}{25}-0,6\\right):\\sqrt{\\dfrac{49}{144}}-\\dfrac{11}{5}+\\left|\\dfrac{-3}{7}\\right|:\\left(-3\\right)^2+1\\dfrac{2}{3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính ngoặc, khai căn, giá trị tuyệt đối và luỹ thừa trước, rồi các phép chia, cuối cùng cộng trừ.\n\n**Bước 1.** Đổi $0,6$ và hỗn số ra phân số, tính căn, giá trị tuyệt đối và $\\left(-3\\right)^2$.\n\n**Bước 2.** Thực hiện hai phép chia bằng cách nhân với phân số nghịch đảo.\n\n**Bước 3.** Quy đồng bốn phân số về mẫu chung $525$ rồi cộng trừ.\n\n**Phần 2. Trình bày**\n\n$\\left(\\dfrac{1}{25}-0,6\\right):\\sqrt{\\dfrac{49}{144}}-\\dfrac{11}{5}+\\left|\\dfrac{-3}{7}\\right|:\\left(-3\\right)^2+1\\dfrac{2}{3}$\n\n$=\\left(\\dfrac{1}{25}-\\dfrac{15}{25}\\right):\\dfrac{7}{12}-\\dfrac{11}{5}+\\dfrac{3}{7}:9+\\dfrac{5}{3}$\n\n$=\\dfrac{-14}{25}.\\dfrac{12}{7}-\\dfrac{11}{5}+\\dfrac{3}{7}.\\dfrac{1}{9}+\\dfrac{5}{3}$\n\n$=\\dfrac{-24}{25}-\\dfrac{11}{5}+\\dfrac{1}{21}+\\dfrac{5}{3}$\n\n$=\\dfrac{-504}{525}-\\dfrac{1155}{525}+\\dfrac{25}{525}+\\dfrac{875}{525}$\n\n$=\\dfrac{-759}{525}$\n\n$=\\dfrac{-253}{175}$"
+ },
+ {
+  "ma_cau": "T107000000835",
+  "loai": "tu_luan",
+  "de": "Viết các số hữu tỉ sau thành số thập phân vô hạn tuần hoàn hoặc số thập phân hữu hạn: $\\dfrac{-2}{15}$; $\\dfrac{4}{7}$; $\\dfrac{-3}{50}$; $\\dfrac{15}{36}$; $\\dfrac{81}{125}$; $\\dfrac{45}{72}$; $\\dfrac{-1247}{500}$; $\\dfrac{-77}{1350}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn mỗi phân số rồi nhìn mẫu để biết kết quả hữu hạn hay vô hạn tuần hoàn, sau đó thực hiện phép chia tử cho mẫu.\n\n**Bước 1.** Rút gọn từng phân số về dạng tối giản có mẫu dương, vì điều kiện nhận biết chỉ đúng cho phân số tối giản.\n\n**Bước 2.** Phân tích mẫu ra thừa số nguyên tố để dự đoán kết quả là số thập phân hữu hạn hay vô hạn tuần hoàn.\n\n**Bước 3.** Thực hiện phép chia tử cho mẫu đến khi phép chia dừng hoặc thấy các chữ số lặp lại.\n\n**Bước 4.** Với số vô hạn tuần hoàn, viết chu kì trong dấu ngoặc tròn, chú ý chữ số nào đứng trước chu kì.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{-2}{15}$ có mẫu $15=3.5$ có ước nguyên tố $3$ nên là số thập phân vô hạn tuần hoàn: $\\dfrac{-2}{15}=-0,1(3)$\n\n$\\dfrac{4}{7}$ có mẫu $7$ nên là số thập phân vô hạn tuần hoàn: $\\dfrac{4}{7}=0,(571428)$\n\n$\\dfrac{-3}{50}$ có mẫu $50=2.5^2$ chỉ có ước nguyên tố $2$ và $5$ nên là số thập phân hữu hạn: $\\dfrac{-3}{50}=-0,06$\n\n$\\dfrac{15}{36}=\\dfrac{5}{12}$ có mẫu $12=2^2.3$ có ước nguyên tố $3$ nên là số thập phân vô hạn tuần hoàn: $\\dfrac{15}{36}=0,41(6)$\n\n$\\dfrac{81}{125}$ có mẫu $125=5^3$ nên là số thập phân hữu hạn: $\\dfrac{81}{125}=0,648$\n\n$\\dfrac{45}{72}=\\dfrac{5}{8}$ có mẫu $8=2^3$ nên là số thập phân hữu hạn: $\\dfrac{45}{72}=0,625$\n\n$\\dfrac{-1247}{500}$ có mẫu $500=2^2.5^3$ nên là số thập phân hữu hạn: $\\dfrac{-1247}{500}=-2,494$\n\n$\\dfrac{-77}{1350}$ có mẫu $1350=2.3^3.5^2$ có ước nguyên tố $3$ nên là số thập phân vô hạn tuần hoàn: $\\dfrac{-77}{1350}=-0,05(703)$"
+ },
+ {
+  "ma_cau": "T107000000837",
+  "loai": "tu_luan",
+  "de": "Dựa vào kết quả $\\dfrac{1}{9}=0,(1)$; $\\dfrac{1}{99}=0,(01)$; $\\dfrac{1}{999}=0,(001)$; $\\ldots$ Viết các số hữu tỉ sau về dạng số thập phân: $\\dfrac{5}{9}$; $\\dfrac{21}{99}$; $\\dfrac{123}{999}$; $\\dfrac{230}{99900}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết mỗi phân số thành tích của một số nguyên với $\\dfrac{1}{9}$, $\\dfrac{1}{99}$ hoặc $\\dfrac{1}{999}$ rồi dùng kết quả đã cho ở đề.\n\n**Bước 1.** Tách tử và mẫu của từng phân số để thấy nó bằng một số nguyên nhân với $\\dfrac{1}{9}$, $\\dfrac{1}{99}$ hoặc $\\dfrac{1}{999}$.\n\n**Bước 2.** Thay các phân số đó bằng số thập phân tuần hoàn đã cho rồi nhân với số nguyên, chú ý các chữ số trong chu kì.\n\n**Bước 3.** Với phân số có mẫu $99900$, tách thành thương của $\\dfrac{230}{999}$ cho $100$ để dấu phẩy dịch sang trái hai chữ số, rồi viết lại vài chữ số đầu để chu kì bắt đầu sớm nhất có thể.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{5}{9}=5.\\dfrac{1}{9}=5.0,(1)=0,(5)$\n\n$\\dfrac{21}{99}=21.\\dfrac{1}{99}=21.0,(01)=0,(21)$\n\n$\\dfrac{123}{999}=123.\\dfrac{1}{999}=123.0,(001)=0,(123)$\n\n$\\dfrac{230}{99900}=\\dfrac{230}{999}:100=0,(230):100=0,0023023\\ldots=0,0(023)$"
+ },
+ {
+  "ma_cau": "T107000000840",
+  "loai": "tu_luan",
+  "de": "a) Chữ số thập phân thứ $2023$ sau dấu \",\" của số hữu tỉ $\\dfrac{1}{13}$ được viết dưới dạng số thập phân vô hạn tuần hoàn là chữ số nào?\nb) Chữ số thập phân thứ $105$ sau dấu \",\" của số hữu tỉ $\\dfrac{1}{7}$ được viết dưới dạng số thập phân vô hạn tuần hoàn là chữ số nào?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết phân số thành số thập phân vô hạn tuần hoàn, tìm độ dài chu kì, rồi dùng phép chia có dư để biết chữ số cần tìm đứng ở vị trí nào trong chu kì.\n\n**Bước 1.** Thực hiện phép chia tử cho mẫu và ghi lại các số dư; số dư nào xuất hiện lần thứ hai thì các chữ số bắt đầu lặp lại.\n\n**Bước 2.** Viết số thập phân dưới dạng có chu kì trong ngoặc và đếm số chữ số của chu kì.\n\n**Bước 3.** Chia số thứ tự cần tìm cho độ dài chu kì; số dư cho biết chữ số đó đứng thứ mấy trong chu kì, còn nếu chia hết thì đó là chữ số cuối của chu kì.\n\n**Bước 4.** Làm lần lượt cho câu a) với $\\dfrac{1}{13}$ và câu b) với $\\dfrac{1}{7}$, đọc chữ số ở vị trí tìm được rồi kết luận.\n\n**Phần 2. Trình bày**\n\na) Thực hiện phép chia $1$ cho $13$:\n\n$10:13=0$ dư $10$; $100:13=7$ dư $9$; $90:13=6$ dư $12$; $120:13=9$ dư $3$; $30:13=2$ dư $4$; $40:13=3$ dư $1$\n\nSau $6$ chữ số số dư lại là $1$ nên các chữ số lặp lại. Vậy $\\dfrac{1}{13}=0,(076923)$ có chu kì gồm $6$ chữ số.\n\nTa có $2023=6.337+1$ nên chữ số thập phân thứ $2023$ là chữ số thứ nhất của chu kì, tức là $0$.\n\nVậy chữ số thập phân thứ $2023$ của $\\dfrac{1}{13}$ là $0$.\n\nb) Thực hiện phép chia $1$ cho $7$:\n\n$10:7=1$ dư $3$; $30:7=4$ dư $2$; $20:7=2$ dư $6$; $60:7=8$ dư $4$; $40:7=5$ dư $5$; $50:7=7$ dư $1$\n\nSau $6$ chữ số số dư lại là $1$ nên các chữ số lặp lại. Vậy $\\dfrac{1}{7}=0,(142857)$ có chu kì gồm $6$ chữ số.\n\nTa có $105=6.17+3$ nên chữ số thập phân thứ $105$ là chữ số thứ ba của chu kì, tức là $2$.\n\nVậy chữ số thập phân thứ $105$ của $\\dfrac{1}{7}$ là $2$."
+ },
+ {
+  "ma_cau": "T107000000843",
+  "loai": "tu_luan",
+  "de": "Viết thương mỗi phép chia sau dưới dạng số thập phân vô hạn tuần hoàn (dùng dấu ngoặc để nhận rõ chu kì): $1:11$; $7:37$; $4,3:99$; $18,7:6,6$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa mỗi thương về phép chia hai số nguyên rồi chia từng chữ số cho tới khi số dư lặp lại để tìm chu kì.\n\n**Bước 1.** Với phép chia có số thập phân, nhân số bị chia và số chia với cùng một luỹ thừa của $10$ để cả hai đều là số nguyên.\n\n**Bước 2.** Rút gọn phân số tương ứng nếu được, rồi chia tử cho mẫu theo từng chữ số.\n\n**Bước 3.** Theo dõi số dư, khi gặp lại số dư đã có thì các chữ số bắt đầu lặp lại.\n\n**Bước 4.** Viết thương dưới dạng có chu kì trong ngoặc, phần không lặp nếu có đứng trước ngoặc.\n\n**Phần 2. Trình bày**\n\n$1:11=0,0909\\ldots=0,(09)$\n\n$7:37=0,189189\\ldots=0,(189)$\n\n$4,3:99=43:990=0,04343\\ldots=0,0(43)$\n\n$18,7:6,6=187:66=17:6=2,8333\\ldots=2,8(3)$"
+ },
+ {
+  "ma_cau": "T107000000844",
+  "loai": "tra_loi_ngan",
+  "de": "Chữ số thập phân thứ $221$ sau dấu \",\" của số hữu tỉ $\\dfrac{3}{13}$ được viết dưới dạng số thập phân vô hạn tuần hoàn là chữ số nào?",
+  "dap_an": "6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm chu kì của $\\dfrac{3}{13}$ bằng phép chia có dư rồi dùng số dư của phép chia $221$ cho độ dài chu kì để biết vị trí chữ số cần tìm.\n\n**Bước 1.** Chia $3$ cho $13$ và ghi lại các số dư để biết sau bao nhiêu chữ số thì các chữ số bắt đầu lặp lại.\n\n**Bước 2.** Viết số thập phân dưới dạng có chu kì trong ngoặc và đếm số chữ số của chu kì.\n\n**Bước 3.** Chia $221$ cho độ dài chu kì, số dư cho biết chữ số cần tìm đứng thứ mấy trong chu kì.\n\n**Bước 4.** Đọc chữ số ở vị trí đó trong chu kì rồi kết luận.\n\n**Phần 2. Trình bày**\n\nThực hiện phép chia $3$ cho $13$:\n\n$30:13=2$ dư $4$; $40:13=3$ dư $1$; $10:13=0$ dư $10$; $100:13=7$ dư $9$; $90:13=6$ dư $12$; $120:13=9$ dư $3$\n\nSau $6$ chữ số số dư lại là $3$ nên các chữ số lặp lại. Vậy $\\dfrac{3}{13}=0,(230769)$ có chu kì gồm $6$ chữ số.\n\nTa có $221=6.36+5$ nên chữ số thập phân thứ $221$ là chữ số thứ năm của chu kì, tức là $6$.\n\nVậy chữ số thập phân thứ $221$ của $\\dfrac{3}{13}$ là $6$."
+ },
+ {
+  "ma_cau": "T107000000847",
+  "loai": "trac_nghiem",
+  "de": "Chọn phát biểu đúng.",
+  "lua_chon": [
+   "Một số $a$ không âm có $2$ căn bậc hai số học.",
+   "Với mọi số $a$ không âm thì $\\left(\\sqrt{a}\\right)^2=a$.",
+   "Với mọi số $a$, ta luôn có $\\sqrt{a}>0$.",
+   "Căn bậc hai số học của $9$ là $3$ và $-3$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** căn bậc hai số học của số $a\\ge0$ là số không âm $x$ thoả mãn $x^2=a$, nên nó chỉ có một giá trị duy nhất.\n\n**Bước 1.** Nhớ định nghĩa căn bậc hai số học: chỉ xét với số không âm và kết quả cũng không âm.\n\n**Bước 2.** Kiểm tra từng phương án có nói đúng về số lượng căn bậc hai số học và dấu của nó hay không.\n\n**Bước 3.** Xét phương án có luỹ thừa $\\left(\\sqrt{a}\\right)^2$ và kiểm bằng định nghĩa, chú ý điều kiện của $a$.\n\n**Phần 2. Trình bày**\n\nSố $a\\ge0$ chỉ có một căn bậc hai số học là $\\sqrt{a}$ nên A sai.\n\nVới $a\\ge0$ thì $\\sqrt{a}$ là số không âm có bình phương bằng $a$, nên $\\left(\\sqrt{a}\\right)^2=a$, vậy B đúng.\n\nVới $a<0$ thì $\\sqrt{a}$ không có nghĩa, còn với $a=0$ thì $\\sqrt{0}=0$ không lớn hơn $0$, nên C sai.\n\nCăn bậc hai số học của $9$ chỉ là $3$ (số không âm) nên D sai.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T107000000879",
+  "loai": "trac_nghiem",
+  "de": "Phân số $\\dfrac{7}{99}$ được viết dưới dạng số thập phân là",
+  "lua_chon": [
+   "$0,(7)$",
+   "$0,(07)$",
+   "$0,07$",
+   "$0,(70)$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia tử cho mẫu để tìm phần thập phân, rồi xác định đúng nhóm chữ số lặp lại, kể cả chữ số $0$ đứng trước.\n\n**Bước 1.** Thực hiện phép chia tử cho mẫu và ghi lại vài chữ số thập phân đầu tiên.\n\n**Bước 2.** Xác định chu kì: nhóm chữ số nhỏ nhất bắt đầu lặp lại ngay sau dấu phẩy.\n\n**Bước 3.** Viết chu kì trong ngoặc tròn, chú ý giữ cả chữ số $0$ ở đầu chu kì, rồi chọn phương án đúng.\n\n**Phần 2. Trình bày**\n\n$7:99=0,070707\\ldots$\n\nHai chữ số $07$ lặp lại mãi nên chu kì là $07$.\n\nDo đó $\\dfrac{7}{99}=0,(07)$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "07702220320302078",
+  "loai": "tra_loi_ngan",
+  "de": "Tính: $\\left|-\\dfrac{7}{32}\\right|\\cdot\\sqrt{64}-0,2:\\dfrac{2}{5}+(2027)^0$.",
+  "dap_an": "\\dfrac{9}{4}",
+  "loi_giai": "$\\left|-\\dfrac{7}{32}\\right|\\cdot\\sqrt{64}-0,2:\\dfrac{2}{5}+(2027)^0$\n$=\\dfrac{7}{32}\\cdot8-\\dfrac{1}{5}:\\dfrac{2}{5}+1$\n$=\\dfrac{7}{4}-\\dfrac{1}{2}+1$\n$=\\dfrac{9}{4}$."
+ },
+ {
+  "ma_cau": "07702220320302080",
+  "loai": "tra_loi_ngan",
+  "de": "Tính: $\\left|-\\dfrac{13}{60}\\right|\\cdot\\sqrt{144}-0,25:\\dfrac{1}{2}+(2029)^0$.",
+  "dap_an": "\\dfrac{31}{10}",
+  "loi_giai": "$\\left|-\\dfrac{13}{60}\\right|\\cdot\\sqrt{144}-0,25:\\dfrac{1}{2}+(2029)^0$\n$=\\dfrac{13}{60}\\cdot12-\\dfrac{1}{4}:\\dfrac{1}{2}+1$\n$=\\dfrac{13}{5}-\\dfrac{1}{2}+1$\n$=\\dfrac{31}{10}$."
+ },
+ {
+  "ma_cau": "07702220320302016",
+  "loai": "tra_loi_ngan",
+  "de": "Tính: $\\left(-\\dfrac{3}{2}\\right)^2\\cdot|0,4|-\\sqrt{\\dfrac{9}{16}}:\\left|\\dfrac{3}{2}\\right|+(-2026)^0$.",
+  "dap_an": "\\dfrac{7}{5}",
+  "loi_giai": "$\\left(-\\dfrac{3}{2}\\right)^2\\cdot|0,4|-\\sqrt{\\dfrac{9}{16}}:\\left|\\dfrac{3}{2}\\right|+(-2026)^0$\n$=\\dfrac{9}{4}\\cdot\\dfrac{2}{5}-\\dfrac{3}{4}:\\dfrac{3}{2}+1$\n$=\\dfrac{9}{10}-\\dfrac{1}{2}+1$\n$=\\dfrac{7}{5}$."
+ },
+ {
+  "ma_cau": "07702202202045",
+  "loai": "tra_loi_ngan",
+  "de": "Tính: $\\sqrt{\\dfrac{81}{100}}+\\left(-\\dfrac{1}{5}\\right)^3-\\dfrac{4}{5}$.",
+  "dap_an": "\\dfrac{23}{250}",
+  "loi_giai": "$\\sqrt{\\dfrac{81}{100}}+\\left(-\\dfrac{1}{5}\\right)^3-\\dfrac{4}{5}$\n$=\\dfrac{9}{10}-\\dfrac{1}{125}-\\dfrac{4}{5}$\n$=\\dfrac{1}{10}-\\dfrac{1}{125}$\n$=\\dfrac{25}{250}-\\dfrac{2}{250}$\n$=\\dfrac{23}{250}$."
+ },
+ {
+  "ma_cau": "0770222204220402025",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biểu thức $A=(3x-6)^2-(6x-12)^2-|x+2y-8|+2026$. Tìm $x,y$ để $A=2026$.",
+  "dap_an": "x=2, y=3",
+  "loi_giai": "$A=2026$\n$\\Rightarrow (3x-6)^2-(6x-12)^2-|x+2y-8|+2026=2026$\n$\\Rightarrow (3x-6)^2-(6x-12)^2-|x+2y-8|=0$\n$\\Rightarrow (3x-6)^2-[2(3x-6)]^2-|x+2y-8|=0$\n$\\Rightarrow (3x-6)^2-4(3x-6)^2-|x+2y-8|=0$\n$\\Rightarrow -3(3x-6)^2-|x+2y-8|=0$\nVì $-3(3x-6)^2\\le0$; $-|x+2y-8|\\le0\\Rightarrow -3(3x-6)^2-|x+2y-8|\\le0$.\nDấu bằng xảy ra khi $\\left\\{\\begin{array}{l}-3(3x-6)^2=0\\\\-|x+2y-8|=0\\end{array}\\right.\\Rightarrow\\left\\{\\begin{array}{l}3x-6=0\\\\x+2y-8=0\\end{array}\\right.\\Rightarrow\\left\\{\\begin{array}{l}x=2\\\\y=3\\end{array}\\right.$.\nVậy $x=2$; $y=3$ thì $A=2026$."
+ },
+ {
+  "ma_cau": "T1070204011089",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm GTLN của biểu thức: $A=5+\\dfrac{8}{(x+2)^2+|y-1|+2}$.",
+  "dap_an": "9",
+  "loi_giai": "Ta có: $(x+2)^2\\ge0$; $|y-1|\\ge0$.\n$\\Rightarrow (x+2)^2+|y-1|\\ge0$.\n$\\Rightarrow (x+2)^2+|y-1|+2\\ge2$.\n$\\Rightarrow \\dfrac{8}{(x+2)^2+|y-1|+2}\\le\\dfrac{8}{2}$.\n$\\Rightarrow 5+\\dfrac{8}{(x+2)^2+|y-1|+2}\\le5+4$.\n$\\Rightarrow A\\le9$.\nDấu bằng xảy ra khi $\\left\\{\\begin{array}{l}(x+2)^2=0\\\\|y-1|=0\\end{array}\\right.\\Rightarrow\\left\\{\\begin{array}{l}x+2=0\\\\y-1=0\\end{array}\\right.\\Rightarrow\\left\\{\\begin{array}{l}x=-2\\\\y=1\\end{array}\\right.$\nVậy GTLN của biểu thức $A$ là $9$ khi $x=-2$ và $y=1$."
+ },
+ {
+  "ma_cau": "T1070000002402",
+  "loai": "tra_loi_ngan",
+  "de": "Tính $A=\\dfrac{1}{\\sqrt{4}\\cdot\\sqrt{9}}+\\dfrac{1}{\\sqrt{9}\\cdot\\sqrt{16}}+\\dfrac{1}{\\sqrt{16}\\cdot\\sqrt{25}}+\\dots+\\dfrac{1}{\\sqrt{961}\\cdot\\sqrt{1024}}$.",
+  "dap_an": "$\\dfrac{15}{32}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính các căn bậc hai trước để mẫu là tích hai số cách đều, rồi tách mỗi số hạng thành hiệu hai phân số để triệt tiêu.\n\n**Bước 1.** Tính các căn bậc hai: $\\sqrt{a^2}=a$ với $a\\ge 0$.\n\n**Bước 2.** Tách mỗi số hạng bằng công thức $\\dfrac{k}{n(n+k)}=\\dfrac{1}{n}-\\dfrac{1}{n+k}$.\n\n**Bước 3.** Cộng lại, các số hạng ở giữa triệt tiêu, chỉ còn số hạng đầu và số hạng cuối.\n\n**Phần 2. Trình bày**\n\nVì $\\sqrt{4}=2$, $\\sqrt{9}=3$, ..., $\\sqrt{961}=31$, $\\sqrt{1024}=32$ nên\n\n$A=\\dfrac{1}{2\\cdot3}+\\dfrac{1}{3\\cdot4}+\\dfrac{1}{4\\cdot5}+\\dots+\\dfrac{1}{31\\cdot32}$\n\n$A=(\\dfrac{1}{2}-\\dfrac{1}{3})+(\\dfrac{1}{3}-\\dfrac{1}{4})+\\dots+(\\dfrac{1}{31}-\\dfrac{1}{32})$\n\n$A=\\left(\\dfrac{1}{2}-\\dfrac{1}{32}\\right)=\\dfrac{15}{32}$.\n\nVậy $A=\\dfrac{15}{32}$."
+ },
+ {
+  "ma_cau": "T107000000031",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $2+\\left[\\left(-\\dfrac{2}{5}\\right)^2+3-\\dfrac{4}{\\sqrt{9^2}}\\right]-\\left(6-1,2(4)-\\dfrac{21}{25}\\right)$;",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi $1,2(4)$ ra phân số, khai căn $\\sqrt{9^2}$ và tính luỹ thừa trước, rồi tính từng ngoặc từ trong ra ngoài.\n\n**Bước 1.** Đổi $1,2(4)$ ra phân số bằng cách nhân với 10 và 100 rồi trừ hai vế.\n\n**Bước 2.** Tính luỹ thừa $\\left(-\\dfrac{2}{5}\\right)^2$ và căn $\\sqrt{9^2}$ để thay vào biểu thức.\n\n**Bước 3.** Tính giá trị trong dấu ngoặc vuông và dấu ngoặc tròn riêng, quy đồng về mẫu chung 225.\n\n**Bước 4.** Cộng trừ các kết quả với số 2 ở đầu và rút gọn.\n\n**Phần 2. Trình bày**\n\nĐặt $c=1,2(4)$. Ta có $10c=12,(4)$ và $100c=124,(4)$.\n\n$100c-10c=124,(4)-12,(4)$\n\n$90c=112$\n\n$c=\\dfrac{112}{90}=\\dfrac{56}{45}$\n\nVì $9^2=81$ nên $\\sqrt{9^2}=9$.\n\n$2+\\left[\\left(-\\dfrac{2}{5}\\right)^2+3-\\dfrac{4}{\\sqrt{9^2}}\\right]-\\left(6-1,2(4)-\\dfrac{21}{25}\\right)$\n\n$=2+\\left[\\dfrac{4}{25}+3-\\dfrac{4}{9}\\right]-\\left(6-\\dfrac{56}{45}-\\dfrac{21}{25}\\right)$\n\n$=2+\\dfrac{36+675-100}{225}-\\dfrac{1350-280-189}{225}$\n\n$=2+\\dfrac{611}{225}-\\dfrac{881}{225}$\n\n$=2-\\dfrac{270}{225}$\n\n$=2-\\dfrac{6}{5}$\n\n$=\\dfrac{4}{5}$"
+ },
+ {
+  "ma_cau": "T1070000002437",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các phân số $\\dfrac{9}{32};\\ \\dfrac{2}{7};\\ \\dfrac{11}{18};\\ -\\dfrac{5}{12};\\ \\dfrac{7}{12};\\ \\dfrac{7}{10}$. Hỏi có bao nhiêu phân số viết được dưới dạng số thập phân vô hạn tuần hoàn?",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn phân số về tối giản (mẫu dương) rồi phân tích mẫu ra thừa số nguyên tố: mẫu chỉ có ước nguyên tố $2$ hoặc $5$ thì viết được dưới dạng số thập phân hữu hạn, có ước nguyên tố khác $2$ và $5$ thì là số thập phân vô hạn tuần hoàn.\n\n**Bước 1.** Rút gọn từng phân số (nếu rút gọn được).\n\n**Bước 2.** Phân tích mẫu của phân số tối giản ra thừa số nguyên tố.\n\n**Bước 3.** Xét mẫu có ước nguyên tố nào khác $2$ và $5$ hay không để kết luận từng phân số.\n\n**Bước 4.** Đếm hoặc liệt kê theo yêu cầu của đề.\n\n**Phần 2. Trình bày**\n\nMẫu $32=2^5$ chỉ có ước nguyên tố $2$ hoặc $5$, nên $\\dfrac{9}{32}$ viết được dưới dạng số thập phân hữu hạn.\n\nMẫu $7$ có ước nguyên tố $7$ khác $2$ và $5$, nên $\\dfrac{2}{7}$ viết được dưới dạng số thập phân vô hạn tuần hoàn.\n\nMẫu $18=2.3^2$ có ước nguyên tố $3$ khác $2$ và $5$, nên $\\dfrac{11}{18}$ viết được dưới dạng số thập phân vô hạn tuần hoàn.\n\nMẫu $12=2^2.3$ có ước nguyên tố $3$ khác $2$ và $5$, nên $-\\dfrac{5}{12}$ viết được dưới dạng số thập phân vô hạn tuần hoàn.\n\nMẫu $12=2^2.3$ có ước nguyên tố $3$ khác $2$ và $5$, nên $\\dfrac{7}{12}$ viết được dưới dạng số thập phân vô hạn tuần hoàn.\n\nMẫu $10=2.5$ chỉ có ước nguyên tố $2$ hoặc $5$, nên $\\dfrac{7}{10}$ viết được dưới dạng số thập phân hữu hạn.\n\nVậy có 4 phân số viết được dưới dạng số thập phân vô hạn tuần hoàn."
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "ma_cau": "T108000000571",
+  "tu": "NCD00154",
+  "ve": "NCD00153",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00153 — nhóm đặt nhân tử chung rồi thay giả thiết, không HĐT (tính giá trị)"
+ },
+ {
+  "ma_cau": "T108000000603",
+  "tu": "NCD00154",
+  "ve": "NCD00153",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00153 — thu gọn, tính giá trị, tìm nguyên bằng nhóm nhân tử, không HĐT chính"
+ },
+ {
+  "ma_cau": "T108000000021",
+  "tu": "NCD00154",
+  "ve": "NCD00153",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00153 — nhân đa thức rồi thay 2x=a+b+c, không HĐT"
+ }
+]

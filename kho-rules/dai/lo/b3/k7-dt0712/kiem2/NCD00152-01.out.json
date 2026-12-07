@@ -1,0 +1,21 @@
+[
+{"ma_cau": "T1070000001496", "dang_bai_id": "NDB01340", "chac": "cao", "ly_do": "Nghiệm nguyên |x−5|^2024 + 2y^2 = 3 — đúng ví dụ ghi trong Nhận của 01340."},
+{"ma_cau": "T1070000001536", "dang_bai_id": "NDB00934", "chac": "cao", "ly_do": "Biểu thức số có GTTĐ kèm căn, STP tuần hoàn, phân số tầng."},
+{"ma_cau": "T1070000003598", "dang_bai_id": "NDB00934", "chac": "cao", "ly_do": "Biểu thức số có |−3/7| kèm căn, luỹ thừa và các phép tính khác."},
+{"ma_cau": "T107000000835", "dang_bai_id": "NDB00443", "chac": "cao", "ly_do": "Phải viết phân số ra số thập phân, ghi chu kì trong ngoặc."},
+{"ma_cau": "T107000000837", "dang_bai_id": "NDB00443", "chac": "cao", "ly_do": "Viết phân số mẫu 9, 99, 999 thành STP tuần hoàn có chu kì."},
+{"ma_cau": "T107000000840", "dang_bai_id": "NDB00443", "chac": "cao", "ly_do": "Tìm chữ số thập phân thứ n nhờ chu kì của 1/13, 1/7."},
+{"ma_cau": "T107000000843", "dang_bai_id": "NDB00443", "chac": "cao", "ly_do": "Viết thương phép chia dưới dạng STP tuần hoàn, ngoặc chu kì."},
+{"ma_cau": "T107000000844", "dang_bai_id": "NDB00443", "chac": "cao", "ly_do": "Tìm chữ số thập phân thứ 221 của 3/13 nhờ chu kì."},
+{"ma_cau": "T107000000847", "dang_bai_id": "NDB00449", "chac": "cao", "ly_do": "Lí thuyết, định nghĩa căn bậc hai số học; không có tập R."},
+{"ma_cau": "T107000000879", "dang_bai_id": "NDB00443", "chac": "cao", "ly_do": "Viết 7/99 thành STP tuần hoàn, xác định chu kì 07."},
+{"ma_cau": "07702220320302078", "dang_bai_id": "NDB00934", "chac": "cao", "ly_do": "Biểu thức số có |−7/32| kèm căn và các phép tính khác."},
+{"ma_cau": "07702220320302080", "dang_bai_id": "NDB00934", "chac": "cao", "ly_do": "Biểu thức số có |−13/60| kèm căn và các phép tính khác."},
+{"ma_cau": "07702220320302016", "dang_bai_id": "NDB00934", "chac": "cao", "ly_do": "Biểu thức số có |0,4|, |3/2| kèm căn, luỹ thừa."},
+{"ma_cau": "07702202202045", "dang_bai_id": "NDB00933", "chac": "cao", "ly_do": "Biểu thức số có căn cùng luỹ thừa, cộng trừ; không GTTĐ."},
+{"ma_cau": "0770222204220402025", "dang_bai_id": "NDB00809", "chac": "cao", "ly_do": "Cho A=…+2026, tìm x,y để A=2026: tổng số hạng không dương bằng 0."},
+{"ma_cau": "T1070204011089", "dang_bai_id": "NDB00808", "chac": "cao", "ly_do": "GTLN phân thức, mẫu chứa bình phương và GTTĐ (hai loại)."},
+{"ma_cau": "T1070000002402", "dang_bai_id": "NDB01350", "chac": "cao", "ly_do": "Dãy phân số mẫu là tích các căn, khai căn rồi tách hiệu tích."},
+{"ma_cau": "T107000000031", "dang_bai_id": "NDB00933", "chac": "cao", "ly_do": "Biểu thức số có căn và STP tuần hoàn 1,2(4), không GTTĐ."},
+{"ma_cau": "T1070000002437", "dang_bai_id": "NDB01206", "chac": "vua", "ly_do": "Hỏi loại (đếm phân số là STP tuần hoàn) ⇒ 01206; ranh giới 01206/00443 còn ở C#3 chưa chốt."}
+]

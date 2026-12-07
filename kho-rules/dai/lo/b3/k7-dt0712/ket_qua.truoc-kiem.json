@@ -1,0 +1,1073 @@
+[
+ {
+  "ma_cau": "T1070000001041",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Lý thuyết biểu đồ đoạn thẳng, không có số liệu; chưa chắc thuộc Nhận của 01349.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001056",
+  "dang_bai_id": "NDB00799",
+  "chac": "vua",
+  "ly_do": "(c) Ranh giới 00799/00800 theo C#3 chưa chốt; ba phép, ngoặc chứa phép.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001063",
+  "dang_bai_id": "NDB00799",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt; luỹ thừa, nhân, trừ (3 phép).",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001071",
+  "dang_bai_id": "NDB00800",
+  "chac": "cao",
+  "ly_do": "Phân số tử mẫu là tổng luỹ thừa, đặt chung; trùng ví dụ của 00800.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001081",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: nhận biết loại dữ liệu thống kê, không có chủ đề riêng] Phân loại dãy dữ liệu số liệu hay không.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001087",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ đoạn thẳng từ bảng số liệu.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001088",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ đoạn thẳng từ bảng và so sánh chênh lệch.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001090",
+  "dang_bai_id": "NDB00800",
+  "chac": "vua",
+  "ly_do": "(c) Hiệu hai phân số tổng luỹ thừa, dài; dựa C#5 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001091",
+  "dang_bai_id": "NDB00791",
+  "chac": "vua",
+  "ly_do": "Tổng hai phân số lớn đặt thừa số chung, không luỹ thừa; 00791 hay 00800 (C#6).",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001116",
+  "dang_bai_id": "NDB00891",
+  "chac": "vua",
+  "ly_do": "(c) Có ý tính quãng đường trước, theo K7-X3 Claude chọn, chờ hậu kiểm.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001125",
+  "dang_bai_id": "NDB01344",
+  "chac": "vua",
+  "ly_do": "Nhiều ý: điều kiện, giá trị nguyên; ý d GTLN-GTNN thuộc NCD00152.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001127",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ quạt tròn từ bảng tỉ lệ.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001128",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ quạt tròn từ bảng số học sinh.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001129",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ biểu đồ đoạn thẳng, đọc cao nhất thấp nhất.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001130",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ đoạn thẳng từ bảng thống kê.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001133",
+  "dang_bai_id": "NDB00789",
+  "chac": "cao",
+  "ly_do": "Viết số thập phân dưới dạng phân số tối giản.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001214",
+  "dang_bai_id": "NDB00798",
+  "chac": "vua",
+  "ly_do": "Tìm x gộp x nhiều chỗ, vế phải là tổng dãy 1+2+…+2011; dạng dãy chưa rõ.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001217",
+  "dang_bai_id": "NDB01340",
+  "chac": "vua",
+  "ly_do": "(c) C#10 chưa chốt: nhiều GTTĐ phá dấu nhờ vế trái ≥ 0; có thể NDB00935.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001218",
+  "dang_bai_id": "NDB00465",
+  "chac": "vua",
+  "ly_do": "(c) C#9 chưa chốt: tổng 2 GTTĐ bằng GTNN; dạng thứ hai NDB00935.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001219",
+  "dang_bai_id": "NDB00465",
+  "chac": "vua",
+  "ly_do": "(c) C#9 chưa chốt: tổng 2 GTTĐ bằng GTNN; dạng thứ hai NDB00935.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001291",
+  "dang_bai_id": "NDB01339",
+  "chac": "vua",
+  "ly_do": "Số học: tối giản và thập phân hữu hạn, không dạng nào khớp rõ.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001297",
+  "dang_bai_id": "NDB01339",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: biến đổi phân thức nâng cao, không căn hay GTTĐ] Tính biểu thức chữ có điều kiện abc=1.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001298",
+  "dang_bai_id": "NDB01339",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: biến đổi phân thức nâng cao, không căn hay GTTĐ] Tính biểu thức chữ có điều kiện cho trước.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001299",
+  "dang_bai_id": "NDB01339",
+  "chac": "vua",
+  "ly_do": "Chứng minh đẳng thức chữ có điều kiện, gần Nhận của 01339 nhưng là chứng minh.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001356",
+  "dang_bai_id": "NDB00800",
+  "chac": "vua",
+  "ly_do": "(c) Sáu phép có luỹ thừa; theo C#3 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001371",
+  "dang_bai_id": "NDB00461",
+  "chac": "vua",
+  "ly_do": "(f) ba ý rải ba dạng: a 00461, b 00463, c 00808.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001412",
+  "dang_bai_id": "NDB00800",
+  "chac": "vua",
+  "ly_do": "(c) ≥5 phép, luỹ thừa mũ âm (có thể ngoài chương trình K7); C#3.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001435",
+  "dang_bai_id": "NDB00800",
+  "chac": "vua",
+  "ly_do": "(c) Nhiều tầng ngoặc và luỹ thừa mũ âm; C#3 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001437",
+  "dang_bai_id": "NDB00803",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: biểu thức chỉ có STP tuần hoàn, dòng 00803 ghi đề xuất.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001441",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tính hợp lí nhờ một thừa số bằng 0 (mục D).",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001469",
+  "dang_bai_id": "NDB01235",
+  "chac": "vua",
+  "ly_do": "(c) x ở số mũ có căn, theo K7-X1 Claude chọn, chờ hậu kiểm.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001484",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ quạt tròn từ bảng doanh số.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001485",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Lập bảng và vẽ biểu đồ quạt tròn từ tỉ lệ %.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001486",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ đoạn thẳng từ bảng, đọc cao nhất.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001487",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ đoạn thẳng và nhận xét số liệu.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001488",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ biểu đồ cột, tính % tăng.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001494",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: GTLN–GTNN có biến ngoài dấu GTTĐ (mục D), gần nhất NDB00461.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001496",
+  "dang_bai_id": "NDB01340",
+  "chac": "cao",
+  "ly_do": "Nghiệm nguyên |x-5|^2024+2y^2=3, đúng ví dụ Nhận của 01340, không dạng khác khớp.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001500",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Biểu đồ đoạn thẳng, trung bình, tỉ lệ % từ bảng.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001501",
+  "dang_bai_id": "NDB00463",
+  "chac": "vua",
+  "ly_do": "(c) tổng 3 GTTĐ là đề xuất C#13; lời giải xét khoảng, không dùng |a|+|b|≥|a+b|.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001522",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Đọc bảng thống kê điểm, tính tổng.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001523",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Đọc bảng thống kê điểm.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001524",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Đọc bảng thống kê, tìm giá trị lớn nhất.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001525",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Đọc bảng khảo sát, tính tổng.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001526",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Đọc bảng khảo sát, tìm giá trị nhỏ nhất.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001536",
+  "dang_bai_id": "NDB00934",
+  "chac": "cao",
+  "ly_do": "Biểu thức số có |.|, căn, STP tuần hoàn: có GTTĐ thì vào 00934.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001538",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: thu thập, phân loại dữ liệu, đếm; không có chủ đề riêng] Thu thập, phân loại dữ liệu, hoàn thiện bảng thống kê.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001539",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ biểu đồ quạt tròn có tỉ lệ ghi sẵn.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001542",
+  "dang_bai_id": "NDB00439",
+  "chac": "vua",
+  "ly_do": "Tìm x mà vế phải là tổng luỹ thừa 2; theo C#9 dạng dãy, chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001543",
+  "dang_bai_id": "NDB00809",
+  "chac": "vua",
+  "ly_do": "(e) đề ghi tìm x,y,z nhưng không có z; dạng đúng khớp tổng không âm ≤0.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001545",
+  "dang_bai_id": "NDB00461",
+  "chac": "vua",
+  "ly_do": "(f) ý a,b dạng 00461, ý c tổng 2 GTTĐ dạng 00463.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001546",
+  "dang_bai_id": "NDB00462",
+  "chac": "vua",
+  "ly_do": "(f) ý a phân thức mẫu 1 loại 00462, ý b hai loại 00808.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001553",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: nhận biết dãy số liệu, không có chủ đề riêng] Phân biệt dãy số liệu và dữ liệu không là số.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001554",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Tính đại diện của dữ liệu, không nằm trong Nhận của 01349.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001555",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: dữ liệu định tính, không có chủ đề riêng] Phân loại dữ liệu định tính, định lượng.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001581",
+  "dang_bai_id": "NDB00891",
+  "chac": "vua",
+  "ly_do": "Toán thực tế mật độ dân số, có làm tròn; sát ranh giới làm tròn của NCD00152.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001584",
+  "dang_bai_id": "NDB00891",
+  "chac": "vua",
+  "ly_do": "Đổi đơn vị rồi làm tròn; sát dạng làm tròn của NCD00152.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001585",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: phân loại dữ liệu số, không có chủ đề riêng] Phân biệt dữ liệu số và không là số.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001586",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: phân loại dữ liệu định tính định lượng] Phân loại dữ liệu định tính, định lượng.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001589",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Lập bảng số liệu từ biểu đồ đoạn thẳng.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001590",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ đoạn thẳng từ bảng.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001592",
+  "dang_bai_id": "NDB00439",
+  "chac": "vua",
+  "ly_do": "So sánh tổng luỹ thừa số nguyên 2^0+…+2^50; theo C#9 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001595",
+  "dang_bai_id": "NDB00449",
+  "chac": "vua",
+  "ly_do": "(e) đề có phân số 4/0 vô nghĩa, nghi lỗi đề; kiểu bài là nhận biết hữu tỉ/vô tỉ.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001598",
+  "dang_bai_id": "NDB00803",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: biểu thức chỉ có STP tuần hoàn, 00803 ghi đề xuất.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000001600",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: nhận biết dữ liệu số, thứ tự; không có chủ đề riêng] Phân loại dữ liệu số, sắp thứ tự.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000001601",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ quạt tròn có tỉ lệ, lập bảng.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002323",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: nhận biết dữ liệu số, không có chủ đề riêng] Phân biệt dữ liệu số và không là số.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002324",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Đọc biểu đồ đoạn thẳng nhưng số liệu chỉ có ở lời giải, đề thiếu hình.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002325",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Bảng tỉ lệ khảo sát, tìm tổng từ một phần.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002331",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Dữ liệu hợp lí hay không, không nằm rõ trong Nhận của 01349.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002332",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: nhận biết số liệu, không có chủ đề riêng] Phân biệt số liệu và dữ liệu không là số.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002333",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Đối tượng thống kê của biểu đồ, đề thiếu hình.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002335",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Trung bình từ biểu đồ đoạn thẳng, đề thiếu hình.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002337",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Biểu đồ quạt tròn, tỉ lệ chỉ có ở lời giải, đề thiếu hình.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003539",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: nhận biết số liệu, không có chủ đề riêng] Phân biệt số liệu và dữ liệu không là số.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003548",
+  "dang_bai_id": "NDB00796",
+  "chac": "vua",
+  "ly_do": "(c) x^2=7 ra số vô tỉ vẫn ở 00796 theo K7-X2, chờ hậu kiểm.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003551",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000003552",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000003553",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003554",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003562",
+  "dang_bai_id": "NDB00800",
+  "chac": "vua",
+  "ly_do": "(c) Ngoặc vuông chứa ngoặc có phép tính; C#3 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003569",
+  "dang_bai_id": "NDB00883",
+  "chac": "vua",
+  "ly_do": "(c) Tử mẫu là tích luỹ thừa nhưng C#5 còn tranh cãi 00883/00800.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003573",
+  "dang_bai_id": "NDB00883",
+  "chac": "vua",
+  "ly_do": "(c) Chỉ nhân chia luỹ thừa ra số; ranh giới C#1/C#5 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003588",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: đếm, đọc dữ liệu thống kê, không có chủ đề riêng] Dãy số liệu cân nặng: loại dữ liệu, đếm, tỉ lệ.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003589",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ biểu đồ cột kép, tính %.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003592",
+  "dang_bai_id": "NDB01340",
+  "chac": "vua",
+  "ly_do": "(c) C#11 chưa chốt: √x nguyên; dạng thứ hai NCD00151 NDB01344.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000003598",
+  "dang_bai_id": "NDB00934",
+  "chac": "cao",
+  "ly_do": "Biểu thức số có căn, |.|, luỹ thừa nhiều bước: có GTTĐ vào 00934.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000003610",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tính hợp lí nhờ một thừa số bằng 0 (mục D).",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003612",
+  "dang_bai_id": "NDB03725",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: hai vế là tỉ số chứa x; hoặc NCD00151 tìm x] Tìm x, hai vế đều là tỉ số, nhân chéo; đúng ví dụ Nhận.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T1070000003614",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ quạt tròn từ bảng doanh số.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003615",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Lập bảng và vẽ biểu đồ quạt tròn từ tỉ lệ %.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003616",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ đoạn thẳng từ bảng, đọc cao nhất thấp nhất.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003618",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Lập bảng từ biểu đồ cột, số liệu chỉ có ở lời giải, đề thiếu hình.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003645",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Lập bảng từ biểu đồ, số liệu chỉ có ở lời giải, đề thiếu hình.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000003664",
+  "dang_bai_id": "NDB01341",
+  "chac": "vua",
+  "ly_do": "(c) Mẫu gần bình phương k^2+k+1 làm trội, C#12 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000798",
+  "dang_bai_id": "NDB00799",
+  "chac": "vua",
+  "ly_do": "(c) Ngoặc chứa phép tính, hai phép; C#3 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000825",
+  "dang_bai_id": "NDB00800",
+  "chac": "vua",
+  "ly_do": "(c) Tính nhanh có luỹ thừa (mũ 0), năm phép; C#3 và C#5 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000835",
+  "dang_bai_id": "NDB00443",
+  "chac": "cao",
+  "ly_do": "Viết phân số thành STP hữu hạn / tuần hoàn có ngoặc chu kì.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T107000000837",
+  "dang_bai_id": "NDB00443",
+  "chac": "cao",
+  "ly_do": "Viết phân số thành STP tuần hoàn có ngoặc nhờ 1/9=0,(1).",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T107000000838",
+  "dang_bai_id": "NDB00789",
+  "chac": "cao",
+  "ly_do": "Viết số thập phân dưới dạng phân số tối giản.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000840",
+  "dang_bai_id": "NDB00443",
+  "chac": "cao",
+  "ly_do": "Tìm chữ số thập phân thứ n nhờ chu kì của 1/13, 1/7.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T107000000842",
+  "dang_bai_id": "NDB00789",
+  "chac": "cao",
+  "ly_do": "Viết số thập phân hữu hạn dưới dạng phân số tối giản.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000843",
+  "dang_bai_id": "NDB00443",
+  "chac": "cao",
+  "ly_do": "Viết thương thành STP vô hạn tuần hoàn có ngoặc.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T107000000844",
+  "dang_bai_id": "NDB00443",
+  "chac": "cao",
+  "ly_do": "Chữ số thập phân thứ 221 của 3/13 nhờ chu kì.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T107000000847",
+  "dang_bai_id": "NDB00449",
+  "chac": "cao",
+  "ly_do": "Phương án đúng là tính chất căn bậc hai số học, không có tập ℝ.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T107000000867",
+  "dang_bai_id": "NDB00789",
+  "chac": "vua",
+  "ly_do": "Phát biểu về số hữu tỉ dương âm và trục số; 00789 hay 00790.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000879",
+  "dang_bai_id": "NDB00443",
+  "chac": "cao",
+  "ly_do": "Viết 7/99 thành STP tuần hoàn có ngoặc, chu kì 07.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T107000000884",
+  "dang_bai_id": "NDB00799",
+  "chac": "vua",
+  "ly_do": "(c) Trộn phép chia và ghép cặp, C#3 và C#6 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000893",
+  "dang_bai_id": "NDB00798",
+  "chac": "cao",
+  "ly_do": "Gộp x ở hai số hạng, trùng ví dụ của 00798.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000900",
+  "dang_bai_id": "NDB01222",
+  "chac": "vua",
+  "ly_do": "(c) C#8 chưa chốt; x cơ số luỹ thừa có thể thuộc NCD00151 NDB00795",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T107000000903",
+  "dang_bai_id": "NDB01355",
+  "chac": "vua",
+  "ly_do": "Bài nhiều ý, chỉ ý c dùng căn; ý a, b chỉ tính số hữu tỉ",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T107000000910",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K7 — chứng minh chia hết số chính phương, số học",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T107000000929",
+  "dang_bai_id": "NDB00800",
+  "chac": "vua",
+  "ly_do": "(c) Tính hợp lí có luỹ thừa mũ 0, C#5 chưa chốt.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000501",
+  "dang_bai_id": "NDB00789",
+  "chac": "vua",
+  "ly_do": "Nhận biết phân số bằng nhau cùng biểu diễn một số hữu tỉ, không có trong Nhận.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000404",
+  "dang_bai_id": "NDB01355",
+  "chac": "vua",
+  "ly_do": "Chỉ ý a dùng căn (cạnh ô từ diện tích); ý b chi phí, làm tròn số hữu tỉ",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002622",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "Lời văn góc tam giác tỉ lệ với 5;6;7, lập thương bằng nhau, cần tìm giá trị.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T107000000415",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ đường có số liệu ghi trong đề.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "07702220320302078",
+  "dang_bai_id": "NDB00934",
+  "chac": "cao",
+  "ly_do": "Tính biểu thức có |.|, căn, luỹ thừa: có GTTĐ vào 00934.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002485",
+  "dang_bai_id": "NDB03744",
+  "chac": "cao",
+  "ly_do": "b²=ac, c²=bd thành dãy nối đuôi a/b=b/c=c/d rồi chứng minh.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T1070000002400",
+  "dang_bai_id": "NDB01346",
+  "chac": "cao",
+  "ly_do": "So sánh hai phân thức dạng (a^n+p)/(a^n+q), tách phần dư.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "07702220320302080",
+  "dang_bai_id": "NDB00934",
+  "chac": "cao",
+  "ly_do": "Tính biểu thức có |.|, căn, luỹ thừa: có GTTĐ vào 00934.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002482",
+  "dang_bai_id": "NDB03743",
+  "chac": "vua",
+  "ly_do": "(c) C#9 chưa chốt: đặt k chứng minh đẳng thức bậc cao; dạng thứ hai NDB03745.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T1070000002371",
+  "dang_bai_id": "NDB01345",
+  "chac": "cao",
+  "ly_do": "Tổng các tích hai số liên tiếp 5.6+6.7+…, nhân 3 tách hiệu.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "07702220320302016",
+  "dang_bai_id": "NDB00934",
+  "chac": "cao",
+  "ly_do": "Tính biểu thức có |.|, căn, luỹ thừa: có GTTĐ vào 00934.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002553",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "Chia 84 bút tỉ lệ thuận 1;2;4, lập thương bằng nhau tìm giá trị.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T107000000390",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Đọc bảng tỉ lệ các loại sách, tìm lớn nhất.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000328",
+  "dang_bai_id": "NDB01036",
+  "chac": "vua",
+  "ly_do": "(c) C#5 chưa chốt: có tập ℝ thì 01036; dạng thứ hai NDB00449.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002548",
+  "dang_bai_id": "NDB03732",
+  "chac": "cao",
+  "ly_do": "Bảng giá trị, hỏi có tỉ lệ thuận không (xét y/x).",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T1070000002350",
+  "dang_bai_id": "NDB00797",
+  "chac": "vua",
+  "ly_do": "Mẫu là tích ba số cách nhau 2, chứng minh <1/12; 00797 chỉ nói liên tiếp.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000037",
+  "dang_bai_id": "NDB01350",
+  "chac": "vua",
+  "ly_do": "Khai căn từng số hạng rồi tách hiệu tích; dạng thứ hai NDB00933, mẫu không là tích căn.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002615",
+  "dang_bai_id": "NDB03742",
+  "chac": "cao",
+  "ly_do": "Cùng khối lượng việc, thời gian và năng suất tỉ lệ nghịch; lời văn tìm giá trị.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T107000000395",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Ý a phân loại dữ liệu, ý b tính đại diện không có trong Nhận.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "07702202202045",
+  "dang_bai_id": "NDB00933",
+  "chac": "cao",
+  "ly_do": "Biểu thức số có căn cùng luỹ thừa, phân số, không GTTĐ.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002597",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "Chia 1 tấn gạo tỉ lệ thuận 2;3;5, lập thương bằng nhau cùng tổng.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T107000000646",
+  "dang_bai_id": "NDB00423",
+  "chac": "vua",
+  "ly_do": "Tính hợp lí đặt thừa số chung theo nhóm; 00423 hay 00791 (C#4).",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "0770222204220402025",
+  "dang_bai_id": "NDB00809",
+  "chac": "cao",
+  "ly_do": "Tổng các số hạng không dương =0 suy từng số hạng =0, tìm x,y để A=2026.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002504",
+  "dang_bai_id": "NDB03747",
+  "chac": "vua",
+  "ly_do": "(c) C#10 chưa chốt: dãy đối xứng 4 ẩn; dạng sau 03749 có thể kéo về.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T107000000414",
+  "dang_bai_id": "NDB01349",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ đường có số liệu ghi trong đề.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070204011089",
+  "dang_bai_id": "NDB00808",
+  "chac": "cao",
+  "ly_do": "GTLN phân thức có mẫu chứa bình phương và GTTĐ (hai loại).",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002516",
+  "dang_bai_id": "NDB03748",
+  "chac": "vua",
+  "ly_do": "(c) C#10 chưa chốt: tử là hiệu tích chéo, tổng tử =0; dạng sau 03749.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T107000000478",
+  "dang_bai_id": "NDB01349",
+  "chac": "vua",
+  "ly_do": "Lý thuyết tổng % hình quạt, không có số liệu; chưa chắc thuộc Nhận.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002402",
+  "dang_bai_id": "NDB01350",
+  "chac": "cao",
+  "ly_do": "Dãy phân số mẫu là tích các căn, tính căn rồi tách hiệu tích.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002487",
+  "dang_bai_id": "NDB03744",
+  "chac": "cao",
+  "ly_do": "Dãy vòng kín a/b=b/c=c/d=d/a, tổng tử/tổng mẫu =1 rồi tính biểu thức.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T107000000686",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tính hợp lí nhờ một thừa số bằng 0 (mục D, kiểu dãy dài).",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T107000000031",
+  "dang_bai_id": "NDB00933",
+  "chac": "cao",
+  "ly_do": "Biểu thức có căn, luỹ thừa, STP tuần hoàn, không GTTĐ.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002568",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "Lời văn góc tam giác tỉ lệ với 2;3;4, lập thương bằng nhau, cần tìm giá trị.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T107000000131",
+  "dang_bai_id": "NDB01339",
+  "chac": "vua",
+  "ly_do": "Tỉ số hai dãy phân số mẫu có tổng 100; không dạng nào khớp rõ.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002437",
+  "dang_bai_id": "NDB01206",
+  "chac": "cao",
+  "ly_do": "Hỏi LOẠI: đếm phân số viết được dưới dạng STP vô hạn tuần hoàn.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002521",
+  "dang_bai_id": "NDB03749",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: đẳng thức phân thức, lấy nghịch đảo; hoặc NCD00151] Tử là tích ab/(a+b), phải lấy nghịch đảo trước; đúng ví dụ Nhận.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T107000000398",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU HÌNH: biểu đồ quạt cỡ áo M, đề không tả.",
+  "cd": "NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002446",
+  "dang_bai_id": "NDB01355",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: lời văn dùng căn bậc hai số học; hoặc NCD00151] Lời văn diện tích hình vuông, căn bậc hai tìm cạnh rồi chu vi.",
+  "cd": "NCD00152"
+ },
+ {
+  "ma_cau": "T1070000002494",
+  "dang_bai_id": "NDB03746",
+  "chac": "vua",
+  "ly_do": "(c) C#9 chưa chốt: mỗi tỉ số ≥2 chữ nhưng lời giải nhân chéo; dạng thứ hai NDB03745.",
+  "cd": "NCD00273"
+ },
+ {
+  "ma_cau": "T107000000424",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00151"
+ }
+]

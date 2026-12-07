@@ -1,0 +1,483 @@
+[
+ {
+  "ma_cau": "T1090000002396",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\left(\\dfrac{2}{3}x+6\\right)(8-2x)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Vế trái đã là tích hai biểu thức bậc nhất, vế phải bằng $0$, nên cho từng thừa số bằng $0$.\n\n**Bước 1.** Nhận ra phương trình đã ở dạng tích, trong đó một thừa số có hệ số phân số.\n\n**Bước 2.** Cho từng thừa số bằng $0$ theo tính chất của phương trình tích.\n\n**Bước 3.** Giải từng phương trình bậc nhất, với thừa số có phân số thì nhân hai vế cho mẫu để khử.\n\n**Phần 2. Trình bày**\n\n$\\left(\\dfrac{2}{3}x+6\\right)(8-2x)=0$\n\nSuy ra $\\dfrac{2}{3}x+6=0$ hoặc $8-2x=0$.\n\n• $\\dfrac{2}{3}x+6=0$ suy ra $\\dfrac{2}{3}x=-6$, do đó $x=-9$\n\n• $8-2x=0$ suy ra $2x=8$, do đó $x=4$\n\nVậy phương trình đã cho có hai nghiệm là $x=-9$ và $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002397",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(4x+2)(x^2+1)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thừa số $x^2+1$ luôn dương nên không thể bằng $0$; chỉ thừa số còn lại mới cho nghiệm.\n\n**Bước 1.** Nhận ra phương trình ở dạng tích và xét xem mỗi thừa số có thể bằng $0$ hay không.\n\n**Bước 2.** Chỉ ra $x^2+1\\ge1>0$ với mọi $x$ nên thừa số này bị loại.\n\n**Bước 3.** Cho thừa số $4x+2$ bằng $0$ rồi giải phương trình bậc nhất và kết luận.\n\n**Phần 2. Trình bày**\n\n$(4x+2)(x^2+1)=0$\n\nSuy ra $4x+2=0$ hoặc $x^2+1=0$.\n\n• $x^2+1=0$ vô nghiệm vì $x^2+1\\ge1>0$ với mọi $x$\n\n• $4x+2=0$ suy ra $4x=-2$, do đó $x=-\\dfrac{1}{2}$\n\nVậy phương trình đã cho có nghiệm $x=-\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002398",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(3x-2)^2(x+1)(x-2)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Vế trái là tích của một bình phương và hai thừa số bậc nhất; bình phương bằng $0$ khi biểu thức trong ngoặc bằng $0$.\n\n**Bước 1.** Nhận ra phương trình ở dạng tích với ba thừa số, trong đó $(3x-2)^2$ là thừa số bình phương.\n\n**Bước 2.** Cho từng thừa số bằng $0$, chú ý $(3x-2)^2=0$ khi và chỉ khi $3x-2=0$.\n\n**Bước 3.** Giải các phương trình bậc nhất rồi kết luận, không viết lặp nghiệm của thừa số bình phương.\n\n**Phần 2. Trình bày**\n\n$(3x-2)^2(x+1)(x-2)=0$\n\nSuy ra $(3x-2)^2=0$ hoặc $x+1=0$ hoặc $x-2=0$.\n\n• $(3x-2)^2=0$ suy ra $3x-2=0$, do đó $x=\\dfrac{2}{3}$\n\n• $x+1=0$ suy ra $x=-1$\n\n• $x-2=0$ suy ra $x=2$\n\nVậy phương trình đã cho có ba nghiệm là $x=-1$, $x=\\dfrac{2}{3}$ và $x=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002399",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $-5(4x-1)(x-2)=2(4x-1)^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai vế đều chứa thừa số $4x-1$, nên chuyển vế và đặt $4x-1$ làm nhân tử chung thay vì chia hai vế.\n\n**Bước 1.** Chuyển vế phải sang trái để vế phải bằng $0$.\n\n**Bước 2.** Đặt $4x-1$ làm nhân tử chung, chú ý dấu của các số hạng còn lại trong ngoặc.\n\n**Bước 3.** Thu gọn thừa số còn lại rồi đưa về phương trình tích và giải.\n\n**Chú ý:** Nếu chia hai vế cho $4x-1$ sẽ mất nghiệm $x=\\dfrac{1}{4}$.\n\n**Phần 2. Trình bày**\n\n$-5(4x-1)(x-2)=2(4x-1)^2$\n\n$-5(4x-1)(x-2)-2(4x-1)^2=0$\n\n$(4x-1)[-5(x-2)-2(4x-1)]=0$\n\n$(4x-1)(-5x+10-8x+2)=0$\n\n$(4x-1)(12-13x)=0$\n\nSuy ra $4x-1=0$ hoặc $12-13x=0$.\n\n• $4x-1=0$ suy ra $x=\\dfrac{1}{4}$\n\n• $12-13x=0$ suy ra $x=\\dfrac{12}{13}$\n\nVậy phương trình đã cho có hai nghiệm là $x=\\dfrac{1}{4}$ và $x=\\dfrac{12}{13}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002401",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{1}{x}+\\dfrac{1}{2x}=\\dfrac{3}{2}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phương trình có ẩn ở mẫu nên phải nêu điều kiện xác định trước, khử mẫu rồi đối chiếu nghiệm với điều kiện.\n\n**Bước 1.** Tìm giá trị của $x$ làm các mẫu bằng $0$ để nêu điều kiện xác định.\n\n**Bước 2.** Nhân hai vế với mẫu chung $2x$ để khử mẫu, được phương trình bậc nhất.\n\n**Bước 3.** Giải phương trình bậc nhất đó rồi so giá trị tìm được với điều kiện xác định.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne0$.\n\nNhân hai vế với $2x$, ta được $2+1=3x$.\n\n$3=3x$\n\n$x=1$\n\nGiá trị $x=1$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm $x=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002402",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{3x}{4x-3}=-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mẫu $4x-3$ phải khác $0$; khử mẫu bằng cách nhân hai vế với $4x-3$ rồi đối chiếu nghiệm.\n\n**Bước 1.** Tìm điều kiện để mẫu $4x-3$ khác $0$.\n\n**Bước 2.** Nhân hai vế với $4x-3$ để khử mẫu, được phương trình bậc nhất.\n\n**Bước 3.** Giải phương trình bậc nhất và so nghiệm với điều kiện xác định.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $4x-3\\ne0$, tức là $x\\ne\\dfrac{3}{4}$.\n\nNhân hai vế với $4x-3$, ta được $3x=-2(4x-3)$.\n\n$3x=-8x+6$\n\n$11x=6$\n\n$x=\\dfrac{6}{11}$\n\nGiá trị $x=\\dfrac{6}{11}$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm $x=\\dfrac{6}{11}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002403",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{3}{8x}-\\dfrac{1}{2x}=\\dfrac{1}{x^2}$.",
+  "dap_an": "-8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mẫu chung của ba phân thức là $8x^2$; nhân hai vế với mẫu chung để khử mẫu.\n\n**Bước 1.** Nêu điều kiện xác định từ các mẫu $8x$, $2x$ và $x^2$.\n\n**Bước 2.** Tìm mẫu chung của ba phân thức rồi nhân hai vế với mẫu chung đó.\n\n**Bước 3.** Rút gọn từng số hạng, giải phương trình bậc nhất nhận được.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne0$.\n\nNhân hai vế với $8x^2$, ta được $3x-4x=8$.\n\n$-x=8$\n\n$x=-8$\n\nGiá trị $x=-8$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm $x=-8$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002404",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x}{x-2}=\\dfrac{2}{x-2}+7$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai phân thức cùng mẫu $x-2$, sau khi khử mẫu nghiệm tìm được có thể trùng với giá trị làm mẫu bằng $0$ nên phải đối chiếu.\n\n**Bước 1.** Nêu điều kiện xác định để mẫu $x-2$ khác $0$.\n\n**Bước 2.** Nhân hai vế với $x-2$ để khử mẫu, nhớ nhân cả số hạng $7$.\n\n**Bước 3.** Giải phương trình bậc nhất vừa nhận được.\n\n**Bước 4.** So giá trị tìm được với điều kiện xác định để nhận hay loại rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne2$.\n\nNhân hai vế với $x-2$, ta được $x=2+7(x-2)$.\n\n$x=2+7x-14$\n\n$x=7x-12$\n\n$12=6x$\n\n$x=2$\n\nGiá trị $x=2$ không thoả mãn điều kiện xác định $x\\ne2$ nên bị loại.\n\nVậy phương trình đã cho vô nghiệm.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002405",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{3x-2}{x+7}=\\dfrac{6x+1}{2x-3}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai vế là hai phân thức nên khử mẫu bằng cách nhân hai vế với tích hai mẫu, các số hạng $x^2$ sẽ triệt tiêu.\n\n**Bước 1.** Nêu điều kiện xác định từ hai mẫu $x+7$ và $2x-3$.\n\n**Bước 2.** Nhân hai vế với $(x+7)(2x-3)$ rồi khai triển hai tích.\n\n**Bước 3.** Triệt tiêu $6x^2$ ở hai vế, giải phương trình bậc nhất còn lại.\n\n**Bước 4.** Đối chiếu giá trị tìm được với điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne-7$ và $x\\ne\\dfrac{3}{2}$.\n\nNhân hai vế với $(x+7)(2x-3)$, ta được $(3x-2)(2x-3)=(6x+1)(x+7)$.\n\n$6x^2-9x-4x+6=6x^2+42x+x+7$\n\n$6x^2-13x+6=6x^2+43x+7$\n\n$-56x=1$\n\n$x=-\\dfrac{1}{56}$\n\nGiá trị $x=-\\dfrac{1}{56}$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm $x=-\\dfrac{1}{56}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002406",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{2x+1}{x+1}+\\dfrac{2}{x}=\\dfrac{2}{x(x+1)}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mẫu chung là $x(x+1)$; phương trình sau khử mẫu đưa về dạng tích và phải loại nghiệm làm mẫu bằng $0$.\n\n**Bước 1.** Nêu điều kiện xác định từ các mẫu $x+1$, $x$ và $x(x+1)$.\n\n**Bước 2.** Nhân hai vế với mẫu chung $x(x+1)$ để khử mẫu.\n\n**Bước 3.** Thu gọn, phân tích vế trái thành tích bằng cách đặt nhân tử chung rồi giải phương trình tích.\n\n**Bước 4.** Đối chiếu từng nghiệm với điều kiện xác định, loại nghiệm không thoả.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne0$ và $x\\ne-1$.\n\nNhân hai vế với $x(x+1)$, ta được $x(2x+1)+2(x+1)=2$.\n\n$2x^2+x+2x+2=2$\n\n$2x^2+3x=0$\n\n$x(2x+3)=0$\n\nSuy ra $x=0$ hoặc $2x+3=0$.\n\n• $x=0$ không thoả mãn điều kiện xác định nên bị loại\n\n• $2x+3=0$ suy ra $x=-\\dfrac{3}{2}$ (thoả mãn điều kiện xác định)\n\nVậy phương trình đã cho có nghiệm $x=-\\dfrac{3}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002407",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x+3}{x-3}=\\dfrac{3}{x^2-3x}+\\dfrac{1}{x}$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phân tích $x^2-3x=x(x-3)$ để thấy mẫu chung là $x(x-3)$, rồi khử mẫu và loại nghiệm làm mẫu bằng $0$.\n\n**Bước 1.** Phân tích mẫu $x^2-3x$ thành nhân tử rồi nêu điều kiện xác định.\n\n**Bước 2.** Nhân hai vế với mẫu chung $x(x-3)$ để khử mẫu.\n\n**Bước 3.** Thu gọn rồi đặt nhân tử chung đưa về phương trình tích và giải.\n\n**Bước 4.** Đối chiếu từng nghiệm với điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $x^2-3x=x(x-3)$.\n\nĐiều kiện xác định: $x\\ne0$ và $x\\ne3$.\n\nNhân hai vế với $x(x-3)$, ta được $x(x+3)=3+(x-3)$.\n\n$x^2+3x=x$\n\n$x^2+2x=0$\n\n$x(x+2)=0$\n\nSuy ra $x=0$ hoặc $x+2=0$.\n\n• $x=0$ không thoả mãn điều kiện xác định nên bị loại\n\n• $x+2=0$ suy ra $x=-2$ (thoả mãn điều kiện xác định)\n\nVậy phương trình đã cho có nghiệm $x=-2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002408",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{1}{x}-\\dfrac{x+4}{x-4}=\\dfrac{4}{4x-x^2}$.",
+  "dap_an": "-3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mẫu $4x-x^2=-x(x-4)$ nên viết lại vế phải để có mẫu chung $x(x-4)$ rồi khử mẫu và loại nghiệm làm mẫu bằng $0$.\n\n**Bước 1.** Phân tích mẫu $4x-x^2$ thành nhân tử rồi nêu điều kiện xác định.\n\n**Bước 2.** Đổi dấu để vế phải có mẫu $x(x-4)$, tìm mẫu chung của cả phương trình.\n\n**Bước 3.** Nhân hai vế với mẫu chung, thu gọn rồi đặt nhân tử chung đưa về phương trình tích.\n\n**Bước 4.** Đối chiếu từng nghiệm với điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $4x-x^2=-x(x-4)$ nên $\\dfrac{4}{4x-x^2}=-\\dfrac{4}{x(x-4)}$.\n\nĐiều kiện xác định: $x\\ne0$ và $x\\ne4$.\n\nNhân hai vế với $x(x-4)$, ta được $(x-4)-x(x+4)=-4$.\n\n$x-4-x^2-4x=-4$\n\n$-x^2-3x=0$\n\n$-x(x+3)=0$\n\nSuy ra $x=0$ hoặc $x+3=0$.\n\n• $x=0$ không thoả mãn điều kiện xác định nên bị loại\n\n• $x+3=0$ suy ra $x=-3$ (thoả mãn điều kiện xác định)\n\nVậy phương trình đã cho có nghiệm $x=-3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002409",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x+2}{x-2}-\\dfrac{x-2}{2+x}=\\dfrac{x^2+16}{x^2-4}$.",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mẫu $x^2-4=(x-2)(x+2)$ là mẫu chung; sau khử mẫu được phương trình có vế trái là một bình phương.\n\n**Bước 1.** Phân tích $x^2-4$ thành nhân tử rồi nêu điều kiện xác định.\n\n**Bước 2.** Nhân hai vế với mẫu chung $(x-2)(x+2)$ để khử mẫu.\n\n**Bước 3.** Khai triển, thu gọn rồi nhận ra vế trái là một bình phương để giải.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện xác định rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $x^2-4=(x-2)(x+2)$.\n\nĐiều kiện xác định: $x\\ne2$ và $x\\ne-2$.\n\nNhân hai vế với $(x-2)(x+2)$, ta được $(x+2)^2-(x-2)^2=x^2+16$.\n\n$x^2+4x+4-x^2+4x-4=x^2+16$\n\n$8x=x^2+16$\n\n$x^2-8x+16=0$\n\n$(x-4)^2=0$\n\nSuy ra $x-4=0$, do đó $x=4$.\n\nGiá trị $x=4$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002410",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $8x+2<7x-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chuyển các hạng tử chứa $x$ sang một vế, hạng tử tự do sang vế kia rồi thu gọn.\n\n**Bước 1.** Chuyển hạng tử chứa $x$ ở vế phải sang vế trái và hạng tử tự do sang vế phải, nhớ đổi dấu.\n\n**Bước 2.** Thu gọn hai vế để được bất phương trình dạng $x<k$.\n\n**Bước 3.** Kết luận nghiệm bằng lời.\n\n**Phần 2. Trình bày**\n\n$8x+2<7x-1$\n\n$8x-7x<-1-2$ (chuyển vế)\n\n$x<-3$\n\nVậy nghiệm của bất phương trình là $x<-3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002411",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $3x-8>4x-12$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chuyển vế sẽ được hệ số của $x$ là $-1$, khi đổi dấu hai vế phải đổi chiều bất đẳng thức.\n\n**Bước 1.** Chuyển hạng tử chứa $x$ sang một vế, hạng tử tự do sang vế kia, nhớ đổi dấu.\n\n**Bước 2.** Thu gọn hai vế để được $-x$ so với một số.\n\n**Bước 3.** Nhân (hoặc chia) hai vế với $-1$ và đổi chiều bất đẳng thức, rồi kết luận.\n\n**Chú ý:** nhân hoặc chia hai vế với số âm thì phải đổi chiều bất đẳng thức.\n\n**Phần 2. Trình bày**\n\n$3x-8>4x-12$\n\n$3x-4x>-12+8$ (chuyển vế)\n\n$-x>-4$\n\n$x<4$ (nhân hai vế với $-1<0$ nên đổi chiều)\n\nVậy nghiệm của bất phương trình là $x<4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002412",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $3(x-2)-5\\ge3(2x-1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bỏ ngoặc ở cả hai vế, chuyển vế, rồi chia hai vế cho hệ số âm của $x$ và đổi chiều.\n\n**Bước 1.** Bỏ ngoặc ở hai vế bằng phép nhân phân phối rồi thu gọn từng vế.\n\n**Bước 2.** Chuyển hạng tử chứa $x$ sang một vế, hạng tử tự do sang vế kia.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$; hệ số này âm nên phải đổi chiều bất đẳng thức.\n\n**Phần 2. Trình bày**\n\n$3(x-2)-5\\ge3(2x-1)$\n\n$3x-6-5\\ge6x-3$\n\n$3x-11\\ge6x-3$\n\n$3x-6x\\ge-3+11$ (chuyển vế)\n\n$-3x\\ge8$\n\n$x\\le-\\dfrac{8}{3}$ (chia hai vế cho $-3<0$ nên đổi chiều)\n\nVậy nghiệm của bất phương trình là $x\\le-\\dfrac{8}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002413",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $5x-7(2x-5)<2(x-1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bỏ ngoặc chú ý dấu trừ đứng trước $7(2x-5)$, rồi chuyển vế và chia cho hệ số âm.\n\n**Bước 1.** Bỏ ngoặc ở hai vế, cẩn thận dấu của tích $-7(2x-5)$.\n\n**Bước 2.** Thu gọn rồi chuyển hạng tử chứa $x$ sang một vế, hạng tử tự do sang vế kia.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ (số âm) và đổi chiều rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$5x-7(2x-5)<2(x-1)$\n\n$5x-14x+35<2x-2$\n\n$-9x+35<2x-2$\n\n$-9x-2x<-2-35$ (chuyển vế)\n\n$-11x<-37$\n\n$x>\\dfrac{37}{11}$ (chia hai vế cho $-11<0$ nên đổi chiều)\n\nVậy nghiệm của bất phương trình là $x>\\dfrac{37}{11}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002414",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $(x-1)^2<x(x+3)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Khai triển hai vế thì số hạng $x^2$ ở hai vế triệt tiêu, bất phương trình trở thành bậc nhất.\n\n**Bước 1.** Khai triển bình phương ở vế trái và nhân phân phối ở vế phải.\n\n**Bước 2.** Triệt tiêu $x^2$ ở hai vế rồi chuyển vế.\n\n**Bước 3.** Chia hai vế cho hệ số âm của $x$, đổi chiều và kết luận.\n\n**Phần 2. Trình bày**\n\n$(x-1)^2<x(x+3)$\n\n$x^2-2x+1<x^2+3x$\n\n$-2x-3x<-1$ (chuyển vế)\n\n$-5x<-1$\n\n$x>\\dfrac{1}{5}$ (chia hai vế cho $-5<0$ nên đổi chiều)\n\nVậy nghiệm của bất phương trình là $x>\\dfrac{1}{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002415",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $(x+3)(x-1)<(x+1)^2-4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Khai triển hai vế, nếu hai vế giống hệt nhau thì bất phương trình trở thành so sánh hai số, có thể vô nghiệm hoặc đúng với mọi $x$.\n\n**Bước 1.** Khai triển tích ở vế trái và bình phương ở vế phải rồi thu gọn từng vế.\n\n**Bước 2.** So sánh hai vế sau khi thu gọn xem còn chứa $x$ hay không.\n\n**Bước 3.** Xét tính đúng sai của bất đẳng thức giữa hai số còn lại rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$(x+3)(x-1)<(x+1)^2-4$\n\n$x^2+2x-3<x^2+2x+1-4$\n\n$x^2+2x-3<x^2+2x-3$\n\n$0<0$ (vô lí)\n\nVậy bất phương trình đã cho vô nghiệm.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002416",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $(x+2)(x+4)>(x-2)(x+8)+26$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Khai triển hai vế, các số hạng chứa $x$ triệt tiêu nên chỉ còn so sánh hai số.\n\n**Bước 1.** Khai triển hai tích ở hai vế rồi thu gọn.\n\n**Bước 2.** Triệt tiêu các số hạng giống nhau ở hai vế, xem còn lại bất đẳng thức giữa hai số nào.\n\n**Bước 3.** Xét bất đẳng thức đó đúng hay sai rồi kết luận về nghiệm.\n\n**Phần 2. Trình bày**\n\n$(x+2)(x+4)>(x-2)(x+8)+26$\n\n$x^2+6x+8>x^2+6x-16+26$\n\n$x^2+6x+8>x^2+6x+10$\n\n$8>10$ (vô lí)\n\nVậy bất phương trình đã cho vô nghiệm.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002417",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $(x-4)^2-(x+5)(x-5)\\ge-8x+41$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Khai triển vế trái bằng các hằng đẳng thức; nếu hai vế giống hệt nhau thì bất phương trình đúng với mọi $x$.\n\n**Bước 1.** Khai triển $(x-4)^2$ và tích $(x+5)(x-5)$ bằng hằng đẳng thức.\n\n**Bước 2.** Thu gọn vế trái rồi so với vế phải xem còn chứa $x$ hay không.\n\n**Bước 3.** Xét bất đẳng thức giữa hai số còn lại và kết luận về nghiệm.\n\n**Phần 2. Trình bày**\n\n$(x-4)^2-(x+5)(x-5)\\ge-8x+41$\n\n$x^2-8x+16-(x^2-25)\\ge-8x+41$\n\n$x^2-8x+16-x^2+25\\ge-8x+41$\n\n$-8x+41\\ge-8x+41$\n\n$41\\ge41$ (luôn đúng)\n\nVậy bất phương trình đã cho nghiệm đúng với mọi số thực $x$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002418",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{x+1}{3}+\\dfrac{x}{2}\\ge4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nhân hai vế với mẫu chung dương $6$ để khử mẫu mà không đổi chiều bất đẳng thức.\n\n**Bước 1.** Tìm mẫu chung của các phân số rồi nhân hai vế với mẫu chung đó; số này dương nên giữ nguyên chiều.\n\n**Bước 2.** Bỏ ngoặc, thu gọn vế trái và chuyển hạng tử tự do sang vế phải.\n\n**Bước 3.** Chia hai vế cho hệ số dương của $x$ rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x+1}{3}+\\dfrac{x}{2}\\ge4$\n\n$2(x+1)+3x\\ge24$ (nhân hai vế với $6>0$)\n\n$5x+2\\ge24$\n\n$5x\\ge22$\n\n$x\\ge\\dfrac{22}{5}$\n\nVậy nghiệm của bất phương trình là $x\\ge\\dfrac{22}{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002419",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{2x-1}{3}-\\dfrac{x+2}{2}\\ge\\dfrac{5x+4}{6}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nhân hai vế với mẫu chung dương $6$ để khử mẫu, chú ý dấu trừ trước phân số thứ hai.\n\n**Bước 1.** Nhân hai vế với mẫu chung $6$; số này dương nên chiều bất đẳng thức giữ nguyên.\n\n**Bước 2.** Bỏ ngoặc cẩn thận, nhất là dấu trừ trước $3(x+2)$, rồi thu gọn.\n\n**Bước 3.** Chuyển vế, chia hai vế cho hệ số âm của $x$, đổi chiều và kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2x-1}{3}-\\dfrac{x+2}{2}\\ge\\dfrac{5x+4}{6}$\n\n$2(2x-1)-3(x+2)\\ge5x+4$ (nhân hai vế với $6>0$)\n\n$4x-2-3x-6\\ge5x+4$\n\n$x-8\\ge5x+4$\n\n$x-5x\\ge4+8$ (chuyển vế)\n\n$-4x\\ge12$\n\n$x\\le-3$ (chia hai vế cho $-4<0$ nên đổi chiều)\n\nVậy nghiệm của bất phương trình là $x\\le-3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Thọ Lộc (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T1090000002491",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:\nMột tổ công nhân theo kế hoạch phải sản xuất 120 sản phẩm trong một thời gian dự định. Tuy nhiên, khi thực hiện, nhờ cải tiến quy trình nên mỗi giờ tổ đã làm thêm được 10 sản phẩm so với kế hoạch. Vì vậy, tổ đã hoàn thành công việc sớm hơn dự định 1 giờ. Hãy tính năng suất dự kiến theo kế hoạch ban đầu (số sản phẩm dự định làm trong một giờ).",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khối lượng công việc không đổi nên thời gian bằng khối lượng chia cho năng suất; làm nhanh hơn thì thời gian thực tế ngắn hơn dự định đúng $1$ giờ.\n\n**Bước 1.** Gọi năng suất dự định là ẩn, ghi đơn vị và điều kiện, rồi biểu diễn năng suất thực tế theo ẩn đó.\n\n**Bước 2.** Tính thời gian hoàn thành theo dự định và theo thực tế bằng cách lấy $120$ chia cho từng năng suất.\n\n**Bước 3.** Lập phương trình từ việc thời gian dự định lớn hơn thời gian thực tế $1$ giờ.\n\n**Bước 4.** Quy đồng, khử mẫu để được phương trình bậc hai, giải bằng $\\Delta'$ rồi đối chiếu điều kiện của ẩn.\n\n**Chú ý:** \"sớm hơn\" nghĩa là thời gian dự định trừ thời gian thực tế bằng $1$, đừng viết ngược hai vế.\n\n**Phần 2. Trình bày**\n\nGọi năng suất dự định của tổ là $x$ (sản phẩm/giờ), $x>0$.\n\nNăng suất thực tế là $x+10$ (sản phẩm/giờ).\n\nThời gian hoàn thành theo dự định là $\\dfrac{120}{x}$ (giờ).\n\nThời gian hoàn thành thực tế là $\\dfrac{120}{x+10}$ (giờ).\n\nVì tổ hoàn thành sớm hơn dự định $1$ giờ nên ta có phương trình:\n\n$\\dfrac{120}{x}-\\dfrac{120}{x+10}=1$\n\n$\\dfrac{120(x+10)-120x}{x(x+10)}=1$\n\n$\\dfrac{1200}{x(x+10)}=1$\n\n$x(x+10)=1200$\n\n$x^2+10x-1200=0$\n\nTa có $a=1$, $b'=5$, $c=-1200$.\n\n$\\Delta'=5^2-1\\cdot(-1200)=1225>0$ nên $\\sqrt{\\Delta'}=35$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{-5+35}{1}=30$ (thoả mãn điều kiện)\n\n$x_2=\\dfrac{-5-35}{1}=-40$ (không thoả mãn điều kiện, loại)\n\nVậy năng suất dự kiến theo kế hoạch ban đầu là $30$ sản phẩm mỗi giờ.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — Ban Mai School (Hà Nội) (001)"
+ },
+ {
+  "ma_cau": "T1090000002500",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một người dự định lái xe máy từ Hà Nội đến Hải Phòng dài $120\\ \\text{km}$ với vận tốc không đổi. Sau khi đi được $\\dfrac{1}{2}$ quãng đường với vận tốc ban đầu, người đó nghỉ $30$ phút. Để đến nơi đúng thời gian dự định, người đó tăng vận tốc thêm $10\\ \\text{km}$ mỗi giờ. Tính vận tốc ban đầu của xe máy (đơn vị: $\\text{km/h}$).",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian thực tế gồm thời gian đi nửa quãng đường đầu, thời gian nghỉ và thời gian đi nửa quãng đường sau; cho tổng này bằng thời gian dự định để lập phương trình.\n\n**Bước 1.** Đổi $30$ phút ra giờ, gọi vận tốc ban đầu là ẩn $x$ và nêu điều kiện của ẩn.\n\n**Bước 2.** Tính thời gian dự định đi hết $120\\ \\text{km}$ và thời gian đi nửa quãng đường đầu với vận tốc ban đầu.\n\n**Bước 3.** Biểu diễn vận tốc ở nửa quãng đường sau theo $x$, từ đó tính thời gian đi nửa quãng đường sau.\n\n**Bước 4.** Lập phương trình: thời gian đi nửa đầu cộng thời gian nghỉ cộng thời gian đi nửa sau bằng thời gian dự định, rồi quy đồng về phương trình bậc hai.\n\n**Bước 5.** Giải phương trình bậc hai bằng $\\Delta'$, đối chiếu điều kiện của ẩn rồi kết luận vận tốc ban đầu.\n\n**Chú ý:** thời gian nghỉ phải được cộng vào thời gian thực tế vì lúc nghỉ xe không chạy; mỗi nửa quãng đường dài $60\\ \\text{km}$.\n\n**Phần 2. Trình bày**\n\nĐổi $30$ phút $=\\dfrac{1}{2}$ giờ.\n\nGọi vận tốc ban đầu của xe máy là $x$ (km/h), điều kiện $x>0$.\n\nThời gian dự định đi hết quãng đường là $\\dfrac{120}{x}$ (giờ).\n\nThời gian đi nửa quãng đường đầu ($60\\ \\text{km}$) với vận tốc $x$ là $\\dfrac{60}{x}$ (giờ).\n\nỞ nửa quãng đường sau, vận tốc là $x+10$ (km/h) nên thời gian đi là $\\dfrac{60}{x+10}$ (giờ).\n\nVì người đó đến nơi đúng thời gian dự định nên ta có phương trình:\n\n$\\dfrac{60}{x}+\\dfrac{1}{2}+\\dfrac{60}{x+10}=\\dfrac{120}{x}$\n\nSuy ra $\\dfrac{60}{x+10}+\\dfrac{1}{2}=\\dfrac{60}{x}$.\n\nNhân hai vế với $2x(x+10)$ ta được $120x+x(x+10)=120(x+10)$.\n\n$x^2+130x=120x+1200$\n\n$x^2+10x-1200=0$\n\nTa có $a=1$, $b'=5$, $c=-1200$.\n\n$\\Delta'=b'^2-ac=5^2-1\\cdot(-1200)=1225=35^2$.\n\nVì $\\Delta'>0$ nên phương trình có hai nghiệm phân biệt:\n\n$x_1=-5+35=30$; $x_2=-5-35=-40$.\n\nVì $x>0$ nên $x_2=-40$ không thoả mãn, còn $x_1=30$ thoả mãn.\n\nVậy vận tốc ban đầu của xe máy là $30$ km/h.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Chương Dương (Hồng Hà, Hà Nội)"
+ },
+ {
+  "ma_cau": "T1090000002504",
+  "loai": "tra_loi_ngan",
+  "de": "Một ô tô dự định đi từ $A$ đến $B$ cách nhau $120\\ \\text{km}$ trong một thời gian quy định. Sau khi đi được $1$ giờ thì ô tô bị chặn bởi xe cứu hỏa $10$ phút. Do đó để đến $B$ đúng hạn xe phải tăng vận tốc thêm $6\\ \\text{km/h}$ trên quãng đường còn lại. Tính vận tốc lúc đầu của ô tô (đơn vị $\\text{km/h}$).",
+  "dap_an": "48",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian thực tế gồm một giờ đi đầu, thời gian dừng và thời gian đi quãng đường còn lại, tổng đó phải bằng thời gian dự định.\n\n**Bước 1.** Gọi vận tốc lúc đầu là ẩn, đổi số phút dừng ra giờ và nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn thời gian dự định và quãng đường còn lại sau giờ đầu theo ẩn đã gọi.\n\n**Bước 3.** Biểu diễn thời gian đi quãng đường còn lại với vận tốc mới rồi lập phương trình theo thời gian.\n\n**Bước 4.** Quy đồng, khử mẫu để đưa về phương trình bậc hai, giải rồi đối chiếu với điều kiện của ẩn.\n\n**Chú ý:** quãng đường còn lại là $120$ trừ đi quãng đường đã đi trong giờ đầu, không phải $120$.\n\n**Phần 2. Trình bày**\n\nĐổi $10$ phút $=\\dfrac{1}{6}$ giờ.\nGọi vận tốc lúc đầu của ô tô là $x$ ($\\text{km/h}$), $0<x<120$.\nThời gian dự định đi từ $A$ đến $B$ là $\\dfrac{120}{x}$ (giờ).\nSau $1$ giờ ô tô đi được $x$ ($\\text{km}$), quãng đường còn lại là $120-x$ ($\\text{km}$).\nVận tốc trên quãng đường còn lại là $x+6$ ($\\text{km/h}$).\nThời gian đi quãng đường còn lại là $\\dfrac{120-x}{x+6}$ (giờ).\nVì ô tô đến $B$ đúng hạn nên ta có phương trình:\n$1+\\dfrac{1}{6}+\\dfrac{120-x}{x+6}=\\dfrac{120}{x}$\n$\\dfrac{7}{6}+\\dfrac{120-x}{x+6}=\\dfrac{120}{x}$\n$7x(x+6)+6x(120-x)=720(x+6)$\n$7x^2+42x+720x-6x^2=720x+4320$\n$x^2+42x-4320=0$\nTa có $a=1$, $b'=21$, $c=-4320$.\n$\\Delta'=21^2-1\\cdot(-4320)=4761=69^2>0$\nPhương trình có hai nghiệm phân biệt:\n$x_1=-21+69=48$ (thoả mãn điều kiện)\n$x_2=-21-69=-90$ (không thoả mãn điều kiện, loại)\nVậy vận tốc lúc đầu của ô tô là $48\\ \\text{km/h}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Lê Ngọc Hân (phường Hai Bà Trưng, Hà Nội)"
+ },
+ {
+  "ma_cau": "T1090000002509",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình: Để chuẩn bị tham gia kỳ thi tuyển sinh vào lớp $10$, bạn Quân đã lập kế hoạch sẽ làm xong $80$ bài tập trong khoảng thời gian nhất định với số lượng bài tập được chia đều trong các ngày. Trên thực tế, khi làm bài tập mỗi ngày bạn Quân đã làm thêm $2$ bài tập so với kế hoạch ban đầu nên đã hoàn thành sớm hơn $2$ ngày so với dự định. Hỏi theo kế hoạch, mỗi ngày bạn Quân phải làm xong bao nhiêu bài tập?",
+  "dap_an": "8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cùng $80$ bài tập nên thời gian bằng số bài chia số bài làm mỗi ngày; thời gian theo kế hoạch lớn hơn thời gian thực tế đúng $2$ ngày.\n\n**Bước 1.** Gọi số bài tập mỗi ngày theo kế hoạch là ẩn $x$ rồi nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn số bài làm mỗi ngày trên thực tế, rồi viết hai thời gian hoàn thành bằng công thức thời gian bằng khối lượng chia năng suất.\n\n**Bước 3.** Vì hoàn thành sớm hơn nên lập phương trình từ hiệu của thời gian kế hoạch và thời gian thực tế.\n\n**Bước 4.** Quy đồng, khử mẫu để đưa về phương trình bậc hai một ẩn rồi giải bằng công thức nghiệm thu gọn.\n\n**Bước 5.** Đối chiếu từng nghiệm với điều kiện của ẩn rồi trả lời đúng đại lượng đề hỏi.\n\n**Chú ý:** sớm hơn nghĩa là thời gian theo kế hoạch lớn hơn thời gian thực tế, đừng viết đảo hai vế của phương trình.\n\n**Phần 2. Trình bày**\n\nGọi số bài tập mỗi ngày bạn Quân phải làm theo kế hoạch là $x$ (bài tập), điều kiện $x\\in\\mathbb{N}^*$, $x<80$.\n\nSố ngày hoàn thành $80$ bài tập theo kế hoạch là $\\dfrac{80}{x}$ (ngày).\n\nSố bài tập mỗi ngày bạn Quân làm trên thực tế là $x+2$ (bài tập).\n\nSố ngày hoàn thành $80$ bài tập trên thực tế là $\\dfrac{80}{x+2}$ (ngày).\n\nVì hoàn thành sớm hơn $2$ ngày so với dự định nên ta có phương trình:\n\n$\\dfrac{80}{x}-\\dfrac{80}{x+2}=2$\n\n$\\dfrac{80(x+2)-80x}{x(x+2)}=2$\n\n$\\dfrac{160}{x(x+2)}=2$\n\n$2x(x+2)=160$\n\n$x^2+2x-80=0$\n\nTa có $a=1$, $b'=1$, $c=-80$ nên $\\Delta'=1^2-1\\cdot(-80)=81>0$ và $\\sqrt{\\Delta'}=9$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=-1+9=8$ (thoả mãn điều kiện)\n\n$x_2=-1-9=-10$ (không thoả mãn điều kiện, loại)\n\nVậy theo kế hoạch, mỗi ngày bạn Quân phải làm xong $8$ bài tập.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Mai Dịch (phường Từ Liêm, Hà Nội)"
+ },
+ {
+  "ma_cau": "T1090000002521",
+  "loai": "tra_loi_ngan",
+  "de": "Để kịp giao $60$ tấn bánh kẹo cho dịp tết Bính Ngọ, một công ty vận tải dự định điều động một số xe tải cùng loại, mỗi xe chở khối lượng hàng như nhau. Tuy nhiên, trước ngày xuất phát, có $5$ xe tải được điều động đi làm việc khác. Để kịp tiến độ giao hàng, mỗi xe tải còn lại phải chở nhiều hơn dự định ban đầu $2$ tấn hàng (mà vẫn đảm bảo quy định về tải trọng). Hỏi theo kế hoạch ban đầu, công ty dự định sử dụng bao nhiêu xe tải để vận chuyển hết $60$ tấn bánh kẹo này?",
+  "dap_an": "15",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng khối lượng hàng không đổi nên số tấn mỗi xe chở bằng $60$ chia cho số xe; chênh lệch $2$ tấn mỗi xe giữa thực tế và dự định cho ta phương trình.\n\n**Bước 1.** Gọi số xe theo kế hoạch là ẩn và nêu điều kiện: nguyên dương và lớn hơn $5$ vì có $5$ xe bị điều đi.\n\n**Bước 2.** Biểu diễn số tấn mỗi xe chở theo kế hoạch và theo thực tế bằng cách lấy $60$ chia cho số xe tương ứng.\n\n**Bước 3.** Lập phương trình từ điều kiện mỗi xe thực tế chở nhiều hơn dự định $2$ tấn, rồi quy đồng khử mẫu để được phương trình bậc hai.\n\n**Bước 4.** Giải phương trình bằng công thức nghiệm, đối chiếu điều kiện của ẩn rồi trả lời đúng đại lượng đề hỏi.\n\n**Chú ý:** số xe phải là số nguyên dương lớn hơn $5$.\n\n**Phần 2. Trình bày**\n\nGọi số xe tải công ty dự định sử dụng là $x$ (xe), $x\\in\\mathbb{N}$, $x>5$.\n\nTheo kế hoạch, mỗi xe chở $\\dfrac{60}{x}$ (tấn).\n\nSố xe thực tế là $x-5$ (xe), mỗi xe chở $\\dfrac{60}{x-5}$ (tấn).\n\nVì thực tế mỗi xe chở nhiều hơn dự định $2$ tấn nên ta có phương trình:\n\n$\\dfrac{60}{x-5}-\\dfrac{60}{x}=2$\n\n$\\dfrac{60x-60(x-5)}{x(x-5)}=2$\n\n$\\dfrac{300}{x(x-5)}=2$\n\n$x(x-5)=150$\n\n$x^2-5x-150=0$\n\nTa có $a=1$, $b=-5$, $c=-150$.\n\n$\\Delta=(-5)^2-4\\cdot1\\cdot(-150)=625>0$ nên $\\sqrt{\\Delta}=25$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{5+25}{2}=15$ (thoả mãn điều kiện)\n\n$x_2=\\dfrac{5-25}{2}=-10$ (không thoả mãn điều kiện, loại)\n\nVậy theo kế hoạch ban đầu, công ty dự định sử dụng $15$ xe tải.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Trưng Vương (phường Cửa Nam), Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000002529",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Một đội xe theo kế hoạch chở hết $140$ tấn hàng trong một số ngày quy định. Do mỗi ngày đội đó chở vượt mức $5$ tấn nên đội đã hoàn thành kế hoạch sớm hơn thời gian quy định $1$ ngày và chở thêm được $10$ tấn. Hỏi theo kế hoạch đội xe chở hàng hết bao nhiêu ngày?",
+  "dap_an": "7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi số ngày theo kế hoạch là ẩn, biểu diễn năng suất theo kế hoạch và năng suất thực tế, rồi lập phương trình từ việc mỗi ngày chở vượt $5$ tấn.\n\n**Bước 1.** Đặt ẩn là số ngày theo kế hoạch và nêu điều kiện của ẩn, chú ý thực tế đội làm ít hơn kế hoạch $1$ ngày.\n\n**Bước 2.** Tính số tấn chở mỗi ngày theo kế hoạch, và số tấn thực tế chở được cùng số ngày thực tế để suy ra số tấn chở mỗi ngày trên thực tế.\n\n**Bước 3.** Lập phương trình từ điều kiện năng suất thực tế hơn năng suất kế hoạch $5$ tấn mỗi ngày.\n\n**Bước 4.** Quy đồng, đưa về phương trình bậc hai và giải bằng $\\Delta$, rồi đối chiếu điều kiện của ẩn để kết luận.\n\n**Chú ý:** lượng hàng thực tế là $140$ tấn cộng thêm $10$ tấn, không phải $140$ tấn.\n\n**Phần 2. Trình bày**\n\nGọi số ngày chở hết hàng theo kế hoạch là $x$ (ngày), $x$ nguyên, $x>1$.\n\nTheo kế hoạch, mỗi ngày đội chở $\\dfrac{140}{x}$ tấn.\n\nThực tế đội hoàn thành trong $x-1$ ngày và chở được $140+10=150$ tấn.\n\nNên thực tế mỗi ngày đội chở $\\dfrac{150}{x-1}$ tấn.\n\nVì mỗi ngày đội chở vượt mức $5$ tấn nên ta có phương trình $\\dfrac{150}{x-1}-\\dfrac{140}{x}=5$.\n\nQuy đồng mẫu hai vế và khử mẫu (vì $x>1$), ta được:\n\n$150x-140(x-1)=5x(x-1)$\n\n$10x+140=5x^2-5x$\n\n$5x^2-15x-140=0$\n\n$x^2-3x-28=0$\n\nTa có $a=1$, $b=-3$, $c=-28$ nên $\\Delta=(-3)^2-4\\cdot1\\cdot(-28)=9+112=121>0$.\n\nVì $\\Delta>0$ nên phương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{3+11}{2}=7$ (thoả mãn điều kiện)\n\n$x_2=\\dfrac{3-11}{2}=-4$ (không thoả mãn điều kiện)\n\nVậy theo kế hoạch đội xe chở hàng hết $7$ ngày.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — xã Đông Anh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1090000002559",
+  "loai": "tu_luan",
+  "de": "Một người đi xe đạp từ $A$ đến $B$ với vận tốc không đổi. Khi đi từ $B$ về $A$ người đó giảm vận tốc $3$ km/h so với lúc đi nên thời gian đi ít hơn thời gian về là $6$ phút. Tính vận tốc người đi xe đạp lúc đi và về, biết quãng đường $AB$ dài $6$ km.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cùng quãng đường $6$ km nên thời gian tỉ lệ nghịch với vận tốc; hiệu thời gian về và đi là $6$ phút, phải đổi sang giờ.\n\n**Bước 1.** Chọn ẩn là vận tốc lúc đi, nêu điều kiện của ẩn và biểu diễn vận tốc lúc về theo ẩn.\n\n**Bước 2.** Biểu diễn thời gian đi và thời gian về bằng quãng đường chia vận tốc.\n\n**Bước 3.** Đổi $6$ phút ra giờ rồi lập phương trình từ quan hệ thời gian đi ít hơn thời gian về.\n\n**Bước 4.** Quy đồng, khử mẫu để đưa về phương trình bậc hai rồi giải bằng $\\Delta$.\n\n**Bước 5.** Đối chiếu nghiệm với điều kiện, loại nghiệm không hợp lí và tính vận tốc lúc về.\n\n**Chú ý:** đổi $6$ phút $=\\dfrac{1}{10}$ giờ để các đơn vị cùng là giờ và km/h.\n\n**Phần 2. Trình bày**\n\nGọi vận tốc lúc đi của người đó là $x$ (km/h), điều kiện $x>3$.\n\nVận tốc lúc về là $x-3$ (km/h).\n\nThời gian đi là $\\dfrac{6}{x}$ (giờ).\n\nThời gian về là $\\dfrac{6}{x-3}$ (giờ).\n\nĐổi $6$ phút $=\\dfrac{1}{10}$ giờ.\n\nVì thời gian đi ít hơn thời gian về $6$ phút nên ta có phương trình:\n\n$\\dfrac{6}{x-3}-\\dfrac{6}{x}=\\dfrac{1}{10}$\n\nQuy đồng, khử mẫu, ta được $60x-60(x-3)=x(x-3)$.\n\n$180=x^2-3x$\n\n$x^2-3x-180=0$\n\n$\\Delta=(-3)^2-4\\cdot1\\cdot(-180)=9+720=729$, $\\sqrt{\\Delta}=27$\n\nPhương trình có hai nghiệm $x_1=\\dfrac{3+27}{2}=15$ (thoả mãn $x>3$).\n\n$x_2=\\dfrac{3-27}{2}=-12$ (không thoả mãn $x>3$, loại).\n\nVận tốc lúc về là $15-3=12$ (km/h).\n\nVậy vận tốc lúc đi là $15$ km/h, vận tốc lúc về là $12$ km/h.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Mỹ Đình 2 (phường Từ Liêm, Hà Nội)"
+ },
+ {
+  "ma_cau": "T1090000002575",
+  "loai": "tu_luan",
+  "de": "Một ô tô và một xe máy cùng khởi hành để đi từ $A$ đến $B$. Do vận tốc của ô tô lớn hơn vận tốc của xe máy là $25$ km/h nên ô tô đến $B$ sớm hơn xe máy $60$ phút. Tính vận tốc mỗi xe biết quãng đường $AB$ dài $150$ km.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai xe đi cùng quãng đường nên thời gian bằng quãng đường chia vận tốc; hiệu hai thời gian chính là $60$ phút đổi ra giờ.\n\n**Bước 1.** Đổi $60$ phút ra giờ, gọi vận tốc xe máy là $x$ và nêu điều kiện của $x$.\n\n**Bước 2.** Biểu diễn vận tốc ô tô theo $x$, rồi viết thời gian mỗi xe đi hết quãng đường $AB$ bằng $t=\\dfrac{S}{v}$.\n\n**Bước 3.** Ô tô đến sớm hơn nên xe máy đi lâu hơn; lập phương trình từ hiệu hai thời gian.\n\n**Bước 4.** Quy đồng, khử mẫu để đưa về phương trình bậc hai rồi giải bằng biệt thức $\\Delta$.\n\n**Bước 5.** Đối chiếu nghiệm với điều kiện, tính vận tốc ô tô và kết luận cả hai vận tốc kèm đơn vị.\n\n**Chú ý:** vận tốc tính bằng km/h thì thời gian phải đổi ra giờ; nhớ loại nghiệm không thoả điều kiện.\n\n**Phần 2. Trình bày**\n\nĐổi $60$ phút $=1$ giờ.\n\nGọi vận tốc của xe máy là $x$ (km/h), điều kiện $x>0$.\n\nVận tốc của ô tô là $x+25$ (km/h).\n\nThời gian xe máy đi từ $A$ đến $B$ là $\\dfrac{150}{x}$ (giờ).\n\nThời gian ô tô đi từ $A$ đến $B$ là $\\dfrac{150}{x+25}$ (giờ).\n\nVì ô tô đến $B$ sớm hơn xe máy $1$ giờ nên ta có phương trình:\n\n$\\dfrac{150}{x}-\\dfrac{150}{x+25}=1$\n\n$\\dfrac{150(x+25)-150x}{x(x+25)}=1$\n\n$\\dfrac{3750}{x(x+25)}=1$\n\n$x(x+25)=3750$\n\n$x^2+25x-3750=0$\n\nTa có $a=1$, $b=25$, $c=-3750$ nên $\\Delta=25^2-4\\cdot1\\cdot(-3750)=15625>0$ và $\\sqrt{\\Delta}=125$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{-25+125}{2}=50$ (thoả mãn $x>0$)\n\n$x_2=\\dfrac{-25-125}{2}=-75$ (không thoả mãn $x>0$, loại)\n\nVận tốc của ô tô là $50+25=75$ (km/h).\n\nVậy vận tốc của xe máy là $50$ km/h, vận tốc của ô tô là $75$ km/h.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Tây Mỗ 3 (phường Tây Mỗ, Hà Nội)"
+ },
+ {
+  "ma_cau": "T1090000002581",
+  "loai": "tra_loi_ngan",
+  "de": "Một người lái ô tô đi trên quãng đường dài $160\\ \\text{km}$. Sau khi đi được $100\\ \\text{km}$ với vận tốc không đổi, ô tô tăng vận tốc thêm $15\\ \\text{km/h}$ trên quãng đường còn lại. Biết thời gian ô tô đi hết toàn bộ quãng đường là $2$ giờ. Tính vận tốc của ô tô lúc đầu (đơn vị km/h).",
+  "dap_an": "75",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian đi mỗi đoạn bằng quãng đường chia cho vận tốc, và tổng hai thời gian bằng $2$ giờ.\n\n**Bước 1.** Gọi vận tốc lúc đầu là ẩn, nêu điều kiện của ẩn và biểu diễn vận tốc trên đoạn đường còn lại.\n\n**Bước 2.** Tính quãng đường còn lại rồi viết thời gian đi từng đoạn theo ẩn.\n\n**Bước 3.** Lập phương trình từ điều kiện tổng thời gian là $2$ giờ, quy đồng và khử mẫu để được phương trình bậc hai.\n\n**Bước 4.** Giải phương trình bằng công thức nghiệm với $\\Delta$ rồi đối chiếu điều kiện của ẩn để trả lời.\n\n**Chú ý:** nghiệm âm không thể là vận tốc nên phải loại sau khi đối chiếu điều kiện.\n\n**Phần 2. Trình bày**\n\nGọi vận tốc lúc đầu của ô tô là $x$ (km/h), $x>0$.\n\nThời gian ô tô đi $100\\ \\text{km}$ đầu là $\\dfrac{100}{x}$ (giờ).\n\nQuãng đường còn lại là $160-100=60$ (km).\n\nVận tốc trên quãng đường còn lại là $x+15$ (km/h).\n\nThời gian ô tô đi quãng đường còn lại là $\\dfrac{60}{x+15}$ (giờ).\n\nVì thời gian đi hết toàn bộ quãng đường là $2$ giờ nên ta có phương trình:\n\n$\\dfrac{100}{x}+\\dfrac{60}{x+15}=2$\n\n$100(x+15)+60x=2x(x+15)$\n\n$160x+1500=2x^2+30x$\n\n$2x^2-130x-1500=0$\n\n$x^2-65x-750=0$\n\nTa có $a=1$, $b=-65$, $c=-750$.\n\n$\\Delta=b^2-4ac=(-65)^2-4\\cdot1\\cdot(-750)=7225>0$ nên $\\sqrt{\\Delta}=85$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{65+85}{2}=75$ (thoả mãn điều kiện)\n\n$x_2=\\dfrac{65-85}{2}=-10$ (không thoả mãn điều kiện, loại)\n\nVậy vận tốc của ô tô lúc đầu là $75$ km/h.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THPT chuyên Hà Nội – Amsterdam, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000002621",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình.\nMột người đi xe máy từ địa điểm $A$ đến địa điểm $B$ cách nhau $60$ km. Khi trở về từ địa điểm $B$ về địa điểm $A$, do trời mưa nên tốc độ lúc về giảm so với lúc đi là $10$ km/h và thời gian lúc về nhiều hơn thời gian lúc đi là $30$ phút. Tính tốc độ lúc về của người đó.",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quãng đường đi và về như nhau, nên thời gian về trừ thời gian đi bằng $30$ phút cho ta phương trình theo tốc độ lúc về.\n\n**Bước 1.** Đổi $30$ phút ra giờ, gọi tốc độ lúc về là ẩn và nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn tốc độ lúc đi theo ẩn rồi tính thời gian đi và thời gian về bằng quãng đường chia cho tốc độ.\n\n**Bước 3.** Lập phương trình từ điều kiện thời gian về nhiều hơn thời gian đi, rồi quy đồng, khử mẫu để được phương trình bậc hai.\n\n**Bước 4.** Giải phương trình bằng công thức nghiệm $\\Delta'$, đối chiếu điều kiện của ẩn rồi trả lời đúng đại lượng đề hỏi.\n\n**Chú ý:** tốc độ phải dương và phải dùng cùng một đơn vị giờ cho thời gian.\n\n**Phần 2. Trình bày**\n\nĐổi $30$ phút $=\\dfrac{1}{2}$ giờ.\n\nGọi tốc độ lúc về của người đó là $x$ (km/h), $x>0$.\n\nTốc độ lúc đi là $x+10$ (km/h).\n\nThời gian lúc đi là $\\dfrac{60}{x+10}$ (giờ).\n\nThời gian lúc về là $\\dfrac{60}{x}$ (giờ).\n\nVì thời gian lúc về nhiều hơn thời gian lúc đi $30$ phút nên ta có phương trình:\n\n$\\dfrac{60}{x}-\\dfrac{60}{x+10}=\\dfrac{1}{2}$\n\n$\\dfrac{60(x+10)-60x}{x(x+10)}=\\dfrac{1}{2}$\n\n$\\dfrac{600}{x(x+10)}=\\dfrac{1}{2}$\n\n$x(x+10)=1200$\n\n$x^2+10x-1200=0$\n\nTa có $a=1$, $b'=5$, $c=-1200$.\n\n$\\Delta'=(b')^2-ac=5^2-1\\cdot(-1200)=1225>0$ nên $\\sqrt{\\Delta'}=35$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{-5+35}{1}=30$ (thoả mãn điều kiện)\n\n$x_2=\\dfrac{-5-35}{1}=-40$ (không thoả mãn điều kiện, loại)\n\nVậy tốc độ lúc về của người đó là $30$ km/h.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Ba Đình (phường Ngọc Hà, Hà Nội)"
+ },
+ {
+  "ma_cau": "T1090000002626",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:\nMột công nhân dự định làm xong $240$ sản phẩm trong một thời gian nhất định. Nhưng khi thực hiện, nhờ cải tiến kĩ thuật nên mỗi ngày người công nhân đó làm tăng thêm $10$ sản phẩm so với dự định. Do đó đã hoàn thành công việc sớm hơn dự định $2$ ngày. Hỏi theo dự định mỗi ngày người công nhân đó làm được bao nhiêu sản phẩm?",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian làm theo dự định lớn hơn thời gian làm thực tế đúng $2$ ngày, mà thời gian bằng số sản phẩm chia cho số sản phẩm làm mỗi ngày.\n\n**Bước 1.** Chọn ẩn là số sản phẩm làm mỗi ngày theo dự định và ghi điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn số sản phẩm mỗi ngày thực tế, rồi viết thời gian dự định và thời gian thực tế theo ẩn.\n\n**Bước 3.** Lập phương trình từ chênh lệch hai thời gian, quy đồng khử mẫu để đưa về phương trình bậc hai.\n\n**Bước 4.** Giải phương trình bậc hai bằng $\\Delta'$, đối chiếu từng nghiệm với điều kiện của ẩn rồi trả lời.\n\n**Chú ý:** ẩn là số sản phẩm mỗi ngày nên phải dương; thời gian tính bằng ngày, số sản phẩm không đổi trước và sau khi cải tiến.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm mỗi ngày người công nhân làm theo dự định là $x$ (sản phẩm), điều kiện $x>0$.\n\nThời gian làm xong theo dự định là $\\dfrac{240}{x}$ (ngày).\n\nSố sản phẩm mỗi ngày làm thực tế là $x+10$ (sản phẩm).\n\nThời gian làm xong thực tế là $\\dfrac{240}{x+10}$ (ngày).\n\nVì hoàn thành sớm hơn dự định $2$ ngày nên ta có phương trình:\n\n$\\dfrac{240}{x}-\\dfrac{240}{x+10}=2$\n\n$\\dfrac{240(x+10)-240x}{x(x+10)}=2$\n\n$\\dfrac{2400}{x(x+10)}=2$\n\nSuy ra $2400=2x(x+10)$.\n\nDo đó $x^2+10x-1200=0$.\n\nTa có $a=1$, $b'=5$, $c=-1200$ nên $\\Delta'=5^2-1\\cdot(-1200)=1225=35^2$.\n\nVì $\\Delta'>0$ nên phương trình có hai nghiệm phân biệt:\n\n$x_1=-5+35=30$\n\n$x_2=-5-35=-40$\n\n$x=30$ thoả mãn điều kiện $x>0$.\n\n$x=-40$ không thoả mãn điều kiện nên loại.\n\nVậy theo dự định mỗi ngày người công nhân đó làm được $30$ sản phẩm.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Cầu Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000002634",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Theo kế hoạch một người thợ phải làm $60$ sản phẩm trong một thời gian nhất định. Nhưng do cải tiến kĩ thuật nên mỗi giờ người đó đã làm thêm được $2$ sản phẩm. Vì vậy, người thợ không những đã hoàn thành sớm hơn dự định $30$ phút mà còn làm thêm được $3$ sản phẩm. Hỏi theo kế hoạch, mỗi giờ người đó phải làm bao nhiêu sản phẩm?",
+  "dap_an": "12",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khối lượng công việc cho trước nên thời gian bằng số sản phẩm chia cho năng suất; hiệu hai thời gian (dự định và thực tế) là $30$ phút, phải đổi ra giờ.\n\n**Bước 1.** Chọn ẩn là số sản phẩm làm mỗi giờ theo kế hoạch và nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn năng suất thực tế, số sản phẩm thực tế làm được rồi viết thời gian của hai trường hợp bằng công thức thời gian bằng số sản phẩm chia cho năng suất.\n\n**Bước 3.** Đổi $30$ phút ra giờ rồi lập phương trình từ hiệu của hai thời gian.\n\n**Bước 4.** Khử mẫu để đưa về phương trình bậc hai, hệ số của $x$ chẵn nên giải bằng $\\Delta'$.\n\n**Bước 5.** Đối chiếu nghiệm với điều kiện của ẩn rồi kết luận đại lượng đề hỏi.\n\n**Chú ý:** thực tế người thợ làm nhiều hơn kế hoạch $3$ sản phẩm nên số sản phẩm ở tử của phân thức thứ hai không phải số của kế hoạch.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm mỗi giờ người thợ phải làm theo kế hoạch là $x$ (sản phẩm), điều kiện $x>0$.\n\nThực tế mỗi giờ người đó làm được $x+2$ (sản phẩm).\n\nThời gian làm theo kế hoạch là $\\dfrac{60}{x}$ (giờ).\n\nSố sản phẩm thực tế làm được là $60+3=63$ (sản phẩm).\n\nThời gian làm thực tế là $\\dfrac{63}{x+2}$ (giờ).\n\nĐổi $30$ phút $=\\dfrac{1}{2}$ giờ.\n\nVì người thợ hoàn thành sớm hơn dự định $30$ phút nên ta có phương trình:\n\n$\\dfrac{60}{x}-\\dfrac{63}{x+2}=\\dfrac{1}{2}$\n\nNhân hai vế với $2x(x+2)$ (khác $0$) ta được:\n\n$120(x+2)-126x=x(x+2)$\n\n$-6x+240=x^2+2x$\n\n$x^2+8x-240=0$\n\nTa có $a=1$, $b'=4$, $c=-240$ nên $\\Delta'=4^2-1\\cdot(-240)=256>0$ và $\\sqrt{\\Delta'}=16$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=-4+16=12$ (thoả mãn $x>0$)\n\n$x_2=-4-16=-20$ (không thoả mãn $x>0$, loại)\n\nVậy theo kế hoạch, mỗi giờ người đó phải làm $12$ sản phẩm.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Đức Giang, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000002635",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một mảnh đất hình chữ nhật có chu vi bằng $42\\ \\text{m}$. Đường chéo mảnh đất hình chữ nhật dài $15\\ \\text{m}$. Tính diện tích mảnh đất hình chữ nhật đó.",
+  "dap_an": "108",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chu vi cho tổng hai kích thước, đường chéo cho tổng bình phương hai kích thước (định lí Pythagore); thế một ẩn vào phương trình còn lại để đưa về phương trình bậc hai.\n\n**Bước 1.** Gọi hai kích thước của mảnh đất là $x$, $y$ rồi nêu điều kiện của hai ẩn.\n\n**Bước 2.** Dùng chu vi để viết nửa chu vi, dùng định lí Pythagore cho tam giác vuông tạo bởi hai cạnh và đường chéo.\n\n**Bước 3.** Rút một ẩn từ phương trình thứ nhất rồi thế vào phương trình thứ hai để được phương trình bậc hai.\n\n**Bước 4.** Giải phương trình bậc hai bằng $\\Delta$, đối chiếu điều kiện rồi tìm kích thước còn lại.\n\n**Bước 5.** Tính diện tích bằng tích hai kích thước vừa tìm và ghi kèm đơn vị.\n\n**Chú ý:** hai nghiệm của phương trình bậc hai ứng với cùng một hình chữ nhật, chỉ đổi vai trò chiều dài và chiều rộng.\n\n**Phần 2. Trình bày**\n\nGọi hai kích thước của mảnh đất hình chữ nhật là $x$, $y$ (m), điều kiện $x>0$, $y>0$.\n\nChu vi bằng $42\\ \\text{m}$ nên nửa chu vi là $x+y=42:2=21$ (m).\n\nĐường chéo dài $15\\ \\text{m}$ nên theo định lí Pythagore ta có $x^2+y^2=15^2$.\n\nTa có hệ phương trình:\n\n$\\begin{cases} x+y=21 \\\\ x^2+y^2=225 \\end{cases}$\n\nTừ phương trình thứ nhất ta có $y=21-x$.\n\nThế vào phương trình thứ hai ta được:\n\n$x^2+(21-x)^2=225$\n\n$2x^2-42x+441=225$\n\n$2x^2-42x+216=0$\n\n$x^2-21x+108=0$\n\nTa có $a=1$, $b=-21$, $c=108$ nên $\\Delta=(-21)^2-4\\cdot1\\cdot108=9>0$ và $\\sqrt{\\Delta}=3$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{21+3}{2}=12$ (thoả mãn $x>0$)\n\n$x_2=\\dfrac{21-3}{2}=9$ (thoả mãn $x>0$)\n\nVới $x=12$ thì $y=21-12=9$; với $x=9$ thì $y=21-9=12$.\n\nCả hai trường hợp đều cho hình chữ nhật có hai kích thước $12\\ \\text{m}$ và $9\\ \\text{m}$.\n\nDiện tích mảnh đất là $12\\cdot9=108$ ($\\text{m}^2$).\n\nVậy diện tích mảnh đất hình chữ nhật là $108\\ \\text{m}^2$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Đức Giang, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000002657",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một người đi xe máy từ $A$ đến $B$. Vì có việc gấp phải đến $B$ trước thời gian dự định là $45$ phút nên người đó tăng vận tốc thêm mỗi giờ $10$ km. Tính vận tốc mà người đó dự định đi (km/h), biết quãng đường $AB$ dài $90$ km.",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quãng đường không đổi nên thời gian bằng quãng đường chia vận tốc; thời gian dự định hơn thời gian thực tế đúng $45$ phút (đổi ra giờ).\n\n**Bước 1.** Đổi $45$ phút ra giờ rồi gọi vận tốc dự định là $x$, nêu điều kiện cho $x$.\n\n**Bước 2.** Biểu diễn vận tốc thực tế theo $x$ rồi viết thời gian dự định và thời gian thực tế bằng $t=\\dfrac{S}{v}$.\n\n**Bước 3.** Lập phương trình từ hiệu hai thời gian bằng $45$ phút đã đổi ra giờ.\n\n**Bước 4.** Quy đồng, khử mẫu để được phương trình bậc hai, giải bằng $\\Delta'$ rồi đối chiếu điều kiện của ẩn.\n\n**Chú ý:** vận tốc tính bằng km/h thì thời gian phải đổi ra giờ.\n\n**Phần 2. Trình bày**\n\nĐổi $45$ phút $=\\dfrac{3}{4}$ giờ.\n\nGọi vận tốc dự định của người đó là $x$ (km/h), điều kiện $x>0$.\n\nVận tốc thực tế là $x+10$ (km/h).\n\nThời gian dự định đi hết quãng đường $AB$ là $\\dfrac{90}{x}$ (giờ).\n\nThời gian thực tế đi hết quãng đường $AB$ là $\\dfrac{90}{x+10}$ (giờ).\n\nVì người đó đến $B$ sớm hơn dự định $45$ phút nên ta có phương trình:\n\n$\\dfrac{90}{x}-\\dfrac{90}{x+10}=\\dfrac{3}{4}$\n\n$\\dfrac{90(x+10)-90x}{x(x+10)}=\\dfrac{3}{4}$\n\n$\\dfrac{900}{x(x+10)}=\\dfrac{3}{4}$\n\n$3x(x+10)=3600$\n\n$x^2+10x-1200=0$\n\nTa có $a=1$, $b'=5$, $c=-1200$ nên $\\Delta'=5^2-1\\cdot(-1200)=1225>0$ và $\\sqrt{\\Delta'}=35$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=-5+35=30$ (thoả mãn $x>0$)\n\n$x_2=-5-35=-40$ (không thoả mãn $x>0$, loại)\n\nVậy vận tốc dự định của người đó là $30$ km/h.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Nguyễn Trường Tộ (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1090000002686",
+  "loai": "tra_loi_ngan",
+  "de": "Quãng đường $AB$ dài $80\\ \\text{km}$. Hai xe khởi hành cùng một lúc từ $A$ để đi đến $B$.\nVận tốc của xe thứ nhất lớn hơn vận tốc của xe thứ hai là $10\\ \\text{km/h}$ nên xe thứ nhất đến $B$ sớm hơn xe thứ hai là $24$ phút. Tính vận tốc của xe thứ hai.",
+  "dap_an": "40",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai xe đi cùng một quãng đường nhưng vận tốc khác nhau nên thời gian đi khác nhau, và hiệu hai thời gian chính là khoảng thời gian xe nhanh đến sớm hơn.\n\n**Bước 1.** Đổi $24$ phút ra giờ để cùng đơn vị với vận tốc tính bằng $\\text{km/h}$.\n\n**Bước 2.** Gọi vận tốc của xe thứ hai là $x$, biểu diễn vận tốc xe thứ nhất theo $x$ rồi tính thời gian đi của mỗi xe bằng quãng đường chia vận tốc.\n\n**Bước 3.** Lập phương trình: thời gian của xe chậm trừ thời gian của xe nhanh bằng thời gian đến sớm hơn.\n\n**Bước 4.** Quy đồng, khử mẫu để được phương trình bậc hai, giải bằng $\\Delta'$ vì hệ số $b$ chẵn rồi đối chiếu điều kiện $x>0$.\n\n**Chú ý:** xe chạy nhanh hơn thì mất ít thời gian hơn nên phải lấy thời gian của xe chậm trừ thời gian của xe nhanh, không viết ngược.\n\n**Phần 2. Trình bày**\n\nĐổi $24$ phút $=\\dfrac{2}{5}$ giờ.\n\nGọi vận tốc của xe thứ hai là $x$ ($\\text{km/h}$), điều kiện $x>0$.\n\nVận tốc của xe thứ nhất là $x+10$ ($\\text{km/h}$).\n\nThời gian xe thứ hai đi từ $A$ đến $B$ là $\\dfrac{80}{x}$ (giờ).\n\nThời gian xe thứ nhất đi từ $A$ đến $B$ là $\\dfrac{80}{x+10}$ (giờ).\n\nVì xe thứ nhất đến $B$ sớm hơn xe thứ hai $24$ phút nên ta có phương trình:\n\n$\\dfrac{80}{x}-\\dfrac{80}{x+10}=\\dfrac{2}{5}$\n\n$\\dfrac{80(x+10)-80x}{x(x+10)}=\\dfrac{2}{5}$\n\n$\\dfrac{800}{x(x+10)}=\\dfrac{2}{5}$\n\n$2x(x+10)=4000$\n\n$x^2+10x-2000=0$\n\nTa có $a=1$, $b'=5$, $c=-2000$.\n\n$\\Delta'=5^2-1\\cdot(-2000)=2025$, $\\sqrt{\\Delta'}=45$.\n\nVì $\\Delta'>0$ nên phương trình có hai nghiệm phân biệt:\n\n$x_1=-5+45=40$; $x_2=-5-45=-50$.\n\n$x=40$ thoả mãn điều kiện $x>0$; $x=-50$ không thoả mãn.\n\nVậy vận tốc của xe thứ hai là $40\\ \\text{km/h}$.",
+  "de_thi": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Hà Đông (phường Hà Đông, Hà Nội) (lần 2)"
+ },
+ {
+  "ma_cau": "T1090000002687",
+  "loai": "tra_loi_ngan",
+  "de": "Một công nhân may phải hoàn thành $5000$ khẩu trang trong một thời gian dự định.\nDo tăng năng suất thêm $50$ chiếc mỗi ngày nên không những hoàn thành sớm $1$ ngày mà công nhân đó còn làm thêm được $20\\%$ số khẩu trang so với dự định. Hỏi công nhân may phải hoàn thành theo dự định là bao nhiêu ngày?",
+  "dap_an": "25",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian thực tế ngắn hơn dự định một ngày nhưng năng suất tăng và khối lượng làm thực tế lớn hơn dự định, nên phương trình lập từ khối lượng thực tế bằng năng suất thực tế nhân thời gian thực tế.\n\n**Bước 1.** Gọi thời gian dự định là $x$ ngày rồi tính năng suất dự định bằng $5000$ chia cho $x$.\n\n**Bước 2.** Biểu diễn năng suất thực tế bằng năng suất dự định cộng thêm $50$ chiếc và thời gian thực tế bằng $x$ trừ một ngày.\n\n**Bước 3.** Tính số khẩu trang làm thực tế bằng $120\\%$ của khối lượng dự định rồi lập phương trình khối lượng thực tế.\n\n**Bước 4.** Khai triển, khử mẫu để đưa về phương trình bậc hai, giải bằng $\\Delta$ rồi đối chiếu điều kiện của $x$.\n\n**Chú ý:** thời gian thực tế phải dương nên $x>1$; kiểm tra lại bằng cách tính khối lượng thực tế từ năng suất và thời gian tìm được.\n\n**Phần 2. Trình bày**\n\nGọi thời gian công nhân dự định hoàn thành là $x$ (ngày), điều kiện $x>1$.\n\nNăng suất dự định là $\\dfrac{5000}{x}$ (chiếc mỗi ngày).\n\nNăng suất thực tế là $\\dfrac{5000}{x}+50$ (chiếc mỗi ngày).\n\nThời gian làm thực tế là $x-1$ (ngày).\n\nSố khẩu trang làm thực tế là $5000+20\\%\\cdot5000=6000$ (chiếc).\n\nTheo đề bài ta có phương trình:\n\n$\\left(\\dfrac{5000}{x}+50\\right)(x-1)=6000$\n\n$5000-\\dfrac{5000}{x}+50x-50=6000$\n\n$50x-\\dfrac{5000}{x}-1050=0$\n\nNhân hai vế với $\\dfrac{x}{50}$ ($x>0$), ta được:\n\n$x^2-100-21x=0$\n\n$x^2-21x-100=0$\n\nTa có $a=1$, $b=-21$, $c=-100$.\n\n$\\Delta=(-21)^2-4\\cdot1\\cdot(-100)=841$, $\\sqrt{\\Delta}=29$.\n\nVì $\\Delta>0$ nên phương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{21+29}{2}=25$; $x_2=\\dfrac{21-29}{2}=-4$.\n\n$x=25$ thoả mãn điều kiện $x>1$; $x=-4$ không thoả mãn.\n\nKiểm tra: năng suất thực tế là $\\dfrac{5000}{25}+50=250$ (chiếc mỗi ngày), làm trong $24$ ngày được $250\\cdot24=6000$ (chiếc).\n\nVậy công nhân phải hoàn thành theo dự định trong $25$ ngày.",
+  "de_thi": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Hà Đông (phường Hà Đông, Hà Nội) (lần 2)"
+ },
+ {
+  "ma_cau": "T1090000003195",
+  "loai": "tra_loi_ngan",
+  "de": "Một công nhân theo kế hoạch phải làm 88 chi tiết máy trong một khoảng thời gian dự định. Thực tế, người công nhân đó phải làm 90 chi tiết máy. Do đó mỗi giờ, người đó đã làm tăng thêm 3 chi tiết máy, nên người đó đã hoàn thành công việc sớm hơn dự định 24 phút. Hỏi mỗi giờ, người công nhân đó dự định làm bao nhiêu chi tiết máy?",
+  "dap_an": "22",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian dự định lớn hơn thời gian thực tế đúng bằng chênh lệch đề cho, nhớ đổi phút sang giờ.\n\n**Bước 1.** Gọi ẩn là số chi tiết máy dự định làm mỗi giờ, nêu điều kiện của ẩn rồi biểu diễn số chi tiết làm thực tế mỗi giờ.\n\n**Bước 2.** Tính thời gian dự định và thời gian thực tế bằng cách lấy khối lượng công việc chia cho năng suất tương ứng.\n\n**Bước 3.** Đổi chênh lệch thời gian sang giờ rồi lập phương trình từ hiệu hai thời gian.\n\n**Bước 4.** Quy đồng, khử mẫu, đưa về phương trình bậc hai rồi giải, đối chiếu điều kiện của ẩn để trả lời.\n\n**Chú ý:** sớm hơn nghĩa là lấy thời gian dự định trừ thời gian thực tế, không đảo hai vế.\n\n**Phần 2. Trình bày**\n\nĐổi $24$ phút $=\\dfrac{2}{5}$ giờ.\n\nGọi số chi tiết máy người công nhân dự định làm mỗi giờ là $x$ (chi tiết; $x\\in\\mathbb{N}^{*}$).\n\nThực tế mỗi giờ người đó làm được $x+3$ (chi tiết).\n\nThời gian làm theo dự định là $\\dfrac{88}{x}$ (giờ).\n\nThời gian làm thực tế là $\\dfrac{90}{x+3}$ (giờ).\n\nVì người đó hoàn thành sớm hơn dự định $24$ phút nên ta có phương trình:\n\n$\\dfrac{88}{x}-\\dfrac{90}{x+3}=\\dfrac{2}{5}$\n\nQuy đồng, khử mẫu ta được $5\\cdot88(x+3)-5\\cdot90x=2x(x+3)$.\n\nSuy ra $440x+1320-450x=2x^2+6x$.\n\nSuy ra $2x^2+16x-1320=0$, tức là $x^2+8x-660=0$.\n\nTa có $\\Delta'=4^2-1\\cdot(-660)=676=26^2>0$.\n\nPhương trình có hai nghiệm $x_1=-4+26=22$ (thoả mãn điều kiện) và $x_2=-4-26=-30$ (không thoả mãn điều kiện).\n\nVậy mỗi giờ người công nhân đó dự định làm $22$ chi tiết máy.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000003209",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe máy từ tỉnh $A$ đến tỉnh $B$. Sau đó $16$ phút có một ô tô đi từ $B$ về $A$ với vận tốc lớn hơn vận tốc của xe máy là $15$ km/h. Xe máy gặp ô tô ở một địa điểm cách $B$ là $24$ km. Tính vận tốc của ô tô (tính theo km/h), biết rằng quãng đường $AB$ dài $54$ km.",
+  "dap_an": "60",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai xe đi ngược chiều gặp nhau tại điểm cách $B$ là $24$ km, nên biết quãng đường mỗi xe đã đi; lập phương trình theo thời gian vì xe máy đi lâu hơn ô tô $16$ phút.\n\n**Bước 1.** Chọn vận tốc ô tô làm ẩn, đặt điều kiện cho ẩn rồi biểu diễn vận tốc xe máy theo ẩn đó.\n\n**Bước 2.** Tính quãng đường mỗi xe đã đi đến chỗ gặp nhau từ khoảng cách $24$ km và độ dài $AB$.\n\n**Bước 3.** Biểu diễn thời gian của mỗi xe theo ẩn, đổi $16$ phút ra giờ rồi lập phương trình thể hiện xe máy đi lâu hơn.\n\n**Bước 4.** Quy đồng, đưa về phương trình bậc hai, giải bằng $\\Delta$ rồi đối chiếu điều kiện của ẩn.\n\n**Chú ý:** đổi $16$ phút sang giờ trước khi lập phương trình; phương trình có nghiệm không thỏa điều kiện thì phải loại.\n\n**Phần 2. Trình bày**\n\nGọi vận tốc của ô tô là $x$ (km/h), điều kiện $x>15$.\n\nVận tốc của xe máy là $x-15$ (km/h).\n\nChỗ gặp nhau cách $B$ là $24$ km nên ô tô đã đi $24$ km.\n\nXe máy đã đi $54-24=30$ (km).\n\nThời gian ô tô đi là $\\dfrac{24}{x}$ (giờ).\n\nThời gian xe máy đi là $\\dfrac{30}{x-15}$ (giờ).\n\nÔ tô xuất phát sau xe máy $16$ phút, tức là $\\dfrac{4}{15}$ giờ.\n\nNên thời gian xe máy đi nhiều hơn ô tô $\\dfrac{4}{15}$ giờ, ta có phương trình:\n\n$\\dfrac{30}{x-15}-\\dfrac{24}{x}=\\dfrac{4}{15}$\n\n$450x-360(x-15)=4x(x-15)$\n\n$90x+5400=4x^2-60x$\n\n$4x^2-150x-5400=0$\n\n$2x^2-75x-2700=0$\n\n$\\Delta=(-75)^2-4\\cdot2\\cdot(-2700)=27225$, $\\sqrt{\\Delta}=165$.\n\n$x_1=\\dfrac{75+165}{4}=60$ (thỏa mãn điều kiện).\n\n$x_2=\\dfrac{75-165}{4}=-\\dfrac{45}{2}$ (loại vì $x>15$).\n\nVậy vận tốc của ô tô là $60$ km/h.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000003212",
+  "loai": "tra_loi_ngan",
+  "de": "Một xe máy đi từ vị trí $A$ đến vị trí $B$ cách đó $100$ km với vận tốc dự định trước. Nhưng khi đi được đến nửa đường thì xe bị hỏng, người ta phải dừng lại sửa mất $25$ phút nên để đến $B$ kịp giờ thì người đó phải tăng vận tốc thêm $10$ km/h. Tính vận tốc dự định của xe máy đó (đơn vị km/h).",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ở nửa đường sau xe đi nhanh hơn dự định nên bù lại đúng thời gian đã dừng sửa, nhờ đó chỉ cần lập phương trình theo $50$ km còn lại.\n\n**Bước 1.** Đổi $25$ phút ra giờ, gọi vận tốc dự định là $x$ km/h rồi nêu điều kiện của $x$.\n\n**Bước 2.** Tính thời gian đi nửa đường sau theo vận tốc dự định và theo vận tốc thực tế.\n\n**Bước 3.** Nửa đường đầu đi đúng dự định nên thời gian sửa xe bằng hiệu hai thời gian ở bước 2, từ đó lập phương trình.\n\n**Bước 4.** Quy đồng, đưa về phương trình bậc hai, giải rồi đối chiếu điều kiện của $x$.\n\n**Chú ý:** phải đổi phút ra giờ trước khi lập phương trình, vì vận tốc tính theo km/h.\n\n**Phần 2. Trình bày**\n\nĐổi $25$ phút $=\\dfrac{5}{12}$ giờ.\n\nGọi vận tốc dự định của xe máy là $x$ (km/h), $x>0$.\n\nNửa đường dài $100:2=50$ (km).\n\nThời gian đi $50$ km sau theo dự định là $\\dfrac{50}{x}$ (giờ).\n\nVận tốc thực tế trên $50$ km sau là $x+10$ (km/h).\n\nThời gian thực tế đi $50$ km sau là $\\dfrac{50}{x+10}$ (giờ).\n\nNửa đường đầu xe đi đúng dự định.\n\nĐể đến $B$ kịp giờ thì thời gian sửa xe bằng thời gian tiết kiệm được ở nửa đường sau.\n\nTa có phương trình: $\\dfrac{50}{x}-\\dfrac{50}{x+10}=\\dfrac{5}{12}$\n\n$\\dfrac{50(x+10)-50x}{x(x+10)}=\\dfrac{5}{12}$\n\n$\\dfrac{500}{x(x+10)}=\\dfrac{5}{12}$\n\n$x(x+10)=1200$\n\n$x^2+10x-1200=0$\n\n$\\Delta'=5^2-1\\cdot(-1200)=1225$, nên $\\sqrt{\\Delta'}=35$.\n\n$x=-5+35=30$ hoặc $x=-5-35=-40$.\n\nGiá trị $x=-40$ không thỏa mãn $x>0$ nên loại.\n\nGiá trị $x=30$ thỏa mãn điều kiện.\n\nVậy vận tốc dự định của xe máy là $30$ km/h.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000658",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $\\dfrac{2x+3}{2x-3}-\\dfrac{3}{4x-6}=\\dfrac{2}{5}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu $4x-6$ chia hết cho $2x-3$ nên nhận ra mẫu chung là $2(2x-3)$ thì phép quy đồng gọn hơn nhiều.\n\n**Bước 1.** Đặt thừa số chung ở mẫu thứ hai để thấy hai mẫu liên hệ với nhau, rồi tìm điều kiện xác định cho mẫu $2x-3$.\n\n**Bước 2.** Quy đồng hai phân thức ở vế trái với mẫu chung $2(2x-3)$ và cộng trừ các tử thức, cẩn thận với dấu trừ trước phân thức.\n\n**Bước 3.** Vế trái lúc này chỉ còn một phân thức, nên dùng tính chất tỉ lệ thức (nhân chéo) để khử mẫu.\n\n**Bước 4.** Giải phương trình bậc nhất nhận được, sau đó đối chiếu với điều kiện xác định và kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $4x-6=2(2x-3)$.\n\nĐiều kiện xác định: $2x-3\\ne0$, tức là $x\\ne\\dfrac{3}{2}$.\n\nQuy đồng mẫu ở vế trái, ta được:\n\n$\\dfrac{2(2x+3)}{2(2x-3)}-\\dfrac{3}{2(2x-3)}=\\dfrac{2}{5}$\n\n$\\dfrac{4x+6-3}{2(2x-3)}=\\dfrac{2}{5}$\n\n$\\dfrac{4x+3}{2(2x-3)}=\\dfrac{2}{5}$\n\nSuy ra:\n\n$5(4x+3)=2\\cdot2(2x-3)$\n\n$20x+15=8x-12$\n\n$20x-8x=-12-15$\n\n$12x=-27$\n\n$x=-\\dfrac{27}{12}=-\\dfrac{9}{4}$\n\nGiá trị $x=-\\dfrac{9}{4}$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm là $x=-\\dfrac{9}{4}$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 9 — THCS Ngọc Thụy (Hà Nội)"
+ },
+ {
+  "ma_cau": "T109000000667",
+  "loai": "tu_luan",
+  "de": "Bạn Lan dự định dùng hết số tiền 900 000 đồng để mua mỳ tôm ủng hộ đồng bào chịu ảnh hưởng của bão Yagi. Khi đến cửa hàng, loại mỳ tôm bạn Lan dự định mua được giảm giá 15 000 đồng/thùng. Do vậy, bạn Lan đã mua được nhiều hơn so với dự định là $2$ thùng mỳ. Tính giá tiền của mỗi thùng mỳ tôm mà bạn Lan đã mua?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai lần mua đều tiêu hết cùng số tiền, nên số thùng mua được bằng số tiền chia cho giá một thùng; chênh lệch số thùng cho ta phương trình.\n\n**Bước 1.** Chọn ẩn là giá một thùng mỳ bạn Lan thực mua, đổi sang nghìn đồng cho số nhỏ, rồi suy ra giá một thùng theo dự định lớn hơn $15$ nghìn đồng.\n\n**Bước 2.** Biểu diễn số thùng mua được theo dự định và số thùng thực mua bằng cách lấy tổng tiền chia cho từng mức giá.\n\n**Bước 3.** Cho số thùng thực mua lớn hơn số thùng dự định $2$ thùng để lập phương trình chứa ẩn ở mẫu.\n\n**Bước 4.** Quy đồng, khử mẫu, đưa về phương trình bậc hai rồi tách hạng tử để phân tích thành phương trình tích.\n\n**Bước 5.** Đối chiếu từng nghiệm với điều kiện của ẩn rồi trả lời đúng điều đề hỏi là giá thực mua.\n\n**Phần 2. Trình bày**\n\nGọi giá tiền mỗi thùng mỳ tôm bạn Lan đã mua là $x$ (nghìn đồng), điều kiện $x>0$.\n\nGiá mỗi thùng theo dự định là $x+15$ (nghìn đồng).\n\nSố thùng mỳ dự định mua là $\\dfrac{900}{x+15}$ (thùng).\n\nSố thùng mỳ đã mua thực tế là $\\dfrac{900}{x}$ (thùng).\n\nVì bạn Lan mua nhiều hơn dự định $2$ thùng nên ta có phương trình:\n\n$\\dfrac{900}{x}-\\dfrac{900}{x+15}=2$\n\nQuy đồng mẫu hai vế (mẫu chung $x(x+15)$, khác $0$ vì $x>0$) rồi khử mẫu, ta được:\n\n$900(x+15)-900x=2x(x+15)$\n\nSuy ra $13\\,500=2x^2+30x$.\n\nSuy ra $x^2+15x-6750=0$.\n\nTa có $x^2+90x-75x-6750=0$.\n\nSuy ra $x(x+90)-75(x+90)=0$.\n\nSuy ra $(x+90)(x-75)=0$.\n\nDo đó $x+90=0$ hoặc $x-75=0$.\n\n• $x+90=0$ suy ra $x=-90$ (không thoả mãn điều kiện $x>0$, loại).\n\n• $x-75=0$ suy ra $x=75$ (thoả mãn điều kiện).\n\nKiểm tra: giá dự định là $75+15=90$ nghìn đồng nên dự định mua $900:90=10$ thùng; thực tế mua $900:75=12$ thùng, hơn dự định $2$ thùng.\n\nVậy giá tiền mỗi thùng mỳ tôm bạn Lan đã mua là 75 000 đồng.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 9 — THCS Ngọc Thụy (Hà Nội)"
+ },
+ {
+  "ma_cau": "T109000000668",
+  "loai": "tu_luan",
+  "de": "Một người đi xe gắn máy, đi từ địa điểm $A$ đến địa điểm $B$ trên một quãng đường dài $35\\ \\text{km}$. Lúc trở về người đó đi theo con đường khác dài $42\\ \\text{km}$ với vận tốc kém hơn vận tốc lượt đi là $6\\ \\text{km/h}$. Thời gian lượt về bằng $\\dfrac{3}{2}$ thời gian lượt đi. Tìm vận tốc lượt đi và lượt về.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng quãng đường chia vận tốc, và đề cho tỉ số giữa hai thời gian nên chỉ cần một ẩn là vận tốc lượt đi.\n\n**Bước 1.** Gọi vận tốc lượt đi là ẩn, suy ra vận tốc lượt về nhỏ hơn $6\\ \\text{km/h}$, và nêu điều kiện để vận tốc lượt về còn dương.\n\n**Bước 2.** Viết thời gian lượt đi và thời gian lượt về theo ẩn bằng công thức thời gian bằng quãng đường chia vận tốc.\n\n**Bước 3.** Lập phương trình từ điều kiện thời gian lượt về bằng $\\dfrac{3}{2}$ thời gian lượt đi, đây là phương trình chứa ẩn ở mẫu.\n\n**Bước 4.** Khử mẫu bằng cách nhân hai vế với mẫu chung, giải phương trình bậc nhất thu được và đối chiếu điều kiện.\n\n**Bước 5.** Tính tiếp vận tốc lượt về từ vận tốc lượt đi để trả lời đủ hai đại lượng đề hỏi.\n\n**Phần 2. Trình bày**\n\nGọi vận tốc lượt đi của người đó là $x$ ($\\text{km/h}$), điều kiện $x>6$.\n\nVận tốc lượt về là $x-6$ ($\\text{km/h}$).\n\nThời gian lượt đi là $\\dfrac{35}{x}$ (giờ).\n\nThời gian lượt về là $\\dfrac{42}{x-6}$ (giờ).\n\nVì thời gian lượt về bằng $\\dfrac{3}{2}$ thời gian lượt đi nên ta có phương trình:\n\n$\\dfrac{42}{x-6}=\\dfrac{3}{2}\\cdot\\dfrac{35}{x}$\n\nSuy ra $\\dfrac{42}{x-6}=\\dfrac{105}{2x}$.\n\nNhân hai vế với $2x(x-6)$ (khác $0$ vì $x>6$), ta được:\n\n$84x=105(x-6)$\n\nSuy ra $84x=105x-630$.\n\nSuy ra $630=21x$.\n\nSuy ra $x=30$ (thoả mãn điều kiện $x>6$).\n\nVận tốc lượt về là $30-6=24$ ($\\text{km/h}$).\n\nKiểm tra: thời gian đi là $\\dfrac{35}{30}=\\dfrac{7}{6}$ giờ, thời gian về là $\\dfrac{42}{24}=\\dfrac{7}{4}$ giờ, và $\\dfrac{7}{4}:\\dfrac{7}{6}=\\dfrac{3}{2}$.\n\nVậy vận tốc lượt đi là $30\\ \\text{km/h}$, vận tốc lượt về là $24\\ \\text{km/h}$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 9 — THCS Ngọc Thụy (Hà Nội)"
+ },
+ {
+  "ma_cau": "T109000000695",
+  "loai": "tu_luan",
+  "de": "Viết bất đẳng thức để mô tả tình huống sau: Bạn An ít nhất $18$ tuổi mới được đi bầu cử đại biểu Quốc hội.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cụm từ \"ít nhất\" cho biết đại lượng không được nhỏ hơn mốc đã cho, còn đúng bằng mốc thì vẫn thoả mãn.\n\n**Bước 1.** Chọn một chữ cái để biểu thị đại lượng cần so sánh trong tình huống và ghi rõ đơn vị của nó.\n\n**Bước 2.** Xác định mốc so sánh và hiểu nghĩa của cụm từ \"ít nhất\": có được lấy đúng giá trị của mốc hay không.\n\n**Bước 3.** Chọn dấu so sánh phù hợp (có hoặc không có dấu bằng) rồi viết bất đẳng thức kèm lời giải thích.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số tuổi của bạn An (tuổi).\n\nBạn An phải ít nhất $18$ tuổi, tức là số tuổi của bạn không nhỏ hơn $18$.\n\nVậy bất đẳng thức mô tả tình huống là $x\\ge18$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T109000000696",
+  "loai": "tu_luan",
+  "de": "Viết bất đẳng thức để mô tả tình huống sau: Một thang máy chở được tối đa $700\\ \\text{kg}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cụm từ \"tối đa\" cho biết đại lượng không được vượt quá mốc đã cho, còn đúng bằng mốc thì vẫn thoả mãn.\n\n**Bước 1.** Chọn một chữ cái để biểu thị đại lượng cần so sánh trong tình huống và ghi rõ đơn vị của nó.\n\n**Bước 2.** Xác định mốc so sánh và hiểu nghĩa của cụm từ \"tối đa\": đại lượng có được bằng mốc hay không.\n\n**Bước 3.** Chọn dấu so sánh phù hợp (có hoặc không có dấu bằng) rồi viết bất đẳng thức kèm lời giải thích.\n\n**Phần 2. Trình bày**\n\nGọi $m$ là khối lượng hàng thang máy đang chở (kg).\n\nThang máy chở được tối đa $700\\ \\text{kg}$, tức là khối lượng hàng không vượt quá $700\\ \\text{kg}$.\n\nVậy bất đẳng thức mô tả tình huống là $m\\le700$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T109000000697",
+  "loai": "tu_luan",
+  "de": "Viết bất đẳng thức để mô tả tình huống sau: Bạn phải mua hàng có tổng trị giá ít nhất $1$ triệu đồng mới được giảm giá.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cụm từ \"ít nhất\" cho biết đại lượng không được nhỏ hơn mốc đã cho, còn đúng bằng mốc thì vẫn thoả mãn.\n\n**Bước 1.** Chọn một chữ cái để biểu thị đại lượng cần so sánh và ghi rõ đơn vị của nó, ở đây là tổng trị giá hàng.\n\n**Bước 2.** Xác định mốc so sánh và hiểu nghĩa của cụm từ \"ít nhất\": mua đúng bằng mốc đã được giảm giá chưa.\n\n**Bước 3.** Chọn dấu so sánh phù hợp (có hoặc không có dấu bằng) rồi viết bất đẳng thức kèm lời giải thích.\n\n**Phần 2. Trình bày**\n\nGọi $y$ là tổng trị giá hàng bạn mua (triệu đồng).\n\nĐể được giảm giá, tổng trị giá hàng phải ít nhất $1$ triệu đồng, tức là không nhỏ hơn $1$ triệu đồng.\n\nVậy bất đẳng thức mô tả tình huống là $y\\ge1$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T109000000698",
+  "loai": "tu_luan",
+  "de": "Viết bất đẳng thức để mô tả tình huống sau: Bạn ném vào rổ ít nhất $5$ quả bóng mới vào được đội tuyển bóng rổ.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cụm từ \"ít nhất\" cho biết đại lượng không được nhỏ hơn mốc đã cho, còn đúng bằng mốc thì vẫn thoả mãn.\n\n**Bước 1.** Chọn một chữ cái để biểu thị đại lượng cần so sánh và ghi rõ đơn vị của nó, ở đây là số quả bóng.\n\n**Bước 2.** Xác định mốc so sánh và hiểu nghĩa của cụm từ \"ít nhất\": ném vào đúng bằng mốc đã đạt yêu cầu chưa.\n\n**Bước 3.** Chọn dấu so sánh phù hợp (có hoặc không có dấu bằng) rồi viết bất đẳng thức kèm lời giải thích.\n\n**Phần 2. Trình bày**\n\nGọi $z$ là số quả bóng bạn ném vào rổ (quả).\n\nĐể vào được đội tuyển, số quả bóng ném vào rổ phải ít nhất $5$, tức là không nhỏ hơn $5$.\n\nVậy bất đẳng thức mô tả tình huống là $z\\ge5$.",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)"
+ },
+ {
+  "ma_cau": "T109000000866",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(3x-4)^2-(x+2)^2=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là hiệu của hai bình phương nên phân tích thành tích hai nhân tử, rồi cho từng nhân tử bằng $0$.\n\n**Bước 1.** Nhận ra vế trái có dạng $a^2-b^2$ với $a=3x-4$ và $b=x+2$.\n\n**Bước 2.** Phân tích theo hằng đẳng thức hiệu hai bình phương thành $(a-b)(a+b)$ rồi thu gọn từng ngoặc.\n\n**Bước 3.** Một tích bằng $0$ khi có ít nhất một thừa số bằng $0$, nên giải hai phương trình bậc nhất.\n\n**Phần 2. Trình bày**\n\n$(3x-4)^2-(x+2)^2=0$\n\n$[(3x-4)-(x+2)][(3x-4)+(x+2)]=0$\n\n$(2x-6)(4x-2)=0$\n\nTrường hợp 1: $2x-6=0$, suy ra $x=3$.\n\nTrường hợp 2: $4x-2=0$, suy ra $x=\\dfrac{1}{2}$.\n\nVậy phương trình có hai nghiệm $x=3$ và $x=\\dfrac{1}{2}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Hát Môn, xã Hát Môn, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000867",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{3x+2}{3}-\\dfrac{3x-1}{7}<2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế với bội chung của các mẫu (số dương) để khử mẫu mà không đổi chiều bất đẳng thức.\n\n**Bước 1.** Tìm mẫu chung của $3$ và $7$ là $21$ rồi nhân cả hai vế với $21$.\n\n**Bước 2.** Khai triển, chú ý dấu trừ đứng trước $3(3x-1)$ khi bỏ ngoặc.\n\n**Bước 3.** Thu gọn hai vế rồi chia hai vế cho số dương $12$ để được $x$.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{3x+2}{3}-\\dfrac{3x-1}{7}<2$\n\nNhân hai vế với $21$ ta được $7(3x+2)-3(3x-1)<42$.\n\n$21x+14-9x+3<42$\n\n$12x+17<42$\n\n$12x<25$\n\n$x<\\dfrac{25}{12}$\n\nVậy nghiệm của bất phương trình là $x<\\dfrac{25}{12}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Hát Môn, xã Hát Môn, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000875",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $\\dfrac{x-1}{3}+\\dfrac{3-x}{5}\\ge2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quy đồng khử mẫu bằng cách nhân hai vế với số dương $15$ nên chiều bất phương trình không đổi, rồi giải như bất phương trình bậc nhất một ẩn.\n\n**Bước 1.** Nhân hai vế với bội chung nhỏ nhất của các mẫu để khử mẫu, vì số này dương nên giữ nguyên chiều.\n\n**Bước 2.** Khai triển, chuyển các hạng tử chứa $x$ sang một vế và các số sang vế còn lại.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ (dương) để được nghiệm rồi kết luận bằng lời.\n\n**Phần 2. Trình bày**\n\nNhân hai vế với $15$ (số dương nên chiều bất phương trình không đổi):\n\n$5(x-1)+3(3-x)\\ge30$\n\n$5x-5+9-3x\\ge30$\n\n$2x+4\\ge30$\n\n$2x\\ge26$\n\n$x\\ge13$\n\nVậy nghiệm của bất phương trình là $x\\ge13$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Ngọc Thụy, phường Bồ Đề, Hà Nội (mã đề T9-G1-901)"
+ },
+ {
+  "ma_cau": "T109000000897",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $3-2x-\\dfrac{6+9x}{3}>0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn phân số $\\dfrac{6+9x}{3}$ bằng cách chia từng hạng tử cho $3$, rồi đưa về bất phương trình bậc nhất một ẩn; chia cho số âm thì đổi chiều.\n\n**Bước 1.** Chia từng hạng tử của tử cho $3$ để bỏ mẫu, nhớ đặt dấu ngoặc vì có dấu trừ đứng trước phân số.\n\n**Bước 2.** Bỏ ngoặc (đổi dấu từng hạng tử trong ngoặc) rồi thu gọn các hạng tử đồng dạng.\n\n**Bước 3.** Chuyển hằng số sang một vế, chia hai vế cho hệ số của $x$ (là số âm nên phải đổi chiều bất đẳng thức) và kết luận.\n\n**Phần 2. Trình bày**\n\n$3-2x-\\dfrac{6+9x}{3}>0$\n\n$3-2x-(2+3x)>0$\n\n$3-2x-2-3x>0$\n\n$1-5x>0$\n\n$-5x>-1$\n\n$x<\\dfrac{1}{5}$\n\nVậy bất phương trình có nghiệm $x<\\dfrac{1}{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Bỉnh Khiêm (Hà Nội) · phần Đại số"
+ },
+ {
+  "ma_cau": "T109000000523",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{8-3x}{2}-x<5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế với số dương thì giữ nguyên chiều bất đẳng thức, còn chia hai vế cho số âm thì phải đổi chiều.\n\n**Bước 1.** Khử mẫu bằng cách nhân hai vế với $2$ (số dương nên không đổi chiều).\n\n**Bước 2.** Thu gọn vế trái rồi chuyển hạng tử tự do sang vế phải để được dạng $ax<b$.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$; hệ số này âm nên phải đổi chiều bất đẳng thức.\n\n**Bước 4.** Kết luận nghiệm của bất phương trình bằng lời.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{8-3x}{2}-x<5$\n\nNhân hai vế với $2$ ta được:\n\n$8-3x-2x<10$\n\n$8-5x<10$\n\n$-5x<10-8$\n\n$-5x<2$\n\nChia hai vế cho $-5<0$ nên đổi chiều bất đẳng thức:\n\n$x>-\\dfrac{2}{5}$\n\nVậy nghiệm của bất phương trình là $x>-\\dfrac{2}{5}$."
+ },
+ {
+  "ma_cau": "T109000000528",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $3x-5-2x>25+4x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn hai vế rồi chuyển các hạng tử chứa $x$ về một vế; khi chia cho số âm thì đổi chiều bất đẳng thức.\n\n**Bước 1.** Thu gọn vế trái bằng cách cộng các hạng tử đồng dạng chứa $x$.\n\n**Bước 2.** Chuyển các hạng tử chứa $x$ sang một vế và các số sang vế còn lại, nhớ đổi dấu khi chuyển vế.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$; hệ số này là số âm nên phải đổi chiều bất đẳng thức, rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$3x-5-2x>25+4x$\n\n$x-5>25+4x$\n\n$x-4x>25+5$\n\n$-3x>30$\n\n$x<-10$ (chia hai vế cho $-3<0$ nên đổi chiều)\n\nVậy nghiệm của bất phương trình là $x<-10$."
+ },
+ {
+  "ma_cau": "T109000000060",
+  "loai": "tu_luan",
+  "de": "Bạn Hoa dự định dùng hết số tiền $600$ nghìn đồng để mua một số chiếc áo đồng giá tặng các bạn có hoàn cảnh khó khăn. Khi đến cửa hàng, loại áo mà bạn Hoa dự định mua được giảm giá $30$ nghìn đồng/chiếc. Do vậy bạn Hoa đã mua số lượng áo gấp $1{,}25$ lần so với số lượng dự định. Tính giá tiền mỗi chiếc áo mà bạn Hoa đã mua.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số áo mua được bằng tổng tiền chia giá một chiếc; giá thực mua thấp hơn giá dự định $30$ nghìn đồng và số áo thực mua bằng $1{,}25$ lần số áo dự định.\n\n**Bước 1.** Gọi ẩn là giá tiền mỗi chiếc áo thực mua (đúng đại lượng đề hỏi) rồi suy ra giá dự định theo ẩn.\n\n**Bước 2.** Biểu diễn số áo dự định mua và số áo thực mua theo ẩn, cùng chia số tiền $600$ nghìn đồng.\n\n**Bước 3.** Viết quan hệ số áo thực mua gấp $1{,}25$ lần số áo dự định để lập phương trình chứa ẩn ở mẫu, rút gọn rồi nhân chéo.\n\n**Bước 4.** Giải phương trình bậc nhất vừa có, kiểm tra điều kiện và số áo là số nguyên rồi trả lời.\n\n**Phần 2. Trình bày**\n\nGọi giá tiền mỗi chiếc áo bạn Hoa đã mua là $x$ (nghìn đồng), điều kiện $x>0$. Khi đó giá dự định là $x+30$ (nghìn đồng).\n\nSố áo dự định mua là $\\dfrac{600}{x+30}$ (chiếc).\n\nSố áo thực mua là $\\dfrac{600}{x}$ (chiếc).\n\nTheo đề bài ta có phương trình $\\dfrac{600}{x}=1{,}25\\cdot\\dfrac{600}{x+30}$.\n\nChia hai vế cho $600$ ta được $\\dfrac{1}{x}=\\dfrac{1{,}25}{x+30}$.\n\nSuy ra $x+30=1{,}25x$.\n\nSuy ra $30=1{,}25x-x$.\n\nSuy ra $30=0{,}25x$.\n\nSuy ra $x=30:0{,}25=120$ (thoả mãn điều kiện).\n\nKiểm tra: số áo dự định là $600:150=4$ chiếc, số áo thực mua là $600:120=5$ chiếc và $5=1{,}25\\cdot4$.\n\nVậy giá tiền mỗi chiếc áo bạn Hoa đã mua là $120$ nghìn đồng, tức 120 000 đồng."
+ },
+ {
+  "ma_cau": "T109000000508",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(x+1)(2x-3)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái đã là một **tích** của hai thừa số còn vế phải bằng $0$, nên tích bằng $0$ khi có ít nhất một thừa số bằng $0$.\n\n**Bước 1.** Nhận ra phương trình đã ở dạng phương trình tích $A \\cdot B=0$ với $A=x+1$ và $B=2x-3$, không cần khai triển.\n\n**Bước 2.** Tách thành hai phương trình bậc nhất $A=0$ và $B=0$, vì tích hai số bằng $0$ thì một trong hai số bằng $0$.\n\n**Bước 3.** Giải từng phương trình bậc nhất rồi kết luận bằng lời, nêu đủ hai nghiệm.\n\n**Phần 2. Trình bày**\n\n$(x+1)(2x-3)=0$\n\nSuy ra $x+1=0$ hoặc $2x-3=0$.\n\nVới $x+1=0$ thì $x=-1$.\n\nVới $2x-3=0$ thì $2x=3$, suy ra $x=\\dfrac{3}{2}$.\n\nVậy phương trình đã cho có hai nghiệm là $x=-1$ và $x=\\dfrac{3}{2}$."
+ },
+ {
+  "ma_cau": "T109000000645",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x(x-4)-3x+12=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái có thể đưa về một tích nhờ nhân tử chung giữa hai nhóm hạng tử, khi đó phương trình trở thành phương trình tích.\n\n**Bước 1.** Nhìn vế trái thành hai nhóm: $x(x-4)$ và $-3x+12$, rồi để ý nhóm thứ hai có thể viết lại với thừa số giống thừa số của nhóm thứ nhất.\n\n**Bước 2.** Đặt nhân tử chung ra ngoài để vế trái thành tích của hai biểu thức bậc nhất, vế phải vẫn bằng $0$.\n\n**Bước 3.** Dùng tính chất: một tích bằng $0$ khi ít nhất một thừa số bằng $0$, rồi giải từng phương trình bậc nhất nhận được.\n\n**Bước 4.** Gom các giá trị tìm được và kết luận bằng lời, nêu đủ mọi nghiệm.\n\n**Phần 2. Trình bày**\n\n$x(x-4)-3x+12=0$\n\n$x(x-4)-3(x-4)=0$\n\n$(x-4)(x-3)=0$\n\nSuy ra $x-4=0$ hoặc $x-3=0$.\n\n• $x-4=0$ suy ra $x=4$\n\n• $x-3=0$ suy ra $x=3$\n\nVậy phương trình đã cho có hai nghiệm là $x=3$ và $x=4$."
+ },
+ {
+  "ma_cau": "T109000000303",
+  "loai": "tra_loi_ngan",
+  "de": "Một nhóm học sinh lập kế hoạch làm một số sản phẩm thủ công để bán nhằm gây quỹ ủng hộ đồng bào bị thiệt hại do hai cơn bão Bualoi và Matmo gây ra. Theo kế hoạch đó, mỗi ngày nhóm phải làm $15$ sản phẩm. Trên thực tế, mỗi ngày nhóm đã làm được $20$ sản phẩm nên không những nhóm đã hoàn thành kế hoạch trước thời hạn $1$ ngày và còn làm được thêm $5$ sản phẩm nữa. Hỏi theo kế hoạch nhóm học sinh đó phải làm bao nhiêu sản phẩm?",
+  "dap_an": "75",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai cách làm (kế hoạch và thực tế) cùng nói về một tổng số sản phẩm, chỉ khác nhau $5$ sản phẩm, nên lập phương trình bằng cách so sánh số sản phẩm thực tế làm được với số sản phẩm theo kế hoạch.\n\n**Bước 1.** Chọn ẩn là số sản phẩm theo kế hoạch, đặt điều kiện cho ẩn rồi tính số ngày làm theo kế hoạch (số sản phẩm chia cho số sản phẩm mỗi ngày).\n\n**Bước 2.** Từ đó tính số ngày làm thực tế (ít hơn kế hoạch $1$ ngày) và số sản phẩm thực tế đã làm (số ngày nhân với $20$).\n\n**Bước 3.** Số sản phẩm thực tế nhiều hơn số sản phẩm theo kế hoạch $5$ sản phẩm; từ đó lập và giải phương trình bậc nhất một ẩn.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện của ẩn rồi trả lời đúng câu hỏi của đề.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số sản phẩm nhóm phải làm theo kế hoạch ($x>0$).\n\nThời gian làm theo kế hoạch là $\\dfrac{x}{15}$ (ngày).\n\nThời gian làm thực tế là $\\dfrac{x}{15}-1$ (ngày).\n\nSố sản phẩm thực tế làm được là $20\\left(\\dfrac{x}{15}-1\\right)$ (sản phẩm).\n\nVì thực tế nhóm làm được nhiều hơn kế hoạch $5$ sản phẩm nên ta có phương trình:\n\n$20\\left(\\dfrac{x}{15}-1\\right)=x+5$\n\n$\\dfrac{4x}{3}-20=x+5$\n\n$\\dfrac{4x}{3}-x=25$\n\n$\\dfrac{x}{3}=25$\n\n$x=75$ (thoả mãn điều kiện).\n\nVậy theo kế hoạch nhóm học sinh đó phải làm $75$ sản phẩm."
+ },
+ {
+  "ma_cau": "T109000000653",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $(4y+14)^2=(7y+21)^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai vế là hai bình phương nên chuyển vế rồi dùng hằng đẳng thức hiệu hai bình phương để đưa về phương trình tích.\n\n**Bước 1.** Chuyển vế phải sang vế trái để vế phải bằng $0$, nhận ra vế trái có dạng hiệu của hai bình phương.\n\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương, rồi rút gọn từng thừa số bằng cách bỏ ngoặc và gộp hạng tử đồng dạng.\n\n**Bước 3.** Cho từng thừa số bằng $0$, giải hai phương trình bậc nhất nhận được rồi kết luận.\n\n**Chú ý:** không khai căn hai vế một cách vội vàng mà quên xét cả hai trường hợp dấu.\n\n**Phần 2. Trình bày**\n\n$(4y+14)^2=(7y+21)^2$\n\n$(4y+14)^2-(7y+21)^2=0$\n\n$(4y+14-7y-21)(4y+14+7y+21)=0$\n\n$(-3y-7)(11y+35)=0$\n\nSuy ra $-3y-7=0$ hoặc $11y+35=0$.\n\n• $-3y-7=0$ suy ra $-3y=7$, do đó $y=-\\dfrac{7}{3}$.\n\n• $11y+35=0$ suy ra $11y=-35$, do đó $y=-\\dfrac{35}{11}$.\n\nVậy phương trình đã cho có hai nghiệm là $y=-\\dfrac{7}{3}$ và $y=-\\dfrac{35}{11}$."
+ },
+ {
+  "ma_cau": "T109000000460",
+  "loai": "tra_loi_ngan",
+  "de": "Một tổ dự định mỗi ngày may $50$ cái áo. Khi thực hiện, do cải tiến kĩ thuật, mỗi ngày tổ may được $55$ chiếc áo. Vì vậy tổ đã may xong trước thời hạn $2$ ngày và còn dư ra $15$ chiếc áo. Tính số áo mà tổ phải may theo dự định.",
+  "dap_an": "1250",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng số áo chia cho số áo may mỗi ngày; thời gian dự định hơn thời gian thực tế đúng $2$ ngày nên lập được phương trình bậc nhất (mẫu là các số $50$, $55$).\n\n**Bước 1.** Gọi số áo phải may theo dự định là ẩn $x$ và nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn thời gian dự định theo $x$; số áo thực tế may được nhiều hơn dự định $15$ chiếc nên biểu diễn tiếp thời gian thực tế.\n\n**Bước 3.** Lập phương trình từ dữ kiện thời gian dự định hơn thời gian thực tế $2$ ngày.\n\n**Bước 4.** Quy đồng, khử mẫu, giải phương trình bậc nhất, đối chiếu điều kiện rồi trả lời đúng đại lượng đề hỏi.\n\n**Thử lại:** tính số ngày dự định và số ngày thực tế theo giá trị tìm được rồi so hiệu hai số ngày với dữ kiện của đề.\n\n**Phần 2. Trình bày**\n\nGọi số áo tổ phải may theo dự định là $x$ (chiếc), $x$ nguyên dương.\n\nThời gian may theo dự định là $\\dfrac{x}{50}$ (ngày).\n\nSố áo thực tế tổ đã may là $x+15$ (chiếc), nên thời gian may thực tế là $\\dfrac{x+15}{55}$ (ngày).\n\nVì tổ may xong trước thời hạn $2$ ngày nên ta có phương trình:\n\n$\\dfrac{x}{50}-\\dfrac{x+15}{55}=2$\n\nQuy đồng mẫu chung $550$ và khử mẫu, ta được:\n\n$11x-10(x+15)=1100$\n\n$11x-10x-150=1100$\n\n$x-150=1100$\n\n$x=1250$\n\nGiá trị $x=1250$ thoả mãn điều kiện.\n\nVậy theo dự định tổ phải may $1250$ chiếc áo."
+ },
+ {
+  "ma_cau": "T109000000520",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(-x+5)(x-7)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái đã là tích của hai biểu thức và vế phải bằng $0$; một tích bằng $0$ khi có ít nhất một thừa số bằng $0$.\n\n**Bước 1.** Nhận ra phương trình đã ở dạng phương trình tích $A \\cdot B=0$ nên không cần khai triển.\n\n**Bước 2.** Cho từng thừa số bằng $0$ để được hai phương trình bậc nhất một ẩn.\n\n**Bước 3.** Giải từng phương trình rồi kết luận bằng lời, ghi đủ cả hai nghiệm.\n\n**Phần 2. Trình bày**\n\nTa có $(-x+5)(x-7)=0$.\n\nSuy ra $-x+5=0$ hoặc $x-7=0$.\n\n• $-x+5=0$ suy ra $x=5$.\n\n• $x-7=0$ suy ra $x=7$.\n\nVậy phương trình đã cho có hai nghiệm là $x=5$ và $x=7$."
+ },
+ {
+  "ma_cau": "T109000000031",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^4+2x^3+5x^2+4x-12=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $5x^2$ thành $x^2+4x^2$ để ba hạng tử đầu tạo thành bình phương của $x^2+x$, khi đó vế trái viết được theo biểu thức $x^2+x$.\n\n**Bước 1.** Nhận thấy $x^4+2x^3+x^2$ là bình phương của một tam thức, nên tách hạng tử $5x^2$ thành hai phần để tách riêng bình phương này.\n\n**Bước 2.** Phần còn lại $4x^2+4x$ cũng chứa chính biểu thức $x^2+x$, nhờ vậy vế trái được viết theo biểu thức đó như một tam thức bậc hai của một biến mới.\n\n**Bước 3.** Phân tích tam thức theo biến mới thành tích hai nhị thức bằng cách tách hạng tử, rồi trả lại biến $x$ để được tích của hai tam thức theo $x$.\n\n**Bước 4.** Phân tích tiếp tam thức có nghiệm nhờ tách hạng tử, còn tam thức kia chứng minh luôn dương bằng hoàn thành bình phương.\n\n**Phần 2. Trình bày**\n\n$x^4+2x^3+5x^2+4x-12=0$\n\n$(x^4+2x^3+x^2)+4x^2+4x-12=0$\n\n$(x^2+x)^2+4(x^2+x)-12=0$\n\n$(x^2+x)^2-2(x^2+x)+6(x^2+x)-12=0$\n\n$(x^2+x)(x^2+x-2)+6(x^2+x-2)=0$\n\n$(x^2+x-2)(x^2+x+6)=0$\n\nSuy ra $x^2+x-2=0$ hoặc $x^2+x+6=0$.\n\n• $x^2+x-2=0$\n\n$x^2-x+2x-2=0$\n\n$x(x-1)+2(x-1)=0$\n\n$(x-1)(x+2)=0$\n\nSuy ra $x-1=0$ hoặc $x+2=0$, tức là $x=1$ hoặc $x=-2$.\n\n• $x^2+x+6=0$\n\nTa có $x^2+x+6=x^2+2\\cdot x\\cdot\\dfrac{1}{2}+\\dfrac{1}{4}+\\dfrac{23}{4}=\\left(x+\\dfrac{1}{2}\\right)^2+\\dfrac{23}{4}$.\n\nVì $\\left(x+\\dfrac{1}{2}\\right)^2\\ge0$ với mọi $x$ nên $x^2+x+6\\ge\\dfrac{23}{4}>0$ với mọi $x$.\n\nDo đó phương trình $x^2+x+6=0$ vô nghiệm.\n\nVậy phương trình đã cho có hai nghiệm là $x=1$ và $x=-2$."
+ },
+ {
+  "ma_cau": "T109000000510",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-3}{2}-\\dfrac{2x-1}{3}>\\dfrac{x}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khử mẫu bằng cách nhân hai vế với **số dương** (mẫu chung), nhờ vậy chiều của bất phương trình giữ nguyên.\n\n**Bước 1.** Tìm mẫu chung nhỏ nhất của $2$, $3$, $4$ rồi nhân cả hai vế với số đó để khử mẫu; số này dương nên không đổi chiều.\n\n**Bước 2.** Bỏ ngoặc, nhớ dấu trừ trước $4(2x-1)$ đổi dấu cả hai hạng tử trong ngoặc.\n\n**Bước 3.** Chuyển các hạng tử chứa $x$ về một vế, hằng số về vế còn lại, rồi chia hai vế cho hệ số của $x$ (kiểm tra hệ số dương hay âm để biết có đổi chiều hay không).\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x-3}{2}-\\dfrac{2x-1}{3}>\\dfrac{x}{4}$\n\nNhân hai vế với $12>0$, ta được $6(x-3)-4(2x-1)>3x$.\n\nSuy ra $6x-18-8x+4>3x$.\n\nSuy ra $-2x-14>3x$.\n\nChuyển vế, ta được $-14>3x+2x$, suy ra $-14>5x$.\n\nChia hai vế cho $5>0$, ta được $x<-\\dfrac{14}{5}$.\n\nVậy nghiệm của bất phương trình là $x<-\\dfrac{14}{5}$."
+ },
+ {
+  "ma_cau": "T109000000156",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội sản xuất dự định mỗi ngày làm $48$ sản phẩm. Khi thực hiện, mỗi ngày đội làm được $60$ sản phẩm. Vì vậy không những hoàn thành xong trước kế hoạch $2$ ngày mà còn làm thêm được $24$ sản phẩm. Tính số sản phẩm mà đội phải làm theo kế hoạch?",
+  "dap_an": "576",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian làm việc bằng số sản phẩm chia cho số sản phẩm làm mỗi ngày, và thời gian theo kế hoạch lớn hơn thời gian thực tế đúng $2$ ngày.\n\n**Bước 1.** Chọn ẩn là số sản phẩm phải làm theo kế hoạch, nêu đơn vị và điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn thời gian dự định và thời gian thực tế theo ẩn; chú ý số sản phẩm thực tế làm được bằng số sản phẩm kế hoạch cộng thêm $24$.\n\n**Bước 3.** Lập phương trình từ quan hệ \"thời gian theo kế hoạch trừ thời gian thực tế bằng $2$ ngày\".\n\n**Bước 4.** Quy đồng, giải phương trình bậc nhất một ẩn, kiểm tra điều kiện rồi trả lời đúng câu hỏi của đề.\n\n**Chú ý:** hai thời gian tính bằng ngày, không phải bằng sản phẩm; hỏi số sản phẩm theo kế hoạch nên không cộng thêm $24$ vào đáp số.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm đội phải làm theo kế hoạch là $x$ (sản phẩm), $x>0$.\n\nThời gian làm theo kế hoạch là $\\dfrac{x}{48}$ (ngày).\n\nSố sản phẩm thực tế làm được là $x+24$ (sản phẩm), nên thời gian thực tế là $\\dfrac{x+24}{60}$ (ngày).\n\nVì đội hoàn thành xong trước kế hoạch $2$ ngày nên:\n\n$\\dfrac{x}{48}-\\dfrac{x+24}{60}=2$\n\nQuy đồng mẫu số với mẫu chung là $240$:\n\n$\\dfrac{5x}{240}-\\dfrac{4(x+24)}{240}=\\dfrac{480}{240}$\n\n$5x-4(x+24)=480$\n\n$5x-4x-96=480$\n\n$x=576$ (thoả mãn điều kiện).\n\nVậy đội phải làm $576$ sản phẩm theo kế hoạch."
+ },
+ {
+  "ma_cau": "T109000000652",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $3x^2-3x=(x-1)(x+3)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chuyển mọi hạng tử về một vế rồi tìm nhân tử chung $x-1$ xuất hiện ở cả hai nhóm, để đưa về phương trình tích.\n\n**Bước 1.** Chuyển vế phải sang vế trái để vế phải bằng $0$, rồi đặt nhân tử chung ở nhóm $3x^2-3x$ để thấy thừa số trùng với vế phải.\n\n**Bước 2.** Đặt thừa số trùng đó làm nhân tử chung của cả vế trái và rút gọn biểu thức còn lại trong ngoặc.\n\n**Bước 3.** Dùng tính chất tích bằng $0$ khi có một thừa số bằng $0$, giải từng phương trình bậc nhất rồi kết luận.\n\n**Chú ý:** không chia hai vế cho $x-1$ vì có thể làm mất nghiệm.\n\n**Phần 2. Trình bày**\n\n$3x^2-3x=(x-1)(x+3)$\n\n$3x(x-1)-(x-1)(x+3)=0$\n\n$(x-1)(3x-x-3)=0$\n\n$(x-1)(2x-3)=0$\n\nSuy ra $x-1=0$ hoặc $2x-3=0$.\n\n• $x-1=0$ suy ra $x=1$.\n\n• $2x-3=0$ suy ra $2x=3$, do đó $x=\\dfrac{3}{2}$.\n\nVậy phương trình đã cho có hai nghiệm là $x=1$ và $x=\\dfrac{3}{2}$."
+ },
+ {
+  "ma_cau": "T109000000053",
+  "loai": "tu_luan",
+  "de": "Bác An có một mảnh đất hình chữ nhật với chiều dài $14\\ \\text{m}$ và chiều rộng $12\\ \\text{m}$. Bác dự định xây nhà trên mảnh đất đó và dành một phần diện tích để làm sân vườn như hình vẽ. Biết diện tích đất làm nhà là $100\\ \\text{m}^2$. Hỏi $x$ bằng bao nhiêu mét?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần đất làm nhà là hình chữ nhật có chiều rộng bằng cả chiều rộng mảnh đất, còn chiều dài bằng chiều dài mảnh đất bớt đi bề ngang $x$ của sân vườn.\n\n**Bước 1.** Quan sát hình: sân vườn là một dải có bề ngang $x$ chạy suốt chiều rộng, nên phải biểu diễn chiều dài phần đất làm nhà theo $x$.\n\n**Bước 2.** Viết diện tích phần làm nhà bằng chiều dài nhân chiều rộng rồi cho bằng diện tích đề đã cho để lập phương trình bậc nhất một ẩn.\n\n**Bước 3.** Giải phương trình vừa lập bằng cách chia hai vế rồi chuyển vế để tìm $x$.\n\n**Bước 4.** Đối chiếu $x$ với điều kiện trên hình (dương và nhỏ hơn chiều dài mảnh đất) rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTheo hình vẽ, $x\\ (\\text{m})$ là bề rộng của phần sân vườn; điều kiện $0<x<14$.\n\nPhần đất làm nhà là hình chữ nhật có chiều dài $14-x\\ (\\text{m})$ và chiều rộng $12\\ \\text{m}$.\n\nDiện tích phần đất làm nhà là $12(14-x)\\ (\\text{m}^2)$.\n\nTheo đề bài ta có phương trình $12(14-x)=100$.\n\nSuy ra $14-x=100:12$.\n\nSuy ra $14-x=\\dfrac{25}{3}$.\n\nSuy ra $x=14-\\dfrac{25}{3}$.\n\nSuy ra $x=\\dfrac{17}{3}$ (thoả mãn điều kiện).\n\nVậy $x=\\dfrac{17}{3}\\ \\text{m}$.",
+  "co_hinh": true
+ }
+]

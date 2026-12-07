@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T1080000001004",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "hiệu hai bình phương 81y²−1"
+ },
+ {
+  "ma_cau": "T1080000001006",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "ngoặc chung (x+3) sẵn có"
+ },
+ {
+  "ma_cau": "T1080000001007",
+  "dang_bai_id": "NDB00976",
+  "chac": "cao",
+  "ly_do": "4 hạng tử nhóm 2–2, không HĐT"
+ },
+ {
+  "ma_cau": "T1080000001008",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "gom 3–1 thành (x+4)²−(2y)²"
+ },
+ {
+  "ma_cau": "T1080000001010",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: rút (x−2) chung rồi tích =0"
+ },
+ {
+  "ma_cau": "T1080000001011",
+  "dang_bai_id": "NDB00981",
+  "chac": "cao",
+  "ly_do": "tìm x: tam thức x²−4x+3 phải tách"
+ },
+ {
+  "ma_cau": "T1080000001024",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "ngoặc chung (x+y) sẵn có"
+ },
+ {
+  "ma_cau": "T1080000001025",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "nhóm tạo hiệu hai bình phương x²−y²"
+ },
+ {
+  "ma_cau": "T1080000001026",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "5 hạng tử nhóm theo bậc, ra (x−y)² rồi chung"
+ },
+ {
+  "ma_cau": "T1080000001028",
+  "dang_bai_id": "NDB00982",
+  "chac": "vua",
+  "ly_do": "bài thực tế tiếng Anh; w³−4w−105=0 nhẩm nghiệm w=5 rồi tách"
+ },
+ {
+  "ma_cau": "T1080000001030",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "đổi dấu (y−x), ngoặc chung (x−y)"
+ },
+ {
+  "ma_cau": "T1080000001031",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: đổi dấu, chung (x−2022)"
+ },
+ {
+  "ma_cau": "T1080000001035",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "gom 3–1: (x+y)²−2²"
+ },
+ {
+  "ma_cau": "T1080000001036",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "9x²−25 HĐT rồi chung (3x−5); dạng sau thắng"
+ },
+ {
+  "ma_cau": "T1080000001037",
+  "dang_bai_id": "NDB00476",
+  "chac": "cao",
+  "ly_do": "3x²−16x+5 hệ số x²≠1, tách"
+ },
+ {
+  "ma_cau": "T1080000001039",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: rút chung (x−3) rồi x⁴−16"
+ },
+ {
+  "ma_cau": "T1080000002982",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chuyển vế, chung (x²+1)"
+ },
+ {
+  "ma_cau": "T1080000003057",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "đổi dấu, ngoặc chung (y−1)"
+ },
+ {
+  "ma_cau": "T1080000003061",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "nhóm tạo x²−y²"
+ },
+ {
+  "ma_cau": "T1080000003062",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "tổng hai lập phương"
+ },
+ {
+  "ma_cau": "T1080000003063",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "gom 3–1: (x+y)²−(2xy)²"
+ },
+ {
+  "ma_cau": "T1080000003064",
+  "dang_bai_id": "NDB00475",
+  "chac": "cao",
+  "ly_do": "tam thức x²−5x+6, hệ số 1"
+ },
+ {
+  "ma_cau": "T1080000003065",
+  "dang_bai_id": "NDB00978",
+  "chac": "vua",
+  "ly_do": "cụm (x−1)² lặp lại, nhưng lời giải thu gọn rồi dùng HĐT"
+ },
+ {
+  "ma_cau": "T1080000003066",
+  "dang_bai_id": "NDB00976",
+  "chac": "cao",
+  "ly_do": "nhóm 2–2 đặt chung, không HĐT"
+ },
+ {
+  "ma_cau": "T1080000003067",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "lập phương hiệu + nhóm x²−y²"
+ },
+ {
+  "ma_cau": "T1080000003068",
+  "dang_bai_id": "NDB00475",
+  "chac": "cao",
+  "ly_do": "trùng phương x⁴+2x²−3 (C#6)"
+ },
+ {
+  "ma_cau": "T1080000003069",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "nhóm theo bậc, (x−2y)² rồi chung"
+ },
+ {
+  "ma_cau": "T1080000003073",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "tìm x: A²−B²=0, B chứa x"
+ },
+ {
+  "ma_cau": "T1080000003074",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chung (3x−2) sau rút 2"
+ },
+ {
+  "ma_cau": "T1080000003075",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chung (x−5)"
+ },
+ {
+  "ma_cau": "T1080000003077",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "tìm x: A²=B², B chứa x"
+ },
+ {
+  "ma_cau": "T1080000003078",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: đổi dấu, chung (4x−3)"
+ },
+ {
+  "ma_cau": "T1080000003079",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "chung (3x−2) lộ sau HĐT 9x²−4; có thể 00979"
+ },
+ {
+  "ma_cau": "T1080000003080",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chung (x+3)"
+ },
+ {
+  "ma_cau": "T1080000003081",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: đổi dấu, chung (2023x−1)"
+ },
+ {
+  "ma_cau": "T1080000003087",
+  "dang_bai_id": "NDB00476",
+  "chac": "vua",
+  "ly_do": "điều kiện cho trước tính giá trị E; bước chính tách 2x²−5xy+2y²"
+ },
+ {
+  "ma_cau": "T108000000639",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "chứng minh chia hết cho 6, phân tích rồi lập luận số nguyên"
+ },
+ {
+  "ma_cau": "T108000000823",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chung (x+3)"
+ },
+ {
+  "ma_cau": "T108000000825",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chung (x−2)"
+ },
+ {
+  "ma_cau": "T108000000826",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chung (x²−9) rồi lập phương (C#7)"
+ },
+ {
+  "ma_cau": "T108000000827",
+  "dang_bai_id": "NDB00981",
+  "chac": "vua",
+  "ly_do": "rút x rồi tam thức x²+4x−21 phải tách; có thể 00979"
+ },
+ {
+  "ma_cau": "T108000000829",
+  "dang_bai_id": "NDB00981",
+  "chac": "vua",
+  "ly_do": "bình phương đúng =0 bậc 2 (x²−1)²; có thể NCD00154 00975"
+ },
+ {
+  "ma_cau": "T108000000830",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: rút x còn (x−1)², tích =0"
+ },
+ {
+  "ma_cau": "T108000000831",
+  "dang_bai_id": "NDB00983",
+  "chac": "cao",
+  "ly_do": "tìm x: cụm x²+x lặp, đặt t"
+ },
+ {
+  "ma_cau": "T108000000856",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: đổi dấu, chung (x−2026)"
+ },
+ {
+  "ma_cau": "T108000000875",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "hiệu hai lập phương"
+ },
+ {
+  "ma_cau": "T108000000876",
+  "dang_bai_id": "NDB00470",
+  "chac": "vua",
+  "ly_do": "chọn mệnh đề sai, phương án trộn rút chung và HĐT"
+ },
+ {
+  "ma_cau": "T108000000877",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chuyển vế, chung (x−1)"
+ },
+ {
+  "ma_cau": "T108000000878",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "hiệu hai bình phương (a²+9)²−(6a)²"
+ },
+ {
+  "ma_cau": "T108000000880",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "rút đơn thức chung"
+ },
+ {
+  "ma_cau": "T108000000881",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "ngoặc chung (x−y) sẵn có"
+ },
+ {
+  "ma_cau": "T108000000882",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "đổi dấu, ngoặc chung (x−y)"
+ },
+ {
+  "ma_cau": "T108000000883",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "ngoặc chung (x−y)², đổi dấu bình phương"
+ },
+ {
+  "ma_cau": "T108000000884",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "hiệu hai lập phương"
+ },
+ {
+  "ma_cau": "T108000000885",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "lập phương của một hiệu (1−5x)³"
+ },
+ {
+  "ma_cau": "T108000000886",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T108000000887",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "bình phương đúng với cụm (x+1); có thể 00978 cụm lặp"
+ },
+ {
+  "ma_cau": "T108000000888",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: đổi dấu, chung (x−3)"
+ },
+ {
+  "ma_cau": "T108000000889",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chung (4x−8), rồi x²−9"
+ },
+ {
+  "ma_cau": "T108000000890",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "chung (2x−5) lộ sau HĐT 4x²−25; có thể 00979"
+ },
+ {
+  "ma_cau": "T108000000891",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "x²−9 HĐT rồi chung (x−3); có thể 00979"
+ },
+ {
+  "ma_cau": "T108000000892",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "V=x³−1728 hiệu hai lập phương; ý b tính giá trị"
+ },
+ {
+  "ma_cau": "T108000000893",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "chứng minh chia hết bằng hiệu hai bình phương, số mũ lớn"
+ },
+ {
+  "ma_cau": "T108000000894",
+  "dang_bai_id": "NDB01428",
+  "chac": "vua",
+  "ly_do": "tìm n để biểu thức là số nguyên tố, phân tích thành tích"
+ },
+ {
+  "ma_cau": "T108000000895",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "đổi dấu, ngoặc chung (x−y)"
+ },
+ {
+  "ma_cau": "T108000000896",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "đổi dấu, ngoặc chung (y−4)²"
+ },
+ {
+  "ma_cau": "T108000000897",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "(x²−4)³ lập phương của một hiệu"
+ },
+ {
+  "ma_cau": "T108000000898",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: chung (x−2020)"
+ },
+ {
+  "ma_cau": "T108000000899",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "tìm x: đổi dấu, chung 4x(x−2)"
+ },
+ {
+  "ma_cau": "T108000000900",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "gom (4x−1)² rồi chung; HĐT trước, dạng sau thắng"
+ }
+]

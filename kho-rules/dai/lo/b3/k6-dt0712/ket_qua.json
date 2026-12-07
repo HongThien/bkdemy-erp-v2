@@ -1,0 +1,1955 @@
+[
+ {
+  "ma_cau": "T1060000001046",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: ghép ≥4 số hạng liên tiếp (ghép 6 số, chia hết 7 và 42)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001053",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm số nhỏ nhất theo điều kiện chia hết và số chính phương (phân tích thừa số nguyên tố)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001063",
+  "dang_bai_id": "NDB00376",
+  "chac": "vua",
+  "ly_do": "Viết số thành tổng hai số nguyên tố; gần nhất 00376, không có Nhận khớp hẳn",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001064",
+  "dang_bai_id": "NDB00376",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tổng/hiệu số cụ thể kết luận hợp số, dùng dấu hiệu chia hết cho 5 và 9",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001067",
+  "dang_bai_id": "NDB00377",
+  "chac": "vua",
+  "ly_do": "(c) C#6 chưa chốt: tìm ước rồi chỉ ước nguyên tố, đề không cho phân tích",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001068",
+  "dang_bai_id": "NDB00377",
+  "chac": "vua",
+  "ly_do": "(c) C#6 chưa chốt: tìm ước rồi chỉ ước nguyên tố, đề không cho phân tích",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001075",
+  "dang_bai_id": "NDB00377",
+  "chac": "vua",
+  "ly_do": "Chọn khẳng định sai; bốn phương án trộn, phương án sai là phân tích 20=4.5",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001091",
+  "dang_bai_id": "NDB00369",
+  "chac": "vua",
+  "ly_do": "Tích bằng 106, dùng ước của 106 có điều kiện chữ số; không có Nhận đích danh",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001092",
+  "dang_bai_id": "NDB00369",
+  "chac": "vua",
+  "ly_do": "Tích bằng 377, dùng ước của 377 có điều kiện hai chữ số; không có Nhận đích danh",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001094",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tổng dãy số cách đều / tìm số số hạng (mục D)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000001104",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Lập tập hợp ghép phần tử từ hai tập (mục D)",
+  "cd": "NCD00147"
+ },
+ {
+  "ma_cau": "T1060000001119",
+  "dang_bai_id": "NDB00372",
+  "chac": "vua",
+  "ly_do": "Số dư khi chia cho 5 bằng chữ số tận cùng; sổ không có dạng số dư",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001166",
+  "dang_bai_id": "NDB00410",
+  "chac": "vua",
+  "ly_do": "Bài 2 ý (bội của 12 trong khoảng; thêm hàng 9) — sổ ghi vua ở NDB00410; ý a có thể là NCD00149 NDB01215.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000001194",
+  "dang_bai_id": "NDB00371",
+  "chac": "vua",
+  "ly_do": "Ý a lời văn nhân chia ngoài chủ đề; ý b tổng chia hết cho 2",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001195",
+  "dang_bai_id": "NDB01369",
+  "chac": "vua",
+  "ly_do": "Tổng k.2^k nhân 2 trừ nhau; số hạng là tích khá gần 01369 nhưng không khớp mẫu",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001196",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đếm phần tử bằng sơ đồ Venn / bù trừ (mục D)",
+  "cd": "NCD00147"
+ },
+ {
+  "ma_cau": "T1060000001209",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm nhiều số nguyên tố thoả đẳng thức / điều kiện (p, q)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001210",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đếm phần tử bằng sơ đồ Venn / bù trừ (mục D)",
+  "cd": "NCD00147"
+ },
+ {
+  "ma_cau": "T1060000001223",
+  "dang_bai_id": "NDB01229",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tích hai biểu thức a,b có 2^a = số, loại giá trị; sổ nêu đúng câu này",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000001224",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Dãy lặp theo chu kì (mục D)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000001631",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000001654",
+  "dang_bai_id": "NDB00413",
+  "chac": "vua",
+  "ly_do": "Ý a sắp xếp số nguyên (ngoài chủ đề), ý b ƯCLN, ý c BC có khoảng; trộn nhiều dạng.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000001781",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001813",
+  "dang_bai_id": "NDB00384",
+  "chac": "vua",
+  "ly_do": "Ý chia 3 ghép 2 là 00384; ghép 4 và 5 liên tiếp chưa có dạng",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001814",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tìm x trong tổng dãy các số hạng chứa x (mục D)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000001950",
+  "dang_bai_id": "NDB01292",
+  "chac": "vua",
+  "ly_do": "Nhiều ý: số đối + hai ý sắp xếp, rải hai dạng",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000001955",
+  "dang_bai_id": "NDB04106",
+  "chac": "vua",
+  "ly_do": "(c) NDB04106 là đề xuất C#5; thuần toán 3 phép chia dư, cùng phần thiếu.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000001957",
+  "dang_bai_id": "NDB00385",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Hai số chia ghép 2 và ghép 3 (⋮20, 21, 420), đúng mẫu 00385 trong sổ",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001959",
+  "dang_bai_id": "NDB00390",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: hai ý 00388 và 00390, dạng sau nhất",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001965",
+  "dang_bai_id": "NDB00375",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tìm chữ số x, y với điều kiện không chia hết 2, dư khi chia 5 và 9",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001967",
+  "dang_bai_id": "NDB04096",
+  "chac": "vua",
+  "ly_do": "Nhiều ý rải 00416, 04096, 00415; dạng sau nhất theo C#8 chưa chốt, 04096 còn ⚠.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002005",
+  "dang_bai_id": "NDB00408",
+  "chac": "vua",
+  "ly_do": "Câu chữ tính chất BCNN, chọn khẳng định đúng; (c) C#2 chưa chốt.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002016",
+  "dang_bai_id": "NDB01299",
+  "chac": "vua",
+  "ly_do": "Điền dấu 8 ý, vế là cộng, trừ, nhân lẫn nhau",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002017",
+  "dang_bai_id": "NDB01286",
+  "chac": "vua",
+  "ly_do": "Ghép mệnh đề lý thuyết nhiều ý rải nhiều dạng",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002018",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002050",
+  "dang_bai_id": "NDB04106",
+  "chac": "vua",
+  "ly_do": "(c) NDB04106 đề xuất C#5; thuần toán 3 phép chia dư, cùng phần thiếu 2.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002056",
+  "dang_bai_id": "NDB00391",
+  "chac": "vua",
+  "ly_do": "Ba ý 00389, 00390, 00391; ý b đề sai (n=3 cho ƯCLN=3)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002059",
+  "dang_bai_id": "NDB01335",
+  "chac": "vua",
+  "ly_do": "GTLN bình phương đúng dạng, nhưng tập của x không rõ nên đáp án 2 hay 1 chưa chắc",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002130",
+  "dang_bai_id": "NDB00375",
+  "chac": "vua",
+  "ly_do": "(c) C#20 chưa chốt: tìm chữ số chia hết 5 rồi thử 7",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002132",
+  "dang_bai_id": "NDB00375",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tìm chữ số, chia cho 2; 5; 9 đều dư 1 (đúng Nhận 00375)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002133",
+  "dang_bai_id": "NDB00376",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tổng/hiệu cụ thể xét số nguyên tố hay hợp số bằng tính chất chia hết",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002134",
+  "dang_bai_id": "NDB01368",
+  "chac": "vua",
+  "ly_do": "Bốn ý rải 00371, dãy lũy thừa ghép 3/5/8, 01368 (ý chữ số tận cùng với n)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002136",
+  "dang_bai_id": "NDB04106",
+  "chac": "vua",
+  "ly_do": "(c) NDB04106 đề xuất C#5; 3 phép chia dư, cùng phần thiếu 5.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002138",
+  "dang_bai_id": "NDB00390",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: ba ý 00388, 00389, 00390, dạng sau nhất",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000214",
+  "dang_bai_id": "NDB01368",
+  "chac": "vua",
+  "ly_do": "(c) C#18 chưa chốt: chứng minh p+1 chia hết 6 với p, p+2 nguyên tố, p>3",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002151",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Suy luận về tổng các số nguyên (đổi chỗ để tổng bằng nhau, có hình)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002166",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Dãy lặp theo chu kì (mục D)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000002168",
+  "dang_bai_id": "NDB01292",
+  "chac": "vua",
+  "ly_do": "Hai ý: biểu diễn trên trục số (01290) và sắp xếp",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T106000000217",
+  "dang_bai_id": "NDB00368",
+  "chac": "vua",
+  "ly_do": "Chọn khẳng định đúng; phương án đúng là 1 là ước của mọi số, phương án nhiễu trộn",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002184",
+  "dang_bai_id": "NDB01292",
+  "chac": "vua",
+  "ly_do": "Sắp xếp + tập số âm + tập số đối, rải ba dạng",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002198",
+  "dang_bai_id": "NDB00375",
+  "chac": "vua",
+  "ly_do": "(c) C#20 chưa chốt: tìm chữ số chia hết 3,5 rồi thử 7",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002200",
+  "dang_bai_id": "NDB00400",
+  "chac": "vua",
+  "ly_do": "Câu chữ a⋮m, b⋮m ⇒ ước chung; sổ C#2 ghi vua, kiểu bài mục D.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002201",
+  "dang_bai_id": "NDB00408",
+  "chac": "vua",
+  "ly_do": "Câu chữ định nghĩa BCNN; sổ C#2 ghi vua, kiểu bài mục D.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002205",
+  "dang_bai_id": "NDB00402",
+  "chac": "vua",
+  "ly_do": "Chọn cặp nguyên tố cùng nhau (ƯCLN=1); C#3 ghi vua, mục D.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002211",
+  "dang_bai_id": "NDB00408",
+  "chac": "vua",
+  "ly_do": "Câu chữ tính chất BCNN, phương án đúng B; C#2 ghi vua, mục D.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002228",
+  "dang_bai_id": "NDB01294",
+  "chac": "vua",
+  "ly_do": "Đếm số nguyên x thoả tích âm, đưa về khoảng; chưa có dạng riêng",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002230",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002264",
+  "dang_bai_id": "NDB00411",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Lời văn xếp hàng đều dư 13 kèm hàng 45 thừa 28, có khoảng; Nhận NDB00411.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002265",
+  "dang_bai_id": "NDB04106",
+  "chac": "vua",
+  "ly_do": "Thuần toán chia 20;25;30 dư 15 kèm chia hết 41; NDB04106 đề xuất C#5.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002266",
+  "dang_bai_id": "NDB04106",
+  "chac": "vua",
+  "ly_do": "(c) NDB04106 đề xuất C#5; thuần toán 3 phép chia dư, cùng phần thiếu 5.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002268",
+  "dang_bai_id": "NDB00385",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Hai số chia ghép 2 và ghép 3 (⋮20, 21, 420), đúng mẫu 00385 trong sổ",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002269",
+  "dang_bai_id": "NDB00390",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: hai ý 00388 và 00390, dạng sau nhất",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000227",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — nguyên lý Dirichlet, không thuộc chủ đề nào",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T1060000002272",
+  "dang_bai_id": "NDB00381",
+  "chac": "vua",
+  "ly_do": "Ý a 00381; ý b bậc hai chia hết bậc nhất thuộc NCD00189 NDB01329",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002333",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Suy luận về tổng các số nguyên (chứng minh tổng dương)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002473",
+  "dang_bai_id": "NDB00400",
+  "chac": "vua",
+  "ly_do": "Câu chữ a⋮m, b⋮m ⇒ ước chung; C#2 ghi vua, mục D.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002478",
+  "dang_bai_id": "NDB00402",
+  "chac": "vua",
+  "ly_do": "Chọn cặp nguyên tố cùng nhau; C#3 ghi vua, mục D.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002491",
+  "dang_bai_id": "NDB00377",
+  "chac": "vua",
+  "ly_do": "(c) C#6 chưa chốt: ước nguyên tố của 18, đề không cho sẵn phân tích",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002687",
+  "dang_bai_id": "NDB00402",
+  "chac": "vua",
+  "ly_do": "Chọn cặp nguyên tố cùng nhau; C#3 ghi vua, mục D.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002694",
+  "dang_bai_id": "NDB01298",
+  "chac": "vua",
+  "ly_do": "(c) khẳng định dấu của tổng dựa C#13 chưa chốt",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002744",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Dãy số nguyên theo quy luật (điền bảng bốn ô liền nhau cùng tổng, có hình)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002756",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tìm số biết quan hệ trộn ƯCLN – BCNN (tổng BCNN+ƯCLN=15).",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002758",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tìm ƯCLN của hai biểu thức chứa n (mục D)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002759",
+  "dang_bai_id": "NDB00399",
+  "chac": "vua",
+  "ly_do": "(c) C#16 chưa chốt; đẳng thức ƯCLN hai ẩn, nhân hai lần theo C#16",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002760",
+  "dang_bai_id": "NDB01227",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] 2^99 vs 5^47: hạ số mũ 5^47 về 5^44 rồi bắc cầu; dạng sau thắng",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000002761",
+  "dang_bai_id": "NDB00389",
+  "chac": "vua",
+  "ly_do": "(c) C#15 chưa chốt; chứng minh nguyên tố cùng nhau nhân 1 biểu thức rồi BCNN",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002762",
+  "dang_bai_id": "NDB00384",
+  "chac": "vua",
+  "ly_do": "Ý a ghép 2 là 00384; ý b ⋮120 ghép 4 liên tiếp chưa có dạng",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002766",
+  "dang_bai_id": "NDB00370",
+  "chac": "vua",
+  "ly_do": "(c) C#22: đếm số các số chia hết thoả điều kiện, tạm 00370",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002767",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đếm phần tử bằng sơ đồ Venn / bù trừ (mục D)",
+  "cd": "NCD00147"
+ },
+ {
+  "ma_cau": "T1060000002768",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tổng dãy số cách đều (1+3+...+99)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000002769",
+  "dang_bai_id": "NDB00375",
+  "chac": "vua",
+  "ly_do": "(c) C#20 chưa chốt: tìm chữ số chia hết 3,5 rồi thử 7",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002771",
+  "dang_bai_id": "NDB00408",
+  "chac": "vua",
+  "ly_do": "Câu chữ định nghĩa BCNN; C#2 ghi vua, mục D.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002775",
+  "dang_bai_id": "NDB00402",
+  "chac": "vua",
+  "ly_do": "Chọn cặp nguyên tố cùng nhau; C#3 ghi vua, mục D.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002784",
+  "dang_bai_id": "NDB01286",
+  "chac": "vua",
+  "ly_do": "Khẳng định về số âm nhưng xét dấu a^2, a^3, có thể sang dạng nhân",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002803",
+  "dang_bai_id": "NDB01325",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: bội chung nhưng ghi x thuộc Z (NCD00150)] Hai điều kiện chia hết x⋮15, x⋮20 kèm 50<x<70",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002804",
+  "dang_bai_id": "NDB01325",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: ước chung nhưng ghi x thuộc Z (NCD00150)] 30⋮x và 45⋮x kèm điều kiện lọc x>10",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002809",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: lời văn 17a+5b=165 giải bằng tính chất chia hết (nghiệm nguyên)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002815",
+  "dang_bai_id": "NDB00390",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: hai ý 00388 và 00390, dạng sau nhất",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002817",
+  "dang_bai_id": "NDB01329",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Số bị chia bậc hai n^2+3n+1 chia hết n+1, n tự nhiên vẫn ở đây",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002887",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tổng dãy số cách đều (2+4+...+20)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000002889",
+  "dang_bai_id": "NDB00375",
+  "chac": "vua",
+  "ly_do": "(c) C#20 chưa chốt: tìm chữ số chia hết 3,5 rồi thử 7",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000002893",
+  "dang_bai_id": "NDB00408",
+  "chac": "vua",
+  "ly_do": "Câu chữ định nghĩa BCNN; C#2 ghi vua, mục D.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000002916",
+  "dang_bai_id": "NDB01325",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: ước chung nhưng ghi x thuộc Z (NCD00150)] Ba điều kiện x là ước, kèm khoảng 1<x≤20",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000002917",
+  "dang_bai_id": "NDB01325",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: bội chung nhưng ghi x thuộc Z (NCD00150)] Ba điều kiện x chia hết, kèm khoảng 500<x<600",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T106000000327",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000429",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — nguyên lý Dirichlet chọn số",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T106000000456",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — bất biến trò chơi xoá số",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T1060000005271",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — thống kê biểu đồ tranh",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T1060000005278",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — thống kê biểu đồ cột kép",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T1060000005279",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — xác suất thực nghiệm",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T1060000005280",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — xác suất thực nghiệm",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T1060000005325",
+  "dang_bai_id": "NDB01308",
+  "chac": "vua",
+  "ly_do": "Cùng mẫu 01308 nhưng lời giải tính thẳng; (c) dựa C#5 chưa chốt",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005326",
+  "dang_bai_id": "NDB00355",
+  "chac": "vua",
+  "ly_do": "Rút 7^3 trước nhưng cũng khớp 00346 (rút lần hai thừa số 52); dạng sau thắng chưa chắc",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005328",
+  "dang_bai_id": "NDB00353",
+  "chac": "vua",
+  "ly_do": "(c) C#6 chưa chốt: tự viết 512 thành lũy thừa không dùng 00354; thực tế tính thẳng",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005339",
+  "dang_bai_id": "NDB01310",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Có luỹ thừa 2^2 và ngoặc lồng, không cấu trúc tính nhanh",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005340",
+  "dang_bai_id": "NDB00361",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Đủ ba loại ngoặc ( ) [ ] { } lồng nhau",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005341",
+  "dang_bai_id": "NDB00354",
+  "chac": "vua",
+  "ly_do": "7^11:7^9 sẵn nhưng đề có (-2026)^0 số âm, nghi lẫn NCD00189; không ngoặc",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005342",
+  "dang_bai_id": "NDB00360",
+  "chac": "vua",
+  "ly_do": "Có ngoặc vuông nên 00360 thay 00354/00353, nhưng có (-1)^2026 số âm",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005343",
+  "dang_bai_id": "NDB00355",
+  "chac": "vua",
+  "ly_do": "Rút 3^2026 làm thừa số chung, nhưng có (-1)^2027 và phép chia ngoài ngoặc; dạng khác khả dĩ",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005349",
+  "dang_bai_id": "NDB01331",
+  "chac": "vua",
+  "ly_do": "[ranh giới 01330/01331 = C#11 sổ NCD00189 chưa chốt (trạm tự báo)] Dãy cùng dấu cách đều, đúng ví dụ (-1)+(-3)+…+(-201)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005350",
+  "dang_bai_id": "NDB01331",
+  "chac": "vua",
+  "ly_do": "[ranh giới 01330/01331 = C#11 sổ NCD00189 chưa chốt (trạm tự báo)] Dãy cùng dấu cách đều (-2)+(-4)+…+(-100), ghép đầu cuối",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005351",
+  "dang_bai_id": "NDB01331",
+  "chac": "vua",
+  "ly_do": "[ranh giới 01330/01331 = C#11 sổ NCD00189 chưa chốt (trạm tự báo)] Dãy cùng dấu cách đều bước 5, ghép đầu cuối",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005352",
+  "dang_bai_id": "NDB01331",
+  "chac": "vua",
+  "ly_do": "[ranh giới 01330/01331 = C#11 sổ NCD00189 chưa chốt (trạm tự báo)] Dãy cùng dấu cách đều bước 3, ghép đầu cuối",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005354",
+  "dang_bai_id": "NDB00365",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: số hạng đầu dương rồi trừ cả dãy",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005368",
+  "dang_bai_id": "NDB01318",
+  "chac": "vua",
+  "ly_do": "(c) x ở hai vế có ngoặc dựa C#9 chưa chốt",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005369",
+  "dang_bai_id": "NDB01318",
+  "chac": "vua",
+  "ly_do": "(c) x ở hai vế có ngoặc dựa C#9 chưa chốt",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005375",
+  "dang_bai_id": "NDB02809",
+  "chac": "vua",
+  "ly_do": "[x ở số mũ ⇒ 02809 dựa C#2 sổ NCD00189 chưa chốt (trạm tự báo)] Số nguyên x ở số mũ, rút luỹ thừa chung 4^x",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005376",
+  "dang_bai_id": "NDB02809",
+  "chac": "vua",
+  "ly_do": "[x ở số mũ ⇒ 02809 dựa C#2 sổ NCD00189 chưa chốt (trạm tự báo)] Số nguyên x ở số mũ, tách 5^(x+1) rút 5^x",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005377",
+  "dang_bai_id": "NDB02809",
+  "chac": "vua",
+  "ly_do": "[x ở số mũ ⇒ 02809 dựa C#2 sổ NCD00189 chưa chốt (trạm tự báo)] Số nguyên x ở số mũ, rút luỹ thừa chung 3^(x-1)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005391",
+  "dang_bai_id": "NDB04106",
+  "chac": "vua",
+  "ly_do": "Thuần toán x chia 12;16;18 đều dư 4, có khoảng; NDB04106 đề xuất C#5.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000005392",
+  "dang_bai_id": "NDB04106",
+  "chac": "vua",
+  "ly_do": "Thuần toán 3 phép chia dư cùng phần thiếu 4, có khoảng; NDB04106 đề xuất C#5.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000005400",
+  "dang_bai_id": "NDB01327",
+  "chac": "vua",
+  "ly_do": "a=1 không chia hết c=3: chưa có dạng, sổ cho gán 01327 mức vua",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005401",
+  "dang_bai_id": "NDB01327",
+  "chac": "vua",
+  "ly_do": "a=3 không chia hết c=2: chưa có dạng, sổ cho gán 01327 mức vua",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005402",
+  "dang_bai_id": "NDB00411",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Lời văn xếp hàng 18;24;30 đều thừa 6, có khoảng; Nhận NDB00411.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000005403",
+  "dang_bai_id": "NDB00411",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Lời văn chia nhóm 5;8;12 đều thiếu 1, có khoảng; Nhận NDB00411.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000005404",
+  "dang_bai_id": "NDB00411",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Lời văn nhóm 20;25;30 dư 15 kèm nhóm 41 vừa đủ; Nhận NDB00411 nêu rõ.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000005405",
+  "dang_bai_id": "NDB00411",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Lời văn nhóm 3;4;5 thiếu 1 kèm nhóm 7 vừa đủ; Nhận NDB00411.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000005406",
+  "dang_bai_id": "NDB00411",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Lời văn hàng 2–6 thiếu 1 kèm hàng 7 vừa đủ; Nhận NDB00411.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000005407",
+  "dang_bai_id": "NDB00411",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Lời văn hàng 8;12;18 thừa 4 kèm hàng 20 vừa đủ; Nhận NDB00411.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000005417",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tìm x,y tự nhiên từ tổng lũy thừa bằng số (chẵn lẻ, chặn)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005418",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tìm x,y tự nhiên từ tổng lũy thừa bằng số (chặn, thử)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005419",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tìm x,y tự nhiên từ tổng lũy thừa bằng số (chặn, thử)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005420",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tìm x,y tự nhiên từ tổng lũy thừa bằng số (chặn, thử)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005421",
+  "dang_bai_id": "NDB01621",
+  "chac": "vua",
+  "ly_do": "Đúng kiểu 01621 nhưng dạng ⚠ thiếu mô tả, tối đa vua",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005422",
+  "dang_bai_id": "NDB01621",
+  "chac": "vua",
+  "ly_do": "Đúng kiểu 01621 nhưng dạng ⚠ thiếu mô tả, tối đa vua",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005423",
+  "dang_bai_id": "NDB01621",
+  "chac": "vua",
+  "ly_do": "Tổng luỹ thừa chẵn bằng 1, dạng 01621 ⚠ tối đa vua",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005424",
+  "dang_bai_id": "NDB01621",
+  "chac": "vua",
+  "ly_do": "Tổng luỹ thừa chẵn bằng 2, dạng 01621 ⚠ tối đa vua",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005425",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm nhiều số nguyên tố thoả đẳng thức (p, q, r)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005426",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm nhiều số nguyên tố thoả đẳng thức (p, q, r)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005427",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm nhiều số nguyên tố thoả đẳng thức (p, q, r)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005428",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm nhiều số nguyên tố thoả đẳng thức (p, q, r)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005429",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm n và số nguyên tố p thoả đẳng thức",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005430",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm n và số nguyên tố p thoả đẳng thức",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005431",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm n và số nguyên tố p thoả đẳng thức",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005432",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm n và số nguyên tố p thoả đẳng thức",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005433",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm n và số nguyên tố p, p là tích hai thừa số",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005434",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm n và số nguyên tố p, p là tích hai thừa số",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005435",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm n và số nguyên tố p, p^2 = n(n+12)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005436",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm n và số nguyên tố p, p là tích hai thừa số",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005437",
+  "dang_bai_id": "NDB01334",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Đúng ví dụ y(x-1)=x-1, chuyển vế đặt nhân tử chung",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005438",
+  "dang_bai_id": "NDB01334",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Chuyển vế đặt x-1 chung đưa về tích bằng 11",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005439",
+  "dang_bai_id": "NDB01334",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Chuyển vế đặt x+2 chung đưa về tích bằng -1",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005440",
+  "dang_bai_id": "NDB01334",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Nhân 3 rồi chuyển vế đặt 3x+1 chung đưa về tích",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005450",
+  "dang_bai_id": "NDB01308",
+  "chac": "vua",
+  "ly_do": "Đúng ví dụ 01308 nhưng lệnh thực hiện phép tính, dựa C#5 chưa chốt",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005452",
+  "dang_bai_id": "NDB01315",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] x là số hạng, bỏ ngoặc số âm rồi tìm số hạng",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005456",
+  "dang_bai_id": "NDB01327",
+  "chac": "vua",
+  "ly_do": "a=3 không chia hết c=2: chưa có dạng, sổ cho gán 01327 mức vua",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005459",
+  "dang_bai_id": "NDB01308",
+  "chac": "vua",
+  "ly_do": "Thừa số chung ẩn sau đổi dấu, lệnh thực hiện phép tính, dựa C#5",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005461",
+  "dang_bai_id": "NDB01330",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: kết quả âm; hoặc NCD00148 dãy] Hiệu hai tổng lẻ–chẵn, ghép lẻ với chẵn liền sau",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005462",
+  "dang_bai_id": "NDB01317",
+  "chac": "vua",
+  "ly_do": "(c) x ở cả hai vế không ngoặc dựa C#9 chưa chốt",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005464",
+  "dang_bai_id": "NDB02809",
+  "chac": "vua",
+  "ly_do": "[x ở số mũ ⇒ 02809 dựa C#2 sổ NCD00189 chưa chốt (trạm tự báo)] Số nguyên x ở số mũ, rút luỹ thừa chung 3^(x-1)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005468",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Suy luận về tổng các số nguyên (chứng tỏ tổng dương)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005474",
+  "dang_bai_id": "NDB01315",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] x là số hạng, vế phải biểu thức số",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005479",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tìm x,y tự nhiên từ hiệu lũy thừa (chẵn lẻ, xét y=0)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005485",
+  "dang_bai_id": "NDB01322",
+  "chac": "vua",
+  "ly_do": "(c) A^m=A^n dựa C#10 chưa chốt (máy vừa 01320)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005494",
+  "dang_bai_id": "NDB01331",
+  "chac": "vua",
+  "ly_do": "[ranh giới 01330/01331 = C#11 sổ NCD00189 chưa chốt (trạm tự báo)] Dấu đổi từng số nhưng bước 4 (≥3), ghép cặp",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005497",
+  "dang_bai_id": "NDB01322",
+  "chac": "vua",
+  "ly_do": "(c) A^m=A^n dựa C#10 chưa chốt (máy vừa 01320)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005501",
+  "dang_bai_id": "NDB01368",
+  "chac": "vua",
+  "ly_do": "Chứng minh chia hết 13 với mọi n bằng xét số dư lũy thừa; (c) C#19 sát",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005502",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tìm cặp nguyên (x;y) xét số dư khi chia cho 4",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005505",
+  "dang_bai_id": "NDB01310",
+  "chac": "vua",
+  "ly_do": "Có luỹ thừa nhưng 2^3 là thừa số chung lộ, có thể nhóm tính hợp lí",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005506",
+  "dang_bai_id": "NDB01293",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Thay chữ số * để bất đẳng thức số âm đúng",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005508",
+  "dang_bai_id": "NDB01300",
+  "chac": "vua",
+  "ly_do": "Ngoặc hai số hạng có dấu trừ, bỏ ngoặc ra cặp đối: 01300/01302/01306 (C#8)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005509",
+  "dang_bai_id": "NDB01296",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tổng các số nguyên x thoả -24<x≤20, ghép cặp đối",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005510",
+  "dang_bai_id": "NDB01306",
+  "chac": "vua",
+  "ly_do": "(c) tích ≥3 thừa số ghép 8.125 dựa C#7 chưa chốt",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005513",
+  "dang_bai_id": "NDB01293",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Số âm lớn nhất có 4 chữ số khác nhau, đúng ví dụ",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005515",
+  "dang_bai_id": "NDB01292",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Sắp xếp năm sinh (có năm TCN) giảm dần, không phép tính",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005517",
+  "dang_bai_id": "NDB01314",
+  "chac": "vua",
+  "ly_do": "Lãi–lỗ chỉ đọc tháng lớn nhất: 01314 hay 01292 (C#12)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005519",
+  "dang_bai_id": "NDB01619",
+  "chac": "vua",
+  "ly_do": "Ba số biết tổng từng cặp, dạng 01619 ⚠ tối đa vua (C#15)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005520",
+  "dang_bai_id": "NDB01314",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Lương theo sản phẩm đạt/chưa đạt, đúng ví dụ thưởng–phạt",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005522",
+  "dang_bai_id": "NDB01308",
+  "chac": "vua",
+  "ly_do": "Phá ngoặc triệt tiêu cặp tích đối, chọn biểu thức bằng; dạng không rõ",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005526",
+  "dang_bai_id": "NDB01331",
+  "chac": "vua",
+  "ly_do": "[ranh giới 01330/01331 = C#11 sổ NCD00189 chưa chốt (trạm tự báo)] Chu kỳ dấu 4 (++−−), ghép nhóm bốn số hạng",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005527",
+  "dang_bai_id": "NDB01306",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Nhóm số hạng thành tròn trăm: -128-72, 207+93",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005528",
+  "dang_bai_id": "NDB01306",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Nhóm số hạng thành tròn trăm: -45+245, 393-693",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005529",
+  "dang_bai_id": "NDB01306",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Bỏ ngoặc rồi nhóm số hạng thành tròn trăm",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005536",
+  "dang_bai_id": "NDB00345",
+  "chac": "vua",
+  "ly_do": "Đổi 45=15.3 ẩn nhân tử chung, nhưng 2^4=16 cũng là khâu chính nên có thể 00356",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005546",
+  "dang_bai_id": "NDB00356",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Đổi 4^12, 8^8 về cơ số 2 (sổ nêu đúng 4^12=8^8=2^24), khác cơ số",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005547",
+  "dang_bai_id": "NDB01307",
+  "chac": "vua",
+  "ly_do": "Rút thừa số chung tử, mẫu nhưng thuần số tự nhiên: ranh giới NCD00148 (C#1)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005548",
+  "dang_bai_id": "NDB01307",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB01307 vừa] Rút thừa số chung giống hệt ở tử (-28) và mẫu (14)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005549",
+  "dang_bai_id": "NDB00355",
+  "chac": "vua",
+  "ly_do": "(c) C#7 chưa chốt: biểu thức phân số, lệnh tính giá trị, rút 5^5 và 5^3",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005550",
+  "dang_bai_id": "NDB00355",
+  "chac": "vua",
+  "ly_do": "(c) C#7 chưa chốt: biểu thức phân số, lệnh tính giá trị, rút 3^10",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005562",
+  "dang_bai_id": "NDB01319",
+  "chac": "vua",
+  "ly_do": "Luỹ thừa 5^2 đã biết, nhưng đề không có nghiệm nguyên, nghi đề lỗi",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005565",
+  "dang_bai_id": "NDB02809",
+  "chac": "vua",
+  "ly_do": "[x ở số mũ ⇒ 02809 dựa C#2 sổ NCD00189 chưa chốt (trạm tự báo)] Số nguyên x ở số mũ, rút luỹ thừa chung 3^x",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005566",
+  "dang_bai_id": "NDB02809",
+  "chac": "vua",
+  "ly_do": "[x ở số mũ ⇒ 02809 dựa C#2 sổ NCD00189 chưa chốt (trạm tự báo)] Số nguyên x ở số mũ, rút luỹ thừa chung 7^(x-1)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005567",
+  "dang_bai_id": "NDB02809",
+  "chac": "vua",
+  "ly_do": "[x ở số mũ ⇒ 02809 dựa C#2 sổ NCD00189 chưa chốt (trạm tự báo)] Số nguyên x ở số mũ, rút luỹ thừa chung 2^x",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005570",
+  "dang_bai_id": "NDB01322",
+  "chac": "vua",
+  "ly_do": "(c) A^m=A^n dựa C#10 chưa chốt (máy vừa 01320)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005573",
+  "dang_bai_id": "NDB01321",
+  "chac": "vua",
+  "ly_do": "(x-1)^2=0: viết thành tích hai thừa số hay dùng bình phương (01621)",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005575",
+  "dang_bai_id": "NDB01321",
+  "chac": "vua",
+  "ly_do": "(c) đặt nhân tử chung ra hai thừa số bậc nhất dựa C#10",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005576",
+  "dang_bai_id": "NDB01321",
+  "chac": "vua",
+  "ly_do": "(c) đặt nhân tử chung ra hai thừa số bậc nhất dựa C#10",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005581",
+  "dang_bai_id": "NDB00412",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Cột mốc cách đều 20m và 15m, cột gần nhất không trồng lại = BCNN; Nhận NDB00412.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T1060000005592",
+  "dang_bai_id": "NDB01415",
+  "chac": "vua",
+  "ly_do": "(c) C#16 chưa chốt: số hạng có thừa số bình phương k(k+2)^2",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005594",
+  "dang_bai_id": "NDB01330",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: tổng xen dấu bình phương; hoặc NCD00148] Xen dấu các bình phương liên tiếp, ghép hai số hạng",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005596",
+  "dang_bai_id": "NDB00365",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: số hạng đầu dương rồi trừ cả dãy",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005597",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tổng dãy số cách đều / tìm số số hạng (2+4+...+2x)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005598",
+  "dang_bai_id": "NDB01330",
+  "chac": "vua",
+  "ly_do": "Vế trái dãy xen dấu, vế phải luỹ thừa, tìm x tự nhiên: trộn nhiều ý",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005599",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tổng dãy số cách đều chứa x; đề nghi in sai (vô nghiệm)",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005600",
+  "dang_bai_id": "NDB00366",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: tìm x ở số mũ cuối của dãy lũy thừa",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005601",
+  "dang_bai_id": "NDB00366",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: dãy lũy thừa có ẩn ở cơ số x",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005602",
+  "dang_bai_id": "NDB00366",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: dãy lũy thừa xen dấu, tìm x ở số mũ",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005603",
+  "dang_bai_id": "NDB00366",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: hai dãy lũy thừa chứa x trong phân số",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005604",
+  "dang_bai_id": "NDB00366",
+  "chac": "vua",
+  "ly_do": "(c) C#13 chưa chốt: dãy lũy thừa của (x-1)^2, tìm x",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005609",
+  "dang_bai_id": "NDB01322",
+  "chac": "vua",
+  "ly_do": "Tích bằng 0 có thừa số bậc hai, nhưng đề không có nghiệm nguyên",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005612",
+  "dang_bai_id": "NDB01334",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Đặt nhân tử chung x+1 đưa về tích bằng 3",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005627",
+  "dang_bai_id": "NDB01327",
+  "chac": "vua",
+  "ly_do": "a=5 không chia hết c=2: chưa có dạng (mục D), gán 01327 mức vua",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005628",
+  "dang_bai_id": "NDB01327",
+  "chac": "vua",
+  "ly_do": "a=3 không chia hết c=2: chưa có dạng (mục D), gán 01327 mức vua",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005631",
+  "dang_bai_id": "NDB00815",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Số mũ cách đều 2, ghép 1+5^2=26 (đúng mẫu ghép cách)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005632",
+  "dang_bai_id": "NDB00815",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Số mũ cách đều 2, ghép 1+3^4=82 (đúng mẫu ghép cách)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005633",
+  "dang_bai_id": "NDB00815",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Dãy mũ lẻ cách đều 2, ghép 1+7^2+7^4=2451=19.129",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005634",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tổng nghịch đảo quy đồng, chứng minh tử chia hết 97",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000005635",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — tô màu bàn cờ, không thuộc chủ đề nào",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T1060000005636",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — Dirichlet tô màu bảng",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T1060000005637",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — chiến thuật trò chơi",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T1060000005638",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — Dirichlet số dư; có thể NCD00149",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T1060000005639",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — Dirichlet tô màu bàn cờ",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T106000000564",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T106000000590",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm số nguyên tố p, q thoả đẳng thức",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000641",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — thống kê bảng số liệu",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T106000000642",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — thống kê biểu đồ tranh",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T106000000651",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: ngoài bản đồ K6 — thống kê bảng dữ liệu",
+  "cd": "KHAC"
+ },
+ {
+  "ma_cau": "T106000000695",
+  "dang_bai_id": "NDB04054",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Rút gọn phân số tử/mẫu chứa lũy thừa, đặt thừa số chung 3^12.",
+  "cd": "NCD00288"
+ },
+ {
+  "ma_cau": "T106000000696",
+  "dang_bai_id": "NDB04054",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Rút gọn phân số tử/mẫu chứa lũy thừa, đưa về cơ số 3.",
+  "cd": "NCD00288"
+ },
+ {
+  "ma_cau": "T106000000697",
+  "dang_bai_id": "NDB04054",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Rút gọn phân số tử/mẫu chứa lũy thừa, đưa về cơ số 2.",
+  "cd": "NCD00288"
+ },
+ {
+  "ma_cau": "T106000000737",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: biểu diễn số thành tổng hai số nguyên tố cùng nhau",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000738",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: số có số lẻ ước thì là số chính phương, tích các ước",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000739",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chứng minh số chính phương từ số gồm toàn chữ số giống nhau",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T106000000740",
+  "dang_bai_id": "NDB00371",
+  "chac": "vua",
+  "ly_do": "Ý a chia hết 24 bằng tính chất và dấu hiệu; ý b số chính phương ngoài chủ đề",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000741",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm ba số nguyên tố thoả bất đẳng thức",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000762",
+  "dang_bai_id": "NDB00381",
+  "chac": "vua",
+  "ly_do": "Chia dư 1 rồi quy về (3n+10)⋮(n+2), hệ số tử bội hệ số mẫu; lệch Nhận",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000961",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: lời văn chia hộp dùng chia hết cho 3 của tổng",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000962",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: lời văn xét số dư của số mảnh giấy (1+5a+10b)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000999",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000435",
+  "dang_bai_id": "NDB01300",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Ba số hạng cộng trừ lần lượt, không cặp tròn",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005017",
+  "dang_bai_id": "NDB01410",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tích lũy thừa khác cơ số, mũ x+k, tách cùng số mũ x",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T106000000855",
+  "dang_bai_id": "NDB04106",
+  "chac": "vua",
+  "ly_do": "Thuần toán 3 phép chia cùng số dư, bốn chữ số nhỏ nhất; NDB04106 đề xuất C#5.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T106000000444",
+  "dang_bai_id": "NDB00375",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tìm chữ số * để số chia hết cho cả 2 và 9",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001003",
+  "dang_bai_id": "NDB00336",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tập M đặt tên cho bằng tính chất, đếm số phần tử bằng cách liệt kê",
+  "cd": "NCD00147"
+ },
+ {
+  "ma_cau": "T1060000001506",
+  "dang_bai_id": "NDB01300",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Bốn số hạng cộng trừ lần lượt, ngoặc chỉ bọc số âm",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T106000000510",
+  "dang_bai_id": "NDB00364",
+  "chac": "vua",
+  "ly_do": "(c) C#8 chưa chốt: ngoặc (x-3) chỉ cộng trừ, 00350 cũng khả dĩ",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005288",
+  "dang_bai_id": "NDB04104",
+  "chac": "vua",
+  "ly_do": "Thuần toán 2 phép chia dư; NDB04104 đề xuất C#5 và còn ⚠.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T106000000153",
+  "dang_bai_id": "NDB00376",
+  "chac": "vua",
+  "ly_do": "Chọn khẳng định đúng về định nghĩa số nguyên tố, không phân loại số cụ thể",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000346",
+  "dang_bai_id": "NDB00337",
+  "chac": "vua",
+  "ly_do": "Hai ý: a liệt kê (00336), b chỉ ra tính chất đặc trưng (00337); ý rải hai dạng",
+  "cd": "NCD00147"
+ },
+ {
+  "ma_cau": "T106000000304",
+  "dang_bai_id": "NDB01306",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Bỏ ngoặc rồi triệt tiêu cặp số đối 2025 và 122",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T106000000313",
+  "dang_bai_id": "NDB00354",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB00354 vừa] Quy tắc nhân hai lũy thừa cùng cơ số 4^3.4",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000005303",
+  "dang_bai_id": "NDB04106",
+  "chac": "vua",
+  "ly_do": "Thuần toán 3 phép chia, cùng phần thiếu 5; NDB04106 đề xuất C#5.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T106000000043",
+  "dang_bai_id": "NDB00374",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Chọn số chia hết cho cả 2, 3, 5 và 9 (đề chung có 3, 9)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000655",
+  "dang_bai_id": "NDB00337",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: viết tập theo hai cách, 00336 cũng khả dĩ",
+  "cd": "NCD00147"
+ },
+ {
+  "ma_cau": "T1060000001555",
+  "dang_bai_id": "NDB01303",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB01303 vừa] Tích bốn thừa số tính lần lượt, đếm thừa số âm, không cặp tròn",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005126",
+  "dang_bai_id": "NDB01224",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Đếm số tự nhiên x thoả 75<=x<120, sổ nêu đúng kiểu này",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000004945",
+  "dang_bai_id": "NDB03068",
+  "chac": "vua",
+  "ly_do": "Cho BCNN và tích a.b; NDB03068 còn ⚠ tối đa vua.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T106000000344",
+  "dang_bai_id": "NDB00374",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Chọn số chia hết cho cả 2, 5 và 9 (có 9)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000471",
+  "dang_bai_id": "NDB00376",
+  "chac": "vua",
+  "ly_do": "Liệt kê số nguyên tố <6 nhưng trọng tâm là cách viết tập hợp, có thể thuộc chủ đề tập hợp",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001441",
+  "dang_bai_id": "NDB01322",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tích ba thừa số bằng 0",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T106000000052",
+  "dang_bai_id": "NDB00360",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Ngoặc tròn, không ngoặc nhọn, trộn phép tính, không ghép thừa số chung",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000004924",
+  "dang_bai_id": "NDB03068",
+  "chac": "vua",
+  "ly_do": "Cho tích và BCNN; NDB03068 còn ⚠ tối đa vua.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T106000000389",
+  "dang_bai_id": "NDB00374",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Chọn số chia hết cho cả 3 và 5 (có 3)",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000654",
+  "dang_bai_id": "NDB00337",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: viết tập theo hai cách, 00336 cũng khả dĩ",
+  "cd": "NCD00147"
+ },
+ {
+  "ma_cau": "T1060000001322",
+  "dang_bai_id": "NDB01306",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tính hợp lí, ghép 128 với -28 ra số tròn trăm",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005014",
+  "dang_bai_id": "NDB01410",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Tích hai lũy thừa khác cơ số mũ x+k, tách cùng số mũ x",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T106000000637",
+  "dang_bai_id": "NDB04106",
+  "chac": "vua",
+  "ly_do": "Lời văn mỏng, thực chất 3 phép chia dư; còn hợp NDB00411, 04106 đề xuất.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T106000000376",
+  "dang_bai_id": "NDB00368",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB00368 vừa] Chọn số là bội của 6, kiểm bội cơ bản không điều kiện",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000328",
+  "dang_bai_id": "NDB00336",
+  "chac": "vua",
+  "ly_do": "Tập A cho bằng lời, suy ra phần tử; hỏi phần tử lớn nhất nên chưa rõ liệt kê hay 01224",
+  "cd": "NCD00147"
+ },
+ {
+  "ma_cau": "T106000000620",
+  "dang_bai_id": "NDB01318",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] x trong ngoặc là số trừ: 71-(24-3x)=23",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T106000000700",
+  "dang_bai_id": "NDB00364",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Ngoặc chứa 9.x+18, bóc từ ngoài vào trong",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000004933",
+  "dang_bai_id": "NDB03068",
+  "chac": "vua",
+  "ly_do": "Cho BCNN và tích; NDB03068 còn ⚠ tối đa vua.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T106000000168",
+  "dang_bai_id": "NDB00374",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt: đếm bội của 3 dùng dấu hiệu chia hết cho 3, hay 00368",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T1060000001523",
+  "dang_bai_id": "NDB01311",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Cho giá trị từng chữ x, y, z rồi thay số tính",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T106000000257",
+  "dang_bai_id": "NDB00361",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt: câu lý thuyết thứ tự ngoặc ( ) [ ] { }",
+  "cd": "NCD00148"
+ },
+ {
+  "ma_cau": "T1060000004927",
+  "dang_bai_id": "NDB03068",
+  "chac": "vua",
+  "ly_do": "Cho BCNN và tích; NDB03068 còn ⚠ tối đa vua.",
+  "cd": "NCD00150"
+ },
+ {
+  "ma_cau": "T106000000046",
+  "dang_bai_id": "NDB00376",
+  "chac": "vua",
+  "ly_do": "Chọn khẳng định sai; phương án sai là các số nguyên tố đều lẻ, phương án nhiễu trộn",
+  "cd": "NCD00149"
+ },
+ {
+  "ma_cau": "T106000000607",
+  "dang_bai_id": "NDB01307",
+  "chac": "vua",
+  "ly_do": "[K6 mẫu 17/18 < 97% ⇒ người duyệt] Hai tích có thừa số chung giống hệt -25",
+  "cd": "NCD00189"
+ },
+ {
+  "ma_cau": "T1060000005117",
+  "dang_bai_id": "NDB01224",
+  "chac": "vua",
+  "ly_do": "(c) C#14 chưa chốt: tìm chữ số * thoả bất đẳng thức",
+  "cd": "NCD00148"
+ }
+]

@@ -1,0 +1,12 @@
+[
+{"ma_cau":"T1060000001104","dang_bai_id":null,"chac":null,"ly_do":"THIẾU DẠNG: Lập tập hợp ghép phần tử từ hai tập (mục D)"},
+{"ma_cau":"T1060000001196","dang_bai_id":null,"chac":null,"ly_do":"THIẾU DẠNG: Đếm phần tử bằng sơ đồ Venn / bù trừ (mục D)"},
+{"ma_cau":"T1060000001210","dang_bai_id":null,"chac":null,"ly_do":"THIẾU DẠNG: Đếm phần tử bằng sơ đồ Venn / bù trừ (mục D)"},
+{"ma_cau":"T1060000002767","dang_bai_id":null,"chac":null,"ly_do":"THIẾU DẠNG: Đếm phần tử bằng sơ đồ Venn / bù trừ (mục D)"},
+{"ma_cau":"T1060000001003","dang_bai_id":"NDB00336","chac":"cao","ly_do":"Tập M đặt tên cho bằng tính chất, đếm số phần tử bằng cách liệt kê"},
+{"ma_cau":"T106000000346","dang_bai_id":"NDB00337","chac":"vua","ly_do":"Hai ý: a liệt kê (00336), b chỉ ra tính chất đặc trưng (00337); ý rải hai dạng"},
+{"ma_cau":"T106000000655","dang_bai_id":"NDB00337","chac":"vua","ly_do":"(c) C#1 chưa chốt: viết tập theo hai cách, 00336 cũng khả dĩ"},
+{"ma_cau":"T106000000471","dang_bai_id":null,"chac":null,"ly_do":"KHÔNG THUỘC CHỦ ĐỀ: NCD00149 (tập số nguyên tố, mục A sổ)"},
+{"ma_cau":"T106000000654","dang_bai_id":"NDB00337","chac":"vua","ly_do":"(c) C#1 chưa chốt: viết tập theo hai cách, 00336 cũng khả dĩ"},
+{"ma_cau":"T106000000328","dang_bai_id":"NDB00336","chac":"vua","ly_do":"Tập A cho bằng lời, suy ra phần tử; hỏi phần tử lớn nhất nên chưa rõ liệt kê hay 01224"}
+]

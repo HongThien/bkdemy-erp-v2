@@ -1,0 +1,10 @@
+[
+ {"ma_cau": "T1060000002264", "dang_bai_id": "NDB00411", "chac": "cao", "ly_do": "Lời văn xếp hàng 20, 25, 30 đều dư 13, hàng 45 dư 28: bội chung có thừa."},
+ {"ma_cau": "T1060000005402", "dang_bai_id": "NDB00411", "chac": "cao", "ly_do": "Lời văn xếp hàng 18, 24, 30 đều thừa 6, có khoảng: bội chung có thừa."},
+ {"ma_cau": "T1060000005403", "dang_bai_id": "NDB00411", "chac": "cao", "ly_do": "Lời văn chia nhóm 5, 8, 12 đều thiếu 1, có khoảng: bội chung có thiếu."},
+ {"ma_cau": "T1060000005404", "dang_bai_id": "NDB00411", "chac": "cao", "ly_do": "Lời văn chia nhóm đều dư 15, nhóm 41 vừa đủ: đúng Nhận 00411."},
+ {"ma_cau": "T1060000005405", "dang_bai_id": "NDB00411", "chac": "cao", "ly_do": "Lời văn chia nhóm 3, 4, 5 đều thiếu 1, nhóm 7 vừa đủ: bội chung có thiếu."},
+ {"ma_cau": "T1060000005406", "dang_bai_id": "NDB00411", "chac": "cao", "ly_do": "Lời văn xếp hàng 2–6 đều thiếu 1, hàng 7 vừa đủ: bội chung có thiếu."},
+ {"ma_cau": "T1060000005407", "dang_bai_id": "NDB00411", "chac": "cao", "ly_do": "Lời văn xếp hàng 8, 12, 18 đều thừa 4, hàng 20 vừa đủ: bội chung có thừa."},
+ {"ma_cau": "T1060000005581", "dang_bai_id": "NDB00412", "chac": "cao", "ly_do": "Lời văn cột mốc cách đều 20 m và 15 m, cột gần nhất trùng: BCNN thực tế."}
+]

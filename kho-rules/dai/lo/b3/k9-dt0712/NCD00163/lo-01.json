@@ -1,0 +1,24 @@
+[
+ {
+  "ma_cau": "T1090000002684",
+  "loai": "tra_loi_ngan",
+  "de": "Một hộp có $10$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số nguyên dương không vượt quá $10$, hai thẻ khác nhau thì ghi hai số khác nhau.\nXét phép thử \"Lấy một chiếc thẻ từ trong hộp\" và biến cố $A$: \"Số trên thẻ được lấy ra là số chính phương\". Tính xác suất của biến cố $A$.",
+  "dap_an": "0,3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các thẻ cùng loại nên mọi kết quả đồng khả năng, xác suất của biến cố bằng số kết quả thuận lợi chia cho số kết quả có thể xảy ra.\n\n**Bước 1.** Nêu không gian mẫu gồm các số ghi trên thẻ và nói rõ các kết quả đồng khả năng vì các thẻ cùng loại.\n\n**Bước 2.** Liệt kê các số chính phương trong các số từ $1$ đến $10$ để được các kết quả thuận lợi cho biến cố $A$.\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên số kết quả có thể, rút gọn rồi viết kết quả dưới dạng số thập phân.\n\n**Chú ý:** số $1=1^2$ cũng là số chính phương nên không được bỏ sót khi liệt kê.\n\n**Phần 2. Trình bày**\n\nKhông gian mẫu: $\\Omega=\\{1;2;3;\\ldots;10\\}$, có $n(\\Omega)=10$ kết quả.\n\nCác thẻ cùng loại nên $10$ kết quả này đồng khả năng.\n\nCác số chính phương trong $\\Omega$ là $1=1^2$; $4=2^2$; $9=3^2$.\n\nCác kết quả thuận lợi cho biến cố $A$ là $1$; $4$; $9$, có $3$ kết quả.\n\n$P(A)=\\dfrac{3}{10}=0{,}3$\n\nVậy xác suất của biến cố $A$ là $0{,}3$.",
+  "de_thi": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Hà Đông (phường Hà Đông, Hà Nội) (lần 2)"
+ },
+ {
+  "ma_cau": "T109000000314",
+  "loai": "tu_luan",
+  "de": "Một bình đựng $12$ quả cầu được đánh số từ $1$ đến $12$ có kích thước và khối lượng như nhau. Chọn ngẫu nhiên một quả cầu. Tính xác suất của biến cố $A$: \"Chọn được quả cầu có đánh số là số tự nhiên có hai chữ số\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các quả cầu giống hệt nhau nên mọi kết quả đồng khả năng, xác suất bằng số kết quả thuận lợi chia cho số kết quả có thể xảy ra.\n\n**Bước 1.** Liệt kê không gian mẫu: các số ghi trên quả cầu có thể được chọn và đếm số kết quả.\n\n**Bước 2.** Trong các số đó, chọn ra những số có hai chữ số để được các kết quả thuận lợi cho biến cố $A$ và đếm chúng.\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên số kết quả có thể rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nCác quả cầu có kích thước và khối lượng như nhau nên $12$ kết quả có thể xảy ra là đồng khả năng.\n\nKhông gian mẫu: $\\Omega=\\{1;2;3;4;5;6;7;8;9;10;11;12\\}$, có $12$ kết quả.\n\nCác kết quả thuận lợi cho biến cố $A$ là: $10$; $11$; $12$, có $3$ kết quả.\n\nDo đó $P(A)=\\dfrac{3}{12}=\\dfrac{1}{4}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2025-2026 — THCS Phú Diễn (phường Phú Diễn, Hà Nội)"
+ },
+ {
+  "ma_cau": "T109000000597",
+  "loai": "tu_luan",
+  "de": "Bạn An lấy ngẫu nhiên đồng thời hai chiếc bút từ trong một hộp đựng ba chiếc bút màu xanh và một chiếc bút màu đỏ cùng loại (các chiếc bút giống nhau về hình dáng và kích thước). Tính xác suất của biến cố $A$ \"Bạn An lấy được hai chiếc bút khác màu\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các chiếc bút giống nhau về hình dáng nên mỗi cách lấy hai chiếc đều đồng khả năng; phải đặt tên từng chiếc bút để liệt kê đủ các cách lấy, không đếm sót.\n\n**Bước 1.** Đặt tên ba bút xanh và một bút đỏ, rồi liệt kê mọi cách lấy ra hai chiếc bút (không phân biệt thứ tự vì lấy đồng thời) để được không gian mẫu.\n\n**Bước 2.** Chọn trong các kết quả đó những kết quả thuận lợi cho biến cố $A$, tức là hai bút khác màu: một xanh, một đỏ.\n\n**Bước 3.** Lập tỉ số giữa số kết quả thuận lợi và số kết quả của không gian mẫu để ra xác suất.\n\n**Chú ý:** lấy đồng thời nên cặp $x_1x_2$ và $x_2x_1$ là cùng một kết quả, không đếm hai lần.\n\n**Phần 2. Trình bày**\n\nKí hiệu ba chiếc bút xanh là $x_1$, $x_2$, $x_3$ và chiếc bút đỏ là $d$.\n\nKhông gian mẫu là $\\Omega=\\{x_1x_2;\\ x_1x_3;\\ x_2x_3;\\ x_1d;\\ x_2d;\\ x_3d\\}$, có $n(\\Omega)=6$ kết quả đồng khả năng.\n\nCác kết quả thuận lợi cho biến cố $A$ là $x_1d$; $x_2d$; $x_3d$, có 3 kết quả.\n\nXác suất của biến cố $A$ là $P(A)=\\dfrac{3}{6}=\\dfrac{1}{2}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Dịch Vọng"
+ }
+]

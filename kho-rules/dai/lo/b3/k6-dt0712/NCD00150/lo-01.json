@@ -1,0 +1,378 @@
+[
+ {
+  "ma_cau": "T1060000001166",
+  "loai": "tu_luan",
+  "de": "Để chuẩn bị cho Hội khỏe Phù Đổng của trường, cô Tổng phụ trách mua một số chai nước khoáng cho các vận động viên. Biết số chai nước cô mua nhiều hơn $50$ chai và ít hơn $100$ chai.\na) Nếu xếp số chai nước đó vào các thùng, mỗi thùng $12$ chai thì vừa đủ, không thừa chai nào. Hỏi cô có thể đã mua bao nhiêu chai nước?\nb) Biết thêm rằng nếu chia đều số chai nước đó cho các đội, mỗi đội $9$ chai thì cũng vừa hết. Hỏi cô đã mua bao nhiêu chai nước?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"xếp vào thùng vừa đủ\" nghĩa là số chai là **bội** của $12$; thêm điều kiện chia hết cho $9$ thì số chai là **bội chung** của $12$ và $9$.\n\n**Bước 1.** Ý a: gọi số chai là $x$, vì xếp mỗi thùng $12$ chai không thừa nên $x$ là bội của $12$.\n\n**Bước 2.** Liệt kê các bội của $12$ bằng cách nhân $12$ với $0;1;2;3;\\dots$ rồi chỉ giữ những số nằm giữa $50$ và $100$.\n\n**Bước 3.** Ý b: số chai còn chia hết cho $9$ nên là bội chung của $12$ và $9$; phân tích hai số ra thừa số nguyên tố để tìm BCNN.\n\n**Bước 4.** Các bội chung là các bội của BCNN; liệt kê rồi lọc theo điều kiện nhiều hơn $50$ và ít hơn $100$.\n\n**Chú ý:** ý b dùng lại điều kiện của ý a và thêm một điều kiện nên đáp số của b phải nằm trong các số tìm được ở a.\n\n**Phần 2. Trình bày**\n\na) Gọi số chai nước cô mua là $x$ (chai), $x\\in\\mathbb{N}$, $50<x<100$.\n\nVì xếp mỗi thùng $12$ chai thì vừa đủ nên $x\\vdots 12$ hay $x\\in\\text{B}(12)$.\n\n$\\text{B}(12)=\\{0;12;24;36;48;60;72;84;96;108;\\dots\\}$\n\nVì $50<x<100$ nên $x\\in\\{60;72;84;96\\}$.\n\nVậy cô có thể đã mua $60$, $72$, $84$ hoặc $96$ chai nước.\n\nb) Vì chia đều cho các đội, mỗi đội $9$ chai thì vừa hết nên $x\\vdots 9$.\n\nDo đó $x\\in\\text{BC}(12,9)$.\n\n$12=2^2.3$; $9=3^2$\n\n$\\text{BCNN}(12,9)=2^2.3^2=36$\n\n$\\text{BC}(12,9)=\\text{B}(36)=\\{0;36;72;108;\\dots\\}$\n\nVì $50<x<100$ nên $x=72$.\n\nVậy cô đã mua $72$ chai nước.",
+  "de_thi": "Đề cương ôn tập nâng cao Toán 6 — Trường THCS Nam Từ Liêm (Phiếu bổ sung nâng cao + Ôn tập giữa kì I) năm 2026–2027"
+ },
+ {
+  "ma_cau": "T1060000001654",
+  "loai": "tu_luan",
+  "de": "a) Sắp xếp các số nguyên sau theo thứ tự tăng dần: $34$; $0$; $-23$; $-8$; $16$.\nb) Tìm $\\text{ƯCLN}(15,40)$.\nc) Viết tập hợp $B$ các số tự nhiên là bội chung của $15$ và $20$ nhỏ hơn $150$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a so sánh số nguyên (âm nhỏ hơn 0, nhỏ hơn dương), ý b lấy thừa số chung mũ nhỏ nhất, ý c đưa về bội của BCNN.\n\n**Bước 1.** Ý a: tách các số âm và các số dương, số âm nào có số đối lớn hơn thì nhỏ hơn.\n\n**Bước 2.** Ý b: phân tích 15 và 40 ra thừa số nguyên tố rồi lấy các thừa số chung với số mũ nhỏ nhất.\n\n**Bước 3.** Ý c: tìm $\\text{BCNN}(15,20)$ bằng cách lấy cả thừa số chung và riêng với số mũ lớn nhất.\n\n**Bước 4.** Bội chung của 15 và 20 chính là các bội của BCNN vừa tìm, liệt kê rồi chọn các số nhỏ hơn 150.\n\n**Chú ý:** số 0 là bội của mọi số tự nhiên khác 0, nên $0$ thuộc tập $B$.\n\n**Phần 2. Trình bày**\n\na) Ta có $-23<-8<0<16<34$.\n\nCác số xếp theo thứ tự tăng dần: $-23$; $-8$; $0$; $16$; $34$.\n\nb) $15=3.5$; $40=2^3.5$\n\n$\\text{ƯCLN}(15,40)=5$\n\nc) $15=3.5$; $20=2^2.5$\n\n$\\text{BCNN}(15,20)=2^2.3.5=60$\n\n$\\text{BC}(15,20)=\\text{B}(60)=\\{0;60;120;180;\\dots\\}$\n\nVì các số trong $B$ nhỏ hơn $150$ nên $B=\\{0;60;120\\}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Lý Sơn, phường Việt Hưng, Hà Nội (mã đề T602)"
+ },
+ {
+  "ma_cau": "T1060000001955",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $n$ nhỏ nhất biết khi chia cho $11;17;29$ thì có số dư lần lượt là $6;12;24$.",
+  "dap_an": "5418",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi số chia hơn số dư đúng 5 đơn vị, nên cộng thêm 5 vào $n$ thì cả ba phép chia đều hết.\n\n**Bước 1.** Nhận ra các hiệu $11-6$, $17-12$, $29-24$ đều bằng 5.\n\n**Bước 2.** Suy ra $n+5$ chia hết cho cả 11, 17 và 29, tức là bội chung của ba số này.\n\n**Bước 3.** Vì $n$ nhỏ nhất nên $n+5$ là BCNN (ba số đều là số nguyên tố nên BCNN là tích), rồi trừ 5 để tìm $n$.\n\n**Phần 2. Trình bày**\n\nVì $n$ chia cho 11 dư 6 nên $n=11a+6$, suy ra $n+5=11a+11=11.(a+1)$ chia hết cho 11.\n\nTương tự $n+5=17b+17=17.(b+1)$ chia hết cho 17 và $n+5=29c+29=29.(c+1)$ chia hết cho 29.\n\nSuy ra $n+5\\in\\text{BC}(11,17,29)$.\n\nVì $n$ nhỏ nhất nên $n+5$ là số nhỏ nhất khác 0 trong $\\text{BC}(11,17,29)$, tức $n+5=\\text{BCNN}(11,17,29)$.\n\nBa số 11, 17, 29 đều là số nguyên tố nên $\\text{BCNN}(11,17,29)=11.17.29=5423$.\n\nSuy ra $n=5423-5=5418$.\n\nVậy số cần tìm là $5418$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thọ Lộc, xã Phúc Thọ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000001967",
+  "loai": "tu_luan",
+  "de": "Tìm 2 số tự nhiên $a,b$ biết rằng:\na) $\\text{ƯCLN}(a,b)=8$ và $a+b=32$.\nb) $\\text{ƯCLN}(a,b)=8$ và $ab=192$.\nc) $\\text{ƯCLN}(a,b)=15$ và $\\text{BCNN}(a,b)=300$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a), b): ƯCLN bằng 8 thì đặt $a=8m$, $b=8n$ với $m$, $n$ nguyên tố cùng nhau; ý c): $a$, $b$ đều là ước của 300 và bội của 15, rồi lọc theo thừa số nguyên tố.\n\n**Bước 1.** Ý a), b): đặt $a=8m$, $b=8n$ với $\\text{ƯCLN}(m;n)=1$, thay vào điều kiện về tổng (ý a) hoặc về tích (ý b) để tìm $m+n$ hoặc $m.n$.\n\n**Bước 2.** Liệt kê các cặp $(m;n)$ thoả mãn rồi loại cặp không nguyên tố cùng nhau, tính lại $a$, $b$.\n\n**Bước 3.** Ý c): vì $\\text{BCNN}(a,b)=300$ nên $a$, $b$ là ước của 300, và vì ƯCLN là 15 nên $a$, $b$ là bội của 15; liệt kê các số như vậy.\n\n**Bước 4.** Phân tích các số đó ra thừa số nguyên tố, chọn các cặp có ƯCLN đúng bằng 15 (phần chung chỉ là $3.5$) và BCNN đúng bằng 300 (một số chứa $2^2$, một số chứa $5^2$).\n\n**Chú ý:** các cặp $(a;b)$ có thứ tự, hoán đổi hai số cho một cặp khác.\n\n**Phần 2. Trình bày**\n\na) Vì $\\text{ƯCLN}(a,b)=8$ nên $a=8m$, $b=8n$ với $m,n\\in\\mathbb{N}^*$ và $\\text{ƯCLN}(m;n)=1$.\n\nTừ $a+b=32$ ta có $8.(m+n)=32$ nên $m+n=4$.\n\nCác cặp $(m;n)$ có tổng 4: $(1;3)$; $(2;2)$; $(3;1)$. Cặp $(2;2)$ có $\\text{ƯCLN}=2$ nên loại.\n\nSuy ra $(a;b)\\in\\{(8;24);(24;8)\\}$.\n\nb) Vì $\\text{ƯCLN}(a,b)=8$ nên $a=8m$, $b=8n$ với $m,n\\in\\mathbb{N}^*$ và $\\text{ƯCLN}(m;n)=1$.\n\nTừ $ab=192$ ta có $8m.8n=192$ hay $64.m.n=192$ nên $m.n=3$.\n\nCác cặp $(m;n)$ có tích 3: $(1;3)$; $(3;1)$, cả hai đều có $\\text{ƯCLN}=1$.\n\nSuy ra $(a;b)\\in\\{(8;24);(24;8)\\}$.\n\nc) Vì $\\text{BCNN}(a,b)=300$ nên $a$ và $b$ là ước của 300; vì $\\text{ƯCLN}(a,b)=15$ nên $a$ và $b$ là bội của 15.\n\nCác ước của 300 là bội của 15: $15=3.5$; $30=2.3.5$; $60=2^2.3.5$; $75=3.5^2$; $150=2.3.5^2$; $300=2^2.3.5^2$.\n\nĐể $\\text{ƯCLN}(a,b)=15=3.5$: hai số không cùng chứa thừa số 2 và không cùng chứa $5^2$.\n\nĐể $\\text{BCNN}(a,b)=300=2^2.3.5^2$: một số chứa $2^2$ và một số chứa $5^2$.\n\nTrong các số trên, số chứa $2^2$ là $60$ hoặc $300$.\n\nNếu một số là $300$ thì số kia không chứa thừa số 2 và không chứa $5^2$, nên số kia là $15$.\n\nNếu một số là $60$ thì số kia phải chứa $5^2$ và không chứa thừa số 2, nên số kia là $75$.\n\nThử lại: $\\text{ƯCLN}(15;300)=15$, $\\text{BCNN}(15;300)=300$; $\\text{ƯCLN}(60;75)=3.5=15$, $\\text{BCNN}(60;75)=2^2.3.5^2=300$.\n\nVậy $(a;b)\\in\\{(15;300);(300;15);(60;75);(75;60)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thọ Lộc, xã Phúc Thọ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002005",
+  "loai": "trac_nghiem",
+  "de": "Chọn khẳng định đúng trong các câu sau:",
+  "lua_chon": [
+   "$\\text{BCNN}$ của $a$ và $b$ là số nhỏ nhất trong tập hợp bội chung của $a$ và $b$.",
+   "$\\text{BCNN}(a,b,1)=\\text{BCNN}(a,b)$",
+   "Nếu $m\\vdots n$ thì $\\text{BCNN}(m,n)=n$",
+   "Nếu $\\text{ƯCLN}(x,y)=1$ thì $\\text{BCNN}(x,y)=1$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kiểm từng phương án với định nghĩa $\\text{BCNN}$ là bội chung nhỏ nhất **khác 0**.\n\n**Bước 1.** Phương án A: nhớ rằng bội chung của hai số luôn có số 0, nên \"nhỏ nhất\" phải hiểu là nhỏ nhất khác 0; câu A không nói vậy.\n\n**Bước 2.** Phương án B: thêm số 1 vào nhóm số thì bội chung của nhóm không đổi, vì mọi số đều là bội của 1.\n\n**Bước 3.** Phương án C và D: thử bằng ví dụ cụ thể ($m=6$, $n=3$ và $x=2$, $y=3$) rồi so với phương án.\n\n**Chú ý:** nếu $m\\vdots n$ thì $\\text{BCNN}(m,n)=m$ (số lớn), còn hai số nguyên tố cùng nhau thì $\\text{BCNN}$ bằng tích của chúng.\n\n**Phần 2. Trình bày**\n\nPhương án A sai: số $0$ là bội chung của $a$ và $b$, còn $\\text{BCNN}(a,b)$ là số nhỏ nhất **khác 0** trong tập hợp bội chung.\n\nPhương án C sai: $6\\vdots 3$ nhưng $\\text{BCNN}(6,3)=6\\ne 3$.\n\nPhương án D sai: $\\text{ƯCLN}(2,3)=1$ nhưng $\\text{BCNN}(2,3)=6\\ne 1$.\n\nPhương án B đúng vì mọi số tự nhiên đều là bội của 1, nên thêm số 1 không làm thay đổi bội chung nhỏ nhất.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002050",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $n$ nhỏ nhất biết $n$ chia cho $3;5;6$ lần lượt có số dư là $1;3;4$.",
+  "dap_an": "28",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi số dư đều kém số chia đúng $2$ đơn vị, nên cộng $n$ thêm $2$ thì chia hết cho cả ba số.\n\n**Bước 1.** Nhận ra mỗi số chia trừ số dư đều cho cùng một hiệu, ví dụ $3-1=5-3=6-4$.\n\n**Bước 2.** Suy ra $n+2$ chia hết cho $3$, $5$ và $6$, tức là $n+2$ là bội chung của ba số.\n\n**Bước 3.** Tìm $\\text{BCNN}$ rồi chọn $n$ nhỏ nhất là số tự nhiên.\n\n**Bước 4.** Thử lại $n$ vừa tìm bằng phép chia có dư.\n\n**Phần 2. Trình bày**\n\nVì $n$ chia cho $3$ dư $1$ nên $n+2$ chia hết cho $3$; tương tự $n+2$ chia hết cho $5$ và $6$.\n\nDo đó $n+2\\in\\text{BC}(3,5,6)$.\n\n$\\text{BCNN}(3,5,6)=2.3.5=30$ nên $n+2\\in\\{0;30;60;\\dots\\}$.\n\nVì $n$ là số tự nhiên nhỏ nhất nên $n+2=30$, suy ra $n=28$.\n\nThử lại: $28=3.9+1=5.5+3=6.4+4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002136",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên nhỏ nhất chia 11; 17; 29 thì có dư lần lượt là 6; 12; 24.",
+  "dap_an": "5418",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi số chia thiếu đúng 5 đơn vị để chia hết, nên cộng số cần tìm thêm 5 thì chia hết cho cả ba số.\n\n**Bước 1.** Nhận ra hiệu giữa số chia và số dư ở cả ba trường hợp đều bằng nhau.\n\n**Bước 2.** Cộng số cần tìm với hiệu đó để được một số chia hết cho 11, 17 và 29.\n\n**Bước 3.** Số đó nhỏ nhất là BCNN của ba số, từ đó suy ra số cần tìm.\n\n**Phần 2. Trình bày**\n\nGọi số cần tìm là $n$ ($n\\in\\mathbb{N}$).\n\nVì $n$ chia 11 dư 6 nên $n+5$ chia hết cho 11 (vì $6+5=11$). Tương tự $n$ chia 17 dư 12 nên $(n+5)\\vdots 17$; $n$ chia 29 dư 24 nên $(n+5)\\vdots 29$.\n\nSuy ra $n+5\\in\\text{BC}(11;17;29)$. Vì $n$ nhỏ nhất nên $n+5=\\text{BCNN}(11;17;29)$.\n\n11, 17, 29 đều là số nguyên tố nên $\\text{BCNN}(11;17;29)=11.17.29=5423$.\n\nDo đó $n=5423-5=5418$.\n\nThử lại: $5418=11.492+6=17.318+12=29.186+24$.\n\nVậy số cần tìm là 5418.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thành Công, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002200",
+  "loai": "trac_nghiem",
+  "de": "Nếu $a\\vdots m$ và $b\\vdots m$ và $m\\in\\mathbb{N}^*$ thì:",
+  "lua_chon": [
+   "$m$ là bội chung của $a$ và $b$.",
+   "$m$ là ước chung của $a$ và $b$.",
+   "$m=\\text{ƯCLN}(a,b)$.",
+   "$m=\\text{BCNN}(a,b)$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"$a$ chia hết cho $m$\" nghĩa là $m$ là ước của $a$.\n\n**Bước 1.** Đọc $a\\vdots m$ theo nghĩa ước và bội: $m$ là gì của $a$.\n\n**Bước 2.** Đọc tương tự $b\\vdots m$ rồi ghép lại: $m$ là gì chung của hai số.\n\n**Bước 3.** Đối chiếu với định nghĩa ước chung và loại các phương án nói \"lớn nhất\" hoặc \"nhỏ nhất\".\n\n**Phần 2. Trình bày**\n\nVì $a\\vdots m$ nên $m$ là ước của $a$. Vì $b\\vdots m$ nên $m$ là ước của $b$.\n\nVậy $m$ là ước chung của $a$ và $b$. (Chưa đủ điều kiện để nói $m$ là ước chung lớn nhất.)\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002201",
+  "loai": "trac_nghiem",
+  "de": "$m$ là số tự nhiên nhỏ nhất khác 0 mà $m$ đều chia hết cho cả $a$ và $b$ thì:",
+  "lua_chon": [
+   "$m\\in\\text{BC}(a,b)$.",
+   "$m\\in\\text{ƯC}(a,b)$.",
+   "$m=\\text{ƯCLN}(a,b)$.",
+   "$m=\\text{BCNN}(a,b)$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số đều chia hết cho cả $a$ và $b$ là bội chung, mà nhỏ nhất khác 0 thì là bội chung nhỏ nhất.\n\n**Bước 1.** Hiểu \"$m$ chia hết cho $a$ và $b$\" là $m$ thuộc tập các bội chung của $a$ và $b$.\n\n**Bước 2.** Chú ý thêm điều kiện \"nhỏ nhất khác 0\" để thu hẹp từ tập bội chung xuống một số cụ thể.\n\n**Bước 3.** Gọi tên số đó theo định nghĩa rồi chọn phương án trùng khớp.\n\n**Phần 2. Trình bày**\n\nSố tự nhiên nhỏ nhất khác 0 chia hết cho cả $a$ và $b$ là bội chung nhỏ nhất của $a$ và $b$.\n\nVậy $m=\\text{BCNN}(a,b)$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002205",
+  "loai": "trac_nghiem",
+  "de": "Trong hai số sau, hai số nào là hai số nguyên tố cùng nhau?",
+  "lua_chon": [
+   "$2$ và $6$.",
+   "$3$ và $10$.",
+   "$6$ và $9$.",
+   "$15$ và $33$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai số nguyên tố cùng nhau khi ƯCLN của chúng bằng 1.\n\n**Bước 1.** Nhớ định nghĩa: hai số nguyên tố cùng nhau là hai số có ƯCLN bằng 1.\n\n**Bước 2.** Tìm ước chung của từng cặp số trong bốn phương án.\n\n**Bước 3.** Chọn cặp không có ước chung nào lớn hơn 1.\n\n**Phần 2. Trình bày**\n\n$\\text{ƯCLN}(2,6)=2$; $\\text{ƯCLN}(6,9)=3$; $\\text{ƯCLN}(15,33)=3$.\n\n$3$ và $10$ chỉ có ước chung là $1$ nên $\\text{ƯCLN}(3,10)=1$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002211",
+  "loai": "trac_nghiem",
+  "de": "Trong các khẳng định sau, khẳng định nào đúng?",
+  "lua_chon": [
+   "$\\text{BCNN}$ của $a$ và $b$ là số lớn nhất trong tập hợp bội chung của $a$ và $b$.",
+   "$\\text{BCNN}(a,b,1)=\\text{BCNN}(a,b)$.",
+   "Nếu $m\\vdots n$ thì $\\text{BCNN}(m,n)=n$.",
+   "Nếu $\\text{ƯCLN}(x,y)=1$ thì $\\text{BCNN}(x,y)=1$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kiểm từng khẳng định bằng định nghĩa BCNN và bằng ví dụ số cụ thể.\n\n**Bước 1.** Nhớ định nghĩa: BCNN là bội chung nhỏ nhất **khác 0** của các số; tập bội chung có vô số phần tử.\n\n**Bước 2.** Xem việc thêm số 1 vào một nhóm số có làm đổi tập bội chung không.\n\n**Bước 3.** Thử các khẳng định C và D bằng ví dụ số nhỏ để tìm phản ví dụ.\n\n**Phần 2. Trình bày**\n\nA: tập bội chung của $a$ và $b$ có vô số phần tử nên không có số lớn nhất; BCNN là bội chung nhỏ nhất khác 0. Sai.\n\nB: mọi số đều chia hết cho 1 nên bội chung của $a,b,1$ cũng là bội chung của $a,b$. Do đó $\\text{BCNN}(a,b,1)=\\text{BCNN}(a,b)$. Đúng.\n\nC: $m=6$, $n=3$ có $6\\vdots 3$ nhưng $\\text{BCNN}(6,3)=6\\neq 3$. Sai.\n\nD: $x=2$, $y=3$ có $\\text{ƯCLN}(2,3)=1$ nhưng $\\text{BCNN}(2,3)=6\\neq 1$. Sai.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002264",
+  "loai": "tra_loi_ngan",
+  "de": "Học sinh khối $6$ của trường Nguyễn Trãi xếp hàng $20$, $25$, $30$ đều dư $13$ học sinh nhưng xếp hàng $45$ thì còn thừa $28$ học sinh. Tính số học sinh khối $6$ của trường Nguyễn Trãi. Biết rằng số học sinh chưa đến $1000$ học sinh.",
+  "dap_an": "613",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh bớt 13 thì chia hết cho 20, 25 và 30, còn xếp hàng 45 phải dư đúng 28.\n\n**Bước 1.** Gọi số học sinh là $n$ và nhận ra $n-13$ là bội chung của $20$, $25$, $30$.\n\n**Bước 2.** Tìm BCNN, liệt kê các giá trị của $n$ nhỏ hơn 1000.\n\n**Bước 3.** Thử chia từng giá trị cho $45$ để chọn số dư bằng $28$.\n\n**Phần 2. Trình bày**\n\nGọi số học sinh khối $6$ là $n$ (học sinh) ($n<1000$).\n\nVì xếp hàng $20,25,30$ đều dư $13$ nên $(n-13)\\in\\text{BC}(20,25,30)$.\n\n$20=2^2.5$; $25=5^2$; $30=2.3.5$\n\n$\\text{BCNN}(20,25,30)=2^2.3.5^2=300$\n\n$\\text{BC}(20,25,30)=\\text{B}(300)=\\{0;300;600;900;\\dots\\}$\n\nSuy ra $n\\in\\{13;313;613;913\\}$.\n\nThử chia cho $45$: $13:45$ dư $13$; $313:45$ dư $43$; $613:45=13$ dư $28$; $913:45$ dư $13$.\n\nChỉ có $613$ chia $45$ dư $28$ nên $n=613$.\n\nVậy trường có $613$ học sinh khối $6$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002265",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $n$ có $3$ chữ số, biết rằng số đó chia $20$; $25$; $30$ đều dư $15$ nhưng chia $41$ thì không dư.",
+  "dap_an": "615",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số $n-15$ chia hết cho 20, 25, 30 nên là bội chung; rồi lọc điều kiện chia hết cho 41.\n\n**Bước 1.** Nhận ra $n-15$ là bội chung của $20$, $25$, $30$, tìm BCNN.\n\n**Bước 2.** Liệt kê các giá trị của $n$ có ba chữ số.\n\n**Bước 3.** Thử chia cho $41$ để chọn số chia hết.\n\n**Phần 2. Trình bày**\n\nVì $n$ chia $20$; $25$; $30$ đều dư $15$ nên $(n-15)\\in\\text{BC}(20,25,30)=\\text{B}(300)=\\{0;300;600;900;\\dots\\}$.\n\nVì $n$ có ba chữ số nên $n\\in\\{315;615;915\\}$.\n\nThử chia cho $41$: $315=41.7+28$; $615=41.15$; $915=41.22+13$.\n\nChỉ có $615$ chia hết cho $41$ nên $n=615$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002266",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên $n$ nhỏ nhất biết khi chia cho $11$; $17$, $29$ thì có số dư lần lượt là $6$; $12$; $24$",
+  "dap_an": "5418",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi số chia hơn số dư đúng 5 đơn vị, nên thêm 5 vào $n$ thì chia hết cho cả ba số.\n\n**Bước 1.** So sánh số chia với số dư ở từng trường hợp để thấy cùng một hiệu.\n\n**Bước 2.** Suy ra $n+5$ chia hết cho $11$, $17$, $29$, nên là bội chung.\n\n**Bước 3.** Chọn bội chung nhỏ nhất khác $0$ rồi tìm $n$.\n\n**Phần 2. Trình bày**\n\n$11-6=5$; $17-12=5$; $29-24=5$ nên $(n+5)\\vdots 11$, $(n+5)\\vdots 17$, $(n+5)\\vdots 29$.\n\n$\\Rightarrow n+5\\in\\text{BC}(11,17,29)$\n\nVì $11,17,29$ là các số nguyên tố khác nhau nên $\\text{BCNN}(11,17,29)=11.17.29=5423$.\n\n$n$ nhỏ nhất nên $n+5=5423$, suy ra $n=5418$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trãi, Hà Đông, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002473",
+  "loai": "trac_nghiem",
+  "de": "Nếu $a\\vdots m$ và $b\\vdots m$ và $m\\in\\mathbb{N}^*$ thì:",
+  "lua_chon": [
+   "$m$ là bội chung của $a$ và $b$.",
+   "$m$ là ước chung của $a$ và $b$.",
+   "$m=\\text{ƯCLN}(a;b)$.",
+   "$m=\\text{BCNN}(a;b)$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $a\\vdots m$ nghĩa là $m$ là ước của $a$.\n\n**Bước 1.** Đọc nghĩa của kí hiệu chia hết: $a\\vdots m$ thì $m$ là ước của $a$.\n\n**Bước 2.** Áp dụng cho cả $a$ và $b$ để biết $m$ là gì đối với hai số.\n\n**Bước 3.** Loại các phương án nói $m$ là ước chung lớn nhất hay bội chung nhỏ nhất vì đề không cho điều kiện lớn nhất, nhỏ nhất.\n\n**Phần 2. Trình bày**\n\nVì $a\\vdots m$ nên $m\\in\\text{Ư}(a)$.\n\nVì $b\\vdots m$ nên $m\\in\\text{Ư}(b)$.\n\nDo đó $m\\in\\text{ƯC}(a;b)$, tức $m$ là ước chung của $a$ và $b$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002478",
+  "loai": "trac_nghiem",
+  "de": "Trong hai số sau, hai số nào là hai số nguyên tố cùng nhau?",
+  "lua_chon": [
+   "2 và 6",
+   "3 và 10",
+   "6 và 9",
+   "15 và 33"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai số nguyên tố cùng nhau là hai số có ƯCLN bằng 1.\n\n**Bước 1.** Với mỗi cặp số, tìm một ước chung lớn hơn 1 nếu có.\n\n**Bước 2.** Cặp nào có ước chung lớn hơn 1 thì không nguyên tố cùng nhau.\n\n**Bước 3.** Cặp còn lại chỉ có ước chung là 1 thì là cặp cần tìm.\n\n**Phần 2. Trình bày**\n\n$\\text{ƯCLN}(2;6)=2$, $\\text{ƯCLN}(6;9)=3$, $\\text{ƯCLN}(15;33)=3$ đều khác 1.\n\n$3$ và $10$ có $\\text{ƯCLN}(3;10)=1$.\n\nVậy 3 và 10 là hai số nguyên tố cùng nhau.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002687",
+  "loai": "trac_nghiem",
+  "de": "Trong hai số sau, hai số nào là hai số nguyên tố cùng nhau?",
+  "lua_chon": [
+   "$7$ và $8$",
+   "$4$ và $10$",
+   "$12$ và $15$",
+   "$13$ và $26$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai số nguyên tố cùng nhau là hai số có ƯCLN bằng $1$, tức không có ước chung nào lớn hơn $1$.\n\n**Bước 1.** Xét từng cặp số trong bốn phương án.\n\n**Bước 2.** Với mỗi cặp, tìm một ước chung lớn hơn $1$ (nếu có), chẳng hạn $2$, $3$ hoặc chính số nhỏ hơn.\n\n**Bước 3.** Chọn cặp mà không tìm được ước chung nào lớn hơn $1$.\n\n**Chú ý:** hai số nguyên tố cùng nhau không nhất thiết phải là số nguyên tố, ví dụ cặp số liên tiếp.\n\n**Phần 2. Trình bày**\n\n$4$ và $10$ cùng chia hết cho $2$ nên $\\text{ƯCLN}(4,10)\\ne 1$.\n\n$12$ và $15$ cùng chia hết cho $3$ nên $\\text{ƯCLN}(12,15)\\ne 1$.\n\n$26\\vdots 13$ nên $\\text{ƯCLN}(13,26)=13\\ne 1$.\n\n$7$ là số nguyên tố và $8$ không chia hết cho $7$ nên $\\text{ƯCLN}(7,8)=1$.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002756",
+  "loai": "tu_luan",
+  "de": "Tìm $a,b\\in\\mathbb{N}$ biết: $\\text{BCNN}(a,b)+\\text{ƯCLN}(a,b)=15$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** BCNN là bội của $a$, mà $a$ chia hết cho ƯCLN, nên BCNN cũng chia hết cho ƯCLN; do đó ƯCLN là ước của tổng $15$.\n\n**Bước 1.** Gọi $d=\\text{ƯCLN}(a,b)$ và lập luận $\\text{BCNN}(a,b)\\vdots d$, từ đó $15\\vdots d$.\n\n**Bước 2.** Với mỗi ước $d$ của $15$, tính $\\text{BCNN}(a,b)=15-d$.\n\n**Bước 3.** Khi đó $a$, $b$ vừa là bội của $d$ vừa là ước của BCNN: liệt kê rồi phân tích ra thừa số nguyên tố để kiểm tra đúng ƯCLN và BCNN.\n\n**Chú ý:** xét $a$, $b$ khác $0$ (BCNN chỉ xét cho các số khác $0$).\n\n**Phần 2. Trình bày**\n\nXét $a,b\\in\\mathbb{N}^*$. Gọi $d=\\text{ƯCLN}(a,b)$ và $m=\\text{BCNN}(a,b)$, ta có $m+d=15$.\n\nVì $m$ là bội của $a$ và $a\\vdots d$ nên $m\\vdots d$. Suy ra $(m+d)\\vdots d$ hay $15\\vdots d$, tức $d\\in\\text{Ư}(15)=\\{1;3;5;15\\}$.\n\nVới $d=15$ thì $m=0$ (loại vì $m\\ge 1$).\n\nVới $d=1$ thì $m=14=2.7$; $a,b\\in\\text{Ư}(14)=\\{1;2;7;14\\}$. Các cặp có $\\text{ƯCLN}=1$ và $\\text{BCNN}=2.7=14$ là $\\{1;14\\}$ và $\\{2;7\\}$ (các cặp khác: $\\{1;2\\}$, $\\{1;7\\}$ có BCNN nhỏ hơn $14$; $\\{2;14\\}$, $\\{7;14\\}$ có ƯCLN khác $1$).\n\nVới $d=3$ thì $m=12=2^2.3$; $a,b$ là ước của $12$ chia hết cho $3$: $3;6;12$. Cặp có $\\text{ƯCLN}=3$ và $\\text{BCNN}=12$ là $\\{3;12\\}$ (vì $\\text{BCNN}(3,6)=6$, $\\text{ƯCLN}(6,12)=6$).\n\nVới $d=5$ thì $m=10=2.5$; $a,b$ là ước của $10$ chia hết cho $5$: $5;10$. Cặp có $\\text{ƯCLN}=5$ và $\\text{BCNN}=10$ là $\\{5;10\\}$.\n\nVậy $(a;b)\\in\\{(1;14);(2;7);(3;12);(5;10)\\}$ và các cặp hoán vị.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002758",
+  "loai": "tu_luan",
+  "de": "Tìm $\\text{ƯCLN}(2n+1;9n+6)$ ($n\\in\\mathbb{N}$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi $d$ là ước chung rồi cho hệ số của $n$ bằng nhau để thu được một số, từ đó $d$ chỉ có thể nhận vài giá trị.\n\n**Bước 1.** Gọi $d$ là ước chung của hai biểu thức và nhân để hệ số của $n$ bằng nhau.\n\n**Bước 2.** Trừ hai biểu thức vừa nhân để suy ra $d$ là ước của một số nhỏ, từ đó liệt kê các giá trị có thể của $d$.\n\n**Bước 3.** Xét khi nào $d$ nhận giá trị lớn nhất bằng cách xét số dư của $n$ khi chia cho $3$.\n\n**Phần 2. Trình bày**\n\nGọi $d=\\text{ƯCLN}(2n+1;9n+6)$.\n\nSuy ra $(2n+1)\\vdots d$ và $(9n+6)\\vdots d$.\n\nDo đó $9.(2n+1)=18n+9\\vdots d$ và $2.(9n+6)=18n+12\\vdots d$.\n\nSuy ra $(18n+12)-(18n+9)=3\\vdots d$, nên $d\\in\\{1;3\\}$.\n\nNếu $n$ chia cho $3$ dư $1$, tức $n=3k+1$, thì $2n+1=6k+3\\vdots 3$ và $9n+6\\vdots 3$, nên $d=3$.\n\nNếu $n$ chia cho $3$ dư $0$, tức $n=3k$, thì $2n+1=6k+1$ chia $3$ dư $1$; nếu $n$ chia cho $3$ dư $2$, tức $n=3k+2$, thì $2n+1=6k+5$ chia $3$ dư $2$. Khi đó $2n+1$ không chia hết cho $3$, nên $d=1$.\n\nVậy $\\text{ƯCLN}(2n+1;9n+6)=3$ khi $n$ chia $3$ dư $1$ và bằng $1$ trong các trường hợp còn lại.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002759",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng: $\\text{ƯCLN}(a,b)=\\text{ƯCLN}(5a+2b,7a+3b)$ ($a,b\\in\\mathbb{N}$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chứng minh ƯCLN bên trái chia hết ƯCLN bên phải và ngược lại, từ đó hai số bằng nhau.\n\n**Bước 1.** Gọi $d$ và $e$ là hai ƯCLN rồi chứng minh $d$ là ước của $e$ bằng tính chất ước chung.\n\n**Bước 2.** Biểu diễn $a$ và $b$ qua $5a+2b$ và $7a+3b$ bằng cách nhân và trừ để chứng minh $e$ là ước của $d$.\n\n**Bước 3.** Hai số nguyên dương chia hết nhau hai chiều thì bằng nhau.\n\n**Phần 2. Trình bày**\n\nGọi $d=\\text{ƯCLN}(a,b)$ và $e=\\text{ƯCLN}(5a+2b,7a+3b)$ (với $a,b$ không đồng thời bằng $0$).\n\nVì $a\\vdots d$ và $b\\vdots d$ nên $(5a+2b)\\vdots d$ và $(7a+3b)\\vdots d$, suy ra $d$ là ước chung của $5a+2b$ và $7a+3b$, do đó $e\\vdots d$.\n\nVì $(5a+2b)\\vdots e$ và $(7a+3b)\\vdots e$ nên:\n\n$3.(5a+2b)-2.(7a+3b)=a\\vdots e$\n\n$5.(7a+3b)-7.(5a+2b)=b\\vdots e$\n\nSuy ra $e$ là ước chung của $a$ và $b$, do đó $d\\vdots e$.\n\nVì $e\\vdots d$ và $d\\vdots e$ nên $d=e$.\n\nVậy $\\text{ƯCLN}(a,b)=\\text{ƯCLN}(5a+2b,7a+3b)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002761",
+  "loai": "tu_luan",
+  "de": "Chứng minh $\\text{BCNN}(6n+1;n)=6n^2+n$ (với $n\\in\\mathbb{N}$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $6n+1$ và $n$ nguyên tố cùng nhau, nên chúng không có thừa số nguyên tố chung và BCNN chính là tích hai số.\n\n**Bước 1.** Chứng minh $6n+1$ và $n$ nguyên tố cùng nhau bằng cách xét một ước chung $d$.\n\n**Bước 2.** Lập luận $d$ là ước của cả $n$ và $6n$, từ đó $1$ chia hết cho $d$ nên $d=1$.\n\n**Bước 3.** Vì không có thừa số nguyên tố chung, BCNN lấy mọi thừa số nguyên tố của cả hai số, tức bằng tích hai số; nhân ra để được $6n^2+n$.\n\n**Phần 2. Trình bày**\n\nXét $n\\ge 1$. Gọi $d$ là ước chung của $6n+1$ và $n$.\n\nVì $n\\vdots d$ nên $6n\\vdots d$. Mà $(6n+1)\\vdots d$ nên $[(6n+1)-6n]=1\\vdots d$, suy ra $d=1$.\n\nDo đó $\\text{ƯCLN}(6n+1;n)=1$, tức $6n+1$ và $n$ nguyên tố cùng nhau.\n\nVì $\\text{ƯCLN}(6n+1;n)=1$ nên $6n+1$ và $n$ không có thừa số nguyên tố chung. Khi phân tích ra thừa số nguyên tố, BCNN lấy mọi thừa số nguyên tố riêng của từng số với đúng số mũ của nó, nên BCNN bằng tích hai số.\n\n$\\text{BCNN}(6n+1;n)=(6n+1).n=6n^2+n$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002771",
+  "loai": "trac_nghiem",
+  "de": "$m$ là số tự nhiên nhỏ nhất khác $0$ mà $m$ đều chia hết cho cả $a$ và $b$ thì:",
+  "lua_chon": [
+   "$m\\in\\text{BC}(a,b)$",
+   "$m\\in\\text{ƯC}(a,b)$",
+   "$m=\\text{ƯCLN}(a,b)$",
+   "$m=\\text{BCNN}(a,b)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đề mô tả đúng định nghĩa của bội chung nhỏ nhất.\n\n**Bước 1.** Hiểu \"$m$ chia hết cho cả $a$ và $b$\" là $m$ là bội chung của $a$ và $b$.\n\n**Bước 2.** Chú ý thêm hai điều kiện \"nhỏ nhất\" và \"khác 0\" để chọn đúng một bội chung đặc biệt.\n\n**Bước 3.** Đối chiếu với định nghĩa BCNN rồi loại phương án chỉ nói là bội chung hoặc là ước.\n\n**Phần 2. Trình bày**\n\n$m$ chia hết cho $a$ và $b$ nên $m\\in\\text{BC}(a,b)$.\n\nVì $m$ là số nhỏ nhất khác $0$ trong các bội chung nên $m=\\text{BCNN}(a,b)$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002775",
+  "loai": "trac_nghiem",
+  "de": "Trong hai số sau, hai số nào là hai số nguyên tố cùng nhau?",
+  "lua_chon": [
+   "$2$ và $6$",
+   "$3$ và $10$",
+   "$6$ và $9$",
+   "$15$ và $33$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai số nguyên tố cùng nhau là hai số có ƯCLN bằng 1.\n\n**Bước 1.** Nhớ định nghĩa: hai số nguyên tố cùng nhau khi chúng không có ước chung nào lớn hơn 1.\n\n**Bước 2.** Tìm ƯCLN của từng cặp số ở bốn phương án.\n\n**Bước 3.** Chọn cặp có ƯCLN bằng 1.\n\n**Phần 2. Trình bày**\n\n$\\text{ƯCLN}(2;6)=2$; $\\text{ƯCLN}(6;9)=3$; $\\text{ƯCLN}(15;33)=3$.\n\n$\\text{ƯCLN}(3;10)=1$ nên $3$ và $10$ nguyên tố cùng nhau.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002893",
+  "loai": "trac_nghiem",
+  "de": "Cho $m$ là số tự nhiên nhỏ nhất khác 0 mà $m$ đều chia hết cho cả $a$ và $b$ thì:",
+  "lua_chon": [
+   "$m\\notin\\text{BC}(a;b)$",
+   "$m\\in\\text{ƯC}(a;b)$",
+   "$m=\\text{ƯCLN}(a;b)$",
+   "$m=\\text{BCNN}(a;b)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cụm \"nhỏ nhất khác 0\" là dấu hiệu nhận ra bội chung nhỏ nhất.\n\n**Bước 1.** Đọc điều kiện $m$ chia hết cho cả $a$ và $b$ để biết $m$ thuộc loại số nào.\n\n**Bước 2.** Thêm điều kiện \"nhỏ nhất khác 0\" để chọn số đặc biệt trong các số đó.\n\n**Bước 3.** So với bốn phương án: loại hai phương án nói về ước, loại phương án nói $m$ không là bội chung.\n\n**Phần 2. Trình bày**\n\nVì $m$ chia hết cho cả $a$ và $b$ nên $m\\in\\text{BC}(a;b)$, do đó A sai.\n\nMà $m$ là số nhỏ nhất khác 0 trong các bội chung đó nên $m=\\text{BCNN}(a;b)$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005391",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $x$, biết: $x$ chia cho 12; 16; 18 đều dư 4 và $x<300$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia cho mỗi số đều dư 4 thì bớt 4 đi sẽ được số chia hết cho cả ba số, tức là một bội chung.\n\n**Bước 1.** Từ điều kiện đều dư 4, suy ra $x-4$ chia hết cho từng số chia.\n\n**Bước 2.** Phân tích các số chia ra thừa số nguyên tố để tìm $\\text{BCNN}$ rồi lập $\\text{BC}$.\n\n**Bước 3.** Đổi khoảng giới hạn của $x$ thành khoảng giới hạn của $x-4$.\n\n**Bước 4.** Chọn các bội chung trong khoảng, rồi tính ngược lại để được các giá trị $x$.\n\n**Chú ý:** số 0 cũng là bội chung; kết luận phải trả lời theo $x$, không phải theo $x-4$.\n\n**Phần 2. Trình bày**\n\nVì $x$ chia cho 12; 16; 18 đều dư 4 nên $x-4\\vdots 12$; $x-4\\vdots 16$; $x-4\\vdots 18$.\n\nSuy ra $x-4\\in\\text{BC}(12;16;18)$.\n\n$12=2^2.3$\n\n$16=2^4$\n\n$18=2.3^2$\n\n$\\text{BCNN}(12;16;18)=2^4.3^2=144$\n\n$\\text{BC}(12;16;18)=\\text{B}(144)=\\{0;144;288;432;\\dots\\}$\n\nVì $x<300$ nên $x-4<296$, suy ra $x-4\\in\\{0;144;288\\}$.\n\nDo đó $x\\in\\{4;148;292\\}$.\n\nVới $x=4$ thì $4=12.0+4=16.0+4=18.0+4$ nên $x=4$ cũng thỏa mãn.\n\nVậy $x\\in\\{4;148;292\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005392",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $x$, biết: $x$ chia cho 10 dư 6, chia cho 12 dư 8, chia cho 15 dư 11 và $400<x<500$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số dư khác nhau nhưng phần còn thiếu để chia hết đều bằng nhau, nên thêm phần thiếu vào $x$ sẽ được một bội chung.\n\n**Bước 1.** Tính phần còn thiếu ở mỗi phép chia bằng số chia trừ số dư và nhận ra chúng bằng nhau.\n\n**Bước 2.** Suy ra tổng của $x$ với phần thiếu đó chia hết cho cả ba số chia.\n\n**Bước 3.** Tìm $\\text{BCNN}$ rồi lập $\\text{BC}$, đổi khoảng giới hạn của $x$ thành khoảng giới hạn của tổng đó.\n\n**Bước 4.** Chọn các bội chung trong khoảng rồi tính ngược lại để có $x$.\n\n**Chú ý:** nhớ trừ lại phần thiếu khi kết luận giá trị của $x$.\n\n**Phần 2. Trình bày**\n\nVì $x$ chia cho 10 dư 6 nên $x+4\\vdots 10$.\n\nVì $x$ chia cho 12 dư 8 nên $x+4\\vdots 12$.\n\nVì $x$ chia cho 15 dư 11 nên $x+4\\vdots 15$.\n\nSuy ra $x+4\\in\\text{BC}(10;12;15)$.\n\n$10=2.5$\n\n$12=2^2.3$\n\n$15=3.5$\n\n$\\text{BCNN}(10;12;15)=2^2.3.5=60$\n\n$\\text{BC}(10;12;15)=\\text{B}(60)=\\{0;60;\\dots;420;480;540;\\dots\\}$\n\nVì $400<x<500$ nên $404<x+4<504$, suy ra $x+4\\in\\{420;480\\}$.\n\nDo đó $x\\in\\{416;476\\}$.\n\nVậy $x\\in\\{416;476\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005402",
+  "loai": "tra_loi_ngan",
+  "de": "Trong một chuyến tham quan khu du lịch sinh thái, một trường học tổ chức cho học sinh tham gia hoạt động khám phá thiên nhiên. Khi xếp hàng 18, hàng 24 hoặc hàng 30 thì đều thừa 6 học sinh. Tính số học sinh tham gia chuyến tham quan, biết số học sinh trong khoảng từ 1000 đến 1200.",
+  "dap_an": "1086",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xếp hàng nào cũng thừa 6 học sinh thì bớt 6 học sinh đi sẽ xếp vừa đủ mọi hàng, nên số còn lại là một bội chung.\n\n**Bước 1.** Gọi ẩn là số học sinh và đặt điều kiện theo khoảng giới hạn của đề.\n\n**Bước 2.** Bớt số học sinh thừa để đưa về điều kiện chia hết cho cả ba số hàng, tức là bội chung.\n\n**Bước 3.** Tìm $\\text{BCNN}$ bằng cách phân tích ra thừa số nguyên tố rồi lập $\\text{BC}$.\n\n**Bước 4.** Đổi khoảng giới hạn cho số đã bớt, chọn bội chung trong khoảng rồi cộng lại số thừa.\n\n**Chú ý:** kết luận phải trả lời số học sinh, không phải số đã bớt đi 6.\n\n**Phần 2. Trình bày**\n\nGọi số học sinh tham gia chuyến tham quan là $x$ (học sinh) ($x\\in\\mathbb{N}^*$, $1000\\le x\\le 1200$).\n\nVì khi xếp hàng 18, 24, 30 đều thừa 6 học sinh nên $x-6\\vdots 18$; $x-6\\vdots 24$; $x-6\\vdots 30$.\n\nSuy ra $x-6\\in\\text{BC}(18,24,30)$.\n\n$18=2.3^2$\n\n$24=2^3.3$\n\n$30=2.3.5$\n\n$\\text{BCNN}(18,24,30)=2^3.3^2.5=360$\n\n$\\text{BC}(18,24,30)=\\text{B}(360)=\\{0;360;720;1080;1440;\\dots\\}$\n\nVì $1000\\le x\\le 1200$ nên $994\\le x-6\\le 1194$, suy ra $x-6=1080$.\n\nDo đó $x=1080+6=1086$.\n\nVậy số học sinh tham gia chuyến tham quan là 1086 học sinh.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005403",
+  "loai": "tra_loi_ngan",
+  "de": "Để phủ xanh khuôn viên trường học, học sinh khối 6 được giao chăm sóc một số cây xanh. Số cây cần chăm sóc trong khoảng từ 300 đến 400 cây. Biết rằng nếu chia đều số cây cho các nhóm gồm 5, 8 hoặc 12 học sinh phụ trách thì mỗi cách chia đều thiếu 1 cây để đủ số lượng. Tính số cây xanh cần chăm sóc.",
+  "dap_an": "359",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi cách chia đều thiếu 1 cây nên thêm 1 cây vào thì chia đều được cho cả ba loại nhóm, tức là được một bội chung.\n\n**Bước 1.** Gọi ẩn là số cây và đặt điều kiện theo khoảng giới hạn của đề.\n\n**Bước 2.** Thêm số cây còn thiếu để đưa về điều kiện chia hết cho 5, 8 và 12.\n\n**Bước 3.** Tìm $\\text{BCNN}$ bằng cách phân tích ra thừa số nguyên tố rồi lập $\\text{BC}$.\n\n**Bước 4.** Đổi khoảng giới hạn cho số đã thêm, chọn bội chung trong khoảng rồi trừ lại số thêm vào.\n\n**Chú ý:** kết luận phải trả lời số cây, không phải số đã thêm 1.\n\n**Phần 2. Trình bày**\n\nGọi số cây xanh cần chăm sóc là $x$ (cây) ($x\\in\\mathbb{N}^*$, $300\\le x\\le 400$).\n\nVì chia đều cho các nhóm 5, 8, 12 học sinh đều thiếu 1 cây nên $x+1\\vdots 5$; $x+1\\vdots 8$; $x+1\\vdots 12$.\n\nSuy ra $x+1\\in\\text{BC}(5,8,12)$.\n\n$5=5$\n\n$8=2^3$\n\n$12=2^2.3$\n\n$\\text{BCNN}(5,8,12)=2^3.3.5=120$\n\n$\\text{BC}(5,8,12)=\\text{B}(120)=\\{0;120;240;360;480;\\dots\\}$\n\nVì $300\\le x\\le 400$ nên $301\\le x+1\\le 401$, suy ra $x+1=360$.\n\nDo đó $x=360-1=359$.\n\nVậy số cây xanh cần chăm sóc là 359 cây.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005404",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội tình nguyện tham gia trồng cây gây rừng tại một khu đồi trọc. Khi chia thành các nhóm 20 người, 25 người hoặc 30 người thì đều dư 15 người; nhưng khi chia thành các nhóm 41 người thì vừa đủ. Tính số người của đội tình nguyện, biết số người chưa đến 1000.",
+  "dap_an": "615",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai điều kiện cùng lúc: bớt 15 người thì chia hết cho 20, 25, 30 nên là bội chung; và số người chia hết cho 41.\n\n**Bước 1.** Gọi ẩn là số người và đặt điều kiện theo giới hạn của đề.\n\n**Bước 2.** Từ ba cách chia đều dư 15, bớt 15 để đưa về bội chung rồi tìm $\\text{BCNN}$ và lập $\\text{BC}$.\n\n**Bước 3.** Đổi giới hạn cho số đã bớt, liệt kê các bội chung trong khoảng rồi cộng lại 15 để có các giá trị có thể của số người.\n\n**Bước 4.** Dùng điều kiện chia thành các nhóm 41 người vừa đủ để chọn đúng một giá trị.\n\n**Chú ý:** phải kiểm tra điều kiện chia hết cho 41 với từng giá trị vừa liệt kê.\n\n**Phần 2. Trình bày**\n\nGọi số người của đội tình nguyện là $x$ (người) ($x\\in\\mathbb{N}^*$, $x<1000$).\n\nVì chia thành các nhóm 20, 25, 30 người đều dư 15 người nên $x-15\\vdots 20$; $x-15\\vdots 25$; $x-15\\vdots 30$.\n\nSuy ra $x-15\\in\\text{BC}(20,25,30)$.\n\n$20=2^2.5$\n\n$25=5^2$\n\n$30=2.3.5$\n\n$\\text{BCNN}(20,25,30)=2^2.3.5^2=300$\n\n$\\text{BC}(20,25,30)=\\text{B}(300)=\\{0;300;600;900;1200;\\dots\\}$\n\nVì $x<1000$ nên $x-15<985$, suy ra $x-15\\in\\{0;300;600;900\\}$.\n\nDo đó $x\\in\\{15;315;615;915\\}$.\n\nVì chia thành các nhóm 41 người thì vừa đủ nên $x\\vdots 41$.\n\n$15$ không chia hết cho $41$.\n\n$315=41.7+28$ nên $315$ không chia hết cho $41$.\n\n$615=41.15$ nên $615\\vdots 41$.\n\n$915=41.22+13$ nên $915$ không chia hết cho $41$.\n\nVậy số người của đội tình nguyện là 615 người.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005405",
+  "loai": "tra_loi_ngan",
+  "de": "Nhà trường tổ chức cho học sinh khối 6 tham gia hoạt động chăm sóc vườn hoa. Số học sinh tham gia ít hơn 350. Biết rằng nếu chia thành các nhóm 3, 4 hoặc 5 học sinh thì đều thiếu 1 học sinh để đủ nhóm; còn nếu chia thành các nhóm 7 học sinh thì vừa đủ. Tính số học sinh khối 6 tham gia hoạt động.",
+  "dap_an": "119",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai điều kiện cùng lúc: thêm 1 học sinh thì chia hết cho 3, 4, 5 nên là bội chung; và số học sinh chia hết cho 7.\n\n**Bước 1.** Gọi ẩn là số học sinh và đặt điều kiện theo giới hạn của đề.\n\n**Bước 2.** Từ ba cách chia đều thiếu 1, thêm 1 để đưa về bội chung rồi tìm $\\text{BCNN}$ và lập $\\text{BC}$.\n\n**Bước 3.** Đổi giới hạn cho số đã thêm, liệt kê các bội chung trong khoảng rồi trừ 1 để có các giá trị có thể của số học sinh.\n\n**Bước 4.** Dùng điều kiện chia thành các nhóm 7 học sinh vừa đủ để chọn đúng một giá trị.\n\n**Chú ý:** số học sinh là số tự nhiên dương nên loại bội chung bằng 0.\n\n**Phần 2. Trình bày**\n\nGọi số học sinh khối 6 tham gia là $x$ (học sinh) ($x\\in\\mathbb{N}^*$, $x<350$).\n\nVì chia thành các nhóm 3, 4, 5 học sinh đều thiếu 1 học sinh nên $x+1\\vdots 3$; $x+1\\vdots 4$; $x+1\\vdots 5$.\n\nSuy ra $x+1\\in\\text{BC}(3,4,5)$.\n\n$3=3$\n\n$4=2^2$\n\n$5=5$\n\n$\\text{BCNN}(3,4,5)=2^2.3.5=60$\n\n$\\text{BC}(3,4,5)=\\text{B}(60)=\\{0;60;120;180;240;300;360;\\dots\\}$\n\nVì $1\\le x<350$ nên $2\\le x+1<351$, suy ra $x+1\\in\\{60;120;180;240;300\\}$.\n\nDo đó $x\\in\\{59;119;179;239;299\\}$.\n\nVì chia thành các nhóm 7 học sinh thì vừa đủ nên $x\\vdots 7$.\n\n$59=7.8+3$ nên $59$ không chia hết cho $7$.\n\n$119=7.17$ nên $119\\vdots 7$.\n\n$179=7.25+4$ nên $179$ không chia hết cho $7$.\n\n$239=7.34+1$ nên $239$ không chia hết cho $7$.\n\n$299=7.42+5$ nên $299$ không chia hết cho $7$.\n\nVậy số học sinh khối 6 tham gia là 119 học sinh.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005406",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội thiếu niên tham gia hoạt động trồng cây tại công viên. Khi xếp thành các hàng 2, hàng 3, hàng 4, hàng 5 hoặc hàng 6 thì đều thiếu 1 người để đủ hàng; còn khi xếp thành hàng 7 thì vừa đủ. Biết số đội viên của đội chưa đến 300. Tính số đội viên của đội thiếu niên.",
+  "dap_an": "119",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai điều kiện cùng lúc: thêm 1 người thì xếp đủ các hàng 2, 3, 4, 5, 6 nên là bội chung; và số đội viên chia hết cho 7.\n\n**Bước 1.** Gọi ẩn là số đội viên và đặt điều kiện theo giới hạn của đề.\n\n**Bước 2.** Từ các cách xếp đều thiếu 1, thêm 1 để đưa về bội chung rồi tìm $\\text{BCNN}$ và lập $\\text{BC}$.\n\n**Bước 3.** Đổi giới hạn cho số đã thêm, liệt kê các bội chung trong khoảng rồi trừ 1 để có các giá trị có thể của số đội viên.\n\n**Bước 4.** Dùng điều kiện xếp thành hàng 7 vừa đủ để chọn đúng một giá trị.\n\n**Chú ý:** số đội viên là số tự nhiên dương nên loại bội chung bằng 0.\n\n**Phần 2. Trình bày**\n\nGọi số đội viên của đội thiếu niên là $x$ (người) ($x\\in\\mathbb{N}^*$, $x<300$).\n\nVì xếp thành các hàng 2, 3, 4, 5, 6 đều thiếu 1 người nên $x+1\\vdots 2$; $x+1\\vdots 3$; $x+1\\vdots 4$; $x+1\\vdots 5$; $x+1\\vdots 6$.\n\nSuy ra $x+1\\in\\text{BC}(2,3,4,5,6)$.\n\n$2=2$\n\n$3=3$\n\n$4=2^2$\n\n$5=5$\n\n$6=2.3$\n\n$\\text{BCNN}(2,3,4,5,6)=2^2.3.5=60$\n\n$\\text{BC}(2,3,4,5,6)=\\text{B}(60)=\\{0;60;120;180;240;300;\\dots\\}$\n\nVì $1\\le x<300$ nên $2\\le x+1<301$, suy ra $x+1\\in\\{60;120;180;240;300\\}$.\n\nDo đó $x\\in\\{59;119;179;239;299\\}$.\n\nVì xếp thành hàng 7 thì vừa đủ nên $x\\vdots 7$.\n\n$59=7.8+3$ nên $59$ không chia hết cho $7$.\n\n$119=7.17$ nên $119\\vdots 7$.\n\n$179=7.25+4$ nên $179$ không chia hết cho $7$.\n\n$239=7.34+1$ nên $239$ không chia hết cho $7$.\n\n$299=7.42+5$ nên $299$ không chia hết cho $7$.\n\nVậy số đội viên của đội thiếu niên là 119 người.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005407",
+  "loai": "tra_loi_ngan",
+  "de": "Số học sinh khối 6 của một trường là số có ba chữ số không vượt quá 250. Khi xếp thành các hàng 8, 12 hay 18 học sinh đều thừa 4 em. Khi xếp thành hàng 20 thì vừa đủ. Tính số học sinh khối 6 của trường đó.",
+  "dap_an": "220",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai điều kiện cùng lúc: bớt 4 em thì xếp vừa đủ các hàng 8, 12, 18 nên là bội chung; và số học sinh chia hết cho 20.\n\n**Bước 1.** Gọi ẩn là số học sinh và đặt điều kiện theo giới hạn của đề: số có ba chữ số không vượt quá 250.\n\n**Bước 2.** Từ ba cách xếp đều thừa 4, bớt 4 để đưa về bội chung rồi tìm $\\text{BCNN}$ và lập $\\text{BC}$.\n\n**Bước 3.** Đổi giới hạn cho số đã bớt, liệt kê các bội chung trong khoảng rồi cộng lại 4 để có các giá trị có thể của số học sinh.\n\n**Bước 4.** Dùng điều kiện xếp thành hàng 20 vừa đủ để chọn đúng một giá trị.\n\n**Chú ý:** số có ba chữ số thì không nhỏ hơn 100, nên phải đổi cả cận dưới của khoảng.\n\n**Phần 2. Trình bày**\n\nGọi số học sinh khối 6 của trường là $x$ (học sinh) ($x\\in\\mathbb{N}^*$, $100\\le x\\le 250$).\n\nVì xếp thành các hàng 8, 12, 18 đều thừa 4 em nên $x-4\\vdots 8$; $x-4\\vdots 12$; $x-4\\vdots 18$.\n\nSuy ra $x-4\\in\\text{BC}(8,12,18)$.\n\n$8=2^3$\n\n$12=2^2.3$\n\n$18=2.3^2$\n\n$\\text{BCNN}(8,12,18)=2^3.3^2=72$\n\n$\\text{BC}(8,12,18)=\\text{B}(72)=\\{0;72;144;216;288;\\dots\\}$\n\nVì $100\\le x\\le 250$ nên $96\\le x-4\\le 246$, suy ra $x-4\\in\\{144;216\\}$.\n\nDo đó $x\\in\\{148;220\\}$.\n\nVì xếp thành hàng 20 thì vừa đủ nên $x\\vdots 20$.\n\n$148=20.7+8$ nên $148$ không chia hết cho $20$.\n\n$220=20.11$ nên $220\\vdots 20$.\n\nVậy số học sinh khối 6 của trường là 220 học sinh.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000005581",
+  "loai": "tu_luan",
+  "de": "Trên một đoạn đường có các cột mốc cách nhau 20m được đánh số lần lượt là 1, 2, 3, …, 16. Nay người ta cần trồng lại và thêm vào các cột mốc sao cho hai cột mốc liên tiếp chỉ cách nhau 15m. Cột ghi số 1 không phải trồng lại. Hỏi cột gần cột số 1 nhất mà không phải trồng lại là cột số mấy? Sau khi trồng lại thì cột đó sẽ có số thứ tự là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cột không phải trồng lại là cột có khoảng cách tới cột số $1$ chia hết cho cả $20$ và $15$.\n\n**Bước 1.** Tính khoảng cách từ cột số $1$ đến một cột bất kì theo khoảng cách cũ $20$ m.\n\n**Bước 2.** Lập luận cột không phải trồng lại thì khoảng cách đó cũng là bội của $15$ và tìm bội chung nhỏ nhất của $20$ và $15$.\n\n**Bước 3.** Đổi khoảng cách đó ra số khoảng cách cũ để biết số cột ban đầu, rồi ra số khoảng cách mới để biết số thứ tự sau khi trồng lại.\n\n**Chú ý:** cột số $1$ nằm ở khoảng cách $0$ nên cột số $k$ cách cột số $1$ là $20.(k-1)$ mét.\n\n**Phần 2. Trình bày**\n\nKhoảng cách từ cột số $1$ đến cột cần tìm vừa là bội của $20$ (khoảng cách cũ) vừa là bội của $15$ (khoảng cách mới) nên nó là bội chung của $20$ và $15$.\n\nCột gần cột số $1$ nhất nên khoảng cách đó là $\\text{BCNN}(20,15)$.\n\n$20=2^2.5$; $15=3.5$.\n\n$\\text{BCNN}(20,15)=2^2.3.5=60$.\n\nKhoảng cách $60$ m ứng với $60:20=3$ khoảng cách cũ nên cột đó là cột số $1+3=4$.\n\nSau khi trồng lại, khoảng cách $60$ m ứng với $60:15=4$ khoảng cách mới nên cột đó có số thứ tự $1+4=5$.\n\nVậy cột gần cột số $1$ nhất mà không phải trồng lại là cột số $4$; sau khi trồng lại cột đó có số thứ tự là $5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Ngôi Sao Hoàng Mai, Hà Nội"
+ },
+ {
+  "ma_cau": "T106000000855",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên nhỏ nhất có bốn chữ số, biết rằng khi chia số đó cho 12, 15 và 18 đều có cùng một số dư khác 0.",
+  "dap_an": "1081",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bớt số dư chung đi thì số còn lại chia hết cho cả 12, 15, 18, tức là một bội chung của ba số; số dư phải nhỏ hơn 12 và khác 0.\n\n**Bước 1.** Gọi số cần tìm là $n$, số dư chung là $r$; số dư khi chia cho 12 phải nhỏ hơn 12 nên $r$ chỉ nhận các giá trị từ 1 đến 11.\n\n**Bước 2.** Vì $n$ chia cho 12, 15, 18 đều dư $r$ nên $n-r$ chia hết cho cả ba số, tức $n-r$ là bội chung của 12, 15, 18.\n\n**Bước 3.** Tìm BCNN của ba số bằng cách phân tích ra thừa số nguyên tố, rồi liệt kê các bội của BCNN để có mọi bội chung.\n\n**Bước 4.** Từ $n=(n-r)+r$ với $1\\le r\\le11$, xét các bội chung lớn dần để tìm số có bốn chữ số nhỏ nhất, chọn $r$ nhỏ nhất.\n\n**Bước 5.** Thử lại số tìm được bằng cách chia lần lượt cho 12, 15, 18.\n\n**Chú ý:** số dư lớn nhất chỉ là 11, nên một bội chung có ba chữ số cộng thêm số dư vẫn có thể chưa đủ bốn chữ số — phải kiểm tra bội chung lớn nhất có ba chữ số trước.\n\n**Phần 2. Trình bày**\n\nGọi số cần tìm là $n$ và số dư chung là $r$. Vì số dư nhỏ hơn số chia 12 và khác 0 nên $1\\le r\\le11$.\n\nVì $n$ chia cho 12, 15, 18 đều dư $r$ nên $(n-r)\\vdots12$, $(n-r)\\vdots15$, $(n-r)\\vdots18$.\n\n$\\Rightarrow n-r\\in\\text{BC}(12,15,18)$\n\n$12=2^2.3$; $15=3.5$; $18=2.3^2$\n\n$\\text{BCNN}(12,15,18)=2^2.3^2.5=180$\n\n$\\text{BC}(12,15,18)=\\text{B}(180)=\\{0;180;360;540;720;900;1080;\\dots\\}$\n\nNếu $n-r\\le900$ thì $n\\le900+11=911$, không có bốn chữ số nên loại.\n\nNếu $n-r=1080$ thì $n=1080+r$, có bốn chữ số.\n\n$n$ nhỏ nhất khi $r$ nhỏ nhất, tức $r=1$, khi đó $n=1080+1=1081$.\n\nThử lại: $1081=12.90+1=15.72+1=18.60+1$ nên 1081 chia cho 12, 15, 18 đều dư 1.\n\nVậy số cần tìm là 1081."
+ },
+ {
+  "ma_cau": "T1060000005288",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên nhỏ nhất có ba chữ số, biết rằng số đó chia $7$ dư $3$ và chia $11$ dư $5$.",
+  "dap_an": "115",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa số cần tìm về dạng bội của $\\text{BCNN}(7,11)$ cộng với một số dư $q$ rồi đi tìm $q$.\n\n**Bước 1.** Tính $\\text{BCNN}(7,11)$, gọi $q$ là số dư khi chia số cần tìm $a$ cho bội chung nhỏ nhất đó, rồi viết $a$ theo $k$ và $q$.\n\n**Bước 2.** Số hạng chứa $k$ chia hết cho $7$ nên $q$ chia $7$ cũng dư $3$: liệt kê các giá trị $q$ có thể.\n\n**Bước 3.** Làm tương tự với số chia $11$, rồi chọn giá trị $q$ có mặt trong cả hai tập hợp.\n\n**Bước 4.** Cho $k$ nhận các giá trị từ nhỏ đến lớn, lấy số đầu tiên có đủ ba chữ số.\n\n**Chú ý:** số dư $q$ phải nhỏ hơn số chia $77$; số tìm được phải có đúng ba chữ số.\n\n**Phần 2. Trình bày**\n\nGọi số cần tìm là $a$ ($a\\in\\mathbb{N}$).\n\nTa có $\\text{BCNN}(7,11)=77$.\n\nCoi $a$ chia $77$ dư $q$.\n\nSuy ra $a=77k+q$ với $k\\in\\mathbb{N}$, $0\\le q\\le 76$.\n\nVì $a$ chia $7$ dư $3$ mà $77k\\vdots 7$\n\nnên $q$ chia $7$ dư $3$.\n\nSuy ra $q\\in\\{3;10;17;24;31;38;45;52;59;66;73\\}$.\n\nVì $a$ chia $11$ dư $5$ mà $77k\\vdots 11$\n\nnên $q$ chia $11$ dư $5$.\n\nSuy ra $q\\in\\{5;16;27;38;49;60;71\\}$.\n\nDo đó $q=38$.\n\nSuy ra $a=77k+38$.\n\nĐể $a$ nhỏ nhất thì $k$ nhỏ nhất.\n\nVới $k=0$ thì $a=38$ (loại).\n\nVới $k=1$ thì $a=115$ (thỏa mãn).\n\nVậy số cần tìm là $115$."
+ },
+ {
+  "ma_cau": "T1060000005303",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số tự nhiên nhỏ nhất có ba chữ số, biết rằng số đó chia $6$ dư $1$, chia $10$ dư $5$ và chia $15$ dư $10$.",
+  "dap_an": "115",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng thêm cùng một số vào số cần tìm thì được số chia hết cho cả $6$, $10$ và $15$.\n\n**Bước 1.** Lấy từng số chia trừ đi số dư tương ứng: cả ba phép chia đều thiếu cùng $5$ đơn vị.\n\n**Bước 2.** Cộng thêm $5$ vào số cần tìm $a$ thì được số chia hết cho cả ba số chia, tức là một bội chung của chúng.\n\n**Bước 3.** Tính $\\text{BCNN}(6,10,15)$ rồi viết tập hợp các bội chung.\n\n**Bước 4.** Chọn bội chung nhỏ nhất sao cho $a$ có đủ ba chữ số, sau đó trừ đi phần đã cộng thêm.\n\n**Chú ý:** điều kiện ba chữ số là của $a$, không phải của $a+5$.\n\n**Phần 2. Trình bày**\n\nGọi số cần tìm là $a$ ($a\\in\\mathbb{N}$).\n\nVì $a$ chia $6$ dư $1$ nên $a+5\\vdots 6$.\n\nVì $a$ chia $10$ dư $5$ nên $a+5\\vdots 10$.\n\nVì $a$ chia $15$ dư $10$ nên $a+5\\vdots 15$.\n\nSuy ra $a+5\\in\\text{BC}(6,10,15)$.\n\nTa có $6=2.3$, $10=2.5$, $15=3.5$.\n\nSuy ra $\\text{BCNN}(6,10,15)=2.3.5=30$.\n\nSuy ra $\\text{BC}(6,10,15)=\\text{B}(30)=\\{0;30;60;90;120;150;\\dots\\}$\n\nDo đó $a+5\\in\\{0;30;60;90;120;150;\\dots\\}$\n\nVì $a$ có ba chữ số nên $a\\ge 100$, suy ra $a+5\\ge 105$.\n\nMà $a$ nhỏ nhất nên $a+5=120$.\n\n$a=120-5$\n\n$a=115$\n\nVậy số cần tìm là $115$."
+ },
+ {
+  "ma_cau": "T1060000004945",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm hai số tự nhiên $a$ và $b$ với $a<b$, biết $\\text{BCNN}(a,b)=216$ và $a.b=2592$.",
+  "dap_an": "$(a;b)\\in\\{(12;216);(24;108)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ để tìm UCLN, rồi đặt $a=d.m$, $b=d.n$ với $m,n$ nguyên tố cùng nhau.\n\n**Bước 1.** Tính $\\text{UCLN}(a,b)=a.b:\\text{BCNN}(a,b)$.\n\n**Bước 2.** Đặt $a=d.m$, $b=d.n$ với $\\text{UCLN}(m,n)=1$ và $m<n$; thay vào tích $a.b$ để tìm $m.n$.\n\n**Bước 3.** Liệt kê các cặp $(m;n)$ có tích $m.n$ vừa tìm, $m<n$, rồi loại cặp không nguyên tố cùng nhau.\n\n**Bước 4.** Tính lại $a=d.m$, $b=d.n$ và kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ nên $\\text{UCLN}(a,b)=2592:216=12$.\n\nĐặt $a=12.m$, $b=12.n$ với $m,n\\in\\mathbb{N}^*$, $\\text{UCLN}(m,n)=1$ và $m<n$ (vì $a<b$).\n\nKhi đó $a.b=12.m.12.n=144.m.n=2592$ nên $m.n=2592:144=18$.\n\nCác cặp $(m;n)$ với $m<n$ và $m.n=18$:\n\nVới $m=1$, $n=18$: $\\text{UCLN}(1,18)=1$ nên nhận, khi đó $a=12.1=12$, $b=12.18=216$.\n\nVới $m=2$, $n=9$: $\\text{UCLN}(2,9)=1$ nên nhận, khi đó $a=12.2=24$, $b=12.9=108$.\n\nVới $m=3$, $n=6$: $\\text{UCLN}(3,6)=3\\ne 1$ nên loại.\n\nVậy $(a;b)\\in\\{(12;216);(24;108)\\}$."
+ },
+ {
+  "ma_cau": "T1060000004924",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm các số tự nhiên $a,\\ b$ ($a<b$) biết $a.b=1050$ và $\\text{BCNN}(a,b)=210$.",
+  "dap_an": "$(a;b)\\in\\{(5;210);(10;105);(15;70);(30;35)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ để tìm UCLN, rồi đặt $a=d.m$, $b=d.n$ với $m,n$ nguyên tố cùng nhau.\n\n**Bước 1.** Tính $\\text{UCLN}(a,b)=a.b:\\text{BCNN}(a,b)$.\n\n**Bước 2.** Đặt $a=d.m$, $b=d.n$ với $\\text{UCLN}(m,n)=1$ và $m<n$; thay vào tích $a.b$ để tìm $m.n$.\n\n**Bước 3.** Liệt kê các cặp $(m;n)$ có tích $m.n$ vừa tìm, $m<n$, rồi loại cặp không nguyên tố cùng nhau.\n\n**Bước 4.** Tính lại $a=d.m$, $b=d.n$ và kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ nên $\\text{UCLN}(a,b)=1050:210=5$.\n\nĐặt $a=5.m$, $b=5.n$ với $m,n\\in\\mathbb{N}^*$, $\\text{UCLN}(m,n)=1$ và $m<n$ (vì $a<b$).\n\nKhi đó $a.b=5.m.5.n=25.m.n=1050$ nên $m.n=1050:25=42$.\n\nCác cặp $(m;n)$ với $m<n$ và $m.n=42$:\n\nVới $m=1$, $n=42$: $\\text{UCLN}(1,42)=1$ nên nhận, khi đó $a=5.1=5$, $b=5.42=210$.\n\nVới $m=2$, $n=21$: $\\text{UCLN}(2,21)=1$ nên nhận, khi đó $a=5.2=10$, $b=5.21=105$.\n\nVới $m=3$, $n=14$: $\\text{UCLN}(3,14)=1$ nên nhận, khi đó $a=5.3=15$, $b=5.14=70$.\n\nVới $m=6$, $n=7$: $\\text{UCLN}(6,7)=1$ nên nhận, khi đó $a=5.6=30$, $b=5.7=35$.\n\nVậy $(a;b)\\in\\{(5;210);(10;105);(15;70);(30;35)\\}$."
+ },
+ {
+  "ma_cau": "T106000000637",
+  "loai": "tra_loi_ngan",
+  "de": "Trong buổi lễ sơ kết học kì I của trường A, số phần thưởng của học sinh khối lớp 6 là số tự nhiên nhỏ nhất thỏa mãn khi chia cho 3 thì dư 2, khi chia cho 5 thì dư 3, khi chia cho 7 dư 4. Tính số phần thưởng của học sinh khối lớp 6?",
+  "dap_an": "53",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gấp đôi các số dư 2, 3, 4 thì được 4, 6, 8 — mỗi số hơn số chia tương ứng đúng 1 đơn vị, nên $2n$ chia cho 3, 5, 7 đều dư 1, tức $2n-1$ chia hết cho cả ba số.\n\n**Bước 1.** Gọi số cần tìm là $n$ rồi viết ba điều kiện: $n-2$ chia hết cho 3, $n-3$ chia hết cho 5, $n-4$ chia hết cho 7.\n\n**Bước 2.** Nhân đôi từng hiệu rồi cộng thêm đúng số chia, ví dụ $2.(n-2)+3$, để cả ba biểu thức cùng trở thành $2n-1$.\n\n**Bước 3.** Dùng tính chất chia hết của tổng để kết luận $2n-1$ chia hết cho cả 3, 5, 7, tức là bội chung của ba số.\n\n**Bước 4.** Tìm bội chung nhỏ nhất khác 0 của 3, 5, 7 rồi suy ra $n$ nhỏ nhất, nhớ thử lại với cả ba điều kiện.\n\n**Chú ý:** $2n-1$ là số dương vì $n$ không nhỏ hơn 4 (chia cho 7 dư 4); tìm được $n$ rồi phải thử lại cả ba phép chia.\n\n**Phần 2. Trình bày**\n\nGọi số phần thưởng của học sinh khối 6 là $n$ ($n\\in\\mathbb{N}$).\n\nVì $n$ chia 3 dư 2 nên $(n-2)\\vdots 3$, suy ra $[2.(n-2)+3]\\vdots 3$ hay $(2n-1)\\vdots 3$.\n\nVì $n$ chia 5 dư 3 nên $(n-3)\\vdots 5$, suy ra $[2.(n-3)+5]\\vdots 5$ hay $(2n-1)\\vdots 5$.\n\nVì $n$ chia 7 dư 4 nên $(n-4)\\vdots 7$, suy ra $[2.(n-4)+7]\\vdots 7$ hay $(2n-1)\\vdots 7$.\n\nDo đó $2n-1\\in\\text{BC}(3;5;7)$.\n\n$\\text{BCNN}(3;5;7)=3.5.7=105$ nên $\\text{BC}(3;5;7)=\\text{B}(105)=\\{0;105;210;315;\\dots\\}$.\n\nVì $n\\ge 4$ nên $2n-1>0$, mà $n$ nhỏ nhất nên $2n-1$ nhỏ nhất, tức $2n-1=105$.\n\nSuy ra $2n=106$, do đó $n=53$.\n\nThử lại: $53=3.17+2=5.10+3=7.7+4$ (thỏa mãn).\n\nVậy số phần thưởng của học sinh khối lớp 6 là 53."
+ },
+ {
+  "ma_cau": "T1060000004933",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm hai số tự nhiên $a$ và $b$ với $a<b$, biết $\\text{BCNN}(a,b)=288$ và $a.b=1152$.",
+  "dap_an": "$(a;b)\\in\\{(4;288);(32;36)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ để tìm UCLN, rồi đặt $a=d.m$, $b=d.n$ với $m,n$ nguyên tố cùng nhau.\n\n**Bước 1.** Tính $\\text{UCLN}(a,b)=a.b:\\text{BCNN}(a,b)$.\n\n**Bước 2.** Đặt $a=d.m$, $b=d.n$ với $\\text{UCLN}(m,n)=1$ và $m<n$; thay vào tích $a.b$ để tìm $m.n$.\n\n**Bước 3.** Liệt kê các cặp $(m;n)$ có tích $m.n$ vừa tìm, $m<n$, rồi loại cặp không nguyên tố cùng nhau.\n\n**Bước 4.** Tính lại $a=d.m$, $b=d.n$ và kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ nên $\\text{UCLN}(a,b)=1152:288=4$.\n\nĐặt $a=4.m$, $b=4.n$ với $m,n\\in\\mathbb{N}^*$, $\\text{UCLN}(m,n)=1$ và $m<n$ (vì $a<b$).\n\nKhi đó $a.b=4.m.4.n=16.m.n=1152$ nên $m.n=1152:16=72$.\n\nCác cặp $(m;n)$ với $m<n$ và $m.n=72$:\n\nVới $m=1$, $n=72$: $\\text{UCLN}(1,72)=1$ nên nhận, khi đó $a=4.1=4$, $b=4.72=288$.\n\nVới $m=2$, $n=36$: $\\text{UCLN}(2,36)=2\\ne 1$ nên loại.\n\nVới $m=3$, $n=24$: $\\text{UCLN}(3,24)=3\\ne 1$ nên loại.\n\nVới $m=4$, $n=18$: $\\text{UCLN}(4,18)=2\\ne 1$ nên loại.\n\nVới $m=6$, $n=12$: $\\text{UCLN}(6,12)=6\\ne 1$ nên loại.\n\nVới $m=8$, $n=9$: $\\text{UCLN}(8,9)=1$ nên nhận, khi đó $a=4.8=32$, $b=4.9=36$.\n\nVậy $(a;b)\\in\\{(4;288);(32;36)\\}$."
+ },
+ {
+  "ma_cau": "T1060000004927",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm hai số tự nhiên $a$ và $b$ với $a<b$, biết $\\text{BCNN}(a,b)=144$ và $a.b=1152$.",
+  "dap_an": "$(a;b)\\in\\{(8;144);(16;72)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ để tìm UCLN, rồi đặt $a=d.m$, $b=d.n$ với $m,n$ nguyên tố cùng nhau.\n\n**Bước 1.** Tính $\\text{UCLN}(a,b)=a.b:\\text{BCNN}(a,b)$.\n\n**Bước 2.** Đặt $a=d.m$, $b=d.n$ với $\\text{UCLN}(m,n)=1$ và $m<n$; thay vào tích $a.b$ để tìm $m.n$.\n\n**Bước 3.** Liệt kê các cặp $(m;n)$ có tích $m.n$ vừa tìm, $m<n$, rồi loại cặp không nguyên tố cùng nhau.\n\n**Bước 4.** Tính lại $a=d.m$, $b=d.n$ và kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $\\text{UCLN}(a,b).\\text{BCNN}(a,b)=a.b$ nên $\\text{UCLN}(a,b)=1152:144=8$.\n\nĐặt $a=8.m$, $b=8.n$ với $m,n\\in\\mathbb{N}^*$, $\\text{UCLN}(m,n)=1$ và $m<n$ (vì $a<b$).\n\nKhi đó $a.b=8.m.8.n=64.m.n=1152$ nên $m.n=1152:64=18$.\n\nCác cặp $(m;n)$ với $m<n$ và $m.n=18$:\n\nVới $m=1$, $n=18$: $\\text{UCLN}(1,18)=1$ nên nhận, khi đó $a=8.1=8$, $b=8.18=144$.\n\nVới $m=2$, $n=9$: $\\text{UCLN}(2,9)=1$ nên nhận, khi đó $a=8.2=16$, $b=8.9=72$.\n\nVới $m=3$, $n=6$: $\\text{UCLN}(3,6)=3\\ne 1$ nên loại.\n\nVậy $(a;b)\\in\\{(8;144);(16;72)\\}$."
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "ma_cau": "T1060000002758",
+  "loai": "tu_luan",
+  "de": "Tìm $\\text{ƯCLN}(2n+1;9n+6)$ ($n\\in\\mathbb{N}$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi $d$ là ước chung rồi cho hệ số của $n$ bằng nhau để thu được một số, từ đó $d$ chỉ có thể nhận vài giá trị.\n\n**Bước 1.** Gọi $d$ là ước chung của hai biểu thức và nhân để hệ số của $n$ bằng nhau.\n\n**Bước 2.** Trừ hai biểu thức vừa nhân để suy ra $d$ là ước của một số nhỏ, từ đó liệt kê các giá trị có thể của $d$.\n\n**Bước 3.** Xét khi nào $d$ nhận giá trị lớn nhất bằng cách xét số dư của $n$ khi chia cho $3$.\n\n**Phần 2. Trình bày**\n\nGọi $d=\\text{ƯCLN}(2n+1;9n+6)$.\n\nSuy ra $(2n+1)\\vdots d$ và $(9n+6)\\vdots d$.\n\nDo đó $9.(2n+1)=18n+9\\vdots d$ và $2.(9n+6)=18n+12\\vdots d$.\n\nSuy ra $(18n+12)-(18n+9)=3\\vdots d$, nên $d\\in\\{1;3\\}$.\n\nNếu $n$ chia cho $3$ dư $1$, tức $n=3k+1$, thì $2n+1=6k+3\\vdots 3$ và $9n+6\\vdots 3$, nên $d=3$.\n\nNếu $n$ chia cho $3$ dư $0$, tức $n=3k$, thì $2n+1=6k+1$ chia $3$ dư $1$; nếu $n$ chia cho $3$ dư $2$, tức $n=3k+2$, thì $2n+1=6k+5$ chia $3$ dư $2$. Khi đó $2n+1$ không chia hết cho $3$, nên $d=1$.\n\nVậy $\\text{ƯCLN}(2n+1;9n+6)=3$ khi $n$ chia $3$ dư $1$ và bằng $1$ trong các trường hợp còn lại.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002759",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng: $\\text{ƯCLN}(a,b)=\\text{ƯCLN}(5a+2b,7a+3b)$ ($a,b\\in\\mathbb{N}$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chứng minh ƯCLN bên trái chia hết ƯCLN bên phải và ngược lại, từ đó hai số bằng nhau.\n\n**Bước 1.** Gọi $d$ và $e$ là hai ƯCLN rồi chứng minh $d$ là ước của $e$ bằng tính chất ước chung.\n\n**Bước 2.** Biểu diễn $a$ và $b$ qua $5a+2b$ và $7a+3b$ bằng cách nhân và trừ để chứng minh $e$ là ước của $d$.\n\n**Bước 3.** Hai số nguyên dương chia hết nhau hai chiều thì bằng nhau.\n\n**Phần 2. Trình bày**\n\nGọi $d=\\text{ƯCLN}(a,b)$ và $e=\\text{ƯCLN}(5a+2b,7a+3b)$ (với $a,b$ không đồng thời bằng $0$).\n\nVì $a\\vdots d$ và $b\\vdots d$ nên $(5a+2b)\\vdots d$ và $(7a+3b)\\vdots d$, suy ra $d$ là ước chung của $5a+2b$ và $7a+3b$, do đó $e\\vdots d$.\n\nVì $(5a+2b)\\vdots e$ và $(7a+3b)\\vdots e$ nên:\n\n$3.(5a+2b)-2.(7a+3b)=a\\vdots e$\n\n$5.(7a+3b)-7.(5a+2b)=b\\vdots e$\n\nSuy ra $e$ là ước chung của $a$ và $b$, do đó $d\\vdots e$.\n\nVì $e\\vdots d$ và $d\\vdots e$ nên $d=e$.\n\nVậy $\\text{ƯCLN}(a,b)=\\text{ƯCLN}(5a+2b,7a+3b)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1060000002761",
+  "loai": "tu_luan",
+  "de": "Chứng minh $\\text{BCNN}(6n+1;n)=6n^2+n$ (với $n\\in\\mathbb{N}$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $6n+1$ và $n$ nguyên tố cùng nhau, nên chúng không có thừa số nguyên tố chung và BCNN chính là tích hai số.\n\n**Bước 1.** Chứng minh $6n+1$ và $n$ nguyên tố cùng nhau bằng cách xét một ước chung $d$.\n\n**Bước 2.** Lập luận $d$ là ước của cả $n$ và $6n$, từ đó $1$ chia hết cho $d$ nên $d=1$.\n\n**Bước 3.** Vì không có thừa số nguyên tố chung, BCNN lấy mọi thừa số nguyên tố của cả hai số, tức bằng tích hai số; nhân ra để được $6n^2+n$.\n\n**Phần 2. Trình bày**\n\nXét $n\\ge 1$. Gọi $d$ là ước chung của $6n+1$ và $n$.\n\nVì $n\\vdots d$ nên $6n\\vdots d$. Mà $(6n+1)\\vdots d$ nên $[(6n+1)-6n]=1\\vdots d$, suy ra $d=1$.\n\nDo đó $\\text{ƯCLN}(6n+1;n)=1$, tức $6n+1$ và $n$ nguyên tố cùng nhau.\n\nVì $\\text{ƯCLN}(6n+1;n)=1$ nên $6n+1$ và $n$ không có thừa số nguyên tố chung. Khi phân tích ra thừa số nguyên tố, BCNN lấy mọi thừa số nguyên tố riêng của từng số với đúng số mũ của nó, nên BCNN bằng tích hai số.\n\n$\\text{BCNN}(6n+1;n)=(6n+1).n=6n^2+n$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T106000000471",
+  "loai": "trac_nghiem",
+  "de": "Cho tập hợp $M$ các số nguyên tố nhỏ hơn 6. Cách viết nào sau đây là đúng:",
+  "lua_chon": [
+   "$M=\\{2;3;5\\}$",
+   "$M=\\{2,3,5\\}$",
+   "$M=(2;3;5)$",
+   "$M=(2,3,5)$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm đúng các phần tử của $M$ rồi chọn cách viết tập hợp đúng quy ước: dấu ngoặc nhọn, các phần tử cách nhau bởi dấu chấm phẩy.\n\n**Bước 1.** Liệt kê các số nguyên tố nhỏ hơn 6: chỉ kiểm các số 2, 3, 4, 5 vì 0 và 1 không phải số nguyên tố.\n\n**Bước 2.** Loại phương án viết bằng dấu ngoặc tròn, vì tập hợp phải viết trong dấu ngoặc nhọn.\n\n**Bước 3.** Trong hai phương án còn lại, chọn cách viết dùng dấu chấm phẩy để ngăn cách các phần tử.\n\n**Chú ý:** 4 là hợp số (chia hết cho 2) nên không thuộc tập $M$.\n\n**Phần 2. Trình bày**\n\nCác số nguyên tố nhỏ hơn 6 là $2;3;5$.\n\nVậy $M=\\{2;3;5\\}$.\n\nChọn A."
+ }
+]

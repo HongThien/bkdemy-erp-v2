@@ -1,0 +1,26 @@
+[
+ {
+  "ma_cau": "T106000000695",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn: $\\dfrac{27^4.12+9^6.4}{4^2.3^8}$.",
+  "dap_an": "81",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa $27^4$ và $9^6$ về **cùng một luỹ thừa của 3** để đặt được thừa số chung ở tử.\n\n**Bước 1.** Thấy $27=3^3$ và $9=3^2$ nên khai triển $27^4$ và $9^6$ thành tích các luỹ thừa của 3 rồi cộng số mũ, xem hai luỹ thừa này có bằng nhau không.\n\n**Bước 2.** Hai số hạng ở tử cùng có thừa số luỹ thừa của 3 đó: đặt thừa số chung ra ngoài ngoặc rồi cộng trong ngoặc.\n\n**Bước 3.** So số trong ngoặc với $4^2$ ở mẫu: tính $4^2$ ra số, hai số này bằng nhau nên rút gọn được.\n\n**Bước 4.** Chia hai luỹ thừa cùng cơ số 3 bằng cách trừ số mũ rồi tính giá trị.\n\n**Phần 2. Trình bày**\n\nTa có $27^4=27.27.27.27=3^3.3^3.3^3.3^3=3^{12}$.\n\n$9^6=9.9.9.9.9.9=3^2.3^2.3^2.3^2.3^2.3^2=3^{12}$.\n\n$4^2=16$.\n\n$\\dfrac{27^4.12+9^6.4}{4^2.3^8}$\n\n$=\\dfrac{3^{12}.12+3^{12}.4}{16.3^8}$\n\n$=\\dfrac{3^{12}.(12+4)}{16.3^8}$\n\n$=\\dfrac{3^{12}.16}{16.3^8}$\n\n$=\\dfrac{3^{12}}{3^8}$\n\n$=3^4$\n\n$=81$",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 6 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T106000000696",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn: $\\dfrac{3^{10}.11+9^5.67}{27^3.26}$.",
+  "dap_an": "9",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa $9^5$ và $27^3$ về luỹ thừa của 3 để tử có thừa số chung $3^{10}$ và mẫu cùng cơ số 3.\n\n**Bước 1.** Thấy $9=3^2$ và $27=3^3$ nên khai triển $9^5$ và $27^3$ thành tích các luỹ thừa của 3 rồi cộng số mũ.\n\n**Bước 2.** Ở tử, hai số hạng cùng có thừa số $3^{10}$: đặt ra ngoài ngoặc rồi cộng trong ngoặc.\n\n**Bước 3.** So số vừa cộng được với 26 ở mẫu: nó gấp 3 lần 26, nên viết nó thành tích $3.26$ để tử và mẫu cùng có thừa số 26.\n\n**Bước 4.** Nhân luỹ thừa cùng cơ số ở tử, rút gọn thừa số 26 rồi chia hai luỹ thừa cùng cơ số 3 và tính giá trị.\n\n**Phần 2. Trình bày**\n\nTa có $9^5=9.9.9.9.9=3^2.3^2.3^2.3^2.3^2=3^{10}$.\n\n$27^3=27.27.27=3^3.3^3.3^3=3^9$.\n\n$\\dfrac{3^{10}.11+9^5.67}{27^3.26}$\n\n$=\\dfrac{3^{10}.11+3^{10}.67}{3^9.26}$\n\n$=\\dfrac{3^{10}.(11+67)}{3^9.26}$\n\n$=\\dfrac{3^{10}.78}{3^9.26}$\n\nVì $78=3.26$ nên:\n\n$=\\dfrac{3^{10}.3.26}{3^9.26}$\n\n$=\\dfrac{3^{11}.26}{3^9.26}$\n\n$=\\dfrac{3^{11}}{3^9}$\n\n$=3^2$\n\n$=9$",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 6 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ },
+ {
+  "ma_cau": "T106000000697",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn: $\\dfrac{4^{10}.15+8^7.60}{2^{20}.5}$.",
+  "dap_an": "27",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa $4^{10}$ và $8^7$ về luỹ thừa của 2, rồi biến hai số hạng ở tử thành hai tích cùng có thừa số $2^{20}$.\n\n**Bước 1.** Thấy $4=2^2$ và $8=2^3$ nên đếm số thừa số 2 trong $4^{10}$ và trong $8^7$ để đưa cả hai về luỹ thừa cơ số 2.\n\n**Bước 2.** Luỹ thừa của 2 thứ hai lớn hơn luỹ thừa thứ nhất một bậc, nên tách thêm một thừa số 2 để cả hai số hạng ở tử cùng có thừa số $2^{20}$.\n\n**Bước 3.** Đặt $2^{20}$ ra ngoài ngoặc và cộng trong ngoặc, rồi nhận ra số trong ngoặc chia hết cho 5 ở mẫu.\n\n**Bước 4.** Rút gọn $2^{20}$ và 5 chung ở tử và mẫu, rồi thực hiện phép chia còn lại.\n\n**Phần 2. Trình bày**\n\nTa có $4^{10}$ là tích của 10 thừa số 4, mỗi thừa số $4=2^2$ nên $4^{10}=2^{20}$.\n\n$8^7=8.8.8.8.8.8.8=2^3.2^3.2^3.2^3.2^3.2^3.2^3=2^{21}$.\n\n$\\dfrac{4^{10}.15+8^7.60}{2^{20}.5}$\n\n$=\\dfrac{2^{20}.15+2^{21}.60}{2^{20}.5}$\n\nVì $2^{21}=2^{20}.2$ và $2.60=120$ nên:\n\n$=\\dfrac{2^{20}.15+2^{20}.120}{2^{20}.5}$\n\n$=\\dfrac{2^{20}.(15+120)}{2^{20}.5}$\n\n$=\\dfrac{2^{20}.135}{2^{20}.5}$\n\n$=\\dfrac{135}{5}$\n\n$=27$",
+  "de_thi": "Đề cương ôn tập giữa học kì I Toán 6 năm 2026–2027 — Trường TH, THCS & THPT Ngôi Sao Hoàng Mai"
+ }
+]

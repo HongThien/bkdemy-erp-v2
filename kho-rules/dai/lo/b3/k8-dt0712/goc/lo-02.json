@@ -1,0 +1,678 @@
+[
+ {
+  "ma_cau": "T1080000002948",
+  "loai": "trac_nghiem",
+  "de": "Lớp 8B có $40$ học sinh, kết quả học tập cuối học kì 1 được thống kê trong bảng sau:\nXếp loại học lực: Tốt; Khá; Đạt; Chưa đạt\nSố học sinh: $12$; $20$; $42$; $3$\nDữ liệu KHÔNG hợp lí trong bảng là:",
+  "lua_chon": [
+   "$12$",
+   "$20$",
+   "$42$",
+   "$3$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh của một loại không thể lớn hơn sĩ số cả lớp, và tổng số học sinh các loại phải đúng bằng sĩ số của lớp.\n\n**Bước 1.** Ghi lại sĩ số của lớp để làm mốc kiểm tra dữ liệu.\n\n**Bước 2.** So sánh số học sinh của từng loại với sĩ số để tìm số liệu vô lí.\n\n**Bước 3.** Cộng các số liệu còn lại để kiểm tra xem số liệu nghi ngờ có phải là chỗ gây mâu thuẫn hay không rồi chọn đáp án.\n\n**Phần 2. Trình bày**\n\nLớp $8B$ có $40$ học sinh nên số học sinh của mỗi loại không thể lớn hơn $40$.\n\nSố học sinh xếp loại Đạt là $42>40$ nên số liệu này không hợp lí.\n\nCác số liệu $12$, $20$, $3$ đều nhỏ hơn $40$ và có tổng $12+20+3=35<40$ nên có thể hợp lí.\n\nChọn C.",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — THCS Khương Thượng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002949",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=x+2$ có đồ thị là đường thẳng $(d)$.\na) Vẽ đồ thị $(d)$ của hàm số đã cho.\nb) Xác định $m$ để đường thẳng $(d')$: $y=(2m-5)x+3$ song song với đường thẳng $(d)$.\nc) Với giá trị $m$ vừa tìm được, gọi $C$ và $D$ lần lượt là giao điểm của $(d')$ và trục $Ox$, $Oy$. Khi đó $\\triangle OCD$ là tam giác gì? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đường thẳng song song có cùng hệ số góc và khác tung độ gốc; ở ý c, giao điểm với trục hoành có tung độ $0$ và với trục tung có hoành độ $0$.\n\n**Bước 1.** Ý a: tìm hai điểm thuộc $(d)$, thường là giao điểm với hai trục toạ độ, rồi vẽ đường thẳng đi qua hai điểm đó.\n\n**Bước 2.** Ý b: viết điều kiện hệ số góc bằng nhau và tung độ gốc khác nhau rồi giải ra $m$.\n\n**Bước 3.** Ý c: viết lại $(d')$ với $m$ vừa tìm, cho $y=0$ và $x=0$ để tìm toạ độ của $C$ và $D$.\n\n**Bước 4.** Ý c: so sánh $OC$ với $OD$ và dùng hai trục toạ độ vuông góc với nhau để gọi tên loại tam giác $OCD$.\n\n**Phần 2. Trình bày**\n\na) Với $x=0$ thì $y=2$, ta được điểm $(0;2)$.\n\nVới $y=0$ thì $x+2=0$, suy ra $x=-2$, ta được điểm $(-2;0)$.\n\nĐồ thị $(d)$ là đường thẳng đi qua hai điểm $(0;2)$ và $(-2;0)$ (hình vẽ).\n\nb) $(d')\\parallel(d)$ khi $2m-5=1$ và $3\\neq2$.\n\nSuy ra $2m=6$, do đó $m=3$.\n\nVậy $m=3$ thì $(d')\\parallel(d)$.\n\nc) Với $m=3$ ta có $(d')$: $y=x+3$.\n\nGiao điểm $C$ của $(d')$ và trục $Ox$: cho $y=0$ thì $x=-3$, nên $C(-3;0)$.\n\nGiao điểm $D$ của $(d')$ và trục $Oy$: cho $x=0$ thì $y=3$, nên $D(0;3)$.\n\nSuy ra $OC=3$ và $OD=3$, do đó $OC=OD$.\n\nVì $Ox\\perp Oy$ nên $\\widehat{COD}=90^\\circ$.\n\nVậy $\\triangle OCD$ là tam giác vuông cân tại $O$.",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — THCS Khương Thượng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002950",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn bên cho biết tỉ lệ mỗi loại quả bán được của một cửa hàng.\na) Loại quả nào được bán nhiều nhất? Loại quả nào được bán ít nhất?\nb) Giả sử cửa hàng bán được $300$ kg quả các loại. Lập bảng thống kê cho biết khối lượng mỗi loại quả cửa hàng bán được.\nQuả: Lê; Cam; Ổi; Táo\nKhối lượng (kg): ?; ?; ?; ?\nc) Nếu cửa hàng thu được $9$ triệu đồng từ việc bán cam (biết giá cam là $30000$ đồng/kg) thì tổng khối lượng quả cửa hàng đã bán là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tỉ lệ phần trăm trên biểu đồ cho biết mỗi loại quả chiếm bao nhiêu phần của tổng khối lượng, nên khối lượng của một loại bằng tổng nhân tỉ lệ của loại đó.\n\n**Bước 1.** Ý a: đọc tỉ lệ của từng loại quả trên biểu đồ nhờ chú thích rồi so sánh các tỉ lệ để tìm loại nhiều nhất và ít nhất.\n\n**Bước 2.** Ý b: lấy tổng khối lượng nhân với tỉ lệ phần trăm của từng loại quả rồi điền vào bảng.\n\n**Bước 3.** Ý c: tính khối lượng cam bán được từ số tiền thu được và giá mỗi ki-lô-gam.\n\n**Bước 4.** Ý c: cam chiếm một tỉ lệ đã biết trong tổng khối lượng nên lấy khối lượng cam chia cho tỉ lệ đó để tìm tổng khối lượng.\n\n**Phần 2. Trình bày**\n\na) Theo biểu đồ, tỉ lệ các loại quả là Lê $20\\%$, Cam $30\\%$, Ổi $35\\%$, Táo $15\\%$.\n\nVì $15\\%<20\\%<30\\%<35\\%$ nên ổi được bán nhiều nhất và táo được bán ít nhất.\n\nb) Khối lượng lê là $300\\cdot20\\%=60$ (kg).\n\nKhối lượng cam là $300\\cdot30\\%=90$ (kg).\n\nKhối lượng ổi là $300\\cdot35\\%=105$ (kg).\n\nKhối lượng táo là $300\\cdot15\\%=45$ (kg).\n\nTa có bảng thống kê:\n\nQuả: Lê; Cam; Ổi; Táo\n\nKhối lượng (kg): $60$; $90$; $105$; $45$\n\nc) Số ki-lô-gam cam bán được là $9000000:30000=300$ (kg).\n\nCam chiếm $30\\%$ tổng khối lượng quả nên tổng khối lượng quả cửa hàng đã bán là $300:30\\%=300:0{,}3=1000$ (kg).\n\nVậy cửa hàng đã bán tất cả $1000$ kg quả.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — THCS Khương Thượng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002951",
+  "loai": "tu_luan",
+  "de": "Cô Lan mở một quầy bán trà sữa gần trường học. Khi bán với giá $30000$ đồng/cốc thì trung bình mỗi ngày cô bán được $40$ cốc. Qua khảo sát, cô nhận thấy rằng: Nếu cứ giảm $2000$ đồng/cốc thì số cốc bán được mỗi ngày sẽ tăng thêm $8$ cốc. Gọi $x$ (lần) là số lần giảm giá một cốc trà sữa ($x$ nguyên dương). Hỏi cô Lan nên bán mỗi cốc trà sữa với giá bao nhiêu để doanh thu mỗi ngày là lớn nhất?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi $x$ là số lần giảm giá thì giá bán và số cốc bán được đều là biểu thức bậc nhất của $x$, nên doanh thu là một tam thức bậc hai của $x$; đưa về dạng hằng số trừ một bình phương để tìm giá trị lớn nhất.\n\n**Bước 1.** Biểu diễn giá bán mỗi cốc và số cốc bán được mỗi ngày theo $x$ từ các dữ kiện về mức giảm và mức tăng.\n\n**Bước 2.** Lập biểu thức doanh thu mỗi ngày bằng tích của giá bán và số cốc rồi nhân ra thành đa thức theo $x$.\n\n**Bước 3.** Biến đổi doanh thu về dạng hằng số trừ một số dương nhân bình phương của một biểu thức chứa $x$ để đánh giá giá trị lớn nhất.\n\n**Bước 4.** Tìm giá trị của $x$ làm dấu \"=\" xảy ra, kiểm tra điều kiện $x$ nguyên dương rồi tính giá bán tương ứng.\n\n**Phần 2. Trình bày**\n\nSau $x$ lần giảm giá, giá bán mỗi cốc là $30000-2000x$ (đồng) và số cốc bán được mỗi ngày là $40+8x$ (cốc).\n\nDoanh thu mỗi ngày là $T=(30000-2000x)(40+8x)$ (đồng).\n\n$T=2000(15-x)\\cdot8(x+5)$\n\n$=16000(15-x)(x+5)$\n\n$=16000(-x^2+10x+75)$\n\n$=16000\\left[100-(x-5)^2\\right]$\n\n$=1600000-16000(x-5)^2$.\n\nVì $(x-5)^2\\ge0$ nên $T\\le1600000$.\n\nDấu \"=\" xảy ra khi $x-5=0$, tức $x=5$ (là số nguyên dương, thoả mãn).\n\nKhi đó giá bán mỗi cốc là $30000-2000\\cdot5=20000$ (đồng).\n\nVậy cô Lan nên bán mỗi cốc trà sữa với giá $20000$ đồng để doanh thu mỗi ngày lớn nhất (bằng $1600000$ đồng).",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — THCS Khương Thượng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002952",
+  "loai": "trac_nghiem",
+  "de": "Rút gọn phân thức $\\dfrac{(3-x)^2}{x-3}$ được kết quả",
+  "lua_chon": [
+   "$3-x$",
+   "$x-3$",
+   "$x+3$",
+   "$-(x+3)$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai số đối nhau có bình phương bằng nhau, nên tử thức có thể viết lại để xuất hiện nhân tử chung với mẫu thức.\n\n**Bước 1.** Nhận xét $3-x$ và $x-3$ là hai số đối nhau nên $(3-x)^2$ bằng bình phương của $x-3$.\n\n**Bước 2.** Viết tử thức thành tích hai nhân tử giống nhau để thấy rõ nhân tử chung với mẫu thức.\n\n**Bước 3.** Chia cả tử và mẫu cho nhân tử chung, nhớ điều kiện để mẫu thức khác $0$, rồi đối chiếu với các phương án.\n\n**Chú ý:** $3-x$ và $x-3$ là hai biểu thức đối nhau, nên rút gọn xong phải kiểm tra lại dấu của kết quả.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 3$ ta có:\n\n$(3-x)^2=\\left[-(x-3)\\right]^2=(x-3)^2$\n\n$\\dfrac{(3-x)^2}{x-3}=\\dfrac{(x-3)(x-3)}{x-3}=x-3$\n\nChọn B.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)"
+ },
+ {
+  "ma_cau": "T1080000002953",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{x-5}{x^2-4}$ là:",
+  "lua_chon": [
+   "$x\\neq 4$",
+   "$x\\neq 2$",
+   "$x\\neq -2$",
+   "$x\\neq \\pm 2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân thức xác định khi mẫu thức khác $0$.\n\n**Bước 1.** Viết điều kiện mẫu thức $x^2-4$ phải khác $0$.\n\n**Bước 2.** Phân tích mẫu thức thành tích hai nhân tử bậc nhất để dễ tìm các giá trị làm mẫu bằng $0$.\n\n**Bước 3.** Tích khác $0$ khi cả hai nhân tử đều khác $0$, từ đó loại các phương án thiếu giá trị.\n\n**Chú ý:** mẫu thức bằng $0$ tại hai giá trị của $x$, nên điều kiện phải loại cả hai giá trị đó.\n\n**Phần 2. Trình bày**\n\nPhân thức xác định khi $x^2-4\\neq 0$.\n\n$x^2-4=(x-2)(x+2)$\n\nDo đó $x-2\\neq 0$ và $x+2\\neq 0$, tức là $x\\neq 2$ và $x\\neq -2$, hay $x\\neq \\pm 2$.\n\nCác phương án A, B, C chỉ loại một giá trị hoặc loại sai giá trị nên không đúng.\n\nChọn D.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)"
+ },
+ {
+  "ma_cau": "T1080000002954",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của phương trình $3x-6=0$ là:",
+  "lua_chon": [
+   "$x=\\dfrac{1}{2}$",
+   "$x=\\dfrac{-1}{2}$",
+   "$x=2$",
+   "$x=-2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình bậc nhất $ax+b=0$ được giải bằng chuyển vế rồi chia hai vế cho hệ số của $x$.\n\n**Bước 1.** Chuyển hạng tử tự do $-6$ sang vế phải và nhớ đổi dấu.\n\n**Bước 2.** Chia hai vế cho hệ số của $x$ để tìm nghiệm.\n\n**Bước 3.** Đối chiếu giá trị vừa tìm với bốn phương án.\n\n**Phần 2. Trình bày**\n\n$3x-6=0$\n\n$3x=6$\n\n$x=2$\n\nChọn C.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)"
+ },
+ {
+  "ma_cau": "T1080000002955",
+  "loai": "trac_nghiem",
+  "de": "Hiện nay, mẹ Lan hơn Lan 20 tuổi. Nếu số tuổi của Lan là $x$ (tuổi) thì số tuổi của mẹ Lan hiện nay là",
+  "lua_chon": [
+   "$20-x$",
+   "$x+20$",
+   "$x+25$",
+   "$x-20$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"hơn\" nghĩa là lớn hơn, nên số tuổi của người lớn tuổi hơn bằng số tuổi người nhỏ cộng thêm số tuổi chênh lệch.\n\n**Bước 1.** Xác định ai là người lớn tuổi hơn và số tuổi chênh lệch giữa hai người.\n\n**Bước 2.** Viết số tuổi cần tìm bằng số tuổi đã biết theo $x$ cộng với số tuổi chênh lệch.\n\n**Bước 3.** Đối chiếu biểu thức vừa lập với các phương án.\n\n**Phần 2. Trình bày**\n\nMẹ Lan hơn Lan 20 tuổi nên số tuổi của mẹ Lan bằng số tuổi của Lan cộng thêm 20 tuổi.\n\nSố tuổi của Lan là $x$ (tuổi) nên số tuổi của mẹ Lan là $x+20$ (tuổi).\n\nChọn B.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)"
+ },
+ {
+  "ma_cau": "T1080000002956",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x+4}{x-2}$ và $B=\\dfrac{2x}{x-4}+\\dfrac{-16x}{x^2-16}$ với $x\\neq 4$; $x\\neq -4$; $x\\neq 2$.\na) Tính giá trị của biểu thức $A$ khi $x=6$.\nb) Rút gọn biểu thức $B$.\nc) Đặt $P=A\\cdot B$. Tìm $x$ để $P=-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a thay số vào $A$; ý b quy đồng hai phân thức với mẫu chung $(x-4)(x+4)$ rồi rút gọn; ý c dùng kết quả ý b để rút gọn tích $A\\cdot B$, sau đó giải phương trình.\n\n**Bước 1.** Ý a: kiểm tra $x=6$ thoả mãn điều kiện rồi thay vào biểu thức $A$.\n\n**Bước 2.** Ý b: phân tích mẫu $x^2-16$ thành tích, quy đồng hai phân thức về mẫu chung.\n\n**Bước 3.** Ý b: cộng hai tử thức, đặt nhân tử chung ở tử rồi rút gọn với mẫu.\n\n**Bước 4.** Ý c: nhân $A$ với $B$ đã rút gọn, các nhân tử giống nhau ở tử và mẫu sẽ triệt tiêu.\n\n**Bước 5.** Ý c: đặt $P=-2$, quy đồng khử mẫu, giải phương trình bậc nhất rồi đối chiếu điều kiện.\n\n**Chú ý:** giá trị tìm được ở ý c phải khác $4$, $-4$ và $2$ thì mới nhận.\n\n**Phần 2. Trình bày**\n\na) Với $x=6$ (thoả mãn điều kiện) ta có:\n\n$A=\\dfrac{6+4}{6-2}=\\dfrac{10}{4}=\\dfrac{5}{2}$\n\nVậy khi $x=6$ thì $A=\\dfrac{5}{2}$.\n\nb) Vì $x^2-16=(x-4)(x+4)$ nên:\n\n$B=\\dfrac{2x(x+4)}{(x-4)(x+4)}-\\dfrac{16x}{(x-4)(x+4)}$\n\n$=\\dfrac{2x^2+8x-16x}{(x-4)(x+4)}$\n\n$=\\dfrac{2x^2-8x}{(x-4)(x+4)}$\n\n$=\\dfrac{2x(x-4)}{(x-4)(x+4)}$\n\n$=\\dfrac{2x}{x+4}$\n\nVậy $B=\\dfrac{2x}{x+4}$.\n\nc) Ta có:\n\n$P=A\\cdot B=\\dfrac{x+4}{x-2}\\cdot\\dfrac{2x}{x+4}=\\dfrac{2x}{x-2}$\n\n$P=-2$ nên $\\dfrac{2x}{x-2}=-2$.\n\nVới $x\\neq 2$, nhân hai vế với $x-2$ ta được:\n\n$2x=-2(x-2)$\n\n$2x=-2x+4$\n\n$4x=4$\n\n$x=1$\n\nGiá trị $x=1$ thoả mãn điều kiện $x\\neq 4$, $x\\neq -4$, $x\\neq 2$.\n\nVậy $x=1$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)"
+ },
+ {
+  "ma_cau": "T1080000002957",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $3(x-1)+2=x+5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là phương trình bậc nhất một ẩn: phá ngoặc, chuyển các hạng tử chứa $x$ về một vế, hằng số về vế kia.\n\n**Bước 1.** Phá ngoặc bằng cách nhân $3$ với từng hạng tử trong ngoặc rồi thu gọn vế trái.\n\n**Bước 2.** Chuyển hạng tử chứa $x$ sang một vế, hạng tử tự do sang vế còn lại, nhớ đổi dấu khi chuyển vế.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ rồi kết luận nghiệm.\n\n**Phần 2. Trình bày**\n\n$3(x-1)+2=x+5$\n\n$3x-3+2=x+5$\n\n$3x-1=x+5$\n\n$3x-x=5+1$\n\n$2x=6$\n\n$x=3$\n\nVậy phương trình có nghiệm $x=3$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)"
+ },
+ {
+  "ma_cau": "T1080000002958",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{2x-1}{4}-\\dfrac{x-2}{3}=\\dfrac{x+5}{12}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình có các mẫu là số nên khử mẫu bằng cách nhân hai vế với mẫu chung nhỏ nhất.\n\n**Bước 1.** Tìm mẫu chung của các phân số ở hai vế rồi nhân cả hai vế với mẫu chung đó để khử mẫu.\n\n**Bước 2.** Phá ngoặc, chú ý dấu trừ đứng trước phân số thứ hai làm đổi dấu cả hai hạng tử trong ngoặc.\n\n**Bước 3.** Thu gọn rồi chuyển vế để tìm $x$, sau đó kết luận nghiệm.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2x-1}{4}-\\dfrac{x-2}{3}=\\dfrac{x+5}{12}$\n\nNhân hai vế với $12$, ta được:\n\n$3(2x-1)-4(x-2)=x+5$\n\n$6x-3-4x+8=x+5$\n\n$2x+5=x+5$\n\n$2x-x=5-5$\n\n$x=0$\n\nVậy phương trình có nghiệm $x=0$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)"
+ },
+ {
+  "ma_cau": "T1080000002959",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình\nMột tổ sản xuất theo kế hoạch mỗi ngày phải sản xuất 50 sản phẩm. Khi thực hiện, mỗi ngày tổ sản xuất được 60 sản phẩm, do đó tổ đã hoàn thành trước kế hoạch 2 ngày. Hỏi theo kế hoạch tổ phải sản xuất bao nhiêu sản phẩm?",
+  "dap_an": "600",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng số sản phẩm không đổi nên thời gian = số sản phẩm : năng suất mỗi ngày; thời gian theo kế hoạch lớn hơn thời gian thực tế đúng 2 ngày.\n\n**Bước 1.** Chọn ẩn là tổng số sản phẩm theo kế hoạch và nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu thị thời gian theo kế hoạch và thời gian thực tế qua ẩn, dùng năng suất mỗi ngày tương ứng.\n\n**Bước 3.** Lập phương trình từ quan hệ thời gian kế hoạch hơn thời gian thực tế $2$ ngày.\n\n**Bước 4.** Giải phương trình, đối chiếu điều kiện rồi trả lời đúng câu hỏi.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm tổ phải sản xuất theo kế hoạch là $x$ (sản phẩm), $x>0$.\n\nThời gian sản xuất theo kế hoạch là $\\dfrac{x}{50}$ (ngày).\n\nThời gian sản xuất theo thực tế là $\\dfrac{x}{60}$ (ngày).\n\nVì tổ hoàn thành trước kế hoạch 2 ngày nên ta có phương trình:\n\n$\\dfrac{x}{50}-\\dfrac{x}{60}=2$\n\nNhân hai vế với $300$, ta được:\n\n$6x-5x=600$\n\n$x=600$\n\nGiá trị $x=600$ thoả mãn điều kiện.\n\nVậy theo kế hoạch tổ phải sản xuất 600 sản phẩm.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)"
+ },
+ {
+  "ma_cau": "T1080000002960",
+  "loai": "tu_luan",
+  "de": "Một công viên được thiết kế một khu đất hình tam giác đều $ABC$ có cạnh $8$ m. Ban quản lý muốn xây một bồn hoa hình chữ nhật $MNPQ$ bên trong khu đất sao cho đỉnh $M$ và đỉnh $N$ nằm trên cạnh $BC$, đỉnh $P$ và đỉnh $Q$ theo thứ tự nằm trên cạnh $AC$ và cạnh $AB$ (hình vẽ). Hỏi diện tích lớn nhất của bồn hoa có thể xây được là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt một đoạn trên đáy làm ẩn, dùng tam giác đồng dạng để biểu thị hai kích thước của hình chữ nhật theo ẩn, rồi đưa diện tích về dạng $a(x-b)^2+c$ để tìm giá trị lớn nhất.\n\n**Bước 1.** Kẻ đường cao $AH$ của tam giác đều, dùng định lí Pythagore để tính $AH$ và nhận xét $H$ là trung điểm của $BC$.\n\n**Bước 2.** Đặt $BM=x$ rồi chứng minh hai tam giác vuông $BQM$ và $CPN$ bằng nhau để suy ra $MN=8-2x$.\n\n**Bước 3.** Chứng minh $\\triangle BQM\\backsim\\triangle BAH$ để biểu thị $QM$ theo $x$.\n\n**Bước 4.** Lập diện tích $S$ của hình chữ nhật theo $x$ rồi biến đổi thành một bình phương cộng một hằng số.\n\n**Bước 5.** Dùng tính chất bình phương không âm để chỉ ra giá trị lớn nhất của $S$ và giá trị $x$ đạt được, nhớ kiểm tra điều kiện của $x$.\n\n**Chú ý:** hệ số của $x^2$ là số âm nên diện tích có giá trị lớn nhất chứ không có giá trị nhỏ nhất.\n\n**Phần 2. Trình bày**\n\nKẻ đường cao $AH$ của tam giác đều $ABC$.\n\nVì $\\triangle ABC$ đều nên $H$ là trung điểm của $BC$, do đó $BH=HC=\\dfrac{8}{2}=4$ (m).\n\nXét $\\triangle ABH$ vuông tại $H$, theo định lí Pythagore ta có:\n\n$AH^2=AB^2-BH^2=64-16=48$\n\nVì $(4\\sqrt{3})^2=16\\cdot 3=48$ và $4\\sqrt{3}>0$ nên $AH=4\\sqrt{3}$ (m).\n\nĐặt $BM=x$ (m), $0<x<4$.\n\nVì $\\widehat{B}=\\widehat{C}=60^\\circ$ ($\\triangle ABC$ đều) nên trong hai tam giác vuông $BQM$, $CPN$:\n\n$\\widehat{BQM}=90^\\circ-60^\\circ=30^\\circ$ và $\\widehat{CPN}=90^\\circ-60^\\circ=30^\\circ$.\n\nXét $\\triangle BQM$ và $\\triangle CPN$ có:\n\n$\\widehat{BMQ}=\\widehat{CNP}=90^\\circ$\n\n$QM=PN$ (hai cạnh đối của hình chữ nhật $MNPQ$)\n\n$\\widehat{BQM}=\\widehat{CPN}=30^\\circ$ (cmt)\n\nDo đó $\\triangle BQM=\\triangle CPN$ (g.c.g).\n\nSuy ra $CN=BM=x$ (hai cạnh tương ứng).\n\nDo đó $MN=BC-BM-CN=8-2x$ (m).\n\nXét $\\triangle BQM$ và $\\triangle BAH$ có:\n\n$\\widehat{BMQ}=\\widehat{BHA}=90^\\circ$\n\n$\\widehat{B}$ chung\n\nDo đó $\\triangle BQM\\backsim\\triangle BAH$ (g.g).\n\nSuy ra $\\dfrac{QM}{AH}=\\dfrac{BM}{BH}$, nên $QM=\\dfrac{AH\\cdot BM}{BH}=\\dfrac{4\\sqrt{3}\\cdot x}{4}=x\\sqrt{3}$ (m).\n\nDiện tích bồn hoa là:\n\n$S=MN\\cdot QM=(8-2x)\\cdot x\\sqrt{3}=-2\\sqrt{3}x^2+8\\sqrt{3}x$\n\n$S=-2\\sqrt{3}(x^2-4x)=-2\\sqrt{3}(x^2-4x+4)+8\\sqrt{3}=-2\\sqrt{3}(x-2)^2+8\\sqrt{3}$\n\nVì $(x-2)^2\\ge 0$ nên $-2\\sqrt{3}(x-2)^2\\le 0$, suy ra $S\\le 8\\sqrt{3}$.\n\nDấu \"=\" xảy ra khi $x-2=0$, tức là $x=2$ (thoả mãn $0<x<4$).\n\nVậy diện tích lớn nhất của bồn hoa là $8\\sqrt{3}$ ($m^2$), đạt được khi $BM=2$ m.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)"
+ },
+ {
+  "ma_cau": "T1080000002961",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x+1}{x+2}$ và $B=\\dfrac{x}{x-2}-\\dfrac{6}{x+2}+\\dfrac{8}{4-x^2}$ với $x\\neq 2$; $x\\neq -2$.\n1) Tính giá trị của biểu thức $A$ khi $x=-3$.\n2) Chứng minh $B=\\dfrac{x-2}{x+2}$.\n3) Xét biểu thức $P=A:B$. Tìm $x$ để $P=\\dfrac{-3x-4}{8}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý 2 quy đồng ba phân thức với mẫu chung $(x-2)(x+2)$, chú ý $4-x^2$ là số đối của $x^2-4$; ý 3 dùng kết quả ý 2 để rút gọn $P$ rồi giải phương trình.\n\n**Bước 1.** Ý 1: kiểm tra $x=-3$ thoả mãn điều kiện rồi thay vào biểu thức $A$.\n\n**Bước 2.** Ý 2: đổi mẫu của phân thức thứ ba thành $x^2-4$ bằng cách đổi dấu, phân tích $x^2-4$ thành tích rồi quy đồng.\n\n**Bước 3.** Ý 2: cộng trừ các tử thức, nhận ra tử là một bình phương rồi rút gọn với mẫu để được kết quả cần chứng minh.\n\n**Bước 4.** Ý 3: lập $P=A:B$ bằng cách nhân $A$ với phân thức nghịch đảo của $B$, rồi rút gọn.\n\n**Bước 5.** Ý 3: cho $P$ bằng giá trị đề bài, nhân chéo khử mẫu, đưa về phương trình tích và đối chiếu điều kiện để loại nghiệm không thoả mãn.\n\n**Chú ý:** $B$ phải khác $0$ thì $P=A:B$ mới xác định, và nghiệm tìm được vẫn phải thoả mãn điều kiện của đề.\n\n**Phần 2. Trình bày**\n\n1) Với $x=-3$ (thoả mãn điều kiện) ta có:\n\n$A=\\dfrac{-3+1}{-3+2}=\\dfrac{-2}{-1}=2$\n\nVậy khi $x=-3$ thì $A=2$.\n\n2) Vì $4-x^2=-(x-2)(x+2)$ nên:\n\n$B=\\dfrac{x(x+2)}{(x-2)(x+2)}-\\dfrac{6(x-2)}{(x+2)(x-2)}-\\dfrac{8}{(x-2)(x+2)}$\n\n$=\\dfrac{x^2+2x-6x+12-8}{(x-2)(x+2)}$\n\n$=\\dfrac{x^2-4x+4}{(x-2)(x+2)}$\n\n$=\\dfrac{(x-2)^2}{(x-2)(x+2)}$\n\n$=\\dfrac{x-2}{x+2}$\n\nVậy $B=\\dfrac{x-2}{x+2}$.\n\n3) Ta có:\n\n$P=A:B=\\dfrac{x+1}{x+2}:\\dfrac{x-2}{x+2}=\\dfrac{x+1}{x+2}\\cdot\\dfrac{x+2}{x-2}=\\dfrac{x+1}{x-2}$\n\n$P=\\dfrac{-3x-4}{8}$ nên $\\dfrac{x+1}{x-2}=\\dfrac{-3x-4}{8}$.\n\nVới $x\\neq 2$, $x\\neq -2$, nhân chéo ta được:\n\n$8(x+1)=(-3x-4)(x-2)$\n\n$8x+8=-3x^2+6x-4x+8$\n\n$8x+8=-3x^2+2x+8$\n\n$3x^2+6x=0$\n\n$3x(x+2)=0$\n\nSuy ra $x=0$ hoặc $x=-2$.\n\nGiá trị $x=-2$ không thoả mãn điều kiện $x\\neq -2$ nên bị loại; giá trị $x=0$ thoả mãn điều kiện.\n\nVậy $x=0$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Nghĩa Tân, phường Nghĩa Đô, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002962",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=mx-2$ với $m$ là tham số, $m\\neq 0$.\n1) Tìm $m$ để đồ thị hàm số trên đi qua điểm $A(1;-3)$.\n2) Vẽ đồ thị hàm số khi $m=\\dfrac{1}{2}$, kí hiệu đồ thị hàm số là đường thẳng $(d)$. Gọi $M$ và $N$ lần lượt là giao điểm của đường thẳng $(d)$ với các trục $Ox$, $Oy$, $I$ là trung điểm của $MN$. Tính độ dài $MN$ và $OI$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** điểm thuộc đồ thị thì toạ độ của nó thoả mãn công thức hàm số; giao điểm với các trục có một toạ độ bằng $0$, và tam giác $OMN$ vuông tại $O$ nên dùng định lí Pythagore và tính chất trung tuyến ứng với cạnh huyền.\n\n**Bước 1.** Ý 1: thay toạ độ điểm $A$ vào công thức $y=mx-2$ để được phương trình ẩn $m$, giải rồi đối chiếu điều kiện $m\\neq 0$.\n\n**Bước 2.** Ý 2: tìm giao điểm của đường thẳng với trục $Oy$ (cho $x=0$) và với trục $Ox$ (cho $y=0$), rồi vẽ đường thẳng đi qua hai điểm đó.\n\n**Bước 3.** Ý 2: từ toạ độ $M$, $N$ suy ra độ dài $OM$, $ON$ là hai cạnh góc vuông của tam giác $OMN$.\n\n**Bước 4.** Ý 2: áp dụng định lí Pythagore cho tam giác vuông $OMN$ để tính $MN$.\n\n**Bước 5.** Ý 2: $OI$ là trung tuyến ứng với cạnh huyền nên $OI$ bằng nửa cạnh huyền.\n\n**Phần 2. Trình bày**\n\n1) Đồ thị hàm số $y=mx-2$ đi qua điểm $A(1;-3)$ nên thay $x=1$, $y=-3$ vào công thức ta được:\n\n$-3=m\\cdot 1-2$\n\n$m=-1$\n\nGiá trị $m=-1$ thoả mãn điều kiện $m\\neq 0$.\n\nVậy $m=-1$.\n\n2) Với $m=\\dfrac{1}{2}$ ta có $(d)$: $y=\\dfrac{1}{2}x-2$.\n\nCho $x=0$ thì $y=-2$, nên $(d)$ cắt trục $Oy$ tại $N(0;-2)$.\n\nCho $y=0$ thì $\\dfrac{1}{2}x-2=0$, suy ra $x=4$, nên $(d)$ cắt trục $Ox$ tại $M(4;0)$.\n\nVậy đồ thị $(d)$ là đường thẳng đi qua hai điểm $N(0;-2)$ và $M(4;0)$ (xem hình).\n\nVì $M$ thuộc $Ox$, $N$ thuộc $Oy$ nên $\\triangle OMN$ vuông tại $O$ với $OM=|4|=4$, $ON=|-2|=2$.\n\nTheo định lí Pythagore ta có:\n\n$MN^2=OM^2+ON^2=4^2+2^2=20$\n\nVì $(2\\sqrt{5})^2=4\\cdot 5=20$ và $2\\sqrt{5}>0$ nên $MN=2\\sqrt{5}$.\n\nVì $I$ là trung điểm của cạnh huyền $MN$ nên $OI=\\dfrac{MN}{2}=\\sqrt{5}$ (định lí trung tuyến ứng với cạnh huyền).\n\nVậy $MN=2\\sqrt{5}$ và $OI=\\sqrt{5}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Nghĩa Tân, phường Nghĩa Đô, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002963",
+  "loai": "tu_luan",
+  "de": "Một công ty dịch vụ truyền hình thông báo chi phí lắp đặt và sử dụng truyền hình như sau: chi phí lắp đặt là 150 nghìn đồng, cước hàng tháng là 120 nghìn đồng / 1 tháng.\nGọi $y$ (nghìn đồng) là chi phí sử dụng truyền hình của công ty trên sau $x$ (tháng) (bao gồm cả công lắp đặt).\na) Viết công thức biểu diễn $y$ theo $x$.\nb) Nhà bạn An sử dụng dịch vụ truyền hình trên và sau một số thời gian sử dụng đã phải trả cho công ty 870 nghìn đồng. Hỏi nhà bạn An sử dụng dịch vụ trong bao nhiêu tháng?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chi phí gồm phần cố định (tiền lắp đặt) cộng phần thay đổi theo thời gian (cước tháng nhân số tháng), nên $y$ là hàm số bậc nhất của $x$.\n\n**Bước 1.** Ý a: xác định khoản chi phí chỉ trả một lần và khoản chi phí tính theo từng tháng.\n\n**Bước 2.** Ý a: biểu thị cước của $x$ tháng bằng cước một tháng nhân $x$, rồi cộng với tiền lắp đặt để được công thức của $y$.\n\n**Bước 3.** Ý b: cho $y$ bằng số tiền đã trả rồi giải phương trình bậc nhất để tìm $x$.\n\n**Phần 2. Trình bày**\n\na) Chi phí sử dụng sau $x$ tháng gồm tiền lắp đặt $150$ nghìn đồng và tiền cước $120x$ nghìn đồng.\n\nDo đó $y=120x+150$.\n\nb) Nhà bạn An đã trả $870$ nghìn đồng nên $y=870$, tức là:\n\n$120x+150=870$\n\n$120x=720$\n\n$x=6$\n\nVậy nhà bạn An sử dụng dịch vụ trong 6 tháng.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Nghĩa Tân, phường Nghĩa Đô, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002964",
+  "loai": "tra_loi_ngan",
+  "de": "Một bể nước đang có chứa 800 lít nước. Người ta mở vòi nước để lấy nước sử dụng, mỗi phút vòi chảy ra được $k$ (lít) với $k>0$. Gọi $y$ (lít) là lượng nước còn lại trong bể sau $x$ phút mở vòi nước. Biết rằng $y$ là hàm số bậc nhất của $x$ có một phần đồ thị là tia $Am$ như hình vẽ bên. Hỏi sau bao lâu thì lượng nước trong bể giảm đi một nửa? (đơn vị: phút)",
+  "dap_an": "16",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hàm số bậc nhất $y=ax+b$ được xác định khi biết hai điểm của đồ thị; hai điểm này đọc được từ hình vẽ.\n\n**Bước 1.** Đọc trên hình toạ độ hai điểm của đồ thị: điểm $A$ trên trục tung và điểm $B$ có nét đứt.\n\n**Bước 2.** Thay toạ độ hai điểm đó vào công thức $y=ax+b$ để tìm $a$ và $b$, từ đó viết được công thức của $y$.\n\n**Bước 3.** Tính lượng nước còn lại khi giảm đi một nửa, rồi giải phương trình để tìm thời gian $x$.\n\n**Phần 2. Trình bày**\n\nVì $y$ là hàm số bậc nhất của $x$ nên $y=ax+b$ ($a\\neq 0$).\n\nĐồ thị đi qua $A(0;800)$ nên $b=800$.\n\nĐồ thị đi qua $B(6;650)$ nên $650=6a+800$, suy ra $a=-25$.\n\nDo đó $y=-25x+800$ (tức là mỗi phút vòi chảy ra $k=25$ lít).\n\nLượng nước giảm đi một nửa thì còn lại $800:2=400$ (lít), nên $y=400$:\n\n$-25x+800=400$\n\n$-25x=-400$\n\n$x=16$\n\nVậy sau $16$ phút thì lượng nước trong bể giảm đi một nửa.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Nghĩa Tân, phường Nghĩa Đô, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002965",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số lượng xe máy bán được (loại xe có giá chưa đến 50 triệu đồng/xe) và doanh thu mỗi ngày của một cửa hàng được ghi ở bảng sau:\nNgày 1: bán 8 xe, doanh thu 230 triệu đồng.\nNgày 2: bán 7 xe, doanh thu 300 triệu đồng.\nNgày 3: bán 6 xe, doanh thu 380 triệu đồng.\nNgày 4: bán 10 xe, doanh thu 480 triệu đồng.\nSố liệu trong bảng không hợp lý là:",
+  "lua_chon": [
+   "Doanh thu ngày 1",
+   "Doanh thu ngày 3",
+   "Doanh thu ngày 2",
+   "Doanh thu ngày 4"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi xe có giá chưa đến $50$ triệu đồng nên doanh thu mỗi ngày phải nhỏ hơn $50$ triệu đồng nhân với số xe bán được trong ngày.\n\n**Bước 1.** Từ điều kiện giá mỗi xe chưa đến $50$ triệu đồng, suy ra mức doanh thu tối đa có thể có của mỗi ngày theo số xe bán được.\n\n**Bước 2.** Tính mức doanh thu tối đa đó cho từng ngày trong bảng.\n\n**Bước 3.** So sánh doanh thu ghi trong bảng với mức tối đa để tìm ngày có số liệu vô lí.\n\n**Phần 2. Trình bày**\n\nVì mỗi xe có giá chưa đến $50$ triệu đồng nên doanh thu mỗi ngày phải nhỏ hơn $50\\cdot(\\text{số xe})$ triệu đồng.\n\nNgày 1: $50\\cdot 8=400>230$ nên hợp lý.\n\nNgày 2: $50\\cdot 7=350>300$ nên hợp lý.\n\nNgày 3: $50\\cdot 6=300<380$ nên không hợp lý.\n\nNgày 4: $50\\cdot 10=500>480$ nên hợp lý.\n\nVậy số liệu không hợp lý là doanh thu ngày 3.\n\nChọn B.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002966",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ hình 1 biểu diễn số máy cày trong năm xã A, B, C, D, E. Xã có số máy cày nhiều nhất là:",
+  "lua_chon": [
+   "Xã A",
+   "Xã B",
+   "Xã C",
+   "Xã D"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trong biểu đồ cột, cột nào cao nhất ứng với giá trị lớn nhất.\n\n**Bước 1.** Đọc số máy cày của từng xã trên đầu mỗi cột của biểu đồ.\n\n**Bước 2.** So sánh các số vừa đọc để tìm số lớn nhất.\n\n**Bước 3.** Xác định xã ứng với cột có số lớn nhất rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nTheo biểu đồ, số máy cày của các xã là: Xã A có $20$, Xã B có $45$, Xã C có $25$, Xã D có $20$, Xã E có $15$.\n\nSố lớn nhất là $45$, ứng với Xã B.\n\nChọn B.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002967",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ hình 1 biểu diễn số máy cày trong năm xã A, B, C, D, E. Tổng số máy cày ở năm xã là:",
+  "lua_chon": [
+   "$110$",
+   "$115$",
+   "$120$",
+   "$125$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng số máy cày của năm xã là tổng các số ghi trên đầu năm cột của biểu đồ.\n\n**Bước 1.** Đọc số máy cày của từng xã trên biểu đồ.\n\n**Bước 2.** Cộng năm số vừa đọc để được tổng số máy cày.\n\n**Bước 3.** Đối chiếu kết quả với các phương án.\n\n**Phần 2. Trình bày**\n\nTổng số máy cày ở năm xã là:\n\n$20+45+25+20+15=125$\n\nChọn D.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002968",
+  "loai": "trac_nghiem",
+  "de": "Lớp 8A có 24 nam và 18 nữ. Lớp phó lao động chọn một bạn để trực nhật trong một buổi học. Xác suất của biến cố \"Một bạn nữ trực nhật lớp trong một buổi học\" là:",
+  "lua_chon": [
+   "$\\dfrac{3}{7}$",
+   "$\\dfrac{4}{3}$",
+   "$\\dfrac{3}{4}$",
+   "$1$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** việc chọn một bạn trong lớp là ngẫu nhiên, mỗi bạn có khả năng được chọn như nhau, nên xác suất bằng số kết quả thuận lợi chia cho tổng số kết quả có thể.\n\n**Bước 1.** Tính số kết quả có thể xảy ra, tức là tổng số học sinh của lớp.\n\n**Bước 2.** Tìm số kết quả thuận lợi cho biến cố \"chọn được một bạn nữ\".\n\n**Bước 3.** Lập tỉ số rồi rút gọn, sau đó loại các phương án không hợp lý.\n\n**Chú ý:** xác suất của một biến cố luôn nằm trong đoạn từ $0$ đến $1$.\n\n**Phần 2. Trình bày**\n\nSố kết quả có thể xảy ra là $24+18=42$ (bạn).\n\nSố kết quả thuận lợi cho biến cố là số bạn nữ, bằng $18$.\n\nXác suất của biến cố là $\\dfrac{18}{42}=\\dfrac{3}{7}$.\n\nChọn A.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002969",
+  "loai": "tu_luan",
+  "de": "Ghi chữ cái Đ hoặc S ở mỗi ý A, B. Trong hộp có 6 tấm thẻ cùng loại được đánh số lần lượt là $2$; $3$; $5$; $6$; $11$; $17$. Lấy ngẫu nhiên một tấm thẻ từ hộp. Xác suất của biến cố \"Số ghi trên thẻ là số chẵn\" là:\nA. $\\dfrac{1}{3}$\nB. $\\dfrac{2}{3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể, mỗi tấm thẻ có khả năng được lấy như nhau.\n\n**Bước 1.** Đếm tổng số tấm thẻ trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Liệt kê các số chẵn trong sáu số đã cho để biết số kết quả thuận lợi.\n\n**Bước 3.** Lập tỉ số rồi rút gọn, sau đó so sánh với từng ý A, B để kết luận Đúng hay Sai.\n\n**Phần 2. Trình bày**\n\nCó $6$ kết quả có thể xảy ra, đó là các số $2$; $3$; $5$; $6$; $11$; $17$.\n\nCác kết quả thuận lợi cho biến cố \"Số ghi trên thẻ là số chẵn\" là $2$ và $6$, tức là có $2$ kết quả.\n\nXác suất của biến cố là $\\dfrac{2}{6}=\\dfrac{1}{3}$.\n\nÝ A: $\\dfrac{1}{3}$ là xác suất đúng. Đúng.\n\nÝ B: $\\dfrac{2}{3}$ khác $\\dfrac{1}{3}$. Sai.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002970",
+  "loai": "tra_loi_ngan",
+  "de": "Biểu đồ hình quạt tròn ở Hình 3 biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn loại quả yêu thích nhất trong năm loại: na, nho, bưởi, nhãn, xoài, của các học sinh khối lớp 7 một trường trung học cơ sở. Mỗi học sinh chỉ được chọn một loại quả khi được hỏi ý kiến. Giá trị của $x$ là: …",
+  "dap_an": "25",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi học sinh chỉ chọn một loại quả nên tổng các tỉ số phần trăm của năm hình quạt bằng $100\\%$.\n\n**Bước 1.** Đọc trên biểu đồ tỉ số phần trăm của bốn hình quạt đã biết.\n\n**Bước 2.** Cộng bốn tỉ số phần trăm đó lại.\n\n**Bước 3.** Lấy $100\\%$ trừ đi tổng vừa tìm để được phần trăm của hình quạt còn lại, tức giá trị $x$.\n\n**Phần 2. Trình bày**\n\nTổng các tỉ số phần trăm của năm loại quả bằng $100\\%$ nên:\n\n$x\\%=100\\%-(15\\%+35\\%+15\\%+10\\%)=100\\%-75\\%=25\\%$\n\nVậy $x=25$.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002971",
+  "loai": "tu_luan",
+  "de": "Hình 5 mô tả một đĩa tròn bằng bìa cứng được chia thành tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$, chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\na) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại.\nb) Tính xác suất của biến cố $B$: \"Chiếc kim chỉ vào hình quạt ghi số nhỏ hơn $3$\".\nc) Tính xác suất của biến cố $C$: \"Chiếc kim chỉ vào hình quạt ghi số là ước của $8$\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tám hình quạt bằng nhau nên mỗi số có khả năng được chỉ vào như nhau; xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể.\n\n**Bước 1.** Ý a: liệt kê tất cả các số ghi trên đĩa thành một tập hợp.\n\n**Bước 2.** Ý b: tìm các số nhỏ hơn $3$ trong tập hợp $A$ để đếm số kết quả thuận lợi.\n\n**Bước 3.** Ý c: liệt kê các ước của $8$ nằm trong tập hợp $A$ rồi đếm số kết quả thuận lợi.\n\n**Bước 4.** Ý b, c: lập tỉ số số kết quả thuận lợi trên tổng số kết quả có thể rồi rút gọn.\n\n**Phần 2. Trình bày**\n\na) Các kết quả có thể xảy ra là các số ghi trên đĩa, nên $A=\\{1;2;3;4;5;6;7;8\\}$.\n\nb) Có $8$ kết quả có thể xảy ra với khả năng như nhau.\n\nCác kết quả thuận lợi cho biến cố $B$ là $1$; $2$, tức là có $2$ kết quả.\n\nDo đó $P(B)=\\dfrac{2}{8}=\\dfrac{1}{4}$.\n\nc) Các ước của $8$ là $1$; $2$; $4$; $8$.\n\nCác kết quả thuận lợi cho biến cố $C$ là $1$; $2$; $4$; $8$, tức là có $4$ kết quả.\n\nDo đó $P(C)=\\dfrac{4}{8}=\\dfrac{1}{2}$.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002972",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây cho thông tin về số vé đã bán được vào các ngày trong tuần từ 13/2 đến 19/2 (từ thứ Hai đến Chủ nhật) tại một phòng chiếu phim:\na) Lập bảng thống kê số lượng vé bán ra trong các ngày theo mẫu sau (hàng \"Thứ\" gồm: Thứ hai, Thứ ba, Thứ tư, Thứ năm, Thứ sáu, Thứ bảy, Chủ nhật; hàng \"Số vé (vé)\" để trống cần điền): …\nb) Chênh lệch giữa ngày bán được nhiều nhất so với ngày ít nhất là bao nhiêu vé?\nc) Tính tỉ số phần trăm của số vé bán được trong ngày thứ tư và số vé bán được trong ngày thứ 3 (làm tròn đến chữ số thập phân thứ nhất).\nd) Theo tính toán, nếu trong tuần trung bình mỗi ngày bán được trên 145 vé thì việc kinh doanh sẽ có lãi. Trưởng phòng thông báo: \"Trong tuần từ 13/2 đến 19/2 việc kinh doanh của phòng chiếu có lãi\". Theo em thông báo của trưởng phòng đó đúng hay sai?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng số liệu ghi trên từng điểm của biểu đồ đường, sau đó lập bảng và tính chênh lệch, tỉ số phần trăm và số trung bình từ bảng.\n\n**Bước 1.** Ý a: đọc số vé ghi trên mỗi điểm của biểu đồ và điền vào bảng theo thứ tự các ngày trong tuần.\n\n**Bước 2.** Ý b: tìm số vé nhiều nhất và ít nhất trong bảng rồi lấy hiệu hai số này.\n\n**Bước 3.** Ý c: lập tỉ số hai số vé của hai ngày theo đúng thứ tự đề bài, nhân với $100\\%$ và làm tròn đến chữ số thập phân thứ nhất.\n\n**Bước 4.** Ý d: tính tổng số vé cả tuần, chia cho $7$ để được trung bình mỗi ngày rồi so với $145$.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê số vé bán được trong các ngày (hàng \"Số vé (vé)\" điền lần lượt):\n\nThứ hai: $123$; Thứ ba: $105$; Thứ tư: $151$; Thứ năm: $129$; Thứ sáu: $166$; Thứ bảy: $187$; Chủ nhật: $175$.\n\nb) Ngày bán được nhiều nhất là Thứ bảy với $187$ vé, ngày bán được ít nhất là Thứ ba với $105$ vé.\n\nChênh lệch là $187-105=82$ (vé).\n\nc) Tỉ số phần trăm của số vé bán được trong ngày Thứ tư và ngày Thứ ba là:\n\n$\\dfrac{151}{105}\\cdot 100\\%\\approx 143{,}8\\%$\n\nd) Tổng số vé bán được trong tuần là $123+105+151+129+166+187+175=1036$ (vé).\n\nSố vé trung bình mỗi ngày là $1036:7=148$ (vé).\n\nVì $148>145$ nên việc kinh doanh trong tuần có lãi.\n\nVậy thông báo của trưởng phòng là đúng.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002973",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $abc=2025$. Tính giá trị của biểu thức $A=\\dfrac{2025a}{ab+2025a+2025}+\\dfrac{b}{bc+b+2025}+\\dfrac{c}{ac+c+1}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay số $2025$ bằng tích $abc$ để mỗi mẫu thức đều có thể đặt nhân tử chung, từ đó đưa ba phân thức về cùng một mẫu $ac+c+1$.\n\n**Bước 1.** Nhận xét $abc=2025$ nên $a$, $b$, $c$ đều khác $0$, rồi thay $2025$ bằng $abc$ ở phân thức thứ nhất.\n\n**Bước 2.** Đặt nhân tử chung ở mẫu và tử của phân thức thứ nhất rồi rút gọn để mẫu trở thành $ac+c+1$.\n\n**Bước 3.** Làm tương tự với phân thức thứ hai: thay $2025$ bằng $abc$, đặt nhân tử chung $b$ ở mẫu rồi rút gọn.\n\n**Bước 4.** Cộng ba phân thức đã có cùng mẫu thức và rút gọn kết quả.\n\n**Chú ý:** mẫu thức $ac+c+1$ phải khác $0$ vì biểu thức $A$ xác định.\n\n**Phần 2. Trình bày**\n\nVì $abc=2025$ nên $a$, $b$, $c$ đều khác $0$.\n\nPhân thức thứ nhất:\n\n$\\dfrac{2025a}{ab+2025a+2025}=\\dfrac{a\\cdot abc}{ab+a\\cdot abc+abc}=\\dfrac{a^2bc}{ab(1+ac+c)}=\\dfrac{ac}{ac+c+1}$\n\nPhân thức thứ hai:\n\n$\\dfrac{b}{bc+b+2025}=\\dfrac{b}{bc+b+abc}=\\dfrac{b}{b(c+1+ac)}=\\dfrac{1}{ac+c+1}$\n\nDo đó:\n\n$A=\\dfrac{ac}{ac+c+1}+\\dfrac{1}{ac+c+1}+\\dfrac{c}{ac+c+1}=\\dfrac{ac+1+c}{ac+c+1}=1$\n\nVậy $A=1$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000002974",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{2x-3}{x-3}-\\dfrac{x}{x-3}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai phân thức có cùng mẫu nên trừ hai tử thức, giữ nguyên mẫu rồi rút gọn.\n\n**Bước 1.** Nhận ra hai phân thức có cùng mẫu thức $x-3$ nên không cần quy đồng mẫu.\n\n**Bước 2.** Trừ hai tử thức với nhau, nhớ đổi dấu hạng tử khi bỏ ngoặc, rồi thu gọn tử thức.\n\n**Bước 3.** Rút gọn phân thức bằng cách chia cả tử và mẫu cho nhân tử chung $x-3$.\n\n**Chú ý:** Chỉ được rút gọn khi nhân tử chung khác $0$, tức là $x\\neq3$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq3$.\n\n$\\dfrac{2x-3}{x-3}-\\dfrac{x}{x-3}$\n\n$=\\dfrac{2x-3-x}{x-3}$\n\n$=\\dfrac{x-3}{x-3}$\n\n$=1$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002975",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x-2}{x}\\cdot\\dfrac{4xy}{x^2-4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nhân hai phân thức bằng cách nhân tử với tử, mẫu với mẫu rồi phân tích để rút gọn nhân tử chung.\n\n**Bước 1.** Phân tích mẫu thức $x^2-4$ thành tích hai nhân tử để thấy các nhân tử có thể rút gọn.\n\n**Bước 2.** Viết tích hai phân thức thành một phân thức, đặt điều kiện để các mẫu khác $0$.\n\n**Bước 3.** Chia cả tử và mẫu cho các nhân tử chung $x$ và $x-2$ để được phân thức tối giản.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq0$ và $x\\neq\\pm2$.\n\n$\\dfrac{x-2}{x}\\cdot\\dfrac{4xy}{x^2-4}$\n\n$=\\dfrac{x-2}{x}\\cdot\\dfrac{4xy}{(x-2)(x+2)}$\n\n$=\\dfrac{4xy(x-2)}{x(x-2)(x+2)}$\n\n$=\\dfrac{4y}{x+2}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002976",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $M=\\dfrac{x-1}{x+3}+\\dfrac{2}{x-3}+\\dfrac{x^2+3}{9-x^2}$ và $N=\\dfrac{-2}{x+6}$, với $x\\neq\\pm3$; $x\\neq-6$.\na) Tính giá trị của biểu thức $N$ khi $x=6$.\nb) Chứng minh $M=\\dfrac{-2}{x+3}$.\nc) Cho $A=M:N$. Tìm $x$ nguyên để biểu thức $A$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Rút gọn $M$ ở ý b rồi dùng kết quả đó lập $A$ ở ý c, đưa $A$ về dạng một số nguyên cộng một phân số có tử là hằng số.\n\n**Bước 1.** Ý a: thay $x=6$ vào $N$ sau khi kiểm tra giá trị này thỏa mãn điều kiện, rồi tính.\n\n**Bước 2.** Ý b: đổi mẫu $9-x^2$ thành $-(x^2-9)$ để ba phân thức có mẫu chung là $(x+3)(x-3)$.\n\n**Bước 3.** Ý b: quy đồng, cộng các tử thức, thu gọn rồi đặt nhân tử chung ở tử để rút gọn với mẫu.\n\n**Bước 4.** Ý c: viết $A=M:N$ thành phép nhân với phân thức nghịch đảo, rút gọn rồi tách phần nguyên của $A$.\n\n**Bước 5.** Ý c: tìm các ước nguyên của hằng số ở tử để suy ra $x$, rồi loại các giá trị không thỏa điều kiện.\n\n**Phần 2. Trình bày**\n\na)\n\nVới $x=6$ (thỏa mãn điều kiện) ta có:\n\n$N=\\dfrac{-2}{6+6}$\n\n$=\\dfrac{-2}{12}$\n\n$=-\\dfrac{1}{6}$.\n\nVậy $N=-\\dfrac{1}{6}$ khi $x=6$.\n\nb)\n\nVới $x\\neq\\pm3$ ta có:\n\n$M=\\dfrac{x-1}{x+3}+\\dfrac{2}{x-3}+\\dfrac{x^2+3}{9-x^2}$\n\n$=\\dfrac{x-1}{x+3}+\\dfrac{2}{x-3}-\\dfrac{x^2+3}{x^2-9}$\n\n$=\\dfrac{(x-1)(x-3)+2(x+3)-(x^2+3)}{(x+3)(x-3)}$\n\n$=\\dfrac{x^2-3x-x+3+2x+6-x^2-3}{(x+3)(x-3)}$\n\n$=\\dfrac{-2x+6}{(x+3)(x-3)}$\n\n$=\\dfrac{-2(x-3)}{(x+3)(x-3)}$\n\n$=\\dfrac{-2}{x+3}$.\n\nVậy $M=\\dfrac{-2}{x+3}$.\n\nc)\n\nVới $x\\neq\\pm3$ và $x\\neq-6$ ta có:\n\n$A=M:N=\\dfrac{-2}{x+3}:\\dfrac{-2}{x+6}$\n\n$=\\dfrac{-2}{x+3}\\cdot\\dfrac{x+6}{-2}$\n\n$=\\dfrac{x+6}{x+3}$\n\n$=\\dfrac{(x+3)+3}{x+3}$\n\n$=1+\\dfrac{3}{x+3}$.\n\nVới $x$ nguyên, $A$ nhận giá trị nguyên khi $\\dfrac{3}{x+3}$ nguyên, tức là $x+3$ là ước nguyên của $3$.\n\nSuy ra $x+3\\in\\{-3;-1;1;3\\}$.\n\nVới $x+3=-3$ thì $x=-6$ (loại vì $x\\neq-6$).\n\nVới $x+3=-1$ thì $x=-4$ (thỏa mãn).\n\nVới $x+3=1$ thì $x=-2$ (thỏa mãn).\n\nVới $x+3=3$ thì $x=0$ (thỏa mãn).\n\nVậy $x=-4$, $x=-2$ hoặc $x=0$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002977",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $-6+7x=1-(2+3x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bỏ ngoặc, chuyển các hạng tử chứa $x$ về một vế rồi chia hai vế cho hệ số của $x$.\n\n**Bước 1.** Bỏ dấu ngoặc ở vế phải, chú ý đổi dấu mọi hạng tử trong ngoặc vì có dấu trừ đứng trước.\n\n**Bước 2.** Thu gọn hai vế, rồi chuyển hạng tử chứa $x$ sang một vế và số hạng tự do sang vế kia.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm nghiệm và kết luận.\n\n**Chú ý:** Khi chuyển một hạng tử sang vế khác phải đổi dấu hạng tử đó.\n\n**Phần 2. Trình bày**\n\n$-6+7x=1-(2+3x)$\n\n$-6+7x=1-2-3x$\n\n$-6+7x=-1-3x$\n\n$7x+3x=-1+6$\n\n$10x=5$\n\n$x=\\dfrac{5}{10}=\\dfrac{1}{2}$.\n\nVậy phương trình có nghiệm $x=\\dfrac{1}{2}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002978",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{3x+2}{5}-\\dfrac{x+1}{15}=\\dfrac{5}{3}+2x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Quy đồng mẫu hai vế rồi khử mẫu để đưa phương trình về dạng bậc nhất $ax=b$.\n\n**Bước 1.** Tìm mẫu chung của các phân số trong phương trình, đó là $15$.\n\n**Bước 2.** Quy đồng mọi hạng tử về mẫu $15$ rồi nhân hai vế với $15$ để khử mẫu.\n\n**Bước 3.** Bỏ ngoặc, thu gọn, chuyển vế để đưa về dạng $ax=b$.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm nghiệm rồi kết luận.\n\n**Chú ý:** Khi khử mẫu phải nhân cả hạng tử $2x$ (không có mẫu) với mẫu chung.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{3x+2}{5}-\\dfrac{x+1}{15}=\\dfrac{5}{3}+2x$\n\n$\\dfrac{3(3x+2)}{15}-\\dfrac{x+1}{15}=\\dfrac{25}{15}+\\dfrac{30x}{15}$\n\n$3(3x+2)-(x+1)=25+30x$\n\n$9x+6-x-1=25+30x$\n\n$8x+5=25+30x$\n\n$8x-30x=25-5$\n\n$-22x=20$\n\n$x=-\\dfrac{20}{22}=-\\dfrac{10}{11}$.\n\nVậy phương trình có nghiệm $x=-\\dfrac{10}{11}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002979",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình.\nMột xe du lịch đi từ thành phố $A$ đến thành phố $B$ với vận tốc trung bình $70$ km/h, sau khi tham quan $2$ tiếng rưỡi tại $B$, xe du lịch trở về điểm xuất phát với vận tốc trung bình $80$ km/h. Tổng thời gian đi, thời gian tham quan và thời gian về là $17$ giờ $30$ phút. Tính quãng đường giữa thành phố $A$ và thành phố $B$ (đơn vị km).",
+  "dap_an": "560",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chọn quãng đường $AB$ làm ẩn, biểu thị thời gian đi và thời gian về theo ẩn rồi lập phương trình từ tổng thời gian.\n\n**Bước 1.** Gọi quãng đường $AB$ là $x$ (km), đặt điều kiện cho $x$ và đổi các khoảng thời gian ra đơn vị giờ.\n\n**Bước 2.** Dùng công thức thời gian bằng quãng đường chia vận tốc để biểu thị thời gian đi và thời gian về theo $x$.\n\n**Bước 3.** Lập phương trình: thời gian đi cộng thời gian tham quan cộng thời gian về bằng tổng thời gian đề cho.\n\n**Bước 4.** Giải phương trình bằng cách quy đồng khử mẫu, đối chiếu điều kiện rồi kết luận quãng đường.\n\n**Chú ý:** Thời gian tham quan cũng nằm trong tổng thời gian nên phải đưa vào phương trình.\n\n**Phần 2. Trình bày**\n\nGọi quãng đường giữa thành phố $A$ và $B$ là $x$ (km), $x>0$.\n\nThời gian đi từ $A$ đến $B$ là $\\dfrac{x}{70}$ (giờ).\n\nThời gian về từ $B$ đến $A$ là $\\dfrac{x}{80}$ (giờ).\n\nThời gian tham quan là $2$ giờ $30$ phút $=\\dfrac{5}{2}$ giờ.\n\nTổng thời gian là $17$ giờ $30$ phút $=\\dfrac{35}{2}$ giờ.\n\nTa có phương trình:\n\n$\\dfrac{x}{70}+\\dfrac{5}{2}+\\dfrac{x}{80}=\\dfrac{35}{2}$\n\n$\\dfrac{8x}{560}+\\dfrac{1400}{560}+\\dfrac{7x}{560}=\\dfrac{9800}{560}$\n\n$8x+1400+7x=9800$\n\n$15x=8400$\n\n$x=560$ (thỏa mãn điều kiện).\n\nVậy quãng đường giữa thành phố $A$ và thành phố $B$ là $560$ km.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002980",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a$, $b$, $c$ đôi một khác nhau thỏa mãn $ab+bc+ca=1$. Tính giá trị của biểu thức $M=\\dfrac{(a^2+2bc-1)(b^2+2ac-1)(c^2+2ab-1)}{(a-b)^2(b-c)^2(c-a)^2}$.",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thay hằng số $1$ trong mỗi thừa số ở tử bằng $ab+bc+ca$ để mỗi thừa số phân tích được thành tích hai hiệu giống nhân tử ở mẫu.\n\n**Bước 1.** Thay $1=ab+bc+ca$ vào thừa số $a^2+2bc-1$ rồi thu gọn để chuẩn bị nhóm hạng tử.\n\n**Bước 2.** Nhóm hạng tử và đặt nhân tử chung để phân tích thừa số này thành tích hai nhân tử, rồi làm tương tự hai thừa số còn lại.\n\n**Bước 3.** Nhân ba tích với nhau và đổi dấu các hiệu như $b-a$ thành $-(a-b)$ để so sánh với mẫu.\n\n**Bước 4.** Rút gọn tử với mẫu, chú ý mẫu khác $0$ vì $a$, $b$, $c$ đôi một khác nhau.\n\n**Phần 2. Trình bày**\n\nVì $ab+bc+ca=1$ nên:\n\n$a^2+2bc-1=a^2+2bc-(ab+bc+ca)$\n\n$=a^2-ab-ca+bc$\n\n$=a(a-b)-c(a-b)$\n\n$=(a-b)(a-c)$.\n\nTương tự:\n\n$b^2+2ac-1=b^2+2ac-(ab+bc+ca)=b^2-ab-bc+ac=(b-a)(b-c)$.\n\n$c^2+2ab-1=c^2+2ab-(ab+bc+ca)=c^2-ca-bc+ab=(c-a)(c-b)$.\n\nDo đó tử thức của $M$ là:\n\n$(a-b)(a-c)(b-a)(b-c)(c-a)(c-b)$\n\n$=[(a-b)(b-a)][(a-c)(c-a)][(b-c)(c-b)]$\n\n$=[-(a-b)^2][-(c-a)^2][-(b-c)^2]$\n\n$=-(a-b)^2(b-c)^2(c-a)^2$.\n\nVì $a$, $b$, $c$ đôi một khác nhau nên $(a-b)^2(b-c)^2(c-a)^2\\neq0$.\n\nVậy $M=\\dfrac{-(a-b)^2(b-c)^2(c-a)^2}{(a-b)^2(b-c)^2(c-a)^2}=-1$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002981",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x+2=3(x-2)$.",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bỏ ngoặc ở vế phải rồi chuyển các hạng tử chứa $x$ về một vế để đưa về dạng $ax=b$.\n\n**Bước 1.** Bỏ dấu ngoặc ở vế phải bằng cách nhân $3$ với từng hạng tử trong ngoặc.\n\n**Bước 2.** Chuyển các hạng tử chứa $x$ sang một vế và các số hạng tự do sang vế còn lại, nhớ đổi dấu.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm $x$ rồi kết luận.\n\n**Chú ý:** Khi chuyển một hạng tử sang vế khác phải đổi dấu hạng tử đó.\n\n**Phần 2. Trình bày**\n\n$x+2=3(x-2)$\n\n$x+2=3x-6$\n\n$x-3x=-6-2$\n\n$-2x=-8$\n\n$x=4$.\n\nVậy $x=4$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Đình Giót, phường Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002982",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $(4+3x)(x^2+1)=-x^3-x$.",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Vế phải đặt được $-x$ làm nhân tử chung nên xuất hiện nhân tử $x^2+1$ giống vế trái; chuyển vế để đưa về một tích bằng $0$.\n\n**Bước 1.** Viết vế phải $-x^3-x$ thành $-x(x^2+1)$ để thấy nhân tử chung $x^2+1$ với vế trái.\n\n**Bước 2.** Chuyển hạng tử ở vế phải sang vế trái rồi đặt nhân tử chung $x^2+1$ ra ngoài thành một tích bằng $0$.\n\n**Bước 3.** Xét từng nhân tử bằng $0$ và nhận xét nhân tử $x^2+1$ luôn dương nên không cho nghiệm.\n\n**Bước 4.** Giải phương trình bậc nhất còn lại rồi kết luận.\n\n**Chú ý:** Không chia hai vế cho nhân tử chứa $x$ khi chưa chắc nó khác $0$.\n\n**Phần 2. Trình bày**\n\n$(4+3x)(x^2+1)=-x^3-x$\n\n$(4+3x)(x^2+1)=-x(x^2+1)$\n\n$(4+3x)(x^2+1)+x(x^2+1)=0$\n\n$(x^2+1)(4+3x+x)=0$\n\n$(x^2+1)(4x+4)=0$\n\n$4(x^2+1)(x+1)=0$\n\nVì $x^2\\geq0$ nên $x^2+1\\geq1>0$.\n\nDo đó $x+1=0$, suy ra $x=-1$.\n\nVậy $x=-1$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Đình Giót, phường Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002983",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{2x}{3}-\\dfrac{x+1}{2}=\\dfrac{x}{6}-x+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Quy đồng các phân số về mẫu chung $6$ rồi khử mẫu để đưa về dạng bậc nhất $ax=b$.\n\n**Bước 1.** Tìm mẫu chung của các phân số trong hai vế, đó là $6$.\n\n**Bước 2.** Quy đồng mọi hạng tử về mẫu $6$ rồi bỏ mẫu, nhớ nhân cả các hạng tử nguyên với mẫu chung.\n\n**Bước 3.** Bỏ ngoặc, thu gọn, chuyển vế để đưa về dạng $ax=b$.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm nghiệm rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2x}{3}-\\dfrac{x+1}{2}=\\dfrac{x}{6}-x+1$\n\n$\\dfrac{4x}{6}-\\dfrac{3(x+1)}{6}=\\dfrac{x}{6}-\\dfrac{6x}{6}+\\dfrac{6}{6}$\n\n$4x-3(x+1)=x-6x+6$\n\n$4x-3x-3=-5x+6$\n\n$x-3=-5x+6$\n\n$x+5x=6+3$\n\n$6x=9$\n\n$x=\\dfrac{9}{6}=\\dfrac{3}{2}$.\n\nVậy $x=\\dfrac{3}{2}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Đình Giót, phường Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002984",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+5}{x-3}$ và $B=\\dfrac{x}{x+3}-\\dfrac{3}{x-3}-\\dfrac{18}{9-x^2}$.\na) Tìm điều kiện xác định của $A$ rồi tính giá trị của $A$ khi $x=7$.\nb) Rút gọn biểu thức $B$ với $x\\neq3$; $x\\neq-3$.\nc) Tìm $x$ để $B=\\dfrac{1}{2}$.\nd) Tìm tất cả các giá trị nguyên của $x$ để $M=A\\cdot B$ là số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Rút gọn $B$ ở ý b rồi dùng kết quả đó cho ý c và ý d; ý d đưa $M$ về dạng số nguyên cộng phân số có tử là hằng số.\n\n**Bước 1.** Ý a: tìm điều kiện để mẫu của $A$ khác $0$, rồi thay $x=7$ và tính giá trị.\n\n**Bước 2.** Ý b: đổi mẫu $9-x^2$ thành $-(x^2-9)$ để quy đồng ba phân thức với mẫu chung $(x+3)(x-3)$.\n\n**Bước 3.** Ý b: cộng tử thức, thu gọn tử thành bình phương rồi rút gọn với mẫu.\n\n**Bước 4.** Ý c: thay kết quả rút gọn của $B$ vào đẳng thức, quy đồng nhân chéo để giải tìm $x$ rồi đối chiếu điều kiện.\n\n**Bước 5.** Ý d: nhân $A$ với $B$ đã rút gọn, tách phần nguyên của $M$, tìm các ước nguyên của hằng số ở tử để suy ra $x$.\n\n**Phần 2. Trình bày**\n\na)\n\nBiểu thức $A$ xác định khi $x-3\\neq0$, tức là $x\\neq3$.\n\nVới $x=7$ (thỏa mãn điều kiện) ta có:\n\n$A=\\dfrac{7+5}{7-3}$\n\n$=\\dfrac{12}{4}$\n\n$=3$.\n\nb)\n\nVới $x\\neq3$ và $x\\neq-3$ ta có:\n\n$B=\\dfrac{x}{x+3}-\\dfrac{3}{x-3}-\\dfrac{18}{9-x^2}$\n\n$=\\dfrac{x}{x+3}-\\dfrac{3}{x-3}+\\dfrac{18}{x^2-9}$\n\n$=\\dfrac{x(x-3)-3(x+3)+18}{(x+3)(x-3)}$\n\n$=\\dfrac{x^2-3x-3x-9+18}{(x+3)(x-3)}$\n\n$=\\dfrac{x^2-6x+9}{(x+3)(x-3)}$\n\n$=\\dfrac{(x-3)^2}{(x+3)(x-3)}$\n\n$=\\dfrac{x-3}{x+3}$.\n\nc)\n\nVới $x\\neq\\pm3$, $B=\\dfrac{1}{2}$ khi:\n\n$\\dfrac{x-3}{x+3}=\\dfrac{1}{2}$\n\n$2(x-3)=x+3$\n\n$2x-6=x+3$\n\n$2x-x=3+6$\n\n$x=9$ (thỏa mãn điều kiện).\n\nVậy $x=9$.\n\nd)\n\nVới $x\\neq\\pm3$ ta có:\n\n$M=A\\cdot B=\\dfrac{x+5}{x-3}\\cdot\\dfrac{x-3}{x+3}$\n\n$=\\dfrac{x+5}{x+3}$\n\n$=\\dfrac{(x+3)+2}{x+3}$\n\n$=1+\\dfrac{2}{x+3}$.\n\nVới $x$ nguyên, $M$ nguyên khi $\\dfrac{2}{x+3}$ nguyên, tức là $x+3$ là ước nguyên của $2$.\n\nSuy ra $x+3\\in\\{-2;-1;1;2\\}$.\n\nDo đó $x=-5$, $x=-4$, $x=-2$ hoặc $x=-1$ (đều thỏa mãn $x\\neq\\pm3$).\n\nVậy các giá trị nguyên của $x$ cần tìm là $-5$; $-4$; $-2$; $-1$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Đình Giót, phường Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002985",
+  "loai": "tu_luan",
+  "de": "Bạn Mai đi xe đạp từ nhà đến trường với vận tốc trung bình là $x$ ($x>0$; km/h). Khi về vẫn trên con đường đó bạn đi với vận tốc trung bình lớn hơn vận tốc lúc đi là $3$ (km/h). Biết quãng đường từ nhà đến trường dài $4$ km.\na) Hãy viết biểu thức theo $x$ biểu thị: thời gian bạn Mai đi từ nhà đến trường, thời gian bạn Mai đi từ trường về nhà? Tổng thời gian khi bạn Mai đi từ nhà đến trường và từ trường về nhà?\nb) Bạn Mai đi từ nhà đến trường và từ trường về nhà hết tổng cộng bao nhiêu phút? Nếu vận tốc trung bình lúc đi từ nhà đến trường của Mai là $12$ km/h.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thời gian bằng quãng đường chia vận tốc nên biểu thị từng chiều theo $x$ rồi cộng lại; ý b thay giá trị của $x$ và đổi giờ ra phút.\n\n**Bước 1.** Ý a: xác định vận tốc lúc đi là $x$ và vận tốc lúc về là $x+3$, rồi lập thời gian mỗi chiều.\n\n**Bước 2.** Ý a: cộng hai thời gian để có biểu thức tổng, quy đồng mẫu cho gọn.\n\n**Bước 3.** Ý b: thay $x=12$ vào các biểu thức rồi cộng hai phân số bằng cách quy đồng.\n\n**Bước 4.** Ý b: đổi kết quả từ giờ sang phút bằng cách nhân với $60$.\n\n**Phần 2. Trình bày**\n\na)\n\nVận tốc lúc về là $x+3$ (km/h).\n\nThời gian đi từ nhà đến trường là $\\dfrac{4}{x}$ (giờ).\n\nThời gian đi từ trường về nhà là $\\dfrac{4}{x+3}$ (giờ).\n\nTổng thời gian đi và về là:\n\n$\\dfrac{4}{x}+\\dfrac{4}{x+3}$\n\n$=\\dfrac{4(x+3)+4x}{x(x+3)}$\n\n$=\\dfrac{8x+12}{x(x+3)}$ (giờ).\n\nb)\n\nVới $x=12$ (thỏa mãn $x>0$) ta có tổng thời gian là:\n\n$\\dfrac{4}{12}+\\dfrac{4}{12+3}$\n\n$=\\dfrac{1}{3}+\\dfrac{4}{15}$\n\n$=\\dfrac{5}{15}+\\dfrac{4}{15}$\n\n$=\\dfrac{9}{15}=\\dfrac{3}{5}$ (giờ).\n\nĐổi sang phút: $\\dfrac{3}{5}\\cdot60=36$ (phút).\n\nVậy bạn Mai đi từ nhà đến trường và về nhà hết tổng cộng $36$ phút.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Đình Giót, phường Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002986",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $abc=2025$. Tính $A=\\dfrac{2025a}{ab+2025a+2025}+\\dfrac{b}{bc+b+2025}+\\dfrac{c}{ac+c+1}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đưa cả ba phân thức về cùng mẫu $ab+2025a+2025$ bằng cách nhân tử và mẫu của phân thức thứ hai với $a$, của phân thức thứ ba với $ab$, rồi thay $abc=2025$.\n\n**Bước 1.** Chọn mẫu của phân thức thứ nhất, $ab+2025a+2025$, làm mẫu chung cần đạt được.\n\n**Bước 2.** Nhân cả tử và mẫu của phân thức thứ hai với $a$ rồi thay $abc=2025$ để mẫu trở thành mẫu chung.\n\n**Bước 3.** Nhân cả tử và mẫu của phân thức thứ ba với $ab$ rồi thay $abc=2025$ để mẫu trở thành mẫu chung.\n\n**Bước 4.** Cộng ba phân thức cùng mẫu rồi rút gọn tử với mẫu để tính giá trị của $A$.\n\n**Chú ý:** Từ $abc=2025\\neq0$ suy ra $a$, $b$, $c$ đều khác $0$ nên được phép nhân với $a$ và $ab$.\n\n**Phần 2. Trình bày**\n\nVì $abc=2025$ nên $a\\neq0$, $b\\neq0$, $c\\neq0$.\n\nNhân cả tử và mẫu của phân thức thứ hai với $a$:\n\n$\\dfrac{b}{bc+b+2025}=\\dfrac{ab}{abc+ab+2025a}=\\dfrac{ab}{2025+ab+2025a}$.\n\nNhân cả tử và mẫu của phân thức thứ ba với $ab$:\n\n$\\dfrac{c}{ac+c+1}=\\dfrac{abc}{a^2bc+abc+ab}$\n\nVì $abc=2025$ nên $a^2bc=a(abc)=2025a$, do đó:\n\n$\\dfrac{c}{ac+c+1}=\\dfrac{2025}{2025a+2025+ab}$.\n\nSuy ra:\n\n$A=\\dfrac{2025a}{ab+2025a+2025}+\\dfrac{ab}{ab+2025a+2025}+\\dfrac{2025}{ab+2025a+2025}$\n\n$=\\dfrac{2025a+ab+2025}{ab+2025a+2025}$\n\n$=1$.\n\nVậy $A=1$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Đình Giót, phường Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002987",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x^2}{x-7}-\\dfrac{7x}{x-7}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai phân thức có cùng mẫu nên trừ hai tử thức, giữ nguyên mẫu rồi rút gọn bằng cách đặt nhân tử chung ở tử.\n\n**Bước 1.** Nhận ra hai phân thức có cùng mẫu thức $x-7$ nên không cần quy đồng mẫu.\n\n**Bước 2.** Trừ hai tử thức với nhau để được một phân thức có tử là $x^2-7x$.\n\n**Bước 3.** Đặt nhân tử chung $x$ ở tử rồi chia cả tử và mẫu cho $x-7$ để rút gọn.\n\n**Chú ý:** Chỉ được rút gọn khi nhân tử chung khác $0$, tức là $x\\neq7$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq7$.\n\n$\\dfrac{x^2}{x-7}-\\dfrac{7x}{x-7}$\n\n$=\\dfrac{x^2-7x}{x-7}$\n\n$=\\dfrac{x(x-7)}{x-7}$\n\n$=x$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phương Liệt, phường Tương Mai, Hà Nội (Đề 01)"
+ },
+ {
+  "ma_cau": "T1080000002988",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{2x+10}{x^2-16}\\cdot\\dfrac{x-4}{x+5}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nhân hai phân thức rồi phân tích tử và mẫu thành nhân tử để rút gọn các nhân tử chung.\n\n**Bước 1.** Phân tích tử $2x+10$ bằng cách đặt nhân tử chung và mẫu $x^2-16$ thành tích hai nhân tử.\n\n**Bước 2.** Viết tích hai phân thức thành một phân thức, đặt điều kiện để các mẫu khác $0$.\n\n**Bước 3.** Chia cả tử và mẫu cho các nhân tử chung $x+5$ và $x-4$ để được phân thức tối giản.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq\\pm4$ và $x\\neq-5$.\n\n$\\dfrac{2x+10}{x^2-16}\\cdot\\dfrac{x-4}{x+5}$\n\n$=\\dfrac{2(x+5)}{(x-4)(x+4)}\\cdot\\dfrac{x-4}{x+5}$\n\n$=\\dfrac{2(x+5)(x-4)}{(x-4)(x+4)(x+5)}$\n\n$=\\dfrac{2}{x+4}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phương Liệt, phường Tương Mai, Hà Nội (Đề 01)"
+ },
+ {
+  "ma_cau": "T1080000002989",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{x^2}{x^2+2x}+\\dfrac{1}{x+2}\\right):\\dfrac{x+1}{x}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Rút gọn phân thức đầu trong ngoặc để hai phân thức cùng mẫu, cộng chúng rồi chia cho phân thức sau bằng cách nhân với nghịch đảo.\n\n**Bước 1.** Phân tích mẫu $x^2+2x$ thành $x(x+2)$ và đặt điều kiện để mọi mẫu và số chia khác $0$.\n\n**Bước 2.** Rút gọn phân thức thứ nhất trong ngoặc để hai phân thức cùng mẫu $x+2$ rồi cộng.\n\n**Bước 3.** Đổi phép chia thành phép nhân với phân thức nghịch đảo của số chia.\n\n**Bước 4.** Rút gọn các nhân tử chung ở tử và mẫu để có kết quả.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq0$, $x\\neq-2$ và $x\\neq-1$.\n\n$\\left(\\dfrac{x^2}{x^2+2x}+\\dfrac{1}{x+2}\\right):\\dfrac{x+1}{x}$\n\n$=\\left(\\dfrac{x^2}{x(x+2)}+\\dfrac{1}{x+2}\\right):\\dfrac{x+1}{x}$\n\n$=\\left(\\dfrac{x}{x+2}+\\dfrac{1}{x+2}\\right):\\dfrac{x+1}{x}$\n\n$=\\dfrac{x+1}{x+2}:\\dfrac{x+1}{x}$\n\n$=\\dfrac{x+1}{x+2}\\cdot\\dfrac{x}{x+1}$\n\n$=\\dfrac{x}{x+2}$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phương Liệt, phường Tương Mai, Hà Nội (Đề 01)"
+ },
+ {
+  "ma_cau": "T1080000002990",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $P=\\dfrac{x}{x-5}+\\dfrac{1}{x+5}+\\dfrac{35-x^2}{x^2-25}$ với $x\\neq\\pm5$.\na) Chứng minh $P=\\dfrac{6}{x-5}$.\nb) Tính giá trị của biểu thức $P$ khi $x=2$.\nc) Tìm $x$ để $P=\\dfrac{1}{2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Rút gọn $P$ ở ý a bằng quy đồng mẫu chung $x^2-25$, rồi dùng dạng rút gọn đó để làm nhanh ý b và ý c.\n\n**Bước 1.** Ý a: nhận ra $x^2-25=(x-5)(x+5)$ là mẫu chung, quy đồng hai phân thức đầu về mẫu này.\n\n**Bước 2.** Ý a: cộng các tử thức, thu gọn rồi đặt nhân tử chung ở tử để rút gọn với mẫu.\n\n**Bước 3.** Ý b: thay $x=2$ vào dạng rút gọn sau khi kiểm tra giá trị này thỏa mãn điều kiện.\n\n**Bước 4.** Ý c: cho dạng rút gọn bằng $\\dfrac{1}{2}$, nhân chéo để giải tìm $x$ rồi đối chiếu điều kiện.\n\n**Phần 2. Trình bày**\n\na)\n\nVới $x\\neq\\pm5$ ta có:\n\n$P=\\dfrac{x}{x-5}+\\dfrac{1}{x+5}+\\dfrac{35-x^2}{x^2-25}$\n\n$=\\dfrac{x(x+5)+(x-5)+35-x^2}{(x-5)(x+5)}$\n\n$=\\dfrac{x^2+5x+x-5+35-x^2}{(x-5)(x+5)}$\n\n$=\\dfrac{6x+30}{(x-5)(x+5)}$\n\n$=\\dfrac{6(x+5)}{(x-5)(x+5)}$\n\n$=\\dfrac{6}{x-5}$.\n\nVậy $P=\\dfrac{6}{x-5}$.\n\nb)\n\nVới $x=2$ (thỏa mãn điều kiện) ta có:\n\n$P=\\dfrac{6}{2-5}$\n\n$=\\dfrac{6}{-3}$\n\n$=-2$.\n\nVậy $P=-2$ khi $x=2$.\n\nc)\n\nVới $x\\neq\\pm5$, $P=\\dfrac{1}{2}$ khi:\n\n$\\dfrac{6}{x-5}=\\dfrac{1}{2}$\n\n$6\\cdot2=x-5$\n\n$x-5=12$\n\n$x=17$ (thỏa mãn điều kiện).\n\nVậy $x=17$.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phương Liệt, phường Tương Mai, Hà Nội (Đề 01)"
+ },
+ {
+  "ma_cau": "T1080000002991",
+  "loai": "tu_luan",
+  "de": "Một nhân viên giao hàng đi giao một bưu kiện từ cửa hàng đến nhà khách dài $12$ km, gồm $2$ đoạn đường: $5$ km đầu đi xe đạp với vận tốc $x$ km/h và $7$ km sau đi xe máy với vận tốc gấp đôi vận tốc xe đạp.\na) Viết các phân thức theo $x$ biểu thị thời gian người giao hàng đi mỗi đoạn đường.\nb) Trong quá trình giao hàng, người giao hàng dừng tại bưu cục để kiểm tra đơn hàng trong $9$ phút, hãy tính tổng thời gian đi từ cửa hàng đến nhà khách (kể cả thời gian dừng) biết $x=10$ km/h.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thời gian bằng quãng đường chia vận tốc nên biểu thị từng đoạn theo $x$; ý b thay $x$, cộng thời gian dừng và đổi về cùng đơn vị.\n\n**Bước 1.** Ý a: xác định vận tốc xe đạp là $x$ và vận tốc xe máy là $2x$ để lập thời gian mỗi đoạn.\n\n**Bước 2.** Ý b: thay $x=10$ vào hai phân thức rồi cộng hai thời gian bằng cách quy đồng.\n\n**Bước 3.** Ý b: đổi thời gian đi từ giờ sang phút để cộng được với thời gian dừng.\n\n**Bước 4.** Ý b: cộng thời gian dừng $9$ phút để có tổng thời gian cần tìm.\n\n**Phần 2. Trình bày**\n\na)\n\nVận tốc xe máy là $2x$ (km/h).\n\nThời gian đi $5$ km đầu bằng xe đạp là $\\dfrac{5}{x}$ (giờ).\n\nThời gian đi $7$ km sau bằng xe máy là $\\dfrac{7}{2x}$ (giờ).\n\nb)\n\nVới $x=10$ ta có:\n\nThời gian đi xe đạp là $\\dfrac{5}{10}=\\dfrac{1}{2}$ (giờ).\n\nThời gian đi xe máy là $\\dfrac{7}{2\\cdot10}=\\dfrac{7}{20}$ (giờ).\n\nThời gian di chuyển là $\\dfrac{1}{2}+\\dfrac{7}{20}=\\dfrac{10}{20}+\\dfrac{7}{20}=\\dfrac{17}{20}$ (giờ).\n\nĐổi sang phút: $\\dfrac{17}{20}\\cdot60=51$ (phút).\n\nTổng thời gian kể cả thời gian dừng là $51+9=60$ (phút).\n\nVậy tổng thời gian đi từ cửa hàng đến nhà khách là $60$ phút, tức $1$ giờ.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phương Liệt, phường Tương Mai, Hà Nội (Đề 01)"
+ },
+ {
+  "ma_cau": "T1080000002992",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{4yz-x^2}{yz+2x^2}$; $B=\\dfrac{4zx-y^2}{zx+2y^2}$; $C=\\dfrac{4xy-z^2}{xy+2z^2}$.\nChứng minh rằng nếu $x+y+z=0$ và $x$, $y$, $z$ đôi một khác nhau thì tích $A\\cdot B\\cdot C$ là một hằng số.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Dùng $x+y+z=0$ để biến mỗi tử và mỗi mẫu thành tích hoặc bình phương của các hiệu hai biến, rồi nhân ba phân thức để các nhân tử triệt tiêu nhau.\n\n**Bước 1.** Thay $x^2=(y+z)^2$ vào tử của $A$ để đưa tử về dạng bình phương của một hiệu.\n\n**Bước 2.** Dùng $y+z=-x$ để biến đổi mẫu $yz+2x^2$ thành tích $(x-y)(x-z)$, rồi làm tương tự cho $B$ và $C$.\n\n**Bước 3.** Nhân ba phân thức, chú ý đổi dấu các hiệu như $y-x$ thành $-(x-y)$ để so sánh tử với mẫu.\n\n**Bước 4.** Rút gọn tử với mẫu và nêu rõ mẫu khác $0$ nhờ ba số đôi một khác nhau.\n\n**Phần 2. Trình bày**\n\nVì $x+y+z=0$ nên $y+z=-x$, $z+x=-y$, $x+y=-z$.\n\nXét $A$:\n\n$4yz-x^2=4yz-(y+z)^2=-(y-z)^2$.\n\n$yz+2x^2=x^2-x(y+z)+yz=(x-y)(x-z)$ (vì $-x(y+z)=x^2$).\n\nDo đó $A=\\dfrac{-(y-z)^2}{(x-y)(x-z)}$.\n\nTương tự:\n\n$B=\\dfrac{-(z-x)^2}{(y-z)(y-x)}$.\n\n$C=\\dfrac{-(x-y)^2}{(z-x)(z-y)}$.\n\nVì $x$, $y$, $z$ đôi một khác nhau nên các mẫu $(x-y)(x-z)$, $(y-z)(y-x)$, $(z-x)(z-y)$ đều khác $0$.\n\nSuy ra:\n\n$A\\cdot B\\cdot C=\\dfrac{[-(y-z)^2][-(z-x)^2][-(x-y)^2]}{(x-y)(x-z)(y-z)(y-x)(z-x)(z-y)}$\n\n$=\\dfrac{-(x-y)^2(y-z)^2(z-x)^2}{[(x-y)(y-x)][(x-z)(z-x)][(y-z)(z-y)]}$\n\n$=\\dfrac{-(x-y)^2(y-z)^2(z-x)^2}{[-(x-y)^2][-(z-x)^2][-(y-z)^2]}$\n\n$=\\dfrac{-(x-y)^2(y-z)^2(z-x)^2}{-(x-y)^2(y-z)^2(z-x)^2}$\n\n$=1$.\n\nVậy $A\\cdot B\\cdot C=1$ là một hằng số.",
+  "de_thi": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phương Liệt, phường Tương Mai, Hà Nội (Đề 01)"
+ },
+ {
+  "ma_cau": "T1080000002993",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{7x}{x+2}+\\dfrac{14}{x+2}$",
+  "dap_an": "7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai phân thức có cùng mẫu thì cộng hai tử thức, giữ nguyên mẫu, rồi rút gọn nhân tử chung của tử và mẫu.\n\n**Bước 1.** Tìm điều kiện để mẫu thức khác $0$ trước khi biến đổi.\n\n**Bước 2.** Nhận ra hai phân thức đã cùng mẫu nên cộng hai tử thức và giữ nguyên mẫu thức.\n\n**Bước 3.** Đặt thừa số chung ở tử thức để xuất hiện nhân tử giống mẫu thức, rồi rút gọn.\n\n**Chú ý:** kết quả sau rút gọn chỉ đúng với các giá trị của $x$ thỏa mãn điều kiện ban đầu.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq-2$.\n\n$\\dfrac{7x}{x+2}+\\dfrac{14}{x+2}$\n\n$=\\dfrac{7x+14}{x+2}$\n\n$=\\dfrac{7(x+2)}{x+2}$\n\n$=7$.\n\nVậy $\\dfrac{7x}{x+2}+\\dfrac{14}{x+2}=7$ với $x\\neq-2$.",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — UBND xã Đông Anh, Phòng Văn hoá – Xã hội, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002994",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{3x}{x^2-9}-\\dfrac{9}{x^2-9}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ hai phân thức cùng mẫu thì trừ hai tử thức, giữ nguyên mẫu; sau đó phân tích tử và mẫu thành nhân tử để rút gọn.\n\n**Bước 1.** Tìm điều kiện để mẫu thức $x^2-9$ khác $0$.\n\n**Bước 2.** Trừ hai tử thức và giữ nguyên mẫu thức chung của hai phân thức.\n\n**Bước 3.** Đặt thừa số chung ở tử thức và phân tích mẫu thức thành nhân tử bằng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 4.** Rút gọn nhân tử chung của tử thức và mẫu thức.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x^2-9\\neq0$, tức $x\\neq3$ và $x\\neq-3$.\n\n$\\dfrac{3x}{x^2-9}-\\dfrac{9}{x^2-9}$\n\n$=\\dfrac{3x-9}{x^2-9}$\n\n$=\\dfrac{3(x-3)}{(x-3)(x+3)}$\n\n$=\\dfrac{3}{x+3}$.\n\nVậy $\\dfrac{3x}{x^2-9}-\\dfrac{9}{x^2-9}=\\dfrac{3}{x+3}$ với $x\\neq\\pm3$.",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — UBND xã Đông Anh, Phòng Văn hoá – Xã hội, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002995",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{x^2-25}{2x+4}\\cdot\\dfrac{2}{x-5}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai phân thức thì nhân tử với tử, mẫu với mẫu; nên phân tích các đa thức thành nhân tử trước để rút gọn.\n\n**Bước 1.** Tìm điều kiện để hai mẫu thức $2x+4$ và $x-5$ khác $0$.\n\n**Bước 2.** Phân tích $x^2-25$ bằng hằng đẳng thức hiệu hai bình phương và đặt thừa số chung ở $2x+4$.\n\n**Bước 3.** Viết phép nhân dưới dạng tích các nhân tử rồi gạch các nhân tử xuất hiện ở cả tử và mẫu.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq-2$ và $x\\neq5$.\n\n$\\dfrac{x^2-25}{2x+4}\\cdot\\dfrac{2}{x-5}$\n\n$=\\dfrac{(x-5)(x+5)}{2(x+2)}\\cdot\\dfrac{2}{x-5}$\n\n$=\\dfrac{x+5}{x+2}$.\n\nVậy $\\dfrac{x^2-25}{2x+4}\\cdot\\dfrac{2}{x-5}=\\dfrac{x+5}{x+2}$ với $x\\neq-2$, $x\\neq5$.",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — UBND xã Đông Anh, Phòng Văn hoá – Xã hội, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002996",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{2x+10}{(x-6)^2}:\\dfrac{(x+5)^2}{x^2-36}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia cho một phân thức bằng nhân với phân thức nghịch đảo của nó; điều kiện phải đủ để cả mẫu và số chia đều khác $0$.\n\n**Bước 1.** Tìm điều kiện để các mẫu thức khác $0$ và để phân thức làm số chia khác $0$.\n\n**Bước 2.** Đổi phép chia thành phép nhân với phân thức nghịch đảo của số chia.\n\n**Bước 3.** Đặt thừa số chung ở $2x+10$ và phân tích $x^2-36$ thành nhân tử bằng hiệu hai bình phương.\n\n**Bước 4.** Gạch các nhân tử chung của tử và mẫu để có kết quả rút gọn.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq6$, $x\\neq-6$ và $x\\neq-5$.\n\n$\\dfrac{2x+10}{(x-6)^2}:\\dfrac{(x+5)^2}{x^2-36}$\n\n$=\\dfrac{2(x+5)}{(x-6)^2}\\cdot\\dfrac{(x-6)(x+6)}{(x+5)^2}$\n\n$=\\dfrac{2(x+6)}{(x-6)(x+5)}$.\n\nVậy kết quả là $\\dfrac{2(x+6)}{(x-6)(x+5)}$ với $x\\neq6$, $x\\neq-6$, $x\\neq-5$.",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — UBND xã Đông Anh, Phòng Văn hoá – Xã hội, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002997",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức:\n$A=\\dfrac{x}{x+5}-\\dfrac{3}{x-5}+\\dfrac{40-2x}{x^2-25}$ và $B=\\dfrac{x-5}{x-2}$ với $x\\neq\\pm5$; $x\\neq2$.\na) Tính giá trị biểu thức $B$ khi $x=6$.\nb) Rút gọn $A$.\nc) Cho $P=A:B$. Tìm các giá trị nguyên của $x$ để biểu thức $P$ nhận giá trị nguyên lớn nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn $A$ bằng cách quy đồng; với $P$ thì viết $P$ thành một số nguyên cộng một phân thức có tử là hằng số rồi dùng ước của hằng số đó.\n\n**Bước 1.** Ý a: thay $x=6$ vào $B$ sau khi kiểm tra giá trị này thỏa mãn điều kiện của đề.\n\n**Bước 2.** Ý b: phân tích mẫu $x^2-25$ thành nhân tử, quy đồng ba phân thức về mẫu chung rồi cộng trừ các tử thức.\n\n**Bước 3.** Ý b: nhận ra tử thức sau khi thu gọn là bình phương của một hiệu rồi rút gọn nhân tử chung.\n\n**Bước 4.** Ý c: lập $P=A:B$ bằng cách nhân $A$ với phân thức nghịch đảo của $B$ rồi rút gọn.\n\n**Bước 5.** Ý c: tách $P$ thành số nguyên cộng phân thức có tử là hằng số, khi đó $P$ nguyên chỉ khi mẫu là ước của hằng số đó.\n\n**Bước 6.** Ý c: loại các giá trị không thỏa điều kiện của đề rồi tính $P$ ở các giá trị còn lại để chọn số nguyên lớn nhất.\n\n**Chú ý:** một giá trị của $x$ làm $P$ nguyên nhưng làm $B$ không xác định thì phải loại.\n\n**Phần 2. Trình bày**\n\na) Với $x=6$ (thỏa mãn điều kiện) thay vào $B$ ta được:\n\n$B=\\dfrac{6-5}{6-2}=\\dfrac{1}{4}$.\n\nVậy khi $x=6$ thì $B=\\dfrac{1}{4}$.\n\nb) $A=\\dfrac{x}{x+5}-\\dfrac{3}{x-5}+\\dfrac{40-2x}{x^2-25}$\n\n$=\\dfrac{x(x-5)}{(x+5)(x-5)}-\\dfrac{3(x+5)}{(x+5)(x-5)}+\\dfrac{40-2x}{(x+5)(x-5)}$\n\n$=\\dfrac{x(x-5)-3(x+5)+40-2x}{(x+5)(x-5)}$\n\n$=\\dfrac{x^2-5x-3x-15+40-2x}{(x+5)(x-5)}$\n\n$=\\dfrac{x^2-10x+25}{(x+5)(x-5)}$\n\n$=\\dfrac{(x-5)^2}{(x+5)(x-5)}$\n\n$=\\dfrac{x-5}{x+5}$.\n\nVậy $A=\\dfrac{x-5}{x+5}$ với $x\\neq\\pm5$.\n\nc) $P=A:B=\\dfrac{x-5}{x+5}:\\dfrac{x-5}{x-2}$\n\n$=\\dfrac{x-5}{x+5}\\cdot\\dfrac{x-2}{x-5}$\n\n$=\\dfrac{x-2}{x+5}$\n\n$=\\dfrac{(x+5)-7}{x+5}=1-\\dfrac{7}{x+5}$.\n\nVì $x$ nguyên nên $P$ nguyên khi $\\dfrac{7}{x+5}$ nguyên, tức là $x+5$ là ước của $7$.\n\nSuy ra $x+5\\in\\{-7;-1;1;7\\}$, nên $x\\in\\{-12;-6;-4;2\\}$.\n\nGiá trị $x=2$ không thỏa mãn điều kiện $x\\neq2$ (khi đó $B$ không xác định) nên bị loại.\n\nVới $x=-12$ thì $P=1-\\dfrac{7}{-7}=2$.\n\nVới $x=-6$ thì $P=1-\\dfrac{7}{-1}=8$.\n\nVới $x=-4$ thì $P=1-\\dfrac{7}{1}=-6$.\n\nVì $8>2>-6$ nên $P$ đạt giá trị nguyên lớn nhất là $8$, khi $x=-6$.\n\nVậy $x=-6$.",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — UBND xã Đông Anh, Phòng Văn hoá – Xã hội, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002998",
+  "loai": "tu_luan",
+  "de": "Một xe ô tô di chuyển từ $A$ đến $B$ dài $x$ (km) với vận tốc $50$ km/h. Sau đó, ô tô từ $B$ quay trở về $A$ với vận tốc nhỏ hơn vận tốc lúc đi là $10$ km/h.\na) Viết phân thức biểu thị theo $x$ thời gian ô tô đi từ $A$ đến $B$ và thời gian ô tô đi từ $B$ về $A$.\nb) Viết phân thức biểu thị theo $x$ thời gian ô tô đi từ $A$ đến $B$ và quay trở về $A$. Biết quãng đường $AB$ dài $20$ km, hãy tính tổng thời gian cả đi lẫn về của người đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng quãng đường chia cho vận tốc; vận tốc lúc về bằng vận tốc lúc đi trừ $10$ km/h.\n\n**Bước 1.** Ý a: tính vận tốc lúc về bằng cách lấy vận tốc lúc đi trừ $10$ km/h.\n\n**Bước 2.** Ý a: viết thời gian lúc đi và lúc về theo công thức thời gian bằng quãng đường chia vận tốc.\n\n**Bước 3.** Ý b: cộng hai phân thức vừa lập để có biểu thức biểu thị tổng thời gian.\n\n**Bước 4.** Ý b: thay quãng đường đề cho vào biểu thức tổng rồi tính giá trị.\n\n**Chú ý:** quãng đường tính bằng km và vận tốc bằng km/h thì thời gian tính bằng giờ.\n\n**Phần 2. Trình bày**\n\na) Vận tốc lúc về là $50-10=40$ (km/h).\n\nThời gian ô tô đi từ $A$ đến $B$ là $\\dfrac{x}{50}$ (giờ).\n\nThời gian ô tô đi từ $B$ về $A$ là $\\dfrac{x}{40}$ (giờ).\n\nb) Thời gian ô tô đi từ $A$ đến $B$ và quay trở về $A$ là $\\dfrac{x}{50}+\\dfrac{x}{40}$ (giờ).\n\nVới $AB=20$ km, tức $x=20$, tổng thời gian là:\n\n$\\dfrac{20}{50}+\\dfrac{20}{40}=\\dfrac{2}{5}+\\dfrac{1}{2}=\\dfrac{9}{10}$ (giờ).\n\nVậy tổng thời gian cả đi lẫn về là $\\dfrac{9}{10}$ giờ, tức $0{,}9$ giờ.",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — UBND xã Đông Anh, Phòng Văn hoá – Xã hội, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002999",
+  "loai": "tu_luan",
+  "de": "Xưa kia có một vị tể tướng nổi tiếng thông thái. Đến khi tể tướng muốn cáo quan về quê, nhà vua liền ban thưởng bằng cách đưa cho tể tướng một đoạn dây dài $400$ mét và nói: \"Ngươi hãy căng sợi dây này thành một hình chữ nhật, sao cho hai đầu dây chạm vào nhau. Khi đó, mảnh đất hình chữ nhật sẽ thuộc về ngươi\". Hỏi tể tướng sẽ căng sợi dây như thế nào để mảnh đất có diện tích lớn nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chu vi cố định nên đặt một cạnh làm ẩn, lập diện tích thành tam thức bậc hai rồi đưa về dạng một số trừ đi một bình phương để tìm giá trị lớn nhất.\n\n**Bước 1.** Tính nửa chu vi, đặt một cạnh của hình chữ nhật là $x$ rồi biểu diễn cạnh còn lại theo $x$.\n\n**Bước 2.** Viết diện tích $S$ theo $x$ và khai triển thành đa thức bậc hai.\n\n**Bước 3.** Biến đổi $S$ về dạng một số trừ đi bình phương của một biểu thức bằng hằng đẳng thức bình phương của một hiệu.\n\n**Bước 4.** Dùng tính chất bình phương không âm để chặn $S$ bởi một hằng số, tìm $x$ để đạt dấu \"=\" rồi kết luận cách căng dây.\n\n**Chú ý:** kiểm tra giá trị $x$ tìm được có thỏa điều kiện của cạnh hình chữ nhật hay không.\n\n**Phần 2. Trình bày**\n\nNửa chu vi hình chữ nhật là $400:2=200$ (m).\n\nGọi một cạnh của hình chữ nhật là $x$ (m), điều kiện $0<x<200$.\n\nCạnh còn lại của hình chữ nhật là $200-x$ (m).\n\nDiện tích hình chữ nhật là $S=x(200-x)$ ($m^2$).\n\n$S=-x^2+200x$\n\n$=-(x^2-200x+10000)+10000$\n\n$=-(x-100)^2+10000$.\n\nVì $(x-100)^2\\ge0$ nên $-(x-100)^2\\le0$, suy ra $S\\le10000$.\n\nDấu \"=\" xảy ra khi $x-100=0$, tức $x=100$ (thỏa mãn điều kiện).\n\nKhi đó cạnh còn lại là $200-100=100$ (m).\n\nVậy tể tướng cần căng sợi dây thành hình vuông cạnh $100$ m thì mảnh đất có diện tích lớn nhất, bằng $10000$ ($m^2$).",
+  "de_thi": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — UBND xã Đông Anh, Phòng Văn hoá – Xã hội, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003042",
+  "loai": "trac_nghiem",
+  "de": "Tích của đa thức $(3x^2-2x)$ và đa thức $(x-3)$ là",
+  "lua_chon": [
+   "$3x^3-11x^2-6x$.",
+   "$3x^3+7x^2-6x$.",
+   "$3x^3-11x^2+6x$.",
+   "$3x^3-7x^2-6x$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Nhân từng hạng tử của đa thức thứ nhất với từng hạng tử của đa thức thứ hai rồi gộp các hạng tử đồng dạng.\n\n**Bước 1.** Lấy từng hạng tử của đa thức thứ nhất nhân với cả đa thức thứ hai, chú ý dấu của từng hạng tử.\n\n**Bước 2.** Viết đủ bốn tích riêng rồi nhân hệ số và cộng số mũ của các luỹ thừa cùng biến.\n\n**Bước 3.** Gộp các hạng tử đồng dạng, sắp theo luỹ thừa giảm dần rồi đối chiếu với bốn phương án.\n\n**Phần 2. Trình bày**\n\n$(3x^2-2x)(x-3)$\n\n$=3x^2\\cdot x-3x^2\\cdot 3-2x\\cdot x+2x\\cdot 3$\n\n$=3x^3-9x^2-2x^2+6x$\n\n$=3x^3-11x^2+6x$\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003043",
+  "loai": "trac_nghiem",
+  "de": "Kết quả nào sau đây là sai?",
+  "lua_chon": [
+   "$(x-y)(x^4+x^3y+x^2y^2+xy^3+y^4)=x^5+y^5$.",
+   "$(x+y)(x^4-x^3y+x^2y^2-xy^3+y^4)=x^5+y^5$.",
+   "Biểu thức $x(x^2-1)-x^2(x+2)+2x\\left(x+\\dfrac{1}{2}\\right)+1$ không phụ thuộc biến $x$.",
+   "Biểu thức $x(y-z)+y(z-x)+z(x-y)$ không phụ thuộc vào $x;y;z$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Khai triển vế trái của từng phương án rồi so với vế phải hoặc xem biểu thức có còn biến hay không.\n\n**Bước 1.** Với hai đẳng thức ở phương án A và B, nhân đa thức hai nhân tử rồi triệt tiêu các hạng tử đối nhau.\n\n**Bước 2.** Với hai biểu thức ở phương án C và D, bỏ ngoặc rồi gộp hạng tử đồng dạng để xem còn biến nào không.\n\n**Bước 3.** Chọn phương án có kết quả khai triển không khớp với điều đề nói, vì đề hỏi phương án sai.\n\n**Phần 2. Trình bày**\n\nPhương án A:\n\n$(x-y)(x^4+x^3y+x^2y^2+xy^3+y^4)$\n\n$=x^5+x^4y+x^3y^2+x^2y^3+xy^4-x^4y-x^3y^2-x^2y^3-xy^4-y^5$\n\n$=x^5-y^5$\n\nVì $x^5-y^5\\ne x^5+y^5$ khi $y\\ne 0$ nên phương án A sai.\n\nPhương án B:\n\n$(x+y)(x^4-x^3y+x^2y^2-xy^3+y^4)$\n\n$=x^5-x^4y+x^3y^2-x^2y^3+xy^4+x^4y-x^3y^2+x^2y^3-xy^4+y^5$\n\n$=x^5+y^5$\n\nNên phương án B đúng.\n\nPhương án C:\n\n$x(x^2-1)-x^2(x+2)+2x\\left(x+\\dfrac{1}{2}\\right)+1$\n\n$=x^3-x-x^3-2x^2+2x^2+x+1$\n\n$=1$\n\nBiểu thức luôn bằng $1$ nên không phụ thuộc biến $x$, phương án C đúng.\n\nPhương án D:\n\n$x(y-z)+y(z-x)+z(x-y)$\n\n$=xy-xz+yz-xy+xz-yz$\n\n$=0$\n\nBiểu thức luôn bằng $0$ nên không phụ thuộc vào $x;y;z$, phương án D đúng.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003044",
+  "loai": "trac_nghiem",
+  "de": "Đẳng thức nào sau đây là sai?",
+  "lua_chon": [
+   "$(-a-b)^2=-(a+b)^2$.",
+   "$(a+b)^2-(a-b)^2=4ab$.",
+   "$(a+b)^2+(a-b)^2=2(a^2+b^2)$.",
+   "$(-a+b)(-a-b)=a^2-b^2$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Khai triển hai vế của từng đẳng thức bằng hằng đẳng thức rồi so sánh, đẳng thức nào hai vế khác nhau là đẳng thức sai.\n\n**Bước 1.** Nhận ra các hằng đẳng thức bình phương của một tổng, bình phương của một hiệu và hiệu hai bình phương.\n\n**Bước 2.** Khai triển vế trái của từng phương án, chú ý dấu khi bình phương một biểu thức có dấu âm đứng trước.\n\n**Bước 3.** So kết quả với vế phải rồi chọn đẳng thức không thể đúng với mọi giá trị của hai biến.\n\n**Phần 2. Trình bày**\n\nPhương án A:\n\n$(-a-b)^2=\\left[-(a+b)\\right]^2=(a+b)^2$\n\nVì $(a+b)^2\\ne-(a+b)^2$ khi $a+b\\ne 0$ nên phương án A sai.\n\nPhương án B:\n\n$(a+b)^2-(a-b)^2=a^2+2ab+b^2-a^2+2ab-b^2=4ab$\n\nPhương án B đúng.\n\nPhương án C:\n\n$(a+b)^2+(a-b)^2=a^2+2ab+b^2+a^2-2ab+b^2=2a^2+2b^2=2(a^2+b^2)$\n\nPhương án C đúng.\n\nPhương án D:\n\n$(-a+b)(-a-b)=(-a)^2-b^2=a^2-b^2$\n\nPhương án D đúng.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003045",
+  "loai": "trac_nghiem",
+  "de": "Giá trị biểu thức $4x^2-y^2$ tại $x=1002$; $y=2005$ là",
+  "lua_chon": [
+   "$1$;",
+   "$-1$;",
+   "$4009$;",
+   "$-4009$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Viết biểu thức thành hiệu hai bình phương rồi phân tích thành tích để tính nhanh, khỏi bình phương số lớn.\n\n**Bước 1.** Nhận ra $4x^2$ là bình phương của $2x$ nên biểu thức có dạng hiệu hai bình phương.\n\n**Bước 2.** Phân tích thành tích của tổng và hiệu hai số $2x$ và $y$.\n\n**Bước 3.** Thay giá trị của $x$ và $y$ vào từng thừa số rồi nhân hai kết quả với nhau.\n\n**Phần 2. Trình bày**\n\n$4x^2-y^2=(2x)^2-y^2=(2x-y)(2x+y)$\n\nVới $x=1002$ thì $2x=2004$.\n\n$2x-y=2004-2005=-1$\n\n$2x+y=2004+2005=4009$\n\nGiá trị biểu thức là $(-1)\\cdot 4009=-4009$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003046",
+  "loai": "trac_nghiem",
+  "de": "Đẳng thức nào sau đây là đúng?",
+  "lua_chon": [
+   "$a^3+b^3=(a+b)^3-3ab(a+b)$;",
+   "$a^3-b^3=(a-b)^3-3ab(a-b)$;",
+   "$(-a)^2+(-b)^2=-(a^2+b^2)$;",
+   "$4a^2-b^2=(4a-b)(4a+b)$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Khai triển vế phải của từng đẳng thức rồi so với vế trái, đẳng thức đúng khi hai vế giống nhau với mọi $a$, $b$.\n\n**Bước 1.** Với phương án A và B, khai triển lập phương của một tổng, của một hiệu rồi trừ đi phần còn lại.\n\n**Bước 2.** Với phương án C, tính từng bình phương và để ý dấu của kết quả.\n\n**Bước 3.** Với phương án D, nhân hai nhân tử bằng hằng đẳng thức hiệu hai bình phương rồi so với vế trái.\n\n**Phần 2. Trình bày**\n\nPhương án A:\n\n$(a+b)^3-3ab(a+b)=a^3+3a^2b+3ab^2+b^3-3a^2b-3ab^2=a^3+b^3$\n\nPhương án A đúng.\n\nPhương án B: lấy $a=2$, $b=1$.\n\nVế trái: $2^3-1^3=7$.\n\nVế phải: $(2-1)^3-3\\cdot 2\\cdot 1\\cdot(2-1)=1-6=-5$.\n\nHai vế khác nhau nên phương án B sai.\n\nPhương án C: $(-a)^2+(-b)^2=a^2+b^2\\ne-(a^2+b^2)$ khi $a^2+b^2\\ne 0$ nên phương án C sai.\n\nPhương án D: $(4a-b)(4a+b)=16a^2-b^2\\ne 4a^2-b^2$ khi $a\\ne 0$ nên phương án D sai.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003047",
+  "loai": "trac_nghiem",
+  "de": "$8x^3-1$ bằng",
+  "lua_chon": [
+   "$(2x-1)^3$",
+   "$(2x-1)(4x^2+4x+1)$",
+   "$(2x-1)(2x^2+2x+1)$",
+   "$(2x-1)(4x^2+2x+1)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Viết $8x^3-1$ thành hiệu hai lập phương rồi dùng hằng đẳng thức hiệu hai lập phương.\n\n**Bước 1.** Nhận ra $8x^3$ là lập phương của $2x$ và $1$ là lập phương của $1$.\n\n**Bước 2.** Áp dụng hằng đẳng thức $A^3-B^3=(A-B)(A^2+AB+B^2)$ với $A=2x$ và $B=1$.\n\n**Bước 3.** Tính từng số hạng của thừa số thứ hai rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\n$8x^3-1=(2x)^3-1^3$\n\n$=(2x-1)\\left[(2x)^2+2x\\cdot 1+1^2\\right]$\n\n$=(2x-1)(4x^2+2x+1)$\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003048",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột biểu diễn số học sinh chọn các loại nước trong buổi liên hoan để uống gồm: nước cam, nước dừa, nước chanh, nước mía, mỗi học sinh đều đã uống đúng một loại nước:\nTrong biểu đồ trên, số người thích nước dừa là:",
+  "lua_chon": [
+   "$12$ người",
+   "$8$ người",
+   "$11$ người",
+   "$5$ người"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Số liệu của mỗi loại nước là con số ghi trên đầu cột tương ứng với loại nước đó.\n\n**Bước 1.** Tìm cột có tên nước dừa ở trục nằm ngang của biểu đồ.\n\n**Bước 2.** Đọc con số ghi trên đầu cột đó hoặc gióng sang trục đứng để xác định số người.\n\n**Bước 3.** Đối chiếu với các phương án, chú ý đừng nhầm với cột của loại nước khác.\n\n**Phần 2. Trình bày**\n\nTrên biểu đồ, cột nước cam ghi $12$, cột nước dừa ghi $8$, cột nước chanh ghi $11$, cột nước mía ghi $5$.\n\nVậy số người thích nước dừa là $8$ người.\n\nChọn B.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003049",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng sau đây cho biết kết quả xếp hạng thế giới của đội tuyển bóng đá nam Việt Nam và Thái Lan vào tháng 10 trong 10 năm từ năm 2013 đến năm 2022.\nTrong các khẳng định sau, khẳng định nào là đúng?",
+  "lua_chon": [
+   "Từ năm 2013 đến năm 2022, thành tích của đội tuyển bóng đá nam Thái Lan tốt hơn thành tích của đội tuyển bóng đá nam Việt Nam.",
+   "Năm 2015, thứ hạng của đội tuyển bóng đá nam Thái Lan thấp hơn thứ hạng của đội tuyển bóng đá nam Việt Nam.",
+   "Trong 10 năm, thứ hạng cao nhất của đội tuyển bóng đá nam Việt Nam là hạng 149 thế giới, đạt được vào năm 2015.",
+   "Trong 10 năm, thứ hạng cao nhất của đội tuyển bóng đá nam Việt Nam là hạng 94 thế giới, đạt được vào năm 2020."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thứ hạng càng nhỏ thì đội xếp càng cao, nên \"cao nhất\" ứng với số hạng nhỏ nhất.\n\n**Bước 1.** Đọc số liệu của hai đội trong từng năm trên biểu đồ đoạn thẳng, ghi lại hai dãy số.\n\n**Bước 2.** Nhớ rằng hạng có số nhỏ hơn nghĩa là xếp trên, rồi đối chiếu từng khẳng định với số liệu.\n\n**Bước 3.** Với khẳng định về thứ hạng cao nhất, tìm giá trị nhỏ nhất của dãy số rồi xác định năm đạt được.\n\n**Phần 2. Trình bày**\n\nHạng của hai đội từ năm 2013 đến năm 2022:\n\nViệt Nam: $144, 136, 149, 136, 121, 102, 97, 94, 98, 96$.\n\nThái Lan: $146, 165, 145, 146, 138, 121, 109, 113, 117, 111$.\n\nPhương án A: năm 2013 Thái Lan hạng $146$, Việt Nam hạng $144$ nên Thái Lan xếp dưới Việt Nam, khẳng định thành tích Thái Lan tốt hơn trong cả 10 năm là sai.\n\nPhương án B: năm 2015 Thái Lan hạng $145$, Việt Nam hạng $149$ nên Thái Lan xếp trên Việt Nam, không phải xếp dưới. Phương án B sai.\n\nPhương án C: hạng $149$ là hạng thấp nhất của Việt Nam (năm 2015), không phải hạng cao nhất. Phương án C sai.\n\nPhương án D: hạng nhỏ nhất của Việt Nam là $94$, đạt được vào năm 2020, nên đó là thứ hạng cao nhất. Phương án D đúng.\n\nChọn D.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003051",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê sau cho biết tỉ lệ đóng góp vào GDP toàn cầu của Việt Nam trong một số năm.\nNăm: $2011$; $2012$; $2013$; $2014$; $2015$; $2016$; $2017$; $2018$\nTỉ lệ ($\\%$): $0{,}16$; $0{,}18$; $0{,}19$; $0{,}20$; $0{,}23$; $0{,}24$; $0{,}24$; $0{,}25$\n(Theo theglobaleconomy.com)\na) Chọn biểu đồ phù hợp để biểu diễn bảng thống kê này.\nb) Cho biết xu thế về tỉ lệ đóng góp của Việt Nam vào GDP toàn cầu.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số liệu của cùng một đại lượng qua các năm liên tiếp cần biểu đồ cho thấy sự thay đổi theo thời gian.\n\n**Bước 1.** Xác định đại lượng được theo dõi và mục đích của việc biểu diễn: so sánh các đại lượng, thể hiện tỉ lệ phần trăm của một tổng hay theo dõi thay đổi theo thời gian.\n\n**Bước 2.** Đối chiếu mục đích với công dụng của từng loại biểu đồ (cột, cột kép, hình quạt tròn, đoạn thẳng) để chọn loại phù hợp.\n\n**Bước 3.** Ý b: so sánh các giá trị liên tiếp từ năm đầu đến năm cuối để biết mỗi năm tăng, giảm hay giữ nguyên.\n\n**Bước 4.** Nêu nhận xét chung về xu thế kèm hai số liệu đầu và cuối làm dẫn chứng.\n\n**Chú ý:** biểu đồ hình quạt tròn chỉ hợp khi cần so sánh các phần trong một tổng, không dùng được cho dãy số theo năm.\n\n**Phần 2. Trình bày**\n\na) Bảng cho tỉ lệ đóng góp của cùng một đại lượng qua các năm liên tiếp\n\nnên cần biểu đồ thể hiện sự thay đổi theo thời gian.\n\nVậy chọn biểu đồ đoạn thẳng.\n\nb) Từ năm $2011$ đến năm $2018$, tỉ lệ tăng từ $0{,}16\\%$ lên $0{,}25\\%$.\n\nTỉ lệ tăng ở mọi năm, chỉ riêng năm $2017$ giữ nguyên so với năm $2016$ ($0{,}24\\%$).\n\nVậy tỉ lệ đóng góp của Việt Nam vào GDP toàn cầu có xu thế tăng.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003052",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột ở hình vẽ bên biểu diễn tỉ lệ về giá trị đạt được của khoáng sản xuất khẩu nước ngoài của nước ta (tính theo tỉ số phần trăm).\na) Lập bảng thống kê tỉ lệ về giá trị đạt được của khoáng sản xuất khẩu nước ngoài của nước ta theo mẫu sau:\nKhoáng sản: Dầu; Than đá; Sắt; Vàng\nTỉ lệ phần trăm ($\\%$): …; …; …; …\nb) Khoáng sản nào có tỉ lệ phần trăm xuất khẩu ngoài cao nhất? thấp nhất?\nc) Dựa vào biểu đồ trên người ta có một nhận định cho rằng tỉ lệ than đá xuất khẩu ngoài gấp $5$ lần so với vàng. Theo em nhận định đó đúng không? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mọi con số cần dùng đều ghi ở đầu mỗi cột của biểu đồ, chỉ việc đọc rồi so sánh.\n\n**Bước 1.** Ý a: đọc số ghi trên đầu từng cột theo thứ tự các khoáng sản rồi điền vào bảng mẫu.\n\n**Bước 2.** Ý b: so sánh bốn số vừa đọc để tìm số lớn nhất và số nhỏ nhất, rồi nêu tên khoáng sản tương ứng.\n\n**Bước 3.** Ý c: tính tỉ số giữa tỉ lệ của than đá và tỉ lệ của vàng rồi đối chiếu với con số $5$ trong nhận định.\n\n**Phần 2. Trình bày**\n\na) Đọc biểu đồ ta có bảng sau:\n\nKhoáng sản: Dầu; Than đá; Sắt; Vàng\n\nTỉ lệ phần trăm ($\\%$): $60$; $25$; $10$; $5$\n\nb) Ta có $60>25>10>5$.\n\nVậy dầu có tỉ lệ phần trăm xuất khẩu ngoài cao nhất, vàng có tỉ lệ thấp nhất.\n\nc) Tỉ lệ của than đá là $25\\%$, tỉ lệ của vàng là $5\\%$.\n\nTa có $25:5=5$.\n\nVậy tỉ lệ than đá xuất khẩu ngoài gấp $5$ lần so với vàng, nhận định đó là đúng.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003053",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép ở hình bên biểu diễn trị giá xuất khẩu của các mặt hàng điện thoại và linh kiện; hàng dệt, may; Giày dép; Gỗ và sp gỗ trong $15$ ngày đầu năm $2023$ và cùng kỳ năm $2022$. (Nguồn: Tổng cục hải quan)\na) $1/1/2022$ – $15/1/2022$ tổng trị giá xuất khẩu lớn của các mặt hàng điện thoại và linh kiện; hàng dệt, may; Giày dép; Gỗ và sp gỗ là bao nhiêu tỷ USD?\nb) $1/1/2023$ – $15/1/2023$ tổng trị giá xuất khẩu lớn của các mặt hàng điện thoại và linh kiện; hàng dệt, may; Giày dép; Gỗ và sp gỗ là bao nhiêu tỷ USD?\nc) Trong $15$ ngày đầu năm $2023$ và cùng kỳ năm $2022$ mặt hàng nào có giá trị xuất khẩu cao nhất? Mặt hàng nào có giá trị xuất khẩu thấp nhất?\nd) Phân tích xu thế về trị giá xuất khẩu của các mặt hàng trên. Trong năm tới nên xuất khẩu nhiều mặt hàng nào?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng hai dãy số ở hai kì (cột trắng và cột cam) của bốn mặt hàng rồi mới cộng, so sánh.\n\n**Bước 1.** Đọc từ biểu đồ giá trị của bốn mặt hàng trong kì $2022$ và trong kì $2023$, ghi thành hai dãy số riêng.\n\n**Bước 2.** Ý a và ý b: cộng bốn giá trị của từng kì để được tổng trị giá xuất khẩu.\n\n**Bước 3.** Ý c: so sánh các giá trị trong từng kì để tìm mặt hàng cao nhất và thấp nhất.\n\n**Bước 4.** Ý d: lấy giá trị kì $2023$ trừ giá trị kì $2022$ của từng mặt hàng để biết mặt hàng nào tăng, giảm và tăng nhiều nhất, từ đó đề xuất.\n\n**Chú ý:** khi so sánh hai kì phải trừ giá trị cùng một mặt hàng, không trừ giữa các mặt hàng khác nhau.\n\n**Phần 2. Trình bày**\n\na) Kì $1/1/2022$ – $15/1/2022$: các giá trị là $2{,}28$; $1{,}51$; $0{,}89$; $0{,}67$ (tỷ USD).\n\nTổng trị giá xuất khẩu là $2{,}28+1{,}51+0{,}89+0{,}67=5{,}35$ (tỷ USD).\n\nb) Kì $1/1/2023$ – $15/1/2023$: các giá trị là $2{,}68$; $1{,}57$; $1{,}02$; $0{,}59$ (tỷ USD).\n\nTổng trị giá xuất khẩu là $2{,}68+1{,}57+1{,}02+0{,}59=5{,}86$ (tỷ USD).\n\nc) Ở cả hai kì, mặt hàng điện thoại và linh kiện có giá trị cao nhất ($2{,}28$ và $2{,}68$ tỷ USD).\n\nỞ cả hai kì, mặt hàng Gỗ và sp gỗ có giá trị thấp nhất ($0{,}67$ và $0{,}59$ tỷ USD).\n\nd) Hiệu giữa kì $2023$ và kì $2022$ của từng mặt hàng:\n\nĐiện thoại và linh kiện: $2{,}68-2{,}28=0{,}4$ (tăng).\n\nHàng dệt, may: $1{,}57-1{,}51=0{,}06$ (tăng).\n\nGiày dép: $1{,}02-0{,}89=0{,}13$ (tăng).\n\nGỗ và sp gỗ: $0{,}59-0{,}67=-0{,}08$ (giảm).\n\nVậy ba mặt hàng có xu thế tăng, riêng Gỗ và sp gỗ có xu thế giảm.\n\nMặt hàng điện thoại và linh kiện có giá trị lớn nhất và tăng nhiều nhất\n\nnên trong năm tới nên xuất khẩu nhiều mặt hàng điện thoại và linh kiện.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003054",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê tỉ lệ phần trăm các trái cây yêu thích của $40$ học sinh lớp $8A$ theo mỗi loại trái cây: Chuối; Cam; Lê; Măng cụt.\na) Lập bảng thống kê số học sinh $8A$ yêu thích từng loại trái cây: Chuối; Cam; Lê; Măng cụt theo mẫu sau:\nLoại trái cây: Chuối; Cam; Lê; Măng cụt\nSố học sinh: ?; ?; ?; ?\nb) Số học sinh yêu thích Lê ít hơn tổng số học sinh yêu thích các loại trái cây còn lại là bao nhiêu học sinh?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh của mỗi loại bằng tổng số học sinh nhân với tỉ lệ phần trăm đọc trên biểu đồ.\n\n**Bước 1.** Đọc tỉ lệ phần trăm ghi cạnh từng hình quạt rồi kiểm tra tổng các tỉ lệ có đủ trọn vẹn không.\n\n**Bước 2.** Ý a: lấy tổng số học sinh nhân với tỉ lệ của từng loại để tính số học sinh, rồi điền vào bảng mẫu.\n\n**Bước 3.** Ý b: tính tổng số học sinh yêu thích các loại còn lại ngoài Lê.\n\n**Bước 4.** Ý b: lấy tổng vừa tính trừ số học sinh yêu thích Lê để biết Lê ít hơn bao nhiêu.\n\n**Phần 2. Trình bày**\n\na) Các tỉ lệ ghi trên biểu đồ là $20\\%$; $20\\%$; $30\\%$; $30\\%$ và có tổng bằng $100\\%$.\n\nSố học sinh yêu thích Chuối là $40\\cdot\\dfrac{20}{100}=8$ (học sinh).\n\nSố học sinh yêu thích Cam là $40\\cdot\\dfrac{20}{100}=8$ (học sinh).\n\nSố học sinh yêu thích Lê là $40\\cdot\\dfrac{30}{100}=12$ (học sinh).\n\nSố học sinh yêu thích Măng cụt là $40\\cdot\\dfrac{30}{100}=12$ (học sinh).\n\nTa có bảng:\n\nLoại trái cây: Chuối; Cam; Lê; Măng cụt\n\nSố học sinh: $8$; $8$; $12$; $12$\n\nb) Số học sinh yêu thích các loại còn lại là $8+8+12=28$ (học sinh).\n\nSố học sinh yêu thích Lê ít hơn số đó là $28-12=16$ (học sinh).\n\nVậy số học sinh yêu thích Lê ít hơn tổng số học sinh yêu thích các loại còn lại là $16$ học sinh.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003055",
+  "loai": "trac_nghiem",
+  "de": "Kết quả rút gọn biểu thức $(x-y)^3+3xy(x-y)$ là:",
+  "lua_chon": [
+   "$x^3+y^3$.",
+   "$x^3-y^3$.",
+   "$(x+y)^3$.",
+   "$(x+y)^2$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Khai triển lập phương của một hiệu rồi cộng với tích còn lại, các hạng tử trung gian sẽ triệt tiêu nhau.\n\n**Bước 1.** Nhận ra $(x-y)^3$ là hằng đẳng thức lập phương của một hiệu nên khai triển được ngay.\n\n**Bước 2.** Nhân đơn thức $3xy$ với hiệu $(x-y)$ để có biểu thức khai triển đầy đủ.\n\n**Bước 3.** Cộng hai kết quả rồi gộp các hạng tử đồng dạng, chú ý dấu của từng hạng tử.\n\n**Bước 4.** Đối chiếu biểu thức thu gọn với bốn phương án để loại bằng lí do.\n\n**Phần 2. Trình bày**\n\n$(x-y)^3+3xy(x-y)$\n\n$=x^3-3x^2y+3xy^2-y^3+3x^2y-3xy^2$\n\n$=x^3-y^3$.\n\nBiểu thức thu gọn chỉ còn hai hạng tử $x^3$ và $-y^3$.\n\nNên không thể bằng $(x+y)^3$ hay $(x+y)^2$ vì hai biểu thức này còn nhiều hạng tử hơn.\n\nDấu giữa hai hạng tử là dấu trừ nên cũng không phải $x^3+y^3$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003056",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $(x-2)(x^2+2x+4)$ tại $x=-2$ là:",
+  "lua_chon": [
+   "$-16$.",
+   "$0$.",
+   "$-14$.",
+   "$2$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thu gọn tích bằng hằng đẳng thức rồi mới thay giá trị của $x$ vào.\n\n**Bước 1.** Nhận ra tích đã cho có dạng của hằng đẳng thức hiệu hai lập phương.\n\n**Bước 2.** Viết biểu thức thu gọn theo $x$ để phép tính sau đó đơn giản hơn.\n\n**Bước 3.** Thay $x=-2$ vào biểu thức thu gọn, nhớ đặt số âm trong ngoặc.\n\n**Bước 4.** Tính giá trị rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\n$(x-2)(x^2+2x+4)=x^3-2^3$ (hằng đẳng thức hiệu hai lập phương)\n\n$=x^3-8$.\n\nThay $x=-2$ vào biểu thức thu gọn:\n\n$(-2)^3-8=-8-8=-16$.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003057",
+  "loai": "trac_nghiem",
+  "de": "Kết quả phân tích đa thức $x(y-1)-2y(1-y)$ thành nhân tử là:",
+  "lua_chon": [
+   "$(x+2y)(y+1)$.",
+   "$x(y-1)\\cdot2y(1-y)$.",
+   "$(x+2y)(y-1)$.",
+   "$(x-2y)(y-1)$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai hạng tử có nhân tử chung là một đa thức, nhưng một nhân tử đang ở dạng đối của nhân tử kia.\n\n**Bước 1.** So sánh hai nhân tử $y-1$ và $1-y$ để thấy chúng là hai biểu thức đối nhau.\n\n**Bước 2.** Đổi dấu nhân tử $1-y$ sao cho hai hạng tử cùng chứa một nhân tử chung.\n\n**Bước 3.** Đặt nhân tử chung ra ngoài và viết đa thức thành tích.\n\n**Bước 4.** Loại các phương án chưa là tích hoặc sai dấu của nhân tử còn lại.\n\n**Phần 2. Trình bày**\n\n$x(y-1)-2y(1-y)$\n\n$=x(y-1)+2y(y-1)$ (vì $1-y=-(y-1)$)\n\n$=(y-1)(x+2y)$.\n\nPhương án A có nhân tử $(y+1)$, không khớp với nhân tử $(y-1)$.\n\nPhương án B chỉ là tích của hai hạng tử, chưa phải kết quả phân tích.\n\nPhương án D có nhân tử $(x-2y)$ sai dấu.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003058",
+  "loai": "trac_nghiem",
+  "de": "Khi muốn lập biểu đồ về tỉ lệ số học sinh của lớp 8B xếp loại học lực Tốt, Khá, Đạt, Chưa đạt vào cuối học kì 1, ta nên sử dụng loại biểu đồ nào dưới đây?",
+  "lua_chon": [
+   "Biểu đồ tranh.",
+   "Biểu đồ cột.",
+   "Biểu đồ hình quạt tròn.",
+   "Biểu đồ đoạn thẳng."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chọn loại biểu đồ theo mục đích: loại nào thể hiện tốt tỉ lệ các phần trong một tổng.\n\n**Bước 1.** Xác định đề muốn biểu diễn điều gì: tỉ lệ từng loại học lực so với cả lớp.\n\n**Bước 2.** Nhớ lại công dụng của mỗi loại biểu đồ trong bốn phương án.\n\n**Bước 3.** Chọn loại biểu đồ cho thấy rõ mỗi phần chiếm bao nhiêu phần của cả lớp.\n\n**Phần 2. Trình bày**\n\nCần biểu diễn tỉ lệ số học sinh từng loại so với cả lớp, tức là các phần của một tổng.\n\nBiểu đồ hình quạt tròn dùng để biểu diễn tỉ lệ các phần trong một tổng.\n\nBiểu đồ cột và biểu đồ tranh dùng để so sánh số liệu giữa các đối tượng.\n\nBiểu đồ đoạn thẳng dùng để biểu diễn sự thay đổi của số liệu theo thời gian.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003059",
+  "loai": "trac_nghiem",
+  "de": "Quan sát biểu đồ dưới đây, sản lượng gạo xuất khẩu của Việt Nam sang Italy gấp bao nhiêu lần sản lượng gạo xuất khẩu sang Ba Lan?",
+  "lua_chon": [
+   "$7$ lần.",
+   "$7{,}8$ lần.",
+   "$8$ lần.",
+   "$8{,}7$ lần."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đọc phần trăm của hai nước trên biểu đồ rồi lập tỉ số của hai phần trăm đó.\n\n**Bước 1.** Tìm trên biểu đồ phần trăm tương ứng với Italy (Ý) và với Ba Lan.\n\n**Bước 2.** Vì cả hai đều là phần trăm của cùng một tổng nên tỉ số sản lượng bằng tỉ số hai phần trăm.\n\n**Bước 3.** Chia phần trăm của Italy cho phần trăm của Ba Lan rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nTừ biểu đồ: Italy (Ý) chiếm $39\\%$, Ba Lan chiếm $5\\%$ tổng sản lượng.\n\nSản lượng sang Italy gấp sản lượng sang Ba Lan số lần là:\n\n$39\\%:5\\%=39:5=7{,}8$ (lần).\n\nChọn B.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003060",
+  "loai": "trac_nghiem",
+  "de": "Một công ty kinh doanh vật liệu xây dựng có bốn kho, mỗi kho có $50$ tấn hàng. Kế toán của công ty lập biểu đồ cột kép bên dưới biểu diễn số lượng vật liệu đã xuất bán và số lượng vật liệu tồn kho sau tuần kinh doanh đầu tiên. Kế toán đã ghi nhầm số liệu của một kho trong biểu đồ cột kép đó. Theo em, số liệu của kho nào đã bị ghi nhầm?",
+  "lua_chon": [
+   "Kho 1.",
+   "Kho 2.",
+   "Kho 3.",
+   "Kho 4."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mỗi kho có đúng $50$ tấn, nên số tấn xuất bán cộng số tấn tồn lại của kho nào cũng phải bằng $50$.\n\n**Bước 1.** Đọc hai số liệu của từng kho trên biểu đồ cột kép.\n\n**Bước 2.** Cộng số tấn xuất bán với số tấn tồn lại ở mỗi kho.\n\n**Bước 3.** So sánh từng tổng với $50$ tấn để tìm kho có số liệu không hợp lí.\n\n**Phần 2. Trình bày**\n\nMỗi kho có $50$ tấn hàng nên số tấn xuất bán cộng số tấn tồn lại phải bằng $50$.\n\nKho 1: $30+20=50$ (hợp lí).\n\nKho 2: $35+15=50$ (hợp lí).\n\nKho 3: $30+20=50$ (hợp lí).\n\nKho 4: $30+15=45\\ne50$ (không hợp lí).\n\nVậy số liệu của Kho 4 bị ghi nhầm.\n\nChọn D.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội"
+ }
+]

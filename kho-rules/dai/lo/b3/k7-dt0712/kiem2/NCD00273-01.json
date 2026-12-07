@@ -1,0 +1,57 @@
+[
+ {
+  "ma_cau": "T1070000002622",
+  "loai": "tu_luan",
+  "de": "Số đo ba góc $A,\\ B,\\ C$ của tam giác $ABC$ tỉ lệ với $5;\\ 6;\\ 7$. Tính số đo ba góc của tam giác đó.",
+  "dap_an": "$\\widehat{A}=50^\\circ;\\ \\widehat{B}=60^\\circ;\\ \\widehat{C}=70^\\circ$",
+  "loi_giai": "Ta có $\\dfrac{\\widehat{A}}{5}=\\dfrac{\\widehat{B}}{6}=\\dfrac{\\widehat{C}}{7}$ và $\\widehat{A}+\\widehat{B}+\\widehat{C}=180^\\circ$ (tổng ba góc của tam giác).\nTheo tính chất của dãy tỉ số bằng nhau, $\\dfrac{\\widehat{A}}{5}=\\dfrac{\\widehat{B}}{6}=\\dfrac{\\widehat{C}}{7}=\\dfrac{180^\\circ}{5+6+7}=\\dfrac{180^\\circ}{18}=10^\\circ$.\nSuy ra $\\widehat{A}=50^\\circ$; $\\widehat{B}=60^\\circ$; $\\widehat{C}=70^\\circ$.\nVậy $\\widehat{A}=50^\\circ;\\ \\widehat{B}=60^\\circ;\\ \\widehat{C}=70^\\circ$."
+ },
+ {
+  "ma_cau": "T1070000002485",
+  "loai": "tu_luan",
+  "de": "Cho $b^2=ac;\\ c^2=bd\\ (a,b,c,d$ khác $0)$. Chứng minh rằng: $\\left(\\dfrac{12a+3b-5c}{12b+3c-5d}\\right)^3=\\dfrac{a}{d}$.",
+  "loi_giai": "Từ $b^2=ac$ và $c^2=bd$ suy ra $\\dfrac{a}{b}=\\dfrac{b}{c}=\\dfrac{c}{d}$.\nÁp dụng tính chất dãy tỉ số bằng nhau: $\\dfrac{a}{b}=\\dfrac{b}{c}=\\dfrac{c}{d}=\\dfrac{12a}{12b}=\\dfrac{3b}{3c}=\\dfrac{5c}{5d}=\\dfrac{12a+3b-5c}{12b+3c-5d}$.\nSuy ra $\\left(\\dfrac{12a+3b-5c}{12b+3c-5d}\\right)^3=\\left(\\dfrac{a}{b}\\right)^3=\\dfrac{a}{b}.\\dfrac{b}{c}.\\dfrac{c}{d}=\\dfrac{a}{d}$.\nVậy $\\left(\\dfrac{12a+3b-5c}{12b+3c-5d}\\right)^3=\\dfrac{a}{d}$."
+ },
+ {
+  "ma_cau": "T1070000002553",
+  "loai": "tu_luan",
+  "de": "Bác An chia $84$ chiếc bút chì vào ba hộp cỡ nhỏ, trung bình và lớn. Biết số bút chì trong ba hộp nhỏ, trung bình và lớn tương ứng tỉ lệ thuận với $1;2;4$; tính số bút chì có trong mỗi hộp.",
+  "dap_an": "$12$; $24$; $48$ chiếc",
+  "loi_giai": "Gọi số bút chì ở hộp nhỏ, trung bình, lớn lần lượt là $x;y;z$ (chiếc; $x,y,z\\in\\mathbb{N}^*$).\nTa có $x+y+z=84$ và $\\dfrac{x}{1}=\\dfrac{y}{2}=\\dfrac{z}{4}$.\nÁp dụng tính chất dãy tỉ số bằng nhau: $\\dfrac{x}{1}=\\dfrac{y}{2}=\\dfrac{z}{4}=\\dfrac{x+y+z}{1+2+4}=\\dfrac{84}{7}=12$.\nSuy ra $x=12$; $y=24$; $z=48$ (thoả mãn).\nVậy ba hộp có lần lượt $12$, $24$, $48$ chiếc bút chì."
+ },
+ {
+  "ma_cau": "T1070000002548",
+  "loai": "tu_luan",
+  "de": "Theo bảng giá trị dưới đây, hai đại lượng có phải là hai đại lượng tỉ lệ thuận không?\na) | $a$ | 10 | -20 | 25 | -30 |\n   | $b$ | 2 | -4 | 5 | -5 |\nb) | $a$ | 8 | -4 | 12 | -14 |\n   | $b$ | 4 | -2 | 6 | 7 |\nc) | $x$ | 2 | -3 | 7 | -7 |\n   | $y$ | 6 | 9 | 21 | -21 |",
+  "dap_an": "a) Không; b) Không; c) Không",
+  "loi_giai": "a) $\\dfrac{2}{10}=\\dfrac{-4}{-20}=\\dfrac{5}{25}=\\dfrac{1}{5}$ nhưng $\\dfrac{-5}{-30}=\\dfrac{1}{6}\\ne\\dfrac{1}{5}$. Vậy không tỉ lệ thuận.\nb) $\\dfrac{4}{8}=\\dfrac{-2}{-4}=\\dfrac{6}{12}=\\dfrac{1}{2}$ nhưng $\\dfrac{7}{-14}=-\\dfrac{1}{2}\\ne\\dfrac{1}{2}$. Vậy không tỉ lệ thuận.\nc) $\\dfrac{6}{2}=3$; $\\dfrac{21}{7}=\\dfrac{-21}{-7}=3$ nhưng $\\dfrac{9}{-3}=-3\\ne3$. Vậy không tỉ lệ thuận.\nVậy ở cả ba bảng, hai đại lượng đều không tỉ lệ thuận."
+ },
+ {
+  "ma_cau": "T1070000002615",
+  "loai": "tu_luan",
+  "de": "Với thời gian để một thợ lành nghề làm được $12$ sản phẩm thì người thợ học việc chỉ làm được $8$ sản phẩm. Hỏi người thợ học việc phải mất bao nhiêu thời gian để hoàn thành khối lượng công việc mà người thợ lành nghề làm trong $48$ giờ?",
+  "dap_an": "$72$ giờ",
+  "loi_giai": "Gọi $x$ (giờ) là thời gian người thợ học việc cần để làm xong khối lượng công việc mà thợ lành nghề làm trong $48$ giờ.\nCùng khối lượng công việc, thời gian làm và năng suất là hai đại lượng tỉ lệ nghịch. Trong cùng một thời gian, thợ lành nghề làm $12$ sản phẩm, thợ học việc làm $8$ sản phẩm nên năng suất của hai người tỉ lệ với $12:8$.\nDo đó $\\dfrac{x}{48}=\\dfrac{12}{8}$.\nSuy ra $x=\\dfrac{48.12}{8}=72$ (giờ).\nVậy người thợ học việc cần $72$ giờ."
+ },
+ {
+  "ma_cau": "T1070000002597",
+  "loai": "tu_luan",
+  "de": "Hãy chia $1$ tấn gạo thành ba phần có khối lượng tỉ lệ thuận với $2;\\ 3;\\ 5$.",
+  "dap_an": "$200$ kg; $300$ kg và $500$ kg",
+  "loi_giai": "Đổi $1$ tấn $=1000$ kg. Gọi ba phần lần lượt là $x,\\ y,\\ z$ (kg).\nTa có $x+y+z=1000$ và $\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{5}$.\nTheo tính chất của dãy tỉ số bằng nhau, $\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{5}=\\dfrac{x+y+z}{2+3+5}=\\dfrac{1000}{10}=100$.\nSuy ra $x=200$; $y=300$; $z=500$.\nVậy ba phần là $200$ kg; $300$ kg và $500$ kg."
+ },
+ {
+  "ma_cau": "T1070000002487",
+  "loai": "tu_luan",
+  "de": "Cho các số $a,b,c,d$ khác $0$ và $a+b+c+d\\ne0,\\ 5c-d\\ne0,\\ 2d-b\\ne0$ thỏa mãn $\\dfrac{a}{b}=\\dfrac{b}{c}=\\dfrac{c}{d}=\\dfrac{d}{a}$. Tính giá trị biểu thức $M=\\dfrac{3a+b}{5c-d}+\\dfrac{2b+3c}{2d-b}$.",
+  "dap_an": "$M=6$",
+  "loi_giai": "Áp dụng tính chất dãy tỉ số bằng nhau: $\\dfrac{a}{b}=\\dfrac{b}{c}=\\dfrac{c}{d}=\\dfrac{d}{a}=\\dfrac{a+b+c+d}{b+c+d+a}=1$ (vì $a+b+c+d\\ne0$).\nSuy ra $a=b;\\ b=c;\\ c=d;\\ d=a$, tức $a=b=c=d$.\n$M=\\dfrac{3a+a}{5a-a}+\\dfrac{2a+3a}{2a-a}=\\dfrac{4a}{4a}+\\dfrac{5a}{a}=1+5=6$.\nVậy $M=6$."
+ },
+ {
+  "ma_cau": "T1070000002568",
+  "loai": "tu_luan",
+  "de": "Số đo ba góc $\\widehat{A},\\widehat{B},\\widehat{C}$ của tam giác $ABC$ tỉ lệ với $2;3;4$. Tính số đo ba góc của tam giác đó.",
+  "dap_an": "$\\widehat{A}=40^\\circ;\\ \\widehat{B}=60^\\circ;\\ \\widehat{C}=80^\\circ$",
+  "loi_giai": "Theo đề bài, $\\dfrac{\\widehat{A}}{2}=\\dfrac{\\widehat{B}}{3}=\\dfrac{\\widehat{C}}{4}$. Tổng ba góc của tam giác bằng $180^\\circ$ nên $\\widehat{A}+\\widehat{B}+\\widehat{C}=180^\\circ$.\nÁp dụng tính chất dãy tỉ số bằng nhau: $\\dfrac{\\widehat{A}}{2}=\\dfrac{\\widehat{B}}{3}=\\dfrac{\\widehat{C}}{4}=\\dfrac{\\widehat{A}+\\widehat{B}+\\widehat{C}}{2+3+4}=\\dfrac{180^\\circ}{9}=20^\\circ$.\nSuy ra $\\widehat{A}=40^\\circ$; $\\widehat{B}=60^\\circ$; $\\widehat{C}=80^\\circ$.\nVậy ba góc của tam giác $ABC$ là $40^\\circ$, $60^\\circ$, $80^\\circ$."
+ }
+]

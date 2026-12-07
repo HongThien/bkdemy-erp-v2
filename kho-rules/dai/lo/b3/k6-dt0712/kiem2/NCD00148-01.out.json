@@ -1,0 +1,12 @@
+[
+ {"ma_cau": "T1060000001223", "dang_bai_id": "NDB01229", "chac": "cao", "ly_do": "Tích hai biểu thức của a, b bằng 225, có 2^a; sổ nêu đích danh câu này."},
+ {"ma_cau": "T1060000002760", "dang_bai_id": "NDB01227", "chac": "cao", "ly_do": "Giảm số mũ 47 về 44 rồi so cùng số mũ, bắc cầu qua 5^44."},
+ {"ma_cau": "T1060000005340", "dang_bai_id": "NDB00361", "chac": "cao", "ly_do": "Đủ ba loại ngoặc tròn, vuông, nhọn lồng nhau; không cấu trúc tính nhanh."},
+ {"ma_cau": "T1060000005546", "dang_bai_id": "NDB00356", "chac": "cao", "ly_do": "Đổi 4^12, 8^8 khác cơ số về 2^24 mới lộ thừa số chung."},
+ {"ma_cau": "T1060000005017", "dang_bai_id": "NDB01410", "chac": "cao", "ly_do": "Tích lũy thừa khác cơ số, số mũ chứa x, bằng một số; gộp (3.5.6)^x."},
+ {"ma_cau": "T106000000313", "dang_bai_id": "NDB00354", "chac": "vua", "ly_do": "Nhân cùng cơ số 4^3.4 nhưng 4 là số thường; ranh giới C#6 chưa chốt."},
+ {"ma_cau": "T1060000005126", "dang_bai_id": "NDB01224", "chac": "cao", "ly_do": "Đếm số tự nhiên x thoả 75≤x<120, không nêu tập hợp."},
+ {"ma_cau": "T106000000052", "dang_bai_id": "NDB00360", "chac": "cao", "ly_do": "Có ngoặc tròn và lũy thừa, không ngoặc nhọn, không cấu trúc tính nhanh."},
+ {"ma_cau": "T1060000005014", "dang_bai_id": "NDB01410", "chac": "cao", "ly_do": "Tích 2^(x+3).5^(x+2) bằng số; tách cùng số mũ x, gộp 10^x."},
+ {"ma_cau": "T106000000700", "dang_bai_id": "NDB00364", "chac": "cao", "ly_do": "Ngoặc chứa x (9x+18) làm số trừ, bóc từ ngoài vào, không lũy thừa."}
+]
