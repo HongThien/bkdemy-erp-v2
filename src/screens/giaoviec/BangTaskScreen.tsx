@@ -2,7 +2,8 @@
 // Chu kỳ: họp tuần → cấp trên giao task cho CẤP DƯỚI (theo sơ đồ tổ chức) → người làm cập nhật / báo xong →
 // ĐẾN HẠN cấp trên đánh giá: DUYỆT (ghi % kết quả) · hoặc GIA HẠN / HUỶ (quyết có đánh cờ trễ deadline = 1 gậy hay không).
 // Ngang nhau / lên trên: dùng ORDER (Trang chính › Bảng Order). Dùng chung cho ERP và app PT.
-import { useEffect, useMemo, useState } from 'react'
+// Hiển thị THEO TASK (Thùy 07/12): một bảng, mỗi dòng một task, người làm là một cột; lọc Đang làm / Đã đóng. Bấm dòng ⇒ mở chi tiết ngay dưới.
+import { Fragment as FragmentDong, useEffect, useMemo, useState } from 'react'
 import { useStore } from '../../store/useStore'
 import SearchSelect from '../../components/SearchSelect'
 import {
@@ -277,20 +278,20 @@ export default function BangTaskScreen({ nhung = false, macDinh = 'team' }: { nh
   const [mo, setMo] = useState<string | null>(null)
   const [form, setForm] = useState(false)
   const [coCapDuoi, setCoCapDuoi] = useState(false)
+  const [trangThai, setTrangThai] = useState<'mo' | 'dong'>('mo')
 
   // Nạp NỀN: không xoá danh sách đang hiện (CLAUDE.md §2 — sau mutation không blank, người dùng đứng nguyên chỗ).
   const nap = () => listTaskBang().then((r) => { setRows(r); setLoi(null) }).catch((e) => { setLoi(e?.message ?? String(e)); setRows((c) => c ?? []) })
   useEffect(() => { nap(); listCapDuoi().then((r) => setCoCapDuoi(r.length > 0)).catch(() => {}) }, [])   // eslint-disable-line react-hooks/exhaustive-deps
 
+  // XEM THEO TASK (Thùy 07/12: "bảng chứa các task đang làm — view theo task chứ không view theo người nữa").
+  // Mỗi dòng một task, người làm là một cột. Lọc/sắp chỉ theo lựa chọn UI đang mở (CLAUDE §2.0 — client được làm).
   const loc = useMemo(() => (rows ?? []).filter((t) => xem === 'team' ? true : xem === 'toi' ? t.nguoi_lam_id === meId : t.nguoi_giao_id === meId), [rows, xem, meId])
-  const nhom = useMemo(() => {
-    const m = new Map<string, { ten: string; ds: TaskBang[] }>()
-    for (const t of loc) {
-      const g = m.get(t.nguoi_lam_id) ?? { ten: t.nguoi_lam_ten, ds: [] }
-      g.ds.push(t); m.set(t.nguoi_lam_id, g)
-    }
-    return [...m.entries()].sort((a, b) => (a[0] === meId ? -1 : b[0] === meId ? 1 : a[1].ten.localeCompare(b[1].ten, 'vi')))
-  }, [loc, meId])
+  const dangMo = useMemo(() => loc.filter((t) => dangMoTask(t.trang_thai)), [loc])
+  const daDong = useMemo(() => loc.filter((t) => !dangMoTask(t.trang_thai)), [loc])
+  const ds = useMemo(() => (trangThai === 'mo'
+    ? [...dangMo].sort((a, b) => a.han.localeCompare(b.han) || a.tieu_de.localeCompare(b.tieu_de, 'vi'))
+    : [...daDong].sort((a, b) => (b.dong_at ?? b.created_at).localeCompare(a.dong_at ?? a.created_at))), [trangThai, dangMo, daDong])
   const canDanhGia = (rows ?? []).filter((t) => t.nguoi_giao_id === meId && (t.den_han || t.trang_thai === 'cho_duyet' || !!t.xin_gia_han)).length
 
   const tab = (k: typeof xem, ten: string, badge = 0) => (
@@ -306,44 +307,75 @@ export default function BangTaskScreen({ nhung = false, macDinh = 'team' }: { nh
         {(coCapDuoi || laAdmin) && <button onClick={() => setForm(!form)} className="ml-auto rounded-md bg-indigo-600 px-3 py-1 text-xs font-semibold text-white">＋ Giao task</button>}
       </div>
       <div className="min-h-0 flex-1 overflow-auto p-6">
-        <div className="mx-auto max-w-[1100px]">
+        <div className="mx-auto max-w-[1400px]">
           {form && <FormGiao onDong={() => setForm(false)} onXong={() => { setForm(false); nap() }} />}
+          <div className="mb-3 flex items-center gap-1.5">
+            {([['mo', 'Đang làm', dangMo.length], ['dong', 'Đã đóng', daDong.length]] as const).map(([k, ten, n]) => (
+              <button key={k} onClick={() => { setTrangThai(k); setMo(null) }}
+                className={`rounded-full px-3 py-1 text-[12.5px] font-semibold ${trangThai === k ? 'bg-slate-800 text-white' : 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50'}`}>
+                {ten} <span className="font-normal opacity-70">{rows ? n : ''}</span>
+              </button>
+            ))}
+          </div>
           {rows === null ? <p className="text-sm text-slate-400">Đang tải…</p>
             : loi ? <p className="text-sm text-rose-600">Chưa tải được bảng task: {loi}</p>
-            : nhom.length === 0 ? <p className="text-sm text-slate-400">{xem === 'team' ? 'Chưa có task nào.' : xem === 'toi' ? 'Bạn chưa có task nào. ✓' : 'Bạn chưa giao task nào.'}</p>
+            : ds.length === 0 ? <p className="text-sm text-slate-400">{trangThai === 'dong' ? 'Chưa có task nào đã đóng.' : xem === 'team' ? 'Không có task nào đang làm.' : xem === 'toi' ? 'Bạn không có task nào đang làm. ✓' : 'Không có task nào bạn giao đang làm.'}</p>
             : (
-              <div className="space-y-4">
-                {nhom.map(([k, g]) => (
-                  <section key={k} className="rounded-2xl bg-white p-4 shadow-sm">
-                    <h3 className="mb-1 text-[14px] font-bold text-slate-800">{g.ten}{k === meId && <span className="ml-1.5 text-[11px] font-semibold text-indigo-600">(bạn)</span>} <span className="font-normal text-slate-400">· {g.ds.length} task</span></h3>
-                    <ul>
-                      {g.ds.map((t) => {
-                        const p = pct(t); const dongRong = mo === t.id
-                        const canToiDanhGia = (t.nguoi_giao_id === meId || laAdmin) && (t.den_han || t.trang_thai === 'cho_duyet' || !!t.xin_gia_han)
-                        return (
-                          <li key={t.id} className="border-b border-slate-100 py-2 last:border-0">
-                            <button onClick={() => setMo(dongRong ? null : t.id)} className="flex w-full items-center gap-3 text-left">
-                              <span className={`shrink-0 rounded-full px-2 py-0.5 text-[11px] font-bold ${MAU[t.trang_thai]}`}>{TEN_TASK[t.trang_thai]}</span>
-                              <span className="min-w-0 flex-1">
-                                <span className="block truncate text-[13.5px] font-semibold text-slate-800">{t.tieu_de}</span>
-                                <span className="block truncate text-[12px] text-slate-400">
-                                  {xem !== 'giao' && <>Giao bởi {t.nguoi_giao_ten} · </>}
-                                  <NhanHan t={t} />
-                                  {t.so_lan_gia_han > 0 && <> · gia hạn {t.so_lan_gia_han} lần</>}
+              <div className="overflow-x-auto rounded-2xl bg-white shadow-sm">
+                <table className="w-full min-w-[860px] text-left text-[13px]">
+                  <thead>
+                    <tr className="whitespace-nowrap border-b border-slate-200 text-[11.5px] font-semibold uppercase tracking-wide text-slate-400">
+                      <th className="px-4 py-2.5">Task</th>
+                      <th className="px-3 py-2.5">Người làm</th>
+                      <th className="px-3 py-2.5">Giao bởi</th>
+                      <th className="px-3 py-2.5">Trạng thái</th>
+                      <th className="px-3 py-2.5">Hạn</th>
+                      <th className="px-3 py-2.5">Tiến độ</th>
+                      <th className="px-4 py-2.5">Cập nhật cuối</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {ds.map((t) => {
+                      const p = pct(t); const dongRong = mo === t.id
+                      const canToiDanhGia = (t.nguoi_giao_id === meId || laAdmin) && dangMoTask(t.trang_thai) && (t.den_han || t.trang_thai === 'cho_duyet' || !!t.xin_gia_han)
+                      return (
+                        <FragmentDong key={t.id}>
+                          <tr onClick={() => setMo(dongRong ? null : t.id)}
+                            className={`cursor-pointer border-b border-slate-100 align-top hover:bg-slate-50 ${dongRong ? 'bg-indigo-50/40' : ''}`}>
+                            <td className="px-4 py-2.5">
+                              <span className="block font-semibold text-slate-800">{t.tieu_de}</span>
+                              {(t.xin_gia_han || canToiDanhGia) && (
+                                <span className="mt-1 flex flex-wrap gap-1">
+                                  {t.xin_gia_han && <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800">Xin gia hạn → {ddmm(t.xin_gia_han.han_de_xuat)}</span>}
+                                  {canToiDanhGia && <span className="rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-bold text-rose-700">Cần đánh giá</span>}
                                 </span>
+                              )}
+                            </td>
+                            <td className="whitespace-nowrap px-3 py-2.5 text-slate-700">{t.nguoi_lam_ten}{t.nguoi_lam_id === meId && <span className="ml-1 text-[11px] font-semibold text-indigo-600">(bạn)</span>}</td>
+                            <td className="whitespace-nowrap px-3 py-2.5 text-slate-500">{t.nguoi_giao_ten}</td>
+                            <td className="whitespace-nowrap px-3 py-2.5"><span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${MAU[t.trang_thai]}`}>{TEN_TASK[t.trang_thai]}</span></td>
+                            <td className="px-3 py-2.5 text-[12.5px] text-slate-500">
+                              <NhanHan t={t} />
+                              {t.so_lan_gia_han > 0 && <span className="block text-[11.5px] text-slate-400">gia hạn {t.so_lan_gia_han} lần</span>}
+                            </td>
+                            <td className="px-3 py-2.5">
+                              <span className="flex items-center gap-2">
+                                <span className="relative h-2 w-20 shrink-0 overflow-hidden rounded-full bg-slate-100"><span className="absolute inset-y-0 left-0 rounded-full bg-indigo-500" style={{ width: `${p}%` }} /></span>
+                                <span className="w-9 text-right text-[12.5px] font-bold tabular-nums text-slate-600">{p}%</span>
                               </span>
-                              {t.xin_gia_han && <span className="shrink-0 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800">Xin gia hạn → {ddmm(t.xin_gia_han.han_de_xuat)}</span>}
-                              {canToiDanhGia && <span className="shrink-0 rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-bold text-rose-700">Cần đánh giá</span>}
-                              <span className="relative hidden h-2 w-28 shrink-0 overflow-hidden rounded-full bg-slate-100 sm:block"><span className="absolute inset-y-0 left-0 rounded-full bg-indigo-500" style={{ width: `${p}%` }} /></span>
-                              <span className="w-10 shrink-0 text-right text-[12.5px] font-bold tabular-nums text-slate-600">{p}%</span>
-                            </button>
-                            {dongRong && <ChiTiet t={t} meId={meId} laAdmin={laAdmin} onDoi={nap} />}
-                          </li>
-                        )
-                      })}
-                    </ul>
-                  </section>
-                ))}
+                            </td>
+                            <td className="whitespace-nowrap px-4 py-2.5 text-[12px] tabular-nums text-slate-400">{t.cap_nhat_cuoi_at ? gio(t.cap_nhat_cuoi_at) : '—'}</td>
+                          </tr>
+                          {dongRong && (
+                            <tr className="border-b border-slate-200 bg-indigo-50/20">
+                              <td colSpan={7} className="px-4 pb-3"><ChiTiet t={t} meId={meId} laAdmin={laAdmin} onDoi={nap} /></td>
+                            </tr>
+                          )}
+                        </FragmentDong>
+                      )
+                    })}
+                  </tbody>
+                </table>
               </div>
             )}
         </div>
