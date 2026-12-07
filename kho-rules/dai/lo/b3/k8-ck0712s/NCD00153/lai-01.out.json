@@ -1,0 +1,10 @@
+[
+ {"ma_cau": "T1080000002225", "dang_bai_id": "NDB01370", "chac": "vua", "ly_do": "Thực tế, ẩn cho sẵn, lập biểu thức diện tích rồi thay số; dạng ⚠ tối đa vua."},
+ {"ma_cau": "T108000000195", "dang_bai_id": "NDB00682", "chac": "cao", "ly_do": "Cho x=8, tính giá trị đa thức một biến, không tích dạng HĐT."},
+ {"ma_cau": "T108000000432", "dang_bai_id": "NDB00682", "chac": "cao", "ly_do": "Cho x=8, tính giá trị đa thức một biến, không tích dạng HĐT."},
+ {"ma_cau": "T1080000001387", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00155 — nhóm, đặt nhân tử chung từ điều kiện rồi tìm ab."},
+ {"ma_cau": "T108000000429", "dang_bai_id": "NDB01370", "chac": "vua", "ly_do": "Lập biểu thức diện tích (nhân hai đa thức) kèm tìm x; dạng ⚠ tối đa vua."},
+ {"ma_cau": "T108000000508", "dang_bai_id": "NDB01370", "chac": "vua", "ly_do": "Lập biểu thức diện tích, thay số, so sánh phương án chi phí; ⚠ tối đa vua."},
+ {"ma_cau": "T1080000002275", "dang_bai_id": "NDB00678", "chac": "cao", "ly_do": "Hỏi phép chia hai đa thức một biến, làm tắt bằng HĐT (mục C #7)."},
+ {"ma_cau": "T1080000001449", "dang_bai_id": "NDB00687", "chac": "cao", "ly_do": "Tìm x, nhân đơn thức với đa thức ra x^2=-1, không HĐT."}
+]

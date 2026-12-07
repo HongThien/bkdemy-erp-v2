@@ -1,0 +1,19 @@
+[
+{"ma_cau":"T1080000002271","dang_bai_id":"NDB00470","chac":"vua","ly_do":"Rút 2 rồi tổng hai lập phương (C#1); hoặc NDB00977"},
+{"ma_cau":"T1080000001904","dang_bai_id":"NDB00981","chac":"cao","ly_do":"Tìm x: tam thức x²-7x+6 phải tách"},
+{"ma_cau":"T1080000001858","dang_bai_id":"NDB00980","chac":"cao","ly_do":"Tìm x: nhóm 2–2 bậc ba"},
+{"ma_cau":"T1080000001741","dang_bai_id":"NDB00475","chac":"cao","ly_do":"Rút x rồi tam thức x²-x-20 còn lại phải tách"},
+{"ma_cau":"T1080000001297","dang_bai_id":"NDB00981","chac":"cao","ly_do":"Tìm x: tam thức x²+2x-3 phải tách"},
+{"ma_cau":"T1080000001616","dang_bai_id":"NDB00979","chac":"vua","ly_do":"x³+27 HĐT lộ chung (x+3); thừa số còn lại Δ=457 vô tỉ, nên xem lại đề; hoặc NDB00981"},
+{"ma_cau":"T1080000001897","dang_bai_id":"NDB00979","chac":"vua","ly_do":"Rút chung (x-2) sau HĐT; khai triển ra bậc nhất thì NDB00974 (NCD00154)"},
+{"ma_cau":"T1080000001400","dang_bai_id":"NDB00977","chac":"cao","ly_do":"Hiệu hai bình phương (5x-y)²-(2x)²"},
+{"ma_cau":"T1080000001341","dang_bai_id":"NDB00470","chac":"cao","ly_do":"Đặt nhân tử chung đơn thức 3xy"},
+{"ma_cau":"T1080000001382","dang_bai_id":"NDB00979","chac":"vua","ly_do":"Tìm x: x³-8 HĐT và đổi dấu lộ chung (x-2); hoặc khai triển rồi NDB00982"},
+{"ma_cau":"T1080000001587","dang_bai_id":"NDB00476","chac":"cao","ly_do":"Tam thức 2x²+3x-5 hệ số khác 1"},
+{"ma_cau":"T1080000002376","dang_bai_id":"NDB00980","chac":"cao","ly_do":"Tìm x: nhóm 2–2 bậc ba rồi x²-4"},
+{"ma_cau":"T1080000001132","dang_bai_id":"NDB00976","chac":"cao","ly_do":"Bốn hạng tử rời nhóm 2–2 chỉ đặt chung"},
+{"ma_cau":"T1080000001649","dang_bai_id":"NDB00476","chac":"cao","ly_do":"Tam thức 3x²+7x+2 hệ số khác 1"},
+{"ma_cau":"T1080000001455","dang_bai_id":"NDB00470","chac":"cao","ly_do":"Đặt nhân tử chung đơn thức 7xy"},
+{"ma_cau":"T1080000001135","dang_bai_id":"NDB00979","chac":"cao","ly_do":"Tìm x: rút x rồi bình phương đúng (C#1)"},
+{"ma_cau":"T1080000001807","dang_bai_id":"NDB00983","chac":"cao","ly_do":"Tìm x: ghép (x+1)(x+2), cụm x²+3x lặp, đặt t"}
+]

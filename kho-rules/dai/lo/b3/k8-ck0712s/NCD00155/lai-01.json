@@ -1,0 +1,15 @@
+[
+ {
+  "ma_cau": "T108000000624",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(x+2)^3-(2x+3)(4x-1)=(x-3)^3+26$.",
+  "dap_an": "$x = \\dfrac{4}{7}; x = 3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển hai lập phương bằng hằng đẳng thức, $x^3$ ở hai vế triệt tiêu và còn đa thức bậc hai, nên đưa về bình phương của một hiệu bằng một số rồi lấy căn bậc hai.\n**Bước 1.** Khai triển $(x+2)^3$ theo lập phương của một tổng và $(x-3)^3$ theo lập phương của một hiệu.\n**Bước 2.** Nhân $(2x+3)(4x-1)$ bằng cách nhân từng hạng tử rồi bỏ ngoặc với dấu trừ phía trước.\n**Bước 3.** Thu gọn mỗi vế, rồi chuyển tất cả về một vế: hạng tử $x^3$ hai vế đối nhau nên chỉ còn đa thức bậc hai.\n**Bước 4.** Chuyển số hạng tự do sang vế phải, nhân hai vế với số thích hợp để vế trái có dạng $A^2-2AB$, rồi cộng $B^2$ vào hai vế để được bình phương của một hiệu.\n**Bước 5.** Lấ …"
+ },
+ {
+  "ma_cau": "T1080000001663",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các giá trị của $x$ biết $(2x-1)^3-(x-2)^3-(x-1)^3=8$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển ba lập phương, các hạng tử bậc ba và hằng số còn lại triệt tiêu hoặc rút gọn được, đưa về một tích bằng $0$.\n**Bước 1.** Khai triển từng lập phương bằng hằng đẳng thức lập phương của một hiệu.\n**Bước 2.** Trừ ba kết quả (chú ý đổi dấu hai lập phương đứng sau dấu trừ) rồi thu gọn.\n**Bước 3.** Chuyển vế cho vế phải bằng $0$ và phân tích vế trái thành tích các nhân tử.\n**Bước 4.** Cho từng nhân tử bằng $0$ để tìm các giá trị của $x$.\n**Phần 2. Trình bày**\n$(2x-1)^3-(x-2)^3-(x-1)^3=8$\n$(8x^3-12x^2+6x-1)-(x^3-6x^2+12x-8)-(x^3-3x^2+3x-1)=8$\n$8x^3-12x^2+6x-1-x^3+6x^2-12x+8-x^3+3x^2-3x+1=8$\n$6x^3-3x^2-9x+8=8$\n$6x^3-3x^2-9x=0$\n$3x(2x^2-x-3)=0$\n$3x(2x^2+2 …"
+ }
+]

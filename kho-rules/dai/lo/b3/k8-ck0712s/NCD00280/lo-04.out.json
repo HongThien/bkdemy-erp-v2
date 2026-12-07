@@ -1,0 +1,272 @@
+[
+ {
+  "ma_cau": "T1080000002239",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "nhiều ý có rút gọn"
+ },
+ {
+  "ma_cau": "T1080000002206",
+  "dang_bai_id": "NDB03842",
+  "chac": "cao",
+  "ly_do": "chọn quy tắc đổi dấu tử và mẫu"
+ },
+ {
+  "ma_cau": "T1080000002393",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phân thức đối"
+ },
+ {
+  "ma_cau": "T1080000002398",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "chỉ phép chia"
+ },
+ {
+  "ma_cau": "T1080000002458",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "lệnh rút gọn một phân thức"
+ },
+ {
+  "ma_cau": "T1080000001106",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phân thức nghịch đảo"
+ },
+ {
+  "ma_cau": "T1080000001489",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "chọn đẳng thức hai phân thức bằng nhau"
+ },
+ {
+  "ma_cau": "T1080000002282",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "viết phần việc theo x"
+ },
+ {
+  "ma_cau": "T1080000001072",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "chỉ phép nhân"
+ },
+ {
+  "ma_cau": "T1080000001432",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "ngoặc trừ rồi chia"
+ },
+ {
+  "ma_cau": "T1080000001180",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "viết thời gian theo x"
+ },
+ {
+  "ma_cau": "T1080000001197",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "chỉ phép chia"
+ },
+ {
+  "ma_cau": "T1080000002469",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "viết thời gian theo x"
+ },
+ {
+  "ma_cau": "T1080000001156",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "nhiều ý có rút gọn"
+ },
+ {
+  "ma_cau": "T1080000001359",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "nhiều ý có rút gọn"
+ },
+ {
+  "ma_cau": "T1080000001179",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "nhiều ý có rút gọn"
+ },
+ {
+  "ma_cau": "T1080000001948",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "viết số cây theo x"
+ },
+ {
+  "ma_cau": "T1080000001431",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "cộng trừ ba phân thức"
+ },
+ {
+  "ma_cau": "T1080000002432",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "nhiều ý có chứng minh"
+ },
+ {
+  "ma_cau": "T1080000001187",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "cộng hai phân thức cùng mẫu"
+ },
+ {
+  "ma_cau": "T1080000001127",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "nhiều ý có rút gọn"
+ },
+ {
+  "ma_cau": "T1080000001429",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "chỉ phép chia"
+ },
+ {
+  "ma_cau": "T1080000002182",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "nhiều ý có rút gọn"
+ },
+ {
+  "ma_cau": "T1080000001363",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "viết số sản phẩm mỗi ngày theo x"
+ },
+ {
+  "ma_cau": "T1080000001181",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "chỉ hỏi ĐKXĐ"
+ },
+ {
+  "ma_cau": "T1080000001075",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "x+y+z=0 viết lại mẫu"
+ },
+ {
+  "ma_cau": "T1080000002179",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "ý a rút gọn"
+ },
+ {
+  "ma_cau": "T1080000001494",
+  "dang_bai_id": "NDB03840",
+  "chac": "cao",
+  "ly_do": "thay x=1 vào một phân thức"
+ },
+ {
+  "ma_cau": "T1080000002204",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "tìm mẫu thức chung"
+ },
+ {
+  "ma_cau": "T1080000001088",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "a+b+c=0 viết lại mẫu"
+ },
+ {
+  "ma_cau": "T1080000001567",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "abc=2 biến đổi mẫu rồi cộng"
+ },
+ {
+  "ma_cau": "T1080000003086",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "điều kiện giữa các biến, tính tổng phân thức"
+ },
+ {
+  "ma_cau": "T1080000001487",
+  "dang_bai_id": "NDB03840",
+  "chac": "cao",
+  "ly_do": "thay x,y vào một phân thức"
+ },
+ {
+  "ma_cau": "T1080000001201",
+  "dang_bai_id": "NDB03838",
+  "chac": "cao",
+  "ly_do": "hỏi tử thức (C#5)"
+ },
+ {
+  "ma_cau": "T1080000002281",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "viết thời gian theo x"
+ },
+ {
+  "ma_cau": "T1080000002154",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "lệnh rút gọn một phân thức"
+ },
+ {
+  "ma_cau": "T1080000001508",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "nhiều ý có rút gọn"
+ },
+ {
+  "ma_cau": "T1080000002394",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "cộng ba phân thức cùng mẫu"
+ },
+ {
+  "ma_cau": "T1080000001428",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "chỉ phép chia"
+ },
+ {
+  "ma_cau": "T1080000002166",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "chỉ phép nhân"
+ },
+ {
+  "ma_cau": "T1080000002433",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "viết thời gian theo x"
+ },
+ {
+  "ma_cau": "T1080000002205",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "chọn đẳng thức hai phân thức bằng nhau"
+ },
+ {
+  "ma_cau": "T1080000001060",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "nhiều ý có rút gọn"
+ },
+ {
+  "ma_cau": "T1080000002230",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "cộng trừ cùng mẫu"
+ },
+ {
+  "ma_cau": "T1080000002468",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "viết thời gian theo x"
+ }
+]

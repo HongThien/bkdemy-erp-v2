@@ -1,0 +1,69 @@
+[
+ {
+  "ma_cau": "T1080000001659",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ ở Hình 2 thể hiện tỉ lệ phần trăm các loại gia cầm trong một trang trại.\na) Đây là loại biểu đồ gì? Có bao nhiêu loại gia cầm trong trang trại này? Loại gia cầm nào trong trang trại được nuôi nhiều nhất?\nb) Lập bảng thống kê cho biểu đồ trên.\nc) Biết tổng số các con vật có trong trang trại là $2200$ con. Tính số con vật mỗi loại.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ hình quạt tròn cho tỉ lệ phần trăm của mỗi loại; số con mỗi loại bằng tổng số con nhân tỉ lệ phần trăm tương ứng.\n**Bước 1.** Ý a: nhận dạng biểu đồ có hình tròn chia thành các hình quạt để gọi tên loại biểu đồ.\n**Bước 2.** Đếm số hình quạt ứng với số loại vật nuôi và dựa vào chú giải để biết mỗi hình quạt là loại nào; hình quạt lớn nhất ứng với loại nhiều nhất.\n**Bước 3.** Ý b: ghi bảng gồm hai hàng, tên loại vật nuôi và tỉ lệ phần trăm đọc từ biểu đồ.\n**Bước 4.** Ý c: lấy $2200$ nhân với từng tỉ lệ phần trăm rồi kiểm tra tổng ba loại có bằng $2200$ không.\n**Phần 2. Trình bày**\na) Đây là biểu đồ hình quạt tròn.\nTrong trang trại có $3$ loại vật nuô …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002123",
+  "loai": "tu_luan",
+  "de": "Kết quả khảo sát tiếng Anh tại khối 8 của một trường THCS như sau:\nTrình độ: Bắt đầu; Sơ cấp; Trung cấp; Trên trung cấp.\nSố học sinh: 40; 70; 80; 10.\na) Vẽ biểu đồ cột biểu diễn bảng thống kê trên.\nb) Nếu muốn biểu diễn tỉ lệ học sinh ở từng trình độ tiếng Anh so với tổng số học sinh thì nên dùng biểu đồ nào để biểu diễn?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ cột so sánh số lượng từng nhóm, còn tỉ lệ từng phần so với tổng là việc của biểu đồ quạt tròn.\n**Bước 1.** Ý a: vẽ hai trục, đặt bốn cột với chiều cao $40$, $70$, $80$, $10$.\n**Bước 2.** Ý b: xác định cái cần thể hiện là phần của mỗi trình độ trong tổng số học sinh.\n**Bước 3.** Chọn loại biểu đồ biểu diễn các phần của một tổng và có thể tính tỉ lệ phần trăm để minh hoạ.\n**Phần 2. Trình bày**\na) Biểu đồ cột: trục ngang ghi các trình độ Bắt đầu, Sơ cấp, Trung cấp, Trên trung cấp; trục dọc ghi số học sinh; chiều cao các cột lần lượt là $40$; $70$; $80$; $10$ (xem hình).\nb) Nên dùng biểu đồ quạt tròn, vì biểu đồ quạt tròn biểu diễn tỉ lệ của từng phần  …"
+ },
+ {
+  "ma_cau": "T1080000001325",
+  "loai": "trac_nghiem",
+  "de": "Trong các phương pháp thu thập dữ liệu sau, phương pháp nào là thu thập trực tiếp?",
+  "lua_chon": [
+   "Bạn Linh thu thập tên khai sinh của các thần tượng âm nhạc trên Internet.",
+   "Bạn Nam vào ứng dụng xem và ghi lại dự báo thời tiết 10 ngày tới ở Hà Nội.",
+   "Bạn Hùng đến chợ địa phương để phỏng vấn các tiểu thương về giá cả thực phẩm.",
+   "Bạn Hoa tra cứu thông tin danh sách 10 quốc gia đông dân nhất thế giới năm 2023 trên trang web: https://www.wikipedia.org/"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu thập trực tiếp là người thu thập tự mình hỏi, quan sát hay đo đạc để có số liệu; thu thập gián tiếp là lấy từ nguồn đã có sẵn.\n**Bước 1.** Nhắc lại hai cách thu thập dữ liệu: trực tiếp (tự khảo sát, phỏng vấn, quan sát, đo đạc) và gián tiếp (lấy từ sách báo, Internet, ứng dụng, trang web).\n**Bước 2.** Với mỗi phương án, hỏi xem số liệu do chính bạn đó tạo ra hay lấy từ nơi khác đã đăng sẵn.\n**Bước 3.** Loại các phương án lấy số liệu có sẵn và giữ lại phương án bạn đó tự đi hỏi.\n**Phần 2. Trình bày**\nCác phương án A, B, D đều lấy số liệu có sẵn từ Internet, ứng dụng, trang web nên là thu thập gián tiếp.\nPhương án C: bạn Hùng đến chợ phỏng vấn trực tiếp  …"
+ },
+ {
+  "ma_cau": "T1080000001477",
+  "loai": "tu_luan",
+  "de": "Biểu đồ sau biểu diễn số lượng các bạn lớp 8A tham gia các câu lạc bộ (Tiếng Anh: 5 biểu tượng @; Tiếng Pháp: 3 biểu tượng @; Tiếng Nga: 1 biểu tượng @; mỗi @ ứng với 5 học sinh tham gia câu lạc bộ ngoại ngữ).\na) Cho biết đây là biểu đồ gì? Mỗi biểu tượng ứng với bao nhiêu học sinh?\nb) Lập bảng thống kê số lượng các bạn lớp 8A tham gia các câu lạc bộ.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ dùng biểu tượng @ là biểu đồ tranh; số học sinh của mỗi câu lạc bộ bằng số biểu tượng nhân với số học sinh ứng với một biểu tượng.\n**Bước 1.** Ý a: nhận ra hình thức biểu diễn bằng biểu tượng để gọi tên loại biểu đồ, và đọc chú thích để biết một biểu tượng ứng với bao nhiêu học sinh.\n**Bước 2.** Ý b: đếm số biểu tượng @ ở từng hàng của biểu đồ.\n**Bước 3.** Ý b: nhân số biểu tượng với số học sinh ứng với một biểu tượng để ra số học sinh từng câu lạc bộ, rồi ghi vào bảng thống kê.\n**Phần 2. Trình bày**\na) Đây là biểu đồ tranh.\nMỗi biểu tượng @ ứng với $5$ học sinh.\nb) Số học sinh câu lạc bộ Tiếng Anh là $5 \\cdot 5=25$.\nSố học sinh câu lạc bộ Tiếng Ph …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001811",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ xuất khẩu các loại gạo của nước ta trong năm 2022.\na) Lập bảng thống kê cho biểu đồ trên.\nb) Loại gạo nào nước ta xuất khẩu nhiều nhất và ít nhất? Chiếm bao nhiêu phần trăm?\nc) Biết rằng tổng lượng gạo xuất khẩu là 6,15 triệu tấn gạo. Hãy tính số lượng gạo thơm nước ta xuất khẩu trong năm 2022.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc từng hình quạt theo chú giải để biết loại gạo và phần trăm; số lượng một loại bằng tổng lượng nhân với phần trăm của loại đó.\n**Bước 1.** Ý a: đối chiếu từng hình quạt với chú giải để ghi mỗi loại gạo kèm phần trăm tương ứng; tổng phải bằng $100\\%$.\n**Bước 2.** Ý b: so sánh các phần trăm trong bảng để tìm loại lớn nhất và nhỏ nhất.\n**Bước 3.** Ý c: đổi phần trăm của gạo thơm sang số thập phân rồi nhân với tổng lượng gạo xuất khẩu.\n**Phần 2. Trình bày**\na) Bảng thống kê tỉ lệ các loại gạo xuất khẩu năm 2022:\nGạo trắng: $45{,}2\\%$\nGạo thơm: $26{,}8\\%$\nGạo nếp: $9\\%$\nGạo khác: $19\\%$\nKiểm tra: $45{,}2\\%+26{,}8\\%+9\\%+19\\%=100\\%$.\nb) Nước ta xuất khẩu nhiều …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001162",
+  "loai": "trac_nghiem",
+  "de": "Để biểu diễn sự thay đổi của một đại lượng theo thời gian ta nên dùng biểu đồ nào?",
+  "lua_chon": [
+   "Biểu đồ tranh",
+   "Biểu đồ cột kép",
+   "Biểu đồ đoạn thẳng",
+   "Biểu đồ hình quạt tròn"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi loại biểu đồ có một công dụng riêng; đề hỏi loại biểu đồ cho thấy **xu hướng thay đổi theo thời gian**.\n**Bước 1.** Nhắc lại công dụng của bốn loại biểu đồ: tranh, cột (cột kép), đoạn thẳng, hình quạt tròn.\n**Bước 2.** Xác định loại nào thường dùng để theo dõi một đại lượng qua các mốc thời gian liên tiếp.\n**Bước 3.** Loại các loại còn lại vì chúng dùng để so sánh số liệu giữa các đối tượng hoặc biểu diễn tỉ lệ phần trăm.\n**Phần 2. Trình bày**\nBiểu đồ tranh và biểu đồ cột (cột kép) dùng để so sánh số liệu giữa các đối tượng.\nBiểu đồ hình quạt tròn dùng để biểu diễn tỉ lệ phần trăm của các phần trong một tổng thể.\nBiểu đồ đoạn thẳng dùng để biểu diễn sự …"
+ },
+ {
+  "ma_cau": "T1080000002046",
+  "loai": "tu_luan",
+  "de": "Lượng mưa trung bình của $4$ tháng ở hai tỉnh $A$ và $B$ (đơn vị: mm) được người lập thể hiện qua biểu đồ cột kép ở hình bên dưới. Biết tổng lượng mưa trung bình của hai tỉnh với mỗi tháng không quá $100$ mm.\nTheo em với số liệu được cho trong biểu đồ cột kép số liệu không hợp lí ở tháng mấy? Giải thích?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** với mỗi tháng, cộng lượng mưa của hai tỉnh rồi so với giới hạn $100$ mm.\n**Bước 1.** Đọc lượng mưa của tỉnh $A$ và tỉnh $B$ ở từng tháng trên biểu đồ cột kép.\n**Bước 2.** Tính tổng lượng mưa hai tỉnh của từng tháng.\n**Bước 3.** Tháng nào có tổng vượt quá $100$ mm thì số liệu không hợp lí.\n**Phần 2. Trình bày**\nTháng $5$: $30+10=40$ (mm) $\\le 100$ mm.\nTháng $6$: $32+15=47$ (mm) $\\le 100$ mm.\nTháng $7$: $50+50=100$ (mm) $\\le 100$ mm.\nTháng $8$: $70+80=150$ (mm) $>100$ mm.\nVậy số liệu không hợp lí ở tháng $8$ vì tổng lượng mưa của hai tỉnh vượt quá $100$ mm.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001813",
+  "loai": "tu_luan",
+  "de": "Biểu đồ ở bên thể hiện số lượng học sinh khối lớp 8 tham gia hai câu lạc bộ Toán và Văn của trường.\na) Lập bảng thống kê cho biểu đồ trên.\nb) Cho biết về sự khác nhau về việc tham gia đăng kí hai câu lạc bộ Toán và Văn của hai lớp 8A và 8B.\nc) Nếu lớp 8A có số lượng tham gia câu lạc bộ môn Toán chiếm 20% tổng số học sinh cả lớp. Hãy tính xem lớp 8A có bao nhiêu học sinh.\nd) Hãy so sánh tỉ số học sinh tham gia CLB Toán và CLB Văn của hai lớp 8A và 8B.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc số liệu in trên đầu mỗi cột (cột trắng là CLB Toán, cột đậm là CLB Văn); ý c dùng \"một phần trăm của cả lớp bằng số học sinh Toán\", ý d lập tỉ số Toán : Văn của từng lớp rồi so sánh.\n**Bước 1.** Ý a: đọc số học sinh CLB Toán và CLB Văn của từng lớp ghi vào bảng.\n**Bước 2.** Ý b: so sánh trong mỗi lớp hai cột Toán và Văn để thấy lớp nào đăng kí Toán nhiều hơn, lớp nào đăng kí Văn nhiều hơn.\n**Bước 3.** Ý c: số học sinh CLB Toán lớp 8A bằng $20\\%$ sĩ số, nên sĩ số bằng số đó chia cho $20\\%$.\n**Bước 4.** Ý d: tính tỉ số số học sinh CLB Toán so với CLB Văn của lớp 8A và của lớp 8B rồi so sánh hai tỉ số.\n**Phần 2. Trình bày**\na) Bảng thống kê số học sinh:\nL …",
+  "co_hinh": true
+ }
+]

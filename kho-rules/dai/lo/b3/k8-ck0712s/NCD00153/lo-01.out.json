@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T1080000002312",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "3 tích đơn×đa thức, thu gọn một biến"
+ },
+ {
+  "ma_cau": "T108000000104",
+  "dang_bai_id": "NDB00671",
+  "chac": "cao",
+  "ly_do": "chỉ cộng trừ đơn thức đồng dạng, không ngoặc"
+ },
+ {
+  "ma_cau": "T108000000278",
+  "dang_bai_id": "NDB00671",
+  "chac": "cao",
+  "ly_do": "cộng trừ đơn thức đồng dạng"
+ },
+ {
+  "ma_cau": "T1080000002315",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "hai tích đa×đa trừ nhau rồi thu gọn"
+ },
+ {
+  "ma_cau": "T1080000001375",
+  "dang_bai_id": "NDB00676",
+  "chac": "cao",
+  "ly_do": "phương án đúng D là chia đơn thức cho đơn thức"
+ },
+ {
+  "ma_cau": "T108000000761",
+  "dang_bai_id": "NDB01419",
+  "chac": "vua",
+  "ly_do": "tìm hệ số để có dư cho trước; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T108000000740",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "CM không phụ thuộc biến, một biến"
+ },
+ {
+  "ma_cau": "T1080000001668",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "nhân đa thức rồi trừ bình phương đơn thức, một biến"
+ },
+ {
+  "ma_cau": "T1080000002072",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "nhân đơn×đa thức rồi gộp, nhiều biến"
+ },
+ {
+  "ma_cau": "T108000000594",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "rút gọn một biến rồi CM chia hết cho 6"
+ },
+ {
+  "ma_cau": "T1080000002273",
+  "dang_bai_id": "NDB00676",
+  "chac": "cao",
+  "ly_do": "đơn thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001667",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đồng nhất hệ số đa thức"
+ },
+ {
+  "ma_cau": "T108000000742",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "CM không phụ thuộc biến, một biến"
+ },
+ {
+  "ma_cau": "T1080000001930",
+  "dang_bai_id": "NDB00671",
+  "chac": "cao",
+  "ly_do": "chỉ cộng trừ đơn thức đồng dạng"
+ },
+ {
+  "ma_cau": "T108000000561",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức (khối y-x coi như biến)"
+ },
+ {
+  "ma_cau": "T1080000001758",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "tích hai ngoặc cùng chứa x, x² triệt tiêu, ra bậc nhất"
+ },
+ {
+  "ma_cau": "T108000000324",
+  "dang_bai_id": "NDB00676",
+  "chac": "cao",
+  "ly_do": "tìm B biết A·B=C phải chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002302",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa thức × đa thức"
+ },
+ {
+  "ma_cau": "T1080000002291",
+  "dang_bai_id": "NDB00678",
+  "chac": "cao",
+  "ly_do": "chia đa thức một biến, làm tắt bằng HĐT vẫn ở đây"
+ },
+ {
+  "ma_cau": "T1080000001336",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002259",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa"
+ },
+ {
+  "ma_cau": "T1080000002403",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "hai tích đơn×đa cộng, một biến"
+ },
+ {
+  "ma_cau": "T108000000435",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia hết cho đơn thức nào"
+ },
+ {
+  "ma_cau": "T1080000001447",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa sau thu gọn ngoặc"
+ },
+ {
+  "ma_cau": "T108000000276",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "CM không phụ thuộc biến, một biến"
+ },
+ {
+  "ma_cau": "T1080000001680",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "hai tích đa×đa trừ nhau, một biến"
+ },
+ {
+  "ma_cau": "T1080000001239",
+  "dang_bai_id": "NDB00683",
+  "chac": "cao",
+  "ly_do": "thay số hai biến, biểu thức đã là đa thức"
+ },
+ {
+  "ma_cau": "T108000000443",
+  "dang_bai_id": "NDB00672",
+  "chac": "cao",
+  "ly_do": "tìm M biết M+P=Q"
+ },
+ {
+  "ma_cau": "T1080000002258",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đơn thức × đa thức"
+ },
+ {
+  "ma_cau": "T1080000002400",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đơn thức × đa thức"
+ },
+ {
+  "ma_cau": "T1080000001186",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập biểu thức thực tế ẩn cho sẵn; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000002248",
+  "dang_bai_id": "NDB00666",
+  "chac": "cao",
+  "ly_do": "hỏi hệ số và bậc ⇒ 00666"
+ },
+ {
+  "ma_cau": "T108000000214",
+  "dang_bai_id": "NDB00683",
+  "chac": "cao",
+  "ly_do": "biểu thức đọc thẳng a, ý b thay số"
+ },
+ {
+  "ma_cau": "T1080000001678",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "ba tích đơn×đa, một biến"
+ },
+ {
+  "ma_cau": "T1080000001461",
+  "dang_bai_id": "NDB00678",
+  "chac": "cao",
+  "ly_do": "chia đa thức một biến cho đa thức"
+ },
+ {
+  "ma_cau": "T108000000341",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia hết cho đơn thức nào"
+ },
+ {
+  "ma_cau": "T108000000540",
+  "dang_bai_id": "NDB00670",
+  "chac": "cao",
+  "ly_do": "tìm m để đa thức có bậc cho trước"
+ },
+ {
+  "ma_cau": "T1080000001334",
+  "dang_bai_id": "NDB00664",
+  "chac": "cao",
+  "ly_do": "phương án đúng 3xy là đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001221",
+  "dang_bai_id": "NDB00664",
+  "chac": "vua",
+  "ly_do": "nhận biết đơn thức thu gọn, gần 00664; chưa có dạng riêng"
+ },
+ {
+  "ma_cau": "T1080000002084",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đơn thức × đa thức"
+ },
+ {
+  "ma_cau": "T1080000002380",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "phụ thuộc hình, kích thước không có trong chữ; viết biểu thức diện tích rồi thay số"
+ },
+ {
+  "ma_cau": "T108000000307",
+  "dang_bai_id": "NDB00687",
+  "chac": "cao",
+  "ly_do": "khai triển ra 3x²-4x=0"
+ },
+ {
+  "ma_cau": "T1080000001317",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "một tích hai ngoặc, x² triệt tiêu, ra bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000001090",
+  "dang_bai_id": "NDB00673",
+  "chac": "cao",
+  "ly_do": "tích hai đơn thức rồi thu gọn"
+ },
+ {
+  "ma_cau": "T1080000001675",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T108000000380",
+  "dang_bai_id": "NDB00672",
+  "chac": "cao",
+  "ly_do": "hiệu hai đa thức có ngoặc"
+ },
+ {
+  "ma_cau": "T1080000001618",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "tích hai ngoặc, x² triệt tiêu, bậc nhất"
+ },
+ {
+  "ma_cau": "T108000000801",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "tìm N biết P=đơn thức·N"
+ },
+ {
+  "ma_cau": "T108000000799",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "CM không phụ thuộc x, một biến"
+ },
+ {
+  "ma_cau": "T108000000806",
+  "dang_bai_id": "NDB00679",
+  "chac": "cao",
+  "ly_do": "số mũ chứa ẩn n trong phép chia hết"
+ },
+ {
+  "ma_cau": "T1080000001953",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00154 (tích (a+b)(a²-ab+b²) dạng HĐT)"
+ },
+ {
+  "ma_cau": "T1080000001096",
+  "dang_bai_id": "NDB00676",
+  "chac": "cao",
+  "ly_do": "đơn thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002069",
+  "dang_bai_id": "NDB00666",
+  "chac": "cao",
+  "ly_do": "hỏi bậc của đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002085",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa"
+ },
+ {
+  "ma_cau": "T108000000741",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "CM không phụ thuộc biến, một biến"
+ },
+ {
+  "ma_cau": "T1080000001171",
+  "dang_bai_id": "NDB00664",
+  "chac": "cao",
+  "ly_do": "phương án đúng 3xz là đơn thức"
+ },
+ {
+  "ma_cau": "T108000000032",
+  "dang_bai_id": "NDB00673",
+  "chac": "vua",
+  "ly_do": "nhiều ý: bậc/hệ số, giá trị, tích; ý cuối là tích; còn NDB00683"
+ },
+ {
+  "ma_cau": "T1080000001172",
+  "dang_bai_id": "NDB00673",
+  "chac": "cao",
+  "ly_do": "tích hai đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001274",
+  "dang_bai_id": "NDB01419",
+  "chac": "vua",
+  "ly_do": "tìm hằng số để dư cho trước; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T108040101009",
+  "dang_bai_id": "NDB00665",
+  "chac": "cao",
+  "ly_do": "hỏi phần biến của đơn thức"
+ },
+ {
+  "ma_cau": "T108000000085",
+  "dang_bai_id": "NDB00670",
+  "chac": "cao",
+  "ly_do": "bậc của tổng hai đa thức cùng bậc"
+ },
+ {
+  "ma_cau": "T1080000002354",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002401",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa"
+ },
+ {
+  "ma_cau": "T108000000714",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "trộn chia đơn thức và cộng, nhiều biến"
+ },
+ {
+  "ma_cau": "T1080000001955",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa"
+ },
+ {
+  "ma_cau": "T108000000048",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "rút gọn một biến rồi CM chia hết cho 5"
+ },
+ {
+  "ma_cau": "T1080000001940",
+  "dang_bai_id": "NDB00673",
+  "chac": "cao",
+  "ly_do": "tích hai đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001260",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập biểu thức chu vi, ẩn cho sẵn; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000001562",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập biểu thức diện tích rồi tìm x; ⚠ tối đa vua; ý b có thể NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001328",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập biểu thức diện tích từ hình; ý a có thể là HĐT NCD00154; phụ thuộc hình"
+ }
+]

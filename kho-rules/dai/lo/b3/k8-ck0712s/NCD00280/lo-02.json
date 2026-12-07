@@ -1,0 +1,566 @@
+[
+ {
+  "ma_cau": "T1080000001202",
+  "loai": "trac_nghiem",
+  "de": "Phân thức nghịch đảo của phân thức $\\dfrac{x-3}{x+2}$ là phân thức:",
+  "lua_chon": [
+   "$x+2$",
+   "$x-3$",
+   "$\\dfrac{x+2}{x-3}$",
+   "$-\\dfrac{x-3}{x+2}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai phân thức nghịch đảo của nhau khi tích của chúng bằng 1; muốn có nghịch đảo thì **đổi chỗ tử và mẫu**.\n**Bước 1.** Nhớ lại định nghĩa: phân thức $\\dfrac{A}{B}$ (với $A\\ne 0$) có nghịch đảo là phân thức $\\dfrac{B}{A}$.\n**Bước 2.** Viết phân thức nghịch đảo bằng cách hoán đổi tử thức và mẫu thức, không đổi dấu.\n**Bước 3.** Nhân thử phân thức đã cho với phân thức vừa viết để kiểm tra tích có bằng 1 không.\n**Chú ý:** phân thức đối (đổi dấu) và phân thức nghịch đảo (đảo tử mẫu) là hai khái niệm khác nhau.\n**Phần 2. Trình bày**\nPhân thức nghịch đảo của $\\dfrac{x-3}{x+2}$ là $\\dfrac{x+2}{x-3}$.\nThử lại: $\\dfrac{x-3}{x+2}\\cdot\\dfrac{x+2}{x-3}=1$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001491",
+  "loai": "trac_nghiem",
+  "de": "Với điều kiện nào của $x$ thì phân thức $\\dfrac{x+2}{3-x}$ xác định?",
+  "lua_chon": [
+   "$x\\ne 2$",
+   "$x\\ne 3$",
+   "$x\\ne -2$",
+   "$x\\ne -3$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức xác định khi mẫu thức khác $0$, không liên quan đến tử thức.\n**Bước 1.** Xác định mẫu thức của phân thức.\n**Bước 2.** Cho mẫu bằng $0$ để tìm giá trị của $x$ bị loại.\n**Bước 3.** Viết điều kiện ngược lại rồi so với các phương án.\n**Phần 2. Trình bày**\nPhân thức xác định khi $3-x\\ne 0$, tức là $x\\ne 3$.\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000001499",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x+2}{x(x+3)}+\\dfrac{2}{x}-\\dfrac{3}{x+3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** quy đồng ba phân thức về mẫu chung $x(x+3)$ rồi cộng trừ các tử.\n**Bước 1.** Tìm mẫu thức chung của ba phân thức là tích các nhân tử khác nhau.\n**Bước 2.** Nhân tử và mẫu của mỗi phân thức với nhân tử còn thiếu để đưa về mẫu chung.\n**Bước 3.** Cộng trừ các tử, thu gọn, rồi kiểm tra có rút gọn được không.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\ne 0$, $x\\ne -3$.\n$\\dfrac{x+2}{x(x+3)}+\\dfrac{2}{x}-\\dfrac{3}{x+3}=\\dfrac{x+2}{x(x+3)}+\\dfrac{2(x+3)}{x(x+3)}-\\dfrac{3x}{x(x+3)}$\n$=\\dfrac{x+2+2x+6-3x}{x(x+3)}$\n$=\\dfrac{8}{x(x+3)}$"
+ },
+ {
+  "ma_cau": "T1080000002227",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x+1}{x-5}+\\dfrac{x-18}{x-5}+\\dfrac{x+2}{x-5}$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các phân thức có cùng mẫu thức nên cộng các tử thức, giữ nguyên mẫu thức, rồi rút gọn.\n**Bước 1.** Nhận ra ba phân thức cùng mẫu $x-5$ (điều kiện $x\\neq 5$).\n**Bước 2.** Cộng ba tử thức lại với nhau và gộp hạng tử đồng dạng.\n**Bước 3.** Đặt nhân tử chung ở tử rồi rút gọn với mẫu.\n**Phần 2. Trình bày**\nVới $x\\neq 5$:\n$\\dfrac{x+1}{x-5}+\\dfrac{x-18}{x-5}+\\dfrac{x+2}{x-5}$\n$=\\dfrac{x+1+x-18+x+2}{x-5}$\n$=\\dfrac{3x-15}{x-5}$\n$=\\dfrac{3(x-5)}{x-5}=3$."
+ },
+ {
+  "ma_cau": "T1080000002293",
+  "loai": "trac_nghiem",
+  "de": "Giá trị nào của $x$ thì phân thức $\\dfrac{3x-1}{5x+2}$ tồn tại?",
+  "lua_chon": [
+   "$x \\neq -\\dfrac{2}{5}$",
+   "$x \\neq \\dfrac{2}{5}$",
+   "$x \\neq -\\dfrac{5}{2}$",
+   "$x \\neq \\dfrac{5}{2}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức tồn tại (xác định) khi mẫu thức khác $0$.\n**Bước 1.** Viết điều kiện mẫu thức $5x+2$ khác $0$.\n**Bước 2.** Chuyển vế và chia hai vế cho hệ số của $x$ để tìm giá trị bị loại.\n**Bước 3.** Đối chiếu dấu và vị trí tử, mẫu của phân số với các phương án.\n**Phần 2. Trình bày**\nPhân thức tồn tại khi $5x+2 \\neq 0$.\n$5x \\neq -2$\n$x \\neq -\\dfrac{2}{5}$\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001177",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x}{x^2-xy} \\cdot \\dfrac{x-y}{4}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích mẫu $x^2-xy$ thành nhân tử trước, rồi nhân hai phân thức và rút gọn các thừa số giống nhau ở tử và mẫu.\n**Bước 1.** Nêu điều kiện xác định: mẫu $x^2-xy$ khác 0, tức hai nhân tử của nó phải khác 0.\n**Bước 2.** Đặt nhân tử chung ở mẫu $x^2-xy$ để thấy nó có thừa số $x-y$ giống tử của phân thức thứ hai.\n**Bước 3.** Nhân tử với tử, mẫu với mẫu, rồi rút gọn các thừa số chung.\n**Phần 2. Trình bày**\nĐiều kiện: $x \\ne 0$ và $x \\ne y$.\n$\\dfrac{x}{x^2-xy} \\cdot \\dfrac{x-y}{4}$\n$=\\dfrac{x}{x(x-y)} \\cdot \\dfrac{x-y}{4}$\n$=\\dfrac{x(x-y)}{4x(x-y)}$\n$=\\dfrac{1}{4}$"
+ },
+ {
+  "ma_cau": "T1080000002428",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x+3}{x+1}+\\dfrac{2x-1}{x-1}+\\dfrac{x+5}{x^2-1}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mẫu thứ ba $x^2-1=(x-1)(x+1)$ chính là mẫu thức chung của cả ba phân thức.\n**Bước 1.** Phân tích $x^2-1$ thành $(x-1)(x+1)$ để thấy nó chia hết cho hai mẫu còn lại.\n**Bước 2.** Quy đồng hai phân thức đầu về mẫu thức chung $(x-1)(x+1)$.\n**Bước 3.** Cộng ba tử thức, khai triển các tích rồi thu gọn.\n**Bước 4.** Phân tích tử thức thành nhân tử và rút gọn nhân tử chung với mẫu.\n**Phần 2. Trình bày**\n$\\dfrac{x+3}{x+1}+\\dfrac{2x-1}{x-1}+\\dfrac{x+5}{x^2-1}$\n$=\\dfrac{(x+3)(x-1)+(2x-1)(x+1)+x+5}{(x-1)(x+1)}$\n$=\\dfrac{x^2+2x-3+2x^2+x-1+x+5}{(x-1)(x+1)}$\n$=\\dfrac{3x^2+4x+1}{(x-1)(x+1)}$\n$=\\dfrac{(3x+1)(x+1)}{(x-1)(x+1)}$\n$=\\dfrac{3x+1}{x-1}$"
+ },
+ {
+  "ma_cau": "T1080000001207",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x}{x-2}-\\dfrac{4}{x^2-2x}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai mẫu thức khác nhau; **phân tích mẫu thứ hai thành nhân tử** để thấy nó chứa mẫu thứ nhất, từ đó tìm mẫu thức chung.\n**Bước 1.** Phân tích mẫu $x^2-2x$ bằng cách đặt nhân tử chung, nêu điều kiện để các mẫu khác 0.\n**Bước 2.** Quy đồng phân thức thứ nhất về mẫu thức chung vừa tìm được.\n**Bước 3.** Trừ hai tử thức, giữ nguyên mẫu; phân tích tử thức bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 4.** Rút gọn nhân tử chung của tử và mẫu để được phân thức tối giản.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\ne 0$ và $x\\ne 2$.\n$\\dfrac{x}{x-2}-\\dfrac{4}{x^2-2x}=\\dfrac{x}{x-2}-\\dfrac{4}{x(x-2)}$\n$=\\dfrac{x\\cdot x}{x(x-2)}-\\dfrac{4}{x(x-2)}$\n$=\\dfrac{x^2-4}{x(x-2)}$\n …"
+ },
+ {
+  "ma_cau": "T1080000001211",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x}{x-2}-\\dfrac{2}{x+2}+\\dfrac{4x}{x^2-4}$.\na) Viết điều kiện xác định của biểu thức $A$.\nb) Rút gọn $A$.\nc) Tính giá trị của biểu thức $A$ khi $x=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích $x^2-4$ thành $(x-2)(x+2)$ để thấy nó là mẫu thức chung; điều kiện xác định là mọi mẫu thức khác 0, và ý c dùng biểu thức đã rút gọn ở ý b.\n**Bước 1.** Ý a: cho từng mẫu thức khác 0, nhớ rằng $x^2-4$ là tích hai nhân tử nên cả hai nhân tử đều phải khác 0.\n**Bước 2.** Ý b: quy đồng ba phân thức về mẫu thức chung $(x-2)(x+2)$ rồi cộng trừ các tử thức.\n**Bước 3.** Ý b: thu gọn tử thức, nhận ra một hằng đẳng thức bình phương rồi rút gọn nhân tử chung với mẫu.\n**Bước 4.** Ý c: kiểm tra giá trị $x=3$ có thoả điều kiện xác định không, rồi thay vào biểu thức đã rút gọn.\n**Phần 2. Trình bày**\na) Biểu thức $A$ xác định khi $x-2\\ne 0$, $x+2\\ne 0$ và $x^2-4\\ …"
+ },
+ {
+  "ma_cau": "T1080000001495",
+  "loai": "trac_nghiem",
+  "de": "Phân thức nào dưới đây bằng với phân thức $\\dfrac{x+y}{3x}$ (với điều kiện các phân thức đều có nghĩa)?",
+  "lua_chon": [
+   "$\\dfrac{x^2+y}{3x^2}$",
+   "$\\dfrac{x-y}{3x(x-y)}$",
+   "$\\dfrac{x^2-y^2}{3x(x-y)}$",
+   "$\\dfrac{x+y^2}{3xy}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa phân thức ở mỗi phương án về dạng rút gọn rồi so với $\\dfrac{x+y}{3x}$.\n**Bước 1.** Phân tích tử và mẫu của từng phương án thành nhân tử để tìm nhân tử chung.\n**Bước 2.** Rút gọn nhân tử chung (khác $0$) ở tử và mẫu.\n**Bước 3.** So kết quả với phân thức đã cho, loại phương án chỉ \"giống\" ở bề ngoài.\n**Phần 2. Trình bày**\nA: $\\dfrac{x^2+y}{3x^2}$ không rút gọn được về $\\dfrac{x+y}{3x}$.\nB: $\\dfrac{x-y}{3x(x-y)}=\\dfrac{1}{3x}\\ne\\dfrac{x+y}{3x}$.\nC: $\\dfrac{x^2-y^2}{3x(x-y)}=\\dfrac{(x-y)(x+y)}{3x(x-y)}=\\dfrac{x+y}{3x}$.\nD: $\\dfrac{x+y^2}{3xy}$ không rút gọn được về $\\dfrac{x+y}{3x}$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002300",
+  "loai": "tu_luan",
+  "de": "a) Cho $Q=\\dfrac{x}{x-2}$ với $x \\neq 2$. Hãy tính giá trị của $Q$ khi $x=-4$.\nb) Thực hiện phép tính $P=\\dfrac{x}{2x+4}+\\dfrac{3x+2}{x^2-4}$ với $x \\neq 2$; $x \\neq -2$.\nc) Tính giá trị của $x$ để $3Q=P$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn $P$ trước bằng cách phân tích mẫu thành nhân tử và quy đồng; khi $P$ và $Q$ đều có mẫu chứa $x-2$ thì ý c quy về một hệ thức đơn giản.\n**Bước 1.** Ý a: kiểm tra $x=-4$ thoả điều kiện rồi thay vào $Q$.\n**Bước 2.** Ý b: phân tích $2x+4=2(x+2)$ và $x^2-4=(x-2)(x+2)$, tìm mẫu chung và quy đồng.\n**Bước 3.** Ý b (tiếp): cộng tử rồi nhận ra tử là một bình phương để rút gọn.\n**Bước 4.** Ý c: lập $3Q=P$ với $x \\neq \\pm 2$, nhân hai vế với mẫu chung (khác $0$) để khử mẫu rồi giải.\n**Phần 2. Trình bày**\na) Giá trị $x=-4$ thoả mãn điều kiện $x \\neq 2$.\n$Q=\\dfrac{-4}{-4-2}=\\dfrac{-4}{-6}=\\dfrac{2}{3}$\nb) Với $x \\neq \\pm 2$:\n$P=\\dfrac{x}{2(x+2)}+\\dfrac{3x+2}{(x- …"
+ },
+ {
+  "ma_cau": "T1080000002175",
+  "loai": "tu_luan",
+  "de": "Cho phân thức: $P=\\dfrac{3x^2+3x}{(x+1)(2x-6)}$.\na. Tìm điều kiện của $x$ để $P$ xác định.\nb. Tìm giá trị của $x$ để $P=1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tìm điều kiện từ mẫu, rút gọn $P$ rồi cho $P=1$ và đối chiếu lại với điều kiện xác định.\n**Bước 1.** Ý a: cho từng thừa số của mẫu khác $0$ để tìm các giá trị bị loại của $x$.\n**Bước 2.** Ý b: đặt nhân tử chung ở tử, rút gọn thừa số chung với mẫu để được phân thức gọn hơn.\n**Bước 3.** Cho phân thức gọn bằng $1$, nhân chéo theo tỉ lệ thức rồi giải tìm $x$ bằng quy tắc chuyển vế.\n**Bước 4.** Kiểm tra giá trị tìm được có thoả điều kiện xác định hay không rồi kết luận.\n**Chú ý:** giá trị của $x$ tìm được bị loại nếu vi phạm điều kiện đã nêu ở ý a.\n**Phần 2. Trình bày**\na) $P$ xác định khi $(x+1)(2x-6)\\ne 0$, tức là $x+1\\ne 0$ và $2x-6\\ne 0$.\nDo đó $x\\ne -1$ và …"
+ },
+ {
+  "ma_cau": "T1080000002162",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{1}{xy-x^2}-\\dfrac{1}{y^2-xy}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt nhân tử chung ở hai mẫu sẽ thấy cùng chứa thừa số $y-x$.\n**Bước 1.** Phân tích thành nhân tử, bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức: $xy-x^2=x(y-x)$ và $y^2-xy=y(y-x)$.\n**Bước 2.** Chọn mẫu thức chung là $xy(y-x)$ và nhân tử phụ cho từng phân thức.\n**Bước 3.** Quy đồng, trừ hai tử rồi rút gọn nhân tử chung $y-x$.\n**Chú ý:** điều kiện xác định là $x\\ne 0$, $y\\ne 0$, $x\\ne y$.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\ne 0$, $y\\ne 0$, $x\\ne y$.\n$\\dfrac{1}{xy-x^2}-\\dfrac{1}{y^2-xy}=\\dfrac{1}{x(y-x)}-\\dfrac{1}{y(y-x)}$\n$=\\dfrac{y-x}{xy(y-x)}$\n$=\\dfrac{1}{xy}$."
+ },
+ {
+  "ma_cau": "T1080000002185",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $B=\\left[\\dfrac{x+1}{2x-2}+\\dfrac{3}{x^2-1}-\\dfrac{x+3}{2x+2}\\right] \\cdot \\dfrac{4x^2-4}{5}$.\na) Tìm điều kiện của $x$ để biểu thức $B$ được xác định?\nb) CMR: Khi giá trị của biểu thức được xác định thì nó không phụ thuộc vào giá trị của biến $x$?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn trong ngoặc bằng mẫu thức chung $2(x-1)(x+1)$, nhân với phân thức cuối và rút gọn đến khi mất hết biến.\n**Bước 1.** Ý a: phân tích các mẫu $2x-2$, $x^2-1$, $2x+2$ thành nhân tử và tìm giá trị làm mẫu bằng $0$.\n**Bước 2.** Ý b: quy đồng ba phân thức trong ngoặc về mẫu thức chung rồi cộng trừ các tử.\n**Bước 3.** Nhân kết quả với $\\dfrac{4x^2-4}{5}$, phân tích $4x^2-4$ thành nhân tử và rút gọn tới khi được một số.\n**Chú ý:** kết luận không phụ thuộc vào biến khi kết quả cuối cùng là một hằng số.\n**Phần 2. Trình bày**\na) $B$ xác định khi $2x-2\\ne 0$, $x^2-1\\ne 0$ và $2x+2\\ne 0$.\nDo đó $x\\ne 1$ và $x\\ne -1$.\nb) Với $x\\ne 1$, $x\\ne -1$:\n$\\dfrac{x+1}{2x-2 …"
+ },
+ {
+  "ma_cau": "T1080000002167",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x+y}{y-x}:\\dfrac{x^2+xy}{3x^2-3y^2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi phép chia thành nhân với nghịch đảo, phân tích nhân tử rồi đổi dấu $x-y$ và $y-x$.\n**Bước 1.** Phân tích thành nhân tử, bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức: $x^2+xy=x(x+y)$ và $3x^2-3y^2=3(x-y)(x+y)$.\n**Bước 2.** Nhân với phân thức nghịch đảo của phân thức thứ hai.\n**Bước 3.** Rút gọn nhân tử chung, dùng $x-y=-(y-x)$ để khử thừa số $y-x$.\n**Chú ý:** đổi dấu sai chỗ này làm kết quả cuối sai dấu.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\ne 0$, $x\\ne y$, $x\\ne -y$.\n$\\dfrac{x+y}{y-x}:\\dfrac{x^2+xy}{3x^2-3y^2}=\\dfrac{x+y}{y-x} \\cdot \\dfrac{3(x-y)(x+y)}{x(x+y)}$\n$=\\dfrac{x+y}{y-x} \\cdot \\dfrac{-3(y-x)(x+y)}{x(x+y)}$\n$=-\\dfrac{3(x+y)}{x}$."
+ },
+ {
+  "ma_cau": "T1080000002231",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x+1}{x-5}-\\left[\\dfrac{1-x}{x+5}+\\dfrac{2x(1-x)}{25-x^2}\\right]$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** làm phép tính trong ngoặc vuông trước; quy đồng mẫu $x+5$ và $25-x^2=(5-x)(5+x)$, sau đó trừ hai phân thức cùng mẫu.\n**Bước 1.** Phân tích $25-x^2$ thành nhân tử để chọn mẫu thức chung cho hai phân thức trong ngoặc.\n**Bước 2.** Quy đồng và cộng hai phân thức trong ngoặc, đặt nhân tử chung $(1-x)$ ở tử.\n**Bước 3.** Rút gọn kết quả trong ngoặc rồi đổi dấu để có mẫu $x-5$.\n**Bước 4.** Thực hiện phép trừ hai phân thức cùng mẫu $x-5$.\n**Phần 2. Trình bày**\nVới $x\\neq 5$ và $x\\neq -5$:\n$\\dfrac{1-x}{x+5}+\\dfrac{2x(1-x)}{25-x^2}=\\dfrac{1-x}{x+5}+\\dfrac{2x(1-x)}{(5-x)(5+x)}$\n$=\\dfrac{(1-x)(5-x)+2x(1-x)}{(5-x)(5+x)}$\n$=\\dfrac{(1-x)(5-x+2x)}{(5-x)(5+x)}=\\dfrac{(1-x)( …"
+ },
+ {
+  "ma_cau": "T1080000001344",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x-4}{x+2}$ và $B=\\dfrac{-x}{x-2}+\\dfrac{4}{x+2}+\\dfrac{x^2+4}{x^2-4}$ với $x\\ne\\pm2$.\na) Tính giá trị của biểu thức $A$ tại $x=5$.\nb) Chứng minh $B=\\dfrac{2}{x+2}$.\nc) Cho $P=B:A$. Tìm các giá trị nguyên $x$ để $P$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý b quy đồng ba phân thức với mẫu chung $x^2-4=(x-2)(x+2)$; ý c rút gọn $P$ về dạng $\\dfrac{2}{x-4}$ rồi dùng **ước của $2$**.\n**Bước 1.** Ý a: kiểm tra $x=5$ thoả điều kiện $x\\ne\\pm2$ rồi thay vào $A$.\n**Bước 2.** Ý b: phân tích mẫu $x^2-4=(x-2)(x+2)$, đó là mẫu thức chung; quy đồng từng phân thức rồi cộng các tử.\n**Bước 3.** Ý b: thu gọn tử thức $-x(x+2)+4(x-2)+x^2+4$, đặt nhân tử chung ở tử để rút gọn với mẫu.\n**Bước 4.** Ý c: thay $B$ (ý b) và $A$ vào $P=B:A$, đổi phép chia thành phép nhân với phân thức nghịch đảo, rút gọn được $P=\\dfrac{2}{x-4}$.\n**Bước 5.** Ý c: $P$ nguyên khi $x-4$ là ước của $2$; liệt kê các ước rồi tìm $x$.\n**Bước 6.** Ý c: đối ch …"
+ },
+ {
+  "ma_cau": "T1080000001082",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{x-3}{2x+1}$ có tử thức là:",
+  "lua_chon": [
+   "$2x-1$",
+   "$2x+1$",
+   "$x-3$",
+   "$x+3$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trong phân thức $\\dfrac{A}{B}$, $A$ là tử thức (ở trên) và $B$ là mẫu thức (ở dưới).\n**Bước 1.** Nhắc lại: phân thức có dạng $\\dfrac{A}{B}$ với $A$, $B$ là các đa thức, $B$ khác đa thức 0; $A$ gọi là tử thức, $B$ gọi là mẫu thức.\n**Bước 2.** Xác định biểu thức nằm phía trên gạch ngang của phân thức đã cho.\n**Bước 3.** Chọn phương án viết đúng biểu thức đó, chú ý dấu.\n**Phần 2. Trình bày**\nPhân thức $\\dfrac{x-3}{2x+1}$ có tử thức là $x-3$ và mẫu thức là $2x+1$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001507",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{2x}{x+3}+\\dfrac{x+1}{x-3}+\\dfrac{3-11x}{9-x^2}$ ($x\\ne 3$, $x\\ne -3$).\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$ khi $x=5$.\nc) Tìm giá trị của $x$ để $A=\\dfrac{-1}{2}$.\nd) Tìm các giá trị nguyên của $x$ để $A$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi mẫu $9-x^2$ về $x^2-9$ để có mẫu chung; sau khi rút gọn, ý d dùng cách tách phân thức thành một số nguyên cộng một phân thức có tử là hằng số.\n**Bước 1.** Ý a: viết $9-x^2=-(x^2-9)$, đổi dấu phân thức thứ ba và chọn mẫu chung $(x-3)(x+3)$.\n**Bước 2.** Quy đồng, cộng các tử rồi đặt nhân tử chung ở tử để rút gọn $A$.\n**Bước 3.** Ý b, ý c: thay $x=5$ vào $A$ rút gọn; với ý c nhân chéo rồi giải tìm $x$ và đối chiếu điều kiện.\n**Bước 4.** Ý d: viết $A$ thành tổng một số nguyên và một phân thức có tử là số, rồi tìm mẫu là ước của số đó.\n**Bước 5.** Từ mỗi ước suy ra $x$, loại các giá trị không thoả điều kiện xác định.\n**Phần 2. Trình bày**\na) Điều kiện: $x\\n …"
+ },
+ {
+  "ma_cau": "T1080000002183",
+  "loai": "tu_luan",
+  "de": "Cho $S=\\left(\\dfrac{x}{x^2-36}-\\dfrac{x-6}{x^2+6x}\\right):\\dfrac{2x-6}{x^2+6x}+\\dfrac{x}{6-x}$.\na) Rút gọn biểu thức $S$.\nb) Tìm $x$ để giá trị của $S=-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn ngoặc, thực hiện phép chia trước, rồi cộng với phân thức cuối; kết quả rút gọn là một hằng số.\n**Bước 1.** Nêu điều kiện: các mẫu khác $0$ và phân thức chia $\\dfrac{2x-6}{x^2+6x}$ khác $0$.\n**Bước 2.** Trong ngoặc, phân tích $x^2-36$ và $x^2+6x$ thành nhân tử, quy đồng rồi thu gọn tử.\n**Bước 3.** Chia kết quả trong ngoặc cho phân thức chia bằng cách nhân với nghịch đảo và rút gọn.\n**Bước 4.** Đổi dấu $6-x=-(x-6)$ rồi cộng với phân thức vừa tìm được; ý b: đối chiếu hằng số nhận được với giá trị đề yêu cầu.\n**Chú ý:** phép chia thực hiện trước phép cộng nên dấu $+\\dfrac{x}{6-x}$ nằm ngoài phép chia.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\ne 0$, $x\\ne 6$ …"
+ },
+ {
+  "ma_cau": "T1080000002177",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $C=\\dfrac{x}{2x-2}+\\dfrac{x^2+1}{2-2x^2}$.\na. Tìm $x$ để biểu thức $C$ có nghĩa.\nb. Rút gọn biểu thức $C$.\nc. Tìm giá trị của $x$ để biểu thức có giá trị $-0{,}5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích hai mẫu thành nhân tử, đổi dấu một mẫu để có mẫu thức chung rồi quy đồng, cộng và rút gọn.\n**Bước 1.** Ý a: phân tích $2x-2$ và $2-2x^2$ thành nhân tử, cho từng thừa số khác $0$.\n**Bước 2.** Ý b: viết mẫu thứ hai dưới dạng $-2(x-1)(x+1)$ và chọn mẫu thức chung là $2(x-1)(x+1)$.\n**Bước 3.** Quy đồng, cộng các tử, thu gọn rồi rút gọn nhân tử chung của tử và mẫu.\n**Bước 4.** Ý c: cho biểu thức gọn bằng $-0{,}5$, nhân chéo giải tìm $x$ rồi đối chiếu điều kiện.\n**Chú ý:** đổi dấu mẫu thứ hai thì phải đổi dấu cả phân thức đó.\n**Phần 2. Trình bày**\na) $C$ có nghĩa khi $2x-2\\ne 0$ và $2-2x^2\\ne 0$.\n$2x-2=2(x-1)\\ne 0$ nên $x\\ne 1$.\n$2-2x^2=2(1-x)(1+x)\\ne  …"
+ },
+ {
+  "ma_cau": "T1080000002238",
+  "loai": "tu_luan",
+  "de": "Rút gọn các biểu thức sau: $D=\\left(\\dfrac{x}{x-1}-\\dfrac{4x}{x^2+x+1}-\\dfrac{2x+1}{x^3-1}\\right)\\cdot\\left(x+\\dfrac{2x+1}{x-1}\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $x^3-1=(x-1)(x^2+x+1)$ là mẫu thức chung của ba phân thức trong ngoặc thứ nhất; ngoặc thứ hai quy đồng với mẫu $x-1$.\n**Bước 1.** Phân tích $x^3-1$ thành nhân tử rồi chọn mẫu thức chung cho ngoặc thứ nhất.\n**Bước 2.** Quy đồng, cộng trừ tử thức và nhận ra tử thức là lập phương của một hiệu để rút gọn.\n**Bước 3.** Quy đồng và thu gọn ngoặc thứ hai, nhận ra tử thức là $x^2+x+1$.\n**Bước 4.** Nhân hai kết quả và rút gọn.\n**Phần 2. Trình bày**\nVới $x\\neq 1$:\n$\\dfrac{x}{x-1}-\\dfrac{4x}{x^2+x+1}-\\dfrac{2x+1}{x^3-1}=\\dfrac{x(x^2+x+1)-4x(x-1)-(2x+1)}{(x-1)(x^2+x+1)}$\n$=\\dfrac{x^3+x^2+x-4x^2+4x-2x-1}{(x-1)(x^2+x+1)}=\\dfrac{x^3-3x^2+3x-1}{(x-1)(x^2+x+1)}$\n$=\\dfrac{(x …"
+ },
+ {
+  "ma_cau": "T1080000001338",
+  "loai": "tu_luan",
+  "de": "Một xí nghiệp sản xuất được $100$ sản phẩm trong $x$ ngày. Số sản phẩm xí nghiệp sản xuất được trong $1$ ngày là:",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số sản phẩm làm trong **một ngày** = tổng số sản phẩm **chia** cho số ngày.\n**Bước 1.** Xác định đại lượng đã biết: tổng số sản phẩm và số ngày (là biến $x$).\n**Bước 2.** Muốn biết một ngày làm được bao nhiêu thì chia tổng số cho số ngày.\n**Bước 3.** Viết phép chia dưới dạng một phân thức theo biến $x$.\n**Phần 2. Trình bày**\nSố sản phẩm xí nghiệp sản xuất được trong $1$ ngày là $100:x=\\dfrac{100}{x}$ (sản phẩm)."
+ },
+ {
+  "ma_cau": "T1080000001188",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x-2}{x+3}:\\dfrac{2-x}{2x+6}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia cho một phân thức bằng **nhân với phân thức nghịch đảo**, rồi phân tích tử và mẫu để rút gọn.\n**Bước 1.** Tìm điều kiện: mọi mẫu thức khác 0 và phân thức đứng sau dấu chia cũng phải khác 0.\n**Bước 2.** Đổi phép chia thành phép nhân với phân thức nghịch đảo của $\\dfrac{2-x}{2x+6}$.\n**Bước 3.** Đặt nhân tử chung ở $2x+6$ và đổi dấu $2-x$ để xuất hiện nhân tử chung với $x-2$.\n**Bước 4.** Rút gọn các nhân tử chung ở tử và mẫu.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\ne -3$ và $x\\ne 2$.\n$\\dfrac{x-2}{x+3}:\\dfrac{2-x}{2x+6}=\\dfrac{x-2}{x+3} \\cdot \\dfrac{2x+6}{2-x}$\n$=\\dfrac{x-2}{x+3} \\cdot \\dfrac{2(x+3)}{-(x-2)}$\n$=\\dfrac{2(x-2)(x+3)}{-(x-2)(x+3)}$\n$=-2$"
+ },
+ {
+  "ma_cau": "T1080000002201",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{2x^2}{3y}$ bằng phân thức nào?",
+  "lua_chon": [
+   "$\\dfrac{4x}{6y}$",
+   "$\\dfrac{6x^2}{9y}$",
+   "$\\dfrac{8x^2y}{-12y}$",
+   "$\\dfrac{4x^3}{6y}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai phân thức bằng nhau khi phân thức này có được từ phân thức kia bằng cách **nhân (hoặc chia) cả tử và mẫu với cùng một đa thức khác 0**.\n**Bước 1.** Với mỗi phương án, so mẫu thức mới với mẫu $3y$ để tìm đa thức đã nhân vào mẫu.\n**Bước 2.** Kiểm tra xem tử thức mới có đúng bằng tử cũ $2x^2$ nhân với cùng đa thức đó hay không.\n**Bước 3.** Loại các phương án mà tử và mẫu không được nhân với cùng một đa thức.\n**Phần 2. Trình bày**\nNhân cả tử và mẫu của $\\dfrac{2x^2}{3y}$ với $3$ ta được $\\dfrac{2x^2\\cdot 3}{3y\\cdot 3}=\\dfrac{6x^2}{9y}$.\nCác phương án A, C, D có tử và mẫu không được nhân với cùng một đa thức nên không bằng $\\dfrac{2x^2}{3y}$.\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000001370",
+  "loai": "tu_luan",
+  "de": "Một đoàn tàu chở khách đi một quãng đường $400\\ km$, trong đó $50\\ km$ đi qua thành phố, quãng đường còn lại đi qua vùng rừng núi. Biết tốc độ tàu khi chạy qua thành phố kém hơn tốc độ tàu khi chạy qua vùng rừng núi là $30\\ km/h$. Gọi $x\\ (km/h)$ là tốc độ tàu chạy qua thành phố $(x>0)$. Viết phân thức biểu thị theo $x$:\na) Thời gian tàu chạy qua thành phố.\nb) Thời gian tàu chạy qua vùng rừng núi.\nc) Thời gian tàu chạy trên cả quãng đường.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thời gian bằng quãng đường chia cho tốc độ; việc còn lại là biểu thị quãng đường và tốc độ của vùng rừng núi theo $x$.\n**Bước 1.** Từ câu \"tốc độ qua thành phố kém hơn tốc độ qua vùng rừng núi $30\\ km/h$\" suy ra tốc độ qua vùng rừng núi lớn hơn $x$ bao nhiêu.\n**Bước 2.** Tính quãng đường qua vùng rừng núi bằng cách lấy cả quãng đường trừ quãng đường qua thành phố.\n**Bước 3.** Ý a và ý b: áp dụng công thức thời gian bằng quãng đường chia cho tốc độ cho từng đoạn đường.\n**Bước 4.** Ý c: cộng hai thời gian ở ý a và ý b, quy đồng mẫu thức rồi thu gọn tử thức.\n**Phần 2. Trình bày**\nTốc độ tàu chạy qua vùng rừng núi là $x+30\\ (km/h)$.\nQuãng đường qua vùng rừng n …"
+ },
+ {
+  "ma_cau": "T1080000003088",
+  "loai": "tra_loi_ngan",
+  "de": "Biết $\\dfrac{x^2}{x+y}+\\dfrac{y^2}{y+z}+\\dfrac{z^2}{z+x}=2023$. Tính $A=\\dfrac{y^2}{x+y}+\\dfrac{z^2}{y+z}+\\dfrac{x^2}{z+x}$.",
+  "dap_an": "2023",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai biểu thức có cùng ba mẫu nên lấy vế trái của đề trừ cho $A$ thì từng cặp cùng mẫu rút được nhờ hiệu hai bình phương.\n**Bước 1.** Đặt $B$ là vế trái của đề rồi viết hiệu $B-A$ theo từng cặp hai hạng tử có cùng mẫu.\n**Bước 2.** Phân tích tử của mỗi cặp bằng hiệu hai bình phương để rút mẫu.\n**Bước 3.** Cộng ba hiệu thu được để biết $B-A$ rồi suy ra $A$ theo giá trị đề cho.\n**Phần 2. Trình bày**\nĐặt $B=\\dfrac{x^2}{x+y}+\\dfrac{y^2}{y+z}+\\dfrac{z^2}{z+x}$, theo đề $B=2023$.\n$B-A=\\dfrac{x^2-y^2}{x+y}+\\dfrac{y^2-z^2}{y+z}+\\dfrac{z^2-x^2}{z+x}$\n$=\\dfrac{(x-y)(x+y)}{x+y}+\\dfrac{(y-z)(y+z)}{y+z}+\\dfrac{(z-x)(z+x)}{z+x}$\n$=(x-y)+(y-z)+(z-x)=0$.\nSuy ra $A=B=2023$.\n …"
+ },
+ {
+  "ma_cau": "T1080000001189",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x+3}{x-3}$ và $B=\\dfrac{x}{x+3}+\\dfrac{2x}{x-3}-\\dfrac{3x^2+9}{x^2-9}$ (với $x\\ne \\pm 3$)\na) Tính giá trị của biểu thức $A$ tại $x=2$.\nb) Rút gọn biểu thức $B$.\nc) Đặt $P=A \\cdot B$. Tìm các giá trị nguyên của $x$ để biểu thức $P$ có giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a thay số; ý b quy đồng với mẫu chung $x^2-9=(x-3)(x+3)$; ý c đưa $P$ về dạng $\\dfrac{\\text{số}}{x-3}$ rồi dùng **ước của tử số**.\n**Bước 1.** Ý a: kiểm tra $x=2$ có thoả điều kiện $x\\ne \\pm 3$ không rồi thay vào biểu thức $A$.\n**Bước 2.** Ý b: phân tích mẫu $x^2-9$ thành tích hai nhân tử để tìm mẫu chung của cả ba phân thức.\n**Bước 3.** Ý b: quy đồng, cộng trừ các tử thức, thu gọn rồi rút gọn nhân tử chung ở tử và mẫu.\n**Bước 4.** Ý c: nhân $A$ với $B$ vừa rút gọn, triệt tiêu nhân tử chung để $P$ chỉ còn một phân thức đơn giản.\n**Bước 5.** Ý c: $P$ nguyên khi mẫu thức là ước của tử số; liệt kê các ước nguyên rồi suy ra $x$.\n**Bước 6.** Ý c: đối chiếu cá …"
+ },
+ {
+  "ma_cau": "T1080000001300",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất của biểu thức $A=\\dfrac{2+2x-x^2}{x^2-2x+3}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tử thức có thể viết qua mẫu thức: tử $=-$mẫu $+$ một số, nhờ đó biểu thức tách thành một số cộng với phân thức có tử là hằng số.\n**Bước 1.** Đưa mẫu thức về dạng bình phương cộng một số bằng cách hoàn thành bình phương, để biết mẫu nhỏ nhất bằng bao nhiêu.\n**Bước 2.** Viết tử thức $2+2x-x^2$ theo mẫu thức $x^2-2x+3$, từ đó tách $A$ thành một số cộng với một phân thức có tử là hằng số dương.\n**Bước 3.** Dùng đánh giá mẫu thức lớn hơn hoặc bằng một số dương để suy ra phân thức đó nhỏ hơn hoặc bằng một giá trị, rồi tìm $A$ lớn nhất.\n**Bước 4.** Chỉ ra giá trị của $x$ làm dấu \"$=$\" xảy ra.\n**Chú ý:** mẫu thức lớn nhất thì phân thức có tử dương nhỏ nhất; vì vậy …"
+ },
+ {
+  "ma_cau": "T1080000001945",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{x}{x+3}-\\dfrac{9}{x^2+3x}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích mẫu $x^2+3x=x(x+3)$ để tìm mẫu thức chung là $x(x+3)$.\n**Bước 1.** Phân tích mẫu thức thứ hai thành nhân tử để so sánh với mẫu thức thứ nhất.\n**Bước 2.** Quy đồng phân thức thứ nhất về mẫu thức chung rồi trừ hai tử thức.\n**Bước 3.** Phân tích tử thức thành nhân tử rồi rút gọn nhân tử chung với mẫu.\n**Phần 2. Trình bày**\nVới $x\\neq0$ và $x\\neq-3$:\n$\\dfrac{x}{x+3}-\\dfrac{9}{x^2+3x}$\n$=\\dfrac{x}{x+3}-\\dfrac{9}{x(x+3)}$\n$=\\dfrac{x\\cdot x}{x(x+3)}-\\dfrac{9}{x(x+3)}$\n$=\\dfrac{x^2-9}{x(x+3)}$\n$=\\dfrac{(x-3)(x+3)}{x(x+3)}$\n$=\\dfrac{x-3}{x}$"
+ },
+ {
+  "ma_cau": "T1080000002278",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{4}{x+1}-1$ và $B=\\dfrac{9-x^2}{x^2+2x+1}$ với $(x \\neq \\pm 3,\\ x \\neq -1)$.\na) Tính giá trị của biểu thức $A$ khi $x=1$.\nb) Rút gọn biểu thức $P=\\dfrac{A}{B}$.\nc) Tìm $x$ nguyên để $P$ nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn $A$ về một phân thức, phân tích tử và mẫu của $B$ thành nhân tử, khi đó phép chia $\\dfrac{A}{B}$ rút gọn được hầu hết các nhân tử.\n**Bước 1.** Ý a: thay $x=1$ (thoả điều kiện) vào $A$.\n**Bước 2.** Ý b: quy đồng $A$ về một phân thức, phân tích $9-x^2$ và $x^2+2x+1$, đổi phép chia thành nhân với phân thức nghịch đảo rồi rút gọn.\n**Bước 3.** Ý c: tách $P$ thành một số nguyên trừ một phân thức có tử là hằng số, tìm $x$ để mẫu là ước của hằng số rồi loại các giá trị vi phạm điều kiện.\n**Phần 2. Trình bày**\na) Thay $x=1$ vào $A$:\n$A=\\dfrac{4}{1+1}-1=2-1=1$\nb) $A=\\dfrac{4}{x+1}-1=\\dfrac{4-(x+1)}{x+1}=\\dfrac{3-x}{x+1}$\n$B=\\dfrac{(3-x)(3+x)}{(x+1)^2}$\n$P=\\d …"
+ },
+ {
+  "ma_cau": "T1080000001497",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{2x+1}{x-3}$ xác định khi:",
+  "lua_chon": [
+   "$x\\le 3$",
+   "$x\\ge 3$",
+   "$x\\ne 3$",
+   "$x=3$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức xác định khi mẫu thức khác $0$.\n**Bước 1.** Xác định mẫu thức của phân thức.\n**Bước 2.** Tìm giá trị của $x$ làm mẫu bằng $0$ rồi loại giá trị đó.\n**Bước 3.** Chọn phương án nói đúng điều kiện \"khác\", không phải bất đẳng thức.\n**Phần 2. Trình bày**\nPhân thức xác định khi $x-3\\ne 0$, tức là $x\\ne 3$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001425",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{4x-1}{3x^2y}-\\dfrac{7x-1}{3x^2y}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai phân thức cùng mẫu nên trừ các tử, nhớ đổi dấu cả tử thứ hai khi bỏ ngoặc.\n**Bước 1.** Nhận ra hai phân thức đã có cùng mẫu thức $3x^2y$.\n**Bước 2.** Trừ hai tử thức, đặt tử thứ hai trong ngoặc để đổi dấu đúng.\n**Bước 3.** Rút gọn kết quả bằng nhân tử chung của tử và mẫu.\n**Phần 2. Trình bày**\n$\\dfrac{4x-1}{3x^2y}-\\dfrac{7x-1}{3x^2y}$\n$=\\dfrac{4x-1-(7x-1)}{3x^2y}$\n$=\\dfrac{4x-1-7x+1}{3x^2y}$\n$=\\dfrac{-3x}{3x^2y}$\n$=-\\dfrac{1}{xy}$"
+ },
+ {
+  "ma_cau": "T1080000001216",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $M=\\dfrac{x-3}{x+3}+\\dfrac{9x-9}{x^2-9}$ và $N=\\dfrac{x+3}{x-3}$ (với $x\\neq-3$, $x\\neq3$).\na) Tính giá trị của $N$ khi $x=\\dfrac{1}{2}$.\nb) Chứng minh rằng: $M=\\dfrac{x}{x-3}$.\nc) Tìm $x$ để $A=\\dfrac{-1}{5}$. Với $A=M:N$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mẫu $x^2-9$ phân tích được thành $(x-3)(x+3)$ nên là mẫu chung; rút gọn $M$ ở ý b rồi dùng kết quả đó cho ý c.\n**Bước 1.** Ý a: thay $x=\\dfrac{1}{2}$ vào $N$, kiểm tra giá trị này thỏa điều kiện của đề rồi tính phân thức có tử và mẫu đều chứa phân số.\n**Bước 2.** Ý b: viết $x^2-9=(x-3)(x+3)$ rồi quy đồng phân thức thứ nhất về mẫu chung này.\n**Bước 3.** Ý b: cộng hai phân thức cùng mẫu, thu gọn tử, phân tích tử thành tích và rút gọn thừa số chung.\n**Bước 4.** Ý c: thay $M$ đã rút gọn vào $A=M:N$, đổi phép chia thành phép nhân với phân thức nghịch đảo để rút gọn $A$.\n**Bước 5.** Ý c: cho $A$ bằng $\\dfrac{-1}{5}$, nhân chéo theo tỉ lệ thức rồi giải tìm $x$ và …"
+ },
+ {
+  "ma_cau": "T1080000002184",
+  "loai": "tu_luan",
+  "de": "Cho $P=\\left(\\dfrac{2+x}{2-x}+\\dfrac{4x^2}{x^2-4}-\\dfrac{2-x}{2+x}\\right):\\dfrac{x^2-3x}{2x^2-x^3}$.\na) Tìm điều kiện của $x$ để giá trị của biểu thức $P$ xác định.\nb) Rút gọn $P$.\nc) Tính giá trị của $S$ với $|x-5|=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn ngoặc bằng mẫu thức chung $(2-x)(2+x)$, rồi nhân với nghịch đảo của phân thức chia sau khi phân tích nhân tử.\n**Bước 1.** Ý a: tìm mọi giá trị làm mẫu bằng $0$, kể cả mẫu $2x^2-x^3$ và điều kiện phân thức chia khác $0$.\n**Bước 2.** Ý b: đổi $x^2-4=-(2-x)(2+x)$, quy đồng ba phân thức trong ngoặc và thu gọn.\n**Bước 3.** Phân tích $x^2-3x$ và $2x^2-x^3$ thành nhân tử, nhân với nghịch đảo rồi rút gọn.\n**Bước 4.** Ý c: giải $|x-5|=2$ được hai giá trị, loại giá trị không thoả điều kiện rồi thay giá trị còn lại.\n**Chú ý:** hạng tử $\\dfrac{4x^2}{x^2-4}$ mang dấu cộng nên sau khi đổi dấu mẫu nó thành $-\\dfrac{4x^2}{(2-x)(2+x)}$.\n**Phần 2. Trình bày**\na) $P$ …"
+ },
+ {
+  "ma_cau": "T1080000002290",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{2}{x-1}$ bằng phân thức nào sau đây?",
+  "lua_chon": [
+   "$\\dfrac{-2}{x-1}$",
+   "$\\dfrac{-2}{1-x}$",
+   "$\\dfrac{2}{1-x}$",
+   "$-\\dfrac{-2}{1-x}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân cả tử và mẫu của một phân thức với cùng một đa thức khác $0$ (ở đây là $-1$) thì được phân thức bằng nó.\n**Bước 1.** Nhân tử và mẫu của $\\dfrac{2}{x-1}$ với $-1$ và để ý $-(x-1)=1-x$.\n**Bước 2.** Đối chiếu kết quả với từng phương án; với phương án có dấu trừ đứng trước phân thức, rút gọn dấu trước khi so.\n**Bước 3.** Chọn phương án trùng với phân thức vừa biến đổi.\n**Phần 2. Trình bày**\n$\\dfrac{2}{x-1}=\\dfrac{2 \\cdot (-1)}{(x-1) \\cdot (-1)}=\\dfrac{-2}{1-x}$\nPhương án D: $-\\dfrac{-2}{1-x}=\\dfrac{2}{1-x}$ không bằng $\\dfrac{2}{x-1}$.\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000001436",
+  "loai": "tu_luan",
+  "de": "Một ô tô đi một quãng đường dài $48$ km, trong đó có $8$ km đường đi qua khu dân cư. Biết tốc độ ô tô đi trên quãng đường qua khu dân cư kém $10$ km/h so với tốc độ ô tô đi trên quãng đường còn lại. Gọi $x$ (km/h) là tốc độ ô tô đi qua khu dân cư ($x>0$). Viết phân thức biểu thị theo $x$:\na) Thời gian ô tô đi trên quãng đường qua khu dân cư.\nb) Thời gian ô tô đi trên quãng đường không đi qua khu dân cư.\nc) Thời gian ô tô đi trên cả quãng đường.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thời gian bằng quãng đường chia cho tốc độ; tốc độ trên đoạn còn lại lớn hơn tốc độ qua khu dân cư $10$ km/h.\n**Bước 1.** Ý a: lấy quãng đường qua khu dân cư ($8$ km) chia cho tốc độ $x$.\n**Bước 2.** Ý b: tính độ dài đoạn đường còn lại và tốc độ trên đoạn đó theo $x$, rồi lấy quãng đường chia tốc độ.\n**Bước 3.** Ý c: cộng hai thời gian ở ý a và ý b bằng cách quy đồng mẫu thức.\n**Phần 2. Trình bày**\na) Thời gian ô tô đi trên quãng đường qua khu dân cư là $\\dfrac{8}{x}$ (giờ).\nb) Quãng đường không qua khu dân cư dài $48-8=40$ (km).\nTốc độ ô tô trên quãng đường này là $x+10$ (km/h).\nThời gian ô tô đi trên quãng đường này là $\\dfrac{40}{x+10}$ (giờ).\nc) Thời g …"
+ },
+ {
+  "ma_cau": "T1080000001203",
+  "loai": "trac_nghiem",
+  "de": "Rút gọn phân thức $\\dfrac{5x^2y^4}{15x^3y^2}$ được kết quả là:",
+  "lua_chon": [
+   "$\\dfrac{xy^2}{3}$.",
+   "$\\dfrac{y^2}{5x}$.",
+   "$\\dfrac{y^2}{3x}$.",
+   "$\\dfrac{1}{3xy^2}$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn phân thức là chia cả tử và mẫu cho **nhân tử chung**; với đơn thức thì chia riêng từng phần: hệ số, $x$, $y$.\n**Bước 1.** Tìm ước chung lớn nhất của hai hệ số ở tử và mẫu.\n**Bước 2.** Với mỗi biến, trừ số mũ nhỏ hơn khỏi số mũ lớn hơn rồi xét biến đó nằm ở tử hay ở mẫu.\n**Bước 3.** Ghép hệ số và các biến lại thành phân thức tối giản rồi đối chiếu phương án.\n**Chú ý:** biến có số mũ lớn hơn ở mẫu thì phần còn lại nằm dưới mẫu, không nằm trên tử.\n**Phần 2. Trình bày**\n$\\dfrac{5x^2y^4}{15x^3y^2}=\\dfrac{5x^2y^2\\cdot y^2}{5x^2y^2\\cdot 3x}$\n$=\\dfrac{y^2}{3x}$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002159",
+  "loai": "tu_luan",
+  "de": "Rút gọn, rồi tính giá trị phân thức: $B=\\dfrac{x^3-x^2y+xy^2}{x^3+y^3}$ với $x=-5,\\ y=10$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tử có nhân tử chung $x$ và phần còn lại $x^2-xy+y^2$ chính là thừa số của hằng đẳng thức tổng hai lập phương ở mẫu.\n**Bước 1.** Đặt nhân tử chung $x$ ở tử, được thừa số $x^2-xy+y^2$ trong ngoặc.\n**Bước 2.** Phân tích mẫu $x^3+y^3$ bằng hằng đẳng thức tổng hai lập phương, rồi rút gọn nhân tử chung.\n**Bước 3.** Kiểm tra điều kiện của $x$, $y$ rồi thay $x=-5$, $y=10$ vào phân thức đã rút gọn.\n**Chú ý:** thay số âm phải để trong ngoặc để tránh sai dấu.\n**Phần 2. Trình bày**\nĐiều kiện: $x+y\\ne 0$.\n$B=\\dfrac{x(x^2-xy+y^2)}{(x+y)(x^2-xy+y^2)}=\\dfrac{x}{x+y}$.\nVới $x=-5$, $y=10$ (thoả điều kiện vì $x+y=5\\ne 0$) ta có:\n$B=\\dfrac{-5}{-5+10}=\\dfrac{-5}{5}=-1$.\nVậy $B …"
+ },
+ {
+  "ma_cau": "T1080000001107",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{(2-x)^2}{x^2-4}$ với $x\\ne 2$; $x\\ne -2$, sau khi rút gọn có kết quả là:",
+  "lua_chon": [
+   "$x+2$",
+   "$x-2$",
+   "$\\dfrac{x-2}{x+2}$",
+   "$\\dfrac{-(x-2)}{x+2}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** viết cả tử và mẫu thành tích rồi chia cả hai cho nhân tử chung; hai nhân tử $2-x$ và $x-2$ đối nhau nên bình phương của chúng bằng nhau.\n**Bước 1.** Phân tích mẫu $x^2-4$ thành tích hai thừa số bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 2.** Đổi tử về dạng $(x-2)^2$, vì bình phương của hai số đối nhau thì bằng nhau.\n**Bước 3.** Chia cả tử và mẫu cho nhân tử chung $x-2$ (khác $0$ vì $x\\ne 2$) rồi đối chiếu với các phương án.\n**Chú ý:** rút gọn xong vẫn còn phân thức, không được gạch tiếp $x$ ở tử với $x$ ở mẫu vì chúng là hạng tử chứ không phải nhân tử.\n**Phần 2. Trình bày**\n$\\dfrac{(2-x)^2}{x^2-4}=\\dfrac{(x-2)^2}{(x-2)(x+2)}$\n$=\\dfrac{x-2}{x+2}$\nChọn …"
+ },
+ {
+  "ma_cau": "T1080000002454",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{x-1}{x+2}=\\dfrac{x+2}{x+1}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai phân thức bằng nhau thì nhân chéo (tính chất tỉ lệ thức), nhưng trước hết phải nêu điều kiện để hai mẫu khác $0$.\n**Bước 1.** Nêu điều kiện xác định: mỗi mẫu thức phải khác $0$.\n**Bước 2.** Nhân chéo hai vế theo tính chất của tỉ lệ thức rồi khai triển hai bên.\n**Bước 3.** Hạng tử $x^2$ hai vế triệt tiêu, chuyển vế để tìm $x$.\n**Bước 4.** Đối chiếu giá trị tìm được với điều kiện xác định rồi kết luận.\n**Phần 2. Trình bày**\nĐiều kiện: $x+2 \\neq 0$ và $x+1 \\neq 0$, tức $x \\neq -2$ và $x \\neq -1$.\n$\\dfrac{x-1}{x+2}=\\dfrac{x+2}{x+1}$\n$(x-1)(x+1)=(x+2)^2$\n$x^2-1=x^2+4x+4$\n$-1-4=4x$\n$4x=-5$\n$x=\\dfrac{-5}{4}$ (thoả mãn điều kiện).\nVậy $x=\\dfrac{-5}{4}$."
+ },
+ {
+  "ma_cau": "T1080000002396",
+  "loai": "trac_nghiem",
+  "de": "Phân thức nghịch đảo của phân thức $\\dfrac{x}{x+2}$ với $x\\neq 0$; $x\\neq -2$ là:",
+  "lua_chon": [
+   "$\\dfrac{x}{x+2}$",
+   "$\\dfrac{x+2}{x}$",
+   "$-\\dfrac{x+2}{x}$",
+   "$-\\dfrac{x}{x+2}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nghịch đảo của $\\dfrac{A}{B}$ (với $A\\neq 0$) là $\\dfrac{B}{A}$, tích của hai phân thức nghịch đảo bằng 1.\n**Bước 1.** Nhận ra tử thức $x$ và mẫu thức $x+2$ của phân thức đã cho.\n**Bước 2.** Đảo vị trí tử và mẫu, không đổi dấu.\n**Bước 3.** Kiểm tra bằng cách nhân hai phân thức và xem tích có bằng 1 hay không.\n**Phần 2. Trình bày**\nPhân thức nghịch đảo của $\\dfrac{x}{x+2}$ là $\\dfrac{x+2}{x}$.\nThật vậy $\\dfrac{x}{x+2}\\cdot\\dfrac{x+2}{x}=1$.\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002422",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{9-x^2}{x}:(x-3)=1$ (với $x\\neq 0$; $x\\neq 3$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thực hiện phép chia phân thức ở vế trái và rút gọn trước, vế trái chỉ còn một phân thức đơn giản để so với 1.\n**Bước 1.** Phân tích tử thức $9-x^2$ bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 2.** Đổi phép chia cho $(x-3)$ thành phép nhân với $\\dfrac{1}{x-3}$ rồi rút gọn nhân tử chung (chú ý $3-x=-(x-3)$).\n**Bước 3.** Cho phân thức rút gọn bằng 1, nhân hai vế với mẫu và giải bằng quy tắc chuyển vế.\n**Bước 4.** Đối chiếu giá trị tìm được với điều kiện $x\\neq 0$ và $x\\neq 3$.\n**Phần 2. Trình bày**\n$\\dfrac{9-x^2}{x}:(x-3)=1$ với $x\\neq 0$; $x\\neq 3$\n$\\dfrac{(3-x)(3+x)}{x}\\cdot\\dfrac{1}{x-3}=1$\n$\\dfrac{-(x-3)(3+x)}{x(x-3)}=1$\n$\\dfrac{-(x+3)}{x}=1$\n$-(x+3) …"
+ },
+ {
+  "ma_cau": "T1080000002292",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{2x+5}{x-3}$ **không** có nghĩa khi:",
+  "lua_chon": [
+   "$x=3$",
+   "$x>3$",
+   "$x<3$",
+   "$x \\neq 3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức không có nghĩa khi mẫu thức bằng $0$.\n**Bước 1.** Xác định mẫu thức của phân thức đã cho.\n**Bước 2.** Cho mẫu bằng $0$ và giải để tìm giá trị của $x$.\n**Bước 3.** Chọn phương án nêu đúng giá trị đó (không chọn phương án nói điều kiện để phân thức có nghĩa).\n**Chú ý:** đề hỏi khi nào phân thức **không** có nghĩa, ngược với điều kiện xác định.\n**Phần 2. Trình bày**\nPhân thức $\\dfrac{2x+5}{x-3}$ không có nghĩa khi mẫu bằng $0$, tức $x-3=0$, suy ra $x=3$.\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000002171",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{1}{x-y}+\\dfrac{3xy}{y^3-x^3}+\\dfrac{x-y}{x^2+xy+y^2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích $y^3-x^3$ bằng hằng đẳng thức hiệu hai lập phương để tìm mẫu thức chung của ba phân thức.\n**Bước 1.** Phân tích thành nhân tử, bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức: $y^3-x^3=-(x-y)(x^2+xy+y^2)$.\n**Bước 2.** Chọn mẫu thức chung $(x-y)(x^2+xy+y^2)$ và đưa phân thức thứ hai về mẫu đó bằng cách đổi dấu.\n**Bước 3.** Quy đồng, cộng các tử, thu gọn rồi rút gọn nhân tử chung $x-y$.\n**Chú ý:** đổi dấu mẫu thứ hai thì tử $3xy$ cũng đổi dấu.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\ne y$.\n$\\dfrac{1}{x-y}+\\dfrac{3xy}{y^3-x^3}+\\dfrac{x-y}{x^2+xy+y^2}=\\dfrac{1}{x-y}-\\dfrac{3xy}{(x-y)(x^2+xy+y^2)}+\\dfrac{x-y}{x^2+xy+y^2}$\n$=\\dfrac{(x^2+xy+y^2)-3xy+(x …"
+ },
+ {
+  "ma_cau": "T1080000002155",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức: $\\dfrac{6x^2y^2}{8xy^5}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tử và mẫu đều là đơn thức nên rút gọn hệ số và từng luỹ thừa cùng cơ số.\n**Bước 1.** Tìm ƯCLN của hai hệ số $6$ và $8$ để chia cả tử và mẫu cho số đó.\n**Bước 2.** Với mỗi biến, chia hai luỹ thừa cùng cơ số bằng cách trừ số mũ, biến có số mũ lớn hơn ở mẫu thì còn lại ở mẫu.\n**Bước 3.** Viết gọn tích các thừa số còn lại ở tử và ở mẫu.\n**Chú ý:** điều kiện xác định là mẫu $8xy^5\\ne 0$, tức là $x\\ne 0$ và $y\\ne 0$.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\ne 0$, $y\\ne 0$.\n$\\dfrac{6x^2y^2}{8xy^5}=\\dfrac{3x \\cdot 2xy^2}{4y^3 \\cdot 2xy^2}=\\dfrac{3x}{4y^3}$."
+ },
+ {
+  "ma_cau": "T1080000002163",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{5x+10}{4x-8} \\cdot \\dfrac{4-2x}{x+2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích tử và mẫu thành nhân tử rồi rút gọn chéo trước khi nhân.\n**Bước 1.** Phân tích thành nhân tử, bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức: $5x+10=5(x+2)$, $4x-8=4(x-2)$ và $4-2x=-2(x-2)$.\n**Bước 2.** Nêu điều kiện các mẫu khác $0$ rồi nhân hai phân thức bằng cách nhân tử với tử, mẫu với mẫu.\n**Bước 3.** Rút gọn các nhân tử chung $x+2$ và $x-2$ rồi tính phần số còn lại.\n**Chú ý:** dấu trừ của $-2(x-2)$ làm kết quả cuối cùng âm.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\ne 2$, $x\\ne -2$.\n$\\dfrac{5x+10}{4x-8} \\cdot \\dfrac{4-2x}{x+2}=\\dfrac{5(x+2)}{4(x-2)} \\cdot \\dfrac{-2(x-2)}{x+2}$\n$=\\dfrac{5(x+2) \\cdot (-2)(x-2)}{4(x-2)(x+2)}$\n$=\\dfrac{-10}{4}= …"
+ },
+ {
+  "ma_cau": "T1080000001128",
+  "loai": "tu_luan",
+  "de": "Một người định đi từ thành phố A đến thành phố B cách nhau $120\\,km$ bằng ô tô với vận tốc trung bình $x\\,km/h$, nhưng do trời mưa nên vận tốc trung bình của người đó giảm bớt $10\\,km/h$.\na) Hãy viết phân thức theo biến $x$ biểu thị thời gian người đó đi theo dự định và theo thực tế.\nb) Nếu theo dự định, người đó đi với vận tốc trung bình là $50\\,km/h$ thì người đó đến thành phố B chậm hơn dự định bao nhiêu giờ?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thời gian bằng quãng đường chia cho vận tốc; vận tốc thực tế là vận tốc dự định trừ đi $10$.\n**Bước 1.** Ý a: viết vận tốc dự định và vận tốc thực tế theo $x$, rồi lập thời gian bằng quãng đường chia vận tốc cho từng trường hợp.\n**Bước 2.** Ý b: thay $x=50$ vào hai phân thức vừa lập để có thời gian dự định và thời gian thực tế bằng số.\n**Bước 3.** Ý b: lấy thời gian thực tế trừ thời gian dự định để biết chậm hơn bao nhiêu giờ.\n**Chú ý:** điều kiện $x>10$ để vận tốc thực tế là số dương.\n**Phần 2. Trình bày**\na) Thời gian đi theo dự định là $\\dfrac{120}{x}$ (giờ).\nVận tốc thực tế là $x-10$ ($km/h$) (với $x>10$).\nThời gian đi theo thực tế là $\\dfrac{120}{x-10 …"
+ },
+ {
+  "ma_cau": "T1080000002062",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $G=\\dfrac{4x+3}{x^2+1}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** xét hiệu của $G$ với một hằng số để tử số trở thành bình phương, mẫu số $x^2+1$ luôn dương.\n**Bước 1.** Ý lớn nhất: tính $4-G$ rồi quy đồng để tử số là $(2x-1)^2$.\n**Bước 2.** Ý nhỏ nhất: tính $G+1$ rồi quy đồng để tử số là $(x+2)^2$.\n**Bước 3.** Dùng bình phương không âm và mẫu số dương để so sánh với $0$ và tìm $x$ làm dấu bằng xảy ra.\n**Phần 2. Trình bày**\nVì $x^2\\ge 0$ nên $x^2+1\\ge 1>0$.\nGiá trị lớn nhất:\n$4-G=\\dfrac{4(x^2+1)-(4x+3)}{x^2+1}=\\dfrac{4x^2-4x+1}{x^2+1}=\\dfrac{(2x-1)^2}{x^2+1}\\ge 0$\nSuy ra $G\\le 4$. Dấu \"$=$\" xảy ra khi $2x-1=0$, tức là $x=\\dfrac12$.\nGiá trị nhỏ nhất:\n$G+1=\\dfrac{4x+3+x^2+1}{x^2+1}=\\dfrac{x^2+4x+4}{x^2+1}=\\dfrac{(x+2)^2}{x …"
+ },
+ {
+  "ma_cau": "T1080000002174",
+  "loai": "tu_luan",
+  "de": "Cho phân thức: $A=\\dfrac{2x-1}{x^2-x}$.\na. Tìm điều kiện để giá trị của phân thức $A$ được xác định.\nb. Tính giá trị của phân thức khi $x=0$ và khi $x=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức xác định khi mẫu khác $0$; chỉ thay vào những giá trị của $x$ thoả điều kiện đó.\n**Bước 1.** Ý a: phân tích mẫu $x^2-x$ thành nhân tử rồi cho từng nhân tử khác $0$.\n**Bước 2.** Ý b: đối chiếu từng giá trị $x=0$ và $x=3$ với điều kiện vừa tìm được để biết giá trị nào được phép thay.\n**Bước 3.** Với giá trị thoả điều kiện, thay trực tiếp vào phân thức rồi tính.\n**Chú ý:** với giá trị làm mẫu bằng $0$ thì phân thức không có giá trị, không được ghi kết quả.\n**Phần 2. Trình bày**\na) Phân thức $A$ xác định khi $x^2-x\\ne 0$, tức là $x(x-1)\\ne 0$.\nDo đó $x\\ne 0$ và $x\\ne 1$.\nb) Với $x=0$: không thoả điều kiện ($x\\ne 0$) nên phân thức $A$ không xác định,  …"
+ },
+ {
+  "ma_cau": "T1080000001205",
+  "loai": "trac_nghiem",
+  "de": "Mẫu thức chung của hai phân thức $\\dfrac{1}{5(x-1)}$ và $\\dfrac{x}{5(x+1)}$ là:",
+  "lua_chon": [
+   "$5(x+1)$",
+   "$5(x-1)$",
+   "$(x-1)(x+1)$",
+   "$5(x^2-1)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mẫu thức chung phải **chia hết cho cả hai mẫu thức**, gồm hệ số chung và mọi nhân tử của hai mẫu.\n**Bước 1.** Liệt kê nhân tử của từng mẫu thức: hệ số 5 và nhân tử chứa $x$.\n**Bước 2.** Lập tích của hệ số chung với tất cả các nhân tử khác nhau của hai mẫu.\n**Bước 3.** Nhận ra tích hai nhân tử $(x-1)(x+1)$ là một hằng đẳng thức, rồi chọn phương án viết đúng dạng đó.\n**Phần 2. Trình bày**\nMẫu thức của phân thức thứ nhất là $5(x-1)$, của phân thức thứ hai là $5(x+1)$.\nMẫu thức chung là $5(x-1)(x+1)=5(x^2-1)$.\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001206",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x}{x+5}+\\dfrac{5}{x+5}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai phân thức **cùng mẫu thức** thì cộng các tử thức, giữ nguyên mẫu thức.\n**Bước 1.** Kiểm tra mẫu thức của hai phân thức có giống nhau không và nêu điều kiện để mẫu khác 0.\n**Bước 2.** Cộng hai tử thức, giữ nguyên mẫu thức chung.\n**Bước 3.** Rút gọn phân thức vừa viết nếu tử và mẫu có nhân tử chung.\n**Phần 2. Trình bày**\nĐiều kiện: $x+5\\ne 0$ hay $x\\ne -5$.\n$\\dfrac{x}{x+5}+\\dfrac{5}{x+5}=\\dfrac{x+5}{x+5}$\n$=1$"
+ },
+ {
+  "ma_cau": "T1080000002236",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn các biểu thức sau: $B=\\left(\\dfrac{x+y}{2x-2y}-\\dfrac{x-y}{2x+2y}-\\dfrac{2y^2}{y^2-x^2}\\right):\\dfrac{2y}{x-y}$",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích mẫu: $2x-2y=2(x-y)$, $2x+2y=2(x+y)$, $y^2-x^2=-(x-y)(x+y)$; quy đồng với mẫu chung $2(x-y)(x+y)$ rồi chia.\n**Bước 1.** Phân tích ba mẫu thành nhân tử và chọn mẫu thức chung cho ba phân thức trong ngoặc.\n**Bước 2.** Quy đồng, đổi dấu phân thức cuối và cộng trừ các tử thức.\n**Bước 3.** Rút gọn kết quả trong ngoặc rồi thực hiện phép chia cho $\\dfrac{2y}{x-y}$.\n**Phần 2. Trình bày**\nVới $x\\neq \\pm y$, $y\\neq 0$:\n$\\dfrac{x+y}{2x-2y}-\\dfrac{x-y}{2x+2y}-\\dfrac{2y^2}{y^2-x^2}=\\dfrac{x+y}{2(x-y)}-\\dfrac{x-y}{2(x+y)}+\\dfrac{2y^2}{(x-y)(x+y)}$\n$=\\dfrac{(x+y)^2-(x-y)^2+4y^2}{2(x-y)(x+y)}$\n$=\\dfrac{4xy+4y^2}{2(x-y)(x+y)}=\\dfrac{4y(x+y)}{2(x-y)(x+y)}=\\dfrac{2y …"
+ },
+ {
+  "ma_cau": "T1080000001225",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phép tính $\\dfrac{6x+3}{9x}:\\dfrac{4x^2-1}{3x^2}$ ta được kết quả là:",
+  "lua_chon": [
+   "$\\dfrac{x}{2x-1}$.",
+   "$\\dfrac{3x}{2x+1}$.",
+   "$\\dfrac{x}{2x+1}$.",
+   "$\\dfrac{3x}{2x-1}$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia hai phân thức là nhân phân thức thứ nhất với **phân thức nghịch đảo** của phân thức thứ hai; nên phân tích tử và mẫu thành nhân tử để rút gọn.\n**Bước 1.** Đổi phép chia thành phép nhân với phân thức nghịch đảo của $\\dfrac{4x^2-1}{3x^2}$.\n**Bước 2.** Phân tích $6x+3$ bằng cách đặt nhân tử chung và $4x^2-1$ bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 3.** Nhân hai phân thức, rồi rút gọn các nhân tử chung ở tử và mẫu để được kết quả.\n**Phần 2. Trình bày**\n$\\dfrac{6x+3}{9x}:\\dfrac{4x^2-1}{3x^2}=\\dfrac{6x+3}{9x} \\cdot \\dfrac{3x^2}{4x^2-1}$\n$=\\dfrac{3(2x+1) \\cdot 3x^2}{9x(2x-1)(2x+1)}$\n$=\\dfrac{9x^2(2x+1)}{9x(2x-1)(2x+1)}$\n$=\\dfrac{x}{2x-1}$\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001224",
+  "loai": "trac_nghiem",
+  "de": "Kết quả rút gọn phân thức $\\dfrac{21x^3y^2}{14xy^6}$ là:",
+  "lua_chon": [
+   "$\\dfrac{3x^2}{2y^4}$.",
+   "$\\dfrac{2x^2}{3y^4}$.",
+   "$\\dfrac{2(x+5)}{3(y+5)}$.",
+   "$\\dfrac{2x^2y^4}{3y}$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn phân thức là chia cả tử và mẫu cho **nhân tử chung** (cả phần hệ số lẫn phần biến).\n**Bước 1.** Tìm nhân tử chung của tử và mẫu: ƯCLN của hai hệ số, rồi từng biến lấy số mũ nhỏ hơn.\n**Bước 2.** Viết tử và mẫu thành tích có chứa nhân tử chung đó.\n**Bước 3.** Chia cả tử và mẫu cho nhân tử chung rồi so với các phương án.\n**Phần 2. Trình bày**\n$\\dfrac{21x^3y^2}{14xy^6}=\\dfrac{7xy^2 \\cdot 3x^2}{7xy^2 \\cdot 2y^4}$\n$=\\dfrac{3x^2}{2y^4}$\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001484",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây **không** phải là phân thức?",
+  "lua_chon": [
+   "$\\dfrac{x+1}{2x-3}$",
+   "$\\dfrac{5xy}{x+y}$",
+   "$x^2+2xy$",
+   "$\\dfrac{\\sqrt{x}}{x-8}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức là biểu thức dạng $\\dfrac{A}{B}$ với $A$, $B$ là các đa thức và $B$ khác đa thức $0$.\n**Bước 1.** Nhắc lại định nghĩa phân thức đại số và nhớ rằng mỗi đa thức cũng là một phân thức (mẫu bằng $1$).\n**Bước 2.** Kiểm tra tử và mẫu của từng phương án có phải đa thức hay không.\n**Bước 3.** Loại phương án có tử hoặc mẫu chứa căn của biến, vì đó không phải đa thức.\n**Phần 2. Trình bày**\nCác biểu thức ở A, B có tử và mẫu đều là đa thức nên là phân thức.\n$x^2+2xy$ là đa thức nên cũng là phân thức (mẫu bằng $1$).\nBiểu thức $\\dfrac{\\sqrt{x}}{x-8}$ có tử $\\sqrt{x}$ không phải là đa thức nên không phải là phân thức.\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000002279",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x-3}{x+2}$ và $B=\\dfrac{6-7x}{x^2-4}+\\dfrac{3}{x+2}-\\dfrac{x}{2-x}$.\na) Tìm ĐKXĐ của $B$ và rút gọn $B$.\nb) Cho $A=\\dfrac{1}{2}$. Khi đó hãy tính giá trị của $B$.\nc) Đặt $M=\\dfrac{A}{B}$. Tìm các giá trị của $x$ để $|M|=-M$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa $B$ về một phân thức đơn giản nhờ đổi $\\dfrac{x}{2-x}$ thành $-\\dfrac{x}{x-2}$; ý c dùng tính chất $|M|=-M$ chỉ xảy ra khi $M$ không dương.\n**Bước 1.** Ý a: tìm các giá trị làm các mẫu bằng $0$; đổi dấu để các mẫu đều có thừa số $x-2$ hoặc $x+2$, quy đồng và rút gọn.\n**Bước 2.** Ý b: từ $A=\\dfrac{1}{2}$ giải ra $x$ bằng cách nhân chéo, kiểm tra điều kiện rồi thay vào $B$ đã rút gọn.\n**Bước 3.** Ý c: lập $M=\\dfrac{A}{B}$ và rút gọn, rồi nhắc lại $|M|=-M$ khi và chỉ khi $M \\le 0$.\n**Bước 4.** Ý c (tiếp): xét dấu của thương $\\dfrac{x-3}{x}$: nó không dương khi tử và mẫu trái dấu hoặc tử bằng $0$, sau cùng đối chiếu điều kiện xác định.\n**Phần 2. Trình bày* …"
+ },
+ {
+  "ma_cau": "T1080000001490",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào dưới đây **không** phải là phân thức đại số?",
+  "lua_chon": [
+   "$2y^2-3$",
+   "$x+1$",
+   "$\\dfrac{5-x}{x+1}$ (với $x\\ne -1$)",
+   "$\\dfrac{x-3}{\\sqrt{x}}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức có tử và mẫu đều là đa thức; đa thức cũng là phân thức.\n**Bước 1.** Nhắc lại định nghĩa phân thức đại số.\n**Bước 2.** Kiểm tra tử và mẫu của từng phương án có phải là đa thức hay không.\n**Bước 3.** Loại phương án có căn của biến nằm trong mẫu hoặc tử.\n**Phần 2. Trình bày**\n$2y^2-3$ và $x+1$ là các đa thức nên là phân thức (mẫu bằng $1$).\n$\\dfrac{5-x}{x+1}$ có tử, mẫu là đa thức nên là phân thức.\n$\\dfrac{x-3}{\\sqrt{x}}$ có mẫu $\\sqrt{x}$ không phải là đa thức nên không phải là phân thức.\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001204",
+  "loai": "trac_nghiem",
+  "de": "Phân thức đối của phân thức $\\dfrac{3}{x-2}$ là:",
+  "lua_chon": [
+   "$\\dfrac{-3}{x-2}$",
+   "$\\dfrac{-3}{2-x}$",
+   "$\\dfrac{x-2}{3}$",
+   "$-\\dfrac{3}{2-x}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức đối của $\\dfrac{A}{B}$ là $-\\dfrac{A}{B}=\\dfrac{-A}{B}=\\dfrac{A}{-B}$, tức là đổi dấu **đúng một lần**; đổi dấu hai lần (cả tử lẫn mẫu, hoặc dấu trước phân thức cùng với mẫu) thì lại được chính phân thức ban đầu.\n**Bước 1.** Viết phân thức đối là phân thức đã cho nhân với $-1$, tức là đặt dấu trừ phía trước.\n**Bước 2.** Đưa dấu trừ vào tử thức để được phân thức có cùng mẫu thức với phân thức đã cho.\n**Bước 3.** Với các phương án đổi dấu cả tử lẫn mẫu, đổi mẫu $2-x$ về $x-2$ để xem phương án đó có thực sự là phân thức đối không.\n**Chú ý:** $\\dfrac{-3}{2-x}=\\dfrac{3}{x-2}$ nên phương án đổi dấu cả hai phía lại chính là phân thức đã cho.\n**Phần 2. T …"
+ },
+ {
+  "ma_cau": "T1080000002180",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+2}{x+3}-\\dfrac{5}{x^2+x-6}+\\dfrac{1}{2-x}$.\na. Tìm điều kiện của $x$ để $A$ có nghĩa.\nb. Rút gọn $A$.\nc. Tìm $x$ để $A=-\\dfrac{3}{4}$.\nd. Tìm $x$ để biểu thức $A$ có giá trị nguyên.\ne. Tính giá trị của biểu thức $A$ khi $x^2-9=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích $x^2+x-6=(x+3)(x-2)$ để có mẫu thức chung, rút gọn $A$ rồi dùng phân thức gọn cho các ý sau.\n**Bước 1.** Ý a và b: phân tích mẫu thứ hai bằng cách tách hạng tử, tìm điều kiện, quy đồng với mẫu thức chung $(x+3)(x-2)$ và rút gọn.\n**Bước 2.** Ý c: cho phân thức gọn bằng $-\\dfrac{3}{4}$, nhân chéo giải tìm $x$ rồi đối chiếu điều kiện.\n**Bước 3.** Ý d: tách phân thức gọn thành một số nguyên cộng với phân thức có tử là số, rồi tìm $x$ để mẫu là ước của tử.\n**Bước 4.** Ý e: giải $x^2-9=0$ bằng hằng đẳng thức, loại giá trị không thoả điều kiện rồi thay giá trị còn lại.\n**Chú ý:** hai nghiệm của $x^2-9=0$ là $x=3$ và $x=-3$ nhưng chỉ một giá trị thoả điề …"
+ },
+ {
+  "ma_cau": "T1080000001505",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{x}{x+2}+\\dfrac{4x+4}{x(x+2)}\\right):\\dfrac{x+2}{2}$ ($x\\ne 0$, $x\\ne -2$).\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** gộp hai phân thức trong ngoặc trước, tử thức có dạng bình phương nên rút gọn được, rồi mới chia.\n**Bước 1.** Ý a: quy đồng hai phân thức trong ngoặc về mẫu chung $x(x+2)$ và cộng các tử.\n**Bước 2.** Nhận ra tử thức là hằng đẳng thức bình phương của một tổng rồi rút gọn nhân tử chung.\n**Bước 3.** Đổi phép chia thành nhân với phân thức nghịch đảo và rút gọn để được biểu thức $A$ đơn giản.\n**Bước 4.** Ý b: đề không cho giá trị cụ thể của $x$, nên chỉ dùng được biểu thức rút gọn để nói giá trị của $A$ phụ thuộc $x$ thế nào (khi có $x$ thoả điều kiện thì thay vào biểu thức gọn).\n**Phần 2. Trình bày**\nLưu ý: đề sai — ý b không cho giá trị của $x$ nên không tính  …"
+ },
+ {
+  "ma_cau": "T1080000001936",
+  "loai": "tu_luan",
+  "de": "$A=\\dfrac{x}{x^2-4}-\\dfrac{2}{2-x}-\\dfrac{3}{x+2}$ và $B=\\dfrac{(x-2)^2}{10}$ (với $x\\neq2$; $x\\neq-2$)\na) Tính giá trị biểu thức $B$ khi $x=5$.\nb) Chứng minh $A=\\dfrac{10}{(x-2)(x+2)}$.\nc) Tìm các giá trị nguyên của $x$ để biểu thức $P=A\\cdot B$ có giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi dấu phân thức có mẫu $2-x$ để mọi mẫu đều chứa $(x-2)$ hoặc $(x+2)$; ý c rút gọn $P=\\dfrac{x-2}{x+2}$ rồi tách thành $1-\\dfrac{4}{x+2}$.\n**Bước 1.** Ý a: kiểm tra $x=5$ thỏa điều kiện rồi thay vào biểu thức $B$.\n**Bước 2.** Ý b: đổi dấu để phân thức $\\dfrac{2}{2-x}$ có mẫu là $x-2$, phân tích $x^2-4=(x-2)(x+2)$ rồi quy đồng.\n**Bước 3.** Ý b: cộng trừ các tử thức sau khi quy đồng và thu gọn về $10$.\n**Bước 4.** Ý c: nhân $A$ với $B$ rồi rút gọn nhân tử chung, sau đó tách phân thức thành một số nguyên cộng một phân thức có tử là hằng số.\n**Bước 5.** Ý c: để $P$ nguyên thì $x+2$ là ước của hằng số ở tử, liệt kê rồi loại giá trị không thỏa điều kiện.\n**Phầ …"
+ },
+ {
+  "ma_cau": "T1080000001119",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $B=\\dfrac{3x^2-14x+17}{x^2-4x+4}$.",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mẫu là $(x-2)^2$ nên viết tử theo $(x-2)$, chia ra rồi đặt $y=\\dfrac{1}{x-2}$ để được một tam thức bậc hai theo $y$ và hoàn thành bình phương.\n**Bước 1.** Nhận ra mẫu là một bình phương, từ đó có điều kiện $x\\ne 2$, rồi viết tử $3x^2-14x+17$ dưới dạng $3(x-2)^2+m(x-2)+n$ để so với mẫu.\n**Bước 2.** Chia từng hạng tử của tử cho mẫu $(x-2)^2$ để $B$ được viết thành tổng của một số và các phân thức có mẫu là $(x-2)$.\n**Bước 3.** Đặt $y=\\dfrac{1}{x-2}$ để $B$ trở thành một tam thức bậc hai theo $y$.\n**Bước 4.** Hoàn thành bình phương cho tam thức đó, dùng $(y-1)^2\\ge 0$ để chặn dưới giá trị của $B$.\n**Bước 5.** Tìm giá trị $y$ làm dấu bằng xảy ra, suy ra $x$ và …"
+ },
+ {
+  "ma_cau": "T1080000002459",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức sau: $\\dfrac{x^2-xy-x+y}{x^2+xy-x-y}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích tử và mẫu bằng phương pháp nhóm hạng tử, hai biểu thức đều có nhân tử chung $(x-1)$.\n**Bước 1.** Nhóm các hạng tử của tử thành hai nhóm và đặt nhân tử chung ở mỗi nhóm.\n**Bước 2.** Làm tương tự với mẫu, chú ý đặt $-1$ ở nhóm sau để có nhân tử $(x+y)$.\n**Bước 3.** Chia cả tử và mẫu cho nhân tử chung $(x-1)$ rồi viết kết quả.\n**Phần 2. Trình bày**\nĐiều kiện: $x \\neq 1$ và $x \\neq -y$.\n$\\dfrac{x^2-xy-x+y}{x^2+xy-x-y}=\\dfrac{x(x-y)-(x-y)}{x(x+y)-(x+y)}$\n$=\\dfrac{(x-y)(x-1)}{(x+y)(x-1)}$\n$=\\dfrac{x-y}{x+y}$"
+ },
+ {
+  "ma_cau": "T1080000002467",
+  "loai": "tu_luan",
+  "de": "Một tổ sản xuất theo kế hoạch phải may $600$ chiếc khẩu trang trong thời gian qui định. Do tăng năng suất lao động, mỗi giờ tổ sản xuất đó may được nhiều hơn kế hoạch $20$ chiếc. Gọi $x$ là số khẩu trang mà tổ sản xuất phải may trong mỗi giờ theo kế hoạch ($x \\in \\mathbb{N}^*$; $x<600$). Viết biểu thức biểu thị theo $x$:\na) Thời gian tổ sản xuất phải hoàn thành công việc theo kế hoạch.\nb) Thời gian tổ sản xuất đã hoàn thành công việc theo thực tế.\nc) Thời gian tổ sản xuất hoàn thành công việc trước kế hoạch.\nd) Giả sử mỗi giờ họ dự định may $80$ chiếc khẩu trang. Tính thời gian thực tế để tổ đó hoàn thành công việc.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thời gian bằng khối lượng công việc chia cho năng suất mỗi giờ; thời gian hoàn thành trước kế hoạch là hiệu của thời gian kế hoạch và thời gian thực tế.\n**Bước 1.** Ý a, b: xác định năng suất theo kế hoạch ($x$ chiếc/giờ) và năng suất thực tế ($x+20$ chiếc/giờ), rồi lấy $600$ chia cho từng năng suất.\n**Bước 2.** Ý c: lấy thời gian theo kế hoạch trừ thời gian thực tế, quy đồng hai phân thức rồi rút gọn tử.\n**Bước 3.** Ý d: thay $x=80$ vào biểu thức thời gian thực tế ở ý b.\n**Phần 2. Trình bày**\na) Thời gian tổ sản xuất phải hoàn thành công việc theo kế hoạch là $\\dfrac{600}{x}$ (giờ).\nb) Theo thực tế mỗi giờ may được $x+20$ chiếc, nên thời gian hoàn thành t …"
+ },
+ {
+  "ma_cau": "T1080000001483",
+  "loai": "trac_nghiem",
+  "de": "Rút gọn phân thức $\\dfrac{3x^2y}{6xy^2}$ được kết quả là:",
+  "lua_chon": [
+   "$\\dfrac{x}{y}$",
+   "$\\dfrac{x}{2y}$",
+   "$\\dfrac{x}{3y}$",
+   "$\\dfrac{3x}{2y}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn phân thức bằng cách chia cả tử và mẫu cho nhân tử chung (hệ số lẫn biến).\n**Bước 1.** Tìm ước chung lớn nhất của hai hệ số $3$ và $6$.\n**Bước 2.** Với mỗi biến, chia cho luỹ thừa có số mũ nhỏ hơn ở cả tử và mẫu.\n**Bước 3.** Viết phân thức còn lại và so với các phương án.\n**Phần 2. Trình bày**\n$\\dfrac{3x^2y}{6xy^2}=\\dfrac{3xy \\cdot x}{3xy \\cdot 2y}=\\dfrac{x}{2y}$\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000001067",
+  "loai": "trac_nghiem",
+  "de": "Cho phân thức $\\dfrac{x+2}{x-3}$. Điều kiện của $x$ để phân thức xác định là:",
+  "lua_chon": [
+   "$x\\ne -2$",
+   "$x\\ne 0$",
+   "$x\\ne 3$",
+   "$x\\ne -2;\\ x\\ne 3$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức xác định khi mẫu thức khác $0$; tử thức không ảnh hưởng đến điều kiện xác định.\n**Bước 1.** Xác định mẫu thức của phân thức đã cho.\n**Bước 2.** Viết điều kiện mẫu thức khác $0$ và giải để tìm giá trị $x$ bị loại.\n**Bước 3.** Đối chiếu với các phương án, chú ý phương án nào có thêm điều kiện cho tử thức.\n**Chú ý:** giá trị làm tử thức bằng $0$ vẫn cho phân thức xác định (khi đó phân thức bằng $0$), nên không bị loại.\n**Phần 2. Trình bày**\nPhân thức $\\dfrac{x+2}{x-3}$ xác định khi $x-3\\ne 0$.\nChuyển vế: $x\\ne 3$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002067",
+  "loai": "tu_luan",
+  "de": "Cho $a+b+c=0$ và $a,b,c\\ne 0$. Rút gọn $A=\\dfrac{ab}{a^2+b^2-c^2}+\\dfrac{bc}{b^2+c^2-a^2}+\\dfrac{ac}{c^2+a^2-b^2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** từ $a+b+c=0$ suy ra $a+b=-c$ rồi thay vào mỗi mẫu số để mẫu số trở thành bội của tích ở tử số.\n**Bước 1.** Từ $a+b+c=0$ viết $c=-(a+b)$ rồi bình phương hai vế để có $c^2$.\n**Bước 2.** Thay vào $a^2+b^2-c^2$ để tính mẫu số thứ nhất, làm tương tự cho hai mẫu số còn lại.\n**Bước 3.** Rút gọn từng phân số rồi cộng ba kết quả.\n**Phần 2. Trình bày**\nTừ $a+b+c=0$ ta có $a+b=-c$, suy ra $(a+b)^2=c^2$.\nDo đó $a^2+b^2-c^2=a^2+b^2-(a+b)^2=-2ab$.\nChứng minh tương tự: $b^2+c^2-a^2=-2bc$ và $c^2+a^2-b^2=-2ca$.\nVì $a,b,c\\ne 0$ nên các mẫu số đều khác $0$.\n$A=\\dfrac{ab}{-2ab}+\\dfrac{bc}{-2bc}+\\dfrac{ac}{-2ca}=-\\dfrac12-\\dfrac12-\\dfrac12=-\\dfrac32$\nVậy $A=-\\dfrac32$."
+ },
+ {
+  "ma_cau": "T1080000002456",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{9-x^2}{x}:(x-3)=1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phép chia thành nhân với nghịch đảo, phân tích $9-x^2$ để rút gọn thừa số $(x-3)$, rồi mới giải.\n**Bước 1.** Nêu điều kiện: mẫu $x$ khác $0$ và số chia $x-3$ khác $0$.\n**Bước 2.** Đổi phép chia thành phép nhân với nghịch đảo và phân tích $9-x^2$ thành tích.\n**Bước 3.** Rút gọn thừa số chung $(x-3)$ ở tử và mẫu, đưa vế trái về một phân thức gọn.\n**Bước 4.** Nhân chéo, giải tìm $x$ và đối chiếu điều kiện.\n**Phần 2. Trình bày**\nĐiều kiện: $x \\neq 0$ và $x-3 \\neq 0$, tức $x \\neq 0$ và $x \\neq 3$.\n$\\dfrac{9-x^2}{x}:(x-3)=1$\n$\\dfrac{(3-x)(3+x)}{x(x-3)}=1$\n$\\dfrac{-(x-3)(x+3)}{x(x-3)}=1$\n$\\dfrac{-(x+3)}{x}=1$\n$-(x+3)=x$\n$-x-3=x$\n$-2x=3$\n$x=\\dfrac{-3}{2}$ (thoả mã …"
+ },
+ {
+  "ma_cau": "T1080000001118",
+  "loai": "tu_luan",
+  "de": "Chị Nga cần phải làm 60 sản phẩm trong một số ngày theo quy định. Nhưng thực tế vì có thêm người hỗ trợ nên mỗi ngày chị Nga đã làm được thêm 2 sản phẩm và làm thêm được 10 sản phẩm nữa. Gọi $x$ là số sản phẩm mỗi ngày chị Nga phải làm theo dự định. Viết công thức biểu thị theo $x$:\na) Thời gian chị Nga hoàn thành công việc theo dự định.\nb) Thời gian chị Nga hoàn thành công việc theo thực tế.\nc) Tỉ số giữa thời gian hoàn thành công việc theo dự định và thời gian hoàn thành công việc theo thực tế.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thời gian bằng tổng số sản phẩm chia cho số sản phẩm làm mỗi ngày; thực tế thay đổi cả tổng số sản phẩm lẫn năng suất mỗi ngày.\n**Bước 1.** Ý a: theo dự định, lấy tổng số sản phẩm chia cho số sản phẩm làm mỗi ngày là $x$.\n**Bước 2.** Ý b: tìm số sản phẩm mỗi ngày và tổng số sản phẩm thực tế, rồi lập phân thức chỉ thời gian tương tự ý a.\n**Bước 3.** Ý c: lập tỉ số hai thời gian, tức là chia phân thức của ý a cho phân thức của ý b.\n**Bước 4.** Đổi phép chia phân thức thành phép nhân với phân thức nghịch đảo rồi rút gọn thừa số chung.\n**Chú ý:** các biểu thức chỉ có nghĩa khi $x>0$ (số sản phẩm mỗi ngày là số dương).\n**Phần 2. Trình bày**\na) Thời gian chị Nga …"
+ }
+]

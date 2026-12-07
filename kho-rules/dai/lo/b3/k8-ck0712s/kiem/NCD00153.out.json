@@ -1,0 +1,9 @@
+[
+ {"ma_cau": "T1080000001448", "dang_bai_id": "NDB00680", "chac": "cao", "ly_do": "Một biến, hai khối nhân đơn/đa thức trừ nhau rồi thu gọn, không HĐT."},
+ {"ma_cau": "T1080000001680", "dang_bai_id": "NDB00680", "chac": "cao", "ly_do": "Một biến, hai tích nhị thức trừ nhau cộng hạng tử rồi thu gọn, không HĐT."},
+ {"ma_cau": "T1080000002315", "dang_bai_id": "NDB00680", "chac": "cao", "ly_do": "Một biến, ba khối nhân đa thức rồi thu gọn ra hằng số, không HĐT."},
+ {"ma_cau": "T1080000002209", "dang_bai_id": "NDB00681", "chac": "cao", "ly_do": "Hai biến x, y; hai khối đơn thức nhân đa thức rồi thu gọn."},
+ {"ma_cau": "T1080000001302", "dang_bai_id": "NDB00668", "chac": "cao", "ly_do": "Hỏi biểu thức nào không phải đa thức, biến ở mẫu bị loại."},
+ {"ma_cau": "T1080000002250", "dang_bai_id": "NDB00670", "chac": "cao", "ly_do": "Hỏi bậc của A−B; mục C #5 chốt bậc A±B vào 00670."},
+ {"ma_cau": "T1080000001618", "dang_bai_id": "NDB00686", "chac": "cao", "ly_do": "Tìm x, tích hai ngoặc cùng chứa x, x² triệt tiêu ra bậc nhất, không HĐT."}
+]

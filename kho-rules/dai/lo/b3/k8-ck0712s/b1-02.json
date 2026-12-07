@@ -1,0 +1,1477 @@
+[
+ {
+  "ma_cau": "T1080000001149",
+  "loai": "trac_nghiem",
+  "de": "Trong biểu thức $x^2+6xy+\\ldots=(x+3y)^2$, đơn thức còn thiếu tại \"$\\ldots$\" là:",
+  "lua_chon": [
+   "$9y^2$",
+   "$3y^2$",
+   "$9y$",
+   "$6y^2$"
+  ],
+  "dap_an": "A",
+  "moc": "vế phải là bình phương của một tổng, nên vế trái phải có dạng $A^2+2AB+B^2$."
+ },
+ {
+  "ma_cau": "T1080000002148",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3y^2-3z^2+3x^2+6xy$.",
+  "moc": "các hệ số đều chia hết cho 3 và ba hạng tử $x^2$, $2xy$, $y^2$ ghép thành bình phương của một tổng."
+ },
+ {
+  "ma_cau": "T1080000002222",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $x^2+9-4y^2+6x$",
+  "moc": "sắp xếp lại để $x^2+6x+9$ thành bình phương của một tổng, rồi dùng hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001472",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN hoặc GTNN của biểu thức sau: $-x^2+6x-11$",
+  "moc": "hệ số của $x^2$ âm nên đặt dấu trừ làm nhân tử chung, đưa về bình phương rồi đánh giá theo chiều ngược lại."
+ },
+ {
+  "ma_cau": "T1080000002316",
+  "loai": "tra_loi_ngan",
+  "de": "Thu gọn biểu thức: $(6x+1)^2+(6x-1)^2-2(1+6x)(6x-1)$",
+  "dap_an": "4",
+  "moc": "biểu thức có dạng $A^2+B^2-2AB$ với $A=6x+1$ và $B=6x-1$, chính là bình phương của một hiệu."
+ },
+ {
+  "ma_cau": "T1080000002259",
+  "loai": "tu_luan",
+  "de": "Tính: $(x^2+1)(5-x)$",
+  "moc": "nhân đa thức với đa thức: nhân **từng hạng tử** của đa thức này với **từng hạng tử** của đa thức kia rồi cộng lại."
+ },
+ {
+  "ma_cau": "T1080000002325",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $a^3-3a+3b-b^3$",
+  "moc": "ghép $a^3-b^3$ thành hiệu hai lập phương và $-3a+3b$ thành $-3(a-b)$ để có nhân tử chung $a-b$."
+ },
+ {
+  "ma_cau": "T1080000002470",
+  "loai": "tu_luan",
+  "de": "Hai vòi nước cùng chảy vào một bể không có nước thì sau $1$ giờ $30$ phút sẽ đầy bể. Giả sử mở vòi một trong $15$ phút rồi khóa lại và mở vòi hai trong $20$ phút. Gọi $x$ (h) ($x>1{,}5$) là thời gian một mình vòi một chảy để đầy bể. Hãy viết phân thức biểu thị theo $x$:\na) Lượng nước vòi một chảy vào bể trong $15$ phút.\nb) Lượng nước vòi hai chảy vào bể trong $20$ phút.\nc) Lượng nước cả hai vòi cùng chảy vào bể trong thời gian trên.",
+  "moc": "coi cả bể là $1$ đơn vị công việc; mỗi giờ vòi một chảy được $\\dfrac{1}{x}$ bể, hai vòi cùng chảy được $\\dfrac{1}{1{,}5}$ bể, từ đó suy ra phần của vòi hai."
+ },
+ {
+  "ma_cau": "T1080000001910",
+  "loai": "tu_luan",
+  "de": "Cho bảng thống kê về tỉ lệ phần trăm yêu thích môn học của lớp 8C.\nMôn học yêu thích: Toán; Văn; Anh; Khoa học.\nTỉ lệ phần trăm: 30%; 25%; 20%; 25%.\na) Vẽ biểu đồ cột thể hiện bảng thống kê trên.\nb) Vẽ biểu đồ quạt tròn thể hiện bảng thống kê trên.\nc) Có nhận xét gì về việc so sánh hai biểu đồ trên và việc bảng thống kê cho tỉ lệ phần trăm nhưng lại được biểu thị trên biểu đồ cột.",
+  "moc": "biểu đồ cột so sánh độ lớn từng môn, biểu đồ quạt tròn cho thấy mỗi môn chiếm bao nhiêu phần của cả lớp (tổng 100%)."
+ },
+ {
+  "ma_cau": "T1080000001560",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $8x^2+30x+7=0$.",
+  "moc": "phân tích vế trái thành tích bằng cách tách hạng tử $30x$, rồi dùng tích bằng $0$."
+ },
+ {
+  "ma_cau": "T1080000002327",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $9-6y+y^2-4x^2$",
+  "moc": "ba hạng tử $9-6y+y^2$ là bình phương của một hiệu, sau đó còn lại hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000002424",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x+1}{2x+6}+\\dfrac{2x+3}{x^2+3x}$",
+  "moc": "hai mẫu thức khác nhau: phải phân tích mẫu thành nhân tử để tìm mẫu thức chung, quy đồng rồi cộng."
+ },
+ {
+  "ma_cau": "T1080000001843",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số thực $a$, $b$, $c$ thoả mãn $a+b+c=0$. Tính giá trị biểu thức: $M=\\dfrac{a^2}{(a-b)(a-c)}+\\dfrac{b^2}{(b-a)(b-c)}+\\dfrac{c^2}{(c-a)(c-b)}$",
+  "dap_an": "1",
+  "moc": "đổi dấu các thừa số ở mẫu để cả ba phân thức có chung mẫu $(a-b)(b-c)(c-a)$, rồi phân tích tử thức thành nhân tử."
+ },
+ {
+  "ma_cau": "T1080000002254",
+  "loai": "trac_nghiem",
+  "de": "Cho $x^3+12x^2+48x+64=(x+a)^3$. Giá trị của $a$ là",
+  "lua_chon": [
+   "$4$",
+   "$-4$",
+   "$64$",
+   "$-64$"
+  ],
+  "dap_an": "A",
+  "moc": "vế trái có dạng khai triển của lập phương một tổng: $(A+B)^3=A^3+3A^2B+3AB^2+B^3$."
+ },
+ {
+  "ma_cau": "T1080000002191",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả cặp số nguyên $(x,\\ y)$ thỏa mãn đẳng thức: $xy+2x-2y-21=0$.",
+  "moc": "đưa đẳng thức về dạng một tích hai thừa số nguyên bằng một số nguyên, rồi xét các ước của số đó."
+ },
+ {
+  "ma_cau": "T1080000001478",
+  "loai": "tu_luan",
+  "de": "Biểu đồ (H.5.20) cho biết cơ cấu GDP của Việt Nam năm 2021. Dựa vào biểu đồ em hãy cho biết lĩnh vực nào đóng góp nhiều nhất vào GDP, với bao nhiêu phần trăm?",
+  "moc": "trong biểu đồ hình quạt tròn, lĩnh vực đóng góp nhiều nhất là phần có hình quạt lớn nhất, ứng với tỉ lệ phần trăm lớn nhất.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002403",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-a^2(3a-5)+4a(a^2-a)$",
+  "moc": "bỏ hai dấu ngoặc bằng cách nhân đơn thức với đa thức, rồi cộng các hạng tử đồng dạng."
+ },
+ {
+  "ma_cau": "T1080000001613",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $x^3-3x^2+6x-8=0$",
+  "dap_an": "2",
+  "moc": "nhóm $x^3-8$ (hiệu hai lập phương) với $-3x^2+6x$ (có nhân tử chung) để cùng xuất hiện thừa số $x-2$."
+ },
+ {
+  "ma_cau": "T1080000001662",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng với $\\forall x\\in\\mathbb{Q}$ thì giá trị biểu thức $A=(x+1)(x+2)(x+3)(x+4)+1$ là bình phương của một số hữu tỉ.",
+  "moc": "nhân cặp thừa số có tổng hai hạng tử tự do bằng nhau ($1+4=2+3$) để xuất hiện cùng một biểu thức, rồi đặt biểu thức đó làm biến mới."
+ },
+ {
+  "ma_cau": "T1080000001715",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^3-3x^2-4x+12$",
+  "moc": "ghép các hạng tử thành từng nhóm sao cho mỗi nhóm phân tích được (đặt nhân tử chung hoặc dùng hằng đẳng thức) và các nhóm cùng xuất hiện một nhân tử."
+ },
+ {
+  "ma_cau": "T1080000001268",
+  "loai": "tu_luan",
+  "de": "Bác Minh gửi tiết kiệm $300$ triệu đồng kì hạn $12$ tháng. Hãy tính số tiền lãi bác Minh nhận được sau $2$ năm. Biết lãi suất năm thứ nhất là $5\\%$, lãi suất năm thứ hai là $6\\%$ và hết năm thứ nhất bác Minh không rút lãi mà tiếp tục gửi cho năm thứ hai.",
+  "moc": "lãi năm thứ hai được tính trên số tiền gốc cộng với lãi năm thứ nhất, không phải trên $300$ triệu ban đầu."
+ },
+ {
+  "ma_cau": "T1080000001872",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x^4-6x^3+3x^2$.",
+  "moc": "đặt nhân tử chung $3x^2$ trước, phần còn lại trong ngoặc là một hằng đẳng thức."
+ },
+ {
+  "ma_cau": "T1080000002020",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức sau thành nhân tử: $x^3-4x^2+4x-9xy^2$",
+  "moc": "đặt $x$ làm nhân tử chung, trong ngoặc nhóm ba hạng tử đầu thành bình phương rồi dùng hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T108000000435",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $3x^3y^3-4x^2y^2-xy$ chia hết cho đơn thức nào sau đây?",
+  "lua_chon": [
+   "$2xy^2$",
+   "$-xyz$",
+   "$\\dfrac{5}{2}yx^2$",
+   "$2xy$"
+  ],
+  "dap_an": "D",
+  "moc": "đa thức chia hết cho đơn thức khi **mọi hạng tử** của đa thức đều chia hết cho đơn thức đó; hạng tử khó chia nhất là $-xy$."
+ },
+ {
+  "ma_cau": "T1080000001447",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(2x-1)(x^2+5-4)$",
+  "moc": "thu gọn ngoặc thứ hai trước khi nhân sẽ làm phép nhân đa thức ngắn hơn."
+ },
+ {
+  "ma_cau": "T1080000002025",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $3(5x-1)-x(x-2)+x^2-13x=7$",
+  "moc": "bỏ ngoặc ở vế trái, các hạng tử $x^2$ triệt tiêu nên còn một biểu thức bậc nhất theo $x$."
+ },
+ {
+  "ma_cau": "T1080000001558",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $2x(x-2)^2-(2-x)^3=0$.",
+  "moc": "$(2-x)^3=-(x-2)^3$, nên hai hạng tử có nhân tử chung $(x-2)^2$."
+ },
+ {
+  "ma_cau": "T1080000001964",
+  "loai": "tu_luan",
+  "de": "Khai triển các hằng đẳng thức sau: $\\left(\\dfrac x2-2y\\right)^2$",
+  "moc": "nhận ra bình phương của một hiệu với hạng tử đầu là phân số."
+ },
+ {
+  "ma_cau": "T1080000002235",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn các biểu thức sau: $A=\\left(\\dfrac{x}{xy-y^2}+\\dfrac{2x-y}{xy-x^2}\\right)\\cdot\\dfrac{x^2y-xy^2}{x^2-2xy+y^2}$",
+  "dap_an": "1",
+  "moc": "phân tích tất cả các mẫu thành nhân tử trước ($xy-x^2=-x(x-y)$), cộng hai phân thức trong ngoặc rồi nhân và rút gọn."
+ },
+ {
+  "ma_cau": "T1080000001643",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^3-4x^2y+4xy^2$.",
+  "moc": "đặt $x$ làm nhân tử chung, phần trong ngoặc là bình phương của một hiệu."
+ },
+ {
+  "ma_cau": "T1080000002003",
+  "loai": "tra_loi_ngan",
+  "de": "Tính nhanh giá trị biểu thức: $A=x^2+4y^2-4xy$ tại $x=18$; $y=4$",
+  "dap_an": "100",
+  "moc": "biểu thức là bình phương của một hiệu nên viết gọn trước rồi mới thay số."
+ },
+ {
+  "ma_cau": "T1080000002328",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $25x^2-y^2+4y-4$",
+  "moc": "nhóm ba hạng tử cuối $-y^2+4y-4=-(y-2)^2$ để đưa về hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T108000000276",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A=(3x-1)(3x-4)-3x(3x-5)-5$. Chứng tỏ giá trị của đa thức $A$ không phụ thuộc vào biến $x$.",
+  "moc": "\"không phụ thuộc vào biến\" nghĩa là sau khi thu gọn, **mọi hạng tử chứa $x$ đều triệt tiêu**, chỉ còn lại một số."
+ },
+ {
+  "ma_cau": "T1080000001680",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $(7x-3)(2x+1)-(5x-3)(x+4)-9x^2+18x$",
+  "moc": "khai triển từng tích và từng luỹ thừa bằng quy tắc nhân đa thức hoặc hằng đẳng thức, bỏ ngoặc đúng dấu rồi gộp các hạng tử đồng dạng."
+ },
+ {
+  "ma_cau": "T1080000001443",
+  "loai": "trac_nghiem",
+  "de": "Thống kê tỉ lệ % kết quả cuối năm của lớp 8A được cho trong bảng sau:\nXếp loại học lực: Tốt — 15%; Khá — 35%; Đạt — 42%; Chưa đạt — 8%.\nLoại học lực từ đạt trở lên chiếm bao nhiêu %?",
+  "lua_chon": [
+   "$42\\%$",
+   "$50\\%$",
+   "$77\\%$",
+   "$92\\%$"
+  ],
+  "dap_an": "D",
+  "moc": "\"từ đạt trở lên\" gồm cả ba loại Đạt, Khá, Tốt; tỉ lệ cần tìm là tổng ba tỉ lệ đó."
+ },
+ {
+  "ma_cau": "T1080000001239",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức sau $3x^2y-\\dfrac{1}{4}xy^2$ khi $x=-2$, $y=\\dfrac{1}{3}$.",
+  "moc": "biểu thức đã là đa thức thu gọn nên thay thẳng giá trị của $x$, $y$ vào; điều quan trọng là xử lí đúng dấu của số âm."
+ },
+ {
+  "ma_cau": "T1080000002105",
+  "loai": "tu_luan",
+  "de": "Chứng minh các biểu thức sau không âm với mọi $x$:\na) $x^2-8x+20$\nb) $4x^2-12x+11$\nc) $x^2-x+1$\nd) $x^2-2x+y^2+4y+6$\ne) $x^2+5y^2+2x+6y+34$\nf) $(15x-1)^2+3(7x+3)(x+1)-(x^2-73)$",
+  "moc": "đưa mỗi biểu thức về dạng tổng các bình phương cộng một hằng số dương để thấy nó luôn lớn hơn hoặc bằng số đó."
+ },
+ {
+  "ma_cau": "T108000000443",
+  "loai": "tu_luan",
+  "de": "Tìm đa thức $M$, biết $M+(x^2-2xy+3)=x^2-xy+7$.",
+  "moc": "$M$ là số hạng chưa biết của một tổng, nên $M$ bằng tổng trừ đi số hạng đã biết."
+ },
+ {
+  "ma_cau": "T1080000001061",
+  "loai": "tu_luan",
+  "de": "Bạn Mai hiện có số tiền là $96\\,000$ đồng, bạn định sử dụng số tiền này để mua một số vở (như nhau), mỗi quyển vở bạn mua có giá $5\\,000$ đồng. Gọi $x$ là số quyển vở và $y$ là số tiền còn lại.\na) Lập hàm số của $y$ theo $x$.\nb) Sau khi mua $3$ quyển vở thì số tiền bạn Mai còn lại là bao nhiêu?\nc) Nếu bạn Mai mua $21$ quyển vở thì số tiền của Mai có đủ để trả không?",
+  "moc": "số tiền còn lại bằng số tiền có trừ đi tiền đã tiêu, mà tiền đã tiêu bằng giá một quyển nhân với số quyển."
+ },
+ {
+  "ma_cau": "T1080000002258",
+  "loai": "tu_luan",
+  "de": "Tính: $x^2(x-2x^3)$",
+  "moc": "nhân đơn thức với đa thức: nhân đơn thức với **từng hạng tử** của đa thức."
+ },
+ {
+  "ma_cau": "T1080000002256",
+  "loai": "trac_nghiem",
+  "de": "Viết $(3x-2)(9x^2+6x+4)$ dưới dạng hiệu.",
+  "lua_chon": [
+   "$27x^3+8$",
+   "$27x^3-8$",
+   "$27x^3+2$",
+   "$27x^3-2$"
+  ],
+  "dap_an": "B",
+  "moc": "tích $(A-B)(A^2+AB+B^2)$ bằng hiệu hai lập phương $A^3-B^3$."
+ },
+ {
+  "ma_cau": "T1080000002392",
+  "loai": "trac_nghiem",
+  "de": "Trong đẳng thức $\\dfrac{2x^2+1}{4x-1}=\\dfrac{8x^3+4x}{Q}$, $Q$ là đa thức",
+  "lua_chon": [
+   "$4x$",
+   "$4x^2$",
+   "$16x-4$",
+   "$16x^2-4x$"
+  ],
+  "dap_an": "D",
+  "moc": "hai phân thức bằng nhau và tử thức của vế phải là tử thức của vế trái nhân với một đa thức; mẫu thức cũng phải nhân với đa thức đó."
+ },
+ {
+  "ma_cau": "T1080000001111",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x-1}{x}$ và $B=\\dfrac{2x-4}{x^2-1}-\\dfrac{4}{x+1}+\\dfrac{x}{x-1}$ với $x\\ne \\pm 1$; $x\\ne 0$.\na) Tính giá trị của biểu thức $A$ khi $x=1{,}5$.\nb) Chứng tỏ rằng $B=\\dfrac{x}{x+1}$.\nc) Tìm số nguyên $x$ lớn nhất để biểu thức $P=A \\cdot B$ nhận giá trị nguyên.",
+  "moc": "ý a chỉ thay số; ý b quy đồng ba phân thức về mẫu chung $(x-1)(x+1)$ rồi rút gọn; ý c đưa $P$ về dạng \"một số nguyên cộng (một số nguyên chia cho $x+1$)\" để dùng điều kiện chia hết."
+ },
+ {
+  "ma_cau": "T1080000001920",
+  "loai": "trac_nghiem",
+  "de": "Trong các hàm số sau, hàm số bậc nhất là:",
+  "lua_chon": [
+   "$y=x+4$",
+   "$y=0x-7$",
+   "$y=-2x^2+3$",
+   "$y=\\dfrac{2}{x}+1$"
+  ],
+  "dap_an": "A",
+  "moc": "hàm số bậc nhất có dạng $y=ax+b$ với $a\\neq0$."
+ },
+ {
+  "ma_cau": "T1080000002400",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $3x^2(x^2-4x+6)$",
+  "moc": "đây là tích của một đơn thức với một đa thức nên nhân đơn thức với từng hạng tử trong ngoặc."
+ },
+ {
+  "ma_cau": "T1080000001280",
+  "loai": "trac_nghiem",
+  "de": "An đứng từ xa quan sát và ghi lại xem bạn nào đi sang đường sử dụng cầu vượt khi tan trường. Phương pháp An thu thập dữ liệu là gì?",
+  "lua_chon": [
+   "Quan sát.",
+   "Lập bảng hỏi",
+   "Từ nguồn có sẵn.",
+   "Phỏng vấn"
+  ],
+  "dap_an": "A",
+  "moc": "phân biệt phương pháp thu thập dữ liệu theo **cách người thu thập lấy thông tin**: tự nhìn và ghi lại, hay hỏi người khác, hay lấy từ tài liệu đã có."
+ },
+ {
+  "ma_cau": "T1080000002350",
+  "loai": "tu_luan",
+  "de": "Cho $x$, $y$ là các số thực thỏa mãn $x^2+y^2+xy-3x-3y+3=0$.\nChứng minh biểu thức $P=(3x+2y-6)^{1010}+(x+y+1)^{1011}+2021$ có giá trị là một số nguyên.",
+  "moc": "nhân điều kiện với $2$ rồi viết thành tổng ba bình phương bằng $0$, suy ra $x$ và $y$ đều bằng một số cụ thể."
+ },
+ {
+  "ma_cau": "T1080000002280",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+2}{x-2}-\\dfrac{x-2}{x+2}$ và $B=\\dfrac{-16}{x^2-4}$ với $(x \\neq \\pm 2)$.\na) Tìm $x$ để $A=B$.\nb) Tìm $x$ nguyên để $A$ nguyên.",
+  "moc": "quy đồng để $A$ có cùng mẫu $x^2-4$ với $B$; khi đó ý a chỉ còn so sánh tử, ý b dùng quan hệ chia hết với mẫu."
+ },
+ {
+  "ma_cau": "T1080000002161",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{1}{1-x}+\\dfrac{2x}{x^2-1}$.",
+  "moc": "đổi dấu mẫu $1-x$ thành $-(x-1)$ để mẫu thức chung gọn là $x^2-1=(x-1)(x+1)$."
+ },
+ {
+  "ma_cau": "T1080000002063",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $H=\\dfrac{x^2-x+1}{x^2+x+1}$",
+  "moc": "mẫu số $x^2+x+1$ luôn dương, rồi so sánh $H$ với hằng số bằng cách quy đồng để tử số là bình phương."
+ },
+ {
+  "ma_cau": "T1080000001170",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $P=x^3+y^3+xy$ khi $x+y=1$.",
+  "moc": "$x^3+y^3$ có thừa số $x+y$ mà đề cho $x+y=1$; thay vào thì $xy$ triệt tiêu, rồi đưa về một biến và **hoàn thành bình phương**."
+ },
+ {
+  "ma_cau": "T1080000001574",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-3xy-2x+6y$",
+  "moc": "bốn hạng tử không có nhân tử chung chung cho cả bốn, nên nhóm các hạng tử để mỗi nhóm xuất hiện cùng một nhân tử."
+ },
+ {
+  "ma_cau": "T1080000001186",
+  "loai": "trac_nghiem",
+  "de": "Một xưởng dự định sản xuất $x$ sản phẩm trong 20 ngày. Biểu thức biểu thị số sản phẩm mỗi ngày xưởng làm được là",
+  "lua_chon": [
+   "$20x$.",
+   "$20+x$.",
+   "$\\dfrac{20}{x}$.",
+   "$\\dfrac{x}{20}$."
+  ],
+  "dap_an": "D",
+  "moc": "năng suất mỗi ngày bằng **tổng số sản phẩm chia cho số ngày**."
+ },
+ {
+  "ma_cau": "T1080000002248",
+  "loai": "trac_nghiem",
+  "de": "Xác định hệ số và bậc của đơn thức $15x^2y\\left(\\dfrac{-2}{5}y^2\\right)$.",
+  "lua_chon": [
+   "Hệ số $-6$; Bậc $4$",
+   "Hệ số $-6$; Bậc $5$",
+   "Hệ số $6$; Bậc $3$",
+   "Hệ số $15$; Bậc $2$"
+  ],
+  "dap_an": "B",
+  "moc": "phải **thu gọn** đơn thức trước (nhân các số với nhau, các biến cùng loại gộp thành luỹ thừa) rồi mới đọc hệ số và bậc."
+ },
+ {
+  "ma_cau": "T108000000214",
+  "loai": "tu_luan",
+  "de": "Bạn An dự định mua $x$ quyển vở với giá 15 nghìn đồng một quyển và $y$ chiếc bút với giá 5 nghìn đồng một chiếc.\na) Viết biểu thức biểu thị số tiền bạn An phải trả cho số vở và số bút dự định mua.\nb) Biết bạn An mua 10 quyển vở và 12 chiếc bút. Bạn An có 300 nghìn đồng, sau khi trả cho người bán hàng số tiền mua vở và bút thì An còn lại bao nhiêu tiền?",
+  "moc": "số tiền phải trả bằng tổng của (giá một quyển vở nhân số vở) và (giá một chiếc bút nhân số bút)."
+ },
+ {
+  "ma_cau": "T1080000001678",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $3x(x+2)-5x(1-x)-8(x^2-2)$",
+  "moc": "khai triển từng tích và từng luỹ thừa bằng quy tắc nhân đa thức hoặc hằng đẳng thức, bỏ ngoặc đúng dấu rồi gộp các hạng tử đồng dạng."
+ },
+ {
+  "ma_cau": "T1080000002304",
+  "loai": "trac_nghiem",
+  "de": "Đẳng thức nào sau đây là sai?",
+  "lua_chon": [
+   "$(-a-b)^2=-(a+b)^2$",
+   "$(a+b)^2-(a-b)^2=4ab$",
+   "$(a+b)^2+(a-b)^2=2(a^2+b^2)$",
+   "$(-a+b)(-a-b)=a^2-b^2$"
+  ],
+  "dap_an": "A",
+  "moc": "kiểm tra từng đẳng thức bằng hằng đẳng thức bình phương và hiệu hai bình phương, tìm đẳng thức không đúng."
+ },
+ {
+  "ma_cau": "T1080000002395",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $\\dfrac{4x+1}{7x^2}-\\dfrac{1-3x}{7x^2}$ là",
+  "lua_chon": [
+   "$\\dfrac{1}{7x}$",
+   "$\\dfrac{7x-2}{7x^2}$",
+   "$\\dfrac{7}{x}$",
+   "$\\dfrac{1}{x}$"
+  ],
+  "dap_an": "D",
+  "moc": "hai phân thức cùng mẫu thì trừ các tử thức và giữ nguyên mẫu, chú ý dấu trừ đứng trước ngoặc."
+ },
+ {
+  "ma_cau": "T1080000001318",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $2x(x-5)-x+5=0$.",
+  "moc": "hai hạng tử cuối $-x+5$ chính là $-(x-5)$, nên cả vế trái có nhân tử chung $x-5$ và đưa được về một tích bằng $0$."
+ },
+ {
+  "ma_cau": "T1080000002016",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức sau thành nhân tử: $x^2y-xy+x-1$",
+  "moc": "nhóm hai hạng tử đầu và hai hạng tử sau để cùng xuất hiện nhân tử $(x-1)$."
+ },
+ {
+  "ma_cau": "T1080000001520",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $B=x^4+y^4$ biết $x+y=5$; $xy=5$.",
+  "dap_an": "175",
+  "moc": "$x^4+y^4=(x^2+y^2)^2-2x^2y^2$, và $x^2+y^2=(x+y)^2-2xy$ nên mọi thứ đưa về $x+y$ và $xy$."
+ },
+ {
+  "ma_cau": "T1080000001696",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn các biểu thức sau rồi tính giá trị biểu thức: $A=(2-x)(x+2)-(x+3)^2$ tại $x=5$.",
+  "dap_an": "-85",
+  "moc": "đổi $(2-x)(x+2)$ thành hiệu hai bình phương, khai triển $(x+3)^2$ rồi thu gọn trước khi thay $x=5$."
+ },
+ {
+  "ma_cau": "T1080000001313",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $2x^2y-8xy^2$.",
+  "moc": "hai hạng tử có chung một nhân tử, nên dùng phương pháp đặt nhân tử chung."
+ },
+ {
+  "ma_cau": "T1080000002045",
+  "loai": "tu_luan",
+  "de": "Để đảm bảo kì thi cuối HKI lớp $8$ một cách khách quan nhà trường chia phòng. Lớp $8$ có $105$ học sinh được chia thành $5$ phòng. Bảng thống kê số học sinh ở mỗi phòng như hình bên dưới.\nTheo em số liệu đã cho trong bảng thống kê trên có hợp lí không? Giải thích?",
+  "moc": "tổng số học sinh các phòng phải bằng tổng số học sinh của lớp $8$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001855",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2+4x-y^2-2y+3$",
+  "moc": "tách $3=4-1$ để nhóm thành hai bình phương $(x+2)^2$ và $(y+1)^2$, đưa về hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001731",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x+y)^2-9x^2$",
+  "moc": "nhận ra dạng hằng đẳng thức (bình phương, hiệu hai bình phương, lập phương, tổng hoặc hiệu hai lập phương), kể cả khi phải nhóm hạng tử trước."
+ },
+ {
+  "ma_cau": "T1080000001299",
+  "loai": "tu_luan",
+  "de": "Cho các biểu thức: $A=\\dfrac{x+2}{x+3}$; $B=\\dfrac{3}{x-3}-\\dfrac{6x}{9-x^2}+\\dfrac{x}{x+3}$ với $x\\ne\\pm3$.\na) Tính giá trị của biểu thức $A$ tại $x=0{,}5$.\nb) Chứng tỏ rằng $B=\\dfrac{x+3}{x-3}$.\nc) Tìm số nguyên tố $x$ để $P=A \\cdot B$ đạt giá trị nguyên.",
+  "moc": "ý b cần quy đồng mẫu, đổi $9-x^2$ về $x^2-9$ để mẫu chung là $(x-3)(x+3)$; ý c rút gọn $P$ rồi tách phần nguyên để dùng điều kiện chia hết."
+ },
+ {
+  "ma_cau": "T1080000001306",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hàm số $y=f(x)=2x-3$. Tính $f(4)$.",
+  "dap_an": "5",
+  "moc": "$f(4)$ là giá trị của hàm số tại $x=4$, nên chỉ cần thay $x$ bằng $4$ vào công thức."
+ },
+ {
+  "ma_cau": "T1080000001461",
+  "loai": "tu_luan",
+  "de": "Làm tính chia: $(6x^3-7x^2-x+2):(2x+1)$",
+  "moc": "viết đa thức bị chia thành tích có thừa số $2x+1$ rồi chia, bằng cách tách hạng tử và đặt nhân tử chung."
+ },
+ {
+  "ma_cau": "T1080000001184",
+  "loai": "trac_nghiem",
+  "de": "Phân thức nào sau đây bằng phân thức $\\dfrac{6x^3y^2}{9xy^3}$ ?",
+  "lua_chon": [
+   "$\\dfrac{2x^2}{3y}$",
+   "$\\dfrac{2x}{3y}$",
+   "$2x^2$",
+   "$\\dfrac{3x^2}{2y}$"
+  ],
+  "dap_an": "A",
+  "moc": "rút gọn phân thức bằng cách chia cả tử và mẫu cho **nhân tử chung** (hệ số chung và các luỹ thừa chung của biến)."
+ },
+ {
+  "ma_cau": "T1080000001343",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^2-9+4(x-3)=0$",
+  "moc": "đưa vế trái về **một tích** bằng cách phân tích thành nhân tử; $x^2-9$ là hiệu hai bình phương nên xuất hiện nhân tử chung $(x-3)$ với $4(x-3)$."
+ },
+ {
+  "ma_cau": "T1080000001661",
+  "loai": "tu_luan",
+  "de": "Tìm GTNN của các biểu thức:\na) $A=x^2-4x+6$\nb) $B=3x^2+12x+7$\nc) $C=2x^2+y^2+2xy+2x-2y+2028$\nTìm GTLN của các biểu thức:\ne) $E=-4x^2-4x-11$\nf) $D=-x^2-y^2-4x+3y+5$",
+  "moc": "đưa mỗi biểu thức về dạng tổng (hoặc hiệu) của các bình phương cộng một hằng số, rồi dùng $(\\ldots)^2\\ge 0$ để tìm giá trị nhỏ nhất hoặc lớn nhất."
+ },
+ {
+  "ma_cau": "T1080000001248",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $xy-16x^2y$.",
+  "moc": "hai hạng tử có chung các thừa số $x$ và $y$, nên dùng phương pháp đặt nhân tử chung."
+ },
+ {
+  "ma_cau": "T1080000001155",
+  "loai": "tu_luan",
+  "de": "(Dành cho HS học sách KNTT) Điều tra số lượng học sinh tham gia Câu lạc bộ nghệ thuật và câu lạc bộ thể thao của các lớp khối 8 một trường thu được bảng thống kê sau:\nLớp 8A: CLB nghệ thuật 16 học sinh; CLB thể thao 8 học sinh.\nLớp 8B: CLB nghệ thuật 4 học sinh; CLB thể thao 12 học sinh.\nLớp 8C: CLB nghệ thuật 8 học sinh; CLB thể thao 10 học sinh.\nLớp 8D: CLB nghệ thuật 8 học sinh; CLB thể thao 5 học sinh.\na) Vẽ biểu đồ thích hợp thể hiện số lượng học sinh tham gia hai câu lạc bộ của các lớp.\nb) Cho biết số học sinh của lớp 8A là 45 học sinh. Hỏi số học sinh lớp 8A tham gia từng CLB nghệ thuật và thể thao chiếm bao nhiêu phần trăm? (Làm tròn đến số thập phân thứ nhất)",
+  "moc": "hai dãy số liệu cùng đo trên bốn lớp nên so sánh bằng biểu đồ cột kép; phần trăm bằng số học sinh của CLB chia cho sĩ số lớp."
+ },
+ {
+  "ma_cau": "T1080000002465",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $C=\\dfrac{1}{x+4}-\\dfrac{x}{4-x}+\\dfrac{24-x^2}{x^2-16}$ và $D=\\dfrac{5}{x^3-64}$ với $x \\neq \\pm 4$.\na) Chứng tỏ rằng $C=\\dfrac{5}{x-4}$.\nb) Tính giá trị của biểu thức $C$ tại $x=10$.\nc) Tìm giá trị nhỏ nhất của biểu thức $M=C:D$.\nd) Tìm $x$ biết $M+16=0$.",
+  "moc": "đổi dấu $-\\dfrac{x}{4-x}=\\dfrac{x}{x-4}$ để có mẫu chung $x^2-16$ ở ý a; với $M$ dùng $x^3-64=(x-4)(x^2+4x+16)$ rồi đưa về \"bình phương cộng số dương\"."
+ },
+ {
+  "ma_cau": "T1080000001944",
+  "loai": "trac_nghiem",
+  "de": "Mẫu thức chung của các phân thức $\\dfrac{1}{x+4}$ và $\\dfrac{1}{x^2-16}$ là:",
+  "lua_chon": [
+   "$x+4$",
+   "$(x-4)(x+4)$",
+   "$x-4$",
+   "$(x-4)(x-4)$"
+  ],
+  "dap_an": "B",
+  "moc": "muốn tìm mẫu thức chung, phân tích mỗi mẫu thành nhân tử rồi lấy mọi nhân tử xuất hiện với số mũ lớn nhất."
+ },
+ {
+  "ma_cau": "T1080000001498",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{2x-1}{3x}+\\dfrac{3x+1}{3x}$",
+  "moc": "hai phân thức cùng mẫu thì cộng các tử, giữ nguyên mẫu."
+ },
+ {
+  "ma_cau": "T1080000002448",
+  "loai": "tu_luan",
+  "de": "Phân tích thành nhân tử: $6x(x-y)-9y^2+9xy$",
+  "moc": "hai hạng tử sau $-9y^2+9xy$ đặt $-9y$ ra sẽ thành $-9y(y-x)$, đổi dấu để xuất hiện nhân tử $(x-y)$ như hạng tử đầu."
+ },
+ {
+  "ma_cau": "T1080000001782",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^2+x+\\dfrac{1}{4}=\\dfrac{9}{4}$",
+  "moc": "đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000001925",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử:\n$B=x^2-y^2+2x-2y$",
+  "moc": "nhóm $x^2-y^2$ thành một nhóm và $2x-2y$ thành một nhóm, mỗi nhóm đều chứa nhân tử $x-y$."
+ },
+ {
+  "ma_cau": "T1080000001347",
+  "loai": "trac_nghiem",
+  "de": "Khai triển hằng đẳng thức $(2x+3)^2$ được kết quả là:",
+  "lua_chon": [
+   "$2x^2+12x+9$.",
+   "$4x^2+6x+9$.",
+   "$4x^2+12x+9$.",
+   "$4x^2+9$."
+  ],
+  "dap_an": "C",
+  "moc": "biểu thức là **bình phương của một tổng**, nên dùng hằng đẳng thức $(A+B)^2=A^2+2AB+B^2$ với $A$ là $2x$."
+ },
+ {
+  "ma_cau": "T1080000001772",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $9(x-1)-x^3+x^2=0$",
+  "moc": "đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000001938",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $0<m<n$ và $3(m^2+n^2)=10mn$. Tính giá trị biểu thức $A=\\dfrac{m+n}{m-n}$.",
+  "dap_an": "-2",
+  "moc": "tính $A^2=\\dfrac{(m+n)^2}{(m-n)^2}$ rồi thay $m^2+n^2=\\dfrac{10mn}{3}$, sau đó dùng điều kiện $0<m<n$ để chọn dấu của $A$."
+ },
+ {
+  "ma_cau": "T1080000002502",
+  "loai": "trac_nghiem",
+  "de": "Bảng sau đây cho biết lượng nhựa phế thải xuất khẩu của một số quốc gia Đông Nam Á năm $2017$ (theo ourworldindata.org):\nQuốc gia: Indonesia; Malaysia; Singapore; Thái Lan; Việt Nam.\nKhối lượng (tấn): $193\\,386$; $165\\,827$; $56\\,385$; $196\\,839$; $302\\,159$.\nNên dùng loại biểu đồ nào để biểu diễn bảng số liệu trên:",
+  "lua_chon": [
+   "Biểu đồ cột.",
+   "Biểu đồ cột kép.",
+   "Biểu đồ đoạn thẳng.",
+   "Biểu đồ quạt tròn."
+  ],
+  "dap_an": "A",
+  "moc": "chọn biểu đồ theo mục đích: so sánh các số liệu riêng rẽ thì dùng cột; so sánh hai bộ số liệu thì dùng cột kép; thay đổi theo thời gian thì dùng đoạn thẳng; tỉ lệ các phần của một tổng thì dùng quạt tròn."
+ },
+ {
+  "ma_cau": "T108000000341",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $7x^3y^2z-2x^4y^3$ chia hết cho đơn thức nào dưới đây?",
+  "lua_chon": [
+   "$3x^4$",
+   "$-3x^4$",
+   "$-2x^3y$",
+   "$2xy^3$"
+  ],
+  "dap_an": "C",
+  "moc": "đa thức chia hết cho một đơn thức khi **mọi hạng tử** của nó chia hết cho đơn thức đó, tức là mỗi biến của đơn thức chia phải có trong mọi hạng tử với số mũ không nhỏ hơn."
+ },
+ {
+  "ma_cau": "T1080000002277",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{a+2}{a+1}-\\dfrac{a-2}{a-1}\\right) \\cdot \\dfrac{a+1}{a}$ và $B=\\dfrac{3}{a^2-1}$ với $a \\neq 0,\\ a \\neq \\pm 1$.\na) Tìm giá trị của biểu thức $B$ khi $a=2$.\nb) Tìm $a$ để biểu thức $B$ có giá trị bằng $1$.\nc) Rút gọn biểu thức $A$.\nd) Tìm giá trị của $a$ để $A=2 \\cdot B$.",
+  "moc": "rút gọn $A$ trước (quy đồng trong ngoặc rồi nhân), khi đó ý d trở thành so sánh hai phân thức có mẫu liên quan với nhau."
+ },
+ {
+  "ma_cau": "T1080000001896",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $9x^2(x-1)=x-1$.",
+  "moc": "không chia hai vế cho $x-1$ vì có thể mất nghiệm; chuyển hết sang một vế rồi đặt nhân tử chung $(x-1)$."
+ },
+ {
+  "ma_cau": "T1080000001537",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-y^2-2y-1$.",
+  "moc": "ba hạng tử cuối $-y^2-2y-1$ là $-(y+1)^2$, nên đa thức là hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001891",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^4-x^3-x^2+1$.",
+  "moc": "đa thức có nghiệm $x=1$ (thay vào được 0) nên chia hết cho $(x-1)$; thêm bớt hạng tử $x$ để xuất hiện nhân tử $(x-1)$."
+ },
+ {
+  "ma_cau": "T1080000001357",
+  "loai": "tu_luan",
+  "de": "Chương trình \"Tết sẻ chia\" là hoạt động thường niên của trường THCS & THPT Lương Thế Vinh nhằm mang cái Tết ấm áp đến với trẻ em vùng cao.\nBiểu đồ cột kép dưới đây thống kê số lượng Bánh chưng (do học sinh tự gói) và Áo ấm (quyên góp) mà nhà trường đã gửi tặng trong 3 năm gần đây.\na) Lập bảng thống kê số lượng Bánh chưng và Áo ấm qua các năm.\nb) Số lượng Bánh chưng năm 2024 tăng bao nhiêu chiếc so với năm 2022?\nc) Tính tỉ lệ phần trăm số lượng Áo ấm so với tổng số phần quà (tính cả Bánh chưng và Áo ấm) trong năm 2024 (làm tròn kết quả đến chữ số thập phân thứ nhất).",
+  "moc": "đọc đúng số liệu trên từng cột của biểu đồ (cột đậm là Bánh chưng, cột có gạch chéo là Áo ấm) rồi dùng các số đó ở cả ba ý.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T108000000675",
+  "loai": "tu_luan",
+  "de": "Cho hai số $a,\\ b>0$ sao cho $a>b,\\ a^2+b^2=17$ và $ab=4$. Hãy tính giá trị của:\na) $a+b$;\nb) $a-b$;\nc) $a^4+b^4$.",
+  "moc": "đề cho $a^2+b^2$ và $ab$, đúng hai đại lượng xuất hiện khi khai triển $(a+b)^2$ và $(a-b)^2$; còn $a^4+b^4$ xuất hiện khi bình phương $a^2+b^2$."
+ },
+ {
+  "ma_cau": "T1080000001851",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu đồ doanh thu 6 tháng cuối năm của hai công ty A và B (đơn vị: tỉ đồng).\na) Lập bảng thống kê cho dữ liệu trên hai biểu đồ.\nb) Có thể căn cứ vào độ dốc của 2 đường gấp khúc trên hai biểu đồ để đánh giá về tốc độ tăng doanh thu trong 6 tháng cuối năm của hai công ty không? Tại sao?",
+  "moc": "độ dốc của đường gấp khúc chỉ so sánh được khi hai biểu đồ dùng cùng một khoảng chia trên trục tung; vì vậy phải đọc đúng số liệu từng tháng và xem hai trục chia như thế nào.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T108000000540",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A=2xy^2-5xy+12xy-mxy^2$ với $m$ là hằng số. Biết rằng đa thức $A$ có bậc là 3. Hãy tìm $m$.",
+  "moc": "thu gọn $A$ rồi để ý hệ số của hạng tử bậc cao nhất chứa $m$: nó phải khác $0$ thì hạng tử đó mới còn và quyết định bậc."
+ },
+ {
+  "ma_cau": "T108000000429",
+  "loai": "tu_luan",
+  "de": "Một thửa ruộng hình chữ nhật có chiều dài bằng $26$ m và chiều rộng bằng $16$ m. Người ta muốn tăng diện tích đất trồng lúa nên đã giảm chiều dài của thửa ruộng đi $x$ (m) và tăng chiều rộng của thửa ruộng thêm $x$ (m).\n1) Hãy viết biểu thức biểu thị diện tích của thửa ruộng sau khi giảm chiều dài đi $x$ (m) và tăng chiều rộng thêm $x$ (m).\n2) Nếu muốn diện tích thửa ruộng tăng thêm $25$ ($m^2$) thì giá trị của $x$ bằng bao nhiêu?",
+  "moc": "diện tích mới là tích của chiều dài mới và chiều rộng mới; ở ý 2 diện tích mới đúng bằng $441$, và đẳng thức thu được là một hằng đẳng thức bình phương."
+ },
+ {
+  "ma_cau": "T1080000002391",
+  "loai": "trac_nghiem",
+  "de": "Khẳng định nào sau đây là đúng?",
+  "lua_chon": [
+   "$\\dfrac{(x-1)^2}{x-2}=\\dfrac{(1-x)^2}{2-x}$",
+   "$\\dfrac{3x}{(x+2)^2}=\\dfrac{3x}{(x-2)^2}$",
+   "$\\dfrac{3x}{(x+2)^2}=\\dfrac{-3x}{(x-2)^2}$",
+   "$\\dfrac{3x}{(x+2)^2}=\\dfrac{3x}{(-x-2)^2}$"
+  ],
+  "dap_an": "D",
+  "moc": "hai phân thức bằng nhau khi tích chéo bằng nhau; cách nhanh là so từng tử và mẫu, chú ý $(-A)^2=A^2$."
+ },
+ {
+  "ma_cau": "T1080000001844",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=(x-2)^2+(x-3)(x+3)+4x$.\na) Thu gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$ khi $x=2$.",
+  "moc": "hai hạng tử đầu là hằng đẳng thức bình phương của một hiệu và hiệu hai bình phương; khai triển, gộp các hạng tử đồng dạng, rồi dùng biểu thức đã thu gọn để tính giá trị."
+ },
+ {
+  "ma_cau": "T1080000001423",
+  "loai": "tu_luan",
+  "de": "Một vườn cây có $x^2+2x-y^2-2y$ cây, trong đó có $x^2-y^2$ cây lấy gỗ còn lại cây ăn quả.\na) Viết phân thức biểu thị tỉ số cây lấy gỗ và số cây ăn quả.\nb) Tính giá trị của phân thức đã cho đó tại $x=100$; $y=10$.",
+  "moc": "muốn có số cây ăn quả phải lấy tổng số cây trừ số cây lấy gỗ, sau đó phân tích tử và mẫu thành nhân tử để rút gọn."
+ },
+ {
+  "ma_cau": "T1080000002263",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức: $(6x+1)^2+(6x-1)^2-2(1+6x)(6x-1)$",
+  "moc": "biểu thức có dạng $A^2+B^2-2AB$ với $A=6x+1$ và $B=6x-1$, chính là bình phương của một hiệu $(A-B)^2$."
+ },
+ {
+  "ma_cau": "T1080000001542",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x+y)^2-8(x+y)+12$.",
+  "moc": "đặt $t=x+y$ để đa thức thành $t^2-8t+12$, phân tích theo $t$ rồi thay lại."
+ },
+ {
+  "ma_cau": "T1080000001464",
+  "loai": "tu_luan",
+  "de": "Triển khai biểu thức sau theo hằng đẳng thức: $x^3-8y^3$",
+  "moc": "$8y^3=(2y)^3$ nên đây là hiệu hai lập phương với $A=x$ và $B=2y$."
+ },
+ {
+  "ma_cau": "T1080000002330",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $x^2+xy+3y-9$",
+  "moc": "nhóm $x^2-9$ (hiệu hai bình phương) và $xy+3y$ (đặt $y$) để có nhân tử chung $x+3$."
+ },
+ {
+  "ma_cau": "T1080000003031",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm các số nguyên $x,\\ y$ thoả mãn đẳng thức $xy-x+2(y-1)=13$.",
+  "dap_an": "$(x;y)\\in\\{(-15;0);(-3;-12);(-1;14);(11;2)\\}$",
+  "moc": "nhóm các hạng tử để đưa vế trái về tích hai nhân tử chứa $x$ và $y$, vế phải là một số nguyên; mỗi nhân tử là ước của số đó."
+ },
+ {
+  "ma_cau": "T1080000002001",
+  "loai": "tra_loi_ngan",
+  "de": "Tính nhanh: $\\dfrac{43^2-11^2}{(36{,}5)^2-(27{,}5)^2}$",
+  "dap_an": "3",
+  "moc": "tử và mẫu đều là hiệu hai bình phương nên phân tích thành tích rồi tính."
+ },
+ {
+  "ma_cau": "T1080000001670",
+  "loai": "tu_luan",
+  "de": "Rút gọn: $3x(xy^2-y)-(xy+1)(1-xy)$",
+  "moc": "khai triển từng tích và từng luỹ thừa bằng quy tắc nhân đa thức hoặc hằng đẳng thức, bỏ ngoặc đúng dấu rồi gộp các hạng tử đồng dạng."
+ },
+ {
+  "ma_cau": "T1080000001805",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $2x^3-x^2+3x+6=0$",
+  "dap_an": "-1",
+  "moc": "đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000001806",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x^2+8x+7)(x^2+8x+15)+15=0$",
+  "moc": "đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000001395",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $5x^2(x-2y)-15xy(x-2y)$.",
+  "moc": "hai hạng tử có chung nhân tử $(x-2y)$, đặt nó ra ngoài rồi tiếp tục đặt nhân tử chung của phần còn lại."
+ },
+ {
+  "ma_cau": "T1080000001785",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x+3)^2=9(2x-1)^2$",
+  "moc": "đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000002065",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $D=2x^2+y^2+2xy+2x-2y+2028$",
+  "dap_an": "2023",
+  "moc": "nhóm các hạng tử chứa $y$ thành $(x+y-1)^2$ rồi hoàn thành bình phương cho phần còn lại theo $x$."
+ },
+ {
+  "ma_cau": "T1080000001354",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các giá trị của $x$ thỏa mãn: $x(x+2)+(x+4)^2=2x^2$.",
+  "moc": "khai triển hai vế, các hạng tử $x^2$ sẽ triệt tiêu nên chỉ còn một đẳng thức bậc nhất theo $x$."
+ },
+ {
+  "ma_cau": "T1080000002242",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+2}{2-x}-\\dfrac{4x^2}{x^2-4}-\\dfrac{2-x}{x+2}$, $B=\\dfrac{2x^2-x}{x^2-2x}$ với $x\\neq 0$, $x\\neq\\pm 2$.\n1) Rút gọn biểu thức $A$.\n2) Tìm $x$ để $A<0$.\n3) Rút gọn $M=A:B$.\n4) Tính giá trị của $M$ khi $x^2-9=0$.\n5) Tính giá trị nguyên của $x$ để $M$ nhận giá trị nguyên.",
+  "moc": "đưa mọi mẫu về nhân tử $(x-2)$ và $(x+2)$ (chú ý $2-x=-(x-2)$), quy đồng với mẫu chung $x^2-4$; các ý sau làm trên dạng rút gọn."
+ },
+ {
+  "ma_cau": "T1080000003028",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x^3+x^2+4=0$.",
+  "dap_an": "-2",
+  "moc": "đa thức có hệ số nguyên và có nghiệm nguyên thì nghiệm đó là **ước của hệ số tự do**; nhẩm tìm nghiệm $r$, tách thừa số $(x-r)$ rồi phân tích phần còn lại để chia các trường hợp."
+ },
+ {
+  "ma_cau": "T1080000003030",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm các số nguyên $x,\\ y$ thoả mãn đẳng thức $xy-x+2y-2=11$.",
+  "dap_an": "$(x;y)\\in\\{(-13;0);(-3;-10);(-1;12);(9;2)\\}$",
+  "moc": "nhóm các hạng tử để đưa vế trái về tích hai nhân tử chứa $x$ và $y$, vế phải là một số nguyên; mỗi nhân tử là ước của số đó."
+ },
+ {
+  "ma_cau": "T1080000001334",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức sau, biểu thức nào là đơn thức?",
+  "lua_chon": [
+   "$3xy$",
+   "$2x+y$",
+   "$\\dfrac{2x+y}{x^2}$",
+   "$5x(2x+1)$"
+  ],
+  "dap_an": "A",
+  "moc": "đơn thức là biểu thức chỉ gồm **một số, hoặc một biến, hoặc tích của các số và các biến** — không có phép cộng, trừ và không có biến ở mẫu."
+ },
+ {
+  "ma_cau": "T1080000002135",
+  "loai": "trac_nghiem",
+  "de": "Dữ liệu có số liệu rời rạc là:",
+  "lua_chon": [
+   "Cân nặng của một người.",
+   "Chiều cao của học sinh lớp 8A.",
+   "Số học sinh trong một lớp.",
+   "Nhiệt độ trong một ngày."
+  ],
+  "dap_an": "C",
+  "moc": "số liệu rời rạc là số liệu đếm được, nhận các giá trị riêng lẻ (thường là số nguyên), khác với số liệu liên tục đo được."
+ },
+ {
+  "ma_cau": "T108050203004",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a, b, c \\neq 0, a+b+c=0$. Chứng minh rằng:\n$\\dfrac{1}{a^2}+\\dfrac{1}{b^2}+\\dfrac{1}{c^2}=\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)^2$",
+  "moc": "Ta có: $a+b+c=0 \\Rightarrow a+b=-c$. Bình phương hai vế: $(a+b)^2 = (-c)^2 \\Rightarrow a^2+2ab+b^2=c^2$. Từ đó suy ra $a^2+b^2-c^2 = -2ab$. (1) Tương tự, ta có $b^2+c^2-a^2 = -2bc$. (2) Và $c^2+a^2-b^2 = -2ca$. (3) Xét vế phải của đẳng thức cần chứng minh: $\\l"
+ },
+ {
+  "ma_cau": "T1080000001160",
+  "loai": "trac_nghiem",
+  "de": "Phân tích đa thức $x(x+3)-2(x+3)$ thành nhân tử là:",
+  "lua_chon": [
+   "$(x+3)(x-2)$",
+   "$(x-3)(x+2)$",
+   "$(x+3)(x+2)$",
+   "$(x-3)(x-2)$"
+  ],
+  "dap_an": "A",
+  "moc": "hai hạng tử cùng chứa một thừa số chung nên đặt nhân tử chung."
+ },
+ {
+  "ma_cau": "T1080000001221",
+  "loai": "trac_nghiem",
+  "de": "Trong những đơn thức sau, đơn thức nào là đơn thức thu gọn?",
+  "lua_chon": [
+   "$x^3y^3x$",
+   "$5x \\cdot 3y$",
+   "$-5x^2y^3z^4$",
+   "$\\dfrac{1}{5}x^2y^2xz^3$"
+  ],
+  "dap_an": "C",
+  "moc": "trong đơn thức thu gọn, mỗi biến chỉ xuất hiện **một lần** (đã gom thành luỹ thừa) và chỉ có **một** hệ số."
+ },
+ {
+  "ma_cau": "T1080000002157",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức: $\\dfrac{x^2-16}{4x-x^2}$ $(x\\ne 0,\\ x\\ne 4)$.",
+  "moc": "phân tích tử bằng hằng đẳng thức và mẫu bằng đặt nhân tử chung, rồi đổi dấu để có nhân tử chung $x-4$."
+ },
+ {
+  "ma_cau": "T1080000002189",
+  "loai": "tu_luan",
+  "de": "Cho hàm số: $y=x-3$ có đồ thị là đường thẳng $(d)$.\na) Tính giá trị của hàm số khi $x=0$; $x=-3$; $x=-\\dfrac{1}{3}$.\nb) Tính giá trị của biến số $x$ khi $y=0$; $y=-7^3$.\nc) Điểm $M(1;-2)$; $N(-1;-6)$ điểm nào thuộc đồ thị hàm số trên?",
+  "moc": "thay giá trị đã cho vào công thức $y=x-3$; điểm thuộc đồ thị khi toạ độ của nó nghiệm đúng công thức của hàm số."
+ },
+ {
+  "ma_cau": "T1080000001777",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3+27+(x+3)(x-9)=0$",
+  "moc": "đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000001515",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn rồi tính giá trị của biểu thức $E=(-x-2)^3+2(x-2)(x^2+2x+4)-x^2(x-6)$ tại $x=-2$.",
+  "dap_an": "0",
+  "moc": "đổi $(-x-2)^3=-(x+2)^3$ và dùng hằng đẳng thức hiệu hai lập phương cho $(x-2)(x^2+2x+4)$; các hạng tử bậc ba triệt tiêu."
+ },
+ {
+  "ma_cau": "T1080000001607",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $2(x+4)-x^2-4x=0$",
+  "moc": "hai hạng tử $-x^2-4x$ viết được thành $-x(x+4)$, nên có thừa số chung $x+4$ với hạng tử đầu."
+ },
+ {
+  "ma_cau": "T1080000001427",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x^2-2x+1}{x^2-4} \\cdot \\dfrac{x^2+2x}{x-1}$.",
+  "moc": "muốn nhân hai phân thức, phân tích mọi tử và mẫu thành nhân tử rồi rút gọn nhân tử chung chéo."
+ },
+ {
+  "ma_cau": "T1080000002033",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $12x^3-27x=0$",
+  "moc": "phân tích vế trái thành tích các nhân tử rồi cho từng nhân tử bằng $0$."
+ },
+ {
+  "ma_cau": "T108000000252",
+  "loai": "tu_luan",
+  "de": "Cho $M$ là tích của 4 số nguyên liên tiếp. Chứng minh rằng $M+1$ là một số chính phương.",
+  "moc": "ghép thừa số đầu với thừa số cuối và hai thừa số ở giữa với nhau — hai tích đó cùng chứa $n^2+3n$, đặt nó là một chữ mới thì $M+1$ hiện ra một bình phương."
+ },
+ {
+  "ma_cau": "T1080000001766",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x-1)^3-(x+3)(x^2-3x+9)+3x^2=25$",
+  "moc": "khai triển cả hai vế bằng hằng đẳng thức và quy tắc nhân đa thức; các hạng tử bậc cao giống nhau ở hai vế triệt tiêu, chỉ còn dạng $ax=b$."
+ },
+ {
+  "ma_cau": "T1080000002080",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu thức $M=x^2-4x+8$. Giá trị nhỏ nhất của $M$ là:",
+  "lua_chon": [
+   "4",
+   "0",
+   "5",
+   "8"
+  ],
+  "dap_an": "A",
+  "moc": "đưa biểu thức về dạng (bình phương) cộng hằng số bằng cách hoàn thành bình phương."
+ },
+ {
+  "ma_cau": "T1080000002160",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{3}{2x+6}-\\dfrac{x-6}{2x^2+6x}$.",
+  "moc": "phân tích hai mẫu thành nhân tử để tìm mẫu thức chung, rồi quy đồng và trừ."
+ },
+ {
+  "ma_cau": "T1080000001217",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=f(x)=2x+3$.\na) Tính $f(-1)$.\nb) Tìm $x$ biết $f(x)=-1$.",
+  "moc": "$f(a)$ là giá trị của biểu thức $2x+3$ khi $x=a$; ý a biết $x$ để tính $y$, ý b biết $y$ để tìm ngược lại $x$."
+ },
+ {
+  "ma_cau": "T1080000002084",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $3x^2(x^2-4x+6)$.",
+  "moc": "nhân đơn thức với đa thức bằng cách nhân đơn thức với từng hạng tử."
+ },
+ {
+  "ma_cau": "T1080000001821",
+  "loai": "tu_luan",
+  "de": "Cho $a+b+c=0$ ($a$, $b$, $c\\neq 0$). Tính giá trị biểu thức\n$Q=\\dfrac{a^2}{a^2-b^2-c^2}+\\dfrac{b^2}{b^2-c^2-a^2}+\\dfrac{c^2}{c^2-a^2-b^2}$",
+  "moc": "từ $a+b+c=0$ suy ra mỗi mẫu số bằng $2$ lần tích hai số còn lại, rồi quy đồng thành $\\dfrac{a^3+b^3+c^3}{2abc}$."
+ },
+ {
+  "ma_cau": "T1080000001066",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=f(x)=40x-20$. Giá trị của $f(6)$ bằng:",
+  "lua_chon": [
+   "$f(6)=240$",
+   "$f(6)=220$",
+   "$f(6)=-20$",
+   "$f(6)=-560$"
+  ],
+  "dap_an": "B",
+  "moc": "$f(6)$ là giá trị của hàm số tại $x=6$, nghĩa là thay $x$ bằng $6$ trong công thức."
+ },
+ {
+  "ma_cau": "T1080000002506",
+  "loai": "tu_luan",
+  "de": "Ngay sau vòng tứ kết World Cup 2022, một website điện tử đã khảo sát dự đoán đội vô địch của độc giả với câu hỏi \"Theo bạn, đội bóng nào sẽ vô địch World Cup 2022?\" với $4$ phương án trả lời: A. Argentina; B. Croatia; C. Ma rốc; D. Pháp. Trước khi vòng bán kết bắt đầu, ban quản trị website đã thu được $1765$ phản hồi với $800$ lựa chọn A, $350$ lựa chọn B, $115$ lựa chọn C và $500$ lựa chọn D.\na) Dữ liệu trên đã được thu thập bằng cách nào?\nb) Lựa chọn biểu đồ để biểu diễn dữ liệu thu được. Vẽ biểu đồ đó.\nc) Nếu muốn biểu diễn tỉ lệ bình chọn cho mỗi đội bóng thì nên dùng biểu đồ nào?",
+  "moc": "ý a phân biệt thu thập trực tiếp (tự khảo sát, hỏi ý kiến) với thu thập gián tiếp (lấy từ nguồn có sẵn); ý b so sánh số lượng bình chọn nên dùng biểu đồ cột; ý c muốn nói về tỉ lệ thì dùng biểu đồ quạt tròn."
+ },
+ {
+  "ma_cau": "T1080000001059",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=\\dfrac{1}{2}x+3$. Giá trị $y$ cần điền vào ô trống $?$ trong bảng giá trị (khi $x=0$ thì $y=3$; khi $x=-6$ thì $y$ là ô trống) là",
+  "lua_chon": [
+   "$0$",
+   "$6$",
+   "$4$",
+   "$-6$"
+  ],
+  "dap_an": "A",
+  "moc": "ô trống là giá trị của hàm số tại $x=-6$, nên chỉ cần thay $x=-6$ vào công thức của hàm số.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001827",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-4y^2-x+2y$",
+  "moc": "nhóm hai hạng tử đầu thành hiệu hai bình phương và hai hạng tử sau thành bội của $x-2y$, rồi đặt nhân tử chung."
+ },
+ {
+  "ma_cau": "T1080000002430",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x^2-6}{x-3}+\\dfrac{x^2+3x}{2x+3}\\cdot\\left(\\dfrac{x}{x^2-9}-\\dfrac{x+3}{x^2-3x}\\right)$",
+  "moc": "thứ tự phép tính: ngoặc trước, rồi nhân, sau cùng mới cộng; phần trong ngoặc sau khi quy đồng sẽ chứa thừa số $2x+3$ triệt tiêu với mẫu phía ngoài."
+ },
+ {
+  "ma_cau": "T1080000001841",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x+1)^3-x(x-2)^2-5x^2=11$",
+  "moc": "khai triển các hằng đẳng thức, các hạng tử $x^3$ triệt tiêu và còn đa thức bậc hai; đưa về dạng tích bằng $0$ bằng cách tách hạng tử."
+ },
+ {
+  "ma_cau": "T1080000002224",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $3a^2-6ab+3b^2-12c^2$",
+  "moc": "đặt nhân tử chung $3$ trước, trong ngoặc nhận ra bình phương của một hiệu rồi dùng hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001228",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-9$.",
+  "moc": "$9=3^2$ nên đa thức có dạng hiệu hai bình phương $A^2-B^2$."
+ },
+ {
+  "ma_cau": "T1080000001482",
+  "loai": "trac_nghiem",
+  "de": "Thu gọn đa thức $(x-3)^2+(2x+1)^2$ ta được kết quả là:",
+  "lua_chon": [
+   "$3x^2-2x+10$",
+   "$5x^2-10x+7$",
+   "$3x^2-10x+10$",
+   "$5x^2-2x+10$"
+  ],
+  "dap_an": "D",
+  "moc": "khai triển từng bình phương bằng hằng đẳng thức rồi cộng các hạng tử đồng dạng."
+ },
+ {
+  "ma_cau": "T1080000001752",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^4y^4+64$",
+  "moc": "thêm bớt cùng một hạng tử để tạo ra hiệu hai bình phương hoặc để xuất hiện nhân tử chung."
+ },
+ {
+  "ma_cau": "T1080000002380",
+  "loai": "tu_luan",
+  "de": "Bác Hùng muốn trồng hoa trên 2 mảnh vườn hình chữ nhật và hình tam giác có kích thước như hình vẽ dưới đây:\n1) Viết đơn thức (hai biến $x$, $y$) biểu thị diện tích trồng hoa mà bác Hùng muốn trồng.\n2) Hãy tính số tiền công bác Hùng phải trả biết rằng giá tiền công trồng hoa $1\\,m^2$ là 60000 đồng và được giảm giá 20% biết kích thước vườn là $x=4$ m, $y=2$ m.",
+  "moc": "diện tích trồng hoa là tổng diện tích hình chữ nhật và diện tích tam giác, đều tính được từ hai kích thước $x$ và $y$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002408",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức:\n$A=(x+2)(x^2-2x+4)+2(x+1)(1-x)$;\n$B=(2x-y)^2-2(4x^2-y^2)+(2x+y)^2+4(y+2)$.\na) Thu gọn đa thức $A$ và $B$.\nb) Tính giá trị của đa thức $A$ tại $x=2$.\nc) Chứng minh rằng giá trị biểu thức $B$ luôn dương với mọi giá trị của $x$, $y$.",
+  "moc": "thu gọn bằng hằng đẳng thức rồi dùng kết quả đã thu gọn cho cả ý b và ý c; ý c đưa $B$ về dạng \"bình phương cộng một số dương\"."
+ },
+ {
+  "ma_cau": "T108000000307",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(3x+2)(2x-3)-(x-2)(3x+5)=4$",
+  "moc": "nhân hai đa thức ở mỗi tích, bỏ ngoặc (đổi dấu cả ngoặc có dấu trừ đứng trước), thu gọn thì còn $3x^2-4x=0$, rồi dùng \"tích bằng 0 thì có một thừa số bằng 0\"."
+ },
+ {
+  "ma_cau": "T1080000001485",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{x-1}{y}$ là:",
+  "lua_chon": [
+   "$y\\ne 0$",
+   "$x\\ne 1$",
+   "$y=0$",
+   "$x\\ne -1$"
+  ],
+  "dap_an": "A",
+  "moc": "phân thức xác định khi mẫu thức khác $0$."
+ },
+ {
+  "ma_cau": "T1080000001903",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x^3-\\dfrac{1}{4}x=0$.",
+  "moc": "đặt $x$ ra ngoài, nhân tử còn lại là hiệu hai bình phương vì $\\dfrac{1}{4}=\\left(\\dfrac{1}{2}\\right)^2$."
+ },
+ {
+  "ma_cau": "T1080000002378",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết:\n$x^3-2x^2+x=2$",
+  "dap_an": "2",
+  "moc": "chuyển 2 sang vế trái rồi nhóm hạng tử để có nhân tử chung $x-2$; thừa số còn lại luôn dương."
+ },
+ {
+  "ma_cau": "T1080000001317",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $6x^2-(2x+1)(3x-2)=1$.",
+  "dap_an": "-1",
+  "moc": "hạng tử $6x^2$ sẽ triệt tiêu với $6x^2$ sinh ra khi nhân hai ngoặc, nên chỉ còn lại hạng tử bậc nhất của $x$."
+ },
+ {
+  "ma_cau": "T1080000001222",
+  "loai": "trac_nghiem",
+  "de": "Điền vào chỗ trống sau: $(x+1)^2=x^2+\\ldots+1$.",
+  "lua_chon": [
+   "$4x$",
+   "$2x$",
+   "$4$",
+   "$2$"
+  ],
+  "dap_an": "B",
+  "moc": "nhận ra vế trái là **bình phương của một tổng**, nên dùng hằng đẳng thức bình phương của tổng để tìm hạng tử ở giữa."
+ },
+ {
+  "ma_cau": "T1080000001985",
+  "loai": "tu_luan",
+  "de": "Thu gọn các biểu thức sau: $25x^2-20xy+4y^2$",
+  "moc": "ba hạng tử có dạng $A^2-2AB+B^2$ với $A=5x$ và $B=2y$."
+ },
+ {
+  "ma_cau": "T1080000001933",
+  "loai": "trac_nghiem",
+  "de": "Phân tích đa thức $4x^2-9y^2$ thành nhân tử ta được:",
+  "lua_chon": [
+   "$(4x-9y)(4x+9y)$",
+   "$(9x-4y)(9y-4x)$",
+   "$(2x-3y)(2x+3y)$",
+   "$(3x-2y)(3x+2y)$"
+  ],
+  "dap_an": "C",
+  "moc": "đa thức có dạng hiệu hai bình phương $A^2-B^2=(A-B)(A+B)$."
+ },
+ {
+  "ma_cau": "T1080000002252",
+  "loai": "trac_nghiem",
+  "de": "Điền vào chỗ trống sau: $(x+2)^2=x^2+\\square+4$.",
+  "lua_chon": [
+   "$2x$",
+   "$4x$",
+   "$2$",
+   "$4$"
+  ],
+  "dap_an": "B",
+  "moc": "đây là hằng đẳng thức bình phương của một tổng: $(A+B)^2=A^2+2AB+B^2$."
+ },
+ {
+  "ma_cau": "T1080000002498",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3-5x^2+8x-4=0$.",
+  "moc": "phân tích vế trái thành tích bằng cách tách hạng tử (thử $x=1$ cho giá trị $0$ nên có nhân tử $x-1$), rồi dùng tích bằng $0$."
+ },
+ {
+  "ma_cau": "T1080000002348",
+  "loai": "tu_luan",
+  "de": "Với các số thực không âm $a$, $b$ thỏa mãn $a+b=2$, tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $P=(a+1)(2b+1)$.",
+  "moc": "thay $b=2-a$ để $P$ chỉ còn một biến $a$ với $0 \\le a \\le 2$, rồi dùng hoàn thành bình phương cho giá trị lớn nhất và phân tích thành tích cho giá trị nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1080000001534",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x+1)^2-4x^2+4x-1$.",
+  "moc": "ba hạng tử cuối $-4x^2+4x-1$ là $-(2x-1)^2$, nên cả đa thức là hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001367",
+  "loai": "trac_nghiem",
+  "de": "Điền vào ô trống sau để được khẳng định đúng: $(x+1)^2=x^2+\\square+1$.",
+  "lua_chon": [
+   "$4x$",
+   "$2x$",
+   "$4$",
+   "$2$"
+  ],
+  "dap_an": "B",
+  "moc": "vế trái là bình phương của một tổng nên khai triển được bằng hằng đẳng thức; ô trống là hạng tử ở giữa."
+ },
+ {
+  "ma_cau": "T1080000001819",
+  "loai": "tu_luan",
+  "de": "Tìm các cặp $x$, $y$ nguyên thỏa mãn: $x^2+xy-6y^2+x+13y=17$",
+  "moc": "đưa vế trái về dạng tích hai biểu thức nguyên bằng một số nguyên cho trước, rồi xét các cách phân tích số đó thành tích hai số nguyên."
+ },
+ {
+  "ma_cau": "T1080000001584",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $a^2+2ab+b^2-ac-bc$",
+  "moc": "ba hạng tử đầu là bình phương của một tổng, hai hạng tử sau có chung thừa số $c$, cả hai nhóm sinh ra thừa số $a+b$."
+ },
+ {
+  "ma_cau": "T1080000001753",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $2x^2-5xy+2y^2$",
+  "moc": "tách hạng tử bậc nhất thành hai hạng tử sao cho nhóm được thành nhân tử chung; với $ax^2+bx+c$ cần hai số có tích bằng $ac$ và tổng bằng $b$."
+ },
+ {
+  "ma_cau": "T108000000624",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(x+2)^3-(2x+3)(4x-1)=(x-3)^3+26$.",
+  "dap_an": "$x = \\dfrac{4}{7}; x = 3$",
+  "moc": "khai triển hai lập phương bằng hằng đẳng thức, $x^3$ ở hai vế triệt tiêu và còn đa thức bậc hai, nên đưa về bình phương của một hiệu bằng một số rồi lấy căn bậc hai."
+ },
+ {
+  "ma_cau": "T1080000001090",
+  "loai": "trac_nghiem",
+  "de": "Kết quả sau khi thu gọn của đơn thức $(-4x^2y) \\cdot \\dfrac{1}{2}x^3y^2$ là",
+  "lua_chon": [
+   "$2x^6y^2$",
+   "$2x^5y^3$",
+   "$-2x^5y^2$",
+   "$-2x^5y^3$"
+  ],
+  "dap_an": "D",
+  "moc": "nhân hai đơn thức là nhân các hệ số với nhau và nhân các luỹ thừa cùng biến với nhau (cộng số mũ)."
+ },
+ {
+  "ma_cau": "T1080000002241",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x-1}{x^2-9}$; $B=\\dfrac{3}{x+3}+\\dfrac{1}{x-3}-\\dfrac{18}{9-x^2}$ với $x\\neq\\pm 3$.\n1) Tính giá trị của $A$ với $x=4$.\n2) Rút gọn biểu thức $B$.\n3) Tìm giá trị của $x$ để $B=4$.\n4) Tìm $x$ nguyên để $\\dfrac{B}{A}$ nhận giá trị nguyên.",
+  "moc": "$9-x^2=-(x-3)(x+3)$ nên $-\\dfrac{18}{9-x^2}=\\dfrac{18}{x^2-9}$; sau khi rút gọn $B$ thành một phân thức đơn giản thì các ý sau làm trên dạng đó."
+ },
+ {
+  "ma_cau": "T1080000001112",
+  "loai": "tu_luan",
+  "de": "Hai bạn Minh và Phương cùng vào cửa hàng văn phòng phẩm để mua bút chì, Minh có $10$ nghìn đồng, Phương có $25$ nghìn đồng. Hai bạn dự định sẽ mua số bút chì vừa đủ với số tiền mình có. Biết bạn Minh chỉ mua bút chì loại I có giá $x$ nghìn đồng một chiếc ($x>0$), bạn Phương chỉ mua bút chì loại II có giá cao hơn giá bút chì loại I là $3$ nghìn đồng.\na) Viết phân thức biểu thị số chiếc bút chì mà bạn Minh đã mua;\nb) Viết phân thức biểu thị số chiếc bút chì mà bạn Phương đã mua;\nc) Biết hôm đó, bạn Phương mua được nhiều bút chì hơn bạn Minh. Viết phân thức biểu thị số bút chì mà bạn Phương mua được nhiều hơn;\nd) Giá bút chì loại I là bao nhiêu thì số chiếc bút chì hai bạn mua được bằng nhau?",
+  "moc": "số bút bằng số tiền chia cho giá một chiếc; ý c là hiệu hai phân thức, ý d là khi hiệu đó bằng $0$."
+ },
+ {
+  "ma_cau": "T1080000001803",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3-19x-30=0$",
+  "moc": "đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000002012",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức sau thành nhân tử: $x^3-9x$",
+  "moc": "đặt $x$ làm nhân tử chung trước, phần trong ngoặc là hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000002245",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $xyz=2023$, tính giá trị của biểu thức $P=\\dfrac{2023x}{xy+2023x+2023}+\\dfrac{y}{yz+y+2023}+\\dfrac{z}{xz+z+1}$",
+  "dap_an": "1",
+  "moc": "thay $2023=xyz$ ở hai phân thức đầu, rồi rút gọn mỗi phân thức để cả ba cùng có mẫu thức $xz+z+1$."
+ },
+ {
+  "ma_cau": "T1080000001350",
+  "loai": "trac_nghiem",
+  "de": "Kết quả phân tích đa thức $x^2+2x-xy-2y$ thành nhân tử là:",
+  "lua_chon": [
+   "$(x+2)(x-y)$.",
+   "$(x-2)(x-y)$.",
+   "$(x-y)(x+y)$.",
+   "$(x+2)(x+y)$."
+  ],
+  "dap_an": "A",
+  "moc": "đa thức có bốn hạng tử, dùng phương pháp **nhóm hạng tử** để xuất hiện nhân tử chung."
+ },
+ {
+  "ma_cau": "T1080000002343",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê sau cho biết tỉ lệ đóng góp vào GDP toàn cầu của Việt Nam trong một số năm.\nNăm: 2011; 2012; 2013; 2014; 2015; 2016; 2017; 2018\nTỉ lệ (%): 0,16; 0,18; 0,19; 0,20; 0,23; 0,24; 0,24; 0,25\n(Theo theglobaleconomy.com)\na) Chọn biểu đồ phù hợp để biểu diễn bảng thống kê này.\nb) Cho biết xu thế về tỉ lệ đóng góp của Việt Nam vào GDP toàn cầu.",
+  "moc": "số liệu thay đổi theo thời gian (các năm liên tiếp) nên chọn biểu đồ đoạn thẳng để thấy rõ xu thế tăng giảm."
+ },
+ {
+  "ma_cau": "T1080000001123",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $\\dfrac{x+5}{x+1}+\\dfrac{3x-1}{x+1}$",
+  "dap_an": "4",
+  "moc": "hai phân thức cùng mẫu thì cộng các tử và giữ nguyên mẫu, rồi rút gọn nếu tử và mẫu có nhân tử chung."
+ },
+ {
+  "ma_cau": "T1080000001543",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x^2+2x)^2-2x^2-4x-3$.",
+  "moc": "$-2x^2-4x=-2(x^2+2x)$, nên đặt $t=x^2+2x$ để đa thức thành tam thức theo $t$."
+ },
+ {
+  "ma_cau": "T1080000001419",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $B=x^2+2x-2013$.",
+  "moc": "hoàn thành bình phương: $x^2+2x$ cần thêm $1$ để thành $(x+1)^2$."
+ },
+ {
+  "ma_cau": "T1080000001675",
+  "loai": "tu_luan",
+  "de": "Rút gọn: $\\left(\\dfrac{5}{8}x^5y^8-5x^4y^2+\\dfrac{7}{9}x^7y^9\\right):\\left(\\dfrac{5}{3}x^3y\\right)$",
+  "moc": "muốn chia một đa thức cho một đơn thức, chia **từng hạng tử** của đa thức cho đơn thức đó rồi cộng các kết quả."
+ },
+ {
+  "ma_cau": "T1080000002090",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức: $(x-1)^3-x(x-2)^2+x-1$.",
+  "moc": "khai triển lập phương của một hiệu và bình phương của một hiệu, sau đó thu gọn."
+ },
+ {
+  "ma_cau": "T1080000001770",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^2(2x-3)=2x-3$",
+  "moc": "đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000002147",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x^2+5y-3xy-5x$.",
+  "moc": "đa thức có bốn hạng tử, không có nhân tử chung chung cho cả bốn nên dùng phương pháp nhóm hạng tử."
+ },
+ {
+  "ma_cau": "T1080000001547",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x^2+3x+1)(x+1)(x+2)-6$.",
+  "moc": "$(x+1)(x+2)=x^2+3x+2$ có cùng phần $x^2+3x$ với thừa số đầu, nên đặt $t=x^2+3x+1$."
+ },
+ {
+  "ma_cau": "T1080000001467",
+  "loai": "tu_luan",
+  "de": "Triển khai biểu thức sau theo hằng đẳng thức: $x^3+8$",
+  "moc": "$8=2^3$ nên $x^3+8$ là tổng hai lập phương, dùng hằng đẳng thức $A^3+B^3=(A+B)(A^2-AB+B^2)$."
+ },
+ {
+  "ma_cau": "T1080000001430",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{4}{x+2}-\\dfrac{3}{x-2}+\\dfrac{12}{x^2-4}$.",
+  "moc": "mẫu chung là $x^2-4=(x-2)(x+2)$; quy đồng ba phân thức rồi cộng trừ các tử."
+ },
+ {
+  "ma_cau": "T1080000002305",
+  "loai": "trac_nghiem",
+  "de": "Đẳng thức nào sau đây là sai?",
+  "lua_chon": [
+   "$a^3+b^3=(a+b)^3-3ab(a+b)$",
+   "$a^3-b^3=(a-b)^3+3ab(a-b)$",
+   "$(-a)^2+(-b)^2=-(a^2+b^2)$",
+   "$4a^2-b^2=(2a-b)(2a+b)$"
+  ],
+  "dap_an": "C",
+  "moc": "khai triển vế phức tạp của mỗi đẳng thức rồi so với vế còn lại để tìm đẳng thức không đúng."
+ },
+ {
+  "ma_cau": "T1080000001974",
+  "loai": "tu_luan",
+  "de": "Thu gọn các biểu thức sau: $(x+2)(x^2-2x+4)$",
+  "moc": "tích $(A+B)(A^2-AB+B^2)$ chính là tổng hai lập phương $A^3+B^3$."
+ },
+ {
+  "ma_cau": "T1080000001272",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $A=x^4-7x^2-18$.",
+  "moc": "đa thức chỉ có $x^4$ và $x^2$ nên coi $x^2$ như một \"biến\" mới; tách $-7x^2$ thành hai hạng tử để nhóm được."
+ },
+ {
+  "ma_cau": "T1080000001140",
+  "loai": "tu_luan",
+  "de": "a) Tính nhanh giá trị biểu thức $A=x^2+2x+1$ tại $x=99$.\nb) Thu gọn biểu thức: $B=(x+2)(x^2-2x+4)-(x^3-2x)$.\nc) Tính $A \\cdot B$.",
+  "moc": "$A$ là bình phương của một tổng nên tính nhanh được; $B$ thu gọn bằng cách nhân đa thức với đa thức rồi bỏ ngoặc, các hạng tử bậc ba triệt tiêu; ý c nhân $A$ với $B$ đã thu gọn."
+ },
+ {
+  "ma_cau": "T1080000001856",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3=\\dfrac{1}{4}x$",
+  "moc": "chuyển hết các hạng tử sang một vế rồi đặt nhân tử chung $x$, phần còn lại là hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001869",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ cột kép như hình vẽ.\na) Lập bảng thống kê trị giá xuất khẩu, nhập khẩu hàng hóa của nước ta trong quý I của giai đoạn 2020 – 2022 (đơn vị: tỉ USD).\nb) So với quý I năm 2020, trị giá xuất khẩu hàng hóa của nước ta trong quý I năm 2022 tăng hay giảm bao nhiêu phần trăm (làm tròn kết quả đến hàng phần mười)?",
+  "moc": "đọc đúng số ghi trên đỉnh từng cột (cột đậm là xuất khẩu, cột trắng là nhập khẩu); phần trăm tăng bằng mức tăng chia cho giá trị ban đầu.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002270",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $27+27x+9x^2+x^3$",
+  "moc": "bốn hạng tử xếp theo luỹ thừa tăng dần có dạng khai triển của lập phương một tổng."
+ },
+ {
+  "ma_cau": "T108000000508",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất có dạng hình chữ nhật với chiều dài là $x+3y$ (m) và chiều rộng là $x-3y$ (m). ($x>3y>0$)\na) Viết biểu thức dưới dạng thu gọn biểu thị diện tích mảnh đất đó.\nNgười ta trồng rau trên toàn bộ diện tích mảnh đất đó, sau 3 tháng thì được thu hoạch và mang đi bán. Tính số tiền thu được sau mỗi lần bán khi $x=10,\\ y=2$, biết rằng mỗi $\\text{m}^2$ trồng rau thu được 50 000 đồng.\nb) Để tiêu thụ toàn bộ số rau này, chủ vườn đưa ra 2 phương án thuê xe vận chuyển:\n- Phương án A (Thuê xe tải nhỏ): Chi phí cố định là 100 000 đồng (tiền bốc xếp) cộng với 3000 đồng cho mỗi mét vuông rau thu hoạch.\n- Phương án B (Thuê xe tải lớn): Không tốn phí bốc xếp cố định, nhưng chi phí vận chuyển là 5000 đồng cho mỗi mét vuông rau thu hoạch.\nVới diện tích mảnh đất ở câu a, chủ vườn nên chọn phương án nào để chi phí vận chuyển là nhỏ nhất (tối ưu nhất)?",
+  "moc": "diện tích hình chữ nhật bằng chiều dài nhân chiều rộng; tích $(x+3y)(x-3y)$ khi khai triển có hai hạng tử đối nhau triệt tiêu, chỉ còn hiệu của hai bình phương."
+ },
+ {
+  "ma_cau": "T108000000380",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $(5x^2y^2-2x^2y+4xy^2+7)-(5x^2y^2-5x^2y-2xy^2+7)$",
+  "moc": "bỏ ngoặc có dấu trừ đứng trước thì phải đổi dấu **tất cả** các hạng tử trong ngoặc, rồi nhóm các hạng tử đồng dạng."
+ },
+ {
+  "ma_cau": "T1080000001618",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(x+3)(x-4)-(2x+1)(x-3)=-x(x+2)$",
+  "moc": "sau khi nhân các đa thức, hạng tử $x^2$ ở hai vế bằng nhau nên triệt tiêu, còn một biểu thức bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001586",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-4x-5$",
+  "moc": "tách hạng tử bậc nhất thành hai hạng tử sao cho khi nhóm lại xuất hiện nhân tử chung."
+ },
+ {
+  "ma_cau": "T1080000002445",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức: $A=(x+2)(x^2-2x+4)+2(x+1)(1-x)$; $B=(2x-y)^2-2(4x^2-y^2)+(2x+y)^2+4(y+2)$\n1) Thu gọn đa thức $A$ và $B$.\n2) Tính giá trị của $A$ tại $x=2$.\n3) Chứng minh rằng giá trị biểu thức $B$ luôn dương với mọi giá trị của $x$, $y$.",
+  "moc": "nhận ra các hằng đẳng thức (tổng hai lập phương, hiệu hai bình phương, bình phương) để thu gọn nhanh; ý 3 đưa $B$ về dạng \"bình phương cộng một số dương\"."
+ },
+ {
+  "ma_cau": "T1080000001424",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{4x-3}{10x^2y}+\\dfrac{x+3}{10x^2y}$.",
+  "moc": "hai phân thức cùng mẫu nên cộng các tử, giữ nguyên mẫu rồi rút gọn."
+ },
+ {
+  "ma_cau": "T108000000801",
+  "loai": "tu_luan",
+  "de": "Tìm đa thức $N$ thỏa mãn điều kiện: $(3x^5-4x^4+6x^3)=(-2x^2)\\cdot N$.",
+  "moc": "$N$ là một thừa số chưa biết của tích, nên $N$ bằng tích đã cho chia cho thừa số đã biết."
+ },
+ {
+  "ma_cau": "T1080000001764",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x(3x+1)+(x-1)^2-(2x+1)(2x-1)=0$",
+  "dap_an": "2",
+  "moc": "khai triển cả hai vế bằng hằng đẳng thức và quy tắc nhân đa thức; các hạng tử bậc cao giống nhau ở hai vế triệt tiêu, chỉ còn dạng $ax=b$."
+ },
+ {
+  "ma_cau": "T1080000001631",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $B=(x+2y)(x^2-2xy+4y^2)-x(x^2-4y)$.",
+  "moc": "tích $(x+2y)(x^2-2xy+4y^2)$ có dạng $(A+B)(A^2-AB+B^2)$ với $A=x$, $B=2y$, nên dùng hằng đẳng thức tổng hai lập phương thay vì nhân từng hạng tử."
+ },
+ {
+  "ma_cau": "T108000000799",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các biểu thức sau không phụ thuộc vào $x$: $A=(3x+7)(2x+3)-(3x-5)(2x+11)$.",
+  "moc": "biểu thức không phụ thuộc vào $x$ nghĩa là sau khi khai triển và thu gọn, mọi hạng tử chứa $x$ đều triệt tiêu, chỉ còn lại một số."
+ },
+ {
+  "ma_cau": "T1080000001754",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-xy-2y^2$",
+  "moc": "tách hạng tử bậc nhất thành hai hạng tử sao cho nhóm được thành nhân tử chung; với $ax^2+bx+c$ cần hai số có tích bằng $ac$ và tổng bằng $b$."
+ },
+ {
+  "ma_cau": "T1080000001304",
+  "loai": "trac_nghiem",
+  "de": "Điểm $M$ trong mặt phẳng tọa độ $Oxy$ dưới đây có tọa độ:",
+  "lua_chon": [
+   "$(-1;1)$",
+   "$(-2;1)$",
+   "$(1;-1)$",
+   "$(1;-2)$"
+  ],
+  "dap_an": "B",
+  "moc": "tọa độ của một điểm viết theo thứ tự (hoành độ; tung độ), mỗi số tìm được bằng cách hạ đường vuông góc xuống trục tương ứng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001362",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^2-(x+2)(3x-7)=4$.",
+  "moc": "chuyển $4$ sang vế trái rồi viết $x^2-4$ thành tích, khi đó cả hai hạng tử đều có nhân tử chung $(x+2)$."
+ },
+ {
+  "ma_cau": "T1080000001437",
+  "loai": "tu_luan",
+  "de": "Giá cước gọi ngoại mạng của nhà mạng Viettel là $1190$ đồng mỗi phút. Gọi $A$ là số tiền cần trả sau khi sử dụng $t$ (phút) gọi ngoại mạng bằng sim Viettel.\na) Viết công thức tính $A$ theo thời gian $t$ của cuộc gọi.\nb) $A$ có là hàm số của $t$ không?\nc) Tính cước cuộc gọi $15$ phút.",
+  "moc": "số tiền bằng giá cước mỗi phút nhân số phút; mỗi giá trị của $t$ cho đúng một giá trị của $A$ nên $A$ là hàm số của $t$."
+ }
+]

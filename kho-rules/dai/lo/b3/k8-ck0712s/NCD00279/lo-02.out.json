@@ -1,0 +1,50 @@
+[
+ {
+  "ma_cau": "T1080000001659",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Gọi tên quạt, lập bảng, tính số con; có bảng không vẽ."
+ },
+ {
+  "ma_cau": "T1080000002123",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ cột, kèm chọn biểu đồ cho tỉ lệ."
+ },
+ {
+  "ma_cau": "T1080000001325",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu (trực tiếp)."
+ },
+ {
+  "ma_cau": "T1080000001477",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Gọi tên biểu đồ tranh, lập bảng; không vẽ."
+ },
+ {
+  "ma_cau": "T1080000001811",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ quạt, kèm đọc và tính."
+ },
+ {
+  "ma_cau": "T1080000001162",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "TN chọn biểu đồ cho sự thay đổi theo thời gian."
+ },
+ {
+  "ma_cau": "T1080000002046",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "Hỏi số liệu cột kép nào không hợp lí (mục C #3)."
+ },
+ {
+  "ma_cau": "T1080000001813",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ cột kép, kèm nhận xét, tính, so sánh."
+ }
+]

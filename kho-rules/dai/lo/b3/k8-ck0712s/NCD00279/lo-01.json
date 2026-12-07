@@ -1,0 +1,592 @@
+[
+ {
+  "ma_cau": "T1080000002344",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột ở hình vẽ bên biểu diễn tỉ lệ về giá trị đạt được của khoáng sản xuất khẩu nước ngoài của nước ta (tính theo tỉ số phần trăm).\na) Lập bảng thống kê tỉ lệ về giá trị đạt được của khoáng sản xuất khẩu nước ngoài của nước ta theo mẫu sau:\nKhoáng sản: Dầu; Than đá; Sắt; Vàng\nTỉ lệ phần trăm (%): (để trống)\nb) Khoáng sản nào có tỉ lệ phần trăm xuất khẩu nước ngoài cao nhất? thấp nhất?\nc) Dựa vào biểu đồ trên người ta có một nhận định cho rằng tỉ lệ than đá xuất khẩu nước ngoài gấp 5 lần so với vàng. Theo em nhận đó đúng không? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc số ghi trên đầu mỗi cột để lập bảng, rồi so sánh các số đó cho các câu hỏi còn lại.\n**Bước 1.** Ý a: đọc số ghi trên đầu từng cột ứng với từng khoáng sản rồi điền vào bảng theo thứ tự.\n**Bước 2.** Ý b: tìm số lớn nhất và số nhỏ nhất trong bảng vừa lập.\n**Bước 3.** Ý c: tính thương của tỉ lệ than đá chia cho tỉ lệ vàng rồi so với nhận định.\n**Phần 2. Trình bày**\na) Bảng thống kê:\nKhoáng sản: Dầu; Than đá; Sắt; Vàng\nTỉ lệ phần trăm (%): $60$; $25$; $10$; $5$\nb) Dầu có tỉ lệ cao nhất ($60\\%$), vàng có tỉ lệ thấp nhất ($5\\%$).\nc) Tỉ lệ than đá là $25\\%$, tỉ lệ vàng là $5\\%$ và $25:5=5$.\nVậy nhận định \"tỉ lệ than đá gấp 5 lần vàng\" là đúng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001660",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép ở hình bên biểu diễn diện tích gieo trồng lúa trong các năm 2019; 2020 của các vùng: Tây Nguyên; Đông Nam Bộ; Đồng bằng sông Hồng; Đồng bằng sông Cửu Long (đơn vị: nghìn ha). (Nguồn: Niên giám thống kê 2021).\na) Lập bảng thống kê tỉ số diện tích gieo trồng lúa của năm 2019 và diện tích gieo trồng lúa của năm 2020 của mỗi vùng nói trên (viết tỉ số ở dạng số thập phân và làm tròn kết quả đến hàng phần mười).\nb) Nêu nhận xét về sự thay đổi của các tỉ số trong bảng đã lập ở câu a.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tỉ số cần tính là diện tích năm 2019 chia cho diện tích năm 2020 của cùng một vùng, rồi làm tròn đến hàng phần mười.\n**Bước 1.** Ý a: đọc hai số liệu trên hai cột của từng vùng (cột trắng là năm 2019, cột xanh là năm 2020).\n**Bước 2.** Chia số liệu năm 2019 cho số liệu năm 2020 ở mỗi vùng, làm tròn đến hàng phần mười rồi ghi vào bảng.\n**Bước 3.** Ý b: so sánh các tỉ số với $1$ để nhận xét diện tích tăng hay giảm; thử xem các tỉ số lệch khỏi $1$ nhiều hay ít.\n**Chú ý:** tỉ số lớn hơn $1$ nghĩa là diện tích năm 2019 lớn hơn năm 2020, tức năm 2020 diện tích giảm.\n**Phần 2. Trình bày**\na) Tỉ số diện tích năm 2019 và năm 2020 của từng vùng:\nTây Nguyên: $\\dfrac{ …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002346",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê tỉ lệ phần trăm các trái cây yêu thích của 40 học sinh lớp 8A theo mỗi loại trái cây: Chuối; Cam; Lê; Măng cụt.\na) Lập bảng thống kê số học sinh 8A yêu thích từng loại trái cây: Chuối; Cam; Lê; Măng cụt theo mẫu sau:\nLoại trái cây: Chuối; Cam; Lê; Măng cụt\nSố học sinh: ?; ?; ?; ?\nb) Số học sinh yêu thích Lê ít hơn tổng số học sinh yêu thích các loại trái cây còn lại là bao nhiêu học sinh?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số học sinh mỗi loại bằng tỉ lệ phần trăm của loại đó nhân với tổng $40$ học sinh.\n**Bước 1.** Ý a: đọc tỉ lệ phần trăm ghi trên từng hình quạt trong biểu đồ.\n**Bước 2.** Ý a: nhân tỉ lệ của từng loại với tổng số $40$ học sinh rồi điền vào bảng.\n**Bước 3.** Ý b: cộng số học sinh của ba loại còn lại rồi lấy hiệu với số học sinh thích Lê.\n**Phần 2. Trình bày**\na) Chuối $20\\%$: $40 \\cdot 20\\%=8$ (học sinh).\nCam $20\\%$: $40 \\cdot 20\\%=8$ (học sinh).\nLê $30\\%$: $40 \\cdot 30\\%=12$ (học sinh).\nMăng cụt $30\\%$: $40 \\cdot 30\\%=12$ (học sinh).\nBảng thống kê:\nLoại trái cây: Chuối; Cam; Lê; Măng cụt\nSố học sinh: $8$; $8$; $12$; $12$\nb) Số học sinh yêu thích các loại c …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002504",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột ở hình vẽ bên biểu diễn tỉ lệ về giá trị đạt được của khoáng sản xuất khẩu của nước ta (tính theo tỉ số phần trăm).\na) Lập bảng thống kê.\nb) Vẽ biểu đồ hình quạt tròn biểu diễn các dữ liệu thống kê trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc số liệu trên đầu mỗi cột để lập bảng; muốn vẽ biểu đồ quạt tròn thì đổi mỗi tỉ lệ phần trăm ra số đo góc ở tâm bằng cách lấy tỉ lệ nhân với $360^\\circ$.\n**Bước 1.** Ý a: đọc giá trị ghi trên từng cột (dầu, than đá, sắt, vàng) rồi lập bảng hai hàng.\n**Bước 2.** Ý a: cộng các tỉ lệ để kiểm tra tổng có bằng $100\\%$ hay không.\n**Bước 3.** Ý b: tính số đo góc ở tâm của từng hình quạt bằng cách nhân tỉ lệ của nó với $360^\\circ$.\n**Bước 4.** Ý b: vẽ đường tròn, chia thành các hình quạt có góc ở tâm vừa tính, ghi tên và tỉ lệ vào từng hình quạt.\n**Phần 2. Trình bày**\na) Bảng thống kê tỉ lệ giá trị khoáng sản xuất khẩu:\n| Khoáng sản | Dầu | Than đá | Sắt | Vàng …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002124",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ đoạn thẳng Hình 5.2.\na) Lập bảng thống kê biểu diễn dữ liệu cho trong biểu đồ.\nb) Vẽ biểu đồ cột biểu diễn dữ liệu này.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc từng điểm trên biểu đồ đoạn thẳng để lấy cặp (năm, tỉ lệ), lập bảng rồi vẽ cột có chiều cao bằng tỉ lệ.\n**Bước 1.** Ý a: đọc tỉ lệ ghi cạnh mỗi điểm ứng với các năm từ $2015$ đến $2021$.\n**Bước 2.** Ghi các cặp số liệu vào bảng gồm hai hàng: năm và tỉ lệ.\n**Bước 3.** Ý b: vẽ trục ngang là năm, trục dọc là tỉ lệ (%), mỗi năm một cột cao bằng tỉ lệ tương ứng.\n**Phần 2. Trình bày**\na) Bảng thống kê tỉ lệ trẻ dưới $5$ tuổi suy dinh dưỡng ở Việt Nam:\nNăm: 2015; 2016; 2017; 2018; 2019; 2020; 2021.\nTỉ lệ (%): 14,1; 13,9; 13,4; 13,2; 12,2; 11,5; 11,2.\nb) Biểu đồ cột: trục ngang ghi các năm, trục dọc ghi tỉ lệ (%); các cột cao lần lượt $14{,}1$; $13{,}9$; $13{, …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002345",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép ở hình bên biểu diễn trị giá xuất khẩu lớn của các mặt hàng điện thoại và linh kiện; hàng dệt, may; giày dép; gỗ và sản phẩm gỗ trong 15 ngày đầu năm 2023 và cùng kỳ năm 2022. (Nguồn: Tổng cục hải quan)\na) 1/1/2022 – 15/1/2022 tổng trị giá xuất khẩu lớn của các mặt hàng điện thoại và linh kiện; hàng dệt, may; giày dép; gỗ và sản phẩm gỗ là bao nhiêu tỷ USD?\nb) 1/1/2023 – 15/1/2023 tổng trị giá xuất khẩu lớn của các mặt hàng điện thoại và linh kiện; hàng dệt, may; giày dép; gỗ và sản phẩm gỗ là bao nhiêu tỷ USD?\nc) Trong 15 ngày đầu năm 2023 và cùng kỳ năm 2022 mặt hàng nào có giá trị xuất khẩu cao nhất? Mặt hàng nào có giá trị xuất khẩu thấp nhất?\nd) Phân tích xu thế về trị giá xuất khẩu của các mặt hàng trên. Trong năm tới nên xuất khẩu nhiều mặt hàng nào?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi mặt hàng có một cặp cột (trắng là năm 2022, cam là năm 2023); đọc số ghi trên đầu cột rồi cộng, so sánh.\n**Bước 1.** Ý a, b: đọc bốn số của cột trắng và bốn số của cột cam rồi cộng riêng từng nhóm.\n**Bước 2.** Ý c: so sánh các số trong từng kì để tìm mặt hàng có giá trị lớn nhất và nhỏ nhất.\n**Bước 3.** Ý d: tính hiệu giữa cột cam và cột trắng của từng mặt hàng để biết tăng hay giảm, từ đó đưa ra nhận xét.\n**Phần 2. Trình bày**\nSố liệu đọc từ biểu đồ (đơn vị tỷ USD): điện thoại và linh kiện $2{,}28$ (2022) và $2{,}68$ (2023); hàng dệt, may $1{,}51$ và $1{,}57$; giày dép $0{,}89$ và $1{,}02$; gỗ và sản phẩm gỗ $0{,}67$ và $0{,}59$.\na) Tổng trị giá xuất  …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002044",
+  "loai": "tu_luan",
+  "de": "Cho các dãy dữ liệu là số liệu sau, em hãy cho biết đâu là dữ liệu liên tục, đâu là dữ liệu rời rạc.\na) Nhiệt độ không khí trung bình $5$ ngày trong tháng $1/2023$ là $17{,}3^\\circ C$; $17{,}5^\\circ C$; $18{,}1^\\circ C$; $17{,}9^\\circ C$; $16{,}9^\\circ C$.\nb) Số đôi giày của các thành viên trong một gia đình: $2$; $4$; $6$; $3$.\nc) Số công tơ điện của một hộ gia đình trong $5$ giờ liên tiếp là $133{,}4$ kW.h; $134{,}1$ kW.h; $135{,}0$ kW.h; $137{,}7$ kW.h; $140{,}2$ kW.h.\nd) Số học sinh vi phạm nội quy của lớp $8A$ trong $4$ tuần của tháng $3$ là: $6$; $3$; $7$; $6$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dữ liệu đếm được (số nguyên) là rời rạc, dữ liệu đo đạc có thể nhận giá trị thập phân là liên tục.\n**Bước 1.** Với mỗi dãy, xem dữ liệu có phải kết quả của việc đếm hay của việc đo.\n**Bước 2.** Dữ liệu đếm các đối tượng riêng lẻ như đôi giày, học sinh là dữ liệu rời rạc.\n**Bước 3.** Dữ liệu đo nhiệt độ, số điện tiêu thụ có thể lấy mọi giá trị trong một khoảng là dữ liệu liên tục.\n**Phần 2. Trình bày**\na) Nhiệt độ là số đo, có thể nhận nhiều giá trị thập phân nên là dữ liệu liên tục.\nb) Số đôi giày là số đếm được nên là dữ liệu rời rạc.\nc) Số điện tiêu thụ là số đo (kW.h) nên là dữ liệu liên tục.\nd) Số học sinh vi phạm là số đếm được nên là dữ liệu rời rạc."
+ },
+ {
+  "ma_cau": "T1080000001910",
+  "loai": "tu_luan",
+  "de": "Cho bảng thống kê về tỉ lệ phần trăm yêu thích môn học của lớp 8C.\nMôn học yêu thích: Toán; Văn; Anh; Khoa học.\nTỉ lệ phần trăm: 30%; 25%; 20%; 25%.\na) Vẽ biểu đồ cột thể hiện bảng thống kê trên.\nb) Vẽ biểu đồ quạt tròn thể hiện bảng thống kê trên.\nc) Có nhận xét gì về việc so sánh hai biểu đồ trên và việc bảng thống kê cho tỉ lệ phần trăm nhưng lại được biểu thị trên biểu đồ cột.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ cột so sánh độ lớn từng môn, biểu đồ quạt tròn cho thấy mỗi môn chiếm bao nhiêu phần của cả lớp (tổng 100%).\n**Bước 1.** Ý a: vẽ hai trục, trục ngang ghi tên bốn môn, trục dọc ghi tỉ lệ phần trăm; vẽ bốn cột có chiều cao 30, 25, 20, 25.\n**Bước 2.** Ý b: đổi tỉ lệ phần trăm thành số đo cung bằng cách lấy tỉ lệ nhân với $360^\\circ$, rồi chia hình tròn theo các cung đó.\n**Bước 3.** Ý c: so sánh hai biểu đồ xem điều gì thấy rõ hơn ở mỗi loại, và xét vì sao dữ liệu dạng phần trăm của một tổng lại hợp với một loại biểu đồ hơn.\n**Phần 2. Trình bày**\na) Vẽ biểu đồ cột: trục ngang ghi các môn Toán, Văn, Anh, Khoa học; trục dọc ghi tỉ lệ phần trăm; chiều cao …"
+ },
+ {
+  "ma_cau": "T1080000001478",
+  "loai": "tu_luan",
+  "de": "Biểu đồ (H.5.20) cho biết cơ cấu GDP của Việt Nam năm 2021. Dựa vào biểu đồ em hãy cho biết lĩnh vực nào đóng góp nhiều nhất vào GDP, với bao nhiêu phần trăm?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trong biểu đồ hình quạt tròn, lĩnh vực đóng góp nhiều nhất là phần có hình quạt lớn nhất, ứng với tỉ lệ phần trăm lớn nhất.\n**Bước 1.** Đọc các tỉ lệ phần trăm ghi trên từng hình quạt của biểu đồ.\n**Bước 2.** So sánh các tỉ lệ để tìm hình quạt có tỉ lệ lớn nhất, đối chiếu với hình quạt chiếm diện tích lớn nhất.\n**Bước 3.** Đối chiếu màu của hình quạt đó với chú giải để biết tên lĩnh vực và ghi kèm tỉ lệ phần trăm.\n**Phần 2. Trình bày**\nHình quạt lớn nhất có tỉ lệ $40{,}95\\%$.\nĐối chiếu với chú giải, đó là lĩnh vực Dịch vụ.\nVậy lĩnh vực Dịch vụ đóng góp nhiều nhất vào GDP, với $40{,}95\\%$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001443",
+  "loai": "trac_nghiem",
+  "de": "Thống kê tỉ lệ % kết quả cuối năm của lớp 8A được cho trong bảng sau:\nXếp loại học lực: Tốt — 15%; Khá — 35%; Đạt — 42%; Chưa đạt — 8%.\nLoại học lực từ đạt trở lên chiếm bao nhiêu %?",
+  "lua_chon": [
+   "$42\\%$",
+   "$50\\%$",
+   "$77\\%$",
+   "$92\\%$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** \"từ đạt trở lên\" gồm cả ba loại Đạt, Khá, Tốt; tỉ lệ cần tìm là tổng ba tỉ lệ đó.\n**Bước 1.** Xác định các loại học lực thuộc nhóm \"từ đạt trở lên\", loại bỏ loại Chưa đạt.\n**Bước 2.** Cộng các tỉ lệ phần trăm của những loại đó lại với nhau.\n**Bước 3.** Có thể kiểm tra lại bằng cách lấy $100\\%$ trừ tỉ lệ loại Chưa đạt.\n**Phần 2. Trình bày**\nTỉ lệ học sinh từ đạt trở lên là $15\\%+35\\%+42\\%=92\\%$.\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001280",
+  "loai": "trac_nghiem",
+  "de": "An đứng từ xa quan sát và ghi lại xem bạn nào đi sang đường sử dụng cầu vượt khi tan trường. Phương pháp An thu thập dữ liệu là gì?",
+  "lua_chon": [
+   "Quan sát.",
+   "Lập bảng hỏi",
+   "Từ nguồn có sẵn.",
+   "Phỏng vấn"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân biệt phương pháp thu thập dữ liệu theo **cách người thu thập lấy thông tin**: tự nhìn và ghi lại, hay hỏi người khác, hay lấy từ tài liệu đã có.\n**Bước 1.** Nhắc lại bốn phương pháp thu thập dữ liệu: quan sát, lập bảng hỏi, phỏng vấn, lấy từ nguồn có sẵn.\n**Bước 2.** Xác định An làm gì: An có hỏi ai không, có đọc tài liệu nào không, hay chỉ tự nhìn và ghi lại.\n**Bước 3.** Đối chiếu hành động của An với đặc điểm của từng phương pháp rồi chọn phương pháp khớp.\n**Phần 2. Trình bày**\nAn đứng từ xa, tự nhìn và ghi lại bạn nào đi qua cầu vượt, không hỏi ai và không lấy số liệu có sẵn, nên An thu thập dữ liệu bằng cách quan sát.\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000002045",
+  "loai": "tu_luan",
+  "de": "Để đảm bảo kì thi cuối HKI lớp $8$ một cách khách quan nhà trường chia phòng. Lớp $8$ có $105$ học sinh được chia thành $5$ phòng. Bảng thống kê số học sinh ở mỗi phòng như hình bên dưới.\nTheo em số liệu đã cho trong bảng thống kê trên có hợp lí không? Giải thích?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tổng số học sinh các phòng phải bằng tổng số học sinh của lớp $8$.\n**Bước 1.** Đọc số học sinh của từng phòng trong bảng thống kê.\n**Bước 2.** Cộng số học sinh của cả $5$ phòng lại.\n**Bước 3.** So sánh tổng vừa tìm với $105$ học sinh để kết luận có hợp lí hay không.\n**Phần 2. Trình bày**\nTổng số học sinh của $5$ phòng là:\n$21+21+20+22+22=106$ (học sinh)\nMà lớp $8$ chỉ có $105$ học sinh, nên $106\\ne 105$.\nVậy số liệu trong bảng thống kê không hợp lí vì tổng số học sinh của các phòng không bằng số học sinh của lớp.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001155",
+  "loai": "tu_luan",
+  "de": "(Dành cho HS học sách KNTT) Điều tra số lượng học sinh tham gia Câu lạc bộ nghệ thuật và câu lạc bộ thể thao của các lớp khối 8 một trường thu được bảng thống kê sau:\nLớp 8A: CLB nghệ thuật 16 học sinh; CLB thể thao 8 học sinh.\nLớp 8B: CLB nghệ thuật 4 học sinh; CLB thể thao 12 học sinh.\nLớp 8C: CLB nghệ thuật 8 học sinh; CLB thể thao 10 học sinh.\nLớp 8D: CLB nghệ thuật 8 học sinh; CLB thể thao 5 học sinh.\na) Vẽ biểu đồ thích hợp thể hiện số lượng học sinh tham gia hai câu lạc bộ của các lớp.\nb) Cho biết số học sinh của lớp 8A là 45 học sinh. Hỏi số học sinh lớp 8A tham gia từng CLB nghệ thuật và thể thao chiếm bao nhiêu phần trăm? (Làm tròn đến số thập phân thứ nhất)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai dãy số liệu cùng đo trên bốn lớp nên so sánh bằng biểu đồ cột kép; phần trăm bằng số học sinh của CLB chia cho sĩ số lớp.\n**Bước 1.** Ý a: chọn biểu đồ cột kép, mỗi lớp là một nhóm hai cột (nghệ thuật, thể thao) cùng một thang chia.\n**Bước 2.** Vẽ trục ngang là tên lớp, trục dọc là số học sinh, chiều cao mỗi cột bằng số liệu trong bảng, có chú giải hai màu.\n**Bước 3.** Ý b: lấy số học sinh lớp 8A của từng CLB chia cho 45 rồi nhân với $100\\%$.\n**Bước 4.** Làm tròn từng kết quả đến một chữ số thập phân theo yêu cầu đề.\n**Phần 2. Trình bày**\na) Biểu đồ cột kép (xem hình): với mỗi lớp 8A, 8B, 8C, 8D vẽ hai cột liền nhau có chiều cao lần lượt bằng số học si …"
+ },
+ {
+  "ma_cau": "T1080000002502",
+  "loai": "trac_nghiem",
+  "de": "Bảng sau đây cho biết lượng nhựa phế thải xuất khẩu của một số quốc gia Đông Nam Á năm $2017$ (theo ourworldindata.org):\nQuốc gia: Indonesia; Malaysia; Singapore; Thái Lan; Việt Nam.\nKhối lượng (tấn): $193\\,386$; $165\\,827$; $56\\,385$; $196\\,839$; $302\\,159$.\nNên dùng loại biểu đồ nào để biểu diễn bảng số liệu trên:",
+  "lua_chon": [
+   "Biểu đồ cột.",
+   "Biểu đồ cột kép.",
+   "Biểu đồ đoạn thẳng.",
+   "Biểu đồ quạt tròn."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chọn biểu đồ theo mục đích: so sánh các số liệu riêng rẽ thì dùng cột; so sánh hai bộ số liệu thì dùng cột kép; thay đổi theo thời gian thì dùng đoạn thẳng; tỉ lệ các phần của một tổng thì dùng quạt tròn.\n**Bước 1.** Xác định bảng có bao nhiêu hàng số liệu và số liệu thuộc loại nào (khối lượng của từng quốc gia, chỉ một năm).\n**Bước 2.** Loại biểu đồ cột kép (cần hai bộ số liệu) và biểu đồ đoạn thẳng (cần số liệu theo thời gian).\n**Bước 3.** Cân nhắc biểu đồ quạt tròn: đề không yêu cầu tỉ lệ phần trăm, chỉ cần so sánh khối lượng giữa các nước.\n**Phần 2. Trình bày**\nBảng chỉ có một hàng số liệu (khối lượng nhựa phế thải của $5$ quốc gia trong năm $2017$) và …"
+ },
+ {
+  "ma_cau": "T1080000001357",
+  "loai": "tu_luan",
+  "de": "Chương trình \"Tết sẻ chia\" là hoạt động thường niên của trường THCS & THPT Lương Thế Vinh nhằm mang cái Tết ấm áp đến với trẻ em vùng cao.\nBiểu đồ cột kép dưới đây thống kê số lượng Bánh chưng (do học sinh tự gói) và Áo ấm (quyên góp) mà nhà trường đã gửi tặng trong 3 năm gần đây.\na) Lập bảng thống kê số lượng Bánh chưng và Áo ấm qua các năm.\nb) Số lượng Bánh chưng năm 2024 tăng bao nhiêu chiếc so với năm 2022?\nc) Tính tỉ lệ phần trăm số lượng Áo ấm so với tổng số phần quà (tính cả Bánh chưng và Áo ấm) trong năm 2024 (làm tròn kết quả đến chữ số thập phân thứ nhất).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc đúng số liệu trên từng cột của biểu đồ (cột đậm là Bánh chưng, cột có gạch chéo là Áo ấm) rồi dùng các số đó ở cả ba ý.\n**Bước 1.** Ý a: đọc số ghi trên đầu mỗi cột theo từng năm và theo từng loại, rồi xếp vào bảng có một hàng cho mỗi loại quà.\n**Bước 2.** Ý b: lấy số Bánh chưng năm 2024 trừ đi số Bánh chưng năm 2022 từ bảng ở ý a.\n**Bước 3.** Ý c: tính tổng số phần quà năm 2024 bằng cách cộng số Bánh chưng và số Áo ấm của năm đó.\n**Bước 4.** Ý c: chia số Áo ấm năm 2024 cho tổng số phần quà, nhân $100\\%$ rồi làm tròn đến một chữ số thập phân.\n**Phần 2. Trình bày**\na) Bảng thống kê số lượng (đơn vị: chiếc):\nNăm 2022: Bánh chưng $800$; Áo ấm $500$.\nNăm 2 …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001851",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu đồ doanh thu 6 tháng cuối năm của hai công ty A và B (đơn vị: tỉ đồng).\na) Lập bảng thống kê cho dữ liệu trên hai biểu đồ.\nb) Có thể căn cứ vào độ dốc của 2 đường gấp khúc trên hai biểu đồ để đánh giá về tốc độ tăng doanh thu trong 6 tháng cuối năm của hai công ty không? Tại sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** độ dốc của đường gấp khúc chỉ so sánh được khi hai biểu đồ dùng cùng một khoảng chia trên trục tung; vì vậy phải đọc đúng số liệu từng tháng và xem hai trục chia như thế nào.\n**Bước 1.** Ý a: đọc số ghi trên từng điểm của mỗi đường gấp khúc theo thứ tự từ tháng 7 đến tháng 12 và ghi vào bảng.\n**Bước 2.** Ý b: nhìn hai trục tung xem mỗi vạch chia ứng với bao nhiêu tỉ đồng ở từng biểu đồ.\n**Bước 3.** Ý b: so sánh mức tăng thực tế giữa tháng 7 và tháng 12 của hai công ty để kết luận có thể dựa vào độ dốc hay không.\n**Phần 2. Trình bày**\na) Bảng thống kê doanh thu 6 tháng cuối năm (đơn vị: tỉ đồng):\nCông ty A: Tháng 7: $3$; Tháng 8: $5$; Tháng 9: $6$; Tháng 10 …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002135",
+  "loai": "trac_nghiem",
+  "de": "Dữ liệu có số liệu rời rạc là:",
+  "lua_chon": [
+   "Cân nặng của một người.",
+   "Chiều cao của học sinh lớp 8A.",
+   "Số học sinh trong một lớp.",
+   "Nhiệt độ trong một ngày."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số liệu rời rạc là số liệu đếm được, nhận các giá trị riêng lẻ (thường là số nguyên), khác với số liệu liên tục đo được.\n**Bước 1.** Nhớ sự khác nhau giữa số liệu rời rạc (đếm) và số liệu liên tục (đo).\n**Bước 2.** Xác định mỗi phương án là đếm hay đo.\n**Bước 3.** Chọn phương án là kết quả của việc đếm.\n**Phần 2. Trình bày**\nCân nặng, chiều cao, nhiệt độ là những đại lượng đo được, nhận giá trị liên tục.\nSố học sinh trong một lớp là kết quả đếm, chỉ nhận các giá trị nguyên $0$, $1$, $2$, ... nên là số liệu rời rạc.\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002506",
+  "loai": "tu_luan",
+  "de": "Ngay sau vòng tứ kết World Cup 2022, một website điện tử đã khảo sát dự đoán đội vô địch của độc giả với câu hỏi \"Theo bạn, đội bóng nào sẽ vô địch World Cup 2022?\" với $4$ phương án trả lời: A. Argentina; B. Croatia; C. Ma rốc; D. Pháp. Trước khi vòng bán kết bắt đầu, ban quản trị website đã thu được $1765$ phản hồi với $800$ lựa chọn A, $350$ lựa chọn B, $115$ lựa chọn C và $500$ lựa chọn D.\na) Dữ liệu trên đã được thu thập bằng cách nào?\nb) Lựa chọn biểu đồ để biểu diễn dữ liệu thu được. Vẽ biểu đồ đó.\nc) Nếu muốn biểu diễn tỉ lệ bình chọn cho mỗi đội bóng thì nên dùng biểu đồ nào?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a phân biệt thu thập trực tiếp (tự khảo sát, hỏi ý kiến) với thu thập gián tiếp (lấy từ nguồn có sẵn); ý b so sánh số lượng bình chọn nên dùng biểu đồ cột; ý c muốn nói về tỉ lệ thì dùng biểu đồ quạt tròn.\n**Bước 1.** Ý a: xem số liệu do ai thu thập và thu thập bằng cách nào (đặt câu hỏi cho độc giả và ghi lại câu trả lời).\n**Bước 2.** Ý b: các số liệu là số lượt bình chọn của từng đội, cần so sánh độ lớn với nhau nên chọn biểu đồ cột.\n**Bước 3.** Ý b: vẽ hai trục, chia trục dọc sao cho cột cao nhất là $800$ vẫn nằm trong hình, vẽ bốn cột có chiều cao tương ứng.\n**Bước 4.** Ý c: biểu diễn tỉ lệ các phần so với tổng số $1765$ phản hồi thì dùng biểu đồ quạ …"
+ },
+ {
+  "ma_cau": "T1080000002343",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê sau cho biết tỉ lệ đóng góp vào GDP toàn cầu của Việt Nam trong một số năm.\nNăm: 2011; 2012; 2013; 2014; 2015; 2016; 2017; 2018\nTỉ lệ (%): 0,16; 0,18; 0,19; 0,20; 0,23; 0,24; 0,24; 0,25\n(Theo theglobaleconomy.com)\na) Chọn biểu đồ phù hợp để biểu diễn bảng thống kê này.\nb) Cho biết xu thế về tỉ lệ đóng góp của Việt Nam vào GDP toàn cầu.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số liệu thay đổi theo thời gian (các năm liên tiếp) nên chọn biểu đồ đoạn thẳng để thấy rõ xu thế tăng giảm.\n**Bước 1.** Ý a: xét bản chất số liệu là một đại lượng thay đổi theo từng năm để chọn loại biểu đồ phù hợp.\n**Bước 2.** Ý a: nêu cách vẽ, đặt các năm trên trục ngang, tỉ lệ trên trục dọc rồi nối các điểm bằng đoạn thẳng.\n**Bước 3.** Ý b: nhìn đường gấp khúc đi lên hay đi xuống từ năm đầu đến năm cuối và so hai năm liền nhau.\n**Phần 2. Trình bày**\na) Số liệu là tỉ lệ đóng góp qua các năm liên tiếp, thể hiện sự thay đổi theo thời gian nên chọn biểu đồ đoạn thẳng.\nBiểu đồ vẽ như hình giải: trục ngang là năm, trục dọc là tỉ lệ (%), mỗi năm là một điểm,  …"
+ },
+ {
+  "ma_cau": "T1080000001869",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ cột kép như hình vẽ.\na) Lập bảng thống kê trị giá xuất khẩu, nhập khẩu hàng hóa của nước ta trong quý I của giai đoạn 2020 – 2022 (đơn vị: tỉ USD).\nb) So với quý I năm 2020, trị giá xuất khẩu hàng hóa của nước ta trong quý I năm 2022 tăng hay giảm bao nhiêu phần trăm (làm tròn kết quả đến hàng phần mười)?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc đúng số ghi trên đỉnh từng cột (cột đậm là xuất khẩu, cột trắng là nhập khẩu); phần trăm tăng bằng mức tăng chia cho giá trị ban đầu.\n**Bước 1.** Ý a: đọc số liệu trên từng cột theo từng quý và đối chiếu với chú thích để biết cột nào là xuất khẩu, cột nào là nhập khẩu.\n**Bước 2.** Ý a: ghi các số liệu vào bảng theo quý và theo loại.\n**Bước 3.** Ý b: tìm mức thay đổi của trị giá xuất khẩu giữa quý I/2022 và quý I/2020, rồi chia cho giá trị quý I/2020 và đổi sang phần trăm.\n**Phần 2. Trình bày**\na) Bảng thống kê (đơn vị: tỉ USD):\nQuý I/2020: Xuất khẩu $63{,}4$; Nhập khẩu $59{,}59$.\nQuý I/2021: Xuất khẩu $78{,}56$; Nhập khẩu $76{,}1$.\nQuý I/2022: Xuất khẩ …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001479",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng biểu diễn sản lượng thủy sản nước ta qua các năm $2010$; $2014$; $2016$; $2018$; $2020$ (đơn vị: nghìn tấn).\na) Lập bảng thống kê sản lượng thủy sản nước ta qua các năm $2010$; $2014$; $2016$; $2018$; $2020$.\nb) Năm nào sản lượng thủy sản nước ta cao nhất? Năm nào sản lượng thủy sản nước ta thấp nhất?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi điểm trên biểu đồ đoạn thẳng cho một năm và một sản lượng ghi ngay phía trên điểm; bảng thống kê chỉ là chép các cặp số đó.\n**Bước 1.** Ý a: đọc từng năm trên trục ngang và số ghi phía trên điểm tương ứng.\n**Bước 2.** Ý a: ghi các cặp năm và sản lượng vào bảng thống kê gồm hai hàng.\n**Bước 3.** Ý b: so sánh năm số liệu để tìm số lớn nhất và nhỏ nhất, rồi nêu năm tương ứng.\n**Phần 2. Trình bày**\na) Bảng thống kê:\nNăm: $2010$; $2014$; $2016$; $2018$; $2020$.\nSản lượng (nghìn tấn): $5204{,}5$; $6420{,}5$; $6924{,}4$; $7885{,}9$; $8635{,}7$.\nb) Ta có $5204{,}5<6420{,}5<6924{,}4<7885{,}9<8635{,}7$.\nVậy sản lượng cao nhất vào năm $2020$ ($8635{,}7$ nghìn tấn …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001275",
+  "loai": "tu_luan",
+  "de": "Bảng sau cho biết số xe Vinfast VF9 bán ra từ tháng 3 đến tháng 7 năm 2023:\n| Tháng | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|\n| Số xe | 51 | 198 | 430 | 355 | 418 |\nLựa chọn biểu đồ phù hợp để biểu diễn bảng thống kê trên rồi vẽ biểu đồ đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số liệu được ghi theo từng tháng nối tiếp nhau, tức là thay đổi theo thời gian, nên chọn biểu đồ đoạn thẳng để thấy xu hướng tăng giảm.\n**Bước 1.** Xác định hai đại lượng cần biểu diễn: tháng (trục ngang) và số xe bán ra (trục dọc), rồi chọn loại biểu đồ hợp với số liệu theo thời gian.\n**Bước 2.** Chọn đơn vị chia trên trục dọc sao cho số lớn nhất $430$ vẫn nằm trong hình, ví dụ mỗi vạch ứng với $100$ xe.\n**Bước 3.** Chấm năm điểm có toạ độ (tháng, số xe), mỗi điểm nằm đúng chiều cao theo số liệu.\n**Bước 4.** Nối các điểm liên tiếp bằng đoạn thẳng, ghi số liệu cạnh mỗi điểm và đặt tên cho biểu đồ.\n**Phần 2. Trình bày**\nSố liệu cho biết số xe bán ra theo từ …"
+ },
+ {
+  "ma_cau": "T1080000001138",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ bên (Khách du lịch quốc tế đến Việt Nam, đơn vị: triệu người).\na) Lập bảng thống kê dữ liệu được biểu diễn trong biểu đồ.\nb) Lượng khách du lịch quốc tế đến Việt Nam năm 2023 nhiều hơn năm 2022 bao nhiêu triệu người?\nc) Theo em vì sao năm 2021 lượng khách du lịch quốc tế đến Việt Nam thấp như vậy?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc đúng con số ghi trên đầu mỗi cột của biểu đồ cột và ghép với năm ở dưới cột.\n**Bước 1.** Ý a: đọc lần lượt từng cột từ trái sang phải, ghi năm ở dưới cột và số liệu ghi trên đầu cột.\n**Bước 2.** Ý a: trình bày các cặp (năm, số khách) thành một bảng thống kê theo thứ tự năm tăng dần, ghi rõ đơn vị triệu người.\n**Bước 3.** Ý b: tìm trong bảng số liệu của hai năm 2023 và 2022.\n**Bước 4.** Ý b: muốn biết năm này nhiều hơn năm kia bao nhiêu thì lấy số lớn trừ số bé.\n**Bước 5.** Ý c: nhìn xu hướng của các cột, thấy các năm quanh năm 2021 thấp bất thường so với trước và sau đó, rồi liên hệ với sự kiện lớn của thế giới trong những năm này.\n**Phần 2. Trình bày* …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001908",
+  "loai": "tu_luan",
+  "de": "Theo WHO khuyến cáo, thuốc lá điện tử (làm nóng) tạo ra chất khí độc hại, có nhiều chất độc giống như trong khói thuốc lá điếu thông thường.\na) Em thu thập dữ liệu các chất độc hại đó bằng cách nào? Cách thu thập đó là trực tiếp hay gián tiếp.\nb) Em hãy thu thập thêm các dữ liệu về tác hại của thuốc lá điện tử và cho biết các dữ liệu đó có phải là số liệu hay không, hay là loại dữ liệu gì?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân biệt hai cách thu thập dữ liệu (trực tiếp là tự đo, tự khảo sát; gián tiếp là lấy từ nguồn đã có) và hai loại dữ liệu (số liệu hay không phải số liệu).\n**Bước 1.** Ý a: xem em có tự đo đạc, thí nghiệm hay khảo sát để lấy dữ liệu về chất độc hại không, hay chỉ tìm trong tài liệu đã được công bố.\n**Bước 2.** Từ đó kết luận cách thu thập là trực tiếp hay gián tiếp, kèm một nguồn cụ thể.\n**Bước 3.** Ý b: nêu hai ba dữ liệu về tác hại, trong đó có cả dữ liệu là số (tỉ lệ, số lượng) và dữ liệu là chữ (tên chất, tên bệnh).\n**Bước 4.** Phân loại từng dữ liệu: dữ liệu là số thì là số liệu; dữ liệu mô tả bằng lời, phân loại thì không phải số liệu (dữ liệu định  …"
+ },
+ {
+  "ma_cau": "T1080000001169",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ sau (biểu đồ cột kép \"Số lượng học sinh tham gia hai CLB các lớp\").\na) Lập bảng thống kê cho dữ liệu được biểu diễn trong biểu đồ.\nb) Cho biết số học sinh của lớp 8A là $50$ học sinh. Hãy cho biết số học sinh lớp 8A tham gia từng CLB nghệ thuật và thể thao chiếm bao nhiêu phần trăm?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc từng cột theo **màu / kiểu kẻ** (xem chú giải) rồi ghi vào bảng; sau đó tính phần trăm bằng tỉ số giữa số học sinh tham gia và sĩ số lớp.\n**Bước 1.** Ý a: đọc chú giải để biết cột nào là CLB Thể thao, cột nào là CLB Nghệ thuật.\n**Bước 2.** Ý a: với mỗi lớp (8A, 8B, 8C, 8D), đọc số ghi trên đầu hai cột và điền vào bảng gồm hàng \"Thể thao\" và hàng \"Nghệ thuật\".\n**Bước 3.** Ý b: lấy số học sinh lớp 8A của từng CLB trong bảng, chia cho sĩ số $50$.\n**Bước 4.** Ý b: nhân kết quả với $100\\%$ để được số phần trăm của từng CLB.\n**Chú ý:** hai phần trăm ở ý b tính riêng từng CLB trên cùng sĩ số $50$, không cộng gộp hai CLB lại với nhau.\n**Phần 2. Trình bày**\na)  …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001145",
+  "loai": "tu_luan",
+  "de": "Lớp trưởng lớp 8A thống kê số bạn có sở thích môn thể thao trong một lớp như sau:\n- Các môn thể thao: Bóng đá, cầu lông, cờ vua, đá cầu.\n- Số học sinh yêu thích lần lượt là: $30$, $18$, $22$, $10$.\na) Hãy lập bảng thống kê để biểu diễn dữ liệu trên.\nb) Phân loại các dữ liệu trong bảng thống kê trên dựa trên hai tiêu chí: dữ liệu số và dữ liệu không phải là số.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bảng thống kê có hai hàng (hoặc hai cột): một hàng ghi tên môn, một hàng ghi số học sinh; sau đó xét từng hàng xem có phải là số hay không.\n**Bước 1.** Ý a: xác định hai đại lượng cần ghi vào bảng là tên môn thể thao và số học sinh yêu thích môn đó.\n**Bước 2.** Ý a: ghép đúng thứ tự: các môn bóng đá, cầu lông, cờ vua, đá cầu tương ứng với các số $30$, $18$, $22$, $10$ theo đúng thứ tự đề cho.\n**Bước 3.** Ý b: xét hàng tên môn thể thao: đây là tên gọi (chữ), không thể cộng, trừ, tính trung bình, nên không phải là số.\n**Bước 4.** Ý b: xét hàng số học sinh: đây là các con số đếm được, có thể so sánh và cộng, trừ, nên là dữ liệu số.\n**Phần 2. Trình bày**\na) Bả …"
+ },
+ {
+  "ma_cau": "T1080000001094",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ sau thể hiện sự biến đổi nhiệt độ trong một tuần của một thành phố. Ngày nào trong tuần đó có nhiệt độ cao nhất?",
+  "lua_chon": [
+   "Thứ Tư.",
+   "Thứ Ba.",
+   "Thứ Năm.",
+   "Thứ Sáu."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ngày có nhiệt độ cao nhất là ngày ứng với điểm cao nhất trên biểu đồ đoạn thẳng, tức số ghi trên điểm đó lớn nhất.\n**Bước 1.** Đọc biểu đồ: trục ngang là các ngày trong tuần, trục dọc là nhiệt độ, mỗi điểm có ghi số nhiệt độ của ngày đó.\n**Bước 2.** Đọc nhiệt độ của các ngày có trong bốn phương án.\n**Bước 3.** So sánh các số vừa đọc, chọn ngày có nhiệt độ lớn nhất, rồi liếc nhanh các ngày còn lại để chắc không có điểm nào cao hơn.\n**Phần 2. Trình bày**\nTheo biểu đồ: Thứ Ba $30^\\circ$C; Thứ Tư $32^\\circ$C; Thứ Năm $29^\\circ$C; Thứ Sáu $31^\\circ$C.\nNhiệt độ cao nhất cả tuần là $32^\\circ$C, vào Thứ Tư.\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002501",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ sau biểu diễn tỉ lệ hoa quả bán được trong một ngày của một cửa hàng. Biết ngày hôm đó cửa hàng bán được $150$ kg hoa quả. Khẳng định nào sau đây là đúng?",
+  "lua_chon": [
+   "Cửa hàng bán được $30$ kg táo.",
+   "Khối lượng nhãn bán được nhiều hơn khối lượng nho bán được là $30$ kg.",
+   "Cửa hàng bán được tổng cộng $45$ kg lê và nho.",
+   "Khối lượng nhãn bán được là $40$ kg."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ quạt tròn cho tỉ lệ phần trăm của từng loại trên tổng $150$ kg, nên khối lượng mỗi loại bằng tỉ lệ đó nhân với $150$.\n**Bước 1.** Ghép từng hình quạt (theo hoa văn ở chú giải) với tên loại quả và ghi lại tỉ lệ phần trăm.\n**Bước 2.** Tính khối lượng mỗi loại bằng cách lấy tổng $150$ kg nhân với tỉ lệ của loại đó.\n**Bước 3.** Kiểm tra từng phương án với các khối lượng vừa tính.\n**Phần 2. Trình bày**\nTheo chú giải: Lê chiếm $20\\%$, Táo chiếm $30\\%$, Nhãn chiếm $40\\%$, Nho chiếm $10\\%$.\nKhối lượng lê: $150\\cdot 20\\%=30$ (kg).\nKhối lượng táo: $150\\cdot 30\\%=45$ (kg).\nKhối lượng nhãn: $150\\cdot 40\\%=60$ (kg).\nKhối lượng nho: $150\\cdot 10\\%=15$ (kg).\nA sa …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002310",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột biểu diễn số học sinh chọn các loại nước trong buổi liên hoan để uống gồm: nước cam, nước dừa, nước chanh, nước mía, mỗi học sinh đều đã uống đúng một loại nước.\nTrong biểu đồ trên, số người thích nước dừa là:",
+  "lua_chon": [
+   "$12$ người",
+   "$8$ người",
+   "$11$ người",
+   "$5$ người"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc đúng chiều cao của cột ứng với loại nước cần tìm, số ghi trên đầu cột là số người.\n**Bước 1.** Tìm trên trục ngang cột có nhãn \"Nước dừa\".\n**Bước 2.** Đối chiếu đầu cột đó với trục dọc hoặc số ghi trên cột.\n**Bước 3.** So kết quả đọc được với bốn phương án.\n**Phần 2. Trình bày**\nCột \"Nước dừa\" có chiều cao ghi là $8$.\nVậy có $8$ người thích nước dừa.\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002141",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn biểu diễn sản lượng xuất khẩu gạo của nước ta năm 2020.\na) Loại gạo nào nước ta xuất khẩu nhiều nhất và loại gạo nào xuất khẩu ít nhất? Chiếm bao nhiêu phần trăm?\nb) Biết rằng tổng lượng gạo xuất khẩu là 9,35 triệu tấn gạo. Hãy tính sản lượng gạo trắng nước ta xuất khẩu trong năm 2020?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc phần trăm của từng loại gạo từ biểu đồ nhờ chú giải, rồi lấy phần trăm nhân với tổng sản lượng.\n**Bước 1.** Dùng chú giải để biết hình quạt nào ứng với loại gạo nào và đọc phần trăm ghi trên đó.\n**Bước 2.** Ý a: so sánh các phần trăm để tìm lớn nhất và nhỏ nhất.\n**Bước 3.** Ý b: tính $45{,}2\\%$ của $9{,}35$ triệu tấn.\n**Phần 2. Trình bày**\nTheo chú giải: gạo trắng (hình quạt để trắng) chiếm $45{,}2\\%$; gạo thơm (hình quạt gạch chéo) chiếm $26{,}8\\%$; gạo khác chiếm $19\\%$; gạo nếp (hình quạt chấm) chiếm $9\\%$.\na) Gạo trắng được xuất khẩu nhiều nhất, chiếm $45{,}2\\%$. Gạo nếp được xuất khẩu ít nhất, chiếm $9\\%$.\nb) Sản lượng gạo trắng xuất khẩu năm 2020 …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002049",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ.\na) Doanh thu của nhà máy trong biểu đồ (a) có tăng nhanh hơn trong biểu đồ (b) không?\nb) Hai biểu đồ này có cùng biểu diễn một dãy dữ liệu không?\nc) Vì sao độ dốc trong hai biểu đồ này lại khác nhau?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** so sánh số liệu ghi trên từng điểm của hai biểu đồ và chú ý khoảng chia của trục tung.\n**Bước 1.** Ý b: đọc doanh thu từng năm ở biểu đồ (a) và (b) rồi so sánh hai dãy số liệu.\n**Bước 2.** Ý a: từ số liệu đó kết luận doanh thu thực sự tăng như nhau hay không.\n**Bước 3.** Ý c: so sánh khoảng giá trị của trục tung ở hai biểu đồ để giải thích độ dốc.\n**Phần 2. Trình bày**\nb) Cả hai biểu đồ đều có doanh thu các năm $2017$ đến $2021$ là $30$; $33$; $34$; $35$; $38$ (tỉ đồng). Vậy hai biểu đồ biểu diễn cùng một dãy dữ liệu.\na) Vì cùng một dãy dữ liệu nên doanh thu của nhà máy tăng như nhau ở hai biểu đồ, không có biểu đồ nào tăng nhanh hơn. Biểu đồ (a) chỉ trông …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002052",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ biểu diễn thị trường xuất khẩu rau quả của Việt Nam năm $2020$.\na) Thị trường chính của Việt Nam trong năm $2020$ là khu vực nào?\nb) Biết rằng tổng kim ngạch xuất khẩu rau quả của Việt Nam năm $2020$ là $3{,}27$ tỉ USD. Tính số tiền thu được khi xuất khẩu rau quả sang thị trường EU.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thị trường chính là phần có tỉ lệ lớn nhất, còn số tiền bằng tổng kim ngạch nhân tỉ lệ phần trăm của EU.\n**Bước 1.** Ý a: tìm khu vực có tỉ lệ phần trăm lớn nhất trong biểu đồ.\n**Bước 2.** Ý b: đọc tỉ lệ phần trăm của thị trường EU trên biểu đồ.\n**Bước 3.** Ý b: nhân tổng kim ngạch $3{,}27$ tỉ USD với tỉ lệ đó rồi tính.\n**Phần 2. Trình bày**\na) Trung Quốc chiếm $56{,}3\\%$, lớn nhất trong các thị trường, nên thị trường chính là Trung Quốc.\nb) Thị trường EU chiếm $4{,}5\\%$ tổng kim ngạch.\nSố tiền thu được khi xuất khẩu sang EU là:\n$3{,}27\\cdot 4{,}5\\%=3{,}27\\cdot 0{,}045=0{,}14715$ (tỉ USD)\nVậy số tiền thu được khoảng $0{,}14715$ tỉ USD, tức $147{,}15$ triệu …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002047",
+  "loai": "tu_luan",
+  "de": "Thông tin về kết quả xếp loại học lực của lớp $8A$ học kì I được cho biểu đồ hình quạt tròn bên dưới. Biết lớp $8A$ có $40$ học sinh. Trong đó có $2$ học sinh xếp loại giỏi, $9$ học sinh xếp loại tiên tiến.\nTheo em với thông tin đó có chính xác không? Giải thích?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi tỉ lệ phần trăm trên biểu đồ ra số học sinh rồi so với số liệu đề cho.\n**Bước 1.** Đọc tỉ lệ phần trăm của từng loại trên biểu đồ hình quạt tròn.\n**Bước 2.** Tính số học sinh mỗi loại bằng tỉ lệ phần trăm nhân với $40$.\n**Bước 3.** So sánh với $2$ học sinh giỏi và $9$ học sinh tiên tiến mà đề cho.\n**Phần 2. Trình bày**\nSố học sinh giỏi là: $40\\cdot 5\\%=2$ (học sinh), khớp với đề.\nSố học sinh tiên tiến là: $40\\cdot 20\\%=8$ (học sinh), nhưng đề cho là $9$ học sinh.\nVậy thông tin không chính xác vì số học sinh tiên tiến tính theo biểu đồ là $8$ chứ không phải $9$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001101",
+  "loai": "tu_luan",
+  "de": "Doanh thu (đơn vị: tỉ đồng) của hai chi nhánh một công ty trong năm $2021$ và $2022$ được cho trong bảng sau:\n| Chi nhánh | Năm 2021 | Năm 2022 |\n|---|---|---|\n| Hà Nội | $6$ | $8$ |\n| Thành phố Hồ Chí Minh | $10$ | $12$ |\na) Em hãy lựa chọn dạng biểu đồ thích hợp rồi vẽ biểu đồ đã chọn để so sánh doanh thu của hai chi nhánh này trong hai năm $2021$ và $2022$.\nb) Trong giai đoạn $2021-2022$ doanh thu của hai chi nhánh là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đề cần so sánh hai chi nhánh qua hai năm, tức mỗi năm có hai số liệu đặt cạnh nhau, nên chọn biểu đồ cột kép; ý b là cộng số liệu của hai năm.\n**Bước 1.** Ý a: nhận ra bảng có hai nhóm số liệu (hai chi nhánh) ở cùng hai năm, đề lại cần so sánh, nên chọn biểu đồ cột kép thay cho biểu đồ cột đơn.\n**Bước 2.** Ý a: chọn một trục ngang ghi các năm, một trục dọc ghi doanh thu với vạch chia đều, mỗi năm vẽ hai cột cạnh nhau (một cột mỗi chi nhánh) có chiều cao đúng bằng số liệu.\n**Bước 3.** Ý a: ghi số liệu trên đầu mỗi cột, thêm tên biểu đồ hoặc chú giải để phân biệt hai chi nhánh bằng hai màu.\n**Bước 4.** Ý b: giai đoạn $2021-2022$ gồm cả hai năm nên cộng doanh …"
+ },
+ {
+  "ma_cau": "T1080000001254",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ về lượng mưa và nhiệt độ trong năm 2023 của Hà Nội (hình vẽ).\na) Tháng nào có nhiệt độ cao nhất, thấp nhất? Vì sao lại có sự khác biệt này?\nb) Tháng nào có lượng mưa nhiều nhất, ít nhất?\nc) Em thích tháng nào nhất trong năm và tháng đó có nhiệt độ và lượng mưa như thế nào?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai trục của biểu đồ có ý nghĩa khác nhau — cột (hình chữ nhật) đọc lượng mưa theo trục bên trái, đường gấp khúc đọc nhiệt độ theo trục bên phải.\n**Bước 1.** Ý a: nhìn đường gấp khúc nhiệt độ, tìm điểm cao nhất và điểm thấp nhất rồi đọc tháng ở trục ngang và giá trị ở trục bên phải.\n**Bước 2.** Ý a (lí do): so sánh hai mùa trong năm ở Hà Nội để giải thích vì sao nhiệt độ hai tháng đó chênh lệch lớn.\n**Bước 3.** Ý b: nhìn các cột, tìm cột cao nhất và cột thấp nhất rồi đọc tháng và giá trị ở trục bên trái.\n**Bước 4.** Ý c: tự chọn một tháng, đọc nhiệt độ từ đường gấp khúc và lượng mưa từ cột của tháng đó, rồi nhận xét ngắn gọn.\n**Chú ý:** đừng đọc nhiệt độ ở …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001833",
+  "loai": "tu_luan",
+  "de": "Để khảo sát về loại trái cây yêu thích, lớp $8D$ đã làm một cuộc thăm dò và thu được kết quả như sau:\nLoại trái cây: Xoài — 16 học sinh; Cam — 10 học sinh; Táo — 8 học sinh; Dưa hấu — 6 học sinh.\na) Hãy vẽ biểu đồ hình cột biểu diễn bảng thống kê trên.\nb) Nhận xét về các loại trái cây được yêu thích. Số bạn yêu thích xoài chiếm bao nhiêu phần trăm số học sinh cả lớp?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ cột có chiều cao mỗi cột bằng số học sinh của từng loại trái cây; phần trăm bằng số học sinh yêu thích xoài chia cho tổng số học sinh.\n**Bước 1.** Ý a: vẽ hai trục, mỗi loại trái cây một cột có chiều cao bằng số học sinh tương ứng, chia trục đứng đều đặn.\n**Bước 2.** Ý b: so sánh chiều cao các cột để nhận xét loại được yêu thích nhiều nhất và ít nhất.\n**Bước 3.** Ý b: cộng các số học sinh để được sĩ số lớp rồi tính tỉ số phần trăm của số học sinh yêu thích xoài.\n**Phần 2. Trình bày**\na) Biểu đồ cột biểu diễn bảng thống kê được vẽ ở hình giải.\nb) Nhận xét: xoài được yêu thích nhiều nhất ($16$ học sinh), tiếp theo là cam ($10$ học sinh), táo ($8$ học …"
+ },
+ {
+  "ma_cau": "T1080000002122",
+  "loai": "tu_luan",
+  "de": "Để tìm hiểu về tốc độ tăng dân số Việt Nam, Tuấn đã thu thập số liệu về số dân trong các năm từ 1945 đến nay. Tuấn nên dùng biểu đồ nào để biểu diễn? Tại sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dữ liệu thay đổi theo thời gian và cần thấy xu hướng tăng thì dùng biểu đồ đoạn thẳng.\n**Bước 1.** Xác định dữ liệu là số dân qua nhiều năm liên tiếp (dữ liệu theo thời gian).\n**Bước 2.** Xét mục đích: tìm hiểu tốc độ tăng, tức là xu hướng thay đổi.\n**Bước 3.** Chọn loại biểu đồ biểu diễn được xu hướng và nêu lí do.\n**Phần 2. Trình bày**\nTuấn nên dùng biểu đồ đoạn thẳng.\nVì số liệu về số dân được thu thập theo nhiều năm liên tiếp, biểu đồ đoạn thẳng cho thấy rõ sự tăng, giảm và tốc độ tăng của số dân theo thời gian."
+ },
+ {
+  "ma_cau": "T1080000002048",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ.\na) Số hoa điểm tốt của bạn Dũng có gấp đôi số hoa điểm tốt của bạn Chinh không? Vì sao khi xem biểu đồ này ta lại dễ nhầm lẫn?\nb) Những bạn được ít nhất $10$ hoa điểm tốt sẽ được thưởng. Hỏi trong số các bạn trên có những bạn nào được thưởng?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc đúng số liệu trên trục tung và chú ý trục này không bắt đầu từ $0$.\n**Bước 1.** Ý a: đọc số hoa điểm tốt của Dũng và Chinh rồi so sánh tỉ số.\n**Bước 2.** Ý a: nhận xét điểm bắt đầu của trục tung để giải thích vì sao dễ nhầm.\n**Bước 3.** Ý b: liệt kê các bạn có số hoa điểm tốt từ $10$ trở lên.\n**Phần 2. Trình bày**\na) Từ biểu đồ: Dũng có $10$ hoa điểm tốt, Chinh có $7$ hoa điểm tốt.\nVì $10\\ne 2\\cdot 7$ nên số hoa của Dũng không gấp đôi số hoa của Chinh.\nTa dễ nhầm vì trục tung bắt đầu từ $4$ chứ không bắt đầu từ $0$: cột của Dũng cao $10-4=6$ đơn vị, còn cột của Chinh cao $7-4=3$ đơn vị nên trông cột của Dũng cao gấp đôi.\nb) Số hoa điểm tốt: An $8$, Bằn …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002505",
+  "loai": "tu_luan",
+  "de": "Điểm kiểm tra giữa học kì I của một lớp được cho như bảng dưới đây:\nXếp loại: Giỏi; Khá; Trung bình; Yếu.\nSố lượng: $10$; $24$; $4$; $2$.\nHãy lựa chọn loại biểu đồ thích hợp và vẽ biểu đồ để biểu diễn tỉ lệ các điểm số theo các mức đánh giá trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đề yêu cầu biểu diễn **tỉ lệ** của các phần so với cả lớp nên chọn biểu đồ quạt tròn.\n**Bước 1.** Chọn loại biểu đồ theo mục đích: biểu diễn tỉ lệ các phần trong một tổng thì dùng biểu đồ quạt tròn.\n**Bước 2.** Tính tổng số học sinh của lớp rồi tính tỉ lệ phần trăm của từng mức xếp loại.\n**Bước 3.** Đổi tỉ lệ phần trăm ra số đo góc ở tâm bằng cách nhân với $360^\\circ$.\n**Bước 4.** Vẽ đường tròn, chia các hình quạt theo góc ở tâm đã tính và ghi tên mức xếp loại cùng tỉ lệ.\n**Phần 2. Trình bày**\nĐể biểu diễn tỉ lệ các mức xếp loại so với cả lớp, ta chọn biểu đồ quạt tròn.\nSố học sinh của lớp là $10+24+4+2=40$ (học sinh).\nTỉ lệ từng mức: Giỏi $\\dfrac{10}{40}= …"
+ },
+ {
+  "ma_cau": "T1080000002503",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép biểu diễn diện tích gieo trồng sắn của Bình Thuận và Bình Phước trong các năm $2018$; $2019$; $2020$ (đơn vị: nghìn ha) (Nguồn: Niên giám thống kê 2021, NXB Thống kê, 2021).\na) Lập bảng thống kê.\nb) Vẽ biểu đồ đoạn thẳng biểu diễn diện tích gieo trồng sắn của tỉnh Bình Thuận năm $2018$, $2019$, $2020$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc giá trị ghi trên đầu mỗi cột của biểu đồ cột kép để lập bảng; biểu đồ đoạn thẳng gồm các điểm (năm; giá trị) nối với nhau bằng các đoạn thẳng.\n**Bước 1.** Ý a: đọc số liệu ghi trên từng cột, cột màu cam là Bình Thuận, cột màu trắng là Bình Phước, theo từng năm.\n**Bước 2.** Ý a: kẻ bảng có hàng là hai tỉnh và cột là ba năm rồi điền số liệu, nhớ ghi đơn vị nghìn ha.\n**Bước 3.** Ý b: vẽ hai trục, trục ngang ghi năm, trục dọc ghi diện tích và chia khoảng đều nhau.\n**Bước 4.** Ý b: đánh dấu điểm ứng với từng năm của Bình Thuận, nối các điểm liên tiếp bằng đoạn thẳng và ghi số liệu cạnh mỗi điểm.\n**Phần 2. Trình bày**\na) Bảng thống kê diện tích gieo trồng sắ …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001860",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ xuất khẩu gạo của nước ta năm 2020.\na) Lập bảng thống kê cho biểu đồ trên.\nb) Biết rằng tổng lượng gạo xuất khẩu là $6{,}15$ triệu tấn. Hãy tính khối lượng gạo thơm nước ta xuất khẩu trong năm 2020.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ quạt tròn cho tỉ lệ phần trăm từng loại gạo, nên khối lượng một loại bằng tỉ lệ phần trăm của loại đó nhân với tổng lượng.\n**Bước 1.** Ý a: đọc phần trăm ghi trên từng hình quạt và đối chiếu với chú thích màu để biết hình quạt ứng với loại gạo nào.\n**Bước 2.** Ý a: lập bảng gồm tên loại gạo và tỉ lệ phần trăm tương ứng.\n**Bước 3.** Ý b: tìm tỉ lệ phần trăm của gạo thơm rồi nhân với tổng lượng gạo xuất khẩu.\n**Phần 2. Trình bày**\na) Bảng thống kê tỉ lệ các loại gạo xuất khẩu của nước ta năm 2020:\nGạo trắng: $45\\%$; Gạo thơm: $26{,}80\\%$; Gạo nếp: $9\\%$; Gạo khác: $19\\%$.\nb) Gạo thơm chiếm $26{,}80\\%$ tổng lượng gạo xuất khẩu.\nKhối lượng gạo thơm xuấ …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001812",
+  "loai": "tu_luan",
+  "de": "Để chuẩn bị cho giải ARCHIMEDS CUP, một lớp 8 đã làm xong bảng hỏi về các môn thể thao yêu thích của các bạn trong lớp và thu được kết quả sau:\nBóng đá: 16 bạn; Cầu lông: 10 bạn; Cờ vua: 8 bạn; Bóng bàn: 4 bạn.\na) Vẽ biểu đồ hình cột biểu diễn bảng thống kê.\nb) Nhận xét các môn học yêu thích. Số bạn yêu bóng đá chiếm bao nhiêu phần trăm số học sinh cả lớp.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vẽ mỗi môn thành một cột có chiều cao bằng số bạn; số học sinh cả lớp là tổng các số bạn ở bảng, rồi lập tỉ số phần trăm của môn bóng đá.\n**Bước 1.** Ý a: vẽ hai trục, chia trục đứng theo số bạn và trục ngang theo môn thể thao, mỗi môn một cột cùng độ rộng.\n**Bước 2.** Ý b: nhìn chiều cao các cột để nhận xét môn được yêu thích nhiều nhất và ít nhất.\n**Bước 3.** Cộng số bạn của bốn môn để biết số học sinh cả lớp.\n**Bước 4.** Lập tỉ số giữa số bạn yêu bóng đá và số học sinh cả lớp rồi đổi ra phần trăm.\n**Phần 2. Trình bày**\na) Vẽ biểu đồ cột: trục ngang ghi bốn môn thể thao, trục đứng ghi số bạn; chiều cao các cột lần lượt là 16, 10, 8, 4 như hình.\nb) Nhận x …"
+ },
+ {
+  "ma_cau": "T1080000002311",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng sau đây cho biết kết quả xếp hạng thế giới của đội tuyển bóng đá nam Việt Nam và Thái Lan vào tháng 10 trong 10 năm từ năm 2013 đến năm 2022.\nTrong các khẳng định sau, khẳng định nào là đúng?",
+  "lua_chon": [
+   "Từ năm 2013 đến năm 2022, thành tích của đội tuyển bóng đá nam Thái Lan tốt hơn thành tích của đội tuyển bóng đá nam Việt Nam.",
+   "Năm 2015, đội tuyển bóng đá nam Thái Lan xếp hạng thấp hơn (đứng sau) đội tuyển bóng đá nam Việt Nam.",
+   "Trong 10 năm, thứ hạng cao nhất của đội tuyển bóng đá nam Việt Nam là hạng 149 thế giới, đạt được vào năm 2015.",
+   "Trong 10 năm, thứ hạng cao nhất của đội tuyển bóng đá nam Việt Nam là hạng 94 thế giới, đạt được vào năm 2020."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trong bảng xếp hạng, số hạng càng nhỏ thì thành tích càng tốt; hạng cao nhất là số nhỏ nhất.\n**Bước 1.** Đọc các số hạng của đội Việt Nam theo từng năm từ đường màu đậm, nhớ rằng hạng nhỏ hơn là tốt hơn.\n**Bước 2.** So sánh hai đội ở một vài năm tiêu biểu (trong đó có năm 2015) để kiểm tra phương án A và B.\n**Bước 3.** Tìm hạng nhỏ nhất của Việt Nam và năm đạt được để đối chiếu phương án C và D.\n**Phần 2. Trình bày**\nHạng của Việt Nam từ 2013 đến 2022 là: $144$; $136$; $149$; $136$; $121$; $102$; $97$; $94$; $98$; $96$.\nNăm 2014 Việt Nam hạng $136$, Thái Lan hạng $165$ nên Thái Lan không tốt hơn trong cả giai đoạn, A sai.\nNăm 2015 Thái Lan hạng $145$, Việt …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001163",
+  "loai": "trac_nghiem",
+  "de": "Quan sát biểu đồ xếp loại học lực của lớp 8A. Cho biết tỉ lệ % xếp loại học lực Đạt của học sinh lớp 8A là:",
+  "lua_chon": [
+   "$10\\%$",
+   "$20\\%$",
+   "$25\\%$",
+   "$45\\%$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc đúng nhãn của từng hình quạt trong biểu đồ hình quạt tròn, chú ý phân biệt các loại gần giống tên.\n**Bước 1.** Tìm trên biểu đồ hình quạt có nhãn đúng với loại học lực mà đề hỏi.\n**Bước 2.** Đọc số phần trăm ghi trong hình quạt đó.\n**Bước 3.** Kiểm tra lại bằng cách cộng bốn tỉ lệ trên biểu đồ xem có đủ $100\\%$ không, rồi chọn phương án trùng.\n**Chú ý:** các loại \"Xuất sắc\", \"Chưa đạt\", \"Giỏi\" có số phần trăm khác, dễ đọc nhầm sang hình quạt bên cạnh.\n**Phần 2. Trình bày**\nTheo biểu đồ, hình quạt \"Đạt\" ghi $25\\%$.\nKiểm tra: $45\\%+25\\%+20\\%+10\\%=100\\%$.\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001814",
+  "loai": "tu_luan",
+  "de": "Bạn Lan khảo sát ý kiến của các bạn trong lớp về môn học yêu thích nhất.\nKết quả thu được như sau. Kí hiệu: T là môn Toán, V là môn Văn, A là môn Anh\nT V V A T A V V T A\nV A T T V A V T A T\nT T A A A T A T A T\na) Hãy lập bảng thống kê số bạn yêu thích từng môn học.\nb) Có thể dùng biểu đồ cột hoặc biểu đồ đoạn thẳng để biểu diễn bảng thống kê trên không?\nc) Dựa vào biểu đồ, em hãy nhận xét về xu hướng yêu thích môn học của lớp.\nd) Tính tỉ số phần trăm số học sinh môn Toán so với học sinh cả lớp.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đếm từng kí hiệu T, V, A trong cả ba hàng để lập bảng; biểu đồ cột so sánh các môn rời rạc, còn biểu đồ đoạn thẳng dùng cho dữ liệu thay đổi theo thời gian.\n**Bước 1.** Ý a: đếm lần lượt số kí hiệu T, V, A trong cả ba hàng và kiểm tra tổng bằng số bạn của lớp.\n**Bước 2.** Ý b: xét xem dữ liệu là các môn học rời rạc hay là số liệu thay đổi theo thời gian để chọn loại biểu đồ phù hợp.\n**Bước 3.** Ý c: dựa vào chiều cao các cột để so sánh mức độ yêu thích giữa ba môn.\n**Bước 4.** Ý d: lập tỉ số giữa số bạn thích Toán và số học sinh cả lớp rồi đổi ra phần trăm.\n**Phần 2. Trình bày**\na) Đếm các kí hiệu: có 12 chữ T, 7 chữ V và 11 chữ A.\nBảng thống kê:\nMôn Toán: …"
+ },
+ {
+  "ma_cau": "T1080000001442",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số môn thể thao yêu thích của học sinh lớp 8A được cho trong bảng sau:\nMôn thể thao: Bóng đá — 25 học sinh; Cầu lông — 10 học sinh; Bóng chuyền — 5 học sinh; Bóng bàn — 2 học sinh.\nMôn thể thao nào học sinh yêu thích nhiều nhất?",
+  "lua_chon": [
+   "Bóng chuyền.",
+   "Bóng đá.",
+   "Cầu lông.",
+   "Bóng bàn."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** môn được yêu thích nhiều nhất là môn có số học sinh lớn nhất trong bảng.\n**Bước 1.** Đọc số học sinh ở từng cột của bảng thống kê.\n**Bước 2.** So sánh các số với nhau để tìm số lớn nhất.\n**Bước 3.** Ghi tên môn thể thao ứng với số lớn nhất rồi chọn phương án.\n**Phần 2. Trình bày**\nTa có $25>10>5>2$ nên số học sinh yêu thích Bóng đá là nhiều nhất.\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000001476",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê cho biết số lượng khách đánh giá chất lượng dịch vụ của một khách sạn (Đánh giá: Rất tốt — 5; Tốt — 20; Trung bình — 10; Kém — 5).\na) Vẽ biểu đồ tranh, biểu đồ cột biểu diễn bảng thống kê trên.\nb) Nếu muốn biểu diễn tỉ lệ khách hàng đánh giá theo các mức đánh giá trên, ta cần dùng biểu đồ nào để biểu diễn?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ tranh cần chọn trước một biểu tượng ứng với bao nhiêu khách; biểu diễn tỉ lệ các phần trong một tổng thì dùng loại biểu đồ cho thấy phần của cả hình tròn.\n**Bước 1.** Ý a: chọn số khách ứng với một biểu tượng sao cho mọi số liệu đều chia hết, rồi tính số biểu tượng ở mỗi mức.\n**Bước 2.** Ý a: vẽ biểu đồ tranh, mỗi mức đánh giá một hàng với số biểu tượng đã tính và ghi chú thích.\n**Bước 3.** Ý a: vẽ biểu đồ cột, mỗi mức một cột có chiều cao bằng số khách, trục đứng chia đều.\n**Bước 4.** Ý b: xác định đây là bài toán biểu diễn tỉ lệ phần trăm của các phần so với tổng nên chọn loại biểu đồ phù hợp.\n**Phần 2. Trình bày**\na) Chọn mỗi biểu tượng ứng với  …"
+ },
+ {
+  "ma_cau": "T1080000002134",
+  "loai": "trac_nghiem",
+  "de": "Một xí nghiệp bình xét thi đua cho mỗi thành viên cuối tháng theo 4 mức: Tốt, Khá, Trung bình, Chưa đạt. Sau khi bình xét, tỉ lệ xếp loại thi đua theo 4 mức: Tốt, Khá, Trung bình, Chưa đạt lần lượt là: $35\\%$; $20\\%$; $30\\%$; $15\\%$. Hãy lựa chọn biểu đồ thích hợp để biểu diễn dữ liệu trên:",
+  "lua_chon": [
+   "Biểu đồ tranh.",
+   "Biểu đồ hình quạt tròn.",
+   "Biểu đồ đoạn thẳng.",
+   "Biểu đồ cột kép."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dữ liệu là tỉ lệ phần trăm các phần của một tổng $100\\%$ thì dùng biểu đồ hình quạt tròn.\n**Bước 1.** Kiểm tra tổng các tỉ lệ có bằng $100\\%$ không.\n**Bước 2.** Xác định mục đích là so sánh phần của mỗi mức so với toàn thể.\n**Bước 3.** Chọn loại biểu đồ biểu diễn được các phần của một tổng.\n**Phần 2. Trình bày**\nTổng các tỉ lệ là $35\\%+20\\%+30\\%+15\\%=100\\%$, các số liệu là các phần của một tổng.\nBiểu đồ hình quạt tròn biểu diễn tỉ lệ các phần so với toàn thể nên là biểu đồ thích hợp.\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002309",
+  "loai": "trac_nghiem",
+  "de": "Muốn so sánh một cách trực quan từng cặp số liệu của hai bộ dữ liệu cùng loại, người ta dùng:",
+  "lua_chon": [
+   "Biểu đồ tranh",
+   "Biểu đồ đoạn thẳng",
+   "Biểu đồ cột kép",
+   "Biểu đồ tròn"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi loại biểu đồ có mục đích riêng; so sánh từng cặp số liệu của hai bộ dữ liệu cùng loại cần biểu đồ có hai cột đặt cạnh nhau.\n**Bước 1.** Nhắc lại công dụng của biểu đồ tranh, đoạn thẳng, tròn và cột kép.\n**Bước 2.** Biểu đồ đoạn thẳng dùng cho sự thay đổi theo thời gian, biểu đồ tròn dùng cho tỉ lệ các phần trong một tổng.\n**Bước 3.** Chọn loại biểu đồ đặt hai cột cạnh nhau cho từng cặp số liệu.\n**Phần 2. Trình bày**\nBiểu đồ tranh biểu diễn một bộ dữ liệu bằng các biểu tượng; biểu đồ đoạn thẳng biểu diễn sự thay đổi theo thời gian; biểu đồ tròn biểu diễn tỉ lệ các phần so với toàn thể.\nBiểu đồ cột kép gồm các cặp cột đặt cạnh nhau nên so sánh trực quan  …"
+ },
+ {
+  "ma_cau": "T1080000001281",
+  "loai": "trac_nghiem",
+  "de": "Trong các dãy dữ liệu sau, đâu là số liệu?",
+  "lua_chon": [
+   "Đánh giá của 4 bạn học sinh về chất lượng bài giảng: Tốt, Xuất sắc, Khá, Trung bình.",
+   "Cân nặng (đơn vị kilogam) của 5 bạn trong lớp: 40 ; 42 ; 44 ; 47 ; 50.",
+   "Tên một số môn học của khối 8: Toán, Ngữ văn, Anh văn,....",
+   "Các môn thể thao yêu thích của lớp 8A: Đá bóng, bóng chuyền, bóng rổ,...."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số liệu là dữ liệu **ở dạng số** (đo, đếm được); dữ liệu viết bằng chữ như tên, mức đánh giá chỉ là dữ liệu phân loại, không phải số liệu.\n**Bước 1.** Nhắc lại: dữ liệu gồm số liệu (là các con số) và dữ liệu không phải số liệu (tên gọi, mức đánh giá, ...).\n**Bước 2.** Đọc từng dãy dữ liệu và xem các giá trị trong dãy là chữ hay là số.\n**Bước 3.** Chọn dãy gồm các giá trị là số kèm đơn vị đo.\n**Phần 2. Trình bày**\nỞ A, C, D các giá trị đều là chữ (mức đánh giá, tên môn học, tên môn thể thao) nên không phải số liệu.\nỞ B các giá trị $40;42;44;47;50$ là số (cân nặng tính bằng kilogam) nên là số liệu.\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000001091",
+  "loai": "trac_nghiem",
+  "de": "Thu thập số liệu về yêu thích một số môn học được kết quả như sau\n| Toán | Ngữ Văn | KHTN | HĐ Trải nghiệm | Giáo dục thể chất | Tin | GDCD |\n|---|---|---|---|---|---|---|\n| $60\\%$ | $30\\%$ | $45\\%$ | $94\\%$ | $69\\%$ | $95\\%$ | $55\\%$ |\nHọc sinh yêu thích môn học nào nhất?",
+  "lua_chon": [
+   "Toán.",
+   "Hoạt động trải nghiệm.",
+   "Tin.",
+   "Giáo dục thể chất."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** môn được yêu thích nhất là môn có tỉ lệ phần trăm học sinh yêu thích lớn nhất trong bảng.\n**Bước 1.** Đọc bảng: hàng trên là tên môn học, hàng dưới là tỉ lệ phần trăm học sinh yêu thích môn đó.\n**Bước 2.** So sánh các số phần trăm của bốn môn có trong các phương án (không cần so môn khác nếu đã tìm được số lớn hơn).\n**Bước 3.** Chọn phương án ứng với số phần trăm lớn nhất, đồng thời kiểm tra các môn không có trong phương án để chắc không có số nào lớn hơn nữa.\n**Chú ý:** các tỉ lệ cộng lại không bằng $100\\%$ vì mỗi học sinh được chọn nhiều môn; vẫn so sánh từng môn với nhau bình thường.\n**Phần 2. Trình bày**\nTỉ lệ yêu thích: Toán $60\\%$; Hoạt động trải ngh …"
+ },
+ {
+  "ma_cau": "T1080000001261",
+  "loai": "trac_nghiem",
+  "de": "Kết quả xếp loại học tập của lớp 8A1 học kì I gồm 4 mức như sau: $58\\%$ học sinh xếp loại tốt; $40\\%$ học sinh xếp loại khá; $2\\%$ học sinh xếp loại đạt; không có học sinh nào xếp loại chưa đạt. Biểu đồ thích hợp để biểu diễn dữ liệu trên là:",
+  "lua_chon": [
+   "Biểu đồ tranh",
+   "Biểu đồ đoạn thẳng",
+   "Biểu đồ hình quạt tròn",
+   "Biểu đồ cột kép"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dữ liệu cho dưới dạng tỉ lệ phần trăm các phần của một tổng thể (cộng lại bằng $100\\%$) thì chọn loại biểu đồ nói về cơ cấu.\n**Bước 1.** Xác định dữ liệu là các tỉ lệ phần trăm của cùng một lớp và tổng của chúng bằng $100\\%$.\n**Bước 2.** Nhớ lại mục đích của từng loại biểu đồ: tranh và cột kép so sánh số lượng, đoạn thẳng cho thấy sự thay đổi theo thời gian.\n**Bước 3.** Chọn loại biểu đồ biểu diễn được tỉ lệ của từng phần so với toàn bộ.\n**Phần 2. Trình bày**\nDữ liệu là tỉ lệ phần trăm các mức xếp loại trong một lớp, tổng bằng $58\\%+40\\%+2\\%=100\\%$.\nBiểu đồ tranh dùng để so sánh số lượng bằng biểu tượng; biểu đồ đoạn thẳng biểu diễn sự thay đổi của dữ liệu …"
+ },
+ {
+  "ma_cau": "T1080000002499",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ bên biểu diễn số lượng học sinh của một lớp chọn loại nước uống trong đợt liên hoan cuối năm. Biết mỗi học sinh chỉ chọn một loại nước uống và tất cả học sinh của lớp đều tham gia bình chọn. Khẳng định nào sau đây là sai?",
+  "lua_chon": [
+   "Lớp có $36$ học sinh.",
+   "Loại nước được yêu thích nhất trong lớp là nước cam.",
+   "Số học sinh chọn nước dừa nhiều hơn số học sinh chọn nước mía.",
+   "Tổng số học sinh chọn nước dừa và nước mía ít hơn số học sinh chọn nước cam."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc số liệu ghi trên đầu mỗi cột rồi kiểm tra từng khẳng định, tìm khẳng định không khớp số liệu.\n**Bước 1.** Đọc số học sinh chọn mỗi loại nước ở đỉnh từng cột.\n**Bước 2.** Vì mỗi học sinh chỉ chọn một loại và cả lớp đều bình chọn nên sĩ số lớp bằng tổng bốn cột.\n**Bước 3.** Lần lượt so sánh số liệu với từng phương án, phương án nào không đúng thì đó là khẳng định sai cần chọn.\n**Chú ý:** đề hỏi khẳng định **sai**, không phải khẳng định đúng.\n**Phần 2. Trình bày**\nSố học sinh chọn nước cam, nước dừa, nước chanh, nước mía lần lượt là $12$; $8$; $11$; $5$.\nA. Số học sinh của lớp là $12+8+11+5=36$ (học sinh) nên A đúng.\nB. Cột nước cam cao nhất ($12$ học sin …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001376",
+  "loai": "trac_nghiem",
+  "de": "Trong các dữ liệu sau đây, dữ liệu nào là số liệu rời rạc?",
+  "lua_chon": [
+   "Tên các giống lúa được gieo trồng ở Việt Nam.",
+   "Thời gian đọc sách hằng ngày của các bạn học sinh trong lớp.",
+   "Chiều cao của một số bạn học sinh trong lớp.",
+   "Sĩ số của các lớp khối 8 của một trường THCS."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số liệu rời rạc là số liệu đếm được, nhận các giá trị riêng lẻ (thường là số nguyên); số liệu đo đạc như chiều cao, thời gian là số liệu liên tục.\n**Bước 1.** Phân loại trước: dữ liệu không phải là số (tên, nhãn) thì thuộc loại dữ liệu định tính, không phải số liệu.\n**Bước 2.** Với dữ liệu là số, hỏi xem nó có được tạo ra bằng cách đếm hay bằng cách đo.\n**Bước 3.** Chọn phương án cho dữ liệu đếm được từng đơn vị nguyên.\n**Chú ý:** chiều cao và thời gian đọc sách có thể là số thập phân, nhận vô số giá trị trong một khoảng nên không rời rạc.\n**Phần 2. Trình bày**\nTên các giống lúa không phải là số liệu (dữ liệu định tính).\nThời gian đọc sách và chiều cao là  …"
+ },
+ {
+  "ma_cau": "T1080000001383",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ lượng khí thải $\\text{CO}_2$ của Việt Nam (theo Ngân hàng Thế giới – WB).\na) Lập bảng thống kê cho dữ liệu biểu diễn trên biểu đồ.\nb) Theo số liệu của ourworldindata.org, nguồn phát thải $\\text{CO}_2$ lớn nhất của Việt Nam trong năm 2023 là ngành năng lượng, chiếm $63{,}3\\%$ tổng lượng phát thải. Hãy tính lượng khí $\\text{CO}_2$ do ngành năng lượng tạo ra trong năm 2023.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a chỉ là đọc từng điểm trên biểu đồ và ghi lại thành bảng (năm, lượng khí thải); ý b là bài toán tìm phần trăm của một số, lấy số liệu năm 2023 ở ý a.\n**Bước 1.** Ý a: đọc lần lượt các điểm của biểu đồ từ trái sang phải, mỗi điểm cho một cặp (năm, lượng khí thải tính bằng nghìn tấn).\n**Bước 2.** Ý a: kẻ bảng hai hàng, hàng trên ghi các năm, hàng dưới ghi số liệu tương ứng.\n**Bước 3.** Ý b: lấy số liệu của năm 2023 trong bảng, đó là tổng lượng phát thải của năm.\n**Bước 4.** Ý b: ngành năng lượng chiếm $63{,}3\\%$ tổng, nên nhân tổng với $63{,}3$ rồi chia cho $100$.\n**Phần 2. Trình bày**\na) Bảng thống kê lượng khí thải $\\text{CO}_2$ của Việt Nam (đơn vị: ng …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001842",
+  "loai": "tu_luan",
+  "de": "Điểm kiểm tra học kỳ I môn Toán của $25$ học sinh lớp $8A$ được ghi lại trong bảng sau:\nHàng 1: 8; 7; 9; 10; 8\nHàng 2: 7; 9; 6; 8; 7\nHàng 3: 9; 8; 10; 9; 8\nHàng 4: 8; 7; 8; 9; 10\nHàng 5: 7; 8; 6; 9; 8\na) Lập bảng tần số cho dãy số liệu trên.\nb) Vẽ biểu đồ cột để biểu diễn bảng tần số đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tần số của một điểm là số lần điểm đó xuất hiện trong dãy; tổng các tần số phải bằng số học sinh của lớp.\n**Bước 1.** Ý a: liệt kê các giá trị điểm khác nhau theo thứ tự tăng dần.\n**Bước 2.** Ý a: đếm số lần xuất hiện của từng điểm trong cả $5$ hàng rồi ghi vào bảng; kiểm tra tổng tần số bằng $25$.\n**Bước 3.** Ý b: vẽ biểu đồ cột với mỗi điểm một cột có chiều cao bằng tần số.\n**Phần 2. Trình bày**\na) Đếm số lần xuất hiện của từng điểm ta được bảng tần số:\nĐiểm: $6$; $7$; $8$; $9$; $10$.\nTần số: $2$; $5$; $9$; $6$; $3$.\nKiểm tra: $2+5+9+6+3=25$ (bằng số học sinh).\nb) Biểu đồ cột biểu diễn bảng tần số được vẽ ở hình giải."
+ },
+ {
+  "ma_cau": "T1080000001391",
+  "loai": "tu_luan",
+  "de": "Số huy chương vàng qua các kỳ SEA Games của Việt Nam và Thái Lan đạt được cho bởi bảng sau:\n| SEA Games | 28 | 29 | 30 | 31 | 32 |\n|---|---|---|---|---|---|\n| Việt Nam | 73 | 59 | 98 | 205 | 136 |\n| Thái Lan | 95 | 72 | 92 | 92 | 108 |\na) Trong 5 kỳ SEA Games trên, có bao nhiêu kỳ Việt Nam đạt được nhiều huy chương vàng hơn Thái Lan? Kỳ SEA Games nào Việt Nam đạt được nhiều huy chương vàng nhất?\nb) Em hãy sử dụng một biểu đồ phù hợp, biểu diễn số huy chương vàng trong bảng thống kê trên của mỗi nước Việt Nam và Thái Lan trên cùng một biểu đồ rồi vẽ biểu đồ đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a là so sánh từng cặp số liệu cùng một kỳ; ý b cần so sánh hai nước theo từng kỳ nên chọn biểu đồ cột kép, mỗi kỳ có hai cột đặt cạnh nhau.\n**Bước 1.** Ý a: với mỗi kỳ SEA Games, so sánh số huy chương vàng của Việt Nam với Thái Lan rồi đếm các kỳ mà Việt Nam có số lớn hơn.\n**Bước 2.** Ý a: tìm số lớn nhất trong hàng số liệu của Việt Nam rồi đọc xem số đó ứng với kỳ nào.\n**Bước 3.** Ý b: chọn biểu đồ cột kép, trục ngang ghi các kỳ $28$ đến $32$, trục dọc ghi số huy chương vàng với đơn vị chia sao cho số lớn nhất vẫn nằm trong hình.\n**Bước 4.** Ý b: ở mỗi kỳ vẽ hai cột cạnh nhau có chiều cao đúng bằng số liệu của hai nước, dùng hai màu khác nhau, ghi chú t …"
+ },
+ {
+  "ma_cau": "T1080000001815",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng bán quần áo đưa ra chương trình khuyến mại giảm giá như biểu đồ ở hình bên.\na) Trong các mặt hàng trên, sản phẩm nào được giảm giá nhiều nhất, ít nhất với mức giảm bao nhiêu phần trăm?\nb) Hãy giải thích vì sao trong biểu đồ trên tổng các thành phần lại không phải 100%. Với các số liệu ở biểu đồ ta có thể biểu diễn bằng biểu đồ nào?\nc) Cô Hải đã mua 2 chiếc áo sơ mi với giá mỗi chiếc sau khi giảm giá là 325 000 đồng và 4 chiếc quần âu. Khi đó tổng số tiền hóa đơn cô Hải thanh toán tại quầy là 1 850 000 đồng. Em hãy tính xem mỗi chiếc áo sơ mi và mỗi chiếc quần âu cô Hải mua trị giá bao nhiêu tiền nếu chưa được giảm giá.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi hình quạt cho biết MỨC GIẢM của một mặt hàng; sau khi giảm $x\\%$ thì giá phải trả bằng $(100-x)\\%$ giá gốc, nên giá gốc bằng giá sau giảm chia cho $(100-x)\\%$.\n**Bước 1.** Ý a: đọc phần trăm ghi trên từng hình quạt, ứng với kí hiệu trong chú giải, rồi chọn số lớn nhất và nhỏ nhất.\n**Bước 2.** Ý b: cộng các phần trăm trong biểu đồ và giải thích ý nghĩa của từng con số (mức giảm của từng mặt hàng độc lập).\n**Bước 3.** Ý c: tính tổng tiền hai áo sơ mi, lấy hóa đơn trừ đi để được tiền bốn quần âu, rồi chia cho 4 để có giá sau giảm của một quần.\n**Bước 4.** Đổi giá sau giảm về giá gốc: áo sơ mi giảm $35\\%$ nên trả $65\\%$, quần âu giảm $25\\%$ nên trả $75\\%$. …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001810",
+  "loai": "tu_luan",
+  "de": "Học sinh khối 8 của trường THCS gồm 400 bạn được phân loại học lực như sau: 80 bạn xếp loại giỏi; 120 bạn xếp loại khá; 160 xếp loại trung bình; 40 xếp loại yếu.\na) Hãy tính % số học sinh giỏi, khá, trung bình, yếu.\nb) Vẽ biểu đồ hình quạt biểu diễn học lực của học sinh khối lớp 8 đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phần trăm của mỗi loại là số học sinh loại đó chia cho tổng số học sinh rồi nhân với $100\\%$; mỗi hình quạt của biểu đồ có góc ở tâm tỉ lệ với phần trăm đó.\n**Bước 1.** Ý a: lập tỉ số giữa số học sinh từng loại và tổng 400 học sinh rồi đổi ra phần trăm.\n**Bước 2.** Cộng bốn tỉ lệ phần trăm để kiểm tra tổng bằng $100\\%$.\n**Bước 3.** Ý b: tính góc ở tâm của mỗi hình quạt bằng cách nhân phần trăm của loại đó với $360^\\circ$.\n**Bước 4.** Vẽ hình tròn, chia thành các hình quạt theo góc ở tâm vừa tính, ghi phần trăm và chú giải từng loại.\n**Phần 2. Trình bày**\na) Tỉ lệ phần trăm của từng loại:\nGiỏi: $\\dfrac{80}{400}\\cdot 100\\%=20\\%$\nKhá: $\\dfrac{120}{400}\\cdot 1 …"
+ },
+ {
+  "ma_cau": "T1080000002050",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ.\na) Trong tháng $6$ của hàng bán được loại máy nào nhiều hơn?\nb) Phân tích xu thế bán mỗi loại máy và giải thích vì sao lại có xu thế như vậy?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc số máy bán được của từng loại qua các tháng rồi nhận xét xu thế tăng hay giảm.\n**Bước 1.** Ý a: đọc số máy điều hoà và máy sưởi bán được ở tháng $6$ rồi so sánh.\n**Bước 2.** Ý b: nhìn đường biểu diễn từng loại máy từ tháng $1$ đến tháng $6$ để nêu xu thế.\n**Bước 3.** Ý b: liên hệ nhu cầu sử dụng theo thời tiết để giải thích xu thế đó.\n**Phần 2. Trình bày**\na) Tháng $6$ bán được $100$ máy điều hoà nhiệt độ và $3$ máy sưởi. Vì $100>3$ nên cửa hàng bán được nhiều máy điều hoà nhiệt độ hơn.\nb) Máy điều hoà nhiệt độ: số máy bán ra tăng dần từ tháng $2$ đến tháng $6$ ($5$; $35$; $72$; $90$; $100$ máy).\nMáy sưởi: số máy bán ra giảm dần từ tháng $1$ đến tháng  …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001909",
+  "loai": "tu_luan",
+  "de": "Biểu đồ sau đây cho biết số lượng quạt máy mà một cửa hàng đã bán được trong năm vừa qua:\na) Tính tổng số quạt máy bán được trong năm vừa qua.\nb) Tìm ba tháng bán được nhiều quạt máy nhất? Tìm ba tháng bán được ít quạt máy nhất?\nc) Bạn Cường kết luận rằng: Cửa hàng buôn bán tốt vào các tháng mùa hè. Em hãy cho biết bạn Cường kết luận đúng hay sai?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc số liệu từng tháng từ biểu đồ đoạn thẳng, lập danh sách đủ 12 giá trị rồi mới tính và so sánh.\n**Bước 1.** Đọc giá trị ở từng điểm trên biểu đồ (ghi sẵn số bên cạnh mỗi điểm) và liệt kê 12 số liệu theo tháng.\n**Bước 2.** Ý a: cộng 12 số liệu đó để được tổng số quạt bán trong năm.\n**Bước 3.** Ý b: sắp xếp các số liệu theo thứ tự rồi lấy ba số lớn nhất và ba số nhỏ nhất, ghi kèm tháng tương ứng.\n**Bước 4.** Ý c: xác định các tháng mùa hè rồi so sánh số quạt bán các tháng đó với các tháng còn lại để kết luận.\n**Phần 2. Trình bày**\nSố quạt bán được theo từng tháng (từ tháng 1 đến tháng 12): 25; 35; 30; 120; 140; 150; 130; 140; 80; 50; 35; 20.\na) Tổng số qu …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001056",
+  "loai": "tu_luan",
+  "de": "Để khen thưởng cho học sinh có thành tích xuất sắc trong năm học, bác trưởng thôn yêu cầu các gia đình trong thôn nộp bản photo giấy khen của năm học.\na) Phương pháp thu thập dữ liệu như trên là thu thập gián tiếp hay trực tiếp.\nb) Mỗi học sinh giỏi cấp trường được thưởng 50 000 đồng, cấp huyện được thưởng 100 000 đồng, cấp thành phố được thưởng 200 000 đồng. Dữ liệu thu thập được gồm những dữ liệu gì?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu thập trực tiếp là tự tạo ra dữ liệu bằng quan sát, làm thí nghiệm, lập bảng hỏi, phỏng vấn; thu thập gián tiếp là lấy dữ liệu từ nguồn có sẵn. Mỗi loại dữ liệu được xếp theo việc nó là số hay không là số.\n**Bước 1.** Ý a: xem dữ liệu bác trưởng thôn nhận được là do bác tự quan sát, tự hỏi, tự đo mà có, hay đã ghi sẵn trên một văn bản có từ trước (giấy khen do nhà trường cấp).\n**Bước 2.** Ý b: liệt kê từng thông tin xuất hiện khi thu giấy khen và bảng thưởng trong đề: học sinh nào, khen ở cấp nào, được thưởng bao nhiêu tiền.\n**Bước 3.** Với mỗi thông tin, xét xem nó có là số hay không; nếu không là số thì xét tiếp có sắp thứ tự được hay không.\n**Bước 4. …"
+ },
+ {
+  "ma_cau": "T1080000002051",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ. Em hãy tính tỉ lệ phần trăm thấm nước của mỗi loại đồng hồ từ đó đưa ra nhận định xem loại đồng hồ nào chống thấm nước tốt nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tỉ lệ thấm nước bằng số đồng hồ bị thấm nước chia cho số đồng hồ được kiểm tra, loại nào có tỉ lệ nhỏ nhất thì chống thấm tốt nhất.\n**Bước 1.** Đọc từ biểu đồ số đồng hồ được kiểm tra và số đồng hồ bị thấm nước của từng loại.\n**Bước 2.** Tính tỉ lệ phần trăm thấm nước của từng loại bằng phép chia rồi nhân $100\\%$.\n**Bước 3.** So sánh năm tỉ lệ để chọn loại có tỉ lệ thấm nước thấp nhất.\n**Phần 2. Trình bày**\nLoại $A$: $\\dfrac{40}{200}\\cdot 100\\%=20\\%$\nLoại $B$: $\\dfrac{40}{150}\\cdot 100\\%\\approx 26{,}7\\%$\nLoại $C$: $\\dfrac{25}{200}\\cdot 100\\%=12{,}5\\%$\nLoại $D$: $\\dfrac{40}{100}\\cdot 100\\%=40\\%$\nLoại $E$: $\\dfrac{40}{300}\\cdot 100\\%\\approx 13{,}3\\%$\nLoại $C …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001911",
+  "loai": "tu_luan",
+  "de": "Biểu đồ khảo sát \"Mục đích vào mạng Internet của học sinh bậc THCS\" (xem hình).\na) Lập bảng thống kê cho số liệu ở biểu đồ trên.\nb) Mục đích vào mạng Internet của học sinh bậc THCS chủ yếu là gì? Chiếm tỉ lệ bao nhiêu?\nc) Cho biết số lượng học sinh tham gia khảo sát \"mục đích vào mạng Internet của học sinh bậc THCS\" là $720$ học sinh. Hãy cho biết số lượng học sinh lựa chọn sử dụng Internet phục vụ giải trí là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ hình quạt cho tỉ lệ phần trăm của từng mục đích; số học sinh bằng tỉ lệ phần trăm nhân với tổng số học sinh khảo sát.\n**Bước 1.** Ý a: đọc tên mục đích và tỉ lệ phần trăm ghi trên từng hình quạt, kiểm tra tổng bằng 100%.\n**Bước 2.** Ý b: tìm hình quạt có tỉ lệ lớn nhất để biết mục đích chủ yếu.\n**Bước 3.** Ý c: tìm tỉ lệ phần trăm của mục đích giải trí rồi lấy tỉ lệ đó nhân với tổng số học sinh khảo sát.\n**Phần 2. Trình bày**\na) Bảng thống kê:\nPhục vụ học tập: 35%.\nKết nối bạn bè: 40%.\nGiải trí: 25%.\nTổng: $35\\%+40\\%+25\\%=100\\%$.\nb) Mục đích chủ yếu là kết nối bạn bè, chiếm tỉ lệ 40%.\nc) Số học sinh sử dụng Internet để giải trí là:\n$720 \\cdot 25\\%= …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002121",
+  "loai": "tu_luan",
+  "de": "Bảng thống kê sau cho biết số lượng di sản thế giới của 5 quốc gia đứng đầu tính đến tháng 8 năm 2021:\nQuốc gia: Ý; Trung Quốc; Đức; Tây Ban Nha; Pháp.\nDi sản thế giới: 58; 56; 51; 49; 49.\n(Theo Tổ chức Giáo dục, Khoa học và Văn hoá Liên hợp quốc (UNESSCO))\na) Có nên dùng biểu đồ tranh biểu diễn bảng thống kê trên? Tại sao?\nb) Nên sử dụng biểu đồ nào để biểu diễn? Vẽ biểu đồ đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ tranh chỉ hợp khi số liệu nhỏ và là bội của một biểu tượng; để so sánh số lượng giữa các đối tượng rời nhau thì dùng biểu đồ cột.\n**Bước 1.** Ý a: nhìn các số liệu $58$, $56$, $51$, $49$, $49$ để xem có chia thành các biểu tượng tròn được không.\n**Bước 2.** Ý b: xác định mục đích là so sánh số di sản giữa các quốc gia, từ đó chọn loại biểu đồ.\n**Bước 3.** Vẽ biểu đồ cột: trục ngang ghi tên nước, trục dọc ghi số di sản, chiều cao mỗi cột bằng số liệu.\n**Phần 2. Trình bày**\na) Không nên dùng biểu đồ tranh. Các số liệu $58$, $56$, $51$, $49$, $49$ đều lớn và khá sát nhau, không có đơn vị biểu tượng nào chia hết chúng (nếu một biểu tượng bằng $10$ di s …"
+ },
+ {
+  "ma_cau": "T1080000002500",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ bên thể hiện số sách trong thư viện của một lớp (mỗi hình quyển sách ứng với $2$ quyển sách). Khẳng định nào sau đây là đúng?",
+  "lua_chon": [
+   "Số sách toán trong thư viện là $7$ quyển.",
+   "Số sách Ngữ Văn nhiều hơn số sách Tin học là $2$ quyển.",
+   "Tổng số sách trong thư viện là $21$ quyển.",
+   "Số sách Khoa học tự nhiên nhiều hơn số sách Lịch sử và địa lí là $8$ quyển."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đây là biểu đồ tranh, số sách của mỗi môn bằng số hình quyển sách nhân với số quyển mà mỗi hình đại diện.\n**Bước 1.** Đọc chú giải để biết một hình quyển sách ứng với bao nhiêu quyển.\n**Bước 2.** Đếm số hình ở mỗi hàng rồi đổi ra số quyển sách của từng môn.\n**Bước 3.** Đối chiếu từng khẳng định với số liệu vừa tính (so sánh hiệu, tính tổng) để tìm khẳng định đúng.\n**Chú ý:** số hình quyển sách khác số quyển sách thật vì mỗi hình ứng với $2$ quyển.\n**Phần 2. Trình bày**\nMỗi hình quyển sách ứng với $2$ quyển sách.\nSố sách Toán: $7\\cdot 2=14$ (quyển); Ngữ Văn: $4\\cdot 2=8$ (quyển); Tin học: $2\\cdot 2=4$ (quyển); Lịch sử và Địa lí: $2\\cdot 2=4$ (quyển); Khoa h …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001658",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ ở Hình 1 thể hiện sĩ số học sinh khối lớp 8 đăng kí tham gia CLB vẽ ở từng lớp.\na) Đây là loại biểu đồ gì?\nb) Lập bảng thống kê cho biểu đồ trên.\nc) Tính tỉ số % số học sinh đăng kí tham gia học vẽ của 8B và 8A so với tổng số học sinh cả khối tham gia CLB vẽ.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc số học sinh ở đỉnh mỗi cột rồi chia cho tổng số học sinh cả khối để ra tỉ số phần trăm.\n**Bước 1.** Ý a: quan sát biểu đồ dùng các cột chữ nhật đặt cạnh nhau để gọi đúng tên loại biểu đồ.\n**Bước 2.** Ý b: đọc số học sinh của từng lớp ở đỉnh cột rồi ghi vào bảng gồm hai hàng (lớp và số học sinh).\n**Bước 3.** Ý c: tính tổng số học sinh cả khối bằng cách cộng các số vừa đọc được.\n**Bước 4.** Lấy số học sinh của 8A, của 8B chia cho tổng rồi nhân $100\\%$, làm tròn đến hàng phần mười.\n**Phần 2. Trình bày**\na) Đây là biểu đồ cột.\nb) Bảng thống kê số học sinh đăng kí tham gia CLB vẽ của từng lớp (Lớp — Số học sinh):\n8A — 34; 8B — 28; 8C — 27; 8D — 25; 8E — 34. …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001326",
+  "loai": "trac_nghiem",
+  "de": "Dữ liệu nào sau đây là số liệu liên tục?",
+  "lua_chon": [
+   "Dữ liệu về số lượng học sinh trong mỗi lớp học của một trường học.",
+   "Dữ liệu về cân nặng của học sinh trong một trường học.",
+   "Dữ liệu về số cuốn sách trong thư viện của trường.",
+   "Dữ liệu về số xe máy của các hộ gia đình trong một khu phố."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số liệu rời rạc có được nhờ đếm (các giá trị là số nguyên rời nhau); số liệu liên tục có được nhờ đo và có thể nhận mọi giá trị trong một khoảng.\n**Bước 1.** Nhắc lại sự khác nhau giữa số liệu rời rạc (kết quả của việc đếm) và số liệu liên tục (kết quả của việc đo).\n**Bước 2.** Với mỗi phương án, xét xem số liệu có được bằng cách đếm số lượng hay bằng cách đo một đại lượng.\n**Bước 3.** Loại các phương án đếm số lượng, giữ lại phương án là số đo.\n**Phần 2. Trình bày**\nSố học sinh trong mỗi lớp, số cuốn sách, số xe máy là các số đếm được nên là số liệu rời rạc.\nCân nặng của học sinh là kết quả của phép đo, có thể nhận nhiều giá trị khác nhau trong một khoảng …"
+ },
+ {
+  "ma_cau": "T1080000001475",
+  "loai": "tu_luan",
+  "de": "Biểu đồ Hình 5.6 biểu diễn số lượng các bạn lớp 8A tham gia các câu lạc bộ (Tiếng Anh: 2 biểu tượng; Võ thuật: 3 biểu tượng; Nghệ thuật: 2 biểu tượng; mỗi biểu tượng ứng với 3 bạn).\na) Cho biết đây là biểu đồ gì? Mỗi biểu tượng ứng với bao nhiêu học sinh?\nb) Lập bảng thống kê và vẽ biểu đồ cột biểu diễn dữ liệu này.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu đồ dùng biểu tượng để biểu diễn số liệu là biểu đồ tranh; số học sinh mỗi hàng bằng số biểu tượng nhân với số học sinh ứng với một biểu tượng.\n**Bước 1.** Ý a: nhìn hình thức biểu diễn bằng các biểu tượng để gọi tên loại biểu đồ, rồi đọc chú thích dưới hình để biết một biểu tượng ứng với bao nhiêu bạn.\n**Bước 2.** Ý b: đếm số biểu tượng ở từng hàng rồi nhân với số bạn ứng với một biểu tượng để được số học sinh mỗi câu lạc bộ.\n**Bước 3.** Ý b: ghi các số vừa tính vào bảng thống kê gồm hai hàng: tên câu lạc bộ và số học sinh.\n**Bước 4.** Ý b: vẽ biểu đồ cột với mỗi câu lạc bộ một cột có chiều cao bằng số học sinh, trục đứng chia đều.\n**Phần 2. Trình bày …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001100",
+  "loai": "tu_luan",
+  "de": "Cho dữ liệu như bảng sau:\n| Tên chùa | Chùa Hương | Chùa Bái Đính | Chùa Bà Đen | Chùa Thiên Mụ |\n|---|---|---|---|---|\n| Địa điểm | Hà Nội | Ninh Bình | Tây Ninh | Thừa Thiên Huế |\nDữ liệu thu thập trong bảng trên là loại dữ liệu gì?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân loại dữ liệu theo hai câu hỏi: các giá trị có phải là số không, và nếu không là số thì có sắp được theo một thứ tự tự nhiên (như \"kém, khá, giỏi\") hay không.\n**Bước 1.** Đọc bảng: hai hàng gồm tên chùa và địa điểm, xem các giá trị ghi trong bảng là số hay là chữ.\n**Bước 2.** Nhớ lại hai loại dữ liệu đã học: dữ liệu định tính (không phải là số, chẳng hạn tên gọi, địa danh) và dữ liệu định lượng (là số liệu, có thể đếm hoặc đo).\n**Bước 3.** Với dữ liệu không là số, xét tiếp các giá trị có thể xếp theo thứ bậc cao thấp, trước sau hay không; tên chùa, tên tỉnh thành chỉ là tên gọi, không có thứ bậc nào.\n**Chú ý:** không nhầm với việc có thể đếm số chùa; d …"
+ }
+]

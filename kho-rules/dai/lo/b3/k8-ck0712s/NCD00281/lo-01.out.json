@@ -1,0 +1,404 @@
+[
+ {
+  "ma_cau": "T1080000001087",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập y=20000x, hỏi hàm số rồi tính y (C #3)."
+ },
+ {
+  "ma_cau": "T1080000001058",
+  "dang_bai_id": "NDB03878",
+  "chac": "cao",
+  "ly_do": "Đọc hệ số góc của y=-3x+2."
+ },
+ {
+  "ma_cau": "T1080000001143",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức × ngoặc, x² triệt tiêu ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000002436",
+  "dang_bai_id": "NDB03874",
+  "chac": "cao",
+  "ly_do": "Biểu diễn điểm cho toạ độ trên Oxy."
+ },
+ {
+  "ma_cau": "T1080000002190",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(a) của f(x)=2x²-4."
+ },
+ {
+  "ma_cau": "T1080000001227",
+  "dang_bai_id": "NDB03876",
+  "chac": "cao",
+  "ly_do": "Đồ thị qua điểm A tìm a (C #5)."
+ },
+ {
+  "ma_cau": "T1080000001339",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(2) của f(x)=2x²-1."
+ },
+ {
+  "ma_cau": "T1080000001114",
+  "dang_bai_id": "NDB03856",
+  "chac": "cao",
+  "ly_do": "Chuyển vế, không ngoặc, không mẫu."
+ },
+ {
+  "ma_cau": "T1080000001268",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Toán lãi kép (tính trực tiếp)."
+ },
+ {
+  "ma_cau": "T1080000002025",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Số × ngoặc và đơn thức × ngoặc, x² triệt tiêu."
+ },
+ {
+  "ma_cau": "T1080000001061",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập hàm số rồi tính y và xét đủ tiền (C #3)."
+ },
+ {
+  "ma_cau": "T1080000001920",
+  "dang_bai_id": "NDB03875",
+  "chac": "cao",
+  "ly_do": "Chọn hàm số bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001306",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(4) của f(x)=2x-3."
+ },
+ {
+  "ma_cau": "T1080000002189",
+  "dang_bai_id": "NDB03873",
+  "chac": "vua",
+  "ly_do": "Ý a, b tính f và tìm x; ý c điểm thuộc đồ thị NDB03876."
+ },
+ {
+  "ma_cau": "T1080000001217",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(-1) và tìm x biết f(x) (C #8)."
+ },
+ {
+  "ma_cau": "T1080000001066",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(6) của f(x)=40x-20."
+ },
+ {
+  "ma_cau": "T1080000001059",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Điền giá trị y tại x=-6 của y=x/2+3."
+ },
+ {
+  "ma_cau": "T1080000001304",
+  "dang_bai_id": "NDB03874",
+  "chac": "cao",
+  "ly_do": "Đọc toạ độ điểm M trên hình Oxy."
+ },
+ {
+  "ma_cau": "T1080000001437",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập A=1190t, hỏi hàm số, tính cước 15 phút."
+ },
+ {
+  "ma_cau": "T1080000001918",
+  "dang_bai_id": "NDB03874",
+  "chac": "cao",
+  "ly_do": "Đọc toạ độ điểm M trên hình Oxy."
+ },
+ {
+  "ma_cau": "T1080000001191",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(2) và tìm x khi y=3 (C #8)."
+ },
+ {
+  "ma_cau": "T1080000002030",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức × ngoặc, x² triệt tiêu ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001298",
+  "dang_bai_id": "NDB03882",
+  "chac": "vua",
+  "ly_do": "Ý a vẽ đồ thị NDB03877, ý b song song tìm m."
+ },
+ {
+  "ma_cau": "T1080000002439",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập công thức cước rồi tính và tìm x (C #3)."
+ },
+ {
+  "ma_cau": "T1080000002387",
+  "dang_bai_id": "NDB03857",
+  "chac": "vua",
+  "ly_do": "Đa thức bằng 0 bỏ ngoặc giải; có thể xếp tính giá trị đa thức."
+ },
+ {
+  "ma_cau": "T1080000001928",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập y=220000x, hỏi hàm số rồi tính y."
+ },
+ {
+  "ma_cau": "T1080000001078",
+  "dang_bai_id": "NDB03874",
+  "chac": "cao",
+  "ly_do": "Đọc toạ độ điểm D trên hình Oxy."
+ },
+ {
+  "ma_cau": "T1080000001307",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức × ngoặc, x² triệt tiêu ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000002043",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Toán lãi kép (tính trực tiếp, tìm lãi suất)."
+ },
+ {
+  "ma_cau": "T1080000002026",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Số × ngoặc, thu gọn ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001231",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Số × ngoặc, thu gọn ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001064",
+  "dang_bai_id": "NDB03885",
+  "chac": "vua",
+  "ly_do": "Nhiều ý rải: qua điểm, vẽ, cắt trục, điểm cố định, tam giác."
+ },
+ {
+  "ma_cau": "T1080000002381",
+  "dang_bai_id": "NDB03870",
+  "chac": "cao",
+  "ly_do": "Diện tích HCN theo ẩn, hiệu diện tích, x² triệt tiêu."
+ },
+ {
+  "ma_cau": "T1080000001559",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức × ngoặc, x² triệt tiêu ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001366",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(-3) của f(x)=-x²+1."
+ },
+ {
+  "ma_cau": "T1080000001153",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Số × ngoặc, thu gọn ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001077",
+  "dang_bai_id": "NDB03875",
+  "chac": "cao",
+  "ly_do": "Chọn hàm số bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001601",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức × ngoặc, x² triệt tiêu ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001185",
+  "dang_bai_id": "NDB03875",
+  "chac": "cao",
+  "ly_do": "Chọn hàm số bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001291",
+  "dang_bai_id": "NDB03875",
+  "chac": "cao",
+  "ly_do": "Chọn hàm số bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001292",
+  "dang_bai_id": "NDB03874",
+  "chac": "vua",
+  "ly_do": "Tính chất toạ độ điểm trên trục hoành, lí thuyết ngắn."
+ },
+ {
+  "ma_cau": "T1080000002027",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Số × ngoặc hai vế, chuyển vế."
+ },
+ {
+  "ma_cau": "T1080000001619",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Giảm giá / phần trăm tính trực tiếp."
+ },
+ {
+  "ma_cau": "T1080000001294",
+  "dang_bai_id": "NDB03878",
+  "chac": "cao",
+  "ly_do": "Đọc hệ số góc của y=-3x+5."
+ },
+ {
+  "ma_cau": "T1080000001226",
+  "dang_bai_id": "NDB03875",
+  "chac": "cao",
+  "ly_do": "Điều kiện a của hàm số bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001380",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức × ngoặc, x³ triệt tiêu ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001405",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức × ngoặc, x² triệt tiêu ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001311",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập công thức cước rồi tính tại 75 phút (C #3)."
+ },
+ {
+  "ma_cau": "T1080000002029",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Số × ngoặc hai vế, chuyển vế."
+ },
+ {
+  "ma_cau": "T1080000002283",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Giảm giá / phần trăm tính trực tiếp."
+ },
+ {
+  "ma_cau": "T1080000002028",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức × ngoặc hai vế, x² triệt tiêu."
+ },
+ {
+  "ma_cau": "T1080000001622",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Toán lãi kép (tính trực tiếp, so gửi vay)."
+ },
+ {
+  "ma_cau": "T1080000002435",
+  "dang_bai_id": "NDB03874",
+  "chac": "cao",
+  "ly_do": "Đọc và biểu diễn toạ độ điểm trên Oxy."
+ },
+ {
+  "ma_cau": "T1080000001620",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Toán lãi kép (tính trực tiếp)."
+ },
+ {
+  "ma_cau": "T1080000001209",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Số × ngoặc, thu gọn ra bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001623",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: So sánh tổng thu nhập hai phương án tăng đều."
+ },
+ {
+  "ma_cau": "T1080000001345",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập công thức rồi tính tiền 20 quả (C #3)."
+ },
+ {
+  "ma_cau": "T1080000001074",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập y=20000x, hỏi hàm số, tìm x biết y (C #3)."
+ },
+ {
+  "ma_cau": "T1080000001621",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Toán lãi kép (tính trực tiếp)."
+ },
+ {
+  "ma_cau": "T1080000001847",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức × ngoặc, x² triệt tiêu (chứng C #1)."
+ },
+ {
+  "ma_cau": "T1080000001183",
+  "dang_bai_id": "NDB03874",
+  "chac": "cao",
+  "ly_do": "Đọc toạ độ điểm M trên hình Oxy."
+ },
+ {
+  "ma_cau": "T1080000002438",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính y tại các giá trị x cho trước."
+ },
+ {
+  "ma_cau": "T1080000002399",
+  "dang_bai_id": "NDB03875",
+  "chac": "cao",
+  "ly_do": "Chọn hàm số bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001069",
+  "dang_bai_id": "NDB03876",
+  "chac": "cao",
+  "ly_do": "Chọn điểm thuộc đồ thị y=2x+3."
+ },
+ {
+  "ma_cau": "T1080000001063",
+  "dang_bai_id": "NDB03884",
+  "chac": "vua",
+  "ly_do": "Nhiều ý rải: qua điểm, vẽ, cắt tại hoành độ, song song."
+ },
+ {
+  "ma_cau": "T1080000002437",
+  "dang_bai_id": "NDB03875",
+  "chac": "cao",
+  "ly_do": "Tìm m để hàm số là bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001449",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00153 (thu gọn còn x²=-1, bậc hai)."
+ }
+]

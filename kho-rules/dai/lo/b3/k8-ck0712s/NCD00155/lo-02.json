@@ -1,0 +1,463 @@
+[
+ {
+  "ma_cau": "T108000000519",
+  "loai": "tu_luan",
+  "de": "Cho số tự nhiên $n$ thỏa mãn $\\dfrac{n^2-1}{3}$ là tích của hai số tự nhiên liên tiếp. Chứng minh rằng $n$ là tổng của hai số chính phương liên tiếp.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** giả thiết đưa về $(2n-1)(2n+1)=3(2m+1)^2$; hai thừa số bên trái là hai số lẻ hơn kém nhau 2 nên nguyên tố cùng nhau, nhờ đó từng thừa số bị \"ép\" thành số chính phương.\n**Bước 1.** Gọi hai số tự nhiên liên tiếp là $m$ và $m+1$, đổi giả thiết thành $n^2=3m^2+3m+1$, rồi nhân hai vế với 4 và trừ đi 1 để vế phải thành 3 nhân một bình phương.\n**Bước 2.** Vế trái là hiệu hai bình phương nên phân tích thành tích hai số lẻ liên tiếp; kiểm tra hai số này nguyên tố cùng nhau bằng cách xét ước chung của chúng.\n**Bước 3.** Vì 3 là số nguyên tố và chia hết tích, nên 3 chia hết đúng một trong hai thừa số; đặt thừa số đó bằng 3 nhân một số rồi dùng tính chất: hai số nguyê …"
+ },
+ {
+  "ma_cau": "T1080000002497",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $25-a^2+2ab-b^2$ được phân tích thành:",
+  "lua_chon": [
+   "$(5+a-b)(5-a-b)$",
+   "$(5+a+b)(5-a-b)$",
+   "$(5+a+b)(5-a+b)$",
+   "$(5+a-b)(5-a+b)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm ba hạng tử cuối với dấu trừ đứng trước để tạo thành bình phương, rồi dùng hiệu hai bình phương.\n**Bước 1.** Đặt dấu trừ ra ngoài ba hạng tử $a^2$, $2ab$, $b^2$ và nhận ra dạng bình phương của một hiệu.\n**Bước 2.** Viết $25=5^2$ để có hiệu của hai bình phương.\n**Bước 3.** Phân tích theo $X^2-Y^2=(X-Y)(X+Y)$ rồi bỏ ngoặc trong từng nhân tử.\n**Phần 2. Trình bày**\n$25-a^2+2ab-b^2=25-(a^2-2ab+b^2)$\n$=5^2-(a-b)^2$\n$=[5-(a-b)][5+(a-b)]$\n$=(5-a+b)(5+a-b)$\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001323",
+  "loai": "trac_nghiem",
+  "de": "Các giá trị của $x$ thỏa mãn $3x^3-12x=0$ là",
+  "lua_chon": [
+   "$0;\\ 2$",
+   "$-2;\\ 0;\\ 2$",
+   "$0$",
+   "$-2;\\ 2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vế trái phân tích được thành tích các thừa số; tích bằng 0 thì có ít nhất một thừa số bằng 0.\n**Bước 1.** Đặt nhân tử chung $3x$ cho cả hai hạng tử ở vế trái.\n**Bước 2.** Nhận ra thừa số còn lại là hiệu hai bình phương và phân tích tiếp thành tích hai thừa số.\n**Bước 3.** Cho từng thừa số bằng 0 để tìm $x$, rồi đếm đủ các giá trị.\n**Chú ý:** thừa số $x$ đứng một mình cũng cho một giá trị $x=0$, không được bỏ sót.\n**Phần 2. Trình bày**\n$3x^3-12x=0$\n$3x(x^2-4)=0$\n$3x(x-2)(x+2)=0$\n$x=0$ hoặc $x-2=0$ hoặc $x+2=0$\n$x=0$ hoặc $x=2$ hoặc $x=-2$\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002450",
+  "loai": "tu_luan",
+  "de": "Phân tích thành nhân tử: $x^4-6x^2+5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tách hạng tử $-6x^2$ thành $-x^2-5x^2$ để nhóm được hai nhóm có nhân tử chung $(x^2-1)$.\n**Bước 1.** Tìm cách tách $-6x^2$ thành hai hạng tử sao cho tích hệ số khớp với $1\\cdot 5$: chọn $-x^2$ và $-5x^2$.\n**Bước 2.** Nhóm $(x^4-x^2)$ và $(-5x^2+5)$, đặt nhân tử chung ở mỗi nhóm.\n**Bước 3.** Đặt nhân tử chung $(x^2-1)$ ra ngoài.\n**Bước 4.** Phân tích tiếp $x^2-1$ bằng hằng đẳng thức hiệu hai bình phương.\n**Phần 2. Trình bày**\n$x^4-6x^2+5$\n$=x^4-x^2-5x^2+5$\n$=x^2(x^2-1)-5(x^2-1)$\n$=(x^2-1)(x^2-5)$\n$=(x-1)(x+1)(x^2-5)$"
+ },
+ {
+  "ma_cau": "T1080000001573",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x^2y-9xy+12xy^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ba hạng tử có chung cả hệ số lẫn các biến, cần tìm đủ nhân tử chung lớn nhất.\n**Bước 1.** Tìm ước chung lớn nhất của ba hệ số $3$, $9$, $12$ để làm phần hệ số của nhân tử chung.\n**Bước 2.** Với mỗi biến, lấy luỹ thừa nhỏ nhất có mặt trong cả ba hạng tử để làm phần biến của nhân tử chung.\n**Bước 3.** Đặt nhân tử chung ra ngoài, chia từng hạng tử cho nó và viết các thương trong ngoặc.\n**Chú ý:** chia hạng tử $-9xy$ cho nhân tử chung thì được $-3$, đừng bỏ sót dấu trừ.\n**Phần 2. Trình bày**\n$3x^2y-9xy+12xy^2$\n$=3xy \\cdot x-3xy \\cdot 3+3xy \\cdot 4y$\n$=3xy(x-3+4y)$"
+ },
+ {
+  "ma_cau": "T1080000001531",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2y-x^3-9y+9x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm theo cặp $(x^2y-x^3)$ và $(-9y+9x)$ để có ngoặc $y-x$, rồi phân tích tiếp $x^2-9$.\n**Bước 1.** Nhóm hạng tử thứ nhất với thứ hai, hạng tử thứ ba với thứ tư.\n**Bước 2.** Đặt nhân tử chung để cả hai nhóm cùng chứa $y-x$, chú ý đổi dấu ở nhóm sau.\n**Bước 3.** Đặt $y-x$ ra ngoài rồi phân tích tiếp hiệu hai bình phương.\n**Phần 2. Trình bày**\n$x^2y-x^3-9y+9x=(x^2y-x^3)-(9y-9x)$\n$=x^2(y-x)-9(y-x)$\n$=(y-x)(x^2-9)$\n$=(y-x)(x-3)(x+3)$"
+ },
+ {
+  "ma_cau": "T1080000001085",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức sau thành nhân tử: $C=x^2+4x-5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức bậc hai ba hạng tử không có dạng hằng đẳng thức nên **tách hạng tử giữa** thành hai hạng tử để nhóm được.\n**Bước 1.** Tìm hai số có tổng bằng hệ số của $x$ (là 4) và tích bằng tích của hệ số $x^2$ với số hạng tự do ($1\\cdot(-5)=-5$).\n**Bước 2.** Hai số đó là $-1$ và $5$; tách $4x=-x+5x$.\n**Bước 3.** Nhóm hai hạng tử đầu và hai hạng tử cuối, đặt nhân tử chung trong từng nhóm rồi đặt nhân tử chung của cả hai nhóm.\n**Thử lại:** nhân $(x-1)(x+5)$ ra phải được $x^2+4x-5$.\n**Phần 2. Trình bày**\n$C=x^2+4x-5$\n$=x^2-x+5x-5$\n$=(x^2-x)+(5x-5)$\n$=x(x-1)+5(x-1)$\n$=(x-1)(x+5)$"
+ },
+ {
+  "ma_cau": "T1080000001720",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x^3-6x^2y+3xy^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ghép các hạng tử thành từng nhóm sao cho mỗi nhóm phân tích được (đặt nhân tử chung hoặc dùng hằng đẳng thức) và các nhóm cùng xuất hiện một nhân tử.\n**Bước 1.** Quan sát các hạng tử để chọn cách ghép nhóm: đặt $3x$ làm nhân tử chung, thừa số còn lại là bình phương của một hiệu.\n**Bước 2.** Phân tích từng nhóm thành nhân tử, chú ý đổi dấu các hạng tử khi đặt dấu trừ ra ngoài ngoặc.\n**Bước 3.** Đặt nhân tử chung của các nhóm ra ngoài ngoặc để được một tích.\n**Bước 4.** Kiểm tra xem còn thừa số nào phân tích tiếp được không rồi nhân lại để thử kết quả.\n**Phần 2. Trình bày**\n$3x^3-6x^2y+3xy^2$\n$=3x(x^2-2xy+y^2)$\n$=3x(x-y)^2$"
+ },
+ {
+  "ma_cau": "T1080000002148",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3y^2-3z^2+3x^2+6xy$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các hệ số đều chia hết cho 3 và ba hạng tử $x^2$, $2xy$, $y^2$ ghép thành bình phương của một tổng.\n**Bước 1.** Đặt nhân tử chung 3 ra ngoài cho toàn bộ đa thức.\n**Bước 2.** Trong ngoặc, nhóm ba hạng tử $x^2+2xy+y^2$ và nhận ra đó là $(x+y)^2$.\n**Bước 3.** Biểu thức còn lại là hiệu của hai bình phương $(x+y)^2-z^2$, áp dụng hằng đẳng thức để phân tích tiếp.\n**Chú ý:** thứ tự hạng tử trong đề bị xáo trộn, cần sắp xếp lại để nhìn ra hằng đẳng thức.\n**Phần 2. Trình bày**\n$3y^2-3z^2+3x^2+6xy$\n$=3(y^2-z^2+x^2+2xy)$\n$=3[(x^2+2xy+y^2)-z^2]$\n$=3[(x+y)^2-z^2]$\n$=3(x+y-z)(x+y+z)$\nVậy $3y^2-3z^2+3x^2+6xy=3(x+y-z)(x+y+z)$."
+ },
+ {
+  "ma_cau": "T1080000002222",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $x^2+9-4y^2+6x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** sắp xếp lại để $x^2+6x+9$ thành bình phương của một tổng, rồi dùng hiệu hai bình phương.\n**Bước 1.** Sắp xếp lại các hạng tử, nhóm $x^2+6x+9$ và để riêng $-4y^2$.\n**Bước 2.** Nhận ra nhóm đầu bằng $(x+3)^2$.\n**Bước 3.** Áp dụng hằng đẳng thức hiệu hai bình phương với $A=x+3$ và $B=2y$.\n**Phần 2. Trình bày**\n$x^2+9-4y^2+6x$\n$=(x^2+6x+9)-4y^2$\n$=(x+3)^2-(2y)^2$\n$=(x+3-2y)(x+3+2y)$."
+ },
+ {
+  "ma_cau": "T1080000002325",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $a^3-3a+3b-b^3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ghép $a^3-b^3$ thành hiệu hai lập phương và $-3a+3b$ thành $-3(a-b)$ để có nhân tử chung $a-b$.\n**Bước 1.** Sắp xếp lại các hạng tử để $a^3$ đứng cạnh $-b^3$ và $-3a$ cạnh $3b$.\n**Bước 2.** Dùng hằng đẳng thức hiệu hai lập phương cho nhóm đầu, đặt $-3$ cho nhóm sau.\n**Bước 3.** Đặt nhân tử chung $(a-b)$ ra ngoài.\n**Phần 2. Trình bày**\n$a^3-3a+3b-b^3$\n$=(a^3-b^3)-3(a-b)$\n$=(a-b)(a^2+ab+b^2)-3(a-b)$\n$=(a-b)(a^2+ab+b^2-3)$"
+ },
+ {
+  "ma_cau": "T1080000001560",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $8x^2+30x+7=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích vế trái thành tích bằng cách tách hạng tử $30x$, rồi dùng tích bằng $0$.\n**Bước 1.** Tìm hai số có tích bằng $8 \\cdot 7=56$ và tổng bằng $30$ để tách $30x$.\n**Bước 2.** Nhóm các hạng tử thành hai cặp, đặt nhân tử chung ở mỗi cặp để lộ ngoặc chung.\n**Bước 3.** Cho từng thừa số bằng $0$ để tìm $x$.\n**Phần 2. Trình bày**\n$8x^2+30x+7=0$\n$8x^2+2x+28x+7=0$\n$2x(4x+1)+7(4x+1)=0$\n$(4x+1)(2x+7)=0$\nSuy ra $4x+1=0$ hoặc $2x+7=0$.\n$x=\\dfrac{-1}{4}$ hoặc $x=\\dfrac{-7}{2}$.\nVậy $x=\\dfrac{-1}{4}$ hoặc $x=\\dfrac{-7}{2}$."
+ },
+ {
+  "ma_cau": "T1080000002327",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $9-6y+y^2-4x^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ba hạng tử $9-6y+y^2$ là bình phương của một hiệu, sau đó còn lại hiệu hai bình phương.\n**Bước 1.** Nhóm ba hạng tử đầu lại và nhận ra đó là bình phương của một hiệu $(3-y)^2$.\n**Bước 2.** Viết $4x^2=(2x)^2$ để có hiệu hai bình phương $(3-y)^2-(2x)^2$.\n**Bước 3.** Áp dụng $A^2-B^2=(A-B)(A+B)$ và bỏ ngoặc trong từng nhân tử.\n**Phần 2. Trình bày**\n$9-6y+y^2-4x^2$\n$=(3-y)^2-(2x)^2$\n$=(3-y-2x)(3-y+2x)$"
+ },
+ {
+  "ma_cau": "T1080000002191",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả cặp số nguyên $(x,\\ y)$ thỏa mãn đẳng thức: $xy+2x-2y-21=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa đẳng thức về dạng một tích hai thừa số nguyên bằng một số nguyên, rồi xét các ước của số đó.\n**Bước 1.** Nhóm các hạng tử để đặt nhân tử chung: ghép $xy+2x$ và $-2y$, thêm bớt một hằng số để xuất hiện thừa số $y+2$ ở cả hai nhóm.\n**Bước 2.** Viết đẳng thức thành dạng tích hai nhị thức bằng một số nguyên dương.\n**Bước 3.** Liệt kê các ước nguyên của số đó, lập bảng giá trị của hai nhị thức.\n**Bước 4.** Từ mỗi cặp ước suy ra $x$ và $y$, đều là số nguyên nên nhận cả bốn cặp.\n**Chú ý:** các ước phải xét cả ước âm, vì $x$ và $y$ là số nguyên chứ không chỉ là số tự nhiên.\n**Phần 2. Trình bày**\n$xy+2x-2y-21=0$\n$x(y+2)-2y-21=0$\n$x(y+2)-2(y+2)+4-21=0$\n$x(y+2)-2 …"
+ },
+ {
+  "ma_cau": "T1080000001613",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $x^3-3x^2+6x-8=0$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm $x^3-8$ (hiệu hai lập phương) với $-3x^2+6x$ (có nhân tử chung) để cùng xuất hiện thừa số $x-2$.\n**Bước 1.** Nhóm $x^3-8$ lại với nhau và nhóm $-3x^2+6x$ riêng, đặt $-3x$ làm nhân tử chung của nhóm sau.\n**Bước 2.** Phân tích $x^3-8$ bằng hằng đẳng thức hiệu hai lập phương rồi đặt thừa số chung $x-2$ ra ngoài.\n**Bước 3.** Chứng tỏ thừa số bậc hai còn lại luôn dương bằng cách hoàn thành bình phương, rồi cho thừa số $x-2$ bằng $0$.\n**Phần 2. Trình bày**\n$x^3-3x^2+6x-8=0$\n$(x^3-8)-(3x^2-6x)=0$\n$(x-2)(x^2+2x+4)-3x(x-2)=0$\n$(x-2)(x^2+2x+4-3x)=0$\n$(x-2)(x^2-x+4)=0$\nTa có $x^2-x+4=\\left(x-\\dfrac{1}{2}\\right)^2+\\dfrac{15}{4}>0$ với mọi $x$.\nDo đó $x-2=0$, suy  …"
+ },
+ {
+  "ma_cau": "T1080000001715",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^3-3x^2-4x+12$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ghép các hạng tử thành từng nhóm sao cho mỗi nhóm phân tích được (đặt nhân tử chung hoặc dùng hằng đẳng thức) và các nhóm cùng xuất hiện một nhân tử.\n**Bước 1.** Quan sát các hạng tử để chọn cách ghép nhóm: ghép $x^3-3x^2$ và $-4x+12$, mỗi nhóm đều có nhân tử $x-3$.\n**Bước 2.** Phân tích từng nhóm thành nhân tử, chú ý đổi dấu các hạng tử khi đặt dấu trừ ra ngoài ngoặc.\n**Bước 3.** Đặt nhân tử chung của các nhóm ra ngoài ngoặc để được một tích.\n**Bước 4.** Kiểm tra xem còn thừa số nào phân tích tiếp được không rồi nhân lại để thử kết quả.\n**Phần 2. Trình bày**\n$x^3-3x^2-4x+12$\n$=(x^3-3x^2)-(4x-12)$\n$=x^2(x-3)-4(x-3)$\n$=(x-3)(x^2-4)$\n$=(x-3)(x-2)(x+2)$"
+ },
+ {
+  "ma_cau": "T1080000001872",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x^4-6x^3+3x^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt nhân tử chung $3x^2$ trước, phần còn lại trong ngoặc là một hằng đẳng thức.\n**Bước 1.** Tìm nhân tử chung của cả ba hạng tử: hệ số chung là 3 và luỹ thừa chung nhỏ nhất của $x$ là $x^2$.\n**Bước 2.** Đặt $3x^2$ ra ngoài ngoặc, các hạng tử còn lại viết trong ngoặc.\n**Bước 3.** Nhận ra biểu thức trong ngoặc có dạng bình phương của một hiệu rồi viết gọn.\n**Phần 2. Trình bày**\n$3x^4-6x^3+3x^2$\n$=3x^2(x^2-2x+1)$\n$=3x^2(x-1)^2$"
+ },
+ {
+  "ma_cau": "T1080000002020",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức sau thành nhân tử: $x^3-4x^2+4x-9xy^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt $x$ làm nhân tử chung, trong ngoặc nhóm ba hạng tử đầu thành bình phương rồi dùng hiệu hai bình phương.\n**Bước 1.** Đặt nhân tử chung $x$ ra ngoài ngoặc.\n**Bước 2.** Nhóm $x^2-4x+4$ thành bình phương của một hiệu $(x-2)^2$.\n**Bước 3.** Nhận ra $(x-2)^2-(3y)^2$ là hiệu hai bình phương và phân tích tiếp.\n**Phần 2. Trình bày**\n$x^3-4x^2+4x-9xy^2$\n$=x(x^2-4x+4-9y^2)$\n$=x\\left[(x-2)^2-(3y)^2\\right]$\n$=x(x-2-3y)(x-2+3y)$"
+ },
+ {
+  "ma_cau": "T1080000001558",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $2x(x-2)^2-(2-x)^3=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $(2-x)^3=-(x-2)^3$, nên hai hạng tử có nhân tử chung $(x-2)^2$.\n**Bước 1.** Đổi $(2-x)^3$ thành $-(x-2)^3$ để cùng cơ số $x-2$ với hạng tử đầu.\n**Bước 2.** Đặt $(x-2)^2$ làm nhân tử chung và thu gọn ngoặc còn lại.\n**Bước 3.** Cho từng thừa số bằng $0$ để tìm $x$.\n**Phần 2. Trình bày**\n$2x(x-2)^2-(2-x)^3=0$\n$2x(x-2)^2+(x-2)^3=0$\n$(x-2)^2[2x+(x-2)]=0$\n$(x-2)^2(3x-2)=0$\nSuy ra $x-2=0$ hoặc $3x-2=0$.\n$x=2$ hoặc $x=\\dfrac{2}{3}$.\nVậy $x=2$ hoặc $x=\\dfrac{2}{3}$."
+ },
+ {
+  "ma_cau": "T1080000001643",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^3-4x^2y+4xy^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt $x$ làm nhân tử chung, phần trong ngoặc là bình phương của một hiệu.\n**Bước 1.** Đặt nhân tử chung $x$ của cả ba hạng tử ra ngoài.\n**Bước 2.** Nhận ra biểu thức trong ngoặc $x^2-4xy+4y^2=x^2-2 \\cdot x \\cdot 2y+(2y)^2$ có dạng bình phương của một hiệu $A^2-2AB+B^2$.\n**Bước 3.** Viết thành bình phương của hiệu.\n**Phần 2. Trình bày**\n$x^3-4x^2y+4xy^2=x(x^2-4xy+4y^2)$\n$=x(x-2y)^2$"
+ },
+ {
+  "ma_cau": "T1080000002328",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $25x^2-y^2+4y-4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm ba hạng tử cuối $-y^2+4y-4=-(y-2)^2$ để đưa về hiệu hai bình phương.\n**Bước 1.** Đặt dấu trừ ngoài ba hạng tử $-y^2+4y-4$ để được $-(y^2-4y+4)$.\n**Bước 2.** Nhận ra trong ngoặc là bình phương của một hiệu $(y-2)^2$ và $25x^2=(5x)^2$.\n**Bước 3.** Áp dụng hiệu hai bình phương với $A=5x$, $B=y-2$.\n**Phần 2. Trình bày**\n$25x^2-y^2+4y-4$\n$=25x^2-(y^2-4y+4)$\n$=(5x)^2-(y-2)^2$\n$=(5x-y+2)(5x+y-2)$"
+ },
+ {
+  "ma_cau": "T1080000001574",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-3xy-2x+6y$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bốn hạng tử không có nhân tử chung chung cho cả bốn, nên nhóm các hạng tử để mỗi nhóm xuất hiện cùng một nhân tử.\n**Bước 1.** Ghép các hạng tử thành hai nhóm sao cho sau khi đặt nhân tử chung của từng nhóm, hai biểu thức trong ngoặc giống hệt nhau.\n**Bước 2.** Đặt nhân tử chung ở mỗi nhóm; chú ý đổi dấu khi đặt dấu trừ ra ngoài ngoặc.\n**Bước 3.** Đặt biểu thức trong ngoặc chung của hai nhóm ra ngoài để hoàn thành phân tích.\n**Phần 2. Trình bày**\n$x^2-3xy-2x+6y$\n$=(x^2-3xy)-(2x-6y)$\n$=x(x-3y)-2(x-3y)$\n$=(x-3y)(x-2)$"
+ },
+ {
+  "ma_cau": "T1080000001318",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $2x(x-5)-x+5=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai hạng tử cuối $-x+5$ chính là $-(x-5)$, nên cả vế trái có nhân tử chung $x-5$ và đưa được về một tích bằng $0$.\n**Bước 1.** Viết hai hạng tử cuối $-x+5$ thành $-(x-5)$ để nhìn thấy thừa số giống hạng tử đầu.\n**Bước 2.** Đặt nhân tử chung $x-5$ ra ngoài để vế trái trở thành tích của hai thừa số.\n**Bước 3.** Tích bằng $0$ thì ít nhất một thừa số bằng $0$; cho từng thừa số bằng $0$ rồi giải từng trường hợp.\n**Chú ý:** bài này có hai giá trị của $x$; đừng dừng lại sau khi tìm được một giá trị.\n**Phần 2. Trình bày**\n$2x(x-5)-x+5=0$\n$2x(x-5)-(x-5)=0$\n$(x-5)(2x-1)=0$\nSuy ra $x-5=0$ hoặc $2x-1=0$.\nTrường hợp 1: $x-5=0$ nên $x=5$.\nTrường hợp 2: $2x-1=0$ nên $2x= …"
+ },
+ {
+  "ma_cau": "T1080000002016",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức sau thành nhân tử: $x^2y-xy+x-1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm hai hạng tử đầu và hai hạng tử sau để cùng xuất hiện nhân tử $(x-1)$.\n**Bước 1.** Nhóm $x^2y-xy$ thành một nhóm và $x-1$ thành nhóm còn lại.\n**Bước 2.** Đặt $xy$ làm nhân tử chung ở nhóm đầu để xuất hiện $(x-1)$.\n**Bước 3.** Đặt nhân tử chung $(x-1)$ ra ngoài ngoặc.\n**Phần 2. Trình bày**\n$x^2y-xy+x-1$\n$=(x^2y-xy)+(x-1)$\n$=xy(x-1)+(x-1)$\n$=(x-1)(xy+1)$"
+ },
+ {
+  "ma_cau": "T1080000001313",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $2x^2y-8xy^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai hạng tử có chung một nhân tử, nên dùng phương pháp đặt nhân tử chung.\n**Bước 1.** Tìm nhân tử chung của hai hạng tử: lấy ước chung lớn nhất của các hệ số, rồi lấy mỗi biến chung với số mũ nhỏ nhất.\n**Bước 2.** Viết mỗi hạng tử thành tích của nhân tử chung với một biểu thức còn lại.\n**Bước 3.** Đặt nhân tử chung ra ngoài ngoặc và giữ nguyên dấu của từng biểu thức còn lại bên trong ngoặc.\n**Chú ý:** nên nhân lại ra để kiểm tra, bằng cách khai triển $2xy(\\dots)$ phải trở về đúng đa thức ban đầu.\n**Phần 2. Trình bày**\n$2x^2y-8xy^2$\n$=2xy \\cdot x-2xy \\cdot 4y$\n$=2xy(x-4y)$"
+ },
+ {
+  "ma_cau": "T1080000001855",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2+4x-y^2-2y+3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tách $3=4-1$ để nhóm thành hai bình phương $(x+2)^2$ và $(y+1)^2$, đưa về hiệu hai bình phương.\n**Bước 1.** Tách hạng tử tự do $3$ thành $4-1$ để hai nhóm có thể hoàn thành bình phương.\n**Bước 2.** Nhóm $x^2+4x+4$ và $-(y^2+2y+1)$, nhận ra hai hằng đẳng thức bình phương.\n**Bước 3.** Viết dưới dạng hiệu hai bình phương rồi phân tích.\n**Phần 2. Trình bày**\n$x^2+4x-y^2-2y+3$\n$=(x^2+4x+4)-(y^2+2y+1)$\n$=(x+2)^2-(y+1)^2$\n$=(x+2-y-1)(x+2+y+1)$\n$=(x-y+1)(x+y+3)$"
+ },
+ {
+  "ma_cau": "T1080000001731",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x+y)^2-9x^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhận ra dạng hằng đẳng thức (bình phương, hiệu hai bình phương, lập phương, tổng hoặc hiệu hai lập phương), kể cả khi phải nhóm hạng tử trước.\n**Bước 1.** Quan sát số hạng, số mũ và dấu của các hạng tử để chọn hằng đẳng thức phù hợp: đa thức có dạng hiệu hai bình phương $(x+y)^2-(3x)^2$.\n**Bước 2.** Nhóm hoặc viết lại các hạng tử để đưa đa thức về dạng $A^2-B^2$, $(A\\pm B)^2$ hoặc $A^3\\pm B^3$.\n**Bước 3.** Áp dụng hằng đẳng thức và xác định đúng $A$, $B$ của từng vế.\n**Bước 4.** Phân tích tiếp các thừa số nếu còn được và nhân lại để kiểm tra.\n**Phần 2. Trình bày**\n$(x+y)^2-9x^2$\n$=(x+y)^2-(3x)^2$\n$=(x+y-3x)(x+y+3x)$\n$=(y-2x)(4x+y)$"
+ },
+ {
+  "ma_cau": "T1080000001343",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^2-9+4(x-3)=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về **một tích** bằng cách phân tích thành nhân tử; $x^2-9$ là hiệu hai bình phương nên xuất hiện nhân tử chung $(x-3)$ với $4(x-3)$.\n**Bước 1.** Phân tích $x^2-9$ thành $(x-3)(x+3)$ theo hằng đẳng thức hiệu hai bình phương.\n**Bước 2.** Đặt nhân tử chung $(x-3)$ ra ngoài để vế trái thành một tích.\n**Bước 3.** Tích bằng $0$ thì ít nhất một thừa số bằng $0$; giải từng trường hợp bằng quy tắc chuyển vế.\n**Phần 2. Trình bày**\n$x^2-9+4(x-3)=0$\n$(x-3)(x+3)+4(x-3)=0$\n$(x-3)(x+3+4)=0$\n$(x-3)(x+7)=0$\nSuy ra $x-3=0$ hoặc $x+7=0$.\n$x=3$ hoặc $x=-7$.\nVậy $x=3$ hoặc $x=-7$."
+ },
+ {
+  "ma_cau": "T1080000001248",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $xy-16x^2y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai hạng tử có chung các thừa số $x$ và $y$, nên dùng phương pháp đặt nhân tử chung.\n**Bước 1.** Viết mỗi hạng tử dưới dạng tích: $xy=xy \\cdot 1$ và $16x^2y=xy \\cdot 16x$.\n**Bước 2.** Tìm nhân tử chung của cả hai hạng tử bằng cách lấy các thừa số xuất hiện ở cả hai.\n**Bước 3.** Đặt nhân tử chung ra ngoài ngoặc và ghi phần còn lại của mỗi hạng tử trong ngoặc.\n**Phần 2. Trình bày**\n$xy-16x^2y$\n$=xy \\cdot 1-xy \\cdot 16x$\n$=xy(1-16x)$"
+ },
+ {
+  "ma_cau": "T1080000002448",
+  "loai": "tu_luan",
+  "de": "Phân tích thành nhân tử: $6x(x-y)-9y^2+9xy$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai hạng tử sau $-9y^2+9xy$ đặt $-9y$ ra sẽ thành $-9y(y-x)$, đổi dấu để xuất hiện nhân tử $(x-y)$ như hạng tử đầu.\n**Bước 1.** Nhóm hai hạng tử cuối lại: $-9y^2+9xy$.\n**Bước 2.** Đặt nhân tử chung $9y$ ở nhóm này sao cho nhân tử trong ngoặc là $(x-y)$, giống hạng tử đầu.\n**Bước 3.** Đặt nhân tử chung $(x-y)$ ra ngoài rồi đặt tiếp số $3$ chung trong ngoặc còn lại.\n**Phần 2. Trình bày**\n$6x(x-y)-9y^2+9xy$\n$=6x(x-y)+9y(x-y)$\n$=(x-y)(6x+9y)$\n$=3(x-y)(2x+3y)$"
+ },
+ {
+  "ma_cau": "T1080000001925",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử:\n$B=x^2-y^2+2x-2y$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm $x^2-y^2$ thành một nhóm và $2x-2y$ thành một nhóm, mỗi nhóm đều chứa nhân tử $x-y$.\n**Bước 1.** Nhóm hai hạng tử đầu và hai hạng tử cuối của đa thức.\n**Bước 2.** Phân tích nhóm đầu bằng hiệu hai bình phương, nhóm sau bằng cách đặt thừa số chung.\n**Bước 3.** Đặt nhân tử chung $x-y$ ra ngoài và thu gọn phần còn lại.\n**Phần 2. Trình bày**\n$B=x^2-y^2+2x-2y$\n$=(x^2-y^2)+(2x-2y)$\n$=(x-y)(x+y)+2(x-y)$\n$=(x-y)(x+y+2)$"
+ },
+ {
+  "ma_cau": "T1080000001772",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $9(x-1)-x^3+x^2=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách viết $-x^3+x^2=-x^2(x-1)$ rồi đặt nhân tử chung $x-1$.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Ghi lại mọi giá trị của $x$ tìm được, bỏ giá trị trùng, rồi kết luận.\n**Phần 2. Trình bày**\n$9(x-1)-x^3+x^2=0$\n$9(x-1)-x^2(x-1)=0$\n$(x-1)(9-x^2)=0$\n$(x-1)(3-x)(3+x)=0$\nVì tích bằng 0 nên $x-1=0$ hoặc $3-x=0$ hoặc $3+x=0$.\nTừ $x-1=0$  …"
+ },
+ {
+  "ma_cau": "T1080000001896",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $9x^2(x-1)=x-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** không chia hai vế cho $x-1$ vì có thể mất nghiệm; chuyển hết sang một vế rồi đặt nhân tử chung $(x-1)$.\n**Bước 1.** Chuyển $x-1$ sang vế trái để vế phải bằng 0.\n**Bước 2.** Đặt nhân tử chung $(x-1)$ rồi phân tích tiếp $9x^2-1$ bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm các giá trị của $x$.\n**Chú ý:** nếu chia hai vế cho $x-1$ thì mất nghiệm $x=1$.\n**Phần 2. Trình bày**\n$9x^2(x-1)=x-1$\n$9x^2(x-1)-(x-1)=0$\n$(x-1)(9x^2-1)=0$\n$(x-1)(3x-1)(3x+1)=0$\nSuy ra $x-1=0$ hoặc $3x-1=0$ hoặc $3x+1=0$.\n$x=1$ hoặc $x=\\dfrac{1}{3}$ hoặc $x=-\\dfrac{1}{3}$.\nVậy $x=1$; $x=\\dfrac{1}{3}$ hoặc $x=-\\dfrac{1}{3}$."
+ },
+ {
+  "ma_cau": "T1080000001537",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-y^2-2y-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ba hạng tử cuối $-y^2-2y-1$ là $-(y+1)^2$, nên đa thức là hiệu hai bình phương.\n**Bước 1.** Nhóm ba hạng tử cuối và đặt dấu trừ ra ngoài.\n**Bước 2.** Nhận ra ngoặc là bình phương của một tổng.\n**Bước 3.** Áp dụng hiệu hai bình phương với $A=x$ và $B=y+1$.\n**Phần 2. Trình bày**\n$x^2-y^2-2y-1=x^2-(y^2+2y+1)$\n$=x^2-(y+1)^2$\n$=(x-y-1)(x+y+1)$"
+ },
+ {
+  "ma_cau": "T1080000001891",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^4-x^3-x^2+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức có nghiệm $x=1$ (thay vào được 0) nên chia hết cho $(x-1)$; thêm bớt hạng tử $x$ để xuất hiện nhân tử $(x-1)$.\n**Bước 1.** Thử $x=1$ vào đa thức thấy bằng 0, nên dự đoán có nhân tử $(x-1)$.\n**Bước 2.** Thêm bớt hạng tử $x$: viết $x^4-x^3-x^2+x-x+1$ rồi nhóm bốn hạng tử đầu.\n**Bước 3.** Ở nhóm bốn hạng tử đầu, đặt $x$ ra ngoài và phân tích $x^3-x^2-x+1$ bằng cách nhóm cặp.\n**Bước 4.** Đặt nhân tử chung $(x-1)$ ra ngoài toàn biểu thức và thu gọn ngoặc còn lại.\n**Phần 2. Trình bày**\n$x^4-x^3-x^2+1$\n$=(x^4-x^3-x^2+x)-(x-1)$\n$=x(x^3-x^2-x+1)-(x-1)$\n$=x[x^2(x-1)-(x-1)]-(x-1)$\n$=x(x-1)(x^2-1)-(x-1)$\n$=(x-1)[x(x^2-1)-1]$\n$=(x-1)(x^3-x-1)$"
+ },
+ {
+  "ma_cau": "T1080000001542",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x+y)^2-8(x+y)+12$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt $t=x+y$ để đa thức thành $t^2-8t+12$, phân tích theo $t$ rồi thay lại.\n**Bước 1.** Đặt ẩn phụ $t=x+y$ và viết lại đa thức theo $t$.\n**Bước 2.** Tách $-8t$ thành hai hạng tử có tích hệ số bằng $12$ rồi nhóm lại.\n**Bước 3.** Thay lại $t=x+y$ để được đa thức theo hai biến ban đầu.\n**Phần 2. Trình bày**\nĐặt $t=x+y$, đa thức trở thành:\n$t^2-8t+12=t^2-2t-6t+12$\n$=t(t-2)-6(t-2)$\n$=(t-2)(t-6)$\nThay $t=x+y$ ta được $(x+y)^2-8(x+y)+12=(x+y-2)(x+y-6)$."
+ },
+ {
+  "ma_cau": "T1080000002330",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $x^2+xy+3y-9$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm $x^2-9$ (hiệu hai bình phương) và $xy+3y$ (đặt $y$) để có nhân tử chung $x+3$.\n**Bước 1.** Sắp xếp lại các hạng tử: $x^2$ với $-9$, $xy$ với $3y$.\n**Bước 2.** Phân tích nhóm đầu bằng hiệu hai bình phương, nhóm sau bằng đặt $y$ ra ngoài.\n**Bước 3.** Đặt nhân tử chung $(x+3)$ ra ngoài.\n**Phần 2. Trình bày**\n$x^2+xy+3y-9$\n$=(x^2-9)+(xy+3y)$\n$=(x-3)(x+3)+y(x+3)$\n$=(x+3)(x-3+y)$"
+ },
+ {
+  "ma_cau": "T1080000003031",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm các số nguyên $x,\\ y$ thoả mãn đẳng thức $xy-x+2(y-1)=13$.",
+  "dap_an": "$(x;y)\\in\\{(-15;0);(-3;-12);(-1;14);(11;2)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm các hạng tử để đưa vế trái về tích hai nhân tử chứa $x$ và $y$, vế phải là một số nguyên; mỗi nhân tử là ước của số đó.\n**Bước 1.** Nhóm hạng tử và đặt nhân tử chung để vế trái thành tích $(x+a)(y+b)$.\n**Bước 2.** Vì $x,y$ nguyên nên hai nhân tử là các số nguyên có tích bằng số đã cho: liệt kê các ước (cả số dương và số âm).\n**Bước 3.** Lập bảng các trường hợp, tìm $x$ và $y$ tương ứng rồi kết luận.\n**Phần 2. Trình bày**\nTa có $xy-x+2(y-1)=x(y-1)+2(y-1)=(x+2)(y-1)$.\nDo đó $(x+2)(y-1)=13$. Vì $x,\\ y\\in\\mathbb{Z}$ nên $x+2$ và $y-1$ là các ước của $13$ có tích bằng $13$.\nTa có $\\text{Ư}(13)=\\{-13;-1;1;13\\}$.\nVới $x+2=-13$ thì $x=-13-2=-15$ và $y-1=13:(- …"
+ },
+ {
+  "ma_cau": "T1080000001805",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $2x^3-x^2+3x+6=0$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách tách $-x^2=2x^2-3x^2$ và $3x=-3x+6x$ để nhóm được nhân tử $x+1$.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Với nhân tử luôn dương (viết được dạng bình phương cộng một số dương) thì không bao giờ bằng 0, ta loại nó rồi kết luận.\n**Phần 2. Trình bày**\n$2x^3-x^2+3x+6=0$\n$2x^3+2x^2-3x^2-3x+6x+6=0$\n$2x^2(x+1)-3x(x+1)+6(x+1)=0$\n$(x+1) …"
+ },
+ {
+  "ma_cau": "T1080000001806",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x^2+8x+7)(x^2+8x+15)+15=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách đặt $t=x^2+8x+11$ (là số ở giữa của hai biểu thức lặp lại).\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Ghi lại mọi giá trị của $x$ tìm được, bỏ giá trị trùng, rồi kết luận.\n**Phần 2. Trình bày**\n$(x^2+8x+7)(x^2+8x+15)+15=0$\nĐặt $t=x^2+8x+11$, khi đó $x^2+8x+7=t-4$ và $x^2+8x+15=t+4$ nên vế trái bằng $(t-4)(t+4)+15=t^2-1=(t-1)(t+1 …"
+ },
+ {
+  "ma_cau": "T1080000001395",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $5x^2(x-2y)-15xy(x-2y)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai hạng tử có chung nhân tử $(x-2y)$, đặt nó ra ngoài rồi tiếp tục đặt nhân tử chung của phần còn lại.\n**Bước 1.** Nhận ra thừa số $(x-2y)$ xuất hiện ở cả hai hạng tử.\n**Bước 2.** Đặt $(x-2y)$ ra ngoài, trong ngoặc còn lại hiệu của hai đơn thức $5x^2$ và $15xy$.\n**Bước 3.** Với hiệu đó, tìm hệ số chung và biến chung rồi đặt tiếp nhân tử chung lần nữa cho đến khi không đặt được nữa.\n**Phần 2. Trình bày**\n$5x^2(x-2y)-15xy(x-2y)$\n$=(x-2y)(5x^2-15xy)$\n$=(x-2y) \\cdot 5x(x-3y)$\n$=5x(x-3y)(x-2y)$"
+ },
+ {
+  "ma_cau": "T1080000001785",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x+3)^2=9(2x-1)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách viết $9(2x-1)^2=(3(2x-1))^2$ rồi dùng hằng đẳng thức hiệu hai bình phương.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Ghi lại mọi giá trị của $x$ tìm được, bỏ giá trị trùng, rồi kết luận.\n**Phần 2. Trình bày**\n$(x+3)^2=9(2x-1)^2$\n$(x+3)^2-(3(2x-1))^2=0$\n$(x+3-3(2x-1))(x+3+3(2x-1))=0$\n$(x+3-6x+3)(x+3+6x-3)=0$\n$(6-5x)\\cdot 7x=0$\nVì …"
+ },
+ {
+  "ma_cau": "T1080000003028",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x^3+x^2+4=0$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức có hệ số nguyên và có nghiệm nguyên thì nghiệm đó là **ước của hệ số tự do**; nhẩm tìm nghiệm $r$, tách thừa số $(x-r)$ rồi phân tích phần còn lại để chia các trường hợp.\n**Bước 1.** Đặt $f(x)$ là vế trái, thử các ước của hệ số tự do (cả số dương và số âm) cho đến khi $f(x)=0$.\n**Bước 2.** Có nghiệm $r$ thì $f(x)$ chia hết cho $(x-r)$: chia đa thức để được thương bậc hai.\n**Bước 3.** Phân tích thương bậc hai (nếu được) hoặc chứng tỏ nó vô nghiệm / tìm nghiệm của nó.\n**Bước 4.** Cho từng nhân tử bằng $0$ rồi kết luận.\n**Phần 2. Trình bày**\nĐặt $f(x)=x^3+x^2+4$.\nThử $x=1$: $f(1)=1^3+1^2+4=6\\ne 0$.\nThử $x=-1$: $f(-1)=(-1)^3+(-1)^2+4=4\\ne 0$.\nThử $x=2$ …"
+ },
+ {
+  "ma_cau": "T1080000003030",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm các số nguyên $x,\\ y$ thoả mãn đẳng thức $xy-x+2y-2=11$.",
+  "dap_an": "$(x;y)\\in\\{(-13;0);(-3;-10);(-1;12);(9;2)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm các hạng tử để đưa vế trái về tích hai nhân tử chứa $x$ và $y$, vế phải là một số nguyên; mỗi nhân tử là ước của số đó.\n**Bước 1.** Nhóm hạng tử và đặt nhân tử chung để vế trái thành tích $(x+a)(y+b)$.\n**Bước 2.** Vì $x,y$ nguyên nên hai nhân tử là các số nguyên có tích bằng số đã cho: liệt kê các ước (cả số dương và số âm).\n**Bước 3.** Lập bảng các trường hợp, tìm $x$ và $y$ tương ứng rồi kết luận.\n**Phần 2. Trình bày**\nTa có $xy-x+2y-2=x(y-1)+2(y-1)=(x+2)(y-1)$.\nDo đó $(x+2)(y-1)=11$. Vì $x,\\ y\\in\\mathbb{Z}$ nên $x+2$ và $y-1$ là các ước của $11$ có tích bằng $11$.\nTa có $\\text{Ư}(11)=\\{-11;-1;1;11\\}$.\nVới $x+2=-11$ thì $x=-11-2=-13$ và $y-1=11:(-11 …"
+ },
+ {
+  "ma_cau": "T1080000001160",
+  "loai": "trac_nghiem",
+  "de": "Phân tích đa thức $x(x+3)-2(x+3)$ thành nhân tử là:",
+  "lua_chon": [
+   "$(x+3)(x-2)$",
+   "$(x-3)(x+2)$",
+   "$(x+3)(x+2)$",
+   "$(x-3)(x-2)$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai hạng tử cùng chứa một thừa số chung nên đặt nhân tử chung.\n**Bước 1.** Quan sát hai hạng tử $x(x+3)$ và $2(x+3)$ để tìm thừa số xuất hiện ở cả hai.\n**Bước 2.** Đặt thừa số chung đó ra ngoài, phần còn lại viết trong một ngoặc (chú ý dấu trừ đứng trước hạng tử thứ hai).\n**Bước 3.** Đối chiếu với bốn phương án, chú ý dấu của từng nhân tử.\n**Phần 2. Trình bày**\n$x(x+3)-2(x+3)=(x+3)(x-2)$ (đặt nhân tử chung $x+3$).\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001777",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3+27+(x+3)(x-9)=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách viết $x^3+27=(x+3)(x^2-3x+9)$ rồi đặt nhân tử chung $x+3$.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Ghi lại mọi giá trị của $x$ tìm được, bỏ giá trị trùng, rồi kết luận.\n**Phần 2. Trình bày**\n$x^3+27+(x+3)(x-9)=0$\n$(x+3)(x^2-3x+9)+(x+3)(x-9)=0$\n$(x+3)(x^2-3x+9+x-9)=0$\n$(x+3)(x^2-2x)=0$\n$x(x-2)(x+3)=0$\nVì tích bằng 0 nên $x=0$ h …"
+ },
+ {
+  "ma_cau": "T1080000001607",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $2(x+4)-x^2-4x=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai hạng tử $-x^2-4x$ viết được thành $-x(x+4)$, nên có thừa số chung $x+4$ với hạng tử đầu.\n**Bước 1.** Nhóm hai hạng tử $-x^2-4x$ và đặt dấu trừ cùng nhân tử $x$ ra ngoài để thấy thừa số $x+4$.\n**Bước 2.** Đặt thừa số chung $x+4$ ra ngoài để đưa vế trái về một tích.\n**Bước 3.** Cho từng thừa số bằng $0$ để tìm $x$.\n**Phần 2. Trình bày**\n$2(x+4)-x^2-4x=0$\n$2(x+4)-x(x+4)=0$\n$(x+4)(2-x)=0$\nSuy ra $x+4=0$ hoặc $2-x=0$.\n$x=-4$ hoặc $x=2$.\nVậy $x=-4$ hoặc $x=2$."
+ },
+ {
+  "ma_cau": "T1080000002033",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $12x^3-27x=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích vế trái thành tích các nhân tử rồi cho từng nhân tử bằng $0$.\n**Bước 1.** Đặt nhân tử chung $3x$ ra ngoài ngoặc ở vế trái.\n**Bước 2.** Phân tích tiếp $4x^2-9$ bằng hiệu hai bình phương.\n**Bước 3.** Một tích bằng $0$ khi có một thừa số bằng $0$, giải từng trường hợp.\n**Phần 2. Trình bày**\n$12x^3-27x=0$\n$3x(4x^2-9)=0$\n$3x(2x-3)(2x+3)=0$\n$x=0$ hoặc $2x-3=0$ hoặc $2x+3=0$\n$x=0$ hoặc $x=\\dfrac32$ hoặc $x=-\\dfrac32$\nVậy $x=0$, $x=\\dfrac32$ hoặc $x=-\\dfrac32$."
+ },
+ {
+  "ma_cau": "T1080000001827",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-4y^2-x+2y$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm hai hạng tử đầu thành hiệu hai bình phương và hai hạng tử sau thành bội của $x-2y$, rồi đặt nhân tử chung.\n**Bước 1.** Nhóm hai hạng tử đầu với nhau và hai hạng tử sau với nhau để tìm nhân tử chung.\n**Bước 2.** Phân tích nhóm đầu bằng hằng đẳng thức hiệu hai bình phương và đặt dấu trừ ra khỏi nhóm sau để lộ nhân tử $x-2y$.\n**Bước 3.** Đặt nhân tử chung $x-2y$ ra ngoài.\n**Phần 2. Trình bày**\n$x^2-4y^2-x+2y$\n$=(x^2-4y^2)-(x-2y)$\n$=(x-2y)(x+2y)-(x-2y)$\n$=(x-2y)(x+2y-1)$."
+ },
+ {
+  "ma_cau": "T1080000001841",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x+1)^3-x(x-2)^2-5x^2=11$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển các hằng đẳng thức, các hạng tử $x^3$ triệt tiêu và còn đa thức bậc hai; đưa về dạng tích bằng $0$ bằng cách tách hạng tử.\n**Bước 1.** Khai triển $(x+1)^3$ và $x(x-2)^2$ bằng hằng đẳng thức.\n**Bước 2.** Rút gọn vế trái rồi chuyển $11$ sang vế trái để vế phải bằng $0$.\n**Bước 3.** Tách hạng tử $-x$ thành $4x-5x$ để nhóm và phân tích thành tích.\n**Bước 4.** Tích bằng $0$ thì một thừa số bằng $0$; xét từng thừa số để tìm $x$.\n**Phần 2. Trình bày**\n$(x+1)^3-x(x-2)^2-5x^2=11$\n$x^3+3x^2+3x+1-x(x^2-4x+4)-5x^2=11$\n$x^3+3x^2+3x+1-x^3+4x^2-4x-5x^2=11$\n$2x^2-x+1=11$\n$2x^2-x-10=0$\n$2x^2+4x-5x-10=0$\n$2x(x+2)-5(x+2)=0$\n$(x+2)(2x-5)=0$\n$x+2=0$ hoặc $2x-5=0$\n$x …"
+ },
+ {
+  "ma_cau": "T1080000002224",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $3a^2-6ab+3b^2-12c^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt nhân tử chung $3$ trước, trong ngoặc nhận ra bình phương của một hiệu rồi dùng hiệu hai bình phương.\n**Bước 1.** Đặt nhân tử chung $3$ của cả bốn hạng tử ra ngoài ngoặc.\n**Bước 2.** Nhóm ba hạng tử đầu trong ngoặc thành $(a-b)^2$ và viết $4c^2=(2c)^2$.\n**Bước 3.** Áp dụng hiệu hai bình phương với $A=a-b$ và $B=2c$.\n**Phần 2. Trình bày**\n$3a^2-6ab+3b^2-12c^2$\n$=3(a^2-2ab+b^2-4c^2)$\n$=3[(a-b)^2-(2c)^2]$\n$=3(a-b-2c)(a-b+2c)$."
+ },
+ {
+  "ma_cau": "T1080000001228",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-9$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $9=3^2$ nên đa thức có dạng hiệu hai bình phương $A^2-B^2$.\n**Bước 1.** Viết $9$ dưới dạng bình phương của một số để thấy đa thức là hiệu của hai bình phương.\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương $A^2-B^2=(A-B)(A+B)$ với $A=x$, $B=3$.\n**Bước 3.** Viết kết quả thành tích của hai nhân tử.\n**Phần 2. Trình bày**\n$x^2-9=x^2-3^2$\n$=(x-3)(x+3)$"
+ },
+ {
+  "ma_cau": "T1080000001752",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^4y^4+64$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thêm bớt cùng một hạng tử để tạo ra hiệu hai bình phương hoặc để xuất hiện nhân tử chung.\n**Bước 1.** Nhận xét đa thức không có nhân tử chung và chưa là hằng đẳng thức ngay: thêm và bớt $16x^2y^2=2\\cdot x^2y^2\\cdot 8$ để ba hạng tử đầu thành bình phương của $x^2y^2+8$.\n**Bước 2.** Thêm và bớt cùng một hạng tử để tạo ra bình phương của một tổng hoặc một hiệu.\n**Bước 3.** Dùng hằng đẳng thức hiệu hai bình phương để phân tích thành tích hai thừa số.\n**Bước 4.** Kiểm tra kết quả bằng cách nhân lại các thừa số.\n**Phần 2. Trình bày**\n$x^4y^4+64$\n$=(x^2y^2)^2+16x^2y^2+64-16x^2y^2$\n$=(x^2y^2+8)^2-(4xy)^2$\n$=(x^2y^2-4xy+8)(x^2y^2+4xy+8)$"
+ },
+ {
+  "ma_cau": "T1080000001903",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x^3-\\dfrac{1}{4}x=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt $x$ ra ngoài, nhân tử còn lại là hiệu hai bình phương vì $\\dfrac{1}{4}=\\left(\\dfrac{1}{2}\\right)^2$.\n**Bước 1.** Đặt $x$ làm nhân tử chung ở vế trái.\n**Bước 2.** Viết $\\dfrac{1}{4}$ thành $\\left(\\dfrac{1}{2}\\right)^2$ rồi phân tích hiệu hai bình phương.\n**Bước 3.** Cho từng nhân tử bằng 0 để tìm ba giá trị của $x$.\n**Phần 2. Trình bày**\n$x^3-\\dfrac{1}{4}x=0$\n$x\\left(x^2-\\dfrac{1}{4}\\right)=0$\n$x\\left(x-\\dfrac{1}{2}\\right)\\left(x+\\dfrac{1}{2}\\right)=0$\nSuy ra $x=0$ hoặc $x-\\dfrac{1}{2}=0$ hoặc $x+\\dfrac{1}{2}=0$.\n$x=0$ hoặc $x=\\dfrac{1}{2}$ hoặc $x=-\\dfrac{1}{2}$.\nVậy $x=0$; $x=\\dfrac{1}{2}$ hoặc $x=-\\dfrac{1}{2}$."
+ },
+ {
+  "ma_cau": "T1080000002378",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết:\n$x^3-2x^2+x=2$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chuyển 2 sang vế trái rồi nhóm hạng tử để có nhân tử chung $x-2$; thừa số còn lại luôn dương.\n**Bước 1.** Chuyển 2 sang vế trái để vế phải bằng 0.\n**Bước 2.** Nhóm hai hạng tử đầu và hai hạng tử cuối, đặt nhân tử chung để xuất hiện thừa số giống nhau.\n**Bước 3.** Xét từng thừa số: thừa số nào luôn khác 0 thì loại, thừa số còn lại cho nghiệm.\n**Phần 2. Trình bày**\n$x^3-2x^2+x=2$\n$x^3-2x^2+x-2=0$\n$x^2(x-2)+(x-2)=0$\n$(x-2)(x^2+1)=0$\nVì $x^2\\ge 0$ nên $x^2+1>0$ với mọi $x$, do đó $x-2=0$.\n$x=2$\nVậy $x=2$."
+ },
+ {
+  "ma_cau": "T1080000001933",
+  "loai": "trac_nghiem",
+  "de": "Phân tích đa thức $4x^2-9y^2$ thành nhân tử ta được:",
+  "lua_chon": [
+   "$(4x-9y)(4x+9y)$",
+   "$(9x-4y)(9y-4x)$",
+   "$(2x-3y)(2x+3y)$",
+   "$(3x-2y)(3x+2y)$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức có dạng hiệu hai bình phương $A^2-B^2=(A-B)(A+B)$.\n**Bước 1.** Viết $4x^2$ và $9y^2$ thành bình phương của các đơn thức.\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương với hai đơn thức vừa tìm.\n**Bước 3.** Khai triển ngược lại để kiểm tra rồi đối chiếu với các phương án.\n**Phần 2. Trình bày**\n$4x^2-9y^2=(2x)^2-(3y)^2=(2x-3y)(2x+3y)$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002498",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3-5x^2+8x-4=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích vế trái thành tích bằng cách tách hạng tử (thử $x=1$ cho giá trị $0$ nên có nhân tử $x-1$), rồi dùng tích bằng $0$.\n**Bước 1.** Thử $x=1$ vào vế trái để biết đa thức chia hết cho $x-1$.\n**Bước 2.** Tách $-5x^2$ và $8x$ để mỗi nhóm đều chứa $x-1$ rồi đặt $x-1$ ra ngoài.\n**Bước 3.** Nhận ra thừa số bậc hai còn lại là bình phương của một hiệu, rồi cho từng thừa số bằng $0$.\n**Phần 2. Trình bày**\n$x^3-5x^2+8x-4=0$\n$x^3-x^2-4x^2+4x+4x-4=0$\n$x^2(x-1)-4x(x-1)+4(x-1)=0$\n$(x-1)(x^2-4x+4)=0$\n$(x-1)(x-2)^2=0$\nSuy ra $x-1=0$ hoặc $(x-2)^2=0$.\n$x=1$ hoặc $x=2$.\nVậy $x=1$; $x=2$."
+ },
+ {
+  "ma_cau": "T1080000001534",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x+1)^2-4x^2+4x-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ba hạng tử cuối $-4x^2+4x-1$ là $-(2x-1)^2$, nên cả đa thức là hiệu hai bình phương.\n**Bước 1.** Đặt dấu trừ ra ngoài ba hạng tử cuối để nhận ra bình phương của một hiệu.\n**Bước 2.** Viết đa thức thành $A^2-B^2$ với $A=x+1$ và $B=2x-1$.\n**Bước 3.** Áp dụng hiệu hai bình phương rồi rút gọn mỗi nhân tử.\n**Phần 2. Trình bày**\n$(x+1)^2-4x^2+4x-1=(x+1)^2-(4x^2-4x+1)$\n$=(x+1)^2-(2x-1)^2$\n$=(x+1-2x+1)(x+1+2x-1)$\n$=(2-x) \\cdot 3x$\n$=3x(2-x)$"
+ },
+ {
+  "ma_cau": "T1080000001819",
+  "loai": "tu_luan",
+  "de": "Tìm các cặp $x$, $y$ nguyên thỏa mãn: $x^2+xy-6y^2+x+13y=17$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về dạng tích hai biểu thức nguyên bằng một số nguyên cho trước, rồi xét các cách phân tích số đó thành tích hai số nguyên.\n**Bước 1.** Phân tích $x^2+xy-6y^2$ thành nhân tử $(x+3y)(x-2y)$ rồi viết $x+13y$ theo hai nhân tử này.\n**Bước 2.** Nhóm các hạng tử để vế trái thành tích $(x+3y-2)(x-2y+3)$ và vế phải là một số nguyên.\n**Bước 3.** Liệt kê các cặp ước nguyên của số đó, mỗi cặp cho hai đẳng thức theo $x$, $y$ để giải tìm $x$ và $y$.\n**Bước 4.** Kiểm tra nghiệm tìm được là số nguyên rồi kết luận.\n**Phần 2. Trình bày**\nTa có $x^2+xy-6y^2=(x+3y)(x-2y)$ và $x+13y=3(x+3y)-2(x-2y)$.\nĐặt $u=x+3y$, $v=x-2y$. Biểu thức đã cho trở thành\n$uv+3u-2v=17$\n …"
+ },
+ {
+  "ma_cau": "T1080000001584",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $a^2+2ab+b^2-ac-bc$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ba hạng tử đầu là bình phương của một tổng, hai hạng tử sau có chung thừa số $c$, cả hai nhóm sinh ra thừa số $a+b$.\n**Bước 1.** Nhóm ba hạng tử đầu để viết thành bình phương của một tổng.\n**Bước 2.** Nhóm hai hạng tử cuối và đặt $-c$ làm nhân tử chung.\n**Bước 3.** Hai nhóm đã cùng chứa thừa số $a+b$, đặt nó ra ngoài là xong.\n**Phần 2. Trình bày**\n$a^2+2ab+b^2-ac-bc$\n$=(a^2+2ab+b^2)-(ac+bc)$\n$=(a+b)^2-c(a+b)$\n$=(a+b)(a+b-c)$"
+ },
+ {
+  "ma_cau": "T1080000001753",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $2x^2-5xy+2y^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tách hạng tử bậc nhất thành hai hạng tử sao cho nhóm được thành nhân tử chung; với $ax^2+bx+c$ cần hai số có tích bằng $ac$ và tổng bằng $b$.\n**Bước 1.** Tính tích $a\\cdot c$ rồi tìm hai số có tích bằng $a\\cdot c$ và tổng bằng hệ số bậc nhất: xem $2x^2-5xy+2y^2$ như tam thức theo $x$ với $a\\cdot c=4$ (hệ số của $x^2$ nhân hệ số $y^2$) và $b=-5$, hai số cần tìm là $-4$ và $-1$.\n**Bước 2.** Tách hạng tử bậc nhất thành tổng của hai hạng tử theo hai số vừa tìm.\n**Bước 3.** Nhóm hai hạng tử đầu và hai hạng tử sau, đặt nhân tử chung ở mỗi nhóm.\n**Bước 4.** Đặt nhân tử chung của hai nhóm ra ngoài ngoặc và kiểm tra bằng cách nhân lại.\n**Phần 2. Trình bày**\n$2x^2-5 …"
+ },
+ {
+  "ma_cau": "T1080000001803",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3-19x-30=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách tách $-19x=-4x-15x$ để nhóm được nhân tử $x+2$.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Ghi lại mọi giá trị của $x$ tìm được, bỏ giá trị trùng, rồi kết luận.\n**Phần 2. Trình bày**\n$x^3-19x-30=0$\n$x^3-4x-15x-30=0$\n$x(x-2)(x+2)-15(x+2)=0$\n$(x+2)(x^2-2x-15)=0$\n$(x+2)(x^2+3x-5x-15)=0$\n$(x+2)(x(x+3)-5(x+3))=0$\n$(x+2)(x+3)(x-5)=0$\nV …"
+ },
+ {
+  "ma_cau": "T1080000002012",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức sau thành nhân tử: $x^3-9x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt $x$ làm nhân tử chung trước, phần trong ngoặc là hiệu hai bình phương.\n**Bước 1.** Đặt nhân tử chung $x$ ra ngoài ngoặc.\n**Bước 2.** Nhận ra đa thức trong ngoặc có dạng $A^2-B^2$ với $A=x$ và $B=3$.\n**Bước 3.** Áp dụng hằng đẳng thức hiệu hai bình phương để phân tích tiếp.\n**Phần 2. Trình bày**\n$x^3-9x$\n$=x(x^2-9)$\n$=x(x-3)(x+3)$"
+ },
+ {
+  "ma_cau": "T1080000001350",
+  "loai": "trac_nghiem",
+  "de": "Kết quả phân tích đa thức $x^2+2x-xy-2y$ thành nhân tử là:",
+  "lua_chon": [
+   "$(x+2)(x-y)$.",
+   "$(x-2)(x-y)$.",
+   "$(x-y)(x+y)$.",
+   "$(x+2)(x+y)$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức có bốn hạng tử, dùng phương pháp **nhóm hạng tử** để xuất hiện nhân tử chung.\n**Bước 1.** Nhóm hai hạng tử đầu với nhau và hai hạng tử sau với nhau sao cho mỗi nhóm có nhân tử chung.\n**Bước 2.** Đặt nhân tử chung ở từng nhóm; chú ý đổi dấu khi đặt dấu trừ ra ngoài ngoặc.\n**Bước 3.** Nhận ra hai nhóm có cùng một thừa số trong ngoặc rồi đặt thừa số đó ra ngoài để được tích.\n**Phần 2. Trình bày**\n$x^2+2x-xy-2y=(x^2+2x)-(xy+2y)$\n$=x(x+2)-y(x+2)$\n$=(x+2)(x-y)$\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001543",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x^2+2x)^2-2x^2-4x-3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $-2x^2-4x=-2(x^2+2x)$, nên đặt $t=x^2+2x$ để đa thức thành tam thức theo $t$.\n**Bước 1.** Nhóm hai hạng tử $-2x^2-4x$ và đặt $-2$ ra ngoài để lộ $x^2+2x$.\n**Bước 2.** Đặt $t=x^2+2x$ rồi phân tích đa thức theo $t$ bằng cách tách hạng tử.\n**Bước 3.** Thay $t$ trở lại, rồi phân tích tiếp các nhân tử còn phân tích được.\n**Phần 2. Trình bày**\n$(x^2+2x)^2-2x^2-4x-3=(x^2+2x)^2-2(x^2+2x)-3$\nĐặt $t=x^2+2x$, ta có:\n$t^2-2t-3=t^2-3t+t-3$\n$=t(t-3)+(t-3)$\n$=(t-3)(t+1)$\nThay $t=x^2+2x$ ta được:\n$(x^2+2x-3)(x^2+2x+1)$\nTa có $x^2+2x-3=x^2-x+3x-3=x(x-1)+3(x-1)=(x-1)(x+3)$ và $x^2+2x+1=(x+1)^2$.\nVậy $(x^2+2x)^2-2x^2-4x-3=(x-1)(x+3)(x+1)^2$."
+ },
+ {
+  "ma_cau": "T1080000001770",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^2(2x-3)=2x-3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách đặt nhân tử chung $2x-3$ rồi dùng hằng đẳng thức hiệu hai bình phương cho $x^2-1$.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Ghi lại mọi giá trị của $x$ tìm được, bỏ giá trị trùng, rồi kết luận.\n**Phần 2. Trình bày**\n$x^2(2x-3)=2x-3$\n$x^2(2x-3)-(2x-3)=0$\n$(2x-3)(x^2-1)=0$\n$(2x-3)(x-1)(x+1)=0$\nVì tích bằng 0 nên $2x-3=0$ hoặc $x- …"
+ },
+ {
+  "ma_cau": "T1080000002147",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x^2+5y-3xy-5x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức có bốn hạng tử, không có nhân tử chung chung cho cả bốn nên dùng phương pháp nhóm hạng tử.\n**Bước 1.** Sắp xếp lại và ghép các hạng tử thành từng nhóm có nhân tử chung: $3x^2$ với $-3xy$, $-5x$ với $5y$.\n**Bước 2.** Đặt nhân tử chung trong từng nhóm sao cho hai nhóm xuất hiện cùng một thừa số.\n**Bước 3.** Đặt thừa số xuất hiện ở cả hai nhóm làm nhân tử chung của toàn bộ biểu thức.\n**Chú ý:** nhóm thứ hai $-5x+5y$ phải đặt $-5$ ra ngoài thì mới có thừa số $x-y$ giống nhóm thứ nhất.\n**Phần 2. Trình bày**\n$3x^2+5y-3xy-5x$\n$=(3x^2-3xy)-(5x-5y)$\n$=3x(x-y)-5(x-y)$\n$=(x-y)(3x-5)$\nVậy $3x^2+5y-3xy-5x=(x-y)(3x-5)$."
+ },
+ {
+  "ma_cau": "T1080000001547",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x^2+3x+1)(x+1)(x+2)-6$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $(x+1)(x+2)=x^2+3x+2$ có cùng phần $x^2+3x$ với thừa số đầu, nên đặt $t=x^2+3x+1$.\n**Bước 1.** Nhân hai ngoặc $(x+1)(x+2)$ để thấy hạng tử đầu giống thừa số thứ nhất.\n**Bước 2.** Đặt $t=x^2+3x+1$ rồi biểu diễn $x^2+3x+2$ theo $t$, đưa về tam thức theo $t$.\n**Bước 3.** Phân tích theo $t$ rồi thay lại.\n**Phần 2. Trình bày**\n$(x+1)(x+2)=x^2+3x+2$.\nĐặt $t=x^2+3x+1$ thì $x^2+3x+2=t+1$. Khi đó:\n$(x^2+3x+1)(x+1)(x+2)-6=t(t+1)-6$\n$=t^2+t-6=t^2+3t-2t-6$\n$=t(t+3)-2(t+3)$\n$=(t+3)(t-2)$\nThay $t=x^2+3x+1$ ta được $(x^2+3x+4)(x^2+3x-1)$."
+ },
+ {
+  "ma_cau": "T1080000001272",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $A=x^4-7x^2-18$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức chỉ có $x^4$ và $x^2$ nên coi $x^2$ như một \"biến\" mới; tách $-7x^2$ thành hai hạng tử để nhóm được.\n**Bước 1.** Tìm hai số có tích bằng $-18$ (hệ số tự do) và tổng bằng $-7$ (hệ số của $x^2$).\n**Bước 2.** Tách hạng tử $-7x^2$ thành hai hạng tử theo hai số vừa tìm, rồi nhóm hạng tử thành hai cặp.\n**Bước 3.** Đặt nhân tử chung ở từng cặp sao cho xuất hiện cùng một nhân tử trong ngoặc.\n**Bước 4.** Đặt nhân tử chung đó ra ngoài, rồi phân tích tiếp nhân tử còn lại nếu nó là hiệu của hai bình phương.\n**Chú ý:** phải phân tích đến khi không còn nhân tử nào phân tích được nữa; thừa số $x^2-9$ vẫn còn phân tích tiếp được.\n**Phần 2. Trình bày**\n$A=x^4-7x^2- …"
+ },
+ {
+  "ma_cau": "T1080000001856",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3=\\dfrac{1}{4}x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chuyển hết các hạng tử sang một vế rồi đặt nhân tử chung $x$, phần còn lại là hiệu hai bình phương.\n**Bước 1.** Chuyển $\\dfrac{1}{4}x$ sang vế trái để vế phải bằng $0$.\n**Bước 2.** Đặt nhân tử chung $x$ và nhận ra $\\dfrac{1}{4}=\\left(\\dfrac{1}{2}\\right)^2$.\n**Bước 3.** Phân tích hiệu hai bình phương rồi cho từng thừa số bằng $0$.\n**Phần 2. Trình bày**\n$x^3=\\dfrac{1}{4}x$\n$x^3-\\dfrac{1}{4}x=0$\n$x\\left(x^2-\\dfrac{1}{4}\\right)=0$\n$x\\left(x-\\dfrac{1}{2}\\right)\\left(x+\\dfrac{1}{2}\\right)=0$\nDo đó $x=0$ hoặc $x=\\dfrac{1}{2}$ hoặc $x=-\\dfrac{1}{2}$.\nVậy $x=0$, $x=\\dfrac{1}{2}$ hoặc $x=-\\dfrac{1}{2}$."
+ }
+]

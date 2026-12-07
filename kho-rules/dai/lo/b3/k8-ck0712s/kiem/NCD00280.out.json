@@ -1,0 +1,20 @@
+[
+ {"ma_cau": "T1080000002456", "dang_bai_id": "NDB03849", "chac": "cao", "ly_do": "Một yêu cầu tìm x để biểu thức phân thức bằng 1, đối chiếu ĐKXĐ."},
+ {"ma_cau": "T1080000002237", "dang_bai_id": "NDB03848", "chac": "cao", "ly_do": "Rút gọn biểu thức trộn trừ, chia, cộng có ngoặc."},
+ {"ma_cau": "T1080000001427", "dang_bai_id": "NDB03846", "chac": "cao", "ly_do": "Chỉ phép nhân hai phân thức."},
+ {"ma_cau": "T1080000002470", "dang_bai_id": "NDB03853", "chac": "cao", "ly_do": "Bài vòi nước, viết lượng nước thành phân thức theo x, cộng; không giải phương trình."},
+ {"ma_cau": "T1080000002457", "dang_bai_id": "NDB03843", "chac": "cao", "ly_do": "Lệnh rút gọn một phân thức đơn."},
+ {"ma_cau": "T1080000002395", "dang_bai_id": "NDB03845", "chac": "cao", "ly_do": "Chỉ trừ hai phân thức cùng mẫu."},
+ {"ma_cau": "T1080000002277", "dang_bai_id": "NDB03848", "chac": "cao", "ly_do": "Bài nhiều ý có ý rút gọn A, kèm giá trị, tìm a (C #2)."},
+ {"ma_cau": "T1080000002198", "dang_bai_id": "NDB03839", "chac": "cao", "ly_do": "Chỉ hỏi điều kiện xác định của phân thức."},
+ {"ma_cau": "T1080000001435", "dang_bai_id": "NDB03848", "chac": "cao", "ly_do": "Bài nhiều ý có ý rút gọn, kèm giá trị, tìm x, x nguyên (C #2)."},
+ {"ma_cau": "T1080000001067", "dang_bai_id": "NDB03839", "chac": "cao", "ly_do": "Chỉ hỏi điều kiện xác định của phân thức."},
+ {"ma_cau": "T1080000002164", "dang_bai_id": "NDB03847", "chac": "cao", "ly_do": "Chỉ phép chia hai phân thức, không cộng trừ, không ngoặc."},
+ {"ma_cau": "T1080000001205", "dang_bai_id": "NDB03844", "chac": "cao", "ly_do": "Hỏi mẫu thức chung của hai phân thức."},
+ {"ma_cau": "T1080000002178", "dang_bai_id": "NDB03848", "chac": "cao", "ly_do": "Bài nhiều ý có ý rút gọn A rồi dùng A=−3 (C #2)."},
+ {"ma_cau": "T1080000002239", "dang_bai_id": "NDB03848", "chac": "cao", "ly_do": "Bài nhiều ý có ý rút gọn, kèm giá trị, tìm x, xét dấu (C #2)."},
+ {"ma_cau": "T1080000001225", "dang_bai_id": "NDB03847", "chac": "cao", "ly_do": "Chỉ phép chia hai phân thức."},
+ {"ma_cau": "T1080000002425", "dang_bai_id": "NDB03845", "chac": "cao", "ly_do": "Chỉ trừ hai phân thức khác mẫu, quy đồng."},
+ {"ma_cau": "T1080000001118", "dang_bai_id": "NDB03853", "chac": "cao", "ly_do": "Bài thực tế viết thời gian và tỉ số thành phân thức theo x; không giải phương trình."},
+ {"ma_cau": "T1080000001060", "dang_bai_id": "NDB03848", "chac": "cao", "ly_do": "Bài nhiều ý có ý rút gọn B, kèm giá trị, x nguyên (C #2)."}
+]

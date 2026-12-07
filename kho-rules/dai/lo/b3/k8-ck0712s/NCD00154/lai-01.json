@@ -1,0 +1,33 @@
+[
+ {
+  "ma_cau": "T1080000002476",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{x}{x^2+x+1}=-\\dfrac{2}{3}$. Tính giá trị của biểu thức $A=\\dfrac{x^2}{x^4+x^2+1}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lấy nghịch đảo hai vế rồi chia cho $x$ để được $x+\\dfrac{1}{x}$; biểu thức $A$ cũng đưa được về dạng chỉ chứa $x^2+\\dfrac{1}{x^2}$ bằng cách chia tử và mẫu cho $x^2$.\n**Bước 1.** Chỉ ra $x \\neq 0$ (vì nếu $x=0$ thì vế trái bằng $0$), rồi lấy nghịch đảo hai vế và tách thành $x+\\dfrac{1}{x}$ cộng $1$.\n**Bước 2.** Tính $x+\\dfrac{1}{x}$ rồi bình phương để suy ra giá trị của $x^2+\\dfrac{1}{x^2}$.\n**Bước 3.** Chia cả tử và mẫu của $A$ cho $x^2$, đưa mẫu về dạng $x^2+\\dfrac{1}{x^2}+1$ rồi thay giá trị vừa tìm.\n**Phần 2. Trình bày**\nNếu $x=0$ thì $\\dfrac{x}{x^2+x+1}=0 \\neq -\\dfrac{2}{3}$, nên $x \\neq 0$.\nTừ $\\dfrac{x}{x^2+x+1}=-\\dfrac{2}{3}$ lấy nghịch đảo hai vế  …"
+ },
+ {
+  "ma_cau": "T1080000001953",
+  "loai": "tu_luan",
+  "de": "Tính: $(x^2-xy+y^2)\\cdot(x+y)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân từng hạng tử của đa thức ba hạng tử với $(x+y)$, các hạng tử ở giữa sẽ triệt tiêu.\n**Bước 1.** Nhân $x$ với từng hạng tử của $(x^2-xy+y^2)$.\n**Bước 2.** Nhân $y$ với từng hạng tử của $(x^2-xy+y^2)$.\n**Bước 3.** Cộng hai kết quả rồi gộp các hạng tử đối nhau.\n**Phần 2. Trình bày**\n$(x^2-xy+y^2)(x+y)$\n$=x^3-x^2y+xy^2+x^2y-xy^2+y^3$\n$=x^3+y^3$"
+ },
+ {
+  "ma_cau": "T1080000001265",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(x-1)(x+1)-x(x+5)=7$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển hai tích ở vế trái, các hạng tử $x^2$ triệt tiêu nên chỉ còn một hạng tử chứa $x$.\n**Bước 1.** Khai triển $(x-1)(x+1)$ bằng hằng đẳng thức hiệu hai bình phương và $x(x+5)$ bằng phân phối.\n**Bước 2.** Bỏ ngoặc với dấu trừ phía trước, đổi dấu cả hai hạng tử trong ngoặc, rồi thu gọn vế trái.\n**Bước 3.** Chuyển vế để tách riêng hạng tử chứa $x$ và chia hai vế cho hệ số của $x$.\n**Chú ý:** dấu trừ đứng trước $x(x+5)$ phải đổi dấu cho cả $x^2$ và $5x$.\n**Phần 2. Trình bày**\n$(x-1)(x+1)-x(x+5)=7$\n$x^2-1-x^2-5x=7$\n$-5x-1=7$\n$-5x=8$\n$x=-\\dfrac{8}{5}$\nVậy $x=-\\dfrac{8}{5}$."
+ },
+ {
+  "ma_cau": "T1080000001788",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x^3-9x^2+27x-35=0$",
+  "dap_an": "5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách tách $-35=-27-8$ để $x^3-9x^2+27x-27=(x-3)^3$ rồi dùng hằng đẳng thức hiệu hai lập phương.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Với nhân tử luôn dương (viết được dạng bình phương cộng một số dương) thì không bao giờ bằng 0, ta loại nó rồi kết luận.\n**Phần 2. Trình bày**\n$x^3-9x^2+27x-35=0$\n$(x^3-9x^2+27x-27)-8=0$\n$(x-3)^3-2 …"
+ },
+ {
+  "ma_cau": "T1080000001787",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $8x^3-12x^2+6x-1=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách nhận ra vế trái là lập phương của hiệu $2x-1$.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Ghi lại mọi giá trị của $x$ tìm được, bỏ giá trị trùng, rồi kết luận.\n**Phần 2. Trình bày**\n$8x^3-12x^2+6x-1=0$\n$(2x)^3-3\\cdot(2x)^2\\cdot 1+3\\cdot 2x\\cdot 1^2-1^3=0$\n$(2x-1)^3=0$\nVì tích bằng 0 nên $2x-1=0$.\nTừ $2x-1=0$ suy ra $2x=1$, do đó  …"
+ }
+]

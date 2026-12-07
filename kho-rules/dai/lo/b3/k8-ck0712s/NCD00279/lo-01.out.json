@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T1080000002344",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Có ý lập bảng, không vẽ; kèm đọc và kiểm tra nhận định."
+ },
+ {
+  "ma_cau": "T1080000001660",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng tỉ số từ cột kép rồi nhận xét."
+ },
+ {
+  "ma_cau": "T1080000002346",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng số HS từ quạt (đổi % ra số thật)."
+ },
+ {
+  "ma_cau": "T1080000002504",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Có ý vẽ biểu đồ quạt sau lập bảng."
+ },
+ {
+  "ma_cau": "T1080000002124",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Lập bảng rồi vẽ biểu đồ cột."
+ },
+ {
+  "ma_cau": "T1080000002345",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc cột kép, cộng, so sánh, nhận xét xu thế; không lập bảng."
+ },
+ {
+  "ma_cau": "T1080000002044",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "Phân loại dữ liệu liên tục / rời rạc."
+ },
+ {
+  "ma_cau": "T1080000001910",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ cột và quạt từ bảng, kèm nhận xét."
+ },
+ {
+  "ma_cau": "T1080000001478",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc quạt, tìm lớn nhất và phần trăm."
+ },
+ {
+  "ma_cau": "T1080000001443",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc bảng %, cộng các loại từ đạt trở lên."
+ },
+ {
+  "ma_cau": "T1080000001280",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu (quan sát)."
+ },
+ {
+  "ma_cau": "T1080000002045",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "Hỏi số liệu bảng có hợp lí không (tổng 106 ≠ 105)."
+ },
+ {
+  "ma_cau": "T1080000001155",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ thích hợp, kèm tính %."
+ },
+ {
+  "ma_cau": "T1080000002502",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "Chỉ chọn loại biểu đồ cho bảng, không vẽ."
+ },
+ {
+  "ma_cau": "T1080000001357",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ cột kép, kèm hiệu và %."
+ },
+ {
+  "ma_cau": "T1080000001851",
+  "dang_bai_id": "NDB03836",
+  "chac": "vua",
+  "ly_do": "Ý a lập bảng; ý b đánh giá độ dốc gây hiểu lầm (mục D, chưa có dạng)."
+ },
+ {
+  "ma_cau": "T1080000002135",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "Chọn số liệu rời rạc."
+ },
+ {
+  "ma_cau": "T1080000002506",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Có ý chọn rồi vẽ biểu đồ (dạng sau thắng); ý thu thập mục D."
+ },
+ {
+  "ma_cau": "T1080000002343",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Chọn biểu đồ rồi nhận xét xu thế (mục C #1: 03835)."
+ },
+ {
+  "ma_cau": "T1080000001869",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ cột kép rồi tính % tăng."
+ },
+ {
+  "ma_cau": "T1080000001479",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ đoạn thẳng, tìm lớn nhất nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1080000001275",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Chọn biểu đồ phù hợp rồi vẽ."
+ },
+ {
+  "ma_cau": "T1080000001138",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ cột, kèm hiệu và giải thích."
+ },
+ {
+  "ma_cau": "T1080000001908",
+  "dang_bai_id": "NDB03832",
+  "chac": "vua",
+  "ly_do": "Ý b phân loại dữ liệu; ý a thu thập trực tiếp / gián tiếp thuộc mục D."
+ },
+ {
+  "ma_cau": "T1080000001169",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ cột kép rồi tính %."
+ },
+ {
+  "ma_cau": "T1080000001145",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng, kèm phân loại dữ liệu; dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000001094",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc điểm cao nhất trên biểu đồ đoạn thẳng."
+ },
+ {
+  "ma_cau": "T1080000002501",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc quạt, đổi % ra kg, kiểm khẳng định."
+ },
+ {
+  "ma_cau": "T1080000002310",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc giá trị cột ứng với nước dừa."
+ },
+ {
+  "ma_cau": "T1080000002141",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc quạt, lớn nhất nhỏ nhất, tính sản lượng từ %."
+ },
+ {
+  "ma_cau": "T1080000002049",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Nhận xét biểu đồ gây hiểu lầm (độ dốc khác do trục)."
+ },
+ {
+  "ma_cau": "T1080000002052",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc quạt, tìm lớn nhất, tính số tiền theo %."
+ },
+ {
+  "ma_cau": "T1080000002047",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Kiểm tra thông tin bằng tính % từ quạt (mục C #3)."
+ },
+ {
+  "ma_cau": "T1080000001101",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Chọn biểu đồ cột kép rồi vẽ."
+ },
+ {
+  "ma_cau": "T1080000001254",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ kết hợp cột và đoạn thẳng, so sánh."
+ },
+ {
+  "ma_cau": "T1080000001833",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ cột, kèm nhận xét và %."
+ },
+ {
+  "ma_cau": "T1080000002122",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "Chọn biểu đồ cho dữ liệu theo thời gian, nêu lí do."
+ },
+ {
+  "ma_cau": "T1080000002048",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "Đọc số liệu nhưng ý a là trục không từ 0 gây nhầm (mục D)."
+ },
+ {
+  "ma_cau": "T1080000002505",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Chọn loại biểu đồ rồi vẽ."
+ },
+ {
+  "ma_cau": "T1080000002503",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ cột kép rồi vẽ đoạn thẳng."
+ },
+ {
+  "ma_cau": "T1080000001860",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ quạt rồi tính khối lượng theo %."
+ },
+ {
+  "ma_cau": "T1080000001812",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ cột, kèm nhận xét và %."
+ },
+ {
+  "ma_cau": "T1080000002311",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "TN đọc đoạn thẳng, kiểm khẳng định đúng."
+ },
+ {
+  "ma_cau": "T1080000001163",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "TN đọc % của hình quạt Đạt."
+ },
+ {
+  "ma_cau": "T1080000001814",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng tần số từ dãy thô, không vẽ."
+ },
+ {
+  "ma_cau": "T1080000001442",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "TN đọc bảng, so sánh lớn nhất."
+ },
+ {
+  "ma_cau": "T1080000001476",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Vẽ biểu đồ tranh và cột, kèm chọn biểu đồ."
+ },
+ {
+  "ma_cau": "T1080000002134",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "TN chọn biểu đồ cho tỉ lệ % tổng 100%."
+ },
+ {
+  "ma_cau": "T1080000002309",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "TN chọn biểu đồ so sánh từng cặp (cột kép)."
+ },
+ {
+  "ma_cau": "T1080000001281",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "TN phân loại số liệu hay không phải số liệu."
+ },
+ {
+  "ma_cau": "T1080000001091",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "TN đọc bảng %, tìm lớn nhất."
+ },
+ {
+  "ma_cau": "T1080000001261",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "TN chọn biểu đồ cho tỉ lệ %."
+ },
+ {
+  "ma_cau": "T1080000002499",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "TN đọc cột, kiểm khẳng định sai."
+ },
+ {
+  "ma_cau": "T1080000001376",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "TN chọn số liệu rời rạc."
+ },
+ {
+  "ma_cau": "T1080000001383",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ biểu đồ, kèm tính theo %."
+ },
+ {
+  "ma_cau": "T1080000001842",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Lập bảng tần số rồi vẽ biểu đồ cột."
+ },
+ {
+  "ma_cau": "T1080000001391",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Đọc so sánh bảng; ý b chọn biểu đồ cột kép rồi vẽ."
+ },
+ {
+  "ma_cau": "T1080000001815",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "Đọc quạt; ý b giải thích tổng ≠100% (mục D), ý c giá gốc giống NCD00281."
+ },
+ {
+  "ma_cau": "T1080000001810",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Tính % rồi vẽ biểu đồ quạt."
+ },
+ {
+  "ma_cau": "T1080000002050",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ, nhận xét xu thế bán hàng."
+ },
+ {
+  "ma_cau": "T1080000001909",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc đoạn thẳng, tính tổng, lớn nhất nhỏ nhất, nhận định."
+ },
+ {
+  "ma_cau": "T1080000001056",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu (gián tiếp)."
+ },
+ {
+  "ma_cau": "T1080000002051",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc cột, tính % thấm nước, so sánh."
+ },
+ {
+  "ma_cau": "T1080000001911",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ quạt, kèm đọc và tính số HS."
+ },
+ {
+  "ma_cau": "T1080000002121",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Chọn biểu đồ phù hợp rồi vẽ."
+ },
+ {
+  "ma_cau": "T1080000002500",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "TN đọc biểu đồ tranh, tính tổng, hiệu."
+ },
+ {
+  "ma_cau": "T1080000001658",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng; gọi tên biểu đồ xếp 03835 (mục C #2), dạng sau thắng."
+ },
+ {
+  "ma_cau": "T1080000001326",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "TN chọn số liệu liên tục."
+ },
+ {
+  "ma_cau": "T1080000001475",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Gọi tên biểu đồ tranh, lập bảng và vẽ cột."
+ },
+ {
+  "ma_cau": "T1080000001100",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "Phân loại dữ liệu bảng chùa (định tính)."
+ }
+]

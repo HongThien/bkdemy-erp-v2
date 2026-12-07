@@ -1,0 +1,538 @@
+[
+ {
+  "ma_cau": "T1080000002249",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây **không** là đa thức?",
+  "lua_chon": [
+   "$4x^2+x-y$",
+   "$\\dfrac{-1}{2x}-3y^2$",
+   "$-x^3y+\\dfrac{2}{5}y^2$",
+   "$\\dfrac{x+2y}{5}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức là tổng của các đơn thức; đơn thức **không có biến ở mẫu**.\n**Bước 1.** Nhắc lại: đa thức chỉ gồm phép cộng, trừ, nhân các số và biến, không có biến nằm ở mẫu.\n**Bước 2.** Soát từng phương án xem có chia cho một biểu thức chứa biến hay không.\n**Bước 3.** Chia cho một số khác 0 thì vẫn là nhân với số nên không làm mất tính đa thức.\n**Phần 2. Trình bày**\nCác biểu thức ở A, C đều là tổng của các đơn thức.\nBiểu thức ở D bằng $\\dfrac{1}{5}x+\\dfrac{2}{5}y$ nên là đa thức.\nBiểu thức ở B có hạng tử $\\dfrac{-1}{2x}$ với biến $x$ ở mẫu nên không phải đơn thức, do đó B không là đa thức.\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000001563",
+  "loai": "tu_luan",
+  "de": "Một tấm bìa cứng hình chữ nhật có chiều dài là $x+43$ (cm) và chiều rộng là $x+30$ (cm) (với $x>0$). Người ta cắt ở mỗi góc của tấm bìa một hình vuông cạnh là $x+5$ (cm) và xếp phần còn lại thành một cái hộp không có nắp.\na) Viết đa thức $S$ biểu thị diện tích xung quanh của hình hộp chữ nhật.\nb) Tính diện tích xung quanh của hình hộp chữ nhật trên với $x=5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khi cắt bốn hình vuông ở bốn góc rồi gập lên thì đáy hộp mất hai lần cạnh hình vuông ở mỗi chiều, còn chiều cao hộp bằng cạnh hình vuông.\n**Bước 1.** Ý a: tính chiều dài và chiều rộng của đáy hộp bằng cách lấy kích thước tấm bìa trừ hai lần cạnh hình vuông.\n**Bước 2.** Ý a: nhớ diện tích xung quanh hình hộp chữ nhật bằng chu vi đáy nhân chiều cao.\n**Bước 3.** Ý a: thay các biểu thức vào rồi nhân đa thức với đa thức và thu gọn.\n**Bước 4.** Ý b: thay $x=5$ vào đa thức vừa tìm và tính.\n**Phần 2. Trình bày**\na) Hộp có đáy là hình chữ nhật với:\nChiều dài đáy: $x+43-2(x+5)=33-x$ (cm).\nChiều rộng đáy: $x+30-2(x+5)=20-x$ (cm).\nChiều cao hộp: $x+5$ (cm).\nDiện tích  …"
+ },
+ {
+  "ma_cau": "T1080000001759",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $6x^2-(2x+1)(3x-2)=1$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển cả hai vế bằng hằng đẳng thức và quy tắc nhân đa thức; các hạng tử bậc cao giống nhau ở hai vế triệt tiêu, chỉ còn dạng $ax=b$.\n**Bước 1.** Khai triển từng tích và từng luỹ thừa ở mỗi vế bằng quy tắc nhân đa thức hoặc hằng đẳng thức.\n**Bước 2.** Bỏ ngoặc đúng dấu (nhất là sau dấu trừ) rồi thu gọn mỗi vế.\n**Bước 3.** Chuyển các hạng tử chứa $x$ sang một vế và các số sang vế còn lại, đổi dấu khi chuyển vế.\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm $x$, rồi thử lại bằng cách thay vào đề.\n**Phần 2. Trình bày**\n$6x^2-(2x+1)(3x-2)=1$\n$(2x+1)(3x-2)=6x^2-x-2$\n$6x^2-6x^2+x+2=1$\n$x+2=1$\nChuyển vế và thu gọn:\n$x=-1$\nVậy $x=-1$."
+ },
+ {
+  "ma_cau": "T1080000001954",
+  "loai": "tu_luan",
+  "de": "Tính: $(x-2y)\\left(x^2y^2-\\dfrac12xy+2y\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân từng hạng tử của $(x-2y)$ với cả ba hạng tử trong ngoặc, giữ nguyên hệ số phân số $\\dfrac12$.\n**Bước 1.** Nhân $x$ với từng hạng tử trong ngoặc thứ hai.\n**Bước 2.** Nhân $-2y$ với từng hạng tử trong ngoặc thứ hai, chú ý dấu.\n**Bước 3.** Cộng các kết quả lại và sắp xếp các hạng tử cho gọn.\n**Phần 2. Trình bày**\n$(x-2y)\\left(x^2y^2-\\dfrac12xy+2y\\right)$\n$=x^3y^2-\\dfrac12x^2y+2xy-2x^2y^3+xy^2-4y^2$\n$=x^3y^2-2x^2y^3-\\dfrac12x^2y+xy^2+2xy-4y^2$"
+ },
+ {
+  "ma_cau": "T1080000001448",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $7x(x-4)-(7x+3)(2x^2-x+4)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân từng tích riêng trước, rồi đổi dấu toàn bộ tích thứ hai khi bỏ ngoặc vì có dấu trừ đứng trước.\n**Bước 1.** Khai triển tích thứ nhất: nhân đơn thức $7x$ với đa thức $x-4$.\n**Bước 2.** Khai triển tích thứ hai bằng cách nhân từng hạng tử của $7x+3$ với từng hạng tử của $2x^2-x+4$, rồi thu gọn.\n**Bước 3.** Bỏ ngoặc với dấu trừ phía trước, đổi dấu mọi hạng tử, rồi gộp các hạng tử đồng dạng.\n**Chú ý:** dấu trừ trước tích thứ hai áp dụng cho toàn bộ kết quả của tích đó, không chỉ hạng tử đầu.\n**Phần 2. Trình bày**\n$7x(x-4)=7x^2-28x$\n$(7x+3)(2x^2-x+4)=14x^3-7x^2+28x+6x^2-3x+12$\n$=14x^3-x^2+25x+12$\nDo đó $7x(x-4)-(7x+3)(2x^2-x+4)=7x^2-28x-(14x^3-x^2+25x+12)$\n$ …"
+ },
+ {
+  "ma_cau": "T1080000001460",
+  "loai": "tu_luan",
+  "de": "Làm tính chia: $(2x^3-21x^2+67x-60):(x-5)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** muốn chia cho $x-5$, hãy viết đa thức bị chia thành tích có thừa số $x-5$ bằng cách tách hạng tử rồi đặt nhân tử chung.\n**Bước 1.** Tách $-21x^2$ và $67x$ thành các hạng tử để mỗi cặp hạng tử cùng chứa nhân tử $x-5$.\n**Bước 2.** Đặt nhân tử chung $x-5$ ở từng nhóm để đa thức bị chia thành một tích.\n**Bước 3.** Chia tích cho $x-5$: thương chính là thừa số còn lại.\n**Phần 2. Trình bày**\n$2x^3-21x^2+67x-60$\n$=2x^3-10x^2-11x^2+55x+12x-60$\n$=2x^2(x-5)-11x(x-5)+12(x-5)$\n$=(x-5)(2x^2-11x+12)$\nDo đó $(2x^3-21x^2+67x-60):(x-5)=2x^2-11x+12$."
+ },
+ {
+  "ma_cau": "T1080000002444",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $x^2(x-y+1)+(x^2-1)(x+y)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân phá ngoặc ở cả hai tích rồi thu gọn, các hạng tử chứa $x^2y$ sẽ triệt tiêu.\n**Bước 1.** Nhân đơn thức $x^2$ với từng hạng tử của ngoặc thứ nhất.\n**Bước 2.** Nhân đa thức với đa thức ở tích thứ hai: nhân từng hạng tử của $x^2-1$ với từng hạng tử của $x+y$.\n**Bước 3.** Cộng hai kết quả, nhóm các hạng tử đồng dạng và thu gọn.\n**Phần 2. Trình bày**\n$x^2(x-y+1)+(x^2-1)(x+y)$\n$=x^3-x^2y+x^2+x^3+x^2y-x-y$\n$=(x^3+x^3)+(-x^2y+x^2y)+x^2-x-y$\n$=2x^3+x^2-x-y$"
+ },
+ {
+  "ma_cau": "T1080000002082",
+  "loai": "tu_luan",
+  "de": "Thu gọn đơn thức sau rồi tìm bậc và hệ số: $-1\\dfrac{1}{2}x^3y^2\\left(\\dfrac{-4}{3}x^2y\\right)^2\\left(\\dfrac{1}{2}x^3y\\right)^3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính luỹ thừa của từng tích trong ngoặc trước (cả hệ số lẫn biến), rồi mới nhân với nhau.\n**Bước 1.** Đổi hỗn số $-1\\dfrac12$ thành phân số $-\\dfrac32$.\n**Bước 2.** Tính $\\left(\\dfrac{-4}{3}x^2y\\right)^2$ và $\\left(\\dfrac12x^3y\\right)^3$ bằng cách luỹ thừa từng thừa số.\n**Bước 3.** Nhân hệ số với nhau, cộng số mũ của $x$ và của $y$ rồi đọc bậc.\n**Phần 2. Trình bày**\n$-1\\dfrac12=-\\dfrac32$.\n$\\left(\\dfrac{-4}{3}x^2y\\right)^2=\\dfrac{16}{9}x^4y^2$.\n$\\left(\\dfrac12x^3y\\right)^3=\\dfrac18x^9y^3$.\nDo đó biểu thức $=-\\dfrac32\\cdot\\dfrac{16}{9}\\cdot\\dfrac18\\cdot x^{3+4+9}y^{2+2+3}$\n$=-\\dfrac13x^{16}y^7$.\nHệ số là $-\\dfrac13$, bậc là $16+7=23$."
+ },
+ {
+  "ma_cau": "T1080000002211",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $(-x^4y-2x^2y^2+3x^2):(-x^2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia đa thức cho đơn thức bằng cách chia từng hạng tử của đa thức cho đơn thức đó rồi cộng các kết quả.\n**Bước 1.** Viết phép chia từng hạng tử của đa thức cho đơn thức $-x^2$.\n**Bước 2.** Chia hệ số cho hệ số, chia phần biến theo quy tắc chia hai luỹ thừa cùng cơ số.\n**Bước 3.** Cộng các thương lại, chú ý dấu của từng thương.\n**Phần 2. Trình bày**\n$(-x^4y-2x^2y^2+3x^2):(-x^2)$\n$=(-x^4y):(-x^2)+(-2x^2y^2):(-x^2)+3x^2:(-x^2)$\n$=x^2y+2y^2-3$."
+ },
+ {
+  "ma_cau": "T1080000001446",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-\\dfrac{1}{2}x^2(2x^3-4x+3)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức có hệ số phân số với từng hạng tử; hạng tử cuối cho ra hệ số phân số.\n**Bước 1.** Nhận ra đơn thức $-\\dfrac{1}{2}x^2$ nhân với đa thức có ba hạng tử trong ngoặc.\n**Bước 2.** Nhân hệ số $-\\dfrac{1}{2}$ với hệ số từng hạng tử và cộng số mũ của $x$ tương ứng.\n**Bước 3.** Gộp các kết quả; hạng tử cuối giữ hệ số phân số, không làm tròn.\n**Phần 2. Trình bày**\n$-\\dfrac{1}{2}x^2(2x^3-4x+3)=-\\dfrac{1}{2}x^2 \\cdot 2x^3-\\dfrac{1}{2}x^2 \\cdot (-4x)-\\dfrac{1}{2}x^2 \\cdot 3$\n$=-x^5+2x^3-\\dfrac{3}{2}x^2$"
+ },
+ {
+  "ma_cau": "T1080000002208",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $x(x+3y)-2xy$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phá ngoặc bằng tính chất phân phối của phép nhân đối với phép cộng, rồi gộp các hạng tử đồng dạng.\n**Bước 1.** Nhân đơn thức $x$ với từng hạng tử trong ngoặc để bỏ dấu ngoặc.\n**Bước 2.** Nhận ra các hạng tử đồng dạng (cùng phần biến) trong biểu thức vừa được.\n**Bước 3.** Cộng trừ các hệ số của hạng tử đồng dạng để được biểu thức thu gọn.\n**Phần 2. Trình bày**\n$x(x+3y)-2xy$\n$=x^2+3xy-2xy$\n$=x^2+xy$."
+ },
+ {
+  "ma_cau": "T108000000739",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng giá trị của biểu thức sau không phụ thuộc vào giá trị của biến: $5x^2-(2x+1)(x-2)-x(3x+3)+7$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu thức không phụ thuộc vào biến khi sau khi bỏ ngoặc và thu gọn, mọi hạng tử chứa $x$ đều triệt tiêu và chỉ còn một số.\n**Bước 1.** Khai triển $(2x+1)(x-2)$ bằng quy tắc nhân đa thức với đa thức và $x(3x+3)$ bằng quy tắc nhân đơn thức với đa thức.\n**Bước 2.** Bỏ ngoặc cho cả biểu thức, đổi dấu tất cả các hạng tử trong hai ngoặc đứng sau dấu trừ.\n**Bước 3.** Nhóm các hạng tử đồng dạng theo từng bậc của $x$, thu gọn rồi kiểm tra xem còn hạng tử nào chứa $x$ hay không để kết luận.\n**Chú ý:** tích $(2x+1)(x-2)$ khai triển ra bốn hạng tử, khi bỏ ngoặc phải đổi dấu cả bốn hạng tử đó chứ không chỉ hạng tử đầu.\n**Phần 2. Trình bày**\n$A=5x^2-(2x+1)(x-2)-x(3x+3)+ …"
+ },
+ {
+  "ma_cau": "T1080000002070",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $A(x)=-x^3+x^2-5x-3x^3+4x^2+1$ có hệ số cao nhất bằng là",
+  "lua_chon": [
+   "1.",
+   "$-2$.",
+   "$-4$.",
+   "$-5$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phải thu gọn đa thức trước, rồi mới nhìn hệ số của hạng tử có bậc cao nhất.\n**Bước 1.** Nhóm các hạng tử đồng dạng (cùng luỹ thừa của $x$) lại với nhau.\n**Bước 2.** Cộng các hệ số trong từng nhóm để được đa thức thu gọn.\n**Bước 3.** Tìm hạng tử có bậc cao nhất và đọc hệ số của nó.\n**Phần 2. Trình bày**\n$A(x)=(-x^3-3x^3)+(x^2+4x^2)-5x+1$\n$=-4x^3+5x^2-5x+1$.\nHạng tử bậc cao nhất là $-4x^3$ nên hệ số cao nhất bằng $-4$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001564",
+  "loai": "tu_luan",
+  "de": "Một sân vận động hình chữ nhật có chiều dài $5x+3y$ (m) và chiều rộng là $5x-3y$ (m) (với $5x>3y>0$). Người ta làm lối đi rộng $3$ m xung quanh sân, phần còn lại trồng cỏ nhằm phục vụ cho các trận đá bóng.\na) Viết đa thức biểu thị diện tích phần mặt sân được trồng cỏ.\nb) Tính số tiền trồng cỏ cho mặt sân với $x=12$; $y=3$, biết số tiền để trồng $1$ $m^2$ cỏ là $50\\,000$ đồng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lối đi rộng $3$ m chạy sát cả bốn cạnh nên mỗi kích thước của phần trồng cỏ giảm $6$ m; tích hai kích thước là tích của một tổng và một hiệu.\n**Bước 1.** Ý a: tính chiều dài và chiều rộng phần trồng cỏ bằng cách trừ hai lần bề rộng lối đi ở mỗi chiều.\n**Bước 2.** Ý a: nhân hai kích thước, nhóm để dùng hằng đẳng thức hiệu hai bình phương cho gọn.\n**Bước 3.** Ý b: thay $x=12$ và $y=3$ vào đa thức để tìm diện tích phần trồng cỏ.\n**Bước 4.** Ý b: nhân diện tích với giá tiền trồng mỗi mét vuông.\n**Phần 2. Trình bày**\na) Chiều dài phần trồng cỏ: $5x+3y-2 \\cdot 3=5x+3y-6$ (m).\nChiều rộng phần trồng cỏ: $5x-3y-2 \\cdot 3=5x-3y-6$ (m).\nDiện tích phần trồng cỏ là:\n$S …"
+ },
+ {
+  "ma_cau": "T1080000001760",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $(x+2)(x+3)-(x-2)(x+1)=2$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển cả hai vế bằng hằng đẳng thức và quy tắc nhân đa thức; các hạng tử bậc cao giống nhau ở hai vế triệt tiêu, chỉ còn dạng $ax=b$.\n**Bước 1.** Khai triển từng tích và từng luỹ thừa ở mỗi vế bằng quy tắc nhân đa thức hoặc hằng đẳng thức.\n**Bước 2.** Bỏ ngoặc đúng dấu (nhất là sau dấu trừ) rồi thu gọn mỗi vế.\n**Bước 3.** Chuyển các hạng tử chứa $x$ sang một vế và các số sang vế còn lại, đổi dấu khi chuyển vế.\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm $x$, rồi thử lại bằng cách thay vào đề.\n**Phần 2. Trình bày**\n$(x+2)(x+3)-(x-2)(x+1)=2$\n$(x+2)(x+3)=x^2+5x+6$\n$(x-2)(x+1)=x^2-x-2$\n$x^2+5x+6-x^2+x+2=2$\n$6x+8=2$\nChuyển vế và thu gọn:\n$6x=-6$\n$x=-1 …"
+ },
+ {
+  "ma_cau": "T1080000001220",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức đại số sau, biểu thức nào là đơn thức?",
+  "lua_chon": [
+   "$2x^2y$",
+   "$\\dfrac{x+y^3}{3y}$",
+   "$-\\dfrac{3}{4}x^3y+7x$",
+   "$-\\dfrac{1}{5}x^4+y^5$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đơn thức chỉ gồm số, biến và phép **nhân** (kể cả luỹ thừa của biến); có phép cộng, trừ giữa các hạng tử hoặc có biến ở mẫu thì không phải đơn thức.\n**Bước 1.** Nhắc lại định nghĩa: đơn thức là biểu thức chỉ gồm một số, một biến, hoặc tích của các số và các biến.\n**Bước 2.** Soát từng phương án xem có dấu cộng, dấu trừ nối các hạng tử hay không; có thì đó là tổng, không phải đơn thức.\n**Bước 3.** Kiểm tra thêm xem có biến nằm ở mẫu hay không, vì khi đó biểu thức cũng không phải đơn thức.\n**Bước 4.** Phương án còn lại chỉ gồm tích của một số với các luỹ thừa của biến nên là đơn thức.\n**Phần 2. Trình bày**\n$\\dfrac{x+y^3}{3y}$ có biến $y$ ở mẫu và có phép cộn …"
+ },
+ {
+  "ma_cau": "T1080000001952",
+  "loai": "tu_luan",
+  "de": "Tính: $(5-x)\\cdot(x^3-2x^2+x-1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân từng hạng tử của $(5-x)$ với cả đa thức bậc ba rồi sắp xếp theo luỹ thừa giảm.\n**Bước 1.** Nhân số $5$ với từng hạng tử của đa thức $(x^3-2x^2+x-1)$.\n**Bước 2.** Nhân $-x$ với từng hạng tử của đa thức đó, chú ý đổi dấu.\n**Bước 3.** Cộng hai kết quả, gộp các hạng tử cùng bậc và sắp xếp lại.\n**Phần 2. Trình bày**\n$(5-x)(x^3-2x^2+x-1)$\n$=5x^3-10x^2+5x-5-x^4+2x^3-x^2+x$\n$=-x^4+7x^3-11x^2+6x-5$"
+ },
+ {
+  "ma_cau": "T108000000275",
+  "loai": "tu_luan",
+  "de": "Cho $M=(4x^4y^2-6x^3y^2+2x^2y)$; $N=2x^2y$. Tính $M \\cdot N$, $M:N$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân hay chia một đa thức cho một đơn thức đều làm **từng hạng tử một**, rồi cộng các kết quả lại.\n**Bước 1.** Ý nhân: nhân đơn thức $N$ với từng hạng tử của $M$, mỗi lần nhân hệ số với hệ số và cộng số mũ của cùng một biến.\n**Bước 2.** Viết dòng khai triển từng tích rõ ràng, rồi tính từng tích để được đa thức kết quả.\n**Bước 3.** Ý chia: chia từng hạng tử của $M$ cho $N$, mỗi lần chia hệ số cho hệ số và trừ số mũ của cùng một biến.\n**Bước 4.** Kiểm tra phép chia là chia hết: mọi hạng tử của $M$ đều chứa $x^2y$ với số mũ không nhỏ hơn.\n**Chú ý:** hạng tử cuối $2x^2y:2x^2y$ bằng $1$ chứ không phải $0$; đừng bỏ sót hạng tử này.\n**Phần 2. Trình bày**\n$M \\cdot …"
+ },
+ {
+  "ma_cau": "T108000000030",
+  "loai": "tu_luan",
+  "de": "Trong giờ học Mỹ Thuật, bạn Hạnh dán lên trang vở hai hình vuông có độ dài cạnh lần lượt là $x$ (cm), $y$ (cm) như hình bên.\na) Viết công thức tính tổng diện tích của hai hình vuông đó?\nb) Tính tổng diện tích của hai hình vuông đó tại $x=3$ và $y=5$?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích hình vuông bằng **cạnh nhân cạnh**; tổng diện tích của hai hình vuông là tổng hai diện tích đó.\n**Bước 1.** Ý a: viết diện tích của từng hình vuông theo độ dài cạnh $x$ và $y$ đọc từ hình.\n**Bước 2.** Ý a: cộng hai diện tích lại để được công thức tính tổng diện tích.\n**Bước 3.** Ý b: thay $x=3$, $y=5$ vào công thức vừa lập, tính các bình phương trước rồi cộng.\n**Chú ý:** diện tích có đơn vị là $cm^2$, không phải cm.\n**Phần 2. Trình bày**\na) Hình vuông cạnh $x$ (cm) có diện tích là $x \\cdot x=x^2$ ($cm^2$).\nHình vuông cạnh $y$ (cm) có diện tích là $y \\cdot y=y^2$ ($cm^2$).\nTổng diện tích của hai hình vuông là: $S=x^2+y^2$ ($cm^2$).\nb) Thay $x=3$,  …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T108000000752",
+  "loai": "tra_loi_ngan",
+  "de": "Điền kết quả đúng: Điều kiện của số tự nhiên $n$ để đơn thức $M=5x^2y^4$ chia hết cho đơn thức $N=-3x^{3n}y^3$ là: ……",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đơn thức $M$ chia hết cho đơn thức $N$ khi **mỗi biến của $N$** đều có trong $M$ với số mũ **không lớn hơn** số mũ trong $M$.\n**Bước 1.** Liệt kê các biến của $N$ và số mũ của chúng, rồi đối chiếu từng biến với số mũ của biến đó trong $M$.\n**Bước 2.** Với biến $y$, so hai số mũ cụ thể; với biến $x$, số mũ trong $N$ là biểu thức $3n$ nên lập bất đẳng thức $3n$ không vượt quá số mũ của $x$ trong $M$.\n**Bước 3.** Giải bất đẳng thức đó, rồi chỉ giữ lại các giá trị $n$ là số tự nhiên, nhớ rằng $0$ cũng là số tự nhiên.\n**Chú ý:** hai hệ số $5$ và $-3$ không ảnh hưởng đến điều kiện chia hết, chỉ phần biến mới quyết định.\n**Phần 2. Trình bày**\nĐơn thức $M$ chia hế …"
+ },
+ {
+  "ma_cau": "T1080000002307",
+  "loai": "trac_nghiem",
+  "de": "Kết quả nào sau đây là đúng",
+  "lua_chon": [
+   "$10x^4y^6:(-2x^2y^3)=-5x^2y^2$",
+   "$(x-5)^5:(y-x)^2=(x-y)^3$",
+   "$(x-y)^5:(y-x)^3=(x-y)^2$",
+   "$\\left(\\dfrac{1}{2}x^4y^5z^2\\right):\\left(-\\dfrac{3}{4}x^3y^3z\\right)=-\\dfrac{2}{3}xy^2z$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia đơn thức cho đơn thức bằng cách chia hệ số cho hệ số và chia từng luỹ thừa của cùng một biến.\n**Bước 1.** Với A, chia hệ số rồi trừ số mũ từng biến, chú ý $y^6:y^3$.\n**Bước 2.** Với B, thử một cặp giá trị cụ thể của $x$, $y$ để thấy hai vế khác nhau; với C, đổi dấu $y-x=-(x-y)$ để đưa về cùng cơ số, nhớ luỹ thừa lẻ giữ dấu trừ.\n**Bước 3.** Với D, chia hai phân số rồi trừ số mũ của $x$, $y$, $z$; đối chiếu với vế phải.\n**Phần 2. Trình bày**\nA: $10x^4y^6:(-2x^2y^3)=-5x^2y^3$, khác vế phải nên A sai.\nB: với $x=5$, $y=0$ thì vế trái bằng $0^5:(-5)^2=0$, vế phải bằng $5^3=125$ nên B sai.\nC: $(y-x)^3=-(x-y)^3$ nên $(x-y)^5:(y-x)^3=-(x-y)^2$, khác vế phải nê …"
+ },
+ {
+  "ma_cau": "T1080000002441",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-4x^2-2xy+y^2)-(x^2+y^2)+(5x^2-5xy+1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ngoặc thứ hai có dấu trừ đứng trước nên khi bỏ ngoặc phải đổi dấu mọi hạng tử bên trong.\n**Bước 1.** Bỏ ngoặc thứ nhất và thứ ba giữ nguyên dấu, bỏ ngoặc thứ hai thì đổi dấu từng hạng tử.\n**Bước 2.** Nhóm các hạng tử đồng dạng: nhóm $x^2$, nhóm $xy$, nhóm $y^2$ và số hạng tự do.\n**Bước 3.** Cộng trừ hệ số trong từng nhóm rồi viết đa thức thu gọn.\n**Phần 2. Trình bày**\n$(-4x^2-2xy+y^2)-(x^2+y^2)+(5x^2-5xy+1)$\n$=-4x^2-2xy+y^2-x^2-y^2+5x^2-5xy+1$\n$=(-4x^2-x^2+5x^2)+(-2xy-5xy)+(y^2-y^2)+1$\n$=-7xy+1$"
+ },
+ {
+  "ma_cau": "T1080000002104",
+  "loai": "tu_luan",
+  "de": "Chứng minh giá trị của biểu thức sau không phụ thuộc vào giá trị của biến:\na) $5x^2-(2x+1)(x-2)-x(3x+3)+7$\nb) $(3x-1)(2x+3)-(x-5)(6x-1)-38x$\nc) $(x-2y)(x^2+2xy+4y^2)+x^3+5+8y^3$\nd) $(5x-2)(x+1)-(x-3)(5x+1)-17(x-2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển và thu gọn mỗi biểu thức; biểu thức không phụ thuộc biến khi kết quả chỉ còn một hằng số.\n**Bước 1.** Ý a và d: nhân các đa thức, phá ngoặc (đổi dấu khi trừ cả tích) rồi gộp đồng dạng.\n**Bước 2.** Ý b: tương tự, chú ý hạng tử $-38x$ để triệt tiêu hạng tử bậc một.\n**Bước 3.** Ý c: dùng hằng đẳng thức hiệu hai lập phương cho tích đầu, rồi cộng các hạng tử còn lại.\n**Bước 4.** Kết luận mỗi ý bằng giá trị hằng số tìm được (hoặc nêu rõ nếu còn chứa biến).\n**Phần 2. Trình bày**\na) $5x^2-(2x+1)(x-2)-x(3x+3)+7$\n$=5x^2-(2x^2-3x-2)-3x^2-3x+7$\n$=5x^2-2x^2+3x+2-3x^2-3x+7$\n$=9$.\nVậy giá trị biểu thức luôn bằng $9$, không phụ thuộc vào $x$.\nb) $(3x-1)(2x+3)-( …"
+ },
+ {
+  "ma_cau": "T1080000001445",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-2x^2(x^2+5x-3)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đơn thức đứng trước có hệ số âm, nên mỗi tích với một hạng tử đều phải đổi dấu hạng tử đó.\n**Bước 1.** Nhận ra đơn thức $-2x^2$ nhân với đa thức ba hạng tử trong ngoặc.\n**Bước 2.** Nhân $-2x^2$ với từng hạng tử, dùng quy tắc dấu: âm nhân âm ra dương, âm nhân dương ra âm.\n**Bước 3.** Viết kết quả theo luỹ thừa giảm dần của $x$.\n**Phần 2. Trình bày**\n$-2x^2(x^2+5x-3)=-2x^2 \\cdot x^2-2x^2 \\cdot 5x-2x^2 \\cdot (-3)$\n$=-2x^4-10x^3+6x^2$"
+ },
+ {
+  "ma_cau": "T1080000001462",
+  "loai": "tu_luan",
+  "de": "Làm tính chia: $(x^2-y^2+6x+9):(x+y+3)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $x^2+6x+9$ là bình phương của $x+3$, nên số bị chia là hiệu của hai bình phương và có thừa số $x+y+3$.\n**Bước 1.** Nhóm ba hạng tử $x^2+6x+9$ để nhận ra bình phương của một tổng.\n**Bước 2.** Phân tích số bị chia bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 3.** Chia tích cho $x+y+3$: thương là thừa số còn lại.\n**Phần 2. Trình bày**\n$x^2-y^2+6x+9=(x^2+6x+9)-y^2$\n$=(x+3)^2-y^2$\n$=(x+3-y)(x+3+y)$\nDo đó $(x^2-y^2+6x+9):(x+y+3)=x-y+3$."
+ },
+ {
+  "ma_cau": "T1080000002040",
+  "loai": "tu_luan",
+  "de": "Một sân vận động hình chữ nhật có chiều dài $5x+3y$ (m) và chiều rộng là $5x-3y$ (m). Mỗi cạnh được chừa ra $3$ m làm lối đi, phần trong là phần sân trồng cỏ phục vụ cho các trận bóng đá.\nTính diện tích mặt sân có trồng cỏ theo $x$ và $y$.\nTính số tiền trồng cỏ cho mặt sân trên khi $x=10$, $y=2$. Biết số tiền để trồng $1$ $m^2$ cỏ là $50000$ đồng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi cạnh chừa $3$ m nên mỗi kích thước của phần trồng cỏ bớt đi $6$ m, rồi dùng hiệu hai bình phương.\n**Bước 1.** Tính chiều dài và chiều rộng của phần trồng cỏ bằng cách bớt $6$ m mỗi chiều.\n**Bước 2.** Nhận ra tích có dạng $(A+B)(A-B)$ với $A=5x-6$ và $B=3y$ rồi dùng hiệu hai bình phương.\n**Bước 3.** Thay $x=10$, $y=2$ để tính diện tích rồi nhân với số tiền trồng mỗi $m^2$.\n**Phần 2. Trình bày**\nChiều dài phần trồng cỏ là: $5x+3y-6$ (m)\nChiều rộng phần trồng cỏ là: $5x-3y-6$ (m)\nDiện tích phần trồng cỏ là:\n$S=(5x+3y-6)(5x-3y-6)$\n$=\\left[(5x-6)+3y\\right]\\left[(5x-6)-3y\\right]$\n$=(5x-6)^2-(3y)^2$\n$=25x^2-60x+36-9y^2$ ($m^2$)\nThay $x=10$, $y=2$ vào $S$ ta đ …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001687",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $D=6x(2x-7)-(3x-5)(4x+7)$ tại $x=-2$.",
+  "dap_an": "121",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển và thu gọn $D$ thành đa thức bậc nhất trước khi thay $x=-2$ để tránh tính số lớn.\n**Bước 1.** Khai triển $6x(2x-7)$ bằng cách nhân đơn thức với đa thức.\n**Bước 2.** Khai triển $(3x-5)(4x+7)$ bằng quy tắc nhân đa thức với đa thức, đặt trong ngoặc vì đứng sau dấu trừ.\n**Bước 3.** Bỏ ngoặc đổi dấu, thu gọn rồi thay $x=-2$ để tính.\n**Phần 2. Trình bày**\n$D=6x(2x-7)-(3x-5)(4x+7)$\n$=12x^2-42x-(12x^2+x-35)$\n$=12x^2-42x-12x^2-x+35$\n$=-43x+35$\nThay $x=-2$: $D=-43\\cdot(-2)+35=86+35=121$\nVậy $D=121$."
+ },
+ {
+  "ma_cau": "T108000000511",
+  "loai": "tu_luan",
+  "de": "Một căn phòng cần được sơn lại các bức tường xung quanh và trần nhà. Căn phòng có dạng hình hộp chữ nhật với chiều dài là $x$ mét, chiều rộng là $y$ mét, và chiều cao là $z$ mét. Giá sơn mỗi mét vuông (bao gồm cả vật liệu và công thợ) là 120 000 đồng.\na) Lập đa thức biểu diễn tổng chi phí để sơn lại căn phòng. Áp dụng tính chi phí khi biết $x=5$ mét, $y=4$ mét, $z=3$ mét.\nb) Giả sử diện tích sàn nhà là $20\\ \\text{m}^2$ và thể tích của phòng là $60\\ \\text{m}^3$. Hãy tìm các kích thước của căn phòng để chi phí sơn là thấp nhất và tính chi phí đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích cần sơn gồm bốn bức tường (chu vi sàn nhân chiều cao) và trần nhà (bằng diện tích sàn); ở ý b diện tích sàn và thể tích cho biết ngay chiều cao, nên chi phí chỉ còn phụ thuộc vào tổng $x+y$.\n**Bước 1.** Ý a: tính diện tích bốn bức tường bằng chu vi sàn nhân với chiều cao, cộng diện tích trần nhà, rồi nhân với giá sơn một mét vuông để được đa thức chi phí.\n**Bước 2.** Ý a: thay $x$, $y$, $z$ bằng các số đã cho vào diện tích rồi nhân với giá sơn để ra chi phí.\n**Bước 3.** Ý b: từ thể tích bằng diện tích sàn nhân chiều cao tìm chiều cao $z$, thay vào đa thức chi phí và dùng diện tích sàn để biểu thức chỉ còn phụ thuộc $x+y$.\n**Bước 4.** Ý b: vì tích …"
+ },
+ {
+  "ma_cau": "T108000000368",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng giá trị biểu thức sau không phụ thuộc vào giá trị của biến:\n$3x(x-5y)+(y-5x)(-3y)-1-3(x^2-y^2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** muốn chứng tỏ biểu thức không phụ thuộc biến, rút gọn nó cho tới khi mọi hạng tử chứa biến triệt tiêu và chỉ còn một số.\n**Bước 1.** Bỏ ngoặc bằng cách nhân đơn thức với đa thức ở ba chỗ: $3x(x-5y)$, $(y-5x)(-3y)$ và $-3(x^2-y^2)$.\n**Bước 2.** Nhóm các hạng tử đồng dạng theo từng loại $x^2$, $xy$, $y^2$.\n**Bước 3.** Cộng trừ trong từng nhóm rồi kết luận biểu thức chỉ còn là một hằng số.\n**Chú ý:** dấu trừ trước $3(x^2-y^2)$ đổi dấu cả hai hạng tử trong ngoặc.\n**Phần 2. Trình bày**\n$3x(x-5y)+(y-5x)(-3y)-1-3(x^2-y^2)$\n$=3x^2-15xy-3y^2+15xy-1-3x^2+3y^2$\n$=(3x^2-3x^2)+(-15xy+15xy)+(-3y^2+3y^2)-1$\n$=-1$\nVậy giá trị của biểu thức luôn bằng $-1$, không phụ thuộc  …"
+ },
+ {
+  "ma_cau": "T1080000002083",
+  "loai": "tu_luan",
+  "de": "Thu gọn đơn thức sau rồi tìm bậc và hệ số: $\\dfrac23x^2\\cdot\\dfrac14xy\\cdot 3y^2\\left(\\dfrac25x^3y^4\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân bốn hệ số phân số với nhau (rút gọn khi nhân) rồi cộng số mũ các biến giống nhau.\n**Bước 1.** Nhân các hệ số $\\dfrac23$, $\\dfrac14$, $3$ và $\\dfrac25$, rút gọn trước khi nhân.\n**Bước 2.** Cộng số mũ của $x$ và của $y$ trong bốn thừa số.\n**Bước 3.** Tìm bậc bằng tổng số mũ và đọc hệ số.\n**Phần 2. Trình bày**\n$\\dfrac23x^2\\cdot\\dfrac14xy\\cdot 3y^2\\left(\\dfrac25x^3y^4\\right)$\n$=\\left(\\dfrac23\\cdot\\dfrac14\\cdot 3\\cdot\\dfrac25\\right)x^{2+1+3}y^{1+2+4}$\n$=\\dfrac15x^6y^7$.\nHệ số là $\\dfrac15$, bậc là $6+7=13$."
+ },
+ {
+  "ma_cau": "T1080000001265",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(x-1)(x+1)-x(x+5)=7$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển hai tích ở vế trái, các hạng tử $x^2$ triệt tiêu nên chỉ còn một hạng tử chứa $x$.\n**Bước 1.** Khai triển $(x-1)(x+1)$ bằng hằng đẳng thức hiệu hai bình phương và $x(x+5)$ bằng phân phối.\n**Bước 2.** Bỏ ngoặc với dấu trừ phía trước, đổi dấu cả hai hạng tử trong ngoặc, rồi thu gọn vế trái.\n**Bước 3.** Chuyển vế để tách riêng hạng tử chứa $x$ và chia hai vế cho hệ số của $x$.\n**Chú ý:** dấu trừ đứng trước $x(x+5)$ phải đổi dấu cho cả $x^2$ và $5x$.\n**Phần 2. Trình bày**\n$(x-1)(x+1)-x(x+5)=7$\n$x^2-1-x^2-5x=7$\n$-5x-1=7$\n$-5x=8$\n$x=-\\dfrac{8}{5}$\nVậy $x=-\\dfrac{8}{5}$."
+ },
+ {
+  "ma_cau": "T1080000001931",
+  "loai": "trac_nghiem",
+  "de": "Tích của hai đơn thức $x^2y$ và $-2x^3y^4$ là:",
+  "lua_chon": [
+   "$-2x^4y^5$",
+   "$-2x^5y^5$",
+   "$-x^5y^5$",
+   "$x^5y^5$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân hai đơn thức là nhân các hệ số với nhau và nhân các lũy thừa cùng cơ số bằng cách cộng số mũ.\n**Bước 1.** Nhân hệ số của hai đơn thức, chú ý hệ số của $x^2y$ là $1$.\n**Bước 2.** Nhân phần biến: cộng số mũ của $x$ với nhau và số mũ của $y$ với nhau.\n**Bước 3.** Viết tích gồm hệ số và phần biến rồi đối chiếu với các phương án.\n**Phần 2. Trình bày**\n$x^2y\\cdot(-2x^3y^4)=1\\cdot(-2)\\cdot x^{2+3}\\cdot y^{1+4}=-2x^5y^5$\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002039",
+  "loai": "tu_luan",
+  "de": "Một xe khách đi từ Quảng Ninh lên Hà Nội với vận tốc $(9x+15)$ km/h trong thời gian $(x-2)$ giờ.\na) Viết biểu thức đại số tính quãng đường Quảng Ninh - Hà Nội theo $x$.\nb) Tính quãng đường Quảng Ninh - Hà Nội khi $x=5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** quãng đường bằng vận tốc nhân thời gian, rồi nhân phân phối để thu gọn thành đa thức.\n**Bước 1.** Ý a: lập tích của vận tốc $(9x+15)$ và thời gian $(x-2)$.\n**Bước 2.** Ý a: nhân hai đa thức rồi gộp các hạng tử đồng dạng.\n**Bước 3.** Ý b: thay $x=5$ vào biểu thức vừa tìm hoặc vào tích ban đầu rồi tính.\n**Phần 2. Trình bày**\na) Quãng đường Quảng Ninh - Hà Nội là:\n$S=(9x+15)(x-2)$\n$=9x^2-18x+15x-30$\n$=9x^2-3x-30$ (km)\nb) Thay $x=5$ vào $S$ ta được:\n$S=9\\cdot 5^2-3\\cdot 5-30=225-15-30=180$ (km)\nVậy quãng đường Quảng Ninh - Hà Nội là $180$ km."
+ },
+ {
+  "ma_cau": "T108000000039",
+  "loai": "tu_luan",
+  "de": "Cô Thu có một mảnh vườn hình chữ nhật. Cô chia mảnh vườn này làm hai khu đất hình chữ nhật để trồng rau và trồng hoa (với các kích thước có trong hình vẽ).\na) Viết biểu thức biểu thị diện tích mảnh vườn theo $x$, $y$.\nb) Tính diện tích khu đất trồng rau khi $x=4$ và $y=5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích hình chữ nhật bằng chiều dài nhân chiều rộng; khu trồng rau có cùng chiều rộng $2y$ với mảnh vườn, còn chiều dài của nó phải tính bằng hiệu hai kích thước trên hình.\n**Bước 1.** Ý a: đọc từ hình chiều dài $2x+10$ và chiều rộng $2y$ của cả mảnh vườn, rồi nhân hai biểu thức này.\n**Bước 2.** Ý a: nhân đơn thức với đa thức để bỏ ngoặc và thu được biểu thức diện tích.\n**Bước 3.** Ý b: tìm chiều dài khu trồng rau bằng cách lấy chiều dài cả mảnh vườn trừ đi bề rộng khu trồng hoa.\n**Bước 4.** Ý b: viết diện tích khu trồng rau theo $x$, $y$ rồi mới thay $x=4$, $y=5$ và tính.\n**Chú ý:** ghi đơn vị mét vuông cho đáp số của cả hai ý, và khi bỏ ngoặc ở hiệu $ …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T108000000260",
+  "loai": "trac_nghiem",
+  "de": "Để đơn thức $-3x^3y$ chia hết cho đơn thức $-3xy^n$ thì $n$ bằng",
+  "lua_chon": [
+   "3",
+   "2",
+   "1",
+   "4"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** muốn chia hết thì số mũ của mỗi biến ở đơn thức chia không được lớn hơn số mũ của biến đó ở đơn thức bị chia.\n**Bước 1.** Ghi số mũ các biến của đơn thức bị chia $-3x^3y$: biến $x$ có số mũ 3, biến $y$ có số mũ 1.\n**Bước 2.** So sánh với đơn thức chia $-3xy^n$: biến $x$ có số mũ 1, biến $y$ có số mũ $n$.\n**Bước 3.** Viết điều kiện cho biến $y$ rồi chọn giá trị $n$ nguyên dương trong các phương án thoả mãn.\n**Phần 2. Trình bày**\nĐơn thức $-3x^3y$ chia hết cho $-3xy^n$ khi số mũ của $y$ ở đơn thức chia không lớn hơn số mũ của $y$ ở đơn thức bị chia, tức là $n \\le 1$.\nSố mũ của $x$: $1 \\le 3$ (thoả mãn).\nTrong các phương án chỉ có $n=1$ thoả mãn $n \\le 1$.\nCh …"
+ },
+ {
+  "ma_cau": "T1080000002442",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(-2x^2+\\dfrac{3}{4}y^2-\\dfrac{7}{2}xy\\right) \\cdot (-4xy^2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức với đa thức là nhân đơn thức với từng hạng tử của đa thức rồi cộng các tích.\n**Bước 1.** Áp dụng tính chất phân phối: nhân $-4xy^2$ lần lượt với ba hạng tử trong ngoặc.\n**Bước 2.** Mỗi tích tính riêng phần hệ số (nhân các số) và phần biến (nhân các luỹ thừa cùng cơ số bằng cách cộng số mũ).\n**Bước 3.** Cộng ba tích lại, chú ý dấu: hai số âm nhân nhau cho số dương.\n**Phần 2. Trình bày**\n$\\left(-2x^2+\\dfrac{3}{4}y^2-\\dfrac{7}{2}xy\\right) \\cdot (-4xy^2)$\n$=-2x^2 \\cdot (-4xy^2)+\\dfrac{3}{4}y^2 \\cdot (-4xy^2)-\\dfrac{7}{2}xy \\cdot (-4xy^2)$\n$=8x^3y^2-3xy^4+14x^2y^3$"
+ },
+ {
+  "ma_cau": "T108000000279",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức: $(x^2-2yz+z^2)+(3yz-z^2+5x^2)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trước ngoặc là dấu cộng nên bỏ ngoặc giữ nguyên dấu, rồi gom các hạng tử đồng dạng.\n**Bước 1.** Bỏ hai dấu ngoặc: vì trước ngoặc thứ hai là dấu cộng nên giữ nguyên dấu của mọi hạng tử trong ngoặc.\n**Bước 2.** Nhóm các hạng tử đồng dạng lại với nhau: $x^2$ với $5x^2$, $-2yz$ với $3yz$, $z^2$ với $-z^2$.\n**Bước 3.** Cộng trừ hệ số trong từng nhóm rồi viết kết quả thu gọn.\n**Chú ý:** hai hạng tử $z^2$ và $-z^2$ có hệ số đối nhau nên cộng lại bằng $0$, không còn xuất hiện trong kết quả.\n**Phần 2. Trình bày**\n$(x^2-2yz+z^2)+(3yz-z^2+5x^2)$\n$=x^2-2yz+z^2+3yz-z^2+5x^2$\n$=(x^2+5x^2)+(-2yz+3yz)+(z^2-z^2)$\n$=6x^2+yz$"
+ },
+ {
+  "ma_cau": "T1080000001152",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức: $A=(y+2)(x^2-3)-(x^4y^2-3x^2y^2):x^2y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thực hiện riêng phép nhân và phép chia, rồi bỏ ngoặc và thu gọn các hạng tử đồng dạng.\n**Bước 1.** Nhân đa thức với đa thức $(y+2)(x^2-3)$, nhân từng hạng tử với nhau.\n**Bước 2.** Chia từng hạng tử của đa thức $x^4y^2-3x^2y^2$ cho đơn thức $x^2y$.\n**Bước 3.** Bỏ ngoặc (đổi dấu mọi hạng tử trong ngoặc đứng sau dấu trừ) rồi thu gọn.\n**Chú ý:** các hạng tử chứa $x^2y$ và $y$ triệt tiêu nhau, kết quả chỉ còn biến $x$.\n**Phần 2. Trình bày**\n$A=(y+2)(x^2-3)-(x^4y^2-3x^2y^2):x^2y$\n$=x^2y-3y+2x^2-6-(x^2y-3y)$\n$=x^2y-3y+2x^2-6-x^2y+3y$\n$=2x^2-6$."
+ },
+ {
+  "ma_cau": "T1080000002440",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $2xy^2-8xy+(3xy+10-2xy^2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trước ngoặc là dấu cộng nên bỏ ngoặc giữ nguyên dấu các hạng tử, rồi thu gọn các hạng tử đồng dạng.\n**Bước 1.** Bỏ dấu ngoặc: vì đứng trước ngoặc là dấu cộng nên các hạng tử trong ngoặc giữ nguyên dấu.\n**Bước 2.** Nhóm các hạng tử đồng dạng (cùng phần biến) lại với nhau để dễ cộng trừ.\n**Bước 3.** Cộng trừ các hệ số của từng nhóm, hạng tử nào triệt tiêu thì bỏ đi, rồi viết kết quả thu gọn.\n**Phần 2. Trình bày**\n$2xy^2-8xy+(3xy+10-2xy^2)$\n$=2xy^2-8xy+3xy+10-2xy^2$\n$=(2xy^2-2xy^2)+(-8xy+3xy)+10$\n$=-5xy+10$"
+ },
+ {
+  "ma_cau": "T1080000002250",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A=-3x^3y^2-x^2y+3xy-1$ và đa thức $B=-x^2y-3x^3y^2+3xy-3$. Biết $N=A-B$. Bậc của đa thức $N$ là",
+  "lua_chon": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hãy thực hiện phép trừ rồi thu gọn: các hạng tử đồng dạng triệt tiêu và có thể chỉ còn một hằng số.\n**Bước 1.** Viết $A-B$ và bỏ ngoặc của $B$, nhớ đổi dấu mọi hạng tử trong ngoặc vì có dấu trừ đứng trước.\n**Bước 2.** Nhóm các hạng tử đồng dạng và cộng trừ hệ số.\n**Bước 3.** Xác định bậc của đa thức còn lại, nhớ rằng đa thức là một số khác 0 thì có bậc bằng 0.\n**Phần 2. Trình bày**\n$N=A-B=(-3x^3y^2-x^2y+3xy-1)-(-x^2y-3x^3y^2+3xy-3)$\n$=-3x^3y^2-x^2y+3xy-1+x^2y+3x^3y^2-3xy+3$\n$=(-3x^3y^2+3x^3y^2)+(-x^2y+x^2y)+(3xy-3xy)+(-1+3)$\n$=2$\nĐa thức $N=2$ là một số khác $0$ nên có bậc bằng $0$.\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000002274",
+  "loai": "tu_luan",
+  "de": "Làm phép chia: $(x^5+4x^3-6x^2):4x^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia đa thức cho đơn thức: chia **từng hạng tử** cho đơn thức rồi cộng các thương.\n**Bước 1.** Chia $x^5$ cho $4x^2$: hệ số là $\\dfrac{1}{4}$, số mũ trừ đi.\n**Bước 2.** Chia $4x^3$ và $-6x^2$ cho $4x^2$, rút gọn hệ số thành phân số tối giản.\n**Bước 3.** Cộng ba thương vừa tìm được lại với nhau.\n**Phần 2. Trình bày**\n$(x^5+4x^3-6x^2):4x^2=x^5:4x^2+4x^3:4x^2+(-6x^2):4x^2$\n$=\\dfrac{1}{4}x^3+x-\\dfrac{3}{2}$"
+ },
+ {
+  "ma_cau": "T1080000001130",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức: $B=(x+2y)(x^2-2xy+y^2)-x(x^2-1)-7y^3$ tại $x=-1$ và $y=\\dfrac{1}{2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn biểu thức trước rồi mới thay số, vì sau khi rút gọn nhiều hạng tử bậc ba triệt tiêu nhau nên phép tính nhẹ đi rất nhiều.\n**Bước 1.** Nhân đa thức $x+2y$ với đa thức $x^2-2xy+y^2$: nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia.\n**Bước 2.** Nhân đơn thức $x$ với $x^2-1$; trước ngoặc này là dấu trừ nên khi bỏ ngoặc phải đổi dấu cả hai hạng tử.\n**Bước 3.** Nhóm các hạng tử đồng dạng để thu gọn $B$ thành đa thức có ít hạng tử nhất.\n**Bước 4.** Thay $x=-1$, $y=\\dfrac{1}{2}$ vào biểu thức đã thu gọn, đặt số âm và phân số trong ngoặc khi thay rồi tính.\n**Chú ý:** phép nhân hai đa thức ở bước 1 dễ sót hạng tử, nên viết đủ cả sáu tích tr …"
+ },
+ {
+  "ma_cau": "T1080000001235",
+  "loai": "trac_nghiem",
+  "de": "Kết quả thực hiện phép nhân $2y^2(3x^2-xy)$ là:",
+  "lua_chon": [
+   "$2x^2y^2-xy^3$",
+   "$6x^2y^2-xy^3$",
+   "$6x^2y^2-2xy^3$",
+   "$6x^2y^2-3xy$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức với đa thức là nhân đơn thức với **từng hạng tử** của đa thức rồi cộng các tích lại.\n**Bước 1.** Nhân đơn thức $2y^2$ với hạng tử thứ nhất $3x^2$: nhân hệ số với hệ số, nhân phần biến với phần biến.\n**Bước 2.** Nhân đơn thức $2y^2$ với hạng tử thứ hai $-xy$, chú ý dấu trừ đi kèm hạng tử này.\n**Bước 3.** Cộng hai tích vừa tìm được rồi đối chiếu với bốn phương án; biến $y$ nhân với $y$ thì cộng số mũ.\n**Chú ý:** hạng tử thứ hai có chứa $y$ nên $y^2 \\cdot y$ cho luỹ thừa bậc ba của $y$, không phải giữ nguyên $y^2$.\n**Phần 2. Trình bày**\n$2y^2(3x^2-xy)=2y^2 \\cdot 3x^2-2y^2 \\cdot xy$\n$=6x^2y^2-2xy^3$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002402",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(2x^2-\\dfrac{1}{3}xy+y^2\\right)(-3x^3)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức $-3x^3$ với từng hạng tử của đa thức trong ngoặc; chú ý dấu và hệ số phân số.\n**Bước 1.** Nhân $-3x^3$ với $2x^2$: nhân hệ số rồi cộng số mũ của $x$.\n**Bước 2.** Nhân $-3x^3$ với $-\\dfrac{1}{3}xy$: hai dấu trừ cho dấu cộng và $3\\cdot\\dfrac{1}{3}=1$.\n**Bước 3.** Nhân $-3x^3$ với $y^2$ rồi viết ba kết quả thành một đa thức.\n**Phần 2. Trình bày**\n$\\left(2x^2-\\dfrac{1}{3}xy+y^2\\right)(-3x^3)$\n$=2x^2\\cdot(-3x^3)+\\left(-\\dfrac{1}{3}xy\\right)\\cdot(-3x^3)+y^2\\cdot(-3x^3)$\n$=-6x^5+x^4y-3x^3y^2$"
+ },
+ {
+  "ma_cau": "T1080000001950",
+  "loai": "tu_luan",
+  "de": "Tính: $(x-xy)\\cdot(x^2+y)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân từng hạng tử của đa thức thứ nhất với cả đa thức thứ hai rồi cộng lại.\n**Bước 1.** Nhân hạng tử $x$ của đa thức thứ nhất với từng hạng tử của $(x^2+y)$.\n**Bước 2.** Nhân hạng tử $-xy$ với từng hạng tử của $(x^2+y)$, chú ý dấu trừ.\n**Bước 3.** Cộng các kết quả lại rồi thu gọn các hạng tử đồng dạng nếu có.\n**Phần 2. Trình bày**\n$(x-xy)(x^2+y)$\n$=x\\cdot x^2+x\\cdot y-xy\\cdot x^2-xy\\cdot y$\n$=x^3+xy-x^3y-xy^2$"
+ },
+ {
+  "ma_cau": "T1080000002086",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(2x^2-\\dfrac13xy+y^2\\right)(-3x^3)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân $-3x^3$ vào từng hạng tử trong ngoặc, chú ý nhân hệ số phân số.\n**Bước 1.** Nhân $-3x^3$ với hạng tử đầu tiên $2x^2$ trong ngoặc.\n**Bước 2.** Nhân tiếp $-3x^3$ với hạng tử thứ hai $-\\dfrac13xy$ rồi với hạng tử thứ ba $y^2$.\n**Bước 3.** Viết các tích thành một đa thức.\n**Phần 2. Trình bày**\n$\\left(2x^2-\\dfrac13xy+y^2\\right)(-3x^3)$\n$=2x^2\\cdot(-3x^3)-\\dfrac13xy\\cdot(-3x^3)+y^2\\cdot(-3x^3)$\n$=-6x^5+x^4y-3x^3y^2$."
+ },
+ {
+  "ma_cau": "T1080000001444",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $2x(3x^2-5x+3)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức với đa thức: nhân đơn thức với từng hạng tử của đa thức rồi cộng các tích.\n**Bước 1.** Nhận ra đây là tích của đơn thức $2x$ với đa thức ba hạng tử nên dùng tính chất phân phối.\n**Bước 2.** Nhân $2x$ lần lượt với từng hạng tử, nhớ nhân hệ số với hệ số và cộng số mũ của $x$.\n**Bước 3.** Cộng các tích, giữ nguyên dấu của từng hạng tử trong ngoặc.\n**Phần 2. Trình bày**\n$2x(3x^2-5x+3)=2x \\cdot 3x^2-2x \\cdot 5x+2x \\cdot 3$\n$=6x^3-10x^2+6x$"
+ },
+ {
+  "ma_cau": "T1080000001474",
+  "loai": "tu_luan",
+  "de": "Một tấm bìa cứng hình chữ nhật có chiều dài là $x+43$ $(cm)$ và chiều rộng là $x+30$ $(cm)$. Người ta cắt ở mỗi góc của tấm bìa một hình vuông cạnh $y^2+1$ $(cm)$ (phần tô màu) và xếp phần còn lại thành một cái hộp không nắp.\na) Tính diện tích xung quanh của hình hộp chữ nhật trên theo $x$; $y$.\nb) Tính diện tích xung quanh của hình hộp chữ nhật trên với $x=16$; $y=4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** gấp bìa thì chiều cao hộp bằng cạnh hình vuông bị cắt, còn mỗi cạnh đáy ngắn đi hai lần cạnh hình vuông.\n**Bước 1.** Xác định chiều cao hộp bằng cạnh hình vuông và tính chiều dài, chiều rộng đáy hộp bằng cách trừ hai lần cạnh hình vuông.\n**Bước 2.** Ý a: dùng công thức diện tích xung quanh bằng hai lần chiều cao nhân tổng chiều dài và chiều rộng đáy, rồi rút gọn tổng trong ngoặc.\n**Bước 3.** Ý a: nhân đa thức với đa thức và thu gọn để có biểu thức theo $x$, $y$.\n**Bước 4.** Ý b: thay $x=16$, $y=4$ vào biểu thức đã rút gọn (hoặc vào công thức trước khi nhân) và tính.\n**Phần 2. Trình bày**\na) Chiều cao của hình hộp là $y^2+1$ $(cm)$.\nChiều dài đáy là $x+43-2 …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001951",
+  "loai": "tu_luan",
+  "de": "Tính: $(xy-xy^2)\\cdot(y-2xy+1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân từng hạng tử của đa thức thứ nhất với cả đa thức thứ hai rồi thu gọn.\n**Bước 1.** Nhân $xy$ với từng hạng tử của đa thức $(y-2xy+1)$.\n**Bước 2.** Nhân $-xy^2$ với từng hạng tử của đa thức $(y-2xy+1)$.\n**Bước 3.** Cộng hai kết quả rồi triệt tiêu các hạng tử đối nhau.\n**Phần 2. Trình bày**\n$(xy-xy^2)(y-2xy+1)$\n$=xy\\cdot y-xy\\cdot 2xy+xy\\cdot 1-xy^2\\cdot y+xy^2\\cdot 2xy-xy^2\\cdot 1$\n$=xy^2-2x^2y^2+xy-xy^3+2x^2y^3-xy^2$\n$=-2x^2y^2+xy-xy^3+2x^2y^3$"
+ },
+ {
+  "ma_cau": "T1080000001761",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(3x-4)(x-2)=3x(x-9)-3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển cả hai vế bằng hằng đẳng thức và quy tắc nhân đa thức; các hạng tử bậc cao giống nhau ở hai vế triệt tiêu, chỉ còn dạng $ax=b$.\n**Bước 1.** Khai triển từng tích và từng luỹ thừa ở mỗi vế bằng quy tắc nhân đa thức hoặc hằng đẳng thức.\n**Bước 2.** Bỏ ngoặc đúng dấu (nhất là sau dấu trừ) rồi thu gọn mỗi vế.\n**Bước 3.** Chuyển các hạng tử chứa $x$ sang một vế và các số sang vế còn lại, đổi dấu khi chuyển vế.\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm $x$, rồi thử lại bằng cách thay vào đề.\n**Phần 2. Trình bày**\n$(3x-4)(x-2)=3x(x-9)-3$\n$(3x-4)(x-2)=3x^2-10x+8$\n$3x(x-9)=3x^2-27x$\n$3x^2-10x+8=3x^2-27x-3$\nChuyển vế và thu gọn (các hạng tử bậc cao  …"
+ },
+ {
+  "ma_cau": "T1080000002212",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $(x+2)(y-1)+4x^2y^3:2xy^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thực hiện phép chia đơn thức cho đơn thức và phép nhân đa thức trước, rồi mới cộng và gộp hạng tử đồng dạng.\n**Bước 1.** Nhân hai đa thức $(x+2)(y-1)$ bằng cách nhân từng hạng tử với nhau.\n**Bước 2.** Chia đơn thức $4x^2y^3$ cho $2xy^2$: chia hệ số và chia luỹ thừa của từng biến.\n**Bước 3.** Cộng hai kết quả và gộp các hạng tử đồng dạng.\n**Phần 2. Trình bày**\n$(x+2)(y-1)+4x^2y^3:2xy^2$\n$=xy-x+2y-2+2xy$\n$=3xy-x+2y-2$."
+ },
+ {
+  "ma_cau": "T1080000002210",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $(x-y)(2x+y)-4x^2+y^2+3xy$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đa thức với đa thức (mỗi hạng tử của ngoặc này nhân với từng hạng tử của ngoặc kia), rồi gộp hạng tử đồng dạng.\n**Bước 1.** Nhân từng hạng tử của $(x-y)$ với từng hạng tử của $(2x+y)$.\n**Bước 2.** Viết kết quả cùng các hạng tử còn lại $-4x^2+y^2+3xy$ của đề.\n**Bước 3.** Gộp theo từng nhóm hạng tử đồng dạng: nhóm $x^2$, nhóm $xy$, nhóm $y^2$.\n**Phần 2. Trình bày**\n$(x-y)(2x+y)-4x^2+y^2+3xy$\n$=2x^2+xy-2xy-y^2-4x^2+y^2+3xy$\n$=(2x^2-4x^2)+(xy-2xy+3xy)+(-y^2+y^2)$\n$=-2x^2+2xy$."
+ },
+ {
+  "ma_cau": "T1080000001258",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đơn thức $xy^2 \\cdot (-2x^3y)^2$ là",
+  "lua_chon": [
+   "7",
+   "11",
+   "9",
+   "14"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phải thu gọn đơn thức thành một hệ số nhân với mỗi biến một lần, rồi mới cộng số mũ các biến.\n**Bước 1.** Tính luỹ thừa $(-2x^3y)^2$ bằng cách bình phương hệ số và nhân đôi số mũ của từng biến.\n**Bước 2.** Nhân kết quả với $xy^2$, gom các luỹ thừa cùng biến bằng cách cộng số mũ.\n**Bước 3.** Bậc của đơn thức thu gọn là tổng số mũ của tất cả các biến.\n**Chú ý:** bậc không tính hệ số, và biến $x$ viết không có số mũ thì số mũ là $1$.\n**Phần 2. Trình bày**\n$xy^2 \\cdot (-2x^3y)^2=xy^2 \\cdot 4x^6y^2$\n$=4x^7y^4$\nBậc của đơn thức là $7+4=11$.\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002466",
+  "loai": "tu_luan",
+  "de": "Trên một mảnh đất có dạng hình chữ nhật với chiều dài là $x$ (m), chiều rộng là $y$ (m) với $x>y>4$, người ta dự định làm một vườn hoa hình chữ nhật và bớt ra một phần làm đường đi rộng $2$ m (như hình 1). Viết biểu thức biểu thị theo $x$ và $y$:\na) Diện tích vườn hoa.\nb) Tỉ số giữa diện tích vườn hoa và diện tích mảnh đất.\nc) Tỉ số giữa chu vi vườn hoa và chu vi mảnh đất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đường đi rộng $2$ m chạy quanh cả bốn phía nên mỗi kích thước của vườn hoa ngắn hơn mảnh đất $2+2=4$ (m).\n**Bước 1.** Từ hình vẽ, tìm chiều dài và chiều rộng của vườn hoa bằng cách trừ đi hai lần bề rộng đường đi.\n**Bước 2.** Ý a: diện tích hình chữ nhật bằng chiều dài nhân chiều rộng.\n**Bước 3.** Ý b: viết diện tích mảnh đất $x \\cdot y$ rồi lập tỉ số, ý c: tính chu vi hai hình rồi lập tỉ số.\n**Phần 2. Trình bày**\nChiều dài vườn hoa là $x-2-2=x-4$ (m), chiều rộng vườn hoa là $y-4$ (m) (vì $x>y>4$).\na) Diện tích vườn hoa là $(x-4)(y-4)$ ($m^2$).\nb) Diện tích mảnh đất là $xy$ ($m^2$).\nTỉ số giữa diện tích vườn hoa và diện tích mảnh đất là $\\dfrac{(x-4)(y-4)} …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001630",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $A=x(x-y)-xy(1-xy)-x^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức với đa thức để bỏ ngoặc, rồi gộp các hạng tử đồng dạng; chú ý dấu trừ đứng trước $xy(1-xy)$.\n**Bước 1.** Nhân $x$ với từng hạng tử trong $(x-y)$ và nhân $xy$ với từng hạng tử trong $(1-xy)$.\n**Bước 2.** Bỏ ngoặc thứ hai với dấu trừ phía trước nên các hạng tử trong đó phải đổi dấu.\n**Bước 3.** Gom các hạng tử đồng dạng, những hạng tử đối nhau sẽ triệt tiêu.\n**Phần 2. Trình bày**\n$A=x(x-y)-xy(1-xy)-x^2$\n$A=x^2-xy-xy+x^2y^2-x^2$\n$A=-2xy+x^2y^2$"
+ },
+ {
+  "ma_cau": "T1080000002087",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-a^2(3a-5)+4a(a^2-a)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phá ngoặc ở cả hai tích rồi gộp các hạng tử đồng dạng.\n**Bước 1.** Nhân $-a^2$ với từng hạng tử của $3a-5$.\n**Bước 2.** Nhân $4a$ với từng hạng tử của $a^2-a$.\n**Bước 3.** Cộng các hạng tử cùng bậc để thu gọn.\n**Phần 2. Trình bày**\n$-a^2(3a-5)+4a(a^2-a)$\n$=-3a^3+5a^2+4a^3-4a^2$\n$=a^3+a^2$."
+ },
+ {
+  "ma_cau": "T1080000001439",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính nhân $(x+5)(2-x)$ là",
+  "lua_chon": [
+   "$x^2-3x+10$",
+   "$-x^2+3x+10$",
+   "$-x^2-3x+10$",
+   "$x^2-3x-10$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đa thức với đa thức: nhân từng hạng tử của ngoặc này với từng hạng tử của ngoặc kia rồi thu gọn.\n**Bước 1.** Nhân hạng tử $x$ của ngoặc thứ nhất với cả hai hạng tử của ngoặc thứ hai.\n**Bước 2.** Nhân hạng tử $5$ với cả hai hạng tử của ngoặc thứ hai, chú ý dấu của hạng tử $-x$.\n**Bước 3.** Cộng các tích lại và gộp các hạng tử đồng dạng, rồi đối chiếu với các phương án.\n**Phần 2. Trình bày**\n$(x+5)(2-x)=x \\cdot 2-x \\cdot x+5 \\cdot 2-5 \\cdot x$\n$=2x-x^2+10-5x$\n$=-x^2-3x+10$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002260",
+  "loai": "tu_luan",
+  "de": "Tính: $(x-2)(x-x^2+4)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân từng hạng tử của $(x-2)$ với cả ba hạng tử của đa thức còn lại, rồi thu gọn các hạng tử đồng dạng.\n**Bước 1.** Nhân $x$ với từng hạng tử của $x-x^2+4$.\n**Bước 2.** Nhân $-2$ với từng hạng tử của $x-x^2+4$, chú ý đổi dấu.\n**Bước 3.** Cộng các tích, gom các hạng tử cùng bậc rồi sắp xếp theo luỹ thừa giảm dần.\n**Phần 2. Trình bày**\n$(x-2)(x-x^2+4)=x \\cdot x+x \\cdot (-x^2)+x \\cdot 4+(-2) \\cdot x+(-2)(-x^2)+(-2) \\cdot 4$\n$=x^2-x^3+4x-2x+2x^2-8$\n$=-x^3+3x^2+2x-8$"
+ },
+ {
+  "ma_cau": "T1080000001277",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào trong các biểu thức sau **không** là đa thức?",
+  "lua_chon": [
+   "$x^2-2y$",
+   "$2x^2y$",
+   "$\\dfrac{1}{x}+x-3y$",
+   "$2xy(x+y)$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức là tổng của các đơn thức, nên trong đó biến chỉ được nhân với nhau và nâng lên luỹ thừa, **không được nằm ở mẫu** của một phân số.\n**Bước 1.** Nhắc lại định nghĩa: đa thức là tổng của những đơn thức, mỗi đơn thức là tích của số với các luỹ thừa của biến.\n**Bước 2.** Xét từng phương án, tìm xem có hạng tử nào không phải đơn thức, chẳng hạn có biến đứng ở mẫu.\n**Bước 3.** Với biểu thức có dạng tích như $2xy(x+y)$, thử nhân ra để thấy nó vẫn là tổng các đơn thức.\n**Chú ý:** đề hỏi biểu thức **không** là đa thức, nên chỉ có một phương án thoả và ba phương án còn lại đều là đa thức.\n**Phần 2. Trình bày**\n$x^2-2y$ là tổng của hai đơn thức nên là đa thức. …"
+ },
+ {
+  "ma_cau": "T1080000001473",
+  "loai": "tu_luan",
+  "de": "Người ta cần sơn xanh một bức tường hình chữ nhật $ABCD$ như hình vẽ, cửa $EFGH$ là hình chữ nhật không sơn. Biết $BC=x$ $(m)$, $AB=3{,}6$ $m$ và $IF=1{,}4$ $m$ và $HE=1{,}6$ $m$.\na) Tính diện tích bức tường cần sơn theo $x$?\nb) Tính độ dài $BC$ biết diện tích bức tường cần sơn là $18{,}08$ $m^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích cần sơn bằng diện tích cả bức tường trừ đi diện tích cửa; ý b chỉ là giải một phép tìm $x$ từ biểu thức ở ý a.\n**Bước 1.** Ý a: tính diện tích cả bức tường hình chữ nhật theo $x$ bằng chiều dài nhân chiều rộng.\n**Bước 2.** Ý a: tìm hai cạnh của cửa; cạnh dọc bằng chiều cao tường trừ đoạn $IF$, cạnh ngang cho sẵn, rồi tính diện tích cửa và trừ đi.\n**Bước 3.** Ý b: cho biểu thức ở ý a bằng $18{,}08$ rồi chuyển vế để được $3{,}6x$ bằng một số.\n**Bước 4.** Ý b: chia hai vế cho $3{,}6$ để tìm $x$, đây cũng là độ dài $BC$.\n**Phần 2. Trình bày**\na) Diện tích bức tường $ABCD$ là $3{,}6 \\cdot x=3{,}6x$ $(m^2)$.\nVì $ABIE$ là hình chữ nhật nên $IE=AB=3{,}6$ …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002131",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đơn thức $2x^2y\\cdot(-3xy^2)$ là:",
+  "lua_chon": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn đơn thức bằng cách nhân các hạng tử, rồi cộng số mũ của các biến.\n**Bước 1.** Nhân hai hệ số $2$ và $-3$.\n**Bước 2.** Cộng số mũ của $x$ và của $y$ trong hai thừa số.\n**Bước 3.** Bậc của đơn thức bằng tổng các số mũ.\n**Phần 2. Trình bày**\n$2x^2y\\cdot(-3xy^2)=-6x^3y^3$.\nBậc của đơn thức là $3+3=6$.\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000002209",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $x(x-2y)-y(y^2-2x)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức với đa thức ở từng ngoặc, chú ý dấu của hạng tử khi có dấu trừ đứng trước, rồi gộp hạng tử đồng dạng.\n**Bước 1.** Nhân $x$ với từng hạng tử của $(x-2y)$.\n**Bước 2.** Nhân $-y$ với từng hạng tử của $(y^2-2x)$, cẩn thận dấu của mỗi tích.\n**Bước 3.** Gộp các hạng tử đồng dạng, hai hạng tử đối nhau triệt tiêu.\n**Phần 2. Trình bày**\n$x(x-2y)-y(y^2-2x)$\n$=x^2-2xy-y^3+2xy$\n$=x^2-y^3$."
+ },
+ {
+  "ma_cau": "T1080000002089",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức: $4x(3x-5)-2(4x+1)-x-7$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phá ngoặc (nhớ đổi dấu khi nhân với số âm) rồi gộp hạng tử đồng dạng.\n**Bước 1.** Nhân $4x$ với từng hạng tử của đa thức $3x-5$ để bỏ ngoặc.\n**Bước 2.** Nhân $-2$ với từng hạng tử của $4x+1$, chú ý đổi dấu cả hai hạng tử.\n**Bước 3.** Gộp các hạng tử bậc một và các hằng số.\n**Phần 2. Trình bày**\n$4x(3x-5)-2(4x+1)-x-7$\n$=12x^2-20x-8x-2-x-7$\n$=12x^2-29x-9$."
+ },
+ {
+  "ma_cau": "T1080000001365",
+  "loai": "trac_nghiem",
+  "de": "Thu gọn đa thức $T=3a^2b+5ab-7a^2b-2ab+1$, ta được đa thức nào?",
+  "lua_chon": [
+   "$4a^2b-3ab+1$",
+   "$-4a^2b+3ab-1$",
+   "$-4a^2b+3ab+1$",
+   "$-4a^2b+3ab$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn đa thức là cộng các hạng tử **đồng dạng** (cùng phần biến), giữ nguyên dấu của từng hạng tử.\n**Bước 1.** Chia các hạng tử của $T$ thành từng nhóm có cùng phần biến: nhóm chứa $a^2b$, nhóm chứa $ab$ và hạng tử tự do.\n**Bước 2.** Trong mỗi nhóm, cộng các hệ số có kèm dấu của chúng rồi giữ nguyên phần biến.\n**Bước 3.** Viết đa thức đã thu gọn và đối chiếu từng dấu, đặc biệt dấu của hạng tử tự do, với bốn phương án.\n**Chú ý:** hạng tử tự do $+1$ không đồng dạng với hạng tử nào khác nên phải được giữ nguyên, không đổi dấu.\n**Phần 2. Trình bày**\n$T=3a^2b+5ab-7a^2b-2ab+1$\n$=(3a^2b-7a^2b)+(5ab-2ab)+1$\n$=-4a^2b+3ab+1$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002130",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức đại số sau, biểu thức nào không phải đơn thức?",
+  "lua_chon": [
+   "$-7$",
+   "$3x-7y$",
+   "$2x^2y$",
+   "$5xyz^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đơn thức là biểu thức chỉ gồm một số, hoặc một biến, hoặc tích của các số và các biến; có phép cộng, trừ giữa các hạng tử thì không phải đơn thức.\n**Bước 1.** Nhớ định nghĩa đơn thức.\n**Bước 2.** Xét từng phương án: có phép cộng, trừ nào nối các hạng tử không.\n**Bước 3.** Chọn biểu thức không thoả định nghĩa.\n**Phần 2. Trình bày**\n$-7$ là một số nên là đơn thức; $2x^2y$ và $5xyz^2$ là tích của số và các biến nên là đơn thức.\n$3x-7y$ gồm hai hạng tử nối bằng phép trừ nên không phải đơn thức (là đa thức).\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002405",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(x^3y^3-\\dfrac{1}{2}x^2y^3-4x^3y^2\\right):2x^2y$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia đa thức cho đơn thức: chia từng hạng tử của đa thức cho đơn thức rồi cộng các thương.\n**Bước 1.** Chia hạng tử thứ nhất $x^3y^3$ cho $2x^2y$: chia hệ số, rồi trừ số mũ từng biến.\n**Bước 2.** Chia hạng tử thứ hai $-\\dfrac{1}{2}x^2y^3$ cho $2x^2y$, chú ý hệ số $\\dfrac{1}{2}:2$.\n**Bước 3.** Chia hạng tử thứ ba $-4x^3y^2$ cho $2x^2y$ rồi cộng ba thương lại.\n**Chú ý:** biến nào có mặt ở cả hai đơn thức với cùng số mũ thì triệt tiêu (số mũ bằng 0).\n**Phần 2. Trình bày**\n$\\left(x^3y^3-\\dfrac{1}{2}x^2y^3-4x^3y^2\\right):2x^2y$\n$=x^3y^3:2x^2y-\\dfrac{1}{2}x^2y^3:2x^2y-4x^3y^2:2x^2y$\n$=\\dfrac{1}{2}xy^2-\\dfrac{1}{4}y^2-2xy$"
+ },
+ {
+  "ma_cau": "T1080000001634",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $A=(-2x^2y^2+4xy-6xy^3):2xy$ tại $x=\\dfrac{1}{2}$; $y=4$.",
+  "dap_an": "-48",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia đa thức cho đơn thức là chia từng hạng tử cho đơn thức đó; rút gọn trước rồi mới thay số.\n**Bước 1.** Chia từng hạng tử $-2x^2y^2$, $4xy$, $-6xy^3$ cho $2xy$ theo quy tắc chia hai luỹ thừa cùng cơ số.\n**Bước 2.** Viết biểu thức đã rút gọn, mỗi hạng tử mang đúng dấu.\n**Bước 3.** Thay $x=\\dfrac{1}{2}$ và $y=4$ vào biểu thức rút gọn rồi tính từng hạng tử.\n**Chú ý:** $-3y^2$ có luỹ thừa $y^2=16$, nhân với $3$ trước rồi mới lấy dấu trừ.\n**Phần 2. Trình bày**\n$A=(-2x^2y^2+4xy-6xy^3):2xy$\n$A=-xy+2-3y^2$\nThay $x=\\dfrac{1}{2}$; $y=4$ vào $A$ ta được:\n$A=-\\dfrac{1}{2} \\cdot 4+2-3 \\cdot 4^2$\n$A=-2+2-48$\n$A=-48$\nVậy $A=-48$ khi $x=\\dfrac{1}{2}$; $y=4$."
+ },
+ {
+  "ma_cau": "T1080000001656",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình vuông có kích thước một cạnh bằng $x$ (m). Người ta mở rộng thành mảnh vườn hình chữ nhật có kích thước lần lượt là $x$ (m) và $x+5$ (m).\na) Viết công thức thu gọn $S$ biểu diễn phần diện tích tăng lên của mảnh vườn theo $x$.\nb) Khi $x=20$. Tính $S$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phần diện tích tăng lên bằng diện tích hình chữ nhật mới trừ diện tích hình vuông ban đầu.\n**Bước 1.** Ý a: viết diện tích hình vuông cạnh $x$ và diện tích hình chữ nhật hai kích thước đã cho.\n**Bước 2.** Lấy diện tích hình chữ nhật trừ diện tích hình vuông rồi thu gọn thành đa thức.\n**Bước 3.** Ý b: thay $x=20$ vào công thức thu gọn $S$ vừa tìm được và tính.\n**Phần 2. Trình bày**\na) Diện tích mảnh vườn hình vuông ban đầu là $x \\cdot x=x^2$ ($m^2$).\nDiện tích mảnh vườn hình chữ nhật sau khi mở rộng là $x(x+5)$ ($m^2$).\nPhần diện tích tăng lên là:\n$S=x(x+5)-x^2$\n$S=x^2+5x-x^2$\n$S=5x$ ($m^2$)\nb) Thay $x=20$ vào $S=5x$ ta được:\n$S=5 \\cdot 20=100$ ($m^2$)\nVậy  …"
+ },
+ {
+  "ma_cau": "T1080000001147",
+  "loai": "trac_nghiem",
+  "de": "Có bao nhiêu đơn thức trong các biểu thức sau: $5+x^2y$; $x^3y$; $\\dfrac{1}{2}$; $-\\dfrac{5}{3}x^2y$; $7-x$?",
+  "lua_chon": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đơn thức là biểu thức chỉ gồm một số, một biến hoặc tích của các số và biến; biểu thức có phép cộng, trừ giữa các hạng tử thì không phải.\n**Bước 1.** Nhắc lại định nghĩa đơn thức: số, biến, hoặc tích của các số và các biến (kể cả luỹ thừa của biến).\n**Bước 2.** Xét từng biểu thức, loại những biểu thức có dấu cộng hoặc dấu trừ nối hai hạng tử.\n**Bước 3.** Đếm các biểu thức còn lại, nhớ rằng một số riêng lẻ như $\\dfrac{1}{2}$ cũng là đơn thức.\n**Chú ý:** dấu trừ đứng đầu $-\\dfrac{5}{3}x^2y$ là dấu của hệ số, không phải phép trừ hai hạng tử.\n**Phần 2. Trình bày**\n$5+x^2y$ và $7-x$ là tổng, hiệu của hai hạng tử nên không phải là đơn thức.\n$x^3y$; $\\dfrac{1}{2} …"
+ },
+ {
+  "ma_cau": "T1080000001097",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $G=(7x^5y^4z^3-3x^4yz^2+2x^2y^2z) : x^2yz$.\nĐa thức $A$ thỏa mãn $A+14x^3y^3z^2-6x^2z=G$.\na) Bậc của đa thức $G$ là $8$.\nb) Giá trị của biểu thức $G$ tại $x=1$; $y=-1$; $z=1$ là $12$.\nc) Đa thức $A$ có hạng tử tự do là $2$.\nd) Tổng của hai đa thức $A$ và $G$ là một đơn thức.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cả bốn mệnh đề đều cần dạng thu gọn của $G$ và của $A$, nên việc đầu tiên là thực hiện phép chia và tìm $A$; sau đó xét từng mệnh đề.\n**Bước 1.** Thu gọn $G$: chia từng hạng tử của đa thức trong ngoặc cho đơn thức $x^2yz$ rồi cộng các thương.\n**Bước 2.** Tìm $A$ từ hệ thức $A+14x^3y^3z^2-6x^2z=G$: chuyển các hạng tử về vế phải và thu gọn.\n**Bước 3.** Ý a: tính bậc từng hạng tử của $G$ (tổng số mũ của các biến) rồi lấy bậc lớn nhất; ý b: thay số vào $G$ đã thu gọn, chú ý dấu của số âm.\n**Bước 4.** Ý c: nhớ hạng tử tự do là hạng tử không chứa biến, rồi tìm trong $A$; ý d: cộng $A$ với $G$ và xem kết quả có phải một hạng tử duy nhất không.\n**Chú ý:** hạng tử  …"
+ }
+]

@@ -1,0 +1,559 @@
+[
+ {
+  "ma_cau": "T1080000001087",
+  "loai": "tu_luan",
+  "de": "Dừa xiêm xanh là một trong những giống dừa phổ biến nhất ở Đồng bằng sông Cửu Long, nước dừa ngọt thanh mang lại cảm giác mát lạnh dễ chịu khi uống. Mỗi trái dừa có giá 20 000 đồng.\na) Viết công thức biểu thị số tiền $y$ (đồng) mà người mua phải trả khi mua $x$ quả dừa xiêm xanh. Hỏi $y$ có phải là hàm số của $x$ không? Vì sao?\nb) Hãy tính số tiền mà người mua phải trả khi mua 15 quả dừa xiêm xanh.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số tiền bằng đơn giá nhân số quả; $y$ là hàm số của $x$ khi mỗi giá trị của $x$ cho đúng một giá trị của $y$.\n**Bước 1.** Ý a: số tiền phải trả bằng giá một quả nhân với số quả mua, từ đó viết công thức của $y$ theo $x$.\n**Bước 2.** Ý a: nhắc lại định nghĩa hàm số rồi kiểm tra: với mỗi số quả $x$, tính được bao nhiêu giá trị $y$?\n**Bước 3.** Ý b: thay số quả cần mua vào công thức đã viết ở ý a và tính số tiền.\n**Phần 2. Trình bày**\na) Công thức biểu thị số tiền phải trả khi mua $x$ quả dừa là $y=20\\,000x$ (đồng).\n$y$ là hàm số của $x$ vì với mỗi giá trị của $x$ ta xác định được đúng một giá trị tương ứng của $y$.\nb) Thay $x=15$ vào công thức $y=20\\,000x$:\n …"
+ },
+ {
+  "ma_cau": "T1080000001058",
+  "loai": "trac_nghiem",
+  "de": "Đường thẳng $y=-3x+2$ có hệ số góc là",
+  "lua_chon": [
+   "$2$",
+   "$3$",
+   "$-3$",
+   "$-2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đường thẳng $y=ax+b$ có hệ số góc là $a$, tức là số đứng trước $x$ (kể cả dấu), không phải số hạng tự do $b$.\n**Bước 1.** Nhắc lại dạng tổng quát của hàm số bậc nhất $y=ax+b$ và gọi tên hai hệ số: $a$ là hệ số góc, $b$ là tung độ gốc.\n**Bước 2.** Đối chiếu đường thẳng đã cho với dạng $y=ax+b$ để xác định số đứng trước $x$ và số hạng tự do.\n**Bước 3.** Chọn phương án trùng với số đứng trước $x$, nhớ giữ nguyên dấu của nó.\n**Chú ý:** số $2$ là tung độ gốc nên không phải hệ số góc; hệ số góc phải mang cả dấu trừ đứng trước số $3$.\n**Phần 2. Trình bày**\nĐường thẳng $y=-3x+2$ có dạng $y=ax+b$ với $a=-3$ và $b=2$.\nHệ số góc là $a=-3$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001143",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x(2x-3)-2x^2=12$.",
+  "dap_an": "-4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai hạng tử bậc hai $2x^2$ triệt tiêu nhau, đẳng thức thu về dạng $\\text{số} \\cdot x=\\text{số}$.\n**Bước 1.** Nhân $x$ với từng hạng tử trong ngoặc để bỏ ngoặc ở vế trái.\n**Bước 2.** Thu gọn vế trái: hai hạng tử $2x^2$ trái dấu nên triệt tiêu, chỉ còn một hạng tử chứa $x$.\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm $x$, rồi thay ngược vào đề để thử.\n**Chú ý:** hệ số của $x$ là số âm nên khi chia hai vế cho nó, kết quả cũng đổi dấu.\nThử lại: $x=-4$ thì $-4 \\cdot (2 \\cdot (-4)-3)-2 \\cdot 16=44-32=12$.\n**Phần 2. Trình bày**\n$x(2x-3)-2x^2=12$\n$2x^2-3x-2x^2=12$\n$-3x=12$\n$x=12:(-3)$\n$x=-4$\nVậy $x=-4$."
+ },
+ {
+  "ma_cau": "T1080000002436",
+  "loai": "tu_luan",
+  "de": "Trong mặt phẳng tọa độ $Oxy$, hãy xác định mỗi điểm sau:\na) $M(0;3)$;\nb) $N(-2;0)$;\nc) $P(-3;-2)$;\nd) $Q(2;4)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điểm có toạ độ $(a;b)$ nằm ở vị trí cách trục tung $a$ đơn vị theo phương ngang và cách trục hoành $b$ đơn vị theo phương thẳng đứng, có dấu.\n**Bước 1.** Vẽ hệ trục toạ độ $Oxy$ và chia các đơn vị đều nhau trên hai trục.\n**Bước 2.** Với điểm có một toạ độ bằng 0, nhận ra điểm nằm trên một trục toạ độ rồi đếm đơn vị trên trục đó.\n**Bước 3.** Với điểm có cả hai toạ độ khác 0, từ hoành độ kẻ đường thẳng đứng, từ tung độ kẻ đường nằm ngang, giao điểm là điểm cần tìm.\n**Phần 2. Trình bày**\na) $M(0;3)$ có hoành độ $0$ nên nằm trên trục $Oy$, phía trên gốc $O$ ba đơn vị.\nb) $N(-2;0)$ có tung độ $0$ nên nằm trên trục $Ox$, bên trái gốc $O$ hai đơn vị.\nc) $P(-3;-2) …"
+ },
+ {
+  "ma_cau": "T1080000002190",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $f(x)=2x^2-4$. Tính $f(-1)$, $f(0)$, $f(1)$, $f\\left(\\dfrac{1}{3}\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $f(a)$ là giá trị của hàm số tại $x=a$, tính bằng cách thay $x$ trong công thức bằng $a$.\n**Bước 1.** Thay lần lượt từng giá trị $-1$, $0$, $1$ vào công thức, nhớ bình phương trước khi nhân với $2$.\n**Bước 2.** Với giá trị phân số, bình phương cả tử và mẫu rồi mới nhân với $2$ và trừ $4$.\n**Bước 3.** Ghi kết quả của từng giá trị và soát lại dấu của mỗi kết quả vừa tính.\n**Chú ý:** $(-1)^2=1$ chứ không phải $-1$, vì luỹ thừa bậc chẵn của số âm là số dương.\n**Phần 2. Trình bày**\n$f(-1)=2 \\cdot (-1)^2-4=2-4=-2$.\n$f(0)=2 \\cdot 0^2-4=-4$.\n$f(1)=2 \\cdot 1^2-4=2-4=-2$.\n$f\\left(\\dfrac{1}{3}\\right)=2 \\cdot \\left(\\dfrac{1}{3}\\right)^2-4=\\dfrac{2}{9}-4=-\\dfrac{34}{9} …"
+ },
+ {
+  "ma_cau": "T1080000001227",
+  "loai": "trac_nghiem",
+  "de": "Biết đồ thị hàm số $y=ax+1$ đi qua điểm $A(2;0)$. Giá trị của $a$ là",
+  "lua_chon": [
+   "$a=-\\dfrac{1}{4}$.",
+   "$a=-1$.",
+   "$a=-\\dfrac{1}{2}$.",
+   "$a=\\dfrac{1}{2}$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điểm nằm trên đồ thị thì toạ độ của nó **thoả mãn** công thức hàm số.\n**Bước 1.** Lấy hoành độ và tung độ của điểm $A$ để thay vào $x$ và $y$ trong công thức $y=ax+1$.\n**Bước 2.** Thu được một đẳng thức chỉ chứa $a$; chuyển vế để đưa hạng tử chứa $a$ về một bên.\n**Bước 3.** Chia hai vế cho hệ số của $a$ rồi so với các phương án.\n**Phần 2. Trình bày**\nVì đồ thị hàm số $y=ax+1$ đi qua điểm $A(2;0)$ nên thay $x=2$, $y=0$ vào ta được:\n$0=a \\cdot 2+1$\n$2a=-1$\n$a=-\\dfrac{1}{2}$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001339",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hàm số $f(x)=2x^2-1$, khi đó $f(2)$ bằng:",
+  "dap_an": "7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $f(2)$ là **giá trị của hàm số tại $x=2$**, tức là thay $x$ bằng $2$ vào công thức.\n**Bước 1.** Hiểu kí hiệu $f(2)$: đó là giá trị của $f(x)$ khi $x$ nhận giá trị $2$.\n**Bước 2.** Thay $x=2$ vào biểu thức $2x^2-1$, nhớ tính luỹ thừa trước rồi mới nhân.\n**Bước 3.** Cộng trừ để ra kết quả.\n**Phần 2. Trình bày**\n$f(2)=2 \\cdot 2^2-1$\n$=2 \\cdot 4-1$\n$=8-1=7$.\nVậy $f(2)=7$."
+ },
+ {
+  "ma_cau": "T1080000001114",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết $4x-2=5x+1$.",
+  "dap_an": "-3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa các hạng tử chứa $x$ về một vế, các số về vế còn lại bằng quy tắc chuyển vế.\n**Bước 1.** Chuyển hạng tử $5x$ sang vế trái và số $-2$ sang vế phải, nhớ đổi dấu mỗi hạng tử khi chuyển vế.\n**Bước 2.** Thu gọn hai vế để được một đẳng thức chỉ còn một hạng tử chứa $x$.\n**Bước 3.** Chia hai vế cho hệ số của $x$ (chú ý hệ số có thể âm) để tìm $x$.\n**Chú ý:** nếu hệ số của $x$ là $-1$ thì đổi dấu cả hai vế, đừng bỏ sót dấu.\n**Phần 2. Trình bày**\n$4x-2=5x+1$\n$4x-5x=1+2$\n$-x=3$\n$x=-3$\nVậy $x=-3$."
+ },
+ {
+  "ma_cau": "T1080000001268",
+  "loai": "tu_luan",
+  "de": "Bác Minh gửi tiết kiệm $300$ triệu đồng kì hạn $12$ tháng. Hãy tính số tiền lãi bác Minh nhận được sau $2$ năm. Biết lãi suất năm thứ nhất là $5\\%$, lãi suất năm thứ hai là $6\\%$ và hết năm thứ nhất bác Minh không rút lãi mà tiếp tục gửi cho năm thứ hai.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lãi năm thứ hai được tính trên số tiền gốc cộng với lãi năm thứ nhất, không phải trên $300$ triệu ban đầu.\n**Bước 1.** Tính tiền lãi năm thứ nhất bằng cách lấy lãi suất năm thứ nhất nhân với số tiền gửi ban đầu.\n**Bước 2.** Cộng lãi năm thứ nhất vào gốc để được số tiền gửi tiếp cho năm thứ hai.\n**Bước 3.** Tính tiền lãi năm thứ hai bằng cách lấy lãi suất năm thứ hai nhân với số tiền mới đó.\n**Bước 4.** Cộng lãi của hai năm để ra số tiền lãi sau $2$ năm, ghi đủ đơn vị.\n**Phần 2. Trình bày**\nTiền lãi năm thứ nhất là $300 \\cdot 5\\%=15$ (triệu đồng).\nSố tiền gốc và lãi sau năm thứ nhất là $300+15=315$ (triệu đồng).\nTiền lãi năm thứ hai là $315 \\cdot 6\\%=18{,}9 …"
+ },
+ {
+  "ma_cau": "T1080000002025",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $3(5x-1)-x(x-2)+x^2-13x=7$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc ở vế trái, các hạng tử $x^2$ triệt tiêu nên còn một biểu thức bậc nhất theo $x$.\n**Bước 1.** Nhân phân phối để bỏ ngoặc ở vế trái.\n**Bước 2.** Gộp các hạng tử đồng dạng ở vế trái, chú ý các hạng tử $x^2$ đối nhau.\n**Bước 3.** Chuyển vế số hạng tự do rồi chia hai vế cho hệ số của $x$.\n**Phần 2. Trình bày**\n$3(5x-1)-x(x-2)+x^2-13x=7$\n$15x-3-x^2+2x+x^2-13x=7$\n$4x-3=7$\n$4x=10$\n$x=\\dfrac52$\nVậy $x=\\dfrac52$."
+ },
+ {
+  "ma_cau": "T1080000001061",
+  "loai": "tu_luan",
+  "de": "Bạn Mai hiện có số tiền là $96\\,000$ đồng, bạn định sử dụng số tiền này để mua một số vở (như nhau), mỗi quyển vở bạn mua có giá $5\\,000$ đồng. Gọi $x$ là số quyển vở và $y$ là số tiền còn lại.\na) Lập hàm số của $y$ theo $x$.\nb) Sau khi mua $3$ quyển vở thì số tiền bạn Mai còn lại là bao nhiêu?\nc) Nếu bạn Mai mua $21$ quyển vở thì số tiền của Mai có đủ để trả không?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số tiền còn lại bằng số tiền có trừ đi tiền đã tiêu, mà tiền đã tiêu bằng giá một quyển nhân với số quyển.\n**Bước 1.** Ý a: tính tiền mua $x$ quyển vở rồi lấy số tiền ban đầu trừ đi số đó để viết $y$ theo $x$.\n**Bước 2.** Ý b: thay $x=3$ vào hàm số vừa lập rồi tính, nhớ ghi đơn vị đồng.\n**Bước 3.** Ý c: thay $x=21$ vào hàm số, rồi xét dấu của $y$ để biết số tiền có đủ hay không.\n**Chú ý:** số tiền còn lại âm nghĩa là số tiền hiện có không đủ để mua số vở đó.\n**Phần 2. Trình bày**\na) Số tiền mua $x$ quyển vở là $5000x$ (đồng).\nSố tiền còn lại là:\n$y=96000-5000x$ (đồng).\nVậy hàm số cần lập là $y=96000-5000x$.\nb) Thay $x=3$ vào $y=96000-5000x$ ta được:\n$y=960 …"
+ },
+ {
+  "ma_cau": "T1080000001920",
+  "loai": "trac_nghiem",
+  "de": "Trong các hàm số sau, hàm số bậc nhất là:",
+  "lua_chon": [
+   "$y=x+4$",
+   "$y=0x-7$",
+   "$y=-2x^2+3$",
+   "$y=\\dfrac{2}{x}+1$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hàm số bậc nhất có dạng $y=ax+b$ với $a\\neq0$.\n**Bước 1.** Nhớ dạng tổng quát của hàm số bậc nhất và điều kiện của hệ số $a$.\n**Bước 2.** Xét từng phương án: biến $x$ phải có số mũ $1$, không nằm ở mẫu, và hệ số của $x$ khác $0$.\n**Bước 3.** Loại các phương án vi phạm điều kiện rồi chọn phương án còn lại.\n**Phần 2. Trình bày**\n$y=x+4$ có dạng $y=ax+b$ với $a=1\\neq0$ nên là hàm số bậc nhất.\n$y=0x-7$ có $a=0$ nên không phải hàm số bậc nhất.\n$y=-2x^2+3$ có $x^2$ nên không phải hàm số bậc nhất.\n$y=\\dfrac{2}{x}+1$ có $x$ ở mẫu nên không phải hàm số bậc nhất.\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001306",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hàm số $y=f(x)=2x-3$. Tính $f(4)$.",
+  "dap_an": "5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $f(4)$ là giá trị của hàm số tại $x=4$, nên chỉ cần thay $x$ bằng $4$ vào công thức.\n**Bước 1.** Đọc ký hiệu $f(4)$ như \"giá trị của hàm số khi $x$ bằng $4$\".\n**Bước 2.** Thay $x=4$ vào biểu thức $2x-3$, đặt số $4$ vào đúng chỗ của $x$.\n**Bước 3.** Tính phép nhân trước, phép trừ sau.\n**Phần 2. Trình bày**\n$f(4)=2 \\cdot 4-3$\n$=8-3$\n$=5$\nVậy $f(4)=5$."
+ },
+ {
+  "ma_cau": "T1080000002189",
+  "loai": "tu_luan",
+  "de": "Cho hàm số: $y=x-3$ có đồ thị là đường thẳng $(d)$.\na) Tính giá trị của hàm số khi $x=0$; $x=-3$; $x=-\\dfrac{1}{3}$.\nb) Tính giá trị của biến số $x$ khi $y=0$; $y=-7^3$.\nc) Điểm $M(1;-2)$; $N(-1;-6)$ điểm nào thuộc đồ thị hàm số trên?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thay giá trị đã cho vào công thức $y=x-3$; điểm thuộc đồ thị khi toạ độ của nó nghiệm đúng công thức của hàm số.\n**Bước 1.** Ý a: thay từng giá trị của $x$ vào công thức rồi tính $y$, chú ý số âm và phân số.\n**Bước 2.** Ý b: thay giá trị của $y$ vào công thức rồi tìm $x$ bằng quy tắc chuyển vế; tính $7^3$ trước khi thay.\n**Bước 3.** Ý c: thay hoành độ của mỗi điểm vào hàm số rồi so sánh với tung độ của điểm đó.\n**Chú ý:** $-7^3$ là số đối của $7^3$, tức là $-343$.\n**Phần 2. Trình bày**\na) Với $x=0$ thì $y=0-3=-3$.\nVới $x=-3$ thì $y=-3-3=-6$.\nVới $x=-\\dfrac{1}{3}$ thì $y=-\\dfrac{1}{3}-3=-\\dfrac{10}{3}$.\nb) Với $y=0$ thì $x-3=0$ nên $x=3$.\nVới $y=-7^3=-343$  …"
+ },
+ {
+  "ma_cau": "T1080000001217",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=f(x)=2x+3$.\na) Tính $f(-1)$.\nb) Tìm $x$ biết $f(x)=-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $f(a)$ là giá trị của biểu thức $2x+3$ khi $x=a$; ý a biết $x$ để tính $y$, ý b biết $y$ để tìm ngược lại $x$.\n**Bước 1.** Ý a: đọc đúng kí hiệu $f(-1)$ — số trong ngoặc là giá trị gán cho biến $x$ — rồi thay $x=-1$ vào $2x+3$, đặt số âm trong ngoặc để khỏi nhầm dấu.\n**Bước 2.** Ý a: tính phép nhân trước, sau đó thực hiện phép cộng để ra giá trị của hàm số.\n**Bước 3.** Ý b: $f(x)=-1$ nghĩa là biểu thức $2x+3$ nhận giá trị $-1$, nên viết được một đẳng thức chỉ chứa $x$.\n**Bước 4.** Ý b: chuyển số hạng tự do $3$ sang vế phải (đổi dấu), rồi chia hai vế cho hệ số của $x$; thay ngược giá trị tìm được vào $f(x)$ để kiểm tra.\n**Chú ý:** hai ý đi theo hai chiều ng …"
+ },
+ {
+  "ma_cau": "T1080000001066",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=f(x)=40x-20$. Giá trị của $f(6)$ bằng:",
+  "lua_chon": [
+   "$f(6)=240$",
+   "$f(6)=220$",
+   "$f(6)=-20$",
+   "$f(6)=-560$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $f(6)$ là giá trị của hàm số tại $x=6$, nghĩa là thay $x$ bằng $6$ trong công thức.\n**Bước 1.** Đọc kí hiệu $f(6)$: đó là giá trị của $y=f(x)$ khi biến $x$ nhận giá trị $6$.\n**Bước 2.** Thay $x=6$ vào công thức $40x-20$, giữ nguyên thứ tự: nhân trước, trừ sau.\n**Bước 3.** Đối chiếu số tính được với bốn phương án.\n**Phần 2. Trình bày**\nThay $x=6$ vào $f(x)=40x-20$ ta được:\n$f(6)=40 \\cdot 6-20$\n$f(6)=240-20$\n$f(6)=220$\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000001059",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=\\dfrac{1}{2}x+3$. Giá trị $y$ cần điền vào ô trống $?$ trong bảng giá trị (khi $x=0$ thì $y=3$; khi $x=-6$ thì $y$ là ô trống) là",
+  "lua_chon": [
+   "$0$",
+   "$6$",
+   "$4$",
+   "$-6$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ô trống là giá trị của hàm số tại $x=-6$, nên chỉ cần thay $x=-6$ vào công thức của hàm số.\n**Bước 1.** Xác định ô trống nằm ở cột $x=-6$ và hàng $y=\\dfrac{1}{2}x+3$ của bảng.\n**Bước 2.** Thay $x=-6$ vào công thức, chú ý số âm phải đặt trong ngoặc khi nhân với $\\dfrac{1}{2}$.\n**Bước 3.** Tính tích rồi cộng với $3$, sau đó đối chiếu kết quả với bốn phương án.\n**Thử lại:** với $x=0$ công thức cho đúng $y=3$ như bảng đã ghi, nên công thức đọc đúng.\n**Phần 2. Trình bày**\nThay $x=-6$ vào $y=\\dfrac{1}{2}x+3$ ta được:\n$y=\\dfrac{1}{2}\\cdot(-6)+3$\n$y=-3+3$\n$y=0$\nVậy giá trị cần điền vào ô trống là $0$.\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001304",
+  "loai": "trac_nghiem",
+  "de": "Điểm $M$ trong mặt phẳng tọa độ $Oxy$ dưới đây có tọa độ:",
+  "lua_chon": [
+   "$(-1;1)$",
+   "$(-2;1)$",
+   "$(1;-1)$",
+   "$(1;-2)$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tọa độ của một điểm viết theo thứ tự (hoành độ; tung độ), mỗi số tìm được bằng cách hạ đường vuông góc xuống trục tương ứng.\n**Bước 1.** Từ điểm $M$ kẻ đường thẳng vuông góc với trục hoành; điểm cắt trục cho biết hoành độ, nhớ đếm đúng số đơn vị tính từ gốc $O$.\n**Bước 2.** Từ điểm $M$ kẻ đường thẳng vuông góc với trục tung; điểm cắt trục cho biết tung độ.\n**Bước 3.** Chú ý dấu: điểm nằm bên trái gốc $O$ thì hoành độ âm, nằm phía trên trục hoành thì tung độ dương; ghép hai số theo thứ tự (hoành độ; tung độ) rồi chọn phương án.\n**Phần 2. Trình bày**\nTừ $M$ hạ đường vuông góc xuống trục hoành, nó cắt trục tại điểm cách gốc $O$ hai đơn vị về bên trái nên hoàn …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001437",
+  "loai": "tu_luan",
+  "de": "Giá cước gọi ngoại mạng của nhà mạng Viettel là $1190$ đồng mỗi phút. Gọi $A$ là số tiền cần trả sau khi sử dụng $t$ (phút) gọi ngoại mạng bằng sim Viettel.\na) Viết công thức tính $A$ theo thời gian $t$ của cuộc gọi.\nb) $A$ có là hàm số của $t$ không?\nc) Tính cước cuộc gọi $15$ phút.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số tiền bằng giá cước mỗi phút nhân số phút; mỗi giá trị của $t$ cho đúng một giá trị của $A$ nên $A$ là hàm số của $t$.\n**Bước 1.** Ý a: viết số tiền phải trả bằng giá cước mỗi phút nhân với số phút gọi $t$.\n**Bước 2.** Ý b: nhớ định nghĩa hàm số: mỗi giá trị của $t$ xác định đúng một giá trị của $A$ thì $A$ là hàm số của $t$.\n**Bước 3.** Ý c: thay $t=15$ vào công thức ở ý a để tính cước cuộc gọi.\n**Phần 2. Trình bày**\na) Công thức tính $A$ theo $t$ là $A=1190t$ (đồng).\nb) Với mỗi giá trị của $t$ ta tính được đúng một giá trị tương ứng của $A$ theo công thức $A=1190t$ nên $A$ là hàm số của $t$.\nc) Với $t=15$ ta có $A=1190 \\cdot 15=17850$ (đồng).\nVậy cước  …"
+ },
+ {
+  "ma_cau": "T1080000001918",
+  "loai": "trac_nghiem",
+  "de": "Điểm $M$ nằm trên mặt phẳng tọa độ $Oxy$ (hình 1) có tọa độ là:",
+  "lua_chon": [
+   "$(2;-1)$",
+   "$(-1;2)$",
+   "$(1;-2)$",
+   "$(-2;0)$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tọa độ của một điểm viết theo thứ tự (hoành độ; tung độ), đọc bằng cách chiếu điểm xuống hai trục.\n**Bước 1.** Từ điểm $M$ nhìn đường nét đứt thẳng đứng, đường này vuông góc với trục $Ox$ và chỉ ra hoành độ của $M$.\n**Bước 2.** Từ điểm $M$ nhìn đường nét đứt nằm ngang, đường này vuông góc với trục $Oy$ và chỉ ra tung độ của $M$.\n**Bước 3.** Viết hai số vừa đọc thành cặp (hoành độ; tung độ) rồi đối chiếu với bốn phương án.\n**Phần 2. Trình bày**\nĐường nét đứt thẳng đứng từ $M$ cắt trục $Ox$ tại điểm có hoành độ $1$.\nĐường nét đứt nằm ngang từ $M$ cắt trục $Oy$ tại điểm có tung độ $-2$.\nVậy $M(1;-2)$.\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001191",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=f(x)=2x+1$.\na) Hãy tính $f(2)$.\nb) Tìm $x$ để $y=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $f(a)$ là giá trị của hàm số khi thay $x=a$; muốn tìm $x$ khi biết $y$ thì thay $y$ vào công thức rồi giải.\n**Bước 1.** Ý a: thay $x=2$ vào công thức của $f(x)$ và tính.\n**Bước 2.** Ý b: thay $y=3$ vào công thức $y=2x+1$ để có một đẳng thức chứa $x$.\n**Bước 3.** Ý b: chuyển vế rồi chia hai vế cho hệ số của $x$ để tìm $x$.\n**Phần 2. Trình bày**\na) $f(2)=2 \\cdot 2+1=5$\nb) Với $y=3$ ta có:\n$2x+1=3$\n$2x=3-1$\n$2x=2$\n$x=1$\nVậy $x=1$."
+ },
+ {
+  "ma_cau": "T1080000002030",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(7x+7)+3x(2x-1)-2x(3x+15)=-42$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc ở vế trái, các hạng tử $x^2$ đối nhau nên chỉ còn biểu thức bậc nhất theo $x$.\n**Bước 1.** Nhân phân phối để bỏ ngoặc ở vế trái, chú ý dấu trừ trước $2x$.\n**Bước 2.** Gộp các hạng tử đồng dạng và triệt tiêu các hạng tử $x^2$.\n**Bước 3.** Chuyển vế số hạng tự do rồi chia hai vế cho hệ số của $x$.\n**Phần 2. Trình bày**\n$(7x+7)+3x(2x-1)-2x(3x+15)=-42$\n$7x+7+6x^2-3x-6x^2-30x=-42$\n$-26x+7=-42$\n$-26x=-49$\n$x=\\dfrac{49}{26}$\nVậy $x=\\dfrac{49}{26}$."
+ },
+ {
+  "ma_cau": "T1080000001298",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(m-1)x+2$ ($m$ là tham số) có đồ thị là đường thẳng $(d)$.\na) Vẽ đồ thị hàm số trên với $m=2$.\nb) Tìm $m$ để đường thẳng $(d)$ song song với đường thẳng $y=-3x+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đồ thị hàm số bậc nhất là một đường thẳng nên chỉ cần hai điểm; hai đường thẳng $y=ax+b$ và $y=a'x+b'$ song song khi **$a=a'$ và $b\\ne b'$**.\n**Bước 1.** Ý a: thay $m=2$ vào để được hàm số cụ thể $y=ax+b$.\n**Bước 2.** Ý a: lập bảng giá trị với hai điểm dễ tính (cho $x=0$ và cho $y=0$), rồi vẽ đường thẳng đi qua hai điểm trên mặt phẳng toạ độ $Oxy$.\n**Bước 3.** Ý b: viết điều kiện song song: hệ số góc bằng nhau và tung độ gốc khác nhau.\n**Bước 4.** Ý b: giải điều kiện hệ số góc để tìm $m$, rồi kiểm tra điều kiện tung độ gốc khác nhau.\n**Phần 2. Trình bày**\na) Với $m=2$ ta có hàm số $y=x+2$.\nBảng giá trị:\nKhi $x=0$ thì $y=2$, ta được điểm $(0;2)$.\nKhi $x=-2$ …"
+ },
+ {
+  "ma_cau": "T1080000002439",
+  "loai": "tu_luan",
+  "de": "Giá cước điện thoại cố định của một hãng viễn thông bao gồm cước thuê bao là 22 000 đồng/tháng và cước gọi là 800 đồng/phút.\na) Lập công thức tính số tiền cước điện thoại $y$ (đồng) phải trả trong tháng khi gọi $x$ phút.\nb) Tính số tiền cước điện thoại phải trả khi gọi 75 phút.\nc) Nếu số tiền cước điện thoại phải trả là 94 000 đồng thì tổng tháng đó thuê bao đã gọi bao nhiêu phút?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số tiền phải trả bằng cước thuê bao cố định cộng với cước gọi tính theo số phút, nên $y$ là hàm số bậc nhất của $x$.\n**Bước 1.** Ý a: cước gọi trong tháng bằng đơn giá mỗi phút nhân với số phút $x$, rồi cộng cước thuê bao.\n**Bước 2.** Ý b: thay số phút gọi đã cho vào công thức vừa lập và tính.\n**Bước 3.** Ý c: thay $y$ bằng số tiền đã trả, rồi tìm $x$ bằng quy tắc chuyển vế (trừ cước thuê bao, rồi chia cho đơn giá).\n**Phần 2. Trình bày**\na) Công thức: $y=800x+22\\,000$ (đồng).\nb) Khi gọi $75$ phút, $x=75$:\n$y=800\\cdot 75+22\\,000=60\\,000+22\\,000=82\\,000$ (đồng).\nc) Khi số tiền phải trả là $94\\,000$ đồng, $y=94\\,000$:\n$800x+22\\,000=94\\,000$\n$800x=94\\,000-22\\, …"
+ },
+ {
+  "ma_cau": "T1080000002387",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $2(x-1)-3x$ nhận giá trị bằng 0 khi $x$ nhận giá trị là:",
+  "lua_chon": [
+   "$-2$",
+   "$2$",
+   "$1$",
+   "$-1$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn đa thức trước, rồi tìm $x$ để biểu thức bằng 0 bằng quy tắc chuyển vế.\n**Bước 1.** Bỏ ngoặc bằng cách nhân $2$ với từng hạng tử trong ngoặc.\n**Bước 2.** Thu gọn các hạng tử chứa $x$ để đa thức chỉ còn dạng bậc nhất.\n**Bước 3.** Cho đa thức bằng 0 rồi chuyển hạng tử tự do sang vế phải để tìm $x$.\n**Bước 4.** Đối chiếu giá trị tìm được với bốn phương án.\n**Phần 2. Trình bày**\n$2(x-1)-3x=2x-2-3x=-x-2$\nĐa thức bằng 0 khi $-x-2=0$\n$-x=2$\n$x=-2$\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001928",
+  "loai": "tu_luan",
+  "de": "Cốm được xem là đặc sản của Hà Nội, cốm được làm vào mùa thu, đây là thời điểm hạt lúa uống đủ dưỡng chất và căng mẩy, đủ độ để cho ra những hạt cốm non, thơm ngon và bổ dưỡng. Mỗi kg cốm có giá $220000$ đồng.\na) Viết công thức biểu thị số tiền $y$ (đồng) mà người mua phải trả khi mua $x$ kg cốm. Hỏi $y$ có phải là hàm số của $x$ không? Vì sao?\nb) Hãy tính số tiền mà người mua phải trả khi mua $1{,}2$ kg cốm.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số tiền bằng giá một kg nhân với số kg, và $y$ là hàm số của $x$ khi mỗi giá trị của $x$ cho đúng một giá trị của $y$.\n**Bước 1.** Ý a: lập công thức số tiền bằng đơn giá nhân với khối lượng cốm mua.\n**Bước 2.** Ý a: kiểm tra định nghĩa hàm số, mỗi giá trị của $x$ có xác định đúng một giá trị của $y$ hay không.\n**Bước 3.** Ý b: thay khối lượng cốm đã cho vào công thức vừa lập rồi tính số tiền.\n**Phần 2. Trình bày**\na) Số tiền phải trả khi mua $x$ kg cốm là:\n$y=220000x$ (đồng)\nVới mỗi giá trị của $x$ ta xác định được đúng một giá trị của $y$\nnên $y$ là hàm số của $x$.\nb) Khi $x=1{,}2$ thì:\n$y=220000\\cdot1{,}2=264000$ (đồng)\nVậy mua $1{,}2$ kg cốm phải trả $ …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001078",
+  "loai": "trac_nghiem",
+  "de": "Điểm $D$ nằm trên mặt phẳng tọa độ $Oxy$ (hình 1) có tọa độ là:",
+  "lua_chon": [
+   "$(2;-4)$",
+   "$(-2;4)$",
+   "$(-4;-2)$",
+   "$(-2;-4)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tọa độ của một điểm viết theo thứ tự (hoành độ; tung độ): hoành độ đọc trên trục $Ox$, tung độ đọc trên trục $Oy$.\n**Bước 1.** Từ điểm $D$ trên hình, theo đường nét đứt đi thẳng lên trục $Ox$ và đọc số mà đường đó gặp: đó là hoành độ của $D$.\n**Bước 2.** Từ $D$ đi ngang sang trục $Oy$ theo đường nét đứt còn lại và đọc số mà đường đó gặp: đó là tung độ của $D$.\n**Bước 3.** Viết hai số theo đúng thứ tự (hoành độ; tung độ) rồi chọn phương án trùng khớp, chú ý dấu của từng số.\n**Phần 2. Trình bày**\nTừ $D$ kẻ đường thẳng vuông góc với $Ox$, cắt $Ox$ tại điểm $-2$ nên hoành độ của $D$ là $-2$.\nTừ $D$ kẻ đường thẳng vuông góc với $Oy$, cắt $Oy$ tại điểm $-4$ nên  …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001307",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$: $x(x+2)-x^2=4$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức với đa thức để bỏ ngoặc thì hạng tử $x^2$ ở hai vế trừ nhau hết, chỉ còn một hạng tử chứa $x$.\n**Bước 1.** Nhân $x$ với từng hạng tử trong ngoặc để bỏ dấu ngoặc.\n**Bước 2.** Thu gọn vế trái: hai hạng tử bậc hai đối nhau nên triệt tiêu.\n**Bước 3.** Chuyển vế, chia hai vế cho hệ số của $x$ để tìm $x$.\n**Phần 2. Trình bày**\n$x(x+2)-x^2=4$\n$x^2+2x-x^2=4$\n$2x=4$\n$x=2$\nVậy $x=2$."
+ },
+ {
+  "ma_cau": "T1080000002043",
+  "loai": "tra_loi_ngan",
+  "de": "Bác Lan gửi tiết kiệm với số tiền $400$ triệu đồng vào một ngân hàng, kì hạn $12$ tháng và theo thể thức lãi kép. Nếu không rút tiền ra khỏi ngân hàng thì cứ sau mỗi năm, số tiền lãi sẽ được nhập làm vốn ban đầu để tính lãi cho năm tiếp theo. Giả sử lãi xuất cố định là $x\\%$/năm, $x>0$. Tính $x$ biết rằng sau $2$ năm gửi tiết kiệm bác Hoa nhận được số tiền (bao nhiêu gồm cả gốc lẫn lãi) là $449{,}44$ triệu đồng.",
+  "dap_an": "6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** sau mỗi năm số tiền nhân với $\\left(1+\\dfrac x{100}\\right)$, nên sau $2$ năm là $400\\left(1+\\dfrac x{100}\\right)^2$.\n**Bước 1.** Lập biểu thức số tiền sau $1$ năm rồi sau $2$ năm theo $x$.\n**Bước 2.** Cho biểu thức sau $2$ năm bằng $449{,}44$ rồi quy đồng để tìm $(100+x)^2$.\n**Bước 3.** Chuyển về hiệu hai bình phương để tìm $x$ rồi chọn giá trị thoả $x>0$.\n**Phần 2. Trình bày**\nSố tiền sau $1$ năm là $400\\left(1+\\dfrac x{100}\\right)$ (triệu đồng).\nSố tiền sau $2$ năm là $400\\left(1+\\dfrac x{100}\\right)^2$ (triệu đồng).\nTheo đề ta có:\n$400\\left(1+\\dfrac x{100}\\right)^2=449{,}44$\n$\\left(1+\\dfrac x{100}\\right)^2=1{,}1236$\n$\\left(\\dfrac{100+x}{100}\\right)^2=1{ …"
+ },
+ {
+  "ma_cau": "T1080000002026",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $4(x+2)-7(2x-1)+9(3x-4)=30$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc bằng cách nhân phân phối rồi gộp các hạng tử chứa $x$ và các số hạng tự do.\n**Bước 1.** Nhân phân phối để bỏ ngoặc ở vế trái, chú ý dấu trừ trước $7$.\n**Bước 2.** Gộp các hạng tử đồng dạng ở vế trái.\n**Bước 3.** Chuyển vế số hạng tự do rồi chia hai vế cho hệ số của $x$.\n**Phần 2. Trình bày**\n$4(x+2)-7(2x-1)+9(3x-4)=30$\n$4x+8-14x+7+27x-36=30$\n$17x-21=30$\n$17x=51$\n$x=3$\nVậy $x=3$."
+ },
+ {
+  "ma_cau": "T1080000001231",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $2(x-4)+5x=-9$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc, gom các hạng tử chứa $x$ lại, rồi chuyển vế để tìm $x$.\n**Bước 1.** Nhân $2$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n**Bước 2.** Cộng các hạng tử chứa $x$ ở vế trái thành một hạng tử.\n**Bước 3.** Chuyển hạng tử tự do sang vế phải (đổi dấu), rồi chia hai vế cho hệ số của $x$.\n**Phần 2. Trình bày**\n$2(x-4)+5x=-9$\n$2x-8+5x=-9$\n$7x-8=-9$\n$7x=-9+8$\n$7x=-1$\n$x=-\\dfrac{1}{7}$\nVậy $x=-\\dfrac{1}{7}$."
+ },
+ {
+  "ma_cau": "T1080000001064",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(1-m)x+m-1$ ($m$ là tham số, $m\\neq1$) có đồ thị hàm số là đường thẳng $(d)$.\na) Với giá trị nào của $m$ thì đồ thị hàm số đi qua điểm $M(2;1)$. Hãy vẽ đồ thị của hàm số trên với giá trị $m$ vừa tìm được.\nb) Tìm $m$ để đồ thị hàm số cắt trục tung tại điểm có tung độ bằng $-3$.\nc) Tìm điểm cố định mà đường thẳng $(d)$ luôn đi qua với mọi giá trị của $m$.\nd) Tìm $m$ để $(d)$ tạo với các trục toạ độ $Ox$, $Oy$ một tam giác có diện tích bằng $2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý c dùng đẳng thức đúng với mọi $m$, nên chỉ cần thử hai giá trị $m$ cụ thể rồi kiểm tra lại; ý d dùng giao điểm của $(d)$ với hai trục để tính diện tích tam giác vuông.\n**Bước 1.** Ý a và b: thay toạ độ điểm đã cho vào công thức hàm số để có một đẳng thức chỉ chứa $m$ rồi tìm $m$; ở ý b điểm cần dùng là $(0;-3)$ vì nó nằm trên trục tung.\n**Bước 2.** Ý a (vẽ): thay $m$ vừa tìm để được hàm số cụ thể, lập bảng giá trị hai điểm rồi nối thành đường thẳng.\n**Bước 3.** Ý c: điểm cố định có toạ độ không đổi dù $m$ lấy giá trị nào, nên thay hai giá trị $m$ khác $1$ vào công thức để tìm toạ độ, rồi thử lại với $m$ tuỳ ý.\n**Bước 4.** Ý d: tìm giao điểm của $(d)$ với …"
+ },
+ {
+  "ma_cau": "T1080000002381",
+  "loai": "tra_loi_ngan",
+  "de": "Khu vườn nhà bác Xuân có dạng hình vuông. Bác Xuân muốn dành một mảnh đất hình chữ nhật ở góc khu vườn để trồng rau. Biết diện tích của mảnh đất không trồng rau bằng $475\\,m^2$. Tính độ dài cạnh $x$ (m) của khu vườn đó.",
+  "dap_an": "25",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích phần không trồng rau bằng diện tích cả vườn trừ diện tích mảnh trồng rau; mảnh trồng rau có hai cạnh viết được theo $x$.\n**Bước 1.** Đọc hình để tìm hai cạnh của mảnh rau: mỗi cạnh bằng $x$ trừ đi đoạn nằm ngoài mảnh rau trên cạnh đó.\n**Bước 2.** Lập đẳng thức: diện tích vườn trừ diện tích mảnh rau bằng $475$.\n**Bước 3.** Khai triển, các hạng tử $x^2$ triệt tiêu, còn lại biểu thức bậc nhất của $x$.\n**Bước 4.** Giải ra $x$ và đối chiếu điều kiện $x$ phải lớn hơn $15$.\n**Phần 2. Trình bày**\nKhu vườn hình vuông cạnh $x$ (m), điều kiện $x>15$, nên diện tích là $x^2$ ($m^2$).\nMảnh đất trồng rau là hình chữ nhật có hai cạnh là $x-15$ (m) và $x-10$ (m), …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001559",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^2+x(1-x)+2x+1=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân $x$ vào ngoặc thì $x^2$ triệt tiêu, còn lại một biểu thức bậc nhất.\n**Bước 1.** Nhân đơn thức $x$ với $(1-x)$ để bỏ ngoặc.\n**Bước 2.** Thu gọn các hạng tử đồng dạng ở vế trái.\n**Bước 3.** Chuyển vế rồi chia cho hệ số của $x$.\n**Phần 2. Trình bày**\n$x^2+x(1-x)+2x+1=0$\n$x^2+x-x^2+2x+1=0$\n$3x+1=0$\n$3x=-1$\n$x=\\dfrac{-1}{3}$\nVậy $x=\\dfrac{-1}{3}$."
+ },
+ {
+  "ma_cau": "T1080000001366",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $f(x)=-x^2+1$, giá trị của hàm số tại $x=-3$ là:",
+  "lua_chon": [
+   "$10$",
+   "$-8$",
+   "$-10$",
+   "$8$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** giá trị của hàm số tại $x=-3$ là kết quả của biểu thức $f(x)$ khi thay $x$ bằng $-3$; số âm thay vào phải đặt trong ngoặc.\n**Bước 1.** Thay $x=-3$ vào biểu thức $-x^2+1$, viết số $-3$ trong ngoặc.\n**Bước 2.** Tính luỹ thừa của $(-3)$ trước: luỹ thừa bậc chẵn của số âm là số dương.\n**Bước 3.** Giữ nguyên dấu trừ đứng trước $x^2$ trong biểu thức, rồi cộng với $1$.\n**Chú ý:** dấu trừ trong $-x^2$ là dấu của cả luỹ thừa, không nằm trong luỹ thừa; viết nhầm $-3^2$ cho $(-3)^2$ là lỗi hay gặp.\n**Phần 2. Trình bày**\n$f(-3)=-(-3)^2+1$\n$=-9+1$\n$=-8$\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000001153",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $4(x+2)-3x-6=0$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc, thu gọn vế trái rồi chuyển vế để tìm $x$.\n**Bước 1.** Nhân $4$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n**Bước 2.** Gom các hạng tử chứa $x$ và các số hạng tự do ở vế trái.\n**Bước 3.** Chuyển số hạng tự do sang vế phải (đổi dấu) để tìm $x$.\n**Phần 2. Trình bày**\n$4(x+2)-3x-6=0$\n$4x+8-3x-6=0$\n$x+2=0$\n$x=-2$\nVậy $x=-2$."
+ },
+ {
+  "ma_cau": "T1080000001077",
+  "loai": "trac_nghiem",
+  "de": "Trong các hàm số sau, hàm số bậc nhất là:",
+  "lua_chon": [
+   "$y=0x+4$",
+   "$y=2x-1$",
+   "$y=-3x^2+5$",
+   "$y=\\dfrac{5}{x}+2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hàm số bậc nhất có dạng $y=ax+b$ với $a\\ne 0$, nghĩa là $x$ chỉ có mũ 1, không nằm ở mẫu và hệ số của $x$ khác 0.\n**Bước 1.** Nhắc lại định nghĩa: hàm số bậc nhất là hàm số cho bởi công thức $y=ax+b$, trong đó $a$, $b$ là các số cho trước và $a\\ne 0$.\n**Bước 2.** Với mỗi phương án, kiểm tra biến $x$ có xuất hiện đúng dạng \"một số nhân $x$, cộng một số\" hay không (loại mũ khác 1, biến ở mẫu).\n**Bước 3.** Với phương án có dạng $ax+b$, kiểm tra thêm hệ số $a$ có khác 0 không rồi mới kết luận.\n**Chú ý:** $y=0x+4$ trông giống dạng $ax+b$ nhưng $a=0$, thực chất là hàm hằng.\n**Phần 2. Trình bày**\n$y=0x+4$ có $a=0$ nên không phải hàm số bậc nhất.\n$y=-3x^2+5$ chứa  …"
+ },
+ {
+  "ma_cau": "T1080000001601",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $2x(3x+5)-x(6x-1)=33$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các hạng tử $6x^2$ trong hai tích đối nhau nên triệt tiêu, chỉ còn một biểu thức bậc nhất.\n**Bước 1.** Nhân đơn thức với từng hạng tử trong ngoặc ở cả hai tích.\n**Bước 2.** Bỏ ngoặc, chú ý dấu trừ đứng trước tích thứ hai, rồi thu gọn vế trái.\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm $x$.\n**Phần 2. Trình bày**\n$2x(3x+5)-x(6x-1)=33$\n$6x^2+10x-6x^2+x=33$\n$11x=33$\n$x=3$\nVậy $x=3$."
+ },
+ {
+  "ma_cau": "T1080000001185",
+  "loai": "trac_nghiem",
+  "de": "Trong các hàm số sau hàm số nào là hàm số bậc nhất?",
+  "lua_chon": [
+   "$y=x+3$.",
+   "$y=0x+5$.",
+   "$y=-2x^2+4$.",
+   "$y=\\dfrac{x+2}{x-6}$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hàm số bậc nhất có dạng $y=ax+b$ với **$a\\ne 0$**, và biến $x$ chỉ có luỹ thừa bậc 1, không nằm ở mẫu.\n**Bước 1.** Nhắc lại dạng tổng quát $y=ax+b$ và điều kiện của hệ số $a$.\n**Bước 2.** Với từng phương án, xác định $a$ và $b$ hoặc chỉ ra vì sao không đưa được về dạng đó (có $x^2$, có $x$ ở mẫu).\n**Bước 3.** Kiểm tra điều kiện $a\\ne 0$ ở phương án còn lại rồi kết luận.\n**Phần 2. Trình bày**\n$y=0x+5$ có $a=0$ nên không phải hàm số bậc nhất.\n$y=-2x^2+4$ có $x^2$ nên không có dạng $y=ax+b$.\n$y=\\dfrac{x+2}{x-6}$ có biến $x$ ở mẫu nên không có dạng $y=ax+b$.\n$y=x+3$ có $a=1\\ne 0$, $b=3$ nên là hàm số bậc nhất.\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001291",
+  "loai": "trac_nghiem",
+  "de": "Trong các hàm số sau, hàm số nào là hàm số bậc nhất?",
+  "lua_chon": [
+   "$y=4$.",
+   "$y=\\sqrt{x}+3$.",
+   "$y=\\dfrac{x-3}{4}$.",
+   "$y=\\dfrac{x+5}{x-6}$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hàm số bậc nhất có dạng $y=ax+b$ với $a\\ne0$, trong đó vế phải là biểu thức bậc nhất của $x$ (không có $x$ ở dưới dấu căn hay ở mẫu).\n**Bước 1.** Nhắc lại dạng $y=ax+b$ và điều kiện hệ số $a$ khác 0.\n**Bước 2.** Với từng phương án, thử đưa vế phải về dạng $ax+b$; phương án nào không đưa được thì loại.\n**Bước 3.** Với phương án còn lại, đọc ra $a$ và $b$ rồi kiểm tra $a\\ne0$.\n**Chú ý:** $\\dfrac{x-3}{4}$ có biến ở tử và mẫu là số 4, nên vẫn là biểu thức bậc nhất của $x$.\n**Phần 2. Trình bày**\n$y=4$ có $a=0$ nên không phải hàm số bậc nhất.\n$y=\\sqrt{x}+3$ có $x$ dưới dấu căn nên không có dạng $ax+b$.\n$y=\\dfrac{x+5}{x-6}$ có $x$ ở mẫu nên không có dạng $ax+b$.\n …"
+ },
+ {
+  "ma_cau": "T1080000001292",
+  "loai": "trac_nghiem",
+  "de": "Điểm nằm trên trục hoành sẽ có tung độ là bao nhiêu?",
+  "lua_chon": [
+   "$-1$",
+   "$1$",
+   "$0$",
+   "$5$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trục hoành là trục $Ox$, mọi điểm trên đó đều **không cao hơn cũng không thấp hơn trục hoành**.\n**Bước 1.** Nhắc lại: trong mặt phẳng toạ độ, tung độ của điểm là toạ độ theo trục $Oy$ (số chỉ độ cao so với trục hoành).\n**Bước 2.** Hình dung một điểm nằm đúng trên trục hoành thì nó cao hơn hay thấp hơn trục hoành bao nhiêu.\n**Bước 3.** Chọn phương án phù hợp.\n**Phần 2. Trình bày**\nĐiểm nằm trên trục hoành có dạng $(a;0)$.\nVậy tung độ của điểm đó bằng $0$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002027",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $2(5x-8)-3(4x-5)=4(3x-4)+11$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc ở cả hai vế rồi chuyển các hạng tử chứa $x$ về một vế.\n**Bước 1.** Nhân phân phối để bỏ ngoặc ở vế trái và vế phải.\n**Bước 2.** Gộp các hạng tử đồng dạng ở mỗi vế.\n**Bước 3.** Chuyển vế để dồn $x$ về một bên rồi chia hai vế cho hệ số của $x$.\n**Phần 2. Trình bày**\n$2(5x-8)-3(4x-5)=4(3x-4)+11$\n$10x-16-12x+15=12x-16+11$\n$-2x-1=12x-5$\n$-2x-12x=-5+1$\n$-14x=-4$\n$x=\\dfrac27$\nVậy $x=\\dfrac27$."
+ },
+ {
+  "ma_cau": "T1080000001619",
+  "loai": "tu_luan",
+  "de": "Cửa hàng A thực hiện chương trình giảm giá cho khách hàng mua sỉ tập vở học sinh loại thùng 100 quyển/thùng như sau: Nếu mua 1 thùng thì giảm $5\\%$ so với giá niêm yết. Nếu mua 2 thùng thì thùng thứ nhất giảm $5\\%$ còn thùng thứ hai được giảm $10\\%$ so với giá niêm yết. Nếu mua 3 thùng trở lên thì ngoài hai thùng đầu được hưởng chương trình giảm giá như trên thì từ thùng thứ ba trở đi mỗi thùng sẽ được giảm $20\\%$ so với giá niêm yết. Biết giá niêm yết của mỗi thùng tập loại 100 quyển/thùng là 450 000 đồng.\na) Anh Tùng mua 5 thùng tập loại 100 quyển/thùng ở cửa hàng A thì sẽ phải trả bao nhiêu tiền?\nb) Cửa hàng B lại có hình thức giảm giá khác cho loại thùng tập nêu trên là: nếu mua từ 3 thùng trở lên thì sẽ giảm $14\\%$ cho mỗi thùng. Nếu anh Tùng mua 5 thùng tập thì nên mua ở cửa hàng nào để số tiền phải trả là ít hơn? Biết giá niêm yết ở hai cửa hàng là bằng nhau.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi thùng được giảm theo thứ tự của nó, nên phải tính riêng tiền của từng nhóm thùng rồi cộng lại, không áp một mức giảm cho cả đơn hàng.\n**Bước 1.** Ý a: chia 5 thùng thành ba nhóm theo đề bài: thùng thứ nhất (giảm $5\\%$), thùng thứ hai (giảm $10\\%$) và ba thùng còn lại (mỗi thùng giảm $20\\%$).\n**Bước 2.** Với mỗi nhóm, tiền phải trả bằng giá niêm yết nhân với phần trăm còn phải trả (100% trừ đi mức giảm) rồi nhân với số thùng của nhóm đó; cộng ba kết quả lại.\n**Bước 3.** Ý b: ở cửa hàng B cả 5 thùng cùng được giảm một mức, nên tiền phải trả bằng số thùng nhân giá niêm yết nhân với $(100\\%-14\\%)$.\n**Bước 4.** So sánh hai số tiền vừa tính để kết luận nên m …"
+ },
+ {
+  "ma_cau": "T1080000001294",
+  "loai": "trac_nghiem",
+  "de": "Hệ số góc của đường thẳng $y=-3x+5$ là:",
+  "lua_chon": [
+   "$5$",
+   "$-3x$",
+   "$3$",
+   "$-3$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đường thẳng $y=ax+b$ có hệ số góc là $a$ — **hệ số đứng trước $x$**, kể cả dấu.\n**Bước 1.** Đối chiếu đường thẳng đã cho với dạng $y=ax+b$.\n**Bước 2.** Đọc hệ số $a$ đứng trước $x$, nhớ lấy cả dấu của nó.\n**Bước 3.** Loại phương án có chứa biến $x$ và phương án là hệ số tự do.\n**Phần 2. Trình bày**\nĐường thẳng $y=-3x+5$ có dạng $y=ax+b$ với $a=-3$, $b=5$.\nVậy hệ số góc của đường thẳng là $-3$.\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001226",
+  "loai": "trac_nghiem",
+  "de": "Hàm số $y=ax+b$ không là hàm số bậc nhất khi",
+  "lua_chon": [
+   "$a=0$",
+   "$a\\ne 0$.",
+   "$a>0$.",
+   "$a<0$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hàm số $y=ax+b$ là hàm số bậc nhất khi và chỉ khi hệ số $a$ **khác 0**.\n**Bước 1.** Nhắc lại định nghĩa: hàm số bậc nhất có dạng $y=ax+b$ với $a$, $b$ là hai số cho trước và $a\\ne 0$.\n**Bước 2.** Đề hỏi khi nào **không** phải hàm số bậc nhất, tức là điều kiện của $a$ bị vi phạm.\n**Bước 3.** Chọn phương án nêu giá trị của $a$ làm điều kiện của định nghĩa không còn đúng.\n**Phần 2. Trình bày**\nHàm số $y=ax+b$ là hàm số bậc nhất khi $a\\ne 0$.\nDo đó hàm số không là hàm số bậc nhất khi $a=0$ (lúc đó công thức chỉ còn $y=b$).\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001380",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x(x^2+2)-x^3=8$",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức vào ngoặc ở vế trái, hạng tử $x^3$ triệt tiêu nên chỉ còn lại một hạng tử bậc nhất.\n**Bước 1.** Nhân $x$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n**Bước 2.** Thu gọn vế trái: hai hạng tử bậc ba đối nhau sẽ mất đi.\n**Bước 3.** Chuyển các số sang một vế (quy tắc chuyển vế) rồi chia hai vế cho hệ số của $x$.\n**Phần 2. Trình bày**\n$x(x^2+2)-x^3=8$\n$x^3+2x-x^3=8$\n$2x=8$\n$x=8:2$\n$x=4$\nVậy $x=4$."
+ },
+ {
+  "ma_cau": "T1080000001405",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $3x(x-5)-x(3x-7)=16$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức với đa thức để bỏ ngoặc, các hạng tử bậc hai sẽ triệt tiêu và chỉ còn bậc nhất.\n**Bước 1.** Nhân $3x$ và $x$ với từng hạng tử trong ngoặc tương ứng, chú ý dấu trừ đứng trước $x(3x-7)$.\n**Bước 2.** Thu gọn các hạng tử đồng dạng ở vế trái.\n**Bước 3.** Chuyển các hạng tử và chia hai vế cho hệ số của $x$ để tìm $x$.\n**Phần 2. Trình bày**\n$3x(x-5)-x(3x-7)=16$\n$3x^2-15x-3x^2+7x=16$\n$-8x=16$\n$x=16:(-8)$\n$x=-2$\nVậy $x=-2$."
+ },
+ {
+  "ma_cau": "T1080000001311",
+  "loai": "tu_luan",
+  "de": "Giá cước điện thoại cố định của một hãng viễn thông bao gồm cước thuê bao là $22\\,000$ đồng/tháng và cước gọi là $800$ đồng/phút.\na) Viết công thức tính số tiền cước điện thoại $y$ (đồng) phải trả trong tháng khi gọi $x$ phút.\nb) Tính số tiền cước điện thoại phải trả khi gọi $75$ phút.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tổng tiền = tiền cố định hằng tháng + tiền gọi; tiền gọi tỉ lệ với số phút nên bằng đơn giá nhân số phút.\n**Bước 1.** Ý a: tách tiền phải trả làm hai phần, phần cố định không phụ thuộc số phút và phần thay đổi theo số phút gọi $x$.\n**Bước 2.** Ý a: viết phần thay đổi bằng đơn giá mỗi phút nhân $x$, rồi cộng với phần cố định để được công thức $y$ theo $x$.\n**Bước 3.** Ý b: thay số phút đã cho vào công thức ở ý a rồi tính, nhớ ghi đơn vị đồng.\n**Phần 2. Trình bày**\na) Số tiền cước gọi trong tháng là $800x$ (đồng).\nSố tiền cước điện thoại phải trả là:\n$y=800x+22\\,000$ (đồng).\nb) Khi gọi $75$ phút thì $x=75$, ta có:\n$y=800 \\cdot 75+22\\,000$\n$=60\\,000+22\\,000$\n …"
+ },
+ {
+  "ma_cau": "T1080000002029",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $5(3x+5)-4(2x-3)=5x+3(2x+12)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc ở cả hai vế rồi chuyển các hạng tử chứa $x$ về một vế.\n**Bước 1.** Nhân phân phối để bỏ ngoặc ở vế trái và vế phải.\n**Bước 2.** Gộp các hạng tử đồng dạng ở mỗi vế.\n**Bước 3.** Chuyển vế để dồn $x$ về một bên rồi chia hai vế cho hệ số của $x$.\n**Phần 2. Trình bày**\n$5(3x+5)-4(2x-3)=5x+3(2x+12)$\n$15x+25-8x+12=5x+6x+36$\n$7x+37=11x+36$\n$37-36=11x-7x$\n$1=4x$\n$x=\\dfrac14$\nVậy $x=\\dfrac14$."
+ },
+ {
+  "ma_cau": "T1080000002283",
+  "loai": "tu_luan",
+  "de": "Giá niêm yết của một chiếc TIVI là $12\\,000\\,000$ đ. Nhân dịp khai trương cửa hàng khuyến mãi giảm giá $10\\%$. Hỏi giá TIVI sau khi giảm là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** giảm giá $10\\%$ nghĩa là chỉ phải trả $100\\%-10\\%=90\\%$ giá niêm yết.\n**Bước 1.** Tính số tiền được giảm bằng $10\\%$ của giá niêm yết, hoặc tính ngay phần trăm còn phải trả.\n**Bước 2.** Trừ số tiền giảm khỏi giá niêm yết (hoặc nhân giá niêm yết với phần trăm còn phải trả).\n**Bước 3.** Kiểm tra bằng cách làm theo cách còn lại để hai kết quả khớp nhau.\n**Phần 2. Trình bày**\nSố tiền được giảm là: $12\\,000\\,000 \\cdot 10\\%=1\\,200\\,000$ (đồng).\nGiá TIVI sau khi giảm là: $12\\,000\\,000-1\\,200\\,000=10\\,800\\,000$ (đồng).\nVậy giá TIVI sau khi giảm là $10\\,800\\,000$ đồng."
+ },
+ {
+  "ma_cau": "T1080000002028",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $3x(x-2)-3(x^2+1)=x^2+1-x(x-2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc ở cả hai vế, các hạng tử bậc hai triệt tiêu nên còn biểu thức bậc nhất theo $x$.\n**Bước 1.** Nhân phân phối để bỏ ngoặc ở cả hai vế.\n**Bước 2.** Gộp các hạng tử đồng dạng và triệt tiêu các hạng tử $x^2$ đối nhau.\n**Bước 3.** Chuyển vế rồi chia hai vế cho hệ số của $x$.\n**Phần 2. Trình bày**\n$3x(x-2)-3(x^2+1)=x^2+1-x(x-2)$\n$3x^2-6x-3x^2-3=x^2+1-x^2+2x$\n$-6x-3=2x+1$\n$-6x-2x=1+3$\n$-8x=4$\n$x=-\\dfrac12$\nVậy $x=-\\dfrac12$."
+ },
+ {
+  "ma_cau": "T1080000001622",
+  "loai": "tu_luan",
+  "de": "Bà Mai có 2 tỉ đồng tiền mặt.\na) Bà Mai muốn mang số tiền đó đi gửi tiết kiệm trong 3 năm, kì hạn gửi 1 năm với lãi suất $5{,}8\\%$ mỗi năm. Tính số tiền cả gốc lẫn lãi bà Mai được nhận sau 3 năm (giả thiết lãi suất của ngân hàng trong 3 năm không đổi và ngân hàng tính lãi theo thể thức lãi kép theo kì).\nb) Con trai của bà Mai khuyên bà nên vay ngân hàng 1,5 tỉ đồng bù vào số tiền hiện có để mua một căn hộ chung cư trị giá 3,5 tỉ đồng. Hiện lãi suất cho vay của ngân hàng đang là $10{,}5\\%$ một năm và tiền lãi vay mỗi năm được gộp vào tiền gốc để tính lãi cho năm tiếp theo. Sau 3 năm tính từ lúc kí hợp đồng vay tiền bà Mai phải trả cả gốc lẫn lãi bao nhiêu tiền?\nc) Sau ba năm giá trị căn hộ chung cư của bà Mai tăng $18\\%$ và trong 3 năm đó bà Mai đã cho thuê căn hộ trong thời gian 34 tháng với giá thuê 12 triệu đồng mỗi tháng. Tính xem trong hai phương án mang tiền đi gửi tiết kiệm và vay tiền để mua chung cư thì phương án nào bà Mai có lợi hơn và lợi hơn bao nhiêu tiền?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cả tiền gửi lẫn tiền vay đều tính lãi kép theo năm nên dùng cùng một công thức; ý c so sánh số tiền bà Mai thực sự có sau 3 năm ở hai phương án.\n**Bước 1.** Ý a và ý b: nhân vốn với $(1+r)^3$, trong đó $r$ là lãi suất gửi ở ý a và là lãi suất vay ở ý b.\n**Bước 2.** Ý c, phương án gửi tiết kiệm: tài sản sau 3 năm chính là số tiền gốc lẫn lãi đã tính ở ý a.\n**Bước 3.** Ý c, phương án vay mua chung cư: tài sản sau 3 năm là giá căn hộ sau khi tăng giá, cộng tiền cho thuê 34 tháng, rồi trừ đi số tiền gốc lẫn lãi phải trả ngân hàng ở ý b.\n**Bước 4.** Lấy hiệu hai tài sản để biết phương án nào lợi hơn và lợi hơn bao nhiêu.\n**Phần 2. Trình bày**\na) Số tiền bà Mai  …"
+ },
+ {
+  "ma_cau": "T1080000002435",
+  "loai": "tu_luan",
+  "de": "Cho hình vẽ bên.\na) Hãy viết tọa độ điểm $A$, $B$ trong hình bên.\nb) Xác định điểm $C(0;-2)$ và $D(-1;0)$ trên mặt phẳng tọa độ $Oxy$ được vẽ trong hình bên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** toạ độ của điểm là cặp số (hoành độ; tung độ), đọc hoành độ trên trục $Ox$ và tung độ trên trục $Oy$.\n**Bước 1.** Ý a: từ mỗi điểm kẻ đường vuông góc xuống trục $Ox$ để đọc hoành độ, và sang trục $Oy$ để đọc tung độ.\n**Bước 2.** Ý a: viết toạ độ theo thứ tự hoành độ trước, tung độ sau.\n**Bước 3.** Ý b: với mỗi điểm, nhìn hoành độ rồi tung độ để biết điểm nằm trên trục nào hoặc ở góc phần tư nào.\n**Bước 4.** Ý b: đếm số đơn vị từ gốc $O$ theo hướng đúng dấu rồi đánh dấu điểm.\n**Phần 2. Trình bày**\na) Điểm $A$ có hoành độ $2$ và tung độ $-3$ nên $A(2;-3)$.\nĐiểm $B$ có hoành độ $-2$ và tung độ $1$ nên $B(-2;1)$.\nb) Điểm $C(0;-2)$ có hoành độ bằng $0$ nên nằm  …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001620",
+  "loai": "tu_luan",
+  "de": "Ngân hàng thường tính lãi suất cho khách hàng theo thể thức lãi kép định kì, tức là nếu đến kì hạn người gửi không rút lãi ra thì tiền lãi được tính vào vốn của kì hạn kế tiếp.\na) Chị Mai gửi 300 triệu vào ngân hàng A với kì hạn 1 năm, lãi suất $5\\%$ một năm. Sau 3 năm chị Mai lĩnh cả gốc lẫn lãi bao nhiêu tiền?\nb) Ông Hùng gửi 200 triệu vào ngân hàng B, kì hạn 1 năm. Sau hai năm ông Hùng lĩnh cả gốc lẫn lãi được $221{,}3408$ triệu đồng. Tính lãi suất của ngân hàng B.\nc) Cùng thời điểm ông Hùng gửi tiền, anh Quyết cũng gửi một số tiền vào ngân hàng B, kì hạn 1 năm. Sau 3 năm anh Quyết lĩnh cả gốc lẫn lãi được $407{,}4884128$ triệu đồng. Hỏi ban đầu anh Quyết mang gửi bao nhiêu tiền? (Giả sử lãi suất ngân hàng không đổi trong suốt quá trình gửi)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lãi kép nghĩa là mỗi năm tiền lãi nhập vào vốn, nên sau mỗi năm số tiền được nhân thêm cùng một hệ số $(1+r)$.\n**Bước 1.** Lập quy luật: sau 1 năm có $A(1+r)$, sau 2 năm có $A(1+r)^2$, sau 3 năm có $A(1+r)^3$, trong đó $A$ là vốn ban đầu và $r$ là lãi suất mỗi năm.\n**Bước 2.** Ý a: thay $A$, $r$ đã biết vào công thức với số mũ bằng số năm gửi để tính tiền cả gốc lẫn lãi.\n**Bước 3.** Ý b: thay vốn, số tiền nhận được vào công thức rồi tính $(1+r)^2$; số này là bình phương của một số thập phân quen thuộc nên lấy căn bậc hai để tìm $1+r$.\n**Bước 4.** Ý c: dùng lãi suất vừa tìm ở ý b (cùng ngân hàng B), tính $(1+r)^3$ rồi chia số tiền nhận được cho hệ số đó để  …"
+ },
+ {
+  "ma_cau": "T1080000001209",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $3(x-2)-2x+16=0$",
+  "dap_an": "-10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc bằng tính chất phân phối, thu gọn vế trái rồi chuyển vế để tìm $x$.\n**Bước 1.** Nhân $3$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n**Bước 2.** Gộp các hạng tử chứa $x$ và gộp các số hạng tự do ở vế trái.\n**Bước 3.** Chuyển số hạng tự do sang vế phải (đổi dấu) để tìm $x$.\n**Phần 2. Trình bày**\n$3(x-2)-2x+16=0$\n$3x-6-2x+16=0$\n$x+10=0$\n$x=-10$\nVậy $x=-10$."
+ },
+ {
+  "ma_cau": "T1080000001623",
+  "loai": "tu_luan",
+  "de": "Anh An vừa tốt nghiệp trường đại học kinh tế. Khi đến phỏng vấn tại một công ty nước ngoài danh tiếng, người quản lý nhân sự sau khi hỏi những câu hỏi liên quan đến công việc, anh An đều vượt qua xuất sắc. Cuối cùng người quản lý đưa ra bản hợp đồng với thời hạn 5 năm với 2 phương án nhận lương như sau:\nPhương án 1: Nhân viên sẽ nhận 36 000 USD cho năm làm việc đầu tiên và kể từ năm thứ hai, mức lương sẽ được tăng thêm 3 000 USD mỗi năm.\nPhương án 2: Nhân viên sẽ nhận 7 000 USD cho quý đầu tiên và kể từ quý làm việc thứ hai mức lương sẽ tăng thêm 500 USD (1 quý = 3 tháng).\nAnh An nên chọn phương án nào thì có lợi hơn?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** so sánh tổng tiền lương nhận được trong cả 5 năm ở hai phương án, trong đó mỗi lần tăng lương đều cộng thêm một số tiền cố định.\n**Bước 1.** Phương án 1: liệt kê lương từng năm trong 5 năm (năm đầu rồi cộng thêm mức tăng mỗi năm), sau đó cộng 5 số lại.\n**Bước 2.** Phương án 2: đổi 5 năm ra số quý, rồi viết lương quý đầu và lương quý cuối (quý đầu cộng thêm mức tăng nhân với số lần tăng).\n**Bước 3.** Cộng 20 số hạng của phương án 2 bằng cách ghép cặp đầu với cuối, vì mỗi cặp như vậy có cùng một tổng.\n**Bước 4.** So sánh hai tổng để chọn phương án có lợi hơn.\n**Phần 2. Trình bày**\nPhương án 1: lương các năm lần lượt là $36\\,000$; $39\\,000$; $42\\,000$; $45\\,0 …"
+ },
+ {
+  "ma_cau": "T1080000001345",
+  "loai": "tu_luan",
+  "de": "Dừa sáp là một trong những đặc sản lạ, quý hiếm và có giá trị dinh dưỡng cao, thường được trồng ở Bến Tre hoặc Trà Vinh. Giá bán mỗi quả dừa sáp là $150\\,000$ đồng.\na) Viết công thức biểu thị số tiền $y$ (đồng) mà người mua phải trả khi mua $x$ quả dừa sáp.\nb) Tính số tiền mà người mua phải trả khi mua $20$ quả dừa sáp?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số tiền = **giá một quả nhân với số quả**, nên $y$ là hàm số bậc nhất của $x$ dạng $y=ax$.\n**Bước 1.** Ý a: xác định đại lượng thay đổi $x$ (số quả) và hệ số không đổi (giá mỗi quả).\n**Bước 2.** Ý a: số tiền bằng giá mỗi quả nhân với số quả, viết thành công thức $y=\\dots$.\n**Bước 3.** Ý b: thay $x=20$ vào công thức ở ý a rồi tính.\n**Phần 2. Trình bày**\na) Số tiền phải trả khi mua $x$ quả dừa sáp là:\n$y=150\\,000x$ (đồng).\nb) Khi mua $20$ quả dừa sáp, thay $x=20$ vào công thức ở ý a:\n$y=150\\,000 \\cdot 20=3\\,000\\,000$ (đồng).\nVậy phải trả $3\\,000\\,000$ đồng."
+ },
+ {
+  "ma_cau": "T1080000001074",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng thu mua gạo cho biết: Giá nhập vào của $1$ kg gạo tám Hải hậu là $20\\,000$ đồng. Gọi $y$ (đồng) là số tiền cửa hàng phải trả để nhập $x$ (kg) gạo tám Hải hậu.\n1) Em hãy viết công thức biểu thị số tiền $y$ (đồng) theo $x$ (kg). Hỏi $y$ có phải là hàm số của $x$ không? Vì sao?\n2) Biết cửa hàng đó phải trả số tiền $19\\,800\\,000$ đồng để nhập gạo tám Hải hậu. Hỏi cửa hàng đã thu mua được bao nhiêu ki-lô-gam gạo tám Hải hậu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số tiền bằng đơn giá nhân số ki-lô-gam; còn ý 2 là biết $y$ và đi tìm $x$ từ công thức ở ý 1.\n**Bước 1.** Ý 1: lập công thức bằng cách lấy giá của $1$ kg nhân với số ki-lô-gam $x$.\n**Bước 2.** Ý 1: kiểm tra định nghĩa hàm số — mỗi giá trị của $x$ có xác định được đúng một giá trị của $y$ hay không.\n**Bước 3.** Ý 2: thay số tiền đã cho vào vị trí của $y$ trong công thức.\n**Bước 4.** Ý 2: tìm $x$ bằng quy tắc tìm thừa số chưa biết (lấy tích chia cho thừa số đã biết), rồi trả lời kèm đơn vị.\n**Phần 2. Trình bày**\n1) Số tiền phải trả để nhập $x$ (kg) gạo là:\n$y=20\\,000x$ (đồng), với $x>0$.\nMỗi giá trị của $x$ ta tính được đúng một giá trị tương ứng của $y$ nên …"
+ },
+ {
+  "ma_cau": "T1080000001621",
+  "loai": "tu_luan",
+  "de": "Ngân hàng thường tính lãi suất cho khách hàng theo thể thức lãi kép định kì, tức là nếu đến kì hạn người gửi không rút lãi ra thì tiền lãi được tính vào vốn của kì hạn kế tiếp.\na) Bà Ngọc gửi 250 triệu vào ngân hàng, kì hạn 3 tháng với lãi suất $4{,}6\\%$/năm. Hỏi sau 2 năm bà Ngọc lĩnh cả gốc lẫn lãi được bao nhiêu tiền?\nb) Anh Minh lên kế hoạch đầu tư 700 triệu đồng để kinh doanh. Biết rằng lãi suất ngân hàng niêm yết vào ngày 1/1/2025 là $4{,}8\\%$ cho kì hạn 1 năm. Nếu anh Minh chọn gửi tiết kiệm kì hạn 1 năm thì ngày 1/1/2025 anh Minh phải gửi tối thiểu bao nhiêu tiền để ngày 1/1/2027 anh có đủ số tiền cần có để đầu tư kinh doanh? (Kết quả làm tròn đến triệu đồng)\nc) Ông Bảo gửi 500 triệu vào ngân hàng với kì hạn 1 năm. Sau 2 năm ông Bảo rút tiết kiệm được $563{,}922$ triệu đồng bao gồm cả tiền gốc và tiền lãi trong hai năm. Hỏi lãi suất của ngân hàng là bao nhiêu $\\%$ mỗi năm biết rằng lãi suất không thay đổi trong suốt quá trình ông Bảo gửi tiền.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lãi kép tính theo từng kì hạn; số kì bằng thời gian gửi chia cho độ dài một kì, và lãi suất mỗi kì phải đổi từ lãi suất năm.\n**Bước 1.** Ý a: kì hạn 3 tháng nên một năm có 4 kì, lãi suất mỗi kì bằng lãi suất năm chia cho 4, và 2 năm gồm 8 kì; áp dụng công thức lãi kép với 8 kì.\n**Bước 2.** Ý b: ngược lại với ý a, số tiền cần có sau 2 năm bằng vốn gửi nhân $(1+r)^2$, nên vốn gửi là số tiền cần có chia cho $(1+r)^2$.\n**Bước 3.** Với yêu cầu \"tối thiểu\" và làm tròn đến triệu, phải kiểm tra số tiền làm tròn có còn đủ số tiền cần có hay không.\n**Bước 4.** Ý c: lập tỉ số số tiền nhận được trên vốn để có $(1+r)^2$, nhận ra đó là bình phương của một số thập phân r …"
+ },
+ {
+  "ma_cau": "T1080000001847",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x(x+1)-x^2-2x=5$",
+  "dap_an": "-5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các hạng tử $x^2$ đối nhau nên triệt tiêu, chỉ còn một biểu thức bậc nhất theo $x$.\n**Bước 1.** Nhân $x$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n**Bước 2.** Thu gọn vế trái, chú ý các hạng tử $x^2$ mất đi.\n**Bước 3.** Chuyển vế và đổi dấu hai vế để tìm $x$.\n**Phần 2. Trình bày**\n$x(x+1)-x^2-2x=5$\n$x^2+x-x^2-2x=5$\n$-x=5$\n$x=-5$\nVậy $x=-5$."
+ },
+ {
+  "ma_cau": "T1080000001183",
+  "loai": "trac_nghiem",
+  "de": "Điểm $M$ trên mặt phẳng tọa độ $Oxy$ (hình bên) có tọa độ là:",
+  "lua_chon": [
+   "$(-1;1)$",
+   "$(-2;1)$",
+   "$(1;-1)$",
+   "$(1;-2)$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tọa độ của điểm là cặp (hoành độ; tung độ), đọc bằng cách chiếu điểm xuống hai trục.\n**Bước 1.** Từ điểm $M$ kẻ đường vuông góc xuống trục hoành $Ox$ và đọc số tại chân đường vuông góc: đó là hoành độ.\n**Bước 2.** Từ điểm $M$ kẻ đường vuông góc sang trục tung $Oy$ và đọc số tại chân đường vuông góc: đó là tung độ.\n**Bước 3.** Viết tọa độ theo thứ tự (hoành độ; tung độ) rồi chọn phương án trùng khớp.\n**Chú ý:** đọc đúng vạch trên trục — vạch ghi $-2$ nằm bên trái vạch $-1$ — và không đảo thứ tự hai số.\n**Phần 2. Trình bày**\nChiếu $M$ xuống trục $Ox$ được điểm ứng với số $-2$, nên hoành độ của $M$ là $-2$.\nChiếu $M$ sang trục $Oy$ được điểm ứng với số $1$, n …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002438",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=-2x+3$. Tìm giá trị của $y$ tương ứng với mỗi giá trị sau của $x$: $x=-1$; $x=0$; $x=\\dfrac{1}{2}$; $x=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** giá trị của $y$ tương ứng với một giá trị của $x$ là kết quả khi thay $x$ đó vào công thức của hàm số.\n**Bước 1.** Thay lần lượt từng giá trị của $x$ vào công thức $y=-2x+3$.\n**Bước 2.** Thực hiện phép nhân $-2$ với giá trị của $x$, chú ý dấu khi $x$ âm và khi $x$ là phân số.\n**Bước 3.** Cộng với $3$ rồi viết kết quả của từng trường hợp.\n**Phần 2. Trình bày**\nVới $x=-1$ thì $y=-2\\cdot(-1)+3=2+3=5$.\nVới $x=0$ thì $y=-2\\cdot 0+3=3$.\nVới $x=\\dfrac{1}{2}$ thì $y=-2\\cdot\\dfrac{1}{2}+3=-1+3=2$.\nVới $x=2$ thì $y=-2\\cdot 2+3=-4+3=-1$."
+ },
+ {
+  "ma_cau": "T1080000002399",
+  "loai": "trac_nghiem",
+  "de": "Hàm số nào sau đây là hàm số bậc nhất?",
+  "lua_chon": [
+   "$y=0x+3$",
+   "$y=3x^2+2$",
+   "$y=2x$",
+   "$y=0$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hàm số bậc nhất có dạng $y=ax+b$ với $a\\neq 0$ (hệ số $b$ có thể bằng 0).\n**Bước 1.** Nhắc lại dạng $y=ax+b$ và điều kiện $a\\neq 0$.\n**Bước 2.** Với mỗi phương án, tìm hệ số $a$ của $x$ rồi loại các phương án có $a=0$.\n**Bước 3.** Loại phương án có $x$ mũ hai vì không đúng dạng bậc nhất, rồi chọn phương án còn lại.\n**Phần 2. Trình bày**\nA. $y=0x+3$ có $a=0$ nên không phải hàm số bậc nhất.\nB. $y=3x^2+2$ chứa $x^2$ nên không có dạng $y=ax+b$.\nC. $y=2x$ có dạng $y=ax+b$ với $a=2\\neq 0$, $b=0$ nên là hàm số bậc nhất.\nD. $y=0$ có $a=0$ nên không phải hàm số bậc nhất.\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001069",
+  "loai": "trac_nghiem",
+  "de": "Điểm nào dưới đây thuộc đồ thị hàm số $y=2x+3$?",
+  "lua_chon": [
+   "$O(0;0)$",
+   "$Q(-1;-1)$",
+   "$M(-1;1)$",
+   "$N(1;3)$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điểm thuộc đồ thị khi toạ độ của nó nghiệm đúng công thức hàm số, tức là thay hoành độ vào thì ra đúng tung độ.\n**Bước 1.** Với mỗi điểm, lấy hoành độ thay vào vế phải $2x+3$ để tính tung độ ứng với hoành độ đó.\n**Bước 2.** So tung độ vừa tính với tung độ đã cho của điểm.\n**Bước 3.** Chọn điểm có hai tung độ bằng nhau.\n**Phần 2. Trình bày**\nĐiểm $O(0;0)$: với $x=0$ thì $y=2 \\cdot 0+3=3\\ne 0$ nên $O$ không thuộc đồ thị.\nĐiểm $Q(-1;-1)$: với $x=-1$ thì $y=2 \\cdot (-1)+3=1\\ne -1$ nên $Q$ không thuộc đồ thị.\nĐiểm $M(-1;1)$: với $x=-1$ thì $y=2 \\cdot (-1)+3=1$ nên $M$ thuộc đồ thị.\nĐiểm $N(1;3)$: với $x=1$ thì $y=2 \\cdot 1+3=5\\ne 3$ nên $N$ không thuộc đồ thị.\n …"
+ },
+ {
+  "ma_cau": "T1080000001063",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(2m-1)x+3$ ($m$ là tham số, $m\\neq\\dfrac{1}{2}$) có đồ thị hàm số là đường thẳng $(d)$.\na) Với giá trị nào của $m$ thì đồ thị hàm số đi qua điểm $A(-3;0)$.\nb) Hãy vẽ đồ thị của hàm số trên với giá trị $m$ vừa tìm được ở câu a.\nc) Tìm $m$ để $(d)$ cắt đường thẳng $y=2x-5$ tại điểm có hoành độ bằng $3$.\nd) Tìm $m$ để $(d)$ song song với đường thẳng $y=4x-7$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điểm nằm trên đồ thị thì toạ độ của nó nghiệm đúng công thức hàm số; hai đường thẳng song song khi hệ số góc bằng nhau và tung độ gốc khác nhau.\n**Bước 1.** Ý a: vì đồ thị đi qua $A(-3;0)$ nên thay $x=-3$, $y=0$ vào công thức để được một đẳng thức chỉ chứa $m$, rồi tìm $m$ bằng quy tắc chuyển vế.\n**Bước 2.** Ý b: thay giá trị $m$ ở ý a để viết hàm số cụ thể, lập bảng hai điểm (giao với hai trục) rồi nối thành đường thẳng.\n**Bước 3.** Ý c: điểm chung có hoành độ $3$ nằm trên $y=2x-5$ nên tính được tung độ; điểm đó cũng thuộc $(d)$ nên thay toạ độ vào công thức của $(d)$.\n**Bước 4.** Ý d: hai đường thẳng $y=ax+b$ và $y=a'x+b'$ song song khi $a=a'$ và $b\\neq  …"
+ },
+ {
+  "ma_cau": "T1080000002437",
+  "loai": "tu_luan",
+  "de": "Với giá trị nào của $m$ thì mỗi hàm số sau là hàm số bậc nhất?\na) $y=(m-3)x+5$\nb) $y=(2m-10)x-3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hàm số $y=ax+b$ là bậc nhất khi hệ số $a$ của $x$ khác 0.\n**Bước 1.** Xác định hệ số $a$ của $x$ ở từng hàm số (đó là biểu thức chứa $m$).\n**Bước 2.** Viết điều kiện hệ số $a$ khác 0 cho từng hàm số.\n**Bước 3.** Giải từng điều kiện bằng quy tắc chuyển vế để tìm giá trị $m$ không được nhận.\n**Phần 2. Trình bày**\na) Hàm số $y=(m-3)x+5$ là hàm số bậc nhất khi $m-3\\neq 0$, tức là $m\\neq 3$.\nb) Hàm số $y=(2m-10)x-3$ là hàm số bậc nhất khi $2m-10\\neq 0$\n$2m\\neq 10$\n$m\\neq 5$"
+ },
+ {
+  "ma_cau": "T1080000001449",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $3x(x+1)-2x(x+2)=-1-x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển và thu gọn vế trái, chuyển các hạng tử sang một vế rồi xét xem biểu thức có thể bằng $0$ hay không.\n**Bước 1.** Nhân đơn thức với đa thức ở vế trái và thu gọn các hạng tử đồng dạng.\n**Bước 2.** Chuyển vế để các hạng tử chứa $x$ triệt tiêu, còn lại một biểu thức đơn giản.\n**Bước 3.** Dùng tính chất bình phương của một số luôn không âm để kết luận về giá trị của $x$.\n**Phần 2. Trình bày**\n$3x(x+1)-2x(x+2)=-1-x$\n$3x^2+3x-2x^2-4x=-1-x$\n$x^2-x=-1-x$\n$x^2-x+x=-1$\n$x^2=-1$\nVì $x^2\\ge 0$ với mọi $x$ nên không có giá trị nào của $x$ thoả mãn $x^2=-1$.\nVậy không tồn tại $x$ thoả mãn đề bài."
+ }
+]

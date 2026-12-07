@@ -1,0 +1,7 @@
+[
+ {"ma_cau": "T1080000002476", "dang_bai_id": "NDB01424", "chac": "vua", "ly_do": "Cho x/(x^2+x+1), nghịch đảo ra x+1/x rồi x^2+1/x^2; ⚠ tối đa vua."},
+ {"ma_cau": "T1080000001953", "dang_bai_id": "NDB00691", "chac": "cao", "ly_do": "Nhân (x^2-xy+y^2)(x+y) = x^3+y^3, đúng tích dạng tổng hai lập phương."},
+ {"ma_cau": "T1080000001265", "dang_bai_id": "NDB00974", "chac": "cao", "ly_do": "Tìm x có (x-1)(x+1) khai triển HĐT, x^2 triệt tiêu ra bậc nhất."},
+ {"ma_cau": "T1080000001788", "dang_bai_id": "NDB00975", "chac": "cao", "ly_do": "Đề sẵn dạng (x-3)^3=8, lập phương đúng, k là số."},
+ {"ma_cau": "T1080000001787", "dang_bai_id": "NDB00975", "chac": "cao", "ly_do": "Đề sẵn lập phương đúng (2x-1)^3=0."}
+]

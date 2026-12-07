@@ -1,0 +1,5 @@
+[
+ {"ma_cau": "T1080000001814", "dang_bai_id": "NDB03836", "chac": "vua", "ly_do": "Có ý lập bảng, không ý vẽ (C #1); nhưng ý c 'dựa vào biểu đồ' ngầm vẽ ⇒ NDB03837 hợp lý."},
+ {"ma_cau": "T1080000001660", "dang_bai_id": "NDB03836", "chac": "cao", "ly_do": "Từ biểu đồ cột kép lập bảng tỉ số rồi nhận xét, không vẽ (C #1)."},
+ {"ma_cau": "T1080000001383", "dang_bai_id": "NDB03836", "chac": "cao", "ly_do": "Từ biểu đồ lập bảng thống kê rồi tính phần trăm, không vẽ (C #1)."}
+]

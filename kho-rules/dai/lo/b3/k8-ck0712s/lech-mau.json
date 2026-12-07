@@ -1,0 +1,44 @@
+[
+ {
+  "ma_cau": "T108000000770",
+  "may": "NDB00699",
+  "nguoi": "NDB00698",
+  "ly_do": "Có xy; tam thức (z+y-x)² cộng đủ hai bình phương một biến."
+ },
+ {
+  "ma_cau": "T108000000195",
+  "may": "NDB00682",
+  "nguoi": "NDB00971",
+  "ly_do": "Cho x=8, tính giá trị đa thức một biến, không tích dạng HĐT."
+ },
+ {
+  "ma_cau": "T108000000432",
+  "may": "NDB00682",
+  "nguoi": "NDB00971",
+  "ly_do": "Cho x=8, tính giá trị đa thức một biến, không tích dạng HĐT."
+ },
+ {
+  "ma_cau": "T108020202087",
+  "may": "NDB00697",
+  "nguoi": "NDB00698",
+  "ly_do": "Có xy; 8(x+y)² nhị thức cộng hai bình phương một biến."
+ },
+ {
+  "ma_cau": "T108000000445",
+  "may": "NDB00699",
+  "nguoi": "NDB00697",
+  "ly_do": "Có xy; (x+y-2)² cộng đủ hai bình phương một biến, tính Q."
+ },
+ {
+  "ma_cau": "T108000000660",
+  "may": "NDB00697",
+  "nguoi": "NDB00699",
+  "ly_do": "Có xy; 4(x+y)² nhị thức cộng hai bình phương một biến (C #7)."
+ },
+ {
+  "ma_cau": "T108000000207",
+  "may": "NDB00971",
+  "nguoi": "NDB00688",
+  "ly_do": "Tính nhanh số bằng bình phương tổng (C #4)."
+ }
+]

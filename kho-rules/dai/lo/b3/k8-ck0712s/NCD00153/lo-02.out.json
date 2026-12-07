@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T1080000002249",
+  "dang_bai_id": "NDB00668",
+  "chac": "cao",
+  "ly_do": "phương án đúng là biểu thức không phải đa thức"
+ },
+ {
+  "ma_cau": "T1080000001563",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập đa thức diện tích xung quanh, ẩn cho sẵn; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000001759",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "tích hai ngoặc, x² triệt tiêu, bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000001954",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa"
+ },
+ {
+  "ma_cau": "T1080000001448",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "hai khối nhân đa thức, một biến"
+ },
+ {
+  "ma_cau": "T1080000001460",
+  "dang_bai_id": "NDB00678",
+  "chac": "cao",
+  "ly_do": "chia đa thức một biến"
+ },
+ {
+  "ma_cau": "T1080000002444",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "hai khối nhân đa thức, hai biến"
+ },
+ {
+  "ma_cau": "T1080000002082",
+  "dang_bai_id": "NDB00666",
+  "chac": "cao",
+  "ly_do": "thu gọn đơn thức rồi tìm bậc và hệ số"
+ },
+ {
+  "ma_cau": "T1080000002211",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001446",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đơn×đa"
+ },
+ {
+  "ma_cau": "T1080000002208",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "nhân đơn×đa rồi gộp, hai biến"
+ },
+ {
+  "ma_cau": "T108000000739",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "CM không phụ thuộc biến, một biến"
+ },
+ {
+  "ma_cau": "T1080000002070",
+  "dang_bai_id": "NDB00669",
+  "chac": "cao",
+  "ly_do": "hệ số cao nhất của đa thức"
+ },
+ {
+  "ma_cau": "T1080000001564",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập đa thức diện tích sân, ẩn cho sẵn; ⚠ có thể HĐT NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001760",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "hai tích đa×đa, x² triệt tiêu, bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000001220",
+  "dang_bai_id": "NDB00664",
+  "chac": "cao",
+  "ly_do": "phương án đúng 2x²y là đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001952",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa"
+ },
+ {
+  "ma_cau": "T108000000275",
+  "dang_bai_id": "NDB00677",
+  "chac": "vua",
+  "ly_do": "nhân đa thức với đơn thức và chia; còn NDB00674"
+ },
+ {
+  "ma_cau": "T108000000030",
+  "dang_bai_id": "NDB00683",
+  "chac": "cao",
+  "ly_do": "viết tổng diện tích rồi thay số, hai biến"
+ },
+ {
+  "ma_cau": "T108000000752",
+  "dang_bai_id": "NDB00679",
+  "chac": "cao",
+  "ly_do": "số mũ chứa ẩn n, tìm điều kiện chia hết"
+ },
+ {
+  "ma_cau": "T1080000002307",
+  "dang_bai_id": "NDB00676",
+  "chac": "cao",
+  "ly_do": "đáp án đúng D là đơn thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002441",
+  "dang_bai_id": "NDB00672",
+  "chac": "cao",
+  "ly_do": "cộng trừ ba đa thức có ngoặc"
+ },
+ {
+  "ma_cau": "T1080000002104",
+  "dang_bai_id": "NDB00680",
+  "chac": "vua",
+  "ly_do": "4 ý CM không phụ thuộc; ý c có HĐT ⇒ NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001445",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đơn×đa"
+ },
+ {
+  "ma_cau": "T1080000001462",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chia đa thức nhiều biến cho đa thức"
+ },
+ {
+  "ma_cau": "T1080000002040",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập biểu thức diện tích sân từ hình, rồi thay số; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000001687",
+  "dang_bai_id": "NDB00682",
+  "chac": "cao",
+  "ly_do": "tính giá trị một biến, nhân đa thức không HĐT"
+ },
+ {
+  "ma_cau": "T108000000511",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập chi phí sơn; ý b tìm GTNN không thuộc chủ đề; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T108000000368",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "CM không phụ thuộc biến, hai biến"
+ },
+ {
+  "ma_cau": "T1080000002083",
+  "dang_bai_id": "NDB00666",
+  "chac": "cao",
+  "ly_do": "thu gọn đơn thức rồi tìm bậc và hệ số"
+ },
+ {
+  "ma_cau": "T1080000001265",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00154 ((x-1)(x+1) là HĐT, tìm x dùng HĐT)"
+ },
+ {
+  "ma_cau": "T1080000001931",
+  "dang_bai_id": "NDB00673",
+  "chac": "cao",
+  "ly_do": "tích hai đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002039",
+  "dang_bai_id": "NDB00682",
+  "chac": "vua",
+  "ly_do": "đọc thẳng v·t rồi thay số; còn NDB01370 vì chuyển động"
+ },
+ {
+  "ma_cau": "T108000000039",
+  "dang_bai_id": "NDB00683",
+  "chac": "vua",
+  "ly_do": "viết diện tích từ hình rồi thay số; phụ thuộc hình"
+ },
+ {
+  "ma_cau": "T108000000260",
+  "dang_bai_id": "NDB00679",
+  "chac": "cao",
+  "ly_do": "tìm n để chia hết, mũ chứa ẩn"
+ },
+ {
+  "ma_cau": "T1080000002442",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đa×đơn"
+ },
+ {
+  "ma_cau": "T108000000279",
+  "dang_bai_id": "NDB00672",
+  "chac": "cao",
+  "ly_do": "tổng hai đa thức có ngoặc"
+ },
+ {
+  "ma_cau": "T1080000001152",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "nhân và chia đơn thức, hai biến"
+ },
+ {
+  "ma_cau": "T1080000002440",
+  "dang_bai_id": "NDB00672",
+  "chac": "cao",
+  "ly_do": "bỏ ngoặc cộng trừ đa thức"
+ },
+ {
+  "ma_cau": "T1080000002250",
+  "dang_bai_id": "NDB00670",
+  "chac": "cao",
+  "ly_do": "bậc của hiệu hai đa thức"
+ },
+ {
+  "ma_cau": "T1080000002274",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001130",
+  "dang_bai_id": "NDB00683",
+  "chac": "cao",
+  "ly_do": "thu gọn rồi thay số hai biến, không HĐT"
+ },
+ {
+  "ma_cau": "T1080000001235",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đơn×đa"
+ },
+ {
+  "ma_cau": "T1080000002402",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đa×đơn"
+ },
+ {
+  "ma_cau": "T1080000001950",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa"
+ },
+ {
+  "ma_cau": "T1080000002086",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đa×đơn"
+ },
+ {
+  "ma_cau": "T1080000001444",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đơn×đa"
+ },
+ {
+  "ma_cau": "T1080000001474",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập diện tích xung quanh theo x,y từ hình; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000001951",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa"
+ },
+ {
+  "ma_cau": "T1080000001761",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "tích hai ngoặc, x² triệt tiêu, bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000002212",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "chia đơn thức rồi cộng tích, hai biến"
+ },
+ {
+  "ma_cau": "T1080000002210",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "nhân đa thức rồi gộp, hai biến"
+ },
+ {
+  "ma_cau": "T1080000001258",
+  "dang_bai_id": "NDB00666",
+  "chac": "cao",
+  "ly_do": "hỏi bậc của đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002466",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập biểu thức diện tích/tỉ số từ hình; ý b,c có biến ở mẫu NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001630",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "nhân đơn×đa rồi gộp, hai biến"
+ },
+ {
+  "ma_cau": "T1080000002087",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "hai khối đơn×đa, một biến"
+ },
+ {
+  "ma_cau": "T1080000001439",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa"
+ },
+ {
+  "ma_cau": "T1080000002260",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "một tích đa×đa"
+ },
+ {
+  "ma_cau": "T1080000001277",
+  "dang_bai_id": "NDB00668",
+  "chac": "cao",
+  "ly_do": "phương án đúng 1/x+... là biểu thức không phải đa thức"
+ },
+ {
+  "ma_cau": "T1080000001473",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập diện tích từ hình rồi tìm x; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000002131",
+  "dang_bai_id": "NDB00666",
+  "chac": "cao",
+  "ly_do": "hỏi bậc của đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002209",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "nhân đơn×đa rồi gộp, hai biến"
+ },
+ {
+  "ma_cau": "T1080000002089",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "hai khối đơn×đa, một biến"
+ },
+ {
+  "ma_cau": "T1080000001365",
+  "dang_bai_id": "NDB00671",
+  "chac": "cao",
+  "ly_do": "chỉ cộng trừ đơn thức đồng dạng"
+ },
+ {
+  "ma_cau": "T1080000002130",
+  "dang_bai_id": "NDB00664",
+  "chac": "cao",
+  "ly_do": "hỏi biểu thức không phải đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002405",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001634",
+  "dang_bai_id": "NDB00683",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đơn thức rồi thay số, hai biến"
+ },
+ {
+  "ma_cau": "T1080000001656",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập biểu thức diện tích tăng thêm rồi thay số; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000001147",
+  "dang_bai_id": "NDB00664",
+  "chac": "cao",
+  "ly_do": "đếm đơn thức trong danh sách"
+ },
+ {
+  "ma_cau": "T1080000001097",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ }
+]

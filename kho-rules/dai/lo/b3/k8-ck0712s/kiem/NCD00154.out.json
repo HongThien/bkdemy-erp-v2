@@ -1,0 +1,21 @@
+[
+ {"ma_cau": "T1080000001862", "dang_bai_id": "NDB00971", "chac": "cao", "ly_do": "Thu gọn rồi thay x=6, chỉ HĐT bậc hai; theo ý cuối tính giá trị."},
+ {"ma_cau": "T1080000001832", "dang_bai_id": "NDB00974", "chac": "cao", "ly_do": "Tìm x, khai triển lập phương và hiệu hai lập phương, ra bậc nhất."},
+ {"ma_cau": "T1080000001321", "dang_bai_id": "NDB00688", "chac": "cao", "ly_do": "Khai triển đúng một bình phương của hiệu (x−2y)²."},
+ {"ma_cau": "T1080000002095", "dang_bai_id": "NDB00690", "chac": "cao", "ly_do": "Khai triển lập phương của hiệu (x−3)³."},
+ {"ma_cau": "T1080000002301", "dang_bai_id": "NDB00698", "chac": "cao", "ly_do": "GTNN có xy, tách 2(x+y−1)²+3(y+2)²: tam thức + đúng một bình phương (C #7)."},
+ {"ma_cau": "T1080000001818", "dang_bai_id": "NDB00698", "chac": "cao", "ly_do": "GTNN có xy, tách (x+y−1)²+(x+2)²: tam thức + đúng một bình phương (C #7)."},
+ {"ma_cau": "T1080000001666", "dang_bai_id": "NDB00698", "chac": "cao", "ly_do": "GTNN có xy, tách (x+y−1)²+(x+2)²: tam thức + đúng một bình phương (C #7)."},
+ {"ma_cau": "T1080000002252", "dang_bai_id": "NDB00689", "chac": "cao", "ly_do": "Điền chỗ trống trong HĐT bình phương của tổng."},
+ {"ma_cau": "T1080000001417", "dang_bai_id": "NDB00970", "chac": "cao", "ly_do": "Gom về (x/2+1)³ rồi thay x=48; chỉ lập phương tổng."},
+ {"ma_cau": "T1080000001985", "dang_bai_id": "NDB00688", "chac": "cao", "ly_do": "Viết ngược tam thức thành (5x−2y)², đúng một bình phương."},
+ {"ma_cau": "T1080000001962", "dang_bai_id": "NDB00692", "chac": "cao", "ly_do": "Viết 100x²−49y² thành tích bằng hiệu hai bình phương, không lệnh phân tích nhân tử."},
+ {"ma_cau": "T1080000002265", "dang_bai_id": "NDB00974", "chac": "cao", "ly_do": "Tìm x, khai triển bình phương hiệu và hiệu hai bình phương, ra bậc nhất."},
+ {"ma_cau": "T1080000001988", "dang_bai_id": "NDB00973", "chac": "cao", "ly_do": "Thu gọn biểu thức chứa hai HĐT kèm nhân số, không thay giá trị."},
+ {"ma_cau": "T1080000002142", "dang_bai_id": "NDB00697", "chac": "cao", "ly_do": "Đa thức =0 có xy, tách 4(x+y)²+2(x−1)²+3(y+1)²: nhị thức không hằng (C #7)."},
+ {"ma_cau": "T1080000002485", "dang_bai_id": "NDB00973", "chac": "vua", "ly_do": "Rút gọn có tổng hai lập phương ra hằng số, không thay biến; hỏi 'giá trị' nên NDB00972 cũng hợp lý."},
+ {"ma_cau": "T1080000002353", "dang_bai_id": "NDB00973", "chac": "cao", "ly_do": "Rút gọn có tổng hai lập phương và hiệu hai bình phương, không thay giá trị."},
+ {"ma_cau": "T1080000002255", "dang_bai_id": "NDB00690", "chac": "cao", "ly_do": "Chọn đẳng thức sai; đáp án là khai triển lập phương (−a+b)³."},
+ {"ma_cau": "T1080000001970", "dang_bai_id": "NDB00688", "chac": "cao", "ly_do": "Viết ngược x²−8x+16 thành (x−4)², đúng một bình phương."},
+ {"ma_cau": "T1080000002073", "dang_bai_id": "NDB00689", "chac": "cao", "ly_do": "Tìm a để tam thức là bình phương của hiệu."}
+]

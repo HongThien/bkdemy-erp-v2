@@ -1,0 +1,65 @@
+[
+ {
+  "ma_cau": "T1080000002225",
+  "loai": "tu_luan",
+  "de": "Một sân vận động hình chữ nhật có chiều dài $5x+3y$ (m) và chiều rộng là $5x-3y$ (m). Người ta làm lối đi xung quanh sân vận động, độ rộng của lối đi là $3$ m, phần trong là phần sân trồng cỏ phục vụ cho các trận bóng đá.\na) Viết biểu thức biểu thị diện tích mặt sân có trồng cỏ theo $x$ và $y$.\nb) Tính số tiền trồng cỏ cho mặt sân trên khi $x=10$, $y=2$. Biết số tiền để trồng $1$ $m^2$ cỏ là $50\\,000$ đồng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lối đi rộng $3$ m chạy xung quanh nên mỗi kích thước của phần trồng cỏ giảm đi $3+3=6$ m so với kích thước sân.\n**Bước 1.** Ý a: tính chiều dài và chiều rộng của phần trồng cỏ bằng cách trừ đi hai lần độ rộng lối đi.\n**Bước 2.** Ý a: nhân chiều dài với chiều rộng, rút gọn bằng hằng đẳng thức hiệu hai bình phương với $A=5x-6$ và $B=3y$.\n**Bước 3.** Ý b: thay $x=10$, $y=2$ vào diện tích (hoặc vào từng kích thước) để tính diện tích mét vuông.\n**Bước 4.** Ý b: nhân diện tích với giá tiền cho mỗi mét vuông.\n**Phần 2. Trình bày**\na) Chiều dài phần sân trồng cỏ: $5x+3y-2\\cdot 3=5x+3y-6$ (m).\nChiều rộng phần sân trồng cỏ: $5x-3y-2\\cdot 3=5x-3y-6$ (m).\nDiện tích ph …"
+ },
+ {
+  "ma_cau": "T108000000195",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $A=x^2+4x+4$ tại $x=8$ bằng",
+  "lua_chon": [
+   "10 000.",
+   "1000.",
+   "100.",
+   "10."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thay giá trị của biến vào biểu thức rồi tính theo thứ tự: luỹ thừa trước, nhân sau, cộng cuối.\n**Bước 1.** Thay $x=8$ vào từng hạng tử của biểu thức.\n**Bước 2.** Tính luỹ thừa $8^2$ và phép nhân $4 \\cdot 8$ trước.\n**Bước 3.** Cộng ba kết quả rồi đối chiếu với các phương án.\n**Phần 2. Trình bày**\nThay $x=8$ vào $A$ ta được:\n$A=8^2+4 \\cdot 8+4$\n$A=64+32+4$\n$A=100$\nChọn C."
+ },
+ {
+  "ma_cau": "T108000000432",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $A=x^2+4x+4$ tại $x=8$ bằng",
+  "lua_chon": [
+   "1000",
+   "10",
+   "100",
+   "10000"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thay giá trị của biến vào biểu thức rồi tính theo thứ tự: luỹ thừa trước, nhân sau, cộng cuối.\n**Bước 1.** Thay $x=8$ vào từng vị trí của $x$ trong biểu thức $A$.\n**Bước 2.** Tính luỹ thừa $8^2$ và tích $4 \\cdot 8$ trước.\n**Bước 3.** Cộng ba số hạng lại rồi so với các phương án.\n**Phần 2. Trình bày**\nThay $x=8$ vào $A$ ta được:\n$A=8^2+4 \\cdot 8+4$\n$A=64+32+4$\n$A=100$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001387",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số thực $a, b$ thỏa mãn $a^2+b^2=10$ và $a^3+b^2a+2a-b^3-ba^2-2b-24=0$. Tính giá trị của biểu thức $T=ab$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm các hạng tử của điều kiện thứ hai để xuất hiện $a^2+b^2$ (đã biết bằng $10$) và thừa số $a-b$; từ $a-b$ và $a^2+b^2$ suy ra $ab$ nhờ bình phương của một hiệu.\n**Bước 1.** Nhóm $a^3+b^2a$ (cùng có thừa số $a$) và $-b^3-ba^2$ (cùng có thừa số $-b$), còn $2a-2b$ thì đặt hệ số $2$ chung.\n**Bước 2.** Đặt nhân tử chung để cả hai nhóm đầu cùng chứa $a^2+b^2$, rồi đặt tiếp $a-b$ ra ngoài và thay $a^2+b^2$ bằng giá trị đã cho.\n**Bước 3.** Giải điều kiện vừa thu được để tìm giá trị của $a-b$.\n**Bước 4.** Dùng hằng đẳng thức bình phương của một hiệu $(a-b)^2=a^2-2ab+b^2$, thay các giá trị đã biết của $(a-b)^2$ và $a^2+b^2$ để tìm $ab$.\n**Thử lại:** tìm một cặp s …"
+ },
+ {
+  "ma_cau": "T108000000429",
+  "loai": "tu_luan",
+  "de": "Một thửa ruộng hình chữ nhật có chiều dài bằng $26$ m và chiều rộng bằng $16$ m. Người ta muốn tăng diện tích đất trồng lúa nên đã giảm chiều dài của thửa ruộng đi $x$ (m) và tăng chiều rộng của thửa ruộng thêm $x$ (m).\n1) Hãy viết biểu thức biểu thị diện tích của thửa ruộng sau khi giảm chiều dài đi $x$ (m) và tăng chiều rộng thêm $x$ (m).\n2) Nếu muốn diện tích thửa ruộng tăng thêm $25$ ($m^2$) thì giá trị của $x$ bằng bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích mới là tích của chiều dài mới và chiều rộng mới; ở ý 2 diện tích mới đúng bằng $441$, và đẳng thức thu được là một hằng đẳng thức bình phương.\n**Bước 1.** Ý 1: viết chiều dài mới (giảm $x$ nên là $26-x$) và chiều rộng mới (tăng $x$ nên là $16+x$).\n**Bước 2.** Ý 1: diện tích hình chữ nhật bằng chiều dài nhân chiều rộng, nên nhân hai đa thức rồi thu gọn.\n**Bước 3.** Ý 2: tính diện tích ban đầu $26 \\cdot 16$, cộng thêm $25$ để biết diện tích mới cần có, rồi cho biểu thức ở ý 1 bằng số đó.\n**Bước 4.** Ý 2: chuyển mọi hạng tử về một vế, nhận ra vế đó là hằng đẳng thức bình phương một hiệu rồi suy ra $x$.\n**Chú ý:** kiểm tra giá trị tìm được thoả điều  …"
+ },
+ {
+  "ma_cau": "T108000000508",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất có dạng hình chữ nhật với chiều dài là $x+3y$ (m) và chiều rộng là $x-3y$ (m). ($x>3y>0$)\na) Viết biểu thức dưới dạng thu gọn biểu thị diện tích mảnh đất đó.\nNgười ta trồng rau trên toàn bộ diện tích mảnh đất đó, sau 3 tháng thì được thu hoạch và mang đi bán. Tính số tiền thu được sau mỗi lần bán khi $x=10,\\ y=2$, biết rằng mỗi $\\text{m}^2$ trồng rau thu được 50 000 đồng.\nb) Để tiêu thụ toàn bộ số rau này, chủ vườn đưa ra 2 phương án thuê xe vận chuyển:\n- Phương án A (Thuê xe tải nhỏ): Chi phí cố định là 100 000 đồng (tiền bốc xếp) cộng với 3000 đồng cho mỗi mét vuông rau thu hoạch.\n- Phương án B (Thuê xe tải lớn): Không tốn phí bốc xếp cố định, nhưng chi phí vận chuyển là 5000 đồng cho mỗi mét vuông rau thu hoạch.\nVới diện tích mảnh đất ở câu a, chủ vườn nên chọn phương án nào để chi phí vận chuyển là nhỏ nhất (tối ưu nhất)?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích hình chữ nhật bằng chiều dài nhân chiều rộng; tích $(x+3y)(x-3y)$ khi khai triển có hai hạng tử đối nhau triệt tiêu, chỉ còn hiệu của hai bình phương.\n**Bước 1.** Ý a: viết diện tích là tích của chiều dài và chiều rộng, nhân đa thức với đa thức (hoặc nhận ra dạng hiệu hai bình phương) rồi thu gọn các hạng tử đồng dạng.\n**Bước 2.** Ý a: thay $x=10$, $y=2$ vào biểu thức đã thu gọn để tính diện tích, rồi nhân với số tiền thu được trên mỗi $\\text{m}^2$ để ra số tiền của một lần bán.\n**Bước 3.** Ý b: cả hai phương án đều tính theo diện tích rau thu hoạch, nên lấy diện tích vừa tính, tính chi phí của phương án A (phí cố định cộng phí theo diện tích) và …"
+ },
+ {
+  "ma_cau": "T1080000002275",
+  "loai": "tu_luan",
+  "de": "Làm phép chia: $(x^3-8):(x^2+2x+4)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số bị chia là hiệu hai lập phương $x^3-2^3$ nên phân tích được thành tích có chứa chính số chia.\n**Bước 1.** Viết $8=2^3$ để nhận ra hiệu hai lập phương.\n**Bước 2.** Phân tích $x^3-8$ thành $(A-B)(A^2+AB+B^2)$ và so nhân tử thứ hai với số chia.\n**Bước 3.** Rút gọn nhân tử chung ở số bị chia và số chia để được thương.\n**Phần 2. Trình bày**\n$x^3-8=x^3-2^3=(x-2)(x^2+2x+4)$\nDo đó $(x^3-8):(x^2+2x+4)=\\dfrac{(x-2)(x^2+2x+4)}{x^2+2x+4}=x-2$"
+ },
+ {
+  "ma_cau": "T1080000001449",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $3x(x+1)-2x(x+2)=-1-x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển và thu gọn vế trái, chuyển các hạng tử sang một vế rồi xét xem biểu thức có thể bằng $0$ hay không.\n**Bước 1.** Nhân đơn thức với đa thức ở vế trái và thu gọn các hạng tử đồng dạng.\n**Bước 2.** Chuyển vế để các hạng tử chứa $x$ triệt tiêu, còn lại một biểu thức đơn giản.\n**Bước 3.** Dùng tính chất bình phương của một số luôn không âm để kết luận về giá trị của $x$.\n**Phần 2. Trình bày**\n$3x(x+1)-2x(x+2)=-1-x$\n$3x^2+3x-2x^2-4x=-1-x$\n$x^2-x=-1-x$\n$x^2-x+x=-1$\n$x^2=-1$\nVì $x^2\\ge 0$ với mọi $x$ nên không có giá trị nào của $x$ thoả mãn $x^2=-1$.\nVậy không tồn tại $x$ thoả mãn đề bài."
+ }
+]

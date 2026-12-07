@@ -1,0 +1,194 @@
+[
+ {
+  "ma_cau": "T1080000001372",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "một tích đơn×đa"
+ },
+ {
+  "ma_cau": "T1080000001509",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập diện tích bìa (phải nhân), rồi thay số; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000001241",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "tích hai ngoặc, x² triệt tiêu, bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000001441",
+  "dang_bai_id": "NDB00676",
+  "chac": "cao",
+  "ly_do": "đơn thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001459",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001956",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001939",
+  "dang_bai_id": "NDB00671",
+  "chac": "cao",
+  "ly_do": "chỉ cộng trừ đơn thức đồng dạng"
+ },
+ {
+  "ma_cau": "T1080000002479",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập diện tích hình thang theo x; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000001959",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002247",
+  "dang_bai_id": "NDB00667",
+  "chac": "cao",
+  "ly_do": "đếm đơn thức đồng dạng"
+ },
+ {
+  "ma_cau": "T1080000002333",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "tích hai ngoặc, x² triệt tiêu, bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000002313",
+  "dang_bai_id": "NDB00678",
+  "chac": "vua",
+  "ly_do": "chia đa thức một biến sau khi thu gọn tử; còn NDB00680"
+ },
+ {
+  "ma_cau": "T1080000001665",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: CM đa thức chia hết cho đa thức từ nghiệm cho trước"
+ },
+ {
+  "ma_cau": "T1080000002404",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "hai khối đơn×đa, một biến"
+ },
+ {
+  "ma_cau": "T1080000002251",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001148",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002125",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập diện tích phần tăng thêm, ẩn cho sẵn; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000002443",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002081",
+  "dang_bai_id": "NDB00666",
+  "chac": "cao",
+  "ly_do": "thu gọn rồi tìm bậc và hệ số"
+ },
+ {
+  "ma_cau": "T1080000001302",
+  "dang_bai_id": "NDB00668",
+  "chac": "cao",
+  "ly_do": "phương án đúng là biểu thức không phải đa thức"
+ },
+ {
+  "ma_cau": "T1080000002308",
+  "dang_bai_id": "NDB01419",
+  "chac": "vua",
+  "ly_do": "tìm tham số để chia hết; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000001957",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001236",
+  "dang_bai_id": "NDB00672",
+  "chac": "cao",
+  "ly_do": "hiệu hai đa thức"
+ },
+ {
+  "ma_cau": "T1080000002088",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "hai khối đơn×đa, hai biến"
+ },
+ {
+  "ma_cau": "T1080000002264",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "hai khối đơn×đa, một biến"
+ },
+ {
+  "ma_cau": "T1080000001606",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "hai tích, x² triệt tiêu, bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000001390",
+  "dang_bai_id": "NDB01419",
+  "chac": "vua",
+  "ly_do": "tìm hằng số để dư cho trước; ⚠ tối đa vua"
+ },
+ {
+  "ma_cau": "T1080000001134",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "tích hai ngoặc, x² triệt tiêu, bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000002314",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "hai tích đa×đa, một biến, thu gọn"
+ },
+ {
+  "ma_cau": "T1080000001958",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "T1080000002202",
+  "dang_bai_id": "NDB00683",
+  "chac": "cao",
+  "ly_do": "tính giá trị đa thức hai biến"
+ },
+ {
+  "ma_cau": "T1080000001510",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "lập quãng đường (phải nhân) và thu gọn; ⚠ tối đa vua"
+ }
+]

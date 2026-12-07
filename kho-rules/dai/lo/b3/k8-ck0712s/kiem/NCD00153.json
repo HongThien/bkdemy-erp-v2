@@ -1,0 +1,59 @@
+[
+ {
+  "ma_cau": "T1080000001448",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $7x(x-4)-(7x+3)(2x^2-x+4)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân từng tích riêng trước, rồi đổi dấu toàn bộ tích thứ hai khi bỏ ngoặc vì có dấu trừ đứng trước.\n**Bước 1.** Khai triển tích thứ nhất: nhân đơn thức $7x$ với đa thức $x-4$.\n**Bước 2.** Khai triển tích thứ hai bằng cách nhân từng hạng tử của $7x+3$ với từng hạng tử của $2x^2-x+4$, rồi thu gọn.\n**Bước 3.** Bỏ ngoặc với dấu trừ phía trước, đổi dấu mọi hạng tử, rồi gộp các hạng tử đồng dạng.\n**Chú ý:** dấu trừ trước tích thứ hai áp dụng cho toàn bộ kết quả của tích đó, không chỉ hạng tử đầu.\n**Phần 2. Trình bày**\n$7x(x-4)=7x^2-28x$\n$(7x+3)(2x^2-x+4)=14x^3-7x^2+28x+6x^2-3x+12$\n$=14x^3-x^2+25x+12$\nDo đó $7x(x-4)-(7x+3)(2x^2-x+4)=7x^2-28x-(14x^3-x^2+25x+12)$\n$ …"
+ },
+ {
+  "ma_cau": "T1080000001680",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $(7x-3)(2x+1)-(5x-3)(x+4)-9x^2+18x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển từng tích và từng luỹ thừa bằng quy tắc nhân đa thức hoặc hằng đẳng thức, bỏ ngoặc đúng dấu rồi gộp các hạng tử đồng dạng.\n**Bước 1.** Tách biểu thức thành các nhóm hạng tử ngăn cách bởi dấu cộng hoặc dấu trừ nằm ngoài ngoặc: ở đây có 4 nhóm.\n**Bước 2.** Khai triển từng nhóm: nhóm 1 là tích nên nhân từng hạng tử với nhau; nhóm 2 là tích nên nhân từng hạng tử với nhau; nhóm 3 là tích nên nhân từng hạng tử với nhau; nhóm 4 là tích nên nhân từng hạng tử với nhau.\n**Bước 3.** Viết kết quả khai triển của mỗi nhóm trong ngoặc; nhóm đứng sau dấu trừ thì khi bỏ ngoặc phải đổi dấu tất cả các hạng tử.\n**Bước 4.** Gộp các hạng tử đồng dạng và sắp xếp theo  …"
+ },
+ {
+  "ma_cau": "T1080000002315",
+  "loai": "tra_loi_ngan",
+  "de": "Thu gọn biểu thức: $(6x-5)(x+8)-(3x-1)(2x+3)-9(4x-3)$",
+  "dap_an": "-10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển từng tích, bỏ ngoặc đúng dấu rồi gộp để thấy các hạng tử chứa $x$ triệt tiêu.\n**Bước 1.** Khai triển hai tích của hai nhị thức ở đầu, rồi nhân $-9$ với $(4x-3)$.\n**Bước 2.** Bỏ ngoặc, đổi dấu các hạng tử của tích đứng sau dấu trừ.\n**Bước 3.** Gộp các hạng tử theo bậc để được kết quả cuối.\n**Phần 2. Trình bày**\n$(6x-5)(x+8)-(3x-1)(2x+3)-9(4x-3)$\n$=6x^2+48x-5x-40-(6x^2+9x-2x-3)-36x+27$\n$=6x^2+43x-40-6x^2-7x+3-36x+27$\n$=-10$"
+ },
+ {
+  "ma_cau": "T1080000002209",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $x(x-2y)-y(y^2-2x)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân đơn thức với đa thức ở từng ngoặc, chú ý dấu của hạng tử khi có dấu trừ đứng trước, rồi gộp hạng tử đồng dạng.\n**Bước 1.** Nhân $x$ với từng hạng tử của $(x-2y)$.\n**Bước 2.** Nhân $-y$ với từng hạng tử của $(y^2-2x)$, cẩn thận dấu của mỗi tích.\n**Bước 3.** Gộp các hạng tử đồng dạng, hai hạng tử đối nhau triệt tiêu.\n**Phần 2. Trình bày**\n$x(x-2y)-y(y^2-2x)$\n$=x^2-2xy-y^3+2xy$\n$=x^2-y^3$."
+ },
+ {
+  "ma_cau": "T1080000001302",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây **không** phải là đa thức?",
+  "lua_chon": [
+   "$42x-3+x$",
+   "$\\dfrac{x+2}{3x}$",
+   "$x^3+\\dfrac{2}{5}y$",
+   "$\\dfrac{x+2y}{5}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức là tổng của các đơn thức, trong đó biến chỉ xuất hiện ở dạng luỹ thừa với số mũ nguyên dương, tuyệt đối không nằm ở mẫu.\n**Bước 1.** Nhắc lại: mỗi hạng tử của đa thức là đơn thức, tức là tích của một số với các luỹ thừa của biến.\n**Bước 2.** Xét từng phương án xem biến có đứng ở mẫu của một phân số hay không.\n**Bước 3.** Với phương án mà mẫu chỉ là một số cụ thể, viết lại thành tích của một số với biểu thức để thấy nó vẫn là đa thức.\n**Chú ý:** đề hỏi biểu thức **không** phải đa thức, đọc kĩ để không chọn nhầm.\n**Phần 2. Trình bày**\n$42x-3+x=43x-3$ là đa thức.\n$x^3+\\dfrac{2}{5}y$ là tổng của hai đơn thức nên là đa thức.\n$\\dfrac{x+2y}{5}=\\dfrac{1}{5 …"
+ },
+ {
+  "ma_cau": "T1080000002250",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A=-3x^3y^2-x^2y+3xy-1$ và đa thức $B=-x^2y-3x^3y^2+3xy-3$. Biết $N=A-B$. Bậc của đa thức $N$ là",
+  "lua_chon": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hãy thực hiện phép trừ rồi thu gọn: các hạng tử đồng dạng triệt tiêu và có thể chỉ còn một hằng số.\n**Bước 1.** Viết $A-B$ và bỏ ngoặc của $B$, nhớ đổi dấu mọi hạng tử trong ngoặc vì có dấu trừ đứng trước.\n**Bước 2.** Nhóm các hạng tử đồng dạng và cộng trừ hệ số.\n**Bước 3.** Xác định bậc của đa thức còn lại, nhớ rằng đa thức là một số khác 0 thì có bậc bằng 0.\n**Phần 2. Trình bày**\n$N=A-B=(-3x^3y^2-x^2y+3xy-1)-(-x^2y-3x^3y^2+3xy-3)$\n$=-3x^3y^2-x^2y+3xy-1+x^2y+3x^3y^2-3xy+3$\n$=(-3x^3y^2+3x^3y^2)+(-x^2y+x^2y)+(3xy-3xy)+(-1+3)$\n$=2$\nĐa thức $N=2$ là một số khác $0$ nên có bậc bằng $0$.\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001618",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(x+3)(x-4)-(2x+1)(x-3)=-x(x+2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** sau khi nhân các đa thức, hạng tử $x^2$ ở hai vế bằng nhau nên triệt tiêu, còn một biểu thức bậc nhất.\n**Bước 1.** Nhân đa thức với đa thức ở vế trái và nhân $-x$ với $(x+2)$ ở vế phải.\n**Bước 2.** Bỏ ngoặc (đổi dấu mọi hạng tử trong ngoặc có dấu trừ đứng trước) rồi thu gọn từng vế.\n**Bước 3.** Chuyển các hạng tử chứa $x$ sang một vế, hạng tử tự do sang vế kia rồi tìm $x$.\n**Phần 2. Trình bày**\n$(x+3)(x-4)-(2x+1)(x-3)=-x(x+2)$\n$x^2-4x+3x-12-(2x^2-6x+x-3)=-x^2-2x$\n$x^2-x-12-2x^2+5x+3=-x^2-2x$\n$-x^2+4x-9=-x^2-2x$\n$4x+2x=9$\n$6x=9$\n$x=\\dfrac{3}{2}$\nVậy $x=\\dfrac{3}{2}$."
+ }
+]

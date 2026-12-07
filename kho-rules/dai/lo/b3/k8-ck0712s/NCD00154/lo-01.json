@@ -1,0 +1,561 @@
+[
+ {
+  "ma_cau": "T108000000770",
+  "loai": "tu_luan",
+  "de": "Tìm $x,\\ y,\\ z$ thỏa mãn $2x^2+2y^2+z^2+25-6y-2xy-8x+2z(y-x)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** viết vế trái thành **tổng các bình phương**; vì bình phương của một số không âm nên tổng bằng $0$ chỉ khi từng bình phương bằng $0$, từ đó tìm được cả ba số.\n**Bước 1.** Nhìn các hạng tử chứa $z$: $z^2$ và $2z(y-x)$ là hai hạng tử \"đầu\" của một bình phương dạng $(z+y-x)(z+y-x)$, nên thử ghép chúng thành bình phương này.\n**Bước 2.** Nhân $(z+y-x)(z+y-x)$ ra từng hạng tử rồi so với vế trái để biết phần còn lại sau khi tách bình phương đó: chỉ còn các hạng tử chứa $x$, $y$ và số $25$.\n**Bước 3.** Với phần còn lại, ghép $x^2$ cùng $-8x$ và $y^2$ cùng $-6y$, rồi tách số $25$ thành hai số để mỗi nhóm viết được thành tích của một hiệu với chính nó (nhân ra để kiể …"
+ },
+ {
+  "ma_cau": "T1080000002127",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số $x$, $y$ thỏa mãn đẳng thức $5x^2+5y^2+8xy+2x-2y+2=0$.\nTính giá trị của biểu thức $M=(x+y)^{2010}+(x+2)^{2011}+(y-1)^{2012}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tổng các bình phương bằng $0$, từ đó mỗi bình phương bằng $0$.\n**Bước 1.** Tách các hạng tử bậc hai thành $5x^2+5y^2+8xy=4(x+y)^2+x^2+y^2$.\n**Bước 2.** Ghép $x^2+2x+1$ và $y^2-2y+1$ để dùng hằng đẳng thức.\n**Bước 3.** Suy ra $x$, $y$ rồi thay vào $M$.\n**Phần 2. Trình bày**\n$5x^2+5y^2+8xy+2x-2y+2=0$\n$4(x+y)^2+(x^2+2x+1)+(y^2-2y+1)=0$\n$4(x+y)^2+(x+1)^2+(y-1)^2=0$.\nVì mỗi số hạng đều không âm nên mỗi số hạng bằng $0$: $x+y=0$, $x+1=0$, $y-1=0$.\nSuy ra $x=-1$, $y=1$.\n$M=0^{2010}+(-1+2)^{2011}+(1-1)^{2012}=0+1+0=1$.\nVậy $M=1$."
+ },
+ {
+  "ma_cau": "T108000000342",
+  "loai": "trac_nghiem",
+  "de": "Đẳng thức nào trong các đẳng thức sau là hằng đẳng thức bình phương của một tổng?",
+  "lua_chon": [
+   "$(a+b)^2=a^2+2ab+b^2$",
+   "$(a-b)^2=a^2-2ab+b^2$",
+   "$a^2-b^2=(a+b)(a-b)$",
+   "$(a+b)^3=a^3+3a^2b+3ab^2+b^3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** \"bình phương của một tổng\" là hằng đẳng thức có vế trái là **$(a+b)$ mũ 2**.\n**Bước 1.** Gọi tên từng phương án theo vế trái: bình phương của một tổng, bình phương của một hiệu, hiệu hai bình phương, lập phương của một tổng.\n**Bước 2.** Chọn phương án có vế trái là bình phương của tổng $a+b$.\n**Bước 3.** Kiểm tra lại vế phải của phương án đó có đúng dạng bình phương thứ nhất, bình phương thứ hai và hai lần tích của chúng hay không.\n**Chú ý:** đừng nhầm với $(a+b)^3$ (lập phương) hay $(a-b)^2$ (bình phương của một hiệu).\n**Phần 2. Trình bày**\n$(a+b)^2=a^2+2ab+b^2$ là hằng đẳng thức bình phương của một tổng.\n$(a-b)^2=a^2-2ab+b^2$ là bình phương của một hiệu; …"
+ },
+ {
+  "ma_cau": "T1080000002004",
+  "loai": "tu_luan",
+  "de": "Tính nhanh giá trị biểu thức: $B=(2x+1)^2+(2x-1)^2-2(1+2x)(1-2x)$ tại $x=100$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $(2x-1)^2=(1-2x)^2$ nên biểu thức có dạng $A^2+B^2-2AB$ với $A=2x+1$ và $B=1-2x$.\n**Bước 1.** Viết lại $(2x-1)^2$ thành $(1-2x)^2$ để cùng một mẫu số hạng.\n**Bước 2.** Nhận ra dạng bình phương của một hiệu $(A-B)^2$ rồi viết gọn.\n**Bước 3.** Rút gọn hiệu $A-B$ rồi thay $x=100$ để tính.\n**Phần 2. Trình bày**\n$B=(2x+1)^2+(1-2x)^2-2(2x+1)(1-2x)$\n$=\\left[(2x+1)-(1-2x)\\right]^2$\n$=(4x)^2=16x^2$\nThay $x=100$ vào $B$ ta được:\n$B=16\\cdot 100^2=160000$"
+ },
+ {
+  "ma_cau": "T1080000001158",
+  "loai": "trac_nghiem",
+  "de": "Khai triển biểu thức $x^2-9$ theo hằng đẳng thức ta được:",
+  "lua_chon": [
+   "$(x-3)^2$",
+   "$(x+3)^2$",
+   "$(x-9)(x+9)$",
+   "$(x-3)(x+3)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $9$ là bình phương của một số, nên $x^2-9$ là **hiệu hai bình phương**.\n**Bước 1.** Viết $9$ dưới dạng bình phương của một số để thấy rõ biểu thức có dạng $a^2-b^2$.\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương với $a=x$ và $b$ là số vừa tìm được.\n**Bước 3.** Đối chiếu kết quả với bốn phương án; có thể nhân ngược lại để kiểm tra.\n**Chú ý:** hiệu hai bình phương phân tích thành **tích** của tổng và hiệu hai số, không phải bình phương của một tổng hay một hiệu.\n**Phần 2. Trình bày**\n$x^2-9=x^2-3^2=(x-3)(x+3)$ (hiệu hai bình phương).\nKiểm tra: $(x-3)^2=x^2-6x+9$; $(x+3)^2=x^2+6x+9$; $(x-9)(x+9)=x^2-81$ nên A, B, C đều sai.\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001703",
+  "loai": "tu_luan",
+  "de": "Rút gọn các biểu thức sau rồi tính giá trị biểu thức: $H=(x-1)^3-(x+2)(x^2-2x+4)+3(x+4)(x-4)$ tại $x=\\dfrac{1}{-2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ba nhóm đều có hằng đẳng thức; sau khi bỏ ngoặc các hạng tử bậc 3 và bậc 2 triệt tiêu.\n**Bước 1.** Khai triển $(x-1)^3$ bằng hằng đẳng thức lập phương của một hiệu.\n**Bước 2.** Nhận ra tích đầu là tổng hai lập phương, tích sau là hiệu hai bình phương, rồi khai triển từng tích.\n**Bước 3.** Bỏ ngoặc đổi dấu, thu gọn rồi thay $x=\\dfrac{1}{-2}=-\\dfrac{1}{2}$.\n**Phần 2. Trình bày**\n$H=(x-1)^3-(x+2)(x^2-2x+4)+3(x+4)(x-4)$\n$=x^3-3x^2+3x-1-(x^3+8)+3(x^2-16)$\n$=x^3-3x^2+3x-1-x^3-8+3x^2-48$\n$=3x-57$\nThay $x=\\dfrac{1}{-2}=-\\dfrac{1}{2}$: $H=3\\cdot\\left(-\\dfrac{1}{2}\\right)-57=-\\dfrac{3}{2}-57=-\\dfrac{117}{2}$\nVậy $H=-\\dfrac{117}{2}$."
+ },
+ {
+  "ma_cau": "T1080000001551",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x+2)^2-x(x+3)=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển bình phương của một tổng và nhân $x$ vào ngoặc, hạng tử $x^2$ triệt tiêu.\n**Bước 1.** Dùng hằng đẳng thức khai triển $(x+2)^2$.\n**Bước 2.** Nhân $x(x+3)$, bỏ ngoặc đổi dấu rồi thu gọn.\n**Bước 3.** Chuyển các hạng tử sang hai vế rồi tìm giá trị của $x$.\n**Phần 2. Trình bày**\n$(x+2)^2-x(x+3)=2$\n$x^2+4x+4-x^2-3x=2$\n$x+4=2$\n$x=-2$\nVậy $x=-2$."
+ },
+ {
+  "ma_cau": "T1080000001694",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn các biểu thức sau, rồi tính giá trị biểu thức: $F=(x+y)(x^2-xy+y^2)+3(2x-y)(4x^2+2xy+y^2)$ tại $x+y=2$; $y=-3$.",
+  "dap_an": "3179",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi tích có dạng hằng đẳng thức tổng (hiệu) hai lập phương, rút gọn được thành đa thức rất ngắn.\n**Bước 1.** Nhận ra $(x+y)(x^2-xy+y^2)=x^3+y^3$ theo hằng đẳng thức tổng hai lập phương.\n**Bước 2.** Nhận ra $(2x-y)(4x^2+2xy+y^2)=(2x)^3-y^3$ theo hằng đẳng thức hiệu hai lập phương rồi nhân với 3.\n**Bước 3.** Cộng lại để được $F$ theo $x$, $y$; tìm $x$ từ $x+y=2$ và $y=-3$ rồi thay vào.\n**Phần 2. Trình bày**\n$F=(x+y)(x^2-xy+y^2)+3(2x-y)(4x^2+2xy+y^2)$\n$=x^3+y^3+3(8x^3-y^3)$\n$=x^3+y^3+24x^3-3y^3$\n$=25x^3-2y^3$\nTừ $x+y=2$ và $y=-3$ suy ra $x=2-(-3)=5$.\nThay $x=5$; $y=-3$: $F=25\\cdot 5^3-2\\cdot(-3)^3=3125+54=3179$\nVậy $F=3179$."
+ },
+ {
+  "ma_cau": "T1080000001516",
+  "loai": "tu_luan",
+  "de": "Rút gọn rồi tính giá trị của biểu thức $G=(x-1)^3-(x+2)(x^2-2x+4)+3(x+4)(x-4)$ tại $x=\\dfrac{1}{-2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ba hằng đẳng thức khác nhau (lập phương hiệu, tổng hai lập phương, hiệu hai bình phương); các hạng tử bậc ba và bậc hai triệt tiêu hết.\n**Bước 1.** Khai triển $(x-1)^3$ theo hằng đẳng thức lập phương của một hiệu.\n**Bước 2.** Nhận ra $(x+2)(x^2-2x+4)$ có dạng $(a+b)(a^2-ab+b^2)$ và $(x+4)(x-4)$ có dạng $(a+b)(a-b)$.\n**Bước 3.** Bỏ ngoặc (chú ý dấu trừ trước tích thứ hai), thu gọn rồi thay $x=\\dfrac{1}{-2}=\\dfrac{-1}{2}$.\n**Phần 2. Trình bày**\n$G=(x-1)^3-(x+2)(x^2-2x+4)+3(x+4)(x-4)$\n$=x^3-3x^2+3x-1-(x^3+8)+3(x^2-16)$\n$=x^3-3x^2+3x-1-x^3-8+3x^2-48$\n$=3x-57$\nThay $x=\\dfrac{-1}{2}$ vào $G$ ta được:\n$G=3 \\cdot \\dfrac{-1}{2}-57=\\dfrac{-3}{2}-57=\\dfrac{-117}{2}$\n …"
+ },
+ {
+  "ma_cau": "T1080000001451",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x-4)^2-36=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $36=6^2$ nên vế trái là hiệu của hai bình phương, phân tích được thành tích hai thừa số.\n**Bước 1.** Viết $36$ dưới dạng bình phương của một số để nhận ra hằng đẳng thức hiệu hai bình phương.\n**Bước 2.** Phân tích vế trái thành tích của hai biểu thức rồi thu gọn từng ngoặc.\n**Bước 3.** Cho mỗi thừa số bằng $0$ để tìm hai giá trị của $x$.\n**Phần 2. Trình bày**\n$(x-4)^2-36=0$\n$(x-4)^2-6^2=0$\n$(x-4-6)(x-4+6)=0$\n$(x-10)(x+2)=0$\nDo đó $x-10=0$ hoặc $x+2=0$.\n$x=10$ hoặc $x=-2$.\nVậy $x=10$ hoặc $x=-2$."
+ },
+ {
+  "ma_cau": "T1080000001997",
+  "loai": "tu_luan",
+  "de": "Tính nhanh: $2004^2-16$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** viết $16=4^2$ để dùng hiệu hai bình phương.\n**Bước 1.** Viết $16$ thành bình phương của một số.\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương để viết thành tích hai số tròn.\n**Bước 3.** Tính tích hai số vừa tìm.\n**Phần 2. Trình bày**\n$2004^2-16$\n$=2004^2-4^2$\n$=(2004-4)(2004+4)$\n$=2000\\cdot 2008$\n$=4016000$"
+ },
+ {
+  "ma_cau": "T1080000001838",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(3x-1)^2=16$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chuyển $16$ sang vế trái để được hiệu hai bình phương $(3x-1)^2-4^2$ rồi phân tích thành tích.\n**Bước 1.** Chuyển vế để vế phải bằng $0$ và viết $16=4^2$.\n**Bước 2.** Phân tích hiệu hai bình phương thành tích hai nhân tử.\n**Bước 3.** Tích bằng $0$ thì một thừa số bằng $0$; xét từng thừa số để tìm $x$.\n**Phần 2. Trình bày**\n$(3x-1)^2=16$\n$(3x-1)^2-4^2=0$\n$(3x-1-4)(3x-1+4)=0$\n$(3x-5)(3x+3)=0$\n$3x-5=0$ hoặc $3x+3=0$\n$x=\\dfrac{5}{3}$ hoặc $x=-1$.\nVậy $x=\\dfrac{5}{3}$ hoặc $x=-1$."
+ },
+ {
+  "ma_cau": "T1080000001684",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $(x-2y)^2+(x+2y)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển từng tích và từng luỹ thừa bằng quy tắc nhân đa thức hoặc hằng đẳng thức, bỏ ngoặc đúng dấu rồi gộp các hạng tử đồng dạng.\n**Bước 1.** Tách biểu thức thành các nhóm hạng tử ngăn cách bởi dấu cộng hoặc dấu trừ nằm ngoài ngoặc: ở đây có 2 nhóm.\n**Bước 2.** Khai triển từng nhóm: nhóm 1 là luỹ thừa của một tổng hoặc một hiệu nên dùng hằng đẳng thức; nhóm 2 là luỹ thừa của một tổng hoặc một hiệu nên dùng hằng đẳng thức.\n**Bước 3.** Viết kết quả khai triển của mỗi nhóm trong ngoặc; nhóm đứng sau dấu trừ thì khi bỏ ngoặc phải đổi dấu tất cả các hạng tử.\n**Bước 4.** Gộp các hạng tử đồng dạng và sắp xếp theo luỹ thừa giảm dần của biến để được kết quả thu …"
+ },
+ {
+  "ma_cau": "T1080000001440",
+  "loai": "trac_nghiem",
+  "de": "Với $A$, $B$ bất kỳ, khẳng định nào sau đây là đúng?",
+  "lua_chon": [
+   "$(A+B)^3=A^3+B^3$",
+   "$(A-B)^3=A^3-B^3$",
+   "$(A-B)^3=A^3-3A^2B-3AB^2-B^3$",
+   "$(A+B)^3=A^3+3A^2B+3AB^2+B^3$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển lập phương của một tổng hay một hiệu luôn có bốn hạng tử, không phải hai.\n**Bước 1.** Nhắc lại hằng đẳng thức lập phương của một tổng: dấu các hạng tử đều dương.\n**Bước 2.** Nhắc lại lập phương của một hiệu: dấu các hạng tử đan xen nhau, bắt đầu bằng dấu cộng.\n**Bước 3.** Đối chiếu từng phương án với hai hằng đẳng thức, loại phương án chỉ có hai hạng tử hoặc sai dấu.\n**Phần 2. Trình bày**\nTa có $(A+B)^3=A^3+3A^2B+3AB^2+B^3$ và $(A-B)^3=A^3-3A^2B+3AB^2-B^3$.\nPhương án A, B chỉ có hai hạng tử nên sai.\nPhương án C sai dấu ở hạng tử $3AB^2$ nên sai.\nChọn D."
+ },
+ {
+  "ma_cau": "T108000000187",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức $\\dfrac{1}{4}x^2y^2+xy+1$ bằng",
+  "lua_chon": [
+   "$\\left(\\dfrac{1}{4}xy+1\\right)^2$",
+   "$\\left(xy+\\dfrac{1}{2}\\right)^2$",
+   "$\\left(\\dfrac{1}{2}xy+1\\right)^2$",
+   "$\\left(\\dfrac{1}{2}xy-1\\right)^2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu thức có ba hạng tử, hai hạng tử đầu và cuối là bình phương của một biểu thức, nên thử viết dưới dạng bình phương của một tổng.\n**Bước 1.** Viết hạng tử đầu và hạng tử cuối thành bình phương: $\\dfrac{1}{4}x^2y^2=\\left(\\dfrac{1}{2}xy\\right)^2$ và $1=1^2$.\n**Bước 2.** Gọi hai số hạng là $A$ và $B$ rồi kiểm tra hạng tử giữa có đúng bằng $2AB$ không.\n**Bước 3.** Dựa vào dấu của hạng tử giữa để chọn bình phương của một tổng hay của một hiệu.\n**Phần 2. Trình bày**\n$\\dfrac{1}{4}x^2y^2+xy+1=\\left(\\dfrac{1}{2}xy\\right)^2+2 \\cdot \\dfrac{1}{2}xy \\cdot 1+1^2$\n$=\\left(\\dfrac{1}{2}xy+1\\right)^2$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001912",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức: $A=(x-1)(x+2)(x+3)(x+6)+2045$.",
+  "dap_an": "2009",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ghép các thừa số thành hai cặp sao cho hai tích có cùng phần chứa biến, rồi đặt ẩn phụ để đưa về dạng bình phương cộng một số.\n**Bước 1.** Ghép $(x-1)$ với $(x+6)$ và $(x+2)$ với $(x+3)$ vì hai cặp này có cùng tổng $5$ ở phần hệ số.\n**Bước 2.** Nhân từng cặp, nhận ra hai tích chỉ khác nhau ở số hạng tự do $-6$ và $+6$ nên dùng hằng đẳng thức hiệu hai bình phương.\n**Bước 3.** Biểu thức trở thành bình phương của một biểu thức cộng một hằng số; dùng bình phương luôn không âm để tìm giá trị nhỏ nhất.\n**Bước 4.** Tìm giá trị của $x$ làm bình phương bằng 0 để chỉ ra dấu bằng xảy ra.\n**Phần 2. Trình bày**\n$A=(x-1)(x+2)(x+3)(x+6)+2045$\n$=[(x-1)(x+6)][(x+2)(x+3)]+2 …"
+ },
+ {
+  "ma_cau": "T1080000002093",
+  "loai": "tu_luan",
+  "de": "Triển khai biểu thức sau theo hằng đẳng thức: $\\left(\\dfrac32x-2\\right)^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dùng hằng đẳng thức bình phương của một hiệu với $A=\\dfrac32x$ và $B=2$.\n**Bước 1.** Xác định hai số hạng của hiệu là $A=\\dfrac32x$ và $B=2$.\n**Bước 2.** Tính $A^2$, $2AB$ và $B^2$ (chú ý hệ số phân số).\n**Bước 3.** Viết kết quả theo hằng đẳng thức $(A-B)^2=A^2-2AB+B^2$.\n**Phần 2. Trình bày**\n$\\left(\\dfrac32x-2\\right)^2=\\left(\\dfrac32x\\right)^2-2\\cdot\\dfrac32x\\cdot 2+2^2$\n$=\\dfrac94x^2-6x+4$."
+ },
+ {
+  "ma_cau": "T1080000001781",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(2x-1)^2=25$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách chuyển $25=5^2$ sang vế trái và dùng hằng đẳng thức hiệu hai bình phương.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Ghi lại mọi giá trị của $x$ tìm được, bỏ giá trị trùng, rồi kết luận.\n**Phần 2. Trình bày**\n$(2x-1)^2=25$\n$(2x-1)^2-5^2=0$\n$(2x-1-5)(2x-1+5)=0$\n$(2x-6)(2x+4)=0$\n$4(x-3)(x+2)=0$\nVì tích bằng 0 nên $x-3=0$ hoặc $x+2= …"
+ },
+ {
+  "ma_cau": "T1080000001914",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a+b=1$. Tính giá trị của các biểu thức sau: $M=a^3+b^3+3ab(a^2+b^2)+6a^2b^2(a+b)$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** viết $a^3+b^3$ và $a^2+b^2$ qua tổng $a+b=1$ và tích $ab$, rồi các hạng tử chứa $ab$ sẽ triệt tiêu nhau.\n**Bước 1.** Dùng hằng đẳng thức lập phương của một tổng để biểu diễn $a^3+b^3$ theo $a+b$ và $ab$, rồi thay $a+b=1$.\n**Bước 2.** Dùng hằng đẳng thức bình phương của một tổng để biểu diễn $a^2+b^2$ theo $a+b$ và $ab$.\n**Bước 3.** Thay các kết quả và $a+b=1$ vào $M$, bỏ ngoặc rồi thu gọn.\n**Phần 2. Trình bày**\nVì $a+b=1$ nên $(a+b)^3=1$, mà $(a+b)^3=a^3+b^3+3ab(a+b)$ nên $a^3+b^3=1-3ab$.\nVì $(a+b)^2=a^2+2ab+b^2$ nên $a^2+b^2=1-2ab$.\nKhi đó:\n$M=(1-3ab)+3ab(1-2ab)+6a^2b^2 \\cdot 1$\n$=1-3ab+3ab-6a^2b^2+6a^2b^2$\n$=1$\nVậy $M=1$."
+ },
+ {
+  "ma_cau": "T1080000001146",
+  "loai": "tu_luan",
+  "de": "Cho $a^2+b^2+c^2=ab+bc+ca$ và $a+b+c=2025$. Tính $a$, $b$, $c$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biến đổi điều kiện thứ nhất về tổng của ba bình phương bằng $0$; mỗi bình phương không âm nên cả ba bằng $0$.\n**Bước 1.** Nhân hai vế của điều kiện thứ nhất với $2$ rồi chuyển hết các hạng tử sang vế trái, để vế phải bằng $0$.\n**Bước 2.** Ghép các hạng tử ở vế trái thành ba hằng đẳng thức bình phương của một hiệu: $(a-b)^2$, $(b-c)^2$, $(c-a)^2$.\n**Bước 3.** Vì mỗi bình phương luôn lớn hơn hoặc bằng $0$ mà tổng ba số đó bằng $0$, nên mỗi bình phương phải bằng $0$, từ đó suy ra quan hệ giữa $a$, $b$, $c$.\n**Bước 4.** Thay quan hệ vừa tìm được vào điều kiện $a+b+c=2025$ để tìm giá trị của từng số.\n**Chú ý:** không được kết luận ngay $a=b=c$ từ điều kiện đầu; …"
+ },
+ {
+  "ma_cau": "T1080000001688",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $E=3x^2-2x+3y^2-2y+6xy-100$ tại $x+y=10$.",
+  "dap_an": "180",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm các hạng tử để xuất hiện $x+y$, rồi thay thẳng $x+y=10$ vào, không cần tìm riêng $x$, $y$.\n**Bước 1.** Gom các hạng tử $3x^2$, $3y^2$, $6xy$ lại: ba hạng tử này có hệ số cùng chia hết cho 3, đặt 3 làm thừa số chung.\n**Bước 2.** Nhận ra tổng trong ngoặc là bình phương của $x+y$, và gom hai hạng tử bậc nhất thành $-2(x+y)$.\n**Bước 3.** Thay $x+y=10$ vào biểu thức đã viết theo $x+y$ rồi tính.\n**Phần 2. Trình bày**\n$E=3x^2-2x+3y^2-2y+6xy-100$\n$=3(x^2+2xy+y^2)-2(x+y)-100$\n$=3(x+y)^2-2(x+y)-100$\nThay $x+y=10$: $E=3\\cdot 10^2-2\\cdot 10-100=300-20-100=180$\nVậy $E=180$."
+ },
+ {
+  "ma_cau": "T108000000206",
+  "loai": "tra_loi_ngan",
+  "de": "Tính nhanh: $97^2-9$.",
+  "dap_an": "9400",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vì $9=3^2$ nên biểu thức là một **hiệu của hai bình phương**; dùng hằng đẳng thức để khỏi phải tính $97^2$.\n**Bước 1.** Viết số 9 thành $3^2$ để thấy biểu thức có dạng $A^2-B^2$ với $A=97$ và $B=3$.\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương $A^2-B^2=(A-B)(A+B)$ để đổi thành một tích.\n**Bước 3.** Tính hiệu và tổng của hai số, ta được hai số tròn chục, tròn trăm nên nhân nhẩm được.\n**Phần 2. Trình bày**\n$97^2-9=97^2-3^2$\n$=(97-3)(97+3)$\n$=94 \\cdot 100$\n$=9400$\nVậy $97^2-9=9400$."
+ },
+ {
+  "ma_cau": "T1080000001569",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm GTNN của biểu thức: $M=xy(x-2)(y+6)+12x^2-24x+3y^2+18y+2023$.",
+  "dap_an": "1993",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm $x(x-2)$ và $y(y+6)$ rồi đặt $u=x^2-2x$, $v=y^2+6y$; biểu thức thành $uv+12u+3v+2023$, đưa về tích $(u+3)(v+12)$.\n**Bước 1.** Nhận ra $xy(x-2)(y+6)=x(x-2) \\cdot y(y+6)$ và $12x^2-24x$, $3y^2+18y$ cùng chứa các nhóm đó.\n**Bước 2.** Đặt $u$, $v$ rồi biến đổi biểu thức thành $(u+3)(v+12)$ cộng một hằng số.\n**Bước 3.** Viết $u+3$ và $v+12$ thành bình phương cộng số dương để chỉ ra giá trị nhỏ nhất của mỗi thừa số.\n**Bước 4.** Do cả hai thừa số dương, tích nhỏ nhất khi mỗi thừa số nhỏ nhất; tìm $x$, $y$ để đạt.\n**Phần 2. Trình bày**\n$M=x(x-2) \\cdot y(y+6)+12x(x-2)+3y(y+6)+2023$\nĐặt $u=x^2-2x$ và $v=y^2+6y$, ta có $M=uv+12u+3v+2023$.\n$M=uv+12u+3v+36-36+2023 …"
+ },
+ {
+  "ma_cau": "T1080000001922",
+  "loai": "trac_nghiem",
+  "de": "Trong các đẳng thức sau, đẳng thức đúng là:",
+  "lua_chon": [
+   "$(x-y)^3=x^3+3x^2y+3xy^2+y^3$",
+   "$(x-y)^3=x^3-3xy^2+3x^2y-y^3$",
+   "$(x-y)^3=x^3-3x^2y+3xy^2-y^3$",
+   "$(x-y)^3=x^3+3x^2y-3xy^2+y^3$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lập phương của một hiệu có dấu đan xen $+,-,+,-$ và số mũ của $x$ giảm dần, của $y$ tăng dần.\n**Bước 1.** Nhớ hằng đẳng thức lập phương của một hiệu: bốn hạng tử, hệ số $1,3,3,1$.\n**Bước 2.** Xác định dấu từng hạng tử: hạng tử chứa số mũ lẻ của $y$ mang dấu trừ.\n**Bước 3.** Sắp xếp số mũ của $x$ giảm dần, của $y$ tăng dần rồi đối chiếu với các phương án.\n**Phần 2. Trình bày**\nTheo hằng đẳng thức lập phương của một hiệu:\n$(x-y)^3=x^3-3x^2y+3xy^2-y^3$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001969",
+  "loai": "tu_luan",
+  "de": "Thu gọn các biểu thức sau: $x^2+4x+4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ba hạng tử có dạng $A^2+2AB+B^2$ nên viết gọn thành bình phương của một tổng.\n**Bước 1.** Xác định $A=x$ vì hạng tử đầu là $x^2$.\n**Bước 2.** Xác định $B=2$ rồi kiểm tra hạng tử giữa có bằng $2AB$ hay không.\n**Bước 3.** Viết gọn thành bình phương của một tổng.\n**Phần 2. Trình bày**\n$x^2+4x+4$\n$=x^2+2\\cdot x\\cdot 2+2^2$\n$=(x+2)^2$"
+ },
+ {
+  "ma_cau": "T108000000680",
+  "loai": "tra_loi_ngan",
+  "de": "Cho số thực $x$ thoả mãn $x^2-6x+3=0$. Tính giá trị của biểu thức $P=x^2+\\dfrac{9}{x^2}$.",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia hai vế của điều kiện cho $x$ để đưa về dạng $x+\\dfrac{3}{x}$, rồi bình phương hai vế để xuất hiện đúng $x^2+\\dfrac{9}{x^2}$.\n**Bước 1.** Kiểm tra $x=0$ có thoả điều kiện không: thay vào vế trái thấy khác $0$, nên $x\\neq 0$ và được phép chia hai vế cho $x$.\n**Bước 2.** Chia từng hạng tử của vế trái cho $x$ để điều kiện thành dạng $x+\\dfrac{3}{x}$ bằng một số, đưa hạng tử số sang vế phải.\n**Bước 3.** Nhận ra $x^2$ và $\\dfrac{9}{x^2}$ là bình phương của $x$ và $\\dfrac{3}{x}$, nên bình phương hai vế rồi khai triển hằng đẳng thức bình phương của một tổng.\n**Bước 4.** Hạng tử giữa là hai lần tích $x$ nhân $\\dfrac{3}{x}$ nên chỉ còn là một số; chuyển nó sang …"
+ },
+ {
+  "ma_cau": "T1080000001990",
+  "loai": "tu_luan",
+  "de": "Thu gọn các biểu thức sau: $D=(2x+3)^3+(1-2x)^3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển hai lập phương rồi cộng, các hạng tử bậc ba sẽ triệt tiêu.\n**Bước 1.** Khai triển $(2x+3)^3$ theo lập phương của một tổng.\n**Bước 2.** Khai triển $(1-2x)^3$ theo lập phương của một hiệu.\n**Bước 3.** Cộng hai kết quả rồi gộp các hạng tử đồng dạng.\n**Phần 2. Trình bày**\n$D=(2x+3)^3+(1-2x)^3$\n$=8x^3+36x^2+54x+27+1-6x+12x^2-8x^3$\n$=48x^2+48x+28$"
+ },
+ {
+  "ma_cau": "T1080000001822",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức sau: $A=x^2+2y^2+2xy+2x-2y+10$.",
+  "dap_an": "5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** viết $A$ thành tổng các bình phương cộng một hằng số, khi đó giá trị nhỏ nhất chính là hằng số đó.\n**Bước 1.** Gom $x^2+2xy+2x$ cùng một phần của $y$ vào bình phương $(x+y+1)^2$ để triệt tiêu $xy$ và $x$.\n**Bước 2.** Phần còn lại chỉ chứa $y$; hoàn thành bình phương để được $(y-2)^2$ cộng hằng số.\n**Bước 3.** Dùng bình phương không âm để chặn dưới $A$ và kiểm tra giá trị $x$, $y$ làm hai bình phương cùng bằng $0$.\n**Phần 2. Trình bày**\nTa có $A=(x^2+y^2+1+2xy+2x+2y)+(y^2-4y+4)+5$\n$=(x+y+1)^2+(y-2)^2+5$.\nVì $(x+y+1)^2\\ge 0$ và $(y-2)^2\\ge 0$ với mọi $x$, $y$\nnên $A\\ge 5$.\nDấu bằng xảy ra khi $y-2=0$ và $x+y+1=0$, tức là $y=2$, $x=-3$.\nVậy giá trị nhỏ nhất c …"
+ },
+ {
+  "ma_cau": "T1080000001223",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức $x^3-y^3$ được viết dưới dạng tích là:",
+  "lua_chon": [
+   "$(x-y)(x^2-xy+y^2)$.",
+   "$(x+y)(x^2+xy+y^2)$.",
+   "$(x+y)(x^2-xy+y^2)$.",
+   "$(x-y)(x^2+xy+y^2)$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đây là hằng đẳng thức **hiệu hai lập phương**; chú ý dấu của hai thừa số.\n**Bước 1.** Nhắc lại: hiệu hai lập phương bằng tích của hiệu hai số với bình phương thiếu của tổng hai số đó.\n**Bước 2.** Xác định hai số là $x$ và $y$, viết thừa số thứ nhất là hiệu $x-y$.\n**Bước 3.** Viết thừa số thứ hai là $x^2+xy+y^2$ (dấu giữa là dấu cộng) rồi tìm phương án trùng khớp.\n**Chú ý:** hằng đẳng thức tổng hai lập phương mới có thừa số $x^2-xy+y^2$, đừng nhầm hai hằng đẳng thức này.\n**Phần 2. Trình bày**\n$x^3-y^3=(x-y)(x^2+xy+y^2)$ (hiệu hai lập phương).\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001681",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $3x(x+2)^2-2(x+3)(x-1)(x+1)-(2x-3)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển từng tích và từng luỹ thừa bằng quy tắc nhân đa thức hoặc hằng đẳng thức, bỏ ngoặc đúng dấu rồi gộp các hạng tử đồng dạng.\n**Bước 1.** Tách biểu thức thành các nhóm hạng tử ngăn cách bởi dấu cộng hoặc dấu trừ nằm ngoài ngoặc: ở đây có 3 nhóm.\n**Bước 2.** Khai triển từng nhóm: nhóm 1 là tích nên nhân từng hạng tử với nhau; nhóm 2 là tích nên nhân từng hạng tử với nhau; nhóm 3 là luỹ thừa của một tổng hoặc một hiệu nên dùng hằng đẳng thức.\n**Bước 3.** Viết kết quả khai triển của mỗi nhóm trong ngoặc; nhóm đứng sau dấu trừ thì khi bỏ ngoặc phải đổi dấu tất cả các hạng tử.\n**Bước 4.** Gộp các hạng tử đồng dạng và sắp xếp theo luỹ thừa giảm dần của b …"
+ },
+ {
+  "ma_cau": "T1080000001972",
+  "loai": "tu_luan",
+  "de": "Thu gọn các biểu thức sau: $x^3+12x^2+48x+64$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bốn hạng tử có dạng $A^3+3A^2B+3AB^2+B^3$ nên viết gọn thành lập phương của một tổng.\n**Bước 1.** Xác định $A=x$ vì hạng tử đầu là $x^3$ và $B=4$ vì hạng tử cuối là $64=4^3$.\n**Bước 2.** Kiểm tra hai hạng tử giữa có bằng $3A^2B$ và $3AB^2$ hay không.\n**Bước 3.** Viết gọn thành lập phương của một tổng.\n**Phần 2. Trình bày**\n$x^3+12x^2+48x+64$\n$=x^3+3\\cdot x^2\\cdot 4+3\\cdot x\\cdot 4^2+4^3$\n$=(x+4)^3$"
+ },
+ {
+  "ma_cau": "T1080000002481",
+  "loai": "trac_nghiem",
+  "de": "Rút gọn biểu thức $B=(2a-3)(a+1)-(a-4)^2-a(a+7)$ ta được:",
+  "lua_chon": [
+   "$0$",
+   "$1$",
+   "$19$",
+   "$-19$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển từng tích, bình phương một hiệu, rồi bỏ ngoặc và gom các hạng tử đồng dạng.\n**Bước 1.** Nhân đa thức với đa thức cho $(2a-3)(a+1)$ và nhân đơn thức với đa thức cho $a(a+7)$.\n**Bước 2.** Khai triển $(a-4)^2$ bằng hằng đẳng thức bình phương của một hiệu.\n**Bước 3.** Bỏ ngoặc (đổi dấu mọi hạng tử trong ngoặc đứng sau dấu trừ) rồi gom các hạng tử cùng bậc.\n**Phần 2. Trình bày**\n$B=(2a-3)(a+1)-(a-4)^2-a(a+7)$\n$=(2a^2+2a-3a-3)-(a^2-8a+16)-(a^2+7a)$\n$=2a^2-a-3-a^2+8a-16-a^2-7a$\n$=(2a^2-a^2-a^2)+(-a+8a-7a)+(-3-16)$\n$=-19$\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001628",
+  "loai": "tra_loi_ngan",
+  "de": "Người ta cần lập hàng rào quanh khu vực bảo vệ có dạng hình chữ nhật cho một toà nhà như hình vẽ bên. Hỏi nếu có $80$ m hàng rào bao quanh $3$ mặt như trên thì diện tích tối đa của khu vực bảo vệ là bao nhiêu?",
+  "dap_an": "800",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hàng rào chỉ bao ba mặt (một cạnh $x$ và hai cạnh $y$), nên tổng chiều dài hàng rào là $x+2y$; diện tích $xy$ trở thành biểu thức bậc hai của $y$.\n**Bước 1.** Đọc hình: hàng rào gồm một cạnh dài $x$ và hai cạnh dài $y$, còn mặt thứ tư là tường toà nhà; viết hệ thức giữa $x$ và $y$ theo chiều dài $80$ m.\n**Bước 2.** Biểu diễn $x$ theo $y$ rồi viết diện tích $S=xy$ thành đa thức bậc hai của $y$.\n**Bước 3.** Viết đa thức dưới dạng một hằng số trừ đi một bình phương để tìm $y$ làm diện tích lớn nhất rồi tính $x$.\n**Phần 2. Trình bày**\nHàng rào bao ba mặt gồm một cạnh dài $x$ (m) và hai cạnh dài $y$ (m) nên $x+2y=80$, suy ra $x=80-2y$ (với $0<y<40$).\nDiện tích  …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001666",
+  "loai": "tu_luan",
+  "de": "Tìm GTNN của biểu thức sau: $A=2x^2+y^2+2xy+2x-2y+2028$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tách biểu thức thành tổng hai bình phương và một hằng số, trong đó một bình phương chứa cả $x$ và $y$.\n**Bước 1.** Gom các hạng tử $x^2$, $y^2$, $2xy$, $-2x$, $-2y$ cùng một hằng số thành bình phương của $x+y-1$.\n**Bước 2.** Phần còn lại chỉ chứa $x$ nên gom thành bình phương của $x+2$ cùng hằng số.\n**Bước 3.** Dùng bình phương không âm để tìm giá trị nhỏ nhất và giá trị của $x$, $y$ tương ứng.\n**Phần 2. Trình bày**\n$A=2x^2+y^2+2xy+2x-2y+2028$\n$A=(x^2+y^2+1+2xy-2x-2y)+(x^2+4x+4)+2023$\n$A=(x+y-1)^2+(x+2)^2+2023$\nVì $(x+y-1)^2\\ge 0$ và $(x+2)^2\\ge 0$ nên $A\\ge 2023$.\nDấu bằng xảy ra khi $x+2=0$ và $x+y-1=0$, tức $x=-2$, $y=3$.\nVậy GTNN của $A$ là $2023$ khi  …"
+ },
+ {
+  "ma_cau": "T1080000002406",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x+1)^2-(x-1)^2-3(x-3)(x+3)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhận ra các hằng đẳng thức bình phương của một tổng, bình phương của một hiệu và hiệu hai bình phương để khai triển nhanh.\n**Bước 1.** Khai triển $(x+1)^2$ và $(x-1)^2$ bằng hằng đẳng thức bình phương của một tổng, một hiệu.\n**Bước 2.** Khai triển $(x-3)(x+3)$ bằng hằng đẳng thức hiệu hai bình phương rồi nhân với $-3$.\n**Bước 3.** Bỏ ngoặc (đổi dấu hạng tử của $(x-1)^2$ vì có dấu trừ đứng trước) rồi thu gọn.\n**Phần 2. Trình bày**\n$(x+1)^2-(x-1)^2-3(x-3)(x+3)$\n$=(x^2+2x+1)-(x^2-2x+1)-3(x^2-9)$\n$=x^2+2x+1-x^2+2x-1-3x^2+27$\n$=-3x^2+4x+27$"
+ },
+ {
+  "ma_cau": "T1080000001689",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn các biểu thức sau, rồi tính giá trị biểu thức: $A=x^2-8xy+16y^2$ tại $-x+4y=-3$.",
+  "dap_an": "9",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $A$ là bình phương của $x-4y$, còn điều kiện $-x+4y=-3$ cho biết ngay giá trị của $x-4y$.\n**Bước 1.** Nhận ra $x^2-8xy+16y^2=x^2-2\\cdot x\\cdot 4y+(4y)^2$ và rút gọn bằng hằng đẳng thức bình phương của một hiệu.\n**Bước 2.** Đổi điều kiện $-x+4y=-3$ thành giá trị của $x-4y$ bằng cách nhân hai vế với $-1$.\n**Bước 3.** Thay giá trị của $x-4y$ vào dạng gọn rồi tính.\n**Phần 2. Trình bày**\n$A=x^2-8xy+16y^2=(x-4y)^2$\nTừ $-x+4y=-3$ suy ra $x-4y=3$.\nDo đó $A=3^2=9$.\nVậy $A=9$."
+ },
+ {
+  "ma_cau": "T1080000001693",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn các biểu thức sau, rồi tính giá trị biểu thức: $E=-(2x-y)^3-x(2x-y)^2-y^3$ tại $(x-2)^2+y^2=0$.",
+  "dap_an": "-96",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn $E$ bằng hằng đẳng thức lập phương của một hiệu và bình phương của một hiệu; còn điều kiện \"tổng hai bình phương bằng 0\" cho ngay $x$ và $y$.\n**Bước 1.** Khai triển $(2x-y)^3$ và $(2x-y)^2$ bằng hằng đẳng thức, nhân $x$ vào, bỏ ngoặc đúng dấu rồi gộp hạng tử đồng dạng.\n**Bước 2.** Vì $(x-2)^2\\ge 0$ và $y^2\\ge 0$ nên tổng bằng 0 chỉ khi cả hai số hạng bằng 0, từ đó tìm $x$ và $y$.\n**Bước 3.** Thay $x$, $y$ vừa tìm được vào biểu thức đã rút gọn rồi tính.\n**Phần 2. Trình bày**\n$E=-(2x-y)^3-x(2x-y)^2-y^3$\n$=-(8x^3-12x^2y+6xy^2-y^3)-x(4x^2-4xy+y^2)-y^3$\n$=-8x^3+12x^2y-6xy^2+y^3-4x^3+4x^2y-xy^2-y^3$\n$=-12x^3+16x^2y-7xy^2$\nVì $(x-2)^2\\ge 0$ và $y^2\\ge 0$  …"
+ },
+ {
+  "ma_cau": "T1080000001237",
+  "loai": "trac_nghiem",
+  "de": "Kết quả khai triển biểu thức $(1-2x)^2$ là",
+  "lua_chon": [
+   "$1-2x+4x^2$",
+   "$1-4x+4x^2$",
+   "$1-2x+2x^2$",
+   "$1-4x-4x^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đây là bình phương của một hiệu: $(A-B)^2=A^2-2AB+B^2$.\n**Bước 1.** Nhận ra biểu thức có dạng hiệu hai số hạng đem bình phương, với $A=1$ và $B=2x$.\n**Bước 2.** Tính ba hạng tử: bình phương số hạng thứ nhất, hai lần tích hai số hạng, bình phương số hạng thứ hai.\n**Bước 3.** Ghép ba hạng tử theo thứ tự cộng trừ của hằng đẳng thức rồi so với các phương án.\n**Chú ý:** bình phương của $2x$ là $4x^2$ (cả hệ số lẫn biến đều được bình phương) và hạng tử cuối luôn mang dấu cộng.\n**Phần 2. Trình bày**\n$(1-2x)^2=1^2-2 \\cdot 1 \\cdot 2x+(2x)^2$\n$=1-4x+4x^2$\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002225",
+  "loai": "tu_luan",
+  "de": "Một sân vận động hình chữ nhật có chiều dài $5x+3y$ (m) và chiều rộng là $5x-3y$ (m). Người ta làm lối đi xung quanh sân vận động, độ rộng của lối đi là $3$ m, phần trong là phần sân trồng cỏ phục vụ cho các trận bóng đá.\na) Viết biểu thức biểu thị diện tích mặt sân có trồng cỏ theo $x$ và $y$.\nb) Tính số tiền trồng cỏ cho mặt sân trên khi $x=10$, $y=2$. Biết số tiền để trồng $1$ $m^2$ cỏ là $50\\,000$ đồng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lối đi rộng $3$ m chạy xung quanh nên mỗi kích thước của phần trồng cỏ giảm đi $3+3=6$ m so với kích thước sân.\n**Bước 1.** Ý a: tính chiều dài và chiều rộng của phần trồng cỏ bằng cách trừ đi hai lần độ rộng lối đi.\n**Bước 2.** Ý a: nhân chiều dài với chiều rộng, rút gọn bằng hằng đẳng thức hiệu hai bình phương với $A=5x-6$ và $B=3y$.\n**Bước 3.** Ý b: thay $x=10$, $y=2$ vào diện tích (hoặc vào từng kích thước) để tính diện tích mét vuông.\n**Bước 4.** Ý b: nhân diện tích với giá tiền cho mỗi mét vuông.\n**Phần 2. Trình bày**\na) Chiều dài phần sân trồng cỏ: $5x+3y-2\\cdot 3=5x+3y-6$ (m).\nChiều rộng phần sân trồng cỏ: $5x-3y-2\\cdot 3=5x-3y-6$ (m).\nDiện tích ph …"
+ },
+ {
+  "ma_cau": "T108000000195",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $A=x^2+4x+4$ tại $x=8$ bằng",
+  "lua_chon": [
+   "10 000.",
+   "1000.",
+   "100.",
+   "10."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thay giá trị của biến vào biểu thức rồi tính theo thứ tự: luỹ thừa trước, nhân sau, cộng cuối.\n**Bước 1.** Thay $x=8$ vào từng hạng tử của biểu thức.\n**Bước 2.** Tính luỹ thừa $8^2$ và phép nhân $4 \\cdot 8$ trước.\n**Bước 3.** Cộng ba kết quả rồi đối chiếu với các phương án.\n**Phần 2. Trình bày**\nThay $x=8$ vào $A$ ta được:\n$A=8^2+4 \\cdot 8+4$\n$A=64+32+4$\n$A=100$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002384",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số thực $a,b,c$ khác 0 thỏa mãn $a^2+b^2+c^2=ab+bc+ca$. Tính giá trị của biểu thức: $M=\\dfrac{a+3b}{b}\\cdot\\dfrac{b+3c}{c}\\cdot\\dfrac{c+3a}{a}$",
+  "dap_an": "64",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điều kiện đã cho biến đổi được thành tổng các bình phương bằng 0, nên $a=b=c$.\n**Bước 1.** Chuyển mọi hạng tử về một vế rồi nhân hai vế với 2 để ghép thành ba bình phương của các hiệu.\n**Bước 2.** Tổng ba bình phương bằng 0 thì từng bình phương bằng 0, suy ra quan hệ giữa $a$, $b$, $c$.\n**Bước 3.** Thay $b$ và $c$ theo $a$ vào từng thừa số của $M$ rồi rút gọn (các biến khác 0 nên chia được).\n**Phần 2. Trình bày**\n$a^2+b^2+c^2=ab+bc+ca$\n$2a^2+2b^2+2c^2-2ab-2bc-2ca=0$\n$(a-b)^2+(b-c)^2+(c-a)^2=0$\nVì ba bình phương đều không âm mà tổng bằng 0 nên $a-b=0$, $b-c=0$, $c-a=0$.\nSuy ra $a=b=c$.\nKhi đó:\n$M=\\dfrac{a+3a}{a}\\cdot\\dfrac{a+3a}{a}\\cdot\\dfrac{a+3a}{a}=4\\cdo …"
+ },
+ {
+  "ma_cau": "T108000000432",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $A=x^2+4x+4$ tại $x=8$ bằng",
+  "lua_chon": [
+   "1000",
+   "10",
+   "100",
+   "10000"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thay giá trị của biến vào biểu thức rồi tính theo thứ tự: luỹ thừa trước, nhân sau, cộng cuối.\n**Bước 1.** Thay $x=8$ vào từng vị trí của $x$ trong biểu thức $A$.\n**Bước 2.** Tính luỹ thừa $8^2$ và tích $4 \\cdot 8$ trước.\n**Bước 3.** Cộng ba số hạng lại rồi so với các phương án.\n**Phần 2. Trình bày**\nThay $x=8$ vào $A$ ta được:\n$A=8^2+4 \\cdot 8+4$\n$A=64+32+4$\n$A=100$\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000001452",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x^2+8x+16=0$",
+  "dap_an": "-4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vế trái là bình phương của một tổng, và bình phương bằng $0$ chỉ khi biểu thức bên trong bằng $0$.\n**Bước 1.** Nhận ra $16=4^2$ và $8x=2 \\cdot x \\cdot 4$ để thấy dạng $A^2+2AB+B^2$.\n**Bước 2.** Viết vế trái thành bình phương của một tổng.\n**Bước 3.** Cho biểu thức trong ngoặc bằng $0$ và giải ra $x$.\n**Phần 2. Trình bày**\n$x^2+8x+16=0$\n$x^2+2 \\cdot x \\cdot 4+4^2=0$\n$(x+4)^2=0$\n$x+4=0$\n$x=-4$\nVậy $x=-4$."
+ },
+ {
+  "ma_cau": "T1080000001627",
+  "loai": "tu_luan",
+  "de": "Người ta dùng một cuộn lưới thép dài $16$ m quây xung quanh một khu đất hình chữ nhật để thả gà. Phải chọn kích thước của khu đất như thế nào để diện tích đất quây được là lớn nhất?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chiều dài lưới là chu vi của khu đất nên tổng hai kích thước cố định; diện tích là biểu thức bậc hai của một kích thước, lớn nhất khi hoàn thành bình phương.\n**Bước 1.** Đặt hai kích thước của khu đất là $a$ và $b$; dùng chu vi bằng chiều dài lưới để tìm tổng $a+b$ rồi biểu diễn $b$ theo $a$.\n**Bước 2.** Lập biểu thức diện tích $S=ab$ theo một biến $a$ và thu gọn thành đa thức bậc hai.\n**Bước 3.** Viết đa thức dưới dạng một hằng số trừ đi một bình phương để tìm $a$ làm diện tích lớn nhất, từ đó tính $b$.\n**Phần 2. Trình bày**\nGọi hai kích thước của khu đất là $a$, $b$ (m), $a>0$, $b>0$.\nChu vi khu đất bằng chiều dài lưới nên $2(a+b)=16$, suy ra $a+b=8$ và  …"
+ },
+ {
+  "ma_cau": "T1080000001672",
+  "loai": "tu_luan",
+  "de": "Rút gọn: $(2x+1)^2+(3-x)^2-2(2x-1)(3-x)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển từng tích và từng luỹ thừa bằng quy tắc nhân đa thức hoặc hằng đẳng thức, bỏ ngoặc đúng dấu rồi gộp các hạng tử đồng dạng.\n**Bước 1.** Tách biểu thức thành các nhóm hạng tử ngăn cách bởi dấu cộng hoặc dấu trừ nằm ngoài ngoặc: ở đây có 3 nhóm.\n**Bước 2.** Khai triển từng nhóm: nhóm 1 là luỹ thừa của một tổng hoặc một hiệu nên dùng hằng đẳng thức; nhóm 2 là luỹ thừa của một tổng hoặc một hiệu nên dùng hằng đẳng thức; nhóm 3 là tích nên nhân từng hạng tử với nhau.\n**Bước 3.** Viết kết quả khai triển của mỗi nhóm trong ngoặc; nhóm đứng sau dấu trừ thì khi bỏ ngoặc phải đổi dấu tất cả các hạng tử.\n**Bước 4.** Gộp các hạng tử đồng dạng và sắp xếp theo …"
+ },
+ {
+  "ma_cau": "T1080000001824",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $x$, $y$ thỏa mãn $2x^2+y^2+9=6x+2xy$. Tính giá trị của biểu thức $A=x^{2025}y^{2026}-x^{2026}y^{2025}+\\dfrac{1}{9}xy$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chuyển mọi hạng tử sang một vế và tách thành tổng hai bình phương bằng $0$ để tìm ra $x$ và $y$.\n**Bước 1.** Chuyển vế để vế phải bằng $0$ rồi tách $2x^2$ thành $x^2+x^2$ để ghép hai hằng đẳng thức.\n**Bước 2.** Ghép thành $(x-y)^2$ và $(x-3)^2$; tổng hai số không âm bằng $0$ nên mỗi số bằng $0$.\n**Bước 3.** Thay $x$, $y$ vào $A$, chú ý hai số hạng đầu có cùng giá trị.\n**Phần 2. Trình bày**\nTa có $2x^2+y^2+9=6x+2xy$\n$2x^2+y^2+9-6x-2xy=0$\n$(x^2-2xy+y^2)+(x^2-6x+9)=0$\n$(x-y)^2+(x-3)^2=0$.\nVì $(x-y)^2\\ge 0$ và $(x-3)^2\\ge 0$ nên $x-y=0$ và $x-3=0$, tức là $x=y=3$.\nKhi đó $A=3^{2025} \\cdot 3^{2026}-3^{2026} \\cdot 3^{2025}+\\dfrac{1}{9} \\cdot 3 \\cdot 3$\n$=0+1=1$. …"
+ },
+ {
+  "ma_cau": "T108020701007",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a+b=2$; $ab=1$. Tính $a^3+b^3$",
+  "dap_an": "2",
+  "loi_giai": "Ta $ (a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3 = a^3 + b^3 + 3ab(a+b) $\nSuy ra $ 2^3 = a^3 + b^3 + 3.1.2 \\Rightarrow a^3 + b^3 = 8 - 6 = 2 $"
+ },
+ {
+  "ma_cau": "T1080000002071",
+  "loai": "trac_nghiem",
+  "de": "Kết quả rút gọn của biểu thức $K=(2x+1)^2-3(x-1)(x+2)$ là",
+  "lua_chon": [
+   "$x^2+x+7$.",
+   "$x^2+7x-5$.",
+   "$-x^2-x+7$.",
+   "$-x^2+x+3$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển bình phương của một tổng và tích hai nhị thức rồi thu gọn các hạng tử đồng dạng.\n**Bước 1.** Khai triển $(2x+1)^2$ bằng hằng đẳng thức bình phương của một tổng.\n**Bước 2.** Nhân hai nhị thức $(x-1)(x+2)$ rồi nhân kết quả với $-3$ (chú ý đổi dấu).\n**Bước 3.** Cộng hai kết quả và thu gọn để được đa thức, rồi so với các phương án.\n**Phần 2. Trình bày**\n$K=(2x+1)^2-3(x-1)(x+2)$\n$=4x^2+4x+1-3(x^2+x-2)$\n$=4x^2+4x+1-3x^2-3x+6$\n$=x^2+x+7$.\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001963",
+  "loai": "tu_luan",
+  "de": "Khai triển các hằng đẳng thức sau: $\\left(\\dfrac32x+3y\\right)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhận ra bình phương của một tổng với hệ số phân số.\n**Bước 1.** Xác định $A=\\dfrac32x$ và $B=3y$ trong hằng đẳng thức.\n**Bước 2.** Tính $A^2$, $2AB$ và $B^2$, chú ý bình phương cả tử và mẫu.\n**Bước 3.** Cộng ba hạng tử theo công thức bình phương của một tổng.\n**Phần 2. Trình bày**\n$\\left(\\dfrac32x+3y\\right)^2$\n$=\\left(\\dfrac32x\\right)^2+2\\cdot\\dfrac32x\\cdot 3y+(3y)^2$\n$=\\dfrac94x^2+9xy+9y^2$"
+ },
+ {
+  "ma_cau": "T1080000001214",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x-2)^2-x(x-1)=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** sau khi khai triển, hai hạng tử $x^2$ trừ nhau hết nên chỉ còn một hạng tử chứa $x$ và tìm $x$ bằng quy tắc chuyển vế.\n**Bước 1.** Khai triển $(x-2)^2$ theo hằng đẳng thức bình phương của một hiệu.\n**Bước 2.** Nhân $x$ với $(x-1)$ rồi bỏ ngoặc, nhớ dấu trừ đứng trước nên phải đổi dấu cả hai hạng tử.\n**Bước 3.** Thu gọn vế trái: các hạng tử $x^2$ triệt tiêu, chỉ còn hạng tử chứa $x$ và một số.\n**Bước 4.** Chuyển số hạng tự do sang vế phải rồi chia hai vế cho hệ số của $x$.\n**Chú ý:** lỗi hay gặp là chỉ đổi dấu hạng tử $x^2$ mà quên đổi dấu hạng tử còn lại khi bỏ ngoặc.\n**Phần 2. Trình bày**\n$(x-2)^2-x(x-1)=3$\n$x^2-4x+4-x^2+x=3$\n$-3x+4=3$\n$-3x=3-4$\n$-3x=-1$\n …"
+ },
+ {
+  "ma_cau": "T1080000001247",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $(x+1)(x^2-x+1)-x(x^2-1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tích $(x+1)(x^2-x+1)$ có đúng dạng của hằng đẳng thức tổng hai lập phương, nên không cần nhân từng cặp hạng tử.\n**Bước 1.** Nhận ra thừa số thứ hai $x^2-x+1$ là \"bình phương thiếu\" của tổng $x+1$, nên tích thứ nhất là tổng hai lập phương.\n**Bước 2.** Nhân đơn thức $x$ với đa thức $(x^2-1)$ để bỏ dấu ngoặc ở hạng tử thứ hai.\n**Bước 3.** Ghép hai kết quả với nhau, chú ý dấu trừ đứng trước $x(x^2-1)$, rồi thu gọn các hạng tử đồng dạng.\n**Chú ý:** khi bỏ ngoặc có dấu trừ phía trước phải đổi dấu cả $x^3$ và $-x$.\n**Phần 2. Trình bày**\n$(x+1)(x^2-x+1)-x(x^2-1)$\n$=x^3+1-(x^3-x)$\n$=x^3+1-x^3+x$\n$=x+1$"
+ },
+ {
+  "ma_cau": "T1080000002100",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau, rồi tính giá trị biểu thức: $A=x^2-8xy+16y^2$ tại $x-4y=-3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu thức là bình phương của một hiệu nên viết gọn theo $x-4y$ rồi thay giá trị cho sẵn.\n**Bước 1.** Nhận ra biểu thức có dạng một bình phương của hiệu: $x^2-2\\cdot x\\cdot 4y+(4y)^2$.\n**Bước 2.** Viết gọn $A$ thành bình phương của $x-4y$.\n**Bước 3.** Thay giá trị $x-4y=-3$ đã cho vào rồi tính kết quả.\n**Phần 2. Trình bày**\n$A=x^2-8xy+16y^2=(x-4y)^2$.\nTại $x-4y=-3$: $A=(-3)^2=9$."
+ },
+ {
+  "ma_cau": "T108000000673",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $9x^2+6x+1=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vế trái có đúng ba hạng tử $9x^2=(3x)^2$, $1=1^2$ và $6x=2 \\cdot 3x \\cdot 1$ nên là bình phương của một tổng.\n**Bước 1.** Viết $9x^2$ và $1$ thành bình phương của một biểu thức, rồi kiểm tra hạng tử giữa có bằng hai lần tích của hai biểu thức đó hay không.\n**Bước 2.** Dùng hằng đẳng thức bình phương của một tổng theo chiều ngược lại để viết vế trái thành một bình phương.\n**Bước 3.** Một bình phương bằng $0$ thì biểu thức trong ngoặc bằng $0$, nên cho biểu thức trong ngoặc bằng $0$.\n**Bước 4.** Chuyển số hạng tự do sang vế phải rồi chia hai vế cho hệ số của $x$.\n**Chú ý:** chỉ có một biểu thức bằng $0$ nên đề chỉ có một giá trị của $x$, không phải hai.\n**Ph …"
+ },
+ {
+  "ma_cau": "T1080000001492",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức $4x^2-4x+1$ được viết dưới dạng hằng đẳng thức bình phương của một hiệu là:",
+  "lua_chon": [
+   "$(2x-1)^2$",
+   "$(2x+1)^2$",
+   "$(4x-1)^2$",
+   "$(2x-1)(2x+1)$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhận ra $4x^2$ và $1$ đều là bình phương, hạng tử giữa là hai lần tích của hai căn.\n**Bước 1.** Viết $4x^2=(2x)^2$ và $1=1^2$ để tìm hai biểu thức $a$, $b$.\n**Bước 2.** Kiểm tra hạng tử ở giữa có bằng $2ab$ và mang dấu trừ.\n**Bước 3.** Viết thành $(a-b)^2$ rồi đối chiếu phương án.\n**Phần 2. Trình bày**\n$4x^2-4x+1=(2x)^2-2 \\cdot 2x \\cdot 1+1^2=(2x-1)^2$.\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000002484",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu thức $A=x^3-3x^2+3x$. Tính giá trị của $A$ khi $x=1001$.",
+  "lua_chon": [
+   "$A=1000^3$",
+   "$A=1001$",
+   "$A=1000^3-1$",
+   "$A=1000^3+1$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $x^3-3x^2+3x$ gần giống khai triển $(x-1)^3$, chỉ thiếu hằng số cuối.\n**Bước 1.** So $A$ với $(x-1)^3=x^3-3x^2+3x-1$ để thấy $A$ hơn $(x-1)^3$ một hằng số.\n**Bước 2.** Viết $A$ dưới dạng $(x-1)^3$ cộng hằng số đó.\n**Bước 3.** Thay $x=1001$ để $x-1$ thành một số tròn rồi đối chiếu với các phương án.\n**Phần 2. Trình bày**\n$A=x^3-3x^2+3x$\n$=(x^3-3x^2+3x-1)+1$\n$=(x-1)^3+1$\nThay $x=1001$ vào $A$ ta được:\n$A=(1001-1)^3+1=1000^3+1$\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001993",
+  "loai": "tu_luan",
+  "de": "Thu gọn các biểu thức sau: $G=(-x-2)^3+(2x-4)(x^2+2x+4)-x^2(x-6)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhận ra $(2x-4)(x^2+2x+4)$ có thừa số $2$ rồi dùng hiệu hai lập phương, còn $(-x-2)^3=-(x+2)^3$.\n**Bước 1.** Viết $(-x-2)^3=-(x+2)^3$ rồi khai triển lập phương của một tổng.\n**Bước 2.** Viết $2x-4=2(x-2)$ rồi dùng hiệu hai lập phương cho $(x-2)(x^2+2x+4)$.\n**Bước 3.** Khai triển $x^2(x-6)$, bỏ ngoặc và gộp các hạng tử đồng dạng.\n**Phần 2. Trình bày**\n$G=(-x-2)^3+(2x-4)(x^2+2x+4)-x^2(x-6)$\n$=-(x+2)^3+2(x-2)(x^2+2x+4)-x^3+6x^2$\n$=-(x^3+6x^2+12x+8)+2(x^3-8)-x^3+6x^2$\n$=-x^3-6x^2-12x-8+2x^3-16-x^3+6x^2$\n$=-12x-24$"
+ },
+ {
+  "ma_cau": "T108000000371",
+  "loai": "tu_luan",
+  "de": "Khu vườn của bác Bình có dạng hình vuông với độ dài cạnh $25\\ m$. Bác Bình muốn dành ra một mảnh đất có dạng hình vuông với độ dài cạnh $x\\ (m)$ ($0<x<25$) ở góc của khu vườn để trồng rau (xem hình vẽ bên dưới).\na) Em hãy viết đa thức $S$ biểu thị diện tích khu đất không trồng rau, sau đó viết đa thức $S$ dưới dạng tích.\nb) Sử dụng đa thức $S$ ở câu a) tính diện tích của khu đất không trồng rau biết độ dài cạnh của mảnh đất trồng rau bằng $16\\ m$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích khu đất không trồng rau bằng diện tích cả khu vườn trừ diện tích mảnh trồng rau; phần \"dạng tích\" nhờ hiệu hai bình phương $A^2-B^2=(A-B)(A+B)$.\n**Bước 1.** Ý a: tính diện tích khu vườn hình vuông cạnh 25 và diện tích mảnh trồng rau hình vuông cạnh $x$ (cạnh nhân cạnh).\n**Bước 2.** Lấy diện tích khu vườn trừ diện tích mảnh trồng rau để được đa thức $S$ theo $x$.\n**Bước 3.** Viết $S$ dưới dạng hiệu của hai bình phương rồi áp dụng hằng đẳng thức hiệu hai bình phương để chuyển thành tích hai nhân tử.\n**Bước 4.** Ý b: thay $x=16$ vào đa thức $S$ (dạng nào cũng được, dạng tích tính nhanh hơn) rồi tính diện tích.\n**Chú ý:** nhớ ghi đơn vị diện tích là  …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002295",
+  "loai": "trac_nghiem",
+  "de": "Giá trị biểu thức $4x^2-y^2$ tại $x=1002$; $y=2005$ là",
+  "lua_chon": [
+   "$1$",
+   "$-1$",
+   "$4009$",
+   "$-4009$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $4x^2=(2x)^2$ nên biểu thức là hiệu hai bình phương, phân tích thành tích rồi mới thay số cho đỡ tính toán.\n**Bước 1.** Viết $4x^2-y^2$ thành $(2x)^2-y^2$ và phân tích bằng hằng đẳng thức.\n**Bước 2.** Thay $x$, $y$ vào từng nhân tử và tính.\n**Bước 3.** Nhân hai kết quả, chú ý dấu của nhân tử thứ nhất.\n**Phần 2. Trình bày**\n$4x^2-y^2=(2x)^2-y^2=(2x-y)(2x+y)$\nVới $x=1002$; $y=2005$:\n$2x-y=2004-2005=-1$\n$2x+y=2004+2005=4009$\nDo đó giá trị biểu thức là $(-1) \\cdot 4009=-4009$.\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001568",
+  "loai": "tu_luan",
+  "de": "Cho $a$, $b$, $c$ khác $0$ thỏa mãn: $abc=\\dfrac{2}{3}$ và $2a+6b+c=\\dfrac{2}{a}+\\dfrac{2}{3b}+\\dfrac{4}{c}$. Chứng minh rằng $(a-1)(3b-1)(c-2)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt $x=a$, $y=3b$, $z=c$ thì $xyz=2$ và các phân số ở vế phải đổi thành tích nhờ $xyz=2$; khai triển $(x-1)(y-1)(z-2)$ thấy bằng hiệu hai vế của giả thiết.\n**Bước 1.** Đặt ba biến mới sao cho tích của chúng bằng $2$ và viết lại giả thiết theo các biến này.\n**Bước 2.** Dùng $xyz=2$ để đổi $\\dfrac{2}{x}$, $\\dfrac{2}{y}$, $\\dfrac{4}{z}$ thành các tích của hai biến, bỏ hết mẫu số.\n**Bước 3.** Khai triển $(x-1)(y-1)(z-2)$ và nhóm lại để thấy nó bằng hiệu hai vế của giả thiết.\n**Phần 2. Trình bày**\nĐặt $x=a$; $y=3b$; $z=c$ (đều khác $0$). Khi đó $xyz=3abc=3 \\cdot \\dfrac{2}{3}=2$.\nGiả thiết thứ hai trở thành $2x+2y+z=\\dfrac{2}{x}+\\dfrac{2}{y}+\\dfrac{4}{z}$.\nVì $x …"
+ },
+ {
+  "ma_cau": "T1080000001149",
+  "loai": "trac_nghiem",
+  "de": "Trong biểu thức $x^2+6xy+\\ldots=(x+3y)^2$, đơn thức còn thiếu tại \"$\\ldots$\" là:",
+  "lua_chon": [
+   "$9y^2$",
+   "$3y^2$",
+   "$9y$",
+   "$6y^2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vế phải là bình phương của một tổng, nên vế trái phải có dạng $A^2+2AB+B^2$.\n**Bước 1.** Khai triển vế phải $(x+3y)^2$ theo hằng đẳng thức bình phương của một tổng.\n**Bước 2.** So sánh từng hạng tử của kết quả với vế trái để tìm hạng tử còn thiếu.\n**Bước 3.** Đối chiếu hạng tử đó với các phương án.\n**Phần 2. Trình bày**\n$(x+3y)^2=x^2+2 \\cdot x \\cdot 3y+(3y)^2=x^2+6xy+9y^2$.\nVậy đơn thức còn thiếu là $9y^2$.\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001472",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN hoặc GTNN của biểu thức sau: $-x^2+6x-11$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hệ số của $x^2$ âm nên đặt dấu trừ làm nhân tử chung, đưa về bình phương rồi đánh giá theo chiều ngược lại.\n**Bước 1.** Đặt dấu $-$ ra ngoài để biểu thức trong ngoặc có hệ số $x^2$ dương.\n**Bước 2.** Viết biểu thức trong ngoặc thành $(x-3)^2$ cộng một hằng số.\n**Bước 3.** Nhân với dấu trừ để đảo chiều bất đẳng thức, rồi tìm $x$ làm dấu bằng xảy ra.\n**Phần 2. Trình bày**\n$-x^2+6x-11=-(x^2-6x+11)$\n$=-[(x-3)^2+2]$\n$=-(x-3)^2-2$\nVì $(x-3)^2\\ge 0$ với mọi $x$ nên $-(x-3)^2\\le 0$, suy ra $-(x-3)^2-2\\le -2$.\nDấu \"$=$\" xảy ra khi $x-3=0$, tức $x=3$.\nVậy biểu thức có giá trị lớn nhất bằng $-2$ khi $x=3$."
+ },
+ {
+  "ma_cau": "T1080000002316",
+  "loai": "tra_loi_ngan",
+  "de": "Thu gọn biểu thức: $(6x+1)^2+(6x-1)^2-2(1+6x)(6x-1)$",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu thức có dạng $A^2+B^2-2AB$ với $A=6x+1$ và $B=6x-1$, chính là bình phương của một hiệu.\n**Bước 1.** Nhận ra $1+6x=6x+1$ nên tích ở cuối là $(6x+1)(6x-1)$.\n**Bước 2.** Gộp thành hằng đẳng thức $A^2-2AB+B^2=(A-B)^2$.\n**Bước 3.** Tính $A-B$ rồi bình phương để được kết quả.\n**Phần 2. Trình bày**\n$(6x+1)^2+(6x-1)^2-2(1+6x)(6x-1)$\n$=(6x+1)^2-2(6x+1)(6x-1)+(6x-1)^2$\n$=[(6x+1)-(6x-1)]^2$\n$=2^2=4$"
+ },
+ {
+  "ma_cau": "T1080000002254",
+  "loai": "trac_nghiem",
+  "de": "Cho $x^3+12x^2+48x+64=(x+a)^3$. Giá trị của $a$ là",
+  "lua_chon": [
+   "$4$",
+   "$-4$",
+   "$64$",
+   "$-64$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vế trái có dạng khai triển của lập phương một tổng: $(A+B)^3=A^3+3A^2B+3AB^2+B^3$.\n**Bước 1.** Nhận ra $A=x$ và tìm $B$ từ hạng tử cuối: $B^3=64$.\n**Bước 2.** Kiểm tra lại hai hạng tử giữa $3A^2B$ và $3AB^2$ với $B$ vừa tìm.\n**Bước 3.** Viết vế trái dưới dạng $(A+B)^3$ rồi so với vế phải để thấy $a$.\n**Phần 2. Trình bày**\nTa có $64=4^3$ và $3 \\cdot x^2 \\cdot 4=12x^2$; $3 \\cdot x \\cdot 4^2=48x$.\nDo đó $x^3+12x^2+48x+64=(x+4)^3$.\nSuy ra $a=4$.\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001662",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng với $\\forall x\\in\\mathbb{Q}$ thì giá trị biểu thức $A=(x+1)(x+2)(x+3)(x+4)+1$ là bình phương của một số hữu tỉ.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân cặp thừa số có tổng hai hạng tử tự do bằng nhau ($1+4=2+3$) để xuất hiện cùng một biểu thức, rồi đặt biểu thức đó làm biến mới.\n**Bước 1.** Ghép $(x+1)(x+4)$ và $(x+2)(x+3)$, nhân từng cặp để thấy chúng có chung hai hạng tử đầu.\n**Bước 2.** Đặt biểu thức chung làm một biến mới, biến tích thành tam thức bậc hai theo biến mới rồi cộng $1$.\n**Bước 3.** Nhận ra kết quả là bình phương của một tổng, rồi trả về biến $x$ và kết luận về số hữu tỉ.\n**Phần 2. Trình bày**\n$A=(x+1)(x+4)\\cdot(x+2)(x+3)+1$\n$A=(x^2+5x+4)(x^2+5x+6)+1$\nĐặt $t=x^2+5x$, ta có:\n$A=(t+4)(t+6)+1=t^2+10t+25=(t+5)^2$\nSuy ra $A=(x^2+5x+5)^2$.\nVì $x\\in\\mathbb{Q}$ nên $x^2+5x+5\\in\\mathbb{Q}$.\nVậ …"
+ },
+ {
+  "ma_cau": "T1080000001964",
+  "loai": "tu_luan",
+  "de": "Khai triển các hằng đẳng thức sau: $\\left(\\dfrac x2-2y\\right)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhận ra bình phương của một hiệu với hạng tử đầu là phân số.\n**Bước 1.** Xác định $A=\\dfrac x2$ và $B=2y$ trong hằng đẳng thức.\n**Bước 2.** Tính $A^2$, $2AB$ và $B^2$ riêng từng hạng tử.\n**Bước 3.** Viết kết quả theo công thức bình phương của một hiệu.\n**Phần 2. Trình bày**\n$\\left(\\dfrac x2-2y\\right)^2$\n$=\\left(\\dfrac x2\\right)^2-2\\cdot\\dfrac x2\\cdot 2y+(2y)^2$\n$=\\dfrac{x^2}4-2xy+4y^2$"
+ },
+ {
+  "ma_cau": "T1080000002003",
+  "loai": "tra_loi_ngan",
+  "de": "Tính nhanh giá trị biểu thức: $A=x^2+4y^2-4xy$ tại $x=18$; $y=4$",
+  "dap_an": "100",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** biểu thức là bình phương của một hiệu nên viết gọn trước rồi mới thay số.\n**Bước 1.** Nhận ra $x^2+4y^2-4xy$ có dạng $A^2-2AB+B^2$ với $A=x$ và $B=2y$.\n**Bước 2.** Viết gọn thành bình phương của một hiệu.\n**Bước 3.** Thay $x=18$ và $y=4$ vào biểu thức đã viết gọn rồi tính.\n**Phần 2. Trình bày**\n$A=x^2-2\\cdot x\\cdot 2y+(2y)^2=(x-2y)^2$\nThay $x=18$, $y=4$ vào $A$ ta được:\n$A=(18-2\\cdot 4)^2=10^2=100$"
+ },
+ {
+  "ma_cau": "T1080000002105",
+  "loai": "tu_luan",
+  "de": "Chứng minh các biểu thức sau không âm với mọi $x$:\na) $x^2-8x+20$\nb) $4x^2-12x+11$\nc) $x^2-x+1$\nd) $x^2-2x+y^2+4y+6$\ne) $x^2+5y^2+2x+6y+34$\nf) $(15x-1)^2+3(7x+3)(x+1)-(x^2-73)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa mỗi biểu thức về dạng tổng các bình phương cộng một hằng số dương để thấy nó luôn lớn hơn hoặc bằng số đó.\n**Bước 1.** Ý a, b, c: hoàn thành bình phương cho phần chứa $x$ rồi cộng hằng số còn lại.\n**Bước 2.** Ý d, e: hoàn thành bình phương riêng cho nhóm $x$ và nhóm $y$.\n**Bước 3.** Ý f: khai triển, thu gọn thành đa thức đơn giản rồi so sánh với một hằng số.\n**Bước 4.** Với mỗi ý, dùng bình phương một biểu thức luôn không âm để kết luận.\n**Phần 2. Trình bày**\na) $x^2-8x+20=(x^2-8x+16)+4=(x-4)^2+4\\ge 4>0$ với mọi $x$.\nb) $4x^2-12x+11=(2x)^2-2\\cdot 2x\\cdot 3+9+2=(2x-3)^2+2\\ge 2>0$ với mọi $x$.\nc) $x^2-x+1=\\left(x^2-x+\\dfrac14\\right)+\\dfrac34=\\left(x-\\dfr …"
+ },
+ {
+  "ma_cau": "T1080000002256",
+  "loai": "trac_nghiem",
+  "de": "Viết $(3x-2)(9x^2+6x+4)$ dưới dạng hiệu.",
+  "lua_chon": [
+   "$27x^3+8$",
+   "$27x^3-8$",
+   "$27x^3+2$",
+   "$27x^3-2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tích $(A-B)(A^2+AB+B^2)$ bằng hiệu hai lập phương $A^3-B^3$.\n**Bước 1.** Nhận ra $A=3x$ và $B=2$ từ thừa số thứ nhất.\n**Bước 2.** Kiểm tra thừa số thứ hai có đúng dạng $A^2+AB+B^2$ với hai giá trị này.\n**Bước 3.** Viết kết quả $A^3-B^3$ và tính từng lập phương.\n**Phần 2. Trình bày**\nTa có $(3x)^2=9x^2$; $3x \\cdot 2=6x$; $2^2=4$ nên $9x^2+6x+4=(3x)^2+3x \\cdot 2+2^2$.\nDo đó $(3x-2)(9x^2+6x+4)=(3x)^3-2^3=27x^3-8$.\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002350",
+  "loai": "tu_luan",
+  "de": "Cho $x$, $y$ là các số thực thỏa mãn $x^2+y^2+xy-3x-3y+3=0$.\nChứng minh biểu thức $P=(3x+2y-6)^{1010}+(x+y+1)^{1011}+2021$ có giá trị là một số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân điều kiện với $2$ rồi viết thành tổng ba bình phương bằng $0$, suy ra $x$ và $y$ đều bằng một số cụ thể.\n**Bước 1.** Nhân hai vế của điều kiện với $2$ để các hệ số của $x^2$, $y^2$, $xy$ chẵn.\n**Bước 2.** Nhóm thành tổng ba bình phương $(x-1)^2$, $(y-1)^2$ và $(x+y-2)^2$.\n**Bước 3.** Tổng các bình phương bằng $0$ thì từng bình phương bằng $0$, từ đó tìm $x$ và $y$.\n**Bước 4.** Thay $x$, $y$ vào $P$ để thấy $P$ là số nguyên.\n**Phần 2. Trình bày**\n$x^2+y^2+xy-3x-3y+3=0$\n$2x^2+2y^2+2xy-6x-6y+6=0$\n$(x-1)^2+(y-1)^2+(x+y-2)^2=0$\nVì mỗi bình phương không âm nên $(x-1)^2=0$, $(y-1)^2=0$ và $(x+y-2)^2=0$.\nSuy ra $x=1$ và $y=1$.\nThay vào $P$: $3x+2y-6=-1$ và $x …"
+ },
+ {
+  "ma_cau": "T1080000001170",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $P=x^3+y^3+xy$ khi $x+y=1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $x^3+y^3$ có thừa số $x+y$ mà đề cho $x+y=1$; thay vào thì $xy$ triệt tiêu, rồi đưa về một biến và **hoàn thành bình phương**.\n**Bước 1.** Nhận ra $x^3+y^3$ là tổng hai lập phương, phân tích bằng hằng đẳng thức thì xuất hiện nhân tử $x+y$.\n**Bước 2.** Thay $x+y=1$ vào và thu gọn biểu thức; quan sát hạng tử $xy$ có bị triệt tiêu không.\n**Bước 3.** Từ $x+y=1$ suy ra $y$ theo $x$, thay vào để $P$ chỉ còn biến $x$.\n**Bước 4.** Biến đổi đa thức bậc hai của $x$ thành dạng \"số nhân bình phương một biểu thức cộng một số\", dùng bình phương luôn không âm để tìm giá trị nhỏ nhất và giá trị $x$ tại đó.\n**Chú ý:** phải nêu cả điều kiện dấu bằng xảy ra (giá trị của $x$  …"
+ }
+]

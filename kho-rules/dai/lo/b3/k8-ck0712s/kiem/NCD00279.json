@@ -1,0 +1,22 @@
+[
+ {
+  "ma_cau": "T1080000001814",
+  "loai": "tu_luan",
+  "de": "Bạn Lan khảo sát ý kiến của các bạn trong lớp về môn học yêu thích nhất.\nKết quả thu được như sau. Kí hiệu: T là môn Toán, V là môn Văn, A là môn Anh\nT V V A T A V V T A\nV A T T V A V T A T\nT T A A A T A T A T\na) Hãy lập bảng thống kê số bạn yêu thích từng môn học.\nb) Có thể dùng biểu đồ cột hoặc biểu đồ đoạn thẳng để biểu diễn bảng thống kê trên không?\nc) Dựa vào biểu đồ, em hãy nhận xét về xu hướng yêu thích môn học của lớp.\nd) Tính tỉ số phần trăm số học sinh môn Toán so với học sinh cả lớp.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đếm từng kí hiệu T, V, A trong cả ba hàng để lập bảng; biểu đồ cột so sánh các môn rời rạc, còn biểu đồ đoạn thẳng dùng cho dữ liệu thay đổi theo thời gian.\n**Bước 1.** Ý a: đếm lần lượt số kí hiệu T, V, A trong cả ba hàng và kiểm tra tổng bằng số bạn của lớp.\n**Bước 2.** Ý b: xét xem dữ liệu là các môn học rời rạc hay là số liệu thay đổi theo thời gian để chọn loại biểu đồ phù hợp.\n**Bước 3.** Ý c: dựa vào chiều cao các cột để so sánh mức độ yêu thích giữa ba môn.\n**Bước 4.** Ý d: lập tỉ số giữa số bạn thích Toán và số học sinh cả lớp rồi đổi ra phần trăm.\n**Phần 2. Trình bày**\na) Đếm các kí hiệu: có 12 chữ T, 7 chữ V và 11 chữ A.\nBảng thống kê:\nMôn Toán: …"
+ },
+ {
+  "ma_cau": "T1080000001660",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép ở hình bên biểu diễn diện tích gieo trồng lúa trong các năm 2019; 2020 của các vùng: Tây Nguyên; Đông Nam Bộ; Đồng bằng sông Hồng; Đồng bằng sông Cửu Long (đơn vị: nghìn ha). (Nguồn: Niên giám thống kê 2021).\na) Lập bảng thống kê tỉ số diện tích gieo trồng lúa của năm 2019 và diện tích gieo trồng lúa của năm 2020 của mỗi vùng nói trên (viết tỉ số ở dạng số thập phân và làm tròn kết quả đến hàng phần mười).\nb) Nêu nhận xét về sự thay đổi của các tỉ số trong bảng đã lập ở câu a.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tỉ số cần tính là diện tích năm 2019 chia cho diện tích năm 2020 của cùng một vùng, rồi làm tròn đến hàng phần mười.\n**Bước 1.** Ý a: đọc hai số liệu trên hai cột của từng vùng (cột trắng là năm 2019, cột xanh là năm 2020).\n**Bước 2.** Chia số liệu năm 2019 cho số liệu năm 2020 ở mỗi vùng, làm tròn đến hàng phần mười rồi ghi vào bảng.\n**Bước 3.** Ý b: so sánh các tỉ số với $1$ để nhận xét diện tích tăng hay giảm; thử xem các tỉ số lệch khỏi $1$ nhiều hay ít.\n**Chú ý:** tỉ số lớn hơn $1$ nghĩa là diện tích năm 2019 lớn hơn năm 2020, tức năm 2020 diện tích giảm.\n**Phần 2. Trình bày**\na) Tỉ số diện tích năm 2019 và năm 2020 của từng vùng:\nTây Nguyên: $\\dfrac{ …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001383",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ lượng khí thải $\\text{CO}_2$ của Việt Nam (theo Ngân hàng Thế giới – WB).\na) Lập bảng thống kê cho dữ liệu biểu diễn trên biểu đồ.\nb) Theo số liệu của ourworldindata.org, nguồn phát thải $\\text{CO}_2$ lớn nhất của Việt Nam trong năm 2023 là ngành năng lượng, chiếm $63{,}3\\%$ tổng lượng phát thải. Hãy tính lượng khí $\\text{CO}_2$ do ngành năng lượng tạo ra trong năm 2023.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý a chỉ là đọc từng điểm trên biểu đồ và ghi lại thành bảng (năm, lượng khí thải); ý b là bài toán tìm phần trăm của một số, lấy số liệu năm 2023 ở ý a.\n**Bước 1.** Ý a: đọc lần lượt các điểm của biểu đồ từ trái sang phải, mỗi điểm cho một cặp (năm, lượng khí thải tính bằng nghìn tấn).\n**Bước 2.** Ý a: kẻ bảng hai hàng, hàng trên ghi các năm, hàng dưới ghi số liệu tương ứng.\n**Bước 3.** Ý b: lấy số liệu của năm 2023 trong bảng, đó là tổng lượng phát thải của năm.\n**Bước 4.** Ý b: ngành năng lượng chiếm $63{,}3\\%$ tổng, nên nhân tổng với $63{,}3$ rồi chia cho $100$.\n**Phần 2. Trình bày**\na) Bảng thống kê lượng khí thải $\\text{CO}_2$ của Việt Nam (đơn vị: ng …",
+  "co_hinh": true
+ }
+]

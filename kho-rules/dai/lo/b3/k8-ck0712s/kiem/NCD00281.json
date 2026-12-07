@@ -1,0 +1,34 @@
+[
+ {
+  "ma_cau": "T1080000001437",
+  "loai": "tu_luan",
+  "de": "Giá cước gọi ngoại mạng của nhà mạng Viettel là $1190$ đồng mỗi phút. Gọi $A$ là số tiền cần trả sau khi sử dụng $t$ (phút) gọi ngoại mạng bằng sim Viettel.\na) Viết công thức tính $A$ theo thời gian $t$ của cuộc gọi.\nb) $A$ có là hàm số của $t$ không?\nc) Tính cước cuộc gọi $15$ phút.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số tiền bằng giá cước mỗi phút nhân số phút; mỗi giá trị của $t$ cho đúng một giá trị của $A$ nên $A$ là hàm số của $t$.\n**Bước 1.** Ý a: viết số tiền phải trả bằng giá cước mỗi phút nhân với số phút gọi $t$.\n**Bước 2.** Ý b: nhớ định nghĩa hàm số: mỗi giá trị của $t$ xác định đúng một giá trị của $A$ thì $A$ là hàm số của $t$.\n**Bước 3.** Ý c: thay $t=15$ vào công thức ở ý a để tính cước cuộc gọi.\n**Phần 2. Trình bày**\na) Công thức tính $A$ theo $t$ là $A=1190t$ (đồng).\nb) Với mỗi giá trị của $t$ ta tính được đúng một giá trị tương ứng của $A$ theo công thức $A=1190t$ nên $A$ là hàm số của $t$.\nc) Với $t=15$ ta có $A=1190 \\cdot 15=17850$ (đồng).\nVậy cước  …"
+ },
+ {
+  "ma_cau": "T1080000001217",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=f(x)=2x+3$.\na) Tính $f(-1)$.\nb) Tìm $x$ biết $f(x)=-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $f(a)$ là giá trị của biểu thức $2x+3$ khi $x=a$; ý a biết $x$ để tính $y$, ý b biết $y$ để tìm ngược lại $x$.\n**Bước 1.** Ý a: đọc đúng kí hiệu $f(-1)$ — số trong ngoặc là giá trị gán cho biến $x$ — rồi thay $x=-1$ vào $2x+3$, đặt số âm trong ngoặc để khỏi nhầm dấu.\n**Bước 2.** Ý a: tính phép nhân trước, sau đó thực hiện phép cộng để ra giá trị của hàm số.\n**Bước 3.** Ý b: $f(x)=-1$ nghĩa là biểu thức $2x+3$ nhận giá trị $-1$, nên viết được một đẳng thức chỉ chứa $x$.\n**Bước 4.** Ý b: chuyển số hạng tự do $3$ sang vế phải (đổi dấu), rồi chia hai vế cho hệ số của $x$; thay ngược giá trị tìm được vào $f(x)$ để kiểm tra.\n**Chú ý:** hai ý đi theo hai chiều ng …"
+ },
+ {
+  "ma_cau": "T1080000001294",
+  "loai": "trac_nghiem",
+  "de": "Hệ số góc của đường thẳng $y=-3x+5$ là:",
+  "lua_chon": [
+   "$5$",
+   "$-3x$",
+   "$3$",
+   "$-3$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đường thẳng $y=ax+b$ có hệ số góc là $a$ — **hệ số đứng trước $x$**, kể cả dấu.\n**Bước 1.** Đối chiếu đường thẳng đã cho với dạng $y=ax+b$.\n**Bước 2.** Đọc hệ số $a$ đứng trước $x$, nhớ lấy cả dấu của nó.\n**Bước 3.** Loại phương án có chứa biến $x$ và phương án là hệ số tự do.\n**Phần 2. Trình bày**\nĐường thẳng $y=-3x+5$ có dạng $y=ax+b$ với $a=-3$, $b=5$.\nVậy hệ số góc của đường thẳng là $-3$.\nChọn D."
+ },
+ {
+  "ma_cau": "T1080000001209",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $3(x-2)-2x+16=0$",
+  "dap_an": "-10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ ngoặc bằng tính chất phân phối, thu gọn vế trái rồi chuyển vế để tìm $x$.\n**Bước 1.** Nhân $3$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n**Bước 2.** Gộp các hạng tử chứa $x$ và gộp các số hạng tự do ở vế trái.\n**Bước 3.** Chuyển số hạng tự do sang vế phải (đổi dấu) để tìm $x$.\n**Phần 2. Trình bày**\n$3(x-2)-2x+16=0$\n$3x-6-2x+16=0$\n$x+10=0$\n$x=-10$\nVậy $x=-10$."
+ }
+]
