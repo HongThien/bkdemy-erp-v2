@@ -22,4 +22,6 @@
   (Times cho chữ + chữ cái / số trong công thức, cùng cỡ). Lời giải không có dòng `Bước N:` hiện y như cũ.
 - `LoiGiaiXem` nhận `hinh` (anh_dap_an): khuôn Bước ⇒ hình góc trên phải lời giải; kiểu cũ ⇒ dưới lời giải. Đang truyền ở màn kho BanDoMoi (thẻ câu + thẻ bài nhiều ý).
   CHƯA: bản in (tài liệu / đề thi) và app HS vẫn đặt ảnh lời giải dưới lời giải.
-- Công cụ một bài: `hinh-<BAI>.mjs` (vẽ) → `xuat-anh.mjs` (PNG, kiemSvg) → `scripts/anh/gan_hinh.mjs anh/<BAI> --thay --ghi` (anh_dap_an) → `ghi.mjs <BAI> --ghi` (loi_giai, biên bản cũ ở `bien-ban/`).
+- Công cụ một bài: `xuat-nguon.mjs <dạng>` (nguồn hiện tại → `nguon/`) → `<BAI>.md` + `hinh-<BAI>.mjs` (vẽ) → `xuat-anh.mjs` (PNG, kiemSvg) → `node --env-file=.env scripts/anh/gan_hinh.mjs anh/<BAI> --thay --ghi` (anh_dap_an) → `ghi.mjs <BAI> --ghi` (loi_giai các ý + câu gốc GHÉP tự động từ các ý; biên bản cũ ở `bien-ban/`).
+- **07/12 tối: XONG trọn HH00173** (13 bài · 40 ý · 13 câu gốc). Chuyên đề Thales còn lại chưa làm: HH00151 · HH00174 · HH00175 · HH00176 · HH00183–HH00188.
+- Câu gốc: lời giải = ghép các ý (dòng nhãn `a)` / `1)` đứng một mình); `anh_dap_an` câu gốc giữ ảnh đề.

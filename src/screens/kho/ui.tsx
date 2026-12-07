@@ -180,7 +180,7 @@ function buildLines(rawIn0: unknown, editable = false): string[] {
 //    card có ✓ (giả thiết/điều đã có) tô xanh, card đầu mỗi sơ đồ (điều phải chứng minh) tô đậm; **Nhánh ①:** ⇒ nhãn nhánh.
 //  · ý a) b) … (đầu dòng) tách khối riêng. Phần 2 giữ nguyên từng dòng như cũ.
 const P1_RE = /\*\*Phần 1\. Hướng dẫn\*\*/, P2_RE = /\*\*Phần 2\. Trình bày\*\*/
-const Y_RE = /^\*{0,2}([a-h])\)\*{0,2}\s*/
+const Y_RE = /^\*{0,2}([a-h]|[1-9](?=\)\*{0,2}\s*$))\)\*{0,2}\s*/ // nhãn số 1) 2) chỉ khi đứng MỘT MÌNH trên dòng (câu gốc ghép từ ý, đề đánh số)
 const MUI_RE = /^\$\s*\\Uparrow\s*\$\s*/
 const NHANH_RE = /^\*\*(Nhánh[^*]*?):?\*\*\s*/
 const NHAN_RE = /^\*\*([^*]{1,40}?):\*\*\s*|^(Mấu chốt|Vì sao nghĩ ra|Các bước|Chú ý|Lưu ý)\s*:\s*/ // "**Nhãn:**" hoặc nhãn quen KHÔNG in đậm (bản 4T/5T)
@@ -343,7 +343,7 @@ function htmlKhuonBuoc(t: string): string {
   const dongKet = () => { if (ket) { out += '</div>'; ket = false } }
   for (const l of dong) {
     // ý mới (câu gộp nhiều ý: "a)", "b) …") ⇒ đóng hết khối của ý trước
-    const my = l.match(/^\*{0,2}([a-h])\)\*{0,2}\s*(.*)$/)
+    const my = l.match(/^\*{0,2}([a-h]|[1-9](?=\)\*{0,2}$))\)\*{0,2}\s*(.*)$/)
     if (my) {
       dongBuoc(); dongKet()
       out += `<div class="lgb-y"><span class="lg-ynhan">${my[1]})</span>${my[2] ? ` ${htmlDoan(my[2])}` : ''}</div>`

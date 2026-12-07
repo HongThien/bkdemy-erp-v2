@@ -30,14 +30,29 @@ for (const [ma, lg] of Object.entries(moi)) {
 }
 
 const c = new pg.Client({ connectionString: env.DATABASE_URL }); await c.connect()
-const cu = (await c.query(`select ma_cau, bai_y, loi_giai from hinh_hoc_cau_hoi where ma_cau = any($1) and xoa_at is null`, [Object.keys(moi)])).rows
+const cu = (await c.query(`select ma_cau, bai_y, nhan_y, loi_giai from hinh_hoc_cau_hoi where ma_cau = any($1) and xoa_at is null`, [Object.keys(moi)])).rows
 for (const ma of Object.keys(moi)) {
   const r = cu.find((x) => x.ma_cau === ma)
   if (!r) loi.push(`${ma}: không có trong kho (hoặc đã xoá)`)
   else if (r.bai_y !== BAI) loi.push(`${ma}: thuộc bài ${r.bai_y}, không phải ${BAI}`)
 }
+// CÂU GỐC (đề đủ các ý, bai_y null): lời giải GHÉP từ lời giải các ý theo nhãn ý — một nguồn duy nhất, không soạn tay hai lần.
+// Phần 1 = mỗi ý một khối "a)" + Phần 1 của ý; Phần 2 = mỗi ý một dòng "a)" + Phần 2 của ý (trình hiển thị tách khối theo dòng nhãn đứng một mình).
+const bai = (await c.query(`select ma_cau_goc from hinh_hoc_bai_y where ma_bai_y = $1`, [BAI])).rows[0]
+const tatCaY = (await c.query(`select ma_cau, nhan_y from hinh_hoc_cau_hoi where bai_y = $1 and xoa_at is null order by nhan_y`, [BAI])).rows
+if (tatCaY.some((y) => !moi[y.ma_cau])) loi.push(`thiếu lời giải mới cho ý: ${tatCaY.filter((y) => !moi[y.ma_cau]).map((y) => y.ma_cau).join(", ")}`)
+const goc = bai?.ma_cau_goc ? (await c.query(`select ma_cau, bai_y, loi_giai from hinh_hoc_cau_hoi where ma_cau = $1 and xoa_at is null`, [bai.ma_cau_goc])).rows[0] : null
+if (goc && goc.bai_y) loi.push(`câu gốc ${goc.ma_cau} lại có bai_y=${goc.bai_y}`)
+if (goc && !loi.length) {
+  const P1 = '**Phần 1. Hướng dẫn**', P2 = '**Phần 2. Trình bày**', NL = '\n'
+  const p = (lg, i) => { const k = lg.indexOf(P2); return (i ? lg.slice(k + P2.length) : lg.slice(P1.length, k)).trim() }
+  moi[goc.ma_cau] = P1 + NL + tatCaY.map((y) => NL + y.nhan_y + ')' + NL + p(moi[y.ma_cau], 0)).join(NL) +
+    NL + NL + P2 + NL + tatCaY.map((y) => y.nhan_y + ')' + NL + p(moi[y.ma_cau], 1)).join(NL)
+  cu.push(goc)
+}
 if (loi.length) { console.error('❌ Dừng:\n  ' + loi.join('\n  ')); await c.end(); process.exit(1) }
 for (const r of cu) console.log(`  ${r.ma_cau}: ${r.loi_giai === moi[r.ma_cau] ? 'không đổi' : `${(r.loi_giai || '').length} → ${moi[r.ma_cau].length} ký tự`}`)
+if (goc) console.log(`  (câu gốc ${goc.ma_cau} ghép từ ${tatCaY.length} ý; anh_dap_an của câu gốc giữ nguyên)`)
 if (!GHI) { console.log(`CHẠY THỬ ${cu.length} câu — thêm --ghi để ghi.`); await c.end(); process.exit(0) }
 
 const bb = join(thuMuc, 'bien-ban'); fs.mkdirSync(bb, { recursive: true })
