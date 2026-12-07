@@ -12,6 +12,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { join, extname } from 'node:path'
 import { randomUUID } from 'node:crypto'
 import { createClient } from '@supabase/supabase-js'
+import { kiemKhuonBuoc } from '../../../../scripts/kho/kiem-khuon-buoc.mjs'
 process.loadEnvFile('.env')
 
 const argv = process.argv.slice(2)
@@ -22,6 +23,8 @@ const CHI = gt('--chi') ? new Set(gt('--chi').split(',')) : null
 const BO = new Set((gt('--bo') || '').split(',').filter(Boolean))
 const DIR = gt('--dir') || 'drafts'           // thư mục bản nháp trong <TH> (drafts_v2 = bản đã đổi sang sơ đồ tư duy)
 const CHI_KIEM = argv.includes('--chi-kiem')  // chỉ đọc + kiểm bản nháp, KHÔNG mở DB (cho trạm tự kiểm)
+const CHO_SO_DO = argv.includes('--cho-phep-so-do') // 07/12: bản nháp CŨ (luật sơ đồ 14/11); mặc định = khuôn Bước §A6b
+const nhacBuoc = []
 const HTML = gt('--html')                     // dựng trang duyệt rồi thoát (không DB)
 const TEN_LO = gt('--lo') || 'lô 1'
 const TEN_BAI = { HH00127: 'Định lí Thalès', HH00161: 'Đường trung bình', HH00128: 'Tính chất đường phân giác', HH00162: 'Bổ đề hình thang', HH00131: 'Mê-nê-la-uýt, Xê-va', HH00129: 'Tam giác đồng dạng — ba trường hợp', HH00163: 'Đồng dạng tam giác vuông, hệ thức lượng', HH00164: 'Tỉ số đường cao, tỉ số diện tích' }
@@ -168,10 +171,21 @@ for (const b of chon) {
     const de = y.noi_dung ?? y.cau_hoi
     if (!de) loi.push(`${ten}: đề trống`)
     y.so_do = tachSoDo(ten, y.loi_giai, loi)
-    if (y.so_do) y.loi_giai = y.so_do.loi_giai
-    else {
-      if (!/\*\*Phần 1\. Hướng dẫn\*\*/.test(y.loi_giai) || !/\*\*Phần 2\. Trình bày\*\*/.test(y.loi_giai)) loi.push(`${ten}: lời giải thiếu khuôn 2 phần`)
-      if (y.loai_cau === 'tu_luan' && LA_CHUNG_MINH.test(de)) loi.push(`${ten}: câu chứng minh phải có "**Sơ đồ tư duy**" (luật 14/11), không viết Phần 1`)
+    // ⭐ 07/12 (Thùy; spec-giai-bai §A6b): Hình K8 (kể cả 8T) ⇒ KHUÔN BƯỚC — Phần 1 card + Phần 2 `Bước N:` + `Vậy …`, KHÔNG viết Sơ đồ tư duy.
+    //   `--cho-phep-so-do` = kiểm lại bản nháp CŨ theo luật 14/11 (câu chứng minh phải có sơ đồ).
+    if (y.so_do) {
+      if (!CHO_SO_DO) loi.push(`${ten}: K8 không viết Sơ đồ tư duy — dùng khuôn Bước (spec-giai-bai §A6b); kiểm bản nháp cũ: --cho-phep-so-do`)
+      y.loi_giai = y.so_do.loi_giai
+    } else {
+      const i2 = y.loi_giai.indexOf('**Phần 2. Trình bày**')
+      if (!/\*\*Phần 1\. Hướng dẫn\*\*/.test(y.loi_giai) || i2 < 0) loi.push(`${ten}: lời giải thiếu khuôn 2 phần`)
+      else if (!CHO_SO_DO) {
+        const k = kiemKhuonBuoc(y.loi_giai.slice(i2), { loai: y.loai_cau })
+        for (const l of k.loi) loi.push(`${ten} Phần 2 (khuôn Bước §A6b): ${l}`)
+        for (const l of k.nhac) nhacBuoc.push(`${ten}: ${l}`)
+        if (y.loai_cau === 'tu_luan' && !y.hinh_lg) nhacBuoc.push(`${ten}: chưa có hình lời giải riêng (hinh_lg) — §A6b.3`)
+      }
+      if (CHO_SO_DO && y.loai_cau === 'tu_luan' && LA_CHUNG_MINH.test(de)) loi.push(`${ten}: (luật cũ 14/11) câu chứng minh phải có "**Sơ đồ tư duy**", không viết Phần 1`)
     }
     if (y.loai_cau === 'tra_loi_ngan' && !y.dap_an) loi.push(`${ten}: trả lời ngắn mà thiếu dap_an`)
     if (!['tu_luan', 'tra_loi_ngan'].includes(y.loai_cau)) loi.push(`${ten}: loai_cau lạ ${y.loai_cau}`)
@@ -193,6 +207,7 @@ console.log('Đáp án trả lời ngắn sau chuẩn hoá:', chon.flatMap((b) =
 const nghi = chon.filter((b) => b.nghi && !/^(không|—|-)?$/i.test(b.nghi))
 console.log(`Nghi vấn ghi trong nháp: ${nghi.length} bài`)
 if (loi.length) { console.log(`\n❌ ${loi.length} lỗi kiểm:`); for (const l of loi) console.log('  - ' + l) }
+for (const n of nhacBuoc) console.log('  ⚠ ' + n)
 console.log(`Sơ đồ tư duy: ${chon.reduce((a, b) => a + b.y.filter((y) => y.so_do).length, 0)} câu`)
 if (HTML) { await dungTrang(HTML); }
 if (CHI_KIEM || HTML) { console.log(loi.length ? `CHỈ KIỂM: ${loi.length} lỗi` : 'CHỈ KIỂM: không lỗi'); process.exit(loi.length ? 1 : 0) }

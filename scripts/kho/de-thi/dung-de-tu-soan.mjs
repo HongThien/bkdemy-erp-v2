@@ -24,6 +24,7 @@ import { createRequire } from 'node:module'
 import { kiemP1 } from '../sach/kiem-p1-card.mjs'
 import { GOC_REPO } from '../cau-hinh.mjs'
 import { docNhanHinh } from '../so-hinh.mjs'
+import { kiemKhuonBuoc } from '../kiem-khuon-buoc.mjs'
 
 const katex = createRequire(join(GOC_REPO, 'package.json'))('katex')
 const args = process.argv.slice(2)
@@ -31,6 +32,9 @@ const lay = (k, md) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] 
 const tep = args.find((a, i) => !a.startsWith('--') && !['--lam-viec', '--khoi'].includes(args[i - 1]))
 const LV = lay('--lam-viec'), KHOI = lay('--khoi', '6'), CHI_KIEM = args.includes('--chi-kiem')
 const BO_THIEU_HINH = args.includes('--bo-cau-thieu-hinh'), boThieuHinh = [] // xem chỗ kiểm hình bên dưới (01/12)
+// ⭐ 07/12 (Thùy; spec-giai-bai §A6b): câu Hình (kho=hinh_hoc) K7 · K8 · K9 ⇒ KHUÔN BƯỚC (Phần 1 card + Phần 2 `Bước N:` + `Vậy …`, mỗi ý một **Hình giải:**),
+//   KHÔNG viết "**Sơ đồ tư duy**". `--cho-phep-so-do` chỉ để kiểm lại tệp soạn CŨ đã ghi trước 07/12.
+const KHUON_BUOC = ['7', '8', '9'].includes(String(KHOI)) && !args.includes('--cho-phep-so-do')
 if (!tep || !LV) { console.error('Dùng: node scripts/kho/de-thi/dung-de-tu-soan.mjs <x.soan.md> --lam-viec <thư mục> [--khoi 6] [--chi-kiem]'); process.exit(2) }
 
 // mục "## GHI CHÚ CHO NGƯỜI DUYỆT" ở cuối tệp (câu bỏ, điều chưa chắc chung) KHÔNG thuộc đề — cắt ra trước khi tách phần
@@ -184,6 +188,16 @@ for (const kp of khoiPhan) {
     if (!nd) loi.push(`${nhan}: thiếu "**Đề:**"`)
     if (!KHO_DUOC.includes(kv.kho)) loi.push(`${nhan}: kho phải là ${KHO_DUOC.join(' / ')}`)
     if (!['trac_nghiem', 'dung_sai', 'tra_loi_ngan', 'tu_luan'].includes(kv.loai)) loi.push(`${nhan}: loai sai «${kv.loai}»`)
+    // ⭐ 07/12 §A6b: Hình K7–K9 ⇒ khuôn Bước (cổng; hình giải riêng từng ý chỉ NHẮC — dây chuyền vẽ hình có thể đến sau)
+    if (KHUON_BUOC && kv.kho === 'hinh_hoc') {
+      if (iSd >= 0) loi.push(`${nhan}: Hình K${KHOI} không viết Sơ đồ tư duy — dùng khuôn Bước (spec-giai-bai §A6b); kiểm lại tệp cũ: thêm --cho-phep-so-do`)
+      else {
+        const k = kiemKhuonBuoc(than.slice(i2), { loai: kv.loai })
+        for (const l of k.loi) loi.push(`${nhan} Phần 2 (khuôn Bước §A6b): ${l}`)
+        for (const l of k.nhac) nhac.push(`${nhan}: ${l}`)
+        if (kv.loai === 'tu_luan' && !anhGiai.length) nhac.push(`${nhan}: chưa có "**Hình giải:**" riêng cho ý này (§A6b.3)`)
+      }
+    }
     let soDo = null
     if (iSd >= 0) {
       if (kv.kho !== 'hinh_hoc') loi.push(`${nhan}: Sơ đồ tư duy hiện chỉ cho câu kho=hinh_hoc`)
