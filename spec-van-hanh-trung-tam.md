@@ -265,7 +265,7 @@ Lịch của em (đề xuất)                          Chọn buổi có sẵn 
   5. Phụ huynh tự nhập lịch rảnh trên app PH — chưa làm (#13): repo riêng `bkdemy-ph-app`, DB riêng đọc ERP qua FDW ⇒ cần thiết kế đường ghi ngược + đo quyền trên DB đích trước (`spec-app-ph.md` §1).
 
 #### 3.8.10 CTO tự suy — Thùy chưa nói ngược
-1. Cửa sổ lịch sử 8 tuần · ngưỡng "hay đi" = 2 lần · khớp khi giao ≥ 30 phút cùng thứ.
+1. Cửa sổ lịch sử 8 tuần · khớp khi giao ≥ 30 phút cùng thứ. **Ngưỡng "hay đi" = 2 lần — Thùy CHỐT 07/12 ("Giữ 2 lần")**: đã cân phương án hạ xuống 1 lần (231 em có nhãn 🟢 thay vì 46) và không chọn — một lần đi lẻ không phải thói quen; em mới đi 1 lần chỉ được sắp lên trên ca chưa biết, nhãn vẫn ⚪.
 2. Có dòng "một ngày" (phụ huynh báo bận một hôm cụ thể không làm hỏng lịch hằng tuần).
 3. Ghi khung gõ tay thành lịch rảnh: không tick sẵn.
 4. Khối Lịch rảnh đặt ở Hồ sơ học tập (trưởng khối và Lộc đều mở); app PH nhập lịch rảnh để sau.
