@@ -1,0 +1,152 @@
+# Sổ tay kiến thức học kì — cách làm (mọi khối)
+
+> Thùy chốt qua bản Toán 9 HK1, 05–07/12/2026. **Đọc trước khi làm sổ tay kiến thức cho BẤT KỲ khối / môn nào.**
+> Mẫu đã xong: "Sổ tay kiến thức học kì 1 — Toán 9" (7 Phần, 70 câu, bản in `reports/So-tay-kien-thuc-HK1-Toan-9-ban-in-06-12g.pdf`).
+> Liên quan: dữ liệu + builder + app HS ở `spec-builder.md` §7c · thẻ nội dung `##PP/##TC/##VD…` ở `spec-ban-do-toan.md` §8.2 ·
+> luật giải bài ở `spec-giai-bai.md` · khung in BK ở memory "Khung in BK hiện hành". Sổ tay **bài tập** (tuyển câu từ kho) là thứ khác — `spec-builder.md` §7b.
+
+---
+
+## 0. Trạng thái (07/12)
+
+- **Bản HTML + PDF là bản chuẩn.** Mọi luật trình bày ở §3–§5 đã có trong bản xem thử / bản in.
+- **ERP CHƯA đồng bộ** (Thùy 06/12: *"tạm thời không sửa trên ERP, sửa HTML đã, khi nào chốt xong rồi sửa ERP sau"*). DB đang giữ bản 05/12
+  (đếm câu nối tiếp, còn chữ "Bài giải", lời giải kiểu cũ, chưa có hình riêng từng câu Hình). Việc ERP còn nợ: §7.
+- ⇒ Khối mới: làm **HTML → PDF trước**, ghi ERP chỉ khi Thùy nói "ghi" và khi §7 đã xong.
+
+---
+
+## 1. Một cuốn sổ tay gồm gì
+
+| Tầng | Là gì | Ví dụ K9 |
+|---|---|---|
+| **Phần** | Một chủ đề lớn, có trang bìa Phần (masthead) | Phần 1 Căn thức · … · Phần 5 Đại nâng cao · Phần 6–7 Hình nâng cao |
+| **Mục** (`###`) | Một dạng / một bài toán | 1.8 Dạng 4: So sánh A với a · 7.6 Bài toán 13 |
+| **Khung** | Thẻ nội dung trong mục | `##PP` Phương pháp · `##TC` Kiến thức cần nhớ · `##CY` Chú ý · `##NX` Nhận xét · `##VD` Câu (đề + lời giải) |
+
+- **Thứ tự Phần:** Đại cơ bản → Hình cơ bản (nếu có) → Đại nâng cao → Hình nâng cao. Phần Hình nâng cao chia theo **mô hình** (một đề bài gốc, nhiều câu hỏi).
+- **Lý thuyết không chứa ví dụ** (`spec-ban-do-toan.md`): ví dụ luôn là khung `##VD` riêng.
+- **Đánh số câu:** khung `##VD` hiện "Câu N". **Đại và Hình đếm RIÊNG** — Phần Hình đầu tiên bắt đầu lại từ Câu 1 (Thùy 06/12; dòng `[ĐẾM CÂU LẠI]` ngay dưới tiêu đề Phần đó). *Thay luật "đếm nối tiếp cả tài liệu" 05/12 ở `spec-builder.md` §7c — ERP chưa theo, xem §7.*
+- Lời giải trỏ câu khác bằng **số câu trong cùng phần Đại / Hình** ("câu 26"); thêm bớt câu thì phải rà lại các chỗ trỏ.
+- **Bìa:** logo BK · "SỔ TAY KIẾN THỨC HỌC KÌ k" · môn + khối · **khung ghi Họ và tên + Lớp** (dòng chấm) để HS ghi tên (Thùy 06/12).
+
+---
+
+## 2. Quy trình làm cho một khối
+
+1. **Thùy chốt phạm vi:** các Phần, dạng nào vào, nguồn bài (đề thi, sách…). Câu/số là *đích* hay *hiện có* thì hỏi (R1).
+2. **Soạn nguồn `.md`** theo §1 (một file cho phần cơ bản, file riêng cho Đại nâng cao, mỗi mô hình Hình một file). Giải bài theo `spec-giai-bai.md`, trình bày theo §3.
+3. **Vẽ hình bằng code** theo §4 (không cắt ảnh sách). Chạy bộ kiểm nhãn, 0 lỗi mới dùng.
+4. **Dựng HTML xem thử** (§6) — phải "0 công thức lỗi". Tự xem trên trình duyệt (preview `reports`, cổng 5291) các câu khó trước khi đưa Thùy.
+5. **Thùy duyệt HTML** → sửa nguồn → dựng lại. Mọi sửa đổi đi vào NGUỒN `.md` / công cụ, không sửa tay file HTML.
+6. **Xuất PDF in** (§5, §6) khi Thùy cần in — tên mới mỗi lần (`…-ban-in-<ngày><chữ>.pdf`, file cũ có thể đang mở ⇒ khoá). Bộ soát gãy dòng phải báo 0.
+7. **Ghi ERP** chỉ khi Thùy nói "ghi" và §7 đã làm xong.
+
+---
+
+## 3. Luật trình bày lời giải
+
+### 3.1 Chung
+- **Không có dòng "Bài giải"** — vào thẳng lời giải (đỡ tốn dòng).
+- **Một câu văn một dòng** — hết câu là xuống dòng, không viết đoạn văn liền.
+- **Mỗi dòng chỉ suy ra MỘT lần:** `A ⇒ B`; `B ⇒ C` xuống dòng mới, bắt đầu bằng `⇒ C` (tự động, §6). Ngoại lệ: chuỗi **cực đơn giản**
+  (toàn ký hiệu, không lời, không phân số, ngắn — vd `DE=2R ⇔ DE∥AB ⇔ OC⊥AB`) giữ một dòng.
+- **Biến đổi dài không được gãy giữa chừng:** dài quá khổ thì xuống dòng **trước** dấu `=` (hoặc ⇔ ⇒ ≤ ≥), dòng sau bắt đầu bằng `= …` và thụt vào.
+  Công thức ngắn không bao giờ bị bẻ đôi (cả cụm xuống dòng). Cả hai tự động (§6) — nguồn cứ viết một dòng.
+- Dấu suy ra / tương đương viết **trong công thức** (`\Rightarrow`, `\Leftrightarrow`), không gõ ký tự "⇒" ngoài `$…$` (sẽ bị trơ cuối dòng).
+
+### 3.2 Khuôn BƯỚC (mọi lời giải nhiều ý)
+Cú pháp trong nguồn, ngay sau `Bài giải:`:
+```
+Gọi F là giao điểm của BC và Ax.          ← dòng mở đầu (nếu cần): in nghiêng
+Bước 1: $OD\parallel BF$                   ← tên bước = ĐÍCH của bước, có khung mờ
+- $DA=DC$, $OA=OC$ $\Rightarrow OD$ là trung trực của $AC$     ← gạch đầu dòng ◆
+- …
+Bước 2: …
+Vậy …                                       ← dòng kết: in đậm, có ⟹ phía trước
+```
+- Chỉ **dòng tên bước** có khung mờ; phần diễn giải bên dưới không khung (Thùy 06/12).
+- Dòng chỉ có bảng (`\begin{array}`) không có dấu ◆.
+- Lời giải không có "Bước" nào thì hiện từng dòng như cũ (để phần chưa chuyển không vỡ).
+
+### 3.3 Hình học — ký hiệu, ngắn gọn (mẫu: câu 11 Phần 6 K9)
+- Chia **bước trước**: mỗi bước là một điều trung gian cần chứng minh; bên trong là các dòng siêu ngắn, **hướng làm**, không giải thích dài.
+- Mỗi dòng: **điều đã có ⇒ điều suy ra (lý do ngắn)**. Dùng ký hiệu, hạn chế lời văn. Vd:
+  `$IC\parallel DF$ $\Rightarrow\triangle BIC\backsim\triangle BDF$ $\Rightarrow\dfrac{IC}{DF}=\dfrac{BI}{BD}$`
+- Lý do trong ngoặc ngắn nhất có thể: "(hai tiếp tuyến cắt nhau)", "(góc nội tiếp chắn nửa đường tròn)", "(Thales)", "(c.g.c)", "(đường trung bình)", "(hệ thức lượng)".
+- Bốn điểm cùng thuộc đường tròn (hai góc vuông chung cạnh huyền): K9 dùng **trung tuyến ứng với cạnh huyền** — gọi trung điểm cạnh huyền, chỉ ra cách đều 4 điểm (theo ví dụ Thùy đưa 06/12; câu 1, 2, 22 Phần Hình K9).
+- Câu sau dùng kết quả câu trước: ghi "(câu N)" làm lý do.
+
+### 3.4 Toán lời văn — 3 bước cố định (mẫu: Phần 2, 3, 5 K9)
+
+| Loại bài | Bước 1 | Bước 2 | Bước 3 |
+|---|---|---|---|
+| Lập phương trình / hệ | Gọi ẩn và đặt điều kiện | Biểu diễn các phương trình theo yêu cầu của đề bài | Giải phương trình và kết luận |
+| Lập bất phương trình | Gọi ẩn và đặt điều kiện | Biểu diễn các bất phương trình theo yêu cầu của đề bài | Giải bất phương trình và kết luận |
+| Toán thực tế (tối ưu) | Gọi ẩn và đặt điều kiện | Biểu diễn đại lượng cần tìm lớn nhất, nhỏ nhất theo ẩn | Tìm giá trị lớn nhất, nhỏ nhất và kết luận |
+
+- Bước 2 kết thúc bằng phương trình / bất phương trình / biểu thức đã lập; **giải để sang Bước 3**.
+- Bảng (năng suất, chuyển động, kế hoạch–thực tế) đặt trong Bước 2, một dòng riêng.
+- Khung `##PP` "Các bước giải chung" của Phần viết đúng 3 bước này, mỗi dòng bắt đầu "Bước N:" (không đánh số tự động).
+
+### 3.5 Đại (căn thức, biến đổi) chưa theo Bước
+- Vẫn một câu một dòng; biến đổi dài tự ngắt trước dấu bằng (§3.1). Muốn chuyển sang khuôn Bước thì chờ Thùy chốt từng Phần.
+
+---
+
+## 4. Hình
+
+- **Mỗi câu Hình có hình RIÊNG** (Thùy 06/12), kể cả câu không vẽ thêm: hình = giả thiết đề + đúng các ký hiệu lời giải câu đó dùng;
+  **điều vừa chứng minh tô đỏ**, đường phụ đỏ nét đứt. Không đặt hình chung ở đề bài. Nguồn: `[HÌNH: <id>]` ngay trước mỗi `##VD`.
+- **Vị trí:** hình chèn **góc trên phải lời giải** (rộng 40% màn / 42% bản in), chữ lời giải chảy quanh hình; đề bài và khung "Câu N" full dòng;
+  lời giải dài hơn hình thì phần dưới full dòng. Màn hẹp (điện thoại) hình nằm trên.
+- **Vẽ bằng code, không cắt ảnh sách:** mỗi mô hình một file `hinh-<mô hình>.mjs` xuất `{ id: svg }`; nhãn điểm đặt bằng
+  `scripts/anh/nhan_khong_de.mjs` (`boHinh` + `kiemSvg` — tên điểm không đè đường, ký hiệu vuông góc / bằng nhau). **kiemSvg 0 lỗi** mới dùng.
+- **Tên điểm cùng cỡ ở mọi hình khi in:** hình khung rộng thì tăng cỡ chữ theo bề rộng (`co = 15 * max(1, rộng/270)`).
+- Phần công thức có hình minh hoạ (vd hình tròn) dùng khuôn **gọn**: hình nhỏ 27% cột, xếp vừa số trang Thùy chốt (K9 Phần 4: 3 mục / trang đầu, 2 mục / trang sau).
+
+---
+
+## 5. Chữ & bản in
+
+- **Phông:** chữ thường Times New Roman. **Chữ cái + số trong công thức cũng Times, cùng cỡ chữ thường** (Thùy 06/12 — phông KaTeX gốc bè, thấp, nhìn "dẹt"); ký hiệu (⇒ ⊥ ∥ ∽ căn, phân số, mũ góc) giữ phông công thức.
+  Chữ tiếng Việt trong công thức (`\text{…}`, vd tiêu đề bảng) in bằng Times thật, không để bộ vẽ công thức tự ghép dấu (dấu sắc lệch).
+- **Cỡ:** màn 17px · in 11,5pt (Thùy 06/12 giảm một cỡ).
+- **Khổ A4, in 2 mặt đóng quyển:** lề gáy 30 mm (trang lẻ gáy trái, trang chẵn gáy phải), ngoài 15 · trên 26 · dưới 22 mm. Đầu trang logo BK + tên sổ tay; chân trang số trang + địa chỉ BK. Mỗi Phần mở bằng masthead (khung in BK hiện hành).
+- **Ngắt trang:** một câu **được chia 2 trang** — không giữ cả câu trên một trang làm trống trang (Thùy 06/12). Chỉ giữ: hình không cắt đôi · tên bước không đứng trơ cuối trang · tiêu đề mục + đề bài + câu đầu không trơ cuối trang.
+- **Soát trước khi in:** `xuat-pdf.mjs` dựng thử ở bề rộng vùng in thật và liệt kê công thức còn gãy dòng — phải **0**; xem tận mắt vài trang (`pdftoppm`).
+
+---
+
+## 6. Công cụ (hiện ở `kho-rules/dai/lo/k9-so-tay-hk1/`)
+
+| File | Việc |
+|---|---|
+| `*.md` | Nguồn nội dung (thẻ §1, khuôn Bước §3). Hình nâng cao: `kho-rules/hinh/lo/k9-so-tay-mo-hinh/m9.md`, `m2t.md` |
+| `hinh.mjs` | Gom hình: hình Phần cơ bản vẽ tại chỗ + import `hinh-m9.mjs`, `hinh-m2t.mjs` |
+| `xem.mjs` | Dựng HTML xem thử vào `reports/`. Làm hết phần "tự động" của §3, §5: khuôn Bước (`dungLoiGiai`), một lần suy ra / dòng (`tachSuyRa`), ngắt trước dấu bằng (`ngatBang`, ước độ dài, ngưỡng 72), công thức ngắn không bẻ (`.ct-ngan`), chữ Việt trong công thức (`VNQ<k>Z` → `span.vn`), `[ĐẾM CÂU LẠI]`, hình góc phải (`.giai`/`.giu`/`.hinh-phai`) |
+| `xuat-pdf.mjs` | Xuất PDF A4 từ HTML (puppeteer): lề gương, đầu/chân trang, masthead Phần (`TEN_PHAN`), bìa có Họ tên + Lớp, soát gãy dòng |
+| `ghi.mjs` | Ghi DB (Chuyên đề + Phần + mục `van_ban`): mặc định chỉ kiểm; `--ghi` · `--them-phan` · `--cap-nhat` |
+| `cho-erp/` | Bản vá ERP đã viết, chưa áp (§7) |
+
+Lệnh (K9):
+```
+node kho-rules/dai/lo/k9-so-tay-hk1/xem.mjs so-tay-hk1.md,nang-cao-dai.md,../../../hinh/lo/k9-so-tay-mo-hinh/m9.md,../../../hinh/lo/k9-so-tay-mo-hinh/m2t.md so-tay-k9-day-du.html
+node kho-rules/dai/lo/k9-so-tay-hk1/xuat-pdf.mjs reports/so-tay-k9-day-du.html So-tay-kien-thuc-HK1-Toan-9-ban-in-<ngày>.pdf
+```
+
+**Làm khối mới:** công cụ đang gắn cứng K9 (`TEN_PHAN`, tên tiêu đề bìa, danh sách import hình trong `hinh.mjs`, điều kiện "PHẦN 4" của khuôn gọn).
+Khối thứ hai ⇒ **tách thành công cụ chung `scripts/so-tay/`** nhận một file cấu hình mỗi cuốn (tên sổ, khối, học kì, danh sách nguồn, tên Phần, file hình, Phần nào khuôn gọn) —
+không chép thư mục K9 rồi sửa (hai bản công cụ = hai bộ luật trình bày lệch nhau). Nguồn khối mới đặt ở `kho-rules/<nhánh>/lo/k<khối>-so-tay-hk<k>/`.
+
+---
+
+## 7. Việc ERP còn nợ (làm khi Thùy chốt "sửa ERP")
+
+Bản xem thử đã làm, builder / bản in / app HS (`parseLyThuyetBlocks` · `LyThuyetBlockView` · `PrintView` › `DocBdm` · `hs_sotay_tl_muc`) CHƯA:
+1. Bỏ nhãn "Bài giải" — bản vá sẵn `cho-erp/an-nhan-bai-giai.patch` (cờ `anNhanGiai`).
+2. Phần "đếm câu lại" (Đại / Hình đếm riêng): cờ cho Phần ở DB + `cau_truoc` của `hs_sotay_tl_muc` + builder + bản in; `ghi.mjs` hiểu `[ĐẾM CÂU LẠI]` (hiện chặn ghi vì "đoạn thiếu thẻ" — đúng ý, chờ ERP).
+3. Khuôn Bước (tên bước có khung, gạch ◆, dòng kết ⟹) · một lần suy ra / dòng · ngắt trước dấu bằng · công thức ngắn không bẻ — chuyển logic của `xem.mjs` sang trình hiển thị dùng chung, **một nguồn công thức trình bày** cho builder + in + app HS.
+4. Chữ trong công thức dùng Times + chữ Việt trong `\text{}` (cả app HS — kiểm `check:style-hs`).
+5. Hình riêng từng câu Hình (ảnh trong mục) + vị trí góc phải lời giải trên bản in.
+6. Ghi lại DB bằng `--cap-nhat` toàn bộ 7 Phần sau khi 1–5 xong; đối chiếu bản in ERP với PDF chuẩn.

@@ -35,6 +35,7 @@
 **Không vào bộ 20 spec:**
 - **Anh, Văn — gác lại (Thùy 17/11):** `spec-anh-kho` · `spec-anh-ban-do-k9` · `nghien-cuu-mon-anh` giữ nguyên ở gốc, chưa gộp.
 - 📝 **`spec-luyen-de.md` — NHÁP 04/12, chờ Thùy duyệt, CHƯA build** — lớp ở giai đoạn luyện đề (đợt đầu khối 12): làm đề trên điện thoại (trả lời ngắn tô như phiếu giấy) · buổi luyện đề không ET / MT · **Bài tập bổ trợ** (hình thức tự làm, không ca, nhóm chỉ rời khi test xong) · buổi bổ trợ của lớp · app học sinh gọn · Hồ sơ có phần Đúng/Sai. Mockup `mockups/luyen-de-k12.html`. Chạm #4 builder · #18 bổ trợ · #20 mastery · #10 trợ giảng — duyệt xong mới ghi dòng trỏ vào các spec đó và CLAUDE.md §7.
+- **`spec-so-tay-kien-thuc.md` — Thùy 06–07/12:** cách làm SỔ TAY KIẾN THỨC (cấu trúc Phần/Mục, quy trình md → HTML → PDF → ERP, luật trình bày Bước / suy ra / ngắt dấu bằng, hình mỗi câu, in). Bổ sung cho `spec-builder.md` §7c (dữ liệu + builder trên ERP).
 - `spec-lunar-cherry.md` — project riêng, ngoài ERP.
 - Handoff: `HANDOFF.md` · `HANDOFF-BAI-HOC.md` · `HANDOFF-ARCHIVE.md` · `DEVLOG.md` · `schema.md` (tự sinh) — rút HANDOFF ở đợt cuối.
 
