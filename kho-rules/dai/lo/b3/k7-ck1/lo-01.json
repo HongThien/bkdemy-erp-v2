@@ -1,0 +1,666 @@
+[
+ {
+  "ma_cau": "T1070000002561",
+  "loai": "tu_luan",
+  "de": "Lập tất cả các tỉ lệ thức có thể được từ bốn số sau: $0,25;\\ \\dfrac{25}{18};\\ 1,5;\\ \\dfrac{25}{3}$.",
+  "dap_an": "$0,25:\\dfrac{25}{18}=1,5:\\dfrac{25}{3}$; $0,25:1,5=\\dfrac{25}{18}:\\dfrac{25}{3}$; $\\dfrac{25}{3}:\\dfrac{25}{18}=1,5:0,25$; $\\dfrac{25}{3}:1,5=\\dfrac{25}{18}:0,25$",
+  "loi_giai": "Xét các tích: $0,25.\\dfrac{25}{3}=\\dfrac{25}{12}$ và $\\dfrac{25}{18}.1,5=\\dfrac{25}{18}.\\dfrac{3}{2}=\\dfrac{25}{12}$. Suy ra $0,25.\\dfrac{25}{3}=\\dfrac{25}{18}.1,5$.\nTừ đẳng thức này lập được các tỉ lệ thức:\n$\\dfrac{0,25}{25/18}=\\dfrac{1,5}{25/3}$; $\\dfrac{0,25}{1,5}=\\dfrac{25/18}{25/3}$; $\\dfrac{25/3}{25/18}=\\dfrac{1,5}{0,25}$; $\\dfrac{25/3}{1,5}=\\dfrac{25/18}{0,25}$.\nVậy ta lập được 4 tỉ lệ thức như trên.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T107000000363",
+  "loai": "trac_nghiem",
+  "de": "Cho các dãy dữ liệu sau:\n(1) Số học sinh của mỗi tổ trong lớp: $11$; $10$; $12$; $13$\n(2) Tên một số cây cầu ở Hà Nội: Long Biên, Chương Dương, Thăng Long\n(3) Đánh giá của $4$ thực khách về $1$ món ăn trong nhà hàng: Ngon, Dở tệ, Tạm được, Rất ngon\nDãy dữ liệu nào không phải là dãy số liệu nhưng có thể sắp thứ tự",
+  "lua_chon": [
+   "(1)",
+   "(2)",
+   "(3)",
+   "Cả (2) và (3)"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cần dãy thoả hai điều kiện cùng lúc: không phải số, nhưng các giá trị có thể xếp theo mức độ.\n**Bước 1.** Loại dãy dữ liệu là số, vì đề yêu cầu dãy không phải là dãy số liệu.\n**Bước 2.** Xét các dãy còn lại: dãy nào mà các giá trị có thể xếp theo thứ tự mức độ (cao – thấp, tốt – xấu).\n**Bước 3.** Kiểm tra dãy chỉ là tên gọi, không có quan hệ hơn kém, rồi đối chiếu với bốn phương án.\n**Chú ý:** tên các cây cầu là dữ liệu không phải số nhưng không thể sắp thứ tự theo mức độ.\n**Phần 2. Trình bày**\nDãy (1) là dãy số liệu (số học sinh) nên không thoả yêu cầu.\nDãy (2) là tên các cây cầu, không phải số liệu và không thể sắp thứ tự theo mức độ.\nDãy (3) không phải  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T107000000262",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân vô hạn tuần hoàn là:",
+  "lua_chon": [
+   "$2,343434$",
+   "$2,3444$",
+   "$2,(34)$",
+   "$2,34$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số thập phân vô hạn tuần hoàn có vô số chữ số thập phân và có một nhóm chữ số (chu kì) lặp đi lặp lại mãi.\n**Bước 1.** Nhớ lại: số thập phân vô hạn tuần hoàn có phần thập phân không bao giờ dừng và có chu kì viết trong dấu ngoặc.\n**Bước 2.** Soát từng phương án: số nào chỉ có một số hữu hạn chữ số thập phân thì là số thập phân hữu hạn, phải loại.\n**Bước 3.** Chọn phương án có chu kì lặp lại mãi, thể hiện bằng dấu ngoặc.\n**Chú ý:** $2,343434$ chỉ có 6 chữ số thập phân và không có dấu ba chấm nên là số thập phân hữu hạn; phương án A là bẫy.\n**Phần 2. Trình bày**\nCác số $2,343434$; $2,3444$; $2,34$ có hữu hạn chữ số thập phân nên là số thập phân hữu hạn.\nSố $ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002340",
+  "loai": "tra_loi_ngan",
+  "de": "Tính $A=\\dfrac{1}{3\\cdot4\\cdot5}+\\dfrac{1}{4\\cdot5\\cdot6}+\\dfrac{1}{5\\cdot6\\cdot7}+\\dots+\\dfrac{1}{20\\cdot21\\cdot22}$.",
+  "dap_an": "$\\dfrac{25}{616}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa mỗi số hạng về hiệu của hai phân số có mẫu là tích hai thừa số liên tiếp (cách đều) để các số hạng triệt tiêu nhau.\n**Bước 1.** Tách $\\dfrac{2d}{k(k+d)(k+2d)}$ thành hiệu hai phân số bằng cách viết $2d=(k+2d)-k$.\n**Bước 2.** Viết $A$ thành tổng các hiệu đó rồi triệt tiêu các số hạng ở giữa.\n**Bước 3.** Tính kết quả còn lại và rút gọn.\n**Phần 2. Trình bày**\nVới mỗi số $k$ ta có $\\dfrac{2}{k(k+1)(k+2)}=\\dfrac{(k+2)-k}{k(k+1)(k+2)}=\\dfrac{1}{k(k+1)}-\\dfrac{1}{(k+1)(k+2)}$, suy ra $\\dfrac{1}{k(k+1)(k+2)}=\\dfrac{1}{2}.\\left[\\dfrac{1}{k(k+1)}-\\dfrac{1}{(k+1)(k+2)}\\right]$.\nDo đó $A=\\dfrac{1}{2}.\\left[(\\dfrac{1}{3\\cdot4}-\\dfrac{1}{4\\cdot5})+(\\dfrac{1}{4\\cdot5 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002543",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y$ biết:\na) $\\dfrac{x}{2}=\\dfrac{y}{5}$; $x^2+y^2=29$ b) $\\dfrac{x}{3}=\\dfrac{y}{4}$; $x^2+y^2=100$",
+  "dap_an": "a) $(2;5)$ hoặc $(-2;-5)$; b) $(6;8)$ hoặc $(-6;-8)$",
+  "loi_giai": "a) Đặt $\\dfrac{x}{2}=\\dfrac{y}{5}=k$, suy ra $x=2k$; $y=5k$. Thay vào: $4k^2+25k^2=29\\Rightarrow29k^2=29\\Rightarrow k^2=1\\Rightarrow k=\\pm1$. Với $k=1$: $x=2;y=5$. Với $k=-1$: $x=-2;y=-5$.\nb) Đặt $\\dfrac{x}{3}=\\dfrac{y}{4}=k$, suy ra $x=3k$; $y=4k$. Thay vào: $9k^2+16k^2=100\\Rightarrow25k^2=100\\Rightarrow k^2=4\\Rightarrow k=\\pm2$. Với $k=2$: $x=6;y=8$. Với $k=-2$: $x=-6;y=-8$.\nVậy a) $(x;y)\\in\\{(2;5);(-2;-5)\\}$; b) $(x;y)\\in\\{(6;8);(-6;-8)\\}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003609",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $\\left(-2\\right)^3+\\dfrac{1}{4}:\\sqrt{\\dfrac{9}{16}}-\\dfrac{2}{3}.\\left|-12+7\\right|+\\left(\\dfrac{-987}{2026}\\right)^0$",
+  "dap_an": "-10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính luỹ thừa, khai căn và giá trị tuyệt đối trước, rồi chia, nhân, cuối cùng cộng trừ.\n**Bước 1.** Tính trong dấu giá trị tuyệt đối rồi bỏ dấu, tính $\\left(-2\\right)^3$ và khai căn.\n**Bước 2.** Nhớ luỹ thừa $0$ của số khác $0$ bằng $1$ rồi thực hiện phép chia và phép nhân.\n**Bước 3.** Gộp hai phân số cùng mẫu $3$ rồi cộng trừ với các số nguyên.\n**Phần 2. Trình bày**\n$\\left(-2\\right)^3+\\dfrac{1}{4}:\\sqrt{\\dfrac{9}{16}}-\\dfrac{2}{3}.\\left|-12+7\\right|+\\left(\\dfrac{-987}{2026}\\right)^0$\n$=-8+\\dfrac{1}{4}:\\dfrac{3}{4}-\\dfrac{2}{3}.\\left|-5\\right|+1$\n$=-8+\\dfrac{1}{3}-\\dfrac{2}{3}.5+1$\n$=-8+\\dfrac{1}{3}-\\dfrac{10}{3}+1$\n$=-8+\\left(\\dfrac{1}{3}-\\dfrac{10}{3}\\ri …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002487",
+  "loai": "tu_luan",
+  "de": "Cho các số $a,b,c,d$ khác $0$ và $a+b+c+d\\ne0,\\ 5c-d\\ne0,\\ 2d-b\\ne0$ thỏa mãn $\\dfrac{a}{b}=\\dfrac{b}{c}=\\dfrac{c}{d}=\\dfrac{d}{a}$. Tính giá trị biểu thức $M=\\dfrac{3a+b}{5c-d}+\\dfrac{2b+3c}{2d-b}$.",
+  "dap_an": "$M=6$",
+  "loi_giai": "Áp dụng tính chất dãy tỉ số bằng nhau: $\\dfrac{a}{b}=\\dfrac{b}{c}=\\dfrac{c}{d}=\\dfrac{d}{a}=\\dfrac{a+b+c+d}{b+c+d+a}=1$ (vì $a+b+c+d\\ne0$).\nSuy ra $a=b;\\ b=c;\\ c=d;\\ d=a$, tức $a=b=c=d$.\n$M=\\dfrac{3a+a}{5a-a}+\\dfrac{2a+3a}{2a-a}=\\dfrac{4a}{4a}+\\dfrac{5a}{a}=1+5=6$.\nVậy $M=6$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T107000000433",
+  "loai": "trac_nghiem",
+  "de": "Căn bậc hai số học của $1,21$ là",
+  "lua_chon": [
+   "$-1,1$",
+   "$121$",
+   "$1,1$",
+   "$12,1$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** căn bậc hai số học của một số dương là số **không âm** có bình phương bằng số đó.\n**Bước 1.** Tìm số có bình phương bằng $1,21$ bằng cách nhớ bảng bình phương rồi dịch dấu phẩy.\n**Bước 2.** Chỉ giữ lại số không âm vì đề hỏi căn bậc hai số học.\n**Bước 3.** Đối chiếu với bốn phương án và loại phương án có số âm hoặc sai độ lớn.\n**Phần 2. Trình bày**\nVì $1,1^2=1,21$ và $1,1>0$ nên $\\sqrt{1,21}=1,1$.\nVậy căn bậc hai số học của $1,21$ là $1,1$.\nChọn C.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002565",
+  "loai": "tu_luan",
+  "de": "Từ tỉ lệ thức $\\dfrac{x}{7}=\\dfrac{6}{y}$ (với $x,y$ khác $0$) có thể suy ra những tỉ lệ thức nào?",
+  "dap_an": "$\\dfrac{x}{6}=\\dfrac{7}{y};\\ \\dfrac{y}{7}=\\dfrac{6}{x};\\ \\dfrac{y}{6}=\\dfrac{7}{x}$",
+  "loi_giai": "Từ $\\dfrac{x}{7}=\\dfrac{6}{y}$ suy ra $x.y=7.6=42$.\nTừ đẳng thức $x.y=7.6$ ta lập được: $\\dfrac{x}{7}=\\dfrac{6}{y}$; $\\dfrac{x}{6}=\\dfrac{7}{y}$; $\\dfrac{y}{7}=\\dfrac{6}{x}$; $\\dfrac{y}{6}=\\dfrac{7}{x}$.\nVậy từ tỉ lệ thức đã cho suy ra các tỉ lệ thức: $\\dfrac{x}{6}=\\dfrac{7}{y}$; $\\dfrac{y}{7}=\\dfrac{6}{x}$; $\\dfrac{y}{6}=\\dfrac{7}{x}$ (và chính nó).",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T107000000405",
+  "loai": "tu_luan",
+  "de": "Trong các phân số sau, phân số nào biểu diễn số hữu tỉ $-0,375$? $\\dfrac{3}{-8}$; $\\dfrac{-15}{24}$; $\\dfrac{-27}{72}$; $\\dfrac{21}{56}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi $-0,375$ về phân số tối giản rồi so với từng phân số đã cho sau khi rút gọn.\n**Bước 1.** Đổi số thập phân $-0,375$ thành phân số thập phân rồi rút gọn về phân số tối giản.\n**Bước 2.** Đưa từng phân số trong đề về mẫu dương và rút gọn đến tối giản.\n**Bước 3.** So từng phân số với kết quả ở bước 1 để chọn các phân số bằng $-0,375$.\n**Chú ý:** phân số có tử và mẫu cùng dấu mang giá trị dương, khác dấu mang giá trị âm.\n**Phần 2. Trình bày**\n$-0,375=\\dfrac{-375}{1000}=\\dfrac{-3}{8}$\nTa có $\\dfrac{3}{-8}=\\dfrac{-3}{8}$ nên $\\dfrac{3}{-8}$ biểu diễn số $-0,375$.\n$\\dfrac{-15}{24}=\\dfrac{-5}{8}\\ne\\dfrac{-3}{8}$ nên $\\dfrac{-15}{24}$ không biểu diễn số $-0,375$. …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003543",
+  "loai": "trac_nghiem",
+  "de": "Nghiên cứu đưa ra tỉ lệ học sinh THCS nghiện điện thoại thông minh trong những năm gần đây. Tỉ lệ học sinh THCS nghiện điện thoại di động năm 2024 gấp bao nhiêu lần tỉ lệ học sinh THCS nghiện điện thoại di động năm 2021?",
+  "lua_chon": [
+   "$3$",
+   "$15$",
+   "$5$",
+   "$2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** muốn biết tỉ lệ năm này gấp bao nhiêu lần tỉ lệ năm kia thì lấy tỉ lệ của năm cần so sánh chia cho tỉ lệ của năm làm mốc.\n**Bước 1.** Đọc trên biểu đồ tỉ lệ của năm 2024 và năm 2021.\n**Bước 2.** Lập phép chia tỉ lệ năm 2024 cho tỉ lệ năm 2021.\n**Bước 3.** Thực hiện phép chia rồi đối chiếu với các phương án.\n**Phần 2. Trình bày**\nTừ biểu đồ, năm $2024$ tỉ lệ là $10\\%$, năm $2021$ tỉ lệ là $5\\%$.\nTa có $10\\%:5\\%=2$.\nVậy tỉ lệ năm $2024$ gấp $2$ lần tỉ lệ năm $2021$.\nChọn D.",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003597",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $2^3-\\left(\\dfrac{-9}{7}\\right)^0+\\left(\\dfrac{1}{3}\\right)^5.3^6$",
+  "dap_an": "10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính từng luỹ thừa trước, sau đó nhân rồi cộng trừ từ trái sang phải.\n**Bước 1.** Tính $2^3$ và nhớ luỹ thừa $0$ của số khác $0$ luôn bằng $1$.\n**Bước 2.** Viết $\\left(\\dfrac{1}{3}\\right)^5$ thành $\\dfrac{1}{3^5}$ rồi nhân với $3^6$.\n**Bước 3.** Cộng trừ các kết quả để ra đáp số.\n**Phần 2. Trình bày**\n$2^3-\\left(\\dfrac{-9}{7}\\right)^0+\\left(\\dfrac{1}{3}\\right)^5.3^6$\n$=8-1+\\dfrac{1}{243}.729$\n$=7+3$\n$=10$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002571",
+  "loai": "tu_luan",
+  "de": "Ba nhóm thợ thực hiện xây các ngôi nhà giống nhau. Nhóm thứ nhất xây xong trong $40$ ngày, nhóm thứ hai trong $60$ ngày và nhóm thứ ba trong $50$ ngày. Biết nhóm thứ ba có ít hơn nhóm thứ nhất là $3$ người thợ, tính số người thợ của mỗi nhóm (năng suất các người thợ như nhau).",
+  "dap_an": "$15$; $10$; $12$ người",
+  "loi_giai": "Gọi số thợ của ba nhóm lần lượt là $x;y;z$ (người; $x,y,z\\in\\mathbb{N}^*$).\nCùng khối lượng công việc, năng suất như nhau nên số thợ và thời gian là hai đại lượng tỉ lệ nghịch: $40x=60y=50z$.\nChia cho $600$: $\\dfrac{x}{15}=\\dfrac{y}{10}=\\dfrac{z}{12}$.\nVì $x-z=3$ nên $\\dfrac{x}{15}=\\dfrac{y}{10}=\\dfrac{z}{12}=\\dfrac{x-z}{15-12}=\\dfrac{3}{3}=1$.\nSuy ra $x=15$; $y=10$; $z=12$ (thoả mãn).\nVậy số thợ của ba nhóm lần lượt là $15$, $10$, $12$ người.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003654",
+  "loai": "tu_luan",
+  "de": "Tìm các cặp số nguyên $x$, $y$ biết $(x+3)(1-x)=|y|$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vế phải là giá trị tuyệt đối nên không âm, từ đó giới hạn $x$ trong một đoạn nhỏ rồi thử từng số nguyên.\n**Bước 1.** Dùng $|y|\\ge0$ để suy ra tích $(x+3)(1-x)$ không âm.\n**Bước 2.** Nhận xét tổng hai thừa số là một số dương nên chúng không thể cùng không dương, từ đó tìm đoạn chứa $x$.\n**Bước 3.** Thử từng số nguyên $x$ trong đoạn đó để tính $|y|$ rồi tìm các giá trị của $y$.\n**Chú ý:** nếu $|y|$ bằng một số dương thì $y$ có hai giá trị đối nhau, còn $|y|=0$ chỉ cho $y=0$.\n**Phần 2. Trình bày**\nVì $|y|\\ge0$\nnên $(x+3)(1-x)\\ge0$.\nDo đó hai thừa số $x+3$ và $1-x$ cùng không âm hoặc cùng không dương.\nTổng hai thừa số là $(x+3)+(1-x)=4>0$\nnên chúng không thể c …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T107000000185",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{1}{2}-\\dfrac{2}{3}\\right)^2+1\\dfrac{2}{3}:\\left|-0,75\\right|-\\sqrt{\\dfrac{1}{16}}$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** làm đúng thứ tự: ngoặc, luỹ thừa, giá trị tuyệt đối và căn, rồi nhân chia, cuối cùng cộng trừ.\n**Bước 1.** Tính trong ngoặc và đổi hỗn số ra phân số rồi mới nâng luỹ thừa.\n**Bước 2.** Tính giá trị tuyệt đối của số thập phân và căn bậc hai của $\\dfrac{1}{16}$, đổi số thập phân ra phân số.\n**Bước 3.** Thực hiện phép chia hai phân số bằng cách nhân với nghịch đảo.\n**Bước 4.** Quy đồng mẫu rồi cộng trừ các phân số để ra kết quả.\n**Chú ý:** $\\left|-0,75\\right|=0,75$, giá trị tuyệt đối luôn không âm.\n**Phần 2. Trình bày**\n$\\left(\\dfrac{1}{2}-\\dfrac{2}{3}\\right)^2+1\\dfrac{2}{3}:\\left|-0,75\\right|-\\sqrt{\\dfrac{1}{16}}$\n$=\\left(\\dfrac{3}{6}-\\dfrac{4}{6}\\right)^2+\\d …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002533",
+  "loai": "tu_luan",
+  "de": "Cho tỉ lệ thức $\\dfrac{a}{b}=\\dfrac{c}{d}$. Chứng minh rằng ta có tỉ lệ thức: $\\dfrac{a+b}{b}=\\dfrac{c+d}{d}$.",
+  "loi_giai": "Từ $\\dfrac{a}{b}=\\dfrac{c}{d}$ suy ra $a.d=b.c$ (1).\nTa có $d.(a+b)=a.d+b.d$ và $b.(c+d)=b.c+b.d$.\nTheo (1), $a.d+b.d=b.c+b.d$, nên $d.(a+b)=b.(c+d)$.\nSuy ra $\\dfrac{a+b}{b}=\\dfrac{c+d}{d}$ (đpcm).",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002427",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các phân số $\\dfrac{9}{32};\\ \\dfrac{21}{28};\\ \\dfrac{14}{35};\\ \\dfrac{3}{5};\\ \\dfrac{5}{36};\\ -\\dfrac{4}{33}$. Hỏi có bao nhiêu phân số viết được dưới dạng số thập phân hữu hạn?",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn phân số về tối giản (mẫu dương) rồi phân tích mẫu ra thừa số nguyên tố: mẫu chỉ có ước nguyên tố $2$ hoặc $5$ thì viết được dưới dạng số thập phân hữu hạn, có ước nguyên tố khác $2$ và $5$ thì là số thập phân vô hạn tuần hoàn.\n**Bước 1.** Rút gọn từng phân số (nếu rút gọn được).\n**Bước 2.** Phân tích mẫu của phân số tối giản ra thừa số nguyên tố.\n**Bước 3.** Xét mẫu có ước nguyên tố nào khác $2$ và $5$ hay không để kết luận từng phân số.\n**Bước 4.** Đếm hoặc liệt kê theo yêu cầu của đề.\n**Phần 2. Trình bày**\nMẫu $32=2^5$ chỉ có ước nguyên tố $2$ hoặc $5$, nên $\\dfrac{9}{32}$ viết được dưới dạng số thập phân hữu hạn.\nTa có $\\dfrac{21}{28}=\\dfrac{3}{ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T107010404025",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm x biết:$2 - {\\left( {x - \\dfrac{1}{2}} \\right)^2} = \\dfrac{2}{9}$.",
+  "dap_an": "{\\dfrac{11}{6}; \\dfrac{-5}{6}}",
+  "loi_giai": "$2 - {\\left( {x - \\dfrac{1}{2}} \\right)^2} = \\dfrac{2}{9}$\n${\\left( {x - \\dfrac{1}{2}} \\right)^2} = 2 - \\dfrac{2}{9}$\n${\\left( {x - \\dfrac{1}{2}} \\right)^2} = \\dfrac{16}{9}$\n${\\left( {x - \\dfrac{1}{2}} \\right)^2} = {\\left( {\\dfrac{4}{3}} \\right)^2}$\nTH1: $x - \\dfrac{1}{2} = \\dfrac{4}{3} \\Rightarrow x = \\dfrac{11}{6}$.\nTH2: $x - \\dfrac{1}{2} = -\\dfrac{4}{3} \\Rightarrow x = \\dfrac{-5}{6}$.\nVậy $x \\in \\left\\{ {\\dfrac{11}{6}; \\dfrac{-5}{6}} \\right\\}$.",
+  "nhan_cu": "Thứ tự thực hiện phép tính. Quy tắc chuyển vế › Tìm x liên quan đến luỹ thừa với số mũ tự nhiên của số hữu tỉ"
+ },
+ {
+  "ma_cau": "T1070000002540",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết:\na) $\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{5}$; $x+2y+z=39$ b) $\\dfrac{x}{4}=\\dfrac{y}{6}=\\dfrac{z}{9}$; $3x-y+2z=48$",
+  "dap_an": "a) $x=6;\\ y=9;\\ z=15$; b) $x=8;\\ y=12;\\ z=18$",
+  "loi_giai": "a) $\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{5}=\\dfrac{x}{2}=\\dfrac{2y}{6}=\\dfrac{z}{5}=\\dfrac{x+2y+z}{2+6+5}=\\dfrac{39}{13}=3$. Suy ra $x=6$; $y=9$; $z=15$.\nb) $\\dfrac{x}{4}=\\dfrac{y}{6}=\\dfrac{z}{9}=\\dfrac{3x}{12}=\\dfrac{y}{6}=\\dfrac{2z}{18}=\\dfrac{3x-y+2z}{12-6+18}=\\dfrac{48}{24}=2$. Suy ra $x=8$; $y=12$; $z=18$.\nVậy a) $x=6;y=9;z=15$; b) $x=8;y=12;z=18$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T107000000235",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số sau:\n$0,(01)$; $-0,1(235)$; $\\dfrac{1}{12}$; $-\\dfrac{125}{5}$; $\\sqrt{81}$; $-1,99$; $0,212121\\ldots$\nHỏi trong các số trên, có bao nhiêu số viết được dưới dạng số thập phân vô hạn tuần hoàn?",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa từng số về dạng thập phân (hoặc phân số tối giản) rồi phân loại: hữu hạn, vô hạn tuần hoàn hay vô tỉ.\n**Bước 1.** Với các số đã viết sẵn dạng thập phân, xem có nhóm chữ số lặp lại mãi (chu kì) hay không.\n**Bước 2.** Với phân số, rút gọn rồi xét mẫu: mẫu còn ước nguyên tố khác 2 và 5 thì thành số thập phân vô hạn tuần hoàn.\n**Bước 3.** Tính giá trị của các số có căn hay phép chia hết, những số này thành số nguyên nên thuộc loại hữu hạn.\n**Bước 4.** Đếm các số thuộc loại vô hạn tuần hoàn.\n**Phần 2. Trình bày**\n$0,(01)$ là số thập phân vô hạn tuần hoàn (chu kì $01$).\n$-0,1(235)$ là số thập phân vô hạn tuần hoàn (chu kì $235$).\n$\\dfrac{1}{12}=0,08(3)$ là s …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003591",
+  "loai": "tu_luan",
+  "de": "Tính giá trị nhỏ nhất của biểu thức:\na) $A=2\\left|3x-6\\right|-1$\nb) $B=\\left(x+\\dfrac{1}{3}\\right)^2+\\left|y+5\\right|-\\dfrac{2}{5}$\nc) $C=\\left|-x-3\\right|+\\left(y-1\\right)^2+\\left(x+3\\right)^4+2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Giá trị tuyệt đối và luỹ thừa bậc chẵn luôn không âm, nên biểu thức là một số cộng với các phần không âm; giá trị nhỏ nhất đạt khi mọi phần không âm cùng bằng $0$.\n**Bước 1.** Ý a: đánh giá $\\left|3x-6\\right|\\ge0$, nhân với $2$ rồi trừ $1$ để chặn dưới biểu thức $A$.\n**Bước 2.** Ý b: nhận ra $\\left(x+\\dfrac{1}{3}\\right)^2\\ge0$ và $\\left|y+5\\right|\\ge0$ để chặn dưới biểu thức $B$ bằng một hằng số.\n**Bước 3.** Ý c: đánh giá ba số hạng không âm $\\left|-x-3\\right|$, $\\left(y-1\\right)^2$, $\\left(x+3\\right)^4$ rồi cộng với $2$.\n**Bước 4.** Tìm giá trị của $x$, $y$ làm dấu bằng xảy ra bằng cách cho từng biểu thức trong dấu giá trị tuyệt đối, trong bình phương bằn …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002607",
+  "loai": "tu_luan",
+  "de": "Cho biết $x$ và $y$ là hai đại lượng tỉ lệ nghịch. Thay mỗi dấu \"?\" trong bảng sau bằng số thích hợp:\n$x$: $2;\\ 4;\\ 5;\\ ?;\\ ?;\\ ?$\n$y$: $-6;\\ ?;\\ ?;\\ 3;\\ 10;\\ 0,5$.\nViết công thức mô tả mối quan hệ phụ thuộc giữa hai đại lượng $x$ và $y$.",
+  "dap_an": "$y=\\dfrac{-12}{x}$; $x=4\\to y=-3$; $x=5\\to y=-2,4$; $y=3\\to x=-4$; $y=10\\to x=-1,2$; $y=0,5\\to x=-24$",
+  "loi_giai": "Hệ số tỉ lệ $a=xy=2.(-6)=-12$. Vậy $y=\\dfrac{-12}{x}$.\nKhi $x=4$ thì $y=\\dfrac{-12}{4}=-3$. Khi $x=5$ thì $y=\\dfrac{-12}{5}=-2,4$.\nKhi $y=3$ thì $x=\\dfrac{-12}{3}=-4$. Khi $y=10$ thì $x=\\dfrac{-12}{10}=-1,2$. Khi $y=0,5$ thì $x=\\dfrac{-12}{0,5}=-24$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003546",
+  "loai": "trac_nghiem",
+  "de": "Cho $(x^2-1)(2x+3)=0$. Tổng các giá trị của $x$ thoả mãn đẳng thức đã cho là?",
+  "lua_chon": [
+   "$\\dfrac{3}{2}$",
+   "$\\dfrac{-3}{2}$",
+   "$0$",
+   "$-1$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tích hai biểu thức bằng $0$ thì có ít nhất một biểu thức bằng $0$.\n**Bước 1.** Cho từng thừa số của tích bằng $0$ để chia thành hai trường hợp.\n**Bước 2.** Giải mỗi trường hợp, ở trường hợp có $x^2$ nhớ tìm cả hai giá trị đối nhau.\n**Bước 3.** Liệt kê đủ các giá trị của $x$ rồi cộng lại, mỗi giá trị chỉ tính một lần.\n**Phần 2. Trình bày**\n$(x^2-1)(2x+3)=0$\nTrường hợp 1: $x^2-1=0$\n$x^2=1$\n$x=1$ hoặc $x=-1$.\nTrường hợp 2: $2x+3=0$\n$2x=-3$\n$x=\\dfrac{-3}{2}$.\nCác giá trị của $x$ là $1$; $-1$; $\\dfrac{-3}{2}$.\nTổng các giá trị là $1+(-1)+\\dfrac{-3}{2}=\\dfrac{-3}{2}$.\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003592",
+  "loai": "tu_luan",
+  "de": "Tìm số tự nhiên $x$ để:\na) $D=\\dfrac{\\sqrt{x}-3}{\\sqrt{x}+2}$ có giá trị là một số nguyên.\nb) $E=\\dfrac{2\\sqrt{x}-1}{\\sqrt{x}+3}$ có giá trị là một số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Tách mỗi biểu thức thành một số nguyên cộng (hoặc trừ) một phân số có tử là hằng số, rồi dùng $\\sqrt{x}\\ge0$ để chặn biểu thức trong một khoảng nhỏ chỉ chứa vài số nguyên.\n**Bước 1.** Ý a: viết $D$ thành \"số nguyên trừ phân số có tử là hằng số\" bằng cách tách tử theo mẫu $\\sqrt{x}+2$.\n**Bước 2.** Dùng $\\sqrt{x}\\ge0$ để chặn mẫu, từ đó chặn phân số còn lại và suy ra khoảng chứa $D$.\n**Bước 3.** Liệt kê các số nguyên trong khoảng đó, với mỗi giá trị giải phương trình tìm $\\sqrt{x}$ rồi tìm $x$.\n**Bước 4.** Ý b: làm tương tự với mẫu $\\sqrt{x}+3$, sau đó kiểm tra $x$ tìm được có là số tự nhiên và thử lại.\n**Chú ý:** giá trị $x$ tìm từ $\\sqrt{x}$ phải là số tự  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T107000000032",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $4-\\left[2+\\left(-\\dfrac{3}{7}\\right)^2-\\dfrac{5}{\\sqrt{6^2}}\\right]+\\left(1,(4)-\\dfrac{40}{49}-1\\right)$;",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi $1,(4)$ ra phân số và khai căn $\\sqrt{6^2}$ trước, rồi tính riêng hai ngoặc và quy đồng mẫu lớn.\n**Bước 1.** Đổi $1,(4)$ ra phân số: chu kì bắt đầu ngay sau dấu phẩy nên chỉ cần nhân với 10 rồi trừ hai vế.\n**Bước 2.** Tính $\\left(-\\dfrac{3}{7}\\right)^2$ và $\\sqrt{6^2}$ rồi thay vào hai ngoặc.\n**Bước 3.** Quy đồng từng ngoặc về mẫu chung rồi tính giá trị của chúng.\n**Bước 4.** Thực hiện cộng trừ với số 4, quy đồng về mẫu chung của hai kết quả và rút gọn.\n**Phần 2. Trình bày**\nĐặt $d=1,(4)$. Ta có $10d=14,(4)$.\n$10d-d=14,(4)-1,(4)$\n$9d=13$\n$d=\\dfrac{13}{9}$\nVì $6^2=36$ nên $\\sqrt{6^2}=6$.\n$4-\\left[2+\\left(-\\dfrac{3}{7}\\right)^2-\\dfrac{5}{\\sqrt{6^2}}\\righ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002455",
+  "loai": "tra_loi_ngan",
+  "de": "Một căn phòng hình vuông có diện tích $16\\ \\text{m}^2$ được lát bằng gạch hình vuông cạnh $40\\ \\text{cm}$ (coi các mạch ghép là không đáng kể). Hỏi cần bao nhiêu viên gạch để lát kín căn phòng?",
+  "dap_an": "100",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi các độ dài về cùng đơn vị rồi chia diện tích căn phòng cho diện tích một viên gạch.\n**Bước 1.** Đổi $16\\ \\text{m}^2$ sang $\\text{cm}^2$ (nhân $10\\,000$).\n**Bước 2.** Tính diện tích một viên gạch.\n**Bước 3.** Chia để tìm số viên gạch.\n**Phần 2. Trình bày**\nDiện tích căn phòng: $16\\ \\text{m}^2=160000\\ \\text{cm}^2$.\nDiện tích một viên gạch: $40.40=1600\\ (\\text{cm}^2)$.\nSố viên gạch cần dùng: $160000:1600=100$ (viên).\nVậy cần 100 viên gạch.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000002498",
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c,d$ thỏa mãn: $\\dfrac{a}{3b}=\\dfrac{b}{3c}=\\dfrac{c}{3d}=\\dfrac{d}{3a}$ và $a+b+c+d\\ne0$. Chứng minh rằng: $a=b=c=d$.",
+  "loi_giai": "Áp dụng tính chất dãy tỉ số bằng nhau: $\\dfrac{a}{3b}=\\dfrac{b}{3c}=\\dfrac{c}{3d}=\\dfrac{d}{3a}=\\dfrac{a+b+c+d}{3b+3c+3d+3a}=\\dfrac{1}{3}$ (vì $a+b+c+d\\ne0$).\nSuy ra $3a=3b;\\ 3b=3c;\\ 3c=3d$, tức $a=b=c=d$.\nVậy $a=b=c=d$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003573",
+  "loai": "tra_loi_ngan",
+  "de": "Tính bằng cách hợp lý: $\\dfrac{4^2.4^3}{2^{10}}.2026$",
+  "dap_an": "2026",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân hai luỹ thừa cùng cơ số ở tử rồi đưa về cùng cơ số $2$ để rút gọn với mẫu.\n**Bước 1.** Nhân hai luỹ thừa cùng cơ số ở tử bằng cách giữ cơ số và cộng hai số mũ.\n**Bước 2.** Viết cơ số $4$ thành luỹ thừa của $2$ để tử và mẫu cùng cơ số.\n**Bước 3.** Chia hai luỹ thừa cùng cơ số rồi nhân với số còn lại.\n**Phần 2. Trình bày**\n$\\dfrac{4^2.4^3}{2^{10}}.2026$\n$=\\dfrac{4^5}{2^{10}}.2026$\n$=\\dfrac{\\left(2^2\\right)^5}{2^{10}}.2026$\n$=\\dfrac{2^{10}}{2^{10}}.2026$\n$=1.2026$\n$=2026$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003603",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(-0,3\\right)^5:\\left(-0,3\\right)^4-\\left(\\dfrac{19}{2}\\right)^7:\\left(\\dfrac{19}{2}\\right)^6+\\left|25\\%-1\\right|$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia hai luỹ thừa cùng cơ số thì giữ cơ số và trừ số mũ, giá trị tuyệt đối tính sau khi đổi $25\\%$.\n**Bước 1.** Áp dụng quy tắc chia hai luỹ thừa cùng cơ số cho hai phép chia đầu.\n**Bước 2.** Đổi $25\\%$ ra số thập phân rồi tính trong dấu giá trị tuyệt đối và bỏ dấu.\n**Bước 3.** Cộng trừ ba số vừa tìm được để ra kết quả.\n**Phần 2. Trình bày**\n$\\left(-0,3\\right)^5:\\left(-0,3\\right)^4-\\left(\\dfrac{19}{2}\\right)^7:\\left(\\dfrac{19}{2}\\right)^6+\\left|25\\%-1\\right|$\n$=\\left(-0,3\\right)^{5-4}-\\left(\\dfrac{19}{2}\\right)^{7-6}+\\left|0,25-1\\right|$\n$=-0,3-\\dfrac{19}{2}+\\left|-0,75\\right|$\n$=-0,3-9,5+0,75$\n$=-9,05$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000001458",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $1,5x-2\\dfrac{2}{3}x=1,5-\\dfrac{2}{3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** gom các số hạng chứa $x$ về một vế, các số hạng tự do về vế kia.\n**Bước 1.** Đổi $1,5=\\dfrac{3}{2}$ và $2\\dfrac{2}{3}=\\dfrac{8}{3}$ để mọi số hạng cùng ở dạng phân số.\n**Bước 2.** Đặt $x$ ra ngoài và tính hệ số của $x$.\n**Bước 3.** Tính vế phải rồi chia để tìm $x$.\n**Phần 2. Trình bày**\n$1,5x-2\\dfrac{2}{3}x=1,5-\\dfrac{2}{3}$\n$\\left(\\dfrac{3}{2}-\\dfrac{8}{3}\\right)x=\\dfrac{3}{2}-\\dfrac{2}{3}$\n$\\dfrac{-7}{6}x=\\dfrac{5}{6}$\n$x=\\dfrac{5}{6}:\\dfrac{-7}{6}=\\dfrac{-5}{7}$\nVậy $x=\\dfrac{-5}{7}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003602",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\sqrt{0,49}.\\left(\\dfrac{1}{\\sqrt{81}}+\\dfrac{1}{3}-1\\right)+\\left(0,4\\right)^5.\\left(\\dfrac{5}{2}\\right)^4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai căn rồi tính ngoặc ở số hạng đầu, còn số hạng sau dùng luỹ thừa của một tích để tính gọn.\n**Bước 1.** Khai căn $\\sqrt{0,49}$ và $\\sqrt{81}$ rồi quy đồng mẫu số $9$ để tính trong ngoặc.\n**Bước 2.** Tách $\\left(0,4\\right)^5=0,4.\\left(0,4\\right)^4$ rồi gộp $\\left(0,4\\right)^4.\\left(\\dfrac{5}{2}\\right)^4$ thành luỹ thừa của một tích.\n**Bước 3.** Cộng hai số hạng sau khi quy đồng mẫu số $90$.\n**Phần 2. Trình bày**\n$\\sqrt{0,49}.\\left(\\dfrac{1}{\\sqrt{81}}+\\dfrac{1}{3}-1\\right)+\\left(0,4\\right)^5.\\left(\\dfrac{5}{2}\\right)^4$\n$=\\dfrac{7}{10}.\\left(\\dfrac{1}{9}+\\dfrac{3}{9}-\\dfrac{9}{9}\\right)+0,4.\\left(0,4\\right)^4.\\left(\\dfrac{5}{2}\\right)^4$\n$=\\dfrac{7}{10}. …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003644",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\left|\\dfrac{1}{2}x-\\dfrac{3}{4}\\right|+\\sqrt{\\dfrac{25}{16}}=(0,5)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cô lập giá trị tuyệt đối về một vế rồi kiểm tra dấu của vế còn lại.\n**Bước 1.** Tính căn bậc hai và luỹ thừa ở hai vế để được các số cụ thể.\n**Bước 2.** Chuyển vế để cô lập biểu thức chứa giá trị tuyệt đối.\n**Bước 3.** So sánh vế phải với $0$ rồi dùng tính chất giá trị tuyệt đối luôn không âm để kết luận.\n**Phần 2. Trình bày**\n$\\left|\\dfrac{1}{2}x-\\dfrac{3}{4}\\right|+\\sqrt{\\dfrac{25}{16}}=(0,5)^2$\nVì $\\left(\\dfrac{5}{4}\\right)^2=\\dfrac{25}{16}$ và $\\dfrac{5}{4}>0$ nên $\\sqrt{\\dfrac{25}{16}}=\\dfrac{5}{4}$.\nCó $(0,5)^2=0,25=\\dfrac{1}{4}$.\n$\\left|\\dfrac{1}{2}x-\\dfrac{3}{4}\\right|+\\dfrac{5}{4}=\\dfrac{1}{4}$\n$\\left|\\dfrac{1}{2}x-\\dfrac{3}{4}\\right|=\\dfrac{1}{4} …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003629",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(-0,4+\\dfrac{3}{5}\\right):\\left(-\\dfrac{1}{2}\\right)^3-20\\%$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi số thập phân và số phần trăm về phân số rồi làm theo thứ tự ngoặc, luỹ thừa, chia, trừ.\n**Bước 1.** Đổi $-0,4$ và $20\\%$ thành các phân số có mẫu thích hợp.\n**Bước 2.** Tính tổng trong ngoặc và luỹ thừa $\\left(-\\dfrac{1}{2}\\right)^3$.\n**Bước 3.** Chuyển phép chia thành phép nhân với số nghịch đảo.\n**Bước 4.** Trừ đi $20\\%$ đã đổi thành phân số để ra kết quả.\n**Chú ý:** luỹ thừa bậc ba của số âm là một số âm.\n**Phần 2. Trình bày**\n$\\left(-0,4+\\dfrac{3}{5}\\right):\\left(-\\dfrac{1}{2}\\right)^3-20\\%$\n$=\\left(-\\dfrac{2}{5}+\\dfrac{3}{5}\\right):\\left(-\\dfrac{1}{8}\\right)-\\dfrac{1}{5}$\n$=\\dfrac{1}{5}:\\left(-\\dfrac{1}{8}\\right)-\\dfrac{1}{5}$\n$=\\dfrac{1}{5}.(-8)- …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000001428",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{1}{3}-2\\dfrac{1}{6}\\right)^2:\\left(-3\\dfrac{13}{36}\\right)$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi hỗn số ra phân số rồi nhận ra bình phương của số trong ngoặc bằng số đối của số chia.\n**Bước 1.** Đổi hỗn số ra phân số và tính hiệu trong ngoặc.\n**Bước 2.** Bình phương kết quả và đổi $-3\\dfrac{13}{36}$ ra phân số.\n**Bước 3.** Chia hai phân số, chú ý dấu.\n**Phần 2. Trình bày**\n$\\left(\\dfrac{1}{3}-2\\dfrac{1}{6}\\right)^2:\\left(-3\\dfrac{13}{36}\\right)$\n$=\\left(\\dfrac{2}{6}-\\dfrac{13}{6}\\right)^2:\\left(-\\dfrac{121}{36}\\right)$\n$=\\left(\\dfrac{-11}{6}\\right)^2:\\left(-\\dfrac{121}{36}\\right)$\n$=\\dfrac{121}{36}:\\left(-\\dfrac{121}{36}\\right)=-1$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003649",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $0{,}2:\\sqrt{\\dfrac{1}{121}}+\\dfrac{7}{3}.|-15+9|-\\left(\\dfrac{2}{5}\\right)^{2024}:\\left(\\dfrac{2}{5}\\right)^{2023}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính căn, giá trị tuyệt đối của tổng trong dấu giá trị tuyệt đối và phép chia hai luỹ thừa cùng cơ số trước, rồi mới nhân chia và cộng trừ.\n**Bước 1.** Khai căn của phân số và tính giá trị tuyệt đối của tổng trong dấu giá trị tuyệt đối.\n**Bước 2.** Chia hai luỹ thừa cùng cơ số bằng cách giữ nguyên cơ số và trừ hai số mũ.\n**Bước 3.** Thực hiện phép chia và phép nhân từ trái sang phải rồi cộng trừ các kết quả.\n**Chú ý:** phải tính $-15+9$ trước rồi mới lấy giá trị tuyệt đối của kết quả.\n**Phần 2. Trình bày**\n$0{,}2:\\sqrt{\\dfrac{1}{121}}+\\dfrac{7}{3}.|-15+9|-\\left(\\dfrac{2}{5}\\right)^{2024}:\\left(\\dfrac{2}{5}\\right)^{2023}$\n$=\\dfrac{1}{5}:\\dfrac{1}{11}+\\dfrac …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003632",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $2^{x+2}.3^x-6^x=108$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** gộp $2^x.3^x$ thành $6^x$ để đặt $6^x$ làm thừa số chung, rồi đưa hai vế về cùng cơ số.\n**Bước 1.** Tách $2^{x+2}$ thành $2^x.2^2$ để xuất hiện tích $2^x.3^x$.\n**Bước 2.** Dùng luỹ thừa của một tích để viết $2^x.3^x$ thành $6^x$.\n**Bước 3.** Gộp các số hạng chứa $6^x$ lại, chia hai vế để cô lập $6^x$.\n**Bước 4.** Viết vế phải thành luỹ thừa cơ số $6$ rồi cho hai số mũ bằng nhau.\n**Phần 2. Trình bày**\n$2^{x+2}.3^x-6^x=108$\n$2^x.2^2.3^x-6^x=108$\n$4.(2.3)^x-6^x=108$\n$4.6^x-6^x=108$\n$3.6^x=108$\n$6^x=36$\n$6^x=6^2$\n$x=2$\nVậy $x=2$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000001437",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách hợp lí: $1\\dfrac{5}{13}-1,(6)-\\left(1\\dfrac{4}{9}+\\dfrac{18}{13}-\\dfrac{5}{3}\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $1,(6)=\\dfrac{5}{3}$ nên sau khi phá ngoặc các số hạng $\\dfrac{18}{13}$ và $\\dfrac{5}{3}$ triệt tiêu.\n**Bước 1.** Đổi số thập phân tuần hoàn $1,(6)$ ra phân số.\n**Bước 2.** Đổi hỗn số ra phân số và phá ngoặc bằng cách đổi dấu.\n**Bước 3.** Nhóm các cặp số đối nhau để triệt tiêu.\n**Phần 2. Trình bày**\nĐặt $a=1,(6)$ thì $10a=16,(6)$ nên $10a-a=15$, suy ra $a=\\dfrac{15}{9}=\\dfrac{5}{3}$.\n$1\\dfrac{5}{13}-1,(6)-\\left(1\\dfrac{4}{9}+\\dfrac{18}{13}-\\dfrac{5}{3}\\right)$\n$=\\dfrac{18}{13}-\\dfrac{5}{3}-\\dfrac{13}{9}-\\dfrac{18}{13}+\\dfrac{5}{3}$\n$=\\left(\\dfrac{18}{13}-\\dfrac{18}{13}\\right)+\\left(-\\dfrac{5}{3}+\\dfrac{5}{3}\\right)-\\dfrac{13}{9}$\n$=\\dfrac{-13}{9}$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003568",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách hợp lý: $2\\dfrac{5}{8}:\\left(-\\dfrac{6}{5}\\right)^2+3\\dfrac{3}{8}:\\left(-\\dfrac{6}{5}\\right)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai số hạng cùng chia cho một luỹ thừa nên đổi sang nhân với nghịch đảo rồi đặt thừa số chung.\n**Bước 1.** Tính luỹ thừa của phân số âm rồi đổi hai hỗn số ra phân số.\n**Bước 2.** Đổi hai phép chia thành phép nhân với cùng một phân số nghịch đảo.\n**Bước 3.** Đặt thừa số chung ra ngoài rồi tính tổng trong ngoặc và thực hiện phép nhân.\n**Phần 2. Trình bày**\n$2\\dfrac{5}{8}:\\left(-\\dfrac{6}{5}\\right)^2+3\\dfrac{3}{8}:\\left(-\\dfrac{6}{5}\\right)^2$\n$=\\dfrac{21}{8}:\\dfrac{36}{25}+\\dfrac{27}{8}:\\dfrac{36}{25}$\n$=\\dfrac{21}{8}.\\dfrac{25}{36}+\\dfrac{27}{8}.\\dfrac{25}{36}$\n$=\\dfrac{25}{36}.\\left(\\dfrac{21}{8}+\\dfrac{27}{8}\\right)$\n$=\\dfrac{25}{36}.6$\n$=\\dfrac{25}{6}$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003544",
+  "loai": "trac_nghiem",
+  "de": "Nghiên cứu đưa ra tỉ lệ học sinh THCS nghiện điện thoại thông minh trong những năm gần đây. Sau bao nhiêu năm (kể từ năm 2021) thì tỉ lệ học sinh THCS nghiện điện thoại thông minh gấp $3$ lần so với năm $2021$?",
+  "lua_chon": [
+   "Sau $1$ năm.",
+   "Sau $2$ năm.",
+   "Sau $3$ năm.",
+   "Sau $4$ năm."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính tỉ lệ cần đạt rồi tìm năm có tỉ lệ đúng bằng giá trị đó trên biểu đồ.\n**Bước 1.** Đọc tỉ lệ của năm 2021 làm mốc so sánh.\n**Bước 2.** Nhân tỉ lệ mốc với $3$ để biết tỉ lệ cần tìm.\n**Bước 3.** Dò trên biểu đồ năm có tỉ lệ đó rồi tính số năm cách năm 2021.\n**Phần 2. Trình bày**\nNăm $2021$ tỉ lệ là $5\\%$.\nTỉ lệ gấp $3$ lần là $3.5\\%=15\\%$.\nTrên biểu đồ, tỉ lệ $15\\%$ ứng với năm $2025$.\nSố năm kể từ năm $2021$ là $2025-2021=4$ (năm).\nChọn D.",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000001469",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $\\left(\\dfrac{2}{5}\\right)^x=\\left(2.\\sqrt{\\dfrac{1}{25}}\\right)^{2x+1}$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính $2.\\sqrt{\\dfrac{1}{25}}=\\dfrac{2}{5}$ để hai vế có cùng cơ số rồi so sánh số mũ.\n**Bước 1.** Khai căn $\\sqrt{\\dfrac{1}{25}}=\\dfrac{1}{5}$ và tính cơ số vế phải.\n**Bước 2.** Hai luỹ thừa cùng cơ số $\\dfrac{2}{5}$ bằng nhau nên số mũ bằng nhau.\n**Bước 3.** Giải phương trình $x=2x+1$ bằng quy tắc chuyển vế.\n**Phần 2. Trình bày**\n$\\left(\\dfrac{2}{5}\\right)^x=\\left(2.\\dfrac{1}{5}\\right)^{2x+1}=\\left(\\dfrac{2}{5}\\right)^{2x+1}$\n$x=2x+1$\n$x=-1$\nVậy $x=-1$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003627",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{15}{23}+\\left(-\\dfrac{4}{9}\\right)+\\dfrac{8}{23}+\\left(-\\dfrac{5}{9}\\right)+\\dfrac{1}{2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm các phân số cùng mẫu để mỗi nhóm cho một số nguyên rồi cộng với số hạng còn lại.\n**Bước 1.** Phá các dấu ngoặc có dấu cộng đứng trước, các số hạng giữ nguyên dấu.\n**Bước 2.** Nhóm hai phân số có mẫu $23$ thành một cặp và hai phân số có mẫu $9$ thành một cặp.\n**Bước 3.** Tính từng cặp rồi cộng kết quả với số hạng cuối cùng.\n**Chú ý:** các phân số trong ngoặc đều mang dấu âm, nhóm đúng dấu trước khi cộng.\n**Phần 2. Trình bày**\n$\\dfrac{15}{23}+\\left(-\\dfrac{4}{9}\\right)+\\dfrac{8}{23}+\\left(-\\dfrac{5}{9}\\right)+\\dfrac{1}{2}$\n$=\\dfrac{15}{23}-\\dfrac{4}{9}+\\dfrac{8}{23}-\\dfrac{5}{9}+\\dfrac{1}{2}$\n$=\\left(\\dfrac{15}{23}+\\dfrac{8}{23}\\right)-\\left(\\dfrac{4}{9 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003635",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn lượng nước gia đình bạn An sử dụng từ tháng 6 đến tháng 11:\na) Tháng nào gia đình bạn An dùng nhiều nước nhất, tháng nào dùng ít nhất?\nb) Trung bình mỗi tháng gia đình bạn An dùng bao nhiêu mét khối nước?\nc) Lượng nước tháng 10 giảm bao nhiêu phần trăm so với tháng 9?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc đúng số liệu từng tháng trên biểu đồ rồi tính theo yêu cầu từng ý.\n**Bước 1.** Ý a: so sánh các số liệu của sáu tháng để tìm tháng có giá trị lớn nhất và nhỏ nhất.\n**Bước 2.** Ý b: cộng lượng nước của các tháng rồi chia cho số tháng.\n**Bước 3.** Ý c: tính lượng nước giảm của tháng 10 so với tháng 9 rồi chia cho lượng nước tháng 9.\n**Chú ý:** phần trăm giảm được tính so với tháng 9, không phải so với tháng 10.\n**Phần 2. Trình bày**\na) Lượng nước từ tháng 6 đến tháng 11 lần lượt là $18$; $22$; $26$; $20$; $16$; $18$ ($m^3$).\nLượng nước lớn nhất là $26$ $m^3$ ứng với tháng $8$.\nLượng nước nhỏ nhất là $16$ $m^3$ ứng với tháng $10$.\nVậy gia đình bạn An dùng …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003598",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{1}{25}-0,6\\right):\\sqrt{\\dfrac{49}{144}}-\\dfrac{11}{5}+\\left|\\dfrac{-3}{7}\\right|:\\left(-3\\right)^2+1\\dfrac{2}{3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính ngoặc, khai căn, giá trị tuyệt đối và luỹ thừa trước, rồi các phép chia, cuối cùng cộng trừ.\n**Bước 1.** Đổi $0,6$ và hỗn số ra phân số, tính căn, giá trị tuyệt đối và $\\left(-3\\right)^2$.\n**Bước 2.** Thực hiện hai phép chia bằng cách nhân với phân số nghịch đảo.\n**Bước 3.** Quy đồng bốn phân số về mẫu chung $525$ rồi cộng trừ.\n**Phần 2. Trình bày**\n$\\left(\\dfrac{1}{25}-0,6\\right):\\sqrt{\\dfrac{49}{144}}-\\dfrac{11}{5}+\\left|\\dfrac{-3}{7}\\right|:\\left(-3\\right)^2+1\\dfrac{2}{3}$\n$=\\left(\\dfrac{1}{25}-\\dfrac{15}{25}\\right):\\dfrac{7}{12}-\\dfrac{11}{5}+\\dfrac{3}{7}:9+\\dfrac{5}{3}$\n$=\\dfrac{-14}{25}.\\dfrac{12}{7}-\\dfrac{11}{5}+\\dfrac{3}{7}.\\dfrac{1}{9}+\\dfra …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003579",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{2}{5}x-\\dfrac{1}{3}=\\sqrt{\\dfrac{25}{81}}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính căn bậc hai ở vế phải trước để đưa bài về tìm $x$ cơ bản.\n**Bước 1.** Khai căn bậc hai số học của phân số ở vế phải.\n**Bước 2.** Chuyển số hạng $-\\dfrac{1}{3}$ sang vế phải rồi quy đồng để cộng.\n**Bước 3.** Chia hai vế cho hệ số của $x$ bằng cách nhân với phân số nghịch đảo.\n**Phần 2. Trình bày**\n$\\dfrac{2}{5}x-\\dfrac{1}{3}=\\sqrt{\\dfrac{25}{81}}$\nVì $\\left(\\dfrac{5}{9}\\right)^2=\\dfrac{25}{81}$ và $\\dfrac{5}{9}>0$ nên $\\sqrt{\\dfrac{25}{81}}=\\dfrac{5}{9}$\n$\\dfrac{2}{5}x-\\dfrac{1}{3}=\\dfrac{5}{9}$\n$\\dfrac{2}{5}x=\\dfrac{5}{9}+\\dfrac{1}{3}$\n$\\dfrac{2}{5}x=\\dfrac{5}{9}+\\dfrac{3}{9}=\\dfrac{8}{9}$\n$x=\\dfrac{8}{9}:\\dfrac{2}{5}$\n$x=\\dfrac{8}{9}.\\dfrac{5}{2}$\n$x …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003553",
+  "loai": "tu_luan",
+  "de": "Số lượt học sinh đến thư viện mượn sách trong năm ngày được ghi lại trong bảng sau: Thứ Hai: $20$; Thứ Ba: $25$; Thứ Tư: $15$; Thứ Năm: $30$; Thứ Sáu: $40$ (lượt). Trong mỗi ý a), b), c), d), chọn Đúng hoặc Sai.\na) Dữ liệu về số lượt học sinh là dữ liệu số.\nb) Thứ Ba là ngày có số lượt học sinh mượn sách ít nhất.\nc) Số lượt học sinh mượn sách ngày thứ Sáu gấp đôi ngày thứ Hai.\nd) Biểu đồ đoạn thẳng biểu diễn số liệu trên có $5$ đoạn thẳng nối các điểm liên tiếp.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đối chiếu từng mệnh đề với bảng số liệu và với cách vẽ biểu đồ đoạn thẳng nối các điểm liên tiếp.\n**Bước 1.** Ý a: xác định dữ liệu là số hay không là số.\n**Bước 2.** Ý b: tìm số lượt nhỏ nhất trong bảng rồi xem ngày nào có số lượt đó.\n**Bước 3.** Ý c: so sánh số lượt của hai ngày bằng phép nhân.\n**Bước 4.** Ý d: đếm số điểm trên biểu đồ rồi suy ra số đoạn thẳng nối các điểm liên tiếp.\n**Phần 2. Trình bày**\na) Đúng, vì số lượt học sinh là các số ($20$; $25$; $15$; $30$; $40$) nên là dữ liệu số.\nb) Sai, vì số lượt ít nhất là $15$ (ngày Thứ Tư), còn Thứ Ba có $25$ lượt.\nc) Đúng, vì Thứ Sáu có $40$ lượt, Thứ Hai có $20$ lượt và $40=2.20$.\nd) Sai, vì biểu đồ c …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003614",
+  "loai": "tu_luan",
+  "de": "Biểu đồ doanh thu một số dòng sản phẩm của một cửa hàng điện máy trong một tháng được cho bởi bảng sau:\nDoanh số (triệu đồng): Tivi: $60$; Laptop: $90$; Máy giặt: $45$; Tủ lạnh: $30$.\nVẽ biểu đồ hình quạt tròn thể hiện bảng số liệu trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính tỉ lệ phần trăm của từng sản phẩm so với tổng doanh số, rồi tính góc ở tâm của mỗi hình quạt.\n**Bước 1.** Cộng doanh số của bốn sản phẩm để tìm tổng, tổng này ứng với cả hình tròn.\n**Bước 2.** Tính tỉ lệ phần trăm của từng sản phẩm bằng cách chia doanh số cho tổng rồi nhân với $100\\%$.\n**Bước 3.** Tính góc ở tâm của mỗi hình quạt bằng cách nhân tỉ lệ phần trăm với $360^\\circ$.\n**Bước 4.** Vẽ đường tròn, chia thành các hình quạt có góc ở tâm vừa tính rồi ghi tên và tỉ lệ vào từng hình quạt.\n**Phần 2. Trình bày**\nTổng doanh số của bốn loại sản phẩm là:\n$60+90+45+30=225$ (triệu đồng)\nTỉ lệ phần trăm của từng loại sản phẩm:\nTivi: $\\dfrac{60}{225}.100\\%\\ap …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003652",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(3^x-27)(2\\sqrt{x}-7)=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tích hai biểu thức bằng $0$ thì ít nhất một biểu thức bằng $0$, nên giải riêng từng trường hợp rồi gộp các giá trị thoả điều kiện.\n**Bước 1.** Nêu điều kiện $x\\ge0$ để căn bậc hai có nghĩa.\n**Bước 2.** Cho thừa số chứa luỹ thừa bằng $0$ rồi đưa hai vế về cùng cơ số để tìm $x$.\n**Bước 3.** Cho thừa số chứa căn bằng $0$, tìm $\\sqrt{x}$ rồi bình phương để tìm $x$.\n**Chú ý:** nghiệm của mỗi trường hợp đều phải đối chiếu với điều kiện $x\\ge0$.\n**Phần 2. Trình bày**\nĐiều kiện: $x\\ge0$.\n$(3^x-27)(2\\sqrt{x}-7)=0$\nTrường hợp 1: $3^x-27=0$\n$3^x=27$\n$3^x=3^3$\n$x=3$ (thoả điều kiện).\nTrường hợp 2: $2\\sqrt{x}-7=0$\n$2\\sqrt{x}=7$\n$\\sqrt{x}=\\dfrac{7}{2}$\n$x=\\left(\\dfrac{7 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003611",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $5\\dfrac{2}{13}x+7\\dfrac{3}{13}x+4\\dfrac{4}{13}=14\\dfrac{11}{13}x-\\dfrac{8}{13}$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi các hỗn số thành phân số cùng mẫu rồi chuyển các số hạng chứa $x$ về một vế.\n**Bước 1.** Đổi từng hỗn số thành phân số có mẫu $13$.\n**Bước 2.** Cộng các hệ số của $x$ ở vế trái, rồi chuyển số hạng chứa $x$ và số hạng tự do sang hai vế khác nhau.\n**Bước 3.** Tính hai vế rồi chia cho hệ số của $x$.\n**Phần 2. Trình bày**\n$5\\dfrac{2}{13}x+7\\dfrac{3}{13}x+4\\dfrac{4}{13}=14\\dfrac{11}{13}x-\\dfrac{8}{13}$\n$\\dfrac{67}{13}x+\\dfrac{94}{13}x+\\dfrac{56}{13}=\\dfrac{193}{13}x-\\dfrac{8}{13}$\n$\\dfrac{161}{13}x+\\dfrac{56}{13}=\\dfrac{193}{13}x-\\dfrac{8}{13}$\n$\\dfrac{56}{13}+\\dfrac{8}{13}=\\dfrac{193}{13}x-\\dfrac{161}{13}x$\n$\\dfrac{64}{13}=\\dfrac{32}{13}x$\n$x=\\dfrac{64}{13 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003570",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách hợp lý: $\\left(\\dfrac{1}{3}+\\dfrac{12}{67}+\\dfrac{13}{41}\\right)-\\left(\\dfrac{79}{67}-\\dfrac{28}{41}\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phá ngoặc có dấu trừ phía trước rồi nhóm các phân số cùng mẫu để tạo ra số nguyên.\n**Bước 1.** Phá ngoặc có dấu trừ đứng trước nên đổi dấu các số hạng bên trong.\n**Bước 2.** Nhóm các phân số có mẫu $67$ và các phân số có mẫu $41$ lại với nhau.\n**Bước 3.** Tính từng nhóm rồi cộng với số hạng còn lại.\n**Phần 2. Trình bày**\n$\\left(\\dfrac{1}{3}+\\dfrac{12}{67}+\\dfrac{13}{41}\\right)-\\left(\\dfrac{79}{67}-\\dfrac{28}{41}\\right)$\n$=\\dfrac{1}{3}+\\dfrac{12}{67}+\\dfrac{13}{41}-\\dfrac{79}{67}+\\dfrac{28}{41}$\n$=\\dfrac{1}{3}+\\left(\\dfrac{12}{67}-\\dfrac{79}{67}\\right)+\\left(\\dfrac{13}{41}+\\dfrac{28}{41}\\right)$\n$=\\dfrac{1}{3}+(-1)+1$\n$=\\dfrac{1}{3}$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003569",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách hợp lý: $\\dfrac{(-3)^{10}.15^5}{25^3.(-9)^7}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích mọi cơ số thành luỹ thừa của $3$ và $5$ rồi rút gọn các luỹ thừa cùng cơ số.\n**Bước 1.** Viết $15$, $25$ và $9$ thành tích hoặc luỹ thừa của các số nguyên tố $3$ và $5$.\n**Bước 2.** Chú ý dấu của luỹ thừa: số mũ chẵn cho kết quả dương, số mũ lẻ cho kết quả âm.\n**Bước 3.** Nhân các luỹ thừa cùng cơ số rồi chia hai luỹ thừa cùng cơ số để rút gọn.\n**Phần 2. Trình bày**\n$\\dfrac{(-3)^{10}.15^5}{25^3.(-9)^7}$\nVì $(-3)^{10}=3^{10}$; $15^5=3^5.5^5$\nvà $25^3=\\left(5^2\\right)^3=5^6$\nvà $(-9)^7=-9^7=-\\left(3^2\\right)^7=-3^{14}$\n$=\\dfrac{3^{10}.3^5.5^5}{5^6.\\left(-3^{14}\\right)}$\n$=\\dfrac{3^{15}.5^5}{-3^{14}.5^6}$\n$=\\dfrac{-3}{5}$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003550",
+  "loai": "tra_loi_ngan",
+  "de": "Có bao nhiêu giá trị $x$ là các số thực không âm thỏa mãn $\\left|\\dfrac{3}{5}\\sqrt{x}-\\dfrac{1}{20}\\right|-\\dfrac{3}{4}=\\dfrac{1}{5}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cô lập giá trị tuyệt đối, xét hai trường hợp của biểu thức trong dấu giá trị tuyệt đối rồi loại nghiệm làm căn bậc hai âm.\n**Bước 1.** Chuyển vế để đưa phương trình về dạng $|A|=a$ với $a$ không âm.\n**Bước 2.** Xét hai trường hợp $A=a$ và $A=-a$, mỗi trường hợp tìm giá trị của $\\sqrt{x}$.\n**Bước 3.** Loại trường hợp cho $\\sqrt{x}$ âm vì căn bậc hai số học không âm.\n**Bước 4.** Với trường hợp còn lại, tìm $x$ rồi đếm số giá trị thỏa mãn.\n**Phần 2. Trình bày**\n$\\left|\\dfrac{3}{5}\\sqrt{x}-\\dfrac{1}{20}\\right|-\\dfrac{3}{4}=\\dfrac{1}{5}$\n$\\left|\\dfrac{3}{5}\\sqrt{x}-\\dfrac{1}{20}\\right|=\\dfrac{1}{5}+\\dfrac{3}{4}$\n$\\left|\\dfrac{3}{5}\\sqrt{x}-\\dfrac{1}{20}\\right|= …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003636",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng: $S=\\dfrac{1}{3}+\\dfrac{2}{3^2}+\\dfrac{3}{3^3}+\\ldots+\\dfrac{100}{3^{100}}<\\dfrac{3}{4}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tử là các số liên tiếp, mẫu là các luỹ thừa của $3$, nên nhân $S$ với $3$ rồi trừ vế với vế để các tử triệt tiêu còn lại tổng các luỹ thừa của $\\dfrac{1}{3}$.\n**Bước 1.** Nhân hai vế của $S$ với $3$ để số mũ ở mẫu mỗi số hạng giảm đi một đơn vị.\n**Bước 2.** Lấy $3S$ trừ $S$ rồi nhóm các phân số cùng mẫu, mỗi nhóm có tử còn lại bằng $1$.\n**Bước 3.** Đặt $A$ là tổng $1+\\dfrac{1}{3}+\\ldots+\\dfrac{1}{3^{99}}$, nhân $A$ với $3$ rồi trừ vế với vế để tính $A$.\n**Bước 4.** Thay $A$ vào $2S$, bỏ các phần bị trừ dương để so sánh với $\\dfrac{3}{4}$.\n**Phần 2. Trình bày**\n$S=\\dfrac{1}{3}+\\dfrac{2}{3^2}+\\dfrac{3}{3^3}+\\ldots+\\dfrac{100}{3^{100}}$\n$3S=1+\\dfrac{2}{3}+\\df …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003618",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột bên dưới biểu diễn doanh thu bán hàng và dịch vụ công viên nước Đầm Sen trong các năm $2018$, $2019$, $2020$, $2021$ (đơn vị: tỉ đồng).\na) Lập bảng thống kê doanh thu bán hàng và dịch vụ công viên nước Đầm Sen.\nb) Doanh thu bán hàng và dịch vụ năm $2019$ tăng bao nhiêu phần trăm so với năm $2018$?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số liệu của mỗi năm ghi trên đầu cột tương ứng; phần trăm tăng của một năm so với năm trước bằng mức tăng chia cho số liệu của năm trước rồi nhân với $100\\%$.\n**Bước 1.** Ý a: đọc đơn vị trên trục tung rồi đọc số ghi trên đầu cột của từng năm để điền vào bảng hai hàng.\n**Bước 2.** Ý b: lấy doanh thu năm $2019$ trừ doanh thu năm $2018$ để biết doanh thu đã tăng thêm bao nhiêu tỉ đồng.\n**Bước 3.** Ý b: chia mức tăng cho doanh thu năm $2018$ (năm làm mốc so sánh) rồi nhân với $100\\%$.\n**Bước 4.** Ý b: làm tròn kết quả đến hàng phần trăm rồi viết câu kết luận có đủ đơn vị phần trăm.\n**Chú ý:** mốc so sánh là năm $2018$ nên phải chia cho doanh thu năm $2018$, k …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003540",
+  "loai": "trac_nghiem",
+  "de": "So sánh $\\sqrt{(-4)^2}$ và $\\sqrt{17}$.",
+  "lua_chon": [
+   "$\\sqrt{(-4)^2}>\\sqrt{17}$",
+   "$\\sqrt{(-4)^2}=\\sqrt{17}$",
+   "$\\sqrt{(-4)^2}<\\sqrt{17}$",
+   "Không so sánh được."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa số dưới dấu căn thứ nhất về một số cụ thể rồi so sánh hai căn bậc hai số học.\n**Bước 1.** Tính $(-4)^2$ để biết số nằm dưới dấu căn thứ nhất.\n**Bước 2.** So sánh hai số dưới dấu căn vì hai số không âm càng lớn thì căn bậc hai càng lớn.\n**Bước 3.** Kết luận chiều của dấu so sánh rồi chọn phương án tương ứng.\n**Phần 2. Trình bày**\nTa có $(-4)^2=16$ nên $\\sqrt{(-4)^2}=\\sqrt{16}$.\nVì $16<17$ nên $\\sqrt{16}<\\sqrt{17}$.\nDo đó $\\sqrt{(-4)^2}<\\sqrt{17}$.\nChọn C.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003645",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây cho biết số lượng ly trà sữa một cửa hàng bán được trong một tuần.\na) Lập bảng thống kê biểu diễn biểu đồ trên.\nb) Tính tổng số ly trà sữa cửa hàng bán được trong tuần đó.\nc) Tính tỉ số phần trăm số ly trà sữa cửa hàng bán được trong hai ngày cuối tuần so với tổng số ly trà sữa cửa hàng bán được trong cả tuần (kết quả làm tròn với độ chính xác $0,05$).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc số liệu từng ngày trên biểu đồ, ghi vào bảng rồi tính tổng và tỉ số phần trăm.\n**Bước 1.** Ý a: đọc số ly bán được ở từng ngày từ thứ hai đến chủ nhật rồi ghi thành hai hàng.\n**Bước 2.** Ý b: cộng số ly của cả bảy ngày.\n**Bước 3.** Ý c: cộng số ly của hai ngày cuối tuần rồi chia cho tổng cả tuần và nhân với $100\\%$.\n**Bước 4.** Làm tròn kết quả theo độ chính xác $0,05$ nghĩa là làm tròn đến hàng phần mười.\n**Chú ý:** hai ngày cuối tuần là thứ bảy và chủ nhật.\n**Phần 2. Trình bày**\na) Bảng thống kê số ly trà sữa bán được trong tuần:\nNgày: Thứ hai | Thứ ba | Thứ tư | Thứ năm | Thứ sáu | Thứ bảy | Chủ nhật\nSố ly: $42$ | $35$ | $20$ | $35$ | $48$ | $62$ |  …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003549",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm tất cả các chữ số thích hợp điền vào $\\square$ sao cho: $-2,3\\square4>-2,(31)$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** so sánh hai số âm thì số nào có giá trị tuyệt đối nhỏ hơn sẽ lớn hơn, nên quy về so sánh hai số dương.\n**Bước 1.** Viết $2,(31)$ dưới dạng khai triển thập phân vô hạn để so sánh từng chữ số.\n**Bước 2.** Đổi chiều bất đẳng thức khi chuyển sang so sánh các giá trị tuyệt đối của hai số âm.\n**Bước 3.** Xét lần lượt từng chữ số điền vào ô trống, so sánh từ hàng phần trăm rồi chọn các chữ số thỏa mãn.\n**Phần 2. Trình bày**\nGọi $a$ là chữ số cần điền vào $\\square$.\nTa có $-2,(31)=-2,313131\\ldots$\nHai số âm: số nào có giá trị tuyệt đối nhỏ hơn thì lớn hơn.\nNên $-2,3a4>-2,(31)$ khi và chỉ khi $2,3a4<2,313131\\ldots$\nNếu $a=0$ thì $2,304<2,3131\\ldots$ (thỏa mãn).\nNếu …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003535",
+  "loai": "trac_nghiem",
+  "de": "Phân số nào sau đây viết được dưới dạng số thập phân vô hạn tuần hoàn?",
+  "lua_chon": [
+   "$\\dfrac{7}{25}$",
+   "$\\dfrac{49}{35}$",
+   "$\\dfrac{12}{9}$",
+   "$\\dfrac{27}{18}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân số tối giản có mẫu dương chứa ước nguyên tố khác $2$ và $5$ thì viết được thành số thập phân vô hạn tuần hoàn.\n**Bước 1.** Rút gọn từng phân số về dạng tối giản với mẫu dương.\n**Bước 2.** Phân tích mẫu của mỗi phân số tối giản thành tích các thừa số nguyên tố.\n**Bước 3.** Chọn phân số có mẫu chứa ước nguyên tố khác $2$ và $5$, loại các phân số còn lại bằng lí do.\n**Phần 2. Trình bày**\n$\\dfrac{7}{25}$ có mẫu $25=5^2$ chỉ có ước nguyên tố $5$ nên viết được thành số thập phân hữu hạn.\n$\\dfrac{49}{35}=\\dfrac{7}{5}$ có mẫu $5$ chỉ có ước nguyên tố $5$ nên viết được thành số thập phân hữu hạn.\n$\\dfrac{12}{9}=\\dfrac{4}{3}$ có mẫu $3$ có ước nguyên tố $3$ khá …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003593",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất của:\na) $F=5-\\left|2x-1\\right|$\nb) $G=\\dfrac{1}{\\left|x-2\\right|+3}$\nc) $H=\\dfrac{x+2}{\\left|x\\right|}$ với $x$ là số nguyên khác $0$.\nd) $K=\\dfrac{14-x}{4-x}$ với $x$ là số nguyên khác $4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** Ý a, b đánh giá giá trị tuyệt đối không âm để chặn biểu thức; ý c, d tách phần nguyên của phân thức rồi xét dấu của phân số còn lại, dùng $x$ nguyên để chặn giá trị lớn nhất.\n**Bước 1.** Ý a: đánh giá $\\left|2x-1\\right|\\ge0$ rồi đổi chiều bất đẳng thức khi trừ để chặn trên $F$.\n**Bước 2.** Ý b: chặn mẫu $\\left|x-2\\right|+3$ từ dưới, sau đó đảo chiều bất đẳng thức khi lấy nghịch đảo hai số dương.\n**Bước 3.** Ý c: xét riêng hai trường hợp $x$ dương và $x$ âm để bỏ dấu giá trị tuyệt đối, rồi tách $H$ thành số nguyên cộng phân số có tử là hằng số.\n**Bước 4.** Ý d: tách $K$ thành số nguyên cộng phân số có tử là hằng số, chỉ xét trường hợp mẫu dương và chọn mẫu  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003642",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\left(\\dfrac{1}{4}+|x|\\right)\\left(3.\\sqrt{x-1}-\\dfrac{3}{4}\\right)=0$ (với $x\\ge1$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tích bằng $0$ khi một thừa số bằng $0$, nên xét xem thừa số nào có thể bằng $0$.\n**Bước 1.** Chỉ ra thừa số thứ nhất luôn lớn hơn $0$ nhờ giá trị tuyệt đối không âm.\n**Bước 2.** Cho thừa số thứ hai bằng $0$ rồi cô lập căn bậc hai.\n**Bước 3.** Bình phương hai vế của $\\sqrt{x-1}=a$ để tìm $x$ rồi đối chiếu điều kiện $x\\ge1$.\n**Phần 2. Trình bày**\n$\\left(\\dfrac{1}{4}+|x|\\right)\\left(3.\\sqrt{x-1}-\\dfrac{3}{4}\\right)=0$\nVì $|x|\\ge0$ nên $\\dfrac{1}{4}+|x|\\ge\\dfrac{1}{4}>0$\nsuy ra $\\dfrac{1}{4}+|x|\\ne0$\nnên $3.\\sqrt{x-1}-\\dfrac{3}{4}=0$.\n$3.\\sqrt{x-1}=\\dfrac{3}{4}$\n$\\sqrt{x-1}=\\dfrac{1}{4}$\n$x-1=\\left(\\dfrac{1}{4}\\right)^2=\\dfrac{1}{16}$\n$x=\\dfrac{17}{16}$ (thoả  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003604",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $\\left|\\dfrac{1}{-5}\\right|-\\dfrac{\\left(-2\\right)^2}{\\left|-5\\right|}-\\dfrac{\\left|-2\\right|}{5}$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ các dấu giá trị tuyệt đối và tính luỹ thừa trước, các phân số đều có mẫu $5$.\n**Bước 1.** Bỏ dấu giá trị tuyệt đối của $\\dfrac{1}{-5}$, của $-5$ và của $-2$.\n**Bước 2.** Tính $\\left(-2\\right)^2$ rồi viết lại ba phân số cùng mẫu số $5$.\n**Bước 3.** Cộng trừ các tử số rồi rút gọn kết quả.\n**Phần 2. Trình bày**\n$\\left|\\dfrac{1}{-5}\\right|-\\dfrac{\\left(-2\\right)^2}{\\left|-5\\right|}-\\dfrac{\\left|-2\\right|}{5}$\n$=\\dfrac{1}{5}-\\dfrac{4}{5}-\\dfrac{2}{5}$\n$=\\dfrac{1-4-2}{5}$\n$=\\dfrac{-5}{5}$\n$=-1$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003576",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $\\dfrac{1}{5}-\\dfrac{1}{5}:x=0,4$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cô lập số chia chứa $x$ ở vế trái bằng cách chuyển vế, rồi tìm $x$ như tìm số chia.\n**Bước 1.** Đổi số thập phân ra phân số và chuyển số hạng $\\dfrac{1}{5}$ sang vế phải.\n**Bước 2.** Tính hiệu hai phân số ở vế phải để biết giá trị của thương $\\dfrac{1}{5}:x$.\n**Bước 3.** Tìm số chia bằng cách lấy số bị chia chia cho thương.\n**Phần 2. Trình bày**\n$\\dfrac{1}{5}-\\dfrac{1}{5}:x=0,4$ (điều kiện $x\\ne0$)\n$\\dfrac{1}{5}:x=\\dfrac{1}{5}-0,4$\n$\\dfrac{1}{5}:x=\\dfrac{1}{5}-\\dfrac{2}{5}$\n$\\dfrac{1}{5}:x=\\dfrac{-1}{5}$\n$x=\\dfrac{1}{5}:\\dfrac{-1}{5}$\n$x=-1$\nVậy $x=-1$ (thoả mãn điều kiện $x\\ne0$).",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003589",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép biểu diễn số lượng học sinh lớp 7A, 7B mà trong gia đình có bốn loại xe máy: Vision, Air Blade, Lead, Wave. Theo biểu đồ, lớp 7A có lần lượt $6$; $9$; $10$; $11$ học sinh và lớp 7B có lần lượt $7$; $6$; $13$; $10$ học sinh có xe Vision, Air Blade, Lead, Wave.\na) Lập bảng thống kê số lượng học sinh lớp 7A và 7B mà trong gia đình có xe máy theo mẫu sau (bảng gồm hai hàng Lớp 7A, Lớp 7B và bốn cột Vision, Air Blade, Lead, Wave).\nb) Số học sinh mà gia đình có xe Vision của hai lớp 7A, 7B chiếm bao nhiêu phần trăm so với tổng số học sinh của hai lớp đó (làm tròn kết quả đến hàng phần mười)? Biết tổng số học sinh 2 lớp là $89$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc chiều cao từng cột trên biểu đồ để lập bảng, sau đó tính tỉ số phần trăm của số liệu cần tìm so với tổng cho trước.\n**Bước 1.** Ý a: đọc chiều cao cột của từng loại xe cho lớp 7A và lớp 7B rồi điền vào bảng.\n**Bước 2.** Ý b: cộng số học sinh có xe Vision của hai lớp để biết số lượng cần so sánh.\n**Bước 3.** Ý b: chia số đó cho tổng số học sinh hai lớp rồi nhân với $100\\%$ và làm tròn đến hàng phần mười.\n**Phần 2. Trình bày**\na) Bảng thống kê số lượng học sinh có xe máy:\nLớp 7A: Vision $6$; Air Blade $9$; Lead $10$; Wave $11$.\nLớp 7B: Vision $7$; Air Blade $6$; Lead $13$; Wave $10$.\nb) Số học sinh có xe Vision của hai lớp là:\n$6+7=13$ (học sinh)\nTỉ lệ p …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003620",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ nguyên thỏa mãn $|x-5|^{2024}+2y^2=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai số hạng bên trái đều không âm và là số nguyên, nên chặn $y$ trước rồi xét từng giá trị của $y$.\n**Bước 1.** Dùng $|x-5|^{2024}\\ge0$ để suy ra $2y^2\\le3$ rồi tìm các số nguyên $y$ thỏa mãn.\n**Bước 2.** Với từng giá trị của $y$, tính $|x-5|^{2024}$ cần bằng bao nhiêu.\n**Bước 3.** Chú ý $|x-5|$ là số tự nhiên nên chỉ có hai khả năng $|x-5|\\le1$ hoặc $|x-5|\\ge2$ khi so với số vừa tìm.\n**Bước 4.** Giải $|x-5|$ rồi tìm $x$, ghép với từng $y$ để liệt kê đủ các cặp.\n**Chú ý:** $y$ có thể âm nên phải lấy cả hai giá trị đối nhau.\n**Phần 2. Trình bày**\n$|x-5|^{2024}+2y^2=3$\nVì $|x-5|^{2024}\\ge0$\nnên $2y^2\\le3$\nsuy ra $y^2\\le\\dfrac{3}{2}$.\nMà $y$ là số nguyên\nnên  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003641",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{6}{5}-\\dfrac{2}{3}.x=\\dfrac{7}{10}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cô lập số hạng chứa $x$ bằng chuyển vế đổi dấu rồi chia cho thừa số đã biết.\n**Bước 1.** Chuyển $\\dfrac{6}{5}$ sang vế phải và đổi dấu để cô lập tích chứa $x$.\n**Bước 2.** Quy đồng và trừ hai phân số ở vế phải.\n**Bước 3.** Tìm thừa số $x$ bằng cách chia vế phải cho thừa số đã biết.\n**Phần 2. Trình bày**\n$\\dfrac{6}{5}-\\dfrac{2}{3}.x=\\dfrac{7}{10}$\n$\\dfrac{2}{3}.x=\\dfrac{6}{5}-\\dfrac{7}{10}$\n$\\dfrac{2}{3}.x=\\dfrac{12}{10}-\\dfrac{7}{10}$\n$\\dfrac{2}{3}.x=\\dfrac{1}{2}$\n$x=\\dfrac{1}{2}:\\dfrac{2}{3}$\n$x=\\dfrac{3}{4}$\nVậy $x=\\dfrac{3}{4}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003594",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $12,5.\\left|\\dfrac{-5}{14}\\right|+1,5.\\dfrac{5}{14}$",
+  "dap_an": "5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phá dấu giá trị tuyệt đối trước, rồi đặt thừa số chung $\\dfrac{5}{14}$.\n**Bước 1.** Bỏ dấu giá trị tuyệt đối vì giá trị tuyệt đối của số âm là số đối của nó.\n**Bước 2.** Nhận ra hai số hạng có chung thừa số $\\dfrac{5}{14}$ nên đặt thừa số chung ra ngoài.\n**Bước 3.** Cộng hai số thập phân trong ngoặc rồi nhân với thừa số chung.\n**Phần 2. Trình bày**\n$12,5.\\left|\\dfrac{-5}{14}\\right|+1,5.\\dfrac{5}{14}$\n$=12,5.\\dfrac{5}{14}+1,5.\\dfrac{5}{14}$\n$=\\dfrac{5}{14}.\\left(12,5+1,5\\right)$\n$=\\dfrac{5}{14}.14$\n$=5$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003577",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\left(x-\\dfrac{2}{3}\\right).\\dfrac{15}{23}=-\\dfrac{18}{23}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** coi biểu thức trong ngoặc là một thừa số chưa biết rồi tìm nó trước, sau đó mới tìm $x$.\n**Bước 1.** Tìm thừa số trong ngoặc bằng cách lấy tích chia cho thừa số đã biết.\n**Bước 2.** Rút gọn phân số vừa tìm được ở vế phải.\n**Bước 3.** Chuyển số hạng $-\\dfrac{2}{3}$ sang vế phải rồi quy đồng để tìm $x$.\n**Phần 2. Trình bày**\n$\\left(x-\\dfrac{2}{3}\\right).\\dfrac{15}{23}=-\\dfrac{18}{23}$\n$x-\\dfrac{2}{3}=-\\dfrac{18}{23}:\\dfrac{15}{23}$\n$x-\\dfrac{2}{3}=-\\dfrac{18}{23}.\\dfrac{23}{15}$\n$x-\\dfrac{2}{3}=-\\dfrac{6}{5}$\n$x=-\\dfrac{6}{5}+\\dfrac{2}{3}$\n$x=-\\dfrac{18}{15}+\\dfrac{10}{15}$\n$x=-\\dfrac{8}{15}$\nVậy $x=-\\dfrac{8}{15}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003662",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $6\\left|x-\\dfrac{2}{5}\\right|-7=\\left|x-\\dfrac{2}{5}\\right|$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** gộp các số hạng chứa giá trị tuyệt đối giống nhau để đưa về dạng $|A|=a$ với $a\\ge0$, rồi xét hai trường hợp.\n**Bước 1.** Chuyển số hạng chứa giá trị tuyệt đối ở vế phải sang vế trái và số $7$ sang vế phải.\n**Bước 2.** Gộp hai số hạng cùng chứa giá trị tuyệt đối rồi chia hai vế cho hệ số.\n**Bước 3.** Xét hai trường hợp $A=a$ và $A=-a$ để tìm $x$.\n**Chú ý:** hệ số trước giá trị tuyệt đối là số dương nên sau khi gộp vẫn được $|A|=a$ với $a$ dương.\n**Phần 2. Trình bày**\n$6\\left|x-\\dfrac{2}{5}\\right|-7=\\left|x-\\dfrac{2}{5}\\right|$\n$6\\left|x-\\dfrac{2}{5}\\right|-\\left|x-\\dfrac{2}{5}\\right|=7$\n$5\\left|x-\\dfrac{2}{5}\\right|=7$\n$\\left|x-\\dfrac{2}{5}\\right|=\\dfrac{7 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003565",
+  "loai": "tra_loi_ngan",
+  "de": "Tính bằng cách hợp lý: $\\dfrac{3}{13}-\\dfrac{5}{11}+15+\\dfrac{10}{13}-\\dfrac{6}{11}$",
+  "dap_an": "15",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm các phân số cùng mẫu để tạo ra các số nguyên.\n**Bước 1.** Nhận ra các phân số mẫu $13$ và các phân số mẫu $11$ có thể nhóm lại với nhau.\n**Bước 2.** Áp dụng tính chất giao hoán và kết hợp để nhóm các số hạng cùng mẫu.\n**Bước 3.** Tính từng nhóm rồi cộng với số nguyên còn lại.\n**Phần 2. Trình bày**\n$\\dfrac{3}{13}-\\dfrac{5}{11}+15+\\dfrac{10}{13}-\\dfrac{6}{11}$\n$=\\left(\\dfrac{3}{13}+\\dfrac{10}{13}\\right)-\\left(\\dfrac{5}{11}+\\dfrac{6}{11}\\right)+15$\n$=1-1+15$\n$=15$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003560",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $15.\\left(-\\dfrac{2}{3}\\right)^2-\\left|-\\dfrac{7}{3}\\right|$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính luỹ thừa và phá giá trị tuyệt đối trước, rồi nhân, cuối cùng mới trừ.\n**Bước 1.** Tính luỹ thừa bậc hai của phân số âm rồi nhân kết quả với số nguyên đã cho.\n**Bước 2.** Phá dấu giá trị tuyệt đối vì số bên trong là số âm.\n**Bước 3.** Thực hiện phép trừ hai phân số cùng mẫu.\n**Phần 2. Trình bày**\n$15.\\left(-\\dfrac{2}{3}\\right)^2-\\left|-\\dfrac{7}{3}\\right|$\nVì $-\\dfrac{7}{3}<0$ nên $\\left|-\\dfrac{7}{3}\\right|=\\dfrac{7}{3}$\n$=15.\\dfrac{4}{9}-\\dfrac{7}{3}$\n$=\\dfrac{20}{3}-\\dfrac{7}{3}$\n$=\\dfrac{13}{3}$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003580",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3-\\dfrac{8}{27}=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cô lập luỹ thừa của $x$ rồi viết vế phải thành luỹ thừa bậc ba của một số hữu tỉ.\n**Bước 1.** Chuyển số hạng không chứa $x$ sang vế phải để cô lập luỹ thừa của $x$.\n**Bước 2.** Viết tử và mẫu ở vế phải thành luỹ thừa bậc ba.\n**Bước 3.** Hai luỹ thừa cùng số mũ lẻ bằng nhau thì hai cơ số bằng nhau.\n**Phần 2. Trình bày**\n$x^3-\\dfrac{8}{27}=0$\n$x^3=\\dfrac{8}{27}$\n$x^3=\\left(\\dfrac{2}{3}\\right)^3$\n$x=\\dfrac{2}{3}$\nVậy $x=\\dfrac{2}{3}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003606",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $15.\\left(-\\dfrac{1}{5}\\right)^2+\\dfrac{1}{5}-2.\\left(\\dfrac{-1}{2}\\right)^3-\\dfrac{1}{2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính hai luỹ thừa trước, rồi hai phép nhân, sau cùng cộng trừ.\n**Bước 1.** Tính $\\left(-\\dfrac{1}{5}\\right)^2$ và $\\left(\\dfrac{-1}{2}\\right)^3$, chú ý luỹ thừa bậc lẻ của số âm là số âm.\n**Bước 2.** Thực hiện hai phép nhân với $15$ và với $2$.\n**Bước 3.** Quy đồng mẫu số $20$ rồi cộng trừ bốn số hạng.\n**Phần 2. Trình bày**\n$15.\\left(-\\dfrac{1}{5}\\right)^2+\\dfrac{1}{5}-2.\\left(\\dfrac{-1}{2}\\right)^3-\\dfrac{1}{2}$\n$=15.\\dfrac{1}{25}+\\dfrac{1}{5}-2.\\dfrac{-1}{8}-\\dfrac{1}{2}$\n$=\\dfrac{3}{5}+\\dfrac{1}{5}+\\dfrac{1}{4}-\\dfrac{1}{2}$\n$=\\dfrac{4}{5}+\\dfrac{1}{4}-\\dfrac{1}{2}$\n$=\\dfrac{16}{20}+\\dfrac{5}{20}-\\dfrac{10}{20}$\n$=\\dfrac{11}{20}$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003582",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $\\sqrt{2x-3}+13=16$",
+  "dap_an": "6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cô lập căn bậc hai rồi dùng: căn bậc hai số học của $A$ bằng số không âm $b$ thì $A=b^2$.\n**Bước 1.** Chuyển số $13$ sang vế phải để cô lập căn bậc hai ở vế trái.\n**Bước 2.** Căn bậc hai số học bằng một số thì biểu thức dưới căn bằng bình phương của số đó.\n**Bước 3.** Tìm $x$ từ đẳng thức vừa nhận được rồi kiểm tra biểu thức dưới căn không âm.\n**Phần 2. Trình bày**\n$\\sqrt{2x-3}+13=16$\n$\\sqrt{2x-3}=16-13$\n$\\sqrt{2x-3}=3$\n$2x-3=3^2$\n$2x-3=9$\n$2x=12$\n$x=6$\nVậy $x=6$ (thoả mãn $2x-3=9\\ge0$).",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003655",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính (Tính hợp lí nếu có thể): $\\dfrac{-3}{7}.\\dfrac{3}{11}+\\dfrac{-3}{7}.\\dfrac{1}{11}-\\dfrac{3}{7}.\\dfrac{7}{11}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** viết số hạng cuối với thừa số $\\dfrac{-3}{7}$ để cả ba số hạng cùng có thừa số chung rồi đặt thừa số chung ra ngoài.\n**Bước 1.** Nhận ra thừa số $\\dfrac{3}{7}$ ở cả ba số hạng nhưng số hạng cuối đứng sau dấu trừ.\n**Bước 2.** Chuyển dấu trừ vào thừa số để số hạng cuối có thừa số chung $\\dfrac{-3}{7}$.\n**Bước 3.** Đặt thừa số chung ra ngoài rồi cộng các phân số trong ngoặc.\n**Chú ý:** biến đổi dấu phải giữ nguyên giá trị của số hạng.\n**Phần 2. Trình bày**\n$\\dfrac{-3}{7}.\\dfrac{3}{11}+\\dfrac{-3}{7}.\\dfrac{1}{11}-\\dfrac{3}{7}.\\dfrac{7}{11}$\n$=\\dfrac{-3}{7}.\\dfrac{3}{11}+\\dfrac{-3}{7}.\\dfrac{1}{11}+\\dfrac{-3}{7}.\\dfrac{7}{11}$\n$=\\dfrac{-3}{7}.\\left(\\dfrac{3}{11 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003539",
+  "loai": "trac_nghiem",
+  "de": "Trong các dữ liệu sau, dữ liệu nào không là số liệu?",
+  "lua_chon": [
+   "Cân nặng của trẻ sơ sinh (đơn vị tính là gam).",
+   "Quốc tịch của các học sinh trong một trường quốc tế.",
+   "Chiều cao trung bình của một số loại thân cây gỗ (đơn vị tính là mét).",
+   "Số học sinh đeo kính trong một lớp học (đơn vị tính là học sinh)."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** số liệu là dữ liệu cho bằng số, còn dữ liệu cho bằng tên gọi, chữ thì không là số liệu.\n**Bước 1.** Nhắc lại dữ liệu định lượng là dữ liệu số, dữ liệu định tính không phải số.\n**Bước 2.** Xét mỗi phương án xem dữ liệu được ghi nhận bằng số hay bằng tên gọi.\n**Bước 3.** Chọn phương án mà dữ liệu không đo, đếm được bằng số.\n**Phần 2. Trình bày**\nCân nặng (gam) là số nên A là số liệu.\nQuốc tịch (Việt Nam, Nhật Bản, …) là tên gọi, không phải số nên B không là số liệu.\nChiều cao (mét) là số nên C là số liệu.\nSố học sinh đeo kính đếm được bằng số nên D là số liệu.\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003538",
+  "loai": "trac_nghiem",
+  "de": "Phát biểu nào sau đây sai?",
+  "lua_chon": [
+   "Mọi số vô tỉ đều là số thực.",
+   "Mọi số thực đều là số vô tỉ.",
+   "Mọi số nguyên đều là số hữu tỉ.",
+   "Số $0$ là số hữu tỉ cũng là số thực."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhớ quan hệ giữa các tập hợp số $\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}$ và số vô tỉ cũng thuộc $\\mathbb{R}$.\n**Bước 1.** Nhắc lại tập số thực gồm những loại số nào.\n**Bước 2.** Kiểm tra từng phát biểu bằng quan hệ bao hàm giữa các tập hợp số.\n**Bước 3.** Chọn phát biểu có ví dụ cụ thể làm cho nó không còn đúng.\n**Phần 2. Trình bày**\nTập số thực $\\mathbb{R}$ gồm các số hữu tỉ và các số vô tỉ.\nPhát biểu A đúng vì số vô tỉ thuộc $\\mathbb{R}$.\nPhát biểu B sai vì $1$ là số thực nhưng không là số vô tỉ.\nPhát biểu C đúng vì mỗi số nguyên $a$ viết được $a=\\dfrac{a}{1}$.\nPhát biểu D đúng vì $0=\\dfrac{0}{1}$ là số hữu tỉ và mọi số hữu tỉ đều  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003605",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $\\left(4.\\left|-2,67\\right|-3.\\left|1,2\\right|\\right)-\\left[\\left(-4\\right).\\left(-2,67\\right)-3.\\left|-2\\right|\\right]$",
+  "dap_an": "2,4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bỏ các dấu giá trị tuyệt đối trước, rồi nhân, sau cùng tính hai ngoặc và trừ.\n**Bước 1.** Bỏ dấu giá trị tuyệt đối của $-2,67$, $1,2$ và $-2$.\n**Bước 2.** Thực hiện các phép nhân trong ngoặc tròn và ngoặc vuông.\n**Bước 3.** Tính hiệu trong từng ngoặc rồi lấy ngoặc tròn trừ ngoặc vuông.\n**Phần 2. Trình bày**\n$\\left(4.\\left|-2,67\\right|-3.\\left|1,2\\right|\\right)-\\left[\\left(-4\\right).\\left(-2,67\\right)-3.\\left|-2\\right|\\right]$\n$=\\left(4.2,67-3.1,2\\right)-\\left[10,68-3.2\\right]$\n$=\\left(10,68-3,6\\right)-\\left(10,68-6\\right)$\n$=7,08-4,68$\n$=2,4$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003557",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{-2}{3}\\right)^2-\\dfrac{5}{14}:\\dfrac{5}{7}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thực hiện luỹ thừa, rồi nhân chia, cuối cùng mới cộng trừ.\n**Bước 1.** Tính luỹ thừa của phân số âm với số mũ chẵn nên kết quả mang dấu dương.\n**Bước 2.** Đổi phép chia thành phép nhân với phân số nghịch đảo rồi rút gọn.\n**Bước 3.** Quy đồng hai phân số còn lại rồi thực hiện phép trừ.\n**Phần 2. Trình bày**\n$\\left(\\dfrac{-2}{3}\\right)^2-\\dfrac{5}{14}:\\dfrac{5}{7}$\n$=\\dfrac{4}{9}-\\dfrac{5}{14}.\\dfrac{7}{5}$\n$=\\dfrac{4}{9}-\\dfrac{1}{2}$\n$=\\dfrac{8}{18}-\\dfrac{9}{18}$\n$=\\dfrac{-1}{18}$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003625",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính (Tính hợp lí nếu có thể):\n$\\left(1+\\dfrac{1}{2}-\\dfrac{1}{3}\\right):\\left(\\dfrac{2}{3}-1\\right)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thực hiện phép tính trong ngoặc trước, rồi luỹ thừa, cuối cùng mới chia.\n**Bước 1.** Quy đồng mẫu số để tính tổng trong ngoặc thứ nhất.\n**Bước 2.** Tính hiệu trong ngoặc thứ hai rồi nâng lên luỹ thừa bậc hai.\n**Bước 3.** Chuyển phép chia hai phân số thành phép nhân với nghịch đảo rồi rút gọn.\n**Chú ý:** bình phương của số âm là số dương.\n**Phần 2. Trình bày**\n$\\left(1+\\dfrac{1}{2}-\\dfrac{1}{3}\\right):\\left(\\dfrac{2}{3}-1\\right)^2$\n$=\\left(\\dfrac{6}{6}+\\dfrac{3}{6}-\\dfrac{2}{6}\\right):\\left(\\dfrac{-1}{3}\\right)^2$\n$=\\dfrac{7}{6}:\\dfrac{1}{9}$\n$=\\dfrac{7}{6}.9$\n$=\\dfrac{21}{2}$\nVậy kết quả là $\\dfrac{21}{2}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003657",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính (Tính hợp lí nếu có thể): $0{,}2.\\sqrt{\\dfrac{25}{4}}-\\dfrac{2}{7}.\\sqrt{5\\dfrac{4}{9}}+\\left(-\\dfrac{1}{2}\\right)^3.2^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đổi hỗn số thành phân số để khai căn, tính luỹ thừa rồi mới thực hiện phép nhân và cộng trừ.\n**Bước 1.** Đổi hỗn số trong căn thành phân số rồi khai căn các phân số chính phương.\n**Bước 2.** Tính luỹ thừa của số âm và của số $2$.\n**Bước 3.** Thực hiện các phép nhân rồi cộng trừ từ trái sang phải.\n**Chú ý:** số $0{,}2$ nên đổi thành phân số $\\dfrac{1}{5}$ để nhân với phân số khác cho gọn.\n**Phần 2. Trình bày**\n$0{,}2.\\sqrt{\\dfrac{25}{4}}-\\dfrac{2}{7}.\\sqrt{5\\dfrac{4}{9}}+\\left(-\\dfrac{1}{2}\\right)^3.2^2$\n$=\\dfrac{1}{5}.\\dfrac{5}{2}-\\dfrac{2}{7}.\\sqrt{\\dfrac{49}{9}}+\\left(-\\dfrac{1}{8}\\right).4$\n$=\\dfrac{1}{2}-\\dfrac{2}{7}.\\dfrac{7}{3}-\\dfrac{1}{2}$\n$=\\dfrac …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1070000003612",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{1+3x}{4x-7}=\\dfrac{-2}{3}$ $\\left(x\\neq\\dfrac{7}{4}\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân hai vế với tích hai mẫu (khác $0$ nhờ điều kiện) để khử mẫu rồi giải phương trình bậc nhất.\n**Bước 1.** Chọn thừa số nhân cho hai vế để khử cả hai mẫu, nhớ mẫu chứa $x$ khác $0$ nhờ điều kiện đề cho.\n**Bước 2.** Phá ngoặc bằng tính chất phân phối ở cả hai vế.\n**Bước 3.** Chuyển các số hạng chứa $x$ về một vế, số hạng tự do về vế kia rồi chia cho hệ số của $x$, đối chiếu điều kiện.\n**Phần 2. Trình bày**\n$\\dfrac{1+3x}{4x-7}=\\dfrac{-2}{3}$ $\\left(x\\neq\\dfrac{7}{4}\\right)$\nVì $x\\neq\\dfrac{7}{4}$ nên $4x-7\\neq0$.\nNhân hai vế với $3(4x-7)$ (khác $0$) ta được:\n$3(1+3x)=-2(4x-7)$\n$3+9x=-8x+14$\n$9x+8x=14-3$\n$17x=11$\n$x=\\dfrac{11}{17}$ (thoả mãn $x\\neq\\dfrac{7} …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ }
+]

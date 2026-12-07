@@ -1,0 +1,633 @@
+[
+ {
+  "ma_cau": "HHC021146",
+  "loai": "tu_luan",
+  "de": "Cho $\\triangle ABC$ vuông tại $A$ có $BM$ là tia phân giác của $\\widehat{B}$ ($M\\in AC$). Kẻ $MD\\perp BC$ tại $D$. Đường thẳng $MD$ cắt đường thẳng $AB$ tại $E$.\na) Chứng minh: $BA=BD$.\nb) Chứng minh: $\\triangle ABC=\\triangle DBE$.\nc) Kẻ $DH\\perp AC$ tại $H$, $AK\\perp DE$ tại $K$, $AK$ cắt $DH$ tại $N$. Chứng minh: $MN$ là tia phân giác của $\\widehat{KMH}$.\nd) Chứng minh: Ba điểm $B$, $M$, $N$ thẳng hàng.",
+  "loi_giai": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nXét $\\triangle ABM$ và $\\triangle DBM$ có:\n\n$\\widehat{BAM}=\\widehat{BDM}=90^\\circ$ (gt)\n\n$BM$ chung\n\n$\\widehat{ABM}=\\widehat{DBM}$ ($BM$ là tia phân giác của $\\widehat{B}$)\n\nDo đó $\\triangle ABM=\\triangle DBM$ (ch - gn).\n\n[[so-do:n2]]\n\nSuy ra $BA=BD$ (hai cạnh tương ứng).\n\nb)\n\n[[so-do:n3]]\n\nVì $E$ thuộc tia $BA$ và $D$ thuộc tia $BC$ (theo hình)\n\nnên $\\widehat{DBE}=\\widehat{ABC}$ (góc chung $\\widehat{B}$).\n\nXét $\\triangle ABC$ và $\\triangle DBE$ có:\n\n$\\widehat{BAC}=\\widehat{BDE}=90^\\circ$ (gt)\n\n$BA=BD$ (cmt)\n\n$\\widehat{ABC}=\\widehat{DBE}$ (cmt)\n\nDo đó $\\triangle ABC=\\triangle DBE$ (g.c.g).\n\nc)\n\n[[so-do:n4]]\n\nVì $\\triangle ABM=\\triangle DBM$ (cmt)\n\nnên $MA=MD$ (hai cạnh tương ứng).\n\n[[so-do:n5]]\n\nVì $\\triangle ABM$ vuông tại $A$ nên $\\widehat{AMB}=90^\\circ-\\widehat{ABM}$.\n\nVì $\\triangle DBM$ vuông tại $D$ nên $\\widehat{DMB}=90^\\circ-\\widehat{DBM}$.\n\nTia $MB$ nằm giữa hai tia $MA$, $MD$ (theo hình)\n\nnên $\\widehat{AMD}=\\widehat{AMB}+\\widehat{DMB}=180^\\circ-\\widehat{ABC}$.\n\nMà $\\widehat{ABC}<90^\\circ$ ($\\triangle ABC$ vuông tại $A$) nên $\\widehat{AMD}>90^\\circ$.\n\nNếu $K$ thuộc tia $MD$ thì $\\triangle AKM$ vuông tại $K$ có $\\widehat{AMK}=\\widehat{AMD}>90^\\circ$ (vô lí).\n\nDo đó $K$ thuộc tia đối của tia $MD$\n\nnên $\\widehat{AMK}=180^\\circ-\\widehat{AMD}$ (hai góc kề bù).\n\nChứng minh tương tự, $H$ thuộc tia đối của tia $MA$\n\nnên $\\widehat{DMH}=180^\\circ-\\widehat{AMD}$ (hai góc kề bù).\n\nVậy $\\widehat{AMK}=\\widehat{DMH}$.\n\n[[so-do:n6]]\n\nXét $\\triangle AKM$ và $\\triangle DHM$ có:\n\n$\\widehat{AKM}=\\widehat{DHM}=90^\\circ$ (gt)\n\n$MA=MD$ (cmt)\n\n$\\widehat{AMK}=\\widehat{DMH}$ (cmt)\n\nDo đó $\\triangle AKM=\\triangle DHM$ (ch - gn).\n\nSuy ra $MK=MH$ (hai cạnh tương ứng).\n\n[[so-do:n7]]\n\nXét $\\triangle KMN$ và $\\triangle HMN$ có:\n\n$\\widehat{MKN}=\\widehat{MHN}=90^\\circ$ ($AK\\perp DE$, $DH\\perp AC$)\n\n$MN$ chung\n\n$MK=MH$ (cmt)\n\nDo đó $\\triangle KMN=\\triangle HMN$ (ch - cgv).\n\nSuy ra $\\widehat{KMN}=\\widehat{HMN}$ (hai góc tương ứng).\n\nMà $N$ nằm trong $\\widehat{KMH}$ (theo hình)\n\nnên $MN$ là tia phân giác của $\\widehat{KMH}$.\n\nd)\n\n[[so-do:n8]]\n\nVì $\\triangle ABM=\\triangle DBM$ (cmt)\n\nnên $\\widehat{AMB}=\\widehat{DMB}$ (hai góc tương ứng).\n\n[[so-do:n9]]\n\nGọi $Mx$ là tia đối của tia $MB$.\n\nVì $MH$, $MK$, $Mx$ là tia đối của $MA$, $MD$, $MB$\n\nnên $\\widehat{HMx}=\\widehat{AMB}$ và $\\widehat{KMx}=\\widehat{DMB}$ (hai góc đối đỉnh).\n\nDo đó $\\widehat{HMx}=\\widehat{KMx}$.\n\nTia $MB$ nằm giữa hai tia $MA$, $MD$ nên tia $Mx$ nằm giữa hai tia $MH$, $MK$.\n\nVậy $Mx$ là tia phân giác của $\\widehat{KMH}$.\n\n[[so-do:n10]]\n\nMà $MN$ cũng là tia phân giác của $\\widehat{KMH}$ (ý c)\n\nmỗi góc chỉ có một tia phân giác nên hai tia $MN$ và $Mx$ trùng nhau.\n\nDo đó $N$ thuộc tia $Mx$, là tia đối của tia $MB$.\n\nVậy $B$, $M$, $N$ thẳng hàng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC002962",
+  "loai": "tu_luan",
+  "de": "Điền vào dấu $\\dots$ để được đáp án đúng.\nCho hình vẽ bên (theo hình: một đường thẳng cắt đường thẳng $a$ tại $A$ và cắt đường thẳng $b$ tại $B$; tại mỗi đỉnh các góc được đánh số 1, 2, 3, 4: góc 3 nằm phía trên và bên trái đường thẳng cắt, góc 4 phía trên và bên phải, góc 2 phía dưới và bên trái, góc 1 phía dưới và bên phải). Biết $\\widehat{A_3}=\\widehat{B_3}=60^\\circ$.\nKhi đó đường thẳng $a$ $\\dots$ (1) và $\\widehat{B_4}=\\dots$ (2)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai góc đồng vị bằng nhau thì hai đường thẳng song song, rồi dùng quan hệ kề bù để tính góc còn lại.\n\n**Bước 1.** Xác định vị trí của $\\widehat{A_3}$ và $\\widehat{B_3}$ đối với đường thẳng cắt để biết hai góc này thuộc loại góc nào.\n\n**Bước 2.** Dùng dấu hiệu nhận biết hai đường thẳng song song để điền chỗ trống thứ nhất.\n\n**Bước 3.** Xét quan hệ giữa $\\widehat{B_3}$ và $\\widehat{B_4}$ cùng đỉnh $B$ để tìm số đo $\\widehat{B_4}$.\n\n**Phần 2. Trình bày**\n\n$\\widehat{A_3}$ và $\\widehat{B_3}$ là hai góc đồng vị (cùng nằm phía trên, bên trái đường thẳng cắt) và $\\widehat{A_3}=\\widehat{B_3}=60^\\circ$.\n\nDo đó $a\\parallel b$ (hai đường thẳng có cặp góc đồng vị bằng nhau).\n\n$\\widehat{B_3}$ và $\\widehat{B_4}$ là hai góc kề bù nên $\\widehat{B_3}+\\widehat{B_4}=180^\\circ$.\n\n$\\widehat{B_4}=180^\\circ-60^\\circ=120^\\circ$\n\nVậy (1) đường thẳng $a$ song song với đường thẳng $b$; (2) $\\widehat{B_4}=120^\\circ$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC002924",
+  "loai": "trac_nghiem",
+  "de": "Cho điểm $A$ nằm ngoài đường thẳng $d$. Có bao nhiêu đường thẳng đi qua điểm $A$ và song song với đường thẳng $d$?",
+  "lua_chon": [
+   "vô số.",
+   "$3$.",
+   "$2$.",
+   "$1$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đề hỏi đúng nội dung của tiên đề Euclid về đường thẳng song song.\n\n**Bước 1.** Nhận ra điểm $A$ nằm ngoài đường thẳng $d$ và đề hỏi số đường thẳng qua $A$ song song với $d$.\n\n**Bước 2.** Nhớ lại tiên đề Euclid để biết số đường thẳng song song như vậy.\n\n**Bước 3.** Đối chiếu với bốn phương án và chọn số đường thẳng tương ứng.\n\n**Phần 2. Trình bày**\n\nTheo tiên đề Euclid: qua một điểm ở ngoài một đường thẳng, chỉ có một đường thẳng song song với đường thẳng đó.\n\nVậy có $1$ đường thẳng đi qua $A$ và song song với $d$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "HHC015067",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC$ và $\\triangle MNP$, biết $\\widehat{B}=\\widehat{N}$; $\\widehat{A}=\\widehat{P}$. Cần thêm điều kiện gì để $\\triangle ABC=\\triangle PNM$:",
+  "lua_chon": [
+   "$\\widehat{C}=\\widehat{M}$.",
+   "$AB=MP$.",
+   "$AC=MN$.",
+   "$BA=NP$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết đúng các đỉnh tương ứng $A\\leftrightarrow P$, $B\\leftrightarrow N$, $C\\leftrightarrow M$ rồi tìm cạnh nằm giữa hai góc đã cho.\n\n**Bước 1.** Từ $\\triangle ABC=\\triangle PNM$ xác định các cặp đỉnh và cặp cạnh tương ứng.\n\n**Bước 2.** Hai góc đã cho là $\\widehat{A}=\\widehat{P}$ và $\\widehat{B}=\\widehat{N}$, cạnh nằm giữa chúng là $AB$ và $PN$.\n\n**Bước 3.** Chọn điều kiện cạnh để áp dụng trường hợp góc – cạnh – góc.\n\n**Phần 2. Trình bày**\n\nTrong $\\triangle ABC$ và $\\triangle PNM$ có $\\widehat{B}=\\widehat{N}$, $\\widehat{A}=\\widehat{P}$.\n\nCạnh xen giữa hai góc đó là $AB$ (của $\\triangle ABC$) và $PN$ (của $\\triangle PNM$).\n\nNếu thêm $AB=PN$ (hay $BA=NP$) thì $\\triangle ABC=\\triangle PNM$ (g.c.g).\n\nChọn D."
+ },
+ {
+  "ma_cau": "HHC015170",
+  "loai": "trac_nghiem",
+  "de": "Cho hình vẽ sau: tam giác $ABC$ có $\\widehat{A}=82^\\circ$, $\\widehat{B}=\\widehat{C}=x$. Số đo $x$ là:",
+  "lua_chon": [
+   "$98^\\circ$",
+   "$44^\\circ$",
+   "$54^\\circ$",
+   "$49^\\circ$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng ba góc của một tam giác bằng $180^\\circ$ và hai góc $\\widehat{B}$, $\\widehat{C}$ cùng bằng $x$.\n\n**Bước 1.** Viết tổng ba góc của tam giác $ABC$ bằng $180^\\circ$ và thay các số đo đã biết.\n\n**Bước 2.** Gộp hai góc cùng bằng $x$ để được một biểu thức dạng $2x$.\n\n**Bước 3.** Chuyển vế và chia cho $2$ để tìm $x$ rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nXét $\\triangle ABC$ có:\n$\\widehat{A}+\\widehat{B}+\\widehat{C}=180^\\circ$ (tổng ba góc của một tam giác)\n$82^\\circ+x+x=180^\\circ$\n$2x=180^\\circ-82^\\circ=98^\\circ$\n$x=49^\\circ$\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015179",
+  "loai": "trac_nghiem",
+  "de": "Cho hình vẽ: $A$ là giao điểm của $BD$ và $CE$; $\\widehat{ABC}=\\widehat{ADE}$ (theo dấu cung trên hình).\nCần có thêm yếu tố nào để $\\triangle ABC=\\triangle ADE$ (g.c.g)?",
+  "lua_chon": [
+   "$BC=DE$",
+   "$AB=AD$",
+   "$AC=AE$",
+   "$\\widehat{BCA}=\\widehat{DEA}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trường hợp g.c.g cần một cạnh và hai góc kề cạnh đó bằng nhau.\n\n**Bước 1.** Tìm hai cặp góc đã bằng nhau: một cặp cho sẵn trên hình, một cặp là hai góc đối đỉnh tại $A$.\n\n**Bước 2.** Xác định cạnh nằm giữa hai góc đó trong mỗi tam giác.\n\n**Bước 3.** Chọn phương án nói hai cạnh ấy bằng nhau.\n\n**Phần 2. Trình bày**\n\nXét $\\triangle ABC$ và $\\triangle ADE$ có:\n$\\widehat{ABC}=\\widehat{ADE}$ (gt)\n$\\widehat{BAC}=\\widehat{DAE}$ (hai góc đối đỉnh)\nCạnh nằm giữa hai góc $\\widehat{ABC}$, $\\widehat{BAC}$ là $AB$, cạnh nằm giữa hai góc $\\widehat{ADE}$, $\\widehat{DAE}$ là $AD$.\nDo đó cần thêm $AB=AD$ thì $\\triangle ABC=\\triangle ADE$ (g.c.g).\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015191",
+  "loai": "tu_luan",
+  "de": "Cho tam giác $ABC$ vuông tại $A$. Gọi $M$ là trung điểm của cạnh $BC$. Trên tia đối của tia $MA$ lấy điểm $E$ sao cho $ME=MA$. Chứng minh rằng:\na) $\\triangle AMB=\\triangle EMC$\nb) $AC$ vuông góc với $CE$\nc) $BC=2AM$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $M$ là trung điểm của cả $BC$ và $AE$, nên hai tam giác $AMB$ và $EMC$ có hai cặp cạnh bằng nhau kẹp góc đối đỉnh.\n\n**Bước 1.** Ý a) Chỉ ra hai cặp cạnh bằng nhau và cặp góc xen giữa là hai góc đối đỉnh để dùng c.g.c.\n\n**Bước 2.** Ý b) Từ hai tam giác bằng nhau suy ra hai góc so le trong bằng nhau, từ đó $AB\\parallel CE$ rồi suy ra vuông góc.\n\n**Bước 3.** Ý c) Chứng minh $\\triangle ABC=\\triangle CEA$ để có $BC=AE$, rồi dùng $M$ là trung điểm của $AE$.\n\n**Phần 2. Trình bày**\n\na) Vì $M$ là trung điểm của $BC$ nên $MB=MC$.\nXét $\\triangle AMB$ và $\\triangle EMC$ có:\n$MA=ME$ (gt)\n$\\widehat{AMB}=\\widehat{EMC}$ (hai góc đối đỉnh)\n$MB=MC$ (gt)\nnên $\\triangle AMB=\\triangle EMC$ (c.g.c).\n\nb) Vì $\\triangle AMB=\\triangle EMC$ (cmt) nên $\\widehat{MAB}=\\widehat{MEC}$ (hai góc tương ứng).\nHay $\\widehat{BAE}=\\widehat{AEC}$, hai góc này ở vị trí so le trong nên $AB\\parallel CE$.\nMà $AB\\perp AC$ (gt)\nnên $CE\\perp AC$ (một đường thẳng vuông góc với một trong hai đường thẳng song song thì vuông góc với đường thẳng kia).\n\nc) Vì $\\triangle AMB=\\triangle EMC$ (cmt) nên $AB=EC$ (hai cạnh tương ứng).\nXét $\\triangle ABC$ và $\\triangle CEA$ có:\n$AB=CE$ (cmt)\n$\\widehat{BAC}=\\widehat{ECA}=90^\\circ$ (gt và cmt)\n$AC$ chung\nnên $\\triangle ABC=\\triangle CEA$ (c.g.c).\nSuy ra $BC=EA$ (hai cạnh tương ứng).\nMà $M$ nằm giữa $A$ và $E$, $MA=ME$ nên $EA=2AM$.\nVậy $BC=2AM$."
+ },
+ {
+  "ma_cau": "HHC015177",
+  "loai": "trac_nghiem",
+  "de": "Cho hình vẽ: $E$ là giao điểm của $AB$ và $CD$; theo các dấu gạch trên hình có $AC=AD$, $BC=BD$, $CE=DE$.\nCác tam giác bằng nhau theo trường hợp c.c.c là:",
+  "lua_chon": [
+   "$\\triangle ABC=\\triangle ABD$",
+   "$\\triangle ACE=\\triangle ADE$",
+   "$\\triangle BCE=\\triangle BDE$",
+   "Cả A, B, C đều đúng"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tam giác bằng nhau theo c.c.c khi ba cạnh của tam giác này lần lượt bằng ba cạnh của tam giác kia.\n\n**Bước 1.** Đọc các cặp cạnh bằng nhau nhờ dấu gạch giống nhau trên hình.\n\n**Bước 2.** Với từng phương án, tìm ba cặp cạnh tương ứng và nhớ tìm cả cạnh chung nếu có.\n\n**Bước 3.** Kết luận phương án nào đúng, nếu cả ba đều đúng thì chọn phương án nói cả ba.\n\n**Phần 2. Trình bày**\n\nXét $\\triangle ABC$ và $\\triangle ABD$ có:\n$AC=AD$ (gt)\n$BC=BD$ (gt)\n$AB$ chung\nnên $\\triangle ABC=\\triangle ABD$ (c.c.c).\nXét $\\triangle ACE$ và $\\triangle ADE$ có:\n$AC=AD$ (gt)\n$CE=DE$ (gt)\n$AE$ chung\nnên $\\triangle ACE=\\triangle ADE$ (c.c.c).\nXét $\\triangle BCE$ và $\\triangle BDE$ có:\n$BC=BD$ (gt)\n$CE=DE$ (gt)\n$BE$ chung\nnên $\\triangle BCE=\\triangle BDE$ (c.c.c).\nVậy cả ba cặp tam giác đều bằng nhau theo c.c.c.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC002923",
+  "loai": "trac_nghiem",
+  "de": "Quan sát hình vẽ sau (hai đường thẳng cắt nhau tại $O$; góc $\\widehat{O_1}$ là góc nhọn bên phải, góc $\\widehat{O_2}$ là góc nhọn bên trái điểm $O$). Góc $\\widehat{O_1}$ và góc $\\widehat{O_2}$ là",
+  "lua_chon": [
+   "Hai góc kề nhau.",
+   "Hai góc đối đỉnh.",
+   "Hai góc kề bù.",
+   "Hai góc bù nhau."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai góc có chung đỉnh mà các cạnh của góc này là tia đối của các cạnh góc kia là hai góc đối đỉnh.\n\n**Bước 1.** Quan sát hình để thấy hai góc cùng có đỉnh $O$ và nằm ở hai phía đối nhau qua $O$.\n\n**Bước 2.** Kiểm tra hai góc có chung cạnh hay không để loại phương án kề nhau và kề bù.\n\n**Bước 3.** Xét tổng hai góc trên hình để loại phương án hai góc bù nhau, rồi chọn phương án phù hợp.\n\n**Phần 2. Trình bày**\n\nHai đường thẳng cắt nhau tại $O$, hai góc $\\widehat{O_1}$ và $\\widehat{O_2}$ có chung đỉnh $O$ và nằm ở hai phía đối nhau.\n\nMỗi cạnh của góc này là tia đối của một cạnh của góc kia nên $\\widehat{O_1}$ và $\\widehat{O_2}$ là hai góc đối đỉnh.\n\nHai góc này không có cạnh chung nên không phải hai góc kề nhau, cũng không phải hai góc kề bù.\n\nHai góc đối đỉnh thì bằng nhau, mà mỗi góc trên hình là góc nhọn nên tổng hai góc khác $180^\\circ$, hai góc không bù nhau.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015091",
+  "loai": "trac_nghiem",
+  "de": "Cho tam giác $ABC$ có $\\widehat{A}=\\widehat{B}+2\\widehat{C}$. Câu nào dưới đây là đúng?",
+  "lua_chon": [
+   "Tam giác $ABC$ tù.",
+   "$\\widehat{B}$ là góc tù.",
+   "$\\widehat{A}$ là góc nhọn.",
+   "$\\widehat{C}>60^\\circ$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kết hợp điều kiện của đề với tổng ba góc bằng $180^\\circ$ để tính $\\widehat{A}$ theo $\\widehat{C}$.\n\n**Bước 1.** Viết định lí tổng ba góc của tam giác: $\\widehat{A}+\\widehat{B}+\\widehat{C}=180^\\circ$.\n\n**Bước 2.** Thay $\\widehat{B}=\\widehat{A}-2\\widehat{C}$ vào để biểu diễn $\\widehat{A}$ qua $\\widehat{C}$.\n\n**Bước 3.** Suy ra $\\widehat{A}$ lớn hơn $90^\\circ$ rồi đối chiếu các phương án.\n\n**Phần 2. Trình bày**\n\n$\\widehat{A}+\\widehat{B}+\\widehat{C}=180^\\circ$ (tổng ba góc của tam giác).\n\nThay $\\widehat{B}=\\widehat{A}-2\\widehat{C}$ (gt) ta có $2\\widehat{A}-\\widehat{C}=180^\\circ$.\n\nSuy ra $\\widehat{A}=90^\\circ+\\dfrac{\\widehat{C}}{2}>90^\\circ$ nên $\\widehat{A}$ là góc tù, tam giác $ABC$ tù.\n\nVì $\\widehat{B}=90^\\circ-\\dfrac{3\\widehat{C}}{2}>0$ nên $\\widehat{C}<60^\\circ$, do đó $D$ sai.\n\nTam giác chỉ có một góc tù nên $\\widehat{B}$ không tù, $B$ sai; $\\widehat{A}$ tù nên $C$ sai.\n\nChọn A."
+ },
+ {
+  "ma_cau": "HHC021138",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hình vẽ bên, biết $\\triangle ABC$ vuông tại $A$, $\\widehat{ABC}=50^\\circ$ và $x$ là số đo góc ngoài tại đỉnh $C$ của tam giác. Số đo góc $x$ bằng bao nhiêu độ?",
+  "dap_an": "140",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** góc ngoài của tam giác bằng tổng hai góc trong không kề với nó.\n\n**Bước 1.** Nhận ra $x$ là góc ngoài tại đỉnh $C$ và hai góc trong không kề với nó là góc $A$ và góc $B$.\n\n**Bước 2.** Đọc số đo hai góc đó trên hình, góc $A$ là góc vuông.\n\n**Bước 3.** Cộng hai góc trong không kề để được số đo góc ngoài.\n\n**Phần 2. Trình bày**\n\nVì $x$ là góc ngoài tại đỉnh $C$ của $\\triangle ABC$ nên\n\n$x=\\widehat{A}+\\widehat{B}$ (tính chất góc ngoài của tam giác)\n\n$x=90^\\circ+50^\\circ=140^\\circ$.\n\nVậy $x=140^\\circ$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC002965",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC$ và $\\triangle MNP$ có $AB=MN$; $BC=MP$. Để hai tam giác bằng nhau theo trường hợp c.g.c thì cần thêm điều kiện:",
+  "lua_chon": [
+   "$\\widehat{A}=\\widehat{M}$",
+   "$\\widehat{A}=\\widehat{P}$",
+   "$\\widehat{B}=\\widehat{N}$",
+   "$\\widehat{B}=\\widehat{M}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trường hợp c.g.c đòi hỏi hai cặp cạnh bằng nhau và **góc xen giữa** hai cạnh đó cũng bằng nhau.\n\n**Bước 1.** Tìm góc xen giữa hai cạnh $AB$ và $BC$ của $\\triangle ABC$: đó là góc ở đỉnh chung của hai cạnh.\n\n**Bước 2.** Tìm góc xen giữa hai cạnh $MN$ và $MP$ của $\\triangle MNP$ theo cách tương tự.\n\n**Bước 3.** Hai góc xen giữa này phải bằng nhau mới đủ điều kiện c.g.c, rồi đối chiếu với bốn phương án.\n\n**Chú ý:** góc không nằm giữa hai cạnh đã cho thì không dùng được cho trường hợp c.g.c.\n\n**Phần 2. Trình bày**\n\nHai cạnh $AB$, $BC$ của $\\triangle ABC$ có chung đỉnh $B$ nên góc xen giữa là $\\widehat{B}$.\n\nHai cạnh $MN$, $MP$ của $\\triangle MNP$ có chung đỉnh $M$ nên góc xen giữa là $\\widehat{M}$.\n\nVậy cần thêm điều kiện $\\widehat{B}=\\widehat{M}$, khi đó $\\triangle ABC=\\triangle NMP$ (c.g.c).\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015175",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle MNP=\\triangle DEF$. Suy ra:",
+  "lua_chon": [
+   "$\\widehat{MPN}=\\widehat{DFE}$",
+   "$\\widehat{MPN}=\\widehat{DEF}$",
+   "$\\widehat{NMP}=\\widehat{FED}$",
+   "$\\widehat{PMN}=\\widehat{EFD}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tam giác bằng nhau thì các góc tương ứng bằng nhau, và góc được gọi theo đúng thứ tự đỉnh tương ứng.\n\n**Bước 1.** Ghép các đỉnh tương ứng theo thứ tự viết trong $\\triangle MNP=\\triangle DEF$.\n\n**Bước 2.** Với mỗi phương án, thay các đỉnh của góc bên trái bằng đỉnh tương ứng để biết góc bên phải phải là góc nào.\n\n**Bước 3.** Chọn phương án có hai góc ở hai vế đúng là hai góc tương ứng.\n\n**Phần 2. Trình bày**\n\nVì $\\triangle MNP=\\triangle DEF$ nên $M\\leftrightarrow D$, $N\\leftrightarrow E$, $P\\leftrightarrow F$.\nGóc $\\widehat{MPN}$ tương ứng với góc $\\widehat{DFE}$ nên $\\widehat{MPN}=\\widehat{DFE}$ (đúng).\nGóc $\\widehat{DEF}$ có đỉnh $E$, tương ứng với góc $\\widehat{MNP}$ chứ không phải $\\widehat{MPN}$ (sai).\nGóc $\\widehat{NMP}$ tương ứng với góc $\\widehat{EDF}$ chứ không phải $\\widehat{FED}$ (sai).\nGóc $\\widehat{PMN}$ tương ứng với góc $\\widehat{FDE}$ chứ không phải $\\widehat{EFD}$ (sai).\n\nChọn A."
+ },
+ {
+  "ma_cau": "HHC015167",
+  "loai": "tu_luan",
+  "de": "Cho $\\triangle ABC$ vuông tại $A$ ($AB>AC$). Tia phân giác của góc $ACB$ cắt cạnh $AB$ tại $D$. Trên cạnh $BC$ lấy điểm $E$ sao cho $CE=CA$.\na) Chứng minh $DE\\perp BC$.\nb) Vẽ đường thẳng $d$ vuông góc với $AC$ tại $C$. Qua $A$ vẽ đường thẳng song song với $CD$ cắt $d$ tại $M$. Chứng minh $AM=CD$.\nc) Qua $B$ vẽ đường thẳng vuông góc với $CD$ tại $N$ cắt $AC$ tại $K$. Chứng minh $KE\\perp BC$ và ba điểm $K,D,E$ thẳng hàng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhờ tia phân giác $CD$ và $CE=CA$ ta có $\\triangle ACD=\\triangle ECD$, từ đó ý a); ý c) cần thêm $CK=CB$ để chứng minh $\\triangle CEK=\\triangle CAB$.\n\n**Bước 1.** Ý a) Chứng minh $\\triangle ACD=\\triangle ECD$ theo c.g.c, suy ra góc tại $E$ bằng góc vuông tại $A$.\n\n**Bước 2.** Ý b) Chứng minh $\\triangle ACD=\\triangle CAM$ theo g.c.g với cạnh chung $AC$ và hai góc vuông.\n\n**Bước 3.** Ý c) Chứng minh $\\triangle CNB=\\triangle CNK$ theo g.c.g để có $CB=CK$.\n\n**Bước 4.** Ý c) Chứng minh $\\triangle CEK=\\triangle CAB$ theo c.g.c để có $KE\\perp BC$.\n\n**Bước 5.** Ý c) Dùng tính chất qua một điểm chỉ có một đường thẳng vuông góc với $BC$ để kết luận $K$, $D$, $E$ thẳng hàng.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle ACD$ và $\\triangle ECD$ có:\n$CA=CE$ (gt)\n$\\widehat{ACD}=\\widehat{ECD}$ ($CD$ là tia phân giác của góc $ACB$)\n$CD$ là cạnh chung\nnên $\\triangle ACD=\\triangle ECD$ (c.g.c).\nSuy ra $\\widehat{CED}=\\widehat{CAD}$ (hai góc tương ứng).\nMà $\\widehat{CAD}=90^\\circ$ ($\\triangle ABC$ vuông tại $A$, $D$ thuộc $AB$)\nnên $\\widehat{CED}=90^\\circ$.\nVậy $DE\\perp BC$.\n\nb) Vì $AB\\perp AC$ (gt) nên $\\widehat{CAD}=90^\\circ$.\nVì $d\\perp AC$ tại $C$ nên $\\widehat{ACM}=90^\\circ$.\nVì $AM\\parallel CD$ nên $\\widehat{ACD}=\\widehat{CAM}$ (hai góc so le trong).\nXét $\\triangle ACD$ và $\\triangle CAM$ có:\n$\\widehat{CAD}=\\widehat{ACM}=90^\\circ$ (cmt)\n$AC$ là cạnh chung\n$\\widehat{ACD}=\\widehat{CAM}$ (cmt)\nnên $\\triangle ACD=\\triangle CAM$ (g.c.g).\nSuy ra $CD=AM$ (hai cạnh tương ứng).\n\nc) Vì $N$ thuộc tia $CD$ và $K$ thuộc tia $CA$ nên $\\widehat{NCK}=\\widehat{DCA}$.\nMà $\\widehat{DCA}=\\widehat{DCB}=\\widehat{NCB}$ ($CD$ là tia phân giác của góc $ACB$)\nnên $\\widehat{NCK}=\\widehat{NCB}$.\nXét $\\triangle CNB$ và $\\triangle CNK$ có:\n$\\widehat{NCB}=\\widehat{NCK}$ (cmt)\n$CN$ là cạnh chung\n$\\widehat{CNB}=\\widehat{CNK}=90^\\circ$ ($BK\\perp CD$ tại $N$)\nnên $\\triangle CNB=\\triangle CNK$ (g.c.g).\nSuy ra $CB=CK$ (hai cạnh tương ứng).\nVì $E$ thuộc tia $CB$ và $K$ thuộc tia $CA$ nên $\\widehat{ECK}=\\widehat{BCA}$.\nXét $\\triangle CEK$ và $\\triangle CAB$ có:\n$CE=CA$ (gt)\n$\\widehat{ECK}=\\widehat{ACB}$ (cmt)\n$CK=CB$ (cmt)\nnên $\\triangle CEK=\\triangle CAB$ (c.g.c).\nSuy ra $\\widehat{CEK}=\\widehat{CAB}=90^\\circ$ (hai góc tương ứng).\nVậy $KE\\perp BC$.\nTa có $DE\\perp BC$ (cmt a) và $KE\\perp BC$ tại $E$.\nQua điểm $E$ chỉ có một đường thẳng vuông góc với $BC$.\nVậy ba điểm $K$, $D$, $E$ thẳng hàng."
+ },
+ {
+  "ma_cau": "HHC015110",
+  "loai": "tu_luan",
+  "de": "Cho tam giác $ABC$, kẻ $BD\\perp AC$; $CE\\perp AB$. Trên tia đối của tia $BD$ lấy điểm $H$ sao cho $BH=AC$; trên tia đối của tia $CE$ lấy điểm $K$ sao cho $CK=AB$. Chứng minh rằng $AH=AK$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chứng minh $\\triangle ABH=\\triangle KCA$ theo c.g.c, trong đó phải chứng minh hai góc $\\widehat{ABH}$ và $\\widehat{ACK}$ bằng nhau.\n\n**Bước 1.** Ghi hai cặp cạnh bằng nhau $BH=CA$ và $AB=KC$ từ đề bài.\n\n**Bước 2.** Chứng minh $\\widehat{ABD}=\\widehat{ACE}$ bằng các tam giác vuông $ABD$ và $ACE$ có chung góc ở $A$.\n\n**Bước 3.** Dùng hai góc kề bù để suy ra $\\widehat{ABH}=\\widehat{ACK}$ rồi kết luận $AH=KA$.\n\n**Phần 2. Trình bày**\n\n$\\widehat{ABD}=\\widehat{ACE}$ vì:\nnếu $\\widehat{BAC}$ nhọn thì $\\widehat{ABD}=90^\\circ-\\widehat{BAC}$ ($\\triangle ABD$ vuông tại $D$)\nvà $\\widehat{ACE}=90^\\circ-\\widehat{BAC}$ ($\\triangle ACE$ vuông tại $E$);\nnếu $\\widehat{BAC}$ tù thì $\\widehat{ABD}=\\widehat{BAC}-90^\\circ=\\widehat{ACE}$ (tính tương tự, góc ngoài tại $A$).\n$\\widehat{ABH}+\\widehat{ABD}=180^\\circ$ (hai góc kề bù, $H$ thuộc tia đối của tia $BD$).\n$\\widehat{ACK}+\\widehat{ACE}=180^\\circ$ (hai góc kề bù, $K$ thuộc tia đối của tia $CE$).\nSuy ra $\\widehat{ABH}=\\widehat{ACK}$.\nXét $\\triangle ABH$ và $\\triangle KCA$ có:\n$AB=KC$ (gt);\n$\\widehat{ABH}=\\widehat{KCA}$ (cmt);\n$BH=CA$ (gt)\nnên $\\triangle ABH=\\triangle KCA$ (c.g.c).\nSuy ra $AH=KA$ (hai cạnh tương ứng).\nVậy $AH=AK$."
+ },
+ {
+  "ma_cau": "HHC002912",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC=\\triangle MNI$. Khẳng định nào dưới đây là đúng?",
+  "lua_chon": [
+   "$AC=MN$.",
+   "$BC=MN$.",
+   "$\\widehat{B}=\\widehat{I}$.",
+   "$\\widehat{A}=\\widehat{M}$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tam giác bằng nhau thì các đỉnh viết cùng vị trí là các đỉnh tương ứng, các cạnh và các góc tương ứng bằng nhau.\n\n**Bước 1.** Ghép các đỉnh tương ứng theo đúng thứ tự viết trong kí hiệu $\\triangle ABC=\\triangle MNI$.\n\n**Bước 2.** Từ các cặp đỉnh tương ứng, suy ra các cặp cạnh tương ứng và các cặp góc tương ứng.\n\n**Bước 3.** Đối chiếu từng phương án với các cặp vừa lập để tìm khẳng định đúng.\n\n**Chú ý:** cạnh tương ứng là cạnh nối hai đỉnh tương ứng, nên phải ghép cả hai đầu mút.\n\n**Phần 2. Trình bày**\n\nVì $\\triangle ABC=\\triangle MNI$ nên các đỉnh tương ứng là $A$ và $M$, $B$ và $N$, $C$ và $I$.\n\nDo đó $AB=MN$, $BC=NI$, $AC=MI$ và $\\widehat{A}=\\widehat{M}$, $\\widehat{B}=\\widehat{N}$, $\\widehat{C}=\\widehat{I}$.\n\nVậy khẳng định đúng là $\\widehat{A}=\\widehat{M}$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "HHC015090",
+  "loai": "trac_nghiem",
+  "de": "Cho $ABC$ là tam giác vuông sao cho $\\widehat{A}>\\widehat{B}>\\widehat{C}$. Câu nào dưới đây là SAI?",
+  "lua_chon": [
+   "$\\widehat{A}=90^\\circ$.",
+   "$\\widehat{B}>45^\\circ$.",
+   "$\\widehat{C}<45^\\circ$.",
+   "$\\widehat{B}+\\widehat{C}>\\widehat{A}$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tam giác vuông có một góc $90^\\circ$ và hai góc nhọn có tổng $90^\\circ$.\n\n**Bước 1.** Vì $\\widehat{A}$ lớn nhất nên $\\widehat{A}$ là góc vuông.\n\n**Bước 2.** Dùng tổng hai góc nhọn bằng $90^\\circ$ và $\\widehat{B}>\\widehat{C}$ để so sánh với $45^\\circ$.\n\n**Bước 3.** So sánh $\\widehat{B}+\\widehat{C}$ với $\\widehat{A}$ để tìm khẳng định sai.\n\n**Phần 2. Trình bày**\n\nVì $ABC$ vuông và $\\widehat{A}$ là góc lớn nhất nên $\\widehat{A}=90^\\circ$ ($A$ đúng).\n\n$\\widehat{B}+\\widehat{C}=90^\\circ$ (tổng hai góc nhọn của tam giác vuông).\n\nMà $\\widehat{B}>\\widehat{C}$ nên $\\widehat{B}>45^\\circ$ và $\\widehat{C}<45^\\circ$ ($B, C$ đúng).\n\n$\\widehat{B}+\\widehat{C}=90^\\circ=\\widehat{A}$ nên khẳng định $\\widehat{B}+\\widehat{C}>\\widehat{A}$ sai.\n\nChọn D."
+ },
+ {
+  "ma_cau": "HHC015094",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC$ và $\\triangle MNP$ có $AB=MN$, $AC=NP$, $\\widehat{CAB}=\\widehat{MNP}$. Cách viết nào dưới đây đúng?",
+  "lua_chon": [
+   "$\\triangle ABC=\\triangle NMP$ (g.c.g).",
+   "$\\triangle ABC=\\triangle MNP$ (c.g.c).",
+   "$\\triangle ABC=\\triangle NMP$ (c.g.c).",
+   "$\\triangle ABC=\\triangle MNP$ (g.c.g)."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** góc bằng nhau nằm giữa hai cạnh bằng nhau thì là trường hợp cạnh – góc – cạnh.\n\n**Bước 1.** Xác định góc $\\widehat{CAB}$ ở đỉnh $A$ nằm giữa hai cạnh $AB$, $AC$.\n\n**Bước 2.** Xác định góc $\\widehat{MNP}$ ở đỉnh $N$ nằm giữa hai cạnh $NM$ và $NP$.\n\n**Bước 3.** Suy ra $A$ ứng với $N$, rồi $B$ ứng với $M$ và $C$ ứng với $P$.\n\n**Phần 2. Trình bày**\n\nXét $\\triangle ABC$ và $\\triangle NMP$ có:\n\n$AB=NM$ (gt);\n\n$\\widehat{CAB}=\\widehat{MNP}$ (gt), đây là góc xen giữa hai cạnh;\n\n$AC=NP$ (gt)\n\nnên $\\triangle ABC=\\triangle NMP$ (c.g.c).\n\nChọn C."
+ },
+ {
+  "ma_cau": "HHC015150",
+  "loai": "tu_luan",
+  "de": "Cho $\\triangle ABC$ cân tại $A$. Trên cạnh $BC$ lấy hai điểm $D,E$ sao cho $BD=CE<\\dfrac{BC}{2}$. Qua $D$ kẻ đường thẳng vuông góc với $BC$, cắt $AB$ tại $M$. Qua $E$ kẻ đường thẳng vuông góc với $BC$, cắt $AC$ tại $N$. Chứng minh:\na) $DM=EN$.\nb) $EM=DN$.\nc) $\\triangle ADE$ cân.\nd) $MN\\parallel BC$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tam giác cân cho hai góc ở đáy bằng nhau, cùng với $BD=CE$ và góc vuông cho các cặp tam giác bằng nhau.\n\n**Bước 1.** Chứng minh $\\triangle BDM=\\triangle CEN$ theo trường hợp cạnh góc vuông – góc nhọn để có $DM=EN$.\n\n**Bước 2.** Dùng c.g.c cho $\\triangle MDE=\\triangle NED$ và $\\triangle ABD=\\triangle ACE$ để được ý b) và c).\n\n**Bước 3.** Chứng minh $AM=AN$ nên tam giác $AMN$ cân và dùng góc đồng vị để có $MN\\parallel BC$.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle BDM$ và $\\triangle CEN$ có:\n$\\widehat{BDM}=\\widehat{CEN}=90^\\circ$ (gt);\n$BD=CE$ (gt);\n$\\widehat{B}=\\widehat{C}$ ($\\triangle ABC$ cân tại $A$)\nnên $\\triangle BDM=\\triangle CEN$ (g.c.g).\nSuy ra $DM=EN$ (hai cạnh tương ứng) và $BM=CN$.\n\nb) Xét $\\triangle MDE$ và $\\triangle NED$ có:\n$MD=NE$ (cmt);\n$\\widehat{MDE}=\\widehat{NED}=90^\\circ$ (gt);\n$DE$ chung\nnên $\\triangle MDE=\\triangle NED$ (c.g.c).\nSuy ra $EM=DN$ (hai cạnh tương ứng).\n\nc) Xét $\\triangle ABD$ và $\\triangle ACE$ có:\n$AB=AC$ ($\\triangle ABC$ cân tại $A$);\n$\\widehat{B}=\\widehat{C}$ ($\\triangle ABC$ cân tại $A$);\n$BD=CE$ (gt)\nnên $\\triangle ABD=\\triangle ACE$ (c.g.c).\nSuy ra $AD=AE$ (hai cạnh tương ứng).\nVậy $\\triangle ADE$ cân tại $A$.\n\nd) $AM=AB-BM$ và $AN=AC-CN$\nmà $AB=AC$ (gt), $BM=CN$ (cmt)\nnên $AM=AN$.\nDo đó $\\triangle AMN$ cân tại $A$, suy ra $\\widehat{AMN}=\\dfrac{180^\\circ-\\widehat{A}}{2}$ (tính chất tam giác cân).\nTương tự $\\widehat{ABC}=\\dfrac{180^\\circ-\\widehat{A}}{2}$ (tính chất tam giác cân).\nNên $\\widehat{AMN}=\\widehat{ABC}$.\nHai góc này ở vị trí đồng vị nên $MN\\parallel BC$."
+ },
+ {
+  "ma_cau": "HHC015119",
+  "loai": "tu_luan",
+  "de": "Cho $\\triangle ABC$ cân tại $A$. Trên tia đối của các tia $BC$ và $CD$ lấy thứ tự điểm $D$ và $E$ sao cho $BD=CE$.\na) Chứng minh $\\triangle ADE$ cân.\nb) Gọi $M$ là trung điểm của $BC$. Chứng minh $AM$ là tia phân giác của $\\widehat{DAE}$.\nc) Kẻ $BH$, $CK$ theo thứ tự vuông góc với $AD$ và $AE$ ($H\\in AD$, $K\\in AE$). Chứng minh $BH=CK$.\nd) Chứng minh ba đường thẳng $AM$, $BH$, $CK$ cùng đi qua một điểm.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai góc đáy của tam giác cân bằng nhau nên hai góc kề bù với chúng cũng bằng nhau, từ đó có $\\triangle ABD=\\triangle ACE$.\n\n**Bước 1.** Ý a và c: chứng minh $\\triangle ABD=\\triangle ACE$ theo c.g.c rồi suy ra $AD=AE$ và $\\widehat{ADB}=\\widehat{AEC}$.\n\n**Bước 2.** Ý b: chứng minh $\\triangle ADM=\\triangle AEM$ theo c.c.c để có hai góc ở $A$ bằng nhau.\n\n**Bước 3.** Ý d: gọi $O$ là giao điểm của $BH$ và $CK$, chứng minh $OB=OC$; rồi chứng minh $AM\\perp BC$ và $OM\\perp BC$ (c.c.c) nên $A$, $M$, $O$ thẳng hàng theo tiên đề Ơ-clit.\n\n**Phần 2. Trình bày**\n\na) $\\widehat{ABC}=\\widehat{ACB}$ ($\\triangle ABC$ cân tại $A$).\n$\\widehat{ABD}=180^\\circ-\\widehat{ABC}$ (hai góc kề bù);\n$\\widehat{ACE}=180^\\circ-\\widehat{ACB}$ (hai góc kề bù).\nSuy ra $\\widehat{ABD}=\\widehat{ACE}$.\nXét $\\triangle ABD$ và $\\triangle ACE$ có:\n$AB=AC$ ($\\triangle ABC$ cân tại $A$);\n$\\widehat{ABD}=\\widehat{ACE}$ (cmt);\n$BD=CE$ (gt)\nnên $\\triangle ABD=\\triangle ACE$ (c.g.c).\nSuy ra $AD=AE$ (hai cạnh tương ứng).\nVậy $\\triangle ADE$ cân tại $A$.\n\nb) Các điểm xếp theo thứ tự $D$, $B$, $M$, $C$, $E$ nên $MD=MB+BD$ và $ME=MC+CE$.\nMà $MB=MC$ ($M$ là trung điểm của $BC$), $BD=CE$ (gt) nên $MD=ME$.\nXét $\\triangle ADM$ và $\\triangle AEM$ có:\n$AD=AE$ (cmt);\n$MD=ME$ (cmt);\n$AM$ chung\nnên $\\triangle ADM=\\triangle AEM$ (c.c.c).\nSuy ra $\\widehat{DAM}=\\widehat{EAM}$ (hai góc tương ứng).\n$M$ nằm giữa $D$ và $E$ nên tia $AM$ nằm giữa hai tia $AD$, $AE$.\nVậy $AM$ là tia phân giác của $\\widehat{DAE}$.\n\nc) $\\widehat{ADB}=\\widehat{AEC}$ (hai góc tương ứng của $\\triangle ABD=\\triangle ACE$).\n$H$ thuộc tia $DA$, $K$ thuộc tia $EA$ nên $\\widehat{BDH}=\\widehat{CEK}$.\nXét $\\triangle BHD$ và $\\triangle CKE$ có:\n$\\widehat{BHD}=\\widehat{CKE}=90^\\circ$ (gt);\n$BD=CE$ (gt);\n$\\widehat{BDH}=\\widehat{CEK}$ (cmt)\nnên $\\triangle BHD=\\triangle CKE$ (cạnh huyền – góc nhọn).\nSuy ra $BH=CK$ và $\\widehat{HBD}=\\widehat{KCE}$ (hai cạnh, hai góc tương ứng).\n\nd) Gọi $O$ là giao điểm của $BH$ và $CK$ ($O$ nằm ngoài tam giác, ở phía bên kia $BC$ so với $A$).\n$\\widehat{OBC}=\\widehat{HBD}$ (hai góc đối đỉnh);\n$\\widehat{OCB}=\\widehat{KCE}$ (hai góc đối đỉnh);\n$\\widehat{HBD}=\\widehat{KCE}$ (cmt).\nSuy ra $\\widehat{OBC}=\\widehat{OCB}$ nên $\\triangle OBC$ cân tại $O$, $OB=OC$.\n$M$ là trung điểm của $BC$ nên $MB=MC$ (định nghĩa trung điểm).\nXét $\\triangle ABM$ và $\\triangle ACM$ có:\n$AB=AC$ ($\\triangle ABC$ cân tại $A$);\n$MB=MC$ (cmt);\n$AM$ chung\nnên $\\triangle ABM=\\triangle ACM$ (c.c.c).\nSuy ra $\\widehat{AMB}=\\widehat{AMC}$ (hai góc tương ứng).\nMà $\\widehat{AMB}+\\widehat{AMC}=180^\\circ$ (hai góc kề bù)\nnên $\\widehat{AMB}=90^\\circ$, tức $AM\\perp BC$.\nVì $O$ nằm khác phía $A$ đối với $BC$ nên $O$ không thuộc $BC$, do đó $O\\ne M$.\nXét $\\triangle OBM$ và $\\triangle OCM$ có:\n$OB=OC$ (cmt);\n$MB=MC$ (cmt);\n$OM$ chung\nnên $\\triangle OBM=\\triangle OCM$ (c.c.c).\nSuy ra $\\widehat{OMB}=\\widehat{OMC}$ (hai góc tương ứng).\nMà $\\widehat{OMB}+\\widehat{OMC}=180^\\circ$ (hai góc kề bù)\nnên $\\widehat{OMB}=90^\\circ$, tức $OM\\perp BC$.\nVì $AM\\perp BC$ và $OM\\perp BC$ nên $AM\\parallel OM$ (cùng vuông góc với $BC$).\nHai đường thẳng $AM$ và $OM$ cùng đi qua $M$ nên trùng nhau (tiên đề Ơ-clit).\nDo đó $O$ thuộc đường thẳng $AM$.\nVậy ba đường thẳng $AM$, $BH$, $CK$ cùng đi qua điểm $O$."
+ },
+ {
+  "ma_cau": "HHC021134",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC=\\triangle MNP$ có $AB=5$ cm, $MP=7$ cm và chu vi $\\triangle ABC$ là $22$ cm. Tính độ dài cạnh $NP$ và $BC$.",
+  "lua_chon": [
+   "$NP=BC=9$ cm",
+   "$NP=BC=11$ cm",
+   "$NP=BC=10$ cm",
+   "$NP=9$ cm, $BC=10$ cm"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tam giác bằng nhau thì các cạnh tương ứng bằng nhau, nên chu vi của chúng bằng nhau và từ chu vi tìm được cạnh còn thiếu.\n\n**Bước 1.** Viết các cặp cạnh tương ứng theo thứ tự đỉnh của $\\triangle ABC=\\triangle MNP$.\n\n**Bước 2.** Từ $MP$ suy ra cạnh tương ứng của $\\triangle ABC$ rồi lập phương trình chu vi.\n\n**Bước 3.** Tìm $BC$, sau đó suy ra $NP$ nhờ hai cạnh tương ứng bằng nhau và đối chiếu các phương án.\n\n**Chú ý:** phương án D sai vì $NP$ và $BC$ là hai cạnh tương ứng nên luôn bằng nhau.\n\n**Phần 2. Trình bày**\n\nVì $\\triangle ABC=\\triangle MNP$ nên $AC=MP$ và $BC=NP$ (hai cạnh tương ứng)\n\nMà $MP=7$ cm (gt)\n\nnên $AC=7$ cm.\n\nChu vi $\\triangle ABC$ là $AB+AC+BC=22$ cm (gt)\n\n$5+7+BC=22$\n\n$BC=22-5-7=10$ (cm)\n\nMà $NP=BC$ nên $NP=10$ cm.\n\nVậy $NP=BC=10$ cm.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC002947",
+  "loai": "trac_nghiem",
+  "de": "Điền cụm từ thích hợp vào dấu $\\dots$\n\"Qua một điểm nằm ngoài một đường thẳng, $\\dots$ đường thẳng song song với đường thẳng đó\".",
+  "lua_chon": [
+   "có vô số.",
+   "có ba.",
+   "có hai.",
+   "chỉ có một."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là nội dung tiên đề Euclid về đường thẳng song song.\n\n**Bước 1.** Nhớ lại phát biểu của tiên đề Euclid: qua điểm ngoài đường thẳng thì có bao nhiêu đường thẳng song song.\n\n**Bước 2.** Loại các phương án nói \"vô số\", \"hai\", \"ba\" đường thẳng.\n\n**Bước 3.** Chọn cụm từ khớp đúng với nội dung tiên đề.\n\n**Phần 2. Trình bày**\n\nTheo tiên đề Euclid: qua một điểm nằm ngoài một đường thẳng, chỉ có một đường thẳng song song với đường thẳng đó.\n\nChọn D."
+ },
+ {
+  "ma_cau": "HHC015088",
+  "loai": "tu_luan",
+  "de": "Cho tam giác $ABC$ có $AB=AC$, lấy $M$ là trung điểm của $BC$.\na) Chứng minh $\\triangle ABM=\\triangle ACM$.\nb) Kẻ $ME\\perp AB$ tại $E$, kẻ $MF\\perp AC$ tại $F$. Chứng minh $AE=AF$.\nc) $AM$ cắt $EF$ tại $K$. Chứng minh $AK\\perp EF$.\nd) Chứng minh $EF\\parallel BC$.\ne) Từ $C$ kẻ đường thẳng song song với $AM$ cắt tia $BA$ tại $D$. Chứng minh $A$ là trung điểm của $BD$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ $\\triangle ABM=\\triangle ACM$ suy ra $AM$ là phân giác của góc $A$ và vuông góc với $BC$, rồi dùng tính chất đó cho các ý sau.\n\n**Bước 1.** Ý a) Dùng $AB=AC$, $MB=MC$ và cạnh chung $AM$ (c.c.c) để có hai tam giác bằng nhau.\n\n**Bước 2.** Ý b) c) Chứng minh $\\triangle AEM=\\triangle AFM$ rồi $\\triangle AEK=\\triangle AFK$ để có $AE=AF$ và $AK\\perp EF$.\n\n**Bước 3.** Ý d) Cùng vuông góc với $AM$ nên $EF\\parallel BC$.\n\n**Bước 4.** Ý e) Dùng hai góc đồng vị và so le trong với $AM\\parallel CD$ để chứng minh tam giác $ACD$ cân tại $A$.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle ABM$ và $\\triangle ACM$ có:\n\n$AB=AC$ (gt)\n\n$MB=MC$ ($M$ là trung điểm của $BC$)\n\n$AM$ là cạnh chung\n\nDo đó $\\triangle ABM=\\triangle ACM$ (c.c.c).\n\nSuy ra $\\widehat{BAM}=\\widehat{CAM}$ và $\\widehat{AMB}=\\widehat{AMC}$ (hai góc tương ứng).\n\nMà $\\widehat{AMB}+\\widehat{AMC}=180^\\circ$ (hai góc kề bù) nên $\\widehat{AMB}=\\widehat{AMC}=90^\\circ$, tức $AM\\perp BC$.\n\nb) Xét $\\triangle AEM$ và $\\triangle AFM$ có:\n\n$\\widehat{AEM}=\\widehat{AFM}=90^\\circ$ (gt)\n\n$AM$ là cạnh chung\n\n$\\widehat{EAM}=\\widehat{FAM}$ (chứng minh trên)\n\nDo đó $\\triangle AEM=\\triangle AFM$ (cạnh huyền - góc nhọn).\n\nSuy ra $AE=AF$ (hai cạnh tương ứng).\n\nc) Xét $\\triangle AEK$ và $\\triangle AFK$ có:\n\n$AE=AF$ (chứng minh trên)\n\n$\\widehat{EAK}=\\widehat{FAK}$ (chứng minh trên)\n\n$AK$ là cạnh chung\n\nDo đó $\\triangle AEK=\\triangle AFK$ (c.g.c).\n\nSuy ra $\\widehat{AKE}=\\widehat{AKF}$ (hai góc tương ứng).\n\nMà $\\widehat{AKE}+\\widehat{AKF}=180^\\circ$ (hai góc kề bù) nên $\\widehat{AKE}=\\widehat{AKF}=90^\\circ$.\n\nVậy $AK\\perp EF$.\n\nd) Ta có $AM\\perp BC$ (chứng minh ở a) và $AM\\perp EF$ (chứng minh ở c).\n\nVậy $EF\\parallel BC$ (cùng vuông góc với $AM$).\n\ne) Vì $AM\\parallel CD$ nên:\n\n$\\widehat{ADC}=\\widehat{BAM}$ (hai góc đồng vị)\n\n$\\widehat{ACD}=\\widehat{CAM}$ (hai góc so le trong)\n\nMà $\\widehat{BAM}=\\widehat{CAM}$ (chứng minh ở a) nên $\\widehat{ADC}=\\widehat{ACD}$.\n\nSuy ra $\\triangle ACD$ cân tại $A$, do đó $AD=AC$.\n\nMà $AC=AB$ (gt) nên $AD=AB$.\n\nLại có $D$ thuộc tia $BA$ và $A$ nằm giữa $B$ và $D$ nên $A$ là trung điểm của $BD$."
+ },
+ {
+  "ma_cau": "HHC002935",
+  "loai": "trac_nghiem",
+  "de": "Chọn phát biểu đúng",
+  "lua_chon": [
+   "Hai tam giác bằng nhau là hai tam giác có các góc bằng nhau.",
+   "Hai tam giác bằng nhau thì có các cạnh bằng nhau.",
+   "Hai tam giác có các góc tương ứng bằng nhau, các cạnh tương ứng bằng nhau thì hai tam giác đó bằng nhau.",
+   "Hai tam giác bằng nhau là hai tam giác có các cạnh bằng nhau và có các góc bằng nhau."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tam giác bằng nhau khi có ba cặp cạnh tương ứng bằng nhau và ba cặp góc tương ứng bằng nhau, cần cả hai điều kiện cùng lúc.\n\n**Bước 1.** Nhớ lại định nghĩa hai tam giác bằng nhau trong SGK, để ý chữ \"tương ứng\".\n\n**Bước 2.** Loại phương án chỉ nhắc tới góc hoặc chỉ nhắc tới cạnh mà thiếu điều kiện còn lại.\n\n**Bước 3.** Kiểm tra phương án nói đủ cả cạnh và góc, đồng thời có chữ \"tương ứng\".\n\n**Chú ý:** hai tam giác có các góc bằng nhau chưa chắc bằng nhau vì có thể có kích thước khác nhau.\n\n**Phần 2. Trình bày**\n\n$A$ sai vì hai tam giác có ba góc bằng nhau chưa chắc bằng nhau (cạnh có thể không bằng nhau).\n\n$B$ và $D$ không nêu các cặp cạnh, cặp góc là các cặp tương ứng, chưa đúng định nghĩa.\n\n$C$ nêu đủ các góc tương ứng bằng nhau và các cạnh tương ứng bằng nhau thì hai tam giác bằng nhau nên $C$ đúng (định nghĩa hai tam giác bằng nhau).\n\nChọn C."
+ },
+ {
+  "ma_cau": "HHC002956",
+  "loai": "tu_luan",
+  "de": "Cho $\\triangle ABC$ vuông tại $A$. Vẽ $BD$ là tia phân giác của $\\widehat{ABC}$ ($D\\in AC$). Kẻ $DE$ vuông góc với $BC$ ($E\\in BC$).\na) Chứng minh $\\triangle ABD=\\triangle EBD$.\nb) Tia $BA$ cắt tia $ED$ tại điểm $Q$. Chứng minh $DQ=DC$.\nc) Lấy điểm $M$ là trung điểm của đoạn thẳng $QC$. Chứng minh ba điểm $B$, $D$, $M$ thẳng hàng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a) dùng trường hợp bằng nhau của tam giác vuông (cạnh huyền - góc nhọn); ý b) lại tìm một cặp tam giác bằng nhau chứa $DQ$ và $DC$; ý c) chứng minh $BM$ cũng là tia phân giác của góc $\\widehat{ABC}$.\n\n**Bước 1.** Ý a): hai tam giác $ABD$ và $EBD$ đều là tam giác vuông có chung cạnh huyền $BD$, tìm cặp góc nhọn bằng nhau nhờ tia phân giác.\n\n**Bước 2.** Ý b): từ ý a) suy ra $DA=DE$; xét hai tam giác vuông $ADQ$ và $EDC$ và dùng cặp góc đối đỉnh tại $D$.\n\n**Bước 3.** Ý c): từ hai cặp tam giác bằng nhau suy ra $BQ=BC$ (cộng hai đoạn thẳng).\n\n**Bước 4.** Ý c): chứng minh $\\triangle BQM=\\triangle BCM$ để suy ra $BM$ là tia phân giác của $\\widehat{QBC}$, rồi so với tia phân giác $BD$.\n\n**Chú ý:** mỗi góc chỉ có đúng một tia phân giác, nên hai tia phân giác của cùng một góc thì trùng nhau.\n\n**Phần 2. Trình bày**\n\na) Xét hai tam giác vuông $\\triangle ABD$ (vuông tại $A$) và $\\triangle EBD$ (vuông tại $E$) có:\n\n$BD$ là cạnh huyền chung\n\n$\\widehat{ABD}=\\widehat{EBD}$ (vì $BD$ là tia phân giác của $\\widehat{ABC}$)\n\nDo đó $\\triangle ABD=\\triangle EBD$ (cạnh huyền - góc nhọn).\n\nb) Vì $\\triangle ABD=\\triangle EBD$ nên $DA=DE$ và $BA=BE$ (hai cạnh tương ứng).\n\nVì $BA\\perp AC$ và $Q$ nằm trên tia $BA$ nên $\\widehat{DAQ}=90^\\circ$, còn $DE\\perp BC$ nên $\\widehat{DEC}=90^\\circ$.\n\nXét $\\triangle ADQ$ và $\\triangle EDC$ có:\n\n$\\widehat{DAQ}=\\widehat{DEC}=90^\\circ$\n\n$DA=DE$ (chứng minh trên)\n\n$\\widehat{ADQ}=\\widehat{EDC}$ (hai góc đối đỉnh)\n\nDo đó $\\triangle ADQ=\\triangle EDC$ (g.c.g).\n\nSuy ra $DQ=DC$ (hai cạnh tương ứng).\n\nc) Vì $\\triangle ADQ=\\triangle EDC$ nên $AQ=EC$ (hai cạnh tương ứng).\n\nVì $A$ nằm giữa $B$ và $Q$, $E$ nằm giữa $B$ và $C$ nên $BQ=BA+AQ=BE+EC=BC$.\n\nXét $\\triangle BQM$ và $\\triangle BCM$ có:\n\n$BQ=BC$ (chứng minh trên)\n\n$QM=CM$ ($M$ là trung điểm của $QC$)\n\n$BM$ là cạnh chung\n\nDo đó $\\triangle BQM=\\triangle BCM$ (c.c.c).\n\nSuy ra $\\widehat{QBM}=\\widehat{CBM}$ (hai góc tương ứng), nên $BM$ là tia phân giác của $\\widehat{QBC}$, tức là của $\\widehat{ABC}$ (vì tia $BQ$ trùng tia $BA$).\n\nMà $BD$ cũng là tia phân giác của $\\widehat{ABC}$ (gt).\n\nDo đó hai tia $BM$ và $BD$ trùng nhau (mỗi góc chỉ có một tia phân giác).\n\nVậy ba điểm $B$, $D$, $M$ thẳng hàng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC021141",
+  "loai": "tu_luan",
+  "de": "Cho tam giác $ABC$ vuông tại $A$ và tam giác $DEF$ vuông tại $D$, có $AB=DE=6$ cm, $BC=EF=10$ cm. Trong mỗi ý a), b), c), d), chọn Đúng hoặc Sai.\na) Hai tam giác $ABC$ và $DEF$ bằng nhau theo trường hợp cạnh huyền - cạnh góc vuông.\nb) Cạnh $AC$ tương ứng với cạnh $EF$.\nc) Góc $ABC$ bằng góc $DEF$.\nd) $AC=DF$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác định cạnh huyền và cạnh góc vuông của mỗi tam giác để chọn trường hợp bằng nhau của tam giác vuông, rồi suy ra các cặp cạnh, góc tương ứng.\n\n**Bước 1.** Ý a: xác định góc vuông ở đỉnh nào để biết cạnh huyền, cạnh góc vuông, rồi đối chiếu với các trường hợp bằng nhau của tam giác vuông.\n\n**Bước 2.** Ý b: viết ba cặp đỉnh tương ứng theo đúng thứ tự trong kí hiệu hai tam giác bằng nhau để tìm cạnh tương ứng với $AC$.\n\n**Bước 3.** Ý c: góc ở đỉnh $B$ tương ứng với góc ở đỉnh nào của tam giác kia.\n\n**Bước 4.** Ý d: hai cạnh tương ứng của hai tam giác bằng nhau thì bằng nhau.\n\n**Phần 2. Trình bày**\n\na) Đúng, vì $\\triangle ABC$ vuông tại $A$ nên $BC$ là cạnh huyền, $AB$ là cạnh góc vuông.\n$\\triangle DEF$ vuông tại $D$ nên $EF$ là cạnh huyền, $DE$ là cạnh góc vuông.\nXét $\\triangle ABC$ và $\\triangle DEF$ có:\n$\\widehat{A}=\\widehat{D}=90^\\circ$ (gt);\n$BC=EF$ (gt);\n$AB=DE$ (gt)\nnên $\\triangle ABC=\\triangle DEF$ (ch - cgv).\n\nb) Sai, vì từ $\\triangle ABC=\\triangle DEF$ (cmt) ta có các đỉnh tương ứng là $A$ và $D$, $B$ và $E$, $C$ và $F$.\nDo đó $AC$ tương ứng với $DF$ (hai cạnh tương ứng), còn $EF$ tương ứng với $BC$.\n\nc) Đúng, vì $\\triangle ABC=\\triangle DEF$ (cmt)\nnên $\\widehat{ABC}=\\widehat{DEF}$ (hai góc tương ứng).\n\nd) Đúng, vì $\\triangle ABC=\\triangle DEF$ (cmt)\nnên $AC=DF$ (hai cạnh tương ứng).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015159",
+  "loai": "tu_luan",
+  "de": "Cho tam giác $ABC$ có $AB<AC$, kẻ $AH\\perp BC$ $(H\\in BC)$, trên tia đối của tia $HA$ lấy điểm $K$ sao cho $HK=HA$. Gọi $E$ là trung điểm của cạnh $BC$.\na) Chứng minh: $\\widehat{AEH}=\\widehat{KEH}$.\nb) Trên tia đối của tia $EA$ lấy điểm $D$ sao cho $ED=EA$. Chứng minh: $\\triangle ACE=\\triangle DBE$.\nc) Chứng minh: $AC=BD=CK$.\nd) Chứng minh: $DK\\parallel BC$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $H$ là trung điểm của $AK$ và $E$ là trung điểm của $AD$ và $BC$, nên có nhiều cặp tam giác bằng nhau theo c.g.c.\n\n**Bước 1.** Dùng c.g.c cho $\\triangle AHE=\\triangle KHE$ để có $\\widehat{AEH}=\\widehat{KEH}$ và $EA=EK$.\n\n**Bước 2.** Dùng c.g.c với góc đối đỉnh cho $\\triangle ACE=\\triangle DBE$, và $\\triangle CHA=\\triangle CHK$ để có $CA=CK$.\n\n**Bước 3.** Từ $EA=ED=EK$ suy ra $\\triangle EDK$ cân, tính $\\widehat{EDK}$ bằng $\\widehat{AEH}$ để có hai góc đồng vị bằng nhau.\n\n**Phần 2. Trình bày**\n\na) $H$ không trùng $E$ (nếu $H$ trùng $E$ thì $AE$ là đường trung trực của $BC$ nên $AB=AC$, trái với $AB<AC$).\nXét $\\triangle AHE$ và $\\triangle KHE$ có:\n$HA=HK$ (gt);\n$\\widehat{AHE}=\\widehat{KHE}=90^\\circ$ ($AH\\perp BC$);\n$HE$ chung\nnên $\\triangle AHE=\\triangle KHE$ (c.g.c).\nSuy ra $\\widehat{AEH}=\\widehat{KEH}$ (hai góc tương ứng) và $EA=EK$.\n\nb) Xét $\\triangle ACE$ và $\\triangle DBE$ có:\n$EA=ED$ (gt);\n$\\widehat{AEC}=\\widehat{DEB}$ (hai góc đối đỉnh);\n$EC=EB$ ($E$ là trung điểm của $BC$)\nnên $\\triangle ACE=\\triangle DBE$ (c.g.c).\n\nc) Từ $\\triangle ACE=\\triangle DBE$ (cmt) suy ra $AC=DB$ (hai cạnh tương ứng).\nXét $\\triangle CHA$ và $\\triangle CHK$ có:\n$HA=HK$ (gt);\n$\\widehat{CHA}=\\widehat{CHK}=90^\\circ$ (gt);\n$CH$ chung\nnên $\\triangle CHA=\\triangle CHK$ (c.g.c).\nSuy ra $CA=CK$ (hai cạnh tương ứng).\nVậy $AC=BD=CK$.\n\nd) $EA=EK$ (cmt) và $EA=ED$ (gt) nên $ED=EK$.\nDo đó $\\triangle EDK$ cân tại $E$, suy ra $\\widehat{EDK}=\\dfrac{180^\\circ-\\widehat{DEK}}{2}$ (tính chất tam giác cân).\n$\\widehat{AEK}=2.\\widehat{AEH}$ (vì $\\widehat{AEH}=\\widehat{KEH}$ và $H$ nằm giữa $A$, $K$).\n$\\widehat{DEK}=180^\\circ-\\widehat{AEK}$ (hai góc kề bù, $A,E,D$ thẳng hàng).\nSuy ra $\\widehat{EDK}=\\dfrac{180^\\circ-\\left(180^\\circ-2.\\widehat{AEH}\\right)}{2}=\\widehat{AEH}$.\nHai góc $\\widehat{ADK}$ và $\\widehat{AEH}$ ở vị trí đồng vị nên $DK\\parallel EH$, tức là $DK\\parallel BC$."
+ },
+ {
+  "ma_cau": "HHC015192",
+  "loai": "tra_loi_ngan",
+  "de": "Tính số đo góc $\\widehat{BAC}$ (đơn vị độ) của $\\triangle ABC$, biết: $\\widehat{ABC}=\\widehat{BAC}=\\widehat{ACB}$",
+  "dap_an": "60",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba góc bằng nhau và tổng ba góc của tam giác bằng $180^\\circ$ nên mỗi góc bằng một phần ba của $180^\\circ$.\n\n**Bước 1.** Nhớ định lí tổng ba góc của một tam giác bằng $180^\\circ$.\n\n**Bước 2.** Thay ba góc bằng nhau bởi cùng một góc $\\widehat{BAC}$ để được một phương trình một ẩn.\n\n**Bước 3.** Chia hai vế cho $3$ để tìm số đo góc.\n\n**Phần 2. Trình bày**\n\nXét $\\triangle ABC$ có $\\widehat{ABC}+\\widehat{BAC}+\\widehat{ACB}=180^\\circ$ (tổng ba góc của tam giác).\nMà $\\widehat{ABC}=\\widehat{BAC}=\\widehat{ACB}$ (gt)\nnên $3.\\widehat{BAC}=180^\\circ$.\n$\\widehat{BAC}=180^\\circ:3=60^\\circ$\nVậy $\\widehat{BAC}=60^\\circ$."
+ },
+ {
+  "ma_cau": "HHC015096",
+  "loai": "trac_nghiem",
+  "de": "Cho các điểm $A,B,C,D,E,F,G,H$ nằm trên lưới ô vuông như hình vẽ bên ($A,B,C,D$ cùng nằm trên một đường ngang với $AB=BC=CD=1$ ô; $E,F,G,H$ nằm trên đường ngang phía trên, cách $2$ ô, với $EF=FG=GH=1$ ô; $E$ ở ngay phía trên $C$, $F$ ở ngay phía trên $D$; các đoạn đã vẽ: $AE$, $BE$, $BF$, $CE$, $CF$, $CG$, $DF$, $DG$, $DH$). Tam giác $ABE$ bằng với bao nhiêu tam giác khác có trong hình?",
+  "lua_chon": [
+   "$10$.",
+   "$9$.",
+   "$6$.",
+   "$5$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tam giác bằng $\\triangle ABE$ phải có ba cạnh bằng ba cạnh của $\\triangle ABE$: một cạnh dài $1$ ô nằm ngang, một cạnh nghiêng \"dốc\" và một cạnh nghiêng \"thoải\".\n\n**Bước 1.** Đọc độ dài ba cạnh của $\\triangle ABE$ trên lưới ô vuông.\n\n**Bước 2.** Liệt kê các đoạn nằm ngang dài $1$ ô rồi tìm đỉnh còn lại nối với hai đầu bằng đoạn dốc và đoạn thoải.\n\n**Bước 3.** Đếm các tam giác tìm được rồi trừ tam giác $ABE$.\n\n**Phần 2. Trình bày**\n\nTrên lưới: $AB=1$; $BE$ là đường chéo của hình chữ nhật có chiều rộng $1$ ô, chiều cao $2$ ô; $AE$ là đường chéo của hình vuông cạnh $2$ ô.\n\nCác tam giác có đủ ba cạnh như vậy trong hình là:\n\n$\\triangle ABE$; $\\triangle BCF$ (cạnh ngang $BC$, $CF$ dốc, $BF$ thoải); $\\triangle CDG$ (cạnh ngang $CD$, $DG$ dốc, $CG$ thoải);\n\n$\\triangle EFB$ (cạnh ngang $EF$, $BE$ dốc, $BF$ thoải); $\\triangle FGC$ (cạnh ngang $FG$, $CF$ dốc, $CG$ thoải); $\\triangle GHD$ (cạnh ngang $GH$, $DG$ dốc, $DH$ thoải).\n\nCác tam giác này đều bằng $\\triangle ABE$ (c.c.c). Có tất cả $6$ tam giác, trong đó có $\\triangle ABE$.\n\nVậy $\\triangle ABE$ bằng $6-1=5$ tam giác khác.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015052",
+  "loai": "trac_nghiem",
+  "de": "Chọn câu trả lời sai:\nHai đường thẳng $aa'$; $bb'$ cắt nhau tại $O$ và $\\widehat{aOb}=60^\\circ$. Ta có:",
+  "lua_chon": [
+   "$\\widehat{a'Ob'}=60^\\circ$",
+   "$\\widehat{aOb'}=120^\\circ$",
+   "$\\widehat{a'Ob'}=120^\\circ$",
+   "$\\widehat{a'Ob}=2.\\widehat{aOb}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đường thẳng cắt nhau tạo hai cặp góc đối đỉnh bằng nhau và các cặp góc kề bù có tổng bằng $180^\\circ$.\n\n**Bước 1.** Xác định góc đối đỉnh với $\\widehat{aOb}$ và các góc kề bù với nó.\n\n**Bước 2.** Tính số đo từng góc trong bốn phương án dựa vào $\\widehat{aOb}=60^\\circ$.\n\n**Bước 3.** Chọn phương án có số đo không khớp với kết quả vừa tính vì đề hỏi câu sai.\n\n**Phần 2. Trình bày**\n\n$\\widehat{a'Ob'}$ và $\\widehat{aOb}$ là hai góc đối đỉnh nên $\\widehat{a'Ob'}=\\widehat{aOb}=60^\\circ$, do đó $A$ đúng và $C$ sai.\n\n$\\widehat{aOb'}$ và $\\widehat{aOb}$ là hai góc kề bù nên $\\widehat{aOb'}=180^\\circ-60^\\circ=120^\\circ$, do đó $B$ đúng.\n\n$\\widehat{a'Ob}$ và $\\widehat{aOb}$ là hai góc kề bù nên $\\widehat{a'Ob}=120^\\circ=2.60^\\circ=2.\\widehat{aOb}$, do đó $D$ đúng.\n\nChọn C."
+ },
+ {
+  "ma_cau": "HHC015187",
+  "loai": "tu_luan",
+  "de": "Cho hình vẽ bên: $O$ là giao điểm của $AC$ và $BD$; theo các dấu gạch trên hình có $AB=AD$, $CB=CD$, $OB=OD$.\na) Tìm các cặp tam giác bằng nhau có trong hình.\nb) Chứng minh rằng $AC$ là tia phân giác $\\widehat{BAD}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm các cặp tam giác có ba cạnh lần lượt bằng nhau (kể cả cạnh chung) để dùng trường hợp c.c.c.\n\n**Bước 1.** Ý a) Liệt kê các cặp cạnh bằng nhau cho trong hình và tìm các cạnh chung của từng cặp tam giác.\n\n**Bước 2.** Ý a) Với mỗi cặp tam giác có đủ ba cặp cạnh bằng nhau, kết luận bằng nhau theo c.c.c.\n\n**Bước 3.** Ý b) Dùng hai tam giác bằng nhau để có hai góc tương ứng tại $A$ bằng nhau rồi chỉ ra tia $AC$ nằm giữa $AB$, $AD$.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle ABC$ và $\\triangle ADC$ có:\n$AB=AD$ (gt)\n$CB=CD$ (gt)\n$AC$ chung\nnên $\\triangle ABC=\\triangle ADC$ (c.c.c).\nXét $\\triangle ABO$ và $\\triangle ADO$ có:\n$AB=AD$ (gt)\n$OB=OD$ (gt)\n$AO$ chung\nnên $\\triangle ABO=\\triangle ADO$ (c.c.c).\nXét $\\triangle CBO$ và $\\triangle CDO$ có:\n$CB=CD$ (gt)\n$OB=OD$ (gt)\n$CO$ chung\nnên $\\triangle CBO=\\triangle CDO$ (c.c.c).\n\nb) Vì $\\triangle ABC=\\triangle ADC$ (cmt) nên $\\widehat{BAC}=\\widehat{DAC}$ (hai góc tương ứng).\nMà $O$ nằm giữa $B$ và $D$ nên tia $AO$ (cũng là tia $AC$) nằm giữa hai tia $AB$, $AD$.\nVậy $AC$ là tia phân giác của $\\widehat{BAD}$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015174",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle PQR=\\triangle DEF$ trong đó $PQ=4$ cm, $QR=6$ cm, $PR=5$ cm. Chu vi tam giác $DEF$ là:",
+  "lua_chon": [
+   "$14$ cm",
+   "$15$ cm",
+   "$16$ cm",
+   "$17$ cm"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tam giác bằng nhau thì có ba cạnh tương ứng bằng nhau nên chu vi bằng nhau.\n\n**Bước 1.** Nhận ra hai tam giác bằng nhau thì chu vi của chúng bằng nhau.\n\n**Bước 2.** Tính chu vi tam giác $PQR$ bằng cách cộng độ dài ba cạnh.\n\n**Bước 3.** Kết luận chu vi tam giác $DEF$ rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nVì $\\triangle PQR=\\triangle DEF$ nên chu vi $\\triangle DEF$ bằng chu vi $\\triangle PQR$.\nChu vi $\\triangle PQR$ là: $4+6+5=15$ (cm).\nVậy chu vi $\\triangle DEF$ là $15$ cm.\n\nChọn B."
+ },
+ {
+  "ma_cau": "HHC002944",
+  "loai": "tu_luan",
+  "de": "Cho hình vẽ sau có: $\\widehat{xAB}=\\widehat{ABy'}=60^\\circ$, em hãy cho biết:\na) Góc nào đối đỉnh với $\\widehat{ABy}$? Những góc nào kề bù với $\\widehat{x'AB}$?\nb) Hai đường thẳng $xx'$ và $yy'$ có song song với nhau hay không? Tại sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** góc đối đỉnh tạo bởi hai tia đối của hai cạnh, góc kề bù chung một cạnh và hai cạnh còn lại là hai tia đối nhau; hai góc so le trong bằng nhau thì hai đường thẳng song song.\n\n**Bước 1.** Ý a) phần góc đối đỉnh: tìm tia đối của hai cạnh $BA$ và $By$ của góc đã cho, góc tạo bởi hai tia đối đó là góc cần tìm.\n\n**Bước 2.** Ý a) phần góc kề bù: xét từng cạnh của $\\widehat{x'AB}$, tìm góc có chung cạnh đó và có cạnh còn lại là tia đối của cạnh kia.\n\n**Bước 3.** Ý b): xác định vị trí hai góc $\\widehat{xAB}$ và $\\widehat{ABy'}$ đối với đường thẳng cắt $AB$ để biết chúng là cặp góc gì.\n\n**Bước 4.** Ý b): đối chiếu số đo hai góc rồi dùng dấu hiệu nhận biết hai đường thẳng song song để kết luận.\n\n**Phần 2. Trình bày**\n\na) Hai đường thẳng $zz'$ và $yy'$ cắt nhau tại $B$. Tia đối của tia $BA$ là tia $Bz'$, tia đối của tia $By$ là tia $By'$.\n\nVậy góc đối đỉnh với $\\widehat{ABy}$ là $\\widehat{z'By'}$.\n\nHai đường thẳng $zz'$ và $xx'$ cắt nhau tại $A$. Tia $Ax$ là tia đối của tia $Ax'$ nên $\\widehat{xAB}$ và $\\widehat{x'AB}$ là hai góc kề bù (chung cạnh $AB$).\n\nTia $Az$ là tia đối của tia $AB$ nên $\\widehat{x'Az}$ và $\\widehat{x'AB}$ là hai góc kề bù (chung cạnh $Ax'$).\n\nVậy các góc kề bù với $\\widehat{x'AB}$ là $\\widehat{xAB}$ và $\\widehat{x'Az}$.\n\nb) Đường thẳng $AB$ cắt $xx'$ tại $A$ và cắt $yy'$ tại $B$.\n\n$\\widehat{xAB}$ và $\\widehat{ABy'}$ là hai góc ở vị trí so le trong và $\\widehat{xAB}=\\widehat{ABy'}=60^\\circ$ (gt).\n\nVậy $xx'\\parallel yy'$ (hai đường thẳng có cặp góc so le trong bằng nhau).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015054",
+  "loai": "trac_nghiem",
+  "de": "Dạng phát biểu khác của \"Tiên đề Ơ-Clít\" là:",
+  "lua_chon": [
+   "Qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó",
+   "Qua một điểm ở ngoài một đường thẳng có vô số đường thẳng song song với đường thẳng đó",
+   "Qua một điểm ở ngoài một đường thẳng có ít nhất một đường thẳng song song với đường thẳng đó",
+   "Qua một điểm ở ngoài một đường thẳng có một số đường thẳng song song với đường thẳng đó"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiên đề Euclid khẳng định có duy nhất một đường thẳng song song đi qua điểm nằm ngoài đường thẳng.\n\n**Bước 1.** Nhớ nội dung tiên đề Euclid về đường thẳng song song.\n\n**Bước 2.** Chú ý từ chỉ số lượng \"chỉ có một\", \"vô số\", \"ít nhất một\" trong từng phương án.\n\n**Bước 3.** Chọn phương án khẳng định đúng tính duy nhất.\n\n**Phần 2. Trình bày**\n\nTiên đề Euclid: qua một điểm ở ngoài một đường thẳng, chỉ có một đường thẳng song song với đường thẳng đó.\n\nCác phương án $B, C, D$ nói \"vô số\", \"ít nhất một\", \"một số\" nên không đúng với tiên đề.\n\nChọn A."
+ },
+ {
+  "ma_cau": "HHC015161",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC$ và $\\triangle MNP$ có $AB=MN$, $AC=NP$, $\\widehat{CAB}=\\widehat{MNP}$. Cách viết nào dưới đây là đúng?",
+  "lua_chon": [
+   "$\\triangle ABC=\\triangle NMP$ (g.c.g).",
+   "$\\triangle ABC=\\triangle MNP$ (c.g.c).",
+   "$\\triangle ABC=\\triangle NMP$ (c.g.c).",
+   "$\\triangle ABC=\\triangle MNP$ (g.c.g)."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai cạnh bằng nhau và góc xen giữa hai cạnh đó bằng nhau thì hai tam giác bằng nhau theo trường hợp c.g.c, cần ghép đúng đỉnh tương ứng.\n\n**Bước 1.** Xác định góc $\\widehat{CAB}$ nằm giữa hai cạnh nào của tam giác $ABC$ và góc $\\widehat{MNP}$ nằm giữa hai cạnh nào của tam giác $MNP$.\n\n**Bước 2.** Ghép đỉnh $A$ với đỉnh $N$ và suy ra các đỉnh còn lại theo cạnh bằng nhau.\n\n**Bước 3.** Gọi tên trường hợp bằng nhau rồi chọn phương án.\n\n**Phần 2. Trình bày**\n\nGóc $\\widehat{CAB}$ xen giữa hai cạnh $AB$, $AC$;\ngóc $\\widehat{MNP}$ xen giữa hai cạnh $NM$, $NP$.\nVì $\\widehat{CAB}=\\widehat{MNP}$ nên đỉnh $A$ ứng với đỉnh $N$.\nTừ $AB=MN$ suy ra $B$ ứng với $M$; từ $AC=NP$ suy ra $C$ ứng với $P$.\nVậy $\\triangle ABC=\\triangle NMP$ (c.g.c).\n\nChọn C."
+ },
+ {
+  "ma_cau": "HHC015146",
+  "loai": "tu_luan",
+  "de": "Cho tam giác $ABC$, gọi $M$ là trung điểm của $BC$, trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MD=MA$.\na) Chứng minh rằng: $\\triangle AMB=\\triangle DMC$ và $AB=DC$.\nb) Chứng minh rằng $BD\\parallel AC$.\nc) Qua $M$ vẽ đường thẳng vuông góc với $AC$ tại $I$, và đường thẳng vuông góc với $BD$ tại $K$. Chứng minh rằng ba điểm $I$, $M$, $K$ thẳng hàng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $M$ là trung điểm của cả $BC$ và $AD$ nên các cặp tam giác có đỉnh $M$ bằng nhau theo cạnh – góc – cạnh, từ đó có góc so le trong bằng nhau và tính song song.\n\n**Bước 1.** Ý a) Chỉ ra hai cặp cạnh bằng nhau do trung điểm và cặp góc đối đỉnh tại $M$.\n\n**Bước 2.** Ý b) Dùng tam giác bằng nhau $AMC$ và $DMB$ để có hai góc so le trong bằng nhau.\n\n**Bước 3.** Ý c) Dùng $BD\\parallel AC$ để suy ra đường thẳng vuông góc với $AC$ cũng vuông góc với $BD$.\n\n**Bước 4.** Ý c) Qua $M$ chỉ có một đường thẳng vuông góc với $BD$ nên hai đường thẳng đó trùng nhau.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle AMB$ và $\\triangle DMC$ có:\n$MA=MD$ (gt);\n$\\widehat{AMB}=\\widehat{DMC}$ (hai góc đối đỉnh);\n$MB=MC$ ($M$ là trung điểm của $BC$)\nnên $\\triangle AMB=\\triangle DMC$ (c.g.c).\nSuy ra $AB=DC$ (hai cạnh tương ứng).\n\nb) Xét $\\triangle AMC$ và $\\triangle DMB$ có:\n$MA=MD$ (gt);\n$\\widehat{AMC}=\\widehat{DMB}$ (hai góc đối đỉnh);\n$MC=MB$ (gt)\nnên $\\triangle AMC=\\triangle DMB$ (c.g.c).\nSuy ra $\\widehat{MAC}=\\widehat{MDB}$ (hai góc tương ứng).\nHai góc này ở vị trí so le trong của $AC$, $BD$ với cát tuyến $AD$\nnên $BD\\parallel AC$.\n\nc) Ta có $MI\\perp AC$ (gt) và $BD\\parallel AC$ (cmt)\nnên $MI\\perp BD$ (một đường thẳng vuông góc với một trong hai đường thẳng song song thì vuông góc với đường kia).\nMà $MK\\perp BD$ (gt).\nQua $M$ chỉ có một đường thẳng vuông góc với $BD$\nnên $MI$ và $MK$ trùng nhau.\nVậy ba điểm $I$, $M$, $K$ thẳng hàng."
+ },
+ {
+  "ma_cau": "HHC015093",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC$ và $\\triangle DEF$ có $AB=DE$, $BC=DF$, $CA=EF$. Câu nào dưới đây là đúng?",
+  "lua_chon": [
+   "$\\triangle ABC=\\triangle EDF$.",
+   "$\\triangle ABC=\\triangle DEF$.",
+   "$\\triangle ABC=\\triangle FED$.",
+   "$\\triangle ABC=\\triangle EFD$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết đúng thứ tự đỉnh tương ứng, đỉnh chung của hai cạnh bằng nhau phải ứng với nhau.\n\n**Bước 1.** Tìm đỉnh chung của hai cạnh $AB$ và $BC$ là $B$; đỉnh chung của $DE$ và $DF$ là $D$.\n\n**Bước 2.** Suy ra $B$ ứng với $D$, rồi tìm $A$ ứng với $E$ và $C$ ứng với $F$.\n\n**Bước 3.** Kiểm tra cạnh còn lại $CA=EF$ rồi viết hai tam giác theo thứ tự đỉnh.\n\n**Phần 2. Trình bày**\n\n$AB=DE$ và $BC=DF$ có chung đỉnh $B$ và $D$ nên $B$ ứng với $D$.\n\nTừ $AB=DE$ suy ra $A$ ứng với $E$; từ $BC=DF$ suy ra $C$ ứng với $F$; cạnh $CA=EF$ phù hợp.\n\nVậy $\\triangle ABC=\\triangle EDF$ (c.c.c).\n\nChọn A."
+ },
+ {
+  "ma_cau": "HHC002907",
+  "loai": "trac_nghiem",
+  "de": "Cho $a\\parallel b$, số đo góc $x$ trên hình vẽ bằng:\nĐường thẳng $c$ cắt $a$ và $b$; góc $x$ nằm bên phải $c$, phía trên $a$; góc $45^\\circ$ nằm bên phải $c$, phía trên $b$.",
+  "lua_chon": [
+   "$135^\\circ$.",
+   "$90^\\circ$.",
+   "$45^\\circ$.",
+   "$0^\\circ$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đường thẳng song song bị một đường thẳng cắt thì hai góc đồng vị bằng nhau.\n\n**Bước 1.** Xác định đường thẳng cắt $c$ và hai đường thẳng bị cắt $a$, $b$ trên hình.\n\n**Bước 2.** Xét vị trí của góc $x$ và góc $45^\\circ$ so với đường cắt $c$ và so với $a$, $b$: cùng bên phải $c$ và cùng phía trên mỗi đường thẳng.\n\n**Bước 3.** Gọi tên cặp góc theo vị trí vừa xét rồi dùng tính chất của hai đường thẳng song song để suy ra số đo $x$.\n\n**Chú ý:** hai góc đồng vị, so le trong thì bằng nhau, còn hai góc trong cùng phía thì có tổng bằng $180^\\circ$.\n\n**Phần 2. Trình bày**\n\nĐường thẳng $c$ cắt hai đường thẳng $a$, $b$ nên góc $x$ và góc $45^\\circ$ là hai góc đồng vị.\n\nVì $a\\parallel b$ nên $x=45^\\circ$ (hai góc đồng vị).\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015103",
+  "loai": "trac_nghiem",
+  "de": "Với hai đường thẳng phân biệt, điều kiện nào dưới đây KHÔNG suy ra chúng song song với nhau?",
+  "lua_chon": [
+   "Hai đường thẳng đã cho cùng vuông góc với một đường thẳng.",
+   "Hai đường thẳng đã cho cùng song song với một đường thẳng.",
+   "Hai đường thẳng đã cho không cùng cắt một đường thẳng.",
+   "Hai đường thẳng đã cho cắt một đường thẳng tạo thành hai góc đồng vị bằng nhau."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đối chiếu từng phương án với các dấu hiệu nhận biết hai đường thẳng song song.\n\n**Bước 1.** Nhớ các dấu hiệu: cùng vuông góc, cùng song song, hai góc đồng vị bằng nhau.\n\n**Bước 2.** Phương án nào khớp một dấu hiệu thì suy ra được song song.\n\n**Bước 3.** Chọn phương án không khớp dấu hiệu nào.\n\n**Phần 2. Trình bày**\n\n$A$: hai đường thẳng cùng vuông góc với một đường thẳng thì song song với nhau.\n\n$B$: hai đường thẳng cùng song song với một đường thẳng thứ ba thì song song với nhau.\n\n$D$: hai góc đồng vị bằng nhau thì hai đường thẳng song song (dấu hiệu nhận biết).\n\n$C$: điều kiện \"không cùng cắt một đường thẳng\" không phải dấu hiệu nhận biết nào, vì có thể một đường thẳng cắt đường này mà không cắt đường kia; chưa suy ra được song song.\n\nChọn C."
+ },
+ {
+  "ma_cau": "HHC015197",
+  "loai": "tra_loi_ngan",
+  "de": "Tháp nghiêng Pisa nghiêng $5^\\circ$ so với phương thẳng đứng (Hình 4). Tính số đo góc nghiêng của tháp so với mặt đất (đơn vị độ).\nTheo hình: tam giác $ABC$ vuông tại $C$ ($AC$ là phương thẳng đứng, $B$ là chân tháp), $\\widehat{BAC}=5^\\circ$; góc nghiêng so với mặt đất là $\\widehat{ABC}$.",
+  "dap_an": "85",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tam giác $ABC$ có góc vuông tại $C$, nên hai góc nhọn còn lại có tổng bằng $90^\\circ$.\n\n**Bước 1.** Đọc hình: $AC$ vuông góc với mặt đất, góc ở đỉnh $A$ là $5^\\circ$, góc cần tìm là góc ở $B$.\n\n**Bước 2.** Viết định lí tổng ba góc của tam giác $ABC$.\n\n**Bước 3.** Thay số đo hai góc đã biết và tính góc còn lại.\n\n**Phần 2. Trình bày**\n\nXét $\\triangle ABC$ có $\\widehat{BAC}+\\widehat{ABC}+\\widehat{ACB}=180^\\circ$ (tổng ba góc của tam giác).\n$5^\\circ+\\widehat{ABC}+90^\\circ=180^\\circ$\n$\\widehat{ABC}=180^\\circ-95^\\circ=85^\\circ$\nVậy góc nghiêng của tháp so với mặt đất bằng $85^\\circ$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC021175",
+  "loai": "tu_luan",
+  "de": "Cho tam giác $ABC$ vuông tại $A$ có $\\widehat{B}=60^\\circ$. Tia phân giác của góc $B$ cắt $AC$ tại $D$. Kẻ $DE$ vuông góc với $BC$ ($E$ thuộc $BC$).\na) Chứng minh $\\triangle ABD=\\triangle EBD$, từ đó suy ra $BA=BE$.\nb) Chứng minh $BD$ là đường trung trực của đoạn thẳng $AE$ và tam giác $ABE$ đều.\nc) Chứng minh $DB=DC$ và $E$ là trung điểm của $BC$.\nd) Gọi $K$ là giao điểm của đường thẳng $ED$ và tia $BA$, $M$ là trung điểm của $KC$. Chứng minh ba điểm $B$, $D$, $M$ thẳng hàng.",
+  "loi_giai": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nXét $\\triangle ABD$ và $\\triangle EBD$ có:\n\n$\\widehat{BAD}=\\widehat{BED}=90^\\circ$ (gt)\n\n$BD$ là cạnh huyền chung (cạnh chung)\n\n$\\widehat{ABD}=\\widehat{EBD}$ ($BD$ là tia phân giác của $\\widehat{ABC}$)\n\nDo đó $\\triangle ABD=\\triangle EBD$ (ch - gn).\n\n[[so-do:n2]]\n\nVì $\\triangle ABD=\\triangle EBD$ (cmt)\n\nnên $BA=BE$ (hai cạnh tương ứng).\n\nb)\n\n[[so-do:n3]]\n\nTia $BD$ nằm giữa hai tia $BA$, $BE$ (theo hình)\n\nnên $BD$ cắt đoạn $AE$ tại $I$ nằm giữa $A$ và $E$.\n\nXét $\\triangle ABI$ và $\\triangle EBI$ có:\n\n$BA=BE$ (cmt)\n\n$\\widehat{ABI}=\\widehat{EBI}$ ($BD$ là tia phân giác của $\\widehat{ABC}$)\n\n$BI$ chung (cạnh chung)\n\nDo đó $\\triangle ABI=\\triangle EBI$ (c.g.c).\n\nSuy ra $IA=IE$ và $\\widehat{BIA}=\\widehat{BIE}$ (hai cạnh, hai góc tương ứng).\n\nMà $\\widehat{BIA}+\\widehat{BIE}=180^\\circ$ (hai góc kề bù)\n\nnên $\\widehat{BIA}=\\widehat{BIE}=90^\\circ$.\n\nVậy $BD\\perp AE$ tại $I$, với $I$ là trung điểm của $AE$.\n\n[[so-do:n4]]\n\nVì $BD\\perp AE$ tại trung điểm $I$ của $AE$ (cmt)\n\nnên $BD$ là đường trung trực của đoạn thẳng $AE$\n\n(định nghĩa đường trung trực).\n\n[[so-do:n5]]\n\nXét $\\triangle ABE$ có $BA=BE$ (cmt)\n\nnên $\\triangle ABE$ cân tại $B$ (định nghĩa tam giác cân).\n\nMà $\\widehat{ABE}=60^\\circ$ (gt)\n\nnên $\\triangle ABE$ đều (tam giác cân có một góc bằng $60^\\circ$).\n\nc)\n\n[[so-do:n6]]\n\nVì $\\triangle ABC$ vuông tại $A$ (gt)\n\nnên $\\widehat{ABC}+\\widehat{ACB}=90^\\circ$ (hai góc nhọn phụ nhau)\n\nsuy ra $\\widehat{ACB}=90^\\circ-60^\\circ=30^\\circ$.\n\nVì $BD$ là tia phân giác của $\\widehat{ABC}$ (gt)\n\nnên $\\widehat{DBC}=\\dfrac{1}{2}.60^\\circ=30^\\circ$.\n\nXét $\\triangle DBC$ có $\\widehat{DBC}=\\widehat{DCB}=30^\\circ$\n\nnên $\\triangle DBC$ cân tại $D$ (dấu hiệu nhận biết tam giác cân).\n\nDo đó $DB=DC$ (định nghĩa tam giác cân).\n\n[[so-do:n7]]\n\nXét $\\triangle DEB$ và $\\triangle DEC$ có:\n\n$\\widehat{DEB}=\\widehat{DEC}=90^\\circ$ ($DE\\perp BC$)\n\n$DB=DC$ (cmt)\n\n$DE$ chung (cạnh chung)\n\nDo đó $\\triangle DEB=\\triangle DEC$ (ch - cgv).\n\nSuy ra $EB=EC$ (hai cạnh tương ứng)\n\nmà $E$ thuộc $BC$ (gt)\n\nnên $E$ là trung điểm của $BC$.\n\nd)\n\n[[so-do:n8]]\n\nVì $K$ thuộc đường thẳng $ED$ và $DE\\perp BC$ (gt)\n\nnên $KE\\perp BC$, suy ra $\\widehat{BEK}=90^\\circ$.\n\nVì $K$ thuộc tia $BA$, $E$ thuộc tia $BC$\n\nnên $\\widehat{EBK}$ chính là $\\widehat{ABC}$.\n\nXét $\\triangle BAC$ và $\\triangle BEK$ có:\n\n$\\widehat{BAC}=\\widehat{BEK}=90^\\circ$ (gt, cmt)\n\n$BA=BE$ (cmt)\n\n$\\widehat{ABC}=\\widehat{EBK}$ (góc chung)\n\nDo đó $\\triangle BAC=\\triangle BEK$ (g.c.g).\n\nSuy ra $BC=BK$ (hai cạnh tương ứng).\n\n[[so-do:n9]]\n\nXét $\\triangle BKM$ và $\\triangle BCM$ có:\n\n$BK=BC$ (cmt)\n\n$KM=CM$ ($M$ là trung điểm của $KC$)\n\n$BM$ chung (cạnh chung)\n\nDo đó $\\triangle BKM=\\triangle BCM$ (c.c.c).\n\nSuy ra $\\widehat{KBM}=\\widehat{CBM}$ (hai góc tương ứng).\n\nMà tia $BM$ nằm giữa hai tia $BK$, $BC$ ($M$ thuộc đoạn $KC$)\n\nnên $BM$ là tia phân giác của $\\widehat{KBC}$.\n\n[[so-do:n10]]\n\nLại có $BD$ là tia phân giác của $\\widehat{ABC}$ (gt)\n\nmà tia $BA$ trùng tia $BK$\n\nnên $BD$ là tia phân giác của $\\widehat{KBC}$.\n\nMà mỗi góc chỉ có một tia phân giác\n\nnên hai tia $BD$ và $BM$ trùng nhau.\n\nVậy ba điểm $B$, $D$, $M$ thẳng hàng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC002958",
+  "loai": "trac_nghiem",
+  "de": "Cho đoạn thẳng $MN$, đường thẳng $d$ là trung trực của $MN$. Khẳng định nào sau đây là đầy đủ nhất?",
+  "lua_chon": [
+   "$d$ đi qua trung điểm của $MN$.",
+   "$d$ vuông góc $MN$.",
+   "$d$ cắt đường thẳng $MN$.",
+   "$d$ đi qua trung điểm $MN$ và $d\\perp MN$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đường trung trực của đoạn thẳng là đường thẳng vuông góc với đoạn thẳng đó tại trung điểm của nó.\n\n**Bước 1.** Nhớ định nghĩa đường trung trực: phải thoả cả hai điều kiện, vừa qua trung điểm vừa vuông góc.\n\n**Bước 2.** Xét từng phương án xem nó có nêu đủ cả hai điều kiện của định nghĩa hay chỉ nêu một phần.\n\n**Bước 3.** Chọn phương án nêu đầy đủ hai điều kiện.\n\n**Chú ý:** các phương án chỉ nêu một điều kiện (đi qua trung điểm, hoặc vuông góc, hoặc cắt $MN$) không sai nhưng chưa đầy đủ; đề hỏi khẳng định đầy đủ nhất nên chọn phương án nêu trọn định nghĩa.\n\n**Phần 2. Trình bày**\n\nĐường thẳng $d$ là đường trung trực của đoạn thẳng $MN$ khi $d$ đi qua trung điểm của $MN$ và $d$ vuông góc với $MN$.\n\nPhương án $A, B$ chỉ nêu một trong hai điều kiện, phương án C chỉ nói $d$ cắt $MN$ nên chưa đầy đủ.\n\nPhương án D nêu đủ cả hai điều kiện.\n\nChọn D."
+ },
+ {
+  "ma_cau": "HHC015057",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC$ và $\\triangle MNP$ có: $AB=MN$; $BC=NP$. Để $\\triangle ABC=\\triangle MNP$ theo trường hợp cạnh – góc – cạnh cần có thêm điều kiện:",
+  "lua_chon": [
+   "$\\widehat{A}=\\widehat{M}$",
+   "$\\widehat{B}=\\widehat{N}$",
+   "$\\widehat{C}=\\widehat{P}$",
+   "$AC=MP$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trong trường hợp c.g.c, góc bằng nhau phải là góc xen giữa hai cạnh đã bằng nhau.\n\n**Bước 1.** Xác định hai cạnh đã bằng nhau là $AB,BC$ và $MN,NP$.\n\n**Bước 2.** Tìm góc nằm giữa hai cạnh đó trong mỗi tam giác.\n\n**Bước 3.** Chọn phương án nêu hai góc xen giữa bằng nhau.\n\n**Phần 2. Trình bày**\n\nGóc xen giữa hai cạnh $AB$ và $BC$ là góc $\\widehat{B}$.\n\nGóc xen giữa hai cạnh $MN$ và $NP$ là góc $\\widehat{N}$.\n\nCần thêm $\\widehat{B}=\\widehat{N}$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "HHC002942",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC$ cân tại $A$, khẳng định nào sau đây sai:",
+  "lua_chon": [
+   "$AB=AC$",
+   "$\\widehat{A}=\\widehat{C}$",
+   "$\\widehat{B}=\\widehat{C}$",
+   "$\\widehat{A}=180^\\circ-2\\widehat{C}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tam giác cân tại $A$ có hai cạnh bên bằng nhau và hai góc ở đáy bằng nhau; góc ở đỉnh tính được từ tổng ba góc.\n\n**Bước 1.** Xác định đỉnh $A$ là đỉnh cân, hai cạnh bên là $AB$, $AC$ và đáy là $BC$.\n\n**Bước 2.** Nhớ tính chất tam giác cân: hai cạnh bên bằng nhau, hai góc ở đáy bằng nhau.\n\n**Bước 3.** Dùng tổng ba góc của tam giác để kiểm tra phương án có góc $\\widehat{A}$, rồi tìm phương án mâu thuẫn với tính chất.\n\n**Chú ý:** câu hỏi tìm khẳng định sai, nên phải loại ba khẳng định đúng.\n\n**Phần 2. Trình bày**\n\n$\\triangle ABC$ cân tại $A$ nên $AB=AC$ ($A$ đúng) và $\\widehat{B}=\\widehat{C}$ ($C$ đúng).\n\n$\\widehat{A}+\\widehat{B}+\\widehat{C}=180^\\circ$ mà $\\widehat{B}=\\widehat{C}$ nên $\\widehat{A}=180^\\circ-2\\widehat{C}$ ($D$ đúng).\n\n$\\widehat{A}$ là góc ở đỉnh, $\\widehat{C}$ là góc ở đáy; từ giả thiết tam giác cân tại $A$ không suy ra được $\\widehat{A}=\\widehat{C}$ (đẳng thức này chỉ đúng khi $\\triangle ABC$ là tam giác đều) nên $B$ sai.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015107",
+  "loai": "tu_luan",
+  "de": "Cho $\\triangle ABC$ có $\\widehat{A}=90^\\circ$. Trên cạnh $BC$ lấy điểm $E$ sao cho $BE=BA$. Tia phân giác của $\\widehat{B}$ cắt $AC$ tại $M$. Chứng minh rằng:\na) $\\triangle ABM=\\triangle EBM$.\nb) $\\widehat{BEM}=90^\\circ$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $BM$ là phân giác nên hai tam giác có hai cạnh bằng nhau kẹp góc bằng nhau.\n\n**Bước 1.** Ý a: ghi $BA=BE$, hai góc ở $B$ bằng nhau nhờ phân giác, và cạnh chung $BM$.\n\n**Bước 2.** Ý b: từ hai tam giác bằng nhau suy ra hai góc tương ứng ở đỉnh $A$ và $E$ bằng nhau.\n\n**Bước 3.** Thay $\\widehat{BAM}=90^\\circ$ để có số đo $\\widehat{BEM}$.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle ABM$ và $\\triangle EBM$ có:\n$BA=BE$ (gt);\n$\\widehat{ABM}=\\widehat{EBM}$ ($BM$ là tia phân giác của $\\widehat{B}$);\n$BM$ chung\nnên $\\triangle ABM=\\triangle EBM$ (c.g.c).\n\nb) $\\widehat{BEM}=\\widehat{BAM}$ (hai góc tương ứng của $\\triangle ABM=\\triangle EBM$).\nMà $\\widehat{BAM}=\\widehat{BAC}=90^\\circ$ ($M$ thuộc cạnh $AC$).\nVậy $\\widehat{BEM}=90^\\circ$."
+ },
+ {
+  "ma_cau": "HHC015135",
+  "loai": "tu_luan",
+  "de": "Tính số đo góc $\\widehat{BAC}$ của $\\triangle ABC$ biết:\na) Tam giác cân tại $A$ và $\\widehat{ABC}=55^\\circ$\nb) $\\widehat{ABC}=\\widehat{ACB}=45^\\circ$\nc) $\\widehat{ABC}=\\widehat{BAC}=\\widehat{ACB}$\nd) $\\widehat{ABC}=\\dfrac{3}{2}\\widehat{BAC}=3\\widehat{ACB}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mọi ý đều dùng định lí tổng ba góc của tam giác bằng $180^\\circ$, kết hợp điều kiện về các góc của đề.\n\n**Bước 1.** Ý a và b: tìm hai góc đã biết hoặc bằng nhau ở đáy rồi lấy $180^\\circ$ trừ đi.\n\n**Bước 2.** Ý c: ba góc bằng nhau nên mỗi góc bằng $180^\\circ$ chia $3$.\n\n**Bước 3.** Ý d: đặt $\\widehat{ACB}=x$, biểu diễn hai góc còn lại theo $x$ rồi thay vào đẳng thức tổng ba góc.\n\n**Phần 2. Trình bày**\n\na) Vì $\\triangle ABC$ cân tại $A$ (gt)\nnên $\\widehat{ACB}=\\widehat{ABC}=55^\\circ$ (tính chất tam giác cân).\nTrong $\\triangle ABC$ có:\n$\\widehat{BAC}+\\widehat{ABC}+\\widehat{ACB}=180^\\circ$ (tổng ba góc của tam giác)\nnên $\\widehat{BAC}=180^\\circ-55^\\circ-55^\\circ=70^\\circ$.\n\nb) Trong $\\triangle ABC$ có:\n$\\widehat{BAC}+\\widehat{ABC}+\\widehat{ACB}=180^\\circ$ (tổng ba góc của tam giác)\nmà $\\widehat{ABC}=\\widehat{ACB}=45^\\circ$ (gt)\nnên $\\widehat{BAC}=180^\\circ-45^\\circ-45^\\circ=90^\\circ$.\n\nc) Vì $\\widehat{ABC}=\\widehat{BAC}=\\widehat{ACB}$ (gt)\nvà $\\widehat{BAC}+\\widehat{ABC}+\\widehat{ACB}=180^\\circ$ (tổng ba góc của tam giác)\nnên $3.\\widehat{BAC}=180^\\circ$.\nDo đó $\\widehat{BAC}=180^\\circ:3=60^\\circ$.\n\nd) Đặt $\\widehat{ACB}=x$.\nVì $\\widehat{ABC}=3\\widehat{ACB}$ (gt) nên $\\widehat{ABC}=3x$.\nVì $\\dfrac{3}{2}\\widehat{BAC}=3x$ (gt)\nnên $\\widehat{BAC}=3x:\\dfrac{3}{2}=2x$.\nMà $\\widehat{BAC}+\\widehat{ABC}+\\widehat{ACB}=180^\\circ$ (tổng ba góc của tam giác)\nnên $2x+3x+x=180^\\circ$\n$6x=180^\\circ$\n$x=30^\\circ$.\nVậy $\\widehat{BAC}=2.30^\\circ=60^\\circ$."
+ },
+ {
+  "ma_cau": "HHC015112",
+  "loai": "tu_luan",
+  "de": "Cho tam giác $ABC$ nhọn. Gọi $M$ là trung điểm của $AC$. Trên tia đối của tia $MB$, lấy điểm $D$ sao cho $MD=MB$.\na) Chứng minh $\\triangle AMB=\\triangle CMD$.\nb) Chứng minh $AD\\parallel BC$.\nc) Kẻ $MH\\perp AB$ và $MK\\perp DC$. Chứng minh $M$ là trung điểm của $HK$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $M$ là trung điểm của $AC$ và $BD$ nên các cặp tam giác kề nhau bằng nhau theo c.g.c; song song nhận ra qua hai góc so le trong.\n\n**Bước 1.** Ý a: ghi $MA=MC$, hai góc đối đỉnh và $MB=MD$.\n\n**Bước 2.** Ý b: chứng minh thêm $\\triangle AMD=\\triangle CMB$ để có hai góc so le trong bằng nhau.\n\n**Bước 3.** Ý c: từ a suy ra $AB\\parallel CD$ nên $H$, $M$, $K$ thẳng hàng, rồi chứng minh $MH=MK$ bằng hai tam giác vuông bằng nhau.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle AMB$ và $\\triangle CMD$ có:\n$MA=MC$ ($M$ là trung điểm của $AC$);\n$\\widehat{AMB}=\\widehat{CMD}$ (hai góc đối đỉnh);\n$MB=MD$ (gt)\nnên $\\triangle AMB=\\triangle CMD$ (c.g.c).\n\nb) Xét $\\triangle AMD$ và $\\triangle CMB$ có:\n$MA=MC$ ($M$ là trung điểm của $AC$);\n$\\widehat{AMD}=\\widehat{CMB}$ (hai góc đối đỉnh);\n$MD=MB$ (gt)\nnên $\\triangle AMD=\\triangle CMB$ (c.g.c).\nSuy ra $\\widehat{MAD}=\\widehat{MCB}$ (hai góc tương ứng).\nHai góc này ở vị trí so le trong của $AD$, $BC$ cắt bởi $AC$.\nVậy $AD\\parallel BC$.\n\nc) $\\widehat{ABM}=\\widehat{CDM}$ (hai góc tương ứng của $\\triangle AMB=\\triangle CMD$).\nHai góc này ở vị trí so le trong của $AB$, $CD$ cắt bởi $BD$ nên $AB\\parallel CD$.\n$MK\\perp CD$ mà $AB\\parallel CD$ nên $MK\\perp AB$.\nQua $M$ chỉ có một đường thẳng vuông góc với $AB$ nên $MH$ và $MK$ trùng nhau, tức $H$, $M$, $K$ thẳng hàng.\n$M$ nằm giữa hai đường thẳng song song $AB$ và $CD$ nên $M$ nằm giữa $H$ và $K$.\n$\\triangle ABC$ nhọn nên $\\widehat{MAH}=\\widehat{BAC}$ nhọn, suy ra $H$ thuộc tia $AB$; tương tự $\\widehat{MCK}=\\widehat{MAH}$ (cmt) nên $K$ thuộc tia $CD$.\nXét $\\triangle MHA$ và $\\triangle MKC$ có:\n$\\widehat{MHA}=\\widehat{MKC}=90^\\circ$ (gt);\n$MA=MC$ (gt);\n$\\widehat{MAH}=\\widehat{MCK}$ (cmt)\nnên $\\triangle MHA=\\triangle MKC$ (cạnh huyền – góc nhọn).\nSuy ra $MH=MK$ (hai cạnh tương ứng).\nVậy $M$ là trung điểm của $HK$."
+ },
+ {
+  "ma_cau": "HHC021174",
+  "loai": "tu_luan",
+  "de": "Cho tam giác $ABC$ cân tại $A$. Vẽ $AM$ là tia phân giác của $\\widehat{BAC}$.\na) Chứng minh: $\\triangle AMB=\\triangle AMC$\nb) Chứng minh: $AM\\perp BC$\nc) Vẽ $At$ là tia phân giác của góc ngoài ở đỉnh $A$ của $\\triangle ABC$ ($At$ ở cùng một phía chứa điểm $B$ so với đường thẳng $AC$). Chứng minh: $At\\parallel BC$.\nd) Qua $M$ vẽ đường thẳng vuông góc với $AB$ cắt $At$ tại $P$. Trên đường thẳng qua $M$ và vuông góc với $AC$ lấy điểm $Q$ sao cho $MQ=MP$ ($P$ và $Q$ nằm khác phía đối với đường thẳng $AM$). Chứng minh: $A$ là trung điểm của $PQ$.",
+  "loi_giai": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $AM$ là tia phân giác của $\\widehat{BAC}$ (gt)\n\nnên $\\widehat{BAM}=\\widehat{CAM}$ (định nghĩa tia phân giác).\n\nXét $\\triangle AMB$ và $\\triangle AMC$ có:\n\n$AB=AC$ (gt);\n\n$\\widehat{BAM}=\\widehat{CAM}$ (cmt);\n\n$AM$ chung\n\nnên $\\triangle AMB=\\triangle AMC$ (c.g.c).\n\nb)\n\n[[so-do:n2]]\n\nVì $\\triangle AMB=\\triangle AMC$ (cmt)\n\nnên $\\widehat{AMB}=\\widehat{AMC}$ (hai góc tương ứng).\n\nMà $M$ thuộc $BC$ nên $\\widehat{AMB}+\\widehat{AMC}=180^\\circ$ (hai góc kề bù).\n\nDo đó $\\widehat{AMB}=\\widehat{AMC}=90^\\circ$\n\nhay $AM\\perp BC$.\n\nc)\n\n[[so-do:n3]]\n\nGọi $Ay$ là tia đối của tia $AC$.\n\nVì $At$ ở cùng phía với $B$ so với $AC$\n\nnên $At$ là tia phân giác của góc ngoài $\\widehat{BAy}$.\n\nDo đó $\\widehat{BAt}=\\dfrac{1}{2}\\widehat{BAy}$ (định nghĩa tia phân giác).\n\nVì $AM$ là tia phân giác của $\\widehat{BAC}$ (gt)\n\nnên $\\widehat{MAB}=\\dfrac{1}{2}\\widehat{BAC}$ (định nghĩa tia phân giác).\n\nMà $\\widehat{BAC}+\\widehat{BAy}=180^\\circ$ (hai góc kề bù).\n\nTia $AB$ nằm giữa hai tia $AM$ và $At$ (theo hình)\n\nnên $\\widehat{MAt}=\\widehat{MAB}+\\widehat{BAt}$\n\n$=\\dfrac{1}{2}\\widehat{BAC}+\\dfrac{1}{2}\\widehat{BAy}$\n\n$=\\dfrac{1}{2}.\\left(\\widehat{BAC}+\\widehat{BAy}\\right)$\n\n$=\\dfrac{1}{2}.180^\\circ=90^\\circ$.\n\n[[so-do:n4]]\n\nTa có $At\\perp AM$ (cmt)\n\nvà $BC\\perp AM$ (cmt)\n\nnên $At\\parallel BC$ (cùng vuông góc với $AM$).\n\nd)\n\n[[so-do:n5]]\n\nGọi $H$ là giao điểm của $MP$ và $AB$, $K$ là giao điểm của $MQ$ và $AC$.\n\nVì $H$ nằm trên cạnh $AB$ nên $\\widehat{HAM}=\\widehat{BAM}$.\n\nVì $MH\\perp AB$ (gt)\n\nnên $\\triangle AHM$ vuông tại $H$\n\nsuy ra $\\widehat{AMH}=90^\\circ-\\widehat{HAM}=90^\\circ-\\widehat{BAM}$ (tam giác vuông có hai góc nhọn phụ nhau).\n\nVì $H$ nằm giữa $M$ và $P$ (theo hình)\n\nnên $\\widehat{AMP}=\\widehat{AMH}$.\n\nVì $H$ thuộc $AB$, $K$ thuộc $AC$ nên $H$ và $K$ nằm khác phía đối với $AM$.\n\nMà $P$ cùng phía với $H$ (vì $H$ nằm giữa $M$, $P$) và $Q$ khác phía với $P$ (gt)\n\nnên $Q$ cùng phía với $K$\n\ndo đó $K$ nằm trên tia $MQ$ và $\\widehat{AMQ}=\\widehat{AMK}$.\n\nVì $MK\\perp AC$ (gt)\n\nnên $\\triangle AKM$ vuông tại $K$\n\nsuy ra $\\widehat{AMK}=90^\\circ-\\widehat{KAM}=90^\\circ-\\widehat{CAM}$ (tam giác vuông có hai góc nhọn phụ nhau).\n\nMà $\\widehat{BAM}=\\widehat{CAM}$ (cmt).\n\nDo đó $\\widehat{AMP}=\\widehat{AMQ}$.\n\n[[so-do:n6]]\n\nXét $\\triangle AMP$ và $\\triangle AMQ$ có:\n\n$MP=MQ$ (gt);\n\n$\\widehat{AMP}=\\widehat{AMQ}$ (cmt);\n\n$AM$ chung\n\nnên $\\triangle AMP=\\triangle AMQ$ (c.g.c).\n\n[[so-do:n7]]\n\nSuy ra $AP=AQ$ (hai cạnh tương ứng)\n\nvà $\\widehat{MAP}=\\widehat{MAQ}$ (hai góc tương ứng).\n\nVì $P$ thuộc tia $At$ nên $\\widehat{MAP}=\\widehat{MAt}=90^\\circ$ (cmt)\n\nnên $\\widehat{MAQ}=90^\\circ$.\n\n[[so-do:n8]]\n\nTa có $\\widehat{MAP}+\\widehat{MAQ}=90^\\circ+90^\\circ=180^\\circ$.\n\nMà $P$ và $Q$ nằm khác phía đối với đường thẳng $AM$ (gt)\n\nnên hai tia $AP$ và $AQ$ là hai tia đối nhau.\n\nDo đó $P$, $A$, $Q$ thẳng hàng và $A$ nằm giữa $P$, $Q$.\n\n[[so-do:n9]]\n\nMà $AP=AQ$ (cmt)\n\nnên $A$ là trung điểm của $PQ$ (định nghĩa trung điểm).\n\nVậy $A$ là trung điểm của $PQ$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015176",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC=\\triangle DEF$ có $\\widehat{B}=70^\\circ$, $\\widehat{C}=50^\\circ$, $EF=3$ cm. Số đo của góc $D$ và độ dài cạnh $BC$ là:",
+  "lua_chon": [
+   "$\\widehat{D}=50^\\circ$, $BC=3$ cm",
+   "$\\widehat{D}=60^\\circ$, $BC=3$ cm",
+   "$\\widehat{D}=70^\\circ$, $BC=3$ cm",
+   "$\\widehat{D}=80^\\circ$, $BC=3$ cm"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** góc $D$ tương ứng với góc $A$ và cạnh $BC$ tương ứng với cạnh $EF$.\n\n**Bước 1.** Dùng tổng ba góc của tam giác $ABC$ để tính số đo góc $A$.\n\n**Bước 2.** Dùng hai tam giác bằng nhau để suy ra góc $D$ bằng góc tương ứng của nó.\n\n**Bước 3.** Tìm cạnh tương ứng với $EF$ để suy ra độ dài $BC$ rồi chọn phương án.\n\n**Phần 2. Trình bày**\n\nXét $\\triangle ABC$ có:\n$\\widehat{A}+\\widehat{B}+\\widehat{C}=180^\\circ$ (tổng ba góc của một tam giác)\n$\\widehat{A}=180^\\circ-70^\\circ-50^\\circ=60^\\circ$\nVì $\\triangle ABC=\\triangle DEF$ nên $\\widehat{D}=\\widehat{A}=60^\\circ$ và $BC=EF=3$ cm (các yếu tố tương ứng).\n\nChọn B."
+ },
+ {
+  "ma_cau": "HHC015100",
+  "loai": "trac_nghiem",
+  "de": "Tam giác vuông cân là tam giác vuông có hai cạnh bằng nhau. Điều kiện nào dưới đây KHÔNG suy ra hai tam giác vuông cân bằng nhau?",
+  "lua_chon": [
+   "Một cạnh góc vuông của tam giác này bằng một cạnh góc vuông của tam giác kia.",
+   "Cạnh huyền của tam giác này bằng cạnh huyền của tam giác kia.",
+   "Một cạnh của tam giác này bằng một cạnh của tam giác kia.",
+   "Hai cạnh của tam giác này lần lượt bằng hai cạnh của tam giác kia."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tam giác vuông cân có hai cạnh góc vuông bằng nhau, nên chỉ cần biết một cạnh góc vuông (hoặc cạnh huyền) là xác định cả tam giác; nhưng \"một cạnh bất kì\" có thể là cạnh góc vuông ở tam giác này và cạnh huyền ở tam giác kia.\n\n**Bước 1.** Với mỗi phương án, xét xem điều kiện đã đủ để hai tam giác có ba cạnh bằng nhau chưa.\n\n**Bước 2.** Phương án A, B: hai cạnh góc vuông bằng nhau nên suy ra được các cạnh còn lại.\n\n**Bước 3.** Với phương án C, tìm phản ví dụ khi cạnh được so sánh không cùng loại.\n\n**Phần 2. Trình bày**\n\n$A$: một cạnh góc vuông bằng nhau thì cạnh góc vuông kia cũng bằng nhau (vì tam giác cân), hai tam giác bằng nhau (c.g.c).\n\n$B$: hai cạnh huyền bằng nhau thì hai tam giác vuông cân có góc nhọn đều bằng $45^\\circ$, nên bằng nhau (cạnh huyền – góc nhọn).\n\n$C$: có thể cạnh góc vuông của tam giác này bằng cạnh huyền của tam giác kia, khi đó hai tam giác không bằng nhau (cạnh huyền lớn hơn cạnh góc vuông). Vậy $C$ không suy ra được.\n\n$D$: trong hai cạnh của tam giác này có ít nhất một cạnh góc vuông (vì chỉ có một cạnh huyền).\n\nNếu cạnh góc vuông ấy bằng cạnh góc vuông của tam giác kia thì như $A$, hai tam giác bằng nhau.\n\nNếu cạnh góc vuông ấy bằng cạnh huyền của tam giác kia thì cạnh thứ hai phải bằng một cạnh góc vuông của tam giác kia, tức là nhỏ hơn cạnh góc vuông đã xét. Điều này vô lí, vì cạnh thứ hai là cạnh góc vuông còn lại (bằng nó) hoặc cạnh huyền (lớn hơn nó).\n\nVậy $D$ luôn suy ra hai tam giác bằng nhau.\n\nChọn C."
+ },
+ {
+  "ma_cau": "HHC015153",
+  "loai": "tu_luan",
+  "de": "Cho tam giác $ABC$ vuông tại $A$ $(AC<AB)$. Dựng $AH\\perp BC$ $(H\\in BC)$. Trên tia đối của tia $HA$ lấy điểm $E$ sao cho $HE=HA$.\na) Chứng minh rằng $\\triangle CHA=\\triangle CHE$ và tam giác $CAE$ cân tại $C$.\nb) Chứng minh rằng $CB$ là đường trung trực của $AE$ và tam giác $CBE$ vuông tại $E$.\nc) Gọi $M$ là trung điểm của $BC$, trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MA=MD$. Chứng minh rằng $BD=CE$.\nd) Chứng minh rằng $AM=\\dfrac{1}{2}CB$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $CB$ vuông góc với $AE$ tại trung điểm $H$, nên $C$ và $B$ cách đều $A$ và $E$; từ đó $\\triangle ABC=\\triangle EBC$.\n\n**Bước 1.** Chứng minh $\\triangle CHA=\\triangle CHE$ theo c.g.c để có $CA=CE$ rồi dùng $\\triangle ABC=\\triangle EBC$ theo c.c.c.\n\n**Bước 2.** Dùng $\\triangle MAC=\\triangle MDB$ (c.g.c) để có $BD=AC$, kết hợp $AC=CE$ ở ý a).\n\n**Bước 3.** Chứng minh $AC\\parallel BD$ để có $\\triangle ABC=\\triangle BAD$, suy ra $BC=AD$ và $AM=\\dfrac{1}{2}AD$.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle CHA$ và $\\triangle CHE$ có:\n$CH$ chung;\n$\\widehat{CHA}=\\widehat{CHE}=90^\\circ$ ($AH\\perp BC$);\n$HA=HE$ (gt)\nnên $\\triangle CHA=\\triangle CHE$ (c.g.c).\nSuy ra $CA=CE$ (hai cạnh tương ứng).\nVậy $\\triangle CAE$ cân tại $C$.\n\nb) $CB\\perp AE$ tại $H$ và $H$ là trung điểm của $AE$ ($HA=HE$)\nnên $CB$ là đường trung trực của $AE$.\nSuy ra $BA=BE$ (điểm $B$ thuộc đường trung trực của $AE$).\nXét $\\triangle ABC$ và $\\triangle EBC$ có:\n$AB=EB$ (cmt);\n$AC=EC$ (cmt);\n$BC$ chung\nnên $\\triangle ABC=\\triangle EBC$ (c.c.c).\nSuy ra $\\widehat{BEC}=\\widehat{BAC}=90^\\circ$ (hai góc tương ứng).\nVậy $\\triangle CBE$ vuông tại $E$.\n\nc) Xét $\\triangle MAC$ và $\\triangle MDB$ có:\n$MA=MD$ (gt);\n$\\widehat{AMC}=\\widehat{DMB}$ (hai góc đối đỉnh);\n$MC=MB$ ($M$ là trung điểm của $BC$)\nnên $\\triangle MAC=\\triangle MDB$ (c.g.c).\nSuy ra $AC=DB$ (hai cạnh tương ứng).\nMà $AC=CE$ (cmt)\nnên $BD=CE$.\n\nd) Từ $\\triangle MAC=\\triangle MDB$ (cmt) suy ra $\\widehat{MAC}=\\widehat{MDB}$ (hai góc tương ứng).\nHai góc này ở vị trí so le trong nên $AC\\parallel BD$.\nMà $AB\\perp AC$ (gt) nên $AB\\perp BD$, tức là $\\widehat{ABD}=90^\\circ$.\nXét $\\triangle ABC$ và $\\triangle BAD$ có:\n$AB$ chung;\n$\\widehat{BAC}=\\widehat{ABD}=90^\\circ$ (cmt);\n$AC=BD$ (cmt)\nnên $\\triangle ABC=\\triangle BAD$ (c.g.c).\nSuy ra $BC=AD$ (hai cạnh tương ứng).\nMà $M$ là trung điểm của $AD$ ($MA=MD$) nên $AM=\\dfrac{1}{2}AD$.\nVậy $AM=\\dfrac{1}{2}BC$."
+ },
+ {
+  "ma_cau": "HHC015083",
+  "loai": "tu_luan",
+  "de": "Cho hình vẽ (Hình $4$). Biết $AD\\parallel BC$. Tính các góc của $\\triangle ABC$. Trên hình: $D$ và $C$ nằm cùng phía so với đường thẳng $AB$, $\\widehat{DAC}=30^\\circ$, $\\widehat{BAC}=78^\\circ$ và $x=\\widehat{ABC}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $AD\\parallel BC$ cho hai góc so le trong bằng nhau để tìm $\\widehat{C}$, rồi dùng tổng ba góc của tam giác để tìm $\\widehat{B}$.\n\n**Bước 1.** Nhận ra $\\widehat{DAC}$ và $\\widehat{ACB}$ là hai góc so le trong của $AD\\parallel BC$ cắt $AC$.\n\n**Bước 2.** Suy ra $\\widehat{C}$ bằng $\\widehat{DAC}$ rồi lấy góc $\\widehat{A}=\\widehat{BAC}=78^\\circ$ từ hình.\n\n**Bước 3.** Áp dụng tổng ba góc của tam giác $ABC$ để tính $\\widehat{B}$.\n\n**Phần 2. Trình bày**\n\nVì $AD\\parallel BC$ nên $\\widehat{ACB}=\\widehat{DAC}=30^\\circ$ (hai góc so le trong).\n\nXét $\\triangle ABC$ có $\\widehat{BAC}=78^\\circ$ và:\n\n$\\widehat{BAC}+\\widehat{ABC}+\\widehat{ACB}=180^\\circ$ (tổng ba góc của tam giác)\n\n$78^\\circ+\\widehat{ABC}+30^\\circ=180^\\circ$\n\n$\\widehat{ABC}=180^\\circ-108^\\circ=72^\\circ$\n\nVậy $\\widehat{A}=78^\\circ$, $\\widehat{B}=72^\\circ$, $\\widehat{C}=30^\\circ$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015078",
+  "loai": "tu_luan",
+  "de": "Cho $\\triangle ABC$ có $AB=AC$. Tia phân giác góc $A$ cắt $BC$ tại $D$.\na) Chứng minh: $\\triangle ABD=\\triangle ACD$\nb) Trên nửa mặt phẳng bờ $BC$ chứa điểm $A$ vẽ tia $Cx\\perp BC$. Trên nửa mặt phẳng bờ $AB$ chứa điểm $C$ vẽ tia $Ay\\parallel BC$. Chứng minh $\\widehat{yAC}=\\widehat{ABC}$\nc) Chứng minh: $AD\\parallel Cx$\nd) Gọi $I$ là trung điểm của $AC$, $K$ là giao điểm của hai tia $Ay$ và $Cx$. Chứng minh $I$ là trung điểm của $DK$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tam giác cân có đường phân giác ở đỉnh vuông góc với đáy, rồi dùng các cặp song song để chứng minh hai đoạn thẳng cắt nhau tại trung điểm.\n\n**Bước 1.** Chứng minh $\\triangle ABD=\\triangle ACD$ theo c.g.c rồi suy ra $AD\\perp BC$ và $\\widehat{B}=\\widehat{C}$.\n\n**Bước 2.** Dùng $Ay\\parallel BC$ để có $\\widehat{yAC}=\\widehat{ACB}$ (so le trong) và $AD\\perp BC$, $Cx\\perp BC$ để có $AD\\parallel Cx$.\n\n**Bước 3.** Chứng minh $\\triangle ADC=\\triangle CKA$ rồi $\\triangle AID=\\triangle CIK$ để suy ra $ID=IK$ và ba điểm $D$, $I$, $K$ thẳng hàng.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle ABD$ và $\\triangle ACD$ có:\n$AB=AC$ (gt)\n$\\widehat{BAD}=\\widehat{CAD}$ ($AD$ là tia phân giác của góc $A$)\n$AD$ là cạnh chung\nnên $\\triangle ABD=\\triangle ACD$ (c.g.c).\n\nb) Vì $AB=AC$ (gt) nên $\\triangle ABC$ cân tại $A$.\nDo đó $\\widehat{ABC}=\\widehat{ACB}$ (tính chất tam giác cân).\nVì $Ay\\parallel BC$ (gt) nên $\\widehat{yAC}=\\widehat{ACB}$ (hai góc so le trong).\nVậy $\\widehat{yAC}=\\widehat{ABC}$.\n\nc) Vì $\\triangle ABD=\\triangle ACD$ (cmt) nên $\\widehat{ADB}=\\widehat{ADC}$ (hai góc tương ứng).\nMà $\\widehat{ADB}+\\widehat{ADC}=180^\\circ$ (hai góc kề bù)\nnên $\\widehat{ADC}=90^\\circ$, tức là $AD\\perp BC$.\nLại có $Cx\\perp BC$ (gt)\nnên $AD\\parallel Cx$ (cùng vuông góc với $BC$).\n\nd) $K$ thuộc tia $Ay$, $D$ thuộc tia $CB$\nnên $\\widehat{KAC}=\\widehat{yAC}=\\widehat{ACB}=\\widehat{DCA}$ (cmt ở ý b).\nVì $AK\\parallel BC$ (gt) và $CK\\perp BC$ (gt)\nnên $CK\\perp AK$ (từ vuông góc đến song song).\n$\\triangle AKC$ vuông tại $K$ nên $\\widehat{KCA}=90^\\circ-\\widehat{KAC}$ (tổng ba góc của tam giác).\n$\\triangle ADC$ vuông tại $D$ (cmt) nên $\\widehat{DAC}=90^\\circ-\\widehat{DCA}$ (tổng ba góc của tam giác).\nSuy ra $\\widehat{DAC}=\\widehat{KCA}$.\nXét $\\triangle ADC$ và $\\triangle CKA$ có:\n$\\widehat{DAC}=\\widehat{KCA}$ (cmt)\n$AC$ là cạnh chung\n$\\widehat{DCA}=\\widehat{KAC}$ (cmt)\nnên $\\triangle ADC=\\triangle CKA$ (g.c.g).\nSuy ra $AD=CK$ (hai cạnh tương ứng).\nXét $\\triangle AID$ và $\\triangle CIK$ có:\n$AI=CI$ ($I$ là trung điểm của $AC$)\n$\\widehat{IAD}=\\widehat{ICK}$ (cmt, vì $I$ thuộc $AC$)\n$AD=CK$ (cmt)\nnên $\\triangle AID=\\triangle CIK$ (c.g.c).\nSuy ra $ID=IK$ và $\\widehat{AID}=\\widehat{CIK}$ (hai cạnh, hai góc tương ứng).\nMà $\\widehat{AID}+\\widehat{DIC}=180^\\circ$ (hai góc kề bù)\nnên $\\widehat{CIK}+\\widehat{DIC}=180^\\circ$.\nTia $Ay$ nằm trên nửa mặt phẳng bờ $AB$ chứa $C$ và cùng hướng với tia $BC$\nnên $K$ và $B$ (cũng là $K$ và $D$) nằm hai phía của đường thẳng $AC$.\nDo đó hai tia $ID$, $IK$ đối nhau, tức là ba điểm $D$, $I$, $K$ thẳng hàng.\nVậy $I$ nằm giữa $D$, $K$ và $ID=IK$ nên $I$ là trung điểm của $DK$."
+ },
+ {
+  "ma_cau": "HHC015172",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\triangle ABC$ có $\\widehat{A}=30^\\circ$, $\\widehat{B}-\\widehat{C}=30^\\circ$. Tam giác $ABC$ là:",
+  "lua_chon": [
+   "Tam giác vuông tại $B$",
+   "Tam giác vuông tại $C$",
+   "Tam giác nhọn",
+   "Tam giác tù"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biết tổng và hiệu của hai góc $\\widehat{B}$, $\\widehat{C}$ thì tìm được từng góc rồi xét loại tam giác.\n\n**Bước 1.** Dùng tổng ba góc của tam giác để tìm tổng $\\widehat{B}+\\widehat{C}$.\n\n**Bước 2.** Kết hợp với hiệu $\\widehat{B}-\\widehat{C}$ để tính số đo từng góc.\n\n**Bước 3.** Xem trong ba góc có góc nào bằng $90^\\circ$ hay lớn hơn $90^\\circ$ để kết luận loại tam giác.\n\n**Phần 2. Trình bày**\n\nXét $\\triangle ABC$ có:\n$\\widehat{A}+\\widehat{B}+\\widehat{C}=180^\\circ$ (tổng ba góc của một tam giác)\n$\\widehat{B}+\\widehat{C}=180^\\circ-30^\\circ=150^\\circ$\nMà $\\widehat{B}-\\widehat{C}=30^\\circ$ (gt)\nSuy ra:\n$\\widehat{B}=(150^\\circ+30^\\circ):2=90^\\circ$\n$\\widehat{C}=150^\\circ-90^\\circ=60^\\circ$\nTam giác $ABC$ có $\\widehat{B}=90^\\circ$ nên vuông tại $B$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "HHC021131",
+  "loai": "trac_nghiem",
+  "de": "Cho hình vẽ, biết $Ax$ là tia phân giác của $\\widehat{CAy}$. Biết tia $Ay$ là tia đối của tia $AB$, $\\widehat{BAC}=70^\\circ$ và $\\widehat{ACB}=55^\\circ$. Khẳng định nào sau đây sai?",
+  "lua_chon": [
+   "$\\widehat{xAy}=55^\\circ$",
+   "$Ax\\parallel BC$ vì có hai góc ở vị trí đồng vị bằng nhau.",
+   "Vì $Ax$ là tia phân giác của $\\widehat{CAy}$ nên $\\widehat{yAC}=2.\\widehat{xAC}$",
+   "$\\widehat{BAC}+\\widehat{ABC}=180^\\circ$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính lần lượt các góc $\\widehat{yAC}$, $\\widehat{xAy}$, $\\widehat{ABC}$ rồi kiểm tra từng khẳng định bằng số đo vừa tìm.\n\n**Bước 1.** Dùng hai góc kề bù tại $A$ để tính $\\widehat{yAC}$, rồi dùng tia phân giác để tính $\\widehat{xAy}$.\n\n**Bước 2.** Dùng tổng ba góc của tam giác $ABC$ để tính $\\widehat{ABC}$.\n\n**Bước 3.** So sánh $\\widehat{xAy}$ với $\\widehat{ABC}$ để xét khẳng định về song song, sau đó cộng số đo ở khẳng định cuối.\n\n**Phần 2. Trình bày**\n\nVì tia $Ay$ là tia đối của tia $AB$ (gt)\n\nnên $\\widehat{BAC}$ và $\\widehat{yAC}$ là hai góc kề bù.\n\nSuy ra $\\widehat{yAC}=180^\\circ-\\widehat{BAC}=180^\\circ-70^\\circ=110^\\circ$ (hai góc kề bù).\n\nVì $Ax$ là tia phân giác của $\\widehat{CAy}$ (gt)\n\nnên $\\widehat{xAy}=\\widehat{xAC}=\\dfrac{110^\\circ}{2}=55^\\circ$.\n\nDo đó A đúng.\n\nVì tia $Ax$ nằm giữa hai tia $Ay$, $AC$ và $\\widehat{xAy}=\\widehat{xAC}$ (cmt)\n\nnên $\\widehat{yAC}=\\widehat{yAx}+\\widehat{xAC}=2.\\widehat{xAC}$, do đó C đúng.\n\nXét $\\triangle ABC$ có:\n\n$\\widehat{ABC}=180^\\circ-\\widehat{BAC}-\\widehat{ACB}$ (tổng ba góc của tam giác)\n\n$\\widehat{ABC}=180^\\circ-70^\\circ-55^\\circ=55^\\circ$.\n\nVì $\\widehat{xAy}=\\widehat{ABC}=55^\\circ$ và hai góc này ở vị trí đồng vị\n\nnên $Ax\\parallel BC$ (dấu hiệu nhận biết hai đường thẳng song song), do đó B đúng.\n\nTa có $\\widehat{BAC}+\\widehat{ABC}=70^\\circ+55^\\circ=125^\\circ\\ne180^\\circ$.\n\nDo đó D sai.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015081",
+  "loai": "tra_loi_ngan",
+  "de": "Tính số đo $x$ trong hình sau (Hình $2$): ba điểm $K$, $E$, $D$ thẳng hàng; $H$ là một điểm ngoài đường thẳng $KD$; $\\widehat{HKE}=32^\\circ$, $\\widehat{EHD}=56^\\circ$, $\\widehat{HDE}=67^\\circ$ và $x=\\widehat{KHE}$.",
+  "dap_an": "25",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính góc $\\widehat{HED}$ trong tam giác $HED$, rồi dùng góc kề bù hoặc góc ngoài để tìm $x$ trong tam giác $HKE$.\n\n**Bước 1.** Tính $\\widehat{HED}$ từ tổng ba góc của tam giác $HED$ khi đã biết hai góc kia.\n\n**Bước 2.** Tính $\\widehat{HEK}$ vì $\\widehat{HEK}$ và $\\widehat{HED}$ là hai góc kề bù.\n\n**Bước 3.** Áp dụng tổng ba góc cho tam giác $HKE$ để tìm $x$.\n\n**Phần 2. Trình bày**\n\nXét $\\triangle HED$ có:\n\n$\\widehat{EHD}+\\widehat{HDE}+\\widehat{HED}=180^\\circ$ (tổng ba góc của tam giác)\n\n$56^\\circ+67^\\circ+\\widehat{HED}=180^\\circ$\n\n$\\widehat{HED}=180^\\circ-123^\\circ=57^\\circ$\n\nVì $K$, $E$, $D$ thẳng hàng nên $\\widehat{HEK}$ và $\\widehat{HED}$ là hai góc kề bù:\n\n$\\widehat{HEK}=180^\\circ-57^\\circ=123^\\circ$\n\nXét $\\triangle HKE$ có:\n\n$\\widehat{HKE}+\\widehat{KHE}+\\widehat{HEK}=180^\\circ$ (tổng ba góc của tam giác)\n\n$32^\\circ+x+123^\\circ=180^\\circ$\n\n$x=180^\\circ-155^\\circ=25^\\circ$\n\nVậy $x=25^\\circ$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015207",
+  "loai": "tu_luan",
+  "de": "Quan sát hình vẽ và trả lời câu hỏi sau.\nHình bên trái: tam giác $ABC$ có $\\widehat{A}=60^\\circ$; $E$ thuộc $AB$, $D$ thuộc $AC$ sao cho $CE\\perp AB$ và $BD\\perp AC$; $CE$ cắt $BD$ tại $I$. Tính số đo góc $DIC$.\nHình bên phải: $\\triangle ABC=\\triangle NMO$, $\\widehat{ABC}=55^\\circ$, $\\widehat{MON}=38^\\circ$. Tính số đo góc $N$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hình trái dùng hai tam giác vuông liên tiếp và tổng ba góc; hình phải dùng hai tam giác bằng nhau để biết hai góc của tam giác $ABC$.\n\n**Bước 1.** Hình trái: tìm góc $\\widehat{ACE}$ trong tam giác vuông $AEC$.\n\n**Bước 2.** Hình trái: dùng tam giác vuông $IDC$ để tìm góc $\\widehat{DIC}$.\n\n**Bước 3.** Hình phải: từ hai tam giác bằng nhau tìm góc $\\widehat{ACB}$ bằng góc tương ứng.\n\n**Bước 4.** Hình phải: tìm góc $\\widehat{BAC}$ rồi suy ra góc $N$ tương ứng.\n\n**Phần 2. Trình bày**\n\nHình bên trái: xét $\\triangle AEC$ vuông tại $E$ ($CE\\perp AB$, gt) có:\n$\\widehat{A}+\\widehat{ACE}=90^\\circ$ (trong tam giác vuông, hai góc nhọn phụ nhau)\nhay $60^\\circ+\\widehat{ACE}=90^\\circ$.\nSuy ra $\\widehat{ACE}=30^\\circ$.\nVì $I$ thuộc $CE$, $D$ thuộc $AC$\nnên $\\widehat{DCI}=\\widehat{ACE}=30^\\circ$.\nXét $\\triangle IDC$ vuông tại $D$ ($BD\\perp AC$, gt) có:\n$\\widehat{DIC}+\\widehat{DCI}=90^\\circ$ (trong tam giác vuông, hai góc nhọn phụ nhau).\nSuy ra $\\widehat{DIC}=90^\\circ-30^\\circ=60^\\circ$.\nHình bên phải: vì $\\triangle ABC=\\triangle NMO$ (gt)\nnên $\\widehat{ACB}=\\widehat{NOM}=38^\\circ$ (hai góc tương ứng).\nXét $\\triangle ABC$ có:\n$\\widehat{BAC}+\\widehat{ABC}+\\widehat{ACB}=180^\\circ$ (tổng ba góc của tam giác)\nhay $\\widehat{BAC}+55^\\circ+38^\\circ=180^\\circ$.\nSuy ra $\\widehat{BAC}=87^\\circ$.\nVì $\\triangle ABC=\\triangle NMO$ (gt)\nnên $\\widehat{N}=\\widehat{BAC}=87^\\circ$ (hai góc tương ứng).\nVậy hình bên trái $\\widehat{DIC}=60^\\circ$; hình bên phải $\\widehat{N}=87^\\circ$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC002961",
+  "loai": "trac_nghiem",
+  "de": "Cho tam giác $MNP$ có $MN=MP$ và $\\widehat{NMP}=70^\\circ$. Số đo $\\widehat{MPN}$ bằng",
+  "lua_chon": [
+   "$55^\\circ$",
+   "$70^\\circ$",
+   "$110^\\circ$",
+   "$140^\\circ$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tam giác có hai cạnh bằng nhau là tam giác cân, hai góc ở đáy bằng nhau.\n\n**Bước 1.** Từ $MN=MP$, xác định tam giác cân tại đỉnh nào và hai góc ở đáy là hai góc nào.\n\n**Bước 2.** Dùng tổng ba góc của tam giác để tính tổng hai góc ở đáy.\n\n**Bước 3.** Chia đôi tổng đó vì hai góc ở đáy bằng nhau rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nVì $MN=MP$ nên $\\Delta MNP$ cân tại $M$, suy ra $\\widehat{MNP}=\\widehat{MPN}$.\n\nTrong $\\Delta MNP$ có $\\widehat{NMP}+\\widehat{MNP}+\\widehat{MPN}=180^\\circ$ (tổng ba góc của một tam giác).\n\n$\\widehat{MNP}+\\widehat{MPN}=180^\\circ-70^\\circ=110^\\circ$\n\n$\\widehat{MPN}=110^\\circ:2=55^\\circ$\n\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015116",
+  "loai": "tu_luan",
+  "de": "Cho $\\triangle ABC$ cân tại $A$ có $I$ là trung điểm của $BC$.\na) Chứng minh $\\triangle ABI=\\triangle ACI$.\nb) Trên tia đối của tia $IA$ lấy điểm $D$ sao cho $IA=ID$. Chứng minh $AB=CD$.\nc) Trên đường thẳng vuông góc với $BC$ tại $B$ lấy điểm $E$ cùng phía với điểm $D$ so với đường thẳng $BC$ sao cho $BE=AI$. Gọi $O$ là trung điểm của $BI$. Chứng minh ba điểm $A$, $O$, $E$ thẳng hàng.\nd) Biết $\\widehat{BEI}=40^\\circ$. Tính số đo góc $ACB$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $I$ là trung điểm của $BC$ và $AD$ nên có hai tam giác bằng nhau; $AI\\perp BC$ nhờ hai góc kề bù bằng nhau.\n\n**Bước 1.** Ý a và b: dùng c.c.c cho $\\triangle ABI$, $\\triangle ACI$ và c.g.c cho $\\triangle AIB$, $\\triangle DIC$.\n\n**Bước 2.** Ý c: chứng minh $\\triangle OBE=\\triangle OIA$ rồi dùng hai góc kề bù ở $O$ để có ba điểm thẳng hàng.\n\n**Bước 3.** Ý d: chứng minh $\\triangle EBI=\\triangle AIC$ để có $\\widehat{IAC}=40^\\circ$ rồi tính $\\widehat{ACB}$ trong tam giác vuông $AIC$.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle ABI$ và $\\triangle ACI$ có:\n$AB=AC$ ($\\triangle ABC$ cân tại $A$);\n$IB=IC$ ($I$ là trung điểm của $BC$);\n$AI$ chung\nnên $\\triangle ABI=\\triangle ACI$ (c.c.c).\n\nb) Xét $\\triangle AIB$ và $\\triangle DIC$ có:\n$IA=ID$ (gt);\n$\\widehat{AIB}=\\widehat{DIC}$ (hai góc đối đỉnh);\n$IB=IC$ ($I$ là trung điểm của $BC$)\nnên $\\triangle AIB=\\triangle DIC$ (c.g.c).\nSuy ra $AB=CD$ (hai cạnh tương ứng).\n\nc) $\\widehat{AIB}=\\widehat{AIC}$ (hai góc tương ứng của $\\triangle ABI=\\triangle ACI$).\n$\\widehat{AIB}+\\widehat{AIC}=180^\\circ$ (hai góc kề bù).\nSuy ra $\\widehat{AIB}=\\widehat{AIC}=90^\\circ$, tức $AI\\perp BC$.\nXét $\\triangle OBE$ và $\\triangle OIA$ có:\n$OB=OI$ ($O$ là trung điểm của $BI$);\n$\\widehat{OBE}=\\widehat{OIA}=90^\\circ$ ($EB\\perp BC$, $AI\\perp BC$);\n$BE=IA$ (gt)\nnên $\\triangle OBE=\\triangle OIA$ (c.g.c).\nSuy ra $\\widehat{BOE}=\\widehat{IOA}$ (hai góc tương ứng).\n$\\widehat{BOA}+\\widehat{IOA}=180^\\circ$ (hai góc kề bù, $O$ nằm giữa $B$ và $I$).\nSuy ra $\\widehat{BOA}+\\widehat{BOE}=180^\\circ$.\n$A$ và $E$ nằm hai phía của $BC$ ($E$ cùng phía với $D$, $D$ khác phía $A$).\nVậy hai tia $OA$, $OE$ đối nhau, tức $A$, $O$, $E$ thẳng hàng.\n\nd) Xét $\\triangle EBI$ và $\\triangle AIC$ có:\n$EB=AI$ (gt);\n$\\widehat{EBI}=\\widehat{AIC}=90^\\circ$ (cmt);\n$BI=IC$ ($I$ là trung điểm của $BC$)\nnên $\\triangle EBI=\\triangle AIC$ (c.g.c).\nSuy ra $\\widehat{IAC}=\\widehat{BEI}=40^\\circ$ (hai góc tương ứng).\n$\\triangle AIC$ vuông tại $I$ nên $\\widehat{ACB}=90^\\circ-\\widehat{IAC}=90^\\circ-40^\\circ=50^\\circ$.\nVậy $\\widehat{ACB}=50^\\circ$."
+ },
+ {
+  "ma_cau": "HHC015137",
+  "loai": "tu_luan",
+  "de": "Cho $\\triangle ABC$ cân tại $A$, gọi điểm $M$ là trung điểm của $BC$.\na) Chứng minh: $\\triangle ABM=\\triangle ACM$.\nb) Chứng minh: $AM$ là phân giác của $\\widehat{BAC}$ và $AM\\perp BC$.\nc) Trên cạnh $AB$ lấy điểm $H$, trên cạnh $AC$ lấy điểm $K$ sao cho $AH=AK$. Gọi giao điểm của $HK$ và $AM$ là $I$. Chứng minh: $AI\\perp HK$.\nd) Chứng minh rằng $HK\\parallel BC$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $\\triangle ABM=\\triangle ACM$ cho ra hai góc bằng nhau ở $A$ và ở $M$; hai kết quả này dùng cho mọi ý sau.\n\n**Bước 1.** Ý a và b: dùng ba cặp cạnh bằng nhau (c.c.c), từ đó suy ra hai góc tương ứng bằng nhau và kề bù thì vuông.\n\n**Bước 2.** Ý c: chứng minh $\\triangle AHI=\\triangle AKI$ (c.g.c) rồi lập luận tương tự ý b.\n\n**Bước 3.** Ý d: $HK$ và $BC$ cùng vuông góc với $AM$, tạo hai góc đồng vị bằng nhau.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle ABM$ và $\\triangle ACM$ có:\n$AB=AC$ ($\\triangle ABC$ cân tại $A$);\n$BM=CM$ ($M$ là trung điểm $BC$);\n$AM$ là cạnh chung\nnên $\\triangle ABM=\\triangle ACM$ (c.c.c).\n\nb) Vì $\\triangle ABM=\\triangle ACM$ (cmt)\nnên $\\widehat{BAM}=\\widehat{CAM}$ (hai góc tương ứng).\nTia $AM$ nằm giữa hai tia $AB$, $AC$\nnên $AM$ là tia phân giác của $\\widehat{BAC}$.\nLại có $\\widehat{AMB}=\\widehat{AMC}$ (hai góc tương ứng).\nMà $\\widehat{AMB}+\\widehat{AMC}=180^\\circ$ (hai góc kề bù)\nnên $\\widehat{AMB}=\\widehat{AMC}=90^\\circ$.\nVậy $AM\\perp BC$.\n\nc) Vì $I$ nằm trên tia $AM$ nên tia $AI$ trùng tia $AM$.\nDo đó $\\widehat{HAI}=\\widehat{KAI}$ (vì $\\widehat{BAM}=\\widehat{CAM}$ (cmt)).\nXét $\\triangle AHI$ và $\\triangle AKI$ có:\n$AH=AK$ (gt);\n$\\widehat{HAI}=\\widehat{KAI}$ (cmt);\n$AI$ là cạnh chung\nnên $\\triangle AHI=\\triangle AKI$ (c.g.c).\nSuy ra $\\widehat{AIH}=\\widehat{AIK}$ (hai góc tương ứng).\nMà $\\widehat{AIH}+\\widehat{AIK}=180^\\circ$ (hai góc kề bù, $I$ nằm giữa $H$ và $K$)\nnên $\\widehat{AIH}=90^\\circ$.\nVậy $AI\\perp HK$.\n\nd) Ta có $\\widehat{AIH}=90^\\circ$ (cmt) và $\\widehat{AMB}=90^\\circ$ (cmt)\nnên $\\widehat{AIH}=\\widehat{AMB}$.\nHai góc này ở vị trí đồng vị (cát tuyến $AM$ cắt $HK$ và $BC$)\nnên $HK\\parallel BC$ (dấu hiệu hai góc đồng vị bằng nhau)."
+ },
+ {
+  "ma_cau": "HHC015076",
+  "loai": "tu_luan",
+  "de": "Cho $\\triangle ABC$ có $\\widehat{A}=90^\\circ$, $AB=AC$, gọi $K$ là trung điểm $BC$.\na) Chứng minh $\\triangle AKB=\\triangle AKC$\nb) Chứng minh $AK\\perp BC$\nc) Từ $C$ kẻ đường vuông góc với $BC$ tại $C$ cắt đường thẳng $AB$ tại $E$. Chứng minh: $EC\\parallel AK$.\nd) Chứng minh: $CB=CE$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tam giác $ABC$ vuông cân nên hai góc nhọn bằng $45^\\circ$; tam giác $BCE$ có góc vuông tại $C$ nên cũng có hai góc nhọn bằng nhau.\n\n**Bước 1.** Chứng minh $\\triangle AKB=\\triangle AKC$ theo c.c.c rồi suy ra $AK\\perp BC$ nhờ hai góc kề bù bằng nhau.\n\n**Bước 2.** Vì $EC$ và $AK$ cùng vuông góc với $BC$ nên chúng song song.\n\n**Bước 3.** Tính các góc của tam giác $BCE$ để thấy $\\widehat{B}=\\widehat{E}$, từ đó suy ra tam giác cân và $CB=CE$.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle AKB$ và $\\triangle AKC$ có:\n$AB=AC$ (gt)\n$KB=KC$ ($K$ là trung điểm của $BC$)\n$AK$ là cạnh chung\nnên $\\triangle AKB=\\triangle AKC$ (c.c.c).\n\nb) Vì $\\triangle AKB=\\triangle AKC$ (cmt) nên $\\widehat{AKB}=\\widehat{AKC}$ (hai góc tương ứng).\nMà $\\widehat{AKB}+\\widehat{AKC}=180^\\circ$ (hai góc kề bù)\nnên $\\widehat{AKB}=\\widehat{AKC}=90^\\circ$.\nVậy $AK\\perp BC$.\n\nc) Ta có $AK\\perp BC$ (cmt) và $EC\\perp BC$ (gt)\nnên $EC\\parallel AK$ (cùng vuông góc với $BC$).\n\nd) $\\triangle ABC$ có $AB=AC$ (gt) nên $\\triangle ABC$ cân tại $A$.\nDo đó $\\widehat{B}=\\widehat{C}$ (tính chất tam giác cân).\nMà $\\widehat{B}+\\widehat{C}=180^\\circ-\\widehat{A}=90^\\circ$ (tổng ba góc của tam giác)\nnên $\\widehat{ABC}=45^\\circ$.\n$\\triangle BCE$ vuông tại $C$ (gt) nên $\\widehat{CBE}<90^\\circ$ (tổng ba góc của tam giác).\nNếu $E$ thuộc tia đối của tia $BA$ thì $\\widehat{CBE}=180^\\circ-45^\\circ=135^\\circ$ (hai góc kề bù), vô lí.\nDo đó $E$ thuộc tia $BA$\nvà $\\widehat{CBE}=\\widehat{ABC}=45^\\circ$.\n$\\widehat{BEC}=180^\\circ-90^\\circ-45^\\circ=45^\\circ$ (tổng ba góc của tam giác).\nSuy ra $\\widehat{CBE}=\\widehat{CEB}$\nnên $\\triangle CBE$ cân tại $C$ (dấu hiệu nhận biết tam giác cân).\nVậy $CB=CE$."
+ },
+ {
+  "ma_cau": "HHC002960",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\Delta ABC$ vuông tại $A$. Khẳng định nào dưới đây **sai**?",
+  "lua_chon": [
+   "$\\widehat{B}+\\widehat{C}=\\widehat{A}$",
+   "$\\widehat{B}+\\widehat{C}=90^\\circ$",
+   "$\\widehat{A}=90^\\circ$",
+   "$\\widehat{B}+\\widehat{C}<90^\\circ$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tam giác vuông có một góc $90^\\circ$ và hai góc nhọn còn lại phụ nhau, tức là có tổng đúng bằng $90^\\circ$.\n\n**Bước 1.** Từ giả thiết vuông tại $A$, ghi lại số đo $\\widehat{A}$.\n\n**Bước 2.** Dùng định lí tổng ba góc của tam giác để tìm tổng $\\widehat{B}+\\widehat{C}$.\n\n**Bước 3.** Kiểm từng khẳng định với hai kết quả trên và chọn khẳng định không đúng.\n\n**Chú ý:** đề hỏi khẳng định **sai**, không phải khẳng định đúng.\n\n**Phần 2. Trình bày**\n\nVì $\\Delta ABC$ vuông tại $A$ nên $\\widehat{A}=90^\\circ$, khẳng định $C$ đúng.\n\nTrong $\\Delta ABC$ có $\\widehat{A}+\\widehat{B}+\\widehat{C}=180^\\circ$ (tổng ba góc của một tam giác).\n\nSuy ra $\\widehat{B}+\\widehat{C}=180^\\circ-90^\\circ=90^\\circ$, khẳng định $B$ đúng.\n\nVì $\\widehat{B}+\\widehat{C}=90^\\circ$ và $\\widehat{A}=90^\\circ$ nên $\\widehat{B}+\\widehat{C}=\\widehat{A}$, khẳng định $A$ đúng.\n\nVì $\\widehat{B}+\\widehat{C}=90^\\circ$ nên khẳng định $\\widehat{B}+\\widehat{C}<90^\\circ$ sai.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015128",
+  "loai": "tu_luan",
+  "de": "Cho $\\widehat{mOn}=100^\\circ$, tia $Ox$ là tia phân giác của $\\widehat{mOn}$. Lấy điểm $H$ thuộc tia $Ox$, đường thẳng vuông góc với $OH$ tại $H$ cắt các tia $Om$, $On$ lần lượt tại $A$, $B$.\na) Chứng minh: $HA=HB$. Tam giác $OAB$ là tam giác gì?\nb) Tính số đo các góc tam giác $OAB$;\nc) Trên tia $Ox$ lấy điểm $C$ sao cho $\\widehat{HBC}=60^\\circ$. Chứng minh: tam giác $ABC$ đều.\nd) Trên cạnh $BC$ lấy điểm $E$ sao cho $BE=BO$. Chứng minh: $AB=OE$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tia phân giác $Ox$ vuông góc với $AB$ tại $H$ nên hai tam giác vuông $OHA$, $OHB$ bằng nhau theo g.c.g, suy ra tam giác cân.\n\n**Bước 1.** Chứng minh $\\triangle OHA=\\triangle OHB$ để có $HA=HB$ và $OA=OB$, rồi tính các góc của tam giác cân $OAB$.\n\n**Bước 2.** Chứng minh $\\triangle CHA=\\triangle CHB$ để có tam giác $ABC$ cân tại $C$ với một góc bằng $60^\\circ$.\n\n**Bước 3.** So sánh hai tam giác cân $AOB$ và $OBE$ có hai cạnh bên bằng nhau và góc ở đỉnh cùng $100^\\circ$ để suy ra $AB=OE$.\n\n**Phần 2. Trình bày**\n\na) Vì $Ox$ là phân giác của $\\widehat{mOn}$ nên $\\widehat{AOH}=\\widehat{BOH}=\\dfrac{100^\\circ}{2}=50^\\circ$.\nXét $\\triangle OHA$ và $\\triangle OHB$ có:\n$\\widehat{AOH}=\\widehat{BOH}$ (cmt)\n$OH$ chung\n$\\widehat{OHA}=\\widehat{OHB}=90^\\circ$ (gt)\nnên $\\triangle OHA=\\triangle OHB$ (g.c.g).\nDo đó $HA=HB$ và $OA=OB$ (hai cạnh tương ứng).\nVậy $\\triangle OAB$ cân tại $O$.\n\nb) $\\triangle OAB$ cân tại $O$ có $\\widehat{AOB}=100^\\circ$.\nNên $\\widehat{OAB}=\\widehat{OBA}=\\dfrac{180^\\circ-100^\\circ}{2}=40^\\circ$ (tính chất tam giác cân và tổng ba góc).\nVậy $\\widehat{AOB}=100^\\circ$, $\\widehat{OAB}=\\widehat{OBA}=40^\\circ$.\n\nc) Xét $\\triangle CHA$ và $\\triangle CHB$ có:\n$CH$ chung\n$\\widehat{CHA}=\\widehat{CHB}=90^\\circ$ (vì $AB\\perp OH$)\n$HA=HB$ (cma)\nnên $\\triangle CHA=\\triangle CHB$ (c.g.c).\nDo đó $CA=CB$ và $\\widehat{CAH}=\\widehat{CBH}=60^\\circ$ (hai góc tương ứng).\nVì $H$ nằm giữa $A$, $B$ nên $\\widehat{CBA}=\\widehat{CBH}=60^\\circ$ và $\\widehat{CAB}=\\widehat{CAH}=60^\\circ$.\nSuy ra $\\widehat{ACB}=180^\\circ-60^\\circ-60^\\circ=60^\\circ$ (tổng ba góc của tam giác).\nTam giác $ABC$ có ba góc đều bằng $60^\\circ$ nên là tam giác đều.\n\nd) $O$ và $C$ nằm ở hai phía của $H$ trên tia $Ox$\nnên $\\widehat{OBC}=\\widehat{OBH}+\\widehat{HBC}=40^\\circ+60^\\circ=100^\\circ$\ntức $\\widehat{OBE}=100^\\circ$.\nXét $\\triangle AOB$ và $\\triangle OBE$ có:\n$OA=BO$ (vì $OA=OB$, cma)\n$\\widehat{AOB}=\\widehat{OBE}=100^\\circ$ (cmt)\n$OB=BE$ (gt)\nnên $\\triangle AOB=\\triangle OBE$ (c.g.c).\nDo đó $AB=OE$ (hai cạnh tương ứng)."
+ }
+]

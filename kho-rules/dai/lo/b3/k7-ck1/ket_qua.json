@@ -1,0 +1,1643 @@
+{
+ "mau": {
+  "tong": 20,
+  "cao": 16,
+  "caoDung": 14,
+  "sai": [
+   {
+    "ma_cau": "T107000000363",
+    "dang_bai_id": null,
+    "chac": null,
+    "ly_do": "THIẾU DẠNG: Phân loại dữ liệu (số liệu, có thể sắp thứ tự) – Thống kê",
+    "mau": "NDB01349"
+   },
+   {
+    "ma_cau": "T107000000433",
+    "dang_bai_id": "NDB01037",
+    "chac": "cao",
+    "ly_do": "Tính căn bậc hai số học cơ bản của một số.",
+    "mau": "NDB00933"
+   },
+   {
+    "ma_cau": "T107000000235",
+    "dang_bai_id": "NDB01206",
+    "chac": "vua",
+    "ly_do": "Đếm số thập phân vô hạn tuần hoàn trong nhóm số, nhưng nhóm có căn bậc hai.",
+    "mau": "NDB00443"
+   },
+   {
+    "ma_cau": "T1070000002607",
+    "dang_bai_id": "NDB03738",
+    "chac": "cao",
+    "ly_do": "Bảng tỉ lệ nghịch nhiều ô trống, tìm hệ số và công thức.",
+    "mau": "NDB03737"
+   }
+  ]
+ },
+ "cau": [
+  {
+   "ma_cau": "T1070000003609",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính tổng hợp có giá trị tuyệt đối và căn.",
+   "cu": {
+    "ma_cau": "T1070000003609",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003543",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "Đọc biểu đồ rồi tính tỉ số; hình không thấy, đề thiếu số liệu.",
+   "cu": {
+    "ma_cau": "T1070000003543",
+    "dang_bai_id": "NDB01349",
+    "chac": "cao"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003597",
+   "dang_bai_id": "NDB00799",
+   "chac": "cao",
+   "ly_do": "Biểu thức tổng hợp 3–4 bước có luỹ thừa số hữu tỉ.",
+   "cu": {
+    "ma_cau": "T1070000003597",
+    "dang_bai_id": "NDB00799",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003654",
+   "dang_bai_id": "NDB01340",
+   "chac": "vua",
+   "ly_do": "Tìm cặp nguyên với |y| và tích; bài nâng cao có giá trị tuyệt đối, dạng chưa rõ.",
+   "cu": {
+    "ma_cau": "T1070000003654",
+    "dang_bai_id": "NDB01340",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003591",
+   "dang_bai_id": "NDB00808",
+   "chac": "cao",
+   "ly_do": "Tìm GTNN biểu thức kết hợp giá trị tuyệt đối và bình phương.",
+   "cu": {
+    "ma_cau": "T1070000003591",
+    "dang_bai_id": "NDB00808",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003546",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "Tích hai biểu thức bằng 0, tìm x.",
+   "cu": {
+    "ma_cau": "T1070000003546",
+    "dang_bai_id": "NDB01222",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003592",
+   "dang_bai_id": "NDB01344",
+   "chac": "cao",
+   "ly_do": "Tìm x để phân thức có giá trị nguyên.",
+   "cu": {
+    "ma_cau": "T1070000003592",
+    "dang_bai_id": "NDB01340",
+    "chac": "vua"
+   },
+   "nhom": "lech"
+  },
+  {
+   "ma_cau": "T1070000003573",
+   "dang_bai_id": "NDB00800",
+   "chac": "vua",
+   "ly_do": "Tính hợp lý với luỹ thừa; có thể thuộc nhân chia luỹ thừa 00883.",
+   "cu": {
+    "ma_cau": "T1070000003573",
+    "dang_bai_id": "NDB00883",
+    "chac": "cao"
+   },
+   "nhom": "lech"
+  },
+  {
+   "ma_cau": "T1070000003603",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối và luỹ thừa.",
+   "cu": {
+    "ma_cau": "T1070000003603",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000001458",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "Tìm x cần gom các hạng tử chứa x về một vế (chuyển vế).",
+   "cu": {
+    "ma_cau": "T1070000001458",
+    "dang_bai_id": "NDB00798",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003602",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "Phép tính có căn bậc hai và luỹ thừa, không có giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003602",
+    "dang_bai_id": "NDB00933",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003644",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "Tìm x với biểu thức chứa x trong giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003644",
+    "dang_bai_id": "NDB00935",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003629",
+   "dang_bai_id": "NDB00799",
+   "chac": "cao",
+   "ly_do": "Biểu thức tổng hợp 3–4 bước có luỹ thừa, đổi phần trăm.",
+   "cu": {
+    "ma_cau": "T1070000003629",
+    "dang_bai_id": "NDB00799",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000001428",
+   "dang_bai_id": "NDB00799",
+   "chac": "cao",
+   "ly_do": "Biểu thức tổng hợp có hỗn số, luỹ thừa, phép chia.",
+   "cu": {
+    "ma_cau": "T1070000001428",
+    "dang_bai_id": "NDB00799",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003649",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có căn, giá trị tuyệt đối và chia luỹ thừa.",
+   "cu": {
+    "ma_cau": "T1070000003649",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003632",
+   "dang_bai_id": "NDB01235",
+   "chac": "cao",
+   "ly_do": "Tìm x ở số mũ, đưa về cùng cơ số.",
+   "cu": {
+    "ma_cau": "T1070000003632",
+    "dang_bai_id": "NDB01235",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000001437",
+   "dang_bai_id": "NDB00422",
+   "chac": "vua",
+   "ly_do": "Tính hợp lý cần phá ngoặc, nhưng có số thập phân vô hạn tuần hoàn 1,(6).",
+   "cu": {
+    "ma_cau": "T1070000001437",
+    "dang_bai_id": "NDB00803",
+    "chac": "vua"
+   },
+   "nhom": "lech"
+  },
+  {
+   "ma_cau": "T1070000003568",
+   "dang_bai_id": "NDB00800",
+   "chac": "cao",
+   "ly_do": "Tính hợp lý có luỹ thừa số hữu tỉ, rút thừa số chung (luật dạng 00800).",
+   "cu": {
+    "ma_cau": "T1070000003568",
+    "dang_bai_id": "NDB00800",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003544",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "Đọc biểu đồ rồi tính; hình không thấy, đề không đủ số liệu.",
+   "cu": {
+    "ma_cau": "T1070000003544",
+    "dang_bai_id": "NDB01349",
+    "chac": "cao"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000001469",
+   "dang_bai_id": "NDB01235",
+   "chac": "cao",
+   "ly_do": "Tìm x ở số mũ, đưa hai vế về cùng cơ số.",
+   "cu": {
+    "ma_cau": "T1070000001469",
+    "dang_bai_id": "NDB01337",
+    "chac": "vua"
+   },
+   "nhom": "lech"
+  },
+  {
+   "ma_cau": "T1070000003627",
+   "dang_bai_id": "NDB00421",
+   "chac": "cao",
+   "ly_do": "Ghép các phân số cùng mẫu thành số nguyên.",
+   "cu": {
+    "ma_cau": "T1070000003627",
+    "dang_bai_id": "NDB00421",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003635",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "Đọc biểu đồ đoạn thẳng rồi tính; hình không thấy, đề thiếu số liệu.",
+   "cu": {
+    "ma_cau": "T1070000003635",
+    "dang_bai_id": "NDB01349",
+    "chac": "cao"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003598",
+   "dang_bai_id": "NDB00800",
+   "chac": "cao",
+   "ly_do": "Biểu thức tổng hợp nhiều bước có căn, giá trị tuyệt đối, luỹ thừa.",
+   "cu": {
+    "ma_cau": "T1070000003598",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "lech"
+  },
+  {
+   "ma_cau": "T1070000003579",
+   "dang_bai_id": "NDB01337",
+   "chac": "cao",
+   "ly_do": "Tìm x với căn bậc hai của một số ở vế phải.",
+   "cu": {
+    "ma_cau": "T1070000003579",
+    "dang_bai_id": "NDB01337",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003553",
+   "dang_bai_id": null,
+   "chac": null,
+   "ly_do": "THIẾU DẠNG: Phân tích, đọc bảng và biểu đồ đoạn thẳng – mệnh đề Đúng/Sai về dữ liệu",
+   "cu": null,
+   "nhom": "trong"
+  },
+  {
+   "ma_cau": "T1070000003614",
+   "dang_bai_id": null,
+   "chac": null,
+   "ly_do": "THIẾU DẠNG: Vẽ biểu đồ hình quạt từ bảng số liệu",
+   "cu": null,
+   "nhom": "trong"
+  },
+  {
+   "ma_cau": "T1070000003652",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "Tích hai biểu thức bằng 0, tìm x.",
+   "cu": {
+    "ma_cau": "T1070000003652",
+    "dang_bai_id": "NDB01222",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003611",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "Tìm x cần gom hạng tử chứa x về một vế, hỗn số.",
+   "cu": {
+    "ma_cau": "T1070000003611",
+    "dang_bai_id": "NDB00798",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003570",
+   "dang_bai_id": "NDB00422",
+   "chac": "cao",
+   "ly_do": "Phá ngoặc có dấu trừ rồi ghép cặp cùng mẫu.",
+   "cu": {
+    "ma_cau": "T1070000003570",
+    "dang_bai_id": "NDB00422",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003569",
+   "dang_bai_id": "NDB00800",
+   "chac": "vua",
+   "ly_do": "Tính hợp lý rút gọn thương các luỹ thừa; có thể thuộc 00883.",
+   "cu": {
+    "ma_cau": "T1070000003569",
+    "dang_bai_id": "NDB00883",
+    "chac": "cao"
+   },
+   "nhom": "lech"
+  },
+  {
+   "ma_cau": "T1070000003550",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "Tìm x với căn trong giá trị tuyệt đối, đếm giá trị x.",
+   "cu": {
+    "ma_cau": "T1070000003550",
+    "dang_bai_id": "NDB00935",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003636",
+   "dang_bai_id": "NDB00440",
+   "chac": "cao",
+   "ly_do": "Dãy tử liên tiếp, mẫu là luỹ thừa của 3, chứng minh bất đẳng thức.",
+   "cu": {
+    "ma_cau": "T1070000003636",
+    "dang_bai_id": "NDB00440",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003618",
+   "dang_bai_id": null,
+   "chac": null,
+   "ly_do": "THIẾU DẠNG: Lập bảng thống kê từ biểu đồ cột rồi tính phần trăm",
+   "cu": {
+    "ma_cau": "T1070000003618",
+    "dang_bai_id": "NDB01349",
+    "chac": "vua"
+   },
+   "nhom": "trong"
+  },
+  {
+   "ma_cau": "T1070000003540",
+   "dang_bai_id": "NDB00455",
+   "chac": "cao",
+   "ly_do": "So sánh hai căn bậc hai số học.",
+   "cu": {
+    "ma_cau": "T1070000003540",
+    "dang_bai_id": "NDB00455",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003645",
+   "dang_bai_id": null,
+   "chac": null,
+   "ly_do": "THIẾU DẠNG: Lập bảng thống kê từ biểu đồ rồi tính tổng, tỉ số phần trăm",
+   "cu": {
+    "ma_cau": "T1070000003645",
+    "dang_bai_id": "NDB01349",
+    "chac": "vua"
+   },
+   "nhom": "trong"
+  },
+  {
+   "ma_cau": "T1070000003549",
+   "dang_bai_id": "NDB00455",
+   "chac": "vua",
+   "ly_do": "So sánh số thập phân âm với số thập phân tuần hoàn để tìm chữ số.",
+   "cu": {
+    "ma_cau": "T1070000003549",
+    "dang_bai_id": "NDB00455",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003535",
+   "dang_bai_id": "NDB01206",
+   "chac": "cao",
+   "ly_do": "Chọn phân số viết được thành số thập phân vô hạn tuần hoàn.",
+   "cu": {
+    "ma_cau": "T1070000003535",
+    "dang_bai_id": "NDB01206",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003593",
+   "dang_bai_id": "NDB00462",
+   "chac": "vua",
+   "ly_do": "GTLN nhiều ý rải ở 3 dạng khác nhau (giá trị tuyệt đối, phân thức, nguyên).",
+   "cu": {
+    "ma_cau": "T1070000003593",
+    "dang_bai_id": "NDB00462",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003642",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "Tích hai biểu thức bằng 0, tìm x.",
+   "cu": {
+    "ma_cau": "T1070000003642",
+    "dang_bai_id": "NDB01222",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003604",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính toàn giá trị tuyệt đối và luỹ thừa.",
+   "cu": {
+    "ma_cau": "T1070000003604",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003576",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "Tìm x với x ở số chia, cần chuyển vế.",
+   "cu": {
+    "ma_cau": "T1070000003576",
+    "dang_bai_id": "NDB00798",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003589",
+   "dang_bai_id": null,
+   "chac": null,
+   "ly_do": "THIẾU DẠNG: Lập bảng thống kê từ biểu đồ cột kép rồi tính phần trăm",
+   "cu": {
+    "ma_cau": "T1070000003589",
+    "dang_bai_id": "NDB01349",
+    "chac": "vua"
+   },
+   "nhom": "trong"
+  },
+  {
+   "ma_cau": "T1070000003620",
+   "dang_bai_id": "NDB01340",
+   "chac": "vua",
+   "ly_do": "Tìm nghiệm nguyên chặn bằng giá trị tuyệt đối luỹ thừa chẵn, bài nâng cao.",
+   "cu": {
+    "ma_cau": "T1070000003620",
+    "dang_bai_id": "NDB01340",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003641",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "Tìm x cần chuyển vế cô lập số hạng chứa x.",
+   "cu": {
+    "ma_cau": "T1070000003641",
+    "dang_bai_id": "NDB00798",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003594",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối, đặt thừa số chung.",
+   "cu": {
+    "ma_cau": "T1070000003594",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003577",
+   "dang_bai_id": "NDB00893",
+   "chac": "cao",
+   "ly_do": "Tìm x với x trong ngoặc, tính phần chứa x trước.",
+   "cu": {
+    "ma_cau": "T1070000003577",
+    "dang_bai_id": "NDB00893",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003662",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "Tìm x với |x-2/5| xuất hiện hai vế, gộp rồi xét hai trường hợp.",
+   "cu": {
+    "ma_cau": "T1070000003662",
+    "dang_bai_id": "NDB00935",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003565",
+   "dang_bai_id": "NDB00421",
+   "chac": "cao",
+   "ly_do": "Ghép các phân số cùng mẫu tạo số nguyên.",
+   "cu": {
+    "ma_cau": "T1070000003565",
+    "dang_bai_id": "NDB00421",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003560",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có luỹ thừa và giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003560",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003580",
+   "dang_bai_id": "NDB00795",
+   "chac": "cao",
+   "ly_do": "Tìm x với x^3 ở cơ số mũ lẻ.",
+   "cu": {
+    "ma_cau": "T1070000003580",
+    "dang_bai_id": "NDB00795",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003606",
+   "dang_bai_id": "NDB00799",
+   "chac": "cao",
+   "ly_do": "Biểu thức tổng hợp 3–4 bước có luỹ thừa.",
+   "cu": {
+    "ma_cau": "T1070000003606",
+    "dang_bai_id": "NDB00799",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003582",
+   "dang_bai_id": "NDB01217",
+   "chac": "cao",
+   "ly_do": "Tìm x với x trong căn bậc hai.",
+   "cu": {
+    "ma_cau": "T1070000003582",
+    "dang_bai_id": "NDB01217",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003655",
+   "dang_bai_id": "NDB00791",
+   "chac": "cao",
+   "ly_do": "Rút nhân tử chung sau khi đổi dấu một thừa số.",
+   "cu": {
+    "ma_cau": "T1070000003655",
+    "dang_bai_id": "NDB00791",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003539",
+   "dang_bai_id": null,
+   "chac": null,
+   "ly_do": "THIẾU DẠNG: Phân loại dữ liệu: số liệu và không là số liệu – Thống kê",
+   "cu": {
+    "ma_cau": "T1070000003539",
+    "dang_bai_id": "NDB01349",
+    "chac": "vua"
+   },
+   "nhom": "trong"
+  },
+  {
+   "ma_cau": "T1070000003538",
+   "dang_bai_id": "NDB01036",
+   "chac": "cao",
+   "ly_do": "Tính chất các tập hợp số N, Z, Q, R, chọn phát biểu sai.",
+   "cu": {
+    "ma_cau": "T1070000003538",
+    "dang_bai_id": "NDB01036",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003605",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có nhiều giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003605",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003557",
+   "dang_bai_id": "NDB00799",
+   "chac": "cao",
+   "ly_do": "Biểu thức tổng hợp 3 bước có luỹ thừa, chia phân số.",
+   "cu": {
+    "ma_cau": "T1070000003557",
+    "dang_bai_id": "NDB00799",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003625",
+   "dang_bai_id": "NDB00799",
+   "chac": "cao",
+   "ly_do": "Biểu thức tổng hợp có ngoặc, luỹ thừa và phép chia.",
+   "cu": {
+    "ma_cau": "T1070000003625",
+    "dang_bai_id": "NDB00799",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003657",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "Phép tính có căn bậc hai và luỹ thừa, không có giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003657",
+    "dang_bai_id": "NDB00933",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003612",
+   "dang_bai_id": "NDB03725",
+   "chac": "cao",
+   "ly_do": "Tìm x từ tỉ lệ thức bằng nhân chéo.",
+   "cu": {
+    "ma_cau": "T1070000003612",
+    "dang_bai_id": "NDB00798",
+    "chac": "vua"
+   },
+   "nhom": "lech"
+  },
+  {
+   "ma_cau": "T1070000003561",
+   "dang_bai_id": "NDB00799",
+   "chac": "vua",
+   "ly_do": "Biểu thức tổng hợp không căn, không GTTĐ, 4–5 bước; ranh giới đơn giản/phức tạp chưa rõ.",
+   "cu": {
+    "ma_cau": "T1070000003561",
+    "dang_bai_id": "NDB00799",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003639",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối và căn; dạng sau thắng là GTTĐ.",
+   "cu": {
+    "ma_cau": "T1070000003639",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003653",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "Đọc biểu đồ hình quạt rồi tính, nhưng số liệu nằm trong hình không thấy được.",
+   "cu": {
+    "ma_cau": "T1070000003653",
+    "dang_bai_id": "NDB01349",
+    "chac": "cao"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003648",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "Phép tính có căn bậc hai, không có giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003648",
+    "dang_bai_id": "NDB00933",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003664",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "So sánh tổng dãy phân số với 1 bằng đánh giá hiệu–tích; không khớp rõ dạng dãy nào.",
+   "cu": {
+    "ma_cau": "T1070000003664",
+    "dang_bai_id": "NDB01341",
+    "chac": "vua"
+   },
+   "nhom": "lech"
+  },
+  {
+   "ma_cau": "T1070000003638",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "Phép tính tổng hợp có căn bậc hai, không có GTTĐ.",
+   "cu": {
+    "ma_cau": "T1070000003638",
+    "dang_bai_id": "NDB00933",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003621",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "Tính biểu thức ba biến có abc=1, bài nâng cao khác không có dạng riêng.",
+   "cu": {
+    "ma_cau": "T1070000003621",
+    "dang_bai_id": "NDB01339",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003650",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối, căn, số thập phân tuần hoàn.",
+   "cu": {
+    "ma_cau": "T1070000003650",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003578",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "Tìm x với x nằm trong giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003578",
+    "dang_bai_id": "NDB00935",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003566",
+   "dang_bai_id": "NDB00423",
+   "chac": "cao",
+   "ly_do": "Có sẵn nhân tử chung 3 1/8, rút ra ngoài.",
+   "cu": {
+    "ma_cau": "T1070000003566",
+    "dang_bai_id": "NDB00423",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003658",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối và căn.",
+   "cu": {
+    "ma_cau": "T1070000003658",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003563",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003563",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003663",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "Biểu đồ quạt, lập bảng thống kê rồi tính; phần lập bảng chưa có dạng, hình không thấy.",
+   "cu": {
+    "ma_cau": "T1070000003663",
+    "dang_bai_id": "NDB01349",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003567",
+   "dang_bai_id": "NDB00423",
+   "chac": "cao",
+   "ly_do": "Có sẵn nhân tử chung 7/6, rút ra ngoài.",
+   "cu": {
+    "ma_cau": "T1070000003567",
+    "dang_bai_id": "NDB00423",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003558",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "Phép tính có căn bậc hai, không có GTTĐ.",
+   "cu": {
+    "ma_cau": "T1070000003558",
+    "dang_bai_id": "NDB00933",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003571",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "Phép tính có căn bậc hai, không có GTTĐ.",
+   "cu": {
+    "ma_cau": "T1070000003571",
+    "dang_bai_id": "NDB00933",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003637",
+   "dang_bai_id": "NDB00422",
+   "chac": "cao",
+   "ly_do": "Phá ngoặc đổi dấu rồi ghép cặp cùng mẫu thành số đẹp.",
+   "cu": {
+    "ma_cau": "T1070000003637",
+    "dang_bai_id": "NDB00422",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003575",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "Tìm x cần chuyển vế số hạng 2/3 rồi chia hệ số.",
+   "cu": {
+    "ma_cau": "T1070000003575",
+    "dang_bai_id": "NDB00798",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003628",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối và căn.",
+   "cu": {
+    "ma_cau": "T1070000003628",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003631",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "Tìm x cần chuyển vế số hạng -1/5.",
+   "cu": {
+    "ma_cau": "T1070000003631",
+    "dang_bai_id": "NDB00798",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003551",
+   "dang_bai_id": "NDB01036",
+   "chac": "vua",
+   "ly_do": "Đúng/Sai nhiều ý: căn, số vô tỉ, STP tuần hoàn, làm tròn; trọng tâm nhận biết số thực.",
+   "cu": null,
+   "nhom": "moi_vua"
+  },
+  {
+   "ma_cau": "T1070000003559",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối và căn.",
+   "cu": {
+    "ma_cau": "T1070000003559",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003607",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "Phép tính tổng hợp có căn bậc hai, không có GTTĐ.",
+   "cu": {
+    "ma_cau": "T1070000003607",
+    "dang_bai_id": "NDB00933",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003583",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "Tích hai biểu thức bằng 0, mỗi thừa số bằng 0.",
+   "cu": {
+    "ma_cau": "T1070000003583",
+    "dang_bai_id": "NDB01222",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003608",
+   "dang_bai_id": "NDB00800",
+   "chac": "cao",
+   "ly_do": "Biểu thức nhiều bước có luỹ thừa số nguyên và nhiều ngoặc.",
+   "cu": {
+    "ma_cau": "T1070000003608",
+    "dang_bai_id": "NDB00800",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003541",
+   "dang_bai_id": "NDB01036",
+   "chac": "cao",
+   "ly_do": "Tính chất của giá trị tuyệt đối của số thực.",
+   "cu": {
+    "ma_cau": "T1070000003541",
+    "dang_bai_id": "NDB01036",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003643",
+   "dang_bai_id": "NDB01235",
+   "chac": "cao",
+   "ly_do": "Tìm x nằm ở số mũ, đưa về cùng cơ số.",
+   "cu": {
+    "ma_cau": "T1070000003643",
+    "dang_bai_id": "NDB01235",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003552",
+   "dang_bai_id": "NDB00934",
+   "chac": "vua",
+   "ly_do": "Đúng/Sai về giá trị tuyệt đối, luỹ thừa và tính P; các ý thuộc nhiều dạng.",
+   "cu": null,
+   "nhom": "moi_vua"
+  },
+  {
+   "ma_cau": "T1070000003584",
+   "dang_bai_id": "NDB01336",
+   "chac": "cao",
+   "ly_do": "Tìm x trong phép chia hai luỹ thừa cùng cơ số, x không nằm trong luỹ thừa.",
+   "cu": {
+    "ma_cau": "T1070000003584",
+    "dang_bai_id": "NDB01336",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003613",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "Tích hai biểu thức bằng 0.",
+   "cu": {
+    "ma_cau": "T1070000003613",
+    "dang_bai_id": "NDB01222",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003554",
+   "dang_bai_id": "NDB00891",
+   "chac": "vua",
+   "ly_do": "Đúng/Sai tính số học sinh theo tỉ lệ phần trăm; không có biểu đồ, gần toán thực tế.",
+   "cu": null,
+   "nhom": "moi_vua"
+  },
+  {
+   "ma_cau": "T1070000001312",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "Tính tổng x+y+z từ hệ thức phân thức đối xứng, bài nâng cao khác.",
+   "cu": {
+    "ma_cau": "T1070000001312",
+    "dang_bai_id": "NDB01339",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003595",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối và căn.",
+   "cu": {
+    "ma_cau": "T1070000003595",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003596",
+   "dang_bai_id": "NDB00800",
+   "chac": "cao",
+   "ly_do": "Biểu thức nhiều bước có luỹ thừa số mũ nguyên âm.",
+   "cu": {
+    "ma_cau": "T1070000003596",
+    "dang_bai_id": "NDB00800",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003616",
+   "dang_bai_id": null,
+   "chac": null,
+   "ly_do": "THIẾU DẠNG: vẽ biểu đồ đoạn thẳng từ bảng thống kê và đọc số liệu.",
+   "cu": {
+    "ma_cau": "T1070000003616",
+    "dang_bai_id": "NDB01349",
+    "chac": "vua"
+   },
+   "nhom": "trong"
+  },
+  {
+   "ma_cau": "T1070000003656",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003656",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003542",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "Đọc biểu đồ để tính chênh lệch phần trăm, số liệu nằm trong hình không thấy.",
+   "cu": {
+    "ma_cau": "T1070000003542",
+    "dang_bai_id": "NDB01349",
+    "chac": "cao"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003630",
+   "dang_bai_id": "NDB00883",
+   "chac": "vua",
+   "ly_do": "Rút gọn biểu thức luỹ thừa cùng cơ số ra số cụ thể, nhưng có phép cộng ở tử.",
+   "cu": {
+    "ma_cau": "T1070000003630",
+    "dang_bai_id": "NDB00883",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003624",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "Bất đẳng thức nghịch đảo số tự nhiên, bài nâng cao khác.",
+   "cu": {
+    "ma_cau": "T1070000003624",
+    "dang_bai_id": "NDB01339",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003548",
+   "dang_bai_id": "NDB00796",
+   "chac": "vua",
+   "ly_do": "Tìm x từ x²=7, vừa tìm x mũ chẵn vừa căn bậc hai.",
+   "cu": null,
+   "nhom": "moi_vua"
+  },
+  {
+   "ma_cau": "T1070000003659",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "Tìm x có x hai vế, cần chuyển vế.",
+   "cu": {
+    "ma_cau": "T1070000003659",
+    "dang_bai_id": "NDB00798",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003660",
+   "dang_bai_id": "NDB00796",
+   "chac": "cao",
+   "ly_do": "Tìm x với biểu thức chứa x ở cơ số mũ 2.",
+   "cu": {
+    "ma_cau": "T1070000003660",
+    "dang_bai_id": "NDB00796",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003634",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "Tìm x với x trong giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003634",
+    "dang_bai_id": "NDB00935",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003587",
+   "dang_bai_id": "NDB01349",
+   "chac": "cao",
+   "ly_do": "Bài toán tỉ lệ phần trăm trên biểu đồ quạt, số liệu đã có trong đề.",
+   "cu": {
+    "ma_cau": "T1070000003587",
+    "dang_bai_id": "NDB01349",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003633",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "Tích hai biểu thức bằng 0.",
+   "cu": {
+    "ma_cau": "T1070000003633",
+    "dang_bai_id": "NDB01222",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003647",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối, căn và số thập phân tuần hoàn.",
+   "cu": {
+    "ma_cau": "T1070000003647",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003581",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "Tìm x với x trong giá trị tuyệt đối.",
+   "cu": {
+    "ma_cau": "T1070000003581",
+    "dang_bai_id": "NDB00935",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003615",
+   "dang_bai_id": null,
+   "chac": null,
+   "ly_do": "THIẾU DẠNG: lập bảng số liệu và vẽ biểu đồ hình quạt từ tỉ lệ phần trăm.",
+   "cu": null,
+   "nhom": "trong"
+  },
+  {
+   "ma_cau": "T1070000003610",
+   "dang_bai_id": "NDB00421",
+   "chac": "vua",
+   "ly_do": "Thừa số thứ hai bằng 0 sau khi ghép cặp; gần ghép cặp cơ bản nhưng không điển hình.",
+   "cu": {
+    "ma_cau": "T1070000003610",
+    "dang_bai_id": "NDB00791",
+    "chac": "vua"
+   },
+   "nhom": "lech"
+  },
+  {
+   "ma_cau": "T1070000003547",
+   "dang_bai_id": "NDB00443",
+   "chac": "cao",
+   "ly_do": "Xác định chữ số theo chu kì của số thập phân vô hạn tuần hoàn.",
+   "cu": {
+    "ma_cau": "T1070000003547",
+    "dang_bai_id": "NDB00443",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003556",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối và căn.",
+   "cu": {
+    "ma_cau": "T1070000003556",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003564",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "Phép tính có giá trị tuyệt đối và căn.",
+   "cu": {
+    "ma_cau": "T1070000003564",
+    "dang_bai_id": "NDB00934",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003562",
+   "dang_bai_id": "NDB00799",
+   "chac": "vua",
+   "ly_do": "Biểu thức tổng hợp không căn, hai loại ngoặc, 5 bước; ranh giới đơn giản/phức tạp.",
+   "cu": {
+    "ma_cau": "T1070000003562",
+    "dang_bai_id": "NDB00800",
+    "chac": "cao"
+   },
+   "nhom": "lech"
+  },
+  {
+   "ma_cau": "T1070000003555",
+   "dang_bai_id": "NDB00799",
+   "chac": "vua",
+   "ly_do": "Biểu thức hai phép tính nhân rồi trừ; ít bước hơn mô tả dạng tổng hợp.",
+   "cu": {
+    "ma_cau": "T1070000003555",
+    "dang_bai_id": "NDB00799",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003537",
+   "dang_bai_id": "NDB01037",
+   "chac": "cao",
+   "ly_do": "Tìm căn bậc hai số học của các số chính phương.",
+   "cu": {
+    "ma_cau": "T1070000003537",
+    "dang_bai_id": "NDB01037",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003640",
+   "dang_bai_id": "NDB00883",
+   "chac": "cao",
+   "ly_do": "Chỉ nhân chia và luỹ thừa, tính ra số cụ thể.",
+   "cu": {
+    "ma_cau": "T1070000003640",
+    "dang_bai_id": "NDB00883",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003572",
+   "dang_bai_id": "NDB00800",
+   "chac": "cao",
+   "ly_do": "Tính hợp lý biểu thức luỹ thừa nhiều bước, có cộng trừ.",
+   "cu": {
+    "ma_cau": "T1070000003572",
+    "dang_bai_id": "NDB00800",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003661",
+   "dang_bai_id": "NDB01217",
+   "chac": "cao",
+   "ly_do": "Tìm x nằm trong căn bậc hai.",
+   "cu": {
+    "ma_cau": "T1070000003661",
+    "dang_bai_id": "NDB01217",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003646",
+   "dang_bai_id": "NDB01340",
+   "chac": "vua",
+   "ly_do": "Chứng minh tính chất dấu của các số thực, bài nâng cao khác.",
+   "cu": {
+    "ma_cau": "T1070000003646",
+    "dang_bai_id": "NDB01340",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003574",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "Phép tính có căn bậc hai, không có GTTĐ.",
+   "cu": {
+    "ma_cau": "T1070000003574",
+    "dang_bai_id": "NDB00933",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003600",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "Phép tính có căn bậc hai, không có GTTĐ.",
+   "cu": {
+    "ma_cau": "T1070000003600",
+    "dang_bai_id": "NDB00933",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003586",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "Tìm x có x hai vế, cần chuyển vế.",
+   "cu": {
+    "ma_cau": "T1070000003586",
+    "dang_bai_id": "NDB00798",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003590",
+   "dang_bai_id": "NDB01355",
+   "chac": "cao",
+   "ly_do": "Bài toán lát sân dùng căn bậc hai từ diện tích hình vuông.",
+   "cu": {
+    "ma_cau": "T1070000003590",
+    "dang_bai_id": "NDB01355",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003617",
+   "dang_bai_id": "NDB01349",
+   "chac": "cao",
+   "ly_do": "Tính toán trên số liệu biểu đồ cột, số liệu đã ghi đủ trong đề.",
+   "cu": {
+    "ma_cau": "T1070000003617",
+    "dang_bai_id": "NDB01349",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003545",
+   "dang_bai_id": "NDB00455",
+   "chac": "cao",
+   "ly_do": "Sắp xếp các số thực theo thứ tự tăng dần.",
+   "cu": {
+    "ma_cau": "T1070000003545",
+    "dang_bai_id": "NDB00455",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003536",
+   "dang_bai_id": "NDB00802",
+   "chac": "cao",
+   "ly_do": "Làm tròn số theo độ chính xác cho trước.",
+   "cu": {
+    "ma_cau": "T1070000003536",
+    "dang_bai_id": "NDB00802",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000001292",
+   "dang_bai_id": "NDB00808",
+   "chac": "vua",
+   "ly_do": "Nhiều ý GTNN/GTLN gồm bình phương, căn, GTTĐ, phân thức, tổng hai GTTĐ.",
+   "cu": {
+    "ma_cau": "T1070000001292",
+    "dang_bai_id": "NDB00808",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003626",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "Biểu đồ tỉ lệ hoa, lập bảng thống kê và tính số lượng; số liệu nằm trong hình.",
+   "cu": {
+    "ma_cau": "T1070000003626",
+    "dang_bai_id": "NDB01349",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003622",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "Tính S từ điều kiện a+b+c và tổng nghịch đảo, bài nâng cao khác.",
+   "cu": {
+    "ma_cau": "T1070000003622",
+    "dang_bai_id": "NDB01339",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003588",
+   "dang_bai_id": null,
+   "chac": null,
+   "ly_do": "THIẾU DẠNG: phân loại dữ liệu và đọc tần số từ danh sách số liệu thống kê.",
+   "cu": {
+    "ma_cau": "T1070000003588",
+    "dang_bai_id": "NDB01349",
+    "chac": "vua"
+   },
+   "nhom": "trong"
+  },
+  {
+   "ma_cau": "T1070000003599",
+   "dang_bai_id": "NDB00800",
+   "chac": "cao",
+   "ly_do": "Biểu thức nhiều bước, nhiều loại ngoặc, có luỹ thừa.",
+   "cu": {
+    "ma_cau": "T1070000003599",
+    "dang_bai_id": "NDB00800",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003619",
+   "dang_bai_id": "NDB00465",
+   "chac": "cao",
+   "ly_do": "Tìm x bằng bất đẳng thức tổng hai GTTĐ với phân thức bên phải.",
+   "cu": {
+    "ma_cau": "T1070000003619",
+    "dang_bai_id": "NDB00465",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003601",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "Phép tính có căn bậc hai, không có GTTĐ.",
+   "cu": {
+    "ma_cau": "T1070000003601",
+    "dang_bai_id": "NDB00933",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  },
+  {
+   "ma_cau": "T1070000003585",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "Tìm x có phá ngoặc và chuyển vế.",
+   "cu": {
+    "ma_cau": "T1070000003585",
+    "dang_bai_id": "NDB00798",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003623",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "Chứng minh đẳng thức từ điều kiện phân thức ba biến, bài nâng cao khác.",
+   "cu": {
+    "ma_cau": "T1070000003623",
+    "dang_bai_id": "NDB01339",
+    "chac": "vua"
+   },
+   "nhom": "khop_co_vua"
+  },
+  {
+   "ma_cau": "T1070000003651",
+   "dang_bai_id": "NDB01337",
+   "chac": "cao",
+   "ly_do": "Tìm x, x ngoài căn, có căn bậc hai của số.",
+   "cu": {
+    "ma_cau": "T1070000003651",
+    "dang_bai_id": "NDB01337",
+    "chac": "cao"
+   },
+   "nhom": "khop_cao2"
+  }
+ ]
+}

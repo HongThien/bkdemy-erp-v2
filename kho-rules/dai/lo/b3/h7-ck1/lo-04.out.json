@@ -1,0 +1,332 @@
+[
+ {
+  "ma_cau": "HHC015117",
+  "dang_bai_id": "HH00104",
+  "chac": "cao",
+  "ly_do": "Ý c dùng hai góc đáy của tam giác cân AHK, AEF; trước đó ch-gn, g.c.g."
+ },
+ {
+  "ma_cau": "HHC021135",
+  "dang_bai_id": "HH00099",
+  "chac": "cao",
+  "ly_do": "Ba cặp cạnh bằng nhau, một cạnh chung: c.c.c."
+ },
+ {
+  "ma_cau": "HHC015166",
+  "dang_bai_id": "HH00101",
+  "chac": "cao",
+  "ly_do": "Hai tam giác bằng nhau theo c.g.c (phân giác, cạnh chung), suy ra IM=IN, AI vuông góc MN."
+ },
+ {
+  "ma_cau": "HHC015051",
+  "dang_bai_id": "HH00103",
+  "chac": "cao",
+  "ly_do": "Trường hợp cạnh huyền – cạnh góc vuông của tam giác vuông."
+ },
+ {
+  "ma_cau": "HHC021150",
+  "dang_bai_id": "HH00171",
+  "chac": "cao",
+  "ly_do": "Ý trọng tâm E, A, F thẳng hàng bằng cộng góc kề nhau tổng 180 độ."
+ },
+ {
+  "ma_cau": "HHC015097",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác"
+ },
+ {
+  "ma_cau": "HHC015070",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác"
+ },
+ {
+  "ma_cau": "HHC021144",
+  "dang_bai_id": "HH00101",
+  "chac": "cao",
+  "ly_do": "Hai lần c.g.c với trung điểm, góc đối đỉnh; suy ra so le trong song song."
+ },
+ {
+  "ma_cau": "HHC015064",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác"
+ },
+ {
+  "ma_cau": "HHC021177",
+  "dang_bai_id": "HH00170",
+  "chac": "cao",
+  "ly_do": "Ý d: E, I, N cùng cách đều K, D nên cùng thuộc đường trung trực (cùng đường)."
+ },
+ {
+  "ma_cau": "HHC021171",
+  "dang_bai_id": "HH00170",
+  "chac": "cao",
+  "ly_do": "Ý d: AN và AM cùng là tia phân giác góc BAC nên trùng nhau (cùng đường)."
+ },
+ {
+  "ma_cau": "HHC002949",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Góc (tia phân giác, tính góc)"
+ },
+ {
+  "ma_cau": "HHC002959",
+  "dang_bai_id": "HH00099",
+  "chac": "cao",
+  "ly_do": "Thêm cặp cạnh thứ ba để bằng nhau theo c.c.c."
+ },
+ {
+  "ma_cau": "HHC015144",
+  "dang_bai_id": "HH00104",
+  "chac": "cao",
+  "ly_do": "c.g.c rồi chứng minh BK là đường trung trực của AE theo định nghĩa."
+ },
+ {
+  "ma_cau": "HHC015145",
+  "dang_bai_id": "HH00103",
+  "chac": "cao",
+  "ly_do": "Ý a: cạnh huyền – góc nhọn; ý c c.g.c; ý d song song."
+ },
+ {
+  "ma_cau": "HHC021176",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐỀ LỖI: ý d in sai (GE song song CF không đúng), lời giải chỉ chứng minh được GE song song BF."
+ },
+ {
+  "ma_cau": "HHC015050",
+  "dang_bai_id": "HH00104",
+  "chac": "cao",
+  "ly_do": "Dấu hiệu nhận biết tam giác cân: hai góc bằng nhau."
+ },
+ {
+  "ma_cau": "HHC015058",
+  "dang_bai_id": "HH00101",
+  "chac": "vua",
+  "ly_do": "c.g.c, c.c.c; ý d kết luận vuông cân (có thể xếp 104)."
+ },
+ {
+  "ma_cau": "HHC015152",
+  "dang_bai_id": "HH00103",
+  "chac": "cao",
+  "ly_do": "Ý a, b: cạnh huyền – góc nhọn; ý d: cạnh huyền – cạnh góc vuông."
+ },
+ {
+  "ma_cau": "HHC014411",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Đường thẳng song song"
+ },
+ {
+  "ma_cau": "HHC002953",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Đường thẳng song song"
+ },
+ {
+  "ma_cau": "HHC015195",
+  "dang_bai_id": "HH00102",
+  "chac": "cao",
+  "ly_do": "Thực tế đo hồ: hai tam giác vuông bằng nhau theo g.c.g."
+ },
+ {
+  "ma_cau": "HHC015184",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác"
+ },
+ {
+  "ma_cau": "HHC015079",
+  "dang_bai_id": "HH00171",
+  "chac": "vua",
+  "ly_do": "Ý b M, A, N thẳng hàng bằng cộng góc, nhưng ý c, d còn cân/tính góc; chưa rõ trọng tâm."
+ },
+ {
+  "ma_cau": "HHC021167",
+  "dang_bai_id": "HH00171",
+  "chac": "cao",
+  "ly_do": "Ý d: B, M, N thẳng hàng bằng hai tia đối nhau (góc kề bù cộng góc)."
+ },
+ {
+  "ma_cau": "HHC015199",
+  "dang_bai_id": "HH00101",
+  "chac": "cao",
+  "ly_do": "c.c.c ở ý a, c.g.c ở ý c; không dùng tính chất góc đáy."
+ },
+ {
+  "ma_cau": "HHC015196",
+  "dang_bai_id": "HH00104",
+  "chac": "cao",
+  "ly_do": "Tính góc đáy của tam giác cân biết góc ở đỉnh."
+ },
+ {
+  "ma_cau": "HHC015193",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác"
+ },
+ {
+  "ma_cau": "HHC021139",
+  "dang_bai_id": "HH00104",
+  "chac": "cao",
+  "ly_do": "Định nghĩa tam giác cân để có đủ ba cạnh tính chu vi."
+ },
+ {
+  "ma_cau": "HHC015073",
+  "dang_bai_id": "HH00103",
+  "chac": "cao",
+  "ly_do": "Ý a: cạnh huyền – góc nhọn; ý c c.g.c; ý d song song (trùng đề HHC015145)."
+ },
+ {
+  "ma_cau": "HHC002966",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác"
+ },
+ {
+  "ma_cau": "HHC002929",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác"
+ },
+ {
+  "ma_cau": "HHC002967",
+  "dang_bai_id": "HH00170",
+  "chac": "cao",
+  "ly_do": "Ý c: AI và AD cùng là tia phân giác góc A nên trùng nhau (cùng đường)."
+ },
+ {
+  "ma_cau": "HHC021148",
+  "dang_bai_id": "HH00104",
+  "chac": "cao",
+  "ly_do": "Hai tam giác cân ABM, ACN, tính góc đáy."
+ },
+ {
+  "ma_cau": "HHC015082",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác (góc ngoài)"
+ },
+ {
+  "ma_cau": "HHC015101",
+  "dang_bai_id": "HH00104",
+  "chac": "cao",
+  "ly_do": "Tam giác cân có góc 100 độ: xác định đỉnh, tính góc đáy."
+ },
+ {
+  "ma_cau": "HHC021133",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác"
+ },
+ {
+  "ma_cau": "HHC015121",
+  "dang_bai_id": "HH00104",
+  "chac": "vua",
+  "ly_do": "c.g.c, đường trung trực, cân; ý c đồng quy ba trung trực vượt mốc."
+ },
+ {
+  "ma_cau": "HHC015087",
+  "dang_bai_id": "HH00101",
+  "chac": "cao",
+  "ly_do": "c.g.c ở ý a và ý c; góc đáy suy từ tam giác bằng nhau."
+ },
+ {
+  "ma_cau": "HHC015089",
+  "dang_bai_id": "HH00172",
+  "chac": "vua",
+  "ly_do": "Ý d thẳng hàng: hai đường cùng vuông góc AC qua A trùng nhau; tương tự tiên đề Ơ-clit."
+ },
+ {
+  "ma_cau": "HHC015162",
+  "dang_bai_id": "HH00099",
+  "chac": "vua",
+  "ly_do": "Đếm tam giác bằng nhau trên lưới ô vuông, c.c.c; đề phụ thuộc hình."
+ },
+ {
+  "ma_cau": "HHC015157",
+  "dang_bai_id": "HH00104",
+  "chac": "vua",
+  "ly_do": "Tam giác cân, ch-gn, c.g.c; ý d đường trung trực, lời giải dài khó xác định."
+ },
+ {
+  "ma_cau": "HHC015056",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác"
+ },
+ {
+  "ma_cau": "HHC002954",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Đường thẳng song song"
+ },
+ {
+  "ma_cau": "HHC002930",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Đường thẳng song song (cặp góc)"
+ },
+ {
+  "ma_cau": "HHC021136",
+  "dang_bai_id": "HH00099",
+  "chac": "cao",
+  "ly_do": "Hai tam giác bằng nhau c.c.c (AM=AN, IM=IN, AI chung), suy ra góc tương ứng."
+ },
+ {
+  "ma_cau": "HHC021132",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: Tổng ba góc của tam giác"
+ },
+ {
+  "ma_cau": "HHC021166",
+  "dang_bai_id": "HH00171",
+  "chac": "cao",
+  "ly_do": "Ý d: I, E, K thẳng hàng bằng hai tia đối nhau (cộng góc)."
+ },
+ {
+  "ma_cau": "HHC015173",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Hai tam giác bằng nhau (định nghĩa, đỉnh và cạnh tương ứng)"
+ },
+ {
+  "ma_cau": "HHC015130",
+  "dang_bai_id": "HH00171",
+  "chac": "cao",
+  "ly_do": "Ý d: P, A, Q thẳng hàng vì hai góc kề bù có tổng 180 độ."
+ },
+ {
+  "ma_cau": "HHC015095",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Hai tam giác bằng nhau (định nghĩa, đỉnh tương ứng)"
+ },
+ {
+  "ma_cau": "HHC021165",
+  "dang_bai_id": "HH00104",
+  "chac": "cao",
+  "ly_do": "c.g.c, g.c.g, rồi tam giác cân IBD, ICE, DIC để suy ra song song và AB+BI=AC."
+ },
+ {
+  "ma_cau": "HHC015201",
+  "dang_bai_id": "HH00104",
+  "chac": "cao",
+  "ly_do": "Dựng tam giác đều, c.g.c, g.c.g rồi chứng minh tam giác ABK cân."
+ },
+ {
+  "ma_cau": "HHC002926",
+  "dang_bai_id": "HH00104",
+  "chac": "cao",
+  "ly_do": "Định nghĩa đường trung trực của đoạn thẳng."
+ },
+ {
+  "ma_cau": "HHC002918",
+  "dang_bai_id": "HH00099",
+  "chac": "cao",
+  "ly_do": "AB=AC, MB=MC, AM chung: c.c.c rồi suy ra góc tại M."
+ }
+]
