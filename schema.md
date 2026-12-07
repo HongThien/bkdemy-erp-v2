@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-634 bảng · 43 view · 0 enum · 530 trigger · 2211 function
+636 bảng · 43 view · 0 enum · 530 trigger · 2221 function
 
 ## _app_secrets
 
@@ -4994,6 +4994,27 @@ END |  |  |
 | actor | uuid | Y |  |  |  |
 | created_at | timestamp with time zone |  | now() |  |  |
 
+## hs_lich_ranh
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | uuid |  | gen_random_uuid() | PK |  |
+| hoc_sinh_id | uuid |  |  | FK→hoc_sinh.id |  |
+| lap | text |  |  |  | `hang_tuan` · `mot_ngay` |
+| thu | smallint | Y |  |  |  |
+| ngay | date | Y |  |  |  |
+| gio_tu | time without time zone |  |  |  |  |
+| gio_den | time without time zone |  |  |  |  |
+| kieu | text |  |  |  | `ranh` · `ban` |
+| nguon | text |  |  |  | `phu_huynh` · `hoc_sinh` · `nhan_su` · `ph_khi_xep` |
+| ghi_chu | text |  | ''::text |  |  |
+| hieu_luc_tu | date |  | ((now() AT TIME ZONE 'Asia/Ho_Chi_Minh'::text))::date |  |  |
+| hieu_luc_den | date | Y |  |  |  |
+| nguoi | uuid |  |  | FK→nhan_su.id |  |
+| tao_at | timestamp with time zone |  | now() |  |  |
+| dong_boi | uuid | Y |  | FK→nhan_su.id |  |
+| dong_at | timestamp with time zone | Y |  |  |  |
+
 ## hs_mo_app
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
@@ -5064,6 +5085,19 @@ END |  |  |
 | at | timestamp with time zone |  | now() |  |  |
 | cu | text | Y |  |  |  |
 | moi | text |  |  |  |  |
+
+## hs_ranh_lich_su
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| hoc_sinh_id | uuid |  |  | PK FK→hoc_sinh.id |  |
+| thu | smallint |  |  | PK |  |
+| gio_tu | time without time zone |  |  | PK |  |
+| gio_den | time without time zone |  |  | PK |  |
+| so_co_mat | integer |  |  |  |  |
+| so_vang | integer |  |  |  |  |
+| lan_cuoi | date | Y |  |  |  |
+| tinh_at | timestamp with time zone |  | now() |  |  |
 
 ## hs_so_ban
 
@@ -12716,6 +12750,10 @@ WITH luot AS (
 - `_hs_nhan_vat_chinh_ghi_log()` → trigger
 - `_hs_on_thi_khoi(p_mon text)` → text
 - `_hs_on_thi_ky_mo()` → text[]
+- `_hs_ranh_lich_su_lam_moi()` → text
+- `_hs_ranh_ls(p_hs uuid[])` → TABLE(hoc_sinh_id uuid, thu smallint, gio_tu time without time zone, gio_den time without time zone, so_co_mat integer, so_vang integer, lan_cuoi date)
+- `_hs_ranh_ls_nguon(p_tu date, p_den date, p_hs uuid[] DEFAULT NULL::uuid[])` → TABLE(hoc_sinh_id uuid, thu smallint, gio_tu time without time zone, gio_den time without time zone, so_co_mat integer, so_vang integer, lan_cuoi date)
+- `_hs_ranh_nhan(p_hs uuid[], p_ngay date, p_tu time without time zone, p_den time without time zone, p_tru_ca uuid DEFAULT NULL::uuid)` → TABLE(hoc_sinh_id uuid, nhan text, ly_do text)
 - `_hs_so_ban_tg()` → trigger
 - `_hs_so_cat(p_hs uuid, p_khoa text, p_gia_tri jsonb)` → void
 - `_hs_so_danh_ban(p_hs uuid)` → void
@@ -13063,6 +13101,7 @@ WITH luot AS (
 - `_the_gioi_tin_mo(p_khoa text)` → TABLE(nhom text, thanh_vien uuid[])
 - `_the_gioi_tin_tinh(p_tu timestamp with time zone)` → TABLE(khoa text, tang text, nhom text, kieu text, hoc_sinh_id uuid, thanh_vien uuid[], lop_id uuid, mon text, at timestamp with time zone, chi_tiet jsonb)
 - `_thu_cua_ngay(p date)` → smallint
+- `_thu_ten(p_thu smallint)` → text
 - `_tich_luy_cua(p_ns uuid, p_ym text)` → TABLE(diem_thang integer, chuoi integer, ngay_cuoi date, ngay_trot date)
 - `_tinh_nang_ghi_vet()` → trigger
 - `_tinh_san_chay(IN p_giay integer DEFAULT 100)` → null
@@ -13857,8 +13896,13 @@ WITH luot AS (
 - `fn_hs_len_bac_da_xem(p_mon text)` → void
 - `fn_hs_len_bac_moi(p_mon text)` → jsonb
 - `fn_hs_lich_bo_tro()` → jsonb
+- `fn_hs_lich_cua_em(p_hs uuid, p_mon text, p_loai text, p_ref uuid)` → jsonb
+- `fn_hs_lich_ranh(p_hs uuid)` → jsonb
+- `fn_hs_lich_ranh_dong(p_id uuid)` → jsonb
+- `fn_hs_lich_ranh_ghi(p_hs uuid, p_lap text, p_thu smallint, p_ngay date, p_tu time without time zone, p_den time without time zone, p_kieu text, p_nguon text, p_ghi_chu text DEFAULT ''::text)` → jsonb
 - `fn_hs_lich_su_lam_bai(p_so_ngay integer DEFAULT 30)` → TABLE(ngay date, so_cau integer, so_dung integer, so_sai integer, thoi_gian_giay integer)
 - `fn_hs_lich_su_lam_bai(p_so_ngay integer, p_mon text)` → TABLE(ngay date, so_cau integer, so_dung integer, so_sai integer, thoi_gian_giay integer)
+- `fn_hs_lich_xep(p_hs uuid, p_loai text, p_ref uuid, p_ca uuid, p_lich_truc uuid DEFAULT NULL::uuid, p_ngay date DEFAULT NULL::date)` → jsonb
 - `fn_hs_luu_giao_dien(p_skin text, p_che_do text, p_hinh_nen text)` → jsonb
 - `fn_hs_luu_hieu_ung_game(p_bat boolean)` → jsonb
 - `fn_hs_luyen_con_lai(p_mon text, p_ma_dang text)` → integer
@@ -14888,8 +14932,13 @@ WITH luot AS (
 | hs_level_log | hs_level_log_level_chot_check | `CHECK (((level_chot >= 0) AND (level_chot <= 4)))` |
 | hs_level_log | hs_level_log_level_cu_check | `CHECK (((level_cu >= 0) AND (level_cu <= 4)))` |
 | hs_level_log | hs_level_log_level_may_de_xuat_check | `CHECK (((level_may_de_xuat >= 0) AND (level_may_de_xuat <= 4)))` |
+| hs_lich_ranh | hs_lich_ranh_dong_ck | `CHECK ((((dong_at IS NULL) = (dong_boi IS NULL)) AND ((dong_at IS NULL) = (hieu_luc_den IS NULL))))` |
+| hs_lich_ranh | hs_lich_ranh_gio_ck | `CHECK ((gio_den > gio_tu))` |
+| hs_lich_ranh | hs_lich_ranh_lap_ck | `CHECK ((((lap = 'hang_tuan'::text) = (thu IS NOT NULL)) AND ((lap = 'mot_ngay'::text) = (ngay IS NOT NULL))))` |
+| hs_lich_ranh | hs_lich_ranh_thu_check | `CHECK (((thu >= 2) AND (thu <= 8)))` |
 | hs_moi_buoc | hs_moi_buoc_mau_check | `CHECK ((mau ~ '^#[0-9a-fA-F]{6}$'::text))` |
 | hs_moi_buoc | hs_moi_buoc_ten_check | `CHECK ((btrim(ten) <> ''::text))` |
+| hs_ranh_lich_su | hs_ranh_lich_su_thu_check | `CHECK (((thu >= 2) AND (thu <= 8)))` |
 | hs_thanh_tuu_thang | hs_thanh_tuu_thang_thang_check | `CHECK ((thang ~ '^\d{4}-\d{2}$'::text))` |
 | hs_tutorial | hs_tutorial_chuong_check | `CHECK (((length(chuong) >= 1) AND (length(chuong) <= 40)))` |
 | hsta_chot | hsta_chot_diem_chot_check | `CHECK (((diem_chot >= (0)::numeric) AND (diem_chot <= (100)::numeric)))` |

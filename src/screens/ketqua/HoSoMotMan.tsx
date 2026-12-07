@@ -6,6 +6,7 @@
 // MỘT lượt gọi `fn_ho_so_hoc_tap` cho cả màn (K11); bấm 1 nhóm / mở popup lịch sử mới gọi thêm. Mọi con số + luật ở DB (§2.0) —
 // file này chỉ ghép câu, tô màu theo mức, và chia khối để hiện. Sau mutation: vá tại chỗ / đọc lại NỀN, không trắng màn (CLAUDE §2 React).
 import { useEffect, useState, type ReactNode } from 'react'
+import { LichRanhHS } from '../../components/LichRanh'
 import { hoSoHocTap, type BoTroNhom, type BuoiHoSo, type HoSoHocTap, type MucMastery, type NhomHoSo } from '../../lib/hoSoHocTap'
 import { dangTrongNhom, TEN_UU_TIEN, NHAN_TT, type DangTrongNhom } from '../../lib/boTroTk'
 import {
@@ -18,7 +19,7 @@ import BoTroPopup from '../phongtk/BoTroPopup'
 import { huyNhomTreo, mauNgayTreo, CLS_NGAY_TREO, type NhomTreo } from '../../lib/baiTapBoTro'
 
 // Nhớ khối "Đạt" đang mở trên từng máy — chỉ lựa chọn, không dữ liệu (CLAUDE §2 React).
-const NHO = nhoBen<{ moDat: boolean }>('ho-so-hoc-tap', { moDat: false }, { luu: ['moDat'] })
+const NHO = nhoBen<{ moDat: boolean; moLichRanh: boolean }>('ho-so-hoc-tap', { moDat: false, moLichRanh: false }, { luu: ['moDat', 'moLichRanh'] })
 const SO_TUAN = 2 as const   // Thùy 03/12: Từng buổi học = 2 tuần gần đây, bỏ công tắc 2 / 4 tuần
 
 const MAU: Record<MucMastery, { chu: string; o: string; ten: string }> = {
@@ -150,12 +151,26 @@ export default function HoSoMotMan({ hsId, mon, onDoi }: { hsId: string; mon: st
         </div>
         <div className="grid min-w-0 grid-cols-1 gap-3">
           {n && (n.luyen_de ? <KhoiBaiTap n={n} x={x} hsId={hsId} mon={mon} onXong={sauKeHoach} /> : <KhoiKeHoach n={n} x={x} hsId={hsId} mon={mon} onXong={sauKeHoach} />)}
+          <KhoiLichRanh hsId={hsId} />
           {n && <KhoiLichSu n={n} hs={{ id: hsId, ten: x.hs.ho_ten }} mon={mon} />}
           <KhoiBuoi buoi={x.buoi} />
           <KhoiMT x={x} />
         </div>
       </div>
     </div>
+  )
+}
+
+// ── LỊCH RẢNH của em (spec-van-hanh-trung-tam §3.8, Thùy 07/12) — lịch đời sống của em, CHUNG mọi môn. Gập sẵn: mở mới gọi DB
+// (bấm đến đâu gọi đến đấy); nhớ mở / gập trên từng máy để người đang nhập lịch không phải mở lại từng em.
+function KhoiLichRanh({ hsId }: { hsId: string }) {
+  const [mo, setMo] = useState(NHO.moLichRanh)
+  return (
+    <The>
+      <Tieu phu="lớp học · khung người ghi · ca bổ trợ em đã đi — dùng để đề xuất ca khi xếp bổ trợ"
+        phai={<button onClick={() => { NHO.moLichRanh = !mo; setMo(!mo) }} className={NUT}>{mo ? 'Gập' : 'Xem / sửa'}</button>}>Lịch rảnh</Tieu>
+      {mo && <LichRanhHS hsId={hsId} />}
+    </The>
   )
 }
 

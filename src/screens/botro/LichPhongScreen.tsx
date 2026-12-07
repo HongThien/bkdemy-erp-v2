@@ -6,6 +6,7 @@
 import { batPoll } from '../../lib/poll'
 import { useEffect, useMemo, useState } from 'react'
 import { tuKiemBoTro, type LoiHienThi } from '../../lib/ca_bo_tro'
+import { NHAN_TEN, NHAN_CLS } from '../../lib/lichRanh'
 import { caCuaNgay, tomTatNgay, ungVienCa, xepVaoCa, goKhoiCa, huyCa, taoCaTay, LOAI_TEN, type CaBoTro, type HsTrongCa, type NgayTomTat, type UngVien, type UngVienCa, type LoaiBoTro } from '../../lib/ca_bo_tro'
 import { caTheoDoi, xuLyCaHetHan, kiemCaHS, type CaTheoDoi, type EmKhongVaoDuocCa } from '../../lib/botro_yeu_ca'
 import { homNayVN, congNgay, ddmmVN, thuCuaNgay } from '../../lib/tuan'
@@ -243,7 +244,7 @@ function UngVienModal({ ca, onDong, onXep }: { ca: CaBoTro; onDong: () => void; 
           <div className="mt-2"><ThanhDonVi c={ca} /></div>
           <div className="mt-2 flex flex-wrap items-center gap-1.5">
             {(['duoi', 'bu', 'yeu', 'hinh'] as const).map((k) => <button key={k} onClick={() => setTab(k)} className={`rounded-full px-3 py-1 text-[12px] font-bold ${tab === k ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-600'}`}>{LOAI_TEN[k]} {data ? `(${data[k].length})` : ''}</button>)}
-            <span className="ml-auto text-[11.5px] text-slate-400">Ưu tiên: Đuổi → Bù → Yếu → Hình · trong tab đã sắp cao → thấp · còn {con} đv · {soDep(data?.ca.cho_hs ?? 3 * ca.so_ta - ca.so_hs_xn)} suất (S 0,5 · A 0,75 · B/C 1)</span>
+            <span className="ml-auto text-[11.5px] text-slate-400">Ưu tiên: Đuổi → Bù → Yếu → Hình · trong tab: em rảnh giờ này lên trước, rồi cao → thấp · còn {con} đv · {soDep(data?.ca.cho_hs ?? 3 * ca.so_ta - ca.so_hs_xn)} suất (S 0,5 · A 0,75 · B/C 1)</span>
           </div>
         </div>
         <div className="overflow-auto px-5 py-3">
@@ -251,9 +252,11 @@ function UngVienModal({ ca, onDong, onXep }: { ca: CaBoTro; onDong: () => void; 
           {!data ? <p className="text-[13px] text-slate-400">Đang tải hàng chờ…</p>
             : list.length === 0 ? <p className="text-[13px] text-slate-400">Không còn em nào chờ {LOAI_TEN[tab]}{ca.khoi ? ` khối ${ca.khoi}` : ''} · {ca.mon}.</p>
             : list.map((u) => (
-              <div key={u.ref_id} className="mb-2 flex flex-wrap items-center gap-2 rounded-xl border border-slate-200 px-3 py-2">
-                <div className="min-w-0 flex-1">
+              <div key={u.ref_id} className={`mb-2 flex flex-wrap items-center gap-2 rounded-xl border border-slate-200 px-3 py-2 ${u.ranh === 'ban' ? 'bg-slate-50' : ''}`}>
+                <div className={`min-w-0 flex-1 ${u.ranh === 'ban' ? 'opacity-60' : ''}`}>
                   <div className="flex flex-wrap items-center gap-1.5 text-[13.5px] font-semibold text-slate-800">
+                    {/* Lịch rảnh của em so với giờ ca này (§3.8) — em bận hiện mờ + lý do, vẫn xếp được nếu phụ huynh đã đồng ý */}
+                    {u.ranh && <span title={u.ranh_ly_do ?? ''} className={`whitespace-nowrap rounded-full border px-2 py-px text-[10.5px] font-semibold ${NHAN_CLS[u.ranh]}`}>{NHAN_TEN[u.ranh]}{u.ranh_ly_do ? ` · ${u.ranh_ly_do}` : ''}</span>}
                     <span>{u.ho_ten} <span className="font-normal text-slate-400">· {u.lop ?? '?'}{u.khoi ? ` · K${u.khoi}` : ''}</span></span>
                     {u.ta_dang_truc && <span className="rounded-full bg-green-600 px-2 py-0.5 text-[10.5px] font-bold text-white">Cùng lớp</span>}
                     {u.da_tung_bo_tro && <span className="rounded-full bg-purple-600 px-2 py-0.5 text-[10.5px] font-bold text-white">Đã từng bổ trợ</span>}
@@ -262,7 +265,8 @@ function UngVienModal({ ca, onDong, onXep }: { ca: CaBoTro; onDong: () => void; 
                 </div>
                 {u.loai === 'yeu' && <MucUuTienCase caseId={u.ref_id} hoTen={u.ho_ten} level={u.level ?? 1} uuTien={((u.uu_tien ?? 2) as 1 | 2 | 3)} onDoi={(kq) => vaMuc(u, kq)} />}
                 <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${LOAI_CLS[u.loai]}`}>{LOAI_TEN[u.loai]}{u.level ? ` L${u.level}` : ''} · {u.don_vi}</span>
-                {u.vua ? <button disabled={busy === u.ref_id} onClick={() => xep(u)} className="rounded-lg bg-indigo-600 px-3 py-1 text-[12px] font-bold text-white hover:bg-indigo-700 disabled:opacity-50">{busy === u.ref_id ? '…' : '+ Xếp'}</button>
+                {u.ranh === 'ban' ? <span className="rounded-lg border border-rose-200 bg-rose-50 px-2 py-1 text-[11.5px] text-rose-700" title="Em bận giờ này — lịch của em đã đổi thì sửa ở Hồ sơ học tập › Lịch rảnh">em bận giờ này</span>
+                  : u.vua ? <button disabled={busy === u.ref_id} onClick={() => xep(u)} className="rounded-lg bg-indigo-600 px-3 py-1 text-[12px] font-bold text-white hover:bg-indigo-700 disabled:opacity-50">{busy === u.ref_id ? '…' : '+ Xếp'}</button>
                   : <span className="rounded-lg border border-slate-200 px-2 py-1 text-[11.5px] text-slate-400" title={u.ly_do_khong_vua ?? ''}>{u.ly_do_khong_vua ?? 'không vừa'}</span>}
                 {/* Thùy 02/12: không xếp được (HS bận…) ⇒ huỷ hoạt động bổ trợ (đóng, có lý do — 03/12), em rời hàng chờ. `da_xep_ngay_khac` = đã có buổi ⇒ gỡ ở ca đó. */}
                 {u.loai === 'yeu' && !u.da_xep_ngay_khac && <HuyKhongXep caseId={u.ref_id} hoTen={u.ho_ten} onXong={() => setData((d) => d && { ...d, yeu: d.yeu.filter((x) => x.ref_id !== u.ref_id) })} />}

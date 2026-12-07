@@ -10,6 +10,8 @@
 // Phòng: danh mục thật `phong` + báo trùng qua `kiemTraTrungPhong` (dự án phòng học đã xong — thay
 // mảng ROOMS tạm của PLAN §0 mục 9). Báo trùng = CẢNH BÁO, không chặn (OPS tự quyết với PH).
 import { useEffect, useMemo, useState } from 'react'
+import { LichCuaEm } from '../../components/LichRanh'
+import { ghiLichRanh, thuSoCuaNgay } from '../../lib/lichRanh'
 import {
   listCaseChoXepLich, taoBuoiBoTroYeu, listBuoiCuaCase, goiYXepLichBoTroYeu,
   listLichTruc, themLichTruc, ketThucLichTruc, lichTrucCuaHS, goiYTheoLichTruc, caSapToi, khoaCa, caTrucConCho, deXuatDangMoi, themDangMayVaoCase, donCaKhongDienRa, buRetestTon, GIAI_DOAN_TEN, RETEST_BAT, KET_QUA_CASE_TEN, type DangMayDeXuat,
@@ -304,6 +306,11 @@ function XepModal({ c, mucLv, onDong, onDoi }: { c: CaseChoXep; mucLv: number; o
   // form ở chế độ SỬA buổi đó (prefill đúng cái đã lưu, nút = "Lưu thay đổi", update chứ không đẻ buổi
   // mới); "+ Xếp thêm buổi khác" mới về chế độ tạo với mặc định.
   const [suaId, setSuaId] = useState<string | null>(null)
+  // Thùy 07/12 (spec-van-hanh-trung-tam §3.8): L2–L4 mặc định = hệ đề xuất ca khối theo LỊCH CỦA EM; form gõ tay lùi thành lối "Giờ khác…".
+  // L1 (sau giờ, ngay sau buổi học của em) không đổi — vẫn form cũ.
+  const [cheDo, setCheDo] = useState<'lich' | 'tay'>(muc1 ? 'tay' : 'lich')
+  const [daXepLich, setDaXepLich] = useState<string | null>(null) // vừa xếp theo đề xuất ⇒ hiện xác nhận, không mời xếp tiếp (1 ca tối đa 1 buổi chờ học)
+  const [ghiRanh, setGhiRanh] = useState(false) // "Giờ khác…": ghi khung vừa xếp thành lịch rảnh hằng tuần — KHÔNG tick sẵn
 
   // Ưu tiên (Thùy 09-14): (1) ca trực khớp ca bổ trợ lần trước → (2) ca trực gần nhất → (3) mặc định cũ (TKB / ca cũ).
   function apDungCaTruc(s: CaTrucDeXuat, g: GoiYXepLich | null) {
@@ -328,7 +335,7 @@ function XepModal({ c, mucLv, onDong, onDoi }: { c: CaseChoXep; mucLv: number; o
   function moSua(b: BuoiBoTroYeuDaXep) {
     setSuaId(b.id); setSlotKey(NGAY_KHAC); setTrucKey(NGAY_KHAC)
     setNgay(b.ngay); setGio(hhmm(b.gio_bat_dau)); setGioKt(hhmm(b.gio_ket_thuc)); setPhong(b.phong ?? null); setNguoiDay(b.nguoi_day_tg ?? null)
-    setDaXep(false); setXong(null); setLoi(null)
+    setDaXep(false); setXong(null); setLoi(null); setDaXepLich(null)
   }
 
   useEffect(() => {
@@ -422,6 +429,11 @@ function XepModal({ c, mucLv, onDong, onDoi }: { c: CaseChoXep; mucLv: number; o
         buoiId = id
         setSuaId(id) // từ giờ sửa tiếp = update buổi này, không đẻ buổi mới
         setXong(`Đã xếp ${tom}`)
+        if (ghiRanh && gBd && gKt) {
+          try { await ghiLichRanh(c.hoc_sinh_id, { lap: 'hang_tuan', thu: thuSoCuaNgay(ngay), gio_tu: gBd, gio_den: gKt, kieu: 'ranh', nguon: 'ph_khi_xep' }); setXong(`Đã xếp ${tom} · đã ghi khung này vào lịch rảnh của em`) }
+          catch (e: any) { setLoi(`Buổi đã xếp. Riêng lịch rảnh chưa ghi được: ${e?.message ?? String(e)}`) }
+          setGhiRanh(false)
+        }
       }
       setDaXep(true)
       onDoi({ buoi_id: buoiId ?? '', ngay, gio_bat_dau: gBd, gio_ket_thuc: gKt, phong: phong || null, nguoi_day_tg: nguoiDay, nguoi_ten: tenNs(nguoiDay) || null, diem_danh: null, qua_ngay: ngay < homNayVN() })
@@ -451,7 +463,7 @@ function XepModal({ c, mucLv, onDong, onDoi }: { c: CaseChoXep; mucLv: number; o
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4" onClick={onDong}>
-      <div className="max-h-[85vh] w-[600px] max-w-full overflow-auto rounded-2xl bg-white p-6 shadow-2xl" onClick={(e) => e.stopPropagation()}>
+      <div className="max-h-[85vh] w-[680px] max-w-full overflow-auto rounded-2xl bg-white p-6 shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <div className="mb-1 flex items-start justify-between">
           <h3 className="text-[16px] font-bold text-slate-800">{c.ho_ten} · {c.mon}{c.khoi ? ` · Khối ${c.khoi}` : ''}</h3>
           <button onClick={onDong} className="text-slate-400 hover:text-slate-600">✕</button>
@@ -499,7 +511,31 @@ function XepModal({ c, mucLv, onDong, onDoi }: { c: CaseChoXep; mucLv: number; o
           </div>
         )}
 
-        {loading ? <p className="text-[13px] text-slate-400">Đang lấy lịch lớp / ca gần nhất…</p> : (
+        {!loading && !muc1 && !suaId && !daXepLich && (
+          <div className="mb-3 inline-flex rounded-lg border border-slate-200 p-0.5 text-[13px]">
+            <button onClick={() => setCheDo('lich')} className={`rounded-md px-3 py-1 font-medium ${cheDo === 'lich' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>📅 Lịch của em</button>
+            <button onClick={() => setCheDo('tay')} className={`rounded-md px-3 py-1 font-medium ${cheDo === 'tay' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>Giờ khác…</button>
+          </div>
+        )}
+        {loading ? <p className="text-[13px] text-slate-400">Đang lấy lịch lớp / ca gần nhất…</p> : daXepLich ? (
+          <div className="space-y-3">
+            <p className="rounded-lg bg-emerald-50 px-3 py-2 text-[12.5px] font-medium text-emerald-700">✓ {daXepLich}</p>
+            <p className="text-[12px] text-slate-500">Buổi nằm ở danh sách phía trên — cần đổi giờ / phòng / người thì bấm "Sửa", không xếp được thì "Huỷ".</p>
+            <div className="flex justify-end"><button onClick={onDong} className="rounded-lg border border-slate-200 px-3 py-1.5 text-[13px] text-slate-600 hover:bg-slate-50">Đóng</button></div>
+          </div>
+        ) : !muc1 && !suaId && cheDo === 'lich' ? (
+          <div>
+            <LichCuaEm hsId={c.hoc_sinh_id} mon={c.mon} loai="yeu" refId={c.id}
+              onXep={(kq, ca) => {
+                // vá màn cha tại chỗ bằng kết quả vừa ghi (không tải lại cả danh sách); danh sách buổi của ca đọc lại riêng cho case này
+                onDoi({ buoi_id: kq.buoi_hoc_id, ngay: ca.ngay, gio_bat_dau: ca.gio_bat_dau, gio_ket_thuc: ca.gio_ket_thuc, phong: ca.phong, nguoi_day_tg: kq.nguoi_day_tg, nguoi_ten: ca.nguoi, diem_danh: null, qua_ngay: false })
+                setDaXepLich(`Đã xếp ${thuCuaNgay(ca.ngay)} ${ddmmVN(ca.ngay)} · ${ca.gio_bat_dau}–${ca.gio_ket_thuc}${ca.phong ? ` · ${ca.phong}` : ''}${ca.nguoi ? ` · ${ca.nguoi}` : ''}`)
+                listBuoiCuaCase(c.id).then(setBuois).catch(() => {})
+              }}
+              onGioKhac={(d) => { if (d) { setTrucKey(NGAY_KHAC); setSlotKey(NGAY_KHAC); setNgay(d.ngay); setGio(d.gio_bat_dau); setGioKt(d.gio_ket_thuc) } setCheDo('tay') }} />
+            <div className="mt-3 flex justify-end"><button onClick={onDong} className="rounded-lg border border-slate-200 px-3 py-1.5 text-[13px] text-slate-600 hover:bg-slate-50">Đóng</button></div>
+          </div>
+        ) : (
           <div className="space-y-3">
             <p className="text-[12px] text-slate-500">{suaId ? `Đang sửa buổi ${thuCuaNgay(ngay)} ${ddmmVN(ngay)} đã xếp — sửa xong bấm "Lưu thay đổi".` : nhanMacDinh}</p>
 
@@ -586,6 +622,12 @@ function XepModal({ c, mucLv, onDong, onDoi }: { c: CaseChoXep; mucLv: number; o
                 : <p className="text-[12px] text-amber-700">⚠ Không thấy buổi thường nào của em sau ngày này trong 28 ngày tới — không có chỗ retest.</p>
             )}
 
+            {!suaId && !muc1 && !daXep && (
+              <label className={`flex items-center gap-2 text-[12.5px] ${gio && gioKt ? 'text-slate-600' : 'text-slate-400'}`}>
+                <input type="checkbox" checked={ghiRanh} disabled={!gio || !gioKt} onChange={(e) => setGhiRanh(e.target.checked)} />
+                Ghi khung này là lịch rảnh hằng tuần của em (lần sau hệ đề xuất đúng khung này){!gio || !gioKt ? ' — cần đủ giờ bắt đầu + kết thúc' : ''}
+              </label>
+            )}
             {loi && <p className="text-[12px] text-rose-600">{loi}</p>}
             {xong && <p className="rounded-lg bg-emerald-50 px-3 py-2 text-[12px] font-medium text-emerald-700">✓ {xong}</p>}
             <div className="flex items-center justify-end gap-2 pt-1">

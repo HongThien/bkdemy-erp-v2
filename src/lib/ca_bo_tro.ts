@@ -27,6 +27,8 @@ export type UngVien = {
   loai: LoaiBoTro; ref_id: string; hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; khoi: string | null; lop: string | null
   don_vi: number; chi_tiet: string; ta_lop_id: string | null; ta_lop_ten: string | null; ta_dang_truc: boolean; da_tung_bo_tro: boolean
   vua: boolean; ly_do_khong_vua: string | null; trong_so?: number; da_xep_ngay_khac?: boolean; uu_tien?: number; level?: number
+  // Lịch rảnh của em so với giờ ca này (spec-van-hanh-trung-tam §3.8, mig 202612071609): bận · chắc rảnh · hay đi · chưa biết — tính ở DB.
+  ranh?: 'chac' | 'hay' | 'chua' | 'ban'; ranh_ly_do?: string | null
 }
 export type UngVienCa = {
   ca: { id: string; don_vi: number; don_vi_dung: number; don_vi_cho: number; con: number; so_hs_xn: number; cho_hs: number; toi_da_hs: number; phut: number }

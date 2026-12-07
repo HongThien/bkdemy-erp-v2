@@ -4,6 +4,8 @@
 // số buổi dự kiến (GV chốt; logic gốc = số buổi phải cover hết dạng). Xếp lịch BATCH cả đợt 1 lần.
 // Vắng = huỷ suất (không đếm, xếp lại). Học đủ N/N → hệ ĐỀ XUẤT đóng, GV bấm Hoàn thành/Gia hạn.
 import { useEffect, useMemo, useState } from 'react'
+import { LichCuaEm } from '../../components/LichRanh'
+import { ghiLichRanh, thuSoCuaNgay } from '../../lib/lichRanh'
 import {
   listDotDuoi, listCaDuoi, taoBuoiDuoi, themHSVaoBuoiDuoi, buoiDuoiSapToi, goiYBuoiDuoi, themCaseDuoi,
   hoanThanhKhoaDuoi, xoaCaseDuoi, timHocSinhDuoi, lopCuaHS, demTabDuoi, setMucHocDuoi, getBuoiDuoiHsInfo, chotKeHoachDuoi, duyetKeHoachDuoi,
@@ -495,7 +497,11 @@ function cong60(hhmm: string): string {
 }
 
 function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () => void; onDone: () => void }) {
-  const [mode, setMode] = useState<'moi' | 'cosan'>('moi')
+  // Thùy 07/12 (spec-van-hanh-trung-tam §3.8): mặc định = hệ đề xuất ca theo LỊCH CỦA EM; gõ tay ngày giờ lùi thành lối "Giờ khác…".
+  const [mode, setMode] = useState<'lich' | 'moi' | 'cosan'>('lich')
+  const [ghiRanh, setGhiRanh] = useState(false) // "Giờ khác…": ghi các khung vừa xếp thành lịch rảnh hằng tuần — KHÔNG tick sẵn
+  const [soVuaXep, setSoVuaXep] = useState(0)   // đợt đuổi cần nhiều buổi ⇒ xếp theo đề xuất KHÔNG đóng modal; đóng mới báo màn cha đọc lại
+  const dong = () => (soVuaXep > 0 ? onDone() : onClose())
   const conThieu = item.so_buoi_du_kien != null ? Math.max(1, item.so_buoi_du_kien - item.daXep) : 1
   const [rows, setRows] = useState<{ ngay: string; gio: string; gioKetThuc: string; phong: string }[]>(
     Array.from({ length: conThieu }, () => ({ ngay: homNayVN(), gio: '', gioKetThuc: '', phong: '' })))
@@ -526,6 +532,18 @@ function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () =>
           const buoiId = await taoBuoiDuoi({ ngay: r.ngay, gio_bat_dau: r.gio || null, gio_ket_thuc: r.gioKetThuc || null, phong: r.phong || null, nguoi_day: gv, nguoi_day_tg: ta, muc_hoc_duoi_id: mucId })
           await themHSVaoBuoiDuoi(buoiId, [{ hoc_sinh_id: item.hoc_sinh_id, caseId: item.caseId }])
         }
+        if (ghiRanh) {
+          const daGhi = new Set<string>()
+          try {
+            for (const r of rows) {
+              if (!r.gio || !r.gioKetThuc) continue
+              const thu = thuSoCuaNgay(r.ngay), k = `${thu}|${r.gio}|${r.gioKetThuc}`
+              if (daGhi.has(k)) continue
+              daGhi.add(k)
+              await ghiLichRanh(item.hoc_sinh_id, { lap: 'hang_tuan', thu, gio_tu: r.gio, gio_den: r.gioKetThuc, kieu: 'ranh', nguon: 'ph_khi_xep' })
+            }
+          } catch (e: any) { alert(`Đã xếp ${rows.length} buổi. Riêng lịch rảnh chưa ghi được: ${e?.message ?? String(e)}`) }
+        }
       } else {
         if (!pickId) { alert('Chọn buổi đuổi có sẵn'); setBusy(false); return }
         await themHSVaoBuoiDuoi(pickId, [{ hoc_sinh_id: item.hoc_sinh_id, caseId: item.caseId }])
@@ -534,7 +552,7 @@ function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () =>
     } catch (e: any) { alert(e.message ?? String(e)); setBusy(false) }
   }
   return (
-    <Modal title="Xếp lịch đợt đuổi" onClose={onClose} maxW="max-w-[760px]">
+    <Modal title="Xếp lịch đợt đuổi" onClose={dong} maxW="max-w-[760px]">
       <div className="mb-4 flex flex-wrap gap-2.5">
         <div className="min-w-[160px] flex-1 rounded-xl bg-slate-50 px-3.5 py-2.5"><div className="text-[12px] font-medium uppercase tracking-wide text-slate-400">Học sinh</div><div className="text-[16px] font-semibold text-slate-800">{tenNganHS(item.ho_ten)}</div>{item.ma_hs && <div className="font-mono text-[12px] text-slate-400">{item.ma_hs}</div>}</div>
         <div className="min-w-[120px] rounded-xl bg-slate-50 px-3.5 py-2.5"><div className="text-[12px] font-medium uppercase tracking-wide text-slate-400">Lớp đuổi · Môn</div><div className="text-[16px] font-semibold text-slate-700">{item.lop}</div><div className="text-[12px] text-slate-400">{item.mon}</div></div>
@@ -543,10 +561,17 @@ function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () =>
         )}
       </div>
       <div className="mb-3 inline-flex rounded-lg border border-slate-200 p-0.5 text-[13px]">
-        <button onClick={() => setMode('moi')} className={`rounded-md px-3 py-1 font-medium ${mode === 'moi' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>Tạo buổi mới</button>
+        <button onClick={() => setMode('lich')} className={`rounded-md px-3 py-1 font-medium ${mode === 'lich' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>📅 Lịch của em</button>
         <button onClick={() => setMode('cosan')} className={`rounded-md px-3 py-1 font-medium ${mode === 'cosan' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>Gộp vào buổi có sẵn</button>
+        <button onClick={() => setMode('moi')} className={`rounded-md px-3 py-1 font-medium ${mode === 'moi' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>Giờ khác…</button>
       </div>
-      {mode === 'moi' ? (
+      {mode === 'lich' ? (
+        <div className="max-h-[38vh] overflow-auto pr-1">{/* modal này không tự cuộn ⇒ khối đề xuất cuộn trong khung của nó */}
+          {soVuaXep > 0 && <p className="mb-2 text-[12px] text-slate-500">Lượt này đã xếp {soVuaXep} buổi{item.so_buoi_du_kien != null ? ` — đợt còn thiếu ${Math.max(0, item.so_buoi_du_kien - item.daXep - soVuaXep)} buổi` : ''}. Xếp tiếp hoặc bấm Xong.</p>}
+          <LichCuaEm hsId={item.hoc_sinh_id} mon={item.mon} loai="duoi" refId={item.caseId} onXep={() => setSoVuaXep((n) => n + 1)}
+            onGioKhac={(d) => { if (d) setRows((rs) => rs.map((r, j) => (j === 0 ? { ...r, ngay: d.ngay, gio: d.gio_bat_dau, gioKetThuc: d.gio_ket_thuc } : r))); setMode('moi') }} />
+        </div>
+      ) : mode === 'moi' ? (
         <div className="space-y-3">
           <div className="space-y-2">
             {rows.map((r, i) => (
@@ -570,6 +595,10 @@ function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () =>
             <label className="mb-1 block text-[13px] font-medium text-slate-600">Mức học đuổi (giá mỗi CA — chung; sửa lẻ từng ca sau được)</label>
             <SearchSelect value={mucId} onChange={setMucId} options={mucDuoi.map((m) => ({ id: m.id, label: m.ten }))} placeholder="Chưa gán giá…" />
           </div>
+          <label className="flex items-center gap-2 text-[13px] text-slate-600">
+            <input type="checkbox" checked={ghiRanh} onChange={(e) => setGhiRanh(e.target.checked)} />
+            Ghi các khung này là lịch rảnh hằng tuần của em (chỉ buổi có đủ giờ bắt đầu + kết thúc; lần sau hệ đề xuất đúng khung)
+          </label>
         </div>
       ) : (
         <div className="max-h-72 space-y-2 overflow-auto">
@@ -594,8 +623,8 @@ function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () =>
         </div>
       )}
       <div className="mt-4 flex justify-end gap-2">
-        <button onClick={onClose} className="rounded-lg border border-slate-200 px-4 py-2 text-[14px] text-slate-600 hover:bg-slate-50">Huỷ</button>
-        <button onClick={go} disabled={busy} className="rounded-lg bg-indigo-600 px-4 py-2 text-[14px] font-medium text-white hover:bg-indigo-500 disabled:opacity-50">{busy ? '…' : mode === 'moi' ? `Xếp ${rows.length} buổi` : 'Gộp vào buổi'}</button>
+        <button onClick={dong} className="rounded-lg border border-slate-200 px-4 py-2 text-[14px] text-slate-600 hover:bg-slate-50">{soVuaXep > 0 ? 'Xong' : 'Huỷ'}</button>
+        {mode !== 'lich' && <button onClick={go} disabled={busy} className="rounded-lg bg-indigo-600 px-4 py-2 text-[14px] font-medium text-white hover:bg-indigo-500 disabled:opacity-50">{busy ? '…' : mode === 'moi' ? `Xếp ${rows.length} buổi` : 'Gộp vào buổi'}</button>}
       </div>
     </Modal>
   )

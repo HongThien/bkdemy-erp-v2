@@ -120,7 +120,7 @@
 - **Trần toàn trung tâm 70 em / 20 Cao: ĐÃ BỎ (Thùy 17/11).** Bảng "sức chứa khối" (0,4 × đơn vị lịch khối) chỉ hiển thị, không chặn — còn giữ không: §11 câu 4.
 
 ### 3.4 Luồng xếp ở Lịch phòng bổ trợ (Lộc)
-> ⚠ **Thùy 07/12 (§3.8, chưa build):** thêm lối vào **từ em** (modal Xếp mở tab "📅 Lịch của em" — đề xuất ca theo lịch rảnh, gõ giờ tay chỉ còn là "Giờ khác…") + nút **"PH báo bận"**; lối vào từ ca dưới đây giữ, ứng viên thêm nhãn ⛔ ✅ 🟢 ⚪.
+> ⚠ **Thùy 07/12 (§3.8, đã build 07/12):** thêm lối vào **từ em** (modal Xếp mở tab "📅 Lịch của em" — đề xuất ca theo lịch rảnh, gõ giờ tay chỉ còn là "Giờ khác…") + nút **"PH báo bận"**; lối vào từ ca dưới đây giữ, ứng viên thêm nhãn ⛔ ✅ 🟢 ⚪.
 
 ```
 Chọn NGÀY → các ca của ngày (ca khối sinh từ lịch khối · ca tạo tay · "Lịch riêng" = buổi xếp không khớp ca nào)
@@ -158,9 +158,9 @@ Chọn NGÀY → các ca của ngày (ca khối sinh từ lịch khối · ca t�
 - **Tin của buổi thường** (OPS, §9): report tối hôm trước · báo tan · báo đến.
 - **Thông báo trung tâm** trên app phụ huynh (`thong_bao_ph`: chung · lịch · thi · nhắc; gửi toàn bộ / khối / lớp / một em; có ngày hiệu lực) — nhân sự soạn ở ERP.
 
-### 3.8 Lịch rảnh của em · xếp theo lịch của em (Thùy 07/12 — CHỐT HƯỚNG "Ghi spec + mockup"; CODE / DB CHƯA BUILD)
+### 3.8 Lịch rảnh của em · xếp theo lịch của em (Thùy 07/12 — ĐÃ BUILD 07/12: mig `202612071605` + `202612071609`; cái gì nằm ở đâu + chỗ còn lệch ở §3.8.9)
 
-> Mockup: `mockups/lich-ranh-hoc-sinh.html` (3 màn: modal Xếp · Lịch phòng · Hồ sơ). Việc code / DB chỉ làm khi Thùy ra lệnh (§3.8.9).
+> Mockup: `mockups/lich-ranh-hoc-sinh.html` (3 màn: modal Xếp · Lịch phòng · Hồ sơ). Build 07/12 theo lệnh "build đi" — tên bảng / hàm / số đo / nợ ở §3.8.9.
 > Thay dòng 24/09 "hệ chỉ chặn, không tự xếp — máy gợi ý để sau" (§3.1): **hệ ĐỀ XUẤT lịch của em, người CHỌN; Lộc vẫn gọi phụ huynh rồi mới bấm.** Hệ không tự xếp, không tự báo phụ huynh.
 
 #### 3.8.1 Vì sao
@@ -190,7 +190,8 @@ Thùy nêu 2 nguồn (lịch sử bổ trợ · nhân sự nhập); CTO thêm 2 
 | 🟢 **Hay đi** | em có mặt **≥ 2 lần trong 8 tuần** ở buổi giao ca ≥ 30 phút cùng thứ | ghi "đi 3 lần · gần nhất 29/11" |
 | ⚪ **Chưa biết** | không thuộc ba nhãn trên (gồm em mới đi 1 lần — ghi "đi 1 lần") | đề xuất sau cùng, để Lộc hỏi thử |
 
-- **Thứ tự thắng khi các nguồn nói ngược nhau:** bận thắng rảnh · người nhập thắng lịch sử · dòng mới thắng dòng cũ · một ngày cụ thể thắng hằng tuần.
+- **Thứ tự thắng khi các nguồn nói ngược nhau:** bận thắng rảnh · người nhập thắng lịch sử · một ngày cụ thể thắng hằng tuần.
+- **Hai dòng người ghi nói ngược nhau thì máy KHÔNG đoán dòng nào đúng** (sửa lúc build, thay "dòng mới thắng dòng cũ"): ghi RẢNH lên khung đang có dòng BẬN cùng kiểu lặp ⇒ hàm ghi chặn, người ghi phải **đóng dòng bận trước**; ghi BẬN lên khung đang RẢNH thì cho (bận thắng lúc đọc). Ghi lại đúng dòng đang có ⇒ trả dòng cũ, không đẻ dòng thứ hai.
 - **Khớp theo GIỜ THẬT, không theo mã ca** (CLAUDE §2 — danh tính bám khoá tự nhiên): so giao khoảng (thứ, giờ bắt đầu – kết thúc). Không nối với `lich_truc_id` / `ca_bo_tro_id` — Lịch khối đổi giờ hay thêm ca thì bằng chứng cũ vẫn dùng được.
 - Thứ theo quy ước TKB / lịch khối: 2 … 8 (Chủ nhật = 8).
 
@@ -210,7 +211,7 @@ Thùy nêu 2 nguồn (lịch sử bổ trợ · nhân sự nhập); CTO thêm 2 
 - **Lịch của em** (cho modal xếp): vào em × môn × loại đang xếp (Yếu L2–L4 · Bù · Đuổi) ⇒ ba nhóm dòng trong **14 ngày tới**:
   1. **Ca khối cụ thể** đúng môn + khối, còn đủ đơn vị + suất **theo luật của loại đang xếp** (§3.3 — Đuổi chỉ ca ≥ 60′ còn ≥ 4; L3 / L4 chỉ ca giáo viên khi Lịch khối có loại người trực, §11.0 câu 2), em không ⛔; sắp ✅ → 🟢 → ⚪, cùng nhãn thì ngày gần trước.
   2. **Khung em rảnh (✅) mà không có ca khối** ⇒ xếp lịch riêng, ngày + giờ mở sẵn.
-  3. (Bù) **buổi bù có sẵn** — giữ như tab "Chọn buổi có sẵn" hiện nay, thêm nhãn.
+  3. (Bù) **buổi bù có sẵn** — giữ như tab "Chọn buổi có sẵn" hiện nay, thêm nhãn *(nhãn cho tab này CHƯA làm — §3.8.9 nợ 1)*.
   Luật đơn vị / suất / phòng chạy ở DB như hiện tại — client chỉ hiển thị.
 - **Ứng viên của một ca** (Lịch phòng bổ trợ): hàm ứng viên hiện có trả thêm nhãn + lý do; sắp trong mỗi loại theo nhãn trước, rồi ưu tiên cũ của loại (§3.4).
 - **Lưới tuần của một em** (Hồ sơ): bốn nguồn chiếu lên thứ 2 → Chủ nhật × giờ.
@@ -240,12 +241,21 @@ Lịch của em (đề xuất)                          Chọn buổi có sẵn 
 - **Đổi:** xếp Yếu L2–L4 · Bù · Đuổi (cả ba modal dùng chung khối Lịch của em) · Lịch phòng bổ trợ (nhãn ứng viên) · Hồ sơ học tập (khối Lịch rảnh).
 - **Không đổi:** Sau giờ L1 (ca đặt ngay sau buổi học của em) · Ôn thi (buổi theo đợt) · Lịch khối (vẫn cố định theo tuần, Lộc chốt) · đăng ký test · đơn vị / suất / phòng / báo phụ huynh (§3.3, §3.7).
 
-#### 3.8.9 Việc build (chờ lệnh — đọc `spec-kien-truc.md` §9 phiếu 10 câu + §12 trước khi thiết kế)
-1. Migration: `hs_lich_ranh` (RLS + policy `(select fn())` ngay trong migration, CHECK kiểu lặp / kiểu / nguồn, index theo em) · hàm ghi / đóng dòng (ghi người + giờ) · bảng tính sẵn lịch sử + đăng ký một dòng `tinh_san_dang_ky` (đêm).
-2. Hàm đọc §3.8.6 (lịch của em · nhãn ứng viên của ca · lưới tuần) — đo < 300 ms bằng dữ liệu thật; so ứng viên cũ – mới khớp từng em trước khi áp.
-3. Component `LichCuaEm` (modal) + `LichRanhHS` (lưới) dùng chung; gắn vào ba modal xếp Yếu · Bù · Đuổi, Lịch phòng, Hồ sơ.
-4. `npm run check:kien-truc` ✔ · thử qua API (REST) bằng phiên đăng nhập thật của Lộc.
-5. Theo dõi sau khi bật: tỉ lệ buổi xếp từ đề xuất / gõ tay · số dòng sổ ① theo nguồn · em ⛔ được xếp vẫn vắng (lịch sai).
+#### 3.8.9 Đã build 07/12 (lệnh "build đi") — cái gì nằm ở đâu
+- **Bảng** (mig `202612071605_hs_lich_ranh_1_bang`): `hs_lich_ranh` (sổ; RLS đọc = nhân sự, không policy ghi — chỉ ghi qua hàm) · `hs_ranh_lich_su` (bảng tính sẵn — bản chiếu, cấm ghi tay).
+- **Hàm** (mig `202612071609_hs_lich_ranh_2_ham`):
+  - nhãn — nguồn công thức DUY NHẤT: `_hs_ranh_nhan(em[], ngày, giờ từ, giờ đến)` (nội bộ, client không gọi được);
+  - màn gọi: `fn_hs_lich_cua_em(em, môn, loại, ref)` · `fn_hs_lich_xep(em, loại, ref, ca | dòng Lịch khối + ngày)` — gọi lại `fn_ca_bo_tro_xep`, ca của ngày chưa sinh thì sinh ca ngày đó rồi xếp · `fn_hs_lich_ranh(em)` · `fn_hs_lich_ranh_ghi` · `fn_hs_lich_ranh_dong` · `fn_ca_bo_tro_ung_vien` (giữ chữ ký; mỗi ứng viên thêm `ranh` + `ranh_ly_do`, sắp nhãn trước rồi thứ tự cũ);
+  - làm mới: `_hs_ranh_lich_su_lam_moi()`, đăng ký `tinh_san_dang_ky` mã `hs_ranh_lich_su` (02 giờ, ngân sách 10 s, ghi phần khác biệt). Đọc qua `_hs_ranh_ls` — bảng cũ quá 36 giờ ⇒ tính trực tiếp cho các em được hỏi.
+- **Số đo** (dữ liệu thật 07/12, phiên thấy mọi môn, trong giao dịch rollback): lịch của em 55–89 ms · lưới 48 ms · xếp ca dự kiến 78 ms · ứng viên 12 ca 1.322 → 1.342 ms, tập ứng viên lệch 0 · bảng lịch sử 439 dòng / 234 em. Nhãn của 289 ứng viên: chắc 0 · hay đi 6 · chưa biết 261 · bận 22 — sổ ① còn trống nên "chắc" = 0 là đúng; **đề xuất chỉ thật sự sắc khi Lộc bắt đầu ghi lịch rảnh / bấm "PH báo bận"**.
+- **Màn:** `src/lib/lichRanh.ts` · `src/components/LichRanh.tsx` (`LichCuaEm` + `LichRanhHS`) · gắn ở `XepLichBoTroYeuScreen` (L2–L4; L1 giữ form cũ) · `BoTroScreen` (Bù) · `BoTroDuoiScreen` (xếp theo đề xuất KHÔNG đóng modal — đợt cần nhiều buổi) · `LichPhongScreen` (nhãn; em ⛔ mờ + lý do, không có nút xếp — lịch đã đổi thì sửa ở Hồ sơ) · `HoSoMotMan` (khối Lịch rảnh gập sẵn — bấm "Xem / sửa" mới gọi DB).
+- **Đã thử:** hàm trong giao dịch rollback bằng phiên của Lộc (ghi trùng trả dòng cũ · rảnh đè bận bị chặn · đóng dòng · xếp ca dự kiến) · chữ ký 6 hàm qua REST (PostgREST tìm thấy đúng tên tham số client gửi) · hai component + Lịch phòng + modal Bù trên trang xem-thử nạp dữ liệu thật. **CHƯA thử bằng phiên đăng nhập thật trên app** — lần xếp thật đầu tiên là phép thử cuối.
+- **Còn nợ / lệch so với phần trên:**
+  1. Tab "Chọn buổi có sẵn" (Bù · Đuổi) chưa có nhãn lịch rảnh (§3.8.6 mục 3).
+  2. Lưới chưa "bấm ô trống để thêm" — thêm khung bằng hàng nhập dưới lưới; lưới vẽ 07:00 → 22:00. Lưới vẽ từng khung giờ đúng như em đã đi, còn nhãn 🟢 của một ca cộng mọi khung giao ≥ 30′ ⇒ lưới có thể hiện hai ô "1×" lệch giờ trong khi ca ghi "đi 2 lần".
+  3. L3 / L4 "chỉ ca giáo viên": đề xuất chép đúng luật `fn_ca_bo_tro_xep` đang chạy — hàm xếp chưa phân loại người trực (§11.0 câu 2) thì đề xuất cũng chưa.
+  4. Số theo dõi sau khi bật (tỉ lệ buổi xếp từ đề xuất / gõ tay · số dòng sổ theo nguồn · em được xếp rồi vắng theo nhãn) — chưa có số, chưa có màn.
+  5. Phụ huynh tự nhập lịch rảnh trên app PH — chưa làm (#13).
 
 #### 3.8.10 CTO tự suy — Thùy chưa nói ngược
 1. Cửa sổ lịch sử 8 tuần · ngưỡng "hay đi" = 2 lần · khớp khi giao ≥ 30 phút cùng thứ.
@@ -398,7 +408,7 @@ nhân sự tạo ─► chờ duyệt ─(Lộc "Đã thanh toán" + ghi sổ, M
 | `qlht_xu_ledger` · `qlht_qua` · `qlht_doi_qua` · `qlht_qua_order` · `qlht_qua_nhap` · `qlht_log` | Tủ quà | đổi cho_giao · da_giao · huy · đơn cho_duyet · da_duyet · da_ve · da_giao · tu_choi · huy · nhập cho_vao_kho · da_vao_kho · huy |
 | `phan_cong_ca` · `vh_ops_task` · `prep_phong` · `hs_moi_buoc` · `hs_moi_tick` (+ `_log`) · `phan_cong_ops` (ngừng dùng) | Việc OPS | `ca` / `luot` sang · chieu · toi · `tab` report · tan |
 | `thong_bao_ph` | Thông báo trên app phụ huynh | `loai` chung · lich · thi · nhac |
-| `hs_lich_ranh` + bảng tính sẵn lịch sử **[CHƯA CÓ — §3.8, chờ lệnh]** | Lịch rảnh / bận của em (không `mon`) | kiểu lặp hang_tuan · mot_ngay · kiểu ranh · ban · nguồn phu_huynh · hoc_sinh · nhan_su · ph_khi_xep |
+| `hs_lich_ranh` (sổ) + `hs_ranh_lich_su` (tính sẵn) — §3.8, mig 202612071605 / 1609; ghi qua `fn_hs_lich_ranh_ghi` · `fn_hs_lich_ranh_dong` | Lịch rảnh / bận của em (không `mon`) | kiểu lặp hang_tuan · mot_ngay · kiểu ranh · ban · nguồn phu_huynh · hoc_sinh · nhan_su · ph_khi_xep |
 
 **Hàm chính:** lịch phòng `fn_phong_lich` · `fn_phong_kiem_trung` · `fn_tkb_kiem_trung` · `fn_tkb_luu` ·
 lịch khối `fn_lich_truc_luu` · `fn_lich_truc_kiem_trung` · `fn_lich_truc_xoa` · `fn_lich_khoi_chot_tuan` · `fn_lich_khoi_chot_trang_thai` ·

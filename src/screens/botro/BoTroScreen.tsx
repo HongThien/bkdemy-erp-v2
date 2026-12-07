@@ -1,6 +1,8 @@
 // Màn BỔ TRỢ — BÙ buổi nghỉ (ADR app.notion.com/p/389d4530bcdb81de9549fdb99ce1083e). Gu Apple-clean.
 // Tabs: Cần bù (L1) / Đã xếp (L2) / Hoàn thành (L3) / Không bù. Detail buổi bù: điểm danh + ET per-HS + đánh giá.
 import { useEffect, useMemo, useState } from 'react'
+import { LichCuaEm } from '../../components/LichRanh'
+import { ghiLichRanh, thuSoCuaNgay } from '../../lib/lichRanh'
 import {
   listLanNghiCanXep, listCaBoTro, listCaBoTroTraVe, listKhongBu, ghiKhongBu, xoaKhongBu, taoBuoiBu, themHSVaoBuoiBu, buoiBuSapToi, goiYBuoiBu,
   ensureBuoiBuETProblems, demTabBoTro, getBuoiBuHsInfo, taiLieuCuaBuoiMe,
@@ -369,7 +371,9 @@ function cong60(hhmm: string): string {
 }
 
 function XepModal({ item, onClose, onDone }: { item: CanBuItem; onClose: () => void; onDone: () => void }) {
-  const [mode, setMode] = useState<'moi' | 'cosan'>('moi')
+  // Thùy 07/12 (spec-van-hanh-trung-tam §3.8): mặc định = hệ đề xuất ca theo LỊCH CỦA EM; gõ tay ngày giờ lùi thành lối "Giờ khác…".
+  const [mode, setMode] = useState<'lich' | 'moi' | 'cosan'>('lich')
+  const [ghiRanh, setGhiRanh] = useState(false) // "Giờ khác…": ghi khung vừa xếp thành lịch rảnh hằng tuần — KHÔNG tick sẵn
   const [ngay, setNgay] = useState(homNayVN())
   const [gio, setGio] = useState('')
   const [gioKetThuc, setGioKetThuc] = useState('')
@@ -398,6 +402,10 @@ function XepModal({ item, onClose, onDone }: { item: CanBuItem; onClose: () => v
         makeupId = await taoBuoiBu({ ngay, gio_bat_dau: gio || null, gio_ket_thuc: gioKetThuc || null, phong: phong || null, nguoi_day: gv, nguoi_day_tg: ta })
       } else if (!makeupId) { alert('Chọn buổi bù có sẵn'); setBusy(false); return }
       await themHSVaoBuoiBu(makeupId!, [{ hoc_sinh_id: item.hoc_sinh_id, buoi_me_id: item.buoi_me_id }])
+      if (mode === 'moi' && ghiRanh && gio && gioKetThuc) {
+        try { await ghiLichRanh(item.hoc_sinh_id, { lap: 'hang_tuan', thu: thuSoCuaNgay(ngay), gio_tu: gio, gio_den: gioKetThuc, kieu: 'ranh', nguon: 'ph_khi_xep' }) }
+        catch (e: any) { alert(`Đã xếp buổi bù. Riêng lịch rảnh chưa ghi được: ${e?.message ?? String(e)}`) }
+      }
       onDone()
     } catch (e: any) { alert(e.message ?? String(e)); setBusy(false) }
   }
@@ -405,10 +413,16 @@ function XepModal({ item, onClose, onDone }: { item: CanBuItem; onClose: () => v
     <Modal title="Xếp bổ trợ" onClose={onClose} maxW="max-w-[820px]">
       <div className="mb-4"><HsBlocks item={item} /></div>
       <div className="mb-3 inline-flex rounded-lg border border-slate-200 p-0.5 text-[13px]">
-        <button onClick={() => setMode('moi')} className={`rounded-md px-3 py-1 font-medium ${mode === 'moi' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>Tạo buổi mới</button>
+        <button onClick={() => setMode('lich')} className={`rounded-md px-3 py-1 font-medium ${mode === 'lich' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>📅 Lịch của em</button>
         <button onClick={() => setMode('cosan')} className={`rounded-md px-3 py-1 font-medium ${mode === 'cosan' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>Chọn buổi có sẵn</button>
+        <button onClick={() => setMode('moi')} className={`rounded-md px-3 py-1 font-medium ${mode === 'moi' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>Giờ khác…</button>
       </div>
-      {mode === 'moi' ? (
+      {mode === 'lich' ? (
+        <div className="max-h-[40vh] overflow-auto pr-1">{/* modal này không tự cuộn ⇒ khối đề xuất cuộn trong khung của nó */}
+          <LichCuaEm hsId={item.hoc_sinh_id} mon={item.mon} loai="bu" refId={item.id} onXep={() => onDone()}
+            onGioKhac={(d) => { if (d) { setNgay(d.ngay); setGio(d.gio_bat_dau); setGioKetThuc(d.gio_ket_thuc) } setMode('moi') }} />
+        </div>
+      ) : mode === 'moi' ? (
         <div className="space-y-3">
           <div className="grid grid-cols-4 gap-3">
             <div><label className="mb-1 block text-[13px] font-medium text-slate-600">Ngày *</label><input type="date" className={inputCls} value={ngay} onChange={(e) => setNgay(e.target.value)} /></div>
@@ -422,6 +436,10 @@ function XepModal({ item, onClose, onDone }: { item: CanBuItem; onClose: () => v
             <div><label className="mb-1 block text-[13px] font-medium text-slate-600">GV</label><SearchSelect value={gv} onChange={setGv} options={nsOpts} placeholder="Chọn GV…" /></div>
           </div>
           <p className="text-[12px] text-slate-400">Chấm ET + đánh giá về <b>người dạy bổ trợ</b>; bỏ trống ô đó thì việc rơi sang GV.</p>
+          <label className={`flex items-center gap-2 text-[13px] ${gio && gioKetThuc ? 'text-slate-600' : 'text-slate-400'}`}>
+            <input type="checkbox" checked={ghiRanh} disabled={!gio || !gioKetThuc} onChange={(e) => setGhiRanh(e.target.checked)} />
+            Ghi khung này là lịch rảnh hằng tuần của em (lần sau hệ đề xuất đúng khung này){!gio || !gioKetThuc ? ' — cần đủ giờ bắt đầu + kết thúc' : ''}
+          </label>
         </div>
       ) : (
         <div className="max-h-72 space-y-2 overflow-auto">
@@ -447,7 +465,7 @@ function XepModal({ item, onClose, onDone }: { item: CanBuItem; onClose: () => v
       )}
       <div className="mt-4 flex justify-end gap-2">
         <button onClick={onClose} className="rounded-lg border border-slate-200 px-4 py-2 text-[14px] text-slate-600 hover:bg-slate-50">Huỷ</button>
-        <button onClick={go} disabled={busy} className="rounded-lg bg-indigo-600 px-4 py-2 text-[14px] font-medium text-white hover:bg-indigo-500 disabled:opacity-50">{busy ? '…' : 'Xếp vào buổi bù'}</button>
+        {mode !== 'lich' && <button onClick={go} disabled={busy} className="rounded-lg bg-indigo-600 px-4 py-2 text-[14px] font-medium text-white hover:bg-indigo-500 disabled:opacity-50">{busy ? '…' : 'Xếp vào buổi bù'}</button>}
       </div>
     </Modal>
   )
