@@ -20,3 +20,5 @@ Ghi chú khác (không bỏ, chỉ để biết):
   Thăng Long 2024-25 (B021-06) ↔ 2025-26 (B022-04) (phần Hình gần y hệt) · Ngôi Sao Hoàng Mai 2024-25 (B021-04) ↔ 2025-26 (B022-02) (trắc nghiệm Câu 1–25 và phần nâng cao gần y hệt,
   đánh số lại) · Thành Công 2025-26 (B021-03) ↔ "on-tap" 2024-25 (B022-05) (một vài bài nâng cao giống). Theo tiền lệ B031-01 (75% trùng vẫn giữ): **vẫn soạn đủ, máy gom câu trùng
   khi ghi** — chờ Thùy nếu muốn chỉ giữ một bản mỗi trường.
+
+**07/12 — Thùy: "đề nào ko chuẩn bỏ qua. xóa khỏi kho luôn"** ⇒ file gốc của các bài CKI bỏ ở trên đã XOÁ khỏi `E:/BK ACADEMY/Tài liệu tham khảo/K7/Đề cương/CKI/` (không có trong DB nên không xoá gì trên kho). Lê Quý Đôn: bỏ hẳn, không còn chờ quyết.

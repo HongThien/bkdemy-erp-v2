@@ -19,3 +19,5 @@ Phúc Diễn, Thăng Long, Thành Công (bản trong kho là GIỮA kì 2026-27,
 
 Ghi chú: cặp cùng trường khác năm (Archimedes 2024-25 B021-05 ↔ 2025-26 B022-01; Ngôi Sao Hoàng Mai B021-04 ↔ B022-02; Thăng Long B021-06 ↔ B022-04) vẫn giữ cả hai
 (xem `batch/B021/bo.md`), máy gom câu trùng khi ghi.
+
+**07/12 — Thùy: "đề nào ko chuẩn bỏ qua. xóa khỏi kho luôn"** ⇒ file gốc của các bài CKI bỏ ở trên đã XOÁ khỏi `E:/BK ACADEMY/Tài liệu tham khảo/K7/Đề cương/CKI/` (không có trong DB nên không xoá gì trên kho). Lê Quý Đôn: bỏ hẳn, không còn chờ quyết.

@@ -83306,3 +83306,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Điều phối sửa:** 3 câu chỉ dùng ĐỊNH NGHĨA hai tam giác bằng nhau (trạm 1 xếp HH00099 vừa) ⇒ trống THIẾU DẠNG cho khớp các trạm khác (mô tả HH00099 chỉ c.c.c).
 - **Bản đồ thiếu (chặn phân dạng):** Hình — NCD00177 Đường thẳng song song 0 bài (25 câu song song + 10 góc), Tổng ba góc / góc ngoài không có bài (≈37 câu), Định nghĩa hai tam giác bằng nhau (≈14 câu). Đại — Thống kê Ch V chưa có chủ đề (9 câu lượt này + 44 câu thiếu dạng cũ).
 - **Chờ Thùy:** xem trang rồi nói "ghi". Ghi Hình = đổi `dang_chinh` câu (chưa tách ý); 3 bài Thẳng hàng theo luật 23/11 cần tách bài–ý — chưa làm.
+
+### 07/12 — K7 đề cương cuối kì 1: rà xong, xoá 8 file gốc không chuẩn (Thùy: "đề nào ko chuẩn bỏ qua. xóa khỏi kho luôn" → "Xoá 8 file")
+- **Rà:** đề cương CKI K7 đã làm HẾT — toanmath B021 (7 đề, 536 câu) + B022-01…05 (461 câu) đã ghi; đề cương 2026–2027 DC7-01/02 (253 câu) đã ghi 05/12. Sổ `TINH-TRANG.md` 21/11 nói "K7 cuối kì 2 batch chưa chuẩn bị" là sổ cũ — chạy lại `tinh-trang.mjs` thì cuối kì K7 không còn batch chưa chuẩn bị.
+- **5 đề không chuẩn** (4 CTST: Thanh Âm 2025-26, Nguyễn Bỉnh Khiêm 2024-25 + 2025-26, Ngọc Lâm 2024-25; Lê Quý Đôn 2024-25 lẫn kiến thức tập 2) — kiểm DB: KHÔNG có trong `tai_lieu` (chưa từng ghi) ⇒ không có gì để xoá trên kho.
+- **Xoá 8 file gốc** ở `E:/BK ACADEMY/Tài liệu tham khảo/K7/Đề cương/CKI/` (5 pdf + 2 docx + 1 doc) theo lệnh Thùy. Thư mục còn 13 file = đúng 12 đề đã ghi (Phúc Diễn có pdf + docx). Lý do loại từng đề vẫn ở `batch/B021/bo.md`, `batch/B022/bo.md`. Lê Quý Đôn không còn "chờ Thùy" — Thùy bỏ.
