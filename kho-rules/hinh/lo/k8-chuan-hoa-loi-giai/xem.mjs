@@ -20,8 +20,12 @@ const moi = {}
 for (const k of nguon.split(/^=== /m).slice(1)) { const i = k.indexOf('\n'); moi[k.slice(0, i).trim()] = k.slice(i + 1).trim() }
 
 const c = new pg.Client({ connectionString: env.DATABASE_URL_RO || env.DATABASE_URL }); await c.connect()
-const bai = (await c.query(`select y.loi_dan, h.ten_bai from hinh_hoc_bai_y y join hinh_hoc_bai h on h.ma_bai=y.dang_chinh where y.ma_bai_y=$1`, [BAI])).rows[0]
-const cau = (await c.query(`select ma_cau, nhan_y, cau_hoi_y, da_biet, loi_giai from hinh_hoc_cau_hoi where bai_y=$1 and xoa_at is null order by nhan_y`, [BAI])).rows
+// DON-<dạng>: câu đơn — mỗi câu một khối, đề = noi_dung
+const DON = BAI.startsWith('DON-') ? BAI.slice(4) : null
+const bai = DON ? { loi_dan: '(các câu đơn — đề nằm trong từng khối)', ten_bai: (await c.query(`select ten_bai from hinh_hoc_bai where ma_bai=$1`, [DON])).rows[0].ten_bai }
+  : (await c.query(`select y.loi_dan, h.ten_bai from hinh_hoc_bai_y y join hinh_hoc_bai h on h.ma_bai=y.dang_chinh where y.ma_bai_y=$1`, [BAI])).rows[0]
+const cau = DON ? (await c.query(`select ma_cau, ma_cau nhan_y, noi_dung cau_hoi_y, null da_biet, loi_giai from hinh_hoc_cau_hoi where ma_cau = any($1) and xoa_at is null order by ma_cau`, [Object.keys(moi)])).rows
+  : (await c.query(`select ma_cau, nhan_y, cau_hoi_y, da_biet, loi_giai from hinh_hoc_cau_hoi where bai_y=$1 and xoa_at is null order by nhan_y`, [BAI])).rows
 await c.end()
 
 // ── công thức dựng sẵn (như sổ tay K9) ──

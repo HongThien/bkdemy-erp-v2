@@ -8,7 +8,9 @@ import { fileURLToPath } from 'node:url'
 
 const BAI = process.argv[2]
 const GHI = process.argv.includes('--ghi')
-if (!BAI || !/^HHB\d+$/.test(BAI)) { console.error('Dùng: ghi.mjs <HHB…> [--ghi]'); process.exit(2) }
+// DON-<dạng> = các câu ĐƠN của dạng (không thuộc bài nhiều ý, không phải câu gốc): tệp DON-<dạng>.md, không ghép câu gốc.
+if (!BAI || !/^(HHB\d+|DON-HH\d+)$/.test(BAI)) { console.error('Dùng: ghi.mjs <HHB…|DON-HH…> [--ghi]'); process.exit(2) }
+const DON = BAI.startsWith('DON-') ? BAI.slice(4) : null
 const thuMuc = dirname(fileURLToPath(import.meta.url))
 const env = Object.fromEntries(fs.readFileSync('.env', 'utf8').split(/\r?\n/).filter((l) => l.includes('=') && !l.startsWith('#'))
   .map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1).replace(/^"|"$/g, '')]))
@@ -30,16 +32,18 @@ for (const [ma, lg] of Object.entries(moi)) {
 }
 
 const c = new pg.Client({ connectionString: env.DATABASE_URL }); await c.connect()
-const cu = (await c.query(`select ma_cau, bai_y, nhan_y, loi_giai from hinh_hoc_cau_hoi where ma_cau = any($1) and xoa_at is null`, [Object.keys(moi)])).rows
+const cu = (await c.query(`select ma_cau, bai_y, nhan_y, dang_chinh, loi_giai, exists(select 1 from hinh_hoc_bai_y x where x.ma_cau_goc = q.ma_cau) la_goc
+  from hinh_hoc_cau_hoi q where ma_cau = any($1) and xoa_at is null`, [Object.keys(moi)])).rows
 for (const ma of Object.keys(moi)) {
   const r = cu.find((x) => x.ma_cau === ma)
   if (!r) loi.push(`${ma}: không có trong kho (hoặc đã xoá)`)
-  else if (r.bai_y !== BAI) loi.push(`${ma}: thuộc bài ${r.bai_y}, không phải ${BAI}`)
+  else if (DON ? (r.bai_y || r.la_goc || r.dang_chinh !== DON) : r.bai_y !== BAI) loi.push(`${ma}: không thuộc ${BAI} (bai_y=${r.bai_y}, gốc=${r.la_goc}, dạng=${r.dang_chinh})`)
 }
+for (const r of cu) { delete r.la_goc; delete r.dang_chinh; delete r.nhan_y }
 // CÂU GỐC (đề đủ các ý, bai_y null): lời giải GHÉP từ lời giải các ý theo nhãn ý — một nguồn duy nhất, không soạn tay hai lần.
 // Phần 1 = mỗi ý một khối "a)" + Phần 1 của ý; Phần 2 = mỗi ý một dòng "a)" + Phần 2 của ý (trình hiển thị tách khối theo dòng nhãn đứng một mình).
-const bai = (await c.query(`select ma_cau_goc from hinh_hoc_bai_y where ma_bai_y = $1`, [BAI])).rows[0]
-const tatCaY = (await c.query(`select ma_cau, nhan_y from hinh_hoc_cau_hoi where bai_y = $1 and xoa_at is null order by nhan_y`, [BAI])).rows
+const bai = DON ? null : (await c.query(`select ma_cau_goc from hinh_hoc_bai_y where ma_bai_y = $1`, [BAI])).rows[0]
+const tatCaY = DON ? [] : (await c.query(`select ma_cau, nhan_y from hinh_hoc_cau_hoi where bai_y = $1 and xoa_at is null order by nhan_y`, [BAI])).rows
 if (tatCaY.some((y) => !moi[y.ma_cau])) loi.push(`thiếu lời giải mới cho ý: ${tatCaY.filter((y) => !moi[y.ma_cau]).map((y) => y.ma_cau).join(", ")}`)
 const goc = bai?.ma_cau_goc ? (await c.query(`select ma_cau, bai_y, loi_giai from hinh_hoc_cau_hoi where ma_cau = $1 and xoa_at is null`, [bai.ma_cau_goc])).rows[0] : null
 if (goc && goc.bai_y) loi.push(`câu gốc ${goc.ma_cau} lại có bai_y=${goc.bai_y}`)
@@ -61,7 +65,7 @@ fs.writeFileSync(tep, JSON.stringify(cu.map((r) => ({ ma_cau: r.ma_cau, loi_giai
 try {
   await c.query('begin')
   for (const r of cu) await c.query(`update hinh_hoc_cau_hoi set loi_giai = $2 where ma_cau = $1`, [r.ma_cau, moi[r.ma_cau]])
-  await c.query(`update hinh_hoc_bai_y set updated_at = now() where ma_bai_y = $1`, [BAI])
+  if (!DON) await c.query(`update hinh_hoc_bai_y set updated_at = now() where ma_bai_y = $1`, [BAI])
   const kt = (await c.query(`select count(*)::int n from hinh_hoc_cau_hoi where ma_cau = any($1) and loi_giai like '%Bước 1:%'`, [cu.map((r) => r.ma_cau)])).rows[0].n
   if (kt !== cu.length) throw new Error(`kiểm sau ghi: ${kt}/${cu.length} câu có khuôn Bước`)
   await c.query('commit')

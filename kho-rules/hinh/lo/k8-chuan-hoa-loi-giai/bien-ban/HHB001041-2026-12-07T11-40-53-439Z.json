@@ -1,0 +1,18 @@
+[
+ {
+  "ma_cau": "HHC017544",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dùng tính chất đường phân giác cho hai tam giác $ADB$ và $ADC$, rồi nhờ $DB=DC$ nối hai tỉ số; ý c kết thúc bằng định lí Thalès đảo.\n**Bước 1.** $DM$ là phân giác của góc $ADB$ trong tam giác $ADB$ nên áp dụng tính chất đường phân giác để lập tỉ số hai đoạn trên cạnh $AB$.\n\n**Phần 2. Trình bày**\nXét $\\triangle ADB$ có:\n$DM$ là tia phân giác của $\\widehat{ADB}$ (gt), $M\\in AB$\nnên $\\dfrac{MB}{MA}=\\dfrac{DB}{DA}$ (tính chất đường phân giác). (1)"
+ },
+ {
+  "ma_cau": "HHC017545",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dùng tính chất đường phân giác cho hai tam giác $ADB$ và $ADC$, rồi nhờ $DB=DC$ nối hai tỉ số; ý c kết thúc bằng định lí Thalès đảo.\n**Bước 1.** Làm tương tự với phân giác $DN$ trong tam giác $ADC$; vì $AD$ là trung tuyến nên $DB=DC$, nhờ đó hai tỉ số có cùng mẫu và cùng tử.\n\n**Phần 2. Trình bày**\nXét $\\triangle ADC$ có:\n$DN$ là tia phân giác của $\\widehat{ADC}$ (gt), $N\\in AC$\nnên $\\dfrac{NC}{NA}=\\dfrac{DC}{DA}$ (tính chất đường phân giác). (2)\nVì $AD$ là trung tuyến của $\\triangle ABC$ (gt)\nnên $D$ là trung điểm của $BC$, suy ra $DB=DC$.\nTừ (1), (2) và $DB=DC$\nsuy ra $\\dfrac{MB}{MA}=\\dfrac{NC}{NA}$."
+ },
+ {
+  "ma_cau": "HHC017546",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dùng tính chất đường phân giác cho hai tam giác $ADB$ và $ADC$, rồi nhờ $DB=DC$ nối hai tỉ số; ý c kết thúc bằng định lí Thalès đảo.\n**Bước 1.** Muốn $MN\\parallel BC$, dùng định lí Thalès đảo trong tam giác $ABC$, cần $\\dfrac{AM}{MB}=\\dfrac{AN}{NC}$.\n**Bước 2.** Tỉ lệ thức ở bước 3 có được bằng cách đảo ngược hai vế của kết quả ý b.\n\n**Phần 2. Trình bày**\nVì $\\dfrac{MB}{MA}=\\dfrac{NC}{NA}$ (cmt)\nnên $\\dfrac{AM}{MB}=\\dfrac{AN}{NC}$.\nXét $\\triangle ABC$ có:\n$M\\in AB$, $N\\in AC$;\n$\\dfrac{AM}{MB}=\\dfrac{AN}{NC}$ (cmt)\nnên $MN\\parallel BC$ (định lí Thalès đảo)."
+ },
+ {
+  "ma_cau": "HHC015679",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất đường phân giác cho hai tam giác $ADB$ và $ADC$, rồi nhờ $DB=DC$ nối hai tỉ số; ý c kết thúc bằng định lí Thalès đảo.\n\n**Bước 1.** Ý a: $DM$ là phân giác của góc $ADB$ trong tam giác $ADB$ nên áp dụng tính chất đường phân giác để lập tỉ số hai đoạn trên cạnh $AB$.\n\n**Bước 2.** Ý b: làm tương tự với phân giác $DN$ trong tam giác $ADC$; vì $AD$ là trung tuyến nên $DB=DC$, nhờ đó hai tỉ số có cùng mẫu và cùng tử.\n\n**Bước 3.** Ý c: muốn $MN\\parallel BC$, dùng định lí Thalès đảo trong tam giác $ABC$, cần $\\dfrac{AM}{MB}=\\dfrac{AN}{NC}$.\n\n**Bước 4.** Tỉ lệ thức ở bước 3 có được bằng cách đảo ngược hai vế của kết quả ý b.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle ADB$ có:\n\n$DM$ là tia phân giác của $\\widehat{ADB}$ (gt), $M\\in AB$\n\nnên $\\dfrac{MB}{MA}=\\dfrac{DB}{DA}$ (tính chất đường phân giác). (1)\n\nb) Xét $\\triangle ADC$ có:\n\n$DN$ là tia phân giác của $\\widehat{ADC}$ (gt), $N\\in AC$\n\nnên $\\dfrac{NC}{NA}=\\dfrac{DC}{DA}$ (tính chất đường phân giác). (2)\n\nVì $AD$ là trung tuyến của $\\triangle ABC$ (gt)\n\nnên $D$ là trung điểm của $BC$, suy ra $DB=DC$.\n\nTừ (1), (2) và $DB=DC$\n\nsuy ra $\\dfrac{MB}{MA}=\\dfrac{NC}{NA}$.\n\nc) Vì $\\dfrac{MB}{MA}=\\dfrac{NC}{NA}$ (cmt)\n\nnên $\\dfrac{AM}{MB}=\\dfrac{AN}{NC}$.\n\nXét $\\triangle ABC$ có:\n\n$M\\in AB$, $N\\in AC$;\n\n$\\dfrac{AM}{MB}=\\dfrac{AN}{NC}$ (cmt)\n\nnên $MN\\parallel BC$ (định lí Thalès đảo)."
+ }
+]

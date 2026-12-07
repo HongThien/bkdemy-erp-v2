@@ -1,0 +1,14 @@
+[
+ {
+  "ma_cau": "HHC013875",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n$ME\\parallel AB$\n$\\Uparrow$ (hai đường thẳng cùng vuông góc với một đường thẳng thì song song)\n$ME\\perp AC$ (gt) ✓ · $AB\\perp AC$ (gt) ✓\n\n**Phần 2. Trình bày**\nTa có $AB\\perp AC$ (gt)\nvà $ME\\perp AC$ (gt).\nVậy $ME\\parallel AB$\n(hai đường thẳng cùng vuông góc với $AC$)."
+ },
+ {
+  "ma_cau": "HHC013876",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n$ME$ là đường trung bình của $\\triangle ABC$\n$\\Uparrow$ (định nghĩa đường trung bình)\n$M$ là trung điểm của $BC$ ✓ ($AM$ là trung tuyến) · $E$ là trung điểm của $AC$\n**Nhánh ①:** $E$ là trung điểm của $AC$\n$\\Uparrow$ (đường thẳng qua trung điểm một cạnh, song song cạnh thứ hai)\n$M$ là trung điểm của $BC$ ✓ · $ME\\parallel AB$ (câu a) ✓ · $E\\in AC$ ✓\n\n**Phần 2. Trình bày**\nVì $AM$ là trung tuyến của $\\triangle ABC$ (gt)\nnên $M$ là trung điểm của $BC$ (định nghĩa đường trung tuyến).\nXét $\\triangle ABC$ có:\n$M$ là trung điểm của $BC$ (cmt);\n$ME\\parallel AB$ (câu a);\n$E$ thuộc $AC$ (gt)\nnên $E$ là trung điểm của $AC$\n(đường thẳng qua trung điểm một cạnh, song song cạnh thứ hai).\nKhi đó $ME$ nối hai trung điểm $M$ của $BC$ và $E$ của $AC$.\nVậy $ME$ là đường trung bình của $\\triangle ABC$ (định nghĩa đường trung bình)."
+ },
+ {
+  "ma_cau": "HHC004404",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\na) $ME\\parallel AB$\n$\\Uparrow$ (hai đường thẳng cùng vuông góc với một đường thẳng thì song song)\n$ME\\perp AC$ (gt) ✓ · $AB\\perp AC$ (gt) ✓\n\nb) $ME$ là đường trung bình của $\\triangle ABC$\n$\\Uparrow$ (định nghĩa đường trung bình)\n$M$ là trung điểm của $BC$ ✓ ($AM$ là trung tuyến) · $E$ là trung điểm của $AC$\n**Nhánh ①:** $E$ là trung điểm của $AC$\n$\\Uparrow$ (đường thẳng qua trung điểm một cạnh, song song cạnh thứ hai)\n$M$ là trung điểm của $BC$ ✓ · $ME\\parallel AB$ (câu a) ✓ · $E\\in AC$ ✓\n\n**Phần 2. Trình bày**\na) Ta có $AB\\perp AC$ (gt)\nvà $ME\\perp AC$ (gt).\nVậy $ME\\parallel AB$\n(hai đường thẳng cùng vuông góc với $AC$).\n\nb) Vì $AM$ là trung tuyến của $\\triangle ABC$ (gt)\nnên $M$ là trung điểm của $BC$ (định nghĩa đường trung tuyến).\nXét $\\triangle ABC$ có:\n$M$ là trung điểm của $BC$ (cmt);\n$ME\\parallel AB$ (câu a);\n$E$ thuộc $AC$ (gt)\nnên $E$ là trung điểm của $AC$\n(đường thẳng qua trung điểm một cạnh, song song cạnh thứ hai).\nKhi đó $ME$ nối hai trung điểm $M$ của $BC$ và $E$ của $AC$.\nVậy $ME$ là đường trung bình của $\\triangle ABC$ (định nghĩa đường trung bình)."
+ }
+]

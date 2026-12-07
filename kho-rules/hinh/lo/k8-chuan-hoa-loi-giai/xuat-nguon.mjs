@@ -23,4 +23,15 @@ for (const b of bais) {
   if (url) { const r = await fetch(url); if (r.ok) fs.writeFileSync(join(ra, `${b.ma_bai_y}-de.png`), Buffer.from(await r.arrayBuffer())) }
   console.log('✔', b.ma_bai_y, cau.length, 'ý', url ? '+ảnh' : '')
 }
+// câu ĐƠN của dạng (không thuộc bài nhiều ý, không phải câu gốc) ⇒ nguon/DON-<dạng>.md + ảnh đề từng câu
+const don = (await c.query(`select ma_cau, noi_dung, loi_giai, anh_de from hinh_hoc_cau_hoi q where dang_chinh=$1 and bai_y is null and xoa_at is null
+  and not exists(select 1 from hinh_hoc_bai_y x where x.ma_cau_goc=q.ma_cau) order by ma_cau`, [DANG])).rows
+if (don.length) {
+  let s = `# DON-${DANG} — câu ĐƠN, NGUỒN HIỆN TẠI trên ERP (chỉ để đọc). Soạn vào DON-${DANG}.md, hình vào hinh-DON-${DANG}.mjs\n`
+  for (const q of don) {
+    s += `\n## ${q.ma_cau}\nẢnh đề: nguon/DON-${DANG}-${q.ma_cau}-de.png\n### Đề\n${q.noi_dung}\n\n### Lời giải hiện tại\n${q.loi_giai}\n`
+    if (q.anh_de) { const r = await fetch(q.anh_de); if (r.ok) fs.writeFileSync(join(ra, `DON-${DANG}-${q.ma_cau}-de.png`), Buffer.from(await r.arrayBuffer())) }
+  }
+  fs.writeFileSync(join(ra, `DON-${DANG}.md`), s); console.log('✔ DON-' + DANG, don.length, 'câu đơn')
+}
 await c.end()
