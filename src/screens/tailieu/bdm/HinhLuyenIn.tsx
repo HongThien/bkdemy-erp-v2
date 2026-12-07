@@ -17,25 +17,29 @@ export function BaiHinhIn({ b, no, gv, nguon, lines = 0, cheDo = 'hien' }: { b: 
   // hình của bài (bài một ý: hình ý, thiếu thì hình bài). 'o_trong' = ô vẽ cho HS, bản GV vẫn hiện hình; 'khong' = bỏ.
   const src = motY ? (b.y[0]?.anh_de ?? b.anh_de) : b.anh_de
   const hinh = !src || cheDo === 'khong' ? null : cheDo === 'o_trong' && !gv ? <div className="pv-vebox" /> : <AnhDe ma={b.ma_bai} src={src} />
+  // Phần đề của 1 ý (không lời giải) + lời giải của ý. Bản GV: 2 cột ⇒ lời giải các ý xuống DƯỚI cả khối đề + hình, có nhãn "a)"
+  // (lời giải dài trong cột trái làm paged.js đẩy hình xuống cuối bài — Thùy 07/12); không 2 cột ⇒ lời giải xen dưới từng ý như cũ.
+  const deY = (y: CdhBai['y'][number]) => <>
+    <div className="pv-math"><MathText prefix={motY ? no_ : y.nhan ? `<b>${y.nhan})</b> ` : ''}>{[y.gia_thiet_them, y.noi_dung].filter((x) => x && x.trim()).join('\n')}</MathText></div>
+    {!motY && y.anh_de && <img className="pv-img" src={y.anh_de} alt="" />}
+  </>
+  const lgY = (y: CdhBai['y'][number], nhan: boolean) => gv && (y.dap_an || y.loi_giai || y.anh_loi_giai) ? (
+    <div className="pv-loigiai">
+      {nhan && !motY && y.nhan && <div className="pv-math"><b>{y.nhan})</b></div>}
+      {y.dap_an && <div className="pv-math"><MathText prefix="<b>Đáp số:</b> ">{y.dap_an}</MathText></div>}
+      {y.loi_giai && <div className="pv-math"><MathText>{loiGiaiBanIn(y.loi_giai)}</MathText></div>}
+      {y.anh_loi_giai && <img className="pv-img" src={y.anh_loi_giai} alt="" />}
+    </div>
+  ) : null
   return (
     <div className="pv-cau cdh-bai">
       {nguon && <div className="cdh-nguon"><span className="pv-cau-no">Bài {no}.</span> <i>({nguon})</i></div>}
       <DeVaHinh ma={b.ma_bai}
         de={!motY ? <div className="pv-math"><MathText prefix={no_}>{b.gia_thiet_chung ?? ''}</MathText></div> : null}
         anh={hinh}
-        y={b.y.map((y, i) => (
-        <div key={i} className={motY ? '' : 'cdh-y'}>
-          <div className="pv-math"><MathText prefix={motY ? no_ : y.nhan ? `<b>${y.nhan})</b> ` : ''}>{[y.gia_thiet_them, y.noi_dung].filter((x) => x && x.trim()).join('\n')}</MathText></div>
-          {!motY && y.anh_de && <img className="pv-img" src={y.anh_de} alt="" />}
-          {gv && (y.dap_an || y.loi_giai || y.anh_loi_giai) && (
-            <div className="pv-loigiai">
-              {y.dap_an && <div className="pv-math"><MathText prefix="<b>Đáp số:</b> ">{y.dap_an}</MathText></div>}
-              {y.loi_giai && <div className="pv-math"><MathText>{loiGiaiBanIn(y.loi_giai)}</MathText></div>}
-              {y.anh_loi_giai && <img className="pv-img" src={y.anh_loi_giai} alt="" />}
-            </div>
-          )}
-        </div>
-      ))} />
+        y={b.y.map((y, i) => <div key={i} className={motY ? '' : 'cdh-y'}>{deY(y)}</div>)}
+        sau={gv ? b.y.map((y, i) => <div key={i} className={motY ? '' : 'cdh-y'}>{lgY(y, true)}</div>) : undefined}
+        xen={gv ? b.y.map((y, i) => <div key={i} className={motY ? '' : 'cdh-y'}>{deY(y)}{lgY(y, false)}</div>) : undefined} />
       {!gv && <WriteLines n={lines} />}
     </div>
   )

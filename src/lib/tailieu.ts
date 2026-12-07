@@ -224,9 +224,10 @@ export const PHAN_ONTAP: readonly string[] = ['ontap', 'ontap_nhom']
 export type CauHinh = { /** Chuyên đề: cho học sinh đọc các mục kiến thức trong app HS › Sổ tay kiến thức (mig 202612021605) */ hienHS?: boolean; header?: 'wave' | 'none'; footer?: 'wave' | 'none'; watermark?: 'logo' | 'none'; mau?: string; inLyThuyet?: boolean; inViDu?: boolean; btvnLinesByCau?: Record<string, number>; etFormByCau?: Record<string, string>; phanBac?: Record<string, string>; etMaDe?: Record<string, (string | null)[]>; hsMaDe?: Record<string, number>; etColByGroup?: Record<number, string>; colByCau?: Record<string, number>; nhanhByCau?: Record<string, string>; hinhCheDoByCau?: Record<string, 'hien' | 'o_trong' | 'khong'>; hinhBuoiId?: string; hinhByMa?: Record<string, HinhRowInfo>; hinhMaDe?: Record<string, [HinhBanRefLite | null, HinhBanRefLite | null]>; mtMeta?: { loaiDe?: string | null; thang?: string | null }; diemByCau?: Record<string, number>; anhMmByCau?: Record<string, number>; anhPctByCau?: Record<string, number>; anhPhaiByCau?: Record<string, boolean>; khuonThi?: { phan: Partial<Record<'tn' | 'ds' | 'tln', string>>; dsChuDe?: string[] } }
 // ⭐ 02/11 (Thùy: "hình bên phải, câu hỏi bên trái cho đỡ tốn giấy"): VỊ TRÍ hình đề khi in theo câu — true = hình nửa phải,
 // đề + ý bên trái · false = hình dưới đề (cũ). Không đặt ⇒ MẶC ĐỊNH theo nhánh: câu Hình học (tài liệu nhánh hinh/hinh_hoc,
-// hoặc câu có nhanhByCau = hinh_hoc) ⇒ phải; còn lại ⇒ dưới (ảnh Đại thường là bảng/đồ thị rộng). Builder và bản in dùng CHUNG hàm này.
+// hoặc câu có nhanhByCau = hinh_hoc / hinh_luyen — bài Hình–Luyện trong sổ tay, 07/12) ⇒ phải; còn lại ⇒ dưới (ảnh Đại thường là bảng/đồ thị rộng).
+// Builder và bản in dùng CHUNG hàm này.
 export const anhPhaiCua = (ch: CauHinh | null | undefined, nhanhTL: string | null | undefined) => (ma: string): boolean =>
-  ch?.anhPhaiByCau?.[ma] ?? (nhanhTL === 'hinh' || nhanhTL === 'hinh_hoc' || ch?.nhanhByCau?.[ma] === 'hinh_hoc')
+  ch?.anhPhaiByCau?.[ma] ?? (nhanhTL === 'hinh' || nhanhTL === 'hinh_hoc' || ch?.nhanhByCau?.[ma] === 'hinh_hoc' || ch?.nhanhByCau?.[ma] === 'hinh_luyen')
 export const DEFAULT_DIEM_MT = 1
 // 08/10 (Thùy): điểm tối đa 1 câu / 1 ý Hình nâng từ 2đ lên 3đ.
 export const MT_DIEM_OPTS: number[] = [0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3]

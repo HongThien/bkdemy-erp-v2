@@ -1113,11 +1113,15 @@ export function WriteLines({ n }: { n: number }) {
 /** Ảnh đề của câu. Có cỡ IN riêng (cau_hinh.anhMmByCau) ⇒ width đúng mm, cao theo tỉ lệ, KHÔNG bị max-height 60mm / max-width cột
  *  co lại (ảnh "cầm thước đo" phải in đúng cm). Không có ⇒ như cũ (.pv-img tự co). */
 /** Đề (+ ý con) và hình của 1 câu. Hình đặt NỬA PHẢI (AnhPhaiCtx, Thùy 02/11 "đỡ tốn giấy") ⇒ 2 cột: đề + ý bên trái, hình bên
- *  phải; không ⇒ đề → hình → ý chồng dọc như cũ. Div/flex (không grid/column-count — paged.js treo, xem CauColumns). */
-export function DeVaHinh({ ma, de, anh, y }: { ma: string; de: React.ReactNode; anh: React.ReactNode; y: React.ReactNode }) {
+ *  phải; không ⇒ đề → hình → ý chồng dọc như cũ. Div/flex (không grid/column-count — paged.js treo, xem CauColumns).
+ *  ⭐ Thùy 07/12 ("sửa luôn"): bài nhiều ý in KÈM LỜI GIẢI mà để lời giải trong cột trái ⇒ cột trái dài vài trang, paged.js tách khối
+ *  và đẩy cột hình xuống CUỐI bài (xa đề). Người gọi có lời giải theo ý thì truyền:
+ *    `y` = chỉ phần đề của các ý · `sau` = lời giải các ý (có nhãn a), b)…) — 2 cột ⇒ `sau` nằm DƯỚI cả khối đề + hình;
+ *    `xen` = bản lời giải xen ngay dưới từng ý (như cũ) — dùng khi KHÔNG 2 cột. Không truyền `sau`/`xen` ⇒ y như cũ. */
+export function DeVaHinh({ ma, de, anh, y, sau, xen }: { ma: string; de: React.ReactNode; anh: React.ReactNode; y: React.ReactNode; sau?: React.ReactNode; xen?: React.ReactNode }) {
   const phai = useContext(AnhPhaiCtx)(ma)
-  if (!anh || !phai) return <>{de}{anh}{y}</>
-  return <div className="pv-hp"><div className="pv-hp-l">{de}{y}</div><div className="pv-hp-r">{anh}</div></div>
+  if (!anh || !phai) return <>{de}{anh}{xen ?? <>{y}{sau}</>}</>
+  return <><div className="pv-hp"><div className="pv-hp-l">{de}{y}</div><div className="pv-hp-r">{anh}</div></div>{sau}</>
 }
 export function AnhDe({ ma, src }: { ma: string; src: string }) {
   const mm = useContext(AnhMmCtx)[ma]
@@ -1301,12 +1305,21 @@ export function itemsGomY(cs: CauHoi[], o: {
     // y như câu thường — lời dẫn + các ý bên trái, hình nửa phải (DeVaHinh), dòng kẻ sau cả bài. Trước đây đầu bài (lời dẫn +
     // hình full ngang, break-after:avoid) và từng ý là các khối rời ⇒ paged.js đẩy cả cụm sang trang, bỏ trắng ~2/3 trang (GT 8S0).
     // "Đã biết" KHÔNG phải đề ⇒ phiếu in không bao giờ in nó (Thùy 28/11); chỉ màn kho / builder hiện (tô nền)
-    const ps = ys.map((y, t) => cauItemParts({ no: so[t], c: { ...y, noi_dung: deCuaY({ cau_hoi_y: y.cau_hoi_y }), anh_de: null }, gv: o.gv, lines: o.dong(dau), nhan: `${y.nhan_y})` }))
+    const cYs = ys.map((y) => ({ ...y, noi_dung: deCuaY({ cau_hoi_y: y.cau_hoi_y }), anh_de: null }))
+    const ps = cYs.map((c, t) => cauItemParts({ no: so[t], c, gv: o.gv, lines: o.dong(dau), nhan: `${ys[t].nhan_y})` }))
+    // Bản GV, các ý đều tự luận / trả lời ngắn (không phương án, không Đ/S — dấu ✓ / Đúng-Sai nằm ngay trên ý) ⇒ tách lời giải xuống
+    // dưới cả khối đề + hình (DeVaHinh `sau`, Thùy 07/12); còn lại giữ như cũ.
+    const tachLg = o.gv && cYs.every((c) => !(c.lua_chon && c.lua_chon.length) && !(c.menh_de && c.menh_de.length))
+    const de = <div className="pv-math"><MathText prefix={`<span class="pv-cau-no">Câu ${so[0]} – ${so[so.length - 1]}.</span> `}>{k.dan}</MathText></div>
+    const xen = <>{ps.map((p, t) => <div key={ys[t].ma_cau} className="pv-y-bai">{p.content}</div>)}</>
     out.push({
       key: `bai-${dau.bai_y}-${dau.ma_cau}`, cols: 1, nhom: dau.bai_y!, lines: ps[0]?.lines ?? 0, hasImg: !!anh,
-      content: <DeVaHinh ma={dau.ma_cau} anh={anh}
-        de={<div className="pv-math"><MathText prefix={`<span class="pv-cau-no">Câu ${so[0]} – ${so[so.length - 1]}.</span> `}>{k.dan}</MathText></div>}
-        y={<>{ps.map((p, t) => <div key={ys[t].ma_cau} className="pv-y-bai">{p.content}</div>)}</>} />,
+      content: tachLg
+        ? <DeVaHinh ma={dau.ma_cau} anh={anh} de={de} xen={xen}
+            y={<>{cYs.map((c, t) => <div key={c.ma_cau} className="pv-y-bai">{cauItemParts({ no: so[t], c, gv: false, nhan: `${ys[t].nhan_y})` }).content}</div>)}</>}
+            sau={<>{cYs.map((c) => (c.dap_an || c.loi_giai || c.anh_dap_an) && (
+              <div key={c.ma_cau} className="pv-y-bai"><div className="pv-math"><b>{c.nhan_y})</b></div><GvAnswer c={c} /></div>))}</>} />
+        : <DeVaHinh ma={dau.ma_cau} anh={anh} de={de} y={xen} />,
     })
     i = k.cuoi + 1
   }
