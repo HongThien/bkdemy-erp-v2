@@ -83392,3 +83392,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Kết quả:** K7 cao 39 · vừa 66 · trống 8, mẫu cao 20/20 ⇒ đủ chuẩn gán. K8 cao 238 · vừa 121 · trống 18, mẫu cao 13/13, kiểm mù giữ 264/270 ⇒ đủ chuẩn; đã hạ thêm 10 câu thuộc cụm dạng NDB00697/698/699 · 00682/00971 · 00688 (lượt `k8-ck0712s` mẫu cao chỉ 54/61 = 88,5%, 7 lệch đều ở cụm này — sổ NCD00154 tự ghi mô tả 00698/00699 gần trùng). K6 sau kiểm mù mẫu cao 17/18 = 94,4% (lệch T106000000052 máy 00360 ≠ người 00353, ranh giới C#6 chưa chốt) ⇒ CẢ K6 về người. K9 mẫu cao 26/34 = 76,5% (lệch dồn NCD00158 00715↔00719, 00736↔00720 và NCD00159 03684/00727 ↔ 00726/00728 — sổ K9 viết luật trái nhãn người cũ) ⇒ CẢ K9 về người, không chạy kiểm mù (đỡ token).
 - **Sai / sửa trong lượt:** trạm K6 NCD00189 cho `cao` dựa C#2/#4/#11 chưa chốt ⇒ `ha-muc.json` hạ 18 câu; trạm K9 NCD00165 cho `cao` khi dòng B mang chữ "đề xuất" ⇒ hạ cả 10 câu; câu đá qua lại hai chủ đề (K8 571 · 603 · 021, K9 1175 · 2131) để trống cho người.
 - **Chờ quyết:** lượt `k8-ck0712s` (1458 câu, cao 1183 chuẩn CŨ, chưa kiểm mù toàn bộ, chưa ghi) — ngoài cụm dạng lệch còn 1106 câu cao, mẫu 48/48.
+
+## 07/12 — Việc phát triển xem theo task
+- Làm: `BangTaskScreen` bỏ nhóm theo người, thay bằng MỘT bảng mỗi dòng một task (người làm · giao bởi · trạng thái · hạn · tiến độ · cập nhật cuối), lọc Đang làm / Đã đóng, bấm dòng mở chi tiết ngay dưới. Chỉ sửa client, không đổi DB. Commit 62506023.
+- Kiểm trên app (admin local): 11 đang làm khớp box Trang chính; mở chi tiết + khối Đánh giá chạy.
+- `check:kien-truc` còn 2 mục ✗ KHÔNG do việc này (K1 +1 hàm `_`, môn gõ cứng Toán +8) — của phiên khác.
