@@ -20,6 +20,7 @@ import { duNhan, type NhanLoc } from '../../../lib/kho/nhanLoc'
 import KhoTestModal from '../KhoTestModal'
 import { demKhoTest, type DemTest } from '../../../lib/kho/khoTest'
 import { layMonBdm, tinhNangBdm } from '../../../lib/kho/banDoMoi'
+import { NutSoTay } from '../../../components/SoTayDay'
 
 type BaiX = BaiToan & { so: string }
 // ⭐ Thùy 19/10: danh sách mô hình MẶC ĐỊNH THU GỌN (chỉ hiện tên nhóm), người dùng tự mở; hệ thống NHỚ trạng thái các lần truy cập
@@ -682,6 +683,8 @@ function TabKho({ gocId, L, khoi, coBai, onMo }: { gocId: string; L: Luoi; khoi:
             <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-1">
               {chonNhieu && <OTickBai on={tickNL.has(c.ma_bai)} onDoi={() => setTickNL((s) => { const n = new Set(s); if (n.has(c.ma_bai)) n.delete(c.ma_bai); else n.add(c.ma_bai); return n })} />}
               <span className="font-mono text-[13px] font-semibold text-teal-700">{c.ma_bai}</span>
+              {/* 📓 Sổ tay bài tập: đẩy CẢ BÀI (mọi ý) — Thùy 07/12, mig 202612071624 */}
+              <NutSoTay maCau={c.ma_bai} />
               <span className="text-[12px] text-slate-500">{c.nguon ?? 'chưa rõ nguồn'}{c.nguon_ma_cau ? ` · gốc ${c.nguon_ma_cau}` : ''}</span>
               <NhanCuaBai ds={NL.ds} ids={c.nhan_loc} onGo={(n) => void datNhanLoc([c.ma_bai], n, false).catch((e) => setLoiNhan(e instanceof Error ? e.message : String(e)))}
                 onThem={(neo) => setHopNL({ neo, ma: [c.ma_bai] })} />

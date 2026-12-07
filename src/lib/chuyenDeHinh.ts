@@ -6,6 +6,13 @@ import type { MapRow } from './kho/api'
 
 export type CdhY = { nhan: string | null; noi_dung: string; dap_an: string | null; loi_giai: string | null; anh_de: string | null; anh_loi_giai: string | null; gia_thiet_them: string | null }
 export type CdhBai = { ma_bai: string; id: string | null; de_bai: string | null; gia_thiet_chung: string | null; anh_de: string | null; con_trong_kho: boolean; loai_cau?: string | null; y: CdhY[] }
+/** Nội dung bài Hình–Luyện theo danh sách mã (khuôn CdhBai) — sổ tay bài tập: màn soạn + bản in, một lượt gọi (mig 202612071624). */
+export async function hlBaiTheoMa(ma: string[]): Promise<CdhBai[]> {
+  if (!ma.length) return []
+  const { data, error } = await supabase.rpc('fn_hl_bai_theo_ma', { p_ma: ma })
+  if (error) throw error
+  return (data ?? []) as CdhBai[]
+}
 export type CdhMoHinh = { phan_id: string; id: string | null; ma: string | null; ten: string | null; gia_thiet: string | null; anh: string | null; con_tren_ban_do: boolean; bai: CdhBai[] }
 // khac = khối "Bài chưa có mô hình" (bài chưa gán mô hình / không tự luận) — mig 202610211748
 // hoc = phần HỌC của giáo trình Hình (bài học → câu luyện + BTVN) — chuyên đề Hình luôn rỗng

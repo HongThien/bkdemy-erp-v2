@@ -156,6 +156,9 @@ export const KHO_DE_CUA_MON: Record<string, { kho: Kho; ten: string }[]> = {
 }
 export const MON_DE_THI = Object.keys(KHO_DE_CUA_MON)
 // Kho → nhánh cho registry khoCuaMon (§1.6) — không rải tên bảng ở component.
+// Dòng là BÀI HÌNH–LUYỆN trọn ý (`HLB…`) — chỉ sổ tay có (fn_so_tay_them ghi nhanhByCau = 'hinh_luyen', fn_de_thi_cau trả kho này; mig 202612071624).
+// Không thêm vào union Kho: bài không ở bảng *_cau_hoi, mọi đường đọc/sửa câu kho không áp cho nó.
+export const laBaiLuyen = (c: { kho: string }): boolean => c.kho === 'hinh_luyen'
 const nhanhCuaKho = (kho: Kho): string | null => (kho === 'hgt' ? 'hinh_gt' : kho === 'hinh_hoc' ? 'hinh_hoc' : null)
 export const bangCuaKho = (mon: string, kho: Kho) => khoCuaMon(mon, nhanhCuaKho(kho))
 export const nhanhCuaKhoPicker = nhanhCuaKho

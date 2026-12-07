@@ -491,12 +491,13 @@ function ChonBai({ moHinhId, ten, daChon, khoa, onClose, onConfirm }: { moHinhId
 // ── 1 bài Hình–Luyện trong builder (Thùy 08/11 "builder chuẩn như bên kia"): ĐỦ đề + mọi ý + hình (không cắt 3 dòng) và —
 //   giáo trình — cùng bộ điều khiển câu Học (KhoiCau): dòng kẻ sau cả bài · chế độ hình · cỡ ảnh / hình phải. Khoá = mã gốc bài
 //   (btvnLinesByCau / hinhCheDoByCau / anhMmByCau của tài liệu); in đọc ở BaiHinhIn. Chuyên đề cũng có đủ bộ điều khiển (Thùy 26/11 — cùng chuẩn spec §2.7).
-function BaiLuyenXem({ b, cfg, dongMacDinh = 0 }: { b: CdhBai; cfg: CfgCau | null; dongMacDinh?: number }) {
+// moSan = lời giải mở sẵn (sổ tay bài tập dùng lại thẻ này — sổ tay là bài + cách giải, KhoDeThi `TheBaiLuyen`).
+export function BaiLuyenXem({ b, cfg, dongMacDinh = 0, moSan = false }: { b: CdhBai; cfg: CfgCau | null; dongMacDinh?: number; moSan?: boolean }) {
   const motY = !b.gia_thiet_chung?.trim() && b.y.length === 1
   const anh = motY ? (b.y[0]?.anh_de ?? b.anh_de) : b.anh_de
   const cd = cfg?.cheDo[b.ma_bai] ?? 'hien'
   const nguon = useContext(NguonBaiCtx)[b.ma_bai]
-  const [moLg, setMoLg] = useState(false)
+  const [moLg, setMoLg] = useState(moSan)
   const coLg = b.y.some((y) => y.dap_an?.trim() || y.loi_giai?.trim() || y.anh_loi_giai)
   return (
     <>

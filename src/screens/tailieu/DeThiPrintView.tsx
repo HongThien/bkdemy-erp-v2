@@ -1,7 +1,7 @@
 // In ĐỀ THI — tái dùng engine PrintView (paged.js). KHÁC giáo trình/ET: render THEO PHẦN GỐC, THEO
 // THỨ TỰ GỐC (không gom lại theo dạng/form) — CauItem đã tự dispatch theo loại câu (TN/ĐS/TLN/tự luận),
 // nên chỉ cần lặp phần → lặp câu, số thứ tự "Câu N." đếm LIÊN TỤC xuyên mọi phần.
-import { useEffect, useRef, useState, type CSSProperties } from 'react'
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { Previewer } from 'pagedjs'
 import { getTaiLieuFull, kieuCols, anhPhaiCua, type TaiLieuFull } from '../../lib/tailieu'
@@ -10,6 +10,8 @@ import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
 import { CauFlow, itemsTheoDe, CHROME_CSS, buildPagedCss, uploadPagesAsLink, pageChrome, printWithFilename } from './PrintView'
 import { AnhMmCtx, AnhPhaiCtx } from './anhMmCtx'
 import { nguonCau } from '../../lib/tailieuBdm'
+import { hlBaiTheoMa, type CdhBai } from '../../lib/chuyenDeHinh'
+import { BaiHinhIn, CDH_CSS } from './bdm/HinhLuyenIn'
 
 const CAP_LABEL: Record<string, string> = { vao_10: 'Tuyển sinh vào 10', thpt_qg: 'THPT Quốc gia', hsg: 'Học sinh giỏi' }
 
@@ -27,11 +29,15 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
   const activeContainerRef = useRef<HTMLElement | null>(null)
   // SỔ TAY BÀI TẬP (spec-builder §7b): cùng bản in, mặc định CÓ lời giải (sổ tay = bài + cách giải), kèm nguồn từng bài; đợi nguồn rồi mới dựng trang (không dựng 2 lần).
   const [nguon, setNguon] = useState<Record<string, string> | null>(null)
+  // Sổ tay: bài Hình–Luyện trọn ý (HLB…, mig 202612071624) — một lượt đọc nội dung cả sổ, in bằng BaiHinhIn như chuyên đề Hình.
+  const [bl, setBl] = useState<Record<string, CdhBai>>({})
   useEffect(() => {
     getTaiLieuFull(id).then(async (f) => {
       const st = f.taiLieu.loai === 'so_tay'
-      const ng = st ? await nguonCau(id).catch(() => ({})) : null
-      if (st) { setGv(true); setNguon(ng) }
+      const nb = (f.taiLieu.cau_hinh?.nhanhByCau ?? {}) as Record<string, string>
+      const maBl = st ? [...new Set(f.phans.flatMap((p) => p.maCaus ?? []).filter((m) => nb[m] === 'hinh_luyen'))] : []
+      const [ng, bls] = st ? await Promise.all([nguonCau(id).catch(() => ({})), hlBaiTheoMa(maBl)]) : [null, []]
+      if (st) { setGv(true); setNguon(ng); setBl(Object.fromEntries(bls.map((b) => [b.ma_bai, b]))) }
       setFull(f)
     }).catch((e) => setErr(e.message ?? String(e)))
   }, [id])
@@ -46,7 +52,7 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
     // vẫn hiện vì `ch` truyền thẳng cau_hinh chưa ép 'none'. Ép cứng như mọi loại tài liệu khác.
     const ch0 = full.taiLieu.cau_hinh ?? {}
     const ch = { ...ch0, header: 'none' as const, footer: 'none' as const }
-    const css = buildPagedCss(full.taiLieu, ch, ch.mau || '#2D9CDB') + DETHI_CSS
+    const css = buildPagedCss(full.taiLieu, ch, ch.mau || '#2D9CDB') + DETHI_CSS + (full.taiLieu.loai === 'so_tay' ? CDH_CSS : '')
     const cssUrl = URL.createObjectURL(new Blob([css], { type: 'text/css' }))
     const html = srcRef.current.innerHTML
     // Race-safe: KHÔNG xoá DOM của container cũ (rút DOM giữa lúc paged.js còn đo layout dở → sinh trang
@@ -122,7 +128,7 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
   if (headless) return createPortal(
     <>
       <div style={{ position: 'fixed', top: 0, left: 0, zIndex: 88, width: '210mm', background: '#fff' }}><div ref={dstRef} className="pv-pages" /></div>
-      <div ref={srcRef} className="pv-src" aria-hidden>{full && <DeThiDoc full={full} gv={gv} nguon={nguon} />}</div>
+      <div ref={srcRef} className="pv-src" aria-hidden>{full && <DeThiDoc full={full} gv={gv} nguon={nguon} bl={bl} />}</div>
       <div className="no-print fixed inset-0 z-[95] flex items-center justify-center bg-white">
         <div className="rounded-xl border border-slate-200 bg-white px-6 py-4 text-sm font-medium text-slate-700 shadow-xl">
           {dlErr ? <span className="text-rose-600">{dlErr}</span> : linkOnly ? <>⏳ Đang lấy link…</> : <>⏳ Đang chuẩn bị in{pages ? ` (${pages} trang)` : ''}…</>}
@@ -154,7 +160,7 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
           : !full ? <p className="text-center text-slate-400">Đang tải…</p>
           : <div ref={dstRef} className="pv-pages" />}
       </div>
-      <div ref={srcRef} className="pv-src" aria-hidden>{full && <DeThiDoc full={full} gv={gv} nguon={nguon} onlyPhanId={onlyPhanId} />}</div>
+      <div ref={srcRef} className="pv-src" aria-hidden>{full && <DeThiDoc full={full} gv={gv} nguon={nguon} bl={bl} onlyPhanId={onlyPhanId} />}</div>
       <style>{CHROME_CSS}</style>
     </div>,
     document.body,
@@ -162,7 +168,7 @@ export default function DeThiPrintView({ id, onClose, headless, linkOnly, onFail
 }
 
 // Cỡ ảnh IN theo câu (cau_hinh.anhMmByCau) — cùng context với giáo trình để <AnhDe> đọc được.
-function DeThiDoc(props: { full: TaiLieuFull; gv: boolean; nguon?: Record<string, string> | null; onlyPhanId?: string }) {
+function DeThiDoc(props: { full: TaiLieuFull; gv: boolean; nguon?: Record<string, string> | null; bl?: Record<string, CdhBai>; onlyPhanId?: string }) {
   const tl = props.full.taiLieu
   return (
     <AnhMmCtx.Provider value={tl.cau_hinh?.anhMmByCau ?? {}}>
@@ -170,7 +176,7 @@ function DeThiDoc(props: { full: TaiLieuFull; gv: boolean; nguon?: Record<string
     </AnhMmCtx.Provider>
   )
 }
-function DeThiDocInner({ full, gv, nguon, onlyPhanId }: { full: TaiLieuFull; gv: boolean; nguon?: Record<string, string> | null; onlyPhanId?: string }) {
+function DeThiDocInner({ full, gv, nguon, bl, onlyPhanId }: { full: TaiLieuFull; gv: boolean; nguon?: Record<string, string> | null; bl?: Record<string, CdhBai>; onlyPhanId?: string }) {
   const soTay = full.taiLieu.loai === 'so_tay'
   const ch = full.taiLieu.cau_hinh ?? {}
   // Như builder giáo trình (Thùy 19/10): mỗi câu chọn in 2 cột / chế độ hình riêng. Câu chưa đặt cột ⇒ theo kiểu của phần (cũ).
@@ -178,6 +184,7 @@ function DeThiDocInner({ full, gv, nguon, onlyPhanId }: { full: TaiLieuFull; gv:
   const cheDoByCau: Record<string, CheDoHinh> = ch.hinhCheDoByCau ?? {}
   const dt = getMeta(full.taiLieu as any)
   const lines = ch.btvnLinesByCau ?? {}
+  const nhanhByCau = (ch.nhanhByCau ?? {}) as Record<string, string>
   const deCuong = ((ch as { deThi?: { kieu?: string } }).deThi)?.kieu === 'de_cuong' // đề cương in "Bài N." (đúng đề gốc), đề thi in "Câu N."
   const phans = full.phans.filter((p) => p.loai_phan === 'custom')
   let no = 0
@@ -209,15 +216,37 @@ function DeThiDocInner({ full, gv, nguon, onlyPhanId }: { full: TaiLieuFull; gv:
       {phans.map((p) => {
         // Đánh số cho MỌI phần (kể cả phần không hiện khi "Xem phần") để số câu khớp bản in cả đề.
         // Bài nhiều ý: đầu bài + từng ý, mỗi ý dòng kẻ/cột riêng (Thùy 25/10) — itemsTheoDe dùng chung với BTVN gán từ đề.
-        const items = itemsTheoDe(baiTheoDe(full.taiLieu as any, p.caus), {
-          gv, dong, next, tienTo: deCuong || soTay ? 'Bài' : 'Câu', nguon: soTay ? (c) => nguon?.[c.ma_cau] : undefined,
-          col: (c, laY) => colByCau[c.ma_cau] ?? (laY ? 1 : kieuCols(p.kieu)), cheDo: (c) => cheDoByCau[c.ma_cau],
-        })
+        const oTheoDe = {
+          gv, dong, next, tienTo: deCuong || soTay ? 'Bài' : 'Câu', nguon: soTay ? (c: any) => nguon?.[c.ma_cau] : undefined,
+          col: (c: any, laY: boolean) => colByCau[c.ma_cau] ?? (laY ? 1 : kieuCols(p.kieu)), cheDo: (c: any) => cheDoByCau[c.ma_cau],
+        }
+        // Sổ tay có bài Hình–Luyện (HLB…): đi theo THỨ TỰ DÒNG (p.maCaus) — câu kho liền nhau gom một CauFlow, bài Hình–Luyện in
+        // bằng BaiHinhIn (khuôn chuyên đề Hình); số "Bài N." đếm liên tục chung một bộ đếm. Không có bài Hình–Luyện ⇒ y như cũ.
+        const coBl = soTay && (p.maCaus ?? []).some((m) => nhanhByCau[m] === 'hinh_luyen')
+        const khoi: ReactNode[] = []
+        let soMuc = 0
+        if (!coBl) {
+          const items = itemsTheoDe(baiTheoDe(full.taiLieu as any, p.caus), oTheoDe)
+          soMuc = items.length
+          if (items.length) khoi.push(<CauFlow key="c" items={items} />)
+        } else {
+          const cauCua = new Map(p.caus.map((c) => [c.ma_cau, c]))
+          let lo: typeof p.caus = []
+          const xa = () => { if (!lo.length) return; const items = itemsTheoDe(baiTheoDe(full.taiLieu as any, lo), oTheoDe); soMuc += items.length; khoi.push(<CauFlow key={`c${khoi.length}`} items={items} />); lo = [] }
+          for (const m of p.maCaus ?? []) {
+            if (nhanhByCau[m] !== 'hinh_luyen') { const c = cauCua.get(m); if (c) lo.push(c); continue }
+            xa()
+            const b = bl?.[m]; if (!b) continue
+            soMuc += 1
+            khoi.push(<div key={m} className="pv-cdh"><BaiHinhIn b={b} no={next()} gv={gv} nguon={nguon?.[m]} lines={gv ? 0 : (lines[m] ?? dongMacDinhDeThi('tu_luan'))} cheDo={cheDoByCau[m]} /></div>)
+          }
+          xa()
+        }
         if (onlyPhanId && p.id !== onlyPhanId) return null
         return (
           <section key={p.id} className="pv-sec">
             <h2 className="pv-h-dang">{p.tieu_de}</h2>
-            {items.length === 0 ? <p className="pv-empty">{soTay ? 'Mục này chưa có bài.' : 'Phần này chưa có câu.'}</p> : <CauFlow items={items} />}
+            {soMuc === 0 ? <p className="pv-empty">{soTay ? 'Mục này chưa có bài.' : 'Phần này chưa có câu.'}</p> : khoi}
           </section>
         )
       })}

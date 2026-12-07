@@ -1849,6 +1849,8 @@ function BaiYKho({ ys, tick, nhan, hop, onXoa, onDuyet, onSua, onThemY, onDoiThu
       <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-1">
         {tick}
         <span className="font-mono text-[13px] font-semibold text-teal-700">{dau.bai_y}</span>
+        {/* 📓 cả bài (mọi ý) vào Sổ tay bài tập — fn_so_tay_them tự lấy đủ ý theo bai_y */}
+        <NutSoTay maCau={dau.ma_cau} />
         <span className="text-[12px] text-slate-500">bài nhiều ý · {ys.length} ý = {ys.length} câu</span>
         {nhan}
         <span className="ml-auto flex items-center gap-1">

@@ -12,7 +12,7 @@ import { useStore } from '../../store/useStore'
 import { useMonScope } from '../../hooks/useMonScope'
 import {
   getDeThi, createDeThi, renameDeThi, deThiMeta, updateDeThiMeta, attachPdfGoc, addPhanDeThi, listPhanDeThi,
-  deThiCau, deThiThieu, duyetDeThi, suaCauDeThi, themCauVaoPhan, bangCuaKho, nhanhCuaKhoPicker, canhBaoNhap, nhanGocCau, nhomBaiCuaDe, boLoiDan,
+  deThiCau, laBaiLuyen, deThiThieu, duyetDeThi, suaCauDeThi, themCauVaoPhan, bangCuaKho, nhanhCuaKhoPicker, canhBaoNhap, nhanGocCau, nhomBaiCuaDe, boLoiDan,
   demKhoDeThi, listKhoDeThi, KHO_DE_CUA_MON, MON_DE_THI, soDongDeThi, setSoDongDeThi, coDongKeDeThi, dongMacDinhDeThi,
   patchCauHinhDeThi, tronCauHinh, KY_DE, dangMoiCuaDe, dichMoi, ganDangMoi, namHocKhoDeThi, tenNamHoc,
   type DeThi, type KyDe, type LocNamHoc, type DangMoi, type DichMoi, type DeThiMeta, type DeThiCau, type DeThiThieu, type DeThiDong, type Kho, type LoiDeThi, type SuaCauPatch, type TabKhoDe,
@@ -33,6 +33,9 @@ import { monTuKho, type MonNX, type TrangThaiNX } from '../../lib/kho/nhanXet'
 import { NutSoTay } from '../../components/SoTayDay'
 import { soTayCuaCau } from '../../lib/sotayBaiTap'
 import { nguonCau } from '../../lib/tailieuBdm'
+import { hlBaiTheoMa, type CdhBai } from '../../lib/chuyenDeHinh'
+import { BaiLuyenXem } from './bdm/ChuyenDeHinhBuilder'
+import type { CfgCau } from './bdm/BuilderBanDoMoi'
 
 const MONS = MON_DE_THI
 // 3 tab đầu = ĐỀ THI (suy động ở DB); tab "Đề cương" = tài liệu ôn tập, tách riêng khỏi đề thi (CEO 10/10, mig 202610102204)
@@ -263,6 +266,7 @@ async function taiNoiDung(mon: string, caus: DeThiCau[]): Promise<{ nd: Record<s
   const theoKho = new Map<Kho, string[]>()
   for (const c of caus) theoKho.set(c.kho, [...(theoKho.get(c.kho) ?? []), c.ma_cau])
   for (const [kho, mas] of theoKho) {
+    if (laBaiLuyen({ kho })) continue   // bài Hình–Luyện: đọc riêng (hlBaiTheoMa), không ở bảng câu
     const bang = bangCuaKho(mon, kho)
     const { data, error } = await supabase.from(bang.cauTbl)
       .select('ma_cau, noi_dung, anh_de, loi_giai, anh_dap_an' + (bang.nguLieuTbl ? ', ngu_lieu, thu_tu_trong_ngu_lieu' : '')).in('ma_cau', mas).limit(1000)
@@ -323,6 +327,7 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
   const soTayRef = useRef(false)
   const [nguon, setNguon] = useState<Record<string, string>>({})        // sổ tay: nguồn từng bài (fn_tl_nguon_cau)
   const [daSoTay, setDaSoTay] = useState<Record<string, string[]>>({})  // đề thi: câu đã nằm trong sổ tay nào (một lượt cho cả đề)
+  const [bl, setBl] = useState<Record<string, CdhBai>>({})               // sổ tay: nội dung bài Hình–Luyện (HLB…) — một lượt cho cả sổ
   useEffect(() => { if (!saved) return; const t = setTimeout(() => setSaved(false), 2000); return () => clearTimeout(t) }, [saved])
   // Lưu thường ⇒ chỉ bật badge "✓ Đã lưu"; thông báo khác (duyệt, gửi nhận xét, lỗi) mới hiện chữ.
   const flash = (ok: boolean, t: string) => { if (ok && t === 'Đã lưu') { setSaved(true); return } setMsg({ ok, t }); if (ok) setSaved(true); setTimeout(() => setMsg(null), ok ? 2500 : 7000) }
@@ -334,7 +339,9 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
   // Tải lại CẤU TRÚC (phần + câu) ở nền — giữ nguyên danh sách đang hiện tới khi có bản mới.
   async function taiCau(deMon: string) {
     const [ps, cs] = await Promise.all([listPhanDeThi(id), deThiCau(id)])
-    const [n, td, th, dm] = await Promise.all([taiNoiDung(deMon, cs), taiTenDang(deMon, cs), deThiThieu(id), dangMoiCuaDe(id)])
+    const maBl = cs.filter(laBaiLuyen).map((c) => c.ma_cau)
+    const [n, td, th, dm, bls] = await Promise.all([taiNoiDung(deMon, cs), taiTenDang(deMon, cs), deThiThieu(id), dangMoiCuaDe(id), hlBaiTheoMa(maBl)])
+    setBl(Object.fromEntries(bls.map((b) => [b.ma_bai, b])))
     setPhans(ps); setCaus(cs); setNd(n.nd); setNl((s) => ({ ...s, ...n.nl })); setTenDang((s) => ({ ...s, ...td })); setThieu(th)
     setMoi(Object.fromEntries(dm.map((x) => [x.ma_cau, x])))
     if (soTayRef.current) nguonCau(id).then(setNguon).catch(() => {})
@@ -464,8 +471,14 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
   const ch = d.cau_hinh as { colByCau?: Record<string, number>; hinhCheDoByCau?: Record<string, CheDoHinh>; anhMmByCau?: Record<string, number>; anhPctByCau?: Record<string, number>; mau?: string }
   const jump = (elId: string) => document.getElementById(elId)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   const laSoTay = d.loai === 'so_tay'
-  const coLoiGiai = (c: DeThiCau) => !!(nd[c.ma_cau]?.loi_giai || nd[c.ma_cau]?.anh_dap_an || (c.menh_de ?? []).some((m) => m.loi_giai))
+  const coLoiGiai = (c: DeThiCau) => laBaiLuyen(c) ? coGiaiBai(bl[c.ma_cau]) : !!(nd[c.ma_cau]?.loi_giai || nd[c.ma_cau]?.anh_dap_an || (c.menh_de ?? []).some((m) => m.loi_giai))
   const soChuaGiai = laSoTay ? (caus ?? []).filter((c) => !c.xoa && !coLoiGiai(c)).length : 0
+  // Cấu hình in của bài Hình–Luyện — cùng khoá cau_hinh với câu thường (dòng kẻ · chế độ hình; cỡ ảnh qua AnhMmEditCtx)
+  const cfgBl: CfgCau = {
+    lines: soDong, cols: ch.colByCau ?? {}, cheDo: ch.hinhCheDoByCau ?? {},
+    onLine: (m, n) => { void datSoDong({ [m]: n }) }, onLineAll: (ms, n) => { void datSoDong(Object.fromEntries(ms.map((m) => [m, n]))) },
+    onCol: (m, n) => { void luuCh({ colByCau: { [m]: n } }) }, onCheDo: (m, v) => { void luuCh({ hinhCheDoByCau: { [m]: v } }) },
+  }
 
   return (
     <AnhMmEditCtx.Provider value={{ mm: ch.anhMmByCau ?? {}, pct: ch.anhPctByCau ?? {}, set: onAnhMm, baChe: true, phai: anhPhaiCua(ch, null), setPhai: (m, v) => { void luuCh({ anhPhaiByCau: { [m]: v } }) } }}>
@@ -566,6 +579,12 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
                       const moiNl = maNl && nl[maNl] && (k === 0 || nlCua(hien[k - 1]) !== maNl)
                       const gr = nhomCua.get(c.ma_cau)
                       const dauBai = gr && (k === 0 || nhomCua.get(hien[k - 1].ma_cau)?.nhan !== gr.nhan)
+                      if (laBaiLuyen(c)) return (
+                        <div key={c.ma_cau} id={`c-${c.ma_cau}`} className="scroll-mt-3">
+                          <TheBaiLuyen c={c} b={bl[c.ma_cau]} so={i + 1} nguon={nguon[c.ma_cau]} cfg={cfgBl} dau={i === 0} cuoi={i === cs.length - 1}
+                            onBo={() => boCau(c)} onDoiCho={(h) => doiCho(c, h)} />
+                        </div>
+                      )
                       return (
                         <div key={c.ma_cau} id={`c-${c.ma_cau}`} className={`scroll-mt-3 ${gr ? 'ml-3 border-l-2 border-indigo-200 pl-3' : ''}`}>
                           {dauBai && (
@@ -758,6 +777,37 @@ function ODong({ value, onDat, title }: { value: number | ''; onDat: (n: number)
 function DongCaPhan({ onDat, toi }: { onDat: (n: number) => void; toi?: boolean }) {
   return <label className={`flex items-center gap-1 text-[11px] ${toi ? 'text-white/85' : 'text-slate-400'}`}>Dòng kẻ · cả phần
     <ODong value="" onDat={onDat} title="Gõ số rồi Enter: đặt số dòng kẻ cho MỌI câu tự luận / trả lời ngắn của phần này (bản in)" /></label>
+}
+
+// Bài Hình–Luyện có lời giải: ý nào có đáp án / lời giải / hình lời giải là đủ (sổ tay chỉ nêu, không chặn).
+const coGiaiBai = (b?: CdhBai) => !!b?.y.some((y) => y.dap_an?.trim() || y.loi_giai?.trim() || y.anh_loi_giai)
+
+// BÀI HÌNH–LUYỆN trọn ý trong sổ tay (Thùy 07/12, mig 202612071624): một thẻ = cả bài (mọi ý), nội dung đọc thẳng từ kho
+// (`fn_hl_bai_theo_ma`) — sổ tay chỉ TRỎ mã bài, sửa đề / lời giải ở kho Hình–Luyện. Khung + ↑ ↓ ✕ như CauThe; thân = BaiLuyenXem
+// của builder Chuyên đề Hình (dòng kẻ · chế độ hình · cỡ ảnh · lời giải mở sẵn) — dùng lại module, không đẻ kiểu mới.
+function TheBaiLuyen({ c, b, so, nguon, cfg, dau, cuoi, onBo, onDoiCho }: {
+  c: DeThiCau; b?: CdhBai; so: number; nguon?: string; cfg: CfgCau; dau: boolean; cuoi: boolean; onBo: () => void; onDoiCho: (huong: -1 | 1) => void
+}) {
+  const thieuGiai = !c.xoa && !!b && !coGiaiBai(b)
+  return (
+    <div className={`rounded-xl border bg-white p-4 ${c.xoa ? 'border-rose-200 opacity-60' : 'border-slate-200'}`}>
+      <div className="mb-2 flex flex-wrap items-center gap-2">
+        <span className="text-[13px] font-bold text-slate-700">Câu {so}</span>
+        <span className="rounded bg-teal-50 px-1.5 py-0.5 text-[11px] font-medium text-teal-700">Hình–Luyện{b ? ` · ${b.y.length} ý` : ''}</span>
+        <span className="font-mono text-[10px] text-slate-400" title="Mã bài kho Hình–Luyện — sửa đề / lời giải ở kho (cây nhánh › ③ Kho bài)">{c.ma_cau}</span>
+        {!c.xoa && <NutSoTay maCau={c.ma_cau} />}
+        {c.xoa && <span className="rounded bg-rose-50 px-1.5 py-0.5 text-[11px] text-rose-700">bài không còn trong kho</span>}
+        {thieuGiai && <span className="rounded bg-rose-50 px-1.5 py-0.5 text-[11px] text-rose-700">chưa có lời giải</span>}
+        <span className="ml-auto flex items-center gap-1">
+          <button disabled={dau} onClick={() => onDoiCho(-1)} title="Đưa lên" className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-500 hover:border-indigo-300 disabled:opacity-30">↑</button>
+          <button disabled={cuoi} onClick={() => onDoiCho(1)} title="Đưa xuống" className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-500 hover:border-indigo-300 disabled:opacity-30">↓</button>
+          <button onClick={onBo} title="Bỏ khỏi sổ tay (bài vẫn còn trong kho)" className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600">✕</button>
+        </span>
+      </div>
+      {nguon && <div className="mb-1 text-[12px] italic text-slate-500">Nguồn: {nguon}</div>}
+      {c.xoa ? null : b ? <BaiLuyenXem b={b} cfg={cfg} dongMacDinh={dongMacDinhDeThi('tu_luan')} moSan /> : <div className="text-[12px] text-slate-400">Đang tải bài…</div>}
+    </div>
+  )
 }
 
 function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nhom, dau, cuoi, soDong, onSoDong, cot, onCot, cheDo, onCheDo, onChonDang, onSua, onBo, onDoiCho, nx, onCanSua }: {
