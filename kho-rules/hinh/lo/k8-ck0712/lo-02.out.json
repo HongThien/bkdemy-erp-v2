@@ -1,0 +1,386 @@
+[
+ {
+  "ma_cau": "HHC014630",
+  "ma_bai": "HH00143",
+  "chac": "vua",
+  "ly_do": "Bài kệ gỗ: D, E trung điểm nên DE=BC/2, nhưng lời giải dùng Thalès đảo và hình bình hành; còn hợp lý HH00142."
+ },
+ {
+  "ma_cau": "HHC014632",
+  "ma_bai": "HH00064",
+  "chac": "vua",
+  "ly_do": "Đ/S rải hình chữ nhật, hình thoi, hình bình hành, hình vuông; muộn nhất là hình vuông."
+ },
+ {
+  "ma_cau": "HHC014633",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: hình chóp đều (hình học không gian)"
+ },
+ {
+  "ma_cau": "HHC014635",
+  "ma_bai": "HH00063",
+  "chac": "vua",
+  "ly_do": "Chứng minh MNPQ là hình thoi (c.g.c); còn hợp lý HH00143 (đường trung bình)."
+ },
+ {
+  "ma_cau": "HHC014636",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "Tỉ số hai đoạn chia bởi đường phân giác."
+ },
+ {
+  "ma_cau": "HHC014637",
+  "ma_bai": "HH00143",
+  "chac": "vua",
+  "ly_do": "D, E trung điểm nên BC=2DE; lời giải dựng hình bình hành, còn hợp lý HH00061."
+ },
+ {
+  "ma_cau": "HHC014638",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Thalès đảo cho MN // AB, kèm hình bình hành phụ."
+ },
+ {
+  "ma_cau": "HHC014640",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: hình chóp đều (hình học không gian)"
+ },
+ {
+  "ma_cau": "HHC014642",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: hình chóp đều (hình học không gian)"
+ },
+ {
+  "ma_cau": "HHC014643",
+  "ma_bai": "HH00058",
+  "chac": "cao",
+  "ly_do": "Góc ngoài tại A suy từ tổng bốn góc tứ giác 360 độ."
+ },
+ {
+  "ma_cau": "HHC014644",
+  "ma_bai": "HH00060",
+  "chac": "cao",
+  "ly_do": "Hình thang có hai đường chéo bằng nhau là hình thang cân."
+ },
+ {
+  "ma_cau": "HHC014645",
+  "ma_bai": "HH00065",
+  "chac": "cao",
+  "ly_do": "AM là trung tuyến ứng cạnh huyền bằng nửa cạnh huyền (sau Pythagore)."
+ },
+ {
+  "ma_cau": "HHC014648",
+  "ma_bai": "HH00063",
+  "chac": "cao",
+  "ly_do": "Khẳng định sai về dấu hiệu nhận biết hình thoi."
+ },
+ {
+  "ma_cau": "HHC014649",
+  "ma_bai": "HH00063",
+  "chac": "cao",
+  "ly_do": "Hình thoi không có hai đường chéo bằng nhau."
+ },
+ {
+  "ma_cau": "HHC014650",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Tính NC bằng định lí Thalès (MN // BC)."
+ },
+ {
+  "ma_cau": "HHC014652",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Đo chiều cao cây bằng Thalès và hình chữ nhật phụ."
+ },
+ {
+  "ma_cau": "HHC015473",
+  "ma_bai": "HH00063",
+  "chac": "cao",
+  "ly_do": "Tính cạnh hình thoi từ hai đường chéo vuông góc, cắt nhau tại trung điểm."
+ },
+ {
+  "ma_cau": "HHC015474",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: hình chóp đều (hình học không gian)"
+ },
+ {
+  "ma_cau": "HHC015475",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore"
+ },
+ {
+  "ma_cau": "HHC015476",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "ĐỀ LỖI: đề không ghi câu hỏi; lời giải tính cạnh huyền bằng Pythagore (không thuộc Hình phẳng HK1)"
+ },
+ {
+  "ma_cau": "HHC015477",
+  "ma_bai": "HH00058",
+  "chac": "cao",
+  "ly_do": "Tổng bốn góc của tứ giác bằng 360 độ."
+ },
+ {
+  "ma_cau": "HHC015478",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: tính chu vi, diện tích hình chữ nhật"
+ },
+ {
+  "ma_cau": "HHC015479",
+  "ma_bai": "HH00062",
+  "chac": "cao",
+  "ly_do": "Hình chữ nhật không có hai đường chéo vuông góc."
+ },
+ {
+  "ma_cau": "HHC015480",
+  "ma_bai": "HH00064",
+  "chac": "cao",
+  "ly_do": "Hình thoi có một góc vuông là hình vuông."
+ },
+ {
+  "ma_cau": "HHC015488",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "D, E là trung điểm nên DE là đường trung bình, tính DE=BC/2."
+ },
+ {
+  "ma_cau": "HHC015489",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: hình chóp đều (hình học không gian)"
+ },
+ {
+  "ma_cau": "HHC015490",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: hình chóp đều (hình học không gian)"
+ },
+ {
+  "ma_cau": "HHC015491",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore"
+ },
+ {
+  "ma_cau": "HHC015492",
+  "ma_bai": "HH00058",
+  "chac": "cao",
+  "ly_do": "Tổng bốn góc của tứ giác bằng 360 độ."
+ },
+ {
+  "ma_cau": "HHC015493",
+  "ma_bai": "HH00062",
+  "chac": "cao",
+  "ly_do": "Phương án đúng: hình bình hành có một góc vuông là hình chữ nhật."
+ },
+ {
+  "ma_cau": "HHC015494",
+  "ma_bai": "HH00063",
+  "chac": "cao",
+  "ly_do": "Tính đường chéo hình thoi: đường chéo vuông góc, cắt nhau tại trung điểm."
+ },
+ {
+  "ma_cau": "HHC015495",
+  "ma_bai": "HH00062",
+  "chac": "cao",
+  "ly_do": "Đường chéo hình chữ nhật cắt nhau tại trung điểm."
+ },
+ {
+  "ma_cau": "HHC015496",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore"
+ },
+ {
+  "ma_cau": "HHC015497",
+  "ma_bai": "HH00060",
+  "chac": "cao",
+  "ly_do": "Hình thang cân có hai đường chéo bằng nhau."
+ },
+ {
+  "ma_cau": "HHC015498",
+  "ma_bai": "HH00061",
+  "chac": "cao",
+  "ly_do": "Hình bình hành có hai đường chéo cắt nhau tại trung điểm."
+ },
+ {
+  "ma_cau": "HHC015499",
+  "ma_bai": "HH00063",
+  "chac": "cao",
+  "ly_do": "Tứ giác có bốn cạnh bằng nhau là hình thoi."
+ },
+ {
+  "ma_cau": "HHC015500",
+  "ma_bai": "HH00058",
+  "chac": "cao",
+  "ly_do": "Tổng bốn góc của tứ giác bằng 360 độ."
+ },
+ {
+  "ma_cau": "HHC015501",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore"
+ },
+ {
+  "ma_cau": "HHC015502",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore đảo"
+ },
+ {
+  "ma_cau": "HHC015503",
+  "ma_bai": "HH00062",
+  "chac": "cao",
+  "ly_do": "Hình chữ nhật có hai đường chéo bằng nhau và cắt nhau tại trung điểm (đề có nhiều phương án đúng)."
+ },
+ {
+  "ma_cau": "HHC015504",
+  "ma_bai": "HH00063",
+  "chac": "cao",
+  "ly_do": "Hình thoi không có hai đường chéo bằng nhau."
+ },
+ {
+  "ma_cau": "HHC015506",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: hình chóp đều (hình học không gian)"
+ },
+ {
+  "ma_cau": "HHC015510",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Tìm x bằng Thalès sau khi chứng minh IK // BC."
+ },
+ {
+  "ma_cau": "HHC015511",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Tìm x bằng Thalès sau khi chứng minh EF // QR."
+ },
+ {
+  "ma_cau": "HHC015512",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "D, E trung điểm nên BC = 2DE."
+ },
+ {
+  "ma_cau": "HHC015513",
+  "ma_bai": "HH00151",
+  "chac": "vua",
+  "ly_do": "Từ DF // GH với F trung điểm suy D trung điểm EG (trung điểm ứng dụng ĐTB); còn hợp lý HH00142."
+ },
+ {
+  "ma_cau": "HHC015514",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Đo chiều rộng sông bằng Thalès (BD // AE)."
+ },
+ {
+  "ma_cau": "HHC015515",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Đo chiều cao cây bằng Thalès (BC // DH)."
+ },
+ {
+  "ma_cau": "HHC015516",
+  "ma_bai": "HH00063",
+  "chac": "vua",
+  "ly_do": "Hình thoi, trung tuyến cắt nhau tại H; lời giải cần tính chất trọng tâm (chưa có bài), nên xếp theo hình thoi."
+ },
+ {
+  "ma_cau": "HHC015517",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "D, E trung điểm nên DE=BC/2."
+ },
+ {
+  "ma_cau": "HHC015523",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Đo chiều cao cột điện bằng Thalès (bóng)."
+ },
+ {
+  "ma_cau": "HHC015524",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Đo chiều cao cột cờ bằng Thalès (ED // AC)."
+ },
+ {
+  "ma_cau": "HHC015525",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Đo khoảng cách bằng Thalès (ED // AB)."
+ },
+ {
+  "ma_cau": "HHC015526",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "M, N là trung điểm nên MN là đường trung bình, MN=BC/2."
+ },
+ {
+  "ma_cau": "HHC015527",
+  "ma_bai": "HH00143",
+  "chac": "vua",
+  "ly_do": "HE là đường trung bình, GF và ID cần thêm Thalès đảo/Thalès; còn hợp lý HH00142."
+ },
+ {
+  "ma_cau": "HHC015536",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Tìm x bằng Thalès (EF // BC)."
+ },
+ {
+  "ma_cau": "HHC015537",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Tìm y bằng Thalès (DE // AB)."
+ },
+ {
+  "ma_cau": "HHC015538",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Đo khoảng cách bằng Thalès (CD // AB)."
+ },
+ {
+  "ma_cau": "HHC015539",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "D, E trung điểm nên BC = 2DE."
+ },
+ {
+  "ma_cau": "HHC015540",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "Tia phân giác MD cho MA/MB = DA/DB."
+ },
+ {
+  "ma_cau": "HHC015547",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Thalès đảo MN // AB rồi Thalès tính AB."
+ },
+ {
+  "ma_cau": "HHC015548",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Đo chiều cao cột cờ bằng Thalès (ED // AC)."
+ },
+ {
+  "ma_cau": "HHC015549",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Bài thực tế máy ảnh giải bằng Thalès (AB // A'B')."
+ },
+ {
+  "ma_cau": "HHC015550",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Đo chiều cao tường bằng Thalès (CD // AB)."
+ }
+]

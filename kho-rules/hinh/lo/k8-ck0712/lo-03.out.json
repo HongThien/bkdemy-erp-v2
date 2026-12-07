@@ -1,0 +1,386 @@
+[
+ {
+  "ma_cau": "HHC015551",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Hệ quả Thalès với thước ngắm song song vách đá để tính chiều cao."
+ },
+ {
+  "ma_cau": "HHC015552",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "BC nối trung điểm AD và đường song song DE nên là đường trung bình."
+ },
+ {
+  "ma_cau": "HHC015553",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "EF qua trung điểm hai cạnh bên hình thang, hai đường trung bình của hai tam giác."
+ },
+ {
+  "ma_cau": "HHC015554",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "Dựng hình bình hành rồi CM là đường trung bình tam giác AEN."
+ },
+ {
+  "ma_cau": "HHC015561",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Hệ quả Thalès với cọc song song cây để tính chiều cao."
+ },
+ {
+  "ma_cau": "HHC015563",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "KI nối hai trung điểm nên bằng nửa BC."
+ },
+ {
+  "ma_cau": "HHC015565",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Dựng hình bình hành rồi áp dụng định lí Thalès trong tam giác BQD."
+ },
+ {
+  "ma_cau": "HHC015567",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "DE song song BC, dùng Thalès (kẻ thêm hình bình hành) để tính BC."
+ },
+ {
+  "ma_cau": "HHC015569",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "DE song song BC, dùng Thalès (kẻ thêm hình bình hành) để tính BC."
+ },
+ {
+  "ma_cau": "HHC015575",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "Các ngăn là đường trung bình của các tam giác AHI, ADE, DHI, IDE."
+ },
+ {
+  "ma_cau": "HHC015576",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "A, B là trung điểm MC, MD nên AB là đường trung bình."
+ },
+ {
+  "ma_cau": "HHC015577",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: diện tích xung quanh hình chóp đều."
+ },
+ {
+  "ma_cau": "HHC015578",
+  "ma_bai": "HH00061",
+  "chac": "cao",
+  "ly_do": "Tính chất hình bình hành; đường chéo bằng nhau không phải của mọi hình bình hành."
+ },
+ {
+  "ma_cau": "HHC015580",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015581",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore đảo."
+ },
+ {
+  "ma_cau": "HHC015582",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: thể tích hình chóp tam giác đều."
+ },
+ {
+  "ma_cau": "HHC015584",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015585",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore đảo."
+ },
+ {
+  "ma_cau": "HHC015586",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: thể tích hình chóp tam giác đều."
+ },
+ {
+  "ma_cau": "HHC015588",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "E, F là trung điểm AC, BC nên EF là đường trung bình."
+ },
+ {
+  "ma_cau": "HHC015589",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "K, I là trung điểm AB, AC nên KI bằng nửa BC."
+ },
+ {
+  "ma_cau": "HHC015590",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "DE song song BC, lập tỉ lệ thức Thalès AD/DB = AE/EC."
+ },
+ {
+  "ma_cau": "HHC015591",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Góc so le trong suy ra GH song song NP rồi dùng Thalès."
+ },
+ {
+  "ma_cau": "HHC015592",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Góc đồng vị suy ra RH song song PE rồi dùng Thalès."
+ },
+ {
+  "ma_cau": "HHC015598",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Chứng minh song song bằng Thalès hai lần rồi Thalès đảo."
+ },
+ {
+  "ma_cau": "HHC015600",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Hình bình hành AMCN rồi Thalès trong hai tam giác để có DP=PQ=QB."
+ },
+ {
+  "ma_cau": "HHC015601",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "Dùng đường trung bình của các tam giác BED, DBC để chứng minh MI=IK=KN."
+ },
+ {
+  "ma_cau": "HHC015602",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "Tính chất phân giác hai lần rồi Thalès đảo chứng minh DE song song BC."
+ },
+ {
+  "ma_cau": "HHC015603",
+  "ma_bai": "HH00064",
+  "chac": "cao",
+  "ly_do": "Đáp án đúng: hình thoi có hai đường chéo bằng nhau là hình vuông."
+ },
+ {
+  "ma_cau": "HHC015604",
+  "ma_bai": "HH00064",
+  "chac": "vua",
+  "ly_do": "Phương án rải thoi, chữ nhật, vuông; phương án sai về hình thoi nhưng các phương án đúng cần hình vuông."
+ },
+ {
+  "ma_cau": "HHC015605",
+  "ma_bai": "HH00063",
+  "chac": "cao",
+  "ly_do": "Đáp án đúng: hình bình hành có hai đường chéo vuông góc là hình thoi."
+ },
+ {
+  "ma_cau": "HHC015606",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Tỉ số hai đoạn thẳng, định nghĩa ở bài Thalès."
+ },
+ {
+  "ma_cau": "HHC015607",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Các tỉ lệ thức theo định lí Thalès với EF song song NP."
+ },
+ {
+  "ma_cau": "HHC015608",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "DT là phân giác nên DE/DF = TE/TF."
+ },
+ {
+  "ma_cau": "HHC015609",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "Tính chất đường phân giác AD của tam giác ABC."
+ },
+ {
+  "ma_cau": "HHC015610",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "Tính chất đường phân giác BD với tam giác cân."
+ },
+ {
+  "ma_cau": "HHC015614",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Hai đường song song vuông góc bờ sông, Thalès tính độ rộng."
+ },
+ {
+  "ma_cau": "HHC015615",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "K, I là trung điểm nên KI là đường trung bình, BC=2KI."
+ },
+ {
+  "ma_cau": "HHC015616",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "M, N là trung điểm nên MN là đường trung bình, BC=2MN."
+ },
+ {
+  "ma_cau": "HHC015617",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "CE là phân giác nên EA/EB = CA/CB."
+ },
+ {
+  "ma_cau": "HHC015618",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "Thanh ngang nối hai trung điểm hai cạnh thang là đường trung bình."
+ },
+ {
+  "ma_cau": "HHC015620",
+  "ma_bai": "HH00173",
+  "chac": "vua",
+  "ly_do": "Ý cuối chứng minh góc MHN vuông bằng trung tuyến cạnh huyền; có thể xếp 187 vì hỏi số đo góc."
+ },
+ {
+  "ma_cau": "HHC015625",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015626",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: phát biểu định lí Pythagore đảo."
+ },
+ {
+  "ma_cau": "HHC015627",
+  "ma_bai": "HH00065",
+  "chac": "vua",
+  "ly_do": "Trung tuyến ứng cạnh huyền bằng nửa cạnh huyền; cần Pythagore đảo để biết tam giác vuông (ngoài phạm vi)."
+ },
+ {
+  "ma_cau": "HHC015628",
+  "ma_bai": "HH00063",
+  "chac": "cao",
+  "ly_do": "Hình bình hành có hai cạnh kề bằng nhau là hình thoi."
+ },
+ {
+  "ma_cau": "HHC015629",
+  "ma_bai": "HH00064",
+  "chac": "cao",
+  "ly_do": "Hình thoi có một góc vuông là hình vuông."
+ },
+ {
+  "ma_cau": "HHC015630",
+  "ma_bai": "HH00064",
+  "chac": "vua",
+  "ly_do": "Phương án sai về hình chữ nhật, hình vuông; phương án khác rải thoi và hình bình hành."
+ },
+ {
+  "ma_cau": "HHC015631",
+  "ma_bai": "HH00064",
+  "chac": "vua",
+  "ly_do": "Phương án sai về hình thang; các phương án đúng cần hình chữ nhật, hình vuông."
+ },
+ {
+  "ma_cau": "HHC015632",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015633",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015636",
+  "ma_bai": "HH00184",
+  "chac": "cao",
+  "ly_do": "Ý cuối tìm điều kiện của tam giác ABC để BGCE là hình vuông."
+ },
+ {
+  "ma_cau": "HHC015643",
+  "ma_bai": "HH00058",
+  "chac": "cao",
+  "ly_do": "Tổng bốn góc tứ giác bằng 360 độ, góc ngoài."
+ },
+ {
+  "ma_cau": "HHC015644",
+  "ma_bai": "HH00060",
+  "chac": "cao",
+  "ly_do": "Dấu hiệu nhận biết hình thang cân: hai đường chéo bằng nhau."
+ },
+ {
+  "ma_cau": "HHC015645",
+  "ma_bai": "HH00061",
+  "chac": "cao",
+  "ly_do": "Chu vi hình bình hành với hai cạnh kề tỉ lệ 3:4."
+ },
+ {
+  "ma_cau": "HHC015646",
+  "ma_bai": "HH00061",
+  "chac": "cao",
+  "ly_do": "Dấu hiệu nhận biết hình bình hành; phương án sai về hình thang cân."
+ },
+ {
+  "ma_cau": "HHC015647",
+  "ma_bai": "HH00062",
+  "chac": "cao",
+  "ly_do": "Tính chất hai đường chéo của hình chữ nhật."
+ },
+ {
+  "ma_cau": "HHC015648",
+  "ma_bai": "HH00062",
+  "chac": "cao",
+  "ly_do": "Hình bình hành có hai đường chéo bằng nhau là hình chữ nhật."
+ },
+ {
+  "ma_cau": "HHC015649",
+  "ma_bai": "HH00058",
+  "chac": "cao",
+  "ly_do": "Tổng bốn góc tứ giác bằng 360 độ để tính góc C, D."
+ },
+ {
+  "ma_cau": "HHC015654",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015655",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015656",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015657",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015658",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: diện tích xung quanh hình chóp tứ giác đều."
+ }
+]

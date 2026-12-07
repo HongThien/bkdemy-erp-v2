@@ -1,0 +1,764 @@
+[
+ {
+  "ma_cau": "HHC014630",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Giảng Võ 2, quận Ba Đình, Hà Nội",
+  "de": "Bác An có một kệ để đồ bằng gỗ có dạng hình tam giác như hình bên. Sau một thời gian sử dụng, tấm ván ở giữa ($DE$) bị mục và bác An muốn thay. Bác An đo được độ dài của tấm ván dưới của ngăn cuối ($BC$) bằng 36 cm. Tính chiều dài tấm ván cần thay thế (tính theo đơn vị centimét).",
+  "dap_an": "18",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $D$, $E$ là trung điểm hai cạnh nên $DE$ song song với $BC$ và chỉ bằng một phần của $BC$; muốn biết là bao nhiêu phần thì dựng thêm một hình bình hành có cạnh bằng $DE$.\n**Bước 1.** Đọc hình: các gạch bằng nhau cho biết $D$, $E$ là trung điểm của $AB$, $AC$; từ đó chỉ ra $DE\\parallel BC$ nhờ định lí Thalès đảo.\n**Bước 2.** Vì chưa có sẵn kết quả \"đoạn nối hai trung điểm bằng nửa cạnh đáy\", ta kẻ qua $E$ đường thẳng song song với $AB$ cắt $BC$ tại $F$.\n**Bước 3.** Chứng minh $DBFE$ là hình bình hành, từ đó $DE$ bằng đoạn $BF$ nằm trên $BC$.\n**Bước 4.** Dùng định lí Thalès trong $\\triangle ABC$ (với $EF\\parallel AB$) để biết $F$ chia $BC$ theo tỉ lệ nào, rồi tính $BF$ và suy ra $DE$.\n**Phần 2. Trình bày**\nTheo hình, $D$ là trung điểm của $AB$, $E$ là trung điểm của $AC$ nên $AD=DB$, $AE=EC$.\nXét $\\triangle ABC$ có $\\dfrac{AD}{DB}=\\dfrac{AE}{EC}=1$ nên $DE\\parallel BC$ (định lí Thalès đảo).\nQua $E$ kẻ $EF\\parallel AB$ ($F\\in BC$).\nTứ giác $DBFE$ có $DE\\parallel BF$ ($DE\\parallel BC$) và $EF\\parallel DB$ ($EF\\parallel AB$) nên $DBFE$ là hình bình hành (định nghĩa).\nDo đó $DE=BF$ (hai cạnh đối của hình bình hành).\nXét $\\triangle ABC$ có $EF\\parallel AB$ ($E\\in AC$, $F\\in BC$) nên\n$\\dfrac{CF}{FB}=\\dfrac{CE}{EA}=1$ (định lí Thalès)\nSuy ra $CF=FB$, nên $F$ là trung điểm của $BC$.\nDo đó $BF=\\dfrac{1}{2}BC=\\dfrac{1}{2} \\cdot 36=18$ (cm).\nVậy $DE=BF=18$ cm.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC014632",
+  "loai": "tu_luan",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — Cụm chuyên môn số 14, Hà Nội",
+  "de": "Các phát biểu sau đây đúng hay sai?\na) Hình chữ nhật có các cạnh đối bằng nhau.\nb) Hình thoi có hai đường chéo bằng nhau.\nc) Hình bình hành có hai đường chéo vuông góc.\nd) Hình vuông có bốn cạnh bằng nhau và bốn góc bằng nhau.",
+  "dap_an": "",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** với mỗi phát biểu, đối chiếu với **định nghĩa và tính chất** của hình đó; phát biểu nào chỉ đúng với một vài hình đặc biệt thì là sai.\n**Bước 1.** Ý a và ý d: nhớ lại tính chất cạnh, góc của hình chữ nhật và hình vuông.\n**Bước 2.** Ý b: nhớ lại hình thoi có tính chất gì về hai đường chéo, rồi tìm xem có hình thoi nào hai đường chéo không bằng nhau không.\n**Bước 3.** Ý c: tương tự, xét xem hình bình hành nào có hai đường chéo không vuông góc (bằng một ví dụ).\n**Chú ý:** muốn chứng tỏ một phát biểu sai chỉ cần **một ví dụ** không thoả mãn.\n**Phần 2. Trình bày**\na) Hình chữ nhật là hình bình hành nên có các cạnh đối bằng nhau. Phát biểu **đúng** (Đ).\nb) Hình thoi có hai đường chéo vuông góc, nhưng hai đường chéo không nhất thiết bằng nhau (hình thoi không phải hình vuông có hai đường chéo khác độ dài). Phát biểu **sai** (S).\nc) Hình chữ nhật (không phải hình vuông) là hình bình hành nhưng hai đường chéo không vuông góc. Phát biểu **sai** (S).\nd) Hình vuông có bốn cạnh bằng nhau và bốn góc bằng nhau (bốn góc vuông). Phát biểu **đúng** (Đ).\nĐáp án: a) Đ, b) S, c) S, d) Đ.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC014633",
+  "loai": "tu_luan",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — Cụm chuyên môn số 14, Hà Nội",
+  "de": "Kim tự tháp Kheops ở Ai Cập có dạng hình chóp tứ giác đều có chiều cao là $147$ m và độ dài cạnh đáy là $230$ m. Tính thể tích của kim tự tháp này.",
+  "dap_an": "",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thể tích hình chóp đều bằng **một phần ba diện tích đáy nhân chiều cao**; đáy hình chóp tứ giác đều là hình vuông.\n**Bước 1.** Nhắc lại công thức tính thể tích hình chóp đều $V=\\dfrac{1}{3}S_{\\text{đáy}} \\cdot h$ với $h$ là chiều cao.\n**Bước 2.** Đáy là hình vuông cạnh $230$ m nên diện tích đáy bằng cạnh nhân cạnh.\n**Bước 3.** Thay diện tích đáy và chiều cao vào công thức, rút gọn bằng cách chia $147$ cho $3$ trước để dễ tính.\n**Phần 2. Trình bày**\nĐáy của kim tự tháp là hình vuông cạnh $230$ m nên diện tích đáy là:\n$S_{\\text{đáy}}=230^2=52\\,900$ ($m^2$).\nThể tích của kim tự tháp là:\n$V=\\dfrac{1}{3} \\cdot S_{\\text{đáy}} \\cdot h=\\dfrac{1}{3} \\cdot 52\\,900 \\cdot 147$\n$=52\\,900 \\cdot 49=2\\,592\\,100$ ($m^3$).\nVậy thể tích kim tự tháp là $2\\,592\\,100$ $m^3$.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC014635",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS & THPT Lương Thế Vinh, Hà Nội",
+  "de": "Cho hình chữ nhật $ABCD$ ($AB\\ne AD$). Gọi $M,N,P,Q$ lần lượt là trung điểm của các cạnh $AB,BC,CD,DA$. Tứ giác $MNPQ$ là hình gì?",
+  "lua_chon": [
+   "Hình vuông.",
+   "Hình thoi.",
+   "Hình chữ nhật.",
+   "Hình thang cân."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chứng minh bốn cạnh của $MNPQ$ bằng nhau nhờ bốn tam giác vuông ở bốn góc của hình chữ nhật bằng nhau, rồi dùng điều kiện $AB\\ne AD$ để loại các phương án còn lại.\n**Bước 1.** Nhận ra bốn tam giác ở bốn đỉnh của hình chữ nhật đều là tam giác vuông có hai cạnh góc vuông bằng nửa hai cạnh kề, nên chúng bằng nhau.\n**Bước 2.** Từ các tam giác bằng nhau suy ra bốn cạnh $MN$, $NP$, $PQ$, $QM$ bằng nhau, từ đó nhận ra loại tứ giác.\n**Bước 3.** Tính hai đường chéo $MP$, $NQ$ bằng cách chỉ ra chúng bằng hai cạnh kề của hình chữ nhật $ABCD$.\n**Bước 4.** Vì hai cạnh kề của $ABCD$ không bằng nhau nên hai đường chéo không bằng nhau; loại hình vuông, hình chữ nhật và hình thang cân.\n**Phần 2. Trình bày**\nVì $ABCD$ là hình chữ nhật nên $AB=CD$, $AD=BC$ và $\\widehat{A}=\\widehat{B}=\\widehat{C}=\\widehat{D}=90^\\circ$.\nDo $M,N,P,Q$ là trung điểm nên $AM=MB=CP=PD=\\dfrac{1}{2}AB$ và $AQ=QD=BN=NC=\\dfrac{1}{2}AD$.\nXét $\\triangle AMQ$ và $\\triangle BMN$ có:\n$AM=BM$ (cmt);\n$\\widehat{A}=\\widehat{B}=90^\\circ$;\n$AQ=BN$ (cmt)\nnên $\\triangle AMQ=\\triangle BMN$ (c.g.c), suy ra $MQ=MN$.\nChứng minh tương tự: $\\triangle BMN=\\triangle CPN$ nên $MN=PN$; $\\triangle CPN=\\triangle DPQ$ nên $PN=PQ$.\nDo đó $MN=NP=PQ=QM$, nên $MNPQ$ là hình thoi (định nghĩa hình thoi).\nXét tứ giác $AMPD$ có $AM\\parallel DP$ (vì $AB\\parallel CD$) và $AM=DP$ (cmt) nên $AMPD$ là hình bình hành (dấu hiệu nhận biết).\nHình bình hành $AMPD$ có $\\widehat{A}=90^\\circ$ nên là hình chữ nhật, suy ra $MP=AD$.\nChứng minh tương tự $NQ=AB$.\nMà $AB\\ne AD$ nên $MP\\ne NQ$, tức hai đường chéo của $MNPQ$ không bằng nhau.\nHình chữ nhật, hình vuông và hình thang cân đều có hai đường chéo bằng nhau nên $MNPQ$ không phải các hình đó.\nVậy $MNPQ$ là hình thoi.\nChọn B.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC014636",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS & THPT Lương Thế Vinh, Hà Nội",
+  "de": "Cho tam giác $MNP$ có đường phân giác $MK$ ($K\\in NP$). Biết $MN=8$ cm, $MP=12$ cm. Tỉ số $\\dfrac{KN}{KP}$ bằng:",
+  "lua_chon": [
+   "$\\dfrac{2}{3}$.",
+   "$\\dfrac{3}{2}$.",
+   "$\\dfrac{2}{5}$.",
+   "$\\dfrac{3}{5}$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đường phân giác của một góc trong tam giác chia cạnh đối diện thành hai đoạn tỉ lệ với hai cạnh kề.\n**Bước 1.** Nhắc lại tính chất đường phân giác của tam giác và xác định $MK$ là phân giác của góc nào.\n**Bước 2.** Viết tỉ số $\\dfrac{KN}{KP}$ bằng tỉ số của hai cạnh kề $MN$ và $MP$, chú ý thứ tự tử và mẫu.\n**Bước 3.** Thay số đo hai cạnh, rút gọn tỉ số rồi so với các phương án.\n**Chú ý:** tử số là cạnh kề với đoạn $KN$, đừng viết ngược thành $\\dfrac{MP}{MN}$.\n**Phần 2. Trình bày**\nTam giác $MNP$ có $MK$ là đường phân giác của $\\widehat{NMP}$ nên\n$\\dfrac{KN}{KP}=\\dfrac{MN}{MP}$ (tính chất đường phân giác của tam giác)\n$=\\dfrac{8}{12}=\\dfrac{2}{3}$\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC014637",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS & THPT Lương Thế Vinh, Hà Nội",
+  "de": "Cho tam giác $ABC$. Gọi $D,E$ lần lượt là trung điểm của $AB$ và $AC$. Biết $DE=5$ cm. Độ dài cạnh $BC$ là:",
+  "lua_chon": [
+   "$2{,}5$ cm.",
+   "$5$ cm.",
+   "$10$ cm.",
+   "$15$ cm."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $D$, $E$ là trung điểm hai cạnh nên $DE$ chỉ bằng một nửa $BC$; muốn chứng minh điều này ta dựng thêm điểm để tạo hình bình hành.\n**Bước 1.** Muốn so sánh $DE$ với $BC$, kéo dài $DE$ về phía $E$ một đoạn $EF=DE$ để $DF$ nhận $E$ làm trung điểm.\n**Bước 2.** Hai đường chéo $AC$ và $DF$ của tứ giác $ADCF$ cắt nhau tại trung điểm mỗi đường nên $ADCF$ là hình bình hành, suy ra $CF$ song song và bằng $AD$.\n**Bước 3.** Vì $AD=DB$ nên $CF$ cũng song song và bằng $DB$, do đó $DBCF$ là hình bình hành và $DF=BC$.\n**Bước 4.** Tính $DF$ theo $DE$ rồi suy ra độ dài $BC$.\n**Phần 2. Trình bày**\nTrên tia đối của tia $ED$ lấy điểm $F$ sao cho $EF=ED$.\nTứ giác $ADCF$ có hai đường chéo $AC$ và $DF$ cắt nhau tại $E$, $E$ là trung điểm của $AC$ (gt) và của $DF$ (cách dựng).\nNên $ADCF$ là hình bình hành (dấu hiệu nhận biết).\nSuy ra $CF\\parallel AD$ và $CF=AD$ (tính chất hình bình hành).\nMà $D$ là trung điểm của $AB$ nên $AD=DB$ và $D\\in AB$.\nDo đó $CF\\parallel DB$ và $CF=DB$.\nTứ giác $DBCF$ có $CF\\parallel DB$ và $CF=DB$ nên là hình bình hành (dấu hiệu nhận biết).\nSuy ra $BC=DF$ (cạnh đối hình bình hành).\nMà $DF=2DE=2 \\cdot 5=10$ (cm).\nVậy $BC=10$ cm.\nChọn C.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC014638",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS & THPT Lương Thế Vinh, Hà Nội",
+  "de": "Để đo khoảng cách giữa hai điểm $A$ và $B$ bị ngăn cách bởi một hồ nước, người ta chọn một điểm $O$ sao cho nhìn thấy cả $A$ và $B$. Lấy $M,N$ lần lượt thuộc $OA$ và $OB$ sao cho $AM=2MO$, $BN=2NO$. Đo được khoảng cách $MN=25$ m. Khoảng cách giữa hai điểm $A$ và $B$ là:",
+  "lua_chon": [
+   "$25$ m.",
+   "$50$ m.",
+   "$60$ m.",
+   "$75$ m."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** từ $AM=2MO$ suy ra $OA$ gấp một số lần nào đó của $OM$; hai tỉ số $\\dfrac{OM}{OA}$ và $\\dfrac{ON}{OB}$ bằng nhau nên $MN\\parallel AB$, rồi cần liên hệ $MN$ với $AB$.\n**Bước 1.** Biểu diễn $OA$ theo $OM$ và $OB$ theo $ON$, từ đó so sánh hai tỉ số $\\dfrac{OM}{OA}$ và $\\dfrac{ON}{OB}$.\n**Bước 2.** Hai tỉ số bằng nhau nên theo định lí Thalès đảo $MN\\parallel AB$.\n**Bước 3.** Qua $M$ kẻ đường thẳng song song với $OB$ cắt $AB$ tại $K$; dùng Thalès để tính $\\dfrac{AK}{AB}$, từ đó biết $KB$ là mấy phần của $AB$.\n**Bước 4.** Chứng minh $MKBN$ là hình bình hành để có $MN=KB$, rồi suy ra $AB$.\n**Phần 2. Trình bày**\nVì $M$ thuộc $OA$ và $AM=2MO$ nên $OA=OM+MA=3OM$, suy ra $\\dfrac{OM}{OA}=\\dfrac{1}{3}$.\nTương tự $\\dfrac{ON}{OB}=\\dfrac{1}{3}$.\nDo đó $\\dfrac{OM}{OA}=\\dfrac{ON}{OB}$, nên $MN\\parallel AB$ (định lí Thalès đảo).\nQua $M$ kẻ $MK\\parallel OB$ ($K\\in AB$).\nXét $\\triangle OAB$ có $MK\\parallel OB$ nên $\\dfrac{AK}{AB}=\\dfrac{AM}{AO}=\\dfrac{2}{3}$ (định lí Thalès).\nSuy ra $AK=\\dfrac{2}{3}AB$, nên $KB=AB-AK=\\dfrac{1}{3}AB$.\nTứ giác $MKBN$ có $MK\\parallel BN$ (vì $MK\\parallel OB$) và $MN\\parallel KB$ (cmt) nên là hình bình hành (định nghĩa).\nSuy ra $MN=KB$ (cạnh đối hình bình hành).\nDo đó $KB=25$ m, mà $KB=\\dfrac{1}{3}AB$ nên $AB=3 \\cdot 25=75$ (m).\nVậy khoảng cách giữa $A$ và $B$ là $75$ m.\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC014640",
+  "loai": "tu_luan",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Chu Văn An, phường Tây Hồ, Hà Nội",
+  "de": "Đèn cắm đất hình kim tự tháp là một loại đèn được thiết kế bắt mắt giúp không gian nhà ở trở nên trang trọng và nổi bật hơn. Phần trên của đèn được thiết kế có dạng một hình chóp tứ giác đều có cạnh đáy là 120 mm, chiều cao của đèn cắm đất là 200 mm. Phần dưới của đèn cắm đất dài 130 mm (như hình vẽ minh hoạ). Tính thể tích phần trên của đèn cắm đất hình kim tự tháp đó.",
+  "dap_an": "",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thể tích hình chóp đều bằng một phần ba tích của diện tích đáy và chiều cao; chiều cao của riêng hình chóp phải đọc từ hình, không phải toàn bộ chiều cao của đèn.\n**Bước 1.** Nhận ra phần trên của đèn là hình chóp tứ giác đều, nên đáy là hình vuông và cạnh đáy cho sẵn trong đề.\n**Bước 2.** Đọc hình: mũi tên 200 mm là chiều cao cả chiếc đèn, mũi tên 130 mm là phần dưới; từ đó suy ra chiều cao của phần hình chóp.\n**Bước 3.** Tính diện tích đáy hình vuông bằng bình phương cạnh đáy.\n**Bước 4.** Áp dụng công thức $V=\\dfrac{1}{3}S_{\\text{đáy}} \\cdot h$ để tính thể tích.\n**Chú ý:** các số đo đều tính bằng mm nên diện tích đáy tính bằng $mm^2$ và thể tích tính bằng $mm^3$.\n**Phần 2. Trình bày**\nChiều cao của phần hình chóp là $200-130=70$ (mm).\nĐáy của hình chóp là hình vuông cạnh $120$ mm nên diện tích đáy là:\n$S_{\\text{đáy}}=120^2=14400$ ($mm^2$)\nThể tích phần trên của đèn là:\n$V=\\dfrac{1}{3} \\cdot S_{\\text{đáy}} \\cdot h=\\dfrac{1}{3} \\cdot 14400 \\cdot 70=336000$ ($mm^3$)\nVậy thể tích phần trên của đèn cắm đất là $336000\\ mm^3$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC014642",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội (mã đề 801)",
+  "de": "Hình chóp tứ giác đều có diện tích đáy $30\\ dm^2$, chiều cao $100\\ cm$, có thể tích là:",
+  "lua_chon": [
+   "$100\\ dm^3$",
+   "$1000\\ dm^3$",
+   "$100\\ cm^3$",
+   "$300\\ dm^3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thể tích hình chóp bằng một phần ba tích của diện tích đáy và chiều cao, nhưng hai số liệu của đề đang ở **hai đơn vị khác nhau** nên phải đổi trước.\n**Bước 1.** Nhắc lại công thức thể tích hình chóp: $V=\\dfrac{1}{3}S_{\\text{đáy}} \\cdot h$.\n**Bước 2.** Đổi chiều cao từ cm sang dm để cùng đơn vị độ dài với diện tích đáy (dm).\n**Bước 3.** Thay số vào công thức, tính rồi chọn phương án có đúng số và đúng đơn vị thể tích.\n**Chú ý:** hai phương án có cùng số 100 nhưng khác đơn vị ($dm^3$ và $cm^3$) là bẫy; một phương án khác là kết quả khi quên nhân với $\\dfrac{1}{3}$.\n**Phần 2. Trình bày**\nĐổi $100\\ cm=10\\ dm$.\nThể tích hình chóp là:\n$V=\\dfrac{1}{3} \\cdot S_{\\text{đáy}} \\cdot h=\\dfrac{1}{3} \\cdot 30 \\cdot 10=100\\ (dm^3)$\nChọn A.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC014643",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội (mã đề 801)",
+  "de": "Số đo $x$ trong hình vẽ bên là bao nhiêu?",
+  "lua_chon": [
+   "$110^\\circ$",
+   "$80^\\circ$",
+   "$70^\\circ$",
+   "$50^\\circ$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** góc $x$ là góc **ngoài** tại đỉnh $A$, kề bù với góc trong $\\widehat{DAB}$ của tứ giác; vậy phải tìm góc trong trước.\n**Bước 1.** Đọc hình: tứ giác có ba góc đã biết số đo ở các đỉnh $B$, $C$, $D$ và góc $x$ ở đỉnh $A$ nằm ngoài tứ giác.\n**Bước 2.** Dùng tổng bốn góc của tứ giác bằng $360^\\circ$ để tính góc trong $\\widehat{DAB}$.\n**Bước 3.** Vì $x$ và $\\widehat{DAB}$ cùng nằm trên một đường thẳng kề nhau nên chúng bù nhau; từ đó tính $x$.\n**Chú ý:** góc trong tại $A$ cũng là một phương án nhiễu — đề hỏi góc ngoài $x$, đừng dừng ở bước 2.\n**Phần 2. Trình bày**\nTổng các góc của tứ giác $ABCD$ bằng $360^\\circ$ nên:\n$\\widehat{DAB}=360^\\circ-(\\widehat{B}+\\widehat{C}+\\widehat{D})$\n$=360^\\circ-(120^\\circ+80^\\circ+50^\\circ)$\n$=110^\\circ$\nVì $x$ và $\\widehat{DAB}$ là hai góc kề bù nên:\n$x=180^\\circ-110^\\circ=70^\\circ$\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC014644",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội (mã đề 801)",
+  "de": "Hình thang có hai đường chéo bằng nhau là hình:",
+  "lua_chon": [
+   "Thang cân",
+   "Thoi",
+   "Bình hành",
+   "Thang vuông"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai đường chéo bằng nhau là **dấu hiệu nhận biết** của một loại hình thang đặc biệt.\n**Bước 1.** Nhớ các dấu hiệu nhận biết hình thang cân: hai góc kề một đáy bằng nhau, hoặc hai đường chéo bằng nhau.\n**Bước 2.** Đối chiếu điều kiện \"hình thang có hai đường chéo bằng nhau\" với dấu hiệu vừa nhớ.\n**Bước 3.** Với các phương án còn lại, nhớ rằng hình thoi, hình bình hành, hình thang vuông nói chung không có hai đường chéo bằng nhau.\n**Phần 2. Trình bày**\nHình thang có hai đường chéo bằng nhau là hình thang cân (dấu hiệu nhận biết hình thang cân).\nHình thoi, hình bình hành, hình thang vuông nói chung không có hai đường chéo bằng nhau.\nChọn A.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC014645",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội (mã đề 801)",
+  "de": "Giá trị của $x$ trong hình vẽ bên là bao nhiêu?",
+  "lua_chon": [
+   "$10\\ cm$",
+   "$8\\ cm$",
+   "$6\\ cm$",
+   "$5\\ cm$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $AM$ là đường trung tuyến ứng với **cạnh huyền** $BC$ của tam giác vuông $ABC$; độ dài nó bằng một nửa cạnh huyền.\n**Bước 1.** Đọc hình: tam giác $ABC$ vuông tại $A$ có hai cạnh góc vuông đã biết, và $M$ là trung điểm của cạnh huyền.\n**Bước 2.** Tính cạnh huyền $BC$ bằng định lí Pythagore từ hai cạnh góc vuông.\n**Bước 3.** Dùng tính chất đường trung tuyến ứng với cạnh huyền để suy ra $AM$ từ $BC$.\n**Chú ý:** đáp số không phải là độ dài cạnh huyền; đề hỏi $x=AM$.\n**Phần 2. Trình bày**\nTam giác $ABC$ vuông tại $A$ nên theo định lí Pythagore:\n$BC^2=AB^2+AC^2=6^2+8^2=36+64=100$\nSuy ra $BC=10\\ (cm)$.\nTam giác $ABC$ vuông tại $A$ có $AM$ là đường trung tuyến ứng với cạnh huyền $BC$ nên:\n$AM=\\dfrac{1}{2}BC=\\dfrac{1}{2} \\cdot 10=5\\ (cm)$\nVậy $x=5\\ cm$.\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC014648",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội",
+  "de": "Khẳng định nào sau đây là sai?",
+  "lua_chon": [
+   "Hình bình hành có hai cạnh kề bằng nhau là hình thoi.",
+   "Hình bình hành có các cạnh đối bằng nhau là hình thoi.",
+   "Hình bình hành có hai đường chéo vuông góc với nhau là hình thoi.",
+   "Hình bình hành có một đường chéo là đường phân giác của một góc là hình thoi."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đối chiếu từng phương án với các dấu hiệu nhận biết hình thoi từ hình bình hành, và để ý điều kiện nào mọi hình bình hành đều có sẵn.\n**Bước 1.** Nhớ lại ba dấu hiệu nhận biết hình thoi xuất phát từ hình bình hành: hai cạnh kề bằng nhau, hai đường chéo vuông góc, một đường chéo là phân giác của một góc.\n**Bước 2.** Phương án nào khớp đúng một dấu hiệu thì là khẳng định đúng, loại đi.\n**Bước 3.** Với phương án còn lại, hỏi: điều kiện đó có phải tính chất mà mọi hình bình hành đều có hay không?\n**Chú ý:** đề yêu cầu chọn khẳng định SAI, đừng chọn nhầm khẳng định đúng.\n**Phần 2. Trình bày**\nHình bình hành có hai cạnh kề bằng nhau là hình thoi (dấu hiệu nhận biết), nên A đúng.\nHình bình hành có hai đường chéo vuông góc là hình thoi (dấu hiệu nhận biết), nên C đúng.\nHình bình hành có một đường chéo là phân giác của một góc là hình thoi (dấu hiệu nhận biết), nên D đúng.\nMọi hình bình hành đều có các cạnh đối bằng nhau (tính chất), nên điều kiện này không đủ để kết luận là hình thoi (chẳng hạn hình chữ nhật không phải hình vuông); vậy B sai.\nChọn B.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC014649",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội",
+  "de": "Hình thoi không có tính chất nào dưới đây?",
+  "lua_chon": [
+   "Hai đường chéo cắt nhau tại trung điểm của mỗi đường.",
+   "Hai đường chéo là các đường phân giác của các góc của hình thoi.",
+   "Hai đường chéo bằng nhau.",
+   "Hai đường chéo vuông góc với nhau."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** liệt kê các tính chất về đường chéo của hình thoi, phương án nào không nằm trong danh sách đó là phương án cần chọn.\n**Bước 1.** Hình thoi là hình bình hành đặc biệt nên thừa hưởng tính chất về đường chéo của hình bình hành.\n**Bước 2.** Nhớ thêm hai tính chất riêng của hình thoi: đường chéo vuông góc và đường chéo là phân giác của các góc.\n**Bước 3.** Phương án không thuộc các tính chất trên chính là điều cần tìm.\n**Chú ý:** tính chất \"hai đường chéo bằng nhau\" là của hình chữ nhật, hình thoi chỉ có khi nó là hình vuông.\n**Phần 2. Trình bày**\nHình thoi là hình bình hành nên hai đường chéo cắt nhau tại trung điểm của mỗi đường (A có).\nHai đường chéo của hình thoi vuông góc với nhau (D có) và là các đường phân giác của các góc của hình thoi (B có).\nHai đường chéo của hình thoi nói chung không bằng nhau (chỉ bằng nhau khi hình thoi là hình vuông), nên C không phải tính chất của hình thoi.\nChọn C.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC014650",
+  "loai": "trac_nghiem",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội",
+  "de": "Cho tam giác $ABC$ có $MN\\parallel BC$ và $AM=2MB$, $AN=6$ cm. Độ dài đoạn thẳng $NC$ là",
+  "lua_chon": [
+   "$3$ cm",
+   "$6$ cm",
+   "$18$ cm",
+   "$2$ cm"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $MN\\parallel BC$ nên các đoạn thẳng trên hai cạnh $AB$, $AC$ tỉ lệ với nhau theo định lí Thalès.\n**Bước 1.** Viết định lí Thalès cho $\\triangle ABC$ có $MN\\parallel BC$, chọn cặp tỉ số chứa các đoạn đề đã cho: $\\dfrac{AM}{MB}$ và $\\dfrac{AN}{NC}$.\n**Bước 2.** Từ $AM=2MB$ tính được giá trị của tỉ số $\\dfrac{AM}{MB}$.\n**Bước 3.** Thay $AN=6$ cm vào tỉ số còn lại rồi tìm $NC$.\n**Chú ý:** đề cho $AM=2MB$ (không phải $AB=2MB$), nên tỉ số là $\\dfrac{AM}{MB}$.\n**Phần 2. Trình bày**\nVì $MN\\parallel BC$ nên theo định lí Thalès ta có $\\dfrac{AM}{MB}=\\dfrac{AN}{NC}$.\nMà $AM=2MB$ nên $\\dfrac{AM}{MB}=2$.\nDo đó $\\dfrac{AN}{NC}=2$, suy ra $NC=\\dfrac{AN}{2}=\\dfrac{6}{2}=3$ (cm).\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC014652",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THPT Chuyên Hà Nội – Amsterdam, Tổ Toán – Tin học",
+  "de": "Để thực hành đo chiều cao của một cái cây trong khuôn viên trường, một học sinh đã thực hành đo như hình bên. Học sinh đó đánh dấu các điểm $O, A, C$ thẳng hàng trên mặt đất, điểm $C$ đánh dấu cho vị trí gốc cây, tại điểm $A$ dựng cột $AB$ vuông góc với mặt đất, học sinh dựng sao cho ba điểm $O, B, D$ thẳng hàng (điểm $D$ là vị trí ngọn cây). Biết kết quả đo là: độ dài $OA=1$ (m), $AC=4$ (m), $AB=1{,}5$ (m). Hỏi chiều cao của cây là bao nhiêu mét? Biết chiều cao của cây tương ứng đoạn $CD$, đoạn $CD$ song song với $AB$.",
+  "dap_an": "7,5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cần tỉ số giữa $AB$ và $CD$, nhưng bài này chỉ được dùng định lí Thalès cho các đoạn nằm trên hai cạnh; kẻ thêm một đường song song để chuyển $AB$ về một đoạn nằm trên cạnh $CD$.\n**Bước 1.** Tính $OC$ từ $OA$ và $AC$, rồi áp dụng định lí Thalès cho tam giác $OCD$ với $AB\\parallel CD$ để biết điểm $B$ chia đoạn $OD$ theo tỉ số nào.\n**Bước 2.** Qua $B$ kẻ đường thẳng song song với $OC$ cắt $CD$ tại $K$, rồi chứng minh $ABKC$ là hình chữ nhật để suy ra $CK$ bằng chiều cao cột $AB$.\n**Bước 3.** Áp dụng định lí Thalès cho tam giác $DOC$ với $BK\\parallel OC$ để biết $CK$ chiếm bao nhiêu phần của $CD$, từ đó tính $CD$.\n**Phần 2. Trình bày**\nVì $A$ nằm giữa $O$ và $C$ nên $OC=OA+AC=1+4=5$ (m).\nXét $\\triangle OCD$ có $AB\\parallel CD$ ($A\\in OC$, $B\\in OD$) nên theo định lí Thalès:\n$\\dfrac{OB}{OD}=\\dfrac{OA}{OC}=\\dfrac{1}{5}$\nVì $B$ nằm giữa $O$ và $D$ nên $\\dfrac{BD}{OD}=1-\\dfrac{OB}{OD}=1-\\dfrac{1}{5}=\\dfrac{4}{5}$.\nQua $B$ kẻ đường thẳng song song với $OC$, cắt $CD$ tại $K$.\nTứ giác $ABKC$ có $AB\\parallel CK$ (vì $AB\\parallel CD$) và $BK\\parallel AC$ (cách vẽ)\nnên là hình bình hành (định nghĩa hình bình hành).\nHình bình hành $ABKC$ có $\\widehat{BAC}=90^\\circ$ ($AB$ vuông góc với mặt đất)\nnên là hình chữ nhật (dấu hiệu nhận biết hình chữ nhật).\nDo đó $CK=AB=1{,}5$ (m) (tính chất hình chữ nhật).\nXét $\\triangle DOC$ có $BK\\parallel OC$ ($B\\in DO$, $K\\in DC$) nên theo định lí Thalès:\n$\\dfrac{DK}{DC}=\\dfrac{DB}{DO}=\\dfrac{4}{5}$\nVì $K$ nằm giữa $D$ và $C$ (đường thẳng qua $B$ song song với $OC$ cắt cạnh $DC$ của $\\triangle DOC$) nên $\\dfrac{CK}{CD}=1-\\dfrac{DK}{DC}=1-\\dfrac{4}{5}=\\dfrac{1}{5}$.\nSuy ra $CD=5 \\cdot CK=5 \\cdot 1{,}5=7{,}5$ (m).\nVậy chiều cao của cây là $7{,}5$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015473",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng",
+  "de": "Bạn Đạt dự định làm khung một chiếc diều hình thoi bằng 6 đoạn tre vót thẳng trong đó có 2 đoạn với độ dài là 60 cm và 80 cm để làm khung hai đường chéo của chiếc diều hình thoi, 4 đoạn còn lại là 4 cạnh của chiếc diều hình thoi. Hỏi 4 đoạn tre còn lại mỗi đoạn dài bao nhiêu (cm) để làm được khung của chiếc diều?",
+  "dap_an": "50",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai đường chéo hình thoi vuông góc và cắt nhau tại trung điểm của mỗi đường, nên mỗi cạnh là cạnh huyền của tam giác vuông có hai cạnh góc vuông bằng nửa mỗi đường chéo.\n**Bước 1.** Gọi hình thoi là $ABCD$ với hai đường chéo cắt nhau tại $O$ và tính độ dài $OA$, $OB$ bằng một nửa đường chéo.\n**Bước 2.** Nhớ lại tính chất hình thoi để biết tam giác $AOB$ vuông tại $O$.\n**Bước 3.** Dùng định lí Pythagore trong tam giác vuông $AOB$ để tính cạnh $AB$.\n**Bước 4.** Vì bốn cạnh hình thoi bằng nhau nên mỗi đoạn tre còn lại có độ dài bằng $AB$.\n**Phần 2. Trình bày**\nGọi $ABCD$ là khung hình thoi, hai đường chéo $AC=80$ cm và $BD=60$ cm cắt nhau tại $O$.\nVì $ABCD$ là hình thoi nên hai đường chéo vuông góc và cắt nhau tại trung điểm của mỗi đường.\nDo đó $OA=\\dfrac{80}{2}=40$ (cm), $OB=\\dfrac{60}{2}=30$ (cm) và $\\triangle AOB$ vuông tại $O$.\nÁp dụng định lí Pythagore vào $\\triangle AOB$ vuông tại $O$:\n$AB^2=OA^2+OB^2=40^2+30^2=1600+900=2500$\nSuy ra $AB=50$ (cm).\nBốn cạnh của hình thoi bằng nhau nên mỗi đoạn tre còn lại dài $50$ cm.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015474",
+  "loai": "tu_luan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng",
+  "de": "Hãy tính diện tích mặt ngoài theo các kích thước cho ở hình dưới đây. Biết rằng hình 1 gồm một hình chóp tứ giác đều và một hình hộp chữ nhật. Hình 2 gồm hai hình chóp tứ giác đều.",
+  "dap_an": "",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích mặt ngoài chỉ gồm những mặt nhìn thấy; mặt chung giữa hai khối (đáy chóp chồng lên mặt trên của hộp, hoặc đáy chung của hai chóp) không tính.\n**Bước 1.** Hình 1: tính diện tích xung quanh của hình chóp tứ giác đều bằng nửa chu vi đáy nhân trung đoạn.\n**Bước 2.** Hình 1: tính diện tích bốn mặt bên và mặt đáy dưới của hình hộp; mặt trên của hộp bị đáy chóp che kín nên bỏ đi.\n**Bước 3.** Cộng các diện tích lại để được diện tích mặt ngoài của Hình 1.\n**Bước 4.** Hình 2: hai chóp ghép chung đáy nên chỉ gồm các mặt bên của hai chóp; tính diện tích xung quanh một chóp rồi nhân đôi.\n**Phần 2. Trình bày**\nHình 1: Hình chóp tứ giác đều có cạnh đáy $5$ cm, trung đoạn $3{,}9$ cm nên diện tích xung quanh là:\n$S_{xq}=\\dfrac{1}{2} \\cdot (4 \\cdot 5) \\cdot 3{,}9=39$ ($cm^2$)\nHình hộp chữ nhật có đáy là hình vuông cạnh $5$ cm, chiều cao $2$ cm. Diện tích bốn mặt bên là:\n$4 \\cdot 5 \\cdot 2=40$ ($cm^2$)\nDiện tích mặt đáy dưới là $5 \\cdot 5=25$ ($cm^2$).\nMặt trên của hình hộp được đáy của hình chóp che kín nên không tính.\nDiện tích mặt ngoài của Hình 1 là:\n$39+40+25=104$ ($cm^2$)\nHình 2: Hai hình chóp tứ giác đều có chung mặt đáy (cạnh $6$ cm) nên mặt ngoài chỉ gồm các mặt bên của hai hình chóp.\nDiện tích xung quanh của một hình chóp (trung đoạn $9{,}48$ cm) là:\n$S_{xq}=\\dfrac{1}{2} \\cdot (4 \\cdot 6) \\cdot 9{,}48=113{,}76$ ($cm^2$)\nDiện tích mặt ngoài của Hình 2 là:\n$2 \\cdot 113{,}76=227{,}52$ ($cm^2$)\nVậy diện tích mặt ngoài của Hình 1 là $104$ $cm^2$ và của Hình 2 là $227{,}52$ $cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015475",
+  "loai": "tu_luan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng",
+  "de": "Cho hình vẽ sau. Tính độ dài đường trượt $AC$.",
+  "dap_an": "",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hình có hai tam giác vuông chung đường cao $AH$; dùng Pythagore ở tam giác $ABH$ để tìm $BH$, rồi suy ra $CH$ và tính $AC$ ở tam giác $ACH$.\n**Bước 1.** Đọc dữ kiện trên hình: $AH \\perp CB$, $AH=3$ m, $AB=5$ m, $CB=10$ m.\n**Bước 2.** Dùng định lí Pythagore trong tam giác vuông $ABH$ để tìm $BH$.\n**Bước 3.** Tính $CH$ bằng cách lấy $CB$ trừ đi $BH$ (điểm $H$ nằm giữa $C$ và $B$).\n**Bước 4.** Dùng định lí Pythagore trong tam giác vuông $ACH$ để tính $AC$.\n**Phần 2. Trình bày**\nTheo hình vẽ, $AH \\perp CB$ tại $H$, $AH=3$ m, $AB=5$ m, $CB=10$ m.\nÁp dụng định lí Pythagore vào $\\triangle ABH$ vuông tại $H$:\n$BH^2=AB^2-AH^2=5^2-3^2=25-9=16$\nSuy ra $BH=4$ (m).\nVì $H$ nằm giữa $C$ và $B$ nên $CH=CB-BH=10-4=6$ (m).\nÁp dụng định lí Pythagore vào $\\triangle ACH$ vuông tại $H$:\n$AC^2=AH^2+CH^2=3^2+6^2=9+36=45$\nSuy ra $AC=\\sqrt{45}=3\\sqrt{5} \\approx 6{,}7$ (m).\nVậy đường trượt $AC$ dài $3\\sqrt{5}$ m (khoảng $6{,}7$ m).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015476",
+  "loai": "tu_luan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng",
+  "de": "Hình dưới đây mô tả một cánh buồm có dạng tam giác vuông, được buộc vào cột buồm thẳng đứng, với độ dài hai cạnh góc vuông là $12$ m và $5$ m.",
+  "dap_an": "",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đề không ghi câu hỏi; cánh buồm là tam giác vuông đã biết hai cạnh góc vuông nên điều còn thiếu là cạnh huyền, tìm bằng định lí Pythagore.\n**Bước 1.** Gọi tên tam giác vuông của cánh buồm và xác định hai cạnh góc vuông, cạnh huyền.\n**Bước 2.** Viết định lí Pythagore: bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông.\n**Bước 3.** Thay số, tính bình phương cạnh huyền rồi khai căn để có độ dài.\n**Phần 2. Trình bày**\n(Đề không ghi câu hỏi; ta tính độ dài cạnh huyền của cánh buồm.)\nGọi cánh buồm là $\\triangle ABC$ vuông tại $A$ có $AB=12$ m, $AC=5$ m.\nÁp dụng định lí Pythagore vào $\\triangle ABC$ vuông tại $A$:\n$BC^2=AB^2+AC^2=12^2+5^2=144+25=169$\nSuy ra $BC=13$ (m).\nVậy cạnh huyền của cánh buồm dài $13$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015477",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thọ Lộc (Phúc Thọ, Hà Nội)",
+  "de": "Tứ giác $ABCD$ có $\\widehat{A}=60^\\circ$, $\\widehat{B}=75^\\circ$, $\\widehat{D}=105^\\circ$. Số đo của $\\widehat{C}$ là",
+  "lua_chon": [
+   "$60^\\circ$",
+   "$80^\\circ$",
+   "$120^\\circ$",
+   "$140^\\circ$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tổng bốn góc của một tứ giác luôn bằng $360^\\circ$.\n**Bước 1.** Viết đẳng thức tổng bốn góc của tứ giác $ABCD$ bằng $360^\\circ$.\n**Bước 2.** Thay ba số đo góc đã biết vào đẳng thức, còn lại ẩn là $\\widehat{C}$.\n**Bước 3.** Lấy $360^\\circ$ trừ tổng ba góc đã biết để tìm $\\widehat{C}$, rồi chọn phương án.\n**Phần 2. Trình bày**\nTứ giác $ABCD$ có $\\widehat{A}+\\widehat{B}+\\widehat{C}+\\widehat{D}=360^\\circ$ (tổng các góc của tứ giác).\n$\\widehat{C}=360^\\circ-(60^\\circ+75^\\circ+105^\\circ)$\n$=360^\\circ-240^\\circ=120^\\circ$\nChọn C.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015478",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thọ Lộc (Phúc Thọ, Hà Nội)",
+  "de": "Một hình chữ nhật có diện tích là $24$ $cm^2$, chiều dài là $8$ $cm$. Chu vi hình chữ nhật đó là",
+  "lua_chon": [
+   "$22$ $cm$",
+   "$20$ $cm$",
+   "$11$ $cm$",
+   "$16$ $cm$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích bằng chiều dài nhân chiều rộng, nên từ diện tích và chiều dài tìm ra chiều rộng trước.\n**Bước 1.** Tìm chiều rộng bằng cách chia diện tích cho chiều dài.\n**Bước 2.** Lấy chiều dài cộng chiều rộng rồi nhân đôi để được chu vi.\n**Bước 3.** Kiểm tra đơn vị là $cm$ và chọn phương án; chú ý phương án $11$ chỉ là nửa chu vi.\n**Phần 2. Trình bày**\nChiều rộng hình chữ nhật là $24:8=3$ $(cm)$.\nChu vi hình chữ nhật là $2 \\cdot (8+3)=22$ $(cm)$.\nChọn A.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015479",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thọ Lộc (Phúc Thọ, Hà Nội)",
+  "de": "Hình chữ nhật không có tính chất nào sau đây?",
+  "lua_chon": [
+   "Hai đường chéo bằng nhau.",
+   "Bốn góc bằng nhau.",
+   "Hai đường chéo vuông góc.",
+   "Các cạnh đối song song và bằng nhau."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đề hỏi tính chất mà hình chữ nhật KHÔNG có, nên phải tìm phương án sai.\n**Bước 1.** Nhắc lại các tính chất của hình chữ nhật: bốn góc vuông, hai đường chéo bằng nhau và cắt nhau tại trung điểm mỗi đường.\n**Bước 2.** Nhớ hình chữ nhật cũng là hình bình hành nên có các cạnh đối song song và bằng nhau.\n**Bước 3.** Đối chiếu từng phương án, phương án nào không thuộc các tính chất trên thì chọn.\n**Chú ý:** đề hỏi tính chất KHÔNG có, đọc kĩ để không chọn nhầm một tính chất đúng của hình chữ nhật.\n**Phần 2. Trình bày**\nHình chữ nhật có bốn góc bằng nhau (cùng bằng $90^\\circ$) nên B đúng.\nHình chữ nhật có hai đường chéo bằng nhau nên A đúng.\nHình chữ nhật là hình bình hành nên có các cạnh đối song song và bằng nhau, do đó D đúng.\nHai đường chéo của hình chữ nhật nói chung không vuông góc với nhau.\nChọn C.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015480",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thọ Lộc (Phúc Thọ, Hà Nội)",
+  "de": "Trong các khẳng định sau, khẳng định nào đúng?",
+  "lua_chon": [
+   "Hình chữ nhật có hai đường chéo bằng nhau là hình vuông.",
+   "Hình thoi có hai đường chéo vuông góc là hình vuông.",
+   "Hình thoi có một góc vuông là hình vuông.",
+   "Hình chữ nhật có một góc vuông là hình vuông."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** điều kiện thêm vào phải là điều hình ban đầu CHƯA có sẵn thì mới làm nó thành hình vuông.\n**Bước 1.** Liệt kê tính chất vốn có của hình chữ nhật và của hình thoi để biết điều kiện nào đã có sẵn.\n**Bước 2.** Loại các phương án chỉ nhắc lại một tính chất mà hình đó luôn có.\n**Bước 3.** Chọn phương án trùng với một dấu hiệu nhận biết hình vuông.\n**Phần 2. Trình bày**\nHình chữ nhật nào cũng có hai đường chéo bằng nhau và có bốn góc vuông nên A, D sai.\nHình thoi nào cũng có hai đường chéo vuông góc nên B sai.\nHình thoi có một góc vuông là hình vuông (dấu hiệu nhận biết).\nChọn C.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015488",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thọ Lộc (Phúc Thọ, Hà Nội)",
+  "de": "Bác Mão muốn tính khoảng cách giữa hai vị trí $D$ và $E$ ở hai bên bờ ao cá. Để làm điều đó, bác Mão chọn ba vị trí $A$, $B$, $C$, thực hiện đo đạc và vẽ mô phỏng với các số liệu như hình vẽ bên. Em hãy giúp bác tính khoảng cách giữa hai điểm $D$ và $E$.",
+  "dap_an": "35",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các số liệu trên hình cho biết $D$, $E$ là trung điểm của hai cạnh $AB$, $AC$, nên $DE$ là đường trung bình của tam giác $ABC$.\n**Bước 1.** Đọc các độ dài trên hình để so sánh $AD$ với $DB$ và $AE$ với $EC$.\n**Bước 2.** Từ đó kết luận $D$, $E$ là trung điểm hai cạnh nào và gọi tên đoạn $DE$ trong tam giác $ABC$.\n**Bước 3.** Dùng tính chất của đường trung bình để tính $DE$ theo cạnh $BC$ đã biết.\n**Phần 2. Trình bày**\nTheo hình vẽ, $AD=DB=20$ m\nnên $D$ là trung điểm của $AB$.\nTheo hình vẽ, $AE=EC=30$ m\nnên $E$ là trung điểm của $AC$.\nXét $\\triangle ABC$ có $D$, $E$ lần lượt là trung điểm của $AB$, $AC$\nnên $DE$ là đường trung bình của $\\triangle ABC$ (định nghĩa đường trung bình).\nSuy ra $DE=\\dfrac{1}{2}BC=\\dfrac{1}{2} \\cdot 70=35$ (m) (tính chất đường trung bình).\nVậy khoảng cách giữa hai điểm $D$ và $E$ là $35$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015489",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Hình chóp tam giác đều có mặt bên là hình gì?",
+  "lua_chon": [
+   "Tam giác cân",
+   "Hình vuông",
+   "Hình chữ nhật",
+   "Tam giác đều"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mặt đáy là tam giác đều, các mặt bên đều là tam giác có hai cạnh bên bằng nhau.\n**Bước 1.** Nhớ lại định nghĩa hình chóp tam giác đều: đáy là tam giác đều và các cạnh bên bằng nhau.\n**Bước 2.** Xét một mặt bên: nó có hai cạnh bên bằng nhau và một cạnh là cạnh đáy.\n**Bước 3.** Cạnh đáy nói chung không bằng cạnh bên, nên chỉ kết luận được loại tam giác nào cho mặt bên.\n**Phần 2. Trình bày**\nHình chóp tam giác đều có đáy là tam giác đều và các cạnh bên bằng nhau.\nMỗi mặt bên có hai cạnh bên bằng nhau nên là tam giác cân (nói chung không đều).\nChọn A.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015490",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Hình chóp tứ giác đều có cạnh đáy là $10$ cm, chiều cao của hình chóp là $15$ cm. Thể tích của hình chóp là:",
+  "lua_chon": [
+   "$1500$ $cm^3$",
+   "$150$ $cm^3$",
+   "$50$ $cm^3$",
+   "$500$ $cm^3$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thể tích hình chóp bằng một phần ba tích của diện tích đáy và chiều cao.\n**Bước 1.** Đáy là hình vuông, tính diện tích đáy từ cạnh đáy.\n**Bước 2.** Viết công thức thể tích hình chóp đều: một phần ba diện tích đáy nhân chiều cao.\n**Bước 3.** Thay số rồi chọn phương án có đơn vị $cm^3$ đúng giá trị.\n**Phần 2. Trình bày**\nDiện tích đáy: $S=10 \\cdot 10=100$ ($cm^2$).\nThể tích: $V=\\dfrac{1}{3} \\cdot S \\cdot h=\\dfrac{1}{3} \\cdot 100 \\cdot 15=500$ ($cm^3$).\nChọn D.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015491",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Tam giác $ABC$ vuông tại $A$ có $AB=12$ cm và $AC=35$ cm thì cạnh $BC$ có độ dài là:",
+  "lua_chon": [
+   "$47$ cm",
+   "$37$ cm",
+   "$30$ cm",
+   "$23$ cm"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tam giác vuông tại $A$ có $BC$ là cạnh huyền nên áp dụng định lí Pythagore.\n**Bước 1.** Xác định cạnh huyền (đối diện góc vuông) và hai cạnh góc vuông.\n**Bước 2.** Viết định lí Pythagore: bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông.\n**Bước 3.** Thay số, tính $BC^2$ rồi lấy căn bậc hai (số dương).\n**Phần 2. Trình bày**\nTam giác $ABC$ vuông tại $A$ nên theo định lí Pythagore:\n$BC^2=AB^2+AC^2=12^2+35^2=144+1225=1369$\nSuy ra $BC=\\sqrt{1369}=37$ (cm).\nChọn B.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015492",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Số đo $x$ của góc $C$ ở hình bên là:",
+  "lua_chon": [
+   "$115^\\circ$",
+   "$90^\\circ$",
+   "$125^\\circ$",
+   "$180^\\circ$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tứ giác $ABCD$ có ba góc đã biết nên tính được góc thứ tư nhờ tổng bốn góc.\n**Bước 1.** Đọc từ hình số đo ba góc: các ô vuông cho biết góc vuông ở $B$ và $D$, góc $A$ cho sẵn.\n**Bước 2.** Viết định lí tổng các góc của một tứ giác bằng $360^\\circ$.\n**Bước 3.** Lấy $360^\\circ$ trừ tổng ba góc đã biết để được góc $C$.\n**Phần 2. Trình bày**\nTheo hình vẽ: $\\widehat{A}=65^\\circ$, $\\widehat{B}=90^\\circ$, $\\widehat{D}=90^\\circ$.\nTổng các góc của tứ giác $ABCD$ bằng $360^\\circ$ nên:\n$x=\\widehat{C}=360^\\circ-65^\\circ-90^\\circ-90^\\circ=115^\\circ$\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015493",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Trong các khẳng định sau, khẳng định nào đúng?",
+  "lua_chon": [
+   "Tứ giác có hai góc vuông là hình chữ nhật",
+   "Tứ giác có hai cạnh đối bằng nhau là hình bình hành",
+   "Hình bình hành có một góc vuông là hình chữ nhật",
+   "Hình bình hành có hai đường chéo cắt nhau tại trung điểm của mỗi đường là hình chữ nhật"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** so từng phương án với dấu hiệu nhận biết trong sách giáo khoa, đủ điều kiện mới kết luận được.\n**Bước 1.** Nhắc lại các dấu hiệu nhận biết hình bình hành và hình chữ nhật.\n**Bước 2.** Với từng phương án, kiểm tra điều kiện cho trước có đủ để suy ra kết luận hay không; thiếu thì tìm ví dụ phản chứng.\n**Bước 3.** Chọn phương án mà điều kiện thật sự đủ theo dấu hiệu nhận biết.\n**Phần 2. Trình bày**\nA sai: hình thang vuông có hai góc vuông nhưng không là hình chữ nhật.\nB sai: hình thang cân có hai cạnh bên bằng nhau (hai cạnh đối) nhưng không là hình bình hành.\nD sai: hai đường chéo cắt nhau tại trung điểm mỗi đường là tính chất của mọi hình bình hành, chưa đủ để là hình chữ nhật.\nC đúng: hình bình hành có một góc vuông là hình chữ nhật (dấu hiệu nhận biết).\nChọn C.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015494",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Cho hình thoi $ABCD$ có cạnh bằng $13$ cm, độ dài đường chéo $AC$ là $10$ cm. Độ dài đường chéo $BD$ là:",
+  "lua_chon": [
+   "$20$ cm",
+   "$12$ cm",
+   "$16$ cm",
+   "$24$ cm"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai đường chéo của hình thoi vuông góc và cắt nhau tại trung điểm mỗi đường, tạo ra tam giác vuông.\n**Bước 1.** Gọi $O$ là giao điểm hai đường chéo và tính $OA$ là một nửa của $AC$.\n**Bước 2.** Xét tam giác $OAB$ vuông tại $O$, dùng định lí Pythagore để tính $OB$.\n**Bước 3.** Suy ra $BD$ từ $OB$ vì $O$ là trung điểm của $BD$.\n**Phần 2. Trình bày**\nGọi $O$ là giao điểm của $AC$ và $BD$. Vì $ABCD$ là hình thoi nên $AC\\perp BD$ tại $O$ và $O$ là trung điểm của mỗi đường.\n$OA=\\dfrac{AC}{2}=5$ (cm).\nTam giác $OAB$ vuông tại $O$ nên $OB^2=AB^2-OA^2=13^2-5^2=169-25=144$, suy ra $OB=12$ (cm).\n$BD=2 \\cdot OB=24$ (cm).\nChọn D.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015495",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Hình chữ nhật có độ dài đường chéo là $10$ m. Độ dài đoạn thẳng nối từ đỉnh hình chữ nhật đến giao điểm hai đường chéo là:",
+  "lua_chon": [
+   "$10$ m",
+   "$5$ m",
+   "$20$ m",
+   "$2{,}5$ m"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trong hình chữ nhật hai đường chéo bằng nhau và cắt nhau tại trung điểm của mỗi đường.\n**Bước 1.** Gọi $O$ là giao điểm hai đường chéo và nhớ tính chất trung điểm.\n**Bước 2.** Đoạn từ đỉnh đến $O$ chính là một nửa của một đường chéo.\n**Bước 3.** Chia độ dài đường chéo cho $2$ để có kết quả.\n**Phần 2. Trình bày**\nTrong hình chữ nhật, hai đường chéo cắt nhau tại trung điểm của mỗi đường nên khoảng cách từ một đỉnh đến giao điểm bằng một nửa đường chéo:\n$\\dfrac{10}{2}=5$ (m).\nChọn B.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015496",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Cho $\\triangle DEF$ vuông tại $D$. Khẳng định đúng trong các khẳng định sau theo định lí Pythagore là:",
+  "lua_chon": [
+   "$EF=ED+DF$",
+   "$EF^2=DE^2 \\cdot DF^2$",
+   "$EF^2=DE+DF$",
+   "$EF^2=DE^2+DF^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** định lí Pythagore nói bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông.\n**Bước 1.** Xác định góc vuông ở $D$ nên cạnh huyền là cạnh đối diện góc đó.\n**Bước 2.** Viết hệ thức Pythagore cho tam giác $DEF$.\n**Bước 3.** Đối chiếu từng phương án, loại những phương án thiếu bình phương hoặc dùng phép nhân.\n**Phần 2. Trình bày**\nTam giác $DEF$ vuông tại $D$ nên cạnh huyền là $EF$.\nTheo định lí Pythagore: $EF^2=DE^2+DF^2$.\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015497",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Hình thang cân là hình thang",
+  "lua_chon": [
+   "có hai đường chéo vuông góc với nhau",
+   "có hai đường chéo cắt nhau tại trung điểm mỗi đường",
+   "có hai đường chéo bằng nhau",
+   "có hai đường chéo cùng vuông góc hai đáy"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhớ tính chất và dấu hiệu nhận biết về đường chéo của hình thang cân.\n**Bước 1.** Nhắc lại: trong hình thang cân hai đường chéo có quan hệ gì về độ dài.\n**Bước 2.** Loại phương án mô tả hình thoi hoặc hình bình hành (cắt nhau tại trung điểm).\n**Bước 3.** Loại phương án vô lí về hai đường chéo vuông góc với hai đáy.\n**Phần 2. Trình bày**\nHình thang cân có hai đường chéo bằng nhau (tính chất) và hình thang có hai đường chéo bằng nhau là hình thang cân (dấu hiệu nhận biết).\nCác phương án A, B, D không đúng với mọi hình thang cân.\nChọn C.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015498",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Cho hình bình hành $ABCD$ có $O$ là giao điểm của hai đường chéo. Biết $OA=3$, $OB=4$, $AB=6$. Độ dài của $AC$, $BD$, $DC$ lần lượt là:",
+  "lua_chon": [
+   "$6$; $8$; $6$",
+   "$8$; $6$; $6$",
+   "$6$; $6$; $8$",
+   "$8$; $8$; $6$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hình bình hành có hai đường chéo cắt nhau tại trung điểm của mỗi đường, và các cạnh đối bằng nhau.\n**Bước 1.** Tính $AC$ từ $OA$ vì $O$ là trung điểm của $AC$.\n**Bước 2.** Tính $BD$ từ $OB$ vì $O$ là trung điểm của $BD$.\n**Bước 3.** Tính $DC$ từ cặp cạnh đối $AB$ và $DC$, rồi ghép đúng thứ tự $AC$, $BD$, $DC$.\n**Phần 2. Trình bày**\nVì $ABCD$ là hình bình hành nên $O$ là trung điểm của $AC$ và $BD$:\n$AC=2 \\cdot OA=6$; $BD=2 \\cdot OB=8$.\nHai cạnh đối bằng nhau nên $DC=AB=6$.\nVậy $AC$, $BD$, $DC$ lần lượt là $6$; $8$; $6$.\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015499",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Tứ giác có bốn cạnh bằng nhau là hình:",
+  "lua_chon": [
+   "Hình thoi",
+   "Hình chữ nhật",
+   "Hình bình hành",
+   "Hình thang"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhớ dấu hiệu nhận biết hình thoi theo cạnh.\n**Bước 1.** Nhắc lại các dấu hiệu nhận biết hình thoi trong sách giáo khoa.\n**Bước 2.** Tìm dấu hiệu nói về bốn cạnh bằng nhau.\n**Bước 3.** Loại hình chữ nhật vì chưa chắc có góc vuông, và chọn tên gọi đặc trưng nhất của hình đó.\n**Phần 2. Trình bày**\nTứ giác có bốn cạnh bằng nhau là hình thoi (dấu hiệu nhận biết).\nHình chữ nhật cần có thêm góc vuông nên không phải lúc nào cũng đúng.\nChọn A.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015500",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Cho tứ giác $ABCD$ có: $\\widehat{A}=60^\\circ$; $\\widehat{B}=90^\\circ$; $\\widehat{C}=90^\\circ$. Khi đó, $\\widehat{D}=$ ?",
+  "lua_chon": [
+   "$30^\\circ$",
+   "$140^\\circ$",
+   "$120^\\circ$",
+   "$160^\\circ$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dùng định lí tổng bốn góc của một tứ giác.\n**Bước 1.** Nhắc lại tổng các góc của tứ giác bằng bao nhiêu độ.\n**Bước 2.** Cộng ba góc đã biết.\n**Bước 3.** Lấy tổng bốn góc trừ đi kết quả để tìm góc $D$.\n**Phần 2. Trình bày**\nTổng các góc của tứ giác $ABCD$ bằng $360^\\circ$ nên:\n$\\widehat{D}=360^\\circ-60^\\circ-90^\\circ-90^\\circ=120^\\circ$\nChọn C.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015501",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Nếu tam giác $MNP$ vuông tại $M$ thì:",
+  "lua_chon": [
+   "$NM^2=MP^2+NP^2$",
+   "$NP=MP+NM$",
+   "$PM^2=NP^2+NM^2$",
+   "$NP^2=MP^2+NM^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cạnh huyền là cạnh đối diện góc vuông, và bình phương của nó bằng tổng bình phương hai cạnh góc vuông.\n**Bước 1.** Xác định góc vuông ở $M$ nên cạnh huyền là $NP$.\n**Bước 2.** Viết hệ thức Pythagore với cạnh huyền $NP$ ở vế trái.\n**Bước 3.** Loại các phương án có cạnh góc vuông đứng một mình ở vế trái hoặc không có bình phương.\n**Phần 2. Trình bày**\nTam giác $MNP$ vuông tại $M$ nên cạnh huyền là $NP$.\nTheo định lí Pythagore: $NP^2=MP^2+NM^2$.\nChọn D.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015502",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Tam giác nào là tam giác vuông trong các tam giác có độ dài ba cạnh như sau?",
+  "lua_chon": [
+   "$7$ mm; $8$ mm; $10$ mm",
+   "$9$ cm; $12$ cm; $15$ cm",
+   "$6$ dm; $7$ dm; $9$ dm",
+   "$10$ m; $13$ m; $15$ m"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dùng định lí Pythagore đảo: bình phương cạnh lớn nhất bằng tổng bình phương hai cạnh còn lại thì tam giác vuông.\n**Bước 1.** Với mỗi phương án, xác định cạnh dài nhất.\n**Bước 2.** Tính bình phương cạnh dài nhất và tổng bình phương hai cạnh còn lại.\n**Bước 3.** Chọn phương án mà hai kết quả bằng nhau.\n**Phần 2. Trình bày**\nA: $7^2+8^2=113\\ne 10^2=100$.\nB: $9^2+12^2=81+144=225=15^2$ nên là tam giác vuông (định lí Pythagore đảo).\nC: $6^2+7^2=85\\ne 9^2=81$.\nD: $10^2+13^2=269\\ne 15^2=225$.\nChọn B.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015503",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Hình chữ nhật có hai đường chéo",
+  "lua_chon": [
+   "vuông góc với nhau",
+   "bằng nhau",
+   "cắt nhau tại trung điểm mỗi đường",
+   "bằng nhau và cắt nhau tại trung điểm mỗi đường"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hình chữ nhật vừa là hình bình hành vừa là hình thang cân nên thừa hưởng tính chất đường chéo của cả hai.\n**Bước 1.** Nhớ tính chất đường chéo của hình bình hành: cắt nhau tại trung điểm mỗi đường.\n**Bước 2.** Nhớ tính chất riêng của hình chữ nhật: hai đường chéo bằng nhau.\n**Bước 3.** Chọn phương án nêu đủ cả hai tính chất và loại phương án sai về vuông góc.\n**Phần 2. Trình bày**\nLưu ý: đề sai — B, C, D đều đúng; D là phương án đầy đủ nhất.\nHình chữ nhật là hình bình hành nên hai đường chéo cắt nhau tại trung điểm của mỗi đường.\nHình chữ nhật còn có hai đường chéo bằng nhau.\nHai đường chéo không nhất thiết vuông góc (chỉ vuông góc khi là hình vuông) nên A sai.\nPhương án D nêu đầy đủ cả hai tính chất.\nChọn D.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015504",
+  "loai": "trac_nghiem",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Hình thoi **không** có tính chất nào sau đây?",
+  "lua_chon": [
+   "Hai đường chéo bằng nhau",
+   "Hai đường chéo là các phân giác của các góc của hình thoi",
+   "Hai đường chéo cắt nhau tại trung điểm của mỗi đường",
+   "Hai đường chéo vuông góc với nhau"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** liệt kê đủ tính chất đường chéo của hình thoi rồi tìm tính chất không có.\n**Bước 1.** Nhớ hình thoi là hình bình hành đặc biệt nên hai đường chéo cắt nhau tại trung điểm mỗi đường.\n**Bước 2.** Nhớ thêm hai tính chất riêng của hình thoi: đường chéo vuông góc và là phân giác của các góc.\n**Bước 3.** Tính chất còn lại không thuộc danh sách trên chính là đáp án.\n**Phần 2. Trình bày**\nHình thoi có: hai đường chéo cắt nhau tại trung điểm mỗi đường (C), vuông góc với nhau (D) và là các đường phân giác của các góc của hình thoi (B).\nHai đường chéo của hình thoi nói chung không bằng nhau (chỉ bằng nhau khi hình thoi là hình vuông).\nChọn A.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015506",
+  "loai": "tu_luan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm, quận Long Biên (Hà Nội)",
+  "de": "Người ta thiết kế chậu cây dạng hình chóp tam giác đều có cạnh đáy là $20$ cm, chiều cao một mặt bên là $12$ cm. Người ta muốn sơn các bề mặt xung quanh của chậu trồng cây đó. Hỏi diện tích bề mặt cần sơn là bao nhiêu?",
+  "dap_an": "",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** bề mặt xung quanh là diện tích xung quanh của hình chóp tam giác đều, trong đó chiều cao một mặt bên là trung đoạn.\n**Bước 1.** Xác định các mặt xung quanh là ba mặt bên và chu vi đáy là tam giác đều cạnh $20$ cm.\n**Bước 2.** Áp dụng công thức diện tích xung quanh: nửa chu vi đáy nhân trung đoạn.\n**Bước 3.** Thay số, tính rồi ghi đơn vị diện tích.\n**Phần 2. Trình bày**\nĐáy là tam giác đều cạnh $20$ cm nên chu vi đáy là $3 \\cdot 20=60$ (cm).\nDiện tích xung quanh của chậu (diện tích cần sơn):\n$S_{xq}=\\dfrac{1}{2} \\cdot 60 \\cdot 12=360$ ($cm^2$).\nVậy diện tích bề mặt cần sơn là $360$ $cm^2$.",
+  "co_hinh": false
+ },
+ {
+  "ma_cau": "HHC015510",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+  "de": "Tìm độ dài $x$ trong hình vẽ sau (Hình 1).",
+  "dap_an": "15,3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai góc đánh dấu bằng nhau ở vị trí đồng vị cho biết $IK\\parallel BC$, từ đó dùng định lí Thalès.\n**Bước 1.** Đọc kí hiệu trên hình: hai góc $\\widehat{AKI}$ và $\\widehat{ACB}$ bằng nhau và ở vị trí đồng vị nên suy ra hai đường thẳng song song.\n**Bước 2.** Viết tỉ lệ thức Thalès trong tam giác $ABC$ cho các đoạn thẳng cùng nằm trên hai cạnh $AB$ và $AC$.\n**Bước 3.** Thay các độ dài đã biết rồi giải tìm $x$.\n**Phần 2. Trình bày**\nTa có $\\widehat{AKI}=\\widehat{ACB}$ (gt)\nmà hai góc này ở vị trí đồng vị\nnên $IK\\parallel BC$ (dấu hiệu nhận biết hai đường thẳng song song).\nXét $\\triangle ABC$ có:\n$I\\in AB$, $K\\in AC$ (gt);\n$IK\\parallel BC$ (cmt)\nnên $\\dfrac{AI}{IB}=\\dfrac{AK}{KC}$ (định lí Thalès).\n$\\dfrac{17}{10}=\\dfrac{x}{9}$\n$x=\\dfrac{17 \\cdot 9}{10}=15{,}3$\nVậy $x=15{,}3$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015511",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+  "de": "Tìm độ dài $x$ trong hình vẽ sau (Hình 2), với $x$ là độ dài đoạn thẳng $PQ$.",
+  "dap_an": "28",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai góc $115^\\circ$ và $65^\\circ$ là hai góc trong cùng phía có tổng $180^\\circ$, suy ra $EF\\parallel QR$ để dùng định lí Thalès.\n**Bước 1.** Cộng hai số đo góc ở hai vị trí trong cùng phía để chứng tỏ hai đường thẳng song song.\n**Bước 2.** Viết tỉ lệ thức Thalès trong tam giác $PQR$ để tính đoạn $EQ$.\n**Bước 3.** Cộng $PE$ với $EQ$ để được độ dài cả cạnh $PQ$ chính là $x$.\n**Phần 2. Trình bày**\nTa có $\\widehat{FEQ}+\\widehat{EQR}=115^\\circ+65^\\circ=180^\\circ$ (gt)\nmà hai góc này ở vị trí trong cùng phía\nnên $EF\\parallel QR$ (dấu hiệu nhận biết hai đường thẳng song song).\nXét $\\triangle PQR$ có:\n$E\\in PQ$, $F\\in PR$ (gt);\n$EF\\parallel QR$ (cmt)\nnên $\\dfrac{PE}{EQ}=\\dfrac{PF}{FR}$ (định lí Thalès).\n$\\dfrac{16}{EQ}=\\dfrac{20}{15}$\n$EQ=\\dfrac{16 \\cdot 15}{20}=12$\nDo đó $x=PQ=PE+EQ=16+12=28$.\nVậy $x=28$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015512",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+  "de": "Tìm độ dài $x$ trong hình vẽ sau (Hình 3).",
+  "dap_an": "13",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các gạch bằng nhau cho biết $D$ và $E$ là trung điểm của hai cạnh, nên $DE$ là đường trung bình của tam giác.\n**Bước 1.** Đọc kí hiệu trên hình để biết $D$ và $E$ chia đôi hai cạnh nào.\n**Bước 2.** Nhớ tính chất đường trung bình: song song với cạnh thứ ba và bằng nửa cạnh đó.\n**Bước 3.** Thay $DE=6{,}5$ để tìm độ dài cạnh $BC$.\n**Phần 2. Trình bày**\nVì $AD=DB$ (gt)\nnên $D$ là trung điểm của $AB$.\nVì $AE=EC$ (gt)\nnên $E$ là trung điểm của $AC$.\nDo đó $DE$ là đường trung bình của $\\triangle ABC$ (định nghĩa)\nnên $DE=\\dfrac{1}{2}BC$ (tính chất đường trung bình của tam giác).\nSuy ra $x=BC=2DE=2 \\cdot 6{,}5=13$.\nVậy $x=13$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015513",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+  "de": "Tìm độ dài $x$ trong hình vẽ sau (Hình 4). Trên hình có hai điểm cùng tên $E$: ở đây gọi điểm ở đỉnh trên là $E$ và điểm nằm trên cạnh $EH$ là $F$.",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai góc đồng vị bằng nhau cho $DF\\parallel GH$; kết hợp $F$ là trung điểm $EH$ suy ra $DF$ là đường trung bình của tam giác $EGH$.\n**Bước 1.** Đọc kí hiệu: hai góc đồng vị bằng nhau nên $DF\\parallel GH$, và gạch kép cho biết $F$ chia đôi $EH$.\n**Bước 2.** Đường thẳng qua trung điểm một cạnh, song song với cạnh thứ hai thì đi qua trung điểm cạnh thứ ba — dùng chiều đảo này để có $D$ là trung điểm của $EG$.\n**Bước 3.** Áp dụng tính chất đường trung bình để tính $DF$ theo $GH=8$.\n**Phần 2. Trình bày**\nTa có $\\widehat{EFD}=\\widehat{EHG}$ (gt)\nmà hai góc này ở vị trí đồng vị\nnên $DF\\parallel GH$ (dấu hiệu nhận biết hai đường thẳng song song).\nVì $EF=FH$ (gt)\nnên $F$ là trung điểm của $EH$.\nXét $\\triangle EGH$ có:\n$F$ là trung điểm của $EH$ (cmt);\n$DF\\parallel GH$, $D\\in EG$ (cmt)\nnên $D$ là trung điểm của $EG$ (tính chất đường trung bình của tam giác — chiều đảo).\nDo đó $DF$ là đường trung bình của $\\triangle EGH$\nnên $DF=\\dfrac{1}{2}GH$ (tính chất đường trung bình của tam giác).\nSuy ra $x=DF=\\dfrac{1}{2} \\cdot 8=4$.\nVậy $x=4$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015514",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+  "de": "Để đo chiều rộng $AB$ của một khúc sông người ta dựng các điểm $A$; $B$; $C$; $D$; $E$ như hình vẽ. Biết $BD\\parallel AE$; $CB=38$ m; $CD=32$ m; $CE=100$ m. Tính chiều rộng $AB$ của khúc sông (làm tròn đến chữ số thập phân thứ nhất).",
+  "dap_an": "80,8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $BD\\parallel AE$ trong tam giác $CAE$, nên dùng định lí Thalès để tính $CA$ rồi lấy $CA$ trừ $CB$.\n**Bước 1.** Xác định tam giác chứa hai đường thẳng song song: $B$ nằm trên cạnh $CA$ và $D$ nằm trên cạnh $CE$.\n**Bước 2.** Viết tỉ lệ thức Thalès với các đoạn xuất phát từ đỉnh $C$ rồi tính $CA$.\n**Bước 3.** Chiều rộng $AB$ là hiệu $CA-CB$, sau đó làm tròn đến một chữ số thập phân.\n**Phần 2. Trình bày**\nXét $\\triangle CAE$ có:\n$B\\in CA$, $D\\in CE$ (gt);\n$BD\\parallel AE$ (gt)\nnên $\\dfrac{CB}{CA}=\\dfrac{CD}{CE}$ (định lí Thalès).\n$\\dfrac{38}{CA}=\\dfrac{32}{100}$\n$CA=\\dfrac{38 \\cdot 100}{32}=118{,}75$ (m)\nVì $B$ nằm giữa $A$ và $C$ (gt)\nnên $AB=CA-CB=118{,}75-38=80{,}75 \\approx 80{,}8$ (m)\nVậy chiều rộng khúc sông khoảng $80{,}8$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015515",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+  "de": "Để đo chiều cao $AH$ của một cái cây, người ta lấy các điểm $B$, $C$, $D$ như hình vẽ. Biết $BC\\parallel DH$; $AC=2{,}1$ m; $CD=1{,}4$ m; $AB=1{,}5$ m. Tính chiều cao của cái cây đó.",
+  "dap_an": "2,5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $BC\\parallel DH$ trong tam giác $ADH$ với $B$ trên $AH$ và $C$ trên $AD$, nên dùng định lí Thalès.\n**Bước 1.** Tính độ dài $AD$ bằng cách cộng hai đoạn $AC$ và $CD$ nằm trên cùng một đường thẳng.\n**Bước 2.** Viết tỉ lệ thức Thalès với các đoạn xuất phát từ đỉnh $A$ rồi tính $AH$.\n**Bước 3.** Chiều cao của cây chính là độ dài $AH$.\n**Phần 2. Trình bày**\nVì $C$ nằm giữa $A$ và $D$ (gt)\nnên $AD=AC+CD=2{,}1+1{,}4=3{,}5$ (m).\nXét $\\triangle ADH$ có:\n$B\\in AH$, $C\\in AD$ (gt);\n$BC\\parallel DH$ (gt)\nnên $\\dfrac{AB}{AH}=\\dfrac{AC}{AD}$ (định lí Thalès).\n$\\dfrac{1{,}5}{AH}=\\dfrac{2{,}1}{3{,}5}$\n$AH=\\dfrac{1{,}5 \\cdot 3{,}5}{2{,}1}=2{,}5$ (m)\nVậy cây cao $2{,}5$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015516",
+  "loai": "tu_luan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+  "de": "Nhà bạn Hoa ở vị trí $K$, nhà bạn Phương ở vị trí $A$ (như hình bên), biết rằng tứ giác $ABCD$ là hình thoi và $K$ là trung điểm của $BC$. Hai bạn đi xe đạp với cùng một vận tốc trên con đường $AK$ để đi đến điểm $H$. Bạn Hoa xuất phát lúc $8$ giờ. Hỏi bạn Phương phải xuất phát lúc mấy giờ để gặp bạn Hoa lúc $8$ giờ $15$ phút tại điểm $H$?",
+  "dap_an": "",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cùng vận tốc thì thời gian tỉ lệ với quãng đường; $H$ là trọng tâm tam giác $ABC$ nên $AH=2HK$.\n**Bước 1.** Gọi $O$ là giao điểm hai đường chéo của hình thoi và chỉ ra $O$ là trung điểm của $AC$.\n**Bước 2.** Nhận ra $AK$ và $BO$ là hai đường trung tuyến của tam giác $ABC$ cắt nhau tại $H$, từ đó so sánh $AH$ với $HK$.\n**Bước 3.** Dùng quan hệ thời gian tỉ lệ với quãng đường để tính thời gian bạn Phương đi, rồi lùi từ giờ gặp nhau.\n**Phần 2. Trình bày**\nGọi $O$ là giao điểm của $AC$ và $BD$.\nVì $ABCD$ là hình thoi (gt)\nnên $O$ là trung điểm của $AC$ (tính chất hai đường chéo hình thoi).\nMà $H\\in BD$ (hình vẽ) nên $H$ nằm trên $BO$.\nXét $\\triangle ABC$ có:\n$AK$ là trung tuyến ($K$ là trung điểm của $BC$ — gt);\n$BO$ là trung tuyến ($O$ là trung điểm của $AC$ — cmt);\n$AK$ cắt $BO$ tại $H$\nnên $H$ là trọng tâm của $\\triangle ABC$.\nSuy ra $AH=\\dfrac{2}{3}AK$, $HK=\\dfrac{1}{3}AK$ (tính chất trọng tâm tam giác).\nDo đó $AH=2HK$.\nHai bạn đi cùng vận tốc\nnên thời gian đi tỉ lệ thuận với quãng đường.\nBạn Hoa đi quãng đường $HK$ hết $15$ phút ($8$ giờ đến $8$ giờ $15$ phút).\nBạn Phương đi quãng đường $AH=2HK$\nnên đi hết $2 \\cdot 15=30$ (phút).\nĐể gặp bạn Hoa lúc $8$ giờ $15$ phút,\nbạn Phương phải xuất phát lúc $8$ giờ $15$ phút $-$ $30$ phút $=7$ giờ $45$ phút.\nVậy bạn Phương phải xuất phát lúc $7$ giờ $45$ phút.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015517",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+  "de": "Bác An có một cái kệ để đồ bằng gỗ có dạng hình tam giác (như hình bên). Sau một thời gian sử dụng, tấm ván ở giữa ($DE$) bị mục và bác An muốn thay. Bác đo được độ dài tấm ván dưới của ngăn cuối ($BC$) bằng $36$ cm. Tính chiều dài tấm ván cần thay thế (tính theo đơn vị centimet).",
+  "dap_an": "18",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các gạch bằng nhau cho biết $D$, $E$ là trung điểm hai cạnh, nên $DE$ là đường trung bình của tam giác $ABC$.\n**Bước 1.** Đọc kí hiệu trên hình để biết $D$ và $E$ là trung điểm của những đoạn nào.\n**Bước 2.** Nhớ tính chất đường trung bình: bằng nửa cạnh song song với nó.\n**Bước 3.** Thay số đo $BC=36$ cm vào công thức để tính độ dài $DE$.\n**Phần 2. Trình bày**\nVì $AD=DB$, $AE=EC$ (gt)\nnên $D$, $E$ lần lượt là trung điểm của $AB$, $AC$.\nDo đó $DE$ là đường trung bình của $\\triangle ABC$ (định nghĩa)\nnên $DE=\\dfrac{1}{2}BC$ (tính chất đường trung bình của tam giác).\nSuy ra $DE=\\dfrac{1}{2} \\cdot 36=18$ (cm).\nVậy tấm ván cần thay dài $18$ cm.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015523",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)",
+  "de": "Bóng ($AK$) của một cột điện ($MK$) trên mặt đất dài $6$ m. Cùng lúc đó một cột đèn giao thông ($DE$) cao $3$ m có bóng ($AE$) dài $2$ m. Chiều cao của cột điện ($MK$) là",
+  "dap_an": "9",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cột điện và cột đèn cùng vuông góc với mặt đất nên song song, hai bóng và hai cột tạo thành hai tam giác có các cạnh tương ứng tỉ lệ.\n**Bước 1.** Chuyển bài toán thực tế sang hình: tam giác $AMK$ có $D$ thuộc $AM$, $E$ thuộc $AK$ và $DE\\parallel MK$ vì cùng vuông góc với mặt đất.\n**Bước 2.** Cần hệ thức giữa $DE$, $MK$ và hai đoạn bóng $AE$, $AK$; đó là $\\dfrac{DE}{MK}=\\dfrac{AE}{AK}$ (hệ quả của định lí Thalès), nhưng hệ thức này chưa có sẵn nên phải tự chứng minh trước khi dùng.\n**Bước 3.** Chứng minh hệ thức: kẻ qua $E$ đường thẳng song song với $AM$ để tạo hình bình hành, đổi $DE$ thành một đoạn nằm trên $MK$, rồi dùng định lí Thalès cho tam giác $KAM$.\n**Bước 4.** Thay các số đo $DE=3$, $AE=2$, $AK=6$ vào hệ thức rồi tính $MK$.\n**Phần 2. Trình bày**\nCột điện $MK$ và cột đèn $DE$ cùng vuông góc với mặt đất $AK$ (gt)\nnên $DE\\parallel MK$ (hai đường thẳng cùng vuông góc với một đường thẳng).\nXét $\\triangle AMK$ có $D\\in AM$, $E\\in AK$ và $DE\\parallel MK$.\nChứng minh $\\dfrac{DE}{MK}=\\dfrac{AE}{AK}$:\nQua $E$ kẻ $EF\\parallel AM$ ($F\\in MK$).\nTứ giác $DEFM$ có $DE\\parallel MF$ và $EF\\parallel DM$ nên là hình bình hành.\nSuy ra $DE=MF$ (tính chất hình bình hành).\nXét $\\triangle KAM$ có $EF\\parallel AM$ nên $\\dfrac{KE}{KA}=\\dfrac{KF}{KM}$ (định lí Thalès).\nDo đó $\\dfrac{KA-KE}{KA}=\\dfrac{KM-KF}{KM}$, tức là $\\dfrac{AE}{AK}=\\dfrac{MF}{MK}$.\nMà $DE=MF$ nên $\\dfrac{DE}{MK}=\\dfrac{AE}{AK}$.\nThay số: $\\dfrac{3}{MK}=\\dfrac{2}{6}$.\n$MK=\\dfrac{3\\cdot 6}{2}=9$ (m).\nVậy cột điện cao $9$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015524",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)",
+  "de": "Để đo chiều cao $AC$ của một cột cờ, người ta cắm một cái cọc $ED$ có chiều cao $2$ m vuông góc với mặt đất. Đặt vị trí quan sát tại $B$, biết khoảng cách $BE$ là $1{,}5$ m và khoảng cách $AB$ là $9$ m. Tính chiều cao $AC$ của cột cờ.",
+  "dap_an": "12",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cột cờ và cọc cùng vuông góc với mặt đất nên song song; tỉ số hai chiều cao bằng tỉ số hai khoảng cách tính từ vị trí quan sát $B$.\n**Bước 1.** Chuyển sang hình: tam giác $BAC$ có $E$ thuộc $BA$, $D$ thuộc $BC$ và $ED\\parallel AC$.\n**Bước 2.** Cần hệ thức $\\dfrac{ED}{AC}=\\dfrac{BE}{BA}$ (hệ quả của định lí Thalès), chưa có sẵn nên tự chứng minh bằng cách kẻ thêm đường song song để tạo hình bình hành.\n**Bước 3.** Thay các số đo đã biết vào hệ thức rồi giải tìm $AC$.\n**Phần 2. Trình bày**\n$ED\\perp AB$, $AC\\perp AB$ (gt)\nnên $ED\\parallel AC$ (hai đường thẳng cùng vuông góc với một đường thẳng).\nXét $\\triangle BAC$ có $E\\in BA$, $D\\in BC$ và $ED\\parallel AC$.\nChứng minh $\\dfrac{ED}{AC}=\\dfrac{BE}{BA}$:\nQua $D$ kẻ $DF\\parallel BA$ ($F\\in AC$).\nTứ giác $EDFA$ có $ED\\parallel AF$ và $DF\\parallel EA$ nên là hình bình hành.\nSuy ra $ED=AF$ (tính chất hình bình hành).\nXét $\\triangle CBA$ có $DF\\parallel BA$ nên $\\dfrac{CD}{CB}=\\dfrac{CF}{CA}$ (định lí Thalès).\nDo đó $\\dfrac{CB-CD}{CB}=\\dfrac{CA-CF}{CA}$, tức là $\\dfrac{BD}{BC}=\\dfrac{AF}{AC}$.\nXét $\\triangle BAC$ có $ED\\parallel AC$ nên $\\dfrac{BE}{BA}=\\dfrac{BD}{BC}$ (định lí Thalès).\nDo đó $\\dfrac{BE}{BA}=\\dfrac{AF}{AC}=\\dfrac{ED}{AC}$ (vì $AF=ED$).\nThay số: $\\dfrac{2}{AC}=\\dfrac{1{,}5}{9}$.\n$AC=\\dfrac{2\\cdot 9}{1{,}5}=12$ (m).\nVậy cột cờ cao $12$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015525",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)",
+  "de": "Để đo khoảng cách giữa hai điểm $A$ và $B$ (không thể đo trực tiếp). Người ta xác định các điểm $C$, $D$, $E$ như hình vẽ. Sau đó đo được khoảng cách giữa $A$ và $C$ là $AC=4$ m, khoảng cách giữa $C$ và $E$ là $EC=1$ m; khoảng cách giữa $E$ và $D$ là $DE=3$ m. Tính khoảng cách giữa hai điểm $A$ và $B$.",
+  "dap_an": "12",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai đoạn $AB$ và $DE$ cùng vuông góc với $AC$ nên song song, tạo hai tam giác có cạnh tương ứng tỉ lệ với nhau qua đỉnh $C$.\n**Bước 1.** Chuyển sang hình: tam giác $CAB$ có $E$ thuộc $CA$, $D$ thuộc $CB$ và $ED\\parallel AB$.\n**Bước 2.** Cần hệ thức $\\dfrac{ED}{AB}=\\dfrac{CE}{CA}$ (hệ quả của định lí Thalès), chưa có sẵn nên tự chứng minh bằng cách kẻ thêm đường song song để tạo hình bình hành.\n**Bước 3.** Thay $DE=3$, $CE=1$, $CA=4$ vào hệ thức rồi giải tìm $AB$.\n**Phần 2. Trình bày**\n$ED\\perp AC$, $AB\\perp AC$ (gt)\nnên $ED\\parallel AB$ (hai đường thẳng cùng vuông góc với một đường thẳng).\nXét $\\triangle CAB$ có $E\\in CA$, $D\\in CB$ và $ED\\parallel AB$.\nChứng minh $\\dfrac{ED}{AB}=\\dfrac{CE}{CA}$:\nQua $D$ kẻ $DF\\parallel CA$ ($F\\in AB$).\nTứ giác $EDFA$ có $ED\\parallel AF$ và $DF\\parallel EA$ nên là hình bình hành.\nSuy ra $ED=AF$ (tính chất hình bình hành).\nXét $\\triangle BCA$ có $DF\\parallel CA$ nên $\\dfrac{BD}{BC}=\\dfrac{BF}{BA}$ (định lí Thalès).\nDo đó $\\dfrac{BC-BD}{BC}=\\dfrac{BA-BF}{BA}$, tức là $\\dfrac{CD}{CB}=\\dfrac{AF}{AB}$.\nXét $\\triangle CAB$ có $ED\\parallel AB$ nên $\\dfrac{CE}{CA}=\\dfrac{CD}{CB}$ (định lí Thalès).\nDo đó $\\dfrac{CE}{CA}=\\dfrac{AF}{AB}=\\dfrac{ED}{AB}$ (vì $AF=ED$).\nThay số: $\\dfrac{3}{AB}=\\dfrac{1}{4}$.\n$AB=3\\cdot 4=12$ (m).\nVậy khoảng cách giữa hai điểm $A$ và $B$ là $12$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015526",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)",
+  "de": "Khi thiết kế một cái thang gấp, để đảm bảo an toàn người thợ đã làm thêm một thanh ngang để giữ cố định ở chính giữa hai bên thang (như hình vẽ bên) sao cho hai chân thang rộng một khoảng là $80$ cm. Hỏi người thợ đã làm thanh ngang đó dài bao nhiêu cm?",
+  "dap_an": "40",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thanh ngang nối hai điểm chính giữa hai bên thang, tức nối hai trung điểm của hai cạnh tam giác, nên là đường trung bình của tam giác.\n**Bước 1.** Chuyển sang hình: tam giác $ABC$ với hai chân thang $B$, $C$ cách nhau $80$ cm; thanh ngang là đoạn $MN$ nối các trung điểm $M$ của $AB$ và $N$ của $AC$.\n**Bước 2.** Nhận ra $MN$ là đường trung bình của tam giác $ABC$ nên có độ dài bằng nửa cạnh thứ ba $BC$.\n**Bước 3.** Thay độ dài $BC$ vào để tính độ dài thanh ngang.\n**Phần 2. Trình bày**\nGọi $A$ là đỉnh của thang, $B$, $C$ là hai chân thang ($BC=80$ cm), $M$, $N$ là hai điểm chính giữa của hai bên thang.\nVì $M$ là trung điểm của $AB$ và $N$ là trung điểm của $AC$ nên $MN$ là đường trung bình của $\\triangle ABC$.\nSuy ra $MN=\\dfrac{1}{2}BC$ (tính chất đường trung bình).\n$MN=\\dfrac{1}{2}\\cdot 80=40$ (cm).\nVậy thanh ngang dài $40$ cm.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015527",
+  "loai": "tu_luan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)",
+  "de": "Để làm cây thông Noel, người thợ sẽ dùng một cái khung sắt hình tam giác cân như hình vẽ bên, sau đó gắn mô hình cây thông lên. Cho biết thanh $BC=120$ cm. Tính độ dài các thanh $GF$, $HE$, $ID$.",
+  "dap_an": "",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** các điểm chia hai cạnh bên thành bốn phần bằng nhau nên có các trung điểm; dùng chuỗi trung điểm và tính chất đường trung bình để suy ra độ dài các thanh ngang.\n**Bước 1.** Đọc dữ kiện từ hình: mỗi cạnh bên được chia thành $4$ đoạn bằng nhau, nên $H$ và $E$ là trung điểm của $AB$ và $AC$, còn $G$, $F$, $I$, $D$ là trung điểm của các nửa cạnh.\n**Bước 2.** Thanh $HE$ nối hai trung điểm của tam giác $ABC$ nên là đường trung bình, suy ra độ dài $HE$ qua $BC$.\n**Bước 3.** Thanh $GF$ nối hai trung điểm của tam giác $AHE$ nên là đường trung bình, suy ra độ dài $GF$ qua $HE$.\n**Bước 4.** Với thanh $ID$, gọi $J$ là trung điểm của $HC$ rồi dùng hai đường trung bình $IJ$ (tam giác $HBC$) và $JD$ (tam giác $CHE$); cộng hai độ dài lại.\n**Phần 2. Trình bày**\nTheo hình, $AG=GH=HI=IB$ nên $AH=AG+GH=HI+IB=HB$, do đó $H$ là trung điểm của $AB$.\nTương tự ($AF=FE=ED=DC$) nên $E$ là trung điểm của $AC$.\nXét $\\triangle ABC$ có $H$, $E$ lần lượt là trung điểm của $AB$, $AC$ nên $HE$ là đường trung bình.\nSuy ra $HE\\parallel BC$ và $HE=\\dfrac{1}{2}BC$ (tính chất đường trung bình)\n$HE=\\dfrac{1}{2}\\cdot 120=60$ (cm).\nXét $\\triangle AHE$ có $G$ là trung điểm của $AH$ ($AG=GH$) và $F$ là trung điểm của $AE$ ($AF=FE$) nên $GF$ là đường trung bình.\nSuy ra $GF=\\dfrac{1}{2}HE=\\dfrac{1}{2}\\cdot 60=30$ (cm).\nGọi $J$ là trung điểm của $HC$.\nXét $\\triangle HBC$ có $I$ là trung điểm của $HB$ ($HI=IB$) và $J$ là trung điểm của $HC$ nên $IJ$ là đường trung bình.\nSuy ra $IJ=\\dfrac{1}{2}BC=60$ (cm) và $IJ\\parallel BC$.\nXét $\\triangle CHE$ có $J$ là trung điểm của $CH$ và $D$ là trung điểm của $CE$ ($ED=DC$) nên $JD$ là đường trung bình.\nSuy ra $JD=\\dfrac{1}{2}HE=30$ (cm) và $JD\\parallel HE$, mà $HE\\parallel BC$ nên $JD\\parallel BC$.\nQua $J$ chỉ có một đường thẳng song song với $BC$ nên $I$, $J$, $D$ thẳng hàng và $J$ nằm giữa $I$ và $D$.\n$ID=IJ+JD=60+30=90$ (cm).\nVậy $GF=30$ cm, $HE=60$ cm, $ID=90$ cm.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015536",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)",
+  "de": "Tìm số đo $x$ trong hình vẽ sau ($EF\\parallel BC$).",
+  "dap_an": "6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $EF\\parallel BC$ nên các đoạn thẳng trên hai cạnh $AB$, $AC$ tỉ lệ với nhau theo định lí Thalès.\n**Bước 1.** Đọc hình: $E$ thuộc $AB$ với $AE=4$, $EB=8$; $F$ thuộc $AC$ với $AF=x$, $FC=12$.\n**Bước 2.** Lập hệ thức Thalès cho hai cặp đoạn thẳng tương ứng trên hai cạnh: $\\dfrac{AE}{EB}=\\dfrac{AF}{FC}$.\n**Bước 3.** Thay số rồi giải tìm $x$.\n**Phần 2. Trình bày**\nXét $\\triangle ABC$ có $E\\in AB$, $F\\in AC$ và $EF\\parallel BC$ (gt).\nTheo định lí Thalès: $\\dfrac{AE}{EB}=\\dfrac{AF}{FC}$.\nThay số: $\\dfrac{4}{8}=\\dfrac{x}{12}$.\n$x=\\dfrac{4\\cdot 12}{8}=6$.\nVậy $x=6$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015537",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)",
+  "de": "Tìm số đo $y$ trong hình vẽ sau.",
+  "dap_an": "6,8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $DE$ và $AB$ cùng vuông góc với $AC$ nên song song, rồi dùng định lí Thalès để tìm đoạn $EA$ trước khi tính $y$.\n**Bước 1.** Chỉ ra $DE\\parallel AB$ từ hai góc vuông và đọc các số đo trên hình: $CD=5$, $DB=3{,}5$, $CE=4$.\n**Bước 2.** Lập hệ thức Thalès trong tam giác $CAB$: $\\dfrac{CD}{DB}=\\dfrac{CE}{EA}$ để tính $EA$.\n**Bước 3.** Cộng đoạn $CE$ với đoạn $EA$ vừa tìm để được độ dài $y=CA$.\n**Phần 2. Trình bày**\n$DE\\perp AC$ và $BA\\perp AC$ nên $DE\\parallel AB$.\nXét $\\triangle CAB$ có $D\\in CB$, $E\\in CA$ và $DE\\parallel AB$.\nTheo định lí Thalès: $\\dfrac{CD}{DB}=\\dfrac{CE}{EA}$.\nThay số: $\\dfrac{5}{3{,}5}=\\dfrac{4}{EA}$.\n$EA=\\dfrac{4\\cdot 3{,}5}{5}=2{,}8$.\n$y=CA=CE+EA=4+2{,}8=6{,}8$.\nVậy $y=6{,}8$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015538",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Thăng Long (Tổ Tự nhiên), Hà Nội",
+  "de": "Để đo khoảng cách giữa hai điểm $A$ và $C$ (không thể đo trực tiếp). Người ta xác định các điểm như hình vẽ sao cho $AB \\parallel CD$. Sau đó đo được $IC=300$ m, $ID=450$ m, $BD=300$ m. Hỏi khoảng cách giữa hai điểm $A$ và $C$ là bao nhiêu mét?",
+  "dap_an": "200",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $CD \\parallel AB$ trong tam giác $IAB$ nên áp dụng định lí Thalès để lập tỉ lệ thức chứa đoạn cần tìm $AC$.\n**Bước 1.** Nhận ra tam giác $IAB$ có $C$ nằm trên cạnh $IA$, $D$ nằm trên cạnh $IB$ và $CD \\parallel AB$.\n**Bước 2.** Viết tỉ lệ thức Thalès cho các đoạn thẳng trên hai cạnh $IA$ và $IB$ sao cho có chứa $AC$.\n**Bước 3.** Thay các số đo đã cho vào tỉ lệ thức rồi tính $AC$.\n**Phần 2. Trình bày**\nXét $\\triangle IAB$ có:\n$C\\in IA$, $D\\in IB$ (hình vẽ);\n$CD\\parallel AB$ (gt)\nnên $\\dfrac{IC}{CA}=\\dfrac{ID}{DB}$ (định lí Thalès).\n$\\dfrac{300}{CA}=\\dfrac{450}{300}$\n$CA=\\dfrac{300 \\cdot 300}{450}=200$ (m)\nVậy khoảng cách giữa hai điểm $A$ và $C$ là $200$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015539",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Thăng Long (Tổ Tự nhiên), Hà Nội",
+  "de": "Cho hình vẽ bên. Tính khoảng cách giữa hai điểm $B$ và $C$, biết $DE=21{,}3$ m.",
+  "dap_an": "42,6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đọc kí hiệu trên hình cho biết $D$, $E$ lần lượt là trung điểm của $AB$, $AC$ nên $DE$ là đường trung bình của tam giác $ABC$.\n**Bước 1.** Đọc các gạch bằng nhau trên hình để biết $D$ và $E$ là trung điểm của hai cạnh nào.\n**Bước 2.** Gọi tên đoạn $DE$ là đường trung bình của tam giác và nhắc lại độ dài của nó so với cạnh thứ ba.\n**Bước 3.** Từ $DE$ đã biết, suy ra độ dài $BC$.\n**Phần 2. Trình bày**\nTheo hình vẽ, $AD=DB$, $AE=EC$ (gt)\nnên $D$, $E$ lần lượt là trung điểm của $AB$, $AC$.\nDo đó $DE$ là đường trung bình của $\\triangle ABC$\n(định nghĩa đường trung bình).\nSuy ra $DE=\\dfrac{1}{2}BC$\n(tính chất đường trung bình).\nSuy ra $BC=2 \\cdot DE=2 \\cdot 21{,}3=42{,}6$ (m).\nVậy khoảng cách giữa hai điểm $B$ và $C$ là $42{,}6$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015540",
+  "loai": "tu_luan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Thăng Long (Tổ Tự nhiên), Hà Nội",
+  "de": "Một người thợ trắc địa đứng ở vị trí $M$ trên cây cầu bắc qua con sông quan sát ba điểm thẳng hàng $A$, $B$, $D$ lần lượt là ba chân cột đèn trồng ở bờ sông (như hình dưới đây). Người đó nhận thấy góc nhìn đến hai điểm $A$, $D$ thì bằng góc nhìn đến hai điểm $B$, $D$. Người đó muốn ước lượng tỉ số khoảng cách từ vị trí $M$ đang đứng đến điểm $A$ và đến điểm $B$ mà không cần phải đo trực tiếp hai khoảng cách đó. Hỏi có thể ước lượng tỉ số đó được hay không? Biết $\\dfrac{AD}{BD}=\\dfrac{5}{8}$.",
+  "dap_an": "",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai góc nhìn bằng nhau nghĩa là $MD$ là tia phân giác của góc $AMB$ trong tam giác $MAB$, nên dùng tính chất đường phân giác.\n**Bước 1.** Dịch đề: $\\widehat{AMD}=\\widehat{DMB}$ với $D$ nằm trên cạnh $AB$ của tam giác $MAB$.\n**Bước 2.** Nhận ra $MD$ là đường phân giác của góc $AMB$ rồi nhắc lại tính chất đường phân giác trong tam giác.\n**Bước 3.** Viết tỉ lệ thức cho hai cạnh kề $MA$, $MB$ rồi thay tỉ số $\\dfrac{AD}{BD}$ đã cho.\n**Phần 2. Trình bày**\nXét $\\triangle MAB$ có $D\\in AB$ (gt)\nvà $\\widehat{AMD}=\\widehat{DMB}$ (gt)\nnên $MD$ là đường phân giác của $\\widehat{AMB}$.\nDo đó $\\dfrac{MA}{MB}=\\dfrac{DA}{DB}$\n(tính chất đường phân giác của tam giác).\nMà $\\dfrac{AD}{BD}=\\dfrac{5}{8}$ (gt) nên $\\dfrac{MA}{MB}=\\dfrac{5}{8}$.\nVậy ước lượng được tỉ số đó: $\\dfrac{MA}{MB}=\\dfrac{5}{8}$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015547",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+  "de": "Giữa hai điểm $A$ và $B$ là hồ nước sâu như hình vẽ. Biết $OM=20$ m; $MA=15$ m; $MN=18$ m và $3ON=4NB$. Hỏi hai địa điểm của $A$ và $B$ cách nhau bao nhiêu mét? (Làm tròn một chữ số thập phân).",
+  "dap_an": "31,5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đề không nói $MN\\parallel AB$, nhưng cho $3ON=4NB$ — đó là dấu hiệu dùng định lí Thalès đảo; có song song rồi thì tỉ số $\\dfrac{MN}{AB}$ phải tự chứng minh (hệ quả chưa có trong lý thuyết) bằng cách kẻ thêm đường song song tạo hình bình hành.\n**Bước 1.** Từ $3ON=4NB$ suy ra $\\dfrac{ON}{NB}=\\dfrac{4}{3}$; so với $\\dfrac{OM}{MA}=\\dfrac{20}{15}=\\dfrac{4}{3}$, hai tỉ số bằng nhau nên $MN\\parallel AB$ (Thalès đảo).\n**Bước 2.** Muốn tính $AB$ từ $MN$: kẻ $MK\\parallel OB$ ($K\\in AB$), chứng minh $MKBN$ là hình bình hành để có $KB=MN=18$ m.\n**Bước 3.** Định lí Thalès trong $\\triangle AOB$ với $MK\\parallel OB$ cho $\\dfrac{AK}{AB}=\\dfrac{AM}{AO}$, từ đó có $\\dfrac{KB}{AB}$.\n**Bước 4.** Biết $KB$ và tỉ số $\\dfrac{KB}{AB}$ thì tính được $AB$.\n**Phần 2. Trình bày**\n$3ON=4NB$ (gt)\nnên $\\dfrac{ON}{NB}=\\dfrac{4}{3}$.\n$\\dfrac{OM}{MA}=\\dfrac{20}{15}=\\dfrac{4}{3}$ (gt).\nXét $\\triangle OAB$ có:\n$M\\in OA$, $N\\in OB$;\n$\\dfrac{OM}{MA}=\\dfrac{ON}{NB}\\left(=\\dfrac{4}{3}\\right)$ (cmt)\nnên $MN\\parallel AB$ (định lí Thalès đảo).\n$OA=OM+MA=20+15=35$ (m).\nQua $M$ kẻ $MK\\parallel OB$ ($K\\in AB$).\nXét tứ giác $MKBN$ có:\n$MK\\parallel NB$ (vì $MK\\parallel OB$);\n$MN\\parallel KB$ (vì $MN\\parallel AB$, cmt)\nnên $MKBN$ là hình bình hành (định nghĩa).\nSuy ra $KB=MN=18$ m (tính chất hình bình hành).\nXét $\\triangle AOB$ có $MK\\parallel OB$ (cách vẽ)\nnên $\\dfrac{AK}{AB}=\\dfrac{AM}{AO}$ (định lí Thalès).\nDo đó $\\dfrac{AK}{AB}=\\dfrac{15}{35}=\\dfrac{3}{7}$.\nSuy ra $\\dfrac{KB}{AB}=1-\\dfrac{3}{7}=\\dfrac{4}{7}$.\n$AB=18\\cdot\\dfrac{7}{4}=31{,}5$ (m).\nVậy hai địa điểm $A$ và $B$ cách nhau $31{,}5$ m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015548",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+  "de": "Để đo chiều cao $AC$ của một cột cờ, người ta cắm một cái cọc $ED$ có chiều cao $2$m, vuông góc với mặt đất. Đặt vị trí quan sát tại $B$, biết khoảng cách $BE$ là $1{,}5$m và khoảng cách $AB$ là $9$m. Tính chiều cao $AC$ của cột cờ.",
+  "dap_an": "12",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cọc $ED$ và cột cờ $AC$ cùng vuông góc với mặt đất nên song song nhau, từ đó các cạnh của hai tam giác $BED$ và $BAC$ có tỉ lệ.\n**Bước 1.** Nhận ra $ED\\parallel AC$ vì cùng vuông góc với đường thẳng $AB$ (mặt đất), nên $ED$ cắt hai cạnh của tam giác $BAC$ và song song với cạnh thứ ba.\n**Bước 2.** Viết tỉ số $\\dfrac{BE}{BA}=\\dfrac{ED}{AC}$ nhờ hệ quả của định lí Thalès; hệ quả này phải tự chứng minh bằng cách kẻ thêm đường song song và dùng hình bình hành.\n**Bước 3.** Thay các độ dài đã cho vào tỉ lệ thức rồi tính $AC$ bằng cách nhân chéo.\n**Phần 2. Trình bày**\nVì $ED\\perp AB$ (gt) và $AC\\perp AB$ (gt)\nnên $ED\\parallel AC$ (cùng vuông góc $AB$).\nKẻ $DF\\parallel AB$ ($F\\in AC$).\nTứ giác $AEDF$ có $ED\\parallel AF$ (cmt), $DF\\parallel AE$ (cách vẽ)\nnên $AEDF$ là hình bình hành (định nghĩa),\nsuy ra $AF=ED$ (tính chất hình bình hành).\nXét $\\triangle BAC$ có $ED\\parallel AC$ (cmt)\nnên $\\dfrac{BE}{BA}=\\dfrac{BD}{BC}$ (định lí Thalès). (1)\nXét $\\triangle CAB$ có $DF\\parallel AB$ (cách vẽ)\nnên $\\dfrac{CF}{CA}=\\dfrac{CD}{CB}$ (định lí Thalès).\nSuy ra $\\dfrac{AF}{AC}=1-\\dfrac{CF}{CA}=1-\\dfrac{CD}{CB}=\\dfrac{BD}{BC}$. (2)\nTừ (1) và (2): $\\dfrac{BE}{BA}=\\dfrac{AF}{AC}=\\dfrac{ED}{AC}$.\nThay số: $\\dfrac{1{,}5}{9}=\\dfrac{2}{AC}$\nnên $AC=\\dfrac{2 \\cdot 9}{1{,}5}=12$ (m).\nVậy chiều cao cột cờ là $12$m.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015549",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+  "de": "Người ta dùng máy ảnh để chụp vật $AB$ cao $120$cm (như hình vẽ). Sau khi tráng phim thấy ảnh cao $3$cm. Biết khoảng cách từ phim đến vật kính của máy ảnh lúc chụp là $5$cm. Hỏi vật $AB$ được đặt cách vật kính máy ảnh là bao nhiêu mét?",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vật $AB$ và ảnh $A'B'$ cùng vuông góc với trục $BB'$ nên song song nhau, hai tia nối đầu vật với đầu ảnh cắt nhau tại tâm vật kính $O$ tạo hai tam giác có cạnh tương ứng tỉ lệ.\n**Bước 1.** Nhận ra $AB\\parallel A'B'$ vì cùng vuông góc với $BB'$, còn $O$ là giao điểm của $AA'$ và $BB'$ nằm giữa hai điểm của mỗi đường.\n**Bước 2.** Lập tỉ lệ $\\dfrac{OB}{OB'}=\\dfrac{AB}{A'B'}$ nhờ tính chất của hai đoạn thẳng song song bị hai đường thẳng cắt nhau; tính chất này phải tự chứng minh bằng đối xứng qua $O$ và hình bình hành.\n**Bước 3.** Thay $AB$, $A'B'$, $OB'$ vào tỉ lệ để tính $OB$ theo xentimét.\n**Bước 4.** Đổi kết quả từ xentimét sang mét theo yêu cầu của đề.\n**Phần 2. Trình bày**\nTa có $AB\\perp BB'$ (gt), $A'B'\\perp BB'$ (gt)\nnên $AB\\parallel A'B'$ (cùng vuông góc $BB'$).\n$O$ là giao điểm của $AA'$ và $BB'$,\nnằm giữa $A$ và $A'$, nằm giữa $B$ và $B'$ (hình vẽ).\nBổ đề 1: cho $\\triangle XYZ$, $P\\in XY$, $Q\\in XZ$, $PQ\\parallel YZ$. Khi đó $\\dfrac{XP}{XY}=\\dfrac{PQ}{YZ}$.\nChứng minh: kẻ $PR\\parallel XZ$ ($R\\in YZ$).\nXét $\\triangle YXZ$ có $PR\\parallel XZ$\nnên $\\dfrac{YP}{YX}=\\dfrac{YR}{YZ}$ (định lí Thalès).\nTứ giác $PQZR$ có $PQ\\parallel RZ$ (gt), $PR\\parallel QZ$ (cách vẽ)\nnên $PQZR$ là hình bình hành (định nghĩa),\nsuy ra $PQ=RZ$ (tính chất hình bình hành).\nDo đó $\\dfrac{XP}{XY}=1-\\dfrac{YP}{YX}=1-\\dfrac{YR}{YZ}=\\dfrac{RZ}{YZ}=\\dfrac{PQ}{YZ}$.\nGọi $K$, $L$ lần lượt là điểm đối xứng của $B'$, $A'$ qua $O$.\nKhi đó $K$ nằm trên tia $OB$, $L$ nằm trên tia $OA$ và $OK=OB'$, $OL=OA'$.\nTứ giác $A'B'LK$ có hai đường chéo $A'L$, $B'K$\ncắt nhau tại trung điểm $O$ của mỗi đường (cách lấy $K$, $L$)\nnên $A'B'LK$ là hình bình hành (dấu hiệu nhận biết),\nsuy ra $KL\\parallel A'B'$ và $KL=A'B'$ (tính chất hình bình hành).\nMà $A'B'\\parallel AB$ (cmt) nên $KL\\parallel AB$.\nXét $\\triangle OAB$ có $K\\in OB$, $L\\in OA$, $KL\\parallel AB$ (cmt)\nnên $\\dfrac{OK}{OB}=\\dfrac{KL}{AB}$ (bổ đề 1),\ntức là $\\dfrac{OB'}{OB}=\\dfrac{A'B'}{AB}$.\nThay số: $\\dfrac{5}{OB}=\\dfrac{3}{120}$\nnên $OB=\\dfrac{5 \\cdot 120}{3}=200$ (cm) $=2$ (m).\nVậy vật $AB$ được đặt cách vật kính máy ảnh $2$ mét.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "HHC015550",
+  "loai": "tra_loi_ngan",
+  "nguon": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+  "de": "Một nhóm các bạn học sinh lớp 8 đã thực hành đo chiều cao $AB$ của một bức tường như sau: Dùng một cái cọc $CD$ đặt cố định vuông góc với mặt đất, với $CD=3$m và $CA=5$m. Sau đó, các bạn đã phối hợp để tìm được điểm $E$ trên mặt đất là giao điểm của hai tia $BD$, $AC$ và đo được $CE=2{,}5$m (Hình vẽ bên).\nTính chiều cao $AB$ của bức tường. (Học sinh không cần vẽ lại hình).",
+  "dap_an": "9",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cọc $CD$ và tường $AB$ cùng vuông góc với mặt đất nên song song nhau, tam giác $ECD$ và tam giác $EAB$ có các cạnh tỉ lệ.\n**Bước 1.** Nhận ra $CD\\parallel AB$ vì cùng vuông góc với đường thẳng $EA$ (mặt đất), nên $CD$ cắt hai cạnh $EA$, $EB$ của tam giác $EAB$.\n**Bước 2.** Tính $EA$ bằng cách cộng $EC$ với $CA$ vì $C$ nằm giữa $E$ và $A$.\n**Bước 3.** Viết tỉ số $\\dfrac{EC}{EA}=\\dfrac{CD}{AB}$ nhờ hệ quả của định lí Thalès (tự chứng minh) rồi thay số.\n**Bước 4.** Nhân chéo hai vế của tỉ lệ thức rồi chia để tìm độ dài $AB$ theo mét.\n**Phần 2. Trình bày**\nVì $CD\\perp EA$ (gt) và $AB\\perp EA$ (hình vẽ)\nnên $CD\\parallel AB$ (cùng vuông góc $EA$).\nTa có $EA=EC+CA=2{,}5+5=7{,}5$ (m).\nBổ đề: cho $\\triangle XYZ$, $P\\in XY$, $Q\\in XZ$, $PQ\\parallel YZ$. Khi đó $\\dfrac{XP}{XY}=\\dfrac{PQ}{YZ}$.\nChứng minh: kẻ $PR\\parallel XZ$ ($R\\in YZ$).\nXét $\\triangle YXZ$ có $PR\\parallel XZ$\nnên $\\dfrac{YP}{YX}=\\dfrac{YR}{YZ}$ (định lí Thalès).\nTứ giác $PQZR$ có $PQ\\parallel RZ$ (gt), $PR\\parallel QZ$ (cách vẽ)\nnên $PQZR$ là hình bình hành (định nghĩa),\nsuy ra $PQ=RZ$ (tính chất hình bình hành).\nDo đó $\\dfrac{XP}{XY}=1-\\dfrac{YP}{YX}=1-\\dfrac{YR}{YZ}=\\dfrac{RZ}{YZ}=\\dfrac{PQ}{YZ}$.\nXét $\\triangle EAB$ có $C\\in EA$, $D\\in EB$, $CD\\parallel AB$ (cmt)\nnên $\\dfrac{EC}{EA}=\\dfrac{CD}{AB}$ (bổ đề).\nThay số: $\\dfrac{2{,}5}{7{,}5}=\\dfrac{3}{AB}$\nnên $AB=\\dfrac{3 \\cdot 7{,}5}{2{,}5}=9$ (m).\nVậy bức tường cao $9$m.",
+  "co_hinh": true
+ }
+]

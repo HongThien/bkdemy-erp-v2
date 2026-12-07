@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T1080000002111",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm hiệu hai bình phương rồi đặt nhân tử chung 2x+y."
+ },
+ {
+  "ma_cau": "T108000000213",
+  "dang_bai_id": "NDB00975",
+  "chac": "cao",
+  "ly_do": "Đưa về (x+1)^2=4, dạng không phải bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001078",
+  "dang_bai_id": "NDB03874",
+  "chac": "cao",
+  "ly_do": "Đọc toạ độ điểm trên mặt phẳng Oxy."
+ },
+ {
+  "ma_cau": "T1080000001526",
+  "dang_bai_id": "NDB00976",
+  "chac": "cao",
+  "ly_do": "Nhóm hai cặp hạng tử, đặt nhân tử chung x-2."
+ },
+ {
+  "ma_cau": "T1080000001414",
+  "dang_bai_id": "NDB00971",
+  "chac": "cao",
+  "ly_do": "Viết thành bình phương một hiệu rồi thay x=-75."
+ },
+ {
+  "ma_cau": "T1080000002141",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ quạt, tính sản lượng từ phần trăm."
+ },
+ {
+  "ma_cau": "T1080000001954",
+  "dang_bai_id": "NDB00675",
+  "chac": "cao",
+  "ly_do": "Nhân đa thức với đa thức ba hạng tử."
+ },
+ {
+  "ma_cau": "T1080000001355",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung x+3 rồi tìm x."
+ },
+ {
+  "ma_cau": "T1080000001215",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Hiệu hai bình phương, đặt nhân tử chung x-2, tìm x."
+ },
+ {
+  "ma_cau": "T1080000003019",
+  "dang_bai_id": "NDB00982",
+  "chac": "cao",
+  "ly_do": "Nhẩm nghiệm nguyên của đa thức bậc ba, tìm x."
+ },
+ {
+  "ma_cau": "T1080000001307",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "Triệt tiêu x^2, còn phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001845",
+  "dang_bai_id": "NDB00475",
+  "chac": "cao",
+  "ly_do": "Tam thức bậc hai hệ số x^2 bằng 1, tách hạng tử."
+ },
+ {
+  "ma_cau": "T1080000001614",
+  "dang_bai_id": "NDB00974",
+  "chac": "cao",
+  "ly_do": "Khai triển hằng đẳng thức, x^2 triệt tiêu, còn bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000002238",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Rút gọn biểu thức phân thức nhiều phép tính, mẫu chung x^3-1."
+ },
+ {
+  "ma_cau": "T108000000262",
+  "dang_bai_id": "NDB00692",
+  "chac": "cao",
+  "ly_do": "Đẳng thức đúng là tích tổng và hiệu bằng hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001718",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm 2x^2-2(y-1)^2 rồi hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001338",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Biểu thị số sản phẩm một ngày bằng phân thức 100/x."
+ },
+ {
+  "ma_cau": "T1080000002015",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm 3x-3y và x^2-y^2, hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001808",
+  "dang_bai_id": "NDB00983",
+  "chac": "cao",
+  "ly_do": "Tích bốn nhân tử, ghép cặp đặt ẩn phụ rồi tìm x."
+ },
+ {
+  "ma_cau": "T1080000001404",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm rồi dùng hiệu hai bình phương x^2-4."
+ },
+ {
+  "ma_cau": "T1080000001188",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Chia hai phân thức bằng nhân nghịch đảo."
+ },
+ {
+  "ma_cau": "T1080000002475",
+  "dang_bai_id": "NDB01423",
+  "chac": "vua",
+  "ly_do": "Cho x+y+z=0 chứng minh đẳng thức bậc năm; dạng thiếu mô tả."
+ },
+ {
+  "ma_cau": "T1080000001273",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Đặt x chung rồi hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T108000000445",
+  "dang_bai_id": "NDB00699",
+  "chac": "vua",
+  "ly_do": "Tổng các bình phương bằng 0 rồi tính giá trị; còn hợp NDB00698."
+ },
+ {
+  "ma_cau": "T1080000001629",
+  "dang_bai_id": "NDB01356",
+  "chac": "vua",
+  "ly_do": "Diện tích hình chữ nhật lớn nhất, có hình, dạng thiếu lý thuyết."
+ },
+ {
+  "ma_cau": "T1080000002049",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: So sánh, nhận xét hai biểu đồ cùng dữ liệu (biểu đồ gây hiểu lầm)."
+ },
+ {
+  "ma_cau": "T1080000002347",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tính a+b từ hai phương trình bậc ba bằng đặt ẩn phụ."
+ },
+ {
+  "ma_cau": "T1080000002052",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ tìm thị trường chính, tính từ tỉ lệ."
+ },
+ {
+  "ma_cau": "T1080000001448",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "Nhân đa thức rồi thu gọn biểu thức một biến."
+ },
+ {
+  "ma_cau": "T1080000002382",
+  "dang_bai_id": "NDB00466",
+  "chac": "vua",
+  "ly_do": "Cho tổng nghịch đảo và a+b+c=abc, chứng minh; dạng thiếu lý thuyết."
+ },
+ {
+  "ma_cau": "T1080000001282",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung là đơn thức 4x."
+ },
+ {
+  "ma_cau": "T1080000002047",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đổi phần trăm trên biểu đồ quạt ra số học sinh để đối chiếu."
+ },
+ {
+  "ma_cau": "T1080000001460",
+  "dang_bai_id": "NDB00678",
+  "chac": "cao",
+  "ly_do": "Chia đa thức một biến cho x-5."
+ },
+ {
+  "ma_cau": "T1080000002132",
+  "dang_bai_id": "NDB00692",
+  "chac": "cao",
+  "ly_do": "Viết x^2-4 thành tích bằng hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000002444",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "Nhân phá ngoặc rồi thu gọn biểu thức nhiều biến."
+ },
+ {
+  "ma_cau": "T1080000002082",
+  "dang_bai_id": "NDB00673",
+  "chac": "vua",
+  "ly_do": "Thu gọn đơn thức nhiều thừa số rồi tìm bậc và hệ số; còn hợp NDB00665."
+ },
+ {
+  "ma_cau": "T1080000002091",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Rút gọn bằng hằng đẳng thức hai bình phương và hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T108000000215",
+  "dang_bai_id": "NDB00468",
+  "chac": "vua",
+  "ly_do": "Từ a+b+c=0 và ab+bc+ca=0 suy ra a=b=c=0; dạng thiếu lý thuyết."
+ },
+ {
+  "ma_cau": "T1080000001240",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Rút gọn dùng hằng đẳng thức cùng chia đa thức cho đơn thức."
+ },
+ {
+  "ma_cau": "T1080000002201",
+  "dang_bai_id": "NDB03842",
+  "chac": "cao",
+  "ly_do": "Phân thức bằng phân thức nhờ nhân cả tử và mẫu cho cùng số."
+ },
+ {
+  "ma_cau": "T1080000001893",
+  "dang_bai_id": "NDB00978",
+  "chac": "vua",
+  "ly_do": "Tách 4x^2=5x^2-x^2 để nhóm với x^2 biến mới; còn hợp NDB00475."
+ },
+ {
+  "ma_cau": "T108000000660",
+  "dang_bai_id": "NDB00699",
+  "chac": "vua",
+  "ly_do": "Tổng các bình phương bằng 0 rồi tính giá trị; còn hợp NDB00698."
+ },
+ {
+  "ma_cau": "T1080000001900",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Nhóm đặt nhân tử chung x-2018 rồi tìm x."
+ },
+ {
+  "ma_cau": "T1080000002211",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "Chia đa thức cho đơn thức."
+ },
+ {
+  "ma_cau": "T1080000001989",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Rút gọn biểu thức dùng hằng đẳng thức lập phương một hiệu."
+ },
+ {
+  "ma_cau": "T1080000002477",
+  "dang_bai_id": "NDB00466",
+  "chac": "vua",
+  "ly_do": "Cho tổng nghịch đảo và x+y+z=xyz tính tổng bình phương nghịch đảo."
+ },
+ {
+  "ma_cau": "T1080000002043",
+  "dang_bai_id": "NDB03869",
+  "chac": "vua",
+  "ly_do": "Lãi kép hai năm tìm lãi suất, dạng lãi suất đơn gần nhất."
+ },
+ {
+  "ma_cau": "T1080000002026",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "Bỏ ngoặc rút về phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001370",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Biểu thị thời gian bằng phân thức theo x."
+ },
+ {
+  "ma_cau": "T1080000002068",
+  "dang_bai_id": "NDB00468",
+  "chac": "vua",
+  "ly_do": "Cho a+b+c và a^2+b^2+c^2 suy ra a=b=c; dạng thiếu lý thuyết."
+ },
+ {
+  "ma_cau": "T1080000001685",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Rút gọn dùng hằng đẳng thức lập phương và nhân đa thức."
+ },
+ {
+  "ma_cau": "T1080000001705",
+  "dang_bai_id": "NDB01424",
+  "chac": "vua",
+  "ly_do": "Cho x+y và xy tính x^4+y^4; dạng thiếu lý thuyết."
+ },
+ {
+  "ma_cau": "T1080000002411",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung là đa thức y-1."
+ },
+ {
+  "ma_cau": "T1080000003088",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Cho điều kiện biểu thức phân thức, tính biểu thức cùng mẫu."
+ },
+ {
+  "ma_cau": "T1080000002447",
+  "dang_bai_id": "NDB00976",
+  "chac": "cao",
+  "ly_do": "Nhóm hạng tử đặt nhân tử chung x-6."
+ },
+ {
+  "ma_cau": "T1080000002337",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Nhóm đặt nhân tử chung x+3 rồi tìm x."
+ },
+ {
+  "ma_cau": "T1080000001360",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung 3x rồi tìm x."
+ },
+ {
+  "ma_cau": "T1080000001446",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "Nhân đơn thức với đa thức."
+ },
+ {
+  "ma_cau": "T1080000001651",
+  "dang_bai_id": "NDB00476",
+  "chac": "cao",
+  "ly_do": "Tam thức bậc hai hệ số x^2 khác 1, tách hạng tử."
+ },
+ {
+  "ma_cau": "T1080000002342",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Hiệu hai lập phương, đặt nhân tử chung x-2 rồi tìm x."
+ },
+ {
+  "ma_cau": "T1080000001711",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung là đơn thức 5x."
+ },
+ {
+  "ma_cau": "T1080000001676",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Rút gọn bằng hằng đẳng thức bình phương và hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000002107",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung là đa thức x-3y."
+ },
+ {
+  "ma_cau": "T1080000001101",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Chọn biểu đồ cột kép thích hợp rồi vẽ từ bảng."
+ },
+ {
+  "ma_cau": "T108000000250",
+  "dang_bai_id": "NDB00695",
+  "chac": "vua",
+  "ly_do": "Ba ý: giá trị, chứng minh rút gọn, GTLN tam thức bậc hai."
+ },
+ {
+  "ma_cau": "T1080000002367",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm ba hạng tử thành bình phương rồi hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000002053",
+  "dang_bai_id": "NDB01427",
+  "chac": "vua",
+  "ly_do": "Tìm cặp số nguyên từ tích bằng số; dạng thiếu mô tả."
+ },
+ {
+  "ma_cau": "T1080000001189",
+  "dang_bai_id": "NDB03850",
+  "chac": "vua",
+  "ly_do": "Nhiều ý: tính giá trị, rút gọn, tìm x nguyên để P nguyên."
+ },
+ {
+  "ma_cau": "T1080000001254",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "Biểu đồ kết hợp cột và đường không thấy hình, có ý mở."
+ },
+ {
+  "ma_cau": "T1080000001635",
+  "dang_bai_id": "NDB00971",
+  "chac": "cao",
+  "ly_do": "Nhận bình phương một hiệu rồi thay x,y tính giá trị."
+ }
+]

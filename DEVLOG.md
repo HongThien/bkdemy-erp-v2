@@ -83317,3 +83317,12 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
   KHÔNG ghi: 21 câu mức cao vào 3 bài Thẳng hàng (luật 23/11 phải tách bài–ý trước) · HHC015111 (Opus lệch 104↔103) · HHC021165, HHC015145 (trùng đề) — vẫn ở `HH07000000`.
   Đọc lại CKI K7: Đại gán 758 → 871 câu, đề xuất cao 0, vừa 83, thiếu dạng 56 · Hình ở bài 46 → 143, còn chờ 130.
 - **Sai đã bắt khi chạy thử:** script bỏ qua câu gốc đã có thẻ ý ⇒ lệch 95/97 ⇒ thêm bước dời thẻ ý.
+
+### 07/12 — K8 cuối kì 1: phân dạng lượt cũ 82% ⇒ đổi sang SỔ PHÂN DẠNG (Thùy: "phí token mà đéo hiệu quả" → "Viết sổ K8")
+- **Lượt cũ (B3 thường, chưa ghi DB):** 1.458 câu Đại đề thi + đề cương CKI K8 (`b3/k8-ck0712m/`, mẫu người 51 câu ở `b3/_mau/k8-ck0712m.json`) — 23 lô × 8 trạm Sonnet, mỗi trạm đọc `dich.md` 303 KB ⇒ ~1,8 triệu token; kết quả cao 1160 · vừa 278 · trống 20; **mẫu mức cao đúng 42/51 = 82%** (< 97%) ⇒ KHÔNG gán thẳng. Hình 254 câu (`hinh/lo/k8-ck0712/`): cao 175 · vừa 26 · trống 53, chưa ghi. `b3/k8-ck0712/` = lượt xuất đầu mẫu 0, bỏ, không dùng (chưa xoá).
+- **Sai gốc:** trạm đọc nguyên bản đồ (85% là lý thuyết + ví dụ), không trạm nào đọc hết, mỗi trạm tự hiểu ranh giới một kiểu.
+- **Cách mới (Thùy):** (1) gán CHỦ ĐỀ trước; (2) bản đồ chỉ đọc trọn MỘT lần ⇒ SỔ PHÂN DẠNG mỗi chủ đề (mục A nhận biết chủ đề · B dấu hiệu từng dạng · C ranh giới đề xuất chờ chốt · D kiểu bài chưa có dạng); trạm chỉ đọc mục A mọi sổ + mục B của một sổ.
+- **Đã làm:** `scripts/kho/so-phan-dang/` — `nguon.mjs` (tách bản đồ theo chủ đề + `van-tay.json` md5 để biết sổ cũ khi bản đồ đổi) · `cau-mau.mjs` (câu thật của lượt cũ làm chứng) · `kiem.mjs` (đủ dạng, đúng thứ tự, vân tay) · `html.mjs` (trang duyệt). 8 sổ ở `kho-rules/dai/so-phan-dang/k8/NCD*.md` do 5 trạm Opus viết theo `brief-viet-so.md`; `kiem.mjs 8` ✔ cả 8 (150/150 dạng).
+- **Số:** sổ 101 KB / nguồn 328 KB (31%) — mục tiêu 15% trong brief không thực tế (chỉ riêng mục B đã ~25%). Trạm bước 2 đọc 7–20 KB thay 303 KB.
+- **Mâu thuẫn giữa các sổ:** "tìm x" xuyên 4 chủ đề — các trạm viết sổ xử khác nhau 4 chỗ ⇒ `so-phan-dang/k8/_mau-thuan.md`, đặt đầu trang duyệt.
+- **Chờ Thùy:** trang `kho-rules/dai/k8-so-phan-dang-duyet.html` — 60 ranh giới + 18 kiểu bài chưa có dạng. Chốt xong ⇒ sửa sổ cho khớp, rồi mới chạy lại 1.458 câu theo 2 bước. Chưa sửa spec (A3 / §3.4), chưa ghi DB, chưa sửa bản đồ.

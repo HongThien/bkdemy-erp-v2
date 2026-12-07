@@ -1,0 +1,374 @@
+[
+ {
+  "ma_cau": "HHC015659",
+  "ma_bai": "HH00060",
+  "chac": "cao",
+  "ly_do": "Phát biểu sai về hình thang cân: hai cạnh bên bằng nhau chưa đủ."
+ },
+ {
+  "ma_cau": "HHC015660",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: diện tích xung quanh hình chóp tứ giác đều."
+ },
+ {
+  "ma_cau": "HHC015661",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015663",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015664",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "HM song song AC, lập tỉ lệ thức Thalès."
+ },
+ {
+  "ma_cau": "HHC015665",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "D, E là trung điểm nên DE bằng nửa AC."
+ },
+ {
+  "ma_cau": "HHC015666",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "MK là phân giác nên EK/KF = ME/MF."
+ },
+ {
+  "ma_cau": "HHC015671",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "P, Q là trung điểm nên PQ là đường trung bình, DE=2PQ."
+ },
+ {
+  "ma_cau": "HHC015672",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Tia nắng song song nên NM song song BC, dùng Thalès tính chiều cao cây."
+ },
+ {
+  "ma_cau": "HHC015673",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "D trung điểm AB và DE song song BC nên DE là đường trung bình."
+ },
+ {
+  "ma_cau": "HHC015674",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "A, B là trung điểm MC, MD nên AB bằng nửa CD."
+ },
+ {
+  "ma_cau": "HHC015676",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "PQ song song DE, lập tỉ lệ Thalès để tìm x."
+ },
+ {
+  "ma_cau": "HHC015677",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "Thalès hai lần rồi Thalès đảo để chứng minh MP song song AC."
+ },
+ {
+  "ma_cau": "HHC015678",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "AD là phân giác nên x/y = AB/AC."
+ },
+ {
+  "ma_cau": "HHC015682",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: diện tích xung quanh hình chóp tam giác đều."
+ },
+ {
+  "ma_cau": "HHC015683",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore đảo."
+ },
+ {
+  "ma_cau": "HHC015684",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: định lí Pythagore."
+ },
+ {
+  "ma_cau": "HHC015685",
+  "ma_bai": "HH00058",
+  "chac": "cao",
+  "ly_do": "Tổng bốn góc của tứ giác bằng 360 độ."
+ },
+ {
+  "ma_cau": "HHC015686",
+  "ma_bai": "HH00062",
+  "chac": "vua",
+  "ly_do": "Bốn khẳng định rải hình bình hành, thang, chữ nhật; đáp án cần tính chất hình chữ nhật."
+ },
+ {
+  "ma_cau": "HHC015687",
+  "ma_bai": "HH00062",
+  "chac": "cao",
+  "ly_do": "Hình bình hành có hai đường chéo bằng nhau là hình chữ nhật."
+ },
+ {
+  "ma_cau": "HHC015688",
+  "ma_bai": "HH00183",
+  "chac": "vua",
+  "ly_do": "Nhận biết tứ giác là hình gì ở sáu hình; cũng hợp HH00062 hoặc HH00063."
+ },
+ {
+  "ma_cau": "HHC015701",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: diện tích xung quanh hình chóp tam giác đều."
+ },
+ {
+  "ma_cau": "HHC015702",
+  "ma_bai": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC HÌNH PHẲNG HK1: diện tích xung quanh hình chóp tứ giác đều."
+ },
+ {
+  "ma_cau": "HHC015703",
+  "ma_bai": "HH00064",
+  "chac": "cao",
+  "ly_do": "Phương án không đủ kết luận hình vuông: hình bình hành có hai đường chéo bằng nhau."
+ },
+ {
+  "ma_cau": "HHC015704",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "DE song song BC, các tỉ lệ thức theo định lí Thalès."
+ },
+ {
+  "ma_cau": "HHC015705",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "MN song song BC, AM/MB = AN/NC."
+ },
+ {
+  "ma_cau": "HHC015706",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "Đáp án đúng là chiều đảo của tính chất đường trung bình."
+ },
+ {
+  "ma_cau": "HHC015707",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "Ba cạnh của tam giác MNP là ba đường trung bình của tam giác ABC."
+ },
+ {
+  "ma_cau": "HHC015708",
+  "ma_bai": "HH00144",
+  "chac": "vua",
+  "ly_do": "Đề in DE song song BC sai (hình là DE song song AB); lời giải dùng phân giác và Thalès."
+ },
+ {
+  "ma_cau": "HHC015709",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "NE là phân giác nên EM/EP = NM/NP."
+ },
+ {
+  "ma_cau": "HHC015710",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "D, E là trung điểm nên DE bằng nửa BC."
+ },
+ {
+  "ma_cau": "HHC015711",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "K trung điểm EH, DK song song GH nên DK là đường trung bình."
+ },
+ {
+  "ma_cau": "HHC021055",
+  "ma_bai": "HH00064",
+  "chac": "vua",
+  "ly_do": "Phương án sai về hình thang; các phương án đúng cần hình chữ nhật, hình vuông."
+ },
+ {
+  "ma_cau": "HHC021056",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "HM song song AC, lập tỉ lệ thức Thalès."
+ },
+ {
+  "ma_cau": "HHC021057",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "D, E là trung điểm nên DE bằng nửa AC."
+ },
+ {
+  "ma_cau": "HHC021058",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "MK là phân giác nên KE/KF = ME/MF."
+ },
+ {
+  "ma_cau": "HHC021059",
+  "ma_bai": "HH00184",
+  "chac": "cao",
+  "ly_do": "Ý cuối tìm vị trí M, N để ANCM là hình thoi."
+ },
+ {
+  "ma_cau": "HHC021060",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "P, Q là trung điểm nên PQ là đường trung bình, DE=2PQ."
+ },
+ {
+  "ma_cau": "HHC021085",
+  "ma_bai": "HH00058",
+  "chac": "cao",
+  "ly_do": "Tổng bốn góc của tứ giác bằng 360 độ."
+ },
+ {
+  "ma_cau": "HHC021086",
+  "ma_bai": "HH00060",
+  "chac": "cao",
+  "ly_do": "Hình thang cân có hai góc kề một đáy bằng nhau."
+ },
+ {
+  "ma_cau": "HHC021087",
+  "ma_bai": "HH00061",
+  "chac": "cao",
+  "ly_do": "Dấu hiệu nhận biết hình bình hành; phương án sai về hình thang."
+ },
+ {
+  "ma_cau": "HHC021088",
+  "ma_bai": "HH00062",
+  "chac": "cao",
+  "ly_do": "Hình bình hành có một góc vuông là hình chữ nhật."
+ },
+ {
+  "ma_cau": "HHC021089",
+  "ma_bai": "HH00062",
+  "chac": "cao",
+  "ly_do": "Định nghĩa hình chữ nhật: tứ giác có bốn góc vuông."
+ },
+ {
+  "ma_cau": "HHC021090",
+  "ma_bai": "HH00062",
+  "chac": "cao",
+  "ly_do": "Tính chất đường chéo hình chữ nhật, OA=OB."
+ },
+ {
+  "ma_cau": "HHC021091",
+  "ma_bai": "HH00063",
+  "chac": "cao",
+  "ly_do": "Dấu hiệu nhận biết hình thoi; phương án sai là đường chéo bằng nhau."
+ },
+ {
+  "ma_cau": "HHC021092",
+  "ma_bai": "HH00064",
+  "chac": "cao",
+  "ly_do": "Hình thoi có thêm một góc vuông (hai cạnh kề vuông góc) là hình vuông."
+ },
+ {
+  "ma_cau": "HHC021093",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "DE song song AC cùng vuông góc AB, tỉ lệ thức Thalès."
+ },
+ {
+  "ma_cau": "HHC021094",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "DE song song BC, Thalès để tính AC."
+ },
+ {
+  "ma_cau": "HHC021095",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "DE song song AC, kẻ hình bình hành rồi Thalès tính DE."
+ },
+ {
+  "ma_cau": "HHC021096",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "Định nghĩa đường trung bình, tam giác có ba đường."
+ },
+ {
+  "ma_cau": "HHC021097",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "Ba cạnh tam giác MNP là đường trung bình, chu vi bằng nửa."
+ },
+ {
+  "ma_cau": "HHC021098",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "Đường trung bình trong tam giác BCD rồi tam giác AMN để tính ID."
+ },
+ {
+  "ma_cau": "HHC021099",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "MN song song BC, AM/MB = AN/NC."
+ },
+ {
+  "ma_cau": "HHC021100",
+  "ma_bai": "HH00142",
+  "chac": "cao",
+  "ly_do": "EF song song NP cùng vuông góc MN, Thalès tính MN."
+ },
+ {
+  "ma_cau": "HHC021101",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "M, N là trung điểm nên MN bằng nửa BC."
+ },
+ {
+  "ma_cau": "HHC021102",
+  "ma_bai": "HH00143",
+  "chac": "cao",
+  "ly_do": "M, N là trung điểm nên BC=2MN."
+ },
+ {
+  "ma_cau": "HHC021103",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "AD là phân giác nên DB/DC = AB/AC."
+ },
+ {
+  "ma_cau": "HHC021104",
+  "ma_bai": "HH00144",
+  "chac": "cao",
+  "ly_do": "IL là phân giác nên LK/LJ = IK/IJ."
+ },
+ {
+  "ma_cau": "HHC021105",
+  "ma_bai": "HH00176",
+  "chac": "cao",
+  "ly_do": "Ý cuối chứng minh hệ thức DC=3DK."
+ },
+ {
+  "ma_cau": "HHC021106",
+  "ma_bai": "HH00176",
+  "chac": "vua",
+  "ly_do": "Ý cuối chứng minh hai đoạn thẳng bằng nhau DK=CF; cũng hợp HH00187."
+ },
+ {
+  "ma_cau": "HHC021107",
+  "ma_bai": "HH00185",
+  "chac": "cao",
+  "ly_do": "Ý cuối chứng minh M là trung điểm của BE."
+ },
+ {
+  "ma_cau": "HHC021108",
+  "ma_bai": "HH00185",
+  "chac": "cao",
+  "ly_do": "Ý cuối chứng minh I là trung điểm của MN."
+ }
+]

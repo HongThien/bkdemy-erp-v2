@@ -1,0 +1,65 @@
+[
+ {
+  "ma_cau": "T1080000001060",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x}{x+3}$ và $B=\\dfrac{3x^2+9}{x^2-9}-\\dfrac{2x}{x-3}$ với $x\\neq3$, $x\\neq-3$.\na) Tính giá trị của biểu thức $A$ khi $x=12$.\nb) Rút gọn biểu thức $B$.\nc) Tìm các giá trị nguyên của $x$ để biểu thức $T=A-B$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ý b cần phân tích mẫu $x^2-9$ để tìm mẫu chung, sau khi rút gọn thì $T$ chỉ còn một phân thức có tử là hằng số; ý c trở thành tìm ước của hằng số đó.\n**Bước 1.** Ý a: kiểm tra $x=12$ có thoả điều kiện $x\\neq3$, $x\\neq-3$ rồi thay vào $A$ và rút gọn phân số.\n**Bước 2.** Ý b: phân tích $x^2-9$ thành tích hai thừa số bằng hằng đẳng thức hiệu hai bình phương để thấy mẫu chung của hai phân thức.\n**Bước 3.** Quy đồng, trừ hai phân thức, thu gọn tử, nhận ra tử là một hằng đẳng thức rồi rút gọn thừa số chung ở tử và mẫu.\n**Bước 4.** Ý c: thay kết quả ý b vào $T=A-B$, trừ hai phân thức cùng mẫu để được phân thức có tử là một số cụ thể.\n**Bước 5.** Một phân thức có  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002230",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x^2-1}{2x-y}-\\dfrac{3x^2-3}{2x-y}-\\dfrac{2x^2+7}{y-2x}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mẫu $y-2x$ là biểu thức đối của $2x-y$; đổi dấu để có cùng mẫu rồi trừ, cộng các tử thức.\n**Bước 1.** Đổi dấu phân thức cuối: trừ cho $\\dfrac{2x^2+7}{y-2x}$ thành cộng với $\\dfrac{2x^2+7}{2x-y}$.\n**Bước 2.** Viết ba tử thức trên cùng mẫu $2x-y$, chú ý dấu trừ trước tử thức thứ hai.\n**Bước 3.** Gộp hạng tử đồng dạng ở tử thức để được kết quả.\n**Phần 2. Trình bày**\nVới $2x-y\\neq 0$:\n$\\dfrac{x^2-1}{2x-y}-\\dfrac{3x^2-3}{2x-y}-\\dfrac{2x^2+7}{y-2x}$\n$=\\dfrac{x^2-1}{2x-y}-\\dfrac{3x^2-3}{2x-y}+\\dfrac{2x^2+7}{2x-y}$\n$=\\dfrac{x^2-1-3x^2+3+2x^2+7}{2x-y}$\n$=\\dfrac{9}{2x-y}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002202",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của đa thức $2x-y$ tại $x=1$, $y=2$ là:",
+  "lua_chon": [
+   "$0$",
+   "$3$",
+   "$1$",
+   "$2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thay giá trị của các biến vào đa thức rồi thực hiện phép tính theo đúng thứ tự.\n**Bước 1.** Thay $x=1$ và $y=2$ vào đa thức, viết số âm hoặc số cần thiết trong ngoặc.\n**Bước 2.** Tính tích $2\\cdot x$ trước, rồi trừ đi giá trị của $y$.\n**Bước 3.** Đối chiếu kết quả với bốn phương án.\n**Phần 2. Trình bày**\nThay $x=1$, $y=2$ vào $2x-y$ ta được:\n$2\\cdot 1-2=2-2=0$.\nChọn A.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001135",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3-4x^2+4x=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vế phải bằng 0, nên đưa vế trái thành một tích rồi cho từng nhân tử bằng 0.\n**Bước 1.** Cả ba hạng tử của vế trái đều chứa $x$, nên đặt $x$ làm nhân tử chung.\n**Bước 2.** Nhận ra biểu thức trong ngoặc là bình phương của một hiệu, viết gọn nó theo hằng đẳng thức.\n**Bước 3.** Tích bằng 0 thì có ít nhất một thừa số bằng 0, nên xét riêng từng thừa số và giải từng trường hợp.\n**Phần 2. Trình bày**\n$x^3-4x^2+4x=0$\n$x(x^2-4x+4)=0$\n$x(x-2)^2=0$\nTrường hợp 1: $x=0$.\nTrường hợp 2: $(x-2)^2=0$, suy ra $x-2=0$, do đó $x=2$.\nVậy $x=0$ hoặc $x=2$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001807",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x^2+3x+1)(x+1)(x+2)-6=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách nhóm $(x+1)(x+2)=x^2+3x+2$ để xuất hiện $x^2+3x$ lặp lại rồi đặt $t=x^2+3x+1$.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Với nhân tử luôn dương (viết được dạng bình phương cộng một số dương) thì không bao giờ bằng 0, ta loại nó rồi kết luận.\n**Phần 2. Trình bày**\n$(x^2+3x+1)(x+1)(x+2)-6=0$\nTa có $(x+1)(x+2)=x^2+3x+2$. Đặt $t=x^2 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001510",
+  "loai": "tu_luan",
+  "de": "Một xe khách đi từ Quảng Ninh lên Hà Nội với vận tốc $(9x+15)$ km/h trong thời gian $(x-2)$ giờ.\na) Viết biểu thức đại số tính quãng đường Quảng Ninh – Hà Nội theo $x$ và thu gọn.\nb) Tính quãng đường Quảng Ninh – Hà Nội khi $x=5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** quãng đường bằng vận tốc nhân thời gian, rồi nhân hai đa thức.\n**Bước 1.** Ý a: viết công thức quãng đường theo vận tốc và thời gian.\n**Bước 2.** Nhân đa thức với đa thức rồi thu gọn các hạng tử đồng dạng.\n**Bước 3.** Ý b: thay $x=5$ vào kết quả (hoặc vào từng thừa số để kiểm tra) và ghi đơn vị.\n**Phần 2. Trình bày**\na) Quãng đường: $s=(9x+15)(x-2)$\n$=9x^2-18x+15x-30$\n$=9x^2-3x-30$ (km).\nb) Thay $x=5$: $s=9 \\cdot 5^2-3 \\cdot 5-30=225-15-30=180$ (km).\n(Kiểm tra: vận tốc $9 \\cdot 5+15=60$ km/h, thời gian $5-2=3$ giờ, $60 \\cdot 3=180$.)\nVậy quãng đường Quảng Ninh – Hà Nội là $180$ km.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001449",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $3x(x+1)-2x(x+2)=-1-x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển và thu gọn vế trái, chuyển các hạng tử sang một vế rồi xét xem biểu thức có thể bằng $0$ hay không.\n**Bước 1.** Nhân đơn thức với đa thức ở vế trái và thu gọn các hạng tử đồng dạng.\n**Bước 2.** Chuyển vế để các hạng tử chứa $x$ triệt tiêu, còn lại một biểu thức đơn giản.\n**Bước 3.** Dùng tính chất bình phương của một số luôn không âm để kết luận về giá trị của $x$.\n**Phần 2. Trình bày**\n$3x(x+1)-2x(x+2)=-1-x$\n$3x^2+3x-2x^2-4x=-1-x$\n$x^2-x=-1-x$\n$x^2-x+x=-1$\n$x^2=-1$\nVì $x^2\\ge 0$ với mọi $x$ nên không có giá trị nào của $x$ thoả mãn $x^2=-1$.\nVậy không tồn tại $x$ thoả mãn đề bài.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002468",
+  "loai": "tu_luan",
+  "de": "Một ca nô đi ngược dòng $80$ km, sau đó ca nô đi xuôi dòng $48$ km trên cùng một dòng sông. Biết tốc độ của dòng nước là $2$ km/h. Gọi $x$ (km/h) là tốc độ của ca nô ($x>2$). Viết phân thức biểu thị theo $x$:\na) Thời gian ca nô đi ngược dòng.\nb) Thời gian ca nô đi xuôi dòng.\nc) Hiệu giữa thời gian ca nô đi ngược dòng và thời gian ca nô đi xuôi dòng.\nd) Tỉ số giữa thời gian ca nô đi xuôi dòng và thời gian ca nô đi ngược dòng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tốc độ ngược dòng bằng tốc độ ca nô trừ tốc độ dòng nước, tốc độ xuôi dòng bằng tốc độ ca nô cộng tốc độ dòng nước; thời gian bằng quãng đường chia cho tốc độ.\n**Bước 1.** Xác định tốc độ ngược dòng ($x-2$) và xuôi dòng ($x+2$) rồi lập thời gian từng đoạn bằng quãng đường chia tốc độ.\n**Bước 2.** Ý c: lấy hiệu hai phân thức, quy đồng với mẫu chung $(x-2)(x+2)$ và thu gọn tử.\n**Bước 3.** Ý d: lập tỉ số bằng cách chia hai phân thức, tức là nhân phân thức thứ nhất với nghịch đảo của phân thức thứ hai, rồi rút gọn.\n**Phần 2. Trình bày**\na) Tốc độ ca nô khi đi ngược dòng là $x-2$ (km/h) nên thời gian đi ngược dòng là $\\dfrac{80}{x-2}$ (giờ).\nb) Tốc độ ca nô khi …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ }
+]

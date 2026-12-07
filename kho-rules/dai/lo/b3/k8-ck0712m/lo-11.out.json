@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T1080000001368",
+  "dang_bai_id": "NDB00691",
+  "chac": "cao",
+  "ly_do": "Hiệu hai lập phương viết thành tích."
+ },
+ {
+  "ma_cau": "T1080000002290",
+  "dang_bai_id": "NDB03842",
+  "chac": "cao",
+  "ly_do": "Nhân cả tử và mẫu với -1 để được phân thức bằng nhau (tính chất cơ bản)."
+ },
+ {
+  "ma_cau": "T1080000002122",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "Chọn loại biểu đồ phù hợp (đoạn thẳng cho dữ liệu theo thời gian)."
+ },
+ {
+  "ma_cau": "T1080000001285",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung 6x rồi cho từng thừa số bằng 0."
+ },
+ {
+  "ma_cau": "T1080000002340",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Chuyển vế, hiệu hai bình phương 9x^2-4 cùng nhân tử 3x-2 ở hai vế."
+ },
+ {
+  "ma_cau": "T1080000001725",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung 3x rồi bình phương của một hiệu."
+ },
+ {
+  "ma_cau": "T1080000001436",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức thời gian theo x trong bài toán chuyển động."
+ },
+ {
+  "ma_cau": "T1080000001203",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Rút gọn phân thức đơn thức."
+ },
+ {
+  "ma_cau": "T1080000002352",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Rút gọn biểu thức dùng lập phương của hiệu, tổng hai lập phương và hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001611",
+  "dang_bai_id": "NDB00981",
+  "chac": "cao",
+  "ly_do": "Đặt x rồi tách hạng tử tam thức bậc hai, cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000002159",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Rút gọn phân thức bằng phân tích nhân tử rồi tính giá trị; rút gọn quyết dạng."
+ },
+ {
+  "ma_cau": "T1080000001773",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Nhóm -x^2-3x=-x(x+3) với 2(x+3), cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000001924",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Tam thức là bình phương của một hiệu."
+ },
+ {
+  "ma_cau": "T108000000275",
+  "dang_bai_id": "NDB00677",
+  "chac": "vua",
+  "ly_do": "Hai ý khác dạng: nhân đa thức với đơn thức (NDB00674) và chia đa thức cho đơn thức."
+ },
+ {
+  "ma_cau": "T1080000001801",
+  "dang_bai_id": "NDB00983",
+  "chac": "cao",
+  "ly_do": "Đặt t=x^2-2x đưa về tam thức rồi phân tích, cho nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000001250",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Bình phương của một hiệu rồi hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001316",
+  "dang_bai_id": "NDB00696",
+  "chac": "vua",
+  "ly_do": "Chứng minh biểu thức hai biến luôn dương bằng bình phương cộng số dương; còn NDB00695 hợp lý."
+ },
+ {
+  "ma_cau": "T1080000001874",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Đặt y rồi bình phương của một hiệu."
+ },
+ {
+  "ma_cau": "T1080000001699",
+  "dang_bai_id": "NDB00970",
+  "chac": "cao",
+  "ly_do": "Nhận lập phương của hiệu (x-2)^3 rồi thay giá trị x."
+ },
+ {
+  "ma_cau": "T1080000001381",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Hiệu hai bình phương x^2-25 cùng nhân tử x-5 với 6(x-5)."
+ },
+ {
+  "ma_cau": "T1080000001976",
+  "dang_bai_id": "NDB00688",
+  "chac": "cao",
+  "ly_do": "Viết x^2+2x+1 thành bình phương của một tổng."
+ },
+ {
+  "ma_cau": "T1080000002355",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "Chứng minh chia hết cho 5 từ số dư; dạng thiếu lý thuyết nên tối đa vua."
+ },
+ {
+  "ma_cau": "T1080000002471",
+  "dang_bai_id": "NDB00695",
+  "chac": "cao",
+  "ly_do": "Khai triển rồi tìm giá trị nhỏ nhất đa thức bậc hai bằng tách bình phương."
+ },
+ {
+  "ma_cau": "T1080000001107",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Rút gọn phân thức bằng phân tích nhân tử."
+ },
+ {
+  "ma_cau": "T1080000001164",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung x."
+ },
+ {
+  "ma_cau": "T1080000001182",
+  "dang_bai_id": "NDB00692",
+  "chac": "cao",
+  "ly_do": "Tích (1-2x)(1+2x) bằng hiệu hai bình phương 1-4x^2."
+ },
+ {
+  "ma_cau": "T1080000002480",
+  "dang_bai_id": "NDB00692",
+  "chac": "cao",
+  "ly_do": "Phương án đúng là khai triển hiệu hai bình phương thành tích."
+ },
+ {
+  "ma_cau": "T1080000001794",
+  "dang_bai_id": "NDB00981",
+  "chac": "cao",
+  "ly_do": "Tam thức bậc hai, tách hạng tử rồi cho nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T108000000030",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "Viết công thức tổng diện tích hai hình vuông theo x, y từ hình; dạng thiếu lý thuyết tối đa vua."
+ },
+ {
+  "ma_cau": "T108000000752",
+  "dang_bai_id": "NDB00679",
+  "chac": "cao",
+  "ly_do": "Tìm điều kiện của số mũ n để đơn thức chia hết cho đơn thức."
+ },
+ {
+  "ma_cau": "T1080000001150",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung 5x rồi bình phương của một hiệu."
+ },
+ {
+  "ma_cau": "T1080000002360",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Hiệu hai bình phương (x+y)^2-(3x)^2."
+ },
+ {
+  "ma_cau": "T1080000002407",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Rút gọn biểu thức có nhân đa thức và bình phương của tổng."
+ },
+ {
+  "ma_cau": "T1080000002454",
+  "dang_bai_id": "NDB03858",
+  "chac": "vua",
+  "ly_do": "Phương trình có mẫu, nhân chéo đưa về bậc nhất; còn NDB03841 (hai phân thức bằng nhau)."
+ },
+ {
+  "ma_cau": "T1080000003039",
+  "dang_bai_id": "NDB01427",
+  "chac": "vua",
+  "ly_do": "Tìm x,y nguyên thoả đẳng thức đưa về tích; dạng thiếu lý thuyết tối đa vua."
+ },
+ {
+  "ma_cau": "T1080000002307",
+  "dang_bai_id": "NDB00676",
+  "chac": "cao",
+  "ly_do": "Chọn phép chia đơn thức cho đơn thức đúng."
+ },
+ {
+  "ma_cau": "T1080000002048",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "Đọc biểu đồ cột, so sánh số liệu và lọc theo ngưỡng; lời giải đủ số liệu."
+ },
+ {
+  "ma_cau": "T1080000001825",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chứng minh biểu thức luôn dương bằng phân tích nhân tử và bất đẳng thức tam giác"
+ },
+ {
+  "ma_cau": "T1080000002505",
+  "dang_bai_id": "NDB03837",
+  "chac": "vua",
+  "ly_do": "Chọn loại biểu đồ và vẽ biểu đồ tỉ lệ; còn NDB03834 hợp lý."
+ },
+ {
+  "ma_cau": "T1080000002396",
+  "dang_bai_id": "NDB03847",
+  "chac": "vua",
+  "ly_do": "Tìm phân thức nghịch đảo; chưa có dạng riêng, gần nhất là chia hai phân thức."
+ },
+ {
+  "ma_cau": "T1080000002219",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm x^2-4y^2 (hiệu hai bình phương) với -2x-4y rồi đặt nhân tử chung."
+ },
+ {
+  "ma_cau": "T1080000001854",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Hiệu hai bình phương (4x)^2-(x+1)^2."
+ },
+ {
+  "ma_cau": "T1080000002441",
+  "dang_bai_id": "NDB00672",
+  "chac": "cao",
+  "ly_do": "Cộng trừ ba đa thức, bỏ ngoặc đổi dấu."
+ },
+ {
+  "ma_cau": "T1080000002104",
+  "dang_bai_id": "NDB00680",
+  "chac": "vua",
+  "ly_do": "Chứng minh không phụ thuộc biến, nhiều biểu thức một biến và hai biến; còn NDB00973."
+ },
+ {
+  "ma_cau": "T1080000002103",
+  "dang_bai_id": "NDB00970",
+  "chac": "cao",
+  "ly_do": "Rút gọn lập phương của tổng rồi tính giá trị theo điều kiện x=-2y."
+ },
+ {
+  "ma_cau": "T1080000001713",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung đơn thức 2x^2y^4."
+ },
+ {
+  "ma_cau": "T1080000002422",
+  "dang_bai_id": "NDB03849",
+  "chac": "cao",
+  "ly_do": "Rút gọn vế trái phân thức rồi tìm x để biểu thức bằng 1."
+ },
+ {
+  "ma_cau": "T1080000002292",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Tìm điều kiện để phân thức không có nghĩa (mẫu bằng 0)."
+ },
+ {
+  "ma_cau": "T1080000002171",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Cộng trừ ba phân thức khác mẫu, dùng hiệu hai lập phương để quy đồng."
+ },
+ {
+  "ma_cau": "T1080000001559",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "Nhân đơn thức vào ngoặc, x^2 triệt tiêu, còn bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001765",
+  "dang_bai_id": "NDB00974",
+  "chac": "cao",
+  "ly_do": "Tìm x dùng tổng hai lập phương, x^3 triệt tiêu, còn bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000001366",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính giá trị của hàm số f(x) tại x=-3."
+ },
+ {
+  "ma_cau": "T1080000003036",
+  "dang_bai_id": "NDB01427",
+  "chac": "vua",
+  "ly_do": "Tìm x,y nguyên thoả đẳng thức đưa về tích; dạng thiếu lý thuyết tối đa vua."
+ },
+ {
+  "ma_cau": "T1080000002255",
+  "dang_bai_id": "NDB00690",
+  "chac": "cao",
+  "ly_do": "Chọn khai triển sai của lập phương tổng hiệu; phương án sai là (-a+b)^3."
+ },
+ {
+  "ma_cau": "T1080000001445",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "Nhân đơn thức -2x^2 với đa thức."
+ },
+ {
+  "ma_cau": "T1080000002155",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Rút gọn phân thức đơn thức."
+ },
+ {
+  "ma_cau": "T1080000001783",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Chuyển vế, hiệu hai bình phương, cho từng nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000001093",
+  "dang_bai_id": "NDB00690",
+  "chac": "cao",
+  "ly_do": "Lập phương của một tổng (2x+3y)^3."
+ },
+ {
+  "ma_cau": "T1080000002319",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Bình phương của một hiệu x^2-8x+16."
+ },
+ {
+  "ma_cau": "T1080000002149",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Bình phương của một hiệu rồi hiệu hai bình phương."
+ },
+ {
+  "ma_cau": "T1080000001556",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Hiệu hai bình phương 4x^2-25 cùng nhân tử 2x-5 rồi cho nhân tử bằng 0."
+ },
+ {
+  "ma_cau": "T1080000002298",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm hiệu hai bình phương x^2-y^2 với -4x+4y."
+ },
+ {
+  "ma_cau": "T1080000001153",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "Bỏ ngoặc, thu gọn về bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000002163",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Nhân hai phân thức, phân tích nhân tử rồi rút gọn."
+ },
+ {
+  "ma_cau": "T1080000001826",
+  "dang_bai_id": "NDB00971",
+  "chac": "cao",
+  "ly_do": "Thu gọn biểu thức dùng bình phương của một hiệu rồi tính giá trị."
+ },
+ {
+  "ma_cau": "T1080000002145",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Gộp 3x^2+9x^2 rồi đặt nhân tử chung đơn thức."
+ },
+ {
+  "ma_cau": "T1080000001462",
+  "dang_bai_id": "NDB00678",
+  "chac": "vua",
+  "ly_do": "Chia đa thức cho đa thức bằng hằng đẳng thức (nhiều biến); còn NDB00977 hợp lý."
+ },
+ {
+  "ma_cau": "T1080000001128",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức thời gian theo x trong bài toán chuyển động."
+ },
+ {
+  "ma_cau": "T1080000002503",
+  "dang_bai_id": "NDB03837",
+  "chac": "vua",
+  "ly_do": "Lập bảng rồi vẽ biểu đồ đoạn thẳng từ biểu đồ cột kép (hình); dạng sau là vẽ biểu đồ."
+ },
+ {
+  "ma_cau": "T1080000001860",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "Lập bảng từ biểu đồ quạt rồi tính khối lượng theo phần trăm; còn NDB03836."
+ }
+]

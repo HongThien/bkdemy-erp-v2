@@ -1,0 +1,50 @@
+[
+ {
+  "ma_cau": "T1080000001060",
+  "dang_bai_id": "NDB03848",
+  "chac": "vua",
+  "ly_do": "Nhiều ý: tính giá trị, rút gọn B, tìm x nguyên; còn hợp NDB03850."
+ },
+ {
+  "ma_cau": "T1080000002230",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Trừ, cộng phân thức cùng mẫu sau khi đổi dấu mẫu."
+ },
+ {
+  "ma_cau": "T1080000002202",
+  "dang_bai_id": "NDB00683",
+  "chac": "cao",
+  "ly_do": "Tính giá trị đa thức hai biến tại x=1, y=2."
+ },
+ {
+  "ma_cau": "T1080000001135",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Đặt nhân tử chung x rồi hằng đẳng thức bình phương, tìm x."
+ },
+ {
+  "ma_cau": "T1080000001807",
+  "dang_bai_id": "NDB00983",
+  "chac": "cao",
+  "ly_do": "Đặt ẩn phụ t=x^2+3x+1 để phân tích thành nhân tử rồi tìm x."
+ },
+ {
+  "ma_cau": "T1080000001510",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "Lập biểu thức quãng đường theo x rồi tính; dạng thiếu lý thuyết."
+ },
+ {
+  "ma_cau": "T1080000001449",
+  "dang_bai_id": "NDB00687",
+  "chac": "cao",
+  "ly_do": "Thu gọn về x^2=-1, kết luận không có giá trị x."
+ },
+ {
+  "ma_cau": "T1080000002468",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức biểu thị thời gian ca nô xuôi, ngược dòng."
+ }
+]

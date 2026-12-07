@@ -1,0 +1,582 @@
+[
+ {
+  "ma_cau": "T1080000002062",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $G=\\dfrac{4x+3}{x^2+1}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** xét hiệu của $G$ với một hằng số để tử số trở thành bình phương, mẫu số $x^2+1$ luôn dương.\n**Bước 1.** Ý lớn nhất: tính $4-G$ rồi quy đồng để tử số là $(2x-1)^2$.\n**Bước 2.** Ý nhỏ nhất: tính $G+1$ rồi quy đồng để tử số là $(x+2)^2$.\n**Bước 3.** Dùng bình phương không âm và mẫu số dương để so sánh với $0$ và tìm $x$ làm dấu bằng xảy ra.\n**Phần 2. Trình bày**\nVì $x^2\\ge 0$ nên $x^2+1\\ge 1>0$.\nGiá trị lớn nhất:\n$4-G=\\dfrac{4(x^2+1)-(4x+3)}{x^2+1}=\\dfrac{4x^2-4x+1}{x^2+1}=\\dfrac{(2x-1)^2}{x^2+1}\\ge 0$\nSuy ra $G\\le 4$. Dấu \"$=$\" xảy ra khi $2x-1=0$, tức là $x=\\dfrac12$.\nGiá trị nhỏ nhất:\n$G+1=\\dfrac{4x+3+x^2+1}{x^2+1}=\\dfrac{x^2+4x+4}{x^2+1}=\\dfrac{(x+2)^2}{x …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002491",
+  "loai": "trac_nghiem",
+  "de": "Phân tích đa thức $x^3y^3+6x^2y^2+12xy+8$ thành nhân tử ta được:",
+  "lua_chon": [
+   "$(xy+2)^3$",
+   "$(xy+8)^3$",
+   "$x^3y^3+8$",
+   "$(x^3y^3+2)^3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức có bốn hạng tử với hệ số $1,6,12,8$, dạng khai triển lập phương của một tổng với $A=xy$, $B=2$.\n**Bước 1.** Nhận ra hạng tử đầu là $(xy)^3$ và hạng tử cuối là $2^3$.\n**Bước 2.** Kiểm tra hai hạng tử giữa có đúng là $3(xy)^2\\cdot 2$ và $3\\cdot xy\\cdot 2^2$ hay không.\n**Bước 3.** Viết đa thức dưới dạng lập phương của một tổng và đối chiếu với các phương án.\n**Phần 2. Trình bày**\n$x^3y^3+6x^2y^2+12xy+8$\n$=(xy)^3+3\\cdot(xy)^2\\cdot 2+3\\cdot xy\\cdot 2^2+2^3$\n$=(xy+2)^3$\nChọn A.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002040",
+  "loai": "tu_luan",
+  "de": "Một sân vận động hình chữ nhật có chiều dài $5x+3y$ (m) và chiều rộng là $5x-3y$ (m). Mỗi cạnh được chừa ra $3$ m làm lối đi, phần trong là phần sân trồng cỏ phục vụ cho các trận bóng đá.\nTính diện tích mặt sân có trồng cỏ theo $x$ và $y$.\nTính số tiền trồng cỏ cho mặt sân trên khi $x=10$, $y=2$. Biết số tiền để trồng $1$ $m^2$ cỏ là $50000$ đồng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mỗi cạnh chừa $3$ m nên mỗi kích thước của phần trồng cỏ bớt đi $6$ m, rồi dùng hiệu hai bình phương.\n**Bước 1.** Tính chiều dài và chiều rộng của phần trồng cỏ bằng cách bớt $6$ m mỗi chiều.\n**Bước 2.** Nhận ra tích có dạng $(A+B)(A-B)$ với $A=5x-6$ và $B=3y$ rồi dùng hiệu hai bình phương.\n**Bước 3.** Thay $x=10$, $y=2$ để tính diện tích rồi nhân với số tiền trồng mỗi $m^2$.\n**Phần 2. Trình bày**\nChiều dài phần trồng cỏ là: $5x+3y-6$ (m)\nChiều rộng phần trồng cỏ là: $5x-3y-6$ (m)\nDiện tích phần trồng cỏ là:\n$S=(5x+3y-6)(5x-3y-6)$\n$=\\left[(5x-6)+3y\\right]\\left[(5x-6)-3y\\right]$\n$=(5x-6)^2-(3y)^2$\n$=25x^2-60x+36-9y^2$ ($m^2$)\nThay $x=10$, $y=2$ vào $S$ ta đ …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002366",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử:\n$5x(x^2-y^2)+2y(x+y)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $x^2-y^2$ là hiệu hai bình phương nên chứa thừa số $x+y$, giống hạng tử thứ hai.\n**Bước 1.** Phân tích $x^2-y^2$ bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 2.** Hai hạng tử bây giờ cùng chứa nhân tử $x+y$, đặt nó ra ngoài.\n**Bước 3.** Khai triển và thu gọn phần còn lại trong ngoặc, kiểm tra không phân tích được tiếp.\n**Phần 2. Trình bày**\n$5x(x^2-y^2)+2y(x+y)$\n$=5x(x-y)(x+y)+2y(x+y)$\n$=(x+y)[5x(x-y)+2y]$\n$=(x+y)(5x^2-5xy+2y)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002364",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử:\n$25x^2(x-y)-x+y$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai hạng tử cuối $-x+y$ là biểu thức đối của $x-y$, nên nhóm chúng lại để có nhân tử chung $x-y$.\n**Bước 1.** Nhóm hai hạng tử cuối và đặt dấu trừ ra ngoài để xuất hiện $x-y$.\n**Bước 2.** Đặt $x-y$ làm nhân tử chung của toàn biểu thức.\n**Bước 3.** Phân tích thừa số còn lại bằng hằng đẳng thức hiệu hai bình phương.\n**Phần 2. Trình bày**\n$25x^2(x-y)-x+y$\n$=25x^2(x-y)-(x-y)$\n$=(x-y)(25x^2-1)$\n$=(x-y)(5x-1)(5x+1)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002174",
+  "loai": "tu_luan",
+  "de": "Cho phân thức: $A=\\dfrac{2x-1}{x^2-x}$.\na. Tìm điều kiện để giá trị của phân thức $A$ được xác định.\nb. Tính giá trị của phân thức khi $x=0$ và khi $x=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức xác định khi mẫu khác $0$; chỉ thay vào những giá trị của $x$ thoả điều kiện đó.\n**Bước 1.** Ý a: phân tích mẫu $x^2-x$ thành nhân tử rồi cho từng nhân tử khác $0$.\n**Bước 2.** Ý b: đối chiếu từng giá trị $x=0$ và $x=3$ với điều kiện vừa tìm được để biết giá trị nào được phép thay.\n**Bước 3.** Với giá trị thoả điều kiện, thay trực tiếp vào phân thức rồi tính.\n**Chú ý:** với giá trị làm mẫu bằng $0$ thì phân thức không có giá trị, không được ghi kết quả.\n**Phần 2. Trình bày**\na) Phân thức $A$ xác định khi $x^2-x\\ne 0$, tức là $x(x-1)\\ne 0$.\nDo đó $x\\ne 0$ và $x\\ne 1$.\nb) Với $x=0$: không thoả điều kiện ($x\\ne 0$) nên phân thức $A$ không xác định,  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001949",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $0<a<b$ và $3(a^2+b^2)=10ab$. Tính giá trị của biểu thức $M=\\dfrac{a+b}{a-b}$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tính $M^2=\\dfrac{(a+b)^2}{(a-b)^2}$ rồi thay $a^2+b^2=\\dfrac{10ab}{3}$, sau đó dùng điều kiện $0<a<b$ để chọn dấu của $M$.\n**Bước 1.** Bình phương biểu thức $M$ rồi khai triển tử và mẫu bằng hằng đẳng thức.\n**Bước 2.** Từ điều kiện đã cho, biểu diễn $a^2+b^2$ qua $ab$ rồi thay vào tử và mẫu.\n**Bước 3.** Rút gọn thừa số $ab$ (khác $0$) để tìm $M^2$.\n**Bước 4.** Dựa vào $0<a<b$ xét dấu của tử và mẫu để chọn dấu của $M$.\n**Phần 2. Trình bày**\nVì $3(a^2+b^2)=10ab$ nên $a^2+b^2=\\dfrac{10ab}{3}$.\n$M^2=\\dfrac{(a+b)^2}{(a-b)^2}=\\dfrac{a^2+b^2+2ab}{a^2+b^2-2ab}$\n$=\\dfrac{\\dfrac{10ab}{3}+2ab}{\\dfrac{10ab}{3}-2ab}=\\dfrac{\\dfrac{16ab}{3}}{\\dfrac{4ab}{3}}=4$ (vì $ab\\ne …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001525",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(x+1)^2-3x-3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $-3x-3=-3(x+1)$ nên hai hạng tử có nhân tử chung $x+1$.\n**Bước 1.** Đặt dấu trừ và nhân tử $3$ ra khỏi hai hạng tử cuối để lộ ngoặc $x+1$.\n**Bước 2.** Đặt $x+1$ làm nhân tử chung của cả hai hạng tử.\n**Bước 3.** Thu gọn phần trong ngoặc thứ hai.\n**Phần 2. Trình bày**\n$(x+1)^2-3x-3=(x+1)^2-3(x+1)$\n$=(x+1)(x+1-3)$\n$=(x+1)(x-2)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001795",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $2x^3+7x^2+5x=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách đặt nhân tử chung $x$ rồi tách $7x=2x+5x$.\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Ghi lại mọi giá trị của $x$ tìm được, bỏ giá trị trùng, rồi kết luận.\n**Phần 2. Trình bày**\n$2x^3+7x^2+5x=0$\n$x(2x^2+7x+5)=0$\n$x(2x^2+2x+5x+5)=0$\n$x(2x(x+1)+5(x+1))=0$\n$x(x+1)(2x+5)=0$\nVì tích bằng 0 nên $x=0$ hoặc $x+1=0$ hoặc $2x+5=0$.\nTừ $x+1 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001076",
+  "loai": "tu_luan",
+  "de": "Bác Toán có một mảnh đất giáp với bờ sông. Bác dự tính mua một tấm lưới sắt dài $180$ mét để rào một khu đất trồng rau có dạng hình chữ nhật $ABCD$ (xem hình vẽ). Biết rằng, bác Toán chỉ rào ba mặt của khu đất, mặt còn lại giáp với bờ sông từ $C$ đến $D$ bác không rào để tiện lấy nước từ dưới sông lên tưới rau. Hỏi bác Toán phải rào khu đất trồng rau với các kích thước như thế nào để được diện tích lớn nhất?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tổng độ dài ba cạnh được rào bằng $180$ m, từ đó biểu diễn diện tích theo một biến duy nhất và đưa về dạng $-2(\\dots)^2+\\text{hằng số}$ để tìm giá trị lớn nhất.\n**Bước 1.** Đọc hình: các cạnh được rào là $AB$ (dài $x$) và hai cạnh bên $AD$, $BC$ (mỗi cạnh dài $y$); lập hệ thức giữa $x$ và $y$ từ chiều dài tấm lưới.\n**Bước 2.** Rút $x$ theo $y$ rồi viết diện tích $S=xy$ thành đa thức bậc hai theo $y$.\n**Bước 3.** Biến đổi đa thức đó bằng cách đặt $-2$ làm nhân tử chung và hoàn thành bình phương của một hiệu để lộ một hằng số trừ đi một biểu thức không âm.\n**Bước 4.** Suy ra giá trị lớn nhất của $S$, tìm $y$ làm dấu bằng xảy ra, rồi tính $x$ và trả lời kèm đ …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000003025",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x^3+3x^2-4=0$.",
+  "dap_an": "$x = -2; x = 1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đa thức có hệ số nguyên và có nghiệm nguyên thì nghiệm đó là **ước của hệ số tự do**; nhẩm tìm nghiệm $r$, tách thừa số $(x-r)$ rồi phân tích phần còn lại để chia các trường hợp.\n**Bước 1.** Đặt $f(x)$ là vế trái, thử các ước của hệ số tự do (cả số dương và số âm) cho đến khi $f(x)=0$.\n**Bước 2.** Có nghiệm $r$ thì $f(x)$ chia hết cho $(x-r)$: chia đa thức để được thương bậc hai.\n**Bước 3.** Phân tích thương bậc hai (nếu được) hoặc chứng tỏ nó vô nghiệm / tìm nghiệm của nó.\n**Bước 4.** Cho từng nhân tử bằng $0$ rồi kết luận.\n**Phần 2. Trình bày**\nĐặt $f(x)=x^3+3x^2-4$.\nThử $x=1$: $f(1)=1^3+3.1^2-4=0$ nên $x=1$ là nghiệm, suy ra $f(x)$ chia hết cho $(x-1)$. …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001714",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-2x-y^2+2y$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ghép các hạng tử thành từng nhóm sao cho mỗi nhóm phân tích được (đặt nhân tử chung hoặc dùng hằng đẳng thức) và các nhóm cùng xuất hiện một nhân tử.\n**Bước 1.** Quan sát các hạng tử để chọn cách ghép nhóm: ghép $x^2-y^2$ (hiệu hai bình phương) và $-2x+2y=-2(x-y)$ để cả hai nhóm cùng có nhân tử $x-y$.\n**Bước 2.** Phân tích từng nhóm thành nhân tử, chú ý đổi dấu các hạng tử khi đặt dấu trừ ra ngoài ngoặc.\n**Bước 3.** Đặt nhân tử chung của các nhóm ra ngoài ngoặc để được một tích.\n**Bước 4.** Kiểm tra xem còn thừa số nào phân tích tiếp được không rồi nhân lại để thử kết quả.\n**Phần 2. Trình bày**\n$x^2-2x-y^2+2y$\n$=(x^2-y^2)-(2x-2y)$\n$=(x-y)(x+y)-2(x-y)$\n$=(x …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001885",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $2x^2+7x+5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hệ số của $x^2$ là 2 nên tìm hai số có tích bằng $2 \\cdot 5=10$ và tổng bằng 7 để tách hạng tử $7x$.\n**Bước 1.** Tính tích hệ số của $x^2$ với hệ số tự do rồi tìm hai số có tích đó và có tổng bằng hệ số của $x$.\n**Bước 2.** Tách $7x$ thành tổng hai hạng tử theo hai số vừa tìm.\n**Bước 3.** Nhóm các hạng tử, đặt nhân tử chung từng nhóm rồi đặt nhân tử chung của cả biểu thức.\n**Phần 2. Trình bày**\n$2x^2+7x+5$\n$=2x^2+2x+5x+5$\n$=2x(x+1)+5(x+1)$\n$=(x+1)(2x+5)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002284",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng: $(a+2)^2-(a-2)^2$ chia hết cho $4$ với mọi số nguyên $a$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển hiệu hai bình phương để các hạng tử bậc hai triệt tiêu, còn lại một tích có thừa số $4$.\n**Bước 1.** Khai triển từng bình phương bằng hằng đẳng thức bình phương của một tổng, một hiệu.\n**Bước 2.** Trừ hai kết quả và thu gọn để biểu thức chỉ còn một hạng tử.\n**Bước 3.** Viết hạng tử đó thành tích có thừa số $4$ rồi kết luận chia hết với $a$ nguyên.\n**Phần 2. Trình bày**\n$(a+2)^2-(a-2)^2=(a^2+4a+4)-(a^2-4a+4)$\n$=a^2+4a+4-a^2+4a-4$\n$=8a$\n$=4 \\cdot 2a$\nVì $a$ là số nguyên nên $2a$ là số nguyên, do đó $4 \\cdot 2a$ chia hết cho $4$.\nVậy $(a+2)^2-(a-2)^2$ chia hết cho $4$ với mọi số nguyên $a$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001205",
+  "loai": "trac_nghiem",
+  "de": "Mẫu thức chung của hai phân thức $\\dfrac{1}{5(x-1)}$ và $\\dfrac{x}{5(x+1)}$ là:",
+  "lua_chon": [
+   "$5(x+1)$",
+   "$5(x-1)$",
+   "$(x-1)(x+1)$",
+   "$5(x^2-1)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** mẫu thức chung phải **chia hết cho cả hai mẫu thức**, gồm hệ số chung và mọi nhân tử của hai mẫu.\n**Bước 1.** Liệt kê nhân tử của từng mẫu thức: hệ số 5 và nhân tử chứa $x$.\n**Bước 2.** Lập tích của hệ số chung với tất cả các nhân tử khác nhau của hai mẫu.\n**Bước 3.** Nhận ra tích hai nhân tử $(x-1)(x+1)$ là một hằng đẳng thức, rồi chọn phương án viết đúng dạng đó.\n**Phần 2. Trình bày**\nMẫu thức của phân thức thứ nhất là $5(x-1)$, của phân thức thứ hai là $5(x+1)$.\nMẫu thức chung là $5(x-1)(x+1)=5(x^2-1)$.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001605",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $4x^3-100x=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt nhân tử chung rồi phân tích tiếp bằng hiệu hai bình phương để đưa về tích các thừa số bằng $0$.\n**Bước 1.** Đặt nhân tử chung $4x$ của hai hạng tử ra ngoài ngoặc.\n**Bước 2.** Phân tích thừa số bậc hai còn lại bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 3.** Cho từng thừa số bằng $0$ để tìm các giá trị của $x$.\n**Phần 2. Trình bày**\n$4x^3-100x=0$\n$4x(x^2-25)=0$\n$4x(x-5)(x+5)=0$\nSuy ra $x=0$ hoặc $x-5=0$ hoặc $x+5=0$.\n$x=0$ hoặc $x=5$ hoặc $x=-5$.\nVậy $x=0$, $x=5$ hoặc $x=-5$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001679",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $x(x-2)(x+2)-(x+3)(x^2-3x+9)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển từng tích và từng luỹ thừa bằng quy tắc nhân đa thức hoặc hằng đẳng thức, bỏ ngoặc đúng dấu rồi gộp các hạng tử đồng dạng.\n**Bước 1.** Tách biểu thức thành các nhóm hạng tử ngăn cách bởi dấu cộng hoặc dấu trừ nằm ngoài ngoặc: ở đây có 2 nhóm.\n**Bước 2.** Khai triển từng nhóm: nhóm 1 là tích nên nhân từng hạng tử với nhau; nhóm 2 là tích nên nhân từng hạng tử với nhau.\n**Bước 3.** Viết kết quả khai triển của mỗi nhóm trong ngoặc; nhóm đứng sau dấu trừ thì khi bỏ ngoặc phải đổi dấu tất cả các hạng tử.\n**Bước 4.** Gộp các hạng tử đồng dạng và sắp xếp theo luỹ thừa giảm dần của biến để được kết quả thu gọn.\n**Phần 2. Trình bày**\n$x(x-2)(x+2)-(x+3)(x …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002351",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau:\n$(2x+1)^2-2(2x+1)(3-x)+(x-3)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** sau khi nhận ra $(x-3)^2=(3-x)^2$, cả biểu thức có dạng $A^2-2AB+B^2$ với $A=2x+1$ và $B=3-x$.\n**Bước 1.** Nhận ra hạng tử thứ ba $(x-3)^2$ bằng $(3-x)^2$, vì hai biểu thức đối nhau có bình phương bằng nhau.\n**Bước 2.** Đối chiếu ba hạng tử với vế phải của hằng đẳng thức bình phương của một hiệu để viết cả biểu thức thành bình phương của một hiệu.\n**Bước 3.** Thu gọn biểu thức trong ngoặc, rồi khai triển bình phương bằng hằng đẳng thức.\n**Phần 2. Trình bày**\n$(2x+1)^2-2(2x+1)(3-x)+(x-3)^2$\n$=(2x+1)^2-2(2x+1)(3-x)+(3-x)^2$\n$=[(2x+1)-(3-x)]^2$\n$=(3x-2)^2$\n$=9x^2-12x+4$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001687",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $D=6x(2x-7)-(3x-5)(4x+7)$ tại $x=-2$.",
+  "dap_an": "121",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển và thu gọn $D$ thành đa thức bậc nhất trước khi thay $x=-2$ để tránh tính số lớn.\n**Bước 1.** Khai triển $6x(2x-7)$ bằng cách nhân đơn thức với đa thức.\n**Bước 2.** Khai triển $(3x-5)(4x+7)$ bằng quy tắc nhân đa thức với đa thức, đặt trong ngoặc vì đứng sau dấu trừ.\n**Bước 3.** Bỏ ngoặc đổi dấu, thu gọn rồi thay $x=-2$ để tính.\n**Phần 2. Trình bày**\n$D=6x(2x-7)-(3x-5)(4x+7)$\n$=12x^2-42x-(12x^2+x-35)$\n$=12x^2-42x-12x^2-x+35$\n$=-43x+35$\nThay $x=-2$: $D=-43\\cdot(-2)+35=86+35=121$\nVậy $D=121$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001470",
+  "loai": "tu_luan",
+  "de": "Triển khai biểu thức sau theo hằng đẳng thức: $(x+3)^3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lập phương của một tổng với $A=x$ và $B=3$, bốn hạng tử đều dương.\n**Bước 1.** Xác định $A=x$, $B=3$ và viết hằng đẳng thức lập phương của một tổng.\n**Bước 2.** Tính từng hạng tử với $B=3$ (nhớ $3^3$ và $3 \\cdot 3^2$).\n**Bước 3.** Viết kết quả theo luỹ thừa giảm của $x$.\n**Phần 2. Trình bày**\n$(x+3)^3=x^3+3 \\cdot x^2 \\cdot 3+3 \\cdot x \\cdot 3^2+3^3$\n$=x^3+9x^2+27x+27$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001986",
+  "loai": "tu_luan",
+  "de": "Thu gọn các biểu thức sau: $\\dfrac94x^2+3x+1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ba hạng tử có dạng $A^2+2AB+B^2$ với $A=\\dfrac32x$ và $B=1$.\n**Bước 1.** Viết $\\dfrac94x^2=\\left(\\dfrac32x\\right)^2$ và $1=1^2$ để tìm $A$ và $B$.\n**Bước 2.** Kiểm tra hạng tử giữa $3x$ có bằng $2AB$ hay không.\n**Bước 3.** Viết gọn thành bình phương của một tổng.\n**Phần 2. Trình bày**\n$\\dfrac94x^2+3x+1$\n$=\\left(\\dfrac32x\\right)^2+2\\cdot\\dfrac32x\\cdot 1+1^2$\n$=\\left(\\dfrac32x+1\\right)^2$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001242",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết $5x^3-20x=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về một **tích** các nhân tử rồi dùng: tích bằng 0 thì có ít nhất một thừa số bằng 0.\n**Bước 1.** Đặt nhân tử chung $5x$ của cả hai hạng tử ra ngoài.\n**Bước 2.** Phân tích tiếp nhân tử $x^2-4$ bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 3.** Cho từng thừa số của tích bằng 0 và giải ra từng giá trị của $x$.\n**Chú ý:** đừng chia hai vế cho $x$ vì sẽ làm mất giá trị $x=0$; có tất cả ba giá trị của $x$.\n**Phần 2. Trình bày**\n$5x^3-20x=0$\n$5x(x^2-4)=0$\n$5x(x-2)(x+2)=0$\nDo đó $5x=0$ hoặc $x-2=0$ hoặc $x+2=0$.\n$5x=0$ nên $x=0$.\n$x-2=0$ nên $x=2$.\n$x+2=0$ nên $x=-2$.\nVậy $x=0$; $x=2$; $x=-2$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002244",
+  "loai": "tu_luan",
+  "de": "Cho $a+b+c=0$, $a\\neq 0$, $b\\neq 0$, $c\\neq 0$. Tính giá trị của biểu thức:\n$A=\\dfrac{a^2}{a^2-b^2-c^2}+\\dfrac{b^2}{b^2-c^2-a^2}+\\dfrac{c^2}{c^2-a^2-b^2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** từ $a=-(b+c)$ bình phương lên để đơn giản hoá mẫu: $a^2-b^2-c^2=2bc$; sau đó cần $a^3+b^3+c^3=3abc$ khi $a+b+c=0$.\n**Bước 1.** Bình phương hai vế của $a=-b-c$ để tính $a^2-b^2-c^2$ theo $b$, $c$; làm tương tự cho hai mẫu còn lại.\n**Bước 2.** Thay các mẫu mới vào $A$ và quy đồng với mẫu chung $2abc$.\n**Bước 3.** Chứng minh $a^3+b^3+c^3=3abc$ bằng hằng đẳng thức lập phương của một tổng rồi kết luận.\n**Phần 2. Trình bày**\nVì $a+b+c=0$ nên $a=-(b+c)$, suy ra $a^2=b^2+2bc+c^2$, hay $a^2-b^2-c^2=2bc$.\nTương tự $b^2-c^2-a^2=2ca$ và $c^2-a^2-b^2=2ab$.\nDo đó $A=\\dfrac{a^2}{2bc}+\\dfrac{b^2}{2ca}+\\dfrac{c^2}{2ab}=\\dfrac{a^3+b^3+c^3}{2abc}$.\nVì $a+b=-c$ nên $a^3+b^3=( …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001312",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=(1-4x)(1+4x)+7(x^2+1)$.\n1) Rút gọn biểu thức $A$.\n2) Tính giá trị của biểu thức $A$ tại $x=\\dfrac{1}{3}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tích $(1-4x)(1+4x)$ có dạng hiệu hai bình phương; rút gọn $A$ trước rồi mới thay số cho ý 2 thì phép tính gọn hơn nhiều.\n**Bước 1.** Ý 1: nhận ra $(1-4x)(1+4x)$ là tích của tổng và hiệu hai biểu thức $1$ và $4x$, nên khai triển bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 2.** Ý 1: nhân $7$ với từng hạng tử trong ngoặc $(x^2+1)$ rồi nhóm các hạng tử đồng dạng để thu gọn.\n**Bước 3.** Ý 2: dùng biểu thức $A$ đã rút gọn ở ý 1, thay $x=\\dfrac{1}{3}$ vào rồi tính.\n**Chú ý:** khi thay $x=\\dfrac{1}{3}$ vào $x^2$ phải bình phương cả phân số, tức là $\\left(\\dfrac{1}{3}\\right)^2=\\dfrac{1}{9}$.\n**Phần 2. Trình bày**\n1) $A=(1-4x)(1+4x)+7(x^2+1)$\n$=1^2-(4x)^2+7x^2+ …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T108000000511",
+  "loai": "tu_luan",
+  "de": "Một căn phòng cần được sơn lại các bức tường xung quanh và trần nhà. Căn phòng có dạng hình hộp chữ nhật với chiều dài là $x$ mét, chiều rộng là $y$ mét, và chiều cao là $z$ mét. Giá sơn mỗi mét vuông (bao gồm cả vật liệu và công thợ) là 120 000 đồng.\na) Lập đa thức biểu diễn tổng chi phí để sơn lại căn phòng. Áp dụng tính chi phí khi biết $x=5$ mét, $y=4$ mét, $z=3$ mét.\nb) Giả sử diện tích sàn nhà là $20\\ \\text{m}^2$ và thể tích của phòng là $60\\ \\text{m}^3$. Hãy tìm các kích thước của căn phòng để chi phí sơn là thấp nhất và tính chi phí đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích cần sơn gồm bốn bức tường (chu vi sàn nhân chiều cao) và trần nhà (bằng diện tích sàn); ở ý b diện tích sàn và thể tích cho biết ngay chiều cao, nên chi phí chỉ còn phụ thuộc vào tổng $x+y$.\n**Bước 1.** Ý a: tính diện tích bốn bức tường bằng chu vi sàn nhân với chiều cao, cộng diện tích trần nhà, rồi nhân với giá sơn một mét vuông để được đa thức chi phí.\n**Bước 2.** Ý a: thay $x$, $y$, $z$ bằng các số đã cho vào diện tích rồi nhân với giá sơn để ra chi phí.\n**Bước 3.** Ý b: từ thể tích bằng diện tích sàn nhân chiều cao tìm chiều cao $z$, thay vào đa thức chi phí và dùng diện tích sàn để biểu thức chỉ còn phụ thuộc $x+y$.\n**Bước 4.** Ý b: vì tích …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001519",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $A=x^3+y^3$ biết $x+y=5$; $xy=5$.",
+  "dap_an": "50",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa $x^3+y^3$ về biểu thức theo $x+y$ và $xy$ bằng hằng đẳng thức lập phương của một tổng.\n**Bước 1.** Viết khai triển $(x+y)^3=x^3+y^3+3xy(x+y)$ rồi chuyển hạng tử $3xy(x+y)$ sang vế bên kia.\n**Bước 2.** Suy ra $x^3+y^3$ bằng $(x+y)^3$ trừ đi $3xy(x+y)$, chỉ còn chứa $x+y$ và $xy$.\n**Bước 3.** Thay hai giá trị đã cho vào rồi tính.\n**Phần 2. Trình bày**\nTa có $(x+y)^3=x^3+3x^2y+3xy^2+y^3=x^3+y^3+3xy(x+y)$.\nSuy ra $A=x^3+y^3=(x+y)^3-3xy(x+y)$.\nThay $x+y=5$; $xy=5$ vào ta được:\n$A=5^3-3 \\cdot 5 \\cdot 5=125-75=50$\nVậy $A=50$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001206",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x}{x+5}+\\dfrac{5}{x+5}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai phân thức **cùng mẫu thức** thì cộng các tử thức, giữ nguyên mẫu thức.\n**Bước 1.** Kiểm tra mẫu thức của hai phân thức có giống nhau không và nêu điều kiện để mẫu khác 0.\n**Bước 2.** Cộng hai tử thức, giữ nguyên mẫu thức chung.\n**Bước 3.** Rút gọn phân thức vừa viết nếu tử và mẫu có nhân tử chung.\n**Phần 2. Trình bày**\nĐiều kiện: $x+5\\ne 0$ hay $x\\ne -5$.\n$\\dfrac{x}{x+5}+\\dfrac{5}{x+5}=\\dfrac{x+5}{x+5}$\n$=1$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002341",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $3x(1-x)-(x-2)^2=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển rồi hoàn thành bình phương để thấy biểu thức luôn khác $0$.\n**Bước 1.** Khai triển $3x(1-x)$ và $(x-2)^2$ rồi bỏ ngoặc đúng dấu.\n**Bước 2.** Gộp các hạng tử và đổi dấu để hệ số của $x^2$ dương.\n**Bước 3.** Viết biểu thức thành một bình phương cộng một số dương để kết luận về nghiệm.\n**Phần 2. Trình bày**\n$3x(1-x)-(x-2)^2=0$\n$3x-3x^2-x^2+4x-4=0$\n$-4x^2+7x-4=0$\n$4x^2-7x+4=0$\n$4x^2-7x+4=4\\left(x^2-2 \\cdot x \\cdot \\dfrac{7}{8}+\\dfrac{49}{64}\\right)+4-\\dfrac{49}{16}=4\\left(x-\\dfrac{7}{8}\\right)^2+\\dfrac{15}{16}$\nVì $4\\left(x-\\dfrac{7}{8}\\right)^2 \\ge 0$ nên $4\\left(x-\\dfrac{7}{8}\\right)^2+\\dfrac{15}{16} \\ge \\dfrac{15}{16}>0$.\nVậy không có giá trị nào …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T108000000368",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng giá trị biểu thức sau không phụ thuộc vào giá trị của biến:\n$3x(x-5y)+(y-5x)(-3y)-1-3(x^2-y^2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** muốn chứng tỏ biểu thức không phụ thuộc biến, rút gọn nó cho tới khi mọi hạng tử chứa biến triệt tiêu và chỉ còn một số.\n**Bước 1.** Bỏ ngoặc bằng cách nhân đơn thức với đa thức ở ba chỗ: $3x(x-5y)$, $(y-5x)(-3y)$ và $-3(x^2-y^2)$.\n**Bước 2.** Nhóm các hạng tử đồng dạng theo từng loại $x^2$, $xy$, $y^2$.\n**Bước 3.** Cộng trừ trong từng nhóm rồi kết luận biểu thức chỉ còn là một hằng số.\n**Chú ý:** dấu trừ trước $3(x^2-y^2)$ đổi dấu cả hai hạng tử trong ngoặc.\n**Phần 2. Trình bày**\n$3x(x-5y)+(y-5x)(-3y)-1-3(x^2-y^2)$\n$=3x^2-15xy-3y^2+15xy-1-3x^2+3y^2$\n$=(3x^2-3x^2)+(-15xy+15xy)+(-3y^2+3y^2)-1$\n$=-1$\nVậy giá trị của biểu thức luôn bằng $-1$, không phụ thuộc  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002236",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn các biểu thức sau: $B=\\left(\\dfrac{x+y}{2x-2y}-\\dfrac{x-y}{2x+2y}-\\dfrac{2y^2}{y^2-x^2}\\right):\\dfrac{2y}{x-y}$",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân tích mẫu: $2x-2y=2(x-y)$, $2x+2y=2(x+y)$, $y^2-x^2=-(x-y)(x+y)$; quy đồng với mẫu chung $2(x-y)(x+y)$ rồi chia.\n**Bước 1.** Phân tích ba mẫu thành nhân tử và chọn mẫu thức chung cho ba phân thức trong ngoặc.\n**Bước 2.** Quy đồng, đổi dấu phân thức cuối và cộng trừ các tử thức.\n**Bước 3.** Rút gọn kết quả trong ngoặc rồi thực hiện phép chia cho $\\dfrac{2y}{x-y}$.\n**Phần 2. Trình bày**\nVới $x\\neq \\pm y$, $y\\neq 0$:\n$\\dfrac{x+y}{2x-2y}-\\dfrac{x-y}{2x+2y}-\\dfrac{2y^2}{y^2-x^2}=\\dfrac{x+y}{2(x-y)}-\\dfrac{x-y}{2(x+y)}+\\dfrac{2y^2}{(x-y)(x+y)}$\n$=\\dfrac{(x+y)^2-(x-y)^2+4y^2}{2(x-y)(x+y)}$\n$=\\dfrac{4xy+4y^2}{2(x-y)(x+y)}=\\dfrac{4y(x+y)}{2(x-y)(x+y)}=\\dfrac{2y …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001863",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x(x-y)+2(x-y)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hai hạng tử có chung nhân tử là cả biểu thức trong ngoặc $(x-y)$.\n**Bước 1.** Nhận ra thừa số $(x-y)$ xuất hiện ở cả hai hạng tử.\n**Bước 2.** Đặt $(x-y)$ làm nhân tử chung ra ngoài, phần còn lại là tổng hai hạng tử đứng trước.\n**Bước 3.** Kiểm tra lại bằng cách nhân ngược ra xem có được đa thức ban đầu hay không.\n**Phần 2. Trình bày**\n$3x(x-y)+2(x-y)$\n$=(x-y)(3x+2)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002038",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(2x+5)^2=(x+2)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chuyển về một vế rồi dùng hiệu hai bình phương để được tích bằng $0$.\n**Bước 1.** Chuyển $(x+2)^2$ sang vế trái để vế phải bằng $0$.\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương cho vế trái.\n**Bước 3.** Một tích bằng $0$ khi có một thừa số bằng $0$, giải từng trường hợp.\n**Phần 2. Trình bày**\n$(2x+5)^2=(x+2)^2$\n$(2x+5)^2-(x+2)^2=0$\n$(2x+5-x-2)(2x+5+x+2)=0$\n$(x+3)(3x+7)=0$\n$x+3=0$ hoặc $3x+7=0$\n$x=-3$ hoặc $x=-\\dfrac73$\nVậy $x=-3$ hoặc $x=-\\dfrac73$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001178",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $5x^2+10x=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vế trái có nhân tử chung $5x$; đưa về một **tích bằng 0** thì ít nhất một thừa số phải bằng 0.\n**Bước 1.** Nhìn hai hạng tử $5x^2$ và $10x$ để tìm nhân tử chung của chúng.\n**Bước 2.** Đặt nhân tử chung ra ngoài để vế trái thành tích của hai thừa số, vế phải vẫn là 0.\n**Bước 3.** Cho từng thừa số bằng 0 rồi giải bằng quy tắc chuyển vế.\n**Thử lại:** thay từng giá trị $x$ tìm được vào đề, hai vế phải cùng bằng 0.\n**Phần 2. Trình bày**\n$5x^2+10x=0$\n$5x(x+2)=0$\nSuy ra $5x=0$ hoặc $x+2=0$\n$x=0$ hoặc $x=-2$\nVậy $x=0$ hoặc $x=-2$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001225",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phép tính $\\dfrac{6x+3}{9x}:\\dfrac{4x^2-1}{3x^2}$ ta được kết quả là:",
+  "lua_chon": [
+   "$\\dfrac{x}{2x-1}$.",
+   "$\\dfrac{3x}{2x+1}$.",
+   "$\\dfrac{x}{2x+1}$.",
+   "$\\dfrac{3x}{2x-1}$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chia hai phân thức là nhân phân thức thứ nhất với **phân thức nghịch đảo** của phân thức thứ hai; nên phân tích tử và mẫu thành nhân tử để rút gọn.\n**Bước 1.** Đổi phép chia thành phép nhân với phân thức nghịch đảo của $\\dfrac{4x^2-1}{3x^2}$.\n**Bước 2.** Phân tích $6x+3$ bằng cách đặt nhân tử chung và $4x^2-1$ bằng hằng đẳng thức hiệu hai bình phương.\n**Bước 3.** Nhân hai phân thức, rồi rút gọn các nhân tử chung ở tử và mẫu để được kết quả.\n**Phần 2. Trình bày**\n$\\dfrac{6x+3}{9x}:\\dfrac{4x^2-1}{3x^2}=\\dfrac{6x+3}{9x} \\cdot \\dfrac{3x^2}{4x^2-1}$\n$=\\dfrac{3(2x+1) \\cdot 3x^2}{9x(2x-1)(2x+1)}$\n$=\\dfrac{9x^2(2x+1)}{9x(2x-1)(2x+1)}$\n$=\\dfrac{x}{2x-1}$\nChọn A.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001224",
+  "loai": "trac_nghiem",
+  "de": "Kết quả rút gọn phân thức $\\dfrac{21x^3y^2}{14xy^6}$ là:",
+  "lua_chon": [
+   "$\\dfrac{3x^2}{2y^4}$.",
+   "$\\dfrac{2x^2}{3y^4}$.",
+   "$\\dfrac{2(x+5)}{3(y+5)}$.",
+   "$\\dfrac{2x^2y^4}{3y}$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** rút gọn phân thức là chia cả tử và mẫu cho **nhân tử chung** (cả phần hệ số lẫn phần biến).\n**Bước 1.** Tìm nhân tử chung của tử và mẫu: ƯCLN của hai hệ số, rồi từng biến lấy số mũ nhỏ hơn.\n**Bước 2.** Viết tử và mẫu thành tích có chứa nhân tử chung đó.\n**Bước 3.** Chia cả tử và mẫu cho nhân tử chung rồi so với các phương án.\n**Phần 2. Trình bày**\n$\\dfrac{21x^3y^2}{14xy^6}=\\dfrac{7xy^2 \\cdot 3x^2}{7xy^2 \\cdot 2y^4}$\n$=\\dfrac{3x^2}{2y^4}$\nChọn A.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002356",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử:\n$2xy+5x^2y-x^3y$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cả ba hạng tử đều chứa chung $xy$, nên dùng phương pháp đặt nhân tử chung.\n**Bước 1.** Tìm nhân tử chung: hệ số của các hạng tử không có ước chung lớn hơn 1, phần biến chung nhỏ nhất là $xy$.\n**Bước 2.** Đặt $xy$ ra ngoài ngoặc, chia từng hạng tử cho $xy$ để viết phần còn lại trong ngoặc.\n**Bước 3.** Kiểm tra trong ngoặc không còn nhân tử chung nào nữa thì dừng.\n**Phần 2. Trình bày**\n$2xy+5x^2y-x^3y$\n$=xy(2+5x-x^2)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001812",
+  "loai": "tu_luan",
+  "de": "Để chuẩn bị cho giải ARCHIMEDS CUP, một lớp 8 đã làm xong bảng hỏi về các môn thể thao yêu thích của các bạn trong lớp và thu được kết quả sau:\nBóng đá: 16 bạn; Cầu lông: 10 bạn; Cờ vua: 8 bạn; Bóng bàn: 4 bạn.\na) Vẽ biểu đồ hình cột biểu diễn bảng thống kê.\nb) Nhận xét các môn học yêu thích. Số bạn yêu bóng đá chiếm bao nhiêu phần trăm số học sinh cả lớp.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** vẽ mỗi môn thành một cột có chiều cao bằng số bạn; số học sinh cả lớp là tổng các số bạn ở bảng, rồi lập tỉ số phần trăm của môn bóng đá.\n**Bước 1.** Ý a: vẽ hai trục, chia trục đứng theo số bạn và trục ngang theo môn thể thao, mỗi môn một cột cùng độ rộng.\n**Bước 2.** Ý b: nhìn chiều cao các cột để nhận xét môn được yêu thích nhiều nhất và ít nhất.\n**Bước 3.** Cộng số bạn của bốn môn để biết số học sinh cả lớp.\n**Bước 4.** Lập tỉ số giữa số bạn yêu bóng đá và số học sinh cả lớp rồi đổi ra phần trăm.\n**Phần 2. Trình bày**\na) Vẽ biểu đồ cột: trục ngang ghi bốn môn thể thao, trục đứng ghi số bạn; chiều cao các cột lần lượt là 16, 10, 8, 4 như hình.\nb) Nhận x …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002153",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-5x+5y-y^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm $x^2-y^2$ và $-5x+5y$ để hai nhóm cùng xuất hiện thừa số $x-y$.\n**Bước 1.** Ghép hai hạng tử bậc hai $x^2$ và $-y^2$ thành một nhóm, hai hạng tử bậc nhất $-5x$ và $5y$ thành nhóm còn lại.\n**Bước 2.** Nhóm thứ nhất dùng hằng đẳng thức hiệu hai bình phương, nhóm thứ hai đặt nhân tử chung $-5$.\n**Bước 3.** Hai nhóm cùng chứa thừa số $x-y$ nên đặt thừa số này làm nhân tử chung.\n**Chú ý:** nhóm thứ hai phải đặt $-5$ (không phải $5$) để ra đúng thừa số $x-y$.\n**Phần 2. Trình bày**\n$x^2-5x+5y-y^2$\n$=(x^2-y^2)-(5x-5y)$\n$=(x-y)(x+y)-5(x-y)$\n$=(x-y)(x+y-5)$\nVậy $x^2-5x+5y-y^2=(x-y)(x+y-5)$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001466",
+  "loai": "tu_luan",
+  "de": "Triển khai biểu thức sau theo hằng đẳng thức: $8y^3-x^3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** lần này số hạng đứng đầu là $8y^3$ nên $A=2y$ và $B=x$, không giống các bài trước.\n**Bước 1.** Viết $8y^3=(2y)^3$ và xác định $A$, $B$ theo thứ tự đứng trước, đứng sau dấu trừ.\n**Bước 2.** Thay vào hằng đẳng thức hiệu hai lập phương với đúng thứ tự $A-B$.\n**Bước 3.** Tính $A^2$, $AB$, $B^2$ để viết thừa số thứ hai.\n**Phần 2. Trình bày**\n$8y^3-x^3=(2y)^3-x^3$\n$=(2y-x)((2y)^2+2y \\cdot x+x^2)$\n$=(2y-x)(4y^2+2xy+x^2)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001734",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x+3y-x^2-2xy-y^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ghép các hạng tử thành từng nhóm sao cho mỗi nhóm phân tích được (đặt nhân tử chung hoặc dùng hằng đẳng thức) và các nhóm cùng xuất hiện một nhân tử.\n**Bước 1.** Quan sát các hạng tử để chọn cách ghép nhóm: ghép $3x+3y=3(x+y)$ và $-(x^2+2xy+y^2)=-(x+y)^2$ để cả hai nhóm cùng có nhân tử $x+y$.\n**Bước 2.** Phân tích từng nhóm thành nhân tử, chú ý đổi dấu các hạng tử khi đặt dấu trừ ra ngoài ngoặc.\n**Bước 3.** Đặt nhân tử chung của các nhóm ra ngoài ngoặc để được một tích.\n**Bước 4.** Kiểm tra xem còn thừa số nào phân tích tiếp được không rồi nhân lại để thử kết quả.\n**Phần 2. Trình bày**\n$3x+3y-x^2-2xy-y^2$\n$=3(x+y)-(x+y)^2$\n$=(x+y)(3-x-y)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001883",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2+4x+3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tách hạng tử $4x$ thành hai hạng tử sao cho nhóm lại có nhân tử chung.\n**Bước 1.** Tìm hai số có tích bằng hệ số tự do 3 và tổng bằng hệ số của $x$ là 4.\n**Bước 2.** Tách $4x$ thành tổng hai hạng tử theo hai số vừa tìm.\n**Bước 3.** Nhóm các hạng tử, đặt nhân tử chung của từng nhóm rồi đặt nhân tử chung của cả biểu thức.\n**Phần 2. Trình bày**\n$x^2+4x+3$\n$=x^2+x+3x+3$\n$=x(x+1)+3(x+1)$\n$=(x+1)(x+3)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002097",
+  "loai": "tu_luan",
+  "de": "Triển khai biểu thức sau theo hằng đẳng thức: $(1+x)^3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** dùng hằng đẳng thức lập phương của một tổng $(A+B)^3=A^3+3A^2B+3AB^2+B^3$.\n**Bước 1.** Xác định hai số hạng của tổng là $A=1$ và $B=x$.\n**Bước 2.** Tính từng hạng tử của khai triển.\n**Bước 3.** Viết kết quả theo thứ tự bậc của $x$ tăng dần.\n**Phần 2. Trình bày**\n$(1+x)^3=1^3+3\\cdot 1^2\\cdot x+3\\cdot 1\\cdot x^2+x^3$\n$=1+3x+3x^2+x^3$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002083",
+  "loai": "tu_luan",
+  "de": "Thu gọn đơn thức sau rồi tìm bậc và hệ số: $\\dfrac23x^2\\cdot\\dfrac14xy\\cdot 3y^2\\left(\\dfrac25x^3y^4\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân bốn hệ số phân số với nhau (rút gọn khi nhân) rồi cộng số mũ các biến giống nhau.\n**Bước 1.** Nhân các hệ số $\\dfrac23$, $\\dfrac14$, $3$ và $\\dfrac25$, rút gọn trước khi nhân.\n**Bước 2.** Cộng số mũ của $x$ và của $y$ trong bốn thừa số.\n**Bước 3.** Tìm bậc bằng tổng số mũ và đọc hệ số.\n**Phần 2. Trình bày**\n$\\dfrac23x^2\\cdot\\dfrac14xy\\cdot 3y^2\\left(\\dfrac25x^3y^4\\right)$\n$=\\left(\\dfrac23\\cdot\\dfrac14\\cdot 3\\cdot\\dfrac25\\right)x^{2+1+3}y^{1+2+4}$\n$=\\dfrac15x^6y^7$.\nHệ số là $\\dfrac15$, bậc là $6+7=13$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001322",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $(x-5)(x^2+5x+25)-x(x^2+7)$ tại $x=5$ là",
+  "lua_chon": [
+   "$-125$",
+   "$-140$",
+   "$-150$",
+   "$-160$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nên rút gọn biểu thức trước rồi mới thay số; tích đầu là hằng đẳng thức hiệu hai lập phương nên triệt tiêu được $x^3$.\n**Bước 1.** Nhận ra tích $(x-5)(x^2+5x+25)$ có dạng $(A-B)(A^2+AB+B^2)$ với $A=x$, $B=5$.\n**Bước 2.** Nhân đơn thức $x$ với đa thức trong ngoặc thứ hai để bỏ ngoặc, chú ý dấu trừ đứng trước.\n**Bước 3.** Thu gọn các hạng tử đồng dạng để được biểu thức đơn giản.\n**Bước 4.** Thay $x=5$ vào biểu thức đã thu gọn và tính.\n**Phần 2. Trình bày**\n$(x-5)(x^2+5x+25)-x(x^2+7)$\n$=x^3-5^3-x^3-7x$\n$=x^3-125-x^3-7x$\n$=-125-7x$\nThay $x=5$ vào biểu thức vừa rút gọn ta được:\n$-125-7 \\cdot 5=-125-35=-160$\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001265",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(x-1)(x+1)-x(x+5)=7$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển hai tích ở vế trái, các hạng tử $x^2$ triệt tiêu nên chỉ còn một hạng tử chứa $x$.\n**Bước 1.** Khai triển $(x-1)(x+1)$ bằng hằng đẳng thức hiệu hai bình phương và $x(x+5)$ bằng phân phối.\n**Bước 2.** Bỏ ngoặc với dấu trừ phía trước, đổi dấu cả hai hạng tử trong ngoặc, rồi thu gọn vế trái.\n**Bước 3.** Chuyển vế để tách riêng hạng tử chứa $x$ và chia hai vế cho hệ số của $x$.\n**Chú ý:** dấu trừ đứng trước $x(x+5)$ phải đổi dấu cho cả $x^2$ và $5x$.\n**Phần 2. Trình bày**\n$(x-1)(x+1)-x(x+5)=7$\n$x^2-1-x^2-5x=7$\n$-5x-1=7$\n$-5x=8$\n$x=-\\dfrac{8}{5}$\nVậy $x=-\\dfrac{8}{5}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001902",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $5x(x-3)=x-3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chuyển $x-3$ sang vế trái rồi đặt nhân tử chung $(x-3)$, không chia hai vế cho $x-3$.\n**Bước 1.** Chuyển $x-3$ sang vế trái để vế phải bằng 0.\n**Bước 2.** Đặt nhân tử chung $(x-3)$ ra ngoài ngoặc.\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm $x$.\n**Phần 2. Trình bày**\n$5x(x-3)=x-3$\n$5x(x-3)-(x-3)=0$\n$(x-3)(5x-1)=0$\nSuy ra $x-3=0$ hoặc $5x-1=0$.\n$x=3$ hoặc $x=\\dfrac{1}{5}$.\nVậy $x=3$ hoặc $x=\\dfrac{1}{5}$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002311",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng sau đây cho biết kết quả xếp hạng thế giới của đội tuyển bóng đá nam Việt Nam và Thái Lan vào tháng 10 trong 10 năm từ năm 2013 đến năm 2022.\nTrong các khẳng định sau, khẳng định nào là đúng?",
+  "lua_chon": [
+   "Từ năm 2013 đến năm 2022, thành tích của đội tuyển bóng đá nam Thái Lan tốt hơn thành tích của đội tuyển bóng đá nam Việt Nam.",
+   "Năm 2015, đội tuyển bóng đá nam Thái Lan xếp hạng thấp hơn (đứng sau) đội tuyển bóng đá nam Việt Nam.",
+   "Trong 10 năm, thứ hạng cao nhất của đội tuyển bóng đá nam Việt Nam là hạng 149 thế giới, đạt được vào năm 2015.",
+   "Trong 10 năm, thứ hạng cao nhất của đội tuyển bóng đá nam Việt Nam là hạng 94 thế giới, đạt được vào năm 2020."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** trong bảng xếp hạng, số hạng càng nhỏ thì thành tích càng tốt; hạng cao nhất là số nhỏ nhất.\n**Bước 1.** Đọc các số hạng của đội Việt Nam theo từng năm từ đường màu đậm, nhớ rằng hạng nhỏ hơn là tốt hơn.\n**Bước 2.** So sánh hai đội ở một vài năm tiêu biểu (trong đó có năm 2015) để kiểm tra phương án A và B.\n**Bước 3.** Tìm hạng nhỏ nhất của Việt Nam và năm đạt được để đối chiếu phương án C và D.\n**Phần 2. Trình bày**\nHạng của Việt Nam từ 2013 đến 2022 là: $144$; $136$; $149$; $136$; $121$; $102$; $97$; $94$; $98$; $96$.\nNăm 2014 Việt Nam hạng $136$, Thái Lan hạng $165$ nên Thái Lan không tốt hơn trong cả giai đoạn, A sai.\nNăm 2015 Thái Lan hạng $145$, Việt …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001077",
+  "loai": "trac_nghiem",
+  "de": "Trong các hàm số sau, hàm số bậc nhất là:",
+  "lua_chon": [
+   "$y=0x+4$",
+   "$y=2x-1$",
+   "$y=-3x^2+5$",
+   "$y=\\dfrac{5}{x}+2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** hàm số bậc nhất có dạng $y=ax+b$ với $a\\ne 0$, nghĩa là $x$ chỉ có mũ 1, không nằm ở mẫu và hệ số của $x$ khác 0.\n**Bước 1.** Nhắc lại định nghĩa: hàm số bậc nhất là hàm số cho bởi công thức $y=ax+b$, trong đó $a$, $b$ là các số cho trước và $a\\ne 0$.\n**Bước 2.** Với mỗi phương án, kiểm tra biến $x$ có xuất hiện đúng dạng \"một số nhân $x$, cộng một số\" hay không (loại mũ khác 1, biến ở mẫu).\n**Bước 3.** Với phương án có dạng $ax+b$, kiểm tra thêm hệ số $a$ có khác 0 không rồi mới kết luận.\n**Chú ý:** $y=0x+4$ trông giống dạng $ax+b$ nhưng $a=0$, thực chất là hàm hằng.\n**Phần 2. Trình bày**\n$y=0x+4$ có $a=0$ nên không phải hàm số bậc nhất.\n$y=-3x^2+5$ chứa  …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001931",
+  "loai": "trac_nghiem",
+  "de": "Tích của hai đơn thức $x^2y$ và $-2x^3y^4$ là:",
+  "lua_chon": [
+   "$-2x^4y^5$",
+   "$-2x^5y^5$",
+   "$-x^5y^5$",
+   "$x^5y^5$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhân hai đơn thức là nhân các hệ số với nhau và nhân các lũy thừa cùng cơ số bằng cách cộng số mũ.\n**Bước 1.** Nhân hệ số của hai đơn thức, chú ý hệ số của $x^2y$ là $1$.\n**Bước 2.** Nhân phần biến: cộng số mũ của $x$ với nhau và số mũ của $y$ với nhau.\n**Bước 3.** Viết tích gồm hệ số và phần biến rồi đối chiếu với các phương án.\n**Phần 2. Trình bày**\n$x^2y\\cdot(-2x^3y^4)=1\\cdot(-2)\\cdot x^{2+3}\\cdot y^{1+4}=-2x^5y^5$\nChọn B.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001905",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x^2-4+(x-2)^2=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $x^2-4=(x-2)(x+2)$ nên hai hạng tử có nhân tử chung $(x-2)$.\n**Bước 1.** Phân tích vế trái $x^2-4$ thành tích $(x-2)(x+2)$ bằng hằng đẳng thức.\n**Bước 2.** Đặt nhân tử chung $(x-2)$ ra ngoài ngoặc và thu gọn nhân tử còn lại.\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm $x$.\n**Phần 2. Trình bày**\n$x^2-4+(x-2)^2=0$\n$(x-2)(x+2)+(x-2)^2=0$\n$(x-2)[(x+2)+(x-2)]=0$\n$(x-2) \\cdot 2x=0$\nSuy ra $x-2=0$ hoặc $2x=0$.\n$x=2$ hoặc $x=0$.\nVậy $x=2$ hoặc $x=0$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002059",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $D=x^2+4xy+5y^2-6y+17$",
+  "dap_an": "8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm $x^2+4xy+4y^2$ thành bình phương rồi hoàn thành bình phương cho phần còn lại theo $y$.\n**Bước 1.** Tách $5y^2=4y^2+y^2$ để nhóm ba hạng tử đầu thành bình phương $(x+2y)^2$.\n**Bước 2.** Nhóm $y^2-6y+9$ thành bình phương $(y-3)^2$ sau khi tách $17=9+8$.\n**Bước 3.** Dùng hai bình phương không âm để tìm giá trị nhỏ nhất và các giá trị $x$, $y$ tương ứng.\n**Phần 2. Trình bày**\n$D=x^2+4xy+4y^2+y^2-6y+9+8=(x+2y)^2+(y-3)^2+8$\nVì $(x+2y)^2\\ge 0$ và $(y-3)^2\\ge 0$ nên $D\\ge 8$.\nDấu \"$=$\" xảy ra khi $x+2y=0$ và $y-3=0$, tức là $y=3$ và $x=-6$.\nVậy giá trị nhỏ nhất của $D$ là $8$, đạt được khi $x=-6$ và $y=3$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001832",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $(x+1)^3-(x-2)(x^2+2x+4)-3(x^2+1)=12$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển hai hằng đẳng thức bậc ba, các hạng tử $x^3$ và $x^2$ triệt tiêu nên còn một đẳng thức bậc nhất đối với $x$.\n**Bước 1.** Khai triển $(x+1)^3$ bằng hằng đẳng thức lập phương của một tổng.\n**Bước 2.** Nhận ra $(x-2)(x^2+2x+4)=x^3-8$ (hằng đẳng thức hiệu hai lập phương) và nhân $-3$ vào $x^2+1$.\n**Bước 3.** Rút gọn vế trái rồi chuyển vế để tìm $x$.\n**Phần 2. Trình bày**\n$(x+1)^3-(x-2)(x^2+2x+4)-3(x^2+1)=12$\n$x^3+3x^2+3x+1-(x^3-8)-3x^2-3=12$\n$x^3+3x^2+3x+1-x^3+8-3x^2-3=12$\n$3x+6=12$\n$3x=6$\n$x=2$.\nVậy $x=2$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002037",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(2x+3)(1-2x)+4x^2-1=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** viết $4x^2-1=-(1-2x)(1+2x)$ để xuất hiện nhân tử chung $(1-2x)$.\n**Bước 1.** Phân tích $4x^2-1$ bằng hiệu hai bình phương rồi đổi dấu một thừa số.\n**Bước 2.** Đặt nhân tử chung $(1-2x)$ ra ngoài ngoặc và thu gọn trong ngoặc.\n**Bước 3.** Một tích bằng $0$ khi có một thừa số bằng $0$, giải từng trường hợp.\n**Phần 2. Trình bày**\n$(2x+3)(1-2x)+4x^2-1=0$\n$(2x+3)(1-2x)-(1-2x)(1+2x)=0$\n$(1-2x)\\left[(2x+3)-(1+2x)\\right]=0$\n$(1-2x)\\cdot 2=0$\n$1-2x=0$\n$x=\\dfrac12$\nVậy $x=\\dfrac12$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001484",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây **không** phải là phân thức?",
+  "lua_chon": [
+   "$\\dfrac{x+1}{2x-3}$",
+   "$\\dfrac{5xy}{x+y}$",
+   "$x^2+2xy$",
+   "$\\dfrac{\\sqrt{x}}{x-8}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức là biểu thức dạng $\\dfrac{A}{B}$ với $A$, $B$ là các đa thức và $B$ khác đa thức $0$.\n**Bước 1.** Nhắc lại định nghĩa phân thức đại số và nhớ rằng mỗi đa thức cũng là một phân thức (mẫu bằng $1$).\n**Bước 2.** Kiểm tra tử và mẫu của từng phương án có phải đa thức hay không.\n**Bước 3.** Loại phương án có tử hoặc mẫu chứa căn của biến, vì đó không phải đa thức.\n**Phần 2. Trình bày**\nCác biểu thức ở A, B có tử và mẫu đều là đa thức nên là phân thức.\n$x^2+2xy$ là đa thức nên cũng là phân thức (mẫu bằng $1$).\nBiểu thức $\\dfrac{\\sqrt{x}}{x-8}$ có tử $\\sqrt{x}$ không phải là đa thức nên không phải là phân thức.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001719",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^4-2x^3+x^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ghép các hạng tử thành từng nhóm sao cho mỗi nhóm phân tích được (đặt nhân tử chung hoặc dùng hằng đẳng thức) và các nhóm cùng xuất hiện một nhân tử.\n**Bước 1.** Quan sát các hạng tử để chọn cách ghép nhóm: đặt $x^2$ làm nhân tử chung, thừa số còn lại là bình phương của một hiệu.\n**Bước 2.** Phân tích từng nhóm thành nhân tử, chú ý đổi dấu các hạng tử khi đặt dấu trừ ra ngoài ngoặc.\n**Bước 3.** Đặt nhân tử chung của các nhóm ra ngoài ngoặc để được một tích.\n**Bước 4.** Kiểm tra xem còn thừa số nào phân tích tiếp được không rồi nhân lại để thử kết quả.\n**Phần 2. Trình bày**\n$x^4-2x^3+x^2$\n$=x^2(x^2-2x+1)$\n$=x^2(x-1)^2$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002358",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử:\n$x^3+x^2y-x^2z-xyz$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đặt $x$ làm nhân tử chung trước, rồi nhóm hạng tử trong ngoặc để xuất hiện nhân tử chung mới.\n**Bước 1.** Cả bốn hạng tử đều chứa $x$, nên đặt $x$ ra ngoài ngoặc trước.\n**Bước 2.** Trong ngoặc còn bốn hạng tử, nhóm thành hai cặp sao cho mỗi cặp đặt được nhân tử chung và hai cặp có nhân tử chung giống nhau.\n**Bước 3.** Đặt nhân tử chung của hai nhóm để viết thành tích.\n**Phần 2. Trình bày**\n$x^3+x^2y-x^2z-xyz$\n$=x(x^2+xy-xz-yz)$\n$=x[x(x+y)-z(x+y)]$\n$=x(x+y)(x-z)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002267",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $1-2y+y^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** ba hạng tử có dạng $A^2-2AB+B^2$ nên là bình phương của một hiệu.\n**Bước 1.** Nhận ra hai hạng tử là bình phương: $1=1^2$ và $y^2$.\n**Bước 2.** Kiểm tra hạng tử còn lại có đúng bằng $-2 \\cdot 1 \\cdot y$ hay không.\n**Bước 3.** Viết đa thức thành bình phương của hiệu tương ứng.\n**Phần 2. Trình bày**\n$1-2y+y^2=1^2-2 \\cdot 1 \\cdot y+y^2=(1-y)^2$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T108020202088",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $A = \\dfrac{17}{2}(x+y)^2 + \\dfrac{1}{2}(x-y-2)^2 + 3$.",
+  "lua_chon": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "dap_an": "3",
+  "loi_giai": "Ta có: $A = \\dfrac{17}{2}(x+y)^2 + \\dfrac{1}{2}(x-y-2)^2 + 3$.\nVì $\\dfrac{17}{2}(x+y)^2 \\ge 0$ và $\\dfrac{1}{2}(x-y-2)^2 \\ge 0$ nên $A \\ge 3$.\nDấu \"=\" xảy ra khi $x+y=0$ và $x-y-2=0$.\nSuy ra $x=1$, $y=-1$.\nVậy GTNN của $A$ là 3, đạt được khi $x=1$, $y=-1$.",
+  "nhan_cu": "GTLN - GTNN của biểu thức hai biến › GTLN - GTNN của biểu thức hai biến dạng tổng các bình phương"
+ },
+ {
+  "ma_cau": "T1080000002039",
+  "loai": "tu_luan",
+  "de": "Một xe khách đi từ Quảng Ninh lên Hà Nội với vận tốc $(9x+15)$ km/h trong thời gian $(x-2)$ giờ.\na) Viết biểu thức đại số tính quãng đường Quảng Ninh - Hà Nội theo $x$.\nb) Tính quãng đường Quảng Ninh - Hà Nội khi $x=5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** quãng đường bằng vận tốc nhân thời gian, rồi nhân phân phối để thu gọn thành đa thức.\n**Bước 1.** Ý a: lập tích của vận tốc $(9x+15)$ và thời gian $(x-2)$.\n**Bước 2.** Ý a: nhân hai đa thức rồi gộp các hạng tử đồng dạng.\n**Bước 3.** Ý b: thay $x=5$ vào biểu thức vừa tìm hoặc vào tích ban đầu rồi tính.\n**Phần 2. Trình bày**\na) Quãng đường Quảng Ninh - Hà Nội là:\n$S=(9x+15)(x-2)$\n$=9x^2-18x+15x-30$\n$=9x^2-3x-30$ (km)\nb) Thay $x=5$ vào $S$ ta được:\n$S=9\\cdot 5^2-3\\cdot 5-30=225-15-30=180$ (km)\nVậy quãng đường Quảng Ninh - Hà Nội là $180$ km.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002109",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức thành nhân tử: $\\dfrac25x^2+5x^3+x^2y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** cả ba hạng tử đều chứa $x^2$, đặt $x^2$ làm nhân tử chung.\n**Bước 1.** Tìm nhân tử chung là $x^2$.\n**Bước 2.** Chia từng hạng tử cho $x^2$ để được các hạng tử trong ngoặc.\n**Bước 3.** Viết kết quả dưới dạng tích của nhân tử chung và đa thức trong ngoặc.\n**Phần 2. Trình bày**\n$\\dfrac25x^2+5x^3+x^2y$\n$=x^2\\left(\\dfrac25+5x+y\\right)$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002223",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $x^2+xy+3y-9$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm $x^2-9$ (hiệu hai bình phương) và $xy+3y$ (có nhân tử chung $y$) để cùng xuất hiện thừa số $(x+3)$.\n**Bước 1.** Nhóm $x^2-9$ lại với nhau và nhóm $xy+3y$ với nhau.\n**Bước 2.** Phân tích nhóm đầu bằng hằng đẳng thức và đặt nhân tử chung $y$ ở nhóm sau.\n**Bước 3.** Đặt thừa số chung $(x+3)$ ra ngoài.\n**Phần 2. Trình bày**\n$x^2+xy+3y-9$\n$=(x^2-9)+(xy+3y)$\n$=(x-3)(x+3)+y(x+3)$\n$=(x+3)(x-3+y)$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001837",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2+4+4-9y^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn trước: $4+4=8$, đa thức chỉ còn $x^2-9y^2+8$; phần $x^2-9y^2$ là hiệu hai bình phương nhưng hằng số $8$ không ghép vào được.\n**Bước 1.** Cộng hai hằng số $4+4$ để thu gọn đa thức.\n**Bước 2.** Nếu đa thức là tích hai nhân tử bậc nhất thì phần bậc hai $x^2-9y^2=(x-3y)(x+3y)$ buộc hai nhân tử có dạng $x-3y+m$ và $x+3y+n$.\n**Bước 3.** Nhân thử $(x-3y+m)(x+3y+n)$, so hệ số của $x$, $y$ và hằng số với $x^2-9y^2+8$ để thấy không có $m$, $n$ nào thoả mãn.\n**Phần 2. Trình bày**\n$x^2+4+4-9y^2=x^2-9y^2+8$.\nGiả sử $x^2-9y^2+8=(x-3y+m)(x+3y+n)$ với $m$, $n$ là hằng số.\nTa có $(x-3y+m)(x+3y+n)=x^2-9y^2+(m+n)x+3(m-n)y+mn$.\nSo sánh hệ số: $m+n=0$, $m-n=0$ và $mn=8 …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000002279",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x-3}{x+2}$ và $B=\\dfrac{6-7x}{x^2-4}+\\dfrac{3}{x+2}-\\dfrac{x}{2-x}$.\na) Tìm ĐKXĐ của $B$ và rút gọn $B$.\nb) Cho $A=\\dfrac{1}{2}$. Khi đó hãy tính giá trị của $B$.\nc) Đặt $M=\\dfrac{A}{B}$. Tìm các giá trị của $x$ để $|M|=-M$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa $B$ về một phân thức đơn giản nhờ đổi $\\dfrac{x}{2-x}$ thành $-\\dfrac{x}{x-2}$; ý c dùng tính chất $|M|=-M$ chỉ xảy ra khi $M$ không dương.\n**Bước 1.** Ý a: tìm các giá trị làm các mẫu bằng $0$; đổi dấu để các mẫu đều có thừa số $x-2$ hoặc $x+2$, quy đồng và rút gọn.\n**Bước 2.** Ý b: từ $A=\\dfrac{1}{2}$ giải ra $x$ bằng cách nhân chéo, kiểm tra điều kiện rồi thay vào $B$ đã rút gọn.\n**Bước 3.** Ý c: lập $M=\\dfrac{A}{B}$ và rút gọn, rồi nhắc lại $|M|=-M$ khi và chỉ khi $M \\le 0$.\n**Bước 4.** Ý c (tiếp): xét dấu của thương $\\dfrac{x-3}{x}$: nó không dương khi tử và mẫu trái dấu hoặc tử bằng $0$, sau cùng đối chiếu điều kiện xác định.\n**Phần 2. Trình bày* …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001792",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^2-2x-8=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đưa vế trái về tích bằng 0 bằng cách phân tích thành nhân tử, rồi cho từng nhân tử bằng 0.\n**Bước 1.** Chuyển mọi hạng tử về vế trái để vế phải bằng 0 (nếu cần) và thu gọn vế trái.\n**Bước 2.** Phân tích vế trái thành tích các nhân tử bằng cách tách hạng tử $-2x=2x-4x$ (hai số có tích $-8$ và tổng $-2$).\n**Bước 3.** Vì tích bằng 0 khi một trong các nhân tử bằng 0, cho từng nhân tử chứa $x$ bằng 0 rồi giải từng trường hợp.\n**Bước 4.** Ghi lại mọi giá trị của $x$ tìm được, bỏ giá trị trùng, rồi kết luận.\n**Phần 2. Trình bày**\n$x^2-2x-8=0$\n$x^2+2x-4x-8=0$\n$x(x+2)-4(x+2)=0$\n$(x+2)(x-4)=0$\nVì tích bằng 0 nên $x+2=0$ hoặc $x-4=0$.\nTừ $x+2=0$ suy ra $x=-2$.\nTừ $x- …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001327",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $A=(x-2)^2-x(x-6)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** khai triển cả hai phần (bình phương một hiệu và tích đơn thức với đa thức) rồi thu gọn: hai hạng tử bậc hai sẽ triệt tiêu nhau.\n**Bước 1.** Khai triển $(x-2)^2$ bằng hằng đẳng thức bình phương của một hiệu.\n**Bước 2.** Khai triển $x(x-6)$ bằng cách nhân $x$ với từng hạng tử trong ngoặc, giữ nguyên dấu trừ đứng trước.\n**Bước 3.** Bỏ ngoặc (đổi dấu mọi hạng tử trong ngoặc sau dấu trừ), rồi nhóm và thu gọn các hạng tử đồng dạng.\n**Chú ý:** dấu trừ trước $x(x-6)$ làm đổi dấu cả hai hạng tử $x^2$ và $-6x$.\n**Phần 2. Trình bày**\n$A=(x-2)^2-x(x-6)$\n$=x^2-4x+4-x^2+6x$\n$=(x^2-x^2)+(-4x+6x)+4$\n$=2x+4$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T108000000039",
+  "loai": "tu_luan",
+  "de": "Cô Thu có một mảnh vườn hình chữ nhật. Cô chia mảnh vườn này làm hai khu đất hình chữ nhật để trồng rau và trồng hoa (với các kích thước có trong hình vẽ).\na) Viết biểu thức biểu thị diện tích mảnh vườn theo $x$, $y$.\nb) Tính diện tích khu đất trồng rau khi $x=4$ và $y=5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** diện tích hình chữ nhật bằng chiều dài nhân chiều rộng; khu trồng rau có cùng chiều rộng $2y$ với mảnh vườn, còn chiều dài của nó phải tính bằng hiệu hai kích thước trên hình.\n**Bước 1.** Ý a: đọc từ hình chiều dài $2x+10$ và chiều rộng $2y$ của cả mảnh vườn, rồi nhân hai biểu thức này.\n**Bước 2.** Ý a: nhân đơn thức với đa thức để bỏ ngoặc và thu được biểu thức diện tích.\n**Bước 3.** Ý b: tìm chiều dài khu trồng rau bằng cách lấy chiều dài cả mảnh vườn trừ đi bề rộng khu trồng hoa.\n**Bước 4.** Ý b: viết diện tích khu trồng rau theo $x$, $y$ rồi mới thay $x=4$, $y=5$ và tính.\n**Chú ý:** ghi đơn vị mét vuông cho đáp số của cả hai ý, và khi bỏ ngoặc ở hiệu $ …",
+  "co_hinh": true,
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001541",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^4-x^2+2xy-y^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm ba hạng tử cuối: $-x^2+2xy-y^2=-(x-y)^2$, để đa thức thành hiệu của $(x^2)^2$ và $(x-y)^2$.\n**Bước 1.** Giữ riêng $x^4$ và nhóm ba hạng tử cuối với dấu trừ đứng ngoài.\n**Bước 2.** Nhận ra nhóm ba hạng tử là bình phương của một hiệu.\n**Bước 3.** Áp dụng hiệu hai bình phương với $A=x^2$ và $B=x-y$.\n**Phần 2. Trình bày**\n$x^4-x^2+2xy-y^2=x^4-(x^2-2xy+y^2)$\n$=(x^2)^2-(x-y)^2$\n$=(x^2-x+y)(x^2+x-y)$",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000003034",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm các số nguyên $x,\\ y$ thoả mãn đẳng thức $xy+x+4y+4=15$.",
+  "dap_an": "$(x;y)\\in\\{(-19;-2);(-9;-4);(-7;-6);(-5;-16);(-3;14);(-1;4);(1;2);(11;0)\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm các hạng tử để đưa vế trái về tích hai nhân tử chứa $x$ và $y$, vế phải là một số nguyên; mỗi nhân tử là ước của số đó.\n**Bước 1.** Nhóm hạng tử và đặt nhân tử chung để vế trái thành tích $(x+a)(y+b)$.\n**Bước 2.** Vì $x,y$ nguyên nên hai nhân tử là các số nguyên có tích bằng số đã cho: liệt kê các ước (cả số dương và số âm).\n**Bước 3.** Lập bảng các trường hợp, tìm $x$ và $y$ tương ứng rồi kết luận.\n**Phần 2. Trình bày**\nTa có $xy+x+4y+4=x(y+1)+4(y+1)=(x+4)(y+1)$.\nDo đó $(x+4)(y+1)=15$. Vì $x,\\ y\\in\\mathbb{Z}$ nên $x+4$ và $y+1$ là các ước của $15$ có tích bằng $15$.\nTa có $\\text{Ư}(15)=\\{-15;-5;-3;-1;1;3;5;15\\}$.\nVới $x+4=-15$ thì $x=-15-4=-19$ và $y …",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001232",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x-1)(x^2+x+1)-(x^2-1)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** thu gọn vế trái thành một tích bằng $0$; tích bằng $0$ thì ít nhất một thừa số bằng $0$.\n**Bước 1.** Nhận ra $(x-1)(x^2+x+1)$ là hiệu hai lập phương và khai triển nó.\n**Bước 2.** Bỏ ngoặc của $-(x^2-1)$ (đổi dấu cả hai hạng tử) rồi thu gọn vế trái.\n**Bước 3.** Đặt nhân tử chung để viết vế trái thành tích của hai thừa số.\n**Bước 4.** Cho từng thừa số bằng $0$ rồi tìm $x$ ở mỗi trường hợp.\n**Chú ý:** phải nêu đủ cả hai giá trị của $x$, không bỏ sót trường hợp thừa số $x^2=0$.\n**Phần 2. Trình bày**\n$(x-1)(x^2+x+1)-(x^2-1)=0$\n$x^3-1-x^2+1=0$\n$x^3-x^2=0$\n$x^2(x-1)=0$\nDo đó $x^2=0$ hoặc $x-1=0$.\nVới $x^2=0$ thì $x=0$.\nVới $x-1=0$ thì $x=1$.\nVậy $x=0$ hoặc $x=1$.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ },
+ {
+  "ma_cau": "T1080000001490",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào dưới đây **không** phải là phân thức đại số?",
+  "lua_chon": [
+   "$2y^2-3$",
+   "$x+1$",
+   "$\\dfrac{5-x}{x+1}$ (với $x\\ne -1$)",
+   "$\\dfrac{x-3}{\\sqrt{x}}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** phân thức có tử và mẫu đều là đa thức; đa thức cũng là phân thức.\n**Bước 1.** Nhắc lại định nghĩa phân thức đại số.\n**Bước 2.** Kiểm tra tử và mẫu của từng phương án có phải là đa thức hay không.\n**Bước 3.** Loại phương án có căn của biến nằm trong mẫu hoặc tử.\n**Phần 2. Trình bày**\n$2y^2-3$ và $x+1$ là các đa thức nên là phân thức (mẫu bằng $1$).\n$\\dfrac{5-x}{x+1}$ có tử, mẫu là đa thức nên là phân thức.\n$\\dfrac{x-3}{\\sqrt{x}}$ có mẫu $\\sqrt{x}$ không phải là đa thức nên không phải là phân thức.\nChọn D.",
+  "nhan_cu": "Chưa phân dạng › Chưa phân dạng"
+ }
+]
