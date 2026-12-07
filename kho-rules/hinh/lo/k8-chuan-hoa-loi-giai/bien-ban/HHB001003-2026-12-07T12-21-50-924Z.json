@@ -1,0 +1,22 @@
+[
+ {
+  "ma_cau": "HHC017422",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $MN$ là đường trung bình của tam giác $ABC$; $N$ là trung điểm của cả $AC$ và $MK$ nên $AKCM$ là hình bình hành.\n**Bước 1.** $M$, $N$ là trung điểm hai cạnh $AB$, $AC$ nên $MN$ là đường trung bình của $\\triangle ABC$, dùng tính chất của nó để so sánh $MN$ với $BC$.\n\n**Phần 2. Trình bày**\nXét $\\triangle ABC$ có:\n$M$ là trung điểm của $AB$ (gt);\n$N$ là trung điểm của $AC$ (gt)\nnên $MN$ là đường trung bình của $\\triangle ABC$ (định nghĩa).\nSuy ra $MN\\parallel BC$ và $MN=\\dfrac{1}{2}BC$ (tính chất đường trung bình).\nVậy $BC=2MN$."
+ },
+ {
+  "ma_cau": "HHC017423",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $MN$ là đường trung bình của tam giác $ABC$; $N$ là trung điểm của cả $AC$ và $MK$ nên $AKCM$ là hình bình hành.\n**Bước 1.** Chứng minh tứ giác $BMKC$ có một cặp cạnh đối song song và bằng nhau: $MK\\parallel BC$ từ $MN\\parallel BC$, và $MK=BC$ từ $MK=2MN$ cùng ý a.\n\n**Phần 2. Trình bày**\n$N$ là trung điểm của $MK$ (gt)\nnên $MK=2MN$ và $K$ thuộc đường thẳng $MN$.\nMà $MN\\parallel BC$ (câu a)\nnên $MK\\parallel BC$.\nMà $BC=2MN$ (câu a)\nnên $MK=BC$.\nXét tứ giác $BMKC$ có:\n$MK\\parallel BC$ (cmt);\n$MK=BC$ (cmt)\nnên $BMKC$ là hình bình hành\n(dấu hiệu nhận biết hình bình hành)."
+ },
+ {
+  "ma_cau": "HHC017424",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $MN$ là đường trung bình của tam giác $ABC$; $N$ là trung điểm của cả $AC$ và $MK$ nên $AKCM$ là hình bình hành.\n**Bước 1.** Tứ giác $AKCM$ có hai đường chéo $AC$ và $MK$ cắt nhau tại trung điểm $N$ của mỗi đường nên là hình bình hành.\n\n**Phần 2. Trình bày**\nXét tứ giác $AKCM$ có:\n$N$ là trung điểm của $AC$ (gt);\n$N$ là trung điểm của $MK$ (gt)\nnên $AKCM$ là hình bình hành\n(dấu hiệu nhận biết hình bình hành)."
+ },
+ {
+  "ma_cau": "HHC017425",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $MN$ là đường trung bình của tam giác $ABC$; $N$ là trung điểm của cả $AC$ và $MK$ nên $AKCM$ là hình bình hành.\n**Bước 1.** Hình bình hành là hình chữ nhật khi có hai đường chéo bằng nhau, tức $AC=MK$; thay $MK=BC$ để tìm điều kiện của tam giác $ABC$.\n\n**Phần 2. Trình bày**\nHình bình hành $AKCM$ là hình chữ nhật\nkhi $AC=MK$ (dấu hiệu nhận biết hình chữ nhật).\nMà $MK=BC$ (câu b)\nnên cần $AC=BC$.\nNgược lại, nếu $AC=BC$ thì $AC=MK$,\nhình bình hành $AKCM$ có hai đường chéo bằng nhau\nnên là hình chữ nhật (dấu hiệu nhận biết hình chữ nhật).\nVậy $\\triangle ABC$ cần cân tại $C$ ($CA=CB$)."
+ },
+ {
+  "ma_cau": "HHC015573",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $MN$ là đường trung bình của tam giác $ABC$; $N$ là trung điểm của cả $AC$ và $MK$ nên $AKCM$ là hình bình hành.\n\n**Bước 1.** Ý a: $M$, $N$ là trung điểm hai cạnh $AB$, $AC$ nên $MN$ là đường trung bình của $\\triangle ABC$, dùng tính chất của nó để so sánh $MN$ với $BC$.\n\n**Bước 2.** Ý b: chứng minh tứ giác $BMKC$ có một cặp cạnh đối song song và bằng nhau: $MK\\parallel BC$ từ $MN\\parallel BC$, và $MK=BC$ từ $MK=2MN$ cùng ý a.\n\n**Bước 3.** Ý c: tứ giác $AKCM$ có hai đường chéo $AC$ và $MK$ cắt nhau tại trung điểm $N$ của mỗi đường nên là hình bình hành.\n\n**Bước 4.** Ý d: hình bình hành là hình chữ nhật khi có hai đường chéo bằng nhau, tức $AC=MK$; thay $MK=BC$ để tìm điều kiện của tam giác $ABC$.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle ABC$ có:\n\n$M$ là trung điểm của $AB$ (gt);\n\n$N$ là trung điểm của $AC$ (gt)\n\nnên $MN$ là đường trung bình của $\\triangle ABC$ (định nghĩa).\n\nSuy ra $MN\\parallel BC$ và $MN=\\dfrac{1}{2}BC$ (tính chất đường trung bình).\n\nVậy $BC=2MN$.\n\nb) $N$ là trung điểm của $MK$ (gt)\n\nnên $MK=2MN$ và $K$ thuộc đường thẳng $MN$.\n\nMà $MN\\parallel BC$ (câu a)\n\nnên $MK\\parallel BC$.\n\nMà $BC=2MN$ (câu a)\n\nnên $MK=BC$.\n\nXét tứ giác $BMKC$ có:\n\n$MK\\parallel BC$ (cmt);\n\n$MK=BC$ (cmt)\n\nnên $BMKC$ là hình bình hành\n\n(dấu hiệu nhận biết hình bình hành).\n\nc) Xét tứ giác $AKCM$ có:\n\n$N$ là trung điểm của $AC$ (gt);\n\n$N$ là trung điểm của $MK$ (gt)\n\nnên $AKCM$ là hình bình hành\n\n(dấu hiệu nhận biết hình bình hành).\n\nd) Hình bình hành $AKCM$ là hình chữ nhật\n\nkhi $AC=MK$ (dấu hiệu nhận biết hình chữ nhật).\n\nMà $MK=BC$ (câu b)\n\nnên cần $AC=BC$.\n\nNgược lại, nếu $AC=BC$ thì $AC=MK$,\n\nhình bình hành $AKCM$ có hai đường chéo bằng nhau\n\nnên là hình chữ nhật (dấu hiệu nhận biết hình chữ nhật).\n\nVậy $\\triangle ABC$ cần cân tại $C$ ($CA=CB$)."
+ }
+]

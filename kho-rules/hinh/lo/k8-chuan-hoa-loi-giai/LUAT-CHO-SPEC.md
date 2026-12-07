@@ -17,6 +17,11 @@
 - Hệ quả: lời giải các bài này KHÔNG được ghi chú kiểu "chưa dùng đường trung bình", không vòng qua hình bình hành / Thalès đảo chỉ để né đường trung bình.
 - Nhân chứng DB 07/12 (11 bài, 677 câu): 10 câu có ghi chú né đường trung bình (HH00173: 2 · HH00175: 4 · HH00176: 4); 45 câu dùng Thalès đảo (một phần là đúng chỗ, phải xét từng câu).
 
+## L3. Chỉ sửa Phần 2; hình bên phải (07/12 tối)
+- **Chỉ sửa Phần 2 (lời giải)**, Phần 1 (Hướng dẫn) giữ nguyên trên ERP — `ghi.mjs` ghép Phần 1 CŨ (lấy từ DB) + Phần 2 mới. (HH00173 · HH00151 · HH00174 đã ghi trước luật này: Phần 1 đã bị viết lại, bản cũ ở `bien-ban/`; chờ Thùy quyết khôi phục.)
+- **Soạn bằng Sonnet**, không Opus; người hậu kiểm sau (Thùy 07/12).
+- **Hình lời giải hiện bên PHẢI, lời giải bên trái** ở mọi nơi xem (duyệt, kho đề, test, trên lớp, TA, app HS, ôn thi, bản in): `MathText`/`ChuMon` nhận `hinh`; kiểu cũ (không có Bước) ảnh vẫn dưới.
+
 ## Trạng thái ERP (07/12 tối)
 - Trình hiển thị chung đã hiểu khuôn Bước: `src/screens/kho/ui.tsx` `htmlKhuonBuoc` (qua `tach2Phan` › Phần 2 và `MathText` — kể cả bản in dùng `loiGiaiBanIn`), CSS `.lgb*` ở `src/index.css`
   (Times cho chữ + chữ cái / số trong công thức, cùng cỡ). Lời giải không có dòng `Bước N:` hiện y như cũ.
