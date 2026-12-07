@@ -1408,10 +1408,10 @@ export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, d
               {cau.loi_giai && (
                 <div className="mt-2 pt-2 text-[20px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}>
                   <p className="mb-1 text-[16.5px] font-semibold uppercase" style={{ color: MAU.muted }}>Lời giải</p>
-                  <ChuMon mon={monBai}>{cau.loi_giai}</ChuMon>
+                  <ChuMon mon={monBai} hinh={cau.anh_dap_an} hinhClassName="mt-2 max-h-72 rounded-lg bg-white" hinhStyle={{ border: `1px solid ${MAU.line}` }}>{cau.loi_giai}</ChuMon>
                 </div>
               )}
-              {cau.anh_dap_an && <img src={cau.anh_dap_an} alt="lời giải" className="mt-2 max-h-72 rounded-lg bg-white" style={{ border: `1px solid ${MAU.line}` }} />}
+              {!cau.loi_giai && cau.anh_dap_an && <img src={cau.anh_dap_an} alt="lời giải" className="mt-2 max-h-72 rounded-lg bg-white" style={{ border: `1px solid ${MAU.line}` }} />}
             </div>
           )}
           {daCham && (
@@ -1427,10 +1427,10 @@ export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, d
               {cau.loi_giai && (
                 <div className="mt-2 pt-2 text-[20px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}>
                   <p className="mb-1 text-[16.5px] font-semibold uppercase" style={{ color: nhung ? MAU.acc : MAU.muted }}>{nhung ? '📜 Lời giải chi tiết' : 'Lời giải'}</p>
-                  <ChuMon mon={monBai}>{cau.loi_giai}</ChuMon>
+                  <ChuMon mon={monBai} hinh={cau.anh_dap_an} hinhClassName="mt-2 max-h-72 rounded-lg bg-white" hinhStyle={{ border: `1px solid ${MAU.line}` }}>{cau.loi_giai}</ChuMon>
                 </div>
               )}
-              {cau.anh_dap_an && <img src={cau.anh_dap_an} alt="lời giải" className="mt-2 max-h-72 rounded-lg bg-white" style={{ border: `1px solid ${MAU.line}` }} />}
+              {!cau.loi_giai && cau.anh_dap_an && <img src={cau.anh_dap_an} alt="lời giải" className="mt-2 max-h-72 rounded-lg bg-white" style={{ border: `1px solid ${MAU.line}` }} />}
               {!vongLai && (cau.loai_cau === 'tra_loi_ngan' || baoSaiDe) && vd !== 'correct' && (
                 cs!.baoRoi
                   ? <p className="mt-2 text-[16.5px]" style={{ color: MAU.muted }}>✓ Đã gửi ý kiến cho thầy cô.</p>
@@ -2150,16 +2150,16 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
           {daNop && cau.loai_cau === 'tu_luan' && !rv?.verdict && (
             <div className="mt-4 p-3" style={{ background: NEN_CB, borderRadius: R_TRONG }}>
               <p className="text-[16.5px] font-semibold" style={{ color: MAU.canhBao }}>⏳ Đã nộp ảnh — chờ thầy cô chấm</p>
-              {rv?.loi_giai && <div className="mt-2 pt-2 text-[15.5px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}><p className="mb-1 text-[13px] font-semibold uppercase" style={{ color: MAU.muted }}>Lời giải tham khảo</p><ChuMon mon={test.mon}>{rv.loi_giai as string}</ChuMon></div>}
-              {rv?.anh_dap_an && <img src={rv.anh_dap_an} alt="lời giải" className="mt-2 max-h-72 rounded-lg bg-white" style={{ border: `1px solid ${MAU.line}` }} />}
+              {rv?.loi_giai && <div className="mt-2 pt-2 text-[15.5px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}><p className="mb-1 text-[13px] font-semibold uppercase" style={{ color: MAU.muted }}>Lời giải tham khảo</p><ChuMon mon={test.mon} hinh={rv?.anh_dap_an as string | null | undefined} hinhClassName="mt-2 max-h-72 rounded-lg bg-white" hinhStyle={{ border: `1px solid ${MAU.line}` }}>{rv.loi_giai as string}</ChuMon></div>}
+              {!rv?.loi_giai && rv?.anh_dap_an && <img src={rv.anh_dap_an} alt="lời giải" className="mt-2 max-h-72 rounded-lg bg-white" style={{ border: `1px solid ${MAU.line}` }} />}
             </div>
           )}
           {daNop && !(cau.loai_cau === 'tu_luan' && !rv?.verdict) && (
             <div className="mt-4 p-3" style={{ background: vd === 'correct' ? NEN_DUNG : vd === 'partial' ? NEN_CB : NEN_SAI, borderRadius: R_TRONG }}>
               <p className="text-[16.5px] font-semibold" style={{ color: vd === 'correct' ? MAU.dung : vd === 'partial' ? MAU.canhBao : MAU.sai }}>{vd === 'correct' ? '🎉 Đúng' : vd === 'partial' ? '👍 Đúng một phần' : '😔 Chưa đúng'}</p>
               {cau.loai_cau === 'tra_loi_ngan' && vd !== 'correct' && <p className="mt-1 text-[14.5px]" style={{ color: MAU.muted }}>Đáp án đúng: {cau.kieu_nhap === 'phieu_4o' ? <O4Hien gia={rv?.dap_an_key} mau={MAU.dung} /> : <b style={{ color: MAU.dung }}>{String(rv?.dap_an_key)}</b>}</p>}
-              {rv?.loi_giai && <div className="mt-2 pt-2 text-[15.5px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}><p className="mb-1 text-[13px] font-semibold uppercase" style={{ color: MAU.muted }}>Lời giải</p><ChuMon mon={test.mon}>{rv.loi_giai}</ChuMon></div>}
-              {rv?.anh_dap_an && <img src={rv.anh_dap_an} alt="lời giải" className="mt-2 max-h-72 rounded-lg bg-white" style={{ border: `1px solid ${MAU.line}` }} />}
+              {rv?.loi_giai && <div className="mt-2 pt-2 text-[15.5px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}><p className="mb-1 text-[13px] font-semibold uppercase" style={{ color: MAU.muted }}>Lời giải</p><ChuMon mon={test.mon} hinh={rv?.anh_dap_an as string | null | undefined} hinhClassName="mt-2 max-h-72 rounded-lg bg-white" hinhStyle={{ border: `1px solid ${MAU.line}` }}>{rv.loi_giai}</ChuMon></div>}
+              {!rv?.loi_giai && rv?.anh_dap_an && <img src={rv.anh_dap_an} alt="lời giải" className="mt-2 max-h-72 rounded-lg bg-white" style={{ border: `1px solid ${MAU.line}` }} />}
             </div>
           )}
         </div>

@@ -198,8 +198,7 @@ function LoiGiai({ dapAn, loiGiai, anh }: { dapAn: string | null; loiGiai: strin
       {(loiGiai || anh) && (
         <details>
           <summary className="cursor-pointer text-indigo-600">Lời giải</summary>
-          {loiGiai && <LoiGiaiXem raw={loiGiai} className="mt-1 whitespace-pre-wrap leading-relaxed" />}
-          {anh && <img src={anh} alt="" className="mt-1 max-h-48 rounded border border-slate-200" />}
+          <LoiGiaiXem raw={loiGiai} hinh={anh} className="mt-1 whitespace-pre-wrap leading-relaxed" />
         </details>
       )}
     </div>

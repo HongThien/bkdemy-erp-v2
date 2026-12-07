@@ -1,5 +1,5 @@
 // Primitives UI gu SaaS — dùng chung cho mọi nhánh bản đồ (Đại / Hình).
-import { Fragment, useState, type ReactNode } from 'react'
+import { Fragment, useState, type CSSProperties, type ReactNode } from 'react'
 import katex from 'katex'
 import { katexMacros } from '../../lib/math/macros'
 import { fixAccentScript, widenSingleHat } from '../../lib/math/latex-fix'
@@ -241,12 +241,12 @@ function htmlPhan1(body: string): string {
   }).join('')
 }
 /** Trả HTML khi chuỗi là lời giải 2 phần, ngược lại null (để MathText render như cũ). */
-function html2Phan(raw: string): string | null {
+function html2Phan(raw: string, hinhPhai = ''): string | null {
   const t = tach2Phan(raw)
   if (!t) return null
   return t.truoc_html
     + `<div class="lg-tieude">Phần 1. Hướng dẫn</div><div class="lg-p1">${t.p1_html}</div>`
-    + `<div class="lg-tieude lg-tieude2">Phần 2. Trình bày</div>` + t.p2_html
+    + `<div class="lg-tieude lg-tieude2">Phần 2. Trình bày</div>` + hinhPhai + t.p2_html
 }
 /** Lời giải cho BẢN IN: bỏ "Phần 1. Hướng dẫn" (sơ đồ hướng làm — chỉ để xem trên màn), giữ phần dẫn trước + "Phần 2. Trình bày" (Thùy 24/11:
  *  "bản pdf in chỉ có đáp án, không ghi sơ đồ hướng làm"). Chuỗi không có 2 phần ⇒ trả nguyên. */
@@ -372,7 +372,18 @@ const htmlPhan2 = (t: string) => (coKhuonBuoc(t) ? htmlKhuonBuoc(t) : htmlDongLi
 const htmlHinhPhai = (url: string) => `<img class="lgb-hinh" src="${esc(url)}" alt="Hình lời giải" />`
 
 // `prefix` = HTML nhét vào ĐẦU dòng 1 (vd nhãn "Câu N.") → luôn cùng dòng với đề, kể cả đề nhiều dòng.
-export function MathText({ children, className, prefix, editable }: { children: string | null | undefined; className?: string; prefix?: string; editable?: boolean }) {
+// hinh = ảnh lời giải (anh_dap_an) — Thùy 07/12: "hình hiện bên phải, lời giải bên trái". Lời giải khuôn Bước ⇒ ảnh góc trên phải, chữ chảy quanh
+// (sau tiêu đề "Phần 2" nếu có); lời giải kiểu cũ ⇒ ảnh dưới lời giải như trước (ảnh kiểu cũ thường là hình của đề). hinhClassName/hinhStyle: kiểu ảnh dưới.
+export function MathText({ children, className, prefix, editable, hinh, hinhClassName, hinhStyle }: { children: string | null | undefined; className?: string; prefix?: string; editable?: boolean; hinh?: string | null; hinhClassName?: string; hinhStyle?: CSSProperties }) {
+  if (!hinh || editable || prefix) return <MathTextTho className={className} prefix={prefix} editable={editable}>{children}</MathTextTho>
+  const raw = epChuoi(children)
+  if (coKhuonBuoc(raw)) {
+    const html = html2Phan(raw, htmlHinhPhai(hinh)) ?? htmlHinhPhai(hinh) + htmlKhuonBuoc(raw)
+    return <div className={`katex-text lgb-khung ${className ?? ''}`} dangerouslySetInnerHTML={{ __html: html }} />
+  }
+  return <>{raw.trim() ? <MathTextTho className={className}>{children}</MathTextTho> : null}<img src={hinh} alt="" className={hinhClassName ?? 'mt-2 max-h-72 rounded border border-slate-200 bg-white'} style={hinhStyle} /></>
+}
+function MathTextTho({ children, className, prefix, editable }: { children: string | null | undefined; className?: string; prefix?: string; editable?: boolean }) {
   if (!editable && !prefix) {
     const h = html2Phan(epChuoi(children))
     if (h) return <div className={`katex-text ${className ?? ''}`} dangerouslySetInnerHTML={{ __html: h }} />
@@ -416,8 +427,9 @@ export function TextAnh({ children, className }: { children: string | null | und
 }
 // Chữ của 1 câu theo MÔN — chọn bộ hiển thị qua registry `MON_CHU_THUONG` (lib/mon.ts), KHÔNG `if (mon === …)` ở màn (CLAUDE §1.6).
 // Màn làm bài dùng chung mọi môn (app HS) gọi cái này thay MathText. mon chưa biết ⇒ MathText như cũ.
-export function ChuMon({ mon, children, className }: { mon: string | null | undefined; children: string | null | undefined; className?: string }) {
-  return mon && MON_CHU_THUONG.includes(mon) ? <TextAnh className={className}>{children}</TextAnh> : <MathText className={className}>{children}</MathText>
+export function ChuMon({ mon, children, className, hinh, hinhClassName, hinhStyle }: { mon: string | null | undefined; children: string | null | undefined; className?: string; hinh?: string | null; hinhClassName?: string; hinhStyle?: CSSProperties }) {
+  if (mon && MON_CHU_THUONG.includes(mon)) return <><TextAnh className={className}>{children}</TextAnh>{hinh && <img src={hinh} alt="" className={hinhClassName ?? 'mt-2 max-h-72 rounded border border-slate-200 bg-white'} style={hinhStyle} />}</>
+  return <MathText className={className} hinh={hinh} hinhClassName={hinhClassName} hinhStyle={hinhStyle}>{children}</MathText>
 }
 // Khối NGỮ LIỆU (đoạn văn / thông báo / biển báo / tin nhắn / bài nghe) dùng chung cho nhiều câu — hiện phía trên đề.
 const LOAI_NGU_LIEU: Record<string, string> = { doan_van: 'Đoạn văn', thong_bao: 'Thông báo', bien_bao: 'Biển báo', tin_nhan: 'Tin nhắn', hoi_thoai: 'Hội thoại', bai_nghe: 'Bài nghe' }

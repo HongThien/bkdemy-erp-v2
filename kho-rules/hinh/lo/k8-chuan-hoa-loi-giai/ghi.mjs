@@ -19,14 +19,15 @@ const nguon = fs.readFileSync(join(thuMuc, `${BAI}.md`), 'utf8').replace(/\r\n/g
 const moi = {}
 for (const k of nguon.split(/^=== /m).slice(1)) { const i = k.indexOf('\n'); moi[k.slice(0, i).trim()] = k.slice(i + 1).trim() }
 
-// kiểm khuôn: đủ hai phần, có dòng "Bước N:" ở Phần 2, có dòng "Vậy", số $ chẵn, không ký tự điều khiển
+// Thùy 07/12: CHỈ sửa Phần 2 (lời giải), KHÔNG đụng Phần 1 (Hướng dẫn). Mỗi khối trong tệp nguồn = "**Phần 2. Trình bày**" + nội dung;
+// khi ghi, Phần 1 lấy NGUYÊN từ lời giải đang có trên ERP.
+// kiểm khuôn: khối mở bằng Phần 2, có dòng "Bước N:", có dòng "Vậy", số $ chẵn, không ký tự điều khiển
+const P1 = '**Phần 1. Hướng dẫn**', P2 = '**Phần 2. Trình bày**', NL = '\n'
 const loi = []
 for (const [ma, lg] of Object.entries(moi)) {
-  const i2 = lg.indexOf('**Phần 2. Trình bày**')
-  if (!lg.startsWith('**Phần 1. Hướng dẫn**') || i2 < 0) loi.push(`${ma}: thiếu Phần 1 / Phần 2`)
-  const p2 = lg.slice(i2)
-  if (!/^Bước\s*\d+\s*:/m.test(p2)) loi.push(`${ma}: Phần 2 không có dòng "Bước N:"`)
-  if (!/^Vậy\s/m.test(p2)) loi.push(`${ma}: Phần 2 không có dòng "Vậy …"`)
+  if (!lg.startsWith(P2)) loi.push(`${ma}: khối phải mở bằng "${P2}" (Phần 1 giữ nguyên trên ERP, không soạn lại)`)
+  if (!/^Bước\s*\d+\s*:/m.test(lg)) loi.push(`${ma}: Phần 2 không có dòng "Bước N:"`)
+  if (!/^Vậy\s/m.test(lg)) loi.push(`${ma}: Phần 2 không có dòng "Vậy …"`)
   if ((lg.match(/(?<!\\)\$/g) || []).length % 2) loi.push(`${ma}: số dấu $ lẻ`)
   if (/[\x00-\x08\x0b\x0c\x0e-\x1f]/.test(lg)) loi.push(`${ma}: có ký tự điều khiển (LaTeX bị hỏng?)`)
 }
@@ -40,6 +41,10 @@ for (const ma of Object.keys(moi)) {
   else if (DON ? (r.bai_y || r.la_goc || r.dang_chinh !== DON) : r.bai_y !== BAI) loi.push(`${ma}: không thuộc ${BAI} (bai_y=${r.bai_y}, gốc=${r.la_goc}, dạng=${r.dang_chinh})`)
 }
 for (const r of cu) { delete r.la_goc; delete r.dang_chinh; delete r.nhan_y }
+// ghép: Phần 1 CŨ (nguyên văn, từ DB) + Phần 2 MỚI
+const p2moi = { ...moi }
+const p1Cu = (lg) => { const k = (lg || '').indexOf(P2); return lg && lg.startsWith(P1) && k > 0 ? lg.slice(0, k).trimEnd() : null }
+for (const r of cu) { const a = p1Cu(r.loi_giai); if (!a) loi.push(`${r.ma_cau}: lời giải hiện có trên ERP không có đủ Phần 1 + Phần 2 — không biết giữ Phần 1 nào`); else moi[r.ma_cau] = a + NL + NL + p2moi[r.ma_cau] }
 // CÂU GỐC (đề đủ các ý, bai_y null): lời giải GHÉP từ lời giải các ý theo nhãn ý — một nguồn duy nhất, không soạn tay hai lần.
 // Phần 1 = mỗi ý một khối "a)" + Phần 1 của ý; Phần 2 = mỗi ý một dòng "a)" + Phần 2 của ý (trình hiển thị tách khối theo dòng nhãn đứng một mình).
 const bai = DON ? null : (await c.query(`select ma_cau_goc from hinh_hoc_bai_y where ma_bai_y = $1`, [BAI])).rows[0]
@@ -47,11 +52,10 @@ const tatCaY = DON ? [] : (await c.query(`select ma_cau, nhan_y from hinh_hoc_ca
 if (tatCaY.some((y) => !moi[y.ma_cau])) loi.push(`thiếu lời giải mới cho ý: ${tatCaY.filter((y) => !moi[y.ma_cau]).map((y) => y.ma_cau).join(", ")}`)
 const goc = bai?.ma_cau_goc ? (await c.query(`select ma_cau, bai_y, loi_giai from hinh_hoc_cau_hoi where ma_cau = $1 and xoa_at is null`, [bai.ma_cau_goc])).rows[0] : null
 if (goc && goc.bai_y) loi.push(`câu gốc ${goc.ma_cau} lại có bai_y=${goc.bai_y}`)
+if (goc && !p1Cu(goc.loi_giai)) loi.push(`câu gốc ${goc.ma_cau}: lời giải hiện có không có đủ Phần 1 + Phần 2`)
 if (goc && !loi.length) {
-  const P1 = '**Phần 1. Hướng dẫn**', P2 = '**Phần 2. Trình bày**', NL = '\n'
-  const p = (lg, i) => { const k = lg.indexOf(P2); return (i ? lg.slice(k + P2.length) : lg.slice(P1.length, k)).trim() }
-  moi[goc.ma_cau] = P1 + NL + tatCaY.map((y) => NL + y.nhan_y + ')' + NL + p(moi[y.ma_cau], 0)).join(NL) +
-    NL + NL + P2 + NL + tatCaY.map((y) => y.nhan_y + ')' + NL + p(moi[y.ma_cau], 1)).join(NL)
+  // câu gốc: Phần 1 = của chính câu gốc (giữ nguyên); Phần 2 = GHÉP từ Phần 2 các ý, mỗi ý một dòng nhãn "a)" / "1)" đứng một mình
+  moi[goc.ma_cau] = p1Cu(goc.loi_giai) + NL + NL + P2 + NL + tatCaY.map((y) => y.nhan_y + ')' + NL + p2moi[y.ma_cau].slice(P2.length).trim()).join(NL)
   cu.push(goc)
 }
 if (loi.length) { console.error('❌ Dừng:\n  ' + loi.join('\n  ')); await c.end(); process.exit(1) }

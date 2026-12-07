@@ -120,8 +120,7 @@ function CauThe({ c, mon, moSan, loSan, onMo, onLo }: { c: CauCuaEm; mon: string
           </div>
           {loiGiai && (c.loi_giai || c.anh_dap_an) && (
             <div className="mt-2 rounded-lg border border-indigo-200 bg-indigo-50/50 p-2.5">
-              {c.loi_giai && <div className="whitespace-pre-wrap text-[13px] leading-relaxed text-slate-800"><ChuMon mon={mon}>{c.loi_giai}</ChuMon></div>}
-              {c.anh_dap_an && <img src={c.anh_dap_an} alt="lời giải" className="mt-1.5 max-h-[320px] max-w-full rounded border border-slate-200 bg-white" />}
+              <div className="whitespace-pre-wrap text-[13px] leading-relaxed text-slate-800"><ChuMon mon={mon} hinh={c.anh_dap_an} hinhClassName="mt-1.5 max-h-[320px] max-w-full rounded border border-slate-200 bg-white">{c.loi_giai}</ChuMon></div>
             </div>
           )}
         </div>

@@ -161,8 +161,7 @@ function TheCau({ c, so, tag, len, xuong, sua, doiVai, bo }: {
       {(c.loi_giai || c.anh_dap_an) && (
         <details className="mt-1 text-[12px] text-slate-600">
           <summary className="cursor-pointer text-indigo-600">Lời giải</summary>
-          {c.loi_giai && <LoiGiaiXem raw={c.loi_giai} className="mt-1 whitespace-pre-wrap leading-relaxed" />}
-          {c.anh_dap_an && <img src={c.anh_dap_an} alt="" className="mt-1 max-h-40 rounded border border-slate-200" />}
+          <LoiGiaiXem raw={c.loi_giai} hinh={c.anh_dap_an} className="mt-1 whitespace-pre-wrap leading-relaxed" />
         </details>
       )}
     </div>

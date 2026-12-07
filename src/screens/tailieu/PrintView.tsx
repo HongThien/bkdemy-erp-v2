@@ -1085,8 +1085,8 @@ export function GvAnswer({ c }: { c: CauHoi }) {
       {c.dap_an && !md && <div><b>Đáp án:</b> <MathText>{c.dap_an}</MathText></div>}
       {md && mdGiai.length > 0 && md.map((m, i) => m.loi_giai?.trim()
         ? <div key={i}><b>{String.fromCharCode(97 + i)})</b> <MathText>{loiGiaiBanIn(m.loi_giai)}</MathText></div> : null)}
-      {c.loi_giai && <div><b>Lời giải:</b> <MathText>{loiGiaiBanIn(c.loi_giai)}</MathText></div>}
-      {c.anh_dap_an && <img src={c.anh_dap_an} alt="" className="pv-img" />}
+      {c.loi_giai && <div><b>Lời giải:</b> <MathText hinh={c.anh_dap_an} hinhClassName="pv-img">{loiGiaiBanIn(c.loi_giai)}</MathText></div>}
+      {!c.loi_giai && c.anh_dap_an && <img src={c.anh_dap_an} alt="" className="pv-img" />}
     </div>
   )
 }

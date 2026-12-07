@@ -946,8 +946,7 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
           {(nd?.loi_giai || nd?.anh_dap_an) && (
             <details open={!!soTay} className="mt-2 rounded-lg bg-slate-50 px-3 py-1.5 text-[13px] text-slate-700">
               <summary className="cursor-pointer text-[12px] font-medium text-slate-500">Lời giải</summary>
-              {nd?.loi_giai && <div className="mt-1"><ChuMon mon={mon}>{nd.loi_giai}</ChuMon></div>}
-              {nd?.anh_dap_an && <img src={nd.anh_dap_an} alt="hình lời giải" className="mt-2 max-h-72 rounded border border-slate-200" />}
+              <div className="mt-1"><ChuMon mon={mon} hinh={nd?.anh_dap_an} hinhClassName="mt-2 max-h-72 rounded border border-slate-200">{nd?.loi_giai}</ChuMon></div>
             </details>
           )}
         </>)}
