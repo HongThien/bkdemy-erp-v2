@@ -1,0 +1,14 @@
+[
+ {
+  "ma_cau": "HHC017456",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đường thẳng $MN$ song song với hai đáy nên dùng Thalès hai lần với điểm trung gian $I$ trên $AC$.\n**Bước 1.** Trong tam giác $ADC$ và tam giác $ABC$, cùng viết tỉ số chứa $\\dfrac{AI}{IC}$ để nối hai tỉ số cần chứng minh.\n\n**Phần 2. Trình bày**\nXét $\\triangle ADC$ có:\n$M\\in AD$, $I\\in AC$;\n$MI\\parallel DC$ (gt)\nnên $\\dfrac{AM}{MD}=\\dfrac{AI}{IC}$ (định lí Thalès) (1).\nXét $\\triangle ABC$ có:\n$I\\in AC$, $N\\in BC$;\n$IN\\parallel AB$ (gt)\nnên $\\dfrac{AI}{IC}=\\dfrac{BN}{NC}$ (định lí Thalès) (2).\nTừ (1) và (2) suy ra $\\dfrac{AM}{MD}=\\dfrac{BN}{NC}$."
+ },
+ {
+  "ma_cau": "HHC017457",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** đường thẳng $MN$ song song với hai đáy nên dùng Thalès hai lần với điểm trung gian $I$ trên $AC$.\n**Bước 1.** Từ ý a, đổi tỉ lệ thức bằng cách cộng $1$ vào hai vế để có tỉ số của cả đoạn $AD$ và $BC$.\n**Bước 2.** Suy ra $\\dfrac{AM}{AD}=\\dfrac{BN}{BC}$ rồi cộng với $\\dfrac{CN}{CB}$ để được tổng bằng $1$.\n\n**Phần 2. Trình bày**\nTừ câu a ta có $\\dfrac{MD}{AM}=\\dfrac{NC}{BN}$.\nCộng $1$ vào hai vế:\n$\\dfrac{MD}{AM}+1=\\dfrac{NC}{BN}+1$,\ntức là $\\dfrac{MD+AM}{AM}=\\dfrac{NC+BN}{BN}$.\nVì $M\\in AD$, $N\\in BC$ (gt)\nnên $MD+AM=AD$, $NC+BN=BC$.\nDo đó $\\dfrac{AD}{AM}=\\dfrac{BC}{BN}$,\nsuy ra $\\dfrac{AM}{AD}=\\dfrac{BN}{BC}$.\nVậy $\\dfrac{AM}{AD}+\\dfrac{CN}{CB}=\\dfrac{BN}{BC}+\\dfrac{CN}{CB}$\n$=\\dfrac{BN+CN}{BC}=\\dfrac{BC}{BC}=1$."
+ },
+ {
+  "ma_cau": "HHC015599",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đường thẳng $MN$ song song với hai đáy nên dùng Thalès hai lần với điểm trung gian $I$ trên $AC$.\n\n**Bước 1.** Ý a: trong tam giác $ADC$ và tam giác $ABC$, cùng viết tỉ số chứa $\\dfrac{AI}{IC}$ để nối hai tỉ số cần chứng minh.\n\n**Bước 2.** Ý b: từ ý a, đổi tỉ lệ thức bằng cách cộng $1$ vào hai vế để có tỉ số của cả đoạn $AD$ và $BC$.\n\n**Bước 3.** Ý b: suy ra $\\dfrac{AM}{AD}=\\dfrac{BN}{BC}$ rồi cộng với $\\dfrac{CN}{CB}$ để được tổng bằng $1$.\n\n**Phần 2. Trình bày**\n\na) Xét $\\triangle ADC$ có:\n\n$M\\in AD$, $I\\in AC$;\n\n$MI\\parallel DC$ (gt)\n\nnên $\\dfrac{AM}{MD}=\\dfrac{AI}{IC}$ (định lí Thalès) (1).\n\nXét $\\triangle ABC$ có:\n\n$I\\in AC$, $N\\in BC$;\n\n$IN\\parallel AB$ (gt)\n\nnên $\\dfrac{AI}{IC}=\\dfrac{BN}{NC}$ (định lí Thalès) (2).\n\nTừ (1) và (2) suy ra $\\dfrac{AM}{MD}=\\dfrac{BN}{NC}$.\n\nb) Từ câu a ta có $\\dfrac{MD}{AM}=\\dfrac{NC}{BN}$.\n\nCộng $1$ vào hai vế:\n\n$\\dfrac{MD}{AM}+1=\\dfrac{NC}{BN}+1$,\n\ntức là $\\dfrac{MD+AM}{AM}=\\dfrac{NC+BN}{BN}$.\n\nVì $M\\in AD$, $N\\in BC$ (gt)\n\nnên $MD+AM=AD$, $NC+BN=BC$.\n\nDo đó $\\dfrac{AD}{AM}=\\dfrac{BC}{BN}$,\n\nsuy ra $\\dfrac{AM}{AD}=\\dfrac{BN}{BC}$.\n\nVậy $\\dfrac{AM}{AD}+\\dfrac{CN}{CB}=\\dfrac{BN}{BC}+\\dfrac{CN}{CB}$\n\n$=\\dfrac{BN+CN}{BC}=\\dfrac{BC}{BC}=1$."
+ }
+]
