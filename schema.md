@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-636 bảng · 43 view · 0 enum · 530 trigger · 2223 function
+637 bảng · 43 view · 0 enum · 530 trigger · 2225 function
 
 ## _app_secrets
 
@@ -5015,6 +5015,23 @@ END |  |  |
 | dong_boi | uuid | Y |  | FK→nhan_su.id |  |
 | dong_at | timestamp with time zone | Y |  |  |  |
 
+## hs_lich_xep_vet
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | uuid |  | gen_random_uuid() | PK |  |
+| bhh_id | uuid | Y |  | FK→buoi_hoc_hs.id |  |
+| hoc_sinh_id | uuid |  |  | FK→hoc_sinh.id |  |
+| loai | text |  |  |  | `yeu` · `bu` · `duoi` |
+| ca_id | uuid | Y |  | FK→ca_bo_tro.id |  |
+| ngay | date |  |  |  |  |
+| gio_bat_dau | time without time zone |  |  |  |  |
+| gio_ket_thuc | time without time zone |  |  |  |  |
+| nhan | text |  |  |  | `chac` · `hay` · `chua` · `ban` |
+| ly_do | text |  | ''::text |  |  |
+| nguoi | uuid | Y |  | FK→nhan_su.id |  |
+| tao_at | timestamp with time zone |  | now() |  |  |
+
 ## hs_mo_app
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
@@ -5217,7 +5234,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→thanh_tuu.mon |  |
+| mon | text |  |  | PK FK→huy_hieu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -12878,7 +12895,6 @@ WITH luot AS (
 - `_mon_duoc_xem(p_mon text)` → boolean
 - `_mon_khoi_hop_le(p_mon text, p_khoi text)` → boolean
 - `_mon_xem_ds()` → text[]
-- `_mt_cua_so(p_ym text)` → daterange
 - `_mt_dong_bo_diem_thi(p_buoi uuid, p_hs uuid)` → void
 - `_mt_ds_kho()` → TABLE(ma_cau text, chu_de_id text, kho text)
 - `_mt_khung_tinh(p_buoi uuid)` → TABLE(id uuid, moi numeric, nc boolean, ngoai boolean, tl uuid, dbc jsonb)
@@ -13902,6 +13918,7 @@ WITH luot AS (
 - `fn_hs_lich_ranh(p_hs uuid)` → jsonb
 - `fn_hs_lich_ranh_dong(p_id uuid)` → jsonb
 - `fn_hs_lich_ranh_ghi(p_hs uuid, p_lap text, p_thu smallint, p_ngay date, p_tu time without time zone, p_den time without time zone, p_kieu text, p_nguon text, p_ghi_chu text DEFAULT ''::text)` → jsonb
+- `fn_hs_lich_ranh_theo_doi(p_so_ngay integer DEFAULT 30)` → jsonb
 - `fn_hs_lich_su_lam_bai(p_so_ngay integer DEFAULT 30)` → TABLE(ngay date, so_cau integer, so_dung integer, so_sai integer, thoi_gian_giay integer)
 - `fn_hs_lich_su_lam_bai(p_so_ngay integer, p_mon text)` → TABLE(ngay date, so_cau integer, so_dung integer, so_sai integer, thoi_gian_giay integer)
 - `fn_hs_lich_xep(p_hs uuid, p_loai text, p_ref uuid, p_ca uuid, p_lich_truc uuid DEFAULT NULL::uuid, p_ngay date DEFAULT NULL::date)` → jsonb
@@ -13917,6 +13934,7 @@ WITH luot AS (
 - `fn_hs_on_thi_ds(p_mon text)` → jsonb
 - `fn_hs_on_thi_luyen_sinh(p_de uuid)` → jsonb
 - `fn_hs_on_thi_xem(p_de uuid)` → jsonb
+- `fn_hs_ranh_nhan_buoi(p_hs uuid, p_buoi uuid[])` → jsonb
 - `fn_hs_rank_cua_toi(p_mon text)` → jsonb
 - `fn_hs_thanh_tuu_cua_toi()` → jsonb
 - `fn_hs_thi_thu_bat_dau(p_de uuid)` → jsonb
@@ -14079,6 +14097,7 @@ WITH luot AS (
 - `fn_mt_cham_ds_buoi(p_lop uuid)` → TABLE(buoi_id uuid, ngay date, ten text, loai_de text, dong boolean, so_hs integer, so_hs_xong integer)
 - `fn_mt_cham_hs(p_buoi uuid)` → TABLE(hoc_sinh_id uuid, ho_ten text, diem_danh text, so_cau integer, so_cham integer, so_thieu_diem integer, tinh_co_ban numeric, tinh_nang_cao numeric, khung_co_ban numeric, khung_nang_cao numeric, nguon text, diem_co_ban numeric, diem_nang_cao numeric, diem numeric, full_diem boolean, tl_co_ban numeric, tl_nang_cao numeric, full_thi_lai boolean, diem_thi_lai numeric)
 - `fn_mt_cham_hs_v2(p_buoi uuid)` → TABLE(hoc_sinh_id uuid, ho_ten text, diem_danh text, so_cau integer, so_cham integer, so_thieu_diem integer, tinh_co_ban numeric, tinh_nang_cao numeric, khung_co_ban numeric, khung_nang_cao numeric, nguon text, diem_co_ban numeric, diem_nang_cao numeric, diem numeric, full_diem boolean, tl_co_ban numeric, tl_nang_cao numeric, full_thi_lai boolean, diem_thi_lai numeric, lop_id uuid, ten_lop text, diem_that numeric)
+- `fn_mt_cua_so(p_ym text)` → daterange
 - `fn_mt_ds_chu_de(p_khoi text)` → TABLE(id text, ten text, so_cau integer)
 - `fn_mt_ds_cua_cau(p_ma text[])` → TABLE(ma_cau text, chu_de_id text, kho text)
 - `fn_mt_ds_de_da_thi(p_mon text)` → TABLE(de_id uuid, ten text, khoi text, loai_de text, ngay_moi date, so_lop integer)

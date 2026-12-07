@@ -6,8 +6,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { ddmmVN, thuCuaNgay } from '../lib/tuan'
 import {
-  lichCuaEm, xepTheoLich, lichRanh, ghiLichRanh, dongLichRanh, THU_NGAN, NGUON_TEN, NHAN_TEN, NHAN_CLS,
-  type LichCuaEm as DuLieuLichCuaEm, type CaDeXuat, type KetQuaXep, type LoaiXep, type LichRanh, type DongLich, type LapLich, type KieuLich, type NguonLich,
+  lichCuaEm, xepTheoLich, lichRanh, ghiLichRanh, dongLichRanh, nhanBuoiCoSan, theoDoiLichRanh, THU_NGAN, NGUON_TEN, NHAN_TEN, NHAN_CLS,
+  type NhanBuoi, type TheoDoiLichRanh, type LichCuaEm as DuLieuLichCuaEm, type CaDeXuat, type KetQuaXep, type LoaiXep, type LichRanh, type DongLich, type LapLich, type KieuLich, type NguonLich,
 } from '../lib/lichRanh'
 
 const NUT = 'rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[12px] font-medium text-slate-600 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40'
@@ -180,6 +180,16 @@ export function LichRanhHS({ hsId, phien = 0, onDoi }: { hsId: string; phien?: n
   const [nguon, setNguon] = useState<NguonLich | ''>('')
   const [ghiChu, setGhiChu] = useState('')
   const hsRef = useRef(hsId); hsRef.current = hsId
+  const formRef = useRef<HTMLDivElement>(null)
+  // Bấm ô trống của một cột thứ ⇒ điền sẵn thứ + giờ (làm tròn 30 phút, khung 1 tiếng) vào hàng nhập; rảnh / bận + ai báo vẫn do người chọn.
+  function bamO(thuCot: number, e: React.MouseEvent<HTMLDivElement>) {
+    if (e.target !== e.currentTarget) return // bấm vào khối đã có thì thôi
+    const y = e.clientY - e.currentTarget.getBoundingClientRect().top
+    const p = Math.min(GIO_CUOI * 60 - 60, GIO_DAU * 60 + Math.floor((y / CAO_GIO) * 2) * 30)
+    const hhmm = (m: number) => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`
+    setLap('hang_tuan'); setThu(thuCot); setTu(hhmm(p)); setDen(hhmm(p + 60)); setLoi(null); setTin(null)
+    formRef.current?.scrollIntoView({ block: 'nearest' })
+  }
 
   useEffect(() => {
     setD(null); setLoi(null); setTin(null); setHoiDong(null)
@@ -235,10 +245,10 @@ export function LichRanhHS({ hsId, phien = 0, onDoi }: { hsId: string; phien?: n
           {THU_DS.map((t) => (
             <div key={t} className="min-w-0">
               <div className="h-5 text-center text-[11px] font-semibold text-slate-500">{THU_NGAN[t]}</div>
-              <div className="relative rounded bg-slate-50" style={{ height: (GIO_CUOI - GIO_DAU) * CAO_GIO, backgroundImage: 'linear-gradient(to bottom, rgba(148,163,184,.25) 1px, transparent 1px)', backgroundSize: `100% ${CAO_GIO * 2}px` }}>
+              <div onClick={(e) => bamO(t, e)} title="Bấm ô trống để thêm khung giờ này" className="relative cursor-cell rounded bg-slate-50 hover:bg-indigo-50/60" style={{ height: (GIO_CUOI - GIO_DAU) * CAO_GIO, backgroundImage: 'linear-gradient(to bottom, rgba(148,163,184,.25) 1px, transparent 1px)', backgroundSize: `100% ${CAO_GIO * 2}px` }}>
                 {khoi(t).map((b, i) => {
                   const v = viTri(b.tu, b.den)
-                  return v && <div key={i} title={b.title} className={`absolute inset-x-0.5 overflow-hidden rounded px-0.5 text-center text-[9.5px] font-semibold leading-tight ${LOP_CLS[b.lop]}`} style={v}>{v.height >= 14 ? b.chu : ''}</div>
+                  return v && <div key={i} title={b.title} className={`absolute inset-x-0.5 cursor-default overflow-hidden rounded px-0.5 text-center text-[9.5px] font-semibold leading-tight ${LOP_CLS[b.lop]}`} style={v}>{v.height >= 14 ? b.chu : ''}</div>
                 })}
               </div>
             </div>
@@ -251,7 +261,7 @@ export function LichRanhHS({ hsId, phien = 0, onDoi }: { hsId: string; phien?: n
         <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-emerald-500 align-middle" />Rảnh — đã ghi</span>
         <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-lime-300 align-middle" />Hay đi (≥ 2 lần / 8 tuần)</span>
         <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm border border-dashed border-lime-400 bg-lime-50 align-middle" />Đi 1 lần</span>
-        <span className="text-slate-400">Ô trống = chưa biết</span>
+        <span className="text-slate-400">Ô trống = chưa biết — bấm vào để thêm</span>
       </div>
 
       {/* SỔ — các dòng người đã ghi còn hiệu lực */}
@@ -275,7 +285,7 @@ export function LichRanhHS({ hsId, phien = 0, onDoi }: { hsId: string; phien?: n
       )}
 
       {/* THÊM KHUNG */}
-      <div className="flex flex-wrap items-center gap-1.5 rounded-xl bg-slate-50 px-2.5 py-2">
+      <div ref={formRef} className="flex flex-wrap items-center gap-1.5 rounded-xl bg-slate-50 px-2.5 py-2">
         <select value={lap} onChange={(e) => setLap(e.target.value as LapLich)} className={O_NHAP}>
           <option value="hang_tuan">Hằng tuần</option><option value="mot_ngay">Một ngày</option>
         </select>
@@ -296,6 +306,50 @@ export function LichRanhHS({ hsId, phien = 0, onDoi }: { hsId: string; phien?: n
         Chưa biết thì để trống, đừng đoán. Lịch của em đổi ⇒ đóng dòng cũ rồi ghi dòng mới.
         {d.tinh_luc ? ` Phần "hay đi" lấy từ điểm danh ca bổ trợ 8 tuần, tính lúc ${new Date(d.tinh_luc).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' })}.` : ''}
       </p>
+    </div>
+  )
+}
+
+// ══ NHÃN cho tab "Chọn buổi có sẵn" (Bù · Đuổi) ═══════════════════════════════════════════════════════════
+// Hook: mở tab mới gọi (bat = true), một lượt cho cả danh sách buổi đang hiện. Buổi chưa đủ giờ ⇒ không có nhãn.
+export function useNhanBuoi(hsId: string, buoiIds: string[], bat: boolean): Record<string, NhanBuoi> {
+  const [m, setM] = useState<Record<string, NhanBuoi>>({})
+  const khoa = bat ? `${hsId}|${buoiIds.join(',')}` : ''
+  useEffect(() => {
+    if (!khoa || !buoiIds.length) { setM({}); return }
+    let song = true
+    nhanBuoiCoSan(hsId, buoiIds).then((x) => { if (song) setM(x) }).catch(() => { if (song) setM({}) }) // không lấy được nhãn thì vẫn chọn buổi như cũ
+    return () => { song = false }
+  }, [khoa]) // eslint-disable-line
+  return m
+}
+export function NhanBuoiTag({ n }: { n: NhanBuoi | undefined }) {
+  if (!n) return null
+  return <span title={n.ly_do} className={`whitespace-nowrap rounded-full border px-2 py-px text-[11px] font-semibold ${NHAN_CLS[n.nhan]}`}>{NHAN_TEN[n.nhan]}{n.ly_do ? ` · ${n.ly_do}` : ''}</span>
+}
+
+// ══ SỐ THEO DÕI — "xếp theo lịch của em" có được dùng không, có đáng tin không (bấm mới gọi DB) ════════════════
+export function SoTheoDoiLichRanh() {
+  const [mo, setMo] = useState(false)
+  const [d, setD] = useState<TheoDoiLichRanh | null>(null)
+  const [loi, setLoi] = useState<string | null>(null)
+  function bam() {
+    const moi = !mo
+    setMo(moi)
+    if (moi) { setLoi(null); theoDoiLichRanh(30).then(setD).catch((e) => setLoi(loiChu(e))) } // mở lại ⇒ đọc lại ở nền, giữ số cũ tới khi có số mới
+  }
+  const tong = d ? d.xep.de_xuat + d.xep.lich_phong + d.xep.go_tay : 0
+  return (
+    <div className="mb-3 rounded-xl bg-white px-3 py-2 text-[12.5px] text-slate-600 ring-1 ring-slate-200">
+      <button onClick={bam} className="font-semibold text-slate-700 hover:text-indigo-600">{mo ? '▾' : '▸'} 📅 Xếp theo lịch của em — số 30 ngày</button>
+      {mo && (loi ? <p className="mt-1 text-rose-600">{loi}</p> : !d ? <p className="mt-1 text-slate-400">Đang lấy số…</p> : (
+        <div className="mt-1.5 grid grid-cols-1 gap-x-6 gap-y-1 sm:grid-cols-2">
+          <div><b className="text-slate-800">{tong}</b> lượt xếp bổ trợ: từ đề xuất <b className="text-indigo-700">{d.xep.de_xuat}</b> · từ Lịch phòng {d.xep.lich_phong} · gõ tay {d.xep.go_tay}</div>
+          <div>Sổ lịch rảnh: <b className="text-slate-800">{d.so.dong}</b> dòng / {d.so.em} em{d.so.theo_nguon.length ? ` (${d.so.theo_nguon.map((g) => `${NGUON_TEN[g.nguon]} · ${g.kieu === 'ranh' ? 'rảnh' : 'bận'} ${g.n}`).join(' · ')})` : ' — chưa ai ghi'}</div>
+          <div>Lịch sử điểm danh 8 tuần: {d.lich_su.em_co_khung} em có khung đã đi · {d.lich_su.em_hay_di} em "hay đi" (≥ 2 lần)</div>
+          <div>Vắng sau khi xếp từ đề xuất: {d.theo_nhan.length ? d.theo_nhan.map((n) => `${NHAN_TEN[n.nhan]} ${n.vang}/${n.da_diem_danh} buổi đã điểm danh`).join(' · ') : 'chưa có lượt nào'}</div>
+        </div>
+      ))}
     </div>
   )
 }

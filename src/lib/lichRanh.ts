@@ -70,6 +70,29 @@ export async function ghiLichRanh(hsId: string, d: { lap: LapLich; thu?: number 
   if (error) throw error
   return data as DongLich & { trung: boolean }
 }
+// Nhãn lịch rảnh của MỘT em với các buổi có sẵn (tab "Chọn buổi có sẵn" của Bù · Đuổi). Buổi chưa đủ giờ ⇒ không có trong kết quả.
+export type NhanBuoi = { nhan: NhanRanh; ly_do: string }
+export async function nhanBuoiCoSan(hsId: string, buoiIds: string[]): Promise<Record<string, NhanBuoi>> {
+  if (!buoiIds.length) return {}
+  const { data, error } = await supabase.rpc('fn_hs_ranh_nhan_buoi', { p_hs: hsId, p_buoi: buoiIds.slice(0, 80) })
+  if (error) throw error
+  const out: Record<string, NhanBuoi> = {}
+  for (const r of (data ?? []) as { buoi_id: string; nhan: NhanRanh; ly_do: string }[]) out[r.buoi_id] = { nhan: r.nhan, ly_do: r.ly_do }
+  return out
+}
+// Số theo dõi sau khi bật (spec §3.8.9) — gọi khi người bấm xem.
+export type TheoDoiLichRanh = {
+  so_ngay: number; tu: string
+  so: { dong: number; em: number; theo_nguon: { nguon: NguonLich; kieu: KieuLich; n: number }[] }
+  lich_su: { em_co_khung: number; em_hay_di: number; tinh_luc: string | null }
+  xep: { de_xuat: number; lich_phong: number; go_tay: number }
+  theo_nhan: { nhan: NhanRanh; xep: number; da_diem_danh: number; vang: number }[]
+}
+export async function theoDoiLichRanh(soNgay = 30): Promise<TheoDoiLichRanh> {
+  const { data, error } = await supabase.rpc('fn_hs_lich_ranh_theo_doi', { p_so_ngay: soNgay })
+  if (error) throw error
+  return data as TheoDoiLichRanh
+}
 export async function dongLichRanh(id: string): Promise<{ id: string; dong_at: string }> {
   const { data, error } = await supabase.rpc('fn_hs_lich_ranh_dong', { p_id: id })
   if (error) throw error

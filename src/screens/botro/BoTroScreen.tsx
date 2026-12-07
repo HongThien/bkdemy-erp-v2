@@ -1,7 +1,7 @@
 // Màn BỔ TRỢ — BÙ buổi nghỉ (ADR app.notion.com/p/389d4530bcdb81de9549fdb99ce1083e). Gu Apple-clean.
 // Tabs: Cần bù (L1) / Đã xếp (L2) / Hoàn thành (L3) / Không bù. Detail buổi bù: điểm danh + ET per-HS + đánh giá.
 import { useEffect, useMemo, useState } from 'react'
-import { LichCuaEm } from '../../components/LichRanh'
+import { LichCuaEm, useNhanBuoi, NhanBuoiTag } from '../../components/LichRanh'
 import { ghiLichRanh, thuSoCuaNgay } from '../../lib/lichRanh'
 import {
   listLanNghiCanXep, listCaBoTro, listCaBoTroTraVe, listKhongBu, ghiKhongBu, xoaKhongBu, taoBuoiBu, themHSVaoBuoiBu, buoiBuSapToi, goiYBuoiBu,
@@ -393,6 +393,7 @@ function XepModal({ item, onClose, onDone }: { item: CanBuItem; onClose: () => v
   }, [item.buoi_me_id]) // eslint-disable-line
   const nsOpts = useMemo(() => nss.map((n) => ({ id: n.id, label: n.ho_ten, sub: n.ma_ns })), [nss])
   const phongOpts = useMemo(() => phongs.map((p) => ({ id: p.ma_phong, label: p.ten_phong })), [phongs])
+  const nhanBuoi = useNhanBuoi(item.hoc_sinh_id, useMemo(() => sapToi.map((c) => c.id), [sapToi]), mode === 'cosan') // lịch rảnh của em với từng buổi có sẵn (§3.8)
   async function go() {
     setBusy(true)
     try {
@@ -401,6 +402,7 @@ function XepModal({ item, onClose, onDone }: { item: CanBuItem; onClose: () => v
         if (!ngay) { alert('Chọn ngày'); setBusy(false); return }
         makeupId = await taoBuoiBu({ ngay, gio_bat_dau: gio || null, gio_ket_thuc: gioKetThuc || null, phong: phong || null, nguoi_day: gv, nguoi_day_tg: ta })
       } else if (!makeupId) { alert('Chọn buổi bù có sẵn'); setBusy(false); return }
+      else if (nhanBuoi[makeupId]?.nhan === 'ban') { alert(`Em bận giờ này (${nhanBuoi[makeupId].ly_do}) — chọn buổi khác.`); setBusy(false); return }
       await themHSVaoBuoiBu(makeupId!, [{ hoc_sinh_id: item.hoc_sinh_id, buoi_me_id: item.buoi_me_id }])
       if (mode === 'moi' && ghiRanh && gio && gioKetThuc) {
         try { await ghiLichRanh(item.hoc_sinh_id, { lap: 'hang_tuan', thu: thuSoCuaNgay(ngay), gio_tu: gio, gio_den: gioKetThuc, kieu: 'ranh', nguon: 'ph_khi_xep' }) }
@@ -444,8 +446,9 @@ function XepModal({ item, onClose, onDone }: { item: CanBuItem; onClose: () => v
       ) : (
         <div className="max-h-72 space-y-2 overflow-auto">
           {sapToi.length === 0 ? <p className="text-[13px] text-slate-400">Chưa có buổi bù nào đang chờ.</p> : sapToi.map((c) => (
-            <button key={c.id} onClick={() => setPickId(c.id)} className={`block w-full rounded-lg border p-3 text-left text-[13px] ${pickId === c.id ? 'border-indigo-400 bg-indigo-50' : 'border-slate-200 hover:border-slate-300'}`}>
+            <button key={c.id} disabled={nhanBuoi[c.id]?.nhan === 'ban'} onClick={() => setPickId(c.id)} className={`block w-full rounded-lg border p-3 text-left text-[13px] disabled:cursor-not-allowed disabled:bg-slate-50 disabled:opacity-60 ${pickId === c.id ? 'border-indigo-400 bg-indigo-50' : 'border-slate-200 hover:border-slate-300'}`}>
               <div className="flex flex-wrap items-center gap-x-2">
+                <NhanBuoiTag n={nhanBuoi[c.id]} />
                 <b>Buổi bù · {ddmm(c.ngay)}</b>
                 <span className="text-slate-500">{c.gio_bat_dau?.slice(0, 5)}{c.phong ? ` · ${c.phong}` : ''}</span>
                 <span className="ml-auto rounded-full bg-violet-100 px-2 py-0.5 text-[11px] font-medium text-violet-700">{c.hs.length} HS</span>

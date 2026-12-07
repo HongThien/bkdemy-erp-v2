@@ -7,6 +7,7 @@ import { batPoll } from '../../lib/poll'
 import { useEffect, useMemo, useState } from 'react'
 import { tuKiemBoTro, type LoiHienThi } from '../../lib/ca_bo_tro'
 import { NHAN_TEN, NHAN_CLS } from '../../lib/lichRanh'
+import { SoTheoDoiLichRanh } from '../../components/LichRanh'
 import { caCuaNgay, tomTatNgay, ungVienCa, xepVaoCa, goKhoiCa, huyCa, taoCaTay, LOAI_TEN, type CaBoTro, type HsTrongCa, type NgayTomTat, type UngVien, type UngVienCa, type LoaiBoTro } from '../../lib/ca_bo_tro'
 import { caTheoDoi, xuLyCaHetHan, kiemCaHS, type CaTheoDoi, type EmKhongVaoDuocCa } from '../../lib/botro_yeu_ca'
 import { homNayVN, congNgay, ddmmVN, thuCuaNgay } from '../../lib/tuan'
@@ -147,6 +148,7 @@ export default function LichPhongScreen() {
         )}
         {loi && <p className="mb-3 rounded-xl bg-rose-50 px-3 py-2 text-[12.5px] text-rose-700">{loi}</p>}
         <TuKiemHienThi />
+        <SoTheoDoiLichRanh />
 
         {/* ── Khu 1: Lịch trực bổ trợ khối ── */}
         {khu === 'truc' && <>

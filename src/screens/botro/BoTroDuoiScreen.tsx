@@ -4,7 +4,7 @@
 // số buổi dự kiến (GV chốt; logic gốc = số buổi phải cover hết dạng). Xếp lịch BATCH cả đợt 1 lần.
 // Vắng = huỷ suất (không đếm, xếp lại). Học đủ N/N → hệ ĐỀ XUẤT đóng, GV bấm Hoàn thành/Gia hạn.
 import { useEffect, useMemo, useState } from 'react'
-import { LichCuaEm } from '../../components/LichRanh'
+import { LichCuaEm, useNhanBuoi, NhanBuoiTag } from '../../components/LichRanh'
 import { ghiLichRanh, thuSoCuaNgay } from '../../lib/lichRanh'
 import {
   listDotDuoi, listCaDuoi, taoBuoiDuoi, themHSVaoBuoiDuoi, buoiDuoiSapToi, goiYBuoiDuoi, themCaseDuoi,
@@ -522,6 +522,7 @@ function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () =>
   }, [item.lop_id]) // eslint-disable-line
   const nsOpts = useMemo(() => nss.map((n) => ({ id: n.id, label: n.ho_ten, sub: n.ma_ns })), [nss])
   const phongOpts = useMemo(() => phongs.map((p) => ({ id: p.ma_phong, label: p.ten_phong })), [phongs])
+  const nhanBuoi = useNhanBuoi(item.hoc_sinh_id, useMemo(() => sapToi.map((c) => c.id), [sapToi]), mode === 'cosan') // lịch rảnh của em với từng buổi có sẵn (§3.8)
   const setRow = (i: number, patch: Partial<{ ngay: string; gio: string; gioKetThuc: string; phong: string }>) => setRows((rs) => rs.map((r, j) => (j === i ? { ...r, ...patch } : r)))
   async function go() {
     setBusy(true)
@@ -546,6 +547,7 @@ function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () =>
         }
       } else {
         if (!pickId) { alert('Chọn buổi đuổi có sẵn'); setBusy(false); return }
+        if (nhanBuoi[pickId]?.nhan === 'ban') { alert(`Em bận giờ này (${nhanBuoi[pickId].ly_do}) — chọn buổi khác.`); setBusy(false); return }
         await themHSVaoBuoiDuoi(pickId, [{ hoc_sinh_id: item.hoc_sinh_id, caseId: item.caseId }])
       }
       onDone()
@@ -603,8 +605,9 @@ function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () =>
       ) : (
         <div className="max-h-72 space-y-2 overflow-auto">
           {sapToi.length === 0 ? <p className="text-[13px] text-slate-400">Chưa có buổi đuổi nào đang chờ.</p> : sapToi.map((c) => (
-            <button key={c.id} onClick={() => setPickId(c.id)} className={`block w-full rounded-lg border p-3 text-left text-[13px] ${pickId === c.id ? 'border-indigo-400 bg-indigo-50' : 'border-slate-200 hover:border-slate-300'}`}>
+            <button key={c.id} disabled={nhanBuoi[c.id]?.nhan === 'ban'} onClick={() => setPickId(c.id)} className={`block w-full rounded-lg border p-3 text-left text-[13px] disabled:cursor-not-allowed disabled:bg-slate-50 disabled:opacity-60 ${pickId === c.id ? 'border-indigo-400 bg-indigo-50' : 'border-slate-200 hover:border-slate-300'}`}>
               <div className="flex flex-wrap items-center gap-x-2">
+                <NhanBuoiTag n={nhanBuoi[c.id]} />
                 <b>Buổi đuổi · {ddmm(c.ngay)}</b>
                 <span className="text-slate-500">{c.gio_bat_dau?.slice(0, 5)}{c.phong ? ` · ${c.phong}` : ''}</span>
                 <span className="ml-auto rounded-full bg-orange-100 px-2 py-0.5 text-[11px] font-medium text-orange-700">{c.hs.length} HS</span>
