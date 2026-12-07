@@ -1,0 +1,951 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>K7 — Sổ phân dạng: chờ Thùy duyệt</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css"><script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})"></script>
+<style>:root{--bg:#f6f7f9;--c:#fff;--t:#1b1f24;--m:#5b6573;--b:#d9dee5;--a:#1f5fbf;--ok:#1a7f4b}@media(prefers-color-scheme:dark){:root{--bg:#14171b;--c:#1d2127;--t:#e8ebef;--m:#9aa5b1;--b:#333a43;--a:#7fb0ff;--ok:#5fcf93}}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.55 system-ui,sans-serif}main{max-width:1000px;margin:0 auto;padding:16px 16px 150px}h1{font-size:22px}h2{font-size:20px;color:var(--a);margin:0 0 6px}h3{font-size:16px;margin:16px 0 6px}h4{font-size:15px;margin:12px 0 4px;color:var(--a)}
+.cd{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:0 0 18px}.q{border:1px solid var(--b);border-radius:10px;padding:8px 12px;margin:0 0 10px}.mt{border:2px solid var(--a)}.q.xong{border-color:var(--ok);border-width:2px}
+.lab{color:var(--m);font-size:14px}.m{color:var(--m);font-size:14px}.o{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px}.o label{cursor:pointer}.gc{width:100%;box-sizing:border-box;margin-top:6px;padding:6px 8px;border:1px solid var(--b);border-radius:6px;background:var(--bg);color:var(--t)}
+details{margin-top:10px}summary{cursor:pointer;color:var(--a)}.md{font-size:14.5px}.li{margin:2px 0}code{font-size:13px;background:var(--bg);padding:0 4px;border-radius:4px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--c);border-top:2px solid var(--a);padding:8px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.bar button{background:var(--a);color:#fff;border:0;border-radius:8px;padding:8px 14px;font-size:15px;cursor:pointer}textarea{width:100%;height:90px}</style></head><body><main>
+<h1>K7 — Sổ phân dạng (đọc bản đồ một lần, trạm chỉ đọc sổ)</h1>
+<p class="m">Mỗi chủ đề: <b>Ranh giới đề xuất</b> (chỗ hai dạng chồng nhau — chị chốt một lần, mọi trạm theo) · <b>Kiểu bài chưa có dạng</b> (thấy ở đề thi thật). Phần gập là nội dung sổ để tra. Chưa ghi DB, chưa sửa bản đồ.</p>
+<section class="cd mt"><h2>Chỗ các sổ nói khác nhau — chốt trước</h2><p class="m">Mỗi sổ do một trạm viết riêng (07/12). Chỗ hai sổ viết ngược nhau: Claude chọn MỘT luật theo luật chung đã chốt (cách giải · phương pháp tạo kết quả chính đầu tiên · mô tả thắng ví dụ) và đã sửa các sổ cho khớp. Chị hậu kiểm; không đồng ý dòng nào thì nói luật khác, Claude sửa lại sổ.</p><div class="q" data-k="XUYEN-CX1" data-nhan="XUYEN · CX1 · Tìm x ở SỐ MŨ / CƠ SỐ luỹ thừa mà đề có $\sqrt{\text{số}}$"><div class="t"><b>CX1. Tìm x ở SỐ MŨ / CƠ SỐ luỹ thừa mà đề có $\sqrt{\text{số}}$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> sổ Số hữu tỉ ⇒ NCD00152 <code>NDB01337</code> (cứ có căn là sang Số thực) · sổ Số thực ⇒ NCD00151 <code>NDB01235</code>/<code>00795</code>/<code>00796</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00151 (<code>NDB01235</code> số mũ, <code>00795</code>/<code>00796</code> cơ số); căn của một số chỉ là bước tính</b><br><span class="lab">Vì sao:</span> Phương pháp quyết dạng là đưa về cùng cơ số / mũ chẵn lẻ (luật chung 2); mô tả 01337 là $x$ bậc nhất ngoài căn ($\sqrt{49}-4x=15$). Các câu tính biểu thức có căn / GTTĐ / STP tuần hoàn vẫn sang NCD00152 như sổ Số hữu tỉ C#13<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001267, T1070000001469</span></div>
+<div class="o"><label><input type="radio" name="XUYEN-CX1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="XUYEN-CX1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="XUYEN-CX1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="XUYEN-CX2" data-nhan="XUYEN · CX2 · $x^2=k$ với $k$ không chính phương ($x^2=7$ ⇒ $\pm\sqrt7$)"><div class="t"><b>CX2. $x^2=k$ với $k$ không chính phương ($x^2=7$ ⇒ $\pm\sqrt7$)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> sổ Số hữu tỉ ⇒ NCD00152 · sổ Số thực + sổ Đa thức ⇒ NCD00151 <code>NDB00796</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00151 <code>NDB00796</code></b><br><span class="lab">Vì sao:</span> Khâu quyết định là mũ chẵn (hai nghiệm đối nhau); căn chỉ là cách viết kết quả. Hai sổ cùng chiều, một sổ ngược<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003548</span></div>
+<div class="o"><label><input type="radio" name="XUYEN-CX2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="XUYEN-CX2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="XUYEN-CX2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="XUYEN-CX3" data-nhan="XUYEN · CX3 · Lời văn hai tình huống, giữ nguyên một đại lượng (cùng quãng đường, cùng số tiền), tính thẳng được"><div class="t"><b>CX3. Lời văn hai tình huống, giữ nguyên một đại lượng (cùng quãng đường, cùng số tiền), tính thẳng được</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> sổ Số hữu tỉ: đủ số liệu tính thẳng ⇒ <code>NDB00891</code> · sổ Tỉ lệ thức ⇒ <code>NDB03742</code><br><span class="lab">Đề xuất:</span> <b>Đề KHÔNG bắt tính đại lượng trung gian ⇒ NCD00273 <code>NDB03742</code>; đề có ý riêng "tính quãng đường / tổng tiền" trước ⇒ NCD00151 <code>NDB00891</code></b><br><span class="lab">Vì sao:</span> Nhãn người T1070000002558 (chai lớn giá 125 %, tính thẳng được) gán 03742; đọc được thẳng từ đề, không cần trạm đoán "tính thẳng được không"<br><span class="lab">Câu chứng:</span> <span class="m">T1070000002558 (người), T1070000001618 ⇒ 03742, T1070000001116 ⇒ 00891</span></div>
+<div class="o"><label><input type="radio" name="XUYEN-CX3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="XUYEN-CX3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="XUYEN-CX3" placeholder="ghi chú / luật đúng"></div></section><section class="cd"><h2>Số hữu tỉ (NCD00151)</h2>
+<h3>Ranh giới đề xuất (16)</h3><div class="q" data-k="NCD00151-C1" data-nhan="NCD00151 · C1 · Luỹ thừa: đáp số dạng $a^n$ / luỹ thừa đơn / ra số"><div class="t"><b>C1. Luỹ thừa: đáp số dạng $a^n$ / luỹ thừa đơn / ra số</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01234</code> vs <code>NDB00883</code><br><span class="lab">Đề xuất:</span> <b>Đáp số là MỘT luỹ thừa, hoặc tính một luỹ thừa đơn theo định nghĩa / quy ước ⇒ 01234; ≥2 thành phần nhân chia luỹ thừa ra SỐ ⇒ 00883</b><br><span class="lab">Vì sao:</span> Mô tả 01234 "thu gọn thành luỹ thừa của 1 cơ số, không có bài tính toán", 00883 "phải tính ra số cụ thể". Khớp nhãn người T107000000963, T107000000514 (→ 01234), T107000000326 (→ 00883). LỆCH 2 nhãn người: đáp án dạng luỹ thừa mà gán 00883<br><span class="lab">Câu chứng:</span> <span class="m">T107000000134, T107000000149 (người 00883)</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C2" data-nhan="NCD00151 · C2 · Mô tả 00883 "không có cộng trừ" nhưng ví dụ có $(\frac29+\frac23)^2$, $12:(\frac13-\frac16)^2$"><div class="t"><b>C2. Mô tả 00883 "không có cộng trừ" nhưng ví dụ có $(\frac29+\frac23)^2$, $12:(\frac13-\frac16)^2$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00883</code> vs <code>NDB00799</code><br><span class="lab">Đề xuất:</span> <b>± chỉ nằm trong cơ số một luỹ thừa, giữa các thành phần chỉ × ÷ luỹ thừa ⇒ 00883; có ± giữa các hạng tử ⇒ 00799 / 00800; "dạng sau thắng" không kéo sang 00799</b><br><span class="lab">Vì sao:</span> Mô tả nhóm cho "luỹ thừa của một tổng – hiệu"; hiểu "không cộng trừ" là giữa các hạng tử thì mô tả và ví dụ khớp<br><span class="lab">Câu chứng:</span> <span class="m">ví dụ bản đồ 00883; T1070000001428, T1070000001388 (máy 00799)</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C3" data-nhan="NCD00151 · C3 · Ranh giới theo số phép tính"><div class="t"><b>C3. Ranh giới theo số phép tính</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00419</code>/<code>00420</code> · <code>NDB00799</code> · <code>NDB00800</code><br><span class="lab">Đề xuất:</span> <b>Chỉ ± ⇒ 00419; ≤2 phép có × ÷, không ngoặc chứa phép tính, không luỹ thừa ⇒ 00420; còn lại ≤4 phép, ngoặc tròn / một tầng vuông ⇒ 00799; ≥5 phép, ngoặc vuông chứa ngoặc có phép tính, ngoặc nhọn ⇒ 00800. Đếm: mỗi luỹ thừa, mỗi + − × ÷ một phép; đổi hỗn số / STP không đếm</b><br><span class="lab">Vì sao:</span> Mô tả 00799 "3–4 bước, ngoặc tròn hoặc vuông", 00800 "≥5 bước, nhiều loại ngoặc"; khớp nhãn người T107000000214 (→ 00420), T107000000230, T107000000156 (→ 00799), T107000000028 (→ 00800)<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003562 (soạn 00800 ≠ mù 00799), T1070000001435, T1070000001412, T107000000798</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C4" data-nhan="NCD00151 · C4 · Thừa số chung có sẵn hay phải biến đổi"><div class="t"><b>C4. Thừa số chung có sẵn hay phải biến đổi</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00423</code> vs <code>NDB00791</code><br><span class="lab">Đề xuất:</span> <b>Đọc thấy ngay (cùng phân số; dấu trừ trước cả tích; chia ↔ nhân nghịch đảo của chính nó) ⇒ 00423; đổi dấu bên trong thừa số, viết lại hình thức, tách ⇒ 00791</b><br><span class="lab">Vì sao:</span> Ví dụ 2 của 00423 có chia đổi nhân nghịch đảo; nhãn người T107000000661 (đổi dấu $-\frac57$), T107000000098 (viết lại) → 00791<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003655, T107000000885 (máy 00791 cao — theo luật này là 00423)</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C5" data-nhan="NCD00151 · C5 · Tính hợp lí CÓ luỹ thừa; rút gọn phân số chứa luỹ thừa"><div class="t"><b>C5. Tính hợp lí CÓ luỹ thừa; rút gọn phân số chứa luỹ thừa</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00421</code>–<code>00791</code> / <code>NDB00883</code> vs <code>NDB00800</code><br><span class="lab">Đề xuất:</span> <b>Mọi bài tính hợp lí có luỹ thừa (kể cả mũ 0, luỹ thừa chỉ là thừa số chung) ⇒ 00800; phân số tử / mẫu là TỔNG luỹ thừa đặt chung ⇒ 00800; tử / mẫu chỉ là TÍCH luỹ thừa ⇒ 00883</b><br><span class="lab">Vì sao:</span> Mô tả 00800 ghi rõ "tính thuận tiện có luỹ thừa vứt vào đây"; mô tả 00421–00791 đều "không có luỹ thừa". LỆCH 1 nhãn người: $(-\frac12)^2$ là thừa số chung, gán 00423<br><span class="lab">Câu chứng:</span> <span class="m">T107000000342 (người 00423); T1070000003630 (máy 00883); T1070000003569, T1070000003573 (soạn 00883 ≠ mù 00800); T107000000929</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C6" data-nhan="NCD00151 · C6 · Câu dựng cho mẹo nhưng tính thẳng cũng được"><div class="t"><b>C6. Câu dựng cho mẹo nhưng tính thẳng cũng được</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00421</code>/<code>00422</code>/<code>00423</code>/<code>00791</code> vs <code>NDB00799</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>Không luỹ thừa + cấu trúc ghép cặp ra số tròn / thừa số chung ⇒ dạng thuận tiện; 00799 không thắng</b><br><span class="lab">Vì sao:</span> Luật chung #1: khâu quyết định là mẹo. Áp "dạng sau thắng" thì mọi câu thuận tiện rơi vào 00799, trái 9 nhãn người 00421 / 00423 / 00791<br><span class="lab">Câu chứng:</span> <span class="m">T107000000020, T107000000951, T107000000884 (máy 00799 vừa — ghép cặp sau một phép chia, giữ 00799 vì có phép chia trộn)</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C6" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C7" data-nhan="NCD00151 · C7 · Tìm x: $ax\pm b=c$, $a:x+b=c$; x trong ngoặc có ± ngoài ngoặc"><div class="t"><b>C7. Tìm x: $ax\pm b=c$, $a:x+b=c$; x trong ngoặc có ± ngoài ngoặc</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00429</code> vs <code>NDB00798</code>; <code>NDB00893</code> vs <code>NDB00798</code><br><span class="lab">Đề xuất:</span> <b>x không trong ngoặc, chịu một ± và một × ÷ ⇒ 00798; x một lần trong một ngoặc tròn (kể cả ± ngoài ngoặc) ⇒ 00893; đúng một phép ⇒ 00428 / 00429</b><br><span class="lab">Vì sao:</span> 3 nhãn người → 00798, 1 nhãn người → 00429 (lệch); theo số đông + dạng sau. 00893 giữ theo ví dụ bản đồ $\frac{15}4-(x-\frac34)=\frac76$<br><span class="lab">Câu chứng:</span> <span class="m">T107000000967, T107000000968, T107000000237 vs T107000000181 (người 00429); T107000000891</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C7" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C7" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C7" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C8" data-nhan="NCD00151 · C8 · Ví dụ của 00798 chứa $(-\frac12)^2$"><div class="t"><b>C8. Ví dụ của 00798 chứa $(-\frac12)^2$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00798</code> vs <code>NDB01336</code><br><span class="lab">Đề xuất:</span> <b>01336</b><br><span class="lab">Vì sao:</span> Mô tả 01336 "có chứa luỹ thừa của số hữu tỉ"; mô tả thắng ví dụ, 01336 là dạng sau<br><span class="lab">Câu chứng:</span> <span class="m">ví dụ bản đồ 00798</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C8" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C8" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C8" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C9" data-nhan="NCD00151 · C9 · Tìm x / so sánh mà khâu chính là tính một dãy"><div class="t"><b>C9. Tìm x / so sánh mà khâu chính là tính một dãy</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00796</code>, <code>NDB01336</code>, <code>NDB00428</code>… vs dạng dãy<br><span class="lab">Đề xuất:</span> <b>Dạng dãy (dạng sau thắng); gồm tổng luỹ thừa số nguyên $2^2+…+2^{2021}$ ⇒ 00439</b><br><span class="lab">Vì sao:</span> Nhãn người T107000000747, T107010406001 (→ 00439), T107000000575, T107010501048 (→ 00434)<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001213, T1070000001542 (máy 00796 vừa)</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C9" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C9" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C9" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C10" data-nhan="NCD00151 · C10 · Tử như nhau, khác hiệu"><div class="t"><b>C10. Tử như nhau, khác hiệu</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00435</code> vs <code>NDB00436</code><br><span class="lab">Đề xuất:</span> <b>Tử là ước hoặc bội của hiệu (một phép: nhân thêm / rút ra) ⇒ 00435; tử và hiệu không chia hết nhau ⇒ 00436</b><br><span class="lab">Vì sao:</span> Mô tả 00436 "nhân VÀ chia"; nhãn người T107010501052 ($5^2$ trên hiệu 5) → 00435<br><span class="lab">Câu chứng:</span> <span class="m">T107000000567, T107000000684 (máy 00436)</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C10" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C10" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C10" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C11" data-nhan="NCD00151 · C11 · Dãy tổng – tích đan dấu, mẫu là số tam giác"><div class="t"><b>C11. Dãy tổng – tích đan dấu, mẫu là số tam giác</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00437</code> vs <code>NDB01339</code><br><span class="lab">Đề xuất:</span> <b>00437</b><br><span class="lab">Vì sao:</span> Mô tả 00437 cho "tích là tổng các số liên tiếp", tử khác nhau; 01339 là chỗ gom cuối. Hai nhãn người cùng kiểu nhưng lệch nhau<br><span class="lab">Câu chứng:</span> <span class="m">T107000000685 (người 00437), T107010508008 (người 01339)</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C11" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C11" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C11" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C12" data-nhan="NCD00151 · C12 · Mẫu "gần bình phương" ($k^2+k+1$), làm trội bằng hiệu – tích"><div class="t"><b>C12. Mẫu "gần bình phương" ($k^2+k+1$), làm trội bằng hiệu – tích</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01341</code> vs <code>NDB01339</code><br><span class="lab">Đề xuất:</span> <b>01341</b><br><span class="lab">Vì sao:</span> Kỹ thuật đúng lý thuyết 01341 (làm trội $\frac1{k^2}$ về hiệu – tích)<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003664 (soạn 01341 ≠ mù 01339)</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C12" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C12" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C12" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C13" data-nhan="NCD00151 · C13 · Có căn / GTTĐ / STP vô hạn tuần hoàn mà khâu chính là kỹ năng số hữu tỉ"><div class="t"><b>C13. Có căn / GTTĐ / STP vô hạn tuần hoàn mà khâu chính là kỹ năng số hữu tỉ</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00151 vs NCD00152<br><span class="lab">Đề xuất:</span> <b>NCD00152 (<code>NDB01337</code>, <code>NDB00934</code>, <code>NDB00803</code>, <code>NDB01340</code>) — <b>trừ tìm x ở số mũ / cơ số luỹ thừa: ở lại NCD00151 (<code>_mau-thuan.md</code> K7-X1, Claude chọn theo sổ 152 + 286)</b></b><br><span class="lab">Vì sao:</span> Mô tả mọi dạng tính của chủ đề này ghi "không có STP vô hạn tuần hoàn, Số thực ở đây"; 00934 "cứ có GTTĐ thì nhét vào", 01337 "có căn của một số"<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001267, T1070000001469, T1070000003598, T1070000001437, T1070000003592</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C13" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C13" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C13" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C14" data-nhan="NCD00151 · C14 · Bài thực tế vận tốc – thời gian, giá – số lượng giải được bằng tỉ lệ nghịch"><div class="t"><b>C14. Bài thực tế vận tốc – thời gian, giá – số lượng giải được bằng tỉ lệ nghịch</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00891</code> vs NCD00273 <code>NDB03742</code><br><span class="lab">Đề xuất:</span> <b><b>Claude chọn (<code>_mau-thuan.md</code> K7-X3, theo sổ 273 + nhãn người T1070000002558):</b> đề không bắt tính đại lượng trung gian ⇒ NCD00273 <code>NDB03742</code> (T1070000001618); có ý riêng tính quãng đường / tổng tiền trước ⇒ 00891 (T1070000001116)</b><br><span class="lab">Vì sao:</span> Mục A quyết theo cách giải; tính thẳng là một cách giải hợp lệ trong chủ đề này<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001618, T1070000001116</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C14" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C14" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C14" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C15" data-nhan="NCD00151 · C15 · Điều kiện cho bằng dãy tỉ số bằng nhau rồi tính biểu thức"><div class="t"><b>C15. Điều kiện cho bằng dãy tỉ số bằng nhau rồi tính biểu thức</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01339</code> vs NCD00273 <code>NDB03747</code><br><span class="lab">Đề xuất:</span> <b>NCD00273 <code>NDB03747</code></b><br><span class="lab">Vì sao:</span> Cách giải dùng tính chất dãy tỉ số; nhãn người 01339 có lẽ gán trước khi có chủ đề Tỉ lệ thức<br><span class="lab">Câu chứng:</span> <span class="m">T107010203061 (người 01339)</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C15" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C15" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C15" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00151-C16" data-nhan="NCD00151 · C16 · Tìm x viết dạng tỉ lệ thức"><div class="t"><b>C16. Tìm x viết dạng tỉ lệ thức</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00429</code> vs NCD00273 <code>NDB03725</code><br><span class="lab">Đề xuất:</span> <b>Hai tỉ số (phân số) bằng nhau, giải bằng nhân chéo ($\frac x6=\frac34$, $1\frac12:\frac23=x:\frac19$) ⇒ NCD00273; x nhân / chia một số bằng một số ($x:\frac{-5}3=0{,}2$) ⇒ 00429</b><br><span class="lab">Vì sao:</span> Mô tả 03725 có đúng $\frac x6=\frac34$; giữ ví dụ bản đồ 00429<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ hai bên)</span></div>
+<div class="o"><label><input type="radio" name="NCD00151-C16" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00151-C16" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00151-C16" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (1)</h3><div class="q" data-k="NCD00151-D1" data-nhan="NCD00151 · D1 · Tính hợp lí nhờ một thừa số bằng 0"><div class="t"><b>D1. Tính hợp lí nhờ một thừa số bằng 0</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Tích các ngoặc, một ngoặc tính ra 0 ($\frac13-\frac14-\frac1{12}$), ngoặc kia số xấu không cần tính<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003610, T1070000001441</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB00421</code></div>
+<div class="o"><label><input type="radio" name="NCD00151-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00151-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00151-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00151-D1" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: đề CHỈ có số hữu tỉ (phân số, số thập phân hữu hạn, hỗn số, luỹ thừa mũ tự nhiên) · nhận biết, trục số, so sánh · tính (kể cả tính hợp lí, luỹ thừa) · tìm x bằng cô lập x / luỹ thừa / x ở số mũ · bài lời văn, biểu đồ – bảng thống kê tính bằng phép tính số hữu tỉ.</div>
+<div class="li" style="margin-left:0px">• Nâng cao số hữu tỉ: dãy phân số (hiệu – tích, mẫu bình phương / lập phương, mẫu liên tiếp, mẫu luỹ thừa), tích dãy phân số, so sánh luỹ thừa, tìm x để phân số nguyên, tổng tích các số liên tiếp, tìm x dạng $\frac{x+a}{b}+\frac{x+c}{d}+…=k$.</div>
+<div class="li" style="margin-left:0px">• Câu Đúng/Sai nhiều mệnh đề về các nội dung trên ⇒ chỉ gán chủ đề này, không gán dạng.</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Đề có căn bậc hai, giá trị tuyệt đối, số thập phân vô hạn tuần hoàn, số vô tỉ, tập $\mathbb R$ — DÙ khâu còn lại là kỹ năng số hữu tỉ (x ở số mũ, tính hợp lí, phân số nguyên) ⇒ NCD00152: tính <code>NDB00933</code> (căn) / <code>NDB00934</code> (có GTTĐ) · tìm x <code>NDB01337</code> (căn của số) / <code>NDB01217</code> (x trong căn) / <code>NDB00935</code> (x trong GTTĐ) · STP vô hạn tuần hoàn <code>NDB00803</code> · so sánh số thực <code>NDB00455</code> · nâng cao <code>NDB01340</code>. (C#13)</div>
+<div class="li" style="margin-left:18px">• Tìm x ra số vô tỉ mà khâu chính là luỹ thừa ($x^2=7$ ⇒ $\pm\sqrt7$) VẪN ở đây <code>NDB00796</code> (<code>_mau-thuan.md</code> K7-X2). Đề chỉ hỏi làm tròn số ⇒ NCD00152 <code>NDB00801</code>/<code>NDB00802</code>. Tìm x dạng tích $A\cdot B=0$ ⇒ NCD00152 <code>NDB01222</code>. GTLN – GTNN ⇒ NCD00152.</div>
+<div class="li" style="margin-left:18px">• Tỉ lệ thức / dãy tỉ số: tìm x trong tỉ lệ thức ($\frac x6=\frac34$, $a:b=x:c$) ⇒ NCD00273 <code>NDB03725</code> (C#16) · tìm các số theo dãy tỉ số ⇒ <code>NDB03726</code>… · điều kiện cho bằng dãy tỉ số rồi tính biểu thức ⇒ <code>NDB03747</code>/<code>NDB03749</code> (C#15) · lời văn phải lập tỉ lệ thuận / nghịch, chia tỉ lệ ⇒ <code>NDB03741</code>/<code>NDB03742</code> (C#14).</div>
+<div class="li" style="margin-left:18px">• Biểu thức chứa chữ: tính giá trị biểu thức tại $x=…$ ⇒ NCD00286 <code>NDB03979</code> · lệnh "tìm nghiệm của đa thức" ⇒ NCD00286 (<code>NDB03991</code>–<code>NDB03993</code>) · tìm x có nhân đa thức ⇒ <code>NDB04002</code> · nhân/chia đơn thức có hệ số ⇒ <code>NDB03983</code>/<code>NDB04003</code>. (Riêng câu công thức luỹ thừa cơ số chữ $x^{11}:x^3$ ở lại <code>NDB01234</code> — ví dụ bản đồ.)</div>
+<div class="li" style="margin-left:18px">• Hỏi xác suất (kể cả từ bảng, biểu đồ) ⇒ NCD00287 <code>NDB04034</code>.</div>
+
+</div></details>
+<details><summary>Sổ 47 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 00789 · 00790 · 00792 · 00793 · 00794 · 01234 · 00419 · 00420 · 00421 · 00422 · 00423 · 00791 · 00883 · 00799 · 00800 · 00891 · 01349 · 00428 · 00429 · 00893 · 00798 · 01336 · 00795 · 00796 · 01235 · 00434 · 00435 · 00436 · 00437 · 00797 · 01341 · 01342 · 01343 · 00908 · 00910 · 00911 · 00439 · 00440 · 00441 · 00932 · 01346 · 01347 · 01351 · 01339 · 01344 · 01345 · 01348.</p>
+<p>Luật chung của chủ đề:</p>
+<div class="li" style="margin-left:0px">• <b>Thực hiện phép tính chọn theo CẤU TRÚC đề, không theo chữ "tính hợp lí"</b> (C#3, C#5, C#6): không luỹ thừa + đề dựng cho mẹo (ghép cặp ra số tròn, thừa số chung) ⇒ dạng thuận tiện 00421 / 00422 / 00423 / 00791 — 00799 / 00800 đứng sau nhưng KHÔNG đè · có luỹ thừa ⇒ 01234 / 00883 / 00799 / 00800.</div>
+<div class="li" style="margin-left:0px">• <b>Tìm x / so sánh / tính mà khâu chính là tính một DÃY</b> ⇒ dạng dãy ở nhóm Nâng cao (dạng sau thắng; nhãn người T107000000747, T107010501048) (C#9).</div>
+<div class="li" style="margin-left:0px">• <b><code>NDB01339</code> chỉ nhận câu không dạng nào khác khớp</b> (mô tả là chỗ gom cuối) — "dạng sau thắng" không kéo câu vào đó.</div>
+
+<h4>Tính chất Số hữu tỉ › Nhận biết và biểu diễn trên trục số</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00789</b> · Nhận biết Số hữu tỉ</div>
+<div class="li" style="margin-left:18px">• Nhận: điền ∈ / ∉ với $\mathbb N,\mathbb Z,\mathbb Q$; số nào là số hữu tỉ; viết STP / hỗn số dưới dạng phân số; số đối, số nghịch đảo; số hữu tỉ dương / âm / 0; điều kiện của x để biểu thức là số hữu tỉ (mẫu ≠ 0).</div>
+<div class="li" style="margin-left:18px">• Khác: có tập $\mathbb R$, số vô tỉ, căn ⇒ NCD00152 <code>NDB01036</code>/<code>NDB00449</code> · đọc trên trục số ⇒ <code>NDB00790</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Số đối của $-6{,}5$ là…; Điền ∈, ∉: $\frac{-2}{3}\ \square\ \mathbb Z$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00790</b> · Biểu diễn Số hữu tỉ trên trục số</div>
+<div class="li" style="margin-left:18px">• Nhận: có trục số (hình hoặc lời tả): biểu diễn số, đọc điểm biểu diễn số nào, đếm số điểm phân biệt, suy dấu / thứ tự của $a,b$ từ vị trí trên trục (nhãn người T107010102020).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Trục số chia đoạn đơn vị thành 3 phần; điểm A biểu diễn số hữu tỉ nào?</div>
+
+<h4>Tính chất Số hữu tỉ › So sánh số hữu tỉ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00792</b> · So sánh Số hữu tỉ</div>
+<div class="li" style="margin-left:18px">• Nhận: so sánh HAI số hữu tỉ (quy đồng, trung gian, phần bù, rút gọn trước); câu chọn khẳng định so sánh đúng / sai theo từng cặp.</div>
+<div class="li" style="margin-left:18px">• Khác: ≥3 số ⇒ <code>NDB00793</code> · hai luỹ thừa ⇒ <code>NDB01351</code> · phân số chứa luỹ thừa ⇒ <code>NDB01346</code>/<code>NDB01347</code> · một tổng dãy với một số ⇒ dạng dãy đó · có căn / STP vô hạn tuần hoàn ⇒ NCD00152 <code>NDB00455</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: So sánh $\frac{-3}{4}$ và $\frac{-2}{3}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00793</b> · Sắp xếp các Số hữu tỉ</div>
+<div class="li" style="margin-left:18px">• Nhận: từ 3 số trở lên: sắp xếp tăng / giảm, tìm số lớn nhất / nhỏ nhất (nhãn người T107000000154).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Sắp xếp tăng dần: $\frac{-6}{7};\ \frac75;\ \frac{-7}{5};\ 0;\ \frac23$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00794</b> · Tìm x y thoả mãn điều kiện</div>
+<div class="li" style="margin-left:18px">• Nhận: tìm số nguyên $x,y$ (hoặc chữ số điền vào chỗ chấm của một STP) thoả bất đẳng thức giữa các số hữu tỉ cho trước.</div>
+<div class="li" style="margin-left:18px">• Khác: tìm x để phân số có giá trị nguyên ⇒ <code>NDB01344</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $x,y\in\mathbb Z$: $\frac12>\frac x4>\frac y8>\frac1{24}$; điền chữ số: $-25{,}2\ldots013&lt;-25{,}2819$</div>
+
+<h4>Tính chất Số hữu tỉ › Luỹ thừa Số hữu tỉ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01234</b> · Tính chất Luỹ thừa Số hữu tỉ</div>
+<div class="li" style="margin-left:18px">• Nhận: (a) tính MỘT luỹ thừa đơn theo định nghĩa / quy ước ($(-\frac13)^2$, $(-6{,}8)^0$); (b) nhận biết công thức, tính chất (kể cả cơ số chữ $x^{11}:x^3$, mũ chữ $5^{4n+3}:5^2$); (c) thu gọn về một luỹ thừa — đáp số dạng $a^n$. Thường trắc nghiệm.</div>
+<div class="li" style="margin-left:18px">• Khác: ≥2 thành phần nhân / chia luỹ thừa ra SỐ cụ thể ⇒ <code>NDB00883</code> (C#1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Viết $8\cdot(2^3)^4$ dưới dạng luỹ thừa cơ số 2</div>
+
+<h4>Thực hiện phép tính › Tính toán với Số hữu tỉ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00419</b> · Cộng trừ Số hữu tỉ</div>
+<div class="li" style="margin-left:18px">• Nhận: chỉ có cộng, trừ (bao nhiêu số hạng cũng được), không luỹ thừa, tính thẳng bằng quy đồng.</div>
+<div class="li" style="margin-left:18px">• Khác: ghép cặp ra số tròn ⇒ <code>NDB00421</code> · phá ngoặc rồi ghép ⇒ <code>NDB00422</code> · có × ÷ ⇒ <code>NDB00420</code>/<code>NDB00799</code> (C#3).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac{-2}{3}-\frac{-6}{5}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00420</b> · Nhân chia Số hữu tỉ</div>
+<div class="li" style="margin-left:18px">• Nhận: nhân / chia các số hữu tỉ; gồm biểu thức ≤2 phép có × hoặc ÷, không ngoặc chứa phép tính, không luỹ thừa ($-\frac13+\frac23\cdot\frac12$, nhãn người T107000000214).</div>
+<div class="li" style="margin-left:18px">• Khác: ngoặc chứa phép tính, hoặc ≥3 phép trộn loại ⇒ <code>NDB00799</code> (C#3).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac{-6}{13}:\frac{9}{-26}$</div>
+
+<h4>Thực hiện phép tính › Cộng trừ thuận tiện</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00421</b> · Tính thuận tiện Cộng trừ SHT: Ghép cặp cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: chỉ cộng trừ, ghép các số cùng mẫu / số đối / STP có đuôi bù nhau thành số nguyên, số tròn; không phải phá ngoặc (dấu trừ trước MỘT số không tính là ngoặc); không luỹ thừa.</div>
+<div class="li" style="margin-left:18px">• Khác: phải phá ngoặc chứa ≥2 số hạng ⇒ <code>NDB00422</code> · có luỹ thừa ⇒ <code>NDB00800</code> (C#5) · tích có một thừa số tính ra 0 ⇒ trống <code>THIẾU DẠNG</code> (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac{25}{17}+\frac{-5}{11}+\frac{43}{17}-\frac{6}{11}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00422</b> · Tính thuận tiện Cộng trừ SHT: Cần phá ngoặc để ghép cặp</div>
+<div class="li" style="margin-left:18px">• Nhận: có ngoặc chứa ≥2 số hạng (thường dấu trừ trước ngoặc); phá ngoặc, đổi dấu rồi ghép cặp ra số tròn; không luỹ thừa.</div>
+<div class="li" style="margin-left:18px">• Khác: có STP vô hạn tuần hoàn ($1{,}(6)$) ⇒ NCD00152 <code>NDB00803</code> (mục A).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\left(1\frac34+\frac57\right)-\left(2\frac57-\frac14\right)$</div>
+
+<h4>Thực hiện phép tính › Nhân chia thuận tiện</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00423</b> · Tính thuận tiện Nhân chia SHT: Có sẵn Nhân tử chung</div>
+<div class="li" style="margin-left:18px">• Nhận: thừa số chung ĐỌC THẤY NGAY ở các tích (cùng một phân số; dấu trừ đứng trước cả tích; chia một phân số ↔ nhân nghịch đảo của chính nó, như ví dụ bản đồ); đặt chung, có thể còn số hạng lẻ; không luỹ thừa.</div>
+<div class="li" style="margin-left:18px">• Khác: phải đổi dấu bên trong thừa số, viết lại số khác hình thức, tách số để lộ thừa số chung ⇒ <code>NDB00791</code> (C#4) · có luỹ thừa (kể cả là thừa số chung, mũ 0) ⇒ <code>NDB00800</code> (C#5).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac{-5}{17}\cdot\frac{31}{33}+\frac{-5}{17}\cdot\frac{2}{33}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00791</b> · Tính thuận tiện Nhân chia SHT: Biến đổi xuất hiện Nhân tử chung</div>
+<div class="li" style="margin-left:18px">• Nhận: chưa thấy ngay thừa số chung; phải đổi dấu ($\frac57$ ↔ $-\frac57$), viết lại ($\frac{21}{7}\cdot\frac{-3}{13}=\frac{-21}{13}\cdot\frac37$; $\frac{1}{17\cdot7}\cdot12$), tách / thêm bớt; gồm phân số lớn mà tử và mẫu cùng đặt được thừa số chung rồi rút gọn. Không luỹ thừa.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $1\frac1{14}:\frac57+2\frac1{14}:\left(-\frac57\right)$</div>
+
+<h4>Thực hiện phép tính › Tính toán Luỹ thừa</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00883</b> · Tính toán Luỹ thừa Số hữu tỉ</div>
+<div class="li" style="margin-left:18px">• Nhận: giữa các thành phần CHỈ có ×, ÷, luỹ thừa (cộng trừ chỉ được nằm trong cơ số một luỹ thừa: $(\frac29+\frac23)^2$, $12:(\frac13-\frac16)^2$); ra SỐ cụ thể; gồm phân số mà tử, mẫu là TÍCH luỹ thừa ($\frac{(-3)^{10}\cdot15^5}{25^3\cdot(-9)^7}$).</div>
+<div class="li" style="margin-left:18px">• Khác: đáp số dạng luỹ thừa / luỹ thừa đơn ⇒ <code>NDB01234</code> (C#1) · có ± giữa các hạng tử ⇒ <code>NDB00799</code> (C#2) · tử / mẫu là TỔNG luỹ thừa phải đặt chung ⇒ <code>NDB00800</code> (C#5).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $4^8\cdot\frac1{4^6}$</div>
+
+<h4>Thực hiện phép tính › Tính toán biểu thức tổng hợp</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00799</b> · Tính toán Tổng hợp SHT: Biểu thức đơn giản</div>
+<div class="li" style="margin-left:18px">• Nhận: trộn ± với ×, ÷, luỹ thừa; ≤4 phép tính (mỗi luỹ thừa, mỗi + − × ÷ là một phép; đổi hỗn số / STP không đếm); ngoặc tròn hoặc một tầng ngoặc vuông; gồm biểu thức ngắn có ngoặc chứa phép tính ($\frac{21}{12}:(\frac23-\frac54)$, nhãn người).</div>
+<div class="li" style="margin-left:18px">• Khác: ≥5 phép, ngoặc vuông chứa ngoặc có phép tính, ngoặc nhọn ⇒ <code>NDB00800</code> (C#3).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $4\cdot\left(-\frac12\right)^3+\frac12$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00800</b> · Tính toán Tổng hợp SHT: Biểu thức phức tạp</div>
+<div class="li" style="margin-left:18px">• Nhận: (a) ≥5 phép tính hoặc nhiều tầng ngoặc; (b) tính hợp lí CÓ luỹ thừa (kể cả mũ 0, luỹ thừa số nguyên — mô tả ghi rõ); (c) phân số tử / mẫu là tổng, hiệu luỹ thừa, đặt luỹ thừa chung rồi rút gọn.</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ ×, ÷, luỹ thừa ⇒ <code>NDB00883</code> · có căn, GTTĐ ⇒ NCD00152 <code>NDB00933</code>/<code>NDB00934</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac{4^6\cdot9^5+6^9\cdot120}{8^4\cdot3^{12}-6^{11}}$; $\left[\frac23+\left(-\frac14\right)-(-2)^2\cdot\frac34\right]-1$</div>
+
+<h4>Toán thực tế Số hữu tỉ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00891</b> · Toán thực tế Số hữu tỉ</div>
+<div class="li" style="margin-left:18px">• Nhận: lời văn / thực tế tính bằng phép tính số hữu tỉ: giá tiền, giảm giá %, lãi suất, độ dài, vận tốc – thời gian khi đủ số liệu tính thẳng; làm tròn ở bước cuối không đổi dạng.</div>
+<div class="li" style="margin-left:18px">• Khác: có biểu đồ / bảng thống kê ⇒ <code>NDB01349</code> · hai tình huống giữ nguyên một đại lượng (cùng quãng đường, cùng số tiền, cùng công việc) hỏi đại lượng kia, đề KHÔNG bắt tính đại lượng trung gian ⇒ NCD00273 <code>NDB03742</code> dù tính thẳng được; đề có ý riêng "tính quãng đường / tổng tiền" trước ⇒ ở đây (<code>_mau-thuan.md</code> K7-X3) · chia tỉ lệ ⇒ NCD00273 <code>NDB03741</code> · dùng căn ⇒ NCD00152 <code>NDB01355</code> · hỏi xác suất ⇒ NCD00287.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Truyện 125 000 đ giảm 12%, vở 15 000 đ giảm 15%; mua 1 truyện, 8 vở trả bao nhiêu?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01349</b> · Biểu đồ/Thống kê</div>
+<div class="li" style="margin-left:18px">• Nhận: có biểu đồ (quạt tròn, cột, đoạn thẳng) hoặc bảng / dãy số liệu: đọc số liệu, tính %, số lượng, góc ở tâm, lập bảng thống kê, hoàn thiện biểu đồ, phân loại dữ liệu định tính / định lượng.</div>
+<div class="li" style="margin-left:18px">• Khác: chọn ngẫu nhiên rồi tính xác suất ⇒ NCD00287 <code>NDB04034</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Biểu đồ quạt 200 HS: bóng đá 35%… Có bao nhiêu HS thích bóng đá?</div>
+
+<h4>Tìm x › Cộng trừ nhân chia</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00428</b> · Cộng trừ</div>
+<div class="li" style="margin-left:18px">• Nhận: x hệ số 1, chỉ một phép cộng / trừ với số: $x\pm a=b$, $a-x=b$; vế kia hoặc ngoặc chỉ chứa số tính được ngay.</div>
+<div class="li" style="margin-left:18px">• Khác: có × ÷ với x ⇒ <code>NDB00429</code>/<code>NDB00798</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x-\frac38=\frac{-5}{4}$; $x-(1{,}5-2\frac35)=\frac9{10}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00429</b> · Nhân chia</div>
+<div class="li" style="margin-left:18px">• Nhận: x chịu đúng MỘT phép nhân / chia: $ax=b$, $x:a=b$, $a:x=b$ (vế kia là biểu thức số).</div>
+<div class="li" style="margin-left:18px">• Khác: thêm một ± ngoài ($ax+b=c$, $a:x+b=c$) ⇒ <code>NDB00798</code> (C#7) · đề viết dạng tỉ lệ thức ⇒ NCD00273 <code>NDB03725</code> (C#16).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x:\frac{-5}{3}=0{,}2$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00893</b> · x trong ngoặc</div>
+<div class="li" style="margin-left:18px">• Nhận: x xuất hiện MỘT lần, trong MỘT ngoặc tròn ($x+\frac12$, $\frac43-2x$); bóc dần các phép ngoài ngoặc, kể cả một số ± ngoài ngoặc (ví dụ bản đồ $\frac{15}4-(x-\frac34)=\frac76$).</div>
+<div class="li" style="margin-left:18px">• Khác: ngoặc vuông / nhọn, x ở ≥2 chỗ ⇒ <code>NDB00798</code> · có luỹ thừa của số ⇒ <code>NDB01336</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(2x+1{,}2):0{,}5=\frac27$</div>
+
+<h4>Tìm x › Quy tắc chuyển vế</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00798</b> · Quy tắc chuyển vế</div>
+<div class="li" style="margin-left:18px">• Nhận: x không trong ngoặc mà chịu ≥2 phép ($ax\pm b=c$, $a:x+b=c$ — 3 nhãn người); x ở ≥2 chỗ (gộp $\frac85x-\frac43x$, x hai vế); nhiều tầng ngoặc.</div>
+<div class="li" style="margin-left:18px">• Khác: có luỹ thừa của số ⇒ <code>NDB01336</code> (ví dụ bản đồ của dạng này có $(-\frac12)^2$ — theo mô tả, C#8).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac12x+2\frac12=3\frac12x-\frac34$; $2x-\frac34=\frac12$</div>
+
+<h4>Tìm x › Luỹ thừa Số hữu tỉ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01336</b> · Chứa luỹ thừa Số</div>
+<div class="li" style="margin-left:18px">• Nhận: x KHÔNG nằm trong luỹ thừa, đề có luỹ thừa của số (kể cả $(-1)^{2025}$, $a^0$); tính luỹ thừa rồi cô lập x.</div>
+<div class="li" style="margin-left:18px">• Khác: x ở cơ số ⇒ <code>NDB00795</code>/<code>NDB00796</code> · x ở số mũ ⇒ <code>NDB01235</code> · vế kia là cả một dãy tổng ⇒ dạng dãy (C#9).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac35+\frac15x=(0{,}4)^2$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00795</b> · x ở Cơ số: mũ lẻ</div>
+<div class="li" style="margin-left:18px">• Nhận: x (hoặc biểu thức chứa x) ở CƠ SỐ, mũ lẻ (thường 3); cô lập luỹ thừa, viết vế kia thành luỹ thừa cùng mũ.</div>
+<div class="li" style="margin-left:18px">• Khác: lệnh "tìm nghiệm của đa thức" ($x^3+8$) ⇒ NCD00286.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(2x-1)^3=-8$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00796</b> · x ở Cơ số: mũ chẵn</div>
+<div class="li" style="margin-left:18px">• Nhận: x ở CƠ SỐ, mũ chẵn (2, 4, 6…): hai giá trị đối nhau hoặc vô nghiệm; gồm cô lập trước ($2-(x-\frac12)^2=\frac29$), hỏi số giá trị x ($x^2=-\frac{25}4$).</div>
+<div class="li" style="margin-left:18px">• Khác: ra số vô tỉ ($x^2=7$) vẫn ở đây (<code>_mau-thuan.md</code> K7-X2) · vế kia là tổng dãy luỹ thừa phải tính ⇒ <code>NDB00439</code> (C#9).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\left(3x+\frac12\right)^2=\frac19$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01235</b> · x ở Số mũ</div>
+<div class="li" style="margin-left:18px">• Nhận: x ở SỐ MŨ, một ẩn: đưa hai vế về cùng cơ số; gồm đặt luỹ thừa chung ($3^{x+2}-3^x=72$), gộp cơ số ($2^{x+2}\cdot3^x-6^x=108$).</div>
+<div class="li" style="margin-left:18px">• Khác: đề có $\sqrt{\text{số}}$ vẫn ở đây — căn chỉ là bước tính (<code>_mau-thuan.md</code> K7-X1); x bậc nhất ngoài căn ⇒ NCD00152 <code>NDB01337</code> · hai ẩn ở số mũ ⇒ <code>NDB01339</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\left(\frac23\right)^{x+2}+\left(\frac23\right)^{x+1}=\frac{20}{27}$</div>
+
+<h4>Nâng cao › Dãy phân số dạng Hiệu – Tích</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00434</b> · Hiệu - Tích dạng chuẩn</div>
+<div class="li" style="margin-left:18px">• Nhận: các phân số có tử BẰNG hiệu hai thừa số ở mẫu, các tử như nhau; tách $\frac1a-\frac1b$ triệt tiêu. Gồm tìm x có dãy này (mẫu chứa x; vế kia là dãy ẩn $\frac1{12}+\frac1{20}+…$ — nhãn người).</div>
+<div class="li" style="margin-left:18px">• Khác: tử như nhau nhưng khác hiệu ⇒ <code>NDB00435</code>/<code>NDB00436</code> · tử khác nhau, mẫu chưa là tích đúng dạng ⇒ <code>NDB00437</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac1{1.2}+\frac1{2.3}+\dots+\frac1{99.100}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00435</b> · Hiệu - Tích biến đổi Tử: Nhân thêm</div>
+<div class="li" style="margin-left:18px">• Nhận: tử như nhau, khác hiệu k, chỉ cần MỘT phép: nhân cả tổng với k (tử 1) hoặc rút tử ra khi tử là bội của k ($\frac{5^2}{1.6}$ — nhãn người; $\frac4{5.7}$; $\frac{15}{8.11}$).</div>
+<div class="li" style="margin-left:18px">• Khác: tử và hiệu không chia hết nhau (tử 3, hiệu 2) ⇒ <code>NDB00436</code> (C#10).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac1{1.3}+\frac1{3.5}+\dots+\frac1{99.101}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00436</b> · Hiệu - Tích biến đổi Tử: Nhân và Chia</div>
+<div class="li" style="margin-left:18px">• Nhận: tử như nhau, tử và hiệu không chia hết nhau ⇒ phải nhân VÀ chia ($C:3\times2$).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac3{1.3}+\frac3{3.5}+\dots+\frac3{99.101}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00437</b> · Hiệu - Tích dạng Bất quy tắc</div>
+<div class="li" style="margin-left:18px">• Nhận: tử KHÁC nhau hoặc mẫu chưa đúng dạng: nhân / chia riêng từng phân số; mẫu là tổng $1+2+…+x$ hay số tam giác ẩn; tử là TỔNG hai thừa số, dấu đan xen ($\frac3{1.2}-\frac5{2.3}+…$); $\frac{2n+1}{n^2(n+1)^2}$.</div>
+<div class="li" style="margin-left:18px">• Khác: dãy tổng – tích đan dấu ở đây, không <code>NDB01339</code> (C#11).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac5{4.7}+\frac1{7.2}+\frac1{2.13}+\frac{10}{13.32}+…+\frac{10}{2x(x+3)}=\frac5{14}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00797</b> · Hiệu tích: Tích nhiều chữ số</div>
+<div class="li" style="margin-left:18px">• Nhận: mẫu là tích ≥3 số liên tiếp; nhân 2 để tách thành hiệu hai phân số có mẫu tích hai thừa số.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac1{1.2.3}+\frac1{2.3.4}+…+\frac1{20.21.22}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01341</b> · Dãy phân số bình phương liên tiếp</div>
+<div class="li" style="margin-left:18px">• Nhận: mẫu là bình phương các số LIÊN TIẾP ($2^2,3^2,…$ hoặc 4, 9, 16…); làm trội / làm giảm $\frac1{k^2}$ bằng dãy hiệu – tích. Gồm $\frac34+\frac89+…+\frac{2499}{2500}$ không nguyên, mẫu "gần bình phương" ($k^2+k+1$) làm trội bằng $k(k+1)$ (C#12).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac1{2^2}+\frac1{3^2}+…+\frac1{50^2}&lt;1$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01342</b> · Dãy phân số bình phương cách số</div>
+<div class="li" style="margin-left:18px">• Nhận: mẫu là bình phương các số cách nhau 2 (lẻ $3^2,5^2,…$ hoặc chẵn $4^2,6^2,…$); làm trội bằng tích hai số kề cách 2, đặt $\frac14$ chung.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac2{3^2}+\frac2{5^2}+…+\frac2{2025^2}&lt;\frac{506}{1013}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01343</b> · Dãy lập phương</div>
+<div class="li" style="margin-left:18px">• Nhận: mẫu là lập phương; làm trội $\frac1{k^3}&lt;\frac1{(k-1)k(k+1)}$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac1{2^3}+\frac1{3^3}+…+\frac1{100^3}&lt;\frac14$</div>
+
+<h4>Nâng cao › Dãy phân số Mẫu liên tiếp</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00908</b> · Dãy PS Mẫu liên tiếp: Nhóm bằng nhau</div>
+<div class="li" style="margin-left:18px">• Nhận: $\frac1n$ với mẫu là các số liên tiếp, chứng minh $a&lt;A&lt;b$: so với số hạng lớn / nhỏ nhất, hoặc chia các nhóm số lượng bằng nhau rồi chặn từng nhóm.</div>
+<div class="li" style="margin-left:18px">• Khác: đề cho tổng đan dấu / $\frac1{1.2}+\frac1{3.4}+…$ phải đổi về dãy mẫu liên tiếp trước ⇒ <code>NDB00910</code> (nhãn người) · nhóm 1, 2, 4, 8… ⇒ <code>NDB00911</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac1{21}+\frac1{22}+…+\frac1{40}$; chứng minh $\frac7{12}&lt;A&lt;\frac56$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00910</b> · Dãy PS mẫu liên tiếp: Gom nhóm Lẻ - Chẵn</div>
+<div class="li" style="margin-left:18px">• Nhận: tổng đan dấu $1-\frac12+\frac13-…$ hoặc $\frac1{1.2}+\frac1{3.4}+…$; gom mẫu lẻ, mẫu chẵn để ra $\frac1{n+1}+…+\frac1{2n}$; rồi chứng minh bằng biểu thức kia, tính $(S-P)^n$, hoặc chặn tiếp (vẫn ở đây).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $A=\frac1{1.2}+\frac1{3.4}+…+\frac1{49.50}$, $B=\frac1{26}+…+\frac1{50}$; chứng minh $A=B$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00911</b> · Dãy PS mẫu liên tiếp: Nhóm theo Luỹ thừa của 2</div>
+<div class="li" style="margin-left:18px">• Nhận: Form 1: $\frac12+\frac13+…+\frac1{2^m}$ chia nhóm 1, 2, 4, 8… số hạng để chặn. Form 2: tử + mẫu không đổi ($\frac1{99}+\frac2{98}+…+\frac{99}1$), tách số hạng cuối thành các số 1 ghép vào; thường tính tỉ số với $\frac12+…+\frac1{100}$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac12+\frac13+…+\frac1{64}$; chứng minh $3&lt;A&lt;6$</div>
+
+<h4>Nâng cao › Dãy phân số Luỹ thừa</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00439</b> · Dãy Luỹ thừa: Tử không đổi</div>
+<div class="li" style="margin-left:18px">• Nhận: tổng các luỹ thừa cùng cơ số (thường ở mẫu), tử như nhau, mũ cách đều, kể cả đan dấu; nhân cơ số rồi trừ (cộng) vế với vế; để tính, so sánh, chứng minh, hoặc tìm x khi vế kia là dãy này. Gồm tổng luỹ thừa số nguyên $2^2+…+2^{2021}$ cần tính (C#9).</div>
+<div class="li" style="margin-left:18px">• Khác: chứng minh tổng luỹ thừa chia hết bằng nhóm số hạng ⇒ <code>NDB01339</code> (nhãn người T107000000949).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac12+\frac1{2^2}+…+\frac1{2^{2025}}&lt;1$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00440</b> · Dãy Luỹ thừa: Tử thay đổi (liên tiếp)</div>
+<div class="li" style="margin-left:18px">• Nhận: tử là 1, 2, 3… trên mẫu luỹ thừa; nhân cơ số, trừ, rồi chặn tiếp một dãy tử không đổi (vẫn ở đây).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac13+\frac2{3^2}+…+\frac{100}{3^{100}}&lt;\frac34$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00441</b> · Dãy Luỹ thừa: Tử thay đổi (cách n đơn vị)</div>
+<div class="li" style="margin-left:18px">• Nhận: tử cách đều n ≠ 1 (thường 1, 3, 5…); sau khi trừ còn n ở tử, rút n rồi xử lý dãy tử 1.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac13-\frac3{3^2}+\frac5{3^3}-…-\frac{99}{3^{50}}&lt;\frac18$</div>
+
+<h4>Nâng cao › Dãy Tích phân số</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00932</b> · Dãy Tích phân số</div>
+<div class="li" style="margin-left:18px">• Nhận: tích nhiều phân số / nhiều ngoặc ($1+\frac1{k^2+2k}$, $\frac1{k^2}-1$…); đổi mỗi thừa số thành phân số, tách tử – mẫu thành tích, rút gọn liên tiếp; gồm so sánh tích với một số.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\left(1+\frac13\right)\left(1+\frac18\right)\left(1+\frac1{15}\right)…\left(1+\frac1{9999}\right)$</div>
+
+<h4>Nâng cao › So sánh biểu thức luỹ thừa</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01346</b> · So sánh Phân thức có bậc tử và mẫu giống nhau</div>
+<div class="li" style="margin-left:18px">• Nhận: so sánh hai phân số dạng $\frac{a^n+p}{a^n+q}$ (tử, mẫu cùng số mũ); tách $1\pm$ phần dư rồi so mẫu.</div>
+<div class="li" style="margin-left:18px">• Mẫu: So sánh $\frac{5^{15}+1}{5^{15}-1}$ và $\frac{5^{16}+1}{5^{16}-1}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01347</b> · So sánh Phân thức có bậc tử và mẫu khác nhau</div>
+<div class="li" style="margin-left:18px">• Nhận: như <code>NDB01346</code> nhưng mũ tử ≠ mũ mẫu ($\frac{a^n+p}{a^{n+1}+q}$); nhân với cơ số để tử, mẫu cùng mũ rồi so phần dư.</div>
+<div class="li" style="margin-left:18px">• Mẫu: So sánh $\frac{10^{2024}+1}{10^{2025}+1}$ và $\frac{10^{2025}+1}{10^{2026}+1}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01351</b> · So sánh hai luỹ thừa (đưa về cùng cơ số)</div>
+<div class="li" style="margin-left:18px">• Nhận: so sánh hai luỹ thừa (kể cả cơ số âm): đưa về cùng cơ số, hoặc cùng số mũ rồi so cơ số.</div>
+<div class="li" style="margin-left:18px">• Mẫu: So sánh $5^{165}$ và $7^{110}$</div>
+
+<h4>Nâng cao › Các bài toán khác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01339</b> · SHT: Các bài toán Nâng cao khác</div>
+<div class="li" style="margin-left:18px">• Nhận: CHỈ khi không dạng nào trên khớp: chứng minh chia hết bằng nhóm luỹ thừa ($5+5^2+…+5^{2028}\ \vdots\ 806$); tìm $x,y$ nguyên đưa về tích = số; tìm hai số hữu tỉ thoả nhiều đẳng thức; tính biểu thức chữ có điều kiện không dùng tỉ lệ thức ($abc=1$); x, y ở số mũ.</div>
+<div class="li" style="margin-left:18px">• Khác: điều kiện cho bằng dãy tỉ số bằng nhau ⇒ NCD00273 <code>NDB03747</code>/<code>NDB03749</code> (C#15) · có căn / GTTĐ / STP vô hạn tuần hoàn ⇒ NCD00152 <code>NDB01340</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $a,b\in\mathbb Q$: $a+b=a\cdot b=a:b$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01344</b> · Tìm x để phân thức đạt giá trị nguyên</div>
+<div class="li" style="margin-left:18px">• Nhận: tìm số nguyên x (n, a) để $\frac{ax+b}{cx+d}$ (hoặc mẫu là hằng) nguyên / nguyên âm / nguyên lớn nhất, nhỏ nhất; tách phần nguyên, xét ước.</div>
+<div class="li" style="margin-left:18px">• Khác: có $\sqrt x$ ⇒ NCD00152 <code>NDB01340</code> (C#13).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $x\in\mathbb Z$ để $\frac{2x-7}{x+1}$ nguyên</div>
+<div class="li" style="margin-left:0px">• <b>NDB01345</b> · Dãy tổng của tích các số liên tiếp</div>
+<div class="li" style="margin-left:18px">• Nhận: tổng các TÍCH số liên tiếp $1.2+2.3+…$, $1.2.3+2.3.4+…$; nhân 3 (hoặc 4) rồi tách hiệu.</div>
+<div class="li" style="margin-left:18px">• Khác: tổng các PHÂN SỐ có mẫu là tích ⇒ nhóm Hiệu – Tích.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $2.3.4+3.4.5+…+50.51.52$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01348</b> · Tìm x: Dạng (x+a)(1/b+1/c+1/d+...) =0</div>
+<div class="li" style="margin-left:18px">• Nhận: tổng các phân số $\frac{x+a}{b}$ (tử bậc nhất, mẫu khác nhau, thường số lớn) $=k$ hoặc ở hai vế; thêm bớt / tách k để các tử thành cùng $x+m$, đặt chung, chứng tỏ ngoặc còn lại ≠ 0.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac{x+1}{2009}+\frac{x+2}{2008}+\frac{x+3}{2007}=-3$</div>
+
+</div></details></section><section class="cd"><h2>Số thực (NCD00152)</h2>
+<h3>Ranh giới đề xuất (14)</h3><div class="q" data-k="NCD00152-C1" data-nhan="NCD00152 · C1 · Tính biểu thức số có STP vô hạn tuần hoàn / căn / GTTĐ"><div class="t"><b>C1. Tính biểu thức số có STP vô hạn tuần hoàn / căn / GTTĐ</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00151 (<code>NDB00422</code>, <code>NDB00800</code>) vs NCD00152 (<code>00803</code>, <code>00933</code>, <code>00934</code>)<br><span class="lab">Đề xuất:</span> <b>Có $\sqrt{\ }$, $ert \ ert $ hoặc STP tuần hoàn ⇒ NCD00152: có GTTĐ ⇒ <code>00934</code>; có căn ⇒ <code>00933</code>; chỉ STP tuần hoàn ⇒ <code>00803</code></b><br><span class="lab">Vì sao:</span> Mô tả các dạng tính của NCD00151 ghi "không có STP vô hạn tuần hoàn, Số thực ở đây"; khâu riêng là đổi STP / khai căn / phá dấu<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003598 (soạn <code>00934</code> ≠ mù <code>00800</code>), T1070000001437 (soạn <code>00803</code> ≠ mù <code>00422</code>), T1070000001239, 1598, 1240</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C2" data-nhan="NCD00152 · C2 · Tìm x: x ở số mũ hoặc cơ số luỹ thừa, đề có $\sqrt{\text{số}}$; $x^2=k$ với $k$ không chính phương"><div class="t"><b>C2. Tìm x: x ở số mũ hoặc cơ số luỹ thừa, đề có $\sqrt{\text{số}}$; $x^2=k$ với $k$ không chính phương</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00151 <code>01235</code>/<code>00796</code> vs <code>NDB01337</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00151 (<code>01235</code>, <code>00795</code>, <code>00796</code>); căn chỉ là bước tính</b><br><span class="lab">Vì sao:</span> Khâu quyết định là luỹ thừa cùng cơ số / mũ chẵn; 01337 mô tả x bậc nhất ngoài căn. Sổ NCD00286 cùng hướng ($x^2=k$ ⇒ NCD00151). Claude chọn luật này (<code>_mau-thuan.md</code> K7-X1, <code>_mau-thuan.md</code> K7-X2), sổ NCD00151 đã sửa theo<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001267, T1070000001469 (soạn <code>01337</code> ≠ mù <code>01235</code>), T1070000003548 ($x^2=7$)</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C3" data-nhan="NCD00152 · C3 · Viết phân số / thương thành STP (có ngoặc chu kì); chọn số là STP tuần hoàn"><div class="t"><b>C3. Viết phân số / thương thành STP (có ngoặc chu kì); chọn số là STP tuần hoàn</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01206</code> vs <code>NDB00443</code><br><span class="lab">Đề xuất:</span> <b>Hỏi LOẠI (số nào là hữu hạn / tuần hoàn) ⇒ <code>01206</code>; phải viết ra STP, chu kì, chữ số thứ n ⇒ <code>00443</code></b><br><span class="lab">Vì sao:</span> Mô tả 01206 "xác định … từ một nhóm số"; mô tả 00443 "xác định chu kì, viết gọn". Nhãn người T107000000446 (chọn số tuần hoàn) gán <code>00443</code> — trái mô tả 01206<br><span class="lab">Câu chứng:</span> <span class="m">T107000000446, T107000000835, 836, 843, 879</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C4" data-nhan="NCD00152 · C4 · Đổi đơn vị một phép rồi làm tròn"><div class="t"><b>C4. Đổi đơn vị một phép rồi làm tròn</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>00801</code>/<code>00802</code> vs NCD00151 <code>00891</code><br><span class="lab">Đề xuất:</span> <b>Một phép đổi rồi làm tròn ⇒ dạng làm tròn; nhiều bước tính số hữu tỉ, làm tròn ở cuối ⇒ NCD00151 <code>00891</code></b><br><span class="lab">Vì sao:</span> Nhãn người T107000000394 (inch → cm, độ chính xác) ⇒ <code>00802</code><br><span class="lab">Câu chứng:</span> <span class="m">T1070000001584, T1070000001610</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C5" data-nhan="NCD00152 · C5 · Nhận biết có tập $\mathbb R$ / "số thực""><div class="t"><b>C5. Nhận biết có tập $\mathbb R$ / "số thực"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00449</code> vs <code>NDB01036</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>01036</code></b><br><span class="lab">Vì sao:</span> Mô tả 01036 "có tập hợp R thì xếp vào đây", lại là dạng sau. Nhãn người T107000000974 (phương án đúng $\sqrt5\in\mathbb R$) gán <code>00449</code> — trái mô tả<br><span class="lab">Câu chứng:</span> <span class="m">T107000000974, T1070000003538</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C6" data-nhan="NCD00152 · C6 · Tìm x từ $ert xert =a$ ($x$ trần), cả trắc nghiệm "Nếu $ert xert =3$ thì""><div class="t"><b>C6. Tìm x từ $ert xert =a$ ($x$ trần), cả trắc nghiệm "Nếu $ert xert =3$ thì"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01036</code> vs <code>NDB00935</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>00935</code></b><br><span class="lab">Vì sao:</span> Ví dụ 1 của 00935 đúng là $ert xert =\frac12$; mô tả 00935 phủ; dạng sau thắng. Nhãn người 2 câu gán <code>01036</code> — trái luật "dạng sau thắng"<br><span class="lab">Câu chứng:</span> <span class="m">T107000000962, T107000000975 (người <code>01036</code>)</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C6" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C7" data-nhan="NCD00152 · C7 · Khai căn một số, không phép tính khác"><div class="t"><b>C7. Khai căn một số, không phép tính khác</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01037</code> vs <code>NDB00933</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>01037</code></b><br><span class="lab">Vì sao:</span> Mô tả 01037 đúng kiểu này; ví dụ 1–2 của 00933 ($\sqrt{64}$, $\sqrt{4^2}$) lệch mô tả 00933 ("căn + các phép tính … nhiều số hạng")<br><span class="lab">Câu chứng:</span> <span class="m">T1070000002423 (người <code>01037</code>)</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C7" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C7" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C7" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C8" data-nhan="NCD00152 · C8 · Tìm x đưa về tích $=0$ bằng đặt luỹ thừa của x làm nhân tử chung"><div class="t"><b>C8. Tìm x đưa về tích $=0$ bằng đặt luỹ thừa của x làm nhân tử chung</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01222</code> vs NCD00151 <code>00795</code> vs NCD00286 <code>03993</code><br><span class="lab">Đề xuất:</span> <b>Lệnh "tìm x" ⇒ <code>01222</code>; lệnh "tìm nghiệm của đa thức" ⇒ NCD00286 <code>03993</code></b><br><span class="lab">Vì sao:</span> Khâu quyết định là tích bằng 0; mô tả 01222 chỉ nói "đề chứa tích" nên ca chưa có sẵn tích cần chốt<br><span class="lab">Câu chứng:</span> <span class="m">T107000000900</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C8" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C8" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C8" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C9" data-nhan="NCD00152 · C9 · Tổng 2 GTTĐ $=$ số đúng bằng GTNN của nó"><div class="t"><b>C9. Tổng 2 GTTĐ $=$ số đúng bằng GTNN của nó</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00935</code> vs <code>NDB00465</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>00465</code></b><br><span class="lab">Vì sao:</span> Một cách giải hợp lệ (BĐT GTTĐ, dấu bằng) là đủ, 00465 là dạng sau; mô tả 00465 chỉ nêu vế phải phân thức<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001218, T1070000001219</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C9" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C9" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C9" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C10" data-nhan="NCD00152 · C10 · Tìm x nhiều GTTĐ, phá dấu nhờ "vế trái ≥ 0 ⇒ x ≥ 0""><div class="t"><b>C10. Tìm x nhiều GTTĐ, phá dấu nhờ "vế trái ≥ 0 ⇒ x ≥ 0"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00935</code> vs <code>NDB01340</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>01340</code></b><br><span class="lab">Vì sao:</span> PP của 00935 chỉ là $ert Aert =a$ hai trường hợp; đây là lập luận dấu nâng cao<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001217</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C10" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C10" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C10" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C11" data-nhan="NCD00152 · C11 · Tìm $x$ để $\frac{\sqrt x-3}{\sqrt x+2}$ nguyên"><div class="t"><b>C11. Tìm $x$ để $\frac{\sqrt x-3}{\sqrt x+2}$ nguyên</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00151 <code>01344</code> vs <code>NDB01340</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00152 <code>01340</code></b><br><span class="lab">Vì sao:</span> Phải lập luận $\sqrt x$ vô tỉ hay nguyên — kiến thức số thực; 01344 mô tả $\frac{an+b}{cn+d}$ với $n$ nguyên<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003592 (soạn <code>01340</code> ≠ mù <code>01344</code>)</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C11" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C11" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C11" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C12" data-nhan="NCD00152 · C12 · GTLN/GTNN chỉ một loại nhưng ≥ 2 số hạng, khác biến ($4-ert 5x-2ert -ert 3y+12ert $)"><div class="t"><b>C12. GTLN/GTNN chỉ một loại nhưng ≥ 2 số hạng, khác biến ($4-ert 5x-2ert -ert 3y+12ert $)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00461</code> vs <code>NDB00808</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>00461</code> (đếm LOẠI, không đếm số hạng)</b><br><span class="lab">Vì sao:</span> Mô tả thắng: 00461 "chỉ chứa 1 loại", 00808 "nhiều loại"; ví dụ 2 của 00808 lại là hai GTTĐ — ví dụ lệch mô tả<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001372 (ý b), T1070000001545 (ý b)</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C12" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C12" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C12" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C13" data-nhan="NCD00152 · C13 · GTNN tổng 3 GTTĐ cùng biến"><div class="t"><b>C13. GTNN tổng 3 GTTĐ cùng biến</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00463</code> vs trống<br><span class="lab">Đề xuất:</span> <b>⇒ <code>00463</code></b><br><span class="lab">Vì sao:</span> Cùng một BĐT $ert aert +ert bert +ert cert \geert a+b+cert $; mô tả chỉ nêu 2<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001322, T1070000001501</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C13" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C13" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C13" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00152-C14" data-nhan="NCD00152 · C14 · Câu "phép tính nào SAI" mà đáp án là luỹ thừa ($(-3)^{2000}=-3^{2000}$)"><div class="t"><b>C14. Câu "phép tính nào SAI" mà đáp án là luỹ thừa ($(-3)^{2000}=-3^{2000}$)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01036</code> vs NCD00151 <code>01234</code><br><span class="lab">Đề xuất:</span> <b>Theo phương án là đáp án ⇒ NCD00151 <code>01234</code></b><br><span class="lab">Vì sao:</span> Luật A3 đã chốt (phương án đúng quyết); nhãn người gán <code>01036</code> trái luật này<br><span class="lab">Câu chứng:</span> <span class="m">T107000000488</span></div>
+<div class="o"><label><input type="radio" name="NCD00152-C14" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00152-C14" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00152-C14" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (2)</h3><div class="q" data-k="NCD00152-D1" data-nhan="NCD00152 · D1 · GTLN–GTNN có biến ngoài dấu GTTĐ"><div class="t"><b>D1. GTLN–GTNN có biến ngoài dấu GTTĐ</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> $3ert x-1ert +4-3x$: phải dùng $ert Aert \ge A$ hoặc xét khoảng, không chỉ $ert Aert \ge0$<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001494, T1070000001292 (ý f)</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB00461</code></div>
+<div class="o"><label><input type="radio" name="NCD00152-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00152-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00152-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00152-D1" placeholder="ghi chú"></div><div class="q" data-k="NCD00152-D2" data-nhan="NCD00152 · D2 · Tính toán với STP vô hạn tuần hoàn"><div class="t"><b>D2. Tính toán với STP vô hạn tuần hoàn</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Biểu thức số có $1{,}(22)$, $0{,}(3)$… cần đổi ra phân số rồi tính (tạm xếp <code>00803</code>, C#1)<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001239, T1070000001598, T1070000001240</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB00803</code></div>
+<div class="o"><label><input type="radio" name="NCD00152-D2" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00152-D2" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00152-D2" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00152-D2" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: đề có <b>số thập phân vô hạn tuần hoàn</b> (nhận biết, chu kì, chữ số thứ n, đổi ra phân số, tính với nó) · <b>làm tròn số</b> · <b>căn bậc hai</b> / số vô tỉ / tập $\mathbb R$ · <b>giá trị tuyệt đối</b> · so sánh số có căn, $\pi$, STP tuần hoàn · GTLN–GTNN, tìm $x,y$ nhờ $|A|\ge0$, $\sqrt A\ge0$, $A^{2k}\ge0$.</div>
+<div class="li" style="margin-left:0px">• Biểu thức SỐ (tính, tính hợp lí) có ít nhất một $\sqrt{\ }$, $|\ |$ hoặc STP vô hạn tuần hoàn ⇒ ở đây, dù dài nhiều bước (C#1).</div>
+<div class="li" style="margin-left:0px">• Tìm x thuộc đây khi khâu quyết định là: x trong căn / trong GTTĐ · tích $=0$ cho sẵn · x bậc nhất mà đề có $\sqrt{\text{số}}$.</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Biểu thức số chỉ có phân số, STP hữu hạn, luỹ thừa ⇒ NCD00151 (<code>NDB00419</code>…<code>NDB00800</code>).</div>
+<div class="li" style="margin-left:18px">• Tìm x: x ở SỐ MŨ hoặc ở CƠ SỐ luỹ thừa ($x^2=k$, $(x-\frac12)^3=k$, kể cả $x^2=7$ ra $\pm\sqrt7$, kể cả đề có $\sqrt{\text{số}}$) ⇒ NCD00151 <code>NDB01235</code> / <code>NDB00795</code> / <code>NDB00796</code> (C#2).</div>
+<div class="li" style="margin-left:18px">• Tìm x không căn, không GTTĐ (kể cả có luỹ thừa của số) ⇒ NCD00151 (<code>NDB00428</code>…<code>NDB00798</code>, <code>NDB01336</code>).</div>
+<div class="li" style="margin-left:18px">• Nhận biết / so sánh / sắp xếp chỉ gồm số hữu tỉ ($\mathbb N,\mathbb Z,\mathbb Q$, phân số, STP hữu hạn) ⇒ NCD00151 <code>NDB00789</code> / <code>NDB00792</code> / <code>NDB00793</code> / <code>NDB00794</code>.</div>
+<div class="li" style="margin-left:18px">• Toán lời văn chỉ tính với số hữu tỉ (phần trăm, tiền…), kể cả làm tròn ở cuối sau nhiều bước ⇒ NCD00151 <code>NDB00891</code>; biểu đồ ⇒ NCD00151 <code>NDB01349</code>.</div>
+<div class="li" style="margin-left:18px">• Tìm số nguyên $n$ để $\frac{an+b}{cn+d}$ nguyên / nguyên lớn nhất ⇒ NCD00151 <code>NDB01344</code> (có $\sqrt x$ thì ở đây <code>NDB01340</code>, C#11).</div>
+<div class="li" style="margin-left:18px">• Dãy hiệu tích / dãy tích KHÔNG có căn ⇒ NCD00151 (<code>NDB00434</code>…<code>NDB00932</code>).</div>
+<div class="li" style="margin-left:18px">• Lệnh "tìm nghiệm của đa thức", "chứng minh đa thức không có nghiệm / luôn dương", thay giá trị biến vào biểu thức đại số ⇒ NCD00286 (<code>NDB03990</code>…<code>NDB03994</code>, <code>NDB04016</code>, <code>NDB03979</code>).</div>
+<div class="li" style="margin-left:18px">• Tỉ lệ thức, dãy tỉ số bằng nhau (kể cả có căn, GTTĐ trong đề) ⇒ NCD00273.</div>
+
+</div></details>
+<details><summary>Sổ 25 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 01206 · 00443 · 00801 · 00802 · 00803 · 00449 · 01036 · 00455 · 01037 · 00933 · 00934 · 01337 · 01217 · 00935 · 01222 · 01355 · 00461 · 00462 · 00808 · 00809 · 00810 · 00463 · 00465 · 01340 · 01350.</p>
+<p><code>NDB01340</code> là dạng GOM: chỉ dùng khi không dạng nào khác của chủ đề khớp — không áp "dạng sau thắng" để kéo câu vào 01340.</p>
+
+<h4>Tính chất Số thực › STP hữu hạn, STP vô hạn tuần hoàn</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01206</b> · Nhận biết STP hữu hạn, vô hạn tuần hoàn</div>
+<div class="li" style="margin-left:18px">• Nhận: hỏi LOẠI: số / phân số nào viết được dưới dạng STP hữu hạn hay vô hạn tuần hoàn (xét mẫu có ước nguyên tố khác 2, 5). Không có căn, GTTĐ.</div>
+<div class="li" style="margin-left:18px">• Khác: phải VIẾT ra số thập phân (chia, ghi chu kì trong ngoặc) ⇒ <code>NDB00443</code> (C#3) · tìm $n$ để phân số là STP hữu hạn ⇒ <code>NDB01340</code> · có căn / $\pi$ / số vô tỉ ⇒ <code>NDB00449</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Phân số nào viết được dưới dạng STP hữu hạn: $\frac34;\frac9{14};\frac{9}{20};\frac2 7$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00443</b> · Xác định chu kì. Viết gọn STP vô hạn tuần hoàn</div>
+<div class="li" style="margin-left:18px">• Nhận: chỉ ra chu kì, viết gọn $0{,}2777\ldots=0{,}2(7)$; viết phân số / thương thành STP tuần hoàn có ngoặc; tìm chữ số thập phân thứ $n$ nhờ chu kì (nhãn người, kể cả của phân số $\frac1{13}$).</div>
+<div class="li" style="margin-left:18px">• Khác: chọn số nào là STP tuần hoàn trong nhóm ⇒ <code>NDB01206</code> (C#3).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chữ số thập phân thứ 10 của $3{,}2(173)$ là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00801</b> · Làm tròn STP (theo hàng)</div>
+<div class="li" style="margin-left:18px">• Nhận: làm tròn đến hàng chục, trăm, phần mười, phần trăm, chữ số thập phân thứ $k$. Gồm đổi đơn vị một phép rồi làm tròn (C#4).</div>
+<div class="li" style="margin-left:18px">• Khác: có "độ chính xác" ⇒ <code>NDB00802</code> · cạnh hình vuông từ diện tích rồi làm tròn ⇒ <code>NDB01355</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Làm tròn $0{,}7125$ đến chữ số thập phân thứ ba</div>
+<div class="li" style="margin-left:0px">• <b>NDB00802</b> · Làm tròn STP (theo độ chính xác)</div>
+<div class="li" style="margin-left:18px">• Nhận: "với độ chính xác $0{,}5;\ 0{,}05;\ 5;\ 50$…" — đổi ra hàng rồi làm tròn. Gồm tính căn bằng máy tính rồi làm tròn theo độ chính xác, đổi inch → cm với độ chính xác (nhãn người).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Làm tròn $1991{,}6$ với độ chính xác $0{,}5$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00803</b> · Viết STP vô hạn tuần hoàn thành PS tối giản</div>
+<div class="li" style="margin-left:18px">• Nhận: đổi STP vô hạn tuần hoàn ra phân số tối giản. Gồm tính biểu thức số có STP tuần hoàn mà không căn, không GTTĐ ($1{,}(22)-\frac35+(\frac12)^0$) (đề xuất, C#1).</div>
+<div class="li" style="margin-left:18px">• Khác: biểu thức còn có căn ⇒ <code>NDB00933</code>; có GTTĐ ⇒ <code>NDB00934</code> · chứng minh $0{,}(9)=1$, tổng $0{,}(12)+0{,}(21)$ theo công thức $\frac{\overline{ab}}{99}$ ⇒ <code>NDB01340</code> (ví dụ bản đồ của 01340).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Viết $1{,}4(67)$ dưới dạng phân số tối giản</div>
+
+<h4>Tính chất Số thực › Số vô tỉ, Căn bậc hai số học</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00449</b> · Nhận biết Số vô tỉ, Căn bậc hai</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn số hữu tỉ / vô tỉ trong nhóm số có căn, $\pi$; lí thuyết số vô tỉ, định nghĩa căn bậc hai số học (nhãn người).</div>
+<div class="li" style="margin-left:18px">• Khác: đề có tập $\mathbb R$ hoặc chữ "số thực" ⇒ <code>NDB01036</code> (C#5) · chỉ $\mathbb N,\mathbb Z,\mathbb Q$, không căn / $\pi$ ⇒ NCD00151 <code>NDB00789</code> · tính giá trị căn ⇒ <code>NDB01037</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Trong các số $\sqrt3;\sqrt4;\pi$, số nào vô tỉ?</div>
+
+<h4>Tính chất Số thực › Số thực, Giá trị tuyệt đối</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01036</b> · Nhận biết Số thực, Giá trị tuyệt đối</div>
+<div class="li" style="margin-left:18px">• Nhận: điền $\in,\notin$ với $\mathbb N,\mathbb Z,\mathbb Q,\mathbb R$; phát biểu về số thực; tính chất / định nghĩa GTTĐ ($|x|$ luôn là số gì); tính $|a|$ của MỘT số. Mô tả: có tập $\mathbb R$ thì xếp vào đây.</div>
+<div class="li" style="margin-left:18px">• Khác: tìm $x$ từ $|x|=a$ (kể cả $x$ đứng trần, câu trắc nghiệm) ⇒ <code>NDB00935</code> (C#6) · biểu thức có phép tính khác kèm $|\ |$ ⇒ <code>NDB00934</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Phát biểu nào sai: "Mọi số thực đều là số vô tỉ"…</div>
+<div class="li" style="margin-left:0px">• <b>NDB00455</b> · So sánh, sắp xếp Số thực</div>
+<div class="li" style="margin-left:18px">• Nhận: so sánh / sắp xếp mà có căn, $\pi$, STP vô hạn tuần hoàn hoặc GTTĐ; điền chữ số vào ô để thoả bất đẳng thức với STP tuần hoàn ($-2{,}3\square4>-2{,}(31)$).</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ phân số, STP hữu hạn ⇒ NCD00151 <code>NDB00792</code>/<code>NDB00793</code>/<code>NDB00794</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: So sánh $\sqrt{(-4)^2}$ và $\sqrt{17}$</div>
+
+<h4>Thực hiện phép tính Số thực › Căn bậc hai</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01037</b> · Tính Căn cơ bản của một số</div>
+<div class="li" style="margin-left:18px">• Nhận: chỉ khai căn MỘT số (chính phương, kể cả $\sqrt{(-18)^2}$, "căn bậc hai số học của 16 là"), không phép tính nào khác; gồm suy $x$ từ $x^3=64$ rồi tính $\sqrt x$.</div>
+<div class="li" style="margin-left:18px">• Khác: có thêm cộng trừ nhân chia / luỹ thừa ⇒ <code>NDB00933</code> (C#7).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Căn bậc hai số học của 16 là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00933</b> · Tính toán tổng hợp có Căn bậc hai</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức số có căn của số + các phép tính khác (nhiều số hạng, ngoặc, luỹ thừa, STP tuần hoàn). Không có GTTĐ.</div>
+<div class="li" style="margin-left:18px">• Khác: có GTTĐ ⇒ <code>NDB00934</code> · dãy phân số kiểu hiệu tích có căn ⇒ <code>NDB01350</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac25\sqrt{64}-\sqrt{\frac4{25}}+1^{2017}$</div>
+
+<h4>Thực hiện phép tính Số thực › Giá trị tuyệt đối</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00934</b> · Tính toán tổng hợp có GTTĐ</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức số có ÍT NHẤT MỘT $|\text{số}|$ kèm phép tính khác (mô tả: cứ có GTTĐ thì vào đây), kể cả có căn, STP tuần hoàn, phân số tầng.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $|{-1{,}3}|+(\frac{-3}{5})^2-|2{,}3|-(\frac45)^2-2026^0$</div>
+
+<h4>Tìm x Số thực › Tìm x Căn bậc hai</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01337</b> · Tìm x Số thực: chứa Căn bậc hai của Số</div>
+<div class="li" style="margin-left:18px">• Nhận: $x$ bậc nhất, KHÔNG trong căn, không GTTĐ; đề có $\sqrt{\text{số}}$ (tính căn rồi tìm x như số hữu tỉ).</div>
+<div class="li" style="margin-left:18px">• Khác: $x$ ở số mũ / cơ số luỹ thừa ⇒ NCD00151 (C#2) · có GTTĐ chứa x ⇒ <code>NDB00935</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\sqrt{49}-4x=15$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01217</b> · Tìm x Số thực: x trong Căn bậc hai</div>
+<div class="li" style="margin-left:18px">• Nhận: $x$ trong căn ($\sqrt x$, $\sqrt{2x-3}$); đưa về $\sqrt A=b$ rồi $A=b^2$ (hoặc vô nghiệm khi $b&lt;0$).</div>
+<div class="li" style="margin-left:18px">• Khác: $\sqrt{(x+1)^2}$ đưa về $|x+1|$ ⇒ <code>NDB00935</code> · tích $=0$ có thừa số chứa căn ⇒ <code>NDB01222</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $26-\sqrt{x-6}=16$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00935</b> · Tìm x Số thực: x trong GTTĐ</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức chứa x nằm trong GTTĐ; đưa về $|A|=a$ (hoặc $|A|=|B|$, $|A|=$ biểu thức chứa x) rồi xét hai trường hợp. Gồm $|x|=a$ trần (C#6), $\sqrt{(x+1)^2}=\ldots$.</div>
+<div class="li" style="margin-left:18px">• Khác: tổng ≥ 2 GTTĐ bằng đúng giá trị nhỏ nhất của nó ($|x-1|+|x-3|=2$) ⇒ <code>NDB00465</code> (C#9) · nhiều GTTĐ phá dấu nhờ "vế trái ≥ 0 ⇒ x ≥ 0" ⇒ <code>NDB01340</code> (C#10).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac89-2|\frac12-3x|=\frac23$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01222</b> · Tìm x Số thực: Tích các biểu thức bằng 0</div>
+<div class="li" style="margin-left:18px">• Nhận: đề có SẴN tích $A\cdot B=0$ (thừa số chứa căn, GTTĐ, luỹ thừa, $3^x$…); giải từng thừa số. Gồm tìm x phải đặt luỹ thừa của x làm nhân tử chung ($x^{13}=27x^{10}$) (đề xuất, C#8).</div>
+<div class="li" style="margin-left:18px">• Khác: lệnh "tìm nghiệm của đa thức" ⇒ NCD00286 <code>NDB03993</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(2x-\sqrt{\frac1{16}})(9x^2-4)=0$</div>
+
+<h4>Toán thực tế Số thực</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01355</b> · Toán thực tế Số thực</div>
+<div class="li" style="margin-left:18px">• Nhận: lời văn dùng căn bậc hai: diện tích hình vuông ⇒ cạnh, chu vi, hàng rào; diện tích chia số viên gạch ⇒ cạnh viên gạch; có thể kèm làm tròn.</div>
+<div class="li" style="margin-left:18px">• Khác: lời văn không dùng căn ⇒ NCD00151 <code>NDB00891</code> · chỉ đổi đơn vị rồi làm tròn ⇒ <code>NDB00801</code>/<code>NDB00802</code> · bài nhiều ý mà chỉ một ý dùng căn ⇒ <code>vua</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Vườn hình vuông diện tích $529\,\text{m}^2$, tính độ dài hàng rào</div>
+
+<h4>GTLN-GTNN › Ứng dụng Căn bậc hai và GTTĐ</h4>
+<p>"Loại" = căn · bình phương (luỹ thừa chẵn) · GTTĐ. Đếm loại trong cả biểu thức (cả trong mẫu).</p>
+<div class="li" style="margin-left:0px">• <b>NDB00461</b> · Biểu thức chứa 1 loại: Căn, Bình phương, GTTĐ</div>
+<div class="li" style="margin-left:18px">• Nhận: GTLN/GTNN của biểu thức nguyên chỉ một loại (vd $3|2x+1|-4$, $(x-2)^{2022}+(y+1)^{2024}-2023$).</div>
+<div class="li" style="margin-left:18px">• Khác: ≥ 2 loại ⇒ <code>NDB00808</code> · có mẫu chứa biến ⇒ <code>NDB00462</code> · tổng ≥ 2 GTTĐ cùng biến $x$ ⇒ <code>NDB00463</code> · biến còn nằm ngoài dấu ($3|x-1|+4-3x$) ⇒ trống <code>THIẾU DẠNG</code> (mục D). Hai GTTĐ khác biến ($4-|5x-2|-|3y+12|$) ở đây theo mô tả (C#12).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm GTLN của $19-\sqrt{2x-1}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00462</b> · Phân thức chứa 1 loại: Căn, Bình phương, GTTĐ</div>
+<div class="li" style="margin-left:18px">• Nhận: GTLN/GTNN của phân thức mà MẪU chỉ chứa một loại; gồm tử cùng biểu thức phải tách ($\frac{5|x|+13}{|x|+2}$, nhãn người).</div>
+<div class="li" style="margin-left:18px">• Khác: mẫu ≥ 2 loại ($\frac{10}{(x+1)^2+|y+2|+5}$) ⇒ <code>NDB00808</code> (nhãn người) · $\frac{an+b}{cn+d}$ với $n$ nguyên ⇒ NCD00151 <code>NDB01344</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm GTLN của $\frac{4}{|x-3|+1}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00808</b> · Kết hợp nhiều loại Căn, Bình phương, GTTĐ</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức (hoặc mẫu của phân thức) có ≥ 2 loại.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm GTNN của $\sqrt{3x+8{,}4}+(y-2)^2-14{,}2$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00809</b> · Tìm x y ứng dụng GTLN - GTNN</div>
+<div class="li" style="margin-left:18px">• Nhận: tổng các số hạng không âm $=0$ (hoặc $\le0$, hoặc $=-\sqrt{\ldots}$) ⇒ từng số hạng $=0$; gồm "cho $A=\ldots+2026$, tìm $x,y$ để $A=2026$" (nhãn người), rồi tính biểu thức theo $x,y$.</div>
+<div class="li" style="margin-left:18px">• Khác: vế phải là phân thức ⇒ <code>NDB00810</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $|x-1|+(y+1)^{2022}=0$, tính $x^{2025}+y^{2025}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00810</b> · Tìm x y ứng dụng GTLN - GTNN Phân thức</div>
+<div class="li" style="margin-left:18px">• Nhận: một vế (số hạng không âm + hằng) $\ge m$, vế kia phân thức có mẫu không âm + hằng $\le m$ ⇒ cả hai $=m$; tìm $x,y$.</div>
+<div class="li" style="margin-left:18px">• Khác: vế trái là tổng 2 GTTĐ cùng biến (dùng $|a|+|b|\ge|a+b|$) ⇒ <code>NDB00465</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $x,y$ nguyên: $|y-3|+5=\frac{10}{(2x-6)^2+2}$</div>
+
+<h4>GTLN-GTNN › Ứng dụng BĐT GTTĐ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00463</b> · Tìm GTNN của biểu thức</div>
+<div class="li" style="margin-left:18px">• Nhận: GTNN của tổng các GTTĐ cùng một biến ($+$ hằng), đổi dấu một số hạng rồi dùng $|a|+|b|\ge|a+b|$ để triệt x. Gồm tổng 3 GTTĐ ($|x-1|+|2x-1|+|3x+1|$) (đề xuất, C#13).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $|x+1|+|x-7|$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00465</b> · Tìm x ứng dụng BĐT GTTĐ</div>
+<div class="li" style="margin-left:18px">• Nhận: tổng ≥ 2 GTTĐ $=$ phân thức có mẫu không âm + hằng (đánh giá hai vế); gồm tổng GTTĐ $=$ số đúng bằng $|a+b|$ (dấu bằng của BĐT) (đề xuất, C#9).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $|2x+4|+|2x-8|=\frac{12}{(x-1)^2+1}$</div>
+
+<h4>GTLN-GTNN › Các bài toán khác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01340</b> · Số thực: Các bài toán Nâng cao khác</div>
+<div class="li" style="margin-left:18px">• Nhận: nâng cao có STP tuần hoàn / căn / GTTĐ / số thực mà KHÔNG là GTLN–GTNN và không dạng nào trên khớp: tìm $x,y$ hữu tỉ từ $x+1=y\sqrt3$; phần nguyên $[\sqrt k]$; $\sqrt x$ + dãy tích $=1$ (nhãn người); $0{,}(9)=1$; nghiệm nguyên $|x-5|^{2024}+2y^2=3$; $n$ để $\frac8{n+1}$ là STP hữu hạn; $\frac{\sqrt x-3}{\sqrt x+2}$ nguyên (C#11); dấu của các số thực.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $x,y\in\mathbb Q$: $x+1=y\sqrt3$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01350</b> · Dãy Hiệu tích chứa Căn</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy phân số mẫu là tích các căn ($\frac{2}{\sqrt9\cdot\sqrt{25}}+\ldots$); tính căn trước rồi tách hiệu tích.</div>
+<div class="li" style="margin-left:18px">• Khác: dãy không căn ⇒ NCD00151 (<code>NDB00434</code>…<code>NDB01343</code>).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac1{\sqrt4\cdot\sqrt9}+\frac1{\sqrt9\cdot\sqrt{16}}+\ldots+\frac1{\sqrt{2401}\cdot\sqrt{2500}}$</div>
+
+</div></details></section><section class="cd"><h2>Tỉ lệ thức (NCD00273)</h2>
+<h3>Ranh giới đề xuất (11)</h3><div class="q" data-k="NCD00273-C1" data-nhan="NCD00273 · C1 · Trắc nghiệm tính chất tỉ lệ thức: tích chéo, hoán vị, $\frac x5=\frac y7\Rightarrow\frac xy$, đổi $x:y:z=3:4:5$ sang dãy"><div class="t"><b>C1. Trắc nghiệm tính chất tỉ lệ thức: tích chéo, hoán vị, $\frac x5=\frac y7\Rightarrow\frac xy$, đổi $x:y:z=3:4:5$ sang dãy</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>03724</code> vs <code>03726</code> vs không dạng<br><span class="lab">Đề xuất:</span> <b>⇒ <code>03724</code></b><br><span class="lab">Vì sao:</span> Không tìm số cụ thể; kỹ năng đo là viết lại tỉ lệ thức — đúng việc của 03724<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003016, 3047, 3137, 3166, 3189, 3004</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00273-C2" data-nhan="NCD00273 · C2 · Tìm x từ tỉ lệ thức có x ở cả tử và mẫu"><div class="t"><b>C2. Tìm x từ tỉ lệ thức có x ở cả tử và mẫu</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00151 <code>00798</code> vs <code>03725</code><br><span class="lab">Đề xuất:</span> <b>Hai vế đều là tỉ số ⇒ <code>03725</code> (nhân chéo)</b><br><span class="lab">Vì sao:</span> Mô tả 03725 có $\frac4{x+1}=\frac{-8}{5x+7}$ (nhãn người T1070000002532)<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003612 (soạn <code>00798</code> ≠ mù <code>03725</code>)</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00273-C3" data-nhan="NCD00273 · C3 · Hai ẩn dạng tích $2x=5y$ kèm tổng / hiệu"><div class="t"><b>C3. Hai ẩn dạng tích $2x=5y$ kèm tổng / hiệu</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>03726</code> vs <code>03729</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>03729</code></b><br><span class="lab">Vì sao:</span> Mô tả 03726 đẩy "dãy dạng tích" sang 03729; mô tả 03729 phân biệt bằng "dãy chưa viết dạng $x/a$", không bằng số ẩn<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003023</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00273-C4" data-nhan="NCD00273 · C4 · Dãy có tích $xy$ / $x^6y^6$ nhưng phải biến đổi dãy trước"><div class="t"><b>C4. Dãy có tích $xy$ / $x^6y^6$ nhưng phải biến đổi dãy trước</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>03730</code> vs <code>03749</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>03749</code></b><br><span class="lab">Vì sao:</span> Khâu quyết định là biến đổi ra $x=ky$; tích chỉ dùng ở bước sau<br><span class="lab">Câu chứng:</span> <span class="m">T1070000002467, 2468</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00273-C5" data-nhan="NCD00273 · C5 · Lời văn mà chỉ hỏi có tỉ lệ không / điền bảng"><div class="t"><b>C5. Lời văn mà chỉ hỏi có tỉ lệ không / điền bảng</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>03741</code>/<code>03742</code> (dạng sau) vs <code>03732</code>/<code>03736</code>/<code>03738</code><br><span class="lab">Đề xuất:</span> <b>Lời văn chỉ nhận ở 03741/03742 khi phải TÌM giá trị từ quan hệ tỉ lệ; còn lại theo dạng của kỹ năng</b><br><span class="lab">Vì sao:</span> Nhãn người: đậu tương ⇒ 03732, HCN cùng diện tích ⇒ 03736, gạo đóng túi ⇒ 03737 (không vào lời văn)<br><span class="lab">Câu chứng:</span> <span class="m">T1070000002594, 2603, 2604, 2621</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00273-C6" data-nhan="NCD00273 · C6 · "Có tỉ lệ thuận / nghịch không? Nếu có, hệ số?""><div class="t"><b>C6. "Có tỉ lệ thuận / nghịch không? Nếu có, hệ số?"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>03732</code>/<code>03736</code> vs <code>03733</code>/<code>03737</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>03732</code> / <code>03736</code></b><br><span class="lab">Vì sao:</span> Nhãn người 2 câu; trọng tâm là nhận biết, hệ số chỉ là câu phụ. Mô tả 03732/03736 ghi "chưa tính hệ số" — cần chị chốt câu này<br><span class="lab">Câu chứng:</span> <span class="m">T1070000002594, T1070000002603</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C6" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00273-C7" data-nhan="NCD00273 · C7 · Điền bảng nhiều ô "?" rồi viết công thức"><div class="t"><b>C7. Điền bảng nhiều ô "?" rồi viết công thức</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>03733</code>/<code>03737</code> (nhãn người) vs <code>03734</code>/<code>03738</code> (mô tả)<br><span class="lab">Đề xuất:</span> <b>⇒ <code>03734</code> / <code>03738</code></b><br><span class="lab">Vì sao:</span> Mô tả 03733 và 03737 ghi thẳng "điền bảng ⇒ 03734 / 03738", lại là dạng sau. 4 nhãn người gán ngược<br><span class="lab">Câu chứng:</span> <span class="m">T1070000002547, 2598 (người <code>03733</code>) · 2607, 2604 (người <code>03737</code>)</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C7" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C7" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C7" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00273-C8" data-nhan="NCD00273 · C8 · Lời văn dẫn tới tích bằng nhau ("Dũng gấp 7 lần Nam, 5 lần Khánh, 4 lần Châu")"><div class="t"><b>C8. Lời văn dẫn tới tích bằng nhau ("Dũng gấp 7 lần Nam, 5 lần Khánh, 4 lần Châu")</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>03741</code> vs <code>03742</code><br><span class="lab">Đề xuất:</span> <b>Tích bằng nhau ⇒ <code>03742</code>; thương bằng nhau / "tỉ lệ với" ⇒ <code>03741</code></b><br><span class="lab">Vì sao:</span> Ví dụ bản đồ 03742 (trứng $4x=3y=2z$, đội $3x=5y=6z$) đúng khuôn này<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003302, 3343</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C8" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C8" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C8" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00273-C9" data-nhan="NCD00273 · C9 · Cho $\frac ab=\frac cd$ / tỉ lệ thức biểu thức, chứng minh"><div class="t"><b>C9. Cho $\frac ab=\frac cd$ / tỉ lệ thức biểu thức, chứng minh</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>03743</code> vs <code>03745</code> vs <code>03746</code><br><span class="lab">Đề xuất:</span> <b>Tính / CM đẳng thức bậc ≥ 2 từ dãy đơn giản ⇒ 03743; tỉ lệ thức bậc nhất, hoặc mỗi tỉ số một chữ ± hằng ⇒ 03745; mỗi tỉ số giả thiết ≥ 2 chữ ⇒ 03746</b><br><span class="lab">Vì sao:</span> Khớp cả 9 nhãn người ba dạng. Bản đồ tự trùng: cùng bài $\frac{a+b}{a-b}=\frac{c+a}{c-a}\Rightarrow a^2=bc$ là VD2 của 03745 và VD1 của 03746 ⇒ theo luật này vào 03746<br><span class="lab">Câu chứng:</span> <span class="m">2477, 2460, 2474 · 2492, 2493, 2535 · 2496, 2524, 2526 (người) · 2279 (máy)</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C9" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C9" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C9" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00273-C10" data-nhan="NCD00273 · C10 · Dãy đối xứng / đặc trưng mà cũng "phải biến đổi""><div class="t"><b>C10. Dãy đối xứng / đặc trưng mà cũng "phải biến đổi"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>03747</code>/<code>03748</code> vs <code>03749</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>03749 là chỗ gom: khớp khuôn 03747 hay 03748 thì vào đó</b><br><span class="lab">Vì sao:</span> Không vậy thì "dạng sau thắng" kéo hết về 03749<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003091 (máy <code>03749</code>, khuôn $\frac x{y+z+t}$ đối xứng)</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C10" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C10" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C10" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00273-C11" data-nhan="NCD00273 · C11 · Lời văn hai đại lượng tỉ lệ nghịch (cùng quãng đường, cùng số tiền) mà tính thẳng được"><div class="t"><b>C11. Lời văn hai đại lượng tỉ lệ nghịch (cùng quãng đường, cùng số tiền) mà tính thẳng được</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00151 <code>00891</code> vs <code>03742</code><br><span class="lab">Đề xuất:</span> <b>Đề không bắt tính đại lượng trung gian ⇒ <code>03742</code>; đề có ý "tính quãng đường / tổng tiền" trước ⇒ NCD00151 <code>00891</code></b><br><span class="lab">Vì sao:</span> Nhãn người T1070000002558 (chai lớn giá 125 %, tính thẳng được) gán <code>03742</code>. Claude chọn luật này (<code>_mau-thuan.md</code> K7-X3), sổ NCD00151 đã sửa theo<br><span class="lab">Câu chứng:</span> <span class="m">T1070000002558 (người <code>03742</code>), T1070000002310 (máy <code>03742</code>) · sổ 151: T1070000001618, T1070000001116</span></div>
+<div class="o"><label><input type="radio" name="NCD00273-C11" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00273-C11" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00273-C11" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (1)</h3><div class="q" data-k="NCD00273-D1" data-nhan="NCD00273 · D1 · Biến đổi đẳng thức đại số nâng cao (không có tỉ số bằng nhau)"><div class="t"><b>D1. Biến đổi đẳng thức đại số nâng cao (không có tỉ số bằng nhau)</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Giả thiết là một đẳng thức phân thức ($\frac1x+\frac1y+\frac1z=\frac1{x+y+z}$), suy ra $(x+y)(y+z)(z+x)=0$ rồi tính<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003150</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB03749</code></div>
+<div class="o"><label><input type="radio" name="NCD00273-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00273-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00273-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00273-D1" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: đề có <b>tỉ lệ thức</b> $\frac ab=\frac cd$ / $a:b=c:d$ (nhận biết, lập, tìm số hạng, chứng minh) · <b>dãy tỉ số bằng nhau</b> / "$x:y:z=3:4:5$" / các tích bằng nhau $2x=3y=5z$ · <b>đại lượng tỉ lệ thuận, tỉ lệ nghịch</b> (bảng, công thức, hệ số, lời văn).</div>
+<div class="li" style="margin-left:0px">• Lời văn thuộc đây khi lời giải lập tỉ số bằng nhau / tích bằng nhau giữa hai đại lượng tỉ lệ (cùng năng suất, đơn giá, cùng công việc, cùng quãng đường, cùng số tiền, "chia tỉ lệ với"), kể cả đề không có chữ "tỉ lệ", kể cả về góc tam giác, cạnh hình chữ nhật, phần trăm giá. Đề bắt tính thẳng đại lượng trung gian trước ("a) Tính quãng đường AB") ⇒ NCD00151 <code>NDB00891</code> (C#11).</div>
+<div class="li" style="margin-left:0px">• Đề là tỉ lệ thức chứa $x$ ⇒ ở đây (<code>NDB03725</code>) dù có GTTĐ, căn, hoặc nhân chéo ra $x^2$.</div>
+<div class="li" style="margin-left:0px">• Đẳng thức phân thức nâng cao không có tỉ số bằng nhau ($\frac1x+\frac1y+\frac1z=\frac1{x+y+z}$) gặp trong đề cương chủ đề này ⇒ ở đây, trống <code>THIẾU DẠNG</code> (mục D).</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Tìm x: $x$ nhân / chia một số bằng MỘT số không viết dạng tỉ số ($x:(-\frac53)=0{,}2$), hoặc có thêm phép ± ngoài tỉ số ($\frac x3+1=2$) ⇒ NCD00151 (<code>NDB00429</code> / <code>NDB00893</code> / <code>NDB00798</code>). Hai vế đều là tỉ số / phân số ($\frac x6=\frac34$) ⇒ <code>NDB03725</code> (khớp sổ NCD00151 C#16).</div>
+<div class="li" style="margin-left:18px">• Lời văn chỉ tính phần trăm, phân số của một số, không có hai đại lượng tỉ lệ ⇒ NCD00151 <code>NDB00891</code>.</div>
+
+</div></details>
+<details><summary>Sổ 27 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 03723 · 03724 · 03725 · 03726 · 03729 · 03727 · 03728 · 03730 · 03731 · 03732 · 03733 · 03734 · 03735 · 03736 · 03737 · 03738 · 03739 · 03740 · 03741 · 03742 · 03743 · 03744 · 03745 · 03746 · 03747 · 03748 · 03749.</p>
+<p>Luật riêng (đề xuất, C#5, C#9): <code>NDB03741</code>/<code>03742</code> chỉ nhận lời văn phải TÌM giá trị; <code>NDB03749</code> chỉ nhận khi không dạng nâng cao có tên nào khớp — không áp "dạng sau thắng" để kéo câu vào hai chỗ này.</p>
+
+<h4>Tỉ lệ thức - Dãy tỉ số bằng nhau › Tỉ lệ thức</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03723</b> · Nhận biết tỉ lệ thức cùng cặp</div>
+<div class="li" style="margin-left:18px">• Nhận: cho các tỉ số (số nguyên, phân số, STP, $a:b$) ⇒ rút gọn, so sánh: cặp nào lập thành tỉ lệ thức; tìm các tỉ số bằng nhau rồi lập tỉ lệ thức. Không có x, không cho sẵn đẳng thức tích.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $10:15$ và $\frac27:\frac37$ có lập thành tỉ lệ thức không?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03724</b> · Lập tỉ lệ thức từ đẳng thức cho trước</div>
+<div class="li" style="margin-left:18px">• Nhận: từ đẳng thức hai tích ($2\cdot45=6\cdot15$, $2x=3y$) hoặc từ bốn số cho sẵn (nhãn người) viết các tỉ lệ thức; gồm trắc nghiệm tính chất: tích chéo ($\frac ab=\frac mn\Rightarrow an=bm$), hoán vị, "không suy ra được tỉ lệ thức nào", "$\frac x5=\frac y7$ thì $\frac xy$ bằng", đổi $x:y:z=3:4:5$ sang dãy tỉ số (đề xuất, C#1).</div>
+<div class="li" style="margin-left:18px">• Khác: so sánh các tỉ số đã cho ⇒ <code>NDB03723</code> · có $x$ cần tìm ⇒ <code>NDB03725</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Lập tất cả các tỉ lệ thức từ $18\cdot(-20)=(-8)\cdot45$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03725</b> · Tìm x sử dụng tính chất tỉ lệ thức</div>
+<div class="li" style="margin-left:18px">• Nhận: tìm số hạng $x$ của MỘT tỉ lệ thức (hai vế đều là tỉ số) bằng nhân chéo: $\frac{x-3}{-6}=\frac{2x-7}{-5}$, $\frac{-9}{x}=\frac x{-4}$, $\frac{|x+1|}{24}=\frac5{12}$, $\frac{1+3x}{4x-7}=\frac{-2}3$ (C#2). Gồm lời văn cho sẵn MỘT tỉ số giữa hai phần ($\text{rộng}:\text{dài}=2:3$, biết rộng) — mô tả ghi rõ.</div>
+<div class="li" style="margin-left:18px">• Khác: có tổng / hiệu của các ẩn ⇒ <code>NDB03726</code> · lời văn phải nhận ra hai đại lượng tỉ lệ (dây thép 6 m nặng 75 g…) ⇒ <code>NDB03741</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $1\frac12:\frac23=x:\frac19$</div>
+
+<h4>Tỉ lệ thức - Dãy tỉ số bằng nhau › Dãy tỉ số bằng nhau</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03726</b> · Dãy tỉ số dạng cho tổng hiệu</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy đã viết dạng THƯƠNG $\frac xa=\frac yb(=\frac zc)$, tử có thể là $x-1$, $y+3$, kèm một tổng / hiệu / biểu thức bậc nhất của các ẩn; đề thuần đại số.</div>
+<div class="li" style="margin-left:18px">• Khác: dãy dạng tích ($2x=5y$) ⇒ <code>NDB03729</code> (C#3) · điều kiện là tích ⇒ <code>NDB03730</code>; luỹ thừa ⇒ <code>NDB03731</code> · lời văn ⇒ <code>NDB03741</code>/<code>03742</code> · dãy phải biến đổi trước mới ra $\frac xa=\frac yb$ ⇒ <code>NDB03749</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac x3=\frac y5=\frac z8$ và $x-y+z=-36$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03729</b> · Dãy tỉ số 3 ẩn cho tỉ số cả 3 ẩn dạng tích</div>
+<div class="li" style="margin-left:18px">• Nhận: MỘT dãy các tích bằng nhau $2x=3y=5z$, $\frac23x=\frac34y=\frac12z$ kèm tổng / hiệu; chia cho BCNN đưa về dạng thương. Gồm hai ẩn $2x=5y$ (đề xuất, C#3).</div>
+<div class="li" style="margin-left:18px">• Khác: hai đẳng thức tách rời theo cặp ⇒ <code>NDB03727</code>/<code>03728</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $2x=3y=5z$ và $x-4y+6z=-11$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03727</b> · Dãy tỉ số 3 ẩn cho tỉ số theo cặp dạng tích</div>
+<div class="li" style="margin-left:18px">• Nhận: hai đẳng thức tách rời chung một ẩn, ÍT NHẤT MỘT ở dạng tích ($2x=3y$; $5y=7z$ hoặc $\frac x2=\frac y3$; $2y=3z$), kèm tổng / hiệu; đổi về thương rồi "xây cầu".</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac x2=\frac y3$; $2y=3z$; $x+y+z=49$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03728</b> · Dãy tỉ số 3 ẩn cho tỉ số theo cặp dạng thương</div>
+<div class="li" style="margin-left:18px">• Nhận: hai tỉ lệ thức dạng thương chung một ẩn ($\frac x5=\frac y6$; $\frac y8=\frac z7$) kèm tổng / hiệu; "xây cầu" ghép thành một dãy.</div>
+<div class="li" style="margin-left:18px">• Khác: cặp có đẳng thức dạng tích ⇒ <code>NDB03727</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac x2=\frac y3$; $\frac y4=\frac z5$; $x-y-z=-38$</div>
+
+<h4>Tỉ lệ thức - Dãy tỉ số bằng nhau › Dùng đặt ẩn phụ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03730</b> · Dãy tỉ số cho tích các số</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy tỉ số của hai số và TÍCH $xy=k$; đặt $k$, ra $k^2$, hai cặp nghiệm.</div>
+<div class="li" style="margin-left:18px">• Khác: tổng / hiệu luỹ thừa ⇒ <code>NDB03731</code> · phải biến đổi dãy trước mới ra quan hệ ($\frac{x-y}3=\frac{x+y}{13}=\frac{xy}{200}$) ⇒ <code>NDB03749</code> (C#4).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac x2=\frac y3$ và $xy=54$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03731</b> · Dãy tỉ số cho tổng hiệu lũy thừa các số</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy tỉ số kèm tổng / hiệu các bình phương, lập phương ($x^2+y^2=100$, $2x^2+2y^2-3z^2=-100$, $x^3+y^3=91$); đặt $k$ hoặc bình phương cả dãy.</div>
+<div class="li" style="margin-left:18px">• Khác: lời văn (cạnh ba bể lập phương tỉ lệ nghịch, tổng thể tích) ⇒ <code>NDB03742</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac x3=\frac y4$ và $x^2+y^2=100$</div>
+
+<h4>Tỉ lệ thuận - Tỉ lệ nghịch › Tỉ lệ thuận</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03732</b> · Nhận biết quan hệ tỉ lệ thuận</div>
+<div class="li" style="margin-left:18px">• Nhận: bảng giá trị / công thức / phát biểu ⇒ có tỉ lệ thuận không (xét $\frac yx$); chọn công thức tỉ lệ thuận khi đề CHƯA cho hệ số. Gồm lời văn "có tỉ lệ thuận không? nếu có, hệ số?" (100 g đậu có 34 g protein — nhãn người, C#6).</div>
+<div class="li" style="margin-left:18px">• Khác: tích $xy$ không đổi ⇒ <code>NDB03736</code> · đề cho sẵn hệ số, hỏi công thức ⇒ <code>NDB03733</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x$: 5; 9; 15 — $y$: 15; 27; 45 có tỉ lệ thuận không?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03733</b> · Xác định được các đại lượng cơ bản của tỉ lệ thuận</div>
+<div class="li" style="margin-left:18px">• Nhận: biết $x,y$ tỉ lệ thuận + một cặp giá trị (hoặc hệ số) ⇒ tìm hệ số, viết $y=ax$, tính $y$ khi biết $x$ (bài ba ý); trắc nghiệm hỏi hệ số / công thức.</div>
+<div class="li" style="margin-left:18px">• Khác: điền bảng nhiều ô trống ⇒ <code>NDB03734</code> (C#7) · chỉ hỏi một giá trị từ một cặp, không hỏi hệ số ⇒ <code>NDB03735</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x=2$ thì $y=-4$; tìm hệ số, viết công thức, tính $y$ khi $x=3$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03734</b> · Tính đại lượng tỉ lệ thuận khi biết đại lượng còn lại</div>
+<div class="li" style="margin-left:18px">• Nhận: bảng giá trị tỉ lệ thuận có nhiều ô "?" ⇒ tìm hệ số từ một cặp đầy đủ, điền các ô; thường kèm viết công thức. Theo mô tả, kể cả khi nhãn người cũ gán <code>03733</code> (C#7).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x$: 2; 3; 7; ?; ? — $y$: −4; ?; ?; −10; 12. Điền bảng</div>
+<div class="li" style="margin-left:0px">• <b>NDB03735</b> · Tính đại lượng tỉ lệ thuận khi biết quan hệ giá trị ở hai trường hợp</div>
+<div class="li" style="margin-left:18px">• Nhận: $x_1,x_2,y_1,y_2$: cho 3 trong 4 giá trị tìm giá trị còn lại, hoặc cho vài giá trị + một tổng / hiệu ($y_1-y_2=10$, $2y_1+3x_1=20$); tìm $m$ trong bảng 2 hàng. Không có hệ số cho trước.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x_1=6$, $x_2=-9$, $y_1-y_2=10$. Tính $y_1,y_2$</div>
+
+<h4>Tỉ lệ thuận - Tỉ lệ nghịch › Tỉ lệ nghịch</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03736</b> · Nhận biết quan hệ tỉ lệ nghịch</div>
+<div class="li" style="margin-left:18px">• Nhận: bảng / công thức / phát biểu ⇒ có tỉ lệ nghịch không (xét $xy$); chọn công thức tỉ lệ nghịch khi đề chưa cho hệ số. Gồm lời văn "các HCN cùng diện tích 12: dài và rộng có tỉ lệ nghịch không, hệ số?" (nhãn người, C#6).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x$: 20; −10; 4 — $y$: 3; −6; 15 có tỉ lệ nghịch không?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03737</b> · Xác định được các đại lượng cơ bản của tỉ lệ nghịch</div>
+<div class="li" style="margin-left:18px">• Nhận: biết tỉ lệ nghịch + một cặp (hoặc $y=\frac9x$) ⇒ hệ số $a=xy$, công thức, tính $y$ khi biết $x$ (bài ba ý); trắc nghiệm cho hệ số, hỏi CÔNG THỨC / hệ số.</div>
+<div class="li" style="margin-left:18px">• Khác: điền bảng; hoặc cho hệ số / công thức, hỏi MỘT giá trị ⇒ <code>NDB03738</code> (C#7) · cho một cặp hỏi $y$ ở $x$ khác, không hỏi hệ số ⇒ <code>NDB03739</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $y$ tỉ lệ nghịch với $x$ theo hệ số 3 thì công thức là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03738</b> · Tính đại lượng tỉ lệ nghịch khi biết đại lượng còn lại</div>
+<div class="li" style="margin-left:18px">• Nhận: bảng tỉ lệ nghịch nhiều ô "?" (kể cả lời văn 300 kg gạo đóng túi, C#7); trắc nghiệm biết hệ số / công thức và một giá trị, tính giá trị kia.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tỉ lệ nghịch hệ số 4, $x=-2$ thì $y$ bằng?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03739</b> · Tính đại lượng tỉ lệ nghịch khi biết quan hệ giá trị ở hai trường hợp</div>
+<div class="li" style="margin-left:18px">• Nhận: $x_1,x_2,y_1,y_2$ kèm tổng / hiệu ($x_1=3$, $x_2=5$, $y_1-y_2=4$) rồi hệ số, công thức; trắc nghiệm "$x=6$ thì $y=7$, tìm $y$ khi $x=3$".</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x_1=3$; $x_2=2$; $2y_1+3y_2=-26$. Tính $y_1,y_2$</div>
+
+<h4>Tỉ lệ thuận - Tỉ lệ nghịch › Quan hệ hỗn hợp</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03740</b> · Bài toán nhiều đại lượng tỉ lệ thuận - nghịch với nhau</div>
+<div class="li" style="margin-left:18px">• Nhận: ba đại lượng nối qua đại lượng chung ("$y$ tỉ lệ nghịch với $x$ hệ số −10, $x$ tỉ lệ nghịch với $z$ hệ số 15 ⇒ $y$ với $z$?"), cả hệ số bằng chữ, cả chỉ hỏi loại quan hệ. Không số liệu lời văn.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x$ tỉ lệ thuận với $y$ hệ số 3, $y$ tỉ lệ thuận với $z$ hệ số −4. $x$ với $z$?</div>
+
+<h4>Tỉ lệ thuận - Tỉ lệ nghịch › Lời văn</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03741</b> · Toán lời văn dùng tỉ lệ thuận</div>
+<div class="li" style="margin-left:18px">• Nhận: lời văn phải TÌM giá trị, lập các THƯƠNG bằng nhau: "chia / tỉ lệ với 3; 4; 5" cùng tổng / hiệu (cả góc, cạnh HCN với chu vi hay diện tích, pha trộn dung dịch, đồng thau 6:4), cùng năng suất / đơn giá (dây thép 6 m nặng 75 g, 100 m?).</div>
+<div class="li" style="margin-left:18px">• Khác: lời văn dẫn tới TÍCH bằng nhau ($7N=5K=4C$, "gấp 7 lần … gấp 5 lần") ⇒ <code>NDB03742</code> (C#8) · chỉ hỏi có tỉ lệ không ⇒ <code>NDB03732</code> · cho sẵn một tỉ số hai phần, biết một phần ⇒ <code>NDB03725</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Ba lớp trồng cây tỉ lệ với 4; 5; 6, $7A+7B$ hơn $7C$ 9 cây</div>
+<div class="li" style="margin-left:0px">• <b>NDB03742</b> · Toán lời văn dùng tỉ lệ nghịch</div>
+<div class="li" style="margin-left:18px">• Nhận: lời văn có hai đại lượng tỉ lệ nghịch (số người – thời gian, vận tốc – thời gian, đơn giá – số lượng cùng số tiền, kể cả "125% giá"), "tỉ lệ nghịch với 2; 3; 6" (cả góc tam giác), các tích bằng nhau $3x=5y=6z$; kể cả kèm lập phương / tổng thể tích.</div>
+<div class="li" style="margin-left:18px">• Mẫu: 4 thợ xây xong tường trong 9 ngày, 6 thợ xây trong mấy ngày?</div>
+
+<h4>Nâng cao › Chứng minh biểu thức</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03743</b> · Chứng minh biểu thức sử dụng đặt ẩn phụ với biểu thức độc lập</div>
+<div class="li" style="margin-left:18px">• Nhận: giả thiết là tỉ lệ thức / dãy tỉ số đơn giản ($\frac ab=\frac cd$, $\frac x3=\frac y4=\frac z5$, kể cả ghép từ hai cặp); đặt $k$ rồi thế để TÍNH biểu thức hoặc chứng minh đẳng thức có bậc ≥ 2 ($x^2+y^2=z^2$, $\frac{a^2+ac}{c^2-ac}=\frac{b^2+bd}{d^2-bd}$) (C#9).</div>
+<div class="li" style="margin-left:18px">• Khác: kết luận là tỉ lệ thức bậc nhất ⇒ <code>NDB03745</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac x3=\frac y4=\frac z5$. Tính $\frac{2x+3y+4z}{5x+6y+7z}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03744</b> · Chứng minh biểu thức sử dụng đặt ẩn phụ với biểu thức xoay vòng</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy nối đuôi $\frac ab=\frac bc=\frac cd$, $b^2=ac$ (nhãn người), dãy vòng kín $\frac{2a}{5b}=\frac{5b}{6c}=\frac{6c}{7d}=\frac{7d}{2a}$.</div>
+<div class="li" style="margin-left:18px">• Khác: hệ $x^2=yz$, $y^2=xz$, $z^2=xy$ phải biến đổi trước ⇒ <code>NDB03749</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac ab=\frac bc=\frac cd$. CM $\frac ad=\left(\frac{a+b+c}{b+c+d}\right)^3$</div>
+
+<h4>Nâng cao › Chứng minh tỉ lệ thức</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03745</b> · Chứng minh tỉ số bằng phương pháp nhân chéo</div>
+<div class="li" style="margin-left:18px">• Nhận: (i) từ $\frac ab=\frac cd$ chứng minh tỉ lệ thức BẬC NHẤT ($\frac{b-a}a=\frac{d-c}c$); (ii) giả thiết tỉ lệ thức mà MỖI tỉ số chỉ một chữ ± hằng ($\frac{a+5}{a-5}=\frac{b+6}{b-6}\Rightarrow\frac ab=\frac56$) — nhãn người (C#9).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac ab=\frac cd$. CM $\frac{a-b}b=\frac{c-d}d$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03746</b> · Chứng minh tỉ số bằng phương pháp biến đổi</div>
+<div class="li" style="margin-left:18px">• Nhận: giả thiết là tỉ lệ thức / dãy tỉ số mà MỖI tỉ số chứa ≥ 2 chữ ($\frac{a+b}{a-b}=\frac{c+a}{c-a}$, $\frac{2a+13b}{3a-7b}=\frac{2c+13d}{3c-7d}$, $\frac x{a+2b+c}=\ldots$); hoán vị trung tỉ, cộng trừ tử mẫu để ra kết luận ($a^2=bc$, $c=0$, dãy đảo).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac{2a+13b}{3a-7b}=\frac{2c+13d}{3c-7d}$. CM $\frac ab=\frac cd$</div>
+
+<h4>Nâng cao › Tìm giá trị khi biết quan hệ các biến</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03747</b> · Tỉ lệ thức có biểu thức nhiều biến đối xứng</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy tỉ số ĐỐI XỨNG vòng ($\frac{y+z-2x}x=\frac{z+x-2y}y=\ldots$, $\frac x{y+z+t}=\frac y{z+t+x}=\ldots$); cộng 1 hoặc 2 vào mỗi tỉ số để tử chung, xét tổng $=0$ / $\ne0$, rồi tính biểu thức (C#10).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac{a+b-c}c=\frac{b+c-a}a=\frac{c+a-b}b$. Tính $(1+\frac ba)(1+\frac ac)(1+\frac cb)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03748</b> · Tỉ lệ thức có biểu thức đặc trưng</div>
+<div class="li" style="margin-left:18px">• Nhận: tử là hiệu tích chéo kiểu $\frac{bz-cy}a=\frac{cx-az}b=\frac{ay-bx}c$ hoặc $\frac{3x-2y}4=\frac{2z-4x}3=\frac{4y-3z}2$; nhân để tổng tử $=0$ ⇒ suy $\frac xa=\frac yb=\frac zc$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac{3a-2b}5=\frac{2c-5a}3=\frac{5b-3c}2$, $a+b+c=-50$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03749</b> · Các bài toán sử dụng biến đổi đặc biệt</div>
+<div class="li" style="margin-left:18px">• Nhận: phải biến đổi giả thiết để ra quan hệ giữa các ẩn trước khi dùng tính chất: tử là tích ($\frac{xy}{x+y}=\frac{yz}{y+z}=\ldots$, lấy nghịch đảo), hệ số nhân ($\frac{ab+ac}2=\frac{bc+ba}3=\ldots$), ẩn ở mẫu / tử ghép ($\frac{2x+1}5=\frac{3y-2}7=\frac{2x+3y-1}{6x}$), $3x=4y=5z-3x-4y$, hệ $x^2=yz,\ldots$, điều kiện không phải tỉ lệ thức mà phải chứng minh 4 số lập tỉ lệ thức.</div>
+<div class="li" style="margin-left:18px">• Khác: dãy đối xứng vòng ⇒ <code>NDB03747</code>; tích chéo đặc trưng ⇒ <code>NDB03748</code> (C#10).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\frac{xy}{x+y}=\frac{yz}{y+z}=\frac{zx}{z+x}$. Tính $\frac{x^2+y^2+z^2}{xy+yz+zx}$</div>
+
+</div></details></section><section class="cd"><h2>Biểu thức đại số và đa thức một biến (NCD00286)</h2>
+<h3>Ranh giới đề xuất (10)</h3><div class="q" data-k="NCD00286-C1" data-nhan="NCD00286 · C1 · Bài nhiều ý về $P(x)$, $Q(x)$ cho sẵn: thu gọn → cộng/trừ/nhân → giá trị → nghiệm"><div class="t"><b>C1. Bài nhiều ý về $P(x)$, $Q(x)$ cho sẵn: thu gọn → cộng/trừ/nhân → giá trị → nghiệm</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> máy gán lộn xộn <code>NDB03985</code> / <code>03995</code> / <code>03996</code> / <code>04005</code><br><span class="lab">Đề xuất:</span> <b>Bỏ ý PHỤ (thu gọn, sắp xếp, bậc, hệ số, thay số, kiểm tra nghiệm); dạng = dạng sau thắng trong các ý CHÍNH; <code>cao</code> nếu ý chính cùng nhóm, <code>vua</code> nếu rải ≥ 2 nhóm; không có ý chính ⇒ dạng sau trong các ý phụ, <code>cao</code></b><br><span class="lab">Vì sao:</span> Luật chung 6 (khâu chính quyết) + A3 ("dạng sau thắng", rải ≥ 2 dạng ⇒ <code>vua</code>); ý thu gọn có ở mọi bài nên không phân biệt được gì. Bản đồ không có dạng "bài tổng hợp" ⇒ mục D<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003304, 3305, 3306, 3308, 3330, 3333, 3335, 3337, 3340, 3342, 3344, 3368, 2277, 3410, 3413, 3458–3461, 3492, 3495, 3496, 3409, 3307</span></div>
+<div class="o"><label><input type="radio" name="NCD00286-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00286-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00286-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00286-C2" data-nhan="NCD00286 · C2 · "Thu gọn và sắp xếp" / "Sắp xếp" đa thức có hạng tử đồng dạng"><div class="t"><b>C2. "Thu gọn và sắp xếp" / "Sắp xếp" đa thức có hạng tử đồng dạng</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB03985</code> vs <code>NDB03986</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>Lệnh có chữ "thu gọn" ⇒ 03985; lệnh chỉ "sắp xếp" (kể cả phải gộp) ⇒ 03986</b><br><span class="lab">Vì sao:</span> Luật chung 5 (lệnh là tên kỹ năng). Khớp cả 3 ví dụ: 2 ví dụ "thu gọn (và/rồi) sắp xếp" ở 03985, ví dụ "sắp xếp" phải gộp ở 03986; áp "dạng sau thắng" thì 03985 gần như rỗng<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ)</span></div>
+<div class="o"><label><input type="radio" name="NCD00286-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00286-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00286-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00286-C3" data-nhan="NCD00286 · C3 · Thay số vào đa thức một biến"><div class="t"><b>C3. Thay số vào đa thức một biến</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB03979</code> vs <code>NDB03989</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>Đề gọi "đa thức" / "đơn thức" hoặc kí hiệu $P(x)$, $P(a)$ ⇒ 03989; đề gọi "biểu thức" (kể cả $A=x^2-5x+2$) ⇒ 03979</b><br><span class="lab">Vì sao:</span> Mô tả 03979 "biểu thức chưa gọi là đa thức"; ví dụ $A=x^2-5x+2$ của 03979 là đa thức một biến nên phải quyết theo tên gọi, không theo hình dạng<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003495, 3494</span></div>
+<div class="o"><label><input type="radio" name="NCD00286-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00286-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00286-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00286-C4" data-nhan="NCD00286 · C4 · Thực tế: lập biểu thức rồi thay số"><div class="t"><b>C4. Thực tế: lập biểu thức rồi thay số</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB03980</code> vs <code>NDB04007</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>Đề gọi "đa thức", đòi "thu gọn", hoặc phải nhân hai biểu thức chứa chữ ⇒ 04007; còn lại (tổng các khoản đơn giá × số lượng, giảm giá $x\%$, taxi) ⇒ 03980</b><br><span class="lab">Vì sao:</span> Ví dụ 03980 cũng có gộp $4x+15x$ nên "có thu gọn" không tách được; tên gọi + phép nhân chữ×chữ khớp mọi ví dụ hai dạng<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003477, 3372, 3528</span></div>
+<div class="o"><label><input type="radio" name="NCD00286-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00286-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00286-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00286-C5" data-nhan="NCD00286 · C5 · Trắc nghiệm "giá trị nào là nghiệm của …""><div class="t"><b>C5. Trắc nghiệm "giá trị nào là nghiệm của …"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB03990</code> vs <code>NDB03991</code>–<code>03994</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>Đề cho sẵn số để thử, hỏi số nào LÀ nghiệm ⇒ 03990; hỏi "nghiệm của đa thức là / tìm nghiệm" ⇒ dạng tìm nghiệm</b><br><span class="lab">Vì sao:</span> Mô tả 03990 ghi đúng "số nào là nghiệm"; mô tả thắng "một cách giải là đủ"<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003392</span></div>
+<div class="o"><label><input type="radio" name="NCD00286-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00286-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00286-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00286-C6" data-nhan="NCD00286 · C6 · Tìm hệ số, điều kiện trộn giá trị và nghiệm ($A(0)=1$, $A(1)=0$)"><div class="t"><b>C6. Tìm hệ số, điều kiện trộn giá trị và nghiệm ($A(0)=1$, $A(1)=0$)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB04009</code> vs <code>NDB04010</code><br><span class="lab">Đề xuất:</span> <b>Có ít nhất một điều kiện là nghiệm ($f(a)=0$ hoặc chữ "nghiệm") ⇒ 04010; mọi điều kiện là giá trị khác 0 ⇒ 04009. Bài hai ý (một ý mỗi dạng) ⇒ 04010 <code>cao</code></b><br><span class="lab">Vì sao:</span> Ví dụ 3 của 04010 viết $f(-2)=0$, $f(2)=0$ (không chữ "nghiệm") vẫn ở 04010 ⇒ $f(a)=0$ là dấu hiệu<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003375, 3326, 3481</span></div>
+<div class="o"><label><input type="radio" name="NCD00286-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00286-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00286-C6" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00286-C7" data-nhan="NCD00286 · C7 · Tìm x / tìm nghiệm giao với Số hữu tỉ, Số thực"><div class="t"><b>C7. Tìm x / tìm nghiệm giao với Số hữu tỉ, Số thực</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00286 vs NCD00151 (<code>00796</code>, <code>00798</code>) / NCD00152 (<code>01222</code>)<br><span class="lab">Đề xuất:</span> <b>Lệnh "nghiệm của đa thức" ⇒ NCD00286; "tìm x" cần nhân / chia / cộng trừ ĐA THỨC ⇒ NCD00286 (<code>04002</code>, <code>04006</code>, <code>03991</code>); "tìm x" chỉ số và $x$ ($x^2=k$, chuyển vế, tích có sẵn $=0$) ⇒ NCD00151 / NCD00152</b><br><span class="lab">Vì sao:</span> Luật chung 1 + 5 (lệnh là tên kỹ năng khi hai chủ đề cùng làm được)<br><span class="lab">Câu chứng:</span> <span class="m">T1070000001264, 1467</span></div>
+<div class="o"><label><input type="radio" name="NCD00286-C7" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00286-C7" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00286-C7" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00286-C8" data-nhan="NCD00286 · C8 · Bậc / thu gọn đơn thức là tích nhiều thừa số"><div class="t"><b>C8. Bậc / thu gọn đơn thức là tích nhiều thừa số</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB03982</code> vs <code>NDB03983</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>≥ 2 thừa số có hệ số riêng hoặc lũy thừa của đơn thức (phải nhân hệ số) ⇒ 03983; một hệ số, chỉ gộp $x^2x^3$ ⇒ 03982</b><br><span class="lab">Vì sao:</span> Khớp ví dụ: $\frac13x^2x^3$ ở 03982, $-2x\cdot(-x^2)\cdot\frac35x^3$ ở 03983<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003494</span></div>
+<div class="o"><label><input type="radio" name="NCD00286-C8" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00286-C8" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00286-C8" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00286-C9" data-nhan="NCD00286 · C9 · Bài thực tế có chữ $x$ nhưng chỉ hỏi ra một số (giá một quyển vở)"><div class="t"><b>C9. Bài thực tế có chữ $x$ nhưng chỉ hỏi ra một số (giá một quyển vở)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB03980</code> vs NCD00151 <code>NDB00891</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00151 <code>NDB00891</code></b><br><span class="lab">Vì sao:</span> Không có ý viết / dùng biểu thức; cách giải là số học (hoặc tìm x chuyển vế), đúng chủ đề Số hữu tỉ<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003406 (máy 03980 vừa)</span></div>
+<div class="o"><label><input type="radio" name="NCD00286-C9" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00286-C9" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00286-C9" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00286-C10" data-nhan="NCD00286 · C10 · Đa thức luôn dương ⇔ không có nghiệm"><div class="t"><b>C10. Đa thức luôn dương ⇔ không có nghiệm</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB03994</code> vs <code>NDB04016</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>Theo lệnh: "không có nghiệm / vô nghiệm / tìm nghiệm" ⇒ 03994; "luôn dương / luôn âm" ⇒ 04016</b><br><span class="lab">Vì sao:</span> Luật chung 5; cùng cách giải nên chỉ lệnh tách được<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ)</span></div>
+<div class="o"><label><input type="radio" name="NCD00286-C10" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00286-C10" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00286-C10" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (3)</h3><div class="q" data-k="NCD00286-D1" data-nhan="NCD00286 · D1 · Bài tổng hợp về hai đa thức một biến"><div class="t"><b>D1. Bài tổng hợp về hai đa thức một biến</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> "Cho $P(x)$, $Q(x)$: a) thu gọn, sắp xếp; b) bậc, hệ số; c) $P\pm Q$ (có khi $\cdot$, $:$); d) giá trị / nghiệm" — dạng bài tự luận phổ biến nhất của đề thi chủ đề này<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003304, 3305, 3306, 3308, 3330, 3333, 3335, 3337, 3340, 3342, 3344, 3368, 2277, 3458–3461, 3492, 3496, 3413</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB03996</code> (tạm theo C#1)</div>
+<div class="o"><label><input type="radio" name="NCD00286-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00286-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00286-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00286-D1" placeholder="ghi chú"></div><div class="q" data-k="NCD00286-D2" data-nhan="NCD00286 · D2 · Tìm nghiệm tam thức bậc hai phải tách hạng tử"><div class="t"><b>D2. Tìm nghiệm tam thức bậc hai phải tách hạng tử</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> $x^2+bx+c$ đủ 3 hạng tử, không đặt chung, không về $x^2=k$ (lớp 7 chưa học tách)<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003508</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB03993</code></div>
+<div class="o"><label><input type="radio" name="NCD00286-D2" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00286-D2" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00286-D2" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00286-D2" placeholder="ghi chú"></div><div class="q" data-k="NCD00286-D3" data-nhan="NCD00286 · D3 · Tính giá trị đa thức từ quan hệ hệ số"><div class="t"><b>D3. Tính giá trị đa thức từ quan hệ hệ số</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Cho $f=ax^2+bx+c$ và một quan hệ $a,b,c$; tính $f(-1)$ (hoặc giá trị khác) bằng cách nhận ra quan hệ<br><span class="lab">Câu chứng:</span> <span class="m">T1070000003374</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB04014</code></div>
+<div class="o"><label><input type="radio" name="NCD00286-D3" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00286-D3" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00286-D3" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00286-D3" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: đề có CHỮ đại diện cho số và hỏi về biểu thức chứa chữ (nhận biết biểu thức số / đại số, đơn thức, đa thức · viết biểu thức từ lời · thay số tính giá trị) · thao tác trên đa thức MỘT biến (thu gọn, sắp xếp, bậc, hệ số, cộng, trừ, nhân, chia, nghiệm $P(a)=0$) · bài nâng cao về hệ số / giá trị / nghiệm / chia hết của đa thức $f(x)$.</div>
+<div class="li" style="margin-left:0px">• Không thuộc — <b>Tìm x</b> (theo CÁCH GIẢI và tên kỹ năng trong lệnh, luật chung 1 + 5; C#7):</div>
+<div class="li" style="margin-left:18px">• lệnh "tìm nghiệm của đa thức" / "… có là nghiệm không" ⇒ ở đây (<code>NDB03990</code>–<code>NDB03994</code>), kể cả khi chỉ là $x^2-9$ hay tích có sẵn.</div>
+<div class="li" style="margin-left:18px">• "tìm x" mà phải NHÂN đa thức rồi thu gọn ($x(3-2x)+2x^2=5$) ⇒ ở đây <code>NDB04002</code>; có phép CHIA đa thức ⇒ <code>NDB04006</code>; đẳng thức giữa các đa thức đã đặt tên ($Q(x)=8x^3-14x+15$) ⇒ ở đây.</div>
+<div class="li" style="margin-left:18px">• "tìm x" chỉ có số và $x$, không phép toán đa thức: chuyển vế / ngoặc ⇒ NCD00151 (<code>NDB00428</code>, <code>NDB00429</code>, <code>NDB00893</code>, <code>NDB00798</code>) · $x^2=k$, $(x+a)^2=k$, $(x-a)^3=k$ ⇒ NCD00151 (<code>NDB00796</code>, <code>NDB00795</code>) · tích CÓ SẴN $A\cdot B=0$ ⇒ NCD00152 <code>NDB01222</code> · có căn / GTTĐ ⇒ NCD00152 (<code>NDB01217</code>, <code>NDB00935</code>).</div>
+<div class="li" style="margin-left:0px">• Không thuộc — khác:</div>
+<div class="li" style="margin-left:18px">• Tính giá trị biểu thức chỉ có số (không chữ) ⇒ NCD00151 (<code>NDB00799</code>, <code>NDB00800</code>).</div>
+<div class="li" style="margin-left:18px">• Bài thực tế chỉ hỏi ra MỘT số, giải bằng số học / tìm x bậc nhất, không yêu cầu viết biểu thức (T1070000003406) ⇒ NCD00151 <code>NDB00891</code>. (C#9)</div>
+<div class="li" style="margin-left:18px">• Tìm GTLN / GTNN của biểu thức có bình phương ⇒ NCD00152 <code>NDB00461</code> (chứng minh "không có nghiệm" / "luôn dương" ở đây).</div>
+<div class="li" style="margin-left:18px">• Tìm số nguyên $n$ để phân thức $\dfrac{an+b}{cn+d}$ nguyên (tử, mẫu bậc nhất) ⇒ NCD00151 <code>NDB01344</code>; đa thức bậc ≥ 2 chia đa thức ⇒ ở đây <code>NDB04021</code>.</div>
+<div class="li" style="margin-left:18px">• Lũy thừa số hữu tỉ ($a^m\cdot a^n$ với số) ⇒ NCD00151 (<code>NDB01234</code>, <code>NDB00883</code>); có chữ ⇒ ở đây.</div>
+<div class="li" style="margin-left:18px">• Đại lượng tỉ lệ thuận / nghịch, dãy tỉ số ⇒ NCD00273.</div>
+<div class="li" style="margin-left:18px">• Đa thức nhiều biến, hằng đẳng thức, phân tích nhân tử bằng tách / HĐT là chương trình K8 (NCD00153 / NCD00154 / NCD00155) — trong kho K7 không có chủ đề đó ⇒ để trống <code>THIẾU DẠNG</code> (mục D) nếu câu là đa thức một biến, <code>KHÔNG THUỘC CHỦ ĐỀ: K8 NCD0015x</code> nếu nhiều biến.</div>
+<div class="li" style="margin-left:18px">• Câu Đúng/Sai nhiều mệnh đề ⇒ chỉ gán chủ đề này, không gán dạng.</div>
+
+</div></details>
+<details><summary>Sổ 46 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 03977 · 03978 · 03979 · 03980 · 03981 · 03982 · 03983 · 03984 · 03985 · 03986 · 03987 · 03988 · 03989 · 03990 · 03991 · 03992 · 03993 · 03994 · 03995 · 03996 · 03997 · 03998 · 03999 · 04000 · 04001 · 04002 · 04003 · 04004 · 04005 · 04006 · 04007 · 04008 · 04009 · 04010 · 04011 · 04012 · 04013 · 04014 · 04015 · 04016 · 04017 · 04018 · 04019 · 04020 · 04021 · 04022.</p>
+
+<p><b>Luật bài nhiều ý về đa thức cho sẵn (đề xuất, C#1)</b> — kiểu đề thi phổ biến nhất của chủ đề ("Cho $P(x)$, $Q(x)$: a) thu gọn, sắp xếp; b) tính $P+Q$, $P-Q$; c) tính giá trị; d) tìm nghiệm"):</p>
+<div class="li" style="margin-left:0px">• Ý PHỤ: thu gọn / sắp xếp (kể cả khi đa thức có vài tích phải phá ngoặc), đọc bậc / hệ số, thay số tính giá trị, kiểm tra một số có là nghiệm.</div>
+<div class="li" style="margin-left:0px">• Ý CHÍNH: nhân đơn thức, cộng, trừ, tìm đa thức chưa biết, nhân, chia, rút gọn biểu thức có tích / thương, tìm nghiệm bằng giải, chứng minh vô nghiệm, mọi ý nâng cao.</div>
+<div class="li" style="margin-left:0px">• Có ý chính ⇒ dạng sau thắng TRONG CÁC Ý CHÍNH; <code>cao</code> khi các ý chính cùng một nhóm bản đồ, <code>vua</code> khi rải ≥ 2 nhóm (vd cộng–trừ + tìm nghiệm).</div>
+<div class="li" style="margin-left:0px">• Không có ý chính ⇒ dạng sau thắng trong các ý phụ (bỏ ý thu gọn / sắp xếp nếu còn ý khác), <code>cao</code>.</div>
+
+<h4>Biểu thức đại số › Biểu thức đại số</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03977</b> · Nhận biết biểu thức số, biểu thức đại số</div>
+<div class="li" style="margin-left:18px">• Nhận: cho nhiều biểu thức, hỏi cái nào là (không là) biểu thức SỐ / biểu thức ĐẠI SỐ (có chữ hay không).</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi "đơn thức (một biến)" ⇒ <code>NDB03981</code>; hỏi "đa thức (một biến)" ⇒ <code>NDB03984</code> (T1070000003435 hỏi "biểu thức đại số" ⇒ ở đây, máy gán 03984 là sai).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Biểu thức nào là biểu thức số? A. $20-4:2$ B. $x^3$ C. $2+y$ D. $3(2a+b)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03978</b> · Viết biểu thức đại số</div>
+<div class="li" style="margin-left:18px">• Nhận: dịch lời ("nửa tổng của $x$ và $y$", "tổng các bình phương") hoặc tình huống (tiền, quãng đường, chu vi, tuổi) thành biểu thức chứa chữ; trắc nghiệm hoặc MỘT ý, KHÔNG thay số.</div>
+<div class="li" style="margin-left:18px">• Khác: có thêm ý thay số / so sánh để trả lời thực tế ⇒ <code>NDB03980</code> hoặc <code>NDB04007</code> (C#4).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Biểu thức biểu thị nửa hiệu của $a$ và $b$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB03979</b> · Tính giá trị của biểu thức đại số</div>
+<div class="li" style="margin-left:18px">• Nhận: thay giá trị của biến (một hoặc hai biến) vào BIỂU THỨC rồi tính. Mô tả: biểu thức chưa gọi là đa thức.</div>
+<div class="li" style="margin-left:18px">• Khác: đề gọi là "đa thức" / "đơn thức" hoặc dùng kí hiệu $P(x)$, $A(-2)$ ⇒ <code>NDB03989</code> (đề xuất, C#3) · số mũ rất lớn, hệ số theo quy luật, $x$ cho qua điều kiện ($x+5=0$) ⇒ <code>NDB04013</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính $Q=x^2y+xy^3$ tại $x=\dfrac12$, $y=-4$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB03980</b> · Bài toán thực tế: lập biểu thức rồi tính</div>
+<div class="li" style="margin-left:18px">• Nhận: 2 ý: (a) viết biểu thức theo chữ đề cho (tiền mua hàng, giảm giá $x\%$, taxi theo km…), dùng ngay; (b) thay số, so sánh với số tiền mang theo, trả lời thực tế.</div>
+<div class="li" style="margin-left:18px">• Khác: đề gọi "đa thức", đòi "thu gọn", hoặc phải NHÂN hai biểu thức chứa chữ (diện tích $x(x+2)$) ⇒ <code>NDB04007</code> (đề xuất, C#4) · chỉ một ý viết biểu thức ⇒ <code>NDB03978</code> · chỉ hỏi ra một số, không viết biểu thức ⇒ NCD00151 <code>NDB00891</code> (C#9).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Mua 2 cốc trà sữa giá $x$ đồng và 3 lọ sữa chua 8000 đồng: a) viết biểu thức số tiền; b) $x=20000$, mang 60000 có đủ không?</div>
+
+<h4>Đa thức một biến › Đơn thức một biến</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03981</b> · Nhận biết đơn thức một biến</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn / đếm cái là (không là) đơn thức một biến; bẫy: có phép cộng, biến ở mẫu / trong căn, hai biến.</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi "đa thức một biến" ⇒ <code>NDB03984</code> · hỏi biểu thức số / đại số ⇒ <code>NDB03977</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Biểu thức nào là đơn thức một biến? A. $3x+2$ B. $2x^2$ C. $\dfrac2x$ D. $\sqrt x$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03982</b> · Hệ số, bậc của đơn thức và cộng trừ đơn thức cùng bậc</div>
+<div class="li" style="margin-left:18px">• Nhận: đọc hệ số, bậc của MỘT đơn thức (một hệ số, có thể phải gộp $x^2x^3$) · cộng trừ các đơn thức CÙNG phần biến ($3x^3+5x^3-\frac12x^3$).</div>
+<div class="li" style="margin-left:18px">• Khác: đơn thức là tích của ≥ 2 đơn thức có hệ số riêng / lũy thừa của đơn thức (phải nhân hệ số) ⇒ <code>NDB03983</code> kể cả khi chỉ hỏi bậc (đề xuất, C#8) · các hạng tử khác bậc cần gộp ⇒ <code>NDB03985</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bậc của đơn thức $\dfrac13x^2x^3$ là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03983</b> · Nhân hai đơn thức</div>
+<div class="li" style="margin-left:18px">• Nhận: nhân hai / nhiều đơn thức, lũy thừa của đơn thức rồi nhân ⇒ nhân hệ số, cộng số mũ; có thể hỏi thêm bậc của tích.</div>
+<div class="li" style="margin-left:18px">• Khác: một thừa số là đa thức ⇒ <code>NDB03998</code> · ý sau thay số vào đơn thức vừa thu gọn là ý phụ, vẫn ở đây (T1070000003494).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Thu gọn, tìm bậc: $-2x\cdot(-x^2)\cdot\dfrac35x^3$</div>
+
+<h4>Đa thức một biến › Thu gọn, sắp xếp, bậc và hệ số của đa thức</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03984</b> · Nhận biết đa thức một biến</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn biểu thức là đa thức MỘT biến (loại cái có hai biến, có biến ở mẫu).</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi đơn thức ⇒ <code>NDB03981</code> · hỏi biểu thức số / đại số ⇒ <code>NDB03977</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đa thức nào là đa thức một biến? A. $x^2+y+1$ B. $x^3-2x^2+3$ …</div>
+<div class="li" style="margin-left:0px">• <b>NDB03985</b> · Thu gọn đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: gộp các hạng tử đồng dạng của MỘT đa thức viết lộn xộn; lệnh có chữ "thu gọn" (kể cả "thu gọn và sắp xếp"). Thường là ý a.</div>
+<div class="li" style="margin-left:18px">• Khác: lệnh CHỈ "sắp xếp" (dù phải gộp) ⇒ <code>NDB03986</code> (đề xuất, C#2) · hỏi bậc / hệ số (phải thu gọn trước) ⇒ <code>NDB03987</code> / <code>NDB03988</code> · bài còn ý khác ⇒ luật bài nhiều ý (C#1), ý thu gọn không quyết dạng.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Thu gọn và sắp xếp $P(x)=2x^2-3x^3+x^2+3x^3-x-1-3x$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03986</b> · Sắp xếp đa thức theo luỹ thừa của biến</div>
+<div class="li" style="margin-left:18px">• Nhận: lệnh chỉ "sắp xếp" theo lũy thừa giảm / tăng dần; trắc nghiệm chọn cách sắp xếp đúng.</div>
+<div class="li" style="margin-left:18px">• Khác: lệnh có "thu gọn" ⇒ <code>NDB03985</code> (C#2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Sắp xếp tăng dần $7x^{12}-8x^{10}+x^{11}-x^5+6x^6+x-10$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03987</b> · Bài toán về bậc của đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: tìm bậc (bẫy hạng tử bậc cao triệt tiêu) · "đa thức nào có bậc 3" · tìm tham số để đa thức có bậc cho trước (cho hệ số bậc cao bằng 0).</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi cả bậc lẫn hệ số cao nhất / tự do ⇒ <code>NDB03988</code> (dạng sau, cùng nhóm).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $P(x)=4x^5-5x^3+7x^3+2ax^5$ có bậc 3 thì $a$ bằng?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03988</b> · Xác định hệ số cao nhất, hệ số tự do</div>
+<div class="li" style="margin-left:18px">• Nhận: đọc hệ số cao nhất, hệ số tự do (sau khi thu gọn); bẫy dấu âm, không có hạng tử tự do.</div>
+<div class="li" style="margin-left:18px">• Khác: đa thức cho dạng TÍCH / lũy thừa chưa khai triển, đa thức chưa biết ($K(x)$ với $F+K=G$), hoặc hỏi "tổng các hệ số" ⇒ <code>NDB04015</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hệ số tự do của $x^2+7x-2$ là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03989</b> · Tính giá trị của đa thức tại một giá trị của biến</div>
+<div class="li" style="margin-left:18px">• Nhận: tính $P(-2)$, $A(1)+B(-1)$, "giá trị của đa thức / đơn thức tại $x=a$".</div>
+<div class="li" style="margin-left:18px">• Khác: đề gọi "biểu thức" ⇒ <code>NDB03979</code> (C#3) · kết luận "có là nghiệm" ⇒ <code>NDB03990</code> · hệ số quy luật, số mũ lớn ⇒ <code>NDB04013</code> · hỏi hệ số tự do / tổng hệ số qua $f(0)$, $f(1)$ ⇒ <code>NDB04015</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Cho $A=x^4-4x^3+x-3x^2+1$. Tính $A(-2)$.</div>
+
+<h4>Đa thức một biến › Nghiệm của đa thức một biến</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03990</b> · Kiểm tra một số có là nghiệm của đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: đề CHO SẴN số để thử: "$x=2$ có là nghiệm không", "chứng minh 2 và 4 là nghiệm", "số nào (giá trị nào) sau đây là nghiệm", "$x=1$ không là nghiệm của đa thức nào".</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi "tìm nghiệm" / "nghiệm của đa thức là" (phải tìm đủ nghiệm) ⇒ <code>NDB03991</code>–<code>NDB03994</code> theo dạng đa thức (đề xuất, C#5; T1070000003392 "giá trị nào là nghiệm của $4-x^2$" ở đây).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Trong các số $-1;0;1;2$, số nào là nghiệm của $2x^2-3x-2$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03991</b> · Tìm nghiệm của đa thức bậc nhất</div>
+<div class="li" style="margin-left:18px">• Nhận: tìm nghiệm $ax+b$; gồm đa thức phải phá ngoặc / cộng trừ hai đa thức rồi mới còn bậc nhất ($M=A+B=-2x+7$) · "tìm x để $Q(x)=$ đa thức khác" ra bậc nhất.</div>
+<div class="li" style="margin-left:18px">• Khác: tìm x từ đẳng thức có phép NHÂN đa thức ⇒ <code>NDB04002</code>; có phép chia ⇒ <code>NDB04006</code> · "tìm x" chỉ với số (không đa thức) ⇒ NCD00151 <code>NDB00798</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm nghiệm $A(x)=(9x-23)-(5x-11)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB03992</b> · Tìm nghiệm của đa thức dạng ax² + c</div>
+<div class="li" style="margin-left:18px">• Nhận: thu gọn được về $ax^2+c$ ⇒ $x^2=k$ ⇒ hai nghiệm đối nhau / vô nghiệm khi $k&lt;0$. Mô tả: chỉ dùng căn bậc hai lớp 7, không hằng đẳng thức.</div>
+<div class="li" style="margin-left:18px">• Khác: có nhân tử chung $x$ ($x^3-4x$) ⇒ <code>NDB03993</code> · lệnh "chứng minh không có nghiệm" ⇒ <code>NDB03994</code> · "tìm x biết $x^2=k$" (không gọi đa thức) ⇒ NCD00151 <code>NDB00796</code> (C#7).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm nghiệm của $4x^2-9$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB03993</b> · Tìm nghiệm của đa thức đưa được về dạng tích</div>
+<div class="li" style="margin-left:18px">• Nhận: đặt nhân tử chung ($x^2+5x$, $16x-x^3$) hoặc đa thức đã là tích ⇒ tích $=0$; thừa số còn $x^2-k$ giải bằng căn, không HĐT.</div>
+<div class="li" style="margin-left:18px">• Khác: tam thức đủ 3 hạng tử phải TÁCH ($x^2-12x+35$) ⇒ trống <code>THIẾU DẠNG</code> (mục D; T1070000003508) · "tìm x" với tích có sẵn $=0$ ⇒ NCD00152 <code>NDB01222</code> (C#7).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm nghiệm $E(x)=16x-x^3$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB03994</b> · Chứng minh đa thức không có nghiệm</div>
+<div class="li" style="margin-left:18px">• Nhận: lệnh "không có nghiệm" / "vô nghiệm", hoặc "tìm nghiệm" mà đa thức luôn dương ($x^2+2$); viết thành lũy thừa chẵn + số dương.</div>
+<div class="li" style="margin-left:18px">• Khác: lệnh "luôn dương / luôn âm" ⇒ <code>NDB04016</code> (đề xuất, C#10) · tìm GTNN ⇒ NCD00152 <code>NDB00461</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chứng minh $(x-1)^2+x^4+2024$ không có nghiệm.</div>
+
+<h4>Đa thức một biến › Cộng, trừ đa thức một biến</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03995</b> · Cộng hai đa thức một biến</div>
+<div class="li" style="margin-left:18px">• Nhận: tính $A(x)+B(x)$ (hàng dọc / hàng ngang).</div>
+<div class="li" style="margin-left:18px">• Khác: có cả phép trừ ($A+B$ và $A-B$, $Q-P+1$) ⇒ <code>NDB03996</code> (dạng sau, cùng nhóm).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $A=-2x^3-2x^2+6x-2$, $B=x^3-2x+1$. Tính $A+B$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB03996</b> · Trừ hai đa thức một biến</div>
+<div class="li" style="margin-left:18px">• Nhận: tính $A(x)-B(x)$, $Q-P+1$, $M-2N$ (nhân với SỐ là bước phụ); đa thức kết quả đã đứng một mình một vế.</div>
+<div class="li" style="margin-left:18px">• Khác: đa thức chưa biết phải chuyển vế ⇒ <code>NDB03997</code> · có tích với đơn thức / đa thức chứa biến ($Q-3x\cdot P$) ⇒ <code>NDB04000</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(x^3+2x^2-2x+5)-(6x^2-3x)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03997</b> · Tìm đa thức chưa biết trong đẳng thức cộng, trừ</div>
+<div class="li" style="margin-left:18px">• Nhận: "tìm $f(x)$ biết $f(x)+(3x^2-5x)=…$", "$A-M=N$", "$(…)-f(x)=…$" ⇒ chuyển vế đa thức.</div>
+<div class="li" style="margin-left:18px">• Khác: đa thức chưa biết trong TÍCH ($(x-3)\cdot D(x)=C(x)$) ⇒ <code>NDB04005</code> · đã đứng một mình ($Q=M-2N$) ⇒ <code>NDB03995</code>/<code>NDB03996</code> · chỉ hỏi hệ số tự do của đa thức chưa biết ⇒ <code>NDB04015</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $f(x)$ biết $(2x^2-3x-4)-f(x)=3x^2+4x-5$.</div>
+
+<h4>Đa thức một biến › Nhân đa thức một biến</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03998</b> · Nhân đơn thức với đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: MỘT tích đơn thức × đa thức, không còn hạng tử nào khác (kể cả lệnh "rút gọn").</div>
+<div class="li" style="margin-left:18px">• Khác: ≥ 2 tích, hoặc tích ± hạng tử khác ⇒ <code>NDB04000</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $3x^2\cdot(2x^2-5x-4)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03999</b> · Nhân đa thức với đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: MỘT tích đa thức × đa thức ($(x-3)(2x+5)$, "tính $N(x)\cdot M(x)$", tích 3 thừa số).</div>
+<div class="li" style="margin-left:18px">• Khác: tích ± biểu thức khác ⇒ <code>NDB04000</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(x+3)(x^2+3x-5)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB04000</b> · Rút gọn biểu thức có phép nhân đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: ≥ 2 tích hoặc tích ± hạng tử: nhân ra rồi thu gọn ($(4x-3)(2x+1)-8x^2$, $Q(x)-3x\cdot P(x)$).</div>
+<div class="li" style="margin-left:18px">• Khác: lệnh "chứng tỏ không phụ thuộc vào biến" ⇒ <code>NDB04001</code> · có phép chia đa thức ⇒ <code>NDB04006</code> · cho bằng số để tìm x ⇒ <code>NDB04002</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $2x(x-3)+(x+2)(-2x+5)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB04001</b> · Chứng tỏ giá trị biểu thức không phụ thuộc vào biến</div>
+<div class="li" style="margin-left:18px">• Nhận: lệnh "chứng tỏ / chứng minh giá trị không phụ thuộc vào biến"; nhân ra, thu gọn còn hằng số.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $A=(x-5)(2x+3)-2x(x-3)+(x+7)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB04002</b> · Tìm x từ đẳng thức có phép nhân đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: "tìm x" với các tích đa thức; nhân ra, hạng tử bậc cao triệt tiêu, còn bậc nhất.</div>
+<div class="li" style="margin-left:18px">• Khác: có phép chia đa thức ⇒ <code>NDB04006</code> · lệnh "tìm nghiệm của đa thức" (dù có ngoặc) ⇒ <code>NDB03991</code>–<code>NDB03993</code> · sau khi nhân không triệt tiêu mà ra $ax^2+c$ / có nhân tử chung ⇒ <code>NDB03992</code> / <code>NDB03993</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $-4x(x-5)-2x(8-2x)=3$</div>
+
+<h4>Đa thức một biến › Chia đa thức một biến</h4>
+<div class="li" style="margin-left:0px">• <b>NDB04003</b> · Chia đơn thức cho đơn thức</div>
+<div class="li" style="margin-left:18px">• Nhận: chia hai đơn thức: chia hệ số, trừ số mũ.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $-6x^8:\left(\dfrac37x^4\right)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB04004</b> · Chia đa thức cho đơn thức</div>
+<div class="li" style="margin-left:18px">• Nhận: đa thức : đơn thức ⇒ chia từng hạng tử.</div>
+<div class="li" style="margin-left:18px">• Khác: số chia ≥ 2 hạng tử ⇒ <code>NDB04005</code> · có hạng tử bậc nhỏ hơn số chia (chia không hết, T1070000003522) ⇒ vẫn ở đây, mức <code>vua</code>, lý do "chia không hết".</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(9x^4-12x^3+6x^2):(-3x^2)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB04005</b> · Chia đa thức cho đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: đặt tính chia đa thức cho đa thức; tìm thương và dư, viết $A=B\cdot Q+R$; tìm $D(x)$ biết $(x-3)\cdot D(x)=C(x)$.</div>
+<div class="li" style="margin-left:18px">• Khác: tình huống hình (diện tích, thể tích → kích thước) ⇒ <code>NDB04008</code> · có tham số cần tìm ⇒ <code>NDB04012</code> · tìm $x$ nguyên để chia hết ⇒ <code>NDB04021</code> · bậc rất cao, gọi dư ⇒ <code>NDB04022</code> · chia xong còn cộng trừ / tìm x ⇒ <code>NDB04006</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(2x^3+9x^2+15x+9):(2x+3)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB04006</b> · Rút gọn, tìm x với biểu thức có phép chia đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức có thương (đa thức : đơn thức hoặc : đa thức) cộng trừ với biểu thức khác ⇒ chia trước rồi thu gọn / tính giá trị / tìm x.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(4x^3-2x^2+3x):2x-(x-1)(2x-3)=1$</div>
+
+<h4>Đa thức một biến › Bài toán thực tế dùng đa thức</h4>
+<div class="li" style="margin-left:0px">• <b>NDB04007</b> · Lập đa thức biểu thị đại lượng rồi thu gọn, tính</div>
+<div class="li" style="margin-left:18px">• Nhận: tình huống thực tế, đề gọi "đa thức" / đòi "thu gọn", hoặc phải nhân hai biểu thức chứa chữ (diện tích $x(x+2)$, vườn trừ ao); rồi thay số.</div>
+<div class="li" style="margin-left:18px">• Khác: biểu thức dùng ngay, đề gọi "biểu thức" ⇒ <code>NDB03980</code> (C#4) · biết diện tích / thể tích, tìm kích thước ⇒ <code>NDB04008</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Vườn rộng $x$ m, dài hơn rộng 2 m, ao nhỏ hơn vườn 30 m²: a) đa thức thu gọn biểu thị diện tích ao; b) $x=8$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB04008</b> · Tìm kích thước bằng phép chia đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: biết diện tích / thể tích và các kích thước khác (đa thức) ⇒ kích thước cần tìm = phép chia đa thức.</div>
+<div class="li" style="margin-left:18px">• Mẫu: HCN diện tích $(4x^2+4x-3)$ cm², rộng $(2x-1)$ cm. Tính chiều dài.</div>
+
+<h4>Các bài toán nâng cao về đa thức một biến › Xác định hệ số của đa thức</h4>
+<div class="li" style="margin-left:0px">• <b>NDB04009</b> · Tìm hệ số khi biết giá trị của đa thức tại một số điểm</div>
+<div class="li" style="margin-left:18px">• Nhận: $f(x)=ax^2+bx+c$, cho các giá trị $f(0)=2$, $f(1)=7$… (đều KHÁC 0) ⇒ lập đẳng thức tìm hệ số; có thể hỏi tiếp $f(2026)$ / "$x=3$ có là nghiệm" (ý phụ).</div>
+<div class="li" style="margin-left:18px">• Khác: có ít nhất một điều kiện là nghiệm ($f(a)=0$ hoặc lời "nhận $a$ làm nghiệm") ⇒ <code>NDB04010</code> (đề xuất, C#6) · có hệ thức hàm $f(x)-f(x-1)=x$ ⇒ <code>NDB04018</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $M(x)$ bậc hai, $M(0)=12$, $M(1)=6$, $M(2)=2$. $x=3$ có là nghiệm không?</div>
+<div class="li" style="margin-left:0px">• <b>NDB04010</b> · Tìm hệ số khi biết nghiệm của đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: đề cho nghiệm ("nhận 0 và $-2$ làm nghiệm", $f(-2)=f(2)=0$) ± điều kiện thêm ($a-c=5$) ⇒ tìm hệ số hoặc chứng minh quan hệ hệ số ($a$, $c$ đối nhau).</div>
+<div class="li" style="margin-left:18px">• Khác: điều kiện là "chia hết cho $x-a$" ⇒ <code>NDB04012</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $f(x)=x^2+ax+b+1$ nhận $0$ và $-2$ làm nghiệm. Tìm $a$, $b$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB04011</b> · Tìm hệ số để hai đa thức bằng nhau</div>
+<div class="li" style="margin-left:18px">• Nhận: tìm $a,b,c$ để $f(x)=g(x)$ với mọi $x$ ⇒ thu gọn hai bên, đồng nhất hệ số cùng bậc.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $f=ax^3+4x(x^2-1)+8$, $g=x^3+4x(bx-1)+c-3$. Tìm $a,b,c$ để $f=g$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB04012</b> · Tìm hệ số để chia hết hoặc có số dư cho trước</div>
+<div class="li" style="margin-left:18px">• Nhận: đa thức có tham số chia hết cho / chia dư $r$ khi chia cho $x-a$ hoặc đa thức bậc 2 ⇒ đặt tính chia giữ tham số, cho dư bằng yêu cầu.</div>
+<div class="li" style="margin-left:18px">• Khác: chia cho $x^2-1$ đa thức bậc rất cao không tham số ⇒ <code>NDB04022</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $a,b$ để $x^3-ax^2+2x+b$ chia hết cho $x^2-x-2$.</div>
+
+<h4>Các bài toán nâng cao về đa thức một biến › Giá trị của đa thức</h4>
+<div class="li" style="margin-left:0px">• <b>NDB04013</b> · Tính giá trị đa thức có hệ số theo quy luật</div>
+<div class="li" style="margin-left:18px">• Nhận: hệ số kề $x$ ($2015=x+1$ khi $x=2014$), số mũ rất lớn, $x$ cho qua điều kiện ($x+5=0$), hoặc tích $(x^2-1)(x^2-2)\ldots$ có một thừa số bằng 0.</div>
+<div class="li" style="margin-left:18px">• Khác: thay số thường ⇒ <code>NDB03989</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính $A(x)=x^{15}+5x^{14}+3x^3-24$ biết $x+5=0$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB04014</b> · Chứng minh tích hai giá trị không âm (không dương) từ quan hệ hệ số</div>
+<div class="li" style="margin-left:18px">• Nhận: cho quan hệ hệ số ($7a+b=0$, $5a+b+2c=0$) ⇒ hai giá trị bằng / đối nhau ⇒ tích $\ge0$ / $\le0$.</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ TÍNH một giá trị từ quan hệ hệ số ("tính $A(-1)$ biết $a-b=12-c$", T1070000003374) ⇒ trống <code>THIẾU DẠNG</code> (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $F(x)=ax^2+bx+c$, $7a+b=0$. Chứng minh $F(10)\cdot F(-3)\ge0$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB04015</b> · Tính hệ số tự do, tổng các hệ số của đa thức</div>
+<div class="li" style="margin-left:18px">• Nhận: hệ số tự do $=f(0)$, tổng các hệ số $=f(1)$, tổng hệ số bậc chẵn $=\frac{f(1)+f(-1)}2$ — đa thức dạng tích / chưa khai triển / chưa biết.</div>
+<div class="li" style="margin-left:18px">• Khác: đa thức đã thu gọn, đọc thẳng hệ số tự do ⇒ <code>NDB03988</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $f(x)=(x+2)^2(x^4-x^3-4x^2+3)$. Tính hệ số tự do và tổng hệ số bậc chẵn.</div>
+<div class="li" style="margin-left:0px">• <b>NDB04016</b> · Chứng minh đa thức luôn dương (luôn âm) với mọi x</div>
+<div class="li" style="margin-left:18px">• Nhận: lệnh "luôn dương / luôn âm với mọi $x$", thường sau khi lập, thu gọn ($Q(x)-x$) ⇒ lũy thừa chẵn ± số dương.</div>
+<div class="li" style="margin-left:18px">• Khác: lệnh "không có nghiệm" ⇒ <code>NDB03994</code> (C#10).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $Q(x)=6-2x+x^4-2x^2+3x+2x^2$. Chứng minh $Q(x)-x$ luôn dương.</div>
+
+<h4>Các bài toán nâng cao về đa thức một biến › Đa thức thoả mãn một hệ thức</h4>
+<div class="li" style="margin-left:0px">• <b>NDB04017</b> · Chứng minh đa thức có ít nhất k nghiệm</div>
+<div class="li" style="margin-left:18px">• Nhận: hệ thức đúng với mọi $x$ ($x\cdot f(x+1)=(x+2)\cdot f(x)$) ⇒ chọn $x$ làm một vế bằng 0, chỉ ra các nghiệm.</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi xác định $f$ ⇒ <code>NDB04018</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(x^2-1)f(x+1)=x\cdot f(x-3)$. Chứng minh $f$ có ít nhất 3 nghiệm.</div>
+<div class="li" style="margin-left:0px">• <b>NDB04018</b> · Xác định đa thức từ hệ thức cho trước</div>
+<div class="li" style="margin-left:18px">• Nhận: tìm $f$ (thường bậc hai) từ hệ thức $f(x)-f(x-1)=x$, $4P(x)-P(2x-1)=6x-6$; có thể áp dụng tính tổng.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $f$ bậc hai sao cho $f(x)-f(x-1)=x$; tính $1+2+\ldots+n$.</div>
+
+<h4>Các bài toán nâng cao về đa thức một biến › Đa thức và tính chia hết</h4>
+<div class="li" style="margin-left:0px">• <b>NDB04019</b> · Chứng minh giá trị đa thức nguyên / chia hết với mọi x nguyên</div>
+<div class="li" style="margin-left:18px">• Nhận: $f(x)=ax^2+bx+c$, biết $f(-1)$, $f(0)$, $f(1)$ chia hết cho 3 / nguyên ⇒ $f(x)$ như vậy với mọi $x$ nguyên.</div>
+<div class="li" style="margin-left:18px">• Khác: đa thức hệ số nguyên bậc tuỳ ý, dùng $P(a)-P(b)\ \vdots\ a-b$ ⇒ <code>NDB04020</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $f(-1),f(0),f(1)$ nguyên. Chứng minh $f(x)$ nguyên với mọi $x$ nguyên.</div>
+<div class="li" style="margin-left:0px">• <b>NDB04020</b> · Đa thức hệ số nguyên: P(a) − P(b) chia hết cho a − b</div>
+<div class="li" style="margin-left:18px">• Nhận: hệ số nguyên; "không thể đồng thời $F(7)=73$, $F(3)=58$"; "$P(0)=P(1)=2$, $P(7)$ không chính phương" ⇒ xét hiệu hai giá trị.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $F(x)=ax^3+2bx^2+3cx+4d$ hệ số nguyên. Chứng minh không thể đồng thời $F(7)=73$, $F(3)=58$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB04021</b> · Tìm số nguyên để giá trị đa thức này chia hết cho giá trị đa thức kia</div>
+<div class="li" style="margin-left:18px">• Nhận: tìm $x$ (hay $n$) nguyên để $M(x)$ chia hết cho $N(x)$ ⇒ chia có dư, dư chia hết cho $N(x)$, xét ước.</div>
+<div class="li" style="margin-left:18px">• Khác: phân thức tử, mẫu bậc nhất ⇒ NCD00151 <code>NDB01344</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $n$ nguyên để $10n^2+n-10$ chia hết cho $n-1$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB04022</b> · Tìm đa thức dư của đa thức bậc rất cao</div>
+<div class="li" style="margin-left:18px">• Nhận: đa thức số mũ rất lớn chia cho $x^2-1$ (hoặc tương tự) ⇒ gọi dư $ax+b$, thay $x=\pm1$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dư của $x^{2026}+x^{2025}+\ldots+x+1$ khi chia cho $x^2-1$.</div>
+
+</div></details></section><section class="cd"><h2>Biến cố và xác suất (NCD00287)</h2>
+<h3>Ranh giới đề xuất (3)</h3><div class="q" data-k="NCD00287-C1" data-nhan="NCD00287 · C1 · Xác suất của biến cố chắc chắn / không thể khi gieo xúc xắc, chọn số, rút thẻ"><div class="t"><b>C1. Xác suất của biến cố chắc chắn / không thể khi gieo xúc xắc, chọn số, rút thẻ</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>04030</code> vs <code>04031</code>/<code>04032</code>/<code>04033</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>Mọi biến cố được hỏi đều có xác suất 0 hoặc 1 ⇒ <code>04030</code>; có biến cố xác suất giữa 0 và 1 ⇒ dạng theo tình huống</b><br><span class="lab">Vì sao:</span> Mô tả 04030 lấy đúng ví dụ xúc xắc ("không vượt quá 6") và chọn số; áp máy móc "dạng sau thắng" thì 04030 gần như rỗng<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ)</span></div>
+<div class="o"><label><input type="radio" name="NCD00287-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00287-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00287-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00287-C2" data-nhan="NCD00287 · C2 · Chọn số trong dải dài, biến cố chia hết / bội"><div class="t"><b>C2. Chọn số trong dải dài, biến cố chia hết / bội</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>04032</code> vs <code>04035</code><br><span class="lab">Đề xuất:</span> <b>Đếm bội bằng $m\cdot k$ / BCNN, không liệt kê hết ⇒ <code>04035</code>; tính chất liệt kê được (nguyên tố, ước, chính phương, khoảng) ⇒ <code>04032</code></b><br><span class="lab">Vì sao:</span> Ví dụ 04032 (52 thẻ, khoảng 20…44) và 04035 (bội của 15 trong số có hai chữ số) chỉ khác ở khâu đếm bội<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ)</span></div>
+<div class="o"><label><input type="radio" name="NCD00287-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00287-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00287-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00287-C3" data-nhan="NCD00287 · C3 · Tung đồng xu hai lần, rút mỗi hộp một thẻ — tính xác suất"><div class="t"><b>C3. Tung đồng xu hai lần, rút mỗi hộp một thẻ — tính xác suất</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>04037</code> vs <code>04038</code><br><span class="lab">Đề xuất:</span> <b>Cặp có thứ tự ⇒ <code>04037</code></b><br><span class="lab">Vì sao:</span> Tên 04037 chỉ nêu xúc xắc; 04038 ghi rõ "không kể thứ tự". Lý thuyết 04029 đã coi $SN \ne NS$, rút mỗi hộp một thẻ như gieo hai lần<br><span class="lab">Câu chứng:</span> <span class="m">—</span></div>
+<div class="o"><label><input type="radio" name="NCD00287-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00287-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00287-C3" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (0)</h3><p class="m">Không có kiểu bài thiếu dạng.</p>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: có phép thử ngẫu nhiên (gieo xúc xắc, tung đồng xu, rút thẻ, lấy bi / bóng, chọn ngẫu nhiên số / người / đồ vật, viết ngẫu nhiên một số) và đề hỏi: kết quả có thể, kết quả thuận lợi, loại biến cố (chắc chắn / không thể / ngẫu nhiên), xác suất (cả xác suất thực nghiệm, xác suất cho bằng %).</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Bảng thống kê / biểu đồ mà đề chỉ hỏi đọc số, tỉ lệ phần trăm, so sánh, lập bảng — không có "chọn ngẫu nhiên", không hỏi xác suất ⇒ NCD00151 <code>NDB01349</code>.</div>
+
+</div></details>
+<details><summary>Sổ 17 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 04023 · 04024 · 04025 · 04026 · 04027 · 04028 · 04029 · 04030 · 04031 · 04032 · 04033 · 04034 · 04035 · 04036 · 04037 · 04038 · 04039.</p>
+<p>Bài nhiều ý theo chuỗi (a: kết quả có thể → b: kết quả thuận lợi → c: xác suất) ⇒ dạng của ý XA NHẤT trong chuỗi (luật chung #6): có ý tính xác suất ⇒ dạng xác suất theo tình huống; chỉ tới kết quả thuận lợi ⇒ <code>NDB04025</code>/<code>04026</code>.</p>
+
+<h4>Kết quả có thể và kết quả thuận lợi</h4>
+<div class="li" style="margin-left:0px">• <b>NDB04023</b> · Liệt kê các kết quả có thể xảy ra</div>
+<div class="li" style="margin-left:18px">• Nhận: viết tập hợp các kết quả có thể (số trên thẻ, số chấm, MÀU của vật). Gồm trắc nghiệm chọn tập hợp đúng.</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi mấy kết quả / số phần tử ⇒ <code>NDB04024</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Túi 1 bóng đỏ, 2 xanh, 3 vàng; viết tập hợp kết quả có thể về màu</div>
+<div class="li" style="margin-left:0px">• <b>NDB04024</b> · Đếm số kết quả có thể xảy ra</div>
+<div class="li" style="margin-left:18px">• Nhận: "có thể xảy ra mấy kết quả", "số phần tử của tập hợp các kết quả có thể" (đếm màu khác nhau; số tự nhiên trong khoảng: $(b-a):1+1$).</div>
+<div class="li" style="margin-left:18px">• Khác: đếm kết quả THUẬN LỢI ⇒ <code>NDB04026</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Viết ngẫu nhiên số tự nhiên có hai chữ số lớn hơn 40; tập kết quả có thể có bao nhiêu phần tử?</div>
+<div class="li" style="margin-left:0px">• <b>NDB04025</b> · Nêu các kết quả thuận lợi cho biến cố</div>
+<div class="li" style="margin-left:18px">• Nhận: nêu / viết tập hợp các kết quả thuận lợi cho một biến cố (số nguyên tố, nhỏ hơn 5, lập phương…).</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi SỐ kết quả thuận lợi ⇒ <code>NDB04026</code> · có tính xác suất ⇒ dạng xác suất.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Gieo xúc xắc; nêu các kết quả thuận lợi cho "số chấm nhỏ hơn 5"</div>
+<div class="li" style="margin-left:0px">• <b>NDB04026</b> · Đếm số kết quả thuận lợi cho biến cố</div>
+<div class="li" style="margin-left:18px">• Nhận: hỏi CÓ BAO NHIÊU kết quả thuận lợi; đáp số là số tự nhiên, không phải phân số.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chọn một số trong 7; 8; 26; 101. Số kết quả thuận lợi cho "chia hết cho 4"?</div>
+
+<h4>Biến cố chắc chắn, không thể, ngẫu nhiên</h4>
+<div class="li" style="margin-left:0px">• <b>NDB04027</b> · Phân loại biến cố trong trò chơi một lần thực hiện</div>
+<div class="li" style="margin-left:18px">• Nhận: MỘT lần gieo xúc xắc / rút thẻ / chọn một số trong tập ⇒ biến cố nào chắc chắn, không thể, ngẫu nhiên (điền từ, chọn phương án).</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi XÁC SUẤT của biến cố đó ⇒ <code>NDB04030</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chọn một số trong $\{2;3;5;6;7;8;10\}$; "số chính phương" là biến cố gì?</div>
+<div class="li" style="margin-left:0px">• <b>NDB04028</b> · Phân loại biến cố trong tình huống đời sống</div>
+<div class="li" style="margin-left:18px">• Nhận: sự kiện đời sống / tự nhiên (thời tiết ngày mai, Mặt Trời mọc, nước sôi ở 100 độ, tháng hai có 31 ngày) ⇒ loại biến cố. Câu chọn phương án trộn đời sống với xúc xắc, đồng xu: quyết theo phương án là đáp án (luật A3).</div>
+<div class="li" style="margin-left:18px">• Mẫu: "Ngày mai có mưa rào ở Phú Thọ" là biến cố gì?</div>
+<div class="li" style="margin-left:0px">• <b>NDB04029</b> · Phân loại biến cố khi thực hiện hai lần hoặc chọn hai đối tượng</div>
+<div class="li" style="margin-left:18px">• Nhận: gieo hai xúc xắc / hai lần, tung đồng xu nhiều lần, rút mỗi hộp một thẻ ⇒ loại biến cố về tổng, chênh lệch, số lần xuất hiện một mặt.</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi xác suất ⇒ <code>NDB04037</code>/<code>04038</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Gieo xúc xắc 2 lần; "tổng số chấm nhỏ hơn 13" là biến cố gì?</div>
+
+<h4>Tính xác suất, một lần thực hiện</h4>
+<div class="li" style="margin-left:0px">• <b>NDB04030</b> · Xác suất của biến cố chắc chắn, biến cố không thể</div>
+<div class="li" style="margin-left:18px">• Nhận: hỏi xác suất mà MỌI biến cố được hỏi đều chắc chắn (⇒ 1) hoặc không thể (⇒ 0), ở bất kỳ tình huống nào (xúc xắc, chọn số, lấy ≥ 4 bi khi chỉ có 3 bi vàng) — mô tả ghi ví dụ cả xúc xắc lẫn chọn số (đề xuất, C#1).</div>
+<div class="li" style="margin-left:18px">• Khác: có ít nhất một biến cố có xác suất thực sự giữa 0 và 1 ⇒ dạng theo tình huống (<code>04031</code>…<code>04035</code>).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chọn một số trong 5; 12; 28; 35. Xác suất chọn được số chia hết cho 9?</div>
+<div class="li" style="margin-left:0px">• <b>NDB04031</b> · Tính xác suất khi gieo một xúc xắc, tung một đồng xu</div>
+<div class="li" style="margin-left:18px">• Nhận: MỘT xúc xắc (mẫu 6) hoặc MỘT đồng xu (1/2), biến cố về số chấm (lẻ, nguyên tố, lớn hơn 4, ước của 5…).</div>
+<div class="li" style="margin-left:18px">• Khác: gieo hai lần / hai xúc xắc ⇒ <code>NDB04037</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Gieo xúc xắc; xác suất số chấm là số chẵn</div>
+<div class="li" style="margin-left:0px">• <b>NDB04032</b> · Tính xác suất khi rút thẻ, chọn số</div>
+<div class="li" style="margin-left:18px">• Nhận: hộp thẻ / bi / bóng ĐÁNH SỐ, chọn một số trong tập cho sẵn ⇒ đếm số thoả tính chất số học (nguyên tố, ước, bội, chính phương, khoảng). Gặp nhiều nhất; gồm bài nhiều ý a) tập kết quả, b) xác suất.</div>
+<div class="li" style="margin-left:18px">• Khác: vật phân theo MÀU / người theo nhóm ⇒ <code>NDB04033</code> · phải đếm bội bằng quy luật $m\cdot k$ / BCNN trên dải số dài ⇒ <code>NDB04035</code> (C#2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hộp 52 thẻ số 1…52; xác suất rút được số chính phương</div>
+<div class="li" style="margin-left:0px">• <b>NDB04033</b> · Tính xác suất khi lấy một vật, chọn một người theo nhóm</div>
+<div class="li" style="margin-left:18px">• Nhận: hộp có nhiều loại vật theo màu / loại (3 bi đỏ, 6 bi xanh), nhóm người (6 nam, 5 nữ), học sinh các khối ⇒ số lượng loại cần tìm / tổng số; đề cho số liệu bằng lời.</div>
+<div class="li" style="margin-left:18px">• Khác: số lượng cho dưới dạng BẢNG / biểu đồ ⇒ <code>NDB04034</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tổ có 6 nam, 5 nữ; chọn ngẫu nhiên 1 bạn, xác suất chọn được bạn nữ</div>
+<div class="li" style="margin-left:0px">• <b>NDB04034</b> · Tính xác suất từ bảng thống kê, biểu đồ</div>
+<div class="li" style="margin-left:18px">• Nhận: bảng / biểu đồ cho SỐ LƯỢNG từng loại; chọn ngẫu nhiên MỘT đối tượng, tính xác suất (đáp án có thể ở dạng số thập phân).</div>
+<div class="li" style="margin-left:18px">• Khác: bảng ghi số LẦN xuất hiện qua nhiều lần thử ⇒ <code>NDB04039</code> · không hỏi xác suất ⇒ NCD00151 <code>NDB01349</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Ngăn kéo: xanh 8, đỏ 7, hồng 10, tím 15; xác suất chọn bút tím</div>
+<div class="li" style="margin-left:0px">• <b>NDB04035</b> · Tính xác suất với tập số lớn, phải đếm bằng quy luật</div>
+<div class="li" style="margin-left:18px">• Nhận: viết ngẫu nhiên một số tự nhiên trong dải dài ("có hai chữ số", "không vượt quá 2025") và biến cố là chia hết / bội (của một số hay nhiều số — BCNN); đếm bội bằng $m\cdot k$, không liệt kê hết (C#2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Viết ngẫu nhiên số tự nhiên có hai chữ số; xác suất số đó là bội của 15</div>
+<div class="li" style="margin-left:0px">• <b>NDB04036</b> · Tính xác suất còn lại khi biết các xác suất khác</div>
+<div class="li" style="margin-left:18px">• Nhận: các kết quả loại trừ nhau, đủ (thắng / thua / hoà), biết các xác suất (thường %) ⇒ xác suất còn lại $=100\%-\ldots$; gồm so sánh khả năng hai đội ("$A$ thua là $B$ thắng").</div>
+<div class="li" style="margin-left:18px">• Mẫu: Thắng 65 %, thua 30 %; xác suất hoà?</div>
+
+<h4>Xác suất khi thực hiện hai lần hoặc chọn hai đối tượng (nâng cao)</h4>
+<div class="li" style="margin-left:0px">• <b>NDB04037</b> · Gieo hai xúc xắc (hoặc gieo hai lần): tổng, tích, hiệu số chấm</div>
+<div class="li" style="margin-left:18px">• Nhận: kết quả là CẶP CÓ THỨ TỰ $(a;b)$: gieo hai lần, hai bạn mỗi người gieo một xúc xắc; 36 cặp; biến cố về tổng, tích, hiệu, "hơn nhau đúng 3". Gồm tung đồng xu hai lần, rút mỗi hộp một thẻ (đề xuất, C#3).</div>
+<div class="li" style="margin-left:18px">• Khác: lấy ĐỒNG THỜI hai đối tượng từ một nhóm (không thứ tự) ⇒ <code>NDB04038</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Gieo xúc xắc hai lần; xác suất tổng số chấm bằng 11</div>
+<div class="li" style="margin-left:0px">• <b>NDB04038</b> · Rút, chọn đồng thời hai đối tượng</div>
+<div class="li" style="margin-left:18px">• Nhận: lấy / chọn cùng lúc hai đối tượng trong một nhóm (hai thẻ, hai thanh gỗ, hai bạn trong 4 nữ 3 nam); liệt kê cặp KHÔNG kể thứ tự.</div>
+<div class="li" style="margin-left:18px">• Mẫu: 4 nữ, 3 nam; chọn ngẫu nhiên hai bạn, xác suất cả hai là nữ</div>
+<div class="li" style="margin-left:0px">• <b>NDB04039</b> · Xác suất thực nghiệm từ số lần thử</div>
+<div class="li" style="margin-left:18px">• Nhận: ĐÃ thực hiện phép thử nhiều lần, biết số lần biến cố xảy ra (lời hoặc bảng kết quả các lần thử) ⇒ số lần xảy ra / tổng số lần thử.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Gieo xúc xắc 10 lần, mặt 4 chấm xuất hiện 3 lần; xác suất thực nghiệm?</div>
+
+</div></details></section></main>
+<div class="bar"><b id="dem"></b><button id="sao">Sao chép câu trả lời</button><textarea id="kq" readonly placeholder="Bấm Sao chép — nội dung hiện ở đây"></textarea></div>
+<script>
+const K='so-phan-dang-k7';let s={};try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const luu=()=>{try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}};
+const ve=()=>{let n=0;document.querySelectorAll('.q').forEach(q=>{const k=q.dataset.k,ok=!!(s[k]&&s[k].c);q.classList.toggle('xong',ok);if(ok)n++});document.getElementById('dem').textContent=n+' / 64 mục đã chọn'};
+document.querySelectorAll('input[type=radio]').forEach(r=>{if(s[r.name]&&s[r.name].c===r.value)r.checked=true;r.onchange=()=>{(s[r.name]=s[r.name]||{}).c=r.value;luu();ve()}});
+document.querySelectorAll('.gc').forEach(g=>{const k=g.dataset.g;if(s[k]&&s[k].g)g.value=s[k].g;g.oninput=()=>{(s[k]=s[k]||{}).g=g.value;luu()}});
+document.getElementById('sao').onclick=()=>{const t=[...document.querySelectorAll('.q')].filter(q=>s[q.dataset.k]&&(s[q.dataset.k].c||s[q.dataset.k].g)).map(q=>{const v=s[q.dataset.k];return q.dataset.nhan+' → '+(v.c||'—')+(v.g?' · '+v.g:'')}).join('\n');const a=document.getElementById('kq');a.value=t||'(chưa chọn mục nào)';a.select();try{navigator.clipboard.writeText(a.value)}catch(e){}};
+ve();
+</script></body></html>

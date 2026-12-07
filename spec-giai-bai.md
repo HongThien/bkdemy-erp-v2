@@ -47,8 +47,16 @@
 
 ## A3. Phân dạng (làm trước khi giải)
 
-- Đọc **đủ** mô tả + lý thuyết + ví dụ của từng dạng ứng viên rồi mới gán (Thùy 02/11). Chỉ đọc tên dạng mà gán = sai luật.
-- Truy vấn bản đồ **ngay đầu batch**, không dùng danh sách lấy từ phiên trước (13/09: bản đồ đổi giữa chừng làm ~60 câu lệch dạng).
+- **Phân dạng đọc SỔ PHÂN DẠNG, không đọc nguyên văn bản đồ (Thùy 07/12)** — thay luật "đọc đủ mô tả + lý thuyết + ví dụ mọi dạng ứng viên" (02/11). Sổ = bản đồ đã đọc trọn MỘT lần, tóm lại dấu hiệu nhận biết + ranh giới, Thùy duyệt; ở `kho-rules/dai/so-phan-dang/k<khối>/<NCD>.md` (mỗi chủ đề một sổ). Làm **hai bước**:
+  (1) **gán CHỦ ĐỀ** — đọc mục A của mọi sổ trong khối (ghép sẵn: `chu-de.md` của lượt);
+  (2) **gán DẠNG** — đọc trọn MỘT sổ của chủ đề vừa gán (mục A–D). Câu hoá ra không thuộc chủ đề ⇒ để trống `KHÔNG THUỘC CHỦ ĐỀ: <NCD đúng>` rồi xếp lại ở sổ đúng.
+  Chỉ khi GIẢI mới đọc nguyên văn bản đồ, và chỉ của đúng dạng đã gán (`_nguon/<NCD>.md`, mục `### NDB…`). Chỉ đọc TÊN dạng mà gán = sai luật (sổ có dấu hiệu "Nhận / Khác" cho từng dạng).
+  **Sổ phải khớp bản đồ:** đầu sổ có vân tay bản đồ; `node scripts/kho/so-phan-dang/kiem.mjs <khối>` báo sổ cũ (bản đồ đã sửa) ⇒ viết lại sổ chủ đề đó TRƯỚC khi phân dạng. Khối chưa có sổ ⇒ viết sổ trước (quy trình: `spec-ban-do-toan.md` §3.4b). Luật trong mục C của sổ (Thùy đã chốt) đứng ngang luật ở mục này.
+- **Theo CÁCH GIẢI, không theo chữ trong đề** (Thùy 07/12): chủ đề và dạng do khâu quyết định của lời giải quyết — "tìm x" hay "giải phương trình", "tính" hay "rút gọn" không đổi dạng. Một kiểu bài đi qua nhiều chủ đề (vd tìm x ở đa thức · hằng đẳng thức · phân tích nhân tử · phương trình) ⇒ mục A của các sổ chia theo cách giải.
+  - **Phương pháp tạo ra kết quả chính ĐẦU TIÊN quyết dạng**; bước sau chỉ làm gọn thêm (vd phân tích tiếp ngoặc còn lại bằng một hằng đẳng thức hiển nhiên) không đổi dạng.
+  - **Lệnh là TÊN KỸ NĂNG thì lệnh quyết** khi hai chủ đề cùng làm được: "phân tích thành nhân tử" ⇒ chủ đề Phân tích nhân tử, kể cả khi chỉ dùng một hằng đẳng thức; "viết dưới dạng tích / bình phương" ⇒ chủ đề Hằng đẳng thức.
+  - **Không áp "dạng sau thắng" xuyên chủ đề** — giữa hai chủ đề thì quyết bằng mục A của sổ.
+  - **Mô tả thắng ví dụ**: ví dụ bản đồ lệch mô tả ⇒ theo mô tả, báo vào mục C của sổ.
 - Xếp theo **KIỂU BÀI**: đề cho gì, hỏi gì, giải bằng phương pháp gì — đối chiếu mô tả + ví dụ của dạng. Không xếp theo từ khoá bề mặt. Đọc kỹ dòng **"Lưu ý"** trong mô tả dạng (ranh giới Thùy ghi ở đó).
 - **Dạng sau thắng** (Thùy 22–23/10): câu hợp hai dạng / hai nhóm ⇒ xếp vào dạng đứng SAU trong bản đồ, **vẫn mức `cao`** (không hạ `vua` chỉ vì hai dạng cùng hợp). Ngoại lệ duy nhất: nguồn ghi rõ dạng.
 - **Câu nhiều cách giải**: chỉ cần MỘT cách giải thuộc một dạng là câu vào được dạng đó; hai dạng cùng có cách hợp lệ ⇒ dạng sau thắng.
@@ -2351,8 +2359,8 @@ Luồng một phiên tự giải – tự kiểm – tự ghi (`auto-giai-schedu
 |---|---|---|---|
 | 1 | **Chuẩn bị** — chép file về thư mục làm việc, bóc câu (Word: máy đọc thẳng · PDF: máy gõ + ảnh trang) | máy + điều phối | danh sách đề, số câu, cảnh báo bóc |
 | 2 | **Đo trùng kho** trước khi giải | máy | câu / đề trùng bị loại khỏi lượt giải |
-| 3 | **Nạp luật** — một lần cho cả batch: Phần A + mục khối (Phần B) + bản đồ của khối (dạng · mô tả · lý thuyết · ví dụ) | trạm soạn | mã phiên bản luật ghi ở đầu tệp soạn |
-| 4 | **Phân dạng** từng câu (§A3) | Sonnet | dạng + mức chắc + lý do, hoặc để trống |
+| 3 | **Nạp luật** — một lần cho cả batch: Phần A + mục khối (Phần B) + **sổ phân dạng của khối** (`kho-rules/dai/so-phan-dang/k<khối>/`: mục A mọi sổ + sổ các chủ đề có câu — KHÔNG nạp nguyên văn bản đồ, Thùy 07/12) | trạm soạn | mã phiên bản luật ghi ở đầu tệp soạn |
+| 4 | **Phân dạng** từng câu (§A3): chủ đề trước, dạng sau, theo sổ; rồi mới đọc lý thuyết của ĐÚNG dạng đã gán (`_nguon/<NCD>.md`) để giải | Sonnet | dạng + mức chắc + lý do, hoặc để trống |
 | 5 | **Giải** theo lý thuyết của dạng (§A4–A8), thử đáp số bằng script | Sonnet | tệp soạn |
 | 6 | **Kiểm** — máy so nhân chứng; Opus giải mù phần của mình rồi soát (§C5) | máy + Opus | biên bản kiểm từng câu |
 | 7 | **Cổng + xếp làn** (§C6) | máy | 🟢 vào kho · 🟡 hàng duyệt |
@@ -2585,6 +2593,7 @@ Dùng khi Thùy (hoặc trưởng khối) đưa một hoặc vài bài và **ch�
 | 18/11 | Thùy: tự vào kho theo mức tự tin phân dạng · clone tự duyệt · chỉ trưởng khối đúng khối duyệt · báo sai Claude tự xử · chưa quét kho hàng loạt · cần quy trình rà đáp án kho | §C6, §C7, E1, E2, E4 |
 | 20/11 | Thùy xác nhận 3 điểm rà luật 18/11: **(1) chấp nhận hậu kiểm** thay nhân chứng đáp số — vì người dùng luôn nhìn thấy câu, chỉ cần có **chỗ báo câu sai ở mọi nơi người dùng thấy câu** (hiện chỉ HS báo được, trong bài test — `src/lib/baoloi_cau.ts`; kho / builder / bản in chưa có nút báo cho nhân sự) · (2) Phần D phải có dòng cho mỗi câu bị báo sai · (3) hai đường xử câu sai (báo sai: Claude sửa tại chỗ · quét/rà: chỉ đánh dấu) giữ nguyên | E1, §C10 mục 15 |
 | 21/11 | Thùy duyệt phương án hoàn thiện: **(1)** lô CLC coi như đã duyệt mẫu (§C9) · **(2)** DB: lô mẫu `kho_lo_mau` + khoá người duyệt = trưởng khối đúng khối (mig 202611210813) · **(3)** báo sai MỌI câu trong kho, 5 loại, trưởng khối sửa/xoá phải báo trước, nối luồng `kho_nhan_xet` của Claude + sổ Phần D (mig 202611210816/0818/0821; `bao-sai.mjs`) · **(4)** công cụ đo tỉ lệ lọt `do-lot.mjs` (mig 202611210824) · **(5)** dọn spec: bảng ĐƯỜNG VÀO KHO (§C6), §C10 | §C6, §C7, §C9, §C10, E1 |
+| 07/12 | Thùy: phân dạng đọc **sổ phân dạng** (bản đồ đọc trọn một lần, tóm dấu hiệu + ranh giới), làm hai bước chủ đề → dạng; luật "theo cách giải" (K8 cuối kì I: mức cao 82 % → kiểm mù 80/80) | §A3 · §C2 trạm 3–4 · `spec-ban-do-toan.md` §3.4b |
 
 ## E4. Rà lại đáp án kho — CHƯA THIẾT KẾ (Thùy 18/11)
 
