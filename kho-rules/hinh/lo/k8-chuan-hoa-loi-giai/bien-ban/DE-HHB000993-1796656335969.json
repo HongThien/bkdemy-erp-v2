@@ -1,0 +1,14 @@
+[
+ {
+  "ma_cau": "HHC015558",
+  "noi_dung": "Cho hình vuông $ABCD$, trên cạnh $BC$ lấy $M$ ($MB<MC$). Từ $A$ kẻ $Ax$ vuông góc $AM$ cắt đường thẳng $CD$ tại $N$.\na) Chứng minh $AN=AM$.\nb) $BD$ cắt $MN$ tại $Q$. $AQ$ cắt $DC$ tại $K$. Chứng minh $\\dfrac{DK}{DC}=\\dfrac{DQ}{QB}$.\nc) Lấy điểm $P$ thuộc $BD$ sao cho $PM$ vuông góc $BC$. Chứng minh tứ giác $NDMP$ là hình bình hành.\nd) Đường thẳng $MP$ cắt $AC$ tại $S$. Từ $M$ kẻ đường thẳng song song với $AK$ cắt đường thẳng $AC$ tại $J$. $MN$ giao với $AC$ tại $E$, $MK$ giao với $AC$ tại $H$. Chứng minh: $ES \\cdot JS=EH \\cdot JH$",
+  "cau_hoi_y": null,
+  "da_biet": null
+ },
+ {
+  "ma_cau": "HHC017387",
+  "noi_dung": "Cho hình vuông $ABCD$, trên cạnh $BC$ lấy $M$ ($MB<MC$). Từ $A$ kẻ $Ax$ vuông góc $AM$ cắt đường thẳng $CD$ tại $N$.\n$BD$ cắt $MN$ tại $Q$. $AQ$ cắt $DC$ tại $K$.\nLấy điểm $P$ thuộc $BD$ sao cho $PM$ vuông góc $BC$.\nĐường thẳng $MP$ cắt $AC$ tại $S$. Từ $M$ kẻ đường thẳng song song với $AK$ cắt đường thẳng $AC$ tại $J$. $MN$ giao với $AC$ tại $E$, $MK$ giao với $AC$ tại $H$. Chứng minh: $ES \\cdot JS=EH \\cdot JH$",
+  "cau_hoi_y": "Đường thẳng $MP$ cắt $AC$ tại $S$. Từ $M$ kẻ đường thẳng song song với $AK$ cắt đường thẳng $AC$ tại $J$. $MN$ giao với $AC$ tại $E$, $MK$ giao với $AC$ tại $H$. Chứng minh: $ES \\cdot JS=EH \\cdot JH$",
+  "da_biet": "$BD$ cắt $MN$ tại $Q$. $AQ$ cắt $DC$ tại $K$.\nLấy điểm $P$ thuộc $BD$ sao cho $PM$ vuông góc $BC$."
+ }
+]

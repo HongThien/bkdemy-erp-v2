@@ -83420,3 +83420,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Bản đồ cần dọn (chỉ ghi, không sửa):** NCD00096 ↔ NCD00099 chồng nhau ở nhiều dạng (02545/00873, 02553/00854, GPS 02555/02566); NCD00095 mô tả `NDB00751`/`00752` như viết tráo; `NDB00761` (tính P'(10)) là kiểu NCD00094 `NDB02532`; NCD00190 chỉ 1 dạng, bản đồ gần trống. Đủ ở `k10|k11|k12/_mau-thuan.md`.
 - **Còn:** Thùy duyệt `kho-rules/dai/k10|k11|k12-so-phan-dang-duyet.html`; câu K10–12 chưa chạy lại phân dạng theo sổ.
 - **22:02 ĐÃ GHI DB** (chạy thử rồi `--ghi`, đọc lại khớp): gán thẳng `dai_bdm_gan_cau` nguồn 'ai' K7 39 · K8 238 (bảng gán 50664 → 50941). Hàng người: `dai_bdm_de_xuat` mới K6 12 · K7 17 · K8 98 · K9 480; `dai_bdm_cau_thieu_dang` mới K6 43 · K7 7 · K8 18 · K9 44 (câu đã có gợi ý từ lượt trước giữ gợi ý cũ — `on conflict do nothing`). Một số câu nằm cả ở đề xuất lẫn thiếu dạng (có từ lượt trước), màn duyệt vẫn hiện được. `k8-ck0712s` vẫn chưa ghi, chờ Thùy.
+
+## 07/12 (đêm) — sửa ĐỀ HHB000993 ý d (Thùy duyệt "Sửa đề")
+- Đề in `ES·JS=EH·JH` → đúng là `ES·JH=EH·JS` (đã thử số). Sửa `cau_hoi_y` của HHC017387 (trigger tự ghép lại `noi_dung`) và `noi_dung` của câu gốc HHC015558. Bản cũ: `bien-ban/DE-HHB000993-*.json`, `P1-HHB000993-*.json`.
+- Bỏ Bước 6 (phản chứng đề sai) khỏi Phần 2 ý d + câu gốc; Bước 5 kết bằng "Vậy ES·JH=EH·JS (đpcm)". Phần 1: chỉ sửa MỘT câu "đề in sai" (hệ quả trực tiếp của việc sửa đề), phần còn lại giữ nguyên.
+- Bẫy: sửa đề ý phải qua `cau_hoi_y` (trigger `_trg_hh_y_ghep` chặn sửa thẳng `noi_dung` của ý). Viết LaTeX vào tệp bằng heredoc nháy đơn, KHÔNG dùng `node -e "..."` trong bash (dấu `\` bị ăn).
