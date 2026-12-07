@@ -1,0 +1,2363 @@
+{
+ "at": "2026-12-07T10:22:41.452Z",
+ "gan_cau": [],
+ "de_xuat": [
+  {
+   "ma_cau": "T1070000001292",
+   "dang_bai_id": "NDB00808",
+   "chac": "vua",
+   "ly_do": "Sáu ý rải nhiều dạng cực trị: kết hợp, phân thức, BĐT GTTĐ.",
+   "nguon": "ai",
+   "at": "2026-12-05T05:01:51.911Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000001312",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "Bài nâng cao biến đổi phân thức, không khớp rõ dạng riêng nào.",
+   "nguon": "ai",
+   "at": "2026-12-05T05:01:51.911Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000001428",
+   "dang_bai_id": "NDB00799",
+   "chac": "vua",
+   "ly_do": "Trừ trong ngoặc, luỹ thừa, chia; còn khả năng dạng tính toán luỹ thừa.",
+   "nguon": "ai",
+   "at": "2026-12-05T05:01:51.911Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000001437",
+   "dang_bai_id": "NDB00803",
+   "chac": "vua",
+   "ly_do": "Tính hợp lí có số tuần hoàn: đổi phân số rồi phá ngoặc ghép cặp.",
+   "nguon": "ai",
+   "at": "2026-12-05T05:01:51.911Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000001458",
+   "dang_bai_id": "NDB00798",
+   "chac": "vua",
+   "ly_do": "Phải gộp hai số hạng chứa x, còn có thể xếp tìm x nhân chia.",
+   "nguon": "ai",
+   "at": "2026-12-05T05:01:51.911Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000001469",
+   "dang_bai_id": "NDB01337",
+   "chac": "vua",
+   "ly_do": "x ở số mũ, cơ số chứa căn của số; còn khả năng dạng x ở số mũ.",
+   "nguon": "ai",
+   "at": "2026-12-05T05:01:51.911Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003535",
+   "dang_bai_id": "NDB01206",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003536",
+   "dang_bai_id": "NDB00802",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003537",
+   "dang_bai_id": "NDB01037",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003538",
+   "dang_bai_id": "NDB01036",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003539",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003540",
+   "dang_bai_id": "NDB00455",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003541",
+   "dang_bai_id": "NDB01036",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003542",
+   "dang_bai_id": "NDB01349",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003543",
+   "dang_bai_id": "NDB01349",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003544",
+   "dang_bai_id": "NDB01349",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003545",
+   "dang_bai_id": "NDB00455",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003546",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003547",
+   "dang_bai_id": "NDB00443",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003549",
+   "dang_bai_id": "NDB00455",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003550",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003555",
+   "dang_bai_id": "NDB00799",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003556",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003557",
+   "dang_bai_id": "NDB00799",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003558",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003559",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003560",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003561",
+   "dang_bai_id": "NDB00799",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003562",
+   "dang_bai_id": "NDB00800",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003563",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003564",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003565",
+   "dang_bai_id": "NDB00421",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003566",
+   "dang_bai_id": "NDB00423",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003567",
+   "dang_bai_id": "NDB00423",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003568",
+   "dang_bai_id": "NDB00800",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003569",
+   "dang_bai_id": "NDB00883",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003570",
+   "dang_bai_id": "NDB00422",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003571",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003572",
+   "dang_bai_id": "NDB00800",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003573",
+   "dang_bai_id": "NDB00883",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003574",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003575",
+   "dang_bai_id": "NDB00798",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003576",
+   "dang_bai_id": "NDB00798",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003577",
+   "dang_bai_id": "NDB00893",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003578",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003579",
+   "dang_bai_id": "NDB01337",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003580",
+   "dang_bai_id": "NDB00795",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003581",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003582",
+   "dang_bai_id": "NDB01217",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003583",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003584",
+   "dang_bai_id": "NDB01336",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003585",
+   "dang_bai_id": "NDB00798",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003586",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003587",
+   "dang_bai_id": "NDB01349",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003588",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003589",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003590",
+   "dang_bai_id": "NDB01355",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003591",
+   "dang_bai_id": "NDB00808",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003592",
+   "dang_bai_id": "NDB01340",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003593",
+   "dang_bai_id": "NDB00462",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-02.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T05:55:16.712Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003594",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003595",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003596",
+   "dang_bai_id": "NDB00800",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003597",
+   "dang_bai_id": "NDB00799",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003598",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003599",
+   "dang_bai_id": "NDB00800",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003600",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003601",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003602",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003603",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003604",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003605",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003606",
+   "dang_bai_id": "NDB00799",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003607",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003608",
+   "dang_bai_id": "NDB00800",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003609",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003610",
+   "dang_bai_id": "NDB00791",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003611",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003612",
+   "dang_bai_id": "NDB00798",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003613",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003616",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003617",
+   "dang_bai_id": "NDB01349",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003618",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003619",
+   "dang_bai_id": "NDB00465",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003620",
+   "dang_bai_id": "NDB01340",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003621",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003622",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003623",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003624",
+   "dang_bai_id": "NDB01339",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003625",
+   "dang_bai_id": "NDB00799",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003626",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003627",
+   "dang_bai_id": "NDB00421",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003628",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003629",
+   "dang_bai_id": "NDB00799",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003630",
+   "dang_bai_id": "NDB00883",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003631",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003632",
+   "dang_bai_id": "NDB01235",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003633",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003634",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003635",
+   "dang_bai_id": "NDB01349",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003636",
+   "dang_bai_id": "NDB00440",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003637",
+   "dang_bai_id": "NDB00422",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003638",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003639",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003640",
+   "dang_bai_id": "NDB00883",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003641",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003642",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003643",
+   "dang_bai_id": "NDB01235",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003644",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003645",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003646",
+   "dang_bai_id": "NDB01340",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003647",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003648",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003649",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003650",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003651",
+   "dang_bai_id": "NDB01337",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003652",
+   "dang_bai_id": "NDB01222",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003653",
+   "dang_bai_id": "NDB01349",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003654",
+   "dang_bai_id": "NDB01340",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003655",
+   "dang_bai_id": "NDB00791",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003656",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003657",
+   "dang_bai_id": "NDB00933",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003658",
+   "dang_bai_id": "NDB00934",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003659",
+   "dang_bai_id": "NDB00798",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003660",
+   "dang_bai_id": "NDB00796",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003661",
+   "dang_bai_id": "NDB01217",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003662",
+   "dang_bai_id": "NDB00935",
+   "chac": "cao",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003663",
+   "dang_bai_id": "NDB01349",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  },
+  {
+   "ma_cau": "T1070000003664",
+   "dang_bai_id": "NDB01341",
+   "chac": "vua",
+   "ly_do": "phân dạng ở tệp soạn DC7-01.soan.md",
+   "nguon": "ai",
+   "at": "2026-12-05T06:01:46.117Z",
+   "kho": "dai"
+  }
+ ],
+ "thieu": [],
+ "dai_duyet": [
+  {
+   "ma_cau": "T1070000001292",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000001312",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000001428",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000001437",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000001458",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000001469",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003535",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003536",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003537",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003538",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003539",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003540",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003541",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003542",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003543",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003544",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003545",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003546",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003547",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003548",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003549",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003550",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003551",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003552",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003553",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003554",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003555",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003556",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003557",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003558",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003559",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003560",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003561",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003562",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003563",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003564",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003565",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003566",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003567",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003568",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003569",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003570",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003571",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003572",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003573",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003574",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003575",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003576",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003577",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003578",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003579",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003580",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003581",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003582",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003583",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003584",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003585",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003586",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003587",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003588",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003589",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003590",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003591",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003592",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003593",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003594",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003595",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003596",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003597",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003598",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003599",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003600",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003601",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003602",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003603",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003604",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003605",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003606",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003607",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003608",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003609",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003610",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003611",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003612",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003613",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003614",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003615",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003616",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003617",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003618",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003619",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003620",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003621",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003622",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003623",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003624",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003625",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003626",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003627",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003628",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003629",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003630",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003631",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003632",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003633",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003634",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003635",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003636",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003637",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003638",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003639",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003640",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003641",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003642",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003643",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003644",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003645",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003646",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003647",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003648",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003649",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003650",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003651",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003652",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003653",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003654",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003655",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003656",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003657",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003658",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003659",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003660",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003661",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003662",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003663",
+   "da_duyet": false,
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "T1070000003664",
+   "da_duyet": false,
+   "duyet_nguon": null
+  }
+ ],
+ "hinh": [
+  {
+   "ma_cau": "HHC002909",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC002915",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC002918",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC002926",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC002936",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC002939",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC002942",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC002943",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC002945",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC002948",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC002950",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC002958",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC002959",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC002961",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC002964",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC002965",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC014401",
+   "dang_chinh": "HH07000000",
+   "da_duyet": true
+  },
+  {
+   "ma_cau": "HHC015050",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015051",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015053",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015055",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015057",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015060",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015062",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015067",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015068",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015071",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015072",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015073",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015074",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015076",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015085",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015087",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015088",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015093",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015094",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015096",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015100",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015101",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015102",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015105",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015106",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015107",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015108",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015109",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015110",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015117",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015118",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015120",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015122",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015124",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015127",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015128",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015129",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015131",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015132",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015134",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015135",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015136",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015142",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015144",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015147",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015148",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015150",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015152",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015153",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015159",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015161",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015166",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015177",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015178",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015179",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015180",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015181",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015186",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015187",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015188",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015190",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015191",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015195",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015196",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015199",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015201",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC015208",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021135",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021136",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021137",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021139",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021140",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021141",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021142",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021144",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021145",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021148",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021149",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021168",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  },
+  {
+   "ma_cau": "HHC021169",
+   "dang_chinh": "HH07000000",
+   "da_duyet": false
+  }
+ ],
+ "hinh_khong_ghi": {
+  "HHC002916": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021172": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021146": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC015119": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021175": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021174": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC015078": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC015116": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC015200": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC015189": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021170": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC015158": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021147": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC015111": "Opus kiểm lệch (HH00103)",
+  "HHC015210": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021150": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021177": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021171": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC015145": "trùng đề, giữ bản cũ",
+  "HHC021167": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC002967": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021166": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC015130": "bài Thẳng hàng — cần tách bài–ý trước",
+  "HHC021165": "trùng đề, giữ bản cũ"
+ }
+}

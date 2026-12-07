@@ -83311,3 +83311,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Rà:** đề cương CKI K7 đã làm HẾT — toanmath B021 (7 đề, 536 câu) + B022-01…05 (461 câu) đã ghi; đề cương 2026–2027 DC7-01/02 (253 câu) đã ghi 05/12. Sổ `TINH-TRANG.md` 21/11 nói "K7 cuối kì 2 batch chưa chuẩn bị" là sổ cũ — chạy lại `tinh-trang.mjs` thì cuối kì K7 không còn batch chưa chuẩn bị.
 - **5 đề không chuẩn** (4 CTST: Thanh Âm 2025-26, Nguyễn Bỉnh Khiêm 2024-25 + 2025-26, Ngọc Lâm 2024-25; Lê Quý Đôn 2024-25 lẫn kiến thức tập 2) — kiểm DB: KHÔNG có trong `tai_lieu` (chưa từng ghi) ⇒ không có gì để xoá trên kho.
 - **Xoá 8 file gốc** ở `E:/BK ACADEMY/Tài liệu tham khảo/K7/Đề cương/CKI/` (5 pdf + 2 docx + 1 doc) theo lệnh Thùy. Thư mục còn 13 file = đúng 12 đề đã ghi (Phúc Diễn có pdf + docx). Lý do loại từng đề vẫn ở `batch/B021/bo.md`, `batch/B022/bo.md`. Lê Quý Đôn không còn "chờ Thùy" — Thùy bỏ.
+- **(17:45) Thùy "Ghi đi" ⇒ ĐÃ GHI** (`b3/k7-ck1/ghi.mjs --ghi`, một transaction, chạy thử ROLLBACK trước; bản lùi `b3/k7-ck1/ghi-ban-lui.json`):
+  Đại — gán 113 (`nguon='ai'`, rút 113 đề xuất; trigger tự duyệt 107) · 14 câu lệch / mới ⇒ đề xuất `vua` (lý do ghi cả dạng của trạm soạn) · 9 thống kê ⇒ thiếu dạng.
+  Hình — dời 97 câu `HH07000000` ⇒ HH00099 10 · 101 20 · 102 8 · 103 9 · 104 50; hai câu gốc đã tách ý (HHC002945, HHC002950) dời theo LUẬT DỜI BÀI: thẻ ý HHB000594/595 trước, 5/5 ý theo thẻ. Không đổi `da_duyet` câu Hình.
+  KHÔNG ghi: 21 câu mức cao vào 3 bài Thẳng hàng (luật 23/11 phải tách bài–ý trước) · HHC015111 (Opus lệch 104↔103) · HHC021165, HHC015145 (trùng đề) — vẫn ở `HH07000000`.
+  Đọc lại CKI K7: Đại gán 758 → 871 câu, đề xuất cao 0, vừa 83, thiếu dạng 56 · Hình ở bài 46 → 143, còn chờ 130.
+- **Sai đã bắt khi chạy thử:** script bỏ qua câu gốc đã có thẻ ý ⇒ lệch 95/97 ⇒ thêm bước dời thẻ ý.
