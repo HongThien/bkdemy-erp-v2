@@ -1,9 +1,9 @@
-luat: 7d4e1d16fc4c
+luat: f1eda30f04b2
 
 # BRIEF KIỂM — khối 9 (cắt từ spec-giai-bai.md, KHÔNG sửa tay)
 
 > VAI: **TRẠM KIỂM (Opus)**. Làm theo spec §C5 + §C2 trạm 6: Pha 1 giải mù phần được giao TRƯỚC khi mở bản soạn → Pha 2 soát → chạy cổng → biên bản có dòng `KẾT LUẬN:`.
-> Mã luật hiện hành: `7d4e1d16fc4c` — tệp soạn mang mã khác ⇒ KẾT LUẬN: CHƯA ĐẠT (soạn theo luật cũ).
+> Mã luật hiện hành: `f1eda30f04b2` — tệp soạn mang mã khác ⇒ KẾT LUẬN: CHƯA ĐẠT (soạn theo luật cũ).
 
 ## ĐẦU RIÊNG CỦA BATCH
 
@@ -25,10 +25,43 @@ luat: 7d4e1d16fc4c
 | MA | Trường | Trang · lớp chữ | Khúc | Tên đề (đúng từng chữ) |
 |---|---|---|---|---|
 | DC9-01 | Hệ thống Giáo dục Archimedes School, Hà Nội | 8 trang · chữ (pdftotext hỏng căn/phân số — ảnh trang là nguồn) | k1=tr.1-2 · k2=tr.3 · k3=tr.4 · k4=tr.5 · k5=tr.6 · k6=tr.7-8 | `Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội` |
+| DC9-02 | THCS Từ Liêm 2, Hà Nội | 11 trang · SCAN (không lớp chữ; mép phải vài trang bị cụt) · 8 "Đề tự luyện cuối kỳ 1" (Đề số 01–08), mỗi đề 5 bài | KHÚC THEO LƯỢT — xem mục dưới | `Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — THCS Từ Liêm 2, Hà Nội` |
+| DC9-03 | THCS Tây Mỗ, Hà Nội | 11 trang ảnh chụp điện thoại (mờ, có vết khoanh tay — bỏ qua) = trang 17–27 của tập đề cương; thiếu trang ≤ 16 (Thùy xác nhận 07/12 không có); trang 27 phần "MÔN CÔNG NGHỆ" bỏ | KHÚC THEO LƯỢT — xem mục dưới | `Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — THCS Tây Mỗ, Hà Nội` |
+
+## DC9-02 · DC9-03 — thêm tay 07/12 (phiên giải đề K9; Thùy giao): KHÚC THEO LƯỢT, nguồn chữ đã gõ
+
+- **Đề cương cuối kì làm HAI lượt** (spec mục Khối 9 › Theo loại nguồn › Đề cương): khúc Hình (k1…) soạn + soát TRƯỚC, khúc Đại sau; mỗi bài chỉ thuộc ĐÚNG MỘT khúc (danh sách dưới) — không nhập đôi. Khúc chia theo NỘI DUNG (không theo trang) vì Hình rải khắp các đề; mọi luật khác của "Đề cương dài" giữ nguyên (tệp `<MA>.k<N>.soan.md`, hình `k<N>_`, nháp `tam\k<N>\`). Điều phối ghép các khúc theo THỨ TỰ IN (PHẦN cùng tên gộp lại, câu xếp theo thứ tự trong `<MA>.go.md`) ⇒ đề giữ cấu trúc gốc.
+- **Nguồn chữ**: `Repo\kho-rules\dai\lo\toanmath\batch\DC9\<MA>.go.md` = đề đã GÕ LẠI từ ảnh (Sonnet) và ĐỐI CHIẾU ảnh (Opus) — dùng để chép đề cho nhanh, nhưng **ảnh trang vẫn là nguồn chính** (§A11): thấy lệch ⇒ theo ảnh + báo điều phối. Mục `**Cảnh báo gõ:**` trong `.go.md` (chữ cụt mép, không đọc chắc) phải được xử lí ở tệp soạn: khôi phục theo nghĩa + `**Ghi chú:**` (nêu nguyên văn phần đọc được), không chắc ⇒ `**Chưa chắc:**`.
+- **Nhãn** (§A10 + mục Đề cương K9; duy nhất trên toàn đề): DC9-02 tiền tố `Đề <n>` + chữ "Bài"/"Câu" như in, La Mã ⇒ số (vd `Đề 7 Câu 4.2`); DC9-03 tiền tố `Dạng <n>` cho các Dạng và `Đề tham khảo` cho mục IV (vd `Dạng 2 Bài 3`, `Đề tham khảo Bài 4.1`). Bài gom hai bài toán độc lập (in "1)", "2)" / "1.", "2.") ⇒ `Bài N.1`, `Bài N.2`. Đúng nhãn đã dùng trong `<MA>.go.md`.
+- **Tìm bản gốc / bài đã giải trước khi soạn** (mục Đề cương K9): chữ sách `C:\Users\WBPC\bk-kho-lam-viec\de-cuong\K9\CK\_nguon-2627\NDT.txt` (Ngô Đức Tài HK1) · `NT.txt` (Nguyễn Trãi HK1) — grep cụm chữ đặc trưng; bài cùng đề đã soạn ĐẠT ở các lô trước: grep `Repo\kho-rules\dai\lo\k9\**\*.soan.md` và `Repo\kho-rules\dai\lo\toanmath\batch\**\*.soan.md` (vd "bóng tennis", "OHBI", "Bảo tháp", "bánh Pizza", "con dê", "Đố vui để học" đã có). Chỉ là NHÂN CHỨNG + gợi ý: vẫn tự giải theo luật hiện hành, tự thử bằng script, dòng `dang=`/`chac=` phân lại theo bản đồ mới. Đề cương in sai so với bản gốc ⇒ theo §A4 (lỗi in hiển nhiên ⇒ sửa + Ghi chú).
+- **Bản đồ K9 đã xuất lại từ DB 07/12 17:14** (cùng đường dẫn ở trên; bản 05/12 lưu `.cu-05-12`).
+- Bài trùng nguyên văn giữa hai đề cương / trong cùng đề cương vẫn soạn đủ ở mỗi chỗ (§A17) — được chép lời giải của chỗ kia sang nếu đề giống hệt (kiểm lại từng chữ số).
+
+### DC9-02 (Từ Liêm 2) — khúc
+| Khúc | Lượt | Bài |
+|---|---|---|
+| k1 | Hình | Đề 1 Bài 4.1, 4.2 · Đề 2 Bài 4.1, 4.2 · Đề 3 Bài 4.1, 4.2 · Đề 4 Bài 5.1, 5.2 (bài "Bài 5 (4,0 điểm)") |
+| k2 | Hình | Đề 5 Bài 4.1, 4.2 · Đề 6 Bài 4.1, 4.2 · Đề 7 Câu 4.1, 4.2 · Đề 8 Câu 4.1, 4.2 |
+| k3 | Đại | Đề 1, Đề 2 — mọi bài còn lại (kể cả Bài 5 cực trị) |
+| k4 | Đại | Đề 3, Đề 4 — mọi bài còn lại (Đề 4 in hai lần "Bài 5": bài cực trị bể nước "Bài 5 (0,5 điểm)" đánh lại `Đề 4 Bài 6` + Ghi chú) |
+| k5 | Đại | Đề 5, Đề 6 — mọi bài còn lại |
+| k6 | Đại | Đề 7, Đề 8 — mọi bài còn lại |
+
+### DC9-03 (Tây Mỗ) — khúc
+| Khúc | Lượt | Bài |
+|---|---|---|
+| k1 | Hình | Dạng 4 Bài 1–11 (lượng giác thực tế ⇒ `kho=hgt` theo bảng Phân kho K9; hình tròn, quạt, vành khuyên ⇒ `kho=hinh_hoc`) |
+| k2 | Hình | Dạng 5 Bài 1–5 |
+| k3 | Hình | Dạng 5 Bài 6–9 · Dạng 6 Bài 3, 5, 6 · Đề tham khảo Bài 4.1, 4.2 |
+| k4 | Đại | Dạng 1 (Bài 1 — PDF bắt đầu giữa bài, lời dẫn ở trang 16 không có ⇒ đề ghi "Giải các hệ phương trình sau:" + Ghi chú; Bài 2–5). PHẦN ghi `Dạng 1 (tiếp)` |
+| k5 | Đại | Dạng 2 Bài 1–5 |
+| k6 | Đại | Dạng 2 Bài 6–9 · Đề tham khảo Bài 1, 2 |
+| k7 | Đại | Dạng 3 Bài 1–10 · Dạng 6 Bài 1, 2, 4 · Đề tham khảo Bài 3, 5 |
 
 ## ⚠️ Phạm vi kiến thức TỪNG đề (spec §A2 hai luật cứng + §A15 — nhìn toàn bộ đề; không chứng minh được trong phạm vi ⇒ `DE_SAU` / `**Chưa chắc:**` theo §A2, cấm dùng công cụ ngoài)
 
 - **DC9-01**: Đề in "Giới hạn: Đại: Hết Vi ét; Hình: Hết tứ giác nội tiếp" (KNTT: Đại = PT/HPT bậc nhất hai ẩn, BĐT–BPT bậc nhất, căn bậc hai–căn bậc ba, hàm số y=ax², PT bậc hai một ẩn, định lí Viète (kể cả nhẩm nghiệm a+b+c=0, a−b+c=0), giải toán bằng cách lập PT/HPT; Hình = hệ thức lượng trong tam giác vuông, đường tròn, vị trí tương đối, tiếp tuyến, góc ở tâm, góc nội tiếp, đường tròn ngoại tiếp–nội tiếp tam giác, tứ giác nội tiếp). CẤM đa giác đều, hình trụ–nón–cầu, thống kê–xác suất lớp 9. Cấu trúc: Bài 1–33 theo chủ đề, sau đó các ĐỀ tham khảo (mỗi đề Bài 1–5) ⇒ nhãn "Đề 1 Bài 2", "Đề 1 Bài 2a"… (đánh Đề 1, 2, … theo thứ tự in; đề có tiêu đề riêng thì vẫn đánh số theo thứ tự).
+- **DC9-02** (Từ Liêm 2) và **DC9-03** (Tây Mỗ): đề KHÔNG in giới hạn (Tây Mỗ thiếu các trang đầu — Thùy 07/12: không có) ⇒ phạm vi **Cuối kì I K9 chuẩn** của spec (mục Khối 9 › Phạm vi › Cuối kì I): C1–C3 đầy đủ · C4 · C5 nửa đầu (đường tròn, dây, vị trí đường thẳng – đường tròn, tiếp tuyến, hai tiếp tuyến cắt nhau, hai đường tròn; độ dài cung, quạt, vành khuyên). **CẤM kiến thức học kì II**: góc nội tiếp, góc chắn nửa đường tròn, đường tròn ngoại tiếp tam giác vuông (dùng trung tuyến ứng cạnh huyền thay), tứ giác nội tiếp, hàm số $y=ax^2$, PT bậc hai, Viète — và mọi mục "Đã bỏ khỏi chương trình 2018" (hệ thức lượng cạnh–đường cao!). Câu HK2 lọt vào đề ⇒ theo dòng cuối mục Phạm vi K9 (giải trong phạm vi HK1 nếu được; không được ⇒ cách ngoài phạm vi + `**Ghi chú:** dùng <công cụ> (kiến thức học kì II)`). Đã thấy: DC9-03 Dạng 5 Bài 2 ($\widehat{BED}=30^\circ$, E trên cung lớn AB — tính $\widehat{BOD}$, $\widehat{BAD}$). Cực trị bài thực tế (vườn, bể, hộp, lều, máy, giá bán) ⇒ `kho=dai`, hoàn thành bình phương / xét hiệu, KHÔNG Cô-si dùng thẳng; Dạng 6 nâng cao bất đẳng thức thì theo dạng bản đồ.
 
 ---
 
@@ -1059,4 +1092,5 @@ Dùng khi Thùy (hoặc trưởng khối) đưa một hoặc vài bài và **ch�
 - **Luật số câu theo độ khó (Thùy 21/11):** dạng **độ khó (`muc_do`) ≥ 4 chỉ cần 10–30 câu** — số câu do điều phối (Claude) quyết theo độ biến đổi được của dạng; thiếu thì Thùy bảo clone thêm sau. Dạng độ khó ≤ 3 vẫn đích 30. **K7 21/11** (`scripts/kho/clone/k7-fill.mjs`, bộ kiểm phân số BigInt đọc lại đề): NDB00797 → 15 · 01343 → 14 · 01345 → 15 · 01346 → 20 · 01350 → 14 (độ khó 4–5, soạn bài lẻ theo chỉ định dạng vì 0 gốc) · NDB01037 → 37 · 01206 → 31 · 01355 → 32 (độ khó ≤ 3, bù đủ 30). Giữ nguyên NDB00441 (29) · 01344 (28) vì độ khó 4. **Chưa làm:** NDB01340 (12 câu nháp chờ trưởng khối duyệt) · NDB01349 (hình đề, phiên vẽ hình).
 - **K8 Đại 21/11 (`scripts/kho/clone/k8-fill.mjs`):** 64/67 dạng đủ 30. NDB00982 (độ khó 3) bù 12 câu bài lẻ + **sửa 5 câu clone sai đáp án** (xem Phần D); NDB01427 (độ khó 4) soạn 12 câu (trước đó 0 câu dùng được, còn 2 nháp chờ trưởng khối duyệt); NDB00983 (độ khó 5) giữ 13 câu, rà đáp án đúng hết. **Chưa làm:** NDB01356 (hai câu gốc có hình đề — phiên vẽ hình).
 - **5T chuyên đề Tỉ số phần trăm 28/11 (Thùy: mỗi dạng 30 câu):** 21 dạng / 5 nhóm; 3 dạng bán hàng đã đủ từ đợt 08/11 (NDB02771–02773). 18 dạng còn lại bù **460 câu** bài lẻ (`nguon='le'`, `giai_method=claude_code`, tự duyệt qua cổng §C13) bằng `scripts/kho/clone/k5T-pt-fill-{A,B,C}.mjs` + bộ kiểm độc lập `…-kiem.mjs` (đọc lại đề từ chữ, phân số BigInt, tự thử bắt 100% lỗi cố tình) + ghi `k5T-pt-fill-ghi.mjs`; đo lại: 21/21 dạng ≥ 32 câu. **Cách hiểu dạng do người soạn suy, trưởng khối K5T nên liếc lại:** NDB02768 (tính thuận tiện: thừa số chung, cặp tích tròn), NDB03553 (hiệu/tổng hai bộ phận ứng x% có thêm bớt, M : x%), NDB03004 gồm cả hỏi lượng nước thêm/bay hơi (có mẫu dùng tỉ lệ nghịch → hiệu–tỉ), NDB03006 gồm tìm giá đầu và "phải đổi bao nhiêu % để về mức cũ", NDB02774 có mẫu 3 lần giảm và "tương đương một lần giảm", NDB03003 chưa làm diện tích xung quanh, NDB03002 chưa làm kiểu khối lượng công việc đổi. Bài tính (02767/02768/03000) không có "Bài giải/Đáp số" như câu cũ cùng dạng. **MCQ 28/11:** cả 21 dạng đã có MCQ (10–85 câu/dạng; thấp nhất NDB02769 10 · NDB02770 12 · NDB02767 16, vì câu gốc cũ chưa làm). Máy MCQ chung (`mcq-sinh`) KHÔNG đọc được đáp số kèm đơn vị / % / hướng ("288000 đồng", "Giảm 28%") nên đi đường riêng: rule R525–R540 (mig 202611282155) + nhiễu tính bằng code theo mẫu (`k5T-pt-fill-{A,B,C}-mcq.mjs`, `k5T-pt-c1-mcq.mjs`) + bộ chọn/kiểm `k5T-pt-mcq-kiem.mjs` (3 rule khác nhau, cùng khuôn chữ, ≤1 dự phòng) + ghi/ký `k5T-pt-mcq-ghi.mjs` (form chờ → mẫu mù 62 câu đọc tay → máy ký; loại phương án "Giảm ≥ 100%"). 614 form tạo, 611 duyệt. Chưa có MCQ: 30 câu clone 08/11 + 11 câu mới thiếu 3 đường sai (để TLN) + ~250 câu gốc cũ. Rule gán gần đúng (R538 · R540 · R101 · R529 · R533…) — trưởng khối có thể đề xuất rule riêng.
+- **5T chuyên đề Tam giác và hình thang 06/12 (Thùy: "mỗi dạng clone thành 15 câu" — hiểu là THÊM 15 câu / dạng):** 13 dạng × 15 = **195 câu** bài lẻ (`nguon='le'`, `giai_method=claude_code`, dạng chỉ định, tự duyệt qua cổng §C13), sinh bằng code: `scripts/kho/clone/k5T-tg-{A,B,C}-sinh.mjs` + bộ kiểm độc lập `…-kiem.mjs` (đọc lại đề từ chữ; A phân số BigInt, B/C dựng toạ độ phân số + shoelace; tính lại mọi dòng Phần 2; tự thử bắt 100%) + bộ vẽ `…-hinh.mjs` (B, C: 120 hình đề) + ghi `k5T-tg-ghi.mjs`. Câu tổng–hiệu / tổng–tỉ / hiệu–tỉ (15 câu lô A) có `so_do` → `anh_dap_an`. Hình qua 2 trạm: kiem-hinh-a (toạ độ + **khoảng hở nhãn–nét cho MỌI tên điểm và nhãn số**: ≥ 4 px tới chấm/nét qua điểm đó, ≥ 8 px tới nét khác — lượt đầu chỉ áp cho nhãn số nên 34/60 hình C trượt soi vì chữ D/Q/K/M chạm chấm) và kiem-hinh-b (Sonnet phóng to từng hình). Đo lại: mỗi dạng ≥ 15 câu dùng được. **Cách hiểu dạng do người soạn suy, trưởng khối K5T nên liếc lại:** NDB03021 (0 gốc: mô tả số đo ⇒ gọi tên hình + một bước tính) · ranh giới NDB03026 (hình thang cho AO, OC) ↔ NDB03362 (cho tỉ số hai đáy) · NDB03028 (cho số đo từng miếng, kể cả cộng miếng) ↔ NDB03557 (tỉ số đáy, trừ miếng góc).
 - **Luật ưu tiên cách giải — nhóm Số chính phương K6 (NDB02800 · NDB02801; Thùy 21/11):** "chứng minh không phải số chính phương" ưu tiên **cách 1** = *chia hết cho số nguyên tố $p$ nhưng không chia hết cho $p^2$*; thứ hai **cách 2** = chữ số tận cùng; thứ ba **cách 3** = số dư khi chia cho 3, 4, 5. **Clone chọn bài chủ yếu thuộc cách 1 và lời giải dùng cách 1**; chỉ khi cách 1 không dùng được mới sang cách 2, 3. Đã bù 60 câu cách 1 (`scripts/kho/clone/k6-scp.mjs`, bộ kiểm BigInt: không là SCP · $p$ nguyên tố · $p\mid A$ · $p^2\nmid A$). Trước đó NDB02800 có 18/30 câu giải bằng chữ số tận cùng, NDB02801 chỉ 8/31 bằng cách 1 — **đã dọn xong cùng ngày** (`k6-scp-sua.mjs`): 26 câu cũ giải được bằng cách 1 → viết lại lời giải theo cách 1; 35 câu không giải được bằng cách 1 (tận cùng · số dư · kẹp · luỹ thừa số mũ lẻ · abcabc · đề không thuộc dạng) → **xoá mềm vào kho rác** (khôi phục: `update dai_cau_hoi set xoa_at = null where ma_cau = …`). Còn NDB02800 = 51 câu, NDB02801 = 35 câu.
