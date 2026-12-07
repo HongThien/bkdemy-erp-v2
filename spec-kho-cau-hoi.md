@@ -494,7 +494,7 @@ Invariant "đề thiếu gì" (pure-derive, không cột trạng thái): `fn_de_
 - **`MathText`** (`src/screens/kho/ui.tsx`) là lá hiển thị DUY NHẤT cho chữ của câu (đề · phương án · đáp án · lời giải) ở kho, duyệt, builder, trang in, test online, app HS. Lời giải hai phần có thêm **`LoiGiaiXem`** (popup kho: công tắc 📝 Lời giải · 💡 Hướng dẫn · 📑 Cả 2, mặc định Lời giải, nhớ theo máy); trang in / danh sách câu / BTVN dùng `MathText` ghép cả hai phần.
 - Công thức render bằng **KaTeX** qua `tex()`; macro dùng chung với ô nhập MathLive (`src/lib/math/macros.ts`) ⇒ soạn thấy sao, in / app ra vậy. Copy từ vùng đã render trả về chuỗi kho `$…$` (`installTexCopy`).
 - Môn không phải công thức (Tiếng Anh) chọn bộ khác qua registry `MON_CHU_THUONG` (`src/lib/mon.ts`) ⇒ `TextAnh`; cấm `if (mon === …)` ở màn (CLAUDE §1.6).
-- **Dữ liệu viết thế nào** là luật của `spec-giai-bai` §A5, §A10, §A18 (hai phần, `\dfrac`, mỗi công thức một `$…$`, dòng, Phần 1 dạng card, sơ đồ tư duy §A6). Mục dưới chỉ ghi **bộ hiển thị làm gì** với dữ liệu đó, để người nhập biết cái gì máy tự lo, cái gì không.
+- **Dữ liệu viết thế nào** là luật của `spec-giai-bai` §A5, §A10, §A18 (hai phần, `\dfrac`, mỗi công thức một `$…$`, dòng, Phần 1 dạng card, sơ đồ tư duy §A6). Mục dưới chỉ ghi **bộ hiển thị làm gì** với dữ liệu đó, để người nhập biết cái gì máy tự lo, cái gì không. **Hình K7–K9 (07/12): lời giải theo khuôn BƯỚC §A6b, mỗi ý một hình lời giải riêng (`…_lg.png` → `anh_dap_an`), không viết khối Sơ đồ tư duy.**
 
 ### 12.2 Bộ hiển thị tự xử lý (không cần, không nên viết tay)
 
@@ -513,6 +513,7 @@ Invariant "đề thiếu gì" (pure-derive, không cột trạng thái): `fn_de_
 | Ảnh trong chữ `![](url)` ⇒ `<img>` (dùng cho lý thuyết); ảnh của câu đi bằng cột `anh_de` / `anh_dap_an` (URL bucket, không base64) | lúc render | `renderText` |
 | **Dòng**: mỗi `\n` một dòng; dòng trống trong dữ liệu là ranh giới đoạn ⇒ hiện LIỀN, chỉ chừa khoảng trước dòng mở ý `a)`–`h)` | lúc render | `htmlDongLienTiep` (Thùy 07/10, 09/10) |
 | **Lời giải hai phần**: nhận marker `**Phần 1. Hướng dẫn**` / `**Phần 2. Trình bày**` ⇒ hai tiêu đề; Phần 1 thành card (`**Mấu chốt:**`, chuỗi `**Bước k.**` ⇒ card dọc ↓ hoặc ngang → theo bề rộng, `**Chú ý:**`; sơ đồ tư duy: mệnh đề + mũi tên ⇑ + lý do); thiếu marker ⇒ hiện như chữ thường | lúc render | `tach2Phan` · `htmlPhan1` |
+| **Khuôn BƯỚC Hình K7–K9 (Thùy 07/12, `spec-giai-bai` §A6b)**: Phần 2 có dòng `Bước N:` ⇒ mỗi dòng `Bước N:` thành tiêu đề bước, dòng dưới là chi tiết, `Vậy …` là kết; **hình lời giải (`anh_dap_an`) nổi góc trên PHẢI, lời giải bên trái** (≈ 40% bề ngang, ≤ 320 px; điện thoại: hình đứng trên); đề trong khung tông nhạt, công thức cùng cỡ chữ, Times. Lời giải không có `Bước` ⇒ y như cũ, ảnh dưới. Chạy ở MỌI nơi xem (duyệt, Kho đề thi, test, trên lớp, TA, app HS, ôn thi, bản in) vì cùng đi qua `MathText` / `ChuMon` / `LoiGiaiXem` nhận `hinh` | lúc render | `htmlKhuonBuoc` (`src/screens/kho/ui.tsx`) · CSS `.lgb*` (`src/index.css`) · `.lgb-hinh` |
 | Nhãn "Giải" / "Lời giải" / "Bài giải" ⇒ "Bài giải:" căn giữa, gạch chân (trang in, lý thuyết) | lúc render | `tachNhanGiai` (`src/lib/lythuyetBlocks.ts`) |
 | Bài Hình nhiều ý: giả thiết (chung · dựng ở ý trước · của ý) **tô nền**, không ghi chữ "Đã biết" (Thùy 16/11) | lúc render | `GiaThietY` · `DeY` (`lib/kho/giaThietY.ts`) |
 

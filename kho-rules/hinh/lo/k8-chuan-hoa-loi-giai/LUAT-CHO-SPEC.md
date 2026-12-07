@@ -1,4 +1,4 @@
-# Luật Thùy chốt trong đợt chuẩn hoá lời giải kho Hình K8 — CHỜ gộp vào `spec-giai-bai.md`
+# Luật Thùy chốt trong đợt chuẩn hoá lời giải kho Hình K8 — **ĐÃ GỘP 07/12 vào `spec-giai-bai.md`** (§A6b khuôn Bước + hình bên phải + chỉ-Phần-2 · [K8-15b] phạm vi Thales · nợ code §C10 #21–22). File này chỉ còn là lịch sử, KHÔNG làm theo khi lệch spec.
 
 > Gom sửa spec MỘT lượt (đổi mã `luat:` một lần), không sửa lắt nhắt. Khi gộp xong ⇒ ghi "ĐÃ GỘP <ngày>" ở đầu file này.
 

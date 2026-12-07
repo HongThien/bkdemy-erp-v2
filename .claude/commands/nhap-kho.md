@@ -8,6 +8,7 @@ argument-hint: <co_giai|khong_giai>
 `$ARGUMENTS` = `co_giai` (tài liệu có lời giải) hoặc `khong_giai` (chỉ có đề).
 
 **LUẬT: `spec-giai-bai.md` — đọc Phần A + mục khối ở Phần B + Phần C TRƯỚC khi làm.** File này chỉ là THAO TÁC MÁY. Lệch nhau ⇒ spec đúng.
+**Câu Hình K7 · K8 · K9: lời giải theo KHUÔN BƯỚC (spec §A6b, 07/12)** — Phần 2 chia `Bước N: <đích>` + `Vậy …`, mỗi ý một hình giải riêng; không viết Sơ đồ tư duy.
 Hai luồng giống nhau ở mọi trạm (phân dạng trước · Sonnet giải · Opus kiểm · điều kiện vào kho §C6); khác duy nhất: `co_giai` thì lời giải in kèm là
 nhân chứng (spec §A4 — vẫn tự giải trước). Sách tham khảo: ví dụ → kho trên lớp, bài tập → kho về nhà (spec §A9).
 Đề thi / đề cương ⇒ dùng `/nhap-de-thi` (lưu cả cấu trúc đề).

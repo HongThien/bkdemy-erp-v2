@@ -7,6 +7,8 @@
 > Cụm **"chờ Thùy xác nhận"** = đang chạy theo cách ghi tại chỗ, cần Thùy gật hoặc sửa.
 > **Cập nhật 18/11 (Thùy):** điều kiện tự vào kho đổi (§C6) · báo sai Claude tự xử (§C7) · thêm Khối 3 · thêm **Phần E** (luật duyệt trên ERP, quét kho, rà đáp án kho). Đã gộp `spec-kho-chuan.md` → Phần E; `PLAN-giaibai.md` lỗi thời (app "Giải bài kho chung" đã xoá 27/10).
 >
+> **Cập nhật 07/12 (Thùy):** **mọi lời giải Hình K7 · K8 · K9 theo KHUÔN BƯỚC (§A6b)** — Phần 2 chia `Bước N: <đích>`, mỗi ý một hình riêng ở góc phải lời giải; áp cho mọi đường vào kho (bài học, sách, đề thi, đề cương) và thay Sơ đồ tư duy (§A6) ở K7–K9. Chủ đề Thales K8: phạm vi công cụ ở [K8-15b].
+>
 > | Phần | Nội dung | Ai đọc, lúc nào |
 > |---|---|---|
 > | **A** | Luật CHUNG mọi khối, mọi phần kiến thức | Mọi trạm, đầu mỗi batch |
@@ -86,7 +88,7 @@
 - **Hai phần**: `**Phần 1. Hướng dẫn**` (mấu chốt · các bước nghĩ · chú ý bẫy) và `**Phần 2. Trình bày**` (đúng cái học sinh viết vào bài). Mọi câu đủ hai phần, kể cả trắc nghiệm.
 - **Phần 1 dạng card**: `**Mấu chốt:**` một câu → các đoạn `**Bước 1.**` `**Bước 2.**`… → `**Chú ý:**` nếu có.
   **3–6 bước mỗi bài**, mỗi bước một ý trọn vẹn có động từ (≥ 5 chữ ngoài công thức), là bước NGHĨ chứ không chép dòng tính của Phần 2; không bịa bước "Đọc kĩ đề"; không ghi đáp số cuối trong các bước. Dòng trống là ranh giới card.
-- **Câu Hình có ý chứng minh ⇒ thay Phần 1 bằng khối `**Sơ đồ tư duy**`** (Thùy 14/11) — khuôn ở §A6.
+- **Câu Hình K7 · K8 · K9 ⇒ Phần 2 theo KHUÔN BƯỚC, Phần 1 vẫn là card §A5** (Thùy 07/12) — khuôn ở §A6b. Khối Sơ đồ tư duy (Thùy 14/11, §A6) chỉ còn cho K6 và K11–K12.
 - **Dòng — cái HỌC SINH THẤY** (Thùy 15/11, Đại và Hình như nhau): mỗi câu lời giải / mỗi phép biến đổi một dòng, các dòng **LIỀN nhau, không có dòng trống xen giữa**;
   chỉ có khoảng cách trước ý `b)`, `c)`, `d)`, giữa các card, giữa Phần 1 và Phần 2. Hình muốn thoáng hơn ⇒ **khoảng cách dòng +20%** ở giao diện; không làm được thì hiện như Đại.
   Luật "giãn dòng" Hình 27/10 đã BỎ (giữ luật dòng ngắn + căn cứ `(gt)` / `(cmt)`).
@@ -100,6 +102,9 @@
   Script ghép / thay nội dung có LaTeX: **cấm `String.replace(x, chuỗi)`** — trong chuỗi thay, `` $` `` `$'` `$&` là lệnh chép đoạn (15/11: spec bị nhân thành 27.578 dòng). Dùng cắt + nối (`slice`) hoặc `replace(x, () => chuỗi)`.
 
 ## A6. Sơ đồ tư duy — câu chứng minh Hình (Thùy 14/11)
+
+> **⚠️ Từ 07/12 chỉ áp cho Hình K6 và K11–K12.** Hình K7 · K8 · K9 (kể cả 8T) dùng **KHUÔN BƯỚC (§A6b)**, không viết khối Sơ đồ tư duy, không `[[so-do:nK]]`.
+> Câu K7–K9 ĐÃ có sơ đồ (369 câu, bảng `hinh_hoc_cau_so_do`) giữ nguyên, không xoá; viết lại sang khuôn Bước chỉ khi có lệnh (lô chuẩn hoá §A6b.8).
 
 - Sơ đồ là **thuộc tính riêng của câu**, lưu tách khỏi lời giải (bảng `hinh_hoc_cau_so_do`), học sinh bấm mới xem. Lời giải chỉ còn Phần 2, chia khúc theo sơ đồ.
 - Ô = **mốc trung gian** (kết luận bộ phận), không phải từng dòng trình bày; ô cuối mỗi ý = điều đề hỏi. Ý tính trong cùng câu cũng thành ô.
@@ -124,6 +129,49 @@
   dòng ý `a)` đứng một mình; không chữ nào của Phần 2 nằm ngoài khúc; bỏ các tiêu đề con kiểu "Bước 1: chứng minh…".
 - Trạm kiểm xét: mỗi ô là mốc thật · "từ" đúng (ô thật sự dùng ô nào) · khúc chứng minh đúng mốc của ô.
 - Câu Hình chỉ tính / trắc nghiệm / trả lời ngắn, và mọi câu Đại: giữ Phần 1 như §A5.
+
+## A6b. KHUÔN BƯỚC — lời giải Hình K7 · K8 · K9 (Thùy 07/12)
+
+> **Từ 07/12, MỌI lời giải Hình K7 · K8 · K9 (kể cả 8T) — chứng minh, tính, tìm — viết theo khuôn này**, ở mọi đường vào kho: bài học từ Word / sách, đề thi, đề cương, nhập tay, clone, sửa lời giải. Thay §A6 ở ba khối này.
+> Mẫu đầy đủ: `kho-rules/hinh/lo/k8-chuan-hoa-loi-giai/HHB000941.md` (bài nhiều ý) · nhiều mẫu khác cùng thư mục.
+> Gốc: Thùy 07/12 chuẩn hoá lời giải kho Hình K8 theo logic sổ tay K9 — đọc các tiêu đề `Bước` là hiểu trình tự cả bài, chi tiết mới đọc bên trong; trước đó lời giải dài cả trang, không theo dõi được.
+
+**1. Cấu trúc.** Vẫn hai phần (§A5). **Phần 1. Hướng dẫn** giữ card (`**Mấu chốt:**` → `**Bước 1.**`… → `**Chú ý:**`). **Phần 2. Trình bày** chia BƯỚC:
+
+```
+**Phần 2. Trình bày**
+Bước 1: $AK$ là đường trung trực của $MN$        ← tiêu đề = ĐÍCH của bước (mệnh đề sẽ có sau bước)
+Có $QM=QN$ (câu c) nên $Q$ là trung điểm $MN$.   ← các dòng dưới = chi tiết, dòng ngắn + căn cứ như luật Hình
+…
+Bước 2: $ME$ là phân giác của $\widehat{SMH}$
+…
+Vậy $ES\cdot JH=EH\cdot JS$ (đpcm).               ← kết luận của ý, dòng riêng, mở bằng "Vậy …"
+```
+
+- Dòng tiêu đề mở bằng đúng `Bước N:` (N = 1, 2, … liên tục, một dòng đứng riêng); phần sau dấu `:` là mệnh đề sẽ có ở cuối bước, được phép có `$…$`. **Chỉ đọc các dòng `Bước` phải ra được trình tự chứng minh / tính toán của cả ý.**
+- Mỗi bước = **một mốc trung gian thật** (đúng vai ô của sơ đồ cũ): không bước rỗng ("Đọc đề", "Vẽ hình"), không bước chỉ chép lại gt, không đánh số chồng. Thường **3–7 bước mỗi ý**; mốc chỉ cần một dòng thì gộp vào bước kề.
+- Kết ý bằng `Vậy …` / `Do đó …` ở dòng riêng, nằm ngoài các bước. Không dòng nào của Phần 2 đứng trước `Bước 1:` (trừ dòng `Lưu ý:` của §A14).
+- Dòng chi tiết giữ nguyên luật "Trình bày (phần riêng của Hình)": dòng ≲ 60 ký tự, mỗi mệnh đề có căn cứ `(gt)` / `(cmt)` / `(ý a)` / tên trong whitelist; khuôn "Xét … có:"; đáp số ghi đủ cách.
+- Ý **tính**: bước = từng đại lượng trung gian cần ("Bước 1: tính $BC$", "Bước 2: tính $\sin B$"); ý **chứng minh**: bước = từng mốc ("$\triangle ABM=\triangle ADN$", "$AQ\perp MN$"). Câu trắc nghiệm / trả lời ngắn: lời giải ≥ 2 giai đoạn ⇒ chia bước; chỉ 1 phép tính thì giữ dòng tính + `Vậy …` / `Chọn X.` (§A10) [CTO phân xử 07/12, chờ Thùy xác nhận].
+- Công cụ dùng trong bước là công cụ của whitelist: kết quả chưa có trong whitelist ⇒ chứng minh NGAY thành một bước riêng rồi mới dùng (§A15).
+
+**2. Bài nhiều ý.** Mỗi ý một câu, lời giải riêng, **mỗi ý đủ khuôn Bước** (đánh số lại từ Bước 1 trong từng ý). Ý sau dùng kết quả ý trước thì viện dẫn `(ý a)`. **Câu gốc** (đề đủ các ý) KHÔNG soạn tay: `ghi.mjs` ghép tự động từ các ý — Phần 1 = của chính câu gốc (giữ nguyên), Phần 2 = mỗi ý một dòng nhãn `a)` / `1)` đứng một mình rồi Phần 2 của ý.
+
+**3. Mỗi ý MỘT HÌNH RIÊNG** (hình lời giải = `anh_dap_an` của từng ý; hình đề vẫn ở bài `anh_de`):
+  - Hình = giả thiết **+** những gì lời giải ý đó dùng (đường phụ, điểm phụ, ký hiệu bằng nhau / vuông góc / song song); không vẽ thừa của ý khác.
+  - Điều vừa chứng minh tô **đỏ** `#d1495b`; đường phụ **đỏ nét đứt**; phần còn lại xanh `#1f3a5f`.
+  - Vẽ bằng code (`scripts/anh/nhan_khong_de.mjs`: `boHinh`, `kiemSvg` phải 0 lỗi; bộ đặt nhãn tự tránh đường — chỉ chỉnh `huong` / `nghieng`). Dựng toạ độ **đúng dữ kiện đề, không đặc biệt hoá** (không cân / vuông trừ khi đề cho); mở từng ảnh kiểm (§A8). Gắn bằng `node --env-file=.env scripts/anh/gan_hinh.mjs <thư mục> --thay --ghi`.
+  - Câu đơn (không thuộc bài nhiều ý) cũng một hình lời giải.
+
+**4. Hiển thị (đã làm 07/12, chờ Create Deployment).** Lời giải có dòng `Bước N:` ⇒ hình ở **góc trên PHẢI**, lời giải bên **TRÁI** (hình ~40% bề ngang, tối đa 320 px; điện thoại không nổi, hình đứng trên) ở mọi nơi xem — duyệt, Kho đề thi, test, trên lớp, TA, app HS, ôn thi, bản in. Đề bài trong khung tông nhạt, mỗi ý một khung; công thức **cùng cỡ** chữ thường, chữ cái + số trong công thức dùng Times. Lời giải KHÔNG có `Bước` (kiểu cũ) hiện y như cũ, ảnh vẫn dưới. Mã: `htmlKhuonBuoc` (`src/screens/kho/ui.tsx`), CSS `.lgb*` (`src/index.css`).
+
+**5. Đề sai.** Lời giải KHÔNG đi đường vòng "chứng minh rồi chỉ ra đề in sai" bằng một Bước phản chứng. Đề sai rõ ràng (đã thử số): theo §A14 (giữ đề in + `**Ghi chú:**` + `Lưu ý:` đầu Phần 2); **khi người duyệt cho sửa đề** ⇒ sửa đề trong DB — ý của bài nhiều ý sửa ở cột `cau_hoi_y` / `da_biet` của ý hoặc `loi_dan` của bài (trigger `_trg_hh_y_ghep` CHẶN sửa thẳng `noi_dung` của ý, tự ghép lại), câu gốc sửa `noi_dung` — lưu biên bản bản cũ, rồi viết lại lời giải theo đề đúng và sửa cả câu nhắc "đề sai" ở Phần 1. (Ca đầu tiên: HHB000993 ý d, 07/12.)
+
+**6. Phạm vi nội dung.** Whitelist của bài / đề / đề cương theo luật khối (không đổi). Riêng chủ đề Thales K8: [K8-15b].
+
+**7. Soạn câu MỚI.** Tệp soạn (§A10): sau `**Phần 1. Hướng dẫn**` là `**Phần 2. Trình bày**` có `Bước N:`; đủ **hình giải riêng từng ý** (`**Hình giải:**` — bài nhiều ý: một tệp / ý, tên theo ý); không viết `**Sơ đồ tư duy**` (K7–K9). Trạm kiểm kiểm tay vì cổng CHƯA đọc khuôn Bước (nợ §C10 #21): mỗi ý có `Bước 1:`, có `Vậy`, số `$` chẵn, mỗi mốc có căn cứ, hình có và đúng từng ý.
+
+**8. Lô CHUẨN HOÁ lại câu CŨ** (Thùy 07/12, đợt Thales K8): chỉ viết lại **Phần 2**, Phần 1 giữ nguyên trên ERP (`ghi.mjs` ghép Phần 1 cũ lấy từ DB + Phần 2 mới; biên bản lời giải cũ ở `bien-ban/`); soạn bằng **Sonnet**, không Opus — người hậu kiểm sau; chạy theo ĐƠN VỊ một bài (`HHB…` hoặc lô `DON-<dạng>`); chưa có lệnh thì KHÔNG chuẩn hoá chủ đề / khối khác. Công cụ ở thư mục `kho-rules/hinh/lo/k8-chuan-hoa-loi-giai/` (bảng "Công cụ Hình"). Đã xong 07/12: 11 chuyên đề Thales K8 (595 câu); K7, K9, các chuyên đề K8 khác chưa.
 
 ## A7. Tách ý và cấu trúc đề
 
@@ -184,8 +232,8 @@
   1. `**Đề:**` — nguyên văn (đã sửa lỗi in hiển nhiên), xuống dòng đơn; bỏ "(0,5 điểm)", "(1 điểm)"; ô trống viết `…`. Câu tách ý: đề = lời dẫn của bài + đúng ý đó, tự đủ nghĩa.
   2. Phương án (nếu có).
   3. Các dòng tuỳ chọn, mỗi loại MỘT dòng: `**Hình:** <tệp> | nguon=<goc | ve_lai:<a–f> | ve_lenh | ve_moi>` (nhãn nguồn §A8 — cổng báo sai khuôn, nhắc khi thiếu) · `**Hình giải:** <tệp>` · `**Ghi chú:** …` · `**Chưa chắc:** …`.
-  4. `**Phần 1. Hướng dẫn**` (hoặc `**Sơ đồ tư duy**` — §A6).
-  5. `**Phần 2. Trình bày**`.
+  4. `**Phần 1. Hướng dẫn**` (K6 và K11–K12: câu Hình chứng minh có thể thay bằng `**Sơ đồ tư duy**` — §A6; **K7–K9 luôn Phần 1**, không sơ đồ — §A6b).
+  5. `**Phần 2. Trình bày**` (Hình K7–K9: chia `Bước N:` — §A6b, kèm hình giải riêng từng ý).
 - **Cuối tệp**: `## GHI CHÚ CHO NGƯỜI DUYỆT` — câu không nhập + vì sao, bộ sách đoán theo nội dung, phạm vi kiến thức đã áp; không có gì ⇒ ghi `Không`.
 - **Khuôn từng loại câu**:
   - **Trắc nghiệm**: đủ 4 dòng `A. ` `B. ` `C. ` `D. ` (phương án là hình ⇒ vẫn 4 dòng, mỗi dòng mô tả hình); `dap_an` = một chữ cái. Giải RA kết quả rồi đối chiếu, loại phương án bằng LÍ DO, không thử từng phương án (trừ bài bản chất là thử chọn). Câu "tìm khẳng định SAI" ⇒ nêu vì sao từng phương án đúng / sai. Dòng cuối Phần 2 đúng là `Chọn X.` (X trùng `dap_an`). Đề chỉ có 2–3 phương án ⇒ giữ như in + `**Ghi chú:**`, không bịa phương án.
@@ -311,7 +359,7 @@
 | Lượng giác, vectơ, toạ độ | `hgt_cau_hoi` | [09/10 · Thùy] Không đưa hình phẳng THCS vào `hgt`. Ranh giới từng khối: mục Phân kho của khối |
 | Câu Hình của đề thi / đề cương chưa có bài đích | dạng chờ của khối trong `hinh_hoc_cau_hoi` (`HH07000000`, `HH08000000`…) | [10–12/10 · Thùy] |
 
-- Sơ đồ tư duy của câu chứng minh lưu RIÊNG ở `hinh_hoc_cau_so_do` [14/11 · Thùy].
+- Sơ đồ tư duy của câu chứng minh (K6, K11–K12 và 369 câu cũ) lưu RIÊNG ở `hinh_hoc_cau_so_do` [14/11 · Thùy]. **K7–K9 từ 07/12: khuôn Bước §A6b, không sơ đồ.**
 - **Hình LUYỆN — 2 luật bất biến** [13/10 · Thùy]: (a) không đẻ slot: mô hình chỉ là vỏ, bài mô hình chưa dựng = không có dòng `hinh_baitoan`; (b) đo ở Ý, gán ý → bài mô hình qua `hinh_y.baitoan_id` (nullable, gán sau), không tạo bài mô hình từ màn gán. Ý dùng được khi có câu hỏi + đáp án / lời giải + đã duyệt, không cần `baitoan_id`.
 - **Kho bài tự do giữ nguyên văn, chuỗi chuẩn hoá** [09/11 · Thùy]: `hinh_bai` giữ đúng tên điểm như đề gốc. Bài đưa vào CHUỖI mô hình ⇒ đổi tên điểm (cả đề lẫn lời giải) cho khớp bộ điểm của mô hình, không hỏi lại.
 - **Cấm ghép ý của 2 bài kho khác nhau vào 1 đề** (khác tên điểm, khác hình); muốn ghép thì đi qua cành (bài mô hình) [13/10].
@@ -353,7 +401,7 @@
 - **Đáp án trả lời ngắn**: `6`, `4,8`, `28/3`; nhiều đáp số `BD=8; DC=12`; "35 hoặc 10" ⇒ `35; 10`; căn thức giữ `$…$`. **Đáp án là một QUAN HỆ** (còn chữ in hoa / ∥ / ⊥) ⇒ câu `tu_luan`, không lưu `dap_an` [14/11].
 - **Đề TỰ ĐỦ dữ kiện, không cần nhìn hình** [07/10]: dữ kiện chỉ có trên hình (gạch bằng nhau, góc vuông, số đo) ghi thẳng vào đề dạng "Biết …". Bỏ "(h.19)", "như hình vẽ". Ngoại lệ: dạng đọc hình K7 (mục Khối 7).
 - Dòng nguồn đề thi ("(Đề thi HSG Quận 1, 2001–2002)") giữ ở cuối đề. Câu trong kho phải tự đứng — không trỏ câu khác. Đề không chứa gợi ý cách giải.
-- Câu TÍNH / trả lời ngắn: Phần 1 như §A5; Phần 2 các dòng tính, mỗi dòng kèm lí do, kết "Vậy …". Câu CHỨNG MINH (mọi khối, kể cả K7 — §A6): Sơ đồ tư duy §A6. Bài–ý: cột ý của sơ đồ luôn `-` (mỗi ý đã là câu riêng). "Tìm điều kiện" có chứng minh hai chiều cũng là câu chứng minh.
+- Câu TÍNH / trả lời ngắn: Phần 1 như §A5; Phần 2 các dòng tính, mỗi dòng kèm lí do, kết "Vậy …". Câu CHỨNG MINH: **K7 · K8 · K9 ⇒ khuôn Bước §A6b** (Phần 1 card + Phần 2 `Bước N:` + hình riêng từng ý; kể cả câu tính / tìm có ≥ 2 giai đoạn); K6, K11–K12 ⇒ Sơ đồ tư duy §A6 (bài–ý: cột ý của sơ đồ luôn `-`). "Tìm điều kiện" có chứng minh hai chiều cũng là câu chứng minh.
 
 ### Tách ý — mô hình bài–ý
 
@@ -447,6 +495,10 @@
 - [02/11] dòng "1 bài cho…, tính…" trong bản soạn bị bỏ vì tưởng ghi chú ⇒ đó là yêu cầu đề: tự soạn đề.
 - [13/11] hình chỉ nằm ở máy nhà ⇒ máy công ty không ghi được, làm lại 140 hình ⇒ đẩy kho ngay.
 - [14/11] giữa batch mới biết luật sơ đồ tư duy ⇒ đọc luật trình bày mới nhất trước khi giao trạm.
+- [07/12] lời giải K8 dài cả trang, không thấy trình tự ⇒ khuôn Bước (§A6b). Hình giải chung cho cả bài làm ý nào cũng thiếu / thừa nét ⇒ mỗi ý một hình.
+- [07/12] ý d HHB000993: đề in `ES·JS=EH·JH` (đúng là `ES·JH=EH·JS`), lời giải cũ chứng minh rồi phản chứng "đề sai" ⇒ sửa đề (§A6b.5), không để Bước phản chứng.
+- [07/12] ghi chú "chưa dùng đường trung bình" / vòng qua hình bình hành chỉ để né ĐTB ở chủ đề Thales (10 câu) ⇒ [K8-15b]: từ bài 4 dùng đủ công cụ của chủ đề.
+- [07/12] viết LaTeX vào tệp bằng `node -e "…"` / heredoc không nháy trong bash làm mất dấu `\` (`\cdot` thành ký tự điều khiển) ⇒ dùng công cụ Write/Edit hoặc heredoc nháy đơn (`<<'EOF'`), rồi chạy `ghi.mjs` chạy thử (nó chặn ký tự điều khiển).
 - [15/11] phiên bị ngắt, 6 trạm mất bản nháp ⇒ trạm ghi tệp nháp SỚM.
 - [chung] INSERT thêm dòng khi đã có placeholder `la_mac_dinh=true` ⇒ 2 dòng mặc định trùng ⇒ query trước, có placeholder (`loi_giai` NULL) thì UPDATE; đọc lại từ DB sau khi ghi.
 - [chung] nhiều trạm song song ghi đè tệp của nhau ⇒ tên script / thư mục hình PHẢI chứa tên nhóm.
@@ -459,8 +511,9 @@
 | `scripts/anh/ve_hinh_lib.mjs` | Thư viện vẽ: dựng điểm (`mid/foot/inter/rot/ray/bisector/reflect/doiXung/lerp/ngoaiTiep/noiTiep/goc`), nét (`seg/segDash/lineExt/circle/arc/poly`), ký hiệu (`tick/angleMark/rightAngle`), chữ (`label/num/bien/angleText/angleBien/sideText/labelOut`), xuất (`hinh()` + `xuatTat()`, hoặc `svgDoc` + `luu`) |
 | `scripts/anh/ve_hinh_hh101_102.mjs` · `scripts/anh/ve_lai/HH00021-1.mjs` · `scripts/hinh-luyen/ve/K8-thu-1.mjs` | Tệp vẽ mẫu: phần Học · vẽ lại · hình theo ý |
 | `scripts/anh/bang_hinh.mjs <thư mục> <bảng.png>` · `scripts/hinh-luyen/ve/to_soat.mjs <GÓI>` | Gom hình soát bằng mắt · tờ soát hình theo ý |
-| `scripts/anh/nhap_hh_tu_draft.mjs HH000xx draft.md --cam "<regex>" --hinh <dir> --ra <dir>` | Nhập câu phần Học (câu đơn): chuẩn hoá, lọc từ cấm, 1 transaction; `--ghi`; `--lop giang` = kho trên lớp. **Chưa hiểu bài–ý, chưa hiểu sơ đồ tư duy** ⇒ bài nhiều ý / có chứng minh dùng `nhap_lo.mjs` |
-| `kho-rules/hinh/lo/k8T-thales/nhap_lo.mjs "<thư mục>" [--chi-kiem]` | Cổng kiểm + nhập lô Hình–Học có bài–ý + sơ đồ tư duy; chặn từ cấm; lặp tới 0 lỗi |
+| `scripts/anh/nhap_hh_tu_draft.mjs HH000xx draft.md --cam "<regex>" --hinh <dir> --ra <dir>` | Nhập câu phần Học (câu đơn): chuẩn hoá, lọc từ cấm, 1 transaction; `--ghi`; `--lop giang` = kho trên lớp. **Chưa hiểu bài–ý, chưa hiểu sơ đồ tư duy, chưa hiểu khuôn Bước** ⇒ bài nhiều ý / có chứng minh dùng `nhap_lo.mjs` |
+| `kho-rules/hinh/lo/k8T-thales/nhap_lo.mjs "<thư mục>" [--chi-kiem]` | Cổng kiểm + nhập lô Hình–Học có bài–ý + sơ đồ tư duy; chặn từ cấm; lặp tới 0 lỗi. **Còn BẮT câu chứng minh phải có Sơ đồ tư duy (luật 14/11) — trái §A6b cho K7–K9, nợ §C10 #21** |
+| `kho-rules/hinh/lo/k8-chuan-hoa-loi-giai/` (07/12) | **Chuẩn hoá lời giải Hình theo khuôn Bước, MỘT bài một lượt:** `xuat-nguon.mjs <dạng>` (một dạng / lần → `nguon/`) → soạn `<BAI>.md` (chỉ Phần 2, mỗi khối `=== <ma_cau>`) + `hinh-<BAI>.mjs` (`export const HINH = {<ma_cau>: svg}`) → `xuat-anh.mjs <BAI>` (PNG, kiemSvg) → `gan_hinh.mjs anh/<BAI> --thay --ghi` → `ghi.mjs <BAI> [--ghi]` (chạy thử mặc định; một transaction; lời giải cũ lưu `bien-ban/`; câu gốc ghép tự động; kiểm khuôn Bước sau ghi) · câu đơn: lô `DON-<dạng>` · `xem.mjs <BAI>` xem trước · `LUAT-CHO-SPEC.md` (đã gộp vào §A6b / [K8-15b]) |
 | `kho-rules/hinh/lo/k8-thales/bai-nhieu-y/nhap_bai_y.mjs` | Mẫu nhập bài–ý (chạy thử rollback → `--ghi`; kiểm trùng lời dẫn) |
 | `scripts/hinh-k7-cong-goc-them.mjs --dich HH00170\|HH00171\|HH00172 [--ghi]` · `scripts/hinh-k7-thang-hang-goc-khop-the-y.mjs [--ghi]` | Đẩy bài nhiều ý CHƯA tách (dạng chờ K7) vào ba bài Thẳng hàng: bảng `MAP` mã câu → ý thẳng hàng (đã đọc lời giải), tách bài–ý bằng logic `tach.mjs`, tạo thẻ ý ở bài đích, rút câu gốc; script thứ hai đổi `dang_chinh` câu gốc cho khớp thẻ ý + đếm theo công thức màn kho [23/11] |
 | `scripts/anh/hh_lop_chep.mjs` | Chép câu sang kho trên lớp (không xoá gốc); sau đó `fn_hh_lop_xep` |
@@ -468,7 +521,7 @@
 | `scripts/anh/ve_lai_xuat.mjs --khoi <k> \| --bai … \| --bang …` · `ve_lai_bang.mjs <gói>` | Xuất gói vẽ lại · bảng cũ \| mới |
 | `scripts/anh/ve_moi_xuat.mjs --khoi <k> [--chi-duyet] [--bai …] [--moi-goi 6]` + brief `kho-rules/hinh/ve-moi/BRIEF.md` | **Vẽ hình MỚI cho đề thiếu hình** (nhãn `ve_moi`, §A8) [16/11 · Thùy "vẽ hình cho các bài trong kho 7"]: xuất gói theo ĐƠN VỊ = bài nhiều ý (`HHB…`, hình gắn vào BÀI) hoặc câu đơn (`HHC…`); bản chép cùng lời dẫn (bài thẳng hàng) ghép tên `HHBgốc+HHBchép.png`. Trạm Sonnet vẽ → **mở bảng ảnh `bang_hinh.mjs` kiểm TỪNG hình với đề** → gắn: bài nhiều ý `gan_hinh.mjs <thư mục> --bang baiy --nguon ve_moi`, câu đơn `gan_hinh.mjs <thư mục> --nguon ve_moi` (câu đã có hình lời giải mà thiếu hình đề ⇒ đặt tên `…_de.png`). Một gói không trộn bài_y với câu đơn. Câu thuần lý thuyết/trắc nghiệm không có gì để dựng ⇒ trạm ghi "KHÔNG CẦN HÌNH" (không vẽ); bài nhiều ý mà các ý dùng số đo KHÁC nhau ⇒ không gắn hình có ghi số (hình chung của bài mâu thuẫn ý) |
 | `kho-rules/dai/lo/toanmath/anh-batch.mjs day <BATCH> <MA…>` | Đẩy hình đề thi lên kho |
-| `scripts/kho/de-thi/dung-de-tu-soan.mjs` (`docSoDo`) → `ghi.mjs` | Cổng khuôn đề thi (kể cả sơ đồ tư duy), ghi câu + sơ đồ cùng transaction |
+| `scripts/kho/de-thi/dung-de-tu-soan.mjs` (`docSoDo`) → `ghi.mjs` | Cổng khuôn đề thi (kể cả sơ đồ tư duy — tuỳ chọn, không bắt), ghi câu + sơ đồ cùng transaction. **Chưa kiểm khuôn Bước** (§A6b, nợ §C10 #21) |
 | `pdftoppm -r 150 -png …` | Ảnh trang / phóng to chỗ không rõ |
 
 Mỗi trạm soạn Hình nhận ≤ 6 câu. Lời giao trạm vẽ phải ghi thẳng luật phân xử (không chỉ trỏ tệp khác) [13/10].
@@ -1187,7 +1240,7 @@ Mỗi trạm soạn Hình nhận ≤ 6 câu. Lời giao trạm vẽ phải ghi t
 - Hình khối ($V=S_{\text{đáy}}.h$, $S_{xq}=C_{\text{đáy}}.h$…) thuộc Ch X tập 2 — không thuộc HK1. Khi tới mốc kì II: `Thể tích hình hộp chữ nhật là: $V=a.b.c=\dots$ ($cm^3$)`; lăng trụ `$S_{\text{đáy}}=\dfrac12.a.h$` rồi `$V=S_{\text{đáy}}.h$`; đổi đơn vị trước khi tính.
 
 **(b) Trình bày riêng**
-- Câu Hình K7 được GIẢI (CTO phân xử 15/11). Câu chứng minh ⇒ Sơ đồ tư duy (§A6). Câu tính góc, đọc hình ⇒ Phần 1 bằng lời như §A5: `**Mấu chốt:**` (dấu hiệu trong đề ⇒ chọn cặp tam giác nào, trường hợp nào) → các bước → `**Chú ý:**` (bẫy thứ tự đỉnh, góc xen giữa).
+- Câu Hình K7 được GIẢI (CTO phân xử 15/11). **Mọi câu (chứng minh, tính góc, đọc hình) ⇒ Phần 1 bằng lời như §A5 + Phần 2 khuôn BƯỚC §A6b (07/12; thay Sơ đồ tư duy)**: `**Mấu chốt:**` (dấu hiệu trong đề ⇒ chọn cặp tam giác nào, trường hợp nào) → các bước → `**Chú ý:**` (bẫy thứ tự đỉnh, góc xen giữa); Phần 2 `Bước N:` mỗi bước một mốc, mỗi ý một hình riêng. Dấu nhân K7 giữ dấu chấm.
 - Dấu nhân dấu chấm `.`. Căn cứ trong ngoặc viết `(gt)`, không `(giả thiết)`.
 - Khuôn chứng minh K7: tia phân giác ⇒ nêu tia nằm giữa (theo hình) + hai góc bằng nhau · song song ⇒ so le trong / đồng vị bằng nhau · vuông góc ⇒ hai góc kề bù bằng nhau ⇒ mỗi góc $90^\circ$. **Nêu rõ vì sao tia nằm giữa trước khi cộng góc.**
 - Ví dụ đúng khuôn (mỗi dòng một mệnh đề + căn cứ):
@@ -1367,6 +1420,10 @@ Mỗi trạm soạn Hình nhận ≤ 6 câu. Lời giao trạm vẽ phải ghi t
   - Giữa kì I (đề thi + đề cương) [20/10 · Thùy]: đường trung bình tam giác CHỈ dùng cho đề **Ngôi Sao Hoàng Mai** (định nghĩa, tính chất, chiều đảo; gọi tên rõ). Mọi trường khác KHÔNG dùng ⇒ bài có hai trung điểm hai cạnh tự chứng minh bằng hình bình hành (lấy điểm đối xứng: $F$ sao cho $E$ là trung điểm $DF$) / trọng tâm lớp 7 / tam giác bằng nhau / trung tuyến ứng cạnh huyền; không gọi tên, không dùng ngầm. Không treo `**Chưa chắc:**` vì lí do này.
   - Cuối kì I [14/11 · Thùy: "Cho dùng"]: đề KNTT ĐƯỢC dùng đường trung bình của TAM GIÁC, không treo `**Chưa chắc:**`. Đề Cánh Diều / CTST giữ luật bộ sách (tự chứng minh). Lời giải cũ tự chứng minh bằng HBH vẫn đúng.
   - Luôn cấm: đường trung bình HÌNH THANG. Hệ quả Thalès chưa có trong lý thuyết ⇒ vẫn tự chứng minh, không treo cờ.
+- **⭐ [K8-15b] Chủ đề "Định lý Thales" K8 (NCD00209) — phạm vi công cụ theo BÀI (Thùy 07/12)** — áp cho bài học trong kho (Hình–Học), không đổi luật đề giữa kì I ở [K8-15]:
+  - **3 bài đầu = lý thuyết cơ bản, giữ whitelist bài học**: HH00142 Định lý Thales · HH00143 Đường trung bình của tam giác · HH00144 Tính chất đường phân giác.
+  - **Từ bài 4 trở đi dùng FULL công cụ của chủ đề**: HH00151 · 173 · 174 · 175 · 176 · 183 · 184 · 185 · 186 · 187 · 188. "Full" = Thalès thuận + đảo + hệ quả · đường trung bình tam giác (định nghĩa, tính chất, chiều đảo) · tính chất phân giác trong / ngoài, **cộng** mọi thứ đã học trước (chương Tứ giác, lớp 7). Vẫn NGOÀI: đồng dạng · Pythagore (chỉ khi đề cho số buộc phải dùng — vd HHB000938b, 951a, 1020c) · đường trung bình hình thang (luôn cấm).
+  - Hệ quả: lời giải các bài này KHÔNG ghi chú kiểu "chưa dùng đường trung bình" và không vòng qua hình bình hành / Thalès đảo chỉ để né ĐTB. Chiều đảo của ĐTB viết đúng lí do: "(đường thẳng đi qua trung điểm một cạnh của tam giác và song song với cạnh thứ hai thì đi qua trung điểm cạnh thứ ba)"; **không** dùng Thalès với tỉ số 1 để suy ra trung điểm.
 - [K8-13] **Chỗ tài liệu Word tự vi phạm whitelist — giải lại, không chép**:
 
 | Bài | HDG tài liệu dùng | Kho phải làm |
@@ -1377,8 +1434,8 @@ Mỗi trạm soạn Hình nhận ≤ 6 câu. Lời giao trạm vẽ phải ghi t
 | C4 B1 — 6A, 6B | tự chứng minh hệ quả trước khi dùng | mẫu đúng — làm theo |
 
 **(b) Trình bày riêng**
-- [K8-26] Xét theo từng Ý: ý **Tính** (góc, độ dài, tỉ số; "hình gì" kiểu đáp một kết luận) ⇒ Phần 1 bằng lời như Đại; Phần 2 các dòng tính, mỗi dòng kèm lí do; đặt ẩn "Đặt $EC=x$ ($x>0$)". Ý **Chứng minh** (bằng nhau, song song, vuông góc, thẳng hàng, đồng quy, là hình gì, hệ thức, tìm điều kiện) ⇒ Sơ đồ tư duy §A6.
-- [K8-27] Cách nghĩ sơ đồ = **phân tích – tổng hợp** (Pappus; Pólya *working backwards*): đứng ở kết luận hỏi "muốn có cái này thì cần cái gì?", lùi tới giả thiết; mỗi nhánh phải chạm giả thiết / điều đã có. Lí do mỗi bước = đúng tên trong whitelist; kết quả chưa học phải tự chứng minh ⇒ ô riêng. Chuỗi dài quá ~6 tầng ⇒ chọn mốc trung gian (vd "$AKCI$ là hình bình hành"). Mấu chốt luôn nói "kẻ gì, vì dấu hiệu nào trong đề". Trình bày đi xuôi; mỗi mũi tên của sơ đồ = đúng một bước trình bày, cùng lí do — không thêm, không bỏ.
+- [K8-26] Xét theo từng Ý: ý **Tính** (góc, độ dài, tỉ số; "hình gì" kiểu đáp một kết luận) ⇒ Phần 1 bằng lời như Đại; Phần 2 các dòng tính, mỗi dòng kèm lí do; đặt ẩn "Đặt $EC=x$ ($x>0$)". Ý **Chứng minh** (bằng nhau, song song, vuông góc, thẳng hàng, đồng quy, là hình gì, hệ thức, tìm điều kiện) ⇒ ~~Sơ đồ tư duy §A6~~ **từ 07/12: Phần 1 card + Phần 2 khuôn BƯỚC §A6b** (mỗi bước một mốc, mỗi ý một hình riêng); ý Tính cũng chia Bước khi có ≥ 2 đại lượng trung gian.
+- [K8-27] *(07/12: khối sơ đồ không còn ở K8, nhưng cách NGHĨ vẫn là cách chọn các Bước §A6b — mỗi ô cũ = một `Bước N:`, mũi tên = đúng một bước.)* Cách nghĩ sơ đồ = **phân tích – tổng hợp** (Pappus; Pólya *working backwards*): đứng ở kết luận hỏi "muốn có cái này thì cần cái gì?", lùi tới giả thiết; mỗi nhánh phải chạm giả thiết / điều đã có. Lí do mỗi bước = đúng tên trong whitelist; kết quả chưa học phải tự chứng minh ⇒ ô riêng. Chuỗi dài quá ~6 tầng ⇒ chọn mốc trung gian (vd "$AKCI$ là hình bình hành"). Mấu chốt luôn nói "kẻ gì, vì dấu hiệu nào trong đề". Trình bày đi xuôi; mỗi mũi tên của sơ đồ = đúng một bước trình bày, cùng lí do — không thêm, không bỏ.
 - Căn cứ đúng tên, vd `(định lý trung tuyến ứng với cạnh huyền)`, `(tính chất hai đường chéo hình chữ nhật)`, `(dấu hiệu nhận biết hình bình hành)`, `(trường hợp c.g.c)`.
 - [K8-32] Định dạng: `\parallel` (tài liệu gõ `//`), tích độ dài $AB\cdot CD$, dấu nhân `\cdot`.
 - [K8-33] Hình (Hình chung): hình đề của câu `hinh_hoc` theo §A8 (gốc ổn giữ, tệ / có lệnh vẽ lại); dòng `**Ghi chú:** Đọc hình: …` (dữ kiện đọc trên hình gốc). Bài đề KHÔNG cho hình (và bài yêu cầu vẽ hình / biểu đồ / đồ thị) ⇒ vẽ bằng code, khai `**Hình giải:** giai_<nhãn>.png` — một tệp / bài, đủ mọi điểm của mọi ý, chỉ ở lời giải (`anh_dap_an`); điểm phụ lời giải không dùng ⇒ bỏ. Câu trắc nghiệm hình không cần hình giải. Ảnh jpeg trong HDG file Word là hình của bài.
@@ -1542,7 +1599,7 @@ Mỗi trạm soạn Hình nhận ≤ 6 câu. Lời giao trạm vẽ phải ghi t
 - Trước khi dùng đồng dạng [14/11]: được dùng tự do tứ giác, tam giác bằng nhau, cân / đều / vuông, Pythagore, tỉ lệ thức, biến đổi đại số. Sách giải bằng đồng dạng mà có lời giải Thalès gọn, tự nhiên (kẻ song song) ⇒ viết lời giải Thalès; dài / gượng hơn hẳn ⇒ `DE_SAU`.
 
 **(b) Trình bày riêng**
-- [8T-28] Lấy KHUÔN Hình của Khối 8 (ý Tính ⇒ hướng dẫn bằng lời; ý Chứng minh ⇒ Sơ đồ tư duy; dòng ngắn; căn cứ) — chỉ lấy khuôn, không lấy luật thứ tự bài. Căn cứ: "(gt)", "(c.g.c)", "(hệ quả định lí Thalès)".
+- [8T-28] Lấy KHUÔN Hình của Khối 8 (ý Tính ⇒ hướng dẫn bằng lời; ý Chứng minh ⇒ ~~Sơ đồ tư duy~~ khuôn Bước §A6b từ 07/12; dòng ngắn; căn cứ). Hình riêng từng ý như K8; 19 sơ đồ đã nhập (lô 3) giữ nguyên — chỉ lấy khuôn, không lấy luật thứ tự bài. Căn cứ: "(gt)", "(c.g.c)", "(hệ quả định lí Thalès)".
 - Nhịp HSG [14/11]: gộp bước hiển nhiên, nhưng HS giỏi đọc không phải nháp thêm.
 - [8T-29] Đường phụ: Mấu chốt luôn là "kẻ gì, vì dấu hiệu nào" (vd "Khi có góc $60^\circ$, ta nghĩ đến nửa tam giác đều… gợi ý hạ $DH\perp AC$"). Cặp "Phân tích → Giải tóm tắt" của TCHH là mẫu lối viết. Tính góc: kẻ thêm tam giác đều / vuông cân / nửa tam giác đều.
 - [8T-30] Cực trị hình: chứng minh $d\ge d_0$ với mọi vị trí → chỉ ra vị trí đạt → kết luận. Tập hợp điểm: phần thuận → giới hạn → phần đảo → kết luận.
@@ -1811,7 +1868,7 @@ Mỗi trạm soạn Hình nhận ≤ 6 câu. Lời giao trạm vẽ phải ghi t
 
 **(b) Trình bày riêng**
 - Dấu nhân `\cdot`. Căn cứ viết tắt `(gt)`, `(cmt)`, `(câu a)` — không "(giả thiết)", "(chứng minh trên)". Tên căn cứ hay dùng ở K9: `(định lí trung tuyến ứng với cạnh huyền)`, `(tính chất hai tiếp tuyến cắt nhau)`, `(trường hợp c.g.c)`, `(bán kính)`, `(hai góc đối đỉnh)`, `(đường kính là dây lớn nhất)`, `(định lí Pythagore)`.
-- Ý tính / "nêu cách": Phần 1 card như §A5; mỗi bước câu ngắn có động từ + việc + công cụ ("Tính $MO$ bằng định lí Pythagore trong $\triangle OAM$") — không bước cụt chỉ còn kí hiệu. Ý chứng minh ⇒ Sơ đồ tư duy (§A6). Mẫu K9: `kho-rules/dai/lo/toanmath/batch/B005/B005-01.soan.md` Câu 4.2.
+- Ý tính / "nêu cách": Phần 1 card như §A5; mỗi bước câu ngắn có động từ + việc + công cụ ("Tính $MO$ bằng định lí Pythagore trong $\triangle OAM$") — không bước cụt chỉ còn kí hiệu. Ý chứng minh ⇒ ~~Sơ đồ tư duy §A6~~ khuôn BƯỚC §A6b (07/12; mỗi ý một hình riêng). Mẫu K9 (khuôn Phần 1 card; Phần 2 nay chia Bước): `kho-rules/dai/lo/toanmath/batch/B005/B005-01.soan.md` Câu 4.2.
 - Trắc nghiệm: Phần 1 ngắn (mấu chốt); Phần 2 lập luận ngắn nhất (câu lí thuyết: một dòng cho mỗi phương án đúng / sai); dòng cuối `Chọn X.`
 - Bài tính: mỗi phép tính một dòng; đơn vị trong ngoặc sau kết quả `$OA=6$ (cm)`; kết quả có $\pi$ / căn giữ chính xác tới bước cuối, làm tròn **một lần** (`$\approx22{,}11$`); dòng cuối "Vậy …".
 - Bài chứng minh: dòng cuối "Vậy …" nhắc lại đúng điều phải chứng minh; đánh số (1), (2) cho kết quả sẽ ghép.
@@ -2005,7 +2062,7 @@ Biến thể còn thiếu mẫu (gặp thì soạn theo cách giải của dạn
 | `pdftoppm -r 260\|300 -png -singlefile -f <tr> -l <tr> -x -y -W -H "<LV>/goc.pdf" "<LV>/z/<tên>"` | Phóng to chỗ không đọc chắc (toạ độ = 2 × toạ độ ảnh 130 / 150 dpi) |
 | Thư mục làm việc ngoài repo | `C:\Users\WBPC\bk-kho-lam-viec\de-cuong\K9\<MA>\`, `…\de-thi\K9\<MA>\`, `…\bdm\k9\` (`goc.pdf`, `trang\`, `img\`, `tam\`, `z\`) |
 
-- Công cụ vẽ / nhập Hình chung (`ve_hinh_lib.mjs`, `bang_hinh.mjs`, `nhap_hh_tu_draft.mjs`, `nhap_lo.mjs`, `gan_hinh.mjs`): bảng "Công cụ Hình" của mục Hình chung. Bài nhiều ý / có sơ đồ tư duy ⇒ `nhap_lo.mjs`, không `nhap_hh_tu_draft.mjs`.
+- Công cụ vẽ / nhập Hình chung (`ve_hinh_lib.mjs`, `bang_hinh.mjs`, `nhap_hh_tu_draft.mjs`, `nhap_lo.mjs`, `gan_hinh.mjs`): bảng "Công cụ Hình" của mục Hình chung. Bài nhiều ý / có sơ đồ tư duy / khuôn Bước ⇒ `nhap_lo.mjs`, không `nhap_hh_tu_draft.mjs`. Hình K7–K9 từ 07/12: khuôn Bước §A6b.
 
 ---
 
@@ -2458,7 +2515,7 @@ Câu ở dạng chờ luôn là làn 🟡 (DB chặn duyệt câu dạng chờ).
 | 7 | Giao diện: lời giải Hình khoảng cách dòng +20% | Chưa làm |
 | 8 | Vá nhãn các câu đề thi đã ghi sai `nguoi` | Đã đếm 18/11: 52.442 câu (Đại 41.355 · HGT 3.872 · Hình 7.215); nhân chứng = 889 tệp `.soan.md` trong repo; chưa vá |
 | 9 | Cổng `--khoi 6` và `--khoi 12` nhận `kho=hinh_hoc` | Chưa nhận ⇒ K12 tạm ghi `hgt` + Ghi chú; K6 báo điều phối |
-| 10 | `nhap_hh_tu_draft.mjs` (bài học Hình) hiểu mô hình bài–ý + khối Sơ đồ tư duy | Chưa |
+| 10 | `nhap_hh_tu_draft.mjs` (bài học Hình) hiểu mô hình bài–ý + khối Sơ đồ tư duy (K6, K11–K12) + khuôn Bước (K7–K9, §A6b — gộp #21) | Chưa |
 | 11 | Đọc trường `dang=` / `chac=` của dòng câu (§A10) khi ghi ⇒ đề xuất / gán dạng (gộp mục 6 cũ "trạm soạn phân dạng trong cùng lượt") | **Làm một nửa 30/11:** cổng `dung-de-tu-soan.mjs` đã đọc cho câu thường Đại / HGT (`dang_bai` + `dang_bai_chac`) và câu Đúng/Sai (`chu_de`); thử cổng chỉ-kiểm 308 tệp K7 / K8 / K9 không lỗi mới. **Còn:** câu Hình `dang=HH…` (bài đích) chưa đọc — vẫn dạng chờ của khối / `DANG_HINH_K9` · chưa có lượt chạy thử `ghi-batch.sh` (ROLLBACK) nào đi hết tới `ghi.mjs` sau khi vá (lô K7 thử 30/11 dừng ở cổng vì thiếu hình) ⇒ lượt ghi đầu tiên phải chạy thử không `--ghi` trước |
 | 12 | Hai quy ước dữ liệu dòng (đề thi: đoạn cách dòng trống, màn hình gộp · bài học Hình: `\n` đơn) — thống nhất về một | Chưa |
 | 13 | Mọi đường tạo câu có hình đề ghi nhãn nguồn hình, mặc định `goc` (§C12) + lập KẾ HOẠCH vẽ lại hình theo khối × loại hình, có ngân sách token mỗi đợt, Thùy duyệt từng đợt (Thùy 17–18/11) | Chỉ `gan_hinh.mjs` và `ghi.mjs` ghi nhãn; 14.438 / 14.462 hình đề "chưa rõ nguồn" ⇒ checklist chưa dùng được; chưa có kế hoạch vẽ |
@@ -2468,6 +2525,8 @@ Câu ở dạng chờ luôn là làn 🟡 (DB chặn duyệt câu dạng chờ).
 | 18 | Clone: nháp không có cột `menh_de` ⇒ gốc Đúng/Sai không clone được; gốc có hình đề cũng không (§C13) | Chưa làm; cổng hiện bỏ qua các gốc này |
 | 19 | Clone: lời giải 19 dạng còn MỘT mạch (bám mẫu gốc), chưa tách hai phần theo §A5 | Duyệt bằng `mot_phan`; viết lại khi Thùy yêu cầu |
 | 20 | Viết lại lời giải K3 kho cũ sang khuôn hai phần (Khối 3, 20/11) | Đã làm thử 50/2.866 câu (20/11, kết quả tốt: 0 sai đáp số); còn ~2.740 câu chưa có khuôn — chờ Thùy gật khuôn K3 + lệnh quét (§E2 đang cấm quét hàng loạt) |
+| 21 | **Cổng kiểm KHUÔN BƯỚC Hình K7–K9** (§A6b, Thùy 07/12): `dung-de-tu-soan.mjs` + `nhap_lo.mjs` + `nhap_hh_tu_draft.mjs` + `ghi.mjs` chấp khuôn Bước, kiểm mỗi ý có `Bước 1:` / `Vậy` / số `$` chẵn / hình giải riêng từng ý; **`nhap_lo.mjs` đang BẮT Sơ đồ tư duy cho câu chứng minh ⇒ bỏ bắt buộc với K7–K9**; kiểm tên điểm không đè đường (`kiemSvg`) khi nhập hình | Chưa làm — hiện trạm kiểm kiểm tay; `k8-chuan-hoa-loi-giai/ghi.mjs` đã có cổng riêng cho lô chuẩn hoá |
+| 22 | Chuẩn hoá lời giải Hình **cũ** sang khuôn Bước: K8 các chuyên đề ngoài Thales, K7, K9 (đo 07/12: 604 / 10.149 câu `hinh_hoc_cau_hoi` có `Bước 1:`, hầu hết là Thales K8) | Chỉ làm theo lệnh từng khối / chuyên đề của Thùy (§A6b.8) |
 
 Cho tới khi các mục trên xong: batch chạy bằng script hiện có, áp luật Phần A/B; câu ghi `da_duyet=false`, rồi DB tự duyệt khi máy gán dạng mức cao cho câu đủ điều kiện §C6 (trigger 05/11) — làn tự vào kho đang chạy bằng đường này.
 
