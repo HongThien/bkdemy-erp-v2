@@ -18,10 +18,14 @@ const fBoc = existsSync(join(LV, 'de.boc.json')) ? join(LV, 'de.boc.json') : joi
 const khung = JSON.parse(readFileSync(fBoc, 'utf8'))
 
 const khoi = new Map()
+const ghiChu = [] // `## GHI CHÚ CHO NGƯỜI DUYỆT` của từng phần — gộp lại cuối tệp ghép (07/12, TM-CKI-2026)
+let luat = ''
 for (let n = 1; n <= +SO; n++) {
   const md = readFileSync(join(HERE, `${MA}.p${n}.soan.md`), 'utf8').replace(/\r\n/g, '\n')
+  if (!luat) luat = md.match(/^luat: \S+/m)?.[0] ?? ''
   const iGc = md.search(/^## GHI CHÚ/m)
   const than = iGc >= 0 ? md.slice(0, iGc) : md
+  if (iGc >= 0) { const gc = md.slice(iGc).replace(/^## GHI CHÚ[^\n]*\n/, '').trim(); if (gc && !/^Không\.?$/.test(gc)) ghiChu.push(`### Phần p${n}\n\n${gc}`) }
   for (const kc of than.split(/^(?=### )/m).slice(1)) {
     const nhan = kc.match(/^### (.+?) \| /)[1]
     if (khoi.has(nhan)) throw new Error('trùng ' + nhan + ' (p' + n + ')')
@@ -31,11 +35,12 @@ for (let n = 1; n <= +SO; n++) {
 const thieu = khung.cau.filter((q) => !khoi.has(q.nhan)).map((q) => q.nhan)
 if (thieu.length || khoi.size !== khung.cau.length) throw new Error(`thiếu / thừa câu: thiếu ${thieu.join(' ')} · có ${khoi.size}/${khung.cau.length}`)
 
-let md = `# ĐỀ | ${khung.ten}\nnam: ${khung.nam}\nbo_sach: KNTT\nkieu: de_cuong\n`
+let md = `${luat ? luat + '\n\n' : ''}# ĐỀ | ${khung.ten}\nnam: ${khung.nam}\nbo_sach: KNTT\nkieu: de_cuong\n`
 for (const p of khung.phan) {
-  md += `\n## PHẦN ${p.thu_tu} | ${p.ten} | tu_luan\n`
+  md += `\n## PHẦN ${p.thu_tu} | ${p.ten} | ${p.dang_thuc ?? 'tu_luan'}\n` // trước 07/12 ghi cứng tu_luan cho mọi phần
   for (const q of khung.cau.filter((c) => c.phan === p.thu_tu)) md += `\n${khoi.get(q.nhan)}\n`
 }
+md += `\n## GHI CHÚ CHO NGƯỜI DUYỆT\n\n${ghiChu.length ? ghiChu.join('\n\n') : 'Không'}\n`
 writeFileSync(FULL, md)
 
 const r = spawnSync('node', ['scripts/kho/de-thi/dung-de-tu-soan.mjs', FULL, '--lam-viec', LV, '--khoi', '6'], { cwd: REPO, encoding: 'utf8' })
