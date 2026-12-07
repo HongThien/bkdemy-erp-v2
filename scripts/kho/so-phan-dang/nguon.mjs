@@ -1,5 +1,6 @@
 // SỔ PHÂN DẠNG — bước nguồn (CHỈ ĐỌC DB). Thùy 07/12: bản đồ đọc trọn MỘT lần để viết sổ; trạm phân dạng chỉ đọc sổ.
-//   node scripts/kho/so-phan-dang/nguon.mjs <khoi>
+//   node scripts/kho/so-phan-dang/nguon.mjs <khoi> [--nhanh toan,hgt]
+//   --nhanh: nhánh bản đồ Đại lấy vào sổ (mặc định 'toan' — như K6–K9). K10–12 có chủ đề nhánh 'hgt' (Véc tơ K10, Toạ độ không gian K12) ⇒ '--nhanh toan,hgt'.
 // Ghi kho-rules/dai/so-phan-dang/k<khoi>/_nguon/<NCD>.md (nguyên văn mô tả + lý thuyết + ví dụ từng dạng của MỘT chủ đề nhánh Toán)
 //   + van-tay.json {NCD: md5 nội dung bản đồ của chủ đề} — so với vân tay ghi trong đầu sổ để biết sổ nào đã cũ.
 import pg from 'pg'
@@ -8,20 +9,22 @@ import path from 'node:path'
 import crypto from 'node:crypto'
 
 const khoi = process.argv[2]
+const iNh = process.argv.indexOf('--nhanh')
+const nhanh = iNh > 0 ? process.argv[iNh + 1].split(',').map((x) => x.trim()).filter(Boolean) : ['toan']
 if (!khoi) { console.error('Dùng: node scripts/kho/so-phan-dang/nguon.mjs <khoi>'); process.exit(2) }
 const env = fs.readFileSync('.env', 'utf8').match(/^\s*DATABASE_URL\s*=\s*(.+?)\s*$/m)[1].replace(/^["']|["']$/g, '')
 const c = new pg.Client({ connectionString: process.env.DATABASE_URL_RO ?? env }); await c.connect()
 await c.query('begin read only')
 const rows = (await c.query(`
-  select cd.id cd_id, cd.ten chu_de, cdx.mo_ta cdx_mo_ta, cdx.ten chuyen_de, n.ten nhom, n.mo_ta nhom_mo_ta, n.ly_thuyet nhom_lt,
+  select cd.id cd_id, cd.ten chu_de, cd.nhanh, cdx.mo_ta cdx_mo_ta, cdx.ten chuyen_de, n.ten nhom, n.mo_ta nhom_mo_ta, n.ly_thuyet nhom_lt,
          d.id, d.ten, d.mo_ta, d.ly_thuyet, d.vi_du
     from dai_bdm_dang_bai d
     join dai_bdm_nhom n on n.id = d.nhom_id
     join dai_bdm_chu_de cd on cd.id = n.chu_de_id
     join dai_bdm_chuyen_de cdx on cdx.id = n.chuyen_de_id
     left join dai_bdm_o o on o.chu_de_id = n.chu_de_id and o.chuyen_de_id = n.chuyen_de_id
-   where cd.khoi = $1 and cd.nhanh = 'toan'
-   order by cd.thu_tu, o.thu_tu, n.thu_tu, d.thu_tu`, [khoi])).rows
+   where cd.khoi = $1 and cd.nhanh = any($2)
+   order by cd.thu_tu, ${nhanh.length > 1 ? 'cd.id, ' : ''}o.thu_tu, n.thu_tu, d.thu_tu`, [khoi, nhanh])).rows
 await c.query('rollback'); await c.end()
 
 const goc = path.join('kho-rules', 'dai', 'so-phan-dang', 'k' + khoi)
@@ -34,7 +37,7 @@ const vanTay = {}
 let stt = 0
 for (const [id, ds] of theoCd) {
   stt++
-  const md = [`# Nguồn bản đồ — K${khoi} · Chủ đề ${String(stt)}: ${ds[0].chu_de} (${id}) · ${ds.length} dạng`, '']
+  const md = [`# Nguồn bản đồ — K${khoi} · Chủ đề ${String(stt)}: ${ds[0].chu_de} (${id})${ds[0].nhanh !== 'toan' ? ` · nhánh ${ds[0].nhanh}` : ''} · ${ds.length} dạng`, '']
   
   let nh = ''; const nhDa = new Set()
   for (const d of ds) {

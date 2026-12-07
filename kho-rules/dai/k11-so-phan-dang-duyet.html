@@ -1,0 +1,940 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>K11 — Sổ phân dạng: chờ Thùy duyệt</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css"><script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})"></script>
+<style>:root{--bg:#f6f7f9;--c:#fff;--t:#1b1f24;--m:#5b6573;--b:#d9dee5;--a:#1f5fbf;--ok:#1a7f4b}@media(prefers-color-scheme:dark){:root{--bg:#14171b;--c:#1d2127;--t:#e8ebef;--m:#9aa5b1;--b:#333a43;--a:#7fb0ff;--ok:#5fcf93}}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.55 system-ui,sans-serif}main{max-width:1000px;margin:0 auto;padding:16px 16px 150px}h1{font-size:22px}h2{font-size:20px;color:var(--a);margin:0 0 6px}h3{font-size:16px;margin:16px 0 6px}h4{font-size:15px;margin:12px 0 4px;color:var(--a)}
+.cd{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:0 0 18px}.q{border:1px solid var(--b);border-radius:10px;padding:8px 12px;margin:0 0 10px}.mt{border:2px solid var(--a)}.q.xong{border-color:var(--ok);border-width:2px}
+.lab{color:var(--m);font-size:14px}.m{color:var(--m);font-size:14px}.o{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px}.o label{cursor:pointer}.gc{width:100%;box-sizing:border-box;margin-top:6px;padding:6px 8px;border:1px solid var(--b);border-radius:6px;background:var(--bg);color:var(--t)}
+details{margin-top:10px}summary{cursor:pointer;color:var(--a)}.md{font-size:14.5px}.li{margin:2px 0}code{font-size:13px;background:var(--bg);padding:0 4px;border-radius:4px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--c);border-top:2px solid var(--a);padding:8px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.bar button{background:var(--a);color:#fff;border:0;border-radius:8px;padding:8px 14px;font-size:15px;cursor:pointer}textarea{width:100%;height:90px}</style></head><body><main>
+<h1>K11 — Sổ phân dạng (đọc bản đồ một lần, trạm chỉ đọc sổ)</h1>
+<p class="m">Mỗi chủ đề: <b>Ranh giới đề xuất</b> (chỗ hai dạng chồng nhau — chị chốt một lần, mọi trạm theo) · <b>Kiểu bài chưa có dạng</b> (thấy ở đề thi thật). Phần gập là nội dung sổ để tra. Chưa ghi DB, chưa sửa bản đồ.</p>
+<section class="cd mt"><h2>Chỗ các sổ nói khác nhau — chốt trước</h2><p class="m">Mỗi sổ do một trạm viết riêng (07/12; 4 chủ đề Đại — chủ đề Hình NCD00208 "Quan hệ song song trong không gian" thuộc nhánh Hình, không viết sổ ở lượt này). Hai sổ Dãy số ↔ Giới hạn do cùng một trạm viết, đã chốt chung một luật. Ba sổ còn lại không nói ngược nhau; Claude chỉ thêm một dòng cho khớp. Chị hậu kiểm; không đồng ý dòng nào thì nói luật khác, Claude sửa lại sổ.</p><div class="q" data-k="XUYEN-CX1" data-nhan="XUYEN · CX1 · Dãy số có số hạng lượng giác ($u_n=\cos n$, $u_n=\sin\frac{n\pi}{2}$): tính số hạng, tăng / giảm, bị chặn"><div class="t"><b>CX1. Dãy số có số hạng lượng giác ($u_n=\cos n$, $u_n=\sin\frac{n\pi}{2}$): tính số hạng, tăng / giảm, bị chặn</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> sổ Lượng giác ⇒ NCD00093 · sổ Dãy số: mục A chỉ ghi "giá trị lượng giác ⇒ NCD00090" (dễ đọc ngược)<br><span class="lab">Đề xuất:</span> <b>⇒ NCD00093 (<code>NDB00593</code>, <code>NDB00600</code>, <code>NDB01020</code>); có lấy giới hạn (kẹp $\lvert \sin n\rvert \le1$) ⇒ NCD00186 <code>NDB01149</code></b><br><span class="lab">Vì sao:</span> Khâu quyết định là kỹ năng dãy số; giá trị lượng giác chỉ là bước tính số hạng. Đã thêm dòng vào mục A sổ Dãy số<br><span class="lab">Câu chứng:</span> <span class="m">(máy để vừa ở <code>NDB01020</code>)</span></div>
+<div class="o"><label><input type="radio" name="XUYEN-CX1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="XUYEN-CX1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="XUYEN-CX1" placeholder="ghi chú / luật đúng"></div></section><section class="cd"><h2>Lượng giác (NCD00090)</h2>
+<h3>Ranh giới đề xuất (19)</h3><div class="q" data-k="NCD00090-C1" data-nhan="NCD00090 · C1 · Cho sẵn điểm biểu diễn (hình), hỏi điểm đó biểu diễn góc / họ số đo nào"><div class="t"><b>C1. Cho sẵn điểm biểu diễn (hình), hỏi điểm đó biểu diễn góc / họ số đo nào</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00569</code> vs <code>NDB00565</code><br><span class="lab">Đề xuất:</span> <b><code>NDB00565</code></b><br><span class="lab">Vì sao:</span> Mô tả 00569 ghi rõ "cho sẵn điểm biểu diễn, hỏi biểu diễn góc nào ⇒ Số đo góc lượng giác". Cả 2 ví dụ bản đồ của 00569 và nhãn người T111000000075 đi ngược mô tả — mô tả thắng ví dụ<br><span class="lab">Câu chứng:</span> <span class="m">T111000000075 (người 00569); ví dụ 1b, 2a của 00569</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C2" data-nhan="NCD00090 · C2 · Biểu thức SỐ (không ẩn), viết đủ, hỏi giá trị, bấm máy ra số — kể cả thu gọn được bằng công thức cộng / tích ↔ tổng / ghép cặp"><div class="t"><b>C2. Biểu thức SỐ (không ẩn), viết đủ, hỏi giá trị, bấm máy ra số — kể cả thu gọn được bằng công thức cộng / tích ↔ tổng / ghép cặp</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01618</code> vs <code>NDB00954</code> / <code>00962</code> / <code>00984</code> / <code>00968</code><br><span class="lab">Đề xuất:</span> <b>Không có "…" ⇒ <code>NDB01618</code> (thắng "dạng sau thắng"); có "…" / dãy dài cách đều ⇒ <code>NDB00954</code></b><br><span class="lab">Vì sao:</span> Mô tả 01618: "tất cả … đủ ngắn, không chứa dấu …, bấm máy … đều đưa vào dạng này"; mô tả 00954: "rất dài". Ví dụ 1 của 00954 ($\cos^220^\circ+\cos^240^\circ+\cos^250^\circ+\cos^270^\circ$, viết đủ) lệch ⇒ theo mô tả về 01618<br><span class="lab">Câu chứng:</span> <span class="m">T111000000768 (máy 00954); T11100000010360, T111000000785 (máy 00962); T1110000001392 (máy 00968); T11100000010352, 10353, T1110000003302 (máy vừa 01618)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C3" data-nhan="NCD00090 · C3 · Viết lại / rút gọn một biểu thức (có ẩn, hoặc đáp án là biểu thức) bằng ĐÚNG MỘT lần công thức"><div class="t"><b>C3. Viết lại / rút gọn một biểu thức (có ẩn, hoặc đáp án là biểu thức) bằng ĐÚNG MỘT lần công thức</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> nhóm Nhận dạng (00967 / 00958 / 00963 / 00961) vs nhóm Rút gọn (00984 / 00960 / 00962 / 00966)<br><span class="lab">Đề xuất:</span> <b>Một lần công thức ⇒ nhóm Nhận dạng, theo công thức; ≥ 2 bước (đảo pha rồi gom, nhiều cặp) ⇒ nhóm Rút gọn. Đáp án là SỐ, biểu thức không ẩn ⇒ #2</b><br><span class="lab">Vì sao:</span> Lưu ý nhóm Nhận dạng của Thùy; nhãn người T111000000198 (00963) khớp<br><span class="lab">Câu chứng:</span> <span class="m">T1110000003333 (máy 00984 ⇒ 00967); T1110000001393 (2 bước ⇒ 00984 đúng); T1110000006789 (máy 00967, phương án trộn ⇒ dạng cuối trong nhóm)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C4" data-nhan="NCD00090 · C4 · GTLG các góc trong tam giác"><div class="t"><b>C4. GTLG các góc trong tam giác</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00951</code> vs <code>NDB00952</code> vs nhóm Rút gọn<br><span class="lab">Đề xuất:</span> <b>Chỉ cần đảo pha (kể cả câu chọn mệnh đề) ⇒ <code>NDB00952</code>; cần thêm công thức cộng / nhân đôi / tổng ↔ tích để biến đổi đẳng thức ⇒ dạng Rút gọn của công thức chính, <code>vua</code>; nhận dạng tam giác (vuông / cân) ⇒ trống <code>THIẾU DẠNG</code> (D)</b><br><span class="lab">Vì sao:</span> Mô tả 00952: "bài tập GTLG các góc trong tam giác cũng đưa vào dạng này"; 00952 đứng sau 00951<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010361, T1110000001389 (máy 00951 ⇒ 00952); T111000000627 (máy vừa 00952); T1110000001416, 1417</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C5" data-nhan="NCD00090 · C5 · Giả thiết $\sin\alpha+\cos\alpha=s$, hỏi $\sin2\alpha$, $\sin4\alpha$"><div class="t"><b>C5. Giả thiết $\sin\alpha+\cos\alpha=s$, hỏi $\sin2\alpha$, $\sin4\alpha$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00955</code> vs <code>NDB00959</code><br><span class="lab">Đề xuất:</span> <b><code>NDB00955</code></b><br><span class="lab">Vì sao:</span> Khâu quyết định là bình phương giả thiết tổng; 00959 cần "cho MỘT giá trị lượng giác"<br><span class="lab">Câu chứng:</span> <span class="m">T111000000622 (máy vừa 00959)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C6" data-nhan="NCD00090 · C6 · Cho một GTLG, nhiều ý hỏi công thức cộng, nhân đôi, nửa góc"><div class="t"><b>C6. Cho một GTLG, nhiều ý hỏi công thức cộng, nhân đôi, nửa góc</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> 00968 / 00959 / 00949<br><span class="lab">Đề xuất:</span> <b>Dạng có nhiều ý nhất; hoà ⇒ dạng đứng sau; mức <code>vua</code></b><br><span class="lab">Vì sao:</span> Luật A3 "theo ý trọng tâm / phần lớn các ý"<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001187 (máy 00968; ý b, c nhân đôi – hạ bậc ⇒ 00959); T111000000621 (00959)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C6" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C7" data-nhan="NCD00090 · C7 · Rút gọn / chứng minh dùng công thức nhân ba $\cos3x$, $\sin3x$"><div class="t"><b>C7. Rút gọn / chứng minh dùng công thức nhân ba $\cos3x$, $\sin3x$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00960</code> vs <code>NDB00956</code><br><span class="lab">Đề xuất:</span> <b><code>NDB00960</code></b><br><span class="lab">Vì sao:</span> Nhân ba là hệ quả nhân đôi + cộng; 00956 loại trừ mọi công thức ngoài hệ thức cơ bản<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001319</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C7" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C7" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C7" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C8" data-nhan="NCD00090 · C8 · Đề cho hệ thức tương đương một GTLG ($\sin\alpha=\sqrt3\cos\alpha$); biểu thức đẳng cấp bậc hai khi biết $\tan$"><div class="t"><b>C8. Đề cho hệ thức tương đương một GTLG ($\sin\alpha=\sqrt3\cos\alpha$); biểu thức đẳng cấp bậc hai khi biết $\tan$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> 00949 / 00953 vs <code>NDB00956</code><br><span class="lab">Đề xuất:</span> <b>Hệ thức ⇔ $\tan\alpha=k$ rồi hỏi GTLG khác ⇒ <code>NDB00949</code>; hỏi biểu thức đẳng cấp (bậc nhất hoặc bậc hai) ⇒ <code>NDB00953</code></b><br><span class="lab">Vì sao:</span> Cùng cách giải: chia cho $\cos$ / $\cos^2$; 00956 là dạng vét<br><span class="lab">Câu chứng:</span> <span class="m">T1110000003332 (máy vừa 00956)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C8" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C8" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C8" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C9" data-nhan="NCD00090 · C9 · Vật quay thực tế: kim đồng hồ (cả tìm lúc hai kim vuông góc); vật quay đều, hỏi độ cao / độ dài bóng ở một vị trí / thời điểm khi đề không cho công thức"><div class="t"><b>C9. Vật quay thực tế: kim đồng hồ (cả tìm lúc hai kim vuông góc); vật quay đều, hỏi độ cao / độ dài bóng ở một vị trí / thời điểm khi đề không cho công thức</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00567</code> / <code>NDB00995</code> / trống<br><span class="lab">Đề xuất:</span> <b>Kim đồng hồ ⇒ <code>NDB00567</code>; hỏi một đại lượng tại vị trí / thời điểm ⇒ <code>NDB00995</code></b><br><span class="lab">Vì sao:</span> Lưu ý Thùy: thực tế góc lượng giác không để "chưa chắc"; nhãn người T111000000194 (kim phút ⇒ 00567); mô tả 00995 không đòi đề cho sẵn công thức, 00995 đứng sau 00567<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001414 (trống); T1110000003255 (máy vừa 00995); T1110000001425 (trống)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C9" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C9" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C9" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C10" data-nhan="NCD00090 · C10 · Thực tế dùng công thức lượng giác, không phải tổng hợp dao động (dây cáp, ăng-ten: $\tan(\alpha-\beta)$; quả golf: $\sin2\theta$)"><div class="t"><b>C10. Thực tế dùng công thức lượng giác, không phải tổng hợp dao động (dây cáp, ăng-ten: $\tan(\alpha-\beta)$; quả golf: $\sin2\theta$)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00986</code> vs dạng tính bằng công thức<br><span class="lab">Đề xuất:</span> <b>Theo cách giải: dạng "Cho một giá trị … công thức" của công thức chính (00968, 00959…), mức <code>vua</code></b><br><span class="lab">Vì sao:</span> 00986 chỉ là tổng hợp hai dao động cùng biên độ; cách giải quyết dạng<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001418, 1428 (trống); T111000000571 (máy vừa 00959)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C10" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C10" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C10" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C11" data-nhan="NCD00090 · C11 · Thực tế phương trình lượng giác hỏi GÓC (hoặc biến khác thời gian)"><div class="t"><b>C11. Thực tế phương trình lượng giác hỏi GÓC (hoặc biến khác thời gian)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01011</code> vs trống<br><span class="lab">Đề xuất:</span> <b><code>NDB01011</code></b><br><span class="lab">Vì sao:</span> Cùng cách giải: lập phương trình theo biến rồi chọn nghiệm trong miền thực tế<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001177, 1178 (trống)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C11" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C11" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C11" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C12" data-nhan="NCD00090 · C12 · Phương trình nghiệm đặc biệt ($=0$, $\pm1$) với góc $ax+b$"><div class="t"><b>C12. Phương trình nghiệm đặc biệt ($=0$, $\pm1$) với góc $ax+b$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00575</code> vs <code>NDB00576</code><br><span class="lab">Đề xuất:</span> <b>Góc $x$ thuần ⇒ 00575; góc $ax+b$ ⇒ 00576</b><br><span class="lab">Vì sao:</span> Mô tả 00575 viết "$\sin x$ / $\cos x=-1;0;1$"; khâu khác biệt của 00576 là giải theo góc $ax+b$<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010318 (máy vừa 00576)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C12" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C12" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C12" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C13" data-nhan="NCD00090 · C13 · $\sin u=\cos v$ / $\sin u\pm\cos v=0$; $\sin u\pm\cos u=0$"><div class="t"><b>C13. $\sin u=\cos v$ / $\sin u\pm\cos v=0$; $\sin u\pm\cos u=0$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01007</code> vs <code>NDB01014</code> vs <code>NDB01016</code><br><span class="lab">Đề xuất:</span> <b>Cùng tên hàm hai vế ⇒ 01007; sin ↔ cos hệ số $\pm1$, vế phải 0 (kể cả $u=v$) ⇒ 01014; hệ số khác $\pm1$ hoặc vế phải $\ne0$ ⇒ 01016</b><br><span class="lab">Vì sao:</span> Mô tả 01014 nêu rõ "u, v giống hoặc khác"; ví dụ 2 của 01007 ($\cos(2x-\frac{\pi}{3})=\sin(x+\frac{\pi}{6})$) lệch mô tả 01014 ⇒ theo mô tả<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001332 (máy 01007 ⇒ 01014); T111000000819 (01014)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C13" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C13" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C13" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C14" data-nhan="NCD00090 · C14 · Phương trình có một bình phương, khuyết bậc nhất ($\sin^2x=\frac14$, $4\cos^22x-3=0$)"><div class="t"><b>C14. Phương trình có một bình phương, khuyết bậc nhất ($\sin^2x=\frac14$, $4\cos^22x-3=0$)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01015</code> vs <code>NDB01017</code><br><span class="lab">Đề xuất:</span> <b><code>NDB01015</code></b><br><span class="lab">Vì sao:</span> Đối xứng lưu ý Thùy ở 00998 / 00999: khuyết bậc nhất không phải "bậc hai đặt ẩn phụ"<br><span class="lab">Câu chứng:</span> <span class="m">— (T111040101285 là kiểu có bình phương ⇒ 01015)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C14" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C14" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C14" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C15" data-nhan="NCD00090 · C15 · Trên khoảng / đoạn với phương trình không cơ bản một góc: hai vế cùng chứa $x$, loại nghiệm theo ĐKXĐ, phương trình tích, đánh giá"><div class="t"><b>C15. Trên khoảng / đoạn với phương trình không cơ bản một góc: hai vế cùng chứa $x$, loại nghiệm theo ĐKXĐ, phương trình tích, đánh giá</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> 00577 / 01009 / 01007 vs <code>NDB01634</code><br><span class="lab">Đề xuất:</span> <b><code>NDB01634</code>; phương trình mở rộng trên khoảng vẫn về dạng của nó (01014 / 01015 / 01016, bậc hai ⇒ 01018)</b><br><span class="lab">Vì sao:</span> 01634 thiếu mô tả; tên "biến thể khác" của nhóm cơ bản trên khoảng; giữ "dạng sau thắng" cho các dạng mở rộng<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001048 (máy vừa 00577); T1110000001412 (máy vừa 01009); T1110000001413 (máy vừa 01634)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C15" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C15" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C15" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C16" data-nhan="NCD00090 · C16 · Tìm $m$ để phương trình có đúng $k$ nghiệm trên đoạn"><div class="t"><b>C16. Tìm $m$ để phương trình có đúng $k$ nghiệm trên đoạn</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01008</code> vs trống<br><span class="lab">Đề xuất:</span> <b><code>NDB01008</code></b><br><span class="lab">Vì sao:</span> Cùng khâu: điều kiện nghiệm theo $m$ (nghiệm của nhân tử chứa $m$ trên đoạn)<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001336 (máy vừa 01008)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C16" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C16" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C16" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C17" data-nhan="NCD00090 · C17 · GTLN–GTNN: hàm cần $\sin^2+\cos^2=1$ để gộp; hàm phân thức / căn của $a\cos^2x+b$"><div class="t"><b>C17. GTLN–GTNN: hàm cần $\sin^2+\cos^2=1$ để gộp; hàm phân thức / căn của $a\cos^2x+b$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00998</code> vs <code>NDB00996</code><br><span class="lab">Đề xuất:</span> <b>Đã ở dạng $a f(u)+b$, $a f^2(u)+b$ (hoặc phân thức / căn của MỘT biểu thức như vậy) ⇒ 00998; phải biến đổi (kể cả $\sin^2+\cos^2=1$) ⇒ 00996</b><br><span class="lab">Vì sao:</span> PP 00996 liệt kê $\sin^2x+\cos^2x=1$ là công thức biến đổi; mô tả 00998 "tìm trực tiếp dựa vào tập giá trị"<br><span class="lab">Câu chứng:</span> <span class="m">T111030203042 (máy 00998 ⇒ 00996); T1110000001327, 1328 (máy vừa 00998)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C17" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C17" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C17" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C18" data-nhan="NCD00090 · C18 · Đơn điệu của $\cos2x$, $\sin(ax+b)$… không cho đồ thị"><div class="t"><b>C18. Đơn điệu của $\cos2x$, $\sin(ax+b)$… không cho đồ thị</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01006</code> vs trống<br><span class="lab">Đề xuất:</span> <b><code>NDB01006</code></b><br><span class="lab">Vì sao:</span> Cùng kỹ năng (khoảng đơn điệu lặp theo chu kỳ); không có dạng nào khác<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001405 (máy vừa 01006)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C18" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C18" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C18" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00090-C19" data-nhan="NCD00090 · C19 · Đọc hệ số từ đồ thị"><div class="t"><b>C19. Đọc hệ số từ đồ thị</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01004</code> vs <code>NDB01632</code><br><span class="lab">Đề xuất:</span> <b>Chỉ chu kỳ (và $b$ suy từ chu kỳ) ⇒ 01004; thêm biên độ / pha / hằng số hoặc biểu thức các hệ số ⇒ 01632</b><br><span class="lab">Vì sao:</span> Ví dụ 01004 dừng ở chu kỳ và $b$; mô tả 01632 "xác định các hệ số"<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ 01004)</span></div>
+<div class="o"><label><input type="radio" name="NCD00090-C19" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00090-C19" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00090-C19" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (4)</h3><div class="q" data-k="NCD00090-D1" data-nhan="NCD00090 · D1 · Phương trình tích các phương trình cơ bản"><div class="t"><b>D1. Phương trình tích các phương trình cơ bản</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> $(A)(B)=0$ với mỗi nhân tử là phương trình cơ bản (hoặc đặt nhân tử chung ra tích), không có miền nghiệm<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001330, 1195, 1331</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB00576</code></div>
+<div class="o"><label><input type="radio" name="NCD00090-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00090-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00090-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00090-D1" placeholder="ghi chú"></div><div class="q" data-k="NCD00090-D2" data-nhan="NCD00090 · D2 · Biến đổi / nhận dạng tam giác bằng công thức lượng giác"><div class="t"><b>D2. Biến đổi / nhận dạng tam giác bằng công thức lượng giác</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> $A+B+C=\pi$ kèm hệ thức cần tổng ↔ tích, công thức cộng; hỏi đẳng thức đúng hoặc tam giác vuông / cân<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001416, 1417</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB00952</code> / <code>NDB00966</code></div>
+<div class="o"><label><input type="radio" name="NCD00090-D2" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00090-D2" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00090-D2" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00090-D2" placeholder="ghi chú"></div><div class="q" data-k="NCD00090-D3" data-nhan="NCD00090 · D3 · Độ dài, diện tích hình trên đường tròn lượng giác"><div class="t"><b>D3. Độ dài, diện tích hình trên đường tròn lượng giác</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Dùng ý nghĩa hình học của sin, cos, tan (toạ độ điểm, trục tang) để tính độ dài / diện tích<br><span class="lab">Câu chứng:</span> <span class="m">T1110000003218</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB00945</code></div>
+<div class="o"><label><input type="radio" name="NCD00090-D3" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00090-D3" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00090-D3" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00090-D3" placeholder="ghi chú"></div><div class="q" data-k="NCD00090-D4" data-nhan="NCD00090 · D4 · Bài toán thực tế tính góc / khoảng cách bằng công thức lượng giác"><div class="t"><b>D4. Bài toán thực tế tính góc / khoảng cách bằng công thức lượng giác</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Tam giác vuông thực tế (cột, dây cáp, ăng-ten, quỹ đạo bóng), tính $\tan(\alpha-\beta)$, $\sin2\theta$<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001418, 1428, T111000000571</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB00968</code> / <code>NDB00959</code> (tạm, C#10)</div>
+<div class="o"><label><input type="radio" name="NCD00090-D4" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00090-D4" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00090-D4" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00090-D4" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: đề xoay quanh góc / cung lượng giác (độ ↔ radian, đường tròn lượng giác, điểm biểu diễn), giá trị lượng giác sin · cos · tan · cot và công thức lượng giác (đảo pha, cộng, nhân đôi, hạ bậc, tổng ↔ tích), hàm số lượng giác (tập xác định, chẵn lẻ, chu kỳ, GTLN–GTNN, đơn điệu, đồ thị), phương trình lượng giác (giải, đếm nghiệm, tham số $m$ theo điều kiện $|m|\le1$ hoặc $a^2+b^2\ge c^2$).</div>
+<div class="li" style="margin-left:0px">• Gồm bài thực tế mà lời giải là góc quay (bánh xe, bánh răng, kim đồng hồ, đu quay) hoặc mô hình $A\sin(\omega t+\varphi)+h$ (dao động, thuỷ triều, nhiệt độ, vòng quay).</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Giới hạn hàm số có sin, cos, tan ($\lim\frac{\sin ax}{bx}$, $\frac{1-\cos x}{x^2}$, đổi biến $t=x-\frac{\pi}{2}$) ⇒ NCD00186 <code>NDB01862</code>.</div>
+<div class="li" style="margin-left:18px">• Giới hạn dãy có $\sin n$, $\cos n$ (kẹp nhờ $|\sin n|\le1$) ⇒ NCD00186 <code>NDB01149</code>.</div>
+<div class="li" style="margin-left:18px">• Hàm lượng giác LIÊN TỤC / gián đoạn (hàm nào liên tục trên $\mathbb R$, khoảng liên tục của $\tan x$) ⇒ NCD00186 <code>NDB01195</code> · <code>NDB01190</code>. Tìm TẬP XÁC ĐỊNH của hàm lượng giác thì ở đây.</div>
+<div class="li" style="margin-left:18px">• Chứng minh phương trình (kể cả có sin, cos) có nghiệm bằng giá trị trung gian $f(a)f(b)&lt;0$ ⇒ NCD00186 <code>NDB01199</code> / <code>NDB01200</code> / <code>NDB01201</code>. Tìm $m$ để phương trình lượng giác có nghiệm bằng điều kiện có nghiệm ($|m|\le1$…) thì ở đây (<code>NDB01008</code>).</div>
+<div class="li" style="margin-left:18px">• Dãy số có số hạng lượng giác ($u_n=\cos n$, $u_n=\sin\frac{n\pi}{2}$): tính số hạng, tăng giảm, bị chặn ⇒ NCD00093 (<code>NDB00593</code>, <code>NDB00600</code>, <code>NDB01020</code>).</div>
+<div class="li" style="margin-left:18px">• Các góc của tam giác / tứ giác lập cấp số nhân ⇒ NCD00093 <code>NDB01353</code>; lập cấp số cộng ⇒ NCD00093 (dạng cấp số cộng theo cách giải). Hệ thức lượng giác giữa các góc tam giác KHÔNG có cấp số thì ở đây.</div>
+
+</div></details>
+<details><summary>Sổ 74 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 00564 · 00565 · 00566 · 00943 · 01631 · 00567 · 00568 · 00944 · 00569 · 01618 · 00945 · 00946 · 00948 · 00951 · 00949 · 00952 · 00953 · 00954 · 00955 · 00956 · 00967 · 00958 · 00963 · 00961 · 00968 · 00959 · 00965 · 00964 · 00984 · 00960 · 00962 · 00966 · 00986 · 00987 · 00988 · 00989 · 00990 · 00991 · 00994 · 00993 · 00995 · 00998 · 00996 · 01633 · 00997 · 00999 · 01000 · 01003 · 01006 · 01004 · 01005 · 01022 · 01002 · 01632 · 00575 · 00576 · 01007 · 00577 · 01009 · 01010 · 01634 · 01011 · 01012 · 01014 · 01015 · 01016 · 01017 · 01018 · 01023 · 01008 · 00583 · 00582 · 00581 · 00584.</p>
+
+<p>Luật chung của sổ:</p>
+<div class="li" style="margin-left:0px">• Dạng VÉT (<code>NDB00956</code>, <code>NDB01632</code>, <code>NDB01634</code>) chỉ nhận câu không vào được dạng cụ thể nào — KHÔNG thắng nhờ đứng sau (mô tả 00956, 01632 ghi rõ).</div>
+<div class="li" style="margin-left:0px">• Lưu ý Thùy ghi trong mô tả THẮNG "dạng sau thắng" khi hai cái ngược nhau (01618 "tất cả …", 00952 "tam giác", 01014 "u, v giống hoặc khác", 00998/00999 "khuyết bậc nhất").</div>
+<div class="li" style="margin-left:0px">• Câu lý thuyết thuộc dạng của mảng đó: đơn vị đo ⇒ 00564 · "$\sin\alpha$ là tung độ" ⇒ 00945 · công thức nghiệm ⇒ 00575 · hệ thức Chasles ⇒ 00566.</div>
+<div class="li" style="margin-left:0px">• Câu chọn khẳng định đúng: dạng theo phương án ĐÚNG. Câu nhiều ý trải ≥ 2 dạng: dạng của nhiều ý nhất; hoà ⇒ dạng đứng sau, mức <code>vua</code> (C#6). Câu Đúng/Sai nhiều mệnh đề ⇒ chỉ gán chủ đề.</div>
+<div class="li" style="margin-left:0px">• Chứng minh đẳng thức / chứng minh biểu thức không phụ thuộc biến = rút gọn: theo công thức tạo kết quả chính đầu tiên.</div>
+
+<h4>Góc lượng giác và giá trị lượng giác của góc › Các yếu tố cơ bản của góc lượng giác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00564</b> · Đổi đơn vị đo của góc</div>
+<div class="li" style="margin-left:18px">• Nhận: đổi độ (độ–phút–giây) ↔ radian; cả câu lý thuyết "1 rad bằng …".</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đổi $-\frac{3\pi}{16}$ rad sang độ, phút, giây.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00565</b> · Số đo góc lượng giác</div>
+<div class="li" style="margin-left:18px">• Nhận: hỏi SỐ ĐO (một số đo, họ $\alpha+k2\pi$, số đo trong khoảng, tìm $k$) của góc cho bằng hình / chiều quay / tia đầu–cuối. Mô tả: cho sẵn ĐIỂM biểu diễn, hỏi điểm đó biểu diễn góc nào ⇒ ở đây (C#1).</div>
+<div class="li" style="margin-left:18px">• Khác: cho số đo, hỏi điểm / tia cuối / góc phần tư / số điểm ⇒ <code>NDB00569</code> · cộng hai góc qua tia chung ⇒ <code>NDB00566</code> · bài thực tế (bánh xe, kim đồng hồ) ⇒ nhóm thực tế.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Cho $\widehat{uOv}=90^\circ$ (hình), số đo góc lượng giác $(Ou,Ov)$ bằng</div>
+<div class="li" style="margin-left:0px">• <b>NDB00566</b> · Cộng góc lượng giác sử dụng Hệ thức Chasles</div>
+<div class="li" style="margin-left:18px">• Nhận: cho số đo hai góc lượng giác có tia chung, tính góc thứ ba; cả câu chọn hệ thức Chasles đúng.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(Ox,Oy)=-270^\circ$, $(Ox,Ot)=150^\circ$. Tính $(Oy,Ot)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00943</b> · Tính độ dài cung tròn</div>
+<div class="li" style="margin-left:18px">• Nhận: $l=R\alpha$ (hoặc tìm $R$, $\alpha$) trên đường tròn thuần toán, KHÔNG có vật thật.</div>
+<div class="li" style="margin-left:18px">• Khác: có yếu tố thực tế ⇒ nhóm thực tế (<code>NDB01631</code>…) (mô tả).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $R=10$ cm. Độ dài cung $40^\circ$ gần bằng</div>
+
+<h4>Góc lượng giác và giá trị lượng giác của góc › Bài toán thực tế về góc lượng giác</h4>
+<p>(Lưu ý Thùy: MỌI bài thực tế về góc lượng giác vào nhóm này, kể cả bài hợp thêm dạng khác — không để "chưa chắc".)</p>
+<div class="li" style="margin-left:0px">• <b>NDB01631</b> · Bài toán thực tế tính độ dài cung tròn</div>
+<div class="li" style="margin-left:18px">• Nhận: vật tròn có thật (quỹ đạo vệ tinh, đu quay, vành bánh), tính độ dài CUNG một điểm đi được ứng với một góc ở tâm; vật không lăn tịnh tiến.</div>
+<div class="li" style="margin-left:18px">• Khác: vật tròn lăn / quay $n$ vòng, hỏi quãng đường vật đi ⇒ <code>NDB00568</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đu quay 20 ô cách đều, bán kính 50 m; ô số 2 đến vị trí ô số 8 đi được quãng đường bao nhiêu?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu ví dụ, lý thuyết — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB00567</b> · Bài toán hỏi số đo góc mà vật thể hình tròn quay được</div>
+<div class="li" style="margin-left:18px">• Nhận: vật chia phần đều (nan hoa, bánh răng, mặt đồng hồ), quay $m$ phần / từ giờ này đến giờ kia; tính góc quay. Mọi bài kim đồng hồ (góc kim quét, góc giữa hai kim, cả tìm lúc hai kim vuông góc) ở đây (đề xuất, C#9).</div>
+<div class="li" style="margin-left:18px">• Khác: cho tốc độ dài ⇒ <code>NDB00944</code> · hỏi một đại lượng (độ cao, bóng) ở vị trí sau khi quay ⇒ <code>NDB00995</code> (C#9).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính góc (độ) kim phút quay được từ 12 giờ đến 14 giờ 35 phút.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00568</b> · Bài toán tính quãng đường vật thể hình tròn di chuyển được</div>
+<div class="li" style="margin-left:18px">• Nhận: cho số vòng (hoặc vòng/phút × thời gian, tốc độ góc), hỏi quãng đường vật tròn lăn được $s=n\cdot2\pi R$.</div>
+<div class="li" style="margin-left:18px">• Khác: cho tốc độ dài, hỏi góc / số vòng ⇒ <code>NDB00944</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bánh xe bán kính 50 cm quay 5 vòng thì quãng đường đi được là</div>
+<div class="li" style="margin-left:0px">• <b>NDB00944</b> · Bài toán tính góc/số vòng quay được khi biết tốc độ dài</div>
+<div class="li" style="margin-left:18px">• Nhận: cho tốc độ dài (km/h, m/s) và bán kính / đường kính, hỏi góc quay hoặc số vòng trong một khoảng thời gian.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bánh đường kính 55 cm, xe chạy 50 km/h; mỗi giây bánh quay bao nhiêu vòng?</div>
+
+<h4>Góc lượng giác và giá trị lượng giác của góc › Giá trị lượng giác của góc lượng giác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00569</b> · Xác định điểm biểu diễn của góc lượng giác</div>
+<div class="li" style="margin-left:18px">• Nhận: cho số đo (một góc hoặc họ $\alpha+k\frac{2\pi}{n}$), hỏi điểm biểu diễn, góc phần tư, vị trí tia cuối (trùng, đối, vuông góc), số điểm biểu diễn.</div>
+<div class="li" style="margin-left:18px">• Khác: cho điểm, hỏi số đo ⇒ <code>NDB00565</code> (mô tả; C#1) · biểu diễn NGHIỆM của phương trình ⇒ <code>NDB00582</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Có bao nhiêu điểm $M$ trên đường tròn gốc $A$ thoả $AM=\frac{\pi}{6}+\frac{k\pi}{2}$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01618</b> · Giá trị lượng giác của góc biết số đo</div>
+<div class="li" style="margin-left:18px">• Nhận: biết số đo MỌI góc; tính GTLG hoặc biểu thức không chứa ẩn, viết đủ (không có "…"), hỏi GIÁ TRỊ, bấm máy ra số. Mô tả: "tất cả … đều vào dạng này" — kể cả biểu thức thu gọn được bằng công thức cộng / tích ↔ tổng ($\sin105^\circ$, $\cos\frac{37\pi}{12}$, $\cos10^\circ\cos30^\circ\cos50^\circ\cos70^\circ$) (C#2).</div>
+<div class="li" style="margin-left:18px">• Khác: có "…" / dãy dài ghép cặp ⇒ <code>NDB00954</code> · đáp án là BIỂU THỨC (vd $\cos58^\circ$), không phải số ⇒ nhóm Nhận dạng / Rút gọn (C#3).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Giá trị $\cot\frac{89\pi}{6}$ là</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu ví dụ, lý thuyết — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB00945</b> · Xác định giá trị lượng giác của góc dựa và tọa độ của điểm biểu diễn</div>
+<div class="li" style="margin-left:18px">• Nhận: cho toạ độ điểm biểu diễn (trực tiếp, qua hình, hoặc một toạ độ + góc phần tư), tính sin, cos, tan, cot / biểu thức. Câu lý thuyết "$\sin\alpha$ bằng tung độ" ở đây (mô tả).</div>
+<div class="li" style="margin-left:18px">• Khác: cho thẳng một GTLG (không qua điểm) ⇒ <code>NDB00949</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $M\left(-\frac35;\frac45\right)$ biểu diễn $\alpha$. Tính $\sin\alpha$, $\cos\alpha$, $\tan\alpha$, $\cot\alpha$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00946</b> · Xác định dấu của giá trị lượng giác</div>
+<div class="li" style="margin-left:18px">• Nhận: cho khoảng của $\alpha$, xét dấu GTLG của $\alpha$ hoặc của $\alpha\pm\pi$, $\frac{\pi}{2}-\alpha$, $-\alpha$…; câu chọn khẳng định về dấu.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\pi&lt;\alpha&lt;\frac{3\pi}{2}$. Khẳng định nào sai: $\cos(-\alpha)&lt;0$; $\tan(\alpha+\pi)>0$; …</div>
+
+<h4>Góc lượng giác và giá trị lượng giác của góc › Nhận diện hệ thức lượng giác cơ bản và các công thức đảo pha</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00948</b> · Nhận diện hệ thức lượng giác cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn đẳng thức đúng/sai trong $\sin^2+\cos^2=1$, $\tan\cdot\cot=1$, $1+\tan^2=\frac{1}{\cos^2}$, $1+\cot^2=\frac{1}{\sin^2}$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Công thức nào sai: $1+\cot^2\alpha=\frac{1}{\cos^2\alpha}$; …</div>
+<div class="li" style="margin-left:0px">• <b>NDB00951</b> · Nhận diện các công thức đảo pha</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn công thức đúng/sai về góc đối, bù, phụ, hơn kém $\pi$ / $\frac{\pi}{2}$; viết một GTLG về góc $\alpha$ bằng một công thức đảo pha. Trộn với hệ thức cơ bản ⇒ vẫn ở đây (dạng sau).</div>
+<div class="li" style="margin-left:18px">• Khác: góc của TAM GIÁC ($A+B+C=\pi$), kể cả câu chọn mệnh đề ⇒ <code>NDB00952</code> (mô tả 00952; C#4).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đẳng thức nào đúng: $\cos(\pi-\alpha)=\cos\alpha$; $\tan\left(\frac{\pi}{2}-\alpha\right)=\cot\alpha$; …</div>
+
+<h4>Góc lượng giác và giá trị lượng giác của góc › Rút gọn, tính giá trị của biểu thức lượng giác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00949</b> · Cho một giá trị lượng giác, tính các giá trị lượng giác còn lại</div>
+<div class="li" style="margin-left:18px">• Nhận: cho một GTLG (+ khoảng của góc), tính sin / cos / tan / cot còn lại của CÙNG góc. Đề cho hệ thức tương đương một GTLG ($\sin\alpha=\sqrt3\cos\alpha$ ⇔ $\tan\alpha=\sqrt3$) cũng ở đây (đề xuất, C#8).</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi biểu thức bậc nhất / bậc nhất theo sin, cos khi biết tan, cot ⇒ <code>NDB00953</code> · hỏi GTLG của góc KHÁC ($a\pm b$, $2a$, $\frac a2$) ⇒ nhóm "Cho một giá trị … công thức" (00968, 00959…).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\tan a=3$, $\pi&lt;a&lt;\frac{3\pi}{2}$. Tính các GTLG còn lại.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00952</b> · Rút gọn hoặc tính giá trị biểu thức sử dụng các công thức đảo pha</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức có góc $k\pi\pm x$, $\frac{k\pi}{2}\pm x$; đảo pha về góc $x$ rồi 1–2 bước đơn giản. Mô tả: bài GTLG các góc trong TAM GIÁC chỉ cần đảo pha ở đây (chứng minh $\sin(A+B+2C)=-\sin C$, câu chọn $\sin(A+C)=\sin B$) (C#4).</div>
+<div class="li" style="margin-left:18px">• Khác: biểu thức số dài có "…" ⇒ <code>NDB00954</code> · sau đảo pha còn biến đổi đại số dài ⇒ <code>NDB00956</code> · cần công thức cộng / nhân đôi / tổng ↔ tích ⇒ nhóm Rút gọn bằng công thức.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Rút gọn $C=\left[1+\tan^2(11\pi-\alpha)\right]\sin^2\left(\alpha-\frac{3\pi}{2}\right)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00953</b> · Cho tan hoặc cot, tính giá trị biểu thức bậc nhất trên bậc nhất của sin và cos</div>
+<div class="li" style="margin-left:18px">• Nhận: biết $\tan$ (hoặc $\cot$), tính $\frac{a\sin+b\cos}{c\sin+d\cos}$ bằng chia cho $\cos$ (hoặc $\sin$). Biểu thức đẳng cấp bậc hai (chia $\cos^2$) cũng ở đây (đề xuất, C#8).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\tan\alpha=2$. Tính $A=\frac{3\sin\alpha+\cos\alpha}{\sin\alpha-\cos\alpha}$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00954</b> · Tính giá trị của biểu thức lượng giác không chứa biến</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức số RẤT dài, có "…" (tổng / tích nhiều góc cách đều); ghép cặp góc phụ / bù / hơn kém $\pi$ về cùng góc rồi dùng hệ thức cơ bản.</div>
+<div class="li" style="margin-left:18px">• Khác: viết đủ, bấm máy ra số ⇒ <code>NDB01618</code> (mô tả 01618; C#2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $P=\tan1^\circ\tan2^\circ\tan3^\circ\cdots\tan89^\circ$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00955</b> · Rút gọn hoặc tính giá trị của biểu thức lượng giác khi biết tổng sin+cos</div>
+<div class="li" style="margin-left:18px">• Nhận: giả thiết $\sin\alpha+\cos\alpha=s$ (hoặc hiệu); bình phương lấy $\sin\alpha\cos\alpha$, rồi tính hiệu, $\sin^3\pm\cos^3$, biểu thức đối xứng — kể cả khi hỏi $\sin2\alpha$, $\sin4\alpha$ (đề xuất, C#5).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\sin a+\cos a=\frac54$. Tính $\sin a\cos a$ và $\sin a-\cos a$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00956</b> · Một số bài toán khác về rút gọn biểu thức lượng giác</div>
+<div class="li" style="margin-left:18px">• Nhận: rút gọn / chứng minh đẳng thức / chứng minh không phụ thuộc $x$ bằng biến đổi đại số tự do (hằng đẳng thức, quy đồng) + hệ thức cơ bản, có thể kèm đảo pha; KHÔNG cần công thức cộng, nhân đôi, hạ bậc, tổng ↔ tích. Chỉ nhận khi không vào dạng nào ở trên (mô tả).</div>
+<div class="li" style="margin-left:18px">• Khác: dùng công thức cộng / nhân đôi / hạ bậc / tổng ↔ tích ⇒ nhóm Rút gọn bằng công thức (00984, 00960, 00962, 00966).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Rút gọn $B=\frac{(\sin x-\cos x)^2-1}{\tan x-\sin x\cos x}$.</div>
+
+<h4>Công thức lượng giác › Nhận dạng công thức lượng giác</h4>
+<p>(Lưu ý nhóm, Thùy: câu trộn nhiều loại công thức ⇒ dạng ĐỨNG CUỐI trong các dạng đó, thứ tự 00967 → 00958 → 00963 → 00961. Viết lại một biểu thức chứa ẩn hoặc góc đã biết số đo mà CHỈ cần áp dụng MỘT lần công thức là ra đáp án ⇒ cũng vào nhóm này, theo công thức dùng (C#3).)</p>
+<div class="li" style="margin-left:0px">• <b>NDB00967</b> · Nhận diện công thức cộng</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn công thức $\sin(a\pm b)$, $\cos(a\pm b)$, $\tan(a\pm b)$ đúng/sai; viết lại / rút gọn bằng đúng một lần công thức cộng.</div>
+<div class="li" style="margin-left:18px">• Khác: phương án trộn thêm nhân đôi / tổng ↔ tích ⇒ dạng cuối trong nhóm (lưu ý nhóm).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Rút gọn $\sin(a-17^\circ)\cos(a+13^\circ)-\cos(a-17^\circ)\sin(a+13^\circ)$ (C#3).</div>
+<div class="li" style="margin-left:0px">• <b>NDB00958</b> · Nhận diện công thức nhân đôi, hạ bậc</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn công thức nhân đôi / hạ bậc đúng/sai (kể cả trộn với công thức cộng); viết lại bằng một lần nhân đôi / hạ bậc.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Công thức nào sai: $\cos2a=\cos^2a-\sin^2a$; $\cos2a=2\sin a\cos a$; …</div>
+<div class="li" style="margin-left:0px">• <b>NDB00963</b> · Nhận diện công thức tổng thành tích</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn công thức $\sin a\pm\sin b$, $\cos a\pm\cos b$ đúng/sai; viết một tổng thành tích bằng một lần công thức (tìm hệ số).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Biết $\cos x-\cos5x=a\sin bx\sin cx$. Tính $a+b+c$ (nhãn người).</div>
+<div class="li" style="margin-left:0px">• <b>NDB00961</b> · Nhận diện công thức tích thành tổng</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn công thức $\cos a\cos b$, $\sin a\sin b$, $\sin a\cos b$ đúng/sai; viết một tích thành tổng bằng một lần công thức.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Công thức nào đúng: $\sin5x\cos3x=\frac12(\sin8x+\sin2x)$; …</div>
+
+<h4>Công thức lượng giác › Cho một giá trị lượng giác, tính giá trị của biểu thức lượng giác sử dụng công thức lượng giác</h4>
+<p>(Chung: cho GTLG của $a$ (+ khoảng), hỏi biểu thức của góc KHÁC: $a\pm b$, $2a$, $\frac a2$, tích, tổng. Câu nhiều ý trải công thức ⇒ C#6. Bài thực tế mà cách giải là tính GTLG qua công thức (góc nhìn, dây cáp, quả bóng) ⇒ dạng của công thức chính, <code>vua</code> (C#10).)</p>
+<div class="li" style="margin-left:0px">• <b>NDB00968</b> · Cho một giá trị lượng giác, tính giá trị của biểu thức lượng giác sử dụng công thức cộng</div>
+<div class="li" style="margin-left:18px">• Nhận: biết GTLG của $a$ (và $b$), tính $\sin$, $\cos$, $\tan$ của $a\pm b$ hoặc $a\pm\frac{\pi}{3}$…</div>
+<div class="li" style="margin-left:18px">• Khác: không có giá trị cho trước, mọi góc đã biết số đo ($\cos\frac{37\pi}{12}$) ⇒ <code>NDB01618</code> (C#2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\sin\alpha=\frac{5}{13}$ ($\frac{\pi}{2}&lt;\alpha&lt;\pi$), $\cos\beta=\frac35$ ($0&lt;\beta&lt;\frac{\pi}{2}$). Tính $\cos(\alpha-\beta)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00959</b> · Cho một giá trị lượng giác, tính giá trị của biểu thức sử dụng công thức nhân đôi, hạ bậc</div>
+<div class="li" style="margin-left:18px">• Nhận: biết GTLG của $a$, tính $\sin2a$, $\cos2a$, $\tan2a$, $\sin\frac a2$, $\cos\frac a2$ hoặc biểu thức chứa $2a$.</div>
+<div class="li" style="margin-left:18px">• Khác: giả thiết là $\sin a+\cos a$ ⇒ <code>NDB00955</code> (C#5).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\cot a=15$. Giá trị $\sin2a$ bằng</div>
+<div class="li" style="margin-left:0px">• <b>NDB00965</b> · Cho một giá trị lượng giác, tính giá trị của biểu thức sử dụng công thức tích thành tổng</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức là TÍCH hai hàm ($\sin3x\sin x$, $\cos(a+b)\cos(a-b)$), đổi thành tổng để dùng giá trị đã cho.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\cos2a=\frac12$. Tính $K=\sin\left(a+\frac{\pi}{4}\right)\sin\left(a-\frac{\pi}{4}\right)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00964</b> · Cho một giá trị lượng giác, tính giá trị của biểu thức lượng giác sử dụng công thức tổng thành tích</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức là TỔNG / HIỆU (hoặc phân thức các tổng) sin, cos, đổi thành tích rồi thay giá trị.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\tan x=\frac12$. Tính $B=\frac{\sin5x+\sin x}{\cos5x+\cos x}$.</div>
+
+<h4>Công thức lượng giác › Rút gọn biểu thức lượng giác sử dụng công thức lượng giác</h4>
+<p>(Chung: rút gọn / chứng minh đẳng thức / không phụ thuộc biến, cần ≥ 2 bước hoặc ≥ 2 lần công thức; đáp án là biểu thức. Chỉ MỘT lần công thức ⇒ nhóm Nhận dạng (C#3). Biểu thức số viết đủ, hỏi giá trị ⇒ <code>NDB01618</code> (C#2). Hai công thức cùng làm được ⇒ dạng sau thắng.)</p>
+<div class="li" style="margin-left:0px">• <b>NDB00984</b> · Rút gọn biểu thức lượng giác sử dụng công thức cộng</div>
+<div class="li" style="margin-left:18px">• Nhận: gom $\sin a\cos b\pm\cos a\sin b$, $\cos a\cos b\mp\sin a\sin b$ (thường sau đảo pha), hoặc khai triển $\sin\left(x\pm\frac{\pi}{4}\right)$; cả đẳng thức có điều kiện ($5\sin\alpha=3\sin(\alpha+2\beta)$ ⇒ hệ thức $\tan$).</div>
+<div class="li" style="margin-left:18px">• Khác: tích từng cặp đổi được thành tổng ($\sin(x+14^\circ)\sin(x+74^\circ)+\dots$) ⇒ <code>NDB00962</code> (dạng sau thắng).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Rút gọn $\cos54^\circ\cos4^\circ-\cos36^\circ\cos86^\circ$ (đáp án dạng $\cos58^\circ$).</div>
+<div class="li" style="margin-left:0px">• <b>NDB00960</b> · Rút gọn biểu thức sử dụng công thức nhân đôi, hạ bậc</div>
+<div class="li" style="margin-left:18px">• Nhận: cụm $1\pm\cos2x$, $\sin2x$, $\cos^2x-\sin^2x$, $\tan x+\cot x$, $\tan\frac x2$ đổi bằng nhân đôi / hạ bậc. Công thức nhân ba ($\cos3x$, $\sin3x$) tính vào đây (đề xuất, C#7).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chứng minh $B=\tan x+\cot x-\frac{2}{\sin2x}$ không phụ thuộc $x$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00962</b> · Rút gọn biểu thức sử dụng công thức tích thành tổng</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức chứa ẩn có tích $\sin\cdot\cos$, $\cos\cdot\cos$, $\sin\cdot\sin$, đổi thành tổng rồi gom.</div>
+<div class="li" style="margin-left:18px">• Khác: tích số viết đủ, hỏi giá trị ($\sin10^\circ\sin50^\circ\sin70^\circ$) ⇒ <code>NDB01618</code> (C#2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Rút gọn $B=4\sin x\sin\left(\frac{\pi}{3}-x\right)\sin\left(\frac{\pi}{3}+x\right)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00966</b> · Rút gọn biểu thức lượng giác sử dụng công thức tổng thành tích</div>
+<div class="li" style="margin-left:18px">• Nhận: tổng / hiệu nhiều sin, cos (thường phân thức) ghép cặp thành tích, đặt chung, triệt tiêu.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Rút gọn $C=\frac{\sin x+\sin3x+\sin5x}{\cos x+\cos3x+\cos5x}$.</div>
+
+<h4>Công thức lượng giác › Bài toán thực tế sử dụng công thức lượng giác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00986</b> · Tổng hợp dao động (Tham khảo)</div>
+<div class="li" style="margin-left:18px">• Nhận: hai dao động cùng phương, cùng biên độ, cùng $\omega$; cộng bằng tổng thành tích, hỏi biên độ / pha / phương trình tổng hợp / thời điểm li độ lớn nhất.</div>
+<div class="li" style="margin-left:18px">• Khác: bài thực tế khác dùng công thức (góc nhìn, dây cáp, quả golf) ⇒ dạng "Cho một giá trị … công thức" của công thức chính, <code>vua</code> (C#10).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x_1=4\cos t$, $x_2=4\cos\left(t+\frac{\pi}{3}\right)$. Viết dao động tổng hợp $x=A\cos(t+\varphi)$.</div>
+
+<h4>Hàm số lượng giác › Tập xác định của hàm số lượng giác</h4>
+<p>(Trộn ⇒ dạng sau: có căn ⇒ 00989; có mẫu, không căn ⇒ 00988.)</p>
+<div class="li" style="margin-left:0px">• <b>NDB00987</b> · Tập xác định của hàm số lượng giác cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: chỉ có $\tan(ax+b)$, $\cot(ax+b)$ (có thể cộng trừ với sin, cos, hằng số); điều kiện $\cos u\ne0$ / $\sin u\ne0$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: TXĐ của $y=1-\tan\left(x-\frac{\pi}{4}\right)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00988</b> · Tập xác định của hàm phân thức</div>
+<div class="li" style="margin-left:18px">• Nhận: có mẫu số chứa hàm lượng giác (mẫu $\ne0$), không có căn.</div>
+<div class="li" style="margin-left:18px">• Mẫu: TXĐ của $y=\frac{\cos x}{\sin2x-\sin x}$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00989</b> · Tập xác định của hàm chứa căn</div>
+<div class="li" style="margin-left:18px">• Nhận: có căn (dưới căn $\ge0$, căn ở mẫu $>0$), kể cả kèm tan, cot, phân thức.</div>
+<div class="li" style="margin-left:18px">• Mẫu: TXĐ của $y=\sqrt{1-\cos x}+\cot x$.</div>
+
+<h4>Hàm số lượng giác › Tính chẵn lẻ và chu kỳ của hàm số lượng giác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00990</b> · Xác định tính chẵn lẻ của hàm số lượng giác cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: chỉ một hàm $\sin$, $\cos$, $\tan$, $\cot$ của $ax+b$ (hoặc liệt kê vài hàm như vậy, hỏi hàm nào chẵn / lẻ).</div>
+<div class="li" style="margin-left:18px">• Khác: có thêm đa thức, phân thức, căn, giá trị tuyệt đối ($\sin|x|$), tích / thương các hàm — hoặc câu TRỘN hàm cơ bản với hàm mở rộng ⇒ <code>NDB00991</code> (mô tả).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Xét tính chẵn lẻ của $y=\cot3x$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00991</b> · Xác định tính chẵn lẻ của hàm số mở rộng</div>
+<div class="li" style="margin-left:18px">• Nhận: hàm có thêm đa thức, phân thức, căn, giá trị tuyệt đối, tích / thương / tổng các hàm; hỏi đồ thị đối xứng qua $O$ / trục $Oy$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hàm nào chẵn: $y=\sin2x$; $y=x\cos x$; $y=\cos x\cot x$; $y=\frac{\tan x}{\sin x}$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00994</b> · Tính tuần hoàn và chu kỳ của hàm số lượng giác</div>
+<div class="li" style="margin-left:18px">• Nhận: chu kỳ của $\sin$, $\cos$, $\tan$, $\cot$ của $ax+b$, của tổng các hàm đó (BCNN chu kỳ); hàm nào tuần hoàn. Không có ngữ cảnh thực tế, không đồ thị.</div>
+<div class="li" style="margin-left:18px">• Khác: mô hình thực tế ⇒ <code>NDB00993</code> · đọc chu kỳ từ hình ⇒ <code>NDB01004</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hàm số $y=\sin2x$ có chu kỳ là</div>
+
+<h4>Hàm số lượng giác › Bài toán thực tế hàm số lượng giác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00993</b> · Tìm chu kỳ của hàm số lượng giác trong bài toán thực tế</div>
+<div class="li" style="margin-left:18px">• Nhận: mô hình thực tế $h(t)$; hỏi chu kỳ, tần số, sau bao lâu lặp lại, số vòng / số dao động TOÀN PHẦN trong một khoảng thời gian (= thời gian ÷ $T$).</div>
+<div class="li" style="margin-left:18px">• Khác: đếm số lần đại lượng ĐẠT một giá trị / qua một vị trí ⇒ <code>NDB01012</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Sóng $h(t)=90\cos\left(\frac{\pi}{10}t\right)$ (cm, giây). Tìm chu kỳ của sóng.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00995</b> · Xác định giá trị của 1 đại lượng tại 1 thời điểm</div>
+<div class="li" style="margin-left:18px">• Nhận: thay $t$ (hoặc vị trí sau khi quay) để tính đại lượng; kể cả khi HS phải tự lập hàm (vòng quay quay đều — tính độ cao sau 3 phút; thanh quay $n$ vòng — tính độ dài bóng) (đề xuất, C#9).</div>
+<div class="li" style="margin-left:18px">• Khác: cho giá trị, tìm thời điểm ⇒ <code>NDB01011</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x(t)=4\cos\left(2\pi t-\frac{\pi}{3}\right)$. Tính li độ tại $t=\frac12$ giây.</div>
+
+<h4>Hàm số lượng giác › Tìm tập giá trị hoặc min max của hàm số lượng giác cơ bản</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00998</b> · Tìm tập giá trị hoặc min max của hàm số lượng giác cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: hàm ĐÃ ở dạng $a\,f(u)+b$, $a|f(u)|+b$, $a\,f^2(u)+b$ ($f$ là sin hoặc cos, một góc), đánh giá thẳng từ $-1\le f\le1$. Mô tả: bậc hai khuyết bậc nhất, trị tuyệt đối ở đây. Hàm phân thức / căn của MỘT biểu thức như vậy ($\frac{8}{3-\cos^2x}$) cũng ở đây (đề xuất, C#17).</div>
+<div class="li" style="margin-left:18px">• Khác: phải biến đổi bằng công thức, kể cả $\sin^2+\cos^2=1$ để gộp ($\sin^2x+2\cos^2x$) ⇒ <code>NDB00996</code> (C#17).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $M$, $m$ là GTLN, GTNN của $y=4-3\cos^2x$. Tính $M+m$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00996</b> · Tìm tập giá trị hoặc min max của hàm số lượng giác sử dụng công thức lượng giác để đưa về hàm cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: dùng nhân đôi, hạ bậc, $\sin^2+\cos^2=1$, công thức cộng, tổng ↔ tích để đưa về $a\,f(u)+b$ hoặc $a\,f^2(u)+b$ rồi đánh giá.</div>
+<div class="li" style="margin-left:18px">• Khác: về $A\sin u+B\cos u$ ⇒ <code>NDB00997</code> · về bậc hai ĐỦ bậc nhất, phải đặt $t$ ⇒ <code>NDB00999</code> / <code>NDB01000</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: GTLN, GTNN của $y=\sin x+\sin\left(x+\frac{2\pi}{3}\right)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01633</b> · Bài toán thực tế tìm min max của hàm số lượng giác cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: mô hình thực tế, hỏi GIÁ TRỊ lớn nhất / nhỏ nhất (độ cao cao nhất, khoảng cách giữa điểm cao nhất và thấp nhất).</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi THỜI ĐIỂM đạt max / min (kể cả hỏi cả giá trị lẫn thời điểm) ⇒ <code>NDB01011</code> (mô tả 01011).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Con lắc $y=25\sin4\pi t$ (cm). Khoảng cách giữa điểm cao nhất và thấp nhất là</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu ví dụ, lý thuyết — tối đa <code>vua</code></div>
+
+<h4>Hàm số lượng giác › Tìm min max của hàm số lượng giác mở rộng</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00997</b> · Tìm min max của hàm có dạng Asinx+Bcosx</div>
+<div class="li" style="margin-left:18px">• Nhận: hàm (sau biến đổi) là $A\sin u+B\cos u+C$ cùng góc $u$; chia $\sqrt{A^2+B^2}$. Gồm $\sqrt3\sin4x+2\sin^22x-1$ (hạ bậc ra $\sqrt3\sin4x-\cos4x$).</div>
+<div class="li" style="margin-left:18px">• Mẫu: GTLN, GTNN của $y=\sin2x-\cos2x-5$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00999</b> · Tìm min max của hàm số lượng giác bậc 2 (Không có điều kiện của biến)</div>
+<div class="li" style="margin-left:18px">• Nhận: bậc hai ĐỦ bậc nhất theo một hàm sin / cos (sau đổi $\cos2x$, $\sin^2$), bắt buộc đặt $t\in[-1;1]$; $x\in\mathbb R$.</div>
+<div class="li" style="margin-left:18px">• Khác: khuyết bậc nhất ⇒ <code>NDB00998</code> / <code>NDB00996</code> (mô tả) · có miền của $x$ ⇒ <code>NDB01000</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: GTLN của $y=1-2\cos x-\cos^2x$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01000</b> · Tìm min max của hàm số lượng giác bậc 2 có điều kiện của biến</div>
+<div class="li" style="margin-left:18px">• Nhận: như 00999 nhưng $x$ thuộc khoảng / đoạn ⇒ phải tìm miền của $t$ (cả $t=\tan x$, $\cot x$).</div>
+<div class="li" style="margin-left:18px">• Mẫu: GTLN, GTNN của $y=\cos2x+2\sin x$ trên $\left[0;\frac{5\pi}{6}\right]$.</div>
+
+<h4>Hàm số lượng giác › Đồ thị hàm số lượng giác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01003</b> · Xác định tính đơn điệu của hàm số lượng giác dựa vào đồ thị</div>
+<div class="li" style="margin-left:18px">• Nhận: đề CHO hình đồ thị, hỏi khoảng đồng biến / nghịch biến.</div>
+<div class="li" style="margin-left:18px">• Khác: không có hình ⇒ <code>NDB01006</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: (Hình đồ thị $y=\sin2x$) Hàm số nghịch biến trên khoảng nào?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01006</b> · Xác định tính đơn điệu của hàm số lượng giác trên khoảng</div>
+<div class="li" style="margin-left:18px">• Nhận: KHÔNG cho đồ thị; xét đồng biến / nghịch biến của $\sin$, $\cos$, $\tan$, $\cot$ trên một khoảng, câu chọn khẳng định. Hàm $\cos2x$, $\sin(ax+b)$ không kèm hình cũng ở đây (đề xuất, C#18).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $y=\cos x$ đồng biến hay nghịch biến trên $\left(\frac{7\pi}{2};4\pi\right)$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01004</b> · Xác định chu kỳ của hàm số lượng giác dựa vào đồ thị</div>
+<div class="li" style="margin-left:18px">• Nhận: cho hình, đọc chu kỳ (hai đỉnh / hai giao điểm liên tiếp…) và hệ số $b$ suy ra từ chu kỳ.</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi thêm hệ số khác (biên độ, pha, hằng số) hoặc biểu thức các hệ số ⇒ <code>NDB01632</code> (C#19).</div>
+<div class="li" style="margin-left:18px">• Mẫu: (Hình $y=a\sin bx$, $M$, $N$ hai đỉnh liên tiếp) Tìm chu kỳ và $b$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01005</b> · Xác định điểm thuộc đồ thị</div>
+<div class="li" style="margin-left:18px">• Nhận: điểm nào thuộc đồ thị (cho hình hoặc chỉ cho hàm số).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đồ thị $f(x)=\cos x+1$ đi qua điểm nào sau đây?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01022</b> · Nhận diện 4 đồ thị hàm số lượng giác cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn hình / hàm trong đúng bốn hàm $y=\sin x$, $\cos x$, $\tan x$, $\cot x$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đường cong là đồ thị hàm nào: $y=\tan x$; $y=\cot x$; $y=\sin x$; $y=\cos x$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01002</b> · Nhận diện đồ thị của các hàm số lượng giác mở rộng</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn hàm có hệ số ($2\sin x+1$, $\cos\frac x2$, $-2\cos2x-1$…) khớp với hình cho sẵn.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hàm nào có đồ thị như hình: $y=2\cos\frac x2$; $y=2\sin\frac x2$; $y=1+2\cos x$; $y=\sin x+2$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01632</b> · Một số dạng toán khác về đồ thị hàm số lượng giác</div>
+<div class="li" style="margin-left:18px">• Nhận: bài dùng đồ thị không vào dạng nào ở trên (mô tả): tìm các hệ số $a,b,c,d$ của hàm từ hình (thực tế hoặc không), tính khoảng cách / diện tích dựa vào đồ thị.</div>
+<div class="li" style="margin-left:18px">• Khác: đếm giao điểm / số nghiệm nhờ hình ⇒ <code>NDB00584</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Cho đồ thị $f(x)=2\sin x$ (hình). Tính diện tích tam giác $ABC$.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu ví dụ, lý thuyết — tối đa <code>vua</code></div>
+
+<h4>Phương trình lượng giác › Giải phương trình lượng giác cơ bản</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00575</b> · Giải phương trình lượng giác đưa về dạng sinx=sin⍺</div>
+<div class="li" style="margin-left:18px">• Nhận: góc là $x$ thuần: $a\sin x+b=0$, $\sqrt3+3\tan x=0$, $\cos x=\sin\frac{\pi}{5}$, $\sin x$ / $\cos x=0;\pm1$; câu lý thuyết công thức nghiệm (mô tả).</div>
+<div class="li" style="margin-left:18px">• Khác: góc $ax+b$ ($a\ne1$ hoặc $b\ne0$), kể cả vế phải $0$, $\pm1$ ⇒ <code>NDB00576</code> (đề xuất, C#12).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tập nghiệm của $2\cos x+\sqrt3=0$ là</div>
+<div class="li" style="margin-left:0px">• <b>NDB00576</b> · Giải phương trình đưa về dạng sin(ax+b)=sin⍺</div>
+<div class="li" style="margin-left:18px">• Nhận: một vế là hàm của $ax+b$, vế kia là SỐ (sau chuyển vế, chia hệ số).</div>
+<div class="li" style="margin-left:18px">• Khác: phương trình tích $(A)(B)=0$ của các phương trình cơ bản, không có miền nghiệm ⇒ trống <code>THIẾU DẠNG</code> (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tập nghiệm của $2\sin2x+1=0$ là</div>
+<div class="li" style="margin-left:0px">• <b>NDB01007</b> · Giải phương trình đưa về dạng sin(ax+b)=sin(bx+c)</div>
+<div class="li" style="margin-left:18px">• Nhận: hai vế CÙNG TÊN hàm, đều chứa $x$ ($\sin u=\sin v$, $\cos u=\cos v$, $\tan u=\tan v$); gồm $\sin u+\sin v=0$, $\tan u=\cot v$.</div>
+<div class="li" style="margin-left:18px">• Khác: khác tên sin ↔ cos ($\sin u=\cos v$, $\sin u\pm\cos v=0$) ⇒ <code>NDB01014</code> (C#13) · có miền nghiệm ⇒ <code>NDB01634</code> (C#15).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tập nghiệm của $\sin2x=\sin x$ là</div>
+
+<h4>Phương trình lượng giác › Giải phương trình lượng giác cơ bản trên khoảng/đoạn</h4>
+<p>(Chung: phương trình cơ bản MỘT GÓC (kiểu 00575 / 00576) + $x$ thuộc khoảng / đoạn: tìm, đếm, TỔNG các nghiệm. Có cho hình đồ thị để đếm ⇒ <code>NDB00584</code>. Bối cảnh thực tế ⇒ 01011 / 01012.)</p>
+<div class="li" style="margin-left:0px">• <b>NDB00577</b> · Giải phương trình lượng giác cơ bản trên khoảng/đoạn với phương trình có 1 họ nghiệm</div>
+<div class="li" style="margin-left:18px">• Nhận: $\tan u=m$, $\cot u=m$, $\sin u$ / $\cos u=0;\pm1$ trên khoảng / đoạn.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tổng các nghiệm thuộc $(0;\pi)$ của $\cot3x=\tan\frac{\pi}{5}$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01009</b> · Giải phương trình lượng giác cơ bản trên khoảng/đoạn với phương trình có 2 họ nghiệm</div>
+<div class="li" style="margin-left:18px">• Nhận: $\sin u=m$, $\cos u=m$ với $0&lt;|m|&lt;1$ trên khoảng / đoạn.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\sin\left(3x+\frac{\pi}{3}\right)=-\frac{\sqrt3}{2}$ có bao nhiêu nghiệm thuộc $\left(0;\frac{\pi}{2}\right)$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01010</b> · Tìm nghiệm lớn nhất, nhỏ nhất của phương trình lượng giác trên khoảng/đoạn</div>
+<div class="li" style="margin-left:18px">• Nhận: nghiệm âm lớn nhất, nghiệm dương nhỏ nhất, nghiệm lớn nhất / nhỏ nhất trên đoạn (phương trình cơ bản một góc).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Nghiệm dương nhỏ nhất của $\tan(2x-15^\circ)=1$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01634</b> · Một số biến thể khác của giải phương trình lượng giác trên khoảng/đoạn</div>
+<div class="li" style="margin-left:18px">• Nhận (đề xuất, C#15): tìm / đếm / tổng / nghiệm lớn nhất–nhỏ nhất trên khoảng / đoạn khi phương trình KHÔNG là cơ bản một góc và không thuộc phương trình mở rộng ở sau: hai vế cùng chứa $x$ (kiểu 01007), phải loại nghiệm theo ĐKXĐ ($\tan5x=\tan x$), phương trình tích, giải bằng đánh giá ($\cos2x\sin5x=-1$).</div>
+<div class="li" style="margin-left:18px">• Khác: phương trình mở rộng trên khoảng ⇒ dạng của nó (<code>NDB01014</code> / <code>01015</code> / <code>01016</code>, dạng sau thắng; bậc hai ⇒ <code>NDB01018</code>).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tổng các nghiệm của $\tan5x-\tan x=0$ trên $[0;\pi)$.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, ví dụ, lý thuyết — tối đa <code>vua</code></div>
+
+<h4>Phương trình lượng giác › Bài toán thực tế phương trình lượng giác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01011</b> · Tìm thời điểm xảy ra sự kiện</div>
+<div class="li" style="margin-left:18px">• Nhận: mô hình thực tế; tìm thời điểm (ngày, giờ, giây) đại lượng đạt GTLN, GTNN hoặc bằng một giá trị. Cả tìm GÓC / biến khác thời gian từ một hệ thức thực tế (pha Mặt Trăng, góc bắn đạn pháo) (đề xuất, C#11).</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ hỏi giá trị max / min ⇒ <code>NDB01633</code> · cho $t$, hỏi giá trị ⇒ <code>NDB00995</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $h=3\cos\left(\frac{\pi t}{8}+\frac{\pi}{4}\right)+12$. Mực nước cao nhất khi $t$ bằng bao nhiêu?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01012</b> · Đếm số lần xảy ra sự kiện trong 1 khoảng thời gian</div>
+<div class="li" style="margin-left:18px">• Nhận: đếm số lần đại lượng đạt một giá trị / qua một vị trí trong khoảng thời gian (giải phương trình rồi đếm $k$).</div>
+<div class="li" style="margin-left:18px">• Khác: số vòng / số chu kỳ toàn phần ⇒ <code>NDB00993</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $x=4\cos\left(2t-\frac{\pi}{3}\right)$; từ 0 đến 25 giây vật qua vị trí cân bằng bao nhiêu lần?</div>
+
+<h4>Phương trình lượng giác › Phương trình lượng giác mở rộng</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01014</b> · Giải phương trình lượng giác dạng sinu +- cosv = 0</div>
+<div class="li" style="margin-left:18px">• Nhận: sin và cos hệ số $\pm1$, vế phải $0$ (hoặc viết $\sin u=\cos v$), $u$, $v$ giống hoặc khác nhau (mô tả); đảo pha về $\sin=\sin$ / $\cos=\cos$.</div>
+<div class="li" style="margin-left:18px">• Khác: hệ số khác $\pm1$ hoặc vế phải khác $0$ ⇒ <code>NDB01016</code> · hai vế cùng tên hàm ⇒ <code>NDB01007</code> (C#13).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Giải $\cos\left(5x-\frac{\pi}{3}\right)=\sin\left(\frac{7\pi}{4}-2x\right)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01015</b> · Giải phương trình lượng giác sử dụng công thức hạ bậc để đưa về phương trình cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: có $\sin^2$ / $\cos^2$ (nhiều góc như $\sin^2x+\sin^23x$, hoặc một bình phương khuyết bậc nhất $\sin^2x=\frac14$), hạ bậc về phương trình cơ bản / tổng → tích (đề xuất, C#14).</div>
+<div class="li" style="margin-left:18px">• Khác: bậc hai ĐỦ bậc nhất theo một hàm ⇒ <code>NDB01017</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Giải $2\cos^2x-1=\cos(\pi-3x)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01016</b> · Giải phương trình lượng giác dạng Asin +- Bcos = C</div>
+<div class="li" style="margin-left:18px">• Nhận: $a\sin u+b\cos u=c$ cùng góc $u$; chia $\sqrt{a^2+b^2}$.</div>
+<div class="li" style="margin-left:18px">• Khác: hệ số $\pm1$ và $c=0$ ⇒ <code>NDB01014</code> (mô tả 01014; C#13).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Giải $\sin3x+\sqrt3\cos3x=-\sqrt3$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01017</b> · Giải phương trình lượng giác bậc 2</div>
+<div class="li" style="margin-left:18px">• Nhận: bậc hai ĐỦ bậc nhất theo một hàm sau khi đổi ($\cos2x=1-2\sin^2x$, $\cos^2=1-\sin^2$), đặt $t$; $x\in\mathbb R$. Phương trình đẳng cấp (chia $\cos^2$ về bậc hai theo $\tan$) cũng ở đây.</div>
+<div class="li" style="margin-left:18px">• Khác: có miền của $x$ ⇒ <code>NDB01018</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Giải $\cos2x=\sin x$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01018</b> · Giải phương trình lượng giác bậc 2 trên khoảng / đoạn</div>
+<div class="li" style="margin-left:18px">• Nhận: như 01017 + $x$ thuộc khoảng / đoạn (tìm, đếm, tổng nghiệm).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tổng các nghiệm của $\sin x-\cos2x=0$ trên $\left[-\frac{\pi}{2};\frac{\pi}{2}\right]$.</div>
+
+<h4>Phương trình lượng giác › Một số dạng toán khác về phương trình lượng giác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01023</b> · Xác định phương trình có nghiệm/vô nghiệm</div>
+<div class="li" style="margin-left:18px">• Nhận: KHÔNG tham số; chọn phương trình có nghiệm / vô nghiệm trong các phương trình cho sẵn (cơ bản, $A\sin+B\cos=C$, bậc hai theo một hàm).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Phương trình nào vô nghiệm: $\sin x+3=0$; $\cot x+3=0$; $\tan x+3=0$; $3\cos x+3=0$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01008</b> · Tìm giá trị của tham số m để phương trình lượng giác có nghiệm</div>
+<div class="li" style="margin-left:18px">• Nhận: có tham số $m$; tìm $m$ để phương trình có nghiệm / vô nghiệm; cả "có đúng $k$ nghiệm trên đoạn" (đề xuất, C#16).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Phương trình $\cos x-m=0$ vô nghiệm khi</div>
+<div class="li" style="margin-left:0px">• <b>NDB00583</b> · Tìm giao điểm của 2 đồ thị dựa vào phương trình hoành độ giao điểm</div>
+<div class="li" style="margin-left:18px">• Nhận: KHÔNG dùng hình; tìm toạ độ / hoành độ giao điểm của hai đồ thị (hoặc đồ thị với $y=c$) bằng giải $f(x)=g(x)$.</div>
+<div class="li" style="margin-left:18px">• Khác: cho hình, đếm giao điểm ⇒ <code>NDB00584</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tại các giá trị nào của $x$ thì đồ thị $y=\sin x$ và $y=\frac12$ giao nhau?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00582</b> · Giải phương trình lượng giác và biểu diễn nghiệm trên đường tròn lượng giác</div>
+<div class="li" style="margin-left:18px">• Nhận: giải phương trình rồi chỉ ra điểm / số điểm biểu diễn nghiệm trên đường tròn lượng giác.</div>
+<div class="li" style="margin-left:18px">• Khác: cho điểm, tìm phương trình ⇒ <code>NDB00581</code> · số đo cho sẵn (không phải nghiệm phương trình) ⇒ <code>NDB00569</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Nghiệm của $2\sin x+1=0$ được biểu diễn (hình) bởi những điểm nào?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00581</b> · Xác định phương trình lượng giác từ điểm biểu diễn nghiệm</div>
+<div class="li" style="margin-left:18px">• Nhận: cho các điểm biểu diễn nghiệm (hình hoặc lời), chọn phương trình / tìm tham số.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Phương trình nào có tập nghiệm biểu diễn trên đường tròn lượng giác là 2 điểm $M$, $N$ (hình)?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00584</b> · Tìm số lượng giao điểm của 2 đồ thị dựa vào đồ thị</div>
+<div class="li" style="margin-left:18px">• Nhận: đề CHO hình đồ thị; đếm giao điểm của hai đồ thị, hoặc đếm nghiệm của một phương trình dùng đồ thị đã cho.</div>
+<div class="li" style="margin-left:18px">• Mẫu: (Hình $y=\cos x$) Số nghiệm của $2\cos x-\sqrt3=0$ trong $(-2\pi;2\pi)$.</div>
+
+</div></details></section><section class="cd"><h2>Dãy số - Cấp số cộng - Cấp số nhân (NCD00093)</h2>
+<h3>Ranh giới đề xuất (11)</h3><div class="q" data-k="NCD00093-C1" data-nhan="NCD00093 · C1 · "Chọn khẳng định SAI" mà phương án sai là phép tính số hạng (các phương án khác về tăng, bị chặn)"><div class="t"><b>C1. "Chọn khẳng định SAI" mà phương án sai là phép tính số hạng (các phương án khác về tăng, bị chặn)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00598</code> / <code>NDB00600</code> / <code>NDB00593</code><br><span class="lab">Đề xuất:</span> <b>Dạng của phương án là ĐÁP ÁN (ở đây $5$ số hạng đầu ⇒ <code>NDB00593</code>)</b><br><span class="lab">Vì sao:</span> Mở rộng luật "chọn khẳng định đúng" của spec A3 cho câu hỏi khẳng định sai<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001434</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00093-C2" data-nhan="NCD00093 · C2 · Câu khái niệm dãy hữu hạn / vô hạn"><div class="t"><b>C2. Câu khái niệm dãy hữu hạn / vô hạn</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01598</code> vs trống<br><span class="lab">Đề xuất:</span> <b><code>NDB01598</code></b><br><span class="lab">Vì sao:</span> Cùng bài học "cách cho dãy số"; tên dạng gần nhất; không đủ câu để mở dạng lý thuyết riêng<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010055</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00093-C3" data-nhan="NCD00093 · C3 · Tìm tham số để dãy (công thức) tăng / giảm"><div class="t"><b>C3. Tìm tham số để dãy (công thức) tăng / giảm</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00600</code> vs trống<br><span class="lab">Đề xuất:</span> <b><code>NDB00600</code></b><br><span class="lab">Vì sao:</span> Cách giải vẫn là xét dấu $u_{n+1}-u_n$, tham số chỉ nằm trong điều kiện dấu<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001462</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00093-C4" data-nhan="NCD00093 · C4 · Dãy truy hồi (không phải cấp số) hỏi công thức $u_n$"><div class="t"><b>C4. Dãy truy hồi (không phải cấp số) hỏi công thức $u_n$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01019</code> vs <code>NDB00592</code><br><span class="lab">Đề xuất:</span> <b><code>NDB00592</code> (truy hồi $u_{n+1}=qu_n$ ⇒ <code>NDB01032</code>; $u_{n+1}=u_n+d$ ⇒ <code>NDB00607</code>)</b><br><span class="lab">Vì sao:</span> Mô tả 01019 chỉ gồm dãy mô tả bằng lời / liệt kê (mô tả thắng); dạng chọn giải bằng tính dần vài số hạng<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001457, T1110000001051</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00093-C5" data-nhan="NCD00093 · C5 · Nhận diện CSC/CSN khi phương án cho bằng truy hồi; phương án đúng nêu cả $u_1$, $q$"><div class="t"><b>C5. Nhận diện CSC/CSN khi phương án cho bằng truy hồi; phương án đúng nêu cả $u_1$, $q$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00603</code>/<code>NDB00604</code>; <code>NDB01027</code>/<code>NDB01028</code><br><span class="lab">Đề xuất:</span> <b>Truy hồi ⇒ dạng "biết số hạng tổng quát" (<code>NDB00604</code>/<code>NDB01027</code>); phương án đúng nêu yếu tố ⇒ <code>NDB00610</code>/<code>NDB01028</code></b><br><span class="lab">Vì sao:</span> Cách xét là hiệu / tỉ tổng quát $u_{n+1}$ với $u_n$, không so số liệt kê; dạng sau thắng<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001440, T11100000010459</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00093-C6" data-nhan="NCD00093 · C6 · CSC: giả thiết chỉ có số hạng (một hệ thức, hệ có vế đơn, tính chất $u_p+u_q=u_r+u_s$), đề hỏi tổng"><div class="t"><b>C6. CSC: giả thiết chỉ có số hạng (một hệ thức, hệ có vế đơn, tính chất $u_p+u_q=u_r+u_s$), đề hỏi tổng</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00606</code> / <code>NDB00612</code> / <code>NDB00613</code><br><span class="lab">Đề xuất:</span> <b>Phân theo GIẢ THIẾT: có $S_n$ ⇒ <code>NDB00613</code>; chỉ quan hệ số hạng ⇒ <code>NDB00612</code>; chỉ HAI giá trị số hạng thẳng ⇒ <code>NDB00606</code></b><br><span class="lab">Vì sao:</span> Hai mô tả 00612/00613 khác nhau ở chỗ cho gì, không ở chỗ hỏi gì<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010217, T11100000010435, T1110000003268</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C6" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00093-C7" data-nhan="NCD00093 · C7 · Thực tế CSC: không cho thẳng $u_1,d$ (đọc từ hình), phải đếm $n$ từ số hạng cuối rồi tính tổng, bài có thêm phần ngoài cấp số, so sánh CSC với CSN"><div class="t"><b>C7. Thực tế CSC: không cho thẳng $u_1,d$ (đọc từ hình), phải đếm $n$ từ số hạng cuối rồi tính tổng, bài có thêm phần ngoài cấp số, so sánh CSC với CSN</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00614</code> / <code>NDB00615</code> / <code>NDB01024</code> / <code>NDB00618</code><br><span class="lab">Đề xuất:</span> <b>Đề HỎI $n$ ⇒ 00615/00616; hỏi $u_n$/$S_n$ với $u_1,d$ đọc thẳng (kể cả từ hình, tự đếm $n$) ⇒ 00614; phải tìm $d$, chèn số, so phương án (kể cả CSC vs CSN), cộng phần ngoài cấp số ⇒ 01024</b><br><span class="lab">Vì sao:</span> Tên 00615 là "tìm n"; mô tả 01024 là "không thuộc các dạng trên"<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010106, T11100000010220, T1110000001467, T11100000010450, T1110000001344</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C7" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C7" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C7" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00093-C8" data-nhan="NCD00093 · C8 · Ba số hạng liên tiếp CSC không tham số (tổng ba số; ba góc tam giác lập CSC)"><div class="t"><b>C8. Ba số hạng liên tiếp CSC không tham số (tổng ba số; ba góc tam giác lập CSC)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00612</code> / <code>NDB01616</code><br><span class="lab">Đề xuất:</span> <b><code>NDB01616</code></b><br><span class="lab">Vì sao:</span> Đúng tên dạng (quan hệ trong ba số hạng liên tiếp, dùng $a+c=2b$); CSN có dạng góc riêng 01353 nhưng CSC thì không<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010438, T1110000001465</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C8" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C8" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C8" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00093-C9" data-nhan="NCD00093 · C9 · Hệ phương trình về số hạng của CSN"><div class="t"><b>C9. Hệ phương trình về số hạng của CSN</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01033</code> vs trống<br><span class="lab">Đề xuất:</span> <b>Chia vế cho vế ra ngay $q^k$ ⇒ <code>NDB01033</code>; còn lại ⇒ trống (mục D)</b><br><span class="lab">Vì sao:</span> Bước quyết định của kiểu chia vế là tỉ số hai biểu thức $=q^k$ — đúng cách giải 01033; kiểu tổng/tích ba số hạng không qua tỉ số<br><span class="lab">Câu chứng:</span> <span class="m">T111060302033, T111000000901, T1110000001342 (01033); T1110000001117, 1157, 1158, 1217 (trống)</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C9" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C9" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C9" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00093-C10" data-nhan="NCD00093 · C10 · Thực tế CSN nhiều ý: ý a số hạng, ý b tổng; tìm $n$ từ tổng"><div class="t"><b>C10. Thực tế CSN nhiều ý: ý a số hạng, ý b tổng; tìm $n$ từ tổng</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB00617</code> vs <code>NDB00618</code><br><span class="lab">Đề xuất:</span> <b><code>NDB00618</code></b><br><span class="lab">Vì sao:</span> Ý tổng bao luôn ý số hạng; dạng sau thắng<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001349, T11100000010244, T11100000010646</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C10" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C10" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C10" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00093-C11" data-nhan="NCD00093 · C11 · Giáp ranh Dãy số ↔ Giới hạn"><div class="t"><b>C11. Giáp ranh Dãy số ↔ Giới hạn</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00093 vs NCD00186<br><span class="lab">Đề xuất:</span> <b>Có bước lấy giới hạn / tổng vô hạn / số thập phân vô hạn tuần hoàn ⇒ NCD00186; không ⇒ NCD00093 (mục A)</b><br><span class="lab">Vì sao:</span> Chủ đề theo CÁCH GIẢI; viết khớp ở cả hai sổ<br><span class="lab">Câu chứng:</span> <span class="m">—</span></div>
+<div class="o"><label><input type="radio" name="NCD00093-C11" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00093-C11" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00093-C11" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (7)</h3><div class="q" data-k="NCD00093-D1" data-nhan="NCD00093 · D1 · Lý thuyết công thức CSC / CSN"><div class="t"><b>D1. Lý thuyết công thức CSC / CSN</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Câu toàn chữ: chọn công thức $u_n$, hệ thức truy hồi, $S_n$, $u_{n-1}+u_{n+1}=2u_n$, $u_7=u_3q^4$ — không có số<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010061, T11100000010062, T1110000001112, T1110000001439, T1110000001447, T11100000010629</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB00607</code> / <code>NDB01029</code></div>
+<div class="o"><label><input type="radio" name="NCD00093-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00093-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00093-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00093-D1" placeholder="ghi chú"></div><div class="q" data-k="NCD00093-D2" data-nhan="NCD00093 · D2 · Hệ phương trình về số hạng của CSN (không chia vế ra ngay $q^k$)"><div class="t"><b>D2. Hệ phương trình về số hạng của CSN (không chia vế ra ngay $q^k$)</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> $u_1+u_2+u_3=13$, $u_4-u_1=26$; tổng và tích ba số hạng<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001117, T1110000001157, T1110000001158, T1110000001217</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01033</code></div>
+<div class="o"><label><input type="radio" name="NCD00093-D2" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00093-D2" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00093-D2" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00093-D2" placeholder="ghi chú"></div><div class="q" data-k="NCD00093-D3" data-nhan="NCD00093 · D3 · Tổng khử liên tiếp của CSC (hữu hạn, không lim)"><div class="t"><b>D3. Tổng khử liên tiếp của CSC (hữu hạn, không lim)</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> $\dfrac1{u_1u_2}+\dots+\dfrac1{u_{49}u_{50}}$, liên hợp căn<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001456, T1110000001290</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB00608</code> (lim ⇒ NCD00186 <code>NDB01861</code>)</div>
+<div class="o"><label><input type="radio" name="NCD00093-D3" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00093-D3" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00093-D3" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00093-D3" placeholder="ghi chú"></div><div class="q" data-k="NCD00093-D4" data-nhan="NCD00093 · D4 · Tổng tách thành tổng các cấp số"><div class="t"><b>D4. Tổng tách thành tổng các cấp số</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> $\sum\big(2^k+\tfrac1{2^k}\big)^2$ khai triển thành tổng các CSN<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001343</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01028</code></div>
+<div class="o"><label><input type="radio" name="NCD00093-D4" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00093-D4" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00093-D4" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00093-D4" placeholder="ghi chú"></div><div class="q" data-k="NCD00093-D5" data-nhan="NCD00093 · D5 · Kết hợp CSC và CSN"><div class="t"><b>D5. Kết hợp CSC và CSN</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Cùng bộ số vừa lập CSN vừa lập CSC<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001451</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01025</code></div>
+<div class="o"><label><input type="radio" name="NCD00093-D5" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00093-D5" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00093-D5" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00093-D5" placeholder="ghi chú"></div><div class="q" data-k="NCD00093-D6" data-nhan="NCD00093 · D6 · Dãy truy hồi $u_{n+1}=au_n+b$ đưa về CSN (không lim)"><div class="t"><b>D6. Dãy truy hồi $u_{n+1}=au_n+b$ đưa về CSN (không lim)</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Đặt $v_n=u_n+c$ thành CSN, hỏi số hạng xa / $u_n$<br><span class="lab">Câu chứng:</span> <span class="m">T111060305007</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01032</code> (lim ⇒ NCD00186 <code>NDB01860</code>)</div>
+<div class="o"><label><input type="radio" name="NCD00093-D6" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00093-D6" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00093-D6" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00093-D6" placeholder="ghi chú"></div><div class="q" data-k="NCD00093-D7" data-nhan="NCD00093 · D7 · Số hạng thoả điều kiện số học"><div class="t"><b>D7. Số hạng thoả điều kiện số học</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Đếm số hạng nhận giá trị nguyên ($u_n=\dfrac{n^2+3n+7}{n+1}$)<br><span class="lab">Câu chứng:</span> <span class="m">T111000000827</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01021</code></div>
+<div class="o"><label><input type="radio" name="NCD00093-D7" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00093-D7" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00093-D7" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00093-D7" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: dãy số (tính số hạng, thứ tự số hạng, số hạng tổng quát, cách cho dãy, tăng/giảm, bị chặn) · cấp số cộng / cấp số nhân: nhận diện, tìm $u_1,d,q,u_n$, tổng HỮU HẠN $S_n$, tìm tham số để ba số lập cấp số, bài thực tế (ghế, bậc thang, lãi kép, gửi định kỳ, trả góp, góc lập cấp số).</div>
+<div class="li" style="margin-left:0px">• Luật giáp ranh với Giới hạn (chốt chung hai sổ, theo CÁCH GIẢI): lời giải có bước LẤY GIỚI HẠN ⇒ NCD00186; không có ⇒ ở đây. Cụ thể:</div>
+<div class="li" style="margin-left:18px">• đề có $\lim$, $n\to+\infty$, "dần tới", hỏi "có giới hạn không" ⇒ NCD00186, kể cả khi dãy là CSC/CSN và phải tìm $u_1,d,q$ trước (<code>NDB01156</code> tổng cấp số rồi lấy lim).</div>
+<div class="li" style="margin-left:18px">• tổng VÔ HẠN số hạng (dấu "…" không có số hạng cuối, "cứ tiếp tục mãi", "vô hạn lần", "CSN lùi vô hạn") · số thập phân vô hạn tuần hoàn ⇒ NCD00186 (<code>NDB01163</code>, <code>NDB01164</code>, <code>NDB01165</code>; thực tế <code>NDB01166</code>; hình lặp <code>NDB01167</code>).</div>
+<div class="li" style="margin-left:18px">• tổng có số số hạng XÁC ĐỊNH ($S_{10}$, đến lần chạm đất thứ 5, 100 hình vuông) ⇒ ở đây.</div>
+<div class="li" style="margin-left:18px">• dãy truy hồi hỏi $\lim$ (đưa về CSN hoặc đơn điệu bị chặn) ⇒ NCD00186 <code>NDB01860</code>; truy hồi hỏi số hạng / công thức $u_n$ ⇒ ở đây.</div>
+<div class="li" style="margin-left:18px">• tổng khử liên tiếp ($\dfrac1{k(k+1)}$…) có lấy lim ⇒ NCD00186 <code>NDB01861</code>; không lấy lim ⇒ ở đây (mục D).</div>
+<div class="li" style="margin-left:18px">• xét tăng/giảm, bị chặn của dãy (không hỏi giới hạn) ⇒ ở đây, kể cả dãy chứa $\sin n$, $\cos n$ (không sang NCD00090).</div>
+<div class="li" style="margin-left:0px">• Không thuộc — khác:</div>
+<div class="li" style="margin-left:18px">• giá trị lượng giác, phương trình / hàm số lượng giác (tính tuần hoàn, chu kỳ của HÀM SỐ) ⇒ NCD00090. Dãy số có số hạng lượng giác ($u_n=\cos n$, $u_n=\sin\frac{n\pi}{2}$): tính số hạng, tăng / giảm, bị chặn ⇒ VẪN ở đây (<code>NDB00593</code>, <code>NDB00600</code>, <code>NDB01020</code>) — khớp sổ NCD00090.</div>
+<div class="li" style="margin-left:18px">• mẫu số liệu, số trung bình, trung vị, mốt, tứ phân vị ⇒ NCD00190 (khái niệm, đọc bảng: <code>NDB01354</code>; số đặc trưng: trống theo sổ NCD00190).</div>
+
+</div></details>
+<details><summary>Sổ 36 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 00592 · 00593 · 01019 · 01021 · 01598 · 00598 · 00599 · 00600 · 01020 · 00603 · 00604 · 00607 · 00606 · 00610 · 00608 · 00612 · 00613 · 00614 · 00615 · 00616 · 01024 · 01352 · 01616 · 01026 · 01027 · 01032 · 01028 · 01029 · 01030 · 01033 · 00617 · 00618 · 00619 · 01597 · 01025 · 01353.</p>
+<p>Luật chung: đề GỌI dãy là CSC/CSN (hoặc dãy hiển nhiên là cấp số và một cách giải dùng công thức cấp số) ⇒ dạng của nhóm cấp số (đứng sau nhóm Dãy số). Câu "chọn khẳng định đúng/sai" ⇒ dạng của phương án là ĐÁP ÁN (mục C #1). Câu Đúng/Sai nhiều mệnh đề ⇒ chỉ gán chủ đề.</p>
+
+<h4>Dãy số › Xác định số hạng hoặc thứ tự của số hạng trong dãy</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00592</b> · Xác định số hạng của dãy số cho bởi hệ thức truy hồi</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy cho bởi $u_1$ (vài số hạng đầu) + hệ thức truy hồi; tính dần $u_2,u_3,\dots$ tới số hạng hỏi. Gồm truy hồi KHÔNG phải cấp số hỏi công thức $u_n$ dạng chọn (tính vài số hạng rồi đối chiếu phương án) (mục C #4).</div>
+<div class="li" style="margin-left:18px">• Khác: truy hồi $u_{n+1}=q\,u_n$ ⇒ <code>NDB01032</code> · $u_{n+1}=u_n+d$ hỏi $u_n$ / số hạng xa ⇒ <code>NDB00607</code> · $u_{n+1}=au_n+b$ ($b\ne0$) hỏi số hạng xa (phải đặt dãy phụ thành CSN) ⇒ trống (mục D) · hỏi $\lim$ ⇒ NCD00186 <code>NDB01860</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $u_1=2$, $u_{n+1}-u_n=2n-1$. Tính $u_4$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00593</b> · Xác định số hạng của dãy số cho bởi công thức</div>
+<div class="li" style="margin-left:18px">• Nhận: cho $u_n=f(n)$, thay $n=k$ tính số hạng, vài số hạng đầu, tổng/hiệu vài số hạng (tính từng số rồi cộng).</div>
+<div class="li" style="margin-left:18px">• Khác: $u_n$ bậc nhất (là CSC) hỏi tổng nhiều số hạng ⇒ <code>NDB00610</code> · $u_n=a\cdot b^n$ hỏi tổng ⇒ <code>NDB01028</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $u_n=\dfrac{-n}{n+1}$. Năm số hạng đầu là</div>
+<div class="li" style="margin-left:0px">• <b>NDB01019</b> · Xác định số hạng tổng quát của dãy số</div>
+<div class="li" style="margin-left:18px">• Nhận: tìm công thức $u_n$ của dãy mô tả bằng LỜI (số chia 4 dư 3, xếp tăng) hoặc cho bằng LIỆT KÊ vài số hạng đầu ($0;\tfrac12;\tfrac23;\dots$, $-1;1;-1;\dots$). Mô tả chỉ gồm lời / liệt kê.</div>
+<div class="li" style="margin-left:18px">• Khác: dãy cho bằng truy hồi hỏi $u_n$ ⇒ <code>NDB00592</code> / <code>NDB01032</code> / <code>NDB00607</code> (mục C #4) · liệt kê là CSC/CSN rõ, hỏi yếu tố ⇒ <code>NDB00606</code> / <code>NDB01030</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy $0;\tfrac12;\tfrac23;\tfrac34;\dots$ có số hạng tổng quát là</div>
+<div class="li" style="margin-left:0px">• <b>NDB01021</b> · Xác định thứ tự của số hạng trong dãy</div>
+<div class="li" style="margin-left:18px">• Nhận: cho $u_n=f(n)$ (dãy không được gọi là cấp số) và một giá trị $K$ hoặc tổng hai số hạng liên tiếp; giải $u_n=K$, nhận $n\in\mathbb N^*$.</div>
+<div class="li" style="margin-left:18px">• Khác: dãy được gọi là CSC/CSN ⇒ <code>NDB00610</code> / <code>NDB01028</code> (dạng sau) · đếm số hạng NGUYÊN của dãy ⇒ trống (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $u_n=\dfrac{2n+5}{5n-4}$. Số $\dfrac7{12}$ là số hạng thứ mấy?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01598</b> · Xác định dãy số cho bởi cách liệt kê số hạng</div>
+<div class="li" style="margin-left:18px">• Nhận: viết / chọn dãy liệt kê đúng theo mô tả bằng lời (các số lẻ nhỏ hơn 20 xếp tăng); câu khái niệm dãy số (dãy hữu hạn / vô hạn, cách cho dãy) (đề xuất, mục C #2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy gồm các số tự nhiên lẻ nhỏ hơn 20 theo thứ tự tăng là</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu ví dụ — tối đa <code>vua</code></div>
+
+<h4>Dãy số › Xét tính tăng giảm và tính bị chặn của dãy số</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00598</b> · Lý thuyết về tính tăng giảm, tính bị chặn của dãy số</div>
+<div class="li" style="margin-left:18px">• Nhận: KHÔNG có dãy cụ thể: định nghĩa tăng/giảm/bị chặn, mệnh đề tổng quát ("dãy tăng thì bị chặn dưới"), hoặc chỉ cho bất đẳng thức chung ($u_n\ge1\ \forall n$).</div>
+<div class="li" style="margin-left:18px">• Khác: có công thức hoặc liệt kê cụ thể ⇒ <code>NDB00599</code> / <code>NDB00600</code> / <code>NDB01020</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy $(u_n)$ được gọi là dãy tăng nếu với mọi $n\ge1$:</div>
+<div class="li" style="margin-left:0px">• <b>NDB00599</b> · Xét tính tăng giảm của dãy cho bằng cách liệt kê số hạng</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy (hoặc các phương án) cho bằng liệt kê số; so sánh từng cặp liền nhau. Gồm dãy liệt kê có "$\dots;(-1)^n;\dots$".</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy nào là dãy tăng? $2;4;3$ / $\tfrac14;\tfrac13;\tfrac12$ / …</div>
+<div class="li" style="margin-left:0px">• <b>NDB00600</b> · Xét tính tăng giảm của dãy cho bởi công thức số hạng tổng quát</div>
+<div class="li" style="margin-left:18px">• Nhận: cho $u_n=f(n)$, xét hiệu $u_{n+1}-u_n$ hoặc thương. Gồm tìm tham số để dãy tăng/giảm ($a_n=\dfrac{7n+5}{kn+7}$) (đề xuất, mục C #3).</div>
+<div class="li" style="margin-left:18px">• Khác: phương án đúng nói (cả) bị chặn ⇒ <code>NDB01020</code> (dạng sau).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $u_n=\dfrac{2n-1}{n+2}$. Xét tính tăng giảm.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01020</b> · Xét tính bị chặn của dãy số</div>
+<div class="li" style="margin-left:18px">• Nhận: chứng minh / chọn dãy bị chặn trên, dưới, bị chặn; đánh giá $u_n$ theo $n\ge1$, $|\sin|,|\cos|\le1$, Cô-si. Câu có phương án đúng nêu cả "giảm và bị chặn" vào đây.</div>
+<div class="li" style="margin-left:18px">• Khác: phương án đúng chỉ nói tăng/giảm ⇒ <code>NDB00600</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy nào bị chặn? $u_n=n+\tfrac1n$ / $u_n=\dfrac{n}{n+1}$ / …</div>
+
+<h4>Cấp số cộng › Nhận diện cấp số cộng</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00603</b> · Nhận diện dãy số cấp số cộng cho bằng cách liệt kê</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy (phương án) cho bằng liệt kê số; kiểm hiệu các cặp liền nhau; có thể kèm đọc $u_1$, $d$ của dãy liệt kê khi hỏi "là CSC với …".</div>
+<div class="li" style="margin-left:18px">• Khác: đề đã nói là CSC, chỉ hỏi $d$/số hạng ⇒ <code>NDB00606</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy nào là cấp số cộng? $1;2;3;4;5$ / $1;2;4;8;16$ / …</div>
+<div class="li" style="margin-left:0px">• <b>NDB00604</b> · Nhận diện dãy số cấp số cộng biết số hạng tổng quát</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy cho bởi công thức $u_n$ (hoặc truy hồi) — hỏi có phải CSC / dãy nào là CSC / có bao nhiêu dãy là CSC; xét $u_{n+1}-u_n$. Truy hồi trong phương án vào đây (đề xuất, mục C #5).</div>
+<div class="li" style="margin-left:18px">• Khác: đã biết là CSC, hỏi $u_1$, $d$, tổng ⇒ <code>NDB00610</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy nào là CSC? $u_n=3^n$ / $u_n=1-3n$ / $u_n=3+n^2$</div>
+<div class="li" style="margin-left:0px">• <b>NDB00607</b> · cho 1 số hạng bất kỳ và công sai</div>
+<div class="li" style="margin-left:18px">• Nhận: CSC biết $d$ và MỘT số hạng ($u_1$ hoặc $u_m$); tìm số hạng khác, $u_n$ tổng quát, $S_n$ (khi đề không cho $S_n$). Gồm truy hồi $u_{n+1}=u_n+d$; xen số giữa hai số khi đã cho $d$, tìm số số hạng.</div>
+<div class="li" style="margin-left:18px">• Khác: cho $S_n$ (kể cả hỏi $n$ từ $S_n$) ⇒ <code>NDB00608</code> · câu chỉ có chữ (công thức tổng quát, không số) ⇒ trống (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: CSC có $d=3$, $u_4=7$. Tìm $u_{2025}$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00606</b> · Cho 2 hoặc nhiều số hạng bất kỳ</div>
+<div class="li" style="margin-left:18px">• Nhận: biết giá trị của HAI số hạng (chỉ số đã biết) hoặc liệt kê vài số hạng đầu của CSC; tìm $d$, $u_1$, số hạng, tổng. Gồm chèn $k$ số giữa hai số khi chưa cho $d$.</div>
+<div class="li" style="margin-left:18px">• Khác: giả thiết là quan hệ (tổng, hiệu, tích nhiều số hạng) ⇒ <code>NDB00612</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: CSC có $u_5=-15$, $u_{20}=60$. Tính $S_{10}$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00610</b> · Cho công thức số hạng tổng quát</div>
+<div class="li" style="margin-left:18px">• Nhận: CSC cho $u_n=an+b$ (đề gọi là CSC, hoặc chứng minh CSC rồi tính tiếp); đọc $u_1$, $d$; tính số hạng, tổng, thứ tự số hạng. Gồm $u_n$ bậc nhất hỏi tổng nhiều số hạng.</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ hỏi "có phải CSC" ⇒ <code>NDB00604</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: CSC có $u_n=2n+1$. Số $1035$ là số hạng thứ mấy?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00608</b> · Cho tổng n số hạng đầu và 1 yếu tố bất kỳ</div>
+<div class="li" style="margin-left:18px">• Nhận: giả thiết có $S_n$ (giá trị) cùng MỘT yếu tố đơn ($u_1$, $d$, một số hạng); tìm yếu tố còn lại, hoặc tìm $n$ khi biết $u_1,d,S_n$ (không bối cảnh thực tế).</div>
+<div class="li" style="margin-left:18px">• Khác: có giả thiết dạng quan hệ ($u_2+u_4$, $u_7-2u_2$, $S_5-S_3$) ⇒ <code>NDB00613</code> · bối cảnh thực tế ⇒ <code>NDB00615</code>/<code>NDB00616</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tổng 20 số hạng đầu của CSC công sai 3 là 650. Tìm $u_1$.</div>
+
+<h4>Cấp số cộng › Xác định các yếu tố của CSC khi biết 2 phương trình về mối quan hệ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00612</b> · Cho mối quan hệ của các số hạng</div>
+<div class="li" style="margin-left:18px">• Nhận: giả thiết là quan hệ giữa các SỐ HẠNG (hệ $u_2+u_5=26$, $u_9=5u_2$, $u_1u_5=13$), lập hệ $u_1,d$; gồm hệ có một vế đơn ($u_4=10$, $u_4+u_6=26$) và dùng tính chất $u_p+u_q=u_r+u_s$ ($u_5+u_7=19$ ⇒ $u_2+u_{10}$) — giả thiết chỉ có số hạng, kể cả khi đề HỎI tổng (đề xuất, mục C #6).</div>
+<div class="li" style="margin-left:18px">• Khác: giả thiết có $S_n$ ⇒ <code>NDB00613</code> · ba số hạng LIÊN TIẾP $a,b,c$ ($a+b+c=15$) ⇒ <code>NDB01616</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $u_1+u_5=10+u_3$, $u_1=7-u_6$. Tìm $u_1$, $d$, $S_{20}$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB00613</b> · Cho mối quan hệ của số hạng và tổng các số hạng</div>
+<div class="li" style="margin-left:18px">• Nhận: trong GIẢ THIẾT có tổng $S_n$ cùng một quan hệ số hạng (hoặc hiệu các tổng); lập hệ $u_1,d$.</div>
+<div class="li" style="margin-left:18px">• Khác: giả thiết chỉ có số hạng, tổng chỉ là thứ đề hỏi ($u_3+u_{14}=3$, tính $S_{16}$) ⇒ <code>NDB00612</code> (mục C #6).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $u_3+u_5=14$, $S_{12}=129$. Tìm $u_1$, $d$, $u_{20}$, $S_{20}$.</div>
+
+<h4>Cấp số cộng › Toán thực tế cấp số cộng</h4>
+<p>(Luật nhóm: đề HỎI gì quyết — xem mục C #7.)</p>
+<div class="li" style="margin-left:0px">• <b>NDB00614</b> · Bài toán thực tế cho sẵn u1 và d</div>
+<div class="li" style="margin-left:18px">• Nhận: bối cảnh thực tế, $u_1$, $d$ đọc thẳng từ đề/hình (ghế mỗi hàng, que diêm, đồng hồ $1+2+\dots+12$); hỏi $u_n$ hoặc $S_n$ — kể cả khi phải tự đếm $n$ từ số hạng cuối.</div>
+<div class="li" style="margin-left:18px">• Khác: đề hỏi $n$ ⇒ <code>NDB00615</code>/<code>NDB00616</code> · phải tìm $d$ từ hai giá trị, chèn số, so hai phương án, đổi kỳ, cộng thêm phần ngoài cấp số ⇒ <code>NDB01024</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Ruộng bậc thang thấp nhất 950 m, mỗi bậc cao hơn 1,4 m. Bậc 16 cao bao nhiêu?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00615</b> · Cho u1, d, Sn hoặc un, tìm n</div>
+<div class="li" style="margin-left:18px">• Nhận: thực tế, biết $u_1$, $d$ và một $u_n$ hoặc $S_n$ (phương trình, dấu "="); hỏi $n$ (số ngày, số bậc, năm nào, số ô).</div>
+<div class="li" style="margin-left:18px">• Khác: "ít nhất bao nhiêu… để tổng ≥/đủ" ⇒ <code>NDB00616</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Thang có các thanh ngang $45,43,41,\dots,31$ cm. Thang có mấy bậc?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00616</b> · Cho u1, d; tìm n để Sn lơn hơn hoặc bằng 1 giá trị</div>
+<div class="li" style="margin-left:18px">• Nhận: thực tế, biết $u_1$, $d$; tìm $n$ nhỏ nhất để tổng đạt ngưỡng (bất phương trình $S_n\ge A$; "ít nhất", "đủ tiền", "sức chứa ít nhất").</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hàng 1 có 15 ghế, mỗi hàng sau hơn 3 ghế; cần ít nhất 870 ghế thì cần bao nhiêu hàng?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01024</b> · Một số dạng toán thực tế cấp số cộng khác</div>
+<div class="li" style="margin-left:18px">• Nhận: thực tế CSC không vào 3 dạng trên: tìm $d$ từ hai giá trị (bậc dưới 50, bậc trên 32), chèn $k$ giá trị, so sánh hai phương án (theo năm / theo quý), chuông đồng hồ có thêm tiếng nửa giờ.</div>
+<div class="li" style="margin-left:18px">• Khác: một phương án CSC, một phương án CSN (so sánh) vẫn ở đây (đề xuất, mục C #7).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Thuê đất 5 năm, công ty A tính theo quý tăng đều, công ty B theo năm tăng đều. Chọn công ty nào?</div>
+
+<h4>Cấp số cộng › Một số dạng toán khác về cấp số cộng</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01352</b> · Tìm giá trị của tham số để dãy số là cấp số cộng</div>
+<div class="li" style="margin-left:18px">• Nhận: ba (vài) biểu thức chứa tham số $x$, $a$, $m$ lập CSC theo thứ tự; lập $a+c=2b$, giải tìm tham số.</div>
+<div class="li" style="margin-left:18px">• Khác: ba số đã biết giá trị, tìm số còn lại ⇒ <code>NDB01616</code> · lập CSN ⇒ <code>NDB01025</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $x$ để $2x$, $3x+2$, $5x+3$ là ba số hạng liên tiếp của một CSC.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB01616</b> · Cho mqh giữa 2 trong 3 số hạng liên tiếp của 1 dãy cấp số cộng. Tìm số hạng còn lại.</div>
+<div class="li" style="margin-left:18px">• Nhận: ba số hạng LIÊN TIẾP $a,b,c$ của CSC (không tham số), biết hai số hoặc một quan hệ ($a+b+c=15$), tìm số còn lại bằng $a+c=2b$. Gồm ba góc tam giác lập CSC (đề xuất, mục C #8).</div>
+<div class="li" style="margin-left:18px">• Khác: ba góc / bốn góc lập CSN ⇒ <code>NDB01353</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $a,b,c$ là ba số hạng liên tiếp của CSC, $a+b+c=15$. Tính $b$.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu lý thuyết, ví dụ — tối đa <code>vua</code></div>
+
+<h4>Cấp số nhân › Nhận diện cấp số nhân</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01026</b> · Nhận diện dãy số cấp số nhân cho bằng cách liệt kê</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy (phương án) liệt kê số; kiểm tỉ số liền nhau; "dãy nào (không) là CSN".</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy nào không phải CSN? $1;-1;1;-1$ / $1;-3;9;10$ / …</div>
+<div class="li" style="margin-left:0px">• <b>NDB01027</b> · Nhận diện dãy số cấp số nhân biết số hạng tổng quát</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy cho bởi công thức $u_n$ (hoặc truy hồi) — hỏi có phải / dãy nào là CSN; lập $\dfrac{u_{n+1}}{u_n}$.</div>
+<div class="li" style="margin-left:18px">• Khác: phương án đúng / câu hỏi nêu $u_1$, $q$ ⇒ <code>NDB01028</code> (mục C #5).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy nào là CSN? $u_n=3n$ / $u_n=2^n$ / $u_n=2^n+1$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01032</b> · Cho hệ thức truy hồi</div>
+<div class="li" style="margin-left:18px">• Nhận: truy hồi $u_{n+1}=q\,u_n$ (hoặc $u_n=4u_{n-1}$) + $u_1$, kể cả đề không gọi là CSN; tìm $u_n$, số hạng, tổng, thứ tự.</div>
+<div class="li" style="margin-left:18px">• Khác: $u_{n+1}=au_n+b$, $b\ne0$ ⇒ trống (mục D) · hỏi $\lim$ ⇒ NCD00186 <code>NDB01860</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $u_1=1$, $u_{n+1}=2u_n$. Tính $S_{10}$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01028</b> · Cho số hạng tổng quát</div>
+<div class="li" style="margin-left:18px">• Nhận: CSN cho $u_n=a\cdot b^n$ ($a\cdot q^{n-1}$, $2^{3n-2}$); đọc $u_1$, $q$; tính số hạng, tổng, thứ tự số hạng.</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ hỏi "có phải CSN" ⇒ <code>NDB01027</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: CSN có $u_n=2\cdot9^n$. Công bội là</div>
+<div class="li" style="margin-left:0px">• <b>NDB01029</b> · Cho q và 1 số hạng bất kỳ</div>
+<div class="li" style="margin-left:18px">• Nhận: CSN biết $q$ và MỘT số hạng ($u_1$ hoặc $u_m$); tính số hạng, tổng. Gồm biết $q$ + tổng + số hạng cuối, tìm $u_1$; tìm $q$ qua điều kiện phụ (cực trị) rồi tính số hạng.</div>
+<div class="li" style="margin-left:18px">• Khác: câu chỉ có chữ ($u_7=u_3\cdot q^{?}$) ⇒ trống (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: CSN có $u_1=-5$, $q=3$. Tính $u_5$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01030</b> · Cho 2 số hạng bất kỳ</div>
+<div class="li" style="margin-left:18px">• Nhận: biết giá trị HAI số hạng (chỉ số biết) hoặc dãy liệt kê có số hạng cuối ($3;6;\dots;768$); tìm $q$ (xét $\pm$ khi hiệu chỉ số chẵn), $u_1$, số số hạng, tổng.</div>
+<div class="li" style="margin-left:18px">• Khác: biết TỈ SỐ hai số hạng ⇒ <code>NDB01033</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: CSN có $u_1=1$, $u_4=64$. Tìm $q$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01033</b> · Cho tỉ số của 2 số hạng và 1 yếu tố bất kỳ khác</div>
+<div class="li" style="margin-left:18px">• Nhận: biết tỉ số $\dfrac{u_m}{u_n}=k$ ("số hạng thứ 4 gấp 4096 lần số hạng đầu") + một yếu tố khác. Gồm HỆ hai phương trình mà chia vế cho vế ra ngay $q^k$ ($u_4-u_2=54$, $u_5-u_3=108$; $u_1+u_5=51$, $u_2+u_6=102$) (đề xuất, mục C #9).</div>
+<div class="li" style="margin-left:18px">• Khác: hệ CSN chia vế không ra ngay $q^k$ ($u_1+u_2+u_3=13$, $u_4-u_1=26$; tổng–tích ba số hạng) ⇒ trống (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: CSN có $\dfrac{u_6}{u_3}=8$, $u_1=3$. Tính $u_5$, $S_4$.</div>
+
+<h4>Cấp số nhân › Bài toán thực tế về cấp số nhân</h4>
+<div class="li" style="margin-left:0px">• <b>NDB00617</b> · Bài toán lãi kép (hoặc tương tự)</div>
+<div class="li" style="margin-left:18px">• Nhận: một lượng nhân cùng tỉ lệ mỗi kỳ (lãi kép gửi MỘT lần, dân số, gỗ rừng, lương tăng %, nhiệt độ giảm %, tháp mỗi tầng bằng nửa); hỏi GIÁ TRỊ tại một thời điểm, hoặc sau bao nhiêu kỳ thì giá trị vượt / dưới mức.</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi TỔNG cộng dồn ⇒ <code>NDB00618</code> · gửi đều mỗi kỳ / trả góp ⇒ <code>NDB00619</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Rừng có $5\cdot10^6$ m³ gỗ, tăng 3%/năm. Sau 10 năm có bao nhiêu?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00618</b> · Cho sẵn u1, q - Tính tổng n số hạng</div>
+<div class="li" style="margin-left:18px">• Nhận: thực tế đưa về CSN, hỏi TỔNG $n$ kỳ (tổng lương 4 năm, bỏ ống heo gấp đôi, quãng đường bóng nảy tới lần chạm thứ 5, giá điện bậc thang); gồm tìm $n$ để tổng đạt mức, và bài nhiều ý có ý số hạng + ý tổng.</div>
+<div class="li" style="margin-left:18px">• Khác: bóng nảy / lặp VÔ HẠN lần ⇒ NCD00186 <code>NDB01166</code> · gửi định kỳ có lãi ⇒ <code>NDB00619</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Ngày 1 bỏ ống 1 nghìn, mỗi ngày sau gấp đôi. Sau 15 ngày có bao nhiêu?</div>
+<div class="li" style="margin-left:0px">• <b>NDB00619</b> · Bài toán gửi tiết kiệm định kỳ, trả góp</div>
+<div class="li" style="margin-left:18px">• Nhận: gửi đều MỖI kỳ một khoản có lãi kép (mỗi khoản sinh lãi số kỳ khác nhau), hoặc vay rồi trả góp đều; lập tổng CSN công bội $1+r$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Mỗi tháng gửi 500 nghìn, lãi 0,5%/tháng. Tích luỹ được bao nhiêu khi gửi khoản thứ 180?</div>
+<div class="li" style="margin-left:0px">• <b>NDB01597</b> · Bài toán cấp số nhân có yếu tố hình học</div>
+<div class="li" style="margin-left:18px">• Nhận: hình dựng lặp HỮU HẠN lần (hình vuông nối trung điểm, 100 hình) tính tổng diện tích/độ dài; ba CẠNH tam giác lập CSN rồi tính yếu tố hình.</div>
+<div class="li" style="margin-left:18px">• Khác: lặp vô hạn ⇒ NCD00186 <code>NDB01167</code> · GÓC lập CSN ⇒ <code>NDB01353</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình vuông cạnh $a$, nối trung điểm được hình vuông thứ hai,… Tính tổng diện tích 100 hình vuông.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, ví dụ — tối đa <code>vua</code></div>
+
+<h4>Cấp số nhân › Một số bài toán khác về cấp số nhân (tham khảo)</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01025</b> · Tìm x để 3 số lập thành cấp số nhân (tham khảo)</div>
+<div class="li" style="margin-left:18px">• Nhận: ba số chứa ẩn ($2x-1;x;2x+1$) lập CSN theo thứ tự; lập $b^2=ac$, loại nghiệm làm số bằng 0. Gồm $2;x;18$ lập CSN rồi hỏi số hạng tiếp theo (dạng sau thắng <code>NDB01030</code>).</div>
+<div class="li" style="margin-left:18px">• Khác: lập CSC ⇒ <code>NDB01352</code> · vừa CSN vừa CSC ⇒ trống (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $x>0$ để $2x-3;x;2x+3$ lập CSN.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01353</b> · Bài toán góc của tam giác, tứ giác tạo thành cấp số nhân</div>
+<div class="li" style="margin-left:18px">• Nhận: các GÓC của tam giác / tứ giác lập CSN; dùng tổng góc 180°/360°.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bốn góc tứ giác lập CSN công bội 2. Tìm góc lớn nhất.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, ví dụ — tối đa <code>vua</code></div>
+
+</div></details></section><section class="cd"><h2>Giới hạn. Hàm số liên tục (NCD00186)</h2>
+<h3>Ranh giới đề xuất (11)</h3><div class="q" data-k="NCD00186-C1" data-nhan="NCD00186 · C1 · Câu lý thuyết các giới hạn cơ bản ($\lim c$, $\frac1{n^k}$, $q^n$, $n^k$) trộn hữu hạn và vô cực"><div class="t"><b>C1. Câu lý thuyết các giới hạn cơ bản ($\lim c$, $\frac1{n^k}$, $q^n$, $n^k$) trộn hữu hạn và vô cực</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01148</code> vs <code>NDB01160</code><br><span class="lab">Đề xuất:</span> <b>Phương án đáp án nói về vô cực / $\lvert q\rvert >1$, hoặc đếm mệnh đề trộn ⇒ <code>NDB01160</code>; chỉ hữu hạn ⇒ <code>NDB01148</code></b><br><span class="lab">Vì sao:</span> Luật "phương án đáp án quyết"; câu trộn ⇒ dạng sau<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010257, T11100000010516, T1110000003208, T1110000001263</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00186-C2" data-nhan="NCD00186 · C2 · Giới hạn biểu thức cụ thể ghép từ giới hạn cơ bản; "dãy nào có giới hạn 0" với phương án phân thức"><div class="t"><b>C2. Giới hạn biểu thức cụ thể ghép từ giới hạn cơ bản; "dãy nào có giới hạn 0" với phương án phân thức</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01148</code> / <code>NDB01150</code> / <code>NDB01151</code><br><span class="lab">Đề xuất:</span> <b>NHẬN BIẾT một dãy cơ bản ⇒ 01148; TÍNH biểu thức ghép bằng quy tắc tổng/tích/thương ⇒ 01150; phương án là phân thức đa thức ⇒ 01151</b><br><span class="lab">Vì sao:</span> Tách theo khâu quyết định: quy tắc ghép (01150) / chia bậc (01151); 01148 chỉ còn giới hạn cơ bản<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010251, T11100000010252, T11100000010599, T11100000010631, T1110000001078</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00186-C3" data-nhan="NCD00186 · C3 · Dãy chứa cả $n^k$ và $q^n$ ở dạng hiệu ($3^n-n^4$); hiệu chỉ có $a^n$ ($3^n-4^n$)"><div class="t"><b>C3. Dãy chứa cả $n^k$ và $q^n$ ở dạng hiệu ($3^n-n^4$); hiệu chỉ có $a^n$ ($3^n-4^n$)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01155</code> vs <code>NDB01161</code><br><span class="lab">Đề xuất:</span> <b>Có cả $n^k$ và $q^n$ ⇒ <code>NDB01155</code> (không áp dạng sau); chỉ $a^n$, không phải thương ⇒ <code>NDB01161</code></b><br><span class="lab">Vì sao:</span> Ví dụ b của 01155 chính là $\lim(3^n-n^4)$; ví dụ 01161 có $3^n-2^{n+2}$<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010261</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00186-C4" data-nhan="NCD00186 · C4 · Truy hồi $u_{n+1}=q\,u_n$ ($\lvert q\rvert &lt;1$) hỏi $\lim S_n$ / tổng vô hạn"><div class="t"><b>C4. Truy hồi $u_{n+1}=q\,u_n$ ($\lvert q\rvert &lt;1$) hỏi $\lim S_n$ / tổng vô hạn</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01163</code> vs <code>NDB01860</code><br><span class="lab">Đề xuất:</span> <b><code>NDB01163</code>; truy hồi phải đặt dãy phụ / cộng dồn / đơn điệu bị chặn ⇒ <code>NDB01860</code></b><br><span class="lab">Vì sao:</span> Mô tả 01860 nhận "tổng có số hạng cho bằng truy hồi" nhưng loại "CSN lùi vô hạn (01163)": truy hồi $u_{n+1}=qu_n$ chính là định nghĩa CSN, không cần kỹ thuật truy hồi<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010703</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00186-C5" data-nhan="NCD00186 · C5 · Hàm ẩn: đa thức $f$ cho trước $\lim\frac{f(x)-c}{x-x_0}$, tính giới hạn khác có căn"><div class="t"><b>C5. Hàm ẩn: đa thức $f$ cho trước $\lim\frac{f(x)-c}{x-x_0}$, tính giới hạn khác có căn</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01170</code> / <code>NDB01172</code> / <code>NDB01173</code><br><span class="lab">Đề xuất:</span> <b>Dạng của kỹ thuật khử còn lại: một căn bậc hai ⇒ 01172; căn bậc ba / hai căn ⇒ 01173</b><br><span class="lab">Vì sao:</span> Khâu quyết định là liên hợp; dữ kiện $\lim$ cho trước chỉ cho $f(x_0)$<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010291, T1110000003286</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00186-C6" data-nhan="NCD00186 · C6 · Trắc nghiệm về liên tục tại một điểm (một hàm nhiều nhánh, chọn khẳng định; chọn hàm / chọn điểm)"><div class="t"><b>C6. Trắc nghiệm về liên tục tại một điểm (một hàm nhiều nhánh, chọn khẳng định; chọn hàm / chọn điểm)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01187</code> / <code>NDB01188</code> vs <code>NDB01190</code><br><span class="lab">Đề xuất:</span> <b>Trắc nghiệm chọn khẳng định / hàm / điểm ⇒ <code>NDB01190</code>; tự luận ⇒ 01187 (một công thức) / 01188 (nhiều nhánh)</b><br><span class="lab">Vì sao:</span> Mô tả 01190 là "trắc nghiệm"; ví dụ 1 của 01190 đúng là một hàm nhiều nhánh + chọn khẳng định<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010089, T11100000010552, T11100000010554, T1110000003264, T111000000979, T11100000010553</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C6" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00186-C7" data-nhan="NCD00186 · C7 · Lý thuyết: điều kiện liên tục trên đoạn $[a;b]$; đếm hàm sơ cấp liên tục trên ℝ"><div class="t"><b>C7. Lý thuyết: điều kiện liên tục trên đoạn $[a;b]$; đếm hàm sơ cấp liên tục trên ℝ</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01197</code> vs <code>NDB01195</code><br><span class="lab">Đề xuất:</span> <b><code>NDB01195</code></b><br><span class="lab">Vì sao:</span> Không có tham số; 01195 là dạng nền của nhóm "liên tục trên khoảng/đoạn"<br><span class="lab">Câu chứng:</span> <span class="m">T111000000969, T1110000001079</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C7" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C7" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C7" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00186-C8" data-nhan="NCD00186 · C8 · Tìm tham số cho hàm hai nhánh "liên tục trên ℝ" khi chỉ có một điểm chia nhánh"><div class="t"><b>C8. Tìm tham số cho hàm hai nhánh "liên tục trên ℝ" khi chỉ có một điểm chia nhánh</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01197</code> vs <code>NDB01191</code>/<code>NDB01193</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>Đề hỏi TRÊN ℝ / khoảng ⇒ <code>NDB01197</code>; hỏi TẠI điểm ⇒ 01191/01193/01194 (không áp dạng sau)</b><br><span class="lab">Vì sao:</span> Ví dụ 1 của 01197 đúng ca này; lệnh (trên ℝ / tại điểm) là tên kỹ năng<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010302</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C8" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C8" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C8" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00186-C9" data-nhan="NCD00186 · C9 · Hàm hai nhánh có tham số ở nhánh $\frac00$, điều kiện "có giới hạn (hữu hạn) tại $x_0$""><div class="t"><b>C9. Hàm hai nhánh có tham số ở nhánh $\frac00$, điều kiện "có giới hạn (hữu hạn) tại $x_0$"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01174</code> vs <code>NDB01177</code><br><span class="lab">Đề xuất:</span> <b><code>NDB01177</code> (dạng sau); <code>NDB01174</code> chỉ cho hàm một công thức</b><br><span class="lab">Vì sao:</span> Phải đặt trái = phải mới đủ phương trình<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010538</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C9" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C9" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C9" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00186-C10" data-nhan="NCD00186 · C10 · Bóng nảy đến khi dừng hẳn"><div class="t"><b>C10. Bóng nảy đến khi dừng hẳn</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01166</code> vs <code>NDB01167</code><br><span class="lab">Đề xuất:</span> <b><code>NDB01166</code></b><br><span class="lab">Vì sao:</span> Tên 01166 nêu đích danh bóng nảy; 01167 là hình học lặp<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001461</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C10" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C10" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C10" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00186-C11" data-nhan="NCD00186 · C11 · Giáp ranh Giới hạn ↔ Dãy số"><div class="t"><b>C11. Giáp ranh Giới hạn ↔ Dãy số</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00186 vs NCD00093<br><span class="lab">Đề xuất:</span> <b>Có bước lấy giới hạn / tổng vô hạn / thập phân vô hạn tuần hoàn ⇒ NCD00186; không ⇒ NCD00093 (mục A cả hai sổ)</b><br><span class="lab">Vì sao:</span> Chủ đề theo CÁCH GIẢI<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001458 (CSC thực tế không lim ⇒ NCD00093 <code>NDB00614</code>)</span></div>
+<div class="o"><label><input type="radio" name="NCD00186-C11" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00186-C11" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00186-C11" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (2)</h3><div class="q" data-k="NCD00186-D1" data-nhan="NCD00186 · D1 · Tìm tham số để giới hạn hàm tại vô cực bằng giá trị cho trước"><div class="t"><b>D1. Tìm tham số để giới hạn hàm tại vô cực bằng giá trị cho trước</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> $\lim\limits_{x\to+\infty}\dfrac{a\sqrt{2x^2+3}+2017}{2x+2018}=\dfrac12$; tìm $a,b$ để $\lim\limits_{x\to+\infty}\left(\dfrac{4x^2-3x+1}{x+2}-ax-b\right)=0$<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001526, T1110000003121, T11100000010286, T11100000010287, T1110000001308, T1110000003122</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01179</code> / <code>NDB01180</code> (dãy: <code>NDB01153</code>)</div>
+<div class="o"><label><input type="radio" name="NCD00186-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00186-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00186-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00186-D1" placeholder="ghi chú"></div><div class="q" data-k="NCD00186-D2" data-nhan="NCD00186 · D2 · Giới hạn của tổng $n$ số hạng không phải cấp số, không khử được"><div class="t"><b>D2. Giới hạn của tổng $n$ số hạng không phải cấp số, không khử được</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> $\dfrac{1^3+2^3+\dots+n^3}{n^2+\dots}$ (công thức tổng luỹ thừa); $\sum\frac1{\sqrt k}$ chặn dưới ra $+\infty$<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001908, T1110000001924</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01156</code> / <code>NDB01160</code></div>
+<div class="o"><label><input type="radio" name="NCD00186-D2" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00186-D2" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00186-D2" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00186-D2" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: lời giải có bước LẤY GIỚI HẠN ($\lim$ dãy khi $n\to+\infty$, $\lim$ hàm khi $x\to x_0$, $x\to\pm\infty$, một bên) · tổng VÔ HẠN (cấp số nhân lùi vô hạn, số thập phân vô hạn tuần hoàn, lặp "vô hạn lần / đến khi dừng hẳn") · hàm số liên tục, gián đoạn · chứng minh phương trình có nghiệm bằng tính liên tục ($f(a)f(b)&lt;0$).</div>
+<div class="li" style="margin-left:0px">• Luật giáp ranh với Dãy số (chốt chung hai sổ, theo CÁCH GIẢI): có bước lấy giới hạn / tổng vô hạn ⇒ ở đây, kể cả khi dãy là CSC/CSN và phải tìm $u_1,d,q$ trước (<code>NDB01156</code>, <code>NDB01163</code>–<code>NDB01167</code>, <code>NDB01860</code>, <code>NDB01861</code>). Không có bước lấy giới hạn ⇒ NCD00093:</div>
+<div class="li" style="margin-left:18px">• tổng HỮU HẠN $S_n$ (số số hạng xác định: $S_{10}$, đến lần chạm đất thứ 5, 100 hình) ⇒ NCD00093 (<code>NDB00608</code>, <code>NDB00614</code>, <code>NDB00618</code>, <code>NDB01597</code>…).</div>
+<div class="li" style="margin-left:18px">• xét tăng/giảm, bị chặn mà không hỏi giới hạn ⇒ NCD00093 (<code>NDB00600</code>, <code>NDB01020</code>).</div>
+<div class="li" style="margin-left:18px">• truy hồi hỏi số hạng / công thức $u_n$ (không lim) ⇒ NCD00093 (<code>NDB00592</code>, <code>NDB01032</code>).</div>
+<div class="li" style="margin-left:0px">• Không thuộc — khác:</div>
+<div class="li" style="margin-left:18px">• giới hạn có $\sin,\cos,\tan$ ⇒ VẪN ở đây (<code>NDB01862</code>, <code>NDB01149</code>), không sang NCD00090. Tìm khoảng liên tục của $\tan x$, $\cot x$ ⇒ ở đây (<code>NDB01195</code>). Chỉ tìm tập xác định, giải phương trình, giá trị lượng giác (không hỏi giới hạn / liên tục) ⇒ NCD00090.</div>
+<div class="li" style="margin-left:18px">• vận tốc tức thời, đạo hàm, tiếp tuyến ⇒ bản đồ K11 chưa có chủ đề Đạo hàm: để trống <code>KHÔNG THUỘC CHỦ ĐỀ: Đạo hàm</code> (trừ khi đề cho sẵn biểu thức $\lim\dfrac{s(t)-s(t_0)}{t-t_0}$ ⇒ tính như $\dfrac00$ ở đây).</div>
+<div class="li" style="margin-left:18px">• mẫu số liệu ⇒ NCD00190.</div>
+
+</div></details>
+<details><summary>Sổ 57 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 01148 · 01160 · 01150 · 01151 · 01152 · 01162 · 01154 · 01155 · 01161 · 01156 · 01861 · 01157 · 01158 · 01159 · 01163 · 01164 · 01165 · 01166 · 01167 · 01153 · 01149 · 01860 · 01168 · 01169 · 01170 · 01171 · 01172 · 01173 · 01174 · 01862 · 01175 · 01176 · 01177 · 01178 · 01179 · 01180 · 01181 · 01182 · 01183 · 01184 · 01185 · 01186 · 01187 · 01188 · 01189 · 01190 · 01195 · 01196 · 01197 · 01198 · 01191 · 01193 · 01194 · 01199 · 01200 · 01201 · 01202.</p>
+<p>Luật chung: dạng theo KỸ THUẬT khử của biểu thức (phân thức · luỹ thừa · căn · liên hợp · tổng). Câu chọn khẳng định đúng/sai hoặc chọn dãy/hàm thoả ⇒ dạng của phương án là ĐÁP ÁN. Câu Đúng/Sai nhiều mệnh đề ⇒ chỉ gán chủ đề. Câu dãy ($n$) và câu hàm ($x$) không bao giờ lẫn nhóm.</p>
+
+<h4>Giới hạn của dãy số › Định nghĩa và quy tắc</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01148</b> · Nhận biết dãy số có giới hạn 0 hoặc giới hạn hữu hạn</div>
+<div class="li" style="margin-left:18px">• Nhận: NHẬN BIẾT: dãy có giới hạn không / dãy nào có giới hạn $0$ (hữu hạn) khi các dãy là dạng cơ bản $\dfrac{c}{n^k}$, $q^n$ ($|q|&lt;1$), $\dfrac{(-1)^n}{n}$, $(-1)^n$; "kể từ số hạng nào $|u_n|&lt;\varepsilon$"; một giới hạn cơ bản đơn lẻ ($\lim\dfrac{2025}{n}$).</div>
+<div class="li" style="margin-left:18px">• Khác: các dãy là phân thức đa thức ⇒ <code>NDB01151</code> · ghép bằng tổng/tích/thương ⇒ <code>NDB01150</code> · câu lý thuyết có đáp án về giới hạn vô cực / $|q|>1$ ⇒ <code>NDB01160</code> (mục C #1, #2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy nào có giới hạn $0$? $\left(\tfrac53\right)^n$ / $\left(-\tfrac43\right)^n$ / $\left(\tfrac15\right)^n$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01160</b> · Nhận biết dãy có giới hạn +∞ hoặc -∞</div>
+<div class="li" style="margin-left:18px">• Nhận: $\lim n^k$, $\lim q^n$ ($q>1$), dãy nào có giới hạn $\pm\infty$, kể từ số hạng nào $u_n>M$; câu lý thuyết các giới hạn cơ bản mà đáp án nói về vô cực / $|q|>1$, hoặc đếm mệnh đề trộn hữu hạn–vô cực.</div>
+<div class="li" style="margin-left:18px">• Khác: đa thức / hiệu cần rút luỹ thừa ⇒ <code>NDB01161</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dãy nào có giới hạn $+\infty$? $\tfrac1n$ / $\left(\tfrac3\pi\right)^n$ / $\left(\tfrac e2\right)^n$ / $(-1)^n n$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01150</b> · Tính giới hạn khi biết giới hạn của các dãy thành phần</div>
+<div class="li" style="margin-left:18px">• Nhận: cho $\lim u_n=a$, $\lim v_n=b$ (chữ), tính giới hạn biểu thức của chúng; hoặc TÍNH giới hạn biểu thức cụ thể ghép từ các giới hạn cơ bản bằng tổng/hiệu/tích/thương ($\lim\left(5-\tfrac2{n^3}\right)$, $\lim\left(4-\tfrac2n\right)\left(5+\tfrac1{3^n}\right)$) (đề xuất, mục C #2).</div>
+<div class="li" style="margin-left:18px">• Khác: có giới hạn vô cực trong thương/tích ⇒ <code>NDB01162</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim u_n=2$. Tính $\lim\dfrac{2u_n+5}{3u_n-1}$.</div>
+
+<h4>Giới hạn của dãy số › Dạng phân thức</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01151</b> · Phân thức có tử và mẫu cùng bậc, hoặc tử bậc thấp hơn</div>
+<div class="li" style="margin-left:18px">• Nhận: phân thức đa thức theo $n$ (cả tích các thừa số), bậc tử $\le$ bậc mẫu; chia cho luỹ thừa cao nhất. Gồm câu "dãy nào có giới hạn $0$" mà các phương án là phân thức.</div>
+<div class="li" style="margin-left:18px">• Khác: tử bậc cao hơn ⇒ <code>NDB01152</code> · có căn ⇒ <code>NDB01157</code> · có tham số ⇒ <code>NDB01153</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\dfrac{3n^2-7n+2}{2n^2+n-1}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01152</b> · Phân thức có tử bậc cao hơn mẫu (giới hạn ±∞)</div>
+<div class="li" style="margin-left:18px">• Nhận: phân thức đa thức, bậc tử $>$ bậc mẫu; rút luỹ thừa, xét dấu $\dfrac ab$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\dfrac{3n^2-2n-1}{-2n+3}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01162</b> · Quy tắc thương và tích khi có giới hạn vô cực</div>
+<div class="li" style="margin-left:18px">• Nhận: thương có mẫu $\to0$ hoặc $\to\pm\infty$ ($\dfrac{2+\frac1n}{2^n}$, $\dfrac{5}{n^2-n}$), tích hai dãy vô cực; câu lý thuyết "$\lim u_n=a$, $\lim v_n=+\infty$ thì $\lim\frac{u_n}{v_n}$ bằng".</div>
+<div class="li" style="margin-left:18px">• Khác: phân thức đa thức thông thường ⇒ <code>NDB01151</code>/<code>NDB01152</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\dfrac{2+\frac1n}{2^n}$</div>
+
+<h4>Giới hạn của dãy số › Dạng luỹ thừa và dạng tổng</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01154</b> · Thương các luỹ thừa aⁿ, bⁿ</div>
+<div class="li" style="margin-left:18px">• Nhận: THƯƠNG chỉ gồm các luỹ thừa $a^n$ (có $a^{n\pm1}$); chia cho luỹ thừa cơ số lớn nhất.</div>
+<div class="li" style="margin-left:18px">• Khác: có thêm $n^k$ ⇒ <code>NDB01155</code> · hiệu/tổng không phải thương ($3^n-4^n$) ⇒ <code>NDB01161</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\dfrac{2^n+4\cdot3^n}{3^n-5\cdot2^n}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01155</b> · Dãy chứa cả n^k và qⁿ</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức có CẢ $n^k$ và $q^n$ ($q>1$), thương hoặc hiệu ($\lim(3^n-n^4)$); nhận $q^n$ trội (đề xuất, mục C #3).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\dfrac{n^2+3^n}{2\cdot3^n-n}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01161</b> · Tính giới hạn ±∞ bằng cách rút luỹ thừa cao nhất</div>
+<div class="li" style="margin-left:18px">• Nhận: đa thức / hiệu không phân thức ra $\pm\infty$: $n^3-3n^2+2$, $2n-3\sqrt n$, $\sqrt{n^2+1}-3n$ (hệ số cao nhất KHÔNG triệt tiêu), $3^n-4^n$ (chỉ luỹ thừa $a^n$).</div>
+<div class="li" style="margin-left:18px">• Khác: hệ số cao nhất triệt tiêu ($\sqrt{n^2+3n}-n$) ⇒ <code>NDB01158</code> · có cả $n^k$ và $q^n$ ⇒ <code>NDB01155</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim(n^3-2023n+2024)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01156</b> · Dãy là tổng n số hạng của cấp số cộng hoặc cấp số nhân</div>
+<div class="li" style="margin-left:18px">• Nhận: tử/mẫu có tổng $1+2+\dots+n$, $1+3+\dots+(2n-1)$, $2+2^2+\dots+2^n$ (là cấp số); dùng công thức $S_n$ rồi lấy lim.</div>
+<div class="li" style="margin-left:18px">• Khác: lim của đúng MỘT tổng CSN có $|q|&lt;1$ (tổng vô hạn) ⇒ <code>NDB01163</code> · tổng tách hiệu ⇒ <code>NDB01861</code> · tổng không phải cấp số ($1^3+\dots+n^3$, $\sum\frac1{\sqrt k}$) ⇒ trống (mục D) · không lấy lim ⇒ NCD00093.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\dfrac{1+2+\dots+n}{n^2+1}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01861</b> · Tổng hoặc tích n số hạng: tách hiệu, khử liên tiếp</div>
+<div class="li" style="margin-left:18px">• Nhận: lim của tổng/tích $n$ số hạng mà số hạng thứ $k$ tách thành hiệu (tích thành thương) để khử: $\dfrac1{k(k+1)}$, $\dfrac1{(2k-1)(2k+1)}$, $\dfrac1{1+2+\dots+k}$, liên hợp căn, $\prod\left(1-\frac1{k^2}\right)$.</div>
+<div class="li" style="margin-left:18px">• Khác (mô tả): tổng cấp số ⇒ <code>NDB01156</code> · CSN lùi vô hạn ⇒ <code>NDB01163</code> · số hạng cho bằng truy hồi ⇒ <code>NDB01860</code> · không lấy lim ⇒ NCD00093.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\left[\dfrac1{1\cdot2}+\dfrac1{2\cdot3}+\dots+\dfrac1{n(n+1)}\right]$</div>
+
+<h4>Giới hạn của dãy số › Dạng căn thức</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01157</b> · Căn thức dưới dấu thương, đưa n ra ngoài căn</div>
+<div class="li" style="margin-left:18px">• Nhận: PHÂN THỨC có căn (bậc hai, cả bậc ba) giải được bằng đưa $n$ ra ngoài căn rồi chia, KHÔNG cần liên hợp; kể cả kết quả $\pm\infty$ ($\sqrt n$ trong phân thức).</div>
+<div class="li" style="margin-left:18px">• Khác: phải liên hợp ⇒ <code>NDB01158</code> / <code>NDB01159</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\dfrac{\sqrt{9n^2-n}-\sqrt{n+2}}{3n-2}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01158</b> · Hiệu hai căn hoặc căn trừ đa thức (dạng ∞-∞)</div>
+<div class="li" style="margin-left:18px">• Nhận: hiệu hai căn bậc hai / căn trừ đa thức mà hệ số cao nhất triệt tiêu; nhân liên hợp.</div>
+<div class="li" style="margin-left:18px">• Khác: hệ số không triệt tiêu ⇒ <code>NDB01161</code> · có căn bậc ba ⇒ <code>NDB01159</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\left(\sqrt{n^2+3n}-n\right)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01159</b> · Căn bậc ba, liên hợp bậc ba</div>
+<div class="li" style="margin-left:18px">• Nhận: $\infty-\infty$ có căn bậc ba, liên hợp $a^2+ab+b^2$; cả căn bậc hai lẫn bậc ba (thêm bớt $n$), kể cả nhân thêm $n$ phía trước ($n(\sqrt{4n^2+3}-\sqrt[3]{8n^3+n})$).</div>
+<div class="li" style="margin-left:18px">• Khác: căn bậc ba chỉ cần đưa $n$ ra ngoài rồi chia ⇒ <code>NDB01157</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\left(\sqrt[3]{1+2n-n^3}+n\right)$</div>
+
+<h4>Giới hạn của dãy số › Tổng của cấp số nhân lùi vô hạn</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01163</b> · Nhận biết cấp số nhân lùi vô hạn và tính tổng</div>
+<div class="li" style="margin-left:18px">• Nhận: tổng VÔ HẠN $u_1+u_2+\dots$ của CSN $|q|&lt;1$ (cho liệt kê, $u_n$, hoặc truy hồi $u_{n+1}=q\,u_n$); $\lim S_n$ của một CSN; dãy nào là CSN lùi vô hạn.</div>
+<div class="li" style="margin-left:18px">• Khác: biết tổng, tìm $u_1$/$q$ ⇒ <code>NDB01165</code> · bối cảnh thực tế ⇒ <code>NDB01166</code> · hình lặp ⇒ <code>NDB01167</code> · truy hồi phải đặt dãy phụ ⇒ <code>NDB01860</code> (mục C #4).</div>
+<div class="li" style="margin-left:18px">• Mẫu: CSN lùi vô hạn $u_n=\dfrac2{3^n}$. Tổng bằng</div>
+<div class="li" style="margin-left:0px">• <b>NDB01164</b> · Biểu diễn số thập phân vô hạn tuần hoàn dưới dạng phân số</div>
+<div class="li" style="margin-left:18px">• Nhận: đổi $2{,}1313\dots$, $1{,}(12)$, $2{,}1(36)$ ra phân số (kể cả hỏi $a+b$ của phân số).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $a=0{,}212121\dots$ Viết $a$ dưới dạng phân số.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01165</b> · Tìm số hạng đầu hoặc công bội khi biết tổng (bài toán ngược)</div>
+<div class="li" style="margin-left:18px">• Nhận: CSN lùi vô hạn biết tổng $S$ và một yếu tố ($u_1$, $u_2$…), tìm $q$, $u_1$; loại $|q|\ge1$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: CSN lùi vô hạn có $S=12$, $u_2=-9$. Tìm $u_1$, $q$.</div>
+
+<h4>Giới hạn của dãy số › Bài toán thực tế về giới hạn dãy số</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01166</b> · Đại lượng giảm dần hoặc tích luỹ lặp lại (bóng nảy, lượng thuốc trong cơ thể)</div>
+<div class="li" style="margin-left:18px">• Nhận: thực tế lặp theo chu kì đến vô hạn: bóng nảy "đến khi dừng hẳn", thuốc tích luỹ lâu dài, tiếng mưa, rửa lọ; tính giới hạn / tổng vô hạn.</div>
+<div class="li" style="margin-left:18px">• Khác: bóng nảy tới số lần XÁC ĐỊNH ⇒ NCD00093 <code>NDB00618</code> · hình học lặp ⇒ <code>NDB01167</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bóng thả từ $15$ m, mỗi lần nảy $\tfrac45$ độ cao trước. Tổng quãng đường đến khi dừng hẳn.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01167</b> · Hình học lặp vô hạn (hình vuông tô màu, đường gấp khúc, nghịch lí Zeno)</div>
+<div class="li" style="margin-left:18px">• Nhận: hình dựng lặp vô hạn (nối trung điểm tam giác/hình vuông, tô màu, đường gấp khúc, Zeno); tổng chu vi/diện tích/thời gian vô hạn.</div>
+<div class="li" style="margin-left:18px">• Khác: lặp HỮU HẠN lần ⇒ NCD00093 <code>NDB01597</code> · bóng nảy ⇒ <code>NDB01166</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tam giác đều cạnh 4, nối trung điểm mãi. Tính tổng chu vi các tam giác.</div>
+
+<h4>Giới hạn của dãy số › Một số dạng khác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01153</b> · Phân thức chứa tham số</div>
+<div class="li" style="margin-left:18px">• Nhận: DÃY phân thức có tham số; tìm tham số để giới hạn bằng số cho trước / hữu hạn / nguyên.</div>
+<div class="li" style="margin-left:18px">• Khác: tham số trong giới hạn HÀM tại vô cực ⇒ trống (mục D) · tại điểm, dạng $\frac00$ ⇒ <code>NDB01174</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\dfrac{2n^3+n^2-4}{an^3+2}=\dfrac12$. Tính $a-a^2$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01149</b> · Chứng minh giới hạn của dãy số bằng định nghĩa hoặc nguyên lí kẹp</div>
+<div class="li" style="margin-left:18px">• Nhận: chứng minh $\lim u_n=a$ qua $\lim(u_n-a)=0$; cho $|u_n-a|\le v_n\to0$ tìm $\lim u_n$; dãy có $\sin n$, $\cos n$ dùng kẹp.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $|u_n-2|\le\dfrac1{3^n}$. Tính $\lim u_n$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01860</b> · Dãy số cho bởi công thức truy hồi: đưa về cấp số nhân hoặc đơn điệu bị chặn</div>
+<div class="li" style="margin-left:18px">• Nhận: $u_1$ + truy hồi $u_{n+1}=f(u_n)$ (cả chứa $n$), hỏi lim $u_n$ hoặc biểu thức của $u_n$; giải bằng dãy phụ ($u_{n+1}=au_n+b$, phân thức bậc nhất), cộng dồn, hoặc đơn điệu bị chặn ($u_{n+1}=\sqrt{2+u_n}$). Gồm tổng có số hạng cho bằng truy hồi (mô tả).</div>
+<div class="li" style="margin-left:18px">• Khác: truy hồi đúng $u_{n+1}=q\,u_n$ hỏi tổng vô hạn / $\lim S_n$ ⇒ <code>NDB01163</code> (mục C #4) · không hỏi lim ⇒ NCD00093.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $u_1=1$, $u_{n+1}=\dfrac{u_n+4}{3}$. Tính $\lim u_n$.</div>
+
+<h4>Giới hạn của hàm số › Giới hạn hữu hạn tại một điểm</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01168</b> · Dùng định nghĩa (dãy x_n) chứng minh hoặc tính giới hạn</div>
+<div class="li" style="margin-left:18px">• Nhận: đề bắt dùng định nghĩa: lấy dãy $x_n\to x_0$, tính $f(x_n)$; hoặc cho dãy cụ thể $x_n=2+\frac1n$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dùng định nghĩa chứng minh $\lim\limits_{x\to3}\dfrac{x^2-9}{x-3}=6$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01169</b> · Tính giới hạn bằng thay trực tiếp và quy tắc tổng, hiệu, tích, thương</div>
+<div class="li" style="margin-left:18px">• Nhận: hàm xác định tại $x_0$ (mẫu $\ne0$), thay trực tiếp.</div>
+<div class="li" style="margin-left:18px">• Khác: thay ra $\frac00$ ⇒ <code>NDB01171</code>–<code>NDB01174</code>, <code>NDB01862</code> · ra $\frac L0$ ⇒ <code>NDB01182</code>/<code>NDB01184</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to1}\dfrac{2x^3+3x-1}{x^2+1}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01170</b> · Nhận biết khẳng định đúng về giới hạn</div>
+<div class="li" style="margin-left:18px">• Nhận: cho sẵn $\lim f$, $\lim g$ (chữ, tại điểm hoặc vô cực) tính giới hạn biểu thức, hoặc tìm $\lim g$ từ $\lim(f-3g)$; khẳng định về quy tắc giới hạn hàm; hai hàm khác nhau tại một điểm cùng giới hạn.</div>
+<div class="li" style="margin-left:18px">• Khác: hàm ẩn đa thức $f$ cho trước một giới hạn, rồi khử $\frac00$ có căn ⇒ dạng của kỹ thuật khử (<code>NDB01172</code>/<code>NDB01173</code>) (mục C #5) · khẳng định gồm các giới hạn cụ thể ⇒ dạng của phương án đáp án.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to1}f(x)=2$, $\lim\limits_{x\to1}[f(x)-3g(x)]=5$. Tìm $\lim\limits_{x\to1}g(x)$.</div>
+
+<h4>Giới hạn của hàm số › Dạng vô định 0/0</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01171</b> · Phân thức hữu tỉ: phân tích nhân tử</div>
+<div class="li" style="margin-left:18px">• Nhận: $\frac00$ của phân thức đa thức; phân tích, triệt $x-x_0$ (Horner, nghiệm kép).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to-1}\dfrac{x+1}{x^3+1}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01172</b> · Có một căn thức: nhân liên hợp</div>
+<div class="li" style="margin-left:18px">• Nhận: $\frac00$ có MỘT căn bậc hai (ở tử hoặc mẫu); nhân liên hợp.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to-2}\dfrac{\sqrt{x+6}-2}{2x+4}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01173</b> · Có hai căn thức, căn bậc ba, hoặc nhân liên hợp nhiều lần</div>
+<div class="li" style="margin-left:18px">• Nhận: $\frac00$ có hai căn (ở tử và mẫu, hoặc hiệu hai căn), căn bậc ba, căn khác bậc (thêm bớt hằng).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to1}\dfrac{\sqrt[3]{x+7}-\sqrt{x+3}}{x^2-3x+2}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01174</b> · Tìm tham số để giới hạn dạng 0/0 bằng giá trị cho trước</div>
+<div class="li" style="margin-left:18px">• Nhận: hàm MỘT công thức, mẫu $\to0$, giới hạn hữu hạn cho trước; tử có nghiệm $x_0$ ⇒ tìm $b,c$.</div>
+<div class="li" style="margin-left:18px">• Khác: hàm hai nhánh, điều kiện là giới hạn TỒN TẠI (trái = phải) ⇒ <code>NDB01177</code> (dạng sau).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to3}\dfrac{x^2+bx+c}{x-3}=8$. Tính $b+c$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01862</b> · Phân thức có hàm lượng giác: dùng lim sin x / x = 1</div>
+<div class="li" style="margin-left:18px">• Nhận: $\frac00$ có $\sin,\cos,\tan$ khi $x\to x_0$ (thường $0$; $x_0\ne0$ thì đổi biến): $\dfrac{\sin ax}{bx}$, $\dfrac{1-\cos ax}{x^2}$, $\dfrac{\cos x}{x-\frac\pi2}$.</div>
+<div class="li" style="margin-left:18px">• Khác (mô tả): $\frac00$ hữu tỉ / căn ⇒ <code>NDB01171</code>–<code>NDB01173</code> · $x\to\pm\infty$ với $\sin,\cos$ bị chặn ($\frac{\sin x+1}{x}$, kẹp) ⇒ không có dạng, để trống <code>THIẾU DẠNG</code> · giải PT lượng giác ⇒ NCD00090.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to0}\dfrac{1-\cos6x}{x^2}$</div>
+
+<h4>Giới hạn của hàm số › Giới hạn một bên</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01175</b> · Hàm số cho bởi nhiều công thức</div>
+<div class="li" style="margin-left:18px">• Nhận: hàm nhiều nhánh, tính giới hạn trái/phải tại điểm chia nhánh (kể cả Heaviside, đọc trên đồ thị).</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi giới hạn có tồn tại / tìm tham số để tồn tại ⇒ <code>NDB01177</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $f(x)=\begin{cases}2x^3-2x &amp; x\ge1\\x^3-3x &amp; x&lt;1\end{cases}$. $\lim\limits_{x\to1^-}f(x)$ bằng</div>
+<div class="li" style="margin-left:0px">• <b>NDB01176</b> · Hàm chứa dấu giá trị tuyệt đối hoặc căn tại điểm biên</div>
+<div class="li" style="margin-left:18px">• Nhận: giới hạn một bên có $|x-x_0|$, hoặc căn mà phải xét dấu từng bên để bỏ dấu / đưa thừa số vào căn ($\lim\limits_{x\to1^-}(x-1)\sqrt{\frac{x+2}{1-x^2}}$, $\dfrac{x^2+4x+3}{\sqrt{x^3+x^2}}$).</div>
+<div class="li" style="margin-left:18px">• Khác: tử $\to L\ne0$, mẫu $\to0$, chỉ xét dấu mẫu ⇒ <code>NDB01182</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to2^-}\dfrac{|2-x|}{2x^2-5x+2}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01177</b> · Điều kiện tồn tại giới hạn: giới hạn trái bằng giới hạn phải</div>
+<div class="li" style="margin-left:18px">• Nhận: hàm nhiều nhánh, hỏi $\lim\limits_{x\to x_0}$ có tồn tại không; tìm tham số để giới hạn tồn tại / hữu hạn (kể cả tham số ở nhánh $\frac00$).</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi LIÊN TỤC ⇒ nhóm Hàm số liên tục.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $m$ để hàm $\begin{cases}\frac{\sqrt{x+4}-2}{x} &amp; x>0\\ mx+m+\frac14 &amp; x\le0\end{cases}$ có giới hạn tại $0$.</div>
+
+<h4>Giới hạn của hàm số › Giới hạn hữu hạn tại vô cực</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01178</b> · Phân thức hữu tỉ khi x→±∞</div>
+<div class="li" style="margin-left:18px">• Nhận: phân thức đa thức (cả tích), bậc tử $\le$ bậc mẫu, $x\to\pm\infty$.</div>
+<div class="li" style="margin-left:18px">• Khác: tử bậc cao hơn ⇒ <code>NDB01183</code> · có căn ⇒ <code>NDB01179</code> · có tham số ⇒ trống (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to-\infty}\dfrac{x^3(3x^4-1)^2}{5x^6-7x^{11}}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01179</b> · Biểu thức chứa căn khi x→±∞ (chú ý dấu khi x→-∞)</div>
+<div class="li" style="margin-left:18px">• Nhận: phân thức có căn, đưa $|x|$ ra ngoài căn, chú ý $x\to-\infty$.</div>
+<div class="li" style="margin-left:18px">• Khác: hiệu triệt tiêu cần liên hợp ⇒ <code>NDB01180</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to-\infty}\dfrac{\sqrt{x^2+1}}{2x}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01180</b> · Dạng ∞-∞</div>
+<div class="li" style="margin-left:18px">• Nhận: hiệu hai biểu thức cùng ra vô cực (căn trừ đa thức, hai căn) ⇒ liên hợp, $x\to\pm\infty$.</div>
+<div class="li" style="margin-left:18px">• Khác: nhân thêm thừa số $x$ ⇒ <code>NDB01181</code> · tìm $a,b$ để $\lim(\dots-ax-b)=$ số ⇒ trống (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to-\infty}\left(\sqrt{x^2+x+3}+x\right)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01181</b> · Dạng 0·∞</div>
+<div class="li" style="margin-left:18px">• Nhận: tích một thừa số $\to0$, một thừa số $\to\infty$ ($x(\sqrt{x^2+1}-x)$, $(x+1)\sqrt{\frac{2x+1}{x^3+x+2}}$), kể cả $x$ nhân hiệu căn bậc hai – căn bậc ba.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to+\infty}x\left(\sqrt{x^2+1}-x\right)$</div>
+
+<h4>Giới hạn của hàm số › Giới hạn vô cực</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01182</b> · Giới hạn tại một điểm dạng L/0 (xét dấu mẫu theo từng bên)</div>
+<div class="li" style="margin-left:18px">• Nhận: giới hạn MỘT BÊN, tử $\to L\ne0$, mẫu $\to0$; xét dấu mẫu ⇒ $\pm\infty$.</div>
+<div class="li" style="margin-left:18px">• Khác: hai phía với mẫu luỹ thừa chẵn ($\frac{x-3}{(x-1)^2}$) ⇒ <code>NDB01184</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to1^-}\dfrac{x+3}{x-1}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01183</b> · Giới hạn ±∞ khi x→±∞ của đa thức hoặc phân thức tử bậc cao hơn</div>
+<div class="li" style="margin-left:18px">• Nhận: đa thức, hoặc phân thức tử bậc cao hơn, khi $x\to\pm\infty$; dấu theo bậc chẵn/lẻ.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\lim\limits_{x\to+\infty}\dfrac{3x^2-x^5}{x^4+6x+5}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB01184</b> · Giới hạn của tích khi một hàm có giới hạn vô cực</div>
+<div class="li" style="margin-left:18px">• Nhận: tách thành tích (thừa số $\to L\ne0$) × (thừa số $\to\pm\infty$), tra bảng dấu; gồm giới hạn hai phía với mẫu $(x-x_0)^2$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Giới hạn nào bằng $+\infty$? $\lim\limits_{x\to1}\dfrac{x-3}{(x-1)^2}$ / …</div>
+
+<h4>Giới hạn của hàm số › Bài toán thực tế</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01185</b> · Mô hình vật lí hoặc kinh tế có giới hạn</div>
+<div class="li" style="margin-left:18px">• Nhận: chi phí trung bình, nồng độ, khối lượng tương đối…; lập hàm rồi lấy lim ($t\to+\infty$, $v\to c^-$).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $C(x)=2x+55$. Chi phí trung bình khi sản lượng rất lớn tiến gần</div>
+<div class="li" style="margin-left:0px">• <b>NDB01186</b> · Điểm dịch chuyển trong hình học (đường cao khi A→ O hoặc A→∞)</div>
+<div class="li" style="margin-left:18px">• Nhận: điểm hình học dịch chuyển (tham số $a\to0^+$, $a\to+\infty$), lấy lim độ dài / toạ độ.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $A(a;0)$, $B(0;2)$, $OH=\dfrac{2a}{\sqrt{4+a^2}}$. Khi $A$ ra vô cực, $OH$ dần tới</div>
+
+<h4>Hàm số liên tục › Tại một điểm</h4>
+<p>(Luật nhóm: câu TRẮC NGHIỆM chọn khẳng định / chọn hàm / chọn điểm liên tục–gián đoạn ⇒ <code>NDB01190</code>; tự luận "xét tính liên tục tại $x_0$" ⇒ <code>NDB01187</code> / <code>NDB01188</code> — mục C #6.)</p>
+<div class="li" style="margin-left:0px">• <b>NDB01187</b> · Xét tính liên tục tại một điểm của hàm một công thức</div>
+<div class="li" style="margin-left:18px">• Nhận: tự luận, hàm MỘT công thức: $x_0$ có thuộc tập xác định không, so $\lim$ với $f(x_0)$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Xét tính liên tục của $f(x)=\dfrac{x^2+3x}{x+1}$ tại $x_0=1$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01188</b> · Xét tính liên tục tại điểm chia nhánh của hàm nhiều công thức</div>
+<div class="li" style="margin-left:18px">• Nhận: tự luận, hàm nhiều nhánh (gồm dạng "$g(x)$ khi $x\ne x_0$; số khi $x=x_0$"): so giới hạn trái, phải, $f(x_0)$.</div>
+<div class="li" style="margin-left:18px">• Khác: trắc nghiệm chọn khẳng định ⇒ <code>NDB01190</code> · có tham số ⇒ <code>NDB01191</code>/<code>NDB01193</code>/<code>NDB01194</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Xét tính liên tục của $\begin{cases}\frac{2x^2-5x+2}{x-2} &amp; x>2\\ x+1 &amp; x\le2\end{cases}$ tại $x_0=2$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01189</b> · Nhận biết hàm liên tục hoặc gián đoạn qua đồ thị</div>
+<div class="li" style="margin-left:18px">• Nhận: cho đồ thị, hỏi hàm liên tục / gián đoạn tại điểm nào (đề cần hình).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đồ thị như hình. Hàm số gián đoạn tại điểm có hoành độ bằng</div>
+<div class="li" style="margin-left:0px">• <b>NDB01190</b> · Nhận biết khẳng định đúng về giới hạn và liên tục tại một điểm</div>
+<div class="li" style="margin-left:18px">• Nhận: trắc nghiệm: chọn khẳng định đúng về giới hạn/liên tục tại một điểm (kể cả của một hàm nhiều nhánh: liên tục trái/phải, có giới hạn nhưng gián đoạn); chọn hàm gián đoạn / liên tục tại điểm cho trước; hàm gián đoạn tại điểm nào.</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi liên tục trên ℝ / khoảng ⇒ <code>NDB01195</code>/<code>NDB01196</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hàm nào không liên tục tại $x=3$? $\sqrt{x+2}$ / $\sin x$ / $\frac{x^2}{x-3}$ / $x^2+1$</div>
+
+<h4>Hàm số liên tục › Trên khoảng, đoạn, tập xác định</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01195</b> · Tìm các khoảng liên tục của hàm sơ cấp</div>
+<div class="li" style="margin-left:18px">• Nhận: hàm sơ cấp MỘT công thức (đa thức, phân thức, căn, $\sin$, $\tan$…): liên tục trên khoảng nào, có bao nhiêu hàm liên tục trên ℝ; câu lý thuyết định nghĩa liên tục trên khoảng/đoạn (đề xuất, mục C #7).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Xét tính liên tục của $f(x)=\dfrac{x}{x^2+5x+6}$ trên tập xác định.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01196</b> · Xét tính liên tục của hàm nhiều công thức trên tập xác định</div>
+<div class="li" style="margin-left:18px">• Nhận: hàm nhiều nhánh (không tham số), hỏi liên tục trên ℝ / tập xác định / trên các khoảng nào.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Xét tính liên tục của $\begin{cases}1+x^2 &amp; x&lt;1\\ 4-x &amp; x\ge1\end{cases}$ trên tập xác định.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01197</b> · Tìm tham số để hàm số liên tục trên ℝ hoặc trên một khoảng</div>
+<div class="li" style="margin-left:18px">• Nhận: có tham số, đề hỏi liên tục TRÊN ℝ / khoảng / đoạn (một hay nhiều điểm chia nhánh) (đề xuất, mục C #8).</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi liên tục TẠI một điểm ⇒ <code>NDB01191</code>/<code>NDB01193</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $a$ để $\begin{cases}2x+a &amp; x\le1\\ \frac{x^3-x^2+2x-2}{x-1} &amp; x>1\end{cases}$ liên tục trên ℝ.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01198</b> · Bài toán thực tế về hàm số liên tục</div>
+<div class="li" style="margin-left:18px">• Nhận: cước taxi, giá điện bậc thang, nhiệt độ theo giai đoạn, Heaviside, lực hấp dẫn theo khoảng cách: lập hàm nhiều nhánh, xét liên tục tại mốc / tìm tham số cho liên tục.</div>
+<div class="li" style="margin-left:18px">• Khác: chứng minh tồn tại thời điểm đạt giá trị $k$ ⇒ <code>NDB01202</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bảng giá taxi ba bậc; tìm $a,b,c$ để hàm tiền cước liên tục.</div>
+
+<h4>Hàm số liên tục › Tìm tham số liên tục / gián đoạn tại một điểm</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01191</b> · Tham số nằm ở 1 nhánh</div>
+<div class="li" style="margin-left:18px">• Nhận: liên tục TẠI $x_0$, tham số chỉ ở MỘT nhánh (giá trị $f(x_0)$ hoặc một vế bất đẳng thức).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\begin{cases}\frac{x^3-1}{x-1} &amp; x\ne1\\ 2m-7 &amp; x=1\end{cases}$ liên tục tại $1$. Tìm $m$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01193</b> · Tham số ở cả hai nhánh</div>
+<div class="li" style="margin-left:18px">• Nhận: liên tục TẠI $x_0$, tham số ở cả hai nhánh (hoặc hai tham số ở hai nhánh).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\begin{cases}ax^2+bx-4 &amp; x\le1\\ 2ax-2b &amp; x>1\end{cases}$ liên tục tại $1$. Tính $a-3b$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01194</b> · Tìm tham số để hàm số gián đoạn tại một điểm</div>
+<div class="li" style="margin-left:18px">• Nhận: tìm tham số để hàm GIÁN ĐOẠN tại $x_0$ (lấy phần bù), có thể đếm số nguyên thoả.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $m$ để $\begin{cases}\frac{x^2-3x+2}{x-1} &amp; x\ne1\\ 2m+1 &amp; x=1\end{cases}$ gián đoạn tại $1$.</div>
+
+<h4>Hàm số liên tục › Chứng minh phương trình có nghiệm</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01199</b> · Chứng minh phương trình có ít nhất một nghiệm trong khoảng cho trước</div>
+<div class="li" style="margin-left:18px">• Nhận: $f$ liên tục trên $[a;b]$, $f(a)f(b)&lt;0$ ⇒ có nghiệm trong $(a;b)$; gồm câu lý thuyết về định lí này.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chứng minh $x^3+2x-5=0$ có nghiệm trong $(1;2)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01200</b> · Chứng minh phương trình có ít nhất k nghiệm</div>
+<div class="li" style="margin-left:18px">• Nhận: chứng minh ít nhất / đúng $k$ nghiệm; lập bảng giá trị, chia nhiều khoảng đổi dấu.</div>
+<div class="li" style="margin-left:18px">• Khác: có tham số ⇒ <code>NDB01201</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chứng minh $x^3-3x+1=0$ có đúng ba nghiệm phân biệt.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01201</b> · Phương trình chứa tham số luôn có nghiệm</div>
+<div class="li" style="margin-left:18px">• Nhận: phương trình chứa tham số luôn có (ít nhất $k$) nghiệm với mọi tham số; chọn $a,b$ không phụ thuộc tham số.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chứng minh $m(x-1)(x-2)+2x-3=0$ luôn có nghiệm.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01202</b> · Bài toán thực tế dùng tính liên tục (giá trị trung gian)</div>
+<div class="li" style="margin-left:18px">• Nhận: đại lượng thay đổi liên tục (nhiệt độ, vận tốc); chứng minh có thời điểm đạt đúng giá trị $k$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Xe đi 150 km trong 2,5 giờ. Chứng minh có lúc xe chạy đúng 60 km/h.</div>
+
+</div></details></section><section class="cd"><h2>Mẫu số liệu (NCD00190)</h2>
+<h3>Ranh giới đề xuất (3)</h3><div class="q" data-k="NCD00190-C1" data-nhan="NCD00190 · C1 · Tính số đặc trưng của mẫu số liệu (trung bình, trung vị, nhóm chứa trung vị, tứ phân vị, mốt), ghép nhóm hay không"><div class="t"><b>C1. Tính số đặc trưng của mẫu số liệu (trung bình, trung vị, nhóm chứa trung vị, tứ phân vị, mốt), ghép nhóm hay không</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01354</code> vs trống<br><span class="lab">Đề xuất:</span> <b>Trống <code>THIẾU DẠNG: &lt;tên ở mục D&gt;</code>; KHÔNG gán <code>NDB01354</code></b><br><span class="lab">Vì sao:</span> Tên dạng là "tính chất cơ bản" (khái niệm, đọc bảng) — khớp bài "Mẫu số liệu ghép nhóm" SGK 11; số đặc trưng là bài riêng mà bản đồ chưa có dạng. Máy cao gán <code>NDB01354</code> cho câu trung vị là gán theo "dạng duy nhất", không theo nội dung<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001127 (máy cao 01354), T111000000910, T111000000911, T111000000915, T111000000918, T111000000919 (máy vừa 01354)</span></div>
+<div class="o"><label><input type="radio" name="NCD00190-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00190-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00190-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00190-C2" data-nhan="NCD00190 · C2 · Bảng có ẩn tần số / tần suất, tìm ẩn qua tổng, tần suất, biểu đồ tròn, tần số tích luỹ; chọn mệnh đề đúng về bảng ghép lớp"><div class="t"><b>C2. Bảng có ẩn tần số / tần suất, tìm ẩn qua tổng, tần suất, biểu đồ tròn, tần số tích luỹ; chọn mệnh đề đúng về bảng ghép lớp</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01354</code> vs trống<br><span class="lab">Đề xuất:</span> <b><code>NDB01354</code></b><br><span class="lab">Vì sao:</span> Chỉ đọc / lập bảng, không tính số đặc trưng; là "tính chất cơ bản" của bảng<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010476, T11100000010497, T11100000010498, T11100000010501</span></div>
+<div class="o"><label><input type="radio" name="NCD00190-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00190-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00190-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00190-C3" data-nhan="NCD00190 · C3 · Câu định nghĩa số đặc trưng bằng lời ("số $a$ có 25% giá trị nhỏ hơn $a$… là")"><div class="t"><b>C3. Câu định nghĩa số đặc trưng bằng lời ("số $a$ có 25% giá trị nhỏ hơn $a$… là")</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB01354</code> vs trống<br><span class="lab">Đề xuất:</span> <b>Trống <code>THIẾU DẠNG: Tứ phân vị…</code> (theo số đặc trưng được hỏi)</b><br><span class="lab">Vì sao:</span> Nội dung là khái niệm của số đặc trưng, đi cùng dạng tính số đó khi bản đồ bổ sung<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010493</span></div>
+<div class="o"><label><input type="radio" name="NCD00190-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00190-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00190-C3" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (4)</h3><div class="q" data-k="NCD00190-D1" data-nhan="NCD00190 · D1 · Số trung bình của mẫu số liệu (không ghép nhóm và ghép nhóm)"><div class="t"><b>D1. Số trung bình của mẫu số liệu (không ghép nhóm và ghép nhóm)</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Tính trung bình cộng dãy số liệu; trung bình mẫu ghép nhóm bằng giá trị đại diện $\bar x=\frac{\sum n_ic_i}{n}$<br><span class="lab">Câu chứng:</span> <span class="m">T11100000010472, T11100000010473, T11100000010474, T11100000010475, T11100000010502, T11100000010503</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01354</code></div>
+<div class="o"><label><input type="radio" name="NCD00190-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00190-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00190-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00190-D1" placeholder="ghi chú"></div><div class="q" data-k="NCD00190-D2" data-nhan="NCD00190 · D2 · Trung vị của mẫu số liệu ghép nhóm"><div class="t"><b>D2. Trung vị của mẫu số liệu ghép nhóm</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Tìm nhóm chứa trung vị; tính $M_e$ bằng công thức nội suy<br><span class="lab">Câu chứng:</span> <span class="m">T1110000001127, T111000000911, T111000000918, T11100000010494</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01354</code></div>
+<div class="o"><label><input type="radio" name="NCD00190-D2" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00190-D2" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00190-D2" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00190-D2" placeholder="ghi chú"></div><div class="q" data-k="NCD00190-D3" data-nhan="NCD00190 · D3 · Tứ phân vị của mẫu số liệu ghép nhóm"><div class="t"><b>D3. Tứ phân vị của mẫu số liệu ghép nhóm</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Tính $Q_1$, $Q_3$ (nội suy); khái niệm tứ phân vị<br><span class="lab">Câu chứng:</span> <span class="m">T111000000915, T111000000919, T11100000010504, T11100000010493</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01354</code></div>
+<div class="o"><label><input type="radio" name="NCD00190-D3" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00190-D3" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00190-D3" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00190-D3" placeholder="ghi chú"></div><div class="q" data-k="NCD00190-D4" data-nhan="NCD00190 · D4 · Mốt của mẫu số liệu ghép nhóm"><div class="t"><b>D4. Mốt của mẫu số liệu ghép nhóm</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Nhóm có tần số lớn nhất, tính $M_o$ bằng công thức<br><span class="lab">Câu chứng:</span> <span class="m">T111000000910, T11100000010499</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB01354</code></div>
+<div class="o"><label><input type="radio" name="NCD00190-D4" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00190-D4" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00190-D4" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00190-D4" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: đề cho MẪU SỐ LIỆU thống kê (dãy số liệu, bảng tần số, bảng tần số ghép nhóm / ghép lớp, bảng tần suất, biểu đồ tròn của các nhóm) và hỏi về chính mẫu đó: khái niệm ghép nhóm, nhóm, độ dài nhóm, giá trị đại diện, tần số, tần số tích luỹ, cỡ mẫu; số trung bình, trung vị, nhóm chứa trung vị, tứ phân vị, mốt.</div>
+<div class="li" style="margin-left:0px">• Không thuộc — khác:</div>
+<div class="li" style="margin-left:18px">• "dãy số" là dãy số học ($u_n$, CSC, CSN, tổng các số hạng) dù có liệt kê các số ⇒ NCD00093; có giới hạn ⇒ NCD00186. Dấu hiệu tách: chủ đề này nói "dãy SỐ LIỆU / mẫu số liệu / thống kê" và hỏi số đặc trưng.</div>
+<div class="li" style="margin-left:18px">• xác suất, tổ hợp ⇒ bản đồ Đại K11 không có chủ đề: để trống <code>KHÔNG THUỘC CHỦ ĐỀ: Xác suất</code>.</div>
+
+</div></details>
+<details><summary>Sổ 1 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ: 01354 (chủ đề chỉ có MỘT dạng).</p>
+<p>Luật chung: bản đồ chưa có dạng cho các SỐ ĐẶC TRƯNG (trung bình, trung vị, tứ phân vị, mốt) — câu hỏi số đặc trưng để trống <code>THIẾU DẠNG</code> theo mục C #1, không ép vào <code>NDB01354</code>.</p>
+
+<h4>Các tính chất cơ bản của mẫu số liệu</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01354</b> · Các tính chất cơ bản của mẫu số liệu</div>
+<div class="li" style="margin-left:18px">• Nhận: khái niệm và ĐỌC / LẬP bảng ghép nhóm, chưa tính số đặc trưng: nhận biết mẫu ghép nhóm, cách chuyển mẫu không ghép nhóm sang ghép nhóm, số nhóm và cỡ mẫu, độ dài nhóm, giá trị đại diện (trung điểm nhóm), tần số / tần suất / tần số tích luỹ của một nhóm, tìm tần số còn thiếu (ẩn) từ tổng, tần suất, biểu đồ tròn hoặc tần số tích luỹ; chọn mệnh đề đúng về một bảng ghép lớp (đề xuất, mục C #2).</div>
+<div class="li" style="margin-left:18px">• Khác: số trung bình, trung vị / nhóm chứa trung vị, tứ phân vị, mốt ⇒ trống <code>THIẾU DẠNG: &lt;tên ở mục D&gt;</code> (đề xuất, mục C #1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chiều cao ($cm$) $[150;160)$: 12 · $[160;167)$: 18 · $[167;170)$: 8 · $[170;175)$: 3 · $[175;180)$: 1. Nhóm nào có độ dài bằng $7$?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code>.</div>
+
+</div></details></section></main>
+<div class="bar"><b id="dem"></b><button id="sao">Sao chép câu trả lời</button><textarea id="kq" readonly placeholder="Bấm Sao chép — nội dung hiện ở đây"></textarea></div>
+<script>
+const K='so-phan-dang-k11';let s={};try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const luu=()=>{try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}};
+const ve=()=>{let n=0;document.querySelectorAll('.q').forEach(q=>{const k=q.dataset.k,ok=!!(s[k]&&s[k].c);q.classList.toggle('xong',ok);if(ok)n++});document.getElementById('dem').textContent=n+' / 62 mục đã chọn'};
+document.querySelectorAll('input[type=radio]').forEach(r=>{if(s[r.name]&&s[r.name].c===r.value)r.checked=true;r.onchange=()=>{(s[r.name]=s[r.name]||{}).c=r.value;luu();ve()}});
+document.querySelectorAll('.gc').forEach(g=>{const k=g.dataset.g;if(s[k]&&s[k].g)g.value=s[k].g;g.oninput=()=>{(s[k]=s[k]||{}).g=g.value;luu()}});
+document.getElementById('sao').onclick=()=>{const t=[...document.querySelectorAll('.q')].filter(q=>s[q.dataset.k]&&(s[q.dataset.k].c||s[q.dataset.k].g)).map(q=>{const v=s[q.dataset.k];return q.dataset.nhan+' → '+(v.c||'—')+(v.g?' · '+v.g:'')}).join('\n');const a=document.getElementById('kq');a.value=t||'(chưa chọn mục nào)';a.select();try{navigator.clipboard.writeText(a.value)}catch(e){}};
+ve();
+</script></body></html>
