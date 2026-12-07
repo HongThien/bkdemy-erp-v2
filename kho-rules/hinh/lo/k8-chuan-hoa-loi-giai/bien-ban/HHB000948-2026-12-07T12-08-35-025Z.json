@@ -1,0 +1,14 @@
+[
+ {
+  "ma_cau": "HHC017240",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $DE\\parallel BC$ trong tam giác $ABC$ là điều kiện để dùng định lí Thalès và lập tỉ lệ giữa các đoạn thẳng trên hai cạnh $AB$, $AC$.\n**Bước 1.** Đọc hình: $D$ thuộc $AB$, $E$ thuộc $AC$ và $DE\\parallel BC$ nên có tam giác $ABC$ bị đường thẳng $DE$ cắt hai cạnh.\n**Bước 2.** Lập tỉ lệ thức giữa $AD$, $DB$ và $AE$, $EC$ bằng định lí Thalès; chọn tỉ lệ có đoạn $DB$ chưa biết vì ý 2 cũng cần đoạn này.\n**Bước 3.** Từ tỉ lệ thức tìm $DB$, rồi cộng $AD$ với $DB$ để ra chiều cao $AB$ của tòa nhà.\n\n**Phần 2. Trình bày**\nXét $\\triangle ABC$ có $DE\\parallel BC$ ($D\\in AB$, $E\\in AC$) nên theo định lí Thalès:\n$\\dfrac{AD}{DB}=\\dfrac{AE}{EC}$\n$\\dfrac{3{,}2}{DB}=\\dfrac{1{,}5}{21}$\n$DB=\\dfrac{3{,}2 \\cdot 21}{1{,}5}=44{,}8$ (m)\nChiều cao của tòa nhà là:\n$AB=AD+DB=3{,}2+44{,}8=48$ (m)\nVậy tòa nhà cao $48$ m."
+ },
+ {
+  "ma_cau": "HHC017241",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** $DE\\parallel BC$ trong tam giác $ABC$ là điều kiện để dùng định lí Thalès và lập tỉ lệ giữa các đoạn thẳng trên hai cạnh $AB$, $AC$.\n**Bước 1.** Đọc hình: $D$ thuộc $AB$, $E$ thuộc $AC$ và $DE\\parallel BC$ nên có tam giác $ABC$ bị đường thẳng $DE$ cắt hai cạnh.\n**Bước 2.** Quãng đường người đó đi từ $B$ đến $D$ chính là đoạn $DB$ đã tìm; thời gian bằng quãng đường chia cho quãng đường đi được trong 1 phút.\n\n**Phần 2. Trình bày**\nQuãng đường từ $B$ đến $D$ là $DB=44{,}8$ (m).\nThời gian người nhân viên di chuyển từ $B$ đến $D$ là:\n$44{,}8:0{,}16=280$ (phút)\nVậy người nhân viên mất $280$ phút (tức là $4$ giờ $40$ phút)."
+ },
+ {
+  "ma_cau": "HHC014625",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $DE\\parallel BC$ trong tam giác $ABC$ là điều kiện để dùng định lí Thalès và lập tỉ lệ giữa các đoạn thẳng trên hai cạnh $AB$, $AC$.\n\n**Bước 1.** Đọc hình: $D$ thuộc $AB$, $E$ thuộc $AC$ và $DE\\parallel BC$ nên có tam giác $ABC$ bị đường thẳng $DE$ cắt hai cạnh.\n\n**Bước 2.** Ý 1: lập tỉ lệ thức giữa $AD$, $DB$ và $AE$, $EC$ bằng định lí Thalès; chọn tỉ lệ có đoạn $DB$ chưa biết vì ý 2 cũng cần đoạn này.\n\n**Bước 3.** Ý 1: từ tỉ lệ thức tìm $DB$, rồi cộng $AD$ với $DB$ để ra chiều cao $AB$ của tòa nhà.\n\n**Bước 4.** Ý 2: quãng đường người đó đi từ $B$ đến $D$ chính là đoạn $DB$ đã tìm; thời gian bằng quãng đường chia cho quãng đường đi được trong 1 phút.\n\n**Phần 2. Trình bày**\n\n1) Xét $\\triangle ABC$ có $DE\\parallel BC$ ($D\\in AB$, $E\\in AC$) nên theo định lí Thalès:\n\n$\\dfrac{AD}{DB}=\\dfrac{AE}{EC}$\n\n$\\dfrac{3{,}2}{DB}=\\dfrac{1{,}5}{21}$\n\n$DB=\\dfrac{3{,}2 \\cdot 21}{1{,}5}=44{,}8$ (m)\n\nChiều cao của tòa nhà là:\n\n$AB=AD+DB=3{,}2+44{,}8=48$ (m)\n\nVậy tòa nhà cao $48$ m.\n\n2) Quãng đường từ $B$ đến $D$ là $DB=44{,}8$ (m).\n\nThời gian người nhân viên di chuyển từ $B$ đến $D$ là:\n\n$44{,}8:0{,}16=280$ (phút)\n\nVậy người nhân viên mất $280$ phút (tức là $4$ giờ $40$ phút)."
+ }
+]

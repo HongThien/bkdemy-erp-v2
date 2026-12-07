@@ -1,0 +1,14 @@
+[
+ {
+  "ma_cau": "HHC017257",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** \"chiều cao của tam giác mặt bên kẻ từ đỉnh\" chính là **trung đoạn** của hình chóp; diện tích xung quanh là tổng diện tích bốn mặt bên.\n**Bước 1.** Nhận ra bốn mặt bên là bốn tam giác cân bằng nhau, mỗi tam giác có đáy bằng cạnh đáy của hình chóp và đường cao bằng trung đoạn đã cho.\n**Bước 2.** Tính diện tích một mặt bên bằng một nửa đáy nhân đường cao, rồi nhân với số mặt bên.\n\n**Phần 2. Trình bày**\nMỗi mặt bên là một tam giác có cạnh đáy $2\\ m$ và chiều cao tương ứng $2{,}5\\ m$ nên diện tích một mặt bên là:\n$\\dfrac{1}{2} \\cdot 2 \\cdot 2{,}5=2{,}5\\ (m^2)$\nHình chóp tứ giác đều có $4$ mặt bên bằng nhau nên diện tích xung quanh là:\n$S_{xq}=4 \\cdot 2{,}5=10\\ (m^2)$"
+ },
+ {
+  "ma_cau": "HHC017258",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** \"chiều cao của tam giác mặt bên kẻ từ đỉnh\" chính là **trung đoạn** của hình chóp; diện tích xung quanh là tổng diện tích bốn mặt bên.\n**Bước 1.** Nhận ra bốn mặt bên là bốn tam giác cân bằng nhau, mỗi tam giác có đáy bằng cạnh đáy của hình chóp và đường cao bằng trung đoạn đã cho.\n**Bước 2.** Nhân diện tích cần sơn với số tiền sơn mỗi mét vuông; chú ý đề chỉ sơn bốn mặt bên, không sơn mặt đáy.\n\n**Phần 2. Trình bày**\nSố tiền cần trả để sơn phủ bốn mặt bên là:\n$10 \\cdot 35\\,000=350\\,000$ (đồng).\nVậy diện tích xung quanh là $10\\ m^2$ và cần trả $350\\,000$ đồng."
+ },
+ {
+  "ma_cau": "HHC014646",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"chiều cao của tam giác mặt bên kẻ từ đỉnh\" chính là **trung đoạn** của hình chóp; diện tích xung quanh là tổng diện tích bốn mặt bên.\n\n**Bước 1.** Nhận ra bốn mặt bên là bốn tam giác cân bằng nhau, mỗi tam giác có đáy bằng cạnh đáy của hình chóp và đường cao bằng trung đoạn đã cho.\n\n**Bước 2.** Ý a: tính diện tích một mặt bên bằng một nửa đáy nhân đường cao, rồi nhân với số mặt bên.\n\n**Bước 3.** Ý b: nhân diện tích cần sơn với số tiền sơn mỗi mét vuông; chú ý đề chỉ sơn bốn mặt bên, không sơn mặt đáy.\n\n**Phần 2. Trình bày**\n\na) Mỗi mặt bên là một tam giác có cạnh đáy $2\\ m$ và chiều cao tương ứng $2{,}5\\ m$ nên diện tích một mặt bên là:\n\n$\\dfrac{1}{2} \\cdot 2 \\cdot 2{,}5=2{,}5\\ (m^2)$\n\nHình chóp tứ giác đều có $4$ mặt bên bằng nhau nên diện tích xung quanh là:\n\n$S_{xq}=4 \\cdot 2{,}5=10\\ (m^2)$\n\nb) Số tiền cần trả để sơn phủ bốn mặt bên là:\n\n$10 \\cdot 35\\,000=350\\,000$ (đồng).\n\nVậy diện tích xung quanh là $10\\ m^2$ và cần trả $350\\,000$ đồng."
+ }
+]

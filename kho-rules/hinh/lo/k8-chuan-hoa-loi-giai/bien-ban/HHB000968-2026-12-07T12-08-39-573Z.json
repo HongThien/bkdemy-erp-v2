@@ -1,0 +1,14 @@
+[
+ {
+  "ma_cau": "HHC017297",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chiều cao $120$ cm của tấm vải tam giác cân là trung đoạn của hình chóp, dùng công thức diện tích xung quanh.\n**Bước 1.** Tính chu vi đáy hình vuông, hoặc tính diện tích một tấm vải tam giác rồi nhân số mặt bên.\n**Bước 2.** Áp dụng công thức diện tích xung quanh hình chóp đều: nửa chu vi đáy nhân trung đoạn.\n\n**Phần 2. Trình bày**\nChu vi đáy: $4 \\cdot 90=360$ (cm).\nCác mặt bên là tam giác cân có đáy $90$ cm, chiều cao (trung đoạn) $120$ cm.\nDiện tích xung quanh: $S_{xq}=\\dfrac{1}{2} \\cdot 360 \\cdot 120=21\\,600$ ($cm^2$)."
+ },
+ {
+  "ma_cau": "HHC017298",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** chiều cao $120$ cm của tấm vải tam giác cân là trung đoạn của hình chóp, dùng công thức diện tích xung quanh.\n**Bước 1.** Đổi diện tích từ $cm^2$ sang $m^2$ để cùng đơn vị với giá tiền.\n**Bước 2.** Nhân diện tích với giá một mét vuông rồi cộng thêm tiền phụ kiện.\n\n**Phần 2. Trình bày**\nĐổi $21\\,600$ $cm^2=2{,}16$ $m^2$.\nTiền vải: $2{,}16 \\cdot 120\\,000=259\\,200$ (đồng).\nTổng tiền làm một cái lều: $259\\,200+50\\,000=309\\,200$ (đồng).\nVậy diện tích vải là $21\\,600$ $cm^2$ và làm một cái lều tốn $309\\,200$ đồng."
+ },
+ {
+  "ma_cau": "HHC015505",
+  "loi_giai_cu": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chiều cao $120$ cm của tấm vải tam giác cân là trung đoạn của hình chóp, dùng công thức diện tích xung quanh.\n\n**Bước 1.** Ý a: tính chu vi đáy hình vuông, hoặc tính diện tích một tấm vải tam giác rồi nhân số mặt bên.\n\n**Bước 2.** Áp dụng công thức diện tích xung quanh hình chóp đều: nửa chu vi đáy nhân trung đoạn.\n\n**Bước 3.** Ý b: đổi diện tích từ $cm^2$ sang $m^2$ để cùng đơn vị với giá tiền.\n\n**Bước 4.** Nhân diện tích với giá một mét vuông rồi cộng thêm tiền phụ kiện.\n\n**Phần 2. Trình bày**\n\na) Chu vi đáy: $4 \\cdot 90=360$ (cm).\n\nCác mặt bên là tam giác cân có đáy $90$ cm, chiều cao (trung đoạn) $120$ cm.\n\nDiện tích xung quanh: $S_{xq}=\\dfrac{1}{2} \\cdot 360 \\cdot 120=21\\,600$ ($cm^2$).\n\nb) Đổi $21\\,600$ $cm^2=2{,}16$ $m^2$.\n\nTiền vải: $2{,}16 \\cdot 120\\,000=259\\,200$ (đồng).\n\nTổng tiền làm một cái lều: $259\\,200+50\\,000=309\\,200$ (đồng).\n\nVậy diện tích vải là $21\\,600$ $cm^2$ và làm một cái lều tốn $309\\,200$ đồng."
+ }
+]
