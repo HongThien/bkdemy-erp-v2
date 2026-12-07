@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mockup — Lịch rảnh học sinh · xếp theo lịch của em (spec-van-hanh-trung-tam §3.8)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{--bg:#f5f5f7;--card:#fff;--line:#e5e7eb;--hair:#eef0f4;--txt:#1e293b;--mut:#64748b;--dim:#94a3b8;
+    --ind:#4f46e5;--ind-bg:#eef2ff;--em:#047857;--em-bg:#ecfdf5;--am:#b45309;--am-bg:#fffbeb;--ro:#be123c;--ro-bg:#fff1f2;
+    --ranh:#d1fae5;--ranh-v:#10b981;--hay:#dcfce7;--hay-v:#22c55e;--ban:#fee2e2;--ban-v:#ef4444;--tkb:#e2e8f0;--tkb-v:#64748b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font:13px/1.45 -apple-system,"Segoe UI",Inter,Roboto,sans-serif;color:var(--txt)}
+  .wrap{padding:14px 18px 60px}
+  button{font:inherit;cursor:pointer}
+  .man-chon{display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+  .man-chon button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:650;color:var(--mut);font-size:13.5px}
+  .man-chon button.on{background:var(--txt);color:#fff;border-color:var(--txt)}
+  .man-chon span{color:var(--dim);font-size:12px}
+  .note{background:#fff;border:1px dashed #c7d2fe;border-radius:14px;padding:9px 14px;margin-bottom:12px;color:var(--mut);font-size:12.5px}
+  .note b{color:var(--ind)}
+  .moi{display:inline-block;background:var(--ind);color:#fff;font-size:10px;font-weight:700;letter-spacing:.05em;padding:1px 6px;border-radius:5px;vertical-align:1px;margin-left:4px}
+  .an{display:none!important}
+  .the{background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.06);padding:14px 16px}
+  .tieu{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:14px;font-weight:650;flex-wrap:wrap}
+  .tieu::before{content:"";width:4px;height:15px;border-radius:2px;background:var(--ind)}
+  .tieu small{font-weight:400;color:var(--dim);font-size:12px}
+  .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid transparent;white-space:nowrap}
+  .ok{background:var(--em-bg);color:var(--em);border-color:#a7f3d0}
+  .am{background:var(--am-bg);color:var(--am);border-color:#fde68a}
+  .ro{background:var(--ro-bg);color:var(--ro);border-color:#fecdd3}
+  .xam{background:#f1f5f9;color:var(--mut);border-color:#e2e8f0}
+  .indp{background:var(--ind-bg);color:var(--ind);border-color:#c7d2fe}
+  .c-mut{color:var(--mut)}.c-dim{color:var(--dim)}.c-ro{color:var(--ro)}
+  .muc{display:inline-block;min-width:26px;text-align:center;padding:1px 6px;border-radius:6px;font-weight:700;font-size:12px;background:var(--ind-bg);color:var(--ind)}
+  .nb{padding:7px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;font-weight:650;color:#334155}
+  .nb.chinh{background:var(--ind);border-color:var(--ind);color:#fff}
+  .nb.nhe{padding:4px 10px;font-size:12px;border-radius:8px}
+  .nb.do{color:var(--ro);border-color:#fecdd3}
+  .nb:disabled{opacity:.6;cursor:default}
+  .tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap;align-items:center}
+  .tabs button{padding:7px 15px;border-radius:999px;border:0;background:#e9eaee;color:var(--mut);font-weight:650;font-size:13px}
+  .tabs button.on{background:var(--ind);color:#fff}
+  table{width:100%;border-collapse:collapse}
+  th{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--dim);text-align:left;padding:0 8px 7px;border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:8px;border-bottom:1px solid var(--hair);vertical-align:middle}
+  tr:last-child td{border-bottom:0}
+  td small{display:block;color:var(--dim);font-size:11.5px}
+  /* nhãn 4 loại */
+  .nh{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:650;white-space:nowrap}
+  .nh.chac{background:var(--ranh);color:#065f46}
+  .nh.hay{background:var(--hay);color:#166534}
+  .nh.chua{background:#f1f5f9;color:var(--mut)}
+  .nh.ban{background:var(--ban);color:#991b1b}
+  /* màn nền (mờ) */
+  .nen{opacity:.45;pointer-events:none}
+  .hang-cho td{white-space:nowrap}
+  /* modal */
+  .phu-modal{position:relative}
+  .modal{position:absolute;left:50%;top:40px;transform:translateX(-50%);width:min(940px,calc(100% - 40px));background:#fff;border-radius:18px;box-shadow:0 20px 60px rgba(15,23,42,.25);padding:18px 20px}
+  .modal h2{margin:0 0 4px;font-size:17px}
+  .hs-khoi{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:10px 12px;background:#f8fafc;border-radius:12px;margin:10px 0 12px}
+  .hs-khoi b{font-size:14px}
+  .seg{display:inline-flex;background:#e9eaee;border-radius:10px;padding:2px;margin-bottom:12px}
+  .seg button{white-space:nowrap;padding:6px 12px;border-radius:8px;font-size:13px;font-weight:600;color:var(--mut);border:0;background:transparent}
+  .seg .on{background:#fff;color:var(--txt);box-shadow:0 1px 2px rgba(15,23,42,.12)}
+  .de{display:flex;align-items:center;gap:10px;padding:9px 10px;border:1px solid var(--hair);border-radius:12px;margin-bottom:7px;position:relative}
+  .de .gio{font-weight:650;font-size:13.5px;min-width:190px}
+  .de .ct{flex:1;color:var(--mut);font-size:12.5px}
+  .de .nut{display:flex;gap:6px;align-items:center}
+  .de.xong{border-color:#a7f3d0;background:var(--em-bg)}
+  .de.di{animation:di .35s ease forwards}
+  @keyframes di{to{opacity:0;transform:translateX(30px)}}
+  .vach{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin:12px 0 7px}
+  .vach::after{content:"";flex:1;height:1px;background:var(--hair)}
+  .hoi{position:absolute;right:8px;top:calc(100% + 4px);z-index:5;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,.14);padding:8px;width:300px}
+  .hoi p{margin:2px 4px 8px;color:var(--mut);font-size:12px}
+  .hoi button{display:block;width:100%;text-align:left;padding:7px 10px;border-radius:8px;border:0;background:transparent;font-weight:600}
+  .hoi button:hover{background:#f1f5f9}
+  .hoi small{display:block;font-weight:400;color:var(--dim);font-size:11.5px}
+  .form{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .form label{display:block;font-size:12px;font-weight:600;color:var(--mut);margin-bottom:4px}
+  .o{padding:7px 10px;border-radius:9px;border:1px solid var(--line);background:#fff;color:#334155;font-size:13px;width:100%}
+  .tick{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:13px;cursor:pointer}
+  .tick i{width:16px;height:16px;border-radius:4px;border:1.5px solid #cbd5e1;flex-shrink:0;font-style:normal;font-size:11px;line-height:13px;text-align:center;color:#fff}
+  .tick.c i{background:var(--ind);border-color:var(--ind)}
+  .toast{margin-top:10px;padding:8px 12px;border-radius:10px;background:var(--em-bg);color:var(--em);font-weight:600;font-size:12.5px}
+  /* Lịch phòng */
+  .lp{display:grid;grid-template-columns:330px minmax(0,1fr);gap:12px;align-items:start}
+  .ca{border:1px solid var(--hair);border-radius:12px;padding:9px 11px;margin-bottom:7px;cursor:pointer}
+  .ca.on{border-color:var(--ind);background:var(--ind-bg)}
+  .ca b{font-size:13.5px}
+  .ca .ct{color:var(--mut);font-size:12px;margin-top:2px}
+  .vach-dv{height:6px;border-radius:99px;background:#eef0f4;overflow:hidden;margin-top:6px}
+  .vach-dv i{display:block;height:100%;background:var(--ind)}
+  .uv td{white-space:nowrap}
+  .uv tr.mo td{opacity:.5}
+  /* Hồ sơ — lưới tuần */
+  .hai{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px;align-items:start}
+  .gia{background:#f8fafc;border-radius:12px;padding:12px 14px;color:var(--dim);font-size:12.5px;min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center}
+  .luoi{display:grid;grid-template-columns:46px repeat(7,1fr);gap:2px;font-size:11px}
+  .luoi .h{color:var(--dim);font-weight:700;text-align:center;padding:2px 0}
+  .luoi .g{color:var(--dim);text-align:right;padding-right:5px;font-size:10.5px;line-height:18px}
+  .luoi .o2{height:18px;border-radius:3px;background:#f8fafc;cursor:pointer;position:relative}
+  .luoi .o2:hover{outline:1.5px solid var(--ind)}
+  .luoi .o2.chac{background:var(--ranh-v)}
+  .luoi .o2.hay{background:#86efac}
+  .luoi .o2.ban{background:var(--ban-v)}
+  .luoi .o2.tkb{background:#94a3b8}
+  .chu{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0 4px;font-size:11.5px;color:var(--mut)}
+  .chu span{display:inline-flex;align-items:center;gap:5px}
+  .chu i{width:12px;height:12px;border-radius:3px;display:inline-block}
+  .dong{display:flex;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--hair);font-size:12.5px}
+  .dong:last-child{border-bottom:0}
+  .dong .ng{flex:1;min-width:0}
+  .dong .ng small{display:block;color:var(--dim);font-size:11.5px}
+  @media (max-width:1100px){.hai,.lp{grid-template-columns:1fr}.form{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="man-chon">
+  <button data-man="a" class="on">① Modal Xếp — lối vào từ EM</button>
+  <button data-man="b">② Lịch phòng bổ trợ — lối vào từ CA</button>
+  <button data-man="c">③ Hồ sơ học tập — khối Lịch rảnh</button>
+  <span>Mockup · spec-van-hanh-trung-tam §3.8 · 07/12 · dữ liệu giả</span>
+</div>
+
+<div class="note">
+  Nhãn dùng chung ở cả 3 màn:
+  <span class="nh chac">✅ Chắc rảnh</span> nhân sự / PH ghi ·
+  <span class="nh hay">🟢 Hay đi</span> có mặt ≥ 2 lần / 8 tuần ở khung này ·
+  <span class="nh chua">⚪ Chưa biết</span> ·
+  <span class="nh ban">⛔ Bận</span> TKB / buổi khác / PH báo bận.
+  <b>Lịch rảnh không có môn</b> — ca Toán hay ca KHTN đọc chung một lịch.
+</div>
+
+<!-- ============ MÀN A: MODAL XẾP ============ -->
+<section id="man-a">
+  <div class="phu-modal" style="min-height:820px">
+    <div class="the nen">
+      <div class="tabs"><button class="on">Cần xếp (51)</button><button>Đã xếp (23)</button><button>Hoàn thành</button></div>
+      <table class="hang-cho">
+        <thead><tr><th>Học sinh</th><th>Lớp</th><th>Mức</th><th>Nhóm</th><th>Trạng thái</th><th>Chờ</th></tr></thead>
+        <tbody>
+          <tr><td><b>Nguyễn Minh An</b></td><td>9A2</td><td><span class="muc">L2</span></td><td>Hệ thức Vi-ét</td><td>Chờ xếp</td><td>2 ngày</td></tr>
+          <tr><td><b>Trần Bảo Ngọc</b></td><td>9A1</td><td><span class="muc">L2</span></td><td>Góc nội tiếp</td><td>Chờ xếp lại · lần 2</td><td>5 ngày</td></tr>
+          <tr><td><b>Lê Gia Huy</b></td><td>8B1</td><td><span class="muc">L3</span></td><td>Phân thức</td><td>Chờ xếp</td><td class="c-ro">9 ngày</td></tr>
+          <tr><td><b>Phạm Khánh Linh</b></td><td>9A2</td><td>Bù</td><td>Buổi 28/11</td><td>Cần xếp bù</td><td>8 ngày</td></tr>
+          <tr><td><b>Đỗ Quang Minh</b></td><td>7A1</td><td><span class="muc">L2</span></td><td>Số hữu tỉ</td><td>Chờ xếp</td><td>1 ngày</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="modal">
+      <h2>Xếp bổ trợ</h2>
+      <div class="hs-khoi">
+        <b>Nguyễn Minh An</b><span class="c-mut">9A2 · Toán</span><span class="muc">L2</span>
+        <span class="pill indp">Yếu · ca khối · 2 đơn vị</span>
+        <span class="c-mut">Nhóm: Hệ thức Vi-ét</span>
+        <span style="margin-left:auto" class="c-dim">TKB: T3 · T5 18:00–19:30 · T7 08:00–09:30</span>
+      </div>
+
+      <div class="seg" id="segA">
+        <button data-t="lich" class="on">📅 Lịch của em <span class="moi">MỚI</span></button>
+        <button data-t="cosan">Chọn buổi có sẵn <small class="c-dim">(Bù)</small></button>
+        <button data-t="khac">Giờ khác… <small class="c-dim">(gõ tay)</small></button>
+      </div>
+
+      <div id="tA-lich">
+        <div class="c-mut" style="font-size:12px;margin-bottom:8px">Ca khối Toán khối 9 trong 14 ngày tới, còn đủ <b>2 đơn vị + 1 suất</b>, em không bận. Gọi phụ huynh theo thứ tự dưới đây.</div>
+        <div id="dsDe"></div>
+        <div class="vach">Em rảnh nhưng chưa có ca khối</div>
+        <div class="de">
+          <span class="nh chac">✅ Chắc rảnh</span>
+          <div class="gio">T4 hằng tuần · 17:30–19:00</div>
+          <div class="ct">PH báo 02/12 · ghi bởi Lộc</div>
+          <div class="nut"><button class="nb nhe" data-mo="khac">Xếp lịch riêng…</button></div>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center;margin-top:12px;font-size:12px" class="c-dim">
+          <span>Bị loại vì bận: T5 11/12 18:00 (học 9A2) · T7 13/12 08:30 (học 9A2)</span>
+          <a href="#" data-man-link="c" style="margin-left:auto;color:var(--ind);font-weight:600;text-decoration:none">Sửa lịch rảnh ▸</a>
+        </div>
+        <div id="toastA"></div>
+      </div>
+
+      <div id="tA-cosan" class="an">
+        <div class="c-mut" style="font-size:12px;margin-bottom:8px">Buổi bù đang chờ (chỉ khi xếp Bù) — như hiện nay, thêm nhãn của em.</div>
+        <div class="de"><span class="nh hay">🟢 Hay đi</span><div class="gio">CN 14/12 · 09:00–10:00</div><div class="ct">Bù 9A2 · P102 · 2 em</div><div class="nut"><button class="nb nhe chinh">Chọn</button></div></div>
+        <div class="de"><span class="nh chua">⚪ Chưa biết</span><div class="gio">T6 12/12 · 17:00–18:00</div><div class="ct">Bù 9A1 · P201 · 1 em</div><div class="nut"><button class="nb nhe chinh">Chọn</button></div></div>
+      </div>
+
+      <div id="tA-khac" class="an">
+        <div class="c-mut" style="font-size:12px;margin-bottom:8px">Lối thoát khi phụ huynh muốn giờ không có trong đề xuất — form gõ tay hiện nay. Đi từ "Xếp lịch riêng…" thì ngày + giờ đã điền sẵn.</div>
+        <div class="form">
+          <div><label>Ngày *</label><input class="o" id="kNgay" value="10/12/2026"></div>
+          <div><label>Bắt đầu</label><input class="o" id="kBd" value="17:30"></div>
+          <div><label>Kết thúc</label><input class="o" id="kKt" value="18:30"></div>
+          <div><label>Phòng</label><input class="o" value="P303"></div>
+          <div style="grid-column:span 2"><label>Người dạy bổ trợ *</label><input class="o" value="TA trực"></div>
+        </div>
+        <div class="tick" id="tickLuu"><i></i> Ghi khung này là <b>lịch rảnh hằng tuần</b> của em <span class="c-dim">(T4 · 17:30–18:30 · nguồn: phụ huynh)</span></div>
+        <div class="c-dim" style="font-size:11.5px;margin:4px 0 0 24px">Không tick sẵn. Không tick vẫn không mất: em có mặt buổi này ⇒ thành bằng chứng "hay đi" từ đêm sau.</div>
+        <div style="margin-top:14px;display:flex;gap:8px"><button class="nb chinh">Xác nhận đã xếp</button><button class="nb">Huỷ</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÀN B: LỊCH PHÒNG ============ -->
+<section id="man-b" class="an">
+  <div class="the" style="margin-bottom:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+    <b style="font-size:15px">Lịch phòng bổ trợ</b>
+    <span class="nb nhe">◀</span><b>Thứ 7 · 13/12/2026</b><span class="nb nhe">▶</span>
+    <span class="c-dim" style="margin-left:auto">Bố cục giữ như màn đang chạy — chỉ thêm cột Lịch rảnh + sắp theo nhãn</span>
+  </div>
+  <div class="lp">
+    <div class="the">
+      <div class="tieu">Các ca trong ngày</div>
+      <div class="ca"><b>08:00–09:00 · P201</b><div class="ct">Toán khối 7 · TA trực · 6 đv</div><div class="vach-dv"><i style="width:66%"></i></div></div>
+      <div class="ca on"><b>15:00–16:00 · P201</b><div class="ct">Toán khối 9 · TA trực · còn 4 / 6 đv · 2 / 3 suất</div><div class="vach-dv"><i style="width:33%"></i></div></div>
+      <div class="ca"><b>16:00–17:00 · P102</b><div class="ct">Toán khối 8 · GV trực · 6 đv</div><div class="vach-dv"><i style="width:0%"></i></div></div>
+      <div class="ca"><b>19:30–20:30 · P302</b><div class="ct">Toán khối 9 · TA trực · đầy</div><div class="vach-dv"><i style="width:100%"></i></div></div>
+    </div>
+    <div class="the">
+      <div class="tieu">Ứng viên ca 15:00–16:00 · Toán khối 9 <small>sắp: nhãn lịch rảnh trước, rồi ưu tiên cũ của loại (§3.4)</small></div>
+      <div class="tabs"><button>Đuổi (0)</button><button>Bù (3)</button><button class="on">Yếu (6)</button></div>
+      <table class="uv">
+        <thead><tr><th>Học sinh</th><th>Lớp</th><th>Mức · ưu tiên</th><th>Lịch rảnh <span class="moi">MỚI</span></th><th>Chờ</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><b>Nguyễn Minh An</b></td><td>9A2</td><td><span class="muc">L2</span> Cao</td><td><span class="nh chac">✅ Chắc rảnh</span><small>T7 13:30–17:00 · PH báo 02/12</small></td><td>2 ngày</td><td><button class="nb nhe chinh">+ Xếp</button></td></tr>
+          <tr><td><b>Vũ Thanh Hà</b></td><td>9A3</td><td><span class="muc">L2</span> Thường</td><td><span class="nh hay">🟢 Hay đi</span><small>đi 3 lần · gần nhất 29/11</small></td><td>4 ngày</td><td><button class="nb nhe chinh">+ Xếp</button></td></tr>
+          <tr><td><b>Trần Bảo Ngọc</b></td><td>9A1</td><td><span class="muc">L2</span> Cao</td><td><span class="nh chua">⚪ Chưa biết</span><small>đi 1 lần</small></td><td>5 ngày</td><td><button class="nb nhe chinh">+ Xếp</button></td></tr>
+          <tr><td><b>Hoàng Đức Long</b></td><td>9A1</td><td><span class="muc">L2</span> Thấp</td><td><span class="nh chua">⚪ Chưa biết</span><small>chưa đi ca nào</small></td><td>1 ngày</td><td><button class="nb nhe chinh">+ Xếp</button></td></tr>
+          <tr class="mo"><td><b>Bùi Mai Anh</b></td><td>9A2</td><td><span class="muc">L2</span> Cao</td><td><span class="nh ban">⛔ Bận</span><small>PH báo bận T7 chiều (hằng tuần, 05/12)</small></td><td>6 ngày</td><td><button class="nb nhe" disabled>+ Xếp</button></td></tr>
+          <tr class="mo"><td><b>Ngô Tuấn Kiệt</b></td><td>9A4</td><td><span class="muc">L3</span> Thường</td><td><span class="nh ban">⛔ Bận</span><small>học 9A4 14:30–16:00</small></td><td>3 ngày</td><td><button class="nb nhe" disabled>+ Xếp</button></td></tr>
+        </tbody>
+      </table>
+      <div class="c-dim" style="font-size:12px;margin-top:8px">Em ⛔ hiện mờ kèm lý do — giống cách "hết suất", "cần 4 · còn 2" đang hiện.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÀN C: HỒ SƠ ============ -->
+<section id="man-c" class="an">
+  <div class="the" style="margin-bottom:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+    <b style="font-size:20px">Nguyễn Minh An</b><span class="c-mut">9A2 · Toán</span>
+    <span class="c-dim" style="margin-left:auto">Hồ sơ học tập giữ nguyên — chỉ THÊM khối Lịch rảnh ở cột phải</span>
+  </div>
+  <div class="hai">
+    <div style="display:grid;gap:12px">
+      <div class="gia">Mới nhất · Mastery theo nhóm bài · Ghi chú hồ sơ<br>(như màn đang chạy)</div>
+      <div class="gia">…</div>
+    </div>
+    <div style="display:grid;gap:12px">
+      <div class="gia">Kế hoạch đang triển khai (như màn đang chạy)</div>
+      <div class="the" style="border:1.5px solid #c7d2fe">
+        <div class="tieu">Lịch rảnh <span class="moi">MỚI</span> <small>chung mọi môn · bấm ô để thêm khung</small></div>
+        <div class="luoi" id="luoi"></div>
+        <div class="chu">
+          <span><i style="background:var(--ranh-v)"></i>Chắc rảnh</span>
+          <span><i style="background:#86efac"></i>Hay đi</span>
+          <span><i style="background:var(--ban-v)"></i>Bận (ghi)</span>
+          <span><i style="background:#94a3b8"></i>Học ở BK (TKB)</span>
+          <span><i style="background:#f8fafc;border:1px solid #e2e8f0"></i>Chưa biết</span>
+        </div>
+        <div id="themKhung" class="an" style="margin:10px 0;padding:10px 12px;border:1.5px dashed #c7d2fe;border-radius:12px;background:#fbfbff">
+          <div style="font-weight:650;margin-bottom:8px">Thêm khung · <span id="tkO"></span></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <div class="seg" style="margin:0"><button class="on">Rảnh</button><button>Bận</button></div>
+            <div class="seg" style="margin:0"><button class="on">Hằng tuần</button><button>Chỉ một ngày</button></div>
+            <input class="o" style="width:120px" value="17:30–19:00">
+            <select class="o" style="width:150px"><option>Phụ huynh báo</option><option>Học sinh báo</option><option>Nhân sự</option></select>
+            <button class="nb nhe chinh">Lưu</button>
+          </div>
+        </div>
+        <div style="margin-top:10px">
+          <div class="dong"><span class="nh chac">✅ Rảnh</span><div class="ng">T4 hằng tuần · 17:30–19:00<small>Phụ huynh báo · Lộc · 02/12</small></div><button class="nb nhe">Đóng</button></div>
+          <div class="dong"><span class="nh chac">✅ Rảnh</span><div class="ng">T7 hằng tuần · 13:30–17:00<small>Phụ huynh báo · Lộc · 02/12</small></div><button class="nb nhe">Đóng</button></div>
+          <div class="dong"><span class="nh ban">⛔ Bận</span><div class="ng">CN hằng tuần · 14:00–17:00 — học thêm Tiếng Anh<small>PH báo lúc xếp · Lộc · 05/12</small></div><button class="nb nhe">Đóng</button></div>
+          <div class="dong"><span class="nh ban">⛔ Bận</span><div class="ng">Chỉ T6 19/12 · cả ngày — thi học kì ở trường<small>Nhân sự · trưởng khối · 06/12</small></div><button class="nb nhe">Đóng</button></div>
+          <div class="dong"><span class="nh hay">🟢 Hay đi</span><div class="ng">CN · 09:00–10:00<small>suy từ lịch sử: có mặt 3 lần / 8 tuần · gần nhất 29/11 — không sửa tay</small></div></div>
+        </div>
+        <div class="c-dim" style="font-size:11.5px;margin-top:8px">Đóng = hết hiệu lực từ hôm nay (không xoá, còn vết). Đổi giờ = đóng dòng cũ, thêm dòng mới.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+<script>
+// chuyển màn
+const man = (m) => {
+  document.querySelectorAll('.man-chon button').forEach(b => b.classList.toggle('on', b.dataset.man === m));
+  ['a','b','c'].forEach(x => document.getElementById('man-' + x).classList.toggle('an', x !== m));
+};
+document.querySelectorAll('.man-chon button').forEach(b => b.onclick = () => man(b.dataset.man));
+document.querySelectorAll('[data-man-link]').forEach(a => a.onclick = (e) => { e.preventDefault(); man(a.dataset.manLink); });
+
+// tab trong modal
+const tabA = (t) => {
+  document.querySelectorAll('#segA button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
+  ['lich','cosan','khac'].forEach(x => document.getElementById('tA-' + x).classList.toggle('an', x !== t));
+};
+document.querySelectorAll('#segA button').forEach(b => b.onclick = () => tabA(b.dataset.t));
+document.querySelectorAll('[data-mo="khac"]').forEach(b => b.onclick = () => {
+  document.getElementById('kNgay').value = '10/12/2026'; document.getElementById('kBd').value = '17:30'; document.getElementById('kKt').value = '19:00';
+  tabA('khac');
+});
+document.getElementById('tickLuu').onclick = (e) => { const t = e.currentTarget; t.classList.toggle('c'); t.querySelector('i').textContent = t.classList.contains('c') ? '✓' : ''; };
+
+// đề xuất ca — bấm "PH báo bận" thì dòng biến, dòng kế tiếp lên
+const DE = [
+  { nh: 'chac', nhan: '✅ Chắc rảnh', gio: 'T7 13/12 · 15:00–16:00', ct: 'P201 · TA trực · còn 4 / 6 đv · khung PH báo T7 13:30–17:00' },
+  { nh: 'hay',  nhan: '🟢 Hay đi',    gio: 'CN 14/12 · 09:00–10:00', ct: 'P102 · TA trực · còn 2 / 6 đv · đi 3 lần, gần nhất 29/11' },
+  { nh: 'chac', nhan: '✅ Chắc rảnh', gio: 'T7 20/12 · 15:00–16:00', ct: 'P201 · TA trực · còn 6 / 6 đv' },
+  { nh: 'chua', nhan: '⚪ Chưa biết', gio: 'T4 10/12 · 19:30–20:30', ct: 'P302 · TA trực · còn 4 / 6 đv' },
+  { nh: 'chua', nhan: '⚪ Chưa biết', gio: 'T6 12/12 · 17:00–18:00', ct: 'P303 · GV trực · còn 6 / 6 đv' },
+];
+let hien = DE.slice(0, 3), sau = DE.slice(3);
+const ve = () => {
+  const box = document.getElementById('dsDe'); box.innerHTML = '';
+  hien.forEach((d, i) => {
+    const el = document.createElement('div'); el.className = 'de' + (d.xong ? ' xong' : '');
+    el.innerHTML = `<span class="nh ${d.nh}">${d.nhan}</span><div class="gio">${d.gio}</div><div class="ct">${d.ct}</div>
+      <div class="nut">${d.xong ? '<b style="color:var(--em)">✓ Đã xếp</b>' : `<button class="nb nhe chinh" data-xep="${i}">PH đồng ý — Xếp</button><button class="nb nhe do" data-ban="${i}">PH báo bận ▾</button>`}</div>`;
+    box.appendChild(el);
+  });
+  box.querySelectorAll('[data-xep]').forEach(b => b.onclick = () => {
+    hien[+b.dataset.xep].xong = true; ve();
+    document.getElementById('toastA').innerHTML = '<div class="toast">Đã xếp — buổi gắn vào ca, trừ 2 đơn vị. (Gọi đúng hàm xếp đang có, mọi luật chặn giữ nguyên.)</div>';
+  });
+  box.querySelectorAll('[data-ban]').forEach(b => b.onclick = (e) => {
+    e.stopPropagation();
+    document.querySelectorAll('.hoi').forEach(h => h.remove());
+    const i = +b.dataset.ban, d = hien[i];
+    const hoi = document.createElement('div'); hoi.className = 'hoi';
+    const thu = d.gio.split(' ')[0];
+    hoi.innerHTML = `<p>Phụ huynh báo em bận khung này. Ghi thế nào? <b>(không có lựa chọn mặc định)</b></p>
+      <button data-k="tuan">Bận khung này hằng tuần<small>${thu} · ${d.gio.split('· ')[1]} — ghi vào lịch của em, lần sau không đề xuất</small></button>
+      <button data-k="ngay">Chỉ ngày ${d.gio.split(' ')[1]}<small>bận một hôm (thi, đi chơi…) — lịch hằng tuần không đổi</small></button>`;
+    b.closest('.de').appendChild(hoi);
+    hoi.querySelectorAll('button').forEach(x => x.onclick = () => {
+      const de = b.closest('.de'); de.classList.add('di');
+      setTimeout(() => {
+        // hằng tuần ⇒ bỏ mọi ca cùng thứ + giờ (cả tuần sau); một ngày ⇒ chỉ bỏ dòng này
+        const khung = (g) => g.split(' ')[0] + '|' + g.split('· ')[1];
+        const bo = x.dataset.k === 'tuan' ? (g) => khung(g) === khung(d.gio) : (g) => g === d.gio;
+        const truoc = hien.length;
+        hien = hien.filter(e => e.xong || !bo(e.gio)); sau = sau.filter(e => !bo(e.gio));
+        const n = truoc - hien.length;
+        while (hien.length < 3 && sau.length) hien.push(sau.shift());
+        ve();
+        document.getElementById('toastA').innerHTML = `<div class="toast">Đã ghi "bận ${x.dataset.k === 'tuan' ? 'hằng tuần' : 'một ngày'}" vào lịch của em (nguồn: PH báo lúc xếp) — bỏ ${n} ca trùng khung, đề xuất kế tiếp đã lên.</div>`;
+      }, 330);
+    });
+  });
+};
+document.addEventListener('click', () => document.querySelectorAll('.hoi').forEach(h => h.remove()));
+ve();
+
+// lưới tuần Hồ sơ: thứ 2..CN × 07:00..21:00 (mỗi ô 1 giờ)
+const THU = ['T2','T3','T4','T5','T6','T7','CN'];
+const O = {}; // key `${thu}-${gio}` -> loại
+const dat = (t, tu, den, k) => { for (let g = tu; g < den; g++) O[t + '-' + g] = k; };
+dat(1,18,20,'tkb'); dat(3,18,20,'tkb'); dat(5,8,10,'tkb');           // TKB 9A2 (T3, T5, T7)
+dat(2,17,19,'chac'); dat(5,13,17,'chac');                           // PH báo rảnh (T4, T7)
+dat(6,14,17,'ban');                                                  // PH báo bận CN chiều
+dat(6,9,10,'hay');                                                   // lịch sử: CN 9h
+const luoi = document.getElementById('luoi');
+luoi.innerHTML = '<div></div>' + THU.map(t => `<div class="h">${t}</div>`).join('');
+for (let g = 7; g < 21; g++) {
+  luoi.insertAdjacentHTML('beforeend', `<div class="g">${String(g).padStart(2,'0')}:00</div>`);
+  for (let t = 0; t < 7; t++) {
+    const k = O[t + '-' + g] || '';
+    luoi.insertAdjacentHTML('beforeend', `<div class="o2 ${k}" data-o="${THU[t]} · ${String(g).padStart(2,'0')}:00" title="${THU[t]} ${g}:00${k ? ' · ' + k : ''}"></div>`);
+  }
+}
+luoi.querySelectorAll('.o2').forEach(o => o.onclick = () => {
+  if (o.classList.contains('tkb') || o.classList.contains('hay')) return;
+  document.getElementById('tkO').textContent = o.dataset.o;
+  document.getElementById('themKhung').classList.remove('an');
+});
+</script>
+</body>
+</html>
