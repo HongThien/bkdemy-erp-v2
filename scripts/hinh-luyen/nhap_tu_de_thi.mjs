@@ -82,7 +82,9 @@ function tachBai(r) {
   // lời giải: Phần 1 / Phần 2
   const p2 = lg.search(/\*\*Phần\s*2[^*]*\*\*/i)
   const huongDan = p2 > 0 ? boDau(lg.slice(0, p2)) : null
-  const trinhBay = p2 >= 0 ? boDau(lg.slice(p2)) : lg
+  // khuôn Bước (spec-giai-bai §A6b, 07/12): nhãn ý "a)" đứng MỘT MÌNH một dòng ⇒ nối với dòng kế để mốc tách nhận ra (mốc cần chữ sau "a)")
+  const trinhBay = (p2 >= 0 ? boDau(lg.slice(p2)) : lg)
+    .replace(/(^|\n)([ \t]*\*{0,2}(?:[a-h]|[1-8])\)\*{0,2})[ \t]*(?:\r?\n[ \t]*)+(?=\S)/g, (_, a, b) => a + b + ' ')
   const d = tachTheoMoc(de)
   if (!d) {
     return { loai: 'mot_y', chung: null, huongDan, y: [{ nhan: null, hoi: de, loiGiai: trinhBay || null }], co }
