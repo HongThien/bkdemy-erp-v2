@@ -644,7 +644,7 @@ function BoxNhom(p: {
         <span className="mt-px rounded bg-white/20 px-1.5 text-[11px] font-bold">{n.so}</span>
         <span className="flex-1 text-[13px] font-semibold leading-snug"><MathText>{n.ten}</MathText></span>
        </span>
-       <span className="flex items-center gap-1.5">
+       <span className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
         {/* Điện thoại: luôn hiện (không có rê chuột), nhóm xếp dọc nên mũi tên là ▲▼ */}
         <span className="hidden shrink-0 gap-0.5 group-hover/nhom:flex max-md:flex">
           <button onClick={(e) => { e.stopPropagation(); doiCho(-1, 'Đã đưa lên trước') }} disabled={viTri <= 0}
@@ -745,8 +745,8 @@ function CardDangBai(p: {
           {HIEN_KHOP_CU && d.dang_cu.length > 0 && <span title={'Dạng cũ gắn thẳng vào đây (câu tự về): ' + d.dang_cu.map((x) => x.ten).join(' · ')} className="ml-1 text-[10px] text-amber-600">📦{d.dang_cu.length}</span>}
         </span>
       </span>
-      {/* hàng 2: kho câu · kho trên lớp · chấm tiến độ */}
-      <span className="flex items-center gap-1.5">
+      {/* hàng 2: kho câu · MCQ · kho trên lớp · chấm tiến độ — cho xuống dòng khi box hẹp (08/12: thêm card MCQ làm tràn hàng) */}
+      <span className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
         {d.so_cau > 0 && (
           <button onClick={(e) => { e.stopPropagation(); moKho({ loai: 'dang_bai', id: d.id, ten: d.ten }) }} draggable={false}
             title="Mở KHO: các câu thuộc dạng bài này" className="shrink-0 rounded bg-white px-1.5 text-[10.5px] font-semibold text-violet-700 ring-1 ring-violet-200 hover:bg-violet-100">📚 {d.so_cau}</button>

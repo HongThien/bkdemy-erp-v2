@@ -83623,3 +83623,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sửa:** `PrintView.tsx` — sau khi dựng, so số `.pv-cau-no` nguồn ↔ bản dựng; thiếu thì ép ngắt trang trước card cuối còn trên trang (rồi card kế) và dựng lại, tối đa 3 lượt, giữ bản đủ nhất. Vẫn thiếu ⇒ `setRenderErr` + `onRenderErr` (worker không còn đẩy PDF cụt vào kho).
 - **Đo sau sửa:** GT buổi 28 = **14 trang, 27/27 câu, đủ 3 nhóm** (trước 11 trang, 19/27). 10 tài liệu bản đồ mới ngẫu nhiên + master b28 + GT b27 + BTVN b28: số câu nguồn = bản dựng hết, không báo thiếu nhầm.
 - **Chưa có:** lỗi này vô hình với mọi PDF đã sinh trước đó (kho tài liệu) — chưa quét lại. Muốn biết tài liệu nào đang cụt cần chạy lại phép so số câu cho cả kho (việc riêng, chờ lệnh).
+
+## 08/12 (tối) — Card MCQ trên Bản đồ kiến thức: ĐÃ nhìn trên màn + sửa tràn hàng
+
+- **Nhìn tận mắt** (dev local, Thùy bấm đăng nhập Admin): khối 8 › Đơn thức – đa thức (dạng "MCQ 67/68 · 99%", nhóm "MCQ 192/236 · 81%", card chi tiết "MCQ 67/68 — 99% · (67 câu có MCQ trên tổng số 68 câu)") và khối 6 › Số nguyên › Quan hệ chia hết: nhóm "Tìm số nguyên thoả điều kiện chia hết" **39/44 · 89%**, hai dạng **12/12 · 100%** và **27/32 · 84%** — khớp số đã đo qua RPC. Mục trước ghi "CHƯA nhìn tận mắt" ⇒ nay đã nhìn.
+- **Sai lộ ra khi nhìn:** thêm chip MCQ làm hàng 2 của dạng bài tràn ngang, chip ⚡ bị cắt mất ở box hẹp. **Sửa:** hàng chip của dạng và của đầu nhóm cho xuống dòng (`flex-wrap`, `BanDoMoi.tsx`). Nhìn lại: không còn chip nào bị cắt.
+- **Ghi cho phiên sau:** trang dev tự tải lại ~10 giây một lần vì một phiên khác ghi `.nhap-tam/_w2_out.json` trong thư mục gốc (Vite coi là đổi file ⇒ `page reload`). Không phải lỗi app; thao tác tự động phải chia thành lệnh ngắn, lựa chọn khối / chủ đề / chuyên đề đã được màn nhớ qua lần tải lại.
