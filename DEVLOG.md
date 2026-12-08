@@ -83481,3 +83481,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Thùy hỏi:** tuần có MT hệ đã cập nhật chưa. **Đo tuần 30/11 (tuần kiểm tra tháng, `mtt_luu`):** 333 tờ Toán + 56 tờ KHTN có việc `mt`; có điểm 317 + 55; 0 dòng ET trùng buổi MT; 0 BTVN của buổi MT; 0 nhóm có `ngay_hoc` trùng ngày MT ⇒ luật §3.6b (mig 202611231505 · 1511 · 1535 · 202611241508) chạy đúng. 34 tờ Toán tuần đó không có nhóm nào.
 - **Chỗ tôi nêu:** dòng MT trên app PH không có nút Chi tiết (`viec[].nhom` của MT = null ở 389/389 bài). Thùy lúc đầu "Có, thêm vào", rồi rút: **"theo t ko cần đâu. Nhìn điểm MT và thứ hạng là dc r"**. Chưa sửa gì cho ý đầu.
 - **Ghi:** `spec-van-hanh-tuan.md` §4.0 mục 3 — MT trên tổng kết = một dòng + điểm; thứ hạng MT (lớp · hệ · khối) đã có ở app PH › Kết quả học tập › Test tháng (`ky_thi` `mt_sat_hach` + `diem_thi`), không dựng lại.
+
+## 08/12 (chiều) — K8 B013-07 (đề cương CKI Thọ Lộc 2024–2025) ĐÃ GHI DB — Thùy "Ghi luôn"
+- **Ghi:** tai_lieu `2ad01244-7169-4f45-a997-9f8e0f77aa28` · 44 câu · **1 câu mới** (Đại Bài 7 `T1080000003122`) · **43 trỏ câu cũ**. Kiểm DB: 44 dòng `tai_lieu_cau`, 44 mã khác nhau.
+- **Lệch biên bản soát (dự kiến 42 trùng + 2 mới), đã tìm ra gốc trước khi ghi:**
+  - Lượt chạy thử đầu: Hình Bài 3 thành câu MỚI — câu kho `HHC015483` (B013-02) đã được sửa đề trên DB ("Gọi $D$, $E$ lần lượt là điểm đối xứng với $H$ qua $AB$ và $AC$") còn tệp repo giữ chữ in sai ⇒ sửa Bài 3 của B013-07 khớp DB, bỏ cờ chưa chắc (đã có quyết định). **Lần thứ hai dính "repo ≠ DB" (sau DC8-03 Bài 17)** — câu chép từ lô đã ghi phải so với DB, không so tệp soạn.
+  - Hình Bài 8 ("hồ nước", $KI=25$ m) trùng nguyên văn `HHC015589` (đề cương Phúc Diễn) ⇒ trỏ về câu đó, không đẻ bản sao.
+- **Cổng:** 7 bài Hình chép từ B013-02 viết theo khuôn cũ (trước §A6b 07/12) ⇒ cổng chặn "chưa chia Bước". Đây là câu trùng (không ghi lời giải mới) ⇒ dựng `de.json` bằng `--cho-phep-so-do`, chạy `ghi.mjs` tay thay vì `ghi-batch.sh`. Bài 8 (mới theo bản soạn) đã đạt khuôn Bước ở lượt kiểm thường.

@@ -1,6 +1,6 @@
 # TÌNH TRẠNG batch toanmath
 
-> Tự sinh bởi `tinh-trang.mjs` lúc 2026-12-08 15:59 (giờ VN) — KHÔNG sửa tay. Luật cập nhật: `spec-giai-bai.md` §C8.
+> Tự sinh bởi `tinh-trang.mjs` lúc 2026-12-08 16:25 (giờ VN) — KHÔNG sửa tay. Luật cập nhật: `spec-giai-bai.md` §C8.
 > Số câu đếm từ tệp soạn (dòng `### … | kho= | loai=`); đề chưa soạn thì chưa có số.
 
 ## 1. Tổng theo chặng × khối
@@ -8,7 +8,7 @@
 | Chặng | Khối | Batch | Xong | Đang làm | Chưa chuẩn bị | Đề đã ghi / đã chuẩn bị | Câu đã ghi | Đề ĐẠT chờ ghi |
 |---|---|---|---|---|---|---|---|---|
 | 1. Cuối kì | K9 | 9 | 3 | 0 | 6 | 48 / 48 | 413 | 0 |
-| 1. Cuối kì | K8 | 7 | 3 | 4 | 0 | 52 / 86 | 1939 | 31 |
+| 1. Cuối kì | K8 | 7 | 4 | 3 | 0 | 53 / 86 | 1983 | 30 |
 | 1. Cuối kì | K7 | 7 | 4 | 3 | 0 | 19 / 41 | 1107 | 22 |
 | 1. Cuối kì | K6 | 7 | 5 | 0 | 2 | 25 / 25 | 2077 | 0 |
 | 1. Cuối kì | K11 | 10 | 7 | 0 | 3 | 35 / 35 | 2871 | 0 |
@@ -23,7 +23,7 @@
 | 2. Giữa kì | K12 | 4 | 2 | 0 | 2 | 5 / 5 | 110 | 0 |
 | 3. Thi vào lớp trên | K9 | 5 | 0 | 4 | 1 | 3 / 65 | 25 | 0 |
 | 3. Thi vào lớp trên | K12 | 16 | 0 | 0 | 16 | 0 / 0 | 0 | 0 |
-| **Tổng** | | **130** | **35** | **29** | **66** | **284 / 532** | **10902** | **125** |
+| **Tổng** | | **130** | **36** | **28** | **66** | **285 / 532** | **10946** | **124** |
 
 ## 2. Đang dở — từng đề (việc kế tiếp)
 
@@ -49,12 +49,6 @@
 | B012-16 | phong gddt hai ba trung | **ĐẠT — chờ ghi** | 15 |  | có |  |
 | B012-17 | truong luong the vinh | **ĐẠT — chờ ghi** | 16 |  | có |  |
 | B012-18 | truong thpt chuyen ha noi amsterdam | **ĐẠT — chờ ghi** | 8 |  | có |  |
-
-### B013 — K8 đề cương cuối kì (1/4) · đang làm 7/8 đề đã ghi
-
-| Đề | Đơn vị | Tình trạng | Câu | Chưa chắc | Soát có sửa | Khúc |
-|---|---|---|---|---|---|---|
-| B013-07 | THCS Thọ Lộc, Hà Nội | **ĐẠT — chờ ghi** | 44 | 4 |  |  |
 
 ### B015 — K8 đề cương cuối kì (3/4) · đang làm 3/9 đề đã ghi
 
@@ -436,7 +430,7 @@
 | B010 | 1 | K8 đề thi cuối kì (1/3) | 17 | 17 | XONG |  |  |  |  |  |  |  | 17 | 225 |
 | B011 | 1 | K8 đề thi cuối kì (2/3) | 17 | 16 | XONG |  |  |  |  |  |  |  | 16 | 239 |
 | B012 | 1 | K8 đề thi cuối kì (3/3) | 18 | 18 | đang làm 0/18 đề đã ghi |  |  |  |  |  |  | 18 |  |  |
-| B013 | 1 | K8 đề cương cuối kì (1/4) | 8 | 8 | đang làm 7/8 đề đã ghi |  |  |  |  |  |  | 1 | 7 | 595 |
+| B013 | 1 | K8 đề cương cuối kì (1/4) | 8 | 8 | XONG |  |  |  |  |  |  |  | 8 | 639 |
 | B014 | 1 | K8 đề cương cuối kì (2/4) | 9 | 9 | XONG |  |  |  |  |  |  |  | 9 | 662 |
 | B015 | 1 | K8 đề cương cuối kì (3/4) | 9 | 9 | đang làm 3/9 đề đã ghi | 1 |  |  |  |  |  | 5 | 3 | 218 |
 | B016 | 1 | K8 đề cương cuối kì (4/4) | 9 | 9 | đang làm 0/9 đề đã ghi | 2 |  |  |  |  |  | 7 |  |  |
