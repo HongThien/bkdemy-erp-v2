@@ -50,7 +50,7 @@ export function BangDuyetKho({ deId, c, dk, them, tag, dau, coHinh, onDangKhac, 
   useEffect(() => { if (them) { setDang(them.id); setMo(true) } }, [them?.id]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const choLamLai = !!dau?.giai_lai?.cho.length || !!dau?.ve_lai?.cho.length
-  const khoaLop = laDS ? 'Câu Đúng/Sai chưa đưa lên Kho trên lớp được' : c.kho !== 'dai' ? 'Hình giải tích chưa có Kho trên lớp'
+  const khoaLop = laDS ? 'Câu Đúng/Sai chưa đưa lên Kho trên lớp được' : c.kho !== 'dai' && c.kho !== 'hgt' ? 'Kho này chưa đưa lên Kho trên lớp được ở màn đề' // câu Hình giải tích lên được từ 08/12 (mig 202612081745)
     : choLamLai ? 'Câu đang chờ Claude giải lại / vẽ lại hình — xong mới chép lên Kho trên lớp' : null
   const thieu = !dk.duoc_duyet ? 'Chỉ trưởng khối đúng khối (hoặc cấp trên) được duyệt câu vào kho'
     : !dang && !dich ? `chọn ${laDS ? 'chủ đề' : 'dạng'} + kho để duyệt` : !dang ? `chọn ${laDS ? 'chủ đề' : 'dạng'} để duyệt` : !dich ? 'chọn kho để duyệt' : null
