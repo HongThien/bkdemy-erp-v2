@@ -368,9 +368,10 @@ export default function PrintView({ id, onClose, headless, onlyBuoiId, linkOnly,
         .then(async (flow: { total?: number }) => {
           if (settled) return
           let cur = container
+          const forced = new Set<number>()   // tiêu đề/đầu card bị ép ngắt trang (tiêu đề mồ côi + sửa mất đuôi)
           // ⭐ 24/11 tiêu đề mồ côi cuối trang: ép ngắt trang trước nó rồi dựng lại (tối đa 4 lượt / 10 giây; dựng lại cả giáo trình dài vẫn trong ngân sách watchdog).
           if (hauKy && !cancelled) try {   // lỗi khi dọn KHÔNG được chặn in: giữ bản dựng đang có
-            const forced = new Set<number>(); const tBd = Date.now()
+            const tBd = Date.now()
             for (let lan = 0; lan < 4 && Date.now() - tBd < 10000 && !cancelled && !settled; lan++) {
               const mc = timTieuDeMoCoi(cur).filter((k) => !forced.has(k))
               if (!mc.length) break
@@ -380,6 +381,29 @@ export default function PrintView({ id, onClose, headless, onlyBuoiId, linkOnly,
               cur.remove(); cur = c2
             }
           } catch { /* giữ cur */ }
+          // ⭐ 08/12 (Thùy: GT 10B1 xem thử 14 trang, gán vào kho in chỉ còn 11): paged.js đôi khi báo "Layout repeated at: <div>" rồi BỎ LUÔN phần đuôi
+          // tài liệu — KHÔNG lỗi, KHÔNG trang trắng, chỉ thiếu câu (đo thật: GT buổi 28 mất 8 câu + cả Nhóm 3, dừng ngay sau "Ví dụ 3" của dạng 2.2).
+          // Cùng nội dung ở giáo trình gốc dựng đủ, chỉ lệch vị trí ngắt trang ⇒ lỗi engine, cứu bằng cách ép ngắt trang trước card bị cắt rồi dựng lại.
+          // Phát hiện bằng SO SỐ "Câu N." nguồn ↔ bản dựng (so số câu, không so số trang). Vẫn thiếu sau 3 lượt ⇒ báo lỗi (đừng để PDF cụt lọt vào kho).
+          let thieu = 0
+          if (!cancelled && !settled) try {
+            const dem = (el: ParentNode) => el.querySelectorAll('.pv-cau-no').length
+            const goc = document.createElement('div'); goc.innerHTML = htmlK
+            const tong = dem(goc)
+            for (let lan = 0; lan < 3 && dem(cur) < tong && !cancelled && !settled; lan++) {
+              const hs = cur.querySelectorAll<HTMLElement>(TIEU_DE_SEL + '[data-pvk]')
+              const kc = hs.length ? Number(hs[hs.length - 1].getAttribute('data-pvk')) : NaN
+              if (!Number.isFinite(kc)) break
+              const k = [kc, kc + 1].find((x) => !forced.has(x))   // card cuối còn trên trang (bị cắt) → nếu đã ép rồi thì thử card kế (cắt đúng ranh giới)
+              if (k === undefined) break
+              forced.add(k)
+              const c2 = document.createElement('div'); c2.className = scopeCls; dst.appendChild(c2)
+              try { await new Previewer().preview(epNgatTruocTieuDe(htmlK, forced), [cssUrl], c2) } catch { c2.remove(); break }
+              if (dem(c2) < dem(cur)) { c2.remove(); break }   // dựng lại còn tệ hơn ⇒ giữ bản cũ
+              cur.remove(); cur = c2
+            }
+            thieu = Math.max(0, tong - dem(cur))
+          } catch { /* giữ cur */ }
           if (settled) return
           settled = true; clearTimeout(watchdog)
           if (cancelled) { cur.style.display = 'none'; return } // stale (deps đã đổi) → ẩn, không đụng state
@@ -388,7 +412,8 @@ export default function PrintView({ id, onClose, headless, onlyBuoiId, linkOnly,
           Array.from(dst.children).forEach((c) => { if (c !== cur) (c as HTMLElement).style.display = 'none' })
           activeContainerRef.current = cur
           setPages(cur.querySelectorAll('.pagedjs_page').length || (flow?.total ?? 0)); setRendering(false)
-          onReady?.()
+          if (thieu > 0) { const m = `Bản dựng thiếu ${thieu} câu so với nội dung (paged.js bỏ phần đuôi) — đừng in/xuất bản này, báo lại để sửa.`; setRenderErr(m); onRenderErr?.(m) }
+          else onReady?.()
         })
         .catch((e: unknown) => {
           if (settled) return
