@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup — Tổng kết tuần tự động (Thùy 08/12)</title>
+<style>
+  :root{
+    --brand:#1077be; --ink:#4a4a4e; --bg:#f2f2f7; --card:#fff; --label:#1c1c1e; --label2:#8a8a8e;
+    --sep:rgba(60,60,67,.16); --green:#2faf57; --orange:#f7941e; --red:#ff3b30; --blue:#1aa5de;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:20px 24px 48px;background:#e9eaef;color:var(--label);
+    font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,sans-serif}
+  h1{font-size:20px;margin:0 0 4px;font-weight:600}
+  h2{font-size:16px;margin:32px 0 10px;font-weight:600}
+  .lead{color:#444;margin:0 0 14px;max-width:1100px}
+  .luat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:8px}
+  .luat div{background:#fff;border-radius:10px;padding:12px 14px;border:1px solid var(--sep)}
+  .luat b{display:block;font-weight:600;margin-bottom:2px}
+  .luat span{color:#555;font-size:13px}
+  .nhip{display:flex;gap:0;background:#fff;border-radius:10px;border:1px solid var(--sep);overflow:hidden}
+  .nhip div{flex:1;padding:12px 14px;border-right:1px solid var(--sep)}
+  .nhip div:last-child{border-right:0}
+  .nhip small{display:block;color:var(--label2);font-size:12px}
+  .nhip .may{background:#eef7fd}
+  .nhip .tuy{background:#fafafa;color:#666}
+
+  .hang{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}
+  .cot{width:340px}
+  .cot>p{margin:8px 2px 0;font-size:13px;color:#444}
+  .cot>p b{font-weight:600}
+  .nhan{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:99px;margin-bottom:6px;font-weight:600}
+  .nhan.cu{background:#ddd;color:#555}.nhan.moi{background:#d9f2e1;color:#1c7a3c}
+
+  .phone{width:340px;background:var(--bg);border-radius:26px;border:7px solid #23252b;padding:14px 12px 16px;min-height:300px}
+  .ph-head{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+  .ph-head .back{width:28px;height:28px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--brand);font-size:18px}
+  .ph-head h3{margin:0;font-size:17px;font-weight:600}
+  .ph-head p{margin:0;font-size:12px;color:var(--label2)}
+  .lbl{font-size:12px;color:var(--label2);text-transform:uppercase;letter-spacing:.3px;margin:10px 4px 6px}
+  .card{background:var(--card);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+  .card p{margin:0;color:#555;font-size:13.5px}
+  .home-head{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;margin-bottom:8px}
+  .home-head span{font-weight:600}
+  .home-head em{font-style:normal;font-size:11.5px;color:var(--label2)}
+  .so{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;margin-bottom:8px}
+  .so b{display:block;font-size:20px;font-weight:600}
+  .so small{font-size:11.5px;color:var(--label2)}
+  .bar{height:9px;border-radius:9px;background:#e6e6ec;position:relative;overflow:hidden}
+  .bar i{position:absolute;inset:0 auto 0 0;background:var(--brand);border-radius:9px}
+  .foot{display:flex;justify-content:space-between;font-size:12.5px;color:#555;margin-top:8px}
+  .foot a{color:var(--brand)}
+  .dong{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--sep);margin:10px -14px -12px;padding:9px 14px;font-size:13px;color:#444}
+  .dong a{color:var(--brand)}
+
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+  .tile{background:#fff;border-radius:14px;padding:10px 12px}
+  .tile.wide{grid-column:1/3}
+  .tile span{font-size:12px;color:var(--label2)}
+  .tile b.big{display:block;font-size:24px;font-weight:600;line-height:1.2}
+  .tile b.big small{font-size:14px;color:var(--label2);font-weight:400}
+  .tile .len{float:right;font-size:12px;color:var(--green)}
+  .phan{color:#fff;font-size:13px;font-weight:600;border-radius:9px;padding:5px 12px;margin:12px 0 6px}
+  .pB{background:var(--blue)}.pO{background:var(--orange)}.pG{background:var(--green)}
+  .nhom{padding:10px 12px}
+  .nhom .r1{display:flex;justify-content:space-between;gap:8px;align-items:center}
+  .nhom .ten{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px}
+  .pill{font-size:11.5px;border-radius:99px;padding:1px 9px;white-space:nowrap;background:#ececf0;color:#666}
+  .pill.g{background:#dcf3e3;color:#1c7a3c}.pill.o{background:#fdebd3;color:#a85d00}.pill.r{background:#ffe1df;color:#c2261d}
+  .track{height:8px;border-radius:8px;background:#e6e6ec;position:relative;margin:8px 0 5px}
+  .track i{position:absolute;inset:0 auto 0 0;border-radius:8px}
+  .track i.g{background:var(--green)}.track i.o{background:var(--orange)}.track i.r{background:var(--red)}
+  .track s{position:absolute;top:0;bottom:0;border-left:2px dashed #555}
+  .track em{position:absolute;top:-1px;bottom:-1px;width:4px;background:var(--brand);outline:1.5px solid #fff;border-radius:2px}
+  .chu{font-size:12px;color:#555}
+  .row{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--sep)}
+  .row:first-of-type{border-top:0}
+  .dot{width:18px;text-align:center;font-size:13px}
+  .dot.g{color:var(--green)}.dot.r{color:var(--red)}.dot.m{color:var(--label2)}
+  .row .main{flex:1;min-width:0;font-size:13.5px}
+  .row .main small{display:block;color:var(--label2);font-size:12px}
+  .pct{font-size:13px;color:#333}
+  .grp{font-size:11.5px;color:var(--label2);text-transform:uppercase;margin:2px 0}
+  .ghi{font-size:11.5px;color:var(--label2);text-align:center;margin:10px 0 0}
+
+  .ngang{width:720px;background:#f6f7fb;border-radius:22px;border:7px solid #23252b;padding:14px 16px}
+  .ngang .luoi{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .ngang .card{margin-bottom:6px}
+  table.sosanh{border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;border:1px solid var(--sep);width:100%;max-width:1100px}
+  table.sosanh th,table.sosanh td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--sep);font-size:13.5px;vertical-align:top}
+  table.sosanh th{background:#f5f5f8;font-weight:600}
+</style>
+</head>
+<body>
+
+<h1>Tổng kết tuần tự động</h1>
+<p class="lead">Thùy chốt 08/12 · <code>spec-van-hanh-tuan.md</code> §4.0 · chưa build. Ví dụ: em Nguyễn Minh An, lớp 8S1 (học thứ Ba · thứ Sáu), môn Toán, tuần 30/11 – 06/12 — tuần không lớp nào bấm Công bố.</p>
+
+<div class="luat">
+  <div><b>Tính theo thực tế</b><span>Tổng kết lấy từ việc đã xảy ra: bài đã chấm, ca đã học. Không cần kế hoạch đầu tuần.</span></div>
+  <div><b>Một luật cho mọi lớp</b><span>Lớp có công bố đầu tuần hay không, Đạt / Chưa đạt tính cùng một công thức.</span></div>
+  <div><b>Thứ Hai máy tự công bố</b><span>00:00 thứ Hai máy chốt sổ cho mọi em, lên app HS + PH ngay. Không ai bấm, không bước duyệt.</span></div>
+  <div><b>Mục tiêu đầu tuần là việc làm thêm</b><span>Nút Công bố chỉ còn quyết định tờ trong tuần có hiện hay chưa.</span></div>
+</div>
+
+<h2>Nhịp thứ Hai</h2>
+<div class="nhip">
+  <div class="may"><b>00:00 thứ Hai · máy</b><small>Chốt sổ kết quả tuần vừa qua cho mọi em × môn. Tính hạng trên mọi em. Chụp số đầu tuần mới.</small></div>
+  <div class="may"><b>Sáng thứ Hai · HS + PH</b><small>Mở app là thấy Tổng kết tuần trước.</small></div>
+  <div class="tuy"><b>Trong tuần · trưởng khối (nếu kịp)</b><small>Bấm Công bố ⇒ lớp đó có thêm tờ tuần đang chạy. Không bấm ⇒ app vẫn có tổng kết tuần trước.</small></div>
+  <div class="may"><b>00:00 thứ Hai kế · máy</b><small>Lặp lại. Tuần nào cũng có tổng kết.</small></div>
+</div>
+
+<h2>App phụ huynh</h2>
+<div class="hang">
+
+  <!-- A: hiện nay -->
+  <div class="cot">
+    <span class="nhan cu">Hiện nay · lớp chưa công bố</span>
+    <div class="phone">
+      <div class="lbl">Mục tiêu tuần này</div>
+      <div class="card">
+        <div class="home-head"><span>🎯 Tuần 07/12</span></div>
+        <p>Thầy cô đang soạn mục tiêu tuần này của Minh An. Khi thầy cô công bố, số của tuần sẽ hiện ngay tại đây.</p>
+      </div>
+    </div>
+    <p>Hai tuần 30/11 và 07/12 cả 57–58 lớp đều ở trạng thái này. Tuần 30/11 không có tổng kết.</p>
+  </div>
+
+  <!-- B: sau, lớp chưa công bố -->
+  <div class="cot">
+    <span class="nhan moi">Mới · lớp chưa công bố tuần mới</span>
+    <div class="phone">
+      <div class="lbl">Tổng kết tuần trước</div>
+      <div class="card">
+        <div class="home-head"><span>📋 Tuần 30/11 – 06/12 · Toán</span><em>chốt T2 07/12</em></div>
+        <div class="so">
+          <div><b>60%</b><small>Tiến độ <span style="color:var(--green)">▲60</span></small></div>
+          <div><b>4<small style="font-size:13px"> / 5</small></b><small>Việc đã làm</small></div>
+          <div><b style="color:var(--brand)">#37</b><small>Hạng / 441 bạn</small></div>
+        </div>
+        <div class="bar"><i style="width:60%"></i></div>
+        <div class="foot"><span>3 / 5 nhóm bài đạt</span><a>Xem tổng kết ›</a></div>
+      </div>
+    </div>
+    <p>Ô trang chủ <b>luôn có số</b>. Dòng "Thầy cô đang soạn…" bỏ.</p>
+  </div>
+
+  <!-- C: tờ tổng kết -->
+  <div class="cot">
+    <span class="nhan moi">Mới · bấm vào ⇒ tờ tổng kết</span>
+    <div class="phone">
+      <div class="ph-head"><div class="back">‹</div><div><h3>Tổng kết tuần</h3><p>Tuần 30/11 – 06/12 · Toán · Lớp 8S1</p></div></div>
+      <div class="tiles">
+        <div class="tile wide"><span>Tiến độ tuần</span><span class="len">▲ 60 so với đầu tuần</span><b class="big">60%</b><div class="bar"><i style="width:60%"></i></div></div>
+        <div class="tile"><span>Việc của con</span><b class="big">4<small> / 5</small></b></div>
+        <div class="tile"><span>Xếp hạng tiến độ</span><b class="big" style="color:var(--brand)">#37</b></div>
+      </div>
+
+      <div class="phan pB">Bài trên lớp</div>
+      <div class="card nhom"><div class="r1"><span class="ten">Phân tích đa thức — nhóm hạng tử</span><span class="pill g">Đạt</span></div>
+        <div class="track"><i class="g" style="width:85%"></i><s style="left:45%"></s><em style="left:80%"></em></div>
+        <div class="chu">Mục tiêu 80% · <span style="color:var(--green)">Tăng 45 → 85%</span></div></div>
+      <div class="card nhom"><div class="r1"><span class="ten">Tổng và hiệu hai lập phương</span><span class="pill g">Đạt</span></div>
+        <div class="track"><i class="g" style="width:80%"></i><em style="left:80%"></em></div>
+        <div class="chu">Mục tiêu 80% · <span style="color:var(--green)">80%</span></div></div>
+      <div class="card nhom"><div class="r1"><span class="ten">Tìm GTLN – GTNN của biểu thức</span><span class="pill o">Chưa đạt</span></div>
+        <div class="track"><i class="o" style="width:60%"></i><s style="left:40%"></s><em style="left:80%"></em></div>
+        <div class="chu">Mục tiêu 80% · <span style="color:var(--orange)">Tăng 40 → 60%</span></div></div>
+      <div class="card nhom"><div class="r1"><span class="ten">Hình thang cân</span><span class="pill">Chưa đo</span></div>
+        <div class="track"><em style="left:80%"></em></div>
+        <div class="chu">Mục tiêu 80% · chưa có lần đo</div></div>
+
+      <div class="phan pO">Ôn tập kiến thức</div>
+      <div class="card nhom"><div class="r1"><span class="ten">Chia đa thức cho đơn thức</span><span class="pill g">Đạt</span></div>
+        <div class="track"><i class="o" style="width:55%"></i><s style="left:25%"></s><em style="left:52%"></em></div>
+        <div class="chu">Mục tiêu 52% · <span style="color:var(--orange)">Tăng 25 → 55%</span></div></div>
+
+      <div class="phan pG">Hoạt động trong tuần</div>
+      <div class="card">
+        <div class="row"><span class="dot g">✓</span><span class="main">Test cuối giờ · T6 28/11</span><span class="pct">85%</span><span class="pill g">Tốt</span></div>
+        <div class="row"><span class="dot g">✓</span><span class="main">BTVN · T6 28/11<small>nộp đúng hạn</small></span><span class="pct">70%</span><span class="pill o">Tạm ổn</span></div>
+        <div class="row"><span class="dot g">✓</span><span class="main">Test cuối giờ · T3 02/12</span><span class="pill">Chờ chấm</span></div>
+        <div class="row"><span class="dot r">!</span><span class="main">BTVN · T3 02/12<small>chưa nộp</small></span><span class="pill r">Chưa nộp</span></div>
+        <div class="row"><span class="dot g">✓</span><span class="main">Bổ trợ sau giờ · T5 04/12<small>17:30 · phòng 302</small></span><span class="pct">60%</span><span class="pill o">Tạm ổn</span></div>
+      </div>
+      <p class="ghi">Chốt 00:00 thứ Hai 07/12 · không sửa sau khi chốt<br><a style="color:var(--brand)">Xem các tuần đã chốt ›</a></p>
+    </div>
+    <p>Đúng cấu trúc tờ tuần đang chạy, <b>không có khối "Sắp tới"</b>. Bài tới mốc còn chờ chấm ghi "Chờ chấm", không tính cho con.</p>
+  </div>
+
+  <!-- D: lớp có công bố tuần mới -->
+  <div class="cot">
+    <span class="nhan moi">Mới · lớp đã công bố tuần mới</span>
+    <div class="phone">
+      <div class="lbl">Mục tiêu tuần này</div>
+      <div class="card">
+        <div class="home-head"><span>🎯 Tuần 07/12 – 13/12 · Toán</span></div>
+        <div class="so">
+          <div><b>20%</b><small>Tiến độ</small></div>
+          <div><b>1<small style="font-size:13px"> / 6</small></b><small>Việc đã làm</small></div>
+          <div><b style="color:var(--brand)">—</b><small>Hạng có từ sáng mai</small></div>
+        </div>
+        <div class="bar"><i style="width:20%"></i></div>
+        <div class="foot"><span>1 / 5 nhóm bài đạt</span><a>Xem tuần này ›</a></div>
+        <div class="dong"><span>Tổng kết tuần trước: 60% · 3 / 5 nhóm đạt · #37</span><a>›</a></div>
+      </div>
+    </div>
+    <p>Như hiện nay, thêm <b>một dòng</b> dẫn tới tổng kết tuần trước.</p>
+  </div>
+
+  <!-- E: môn không có nhóm -->
+  <div class="cot">
+    <span class="nhan moi">Mới · môn chưa có nhóm bài (KHTN · Anh · Văn)</span>
+    <div class="phone">
+      <div class="ph-head"><div class="back">‹</div><div><h3>Tổng kết tuần</h3><p>Tuần 30/11 – 06/12 · KHTN · Lớp 8K1</p></div></div>
+      <div class="tiles">
+        <div class="tile wide"><span>Việc của con</span><b class="big">1<small> / 1</small></b></div>
+      </div>
+      <div class="phan pG">Hoạt động trong tuần</div>
+      <div class="card">
+        <div class="row"><span class="dot g">✓</span><span class="main">Test tháng · T4 03/12</span><span class="pct">75%</span><span class="pill o">Tạm ổn</span></div>
+      </div>
+      <p class="ghi">Chốt 00:00 thứ Hai 07/12 · không sửa sau khi chốt</p>
+    </div>
+    <p>Không có phần nhóm bài và tiến độ; chỉ hoạt động + điểm. 08/12 có 132 / 441 tờ thuộc ca này.</p>
+  </div>
+</div>
+
+<h2>App học sinh (màn ngang) — cùng nội dung, khung theo style đang dùng</h2>
+<div class="hang">
+  <div>
+    <span class="nhan moi">Mới · tờ tổng kết trên app HS</span>
+    <div class="ngang">
+      <div class="ph-head"><div class="back">‹</div><div><h3>Tổng kết tuần 30/11 – 06/12</h3><p>Toán · tiến độ 60% ▲60 · việc 4 / 5 · hạng #37 / 441</p></div></div>
+      <div class="luoi">
+        <div>
+          <div class="phan pB" style="margin-top:0">Bài trên lớp</div>
+          <div class="card nhom"><div class="r1"><span class="ten">Phân tích đa thức — nhóm hạng tử</span><span class="pill g">Đạt</span></div><div class="chu">Tăng 45 → 85%</div></div>
+          <div class="card nhom"><div class="r1"><span class="ten">Tổng và hiệu hai lập phương</span><span class="pill g">Đạt</span></div><div class="chu">80%</div></div>
+          <div class="card nhom"><div class="r1"><span class="ten">Tìm GTLN – GTNN</span><span class="pill o">Chưa đạt</span></div><div class="chu">Tăng 40 → 60%</div></div>
+          <div class="card nhom"><div class="r1"><span class="ten">Hình thang cân</span><span class="pill">Chưa đo</span></div></div>
+        </div>
+        <div>
+          <div class="phan pO" style="margin-top:0">Ôn tập kiến thức</div>
+          <div class="card nhom"><div class="r1"><span class="ten">Chia đa thức cho đơn thức</span><span class="pill g">Đạt</span></div><div class="chu">Tăng 25 → 55%</div></div>
+        </div>
+        <div>
+          <div class="phan pG" style="margin-top:0">Hoạt động trong tuần</div>
+          <div class="card">
+            <div class="row"><span class="main">Test cuối giờ · T6 28/11</span><span class="pill g">85%</span></div>
+            <div class="row"><span class="main">BTVN · T6 28/11</span><span class="pill o">70%</span></div>
+            <div class="row"><span class="main">Test cuối giờ · T3 02/12</span><span class="pill">Chờ chấm</span></div>
+            <div class="row"><span class="main">BTVN · T3 02/12</span><span class="pill r">Chưa nộp</span></div>
+            <div class="row"><span class="main">Bổ trợ sau giờ · T5 04/12</span><span class="pill o">60%</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="font-size:13px;color:#444;margin:8px 2px 0">Em bấm một nhóm ⇒ danh sách dạng ⇒ màn dạng của Học từ đầu như tờ tuần hiện nay. Ô Mục tiêu tuần ở Home đổi theo đúng hai trạng thái như app PH.</p>
+  </div>
+</div>
+
+<h2>Đổi gì so với hệ đang chạy</h2>
+<table class="sosanh">
+  <tr><th style="width:22%"></th><th style="width:39%">Đang chạy</th><th>Sau khi build</th></tr>
+  <tr><td>Sổ kết quả tuần</td><td>Chỉ tờ của lớp đã bấm Công bố</td><td>Mọi tờ (em × môn) có việc trong tuần</td></tr>
+  <tr><td>Số lần đo để tính mục tiêu</td><td>Dự kiến (theo kế hoạch đã khoá)</td><td>Thật, đếm ở cấp lớp — một luật cho mọi lớp</td></tr>
+  <tr><td>Xếp hạng tuần</td><td>Chỉ tờ đã công bố</td><td>Mọi em, tính lúc chốt sổ</td></tr>
+  <tr><td>Lớp thiếu Giáo trình tuần</td><td>Không công bố được ⇒ không có gì</td><td>Vẫn có tổng kết (nhóm suy từ bài đã chấm)</td></tr>
+  <tr><td>Lớp không công bố</td><td>App: "Thầy cô đang soạn mục tiêu tuần"</td><td>App: tổng kết tuần trước</td></tr>
+  <tr><td>Tờ trong tuần</td><td>Hiện khi lớp công bố</td><td>Giữ nguyên</td></tr>
+</table>
+
+</body>
+</html>

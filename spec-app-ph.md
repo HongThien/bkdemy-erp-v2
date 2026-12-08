@@ -101,6 +101,7 @@ Màn **Kết quả học tập** = 5 ô: BTVN · Test cuối giờ · Test thán
 
 ## 5. Mục tiêu tuần (chỉ phần hiển thị — luật ở `spec-van-hanh-tuan.md` §4)
 
+- ⚠ **Thùy 08/12 — tổng kết tuần tự động (`spec-van-hanh-tuan.md` §4.0, chưa build):** sáng thứ Hai máy tự chốt và đưa **Tổng kết tuần trước** lên app cho mọi em, không cần lớp công bố; lớp chưa công bố tuần mới ⇒ ô trang chủ hiện tổng kết tuần trước thay cho dòng "đang chốt". Dòng dưới là hệ đang chạy.
 - Ô **🎯 Mục tiêu tuần** ở trang chủ, theo môn đang chọn. **Chỉ hiện tờ của lớp đã công bố**; chưa công bố ⇒ "Trung tâm đang chốt mục tiêu tuần" (ERP chặn ở policy: tờ nháp không rời ERP).
 - **Cùng cấu trúc với ERP và app HS** (Thùy 17–18/11): 3 phần, đầu mục dải màu chữ trắng — **Bài trên lớp** (xanh dương) · **Ôn tập kiến thức** (cam) · **Hoạt động tuần này** (xanh lá).
 - Thẻ nhóm 2 dòng: tên nhóm + nhãn **Đạt / Chưa đạt / Chưa đo** (so với mục tiêu tuần, không so với 80) · thanh ngắn, mọi vạch nằm trong thanh (vạch mục tiêu, vạch đầu tuần nét đứt) + "Mục tiêu x% · Tăng a → b%".

@@ -83463,3 +83463,12 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ## 08/12 (chiều) — Mockup duyệt vào kho bản 3: bảng duyệt hai dòng
 - **Thùy:** bảng duyệt bên phải tốn chiều cao — dòng 1 tên dạng + nút chọn dạng khác, dòng 2 kho + Standard + nhãn khác đi liền. **Sửa:** bỏ tiêu đề ①②③ và dòng nhắc; dạng thu về một dòng chữ (nhánh bản đồ + lý do xem khi rê chuột); vai Giảng / Luyện gộp vào nút kho trên lớp (một lần bấm, không mở thêm dòng); nút Duyệt sang cột phải cao bằng hai dòng; ô xanh sau duyệt cũng hai dòng. Ở 1500 px đúng hai dòng, 1280 px nhãn xuống thêm một dòng.
 - Sửa `mockups/duyet-vao-kho-tu-de-thi.html`, `spec-kho-cau-hoi.md` §18.2. Chưa build.
+
+## 08/12 (tối) — Thùy: TỔNG KẾT TUẦN TỰ ĐỘNG, tách khỏi nút Công bố mục tiêu tuần (luật chốt, chưa build)
+- **Vấn đề Thùy nêu:** nhiều việc, không đảm bảo được việc đặt mục tiêu đầu tuần; nhưng tổng kết cuối tuần vẫn phải chạy và lên app cho PH đọc.
+- **Đo (DB, role đọc):** lớp bấm Công bố — tuần 16/11: 36/54 (34 lớp bấm thứ Tư–Năm) · 23/11: 25/55 · 30/11: 0/57 · 07/12: 0/58. Sổ `mtt_chot` tuần 30/11 = 0 dòng. Cùng tuần đó `mtt_luu` vẫn có 441 tờ nháp: 309 tờ có nhóm (1.614 nhóm, 684 `dat_mt`), việc `xong`: ET 276 · MT 372 · BTVN 213 · bổ trợ 41 · sau giờ 51; ET `cho_cham` 84. 132 tờ không có nhóm (KHTN · Tiếng Anh · Văn · 4T1 · 5T1…).
+- **Gốc:** nút Công bố gánh ba việc (khoá kế hoạch · mở cho HS/PH · vào sổ + xếp hạng); lượt chốt sổ chỉ lấy tờ của lớp đã công bố. Quyền đọc `mtt_chot` của app PH vốn đã `using (true)`.
+- **Thùy chốt:** "Cái này tính theo thực tế. Rule đo thì chung với mọi lớp. Nên cứ thứ 2 là tự công bố và đưa lên app của HS và PH."
+- **Ghi:** `spec-van-hanh-tuan.md` §4.0 (mới) + ghi chú §1, §8 mục 4 · `spec-app-ph.md` §5 · `CLAUDE.md` (dòng trỏ) · mockup `mockups/tong-ket-tuan-tu-dong.html`.
+- **Tôi tự suy, chờ xác nhận khi build:** (1) "tự công bố thứ Hai" = tổng kết tuần TRƯỚC; tờ trong tuần vẫn theo nút Công bố tay (luật 13/11 "không phát bản dở"). (2) số lần đo thật đếm ở cấp LỚP, không theo bài em có nộp — tránh em bỏ BTVN thì mục tiêu thấp đi.
+- **Chưa làm:** migration, app PH, app HS, chốt bù tuần 30/11, tin đẩy sáng thứ Hai.
