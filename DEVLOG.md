@@ -83672,3 +83672,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Màn:** `BanDoMoi.tsx` + `KhoTestModal.tsx` — ô "🏫 Kho trên lớp" trong hộp Chuyển kho hết khoá với kho `hgt` (một điều kiện mỗi file).
 - **Kiểm — `node scripts/_test_chuyen_kho_hgt_len_lop.mjs` (mới; giao dịch + ROLLBACK, claims trưởng khối 10):** trước khi áp chạy `--mig`: hàm cũ chặn đúng lỗi cũ · hàm rào cũ = mới với 79 mã Đại (72 vướng) và 60 mã Hình–Học (58 vướng) · áp 51 ms · **14 đạt · 0 sai**. Sau khi áp: 11 đạt · 0 sai — câu Hình giải tích nhận mã `LOP…`, đúng dạng đang xếp, nội dung y câu cũ · câu cũ vào kho rác có ghi chú · sổ `kho_cau_chuyen_kho` hgt → dai_lop · ⭐ đi theo · chiều ngược về mã `T3…` giữ dạng · câu đang nằm trong tài liệu / câu Đúng/Sai không chuyển, có lý do · câu Đại như cũ · Hình–Luyện vẫn chặn. Bài kiểm duyệt-lên-lớp (lượt 2) chạy lại: 11 đạt. `tsc`: chỉ lỗi cũ `pdfRender.ts`. `check:kien-truc`: 2 mục TRẦN cũ.
 - **CHƯA nhìn tận mắt trên màn** (cần đăng nhập — như lượt 2).
+
+### 08/12 (tối, 4) — Kho đề thi: đề thi + đề cương bỏ hẳn dòng kẻ — Thùy: "tài liệu trong kho đề thi đề cương: bỏ chức năng thêm dòng. Mặc định tài liệu dạng này là ko có dòng kẻ"
+
+- **Trước:** sáng 08/12 mới chỉ đề thi mặc định 0 dòng, còn ô "dòng" từng câu; đề cương vẫn mặc định 4 dòng + ô "Dòng kẻ · cả phần".
+- **Giờ:** `src/lib/dethi.ts` — `deKhongKeDong` (mọi tài liệu Kho đề thi trừ sổ tay) + `dongCuaCauDe` thay `laKieuDeThi` / `dongMacDinhCuaDe`. `KhoDeThi.tsx`: ô "dòng" từng câu và ô "Dòng kẻ · cả phần" chỉ còn ở Sổ tay bài tập. `DeThiPrintView.tsx`: đề thi + đề cương luôn 0 dòng, bỏ qua cả số đã đặt tay.
+- **Dữ liệu cũ (chỉ đọc):** 15 / 2.133 đề thi có số dòng đặt tay (96 câu) — từ giờ in ra không còn dòng; 0 / 197 đề cương. KHÔNG xoá `btvnLinesByCau` (bản đề gán vào buổi chép cau_hinh vẫn đọc khoá này qua `PrintView`).
+- **Không đổi:** Sổ tay bài tập · bản đề đã gán vào buổi (BTVN / MT từ đề). `tsc`: chỉ lỗi cũ `pdfRender.ts`. Chưa nhìn tận mắt trên màn (cần đăng nhập).
