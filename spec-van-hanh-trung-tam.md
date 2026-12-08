@@ -158,7 +158,7 @@ Chọn NGÀY → các ca của ngày (ca khối sinh từ lịch khối · ca t�
 - **Tin của buổi thường** (OPS, §9): report tối hôm trước · báo tan · báo đến.
 - **Thông báo trung tâm** trên app phụ huynh (`thong_bao_ph`: chung · lịch · thi · nhắc; gửi toàn bộ / khối / lớp / một em; có ngày hiệu lực) — nhân sự soạn ở ERP.
 
-### 3.8 Lịch rảnh của em · xếp theo lịch của em (Thùy 07/12 — ĐÃ BUILD 07/12: mig `202612071605` + `202612071609` + `202612071657`; cái gì nằm ở đâu + chỗ còn lệch ở §3.8.9)
+### 3.8 Lịch rảnh của em · xếp theo lịch của em (Thùy 07/12 — ĐÃ BUILD 07/12: mig `202612071605` + `202612071609` + `202612071657`; cái gì nằm ở đâu + chỗ còn lệch ở §3.8.9 · **08/12: popup xếp đổi sang thời khoá biểu, mỗi ca 3 phần Em · Khối · Phòng — §3.8.11, mig `202612082041`**)
 
 > Mockup: `mockups/lich-ranh-hoc-sinh.html` (3 màn: modal Xếp · Lịch phòng · Hồ sơ). Build 07/12 theo lệnh "build đi" — tên bảng / hàm / số đo / nợ ở §3.8.9.
 > Thay dòng 24/09 "hệ chỉ chặn, không tự xếp — máy gợi ý để sau" (§3.1): **hệ ĐỀ XUẤT lịch của em, người CHỌN; Lộc vẫn gọi phụ huynh rồi mới bấm.** Hệ không tự xếp, không tự báo phụ huynh.
@@ -218,6 +218,8 @@ Thùy nêu 2 nguồn (lịch sử bổ trợ · nhân sự nhập); CTO thêm 2 
 - Đo bằng dữ liệu thật trước khi đưa lên màn: mỗi hàm < 300 ms (CLAUDE §2.0).
 
 #### 3.8.7 Hành vi xếp mới
+> ⚠ **Thùy 08/12 (§3.8.11, đã build):** tab "Lịch của em" không còn là danh sách dưới đây mà là **thời khoá biểu**, mỗi ca một thẻ 3 phần Em · Khối · Phòng. Nút, đường ghi, luật chặn giữ nguyên; khối vẽ bằng chữ bên dưới là bản 07/12.
+
 **Lối vào từ EM** (Cần xếp của Yếu · Bù · Đuổi) — bấm em ⇒ modal Xếp, tab đầu mặc định **📅 Lịch của em**:
 ```
 Lịch của em (đề xuất)                          Chọn buổi có sẵn (Bù)   Giờ khác… (gõ tay)
@@ -270,7 +272,33 @@ Lịch của em (đề xuất)                          Chọn buổi có sẵn 
 2. Có dòng "một ngày" (phụ huynh báo bận một hôm cụ thể không làm hỏng lịch hằng tuần).
 3. Ghi khung gõ tay thành lịch rảnh: không tick sẵn.
 4. Khối Lịch rảnh đặt ở Hồ sơ học tập (trưởng khối và Lộc đều mở); app PH nhập lịch rảnh để sau.
-5. Đề xuất trong 14 ngày tới; lượt vắng không tự thành "bận".
+5. ~~Đề xuất trong 14 ngày tới~~ ⇒ **từ 08/12: hôm nay → Chủ nhật tuần sau** (khớp hai trang Tuần này · Tuần sau của thời khoá biểu, §3.8.11); lượt vắng không tự thành "bận".
+
+#### 3.8.11 Popup xếp dạng thời khoá biểu — mỗi ca 3 phần Em · Khối · Phòng (Thùy 08/12 — ĐÃ BUILD 08/12, mig `202612082041`)
+
+> Mockup: `mockups/xep-bo-tro-thoi-khoa-bieu.html` (Thùy duyệt 08/12: "đúng ý rồi đấy. làm đi"). Thay khối danh sách của tab "Lịch của em" (§3.8.7); nút, đường ghi, luật chặn giữ nguyên.
+
+- **Thùy chốt:** lúc xếp bổ trợ, popup hiện lịch của em dạng thời khoá biểu, mỗi cột một ngày; mỗi ca là một thẻ chia 3 phần tô màu — **lịch của em · lịch khối · phòng**. Hiện TẤT CẢ lịch của em và ca bổ trợ khối kèm trạng thái; hệ vẫn đề xuất các ca cả 3 xanh. Em rảnh mà không trùng ca khối, có phòng ⇒ 2 xanh 1 đỏ.
+- **Lưới:** 7 cột thứ Hai → Chủ nhật × Sáng (trước 12:00) · Chiều (12:00–17:00) · Tối (từ 17:00); hai trang **Tuần này · Tuần sau**. Cửa sổ = hôm nay → Chủ nhật tuần sau; ngày đã qua trong tuần hiện mờ, không có thẻ.
+- **Ba phần của một thẻ:**
+
+| Phần | Xanh | Đỏ | Màu khác |
+|---|---|---|---|
+| **Em** | ✅ chắc rảnh (§3.8.3) | ⛔ bận | xanh nhạt = 🟢 hay đi · xám = ⚪ chưa biết [CTO thêm — đa số em chưa có lịch trong sổ] |
+| **Khối** | có ca khối đúng môn + khối, đủ đơn vị + suất theo luật của loại đang xếp (§3.3) | ca không nhận được em: thiếu đơn vị · hết suất · Đuổi mà ca < 60′ · tuần đó em đã có ca yếu · ngày đó đã có buổi đuổi — hoặc Lịch khối không có ca nào (khung riêng) | — |
+| **Phòng** | ca đã có phòng · khung riêng: còn ít nhất một phòng trống | ca chưa gán phòng · khung riêng: không phòng nào trống | — |
+
+- **Hai loại thẻ:** **ca khối** — MỌI ca đúng môn + khối trong cửa sổ, kể cả ca em bận, ca đầy, ca chưa phòng (không ẩn) · **khung riêng** — mỗi khung em ghi RẢNH, chiếu lên từng ngày, mà không có ca khối nào vừa em nằm trọn trong; khung đang vướng lớp học / buổi khác / dòng bận thì không hiện.
+- **Phòng trống của khung riêng** [CTO tự suy]: phòng đang dùng trong danh mục, không có dòng nào của `fn_phong_lich` (nguồn duy nhất, §2) giao một quãng **≥ 60 phút liền** trong khung (khung ngắn hơn 60′ ⇒ trọn khung). Phòng đang có một ca bổ trợ KHÔNG tính là trống dù §2 cho ghép 2 ca — nói thiếu còn hơn nói thừa.
+- **Đề xuất (★, viền tím)** = thẻ ca có Em ✅ hoặc 🟢 + Khối xanh + Phòng xanh; thứ tự ✅ → 🟢, cùng bậc thì ngày gần trước. **Nên gọi hỏi phụ huynh** = Khối + Phòng xanh, Em ⚪ (em đã đi giờ đó 1 lần xếp trước). Không thẻ nào được chọn sẵn.
+- **Lịch cố định của em** hiện thành dải mảnh xen giữa các thẻ: lớp đang học (mọi môn, theo TKB; buổi của lớp đã huỷ thì không hiện) · buổi đã xếp (bù · yếu · đuổi · sau giờ · ôn thi · MT, và buổi thường lệch giờ TKB) · khung bận đã ghi.
+- **Bấm một thẻ** ⇒ cột phải "Ca đang chọn" nói vì sao từng phần xanh / đỏ, rồi:
+  - Em bận, hoặc ca không nhận được em ⇒ không có nút xếp, chỉ lý do.
+  - Ca khối xếp được ⇒ **PH đồng ý — Xếp** · **PH báo bận ▾** (đúng hai nút của §3.8.7). Ca chưa có phòng vẫn xếp được, kèm cảnh báo phải gán phòng ở Lịch khối trước giờ học [CTO tự suy — hàm xếp hiện không chặn ca chưa phòng].
+  - Khung riêng ⇒ mỗi phòng còn trống là một nút (phòng · giờ trống); bấm ⇒ mở **form gõ tay của loại đang xếp**, điền sẵn ngày + giờ + phòng, người xếp chọn người dạy rồi lưu ở form đó. **Không đẻ đường ghi mới** — khác mockup ở đúng chỗ này (mockup chọn phòng + người dạy ngay trong cột phải).
+- **Kỹ thuật:** một hàm `fn_hs_lich_cua_em` (giữ chữ ký, một lượt gọi cho cả popup, tốn theo một em): khoá mới `ngay` · `the` · `co_dinh`; màu từng phần, cờ đề xuất, thứ tự, phòng trống đều tính ở DB. Khoá cũ `ca` · `bi_loai` · `het_cho` · `khung_ranh` còn giữ để bản app chưa deploy đọc tiếp — gỡ là migration riêng sau khi app mới lên (Luật xoá). Màn: `LichCuaEm` trong `src/components/LichRanh.tsx`; ba popup (Yếu · Bù · Đuổi) rộng ra khi ở tab này.
+- **Đo 08/12** (dữ liệu thật, 10 em Yếu · Bù · Đuổi, phiên thấy mọi môn, giao dịch rollback): 65–160 ms / lượt (hàm trước 58–102 ms); khoá cũ lệch 0 so với hàm trước ở các em so được; trang xem-thử nạp dữ liệu thật: xếp, báo bận, mở form riêng gọi đúng hàm với đúng tham số, không gọi lặp.
+- **Chưa làm / còn lệch:** chưa thử bằng phiên đăng nhập thật trên app · thẻ khung riêng chưa xét trần tuần của em yếu (form gõ tay chặn theo luật của nó) · Lịch phòng bổ trợ (lối vào từ ca, §3.4) không đổi.
 
 ## 4. Đăng ký lịch test · test đầu vào
 

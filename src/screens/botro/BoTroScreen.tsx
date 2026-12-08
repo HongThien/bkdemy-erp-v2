@@ -412,7 +412,7 @@ function XepModal({ item, onClose, onDone }: { item: CanBuItem; onClose: () => v
     } catch (e: any) { alert(e.message ?? String(e)); setBusy(false) }
   }
   return (
-    <Modal title="Xếp bổ trợ" onClose={onClose} maxW="max-w-[820px]">
+    <Modal title="Xếp bổ trợ" onClose={onClose} maxW={mode === 'lich' ? 'max-w-[1340px]' : 'max-w-[820px]'}>
       <div className="mb-4"><HsBlocks item={item} /></div>
       <div className="mb-3 inline-flex rounded-lg border border-slate-200 p-0.5 text-[13px]">
         <button onClick={() => setMode('lich')} className={`rounded-md px-3 py-1 font-medium ${mode === 'lich' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>📅 Lịch của em</button>
@@ -420,9 +420,9 @@ function XepModal({ item, onClose, onDone }: { item: CanBuItem; onClose: () => v
         <button onClick={() => setMode('moi')} className={`rounded-md px-3 py-1 font-medium ${mode === 'moi' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>Giờ khác…</button>
       </div>
       {mode === 'lich' ? (
-        <div className="max-h-[40vh] overflow-auto pr-1">{/* modal này không tự cuộn ⇒ khối đề xuất cuộn trong khung của nó */}
+        <div className="max-h-[48vh] overflow-auto pr-1">{/* modal này không tự cuộn ⇒ thời khoá biểu cuộn trong khung của nó */}
           <LichCuaEm hsId={item.hoc_sinh_id} mon={item.mon} loai="bu" refId={item.id} onXep={() => onDone()}
-            onGioKhac={(d) => { if (d) { setNgay(d.ngay); setGio(d.gio_bat_dau); setGioKetThuc(d.gio_ket_thuc) } setMode('moi') }} />
+            onGioKhac={(d) => { if (d) { setNgay(d.ngay); setGio(d.gio_bat_dau); setGioKetThuc(d.gio_ket_thuc); if (d.phong) setPhong(d.phong) } setMode('moi') }} />
         </div>
       ) : mode === 'moi' ? (
         <div className="space-y-3">

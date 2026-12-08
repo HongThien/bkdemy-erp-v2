@@ -1,13 +1,13 @@
 // Lịch rảnh của học sinh — hai khối DÙNG CHUNG (spec-van-hanh-trung-tam.md §3.8, Thùy 07/12):
-//   • <LichCuaEm>  — trong modal xếp Yếu · Bù · Đuổi: hệ đề xuất ca khối 14 ngày tới vừa em, người xếp bấm chọn thay vì gõ ngày giờ.
+//   • <LichCuaEm>  — trong modal xếp Yếu · Bù · Đuổi: thời khoá biểu hai tuần của em, mỗi ca một thẻ 3 phần Em · Khối · Phòng (§3.8.11); ca cả 3 xanh là đề xuất.
 //   • <LichRanhHS> — lưới tuần T2→CN của một em (Hồ sơ học tập, và mở ngay trong modal xếp): 4 nguồn chồng lên nhau + sổ do người ghi.
 // Nhãn, điều kiện "ca vừa em", thứ tự thắng đều tính ở DB (src/lib/lichRanh.ts). Ở đây chỉ vẽ + gọi hàm; sau mỗi lần ghi vá tại chỗ
 // hoặc hỏi lại ĐÚNG em đó ở nền, không xoá trắng danh sách (CLAUDE §2 React).
 import { useEffect, useRef, useState } from 'react'
-import { ddmmVN, thuCuaNgay } from '../lib/tuan'
+import { ddmmVN } from '../lib/tuan'
 import {
   lichCuaEm, xepTheoLich, lichRanh, ghiLichRanh, dongLichRanh, nhanBuoiCoSan, theoDoiLichRanh, THU_NGAN, NGUON_TEN, NHAN_TEN, NHAN_CLS,
-  type NhanBuoi, type TheoDoiLichRanh, type LichCuaEm as DuLieuLichCuaEm, type CaDeXuat, type KetQuaXep, type LoaiXep, type LichRanh, type DongLich, type LapLich, type KieuLich, type NguonLich,
+  type NhanBuoi, type TheoDoiLichRanh, type LichCuaEm as DuLieuLichCuaEm, type TheLich, type DongCoDinh, type KetQuaXep, type LoaiXep, type LichRanh, type DongLich, type LapLich, type KieuLich, type NguonLich,
 } from '../lib/lichRanh'
 
 const NUT = 'rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[12px] font-medium text-slate-600 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40'
@@ -15,134 +15,265 @@ const NUT_CHINH = 'rounded-lg bg-indigo-600 px-2.5 py-1 text-[12px] font-semibol
 const O_NHAP = 'rounded-lg border border-slate-300 bg-white px-2 py-1 text-[12.5px] outline-none focus:border-indigo-400'
 const loiChu = (e: any) => e?.message ?? String(e)
 
-// ══ LỊCH CỦA EM — đề xuất ca cho một em × môn × loại đang xếp ═══════════════════════════════════════════
-// onXep: cha nhận kết quả vừa ghi để vá màn của mình. onGioKhac: mở form gõ tay của cha, điền sẵn ngày + giờ.
+// ══ LỊCH CỦA EM — thời khoá biểu hai tuần; mỗi ca một thẻ 3 phần Em · Khối · Phòng (spec §3.8.11, Thùy 08/12) ══════════
+// Màu từng phần, ca nào là đề xuất (cả 3 xanh), thứ tự đề xuất, phòng nào còn trống: DB tính (fn_hs_lich_cua_em). Ở đây chỉ vẽ + gọi hàm.
+// onXep: cha nhận kết quả vừa ghi để vá màn của mình. onGioKhac: mở form gõ tay của cha, điền sẵn ngày + giờ (+ phòng nếu đã chọn).
+const BUOI_TEN = ['Sáng', 'Chiều', 'Tối']
+const buoiCua = (gio: string) => (gio < '12:00' ? 0 : gio < '17:00' ? 1 : 2)
+type Mau = 'xanh' | 'xnhat' | 'do' | 'xam'
+const MAU_CLS: Record<Mau, string> = {
+  xanh: 'bg-emerald-300 text-emerald-950',
+  xnhat: 'bg-emerald-100 text-emerald-800',
+  do: 'bg-rose-300 text-rose-950',
+  xam: 'bg-slate-200 text-slate-600',
+}
+type Phan = { mau: Mau; dau: string; ten: string; vi: string }
+function baPhan(t: TheLich, mon: string, khoi: string | null): [Phan, Phan, Phan] {
+  const soLan = t.nhan === 'hay' ? /đi (\d+) lần/.exec(t.ly_do ?? '')?.[1] : null
+  const em: Phan = t.nhan === 'chac' ? { mau: 'xanh', dau: '✓', ten: 'Chắc rảnh', vi: t.ly_do ?? '' }
+    : t.nhan === 'hay' ? { mau: 'xnhat', dau: soLan ? `${soLan}×` : '✓', ten: 'Hay đi giờ này', vi: t.ly_do ?? '' }
+    : t.nhan === 'ban' ? { mau: 'do', dau: '✕', ten: 'Bận', vi: t.ly_do ?? '' }
+    : { mau: 'xam', dau: '?', ten: 'Chưa biết', vi: t.ly_do || 'Chưa ai ghi lịch của em giờ này' }
+  const kh: Phan = t.loai === 'rieng' ? { mau: 'do', dau: '✕', ten: 'Không có ca khối', vi: t.khoi_ly_do ?? '' }
+    : t.khoi_ok ? { mau: 'xanh', dau: '✓', ten: 'Có ca, còn chỗ', vi: `Ca ${mon}${khoi ? ` khối ${khoi}` : ''} · ${t.nguoi ?? 'chưa có người trực'} trực · còn ${t.con}/${t.don_vi} đơn vị, em cần ${t.can}${t.ca_id ? '' : ' · ca theo Lịch khối, bấm xếp thì hệ sinh ca'}` }
+    : { mau: 'do', dau: '✕', ten: 'Ca không nhận được em', vi: t.khoi_ly_do ?? '' }
+  const ph: Phan = t.loai === 'ca'
+    ? (t.phong_ok ? { mau: 'xanh', dau: '✓', ten: t.phong ?? 'Có phòng', vi: 'Phòng của ca khối' } : { mau: 'do', dau: '✕', ten: 'Chưa có phòng', vi: 'Ca này chưa được gán phòng' })
+    : (t.phong_ok ? { mau: 'xanh', dau: '✓', ten: 'Có phòng trống', vi: `${t.phong_trong.length} phòng còn trống hẳn ít nhất ${Math.min(60, t.phut)} phút trong khung` } : { mau: 'do', dau: '✕', ten: 'Hết phòng', vi: 'Không phòng nào trống hẳn đủ lâu trong khung này' })
+  return [em, kh, ph]
+}
+const PHAN_TEN = ['Em', 'Khối', 'Phòng']
+const CO_DINH_CLS: Record<DongCoDinh['loai'], string> = {
+  hoc: 'bg-slate-200 text-slate-600',
+  ban: 'border border-dashed border-rose-300 bg-rose-50 text-rose-700',
+  da_xep: 'border border-indigo-200 bg-indigo-50 text-indigo-700',
+}
+const CO_DINH_CHU: Record<DongCoDinh['loai'], string> = { hoc: 'học', ban: 'bận ·', da_xep: 'đã xếp' }
+
 export function LichCuaEm({ hsId, mon, loai, refId, onXep, onGioKhac }: {
   hsId: string; mon: string; loai: LoaiXep; refId: string
-  onXep: (kq: KetQuaXep, ca: CaDeXuat) => void
-  onGioKhac?: (dien: { ngay: string; gio_bat_dau: string; gio_ket_thuc: string } | null) => void
+  onXep: (kq: KetQuaXep, ca: TheLich) => void
+  onGioKhac?: (dien: { ngay: string; gio_bat_dau: string; gio_ket_thuc: string; phong?: string } | null) => void
 }) {
   const [d, setD] = useState<DuLieuLichCuaEm | null>(null)
   const [loi, setLoi] = useState<string | null>(null)
   const [tin, setTin] = useState<string | null>(null)
-  const [busy, setBusy] = useState<string | null>(null)       // khoá ca đang ghi
-  const [hoiBan, setHoiBan] = useState<string | null>(null)   // ca đang mở lựa chọn "PH báo bận"
-  const [moBiLoai, setMoBiLoai] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const [chon, setChon] = useState<string | null>(null)       // khoá thẻ đang chọn — không chọn sẵn thay người
+  const [hoiBan, setHoiBan] = useState(false)
+  const [trang, setTrang] = useState(0)                       // 0 = tuần này · 1 = tuần sau
   const [moLuoi, setMoLuoi] = useState(false)
-  const [phien, setPhien] = useState(0)                       // tăng ⇒ lưới (nếu đang mở) đọc lại ở nền
+  const [phien, setPhien] = useState(0)                       // tăng ⇒ lưới lịch rảnh (nếu đang mở) đọc lại ở nền
   const song = useRef(true)
   useEffect(() => { song.current = true; return () => { song.current = false } }, [])
 
   const khoa = `${hsId}|${mon}|${loai}|${refId}`
   const khoaRef = useRef(khoa); khoaRef.current = khoa
-  // đổi em / ca đang xếp ⇒ reset rồi đọc; cùng em ⇒ napLai() đọc NỀN, giữ danh sách cũ tới khi có danh sách mới
+  // đổi em / ca đang xếp ⇒ reset rồi đọc; cùng em ⇒ napLai() đọc NỀN, giữ lịch cũ tới khi có lịch mới
   useEffect(() => {
-    setD(null); setLoi(null); setTin(null); setHoiBan(null); setBusy(null)
+    setD(null); setLoi(null); setTin(null); setHoiBan(false); setBusy(false); setChon(null); setTrang(0)
     lichCuaEm(hsId, mon, loai, refId).then((x) => { if (song.current && khoaRef.current === khoa) setD(x) }).catch((e) => { if (song.current && khoaRef.current === khoa) setLoi(loiChu(e)) })
   }, [khoa]) // eslint-disable-line
   function napLai() {
     const k = khoa
-    lichCuaEm(hsId, mon, loai, refId).then((x) => { if (song.current && khoaRef.current === k) setD(x) }).catch(() => { /* giữ danh sách cũ */ })
+    lichCuaEm(hsId, mon, loai, refId).then((x) => { if (song.current && khoaRef.current === k) setD(x) }).catch(() => { /* giữ lịch cũ */ })
   }
 
-  const kc = (c: CaDeXuat) => `${c.ca_id ?? c.lich_truc_id}|${c.ngay}|${c.gio_bat_dau}`
-  async function xep(c: CaDeXuat) {
+  const kt = (t: TheLich) => `${t.loai}|${t.ca_id ?? t.lich_truc_id ?? t.ranh_id}|${t.ngay}|${t.gio_bat_dau}`
+  const tenThe = (t: TheLich) => `${THU_NGAN[t.thu]} ${ddmmVN(t.ngay)} · ${t.gio_bat_dau}–${t.gio_ket_thuc}`
+  async function xep(t: TheLich) {
     if (busy) return
-    setBusy(kc(c)); setLoi(null); setTin(null)
+    setBusy(true); setLoi(null); setTin(null)
     try {
-      const kq = await xepTheoLich(hsId, loai, refId, c)
-      onXep(kq, c)
+      const kq = await xepTheoLich(hsId, loai, refId, t)
+      onXep(kq, t)
       if (!song.current) return
-      setTin(`Đã xếp ${thuCuaNgay(c.ngay)} ${ddmmVN(c.ngay)} · ${c.gio_bat_dau}–${c.gio_ket_thuc}${c.phong ? ` · ${c.phong}` : ''}`)
+      setTin(`Đã xếp ${tenThe(t)}${t.phong ? ` · ${t.phong}` : ''}`); setChon(null); setHoiBan(false)
       napLai()
-    } catch (e) { if (song.current) setLoi(loiChu(e)) } finally { if (song.current) setBusy(null) }
+    } catch (e) { if (song.current) setLoi(loiChu(e)) } finally { if (song.current) setBusy(false) }
   }
-  async function baoBan(c: CaDeXuat, lap: LapLich) {
+  async function baoBan(t: TheLich, lap: LapLich) {
     if (busy) return
-    setBusy(kc(c)); setLoi(null); setTin(null)
+    setBusy(true); setLoi(null); setTin(null)
     try {
-      await ghiLichRanh(hsId, { lap, thu: c.thu, ngay: c.ngay, gio_tu: c.gio_bat_dau, gio_den: c.gio_ket_thuc, kieu: 'ban', nguon: 'ph_khi_xep' })
+      await ghiLichRanh(hsId, { lap, thu: t.thu, ngay: t.ngay, gio_tu: t.gio_bat_dau, gio_den: t.gio_ket_thuc, kieu: 'ban', nguon: 'ph_khi_xep' })
       if (!song.current) return
-      setHoiBan(null); setPhien((n) => n + 1)
-      setTin(lap === 'hang_tuan' ? `Đã ghi: em bận ${THU_NGAN[c.thu]} ${c.gio_bat_dau}–${c.gio_ket_thuc} hằng tuần` : `Đã ghi: em bận ngày ${ddmmVN(c.ngay)} ${c.gio_bat_dau}–${c.gio_ket_thuc}`)
+      setHoiBan(false); setPhien((n) => n + 1)
+      setTin(lap === 'hang_tuan' ? `Đã ghi: em bận ${THU_NGAN[t.thu]} ${t.gio_bat_dau}–${t.gio_ket_thuc} hằng tuần` : `Đã ghi: em bận ngày ${ddmmVN(t.ngay)} ${t.gio_bat_dau}–${t.gio_ket_thuc}`)
       napLai()
-    } catch (e) { if (song.current) setLoi(loiChu(e)) } finally { if (song.current) setBusy(null) }
+    } catch (e) { if (song.current) setLoi(loiChu(e)) } finally { if (song.current) setBusy(false) }
   }
+
+  if (!d) return loi ? <p className="rounded-lg bg-rose-50 px-3 py-2 text-[12.5px] text-rose-700">{loi}</p> : <p className="text-[13px] text-slate-400">Đang lấy lịch của em…</p>
+
+  const tChon = chon ? d.the.find((t) => kt(t) === chon) ?? null : null
+  function chonThe(t: TheLich) {
+    setChon(kt(t)); setHoiBan(false); setTin(null); setLoi(null)
+    const i = d!.ngay.findIndex((n) => n.ngay === t.ngay)
+    if (i >= 0) setTrang(i < 7 ? 0 : 1)
+  }
+  const ngayTrang = d.ngay.slice(trang * 7, trang * 7 + 7)
+  const tenTuan = (i: number) => `${i === 0 ? 'Tuần này' : 'Tuần sau'} · ${ddmmVN(d.ngay[i * 7].ngay).slice(0, 2)}–${ddmmVN(d.ngay[i * 7 + 6].ngay)}`
+  const oCua = (ngay: string, b: number): { gio: string; the?: TheLich; cd?: DongCoDinh }[] => [
+    ...d.co_dinh.filter((c) => c.ngay === ngay && buoiCua(c.gio_tu) === b).map((c) => ({ gio: c.gio_tu, cd: c })),
+    ...d.the.filter((t) => t.ngay === ngay && buoiCua(t.gio_bat_dau) === b).map((t) => ({ gio: t.gio_bat_dau, the: t })),
+  ].sort((x, y) => x.gio.localeCompare(y.gio))
+  const dsDeXuat = d.the.filter((t) => t.de_xuat).sort((a, b) => a.hang - b.hang)
+  const dsNenGoi = d.the.filter((t) => t.nen_goi).sort((a, b) => a.hang - b.hang)
+  const dong2 = (t: TheLich) => t.loai === 'rieng' ? 'Em rảnh · không có ca khối' : `${t.phong ?? 'chưa phòng'} · ${t.khoi_ok ? `còn ${t.con}/${t.don_vi} đv` : t.khoi_ly_do}`
+  const dongDs = (t: TheLich) => (
+    <button key={kt(t)} onClick={() => chonThe(t)} className={`block w-full rounded-lg border px-2.5 py-1.5 text-left ${chon === kt(t) ? 'border-slate-700' : 'border-slate-200 hover:border-slate-400'}`}>
+      <span className="flex items-center gap-2">
+        <span className="flex-1 whitespace-nowrap text-[12.5px] font-semibold tabular-nums text-slate-800">{tenThe(t)}</span>
+        <span className="flex gap-0.5">{baPhan(t, mon, d.can.khoi).map((p, i) => <i key={i} className={`h-2 w-5 rounded-sm ${MAU_CLS[p.mau]}`} />)}</span>
+      </span>
+      <span className="block truncate text-[11.5px] text-slate-500">{dong2(t)} · {t.nhan === 'chac' ? 'chắc rảnh' : t.nhan === 'hay' ? 'hay đi' : t.di_1_lan ? 'đã đi 1 lần' : 'chưa biết'}</span>
+    </button>
+  )
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-2.5">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+        <div className="inline-flex rounded-lg bg-slate-100 p-0.5 text-[12.5px]">
+          {[0, 1].map((i) => <button key={i} onClick={() => setTrang(i)} className={`whitespace-nowrap rounded-md px-3 py-1 font-medium ${trang === i ? 'bg-white text-slate-800 shadow-sm' : 'text-slate-500'}`}>{tenTuan(i)}</button>)}
+        </div>
+        <span className="min-w-0 flex-1 text-[12px] text-slate-500">Ca khối {mon}{d.can.khoi ? ` khối ${d.can.khoi}` : ''} · em cần {d.can.don_vi} đơn vị. Mỗi thẻ là một ca, chia 3 phần Em · Khối · Phòng — bấm thẻ để xem vì sao và xếp.</span>
+        <button onClick={() => setMoLuoi((v) => !v)} className="text-[12px] font-medium text-indigo-600 hover:underline">{moLuoi ? 'Ẩn lịch rảnh' : 'Xem / sửa lịch rảnh của em'}</button>
+      </div>
       {loi && <p className="rounded-lg bg-rose-50 px-3 py-2 text-[12.5px] text-rose-700">{loi}</p>}
       {tin && <p className="rounded-lg bg-emerald-50 px-3 py-2 text-[12.5px] font-medium text-emerald-700">✓ {tin}</p>}
-      {!d ? (!loi && <p className="text-[13px] text-slate-400">Đang lấy lịch của em…</p>) : (
-        <>
-          <p className="text-[12px] text-slate-500">
-            Ca khối {mon}{d.can.khoi ? ` · khối ${d.can.khoi}` : ''} trong 14 ngày tới còn chỗ cho em (em cần {d.can.don_vi} đơn vị). Gọi phụ huynh, đồng ý ca nào thì bấm xếp ca đó.
-          </p>
-          {d.ca.length === 0 ? (
-            <p className="rounded-lg border border-dashed border-slate-300 px-3 py-3 text-[13px] text-slate-500">
-              Không có ca khối nào vừa em trong 14 ngày tới{d.het_cho > 0 ? ` (${d.het_cho} ca đã hết chỗ / không đủ đơn vị)` : ''}{d.bi_loai.length > 0 ? ` · ${d.bi_loai.length} ca em bận` : ''}.
+
+      <div className="grid items-start gap-3 lg:grid-cols-[minmax(0,1fr)_300px]">
+        {/* THỜI KHOÁ BIỂU — mỗi cột một ngày */}
+        <div className="min-w-0">
+          <div className="overflow-x-auto">
+            <div className="grid min-w-[720px] grid-cols-[34px_repeat(7,minmax(0,1fr))] gap-px overflow-hidden rounded-xl border border-slate-200 bg-slate-200">
+              <div className="bg-slate-50" />
+              {ngayTrang.map((n) => (
+                <div key={n.ngay} className={`px-1 py-1.5 text-center text-[12px] font-semibold ${n.hom_nay ? 'bg-indigo-50 text-indigo-700' : n.qua ? 'bg-slate-50 text-slate-400' : 'bg-white text-slate-700'}`}>
+                  {THU_NGAN[n.thu]}{n.hom_nay ? ' · hôm nay' : ''}<div className="text-[11px] font-normal opacity-70">{ddmmVN(n.ngay)}</div>
+                </div>
+              ))}
+              {BUOI_TEN.map((ten, b) => [
+                <div key={ten} className="flex items-center justify-center bg-slate-50 text-[10.5px] font-semibold uppercase tracking-wide text-slate-400 [writing-mode:vertical-rl] rotate-180">{ten}</div>,
+                ...ngayTrang.map((n) => (
+                  <div key={`${ten}|${n.ngay}`} className={`min-h-[70px] px-1 pb-0.5 pt-1.5 ${n.qua ? 'bg-slate-50' : 'bg-white'}`}>
+                    {oCua(n.ngay, b).map((o, i) => o.cd ? (
+                      <div key={i} title={`${o.cd.gio_tu}–${o.cd.gio_den} ${CO_DINH_CHU[o.cd.loai]} ${o.cd.chu}`} className={`mb-1.5 rounded-md px-1.5 py-0.5 text-[10.5px] leading-snug ${CO_DINH_CLS[o.cd.loai]}`}>
+                        <span className="font-semibold tabular-nums">{o.cd.gio_tu}–{o.cd.gio_den}</span> {CO_DINH_CHU[o.cd.loai]} {o.cd.chu}
+                      </div>
+                    ) : o.the ? (
+                      <button key={i} onClick={() => chonThe(o.the!)}
+                        className={`mb-1.5 block w-full rounded-lg border bg-white px-1.5 py-1 text-left ${chon === kt(o.the) ? 'border-slate-800 ring-1 ring-slate-800' : o.the.de_xuat ? 'border-indigo-500 ring-1 ring-indigo-500' : 'border-slate-200 hover:border-slate-400'}`}>
+                        <span className="flex items-center justify-between whitespace-nowrap text-[11.5px] font-semibold tabular-nums text-slate-800">{o.the.gio_bat_dau}–{o.the.gio_ket_thuc}{o.the.de_xuat && <span className="text-[11px] text-indigo-600">★</span>}</span>
+                        <span className="my-1 grid grid-cols-3 gap-0.5 overflow-hidden rounded-md">
+                          {baPhan(o.the, mon, d.can.khoi).map((p, j) => (
+                            <span key={j} title={`${PHAN_TEN[j]}: ${p.ten}${p.vi ? ` — ${p.vi}` : ''}`} className={`overflow-hidden whitespace-nowrap py-0.5 text-center text-[9.5px] leading-tight ${MAU_CLS[p.mau]}`}>{PHAN_TEN[j]}<b className="block text-[11.5px] font-semibold">{p.dau}</b></span>
+                          ))}
+                        </span>
+                        <span className="block truncate text-[10.5px] text-slate-500">{dong2(o.the)}</span>
+                      </button>
+                    ) : null)}
+                  </div>
+                )),
+              ])}
+            </div>
+          </div>
+          <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-slate-500">
+            <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-emerald-300 align-middle" />Được</span>
+            <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-emerald-100 align-middle" />Em hay đi giờ này (chưa ai xác nhận)</span>
+            <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-slate-200 align-middle" />Chưa biết — gọi hỏi phụ huynh</span>
+            <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-rose-300 align-middle" />Không được</span>
+            <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-slate-400 align-middle" />Em học trên lớp</span>
+            <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm border border-dashed border-rose-300 bg-rose-50 align-middle" />Em bận (đã ghi)</span>
+            <span>★ viền tím = hệ đề xuất</span>
+          </div>
+          {d.the.length === 0 && (
+            <p className="mt-2 rounded-lg border border-dashed border-slate-300 px-3 py-2.5 text-[12.5px] text-slate-500">
+              Từ hôm nay đến hết tuần sau không có ca khối {mon}{d.can.khoi ? ` khối ${d.can.khoi}` : ''} nào, và em chưa có khung rảnh nào trong sổ.
               {onGioKhac && <> Xếp bằng <button onClick={() => onGioKhac(null)} className="font-semibold text-indigo-600 hover:underline">Giờ khác…</button></>}
             </p>
-          ) : (
-            <ul className="space-y-1.5">
-              {d.ca.map((c) => {
-                const k = kc(c), dang = busy === k
-                return (
-                  <li key={k} className="rounded-xl border border-slate-200 px-3 py-2">
-                    {/* dòng 1: nhãn + ngày giờ + hai nút · dòng 2: phòng · người · chỗ còn · vì sao có nhãn này */}
-                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
-                      <span className={`whitespace-nowrap rounded-full border px-2 py-px text-[11px] font-semibold ${NHAN_CLS[c.nhan]}`}>{NHAN_TEN[c.nhan]}</span>
-                      <span className="flex-1 whitespace-nowrap text-[13.5px] font-semibold tabular-nums text-slate-800">{THU_NGAN[c.thu]} {ddmmVN(c.ngay)} · {c.gio_bat_dau}–{c.gio_ket_thuc}</span>
-                      <button disabled={!!busy} onClick={() => xep(c)} className={NUT_CHINH}>{dang ? 'Đang xếp…' : 'PH đồng ý — Xếp'}</button>
-                      <button disabled={!!busy} onClick={() => setHoiBan(hoiBan === k ? null : k)} className={NUT}>PH báo bận ▾</button>
-                    </div>
-                    <div className="mt-1 text-[12px] text-slate-500">
-                      {c.phong ?? 'chưa có phòng'} · {c.nguoi ?? 'chưa có người trực'} · còn {c.con}/{c.don_vi} đơn vị
-                      {c.ly_do ? <span className="text-slate-400"> · {c.ly_do}</span> : null}
-                      {!c.ca_id && <span className="text-slate-400" title="Ngày này chưa sinh ca — lấy từ Lịch khối. Bấm xếp thì hệ sinh ca rồi xếp."> · ca theo Lịch khối</span>}
-                    </div>
-                    {hoiBan === k && (
-                      <div className="mt-2 flex flex-wrap items-center gap-1.5 rounded-lg bg-slate-50 px-2.5 py-2 text-[12px] text-slate-600">
-                        <span>Em bận thế nào?</span>
-                        <button disabled={!!busy} onClick={() => baoBan(c, 'hang_tuan')} className={NUT}>{THU_NGAN[c.thu]} {c.gio_bat_dau}–{c.gio_ket_thuc} <b>hằng tuần</b></button>
-                        <button disabled={!!busy} onClick={() => baoBan(c, 'mot_ngay')} className={NUT}>Chỉ ngày <b>{ddmmVN(c.ngay)}</b></button>
-                        <button onClick={() => setHoiBan(null)} className="px-1.5 text-slate-400 hover:text-slate-600">Thôi</button>
-                      </div>
-                    )}
-                  </li>
-                )
-              })}
-            </ul>
           )}
+        </div>
 
-          {d.khung_ranh.length > 0 && onGioKhac && (
-            <div className="rounded-xl bg-emerald-50/60 px-3 py-2">
-              <div className="mb-1 text-[11.5px] font-semibold text-emerald-800">Em rảnh nhưng chưa có ca khối nào trong khung</div>
-              <ul className="space-y-1">
-                {d.khung_ranh.map((r) => (
-                  <li key={`${r.id}|${r.ngay}`} className="flex flex-wrap items-center gap-2 text-[12.5px] text-slate-700">
-                    <span className="tabular-nums">{thuCuaNgay(r.ngay)} {ddmmVN(r.ngay)} · {r.gio_tu}–{r.gio_den}</span>
-                    <span className="text-[11.5px] text-slate-400">{NGUON_TEN[r.nguon]}{r.ghi_chu ? ` — ${r.ghi_chu}` : ''}</span>
-                    <button onClick={() => onGioKhac({ ngay: r.ngay, gio_bat_dau: r.gio_tu, gio_ket_thuc: r.gio_den })} className={`${NUT} ml-auto`}>Xếp lịch riêng…</button>
-                  </li>
-                ))}
-              </ul>
+        {/* CỘT PHẢI — ca đang chọn · hệ đề xuất · nên gọi hỏi */}
+        <div className="space-y-2.5">
+          <div className="rounded-xl border border-slate-200 px-3 py-2.5">
+            {!tChon ? (
+              <>
+                <div className="text-[13px] font-semibold text-slate-800">Ca đang chọn</div>
+                <p className="mt-1 text-[12.5px] text-slate-400">Bấm một ca trên lịch, hoặc một đề xuất bên dưới, để xem vì sao và xếp.</p>
+              </>
+            ) : (() => {
+              const t = tChon, ph = baPhan(t, mon, d.can.khoi)
+              return (
+                <>
+                  <div className="text-[13px] font-semibold tabular-nums text-slate-800">{tenThe(t)}{t.de_xuat && <span className="ml-1.5 text-[11.5px] font-normal text-indigo-600">★ hệ đề xuất</span>}</div>
+                  <div className="mb-2.5 mt-2 grid grid-cols-[50px_minmax(0,1fr)] gap-x-2 gap-y-1.5 text-[12.5px]">
+                    {ph.map((p, i) => [
+                      <span key={`n${i}`} className={`self-start rounded-md py-0.5 text-center text-[11px] font-semibold ${MAU_CLS[p.mau]}`}>{PHAN_TEN[i]}</span>,
+                      <span key={`t${i}`} className="min-w-0 text-slate-700">{p.ten}{p.vi && <span className="block text-[11.5px] text-slate-400">{p.vi}</span>}</span>,
+                    ])}
+                  </div>
+                  {t.nhan === 'ban' ? (
+                    <p className="rounded-lg bg-rose-50 px-2.5 py-1.5 text-[12.5px] text-rose-700">Em bận giờ này — không xếp được. Lịch của em đã đổi thì sửa ở "Xem / sửa lịch rảnh của em".</p>
+                  ) : t.loai === 'ca' && !t.khoi_ok ? (
+                    <p className="rounded-lg bg-rose-50 px-2.5 py-1.5 text-[12.5px] text-rose-700">Ca này không nhận được em ({t.khoi_ly_do}) — chọn ca khác.</p>
+                  ) : t.loai === 'rieng' ? (
+                    <>
+                      <p className="mb-2 rounded-lg bg-amber-50 px-2.5 py-1.5 text-[12.5px] text-amber-700">
+                        {t.phong_ok ? 'Không có ca khối giờ này ⇒ xếp lịch riêng. Phụ huynh đồng ý thì bấm phòng muốn dùng, form xếp mở sẵn ngày, giờ, phòng.' : 'Em rảnh nhưng không có ca khối và không phòng nào trống hẳn — nên chọn khung khác.'}
+                      </p>
+                      {onGioKhac && (
+                        <div className="flex flex-wrap gap-1.5">
+                          {t.phong_trong.map((p) => (
+                            <button key={p.phong} disabled={busy} onClick={() => onGioKhac({ ngay: t.ngay, gio_bat_dau: p.tu, gio_ket_thuc: p.den, phong: p.phong })} className={NUT}><b>{p.phong}</b> · {p.tu}–{p.den}</button>
+                          ))}
+                          <button disabled={busy} onClick={() => onGioKhac({ ngay: t.ngay, gio_bat_dau: t.gio_bat_dau, gio_ket_thuc: t.gio_ket_thuc })} className={NUT}>{t.phong_ok ? 'Chọn phòng sau…' : 'Vẫn mở form xếp riêng…'}</button>
+                          <button disabled={busy} onClick={() => setHoiBan((v) => !v)} className={NUT}>PH báo bận ▾</button>
+                        </div>
+                      )}
+                    </>
+                  ) : (
+                    <>
+                      {!t.phong_ok && <p className="mb-2 rounded-lg bg-amber-50 px-2.5 py-1.5 text-[12.5px] text-amber-700">Ca chưa có phòng — vẫn xếp được, phải gán phòng cho ca ở Lịch khối trước giờ học.</p>}
+                      {t.nhan === 'chua' && <p className="mb-2 rounded-lg bg-amber-50 px-2.5 py-1.5 text-[12.5px] text-amber-700">Chưa biết em có rảnh không — gọi phụ huynh hỏi rồi bấm.</p>}
+                      <div className="flex flex-wrap gap-1.5">
+                        <button disabled={busy} onClick={() => xep(t)} className={NUT_CHINH}>{busy ? 'Đang ghi…' : 'PH đồng ý — Xếp'}</button>
+                        <button disabled={busy} onClick={() => setHoiBan((v) => !v)} className={NUT}>PH báo bận ▾</button>
+                      </div>
+                    </>
+                  )}
+                  {hoiBan && t.nhan !== 'ban' && (
+                    <div className="mt-2 flex flex-wrap items-center gap-1.5 rounded-lg bg-slate-50 px-2.5 py-2 text-[12px] text-slate-600">
+                      <span className="w-full">Em bận thế nào?</span>
+                      <button disabled={busy} onClick={() => baoBan(t, 'hang_tuan')} className={NUT}>{THU_NGAN[t.thu]} {t.gio_bat_dau}–{t.gio_ket_thuc} <b>hằng tuần</b></button>
+                      <button disabled={busy} onClick={() => baoBan(t, 'mot_ngay')} className={NUT}>Chỉ ngày <b>{ddmmVN(t.ngay)}</b></button>
+                      <button onClick={() => setHoiBan(false)} className="px-1.5 text-slate-400 hover:text-slate-600">Thôi</button>
+                    </div>
+                  )}
+                </>
+              )
+            })()}
+          </div>
+
+          <div className="rounded-xl border border-slate-200 px-3 py-2.5">
+            <div className="mb-1.5 text-[13px] font-semibold text-slate-800">★ Hệ đề xuất <span className="text-[11.5px] font-normal text-slate-400">cả 3 đều xanh · đến hết tuần sau</span></div>
+            {dsDeXuat.length === 0
+              ? <p className="text-[12.5px] text-slate-400">Chưa có ca nào đủ 3 xanh{dsNenGoi.length > 0 ? ' — xem các ca nên gọi hỏi bên dưới.' : '.'}</p>
+              : <div className="space-y-1.5">{dsDeXuat.slice(0, 6).map(dongDs)}{dsDeXuat.length > 6 && <p className="text-[11.5px] text-slate-400">… và {dsDeXuat.length - 6} ca nữa trên lịch (thẻ viền tím).</p>}</div>}
+          </div>
+
+          {dsNenGoi.length > 0 && (
+            <div className="rounded-xl border border-slate-200 px-3 py-2.5">
+              <div className="mb-1.5 text-[13px] font-semibold text-slate-800">Nên gọi hỏi phụ huynh <span className="text-[11.5px] font-normal text-slate-400">Khối + Phòng xanh, Em chưa biết</span></div>
+              <div className="space-y-1.5">{dsNenGoi.slice(0, 5).map(dongDs)}{dsNenGoi.length > 5 && <p className="text-[11.5px] text-slate-400">… và {dsNenGoi.length - 5} ca nữa trên lịch (phần Em màu xám).</p>}</div>
             </div>
           )}
+        </div>
+      </div>
 
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px]">
-            {d.bi_loai.length > 0 && <button onClick={() => setMoBiLoai((v) => !v)} className="text-slate-500 hover:text-slate-700">{moBiLoai ? '▾' : '▸'} {d.bi_loai.length} ca không đề xuất vì em bận</button>}
-            {d.ca.length > 0 && d.het_cho > 0 && <span className="text-slate-400">{d.het_cho} ca khác đã hết chỗ / không đủ đơn vị</span>}
-            <button onClick={() => setMoLuoi((v) => !v)} className="ml-auto font-medium text-indigo-600 hover:underline">{moLuoi ? 'Ẩn lịch rảnh' : 'Xem / sửa lịch rảnh của em'}</button>
-          </div>
-          {moBiLoai && (
-            <ul className="space-y-0.5 rounded-lg bg-slate-50 px-3 py-2 text-[12px] text-slate-500">
-              {d.bi_loai.map((b) => <li key={`${b.ngay}|${b.gio_bat_dau}`}><span className="tabular-nums text-slate-600">⛔ {thuCuaNgay(b.ngay)} {ddmmVN(b.ngay)} · {b.gio_bat_dau}–{b.gio_ket_thuc}</span>{b.ly_do ? ` — ${b.ly_do}` : ''}</li>)}
-            </ul>
-          )}
-          {moLuoi && <div className="rounded-xl border border-slate-200 p-3"><LichRanhHS hsId={hsId} phien={phien} onDoi={napLai} /></div>}
-        </>
-      )}
+      {moLuoi && <div className="rounded-xl border border-slate-200 p-3"><LichRanhHS hsId={hsId} phien={phien} onDoi={napLai} /></div>}
     </div>
   )
 }

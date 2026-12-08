@@ -8,19 +8,26 @@ export type LapLich = 'hang_tuan' | 'mot_ngay'
 export type KieuLich = 'ranh' | 'ban'
 export type NguonLich = 'phu_huynh' | 'hoc_sinh' | 'nhan_su' | 'ph_khi_xep'
 
-// Một ca khối đề xuất cho em. ca_id = null ⇒ ca DỰ KIẾN (chiếu từ Lịch khối, ngày chưa sinh ca) — xếp thì DB sinh ca trước.
-export type CaDeXuat = {
-  ca_id: string | null; lich_truc_id: string | null; ngay: string; thu: number
-  gio_bat_dau: string; gio_ket_thuc: string; phut: number; phong: string | null; nguoi: string | null
-  don_vi: number; con: number; can: number; nhan: Exclude<NhanRanh, 'ban'>; ly_do: string | null
+// Thời khoá biểu của em trong popup xếp (spec §3.8.11, mig 202612082041). Mỗi THẺ có ba phần Em · Khối · Phòng — màu, đề xuất, thứ tự: DB tính.
+//   loai 'ca'    = ca khối đúng môn + khối của em (ca_id = null ⇒ ca DỰ KIẾN chiếu từ Lịch khối — xếp thì DB sinh ca trước)
+//   loai 'rieng' = khung em ghi RẢNH mà Lịch khối không có ca nào vừa em nằm trong ⇒ xếp lịch riêng (form gõ tay, điền sẵn)
+export type PhongTrong = { phong: string; tu: string; den: string }
+export type TheLich = {
+  loai: 'ca' | 'rieng'; ca_id: string | null; lich_truc_id: string | null; ranh_id: string | null
+  ngay: string; thu: number; gio_bat_dau: string; gio_ket_thuc: string; phut: number
+  phong: string | null; nguoi: string | null; don_vi: number | null; con: number | null; can: number | null
+  nhan: NhanRanh; ly_do: string | null; di_1_lan: boolean          // phần Em
+  khoi_ok: boolean; khoi_ly_do: string | null                       // phần Khối
+  phong_ok: boolean; phong_trong: PhongTrong[]                      // phần Phòng (phong_trong chỉ có ở thẻ 'rieng')
+  de_xuat: boolean; nen_goi: boolean; hang: number
 }
-export type CaBiLoai = { ngay: string; thu: number; gio_bat_dau: string; gio_ket_thuc: string; ly_do: string | null }
-// Khung em RẢNH (sổ) trong 14 ngày tới mà không có ca khối nào nằm trong ⇒ lối "Xếp lịch riêng…" (form cũ, điền sẵn ngày + giờ).
-export type KhungRanh = { id: string; lap: LapLich; thu: number; ngay: string; gio_tu: string; gio_den: string; nguon: NguonLich; ghi_chu: string; nguoi: string | null; tao_at: string }
+// Lịch cố định của em chiếu lên từng ngày: lớp đang học · buổi đã xếp · khung bận đã ghi.
+export type DongCoDinh = { ngay: string; gio_tu: string; gio_den: string; loai: 'hoc' | 'da_xep' | 'ban'; chu: string }
+export type NgayLich = { ngay: string; thu: number; qua: boolean; hom_nay: boolean }
 export type LichCuaEm = {
   can: { don_vi: number; trong_so: number; khoi: string | null }
-  tu: string; den: string
-  ca: CaDeXuat[]; bi_loai: CaBiLoai[]; het_cho: number; khung_ranh: KhungRanh[]
+  tu: string; den: string; hom_nay: string
+  ngay: NgayLich[]; the: TheLich[]; co_dinh: DongCoDinh[]
 }
 export type KetQuaXep = { buoi_hoc_id: string; bhh_id: string; don_vi: number; nguoi_day_tg: string | null; ca_id: string }
 
@@ -52,7 +59,7 @@ export async function lichCuaEm(hsId: string, mon: string, loai: LoaiXep, refId:
   return data as LichCuaEm
 }
 // Xếp em vào một ca đề xuất — đi đúng đường ghi của Lịch phòng (fn_ca_bo_tro_xep); ca dự kiến thì DB sinh ca của ngày đó trước.
-export async function xepTheoLich(hsId: string, loai: LoaiXep, refId: string, ca: Pick<CaDeXuat, 'ca_id' | 'lich_truc_id' | 'ngay'>): Promise<KetQuaXep> {
+export async function xepTheoLich(hsId: string, loai: LoaiXep, refId: string, ca: Pick<TheLich, 'ca_id' | 'lich_truc_id' | 'ngay'>): Promise<KetQuaXep> {
   const { data, error } = await supabase.rpc('fn_hs_lich_xep', { p_hs: hsId, p_loai: loai, p_ref: refId, p_ca: ca.ca_id, p_lich_truc: ca.ca_id ? null : ca.lich_truc_id, p_ngay: ca.ca_id ? null : ca.ngay })
   if (error) throw error
   return data as KetQuaXep

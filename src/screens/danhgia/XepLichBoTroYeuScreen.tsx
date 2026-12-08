@@ -463,7 +463,7 @@ function XepModal({ c, mucLv, onDong, onDoi }: { c: CaseChoXep; mucLv: number; o
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4" onClick={onDong}>
-      <div className="max-h-[85vh] w-[680px] max-w-full overflow-auto rounded-2xl bg-white p-6 shadow-2xl" onClick={(e) => e.stopPropagation()}>
+      <div className={`max-h-[85vh] ${!daXepLich && !muc1 && !suaId && cheDo === 'lich' ? 'w-[1340px]' : 'w-[680px]'} max-w-full overflow-auto rounded-2xl bg-white p-6 shadow-2xl`} onClick={(e) => e.stopPropagation()}>
         <div className="mb-1 flex items-start justify-between">
           <h3 className="text-[16px] font-bold text-slate-800">{c.ho_ten} · {c.mon}{c.khoi ? ` · Khối ${c.khoi}` : ''}</h3>
           <button onClick={onDong} className="text-slate-400 hover:text-slate-600">✕</button>
@@ -532,7 +532,7 @@ function XepModal({ c, mucLv, onDong, onDoi }: { c: CaseChoXep; mucLv: number; o
                 setDaXepLich(`Đã xếp ${thuCuaNgay(ca.ngay)} ${ddmmVN(ca.ngay)} · ${ca.gio_bat_dau}–${ca.gio_ket_thuc}${ca.phong ? ` · ${ca.phong}` : ''}${ca.nguoi ? ` · ${ca.nguoi}` : ''}`)
                 listBuoiCuaCase(c.id).then(setBuois).catch(() => {})
               }}
-              onGioKhac={(d) => { if (d) { setTrucKey(NGAY_KHAC); setSlotKey(NGAY_KHAC); setNgay(d.ngay); setGio(d.gio_bat_dau); setGioKt(d.gio_ket_thuc) } setCheDo('tay') }} />
+              onGioKhac={(d) => { if (d) { setTrucKey(NGAY_KHAC); setSlotKey(NGAY_KHAC); setNgay(d.ngay); setGio(d.gio_bat_dau); setGioKt(d.gio_ket_thuc); if (d.phong) setPhong(d.phong) } setCheDo('tay') }} />
             <div className="mt-3 flex justify-end"><button onClick={onDong} className="rounded-lg border border-slate-200 px-3 py-1.5 text-[13px] text-slate-600 hover:bg-slate-50">Đóng</button></div>
           </div>
         ) : (

@@ -554,7 +554,7 @@ function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () =>
     } catch (e: any) { alert(e.message ?? String(e)); setBusy(false) }
   }
   return (
-    <Modal title="Xếp lịch đợt đuổi" onClose={dong} maxW="max-w-[760px]">
+    <Modal title="Xếp lịch đợt đuổi" onClose={dong} maxW={mode === 'lich' ? 'max-w-[1340px]' : 'max-w-[760px]'}>
       <div className="mb-4 flex flex-wrap gap-2.5">
         <div className="min-w-[160px] flex-1 rounded-xl bg-slate-50 px-3.5 py-2.5"><div className="text-[12px] font-medium uppercase tracking-wide text-slate-400">Học sinh</div><div className="text-[16px] font-semibold text-slate-800">{tenNganHS(item.ho_ten)}</div>{item.ma_hs && <div className="font-mono text-[12px] text-slate-400">{item.ma_hs}</div>}</div>
         <div className="min-w-[120px] rounded-xl bg-slate-50 px-3.5 py-2.5"><div className="text-[12px] font-medium uppercase tracking-wide text-slate-400">Lớp đuổi · Môn</div><div className="text-[16px] font-semibold text-slate-700">{item.lop}</div><div className="text-[12px] text-slate-400">{item.mon}</div></div>
@@ -568,10 +568,10 @@ function XepDuoiModal({ item, onClose, onDone }: { item: DotDuoi; onClose: () =>
         <button onClick={() => setMode('moi')} className={`rounded-md px-3 py-1 font-medium ${mode === 'moi' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>Giờ khác…</button>
       </div>
       {mode === 'lich' ? (
-        <div className="max-h-[38vh] overflow-auto pr-1">{/* modal này không tự cuộn ⇒ khối đề xuất cuộn trong khung của nó */}
+        <div className="max-h-[46vh] overflow-auto pr-1">{/* modal này không tự cuộn ⇒ thời khoá biểu cuộn trong khung của nó */}
           {soVuaXep > 0 && <p className="mb-2 text-[12px] text-slate-500">Lượt này đã xếp {soVuaXep} buổi{item.so_buoi_du_kien != null ? ` — đợt còn thiếu ${Math.max(0, item.so_buoi_du_kien - item.daXep - soVuaXep)} buổi` : ''}. Xếp tiếp hoặc bấm Xong.</p>}
           <LichCuaEm hsId={item.hoc_sinh_id} mon={item.mon} loai="duoi" refId={item.caseId} onXep={() => setSoVuaXep((n) => n + 1)}
-            onGioKhac={(d) => { if (d) setRows((rs) => rs.map((r, j) => (j === 0 ? { ...r, ngay: d.ngay, gio: d.gio_bat_dau, gioKetThuc: d.gio_ket_thuc } : r))); setMode('moi') }} />
+            onGioKhac={(d) => { if (d) setRows((rs) => rs.map((r, j) => (j === 0 ? { ...r, ngay: d.ngay, gio: d.gio_bat_dau, gioKetThuc: d.gio_ket_thuc, phong: d.phong ?? r.phong } : r))); setMode('moi') }} />
         </div>
       ) : mode === 'moi' ? (
         <div className="space-y-3">
