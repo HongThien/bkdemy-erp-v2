@@ -854,9 +854,9 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 
 - **Không popup — mỗi thẻ câu chia HAI NỬA (Thùy 08/12, sửa mockup bản 2; khoảng 60 / 40, màn hẹp thì xếp chồng):**
   - **Nửa trái = XEM câu như bản in:** đề + hình + phương án trình bày như tờ đề (chữ to, "Câu N." liền dòng đề; bài Hình nhiều ý = lời dẫn + hình + các ý a, b, c trong cùng một tờ); ngay dưới là **đáp án** (luôn hiện, phương án đúng được khoanh) và nút **Lời giải chi tiết** ẩn / hiện từng câu (mặc định ẩn). Dải tình trạng đầu màn có công tắc **"Hiện mọi lời giải"** cho cả đề.
-  - **Nửa phải = bảng DUYỆT, xếp dọc:** ① Dạng bài · ② Vào kho nào · ③ Nhãn · nút Duyệt; bảng bám theo màn khi cuộn câu dài.
+  - **Nửa phải = bảng DUYỆT gọn HAI DÒNG (Thùy 08/12, bản 3 — tốn ít chiều cao nhất):** dòng 1 = tên dạng Claude đề xuất (mỗi dạng một dòng chữ, nhánh bản đồ + lý do xem khi rê chuột; phân vân 2 dạng thì hai dòng) + nút **Dạng khác…**; dòng 2 = kho đích và nhãn đi liền một hàng — `🏫 Lớp · Giảng | Luyện` · `📚 Bài tập` · `🎯 Test` rồi `⭐ Standard` và các nhãn khác (kho trên lớp chọn luôn vai trong MỘT lần bấm, không mở thêm dòng vai); nút **✓ Duyệt** nằm bên phải, cao bằng hai dòng. Không tiêu đề ①②③, không dòng nhắc (lý do nút còn khoá hiện khi rê chuột). Bảng bám theo màn khi cuộn câu dài; hẹp quá thì nhãn tự xuống dòng.
   - *Vì sao:* duyệt là việc lặp hàng chục câu một đề; người duyệt phải đọc được câu + đáp án rồi mới chọn, popup = thêm 2 lần bấm mỗi câu và che mất đề. Popup duy nhất còn lại là hộp "Chọn dạng khác" sẵn có (`ChonDangMoi`). Dòng "🖨 Bản in" thu về một nút 🖨 trên đầu thẻ (đề thi không cần đặt dòng nữa). Sửa nội dung câu vẫn qua nút ✎ như cũ — nửa trái chỉ để xem.
-- **Duyệt xong: vá đúng thẻ đó** (nửa phải chuyển thành ô xanh "✓ Đã vào Kho …" kèm dạng · nhãn · người duyệt), người đứng nguyên chỗ, làm câu kế (CLAUDE §2 "sau mutation không reload"). Đầu màn có bộ đếm **"Đã vào kho n / tổng"** + ô lọc **"Chỉ câu chưa vào kho"**.
+- **Duyệt xong: vá đúng thẻ đó** (nửa phải chuyển thành ô xanh hai dòng: "✓ Đã vào Kho …" + nhãn + nút ⇄ Kho · ✎ Dạng · ⭐ Nhãn / dạng · người duyệt), người đứng nguyên chỗ, làm câu kế (CLAUDE §2 "sau mutation không reload"). Đầu màn có bộ đếm **"Đã vào kho n / tổng"** + ô lọc **"Chỉ câu chưa vào kho"**.
 - **"Vào kho" ở DB nghĩa là gì — theo kho đích** (một RPC, một giao dịch):
 
   | Kho đích | Ghi gì | Mã câu |

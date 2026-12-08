@@ -83459,3 +83459,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **DC7-04 (ALPHA School, scan 4 trang, 38 câu):** soạn 2 khúc (Sonnet) + Opus soát mù ĐẠT cả hai; cổng ✔; 9 câu `Chưa chắc` (kiến thức kì II). Điểm cho người duyệt: Đề 2 Câu 6 (đề sai: đáp số 110° mà phương án in 80/90/100/180 ⇒ chuyển tự luận); Đề 2 Câu 1 (thêm điều kiện a,b nguyên, b≠0); Đề 2 Câu 15 (dấu ";" đọc hai cách cùng nghiệm); Đề 2 Câu 8 (chú giải "Galo" ≠ phương án "Gato"); Đề 1 Câu 14c (NDB03725 mức vừa — sổ NCD00151 C#16 chờ Thùy).
 - **Giới hạn ERP:** một câu chỉ giữ MỘT `anh_dap_an` (ghi.mjs) ⇒ 16 câu Hình nhiều ý có 2–4 hình giải mà ERP chỉ giữ hình đầu; muốn giữ phải tách bài–ý lúc ghi hoặc sửa ghi.mjs — chờ Thùy.
 - THCS Tây Mỗ: ảnh Thùy gửi giữa lượt không lưu thành tệp — cần gửi lại. Chưa ghi DB, chưa đụng LV ngoài repo (img/tam của DC7-03/04 nằm ở bk-kho-lam-viec).
+
+## 08/12 (chiều) — Mockup duyệt vào kho bản 3: bảng duyệt hai dòng
+- **Thùy:** bảng duyệt bên phải tốn chiều cao — dòng 1 tên dạng + nút chọn dạng khác, dòng 2 kho + Standard + nhãn khác đi liền. **Sửa:** bỏ tiêu đề ①②③ và dòng nhắc; dạng thu về một dòng chữ (nhánh bản đồ + lý do xem khi rê chuột); vai Giảng / Luyện gộp vào nút kho trên lớp (một lần bấm, không mở thêm dòng); nút Duyệt sang cột phải cao bằng hai dòng; ô xanh sau duyệt cũng hai dòng. Ở 1500 px đúng hai dòng, 1280 px nhãn xuống thêm một dòng.
+- Sửa `mockups/duyet-vao-kho-tu-de-thi.html`, `spec-kho-cau-hoi.md` §18.2. Chưa build.
