@@ -185,7 +185,7 @@ try {
   if (moi.length) {
     const cauList = moi.map(({ c, cau }) => ({ ...cau, khoi: c.khoi, nguon: 'le', giai_method: 'claude_code', ai_model: MODEL_LAM, ten_de_goc: `${SACH} · ${c.ma_nguon}` }))
     const { maCauList, trung, bdm } = await insertCauBatch({ client: db, subject: 'dai', cauList })
-    if (bdm?.khoi?.length) console.log(`  bản đồ mới (khối ${bdm.khoi.join(',')}): đề xuất dạng bài ${bdm.de_xuat} · gán ${bdm.gan}`)
+    if (bdm?.khoi?.length) console.log(`  bản đồ mới (khối ${bdm.khoi.join(',')}): đề xuất dạng bài ${bdm.de_xuat} · gán ${bdm.gan}${bdm.ds_de_xuat ? ` · đề xuất chủ đề câu Đúng/Sai ${bdm.ds_de_xuat} (chờ người duyệt)` : ''}`)
     const laTrung = new Set(trung.map((t) => t.idx))
     for (let i = 0; i < moi.length; i++) {
       const { c, kq } = moi[i]

@@ -57,7 +57,7 @@ Kiểm bảng chạy thử: số câu theo khuôn, tổng điểm, câu trùng t
 
 ## Bước 4 — Kiểm trên ERP rồi báo
 
-Mở Kho đề thi, tìm tên đề: đủ câu, công thức render, hình hiện, bảng duyệt bên phải mỗi câu có đề xuất dạng. Báo: tên đề · số câu theo kho · số câu CHỜ DUYỆT (đề xuất một dạng / hai dạng / để trống · câu có cờ) · số câu Đúng/Sai bị tự duyệt lúc ghi (code còn lệch, spec §C10 #23) · `tai_lieu.id`.
+Mở Kho đề thi, tìm tên đề: đủ câu, công thức render, hình hiện, bảng duyệt bên phải mỗi câu có đề xuất dạng. Báo: tên đề · số câu theo kho · số câu CHỜ DUYỆT (đề xuất một dạng / hai dạng / để trống · câu có cờ) · số câu Đúng/Sai có đề xuất chủ đề (cũng chờ duyệt — script không còn ghi thẳng kho Đúng/Sai) · `tai_lieu.id`.
 Việc của lệnh xong ở đây — đưa câu vào kho là việc của người duyệt trên màn đề.
 
 ## Khuôn `de.json` (khi phải tự dựng)
@@ -69,7 +69,8 @@ Việc của lệnh xong ở đây — đưa câu vào kho là việc của ngư
            menh_de:[{chu, noi_dung, dap_an:"D"|"S", loi_giai}]|null, loi_giai,
            anh:[…], anh_giai:[…], kho:"dai"|"hgt"|"hinh_hoc", canh_bao:[…],
            dang_bai:"NDB…"|null, dang_bai_chac:"cao"|"vua", dang_bai_ly_do, dang_bai_chot?,   // câu thường (bản đồ mới)
-           chu_de:"NCD…"|null }] }                                                           // câu Đúng/Sai
+           dang_bai_2:"NDB…", dang_bai_ly_do_2:"…",                                          // tuỳ chọn — phân vân hai dạng (chỉ khi dang_bai_chac = "vua")
+           chu_de:"NCD…"|null, chu_de_chac:"cao"|"vua", chu_de_2:"NCD…", chu_de_ly_do_2:"…" }] }   // câu Đúng/Sai: ĐỀ XUẤT chủ đề (không vào kho Đ/S cho tới khi người duyệt)
 ```
 
 Khối chạy bản đồ mới: `select public._bdm_ds_khoi_chay()`. Không điền mã dạng cũ `dang` (lỡ điền ⇒ `ghi.mjs` đổi sang dạng chờ + cảnh báo).

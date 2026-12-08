@@ -37,7 +37,11 @@ async function nhanHinhDeMacDinh(client, subject, maCau, q) {
 //   · DẠNG BÀI (mã NDB…) đi qua field `dang_bai` của câu thường ⇒ ĐỀ XUẤT `<kho>_bdm_de_xuat` nguon 'ai'
 //     (luật "đề xuất trước, ghi sau"; `dang_bai_chac` 'cao'|'vua', `dang_bai_ly_do`). CHỈ khi người đã chốt (`dang_bai_chot: true`)
 //     mới ghi thẳng GÁN `<kho>_bdm_gan_cau` nguon 'nguoi' (qua hàm DB _bdm_nguoi_gan_cau).
-//   · Câu Đ/S: field `chu_de` (mã NCD…) ⇒ kho Đ/S của chủ đề `<kho>_bdm_kho_ds` (nguon 'ai'; `chu_de_chot: true` ⇒ 'nguoi').
+//     Phân vân HAI dạng (chỉ khi `dang_bai_chac` ≠ 'cao'): thêm `dang_bai_2` (+ `dang_bai_ly_do_2`) ⇒ cột `dang_bai_id_2` / `ly_do_2`.
+//   · Câu Đ/S: field `chu_de` (mã NCD…) ⇒ CHỈ LÀ ĐỀ XUẤT, ghi bảng chung `bdm_ds_de_xuat` (Thùy 08/12, mig 202612081722):
+//     `chu_de_chac` 'cao'|'vua', `chu_de_ly_do`; phân vân hai chủ đề ⇒ thêm `chu_de_2` (+ `chu_de_ly_do_2`). Câu CHƯA vào kho Đ/S,
+//     CHƯA duyệt — người duyệt bấm trên màn đề mới ghi `<kho>_bdm_kho_ds`. CHỈ khi người đã chốt (`chu_de_chot: true`) mới ghi thẳng
+//     `<kho>_bdm_kho_ds` nguon 'nguoi'. (Trước 08/12: ghi thẳng `<kho>_bdm_kho_ds` nguon 'ai' ⇒ trigger tự duyệt ký câu ngay lúc ghi.)
 //   · Mã câu: dạng chờ + STT lớn nhất trên MỌI câu mang tiền tố (kể cả kho rác), khoá CÙNG khoá với RPC fn_bdm_nhap_cau (màn Nhập kho).
 //   Khối chưa chạy bản đồ mới mà lô có `dang_bai`/`chu_de` ⇒ báo lỗi (không ghi bừa).
 
@@ -59,7 +63,7 @@ const SQL_CHUAN = (col) => `regexp_replace(lower(${col}), '\\s+', '', 'g')`
  * @param {'hgt'|'dai'|'khtn'} p.subject
  * @param {Array<object>} p.cauList        — mỗi câu: { dang_chinh, loai_cau, noi_dung, ... }
  * @param {boolean} [p.choTrung=false]     — true = bỏ lọc trùng (nhập cả bản trùng)
- * @returns {Promise<{maCauList: string[], trung: Array<{idx:number, ma_cau_cu:string, trong_lo?:boolean}>, chua_dang: number[], bdm: {khoi: string[], de_xuat: number, gan: number, kho_ds: number, doi_dang_cu: Array<{idx:number, ma_dang_cu:string}>}}>}
+ * @returns {Promise<{maCauList: string[], trung: Array<{idx:number, ma_cau_cu:string, trong_lo?:boolean}>, chua_dang: number[], bdm: {khoi: string[], de_xuat: number, gan: number, kho_ds: number, ds_de_xuat: number, doi_dang_cu: Array<{idx:number, ma_dang_cu:string}>}}>}
  *   maCauList[i] = ma_cau MỚI nếu insert, = ma_cau CŨ nếu trùng (không insert).
  */
 // LUẬT DUYỆT 13/11 (Thùy): câu lời giải CHƯA CHẮC (trạm soạn/soát ghi `**Chưa chắc:**`) KHÔNG được tự duyệt dù gán dạng mức cao ⇒
@@ -120,7 +124,8 @@ export async function insertCauBatch({ client, subject, cauList, choTrung = fals
   const banDo = `${subject}_ban_do`
 
   // ── Bản đồ mới (xem đầu file): đổi dạng cũ → dạng chờ ở khối mới, gom dạng bài / chủ đề để ghi sau khi chèn câu ──
-  const bdm = { khoi: new Set(), de_xuat: 0, gan: 0, kho_ds: 0, doi_dang_cu: [] }
+  // kho_ds = câu Đ/S ghi thẳng kho của chủ đề (người đã chốt) · ds_de_xuat = câu Đ/S chỉ ghi ĐỀ XUẤT chủ đề (chờ người duyệt)
+  const bdm = { khoi: new Set(), de_xuat: 0, gan: 0, kho_ds: 0, ds_de_xuat: 0, doi_dang_cu: [] }
   if (subject === 'dai' || subject === 'hgt') {
     const { rows: [{ k }] } = await client.query(`select public._bdm_ds_khoi_chay() k`)
     const khoiMoi = new Set(k ?? [])
@@ -132,8 +137,16 @@ export async function insertCauBatch({ client, subject, cauList, choTrung = fals
       const moi = kh != null && khoiMoi.has(kh)
       q._bdm = moi
       if (!moi) {
-        if (q.dang_bai || q.chu_de) throw new Error(`câu #${i}: khối ${kh ?? '?'} chưa chạy bản đồ mới — không nhận dang_bai/chu_de`)
+        if (q.dang_bai || q.chu_de || q.dang_bai_2 || q.chu_de_2) throw new Error(`câu #${i}: khối ${kh ?? '?'} chưa chạy bản đồ mới — không nhận dang_bai/chu_de`)
         continue
+      }
+      // Ứng viên thứ hai (phân vân): chỉ đi kèm ứng viên chính, khác ứng viên chính, mức KHÔNG 'cao', và không dùng khi người đã chốt.
+      for (const [chinh, hai, chac, chot] of [['dang_bai', 'dang_bai_2', 'dang_bai_chac', 'dang_bai_chot'], ['chu_de', 'chu_de_2', 'chu_de_chac', 'chu_de_chot']]) {
+        if (!q[hai]) continue
+        if (!q[chinh]) throw new Error(`câu #${i}: có ${hai} mà thiếu ${chinh}`)
+        if (q[hai] === q[chinh]) throw new Error(`câu #${i}: ${hai} trùng ${chinh} (${q[chinh]})`)
+        if (q[chac] === 'cao') throw new Error(`câu #${i}: ${hai} chỉ dùng khi phân vân — ${chac} phải là 'vua'`)
+        if (q[chot]) throw new Error(`câu #${i}: ${chot} (người đã chốt) thì không có ${hai}`)
       }
       bdm.khoi.add(kh)
       const cho = maDangCho(subject, kh)
@@ -143,21 +156,21 @@ export async function insertCauBatch({ client, subject, cauList, choTrung = fals
         q.dang_chinh = cho
       }
       if (q.loai_cau === 'dung_sai') {
-        if (q.dang_bai) throw new Error(`câu #${i}: câu Đúng/Sai không gán dạng bài — dùng chu_de (kho Đ/S của chủ đề)`)
+        if (q.dang_bai || q.dang_bai_2) throw new Error(`câu #${i}: câu Đúng/Sai không gán dạng bài — dùng chu_de (kho Đ/S của chủ đề)`)
         for (const m of q.menh_de ?? []) m.ma_dang = cho
-      } else if (q.chu_de) throw new Error(`câu #${i}: chu_de chỉ dành cho câu Đúng/Sai — câu thường dùng dang_bai`)
+      } else if (q.chu_de || q.chu_de_2) throw new Error(`câu #${i}: chu_de chỉ dành cho câu Đúng/Sai — câu thường dùng dang_bai`)
     }
     if (bdm.doi_dang_cu.length) console.error(`⚠ bản đồ mới: ${bdm.doi_dang_cu.length} câu khối ${[...bdm.khoi].join(',')} truyền mã dạng CŨ ⇒ vào dạng chờ (mã cũ giữ ở dang_ai_de_xuat); dạng bài đi qua field dang_bai`)
     // dạng bài / chủ đề phải thuộc đúng nhánh của kho (Đại = 'toan', HGT = 'hgt')
     const nhanh = subject === 'dai' ? 'toan' : 'hgt'
-    const dbs = [...new Set(cauList.filter((q) => q._bdm && q.dang_bai).map((q) => q.dang_bai))]
+    const dbs = [...new Set(cauList.filter((q) => q._bdm).flatMap((q) => [q.dang_bai, q.dang_bai_2]).filter(Boolean))]
     if (dbs.length) {
       const { rows } = await client.query(`select d.id from dai_bdm_dang_bai d join dai_bdm_nhom n on n.id = d.nhom_id join dai_bdm_chu_de cd on cd.id = n.chu_de_id
          where d.id = any($1::text[]) and cd.nhanh = $2`, [dbs, nhanh])
       const co = new Set(rows.map((r) => r.id)); const sai = dbs.filter((x) => !co.has(x))
       if (sai.length) throw new Error(`dang_bai không có / không thuộc nhánh ${nhanh} của bản đồ mới: ${sai.join(', ')}`)
     }
-    const cds = [...new Set(cauList.filter((q) => q._bdm && q.chu_de).map((q) => q.chu_de))]
+    const cds = [...new Set(cauList.filter((q) => q._bdm).flatMap((q) => [q.chu_de, q.chu_de_2]).filter(Boolean))]
     if (cds.length) {
       const { rows } = await client.query(`select id from dai_bdm_chu_de where id = any($1::text[]) and nhanh = $2`, [cds, nhanh])
       const co = new Set(rows.map((r) => r.id)); const sai = cds.filter((x) => !co.has(x))
@@ -307,22 +320,30 @@ export async function insertCauBatch({ client, subject, cauList, choTrung = fals
         q.dang_ai_de_xuat ?? q.dang_chinh,
       ]
     )
-    // Cờ "Chưa chắc" PHẢI đặt TRƯỚC mọi lệnh ghi bản đồ bên dưới: insert kho Đ/S nguon 'ai' bắn trigger tự duyệt ngay (luật duyệt 13/11)
+    // Cờ "Chưa chắc" đặt TRƯỚC mọi lệnh ghi bản đồ bên dưới (trigger tự duyệt 13/11 đọc cờ này; từ 08/12 hàm này không còn ghi dòng nguồn 'ai' vào kho Đ/S)
     await danhDauNghi(client, table, maCau, q.kiem_may_nghi)
     nhanHinh += await nhanHinhDeMacDinh(client, subject, maCau, q)
     // Bản đồ mới: dạng bài (đề xuất AI / gán người đã chốt) · chủ đề kho Đ/S — chỉ câu MỚI chèn
     if (q._bdm && q.dang_bai) {
       if (q.dang_bai_chot) { await client.query(`select public._bdm_nguoi_gan_cau($1, $2, $3)`, [subject, maCau, q.dang_bai]); bdm.gan++ }
       else {
-        await client.query(`insert into ${subject}_bdm_de_xuat (ma_cau, dang_bai_id, chac, ly_do, nguon) values ($1, $2, $3, $4, 'ai') on conflict (ma_cau) do nothing`,
-          [maCau, q.dang_bai, q.dang_bai_chac === 'cao' ? 'cao' : 'vua', String(q.dang_bai_ly_do ?? '')])
+        await client.query(`insert into ${subject}_bdm_de_xuat (ma_cau, dang_bai_id, chac, ly_do, nguon, dang_bai_id_2, ly_do_2) values ($1, $2, $3, $4, 'ai', $5, $6) on conflict (ma_cau) do nothing`,
+          [maCau, q.dang_bai, q.dang_bai_chac === 'cao' ? 'cao' : 'vua', String(q.dang_bai_ly_do ?? ''),
+            q.dang_bai_2 || null, q.dang_bai_2 ? String(q.dang_bai_ly_do_2 ?? '') : null])
         bdm.de_xuat++
       }
     }
+    // Câu Đ/S: người đã chốt chủ đề ⇒ vào thẳng kho Đ/S (nguon 'nguoi' — KHÔNG bắn tự duyệt). Còn lại CHỈ ghi đề xuất, câu chờ người duyệt.
     if (q._bdm && q.chu_de) {
-      await client.query(`insert into ${subject}_bdm_kho_ds (ma_cau, chu_de_id, nguon) values ($1, $2, $3) on conflict (ma_cau) do nothing`,
-        [maCau, q.chu_de, q.chu_de_chot ? 'nguoi' : 'ai'])
-      bdm.kho_ds++
+      if (q.chu_de_chot) {
+        await client.query(`insert into ${subject}_bdm_kho_ds (ma_cau, chu_de_id, nguon) values ($1, $2, 'nguoi') on conflict (ma_cau) do nothing`, [maCau, q.chu_de])
+        bdm.kho_ds++
+      } else {
+        await client.query(`insert into bdm_ds_de_xuat (kho, ma_cau, chu_de_id, chac, ly_do, nguon, chu_de_id_2, ly_do_2) values ($1, $2, $3, $4, $5, 'ai', $6, $7) on conflict (kho, ma_cau) do nothing`,
+          [subject, maCau, q.chu_de, q.chu_de_chac === 'cao' ? 'cao' : 'vua', String(q.chu_de_ly_do ?? ''),
+            q.chu_de_2 || null, q.chu_de_2 ? String(q.chu_de_ly_do_2 ?? '') : null])
+        bdm.ds_de_xuat++
+      }
     }
   }
 

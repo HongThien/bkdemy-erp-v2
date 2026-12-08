@@ -146,12 +146,27 @@ for (const kp of khoiPhan) {
     // ⭐ 30/11 (spec-giai-bai §C10 #11): trường `dang=` / `chac=` của dòng câu (§A10) ⇒ de.json: câu thường Đại/HGT `dang=NDB…` ⇒ `dang_bai` + `dang_bai_chac`
     //   (ghi.mjs tạo ĐỀ XUẤT dạng, mã sai ⇒ ghi.mjs dừng cả đề); câu Đúng/Sai `dang=NCD…` ⇒ `chu_de`. Không có trường / `—` ⇒ như cũ (dạng chờ).
     //   Câu Hình (`dang=HH…`) CHƯA đọc ở đây — bài đích Hình vẫn theo luật cũ (dạng chờ của khối / DANG_HINH_K9).
-    let dangBai = null, dangChac = null, chuDe = null
+    // ⭐ 08/12 (Thùy — luồng nhập: máy chỉ ĐỀ XUẤT, người duyệt): `dang2=` = ứng viên THỨ HAI khi phân vân (§A10). Chỉ nhận khi `chac=vua`,
+    //   cùng loại mã với `dang` (câu thường NDB… · Đúng/Sai NCD…) và khác `dang`. Lý do của ứng viên thứ hai: dòng `**Ghi chú:** dang2: …` của câu.
+    //   Câu Đúng/Sai: `chac=` (cao | vua) đi theo đề xuất chủ đề; thiếu ⇒ 'vua' (tệp soạn cũ không ghi mức cho câu Đúng/Sai).
+    let dangBai = null, dangChac = null, chuDe = null, chuDeChac = null, dangBai2 = null, chuDe2 = null
     if (kv.dang && kv.dang !== '—' && kv.kho !== 'hinh_hoc') {
-      if (kv.loai === 'dung_sai') { if (/^NCD\d{5}$/.test(kv.dang)) chuDe = kv.dang; else loi.push(`${nhan}: câu Đúng/Sai thì dang= phải là mã chủ đề NCD… hoặc — (gặp «${kv.dang}»)`) }
+      if (kv.loai === 'dung_sai') {
+        if (!/^NCD\d{5}$/.test(kv.dang)) loi.push(`${nhan}: câu Đúng/Sai thì dang= phải là mã chủ đề NCD… hoặc — (gặp «${kv.dang}»)`)
+        else if (kv.chac && kv.chac !== '—' && !['cao', 'vua'].includes(kv.chac)) loi.push(`${nhan}: chac= phải là cao hoặc vua (gặp «${kv.chac}»)`)
+        else { chuDe = kv.dang; chuDeChac = kv.chac === 'cao' ? 'cao' : 'vua' }
+      }
       else if (!/^NDB\d{5}$/.test(kv.dang)) loi.push(`${nhan}: dang= phải là mã dạng NDB… hoặc — (gặp «${kv.dang}»)`)
       else if (!['cao', 'vua'].includes(kv.chac)) loi.push(`${nhan}: dang=${kv.dang} thì chac= phải là cao hoặc vua (gặp «${kv.chac ?? ''}»)`)
       else { dangBai = kv.dang; dangChac = kv.chac }
+    }
+    if (kv.dang2 && kv.dang2 !== '—' && kv.kho !== 'hinh_hoc') {
+      const laDS = kv.loai === 'dung_sai', chinh = laDS ? chuDe : dangBai
+      if (!(laDS ? /^NCD\d{5}$/ : /^NDB\d{5}$/).test(kv.dang2)) loi.push(`${nhan}: dang2= phải là mã ${laDS ? 'chủ đề NCD…' : 'dạng NDB…'} (gặp «${kv.dang2}»)`)
+      else if (!chinh) loi.push(`${nhan}: có dang2=${kv.dang2} mà dang= trống / sai — ứng viên thứ hai chỉ đi kèm ứng viên chính`)
+      else if (kv.dang2 === chinh) loi.push(`${nhan}: dang2 trùng dang (${chinh}) — không phân vân thì bỏ hẳn trường dang2`)
+      else if (kv.chac !== 'vua') loi.push(`${nhan}: dang2 chỉ dùng khi phân vân — chac= phải là vua (gặp «${kv.chac ?? ''}»)`)
+      else if (laDS) chuDe2 = kv.dang2; else dangBai2 = kv.dang2
     }
     const than = kc.slice(kc.indexOf('\n') + 1)
     // ⭐ 14/11 (Thùy): câu Hình chứng minh có thể thay Phần 1 bằng "**Sơ đồ tư duy**" — lưu RIÊNG (bảng hinh_hoc_cau_so_do), không vào lời giải;
@@ -232,15 +247,19 @@ for (const kp of khoiPhan) {
     if (anhGiai.length > 1) nhac.push(`${nhan}: ${anhGiai.length} hình giải — ERP chỉ giữ hình đầu`)
     if (anh.length > 1) nhac.push(`${nhan}: ${anh.length} hình — ERP chỉ giữ hình đầu`)
     if (anh.length && !anhNguon) nhac.push(`${nhan}: hình đề thiếu nhãn nguồn (| nguon=…, spec §A8) — ghi vào kho sẽ ở mục "chưa rõ nguồn"`)
+    let lyDo2 = null
+    { const i = canhBao.findIndex((x) => /^dang2\s*:/i.test(x)); if (i >= 0) { const t = canhBao[i].replace(/^dang2\s*:\s*/i, '').trim(); if (dangBai2 || chuDe2) { lyDo2 = t; canhBao.splice(i, 1) } else nhac.push(`${nhan}: có ghi chú «dang2: …» mà dòng câu không có trường dang2= — ghi chú giữ nguyên, không thành đề xuất`) } }
+    if ((dangBai2 || chuDe2) && !lyDo2) lyDo2 = `ứng viên thứ hai ở tệp soạn ${basename(tep)}`
     cau.push({ phan: thuTu, so: ++so, nhan: chuanNhan(mc[1].trim()), kho: kv.kho, loai_cau: kv.loai, noi_dung: nd, lua_chon: lc, dap_an: kv.loai === 'dung_sai' ? null : dapAn, dap_an_nguon: 'claude_giai',
       menh_de: kv.loai === 'dung_sai' ? menh.map((t, i) => ({ noi_dung: t, dap_an: dapAn?.[i], dang: null, loi_giai: null })) : null, loi_giai: loiGiai, ...(soDo ? { so_do: soDo } : {}), anh, anh_nguon: anhNguon, anh_giai: anhGiai, dang: String(KHOI) === '9' && kv.kho === 'hinh_hoc' ? DANG_HINH_K9 : null,
-      ...(dangBai ? { dang_bai: dangBai, dang_bai_chac: dangChac, dang_bai_ly_do: `phân dạng ở tệp soạn ${basename(tep)}` } : {}), ...(chuDe ? { chu_de: chuDe } : {}), canh_bao: canhBao })
+      ...(dangBai ? { dang_bai: dangBai, dang_bai_chac: dangChac, dang_bai_ly_do: `phân dạng ở tệp soạn ${basename(tep)}`, ...(dangBai2 ? { dang_bai_2: dangBai2, dang_bai_ly_do_2: lyDo2 } : {}) } : {}),
+      ...(chuDe ? { chu_de: chuDe, chu_de_chac: chuDeChac, chu_de_ly_do: `phân chủ đề ở tệp soạn ${basename(tep)}`, ...(chuDe2 ? { chu_de_2: chuDe2, chu_de_ly_do_2: lyDo2 } : {}) } : {}), canh_bao: canhBao })
   }
   if (!so && !boThieuHinh.length) loi.push(`Phần ${thuTu}: không có câu nào`)
 }
 
 console.log(`${basename(tep)} — ${phan.length} phần · ${cau.length} câu (${cau.filter((q) => q.loai_cau === 'trac_nghiem').length} TN · ${cau.filter((q) => q.loai_cau === 'dung_sai').length} Đ/S · ${cau.filter((q) => q.loai_cau === 'tra_loi_ngan').length} TLN · ${cau.filter((q) => q.loai_cau === 'tu_luan').length} tự luận) · HGT ${cau.filter((q) => q.kho === 'hgt').length} · hình ${cau.filter((q) => q.anh.length).length} · chưa chắc ${cau.filter((q) => q.canh_bao.some((x) => x.startsWith('CHƯA CHẮC'))).length}`)
-{ const d = cau.filter((q) => q.dang_bai); if (d.length || cau.some((q) => q.chu_de)) console.log(`  dạng từ tệp soạn: ${d.length} câu (cao ${d.filter((q) => q.dang_bai_chac === 'cao').length} · vừa ${d.filter((q) => q.dang_bai_chac === 'vua').length}) · Đ/S có chủ đề ${cau.filter((q) => q.chu_de).length}`) }
+{ const d = cau.filter((q) => q.dang_bai); if (d.length || cau.some((q) => q.chu_de)) console.log(`  dạng từ tệp soạn: ${d.length} câu (cao ${d.filter((q) => q.dang_bai_chac === 'cao').length} · vừa ${d.filter((q) => q.dang_bai_chac === 'vua').length}) · Đ/S có đề xuất chủ đề ${cau.filter((q) => q.chu_de).length}${cau.some((q) => q.dang_bai_2 || q.chu_de_2) ? ` · phân vân hai ứng viên ${cau.filter((q) => q.dang_bai_2 || q.chu_de_2).length}` : ''}`) }
 for (const n of nhac) console.log('  ⚠ ' + n)
 if (loi.length) { console.error(`❌ ${loi.length} lỗi:\n  ` + loi.join('\n  ')); process.exit(1) }
 if (CHI_KIEM) { console.log('✔ đạt cổng (chỉ kiểm, không ghi de.json)'); process.exit(0) }

@@ -35,7 +35,7 @@ export function BangDuyetKho({ deId, c, dk, them, tag, dau, coHinh, onDangKhac, 
     const ds: Ung[] = []
     if (dk.co_gan && dk.id) ds.push({ id: dk.id, ten: dk.ten ?? dk.id, phu: laDS ? '' : dk.chu_de ?? '', muc: 'gan' })
     const haiUng = dk.de_xuat.length > 1
-    for (const x of dk.de_xuat) if (!ds.some((u) => u.id === x.id)) ds.push({ id: x.id, ten: x.ten, phu: `${x.chu_de} › ${x.nhom}`, muc: haiUng || x.chac !== 'cao' ? 'vua' : 'cao', lyDo: x.ly_do })
+    for (const x of dk.de_xuat) if (!ds.some((u) => u.id === x.id)) ds.push({ id: x.id, ten: x.ten, phu: [x.chu_de, x.nhom].filter(Boolean).join(' › ') /* câu Đúng/Sai: đề xuất là CHỦ ĐỀ ⇒ không có dòng phụ */, muc: haiUng || x.chac !== 'cao' ? 'vua' : 'cao', lyDo: x.ly_do })
     if (them && !ds.some((u) => u.id === them.id)) ds.push({ ...them, muc: 'nguoi' })
     return ds
   }, [dk, them, laDS])

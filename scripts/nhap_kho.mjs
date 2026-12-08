@@ -19,7 +19,9 @@
 //     → In JSON { ok, ma_cau_list: [...], bdm }.  --thu = CHẠY KHÔ: chèn trong transaction rồi ROLLBACK (không ghi gì).
 //     → 26/10 BẢN ĐỒ MỚI (khối K6–12 Đại/HGT, xem đầu _kho_insert.mjs): dang_chinh luôn = dạng chờ khối; dạng bài qua field
 //       `dang_bai` (NDB…) ⇒ ĐỀ XUẤT *_bdm_de_xuat nguon 'ai' (`dang_bai_chot: true` = người đã chốt ⇒ gán thẳng 'nguoi');
-//       câu Đ/S: `chu_de` (NCD…) ⇒ *_bdm_kho_ds, mệnh đề không gắn dạng. Cấp 1 / KHTN giữ y cũ.
+//       phân vân hai dạng ⇒ `dang_bai_chac: 'vua'` + `dang_bai_2` (+ `dang_bai_ly_do_2`);
+//       câu Đ/S: `chu_de` (NCD…) ⇒ CHỈ ĐỀ XUẤT chủ đề (bảng bdm_ds_de_xuat, Thùy 08/12) — câu chờ người duyệt, không vào kho Đ/S;
+//       `chu_de_chac` 'cao'|'vua', phân vân ⇒ `chu_de_2`; `chu_de_chot: true` = người đã chốt ⇒ *_bdm_kho_ds nguon 'nguoi'. Mệnh đề không gắn dạng.
 //
 //   done    --file <path> --mode <mode> --sha <sha> --subject <subject>
 //           --ma_cau_json <path-to-json>

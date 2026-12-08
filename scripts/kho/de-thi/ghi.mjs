@@ -137,7 +137,7 @@ try {
     console.log('  ⚑ LÔ MẪU: câu của đề này KHÔNG tự vào kho tới khi quản lý môn duyệt mẫu (kho_lo_mau).')
   }
   const maCua = new Map() // q → { ma_cau, kho, trung }
-  const tk = { moi: 0, trung: 0, dang_cho: 0, menh_de_cho: 0, de_xuat: 0, gan: 0, kho_ds: 0, doi_dang_cu: 0 }
+  const tk = { moi: 0, trung: 0, dang_cho: 0, menh_de_cho: 0, de_xuat: 0, gan: 0, kho_ds: 0, ds_de_xuat: 0, doi_dang_cu: 0 }
   for (const kho of ['dai', 'hgt', 'hinh_hoc']) { // hinh_hoc = hình phẳng THCS (K8 10/10), mã câu do DB cấp
     const grp = de.cau.filter((q) => q.kho === kho)
     if (!grp.length) continue
@@ -147,7 +147,10 @@ try {
         nguon: 'de_thi', nguon_giai: 'ai', giai_method: 'claude_code', ai_model: MODEL_LAM, ten_de_goc: q.ten_de_goc ?? de.ten, anh_de: anhDe, anh_dap_an: anhGiai,
         anh_nguon: q.anh_nguon ?? null, // nhãn nguồn hình do _kho_insert.mjs ghi cùng transaction (mặc định 'goc' — Q10)
         dang_bai: q.dang_bai ?? null, dang_bai_chac: q.dang_bai_chac, dang_bai_ly_do: q.dang_bai_ly_do, dang_bai_chot: q.dang_bai_chot,
-        chu_de: q.chu_de ?? null, chu_de_chot: q.chu_de_chot,
+        dang_bai_2: q.dang_bai_2 ?? null, dang_bai_ly_do_2: q.dang_bai_ly_do_2, // phân vân hai dạng (spec-giai-bai §A10 `dang2=`)
+        // câu Đ/S: chu_de chỉ là ĐỀ XUẤT (bảng bdm_ds_de_xuat) — người duyệt mới đưa câu vào kho Đ/S; chu_de_chot = người đã chốt sẵn
+        chu_de: q.chu_de ?? null, chu_de_chot: q.chu_de_chot, chu_de_chac: q.chu_de_chac, chu_de_ly_do: q.chu_de_ly_do,
+        chu_de_2: q.chu_de_2 ?? null, chu_de_ly_do_2: q.chu_de_ly_do_2,
         // luật duyệt 13/11: câu có `**Chưa chắc:**` ⇒ kiem_may='nghi' (không tự duyệt, vào danh sách người kiểm)
         kiem_may_nghi: (q.canh_bao ?? []).filter((x) => /^CHƯA CHẮC/.test(x)).join(' · ') || null }
       if (q.loai_cau === 'trac_nghiem') return { ...base, lua_chon: q.lua_chon, dap_an: q.dap_an ?? null, loi_giai: q.loi_giai ?? null }
@@ -156,7 +159,7 @@ try {
       return { ...base, dap_an: q.dap_an ?? null, loi_giai: q.loi_giai ?? null }
     })
     const r = await insertCauBatch({ client: c, subject: kho, cauList })
-    if (r.bdm) for (const k of ['de_xuat', 'gan', 'kho_ds']) tk[k] += r.bdm[k]
+    if (r.bdm) for (const k of ['de_xuat', 'gan', 'kho_ds', 'ds_de_xuat']) tk[k] += r.bdm[k] ?? 0
     if (r.bdm) tk.doi_dang_cu += r.bdm.doi_dang_cu.length
     const trung = new Map(r.trung.map((t) => [t.idx, t]))
     grp.forEach((q, i) => {
@@ -232,7 +235,7 @@ try {
 
   console.log(`\n${GHI ? 'GHI THẬT' : 'CHẠY THỬ (sẽ ROLLBACK)'} — "${de.ten}" · khối ${de.khoi} · ${de.cau.length} câu`)
   console.log(`  câu mới ${tk.moi} · trùng câu đã có (trỏ về câu cũ) ${tk.trung} · câu ở dạng chờ ${tk.dang_cho} · mệnh đề ở dạng chờ ${tk.menh_de_cho}${tk.so_do ? ` · sơ đồ tư duy ${tk.so_do}` : ''} · nhãn nguồn hình ${tk.nhan_hinh ?? 0}/${de.cau.filter((q) => q.anh?.length).length}`)
-  if (tk.de_xuat + tk.gan + tk.kho_ds + tk.doi_dang_cu) console.log(`  bản đồ mới: đề xuất dạng bài ${tk.de_xuat} · gán (người chốt) ${tk.gan} · kho Đ/S chủ đề ${tk.kho_ds}${tk.doi_dang_cu ? ` · ⚠ ${tk.doi_dang_cu} câu truyền mã dạng CŨ ⇒ vào dạng chờ` : ''}`)
+  if (tk.de_xuat + tk.gan + tk.kho_ds + tk.ds_de_xuat + tk.doi_dang_cu) console.log(`  bản đồ mới: đề xuất dạng bài ${tk.de_xuat} · đề xuất chủ đề câu Đúng/Sai ${tk.ds_de_xuat} (chờ người duyệt) · người đã chốt sẵn: dạng ${tk.gan}, chủ đề Đúng/Sai ${tk.kho_ds}${tk.doi_dang_cu ? ` · ⚠ ${tk.doi_dang_cu} câu truyền mã dạng CŨ ⇒ vào dạng chờ` : ''}`)
   console.log(`  ảnh: ${[...anhCua.values()].flat().filter(Boolean).length} · PDF gốc: ${pdfGocUrl ? 'có' : 'không'} · tai_lieu ${tl.id}`)
   console.log('  STT | phần | kho | loại          | mã câu          | dạng         | đáp án | điểm | ghi chú')
   for (const r of doc) {

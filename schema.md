@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-637 bảng · 43 view · 0 enum · 532 trigger · 2229 function
+638 bảng · 43 view · 0 enum · 532 trigger · 2229 function
 
 ## _app_secrets
 
@@ -689,6 +689,20 @@
 | tong | jsonb |  |  |  |  |
 | phien_ban | integer |  |  |  |  |
 | tinh_at | timestamp with time zone |  | now() |  |  |
+
+## bdm_ds_de_xuat
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| kho | text |  |  | PK | `dai` · `hgt` |
+| ma_cau | text |  |  | PK |  |
+| chu_de_id | text |  |  | FK→dai_bdm_chu_de.id |  |
+| chac | text |  | 'vua'::text |  | `cao` · `vua` |
+| ly_do | text |  | ''::text |  |  |
+| chu_de_id_2 | text | Y |  | FK→dai_bdm_chu_de.id |  |
+| ly_do_2 | text | Y |  |  |  |
+| nguon | text |  | 'ai'::text |  | `ai` · `nguoi` |
+| at | timestamp with time zone |  | now() |  |  |
 
 ## bdm_ma_cum_luu_20261029
 
@@ -5240,7 +5254,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→thanh_tuu.mon |  |
+| mon | text |  |  | PK FK→huy_hieu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -7294,7 +7308,7 @@ END |  |  |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
 | mon | text |  |  | FK→sotay_ct_hinh.mon |  |
-| khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
+| khoi | text |  |  | FK→sotay_ct_hinh.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
 | ten | text |  |  |  |  |
@@ -14720,6 +14734,7 @@ WITH luot AS (
 | bc_ky_nx_muc | bc_ky_nx_muc_check | `CHECK (((goi_y IS NULL) OR (cha IS NOT NULL)))` |
 | bc_ky_nx_muc | bc_ky_nx_muc_check1 | `CHECK (((goi_y IS NULL) OR ((nguong_tot IS NOT NULL) AND (nguong_chua_tot IS NOT NULL))))` |
 | bc_ky_nx_muc | bc_ky_nx_muc_ten_check | `CHECK ((btrim(ten) <> ''::text))` |
+| bdm_ds_de_xuat | bdm_ds_de_xuat_hai_ung_vien_chk | `CHECK (((chu_de_id_2 IS NULL) OR ((chu_de_id_2 <> chu_de_id) AND (chac = 'vua'::text))))` |
 | bo_tro_de_xuat | bo_tro_de_xuat_muc_check | `CHECK ((muc = ANY (ARRAY[1, 2, 3, 4])))` |
 | bo_tro_de_xuat | bo_tro_de_xuat_nhom_ck | `CHECK (((jsonb_typeof(nhom) = 'array'::text) AND (jsonb_array_length(nhom) >= 1)))` |
 | bo_tro_de_xuat | bo_tro_de_xuat_uu_tien_check | `CHECK ((uu_tien = ANY (ARRAY[1, 2, 3])))` |
