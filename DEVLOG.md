@@ -83472,3 +83472,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Ghi:** `spec-van-hanh-tuan.md` §4.0 (mới) + ghi chú §1, §8 mục 4 · `spec-app-ph.md` §5 · `CLAUDE.md` (dòng trỏ) · mockup `mockups/tong-ket-tuan-tu-dong.html`.
 - **Tôi tự suy, chờ xác nhận khi build:** (1) "tự công bố thứ Hai" = tổng kết tuần TRƯỚC; tờ trong tuần vẫn theo nút Công bố tay (luật 13/11 "không phát bản dở"). (2) số lần đo thật đếm ở cấp LỚP, không theo bài em có nộp — tránh em bỏ BTVN thì mục tiêu thấp đi.
 - **Chưa làm:** migration, app PH, app HS, chốt bù tuần 30/11, tin đẩy sáng thứ Hai.
+
+## 08/12 (chiều) — Mockup duyệt vào kho: thêm 🔁 Giải lại · 🖼 Vẽ lại hình
+- **Thùy hỏi:** "không có nhãn giải lại với vẽ lại hình à" — bản 3 chỉ có ⭐ Standard + nhãn lọc, sót hai tag của §17. **Sửa:** thêm 🔁 Giải lại (mọi câu) và 🖼 Vẽ lại hình (câu có hình) vào dòng 2; nút Duyệt dời về cuối dòng 1 để dòng 2 đủ chỗ; hai nửa 55 / 45.
+- **CTO tự quyết (ghi §18.2):** 🔁 / 🖼 bấm là ghi ngay, không nằm trong gói Duyệt; câu đang chờ vẫn duyệt được vào Bài tập / Test nhưng khoá ô Trên lớp (cùng rào §17.4).

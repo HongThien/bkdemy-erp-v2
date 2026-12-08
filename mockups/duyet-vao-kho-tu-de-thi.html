@@ -45,7 +45,7 @@
   .nho{border:1px solid var(--line);background:#fff;border-radius:5px;padding:1px 8px;font-size:12px;color:var(--mut)}
 
   /* ───── HAI NỬA: trái = xem câu như bản in · phải = duyệt vào kho ───── */
-  .hai{display:grid;grid-template-columns:minmax(0,57fr) minmax(380px,43fr);align-items:start}
+  .hai{display:grid;grid-template-columns:minmax(0,55fr) minmax(400px,45fr);align-items:start}
   .xem{padding:14px 16px;min-width:0}
   .ben{padding:14px 14px 14px 0;position:sticky;top:8px}
   @media (max-width:1180px){.hai{grid-template-columns:1fr}.ben{position:static;padding:0 14px 14px}}
@@ -80,10 +80,9 @@
   .lg .vay{font-weight:700}
 
   /* nửa phải — bảng duyệt HAI DÒNG: ① dạng + đổi dạng · ② kho + nhãn + Duyệt */
-  .duyet{border:1px solid #c7d2fe;background:#f8f9ff;border-radius:10px;padding:8px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px}
-  .duyet>.hang{grid-column:1;min-width:0}
-  .duyet>.ok{grid-column:2;grid-row:1/span 2;background:#059669;border:0;color:#fff;border-radius:8px;padding:0 14px;font-weight:700;font-size:13px;line-height:1.25;min-height:60px}
-  .duyet>.ok:disabled{background:#cbd5e1;cursor:not-allowed}
+  .duyet{border:1px solid #c7d2fe;background:#f8f9ff;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
+  .hang>.ok{flex:none;background:#059669;border:0;color:#fff;border-radius:7px;padding:0 14px;font-weight:700;font-size:12.5px;height:27px;white-space:nowrap}
+  .hang>.ok:disabled{background:#cbd5e1;cursor:not-allowed}
   .hang{display:flex;align-items:flex-start;gap:6px}
   .dang{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
   .ung{display:flex;gap:7px;align-items:center;text-align:left;border:1px solid var(--line);background:#fff;border-radius:7px;padding:3px 8px;width:100%;min-width:0;height:27px}
@@ -97,7 +96,8 @@
   .trong{flex:1;min-width:0;border:1px dashed #fcd34d;background:var(--am-bg);color:var(--am);border-radius:7px;padding:0 8px;font-size:12px;height:27px;line-height:25px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .chon{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:4px}
   .kho,.nhan{display:contents}
-  .chon button{border:1px solid var(--line);background:#fff;color:var(--mut);font-size:12px;height:27px;padding:0 8px;white-space:nowrap}
+  .chon button{border:1px solid var(--line);background:#fff;color:var(--mut);font-size:12px;height:27px;padding:0 7px;white-space:nowrap}
+  .chon button:disabled{opacity:.4;cursor:not-allowed}
   .doi{display:inline-flex}.doi button:first-child{border-radius:7px 0 0 7px}.doi button:last-child{border-radius:0 7px 7px 0;margin-left:-1px}
   .doi button.on{position:relative}
   .kho button{border-radius:7px;font-weight:600}.kho button.on{border-color:var(--ind);background:var(--ind);color:#fff}
@@ -105,6 +105,8 @@
   .nhan button{border-radius:999px}
   .nhan button.on{border-color:#f59e0b;background:#fef3c7;color:#92400e;font-weight:650}
   .nhan button.loc.on{border-color:#5eead4;background:#f0fdfa;color:#0f766e}
+  .nhan button.tg.on{border-color:#fda4af;background:var(--ro-bg);color:var(--ro)}
+  .cho{background:var(--ro-bg);border:1px solid #fecdd3;color:var(--ro);border-radius:8px;padding:4px 10px;font-size:12px}
   /* sau khi duyệt — cũng hai dòng */
   .da{border:1px solid var(--em-line);background:var(--em-bg);border-radius:10px;padding:8px 10px;color:var(--em);font-size:12.5px;display:flex;flex-direction:column;gap:5px}
   .da>div{display:flex;align-items:center;gap:4px 10px;min-width:0}.da>div:first-child{flex-wrap:wrap}
@@ -114,7 +116,7 @@
 </style>
 </head>
 <body>
-<div class="note"><b>Mockup bản 3 — Thùy 08/12.</b> Mỗi thẻ câu chia <b>hai nửa</b>: <b>trái</b> = câu hỏi hiện như bản in, dưới là đáp án và nút <b>Lời giải chi tiết</b> ẩn / hiện; <b>phải</b> = bảng duyệt gọn <b>hai dòng</b><span class="moi">MỚI</span> — dòng 1 dạng + nút đổi dạng, dòng 2 kho + nhãn, nút Duyệt nằm bên phải cao bằng hai dòng. Kho trên lớp chọn luôn vai (Giảng / Luyện) trong một lần bấm. Rê chuột vào dạng để xem nhánh bản đồ và lý do của Claude. Bấm thử được.</div>
+<div class="note"><b>Mockup bản 3 — Thùy 08/12.</b> Mỗi thẻ câu chia <b>hai nửa</b>: <b>trái</b> = câu hỏi hiện như bản in, dưới là đáp án và nút <b>Lời giải chi tiết</b> ẩn / hiện; <b>phải</b> = bảng duyệt gọn <b>hai dòng</b><span class="moi">MỚI</span> — dòng 1 dạng + nút đổi dạng + bằng nút Duyệt; dòng 2 kho + nhãn đi liền: ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình (chỉ câu có hình) · nhãn lọc. 🔁 / 🖼 bấm là ghi ngay, không chờ Duyệt. Kho trên lớp chọn luôn vai (Giảng / Luyện) trong một lần bấm. Rê chuột vào dạng để xem nhánh bản đồ và lý do của Claude. Bấm thử được.</div>
 
 <div class="top">
   <span class="back">← Kho đề thi</span>
@@ -159,9 +161,8 @@
       </div>
       <div class="ben"><div class="duyet">
         <div class="hang"><div class="dang">
-          <button class="ung on" title="Hằng đẳng thức đáng nhớ › Hiệu hai bình phương · NDB00871"><span class="o"></span><span class="t"><b>Khai triển hiệu hai bình phương</b><small>Hằng đẳng thức đáng nhớ › Hiệu hai bình phương · NDB00871</small></span><span class="muc cao">chắc</span></button></div><button class="khac">Dạng khác…</button></div>
-        <div class="hang"><div class="chon"><span class="kho"><span class="doi" title="Kho trên lớp — chọn vai: bài Giảng hoặc bài Luyện trên lớp"><button data-kho="Trên lớp" data-vai="📘 Giảng">🏫 Lớp · Giảng</button><button data-kho="Trên lớp" data-vai="✏ Luyện">Luyện</button></span><button data-kho="Bài tập">📚 Bài tập</button><button data-kho="Test">🎯 Test</button></span><i class="ngan"></i><span class="nhan"><button>⭐ Standard</button></span></div></div>
-        <button class="ok" disabled title="chọn kho để duyệt">✓ Duyệt</button>
+          <button class="ung on" title="Hằng đẳng thức đáng nhớ › Hiệu hai bình phương · NDB00871"><span class="o"></span><span class="t"><b>Khai triển hiệu hai bình phương</b><small>Hằng đẳng thức đáng nhớ › Hiệu hai bình phương · NDB00871</small></span><span class="muc cao">chắc</span></button></div><button class="khac">Dạng khác…</button><button class="ok" disabled title="chọn kho để duyệt">✓ Duyệt</button></div>
+        <div class="hang"><div class="chon"><span class="kho"><span class="doi" title="Kho trên lớp — chọn vai: bài Giảng hoặc bài Luyện trên lớp"><button data-kho="Trên lớp" data-vai="📘 Giảng">🏫 Lớp · Giảng</button><button data-kho="Trên lớp" data-vai="✏ Luyện">Luyện</button></span><button data-kho="Bài tập">📚 Bài tập</button><button data-kho="Test">🎯 Test</button></span><i class="ngan"></i><span class="nhan"><button>⭐ Standard</button><button class="tg" data-cho="🔁 chờ Claude giải lại" title="Lời giải sai / chưa đúng ý — Claude đọc và giải lại. Bấm là ghi ngay, không chờ Duyệt; câu vẫn dùng được trong lúc chờ.">🔁 Giải lại</button></span></div></div>
       </div></div>
     </div>
   </div>
@@ -182,9 +183,8 @@
       <div class="ben"><div class="duyet">
         <div class="hang"><div class="dang">
           <button class="ung" title="Hằng đẳng thức đáng nhớ › Bình phương một hiệu · NDB00864 — Claude: đề cho số lớn, phải nhận ra (x − 3)²"><span class="o"></span><span class="t"><b>Tính nhanh giá trị biểu thức bằng hằng đẳng thức</b><small>NDB00864 — đề cho số lớn, phải nhận ra (x − 3)²</small></span><span class="muc vua">phân vân</span></button>
-          <button class="ung" title="Đa thức › Giá trị của đa thức · NDB00812 — Claude: thay số trực tiếp cũng ra"><span class="o"></span><span class="t"><b>Tính giá trị đa thức tại giá trị của biến</b><small>NDB00812 — thay số trực tiếp cũng ra</small></span><span class="muc vua">phân vân</span></button></div><button class="khac">Dạng khác…</button></div>
-        <div class="hang"><div class="chon"><span class="kho"><span class="doi" title="Kho trên lớp — chọn vai: bài Giảng hoặc bài Luyện trên lớp"><button data-kho="Trên lớp" data-vai="📘 Giảng">🏫 Lớp · Giảng</button><button data-kho="Trên lớp" data-vai="✏ Luyện">Luyện</button></span><button data-kho="Bài tập">📚 Bài tập</button><button data-kho="Test">🎯 Test</button></span><i class="ngan"></i><span class="nhan"><button>⭐ Standard</button></span></div></div>
-        <button class="ok" disabled title="chọn kho để duyệt">✓ Duyệt</button>
+          <button class="ung" title="Đa thức › Giá trị của đa thức · NDB00812 — Claude: thay số trực tiếp cũng ra"><span class="o"></span><span class="t"><b>Tính giá trị đa thức tại giá trị của biến</b><small>NDB00812 — thay số trực tiếp cũng ra</small></span><span class="muc vua">phân vân</span></button></div><button class="khac">Dạng khác…</button><button class="ok" disabled title="chọn kho để duyệt">✓ Duyệt</button></div>
+        <div class="hang"><div class="chon"><span class="kho"><span class="doi" title="Kho trên lớp — chọn vai: bài Giảng hoặc bài Luyện trên lớp"><button data-kho="Trên lớp" data-vai="📘 Giảng">🏫 Lớp · Giảng</button><button data-kho="Trên lớp" data-vai="✏ Luyện">Luyện</button></span><button data-kho="Bài tập">📚 Bài tập</button><button data-kho="Test">🎯 Test</button></span><i class="ngan"></i><span class="nhan"><button>⭐ Standard</button><button class="tg" data-cho="🔁 chờ Claude giải lại" title="Lời giải sai / chưa đúng ý — Claude đọc và giải lại. Bấm là ghi ngay, không chờ Duyệt; câu vẫn dùng được trong lúc chờ.">🔁 Giải lại</button></span></div></div>
       </div></div>
     </div>
   </div>
@@ -206,9 +206,8 @@
       </div>
       <div class="ben"><div class="duyet">
         <div class="hang"><div class="dang">
-          <div class="trong" title="THIẾU DẠNG: toán thực tế lập đa thức">Claude chưa xếp được — thiếu dạng "toán thực tế lập đa thức"</div></div><button class="khac" data-chon="Bài toán thực tế dẫn đến nhân đa thức">Chọn dạng…</button></div>
-        <div class="hang"><div class="chon"><span class="kho"><span class="doi" title="Kho trên lớp — chọn vai: bài Giảng hoặc bài Luyện trên lớp"><button data-kho="Trên lớp" data-vai="📘 Giảng">🏫 Lớp · Giảng</button><button data-kho="Trên lớp" data-vai="✏ Luyện">Luyện</button></span><button data-kho="Bài tập">📚 Bài tập</button><button data-kho="Test">🎯 Test</button></span><i class="ngan"></i><span class="nhan"><button>⭐ Standard</button></span></div></div>
-        <button class="ok" disabled title="chọn kho để duyệt">✓ Duyệt</button>
+          <div class="trong" title="THIẾU DẠNG: toán thực tế lập đa thức">Claude chưa xếp được — thiếu dạng "toán thực tế lập đa thức"</div></div><button class="khac" data-chon="Bài toán thực tế dẫn đến nhân đa thức">Chọn dạng…</button><button class="ok" disabled title="chọn kho để duyệt">✓ Duyệt</button></div>
+        <div class="hang"><div class="chon"><span class="kho"><span class="doi" title="Kho trên lớp — chọn vai: bài Giảng hoặc bài Luyện trên lớp"><button data-kho="Trên lớp" data-vai="📘 Giảng">🏫 Lớp · Giảng</button><button data-kho="Trên lớp" data-vai="✏ Luyện">Luyện</button></span><button data-kho="Bài tập">📚 Bài tập</button><button data-kho="Test">🎯 Test</button></span><i class="ngan"></i><span class="nhan"><button>⭐ Standard</button><button class="tg" data-cho="🔁 chờ Claude giải lại" title="Lời giải sai / chưa đúng ý — Claude đọc và giải lại. Bấm là ghi ngay, không chờ Duyệt; câu vẫn dùng được trong lúc chờ.">🔁 Giải lại</button></span></div></div>
       </div></div>
     </div>
   </div>
@@ -286,9 +285,8 @@
       </div>
       <div class="ben"><div class="duyet">
         <div class="hang"><div class="dang">
-          <button class="ung on" title="Tứ giác › Hình chữ nhật · HH00061"><span class="o"></span><span class="t"><b>Hình chữ nhật</b><small>Tứ giác › Hình chữ nhật · HH00061</small></span><span class="muc cao">chắc</span></button></div><button class="khac">Bài khác…</button></div>
-        <div class="hang"><div class="chon"><span class="kho"><span class="doi" title="Kho trên lớp — chọn vai: bài Giảng hoặc bài Luyện trên lớp"><button data-kho="Trên lớp" data-vai="📘 Giảng">🏫 Lớp · Giảng</button><button data-kho="Trên lớp" data-vai="✏ Luyện">Luyện</button></span><button data-kho="Bài tập">📚 Bài tập</button><button data-kho="Test">🎯 Test</button></span><i class="ngan"></i><span class="nhan"><button>⭐ Standard</button><button class="loc">Đường cao tam giác vuông</button><button class="loc">Trung tuyến cạnh huyền</button><button class="loc">Ôn thi</button></span></div></div>
-        <button class="ok" disabled title="chọn kho để duyệt">✓ Duyệt<br>cả bài</button>
+          <button class="ung on" title="Tứ giác › Hình chữ nhật · HH00061"><span class="o"></span><span class="t"><b>Hình chữ nhật</b><small>Tứ giác › Hình chữ nhật · HH00061</small></span><span class="muc cao">chắc</span></button></div><button class="khac">Bài khác…</button><button class="ok" disabled title="chọn kho để duyệt">✓ Duyệt cả bài</button></div>
+        <div class="hang"><div class="chon"><span class="kho"><span class="doi" title="Kho trên lớp — chọn vai: bài Giảng hoặc bài Luyện trên lớp"><button data-kho="Trên lớp" data-vai="📘 Giảng">🏫 Lớp · Giảng</button><button data-kho="Trên lớp" data-vai="✏ Luyện">Luyện</button></span><button data-kho="Bài tập">📚 Bài tập</button><button data-kho="Test">🎯 Test</button></span><i class="ngan"></i><span class="nhan"><button>⭐ Standard</button><button class="tg" data-cho="🔁 chờ Claude giải lại" title="Lời giải sai / chưa đúng ý — Claude đọc và giải lại. Bấm là ghi ngay, không chờ Duyệt; câu vẫn dùng được trong lúc chờ.">🔁 Giải lại</button><button class="tg" data-cho="🖼 chờ Claude vẽ lại hình" title="Hình xấu — Claude vẽ lại bằng code. Bấm là ghi ngay, không chờ Duyệt.">🖼 Vẽ lại hình</button><button class="loc">Đường cao tam giác vuông</button><button class="loc">Trung tuyến cạnh huyền</button><button class="loc">Ôn thi</button></span></div></div>
       </div></div>
     </div>
   </div>
@@ -315,7 +313,13 @@ document.querySelectorAll('.duyet').forEach((d) => {
   const noiUng = (u) => u.onclick = () => { d.querySelectorAll('.ung').forEach((x) => x.classList.remove('on')); u.classList.add('on'); kiem() }
   d.querySelectorAll('.ung').forEach(noiUng)
   nutKho.forEach((b) => b.onclick = () => { nutKho.forEach((x) => x.classList.remove('on')); b.classList.add('on'); kiem() })
-  d.querySelectorAll('.nhan button').forEach((b) => b.onclick = () => b.classList.toggle('on'))
+  d.querySelectorAll('.nhan button').forEach((b) => b.onclick = () => {
+    b.classList.toggle('on'); if (!b.classList.contains('tg')) return
+    // 🔁 / 🖼 ghi NGAY (không chờ Duyệt); đang chờ Claude sửa thì chưa chép lên Kho trên lớp được
+    const dapan = d.closest('.cau').querySelector('.dapan'); dapan.querySelectorAll('.cho').forEach((x) => x.remove())
+    const cho = [...d.querySelectorAll('.tg.on')]; cho.forEach((t) => { const c = document.createElement('span'); c.className = 'cho'; c.textContent = t.dataset.cho; dapan.append(c) })
+    d.querySelectorAll('.doi button').forEach((k) => { k.disabled = cho.length > 0; if (k.disabled) k.classList.remove('on') }); kiem()
+  })
   const khac = d.querySelector('.khac[data-chon]')
   if (khac) khac.onclick = () => {   // giả lập hộp "Chọn dạng" sẵn có trả về một dạng
     const tr = d.querySelector('.trong'); if (!tr) return
