@@ -83566,3 +83566,23 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 **Kiểm qua app PH:** view `muc_tieu_tuan_chot_view` bên DB bkdemy-ph đọc đủ 431 dòng, dòng nào cũng có cờ `tong_ket`. Chạy app PH local + link xem thử một PH có con trong sổ: ô trang chủ hiện "Tổng kết tuần trước · 📋 Tuần 30/11 – 06/12 · Toán · đã chốt · tiến độ · việc · hạng #20 / 310 bạn · 3/3 nhóm đạt · Xem tổng kết ›"; bấm vào ra tờ "Tổng kết tuần trước", không có "Sắp tới", ghi "Chốt 00:00 T2 07/12 · không sửa sau khi chốt". ⇒ khoản "ô trang chủ app PH chưa xem bằng dữ liệu thật" ở mục trước đã đóng.
 
 **Lưu ý:** dòng sổ tính tại mốc 00:00 07/12 nhưng `chot_at` = 08/12 16:55–16:56 (lúc chốt bù); tờ trên app ghi mốc đóng tuần, không ghi giờ chốt bù. Production chưa có code mới tới khi deploy (ERP + app HS bấm tay; app PH đã push `main`).
+
+### 08/12 (tối) — Sửa LUẬT: luồng nhập chính = tài liệu vào → giải → ghi CHỜ DUYỆT → máy đề xuất dạng → người duyệt mới vào kho
+
+**Lệnh (Thùy):** "Cập nhật lại spec giải bài và spec kho đi. Từ giờ luồng chính nhập là phải như thế: đưa tài liệu vào · giải bài theo spec giải bài và ghi vào DB Chờ duyệt · phân dạng đề xuất để người duyệt. Duyệt xong mới vào DB chính thức."
+
+**Làm (chỉ TÀI LIỆU — không đụng code, không đụng DB):**
+- `spec-giai-bai.md`: đầu file + §A1.6 (nguyên tắc 6: mọi câu ghi chờ duyệt, máy chỉ đề xuất dạng) · §A3 (phân dạng = ĐỀ XUẤT, bảng ba ca: chắc một dạng / phân vân hai dạng / để trống; dạng chưa có lý thuyết tối đa mức `vua`) · §A9 · §A10 (trường tuỳ chọn `dang2=` — ứng viên thứ hai) · §C1 · §C2 (trạm 7 thôi xếp làn, trạm 8 ghi chờ duyệt + đề xuất, thêm trạm 9 người duyệt) · §C3 (lô mẫu thôi vai mở làn) · §C4 (điều khoản chuyển tiếp) · **§C6 viết lại** (bỏ "Điều kiện TỰ VÀO KHO", bảng ĐƯỜNG VÀO KHO mới) · §C7 · §C10 #23 (danh sách code còn lệch) · §C11 (bài lẻ cũng ghi chờ duyệt) · §C13 (ghi chú clone giữ nguyên) · mục Khối 8T · E1 · E3.
+- `spec-kho-cau-hoi.md`: §2 (định nghĩa chờ duyệt / vào kho chính thức + bảng đường ký `da_duyet`) · §9 · §10.1 · §10.3 · §10.4 · §11.1 · §11.2 (thêm bước 5 người duyệt) · §11.4 · §18.1 · §18.3 · §18.4 (D3 viết lại) · §18.5.
+- `CLAUDE.md` §7 (ba dòng trỏ) · `SPEC-INDEX.md` · `.claude/commands/nhap-de-thi.md` · `.claude/commands/nhap-kho.md` (lệnh dừng ở bước ghi chờ duyệt).
+
+**Quyết định (CTO, đã ghi nhãn "chờ Thùy xác nhận" tại chỗ):**
+- "Luồng chính nhập" hiểu là MỌI đường đưa tài liệu vào (đề thi · đề cương · sách · tài liệu · ảnh · bài học Hình · bài lẻ), không riêng đề thi.
+- Bài lẻ theo chỉ định (§C11) và lô 8T mới (ngoại lệ tự duyệt 10/10 · 18/11) cũng ghi chờ duyệt — lệnh 08/12 mới hơn, không nêu ngoại lệ; ghi chờ duyệt là mặc định đảo lại được.
+- Clone (§C13) KHÔNG đổi — không phải nhập tài liệu; đã hỏi lại ở `spec-kho-cau-hoi.md` §18.5.
+- "DB Chờ duyệt" = dòng thật trong bảng câu với `da_duyet = false` (E1 "một trạng thái chờ duy nhất"), không dựng bảng nháp mới.
+- Lượt sửa đổi mã `luat:` mọi khối nhưng không đổi luật giải ⇒ tệp soạn dở của các phiên giải đề vẫn hợp lệ (§C4), không soạn lại.
+
+**Rà code (chỉ đọc) — chỗ còn lệch luật mới, chưa sửa, chờ lệnh (D3):** câu Đúng/Sai: `_kho_insert.mjs` ghi thẳng `*_bdm_kho_ds` nguồn `ai` ⇒ trigger `_bdm_tu_duyet_sau_gan` tự duyệt ngay lúc ghi · trigger đó còn sống · cổng `dung-de-tu-soan.mjs` chưa đọc `dang2=` (hiện bỏ qua, không lỗi) · câu Hình chưa có đề xuất bài đích / bảng duyệt · `gan-bdm-nhom.mjs`, `tu-duyet.mjs`, `nhap_hh_tu_draft.mjs --duyet-ai`, `nhap_lo.mjs` còn chế độ tự duyệt · màn Duyệt lời giải AI chưa có ô chọn kho đích. Câu thường Đại / HGT đã đúng luật sẵn (script ghi `da_duyet = false` + đề xuất).
+
+**Kiểm:** `node scripts/kho/cat-luat.mjs <khối> --ma` chạy được cho 6 · 8 · 9 · 8T · 12 (mã mới); EOL các file giữ nguyên (spec CRLF).

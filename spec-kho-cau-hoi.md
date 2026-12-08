@@ -12,7 +12,7 @@
 > Spec này chỉ mô tả **QUY TRÌNH + CÔNG CỤ + DỮ LIỆU**: bước nào · lệnh nào · ghi bảng nào · ai duyệt · tệp trung gian ở đâu — và trỏ đúng mục luật khi cần.
 >
 > **Mục lục.** Phần I (nháp lượt 1): §0 Đích · §1 Một câu gồm gì · §2 Vào kho · §3 MCQ · §4 Điền ô · §5 Clone (mở rộng lượt 2) · §6 Báo sai · §7 Bảng & hàm · §8 Chờ Thùy · §9 Lịch sử.
-> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)** · **§17 Tag ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình + ⇄ Chuyển kho 3 kho (Thùy 05/12 — luật chốt; T1–T3 đã build 05–06/12, T4–T5 chưa)** · **§18 Duyệt câu vào kho BẰNG TAY ngay trong Kho đề thi (Thùy 08/12 — luật chốt; D0–D2 đã build 08/12 cho câu Đại + Hình giải tích, D3–D5 chưa)**.
+> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)** · **§17 Tag ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình + ⇄ Chuyển kho 3 kho (Thùy 05/12 — luật chốt; T1–T3 đã build 05–06/12, T4–T5 chưa)** · **§18 Duyệt câu vào kho BẰNG TAY ngay trong Kho đề thi (Thùy 08/12 — luật chốt; D0–D2 đã build 08/12 cho câu Đại + Hình giải tích, D3–D5 chưa)** · **⭐ luồng nhập chính 08/12: tài liệu vào → giải → ghi CHỜ DUYỆT → máy đề xuất dạng → người duyệt mới vào kho (§2, §10.1, §11, §18.1)**.
 > (Giữ số mục lượt 1 vì §8 và chỗ khác đã trỏ theo số.)
 >
 > **Lượt 2 đã sửa ở Phần I:** tiêu đề · khối "Không thuộc" (nhập kho chuyển vào spec này, luật vẫn ở `spec-giai-bai`) · §5 thêm §5.0 ba đường clone + hợp nhất `spec-clone-ai` · §7 thêm dòng nhập kho / đề thi / hiển thị / hình, bỏ `clone-batch-lap.mjs` (không tồn tại) · §8 thêm L14–L22, Q8–Q13 · §9 thêm dòng quyết định của phần mới.
@@ -76,15 +76,19 @@ kho_chuan = _kho_cau_chuan(da_duyet, kiem_may, created_at, giai_method)   -- c�
 - **Câu cũ**: tạm dùng tới khi được quét; máy/AI báo `nghi` ⇒ rút ngay; lời giải do Claude Code ghi mà chưa duyệt ⇒ không dùng. Còn **353 câu Đại + 1 câu HGT** đang "tạm dùng" (17/11). Quét xong ⇒ migration mới bỏ vế thứ hai, kho chuẩn = `da_duyet` thuần (§8 câu hỏi Q6).
 - **Hình** đang dùng công thức RIÊNG `(not rut_khoi_kho) and (da_duyet or kiem_may <> 'nghi')` — không có mốc ngày bật ⇒ lệch, §8 L2.
 
+**⭐ Luồng nhập chính (Thùy 08/12):** *đưa tài liệu vào → giải theo `spec-giai-bai` và ghi DB ở trạng thái CHỜ DUYỆT → máy ĐỀ XUẤT dạng để người duyệt → duyệt xong câu mới vào kho chính thức.*
+"Chờ duyệt" = dòng thật trong bảng câu với `da_duyet = false` (chưa thuộc `kho_chuan`, không hàm chọn câu nào lấy); đề xuất dạng nằm ở `*_bdm_de_xuat` (dạng · mức · lý do · ứng viên thứ hai); "vào kho chính thức" = người duyệt bấm Duyệt ⇒ gán dạng + `da_duyet = true`. **Không đường nhập tài liệu nào được tự ký `da_duyet`** — luật: `spec-giai-bai` §C6 (bảng ĐƯỜNG VÀO KHO ở đó là bản gốc; bảng dưới chỉ nói đường nào ghi `duyet_nguon` gì).
+
 **Các đường ký `da_duyet`:**
 
 | Đường | Nguồn ghi | Ở đâu |
 |---|---|---|
-| **⭐ Người duyệt từng câu ngay trên màn đề ở Kho đề thi — ĐƯỜNG CHÍNH từ 08/12 (Thùy)**: chọn dạng (Claude đề xuất) + kho đích (trên lớp · bài tập · test) + nhãn rồi bấm Duyệt | `nguoi` | §18 (luật chốt, chưa build) |
-| Người duyệt trên màn (trưởng khối trở lên; sửa đề / dạng / đáp số / lời giải tại chỗ rồi duyệt) | `nguoi` | màn duyệt kho — quy trình ⇒ `spec-giai-bai` §C1, §C6 |
-| Máy tính lại đáp số khớp (whitelist dạng "đáp số = giá trị biểu thức", `mcq-auto`) | `may` | `scripts/kho-quet-dapso.mjs` |
-| Dây chuyền giải bài đủ 4 điều kiện làn 🟢 | `ai` | `spec-giai-bai` §C6 |
-| **Tự duyệt sau gán dạng** — dòng gán nguồn `ai` vào `*_bdm_gan_cau` / `*_bdm_kho_ds` ⇒ câu chưa duyệt, chưa rác, không `nghi`, đủ đáp án (`_bdm_du_dap_an`) thành `da_duyet`, `duyet_nguon='ai'` | `ai` | trigger `_bdm_tu_duyet_sau_gan` (mig `202611051930`) |
+| **⭐ Người duyệt từng câu ngay trên màn đề ở Kho đề thi — ĐƯỜNG CHÍNH từ 08/12 (Thùy)**: chọn dạng (Claude đề xuất) + kho đích (trên lớp · bài tập · test) + nhãn rồi bấm Duyệt | `nguoi` | §18 (đã build 08/12 cho câu Đại + Hình giải tích — `fn_de_thi_duyet_vao_kho`) |
+| Người duyệt trên màn "Duyệt lời giải AI" (trưởng khối đúng khối trở lên; sửa đề / dạng / đáp số / lời giải tại chỗ rồi duyệt) — cho câu KHÔNG thuộc đề nào ở Kho đề thi (sách chưa thành đề, bài lẻ, nhập lẻ, kho cũ) | `nguoi` | màn duyệt kho — quy trình ⇒ `spec-giai-bai` §C6, E1 |
+| Máy tính lại đáp số khớp (whitelist dạng "đáp số = giá trị biểu thức", `mcq-auto`) — chỉ khi QUÉT kho cũ, không phải đường nhập | `may` | `scripts/kho-quet-dapso.mjs` |
+| Clone do Claude sinh và kiểm (không phải nhập tài liệu; còn tự duyệt — chờ Thùy nói có đổi không, §18.5) | `ai` | `spec-giai-bai` §C13 |
+| ~~Dây chuyền giải bài đủ điều kiện làn 🟢~~ — **ĐÓNG 08/12**: dây chuyền nhập tài liệu chỉ ghi chờ duyệt + đề xuất. Câu đã tự duyệt trước 08/12 giữ nguyên | (`ai`, lịch sử) | `spec-giai-bai` §C6 |
+| **Tự duyệt sau gán dạng** — dòng gán nguồn `ai` vào `*_bdm_gan_cau` / `*_bdm_kho_ds` ⇒ câu chưa duyệt, chưa rác, không `nghi`, đủ đáp án (`_bdm_du_dap_an`) thành `da_duyet`, `duyet_nguon='ai'`. **Trigger CÒN trong DB; từ 08/12 luồng nhập không được ghi dòng gán nguồn `ai` nữa** nên chỉ đường clone còn chạm tới. Lệch đang có: câu Đúng/Sai của tài liệu mới vẫn bị ghi thẳng chủ đề nguồn `ai` ⇒ còn tự duyệt (`spec-giai-bai` §C10 #23) | `ai` | trigger `_bdm_tu_duyet_sau_gan` (mig `202611051930`) |
 
 - **Chặn:** câu đang ở dạng chờ không duyệt được (`_trg_chan_duyet_dang_cho`) trừ khi đã gán dạng bài bản đồ mới (Đ/S: đã có chủ đề kho Đ/S), hoặc đang chạy chế độ "duyệt nội dung, phân dạng sau" (`kho.duyet_noi_dung = on`).
 - Bỏ duyệt (`da_duyet = false`) ⇒ trigger xoá `duyet_nguon` ⇒ câu mới rời kho ngay.
@@ -374,6 +378,7 @@ Nút "✨ Clone → đưa vào hàng đợi" (`queueClone` → `createYeuCauClon
 | 17/11 | Thùy | Spec kho gồm cả nhập kho từ ảnh, từ đề thi, clone, quy chuẩn hiển thị, vẽ lại hình (lượt 2 của nháp này) |
 | 20/11 | Thùy | "Tiếp tục hoàn thiện các vấn đề còn dở" ⇒ làm Q3/Q4/Q9/Q10/Q12 và nửa Q11 (bảng tiến độ cuối §8); Q2 chờ gật |
 | 21/11 | Thùy | "Đọc spec mới và cập nhật tình trạng kho câu hỏi" ⇒ đọc `spec-giai-bai` §C13 (đường clone tự duyệt, phiên fill kho K6–K8) rồi cập nhật bảng tiến độ §8: Q11 có đường máy; thêm dòng số đo độ đầy kho (mốc 30 và 50); `do-dang-du-cau.mjs` in sẵn tóm tắt. Chưa quyết thêm gì: Q2, 3 form sai, 5.684 nháp cũ, Q13 vẫn chờ Thùy. |
+| 08/12 | Thùy | **Luồng nhập chính:** đưa tài liệu vào → giải theo `spec-giai-bai` và ghi DB CHỜ DUYỆT → máy đề xuất dạng để người duyệt → duyệt xong mới vào kho chính thức. Bỏ làn tự vào kho cho mọi tài liệu nhập; chỗ duyệt chính = màn đề ở Kho đề thi (§2, §10.1, §11, §18; luật `spec-giai-bai` §C6). Clone chưa đổi (chờ Thùy) |
 
 ---
 
@@ -384,6 +389,8 @@ Nút "✨ Clone → đưa vào hàng đợi" (`queueClone` → `createYeuCauClon
 ## 10. Nhập kho từ ảnh / tài liệu
 
 ### 10.1 Các đường vào
+
+**Mọi đường dưới đây đi MỘT luồng (Thùy 08/12, §2):** tài liệu vào → giải → ghi **chờ duyệt** (`da_duyet = false`) + **đề xuất dạng** → người duyệt trên ERP mới đưa câu vào kho. Cột "Ghi vào" = bảng câu nơi dòng chờ duyệt nằm, KHÔNG có nghĩa là câu đã vào kho. Bước gán dạng / tự duyệt của từng đường (`gan-bdm-nhom.mjs`, `tu-duyet.mjs`, `--duyet-ai`…) **không chạy nữa** trừ khi Thùy ra lệnh riêng cho một lô (`spec-giai-bai` §C6).
 
 | Đường | Khi nào | Lệnh / công cụ | Ghi vào |
 |---|---|---|---|
@@ -409,8 +416,8 @@ Khoá upload `SUPABASE_SERVICE_ROLE` có sẵn trong `.env.local`, chỉ dùng t
 
 ### 10.3 Dây chuyền (tóm — luật ở `spec-giai-bai` Phần C)
 
-Chuẩn bị + bóc (máy) → đo trùng kho → nạp luật một lần cho batch (`node scripts/kho/cat-luat.mjs <khối> --ra <thư mục>` ⇒ `brief-soan.md` + `brief-soat.md`, dòng đầu `luat: <mã>`) → phân dạng (Sonnet) → giải (Sonnet) → kiểm (máy + Opus giải mù) → cổng + xếp làn → ghi DB.
-Vai, lô mẫu, phần Opus kiểm, điều kiện tự vào kho, nhãn dữ liệu: `spec-giai-bai` §C1–§C7. Code còn nợ so với luật (làn tự vào kho, mẫu 15 %…): `spec-giai-bai` §C10.
+Chuẩn bị + bóc (máy) → đo trùng kho → nạp luật một lần cho batch (`node scripts/kho/cat-luat.mjs <khối> --ra <thư mục>` ⇒ `brief-soan.md` + `brief-soat.md`, dòng đầu `luat: <mã>`) → phân dạng = ĐỀ XUẤT dạng (Sonnet) → giải (Sonnet) → kiểm (máy + Opus giải mù) → cổng → ghi DB **chờ duyệt + đề xuất dạng** → **NGƯỜI DUYỆT trên ERP** (màn đề ở Kho đề thi §18; câu không thuộc đề nào: màn Duyệt lời giải AI) ⇒ câu vào kho.
+Vai, lô mẫu, phần Opus kiểm, luồng ghi chờ duyệt – người duyệt, nhãn dữ liệu: `spec-giai-bai` §C1–§C7. Code còn nợ so với luật (trigger tự duyệt còn sống, câu Đúng/Sai, ứng viên thứ hai, mẫu 15 %…): `spec-giai-bai` §C10.
 
 ### 10.4 Ghi DB — quy ước của công cụ
 
@@ -418,7 +425,7 @@ Vai, lô mẫu, phần Opus kiểm, điều kiện tự vào kho, nhãn dữ li�
 - **Mã câu**: script cấp (`_kho_insert.mjs`, khoá advisory theo dạng); JSON đầu vào không truyền `ma_cau` (§1).
 - **Trùng**: `insertCauBatch` so `noi_dung` sau chuẩn hoá (chữ thường, bỏ mọi khoảng trắng) với kho + trong lô ⇒ trả mã câu cũ ở đúng vị trí, không chèn (`--cho-trung` chỉ khi cố ý). Trùng khác cách gõ ⇒ `kho/sach/loc-trung.mjs` (3 mức). Trùng hai nguồn Word / PDF chưa bắt được (§11.5).
 - **Dạng**: khối chạy bản đồ mới (`select public._bdm_ds_khoi_chay()`) ⇒ `dang_chinh` luôn = dạng chờ của khối (`…000000`); dạng bài qua trường `dang_bai` (NDB…) ⇒ `*_bdm_de_xuat` nguồn `ai`, hoặc `dang_bai_chot: true` ⇒ gán thẳng nguồn `nguoi`; câu Đ/S: `chu_de` (NCD…) ⇒ `*_bdm_kho_ds`, mệnh đề không mang dạng. Không chắc dạng ⇒ bỏ trống (câu ở dạng chờ). Khối cấp 1 / KHTN giữ cách cũ.
-- **Làn**: `da_duyet` ghi theo `spec-giai-bai` §C6; câu có cờ ⇒ `kiem_may='nghi'` + lý do ⇒ hàng duyệt trưởng khối. Trigger tự duyệt sau gán dạng: §2.
+- **Chờ duyệt (Thùy 08/12)**: mọi câu của luồng nhập ghi `da_duyet = false`; script nhập không đặt `true`, không ghi dòng gán nguồn `ai` (`spec-giai-bai` §C6). Câu có cờ ⇒ thêm `kiem_may='nghi'` + lý do để người duyệt xem kỹ. Trigger tự duyệt sau gán dạng còn trong DB: §2.
 - **Nhãn**: `nguon_giai` · `giai_method` · `ai_model` theo `spec-giai-bai` §C7 (đường đề thi đang ghi sai — §8 L15).
 - **Sổ nhập**: `nhap_kho_log` (sha256 tệp ⇒ chạy lại báo "đã có"; `loi` khác null = lần hỏng, chạy lại được).
 
@@ -441,7 +448,7 @@ Vai, lô mẫu, phần Opus kiểm, điều kiện tự vào kho, nhãn dữ li�
 
 ### 11.1 Một đầu vào → hai đầu ra (Thùy 20/09, `spec-de-thi` §0–§1)
 
-Một đề (Word / PDF) ⇒ **(1)** từng câu vào kho như mọi câu (`nguon='de_thi'`; câu trùng trỏ về câu cũ, không đẻ bản sao) **và (2)** đề giữ nguyên cấu trúc (phần · thứ tự · điểm · thời gian), dùng được ngay trên app. Câu chỉ sống ở kho; đề chỉ **trỏ** tới câu (mô hình item bank + test form, IMS-QTI `assessmentTest → section → itemRef`).
+Một đề (Word / PDF) ⇒ **(1)** từng câu ghi vào bảng câu ở trạng thái CHỜ DUYỆT kèm đề xuất dạng (`nguon='de_thi'`; câu trùng trỏ về câu cũ, không đẻ bản sao) — **người duyệt bấm Duyệt trên màn đề thì câu mới vào kho** (Thùy 08/12, §18) **và (2)** đề giữ nguyên cấu trúc (phần · thứ tự · điểm · thời gian), dùng được ngay trên app. Câu chỉ sống ở kho; đề chỉ **trỏ** tới câu (mô hình item bank + test form, IMS-QTI `assessmentTest → section → itemRef`).
 
 ### 11.2 Quy trình (`.claude/commands/nhap-de-thi.md`, `spec-de-thi` §10.3, §10.8)
 
@@ -452,7 +459,8 @@ Một đề (Word / PDF) ⇒ **(1)** từng câu vào kho như mọi câu (`nguo
 | 1b. Claude kiểm bóc | mở TỪNG ảnh trang so từng câu, xem từng hình cắt (sai khung ⇒ sửa `box` trong `gemini-trang.json` rồi `--dung-lai`, không gọi lại Gemini); mọi sửa ghi `<work>/quyet.mjs` (mỗi sửa một dòng lý do) | chạy lại được: bóc → `quyet` |
 | 2. Phân dạng + giải + kiểm | tệp soạn `<MA>.soan.md` (khuôn `spec-giai-bai` §A10) → `node scripts/kho/de-thi/dung-de-tu-soan.mjs <MA>.soan.md --lam-viec "<work>" --khoi <k> --chi-kiem` tới khi "✔ đạt cổng"; bỏ `--chi-kiem` ⇒ dựng `de.json` (bản Gemini đổi tên `de.boc.json`) | cổng đọc cả dòng `**Hình:** … \| nguon=…` |
 | 3. Ghi | `node --env-file=.env scripts/kho/de-thi/ghi.mjs "<work>"` (ROLLBACK, in một dòng / câu) → `… --ghi` | một transaction: câu → kho · đề + phần + câu · `nhap_kho_log`; ảnh → `kho-anh`, PDF gốc → `kho-tailieu` (ngoài transaction) |
-| 4. Kiểm trên ERP | Học thuật › Kho đề thi: đủ câu, công thức render, hình hiện | báo: tên đề · số câu theo kho · vào kho / hàng duyệt · `tai_lieu.id` |
+| 4. Kiểm trên ERP | Học thuật › Kho đề thi: đủ câu, công thức render, hình hiện | báo: tên đề · số câu theo kho · số câu chờ duyệt (đề xuất một dạng / hai dạng / để trống · câu có cờ) · `tai_lieu.id` |
+| 5. **Người duyệt** (không phải việc của dây chuyền) | trưởng khối đúng khối mở đề ở Kho đề thi, đi từng câu: dạng + kho đích + nhãn → ✓ Duyệt (§18) | câu vào kho chính thức; đầu màn đếm "Đã vào kho n / tổng" |
 
 - **Batch nhiều đề** (bộ toanmath…): sổ `kho-rules/dai/lo/toanmath/TINH-TRANG.md` tự sinh bằng `tinh-trang.mjs`, chạy lại sau mỗi việc; đề treo ghi tay `batch/<B>/treo.json`; hình nháp đẩy bằng `anh-batch.mjs day <BATCH> <MA…>`; đo bộ đề đã tải so với DB: `kho/de-thi/do-toanmath.mjs` (chỉ đọc). Thứ tự làm, quản batch: `spec-giai-bai` §C8.
 - **Bộ đề đặc thù** có script riêng cùng khuôn (vd CLC lớp 6: `tach-clc6` → `dau-vao-clc6` → `gom-soan-clc6` → `gom-kiem-clc6` → `ap-soat-clc6` → `so-ba-nguon` → `ghi-clc6`; `k*-ghi-het.sh` ghi theo khối). Tạo bộ mới thì chép khuôn, không tạo luật mới.
@@ -477,7 +485,7 @@ Invariant "đề thiếu gì" (pure-derive, không cột trạng thái): `fn_de_
 | Lời giải soạn lại cho đề đã ghi (theo sha256) | `kho/de-thi/cap-nhat-loi-giai.mjs` — chỉ đè câu CHƯA duyệt do chính đề đó đẻ ra |
 | Người duyệt quyết sửa đề một câu (đề in lỗi) | `kho/de-thi/sua-cau-de.mjs` |
 | Bù nhãn gốc câu cho đề ghi trước khi `ghi.mjs` biết nhãn | `kho/de-thi/ghi-nhan-cau.mjs` |
-| Đề đã qua dây chuyền 2 nhân chứng, Thùy bảo "đưa lên app" | `kho/de-thi/duyet-de-ai.mjs <tai_lieu_id>… [--ghi]` — duyệt mọi câu (`duyet_nguon='ai'`) + `tai_lieu.duyet_at`, `duyet_boi` null = máy; chặn như `fn_de_thi_duyet` khi `fn_de_thi_thieu` còn câu chặn |
+| Đề đã qua dây chuyền 2 nhân chứng, Thùy bảo "đưa lên app" | `kho/de-thi/duyet-de-ai.mjs <tai_lieu_id>… [--ghi]` — duyệt mọi câu (`duyet_nguon='ai'`) + `tai_lieu.duyet_at`, `duyet_boi` null = máy; chặn như `fn_de_thi_duyet` khi `fn_de_thi_thieu` còn câu chặn. **Từ 08/12 không thuộc luồng chính** (luồng chính: người duyệt từng câu trên màn đề) — chỉ chạy khi Thùy ra lệnh riêng cho đề cụ thể |
 | Bài tự luận Hình của đề ⇒ kho Hình–Luyện | `scripts/hinh-luyen/nhap_tu_de_thi.mjs --khoi <k> [--ghi]` (chép, không sửa câu gốc) — luật cây Hình ⇒ spec #2 |
 
 **Ranh giới:** màn Kho đề thi (tab Chờ duyệt / Sẵn sàng / Đã giao / Đề cương), màn sửa + Duyệt đề (`DeThiSoan`), Giao 3 chế độ, đồng hồ, chấm, thi trên lớp / tự luyện ⇒ **spec #4** (`spec-de-thi` §5–§10.9). Luật giải · gán dạng · duyệt câu của đề ⇒ `spec-giai-bai`.
@@ -836,7 +844,8 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 
 ### 18.1 Luật (Thùy 08/12)
 
-- **Nguồn chính của kho = Kho đề thi:** đề thi · đề cương · tài liệu khác đã nhập thành đề (`tai_lieu(loai='de_thi')`, §11). Câu vẫn chỉ sống ở kho, đề chỉ trỏ (§11.1 không đổi).
+- **⭐ Luồng nhập chính (Thùy 08/12, lệnh thứ hai trong ngày):** *"Từ giờ luồng chính nhập là phải như thế: đưa tài liệu vào → giải bài theo spec giải bài và ghi vào DB Chờ duyệt → phân dạng đề xuất để người duyệt. Duyệt xong mới vào DB chính thức."* ⇒ áp cho MỌI tài liệu nhập (đề thi · đề cương · sách · tài liệu · ảnh · bài học Hình · bài lẻ), không riêng đề thi: dây chuyền chỉ ghi câu chờ duyệt + đề xuất dạng; **không câu nào tự vào kho**. Luật: `spec-giai-bai` §C6; định nghĩa "chờ duyệt / vào kho chính thức" ở dữ liệu: §2.
+- **Nguồn chính của kho = Kho đề thi:** đề thi · đề cương · tài liệu khác đã nhập thành đề (`tai_lieu(loai='de_thi')`, §11). Câu vẫn chỉ sống ở bảng câu, đề chỉ trỏ (§11.1).
 - **Từ 08/12 ưu tiên duyệt TAY.** Chỗ duyệt chính = **màn đề ở Kho đề thi** (`DeThiSoan`) — người duyệt đi từng câu theo đúng bố cục đề, có đề gốc cạnh bên. Màn "Duyệt lời giải AI" còn dùng, là chỗ phụ (câu không thuộc đề nào: clone, nhập lẻ, kho cũ).
 - **Dạng bài do Claude đề xuất, người quyết:**
 
@@ -878,10 +887,10 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 
 ### 18.3 Chạm vào luật và code đang chạy
 
-- **Làn TỰ VÀO KHO (`spec-giai-bai` §C6, trigger `_bdm_tu_duyet_sau_gan`):** từ 08/12 câu của đề thi / đề cương / tài liệu ở Kho đề thi **không tự vào kho nữa** — dây chuyền chỉ ghi ĐỀ XUẤT dạng, người duyệt trên màn đề. Câu đã tự vào kho trước 08/12 giữ nguyên. Các đường khác của bảng ĐƯỜNG VÀO KHO (clone §C13 · chat trưởng khối · bài lẻ §C11 · nhập sách) **chưa đổi** — Thùy chưa nói.
+- **Làn TỰ VÀO KHO (`spec-giai-bai` §C6, trigger `_bdm_tu_duyet_sau_gan`):** từ 08/12 câu của đề thi / đề cương / tài liệu ở Kho đề thi **không tự vào kho nữa** — dây chuyền chỉ ghi ĐỀ XUẤT dạng, người duyệt trên màn đề. Câu đã tự vào kho trước 08/12 giữ nguyên. **Lệnh thứ hai 08/12 ("luồng chính nhập") mở rộng ra mọi tài liệu nhập:** nhập sách · tài liệu · ảnh · bài học Hình · bài lẻ §C11 · lô 8T mới cũng ghi chờ duyệt (bài lẻ và 8T: CTO áp theo lệnh, chờ Thùy xác nhận — §18.5). Chat trưởng khối vốn đã là người bấm duyệt. **Clone §C13 chưa đổi** — không phải nhập tài liệu, Thùy chưa nói.
   - Câu thường: `ghi.mjs` vốn đã ghi đề xuất (không gán) ⇒ chỉ cần điều phối KHÔNG chạy bước "gán thẳng mức cao" cho nguồn đề thi.
   - Câu Đúng/Sai: `ghi.mjs` đang ghi thẳng `*_bdm_kho_ds` nguồn `ai` ⇒ trigger tự duyệt ⇒ phải đổi sang đề xuất chủ đề (D3).
-- **`spec-giai-bai` Phần A (§A3, §A10: thêm trường ứng viên thứ hai `dang2=`) và Phần C (§C2 trạm 7–8 · §C6 bảng đường vào kho · §C10): CHƯA sửa** — sửa hai phần đó là đổi mã `luat:` trong lúc các phiên giải đề đang có tệp soạn dở; gom vào lượt sửa luật kế tiếp (§18.5 câu 3). Phần E1 của file đó đã ghi luật mới (Phần E không đổi mã).
+- **`spec-giai-bai` Phần A (§A1.6 · §A3 · §A9 · §A10: thêm trường ứng viên thứ hai `dang2=`) và Phần C (§C1–§C4 · §C6 viết lại · §C7 · §C10 #23 · §C11): ĐÃ SỬA 08/12** theo lệnh "luồng chính nhập". Lượt sửa đổi mã `luat:` mọi khối nhưng không đổi luật giải ⇒ tệp soạn dở của các phiên giải đề vẫn hợp lệ, không soạn lại (điều khoản chuyển tiếp ở `spec-giai-bai` §C4). **Code dây chuyền CHƯA sửa** — danh sách chỗ lệch ở `spec-giai-bai` §C10 #23 (đợt D3–D4 dưới).
 - Bảng "Các đường ký `da_duyet`" ở §2 đã thêm dòng đường này.
 
 ### 18.4 Việc theo đợt (mỗi đợt DB một migration, xin phép Thùy trước khi áp)
@@ -891,7 +900,7 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 | D0 | Kiểu đề thi mặc định không kẻ dòng: `laKieuDeThi` · `dongMacDinhCuaDe` (`src/lib/dethi.ts`), `DeThiPrintView`, `KhoDeThi` (ẩn ô "Dòng kẻ · cả phần" với đề thi; ô dòng từng câu còn, mặc định 0) | ✅ 08/12 |
 | D1 | DB: cột ứng viên thứ hai ở `*_bdm_de_xuat` · `fn_de_thi_duyet_kho` (đọc) · `fn_de_thi_duyet_vao_kho` (ghi, cổng trưởng khối đúng khối). Chạy thử trong giao dịch rồi huỷ; thử qua REST; đo ms trên đề đông câu nhất | ✅ 08/12 — mig `202612081622_de_thi_duyet_vao_kho` (đọc 429 ms đề 508 câu · 61 ms đề 23 câu; ghi 70–140 ms) |
 | D2 | Màn: `CauThe` chia hai nửa — trái xem câu như bản in + đáp án + lời giải ẩn / hiện, phải bảng Duyệt vào kho (bài nhiều ý: một bảng cho cả bài); bộ đếm, lọc "chỉ câu chưa vào kho", công tắc "Hiện mọi lời giải", gập dòng 🖨 Bản in | ✅ 08/12 cho câu Đại + Hình giải tích — `src/screens/tailieu/DuyetVaoKho.tsx` (`BangDuyetKho`) + `KhoDeThi.tsx`; bảng cho cả bài Hình nhiều ý chờ D4 |
-| D3 | Dây chuyền: ngừng tự duyệt cho nguồn đề thi (bước gán mức cao · câu Đ/S của `ghi.mjs`) + trạm soạn ghi 2 ứng viên (`dang2=`) + lượt sửa luật Phần A / C của `spec-giai-bai` | chưa làm — cần Thùy cho ngày sửa luật |
+| D3 | Dây chuyền theo luồng nhập 08/12, cho MỌI đường nhập tài liệu: câu Đúng/Sai ghi ĐỀ XUẤT chủ đề thay vì ghi thẳng (`_kho_insert.mjs`, cần chỗ lưu đề xuất chủ đề) · cổng đọc `dang2=` + `ghi.mjs` ghi `dang_bai_id_2` / `ly_do_2` · các script còn chế độ tự duyệt (`gan-bdm-nhom.mjs`, `tu-duyet.mjs`, `nhap_hh_tu_draft.mjs --duyet-ai`, `nhap_lo.mjs`) có công tắc ghi chờ duyệt · thu hẹp / gỡ trigger `_bdm_tu_duyet_sau_gan` theo quyết định về clone · màn Duyệt lời giải AI có ô chọn kho đích cho câu không thuộc đề nào | **luật đã sửa 08/12** (`spec-giai-bai` Phần A / C); **code chưa làm — chờ lệnh** (danh sách: `spec-giai-bai` §C10 #23). Trong lúc chờ, điều phối giữ luật bằng cách không chạy bước gán / tự duyệt; riêng câu Đúng/Sai của tài liệu mới còn bị tự duyệt lúc ghi |
 | D4 | Hình–Học: đọc đề xuất bài đích `dang=HH…` (nợ `spec-giai-bai` §C10 #11) để bảng duyệt có đề xuất cho câu Hình | chưa làm |
 | D5 | Danh sách Kho đề thi: mỗi đề hiện "n / tổng câu đã vào kho" + lọc đề còn câu chưa vào kho (đếm ở `fn_de_thi_ds`) | chưa làm |
 
@@ -912,5 +921,7 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 
 1. **Kho trên lớp:** câu gốc ở lại đề, không vào Kho bài tập, không tính mastery khi đề được giao trên app (§18.2) — đúng ý chưa, hay câu chép lên lớp vẫn phải tính mastery theo dạng?
 2. **Đề cương** có cũng mặc định không kẻ dòng như đề thi không (hiện giữ 4 dòng cho câu tự luận)?
-3. **Ngày sửa luật** Phần A / C của `spec-giai-bai` (đổi mã `luat:`): sau khi các phiên giải đề đang chạy ghi xong lô dở.
-4. Clone · chat trưởng khối · bài lẻ có theo luật "ưu tiên duyệt tay" không, hay chỉ đề thi / đề cương?
+3. ~~Ngày sửa luật Phần A / C của `spec-giai-bai`~~ — **đã sửa 08/12** theo lệnh "luồng chính nhập" (tệp soạn dở vẫn hợp lệ, `spec-giai-bai` §C4).
+4. **Clone** (`spec-giai-bai` §C13) có theo luồng "ghi chờ duyệt, người duyệt mới vào kho" không? Hiện GIỮ tự duyệt (Claude sinh + kiểm) vì clone không phải nhập tài liệu.
+5. **Bài lẻ theo chỉ định** (§C11) và **lô 8T mới** (ngoại lệ tự duyệt 10/10 · 18/11): CTO đã áp luồng mới — ghi chờ duyệt, người chỉ định / trưởng khối xem lời giải rồi duyệt. Thùy muốn giữ đường cũ (vào kho luôn) cho hai ca này thì nói.
+6. **Lệnh làm code D3** (dây chuyền còn lệch luật — nặng nhất: câu Đúng/Sai của tài liệu mới còn tự duyệt lúc ghi).

@@ -9,7 +9,9 @@ argument-hint: <co_giai|khong_giai>
 
 **LUẬT: `spec-giai-bai.md` — đọc Phần A + mục khối ở Phần B + Phần C TRƯỚC khi làm.** File này chỉ là THAO TÁC MÁY. Lệch nhau ⇒ spec đúng.
 **Câu Hình K7 · K8 · K9: lời giải theo KHUÔN BƯỚC (spec §A6b, 07/12)** — Phần 2 chia `Bước N: <đích>` + `Vậy …`, mỗi ý một hình giải riêng; không viết Sơ đồ tư duy.
-Hai luồng giống nhau ở mọi trạm (phân dạng trước · Sonnet giải · Opus kiểm · điều kiện vào kho §C6); khác duy nhất: `co_giai` thì lời giải in kèm là
+**LUỒNG (Thùy 08/12, spec §C6):** đưa tài liệu vào → giải → ghi DB ở trạng thái **CHỜ DUYỆT** (`da_duyet = false`) + **ĐỀ XUẤT dạng** → người duyệt (trưởng khối đúng khối) duyệt trên ERP thì câu mới vào kho.
+Lệnh này DỪNG ở bước ghi chờ duyệt: không truyền `dang_bai_chot`, không chạy bước gán dạng / tự duyệt (`gan-bdm-nhom.mjs`, `tu-duyet.mjs`, `bdm-b3-duyet-cao.mjs`…) trừ khi Thùy ra lệnh riêng.
+Hai luồng giống nhau ở mọi trạm (phân dạng trước = đề xuất · Sonnet giải · Opus kiểm · ghi chờ duyệt §C6); khác duy nhất: `co_giai` thì lời giải in kèm là
 nhân chứng (spec §A4 — vẫn tự giải trước). Sách tham khảo: ví dụ → kho trên lớp, bài tập → kho về nhà (spec §A9).
 Đề thi / đề cương ⇒ dùng `/nhap-de-thi` (lưu cả cấu trúc đề).
 
@@ -49,10 +51,10 @@ where khoi='<khối>' and nhanh_bdm='toan' order by thu_tu_chu_de, thu_tu_chuyen
 }
 ```
 
-- Không truyền `ma_cau` (script cấp) và không truyền mã dạng cũ `dang_chinh` với khối bản đồ mới. Không chắc dạng ⇒ bỏ `dang_bai` (câu vào dạng chờ của khối).
+- Không truyền `ma_cau` (script cấp) và không truyền mã dạng cũ `dang_chinh` với khối bản đồ mới. `dang_bai` + `dang_bai_chac` (`cao` | `vua`) là ĐỀ XUẤT cho người duyệt, không phải gán. Không biết dạng ⇒ bỏ `dang_bai` (câu ở dạng chờ của khối, người duyệt tự chọn). Phân vân hai dạng ⇒ `vua` + nêu dạng thứ hai trong `dang_bai_ly_do` (engine chưa nhận ứng viên thứ hai — spec §C10 #23).
 - `dap_an` trắc nghiệm: `A`–`D`, không bọc `$`. Trả lời ngắn là biểu thức ⇒ bọc `$…$`.
 - Câu Đúng/Sai: không `dap_an`, `lua_chon`; có `menh_de: [{noi_dung, dap_an:"D"|"S", loi_giai}]` + `chu_de: "NCD…"`; mệnh đề không mang dạng.
-- Câu có cờ chưa chắc: thêm `"kiem_may_nghi": "<lý do>"` ⇒ vào hàng duyệt trưởng khối.
+- Câu có cờ chưa chắc: thêm `"kiem_may_nghi": "<lý do>"` ⇒ người duyệt thấy cờ và xem kỹ (mọi câu đều chờ duyệt, cờ chỉ đánh dấu câu phải xem kỹ).
 - Ghi JSON ra scratchpad `nhap_kho_<sha8>.json` bằng Write tool.
 
 ## Bước 5 — `insert` (chạy thử trước)

@@ -9,11 +9,14 @@
 >
 > **Cập nhật 07/12 (Thùy):** **mọi lời giải Hình K7 · K8 · K9 theo KHUÔN BƯỚC (§A6b)** — Phần 2 chia `Bước N: <đích>`, mỗi ý một hình riêng ở góc phải lời giải; áp cho mọi đường vào kho (bài học, sách, đề thi, đề cương) và thay Sơ đồ tư duy (§A6) ở K7–K9. Chủ đề Thales K8: phạm vi công cụ ở [K8-15b].
 >
+> **⭐ Cập nhật 08/12 (Thùy) — LUỒNG NHẬP CHÍNH, thay làn "tự vào kho":** *"Từ giờ luồng chính nhập là phải như thế: đưa tài liệu vào → giải bài theo spec giải bài và ghi vào DB Chờ duyệt → phân dạng ĐỀ XUẤT để người duyệt. Duyệt xong mới vào DB chính thức."*
+> Từ 08/12 **không câu nào của tài liệu nhập vào tự vào kho**: dây chuyền ghi câu ở trạng thái CHỜ DUYỆT + ĐỀ XUẤT dạng (một dạng khi chắc · hai dạng khi phân vân · để trống khi không biết); **người duyệt (trưởng khối đúng khối) bấm Duyệt thì câu mới vào kho**. Sửa ở §A1.6 · §A3 · §A9 · §A10 · §C2 · §C3 · §C4 · §C6 · §C7 · §C10 · §C11 · E1. Dòng "Cập nhật 18/11 … điều kiện tự vào kho" phía trên là LỊCH SỬ.
+>
 > | Phần | Nội dung | Ai đọc, lúc nào |
 > |---|---|---|
 > | **A** | Luật CHUNG mọi khối, mọi phần kiến thức | Mọi trạm, đầu mỗi batch |
 > | **B** | Luật theo KHỐI, trong khối chia theo phần kiến thức **Đại · Hình · Hình giải tích** | Trạm làm khối nào đọc mục khối đó |
-> | **C** | DÂY CHUYỀN: thứ tự trạm, ai làm, điều kiện tự vào kho, quản lý batch | Người điều phối (Claude chính) |
+> | **C** | DÂY CHUYỀN: thứ tự trạm, ai làm, ghi CHỜ DUYỆT + đề xuất dạng (người duyệt mới vào kho), quản lý batch | Người điều phối (Claude chính) |
 > | **D** | SỔ SAI LẦM: lỗi hậu kiểm bắt được → luật | Ghi mỗi khi có câu bị báo sai |
 > | **E** | DUYỆT TRÊN ERP · quét lại kho cũ · rà đáp án kho (không phát cho trạm giải) | Người duyệt, điều phối |
 >
@@ -30,7 +33,7 @@
 3. **Phân dạng TRƯỚC, giải SAU.** Giải là để ra lời giải theo đúng phương pháp của dạng, nên phải biết dạng trước.
 4. **Đọc lý thuyết + ví dụ của dạng đã phân rồi mới giải.** Lời giải dùng đúng phương pháp, ký hiệu, mức kiến thức của dạng đó.
 5. **Sonnet giải. Opus kiểm một phần** (§C5).
-6. **Câu đủ điều kiện "chắc" thì vào kho luôn; câu chưa chắc phải qua duyệt** (trưởng khối). Thùy chấp nhận một tỉ lệ lỗi và hậu kiểm: câu lỗi bị xoá + báo ⇒ thành một dòng ở Phần D.
+6. **Mọi câu ghi vào DB ở trạng thái CHỜ DUYỆT; máy chỉ ĐỀ XUẤT dạng; người duyệt xong câu mới vào kho chính thức** (Thùy 08/12 — thay "câu chắc thì vào kho luôn" của 15/11 và 18/11). Không còn làn tự vào kho cho tài liệu nhập (§C6). Câu lỗi lọt sau khi người đã duyệt: báo sai / xoá ⇒ thành một dòng ở Phần D.
 7. **Giải một loạt tài liệu: đọc luật MỘT lần rồi giải cả batch.** Một batch = một khối, một loại kì / một cuốn sách.
 
 ## A2. Phạm vi kiến thức
@@ -42,7 +45,7 @@
   - **Tính chất quen miệng mà không có trong whitelist ⇒ TỰ CHỨNG MINH tại chỗ bằng whitelist** (vd "hai đường chéo cắt nhau tại trung điểm" không được dùng làm dấu hiệu ở K7; "phân giác của tam giác cân cũng là trung tuyến" phải chứng minh bằng tam giác bằng nhau).
   - **Không chứng minh được trong whitelist** ⇒ KHÔNG giải bằng công cụ ngoài. Ghi `DE_SAU (<mã bài cần>)` (chép đề + 1 dòng lí do), câu **không vào kho** và không đưa vào tài liệu cho học sinh. **Cấm dùng `**Chưa chắc:**` để "xin phép" dùng công cụ ngoài phạm vi** (cờ đó chỉ dành cho hai cách hiểu đề hoặc không thử lại được).
   - **Áp NGƯỢC cho câu đã có trong kho** (trước ngày 28/11 chưa từng bị rà): rà theo đúng hai luật này; câu vi phạm ⇒ `rut_khoi_kho` + báo trưởng khối, KHÔNG sửa lẻ trong tài liệu đã phát. Danh sách nghi ngờ đợt đầu: `reports/ra-pham-vi-hinh7-2026-11-28.md`.
-  - **Máy không bắt được** (đáp số vẫn đúng) ⇒ trạm kiểm (§A13) BẮT BUỘC đọc từng câu theo hai luật này và ghi riêng một dòng "phạm vi: đạt / vi phạm <công cụ>" trong biên bản; thiếu dòng ⇒ biên bản chưa đạt. Cổng tự duyệt (§C6) cũng chỉ cho câu tự vào kho khi trạm kiểm đã ghi "phạm vi: đạt".
+  - **Máy không bắt được** (đáp số vẫn đúng) ⇒ trạm kiểm (§A13) BẮT BUỘC đọc từng câu theo hai luật này và ghi riêng một dòng "phạm vi: đạt / vi phạm <công cụ>" trong biên bản; thiếu dòng ⇒ biên bản chưa đạt. Câu chỉ được ghi vào DB (chờ duyệt, §C6) khi trạm kiểm đã ghi "phạm vi: đạt" cho câu đó.
 - Đề kiểm tra tới đâu thì dùng tới đó: đề giữa kì I không dùng công cụ của kì II (tức luật 2 áp theo mốc đã dạy). Công cụ vượt mốc mà đề buộc phải dùng ⇒ `DE_SAU`, không ép giải.
 - Khối nâng cao (4T, 5T, 8T): theo mục riêng của khối ở Phần B.
 - Không ghi "(như VD 8.1 của sách)" hay trỏ về tài liệu gốc trong lời giải — học sinh không có tài liệu đó.
@@ -64,13 +67,22 @@
 - **Câu nhiều cách giải**: chỉ cần MỘT cách giải thuộc một dạng là câu vào được dạng đó; hai dạng cùng có cách hợp lệ ⇒ dạng sau thắng.
 - Câu **"chọn mệnh đề / khẳng định đúng"**: dạng quyết bởi phương án ĐÚNG, không bởi phương án nhiễu. Câu nhiều ý: theo ý trọng tâm / phần lớn các ý; các ý rải ≥ 2 dạng khác hẳn ⇒ `vua`.
 - Đề phụ thuộc hình mà HÌNH đủ số liệu ⇒ vẫn `cao`; chỉ hạ `vua` khi hình thiếu / không đọc được.
-- Mức chắc: **`cao`** = khớp rõ đúng một dạng (sau khi áp "dạng sau thắng") · **`vua`** = còn dạng khác hợp lý, đề thiếu / lỗi, câu trộn dạng · **trống** = không dạng nào khớp, lý do mở đầu bằng đúng một nhãn:
-  `THIẾU DẠNG: <tên nên có>` | `KHÔNG THUỘC CHỦ ĐỀ: <chủ đề thật>` | `THIẾU HÌNH: …` | `ĐỀ LỖI: …`. **Gán sai ở mức `cao` là lỗi nặng nhất** (mức cao tự vào kho) — thà `vua` / trống.
-- Mã dạng phải có trong bản đồ, chép đúng — không bịa mã. Mỗi câu ghi: mã dạng · mức chắc · một dòng lý do (≤ 25 từ). **Không khớp rõ dạng nào ⇒ để trống** (câu vào dạng chờ của khối, đi làn duyệt) — không ép, không đoán (CLAUDE.md §1.5).
+- **⭐ Máy chỉ ĐỀ XUẤT dạng, không gán (Thùy 08/12).** Kết quả phân dạng của trạm là đề xuất cho người duyệt; người duyệt chọn dạng rồi bấm Duyệt thì câu mới có dạng và vào kho (§C6). Ba ca, đúng như màn duyệt hiện:
+
+  | Trạm ghi | Nghĩa | Màn duyệt |
+  |---|---|---|
+  | `dang=<mã>` · `chac=cao` | **chắc một dạng** — khớp rõ đúng một dạng (sau khi áp "dạng sau thắng") | hiện dạng đó, chọn sẵn |
+  | `dang=<mã>` · `chac=vua` (+ `dang2=<mã>` khi có đúng một dạng khác cùng hợp) | **phân vân** — còn dạng khác hợp lý, đề thiếu / lỗi, câu trộn dạng | hiện cả hai, KHÔNG chọn sẵn cái nào |
+  | `dang=—` | **không biết** — không dạng nào khớp | ô trống, người tự chọn |
+
+  `dang` = ứng viên trạm nghiêng hơn, `dang2` = ứng viên thứ hai (tối đa HAI ứng viên; hơn hai dạng cùng hợp ⇒ ghi hai dạng hợp nhất, phần còn lại nêu ở lý do). `chac=cao` thì không có `dang2`.
+  Để trống thì lý do mở đầu bằng đúng một nhãn: `THIẾU DẠNG: <tên nên có>` | `KHÔNG THUỘC CHỦ ĐỀ: <chủ đề thật>` | `THIẾU HÌNH: …` | `ĐỀ LỖI: …`.
+  **Đề xuất sai ở mức `cao` là lỗi nặng nhất** (dạng mức cao được chọn sẵn trên màn duyệt — người duyệt dễ bấm theo) — thà `vua` / trống.
+- Mã dạng phải có trong bản đồ, chép đúng — không bịa mã. Mỗi câu ghi: mã dạng · mức chắc · một dòng lý do (≤ 25 từ; có ứng viên thứ hai ⇒ thêm một dòng lý do cho nó). **Không khớp rõ dạng nào ⇒ để trống** (câu ở dạng chờ của khối, người duyệt tự chọn dạng) — không ép, không đoán (CLAUDE.md §1.5).
 - Không khớp dạng nào nhưng thấy lặp lại nhiều câu cùng kiểu ⇒ ghi **đề xuất dạng mới** (tên · mô tả · câu làm chứng · dạng gần nhất · vì sao không gộp) cho trưởng khối; không tự thêm vào bản đồ.
-- **Câu Đúng/Sai**: không gán dạng cho cả câu lẫn từng ý — gán **chủ đề** (kho Đúng/Sai cấp chủ đề, Thùy 18/10). Đọc lý thuyết của chủ đề trước khi giải.
+- **Câu Đúng/Sai**: không đề xuất dạng cho cả câu lẫn từng ý — đề xuất **chủ đề** (kho Đúng/Sai cấp chủ đề, Thùy 18/10). Đọc lý thuyết của chủ đề trước khi giải.
 - **Hình**: "dạng" = bài học / mô hình (Phần B, mục Hình).
-- Dạng chưa có lý thuyết ⇒ vẫn gán được, nhưng câu **không** được coi là "chắc" (§C6).
+- Dạng chưa có lý thuyết ⇒ vẫn đề xuất được, nhưng mức tối đa là `vua` (không chọn sẵn trên màn duyệt) và lý do ghi "dạng chưa có lý thuyết".
 
 ## A4. Giải
 
@@ -204,8 +216,9 @@ Vậy $ES\cdot JH=EH\cdot JS$ (đpcm).               ← kết luận của ý, 
 
 ## A9. Theo loại nguồn
 
-- **Đề thi / đề cương**: một đầu vào → hai đầu ra: câu vào kho + đề lưu cấu trúc (`tai_lieu` đề thi) dùng được ngay trên app. Cấu trúc đề: `spec-kho-cau-hoi.md` §11.
-- **Sách tham khảo** (Thùy 27/10): **ví dụ hướng dẫn → KHO TRÊN LỚP** (vai giảng), **bài tập → KHO VỀ NHÀ** (kho câu luyện). Một câu không vào cả hai. Khối / nhánh chưa có kho trên lớp ⇒ để riêng ví dụ, báo.
+- **Mọi loại nguồn đi MỘT luồng (Thùy 08/12):** đưa tài liệu vào → giải theo file này → ghi DB ở trạng thái CHỜ DUYỆT + đề xuất dạng → người duyệt mới vào kho (§C6). Các dòng dưới chỉ nói cái RIÊNG của từng loại nguồn.
+- **Đề thi / đề cương**: một đầu vào → hai đầu ra: câu ghi vào bảng câu ở trạng thái chờ duyệt + đề lưu cấu trúc (`tai_lieu` đề thi) — người duyệt đi từng câu ngay trên màn đề ở Kho đề thi. Cấu trúc đề: `spec-kho-cau-hoi.md` §11; màn duyệt: §18.
+- **Sách tham khảo** (Thùy 27/10): **ví dụ hướng dẫn → KHO TRÊN LỚP** (vai giảng), **bài tập → KHO VỀ NHÀ** (kho câu luyện). Một câu không vào cả hai. Khối / nhánh chưa có kho trên lớp ⇒ để riêng ví dụ, báo. *(Từ 08/12 đây là kho đích trạm ĐỀ XUẤT lúc ghi; kho đích cuối cùng do người duyệt chọn — trên lớp · bài tập · test.)*
 - **Bài học Hình từ Word bài giảng**: ra đủ bài + lý thuyết + câu + hình; lý thuyết của bài chính là phạm vi kiến thức của bài.
 - **Trùng kho**: đo trùng TRƯỚC khi giải; câu trùng trỏ về câu cũ, không đẻ bản sao. Một đề không nhập từ cả hai nguồn Word và PDF (LaTeX hai nguồn khác nhau nên máy không nhận ra trùng).
 
@@ -224,9 +237,11 @@ Vậy $ES\cdot JH=EH\cdot JS$ (đpcm).               ← kết luận của ý, 
 - **Phần**: `## PHẦN <n> | <tên phần như đề in> | <trac_nghiem | dung_sai | tra_loi_ngan | tu_luan>`. Mỗi vùng in riêng (mỗi "ĐỀ SỐ", mỗi phần, mỗi chương) = một PHẦN; chỉ khai PHẦN thật có câu.
 - **Dòng câu**:
   ```
-  ### <nhãn> | kho=<dai|hinh_hoc|hgt> | loai=<trac_nghiem|tu_luan|tra_loi_ngan|…> | dap_an=<…> | dang=<mã NDB…/NCD…/HH… | —> | chac=<cao | vua | —>
+  ### <nhãn> | kho=<dai|hinh_hoc|hgt> | loai=<trac_nghiem|tu_luan|tra_loi_ngan|…> | dap_an=<…> | dang=<mã NDB…/NCD…/HH… | —> | chac=<cao | vua | —> [| dang2=<mã>]
   ```
-  Đủ các trường, đúng thứ tự. `dang` = mã dạng (Đại) / bài đích (Hình) / chủ đề (câu Đúng/Sai) đã phân ở §A3; không khớp ⇒ `—`. `chac` = mức chắc của việc phân dạng; `dang=—` thì `chac=—`. **Trường `dang` / `chac`: cổng ĐÃ đọc từ 30/11 cho câu thường Đại / Hình giải tích (`NDB…` + `cao|vua` ⇒ ghi.mjs tạo ĐỀ XUẤT dạng, không gán thẳng; mã không có trên bản đồ ⇒ ghi dừng cả đề) và câu Đúng/Sai (`NCD…` ⇒ kho Đúng/Sai của chủ đề); `dang=` giá trị lạ hoặc có mã mà thiếu `chac=` ⇒ cổng báo lỗi. Câu Hình (`HH…`) cổng CHƯA đọc — nợ code §C10 #11** — vẫn ghi để trạm kiểm và điều phối đọc.
+  Đủ các trường, đúng thứ tự. `dang` = mã dạng (Đại) / bài đích (Hình) / chủ đề (câu Đúng/Sai) trạm ĐỀ XUẤT ở §A3; không khớp ⇒ `—`. `chac` = mức chắc của đề xuất; `dang=—` thì `chac=—`.
+  **`dang2` (Thùy 08/12) — ứng viên thứ hai, trường TUỲ CHỌN đứng cuối dòng:** chỉ ghi khi `chac=vua` và có đúng một dạng khác cùng hợp (§A3); cùng loại mã với `dang`, khác `dang`; không có ứng viên thứ hai thì BỎ hẳn trường (không ghi `dang2=—`). Lý do của ứng viên thứ hai ghi ở `**Ghi chú:**` của câu (`dang2: <≤ 25 từ>`). Cổng CHƯA đọc `dang2` (hiện bỏ qua, không báo lỗi) — nợ code §C10 #23; trạm vẫn ghi để nạp bù khi cổng đọc được.
+  **Trường `dang` / `chac`: cổng ĐÃ đọc từ 30/11 cho câu thường Đại / Hình giải tích (`NDB…` + `cao|vua` ⇒ ghi.mjs tạo ĐỀ XUẤT dạng, không gán thẳng; mã không có trên bản đồ ⇒ ghi dừng cả đề) và câu Đúng/Sai (`NCD…` ⇒ kho Đúng/Sai của chủ đề); `dang=` giá trị lạ hoặc có mã mà thiếu `chac=` ⇒ cổng báo lỗi. Câu Hình (`HH…`) cổng CHƯA đọc — nợ code §C10 #11** — vẫn ghi để trạm kiểm và điều phối đọc.
 - **Nhãn câu**: giữ ĐÚNG cách đánh số của bản in (`Câu 3`, `Bài 2a`, kể cả tiền tố "Dạng 2 Bài 3a", "Đề 1 Bài 2"); duy nhất trong tệp; trạm kiểm không đổi nhãn. Ý tách theo §A7 mang nhãn `Bài 2a`, `Bài 2b`… (đề không ghi a b thì tự đánh theo thứ tự đọc — đề in 2 cột thì đọc theo HÀNG). "Bài" gom 2 bài toán khác hẳn ⇒ `Bài 4.1`, `Bài 4.2`.
 - **Thân câu, đúng thứ tự**:
   1. `**Đề:**` — nguyên văn (đã sửa lỗi in hiển nhiên), xuống dòng đơn; bỏ "(0,5 điểm)", "(1 điểm)"; ô trống viết `…`. Câu tách ý: đề = lời dẫn của bài + đúng ý đó, tự đủ nghĩa.
@@ -1670,8 +1685,8 @@ Mỗi trạm soạn Hình nhận ≤ 6 câu. Lời giao trạm vẽ phải ghi t
 
   Đề khác form, khác số, thêm ý / khác giả thiết = biến thể, giữ. Trùng toán chỉ lập được cho câu có `kiem`; bài chứng minh / lời văn chỉ bắt trùng chữ và nghi trùng ⇒ người là lưới cuối (dò theo công thức dài chung).
 - Đề thi / đề cương 8T: chưa có luật riêng — lô mẫu đầu tiên sẽ rút; đề rèn luyện trong sách theo luật sách scan.
-- Vào kho theo §C6 (§C6), với ngoại lệ tạm thời ở dòng dưới.
-- (Thùy 18/11) 8T do Thùy trực tiếp làm ⇒ giữ cơ chế tự duyệt của 8T theo lệnh 10/10; không áp điều kiện "dạng phải có lý thuyết" (56 dạng 8T chưa có lý thuyết). Tạm thời, chưa phải luật cuối.
+- Vào kho theo §C6 — từ 08/12: ghi chờ duyệt + đề xuất dạng, người duyệt mới vào kho.
+- (Thùy 18/11) 8T do Thùy trực tiếp làm ⇒ giữ cơ chế tự duyệt của 8T theo lệnh 10/10; không áp điều kiện "dạng phải có lý thuyết" (56 dạng 8T chưa có lý thuyết). Tạm thời, chưa phải luật cuối. **[08/12 · CTO phân xử, chờ Thùy xác nhận]** lệnh "luồng nhập chính" 08/12 mới hơn và không nêu ngoại lệ ⇒ lô 8T MỚI cũng ghi chờ duyệt, không chạy `tu-duyet.mjs` / chế độ tự duyệt của `nhap_lo.mjs`, cho tới khi Thùy nói giữ ngoại lệ 8T. Câu 8T đã tự duyệt trước 08/12 giữ nguyên. Phần "không áp điều kiện dạng phải có lý thuyết" còn hiệu lực (dạng 8T chưa có lý thuyết vẫn đề xuất mức `cao` được).
 
 ### Công cụ riêng
 
@@ -2402,34 +2417,38 @@ Biến thể còn thiếu mẫu (gặp thì soạn theo cách giải của dạn
 | Điều phối | Claude chính (phiên làm việc) | Chuẩn bị batch, giao trạm, chạy cổng, ghi DB, cập nhật sổ tình trạng, ghi sổ sai lầm. Không tự giải hàng loạt |
 | Trạm soạn | **Sonnet** (subagent) | Đọc luật → phân dạng → đọc lý thuyết dạng → giải → thử đáp số |
 | Trạm kiểm | **Opus** (subagent, ngữ cảnh sạch) | Giải mù phần được giao (§C5), rồi soát bản soạn |
-| Máy | script | Bóc, đo trùng, cổng khuôn, so đáp số, xếp làn, ghi |
-| Duyệt câu chưa chắc | **Trưởng khối** (trở lên) trên ERP | Sửa / duyệt / trả lại |
-| Hậu kiểm | Thùy + người dùng kho | Thấy câu lỗi ⇒ xoá + báo ⇒ Phần D |
+| Máy | script | Bóc, đo trùng, cổng khuôn, so đáp số, ghi CHỜ DUYỆT + ghi đề xuất dạng |
+| **Duyệt câu vào kho** (mọi câu — Thùy 08/12) | **Trưởng khối** đúng (môn × khối) trở lên, trên ERP | Đọc câu + đáp án + lời giải, chọn dạng (nhận đề xuất hoặc tự chọn) + kho đích + nhãn, sửa nếu cần, bấm Duyệt / trả lại (§C6) |
+| Hậu kiểm | Thùy + người dùng kho | Thấy câu lỗi ⇒ báo sai / xoá ⇒ Phần D |
 
 Haiku không dùng cho đọc đề từ ảnh, giải, vẽ hình (đo 08/10: 19/21 câu hỏng).
 Luồng một phiên tự giải – tự kiểm – tự ghi (`auto-giai-scheduler.mjs`) đã ngừng 28/09 — không bật lại, không dựng luồng mới kiểu đó: người làm và người kiểm phải khác model hoặc là máy.
 **Không tin báo cáo của subagent** ("đã verify", "hoàn tất") — điều phối tự chạy cổng và đọc tệp đầu ra.
 
-## C2. Một batch đi qua 8 trạm
+## C2. Một batch đi qua 8 trạm của dây chuyền, rồi tới NGƯỜI DUYỆT
+
+**Luồng chính (Thùy 08/12):** đưa tài liệu vào (trạm 1–2) → giải theo file này và ghi DB ở trạng thái CHỜ DUYỆT (trạm 3–8) → máy ĐỀ XUẤT dạng, người duyệt xong câu mới vào kho chính thức (trạm 9).
 
 | # | Trạm | Ai | Ra |
 |---|---|---|---|
 | 1 | **Chuẩn bị** — chép file về thư mục làm việc, bóc câu (Word: máy đọc thẳng · PDF: máy gõ + ảnh trang) | máy + điều phối | danh sách đề, số câu, cảnh báo bóc |
 | 2 | **Đo trùng kho** trước khi giải | máy | câu / đề trùng bị loại khỏi lượt giải |
 | 3 | **Nạp luật** — một lần cho cả batch: Phần A + mục khối (Phần B) + **sổ phân dạng của khối** (`kho-rules/dai/so-phan-dang/k<khối>/`: mục A mọi sổ + sổ các chủ đề có câu — KHÔNG nạp nguyên văn bản đồ, Thùy 07/12) | trạm soạn | mã phiên bản luật ghi ở đầu tệp soạn |
-| 4 | **Phân dạng** từng câu (§A3): chủ đề trước, dạng sau, theo sổ; rồi mới đọc lý thuyết của ĐÚNG dạng đã gán (`_nguon/<NCD>.md`) để giải | Sonnet | dạng + mức chắc + lý do, hoặc để trống |
+| 4 | **Phân dạng** từng câu (§A3): chủ đề trước, dạng sau, theo sổ; rồi mới đọc lý thuyết của ĐÚNG dạng trạm nghiêng về (`_nguon/<NCD>.md`) để giải | Sonnet | ĐỀ XUẤT dạng: một dạng (`cao`) · hai dạng (`vua` + `dang2`) · để trống — kèm lý do |
 | 5 | **Giải** theo lý thuyết của dạng (§A4–A8), thử đáp số bằng script | Sonnet | tệp soạn |
 | 6 | **Kiểm** — máy so nhân chứng; Opus giải mù phần của mình rồi soát (§C5) | máy + Opus | biên bản kiểm từng câu |
-| 7 | **Cổng + xếp làn** (§C6) | máy | 🟢 vào kho · 🟡 hàng duyệt |
-| 8 | **Ghi DB** — không chờ lệnh, không cần trang HTML duyệt | điều phối | số câu vào kho / vào hàng duyệt / trỏ câu cũ |
+| 7 | **Cổng** — khuôn, phạm vi, cờ nghi (§C6). Không còn xếp làn: mọi câu đều chờ người duyệt | máy | tệp đạt cổng mới được ghi · câu có cờ ⇒ đánh dấu nghi kèm lý do |
+| 8 | **Ghi DB ở trạng thái CHỜ DUYỆT** (`da_duyet = false`) **+ ghi ĐỀ XUẤT dạng** — không chờ lệnh, không cần trang HTML duyệt. **KHÔNG gán dạng, KHÔNG duyệt, KHÔNG chạy bước "chuyển đề xuất mức cao thành gán"** (§C6) | điều phối | số câu chờ duyệt · đề xuất một dạng / hai dạng / để trống · câu có cờ · trỏ câu cũ |
+| 9 | **Duyệt vào kho** — trên ERP: câu thuộc một đề / tài liệu ở Kho đề thi ⇒ màn đề; câu không thuộc đề nào ⇒ màn "Duyệt lời giải AI" (§C6, E1) | trưởng khối đúng khối | câu có dạng + kho đích + `da_duyet = true` ⇒ vào kho chính thức |
 
-Xong mỗi trạm của mỗi đề ⇒ chạy lại sổ tình trạng (§C8).
+Xong mỗi trạm của mỗi đề ⇒ chạy lại sổ tình trạng (§C8). Việc của điều phối với một batch XONG ở trạm 8; trạm 9 là việc của người duyệt, không chờ, không nhắc thay.
 
 ## C3. Lô mẫu — duyệt một lần cho mỗi (khối × loại kì)
 
 - Các batch **cùng khối, cùng loại kì** (giữa kì I · cuối kì I · giữa kì II · cuối kì II · thi vào lớp trên) có phạm vi kiến thức và khuôn đề giống nhau ⇒ **duyệt mẫu MỘT lần**, sau đó cả loạt chạy theo mẫu đã duyệt, không dừng hỏi lại.
 - Sang loại kì khác của cùng khối (vd từ cuối kì I sang giữa kì II) hoặc sang một cuốn sách mới ⇒ batch đầu tiên lại là lô mẫu.
-- Lô mẫu: toàn bộ câu đi làn duyệt (không tự vào kho). Mỗi chỗ người duyệt sửa ⇒ một dòng luật vào mục khối ở Phần B. Lô mẫu qua rồi mới mở làn tự vào kho cho (khối × loại kì) đó.
+- Lô mẫu: mỗi chỗ người duyệt sửa ⇒ một dòng luật vào mục khối ở Phần B, rồi mới chạy cả loạt.
+- **Từ 08/12 lô mẫu KHÔNG còn là cổng "mở làn tự vào kho"** — làn đó đã bỏ: câu của MỌI batch (mẫu hay không) đều ghi chờ duyệt và do người duyệt đưa vào kho (§C6). Lô mẫu chỉ còn một nghĩa: batch đầu tiên để rút luật trước khi giao cả loạt. Sổ `kho_lo_mau` và bảng §C9 giữ làm lịch sử + chỗ ghi "ô nào đã rút luật".
 - Bảng "đã duyệt mẫu" từng khối × loại kì: §C9.
 
 ## C4. Rào "đã đọc luật"
@@ -2437,6 +2456,7 @@ Xong mỗi trạm của mỗi đề ⇒ chạy lại sổ tình trạng (§C8).
 - Dòng đầu tệp soạn: `luat: <mã phiên bản>` — mã lấy từ lệnh cắt luật của batch (băm nội dung Phần A + mục khối đang dùng + Hình chung + Phần C).
 - Tệp soạn có mã khác mã hiện hành = soạn theo luật cũ, không được lọt. Trạm kiểm đối chiếu mã bằng tay cho tới khi cổng kiểm được (§C10 mục 4).
 - Brief giao trạm **không chép lại luật** — chỉ gồm: phần cắt từ file này + danh sách đề + đường dẫn. Không còn brief viết tay theo batch.
+- **Chuyển tiếp lượt sửa luật 08/12 (luồng nhập chính):** lượt này đổi mã `luat:` của MỌI khối (sửa Phần A + Phần C) nhưng **không đổi luật giải / trình bày / kiểm** — chỉ đổi chỗ câu đi sau khi ghi (chờ duyệt, người duyệt) và thêm trường tuỳ chọn `dang2=` (§A10). Vì vậy: tệp soạn + biên bản đã làm theo mã NGAY TRƯỚC lượt này **vẫn hợp lệ, không soạn lại**, ghi theo luồng mới (chờ duyệt + đề xuất); thiếu `dang2` không phải lỗi. Brief giao MỚI từ 08/12 phải cắt lại (`cat-luat.mjs`) để mang mã mới. Ngoại lệ chuyển tiếp này chỉ cho lượt 08/12.
 
 ## C5. Opus kiểm phần nào
 
@@ -2449,34 +2469,44 @@ Câu còn lại: nhân chứng là đáp án in kèm hoặc code tính lại —
 **Tỉ lệ lọt** = trong mẫu 15%, số câu Opus ra đáp số khác / tổng mẫu. Lọt > 2% ⇒ batch đó Opus kiểm 100%, và ghi nguyên nhân vào Phần D.
 Khi soát, Opus sao bản gốc (`.soan.goc.md`) trước khi sửa — số câu bị sửa là thước đo của trạm soạn.
 
-## C6. Điều kiện TỰ VÀO KHO (làn 🟢)
+## C6. Ghi CHỜ DUYỆT + ĐỀ XUẤT dạng — người duyệt xong mới vào kho (Thùy 08/12)
 
-**(Thùy 18/11 — thay luật 15/11 "đủ cả bốn điều kiện, trong đó đáp số phải có nhân chứng thứ hai trùng khớp + qua cổng khuôn".)** Lời giải của dây chuyền sai rất ít, tỉ lệ chấp nhận được; chỗ phải giữ là PHÂN DẠNG. Câu thành `da_duyet = true` khi đủ **cả ba**:
-1. Máy (Claude) gán dạng ở mức tự tin **cao** (câu Đúng/Sai: đã gán chủ đề) — **hoặc dạng do người chỉ định** (luồng bổ sung bài lẻ §C11).
-2. Câu **có đáp án đầy đủ** theo loại câu (trắc nghiệm · Đúng/Sai · trả lời ngắn: có đáp án; tự luận: có lời giải).
-3. **Không bị máy nghi** (không mang cờ nghi). Câu có `**Chưa chắc:**`, ghi đề sai, hoặc bị trạm kiểm sửa ĐÁP SỐ ⇒ đánh dấu nghi kèm lý do lúc ghi.
+**(Thùy 08/12 — thay "Điều kiện TỰ VÀO KHO (làn 🟢)" của 18/11 và bộ bốn điều kiện 15/11. Không còn làn 🟢 / 🟡: mọi câu của tài liệu nhập đi MỘT đường.)**
 
-KHÔNG đòi "bên thứ hai xác nhận đáp số" làm điều kiện vào kho. Trạm kiểm (§C5) và cổng khuôn (trạm 7 §C2) vẫn là trạm của dây chuyền — tệp soạn không qua cổng thì không ghi — nhưng không phải điều kiện xếp làn. Đáp án của câu đã vào kho được rà lại theo Phần E4.
-**Câu CLONE:** Claude kiểm xong thì tự duyệt, không qua hàng duyệt của người (Thùy 18/11).
-Thiếu một điều kiện ⇒ **làn 🟡**: ghi `da_duyet = false`, đánh dấu nghi kèm lý do ⇒ hiện ở màn duyệt của **trưởng khối** (chỉ trưởng khối đúng khối trở lên bấm duyệt — Phần E1).
-Câu ở dạng chờ luôn là làn 🟡 (DB chặn duyệt câu dạng chờ). **Lô mẫu (§C3) luôn là làn 🟡 — DB thực thi từ 21/11:** lô mẫu khai báo vào sổ `kho_lo_mau` (hàm `fn_kho_lo_mau_dang_ky`, quản lý môn trở lên) với mẫu `ten_de_goc`; còn `duyet_mau_at` rỗng thì trigger `_bdm_tu_duyet_sau_gan` KHÔNG tự duyệt câu thuộc lô đó; quản lý môn duyệt mẫu (`fn_kho_lo_mau_duyet`) xong mới mở làn 🟢 cho lô và các lô sau cùng (khối × loại kì).
+Luồng chính của mọi tài liệu đưa vào — đề thi · đề cương · sách · tài liệu · ảnh · bài học Hình · bài lẻ:
 
-**Bảng ĐƯỜNG VÀO KHO (Thùy 21/11 — một chỗ duy nhất; chỗ khác trỏ về đây, đừng chép lại).** Mỗi đường có điều kiện tự duyệt riêng; đường nào ghi `duyet_nguon` gì thì hậu kiểm đo tỉ lệ lọt riêng cho đường đó (`scripts/kho/do-lot.mjs`):
+1. **Đưa tài liệu vào** (trạm 1–2 §C2).
+2. **Giải theo file này, ghi DB ở trạng thái CHỜ DUYỆT** (trạm 3–8). "Chờ duyệt" = dòng thật trong bảng câu với `da_duyet = false` (E1 "một trạng thái chờ duy nhất", không bảng nháp riêng): câu chưa thuộc kho chuẩn ⇒ không hàm chọn câu nào (tự luyện · bổ trợ · builder · game) lấy nó.
+3. **Máy ĐỀ XUẤT dạng, không gán** (§A3): ghi bảng đề xuất `*_bdm_de_xuat` — dạng · mức · lý do · ứng viên thứ hai. Ba ca: chắc một dạng · phân vân hai dạng · để trống. Câu Đúng/Sai: đề xuất CHỦ ĐỀ. Câu Hình: đề xuất BÀI đích.
+4. **Người duyệt** — trưởng khối đúng (môn × khối) trở lên (E1) — đọc câu + đáp án + lời giải, chọn dạng (nhận đề xuất hoặc tự chọn), chọn **kho đích** (trên lớp · bài tập · test), gắn nhãn nếu cần, bấm **Duyệt**. Chỉ lúc đó câu mới được gán dạng (nguồn `nguoi`), `da_duyet = true`, `duyet_nguon = 'nguoi'` ⇒ **vào kho chính thức**. Chưa ưng: sửa tại chỗ · 🔁 Giải lại / 🖼 Vẽ lại hình (về hàng sửa của Claude, câu tiếp tục chờ) · từ chối (kho rác).
 
-| Đường | Ai/cái gì ghi | Điều kiện câu thành `da_duyet=true` | `duyet_nguon` | Lô mẫu |
-|---|---|---|---|---|
-| **Batch giải bài / đề thi** (Phần C, `ghi.mjs`) | điều phối ghi, DB tự duyệt | §C6: máy gán dạng mức cao + đủ đáp án + không bị nghi (không đòi nhân chứng đáp số) | `ai` | Có — luôn 🟡 tới khi duyệt mẫu |
-| **Clone batch** (§C13, `duyet-nhap-clone.mjs`) | Sonnet sinh, script duyệt | Máy kiểm đáp số theo dạng (bảng `KIEM`) HOẶC Opus giải mù 20%/dạng (≥3 câu; có lệch ⇒ kiểm 100% dạng) — **chặt hơn §C6 vì clone sinh hàng loạt (bài học 08/11, 49/488 sai)** | `ai` | Không áp |
-| **Chat trưởng khối** (`spec-quan-ly-chat-luong` §6.5) | trưởng khối bấm "Vào kho" | Dạng mức cao ⇒ vào kho + duyệt luôn (người bấm là người duyệt); dạng vừa/không khớp ⇒ hàng duyệt. **Clone trong chat KHÔNG tự duyệt** — người duyệt trong chat | `nguoi` | Không (người đã nhìn bài) |
-| **Bổ sung bài lẻ** (§C11) | Thùy/trưởng khối chỉ định dạng | Dạng người chốt (điều kiện 1 coi là đạt) + đủ điều kiện 2–3 | `ai`/`nguoi` | Không |
-| **Nhập sách** (ghép bài + lời giải sách, vd ME 5T) | script nhập | Lời giải sách là nhân chứng đáp số; mục `chua_chac` và bài có hình phải người xem ảnh trước | theo lô | Có (nguồn mới) |
-| **Màn Duyệt lời giải AI** | trưởng khối đúng khối bấm | Người duyệt chuẩn hoá rồi ký — **DB khoá từ 21/11**: chỉ trưởng khối đúng (môn × khối) trở lên, `p_nguoi` phải là chính người đăng nhập | `nguoi` | — |
+**Dây chuyền KHÔNG được làm với câu của tài liệu nhập:** ghi `*_bdm_gan_cau` nguồn `ai` · ghi `*_bdm_kho_ds` nguồn `ai` · đặt `da_duyet = true` · chạy bước "chuyển đề xuất mức cao thành gán" hay "tự duyệt lô" (`scripts/bdm-b3-duyet-cao.mjs` · `scripts/bdm-de-xuat-duyet.mjs` · `scripts/kho/sach/gan-bdm-nhom.mjs` · `scripts/kho/sach/tu-duyet.mjs` · `nhap_hh_tu_draft.mjs --duyet-ai` · chế độ tự duyệt của `nhap_lo.mjs`). Các bước đó chỉ chạy khi Thùy ra lệnh riêng cho một lô cụ thể, ghi nguyên lệnh vào DEVLOG.
 
-Đổi điều kiện của một đường ⇒ sửa bảng này TRƯỚC, rồi mới sửa code.
+- **Chỗ duyệt:** câu thuộc một đề / tài liệu ở Kho đề thi ⇒ **màn đề ở Kho đề thi** (chỗ chính — `spec-kho-cau-hoi.md` §18) · câu không thuộc đề nào (sách chưa thành đề, bài lẻ, nhập lẻ) ⇒ màn "Duyệt lời giải AI" (E1). Tài liệu nào nhập được thành đề ở Kho đề thi thì nhập thành đề, để người duyệt đi theo đúng bố cục tài liệu.
+- **Cờ nghi vẫn ghi, để người duyệt thấy:** câu có `**Chưa chắc:**`, ghi đề sai, hoặc bị trạm kiểm sửa ĐÁP SỐ ⇒ đánh dấu nghi kèm lý do lúc ghi. Cờ không còn là điều kiện xếp làn (mọi câu đều chờ người) — nó nói câu nào phải xem kỹ.
+- **Trạm kiểm (§C5) và cổng (trạm 7 §C2) không đổi:** tệp soạn không qua cổng / biên bản chưa ĐẠT thì không ghi, kể cả ghi chờ duyệt. Người duyệt là lớp cuối, không thay trạm kiểm; không đẩy bài chưa kiểm sang người duyệt.
+- **Câu ở dạng chờ không duyệt được** cho tới khi người duyệt chọn dạng (DB chặn).
+- **Câu đã vào kho trước 08/12** (kể cả câu tự duyệt `duyet_nguon = 'ai'`): giữ nguyên trong kho. Người duyệt duyệt lại / sửa được trên màn đề (ký lại thành `nguoi`). Không rút duyệt hàng loạt khi chưa có lệnh. Đáp án của câu đã vào kho được rà theo Phần E4.
+- **Lô mẫu (§C3):** không còn vai mở làn. Sổ `kho_lo_mau` (`fn_kho_lo_mau_dang_ky` / `fn_kho_lo_mau_duyet`, 21/11) còn trong DB; lô đã khai báo mà chưa duyệt mẫu thì trigger tự duyệt bỏ qua câu của lô đó.
+- **Code còn lệch luật này** — trigger `_bdm_tu_duyet_sau_gan` còn sống · câu Đúng/Sai còn bị ghi thẳng chủ đề nguồn `ai` ⇒ tự duyệt ngay lúc ghi · cổng chưa đọc `dang2` · câu Hình chưa có đề xuất bài đích · vài script còn mặc định tự duyệt: **§C10 #23**. Cho tới khi sửa xong, điều phối giữ luật bằng cách KHÔNG chạy các bước ở đoạn in đậm trên, và báo riêng số câu Đúng/Sai bị tự duyệt trong báo cáo mỗi lượt ghi.
+
+**Bảng ĐƯỜNG VÀO KHO (Thùy 21/11 lập, sửa 08/12 — một chỗ duy nhất; chỗ khác trỏ về đây, đừng chép lại).**
+
+| Đường | Dây chuyền ghi gì | Ai đưa câu vào kho (`da_duyet = true`) | `duyet_nguon` |
+|---|---|---|---|
+| **⭐ Đề thi · đề cương · tài liệu ở Kho đề thi** (Phần C, `ghi.mjs`) — ĐƯỜNG CHÍNH | câu chờ duyệt + đề xuất dạng | người duyệt, từng câu trên màn đề (`fn_de_thi_duyet_vao_kho`) | `nguoi` |
+| **Sách · tài liệu · ảnh không thành đề** (`/nhap-kho`, đường sách `ghi-lo.mjs`) | câu chờ duyệt + đề xuất dạng (sách: ví dụ đề xuất kho trên lớp, bài tập đề xuất kho bài tập — §A9) | người duyệt ở màn Duyệt lời giải AI | `nguoi` |
+| **Bài học Hình từ Word bài giảng** (`nhap_hh_tu_draft.mjs`, `nhap_lo.mjs`) | câu chờ duyệt, bài đích theo bản nháp | người duyệt ở màn Duyệt lời giải AI | `nguoi` |
+| **Bổ sung bài lẻ** (§C11) | câu chờ duyệt; dạng + kho do người chỉ định ghi là người chốt | người chỉ định (hoặc trưởng khối đúng khối) xem lời giải rồi duyệt | `nguoi` |
+| **Chat trưởng khối** (`spec-quan-ly-chat-luong` §6.5) | — | trưởng khối bấm "Vào kho" trong chat — người bấm là người duyệt; dạng mức vừa / không khớp ⇒ chờ duyệt. Clone trong chat không tự duyệt | `nguoi` |
+| **Màn Duyệt lời giải AI** | — | trưởng khối đúng (môn × khối) trở lên chuẩn hoá rồi ký — DB khoá từ 21/11 (`p_nguoi` phải là chính người đăng nhập) | `nguoi` |
+| **Clone batch** (§C13, `duyet-nhap-clone.mjs`) — KHÔNG phải nhập tài liệu | Sonnet sinh, script kiểm (máy theo dạng, hoặc Opus giải mù 20 % / dạng) rồi duyệt | **còn tự duyệt theo luật 18/11 + 21/11** — lệnh 08/12 nói về luồng NHẬP, Thùy chưa nói clone có đổi không (chờ Thùy — `spec-kho-cau-hoi.md` §18.5) | `ai` |
+
+Hậu kiểm đo tỉ lệ lọt riêng cho từng đường (`scripts/kho/do-lot.mjs`). Đổi điều kiện của một đường ⇒ sửa bảng này TRƯỚC, rồi mới sửa code.
 
 ## C7. Nhãn dữ liệu và hậu kiểm
 
-- Câu do dây chuyền giải: `nguon_giai = 'ai'`, `giai_method = 'claude_code'`, ghi model soạn; câu tự vào kho ghi `duyet_nguon = 'ai'`. Lời giải chép nguyên văn của người (tài liệu có lời giải, không sửa) mới là `nguon_giai = 'nguoi'`.
+- Câu do dây chuyền giải: `nguon_giai = 'ai'`, `giai_method = 'claude_code'`, ghi model soạn. Câu vào kho do người duyệt ⇒ `duyet_nguon = 'nguoi'` (hệ tự ghi người + giờ duyệt); `duyet_nguon = 'ai'` chỉ còn ở câu tự duyệt trước 08/12 và ở đường clone (§C13). Lời giải chép nguyên văn của người (tài liệu có lời giải, không sửa) mới là `nguon_giai = 'nguoi'`.
 - **Hậu kiểm**: ai thấy câu lỗi ⇒ báo sai / xoá (xoá = vào kho rác, mã không cấp lại). **Câu bị báo sai (đề / đáp án sai): Claude tự đọc, tự quyết, tự sửa câu trong kho — KHÔNG có bước người duyệt; người nhận BÁO CÁO (đã sửa gì, vì sao) và hậu kiểm, sai thì người sửa lại sau** (Thùy 18/11; Phần E1). **Chỗ báo sai (Thùy 21/11): MỌI câu trong kho có nút 🚩 ở mọi nơi nhân sự nhìn thấy câu** (kho, builder, tìm câu, bản đồ, phiên Claude) — 5 loại: trình bày · tính sai · sai đề · sai dạng · khác; học sinh báo qua ⚑ khi luyện. Luồng: báo (`fn_kho_bao_sai`) → tự thành nhận xét cho Claude (`kho_nhan_xet`, cùng luồng "✎ Cần sửa" — `docs/quy-trinh-sua-theo-nhan-xet.md`) → Claude sửa/ghi → báo cáo tự đóng; **trưởng khối đúng khối cũng được sửa hoặc xoá luôn nhưng PHẢI báo trước** (`fn_kho_bao_sai_xu_ly` bắt buộc có loại + ghi chú + một dòng "đã làm gì", cùng giao dịch). Mỗi báo cáo đã đóng ⇒ điều phối ghi một dòng Phần D qua `scripts/kho/bao-sai.mjs --ds` rồi `--da-ghi` (cột `ghi_spec_at`): sai gì · lọt ở trạm nào · luật rút ra · có phải quét các câu cùng dạng / cùng batch không. Giới hạn đã biết: ai sửa/xoá câu bằng đường khác (sửa thẳng bảng, script) không bị buộc báo — dấu vết còn ở `kho_cau_log`.
 - Lỗi lặp lại cùng kiểu ≥ 3 câu ⇒ không vá từng câu: sửa luật ở Phần A/B, quét lại các câu cùng dạng.
 - Không chạy truy vấn nặng 17–22h (giờ học sinh dùng app). Không chạy hai lượt ghi song song (cấp mã câu va nhau).
@@ -2527,8 +2557,9 @@ Câu ở dạng chờ luôn là làn 🟡 (DB chặn duyệt câu dạng chờ).
 | 20 | Viết lại lời giải K3 kho cũ sang khuôn hai phần (Khối 3, 20/11) | Đã làm thử 50/2.866 câu (20/11, kết quả tốt: 0 sai đáp số); còn ~2.740 câu chưa có khuôn — chờ Thùy gật khuôn K3 + lệnh quét (§E2 đang cấm quét hàng loạt) |
 | 21 | **Cổng kiểm KHUÔN BƯỚC Hình K7–K9** (§A6b, Thùy 07/12) | **Làm 07/12 (một phần):** module `scripts/kho/kiem-khuon-buoc.mjs` gắn vào `dung-de-tu-soan.mjs` (đề thi / đề cương Hình K7–K9) và `nhap_lo.mjs` (lô 8T / K8), cả hai chặn Sơ đồ tư duy; `k8-chuan-hoa-loi-giai/ghi.mjs` có cổng riêng. `nhap_hh_tu_draft.mjs` kiểm khuôn Bước · cả ba cổng chặn cứng thiếu hình giải riêng (lối thoát `KHONG_CAN`). **Còn:** chưa kiểm tên điểm không đè đường (`kiemSvg`) lúc nhập hình · chưa kiểm dòng ngắn / căn cứ |
 | 22 | Chuẩn hoá lời giải Hình **cũ** sang khuôn Bước: K8 các chuyên đề ngoài Thales, K7, K9 (đo 07/12: 604 / 10.149 câu `hinh_hoc_cau_hoi` có `Bước 1:`, hầu hết là Thales K8) | Chỉ làm theo lệnh từng khối / chuyên đề của Thùy (§A6b.8) |
+| 23 | **Dây chuyền theo luồng nhập 08/12** (§C6: ghi chờ duyệt + đề xuất dạng, người duyệt mới vào kho) | **Rà code 08/12 — chưa sửa dòng nào, chờ lệnh Thùy** (`spec-kho-cau-hoi.md` §18.4 đợt D3–D4). Đã ĐÚNG luật: câu thường Đại / HGT — `ghi.mjs`, `_kho_insert.mjs`, `nhap_kho.mjs`, `kho/sach/ghi-lo.mjs` ghi `da_duyet = false` + ĐỀ XUẤT `*_bdm_de_xuat`; màn duyệt + hàm ghi cho câu Đại / HGT có từ 08/12. **Còn LỆCH:** (a) câu Đúng/Sai: `_kho_insert.mjs` ghi thẳng `*_bdm_kho_ds` nguồn `ai` ⇒ trigger `_bdm_tu_duyet_sau_gan` tự duyệt ngay lúc ghi — phải đổi sang ĐỀ XUẤT chủ đề (chưa có chỗ lưu đề xuất chủ đề) · (b) trigger `_bdm_tu_duyet_sau_gan` còn sống (đường clone và mọi lệnh gán nguồn `ai` còn dựa vào) — thu hẹp / gỡ theo quyết định về clone · (c) cổng `dung-de-tu-soan.mjs` chưa đọc `dang2=`, `ghi.mjs` chưa ghi `dang_bai_id_2` / `ly_do_2` (cột DB đã có 08/12) · (d) câu Hình: cổng chưa đọc `dang=HH…` (mục 11), màn đề chưa có bảng duyệt cho Hình–Học · (e) script còn chế độ tự duyệt: `kho/sach/gan-bdm-nhom.mjs` · `kho/sach/tu-duyet.mjs` (8T) · `nhap_hh_tu_draft.mjs --duyet-ai` · `nhap_lo.mjs` (8T Hình, mặc định `da_duyet = true`) — phải có công tắc ghi chờ duyệt · (f) `/nhap-kho` chưa dựng tài liệu ở Kho đề thi ⇒ câu của sách / tài liệu duyệt ở màn Duyệt lời giải AI, màn đó chưa có ô chọn kho đích |
 
-Cho tới khi các mục trên xong: batch chạy bằng script hiện có, áp luật Phần A/B; câu ghi `da_duyet=false`, rồi DB tự duyệt khi máy gán dạng mức cao cho câu đủ điều kiện §C6 (trigger 05/11) — làn tự vào kho đang chạy bằng đường này.
+Cho tới khi các mục trên xong: batch chạy bằng script hiện có, áp luật Phần A/B; câu ghi `da_duyet = false` + đề xuất dạng, **điều phối KHÔNG chạy bước gán / tự duyệt nào** (§C6) — người duyệt đưa câu vào kho. Làn tự vào kho (trigger 05/11) đã đóng về LUẬT từ 08/12; trigger còn trong DB tới khi làm mục 23.
 
 ## C11. Luồng BỔ SUNG BÀI LẺ theo chỉ định (Thùy 15/11)
 
@@ -2546,7 +2577,7 @@ Dùng khi Thùy (hoặc trưởng khối) đưa một hoặc vài bài và **ch�
 
    Không nói rõ trên lớp hay về nhà ⇒ hỏi, không đoán.
 4. **Giải và kiểm như thường:** Sonnet soạn (ít bài thì một trạm), thử đáp số bằng script (§A12); Opus giải mù khi không có nhân chứng máy (§C5 — với bài lẻ: mọi bài chứng minh / Hình / không đáp án); đo trùng kho trước khi ghi (trùng ⇒ báo mã câu cũ, kho trên lớp thì chép từ câu cũ).
-5. **Vào kho:** điều kiện 1 của §C6 coi là đạt (người chốt dạng); còn điều kiện 2–3 như thường ⇒ đủ thì vào kho luôn, thiếu thì vào hàng duyệt trưởng khối. Báo lại: mã câu · dạng · kho · vào thẳng hay chờ duyệt.
+5. **Vào kho (sửa 08/12 theo luồng nhập chính §C6 — CTO áp luật mới cho bài lẻ, chờ Thùy xác nhận):** bài lẻ cũng ghi **CHỜ DUYỆT** (`da_duyet = false`), dạng + kho đã ghi theo chỉ định. Người chỉ định đã chọn dạng và kho nhưng CHƯA thấy lời giải ⇒ người chỉ định (hoặc trưởng khối đúng khối) xem đề + đáp án + lời giải trên ERP rồi bấm Duyệt, câu mới vào kho. Báo lại: mã câu · dạng · kho · "chờ duyệt". *(Trước 08/12: đủ đáp án + không bị nghi thì vào kho luôn.)*
 6. Không cần lô mẫu (§C3) — người chỉ định đã nhìn bài. Không ghi vào sổ toanmath.
 
 ---
@@ -2572,6 +2603,8 @@ Dùng khi Thùy (hoặc trưởng khối) đưa một hoặc vài bài và **ch�
   Vẽ xong gắn bằng `gan_hinh.mjs … --thay --nguon ve_lenh --ghi` ⇒ lệnh tự hết chờ.
 
 ## C13. Fill kho bằng CLONE — đường tự duyệt (Thùy 21/11; đã chạy K6–K8 Đại)
+
+> **08/12:** lệnh "luồng nhập chính" của Thùy (§C6: ghi chờ duyệt, người duyệt mới vào kho) nói về việc NHẬP TÀI LIỆU. Clone không phải nhập tài liệu ⇒ mục này **giữ nguyên đường tự duyệt** cho tới khi Thùy nói khác (đang hỏi — `spec-kho-cau-hoi.md` §18.5). "Bài lẻ theo chỉ định dạng" soạn để bù dạng trong mục này (bộ sinh bằng code + bộ kiểm độc lập) cũng đi theo mục này, không theo §C11.
 
 **Mục tiêu:** mỗi dạng bản đồ có ≥30 câu dùng được (kho_chuan + đủ hình + đủ đáp án; đo bằng `scripts/do-dang-du-cau.mjs`, chỉ đọc). Fill clone trước, MCQ sau.
 
@@ -2616,8 +2649,8 @@ Dùng khi Thùy (hoặc trưởng khối) đưa một hoặc vài bài và **ch�
 
 ## E1. Duyệt câu — một cửa, một hàng (Thùy 09/09; người duyệt theo 13–15/11 + 18/11)
 
-- **⭐ Từ 08/12 (Thùy): ƯU TIÊN DUYỆT TAY — chỗ duyệt chính là màn đề ở Kho đề thi.** Nguồn chính của kho = đề thi · đề cương · tài liệu khác ở Kho đề thi. Mỗi câu: Claude đề xuất dạng (chắc một dạng ⇒ hiện sẵn · phân vân hai dạng ⇒ hiện cả hai cho người chọn · không biết ⇒ để trống), người chọn **kho đích** (trên lớp · bài tập · test) + **nhãn** (⭐ Standard…) rồi bấm Duyệt ⇒ câu vào thẳng kho đó. Câu của đề thi / đề cương **không còn tự vào kho** theo dòng dưới; câu đã tự vào kho trước 08/12 giữ nguyên. Thiết kế + việc theo đợt: `spec-kho-cau-hoi.md` §18 (luật chốt, chưa build). **§C2 trạm 7–8, §C6 và §A3 / §A10 (ứng viên dạng thứ hai) CHƯA sửa theo luật này** — sửa Phần A / C là đổi mã `luat:`, gom vào lượt sửa luật kế tiếp; trong lúc chờ, điều phối KHÔNG chạy bước "gán thẳng dạng mức cao" cho câu nguồn đề thi.
-- **Câu máy gán dạng ở mức tự tin cao + có đáp án đầy đủ + không bị máy nghi thì TỰ VÀO KHO** (§C6, Thùy 18/11) — không qua màn duyệt. Màn duyệt là cho phần còn lại. *(Từ 08/12 không áp cho câu của đề thi / đề cương — dòng trên.)*
+- **⭐ Từ 08/12 (Thùy): MỌI câu của tài liệu nhập do NGƯỜI DUYỆT đưa vào kho — không còn làn tự vào kho (§C6).** Luồng: đưa tài liệu vào → dây chuyền giải và ghi DB ở trạng thái chờ duyệt → máy đề xuất dạng (chắc một dạng ⇒ hiện sẵn · phân vân hai dạng ⇒ hiện cả hai cho người chọn · không biết ⇒ để trống) → người chọn dạng + **kho đích** (trên lớp · bài tập · test) + **nhãn** (⭐ Standard…) rồi bấm Duyệt ⇒ câu vào thẳng kho đó. **Chỗ duyệt chính = màn đề ở Kho đề thi** (nguồn chính của kho = đề thi · đề cương · tài liệu khác ở Kho đề thi); thiết kế + bản đã build + việc theo đợt: `spec-kho-cau-hoi.md` §18. Câu đã tự vào kho trước 08/12 giữ nguyên, duyệt lại / sửa được trên màn đề. Phần A / C của file này đã sửa theo luật này 08/12; code dây chuyền còn lệch ở đâu: §C10 #23.
+- *(Lịch sử — hết hiệu lực 08/12 với tài liệu nhập:)* câu máy gán dạng ở mức tự tin cao + có đáp án đầy đủ + không bị máy nghi thì tự vào kho, không qua màn duyệt (Thùy 18/11).
 - **Một trạng thái chờ duy nhất:** câu chờ duyệt là dòng thật trong bảng câu với `da_duyet = false`, dù vào bằng đường nào (dây chuyền giải bài · nhập trên ERP · clone · nhập từ tệp). Không có bảng nháp riêng cho từng đường.
 - **Một màn:** "Duyệt lời giải AI". Các bộ lọc (không phải các hàng riêng): Câu mới · Lời giải mới từ Claude · Nghi sai · Không kiểm được · Tồn đọng · Chưa có dạng · Đúng/Sai.
 - **Ai duyệt (Thùy 18/11): CHỈ trưởng khối của đúng (môn × khối) trở lên** được bấm duyệt câu vào kho, kể cả lô mẫu (§C3) — trên màn hoặc qua phiên Claude của chính trưởng khối. Khoá ở hệ thống, không dựa vào phân công miệng — **DB đã khoá từ 21/11** (mig 202611210813: `fn_kho_duyet_cau` / `_ds` / `_menh_de` kiểm `_truong_khoi_tro_len` theo khối của câu; Phó khối, TA, giáo viên không duyệt được; `p_nguoi` phải là chính người đăng nhập; kết nối script không JWT không bị khoá). Người soạn không duyệt câu của mình.
@@ -2655,6 +2688,7 @@ Dùng khi Thùy (hoặc trưởng khối) đưa một hoặc vài bài và **ch�
 | 21/11 | Thùy duyệt phương án hoàn thiện: **(1)** lô CLC coi như đã duyệt mẫu (§C9) · **(2)** DB: lô mẫu `kho_lo_mau` + khoá người duyệt = trưởng khối đúng khối (mig 202611210813) · **(3)** báo sai MỌI câu trong kho, 5 loại, trưởng khối sửa/xoá phải báo trước, nối luồng `kho_nhan_xet` của Claude + sổ Phần D (mig 202611210816/0818/0821; `bao-sai.mjs`) · **(4)** công cụ đo tỉ lệ lọt `do-lot.mjs` (mig 202611210824) · **(5)** dọn spec: bảng ĐƯỜNG VÀO KHO (§C6), §C10 | §C6, §C7, §C9, §C10, E1 |
 | 07/12 | Thùy: phân dạng đọc **sổ phân dạng** (bản đồ đọc trọn một lần, tóm dấu hiệu + ranh giới), làm hai bước chủ đề → dạng; luật "theo cách giải" (K8 cuối kì I: mức cao 82 % → kiểm mù 80/80) | §A3 · §C2 trạm 3–4 · `spec-ban-do-toan.md` §3.4b |
 | 08/12 | Thùy: nguồn chính của kho = Kho đề thi · **ưu tiên duyệt TAY ngay trên màn đề** (Claude đề xuất 1 dạng / 2 dạng / để trống; người chọn kho đích trên lớp · bài tập · test + nhãn rồi duyệt) · câu đề thi / đề cương thôi tự vào kho · kiểu đề thi mặc định không kẻ dòng | E1 · `spec-kho-cau-hoi.md` §18 · `spec-builder.md` §8.2; Phần A / C chờ lượt sửa luật |
+| 08/12 (2) | Thùy: **"Từ giờ luồng chính nhập là phải như thế: đưa tài liệu vào → giải bài theo spec giải bài và ghi vào DB Chờ duyệt → phân dạng đề xuất để người duyệt. Duyệt xong mới vào DB chính thức."** ⇒ bỏ làn tự vào kho cho MỌI tài liệu nhập (không riêng đề thi); máy chỉ đề xuất dạng (thêm ứng viên thứ hai `dang2=`); lô mẫu thôi vai mở làn; bài lẻ và lô 8T mới cũng ghi chờ duyệt (CTO phân xử, chờ Thùy xác nhận); clone chưa đổi (chờ Thùy). Lượt này đổi mã `luat:` mọi khối — chuyển tiếp ở §C4 | §A1.6 · §A3 · §A9 · §A10 · §C1–§C4 · §C6 · §C7 · §C10 #23 · §C11 · §C13 · E1 · mục Khối 8T · `spec-kho-cau-hoi.md` §2, §10, §11, §18 |
 
 ## E4. Rà lại đáp án kho — CHƯA THIẾT KẾ (Thùy 18/11)
 

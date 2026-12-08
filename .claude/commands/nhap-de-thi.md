@@ -12,8 +12,11 @@ mọi luật phân dạng / giải / trình bày / kiểm / điều kiện vào 
 **Câu Hình K7 · K8 · K9 (đề thi, đề cương): lời giải theo KHUÔN BƯỚC (spec §A6b, 07/12)** — Phần 1 card + Phần 2 `Bước N: <đích>` + `Vậy …`, mỗi ý một `**Hình giải:**` riêng; không viết `**Sơ đồ tư duy**`.
 Nhiều đề cùng loại (bộ đề toanmath…) ⇒ chạy theo batch, sổ `kho-rules/dai/lo/toanmath/TINH-TRANG.md` (spec §C8).
 
-Kết quả: câu trong kho (`dai_cau_hoi` / `hgt_cau_hoi` / `hinh_hoc_cau_hoi`) **và** đề ở `tai_lieu(loai='de_thi')` + `tai_lieu_phan` + `tai_lieu_cau`
-⇒ hiện ở Học thuật › Kho đề thi. Cấu trúc đề: `spec-kho-cau-hoi.md` §11 (màn Kho đề thi: `spec-builder.md` §8).
+**LUỒNG (Thùy 08/12, spec §C6):** đưa đề vào → giải → ghi DB ở trạng thái **CHỜ DUYỆT** + **ĐỀ XUẤT dạng** → người duyệt (trưởng khối đúng khối) bấm Duyệt trên màn đề thì câu mới vào kho.
+Lệnh này DỪNG ở bước ghi chờ duyệt: **không gán dạng, không duyệt câu, không chạy** `bdm-b3-duyet-cao.mjs` / `bdm-de-xuat-duyet.mjs` / `duyet-de-ai.mjs` (chỉ khi Thùy ra lệnh riêng).
+
+Kết quả: câu CHỜ DUYỆT trong bảng câu (`dai_cau_hoi` / `hgt_cau_hoi` / `hinh_hoc_cau_hoi`, `da_duyet = false`) **và** đề ở `tai_lieu(loai='de_thi')` + `tai_lieu_phan` + `tai_lieu_cau`
+⇒ hiện ở Học thuật › Kho đề thi, nơi người duyệt đi từng câu (`spec-kho-cau-hoi.md` §18). Cấu trúc đề: `spec-kho-cau-hoi.md` §11 (màn Kho đề thi: `spec-builder.md` §8).
 
 ## Thư mục
 
@@ -34,7 +37,7 @@ Giới hạn: PDF > 18 MB hoặc câu trả lời bị cắt ⇒ tách file.
 
 ## Bước 2 — Phân dạng + giải + kiểm (theo spec Phần C)
 
-Dựng tệp soạn `<MA>.soan.md` theo khuôn spec (Sonnet soạn, Opus kiểm), chạy cổng:
+Dựng tệp soạn `<MA>.soan.md` theo khuôn spec (Sonnet soạn, Opus kiểm). Phân dạng = ĐỀ XUẤT (spec §A3): chắc một dạng `dang=… | chac=cao` · phân vân `chac=vua` + ứng viên thứ hai `| dang2=…` · không biết `dang=—`. Chạy cổng:
 
 ```bash
 node scripts/kho/de-thi/dung-de-tu-soan.mjs <MA>.soan.md --lam-viec "<work>" --khoi $ARGUMENTS --chi-kiem
@@ -54,7 +57,8 @@ Kiểm bảng chạy thử: số câu theo khuôn, tổng điểm, câu trùng t
 
 ## Bước 4 — Kiểm trên ERP rồi báo
 
-Mở Kho đề thi, tìm tên đề: đủ câu, công thức render, hình hiện. Báo: tên đề · số câu theo kho · số câu vào kho / vào hàng duyệt trưởng khối · `tai_lieu.id`.
+Mở Kho đề thi, tìm tên đề: đủ câu, công thức render, hình hiện, bảng duyệt bên phải mỗi câu có đề xuất dạng. Báo: tên đề · số câu theo kho · số câu CHỜ DUYỆT (đề xuất một dạng / hai dạng / để trống · câu có cờ) · số câu Đúng/Sai bị tự duyệt lúc ghi (code còn lệch, spec §C10 #23) · `tai_lieu.id`.
+Việc của lệnh xong ở đây — đưa câu vào kho là việc của người duyệt trên màn đề.
 
 ## Khuôn `de.json` (khi phải tự dựng)
 
