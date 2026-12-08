@@ -20,7 +20,7 @@ Mọi bước đọc chung **một bộ dữ liệu** (ca TKB · buổi giáo tr
 
 > ⚠ **Thùy 03/12 — BỔ TRỢ KHÔNG CÒN CHỐT THEO TUẦN** (`spec-bo-tro.md` §0b): việc "chiều T2 soi Dashboard học tập, chốt bổ trợ tuần" và dòng "T2 · Trang chốt tuần bổ trợ" ở bảng dưới **hết hiệu lực về đích** — trưởng khối review từng em mỗi ngày ở Hồ sơ học tập và chốt hiệu lực ngay. **Công bố Mục tiêu tuần · Báo cáo tuần · KPI vẫn theo tuần**, số cộng từ các hoạt động bổ trợ trong tuần. Code chưa build ⇒ bảng dưới còn đúng với hệ đang chạy.
 
-> ⚠ **Thùy 08/12 — TỔNG KẾT TUẦN TỰ ĐỘNG** (§4.0, ĐÃ BUILD 08/12 — tuần đầu máy tự chốt là tuần 07/12, chốt 00:00 thứ Hai 14/12): 00:00 thứ Hai máy chốt sổ kết quả tuần cho **mọi em** và tự đưa lên app HS + PH, **không phụ thuộc nút Công bố**. "Công bố mục tiêu tuần" chiều thứ Hai thành việc làm thêm cho tờ trong tuần.
+> ⚠ **Thùy 08/12 — TỔNG KẾT TUẦN TỰ ĐỘNG** (§4.0, ĐÃ BUILD 08/12 — tuần 30/11 đã chốt bù 08/12; tuần đầu máy tự chốt là tuần 07/12, chốt 00:00 thứ Hai 14/12): 00:00 thứ Hai máy chốt sổ kết quả tuần cho **mọi em** và tự đưa lên app HS + PH, **không phụ thuộc nút Công bố**. "Công bố mục tiêu tuần" chiều thứ Hai thành việc làm thêm cho tờ trong tuần.
 
 | Lúc | Ai | Việc | Ở đâu | Ra gì |
 |---|---|---|---|---|
@@ -217,7 +217,9 @@ Trong khi tuần 30/11 máy vẫn dựng đủ 441 tờ nháp: 1.614 nhóm trên
 - **`fn_mtt_cua_toi`** (app HS): trả kèm `tk_truoc` (tóm tắt tổng kết tuần trước) và — khi lớp chưa công bố tờ tuần này — `tk_to` (cả tờ tổng kết tuần trước) trong CÙNG lượt gọi. Hai hàm mới `_mtt_chot_so`, `_mtt_tk_tom` không ai gọi được ngoài chủ hàm.
 - **Màn:** app HS `MucTieuTuanHS.tsx` · app PH (repo `bkdemy-ph-app`: `getMucTieuTuan` kèm `tk` đọc `muc_tieu_tuan_chot_view`, màn `MucTieuTuanScreen`, ô trang chủ; DB app PH không cần migration — quyền đọc sổ có sẵn) · ERP `MucTieuTuanTab.tsx` (tờ của tuần đã chốt ghi "Tổng kết · sổ đã chốt"). Môn chưa có nhóm bài ⇒ tờ tổng kết chỉ có ô Việc của con + Hoạt động. Việc tới mốc chưa tới hạn (BTVN hạn sang tuần sau) nằm dưới nhãn "Chưa tới hạn lúc chốt".
 
-**Còn lại:** (a) **chốt bù tuần 30/11** — CHƯA làm, chờ Thùy; lệnh: `select public._mtt_chot_so('2026-11-30', 20)` lặp tới khi `con` = 0, chạy ngoài 17–22 h, chỉ thêm dòng sổ. Không chốt bù thì app có tổng kết lần đầu vào sáng thứ Hai 14/12 · (b) tin đẩy "đã có tổng kết tuần" sáng thứ Hai — chưa chốt · (c) số lần đo: trừ buổi không có ET / không giao BTVN (luật 3) — chưa làm.
+**Chốt bù tuần 30/11 — ĐÃ LÀM 08/12 16:55–16:57** (Thùy "Có, chốt bù"): gọi `select public._mtt_chot_so('2026-11-30', 20)` 4 lượt tới khi `con` = 0 — tính 441 tờ tại mốc 00:00 07/12, ghi **431 dòng sổ** (Toán 352, trong đó 310 em có hạng 1–310 · KHTN 56 · Tiếng Anh 19 · Văn 4; 10 tờ không có việc và không có nhóm ⇒ không có dòng), top 20 Toán đã có. App PH đọc đủ 431 dòng qua `muc_tieu_tuan_chot_view`. Tuần khác cần chốt bù ⇒ cùng lệnh này, đổi ngày thứ Hai.
+
+**Còn lại:** (b) tin đẩy "đã có tổng kết tuần" sáng thứ Hai — chưa chốt · (c) số lần đo: trừ buổi không có ET / không giao BTVN (luật 3) — chưa làm.
 
 ### 4.1 Đích & khái niệm
 - Công khai mục tiêu ngầm của GV thành **neo chung** cho HS · PH · GV · TA · hệ: **con cần làm gì · con đã làm gì**. Màn = dashboard của học sinh (xoay dữ liệu từ trục hoạt động sang trục HS).
@@ -703,4 +705,4 @@ Quá hạn chưa nộp ⇒ **đề xuất gậy** "Nộp báo cáo tuần trễ"
 2. **Báo cáo tuần** (bàn sau 03/11): giờ hạn nộp (đề xuất 17:00 T2) · mức gậy trễ · BTVN "nộp" tính cả muộn hay chỉ đúng hạn · ngưỡng màu chỉ số · % trưởng khối điền có ghi ngược vào `task_phat_trien` không.
    `gay_de_xuat.nguon` CHECK chỉ có `vanhanh · giaoviec` ⇒ đề xuất báo cáo trễ tạm dùng `vanhanh` (muốn `bao_cao` riêng phải alter — Luật xoá).
 3. **Mục tiêu tuần**: sổ kết quả tuần 09–15/11 (`mtt_chot`) mang lỗi quy câu → nhóm, bất biến — muốn chụp lại phải xoá dòng sổ tuần đó (Luật xoá). Mig `1713` + `1844` Thùy áp qua SQL Editor 16/11 tối (Claude chưa tự kiểm được — đối chiếu `schema.md` sau `npm run schema`).
-4. **Tổng kết tuần tự động (§4.0, đã build 08/12):** có chốt bù tuần 30/11 không · có gửi tin đẩy sáng thứ Hai không · số lần đo có trừ buổi không ET / không giao BTVN không.
+4. **Tổng kết tuần tự động (§4.0, đã build 08/12, tuần 30/11 đã chốt bù):** có gửi tin đẩy sáng thứ Hai không · số lần đo có trừ buổi không ET / không giao BTVN không.

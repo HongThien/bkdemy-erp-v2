@@ -83555,3 +83555,14 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 **Kiểm:** hàm ghi thử đủ ca trong giao dịch rồi huỷ (xem spec §18.4b) · trên app (Edge không giao diện, đăng nhập bằng nút DEV Admin): đề cuối kì 1 Toán 11 hiện "Đã vào kho 6 / 21", ô xanh ở câu đã vào kho, bảng hai dòng ở câu chưa vào, chọn kho ⇒ nút Duyệt sáng, "Dạng khác…" ⇒ thêm lựa chọn "bạn chọn", công tắc lời giải chạy; gọi hàm ghi qua REST thiếu vai ⇒ DB từ chối đúng câu chữ (không ghi gì). **Chưa bấm ✓ Duyệt thật trên app.** `tsc` sạch ngoài lỗi cũ `src/lib/pdfRender.ts`. `check:kien-truc` còn ✗ 2 mục KHÔNG do phiên này (môn gõ cứng +8 · hàm nội bộ client gọi được +1), như mục DEVLOG trước.
 
 **Chưa làm:** D3 (dây chuyền ngừng tự duyệt + trạm soạn ghi 2 ứng viên + sửa luật Phần A / C `spec-giai-bai`) · D4 (Hình–Học, bảng cho cả bài nhiều ý) · D5 (đếm ở danh sách đề) · 4 câu chờ Thùy ở spec §18.5.
+
+## 08/12 (16:55) — Chốt bù sổ kết quả tuần 30/11 (Thùy "Có, chốt bù")
+
+**Làm:** gọi `select public._mtt_chot_so('2026-11-30', 20)` lặp 4 lượt (16:55:35 → 16:56:49, xong trước 17 h) tới khi `con` = 0. Không viết hàm / migration mới.
+- Lượt 1: tính 176 tờ, ghi sổ 75 (KHTN 56 + Tiếng Anh 19) · lượt 2: 103 · lượt 3: 117 · lượt 4: tính 45, ghi sổ 356 (Toán 352 + Văn 4).
+- **Tổng: tính 441 tờ tại mốc 00:00 07/12, ghi 431 dòng `mtt_chot`** — Toán 352 (310 em có hạng 1–310, 42 tờ không có tiến độ nên không hạng) · KHTN 56 · Tiếng Anh 19 · Văn 4. 10 tờ không có việc và không có nhóm ⇒ không có dòng (Toán 7 · KHTN 1 · Tiếng Anh 1 · Vật lý 1). `mtt_top` Toán đủ 20 dòng; môn khác chưa có nhóm bài ⇒ top rỗng.
+- Soát sổ Toán: tiến độ trung bình 39,6% · 23 em 100% · 695 / 1.640 nhóm đạt · việc 988 / 1.112 (khớp cỡ số tờ nháp đo sáng nay: 684 / 1.614 nhóm).
+
+**Kiểm qua app PH:** view `muc_tieu_tuan_chot_view` bên DB bkdemy-ph đọc đủ 431 dòng, dòng nào cũng có cờ `tong_ket`. Chạy app PH local + link xem thử một PH có con trong sổ: ô trang chủ hiện "Tổng kết tuần trước · 📋 Tuần 30/11 – 06/12 · Toán · đã chốt · tiến độ · việc · hạng #20 / 310 bạn · 3/3 nhóm đạt · Xem tổng kết ›"; bấm vào ra tờ "Tổng kết tuần trước", không có "Sắp tới", ghi "Chốt 00:00 T2 07/12 · không sửa sau khi chốt". ⇒ khoản "ô trang chủ app PH chưa xem bằng dữ liệu thật" ở mục trước đã đóng.
+
+**Lưu ý:** dòng sổ tính tại mốc 00:00 07/12 nhưng `chot_at` = 08/12 16:55–16:56 (lúc chốt bù); tờ trên app ghi mốc đóng tuần, không ghi giờ chốt bù. Production chưa có code mới tới khi deploy (ERP + app HS bấm tay; app PH đã push `main`).
