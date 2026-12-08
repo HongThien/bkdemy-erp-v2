@@ -88,6 +88,10 @@ export async function attachPdfGoc(id: string, url: string): Promise<void> { awa
 export const DONG_TU_LUAN_MAC_DINH = 4
 export const coDongKeDeThi = (loaiCau: string | null | undefined) => loaiCau === 'tu_luan' || loaiCau === 'tra_loi_ngan'
 export const dongMacDinhDeThi = (loaiCau: string | null | undefined) => (loaiCau === 'tu_luan' ? DONG_TU_LUAN_MAC_DINH : 0)
+// ⭐ Thùy 08/12: kiểu ĐỀ THI in đề riêng, giấy làm bài của học sinh in riêng ⇒ mặc định KHÔNG kẻ dòng (câu nào đã đặt số dòng thì vẫn theo số đã đặt).
+// Đề cương · Sổ tay bài tập · bản đề đã gán vào buổi (in qua PrintView) giữ mặc định cũ của `dongMacDinhDeThi`.
+export const laKieuDeThi = (d: { loai?: string | null; cau_hinh?: { deThi?: { kieu?: string } } | null }): boolean => d.loai !== 'so_tay' && d.cau_hinh?.deThi?.kieu !== 'de_cuong'
+export const dongMacDinhCuaDe = (laDeThi: boolean, loaiCau: string | null | undefined) => (laDeThi ? 0 : dongMacDinhDeThi(loaiCau))
 export function soDongDeThi(d: Pick<DeThi, 'cau_hinh'>): Record<string, number> { return (d.cau_hinh?.btvnLinesByCau ?? {}) as Record<string, number> }
 export async function setSoDongDeThi(id: string, patch: Record<string, number>): Promise<void> {
   const { data: cur, error: e0 } = await supabase.from('tai_lieu').select('cau_hinh').eq('id', id).single()

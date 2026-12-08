@@ -12,7 +12,7 @@
 > Spec này chỉ mô tả **QUY TRÌNH + CÔNG CỤ + DỮ LIỆU**: bước nào · lệnh nào · ghi bảng nào · ai duyệt · tệp trung gian ở đâu — và trỏ đúng mục luật khi cần.
 >
 > **Mục lục.** Phần I (nháp lượt 1): §0 Đích · §1 Một câu gồm gì · §2 Vào kho · §3 MCQ · §4 Điền ô · §5 Clone (mở rộng lượt 2) · §6 Báo sai · §7 Bảng & hàm · §8 Chờ Thùy · §9 Lịch sử.
-> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)** · **§17 Tag ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình + ⇄ Chuyển kho 3 kho (Thùy 05/12 — luật chốt; T1–T3 đã build 05–06/12, T4–T5 chưa)**.
+> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)** · **§17 Tag ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình + ⇄ Chuyển kho 3 kho (Thùy 05/12 — luật chốt; T1–T3 đã build 05–06/12, T4–T5 chưa)** · **§18 Duyệt câu vào kho BẰNG TAY ngay trong Kho đề thi (Thùy 08/12 — luật chốt; D0 đã làm, D1–D5 chưa build)**.
 > (Giữ số mục lượt 1 vì §8 và chỗ khác đã trỏ theo số.)
 >
 > **Lượt 2 đã sửa ở Phần I:** tiêu đề · khối "Không thuộc" (nhập kho chuyển vào spec này, luật vẫn ở `spec-giai-bai`) · §5 thêm §5.0 ba đường clone + hợp nhất `spec-clone-ai` · §7 thêm dòng nhập kho / đề thi / hiển thị / hình, bỏ `clone-batch-lap.mjs` (không tồn tại) · §8 thêm L14–L22, Q8–Q13 · §9 thêm dòng quyết định của phần mới.
@@ -80,6 +80,7 @@ kho_chuan = _kho_cau_chuan(da_duyet, kiem_may, created_at, giai_method)   -- c�
 
 | Đường | Nguồn ghi | Ở đâu |
 |---|---|---|
+| **⭐ Người duyệt từng câu ngay trên màn đề ở Kho đề thi — ĐƯỜNG CHÍNH từ 08/12 (Thùy)**: chọn dạng (Claude đề xuất) + kho đích (trên lớp · bài tập · test) + nhãn rồi bấm Duyệt | `nguoi` | §18 (luật chốt, chưa build) |
 | Người duyệt trên màn (trưởng khối trở lên; sửa đề / dạng / đáp số / lời giải tại chỗ rồi duyệt) | `nguoi` | màn duyệt kho — quy trình ⇒ `spec-giai-bai` §C1, §C6 |
 | Máy tính lại đáp số khớp (whitelist dạng "đáp số = giá trị biểu thức", `mcq-auto`) | `may` | `scripts/kho-quet-dapso.mjs` |
 | Dây chuyền giải bài đủ 4 điều kiện làn 🟢 | `ai` | `spec-giai-bai` §C6 |
@@ -827,3 +828,72 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 | `fn_kho_test_dem` chỉ đếm câu / bài còn sống (chip 🎯 khớp popup); dấu trên câu rác giữ nguyên để khôi phục câu là về đúng Kho Test | ✅ ĐÃ ÁP 05/12 — mig `202612051227_kho_test_viec_le`: chạy thử giảm 20 câu rác ở 12 dạng (khối 4 · 6 · 9 · 11), chip = popup ở cả 12; đếm một khối ~62 → ~90 ms |
 | Bài Hình–Luyện của MT / đề test tự rơi (`cau_hinh.hinhByMa` loại `bai`; loại `ghep` từ nốt cây không phải bài kho) + đánh dấu 3 bài cũ | ✅ ĐÃ ÁP cùng mig trên — `kho_test_cau` có 3 dòng `hinh_luyen` (HLB00259 · HLB00458 · HLB00871); chạy thử: MT gán buổi đặt lại hàng Hình ⇒ rơi đúng, MT mẫu ⇒ không rơi |
 | Bài Hình–Luyện của ET tự rơi | **chưa làm được bằng migration**: ET lưu bài Hình ở `hinh_gt_bai` / `hinh_gt_buoi` do role `postgres` sở hữu (tạo tay ở SQL Editor) — role migrate không đặt trigger được, cũng không đọc được dữ liệu (điểm mù `schema.md`). Cần chạy ở SQL Editor hoặc chuyển sở hữu bảng — việc riêng |
+
+## 18. Duyệt câu vào kho BẰNG TAY ngay trong Kho đề thi (Thùy chốt 08/12/2026 — LUẬT đã chốt · D0 đã làm, D1–D5 CHƯA build)
+
+> Thùy 08/12: *"Nguồn chính để vào kho tài liệu sẽ là đề thi, đề cương và các tài liệu khác ở kho đề thi."* · *"Từ 8/12 trở đi sẽ ưu tiên việc duyệt vào kho thủ công. Chỗ duyệt chính nên duyệt từ ngay chỗ kho đề thi."* · *"Màn hình sẽ hiện câu hỏi và Claude sẽ đề xuất dạng bài. Nếu người dùng không ưng thì tự chọn. Nếu Claude phân vân 2 dạng thì hiện cả 2 cho người dùng chọn. Nếu Claude không biết dạng nào thì để trống."* · *"Duyệt cần 2 thứ: vào kho nào (trên lớp, bài tập, test) và có nhãn nào (các nhãn ở trong kho như Standard…)."* · *"Chọn đủ thông tin và bấm duyệt thì câu hỏi đưa thẳng vào kho đấy luôn."* · *"Mặc định của kiểu đề thi là không cần dòng — in đề riêng, giấy làm bài riêng."*
+> Mockup: `mockups/duyet-vao-kho-tu-de-thi.html`. Phần đánh dấu **CTO** là thiết kế Claude tự quyết theo luật đã có — Thùy sửa là thành luật của Thùy.
+
+### 18.1 Luật (Thùy 08/12)
+
+- **Nguồn chính của kho = Kho đề thi:** đề thi · đề cương · tài liệu khác đã nhập thành đề (`tai_lieu(loai='de_thi')`, §11). Câu vẫn chỉ sống ở kho, đề chỉ trỏ (§11.1 không đổi).
+- **Từ 08/12 ưu tiên duyệt TAY.** Chỗ duyệt chính = **màn đề ở Kho đề thi** (`DeThiSoan`) — người duyệt đi từng câu theo đúng bố cục đề, có đề gốc cạnh bên. Màn "Duyệt lời giải AI" còn dùng, là chỗ phụ (câu không thuộc đề nào: clone, nhập lẻ, kho cũ).
+- **Dạng bài do Claude đề xuất, người quyết:**
+
+  | Claude | Màn hiện | Người làm |
+  |---|---|---|
+  | chắc một dạng | dạng đó, chọn sẵn | ưng thì để nguyên; không ưng ⇒ "Chọn dạng khác" |
+  | phân vân hai dạng | cả hai, KHÔNG chọn sẵn cái nào | bấm một trong hai, hoặc "Chọn dạng khác" |
+  | không biết | ô trống | tự chọn |
+
+  Câu Đúng/Sai: thay "dạng bài" bằng **chủ đề** (kho Đ/S cấp chủ đề, §1). Câu Hình–Học: thay bằng **bài học** (`HH…`).
+- **Duyệt = chọn đủ 3 thứ rồi bấm một nút:** dạng bài · **kho đích** (🏫 Trên lớp · 📚 Bài tập · 🎯 Test — KHÔNG chọn sẵn) · **nhãn** (⭐ Standard…, tuỳ chọn, mặc định không gắn). Bấm **Duyệt** ⇒ câu vào thẳng kho đó, không qua hàng chờ nào nữa.
+- **Kiểu đề thi mặc định KHÔNG kẻ dòng** trên bản in ở Kho đề thi (Thùy in đề riêng, giấy làm bài riêng). Câu nào đã đặt số dòng thì theo số đã đặt. Đề cương · Sổ tay bài tập · bản đề đã gán vào buổi (BTVN / giáo trình buổi) giữ mặc định cũ (`spec-builder` §8.2).
+
+### 18.2 Thiết kế (CTO)
+
+- **Không popup — một DẢI "Duyệt vào kho" nằm ngay trong thẻ câu**, dưới đề + đáp án, ba cột thẳng hàng: ① Dạng bài · ② Kho · ③ Nhãn + nút Duyệt. *Vì sao:* duyệt là việc lặp hàng chục câu một đề; popup = thêm 2 lần bấm mỗi câu và che mất đề. Popup duy nhất còn lại là hộp "Chọn dạng khác" sẵn có (`ChonDangMoi`). Chỗ cho dải lấy từ dòng "🖨 Bản in" (đề thi không cần đặt dòng nữa ⇒ thu về một nút 🖨 gập / mở).
+- **Duyệt xong: vá đúng thẻ đó** (dải chuyển xanh "✓ Đã vào Kho … · dạng … · ⭐"), người đứng nguyên chỗ, làm câu kế (CLAUDE §2 "sau mutation không reload"). Đầu màn có bộ đếm **"Đã vào kho n / tổng"** + ô lọc **"Chỉ câu chưa vào kho"**.
+- **"Vào kho" ở DB nghĩa là gì — theo kho đích** (một RPC, một giao dịch):
+
+  | Kho đích | Ghi gì | Mã câu |
+  |---|---|---|
+  | 📚 **Bài tập** | gán dạng bài (`*_bdm_gan_cau` nguồn `nguoi`; Đ/S: `*_bdm_kho_ds`) + `da_duyet = true`, `duyet_nguon = 'nguoi'`, `duyet_boi` = người bấm | giữ nguyên |
+  | 🎯 **Test** | như Bài tập + dấu `kho_test_cau` `chon` (lõi `fn_kho_test_gan`, §16) | giữ nguyên |
+  | 🏫 **Trên lớp** | **CHÉP** lên Kho trên lớp của dạng đã chọn (lõi `fn_dai_lop_chep_tu_kho` / `fn_hh_lop_chep_tu_kho`, nhớ `nguon_ma_cau`; người chọn thêm vai 📘 Giảng / ✏ Luyện trên lớp), câu lớp `da_duyet = true` (người bấm là người duyệt). **Câu gốc Ở LẠI** để đề còn dùng được (đề trỏ mã câu — đưa câu gốc vào kho rác như ⇄ Chuyển kho §17.4 thì đề báo "câu đã vào kho rác"), được duyệt nội dung nhưng **KHÔNG gán dạng bài ở kho bài tập** ⇒ không hàm chọn câu nào lấy nó cho học sinh ("một câu một kho", §16.1) | câu lớp mã mới (`LOP…` / `HHL…`) |
+
+  Hệ quả của dòng Trên lớp: khi đề đó được giao làm bài trên app, câu ấy không tính mastery cho dạng nào (như câu "chưa có dạng" hiện nay, `spec-builder` §8.4) — §18.5 câu 1.
+- **Đơn vị duyệt:** câu thường = một câu · câu Đúng/Sai = một câu (cả 4 ý) · **Hình–Học bài nhiều ý = CẢ BÀI** (một dải ở đầu bài, không duyệt lẻ từng ý — cùng đơn vị với ⭐ §17.2, Kho Test §16, ⇄ §17.4). HGT và Hình–Luyện chưa có Kho trên lớp ⇒ ô 🏫 khoá.
+- **Nhãn:** ⭐ Standard (`kho_cau_tag`, §17.2 — gắn theo mã gốc họ) cho mọi câu; **nhãn lọc động** (§14) chỉ hiện với câu kho Hình. Tag mới về sau = nới CHECK `kho_cau_tag` + một dòng danh mục, dải tự hiện (không sửa màn).
+- **Ai duyệt: không đổi** — trưởng khối đúng (môn × khối) trở lên (`spec-giai-bai` E1, `_truong_khoi_tro_len`). Người khác thấy dải ở chế độ chỉ xem.
+- **Trạng thái "câu đang ở kho nào" là SUY, không thêm cột** (CLAUDE §4): Bài tập = `da_duyet` + có dòng gán dạng bài + không dấu Test · Test = thêm dấu `kho_test_cau` · Trên lớp = có câu lớp còn sống mang `nguon_ma_cau` = câu này · chưa vào kho = còn lại.
+- **Đổi sau khi đã duyệt:** không viết đường mới — dùng ⇄ Chuyển kho (§17.4) và nút tag (§17) sẵn có ngay trên dải; đổi dạng = "Chọn dạng khác" như cũ.
+- **Hàm (mọi con số ở DB, màn một lượt gọi):** đọc `fn_de_thi_duyet_kho(p_de)` — mỗi câu: đề xuất (tối đa 2: mã · tên · chủ đề · mức · lý do) · dạng đang gán · kho đang đứng · nhãn · quyền của người xem (mở rộng `fn_de_thi_dang_moi`, hàm cũ giữ chữ ký) · ghi `fn_de_thi_duyet_vao_kho(p_de, p_ma_cau, p_dang, p_dich, p_vai, p_tag[], p_nhan[])` trả trạng thái mới của ĐÚNG câu đó. Hàm ghi gọi lại các lõi đã có (`fn_de_thi_gan_dang_moi` · `fn_kho_duyet_cau` · `fn_kho_test_gan` · `fn_*_lop_chep_tu_kho` · `fn_kho_tag_gan` · nhãn lọc), không chép công thức.
+- **Hai dạng ứng viên:** bảng đề xuất `*_bdm_de_xuat` hiện khoá theo `ma_cau` — MỘT dạng một câu ⇒ thêm cột ứng viên thứ hai (`dang_bai_id_2` + `ly_do_2`, NULL = không có ứng viên thứ hai — "không áp dụng", CLAUDE §1.5), đối xứng mọi nhánh. Cho tới khi trạm soạn ghi được 2 ứng viên (§18.3): đề xuất mức `cao` = "chắc một dạng" (chọn sẵn), mức `vua` = hiện nhưng KHÔNG chọn sẵn.
+- **✅ Duyệt đề giữ nguyên nghĩa** (`spec-builder` §8.2): xác nhận nội dung + đáp án cả đề để IN / GIAO. Không đưa câu vào kho luyện — câu chưa có dạng bài không hàm chọn câu nào lấy.
+
+### 18.3 Chạm vào luật và code đang chạy
+
+- **Làn TỰ VÀO KHO (`spec-giai-bai` §C6, trigger `_bdm_tu_duyet_sau_gan`):** từ 08/12 câu của đề thi / đề cương / tài liệu ở Kho đề thi **không tự vào kho nữa** — dây chuyền chỉ ghi ĐỀ XUẤT dạng, người duyệt trên màn đề. Câu đã tự vào kho trước 08/12 giữ nguyên. Các đường khác của bảng ĐƯỜNG VÀO KHO (clone §C13 · chat trưởng khối · bài lẻ §C11 · nhập sách) **chưa đổi** — Thùy chưa nói.
+  - Câu thường: `ghi.mjs` vốn đã ghi đề xuất (không gán) ⇒ chỉ cần điều phối KHÔNG chạy bước "gán thẳng mức cao" cho nguồn đề thi.
+  - Câu Đúng/Sai: `ghi.mjs` đang ghi thẳng `*_bdm_kho_ds` nguồn `ai` ⇒ trigger tự duyệt ⇒ phải đổi sang đề xuất chủ đề (D3).
+- **`spec-giai-bai` Phần A (§A3, §A10: thêm trường ứng viên thứ hai `dang2=`) và Phần C (§C2 trạm 7–8 · §C6 bảng đường vào kho · §C10): CHƯA sửa** — sửa hai phần đó là đổi mã `luat:` trong lúc các phiên giải đề đang có tệp soạn dở; gom vào lượt sửa luật kế tiếp (§18.5 câu 3). Phần E1 của file đó đã ghi luật mới (Phần E không đổi mã).
+- Bảng "Các đường ký `da_duyet`" ở §2 đã thêm dòng đường này.
+
+### 18.4 Việc theo đợt (mỗi đợt DB một migration, xin phép Thùy trước khi áp)
+
+| Đợt | Việc | Tình trạng |
+|---|---|---|
+| D0 | Kiểu đề thi mặc định không kẻ dòng: `laKieuDeThi` · `dongMacDinhCuaDe` (`src/lib/dethi.ts`), `DeThiPrintView`, `KhoDeThi` (ẩn ô "Dòng kẻ · cả phần" với đề thi; ô dòng từng câu còn, mặc định 0) | ✅ 08/12 |
+| D1 | DB: cột ứng viên thứ hai ở `*_bdm_de_xuat` · `fn_de_thi_duyet_kho` (đọc) · `fn_de_thi_duyet_vao_kho` (ghi, cổng trưởng khối đúng khối). Chạy thử trong giao dịch rồi huỷ; thử qua REST; đo ms trên đề đông câu nhất | chưa làm |
+| D2 | Màn: dải Duyệt vào kho trong `CauThe` (+ đầu bài nhiều ý), bộ đếm, lọc "chỉ câu chưa vào kho", gập dòng 🖨 Bản in | chưa làm |
+| D3 | Dây chuyền: ngừng tự duyệt cho nguồn đề thi (bước gán mức cao · câu Đ/S của `ghi.mjs`) + trạm soạn ghi 2 ứng viên (`dang2=`) + lượt sửa luật Phần A / C của `spec-giai-bai` | chưa làm — cần Thùy cho ngày sửa luật |
+| D4 | Hình–Học: đọc đề xuất bài đích `dang=HH…` (nợ `spec-giai-bai` §C10 #11) để dải có đề xuất cho câu Hình | chưa làm |
+| D5 | Danh sách Kho đề thi: mỗi đề hiện "n / tổng câu đã vào kho" + lọc đề còn câu chưa vào kho (đếm ở `fn_de_thi_ds`) | chưa làm |
+
+### 18.5 Chờ Thùy
+
+1. **Kho trên lớp:** câu gốc ở lại đề, không vào Kho bài tập, không tính mastery khi đề được giao trên app (§18.2) — đúng ý chưa, hay câu chép lên lớp vẫn phải tính mastery theo dạng?
+2. **Đề cương** có cũng mặc định không kẻ dòng như đề thi không (hiện giữ 4 dòng cho câu tự luận)?
+3. **Ngày sửa luật** Phần A / C của `spec-giai-bai` (đổi mã `luat:`): sau khi các phiên giải đề đang chạy ghi xong lô dở.
+4. Clone · chat trưởng khối · bài lẻ có theo luật "ưu tiên duyệt tay" không, hay chỉ đề thi / đề cương?

@@ -13,7 +13,7 @@ import { useMonScope } from '../../hooks/useMonScope'
 import {
   getDeThi, createDeThi, renameDeThi, deThiMeta, updateDeThiMeta, attachPdfGoc, addPhanDeThi, listPhanDeThi,
   deThiCau, laBaiLuyen, deThiThieu, duyetDeThi, suaCauDeThi, themCauVaoPhan, bangCuaKho, nhanhCuaKhoPicker, canhBaoNhap, nhanGocCau, nhomBaiCuaDe, boLoiDan,
-  demKhoDeThi, listKhoDeThi, KHO_DE_CUA_MON, MON_DE_THI, soDongDeThi, setSoDongDeThi, coDongKeDeThi, dongMacDinhDeThi,
+  demKhoDeThi, listKhoDeThi, KHO_DE_CUA_MON, MON_DE_THI, soDongDeThi, setSoDongDeThi, coDongKeDeThi, dongMacDinhDeThi, dongMacDinhCuaDe, laKieuDeThi,
   patchCauHinhDeThi, tronCauHinh, KY_DE, dangMoiCuaDe, dichMoi, ganDangMoi, namHocKhoDeThi, tenNamHoc,
   type DeThi, type KyDe, type LocNamHoc, type DangMoi, type DichMoi, type DeThiMeta, type DeThiCau, type DeThiThieu, type DeThiDong, type Kho, type LoiDeThi, type SuaCauPatch, type TabKhoDe,
 } from '../../lib/dethi'
@@ -471,6 +471,7 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
   const ch = d.cau_hinh as { colByCau?: Record<string, number>; hinhCheDoByCau?: Record<string, CheDoHinh>; anhMmByCau?: Record<string, number>; anhPctByCau?: Record<string, number>; mau?: string }
   const jump = (elId: string) => document.getElementById(elId)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   const laSoTay = d.loai === 'so_tay'
+  const laDeThi = laKieuDeThi(d) // kiểu đề thi (không phải đề cương / sổ tay): mặc định không kẻ dòng, ẩn ô "dòng kẻ cả phần" (Thùy 08/12)
   const coLoiGiai = (c: DeThiCau) => laBaiLuyen(c) ? coGiaiBai(bl[c.ma_cau]) : !!(nd[c.ma_cau]?.loi_giai || nd[c.ma_cau]?.anh_dap_an || (c.menh_de ?? []).some((m) => m.loi_giai))
   const soChuaGiai = laSoTay ? (caus ?? []).filter((c) => !c.xoa && !coLoiGiai(c)).length : 0
   // Cấu hình in của bài Hình–Luyện — cùng khoá cau_hinh với câu thường (dòng kẻ · chế độ hình; cỡ ảnh qua AnhMmEditCtx)
@@ -563,7 +564,7 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
                       className="min-w-[200px] max-w-[420px] flex-1 rounded-md border border-transparent bg-transparent px-1.5 py-0.5 text-[14px] font-bold uppercase tracking-wide text-white outline-none placeholder:text-white/60 hover:border-white/40 focus:border-white focus:bg-white/10" />
                     <span className="text-[12px] text-white/80">{cs.length} câu</span>
                     <span className="ml-auto flex flex-wrap items-center gap-2">
-                      {cs.some((c) => coDongKeDeThi(c.loai_cau)) && <DongCaPhan toi onDat={(n) => datSoDong(Object.fromEntries(cs.filter((c) => coDongKeDeThi(c.loai_cau)).map((c) => [c.ma_cau, n])))} />}
+                      {!laDeThi && cs.some((c) => coDongKeDeThi(c.loai_cau)) && <DongCaPhan toi onDat={(n) => datSoDong(Object.fromEntries(cs.filter((c) => coDongKeDeThi(c.loai_cau)).map((c) => [c.ma_cau, n])))} />}
                       <button onClick={() => setXemPhan(p.id)} disabled={!cs.length} title="Xem nhanh bản in CHỈ phần này" className="whitespace-nowrap rounded-md bg-white/15 px-2.5 py-1 text-[12px] font-medium text-white hover:bg-white/25 disabled:opacity-40">👁 Xem phần</button>
                       <button onClick={() => setThemVao(themVao === p.id ? null : p.id)} className="whitespace-nowrap rounded-md bg-white px-2.5 py-1 text-[12px] font-medium text-indigo-700 hover:bg-indigo-50">+ Thêm câu có sẵn trong kho</button>
                       <button onClick={() => xoaPhan(p)} title="Xoá phần khỏi đề (câu vẫn còn trong kho)" className="text-[12px] text-white/70 hover:text-white">✕</button>
@@ -600,7 +601,7 @@ export function DeThiSoan({ id, onClose, tuKho }: { id: string; onClose: () => v
                           <CauThe soTay={laSoTay} nguon={nguon[c.ma_cau]} daSoTay={daSoTay[c.ma_cau]} deId={id} khoi={d.khoi}
                             onDaDay={(tenSo, mas) => setDaSoTay((s) => { const r = { ...s }; for (const m of mas) r[m] = [...(r[m] ?? []), tenSo]; return r })} nx={nxCau.cua(monTuKho(c.kho), c.ma_cau)} onCanSua={(t) => { nxCau.vaNX(t); flash(true, `Đã gửi nhận xét ${c.ma_cau} — chờ Claude sửa`) }} c={c} mon={d.mon} so={i + 1} nd={nd[c.ma_cau]} tenDang={tenDang} moi={moi[c.ma_cau]} onChonMoi={() => setPickMoi(c)} loi={loiCua.get(c.ma_cau) ?? []} ghiChu={ghiChu[c.ma_cau] ?? []} nhan={nhanGoc[c.ma_cau]} nhom={gr ? { y: gr.y, dan: gr.dan } : undefined}
                             dau={i === 0} cuoi={i === cs.length - 1}
-                            soDong={soDong[c.ma_cau] ?? dongMacDinhDeThi(c.loai_cau)} onSoDong={(n) => datSoDong({ [c.ma_cau]: n })}
+                            soDong={soDong[c.ma_cau] ?? dongMacDinhCuaDe(laDeThi, c.loai_cau)} onSoDong={(n) => datSoDong({ [c.ma_cau]: n })}
                             cot={ch.colByCau?.[c.ma_cau] ?? 1} onCot={(n) => luuCh({ colByCau: { [c.ma_cau]: n } })}
                             cheDo={ch.hinhCheDoByCau?.[c.ma_cau] ?? 'hien'} onCheDo={(v) => luuCh({ hinhCheDoByCau: { [c.ma_cau]: v } })}
                             onChonDang={(md) => setPick({ c, md })} onSua={(patch, localNd) => sua(c, patch, localNd)}

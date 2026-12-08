@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import { createPortal } from 'react-dom'
 import { Previewer } from 'pagedjs'
 import { getTaiLieuFull, kieuCols, anhPhaiCua, type TaiLieuFull } from '../../lib/tailieu'
-import { deThiMeta as getMeta, coDongKeDeThi, dongMacDinhDeThi, baiTheoDe } from '../../lib/dethi'
+import { deThiMeta as getMeta, coDongKeDeThi, dongMacDinhCuaDe, laKieuDeThi, baiTheoDe } from '../../lib/dethi'
 import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
 import { CauFlow, itemsTheoDe, CHROME_CSS, buildPagedCss, uploadPagesAsLink, pageChrome, printWithFilename } from './PrintView'
 import { AnhMmCtx, AnhPhaiCtx } from './anhMmCtx'
@@ -190,7 +190,8 @@ function DeThiDocInner({ full, gv, nguon, bl, onlyPhanId }: { full: TaiLieuFull;
   let no = 0
   const next = () => ++no
   // Nhóm BÀI: các câu kho đã tách ý (Bài 2a–2d) IN LẠI thành MỘT bài có đủ ý — đề giữ cấu trúc gốc (CEO 13/10); kho vẫn là câu riêng.
-  const dong = (x: any) => (!gv && coDongKeDeThi(x.loai_cau) ? (lines[x.ma_cau] ?? dongMacDinhDeThi(x.loai_cau)) : 0)
+  const laDeThi = laKieuDeThi(full.taiLieu as any) // đề thi: mặc định không kẻ dòng (Thùy 08/12); đề cương + sổ tay giữ mặc định cũ
+  const dong = (x: any) => (!gv && coDongKeDeThi(x.loai_cau) ? (lines[x.ma_cau] ?? dongMacDinhCuaDe(laDeThi, x.loai_cau)) : 0)
   return (
     <div className="pv-dethi" style={{ '--pv-accent': ch.mau || '#2D9CDB' } as CSSProperties}>
       <div className="pv-bt-head">
@@ -238,7 +239,7 @@ function DeThiDocInner({ full, gv, nguon, bl, onlyPhanId }: { full: TaiLieuFull;
             xa()
             const b = bl?.[m]; if (!b) continue
             soMuc += 1
-            khoi.push(<div key={m} className="pv-cdh"><BaiHinhIn b={b} no={next()} gv={gv} nguon={nguon?.[m]} lines={gv ? 0 : (lines[m] ?? dongMacDinhDeThi('tu_luan'))} cheDo={cheDoByCau[m]} /></div>)
+            khoi.push(<div key={m} className="pv-cdh"><BaiHinhIn b={b} no={next()} gv={gv} nguon={nguon?.[m]} lines={gv ? 0 : (lines[m] ?? dongMacDinhCuaDe(laDeThi, 'tu_luan'))} cheDo={cheDoByCau[m]} /></div>)
           }
           xa()
         }
