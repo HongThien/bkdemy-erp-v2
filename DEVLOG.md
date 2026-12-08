@@ -83449,3 +83449,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - QUYẾT ĐỊNH CTO (Thùy sửa là thành luật): dải duyệt nằm trong thẻ câu, không popup · Trên lớp = CHÉP lên kho trên lớp, câu gốc ở lại đề và không gán dạng ở kho bài tập (đưa gốc vào rác thì đề báo câu đã xoá) · Hình bài nhiều ý duyệt cả bài · trạng thái "đang ở kho nào" suy, không thêm cột · bảng *_bdm_de_xuat thêm cột ứng viên thứ hai.
 - CHƯA LÀM / CHỜ: D1 DB (cột ứng viên 2, fn_de_thi_duyet_kho, fn_de_thi_duyet_vao_kho) · D2 màn · D3 dây chuyền thôi tự duyệt nguồn đề thi (ghi.mjs câu Đ/S đang ghi thẳng *_bdm_kho_ds nguồn ai ⇒ trigger tự duyệt) + dang2= + sửa Phần A/C spec-giai-bai (đổi mã luat: — cần Thùy cho ngày) · D4 Hình dang=HH… · D5 đếm trên danh sách đề.
 - LƯU Ý: `npm run check:kien-truc` đang ✗ 2 mục KHÔNG do lượt này (môn gõ cứng Toán 36 > trần 28 · hàm nội bộ client gọi được 323 > trần 322) — diff của lượt này không thêm chữ Toán, không đụng DB.
+
+## 08/12 (chiều) — Mockup duyệt vào kho bản 2: hai nửa
+- **Thùy chê bản 1:** đáp án hiển thị tệ, dải duyệt nằm ngang dưới câu khó nhìn. **Sửa:** mỗi thẻ câu chia hai nửa — trái xem câu như bản in (hình, phương án) + đáp án luôn hiện + nút Lời giải chi tiết ẩn / hiện (thêm công tắc "Hiện mọi lời giải" cả đề); phải bảng duyệt xếp dọc ① dạng ② kho ③ nhãn + Duyệt, bám màn khi cuộn. Bài Hình nhiều ý: một tờ xem + một bảng duyệt cho cả bài.
+- Sửa `mockups/duyet-vao-kho-tu-de-thi.html`, `spec-kho-cau-hoi.md` §18.2 + dòng D2, `spec-builder.md` §8.2. Chưa build (chờ Thùy duyệt mockup).
