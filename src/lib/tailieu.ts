@@ -268,6 +268,9 @@ export function onlineFormOf(c: { ma_cau: string; loai_cau: string; lua_chon?: s
   const base = etFormOf(c, ch)
   if (base === 'trac_nghiem') return base
   if (ch.etFormByCau?.[c.ma_cau]) return base // GV đã chọn tay → tôn trọng, không ép MCQ
+  // Thùy 08/12: trả lời ngắn cấp 3 hiện ĐÚNG FORM GỐC — app đã có tấm tô 4 ô như phiếu của Bộ (DB tự gắn kieu_nhap 'phieu_4o'
+  // cho lớp khối 10–12, mig 202612081751) nên không ép sang MCQ nữa. Câu TỰ LUẬN cấp 3 giữ luật 20/09 (có form đã duyệt ⇒ MCQ).
+  if (base === 'tra_loi_ngan') return base
   return khoi === '10' || khoi === '11' || khoi === '12' ? 'trac_nghiem' : base
 }
 // Câu ứng viên có IN ĐƯỢC ở `form` không (cho sinh mã đề 2/3 — "phải cùng form"). Chỉ trắc nghiệm cần

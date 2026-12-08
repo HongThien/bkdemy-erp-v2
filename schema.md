@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-638 bảng · 43 view · 0 enum · 532 trigger · 2229 function
+638 bảng · 43 view · 0 enum · 533 trigger · 2230 function
 
 ## _app_secrets
 
@@ -11956,6 +11956,7 @@ WITH luot AS (
 | bai_test | zz_hs_so_ban | BEFORE | UPDATE | _hs_so_ban_tg |
 | bai_test_cau | tg_bt_dang_ph_auto_dang1 | AFTER | INSERT | fn_bt_tu_phat_hanh_dang1 |
 | bai_test_cau | trg_bai_test_cau_chu_tn | BEFORE | INSERT/UPDATE | _trg_bai_test_cau_chu_tn |
+| bai_test_cau | trg_bai_test_cau_to_o | BEFORE | INSERT | _trg_bai_test_cau_to_o |
 | bai_test_cau | trg_mastery_ban_upd | AFTER | UPDATE | _mastery_ban_tg |
 | bai_test_cau_phat_hanh | trg_btc_phat_hanh_log | AFTER | INSERT/UPDATE | _trg_btc_phat_hanh_log |
 | ban_be_loi_moi | ban_be_loi_moi_log | AFTER | INSERT/DELETE/UPDATE | _the_gioi_ghi_log |
@@ -13182,6 +13183,7 @@ WITH luot AS (
 - `_trg_bai_lam_cau_thi()` → trigger
 - `_trg_bai_lam_thi()` → trigger
 - `_trg_bai_test_cau_chu_tn()` → trigger
+- `_trg_bai_test_cau_to_o()` → trigger
 - `_trg_bdm_cay_ban()` → trigger
 - `_trg_bdm_chu_de_khoa_vung()` → trigger
 - `_trg_bt_hd_sau_case()` → trigger

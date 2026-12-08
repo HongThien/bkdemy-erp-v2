@@ -140,9 +140,9 @@ export async function phatHanhTest(taiLieuId: string, override?: { lopId: string
   }
   // Form TRẮC NGHIỆM AI đã duyệt của các câu trong doc (spec-mcq-form.md §8.2) — dùng khi GV CHỌN form trắc
   // nghiệm cho câu không có phương án sẵn (etFormByCau), HOẶC (CEO chốt 20/09) tài liệu cấp 3 (khối 10-12)
-  // mà GV CHƯA chọn gì — mặc định ép MCQ luôn cho ET/giáo trình/BTVN (xem onlineFormOf, tailieu.ts). Bản
+  // mà GV CHƯA chọn gì — mặc định ép MCQ cho câu TỰ LUẬN của ET/giáo trình/BTVN (xem onlineFormOf, tailieu.ts). Bản
   // IN GIẤY (ETPrintView/MTPrintView/BTPrintView) vẫn dùng etFormOf gốc, KHÔNG đổi — chỉ bản online lệch,
-  // có chủ đích.
+  // có chủ đích. Thùy 08/12: câu TRẢ LỜI NGẮN cấp 3 hiện đúng form gốc (tấm tô 4 ô — DB tự gắn, mig 202612081751).
   const chDoc = (doc.cau_hinh ?? {}) as CauHinh
   const formTbl = khoCuaMon(doc.mon, doc.nhanh).formTnTbl
   // Form HGT phải ghi form_tn_hgt_id (FK riêng → hgt_cau_form_tn; form_tn_id FK → dai_cau_form_tn). Kho bản đồ mới gộp cả 2 ⇒ theo kho gốc của câu.
@@ -159,10 +159,6 @@ export async function phatHanhTest(taiLieuId: string, override?: { lopId: string
   const skipped: { ma_cau: string; warn: string }[] = []
   const rows: Omit<BaiTestCau, 'id'>[] = []
   let thu_tu = 0
-  // Đếm câu TLN cấp 3 (ET/giáo trình/BTVN) chưa có form MCQ đã duyệt — vẫn phát hành theo dạng gốc (không
-  // chặn), chỉ CẢNH BÁO để GV biết mà chủ động thay/loại câu nếu muốn tuyệt đối 100% MCQ (CEO chốt 20/09).
-  const CAP3 = doc.khoi === '10' || doc.khoi === '11' || doc.khoi === '12'
-  let mcqGap = 0
   // Snapshot 1 câu THẬT ở 1 vị trí+biến thể — dùng lại cho cả mã gốc lẫn mã đề 2/3 (câu khác nhau,
   // cùng cấu trúc). effLoai giữ chung cho mọi biến thể của 1 vị trí (đều cùng dạng câu hỏi khi được
   // sinh bởi buildMaDe — made.ts ép canBeETForm khớp form câu gốc).
@@ -198,8 +194,6 @@ export async function phatHanhTest(taiLieuId: string, override?: { lopId: string
   }
   for (const c of caus) {
     ++thu_tu
-    // Form đã được CHỌN TƯỜNG MINH (etFormByCau — GV chọn tay, hoặc đề thi gán vào buổi giữ trả lời ngắn theo K5) ⇒ không phải "thiếu MCQ"
-    if (CAP3 && c.loai_cau === 'tra_loi_ngan' && !formMap.has(c.ma_cau) && !(c.lua_chon && c.lua_chon.length) && !chDoc.etFormByCau?.[c.ma_cau]) mcqGap++
     const { row, warn } = snap(c, thu_tu, 1)
     if (warn) skipped.push(warn)
     if (row) rows.push(row)
@@ -281,8 +275,7 @@ export async function phatHanhTest(taiLieuId: string, override?: { lopId: string
   const hanBao = !deadline && map.testLoai === 'btvn'
     ? 'Không tính được hạn nộp: lớp chưa có thời khoá biểu hiệu lực nên không xác định được buổi kế tiếp. Bài sẽ KHÔNG tự hết hạn.'
     : null
-  const mcqBao = mcqGap > 0 ? `${mcqGap} câu trả lời ngắn chưa có MCQ đã duyệt — vẫn phát hành theo dạng gốc (không chặn).` : null
-  const canhBao = [hanBao, mcqBao].filter(Boolean).join(' ') || null
+  const canhBao = hanBao
   return { baiTest, added: rows.length, skipped, canhBao }
 }
 /** @deprecated dùng phatHanhTest */
