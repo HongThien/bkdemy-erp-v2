@@ -17,9 +17,13 @@
 import pg from 'pg'
 import { readFileSync, existsSync, mkdirSync, copyFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { kiemKhuonBuoc } from '../kho/kiem-khuon-buoc.mjs'
 
+// ⭐ 07/12 (Thùy; spec-giai-bai §A6b): bài Hình K7 · K8 · K8T · K9 ⇒ KHUÔN BƯỚC. Khối đọc từ hinh_hoc_bai.khoi (chỉ đọc), hoặc --khoi <k>.
+//   Chặn CỨNG (kể cả với --bo-qua-canh-bao): câu tu_luan thiếu Phần 1 / Phần 2, Phần 2 sai khuôn Bước, thiếu **hinh:** / **hinh_lg:** riêng của câu
+//   (`**hinh:** KHONG_CAN` = câu thuần tính, không có gì để dựng), file hình khai mà không có trong --hinh. `--khuon-cu` = bỏ kiểm (nhập lại bản nháp CŨ trước 07/12).
 const argv = process.argv.slice(2)
-const CO_GT = new Set(['--cam', '--hinh', '--ra', '--lop'])
+const CO_GT = new Set(['--cam', '--hinh', '--ra', '--lop', '--khoi'])
 const pos = argv.filter((a, i) => !a.startsWith('--') && !CO_GT.has(argv[i - 1]))
 const [maBai, ...files] = pos
 const gt = (k) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : null }
@@ -78,8 +82,35 @@ for (const c of cau) {
   if (CAM) { const k = (c.lg + '\n' + c.nd).match(new RegExp('.{0,30}(' + CAM.source + ').{0,30}', 'gi')); if (k) vd.push('TỪ CẤM: ' + [...new Set(k.map((x) => x.replace(/\n/g, ' ')))].slice(0, 3).join(' | ')) }
   if (vd.length) { canhBao += vd.length; console.log(`⚠ ${c.nhan}: ${vd.join(' ; ')}`) }
 }
-console.log(`Đọc ${cau.length} câu từ ${files.length} file → ${maBai}. Cảnh báo: ${canhBao}. ${GHI ? 'GHI THẬT' : 'CHẠY THỬ'}`)
+// ⭐ 07/12 §A6b — lỗi CỨNG (khác cảnh báo: --bo-qua-canh-bao KHÔNG bỏ qua)
+let loiCung = 0
+if (!argv.includes('--khuon-cu')) {
+  let KHOI = gt('--khoi')
+  if (!KHOI) {
+    try {
+      const rd = new pg.Client({ connectionString: process.env.DATABASE_URL_RO || process.env.DATABASE_URL, connectionTimeoutMillis: 15000 })
+      await rd.connect()
+      KHOI = (await rd.query('select khoi from hinh_hoc_bai where ma_bai = $1', [maBai])).rows[0]?.khoi
+      await rd.end()
+    } catch (e) { console.log(`⚠ không đọc được khối của ${maBai} (${e.message}) — thêm --khoi <k> để bật kiểm khuôn Bước`) }
+  }
+  if (['7', '8', '8T', '9'].includes(String(KHOI))) {
+    console.log(`Khối ${KHOI}: kiểm KHUÔN BƯỚC (spec-giai-bai §A6b)`)
+    for (const c of cau) {
+      const l = [], nhac = []
+      const i2 = c.lg.indexOf('**Phần 2')
+      if (!/\*\*Phần 1\. Hướng dẫn\*\*/.test(c.lg) || i2 < 0) l.push('lời giải phải đủ "**Phần 1. Hướng dẫn**" + "**Phần 2. Trình bày**"')
+      else { const k = kiemKhuonBuoc(c.lg.slice(i2), { loai: c.loai }); l.push(...k.loi.map((x) => 'Phần 2 (khuôn Bước): ' + x)); nhac.push(...k.nhac) }
+      if (c.loai === 'tu_luan' && !c.hinh && !c.hinhLG) l.push('thiếu hình lời giải riêng: khai **hinh:** hoặc **hinh_lg:** (câu thuần tính không có gì để dựng ⇒ "**hinh:** KHONG_CAN")')
+      if (HINH_DIRS.length) for (const f of [c.hinh, c.hinhLG]) if (f && f !== 'KHONG_CAN' && !HINH_DIRS.some((d) => existsSync(join(d, f)))) l.push(`không thấy file hình ${f} trong ${HINH_DIRS.join(', ')}`)
+      for (const x of nhac) console.log(`⚠ ${c.nhan}: ${x}`)
+      if (l.length) { loiCung += l.length; console.log(`❌ ${c.nhan}: ${l.join(' ; ')}`) }
+    }
+  }
+}
+console.log(`Đọc ${cau.length} câu từ ${files.length} file → ${maBai}. Cảnh báo: ${canhBao}. Lỗi cứng: ${loiCung}. ${GHI ? 'GHI THẬT' : 'CHẠY THỬ'}`)
 console.log('  ' + cau.map((c) => c.nhan).join(' · '))
+if (loiCung) { console.error(`❌ ${loiCung} lỗi cứng khuôn Bước / hình (§A6b) — sửa bản nháp rồi chạy lại.`); process.exit(1) }
 if (!GHI) process.exit(0)
 if (canhBao && !BO_QUA) { console.error('❌ Còn cảnh báo — xem từng chỗ rồi thêm --bo-qua-canh-bao nếu chấp nhận.'); process.exit(1) }
 
@@ -106,7 +137,7 @@ try {
        values ($1,$2,$3,$4,$5,$6,$7,'ai','claude_code',$8) returning ma_cau`, // kho_chuan = cột SUY (13/11), không ghi tay
       [maBai, x.nd, x.lg, tt++, x.loai, x.lc ? JSON.stringify(x.lc) : null, x.dapAn, DUYET_AI])
     if (DUYET_AI && !LOP) await c.query(`update hinh_hoc_cau_hoi set duyet_nguon = 'ai', duyet_at = now() where ma_cau = $1`, [r.rows[0].ma_cau])
-    map.push({ nhan: x.nhan, ma_cau: r.rows[0].ma_cau, thu_tu: tt - 1, hinh: x.hinh, hinhLG: x.hinhLG })
+    map.push({ nhan: x.nhan, ma_cau: r.rows[0].ma_cau, thu_tu: tt - 1, hinh: x.hinh === 'KHONG_CAN' ? null : x.hinh, hinhLG: x.hinhLG === 'KHONG_CAN' ? null : x.hinhLG })
   }
   await c.query('commit')
 } catch (e) { await c.query('rollback'); throw e }

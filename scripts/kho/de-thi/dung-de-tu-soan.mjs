@@ -162,6 +162,7 @@ for (const kp of khoiPhan) {
     if (iSd >= 0 && than.includes('**Phần 1. Hướng dẫn**')) loi.push(`${nhan}: đã có Sơ đồ tư duy thì bỏ Phần 1 (sơ đồ ngược chính là Phần 1)`)
     // phần trước lời giải: đề · phương án · hình · ghi chú
     const noiDung = [], luaChon = {}, menh = [], anh = [], anhGiai = [], canhBao = []
+    let khongCanHinhGiai = false // `**Hình giải:** KHONG_CAN` = câu thuần tính, không có gì để dựng (§A6b.3)
     let anhNguon = null
     let dang = null
     for (const d of than.slice(0, i1).split('\n')) {
@@ -176,7 +177,7 @@ for (const kp of khoiPhan) {
         anh.push(...m[1].split('|')[0].split(',').map((x) => x.trim()).filter(Boolean))
       }
       // hình CHỈ của lời giải (bài hình đề không cho hình, HS tự vẽ — K8 10/10): không hiện ở đề, ghi.mjs đưa vào anh_dap_an
-      else if ((m = d.match(/^\*\*Hình giải:\*\*\s*(.+)$/))) { dang = null; anhGiai.push(...m[1].split(',').map((x) => x.trim()).filter(Boolean)) }
+      else if ((m = d.match(/^\*\*Hình giải:\*\*\s*(.+)$/))) { dang = null; const ds = m[1].split(',').map((x) => x.trim()).filter(Boolean); if (ds.includes('KHONG_CAN')) khongCanHinhGiai = true; anhGiai.push(...ds.filter((x) => x !== 'KHONG_CAN')) }
       else if ((m = d.match(/^\*\*Ghi chú:\*\*\s*(.+)$/))) { dang = null; canhBao.push(m[1].trim()) }
       else if ((m = d.match(/^\*\*Chưa chắc:\*\*\s*(.+)$/))) { dang = null; canhBao.push('CHƯA CHẮC — ' + m[1].trim()) }
       else if (dang === 'de') noiDung.push(d)
@@ -195,7 +196,7 @@ for (const kp of khoiPhan) {
         const k = kiemKhuonBuoc(than.slice(i2), { loai: kv.loai })
         for (const l of k.loi) loi.push(`${nhan} Phần 2 (khuôn Bước §A6b): ${l}`)
         for (const l of k.nhac) nhac.push(`${nhan}: ${l}`)
-        if (kv.loai === 'tu_luan' && !anhGiai.length) nhac.push(`${nhan}: chưa có "**Hình giải:**" riêng cho ý này (§A6b.3)`)
+        if (kv.loai === 'tu_luan' && !anhGiai.length && !khongCanHinhGiai) loi.push(`${nhan}: thiếu "**Hình giải:**" riêng cho ý này (§A6b.3) — câu thuần tính không có gì để dựng ⇒ "**Hình giải:** KHONG_CAN"`)
       }
     }
     let soDo = null

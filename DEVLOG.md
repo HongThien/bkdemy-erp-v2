@@ -83435,3 +83435,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Mới `scripts/kho/kiem-khuon-buoc.mjs` (một nơi giữ luật kiểm Phần 2): chặn thiếu `Bước N:` / sai thứ tự / dòng trước `Bước 1:` / thiếu đích / dòng cuối không `Vậy|Do đó|Chọn` / còn `[[so-do:]]`; nhắc 1 Bước, >8 Bước, thiếu hình giải riêng.
 - Gắn vào `scripts/kho/de-thi/dung-de-tu-soan.mjs` (câu `kho=hinh_hoc` khối 7/8/9, chặn Sơ đồ tư duy; cờ `--cho-phep-so-do` kiểm tệp cũ) và `kho-rules/hinh/lo/k8T-thales/nhap_lo.mjs` (bỏ luật "câu chứng minh phải có sơ đồ"; cờ cũ cùng tên). Thử: tệp đúng ĐẠT, tệp sai 5 lỗi đúng chỗ, tệp cũ có sơ đồ bị chặn ở K9 và qua khi có cờ; lô 8T lo3 chạy cả hai chế độ.
 - Còn nợ §C10 #21: `nhap_hh_tu_draft.mjs` chưa kiểm khuôn Bước; chưa chặn thiếu hình giải; chưa kiểm `kiemSvg` lúc nhập hình. Chưa chạy trên đề thật nào (chỉ tệp thử trong scratchpad).
+
+## 07/12 (khuya) — Cổng khuôn Bước: thêm nhap_hh_tu_draft + CHẶN CỨNG thiếu hình giải riêng (Thùy "Làm đi")
+- `scripts/anh/nhap_hh_tu_draft.mjs`: kiểm khuôn Bước cho bài Hình khối 7/8/8T/9 (khối đọc từ hinh_hoc_bai.khoi hoặc `--khoi`); lỗi cứng cả khi `--bo-qua-canh-bao`; `--khuon-cu` bỏ kiểm để nhập lại bản nháp trước 07/12. Hình khai (`**hinh:**` / `**hinh_lg:**`) phải có trong `--hinh`.
+- CHẶN CỨNG tu_luan thiếu hình giải riêng ở cả 3 cổng: dung-de-tu-soan (`**Hình giải:**`), nhap_lo (`hinh_lg`), nhap_hh_tu_draft (`**hinh:**`/`**hinh_lg:**`). Câu thuần tính ⇒ khai `KHONG_CAN` (coi như không có hình, không upload). Trước đó chỉ nhắc.
+- Thử bằng tệp mẫu (scratchpad): đúng ⇒ qua; thiếu hình ⇒ chặn; KHONG_CAN ⇒ qua; Bước sai thứ tự ⇒ chặn; `--khuon-cu` ⇒ qua. nhap_lo trên lo3 (bản nháp cũ): chặn sơ đồ, cờ `--cho-phep-so-do` cho kiểm lại như trước. CHƯA chạy trên đề / lô thật.
+- Spec: §A6b.7 + §C10 #21 cập nhật. Còn nợ #21: `kiemSvg` lúc nhập hình, kiểm dòng ngắn / căn cứ.

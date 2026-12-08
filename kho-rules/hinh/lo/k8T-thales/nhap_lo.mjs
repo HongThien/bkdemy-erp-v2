@@ -183,7 +183,7 @@ for (const b of chon) {
         const k = kiemKhuonBuoc(y.loi_giai.slice(i2), { loai: y.loai_cau })
         for (const l of k.loi) loi.push(`${ten} Phần 2 (khuôn Bước §A6b): ${l}`)
         for (const l of k.nhac) nhacBuoc.push(`${ten}: ${l}`)
-        if (y.loai_cau === 'tu_luan' && !y.hinh_lg) nhacBuoc.push(`${ten}: chưa có hình lời giải riêng (hinh_lg) — §A6b.3`)
+        if (y.loai_cau === 'tu_luan' && !y.hinh_lg) loi.push(`${ten}: thiếu hình lời giải riêng (hinh_lg) — §A6b.3; câu thuần tính không có gì để dựng ⇒ ghi hinh_lg: "KHONG_CAN"`)
       }
       if (CHO_SO_DO && y.loai_cau === 'tu_luan' && LA_CHUNG_MINH.test(de)) loi.push(`${ten}: (luật cũ 14/11) câu chứng minh phải có "**Sơ đồ tư duy**", không viết Phần 1`)
     }
@@ -191,7 +191,8 @@ for (const b of chon) {
     if (!['tu_luan', 'tra_loi_ngan'].includes(y.loai_cau)) loi.push(`${ten}: loai_cau lạ ${y.loai_cau}`)
     const cam = CAM[b.dich]?.exec(y.loi_giai)
     if (cam) loi.push(`${ten} → ${b.dich}: lời giải dùng "${cam[0]}" (kiến thức học SAU bài này)`)
-    if (y.hinh_lg && !timHinh(y.hinh_lg)) loi.push(`${ten}: thiếu file hình lời giải "${y.hinh_lg}"`)
+    if (y.hinh_lg && y.hinh_lg !== 'KHONG_CAN' && !timHinh(y.hinh_lg)) loi.push(`${ten}: thiếu file hình lời giải "${y.hinh_lg}"`)
+    if (y.hinh_lg === 'KHONG_CAN') y.hinh_lg = null // đã qua cổng "thiếu hình giải riêng"; từ đây coi như không có hình
     if (/\b(bài|ví dụ) \d+[a-z]?\b(?! *[a-z]\))/i.test(y.loi_giai)) loi.push(`${ten}: lời giải có vẻ viện dẫn sách ("bài k" / "ví dụ k") — xem lại`)
     const khoa = chuanDe((b.loi_dan || '') + de)
     if (thayDe.has(khoa)) loi.push(`${ten}: TRÙNG đề với ${thayDe.get(khoa)}`); else thayDe.set(khoa, ten)
