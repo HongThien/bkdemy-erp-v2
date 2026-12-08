@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mockup — Xếp bổ trợ theo thời khoá biểu của em: mỗi ca 3 phần Em · Khối · Phòng</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{--bg:#f5f5f7;--line:#e5e7eb;--hair:#eef0f4;--txt:#1e293b;--mut:#64748b;--dim:#94a3b8;
+    --ind:#4f46e5;--ind-bg:#eef2ff;--em:#047857;--em-bg:#ecfdf5;--ro:#be123c;--ro-bg:#fff1f2;--am:#b45309;--am-bg:#fffbeb;
+    --xanh:#6ee7b7;--xanh-c:#064e3b;--xnhat:#d1fae5;--xnhat-c:#065f46;--do:#fca5a5;--do-c:#7f1d1d;--xam:#e2e8f0;--xam-c:#475569}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font:13px/1.45 -apple-system,"Segoe UI",Inter,Roboto,sans-serif;color:var(--txt)}
+  button,select{font:inherit}
+  button{cursor:pointer}
+  .wrap{padding:14px 18px 50px}
+  .man-chon{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+  .man-chon button{padding:7px 15px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:600;color:var(--mut)}
+  .man-chon button.on{background:var(--txt);color:#fff;border-color:var(--txt)}
+  .man-chon span{color:var(--dim);font-size:12px}
+  .note{background:#fff;border:1px dashed #c7d2fe;border-radius:14px;padding:9px 14px;margin-bottom:12px;color:var(--mut);font-size:12.5px}
+  .note b{color:var(--ind);font-weight:600}
+  .nen{background:rgba(15,23,42,.38);border-radius:18px;padding:22px}
+  .modal{background:#fff;border-radius:18px;box-shadow:0 20px 60px rgba(15,23,42,.3);padding:16px 18px 18px}
+  .dau{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .dau h2{margin:0;font-size:16.5px;font-weight:650}
+  .dau .x{margin-left:auto;border:0;background:#f1f5f9;border-radius:999px;width:28px;height:28px;color:var(--mut)}
+  .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid transparent;white-space:nowrap}
+  .pill.ro{background:var(--ro-bg);color:var(--ro);border-color:#fecdd3}
+  .pill.xamp{background:#f1f5f9;color:var(--mut);border-color:#e2e8f0}
+  .thanh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}
+  .seg{display:inline-flex;background:#e9eaee;border-radius:10px;padding:2px}
+  .seg button{white-space:nowrap;padding:6px 12px;border-radius:8px;font-size:13px;font-weight:600;color:var(--mut);border:0;background:transparent}
+  .seg .on{background:#fff;color:var(--txt);box-shadow:0 1px 2px rgba(15,23,42,.12)}
+  .thanh .lk{margin-left:auto;color:var(--ind);font-weight:600;font-size:12.5px;background:none;border:0}
+  .hai{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:14px;align-items:start}
+
+  /* ── thời khoá biểu ── */
+  .tkb{display:grid;grid-template-columns:50px repeat(7,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--line);gap:1px}
+  .tkb>div{background:#fff}
+  .tkb .hd{padding:7px 6px 6px;text-align:center;font-weight:600;font-size:12.5px}
+  .tkb .hd small{display:block;font-weight:400;color:var(--dim);font-size:11.5px}
+  .tkb .hd.nay{background:var(--ind-bg);color:var(--ind)}
+  .tkb .hd.nay small{color:var(--ind)}
+  .tkb .buoi{display:flex;align-items:center;justify-content:center;color:var(--dim);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;writing-mode:vertical-rl;transform:rotate(180deg);background:#f8fafc}
+  .tkb .o{padding:6px 5px 1px;min-height:74px}
+  .tkb .qua{background:#f8fafc}
+  .tkb .qua>*{opacity:.45}
+  .tkb .goc{background:#f8fafc}
+
+  /* thẻ ca — 3 phần tô màu */
+  .c{border:1px solid var(--line);border-radius:10px;background:#fff;padding:5px 6px 5px;margin-bottom:6px;cursor:pointer;display:block;width:100%;text-align:left;color:inherit}
+  .c:hover{border-color:#94a3b8}
+  .c.dx{border-color:var(--ind);box-shadow:0 0 0 1px var(--ind)}
+  .c.on{box-shadow:0 0 0 2px var(--txt);border-color:var(--txt)}
+  .c .g{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .c .g i{font-style:normal;color:var(--ind);font-size:11px}
+  .ba{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin:4px 0;border-radius:7px;overflow:hidden}
+  .ba span{text-align:center;padding:3px 0 2px;font-size:10px;line-height:1.2;white-space:nowrap;overflow:hidden}
+  .ba span b{display:block;font-size:12px;font-weight:600}
+  .xanh{background:var(--xanh);color:var(--xanh-c)}
+  .xnhat{background:var(--xnhat);color:var(--xnhat-c)}
+  .do{background:var(--do);color:var(--do-c)}
+  .xam{background:var(--xam);color:var(--xam-c)}
+  .c .ct{color:var(--mut);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* dải lịch cố định của em */
+  .s{font-size:11px;border-radius:7px;padding:3px 7px;margin-bottom:6px;line-height:1.3}
+  .s b{font-weight:600;font-variant-numeric:tabular-nums}
+  .s.hoc{background:#e2e8f0;color:#475569}
+  .s.ban{background:var(--ro-bg);color:var(--ro);border:1px dashed #fda4af}
+  .s.xep{background:var(--ind-bg);color:#4338ca;border:1px solid #c7d2fe}
+  .chu{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:11.5px;color:var(--mut);align-items:center}
+  .chu span{display:inline-flex;align-items:center;gap:5px}
+  .chu i{width:13px;height:13px;border-radius:3px;display:inline-block}
+
+  /* cột phải */
+  .khoi{border:1px solid var(--line);border-radius:14px;padding:11px 13px;margin-bottom:10px}
+  .khoi h3{margin:0 0 8px;font-size:13px;font-weight:650}
+  .khoi h3 small{font-weight:400;color:var(--dim);font-size:11.5px;margin-left:4px}
+  .goi{color:var(--dim);font-size:12.5px}
+  .ly{display:grid;grid-template-columns:52px 1fr;gap:6px 8px;margin:8px 0 10px;font-size:12.5px}
+  .ly .n{border-radius:6px;text-align:center;font-size:11px;font-weight:600;padding:2px 0;align-self:start}
+  .ly .t small{display:block;color:var(--dim);font-size:11.5px}
+  .nb{padding:7px 13px;border-radius:10px;border:1px solid var(--line);background:#fff;font-weight:600;color:#334155}
+  .nb.chinh{background:var(--ind);border-color:var(--ind);color:#fff}
+  .nb:disabled{opacity:.45;cursor:default}
+  .nut{display:flex;gap:6px;flex-wrap:wrap}
+  .bao{border-radius:10px;padding:7px 10px;font-size:12.5px;margin-bottom:8px}
+  .bao.do2{background:var(--ro-bg);color:var(--ro)}
+  .bao.vang{background:var(--am-bg);color:var(--am)}
+  .bao.tot{background:var(--em-bg);color:var(--em);font-weight:600}
+  .hoi{margin-top:8px;background:#f8fafc;border-radius:10px;padding:8px 10px;font-size:12.5px;color:var(--mut)}
+  .hoi .nut{margin-top:6px}
+  .o2{padding:6px 9px;border-radius:9px;border:1px solid var(--line);background:#fff;color:#334155;font-size:12.5px;width:100%;margin-bottom:6px}
+  .dxl{display:block;width:100%;text-align:left;border:1px solid var(--hair);background:#fff;border-radius:10px;padding:7px 9px;margin-bottom:6px;color:inherit}
+  .dxl:hover{border-color:#94a3b8}
+  .dxl.on{border-color:var(--txt)}
+  .dxl b{font-weight:600;font-variant-numeric:tabular-nums}
+  .dxl small{display:block;color:var(--mut);font-size:11.5px}
+  .dxl .ba{width:72px;float:right;margin:2px 0 0 8px;border-radius:5px}
+  .dxl .ba span{padding:0;height:9px}
+  @media (max-width:1150px){.hai{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="man-chon">
+  <span>Xem thử với:</span>
+  <button data-hs="a" class="on">Em đã có lịch rảnh trong sổ</button>
+  <button data-hs="b">Em chưa ai ghi lịch (đa số hiện nay)</button>
+</div>
+<div class="note">
+  Popup <b>Xếp bổ trợ</b>, tab "Lịch của em" đổi từ danh sách sang <b>thời khoá biểu</b>: mỗi cột một ngày, mỗi ca là một thẻ chia <b>3 phần Em · Khối · Phòng</b>.
+  Thẻ viền tím có ★ là ca hệ đề xuất (cả 3 xanh). Bấm một thẻ để xem vì sao và xếp. Số liệu trong mockup là giả.
+</div>
+
+<div class="nen">
+<div class="modal">
+  <div class="dau">
+    <h2 id="ten"></h2>
+    <span class="pill ro" id="loai"></span>
+    <span class="pill xamp" id="can"></span>
+    <button class="x" title="Đóng">✕</button>
+  </div>
+
+  <div class="thanh">
+    <div class="seg"><button class="on">📅 Lịch của em</button><button>Giờ khác…</button></div>
+    <div class="seg" id="tuan"><button data-t="0" class="on">Tuần này · 07–13/12</button><button data-t="1">Tuần sau · 14–20/12</button></div>
+    <button class="lk">Xem / sửa lịch rảnh của em</button>
+  </div>
+
+  <div class="hai">
+    <div>
+      <div class="tkb" id="tkb"></div>
+      <div class="chu">
+        <span><i class="xanh"></i>Được</span>
+        <span><i class="xnhat"></i>Em hay đi giờ này (chưa ai xác nhận)</span>
+        <span><i class="xam"></i>Chưa biết — gọi hỏi phụ huynh</span>
+        <span><i class="do"></i>Không được</span>
+        <span><i style="background:#e2e8f0;border-radius:2px"></i>Em học trên lớp</span>
+        <span><i style="background:var(--ro-bg);border:1px dashed #fda4af"></i>Em bận (đã ghi)</span>
+        <span>★ viền tím = hệ đề xuất</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="khoi" id="chon"></div>
+      <div class="khoi" id="dx"></div>
+      <div class="khoi" id="goi"></div>
+    </div>
+  </div>
+</div>
+</div>
+
+</div>
+<script>
+const THU = ['T2','T3','T4','T5','T6','T7','CN']
+const TUAN = [
+  { ngay: ['07/12','08/12','09/12','10/12','11/12','12/12','13/12'], nay: 1 },
+  { ngay: ['14/12','15/12','16/12','17/12','18/12','19/12','20/12'], nay: -1 },
+]
+// ca = ca bổ trợ khối · rieng = khung em rảnh mà Lịch khối không có ca · hoc / ban = lịch cố định của em
+const ca = (d, tu, den, em, khoi, phong, nguoi) => ({ loai: 'ca', d, tu, den, em, khoi, phong, nguoi })
+const rieng = (d, tu, den, em, phong) => ({ loai: 'rieng', d, tu, den, em, khoi: ['khong', 'Lịch khối không có ca nào giờ này'], phong })
+const hoc = (d, tu, den, chu) => ({ loai: 'hoc', d, tu, den, chu })
+const ban = (d, tu, den, chu) => ({ loai: 'ban', d, tu, den, chu })
+const P = (p) => ['ok', p], KP = ['chua', 'Ca này chưa được gán phòng']
+const CON = (con, dv, can) => con >= can ? ['ok', `còn ${con}/${dv} đơn vị · em cần ${can}`] : ['day', `ca đầy — em cần ${can}, còn ${con}/${dv} đơn vị`]
+const CHUA = ['chua', 'Chưa ai ghi lịch của em giờ này']
+
+const A_HOC = [hoc(1,'18:00','19:30','Toán 8A2'), hoc(3,'18:00','19:30','Anh 8A2'), hoc(4,'18:00','19:30','Toán 8A2')]
+const A_BAN_T7 = ban(5,'08:00','11:00','học thêm Anh · PH báo')
+const B_HOC = [hoc(0,'17:30','19:00','Toán 6S2'), hoc(2,'17:30','19:00','KHTN 6S2'), hoc(3,'17:30','19:00','Toán 6S2')]
+const HS = {
+  a: { ten: 'Xếp bổ trợ — Nguyễn Minh Anh · 8A2 · Toán', loai: 'Yếu L2', can: 2, khoi: 'Toán khối 8', tuan: [
+    [ ...A_HOC, A_BAN_T7,
+      ca(1,'17:00','18:00', CHUA, CON(2,6,2), P('P201'), 'TA Hương'),
+      ca(2,'17:30','18:30', ['chac','Phụ huynh báo rảnh T4 17:30–19:00 (ghi 02/12)'], CON(4,6,2), P('P301'), 'TA Hương'),
+      ca(3,'17:00','18:00', CHUA, CON(6,6,2), KP, 'TA Long'),
+      rieng(3,'19:30','21:00', ['chac','Phụ huynh báo rảnh T5 19:30–21:00'], ['ok','Còn trống: P102 · P301']),
+      ca(4,'18:00','19:00', ['ban','Em học Toán 8A2 18:00–19:30'], CON(3,6,2), P('P201'), 'TA Long'),
+      ca(5,'08:00','09:00', ['ban','Phụ huynh báo bận T7 08:00–11:00 hằng tuần (học thêm Anh)'], CON(4,6,2), P('P102'), 'TA Hương'),
+      ca(5,'15:00','16:00', ['chac','Rảnh T7 14:00–17:00 (Bảng bổ trợ ôn thi CK1)'], CON(2,6,2), P('P201'), 'TA Long'),
+      ca(5,'16:00','17:00', ['chac','Rảnh T7 14:00–17:00 (Bảng bổ trợ ôn thi CK1)'], CON(0,6,2), P('P201'), 'TA Long'),
+      ca(6,'09:00','10:00', ['chac','Phụ huynh báo rảnh CN 08:00–10:00'], CON(6,6,2), KP, 'TA Hương'),
+      ca(6,'15:00','16:00', ['hay','Em đã đi giờ này 3 lần trong 8 tuần · gần nhất 06/12', 3], CON(4,6,2), P('P102'), 'TA Long'),
+    ],
+    [ ...A_HOC, A_BAN_T7, ban(5,'14:00','17:00','ngày 19/12 về quê · PH báo'),
+      ca(1,'17:00','18:00', CHUA, CON(6,6,2), P('P201'), 'TA Hương'),
+      ca(2,'17:30','18:30', ['chac','Phụ huynh báo rảnh T4 17:30–19:00 (ghi 02/12)'], CON(6,6,2), P('P301'), 'TA Hương'),
+      ca(3,'17:00','18:00', CHUA, CON(6,6,2), KP, 'TA Long'),
+      rieng(3,'19:30','21:00', ['chac','Phụ huynh báo rảnh T5 19:30–21:00'], ['het','Cả 4 phòng đều có lớp giờ này']),
+      ca(4,'18:00','19:00', ['ban','Em học Toán 8A2 18:00–19:30'], CON(6,6,2), P('P201'), 'TA Long'),
+      ca(5,'08:00','09:00', ['ban','Phụ huynh báo bận T7 08:00–11:00 hằng tuần (học thêm Anh)'], CON(6,6,2), P('P102'), 'TA Hương'),
+      ca(5,'15:00','16:00', ['ban','Phụ huynh báo bận riêng ngày 19/12 — ngày cụ thể thắng lịch rảnh hằng tuần'], CON(6,6,2), P('P201'), 'TA Long'),
+      ca(5,'16:00','17:00', ['ban','Phụ huynh báo bận riêng ngày 19/12 — ngày cụ thể thắng lịch rảnh hằng tuần'], CON(6,6,2), P('P201'), 'TA Long'),
+      ca(6,'09:00','10:00', ['chac','Phụ huynh báo rảnh CN 08:00–10:00'], CON(6,6,2), KP, 'TA Hương'),
+      ca(6,'15:00','16:00', ['hay','Em đã đi giờ này 3 lần trong 8 tuần · gần nhất 06/12', 3], CON(6,6,2), P('P102'), 'TA Long'),
+    ],
+  ]},
+  b: { ten: 'Xếp bổ trợ — Trần Gia Bảo · 6S2 · Toán', loai: 'Yếu L2', can: 2, khoi: 'Toán khối 6', tuan: [
+    [ ...B_HOC,
+      ca(1,'17:30','18:30', CHUA, CON(4,6,2), P('P102'), 'TA Mai'),
+      ca(2,'17:30','18:30', ['ban','Em học KHTN 6S2 17:30–19:00'], CON(6,6,2), P('P201'), 'TA Mai'),
+      ca(4,'17:30','18:30', CHUA, CON(2,6,2), P('P102'), 'TA Mai'),
+      ca(5,'09:00','10:00', ['chua','Em đã đi giờ này 1 lần (21/11) — chưa đủ để gọi là hay đi', 1], CON(3,6,2), P('P301'), 'TA Vy'),
+      ca(5,'10:00','11:00', CHUA, CON(6,6,2), P('P301'), 'TA Vy'),
+      ca(6,'09:00','10:00', CHUA, CON(6,6,2), KP, 'TA Vy'),
+      ca(6,'16:00','17:00', CHUA, CON(1,6,2), P('P102'), 'TA Mai'),
+    ],
+    [ ...B_HOC,
+      ca(1,'17:30','18:30', CHUA, CON(6,6,2), P('P102'), 'TA Mai'),
+      ca(2,'17:30','18:30', ['ban','Em học KHTN 6S2 17:30–19:00'], CON(6,6,2), P('P201'), 'TA Mai'),
+      ca(4,'17:30','18:30', CHUA, CON(6,6,2), P('P102'), 'TA Mai'),
+      ca(5,'09:00','10:00', ['chua','Em đã đi giờ này 1 lần (21/11) — chưa đủ để gọi là hay đi', 1], CON(6,6,2), P('P301'), 'TA Vy'),
+      ca(5,'10:00','11:00', CHUA, CON(6,6,2), P('P301'), 'TA Vy'),
+      ca(6,'09:00','10:00', CHUA, CON(6,6,2), KP, 'TA Vy'),
+      ca(6,'16:00','17:00', CHUA, CON(6,6,2), P('P102'), 'TA Mai'),
+    ],
+  ]},
+}
+let n = 0
+for (const k in HS) HS[k].tuan.forEach((ds, t) => ds.forEach((x) => { x.id = 'i' + (n++); x.t = t }))
+
+const st = { hs: 'a', tuan: 0, chon: null, hoiBan: false, tin: '' }
+const $ = (id) => document.getElementById(id)
+const dsTuan = () => HS[st.hs].tuan[st.tuan]
+const tim = (id) => HS[st.hs].tuan.flat().find((x) => x.id === id)
+const buoi = (tu) => tu < '12:00' ? 0 : tu < '17:00' ? 1 : 2
+const quaRoi = (x) => x.t === 0 && x.d < TUAN[0].nay
+const laThe = (x) => x.loai === 'ca' || x.loai === 'rieng'
+const deXuat = (x) => x.loai === 'ca' && !quaRoi(x) && (x.em[0] === 'chac' || x.em[0] === 'hay') && x.khoi[0] === 'ok' && x.phong[0] === 'ok'
+const nenGoi = (x) => x.loai === 'ca' && !quaRoi(x) && x.em[0] === 'chua' && x.khoi[0] === 'ok' && x.phong[0] === 'ok'
+
+const EM = { chac: ['xanh', '✓', 'Chắc rảnh'], hay: ['xnhat', '', 'Hay đi'], chua: ['xam', '?', 'Chưa biết'], ban: ['do', '✕', 'Bận'] }
+const KH = { ok: ['xanh', '✓', 'Có ca, còn chỗ'], day: ['do', 'đầy', 'Ca đầy'], khong: ['do', '✕', 'Không có ca khối'] }
+const PH = { ok: ['xanh', '✓', 'Có phòng'], chua: ['do', '✕', 'Chưa có phòng'], het: ['do', '✕', 'Hết phòng'] }
+const baPhan = (x, chu = true) => {
+  const e = EM[x.em[0]], k = KH[x.khoi[0]], p = PH[x.phong[0]]
+  const o = (cls, ten, dau, tip) => `<span class="${cls}" title="${ten}: ${tip}">${chu ? `${ten}<b>${dau}</b>` : ''}</span>`
+  return `<div class="ba">${o(e[0], 'Em', x.em[0] === 'hay' ? x.em[2] + '×' : e[1], x.em[1])}${o(k[0], 'Khối', k[1], x.khoi[1])}${o(p[0], 'Phòng', p[1], x.phong[1])}</div>`
+}
+const dong2 = (x) => x.loai === 'rieng' ? 'Em rảnh · không có ca khối'
+  : `${x.phong[0] === 'ok' ? x.phong[1] : 'chưa phòng'} · ${x.khoi[0] === 'ok' ? x.khoi[1].split(' · ')[0] : 'đầy'}`
+const tenCa = (x) => `${THU[x.d]} ${TUAN[x.t].ngay[x.d]} · ${x.tu}–${x.den}`
+
+function veLich() {
+  const T = TUAN[st.tuan], ds = dsTuan()
+  let h = '<div class="goc"></div>' + THU.map((t, d) => `<div class="hd ${T.nay === d ? 'nay' : ''}">${t}${T.nay === d ? ' · hôm nay' : ''}<small>${T.ngay[d]}</small></div>`).join('')
+  ;['Sáng', 'Chiều', 'Tối'].forEach((ten, b) => {
+    h += `<div class="buoi">${ten}</div>`
+    for (let d = 0; d < 7; d++) {
+      const o = ds.filter((x) => x.d === d && buoi(x.tu) === b).sort((a, c) => a.tu.localeCompare(c.tu))
+      h += `<div class="o ${st.tuan === 0 && d < T.nay ? 'qua' : ''}">` + o.map((x) =>
+        x.loai === 'hoc' ? `<div class="s hoc"><b>${x.tu}–${x.den}</b> học ${x.chu}</div>`
+        : x.loai === 'ban' ? `<div class="s ban"><b>${x.tu}–${x.den}</b> bận · ${x.chu}</div>`
+        : x.loai === 'xep' ? `<div class="s xep"><b>${x.tu}–${x.den}</b> đã xếp bổ trợ · ${x.chu}</div>`
+        : `<button class="c ${deXuat(x) ? 'dx' : ''} ${st.chon === x.id ? 'on' : ''}" data-id="${x.id}"><div class="g">${x.tu}–${x.den}${deXuat(x) ? '<i>★</i>' : ''}</div>${baPhan(x)}<div class="ct">${dong2(x)}</div></button>`
+      ).join('') + '</div>'
+    }
+  })
+  $('tkb').innerHTML = h
+}
+
+function veChon() {
+  const x = st.chon && tim(st.chon), can = HS[st.hs].can
+  if (!x) { $('chon').innerHTML = `<h3>Ca đang chọn</h3>${st.tin ? `<div class="bao tot">✓ ${st.tin}</div>` : ''}<div class="goi">Bấm một ca trên lịch, hoặc một đề xuất bên dưới, để xem vì sao và xếp.</div>`; return }
+  const e = EM[x.em[0]], k = KH[x.khoi[0]], p = PH[x.phong[0]]
+  const dong = (cls, ten, kq, vi) => `<div class="n ${cls}">${ten}</div><div class="t">${kq}<small>${vi}</small></div>`
+  let h = `<h3>${tenCa(x)}${deXuat(x) ? '<small>★ hệ đề xuất</small>' : ''}</h3><div class="ly">`
+    + dong(e[0], 'Em', e[2], x.em[1])
+    + dong(k[0], 'Khối', k[2], x.loai === 'ca' ? `${HS[st.hs].khoi} · ${x.nguoi} trực · ${x.khoi[1]}` : x.khoi[1])
+    + dong(p[0], 'Phòng', x.phong[0] === 'ok' && x.loai === 'ca' ? x.phong[1] : p[2], x.loai === 'ca' && x.phong[0] === 'ok' ? 'Phòng của ca khối' : x.phong[1])
+    + '</div>'
+  if (x.em[0] === 'ban') h += `<div class="bao do2">Em bận giờ này — không xếp được. Lịch của em đã đổi thì sửa ở "Xem / sửa lịch rảnh của em".</div>`
+  else if (x.khoi[0] === 'day') h += `<div class="bao do2">Ca đã đầy — không xếp được.</div>`
+  else if (x.loai === 'rieng' && x.phong[0] !== 'ok') h += `<div class="bao do2">Em rảnh nhưng không có ca khối và không còn phòng trống — chọn khung khác.</div>`
+  else if (x.loai === 'rieng') h += `<div class="bao vang">Không có ca khối giờ này ⇒ xếp <b>lịch riêng</b>: chọn phòng còn trống và người dạy.</div>
+      <select class="o2" id="rp"><option value="">— chọn phòng còn trống —</option><option>P102</option><option>P301</option></select>
+      <select class="o2" id="rn"><option value="">— chọn người dạy —</option><option>TA Hương</option><option>TA Long</option></select>
+      <div class="nut"><button class="nb chinh" id="xr" disabled>PH đồng ý — Xếp lịch riêng</button><button class="nb" data-hoi>PH báo bận ▾</button></div>`
+  else h += `${x.phong[0] !== 'ok' ? '<div class="bao vang">Ca chưa có phòng — vẫn xếp được, phải gán phòng cho ca ở Lịch khối trước giờ học.</div>' : ''}
+      ${x.em[0] === 'chua' ? '<div class="bao vang">Chưa biết em có rảnh không — gọi phụ huynh hỏi rồi bấm.</div>' : ''}
+      <div class="nut"><button class="nb chinh" data-xep>PH đồng ý — Xếp</button><button class="nb" data-hoi>PH báo bận ▾</button></div>`
+  if (st.hoiBan) h += `<div class="hoi">Em bận thế nào?<div class="nut"><button class="nb" data-ban="tuan">${THU[x.d]} ${x.tu}–${x.den} <b>hằng tuần</b></button><button class="nb" data-ban="ngay">Chỉ ngày <b>${TUAN[x.t].ngay[x.d]}</b></button></div></div>`
+  $('chon').innerHTML = h
+  const rp = $('rp'), rn = $('rn'), xr = $('xr')
+  if (xr) { const kt = () => { xr.disabled = !(rp.value && rn.value) }; rp.onchange = kt; rn.onchange = kt; xr.onclick = () => xep(x, `${rp.value} · ${rn.value} · lịch riêng`) }
+}
+
+function dongDx(x) {
+  return `<button class="dxl ${st.chon === x.id ? 'on' : ''}" data-id="${x.id}">${baPhan(x, false)}<b>${tenCa(x)}</b><small>${x.phong[1]} · ${x.khoi[1].split(' · ')[0]} · ${x.em[0] === 'chac' ? 'chắc rảnh' : x.em[0] === 'hay' ? `hay đi (${x.em[2]} lần)` : x.em[2] === 1 ? 'đã đi 1 lần' : 'chưa biết'}</small></button>`
+}
+function veDeXuat() {
+  // 14 ngày tới = cả hai tuần; chắc rảnh trước, hay đi sau, cùng bậc thì ngày gần trước
+  const tat = HS[st.hs].tuan.flat()
+  const bac = (x) => x.em[0] === 'chac' ? 0 : x.em[0] === 'hay' ? 1 : x.em[2] === 1 ? 2 : 3
+  const sap = (a, c) => bac(a) - bac(c) || a.t - c.t || a.d - c.d || a.tu.localeCompare(c.tu)
+  const dx = tat.filter(deXuat).sort(sap), goi = tat.filter(nenGoi).sort(sap)
+  $('dx').innerHTML = `<h3>★ Hệ đề xuất<small>cả 3 đều xanh · 14 ngày tới</small></h3>`
+    + (dx.length ? dx.map(dongDx).join('') : `<div class="goi">Chưa có ca nào đủ 3 xanh — chưa ai ghi lịch rảnh của em. Xem các ca nên gọi hỏi bên dưới.</div>`)
+  $('goi').innerHTML = `<h3>Nên gọi hỏi phụ huynh<small>Khối + Phòng xanh, Em chưa biết</small></h3>`
+    + (goi.length ? goi.slice(0, 5).map(dongDx).join('') + (goi.length > 5 ? `<div class="goi">… và ${goi.length - 5} ca nữa trên lịch (thẻ có phần Em màu xám).</div>` : '') : `<div class="goi">Không có.</div>`)
+}
+
+function ve() {
+  const H = HS[st.hs]
+  $('ten').textContent = H.ten; $('loai').textContent = H.loai; $('can').textContent = `cần ${H.can} đơn vị · ca ${H.khoi}`
+  document.querySelectorAll('.man-chon button').forEach((b) => b.classList.toggle('on', b.dataset.hs === st.hs))
+  document.querySelectorAll('#tuan button').forEach((b) => b.classList.toggle('on', +b.dataset.t === st.tuan))
+  veLich(); veChon(); veDeXuat()
+}
+function xep(x, them) {
+  st.tin = `Đã xếp ${tenCa(x)} · ${them}`
+  Object.assign(x, { loai: 'xep', chu: them }); st.chon = null; st.hoiBan = false; ve()
+}
+
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest('button'); if (!b) return
+  if (b.dataset.hs) { Object.assign(st, { hs: b.dataset.hs, tuan: 0, chon: null, hoiBan: false, tin: '' }); return ve() }
+  if (b.dataset.t) { st.tuan = +b.dataset.t; return ve() }
+  if (b.dataset.id) { const x = tim(b.dataset.id); Object.assign(st, { chon: x.id, tuan: x.t, hoiBan: false, tin: '' }); return ve() }
+  const x = st.chon && tim(st.chon); if (!x) return
+  if ('xep' in b.dataset) return xep(x, `${x.phong[0] === 'ok' ? x.phong[1] : 'chưa phòng'} · ${x.nguoi}`)
+  if ('hoi' in b.dataset) { st.hoiBan = !st.hoiBan; return veChon() }
+  if (b.dataset.ban) {
+    x.em = ['ban', b.dataset.ban === 'tuan' ? `Phụ huynh báo bận ${THU[x.d]} ${x.tu}–${x.den} hằng tuần (vừa ghi)` : `Phụ huynh báo bận riêng ngày ${TUAN[x.t].ngay[x.d]} (vừa ghi)`]
+    st.hoiBan = false; return ve()
+  }
+})
+ve()
+</script>
+</body>
+</html>
