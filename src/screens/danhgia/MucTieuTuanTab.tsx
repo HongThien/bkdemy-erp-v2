@@ -135,7 +135,7 @@ Lý do công bố lại:`)
               : <span className="text-[12px] text-slate-400">Tuần đã qua — không công bố</span>
         })()}
         {data?.tinh_at && tuan === nay && <span className="text-[11.5px] text-slate-400" title="Lớp chưa công bố thì học sinh và phụ huynh chưa thấy tờ tuần này (nhân sự xem được bản nháp). Phần 2 (bổ trợ) tự đồng bộ theo lượt chốt bổ trợ mới nhất, kể cả sau khi đã công bố.">số lúc {gioPhut(data.tinh_at)} ⓘ</span>}
-        {data && tuan < nay && <span className="text-[11.5px] text-slate-400" title="Chỉ lớp ĐÃ CÔNG BỐ tuần đó mới vào sổ kết quả. Lớp chưa công bố hiện bản nháp cuối tuần (không vào xếp hạng).">lớp chưa công bố = bản nháp ⓘ</span>}
+        {data && tuan < nay && <span className="text-[11.5px] text-slate-400" title="Từ tuần 07/12: 00:00 thứ Hai máy chốt sổ kết quả tuần cho MỌI em theo thực tế — lớp có công bố hay không đều vào sổ, vào xếp hạng và lên app học sinh + phụ huynh. Cột Công bố chỉ nói về tờ trong tuần. Các tuần trước 07/12: chỉ lớp đã công bố mới vào sổ, lớp chưa công bố hiện bản nháp cuối tuần.">tổng kết tuần: máy tự chốt 00:00 thứ Hai ⓘ</span>}
         <button onClick={() => setMoTop(true)} className="ml-auto h-7 rounded-md bg-white px-2.5 text-[12px] font-semibold text-slate-700 ring-1 ring-slate-200 hover:bg-slate-50" title={`Top 20 toàn trung tâm · ${mon}`}>🏆 Top 20</button>
       </div>
       {tb && <div className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-[13px] text-emerald-800">{tb}</div>}
@@ -282,7 +282,7 @@ function ToHsPanel({ hs, mon, tuan }: { hs: { id: string; ten: string }; mon: st
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <span className="text-[15px] font-bold text-slate-900">{hs.ten}{to?.hs.lop ? ` · ${to.hs.lop}` : ''}</span>
           {to && <span title={`Mục tiêu tuần ${ngayNgan(to.tuan)} – ${ngayNgan(to.den_ngay)} · ${mon}${to.ke_hoach_at ? ` · mục tiêu khoá lúc ${gioPhut(to.ke_hoach_at)} ${ngayNgan(to.ke_hoach_at.slice(0, 10))}` : ''}${to.da_chot_so ? ' · sổ đã chốt' : ''}`}
-            className={`rounded px-1.5 py-0.5 text-[10.5px] font-bold ${to.chot ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}`}>{to.chot ? 'Đã công bố' : 'Nháp'}</span>}
+            className={`rounded px-1.5 py-0.5 text-[10.5px] font-bold ${to.tong_ket && to.da_chot_so ? 'bg-sky-100 text-sky-800' : to.chot ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}`}>{to.tong_ket && to.da_chot_so ? 'Tổng kết · sổ đã chốt' : to.chot ? 'Đã công bố' : 'Nháp'}</span>}
           {to?.kiem_tra?.map((k) => <span key={k.ngay} title="Buổi này lớp làm bài kiểm tra tháng, không học bài mới (đặt ở Giáo trình tuần)" className="rounded bg-violet-100 px-1.5 py-0.5 text-[10.5px] font-bold text-violet-800">📝 Kiểm tra tháng · {thuNgay(k.ngay)}</span>)}
           {to && xem === 'tuan' && <span className="text-[12px] text-slate-600">
             Tiến độ <b>{so(to.tien_do, '%')}</b>{to.tien_do_d != null && ` (${to.tien_do_d >= 0 ? '▲' : '▼'}${Math.abs(to.tien_do_d)})`}
@@ -352,7 +352,7 @@ function XemNhuPh({ to, mon, ten, onDong }: { to: MttTo; mon: string; ten: strin
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-4" onClick={onDong}>
       <div className="flex flex-col items-center gap-2" onClick={(e) => e.stopPropagation()}>
         <div className="flex w-[406px] items-center gap-2 text-white">
-          <span className="flex-1 truncate text-[13px] font-semibold">📱 Phụ huynh của {ten} sẽ thấy{!to.chot ? ' · NHÁP — chưa công bố, PH chưa thấy' : ''}</span>
+          <span className="flex-1 truncate text-[13px] font-semibold">📱 Phụ huynh của {ten} sẽ thấy{to.tong_ket && to.da_chot_so ? ' · tổng kết tuần đã chốt' : !to.chot ? ' · NHÁP — chưa công bố, PH chưa thấy' : ''}</span>
           <button onClick={onDong} className="h-7 w-7 rounded-full bg-white/15 text-[14px] hover:bg-white/25" aria-label="Đóng">✕</button>
         </div>
         <div className="rounded-[44px] bg-slate-900 p-2 shadow-2xl ring-1 ring-slate-700">

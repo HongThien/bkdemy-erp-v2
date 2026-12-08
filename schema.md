@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-637 bảng · 43 view · 0 enum · 530 trigger · 2225 function
+637 bảng · 43 view · 0 enum · 530 trigger · 2229 function
 
 ## _app_secrets
 
@@ -1835,6 +1835,8 @@
 | nguon | text |  | 'ai'::text |  | `ai` · `nguoi` |
 | at | timestamp with time zone |  | now() |  |  |
 | kho | text |  | 'dai'::text |  |  |
+| dang_bai_id_2 | text | Y |  |  |  |
+| ly_do_2 | text | Y |  |  |  |
 
 ## dai_bdm_doi_ung
 
@@ -3150,6 +3152,8 @@ END |  |  |
 | nguon | text |  | 'ai'::text |  | `nguoi` · `ai` |
 | at | timestamp with time zone |  | now() |  |  |
 | kho | text |  | 'hgt'::text |  |  |
+| dang_bai_id_2 | text | Y |  |  |  |
+| ly_do_2 | text | Y |  |  |  |
 
 ## hgt_bdm_gan_cau
 
@@ -4350,6 +4354,8 @@ END |  |  |
 | nguon | text |  | 'ai'::text |  | `ai` · `nguoi` |
 | at | timestamp with time zone |  | now() |  |  |
 | kho | text |  | 'hoahoc'::text |  |  |
+| dang_bai_id_2 | text | Y |  |  |  |
+| ly_do_2 | text | Y |  |  |  |
 
 ## hoahoc_bdm_gan_cau
 
@@ -5234,7 +5240,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→huy_hieu.mon |  |
+| mon | text |  |  | PK FK→thanh_tuu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -5640,6 +5646,8 @@ END |  |  |
 | nguon | text |  | 'ai'::text |  | `ai` · `nguoi` |
 | at | timestamp with time zone |  | now() |  |  |
 | kho | text |  | 'khtn'::text |  |  |
+| dang_bai_id_2 | text | Y |  |  |  |
+| ly_do_2 | text | Y |  |  |  |
 
 ## khtn_bdm_gan_cau
 
@@ -7286,7 +7294,7 @@ END |  |  |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
 | mon | text |  |  | FK→sotay_ct_hinh.mon |  |
-| khoi | text |  |  | FK→sotay_ct_hinh.khoi |  |
+| khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
 | ten | text |  |  |  |  |
@@ -8639,6 +8647,8 @@ END |  |  |
 | nguon | text |  | 'ai'::text |  | `ai` · `nguoi` |
 | at | timestamp with time zone |  | now() |  |  |
 | kho | text |  | 'vatly'::text |  |  |
+| dang_bai_id_2 | text | Y |  |  |  |
+| ly_do_2 | text | Y |  |  |  |
 
 ## vatly_bdm_gan_cau
 
@@ -12905,6 +12915,7 @@ WITH luot AS (
 - `_mtt_buoi_co_gt(p_lop uuid, p_tuan date)` → integer
 - `_mtt_buoi_tuan(p_lop uuid, p_tuan date)` → TABLE(ngay date)
 - `_mtt_chot_bat_bien()` → trigger
+- `_mtt_chot_so(p_tuan date, p_giay numeric DEFAULT 20)` → jsonb
 - `_mtt_dang_nhom(p_hs uuid, p_mon text, p_buoi jsonb, p_den timestamp with time zone, p_bdm boolean)` → jsonb
 - `_mtt_dau_buoi(p_e jsonb, p_ngay_hoc jsonb)` → jsonb
 - `_mtt_dau_tinh(p_hs uuid, p_tuan date)` → jsonb
@@ -12928,6 +12939,7 @@ WITH luot AS (
 - `_mtt_ten_goi(p_ho_ten text)` → text
 - `_mtt_ten_nhom(p_ma text)` → text
 - `_mtt_tinh(p_hs uuid, p_mon text, p_tuan date, p_den timestamp with time zone DEFAULT NULL::timestamp with time zone)` → jsonb
+- `_mtt_tk_tom(p_hs uuid, p_mon text, p_tuan date)` → jsonb
 - `_mtt_tuan(p_ngay date)` → date
 - `_mtt_xep_hang(p_tuan date, p_mon text)` → void
 - `_nguon_ngan(p text)` → text
@@ -13648,6 +13660,8 @@ WITH luot AS (
 - `fn_de_thi_diem_cua_toi(p_bai_test uuid)` → jsonb
 - `fn_de_thi_ds(p_mon text, p_khoi text DEFAULT NULL::text, p_tab text DEFAULT 'cho_duyet'::text, p_tim text DEFAULT NULL::text, p_gioi_han integer DEFAULT 25, p_truoc timestamp with time zone DEFAULT NULL::timestamp with time zone, p_ky text DEFAULT NULL::text, p_nam_hoc text DEFAULT NULL::text)` → TABLE(id uuid, ten text, khoi text, mon text, created_at timestamp with time zone, updated_at timestamp with time zone, duyet_at timestamp with time zone, nguon text, nam integer, co_de_goc boolean, so_cau integer, so_chan integer, so_chua_dang integer, so_canh_bao_nhap integer, so_luot integer, luot_gan_nhat date, ky text, nam_hoc integer)
 - `fn_de_thi_duyet(p_de uuid)` → jsonb
+- `fn_de_thi_duyet_kho(p_de uuid, p_ma_cau text DEFAULT NULL::text)` → TABLE(ma_cau text, kho text, he text, loai text, id text, ten text, chu_de_id text, chu_de text, co_gan boolean, dang_nguon text, de_xuat jsonb, o_kho text, lop_ma text[], duyet_nguon text, duyet_at timestamp with time zone, duyet_boi_ten text, duoc_duyet boolean)
+- `fn_de_thi_duyet_vao_kho(p_de uuid, p_ma_cau text, p_dang text, p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
 - `fn_de_thi_gan(p_de uuid, p_lop uuid, p_ngay date, p_loai text)` → uuid
 - `fn_de_thi_gan_dang_moi(p_de uuid, p_ma_cau text, p_id text)` → jsonb
 - `fn_de_thi_hoan_thien_bai_test(p_bt uuid)` → jsonb
@@ -14774,6 +14788,7 @@ WITH luot AS (
 | dai_bdm_dang_bai | dai_bdm_dang_bai_kho_chk | `CHECK ((kho = 'dai'::text))` |
 | dai_bdm_dang_bai | dai_bdm_dang_bai_muc_do_check | `CHECK (((muc_do >= 1) AND (muc_do <= 5)))` |
 | dai_bdm_dang_bai | dai_bdm_dang_bai_ten_check | `CHECK ((btrim(ten) <> ''::text))` |
+| dai_bdm_de_xuat | dai_bdm_de_xuat_dang2_khac | `CHECK (((dang_bai_id_2 IS NULL) OR (dang_bai_id_2 <> dang_bai_id)))` |
 | dai_bdm_de_xuat | dai_bdm_de_xuat_kho_chk | `CHECK ((kho = 'dai'::text))` |
 | dai_bdm_doi_ung | dai_bdm_doi_ung_check | `CHECK ((num_nonnulls(dich_dang_bai, dich_nhom, dich_chu_de) = 1))` |
 | dai_bdm_doi_ung | dai_bdm_doi_ung_check1 | `CHECK (((dich_chu_de IS NULL) = (dich_chuyen_de IS NULL)))` |
@@ -14874,6 +14889,7 @@ WITH luot AS (
 | han_nop_ngoai_le | han_nop_ngoai_le_thu_check | `CHECK ((thu_bat_dau = ANY (ARRAY[0, 2, 3, 4, 5, 6, 7, 8])))` |
 | hgt_ban_do | hgt_ban_do_kho_chk | `CHECK ((kho = 'hgt'::text))` |
 | hgt_bdm_cau_thieu_dang | hgt_bdm_cau_thieu_dang_kho_chk | `CHECK ((kho = 'hgt'::text))` |
+| hgt_bdm_de_xuat | hgt_bdm_de_xuat_dang2_khac | `CHECK (((dang_bai_id_2 IS NULL) OR (dang_bai_id_2 <> dang_bai_id)))` |
 | hgt_bdm_de_xuat | hgt_bdm_de_xuat_kho_chk | `CHECK ((kho = 'hgt'::text))` |
 | hgt_bdm_gan_cau | hgt_bdm_gan_cau_kho_chk | `CHECK ((kho = 'hgt'::text))` |
 | hgt_bdm_kiem_mau | hgt_bdm_kiem_mau_kho_chk | `CHECK ((kho = 'hgt'::text))` |
@@ -14914,6 +14930,7 @@ WITH luot AS (
 | hoahoc_bdm_chuyen_de | hoahoc_bdm_chuyen_de_ten_check | `CHECK ((btrim(ten) <> ''::text))` |
 | hoahoc_bdm_dang_bai | hoahoc_bdm_dang_bai_kho_chk | `CHECK ((kho = 'hoahoc'::text))` |
 | hoahoc_bdm_dang_bai | hoahoc_bdm_dang_bai_ten_check | `CHECK ((btrim(ten) <> ''::text))` |
+| hoahoc_bdm_de_xuat | hoahoc_bdm_de_xuat_dang2_khac | `CHECK (((dang_bai_id_2 IS NULL) OR (dang_bai_id_2 <> dang_bai_id)))` |
 | hoahoc_bdm_de_xuat | hoahoc_bdm_de_xuat_kho_chk | `CHECK ((kho = 'hoahoc'::text))` |
 | hoahoc_bdm_gan_cau | hoahoc_bdm_gan_cau_kho_chk | `CHECK ((kho = 'hoahoc'::text))` |
 | hoahoc_bdm_kiem_mau | hoahoc_bdm_kiem_mau_kho_chk | `CHECK ((kho = 'hoahoc'::text))` |
@@ -14995,6 +15012,7 @@ WITH luot AS (
 | khtn_bdm_chuyen_de | khtn_bdm_chuyen_de_ten_check | `CHECK ((btrim(ten) <> ''::text))` |
 | khtn_bdm_dang_bai | khtn_bdm_dang_bai_kho_chk | `CHECK ((kho = 'khtn'::text))` |
 | khtn_bdm_dang_bai | khtn_bdm_dang_bai_ten_check | `CHECK ((btrim(ten) <> ''::text))` |
+| khtn_bdm_de_xuat | khtn_bdm_de_xuat_dang2_khac | `CHECK (((dang_bai_id_2 IS NULL) OR (dang_bai_id_2 <> dang_bai_id)))` |
 | khtn_bdm_de_xuat | khtn_bdm_de_xuat_kho_chk | `CHECK ((kho = 'khtn'::text))` |
 | khtn_bdm_gan_cau | khtn_bdm_gan_cau_kho_chk | `CHECK ((kho = 'khtn'::text))` |
 | khtn_bdm_kiem_mau | khtn_bdm_kiem_mau_kho_chk | `CHECK ((kho = 'khtn'::text))` |
@@ -15165,6 +15183,7 @@ WITH luot AS (
 | vatly_bdm_chuyen_de | vatly_bdm_chuyen_de_ten_check | `CHECK ((btrim(ten) <> ''::text))` |
 | vatly_bdm_dang_bai | vatly_bdm_dang_bai_kho_chk | `CHECK ((kho = 'vatly'::text))` |
 | vatly_bdm_dang_bai | vatly_bdm_dang_bai_ten_check | `CHECK ((btrim(ten) <> ''::text))` |
+| vatly_bdm_de_xuat | vatly_bdm_de_xuat_dang2_khac | `CHECK (((dang_bai_id_2 IS NULL) OR (dang_bai_id_2 <> dang_bai_id)))` |
 | vatly_bdm_de_xuat | vatly_bdm_de_xuat_kho_chk | `CHECK ((kho = 'vatly'::text))` |
 | vatly_bdm_gan_cau | vatly_bdm_gan_cau_kho_chk | `CHECK ((kho = 'vatly'::text))` |
 | vatly_bdm_kiem_mau | vatly_bdm_kiem_mau_kho_chk | `CHECK ((kho = 'vatly'::text))` |

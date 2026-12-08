@@ -20,7 +20,7 @@ Mọi bước đọc chung **một bộ dữ liệu** (ca TKB · buổi giáo tr
 
 > ⚠ **Thùy 03/12 — BỔ TRỢ KHÔNG CÒN CHỐT THEO TUẦN** (`spec-bo-tro.md` §0b): việc "chiều T2 soi Dashboard học tập, chốt bổ trợ tuần" và dòng "T2 · Trang chốt tuần bổ trợ" ở bảng dưới **hết hiệu lực về đích** — trưởng khối review từng em mỗi ngày ở Hồ sơ học tập và chốt hiệu lực ngay. **Công bố Mục tiêu tuần · Báo cáo tuần · KPI vẫn theo tuần**, số cộng từ các hoạt động bổ trợ trong tuần. Code chưa build ⇒ bảng dưới còn đúng với hệ đang chạy.
 
-> ⚠ **Thùy 08/12 — TỔNG KẾT TUẦN TỰ ĐỘNG** (§4.0, chưa build): 00:00 thứ Hai máy chốt sổ kết quả tuần cho **mọi em** và tự đưa lên app HS + PH, **không phụ thuộc nút Công bố**. "Công bố mục tiêu tuần" chiều thứ Hai thành việc làm thêm cho tờ trong tuần.
+> ⚠ **Thùy 08/12 — TỔNG KẾT TUẦN TỰ ĐỘNG** (§4.0, ĐÃ BUILD 08/12 — tuần đầu máy tự chốt là tuần 07/12, chốt 00:00 thứ Hai 14/12): 00:00 thứ Hai máy chốt sổ kết quả tuần cho **mọi em** và tự đưa lên app HS + PH, **không phụ thuộc nút Công bố**. "Công bố mục tiêu tuần" chiều thứ Hai thành việc làm thêm cho tờ trong tuần.
 
 | Lúc | Ai | Việc | Ở đâu | Ra gì |
 |---|---|---|---|---|
@@ -183,9 +183,9 @@ Builder giáo trình CỦA LỚP ───────────────�
 > Chi tiết kỹ thuật, quyết định build, nhật ký: **§4.7 bên dưới** (gộp từ `spec-muc-tieu-tuan.md` 17/11). Mockup đã duyệt: canvas "Mục tiêu tuần — mockup".
 > Trạng thái: **đã build + chạy** (mig `202611131000`, ERP · app HS · app PH); 16/11 thêm khoá kế hoạch / nháp · công bố / dạng (mig `1713` · `1844`).
 
-### 4.0 ⭐⭐ TỔNG KẾT TUẦN TỰ ĐỘNG — Thùy chốt 08/12 (luật chốt, CHƯA build; mockup `mockups/tong-ket-tuan-tu-dong.html`)
+### 4.0 ⭐⭐ TỔNG KẾT TUẦN TỰ ĐỘNG — Thùy chốt 08/12 (ĐÃ BUILD 08/12: mig `202612081628` + `202612081631`; mockup `mockups/tong-ket-tuan-tu-dong.html`)
 
-> **Mục này thắng mọi chữ khác trong §1 và §4** ở các điểm: sổ kết quả tuần / xếp hạng "chỉ lấy tờ đã công bố" (§4.3, §4.6, §4.7) · "chưa công bố thì app không có gì" (§4.7 cũ §12 câu 4) · mục tiêu tính trên số lần đo DỰ KIẾN (§4.3). Hệ đang chạy vẫn theo luật cũ tới khi build.
+> **Mục này thắng mọi chữ khác trong §1 và §4** ở các điểm: sổ kết quả tuần / xếp hạng "chỉ lấy tờ đã công bố" (§4.3, §4.6, §4.7) · "chưa công bố thì app không có gì" (§4.7 cũ §12 câu 4) · mục tiêu tính trên số lần đo DỰ KIẾN (§4.3). Áp từ tuần 07/12 (máy chốt 00:00 thứ Hai 14/12); dòng sổ của các tuần trước đó vẫn là dòng theo luật cũ (chỉ lớp đã công bố).
 
 **Vì sao (đo 08/12):** nút **Công bố** theo lớp đang gánh ba việc — khoá kế hoạch · mở tờ cho HS / PH · cho tờ vào sổ kết quả tuần + xếp hạng. Trưởng khối nhiều việc, không bấm kịp ⇒ mất cả ba:
 tuần 16/11 công bố 36 / 54 lớp (34 lớp bấm thứ Tư – thứ Năm) · tuần 23/11: 25 / 55 · **tuần 30/11: 0 / 57 ⇒ sổ kết quả tuần 0 dòng, PH cả tuần chỉ thấy "đang soạn mục tiêu tuần"** · tuần 07/12: 0 / 58.
@@ -197,7 +197,7 @@ Trong khi tuần 30/11 máy vẫn dựng đủ 441 tờ nháp: 1.614 nhóm trên
 2. **Thứ Hai máy tự công bố.** 00:00 thứ Hai máy chốt sổ kết quả tuần (`mtt_chot`, bất biến) cho **MỌI tờ (em × môn)** của tuần vừa qua — bỏ điều kiện "lớp đã công bố" — và tổng kết **lên app HS + app PH ngay**, không ai bấm, không bước duyệt. (Điểm từng buổi vốn đã hiện cho PH ngay khi TA nhập — `spec-app-ph.md`; thêm bước duyệt là dựng lại đúng nút cổ chai đang gỡ.)
 3. **Tính theo THỰC TẾ, một luật cho mọi lớp** (lớp có công bố đầu tuần hay không đều như nhau):
    - **Nhóm trên tổng kết** = nhóm của các buổi thuộc tuần (luật cửa sổ §4.2 giữ nguyên) mà lớp đã học thật — suy từ tài liệu của buổi / bài đã chấm của buổi (đúng nguồn tờ nháp đang dùng). **Thiếu Giáo trình tuần không chặn tổng kết.** Phần Ôn tập = nhóm của ca bổ trợ em đã học trong tuần.
-   - **Số lần đo của nhóm** = lần đo THẬT trong tuần, đếm ở **cấp lớp** (buổi đã diễn ra có ET / MT · BTVN đã giao · ca bổ trợ đã diễn ra), không đếm theo bài em có nộp hay không — em bỏ BTVN không vì thế mà được mục tiêu thấp hơn. *(CTO suy từ "tính theo thực tế" — xác nhận khi build.)*
+   - **Số lần đo của nhóm** = lần đo THẬT trong tuần, đếm ở **cấp lớp** (buổi đã diễn ra có ET / MT · BTVN đã giao · ca bổ trợ đã diễn ra), không đếm theo bài em có nộp hay không — em bỏ BTVN không vì thế mà được mục tiêu thấp hơn. **Đang chạy (08/12):** mỗi buổi lớp đã học tính 2 lần đo (ET + BTVN) + mỗi ca bổ trợ 1 lần — CHƯA trừ buổi thật sự không có ET hoặc không giao BTVN (nợ, xem "Còn lại" cuối mục).
    - **Mục tiêu nhóm · Đạt / Chưa đạt / Chưa đo · tiến độ:** giữ công thức §4.3 / §4.6b, áp trên số lần đo thật và số đầu tuần máy chụp (`mtt_dau`). Lớp có bản khoá kế hoạch thì sổ tổng kết vẫn tính theo thực tế — không hai luật.
    - **Việc:** như §4.4. Bài tới mốc 00:00 thứ Hai còn **chờ chấm** ⇒ ghi "chờ chấm", không tính cho con (việc tồn của TA — nay PH nhìn thấy).
    - **Bài kiểm tra tháng (MT) trên tổng kết = một dòng Hoạt động kèm điểm, KHÔNG liệt kê nhóm của bài MT** (Thùy 08/12: "nhìn điểm MT và thứ hạng là được rồi"). Thứ hạng bài MT (lớp · hệ · khối) phụ huynh xem ở app PH › Kết quả học tập › Test tháng — đã có sẵn, không dựng lại trong tổng kết. Luật buổi MT giữ như §3.6b (MT thay ET · không BTVN · nhóm của buổi MT không vào mục tiêu học); đo 08/12 trên tuần 30/11: 389 bài MT, 0 dòng ET trùng, 0 BTVN, 0 nhóm lọt.
@@ -209,7 +209,15 @@ Trong khi tuần 30/11 máy vẫn dựng đủ 441 tờ nháp: 1.614 nhóm trên
    - ERP: màn 🎯 Mục tiêu tuần xem được tờ tổng kết của tuần đã chốt cho mọi lớp; cột "Đã công bố" chỉ còn nói về tờ trong tuần.
 6. **Tờ TRONG tuần giữ luật §4.6:** lớp bấm Công bố thì HS / PH thấy tờ tuần đang chạy (mục tiêu khoá như cũ); lớp không bấm thì trong tuần chưa có tờ tuần mới, chỉ có tổng kết tuần trước. Không phát bản dở giữa tuần.
 
-**Việc build (chờ lệnh):** (a) migration ERP — lượt chốt sổ lấy mọi tờ · số lần đo thật · xếp hạng trên mọi em; đo lệnh chốt trước–sau (K19), chạy ngoài 17–22 h · (b) app PH + app HS — ô trang chủ và tờ tổng kết · (c) **chốt bù tuần 30/11** từ tờ nháp còn giữ (máy tính lần cuối 06/12) — thêm dòng sổ, không xoá gì · (d) có gửi tin đẩy "đã có tổng kết tuần" sáng thứ Hai không — chưa chốt.
+**Đã build 08/12** (mig `202612081628_tong_ket_tuan_tu_dong` + `202612081631_tong_ket_tuan_kem_to_khi_chua_cong_bo`):
+
+- **`_mtt_tinh`** (chữ ký giữ nguyên): gọi với `p_den` ≥ 00:00 thứ Hai kế của tuần ⇒ chế độ tổng kết — bỏ bản khoá kế hoạch (`mtt_ke_hoach`), nhóm và số lần đo lấy theo thực tế; payload thêm `tong_ket`, `nhom_dat`, `nhom_tong`. Tờ trong tuần (`p_den` trống) không đổi gì.
+- **`_mtt_chot_so(tuần, giây)`** — chốt HAI BƯỚC vì sổ bất biến mà hạng phải có trước khi ghi: (1) tính từng tờ của tuần tại mốc đóng tuần, ghi vào tờ đệm `mtt_luu` kèm dấu `tk_at`; (2) môn nào đã tính đủ mọi tờ ⇒ xếp hạng trên mọi em rồi ghi `mtt_chot` + `mtt_top` trong một lượt. Có ngân sách giây, gọi lặp được, trả `{tinh, chot, con}`. Tờ không có việc và không có nhóm ⇒ không có dòng sổ; tờ không có tiến độ (môn chưa có nhóm bài) ⇒ có dòng sổ, không có hạng.
+- **`_mtt_lam_moi`** (bộ điều phối, 5 phút một lượt) gọi `_mtt_chot_so` cho tuần vừa đóng, **chỉ từ tuần 07/12**. Đo 08/12: 110–240 ms một tờ ⇒ khoảng 440 tờ xong trong chừng nửa giờ đầu thứ Hai.
+- **`fn_mtt_cua_toi`** (app HS): trả kèm `tk_truoc` (tóm tắt tổng kết tuần trước) và — khi lớp chưa công bố tờ tuần này — `tk_to` (cả tờ tổng kết tuần trước) trong CÙNG lượt gọi. Hai hàm mới `_mtt_chot_so`, `_mtt_tk_tom` không ai gọi được ngoài chủ hàm.
+- **Màn:** app HS `MucTieuTuanHS.tsx` · app PH (repo `bkdemy-ph-app`: `getMucTieuTuan` kèm `tk` đọc `muc_tieu_tuan_chot_view`, màn `MucTieuTuanScreen`, ô trang chủ; DB app PH không cần migration — quyền đọc sổ có sẵn) · ERP `MucTieuTuanTab.tsx` (tờ của tuần đã chốt ghi "Tổng kết · sổ đã chốt"). Môn chưa có nhóm bài ⇒ tờ tổng kết chỉ có ô Việc của con + Hoạt động. Việc tới mốc chưa tới hạn (BTVN hạn sang tuần sau) nằm dưới nhãn "Chưa tới hạn lúc chốt".
+
+**Còn lại:** (a) **chốt bù tuần 30/11** — CHƯA làm, chờ Thùy; lệnh: `select public._mtt_chot_so('2026-11-30', 20)` lặp tới khi `con` = 0, chạy ngoài 17–22 h, chỉ thêm dòng sổ. Không chốt bù thì app có tổng kết lần đầu vào sáng thứ Hai 14/12 · (b) tin đẩy "đã có tổng kết tuần" sáng thứ Hai — chưa chốt · (c) số lần đo: trừ buổi không có ET / không giao BTVN (luật 3) — chưa làm.
 
 ### 4.1 Đích & khái niệm
 - Công khai mục tiêu ngầm của GV thành **neo chung** cho HS · PH · GV · TA · hệ: **con cần làm gì · con đã làm gì**. Màn = dashboard của học sinh (xoay dữ liệu từ trục hoạt động sang trục HS).
@@ -695,4 +703,4 @@ Quá hạn chưa nộp ⇒ **đề xuất gậy** "Nộp báo cáo tuần trễ"
 2. **Báo cáo tuần** (bàn sau 03/11): giờ hạn nộp (đề xuất 17:00 T2) · mức gậy trễ · BTVN "nộp" tính cả muộn hay chỉ đúng hạn · ngưỡng màu chỉ số · % trưởng khối điền có ghi ngược vào `task_phat_trien` không.
    `gay_de_xuat.nguon` CHECK chỉ có `vanhanh · giaoviec` ⇒ đề xuất báo cáo trễ tạm dùng `vanhanh` (muốn `bao_cao` riêng phải alter — Luật xoá).
 3. **Mục tiêu tuần**: sổ kết quả tuần 09–15/11 (`mtt_chot`) mang lỗi quy câu → nhóm, bất biến — muốn chụp lại phải xoá dòng sổ tuần đó (Luật xoá). Mig `1713` + `1844` Thùy áp qua SQL Editor 16/11 tối (Claude chưa tự kiểm được — đối chiếu `schema.md` sau `npm run schema`).
-4. **Tổng kết tuần tự động (§4.0, Thùy chốt 08/12):** chờ lệnh build · có gửi tin đẩy sáng thứ Hai không · có chốt bù tuần 30/11 không.
+4. **Tổng kết tuần tự động (§4.0, đã build 08/12):** có chốt bù tuần 30/11 không · có gửi tin đẩy sáng thứ Hai không · số lần đo có trừ buổi không ET / không giao BTVN không.

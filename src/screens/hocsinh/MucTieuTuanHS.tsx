@@ -5,7 +5,9 @@
 //     danh sách DẠNG của nhóm trong tuần — bấm dạng ⇒ màn dạng của Học từ đầu (Đọc lý thuyết · Luyện tập · Test; Thùy 16/11).
 //     Nhóm chưa thấy dạng nào (giáo trình chưa lên hệ) ⇒ nút chung Xem lại bài trên lớp · Luyện tập.
 //   · Cột phải: Việc của con tuần này (Đã làm / Sắp tới / Tự luyện không bắt buộc), nhãn Tốt · Tạm ổn · Chưa tốt.
-//   · Lớp chưa công bố ⇒ "thầy cô đang soạn mục tiêu tuần" (spec §12.4). "Các tuần trước" = sổ chốt (trend).
+//   · TỔNG KẾT TUẦN TỰ ĐỘNG (Thùy 08/12, spec-van-hanh-tuan §4.0): 00:00 thứ Hai máy chốt sổ cho mọi em. Lớp chưa công bố tuần mới ⇒ màn hiện
+//     TỜ TỔNG KẾT tuần trước (fn_mtt_cua_toi kèm sẵn tk_to — cùng lượt gọi); lớp đã công bố ⇒ thêm một dòng dẫn tới tổng kết tuần trước.
+//     Tuần trước chưa có sổ ⇒ "thầy cô đang soạn" như cũ. "Các tuần trước" = sổ chốt (trend).
 // Mọi con số từ DB (fn_mtt_cua_toi · fn_mtt_top · fn_mtt_cac_tuan — mig 202611131000). Khung/màu theo style (design/STYLE-HS.md).
 // ============================================================================
 import { useEffect, useState, type CSSProperties, type ReactNode } from 'react'
@@ -30,7 +32,7 @@ function NenSang({ mon, children }: { mon: string | null; children: ReactNode })
   return <div style={bien}>{children}</div>
 }
 import {
-  mttCuaToi, mttTop, mttCacTuan, mttViecDang, laChuaChot, tenTuan, thuNgay, ngayNgan, gioPhut, nhanChenh, nhanHoc,
+  mttCuaToi, mttTop, mttCacTuan, mttViecDang, laChuaChot, tenTuan, thuNgay, ngayNgan, gioPhut, nhanChenh, nhanHoc, congNgay,
   NHAN_MUC, NHAN_TT, TEN_VIEC,
   type MttKetQua, type MttTo, type MttNhom, type MttViec, type MttViecDang, type MttTop, type MttTuanCu, type MucDanhGia,
 } from '../../lib/mucTieuTuan'
@@ -45,7 +47,7 @@ const mauChenh = (h?: string) => (h === 'len' ? MAU.dung : h === 'xuong' ? MAU.s
 export type DichMoMTT = 'bai_tren_lop' | 'luyen_tap' | { mon: string; ma_dang: string; ten_dang: string }
 
 // nhớ tờ + nhóm đang mở tới F5 — đi sang màn dạng rồi quay lại thì đứng đúng chỗ cũ, không chớp trắng (CLAUDE.md §2)
-const NHO: { mon: string | null; kq: MttKetQua | undefined; mo: string | null } = { mon: null, kq: undefined, mo: null }
+const NHO: { mon: string | null; kq: MttKetQua | undefined; mo: string | null; tk: MttTo | null } = { mon: null, kq: undefined, mo: null, tk: null }
 
 // Ô "Mục tiêu tuần" ở Home: tờ của MÔN đang chọn (một tờ = một môn); chưa chọn môn thì hỏi môn của em
 export function MucTieuTuanTheoMon({ mon, onBack, onMo }: { mon: string | null; onBack: () => void; onMo?: (d: DichMoMTT) => void }) {
@@ -57,13 +59,22 @@ export function MucTieuTuanTheoMon({ mon, onBack, onMo }: { mon: string | null; 
 }
 
 export default function MucTieuTuanHS({ mon, onBack, onMo }: { mon: string; onBack: () => void; onMo?: (dich: DichMoMTT) => void }) {
-  const [man, setMan] = useState<'tuan' | 'cac_tuan'>('tuan')
+  const [man, setMan] = useState<'tuan' | 'cac_tuan' | 'tong_ket'>('tuan')
   const [kq, setKq] = useState<MttKetQua | undefined>(NHO.mon === mon ? NHO.kq : undefined)
   const [loi, setLoi] = useState<string | null>(null)
   const [moTop, setMoTop] = useState(false)
+  // tờ tổng kết tuần trước của lớp ĐÃ công bố: bấm dòng "Tổng kết tuần trước" mới gọi (bấm đến đâu gọi đến đấy), nhớ tới F5
+  const [tkTo, setTkTo] = useState<MttTo | null | undefined>(NHO.mon === mon ? NHO.tk : undefined)
+  const [tkLoi, setTkLoi] = useState(false)
+  const moTongKet = (tuan: string) => {
+    setMan('tong_ket'); setTkLoi(false)
+    if (NHO.tk && NHO.mon === mon && NHO.tk.tuan === tuan) { setTkTo(NHO.tk); return }
+    setTkTo(undefined)
+    mttCuaToi(mon, tuan).then((r) => { const t = r && !laChuaChot(r) ? r : null; NHO.tk = t; setTkTo(t) }).catch(() => setTkLoi(true))
+  }
   useEffect(() => {
     let alive = true
-    if (NHO.mon !== mon) { setKq(undefined); NHO.mo = null }   // đổi môn = đổi ngữ cảnh ⇒ tải lại; về lại cùng môn ⇒ giữ tờ cũ, làm mới nền
+    if (NHO.mon !== mon) { setKq(undefined); NHO.mo = null; NHO.tk = null; setTkTo(undefined); setMan('tuan') }   // đổi môn = đổi ngữ cảnh ⇒ tải lại; về lại cùng môn ⇒ giữ tờ cũ, làm mới nền
     setLoi(null)
     mttCuaToi(mon).then((r) => { if (alive) { NHO.mon = mon; NHO.kq = r; setKq(r) } }).catch((e) => alive && setLoi(String(e?.message ?? e)))
     return () => { alive = false }
@@ -71,10 +82,24 @@ export default function MucTieuTuanHS({ mon, onBack, onMo }: { mon: string; onBa
 
   if (man === 'cac_tuan') return <NenSang mon={mon}><CacTuanHS mon={mon} onBack={() => setMan('tuan')} /></NenSang>
   const to = kq && !laChuaChot(kq) ? kq : null
+  // lớp chưa công bố tuần mới ⇒ hiện tờ tổng kết tuần trước (đã về cùng lượt gọi)
+  const tkSan = kq && laChuaChot(kq) ? (kq.tk_to ?? null) : null
+  if (man === 'tong_ket') return (
+    <NenSang mon={mon}><ManHS>
+      <DauTrangHS tieuDe="Tổng kết tuần" onBack={() => setMan('tuan')} theoMon
+        phu={tkTo ? `Tuần ${tenTuan(tkTo.tuan, tkTo.den_ngay)}${tkTo.hs.lop ? ` · Lớp ${tkTo.hs.lop}` : ''}` : undefined} />
+      {tkLoi && <TrongHS>Không tải được tổng kết tuần.</TrongHS>}
+      {tkTo === undefined && !tkLoi && <TrongHS>Đang tải…</TrongHS>}
+      {tkTo === null && <TrongHS>Tuần này chưa có tổng kết.</TrongHS>}
+      {tkTo && <ToTuan to={tkTo} tongKet onTop={() => setMoTop(true)} onMo={onMo} />}
+      {moTop && tkTo && <BangTop mon={mon} toi={tkTo} tuan={tkTo.tuan} onDong={() => setMoTop(false)} />}
+    </ManHS></NenSang>
+  )
   return (
     <NenSang mon={mon}><ManHS>
-      <DauTrangHS tieuDe="Mục tiêu tuần này" onBack={onBack} theoMon
-        phu={to ? `Tuần ${tenTuan(to.tuan, to.den_ngay)}${to.hs.lop ? ` · Lớp ${to.hs.lop}` : ''}` : undefined}
+      <DauTrangHS tieuDe={tkSan ? 'Tổng kết tuần trước' : 'Mục tiêu tuần này'} onBack={onBack} theoMon
+        phu={to ? `Tuần ${tenTuan(to.tuan, to.den_ngay)}${to.hs.lop ? ` · Lớp ${to.hs.lop}` : ''}`
+          : tkSan ? `Tuần ${tenTuan(tkSan.tuan, tkSan.den_ngay)}${tkSan.hs.lop ? ` · Lớp ${tkSan.hs.lop}` : ''}` : undefined}
         phai={<NutHS phu onClick={() => setMan('cac_tuan')} className="!h-10 !px-3 !text-[14px]">Các tuần trước</NutHS>} />
       {loi && <TrongHS>Không tải được mục tiêu tuần. {loi}</TrongHS>}
       {kq === undefined && !loi && <TrongHS>Đang tải…</TrongHS>}
@@ -86,32 +111,47 @@ export default function MucTieuTuanHS({ mon, onBack, onMo }: { mon: string; onBa
           <p className="mt-0.5 text-[13.5px]">Buổi này lớp {k.lop} làm bài kiểm tra tháng, không học bài mới. Em ôn lại các nhóm bài trong mục tiêu trước buổi kiểm tra.</p>
         </div>
       ))}
-      {kq && laChuaChot(kq) && (
+      {tkSan && <ToTuan to={tkSan} tongKet onTop={() => setMoTop(true)} onMo={onMo} />}
+      {kq && laChuaChot(kq) && !tkSan && (
         <TheHS className="px-5 py-6 text-center">
           <p className="text-[18px] font-bold" style={{ ...HEAD, color: MAU.ink }}>Thầy cô đang soạn mục tiêu tuần</p>
           <p className="mt-1 text-[14.5px]" style={{ color: MAU.muted }}>Sau buổi họp chiều thứ Hai, mục tiêu tuần {ngayNgan(kq.tuan)} của em sẽ hiện ở đây. Em xem kết quả tuần trước ở “Các tuần trước”.</p>
         </TheHS>
       )}
       {to && <ToTuan to={to} onTop={() => setMoTop(true)} onMo={onMo} />}
-      {moTop && <BangTop mon={mon} toi={to} onDong={() => setMoTop(false)} />}
+      {/* lớp đã công bố tuần mới: một dòng dẫn tới tổng kết tuần trước (số do DB kèm sẵn — tk_truoc) */}
+      {to?.tk_truoc && (
+        <TheHS className="flex items-center gap-3 px-4 py-3" onClick={() => moTongKet(to.tk_truoc!.tuan)}>
+          <span className="min-w-0 flex-1 text-[14.5px]" style={{ color: MAU.ink }}>
+            <b>Tổng kết tuần trước</b> ({tenTuan(to.tk_truoc.tuan, to.tk_truoc.den_ngay)}):{' '}
+            {to.tk_truoc.tien_do == null ? 'chưa có tiến độ' : `tiến độ ${Math.round(to.tk_truoc.tien_do)}%`}
+            {to.tk_truoc.nhom_tong > 0 ? ` · ${to.tk_truoc.nhom_dat}/${to.tk_truoc.nhom_tong} nhóm đạt` : ''}
+            {` · ${to.tk_truoc.viec_xong}/${to.tk_truoc.viec_tong} việc`}{to.tk_truoc.hang ? ` · hạng #${to.tk_truoc.hang}` : ''}
+          </span>
+          <span className="text-[18px]" style={{ color: MAU.muted }}>›</span>
+        </TheHS>
+      )}
+      {moTop && <BangTop mon={mon} toi={to ?? tkSan} tuan={tkSan?.tuan} onDong={() => setMoTop(false)} />}
     </ManHS></NenSang>
   )
 }
 
 // ── tờ tuần ─────────────────────────────────────────────────────────────────
-function ToTuan({ to, onTop, onMo }: { to: MttTo; onTop: () => void; onMo?: (d: DichMoMTT) => void }) {
+// tongKet = tờ tổng kết tuần đã chốt: không có "Sắp tới", không có dòng "tính vào tuần sau" / "đang xếp hàng", ghi mốc chốt
+function ToTuan({ to, onTop, onMo, tongKet }: { to: MttTo; onTop: () => void; onMo?: (d: DichMoMTT) => void; tongKet?: boolean }) {
   const [mo, setMoS] = useState<string | null>(NHO.mo)
   const setMo = (x: string | null) => { NHO.mo = x; setMoS(x) }
   const p1 = to.nhom.filter((n) => n.phan === 1)
   const p2 = to.nhom.filter((n) => n.phan === 2)
   const daLam = to.viec.filter((v) => v.tt !== 'sap_toi')
   const sapToi = to.viec.filter((v) => v.tt === 'sap_toi')
+  const khongNhom = !!tongKet && to.nhom.length === 0   // môn chưa có nhóm bài: tờ tổng kết chỉ có hoạt động + điểm
   return (
     <>
-      <div className="grid gap-3 md:grid-cols-[1.5fr_1fr_1fr]">
-        <TheHS className="p-4">
+      <div className={khongNhom ? 'grid gap-3' : 'grid gap-3 md:grid-cols-[1.5fr_1fr_1fr]'}>
+        {!khongNhom && <TheHS className="p-4">
           <div className="flex items-baseline gap-2">
-            <span className="flex-1 text-[13px] font-bold uppercase tracking-wide" style={{ color: MAU.muted }}>Tiến độ mục tiêu tuần</span>
+            <span className="flex-1 text-[13px] font-bold uppercase tracking-wide" style={{ color: MAU.muted }}>{tongKet ? 'Tiến độ tuần' : 'Tiến độ mục tiêu tuần'}</span>
             {to.tien_do_d != null && <span className="text-[13px] font-bold" style={{ color: to.tien_do_d > 0 ? MAU.dung : to.tien_do_d < 0 ? MAU.sai : MAU.muted }}>
               {to.tien_do_d > 0 ? '▲' : to.tien_do_d < 0 ? '▼' : '='} {Math.abs(to.tien_do_d)} so với đầu tuần</span>}
           </div>
@@ -119,17 +159,18 @@ function ToTuan({ to, onTop, onMo }: { to: MttTo; onTop: () => void; onMo?: (d: 
             <span className="w-[84px] text-[32px] font-extrabold leading-none" style={{ ...HEAD, color: MAU.ink }}>{to.tien_do == null ? '—' : `${Math.round(to.tien_do)}%`}</span>
             <ThanhTong p={to.tien_do} dau={to.tien_do_dau} />
           </div>
-          {to.tien_do == null && <p className="mt-1 text-[12.5px]" style={{ color: MAU.muted }}>Có số sau lần đo đầu tiên của tuần.</p>}
-        </TheHS>
+          {to.tien_do == null && <p className="mt-1 text-[12.5px]" style={{ color: MAU.muted }}>{tongKet ? 'Tuần này không có nhóm bài nào được đo.' : 'Có số sau lần đo đầu tiên của tuần.'}</p>}
+          {tongKet && to.nhom_tong != null && to.nhom_tong > 0 && <p className="mt-1 text-[12.5px]" style={{ color: MAU.muted }}>{to.nhom_dat ?? 0}/{to.nhom_tong} nhóm bài đạt mục tiêu tuần</p>}
+        </TheHS>}
         <TheHS className="p-4">
           <span className="text-[13px] font-bold uppercase tracking-wide" style={{ color: MAU.muted }}>Việc của con</span>
           <div className="mt-1 flex items-baseline gap-1.5">
             <span className="text-[32px] font-extrabold leading-none" style={{ ...HEAD, color: MAU.ink }}>{to.viec_xong}</span>
             <span className="text-[16px]" style={{ color: MAU.muted }}>/ {to.viec_tong} việc đã làm</span>
           </div>
-          <p className="mt-1 text-[12.5px]" style={{ color: MAU.muted }}>Còn {sapToi.length} việc sắp tới · tự luyện không tính vào đây</p>
+          <p className="mt-1 text-[12.5px]" style={{ color: MAU.muted }}>{tongKet ? 'Tự luyện không tính vào đây' : `Còn ${sapToi.length} việc sắp tới · tự luyện không tính vào đây`}</p>
         </TheHS>
-        <TheHS className="p-4" onClick={onTop}>
+        {!khongNhom && <TheHS className="p-4" onClick={onTop}>
           <span className="text-[13px] font-bold uppercase tracking-wide" style={{ color: MAU.muted }}>Xếp hạng tiến độ</span>
           <div className="mt-1 flex items-baseline gap-2">
             <span className="text-[32px] font-extrabold leading-none" style={{ ...HEAD, color: MAU.acc }}>{to.hang ? `#${to.hang}` : '—'}</span>
@@ -137,14 +178,14 @@ function ToTuan({ to, onTop, onMo }: { to: MttTo; onTop: () => void; onMo?: (d: 
             <span className="ml-auto text-[18px]" style={{ color: MAU.muted }}>›</span>
           </div>
           <p className="mt-1 text-[12.5px]" style={{ color: MAU.muted }}>{to.so_hs ? `Trên ${to.so_hs} bạn · ` : ''}toàn trung tâm, mọi khối · bấm xem top 20</p>
-        </TheHS>
+        </TheHS>}
       </div>
 
-      <div className="grid items-start gap-4 lg:grid-cols-[1.45fr_1fr]">
-        <div className="flex flex-col gap-3">
+      <div className={khongNhom ? 'grid items-start gap-4' : 'grid items-start gap-4 lg:grid-cols-[1.45fr_1fr]'}>
+        {!khongNhom && <div className="flex flex-col gap-3">
           <Phan ten="Trên lớp" phu={`${p1.length} nhóm bài`} rong="Tuần này chưa có bài trên lớp.">
             {p1.map((n) => <DongNhom key={n.ma} n={n} mo={mo === n.ma} onBam={() => setMo(mo === n.ma ? null : n.ma)} onMo={onMo} mon={to.mon} />)}
-            {to.sap_hoc && (
+            {to.sap_hoc && !tongKet && (
               <p className="px-1 text-[13px]" style={{ color: MAU.muted }}>
                 Bài {thuNgay(to.sap_hoc.ngay)}{to.sap_hoc.nhom.length ? ` (${to.sap_hoc.nhom.join(' · ')})` : ''}: tính vào mục tiêu tuần sau — bài về nhà được chấm trước buổi học kế tiếp.
               </p>
@@ -154,22 +195,22 @@ function ToTuan({ to, onTop, onMo }: { to: MttTo; onTop: () => void; onMo?: (d: 
             {p2.map((n) => <DongNhom key={n.ma} n={n} mo={mo === n.ma} onBam={() => setMo(mo === n.ma ? null : n.ma)} onMo={onMo} mon={to.mon}
               kiemTra={to.viec.filter((v) => v.loai === 'sau_gio' || v.loai === 'bo_tro')} />)}
           </Phan>
-          {to.xep_hang_cho.length > 0 && (
+          {to.xep_hang_cho.length > 0 && !tongKet && (
             <TheHS className="px-4 py-3">
               <p className="text-[14px] font-bold" style={{ color: MAU.ink }}>Đang xếp hàng: {to.xep_hang_cho.length} nhóm</p>
               <p className="mt-0.5 text-[13px]" style={{ color: MAU.muted }}>{to.xep_hang_cho.map((x) => x.ten).join(' · ')} — vào kế hoạch các tuần sau.</p>
             </TheHS>
           )}
-        </div>
+        </div>}
 
         <TheHS className="p-4">
           <div className="flex items-baseline gap-2">
-            <span className="flex-1 text-[17px] font-bold" style={{ ...HEAD, color: MAU.ink }}>Hoạt động tuần này</span>
+            <span className="flex-1 text-[17px] font-bold" style={{ ...HEAD, color: MAU.ink }}>{tongKet ? 'Hoạt động trong tuần' : 'Hoạt động tuần này'}</span>
             <span className="text-[13px]" style={{ color: MAU.muted }}>{to.viec_xong}/{to.viec_tong} đã làm</span>
           </div>
-          {to.viec.length === 0 && <p className="mt-2 text-[14px]" style={{ color: MAU.muted }}>Tuần này chưa có việc nào.</p>}
+          {to.viec.length === 0 && <p className="mt-2 text-[14px]" style={{ color: MAU.muted }}>{tongKet ? 'Tuần này không có việc nào.' : 'Tuần này chưa có việc nào.'}</p>}
           {daLam.length > 0 && <><NhomHS>Đã làm</NhomHS><div className="mt-1 flex flex-col gap-1.5">{daLam.map((v) => <DongViec key={v.loai + v.buoi_id} v={v} hsId={to.hs.id} mon={to.mon} />)}</div></>}
-          {sapToi.length > 0 && <><NhomHS>Sắp tới</NhomHS><div className="mt-1 flex flex-col gap-1.5">{sapToi.map((v) => <DongViec key={v.loai + v.buoi_id} v={v} hsId={to.hs.id} mon={to.mon} />)}</div></>}
+          {sapToi.length > 0 && <><NhomHS>{tongKet ? 'Chưa tới hạn lúc chốt' : 'Sắp tới'}</NhomHS><div className="mt-1 flex flex-col gap-1.5">{sapToi.map((v) => <DongViec key={v.loai + v.buoi_id} v={v} hsId={to.hs.id} mon={to.mon} />)}</div></>}
           <NhomHS>Tự luyện trên app · không bắt buộc</NhomHS>
           <div className="mt-1 flex items-center gap-3 px-3 py-2" style={{ background: MAU.surface2, borderRadius: 'var(--sk-radius)' }}>
             <span className="flex h-7 w-7 shrink-0 items-center justify-center text-[14px] font-bold" style={{ borderRadius: 'var(--sk-radius-pill)', background: MAU.surface, color: MAU.muted }}>•</span>
@@ -179,7 +220,8 @@ function ToTuan({ to, onTop, onMo }: { to: MttTo; onTop: () => void; onMo?: (d: 
             </span>
             {to.tu_luyen.pct != null && <span className="text-[14px] font-bold" style={{ color: MAU.ink }}>đúng {to.tu_luyen.pct}%</span>}
           </div>
-          {to.so_tinh_at && <p className="mt-3 text-[11.5px]" style={{ color: MAU.muted }}>Số cập nhật lúc {gioPhut(to.so_tinh_at)}</p>}
+          {tongKet ? <p className="mt-3 text-[11.5px]" style={{ color: MAU.muted }}>Chốt 00:00 {thuNgay(congNgay(to.tuan, 7))} · không sửa sau khi chốt</p>
+            : to.so_tinh_at && <p className="mt-3 text-[11.5px]" style={{ color: MAU.muted }}>Số cập nhật lúc {gioPhut(to.so_tinh_at)}</p>}
         </TheHS>
       </div>
     </>
@@ -364,9 +406,9 @@ function DongViec({ v, hsId, mon }: { v: MttViec; hsId: string; mon: string }) {
 }
 
 // ── top 20 toàn trung tâm ───────────────────────────────────────────────────
-function BangTop({ mon, toi, onDong }: { mon: string; toi: MttTo | null; onDong: () => void }) {
+function BangTop({ mon, toi, tuan, onDong }: { mon: string; toi: MttTo | null; tuan?: string; onDong: () => void }) {
   const [top, setTop] = useState<MttTop | null | undefined>(undefined)
-  useEffect(() => { let a = true; mttTop(mon).then((t) => a && setTop(t)).catch(() => a && setTop(null)); return () => { a = false } }, [mon])
+  useEffect(() => { let a = true; mttTop(mon, tuan).then((t) => a && setTop(t)).catch(() => a && setTop(null)); return () => { a = false } }, [mon, tuan])
   const ds = top?.ds ?? []
   const trongTop = !!toi?.hang && toi.hang <= 20
   return (
@@ -374,7 +416,7 @@ function BangTop({ mon, toi, onDong }: { mon: string; toi: MttTo | null; onDong:
       <div className="max-h-[90dvh] w-full max-w-[680px] overflow-y-auto p-5" style={THE} onClick={(e) => e.stopPropagation()}>
         <div className="flex items-start gap-3">
           <div className="flex-1">
-            <p className="text-[19px] font-bold" style={{ ...HEAD, color: MAU.ink }}>Top 20 tiến độ tuần · toàn trung tâm</p>
+            <p className="text-[19px] font-bold" style={{ ...HEAD, color: MAU.ink }}>Top 20 tiến độ tuần{tuan ? ` ${ngayNgan(tuan)}` : ''} · toàn trung tâm</p>
             <p className="text-[12.5px]" style={{ color: MAU.muted }}>Môn {mon} · mọi khối · xếp theo tiến độ tới mục tiêu của từng bạn</p>
           </div>
           <NutHS phu onClick={onDong} className="!h-10 !px-3 !text-[14px]">Đóng</NutHS>

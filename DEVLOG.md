@@ -83506,3 +83506,30 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Giới hạn:** ghi.mjs giữ MỘT `anh_dap_an`/câu ⇒ hình giải ý b, c… chưa lên ERP (kho lẫn Hình–Luyện — `hinh_y.anh_loi_giai` đang nhận hình ý a cho mọi ý; `gan_hinh.mjs --bang hly` chỉ gắn `anh_de`). Cần công cụ gắn hình lời giải theo ý — chưa làm.
 - **Hình–Luyện:** `nhap_tu_de_thi.mjs` không tách được lời giải khuôn Bước (nhãn `a)` đứng một mình, mốc cần chữ sau `a)`) ⇒ 18 bài "lời giải 0 đoạn". Sửa: nối nhãn ý đứng riêng với dòng kế trước khi tách (chỉ phần Trình bày). Ghi `--khoi 9 --loc 'Từ Liêm 2|Tây Mỗ' --ghi` ⇒ 32 bài / 72 ý. **Sai:** mẫu `Tây Mỗ` khớp cả "Đề kiểm tra giữa học kì 2 … THCS Tây Mỗ 3" ⇒ nhập thêm HLB01571 (HHC019953) ngoài phạm vi — để nguyên (trạng thái tạm), báo Thùy. Lần sau lọc bằng tên đủ.
 - Gắn mô hình (đọc đề từng bài): hai tiếp tuyến 10 bài (HLB01567·68·70·73·74·78·80·91·94·96), ba tiếp tuyến có đường kính 1 (HLB01592); bài một tiếp tuyến / chứng minh tiếp tuyến để trống.
+
+## 08/12 (chiều) — Tổng kết tuần TỰ ĐỘNG: ĐÃ BUILD (Thùy "làm đi") — mig 202612081628 + 202612081631 ĐÃ ÁP
+
+**Làm:**
+- **ERP DB** (áp bằng `migrate.mjs --only`, sổ còn file treo của phiên khác — không đụng):
+  - `202612081628_tong_ket_tuan_tu_dong`: `_mtt_tinh` gọi tại / sau mốc đóng tuần ⇒ bỏ bản khoá kế hoạch, tính theo thực tế, payload thêm `tong_ket` · `nhom_dat` · `nhom_tong` (tờ trong tuần không đổi) · `_mtt_chot_so(tuần, giây)` chốt HAI BƯỚC (tính từng tờ tại mốc vào tờ đệm kèm dấu `tk_at` → môn nào tính đủ thì xếp hạng trên mọi em rồi ghi `mtt_chot` + `mtt_top` một lượt; sổ bất biến nên hạng phải có trước khi ghi) · `_mtt_lam_moi` gọi lượt chốt mới cho tuần vừa đóng, CHỈ từ tuần 07/12 · `_mtt_tk_tom` tóm tắt một dòng sổ · `fn_mtt_cua_toi` kèm `tk_truoc`.
+  - `202612081631_tong_ket_tuan_kem_to_khi_chua_cong_bo`: lớp chưa công bố tờ tuần này ⇒ `fn_mtt_cua_toi` trả luôn `tk_to` (cả tờ tổng kết tuần trước) trong cùng lượt gọi.
+- **App HS** `MucTieuTuanHS.tsx` + `src/lib/mucTieuTuan.ts`: lớp chưa công bố ⇒ màn hiện "Tổng kết tuần trước"; lớp đã công bố ⇒ thêm dòng dẫn "Tổng kết tuần trước (…) ›" bấm mới gọi tờ; tờ tổng kết không có "Sắp tới" / "tính vào tuần sau" / "đang xếp hàng", ghi "Chốt 00:00 T2 dd/mm · không sửa sau khi chốt"; Top 20 theo tuần; môn chưa có nhóm bài ⇒ chỉ ô Việc của con + Hoạt động.
+- **App PH** (repo `bkdemy-ph-app`, commit riêng): `getMucTieuTuan` kèm `tk` đọc `muc_tieu_tuan_chot_view` tuần trước · `getMttTop` nhận tuần · `MucTieuTuanScreen` chế độ tổng kết · ô trang chủ hiện "Tổng kết tuần trước" thay "Thầy cô đang soạn…", lớp đã công bố có dòng dẫn · trang `/xem-mtt` nhận tờ đã chốt thì hiện dạng tổng kết. DB app PH không cần migration (policy đọc `mtt_chot` của `fdw_bkdemy_web` vốn mở).
+- **ERP màn** `MucTieuTuanTab.tsx`: tờ của tuần đã chốt ghi "Tổng kết · sổ đã chốt" thay "Nháp"; chú thích tuần đã qua viết lại theo luật mới.
+- Spec: `spec-van-hanh-tuan.md` §4.0 (đã build + còn lại) · `spec-app-ph.md` §5 · `CLAUDE.md`.
+
+**Thử (đều trong giao dịch rollback, trước 17 h):**
+- Tờ trong tuần (`p_den` trống): giống hệt bản cũ, chỉ thêm 3 khoá mới.
+- Tại mốc, lớp ĐÃ công bố: 9A2 tiến độ 33,3 (3 nhóm theo bản khoá) → 62,5 (8 nhóm thật); 7S1, 6A1 không đổi.
+- Chốt thử tuần 30/11 ngân sách 10 s: tính 114 tờ, ghi sổ 75 dòng (KHTN 56 + Tiếng Anh 19), `mtt_top` cập nhật. Xếp hạng thử trên tờ Toán: 352 tờ đủ điều kiện, 309 có hạng (1–309). 110–240 ms / tờ.
+- `_mtt_lam_moi(3)` hôm nay KHÔNG chốt gì (đúng: tuần đầu tự chốt là tuần 07/12, 00:00 thứ Hai 14/12).
+- `fn_mtt_cua_toi` như một HS thật: 54 ms, trả `chua_chot` + `tk_truoc` + `tk_to`.
+- Màn: app HS xem bằng trang thử dữ liệu mẫu 3 ca (chưa công bố · đã công bố → bấm dòng dẫn · chưa có sổ), 1 RPC khi mở, không lỗi console. App PH: tờ tổng kết qua `/xem-mtt` chạy local với tờ mẫu (có nhóm · không nhóm). **Ô trang chủ app PH CHƯA xem được bằng dữ liệu thật** (sổ tuần 30/11 chưa có dòng nào) — mới qua kiểm kiểu.
+
+**Sai / lệch còn để:**
+- Số lần đo ở chế độ tổng kết đang là 2 lần / buổi lớp đã học + ca bổ trợ, chưa trừ buổi không có ET / không giao BTVN (luật 3 của §4.0) — ghi nợ ở spec.
+- `check:kien-truc` còn ✗ 2 mục KHÔNG do phiên này: môn gõ cứng +8 (`src/_xem_bt.tsx`, file chưa commit của phiên khác) · hàm nội bộ client gọi được +1 (4 hàm `_mtt_*` phiên này đụng đều `authenticated = false`). `check:style-hs` RỚT ở `CaBoTroHS` · `HocSinhApp` · `OnThiHS` — không phải file phiên này sửa.
+- `schema.md` commit lần này kèm cả thay đổi DB của phiên khác (mig `202612081622`: `dang_bai_id_2`, `fn_de_thi_duyet_*`) vì là bản chiếu DB live.
+- Hai mục DEVLOG trước của phiên này ghi "(tối)" — thực tế là chiều.
+
+**Chưa làm, chờ Thùy:** chốt bù tuần 30/11 (`select public._mtt_chot_so('2026-11-30', 20)` lặp tới `con` = 0, ngoài 17–22 h; không chốt bù thì app có tổng kết lần đầu sáng 14/12) · tin đẩy sáng thứ Hai. Trang thử `xem-thu-mtt.html` + `src/_xem_mtt.tsx` để lại, không commit.

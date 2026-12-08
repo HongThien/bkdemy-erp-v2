@@ -37,8 +37,17 @@ export type MttTo = {
   viec: MttViec[]; viec_tong: number; viec_xong: number; viec_den_han: number
   tu_luyen: { so_cau: number; so_luot: number; pct: number | null; nhom: string[] }
   tinh_at: string; hang?: number | null; hang_truoc?: number | null; hang_doi?: number | null; so_hs?: number | null; so_tinh_at?: string | null; da_chot_so?: boolean
+  tong_ket?: boolean          // tờ tính tại mốc đóng tuần = TỔNG KẾT tuần (theo thực tế, không theo bản khoá kế hoạch) — mig 202612081628
+  nhom_dat?: number; nhom_tong?: number   // số nhóm đạt mục tiêu tuần / mọi nhóm trên tờ — DB đếm sẵn
+  tk_truoc?: MttTkTom | null  // tóm tắt tổng kết TUẦN TRƯỚC (chỉ khi đọc tuần đang chạy)
 }
-export type MttChuaChot = { chua_chot: true; tuan: string; mon: string; kiem_tra?: MttKiemTra[] }
+// Tổng kết tuần tự động (Thùy 08/12, spec-van-hanh-tuan §4.0): 00:00 thứ Hai máy chốt sổ cho mọi em, không cần lớp công bố.
+export type MttTkTom = {
+  tuan: string; den_ngay: string; tien_do: number | null; tien_do_d: number | null; viec_xong: number; viec_tong: number
+  hang: number | null; so_hs: number | null; nhom_dat: number; nhom_tong: number; chot_at: string
+}
+// lớp chưa công bố tuần mới: kèm tóm tắt (tk_truoc) + TỜ tổng kết tuần trước (tk_to) nếu tuần trước đã có sổ
+export type MttChuaChot = { chua_chot: true; tuan: string; mon: string; kiem_tra?: MttKiemTra[]; tk_truoc?: MttTkTom | null; tk_to?: MttTo | null }
 export type MttKetQua = MttTo | MttChuaChot | null
 export const laChuaChot = (x: MttKetQua): x is MttChuaChot => !!x && 'chua_chot' in x
 

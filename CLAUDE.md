@@ -394,7 +394,7 @@
 - **⭐ `spec-van-hanh-tuan.md` — ĐỌC BẮT BUỘC trước khi build/sửa BẤT KỲ việc chạy theo nhịp TUẦN** (Thùy gộp 16/11 "ghi chung vào 1 spec — Vận hành hàng tuần";
   luật vận hành tuần MỚI chỉ ghi ở đây): §1 nhịp tuần (T6 họp điền Giáo trình tuần → trưởng bộ môn duyệt · CN 24:00 máy chụp sổ · chiều T2 chốt bổ trợ + công bố
   mục tiêu tuần + nộp Báo cáo tuần · T2–T3 duyệt báo cáo, chiếu TV) · §2 luật chung (nhãn môn, phạm vi, sổ bất biến, việc tồn = invariant, tên "Giáo trình <lớp>" +
-  thẻ nhánh, 1 giáo trình = 1 lớp) · **§4.0 Tổng kết tuần TỰ ĐỘNG (Thùy 08/12, chưa build): 00:00 thứ Hai máy chốt sổ kết quả tuần cho MỌI em theo thực tế, tự lên app HS + PH, không phụ thuộc nút Công bố** · §3 **Giáo trình tuần** (ca TKB ⇄ buổi builder 1-1, khung chỉ ở builder, buổi kế tiếp theo giáo trình người chọn — hệ KHÔNG
+  thẻ nhánh, 1 giáo trình = 1 lớp) · **§4.0 Tổng kết tuần TỰ ĐỘNG (Thùy 08/12, đã build — mig `202612081628` + `202612081631`, áp từ tuần 07/12): 00:00 thứ Hai máy chốt sổ kết quả tuần cho MỌI em theo thực tế, tự lên app HS + PH, không phụ thuộc nút Công bố** · §3 **Giáo trình tuần** (ca TKB ⇄ buổi builder 1-1, khung chỉ ở builder, buổi kế tiếp theo giáo trình người chọn — hệ KHÔNG
   đoán Đại/Hình cho ca, trigger theo ngày dạy) · §4 Mục tiêu tuần (luật nghiệp vụ) · §5 **Báo cáo tuần** (gộp trọn) · §8 việc chờ Thùy (hạn H1/H2…).
 - **`spec-muc-tieu-tuan.md` — ĐÃ GỘP HẲN vào `spec-van-hanh-tuan.md` 17/11, file cũ ở `_luu-tru/`** (luật Mục tiêu tuần: §4.1–§4.6 · kỹ thuật: §4.7, nhãn "(cũ §x)" = số mục file cũ).
 
