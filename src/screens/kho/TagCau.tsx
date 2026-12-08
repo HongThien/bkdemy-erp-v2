@@ -83,8 +83,9 @@ function HopGhiChu({ loai, ma, tren, onGui, onHuy }: { loai: LoaiLamLai; ma: str
 }
 
 /** Nút gắn tag trên thẻ câu — chỉ khi `duoc_sua`. ⭐ chỉ ở câu gốc (bản sao hưởng theo); 🔁 / 🖼 ở mọi câu (`lamLai` = kho có 2 nút này). */
-export function NutTagCau({ d, ma, laGoc = true, lamLai = true, api, onLoi, onTb, onChuyen }: {
+export function NutTagCau({ d, ma, laGoc = true, lamLai = true, veLai = true, api, onLoi, onTb, onChuyen }: {
   d: DauTag | undefined; ma: string; laGoc?: boolean; lamLai?: boolean; api: TagCauApi; onLoi: (s: string) => void; onTb: (s: string) => void
+  veLai?: boolean          // false = câu không có hình ⇒ ẩn 🖼 (màn đề ở Kho đề thi)
   onChuyen?: () => void   // ⇄ Chuyển kho (§17.4) — chỉ truyền ở đơn vị chuyển được (câu gốc / đầu thẻ bài Hình)
 }) {
   const [mo, setMo] = useState<LoaiLamLai | null>(null)
@@ -103,7 +104,7 @@ export function NutTagCau({ d, ma, laGoc = true, lamLai = true, api, onLoi, onTb
         title={d.standard ? 'Gỡ Standard' : d.loi ? `Chưa gắn được: ${d.loi}` : 'Gắn Standard — câu rất hay, dùng trước (cả họ gốc–bản sao)'}
         onClick={() => void chay(() => api.standard(d.kho, [ma], !d.standard), d.standard ? `Đã gỡ ⭐ Standard ở ${ma}` : `Đã gắn ⭐ Standard cho ${ma} (kèm bản sao)`)}
         className={`${nut} border-yellow-300 text-yellow-800 hover:bg-yellow-50 ${d.standard ? 'bg-yellow-50 font-bold' : 'bg-white'}`}>{d.standard ? '⭐ Standard' : '☆ Standard'}</button>}
-      {lamLai && d.giai_lai && (['giai_lai', 've_lai'] as const).map((l) => (
+      {lamLai && d.giai_lai && (['giai_lai', 've_lai'] as const).filter((l) => l !== 've_lai' || veLai || !!d.ve_lai?.cho.length).map((l) => (
         <span key={l} className="relative">
           <button type="button" disabled={dang || cho(l)} title={cho(l) ? 'Đang chờ Claude — gỡ ở hộp bên dưới' : l === 'giai_lai' ? 'Nhờ Claude giải lại toàn bộ lời giải' : 'Nhờ Claude vẽ lại hình bằng code'}
             onClick={(e) => { e.stopPropagation(); setMo(mo === l ? null : l) }}

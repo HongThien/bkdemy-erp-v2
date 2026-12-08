@@ -321,6 +321,26 @@ export async function ganDangMoi(deId: string, maCau: string, id: string): Promi
   if (error) throw error
   return data as Omit<DangMoi, 'ma_cau' | 'kho'>
 }
+// ═══════════ DUYỆT CÂU VÀO KHO NGAY TRÊN MÀN ĐỀ (Thùy 08/12, spec-kho-cau-hoi §18, mig 202612081622) ═══════════
+// Một lượt đọc cho cả đề: 8 cột của DangMoi + đề xuất của Claude (≤ 2 dạng) + câu đang ở kho nào (SUY ở DB) + ai duyệt + người xem có quyền duyệt.
+export type DeXuatDang = { id: string; ten: string; nhom: string; chu_de: string; chac: 'cao' | 'vua'; ly_do: string }
+export type DichDuyet = 'bai_tap' | 'test' | 'lop'
+export type DuyetKho = DangMoi & {
+  co_gan: boolean; dang_nguon: 'ai' | 'nguoi' | null; de_xuat: DeXuatDang[]
+  o_kho: DichDuyet | null; lop_ma: string[]
+  duyet_nguon: string | null; duyet_at: string | null; duyet_boi_ten: string | null; duoc_duyet: boolean
+}
+export async function duyetKhoCuaDe(deId: string): Promise<DuyetKho[]> {
+  const { data, error } = await supabase.rpc('fn_de_thi_duyet_kho', { p_de: deId }).limit(800)   // đề cương dài nhất hiện ~510 câu
+  if (error) throw error
+  return (data ?? []) as DuyetKho[]
+}
+/** Người chọn dạng + kho đích rồi bấm Duyệt ⇒ câu vào thẳng kho đó. Trả trạng thái MỚI của đúng câu đó (vá tại chỗ). */
+export async function duyetVaoKho(deId: string, maCau: string, dang: string, dich: DichDuyet, vai?: 'giang' | 'luyen'): Promise<DuyetKho> {
+  const { data, error } = await supabase.rpc('fn_de_thi_duyet_vao_kho', { p_de: deId, p_ma_cau: maCau, p_dang: dang, p_dich: dich, p_vai: dich === 'lop' ? vai ?? null : null })
+  if (error) throw error
+  return data as DuyetKho
+}
 // Thêm 1 câu ĐÃ CÓ trong kho vào cuối một phần của đề. Câu thuộc kho khác nhánh mặc định của đề ⇒ ghi nhánh của câu vào
 // cau_hinh.nhanhByCau (khoá tự nhiên ma_cau) để mọi chỗ resolve (`_de_thi_kho`) tìm đúng bảng.
 export async function themCauVaoPhan(deId: string, phanId: string, maCau: string, kho: Kho): Promise<void> {

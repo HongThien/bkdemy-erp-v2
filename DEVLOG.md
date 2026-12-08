@@ -83533,3 +83533,25 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Hai mục DEVLOG trước của phiên này ghi "(tối)" — thực tế là chiều.
 
 **Chưa làm, chờ Thùy:** chốt bù tuần 30/11 (`select public._mtt_chot_so('2026-11-30', 20)` lặp tới `con` = 0, ngoài 17–22 h; không chốt bù thì app có tổng kết lần đầu sáng 14/12) · tin đẩy sáng thứ Hai. Trang thử `xem-thu-mtt.html` + `src/_xem_mtt.tsx` để lại, không commit.
+
+### 08/12 (chiều) — Duyệt câu vào kho ngay trên màn đề: build D1 + D2 · 120 đề thi cuối kì về chưa duyệt
+
+**Lệnh (Thùy):** "OK rồi build đi. Và đưa trạng thái của mọi đề thi cuối kì thành chưa duyệt để nhân sự duyệt lại từ đầu. Những câu đã được duyệt vào kho thì vẫn hiển thị như trong mockup và nhân sự có thể duyệt lại / sửa những câu đó nếu cần."
+
+**Làm:**
+- **DB (mig `202612081622_de_thi_duyet_vao_kho`, áp bằng `migrate --only`):** cột ứng viên thứ hai `dang_bai_id_2` + `ly_do_2` ở 5 bảng `*_bdm_de_xuat` · index `dai_cau_lop_nguon_idx` · `fn_de_thi_duyet_kho(p_de, p_ma_cau?)` (đọc — 8 cột đầu = `fn_de_thi_dang_moi`, thêm đề xuất ≤ 2, câu đang ở kho nào (suy), ai duyệt, quyền người xem) · `fn_de_thi_duyet_vao_kho(p_de, p_ma_cau, p_dang, p_dich, p_vai?)` (ghi — chỉ gọi lại lõi `fn_kho_duyet_cau` · `fn_de_thi_gan_dang_moi` · `fn_kho_test_gan` · `fn_dai_lop_chep_tu_kho`, trả dòng mới của đúng câu đó).
+- **Màn:** `src/screens/tailieu/DuyetVaoKho.tsx` (mới, `BangDuyetKho`) + `KhoDeThi.tsx` (thẻ câu hai nửa, bộ đếm "Đã vào kho n / tổng", lọc "Chỉ câu chưa vào kho", công tắc "Hiện mọi lời giải", dòng 🖨 gập sau nút, hết khung 980px, biểu tượng kho ở cây trái) + `src/lib/dethi.ts` (`duyetKhoCuaDe`, `duyetVaoKho`) + `TagCau.tsx` (`NutTagCau` thêm `veLai`). Màn đề gọi `fn_de_thi_duyet_kho` THAY `fn_de_thi_dang_moi` (vẫn một lượt); sổ tay giữ hàm cũ.
+- **120 đề thi Toán cuối kì I về chưa duyệt:** `update tai_lieu set duyet_at = null, duyet_boi = null` cho đề `loai = 'de_thi'`, kì `ck1` / `ck2`, đang có `duyet_at`. Thử trong giao dịch trước; trigger ghi 120 dòng `tai_lieu_duyet_log`; bản lưu `reports/de-thi-cuoi-ki-bo-duyet-2026-12-08.json`. Không đụng câu.
+
+**Quyết định (CTO, ghi ở spec §18.4b):** đợt này chỉ câu Đại + Hình giải tích (Hình–Học chờ D4) · ⭐ / 🔁 / 🖼 không nằm trong hàm duyệt mà dùng lại module `TagCau` · "Dạng khác…" không ghi ngay, chỉ thành lựa chọn của bảng · Trên lớp cho câu đã ở Kho bài tập = chép thêm, không gỡ gán dạng · chọn Bài tập cho câu có dấu Test ⇒ bỏ dấu Test · ô xanh có một nút "✎ Duyệt lại" thay ba nút của bản thiết kế.
+
+**Sai / sửa trong lúc làm:**
+- Hàm đọc lần đầu 1.404 ms trên đề 508 câu vì quyền người xem bị tính lại theo từng câu ⇒ `with de as materialized` ⇒ 429 ms (hàm cũ 389 ms).
+- Tờ xem trước ban đầu dùng phông có chân như mockup: câu nhập từ PDF có dấu tổ hợp hiện lệch ("số´", "bă`ng") ⇒ bỏ, dùng phông của app.
+- Đặt tên tham số nhãn trùng `dau` (đã là "câu đầu phần") ⇒ đổi `dauTag`.
+- Dòng 2 của bảng rớt nút 🔁 ở màn 1600px ⇒ thu đệm nút, lưới 52 / 48.
+- Trước khi bỏ duyệt đề: dò thấy mục Ôn thi của app HS chỉ hiện đề đã duyệt (`fn_hs_on_thi_*`) — đo: app HS đang mở kì `gk1`, 120 đề `ck1` chỉ có 1 lượt thi thử từ 19/10 ⇒ hiện không ảnh hưởng học sinh; khi mở kì cuối kì I cho HS thì chỉ đề đã duyệt lại mới hiện.
+
+**Kiểm:** hàm ghi thử đủ ca trong giao dịch rồi huỷ (xem spec §18.4b) · trên app (Edge không giao diện, đăng nhập bằng nút DEV Admin): đề cuối kì 1 Toán 11 hiện "Đã vào kho 6 / 21", ô xanh ở câu đã vào kho, bảng hai dòng ở câu chưa vào, chọn kho ⇒ nút Duyệt sáng, "Dạng khác…" ⇒ thêm lựa chọn "bạn chọn", công tắc lời giải chạy; gọi hàm ghi qua REST thiếu vai ⇒ DB từ chối đúng câu chữ (không ghi gì). **Chưa bấm ✓ Duyệt thật trên app.** `tsc` sạch ngoài lỗi cũ `src/lib/pdfRender.ts`. `check:kien-truc` còn ✗ 2 mục KHÔNG do phiên này (môn gõ cứng +8 · hàm nội bộ client gọi được +1), như mục DEVLOG trước.
+
+**Chưa làm:** D3 (dây chuyền ngừng tự duyệt + trạm soạn ghi 2 ứng viên + sửa luật Phần A / C `spec-giai-bai`) · D4 (Hình–Học, bảng cho cả bài nhiều ý) · D5 (đếm ở danh sách đề) · 4 câu chờ Thùy ở spec §18.5.
