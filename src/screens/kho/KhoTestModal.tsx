@@ -99,7 +99,7 @@ export default function KhoTestModal({ loai, id, ten, onDong }: { loai: NutTest;
         )}
       </div>
       {ck && kq && (
-        <HopChuyenKho lo={[{ kho: kq.kho, ma: [ck] }]} nhan={ck} tu="test" coLop={kq.kho === 'dai' || kq.kho === 'hinh_hoc'} onDong={() => setCk(null)}
+        <HopChuyenKho lo={[{ kho: kq.kho, ma: [ck] }]} nhan={ck} tu="test" coLop={kq.kho === 'dai' || kq.kho === 'hgt' || kq.kho === 'hinh_hoc'} onDong={() => setCk(null)}
           onXong={(r, dich) => { if (r.ok.length) { setDoi(true); baoTb(`Đã chuyển ${ck} sang ${dich === 'lop' ? 'Kho trên lớp' : 'Kho bài tập'}`); void tai() } }} />
       )}
       {them && kq && (

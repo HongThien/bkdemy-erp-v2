@@ -1767,7 +1767,7 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
       </div>
       {hop && <HopGanNhan neo={hop.neo} ds={NL.ds} cua={hop.ma.map(nhanCua)} onDat={(n, bat) => datNhan(hop.ma, n, bat)} onTao={NL.tao} onDong={() => setHop(null)} />}
       {quanLy && <QuanLyNhan kho="hinh_hoc" onDong={() => setQuanLy(false)} onDoi={() => void NL.tai()} />}
-      {ck && <HopChuyenKho lo={ck.lo} nhan={ck.nhan} tu={ck.tu} coLop={ck.lo.every((x) => x.kho === 'dai' || x.kho === 'hinh_hoc')} onXong={sauChuyen} onDong={() => setCk(null)} />}
+      {ck && <HopChuyenKho lo={ck.lo} nhan={ck.nhan} tu={ck.tu} coLop={ck.lo.every((x) => x.kho === 'dai' || x.kho === 'hgt' || x.kho === 'hinh_hoc')} onXong={sauChuyen} onDong={() => setCk(null)} />}
       {suaY && <SuaYModal r={suaY} onClose={() => setSuaY(null)}
         onXong={() => { setSuaY(null); setTb(`Đã lưu ý ${suaY.nhan_y} (${suaY.ma_cau})`); setTimeout(() => setTb(null), 2500); tai(0); onDaDoi() }} />}
       {sua && <div onClick={(e) => e.stopPropagation()}>{sua.cau.loai_cau === 'dung_sai'
