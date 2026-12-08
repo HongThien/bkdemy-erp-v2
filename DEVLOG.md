@@ -83476,3 +83476,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ## 08/12 (chiều) — Mockup duyệt vào kho: thêm 🔁 Giải lại · 🖼 Vẽ lại hình
 - **Thùy hỏi:** "không có nhãn giải lại với vẽ lại hình à" — bản 3 chỉ có ⭐ Standard + nhãn lọc, sót hai tag của §17. **Sửa:** thêm 🔁 Giải lại (mọi câu) và 🖼 Vẽ lại hình (câu có hình) vào dòng 2; nút Duyệt dời về cuối dòng 1 để dòng 2 đủ chỗ; hai nửa 55 / 45.
 - **CTO tự quyết (ghi §18.2):** 🔁 / 🖼 bấm là ghi ngay, không nằm trong gói Duyệt; câu đang chờ vẫn duyệt được vào Bài tập / Test nhưng khoá ô Trên lớp (cùng rào §17.4).
+
+## 08/12 (tối) — Tổng kết tuần: tuần có MT — đã chạy đúng; KHÔNG thêm chi tiết nhóm của bài MT
+- **Thùy hỏi:** tuần có MT hệ đã cập nhật chưa. **Đo tuần 30/11 (tuần kiểm tra tháng, `mtt_luu`):** 333 tờ Toán + 56 tờ KHTN có việc `mt`; có điểm 317 + 55; 0 dòng ET trùng buổi MT; 0 BTVN của buổi MT; 0 nhóm có `ngay_hoc` trùng ngày MT ⇒ luật §3.6b (mig 202611231505 · 1511 · 1535 · 202611241508) chạy đúng. 34 tờ Toán tuần đó không có nhóm nào.
+- **Chỗ tôi nêu:** dòng MT trên app PH không có nút Chi tiết (`viec[].nhom` của MT = null ở 389/389 bài). Thùy lúc đầu "Có, thêm vào", rồi rút: **"theo t ko cần đâu. Nhìn điểm MT và thứ hạng là dc r"**. Chưa sửa gì cho ý đầu.
+- **Ghi:** `spec-van-hanh-tuan.md` §4.0 mục 3 — MT trên tổng kết = một dòng + điểm; thứ hạng MT (lớp · hệ · khối) đã có ở app PH › Kết quả học tập › Test tháng (`ky_thi` `mt_sat_hach` + `diem_thi`), không dựng lại.
