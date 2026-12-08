@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-638 bảng · 43 view · 0 enum · 533 trigger · 2230 function
+638 bảng · 43 view · 0 enum · 533 trigger · 2232 function
 
 ## _app_secrets
 
@@ -13678,6 +13678,8 @@ WITH luot AS (
 - `fn_de_thi_diem_cua_toi(p_bai_test uuid)` → jsonb
 - `fn_de_thi_ds(p_mon text, p_khoi text DEFAULT NULL::text, p_tab text DEFAULT 'cho_duyet'::text, p_tim text DEFAULT NULL::text, p_gioi_han integer DEFAULT 25, p_truoc timestamp with time zone DEFAULT NULL::timestamp with time zone, p_ky text DEFAULT NULL::text, p_nam_hoc text DEFAULT NULL::text)` → TABLE(id uuid, ten text, khoi text, mon text, created_at timestamp with time zone, updated_at timestamp with time zone, duyet_at timestamp with time zone, nguon text, nam integer, co_de_goc boolean, so_cau integer, so_chan integer, so_chua_dang integer, so_canh_bao_nhap integer, so_luot integer, luot_gan_nhat date, ky text, nam_hoc integer)
 - `fn_de_thi_duyet(p_de uuid)` → jsonb
+- `fn_de_thi_duyet_hinh(p_de uuid, p_ma_cau text DEFAULT NULL::text)` → TABLE(ma_cau text, loai_cau text, bai_hoc text, bai_hoc_ten text, bai_cho boolean, de_xuat jsonb, hoc_kho text, lop_ma text[], duyet_nguon text, duyet_at timestamp with time zone, duyet_boi_ten text, luyen jsonb, duoc_duyet boolean)
+- `fn_de_thi_duyet_hinh_vao_kho(p_de uuid, p_ma_cau text, p_loai text, p_dich_id text, p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
 - `fn_de_thi_duyet_kho(p_de uuid, p_ma_cau text DEFAULT NULL::text)` → TABLE(ma_cau text, kho text, he text, loai text, id text, ten text, chu_de_id text, chu_de text, co_gan boolean, dang_nguon text, de_xuat jsonb, o_kho text, lop_ma text[], duyet_nguon text, duyet_at timestamp with time zone, duyet_boi_ten text, duoc_duyet boolean)
 - `fn_de_thi_duyet_vao_kho(p_de uuid, p_ma_cau text, p_dang text, p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
 - `fn_de_thi_gan(p_de uuid, p_lop uuid, p_ngay date, p_loai text)` → uuid

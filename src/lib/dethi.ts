@@ -343,6 +343,35 @@ export async function duyetVaoKho(deId: string, maCau: string, dang: string, dic
   if (error) throw error
   return data as DuyetKho
 }
+// ═══════════ DUYỆT CÂU HÌNH VÀO KHO NGAY TRÊN MÀN ĐỀ (Thùy 08/12 tối, spec-kho-cau-hoi §18.6, mig 202612081808) ═══════════
+// Người duyệt chọn TRƯỚC: Hình học (đích = BÀI HỌC `HH…`, kho Trên lớp · Bài tập · Test) hay Hình luyện (đích = MÔ HÌNH luyện,
+// kho Bài tập · Test — câu được chép sang kho Hình–Luyện nếu chưa có bản luyện). Hai đường độc lập: một câu có thể ở cả hai.
+export type LoaiHinh = 'hoc' | 'luyen'
+export type BanLuyen = {
+  bai_id: string; ma_bai: string; so_y: number; can_tach_tay: boolean; bo_qua: boolean
+  mo_hinh_id: string | null; mo_hinh_ma: string | null; mo_hinh_ten: string | null; da_duyet: boolean
+  o_kho: 'bai_tap' | 'test' | null; duyet_at: string | null; duyet_boi_ten: string | null
+}
+export type DuyetHinh = {
+  ma_cau: string; loai_cau: string | null
+  bai_hoc: string; bai_hoc_ten: string | null; bai_cho: boolean      // bài học câu đang xếp; bai_cho = bài "chưa phân dạng"
+  de_xuat: { id: string; ten: string } | null                        // bài học Claude đề xuất lúc nhập (nếu là bài thật, khác bài đang xếp)
+  hoc_kho: DichDuyet | null; lop_ma: string[]                        // câu Hình–Học đang ở kho nào (SUY ở DB)
+  duyet_nguon: string | null; duyet_at: string | null; duyet_boi_ten: string | null
+  luyen: BanLuyen | null                                             // bản luyện ở kho Hình–Luyện (null = chưa có)
+  duoc_duyet: boolean
+}
+export async function duyetHinhCuaDe(deId: string): Promise<DuyetHinh[]> {
+  const { data, error } = await supabase.rpc('fn_de_thi_duyet_hinh', { p_de: deId }).limit(800)
+  if (error) throw error
+  return (data ?? []) as DuyetHinh[]
+}
+/** Bấm Duyệt câu Hình: `dichId` = mã bài học (Hình học) hoặc id mô hình (Hình luyện). Trả trạng thái MỚI của đúng câu đó. */
+export async function duyetHinhVaoKho(deId: string, maCau: string, loai: LoaiHinh, dichId: string, dich: DichDuyet, vai?: 'giang' | 'luyen'): Promise<DuyetHinh> {
+  const { data, error } = await supabase.rpc('fn_de_thi_duyet_hinh_vao_kho', { p_de: deId, p_ma_cau: maCau, p_loai: loai, p_dich_id: dichId, p_dich: dich, p_vai: dich === 'lop' ? vai ?? null : null })
+  if (error) throw error
+  return data as DuyetHinh
+}
 // Thêm 1 câu ĐÃ CÓ trong kho vào cuối một phần của đề. Câu thuộc kho khác nhánh mặc định của đề ⇒ ghi nhánh của câu vào
 // cau_hinh.nhanhByCau (khoá tự nhiên ma_cau) để mọi chỗ resolve (`_de_thi_kho`) tìm đúng bảng.
 export async function themCauVaoPhan(deId: string, phanId: string, maCau: string, kho: Kho): Promise<void> {
