@@ -163,6 +163,7 @@ Hai luồng song song dùng chung `<kho>_mcq_rule`, `mcq-auto.mjs`, `mcq-sinh.mj
 - **ET / BTVN online và in:** mặc định form của câu không đổi (0 regression tài liệu cũ); GV chọn form `trac_nghiem` thì kéo lựa chọn từ form TN đã duyệt. MT đọc form TN đã duyệt (`MTScreen.tsx`).
 - **Lỗi của HS:** view `v_mcq_loi_hs` (lựa chọn sai ⇒ `lua_chon_rule[dap_an_hs + 1]`) · `fn_mcq_loi_theo_hs(hs, môn)` · `fn_mcq_loi_theo_dang(mã dạng)`. Không thêm cột vào `bai_lam_cau`.
 - Đếm 17/11: 65.504 câu đã giao dùng form TN Đại, 28 câu dùng form HGT.
+- **Độ phủ MCQ trên Bản đồ kiến thức (08/12, mig `202612081711`):** mỗi DẠNG BÀI và mỗi NHÓM BÀI hiện card nhỏ `MCQ 30/45 · 67%` = 30 câu có MCQ trên tổng số 45 câu (khung chi tiết ghi đủ câu). "Có MCQ" = câu trắc nghiệm gốc hoặc có form trắc nghiệm ĐÃ duyệt chưa rác; form chờ duyệt báo riêng (`mcq_cho`), không cộng vào. Mẫu số = số câu của dạng đang hiện ở 📚 (kể cả bản sao, không tính Đúng–Sai); nhóm = cộng các dạng. Số và % tính ở DB ngay trong cây (`_bdm_cay_tinh` · `fn_khtn_bdm_cay` · `fn_vatly_bdm_cay` · `fn_hoahoc_bdm_cay`: `so_mcq` · `mcq_cho` · `pt_mcq`), màn `BanDoMoi.tsx` (`TheMcq` · `CardMcq`) chỉ hiện; cây Toán lưu sẵn, form thêm / duyệt / từ chối làm cây tính lại (trigger `trg_bdm_cay_ban` trên `dai_cau_form_tn` · `hgt_cau_form_tn`).
 
 ### 3.6 Luật CHỌN CÂU cho HS và bổ trợ — MỘT nguồn
 

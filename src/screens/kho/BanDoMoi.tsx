@@ -19,7 +19,7 @@ import {
   nangDangBai, haNhom, gopChuyenDe, getLyThuyetNhom, getViDuDangBai, getLyThuyetDangBai, lyThuyetNhomApi, viDuDangBaiApi, lyThuyetDangBaiApi,
   getDangCu, ganDangCu, goDoiUng, goDoiUngTheoDich, getCauChuaGan, ganCau, ganCum, getKhoCau, getKhoCauTag, getKhoCauHinhTag, chuyenCauSangDang, xoaCauKho, getKhoCauHinh, chuyenCauHinhSangBai, xoaCauHinh, themYVaoBai, doiThuTuYCuaBai, suaYCuaBai, layCauDeSua, BDM_NHANH, PHAN_HINH, khuonCuaVung, datMonBdm, layMonBdm, tinhNangBdm, type BdmNhanh, type BdmMon,
   type KhoCauRow, type KhoCauLoc,
-  type BdmCay, type BdmChuDe, type BdmO, type BdmNhom, type BdmDangBai, type BdmDangCu, type BdmDangCuRef, type BdmDich, type BdmCauChuaGan,
+  type BdmCay, type BdmChuDe, type BdmO, type BdmNhom, type BdmDangBai, type BdmSoMcq, type BdmDangCu, type BdmDangCuRef, type BdmDich, type BdmCauChuaGan,
 } from '../../lib/kho/banDoMoi'
 import KhoHinhHocScreen from './hinh/KhoHinhHocScreen'
 import CayNhanh from './hinh/CayNhanh'
@@ -665,6 +665,7 @@ function BoxNhom(p: {
             ⚡ {n.do_kho_tb == null ? 'chưa có độ khó' : String(n.do_kho_tb).replace('.', ',')}{n.do_kho_tb != null && n.so_co_muc < n.dang_bai.length ? ` (${n.so_co_muc}/${n.dang_bai.length})` : ''}
           </span>
         )}
+        <TheMcq x={n} toi />
         <span className="ml-auto"><DauTienDo moTa={!!n.mo_ta.trim()} noiDung={n.co_ly_thuyet} nhanNoiDung="lý thuyết" /></span>
        </span>
       </div>
@@ -683,6 +684,32 @@ function BoxNhom(p: {
         ))}
         <ThemNhanh nhan="+ dạng bài" goiY="Tên dạng bài…" onThem={(ten) => lam(() => themDangBai(n.id, ten), 'Đã thêm dạng bài')} />
       </div>
+    </div>
+  )
+}
+
+// MCQ của dạng bài / nhóm bài (08/12): "30/45 · 67%" = 30 câu có MCQ trên tổng số 45 câu. Số + % tính ở DB ngay trong cây (mig 202612081711) — màn chỉ hiện.
+const loiMcq = (x: BdmSoMcq) => `${x.so_mcq} câu có MCQ trên tổng số ${x.so_cau} câu`
+const choMcq = (x: BdmSoMcq) => (x.mcq_cho ? `${x.mcq_cho} câu có form trắc nghiệm đang chờ duyệt` : '')
+function TheMcq({ x, toi }: { x: BdmSoMcq; toi?: boolean }) {
+  if (x.so_mcq == null || !x.so_cau) return null   // cây cũ chưa có số / chưa có câu ⇒ không hiện (không ép 0 %)
+  const pt = x.pt_mcq ?? 0, muc = pt >= 80 ? 2 : pt > 0 ? 1 : 0
+  const mau = toi ? ['bg-white/10 text-white/60', 'bg-amber-400/30 text-white', 'bg-emerald-400/30 text-white'][muc]
+    : ['bg-slate-50 text-slate-500 ring-1 ring-slate-200', 'bg-amber-50 text-amber-700 ring-1 ring-amber-200', 'bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200'][muc]
+  return (
+    <span title={`MCQ: ${loiMcq(x)} — ${pt}%${x.mcq_cho ? ' · ' + choMcq(x) : ''}. Có MCQ = câu trắc nghiệm gốc hoặc có form trắc nghiệm đã duyệt.`}
+      className={`shrink-0 whitespace-nowrap rounded px-1.5 ${toi ? 'py-0.5 text-[11px]' : 'text-[10.5px]'} font-semibold ${mau}`}>
+      MCQ {x.so_mcq}/{x.so_cau} · {pt}%
+    </span>
+  )
+}
+function CardMcq({ x }: { x: BdmSoMcq }) {
+  if (x.so_mcq == null) return null
+  const pt = x.pt_mcq ?? 0, co = !!x.so_cau
+  return (
+    <div className={`flex flex-col items-start rounded-md border px-3 py-2 text-[13px] font-semibold ${!co || pt === 0 ? 'border-slate-200 bg-slate-50 text-slate-600' : pt >= 80 ? 'border-emerald-200 bg-emerald-50 text-emerald-700' : 'border-amber-200 bg-amber-50 text-amber-700'}`}>
+      <span>MCQ{co ? ` ${x.so_mcq}/${x.so_cau} — ${pt}%` : ''}</span>
+      <span className="text-[11.5px] font-normal">{co ? `(${loiMcq(x)})${x.mcq_cho ? ' · ' + choMcq(x) : ''}` : 'chưa có câu nào'}</span>
     </div>
   )
 }
@@ -724,6 +751,7 @@ function CardDangBai(p: {
           <button onClick={(e) => { e.stopPropagation(); moKho({ loai: 'dang_bai', id: d.id, ten: d.ten }) }} draggable={false}
             title="Mở KHO: các câu thuộc dạng bài này" className="shrink-0 rounded bg-white px-1.5 text-[10.5px] font-semibold text-violet-700 ring-1 ring-violet-200 hover:bg-violet-100">📚 {d.so_cau}</button>
         )}
+        <TheMcq x={d} />
         <BadgeLop d={d} />
         <BadgeTest d={d} />
         <MucHe d={d} lam={lam} />
@@ -1029,6 +1057,8 @@ function ChiTiet(p: {
         <span>📖 Lý thuyết</span><span className="text-[11.5px] font-normal">{n.co_ly_thuyet ? 'đã có — bấm để sửa' : 'chưa có — bấm để dán'}</span>
       </button>
 
+      <CardMcq x={n} />
+
       {HIEN_KHOP_CU && <DangCuChiTiet ds={n.dang_cu} chuaGan={n.chua_gan} truongHop="② câu phải gán vào 1 dạng bài của nhóm này"
         onGo={goCu({ nhom: n.id })} onGan={() => p.moGan(o, n)} />}
       <ChonDich nhan="⇄ Chuyển sang chuyên đề khác" moTa="Hoặc kéo box thả lên tên chuyên đề ở cột trái."
@@ -1062,6 +1092,7 @@ function ChiTiet(p: {
       className="flex flex-col items-start rounded-md border border-emerald-200 bg-emerald-50 px-3 py-2 text-[13px] font-semibold text-emerald-700 hover:bg-emerald-100 disabled:opacity-50">
       <span>📚 Kho câu</span><span className="text-[11.5px] font-normal">{d.so_cau > 0 ? `${d.so_cau} câu (kể cả bản sao) — bấm để xem` : 'chưa có câu nào thuộc dạng bài này'}</span>
     </button>
+    <CardMcq x={d} />
     {tinhNangBdm().khoLop && <NutKhoLop d={d} />}
     {tinhNangBdm().khoTest && <NutKhoTest d={d} />}
     {HIEN_KHOP_CU && <DangCuChiTiet ds={d.dang_cu} chuaGan={0} truongHop="① mọi câu tự về dạng bài này (nếu dạng cũ chỉ gắn đúng chỗ này)"
