@@ -12,6 +12,7 @@
 // cùng hình thức) · tập vô hạn ($x<100$).
 //   node scripts/kho/mcq/k6-uoc-boi-nguyen-mcq.mjs            # chạy thử: in từng form, ghi trong transaction rồi ROLLBACK
 //   node scripts/kho/mcq/k6-uoc-boi-nguyen-mcq.mjs --ghi      # ghi form chờ duyệt (da_duyet=false); câu đã có form ⇒ bỏ qua, chạy lại an toàn
+//   node scripts/kho/mcq/k6-uoc-boi-nguyen-mcq.mjs --duyet [--ghi]   # máy ký form CHỜ của đúng lô (chỉ khi có lệnh — 08/12 "Máy ký cả lô"); không --ghi ⇒ ROLLBACK
 // ============================================================================
 import { readFileSync } from 'node:fs'
 import pg from 'pg'
@@ -121,6 +122,18 @@ const q = async (s, p) => (await db.query(s, p)).rows
 let ma = 0
 try {
   await q('begin')
+  if (a.includes('--duyet')) {
+    // MÁY KÝ form CHỜ của đúng lô này (ai_model của lô + câu thuộc 2 dạng) — chỉ chạy khi có lệnh; form lỗi hình thức không ký
+    const forms = await q(`select f.id, f.ma_cau, f.lua_chon, c.noi_dung from dai_cau_form_tn f join bdm_cau_hoi c on c.ma_cau = f.ma_cau
+      where c.dang_chinh = any($1) and f.xoa_at is null and not f.da_duyet and f.ai_model = $2 order by f.ma_cau limit 500`, [DANG, MODEL])
+    const bad = forms.filter((f) => loiHinhThuc(f.noi_dung, f.lua_chon.map((o) => o.text)).length), dat = forms.filter((f) => !bad.includes(f))
+    console.log(`form chờ của lô ${forms.length} · loại vì hình thức ${bad.length} · ký ${dat.length}`)
+    const [ad] = await q("select tk.id, tk.nhan_su_id from tai_khoan tk join nhan_su ns on ns.id = tk.nhan_su_id where lower(ns.email) = 'admin@gmail.com' limit 1")
+    await q("select set_config('request.jwt.claims', $1, true)", [JSON.stringify({ sub: ad.id, role: 'authenticated' })])
+    if (dat.length) console.log('duyệt', JSON.stringify((await q(`select fn_mcq_form_duyet_batch('dai', $1::uuid[], $2) r`, [dat.map((x) => x.id), ad.nhan_su_id]))[0].r))
+    await q(GHI ? 'commit' : 'rollback'); console.log(GHI ? '■ ĐÃ DUYỆT' : '□ THỬ ⇒ ROLLBACK')
+    await db.end(); process.exit(0)
+  }
   const rule = new Map((await q('select ma, du_phong from dai_mcq_rule where active')).map((r) => [r.ma, r]))
   const duPhong = new Set([...rule.values()].filter((r) => r.du_phong).map((r) => r.ma))
   const cau = await q(`select c.ma_cau, c.dang_chinh, c.loai_cau, c.noi_dung, c.dap_an, c.loi_giai, c.lua_chon, c.menh_de, c.da_duyet,

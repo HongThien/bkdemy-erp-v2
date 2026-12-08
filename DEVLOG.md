@@ -83586,3 +83586,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 **Rà code (chỉ đọc) — chỗ còn lệch luật mới, chưa sửa, chờ lệnh (D3):** câu Đúng/Sai: `_kho_insert.mjs` ghi thẳng `*_bdm_kho_ds` nguồn `ai` ⇒ trigger `_bdm_tu_duyet_sau_gan` tự duyệt ngay lúc ghi · trigger đó còn sống · cổng `dung-de-tu-soan.mjs` chưa đọc `dang2=` (hiện bỏ qua, không lỗi) · câu Hình chưa có đề xuất bài đích / bảng duyệt · `gan-bdm-nhom.mjs`, `tu-duyet.mjs`, `nhap_hh_tu_draft.mjs --duyet-ai`, `nhap_lo.mjs` còn chế độ tự duyệt · màn Duyệt lời giải AI chưa có ô chọn kho đích. Câu thường Đại / HGT đã đúng luật sẵn (script ghi `da_duyet = false` + đề xuất).
 
 **Kiểm:** `node scripts/kho/cat-luat.mjs <khối> --ma` chạy được cho 6 · 8 · 9 · 8T · 12 (mã mới); EOL các file giữ nguyên (spec CRLF).
+
+## 08/12 (chiều) — MCQ nhóm NNB01638: MÁY KÝ cả lô 36 form — lệnh "Máy ký cả lô"
+- `node scripts/kho/mcq/k6-uoc-boi-nguyen-mcq.mjs --duyet --ghi` (thêm chế độ `--duyet`: chỉ ký form CHỜ có `ai_model` của lô + câu thuộc 2 dạng, qua `fn_mcq_form_duyet_batch`, chạy thử ROLLBACK trước): `{duyet: 36, bo_qua: 0}`, cổng hình thức loại 0.
+- Kiểm DB sau ký: `NDB04119` 12 form đã duyệt · `NDB01325` 24 form đã duyệt · 0 form chờ. Từ giờ bổ trợ / tự luyện trên app của 2 dạng này lấy câu MCQ (`_kho_dk_mcq_sql`).
