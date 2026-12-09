@@ -83773,3 +83773,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Kết quả v1:** 3 chủ đề · 14 chuyên đề · 39 nhóm · 114 dạng · 813 câu đã gắn (694 câu đề theo bài + 119 câu 2 đề ôn tập; 3 đề cuối kì 90 câu không cộng vì lặp). Mở đầu 16 dạng / 93 câu · Động học 45 / 265 · Động lực học 53 / 455. Nhãn: 16 dạng ngoài SGK (thầy Nam dạy rộng hơn: x(t), ném thẳng đứng, vạn vật hấp dẫn, thuỷ triều, hợp lực song song, các dạng cân bằng…) · 8 nâng cao · 7 thí nghiệm · 3 chưa có câu.
 - **Chờ Thùy (6 câu, có đề xuất trong trang):** dạng ngoài SGK giữ / bỏ · Archimedes ở Động lực học hay chương VII · tách chuyên đề "Bài toán động lực học" · Moment thành chủ đề riêng hay không · 3 dạng chưa có câu · Mở đầu 16 dạng.
 - **Giới hạn:** SGK thiếu 5 bài cuối chương III; chỉ một nguồn câu (chưa có đề thi các trường như K12); "việc phải làm" từng câu do trạm suy, chưa so đáp án. KHÔNG đụng DB, không migration.
+
+## 09/12 (chiều 5) — Build Vercel của `d34606b8` gãy: "Could not resolve ./NutMoChoHS" — commit của phiên ⭐ Standard cuốn dòng import của phiên khác
+
+- **Sai:** `d34606b8` commit nguyên file `KhoDeThi.tsx`; trong file lúc đó có dòng `import NutMoChoHS` + chỗ dùng nút của phiên "📱 Mở cho HS" đang sửa dở, còn `NutMoChoHS.tsx` chưa vào git ⇒ Vercel không tìm thấy file. Trước khi commit chỉ xem `git diff --stat`, không đọc nội dung diff; build tại máy không bắt được vì file có trên đĩa.
+- **Hết lỗi:** phiên kia đã commit `NutMoChoHS.tsx` + `src/lib/onthi.ts` ở `3823527d` (5 phút sau). Đã kiểm: không file nào trong git còn import file chưa vào git; `npm run build` tại máy qua (27,9 s). Không cần commit sửa mã — deploy lại từ commit mới nhất của `main`.
+- **Luật rút ra:** file `src/` dùng chung giữa các phiên ⇒ đọc nội dung diff trước khi commit; trước khi push kiểm file trong commit có import file `??` (chưa vào git) không.
