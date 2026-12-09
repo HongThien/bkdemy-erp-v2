@@ -1,0 +1,814 @@
+{
+ "vao": [
+  {
+   "ma_cau": "T1080000001057",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thanh Trì, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00982",
+   "nguon": "de_xuat",
+   "nd": "Bác Bình có một khối gỗ hình lập phương. Vì một góc của khối gỗ là gỗ dác (phần gỗ sát ngay vỏ gỗ, dễ bị mối mọt), nên bác phải cắt đi góc đ"
+  },
+  {
+   "ma_cau": "T1080000001063",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB03876",
+   "nguon": "de_xuat",
+   "nd": "Cho hàm số $y=(2m-1)x+3$ ($m$ là tham số, $m\\neq\\dfrac{1}{2}$) có đồ thị hàm số là đường thẳng $(d)$. a) Với giá trị nào của $m$ thì đồ thị "
+  },
+  {
+   "ma_cau": "T1080000001064",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB03885",
+   "nguon": "de_xuat",
+   "nd": "Cho hàm số $y=(1-m)x+m-1$ ($m$ là tham số, $m\\neq1$) có đồ thị hàm số là đường thẳng $(d)$. a) Với giá trị nào của $m$ thì đồ thị hàm số đi "
+  },
+  {
+   "ma_cau": "T1080000001076",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Phòng GD-ĐT Nam Từ Liêm, Hà Nội (Đề số 02)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "de_xuat",
+   "nd": "Bác Toán có một mảnh đất giáp với bờ sông. Bác dự tính mua một tấm lưới sắt dài $180$ mét để rào một khu đất trồng rau có dạng hình chữ nhật"
+  },
+  {
+   "ma_cau": "T1080000001113",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Sĩ Liên, phường Cửa Nam, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "de_xuat",
+   "nd": "Người quản lí của một khu chung cư có $100$ căn hộ cho thuê nhận thấy rằng tất cả các căn hộ sẽ có người thuê nếu giá thuê một căn hộ là $6$"
+  },
+  {
+   "ma_cau": "T1080000001139",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thăng Long, phường Giảng Võ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "de_xuat",
+   "nd": "Nhóm bạn Mai đang làm bích báo chào mừng ngày 20/11 trên một trang giấy hình chữ nhật có lề trên và lề dưới 3 cm, lề trái và lề phải là 2 cm"
+  },
+  {
+   "ma_cau": "T1080000001157",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Chương Mỹ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00466",
+   "nguon": "de_xuat",
+   "nd": "Cho $3$ số thực $x, y, z$ khác $0$ thỏa mãn đồng thời $2$ điều kiện: $\\dfrac{1}{2x}+\\dfrac{1}{2y}+\\dfrac{1}{2z}=1$ và $\\dfrac{1}{xy}=\\dfrac{"
+  },
+  {
+   "ma_cau": "T1080000001234",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thạch Thất, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+   ],
+   "dang_bai_id": "NDB01424",
+   "nguon": "de_xuat",
+   "nd": "Cho $a+b=1$. Tính giá trị của biểu thức sau: $M=a^3+b^3+3ab(a^2+b^2)+6a^2b^2(a+b)$."
+  },
+  {
+   "ma_cau": "T1080000001245",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Phan Chu Trinh, quận Ba Đình, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00468",
+   "nguon": "de_xuat",
+   "nd": "Cho $a$, $b$, $c$ thỏa mãn đồng thời $a+b+c=9$ và $a^2+b^2+c^2=27$. Tính giá trị của biểu thức: $P=(a-2)^{2023}+(b-3)^{2024}+(c-4)^{2025}$."
+  },
+  {
+   "ma_cau": "T1080000001255",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Phan Đình Giót, quận Thanh Xuân, Hà Nội (đề dành cho học sinh 8A1–8A5)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [
+    "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+   ],
+   "dang_bai_id": "NDB01356",
+   "nguon": "de_xuat",
+   "nd": "Một miếng đất hình chữ nhật có chiều dài bằng $20$ m, chiều rộng bằng nửa chiều dài. Người ta giảm chiều dài đi $x$ (m) và tăng chiều rộng t"
+  },
+  {
+   "ma_cau": "T1080000001276",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THPT Chuyên Hà Nội – Amsterdam, Tổ Toán – Tin học",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01427",
+   "nguon": "de_xuat",
+   "nd": "Tìm tất cả các số nguyên dương $x$, $y$ thỏa mãn $(2x^2+3y^2-11)(2x^2-3y^2-9)=0$."
+  },
+  {
+   "ma_cau": "T1080000001320",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00971",
+   "nguon": "de_xuat",
+   "nd": "Tính giá trị biểu thức: $P=y^3+4x^2y+4xy+8x^3+2xy^2$ với $2x+y=1$."
+  },
+  {
+   "ma_cau": "T1080000001333",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Giảng Võ 2, quận Ba Đình, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01428",
+   "nguon": "gan",
+   "nd": "Tìm số nguyên $n$ để biểu thức $A=n^4-16n^2+100$ có giá trị là một số nguyên tố."
+  },
+  {
+   "ma_cau": "T1080000001358",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS & THPT Lương Thế Vinh, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00469",
+   "nguon": "de_xuat",
+   "nd": "Cho $x,y,z$ là các số thực khác $0$ thỏa mãn $x+y+z=0$ và $x^3+y^3+z^3=x^5+y^5+z^5$. Tính giá trị của biểu thức $T=x^2-yz$."
+  },
+  {
+   "ma_cau": "T1080000001364",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Chu Văn An, phường Tây Hồ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "de_xuat",
+   "nd": "Một khách sạn có 50 phòng. Hiện tại mỗi phòng khách sạn cho thuê với giá 400 nghìn đồng một ngày và toàn bộ phòng đã được cho thuê hết. Biết"
+  },
+  {
+   "ma_cau": "T1080000001371",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội (mã đề 801)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "de_xuat",
+   "nd": "Bác An có một mảnh đất hình tam giác vuông cân $ABC$ có cạnh huyền $BC=20\\ m$. Bác An muốn dựng một căn nhà có nền $MNPQ$ là một hình chữ nh"
+  },
+  {
+   "ma_cau": "T1080000001392",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THPT Chuyên Hà Nội – Amsterdam, Tổ Toán – Tin học",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00698",
+   "nguon": "gan",
+   "nd": "Tìm giá trị nhỏ nhất của biểu thức $A=x^2+4y^2+2x+4y-2xy-5$."
+  },
+  {
+   "ma_cau": "T1080000003084",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB00469",
+   "nguon": "de_xuat",
+   "nd": "Cho $x,y,z\\ne 0$ và $x^3+y^3+z^3=3xyz$. Tính $A=\\left(1+\\dfrac{x}{y}\\right)\\left(1+\\dfrac{y}{z}\\right)\\left(1+\\dfrac{z}{x}\\right)$."
+  },
+  {
+   "ma_cau": "T1080000003085",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB00466",
+   "nguon": "de_xuat",
+   "nd": "Cho $x,y,z\\ne 0$; $x+y+z\\ne 0$ thỏa mãn $\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}=\\dfrac{1}{x+y+z}$. Tính $A=(x+y)(y^3+z^3)(z^5+x^5)$."
+  },
+  {
+   "ma_cau": "T1080000003087",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB01424",
+   "nguon": "de_xuat",
+   "nd": "Cho $0<x<y$ và $2x^2+2y^2=5xy$. Tính giá trị của biểu thức $E=\\dfrac{x+y}{x-y}$."
+  },
+  {
+   "ma_cau": "T1080000003118",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS và THPT M.V. Lômônôxốp, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00469",
+   "nguon": "de_xuat",
+   "nd": "Chứng minh các đẳng thức sau: a) $(a+b+c)^3=a^3+b^3+c^3+3(a+b)(b+c)(c+a)$; b) $a^3+b^3+c^3=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)+3abc$."
+  },
+  {
+   "ma_cau": "T1080000003119",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS và THPT M.V. Lômônôxốp, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00699",
+   "nguon": "de_xuat",
+   "nd": "Cho các số $x, y$ thỏa mãn đẳng thức $5x^2+5y^2+8xy-2x+2y+2=0$. Tính giá trị của biểu thức $M=(x+y)^{2023}+(x-2)^{2024}+(y+1)^{2025}$."
+  },
+  {
+   "ma_cau": "T1080000003121",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS và THPT M.V. Lômônôxốp, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "de_xuat",
+   "nd": "Bác An dự định sử dụng toàn bộ số tiền 3 000 000 đồng làm một hàng rào hình chữ nhật có chiều dài song song với bờ tường. Bác chỉ làm ba mặt"
+  }
+ ],
+ "khop": [
+  {
+   "ma_cau": "T1080000001088",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Ngọc Lâm, quận Long Biên, Hà Nội (mã đề T801)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a+b+c=0$ và $a,b,c\\ne 0$. Tính giá trị của $A=\\dfrac{ab}{a^2+b^2-c^2}+\\dfrac{bc}{b^2+c^2-a^2}+\\dfrac{ac}{a^2+c^2-b^2}$."
+  },
+  {
+   "ma_cau": "T1080000001105",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Hát Môn, xã Hát Môn, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho các số thực $x, y, z$ thỏa mãn $x+y+z=9$ và $x^2+y^2+z^2=27$. Tính giá trị biểu thức $P=(x-2)^{22}+(y-3)^{23}+(z-4)^{24}$."
+  },
+  {
+   "ma_cau": "T1080000001119",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Thụy, phường Bồ Đề, Hà Nội (mã đề T8-C1-801)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất của biểu thức $B=\\dfrac{3x^2-14x+17}{x^2-4x+4}$."
+  },
+  {
+   "ma_cau": "T1080000001128",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Đồng, phường Phúc Lợi, Hà Nội (mã đề 801)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Một người định đi từ thành phố A đến thành phố B cách nhau $120\\,km$ bằng ô tô với vận tốc trung bình $x\\,km/h$, nhưng do trời mưa nên vận t"
+  },
+  {
+   "ma_cau": "T1080000001146",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tân Triều, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a^2+b^2+c^2=ab+bc+ca$ và $a+b+c=2025$. Tính $a$, $b$, $c$."
+  },
+  {
+   "ma_cau": "T1080000001170",
+   "de": "Đề kiểm tra khảo sát cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Công Trứ, quận Ba Đình, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất của biểu thức $P=x^3+y^3+xy$ khi $x+y=1$."
+  },
+  {
+   "ma_cau": "T1080000001180",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Phúc Đồng, quận Long Biên, Hà Nội (mã đề 801)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Một người dự định đi từ thành phố $A$ đến thành phố $B$ cách nhau $120$ km bằng ô tô với vận tốc trung bình $x$ km/h, nhưng do trời mưa nên "
+  },
+  {
+   "ma_cau": "T1080000001191",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Giang Biên, Hà Nội (Đề 01)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho hàm số $y=f(x)=2x+1$. a) Hãy tính $f(2)$. b) Tìm $x$ để $y=3$."
+  },
+  {
+   "ma_cau": "T1080000001199",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Lý Sơn, phường Việt Hưng, Hà Nội (mã đề T801)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $x$, $y$ dương thoả mãn $x^3+8y^3-6xy+1=0$. Tính giá trị của biểu thức $A=x^{2024}+\\left(y-\\dfrac{1}{2}\\right)^{2025}$."
+  },
+  {
+   "ma_cau": "T1080000001212",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Gia Tự, phường Việt Hưng, Hà Nội (Đề 2)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Chứng minh rằng giá trị biểu thức $A$ luôn không âm với mọi giá trị của $x$. $A=\\dfrac{x^4-x^3-x+1}{x^4+2x^2+1}$"
+  },
+  {
+   "ma_cau": "T1080000001219",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Việt Hưng, phường Việt Hưng, Hà Nội (Đề 01)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Một rạp chiếu phim tổ chức buổi công chiếu đặc biệt. Ban đầu, nếu giá vé là 120 000 đồng thì có khoảng 800 người đến xem. Để thu hút thêm kh"
+  },
+  {
+   "ma_cau": "T1080000001269",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Phúc Diễn, quận Bắc Từ Liêm, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất của biểu thức: $A=x^2-2xy+2y^2-4x+50$."
+  },
+  {
+   "ma_cau": "T1080000001289",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Đông Mỹ, xã Nam Phù, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Bác Toàn có một mảnh đất giáp với bờ sông. Bác dự định tính mua một tấm lưới sắt dài $240$ (m) để rào một khu đất trồng rau có dạng hình chữ"
+  },
+  {
+   "ma_cau": "T1080000001300",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Đức Giang, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị lớn nhất của biểu thức $A=\\dfrac{2+2x-x^2}{x^2-2x+3}$."
+  },
+  {
+   "ma_cau": "T1080000001346",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — Cụm chuyên môn số 14, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a$, $b$, $c$ là các số thực dương thỏa mãn $a^3+b^3+c^3=3abc$. Tính giá trị của biểu thức $A=\\dfrac{a^{2025}}{b^{2025}}+\\dfrac{b^{2025}"
+  },
+  {
+   "ma_cau": "T1080000001384",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "chu_de_id": "NCD00154",
+   "nd": "Cho hai số không âm $a$ và $b$ thỏa mãn: $a^2+b^2=a+b$. Chứng minh $\\dfrac{a}{a+1}+\\dfrac{b}{b+1}\\le1$."
+  },
+  {
+   "ma_cau": "T1080000001437",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Giá cước gọi ngoại mạng của nhà mạng Viettel là $1190$ đồng mỗi phút. Gọi $A$ là số tiền cần trả sau khi sử dụng $t$ (phút) gọi ngoại mạng b"
+  },
+  {
+   "ma_cau": "T1080000001479",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thọ Lộc (Phúc Thọ, Hà Nội)",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Biểu đồ đoạn thẳng biểu diễn sản lượng thủy sản nước ta qua các năm $2010$; $2014$; $2016$; $2018$; $2020$ (đơn vị: nghìn tấn). a) Lập bảng "
+  },
+  {
+   "ma_cau": "T1080000001566",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   ],
+   "chu_de_id": null,
+   "nd": "Cho hai số thực khác nhau $a$, $b$ thỏa mãn: $\\dfrac{1}{a^2+1}+\\dfrac{1}{b^2+1}=\\dfrac{2}{1+ab}$. Tính giá trị của biểu thức: $M=\\dfrac{1}{a"
+  },
+  {
+   "ma_cau": "T1080000001567",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho các số $a$, $b$, $c$ thỏa mãn $abc=2$. Tính giá trị của biểu thức $A=\\dfrac{2a}{ab+2a+2}+\\dfrac{b}{bc+b+2}+\\dfrac{c}{ac+c+1}$."
+  },
+  {
+   "ma_cau": "T1080000001568",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a$, $b$, $c$ khác $0$ thỏa mãn: $abc=\\dfrac{2}{3}$ và $2a+6b+c=\\dfrac{2}{a}+\\dfrac{2}{3b}+\\dfrac{4}{c}$. Chứng minh rằng $(a-1)(3b-1)(c"
+  },
+  {
+   "ma_cau": "T1080000001569",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm GTNN của biểu thức: $M=xy(x-2)(y+6)+12x^2-24x+3y^2+18y+2023$."
+  },
+  {
+   "ma_cau": "T1080000001570",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho các số $x$, $y$ thỏa mãn đẳng thức $5x^2+5y^2+8xy+2x-2y+2=0$. Tính giá trị của biểu thức $M=(x+y)^{2021}+(x+2)^{2022}+(y-1)^{2023}$."
+  },
+  {
+   "ma_cau": "T1080000001816",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $3$ số $a$, $b$, $c$ thỏa mãn đồng thời: $a+b+c=6$ và $a^2+b^2+c^2=12$. Tính giá trị của biểu thức: $P=(a-3)^{2026}+(b-3)^{2026}+(c-3)^{"
+  },
+  {
+   "ma_cau": "T1080000001817",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho các số thực $x$, $y$, $z$ thỏa mãn $x+y+z=9$ và $x^2+y^2+z^2=27$. Tính giá trị biểu thức $P=(x-2)^{22}+(y-3)^{23}+(z-4)^{24}$."
+  },
+  {
+   "ma_cau": "T1080000001818",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm GTNN của biểu thức sau: $A=2x^2+y^2+2xy+2x-2y+2027$"
+  },
+  {
+   "ma_cau": "T1080000001819",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm các cặp $x$, $y$ nguyên thỏa mãn: $x^2+xy-6y^2+x+13y=17$"
+  },
+  {
+   "ma_cau": "T1080000001820",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a+b=1$, tính giá trị biểu thức sau: $M=a^3+b^3+3ab(a^2+b^2)+6a^2b^2(a+b)$."
+  },
+  {
+   "ma_cau": "T1080000001821",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a+b+c=0$ ($a$, $b$, $c\\neq 0$). Tính giá trị biểu thức $Q=\\dfrac{a^2}{a^2-b^2-c^2}+\\dfrac{b^2}{b^2-c^2-a^2}+\\dfrac{c^2}{c^2-a^2-b^2}$"
+  },
+  {
+   "ma_cau": "T1080000001822",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất của biểu thức sau: $A=x^2+2y^2+2xy+2x-2y+10$."
+  },
+  {
+   "ma_cau": "T1080000001823",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1$ và $\\dfrac{a}{x}+\\dfrac{b}{y}+\\dfrac{c}{z}=0$ (với $a$, $b$, $c$, $x$, $y$, $z\\neq 0$). Chứng"
+  },
+  {
+   "ma_cau": "T1080000001824",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $x$, $y$ thỏa mãn $2x^2+y^2+9=6x+2xy$. Tính giá trị của biểu thức $A=x^{2025}y^{2026}-x^{2026}y^{2025}+\\dfrac{1}{9}xy$."
+  },
+  {
+   "ma_cau": "T1080000001825",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho các số $x$, $y$, $z$ thoả mãn là độ dài ba cạnh của một tam giác biết $M=4x^2y^2-(x^2+y^2-z^2)^2$. Chứng minh $M$ luôn nhận giá trị dươn"
+  },
+  {
+   "ma_cau": "T1080000001912",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất của biểu thức: $A=(x-1)(x+2)(x+3)(x+6)+2045$."
+  },
+  {
+   "ma_cau": "T1080000001913",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a+b+c+d=0$. Chứng minh rằng: $a^3+b^3+c^3+d^3=3(ab-cd)(c+d)$."
+  },
+  {
+   "ma_cau": "T1080000001914",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a+b=1$. Tính giá trị của các biểu thức sau: $M=a^3+b^3+3ab(a^2+b^2)+6a^2b^2(a+b)$."
+  },
+  {
+   "ma_cau": "T1080000001915",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm cặp số tự nhiên $(x;y)$ sao cho $x^2+55=4y^2$."
+  },
+  {
+   "ma_cau": "T1080000001916",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm số tự nhiên $n$ để giá trị của biểu thức $P=n^4-n^3-6n^2+7n-21$ là số nguyên tố."
+  },
+  {
+   "ma_cau": "T1080000001917",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Ban quản lí một bãi biển dùng $400$ m dây phao quanh một khu vực hình chữ nhật trên bãi biển để tạo thành \"khu vực tắm biển an toàn\". Bờ biể"
+  },
+  {
+   "ma_cau": "T1080000001949",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $0<a<b$ và $3(a^2+b^2)=10ab$. Tính giá trị của biểu thức $M=\\dfrac{a+b}{a-b}$."
+  },
+  {
+   "ma_cau": "T1080000002053",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm cặp số nguyên $(x;y)$ sao cho: $xy+3x-4y=12$"
+  },
+  {
+   "ma_cau": "T1080000002054",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm cặp số nguyên $(x;y)$ sao cho: $x^2-3xy+2y^2=18$"
+  },
+  {
+   "ma_cau": "T1080000002055",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm cặp số tự nhiên $(x;y)$ sao cho $x^2+55=4y^2$"
+  },
+  {
+   "ma_cau": "T1080000002056",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $A=x^2-6x+13$"
+  },
+  {
+   "ma_cau": "T1080000002057",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $B=2x^2+16x-17$"
+  },
+  {
+   "ma_cau": "T1080000002058",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $C=4x-x^2$"
+  },
+  {
+   "ma_cau": "T1080000002059",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $D=x^2+4xy+5y^2-6y+17$"
+  },
+  {
+   "ma_cau": "T1080000002060",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $E=(x-1)(x+2)(x+3)(x+6)$"
+  },
+  {
+   "ma_cau": "T1080000002061",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $F=\\dfrac5{x^2-4x+6}$"
+  },
+  {
+   "ma_cau": "T1080000002062",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $G=\\dfrac{4x+3}{x^2+1}$"
+  },
+  {
+   "ma_cau": "T1080000002063",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $H=\\dfrac{x^2-x+1}{x^2+x+1}$"
+  },
+  {
+   "ma_cau": "T1080000002064",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $P=4x^2+2y^2-4xy-4x-8y+2050$"
+  },
+  {
+   "ma_cau": "T1080000002065",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm giá trị nhỏ nhất (hoặc lớn nhất) của biểu thức sau: $D=2x^2+y^2+2xy+2x-2y+2028$"
+  },
+  {
+   "ma_cau": "T1080000002066",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a^3+b^3+c^3=3abc$ và $a+b+c\\ne 0$. Tính giá trị của biểu thức: $N=\\dfrac{a^2+b^2+c^2}{(a+b+c)^2}$"
+  },
+  {
+   "ma_cau": "T1080000002067",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a+b+c=0$ và $a,b,c\\ne 0$. Rút gọn $A=\\dfrac{ab}{a^2+b^2-c^2}+\\dfrac{bc}{b^2+c^2-a^2}+\\dfrac{ac}{c^2+a^2-b^2}$"
+  },
+  {
+   "ma_cau": "T1080000002068",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $3$ số $a$, $b$, $c$ thỏa mãn đồng thời: $a+b+c=6$ và $a^2+b^2+c^2=12$. Tính giá trị của biểu thức: $P=(a-3)^{2023}+(b-3)^{2023}+(c-3)^{"
+  },
+  {
+   "ma_cau": "T1080000002126",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   ],
+   "chu_de_id": null,
+   "nd": "Tìm GTNN của biểu thức: $B=xy(x-2)(y+6)+12x^2-24x+3y^2+18y+2024$."
+  },
+  {
+   "ma_cau": "T1080000002127",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   ],
+   "chu_de_id": null,
+   "nd": "Cho các số $x$, $y$ thỏa mãn đẳng thức $5x^2+5y^2+8xy+2x-2y+2=0$. Tính giá trị của biểu thức $M=(x+y)^{2010}+(x+2)^{2011}+(y-1)^{2012}$."
+  },
+  {
+   "ma_cau": "T1080000002128",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   ],
+   "chu_de_id": null,
+   "nd": "Cho $a+b=1$, tính giá trị của các biểu thức sau: $M=a^3+b^3+3ab(a^2+b^2)+6a^2b^2(a+b)$"
+  },
+  {
+   "ma_cau": "T1080000002129",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   ],
+   "chu_de_id": null,
+   "nd": "Bạn Nam muốn làm một khung ảnh hình chữ nhật và sử dụng các dây trang trí xung quanh phần khung đó. Biết độ dài dây trang trí là 60cm. Hỏi b"
+  },
+  {
+   "ma_cau": "T1080000002284",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Chứng minh rằng: $(a+2)^2-(a-2)^2$ chia hết cho $4$ với mọi số nguyên $a$."
+  },
+  {
+   "ma_cau": "T1080000002285",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Chứng minh rằng: Hiệu bình phương hai số lẻ liên tiếp thì luôn chia hết cho $8$."
+  },
+  {
+   "ma_cau": "T1080000002286",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Chứng minh rằng: $(a+3)^2-(a-3)^2$ chia hết cho $12$ với mọi số nguyên $a$."
+  },
+  {
+   "ma_cau": "T1080000002287",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm $x$ để phân thức $A=\\dfrac{8}{x^2-4x+12}$ đạt giá trị lớn nhất."
+  },
+  {
+   "ma_cau": "T1080000002288",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Tìm $x$ để phân thức $B=-\\dfrac{5}{x^2+2x+11}$ đạt giá trị lớn nhất."
+  },
+  {
+   "ma_cau": "T1080000002347",
+   "de": "Đề cương ôn tập cuối học kì I Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $a$, $b$ là các số thực thỏa mãn $a^3-3a^2+6a=5$ và $b^3-6b^2+15b=13$. Tính giá trị của biểu thức $M=a^2+b^2+2ab+14a+14b+49$."
+  },
+  {
+   "ma_cau": "T1080000002348",
+   "de": "Đề cương ôn tập cuối học kì I Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Với các số thực không âm $a$, $b$ thỏa mãn $a+b=2$, tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $P=(a+1)(2b+1)$."
+  },
+  {
+   "ma_cau": "T1080000002349",
+   "de": "Đề cương ôn tập cuối học kì I Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $3a^2+3b^2=10ab$ và $a>b>0$. Tính giá trị biểu thức $P=\\dfrac{a+b}{a-b}$."
+  },
+  {
+   "ma_cau": "T1080000002350",
+   "de": "Đề cương ôn tập cuối học kì I Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+   ],
+   "chu_de_id": null,
+   "nd": "Cho $x$, $y$ là các số thực thỏa mãn $x^2+y^2+xy-3x-3y+3=0$. Chứng minh biểu thức $P=(3x+2y-6)^{1010}+(x+y+1)^{1011}+2021$ có giá trị là một"
+  },
+  {
+   "ma_cau": "T1080000002385",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $abc=2$. Tính $B=\\dfrac{a}{ab+a+2}+\\dfrac{b}{bc+b+1}+\\dfrac{2c}{ac+2c+2}$"
+  },
+  {
+   "ma_cau": "T1080000003086",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho $mnp\\ne 0$, $am+bn+cp\\ne 0$ thỏa mãn $m=bn+cp$, $n=am+cp$, $p=am+bn$. Tính giá trị biểu thức $A=\\dfrac{1}{1+a}+\\dfrac{1}{1+b}+\\dfrac{1}{"
+  },
+  {
+   "ma_cau": "T1080000003088",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Biết $\\dfrac{x^2}{x+y}+\\dfrac{y^2}{y+z}+\\dfrac{z^2}{z+x}=2023$. Tính $A=\\dfrac{y^2}{x+y}+\\dfrac{z^2}{y+z}+\\dfrac{x^2}{z+x}$."
+  },
+  {
+   "ma_cau": "T1080000003120",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS và THPT M.V. Lômônôxốp, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "chu_de_id": null,
+   "nd": "Cho các số $x, y$ là hai số nguyên dương thỏa mãn $3x^2-4xy+2y^2=3$. Tính giá trị của biểu thức $A$ biết $A=(x-2)^{2025}+(y-3)^{2026}$."
+  }
+ ]
+}

@@ -15,15 +15,23 @@ const c = new pg.Client({ connectionString: url }); await c.connect()
 const q = async (s, a) => (await c.query(s, a)).rows
 const TAO = process.argv.includes('--tao')
 const KHOI = process.argv.includes('--khoi') ? process.argv[process.argv.indexOf('--khoi') + 1] : '7'
-const TEN = `Chuyên đề nâng cao Đại số ${KHOI}`
-const OUT = `kho-rules/dai/lo/cd-nang-cao-dai${KHOI}`
+// --ki ck1 (Thùy 09/12, K8): CUỐI KÌ 1 — đề thi năm 2024-2025 · 2025-2026 + đề cương năm 2025-2026 · 2026-2027. Không cờ ⇒ giữa kì như cũ.
+const KI = process.argv.includes('--ki') ? process.argv[process.argv.indexOf('--ki') + 1] : 'gk'
+if (!['gk', 'ck1'].includes(KI)) throw new Error(`--ki ${KI} không hỗ trợ (gk | ck1)`)
+const TEN = KI === 'ck1' ? `Chuyên đề nâng cao Đại số ${KHOI} — Cuối kì 1` : `Chuyên đề nâng cao Đại số ${KHOI}`
+const OUT = KI === 'ck1' ? `kho-rules/dai/lo/cd-nang-cao-dai${KHOI}-ck1` : `kho-rules/dai/lo/cd-nang-cao-dai${KHOI}`
 
 await q('begin')
 const [ad] = await q("select tk.id from tai_khoan tk join nhan_su ns on ns.id = tk.nhan_su_id where lower(ns.email) = 'admin@gmail.com' limit 1")
 await q("select set_config('request.jwt.claims', $1, true)", [JSON.stringify({ sub: ad.id, role: 'authenticated' })])
 
 // CHỈ đề GIỮA KÌ (đề kiểm tra giữa kì + đề cương ôn tập giữa kì) — Thùy 21/10 "chỉ tính đề giữa kì thôi"
-const des = await q(`select id, ten, cau_hinh from tai_lieu where loai = 'de_thi' and mon = 'Toán' and khoi = $1 and ten ilike '%giữa%' order by created_at`, [KHOI])
+const des = KI === 'ck1'
+  ? await q(`select id, ten, cau_hinh from tai_lieu where loai = 'de_thi' and mon = 'Toán' and khoi = $1 and ten not ilike '%giữa%' and ten ~* 'cuối học kì (1|I)\\M'
+               and ((coalesce(cau_hinh->'deThi'->>'kieu', 'de_thi') = 'de_thi' and ten ~ '(2024 *[-–] *2025|2025 *[-–] *2026)')
+                 or (cau_hinh->'deThi'->>'kieu' = 'de_cuong' and ten ~ '(2025 *[-–] *2026|2026 *[-–] *2027)'))
+             order by created_at`, [KHOI])
+  : await q(`select id, ten, cau_hinh from tai_lieu where loai = 'de_thi' and mon = 'Toán' and khoi = $1 and ten ilike '%giữa%' order by created_at`, [KHOI])
 const chon = []   // { ma_cau, de, ly_do }
 for (const d of des) {
   const cs = await q(`select stt, ma_cau, kho, phan_tieu_de, xoa from fn_de_thi_cau($1) order by stt`, [d.id])
@@ -88,6 +96,18 @@ if (TAT_CA) {
   console.log(`--tat-ca: dạng bài đã gán ${vao.filter((x) => x.nguon === 'gan').length} · theo ĐỀ XUẤT ${vao.filter((x) => x.nguon === 'de_xuat').length} · chưa khớp ${khop.length}`)
   fs.mkdirSync(OUT, { recursive: true })
   fs.writeFileSync(`${OUT}/tat-ca.json`, JSON.stringify({ vao, khop }, null, 1))
+}
+// --xep (09/12, K8 cuối kì 1): dạng bài lấy từ ${OUT}/xep.json do Claude xếp tay — CHỈ là chỗ đặt câu trong chuyên đề, KHÔNG gán dạng ở kho
+// (luồng kho 08/12 chỉ ghi đề xuất). loai_tru = câu Đại cuối đề nhưng không phải nâng cao. Mọi câu còn lại phải có chỗ, thiếu ⇒ dừng.
+if (process.argv.includes('--xep')) {
+  const xep = JSON.parse(fs.readFileSync(`${OUT}/xep.json`, 'utf8'))
+  const bo = new Set(xep.loai_tru ?? [])
+  const con = ds.filter((x) => !bo.has(x.ma_cau))
+  const thieu = con.filter((x) => !xep.dang[x.ma_cau]).map((x) => x.ma_cau)
+  if (thieu.length) { console.log('Câu chưa có chỗ trong xep.json:', thieu.join(', ')); await q('rollback'); process.exit(1) }
+  vao.length = 0; khongVao.length = 0; khop.length = 0
+  for (const x of con) vao.push({ ...x, dang_bai_id: xep.dang[x.ma_cau], nguon: 'xep' })
+  console.log(`--xep: ${vao.length} câu theo xep.json · loại ${ds.length - con.length}`)
 }
 console.log(`${des.length} đề · ${ds.length} câu nâng cao (sau bỏ trùng) · vào chuyên đề ${vao.length} · chưa vào ${khongVao.length}`)
 const dem = {}; for (const x of khongVao) dem[x.vi_sao] = (dem[x.vi_sao] ?? 0) + 1
@@ -181,6 +201,8 @@ if (TAO && vao.length) {
   const [{ n }] = await q(`select count(*)::int n from tai_lieu_cau tc join tai_lieu_phan p on p.id = tc.phan_id where p.tai_lieu_id = $1`, [tl.id])
   console.log(`TẠO "${TEN}" id=${tl.id}: ${chuDe.length} phần · ${n} câu (phải = ${vao.length})`)
   if (n !== vao.length) { await q('rollback'); console.log('LỆCH SỐ CÂU ⇒ ROLLBACK, không tạo gì'); process.exit(1) }
-  await q('commit')
+  const [{ nd: ndTao }] = await q(`select fn_tl_bdm_noi_dung($1) nd`, [tl.id])
+  for (const b of ndTao.buoi) console.log(`  ${b.tieu_de}: ` + b.nhom.map((nh) => `${nh.ten ?? nh.id} [${nh.dang_bai.map((d) => d.caus.length).join('+')}]`).join(' · '))
+  if (THU) { await q('rollback'); console.log('--tao --thu ⇒ ROLLBACK, không tạo gì') } else await q('commit')
 } else await q('rollback')
 await c.end()

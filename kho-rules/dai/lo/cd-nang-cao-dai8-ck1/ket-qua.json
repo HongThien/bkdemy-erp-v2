@@ -1,0 +1,734 @@
+{
+ "vao": [
+  {
+   "ma_cau": "T1080000001057",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thanh Trì, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00982",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001076",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Phòng GD-ĐT Nam Từ Liêm, Hà Nội (Đề số 02)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001088",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Ngọc Lâm, quận Long Biên, Hà Nội (mã đề T801)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00466",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001105",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Hát Môn, xã Hát Môn, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00468",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001113",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Sĩ Liên, phường Cửa Nam, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001119",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Thụy, phường Bồ Đề, Hà Nội (mã đề T8-C1-801)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB03851",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001139",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thăng Long, phường Giảng Võ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001146",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tân Triều, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00468",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001157",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Chương Mỹ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00466",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001170",
+   "de": "Đề kiểm tra khảo sát cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Công Trứ, quận Ba Đình, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00695",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001199",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Lý Sơn, phường Việt Hưng, Hà Nội (mã đề T801)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00469",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001212",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Gia Tự, phường Việt Hưng, Hà Nội (Đề 2)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB03851",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001219",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Việt Hưng, phường Việt Hưng, Hà Nội (Đề 01)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001234",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thạch Thất, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội"
+   ],
+   "dang_bai_id": "NDB01424",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001245",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Phan Chu Trinh, quận Ba Đình, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00468",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001255",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Phan Đình Giót, quận Thanh Xuân, Hà Nội (đề dành cho học sinh 8A1–8A5)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [
+    "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+   ],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001269",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Phúc Diễn, quận Bắc Từ Liêm, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00698",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001276",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THPT Chuyên Hà Nội – Amsterdam, Tổ Toán – Tin học",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01427",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001289",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Đông Mỹ, xã Nam Phù, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001300",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Đức Giang, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB03851",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001320",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00971",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001333",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Giảng Võ 2, quận Ba Đình, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01428",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001346",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — Cụm chuyên môn số 14, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00469",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001358",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS & THPT Lương Thế Vinh, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00469",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001364",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Chu Văn An, phường Tây Hồ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001371",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội (mã đề 801)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001384",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01424",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001392",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THPT Chuyên Hà Nội – Amsterdam, Tổ Toán – Tin học",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00698",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001566",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   ],
+   "dang_bai_id": "NDB03852",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001567",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03852",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001568",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03852",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001569",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00696",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001570",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thành Công",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00699",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001816",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00468",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001817",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00468",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001818",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00698",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001819",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01427",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001820",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01424",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001821",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00466",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001822",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00698",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001823",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00466",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001824",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00697",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001825",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00692",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001912",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00695",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001913",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00469",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001914",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01424",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001915",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01427",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001916",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01428",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001917",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000001949",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB01424",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002053",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01427",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002054",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01427",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002055",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01427",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002056",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00695",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002057",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00695",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002058",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00695",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002059",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00698",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002060",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00695",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002061",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03851",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002062",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03851",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002063",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03851",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002064",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00698",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002065",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00698",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002066",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00469",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002067",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00466",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002068",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phúc Diễn, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00468",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002126",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   ],
+   "dang_bai_id": "NDB00696",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002127",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   ],
+   "dang_bai_id": "NDB00699",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002128",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   ],
+   "dang_bai_id": "NDB01424",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002129",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   ],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002284",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03054",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002285",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03054",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002286",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03054",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002287",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03851",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002288",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03851",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002347",
+   "de": "Đề cương ôn tập cuối học kì I Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00970",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002348",
+   "de": "Đề cương ôn tập cuối học kì I Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00695",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002349",
+   "de": "Đề cương ôn tập cuối học kì I Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01424",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002350",
+   "de": "Đề cương ôn tập cuối học kì I Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ",
+   "ly_do": "phần nâng cao",
+   "de2": [
+    "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+   ],
+   "dang_bai_id": "NDB00699",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000002385",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB03852",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000003084",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB00469",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000003085",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB00466",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000003086",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB03852",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000003087",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB01424",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000003088",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Trưng Vương, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB03852",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000003118",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS và THPT M.V. Lômônôxốp, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00469",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000003119",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS và THPT M.V. Lômônôxốp, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00699",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000003120",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS và THPT M.V. Lômônôxốp, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01427",
+   "nguon": "xep"
+  },
+  {
+   "ma_cau": "T1080000003121",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS và THPT M.V. Lômônôxốp, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01356",
+   "nguon": "xep"
+  }
+ ],
+ "khongVao": []
+}
