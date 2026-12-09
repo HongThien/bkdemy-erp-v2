@@ -15,6 +15,7 @@ import { rankBat } from './phieuluu/coBat'
 import { useEffect, useState } from 'react'
 import { layDangChuDe, monCuaHS, type DangChuDe } from '../../lib/tuluyen'
 import { ManHS, MAU, THE, THE_TRON, HEAD, NhanHS, useMonHS } from './skin/KhungHS'
+import { TenCT } from '../kho/ui'
 
 // Thùy 29/09: mọi màn theo STYLE (skin) em đang chọn — khung/màu lấy từ skin/KhungHS, bỏ nền mây + chồng sách + khẩu hiệu
 // + màu theo giới tính. THEME giữ đúng hình dạng cũ để các màn còn import (Album/NhiemVu/Rank) vẫn chạy, nhưng mọi giá trị
@@ -133,7 +134,7 @@ export function ChonDangChuDe({ onPick, onBack, gioiTinh }: { onPick: (d: { ma_d
               <button key={d.ma_dang} onClick={() => onPick({ ma_dang: d.ma_dang, ten_dang: d.ten_dang, chiCauMoi })}
                 className="flex items-center gap-3 p-3.5 text-left transition active:scale-[0.98]" style={THE}>
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate text-[15.5px] font-bold" style={{ color: NAVY }}>{d.ten_dang}</span>
+                  <span className="block truncate text-[15.5px] font-bold" style={{ color: NAVY }}><TenCT ten={d.ten_dang} /></span>
                   <span className="mt-0.5 block truncate text-[12px]" style={{ color: t.sec }}>{d.ten_chuyen_de}</span>
                   <span className="mt-0.5 block text-[12.5px]" style={{ color: t.sec }}>Đã luyện {d.da_luyen}/{d.tong_cau} câu trong kho</span>
                 </span>

@@ -8,7 +8,7 @@ import { batPoll } from '../../lib/poll'
 import { lazy, Suspense, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { supabase } from '../../lib/supabase'
-import { MathText, ChuMon } from '../kho/ui'
+import { MathText, ChuMon, TenCT } from '../kho/ui'
 import { NguLieuHS } from './NguLieuHS'
 import { MON_LUYEN_CHUNG_MINH } from '../../lib/mon'
 import { LamDienO } from './DienOCau'
@@ -337,7 +337,7 @@ function ManGiua({ children }: { children: ReactNode }) {
 
 // Header sub-màn — giờ là DauTrangHS của skin (nút back + tiêu đề font đầu skin).
 function Head({ title, sub, onBack }: { title: string; sub?: string; onBack: () => void }) {
-  return <DauTrangHS tieuDe={title} phu={sub} onBack={onBack} />
+  return <DauTrangHS tieuDe={<TenCT ten={title} />} phu={sub} onBack={onBack} />
 }
 
 // ── MÀN CHÍNH CẤP 1 — desktop/iPad-first (Thùy 21/08, theo mockup HTML "BK_Academy_Student_App_

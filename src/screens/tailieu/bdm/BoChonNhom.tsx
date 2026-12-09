@@ -5,6 +5,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { cayChon, type ChonChuDe, type ChonNhom, type ChonBuoi } from '../../../lib/tailieuBdm'
 import { norm } from '../../../components/SearchSelect'
+import { TenCT } from '../../kho/ui'
 
 type Chon = { nhom: string; dang_bai: Set<string> }[]
 
@@ -95,7 +96,7 @@ export default function BoChonNhom({ khoi, nhanh = 'toan', daChon, onClose, onCo
                   return (
                     <button key={cd.id} onClick={() => { setChuDe(cd.id); setTim('') }}
                       className={`mb-0.5 flex w-full items-center gap-2 rounded-md px-2.5 py-2 text-left text-[13px] max-md:mb-0 max-md:w-auto max-md:shrink-0 max-md:whitespace-nowrap max-md:py-1.5 ${!q && chuDe === cd.id ? 'bg-indigo-600 font-semibold text-white' : 'text-slate-700 hover:bg-white'}`}>
-                      <span className="min-w-0 flex-1">{cd.ten}</span>
+                      <span className="min-w-0 flex-1"><TenCT ten={cd.ten} /></span>
                       {n > 0 && <span className={`shrink-0 rounded-full px-1.5 text-[11px] font-bold ${!q && chuDe === cd.id ? 'bg-white/25' : 'bg-indigo-100 text-indigo-700'}`}>{n}</span>}
                     </button>
                   )
@@ -107,10 +108,10 @@ export default function BoChonNhom({ khoi, nhanh = 'toan', daChon, onClose, onCo
                 {hien.length === 0 && <p className="text-sm text-slate-400">Không có nhóm / dạng bài khớp “{tim}”.</p>}
                 {hien.map((cd) => (
                   <div key={cd.id}>
-                    {q && <div className="mb-2 text-[12px] font-bold uppercase tracking-wide text-slate-500">{cd.ten}</div>}
+                    {q && <div className="mb-2 text-[12px] font-bold uppercase tracking-wide text-slate-500"><TenCT ten={cd.ten} /></div>}
                     {cd.chuyen_de.map((ch) => (
                       <section key={ch.id} className="mb-5">
-                        <div className="mb-2 text-[12px] font-semibold text-slate-500">{ch.so}. {ch.ten}</div>
+                        <div className="mb-2 text-[12px] font-semibold text-slate-500">{ch.so}. <TenCT ten={ch.ten} /></div>
                         <div className="grid grid-cols-1 gap-3 xl:grid-cols-2">
                           {ch.nhom.map((n) => {
                             const c = chonCua(n.id)
@@ -120,7 +121,7 @@ export default function BoChonNhom({ khoi, nhanh = 'toan', daChon, onClose, onCo
                                 <button onClick={() => batNhom(n)} title={ca ? 'Bỏ cả nhóm' : 'Chọn cả nhóm (mọi dạng bài)'}
                                   className={`flex w-full items-center gap-2 px-3 py-2 text-left ${c ? 'bg-indigo-600 text-white' : 'bg-indigo-50 text-indigo-900 hover:bg-indigo-100'}`}>
                                   <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded border text-[10px] font-bold ${ca ? 'border-white bg-white text-indigo-600' : c ? 'border-white bg-white/40' : 'border-indigo-300 bg-white'}`}>{ca ? '✓' : c ? '–' : ''}</span>
-                                  <span className="min-w-0 flex-1 text-[13.5px] font-semibold">{n.ten}</span>
+                                  <span className="min-w-0 flex-1 text-[13.5px] font-semibold"><TenCT ten={n.ten} /></span>
                                   <span className={`shrink-0 text-[10.5px] ${c ? 'text-white/80' : n.co_ly_thuyet ? 'text-emerald-600' : 'text-amber-600'}`}>{n.co_ly_thuyet ? '✓ LT' : 'chưa LT'}</span>
                                 </button>
                                 <div className="space-y-1 bg-white p-2">
@@ -132,7 +133,7 @@ export default function BoChonNhom({ khoi, nhanh = 'toan', daChon, onClose, onCo
                                         <button key={d.id} onClick={() => batDangBai(n, d.id)}
                                           className={`flex w-full items-center gap-2 rounded-md border px-2 py-1.5 text-left text-[12.5px] ${on ? 'border-indigo-300 bg-indigo-50 text-indigo-900' : 'border-slate-100 text-slate-700 hover:bg-slate-50'}`}>
                                           <span className={`flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded border text-[9px] font-bold ${on ? 'border-indigo-600 bg-indigo-600 text-white' : 'border-slate-300'}`}>{on ? '✓' : ''}</span>
-                                          <span className="min-w-0 flex-1">{d.ten}</span>
+                                          <span className="min-w-0 flex-1"><TenCT ten={d.ten} /></span>
                                           <span className={`shrink-0 text-[10.5px] ${d.so_cau === 0 ? 'text-rose-500' : 'text-slate-400'}`}>{d.so_cau} câu</span>
                                           <span className={`shrink-0 text-[10px] ${d.co_vi_du ? 'text-emerald-600' : 'text-slate-300'}`} title={d.co_vi_du ? 'Có ví dụ' : 'Chưa có ví dụ'}>VD</span>
                                         </button>
@@ -161,7 +162,7 @@ export default function BoChonNhom({ khoi, nhanh = 'toan', daChon, onClose, onCo
                       <div key={c.nhom} className="mb-1.5 rounded-lg border border-slate-200 bg-white px-2 py-1.5">
                         <div className="flex items-center gap-1.5">
                           <span className="text-[12px] font-bold text-indigo-600">{i + 1}</span>
-                          <span className="min-w-0 flex-1 text-[12.5px] font-semibold text-slate-800">{n?.ten ?? c.nhom}</span>
+                          <span className="min-w-0 flex-1 text-[12.5px] font-semibold text-slate-800"><TenCT ten={n?.ten ?? c.nhom} /></span>
                           <button onClick={() => doiCho(i, i - 1)} disabled={i === 0} className="text-[11px] text-slate-400 hover:text-indigo-600 disabled:opacity-25">▲</button>
                           <button onClick={() => doiCho(i, i + 1)} disabled={i === chon.length - 1} className="text-[11px] text-slate-400 hover:text-indigo-600 disabled:opacity-25">▼</button>
                           <button onClick={() => setChon((s) => s.filter((x) => x.nhom !== c.nhom))} className="text-[12px] text-slate-400 hover:text-rose-600">✕</button>

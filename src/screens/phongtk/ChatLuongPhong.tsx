@@ -16,6 +16,7 @@ import { tongQuanDangYeu, type OTongQuan } from '../../lib/qlcl'
 import { dsBoTro, boBoTro, guiBoTro, duyetBoTro, traLaiBoTro, NHAN_TT, TEN_MUC, TEN_UU_TIEN, type BaoDongBtk, type DongBtk } from '../../lib/boTroTk'
 import { ddmmVN } from '../../lib/tuan'
 import { nhoBen } from '../../lib/nho'
+import { TenCT } from '../kho/ui'
 
 // Thùy 04/12: Hồ sơ học tập + Danh sách bổ trợ (theo ngày) có ngay trong phòng (lá riêng ở sảnh vẫn giữ — cùng màn).
 export type MucCl = 'dashboard' | 'chung' | 'hoso' | 'ds'   // 'bo_tro' (Đề xuất cũ) đã gỡ 04/12 — máy còn nhớ giá trị đó thì về Dashboard
@@ -185,7 +186,7 @@ export function DanhSachBoTro({ che, cacO, onMoHoSo }: { che: 'tk' | 'tbm'; cacO
                       const ls = d.nhom_ls?.find((x) => x.ma === n.ma)
                       return (
                         <div key={n.ma} className="mb-0.5 leading-snug">
-                          <span className="text-slate-800">{n.ten}</span>{n.p != null && <b className={`ml-1 ${n.p < 50 ? 'text-rose-600' : n.p < 80 ? 'text-amber-700' : 'text-emerald-700'}`}>{n.p}%</b>}
+                          <span className="text-slate-800"><TenCT ten={n.ten} /></span>{n.p != null && <b className={`ml-1 ${n.p < 50 ? 'text-rose-600' : n.p < 80 ? 'text-amber-700' : 'text-emerald-700'}`}>{n.p}%</b>}
                           {d.dy_chon && <span className="ml-1 text-[11.5px] text-slate-500">· {d.dy_chon.theo_nhom[n.ma] ?? 0} dạng yếu</span>}
                           {/* nhóm này đã từng được bổ trợ chưa (số do DB trả) */}
                           {ls && (ls.so_ca > 0

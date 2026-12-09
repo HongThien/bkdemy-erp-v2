@@ -19,7 +19,7 @@
 //   ở đây là đổi lựa chọn UI trong cùng ngữ cảnh, càng không được chớp trắng).
 // ============================================================================
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { MathText, LT_CORE_CSS, LyThuyetBlocksPreview } from '../kho/ui'
+import { MathText, LT_CORE_CSS, LyThuyetBlocksPreview, TenCT } from '../kho/ui'
 import { monCuaHS } from '../../lib/tuluyen'
 import {
   soTayCay, soTayTim, soTayDang, soTayTaiLieuDs, soTayTaiLieuMuc, SOTAY_NHANH, NHOM_TEN,
@@ -97,7 +97,7 @@ function Dong({ ten, phu, duoi, onClick }: { t?: Theme; ten: string; phu?: React
       style={THE}>
       <span className="min-w-0 flex-1">
         <span className="flex items-center gap-2">
-          <span className="min-w-0 text-[16px] font-extrabold leading-snug" style={{ color: NAVY }}>{ten}</span>
+          <span className="min-w-0 text-[16px] font-extrabold leading-snug" style={{ color: NAVY }}><TenCT ten={ten} /></span>
           {phu}
         </span>
         {duoi && <span className="mt-1 block truncate text-[12.5px]" style={{ color: MAU.muted }}>{duoi}</span>}

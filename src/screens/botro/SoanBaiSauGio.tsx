@@ -9,6 +9,7 @@ import { fetchCausCuaTaiLieu } from '../../lib/tailieu'
 import type { CauHoi } from '../../lib/kho/api'
 import { KhoiCau, type CfgCau } from '../tailieu/bdm/BuilderBanDoMoi'
 import ChonCauBdm from '../tailieu/bdm/ChonCauBdm'
+import { TenCT } from '../kho/ui'
 
 // Thùy 12/11 "cần có chọn dòng và những cái khác như builder giáo trình hoàn thiện": KhoiCau ĐẦY ĐỦ (dòng kẻ · cột · chế độ hình · cỡ ảnh),
 // lưu theo câu vào bai_test.cau_hinh_in; bản in khuôn ET đọc lại.
@@ -126,7 +127,7 @@ export default function SoanBaiSauGio({ buoiId, loai, onDong, onIn }: {
             {bai.dang.map((d, i) => (
               <div key={d.ma_dang} className={busy === d.ma_dang ? 'opacity-50' : ''}>
                 <div className="px-3 pt-3 text-[13px] font-bold text-slate-800">
-                  {i + 1}. {d.ten_dang}{d.nhom_yeu && <span className="ml-2 rounded-full bg-amber-100 px-2 py-0.5 text-[10.5px] text-amber-800">★ nhóm yếu</span>}
+                  {i + 1}. <TenCT ten={d.ten_dang} />{d.nhom_yeu && <span className="ml-2 rounded-full bg-amber-100 px-2 py-0.5 text-[10.5px] text-amber-800">★ nhóm yếu</span>}
                 </div>
                 <KhoiCau tieuDe={`${d.caus.length} câu`} mau={loai === 'test' ? 'amber' : 'sky'} btvn caus={d.caus} cauMap={cauMap} cfg={cfg} chiXem={false}
                   soMacDinh={{ trac_nghiem: loai === 'test' ? 1 : so }}

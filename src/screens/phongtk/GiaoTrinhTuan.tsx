@@ -18,6 +18,7 @@ import BoChonNhom from '../tailieu/bdm/BoChonNhom'
 import BuilderBanDoMoi from '../tailieu/bdm/BuilderBanDoMoi'
 import ChuyenDeHinhBuilder, { ChonBaiHoc, ChonMoHinh } from '../tailieu/bdm/ChuyenDeHinhBuilder'
 import { nhoBen } from '../../lib/nho'
+import { TenCT } from '../kho/ui'
 
 type Mo = { lop: string; ngay: string } | null
 const khoaO = (o: { mon: string; khoi: string }) => `${o.mon}|${o.khoi}`
@@ -233,7 +234,7 @@ function OCa({ ca, dangMo, onMo }: { ca: GttCa; dangMo: boolean; onMo: () => voi
               {b.khung.slice(0, b.khung.length > 3 ? 2 : 3).map((k) => (   // ô cố định: tối đa 3 dòng (2 dòng + "+n khác"), mỗi dòng cắt "…" — đủ ở khung bên phải
                 <li key={k.loai + k.ma} className="truncate leading-snug">
                   {k.loai === 'mo_hinh' && <span className="text-teal-700">Luyện · </span>}
-                  <span className="font-medium text-slate-800">{k.ten ?? k.ma}</span>
+                  <span className="font-medium text-slate-800"><TenCT ten={k.ten ?? k.ma} /></span>
                   {k.con.length > 0 && <span className="text-slate-500"> · {k.con.length} dạng</span>}
                 </li>
               ))}
@@ -313,8 +314,8 @@ function KhungCa({ lop, ca, mon, khoi, sua, onDong, onVa, onBuilder }: {
                   <ul className="space-y-1.5">
                     {b.khung.map((k) => (
                       <li key={k.loai + k.ma}>
-                        <div className="font-medium">{k.loai === 'dang' && <span className="mr-1 rounded bg-sky-100 px-1.5 text-[11px] font-semibold text-sky-700">Học</span>}{k.loai === 'mo_hinh' && <span className="mr-1 rounded bg-teal-100 px-1.5 text-[11px] font-semibold text-teal-700">Luyện</span>}{k.ten ?? k.ma}</div>
-                        {k.con.length > 0 && <div className="mt-0.5 flex flex-wrap gap-1">{k.con.map((d) => <span key={d.ma} className="rounded bg-slate-100 px-1.5 py-0.5 text-[11.5px] text-slate-600">{d.ten ?? d.ma}</span>)}</div>}
+                        <div className="font-medium">{k.loai === 'dang' && <span className="mr-1 rounded bg-sky-100 px-1.5 text-[11px] font-semibold text-sky-700">Học</span>}{k.loai === 'mo_hinh' && <span className="mr-1 rounded bg-teal-100 px-1.5 text-[11px] font-semibold text-teal-700">Luyện</span>}<TenCT ten={k.ten ?? k.ma} /></div>
+                        {k.con.length > 0 && <div className="mt-0.5 flex flex-wrap gap-1">{k.con.map((d) => <span key={d.ma} className="rounded bg-slate-100 px-1.5 py-0.5 text-[11.5px] text-slate-600"><TenCT ten={d.ten ?? d.ma} /></span>)}</div>}
                       </li>
                     ))}
                   </ul>
@@ -398,7 +399,7 @@ function ChonBuoiCuaGt({ gt, mon, lop, ca, busy, onMoi, onChon }: {
             className="w-full rounded-lg border border-emerald-300 bg-emerald-50 px-2.5 py-1.5 text-left hover:bg-emerald-100 disabled:opacity-50">
             <div className="text-[11px] font-semibold uppercase tracking-wide text-emerald-700">✓ Dùng buổi kế tiếp</div>
             <div className="font-semibold text-slate-800">{tenBuoi(gt.ke_tiep.stt, gt.ke_tiep.tieu_de)}</div>
-            {gt.ke_tiep.khung.length > 0 && <div className="truncate text-[12px] text-slate-500">{gt.ke_tiep.khung.map((k) => k.ten ?? k.ma).join(' · ')}</div>}
+            {gt.ke_tiep.khung.length > 0 && <div className="truncate text-[12px] text-slate-500"><TenCT ten={gt.ke_tiep.khung.map((k) => k.ten ?? k.ma).join(' · ')} /></div>}
           </button>
         ) : <p className="text-[12px] text-slate-400">Đã dùng hết buổi soạn sẵn — bấm + Buổi mới để soạn tiếp.</p>}
       </div>
@@ -416,7 +417,7 @@ function ChonBuoiCuaGt({ gt, mon, lop, ca, busy, onMoi, onChon }: {
                 <span className="w-14 shrink-0 font-semibold text-slate-600">Buổi {i + 1}</span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate">{x.tieu_de ?? ''}</span>
-                  {x.nhom.length > 0 && <span className="block truncate text-[11.5px] text-slate-500">{x.nhom.map((n) => n.ten).join(' · ')}</span>}
+                  {x.nhom.length > 0 && <span className="block truncate text-[11.5px] text-slate-500"><TenCT ten={x.nhom.map((n) => n.ten).join(' · ')} /></span>}
                 </span>
                 {laHienTai ? <span className="shrink-0 text-[11.5px] text-indigo-600">đang gắn</span>
                   : daGanNgay ? <span className="shrink-0 text-[11.5px] text-slate-400">ca {ddmm(daGanNgay)}</span> : null}

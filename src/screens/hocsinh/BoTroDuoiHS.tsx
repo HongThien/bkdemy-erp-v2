@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { duoiTienTrinh, type DangDuoiHS, type DotDuoiHS } from '../../lib/hoctudau'
 import { ddmmVN, homNayVN } from '../../lib/tuan'
 import { ManHS, DauTrangHS, NutHS, NhanHS, MAU, THE, HEAD } from './skin/KhungHS'
+import { TenCT } from '../kho/ui'
 
 const ICON: Record<DangDuoiHS['trang_thai'], string> = { xong: '✅', dang_hoc: '📖', toi_luot: '▶️', khoa: '🔒', giay: '📄' }
 const NHAN: Record<DangDuoiHS['trang_thai'], string> = { xong: 'Xong', dang_hoc: 'Đang học', toi_luot: 'Tới lượt', khoa: 'Khoá', giay: 'Trên giấy' }
@@ -102,7 +103,7 @@ function Dot({ dot, onPickDang }: { dot: DotDuoiHS; onPickDang: (d: DangDuoiHS, 
 
         {tiep && dot.tong > 0 && dot.xong < dot.tong && (
           <NutHS onClick={() => onPickDang(tiep, dot.mon, dot.dangs.filter((x) => x.ma_chuyen_de === tiep.ma_chuyen_de))} className="mt-4 w-full">
-            {tiep.trang_thai === 'dang_hoc' ? 'Học tiếp' : 'Bắt đầu'}: {tiep.ten_dang} →
+            {tiep.trang_thai === 'dang_hoc' ? 'Học tiếp' : 'Bắt đầu'}: <TenCT ten={tiep.ten_dang} /> →
           </NutHS>
         )}
         {dot.tong > 0 && dot.xong === dot.tong && (
@@ -115,7 +116,7 @@ function Dot({ dot, onPickDang }: { dot: DotDuoiHS; onPickDang: (d: DangDuoiHS, 
         return (
           <div key={g.ma} className="mt-4">
             <div className="mb-2 flex items-baseline justify-between px-1">
-              <span className="text-[15px] font-bold" style={{ ...HEAD, color: MAU.ink }}>{g.ten}</span>
+              <span className="text-[15px] font-bold" style={{ ...HEAD, color: MAU.ink }}><TenCT ten={g.ten} /></span>
               <span className="text-[13px]" style={{ color: MAU.muted }}>{xong}/{g.dangs.length}</span>
             </div>
             <div className="flex flex-col gap-2.5 lg:grid lg:grid-cols-2">
@@ -129,7 +130,7 @@ function Dot({ dot, onPickDang }: { dot: DotDuoiHS; onPickDang: (d: DangDuoiHS, 
                     style={noi && d.ma_dang === tiep?.ma_dang ? { ...THE, border: `2px solid ${MAU.acc}` } : THE}>
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[14px] text-[22px]" style={{ background: MAU.surface2 }}>{ICON[d.trang_thai]}</span>
                     <span className="min-w-0 flex-1">
-                      <span className="block text-[15.5px] font-bold leading-tight" style={{ ...HEAD, color: d.trang_thai === 'xong' ? MAU.dung : MAU.ink }}>{d.ten_dang}</span>
+                      <span className="block text-[15.5px] font-bold leading-tight" style={{ ...HEAD, color: d.trang_thai === 'xong' ? MAU.dung : MAU.ink }}><TenCT ten={d.ten_dang} /></span>
                       <span className="mt-0.5 block text-[12.5px] leading-snug" style={{ color: MAU.muted }}>{chiTiet(d, truoc)}</span>
                     </span>
                     <span className="shrink-0 rounded-full px-2.5 py-0.5 text-[12px] font-bold"

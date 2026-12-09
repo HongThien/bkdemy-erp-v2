@@ -2,7 +2,7 @@
 // Câu = 1 đề chung + 4 mệnh đề, MỖI mệnh đề 1 dạng riêng (chọn dạng bất kỳ trong khối). Lưu ở dai_cau_hoi (menh_de jsonb).
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { listDungSaiByDang, createCauDungSai, updateCau, duyetCau, boDuyetCau, uploadKhoImage, callGeminiJson, buildDungSaiIngestPrompt, parseDungSaiJson, DUNGSAI_SCHEMA, type CauHoi, type MenhDe, type MapRow } from '../../lib/kho/api'
-import { inp, MathText } from './ui'
+import { inp, MathText, TenCT } from './ui'
 import SearchSelect from '../../components/SearchSelect'
 import { moBaoSai } from '../../components/BaoSaiCau'
 import { ImgInsertBar, insertImageAtCursor } from '../../components/ImgInsertBar'
@@ -46,7 +46,7 @@ export default function DungSaiPanel({ t2Ma, t2Ten, tbl, allDang, onClose }: {
     <div className="fixed inset-0 z-[70] flex flex-col bg-[#fafafb]">
       <div className="flex items-center gap-3 border-b border-slate-200 bg-white px-6 py-3">
         <button onClick={onClose} className="text-[14px] text-slate-500 hover:text-indigo-600">← Chuyên đề</button>
-        <span className="text-[15px] font-semibold text-slate-800">Đúng/Sai · {t2Ten}</span>
+        <span className="text-[15px] font-semibold text-slate-800">Đúng/Sai · <TenCT ten={t2Ten} /></span>
         <span className="text-[12px] text-slate-400">{caus.length} câu</span>
         <button onClick={() => setImporting(true)} className="ml-auto rounded-lg border border-indigo-200 bg-indigo-50 px-3.5 py-1.5 text-[13px] font-medium text-indigo-700 hover:bg-indigo-100" title="Đưa PDF/ảnh → AI tự bóc đề + 4 mệnh đề + đáp án; bạn chỉ sửa đáp án + gán dạng">📥 Nhập từ PDF/ảnh (AI)</button>
         <button onClick={() => setEditing('new')} className="rounded-lg bg-indigo-600 px-3.5 py-1.5 text-[13px] font-medium text-white shadow-sm hover:bg-indigo-500">+ Thêm thủ công</button>
@@ -82,7 +82,7 @@ export default function DungSaiPanel({ t2Ma, t2Ten, tbl, allDang, onClose }: {
                               <span className={`mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded text-[12px] font-bold text-white ${md.dap_an === 'D' ? 'bg-emerald-500' : 'bg-rose-500'}`}>{md.dap_an}</span>
                               <span className="shrink-0 text-[13px] font-semibold text-slate-500">{ABCD[i]})</span>
                               <span className="min-w-0 flex-1 text-[13px] text-slate-700"><MathText>{md.noi_dung}</MathText></span>
-                              <span className="shrink-0 rounded bg-violet-100 px-1.5 py-0.5 text-[11px] font-medium text-violet-600" title={md.ma_dang}>{tenDang(md.ma_dang)}</span>
+                              <span className="shrink-0 rounded bg-violet-100 px-1.5 py-0.5 text-[11px] font-medium text-violet-600" title={md.ma_dang}><TenCT ten={tenDang(md.ma_dang)} /></span>
                             </div>
                           ))}
                         </div>

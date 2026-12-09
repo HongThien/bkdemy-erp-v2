@@ -9,7 +9,7 @@ import {
   type CauDungSaiGanMau, type DaiDang, type LoGanMau, type MenhDeGanMau,
 } from '../../lib/kho/api'
 import DangPickerOne from '../../components/DangPickerOne'
-import { MathText } from './ui'
+import { MathText, TenCT } from './ui'
 
 type DangGan = { ma: string; ten: string; cd: string | null }
 const NHO: { lo: string | null; rows: CauDungSaiGanMau[]; dangs: DaiDang[]; vi: number; md: number; ganDay: DangGan[] } =
@@ -182,7 +182,7 @@ export default function GanMauDungSai({ lo, onClose, onDoiBanDo, nutChe }: { lo:
                           </div>
                           <div className="mt-2 pl-6 text-[12.5px]">
                             {mdDaGan(m)
-                              ? <span className="rounded-md bg-emerald-50 px-2 py-0.5 font-medium text-emerald-800">{m.ten_dang ?? m.ma_dang}{m.ten_chuyen_de ? <span className="font-normal text-emerald-700/80"> · {m.ten_chuyen_de}</span> : null}</span>
+                              ? <span className="rounded-md bg-emerald-50 px-2 py-0.5 font-medium text-emerald-800"><TenCT ten={m.ten_dang ?? m.ma_dang} />{m.ten_chuyen_de ? <span className="font-normal text-emerald-700/80"> · <TenCT ten={m.ten_chuyen_de} /></span> : null}</span>
                               : <span className="rounded-md bg-slate-100 px-2 py-0.5 text-slate-500">chưa gán dạng</span>}
                           </div>
                           {xemGiai && m.loi_giai && <div className="mt-2 border-t border-slate-100 pl-6 pt-2 text-[13px] text-slate-600"><MathText>{m.loi_giai}</MathText></div>}
@@ -216,7 +216,7 @@ export default function GanMauDungSai({ lo, onClose, onDoiBanDo, nutChe }: { lo:
                         className={`flex w-full items-baseline gap-2 rounded-lg border px-3 py-1.5 text-left transition disabled:opacity-50 ${
                           dang ? 'border-emerald-400 bg-emerald-50' : 'border-slate-200 bg-white hover:border-indigo-300 hover:bg-indigo-50/40'}`}>
                         <span className={`flex h-5 w-5 shrink-0 items-center justify-center rounded text-[11px] font-bold ${dang ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-500'}`}>{i + 1}</span>
-                        <span className="text-[13.5px] font-semibold text-slate-800">{d.ten_dang}</span>
+                        <span className="text-[13.5px] font-semibold text-slate-800"><TenCT ten={d.ten_dang} /></span>
                       </button>
                     </li>
                   )

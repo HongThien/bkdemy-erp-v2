@@ -8,6 +8,7 @@ import { useEffect, useState } from 'react'
 import { DauTrangHS, HEAD, MAU, ManHS, NutHS, TheHS, useLoi } from '../skin/KhungHS'
 import { anhDauNv, type NvId } from '../skin/nhanVat'
 import { layDangChuDe, TU_LUYEN_SO_CAU_MOI_LUOT, type DangChuDe } from '../../../lib/tuluyen'
+import { TenCT } from '../../kho/ui'
 
 export default function GioiThieuYeu({ mon, nv, khungGame, onBatDau, onBack }: {
   mon: string | null; nv?: NvId | null
@@ -48,7 +49,7 @@ export default function GioiThieuYeu({ mon, nv, khungGame, onBatDau, onBack }: {
             <p className="text-[13px] font-bold uppercase tracking-[0.08em]" style={{ color: MAU.muted }}>{y.dangYeu}</p>
             {yeuNhat.map((d) => (
               <div key={d.ma_dang} className="flex items-center gap-3 px-3 py-2" style={{ background: 'var(--sk-surface2)', borderRadius: 'var(--sk-radius)' }}>
-                <span className="min-w-0 flex-1 truncate text-[15.5px] font-semibold">{d.ten_dang}</span>
+                <span className="min-w-0 flex-1 truncate text-[15.5px] font-semibold"><TenCT ten={d.ten_dang} /></span>
                 <b className="text-[15.5px]" style={{ color: d.muc === 'yeu' ? MAU.sai : MAU.canhBao }}>{Math.round(d.pct ?? 0)}%</b>
               </div>
             ))}

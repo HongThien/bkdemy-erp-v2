@@ -5,7 +5,7 @@
 // Mọi chọn câu / chấm / đóng ca ở DB. Dùng lại TrangIn + NhapKetQua của phiếu giấy bổ trợ yếu, khung lý thuyết của kho (LyThuyetBlockView).
 import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { MathText, LT_CORE_CSS, LyThuyetBlockView } from '../kho/ui'
+import { MathText, LT_CORE_CSS, LyThuyetBlockView, TenCT } from '../kho/ui'
 import { parseLyThuyetBlocks } from '../../lib/lythuyetBlocks'
 import { inLayBaiGiay, listPhieuGiayCuaCa, type BaiInGiay, type CaTA } from '../../lib/botro_yeu_ca'
 import { type LyThuyetSauGio } from '../../lib/botro_nhe'
@@ -93,7 +93,7 @@ export function TrangInLyThuyet({ bai, onDong }: { bai: LyThuyetSauGio; onDong: 
         </div>
         {bai.dang.map((d, i) => (
           <section key={d.ma_dang} className="bk-dang mb-6">
-            <h2 className="mb-1 border-b border-slate-300 pb-1 text-[15px] font-bold">Dạng {i + 1}. {d.ten_dang}</h2>
+            <h2 className="mb-1 border-b border-slate-300 pb-1 text-[15px] font-bold">Dạng {i + 1}. <TenCT ten={d.ten_dang} /></h2>
             {d.ly_thuyet ? <NoiDung text={d.ly_thuyet} /> : <p className="text-[12.5px] italic text-slate-400">Dạng này chưa có lý thuyết trong bản đồ.</p>}
             {d.file_url && <a href={d.file_url} className="text-[12px] text-indigo-600">📎 Tài liệu kèm</a>}
             {d.vi_du && <div className="mt-2"><NoiDung text={d.vi_du.includes('##') ? d.vi_du : '##VD\n' + d.vi_du} /></div>}

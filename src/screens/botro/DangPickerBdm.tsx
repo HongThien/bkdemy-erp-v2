@@ -11,6 +11,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { getSoCauGiayDuoi, type DangChonDuoi } from '../../lib/botro_duoi'
 import type { MapRow } from '../../lib/kho/api'
 import { banDoGiayNgoaiBdm, NHANH_BDM } from '../../lib/tailieu'
+import { TenCT } from '../kho/ui'
 
 type Nhom = { ma: string; ten: string; dangs: DangChonDuoi[] }
 type ChuyenDe = { ma: string; ten: string; nhoms: Nhom[] }
@@ -113,7 +114,7 @@ export default function DangPickerBdm({ khoi, mon, dangs, selected, tenCu, onClo
                 {ngoai.map((m) => (
                   <label key={m} className={`flex cursor-pointer items-start gap-2 rounded-md border px-2.5 py-1.5 ${sel.has(m) ? 'border-amber-300 bg-white' : 'border-slate-100'}`}>
                     <input type="checkbox" checked={sel.has(m)} onChange={() => toggle(m)} className="mt-0.5" />
-                    <span className="min-w-0 flex-1 text-[13px] text-slate-700">{tenCu[m] ?? m}</span>
+                    <span className="min-w-0 flex-1 text-[13px] text-slate-700"><TenCT ten={tenCu[m] ?? m} /></span>
                     <span className="shrink-0 font-mono text-[10px] text-slate-400">{m}</span>
                   </label>
                 ))}
@@ -129,12 +130,12 @@ export default function DangPickerBdm({ khoi, mon, dangs, selected, tenCu, onClo
                 : baiThem.length === 0 ? <p className="text-sm text-slate-400">Không có {bdTab.donVi} khớp “{tim}”.</p>
                 : baiThem.map((g) => (
                   <div key={g.ma} className="mb-4">
-                    <div className="mb-1 text-[12px] font-bold uppercase tracking-wide text-slate-500">{g.ten}</div>
+                    <div className="mb-1 text-[12px] font-bold uppercase tracking-wide text-slate-500"><TenCT ten={g.ten} /></div>
                     <div className="grid grid-cols-2 gap-1">
                       {g.bais.map((b) => (
                         <label key={b.leafMa} className={`flex cursor-pointer items-start gap-2 rounded-md border px-2.5 py-1.5 ${sel.has(b.leafMa) ? 'border-indigo-300 bg-indigo-50/40' : 'border-slate-100 hover:bg-slate-50'}`}>
                           <input type="checkbox" checked={sel.has(b.leafMa)} onChange={() => toggle(b.leafMa)} className="mt-0.5" />
-                          <span className="min-w-0 flex-1 text-[13px] text-slate-700">{b.leafTen}</span>
+                          <span className="min-w-0 flex-1 text-[13px] text-slate-700"><TenCT ten={b.leafTen} /></span>
                           {bdTab.hienMa && <span className="shrink-0 font-mono text-[10px] text-slate-400">{b.leafMa}</span>}
                           {soIn && ((soIn[b.leafMa] ?? 0) > 0
                             ? <span className="shrink-0 rounded bg-slate-100 px-1.5 text-[10px] font-medium text-slate-500" title={`${soIn[b.leafMa]} ${bdTab.donViKho} in được phiếu`}>{soIn[b.leafMa]} {bdTab.donViKho}</span>
@@ -150,24 +151,24 @@ export default function DangPickerBdm({ khoi, mon, dangs, selected, tenCu, onClo
             : cay.length === 0 ? <p className="text-sm text-slate-400">Không có dạng khớp “{tim}”.</p>
             : cay.map((cd) => (
               <div key={cd.ma} className="mb-4">
-                <div className="mb-1 text-[12px] font-bold uppercase tracking-wide text-slate-500">{cd.ten}</div>
+                <div className="mb-1 text-[12px] font-bold uppercase tracking-wide text-slate-500"><TenCT ten={cd.ten} /></div>
                 {cd.chuyenDes.map((cde) => (
                   <div key={cde.ma} className="mb-3 rounded-lg border border-slate-100 p-2">
-                    {cde.ten && <div className="mb-1 text-[13px] font-semibold text-sky-700">{cde.ten}</div>}
+                    {cde.ten && <div className="mb-1 text-[13px] font-semibold text-sky-700"><TenCT ten={cde.ten} /></div>}
                     {cde.nhoms.map((n) => {
                       const mas = n.dangs.map((d) => d.ma_dang)
                       const allOn = mas.every((m) => sel.has(m))
                       return (
                         <div key={n.ma} className="mb-2">
                           <div className="mb-1 flex items-center gap-2">
-                            <span className="text-[12px] font-medium text-slate-600">{n.ten}</span>
+                            <span className="text-[12px] font-medium text-slate-600"><TenCT ten={n.ten} /></span>
                             <button onClick={() => toggleNhieu(mas, !allOn)} className="ml-auto rounded px-2 py-0.5 text-[11px] font-medium text-indigo-600 hover:bg-indigo-50">{allOn ? 'Bỏ cả nhóm' : 'Chọn cả nhóm'}</button>
                           </div>
                           <div className="grid grid-cols-2 gap-1">
                             {n.dangs.map((d) => (
                               <label key={d.ma_dang} className={`flex cursor-pointer items-start gap-2 rounded-md border px-2.5 py-1.5 ${sel.has(d.ma_dang) ? 'border-indigo-300 bg-indigo-50/40' : 'border-slate-100 hover:bg-slate-50'}`}>
                                 <input type="checkbox" checked={sel.has(d.ma_dang)} onChange={() => toggle(d.ma_dang)} className="mt-0.5" />
-                                <span className="min-w-0 flex-1 text-[13px] text-slate-700">{d.ten_dang}</span>
+                                <span className="min-w-0 flex-1 text-[13px] text-slate-700"><TenCT ten={d.ten_dang} /></span>
                                 {d.muc_do != null && <span className={`shrink-0 rounded px-1.5 text-[10px] font-bold text-white ${MAU_MUC[d.muc_do - 1] ?? 'bg-slate-400'}`}>{d.muc_do}</span>}
                               </label>
                             ))}

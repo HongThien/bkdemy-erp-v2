@@ -5,6 +5,7 @@
 import { useEffect, useState } from 'react'
 import { groupMap, khoiChayBanDoMoi, type Tier1Node } from '../lib/kho/api'
 import { khoCuaMon, nhanhCuaMon } from '../lib/tailieu'
+import { TenCT } from '../screens/kho/ui'
 
 // `pillsThem` = pill NGOÀI hệ dạng (vd "Hình" mô hình của MT — kho bài/lưới, không có dạng để liệt kê ở đây):
 // bấm → caller tự xử lý (đóng popup, cuộn tới khối Hình). Giữ đủ "3 tab Đại / Hình giải tích / Hình" Thùy chốt 21/08.
@@ -61,17 +62,17 @@ export default function DangPickerOne({ khoi, mon, nhanh, chonNhanh, pillsThem, 
             : tree.length === 0 ? <p className="text-sm text-slate-400">Khối này chưa có dạng{nhanhOpts.length > 1 ? ` ở bản đồ ${nhanhOpts.find((o) => o.ma === nh)?.ten ?? ''}` : ''}.</p>
             : tree.map((t1) => (
               <div key={t1.t1Ma} className="mb-4">
-                <div className="mb-1.5 text-[12px] font-bold uppercase tracking-wide text-slate-500">{t1.t1Ten}</div>
+                <div className="mb-1.5 text-[12px] font-bold uppercase tracking-wide text-slate-500"><TenCT ten={t1.t1Ten} /></div>
                 {t1.tier2s.map((t2) => {
                   const leaves = t2.leaves.filter((l) => !kw || l.leafTen.toLowerCase().includes(kw) || t2.t2Ten.toLowerCase().includes(kw))
                   if (!leaves.length) return null
                   return (
                     <div key={t2.t2Ma} className="mb-3 rounded-lg border border-slate-100 p-2.5">
-                      <div className="mb-1.5 text-[13px] font-semibold text-sky-700">{t2.t2Ten}</div>
+                      <div className="mb-1.5 text-[13px] font-semibold text-sky-700"><TenCT ten={t2.t2Ten} /></div>
                       <div className="grid grid-cols-2 gap-1.5 xl:grid-cols-3 max-md:grid-cols-1">
                         {leaves.map((l) => (
                           <button key={l.leafMa} onClick={() => onPick(l.leafMa, nh)}
-                            className="rounded-md border border-slate-200 px-3 py-2 text-left text-[13px] text-slate-700 transition hover:border-violet-400 hover:bg-violet-50">{l.leafTen}</button>
+                            className="rounded-md border border-slate-200 px-3 py-2 text-left text-[13px] text-slate-700 transition hover:border-violet-400 hover:bg-violet-50"><TenCT ten={l.leafTen} /></button>
                         ))}
                       </div>
                     </div>

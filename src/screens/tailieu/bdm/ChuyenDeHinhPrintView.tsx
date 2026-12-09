@@ -10,6 +10,7 @@ import { BaiHinhIn, CDH_CSS } from './HinhLuyenIn'
 import { CHROME_CSS, buildPagedCss, printWithFilename } from '../PrintView'
 import { AnhMmCtx, AnhPhaiCtx } from '../anhMmCtx'
 import { anhPhaiCua, type CauHinh } from '../../../lib/tailieu'
+import { TenCT } from '../../kho/ui'
 
 export default function ChuyenDeHinhPrintView({ id, onlyPhanId, onClose }: { id: string; onlyPhanId?: string; onClose: () => void }) {
   const [nd, setNd] = useState<CdhNoiDung | null>(null)
@@ -102,7 +103,7 @@ function Doc({ nd, gv, nguon }: { nd: CdhNoiDung; gv: boolean; nguon: Record<str
           {/* Khối bài chưa có mô hình in cuối phần, đầu "Bài tập khác"; phần CHỈ có khối này thì không lặp đầu (tên phần đã nói). */}
           {[...p.mo_hinh, ...(p.khac?.bai.length ? [{ phan_id: p.khac.phan_id, ten: p.mo_hinh.length ? 'Bài tập khác' : '', bai: p.khac.bai }] : [])].map((m) => (
             <div key={m.phan_id} className="cdh-mh">
-              {m.ten !== '' && <div className="cdh-mh-head">{m.ten ?? '(mô hình đã xoá khỏi bản đồ)'}</div>}
+              {m.ten !== '' && <div className="cdh-mh-head"><TenCT ten={m.ten ?? '(mô hình đã xoá khỏi bản đồ)'} /></div>}
               {m.bai.map((b) => { no += 1; return <BaiHinhIn key={b.ma_bai} b={b} no={no} gv={gv} nguon={nguon[b.ma_bai]} lines={ch.btvnLinesByCau?.[b.ma_bai] ?? 0} cheDo={ch.hinhCheDoByCau?.[b.ma_bai]} /> })}
             </div>
           ))}

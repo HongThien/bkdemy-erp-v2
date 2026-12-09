@@ -9,6 +9,7 @@ import {
 } from '../../lib/mucTieuTuan'
 import { PH_BASE } from '../../lib/ph-login'
 import { nhoBen } from '../../lib/nho'
+import { TenCT } from '../kho/ui'
 
 // rời tab quay lại = đúng chỗ cũ (CLAUDE §React)
 const NHO = nhoBen<{ tuan: string | null; khoa: string; data: MttTrungTam | null; lop: { id: string; ten: string } | null; hs: { id: string; ten: string } | null }>('muc_tieu_tuan', { tuan: null, khoa: '', data: null, lop: null, hs: null }, { luu: ['lop', 'hs'], trongNgay: ['tuan'] })
@@ -384,7 +385,7 @@ function DongNhom({ n, hsId, mon }: { n: MttNhom; hsId: string; mon: string }) {
   return (
     <div className="mb-1.5 rounded-lg border border-slate-200 px-2.5 py-1.5">
       <div className="flex items-center gap-1.5">
-        <span className="min-w-0 flex-1 truncate text-[12.5px] font-semibold text-slate-800" title={`${n.ten}${n.phan === 1 && nhanHoc(n.ngay_hoc) ? ` · ${nhanHoc(n.ngay_hoc)}` : ''}`}>{n.ten}</span>
+        <span className="min-w-0 flex-1 truncate text-[12.5px] font-semibold text-slate-800" title={`${n.ten}${n.phan === 1 && nhanHoc(n.ngay_hoc) ? ` · ${nhanHoc(n.ngay_hoc)}` : ''}`}><TenCT ten={n.ten} /></span>
         {/* nhãn = ĐẠT / CHƯA ĐẠT MỤC TIÊU TUẦN (Thùy 17/11 khuya) — cờ dat_mt DB tính sẵn, cùng điều kiện với tiến độ ⇒ đếm "Đạt" là ra % */}
         {n.p == null ? <span className="shrink-0 rounded-full bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-semibold text-slate-500">Chưa đo</span>
           : n.dat_mt != null && <span className={`shrink-0 rounded-full px-1.5 py-0.5 text-[10.5px] font-semibold ${n.dat_mt ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}`} title="So với mục tiêu tuần">{n.dat_mt ? 'Đạt' : 'Chưa đạt'}</span>}
@@ -411,7 +412,7 @@ function DongNhom({ n, hsId, mon }: { n: MttNhom; hsId: string; mon: string }) {
             const x = tt?.get(d.ma)
             return (
               <div key={d.ma} className="flex items-center gap-2 px-2.5 py-1.5 text-[12px]">
-                <span className="min-w-0 flex-1 truncate text-slate-700" title={d.ten}>{d.ten}</span>
+                <span className="min-w-0 flex-1 truncate text-slate-700" title={d.ten}><TenCT ten={d.ten} /></span>
                 {!tt ? <span className="shrink-0 text-[10.5px] text-slate-400">…</span>
                   : x ? <span className={`shrink-0 rounded-full px-2 py-0.5 text-[10.5px] font-semibold ${x.p == null ? 'bg-slate-100 text-slate-500' : x.p >= 80 ? 'bg-emerald-100 text-emerald-800' : x.p >= 50 ? 'bg-amber-100 text-amber-800' : 'bg-rose-100 text-rose-700'}`}>{x.p == null ? 'Chưa đo' : `${x.p}%`}</span>
                   : null}
@@ -465,7 +466,7 @@ function DongViec({ v, hsId, mon }: { v: MttViec; hsId: string; mon: string }) {
           {ds && ds.length === 0 && <p className="px-2.5 py-1 text-[11.5px] text-slate-400">Chưa có câu nào được chấm.</p>}
           {ds?.map((d) => (
             <div key={d.ma ?? '_'} className="flex items-center gap-2 px-2.5 py-1 text-[11.5px]">
-              <span className={`min-w-0 flex-1 truncate ${d.ma ? 'text-slate-700' : 'italic text-slate-400'}`} title={d.ten}>{d.ten}</span>
+              <span className={`min-w-0 flex-1 truncate ${d.ma ? 'text-slate-700' : 'italic text-slate-400'}`} title={d.ten}><TenCT ten={d.ten} /></span>
               <span className="shrink-0 text-slate-400">{d.so_cau} câu</span>
               <span className={`w-10 shrink-0 text-right font-bold ${d.pct >= 80 ? 'text-emerald-700' : d.pct >= 50 ? 'text-amber-700' : 'text-rose-600'}`}>{d.pct}%</span>
             </div>

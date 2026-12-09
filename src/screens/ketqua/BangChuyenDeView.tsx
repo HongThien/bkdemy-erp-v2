@@ -6,6 +6,7 @@ import { useEffect, useState, type CSSProperties } from 'react'
 import { dsDeDaThi, bangChuyenDe, type DeDaThi, type BangCD, type BangCDCot, type BangCDHS } from '../../lib/chamMT'
 import { MON_CO_KHO } from '../../lib/mon'
 import { useMonChon } from '../../hooks/useMonScope'
+import { TenCT } from '../kho/ui'
 
 // Bề rộng cột (px): chuyên đề tối thiểu COT_MIN rồi giãn đều theo màn; các cột còn lại cố định.
 const COT_TEN = 190, COT_LOP = 60, COT_DIEM = 64, COT_HANG = 64, COT_MIN = 92
@@ -146,7 +147,7 @@ export default function BangChuyenDeView() {
                     {bang.cot.map((c) => (
                       <th key={c.ma} onClick={() => bamCot(c.ma)} title={`${c.ten} (${c.ma})`} className={th}>
                         <div className="mb-0.5 text-center"><TagCap nc={c.nang_cao} nho /></div>
-                        <div className="line-clamp-3 text-center leading-tight">{c.ten}{muiTen(c.ma)}</div>
+                        <div className="line-clamp-3 text-center leading-tight"><TenCT ten={c.ten} />{muiTen(c.ma)}</div>
                       </th>
                     ))}
                     <th onClick={() => bamCot('diem')} className={`${th} text-center`}>Điểm{muiTen('diem')}</th>
@@ -223,7 +224,7 @@ function BangIn({ x }: { x: XuatInput }) {
             {x.cot.map((c, i) => (
               <div key={c.ma} style={{ display: 'flex', gap: F * 0.35, alignItems: 'baseline' }}>
                 <b style={{ whiteSpace: 'nowrap', color: '#3E8FD0' }}>{x.capNhan} {i + 1}:</b>
-                <span>{c.ten}</span>
+                <span><TenCT ten={c.ten} /></span>
               </div>
             ))}
           </div>

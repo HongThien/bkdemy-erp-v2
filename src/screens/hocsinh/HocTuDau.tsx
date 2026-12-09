@@ -18,7 +18,7 @@
 // ============================================================================
 import { useEffect, useState } from 'react'
 import { htdLoTrinh, htdLyThuyet, type DangHTD } from '../../lib/hoctudau'
-import { MathText } from '../kho/ui'
+import { MathText, TenCT } from '../kho/ui'
 import { ManHS, MAU, THE, THE_TRON, HEAD, NhanHS, useMonHS } from './skin/KhungHS'
 
 // Thùy 29/09: mọi màn theo STYLE (skin) em đang chọn — bỏ nền mây + chồng sách + khẩu hiệu + màu theo giới tính.
@@ -64,7 +64,7 @@ function CardBai({ t, icon, ten, sub, tag, onClick, disabled }: { t: Theme; icon
       <div className="flex items-start gap-3">
         <span className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-[18px] text-[28.5px]" style={{ background: t.iconTint }}>{icon}</span>
         <span className={`min-w-0 flex-1 pt-1 ${tag ? 'pr-14' : ''}`}>
-          <span className="block truncate text-[16.5px] font-extrabold leading-tight" style={{ ...HEAD, color: NAVY }}>{ten}</span>
+          <span className="block truncate text-[16.5px] font-extrabold leading-tight" style={{ ...HEAD, color: NAVY }}><TenCT ten={ten} /></span>
           <span className="mt-1 block text-[13px] leading-snug" style={{ color: t.sec }}>{sub}</span>
         </span>
         <span className="pt-1"><Chevron color={t.sec} /></span>
@@ -169,7 +169,7 @@ export function ChiTietDangHTD({ dang, dangCungChuyenDe, gioiTinh, onLyThuyet, o
     <Khung gioiTinh={gioiTinh}>
       <NutBack onBack={onBack} />
       <div className="flex items-start justify-between gap-2">
-        <h1 className="text-[22px] font-extrabold leading-tight tracking-tight" style={{ ...HEAD, color: NAVY }}>{dang.ten_dang}</h1>
+        <h1 className="text-[22px] font-extrabold leading-tight tracking-tight" style={{ ...HEAD, color: NAVY }}><TenCT ten={dang.ten_dang} /></h1>
         {dangCungChuyenDe.length > 0 && (
           <button onClick={() => setXemLoTrinh((v) => !v)} title="Xem lộ trình chuyên đề"
             className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[14.5px] font-bold" style={{ ...THE_TRON, borderRadius: '999px', color: t.sec }}>ⓘ</button>
@@ -184,7 +184,7 @@ export function ChiTietDangHTD({ dang, dangCungChuyenDe, gioiTinh, onLyThuyet, o
             <div key={d.ma_dang} className="flex items-center gap-2 rounded-lg px-2 py-1.5 text-[14px]"
               style={d.ma_dang === dang.ma_dang ? { background: t.iconTint, color: t.primary, fontWeight: 600 } : { color: t.sec }}>
               <span>{d.xong ? '✅' : d.mo ? '📖' : '🔒'}</span>
-              <span className="min-w-0 flex-1 truncate">{d.ten_dang}</span>
+              <span className="min-w-0 flex-1 truncate"><TenCT ten={d.ten_dang} /></span>
             </div>
           ))}
         </div>
@@ -214,7 +214,7 @@ export function LyThuyetHTD({ mon, dang, gioiTinh, onBack }: { mon: string; dang
   return (
     <Khung gioiTinh={gioiTinh}>
       <NutBack onBack={onBack} />
-      <h1 className="text-[22px] font-extrabold leading-tight tracking-tight" style={{ ...HEAD, color: NAVY }}>{dang.ten_dang}</h1>
+      <h1 className="text-[22px] font-extrabold leading-tight tracking-tight" style={{ ...HEAD, color: NAVY }}><TenCT ten={dang.ten_dang} /></h1>
       {state === 'dang_tai' && <p className="mt-6 px-4 py-5 text-center text-[14.5px]" style={{ ...THE, color: t.sec }}>Đang tải…</p>}
       {state === 'loi' && <p className="mt-6 px-4 py-5 text-center text-[14.5px]" style={{ ...THE, color: MAU.sai }}>{err}</p>}
       {state === 'san_sang' && (
@@ -291,7 +291,7 @@ export function LoTrinhDuoiHS({ mon, gioiTinh, onPickDang, onBack }: {
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[16.5px] font-extrabold leading-tight"
-                  style={{ ...HEAD, color: d.xong ? MAU.dung : hienTai ? t.primary : NAVY }}>{d.ten_dang}</span>
+                  style={{ ...HEAD, color: d.xong ? MAU.dung : hienTai ? t.primary : NAVY }}><TenCT ten={d.ten_dang} /></span>
                 {hienTai && <span className="mt-0.5 block text-[13px] font-semibold" style={{ color: t.primary }}>Đang học hôm nay</span>}
               </span>
               {d.mo && <Chevron color={t.sec} />}

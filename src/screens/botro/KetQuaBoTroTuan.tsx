@@ -5,6 +5,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { ketQuaBoTroTuan, type KetQuaTuan, type CaKetQua, type DangKetQua, type TienBo, type MucDang } from '../../lib/botro_dashboard'
 import { ddmmVN, thuCuaNgay } from '../../lib/tuan'
+import { TenCT } from '../kho/ui'
 
 const NHO = new Map<string, KetQuaTuan>() // rời màn rồi quay lại = còn số đã tải (bấm ↻ để tính lại)
 const hhmm = (t: string | null) => (t ? t.slice(0, 5) : '')
@@ -156,7 +157,7 @@ function DongCa({ c, mo, onBam }: { c: CaKetQua; mo: boolean; onBam: () => void 
                     const tb = TIEN_BO[d.tien_bo]
                     return (
                       <tr key={d.ma_dang} className="border-t border-slate-200/70">
-                        <td className="py-1.5 pr-3 font-medium text-slate-800">{d.ten_dang}</td>
+                        <td className="py-1.5 pr-3 font-medium text-slate-800"><TenCT ten={d.ten_dang} /></td>
                         <td className="py-1.5 pr-3"><ChipMuc muc={d.truoc_muc} score={d.truoc_score} n={d.truoc_n} /></td>
                         <td className="py-1.5 pr-3"><ChipMuc muc={d.nay_muc} score={d.nay_score} n={d.nay_n} /></td>
                         <td className={`py-1.5 pr-3 font-semibold ${tb.cls}`} title={tb.giai}>{tb.ten}</td>

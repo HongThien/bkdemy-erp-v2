@@ -9,7 +9,7 @@ import {
 import SearchSelect from '../../components/SearchSelect'
 import { fileToCanvases, canvasToJpegBase64, cropCanvasBox } from '../../lib/pdfRender'
 import type { BranchConfig, LyThuyetApi } from './branches'
-import { BacChip, Code, inp, Shell, Field, Row, Seg, Ghost, Actions, mucDoTone, readClipboardImageFile, LT_CORE_CSS, LyThuyetBlocksPreview } from './ui'
+import { BacChip, Code, inp, Shell, Field, Row, Seg, Ghost, Actions, mucDoTone, readClipboardImageFile, LT_CORE_CSS, LyThuyetBlocksPreview, TenCT } from './ui'
 import DangHub from './DangHub'
 import DungSaiPanel from './DungSaiBank'
 import ChoDuyetPanel from './ChoDuyetPanel'
@@ -225,7 +225,7 @@ export default function BanDo({ config, khoi }: { config: BranchConfig; khoi: st
                         {soThuTuCua(node.t2Ma, 4)}
                       </div>
                       <div className="min-w-0 flex-1 pt-0.5">
-                        <div className="text-[17px] font-semibold leading-snug text-slate-800 pr-12">{node.t2Ten}</div>
+                        <div className="text-[17px] font-semibold leading-snug text-slate-800 pr-12"><TenCT ten={node.t2Ten} /></div>
                         <div className="mt-1.5"><Code>{node.t2Ma}</Code></div>
                       </div>
                     </div>
@@ -234,7 +234,7 @@ export default function BanDo({ config, khoi }: { config: BranchConfig; khoi: st
                       {node.leaves.slice(0, 4).map((d) => (
                         <div key={d.leafMa} className="flex items-center gap-2.5">
                           <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-300" />
-                          <span className="min-w-0 flex-1 truncate text-[14px] text-slate-600">{d.leafTen}</span>
+                          <span className="min-w-0 flex-1 truncate text-[14px] text-slate-600"><TenCT ten={d.leafTen} /></span>
                           <BacChip bac={d.bac} size="sm" />
                         </div>
                       ))}
@@ -273,7 +273,7 @@ export default function BanDo({ config, khoi }: { config: BranchConfig; khoi: st
             </button>
             <div className="mb-4 flex items-end justify-between">
               <div className="flex items-center gap-2">
-                <h2 className="text-2xl font-semibold tracking-tight text-slate-900">{t2.t2Ten}</h2>
+                <h2 className="text-2xl font-semibold tracking-tight text-slate-900"><TenCT ten={t2.t2Ten} /></h2>
                 <Code>{t2.t2Ma}</Code>
                 {config.chuan && <PctBadge pct={pctChuyenDe(t2)} />}
                 <span className="text-xs text-slate-400">· {leaves.length} {leafLow}</span>
@@ -469,7 +469,7 @@ function LeafCard({ d, config, cau, lt, onOpen, onDelete, onChuyen, onGop, onLyT
           className="absolute right-[60px] top-2.5 flex h-6 w-6 items-center justify-center rounded-md text-[13px] text-slate-300 opacity-0 transition hover:bg-amber-50 hover:text-amber-600 group-hover:opacity-100">⇓</button>
       )}
 
-      <div className="pr-7 text-[17px] font-semibold leading-snug text-slate-900">{d.leafTen}</div>
+      <div className="pr-7 text-[17px] font-semibold leading-snug text-slate-900"><TenCT ten={d.leafTen} /></div>
       <div className="mt-2.5 flex flex-wrap items-center gap-2">
         {config.hasMucDo && d.mucDo != null && (
           <span className={`rounded-md px-2.5 py-1 text-[14px] font-semibold ring-1 ring-inset ${tone.chip}`}>Mức độ {d.mucDo}</span>
@@ -626,7 +626,7 @@ export function LyThuyetModal({ ma, ten, current, api, allowKhongCan, onClose, o
         {/* Header: hàng tiêu đề + hàng công cụ AI (tách 2 hàng cho khỏi chen) */}
         <div className="border-b border-slate-200 px-6 py-3 max-md:px-3 max-md:py-2">
           <div className="flex items-center gap-3 max-md:gap-2">
-            <h3 className="text-base font-semibold text-slate-900 max-md:min-w-0 max-md:flex-1 max-md:truncate max-md:text-[14px]">{dauTrang ? ten : `Lý thuyết · ${ten}`}</h3>
+            <h3 className="text-base font-semibold text-slate-900 max-md:min-w-0 max-md:flex-1 max-md:truncate max-md:text-[14px]"><TenCT ten={dauTrang ? ten : `Lý thuyết · ${ten}`} /></h3>
             <span className="hidden text-[12px] text-slate-400 lg:inline">soạn tay, hoặc upload ảnh/PDF → AI bóc LaTeX</span>
             {allowKhongCan && (
               <label className="flex shrink-0 cursor-pointer items-center gap-1.5 rounded-md border border-slate-200 px-2.5 py-1 text-[12px] font-medium text-slate-600 hover:border-slate-300">
@@ -853,7 +853,7 @@ function SuaNode({ config, editing, lopBac, onClose, onSaved }: {
   return (
     <Shell title={`Sửa ${leafLow} · ${editing.leafMa}`} onClose={onClose}>
       <div className="mb-3 rounded-md bg-slate-50 px-3 py-2 text-[11px] text-slate-500">
-        {editing.t1Ma} · {editing.t1Ten} › {editing.t2Ma} · {editing.t2Ten}
+        {editing.t1Ma} · <TenCT ten={editing.t1Ten} /> › {editing.t2Ma} · <TenCT ten={editing.t2Ten} />
         <span className="mt-0.5 block text-slate-400">Mã &amp; vị trí khoá khi sửa (đổi mã = gãy {config.countLabel} đang trỏ vào).</span>
       </div>
       <Field label={`Tên ${leafLow}`}>
@@ -902,8 +902,8 @@ function GopCauDangModal({ d, tree, onClose, onSaved }: {
   return (
     <Shell title={`Gộp CÂU dạng vào dạng khác`} onClose={onClose}>
       <div className="mb-3 rounded-md bg-amber-50 px-3 py-2 text-[12px] text-amber-800">
-        <div className="font-semibold">Nguồn: {d.leafTen}</div>
-        <div className="mt-0.5 text-amber-600/80">{d.leafMa} · {d.t1Ten} › {d.t2Ten}</div>
+        <div className="font-semibold">Nguồn: <TenCT ten={d.leafTen} /></div>
+        <div className="mt-0.5 text-amber-600/80">{d.leafMa} · <TenCT ten={d.t1Ten} /> › <TenCT ten={d.t2Ten} /></div>
       </div>
       <Field label="Dạng đích (gộp câu vào)">
         <SearchSelect value={dichMa} onChange={setDichMa} options={options} placeholder="Tìm dạng…" autoFocus />
@@ -987,8 +987,8 @@ function ChuyenDangModal({ d, tree, onClose, onSaved }: {
   return (
     <Shell title={`Chuyển dạng sang chuyên đề khác`} onClose={onClose}>
       <div className="mb-3 rounded-md bg-slate-50 px-3 py-2 text-[12px] text-slate-600">
-        <div className="font-semibold text-slate-800">{d.leafTen}</div>
-        <div className="mt-0.5 text-slate-400">{d.leafMa} · hiện ở: {d.t1Ten} › {d.t2Ten}</div>
+        <div className="font-semibold text-slate-800"><TenCT ten={d.leafTen} /></div>
+        <div className="mt-0.5 text-slate-400">{d.leafMa} · hiện ở: <TenCT ten={d.t1Ten} /> › <TenCT ten={d.t2Ten} /></div>
       </div>
       <Field label="Chuyên đề đích">
         <SearchSelect value={t2Ma} onChange={setT2Ma} options={options} placeholder="Tìm chuyên đề…" autoFocus />

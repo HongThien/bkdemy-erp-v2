@@ -17,6 +17,7 @@ import { KIT_LUC_DIA } from './kitLucDia'
 import { ANH_KIT } from './kitLucDia.anh'
 import { CHU_VIEN, Co, CssBan2D, MuiTen, Sao5, useChuyenDong } from './San2D'
 import { BeDaTam, QuaiTam } from './HinhTam'
+import { TenCT } from '../../../kho/ui'
 
 const RONG_MAC_DINH = [10, 10, 11, 12, 13, 16, 18, 20] // bề rộng công trình (% khung 1672) khi lục địa chưa có KIT_LUC_DIA — theo DESIGN.md kit băng
 const moTa = (c: ChangV) => (c.trang_thai === 'dat' ? 'đã hạ' : c.trang_thai === 'yeu' ? (c.hp != null ? `còn ${c.hp} đòn` : 'còn quái') : 'chưa gặp')
@@ -161,7 +162,7 @@ export function Chang2D({ luc, vung, b, onVe, onVao }: { luc: LucDiaV; vung: Vun
                     {i === toi && <span className="pointer-events-none absolute -translate-x-1/2" style={{ left: px, top: top - Math.max(30, h * 0.3) - 6 }}><MuiTen co={Math.max(30, Math.min(52, h * 0.3))} /></span>}
                     <span className="pointer-events-none absolute flex -translate-x-1/2 flex-col items-center text-center"
                       style={{ ...CHU_VIEN, left: px, top: Hs * 0.775, width: 'max-content', maxWidth: Math.max(130, Math.min(280, Math.min(i > 0 ? px - xsT[i - 1] : 1e9, i < n - 1 ? xsT[i + 1] - px : 1e9) - 12)), transform: chon || hov === x.ma ? 'scale(1.06)' : undefined /* đã có -translate-x-1/2 (thuộc tính translate) — không lặp translateX */ }}>
-                      <span className="block max-w-full text-[21px] font-extrabold leading-[1.15]" style={{ ...HEAD, color: 'var(--sk-ink)' }}><span style={{ color: 'var(--sk-acc)' }}>{i + 1}.</span> {x.ten}</span>
+                      <span className="block max-w-full text-[21px] font-extrabold leading-[1.15]" style={{ ...HEAD, color: 'var(--sk-ink)' }}><span style={{ color: 'var(--sk-acc)' }}>{i + 1}.</span> <TenCT ten={x.ten} /></span>
                       <Sao5 ti={x.trang_thai === 'dat' ? 1 : x.mastery ?? 0} co={28} />
                     </span>
                   </Fragment>
@@ -194,7 +195,7 @@ export function Chang2D({ luc, vung, b, onVe, onVao }: { luc: LucDiaV; vung: Vun
                 {i === toi && <span className="pointer-events-none absolute left-1/2 -translate-x-1/2" style={{ bottom: '100%', marginBottom: 2 }}><MuiTen co={Math.max(28, coBe * 0.4)} /></span>}
                 <span className="pointer-events-none absolute left-1/2 flex -translate-x-1/2 flex-col items-center text-center"
                   style={{ ...CHU_VIEN, top: '100%', marginTop: 4, width: 'max-content', maxWidth: Math.max(160, bc.gap * 0.9), transform: chon || hov === x.ma ? 'scale(1.06)' : undefined }}>
-                  <span className="block max-w-full text-[21px] font-extrabold leading-[1.15]" style={{ ...HEAD, color: 'var(--sk-ink)' }}><span style={{ color: 'var(--sk-acc)' }}>{i + 1}.</span> {x.ten}</span>
+                  <span className="block max-w-full text-[21px] font-extrabold leading-[1.15]" style={{ ...HEAD, color: 'var(--sk-ink)' }}><span style={{ color: 'var(--sk-acc)' }}>{i + 1}.</span> <TenCT ten={x.ten} /></span>
                   <Sao5 ti={x.trang_thai === 'dat' ? 1 : x.mastery ?? 0} co={28} />
                 </span>
               </div>

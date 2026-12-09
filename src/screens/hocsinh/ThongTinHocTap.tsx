@@ -16,6 +16,7 @@ import {
 } from '../../lib/tuluyen'
 import { getBXHDiemMTKhoi, type BXHDiemMTRow } from '../../lib/thanhtich'
 import { ManHS, DauTrangHS, MAU, THE, THE_TRON, HEAD } from './skin/KhungHS'
+import { TenCT } from '../kho/ui'
 
 // THEME giữ hình dạng cũ chỉ để `BXHList` (prop `t`) + `_THEME_TTHT` (AppHS demo) còn chạy; mọi giá trị giờ là biến skin.
 const NAVY = MAU.ink
@@ -157,7 +158,7 @@ function DangYeuScreen({ t, onBack }: { t: Theme; onBack: () => void }) {
                     <div className="flex items-center gap-2.5">
                       <span className="h-[10px] w-[10px] shrink-0 rounded-full" style={{ background: def.mau }} />
                       <div className="min-w-0 flex-1">
-                        <p className="truncate text-[15px] font-extrabold" style={{ color: NAVY }}>{d.ten_dang}</p>
+                        <p className="truncate text-[15px] font-extrabold" style={{ color: NAVY }}><TenCT ten={d.ten_dang} /></p>
                         {d.ten_chuyen_de && <p className="truncate text-[12px]" style={{ color: MAU.muted }}>{d.ten_chuyen_de}</p>}
                       </div>
                       <span className="shrink-0 rounded-full px-2 py-1 text-[11px] font-black" style={{ background: def.nen, color: def.mau }}>{def.ten}</span>

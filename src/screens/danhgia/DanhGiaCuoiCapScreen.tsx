@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from 'react'
 import { supabase } from '../../lib/supabase'
 import { useMonScope } from '../../hooks/useMonScope'
 import { bangLop, cacLan, khoiCuoiCap, nguongTang, TEN_KENH, XU_HUONG, type LanCC, type OCC, type TangCC } from '../../lib/danhGiaCuoiCap'
+import { TenCT } from '../kho/ui'
 
 type Lop = { id: string; ten_lop: string; khoi: string; mon: string }
 type Mo = { o: OCC; lan?: LanCC[]; loi?: string }
@@ -111,7 +112,7 @@ export default function DanhGiaCuoiCapScreen() {
                   <th className={`${th} sticky left-0 z-20 min-w-[170px] text-left`}>Học sinh</th>
                   {cot.map((c) => (
                     <th key={khoaO(c)} title={c.ten ?? c.nut} className={`${th} w-[124px] min-w-[124px] align-bottom`}>
-                      <div className="line-clamp-3 text-center leading-tight">{c.ten ?? c.nut}</div>
+                      <div className="line-clamp-3 text-center leading-tight"><TenCT ten={c.ten ?? c.nut} /></div>
                     </th>
                   ))}
                 </tr>

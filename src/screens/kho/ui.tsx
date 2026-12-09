@@ -383,6 +383,28 @@ export function MathText({ children, className, prefix, editable, hinh, hinhClas
   }
   return <>{raw.trim() ? <MathTextTho className={className}>{children}</MathTextTho> : null}<img src={hinh} alt="" className={hinhClassName ?? 'mt-2 max-h-72 rounded border border-slate-200 bg-white'} style={hinhStyle} /></>
 }
+
+// ── TÊN NÚT BẢN ĐỒ có công thức (Thùy 09/12: "tên dạng có code latex thì hiển thị ở mọi nơi đều phải hiện preview công thức",
+// cả builder lẫn bản in PDF). Tên dạng bài · nhóm · bài học… có thể chứa `$…$` (vd "Hằng đẳng thức $(a+b+c)^2$").
+// Khác MathText: một dòng, không tự in đậm chữ HOA, không xuống dòng, không bọc khối — đặt được giữa câu / trong tiêu đề.
+// Tên không có `$` ⇒ trả nguyên chữ (đã esc), không gọi KaTeX.
+const MATH_TEN_RE = /\$\$([\s\S]+?)\$\$|\$([^$]+?)\$/g
+/** HTML inline của một tên (dùng trong chuỗi HTML bản in). Chữ ngoài công thức được esc. */
+export function tenHtml(ten: string | null | undefined): string {
+  const s = ten ?? ''
+  if (!s.includes('$')) return esc(s)
+  const raw = balanceDollars(s)
+  let out = '', last = 0, m: RegExpExecArray | null
+  MATH_TEN_RE.lastIndex = 0
+  while ((m = MATH_TEN_RE.exec(raw))) { out += esc(raw.slice(last, m.index)); out += tex((m[1] ?? m[2]) as string, false); last = MATH_TEN_RE.lastIndex }
+  return out + esc(raw.slice(last))
+}
+/** Tên có công thức, dùng trong JSX (giữa câu, tiêu đề, chip, nút…). `ten` rỗng ⇒ `fallback`. */
+export function TenCT({ ten, fallback = '', className }: { ten: string | null | undefined; fallback?: string; className?: string }) {
+  const s = ten ?? fallback
+  if (!s.includes('$')) return className ? <span className={className}>{s}</span> : <>{s}</>
+  return <span className={className} dangerouslySetInnerHTML={{ __html: tenHtml(s) }} />
+}
 function MathTextTho({ children, className, prefix, editable }: { children: string | null | undefined; className?: string; prefix?: string; editable?: boolean }) {
   if (!editable && !prefix) {
     const h = html2Phan(epChuoi(children))
@@ -500,18 +522,18 @@ export function LyThuyetBlockView({ b }: { b: LyThuyetBlock }) {
   const tieuDe = b.tieuDe || LT_TIEU_DE_MAC_DINH[b.loai]
   switch (b.loai) {
     case 'dinh_nghia':
-      return <div className="pv-lt-dinhnghia"><span className="pv-lt-tag">{tieuDe}</span><MathText>{b.noiDung}</MathText></div>
+      return <div className="pv-lt-dinhnghia"><span className="pv-lt-tag"><TenCT ten={tieuDe} /></span><MathText>{b.noiDung}</MathText></div>
     case 'dinh_ly':
-      return <div className="pv-lt-dinhly"><span className="pv-lt-tag">{tieuDe}</span><MathText>{b.noiDung}</MathText></div>
+      return <div className="pv-lt-dinhly"><span className="pv-lt-tag"><TenCT ten={tieuDe} /></span><MathText>{b.noiDung}</MathText></div>
     case 'tinh_chat':
-      return <div className="pv-lt-tinhchat"><span className="pv-lt-tag">{tieuDe}</span><MathText>{b.noiDung}</MathText></div>
+      return <div className="pv-lt-tinhchat"><span className="pv-lt-tag"><TenCT ten={tieuDe} /></span><MathText>{b.noiDung}</MathText></div>
     case 'chu_y':
-      return <div className="pv-lt-chuy"><div><span className="pv-lt-tag">{tieuDe}</span><div className="pv-lt-body"><MathText>{b.noiDung}</MathText></div></div></div>
+      return <div className="pv-lt-chuy"><div><span className="pv-lt-tag"><TenCT ten={tieuDe} /></span><div className="pv-lt-body"><MathText>{b.noiDung}</MathText></div></div></div>
     case 'phuong_phap': {
       const buoc = splitPhuongPhapBuoc(b.noiDung)
       return (
         <div className="pv-lt-pp">
-          <span className="pv-lt-tag">{tieuDe}</span>
+          <span className="pv-lt-tag"><TenCT ten={tieuDe} /></span>
           {buoc.map((dong, i) => (
             <div className="pv-lt-pp-row" key={i}>
               <div className="pv-lt-pp-num">
@@ -529,7 +551,7 @@ export function LyThuyetBlockView({ b }: { b: LyThuyetBlock }) {
       const { nhan, than } = loiGiai ? splitLoiGiaiLabel(loiGiai) : { nhan: '', than: '' }
       return (
         <div className="pv-lt-vd-wrap">
-          <div className="pv-lt-vd"><span className="pv-lt-tag">{tieuDe}</span><MathText>{de}</MathText></div>
+          <div className="pv-lt-vd"><span className="pv-lt-tag"><TenCT ten={tieuDe} /></span><MathText>{de}</MathText></div>
           {loiGiai && (
             <div className="pv-lt-vd-giai">
               {nhan && <div className="pv-lt-vd-giai-nhan">{nhan}</div>}
@@ -543,11 +565,11 @@ export function LyThuyetBlockView({ b }: { b: LyThuyetBlock }) {
       return (
         <div className="pv-lt-nx">
           <div className="pv-lt-nx-quote">&ldquo;</div>
-          <div className="pv-lt-nx-body"><span className="pv-lt-tag">{tieuDe}</span><div className="pv-lt-nx-txt"><MathText>{b.noiDung}</MathText></div></div>
+          <div className="pv-lt-nx-body"><span className="pv-lt-tag"><TenCT ten={tieuDe} /></span><div className="pv-lt-nx-txt"><MathText>{b.noiDung}</MathText></div></div>
         </div>
       )
     case 'bai_tap':
-      return <div className="pv-lt-bt"><span className="pv-lt-tag">{tieuDe}</span><MathText>{b.noiDung}</MathText></div>
+      return <div className="pv-lt-bt"><span className="pv-lt-tag"><TenCT ten={tieuDe} /></span><MathText>{b.noiDung}</MathText></div>
     case 'nhan_giai':
       return <div className="pv-lt-vd-giai-nhan">{tieuDe}</div>
     default:

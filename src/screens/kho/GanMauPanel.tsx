@@ -6,7 +6,7 @@
 // Hàng đợi ⇒ gán xong VÁ TẠI CHỖ, không quét lại; rời màn quay lại đúng câu đang dở (cache module-level).
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { listDaiDang, listDaiGanMau, ganDaiMau, taoDaiDeXuatTraoDoi, type CauGanMau, type DaiDang, type LoGanMau } from '../../lib/kho/api'
-import { MathText } from './ui'
+import { MathText, TenCT } from './ui'
 import GanMauDungSai from './GanMauDungSai'
 
 const NHO: { lo: string | null; rows: CauGanMau[]; dangs: DaiDang[]; vi: number } = { lo: null, rows: [], dangs: [], vi: 0 }
@@ -195,7 +195,7 @@ function GanMauCau({ lo, onClose, onDoiBanDo, nutChe }: { lo: LoGanMau; onClose:
                           dang ? 'border-emerald-400 bg-emerald-50' : 'border-slate-200 bg-white hover:border-indigo-300 hover:bg-indigo-50/40'}`}>
                         <div className="flex items-baseline gap-2">
                           <span className={`flex h-5 w-5 shrink-0 items-center justify-center rounded text-[11px] font-bold ${dang ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-500'}`}>{i + 1}</span>
-                          <span className="text-[13.5px] font-semibold text-slate-800">{d.ten_dang}</span>
+                          <span className="text-[13.5px] font-semibold text-slate-800"><TenCT ten={d.ten_dang} /></span>
                         </div>
                         {d.mo_ta_ngan && <p className="mt-1 pl-7 text-[12px] leading-snug text-slate-500">{d.mo_ta_ngan}</p>}
                       </button>

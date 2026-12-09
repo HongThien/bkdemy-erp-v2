@@ -29,7 +29,7 @@ import { KHOI_OPTIONS, DEFAULT_KHOI, duyetCauAuto, listDangOptions, type LyThuye
 import { CauModal } from './DangHub'
 import { DungSaiModal } from './DungSaiBank'
 import { LyThuyetModal } from './BanDo'
-import { MathText, DeY, LoiGiaiXem, inp } from './ui'
+import { MathText, DeY, LoiGiaiXem, inp, TenCT } from './ui'
 import KhopBanDoMoiTab from '../duyetloigiai/KhopBanDoMoiTab'
 import HinhLuyenChuaPhanTab from '../duyetloigiai/HinhLuyenChuaPhanTab'
 import { demChuaPhanMoHinh } from '../../lib/kho/hinhCay'
@@ -568,7 +568,7 @@ function SoDoChuyenDe(p: {
                 <div className="flex flex-wrap items-center gap-1">
                   <span className="text-slate-400">Cũng có ở:</span>
                   {o.cung_co_o.map((c) => (
-                    <span key={c.chu_de_id} className="rounded bg-sky-50 px-1.5 text-[11px] text-sky-800">K{c.khoi} · {c.ten}</span>
+                    <span key={c.chu_de_id} className="rounded bg-sky-50 px-1.5 text-[11px] text-sky-800">K{c.khoi} · <TenCT ten={c.ten} /></span>
                   ))}
                 </div>
               )}
@@ -1200,7 +1200,7 @@ function NutXoa({ nhan, moTa, onXoa }: { nhan: string; moTa: string; onXoa: () =
 function DangCuGan({ ds, gon }: { ds: BdmDangCuRef[]; gon?: boolean }) {
   return (
     <div className={`flex flex-wrap gap-1 ${gon ? '' : 'border-b border-slate-100 px-4 py-1.5'}`} title="Dạng cũ (bản đồ đang chạy) đã gắn vào đây">
-      {ds.map((x) => <span key={x.ma} className="max-w-full truncate rounded bg-amber-50 px-1.5 text-[10.5px] text-amber-800">📦 {x.ten}</span>)}
+      {ds.map((x) => <span key={x.ma} className="max-w-full truncate rounded bg-amber-50 px-1.5 text-[10.5px] text-amber-800">📦 <TenCT ten={x.ten} /></span>)}
     </div>
   )
 }
@@ -1271,7 +1271,7 @@ function NganCu({ ds, batDauKeo, ketThucKeo, onGo, onDong }: {
                 </div>
                 {x.dich.map((d) => (
                   <div key={d.id} className="mt-0.5 flex items-center gap-1 text-[10.5px] text-emerald-700">
-                    <span className="flex-1 truncate">→ {d.nhan}</span>
+                    <span className="flex-1 truncate">→ <TenCT ten={d.nhan} /></span>
                     <button onClick={() => onGo(d.id, x.ten)} className="text-rose-400 hover:text-rose-600">gỡ</button>
                   </div>
                 ))}
@@ -2031,7 +2031,7 @@ function ChonDangBaiTrenCay({ cay, onClose, onPick }: { cay: BdmCay | null; onCl
             <button key={d.id} onClick={() => onPick(d.id)} className="flex w-full items-start gap-2 rounded-md px-2 py-1.5 text-left hover:bg-violet-50">
               <span className="mt-px shrink-0 text-[11px] font-bold text-violet-500">{d.so}</span>
               <span className="min-w-0 flex-1"><span className="text-[13px] text-slate-800"><MathText>{d.ten}</MathText></span>
-                <span className="block truncate text-[11px] text-slate-400">{d.duong}</span></span>
+                <span className="block truncate text-[11px] text-slate-400"><TenCT ten={d.duong} /></span></span>
             </button>
           ))}
         </div>

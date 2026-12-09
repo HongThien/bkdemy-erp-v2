@@ -7,7 +7,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import * as api from '../../lib/kho/api'
 import { NHAN_LOAI_CAU_HL, type BaiKho, type CheDoHL, type LoaiCauHL, type MoHinhLuyen, type YKho } from '../../lib/kho/hinhCay'
-import { MathText } from '../kho/ui'
+import { MathText, TenCT } from '../kho/ui'
 import { useNhanXet, NutCanSua, NhanXetCu } from './CanSua'
 import { useDeSau, NutDeSau, NhanDeSau } from './DeSau'
 
@@ -418,7 +418,7 @@ export function ChonMoHinh({ moHinhs, disabled, nhan, chinh, neoPhai, onChon }: 
               <button key={m.id} onClick={() => { onChon(m.id); setMo(false); setTu('') }}
                 className="flex w-full items-baseline gap-2 rounded px-2 py-1 text-left text-[12.5px] hover:bg-teal-50">
                 <span className="shrink-0 font-mono text-[11px] text-slate-400">{m.ma}</span>
-                <span className="min-w-0 flex-1 truncate text-slate-800">{m.ten}</span>
+                <span className="min-w-0 flex-1 truncate text-slate-800"><TenCT ten={m.ten} /></span>
                 <span className="shrink-0 text-[11px] text-slate-400">{m.so_bai} bài</span>
               </button>))}
           </div>

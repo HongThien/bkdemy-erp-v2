@@ -16,6 +16,7 @@ import { ddmmVN, thuCuaNgay } from '../../lib/tuan'
 import { tenHienThiDs } from '../../lib/hoten'
 import { BKTabHeader } from '../../components/bk/BKUI'
 import { CauCuaEmTA } from './CauCuaEmTA'
+import { TenCT } from '../kho/ui'
 
 export default function DuoiCaTA({ buoiId, onClose }: { buoiId: string; onClose: () => void }) {
   const [roster, setRoster] = useState<BuoiHocHS[]>([])
@@ -134,7 +135,7 @@ export default function DuoiCaTA({ buoiId, onClose }: { buoiId: string; onClose:
                 if (tt.trang_thai_dot !== 'can_duoi') return (
                   <div className="mt-2.5 rounded-xl bg-emerald-50 p-3 ring-1 ring-emerald-200">
                     <p className="text-[13px] font-bold text-emerald-800">✓ Đợt đuổi của em đã hoàn thành{tt.hoan_thanh_at ? ` ngày ${new Date(tt.hoan_thanh_at).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit', timeZone: 'Asia/Ho_Chi_Minh' })}` : ''} · {tt.so_dang_xong}/{tt.so_dang} dạng xong</p>
-                    {tt.dang_chua_xong.length > 0 && <p className="mt-1 text-[12px] text-slate-600">Dạng chưa xong lúc kết thúc: {tt.dang_chua_xong.map((d) => d.ten_dang).join(' · ')}</p>}
+                    {tt.dang_chua_xong.length > 0 && <p className="mt-1 text-[12px] text-slate-600">Dạng chưa xong lúc kết thúc: <TenCT ten={tt.dang_chua_xong.map((d) => d.ten_dang).join(' · ')} /></p>}
                     <p className="mt-1 text-[12px] text-slate-600">Buổi này được xếp từ trước khi đợt kết thúc nên không còn dạng nào để dạy / in. Em không cần học nữa thì báo Vận hành gỡ em khỏi buổi.</p>
                   </div>
                 )
@@ -180,7 +181,7 @@ export default function DuoiCaTA({ buoiId, onClose }: { buoiId: string; onClose:
                         <div key={d.ma_dang} className="mb-1.5 flex items-center gap-2 rounded-lg bg-white px-2.5 py-2 ring-1 ring-slate-200">
                           <span className="text-[16px]">{d.trang_thai === 'dang_hoc' ? '📖' : d.trang_thai === 'khoa' ? '🔒' : d.trang_thai === 'giay' ? '📄' : '▶️'}</span>
                           <div className="min-w-0 flex-1">
-                            <p className="truncate text-[13px] font-semibold text-slate-800">{d.ten_dang}</p>
+                            <p className="truncate text-[13px] font-semibold text-slate-800"><TenCT ten={d.ten_dang} /></p>
                             <p className="truncate text-[11.5px] text-slate-500">{chiTiet}</p>
                           </div>
                           {d.trang_thai === 'khoa' && (
@@ -215,7 +216,7 @@ export default function DuoiCaTA({ buoiId, onClose }: { buoiId: string; onClose:
                         <div className="mt-1 flex flex-col gap-1">
                           {xongDs.map((d) => (
                             <p key={d.ma_dang} className="flex items-center gap-2 text-[12.5px] text-slate-700">
-                              <span className="text-emerald-600">✓</span><span className="min-w-0 flex-1 truncate">{d.ten_dang}</span>
+                              <span className="text-emerald-600">✓</span><span className="min-w-0 flex-1 truncate"><TenCT ten={d.ten_dang} /></span>
                               <span className="shrink-0 text-[11.5px] text-slate-500">{d.noi_lam === 'ca' ? 'tại ca' : 'ở nhà'}{d.test_gan_nhat != null ? ` · ${d.test_gan_nhat}%` : ''}</span>
                             </p>
                           ))}

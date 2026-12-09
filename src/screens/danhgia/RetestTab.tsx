@@ -4,6 +4,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { retestTheoDoi, retestDoiNgay, type RetestTheoDoi } from '../../lib/botro_yeu'
 import { homNayVN, ddmmVN, thuCuaNgay } from '../../lib/tuan'
+import { TenCT } from '../kho/ui'
 
 type Loc = 'cho' | 'qua_han' | 'da_nop' | 'tat_ca'
 export default function RetestTab({ monF, khoiF }: { monF: string; khoiF: string }) {
@@ -67,7 +68,7 @@ export default function RetestTab({ monF, khoiF }: { monF: string; khoiF: string
                   <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
                     {r.dang.map((d) => (
                       <span key={d.ma_dang} title={d.ma_dang} className={`rounded-md px-2 py-0.5 text-[11.5px] ring-1 ${d.dat === true ? 'bg-emerald-50 text-emerald-800 ring-emerald-200' : d.dat === false ? 'bg-rose-50 text-rose-800 ring-rose-200' : 'bg-slate-50 text-slate-600 ring-slate-200'}`}>
-                        {d.ten_dang}{r.da_nop ? ` ${d.so_dung}/${d.so_cau}` : ` · ${d.so_cau} câu`}{d.dat === true ? ' ✓ đạt' : d.dat === false ? ' ✗ trượt → dạy lại' : ''}
+                        <TenCT ten={d.ten_dang} />{r.da_nop ? ` ${d.so_dung}/${d.so_cau}` : ` · ${d.so_cau} câu`}{d.dat === true ? ' ✓ đạt' : d.dat === false ? ' ✗ trượt → dạy lại' : ''}
                       </span>
                     ))}
                     {!r.da_nop && (doi?.id === r.bai_test_id ? (

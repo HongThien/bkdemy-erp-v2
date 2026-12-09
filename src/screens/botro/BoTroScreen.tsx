@@ -18,6 +18,7 @@ import { homNayVN, congNgay } from '../../lib/tuan'
 import SearchSelect, { norm } from '../../components/SearchSelect'
 import { tenNganHS, tenHienThiDs } from '../../lib/hoten'
 import { CauCuaEmTA } from '../ta/CauCuaEmTA'
+import { TenCT } from '../kho/ui'
 
 type Tab = 'canbu' | 'daxep' | 'xong' | 'khongbu'
 const TABS: { k: Tab; ten: string }[] = [{ k: 'canbu', ten: 'Cần bù' }, { k: 'daxep', ten: 'Đã xếp' }, { k: 'xong', ten: 'Hoàn thành' }, { k: 'khongbu', ten: 'Không bù' }]
@@ -644,7 +645,7 @@ export function BuoiBuDetail({ buoiId, readOnly = false, onClose }: { buoiId: st
                           return (
                             <div key={md} className="flex items-center gap-3">
                               <div className="w-[200px] shrink-0">
-                                <div className="truncate text-[13px] text-slate-700" title={tenDang(md, r.hoc_sinh_id)}>{tenDang(md, r.hoc_sinh_id)}</div>
+                                <div className="truncate text-[13px] text-slate-700" title={tenDang(md, r.hoc_sinh_id)}><TenCT ten={tenDang(md, r.hoc_sinh_id)} /></div>
                                 <div className="font-mono text-[10px] text-slate-400">{md}</div>
                               </div>
                               <div className="flex gap-1">{DG_LBL.map((d) => <button key={d.v} disabled={readOnly || dgXong} onClick={() => setDG(r.hoc_sinh_id, md, d.v)} className={`h-7 w-7 rounded text-[12px] font-bold ${cur === d.v ? `${d.on} text-white` : 'bg-slate-100 text-slate-400'}`}>{d.l}</button>)}</div>

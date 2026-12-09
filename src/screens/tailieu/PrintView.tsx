@@ -8,7 +8,7 @@ import { listLop } from '../../lib/nhansu'
 import { hsCoMatCuaBuoi, hsDangHocCuaLop, ngayBuoiHopLeCuaLop } from '../../lib/gami'
 import { congNgay } from '../../lib/tuan'
 import { BK_CSS, BtvnBkHead } from './bkPrint'
-import { MathText, LT_CORE_CSS, LyThuyetBlockView, BaiTapHeader, loiGiaiBanIn } from '../kho/ui'
+import { MathText, LT_CORE_CSS, LyThuyetBlockView, BaiTapHeader, loiGiaiBanIn, TenCT } from '../kho/ui'
 import { parseLyThuyetBlocks, laDauNhomBaiTap, demViDu, type TuyChonViDu } from '../../lib/lythuyetBlocks'
 import { uploadKhoFile, khucY, deCuaY } from '../../lib/kho/api'
 import type { CauHoi } from '../../lib/kho/api'
@@ -693,14 +693,14 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
             {/* MỤC KIẾN THỨC của Phần (chuyên đề / sổ tay kiến thức, mig 202612021605): văn bản theo thẻ, in trước các nhóm bài. Tắt "Lý thuyết" cả file ⇒ không in. */}
             {lt && (b.van_ban ?? []).map((v) => (
               <section key={v.phan_id} className="pv-sec">
-                <h2 className="pv-h-bt">{v.tieu_de}</h2>
+                <h2 className="pv-h-bt"><TenCT ten={v.tieu_de} /></h2>
                 <LyThuyetBody text={v.noi_dung} tuyChon={{ nhanViDu: 'Câu', viDuTruoc: cauTruoc.get(v.phan_id) ?? 0 }} />
               </section>
             ))}
             {b.nhom.map((n) => (
               <Fragment key={n.phan_id}>
                 <section className="pv-sec">
-                  <h2 className="pv-h-lt">Nhóm {n.stt}: {n.ten ?? ''}</h2>
+                  <h2 className="pv-h-lt">Nhóm {n.stt}: <TenCT ten={n.ten} /></h2>
                   {lt && n.hien_lt && n.ly_thuyet?.trim() && <LyThuyetBody text={n.ly_thuyet} />}
                   {lt && n.hien_lt && n.ly_thuyet_file_url && <a href={n.ly_thuyet_file_url} className="pv-filelink">📎 Tài liệu kèm</a>}
                 </section>
@@ -708,7 +708,7 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
                   <section key={d.phan_id} className="pv-sec gtbk-card">
                     <div className="gtbk-card-head">
                       <span className="gtbk-code">{n.stt}.{d.stt}</span>
-                      <div className="gtbk-card-title">{d.ten ?? ''}</div>
+                      <div className="gtbk-card-title"><TenCT ten={d.ten} /></div>
                       <span className="gtbk-pill">{pill}</span>
                     </div>
                     <div className="gtbk-card-body">
@@ -725,7 +725,7 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
                   <section className="pv-sec gtbk-card">
                     <div className="gtbk-card-head">
                       <span className="gtbk-code">{n.stt}</span>
-                      <div className="gtbk-card-title">{n.dang_bai.length ? 'Luyện thêm' : (n.ten ?? '')}</div>
+                      <div className="gtbk-card-title">{n.dang_bai.length ? 'Luyện thêm' : <TenCT ten={n.ten} />}</div>
                       <span className="gtbk-pill">{pill}</span>
                     </div>
                     <div className="gtbk-card-body">
@@ -810,7 +810,7 @@ function BuoiBlock({ buoi, gv, scope, lt = true, docTitle, ltCd, tenCd, linesByC
       {(() => { let no = 0; return moHinh.map((m) => (
         <section key={m.phan_id} className="pv-sec gtbk-card">
           <div className="gtbk-card-head">
-            <div className="gtbk-card-title">{m.ten ?? '(mô hình đã xoá khỏi bản đồ)'}</div>
+            <div className="gtbk-card-title"><TenCT ten={m.ten} fallback="(mô hình đã xoá khỏi bản đồ)" /></div>
             <span className="gtbk-pill">Luyện</span>
           </div>
           <div className="gtbk-card-body pv-cdh">{m.bai.map((b) => { no += 1; return <BaiHinhIn key={b.ma_bai} b={b} no={no} gv={gv} lines={linesByCau[b.ma_bai] ?? 0} cheDo={hinhCheDoByCau?.[b.ma_bai]} /> })}</div>
@@ -920,7 +920,7 @@ function DangBlock({ p, gv, lt = true, colByCau, hinhCheDoByCau, batDau = 0 }: {
       <div className="gtbk-card-head">
         {/* ref_ma trống = phần của ĐỀ THI gán vào buổi (không trỏ 1 dạng) ⇒ đầu card là tên phần của đề */}
         {p.ref_ma && <span className="gtbk-code">{p.ref_ma}</span>}
-        <div className="gtbk-card-title">{p.dang?.ten_dang ?? p.ref_ma ?? p.tieu_de}</div>
+        <div className="gtbk-card-title"><TenCT ten={p.dang?.ten_dang ?? p.ref_ma ?? p.tieu_de} /></div>
         <span className="gtbk-pill">Bài luyện</span>
       </div>
       <div className="gtbk-card-body">
@@ -963,7 +963,7 @@ function BtvnSheet({ btvns, luis = [], ontaps = [], gv, docTitle, buoiTitle, lin
           // ⭐ Fragment, KHÔNG <section> (Thùy 25/10 "trang đầu còn bị trống"): lớp box bọc cả phần = đúng lớp bug paged.js ở
           // .pv-buoi / groups.map (xem chú thích ở đó) — vẽ xong đầu phiếu rồi bỏ trắng trang 1, Phần 1 nhảy sang trang 2.
           <Fragment key={b.id}>
-            {!b.ref_ma && b.tieu_de && b.tieu_de !== 'Chưa phân dạng' && <h2 className="pv-h-dang">{b.tieu_de}</h2>}
+            {!b.ref_ma && b.tieu_de && b.tieu_de !== 'Chưa phân dạng' && <h2 className="pv-h-dang"><TenCT ten={b.tieu_de} /></h2>}
             <CauFlow items={itemsTheoDe(baiTheoDe(deThi as Parameters<typeof baiTheoDe>[0], b.caus), {
               gv, dong, next: () => ++no, tienTo: deCuong ? 'Bài' : 'Câu',
               col: (c, laY) => colByCau[c.ma_cau] ?? (laY ? 1 : kieuCols(b.kieu)), cheDo: (c) => hinhCheDoByCau?.[c.ma_cau],
@@ -983,7 +983,7 @@ function BtvnSheet({ btvns, luis = [], ontaps = [], gv, docTitle, buoiTitle, lin
           <div key={b.id} className="pv-sec gtbk-card">
             <div className="gtbk-card-head">
               {b.ref_ma && <span className="gtbk-code">{b.ref_ma}</span>}
-              <div className="gtbk-card-title">{b.dang?.ten_dang ?? b.ref_ma ?? b.tieu_de}</div>
+              <div className="gtbk-card-title"><TenCT ten={b.dang?.ten_dang ?? b.ref_ma ?? b.tieu_de} /></div>
               <span className="gtbk-pill">BTVN</span>
             </div>
             {/* Số câu đếm LIÊN TỤC xuyên các dạng (dạng 1: 1,2 → dạng 2: 3,4,5…) — KHÔNG reset mỗi dạng,
@@ -1000,7 +1000,7 @@ function BtvnSheet({ btvns, luis = [], ontaps = [], gv, docTitle, buoiTitle, lin
           <div key={v.phan_id} className="pv-sec gtbk-card">
             <div className="gtbk-card-head">
               {v.ma && <span className="gtbk-code">{v.ma}</span>}
-              <div className="gtbk-card-title">{v.ten ?? '(mô hình đã xoá khỏi bản đồ)'}</div>
+              <div className="gtbk-card-title"><TenCT ten={v.ten} fallback="(mô hình đã xoá khỏi bản đồ)" /></div>
               <span className="gtbk-pill">BTVN</span>
             </div>
             <div className="gtbk-card-body pv-cdh">{v.bai.map((b) => { hno += 1; return <BaiHinhIn key={b.ma_bai} b={b} no={hno} gv={gv} lines={linesByCau[b.ma_bai] ?? DEFAULT_BTVN_LINES} cheDo={hinhCheDoByCau?.[b.ma_bai]} /> })}</div>

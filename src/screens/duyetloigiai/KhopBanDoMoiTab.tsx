@@ -5,7 +5,7 @@
 // Sau mỗi quyết định: vá đúng câu tại chỗ (không tải lại cả danh sách), đếm cập nhật nền (CLAUDE.md §6).
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import SearchSelect, { type Opt } from '../../components/SearchSelect'
-import { MathText, LoiGiaiXem } from '../kho/ui'
+import { MathText, LoiGiaiXem, TenCT } from '../kho/ui'
 import {
   KHOP_CAP_LABEL, KHOP_HANG_LABEL, KHOP_HANG_MOTA, khopCoPhamVi, khopDem, khopDich, khopGiao, khopGo, khopGoiY, khopHang, khopLocDs, khopNguonDs, khopPhamVi, khopQuyet, khopUngVien,
   type KhopCap, type KhopCau, type KhopDem, type KhopDich, type KhopGoiY, type KhopHang, type KhopLocMuc, type KhopPhamVi,
@@ -352,8 +352,8 @@ function CauCard({ c, hang, dich, onQuyet, onXem, nx, onCanSua, deSauAt, onDeSau
                 {dsChon.map((o, i) => (
                   <button key={o.id} disabled={ban} onClick={() => chay(() => onQuyet(c, 'gan', o.id))}
                     className={`rounded-lg border px-3 py-2 text-left transition disabled:opacity-40 ${i === 0 && o.tag === 'de_xuat' ? 'border-emerald-300 bg-emerald-50 hover:bg-emerald-100' : 'border-slate-200 bg-white hover:border-indigo-300 hover:bg-indigo-50'}`}>
-                    <div className="text-[13px] font-semibold text-slate-800">{o.ten}</div>
-                    <div className="text-[11px] text-slate-500">{o.duong}</div>
+                    <div className="text-[13px] font-semibold text-slate-800"><TenCT ten={o.ten} /></div>
+                    <div className="text-[11px] text-slate-500"><TenCT ten={o.duong} /></div>
                     <div className="mt-0.5 text-[10.5px] text-slate-400">{TAG_GOI_Y[o.tag]}</div>
                   </button>
                 ))}

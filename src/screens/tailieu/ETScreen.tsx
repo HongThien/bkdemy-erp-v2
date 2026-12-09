@@ -14,7 +14,7 @@ import { listLop, type Lop } from '../../lib/nhansu'
 import { hsCoMatCuaBuoi } from '../../lib/gami'
 import { listCauByDang, khoiDungBanDoCu, LOAI_CAU, type CauHoi } from '../../lib/kho/api'
 import { fetchCausByMa } from '../../lib/ontap'
-import { MathText } from '../kho/ui'
+import { MathText, TenCT } from '../kho/ui'
 import { KhoPicker, DangPicker } from './TaiLieuBuilder'
 import ETPrintView from './ETPrintView'
 import SearchSelect from '../../components/SearchSelect'
@@ -539,7 +539,7 @@ export function ETEditor({ et, onClose, presetHinh, chiBanDoCu = false }: { et?:
                     : planRows.filter((p) => p.maDang).map((p, i) => (
                     <div key={p.maDang!} className="flex items-center gap-2">
                       <span className="w-6 shrink-0 text-center text-[12px] font-bold text-violet-600">{i + 1}</span>
-                      <span className="min-w-0 flex-1 truncate rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-[13px] text-slate-700" title={tenDang(p.maDang)}>{tenDang(p.maDang)}</span>
+                      <span className="min-w-0 flex-1 truncate rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-[13px] text-slate-700" title={tenDang(p.maDang)}><TenCT ten={tenDang(p.maDang)} /></span>
                       <span className="text-[12px] text-slate-400">×</span>
                       <input type="number" min={1} max={50} value={p.soCau}
                         onChange={(e) => { const v = Math.max(1, Math.min(50, +e.target.value || 1)); setPlanRows((rs) => rs.map((x) => (x.maDang === p.maDang ? { ...x, soCau: v } : x))) }}
@@ -594,7 +594,7 @@ export function ETEditor({ et, onClose, presetHinh, chiBanDoCu = false }: { et?:
                   <div className="flex items-start gap-2">
                   <span className="mt-1.5 w-6 shrink-0 text-center text-[13px] font-bold text-violet-600">{i + 1}</span>
                   <button onClick={() => khoi && setDangModal(i)} disabled={!khoi} className="w-56 shrink-0 rounded-md border border-slate-300 bg-white px-2.5 py-2 text-left text-[13px] hover:border-indigo-400 disabled:cursor-not-allowed disabled:bg-slate-50 disabled:text-slate-300">
-                    {r.maDang ? <span className="text-slate-700">{tenDang(r.maDang)}</span> : <span className={khoi ? 'text-indigo-500' : ''}>{khoi ? '+ chọn dạng…' : 'chọn lớp trước'}</span>}
+                    {r.maDang ? <span className="text-slate-700"><TenCT ten={tenDang(r.maDang)} /></span> : <span className={khoi ? 'text-indigo-500' : ''}>{khoi ? '+ chọn dạng…' : 'chọn lớp trước'}</span>}
                   </button>
                   <div className="min-w-0 flex-1 pt-1">
                     {c ? <div className="truncate text-[13px] text-slate-700"><MathText>{c.noi_dung}</MathText></div>

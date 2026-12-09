@@ -13,7 +13,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocDang, ChonDang } from './LocDang'
 import { nhanhCuaMon, NHANH_LABEL, listFormTnChoDuyet, duyetFormTn, duyetFormTnBatch, tuChoiFormTn, listMcqRule, mcqMetric, type FormTnChoDuyet, type LuaChonTn, type KhoMon, type McqRule, type McqMetric } from '../../lib/kho/api'
-import { MathText, inp } from '../kho/ui'
+import { MathText, inp, TenCT } from '../kho/ui'
 import { myNhanSuId } from '../../lib/nhansu'
 import { useNhanXet, NutCanSua, NhanXetCu, DongChoSua } from './CanSua'
 import { useDeSau, NutDeSau, NhanDeSau } from './DeSau'
@@ -180,7 +180,7 @@ export default function TracNghiemAiTab({ mon, khoi }: { mon: string; khoi: stri
                     </label>
                     <span className="rounded bg-violet-50 px-2 py-0.5 font-medium text-violet-700">{NHANH_LABEL[r.mon]}</span>
                     <span className="font-mono text-slate-500">{r.ma_cau}</span>
-                    <span>{r.ten_dang}</span>
+                    <span><TenCT ten={r.ten_dang} /></span>
                     <span>· đáp số kho <code className="rounded bg-slate-100 px-1">{r.dap_an_kho}</code> → <b>{r.key_gia_tri}</b></span>
                     <span>· đúng <b className="text-emerald-700">{r.dap_an}</b></span>
                     <NhanDeSau at={deSau.luc(r.mon, r.id)} />

@@ -14,6 +14,7 @@ import { baiTapCuaToi, sinhLoLuyenBt, sinhTestBt, mauNgayTreo, TEN_THU, type Bai
 import { layBaiTestCaNhan } from '../../lib/botro_yeu_ca'
 import type { BaiTestCuaHS } from '../../lib/testonline'
 import { ddmmVN } from '../../lib/tuan'
+import { TenCT } from '../kho/ui'
 
 type LamBaiProps = { baiTestId: string; hocSinhId: string; onXong: () => void; doneCaption?: string; doneExtra?: ReactNode; desktop?: boolean }
 type LamETProps = { test: BaiTestCuaHS; hocSinhId: string; onXong: () => void }
@@ -128,7 +129,7 @@ export default function BaiTapGiaoHS({ hocSinhId, desktop, onXong, LamBai, LamET
               <div className="flex items-start gap-3">
                 <span className="flex h-[52px] w-[52px] shrink-0 items-center justify-center rounded-[16px] text-[26px]" style={{ background: MAU.surface2 }}>{d.tra_loi === 0 ? '🎯' : '📖'}</span>
                 <span className="min-w-0 flex-1 pt-0.5">
-                  <span className="block text-[16px] font-extrabold leading-tight" style={{ ...HEAD, color: MAU.ink }}>{d.ten ?? d.ma_dang}</span>
+                  <span className="block text-[16px] font-extrabold leading-tight" style={{ ...HEAD, color: MAU.ink }}><TenCT ten={d.ten ?? d.ma_dang} /></span>
                   <span className="mt-1 block text-[13px]" style={{ color: MAU.muted }}>{d.so_lo ? `${d.so_lo} lô đã luyện` : 'chưa luyện'}</span>
                 </span>
                 {d.tra_loi > 0 && <NhanHS mau={MAU.dung}>{d.dung}/{d.tra_loi} đúng</NhanHS>}
@@ -194,7 +195,7 @@ export default function BaiTapGiaoHS({ hocSinhId, desktop, onXong, LamBai, LamET
           <TheHS className="p-4">
             {ds.xong.map((x) => (
               <p key={x.id} className="py-0.5 text-[14px]" style={{ color: MAU.ink }}>
-                ✓ {x.ten} <span style={{ color: MAU.muted }}>— {x.dong_kieu === 'test' ? `test ${x.test_dung ?? 0}/${x.test_tong ?? 0}, sau ${x.so_ngay} ngày` : 'thầy cô đã bỏ nhóm này'}</span>
+                ✓ <TenCT ten={x.ten} /> <span style={{ color: MAU.muted }}>— {x.dong_kieu === 'test' ? `test ${x.test_dung ?? 0}/${x.test_tong ?? 0}, sau ${x.so_ngay} ngày` : 'thầy cô đã bỏ nhóm này'}</span>
               </p>
             ))}
           </TheHS>

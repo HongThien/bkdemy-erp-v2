@@ -8,7 +8,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { listDeXuat, quyetDeXuat, DE_XUAT_KHO, type KhoDeXuat, type DeXuat, type DeXuatKetQua } from '../../lib/kho/api'
 import DangPickerOne from '../../components/DangPickerOne'
-import { MathText } from './ui'
+import { MathText, TenCT } from './ui'
 
 // 03/10: dùng chung mọi kho có luồng đề xuất (registry DE_XUAT_KHO — Đại, KHTN). Cache theo (kho, khối).
 const NHO: { khoa: string | null; rows: DeXuat[]; scrollTop: number } = { khoa: null, rows: [], scrollTop: 0 }
@@ -127,7 +127,7 @@ function TheDeXuat({ r, kho, khoi, onXong }: { r: DeXuat; kho: KhoDeXuat; khoi: 
     <li className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
       <div className="mb-3 flex flex-wrap items-center gap-2 text-[12px]">
         <span className={`rounded-md border px-2 py-0.5 font-semibold ${nl.cls}`}>{nl.icon} {nl.ten}</span>
-        {r.loai === 'cum_moi' && r.ten_dang && <span className="text-slate-500">trong dạng <b className="text-slate-700">{r.ten_dang}</b></span>}
+        {r.loai === 'cum_moi' && r.ten_dang && <span className="text-slate-500">trong dạng <b className="text-slate-700"><TenCT ten={r.ten_dang} /></b></span>}
         <span className="ml-auto text-slate-400">{r.cau.length} câu làm chứng</span>
       </div>
 
@@ -152,7 +152,7 @@ function TheDeXuat({ r, kho, khoi, onXong }: { r: DeXuat; kho: KhoDeXuat; khoi: 
             <p className="mt-1 whitespace-pre-wrap text-[13.5px] text-slate-700">{r.ly_do}</p>
           </div>
           {r.ten_dang_gan_nhat && (
-            <div className="text-[12.5px] text-slate-500">Dạng gần nhất: <b className="text-slate-700">{r.ten_dang_gan_nhat}</b> <span className="font-mono text-[11px] text-slate-400">{r.dang_gan_nhat}</span></div>
+            <div className="text-[12.5px] text-slate-500">Dạng gần nhất: <b className="text-slate-700"><TenCT ten={r.ten_dang_gan_nhat} /></b> <span className="font-mono text-[11px] text-slate-400">{r.dang_gan_nhat}</span></div>
           )}
         </div>
 

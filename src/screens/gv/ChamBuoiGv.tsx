@@ -19,6 +19,7 @@ import { tenHienThiDs } from '../../lib/hoten'
 import { ChuongBaoDong, ChipCanhBao, useDangTaiLieu, hopDang } from '../../components/ChuongBaoDong'
 import type { BuoiViewGv } from './GvHome'
 import { ddmmVN, thuCuaNgay } from '../../lib/tuan'
+import { TenCT } from '../kho/ui'
 
 // Đ/C/S đánh giá per dạng — thống nhất quy tắc với ERP DanhGiaTab (Đ=1 hiểu · C=0.5 một phần · S=0 chưa).
 const DG_SCORES: { v: DanhGiaDiem; lbl: string; sel: string }[] = [
@@ -167,7 +168,7 @@ function EtRefPanel({ buoi, roster, tenDang, napTenDang }: {
               {probs.map((p) => (
                 <th key={p.id} className="min-w-[92px] border-b border-slate-200 px-2 py-1.5 text-center align-top">
                   <div className="text-[12px] font-bold text-slate-700">{laOHinh(p) ? `Bài ${p.hinh_nhan}` : `Câu ${p.problem_no}`}</div>
-                  <div className="mx-auto max-w-[88px] truncate text-[10.5px] font-medium text-violet-600">{laOHinh(p) ? 'Hình' : tenDang(p.ma_dang)}</div>
+                  <div className="mx-auto max-w-[88px] truncate text-[10.5px] font-medium text-violet-600"><TenCT ten={laOHinh(p) ? 'Hình' : tenDang(p.ma_dang)} /></div>
                 </th>
               ))}
             </tr>
@@ -302,7 +303,7 @@ function DanhGiaPanel({ buoi, roster, tenDang, napTenDang, onChange }: {
                     return (
                       <div key={md} className="flex items-center gap-2 rounded-xl bg-slate-50 px-2.5 py-1.5">
                         <div className="min-w-0 flex-1">
-                          <p className="truncate text-[12px] font-semibold text-slate-600">{tenDang(md)}</p>
+                          <p className="truncate text-[12px] font-semibold text-slate-600"><TenCT ten={tenDang(md)} /></p>
                           <div className="mt-0.5 flex flex-wrap gap-0.5">
                             {baiDang.map((p) => {
                               const g = grades.find((x) => x.problem_id === p.id && x.hoc_sinh_id === hsId)

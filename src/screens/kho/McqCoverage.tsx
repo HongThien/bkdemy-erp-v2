@@ -5,7 +5,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { fetchMcqCoverage, fetchMcqCauThieu, type McqDangRow, type McqCauThieu } from '../../lib/kho/api'
 import { pctColor } from './BanDo'
-import { MathText } from './ui'
+import { MathText, TenCT } from './ui'
 
 const NHANH_TABS: { key: 'dai' | 'hgt'; label: string }[] = [{ key: 'dai', label: 'Đại số' }, { key: 'hgt', label: 'Hình giải tích' }]
 const pct = (co: number, tong: number) => (tong > 0 ? Math.round((co / tong) * 100) : null)
@@ -88,7 +88,7 @@ function BarRow({ label, co, tong, pct, active, small, onClick }: {
       className={`flex w-full items-center gap-3 rounded-lg border px-3 py-2 text-left transition ${
         active ? 'border-indigo-300 bg-indigo-50' : 'border-slate-200 bg-white hover:border-slate-300'
       }`}>
-      <span className={`flex-shrink-0 ${small ? 'w-56 text-[12px]' : 'w-28 text-[13px] font-semibold'} truncate text-slate-700`}>{label}</span>
+      <span className={`flex-shrink-0 ${small ? 'w-56 text-[12px]' : 'w-28 text-[13px] font-semibold'} truncate text-slate-700`}><TenCT ten={label} /></span>
       <div className={`relative flex-1 overflow-hidden rounded-full bg-slate-100 ${small ? 'h-2' : 'h-3'}`}>
         <div className="h-full rounded-full transition-all" style={{ width: `${pct ?? 0}%`, backgroundColor: col }} />
       </div>
@@ -112,7 +112,7 @@ function ChiTietDang({ nhanh, dang, onClose }: { nhanh: 'dai' | 'hgt'; dang: Mcq
       <div className="absolute inset-x-[12%] inset-y-10 flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-[#f5f5f7] shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center gap-3 border-b border-slate-200 bg-white px-5 py-3">
           <div>
-            <div className="text-[15px] font-semibold text-slate-900">{dang.ma_dang} — {dang.ten_dang}</div>
+            <div className="text-[15px] font-semibold text-slate-900">{dang.ma_dang} — <TenCT ten={dang.ten_dang} /></div>
             <div className="text-[12px] text-slate-500">Khối {dang.khoi} · còn thiếu {dang.tong_tln - dang.co_mcq}/{dang.tong_tln} câu</div>
           </div>
           <button onClick={onClose} className="ml-auto flex h-8 w-8 items-center justify-center rounded-md text-slate-400 hover:bg-slate-100">✕</button>

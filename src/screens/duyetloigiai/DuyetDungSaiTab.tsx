@@ -11,7 +11,7 @@ import { useLocDang, ChonDang } from './LocDang'
 import { useLocNguon, ChonNguon } from './LocNguon'
 import { nhanhCuaMon, NHANH_LABEL, listHangDuyetDs, duyetMenhDe, duyetCauDs, tuChoiCauHangDuyet, laDangCho, khoiChayBanDoMoi, listBdmChuDeKhoi,
   type CauDungSaiDuyet, type MenhDeHop, type MenhDeCon, type KhoMon, type SuaMenhDe, type SuaCauDuyet } from '../../lib/kho/api'
-import { MathText, inp } from '../kho/ui'
+import { MathText, inp, TenCT } from '../kho/ui'
 import { SolutionField } from '../kho/DangHub'
 import DangPickerOne from '../../components/DangPickerOne'
 import { myNhanSuId } from '../../lib/nhansu'
@@ -235,8 +235,8 @@ function The({ r, mon, busyAll, bdm, chuDes, onVaMenhDe, onXong, nx, onCanSua, d
         </span>
         {r.so_thieu_dang > 0 && <span className="rounded bg-amber-100 px-2 py-0.5 font-medium text-amber-800" title="Dạng ghi trong jsonb không còn trong bản đồ (renumber) — chọn dạng mới rồi duyệt">⚠ {r.so_thieu_dang} mệnh đề chưa gán dạng</span>}
         {r.ten_de_goc && <span className="text-slate-400" title="Tên đề/tài liệu gốc">📄 {r.ten_de_goc}</span>}
-        {!bdm && r.bdm_trang_thai === 'gan' && <span className="rounded bg-violet-50 px-1.5 py-0.5 text-violet-700" title="AI gán vào dạng bài của bản đồ mới (dai_bdm_gan_cau) — chờ Thùy xác nhận">🆕 {r.bdm_chu_de} › {r.bdm_nhom} › {r.bdm_dang_bai}</span>}
-        {!bdm && r.bdm_trang_thai === 'chua_khop' && <span className="rounded bg-amber-50 px-1.5 py-0.5 text-amber-700" title={r.bdm_ly_do ?? ''}>⚠ Chưa khớp dạng bài ({r.bdm_chu_de}){r.bdm_ly_do ? ` — ${r.bdm_ly_do}` : ''}</span>}
+        {!bdm && r.bdm_trang_thai === 'gan' && <span className="rounded bg-violet-50 px-1.5 py-0.5 text-violet-700" title="AI gán vào dạng bài của bản đồ mới (dai_bdm_gan_cau) — chờ Thùy xác nhận">🆕 <TenCT ten={r.bdm_chu_de} /> › <TenCT ten={r.bdm_nhom} /> › <TenCT ten={r.bdm_dang_bai} /></span>}
+        {!bdm && r.bdm_trang_thai === 'chua_khop' && <span className="rounded bg-amber-50 px-1.5 py-0.5 text-amber-700" title={r.bdm_ly_do ?? ''}>⚠ Chưa khớp dạng bài (<TenCT ten={r.bdm_chu_de} />){r.bdm_ly_do ? ` — ${r.bdm_ly_do}` : ''}</span>}
         {!r.kho_chuan && <span className="rounded bg-rose-50 px-1.5 py-0.5 text-rose-700" title="Chỗ chọn câu cho HS/ET không lấy câu này tới khi duyệt">ngoài kho chuẩn</span>}
         <span className="text-slate-400">· vào kho {fmtTs(r.created_at)}</span>
         <NhanDeSau at={deSauAt} />
@@ -266,14 +266,14 @@ function The({ r, mon, busyAll, bdm, chuDes, onVaMenhDe, onXong, nx, onCanSua, d
             {chuDes.map((c) => <option key={c.id} value={c.id}>{c.ten}</option>)}
           </select>
           {doiChuDe && <span className="text-indigo-600">ghi khi Duyệt câu{cdGoc ? ` (trước: ${r.bdm_chu_de ?? cdGoc})` : ''}</span>}
-          {!laDangCho(r.dang_chinh) && <span className="text-slate-400" title="Dạng đại diện bản đồ cũ — chỉ lưu trữ">dạng cũ: {r.ten_dang} <code>{r.dang_chinh}</code></span>}
+          {!laDangCho(r.dang_chinh) && <span className="text-slate-400" title="Dạng đại diện bản đồ cũ — chỉ lưu trữ">dạng cũ: <TenCT ten={r.ten_dang} /> <code>{r.dang_chinh}</code></span>}
         </div>
       ) : (
       <div className="mb-3 flex flex-wrap items-center gap-2 text-[12px]">
         <span className="text-slate-400">Dạng đại diện:</span>
         <button onClick={() => setPickDang(true)} disabled={busy || busyAll} title="Đổi dạng đại diện (mở bảng tìm dạng)"
           className={`rounded-md border px-2.5 py-1 text-left font-medium hover:border-indigo-400 hover:bg-indigo-50 ${doiDang ? 'border-indigo-400 bg-indigo-50 text-indigo-800' : 'border-slate-200 text-slate-700'}`}>
-          📁 {dang.cd ? <span className="text-slate-400">{dang.cd} › </span> : null}{dang.ten} <code className="ml-1 text-[11px] text-slate-400">{dang.ma}</code>
+          📁 {dang.cd ? <span className="text-slate-400"><TenCT ten={dang.cd} /> › </span> : null}<TenCT ten={dang.ten} /> <code className="ml-1 text-[11px] text-slate-400">{dang.ma}</code>
         </button>
       </div>
       )}
@@ -373,11 +373,11 @@ function MenhDeRow({ r, h, mon, bdm, busyAll, onVa }: { r: Row; h: MenhDeHop; mo
               <button onClick={() => setDung(false)} disabled={dis} className={`px-2.5 py-0.5 font-medium ${!dung ? 'bg-rose-500 text-white' : 'text-slate-500 hover:bg-slate-50'}`}>Sai</button>
             </div>
             {doiDung && <span className="text-indigo-600">đã đổi Đ/S</span>}
-            {bdm ? (dang && !laDangCho(dang.ma) ? <><span className="text-slate-300">|</span><span className="text-slate-400" title="Dạng ý bản đồ cũ — chỉ lưu trữ">dạng cũ: {dang.ten}</span></> : null) : <>
+            {bdm ? (dang && !laDangCho(dang.ma) ? <><span className="text-slate-300">|</span><span className="text-slate-400" title="Dạng ý bản đồ cũ — chỉ lưu trữ">dạng cũ: <TenCT ten={dang.ten} /></span></> : null) : <>
             <span className="text-slate-300">|</span>
             <button onClick={() => setPick(true)} disabled={dis} title={thieuDang ? 'Mệnh đề chưa có dạng hợp lệ — chọn dạng' : 'Đổi dạng của mệnh đề này'}
               className={`rounded-md border px-2 py-0.5 text-left font-medium hover:border-indigo-400 hover:bg-indigo-50 ${thieuDang ? 'border-amber-400 bg-amber-50 text-amber-800' : doiDang ? 'border-indigo-400 bg-indigo-50 text-indigo-800' : 'border-slate-200 text-slate-700'}`}>
-              {dang ? <>📁 {dang.cd ? <span className="text-slate-400">{dang.cd} › </span> : null}{dang.ten} <code className="ml-1 text-[11px] text-slate-400">{dang.ma}</code></>
+              {dang ? <>📁 {dang.cd ? <span className="text-slate-400"><TenCT ten={dang.cd} /> › </span> : null}<TenCT ten={dang.ten} /> <code className="ml-1 text-[11px] text-slate-400">{dang.ma}</code></>
                 : <>⚠ chưa gán dạng{h.ma_dang ? <> · <code className="text-[11px] line-through">{h.ma_dang}</code> không còn trong bản đồ</> : null}</>}
             </button>
             {con?.dang_ai_de_xuat && con.dang_ai_de_xuat !== (dang?.ma ?? '') && <span className="text-slate-400" title="Dạng AI/gốc gán lúc vào kho">gốc: <code>{con.dang_ai_de_xuat}</code></span>}

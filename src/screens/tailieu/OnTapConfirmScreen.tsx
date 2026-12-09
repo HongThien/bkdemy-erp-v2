@@ -9,6 +9,7 @@ import { saveOnTapConfig, appendOnTapToBtvnDoc, fetchCausByMa, fetchTenDangByMa,
 import { useStore } from '../../store/useStore'
 import OnTapEditor from '../../components/OnTapEditor'
 import { cauItemParts, CauColumns, CauFlow, CHROME_CSS } from './PrintView'
+import { TenCT } from '../kho/ui'
 
 export default function OnTapConfirmScreen({ masterId, buoiId, tenBuoi, lopId, tenLop, ngay, khoi, mon, nhanh, regularBtvn, onClose, onConfirmed }: {
   masterId: string; buoiId: string; tenBuoi: string; lopId: string; tenLop: string; ngay: string; khoi: string; mon: string; nhanh?: string | null
@@ -92,7 +93,7 @@ export default function OnTapConfirmScreen({ masterId, buoiId, tenBuoi, lopId, t
               {regularShown.length === 0 && ontapPreview.length === 0 && <p className="text-center text-[13px] italic text-slate-400">Buổi này chưa có câu BTVN nào ở giáo trình.</p>}
               {regularShown.map((b) => (
                 <div key={b.id} className="pv-sec">
-                  <h2 className="pv-h-dang">Dạng {b.ref_ma}: {b.dang?.ten_dang ?? b.ref_ma}</h2>
+                  <h2 className="pv-h-dang">Dạng {b.ref_ma}: <TenCT ten={b.dang?.ten_dang ?? b.ref_ma} /></h2>
                   <CauColumns cols={kieuCols(b.kieu)} parts={b.caus.map((c) => { bno += 1; return { key: c.ma_cau, ...cauItemParts({ no: bno, c, gv, lines: gv ? 0 : DEFAULT_BTVN_LINES }) } })} />
                 </div>
               ))}
@@ -101,7 +102,7 @@ export default function OnTapConfirmScreen({ masterId, buoiId, tenBuoi, lopId, t
                   <h2 className="pv-h-ontap">PHẦN ÔN TẬP</h2>
                   {ontapPreview.map((d, i) => (
                     <div key={i} className="pv-sec">
-                      <h2 className="pv-h-dang">{d.ten_dang}</h2>
+                      <h2 className="pv-h-dang"><TenCT ten={d.ten_dang} /></h2>
                       <CauFlow items={d.caus.map((c) => { bno += 1; return { key: c.ma_cau, cols: d.colByCau[c.ma_cau] ?? 1, ...cauItemParts({ no: bno, c, gv, lines: gv ? 0 : (d.linesByCau[c.ma_cau] ?? DEFAULT_BTVN_LINES) }) } })} />
                     </div>
                   ))}

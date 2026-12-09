@@ -8,7 +8,7 @@ import { addBuoi, updatePhan, updateTaiLieu, anhPhaiCua, DEFAULT_BTVN_LINES, typ
 import { xoaBuoi, loiDoc, datCoPhan, nguonCau } from '../../../lib/tailieuBdm'
 import { cdhNoiDung, cdhDatMoHinh, cdhDatBai, cdhDatBtvn, cdhCayChon, hhCayChon, hhCau, hhCauLop, hhDatBai, hhDatCau, hhGoiY, hhYMeta, type HhYMeta, type CdhNoiDung, type CdhPhan, type CdhMoHinh, type CdhBai, type CdhChonMoHinh, type CdhChonChuDe, type HhBai, type HhChonBai, type HhCauKho } from '../../../lib/chuyenDeHinh'
 import { khoCuaMoHinh, demKhoMoHinh, type ChuoiKho, type DemKho } from '../../../lib/kho/hinhCay'
-import { MathText, DeY, LoiGiaiXem, inp } from '../../kho/ui'
+import { MathText, DeY, LoiGiaiXem, inp, TenCT } from '../../kho/ui'
 import { MAU_PRESET, AnhMmCtl, AnhXem, CheDoHinhBtn } from '../TaiLieuBuilder'
 import ChuyenDeHinhPrintView from './ChuyenDeHinhPrintView'
 import { ngayBuoi, THU, ddmm, tuDate } from '../../../lib/giaoTrinhTuan'
@@ -166,12 +166,12 @@ export default function ChuyenDeHinhBuilder({ id, onClose, laGiaoTrinh = false }
               <div className="ml-2 border-l border-slate-100 pl-1">
                 {(p.hoc ?? []).map((h) => (
                   <button key={h.phan_id} onClick={() => jump(h.phan_id)} className="block w-full truncate rounded px-2 py-1 text-left text-[12px] text-sky-700 hover:bg-slate-100">
-                    📖 {h.ten ?? h.ma_bai} <span className="text-slate-300">({h.caus.length}+{h.btvn?.caus.length ?? 0})</span>
+                    📖 <TenCT ten={h.ten ?? h.ma_bai} /> <span className="text-slate-300">({h.caus.length}+{h.btvn?.caus.length ?? 0})</span>
                   </button>
                 ))}
                 {p.mo_hinh.map((m) => (
                   <button key={m.phan_id} onClick={() => jump(m.phan_id)} className="block w-full truncate rounded px-2 py-1 text-left text-[12px] text-slate-600 hover:bg-slate-100">
-                    {m.ten ?? '—'} <span className="text-slate-300">({m.bai.length})</span>
+                    <TenCT ten={m.ten ?? '—'} /> <span className="text-slate-300">({m.bai.length})</span>
                   </button>
                 ))}
               </div>
@@ -210,7 +210,7 @@ export default function ChuyenDeHinhBuilder({ id, onClose, laGiaoTrinh = false }
                           <button onClick={() => doiChoMh(p, i, i - 1)} disabled={i === 0} className="text-[10px] text-white/70 hover:text-white disabled:opacity-25">▲</button>
                           <button onClick={() => doiChoMh(p, i, i + 1)} disabled={i === p.mo_hinh.length - 1} className="text-[10px] text-white/70 hover:text-white disabled:opacity-25">▼</button>
                         </span>
-                        <span className="text-[14px] font-semibold">{m.ma ? `${m.ma} · ` : ''}{m.ten ?? <i className="font-normal opacity-80">(mô hình đã xoá khỏi bản đồ)</i>}</span>
+                        <span className="text-[14px] font-semibold">{m.ma ? `${m.ma} · ` : ''}{m.ten != null ? <TenCT ten={m.ten} /> : <i className="font-normal opacity-80">(mô hình đã xoá khỏi bản đồ)</i>}</span>
                         <span className="text-[11px] text-white/80">{m.bai.length} bài</span>
                         {xemLop && <button onClick={() => setChonBai({ phan: p, mh: m })} disabled={!m.id} className="ml-auto shrink-0 rounded-md bg-white px-2.5 py-1 text-[12px] font-medium text-teal-700 hover:bg-teal-50 disabled:opacity-40">✎ Chọn bài</button>}
                         {/* Thùy 08/11: giáo trình từng bị đổ sẵn cả kho bài khi thêm mô hình (mig 202611081556 đã thôi) — bỏ hết 1 lần rồi chọn lại.
@@ -378,7 +378,7 @@ export function ChonMoHinh({ khoi, daChon, onClose, onConfirm }: { khoi: string;
       <button key={mh.id} onClick={() => bat(mh.id)} className={`flex w-full items-center gap-2 rounded-md border px-2.5 py-1.5 text-left text-[13px] ${on ? 'border-teal-500 bg-teal-50 text-teal-800' : 'border-slate-200 bg-white text-slate-700 hover:border-teal-300'}`}>
         <span className={`flex h-5 w-5 shrink-0 items-center justify-center rounded text-[11px] font-bold ${on ? 'bg-teal-600 text-white' : 'bg-slate-100 text-slate-400'}`}>{on ? chon.indexOf(mh.id) + 1 : ''}</span>
         <span className="font-mono text-[11px] text-slate-400">{mh.ma}</span>
-        <span className="min-w-0 flex-1 truncate">{mh.ten}</span>
+        <span className="min-w-0 flex-1 truncate"><TenCT ten={mh.ten} /></span>
         <span className={`shrink-0 text-[11px] ${so ? 'text-slate-400' : 'text-amber-600'}`}>{so} bài</span>
       </button>
     )
@@ -396,7 +396,7 @@ export function ChonMoHinh({ khoi, daChon, onClose, onConfirm }: { khoi: string;
             : cay.chuDe.length === 0 ? <p className="text-sm text-slate-400">Khối {khoi} chưa có chủ đề Hình–Luyện trên bản đồ mới.</p>
             : cay.chuDe.map((cd) => (
               <div key={cd.id} className="mb-5">
-                <div className="mb-2 text-[14px] font-bold text-slate-800">{cd.ten}</div>
+                <div className="mb-2 text-[14px] font-bold text-slate-800"><TenCT ten={cd.ten} /></div>
                 <div className="grid gap-1 md:grid-cols-2">
                   {(nhomCua.get(cd.id) ?? []).map(theMh)}
                   {!(nhomCua.get(cd.id) ?? []).length && <div className="text-[12px] italic text-slate-300">chưa có mô hình</div>}
@@ -433,7 +433,7 @@ function ChonBai({ moHinhId, ten, daChon, khoa, onClose, onConfirm }: { moHinhId
     <div className="fixed inset-0 z-[70] bg-slate-900/50 backdrop-blur-sm" onClick={onClose}>
       <div className="absolute inset-x-16 inset-y-8 flex flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center gap-3 border-b border-slate-200 px-6 py-3">
-          <h3 className="text-base font-semibold text-slate-900">Chọn bài · {ten}</h3>
+          <h3 className="text-base font-semibold text-slate-900">Chọn bài · <TenCT ten={ten} /></h3>
           <button onClick={onClose} className="ml-auto text-slate-400 hover:text-slate-700">✕</button>
         </div>
         <div className="min-h-0 flex-1 overflow-auto px-6 py-4">
@@ -562,7 +562,7 @@ function HocCard({ h, cfg, xemLop, xemBtvn, canUp, canDown, onMove, onBo, onLt, 
           <button onClick={() => onMove(1)} disabled={!canDown} className="text-[10px] text-white/70 hover:text-white disabled:opacity-25">▼</button>
         </span>
         <span className="text-[12px] font-semibold text-white/80">📖 Học</span>
-        <span className="text-[14px] font-semibold">{h.ten ?? <i className="font-normal opacity-80">(bài học đã xoá khỏi kho)</i>}</span>
+        <span className="text-[14px] font-semibold">{h.ten != null ? <TenCT ten={h.ten} /> : <i className="font-normal opacity-80">(bài học đã xoá khỏi kho)</i>}</span>
         <span className="font-mono text-[10.5px] text-white/70">{h.ma_bai}</span>
         <label className="ml-auto flex items-center gap-1 text-[11.5px] text-white/90" title={h.co_ly_thuyet ? 'In lý thuyết của bài học' : 'Bài học chưa có lý thuyết'}>
           <input type="checkbox" checked={h.hien_lt} disabled={!h.co_ly_thuyet} onChange={onLt} /> Lý thuyết{!h.co_ly_thuyet && ' (chưa có)'}
@@ -615,7 +615,7 @@ export function ChonBaiHoc({ khoi, daChon, onClose, onConfirm, ghiChu }: { khoi:
             : ds.length === 0 ? <p className="text-sm text-slate-400">Khối {khoi} chưa có bài học Hình.</p>
             : nhom.map((g) => (
               <div key={g.ten} className="mb-5">
-                <div className="mb-2 text-[14px] font-bold text-slate-800">{g.ten}</div>
+                <div className="mb-2 text-[14px] font-bold text-slate-800"><TenCT ten={g.ten} /></div>
                 <div className="grid gap-1.5 md:grid-cols-2">
                   {g.bai.map((b) => {
                     const on = chon.includes(b.ma_bai)
@@ -623,7 +623,7 @@ export function ChonBaiHoc({ khoi, daChon, onClose, onConfirm, ghiChu }: { khoi:
                       <button key={b.ma_bai} onClick={() => bat(b.ma_bai)} className={`flex w-full items-center gap-2 rounded-md border px-2.5 py-1.5 text-left text-[13px] ${on ? 'border-sky-500 bg-sky-50 text-sky-800' : 'border-slate-200 bg-white text-slate-700 hover:border-sky-300'}`}>
                         <span className={`flex h-5 w-5 shrink-0 items-center justify-center rounded text-[11px] font-bold ${on ? 'bg-sky-600 text-white' : 'bg-slate-100 text-slate-400'}`}>{on ? chon.indexOf(b.ma_bai) + 1 : ''}</span>
                         <span className="font-mono text-[11px] text-slate-400">{b.ma_bai}</span>
-                        <span className="min-w-0 flex-1 truncate">{b.ten}</span>
+                        <span className="min-w-0 flex-1 truncate"><TenCT ten={b.ten} /></span>
                         {b.co_ly_thuyet && <span className="shrink-0 text-[10.5px] text-emerald-600">✓LT</span>}
                         <span className={`shrink-0 text-[11px] ${b.so_cau ? 'text-slate-400' : 'text-amber-600'}`}>{b.so_cau} câu</span>
                       </button>
@@ -700,7 +700,7 @@ export function ChonCauHoc({ maBai, ten, daChon, khoa, coKhoLop = false, macDinh
     <div className="fixed inset-0 z-[70] bg-slate-900/50 backdrop-blur-sm" onClick={onClose}>
       <div className="absolute inset-x-16 inset-y-8 flex flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center gap-3 border-b border-slate-200 px-6 py-3">
-          <h3 className="text-base font-semibold text-slate-900">Chọn câu · {ten}</h3>
+          <h3 className="text-base font-semibold text-slate-900">Chọn câu · <TenCT ten={ten} /></h3>
           {coKhoLop && <div className="ml-3 flex gap-0.5 rounded-lg bg-slate-100 p-0.5">
             {([['lop', '🏫 Kho trên lớp', lop], ['luyen', '📚 Kho luyện tập', luyen]] as const).map(([k, nhan, ds]) => (
               <button key={k} onClick={() => setNguon(k)} className={`rounded-md px-3 py-1 text-[12.5px] font-medium ${nguon === k ? 'bg-white text-sky-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'}`}>

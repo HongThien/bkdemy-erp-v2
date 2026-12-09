@@ -10,6 +10,7 @@ import { moHinhLuyenCuaKhoi, type MoHinhLuyen } from '../../lib/kho/hinhCay'
 import { ChonMoHinh } from '../duyetloigiai/HinhLuyenChuaPhanTab'
 import type { DauTag, KhoTag } from '../../lib/kho/tagCau'
 import { DauTagCau, HopTagCau, NutTagCau, type TagCauApi } from '../kho/TagCau'
+import { TenCT } from '../kho/ui'
 
 /** Dạng người tự chọn ở hộp "Dạng khác…" — chưa ghi gì, chỉ thành một lựa chọn của bảng duyệt. */
 export type DangChon = { id: string; ten: string; phu: string }
@@ -108,7 +109,7 @@ export function BangDuyetKho({ deId, c, dk, them, tag, dau, coHinh, onDangKhac, 
           <div className="flex min-w-0 items-center gap-2">
             <span className="min-w-0 truncate" title={`${dk.ten ?? ''} · ${dk.chu_de ?? ''} (${dk.id ?? ''})`}>
               {dk.o_kho === 'lop' && !dk.co_gan ? 'Câu gốc chưa vào Kho bài tập — học sinh không luyện câu này'
-                : <>{laDS ? 'Chủ đề' : 'Dạng'}: <b className="font-semibold">{dk.ten ?? '—'}</b>{!laDS && dk.chu_de ? <span className="opacity-75"> · {dk.chu_de}</span> : null} <span className="font-mono text-[10.5px] opacity-60">{dk.id}</span></>}
+                : <>{laDS ? 'Chủ đề' : 'Dạng'}: <b className="font-semibold"><TenCT ten={dk.ten ?? '—'} /></b>{!laDS && dk.chu_de ? <span className="opacity-75"> · <TenCT ten={dk.chu_de} /></span> : null} <span className="font-mono text-[10.5px] opacity-60">{dk.id}</span></>}
             </span>
             {nguoi && <span className="ml-auto shrink-0 opacity-75">{nguoi}{dk.duyet_at ? ` · ${ngayVN(dk.duyet_at)}` : ''}</span>}
           </div>
@@ -137,8 +138,8 @@ export function BangDuyetKho({ deId, c, dk, them, tag, dau, coHinh, onDangKhac, 
                 title={`${u.ten}${u.phu ? ` — ${u.phu}` : ''} · ${u.id}${u.lyDo ? `\nClaude: ${u.lyDo}` : ''}`}
                 className={`flex h-[27px] w-full min-w-0 items-center gap-1.5 rounded-md border px-2 text-left text-[12.5px] ${dang === u.id ? 'border-indigo-500 bg-indigo-50' : 'border-slate-200 bg-white hover:border-indigo-300'}`}>
                 <span className={`h-[13px] w-[13px] shrink-0 rounded-full border-2 ${dang === u.id ? 'border-indigo-600 bg-indigo-600 shadow-[inset_0_0_0_2px_#fff]' : 'border-slate-300'}`} />
-                <span className="min-w-0 flex-1 truncate"><b className="font-semibold text-slate-800">{u.ten}</b>
-                  <small className="ml-1.5 text-[11px] text-slate-400">{u.muc === 'vua' && u.lyDo ? `${u.id} — ${u.lyDo}` : `${u.phu ? `${u.phu} · ` : ''}${u.id}`}</small></span>
+                <span className="min-w-0 flex-1 truncate"><b className="font-semibold text-slate-800"><TenCT ten={u.ten} /></b>
+                  <small className="ml-1.5 text-[11px] text-slate-400">{u.muc === 'vua' && u.lyDo ? `${u.id} — ${u.lyDo}` : <>{u.phu ? <><TenCT ten={u.phu} /> · </> : ''}{u.id}</>}</small></span>
                 <span className={`shrink-0 rounded px-1.5 text-[10px] font-bold ${MUC[u.muc][1]}`}>{u.muc === 'gan' && dk.dang_nguon === 'ai' ? 'Claude gán' : MUC[u.muc][0]}</span>
               </button>
             ))}
@@ -284,7 +285,7 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
               <span className="min-w-0 truncate" title={`${dk.bai_hoc_ten ?? ''} (${dk.bai_hoc})`}>
                 <b className="font-semibold">Hình học · {BIEU[oHoc]} {TEN_KHO[oHoc]}</b>
                 {oHoc === 'lop' ? <> <code className="text-[11px] opacity-80" title="Mã bản chép ở Kho trên lớp">{dk.lop_ma.join(', ')}</code> — câu gốc chưa vào Kho bài tập</>
-                  : <> — {dk.bai_hoc_ten ?? '—'} <span className="font-mono text-[10.5px] opacity-60">{dk.bai_hoc}</span>{dk.lop_ma.length > 0 && <span className="ml-1 rounded bg-white/70 px-1.5 text-[11px]" title={`Bản chép ở Kho trên lớp: ${dk.lop_ma.join(', ')}`}>+ 🏫 bản chép trên lớp</span>}</>}
+                  : <> — <TenCT ten={dk.bai_hoc_ten ?? '—'} /> <span className="font-mono text-[10.5px] opacity-60">{dk.bai_hoc}</span>{dk.lop_ma.length > 0 && <span className="ml-1 rounded bg-white/70 px-1.5 text-[11px]" title={`Bản chép ở Kho trên lớp: ${dk.lop_ma.join(', ')}`}>+ 🏫 bản chép trên lớp</span>}</>}
               </span>
               {nguoiHoc && <span className="ml-auto shrink-0 opacity-75">{nguoiHoc}{dk.duyet_at ? ` · ${ngayVN(dk.duyet_at)}` : ''}</span>}
             </div>
@@ -292,7 +293,7 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
           {oLuyen && dk.luyen && (
             <div className="flex min-w-0 items-center gap-2">
               <span className="min-w-0 truncate" title={`${dk.luyen.mo_hinh_ma ?? ''} ${dk.luyen.mo_hinh_ten ?? ''}`}>
-                <b className="font-semibold">Hình luyện · {BIEU[oLuyen]} {TEN_KHO[oLuyen]}</b> — mô hình {dk.luyen.mo_hinh_ten ?? '—'} <span className="font-mono text-[10.5px] opacity-60">{dk.luyen.mo_hinh_ma}</span> {chipLuyen}
+                <b className="font-semibold">Hình luyện · {BIEU[oLuyen]} {TEN_KHO[oLuyen]}</b> — mô hình <TenCT ten={dk.luyen.mo_hinh_ten ?? '—'} /> <span className="font-mono text-[10.5px] opacity-60">{dk.luyen.mo_hinh_ma}</span> {chipLuyen}
               </span>
               {dk.luyen.duyet_boi_ten && <span className="ml-auto shrink-0 opacity-75">{dk.luyen.duyet_boi_ten}{dk.luyen.duyet_at ? ` · ${ngayVN(dk.luyen.duyet_at)}` : ''}</span>}
             </div>
@@ -328,14 +329,14 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
               <button key={u.id} type="button" disabled={!dk.duoc_duyet} onClick={() => setBai(u.id)} title={`${u.ten} · ${u.id}`}
                 className={`flex h-[27px] w-full min-w-0 items-center gap-1.5 rounded-md border px-2 text-left text-[12.5px] ${bai === u.id ? 'border-indigo-500 bg-indigo-50' : 'border-slate-200 bg-white hover:border-indigo-300'}`}>
                 <span className={`h-[13px] w-[13px] shrink-0 rounded-full border-2 ${bai === u.id ? 'border-indigo-600 bg-indigo-600 shadow-[inset_0_0_0_2px_#fff]' : 'border-slate-300'}`} />
-                <span className="min-w-0 flex-1 truncate"><b className="font-semibold text-slate-800">{u.ten}</b><small className="ml-1.5 text-[11px] text-slate-400">{u.id}</small></span>
+                <span className="min-w-0 flex-1 truncate"><b className="font-semibold text-slate-800"><TenCT ten={u.ten} /></b><small className="ml-1.5 text-[11px] text-slate-400">{u.id}</small></span>
                 <span className={`shrink-0 rounded px-1.5 text-[10px] font-bold ${NHAN_BAI[u.muc][1]}`}>{NHAN_BAI[u.muc][0]}</span>
               </button>
             ))}
             {loai === 'luyen' && (
               <div className={`flex h-[27px] min-w-0 items-center gap-1.5 rounded-md border px-2 text-[12.5px] ${mhChon ? 'border-teal-500 bg-teal-50' : 'border-dashed border-amber-300 bg-amber-50 text-amber-800'}`}
                 title={dk.luyen && !dk.luyen.bo_qua ? `Câu đã có bản luyện ${dk.luyen.ma_bai} (${dk.luyen.so_y} ý) — duyệt sẽ dùng lại bài đó` : 'Câu chưa có bản luyện — duyệt sẽ chép nguyên bài sang kho Hình–Luyện (một ý; đề nhiều ý thì tách ý sau ở kho Hình–Luyện)'}>
-                <span className="min-w-0 flex-1 truncate">{mhChon ? <><b className="font-semibold text-slate-800">{mhChon.ten}</b><small className="ml-1.5 text-[11px] text-slate-400">{mhChon.ma}</small></> : !dsMh ? 'Đang tải mô hình…' : 'Chưa chọn mô hình — bấm “Chọn mô hình…”'}</span>
+                <span className="min-w-0 flex-1 truncate">{mhChon ? <><b className="font-semibold text-slate-800"><TenCT ten={mhChon.ten} /></b><small className="ml-1.5 text-[11px] text-slate-400">{mhChon.ma}</small></> : !dsMh ? 'Đang tải mô hình…' : 'Chưa chọn mô hình — bấm “Chọn mô hình…”'}</span>
                 <span className="shrink-0 text-[11px] text-slate-500">{dk.luyen && !dk.luyen.bo_qua ? chipLuyen : 'chưa có bản luyện — sẽ chép'}</span>
               </div>
             )}

@@ -12,6 +12,7 @@ import {
 import { listPhong, type Phong } from '../../lib/phong'
 import { listNhanSu, type NhanSu } from '../../lib/nhansu'
 import { congNgay, ddmmVN, homNayVN } from '../../lib/tuan'
+import { TenCT } from '../kho/ui'
 
 const O = 'h-9 w-full rounded-lg border border-slate-200 bg-white px-2.5 text-[13px] text-slate-700 outline-none focus:border-indigo-400 disabled:bg-slate-50 disabled:text-slate-400'
 const NHAN = 'mb-1 block text-[11.5px] font-medium text-slate-500'
@@ -219,7 +220,7 @@ function HopTick({ lop, lich, onDong, onSoDen, onMoHoSo }: {
               </span>
               <span className="flex flex-1 flex-wrap gap-1">
                 {h.so_treo === 0 ? <span className="text-[12px] text-slate-300">không treo nhóm nào</span> : h.nhom.map((n, i) => (
-                  <span key={i} className="rounded-md bg-slate-50 px-1.5 py-0.5 text-[12px] text-slate-700">{n.ten} <span className={`text-[11px] font-semibold ${CHU_NGAY[mauNgayTreo(n.ngay)]}`}>{n.ngay}n</span></span>
+                  <span key={i} className="rounded-md bg-slate-50 px-1.5 py-0.5 text-[12px] text-slate-700"><TenCT ten={n.ten} /> <span className={`text-[11px] font-semibold ${CHU_NGAY[mauNgayTreo(n.ngay)]}`}>{n.ngay}n</span></span>
                 ))}
               </span>
             </label>

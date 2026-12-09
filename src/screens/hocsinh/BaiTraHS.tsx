@@ -5,6 +5,7 @@
 import { useEffect, useState } from 'react'
 import { ManHS, DauTrangHS, TheHS, TrongHS, NhanHS, NhomHS, MAU, HEAD } from './skin/KhungHS'
 import { chiTietBaiTra, danhDauDaXemBaiTra, kyAnhBaiTra, type ChiTietBaiTraHS, type CauTraHS } from '../../lib/btvntra'
+import { TenCT } from '../kho/ui'
 
 const NOP: Record<string, { t: string; mau: string }> = {
   nop_dung_han: { t: 'Nộp đúng hạn', mau: MAU.dung },
@@ -97,7 +98,7 @@ export default function BaiTraHS({ buoiHocId, onXong, onDaXem }: { buoiHocId: st
               <TheHS className="flex flex-col gap-3 p-4">
                 {theoDang(bai.cau).map((g, i) => (
                   <div key={i}>
-                    {g.ten && <p className="mb-1.5 text-[14.5px] font-semibold" style={{ color: MAU.muted }}>{g.ten}</p>}
+                    {g.ten && <p className="mb-1.5 text-[14.5px] font-semibold" style={{ color: MAU.muted }}><TenCT ten={g.ten} /></p>}
                     <div className="flex flex-wrap gap-1.5">
                       {g.cau.map((c) => <NhanHS key={c.problem_no} mau={KQ[c.result].mau}>Câu {c.problem_no} · {KQ[c.result].t}</NhanHS>)}
                     </div>

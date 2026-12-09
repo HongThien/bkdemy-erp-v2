@@ -22,7 +22,7 @@ import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
 import { ColSel, AnhXem, AnhMmCtl, CheDoHinhBtn, MAU_PRESET } from './TaiLieuBuilder'
 import { AnhMmEditCtx } from './anhMmCtx'
 import { KHOI_OPTIONS, DEFAULT_KHOI, uploadKhoFile, searchCau, type CauTimThay, type MenhDe } from '../../lib/kho/api'
-import { MathText, ChuMon, NguLieuBlock, inp } from '../kho/ui'
+import { MathText, ChuMon, NguLieuBlock, inp, TenCT } from '../kho/ui'
 import { MathTextarea } from '../../components/math/MathTextarea'
 import { CauEditor, type ReviewItem } from '../kho/DangHub'
 import DangPickerOne from '../../components/DangPickerOne'
@@ -933,7 +933,7 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
         <div className="mb-2 flex flex-wrap items-center gap-2 text-[12px]">
           <span className="text-slate-500">{laDS ? 'Chủ đề (kho Đúng/Sai):' : 'Dạng bài:'}</span>
           {moi!.id
-            ? <span className="text-slate-700">{moi!.ten} <span className="text-slate-400">{laDS ? `(${moi!.id})` : `· ${moi!.chu_de} (${moi!.id})`}</span></span>
+            ? <span className="text-slate-700"><TenCT ten={moi!.ten} /> <span className="text-slate-400">{laDS ? `(${moi!.id})` : <>· <TenCT ten={moi!.chu_de} /> ({moi!.id})</>}</span></span>
             : <span className="font-medium text-amber-700">{laDS ? 'chưa có chủ đề' : 'chưa có dạng bài'}</span>}
           <button onClick={onChonMoi} disabled={c.xoa} className="rounded border border-indigo-200 px-2 py-0.5 text-[12px] text-indigo-700 hover:bg-indigo-50">{laDS ? 'Chọn chủ đề' : 'Chọn dạng bài'}</button>
         </div>
@@ -941,7 +941,7 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
         <div className="mb-2 flex flex-wrap items-center gap-2 text-[12px]">
           <span className="text-slate-500">{laDS ? 'Dạng của cả câu:' : 'Dạng:'}</span>
           <span className={laDangCho(c.dang_chinh) ? 'font-medium text-amber-700' : 'text-slate-700'}>
-            {laDangCho(c.dang_chinh) ? 'chưa có dạng' : `${tenDang[c.dang_chinh!] ?? ''} (${c.dang_chinh})`}
+            {laDangCho(c.dang_chinh) ? 'chưa có dạng' : <><TenCT ten={tenDang[c.dang_chinh!] ?? ''} /> ({c.dang_chinh})</>}
           </span>
           <button onClick={() => onChonDang(null)} disabled={c.xoa} className="rounded border border-indigo-200 px-2 py-0.5 text-[12px] text-indigo-700 hover:bg-indigo-50">Chọn dạng</button>
         </div>
@@ -987,7 +987,7 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
                   </div>
                   {!banDoMoi && <div className="mt-1 flex flex-wrap items-center gap-2 pl-6 text-[12px]">
                     <span className="text-slate-400">Dạng của ý này:</span>
-                    <span className={laDangCho(m.ma_dang) ? 'font-medium text-amber-700' : 'text-slate-700'}>{laDangCho(m.ma_dang) ? 'chưa có dạng' : `${tenDang[m.ma_dang] ?? ''} (${m.ma_dang})`}</span>
+                    <span className={laDangCho(m.ma_dang) ? 'font-medium text-amber-700' : 'text-slate-700'}>{laDangCho(m.ma_dang) ? 'chưa có dạng' : <><TenCT ten={tenDang[m.ma_dang] ?? ''} /> ({m.ma_dang})</>}</span>
                     <button onClick={() => onChonDang(i)} disabled={c.xoa} className="rounded border border-indigo-200 px-2 py-0.5 text-indigo-700 hover:bg-indigo-50">Chọn dạng</button>
                   </div>}
                   {m.loi_giai && (

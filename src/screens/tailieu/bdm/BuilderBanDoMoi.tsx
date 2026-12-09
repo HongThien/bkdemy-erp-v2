@@ -16,7 +16,7 @@ import MucVanBan from './MucVanBan'
 import { demViDu } from '../../../lib/lythuyetBlocks'
 import { LOAI_CAU, khucY, deCuaY, type CauHoi } from '../../../lib/kho/api'
 import type { CheDoHinh } from '../../../lib/kho/hinhGiaoTrinh'
-import { MathText, DeY, Shell, Field, inp } from '../../kho/ui'
+import { MathText, DeY, Shell, Field, inp, TenCT } from '../../kho/ui'
 import { AnhMmEditCtx } from '../anhMmCtx'
 import { ColSel, MaCau, AnhXem, AnhMmCtl, CheDoHinhBtn, ApplyLinesAll, MAU_PRESET } from '../TaiLieuBuilder'
 import BoChonNhom from './BoChonNhom'
@@ -418,7 +418,7 @@ function NhomCard({ n, chiXem, cauMap, cfg, laChuyenDe = false, cheXem, canUp, c
             <button onClick={() => onMove(1)} disabled={!canDown} className="text-[10px] text-white/70 hover:text-white disabled:opacity-25">▼</button>
           </span>
         )}
-        <span className="text-[14px] font-semibold">Nhóm {n.stt}: {n.ten ?? <i className="font-normal opacity-80">(đã xoá khỏi bản đồ)</i>}</span>
+        <span className="text-[14px] font-semibold">Nhóm {n.stt}: {n.ten != null ? <TenCT ten={n.ten} /> : <i className="font-normal opacity-80">(đã xoá khỏi bản đồ)</i>}</span>
         {xemBtvn && <span className="ml-auto shrink-0 text-[11px] text-white/90">{n.dang_bai.length} dạng bài · {n.btvn?.caus.length ?? 0} câu BTVN</span>}
         <label className={`${xemBtvn ? 'hidden' : 'ml-auto flex'} shrink-0 items-center gap-1.5 text-[11px] text-white/90`} title="In lý thuyết của nhóm">
           <input type="checkbox" disabled={chiXem} checked={n.hien_lt} onChange={(e) => onCo(n.phan_id, { hien_lt: e.target.checked })} /> Lý thuyết nhóm
@@ -438,7 +438,7 @@ function NhomCard({ n, chiXem, cauMap, cfg, laChuyenDe = false, cheXem, canUp, c
                     <button onClick={() => doiCho(i, i + 1)} disabled={i === n.dang_bai.length - 1} className="text-[10px] text-slate-400 hover:text-indigo-600 disabled:opacity-25">▼</button>
                   </span>
                 )}
-                <span className="text-[13.5px] font-semibold text-pink-600">Dạng bài {n.stt}.{d.stt}: {d.ten ?? <i className="font-normal text-slate-400">(đã xoá khỏi bản đồ)</i>}</span>
+                <span className="text-[13.5px] font-semibold text-pink-600">Dạng bài {n.stt}.{d.stt}: {d.ten != null ? <TenCT ten={d.ten} /> : <i className="font-normal text-slate-400">(đã xoá khỏi bản đồ)</i>}</span>
                 <span className="ml-auto flex shrink-0 items-center gap-3 text-[11px] text-slate-500">
                   <label className="flex items-center gap-1" title={coLtD ? 'In lý thuyết dạng bài' : 'Dạng bài chưa có lý thuyết'}>
                     <input type="checkbox" disabled={chiXem} checked={d.hien_lt} onChange={(e) => onCo(d.phan_id, { hien_lt: e.target.checked })} />
@@ -523,7 +523,7 @@ function BtvnLui({ kb, chiXem, cauMap, cfg, onGoiYBuoi, onGoiY, onXoa, onDoi, on
             {kb.le.map((e) => (
               <div key={e.phan_id} className="rounded-lg border border-rose-200 bg-white">
                 <div className="flex items-center gap-2 px-3 pt-2 text-[12px]">
-                  <span className="font-semibold text-slate-700">{e.ten ?? e.nhom} · {e.caus.length} câu</span>
+                  <span className="font-semibold text-slate-700"><TenCT ten={e.ten ?? e.nhom} /> · {e.caus.length} câu</span>
                   {!chiXem && <button onClick={() => onBoLe(e.phan_id)} className="ml-auto rounded-md border border-rose-300 px-2 py-0.5 font-medium text-rose-600 hover:bg-rose-50">Bỏ khỏi phiếu</button>}
                 </div>
                 <KhoiCau tieuDe="" mau="amber" gon caus={e.caus} cauMap={cauMap} cfg={cfg} chiXem onXoa={() => {}} />
@@ -600,7 +600,7 @@ export function KhoiCau({ tieuDe, mau, caus, cauMap, cfg, chiXem, btvn, gon, soM
   return (
     <div className="p-3">
       <div className="flex flex-wrap items-center gap-2 text-[12px]">
-        <span className={`font-semibold ${mauChu}`}>{tieuDe}</span>
+        <span className={`font-semibold ${mauChu}`}>{typeof tieuDe === 'string' ? <TenCT ten={tieuDe} /> : tieuDe}</span>
         {!chiXem && onGoiY && LOAI_CAU.filter((l) => l.value !== 'dung_sai').map((l) => (
           <label key={l.value} className="flex items-center gap-1">{l.label}
             <input type="number" min={0} value={so[l.value] ?? 0} onChange={(e) => setSo((s) => ({ ...s, [l.value]: Math.max(0, +e.target.value || 0) }))} className="h-7 w-11 rounded border border-slate-300 px-1 text-center text-[12px]" />
@@ -710,11 +710,11 @@ function CayTrai({ nd, ten, nhan, onJump }: { nd: NoiDung; ten: string; nhan: st
             ))}
             {b.nhom.map((n) => (
               <div key={n.phan_id}>
-                <button onClick={() => onJump(n.phan_id)} className={`${item} font-medium text-slate-700`}>Nhóm {n.stt}: {n.ten ?? '—'}</button>
+                <button onClick={() => onJump(n.phan_id)} className={`${item} font-medium text-slate-700`}>Nhóm {n.stt}: <TenCT ten={n.ten ?? '—'} /></button>
                 <div className="ml-2 border-l border-slate-100 pl-1">
                   {n.dang_bai.map((d) => (
                     <button key={d.phan_id} onClick={() => onJump(d.phan_id)} className={`${item} text-[12px] text-slate-500`}>
-                      {n.stt}.{d.stt} {d.ten ?? '—'} <span className="text-slate-300">({d.caus.length})</span>
+                      {n.stt}.{d.stt} <TenCT ten={d.ten ?? '—'} /> <span className="text-slate-300">({d.caus.length})</span>
                     </button>
                   ))}
                 </div>

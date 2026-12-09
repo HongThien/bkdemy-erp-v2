@@ -15,6 +15,7 @@ import {
   type CanhBao, type DangTaiLieu, type NguonCanhBao,
 } from '../lib/gami'
 import { coKhoHinh } from '../lib/tailieu'
+import { TenCT } from '../screens/kho/ui'
 
 /** Nạp 1 lần / tab: dạng có trong tài liệu của (buổi, phase). Tab truyền xuống từng hàng HS, không fetch per-HS. */
 export function useDangTaiLieu(buoiId: string, nguon: NguonCanhBao, mon?: string | null): { dang: DangTaiLieu[]; loading: boolean } {
@@ -115,7 +116,7 @@ export function ChuongBaoDong({ buoiId, hsId, hsTen, nguon, khoi, mon, dangTaiLi
                   return (
                     <button key={d.ma_dang} type="button" onClick={() => toggle(d.ma_dang)} title={d.ma_dang}
                       className={`min-h-[36px] max-w-full rounded-lg border px-2.5 text-left text-[12.5px] font-medium ${on ? 'border-rose-500 bg-rose-50 text-rose-700' : 'border-slate-200 text-slate-600 hover:bg-slate-50 active:bg-slate-100'}`}>
-                      <span className="line-clamp-2">{on ? '✓ ' : ''}{d.ten}{kho ? <span className="ml-1 text-[10px] font-normal text-slate-400">(kho)</span> : null}</span>
+                      <span className="line-clamp-2">{on ? '✓ ' : ''}<TenCT ten={d.ten} />{kho ? <span className="ml-1 text-[10px] font-normal text-slate-400">(kho)</span> : null}</span>
                     </button>
                   )
                 })}
@@ -174,7 +175,7 @@ function HinhDangPicker({ khoi, onClose, onPick }: { khoi?: string | null; onClo
                   {loc.filter((r) => r.nhom === nh).map((r) => (
                     <button key={r.ma_dang} type="button" onClick={() => onPick(r.ma_dang, r.ten)} title={r.ma_dang}
                       className="min-h-[36px] max-w-full rounded-lg border border-slate-200 px-2.5 text-left text-[12.5px] font-medium text-slate-700 hover:border-rose-300 hover:bg-rose-50">
-                      <span className="line-clamp-2">{r.ten}</span></button>
+                      <span className="line-clamp-2"><TenCT ten={r.ten} /></span></button>
                   ))}
                 </div>
               </div>
@@ -202,7 +203,7 @@ export function ChipCanhBao({ cb, tenDang, mon, onChanged, khoaXoa }: {
   return (
     <div className="mt-1 flex max-w-[260px] flex-wrap items-center gap-1">
       {cb.map((c) => (
-        <span key={c.id} className="inline-flex items-center gap-1 rounded bg-rose-100 px-1.5 py-0.5 text-[10px] font-semibold text-rose-700" title={c.ghi_chu ?? ''}>{ten(c.ma_dang)}
+        <span key={c.id} className="inline-flex items-center gap-1 rounded bg-rose-100 px-1.5 py-0.5 text-[10px] font-semibold text-rose-700" title={c.ghi_chu ?? ''}><TenCT ten={ten(c.ma_dang)} />
           {!khoaXoa && <button type="button" onClick={async () => { try { await xoaCanhBao(c.id); onChanged() } catch (e: any) { alert(e.message ?? String(e)) } }} className="text-rose-400 hover:text-rose-700">✕</button>}
         </span>
       ))}

@@ -8,6 +8,7 @@ import {
   type CaseHoanThanh, type DangDanhGia,
 } from '../../lib/botro_yeu'
 import { duyetLevel } from '../../lib/danhgia'
+import { TenCT } from '../kho/ui'
 
 const scoreCls = (v: number | null) => v == null ? 'bg-slate-100 text-slate-400' : v < 0.5 ? 'bg-rose-50 text-rose-700' : v < 0.8 ? 'bg-amber-50 text-amber-700' : 'bg-emerald-50 text-emerald-700'
 const fmt = (v: number | null) => v == null ? '—' : v.toFixed(2)
@@ -118,7 +119,7 @@ function DanhGiaModal({ c, onDong, onXong }: { c: CaseHoanThanh; onDong: () => v
               <tbody>
                 {dangs.map((d) => (
                   <tr key={d.ma_dang} className="border-t border-slate-100">
-                    <td className="py-2 pr-2">{d.ten_dang}<span className="ml-1 text-[10px] text-slate-400">{d.nTruoc} lần trước</span></td>
+                    <td className="py-2 pr-2"><TenCT ten={d.ten_dang} /><span className="ml-1 text-[10px] text-slate-400">{d.nTruoc} lần trước</span></td>
                     <td className="py-2"><span className={`rounded px-1.5 py-0.5 font-bold tabular-nums ${scoreCls(d.truoc)}`}>{fmt(d.truoc)}</span></td>
                     <td className="py-2"><span className={`rounded px-1.5 py-0.5 font-bold tabular-nums ${scoreCls(d.sau)}`}>{fmt(d.sau)}</span></td>
                     <td className="py-2">{d.sau != null && d.sau >= 0.5 ? <span className="text-emerald-600">✓</span> : <span className="text-slate-300">—</span>}</td>

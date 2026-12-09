@@ -11,6 +11,7 @@ import { chotTuan, danhSachTuan, baoDongLive, theoDoiVao, theoDoiKetThuc, duyetC
 import { ddmmVN, homNayVN, congNgay } from '../../lib/tuan'
 import { xuLyCaHetHan } from '../../lib/botro_yeu_ca'
 import { MUC_TEN } from '../botro/MucUuTienCase'
+import { TenCT } from '../kho/ui'
 
 type Tab = 'td' | 'bd' | 'dt'
 const TAB_TEN: Record<Tab, string> = { td: '👁 Đang theo dõi', bd: '🚨 Báo động', dt: '📉 Điểm thấp' }
@@ -82,7 +83,7 @@ function KhoiChuyenDe({ cd }: { cd: ChuyenDeAnh[] | null | undefined }) {
         const dl = nay != null && truoc != null ? Math.round((nay - truoc) * 100) : null
         return (
           <tr key={x.ma} className="border-t border-slate-100">
-            <td className="px-1.5 py-1.5">{x.ten}</td><td className="px-1.5">{sao(truoc)}</td><td className="px-1.5 font-bold">{sao(nay)}</td>
+            <td className="px-1.5 py-1.5"><TenCT ten={x.ten} /></td><td className="px-1.5">{sao(truoc)}</td><td className="px-1.5 font-bold">{sao(nay)}</td>
             <td><div className="relative h-2 rounded-full bg-slate-200"><i className={`absolute inset-y-0 left-0 rounded-full ${(nay ?? 0) < 0.5 ? 'bg-rose-600' : (nay ?? 0) < 0.7 ? 'bg-amber-500' : 'bg-green-600'}`} style={{ width: `${Math.max(0, Math.min(1, nay ?? 0)) * 100}%` }} /></div></td>
             <td className={`px-1.5 font-bold ${dl != null && dl < 0 ? 'text-rose-700' : 'text-green-700'}`}>{dl == null ? (x.rank != null ? `hạng ${x.rank}/${x.si_so}` : '') : `${dl > 0 ? '+' : ''}${dl}`}</td>
           </tr>

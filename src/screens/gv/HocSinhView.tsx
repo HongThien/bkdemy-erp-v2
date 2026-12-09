@@ -13,6 +13,7 @@ import {
 } from '../../lib/mastery'
 import { rankDiemMTLop, type RankMTRow } from '../../lib/report'
 import { homNayVN } from '../../lib/tuan'
+import { TenCT } from '../kho/ui'
 
 const TIN_LBL: Record<string, string> = { cao: 'cao', tb: 'TB', thap: 'thấp' }
 const MUC_UI: Record<string, { lbl: string; cls: string }> = {
@@ -256,8 +257,8 @@ function DangRow({ ten, phu, m, evals }: { ten: string; phu: string; m: DangMast
     <div className="rounded-2xl border border-slate-200/70 bg-white px-3 py-2 shadow-sm">
       <div className="flex items-center gap-2">
         <div className="min-w-0 flex-1">
-          <p className="truncate text-[13px] font-semibold text-slate-800">{ten}</p>
-          <p className="truncate text-[10.5px] text-slate-400">{phu}</p>
+          <p className="truncate text-[13px] font-semibold text-slate-800"><TenCT ten={ten} /></p>
+          <p className="truncate text-[10.5px] text-slate-400"><TenCT ten={phu} /></p>
         </div>
         {ui
           ? <span className={`shrink-0 rounded-full px-2 py-0.5 text-[11px] font-bold ${ui.cls}`}>{ui.lbl} {m!.score.toFixed(2)}</span>

@@ -6,6 +6,7 @@ import MucUuTienCase, { type DoiMucUuTien } from '../botro/MucUuTienCase'
 import { listTrangThaiCa, chiTietCase, MUC_CA, RETEST_BAT, KET_QUA_CASE_TEN, type TrangThaiCa, type MucCa, type ChiTietCase } from '../../lib/botro_yeu'
 import { norm } from '../../components/SearchSelect'
 import { ddmmVN, thuCuaNgay } from '../../lib/tuan'
+import { TenCT } from '../kho/ui'
 
 const hhmm = (t: string | null | undefined) => (t ? String(t).slice(0, 5) : '')
 const ngayTs = (t: string | null | undefined) => (t ? ddmmVN(String(t).slice(0, 10)) : '')
@@ -163,7 +164,7 @@ function ChiTietModal({ c, onDong, onDoi }: { c: TrangThaiCa; onDong: () => void
                     <thead><tr className="text-left text-[11px] uppercase tracking-wide text-slate-400"><th className="py-1">Dạng</th><th>Vào case</th><th>Lúc mở</th><th>Dạy</th><th>Retest</th><th className="text-right">Trạng thái</th></tr></thead>
                     <tbody>{d.dang.map((x) => (
                       <tr key={x.ma_dang} className="border-t border-slate-100">
-                        <td className="py-1.5 pr-2"><div className="font-medium text-slate-800">{x.ten_dang}</div><div className="text-[11px] text-slate-400">{x.ma_dang}</div></td>
+                        <td className="py-1.5 pr-2"><div className="font-medium text-slate-800"><TenCT ten={x.ten_dang} /></div><div className="text-[11px] text-slate-400">{x.ma_dang}</div></td>
                         <td className="text-slate-500">{NGUON_DANG[x.nguon] ?? x.nguon}<div className="text-[11px] text-slate-400">{ngayTs(x.them_at)}</div></td>
                         <td className="text-slate-500">{x.diem_luc_mo != null ? `${Math.round(Number(x.diem_luc_mo) * 100)}%` : '—'}{x.so_lan_do_luc_mo ? <span className="text-[11px] text-slate-400"> · {x.so_lan_do_luc_mo} đo</span> : null}</td>
                         <td className="text-slate-500">{x.day_at ? ngayTs(x.day_at) : '—'}</td>

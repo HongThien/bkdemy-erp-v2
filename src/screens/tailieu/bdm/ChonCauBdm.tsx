@@ -11,6 +11,7 @@ import { fetchCausCuaTaiLieu, type TaiLieuNhanhCtx } from '../../../lib/tailieu'
 import { LOAI_CAU, type CauHoi } from '../../../lib/kho/api'
 import { CauPreview } from '../../../components/KhoPicker'
 import { dauKhoTest, laCauTest, type DauTest } from '../../../lib/kho/khoTest'
+import { TenCT } from '../../kho/ui'
 
 const loaiLabel = (v: string) => LOAI_CAU.find((x) => x.value === v)?.label ?? v
 
@@ -113,7 +114,7 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
             {[{ k: '*', ten: 'Tất cả', n: nhomCau.reduce((s, g) => s + g.caus.length, 0) }, ...nutDang].map((d) => (
               <button key={d.k} onClick={() => setFDang(d.k)} title={d.ten}
                 className={`inline-flex max-w-[20rem] items-center gap-1 rounded-md px-2.5 py-1 text-[12px] font-medium transition ${fDang === d.k ? 'bg-indigo-600 text-white shadow-sm' : d.k === '' ? 'border border-dashed border-slate-300 text-slate-500 hover:border-indigo-300' : 'border border-slate-200 text-slate-600 hover:border-indigo-300 hover:text-indigo-700'}`}>
-                <span className="min-w-0 truncate">{d.k === uuTien && d.k ? '★ ' : ''}{d.ten}</span>
+                <span className="min-w-0 truncate">{d.k === uuTien && d.k ? '★ ' : ''}<TenCT ten={d.ten} /></span>
                 <span className={`shrink-0 ${fDang === d.k ? 'text-indigo-100' : 'text-slate-400'}`}>{d.n}</span>
               </button>
             ))}
@@ -127,7 +128,7 @@ export default function ChonCauBdm({ tl, nhomId, uuTien, selected, khoa, macDinh
             : nhomHien.map((g) => (
               <div key={`${g.id ?? '__chua_phan__'}${'vai' in g ? g.vai : ''}`} className="mb-5">
                 <div className="mb-1.5 flex items-center gap-2">
-                  <span className={`text-[12.5px] font-semibold ${g.id ? 'text-indigo-700' : 'text-slate-400'}`}>{g.id === uuTien && g.id ? '★ ' : ''}{g.ten}</span>
+                  <span className={`text-[12.5px] font-semibold ${g.id ? 'text-indigo-700' : 'text-slate-400'}`}>{g.id === uuTien && g.id ? '★ ' : ''}<TenCT ten={g.ten} /></span>
                   <span className="text-[11px] text-slate-400">{g.caus.length} câu</span>
                   {uuTienTest && dauTest.size > 0 && (() => { const n = g.caus.filter((x) => laTest(x.ma_cau)).length   // đếm câu đang hiện (badge)
                     return <span className={`rounded-full px-2 text-[11px] font-semibold ${n ? 'border border-amber-200 bg-amber-50 text-amber-700' : 'text-slate-400'}`}>{n ? `★ ${n} Kho Test` : 'chưa có bài Kho Test'}</span> })()}

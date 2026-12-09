@@ -6,7 +6,7 @@ import { batPoll } from '../../lib/poll'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { cauCuaEm, LOAI_BAI_CAU_EM, type CauCuaEm } from '../../lib/botro_yeu_ca'
 import { chiSoCuaChu, chuCaiChon, type NguLieuSnap } from '../../lib/testonline'
-import { ChuMon } from '../kho/ui'
+import { ChuMon, TenCT } from '../kho/ui'
 
 const POLL_MS = 10000
 
@@ -52,13 +52,13 @@ function CauThe({ c, mon, moSan, loSan, onMo, onLo }: { c: CauCuaEm; mon: string
       <button onClick={onMo} className="flex w-full items-center gap-2 px-3 py-2 text-left">
         <span className={`w-4 shrink-0 text-center text-[14px] font-extrabold ${mauDau}`}>{dau}</span>
         <span className="shrink-0 text-[12.5px] font-bold text-slate-700">Câu {c.thu_tu}</span>
-        <span className="min-w-0 flex-1 truncate text-[12px] text-slate-500">{c.ten_dang}{tomTat ? ` · ${tomTat.replace(/[$\\]/g, '')}` : ''}</span>
+        <span className="min-w-0 flex-1 truncate text-[12px] text-slate-500"><TenCT ten={c.ten_dang} />{tomTat ? ` · ${tomTat.replace(/[$\\]/g, '')}` : ''}</span>
         {c.dang_lam && <span className="shrink-0 rounded bg-indigo-600 px-1.5 py-px text-[10.5px] font-bold text-white">đang làm</span>}
         <span className="shrink-0 text-slate-400">{moSan ? '▾' : '▸'}</span>
       </button>
       {moSan && (
         <div className="border-t border-slate-100 px-3 pb-3 pt-2">
-          <p className="mb-1 text-[11px] font-semibold text-slate-400">{c.ten_dang}{c.ma_cau ? ` · ${c.ma_cau}` : ''}</p>
+          <p className="mb-1 text-[11px] font-semibold text-slate-400"><TenCT ten={c.ten_dang} />{c.ma_cau ? ` · ${c.ma_cau}` : ''}</p>
           {nl && <NguLieu nl={nl} mon={mon} />}
           {c.noi_dung && <div className="text-[13.5px] leading-snug text-slate-900"><ChuMon mon={mon}>{c.noi_dung}</ChuMon></div>}
           {c.anh_de && <img src={c.anh_de} alt="hình của câu" className="mt-1.5 max-h-[260px] max-w-full rounded border border-slate-200 bg-white" />}

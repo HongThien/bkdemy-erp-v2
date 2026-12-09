@@ -11,7 +11,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { listCauChuaGiaiTab, datClaudeGiai, huyYeuCauGiai, luuLoiGiaiNguoi, LOAI_CAU, NHANH_LABEL, nhanhCuaMon, type CauChuaGiai, type KhoMon, type KhoNhanh } from '../../lib/kho/api'
 import { listHinhChuaGiai, datClaudeGiaiHinh, huyYeuCauGiaiHinh, luuLoiGiaiNguoiHinh, type HinhChuaGiai, type HinhLoaiBai } from '../../lib/kho/hinh'
-import { MathText } from '../kho/ui'
+import { MathText, TenCT } from '../kho/ui'
 import { SolutionField, ImageSlot } from '../kho/DangHub'
 import { myNhanSuId } from '../../lib/nhansu'
 
@@ -159,8 +159,8 @@ export default function ChuaGiaiTab({ mon, khoi, onChanged }: { mon: string; kho
             <section key={g.key} className="mb-6">
               <div className="mb-2 flex items-center gap-2 text-[12px] text-slate-500">
                 <span className={`rounded px-2 py-0.5 font-medium ${g.head.nhanh === 'hinh' ? 'bg-sky-50 text-sky-700' : 'bg-violet-50 text-violet-700'}`}>{NHANH_LABEL[g.head.nhanh]}</span>
-                <span className="text-slate-400">{g.head.groupLabel.truoc} ›</span>
-                <span className="font-semibold text-slate-700">{g.head.groupLabel.ten}</span>
+                <span className="text-slate-400"><TenCT ten={g.head.groupLabel.truoc} /> ›</span>
+                <span className="font-semibold text-slate-700"><TenCT ten={g.head.groupLabel.ten} /></span>
                 <code className="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-500">{g.head.groupLabel.ma}</code>
                 <span className="text-slate-400">· {g.items.length} bài</span>
               </div>

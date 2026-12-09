@@ -26,7 +26,7 @@ import { listLop, type Lop } from '../../../lib/nhansu'
 import { hsCuaBuoiEt, type HsBuoiEt } from '../../../lib/gami'
 import { LOAI_CAU, type CauHoi } from '../../../lib/kho/api'
 import { cayChon, etDeXuat, etViTri, etMaDe, goiYDangBai, loiDoc, type ChonBuoi } from '../../../lib/tailieuBdm'
-import { MathText } from '../../kho/ui'
+import { MathText, TenCT } from '../../kho/ui'
 import ETPrintView, { sigPickHinh, type EtHinh } from '../ETPrintView'
 import SearchSelect from '../../../components/SearchSelect'
 import BuoiNgaySelect from '../../../components/BuoiNgaySelect'
@@ -562,7 +562,7 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
                         <div key={p.db} className="flex items-center gap-2">
                           <span className="w-6 shrink-0 text-center text-[12px] font-bold text-violet-600">{i + 1}</span>
                           <span className="min-w-0 flex-1 truncate rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-[13px] text-slate-700" title={info ? `${info.nhom_ten} › ${info.ten}` : p.db}>
-                            {info ? <>{info.nh !== nhChinh && <span className="mr-1 rounded bg-sky-50 px-1 text-[10.5px] font-semibold text-sky-700">{TEN_NH[info.nh]}</span>}{info.nh !== 'hinh_hoc' && <span className="text-slate-400">{info.nhom_ten} › </span>}{info.ten}</> : p.db}
+                            {info ? <>{info.nh !== nhChinh && <span className="mr-1 rounded bg-sky-50 px-1 text-[10.5px] font-semibold text-sky-700">{TEN_NH[info.nh]}</span>}{info.nh !== 'hinh_hoc' && <span className="text-slate-400"><TenCT ten={info.nhom_ten} /> › </span>}<TenCT ten={info.ten} /></> : p.db}
                           </span>
                           {info && <span className={`shrink-0 text-[11px] ${info.so_cau < p.soCau ? 'font-medium text-rose-600' : 'text-slate-400'}`}>kho {info.so_cau}</span>}
                           <span className="text-[12px] text-slate-400">×</span>
@@ -625,7 +625,7 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
                       <span className="w-6 shrink-0 text-center text-[13px] font-bold text-violet-600">{i + 1}</span>
                       <button onClick={() => khoi && setChonHang({ i, nh: info?.nh ?? nhChinh })} disabled={!khoi} title={info ? `${TEN_NH[info.nh]} · ${info.nhom_ten} › ${info.ten}` : undefined}
                         className="min-w-[14rem] max-w-[26rem] shrink rounded-md border border-slate-300 bg-white px-2.5 py-1.5 text-left text-[13px] hover:border-indigo-400 disabled:cursor-not-allowed disabled:bg-slate-50 disabled:text-slate-300">
-                        {r.db ? <span className="line-clamp-2 text-slate-700">{info && info.nh !== nhChinh && <span className="mr-1 rounded bg-sky-50 px-1 text-[10.5px] font-semibold text-sky-700">{TEN_NH[info.nh]}</span>}{tenDb(r.db)}</span>
+                        {r.db ? <span className="line-clamp-2 text-slate-700">{info && info.nh !== nhChinh && <span className="mr-1 rounded bg-sky-50 px-1 text-[10.5px] font-semibold text-sky-700">{TEN_NH[info.nh]}</span>}<TenCT ten={tenDb(r.db)} /></span>
                           : r.maCau ? <span className="text-amber-600">⚠ câu chưa thuộc dạng bài mới</span>
                           : <span className={khoi ? 'text-indigo-500' : ''}>{khoi ? '+ chọn dạng bài…' : 'chọn lớp trước'}</span>}
                       </button>

@@ -24,6 +24,7 @@ import { homNayVN } from '../../lib/tuan'
 import SearchSelect, { norm } from '../../components/SearchSelect'
 import { tenNganHS, tenHienThiDs } from '../../lib/hoten'
 import { useStore } from '../../store/useStore'
+import { TenCT } from '../kho/ui'
 
 type Tab = 'canduoi' | 'daxep' | 'xong'
 const khoiSort = (a: string, b: string) => a.localeCompare(b, 'vi', { numeric: true })
@@ -357,7 +358,7 @@ function DotDetailModal({ dot, canEditPlan, onClose, onOpenBuoi, onDone }: {
                 {dangs.length === 0 && !canEditPlan && <span className="text-[12px] text-slate-400">Chưa chốt dạng nào.</span>}
                 {dangs.map((m) => (
                   <div key={m} className={`flex items-center gap-2 rounded-lg px-2.5 py-1.5 text-[13px] ${xongDangSet.has(m) ? 'bg-emerald-50 text-emerald-700' : 'bg-indigo-50 text-indigo-700'}`}>
-                    <span className="flex-1">{xongDangSet.has(m) ? '✓ ' : ''}{tenDang[m] ?? m}</span>
+                    <span className="flex-1">{xongDangSet.has(m) ? '✓ ' : ''}<TenCT ten={tenDang[m] ?? m} /></span>
                     <span className="font-mono text-[11px] text-slate-400">{m}</span>
                     {canEditPlan && <button onClick={() => setDangs((ds) => ds.filter((x) => x !== m))} className="text-indigo-300 hover:text-rose-600">✕</button>}
                   </div>

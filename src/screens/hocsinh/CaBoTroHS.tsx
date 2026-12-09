@@ -11,6 +11,7 @@ import { ddmmVN, thuCuaNgay } from '../../lib/tuan'
 import type { BaiTestCuaHS } from '../../lib/testonline'
 import { CardBai, type Theme } from './HocTuDau'
 import { ManHS, DauTrangHS, NutHS, NhanHS, MAU, THE, THE_TRON, HEAD } from './skin/KhungHS'
+import { TenCT } from '../kho/ui'
 
 type LamBaiProps = { baiTestId: string; hocSinhId: string; onXong: () => void; doneCaption?: string; doneExtra?: ReactNode; desktop?: boolean }
 type LamETProps = { test: BaiTestCuaHS; hocSinhId: string; onXong: () => void }
@@ -343,7 +344,7 @@ export function CaBuHS({ buoiId, onBack, onPickDang }: { buoiId: string; onBack:
               <button key={x.ma_dang} disabled={!x.co_mcq} onClick={() => onPickDang(x, d.mon)} className="flex items-center gap-3 p-4 text-left disabled:opacity-60" style={THE}>
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[16.5px] font-extrabold" style={{ background: MAU.surface2, color: MAU.acc }}>{i + 1}</span>
                 <span className="min-w-0 flex-1">
-                  <span className="block text-[16.5px] font-bold leading-snug" style={{ ...HEAD, color: NAVY }}>{x.ten_dang}</span>
+                  <span className="block text-[16.5px] font-bold leading-snug" style={{ ...HEAD, color: NAVY }}><TenCT ten={x.ten_dang} /></span>
                   {!x.co_mcq && <span className="mt-0.5 block text-[13px]" style={{ color: MAU.muted }}>Chưa có câu trên app — học dạng này với thầy cô trên giấy</span>}
                 </span>
                 {x.co_mcq && <span className="text-[20px]" style={{ color: MAU.muted }}>›</span>}

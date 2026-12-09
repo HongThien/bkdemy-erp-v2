@@ -11,6 +11,7 @@ import { MON_CO_KHO } from '../../lib/mon'
 import { useMonChon } from '../../hooks/useMonScope'
 import { ddmmVN, ngayCuaTs } from '../../lib/tuan'
 import BuoiBoTroLop from './BuoiBoTroLop'
+import { TenCT } from '../kho/ui'
 
 const O_LOC = 'h-9 rounded-lg border border-slate-200 bg-white px-3 text-[13px] font-medium text-slate-700 outline-none focus:border-indigo-400 disabled:opacity-100'
 const TH = 'border-b border-slate-200 px-3 py-2 text-left text-[11px] font-semibold uppercase tracking-wide text-slate-400'
@@ -93,7 +94,7 @@ export default function BaiTapBoTroTab({ cuaToi = false, onMoHoSo }: { cuaToi?: 
                     <td className={TD}><Ngay n={e.lau_nhat} /></td>
                     <td className={TD}>
                       <div className="flex flex-wrap gap-1">
-                        {e.nhom.map((n) => <span key={n.id} className="rounded-md bg-slate-50 px-1.5 py-0.5 text-[12px] text-slate-700">{n.ten} <span className={`text-[11px] font-semibold ${CHU_NGAY[mauNgayTreo(n.ngay)]}`}>{n.ngay}n</span>{n.lan > 1 ? <span className="text-[11px] text-indigo-600"> ×{n.lan}</span> : null}</span>)}
+                        {e.nhom.map((n) => <span key={n.id} className="rounded-md bg-slate-50 px-1.5 py-0.5 text-[12px] text-slate-700"><TenCT ten={n.ten} /> <span className={`text-[11px] font-semibold ${CHU_NGAY[mauNgayTreo(n.ngay)]}`}>{n.ngay}n</span>{n.lan > 1 ? <span className="text-[11px] text-indigo-600"> ×{n.lan}</span> : null}</span>)}
                       </div>
                     </td>
                     <td className={`${TD} text-[12.5px] text-slate-500`}>{e.luyen_gan_nhat ? ddmmVN(ngayCuaTs(Date.parse(e.luyen_gan_nhat))) : <span className="text-slate-300">chưa luyện</span>}</td>
@@ -110,7 +111,7 @@ export default function BaiTapBoTroTab({ cuaToi = false, onMoHoSo }: { cuaToi?: 
               <tbody>
                 {d.nhom.length === 0 ? <tr><td colSpan={4} className="px-3 py-6 text-center text-slate-400">—</td></tr> : d.nhom.map((n) => (
                   <tr key={`${n.mon}|${n.ma}`}>
-                    <td className={`${TD} font-medium text-slate-800`}>{n.ten}</td>
+                    <td className={`${TD} font-medium text-slate-800`}><TenCT ten={n.ten} /></td>
                     <td className={`${TD} font-semibold`}>{n.so_em}</td>
                     <td className={TD}><Ngay n={n.lau_nhat} /></td>
                     <td className={`${TD} text-[12.5px] text-slate-500`}>{n.lop.join(', ')}</td>

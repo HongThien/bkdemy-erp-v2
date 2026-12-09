@@ -17,6 +17,7 @@ import { ddmmVN, thuCuaNgay, ngayCuaTs, homNayVN, soNgayGiua } from '../../lib/t
 import { nhoBen } from '../../lib/nho'
 import BoTroPopup from '../phongtk/BoTroPopup'
 import { huyNhomTreo, mauNgayTreo, CLS_NGAY_TREO, type NhomTreo } from '../../lib/baiTapBoTro'
+import { TenCT } from '../kho/ui'
 
 // Nhớ khối "Đạt" đang mở trên từng máy — chỉ lựa chọn, không dữ liệu (CLAUDE §2 React).
 const NHO = nhoBen<{ moDat: boolean; moLichRanh: boolean }>('ho-so-hoc-tap', { moDat: false, moLichRanh: false }, { luu: ['moDat', 'moLichRanh'] })
@@ -295,7 +296,7 @@ function KhoiMastery({ x, hsId, mon }: { x: HoSoHocTap; hsId: string; mon: strin
       {x.chua_do.length > 0 && (
         <div className="mt-2.5 border-t border-slate-100 pt-2.5 text-[12.5px] leading-7 text-slate-500">
           <span className="font-medium text-slate-700">Chưa đo · {ms.chua_do} nhóm</span> <span title="Nhóm mà ít nhất một bạn cùng lớp đã có số đo trong 30 ngày, còn em thì chưa">(lớp đã đo, em chưa có lần đo nào trong 30 ngày):</span>{' '}
-          {x.chua_do.map((c) => <span key={c.ma} className="mr-1"><Pill k="xam" title={c.cha ?? undefined}>{c.ten}</Pill></span>)}
+          {x.chua_do.map((c) => <span key={c.ma} className="mr-1"><Pill k="xam" title={c.cha ?? undefined}><TenCT ten={c.ten} /></Pill></span>)}
         </div>
       )}
     </The>
@@ -309,7 +310,7 @@ function DongNhom({ n, dang, onMo }: { n: NhomHoSo; dang: DangTrongNhom[] | 'dan
     <div className="border-b border-slate-100 py-1.5 last:border-b-0">
       <div className={LUOI_NHOM}>
         <button onClick={onMo} className="min-w-0 text-left">
-          <span className="block text-[13px] font-medium text-slate-800 hover:text-indigo-700">{n.ten}</span>
+          <span className="block text-[13px] font-medium text-slate-800 hover:text-indigo-700"><TenCT ten={n.ten} /></span>
           <span className="mt-0.5 block text-[11.5px] leading-[1.5] text-slate-400">
             {bt ? <Pill k={bt.k} title={bt.title}>{bt.chu}</Pill> : n.muc === 'yeu' ? <Pill k="xam">Chưa có bổ trợ</Pill> : null}
             {(bt || n.muc === 'yeu') && ' '}{[n.cha, n.tin === 'thap' && 'độ tin thấp'].filter(Boolean).join(' · ')}
@@ -340,7 +341,7 @@ function DongNhom({ n, dang, onMo }: { n: NhomHoSo; dang: DangTrongNhom[] | 'dan
               : dang.length === 0 ? <span className="text-slate-400">Nhóm này không có dạng bên dưới.</span>
                 : dang.map((g) => (
                   <div key={g.ma_dang} className="flex items-center gap-2 py-0.5">
-                    <span className="min-w-0 flex-1 text-slate-700">{g.ten_dang}</span>
+                    <span className="min-w-0 flex-1 text-slate-700"><TenCT ten={g.ten_dang} /></span>
                     {g.muc === 'chua_do' ? <Pill k="xam">Chưa đo</Pill> : <>
                       <span className="text-[11px] text-slate-400">{g.n} lần</span>
                       <b className={`w-10 text-right font-semibold ${MAU[g.muc].chu}`}>{g.p}%</b>

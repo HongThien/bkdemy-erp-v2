@@ -31,6 +31,7 @@ function NenSang({ mon, children }: { mon: string | null; children: ReactNode })
   } as CSSProperties
   return <div style={bien}>{children}</div>
 }
+import { TenCT } from '../kho/ui'
 import {
   mttCuaToi, mttTop, mttCacTuan, mttViecDang, laChuaChot, tenTuan, thuNgay, ngayNgan, gioPhut, nhanChenh, nhanHoc, congNgay,
   NHAN_MUC, NHAN_TT, TEN_VIEC,
@@ -279,7 +280,7 @@ function DongNhom({ n, mo, onBam, onMo, mon, kiemTra }: { n: MttNhom; mo: boolea
       <button onClick={onBam} className="w-full px-4 pb-1.5 pt-3 text-left" aria-expanded={mo} aria-label={`Mở chi tiết nhóm ${n.ten}`}>
         <div className="flex items-center gap-2.5">
           <span className="min-w-0 flex-1 text-[15.5px] font-bold" style={{ color: MAU.ink }}>
-            {n.ten}{n.phan === 1 && nhanHoc(n.ngay_hoc) && <span className="ml-1.5 text-[12.5px] font-semibold" style={{ color: MAU.muted }}>· {nhanHoc(n.ngay_hoc)}</span>}
+            <TenCT ten={n.ten} />{n.phan === 1 && nhanHoc(n.ngay_hoc) && <span className="ml-1.5 text-[12.5px] font-semibold" style={{ color: MAU.muted }}>· {nhanHoc(n.ngay_hoc)}</span>}
           </span>
           {c && <span className="text-[12.5px] font-bold" style={{ color: mauChenh(c.huong) }}>{c.chu}</span>}
           <span className="text-[18px] font-extrabold" style={{ color: mauPct(n.p) }}>{n.p == null ? 'Chưa đo' : `${n.p}%`}</span>
@@ -325,7 +326,7 @@ function DongNhom({ n, mo, onBam, onMo, mon, kiemTra }: { n: MttNhom; mo: boolea
                 return (
                   <button key={d.ma} onClick={() => onMo?.({ mon, ma_dang: d.ma, ten_dang: d.ten })}
                     className="flex items-center gap-2 px-3 py-2.5 text-left transition active:scale-[0.99]" style={{ ...THE, borderRadius: 'var(--sk-radius)' }}>
-                    <span className="min-w-0 flex-1 truncate text-[14px] font-semibold" style={{ color: MAU.ink }} title={d.ten}>{d.ten}</span>
+                    <span className="min-w-0 flex-1 truncate text-[14px] font-semibold" style={{ color: MAU.ink }} title={d.ten}><TenCT ten={d.ten} /></span>
                     <span className="shrink-0 text-[12px] font-bold" style={{ color: tt ? t.mau : MAU.muted }}>{tt ? t.chu : '…'}</span>
                     <span className="shrink-0 text-[13px] font-bold" style={{ color: MAU.acc }}>›</span>
                   </button>
@@ -394,7 +395,7 @@ function DongViec({ v, hsId, mon }: { v: MttViec; hsId: string; mon: string }) {
           {ds && ds.length === 0 && <p className="px-3 py-2 text-[12.5px]" style={{ color: MAU.muted }}>Chưa có câu nào được chấm.</p>}
           {ds?.map((d, i) => (
             <div key={d.ma ?? '_'} className="flex items-center gap-2 px-3 py-1.5 text-[13px]" style={i > 0 ? { borderTop: `1px solid ${MAU.line}` } : undefined}>
-              <span className="min-w-0 flex-1" style={{ color: d.ma ? MAU.ink : MAU.muted }}>{d.ten}</span>
+              <span className="min-w-0 flex-1" style={{ color: d.ma ? MAU.ink : MAU.muted }}><TenCT ten={d.ten} /></span>
               <span className="shrink-0 text-[12px]" style={{ color: MAU.muted }}>{d.so_cau} câu</span>
               <span className="w-11 shrink-0 text-right font-extrabold" style={{ color: mauPct(d.pct) }}>{d.pct}%</span>
             </div>

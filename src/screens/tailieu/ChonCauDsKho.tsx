@@ -5,6 +5,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { khoCauDs, type CauDsKho } from '../../lib/mt'
 import { CauPreview } from '../../components/KhoPicker'
+import { TenCT } from '../kho/ui'
 
 export default function ChonCauDsKho({ chuDe, macDinh, selected, khoa, onClose, onConfirm }: {
   chuDe: { id: string; ten: string; so_cau: number }[]   // chủ đề của khối có câu Đ/S
@@ -62,7 +63,7 @@ export default function ChonCauDsKho({ chuDe, macDinh, selected, khoa, onClose, 
           <div className="mt-2 flex flex-wrap gap-1.5">
             {chuDe.map((cd) => { const on = loc.includes(cd.id)
               return <button key={cd.id} onClick={() => setLoc((l) => (on ? l.filter((x) => x !== cd.id) : [...l, cd.id]))}
-                className={`rounded-full px-2.5 py-1 text-[12px] font-medium ${on ? 'bg-teal-600 text-white' : 'bg-white text-slate-600 ring-1 ring-slate-200 hover:ring-teal-300'}`}>{cd.ten} <span className={on ? 'text-teal-100' : 'text-slate-400'}>· {cd.so_cau}</span></button> })}
+                className={`rounded-full px-2.5 py-1 text-[12px] font-medium ${on ? 'bg-teal-600 text-white' : 'bg-white text-slate-600 ring-1 ring-slate-200 hover:ring-teal-300'}`}><TenCT ten={cd.ten} /> <span className={on ? 'text-teal-100' : 'text-slate-400'}>· {cd.so_cau}</span></button> })}
           </div>
         </div>
         <div className="min-h-0 flex-1 overflow-auto bg-slate-50/60 p-4">

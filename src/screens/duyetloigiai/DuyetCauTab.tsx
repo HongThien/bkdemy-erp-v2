@@ -15,7 +15,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useLocDang, ChonDang } from './LocDang'
 import { nhanhCuaMon, NHANH_LABEL, LOAI_CAU, listHangDuyet, duyetCauHangDuyet, tuChoiCauHangDuyet, chuyenKhoCau, listCumBai, tenCum, khoTbls, HANG_DUYET_LABEL, laDangCho,
   listNguLieuCuaCau, DANG_DE_ANH, khoiChayBanDoMoi, getDangBaiTen, type CauHangDuyet, type KhoMon, type HangDuyetLoc, type CumBai, type SuaCauDuyet, type NguLieu, type CauAnhThem } from '../../lib/kho/api'
-import { MathText, LoiGiaiXem, TextAnh, NguLieuBlock, inp } from '../kho/ui'
+import { MathText, LoiGiaiXem, TextAnh, NguLieuBlock, inp, TenCT } from '../kho/ui'
 import { SolutionField } from '../kho/DangHub'
 import DangPickerOne from '../../components/DangPickerOne'
 import { myNhanSuId } from '../../lib/nhansu'
@@ -379,26 +379,26 @@ function The({ r, mon, busyAll, bdm, onXong, onSua, anh, nx, onCanSua, deSauAt, 
             <div className="flex flex-col items-start gap-2 text-[12px]">
               <button onClick={() => setPickDang(true)} disabled={busy || busyAll} title="Chọn dạng bài (bản đồ mới) — ghi khi bấm Duyệt"
                 className={`w-full rounded-md border px-2.5 py-1.5 text-left font-medium hover:border-indigo-400 hover:bg-indigo-50 ${!dangBai ? 'border-amber-400 bg-amber-50 text-amber-800' : doiDangBai ? 'border-indigo-400 bg-indigo-50 text-indigo-800' : 'border-slate-200 bg-white text-slate-700'}`}>
-                📁 {dangBai ? <>{dangBai.cd ? <span className="text-slate-400">{dangBai.cd} › </span> : null}{dangBai.ten} <code className="ml-1 text-[11px] text-slate-400">{dangBai.id}</code></> : 'Chưa có dạng bài — bấm để chọn'}
+                📁 {dangBai ? <>{dangBai.cd ? <span className="text-slate-400"><TenCT ten={dangBai.cd} /> › </span> : null}<TenCT ten={dangBai.ten} /> <code className="ml-1 text-[11px] text-slate-400">{dangBai.id}</code></> : 'Chưa có dạng bài — bấm để chọn'}
               </button>
               {r.bdm_trang_thai === 'de_xuat' && r.bdm_dang_bai_id && dangBai?.id !== r.bdm_dang_bai_id && (
                 <button onClick={() => chonDangBai(r.bdm_dang_bai_id!, r.bdm_dang_bai ?? undefined, `${r.bdm_chu_de ?? ''} › ${r.bdm_nhom ?? ''}`)} disabled={busy || busyAll}
                   title={r.bdm_ly_do ? `Lý do đề xuất: ${r.bdm_ly_do}` : 'Đề xuất dạng bài chờ duyệt — bấm để nhận (ghi khi Duyệt)'}
-                  className="rounded bg-violet-50 px-1.5 py-0.5 text-left text-violet-700 ring-1 ring-violet-200 hover:bg-violet-100">💡 Đề xuất: {r.bdm_chu_de} › {r.bdm_nhom} › {r.bdm_dang_bai} — nhận</button>
+                  className="rounded bg-violet-50 px-1.5 py-0.5 text-left text-violet-700 ring-1 ring-violet-200 hover:bg-violet-100">💡 Đề xuất: <TenCT ten={r.bdm_chu_de} /> › <TenCT ten={r.bdm_nhom} /> › <TenCT ten={r.bdm_dang_bai} /> — nhận</button>
               )}
-              {r.bdm_trang_thai === 'chua_khop' && <span className="rounded bg-amber-50 px-1.5 py-0.5 text-amber-700" title={r.bdm_ly_do ?? ''}>⚠ Chưa khớp dạng bài ({r.bdm_chu_de}){r.bdm_ly_do ? ` — ${r.bdm_ly_do}` : ''}</span>}
-              {doiDangBai && dbGoc && <span className="text-slate-400">trước: {dbGoc.ten}</span>}
-              {!laDangCho(r.dang_chinh) && <span className="text-slate-400" title="Mã dạng bản đồ cũ — chỉ lưu trữ, không sửa ở đây">dạng cũ: {r.ten_dang} <code>{r.dang_chinh}</code></span>}
+              {r.bdm_trang_thai === 'chua_khop' && <span className="rounded bg-amber-50 px-1.5 py-0.5 text-amber-700" title={r.bdm_ly_do ?? ''}>⚠ Chưa khớp dạng bài (<TenCT ten={r.bdm_chu_de} />){r.bdm_ly_do ? ` — ${r.bdm_ly_do}` : ''}</span>}
+              {doiDangBai && dbGoc && <span className="text-slate-400">trước: <TenCT ten={dbGoc.ten} /></span>}
+              {!laDangCho(r.dang_chinh) && <span className="text-slate-400" title="Mã dạng bản đồ cũ — chỉ lưu trữ, không sửa ở đây">dạng cũ: <TenCT ten={r.ten_dang} /> <code>{r.dang_chinh}</code></span>}
             </div>
           ) : (
             <div className="flex flex-col items-start gap-2 text-[12px]">
               <button onClick={() => setPickDang(true)} disabled={busy || busyAll} title="Đổi dạng (mở bảng tìm dạng)"
                 className={`w-full rounded-md border px-2.5 py-1.5 text-left font-medium hover:border-indigo-400 hover:bg-indigo-50 ${laDangCho(dang.ma) ? 'border-amber-400 bg-amber-50 text-amber-800' : doiDang ? 'border-indigo-400 bg-indigo-50 text-indigo-800' : 'border-slate-200 bg-white text-slate-700'}`}>
-                📁 {dang.cd ? <span className="text-slate-400">{dang.cd} › </span> : null}{dang.ten} <code className="ml-1 text-[11px] text-slate-400">{dang.ma}</code>
+                📁 {dang.cd ? <span className="text-slate-400"><TenCT ten={dang.cd} /> › </span> : null}<TenCT ten={dang.ten} /> <code className="ml-1 text-[11px] text-slate-400">{dang.ma}</code>
               </button>
               {r.dang_ai_de_xuat && r.dang_ai_de_xuat !== r.dang_chinh && <span className="text-slate-400" title="Dạng AI gán lúc vào kho">AI đề xuất: <code>{r.dang_ai_de_xuat}</code></span>}
-              {r.bdm_trang_thai === 'gan' && <span className="rounded bg-violet-50 px-1.5 py-0.5 text-violet-700" title="AI gán vào dạng bài của bản đồ mới (dai_bdm_gan_cau) — chờ Thùy xác nhận">🆕 {r.bdm_chu_de} › {r.bdm_nhom} › {r.bdm_dang_bai}</span>}
-              {r.bdm_trang_thai === 'chua_khop' && <span className="rounded bg-amber-50 px-1.5 py-0.5 text-amber-700" title={r.bdm_ly_do ?? ''}>⚠ Chưa khớp dạng bài ({r.bdm_chu_de}){r.bdm_ly_do ? ` — ${r.bdm_ly_do}` : ''}</span>}
+              {r.bdm_trang_thai === 'gan' && <span className="rounded bg-violet-50 px-1.5 py-0.5 text-violet-700" title="AI gán vào dạng bài của bản đồ mới (dai_bdm_gan_cau) — chờ Thùy xác nhận">🆕 <TenCT ten={r.bdm_chu_de} /> › <TenCT ten={r.bdm_nhom} /> › <TenCT ten={r.bdm_dang_bai} /></span>}
+              {r.bdm_trang_thai === 'chua_khop' && <span className="rounded bg-amber-50 px-1.5 py-0.5 text-amber-700" title={r.bdm_ly_do ?? ''}>⚠ Chưa khớp dạng bài (<TenCT ten={r.bdm_chu_de} />){r.bdm_ly_do ? ` — ${r.bdm_ly_do}` : ''}</span>}
               {!laAnh && (
                 <div className="flex flex-wrap items-center gap-1.5">
                   <span className="text-slate-400">Cụm:</span>

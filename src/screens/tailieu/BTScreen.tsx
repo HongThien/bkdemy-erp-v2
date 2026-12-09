@@ -15,7 +15,7 @@ import {
 } from '../../lib/tailieu'
 import { getMasteryHS, type DangMastery } from '../../lib/mastery'
 import { LOAI_CAU, KHOI_OPTIONS } from '../../lib/kho/api'
-import { MathText } from '../kho/ui'
+import { MathText, TenCT } from '../kho/ui'
 import { KhoPicker, CheDoHinhBtn, AnhMmCtl, AnhXem } from './TaiLieuBuilder'
 import { AnhMmEditCtx } from './anhMmCtx'
 import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
@@ -306,7 +306,7 @@ export function BTEditor({ id, onClose }: { id: string; onClose: () => void }) {
                   return (
                     <button key={d.ma_dang} onClick={() => !daCo && themDang(d.ma_dang, nhanhGoiY(d))} disabled={daCo}
                       className={`rounded-full border px-2.5 py-1 text-[12px] font-medium ${daCo ? 'border-slate-200 bg-slate-50 text-slate-400' : MUC_CLASS[d.mastery!.muc]}`}>
-                      {d.ten_dang} <span className="opacity-70">· {MUC_LABEL[d.mastery!.muc]}</span>{daCo ? ' ✓' : ' +'}
+                      <TenCT ten={d.ten_dang} /> <span className="opacity-70">· {MUC_LABEL[d.mastery!.muc]}</span>{daCo ? ' ✓' : ' +'}
                     </button>
                   )
                 })}
@@ -360,8 +360,8 @@ function DangBlockUI({ no, p, ch, cauTbl, usedExcept, grades, onApply, onLine, o
   return (
     <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
       <div className="flex items-center gap-2 border-b border-slate-100 px-3 py-2">
-        <span className="text-[14px] font-semibold text-violet-600">Dạng {no}: {p.dang?.ten_dang ?? ma}</span>
-        <span className="truncate text-[11px] text-slate-400">· {p.dang?.ten_chuyen_de ?? ''}</span>
+        <span className="text-[14px] font-semibold text-violet-600">Dạng {no}: <TenCT ten={p.dang?.ten_dang ?? ma} /></span>
+        <span className="truncate text-[11px] text-slate-400">· <TenCT ten={p.dang?.ten_chuyen_de ?? ''} /></span>
         <button onClick={onXoaDang} className="ml-auto text-[12px] text-slate-300 hover:text-rose-600">Xoá dạng</button>
       </div>
       <div className="p-3">

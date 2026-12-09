@@ -22,7 +22,7 @@ import KhoTestModal from '../KhoTestModal'
 import { demKhoTest, type DemTest } from '../../../lib/kho/khoTest'
 import DangHub from '../DangHub'
 import { LyThuyetModal } from '../BanDo'
-import { Code, inp, MathText } from '../ui'
+import { Code, inp, MathText, TenCT } from '../ui'
 import { DoKhoChon } from '../DoKhoChon'
 
 // Config MINIMAL cho DangHub — chỉ đủ để phần "Kho câu hỏi" chạy đúng bảng hinh_hoc_cau_hoi.
@@ -194,7 +194,7 @@ export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, kho
             {chuaXep.map((b) => (
               <div key={b.ma_bai} className="flex items-center gap-2 rounded-md px-2 py-1 text-[13px] hover:bg-slate-50">
                 <Code>{b.ma_bai}</Code>
-                <span className="min-w-0 flex-1 truncate">{b.ten_bai}</span>
+                <span className="min-w-0 flex-1 truncate"><TenCT ten={b.ten_bai} /></span>
                 <span className="text-[11.5px] text-slate-400">{counts[b.ma_bai] ?? 0} câu</span>
                 <button onClick={() => xepChuDe(b, chuDeId)} className="rounded-md border border-indigo-200 px-2 py-0.5 text-[12px] font-medium text-indigo-700 hover:bg-indigo-50">＋ vào chủ đề này</button>
               </div>))}
@@ -203,7 +203,7 @@ export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, kho
             <div className="mt-3 border-t border-slate-100 pt-2 text-[12px] text-slate-500">
               Gỡ khỏi chủ đề: {hien.map((b) => (
                 <button key={b.ma_bai} onClick={() => xepChuDe(b, null)} title="Đưa bài này về ngăn chưa xếp (không xoá gì)"
-                  className="mb-1 mr-1 rounded border border-slate-200 px-1.5 py-0.5 hover:border-rose-300 hover:text-rose-600">{b.ten_bai} ✕</button>))}
+                  className="mb-1 mr-1 rounded border border-slate-200 px-1.5 py-0.5 hover:border-rose-300 hover:text-rose-600"><TenCT ten={b.ten_bai} /> ✕</button>))}
             </div>)}
         </div>
       )}
@@ -275,7 +275,7 @@ function BaiCard({ bai, thuTuHienThi, soCau, coLyThuyet, coViDu, soLop, soTest, 
     <div className="overflow-hidden rounded-xl border border-violet-200 bg-white">
       <div className="flex items-center gap-2 bg-violet-600 px-3 py-2 text-white">
         <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/20 text-[12px] font-bold">{thuTuHienThi}</span>
-        <h3 className="min-w-0 flex-1 truncate text-[14.5px] font-semibold" title={`${bai.ten_bai} · ${bai.ma_bai}`}>{bai.ten_bai}</h3>
+        <h3 className="min-w-0 flex-1 truncate text-[14.5px] font-semibold" title={`${bai.ten_bai} · ${bai.ma_bai}`}><TenCT ten={bai.ten_bai} /></h3>
         <span className="flex shrink-0 gap-0.5">
           {cham(!!moTa, 'bg-emerald-300', 'mô tả')}{cham(coLyThuyet, 'bg-sky-300', 'lý thuyết')}{cham(coViDu, 'bg-fuchsia-300', 'ví dụ')}{cham(lop > 0, 'bg-teal-300', 'kho trên lớp')}{soTest !== undefined && cham(soTest > 0, 'bg-amber-300', 'bài Kho Test')}
         </span>
@@ -317,7 +317,7 @@ function TenBaiModal({ title, ten, onChange, onClose, onSave }: {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4 backdrop-blur-sm" onClick={onClose}>
       <div className="w-[440px] max-w-[92vw] rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl" onClick={(e) => e.stopPropagation()}>
-        <h3 className="mb-3 text-base font-semibold text-slate-900">{title}</h3>
+        <h3 className="mb-3 text-base font-semibold text-slate-900"><TenCT ten={title} /></h3>
         <label className="mb-1.5 block text-[12px] font-semibold uppercase tracking-wider text-slate-600">Tên Bài</label>
         <input autoFocus className={inp} value={ten} onChange={(e) => onChange(e.target.value)}
           placeholder="Vd: Hình bình hành" onKeyDown={(e) => { if (e.key === 'Enter') onSave() }} />
@@ -337,7 +337,7 @@ function MoTaBaiModal({ bai, onClose, onSave }: { bai: HinhHocBai; onClose: () =
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4 backdrop-blur-sm" onClick={onClose}>
       <div className="w-[640px] max-w-[94vw] rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl" onClick={(e) => e.stopPropagation()}>
-        <h3 className="mb-1 text-base font-semibold text-slate-900">Mô tả nhận biết — {bai.ten_bai}</h3>
+        <h3 className="mb-1 text-base font-semibold text-slate-900">Mô tả nhận biết — <TenCT ten={bai.ten_bai} /></h3>
         <p className="mb-3 text-[12px] text-slate-400">Đề cho gì, hỏi gì, khác các bài khác ở đâu (dòng «Lưu ý:» ghi ranh giới). Claude dựa vào mô tả này để xếp câu vào đúng bài.</p>
         <textarea autoFocus className={`${inp} resize-y leading-relaxed`} rows={9} value={v} onChange={(e) => setV(e.target.value)} />
         <div className="mt-4 flex justify-end gap-2">

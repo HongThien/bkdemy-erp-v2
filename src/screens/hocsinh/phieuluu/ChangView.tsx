@@ -6,6 +6,7 @@ import { tenQuai } from '../skin/the3d/nguonQuai'
 import type { ChangV, LucDiaV, VungV } from './kieu'
 import { nap3D, useCanh } from './Canh3D'
 import { useDoHoa } from './DoHoa'
+import { TenCT } from '../../kho/ui'
 
 const sao = (n: number) => '★'.repeat(Math.min(5, n)) + '☆'.repeat(Math.max(0, 5 - n))
 const moTa = (c: ChangV) => (c.trang_thai === 'dat' ? 'đã hạ' : c.trang_thai === 'yeu' ? (c.hp != null ? `còn ${c.hp} đòn` : 'còn quái') : 'chưa gặp')
@@ -39,7 +40,7 @@ export function ChangView({ luc, vung, b, onVe, onVao }: { luc: LucDiaV; vung: V
             className={`pointer-events-auto absolute left-0 top-0 flex flex-col items-center text-center ${dai ? 'w-[150px] gap-0.5 px-2 py-1' : 'h-7 w-7 justify-center'}`}
             style={{ ...THE_TRON, visibility: 'hidden', borderRadius: dai ? 10 : 999, background: hov === x.ma || sel === x.ma ? 'var(--sk-surface2)' : 'var(--sk-surface)', borderColor: sel === x.ma ? 'var(--sk-acc)' : undefined }}>
             {dai ? <>
-              <span className="line-clamp-2 text-[12.5px] font-bold leading-tight" style={{ ...HEAD, color: 'var(--sk-ink)' }}>{x.ten}</span>
+              <span className="line-clamp-2 text-[12.5px] font-bold leading-tight" style={{ ...HEAD, color: 'var(--sk-ink)' }}><TenCT ten={x.ten} /></span>
               <span className="text-[11.5px]" style={{ color: 'var(--sk-muted)' }}>{x.quai.length} quái · {x.so_cau_luot ?? '?'} câu · {moTa(x)}</span>
             </> : <span className="text-[13px] font-extrabold" style={{ ...HEAD, color: 'var(--sk-ink)' }}>{vung.chang.indexOf(x) + 1}</span>}
           </button>
@@ -53,7 +54,7 @@ export function ChangView({ luc, vung, b, onVe, onVao }: { luc: LucDiaV; vung: V
           <NhanHS mau={c.trang_thai === 'dat' ? 'var(--sk-acc)' : 'var(--sk-muted)'}>{c.trang_thai === 'dat' ? 'Đã chinh phục' : c.trang_thai === 'yeu' ? 'Quái còn máu' : 'Phủ sương · vào được'}</NhanHS>
           <NhanHS>{c.quai.length} quái</NhanHS>
         </div>
-        <h3 className="text-[20px] font-bold leading-tight" style={{ ...HEAD, color: 'var(--sk-ink)' }}>{c.ten}</h3>
+        <h3 className="text-[20px] font-bold leading-tight" style={{ ...HEAD, color: 'var(--sk-ink)' }}><TenCT ten={c.ten} /></h3>
         <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-[14px]">
           <dt style={{ color: 'var(--sk-muted)' }}>Mức độ</dt><dd className="text-right">{sao(c.muc_do)}</dd>
           <dt style={{ color: 'var(--sk-muted)' }}>Độ nắm dạng</dt><dd className="text-right">{c.mastery == null ? 'chưa đo' : `${Math.round(c.mastery * 100)}%`}</dd>

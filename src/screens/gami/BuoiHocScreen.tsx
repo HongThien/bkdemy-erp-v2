@@ -21,7 +21,7 @@ import TruocBuoiTab from './TruocBuoiTab'
 import XepHangBuoi from './XepHangBuoi'
 import { listBdmMap, type CauHoi } from '../../lib/kho/api'
 import { nhanhChonCuaKhoi, khoCuaMon } from '../../lib/tailieu'
-import { MathText } from '../kho/ui'
+import { MathText, TenCT } from '../kho/ui'
 import SearchSelect from '../../components/SearchSelect'
 import { BuoiPickEditor } from '../kho/hinh/SoanTaiLieu'
 import { loadLuoi, type Luoi } from '../../lib/kho/hinh'
@@ -925,7 +925,7 @@ function ETChamTab({ buoiId, roster, buoi, dangOpts, onChange }: { buoiId: strin
                     {hinh ? (
                       <div className="mx-auto max-w-[140px] truncate text-[11px] font-medium normal-case text-violet-600">Hình (mô hình)</div>
                     ) : (
-                      <div className="mx-auto max-w-[140px] truncate text-[11px] font-medium normal-case text-violet-600" title={tenDang(p.ma_dang)}>{tenDang(p.ma_dang)}</div>
+                      <div className="mx-auto max-w-[140px] truncate text-[11px] font-medium normal-case text-violet-600" title={tenDang(p.ma_dang)}><TenCT ten={tenDang(p.ma_dang)} /></div>
                     )}
                     {c && <button onClick={() => setPreview(c)} className="mt-1 rounded border border-slate-200 px-1.5 py-0.5 text-[10px] font-normal normal-case text-slate-400 hover:border-indigo-300 hover:text-indigo-600">ⓘ đề</button>}
                   </th>
@@ -1396,7 +1396,7 @@ export function LiveTab({ buoiId, roster, mon }: { buoiId: string; roster: BuoiH
                     title={g.ma_dang === '__none__' ? '' : g.ma_dang}>
                     <div className="flex items-center justify-center gap-1.5">
                       <span className={`rounded px-1.5 py-0.5 text-[10px] font-black ${daMo ? 'bg-emerald-100 text-emerald-700' : 'bg-amber-100 text-amber-700'}`}>{theoPhan ? 'P' : 'D'}{i + 1}</span>
-                      <span className="truncate">{tenCua(g.ma_dang, i)}</span>
+                      <span className="truncate"><TenCT ten={tenCua(g.ma_dang, i)} /></span>
                       {canBtn && (
                         <button onClick={() => (theoPhan ? togglePhan(g.ma_dang, g.caus) : togglePhatHanh(g.ma_dang))} disabled={busy}
                           title={daMo ? `Đã phát hành — bấm để thu hồi` : `Bấm để phát hành ${theoPhan ? 'phần' : 'dạng'} này cho HS`}
@@ -1622,7 +1622,7 @@ function MTTab({ buoiId, roster, buoi, onChange }: { buoiId: string; roster: Buo
                 return (
                   <th key={p.id} className={`sticky top-0 z-10 w-[130px] border border-slate-200 px-2 py-1.5 text-center align-top ${hinh ? 'bg-amber-50' : 'bg-slate-100'}`}>
                     <div className="text-[12px] font-bold text-slate-700">Câu {p.problem_no}{hinh && <span className="ml-1 text-[10px] font-normal text-violet-500" title="Bài Hình · nhãn ý">({p.hinh_nhan})</span>}</div>
-                    <div className="mx-auto max-w-[120px] truncate text-[11px] font-medium normal-case text-violet-600" title={hinh ? 'Hình (mô hình)' : tenDangOf(p.ma_dang)}>{hinh ? 'Hình (mô hình)' : tenDangOf(p.ma_dang)}</div>
+                    <div className="mx-auto max-w-[120px] truncate text-[11px] font-medium normal-case text-violet-600" title={hinh ? 'Hình (mô hình)' : tenDangOf(p.ma_dang)}><TenCT ten={hinh ? 'Hình (mô hình)' : tenDangOf(p.ma_dang)} /></div>
                     {c && <button onClick={() => setPreview(c)} className="mt-1 rounded border border-slate-200 px-1.5 py-0.5 text-[10px] font-normal normal-case text-slate-400 hover:border-indigo-300 hover:text-indigo-600">ⓘ đề</button>}
                   </th>
                 )
@@ -1886,7 +1886,7 @@ function BtvnTab({ buoiId, roster, buoi, dangOpts, onChange }: { buoiId: string;
                 return (
                   <th key={p.id} className={`sticky top-0 z-10 min-w-[120px] border border-slate-200 px-2 py-1.5 text-center align-top ${moCoiIds.has(p.id) ? 'bg-rose-50' : hinh ? 'bg-violet-50' : 'bg-slate-100'}`}>
                     <div className="text-[12px] font-bold text-slate-700">{moCoiIds.has(p.id) ? 'Ngoài phiếu' : hinh ? `Bài ${p.hinh_nhan}` : `Câu ${p.problem_no}`}</div>
-                    <div className="mx-auto max-w-[150px] truncate text-[11px] font-medium normal-case text-violet-600" title={hinh ? 'Hình (mô hình)' : tenDang(p.ma_dang)}>{hinh ? 'Hình (mô hình)' : tenDang(p.ma_dang)}</div>
+                    <div className="mx-auto max-w-[150px] truncate text-[11px] font-medium normal-case text-violet-600" title={hinh ? 'Hình (mô hình)' : tenDang(p.ma_dang)}><TenCT ten={hinh ? 'Hình (mô hình)' : tenDang(p.ma_dang)} /></div>
                   </th>
                 )
               })}
@@ -2065,7 +2065,7 @@ function DanhGiaTab({ buoiId, roster, dangOpts, buoi, onChange }: { buoiId: stri
           <thead>
             <tr className="bg-slate-100">
               <th className="sticky left-0 top-0 z-30 border border-slate-200 bg-slate-100 px-3 py-2 text-left text-[12px] font-semibold text-slate-700">Học sinh</th>
-              {dangs.map((md) => <th key={md} className="sticky top-0 z-10 min-w-[160px] border border-slate-200 bg-slate-100 px-3 py-2 text-left text-[12px] font-semibold text-slate-700"><div className="max-w-[200px] truncate" title={tenDang(md)}>{tenDang(md)}</div></th>)}
+              {dangs.map((md) => <th key={md} className="sticky top-0 z-10 min-w-[160px] border border-slate-200 bg-slate-100 px-3 py-2 text-left text-[12px] font-semibold text-slate-700"><div className="max-w-[200px] truncate" title={tenDang(md)}><TenCT ten={tenDang(md)} /></div></th>)}
               <th className="sticky top-0 z-10 border border-slate-200 bg-slate-100 px-3 py-2 text-left text-[12px] font-semibold text-slate-700" title="Mức 1–5 GV chấm — hiện trên ảnh gửi PH & app phụ huynh">Mức buổi</th>
               <th className="sticky top-0 z-10 border border-slate-200 bg-slate-100 px-3 py-2 text-left text-[12px] font-semibold text-slate-700">Nhận xét</th>
             </tr>

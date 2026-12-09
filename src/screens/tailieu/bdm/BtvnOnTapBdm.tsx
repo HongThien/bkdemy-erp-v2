@@ -14,6 +14,7 @@ import { cauItemParts, CauFlow, CHROME_CSS } from '../PrintView'
 import { KhoiCau, type CfgCau } from './BuilderBanDoMoi'
 import ChonCauBdm from './ChonCauBdm'
 import { bdmCuaMon } from '../../../lib/kho/banDoMoi'
+import { TenCT } from '../../kho/ui'
 
 // Luyện lại + Ôn tập CÓ cấu hình in theo câu như mọi builder (Thùy 26/11, spec §2.7): dòng cả bài · cột · chế độ hình · cỡ ảnh · hình phải.
 // Khởi tạo từ cau_hinh của giáo trình gốc (câu cùng giáo trình đã có sẵn), sửa ở đây, GHI vào phiếu BTVN vừa tạo (cau_hinh của phiếu) lúc Xác nhận.
@@ -172,7 +173,7 @@ export default function BtvnOnTapBdm({ tl, masterId, buoiId, tenBuoi, lopId, ten
                   <div key={u.nhom} className={`rounded-lg border bg-white px-3 py-2 ${c ? 'border-violet-300 ring-1 ring-violet-200' : 'border-slate-200'}`}>
                     <label className="flex cursor-pointer items-center gap-2">
                       <input type="checkbox" checked={!!c} onChange={() => batNhom(u)} />
-                      <span className="min-w-0 flex-1 text-[13px] font-medium text-slate-800">{u.ten ?? u.nhom}</span>
+                      <span className="min-w-0 flex-1 text-[13px] font-medium text-slate-800"><TenCT ten={u.ten ?? u.nhom} /></span>
                       {xepTheoMastery && (
                         u.diem == null
                           ? <span className="shrink-0 rounded bg-slate-100 px-1.5 text-[10.5px] text-slate-500" title="Lớp chưa có số đo cho nhóm này (không phải yếu)">chưa đo</span>
@@ -212,7 +213,7 @@ export default function BtvnOnTapBdm({ tl, masterId, buoiId, tenBuoi, lopId, ten
                 : null}
               {nhomBtvn.map((n) => (
                 <div key={n.phan_id} className="pv-sec">
-                  <h2 className="pv-h-dang">Nhóm {n.stt}: {n.ten ?? ''}</h2>
+                  <h2 className="pv-h-dang">Nhóm {n.stt}: <TenCT ten={n.ten ?? ''} /></h2>
                   <CauFlow items={cauNay(n).map(item).filter(Boolean) as Items} />
                 </div>
               ))}
@@ -221,7 +222,7 @@ export default function BtvnOnTapBdm({ tl, masterId, buoiId, tenBuoi, lopId, ten
                   <h2 className="pv-h-ontap">LUYỆN LẠI BÀI BUỔI TRƯỚC</h2>
                   {luiHien.map((k) => (
                     <div key={k.phanId} className="pv-sec">
-                      <h2 className="pv-h-dang">{k.ten ?? k.nhom}</h2>
+                      <h2 className="pv-h-dang"><TenCT ten={k.ten ?? k.nhom} /></h2>
                       <CauFlow items={k.caus.map(item).filter(Boolean) as Items} />
                     </div>
                   ))}
@@ -232,7 +233,7 @@ export default function BtvnOnTapBdm({ tl, masterId, buoiId, tenBuoi, lopId, ten
                   <h2 className="pv-h-ontap">PHẦN ÔN TẬP</h2>
                   {chon.map((c) => (
                     <div key={c.nhom} className="pv-sec">
-                      <h2 className="pv-h-dang">{c.ten ?? c.nhom}</h2>
+                      <h2 className="pv-h-dang"><TenCT ten={c.ten ?? c.nhom} /></h2>
                       <CauFlow items={c.caus.map(item).filter(Boolean) as Items} />
                     </div>
                   ))}

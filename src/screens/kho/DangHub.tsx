@@ -29,7 +29,7 @@ Câu 2.
 Đáp án: $\\frac{5}{6}$
 Lời giải chi tiết: Quy đồng: $\\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}$.`
 import type { BranchConfig } from './branches'
-import { BacChip, Code, inp, mucDoTone, MathText, TextAnh, NguLieuBlock, readClipboardImageFile } from './ui'
+import { BacChip, Code, inp, mucDoTone, MathText, TextAnh, NguLieuBlock, readClipboardImageFile, TenCT } from './ui'
 import { MathTextarea } from '../../components/math/MathTextarea'
 
 const loaiLabel = (v: string) => LOAI_CAU.find((x) => x.value === v)?.label ?? v
@@ -105,7 +105,7 @@ export default function DangHub({ d, config, chuan, allDang, onClose, onEditDang
         <div className="flex items-start gap-3 border-b border-slate-200 bg-white px-6 py-4">
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-2">
-              <h2 className="truncate text-xl font-semibold text-slate-900">{d.leafTen}</h2>
+              <h2 className="truncate text-xl font-semibold text-slate-900"><TenCT ten={d.leafTen} /></h2>
               <Code>{d.leafMa}</Code>
             </div>
             <div className="mt-2 flex flex-wrap items-center gap-2 text-[13px] text-slate-500">
@@ -113,7 +113,7 @@ export default function DangHub({ d, config, chuan, allDang, onClose, onEditDang
                 <span className={`rounded-md px-2 py-0.5 text-[12px] font-semibold ring-1 ring-inset ${tone.chip}`}>Mức độ {d.mucDo}</span>
               )}
               <BacChip bac={d.bac} size="sm" />
-              <span className="text-slate-400">{d.t1Ten} › {d.t2Ten}</span>
+              <span className="text-slate-400"><TenCT ten={d.t1Ten} /> › <TenCT ten={d.t2Ten} /></span>
             </div>
           </div>
           <div className="flex shrink-0 items-center gap-1.5">
@@ -542,7 +542,7 @@ function AiImportModal({ mode, dangChinh, tenDang, cauTbl, presetGoc, onClose, o
       <div className="absolute inset-4 flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center gap-4 border-b border-slate-200 px-6 py-3.5">
           <h3 className="text-base font-semibold text-slate-900">
-            {isClone ? (presetGoc ? `✨ Clone từ ${presetGoc.ma_cau}` : '✨ Clone biến thể') : '📥 Nhập chuỗi câu'} · {tenDang}
+            {isClone ? (presetGoc ? `✨ Clone từ ${presetGoc.ma_cau}` : '✨ Clone biến thể') : '📥 Nhập chuỗi câu'} · <TenCT ten={tenDang} />
           </h3>
           {!presetGoc && (
             <div className="flex gap-0.5 rounded-lg bg-slate-100 p-0.5">
@@ -684,7 +684,7 @@ function AiImportModal({ mode, dangChinh, tenDang, cauTbl, presetGoc, onClose, o
             <div className="grid min-h-0 flex-1 grid-cols-2 gap-6">
               <div className="flex min-h-0 flex-col">
                 <div className="mb-2 flex items-center gap-2">
-                  <span className="rounded bg-indigo-50 px-2 py-0.5 text-[12px] font-semibold text-indigo-700" title="Dạng">📁 {tenDang}</span>
+                  <span className="rounded bg-indigo-50 px-2 py-0.5 text-[12px] font-semibold text-indigo-700" title="Dạng">📁 <TenCT ten={tenDang} /></span>
                   <span className="text-[13px] font-bold uppercase tracking-wide text-slate-700">Bài gốc</span>
                 </div>
                 <div className="min-h-0 flex-1">{goc && <CauEditor item={goc} fill onChange={(p) => setGoc((g) => g ? { ...g, ...p } : g)} />}</div>
@@ -735,7 +735,7 @@ function AiImportModal({ mode, dangChinh, tenDang, cauTbl, presetGoc, onClose, o
               {/* Pager 1-câu: chỉ hiện câu đang xem + Trước/Sau */}
               <div className="mb-2 flex items-center justify-between gap-2">
                 <div className="flex items-center gap-3">
-                  <span className="rounded bg-indigo-50 px-2 py-0.5 text-[12px] font-semibold text-indigo-700" title="Dạng">📁 {tenDang}</span>
+                  <span className="rounded bg-indigo-50 px-2 py-0.5 text-[12px] font-semibold text-indigo-700" title="Dạng">📁 <TenCT ten={tenDang} /></span>
                   <span className="text-[13px] font-bold uppercase tracking-wide text-slate-700">Câu {bIdx + 1}/{items.length}</span>
                   <label className="flex items-center gap-1.5 text-[13px] font-medium text-slate-600">
                     <input type="checkbox" checked={items[bIdx]?.approved ?? false} onChange={(e) => patchItem(bIdx, { approved: e.target.checked })} /> lấy câu này

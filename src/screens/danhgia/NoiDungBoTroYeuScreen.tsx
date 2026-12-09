@@ -10,6 +10,7 @@ import {
 } from '../../lib/botro_yeu'
 import { DangPicker } from '../tailieu/TaiLieuBuilder'
 import { KHOI_OPTIONS } from '../../lib/kho/api'
+import { TenCT } from '../kho/ui'
 
 // Gom các dòng LIÊN TIẾP cùng nhóm (DB đã xếp nhóm yếu nhất trước) — chỉ để hiển thị.
 function gomNhom<T extends NhomCuaDang>(rows: T[]): { nhom: NhomCuaDang; rows: T[] }[] {
@@ -161,7 +162,7 @@ function CaseDetail({ c, onDong, onDoi }: { c: CaseBoTroYeuItem; onDong: () => v
                   {g.rows.map((d) => (
                     <li key={d.id} className="flex items-center gap-2 rounded-lg bg-slate-50 px-3 py-2 text-[13px]">
                       <div className="min-w-0 flex-1">
-                        <span className="font-medium text-slate-700">{d.ten_dang}</span>
+                        <span className="font-medium text-slate-700"><TenCT ten={d.ten_dang} /></span>
                         {d.ten_chuyen_de && <span className="ml-1.5 text-slate-400">· {d.ten_chuyen_de}</span>}
                         {d.day_at && <span className="ml-1.5 rounded bg-emerald-50 px-1.5 py-0.5 text-[11px] font-semibold text-emerald-700">đã dạy</span>}
                       </div>
@@ -292,7 +293,7 @@ function DangYeuPicker({ hocSinhId, mon, banDo, daCo, onClose, onConfirm, onTimB
                         <label className={`flex items-center gap-2.5 rounded-lg border px-3 py-2 ${co ? 'cursor-default border-slate-100 bg-slate-50 opacity-60' : on ? 'cursor-pointer border-indigo-300 bg-indigo-50/40' : 'cursor-pointer border-slate-100 hover:bg-slate-50'}`}>
                           <input type="checkbox" checked={co || on} disabled={co} onChange={() => toggle(d.ma_dang)} />
                           <div className="min-w-0 flex-1">
-                            <div className="text-[13px] font-medium text-slate-700">{d.ten_dang}</div>
+                            <div className="text-[13px] font-medium text-slate-700"><TenCT ten={d.ten_dang} /></div>
                             <div className="text-[11px] text-slate-400">{d.ten_chuyen_de}</div>
                           </div>
                           <span className={`shrink-0 rounded px-1.5 py-0.5 text-[11px] font-semibold ${nhan.cls}`}>{nhan.ten}</span>

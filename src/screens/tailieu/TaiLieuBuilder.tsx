@@ -8,7 +8,7 @@ import {
 import { groupMap, khoiChayBanDoMoi, LOAI_CAU, type CauHoi, type Tier1Node } from '../../lib/kho/api'
 import { CHE_DO_HINH, cheDoKe, type CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
 import { listLop, type Lop } from '../../lib/nhansu'
-import { MathText, inp } from '../kho/ui'
+import { MathText, inp, TenCT } from '../kho/ui'
 import SearchSelect from '../../components/SearchSelect'
 import BuoiNgaySelect from '../../components/BuoiNgaySelect'
 import { ngayBuoiHopLeCuaLop } from '../../lib/gami'
@@ -318,8 +318,8 @@ function DangCard({ dang, btvn, linesByCau, colByCau, onCol, onLine, onLineAll, 
         {/* ⭐ 07-24 (Thùy chốt): KHÔNG đánh số dạng chạy 1,2,3… nữa — số chạy tự nhảy mỗi lần thêm/bớt/
             đổi thứ tự dạng nên "Dạng 5" hôm nay ≠ "Dạng 5" hôm qua, đối chiếu là loạn. Hiện MÃ DẠNG của
             bản đồ kiến thức — mã bất biến, trỏ thẳng về đúng KP (đơn vị chân lý HS × dạng). */}
-        <span className="text-[14px] font-semibold text-pink-600">Dạng {ma}: {dang.dang?.ten_dang ?? ma}</span>
-        <span className="truncate text-[11px] text-slate-400">· {dang.dang?.ten_chuyen_de ?? ''}</span>
+        <span className="text-[14px] font-semibold text-pink-600">Dạng {ma}: <TenCT ten={dang.dang?.ten_dang ?? ma} /></span>
+        <span className="truncate text-[11px] text-slate-400">· <TenCT ten={dang.dang?.ten_chuyen_de ?? ''} /></span>
         <label className="ml-auto flex shrink-0 items-center gap-1.5 text-[11px] text-slate-500" title="Bật/tắt hiện khối Lý thuyết của RIÊNG dạng này khi in (vd dạng ôn lại — tắt để đỡ lặp, dạng mới học — bật)">
           <input type="checkbox" checked={dang.hien_lt !== false} onChange={(e) => onSetHienLt(dang.id, e.target.checked)} />
           Lý thuyết
@@ -566,7 +566,7 @@ export function DangPicker({ khoi, mon, nhanh, selected, onClose, onConfirm }: {
             : tree.length === 0 ? <p className="text-sm text-slate-400">Khối này chưa có dạng.</p>
             : tree.map((t1) => (
               <div key={t1.t1Ma} className="mb-4">
-                <div className="mb-1 text-[12px] font-bold uppercase tracking-wide text-slate-500">{t1.t1Ten}</div>
+                <div className="mb-1 text-[12px] font-bold uppercase tracking-wide text-slate-500"><TenCT ten={t1.t1Ten} /></div>
                 {t1.tier2s.map((t2) => {
                   const leavesLoc = t2.leaves.filter((l) => khopMucDo(l.mucDo))
                   if (leavesLoc.length === 0) return null                           // ẩn t2 nếu tất cả Bài bị lọc
@@ -575,14 +575,14 @@ export function DangPicker({ khoi, mon, nhanh, selected, onClose, onConfirm }: {
                   return (
                     <div key={t2.t2Ma} className="mb-3 rounded-lg border border-slate-100 p-2">
                       <div className="mb-1 flex items-center gap-2">
-                        <span className="text-[13px] font-semibold text-sky-700">{t2.t2Ten}</span>
+                        <span className="text-[13px] font-semibold text-sky-700"><TenCT ten={t2.t2Ten} /></span>
                         <button onClick={() => toggleCd(mas, !allOn)} className="ml-auto rounded px-2 py-0.5 text-[11px] font-medium text-indigo-600 hover:bg-indigo-50">{allOn ? 'Bỏ cả chuyên đề' : 'Chọn cả chuyên đề'}</button>
                       </div>
                       <div className="grid grid-cols-2 gap-1">
                         {leavesLoc.map((l) => (
                           <label key={l.leafMa} className={`flex cursor-pointer items-start gap-2 rounded-md border px-2.5 py-1.5 ${sel.has(l.leafMa) ? 'border-indigo-300 bg-indigo-50/40' : 'border-slate-100 hover:bg-slate-50'}`}>
                             <input type="checkbox" checked={sel.has(l.leafMa)} onChange={() => toggle(l.leafMa)} className="mt-0.5" />
-                            <span className="min-w-0 flex-1 text-[13px] text-slate-700">{l.leafTen}</span>
+                            <span className="min-w-0 flex-1 text-[13px] text-slate-700"><TenCT ten={l.leafTen} /></span>
                             {l.mucDo != null && <span className={`shrink-0 rounded px-1.5 text-[10px] font-bold text-white ${['bg-emerald-500','bg-lime-500','bg-amber-500','bg-orange-500','bg-rose-500'][l.mucDo - 1] ?? 'bg-slate-400'}`}>{l.mucDo}</span>}
                           </label>
                         ))}
@@ -613,7 +613,7 @@ function StructureTree({ buois, ten, onJump }: { buois: BuoiUI[]; ten: string; o
         <div key={b.marker.id} className="mb-1">
           <button onClick={() => onJump(b.marker.id)} className={`${item} font-semibold text-indigo-700`}>🗓️ {b.marker.tieu_de}</button>
           <div className="ml-2 border-l border-slate-100 pl-1">
-            {b.dangs.map((d) => <button key={d.id} onClick={() => onJump(d.id)} title={`Mã dạng ${d.ref_ma}`} className={`${item} text-slate-600`}>Dạng {d.ref_ma}: {d.dang?.ten_dang ?? d.ref_ma} <span className="text-slate-300">({d.caus.length})</span></button>)}
+            {b.dangs.map((d) => <button key={d.id} onClick={() => onJump(d.id)} title={`Mã dạng ${d.ref_ma}`} className={`${item} text-slate-600`}>Dạng {d.ref_ma}: <TenCT ten={d.dang?.ten_dang ?? d.ref_ma} /> <span className="text-slate-300">({d.caus.length})</span></button>)}
             {b.dangs.length > 0 && <div className="px-2 py-1 text-[12px] text-orange-500">📝 BTVN ({Object.values(b.btvnByMa).reduce((s, p) => s + p.caus.length, 0)} câu)</div>}
           </div>
         </div>

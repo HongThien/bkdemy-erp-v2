@@ -7,7 +7,7 @@ import { Previewer } from 'pagedjs'
 import { getTaiLieuFull, etFormOf, anhPhaiCua, DEFAULT_BTVN_LINES, type TaiLieuFull, type PhanResolved, type CauHinh } from '../../lib/tailieu'
 import { getBT, type BT } from '../../lib/bt'
 import type { CauHoi } from '../../lib/kho/api'
-import { MathText } from '../kho/ui'
+import { MathText, TenCT } from '../kho/ui'
 import { AnhMmCtx, AnhPhaiCtx } from './anhMmCtx'
 import { CauItem, CauList, OptGrid, GvAnswer, WriteLines, splitStem, AnhDe, DeVaHinh, CHROME_CSS, buildPagedCss, printWithFilename, uploadPagesAsLink, pageChrome } from './PrintView'
 
@@ -178,7 +178,7 @@ function BtCau({ no, c, gv, ch }: { no: number; c: CauHoi; gv: boolean; ch: CauH
 function DangBlockBT({ no, p, gv, ch }: { no: number; p: PhanResolved; gv: boolean; ch: CauHinh }) {
   return (
     <section className="pv-sec">
-      <h2 className="pv-h-dang">Dạng {no}: {p.dang?.ten_dang ?? p.ref_ma}</h2>
+      <h2 className="pv-h-dang">Dạng {no}: <TenCT ten={p.dang?.ten_dang ?? p.ref_ma} /></h2>
       {p.caus.length > 0 && (
         <CauList kieu={p.kieu}>{p.caus.map((c, i) => <BtCau key={c.ma_cau} no={i + 1} c={c} gv={gv} ch={ch} />)}</CauList>
       )}

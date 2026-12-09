@@ -20,6 +20,7 @@ import { ddmmVN, thuCuaNgay } from '../../lib/tuan'
 import { tenHienThiDs } from '../../lib/hoten'
 import { ET_KQ, DongBar, CanhBaoLuoi, type BuoiFull } from './ChamBuoi'
 import { ChuongBaoDong, ChipCanhBao, useDangTaiLieu, hopDang } from '../../components/ChuongBaoDong'
+import { TenCT } from '../kho/ui'
 
 const NOP_OPTS: { v: BtvnTrangThai; l: string }[] = [
   { v: 'nop_dung_han', l: 'Nộp đúng hạn' }, { v: 'nop_muon', l: 'Nộp muộn' }, { v: 'xin_phep', l: 'Đã xin phép' }, { v: 'khong_lam', l: 'Không làm bài' },
@@ -288,7 +289,7 @@ function ChamMotHS({ r, ten, buoi, n, dx, v, probs, gradeOf, dong, moCoiIds, url
                     <div key={p.id} className="flex items-center gap-2">
                       <span className="min-w-0 flex-1 truncate text-[12px] text-slate-600">
                         <b>{moCoiIds.has(p.id) ? 'Ngoài phiếu' : laOHinh(p) ? `Bài ${p.hinh_nhan}` : `Câu ${p.problem_no}`}</b>
-                        <span className="text-slate-400"> · {laOHinh(p) ? 'Hình' : tenDang(p.ma_dang)}</span>
+                        <span className="text-slate-400"> · <TenCT ten={laOHinh(p) ? 'Hình' : tenDang(p.ma_dang)} /></span>
                       </span>
                       <div className="flex gap-1">
                         {ET_KQ.map((k) => (

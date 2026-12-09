@@ -9,6 +9,7 @@ import { useEffect, useState } from 'react'
 import { goiYBoTro, tatCaNhomBoTro, luuBoTro, dangTrongNhom, TEN_MUC, TEN_UU_TIEN, NHAN_TT, type GoiY, type NhomChon, type NhomGoiY, type DangTrongNhom } from '../../lib/boTroTk'
 import { chotBoTro, type KqChot } from '../../lib/boTroNgay'
 import { giaoBaiTapBoTro, type KqGiao } from '../../lib/baiTapBoTro'
+import { TenCT } from '../kho/ui'
 
 const NHAN_DANG: Record<DangTrongNhom['muc'], { t: string; c: string }> = {
   yeu: { t: 'Yếu', c: 'bg-rose-100 text-rose-700' }, can_luyen: { t: 'Cần luyện', c: 'bg-amber-100 text-amber-800' },
@@ -100,7 +101,7 @@ export default function BoTroPopup({ hs, mon, onDong, onXong, cheDo = 'nhap', da
                     <label className={`flex cursor-pointer items-start gap-3 rounded-xl border px-3 py-2 ${chon.has(n.ma) ? 'border-indigo-300 bg-indigo-50/60' : 'border-slate-200 hover:bg-slate-50'}`}>
                       <input type="checkbox" checked={chon.has(n.ma)} disabled={!!khoa} onChange={() => bat(n.ma)} className="mt-1 h-4 w-4 accent-indigo-600" />
                       <div className="min-w-0 flex-1">
-                        <div className="text-[13.5px] font-semibold text-slate-800">{n.ten}{lanTreo.has(n.ma) && <span className="ml-1.5 rounded-full bg-amber-100 px-1.5 py-px text-[10.5px] font-semibold text-amber-800">đang treo · chọn = nhắc lại lần {(lanTreo.get(n.ma) ?? 1) + 1}</span>}</div>
+                        <div className="text-[13.5px] font-semibold text-slate-800"><TenCT ten={n.ten} />{lanTreo.has(n.ma) && <span className="ml-1.5 rounded-full bg-amber-100 px-1.5 py-px text-[10.5px] font-semibold text-amber-800">đang treo · chọn = nhắc lại lần {(lanTreo.get(n.ma) ?? 1) + 1}</span>}</div>
                         <div className="text-[11.5px] text-slate-500">{[n.cha, n.cu ? 'đã chọn trước đây' : `${n.n} lần đo`, !n.cu && n.dang_da_do ? `${(n as { dang_yeu?: number }).dang_yeu ? `${(n as { dang_yeu?: number }).dang_yeu} dạng yếu · ` : ''}${n.dang_chua_dat}/${n.dang_da_do} dạng chưa đạt` : null].filter(Boolean).join(' · ')}</div>
                       </div>
                       <button type="button" onClick={(e) => { e.preventDefault(); xemDang(n.ma) }} className="shrink-0 self-center rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold text-indigo-600 ring-1 ring-indigo-200 hover:bg-indigo-50">{moDang[n.ma] ? 'dạng ▴' : 'dạng ▾'}</button>
@@ -113,7 +114,7 @@ export default function BoTroPopup({ hs, mon, onDong, onXong, cheDo = 'nhap', da
                           : (moDang[n.ma] as DangTrongNhom[]).map((d) => (
                             <div key={d.ma_dang} className="flex items-center gap-2 py-0.5 text-[12px]">
                               <span className={`w-[68px] shrink-0 rounded-full px-1.5 text-center text-[10.5px] font-semibold ${NHAN_DANG[d.muc].c}`}>{NHAN_DANG[d.muc].t}</span>
-                              <span className="min-w-0 flex-1 truncate text-slate-700" title={d.ten_dang}>{d.ten_dang}</span>
+                              <span className="min-w-0 flex-1 truncate text-slate-700" title={d.ten_dang}><TenCT ten={d.ten_dang} /></span>
                               <span className={`shrink-0 tabular-nums font-semibold ${mauP(d.p)}`}>{d.p == null ? '—' : `${d.p}%`}</span>
                               <span className="w-[52px] shrink-0 text-right text-[11px] text-slate-400">{d.n} lần đo</span>
                             </div>

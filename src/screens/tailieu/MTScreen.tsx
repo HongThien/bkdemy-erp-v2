@@ -28,7 +28,7 @@ import { sigHinh, CHE_DO_HINH, cheDoKe, type CheDoHinh } from '../../lib/kho/hin
 import { buildMaDe as buildMaDeLib, oTrongMaDe, usedMoiDe as usedMoiDeLib, setVarInCh, setFormInCh, maDeStale, type BaseItem } from '../../lib/made'
 import { listLop, listHSCuaLop, type Lop, type HocSinh } from '../../lib/nhansu'
 import { listCauByDang, listLopBac, tachLoiDanY, LOAI_CAU, KHOI_OPTIONS, DEFAULT_KHOI, type CauHoi, type LopBac } from '../../lib/kho/api'
-import { MathText, inp } from '../kho/ui'
+import { MathText, inp, TenCT } from '../kho/ui'
 import { KhoPicker, CheDoHinhBtn, AnhMmCtl, AnhXem } from './TaiLieuBuilder'
 import { AnhMmEditCtx } from './anhMmCtx'
 import DangPickerOne from '../../components/DangPickerOne'
@@ -1120,7 +1120,7 @@ export function MTEditor({ id, onClose, onMo }: { id: string; onClose: () => voi
                         {chuDeDs.length === 0 ? <span className="text-[12px] italic text-slate-400">Khối {d.khoi} chưa có câu nào trong kho Đúng/Sai theo chủ đề.</span>
                           : chuDeDs.map((cd) => { const on = (ch.khuonThi?.dsChuDe ?? []).includes(cd.id)
                             return <button key={cd.id} onClick={() => toggleChuDeDs(cd.id)}
-                              className={`rounded-full px-2.5 py-1 text-[12px] font-medium ${on ? 'bg-teal-600 text-white' : 'bg-white text-slate-600 ring-1 ring-slate-200 hover:ring-teal-300'}`}>{cd.ten} <span className={on ? 'text-teal-100' : 'text-slate-400'}>· {cd.so_cau}</span></button> })}
+                              className={`rounded-full px-2.5 py-1 text-[12px] font-medium ${on ? 'bg-teal-600 text-white' : 'bg-white text-slate-600 ring-1 ring-slate-200 hover:ring-teal-300'}`}><TenCT ten={cd.ten} /> <span className={on ? 'text-teal-100' : 'text-slate-400'}>· {cd.so_cau}</span></button> })}
                       </div>
                       <div className="mt-2 flex items-center gap-2">
                         <button onClick={() => goiYDuDs(p.id)} disabled={dsBusy || !(ch.khuonThi?.dsChuDe ?? []).length}
@@ -1149,8 +1149,8 @@ export function MTEditor({ id, onClose, onMo }: { id: string; onClose: () => voi
                               <div key={pl.db} className="flex items-center gap-2 max-md:flex-wrap max-md:gap-1.5 max-md:rounded-md max-md:bg-white/70 max-md:p-1.5">
                                 <span className="w-6 shrink-0 text-center text-[12px] font-bold text-violet-600">{j + 1}</span>
                                 <span className="min-w-0 flex-1 truncate rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-[13px] text-slate-700 max-md:basis-[calc(100%-2rem)] max-md:whitespace-normal" title={hhInfo ? `${hhInfo.chu_de} › ${hhInfo.ten}` : info ? `${info.nhom_ten} › ${info.ten}` : pl.db}>
-                                  {hhInfo ? <><span className="mr-1 rounded bg-amber-50 px-1 py-0.5 text-[10px] font-medium text-amber-700">Hình</span><span className="text-slate-400">{hhInfo.chu_de} › </span>{hhInfo.ten}</>
-                                    : info ? <>{info.nhanh === 'hgt' && <span className="mr-1 rounded bg-sky-50 px-1 py-0.5 text-[10px] font-medium text-sky-700">HGT</span>}<span className="text-slate-400">{info.nhom_ten} › </span>{info.ten}</> : pl.db}
+                                  {hhInfo ? <><span className="mr-1 rounded bg-amber-50 px-1 py-0.5 text-[10px] font-medium text-amber-700">Hình</span><span className="text-slate-400"><TenCT ten={hhInfo.chu_de} /> › </span><TenCT ten={hhInfo.ten} /></>
+                                    : info ? <>{info.nhanh === 'hgt' && <span className="mr-1 rounded bg-sky-50 px-1 py-0.5 text-[10px] font-medium text-sky-700">HGT</span>}<span className="text-slate-400"><TenCT ten={info.nhom_ten} /> › </span><TenCT ten={info.ten} /></> : pl.db}
                                 </span>
                                 {soKho != null && <span className={`shrink-0 text-[11px] max-md:ml-8 ${soKho < pl.soCau ? 'font-medium text-rose-600' : 'text-slate-400'}`}>kho {soKho}</span>}
                                 <span className="text-[12px] text-slate-400">×</span>
@@ -1275,17 +1275,17 @@ export function MTEditor({ id, onClose, onMo }: { id: string; onClose: () => voi
                           {yTruoc ? <div className="w-56 shrink-0 max-md:hidden md:mr-auto" aria-hidden /> : <button onClick={() => (laDs ? setChonDs({ phanId: p.id, idx: i }) : setDangModal({ phanId: p.id, idx: i, nhanh: r.nhanh, tab: r.nhanh === 'hinh_hoc' ? 'hinh_hoc' : dbInfo?.nhanh ?? nhChinh }))} title={laDs ? 'Câu Đúng/Sai theo chủ đề — bấm để chọn tay từ kho' : dbInfo ? `${dbInfo.nhom_ten} › ${dbInfo.ten}` : undefined}
                             className="w-56 shrink-0 rounded-md border border-slate-300 bg-white px-2.5 py-2 text-left text-[13px] hover:border-indigo-400 md:mr-auto max-md:w-auto max-md:min-w-0 max-md:flex-1 max-md:shrink">
                             {laDs ? (
-                              r.maDang ? <span className="line-clamp-2 text-slate-700"><span className="mr-1 rounded bg-teal-50 px-1 py-0.5 text-[10px] font-semibold text-teal-700">Đ/S</span>{chuDeDs.find((x) => x.id === r.maDang)?.ten ?? r.maDang}</span>
+                              r.maDang ? <span className="line-clamp-2 text-slate-700"><span className="mr-1 rounded bg-teal-50 px-1 py-0.5 text-[10px] font-semibold text-teal-700">Đ/S</span><TenCT ten={chuDeDs.find((x) => x.id === r.maDang)?.ten ?? r.maDang} /></span>
                                 : <span className="text-teal-600">+ chọn câu Đúng/Sai từ kho…</span>
                             ) : dbInfo ? (
                               <span className="line-clamp-2 text-slate-700">
                                 {dbInfo.nhanh === 'hgt' && <span className="mr-1 rounded bg-sky-50 px-1 py-0.5 text-[10px] font-medium text-sky-700">HGT</span>}
-                                <span className="text-slate-400">{dbInfo.nhom_ten} › </span>{dbInfo.ten}
+                                <span className="text-slate-400"><TenCT ten={dbInfo.nhom_ten} /> › </span><TenCT ten={dbInfo.ten} />
                               </span>
                             ) : r.maDang ? (
                               <span className="text-slate-700">
                                 {coNhieuNhanh && <span className="mr-1 rounded bg-sky-50 px-1 py-0.5 text-[10px] font-medium text-sky-700" title="Bản đồ kiến thức (nhánh kho) của câu này">{tenNhanh(d.mon, r.nhanh) ?? ''}</span>}
-                                {tenDang(r.maDang, r.nhanh)}
+                                <TenCT ten={tenDang(r.maDang, r.nhanh)} />
                               </span>
                             ) : <span className="text-indigo-500">+ chọn dạng…</span>}
                           </button>}

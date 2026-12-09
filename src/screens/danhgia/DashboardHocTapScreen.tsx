@@ -7,6 +7,7 @@ import { Fragment, useEffect, useRef, useState, type MouseEvent, type PointerEve
 import { bangDashboardHocTap, lichSuO, oDashboardHocTap, TEN_KENH, type BangDB, type CapDB, type HSDB, type LichSuO, type ODashboard } from '../../lib/dashboardHocTap'
 import { NHAN_TT } from '../../lib/boTroTk'
 import BoTroPopup from '../phongtk/BoTroPopup'
+import { TenCT } from '../kho/ui'
 
 // Dùng trong PHÒNG TRƯỞNG KHỐI (Thùy 10/11): chỉ các ô (môn, khối) trong phạm vi · cột Bổ trợ · bấm tên ⇒ Hồ sơ học tập.
 // dau: khối đặt ĐẦU thanh lọc (vd thanh 4 mục của Chất lượng) — Thùy 10/11: dồn hết thanh đầu về 1 dòng
@@ -206,7 +207,7 @@ export default function DashboardHocTapScreen({ phong }: { phong?: DashboardPhon
                     {cotHien.map((c) => (
                       <th key={c.ma} onClick={() => bamCot(c.ma)} title={c.cha ? `${c.cha} › ${c.ten}` : c.ten} className={`${th} w-[92px] min-w-[92px] align-bottom`}>
                         {c.cha && <div className="mb-0.5 line-clamp-1 text-center text-[10px] font-normal text-slate-400">{c.cha}</div>}
-                        <div className="line-clamp-3 text-center leading-tight">{c.ten}{muiTen(c.ma)}</div>
+                        <div className="line-clamp-3 text-center leading-tight"><TenCT ten={c.ten} />{muiTen(c.ma)}</div>
                       </th>
                     ))}
                     {phong && <th className={`${th} sticky right-0 z-20 cursor-default whitespace-nowrap text-center`}>Bổ trợ</th>}

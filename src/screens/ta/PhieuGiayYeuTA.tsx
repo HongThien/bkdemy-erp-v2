@@ -3,7 +3,7 @@
 // sang đây nguyên vẹn, không đổi logic — ERP giờ import ngược lại từ file này.
 import { useMemo, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { MathText } from '../kho/ui'
+import { MathText, TenCT } from '../kho/ui'
 import { giayNhapKetQua, nopTestGiay, type BaiInGiay } from '../../lib/botro_yeu_ca'
 import { ddmmVN, thuCuaNgay } from '../../lib/tuan'
 
@@ -53,7 +53,7 @@ function PhieuInBody({ bai }: { bai: BaiInGiay }) {
         </div>
         {theoDang.map(([ten, caus]) => (
           <div key={ten} className="mb-4">
-            <h2 className="mb-2 rounded bg-slate-100 px-2 py-1 text-[13.5px] font-bold">Dạng: {ten}</h2>
+            <h2 className="mb-2 rounded bg-slate-100 px-2 py-1 text-[13.5px] font-bold">Dạng: <TenCT ten={ten} /></h2>
             {caus.map((k) => (
               <div key={k.id} className="bk-cau mb-3">
                 <div><b>Câu {k.thu_tu}.</b> <MathText>{k.noi_dung}</MathText></div>
@@ -134,7 +134,7 @@ export function NhapKetQua({ bai, onDong }: { bai: BaiInGiay; onDong: () => void
                 {!(k.lua_chon ?? []).length && ([[1, 'Đúng', 'bg-emerald-600'], [0, 'Sai', 'bg-rose-600']] as const).map(([v, ten, mau]) => {
                   const dangChon = k.verdict === (v === 1 ? 'correct' : 'wrong')
                   return <button key={v} disabled={busy === k.id || daNop} onClick={() => chon(k.id, dangChon ? null : v)}
-                    className={`h-8 rounded-lg px-3 text-[13px] font-bold ${dangChon ? `${mau} text-white` : 'border border-slate-300 bg-white text-slate-600 hover:border-indigo-300'}`}>{ten}</button>
+                    className={`h-8 rounded-lg px-3 text-[13px] font-bold ${dangChon ? `${mau} text-white` : 'border border-slate-300 bg-white text-slate-600 hover:border-indigo-300'}`}><TenCT ten={ten} /></button>
                 })}
                 {!(k.lua_chon ?? []).length && (k.la_hinh_mh
                   ? <LoiGiaiMau text={String(k.dap_an_key ?? '—')} />

@@ -8,7 +8,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { caTA, boDiemDanhYeu, dongCa, hoanTatCa, cauTlnCuaCa, suaKetQuaTln, listPhieuGiayCuaCa, inSinhBaiGiay, inSinhHinhGiay, inLayBaiGiay, layCheDoCa, datCheDoCa, inTestGiay, type CaTA, type ViecCaBoTro, type ViecRetest, type CauTlnTA, type BaiInGiay, type CheDoCa, RETEST_BAT } from '../../lib/botro_yeu_ca'
 import { TrangIn, NhapKetQua } from './PhieuGiayYeuTA'
 import SauGioCa from './SauGioCa'
-import { MathText } from '../kho/ui'
+import { MathText, TenCT } from '../kho/ui'
 import { CauCuaEmTA } from './CauCuaEmTA'
 import { diemDanh, huyBuoi, MUC_CATALOG } from '../../lib/gami'
 import { coQuyenDiemDanhSauGio, diemDanhSauGio, ghiChuTaSauGio } from '../../lib/botro_nhe'
@@ -274,7 +274,7 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
                 <div key={d.ma_dang} className="rounded-xl bg-slate-50 px-3 py-2">
                   <div className="flex items-center justify-between gap-2">
                     <div className="min-w-0">
-                      <p className="truncate text-[13.5px] font-semibold text-slate-800">{d.la_hinh_mh && <span className="mr-1.5 rounded bg-violet-100 px-1.5 py-px text-[10.5px] font-bold text-violet-700">📐 Hình · giấy</span>}{d.ten_dang}</p>
+                      <p className="truncate text-[13.5px] font-semibold text-slate-800">{d.la_hinh_mh && <span className="mr-1.5 rounded bg-violet-100 px-1.5 py-px text-[10.5px] font-bold text-violet-700">📐 Hình · giấy</span>}<TenCT ten={d.ten_dang} /></p>
                       <p className="truncate text-[11.5px] text-slate-400">{d.ten_chuyen_de}{d.day_at && d.day_buoi_id !== ca.buoi_id ? ' · đã học ca trước' : ''}{d.dong_at ? ' · ✓ đã đóng dạng' : ''}</p>
                     </div>
                     <TiLe dung={d.so_dung} tong={d.so_cau} />
@@ -283,7 +283,7 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
                     <div className="mt-1.5 flex flex-wrap gap-1.5">
                       {d.cums.map((c, i) => (
                         <span key={c.ma_cum ?? i} className="rounded-md bg-white px-2 py-0.5 text-[11px] text-slate-600 ring-1 ring-slate-200">
-                          {c.ten}: <b className={c.so_cau && c.so_dung / c.so_cau >= 0.7 ? 'text-emerald-700' : 'text-amber-700'}>{c.so_dung}/{c.so_cau}</b>{c.so_goi_y ? ` · 💡${c.so_goi_y}` : ''}
+                          <TenCT ten={c.ten} />: <b className={c.so_cau && c.so_dung / c.so_cau >= 0.7 ? 'text-emerald-700' : 'text-amber-700'}>{c.so_dung}/{c.so_cau}</b>{c.so_goi_y ? ` · 💡${c.so_goi_y}` : ''}
                         </span>
                       ))}
                     </div>
@@ -401,7 +401,7 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
                 <div className="mt-1.5 flex flex-wrap gap-1.5">
                   {ca.test!.theo_dang.map((t) => {
                     const d = ca.dangs.find((x) => x.ma_dang === t.ma_dang)
-                    return <span key={t.ma_dang} className="rounded-md bg-slate-50 px-2 py-0.5 text-[11.5px] text-slate-600 ring-1 ring-slate-200">{d?.ten_dang ?? t.ma_dang}: <b className={t.so_cau && t.so_dung / t.so_cau >= 0.5 ? 'text-emerald-700' : 'text-rose-700'}>{t.so_dung}/{t.so_cau}</b></span>
+                    return <span key={t.ma_dang} className="rounded-md bg-slate-50 px-2 py-0.5 text-[11.5px] text-slate-600 ring-1 ring-slate-200"><TenCT ten={d?.ten_dang ?? t.ma_dang} />: <b className={t.so_cau && t.so_dung / t.so_cau >= 0.5 ? 'text-emerald-700' : 'text-rose-700'}>{t.so_dung}/{t.so_cau}</b></span>
                   })}
                 </div>
               )}
@@ -450,7 +450,7 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
                 <div className="rounded-xl bg-indigo-50/60 px-3 py-2 text-[12.5px]">
                   <p className="mb-1 text-[12px] font-bold text-indigo-800">Dạng em đã học buổi này <span className="font-normal text-indigo-600">— máy lấy từ bài em làm trên app, TA không cần tick</span></p>
                   {dangMo.filter((d) => d.day_buoi_id === ca.buoi_id).map((d) => (
-                    <p key={d.ma_dang} className="py-0.5 text-slate-700">✓ {d.ten_dang}<span className="text-slate-400"> · luyện {d.so_dung}/{d.so_cau}</span></p>
+                    <p key={d.ma_dang} className="py-0.5 text-slate-700">✓ <TenCT ten={d.ten_dang} /><span className="text-slate-400"> · luyện {d.so_dung}/{d.so_cau}</span></p>
                   ))}
                   {!dangMo.some((d) => d.day_buoi_id === ca.buoi_id) && <p className="py-0.5 text-slate-500">Em chưa làm dạng nào trên app buổi này.</p>}
                   {!RETEST_BAT && (ca.so_dang_con_day === 0
@@ -466,7 +466,7 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
                   {dangMo.map((d) => (
                     <label key={d.ma_dang} className="flex items-start gap-2 py-0.5 text-[12.5px] text-slate-700">
                       <input type="checkbox" checked={tick.has(d.ma_dang)} onChange={() => doiTick(d.ma_dang)} className="mt-0.5" />
-                      <span className="flex-1">{d.ten_dang}{d.so_cau > 0 ? <span className="text-slate-400"> · luyện {d.so_dung}/{d.so_cau}</span> : null}{d.dat === false ? <span className="text-rose-600"> · retest trượt, dạy lại</span> : d.day_at && d.day_buoi_id !== ca.buoi_id ? <span className="text-slate-400"> · đã dạy buổi trước</span> : null}</span>
+                      <span className="flex-1"><TenCT ten={d.ten_dang} />{d.so_cau > 0 ? <span className="text-slate-400"> · luyện {d.so_dung}/{d.so_cau}</span> : null}{d.dat === false ? <span className="text-rose-600"> · retest trượt, dạy lại</span> : d.day_at && d.day_buoi_id !== ca.buoi_id ? <span className="text-slate-400"> · đã dạy buổi trước</span> : null}</span>
                     </label>
                   ))}
                 </div>

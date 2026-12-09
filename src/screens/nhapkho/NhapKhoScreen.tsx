@@ -4,7 +4,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useMonScope } from '../../hooks/useMonScope'
 import { fileToCanvases, canvasToJpegBase64, cropCanvasBox } from '../../lib/pdfRender'
-import { MathText, inp, readClipboardImageFile } from '../kho/ui'
+import { MathText, inp, readClipboardImageFile, TenCT } from '../kho/ui'
 import { MathTextarea } from '../../components/math/MathTextarea'
 import { CauEditor, type ReviewItem } from '../kho/DangHub'
 import {
@@ -386,7 +386,7 @@ function DangPicker({ value, aiMaDang, conf, maDang2, cands, candMap, recent, on
   const filtered = q.trim() ? cands.filter((c) => (c.ten_dang + ' ' + c.ma_dang).toLowerCase().includes(q.toLowerCase())).slice(0, 20) : []
   const chip = (c: DangCandidate | null | undefined, active: boolean, hint?: string) => c ? (
     <button key={c.ma_dang} disabled={disabled} onClick={() => onPick(c.ma_dang)}
-      className={`rounded-full px-2.5 py-1 text-[12px] ${active ? 'bg-indigo-600 text-white' : 'border border-slate-300 text-slate-600 hover:bg-slate-50'} disabled:opacity-60`}>{active ? '✓ ' : ''}{c.ten_dang}{hint ? <span className="ml-1 text-[10px] opacity-70">{hint}</span> : ''}</button>
+      className={`rounded-full px-2.5 py-1 text-[12px] ${active ? 'bg-indigo-600 text-white' : 'border border-slate-300 text-slate-600 hover:bg-slate-50'} disabled:opacity-60`}>{active ? '✓ ' : ''}<TenCT ten={c.ten_dang} />{hint ? <span className="ml-1 text-[10px] opacity-70">{hint}</span> : ''}</button>
   ) : null
   return (
     <div>
@@ -412,7 +412,7 @@ function DangPicker({ value, aiMaDang, conf, maDang2, cands, candMap, recent, on
             <div className="mt-1 max-h-44 overflow-auto rounded-lg border border-slate-200">
               {filtered.map((c) => (
                 <button key={c.ma_dang} onClick={() => { onPick(c.ma_dang); setOpen(false); setQ('') }} className="block w-full px-3 py-1.5 text-left text-[13px] hover:bg-indigo-50">
-                  <span className="text-slate-800">{c.ten_dang}</span> <span className="text-[11px] text-slate-400">· {c.ten_chuyen_de}</span>
+                  <span className="text-slate-800"><TenCT ten={c.ten_dang} /></span> <span className="text-[11px] text-slate-400">· <TenCT ten={c.ten_chuyen_de} /></span>
                 </button>
               ))}
             </div>

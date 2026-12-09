@@ -5,6 +5,7 @@
 import { useEffect, useState } from 'react'
 import { getBaoCaoTruocBuoi, type BaoCaoTruocBuoi, type HangHS, type DangNgan, type TrangThaiNop, type ThaiDo } from '../../lib/truocbuoi'
 import { TRUOCBUOI_CONFIG as CFG } from '../../gami/config.js'
+import { TenCT } from '../kho/ui'
 
 const SERIF = { fontFamily: "'Lora', serif" }
 const C = {
@@ -134,7 +135,7 @@ function signalsOf(h: HangHS): { dot: string; node: React.ReactNode }[] {
   }
   if (h.batThuong.includes('dang') && h.dangYeuThang.length) {
     const d = h.dangYeuThang[0]
-    out.push({ dot: C.orange, node: <><b style={{ color: C.navy }}>Dạng yếu:</b> {d.maDang} · {d.tenDang}{d.n != null && <span style={{ color: C.muted }}> ({d.n} lần đo)</span>}.</> })
+    out.push({ dot: C.orange, node: <><b style={{ color: C.navy }}>Dạng yếu:</b> {d.maDang} · <TenCT ten={d.tenDang} />{d.n != null && <span style={{ color: C.muted }}> ({d.n} lần đo)</span>}.</> })
   }
   return out.slice(0, 2)
 }
@@ -295,7 +296,7 @@ function DangCell({ dang }: { dang: DangNgan[] }) {
     <div className="flex flex-col items-start gap-1">
       {shown.map((d) => (
         <span key={d.maDang} className="inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[10.5px] font-semibold" style={{ background: C.redSoft, borderColor: C.redBorder, color: C.red }}>
-          <span className="font-mono font-extrabold" style={{ color: C.weakBadCode }}>{d.maDang}</span>{d.tenDang}
+          <span className="font-mono font-extrabold" style={{ color: C.weakBadCode }}>{d.maDang}</span><TenCT ten={d.tenDang} />
         </span>
       ))}
       {extra > 0 && <span className="text-[10.5px]" style={{ color: C.muted }}>+{extra} dạng nữa</span>}

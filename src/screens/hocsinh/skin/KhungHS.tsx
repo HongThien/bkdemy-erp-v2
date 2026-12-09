@@ -13,6 +13,7 @@ import { laySkin, cheDoThat, bienCss, type GiaoDien } from './registry'
 import type { NenManId, Skin } from './kieu'
 import { datSkinDangAp, layLoi, useSkinDangAp, type LoiHS } from './loi'
 import { layMonHienTai, ngheMonHienTai } from '../../../lib/tuluyen'
+import { TenCT } from '../../kho/ui'
 
 export const GD_MAC_DINH: GiaoDien = { skin: 'rpg', che_do: 'toi', hinh_nen: 'mac_dinh' } // Thùy 29/09: chỉ RPG dùng thật
 export const GD_CAP1: GiaoDien = GD_MAC_DINH
@@ -135,7 +136,7 @@ export function DauTrangHS({ tieuDe, phu, onBack, phai, theoMon }: { tieuDe: Rea
         <button onClick={onBack} aria-label="Quay lại" className="flex h-10 w-10 shrink-0 items-center justify-center text-[22px] active:scale-95" style={{ ...THE_TRON, borderRadius: 'var(--sk-radius-pill)' }}>‹</button>
       )}
       <div className="min-w-0 flex-1 leading-tight">
-        <h1 className="truncate text-[23px] font-bold" style={{ ...HEAD, color: 'var(--sk-ink)', textShadow: '0 1px 8px var(--sk-bg)' }}>{tieuDe}</h1>
+        <h1 className="truncate text-[23px] font-bold" style={{ ...HEAD, color: 'var(--sk-ink)', textShadow: '0 1px 8px var(--sk-bg)' }}>{typeof tieuDe === 'string' ? <TenCT ten={tieuDe} /> : tieuDe}</h1>
         {phu && <p className="mt-0.5 truncate text-[14px]" style={{ color: 'var(--sk-muted)', textShadow: '0 1px 8px var(--sk-bg)' }}>{phu}</p>}
       </div>
       {theoMon && mon && <NhanHS dac>{mon}</NhanHS>}
@@ -214,7 +215,7 @@ export function TheDocHS({ chip, tieuDe, tomTat, children }: { chip?: ReactNode;
     <article className="flex flex-col gap-3.5 rounded-[18px] px-5 pb-5 pt-4"
       style={{ background: 'var(--sk-doc-giay)', boxShadow: 'var(--sk-doc-bong)', borderTop: '4px solid var(--doc-acc)' }}>
       {chip && <div className="flex flex-wrap items-center gap-1.5">{chip}</div>}
-      <h1 className="text-[24px] font-extrabold leading-tight" style={{ color: 'var(--sk-doc-ink)' }}>{tieuDe}</h1>
+      <h1 className="text-[24px] font-extrabold leading-tight" style={{ color: 'var(--sk-doc-ink)' }}>{typeof tieuDe === 'string' ? <TenCT ten={tieuDe} /> : tieuDe}</h1>
       {tomTat && <div className="-mt-1 text-[16.5px] leading-[1.7]" style={{ color: 'var(--sk-doc-ink)' }}>{tomTat}</div>}
       {children}
     </article>

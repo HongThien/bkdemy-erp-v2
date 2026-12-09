@@ -16,6 +16,7 @@ import ChamBtvn from './ChamBtvn'
 import type { BuoiView } from './TaHome'
 import { ddmmVN, thuCuaNgay } from '../../lib/tuan'
 import { BK_TROI } from '../../components/bk/BKUI'
+import { TenCT } from '../kho/ui'
 
 export const ET_KQ: { v: ETResult; lbl: string; idle: string; sel: string }[] = [
   { v: 'correct', lbl: 'Đ', idle: 'border-slate-200 text-emerald-700', sel: 'border-transparent bg-emerald-600 text-white' },
@@ -164,7 +165,7 @@ function IngamePanel({ buoi, roster, tenDang, napTenDang, onChange }: {
         <button onClick={() => setIdx((i) => Math.max(0, i - 1))} disabled={idx === 0} className="min-h-[40px] rounded-xl border border-slate-200 bg-white px-3.5 text-[15px] font-bold text-slate-600 disabled:opacity-30">‹</button>
         <button onClick={() => p && !dong && setDangPick(p.id)} className="min-w-0 flex-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-center">
           <span className="block text-[14px] font-bold text-slate-800">Bài {p?.problem_no ?? '—'} / {probs.length}</span>
-          <span className={`block truncate text-[11.5px] ${p?.ma_dang ? 'text-violet-600' : 'text-slate-400'}`}>{p?.ma_dang ? tenDang(p.ma_dang) : dong ? '—' : '+ chọn dạng'}</span>
+          <span className={`block truncate text-[11.5px] ${p?.ma_dang ? 'text-violet-600' : 'text-slate-400'}`}><TenCT ten={p?.ma_dang ? tenDang(p.ma_dang) : dong ? '—' : '+ chọn dạng'} /></span>
         </button>
         <button onClick={() => setIdx((i) => Math.min(probs.length - 1, i + 1))} disabled={idx >= probs.length - 1} className="min-h-[40px] rounded-xl border border-slate-200 bg-white px-3.5 text-[15px] font-bold text-slate-600 disabled:opacity-30">›</button>
       </div>
@@ -302,7 +303,7 @@ function EtPanel({ buoi, roster, tenDang, napTenDang, onChange }: {
               {probs.map((p) => (
                 <th key={p.id} className={`min-w-[128px] border-b border-slate-200 px-2 py-1.5 text-center align-top ${laOHinh(p) ? 'bg-violet-50' : ''} ${moCoiIds.has(p.id) ? 'bg-rose-50' : ''}`}>
                   <div className="text-[12px] font-bold text-slate-700">{laOHinh(p) ? `Bài ${p.hinh_nhan}` : `Câu ${p.problem_no}`}</div>
-                  <div className="mx-auto max-w-[120px] truncate text-[10.5px] font-medium text-violet-600">{laOHinh(p) ? 'Hình' : tenDang(p.ma_dang)}</div>
+                  <div className="mx-auto max-w-[120px] truncate text-[10.5px] font-medium text-violet-600"><TenCT ten={laOHinh(p) ? 'Hình' : tenDang(p.ma_dang)} /></div>
                 </th>
               ))}
             </tr>

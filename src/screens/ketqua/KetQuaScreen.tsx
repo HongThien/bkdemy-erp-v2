@@ -16,6 +16,7 @@ import { tenHienThiDs } from '../../lib/hoten'
 import { MON_CO_KHO } from '../../lib/mon'
 import { useMonChon } from '../../hooks/useMonScope'
 import HoSoHocSinh from './HoSoHocSinh'
+import { TenCT } from '../kho/ui'
 
 // Chỉ môn CÓ KHO mới suy được mastery (khoCuaMon dispatch dai_/khtn_). Anh/Văn chưa có kho.
 
@@ -589,8 +590,8 @@ function PivotRow({ it }: { it: PivotItem }) {
   return (
     <div className="flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-slate-50">
       <div className="w-72 shrink-0">
-        <p className="truncate text-[13px] font-medium text-slate-800">{it.title}</p>
-        {it.sub && <p className="mt-0.5 truncate text-[11px] text-slate-500">{it.sub}</p>}
+        <p className="truncate text-[13px] font-medium text-slate-800"><TenCT ten={it.title} /></p>
+        {it.sub && <p className="mt-0.5 truncate text-[11px] text-slate-500"><TenCT ten={it.sub} /></p>}
       </div>
       {/* thanh: phân bố HS đạt/cần-luyện/yếu */}
       <div className="flex h-7 w-[380px] max-w-[42%] shrink-0 overflow-hidden rounded-lg bg-slate-100 ring-1 ring-slate-200">

@@ -5,7 +5,7 @@
 // (CLAUDE.md §2: mutation không reload cả danh sách, không alert() cho thành công).
 import { useEffect, useMemo, useState } from 'react'
 import { listCloneChoDuyet, duyetCloneChoDuyet, tuChoiCloneChoDuyet, tenDangTheoMa, type CloneChoDuyet } from '../../lib/kho/api'
-import { MathText } from './ui'
+import { MathText, TenCT } from './ui'
 import { myNhanSuId } from '../../lib/nhansu'
 import { useNhanXet, NutCanSua, NhanXetCu, DongChoSua } from '../duyetloigiai/CanSua'
 import { useDeSau, NutDeSau, NhanDeSau } from '../duyetloigiai/DeSau'
@@ -95,7 +95,7 @@ export default function ChoDuyetPanel({ onClose }: { onClose: () => void }) {
                   <section key={dang}>
                     <div className="sticky top-0 z-10 -mx-2 mb-2 flex items-center gap-3 rounded-lg bg-[#fafafb]/95 px-2 py-2 backdrop-blur">
                       <span className="rounded bg-violet-50 px-2 py-0.5 text-[12px] font-medium text-violet-700">{dang}</span>
-                      <span className="text-[14px] font-semibold text-slate-700">{tenDang[dang] ?? ''}</span>
+                      <span className="text-[14px] font-semibold text-slate-700"><TenCT ten={tenDang[dang] ?? ''} /></span>
                       <span className="text-[12px] text-slate-400">{ds.length} câu chờ</span>
                       <button onClick={() => onDuyetCaDang(dang, ds)} disabled={!!lo || !!busyId}
                         className="ml-auto rounded-md bg-emerald-600 px-3.5 py-1.5 text-[13px] font-medium text-white shadow-sm hover:bg-emerald-500 disabled:opacity-40">

@@ -8,6 +8,7 @@ import { useEffect, useState } from 'react'
 import { tongQuanDangYeu, lamMoiDangYeu, hsDangYeu, etBtvnCuaEm, deXuatYeu, dongChayDangYeu, nhomYeuTheoO, type DongChay, type OTongQuan, type HsDangYeu, type ONhomYeu } from '../../lib/qlcl'
 import type { EtBtvn } from '../../lib/botro_tuan'
 import { KhoiET, KhoiBTVN } from '../danhgia/DuyetBoTroYeuScreen'
+import { TenCT } from '../kho/ui'
 
 export const khoaO = (o: { mon: string; khoi: string }) => `${o.mon}|${o.khoi}`
 // Sống tới F5: số đã có (mở lại màn không trắng) + ô đang làm mới (2 lần mount không chạy trùng).
@@ -240,7 +241,7 @@ function BangChiTiet({ o, onDong, onTaoCaNhe }: { o: OTongQuan; onDong: () => vo
                       <td className="py-2 font-medium text-slate-800">{h.ho_ten}</td>
                       <td className="text-slate-500">{h.ten_lop}</td>
                       <td className="text-slate-500">{h.so_dang_dau_tuan ?? '—'}</td>
-                      <td className="max-w-[380px]"><b className="text-rose-600">{h.so_dang_yeu}</b> <span className="text-slate-500">· {h.dang.slice(0, 3).map((d) => d.ten_dang).join(' · ')}{h.dang.length > 3 ? ' …' : ''}</span></td>
+                      <td className="max-w-[380px]"><b className="text-rose-600">{h.so_dang_yeu}</b> <span className="text-slate-500">· <TenCT ten={h.dang.slice(0, 3).map((d) => d.ten_dang).join(' · ')} />{h.dang.length > 3 ? ' …' : ''}</span></td>
                       <td><ChipTrangThai h={h} /></td>
                       <td className="text-right">{!h.co_case_yeu && !h.dang_theo_doi && (
                         <button onClick={(e) => { e.stopPropagation(); deXuat(h) }} className="whitespace-nowrap rounded-lg border border-violet-200 px-2 py-0.5 text-[11.5px] font-semibold text-violet-700 hover:bg-violet-50">Đề xuất Yếu</button>
@@ -276,7 +277,7 @@ function PopupEm({ h, mon, onDong }: { h: HsDangYeu; mon: string; onDong: () => 
           <ul className="grid gap-1 sm:grid-cols-2">
             {h.dang.map((d) => (
               <li key={d.ma_dang} className="flex items-center gap-2 rounded-lg bg-rose-50 px-2.5 py-1 text-[12.5px]">
-                <span className="min-w-0 flex-1 truncate text-slate-800" title={d.ten_dang}>{d.ten_dang}</span>
+                <span className="min-w-0 flex-1 truncate text-slate-800" title={d.ten_dang}><TenCT ten={d.ten_dang} /></span>
                 <span className="shrink-0 font-semibold text-rose-700">{Math.round(d.score * 100)}%</span>
                 <span className="shrink-0 text-[11px] text-slate-400">{d.n} lần đo</span>
               </li>

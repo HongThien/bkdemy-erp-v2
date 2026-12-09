@@ -7,7 +7,7 @@
 // (Bài luyện/BTVN) của TaiLieuBuilder. Cả 2 khối đều có chỉnh DÒNG (đã có từ trước) + chỉnh CỘT (mới —
 // PrintView/BtvnSheet đã đọc cau_hinh.colByCau cho mọi câu 'btvn' lẫn 'ontap' từ trước, chỉ thiếu UI set).
 import { useEffect, useRef, useState } from 'react'
-import { MathText } from '../screens/kho/ui'
+import { MathText, TenCT } from '../screens/kho/ui'
 import { usedCausOfBuoi, autoSuggestByLoai, DEFAULT_BTVN_LINES, DEFAULT_BTVN_COUNTS } from '../lib/tailieu'
 import { LOAI_CAU, type CauHoi } from '../lib/kho/api'
 import { goiYOnTap, getOnTapConfig, fetchCausByMa, fetchTenDangByMa, cauTblOnTap, CAP_CAU_MOI_DANG, type OnTapConfig, type OnTapDangConfig } from '../lib/ontap'
@@ -173,7 +173,7 @@ export default function OnTapEditor({ nguonId, buoiId, lopId, khoi, mon, nhanh, 
                 return (
                   <div key={d.ma_dang} className="rounded-md border border-slate-200 bg-white p-2.5">
                     <div className="mb-1.5 flex items-center gap-2">
-                      <span className="text-[13px] font-semibold text-slate-800">{tenDangCache.get(d.ma_dang) ?? d.ma_dang}</span>
+                      <span className="text-[13px] font-semibold text-slate-800"><TenCT ten={tenDangCache.get(d.ma_dang) ?? d.ma_dang} /></span>
                       {score !== undefined
                         ? <span className="rounded bg-amber-50 px-1.5 py-0.5 text-[11px] font-medium text-amber-700" title="Tỉ lệ HS yếu/cần luyện dạng này trong lớp">lớp yếu {Math.round(score * 100)}%</span>
                         : <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] font-medium text-slate-500">chọn tay</span>}
@@ -289,7 +289,7 @@ function TuChonDangBlock({ d, ten, cauCache, cauTbl, usedExcept, onApply, onChuy
   return (
     <div className="rounded-md border border-slate-200 bg-white p-2.5">
       <div className="mb-1.5 flex items-center gap-2">
-        <span className="text-[13px] font-semibold text-slate-800">{ten}</span>
+        <span className="text-[13px] font-semibold text-slate-800"><TenCT ten={ten} /></span>
         <button onClick={onXoa} className="ml-auto text-[12px] text-slate-400 hover:text-rose-600" title="Bỏ dạng này khỏi ôn tập">✕</button>
       </div>
       <div className="flex flex-wrap items-center gap-2 text-[12px]">

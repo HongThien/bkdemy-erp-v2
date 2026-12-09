@@ -13,7 +13,7 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { Previewer } from 'pagedjs'
-import { MathText, LT_CORE_CSS, LyThuyetBlockView, BaiTapHeader, loiGiaiBanIn } from '../ui'
+import { MathText, LT_CORE_CSS, LyThuyetBlockView, BaiTapHeader, loiGiaiBanIn, TenCT } from '../ui'
 import { parseLyThuyetBlocks, laDauNhomBaiTap } from '../../../lib/lythuyetBlocks'
 import { type CheDoHinh } from '../../../lib/kho/hinhGiaoTrinh'
 import { CHROME_CSS, buildPagedCss, gtPageCss, printWithFilename, safeFileName, GT_BK_CSS } from '../../tailieu/PrintView'
@@ -316,7 +316,7 @@ export function MucsBlock({ mucs, gv, moHinhLyThuyet, batDau = 1, cauTu }: { muc
       {mucs.map((m, i) => {
         if (m.kieu === 'chuong') return (
           <div key={i} className="hp-chuong">
-            <div className="hp-chuong-t">{m.tieuDe}</div>
+            <div className="hp-chuong-t"><TenCT ten={m.tieuDe} /></div>
             {m.moTa && <div className="hp-chuong-m"><MathText>{m.moTa}</MathText></div>}
           </div>
         )
