@@ -55,7 +55,7 @@ const maxN = Math.max(...cay.flatMap(c => c.cdd.flatMap(x => x.nhom.flatMap(n =>
 console.log('cây:', dem, '· câu cần gắn', canDem.length)
 
 // ── cay-v1.md (khuôn giống k12/cay-v3.md để ghi-ban-do đọc được)
-let md = `# Cây v1 — Bản đồ Vật lí 10, chủ đề 0 · 1 · 2 (đề xuất 09/12, CHƯA ghi DB)\n\nMã TẠM: chủ đề \`M/D/L\` · chuyên đề \`X1\` · nhóm bài \`X1.1\` · dạng bài \`X1.1.1\`. Mỗi dòng dạng: \`- mã tên [nhãn] — mô tả nhận biết\`.\nFile này do \`cong-cu/dung.cjs\` sinh từ \`cay-v1.nguon.md\` — sửa ở file nguồn.\n`
+let md = `# Cây v1 — Bản đồ Vật lí 10, chủ đề 0 · 1 · 2 (bản gốc lúc ghi DB 09/12 — từ đây sửa trên màn Kho › Bản đồ mới)\n\nMã TẠM: chủ đề \`M/D/L\` · chuyên đề \`X1\` · nhóm bài \`X1.1\` · dạng bài \`X1.1.1\`. Mỗi dòng dạng: \`- mã tên [nhãn] — mô tả nhận biết\`.\nFile này do \`cong-cu/dung.cjs\` sinh từ \`cay-v1.nguon.md\` — sửa ở file nguồn.\n`
 for (const c of cay) { md += `\n## ${c.ma} — ${c.ten}\n`; for (const x of c.cdd) { md += `### ${x.ma} ${x.ten}\n`; for (const n of x.nhom) { md += `#### ${n.ma} ${n.ten}${n.nhan.map(t => ` [${t}]`).join('')}\n`; for (const d of n.dang) md += `- ${d.ma} ${d.ten}${d.nhan.map(t => ` [${t}]`).join('')} — ${d.mo_ta}\n` } } }
 fs.writeFileSync(path.join(G, 'cay-v1.md'), md)
 

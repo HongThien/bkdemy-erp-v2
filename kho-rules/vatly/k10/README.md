@@ -1,8 +1,12 @@
-# Vật lí 10 — bản đồ kiến thức (đề xuất, CHƯA ghi DB)
+# Vật lí 10 — bản đồ kiến thức chủ đề 0 · 1 · 2 (ĐÃ GHI DB 09/12)
 
 Thùy 09/12/2026: "Đọc sgk và tài liệu tham khảo trong folder này. Xây dựng bản đồ kiến thức cho chủ đề 0 1 2. Xuất ra định dạng html để t duyệt."
 
-**Trạng thái:** bản v1 chờ Thùy duyệt. Chưa có dòng nào trong `vatly_bdm_*` cho khối 10. Chỉ ghi khi Thùy nói rõ "ghi".
+**Trạng thái: ĐÃ GHI DB 09/12/2026** (Thùy: "ghi thẳng vào DB đi rồi giáo viên sửa trên DB") — `cong-cu/ghi-ban-do.mjs --ghi`, bản đồ mới môn Vật lý khối 10 (`vatly_bdm_*`): chủ đề `LCD00012` Mở đầu · `LCD00013` Động học · `LCD00014` Động lực học; 14 chuyên đề · 39 nhóm · 114 dạng (tên + mô tả, chưa có lý thuyết / ví dụ, chưa gắn câu). Bảng mã tạm → mã gốc: `so-lieu/ma-goc.json`. **Từ đây sửa trên màn Kho › Bản đồ mới; `cay-v1*.md` và trang HTML chỉ còn là bản gốc lúc ghi.** Script từ chối chạy lại khi khối 10 đã có chủ đề — chủ đề 3–8 làm sau phải viết đường ghi thêm (không dùng lại script này nguyên xi).
+
+Lúc ghi: nhãn `[ngoài SGK]` · `[nâng cao]` của dạng giữ ở đầu mô tả; `[thí nghiệm]` · `[chưa có câu]` và nhãn của nhóm thì bỏ. Sáu chỗ còn mở (mục "Việc chờ" bên dưới) ghi theo đề xuất, riêng Thuỷ triều và Hệ vật chồng lên nhau vẫn ghi để người duyệt tự bỏ.
+
+Quyền sửa trên app (đo 09/12): bản đồ khoá với người dùng thường (mig 202611231711); sửa được = quản trị hệ thống, hoặc người có phân công phạm vi khi công tắc `phien_claude_truong_khoi` bật. `phan_cong_quan_ly_khoi` CHƯA có dòng nào cho môn Vật lý.
 
 ## Phạm vi
 
@@ -28,6 +32,8 @@ Số ba chữ số trong tham chiếu (`002`, `051`…) là thứ tự file khi 
 | `so-lieu/bao-cao-doc/A*.md` | 8 báo cáo đọc tài liệu (trạm Sonnet): nội dung từng bài giảng, từng câu đề, chỗ bài giảng khác SGK. |
 | `cong-cu/brief-doc.md` | Brief đã phát cho trạm đọc. |
 | `cong-cu/gom-cau.py` | Gom các dòng câu trong báo cáo thành `cau-de.json`. |
+| `cong-cu/ghi-ban-do.mjs` | Ghi `cay-v1.md` vào `vatly_bdm_*` khối 10 (không cờ = chạy thử trong ROLLBACK; `--ghi` = ghi thật; khối 10 đã có chủ đề ⇒ từ chối). Đã chạy 09/12. |
+| `so-lieu/ma-goc.json` | Mã tạm → mã gốc DB cấp lúc ghi (170 nút). |
 | `cong-cu/dung.cjs` · `cong-cu/khung.html` | Dựng `cay-v1.md` + trang HTML. Phần chữ quanh cây (đã đọc gì, chờ quyết, giới hạn) nằm trong `khung.html`. |
 
 ## Dựng lại
@@ -54,7 +60,7 @@ Script dừng và báo lỗi nếu có câu cần gắn mà chưa nằm ở dạ
 | D Động học | 6 | 14 | 45 | 265 |
 | L Động lực học | 5 | 20 | 53 | 455 |
 
-## Việc chờ Thùy (đã nêu trong trang HTML)
+## Sáu chỗ còn mở (đã nêu trong trang HTML — người duyệt quyết khi sửa trên bản đồ)
 
 1. 16 dạng ngoài SGK — giữ hay bỏ; riêng Thuỷ triều đề xuất chuyển sang chuyên đề Trái Đất và bầu trời.
 2. Lực đẩy Archimedes để ở Động lực học (như thầy Nam) hay chương VII (như SGK).

@@ -1,0 +1,682 @@
+{
+ "M": {
+  "ma": "LCD00012",
+  "ten": "Mở đầu"
+ },
+ "M1": {
+  "ma": "LCH00049",
+  "ten": "Vật lí học và vai trò của Vật lí"
+ },
+ "M1.1": {
+  "ma": "LNB00106",
+  "ten": "Đối tượng và phương pháp nghiên cứu của Vật lí"
+ },
+ "M1.1.1": {
+  "ma": "LDB00249",
+  "ten": "Đối tượng nghiên cứu và các lĩnh vực của Vật lí"
+ },
+ "M1.1.2": {
+  "ma": "LDB00250",
+  "ten": "Quá trình phát triển của Vật lí và các nhà vật lí tiêu biểu"
+ },
+ "M1.1.3": {
+  "ma": "LDB00251",
+  "ten": "Phương pháp thực nghiệm và phương pháp mô hình"
+ },
+ "M1.2": {
+  "ma": "LNB00107",
+  "ten": "Vai trò của Vật lí với khoa học, công nghệ và đời sống"
+ },
+ "M1.2.1": {
+  "ma": "LDB00252",
+  "ten": "Vật lí và các cuộc cách mạng công nghiệp"
+ },
+ "M1.2.2": {
+  "ma": "LDB00253",
+  "ten": "Ứng dụng của Vật lí trong các lĩnh vực và ảnh hưởng tới môi trường"
+ },
+ "M2": {
+  "ma": "LCH00050",
+  "ten": "An toàn trong phòng thực hành"
+ },
+ "M2.1": {
+  "ma": "LNB00108",
+  "ten": "Quy tắc an toàn trong phòng thực hành Vật lí"
+ },
+ "M2.1.1": {
+  "ma": "LDB00254",
+  "ten": "Quy tắc an toàn chung"
+ },
+ "M2.1.2": {
+  "ma": "LDB00255",
+  "ten": "Kí hiệu trên thiết bị và biển báo trong phòng thực hành"
+ },
+ "M2.1.3": {
+  "ma": "LDB00256",
+  "ten": "Nguy cơ mất an toàn và cách xử lí khi dùng thiết bị điện, nhiệt, quang"
+ },
+ "M3": {
+  "ma": "LCH00051",
+  "ten": "Phép đo và sai số"
+ },
+ "M3.1": {
+  "ma": "LNB00109",
+  "ten": "Đơn vị và phép đo"
+ },
+ "M3.1.1": {
+  "ma": "LDB00257",
+  "ten": "Đơn vị SI, tiền tố và thứ nguyên"
+ },
+ "M3.1.2": {
+  "ma": "LDB00258",
+  "ten": "Phép đo trực tiếp, phép đo gián tiếp và đọc số chỉ dụng cụ"
+ },
+ "M3.2": {
+  "ma": "LNB00110",
+  "ten": "Sai số và cách ghi kết quả đo"
+ },
+ "M3.2.1": {
+  "ma": "LDB00259",
+  "ten": "Phân loại sai số và cách hạn chế"
+ },
+ "M3.2.2": {
+  "ma": "LDB00260",
+  "ten": "Sai số dụng cụ"
+ },
+ "M3.2.3": {
+  "ma": "LDB00261",
+  "ten": "Giá trị trung bình, sai số tuyệt đối, sai số tỉ đối của phép đo trực tiếp và cách ghi kết quả"
+ },
+ "M3.2.4": {
+  "ma": "LDB00262",
+  "ten": "Chữ số có nghĩa và làm tròn kết quả"
+ },
+ "M3.2.5": {
+  "ma": "LDB00263",
+  "ten": "Sai số của phép đo gián tiếp: tổng và hiệu"
+ },
+ "M3.2.6": {
+  "ma": "LDB00264",
+  "ten": "Sai số của phép đo gián tiếp: tích, thương và luỹ thừa"
+ },
+ "D": {
+  "ma": "LCD00013",
+  "ten": "Động học"
+ },
+ "D1": {
+  "ma": "LCH00052",
+  "ten": "Mô tả chuyển động"
+ },
+ "D1.1": {
+  "ma": "LNB00111",
+  "ten": "Chất điểm, hệ quy chiếu, thời gian"
+ },
+ "D1.1.1": {
+  "ma": "LDB00265",
+  "ten": "Chất điểm, quỹ đạo và tính tương đối của chuyển động"
+ },
+ "D1.1.2": {
+  "ma": "LDB00266",
+  "ten": "Hệ quy chiếu và xác định vị trí của vật"
+ },
+ "D1.1.3": {
+  "ma": "LDB00267",
+  "ten": "Thời điểm và khoảng thời gian"
+ },
+ "D1.2": {
+  "ma": "LNB00112",
+  "ten": "Độ dịch chuyển và quãng đường đi được"
+ },
+ "D1.2.1": {
+  "ma": "LDB00268",
+  "ten": "Phân biệt độ dịch chuyển và quãng đường"
+ },
+ "D1.2.2": {
+  "ma": "LDB00269",
+  "ten": "Xác định độ dịch chuyển, quãng đường từ hình vẽ hoặc lộ trình"
+ },
+ "D1.2.3": {
+  "ma": "LDB00270",
+  "ten": "Cộng, trừ vectơ trên hình"
+ },
+ "D1.2.4": {
+  "ma": "LDB00271",
+  "ten": "Độ dịch chuyển tổng hợp"
+ },
+ "D2": {
+  "ma": "LCH00053",
+  "ten": "Tốc độ và vận tốc"
+ },
+ "D2.1": {
+  "ma": "LNB00113",
+  "ten": "Tốc độ và vận tốc"
+ },
+ "D2.1.1": {
+  "ma": "LDB00272",
+  "ten": "Khái niệm tốc độ trung bình, tốc độ tức thời, vận tốc; đơn vị"
+ },
+ "D2.1.2": {
+  "ma": "LDB00273",
+  "ten": "Tính tốc độ trung bình và vận tốc trung bình của một lộ trình"
+ },
+ "D2.1.3": {
+  "ma": "LDB00274",
+  "ten": "Tốc độ trung bình trên nhiều chặng"
+ },
+ "D2.2": {
+  "ma": "LNB00114",
+  "ten": "Thực hành đo tốc độ"
+ },
+ "D2.2.1": {
+  "ma": "LDB00275",
+  "ten": "Thí nghiệm đo tốc độ"
+ },
+ "D2.3": {
+  "ma": "LNB00115",
+  "ten": "Vận tốc tổng hợp"
+ },
+ "D2.3.1": {
+  "ma": "LDB00276",
+  "ten": "Công thức cộng vận tốc"
+ },
+ "D2.3.2": {
+  "ma": "LDB00277",
+  "ten": "Cộng vận tốc cùng phương: thuyền xuôi – ngược dòng, hai xe cùng chiều – ngược chiều"
+ },
+ "D2.3.3": {
+  "ma": "LDB00278",
+  "ten": "Cộng vận tốc khác phương: ca nô qua sông, máy bay trong gió"
+ },
+ "D2.3.4": {
+  "ma": "LDB00279",
+  "ten": "Gặp nhau, đuổi kịp, vượt nhau trong chuyển động đều"
+ },
+ "D3": {
+  "ma": "LCH00054",
+  "ten": "Đồ thị độ dịch chuyển – thời gian"
+ },
+ "D3.1": {
+  "ma": "LNB00116",
+  "ten": "Đồ thị độ dịch chuyển – thời gian của chuyển động thẳng"
+ },
+ "D3.1.1": {
+  "ma": "LDB00280",
+  "ten": "Chuyển động thẳng đều và dạng đồ thị độ dịch chuyển – thời gian"
+ },
+ "D3.1.2": {
+  "ma": "LDB00281",
+  "ten": "Đọc đồ thị d–t của một chuyển động thẳng đều"
+ },
+ "D3.1.3": {
+  "ma": "LDB00282",
+  "ten": "Đồ thị d–t nhiều đoạn (dừng lại, đổi chiều)"
+ },
+ "D3.1.4": {
+  "ma": "LDB00283",
+  "ten": "Hai chuyển động trên cùng đồ thị, phương trình x(t) của chuyển động đều"
+ },
+ "D3.1.5": {
+  "ma": "LDB00284",
+  "ten": "Vẽ đồ thị d–t từ bảng số liệu"
+ },
+ "D4": {
+  "ma": "LCH00055",
+  "ten": "Chuyển động thẳng biến đổi đều"
+ },
+ "D4.1": {
+  "ma": "LNB00117",
+  "ten": "Gia tốc"
+ },
+ "D4.1.1": {
+  "ma": "LDB00285",
+  "ten": "Khái niệm gia tốc; nhận biết chuyển động nhanh dần, chậm dần"
+ },
+ "D4.1.2": {
+  "ma": "LDB00286",
+  "ten": "Tính gia tốc a = Δv/Δt"
+ },
+ "D4.1.3": {
+  "ma": "LDB00287",
+  "ten": "Thí nghiệm đo gia tốc"
+ },
+ "D4.2": {
+  "ma": "LNB00118",
+  "ten": "Các công thức của chuyển động thẳng biến đổi đều"
+ },
+ "D4.2.1": {
+  "ma": "LDB00288",
+  "ten": "Nhận biết công thức và dấu của a, v"
+ },
+ "D4.2.2": {
+  "ma": "LDB00289",
+  "ten": "Tính vận tốc, gia tốc, thời gian từ v = v₀ + at"
+ },
+ "D4.2.3": {
+  "ma": "LDB00290",
+  "ten": "Tính độ dịch chuyển, quãng đường; bài toán hãm phanh"
+ },
+ "D4.2.4": {
+  "ma": "LDB00291",
+  "ten": "Quãng đường trong giây thứ n và trong các khoảng thời gian liên tiếp"
+ },
+ "D4.3": {
+  "ma": "LNB00119",
+  "ten": "Đồ thị vận tốc – thời gian"
+ },
+ "D4.3.1": {
+  "ma": "LDB00292",
+  "ten": "Nhận dạng chuyển động từ đồ thị v–t"
+ },
+ "D4.3.2": {
+  "ma": "LDB00293",
+  "ten": "Tính gia tốc và độ dịch chuyển từ đồ thị v–t"
+ },
+ "D4.4": {
+  "ma": "LNB00120",
+  "ten": "Phương trình chuyển động thẳng biến đổi đều"
+ },
+ "D4.4.1": {
+  "ma": "LDB00294",
+  "ten": "Đọc và lập phương trình x = x₀ + v₀t + ½at²"
+ },
+ "D4.4.2": {
+  "ma": "LDB00295",
+  "ten": "Hai vật chuyển động biến đổi đều gặp nhau, đuổi kịp"
+ },
+ "D5": {
+  "ma": "LCH00056",
+  "ten": "Sự rơi tự do"
+ },
+ "D5.1": {
+  "ma": "LNB00121",
+  "ten": "Sự rơi tự do"
+ },
+ "D5.1.1": {
+  "ma": "LDB00296",
+  "ten": "Sự rơi trong không khí; điều kiện và đặc điểm của rơi tự do"
+ },
+ "D5.1.2": {
+  "ma": "LDB00297",
+  "ten": "Tính thời gian rơi, độ cao, vận tốc chạm đất"
+ },
+ "D5.1.3": {
+  "ma": "LDB00298",
+  "ten": "Quãng đường trong giây cuối, giây thứ n; tỉ số quãng đường và thời gian rơi"
+ },
+ "D5.1.4": {
+  "ma": "LDB00299",
+  "ten": "Ném thẳng đứng lên, ném thẳng đứng xuống"
+ },
+ "D5.1.5": {
+  "ma": "LDB00300",
+  "ten": "Hai vật rơi hoặc ném thẳng đứng: gặp nhau, chạm đất lệch thời gian"
+ },
+ "D5.2": {
+  "ma": "LNB00122",
+  "ten": "Thực hành đo gia tốc rơi tự do"
+ },
+ "D5.2.1": {
+  "ma": "LDB00301",
+  "ten": "Phương án và dụng cụ thí nghiệm đo g"
+ },
+ "D5.2.2": {
+  "ma": "LDB00302",
+  "ten": "Xử lí số liệu đo g"
+ },
+ "D5.2.3": {
+  "ma": "LDB00303",
+  "ten": "Gia tốc rơi tự do phụ thuộc vĩ độ và độ cao"
+ },
+ "D6": {
+  "ma": "LCH00057",
+  "ten": "Chuyển động ném"
+ },
+ "D6.1": {
+  "ma": "LNB00123",
+  "ten": "Chuyển động ném ngang"
+ },
+ "D6.1.1": {
+  "ma": "LDB00304",
+  "ten": "Đặc điểm và công thức của chuyển động ném ngang"
+ },
+ "D6.1.2": {
+  "ma": "LDB00305",
+  "ten": "Tính thời gian rơi, tầm xa, vận tốc chạm đất, độ cao của vật ném ngang"
+ },
+ "D6.1.3": {
+  "ma": "LDB00306",
+  "ten": "Phương trình quỹ đạo của vật ném ngang"
+ },
+ "D6.2": {
+  "ma": "LNB00124",
+  "ten": "Chuyển động ném xiên"
+ },
+ "D6.2.1": {
+  "ma": "LDB00307",
+  "ten": "Đặc điểm và công thức của chuyển động ném xiên"
+ },
+ "D6.2.2": {
+  "ma": "LDB00308",
+  "ten": "Tính tầm cao, tầm xa, thời gian của vật ném xiên từ mặt đất"
+ },
+ "D6.2.3": {
+  "ma": "LDB00309",
+  "ten": "Ném xiên từ độ cao khác 0 và bài toán nâng cao"
+ },
+ "L": {
+  "ma": "LCD00014",
+  "ten": "Động lực học"
+ },
+ "L1": {
+  "ma": "LCH00058",
+  "ten": "Tổng hợp và phân tích lực. Cân bằng lực"
+ },
+ "L1.1": {
+  "ma": "LNB00125",
+  "ten": "Lực và tổng hợp lực"
+ },
+ "L1.1.1": {
+  "ma": "LDB00310",
+  "ten": "Khái niệm lực, biểu diễn lực, hợp lực"
+ },
+ "L1.1.2": {
+  "ma": "LDB00311",
+  "ten": "Tính hợp lực của hai lực đồng quy"
+ },
+ "L1.1.3": {
+  "ma": "LDB00312",
+  "ten": "Hợp lực của ba lực đồng quy trở lên"
+ },
+ "L1.2": {
+  "ma": "LNB00126",
+  "ten": "Phân tích lực"
+ },
+ "L1.2.1": {
+  "ma": "LDB00313",
+  "ten": "Khái niệm phân tích lực; chọn hình phân tích lực đúng"
+ },
+ "L1.2.2": {
+  "ma": "LDB00314",
+  "ten": "Tính thành phần của lực theo hai phương"
+ },
+ "L1.3": {
+  "ma": "LNB00127",
+  "ten": "Cân bằng của chất điểm"
+ },
+ "L1.3.1": {
+  "ma": "LDB00315",
+  "ten": "Điều kiện cân bằng; hai lực cân bằng, ba lực cân bằng"
+ },
+ "L1.3.2": {
+  "ma": "LDB00316",
+  "ten": "Vật treo bằng dây, đỡ bằng thanh: tính lực căng và lực của thanh"
+ },
+ "L1.3.3": {
+  "ma": "LDB00317",
+  "ten": "Vật tựa trên mặt đỡ: tính phản lực vuông góc"
+ },
+ "L1.4": {
+  "ma": "LNB00128",
+  "ten": "Thực hành tổng hợp lực"
+ },
+ "L1.4.1": {
+  "ma": "LDB00318",
+  "ten": "Thí nghiệm tổng hợp hai lực đồng quy"
+ },
+ "L2": {
+  "ma": "LCH00059",
+  "ten": "Ba định luật Newton"
+ },
+ "L2.1": {
+  "ma": "LNB00129",
+  "ten": "Định luật 1 Newton. Quán tính"
+ },
+ "L2.1.1": {
+  "ma": "LDB00319",
+  "ten": "Thí nghiệm của Galilei và định luật 1 Newton"
+ },
+ "L2.1.2": {
+  "ma": "LDB00320",
+  "ten": "Quán tính và giải thích hiện tượng"
+ },
+ "L2.1.3": {
+  "ma": "LDB00321",
+  "ten": "Khoảng cách an toàn khi tham gia giao thông"
+ },
+ "L2.2": {
+  "ma": "LNB00130",
+  "ten": "Định luật 2 Newton"
+ },
+ "L2.2.1": {
+  "ma": "LDB00322",
+  "ten": "Phát biểu, biểu thức và các quan hệ tỉ lệ của định luật 2 Newton"
+ },
+ "L2.2.2": {
+  "ma": "LDB00323",
+  "ten": "Tính lực, khối lượng, gia tốc từ F = ma kết hợp công thức động học"
+ },
+ "L2.2.3": {
+  "ma": "LDB00324",
+  "ten": "Thí nghiệm kiểm chứng định luật 2 Newton"
+ },
+ "L2.3": {
+  "ma": "LNB00131",
+  "ten": "Định luật 3 Newton"
+ },
+ "L2.3.1": {
+  "ma": "LDB00325",
+  "ten": "Phát biểu định luật 3 Newton; nhận ra cặp lực – phản lực"
+ },
+ "L2.3.2": {
+  "ma": "LDB00326",
+  "ten": "Tương tác giữa hai vật: liên hệ khối lượng, gia tốc, vận tốc"
+ },
+ "L3": {
+  "ma": "LCH00060",
+  "ten": "Một số lực trong thực tiễn"
+ },
+ "L3.1": {
+  "ma": "LNB00132",
+  "ten": "Trọng lực và trọng tâm"
+ },
+ "L3.1.1": {
+  "ma": "LDB00327",
+  "ten": "Trọng lực, trọng lượng; phân biệt khối lượng với trọng lượng"
+ },
+ "L3.1.2": {
+  "ma": "LDB00328",
+  "ten": "Trọng tâm và cách xác định trọng tâm"
+ },
+ "L3.2": {
+  "ma": "LNB00133",
+  "ten": "Lực hấp dẫn"
+ },
+ "L3.2.1": {
+  "ma": "LDB00329",
+  "ten": "Định luật vạn vật hấp dẫn"
+ },
+ "L3.2.2": {
+  "ma": "LDB00330",
+  "ten": "Gia tốc rơi tự do theo độ cao và trên hành tinh khác"
+ },
+ "L3.2.3": {
+  "ma": "LDB00331",
+  "ten": "Thuỷ triều"
+ },
+ "L3.3": {
+  "ma": "LNB00134",
+  "ten": "Lực căng"
+ },
+ "L3.3.1": {
+  "ma": "LDB00332",
+  "ten": "Đặc điểm của lực căng dây; dây và thanh"
+ },
+ "L3.4": {
+  "ma": "LNB00135",
+  "ten": "Lực ma sát"
+ },
+ "L3.4.1": {
+  "ma": "LDB00333",
+  "ten": "Lực ma sát nghỉ: điều kiện xuất hiện, đặc điểm"
+ },
+ "L3.4.2": {
+  "ma": "LDB00334",
+  "ten": "Lực ma sát trượt: đặc điểm, hệ số ma sát, công thức"
+ },
+ "L3.4.3": {
+  "ma": "LDB00335",
+  "ten": "Ma sát có lợi, có hại; cách tăng, giảm ma sát"
+ },
+ "L3.4.4": {
+  "ma": "LDB00336",
+  "ten": "So sánh lực tác dụng với ma sát nghỉ cực đại"
+ },
+ "L3.4.5": {
+  "ma": "LDB00337",
+  "ten": "Thí nghiệm về lực ma sát"
+ },
+ "L3.5": {
+  "ma": "LNB00136",
+  "ten": "Lực cản và lực nâng của chất lưu"
+ },
+ "L3.5.1": {
+  "ma": "LDB00338",
+  "ten": "Lực cản của chất lưu: đặc điểm và hiện tượng"
+ },
+ "L3.5.2": {
+  "ma": "LDB00339",
+  "ten": "Lực nâng của chất lưu"
+ },
+ "L3.5.3": {
+  "ma": "LDB00340",
+  "ten": "Chuyển động của vật trong chất lưu: tốc độ giới hạn, tính lực cản và gia tốc"
+ },
+ "L3.6": {
+  "ma": "LNB00137",
+  "ten": "Lực đẩy Archimedes"
+ },
+ "L3.6.1": {
+  "ma": "LDB00341",
+  "ten": "Đặc điểm và công thức của lực đẩy Archimedes"
+ },
+ "L3.6.2": {
+  "ma": "LDB00342",
+  "ten": "Tính lực đẩy Archimedes; số chỉ của lực kế khi nhúng vật"
+ },
+ "L3.6.3": {
+  "ma": "LDB00343",
+  "ten": "Vật nổi cân bằng trên mặt chất lỏng"
+ },
+ "L4": {
+  "ma": "LCH00061",
+  "ten": "Bài toán động lực học"
+ },
+ "L4.1": {
+  "ma": "LNB00138",
+  "ten": "Chuyển động của một vật"
+ },
+ "L4.1.1": {
+  "ma": "LDB00344",
+  "ten": "Vật trên mặt phẳng ngang có ma sát"
+ },
+ "L4.1.2": {
+  "ma": "LDB00345",
+  "ten": "Vật trên mặt phẳng nghiêng"
+ },
+ "L4.1.3": {
+  "ma": "LDB00346",
+  "ten": "Vật chuyển động theo phương thẳng đứng dưới lực căng"
+ },
+ "L4.2": {
+  "ma": "LNB00139",
+  "ten": "Chuyển động của hệ vật"
+ },
+ "L4.2.1": {
+  "ma": "LDB00347",
+  "ten": "Hệ vật nối dây trên mặt phẳng ngang"
+ },
+ "L4.2.2": {
+  "ma": "LDB00348",
+  "ten": "Hệ vật nối dây qua ròng rọc"
+ },
+ "L4.2.3": {
+  "ma": "LDB00349",
+  "ten": "Hệ vật chồng lên nhau có ma sát"
+ },
+ "L5": {
+  "ma": "LCH00062",
+  "ten": "Moment lực. Cân bằng của vật rắn"
+ },
+ "L5.1": {
+  "ma": "LNB00140",
+  "ten": "Moment lực và ngẫu lực"
+ },
+ "L5.1.1": {
+  "ma": "LDB00350",
+  "ten": "Khái niệm moment lực, cánh tay đòn"
+ },
+ "L5.1.2": {
+  "ma": "LDB00351",
+  "ten": "Tính moment của một lực"
+ },
+ "L5.1.3": {
+  "ma": "LDB00352",
+  "ten": "Ngẫu lực: nhận biết và tác dụng"
+ },
+ "L5.1.4": {
+  "ma": "LDB00353",
+  "ten": "Tính moment của ngẫu lực"
+ },
+ "L5.2": {
+  "ma": "LNB00141",
+  "ten": "Quy tắc moment lực"
+ },
+ "L5.2.1": {
+  "ma": "LDB00354",
+  "ten": "Quy tắc moment và các dụng cụ dùng đòn bẩy"
+ },
+ "L5.2.2": {
+  "ma": "LDB00355",
+  "ten": "Thanh có trục quay hoặc điểm tựa: tìm lực, vị trí để cân bằng"
+ },
+ "L5.2.3": {
+  "ma": "LDB00356",
+  "ten": "Thanh gắn bản lề giữ bằng dây hoặc lực xiên góc"
+ },
+ "L5.3": {
+  "ma": "LNB00142",
+  "ten": "Hợp lực song song"
+ },
+ "L5.3.1": {
+  "ma": "LDB00357",
+  "ten": "Hợp hai lực song song cùng chiều; gánh, khiêng, thanh đặt trên hai giá đỡ"
+ },
+ "L5.4": {
+  "ma": "LNB00143",
+  "ten": "Cân bằng tổng quát của vật rắn"
+ },
+ "L5.4.1": {
+  "ma": "LDB00358",
+  "ten": "Thanh, thang tựa tường có ma sát"
+ },
+ "L5.4.2": {
+  "ma": "LDB00359",
+  "ten": "Điều kiện lật quanh cạnh, lăn qua bậc thềm"
+ },
+ "L5.5": {
+  "ma": "LNB00144",
+  "ten": "Các dạng cân bằng. Mặt chân đế"
+ },
+ "L5.5.1": {
+  "ma": "LDB00360",
+  "ten": "Ba dạng cân bằng: bền, không bền, phiếm định"
+ },
+ "L5.5.2": {
+  "ma": "LDB00361",
+  "ten": "Mặt chân đế và mức vững vàng của cân bằng"
+ },
+ "L5.5.3": {
+  "ma": "LDB00362",
+  "ten": "Điều kiện không đổ: góc nghiêng tối đa, chồng gạch, vật nhô khỏi mép bàn"
+ }
+}

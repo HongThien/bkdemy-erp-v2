@@ -1,4 +1,4 @@
-# Cây v1 — Bản đồ Vật lí 10, chủ đề 0 · 1 · 2 (đề xuất 09/12, CHƯA ghi DB)
+# Cây v1 — Bản đồ Vật lí 10, chủ đề 0 · 1 · 2 (bản gốc lúc ghi DB 09/12 — từ đây sửa trên màn Kho › Bản đồ mới)
 
 Mã TẠM: chủ đề `M/D/L` · chuyên đề `X1` · nhóm bài `X1.1` · dạng bài `X1.1.1`. Mỗi dòng dạng: `- mã tên [nhãn] — mô tả nhận biết`.
 File này do `cong-cu/dung.cjs` sinh từ `cay-v1.nguon.md` — sửa ở file nguồn.
