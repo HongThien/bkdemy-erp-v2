@@ -83856,3 +83856,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Cổng `dung-de-tu-soan.mjs`:** thôi bắt Phần 1; không Phần 1 ⇒ lời giải = phần trình bày, bỏ tiêu đề; còn Phần 1 / Sơ đồ ⇒ vẫn nhận + kiểm card như cũ, gom MỘT dòng nhắc. `build-duyet-html.mjs` hiện được câu không có Phần 1.
 - **Thử:** 5 tệp soạn thật (DC9-03 · B013-07 · CKI-28 · NT-CKI-2025 · DC7-04) chạy cổng cũ (HEAD) và mới: de.json giống hệt, lỗi giống hệt (B013-07 · CKI-28 lỗi khuôn Bước có sẵn). Cắt hết Phần 1 khỏi DC9-03 (89 câu) · NT-CKI-2025 (122) · DC7-04 (38, có 8 câu Hình K7 khuôn Bước): qua cổng, lời giải mới = Phần 2 cũ từng câu, mọi trường khác y hệt (trừ dòng lý do mang tên tệp), không còn tiêu đề.
 - **Chưa có:** đường để trưởng khối YÊU CẦU hướng dẫn cho một câu ở kho (nhãn / nút) — chưa chốt.
+
+### 09/12 — Kho đề thi: dòng "🖨 Bản in" (2 cột · chế độ hình · cỡ ảnh · vị trí hình) luôn hiện ở mọi thẻ câu
+- **Thùy:** "builder đề thi có chức năng 2 cột giống builder giáo trình" + "cả tính năng chỉnh hình nữa: vị trí, kích cỡ với những câu có hình vẽ".
+- **Dò:** chức năng đã có từ 19/10 (ô `ColSel` · `CheDoHinhBtn` · `AnhMmCtl` có nút ◨ hình phải / ⬓ hình dưới, ghi `colByCau` / `hinhCheDoByCau` / `anhMmByCau` / `anhPhaiByCau`; `DeThiPrintView` đọc đủ). Nhưng từ 08/12 thẻ có bảng "Duyệt vào kho" (gần như mọi câu Đại · HGT · Hình) GẬP dòng này sau nút 🖨 ⇒ người dùng không thấy.
+- **Sửa (`KhoDeThi.tsx` `CauThe`):** bỏ nút 🖨 + state `moIn`, dòng Bản in hiện ở mọi thẻ như builder giáo trình. Chỉ giao diện, không đụng DB.
+- **Thử trên app (localhost, đề "Cuối kì 1 Toán 8 — THCS Nguyễn Trường Tộ", 17 câu):** 17/17 thẻ có dòng Bản in, 3 câu có hình có ô cỡ + nút vị trí, 0 nút 🖨, console sạch. Không bấm nút nào (đề thật).

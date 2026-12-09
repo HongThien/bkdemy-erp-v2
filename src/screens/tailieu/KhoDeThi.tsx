@@ -875,7 +875,6 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
   onBo: () => void; onDoiCho: (huong: -1 | 1) => void
 }) {
   const [soan, setSoan] = useState(false)
-  const [moIn, setMoIn] = useState(false)                       // bảng duyệt: cấu hình bản in gập sau nút 🖨
   const [moLG, setMoLG] = useState<boolean | null>(null)        // lời giải của riêng thẻ này; null = theo công tắc "Hiện mọi lời giải"
   useEffect(() => { setMoLG(null) }, [moiLG])
   const hienLG = moLG ?? !!moiLG
@@ -903,7 +902,6 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
         <span className="ml-auto flex items-center gap-1">
           <button disabled={dau} onClick={() => onDoiCho(-1)} title="Đưa lên" className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-500 hover:border-indigo-300 disabled:opacity-30">↑</button>
           <button disabled={cuoi} onClick={() => onDoiCho(1)} title="Đưa xuống" className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-500 hover:border-indigo-300 disabled:opacity-30">↓</button>
-          {coBang && <button onClick={() => setMoIn((v) => !v)} title="Cấu hình bản in của câu: 2 cột · chế độ hình · cỡ ảnh" className={`rounded border px-1.5 text-[12px] ${moIn ? 'border-indigo-400 bg-indigo-50' : 'border-slate-200 hover:border-indigo-300'}`}>🖨</button>}
           {!c.xoa && <NutCanSua nho doiTuong="cau" mon={monTuKho(c.kho)} ma={c.ma_cau} man={`Kho đề thi · ${nhan ?? `câu ${so}`}`} onXong={onCanSua} />}
           {!c.xoa && <button onClick={() => setSoan((v) => !v)} className={`rounded border px-2 py-0.5 text-[12px] font-medium ${soan ? 'border-indigo-400 bg-indigo-50 text-indigo-700' : 'border-slate-200 text-slate-600 hover:border-indigo-300'}`}>{soan ? 'Đóng sửa' : '✎ Sửa nội dung'}</button>}
           <button onClick={onBo} title={soTay ? 'Bỏ khỏi sổ tay (câu vẫn còn trong kho)' : 'Bỏ khỏi đề (câu vẫn còn trong kho)'} className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600">✕</button>
@@ -911,8 +909,9 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
       </div>
 
       {/* Cấu hình IN của câu — cùng bộ nút với builder giáo trình (2 cột · chế độ hình · cỡ ảnh). Ô dòng kẻ CHỈ ở sổ tay:
-          đề thi + đề cương không kẻ dòng, không có ô đặt dòng (Thùy 08/12). */}
-      {!c.xoa && (!coBang || moIn) && (
+          đề thi + đề cương không kẻ dòng, không có ô đặt dòng (Thùy 08/12). LUÔN HIỆN ở mọi thẻ, kể cả thẻ có bảng duyệt vào kho
+          (Thùy 09/12: "builder đề thi có chức năng 2 cột giống builder giáo trình… cả chỉnh hình: vị trí, kích cỡ") — trước đó gập sau nút 🖨. */}
+      {!c.xoa && (
         <div className="mb-2 flex flex-wrap items-center gap-3 rounded-lg bg-slate-50 px-2.5 py-1">
           <span className="text-[11px] font-medium text-slate-400">🖨 Bản in:</span>
           {soTay && coDongKeDeThi(c.loai_cau) && <label className="flex items-center gap-1 text-[11px] text-slate-400">dòng
