@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mockup — Kho đề thi: đánh dấu ⭐ đề Standard (đề ưu tiên dùng)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{--bg:#fafafb;--line:#e2e8f0;--hair:#f1f5f9;--txt:#1e293b;--mut:#64748b;--dim:#94a3b8;
+    --ind:#4f46e5;--ind-bg:#eef2ff;--em:#047857;--em-bg:#ecfdf5;--ro:#be123c;--ro-bg:#fff1f2;--am:#92400e;--am-bg:#fffbeb;--sky:#075985;--sky-bg:#f0f9ff;
+    --sao:#d97706;--sao-bg:#fffbeb;--sao-line:#fcd34d}
+  *{box-sizing:border-box}
+  body{margin:0;background:#eceef2;font:13px/1.45 -apple-system,"Segoe UI",Inter,Roboto,sans-serif;color:var(--txt)}
+  button,select,input{font:inherit}
+  button{cursor:pointer}
+  .wrap{padding:14px 18px 40px}
+  .note{background:#fff;border:1px dashed #c7d2fe;border-radius:14px;padding:10px 14px;margin-bottom:12px;color:var(--mut);font-size:12.5px}
+  .note b{color:var(--ind);font-weight:600}
+  .note .moi{display:inline-block;background:var(--sao-bg);border:1px solid var(--sao-line);color:var(--sao);border-radius:6px;padding:0 6px;font-weight:600}
+  h3{margin:18px 0 8px;font-size:13px;font-weight:650;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+  .man{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .thanh{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#fff;border-bottom:1px solid var(--line);padding:9px 20px}
+  .thanh .ten{font-size:14px;font-weight:650}
+  .seg{display:inline-flex;background:#f1f5f9;border-radius:9px;padding:2px;gap:2px}
+  .seg.tim{background:var(--ind-bg)}
+  .seg span{padding:4px 11px;border-radius:7px;font-weight:550;color:var(--mut);white-space:nowrap}
+  .seg .on{background:#fff;color:var(--txt);box-shadow:0 1px 2px rgba(15,23,42,.12)}
+  .seg.tim span{color:#4338ca}.seg.tim .on{background:var(--ind);color:#fff}
+  .seg i{font-style:normal;margin-left:5px;font-size:11px;border-radius:999px;padding:0 6px;background:#e2e8f0;color:#475569}
+  .seg .on i{background:var(--ind-bg);color:#4338ca}.seg.tim .on i{background:rgba(255,255,255,.25);color:#fff}
+  .o{border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 9px;color:#334155}
+  .loc-sao{border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 11px;font-weight:600;color:var(--mut)}
+  .loc-sao.on{background:var(--sao-bg);border-color:var(--sao-line);color:var(--sao)}
+  .loc-sao i{font-style:normal;margin-left:5px;font-size:11px;border-radius:999px;padding:0 6px;background:#fde68a;color:#92400e}
+  .goi{background:#f8fafc;border-bottom:1px solid var(--hair);padding:6px 20px;font-size:12px;color:var(--mut)}
+  .than{padding:20px}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th{background:#f8fafc;text-align:left;font-size:11px;font-weight:650;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);padding:8px 12px}
+  td{padding:10px 12px;border-top:1px solid var(--hair);vertical-align:top}
+  tr.sao td{background:#fffdf3}
+  tr.vach td{border-top:2px solid var(--sao-line)}
+  td.c-sao,th.c-sao{width:44px;text-align:center;padding-left:14px;padding-right:0}
+  .nut-sao{border:0;background:transparent;font-size:18px;line-height:1;color:#cbd5e1;padding:2px 4px;border-radius:6px}
+  .nut-sao:hover{background:#fef3c7;color:var(--sao)}
+  .nut-sao.on{color:var(--sao)}
+  .ten-de{font-weight:550;color:#1e293b}
+  .phu{font-size:12px;color:var(--dim)}
+  .chip{display:inline-block;border-radius:5px;padding:1px 6px;font-size:11.5px;margin:0 4px 3px 0;white-space:nowrap}
+  .chip.am{background:var(--am-bg);color:var(--am)}.chip.sky{background:var(--sky-bg);color:var(--sky)}
+  .chip.em{background:var(--em-bg);color:var(--em);font-weight:550}.chip.tim{background:var(--ind-bg);color:#4338ca;font-weight:550}
+  .chip.sao{background:var(--sao-bg);color:var(--sao);border:1px solid var(--sao-line);font-weight:600}
+  .trong{padding:36px;text-align:center;color:var(--dim);background:#fff;border:1px dashed var(--line);border-radius:12px}
+  /* màn đề */
+  .dau-de{display:flex;align-items:center;gap:10px;background:#fff;padding:10px 20px;flex-wrap:wrap}
+  .dau-de .quay{border:1px solid var(--line);background:#fff;border-radius:7px;padding:4px 10px;color:var(--mut)}
+  .dau-de .t{font-weight:650;font-size:14px}
+  .nut-sao-lon{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-weight:600;color:var(--mut)}
+  .nut-sao-lon.on{background:var(--sao-bg);border-color:var(--sao-line);color:var(--sao)}
+  .bang2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+  .the{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .the h4{margin:0 0 6px;font-size:13px}
+  .the ul{margin:0;padding-left:18px;color:#334155}
+  .the li{margin:3px 0}
+  code{background:#f1f5f9;border-radius:4px;padding:0 4px;font-size:12px}
+  @media(max-width:900px){.bang2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="note">
+    <b>Mockup — chờ Thùy duyệt, chưa đụng code.</b> Màn Kho đề thi giữ nguyên; chỉ THÊM 4 thứ, đánh dấu <span class="moi">mới</span>:
+    cột <b>⭐</b> đầu mỗi dòng (bấm là gắn / gỡ, không mở đề) · nút lọc <b>⭐ Chỉ đề Standard</b> · đề ⭐ luôn nằm <b>trên đầu</b> danh sách của tab ·
+    ô tình trạng <b>"Claude đề xuất dạng"</b> trên đề ⭐. Bấm thử các ngôi sao và nút lọc bên dưới. Dữ liệu mẫu: 9 đề khối 9 thật đang ở tab Chờ duyệt.
+  </div>
+
+  <h3>1 · Danh sách Kho đề thi</h3>
+  <div class="man">
+    <div class="thanh">
+      <span class="ten">Kho đề thi</span>
+      <div class="seg tim"><span class="on">Đề thi<i>2.059</i></span><span>Đề cương<i>197</i></span></div>
+      <div class="seg"><span class="on">Chờ duyệt<i>1.666</i></span><span>Sẵn sàng<i>393</i></span><span>Đã giao<i>80</i></span></div>
+      <span class="o">Khối 9 ▾</span><span class="o">Mọi kỳ ▾</span><span class="o">Mọi năm học ▾</span>
+      <button class="loc-sao" id="loc" title="mới — chỉ hiện đề đã gắn ⭐ Standard">⭐ Chỉ đề Standard<i id="dem">2</i></button>
+      <span class="o" style="width:200px;color:#94a3b8">Tìm theo tên đề…</span>
+    </div>
+    <div class="goi">Đề ⭐ Standard = đề ưu tiên dùng: luôn nằm trên đầu, và <b>Claude chỉ chạy đề xuất dạng cho các đề ⭐</b> (đề không ⭐ để nguyên, không tốn công). Gắn / gỡ: trưởng khối đúng khối trở lên.</div>
+    <div class="than">
+      <table>
+        <thead><tr><th class="c-sao">⭐</th><th>Đề</th><th>Khối</th><th>Số câu</th><th>Tình trạng</th><th>Nhập ngày</th></tr></thead>
+        <tbody id="tb"></tbody>
+      </table>
+      <div class="trong" id="trong" style="display:none">Chưa có đề nào gắn ⭐ ở tab này. Tắt lọc, bấm ngôi sao ở đầu dòng của đề muốn ưu tiên.</div>
+    </div>
+  </div>
+
+  <h3>2 · Trong màn đề — cùng một nút ⭐</h3>
+  <div class="man">
+    <div class="dau-de">
+      <button class="quay">← Kho đề thi</button>
+      <span class="t">Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Nghĩa Tân (phường Nghĩa Đô, Hà Nội)</span>
+      <button class="nut-sao-lon on" id="lon">⭐ Standard</button>
+      <span class="phu">Thùy gắn 09/12 · Đã vào kho 0 / 7</span>
+    </div>
+  </div>
+
+  <h3>3 · Việc của Claude với đề ⭐</h3>
+  <div class="bang2">
+    <div class="the">
+      <h4>Lượt đề xuất dạng (theo spec-giai-bai §A3 + §C6)</h4>
+      <ul>
+        <li>Chỉ lấy câu của <b>đề ⭐</b> còn <b>chưa có dạng và chưa có đề xuất</b>.</li>
+        <li>Phân dạng hai bước theo sổ phân dạng: chủ đề trước, dạng sau.</li>
+        <li>Chỉ ghi <b>ĐỀ XUẤT</b>: chắc một dạng · phân vân hai dạng · để trống. Không gán, không duyệt.</li>
+        <li>Câu Đúng/Sai: đề xuất chủ đề. Câu đã có dạng từ trước: giữ nguyên.</li>
+        <li>Xong thì ô tình trạng của đề chuyển sang "Claude đã đề xuất đủ"; người mở đề và duyệt từng câu như hiện nay.</li>
+      </ul>
+    </div>
+    <div class="the">
+      <h4>Vì sao cần — số đo 09/12 (Toán)</h4>
+      <ul>
+        <li>Kho đề thi Toán: <b>2.256 đề</b> (2.059 đề thi + 197 đề cương).</li>
+        <li>Câu thường chưa có dạng, chưa có đề xuất: <b>16.163 câu</b> — K11 5.966 · K10 5.696 · K12 1.997 · K8 1.525 · K9 797 · còn lại 182.</li>
+        <li>Chạy hết là rất tốn; gắn ⭐ cho ví dụ 40 đề ≈ 400–1.000 câu là một lượt gọn.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+const DE = [
+  ['Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Hà Đông (phường Hà Đông, Hà Nội) (lần 2)', 'Khảo sát · năm học 2025–2026 · 📎 có đề gốc', 9, 7, 7, '01/12', false],
+  ['Đề thi thử vào lớp 10 Toán chuyên năm học 2024-2025 — Trường THPT chuyên Đại học Sư phạm Hà Nội (lần 1)', 'Khảo sát · năm học 2024–2025 · 📎 có đề gốc', 7, 6, 7, '01/12', false],
+  ['Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Thọ Lộc (huyện Phúc Thọ, Hà Nội) (lần 2)', 'Khảo sát · năm học 2024–2025 · 📎 có đề gốc', 9, 8, 7, '01/12', false],
+  ['Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Ngọc Lâm (quận Long Biên, Hà Nội) (T902)', 'Giữa kì II · năm học 2024–2025 · 📎 có đề gốc', 7, 1, 6, '30/11', false],
+  ['Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Ngọc Lâm (phường Bồ Đề, Hà Nội) (mã đề T902)', 'Giữa kì II · năm học 2025–2026 · 📎 có đề gốc', 7, 2, 5, '30/11', false],
+  ['Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Nguyễn Trường Tộ (Hà Nội)', 'Giữa kì II · năm học 2025–2026 · 📎 có đề gốc', 6, 4, 3, '27/11', true],
+  ['Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Lê Hồng Phong (phường Hà Đông, Hà Nội)', 'Giữa kì II · năm học 2025–2026 · 📎 có đề gốc', 7, 3, 5, '27/11', false],
+  ['Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Kiêu Kỵ (xã Gia Lâm, Hà Nội) (đề số 1)', 'Giữa kì II · năm học 2025–2026 · 📎 có đề gốc', 8, 3, 5, '27/11', false],
+  ['Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Nghĩa Tân (phường Nghĩa Đô, Hà Nội)', 'Giữa kì II · năm học 2025–2026 · 📎 có đề gốc', 7, 2, 5, '27/11', true],
+].map((d, i) => ({ i, ten: d[0], phu: d[1], cau: d[2], chua: d[3], ghi: d[4], ngay: d[5], sao: d[6], daDeXuat: i === 8 }))
+let loc = false
+function ve() {
+  const xep = [...DE].sort((a, b) => (b.sao - a.sao) || (a.i - b.i)).filter((d) => !loc || d.sao)
+  const soSao = DE.filter((d) => d.sao).length
+  document.getElementById('dem').textContent = soSao
+  document.getElementById('loc').classList.toggle('on', loc)
+  document.getElementById('trong').style.display = xep.length ? 'none' : 'block'
+  document.querySelector('table').style.display = xep.length ? '' : 'none'
+  let daVach = false
+  document.getElementById('tb').innerHTML = xep.map((d) => {
+    const vach = !d.sao && !daVach && soSao > 0 && !loc; if (vach) daVach = true
+    const claude = !d.sao ? '' : d.daDeXuat
+      ? `<span class="chip tim">Claude đã đề xuất đủ · ${d.chua} câu chờ duyệt</span>`
+      : `<span class="chip sao">${d.chua} câu chờ Claude đề xuất dạng</span>`
+    return `<tr class="${d.sao ? 'sao' : ''} ${vach ? 'vach' : ''}">
+      <td class="c-sao"><button class="nut-sao ${d.sao ? 'on' : ''}" data-i="${d.i}" title="${d.sao ? 'Gỡ ⭐ Standard' : 'Gắn ⭐ Standard — đề ưu tiên dùng'}">${d.sao ? '★' : '☆'}</button></td>
+      <td><div class="ten-de">${d.ten}</div><div class="phu">${d.phu}</div></td>
+      <td>9</td><td>${d.cau}</td>
+      <td>${claude}<span class="chip am">${d.chua} câu chưa đủ dạng</span><span class="chip sky">${d.ghi} ghi chú lúc nhập</span></td>
+      <td style="white-space:nowrap;color:#64748b">${d.ngay}</td></tr>`
+  }).join('')
+}
+document.getElementById('tb').addEventListener('click', (e) => { const b = e.target.closest('.nut-sao'); if (!b) return; const d = DE[+b.dataset.i]; d.sao = !d.sao; ve() })
+document.getElementById('loc').addEventListener('click', () => { loc = !loc; ve() })
+document.getElementById('lon').addEventListener('click', (e) => { const on = e.currentTarget.classList.toggle('on'); e.currentTarget.textContent = on ? '⭐ Standard' : '☆ Gắn Standard' })
+ve()
+</script>
+</body>
+</html>
