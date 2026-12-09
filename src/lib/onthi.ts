@@ -1,9 +1,10 @@
-// onthi.ts — Box "Ôn thi giữa kì I" của app HS (Thùy 16/10). Chỉ GỌI RPC (mig 202610161054): HS thấy đề ĐÃ DUYỆT đúng khối của em.
+// onthi.ts — Box "Ôn thi học kì I" của app HS (Thùy 16/10). Chỉ GỌI RPC (mig 202610161054): HS thấy đề ĐÃ DUYỆT đúng khối của em.
+// 09/12 (mig 202612091542): đề cương còn hiện khi đã MỞ CHO HS (tai_lieu.hs_mo_at) dù chưa Duyệt đề vào kho.
 import { supabase } from './supabase'
 import type { MenhDe } from './kho/api'
 
 export type TabOnThi = 'de_cuong' | 'de_thi'
-export type DeOnThi = { id: string; ten: string; tab: TabOnThi; nguon: string | null; nam: number | null; so_cau: number
+export type DeOnThi = { id: string; ten: string; tab: TabOnThi; ky: string | null; nguon: string | null; nam: number | null; so_cau: number
   thoi_gian_phut: number; bai_thi_id: string | null; da_nop: boolean }
 export type CauOnThi = {
   stt: number; ma_cau: string; loai_cau: string | null; noi_dung: string | null

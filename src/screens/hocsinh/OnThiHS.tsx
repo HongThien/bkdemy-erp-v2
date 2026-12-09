@@ -1,5 +1,5 @@
 // ============================================================================
-// OnThiHS — Box "Ôn thi giữa kì I" (Thùy 16/10): 2 tab ĐỀ CƯƠNG · ĐỀ THI CÁC TRƯỜNG.
+// OnThiHS — Box "Ôn thi học kì I" (Thùy 16/10, đổi tên 09/12 khi mở đề cương cuối kì I): 2 tab ĐỀ CƯƠNG · ĐỀ THI CÁC TRƯỜNG.
 // Chỉ XEM (đọc đề + đáp án + lời giải), không chấm, không đo mastery. Dữ liệu = Kho đề thi, chỉ đề ĐÃ DUYỆT đúng khối em
 // (RPC fn_hs_on_thi_ds / fn_hs_on_thi_xem). Danh sách = menu (ManHS); bấm 1 đề ⇒ màn đọc riêng (ManDocHS) — STYLE-HS §2.
 // ============================================================================
@@ -18,8 +18,11 @@ const KHOA_HD = 'bk_hd_thi_thu_da_xem'
 const daXemHD = () => { try { return localStorage.getItem(KHOA_HD) === '1' } catch { return true } }
 const ghiDaXemHD = () => { try { localStorage.setItem(KHOA_HD, '1') } catch { /* bỏ qua */ } }
 
+// Nhãn kì của đề (ky do DB suy: _de_thi_ky). 'khac' không gắn nhãn — tên đề đã nói rõ.
+const TEN_KY: Record<string, string> = { gk1: 'Giữa kì I', ck1: 'Cuối kì I', gk2: 'Giữa kì II', ck2: 'Cuối kì II' }
+
 const TAB: { id: TabOnThi; ten: string; trong: string }[] = [
-  { id: 'de_cuong', ten: 'Đề cương', trong: 'Chưa có đề cương giữa kì I cho khối của em.' },
+  { id: 'de_cuong', ten: 'Đề cương', trong: 'Chưa có đề cương học kì I cho khối của em.' },
   { id: 'de_thi', ten: 'Đề thi các trường', trong: 'Chưa có đề thi các trường cho khối của em.' },
 ]
 
@@ -58,7 +61,7 @@ export default function OnThiHS({ mon, onBack, onLuyen, onThi }: { mon: string; 
   const hien = Array.isArray(ds) ? ds.filter((d) => d.tab === tab) : []
   return (
     <ManHS>
-      <DauTrangHS tieuDe="Ôn thi giữa kì I" phu={`Môn ${mon}`} onBack={onBack} />
+      <DauTrangHS tieuDe="Ôn thi học kì I" phu={`Môn ${mon}`} onBack={onBack} />
       <div className="flex gap-2">
         {TAB.map((t) => (
           <NutHS key={t.id} phu={tab !== t.id} onClick={() => setTab(t.id)} className="flex-1">
@@ -75,6 +78,7 @@ export default function OnThiHS({ mon, onBack, onLuyen, onThi }: { mon: string; 
               <TheHS key={d.id} className="flex flex-col gap-2 p-4">
                 <span className="text-[18px] font-bold leading-snug" style={HEAD}>{d.ten}</span>
                 <span className="flex flex-wrap items-center gap-1.5">
+                  {d.ky && TEN_KY[d.ky] && <NhanHS>{TEN_KY[d.ky]}</NhanHS>}
                   {d.nguon && d.nguon !== 'le' && <NhanHS>{d.nguon}</NhanHS>}
                   {d.nam && <NhanHS mau={MAU.muted}>{d.nam}</NhanHS>}
                   <NhanHS mau={MAU.muted}>{d.so_cau} câu</NhanHS>
@@ -116,7 +120,7 @@ function DocDe({ de, mon, onBack }: { de: DeOnThi; mon: string; onBack: () => vo
     return () => { bo = true }
   }, [de.id])
   return (
-    <ManDocHS onBack={onBack} mau={mauDocMon(mon)} duong={`Ôn thi giữa kì I › ${de.tab === 'de_cuong' ? 'Đề cương' : 'Đề thi các trường'}`}>
+    <ManDocHS onBack={onBack} mau={mauDocMon(mon)} duong={`Ôn thi học kì I › ${de.tab === 'de_cuong' ? 'Đề cương' : 'Đề thi các trường'}`}>
       {x === undefined ? <TrongDocHS icon="⏳" tieuDe="Đang tải đề…" />
         : x === 'loi' ? <TrongDocHS icon="⚠️" tieuDe="Không tải được đề" moTa="Em thử lại sau nhé." />
         : x === null ? <TrongDocHS icon="🔒" tieuDe="Đề này chưa mở cho em" />

@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-638 bảng · 43 view · 0 enum · 533 trigger · 2232 function
+639 bảng · 43 view · 0 enum · 533 trigger · 2235 function
 
 ## _app_secrets
 
@@ -5254,7 +5254,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→huy_hieu.mon |  |
+| mon | text |  |  | PK FK→thanh_tuu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -7307,7 +7307,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
-| mon | text |  |  | FK→sotay_ct_hinh.mon |  |
+| mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
 | khoi | text |  |  | FK→sotay_ct_hinh.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
@@ -7592,6 +7592,7 @@ END |  |  |
 | ban_do | text |  | 'cu'::text |  | `cu` · `moi` |
 | luu_tru_tu | uuid | Y |  | FK→tai_lieu.id |  |
 | phase | smallint | Y |  |  |  |
+| hs_mo_at | timestamp with time zone | Y |  |  |  |
 
 ## tai_lieu_cau
 
@@ -7634,6 +7635,16 @@ END |  |  |
 | lui_bac | smallint | Y |  |  |  |
 | lui_buoi | uuid | Y |  | FK→tai_lieu_phan.id |  |
 | hoc_chung | boolean |  | false |  |  |
+
+## tai_lieu_tag
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| tai_lieu_id | uuid |  |  | PK FK→tai_lieu.id |  |
+| tag | text |  |  | PK |  |
+| mon | text |  |  |  |  |
+| boi | uuid |  |  |  |  |
+| at | timestamp with time zone |  | now() |  |  |
 
 ## task_nhac_han
 
@@ -12792,6 +12803,7 @@ WITH luot AS (
 - `_hs_moi_ngay_nhap(p_hs uuid)` → date
 - `_hs_moi_tick_log()` → trigger
 - `_hs_nhan_vat_chinh_ghi_log()` → trigger
+- `_hs_on_thi_hien(p_duyet_at timestamp with time zone, p_hs_mo_at timestamp with time zone, p_cau_hinh jsonb, p_ten text)` → boolean
 - `_hs_on_thi_khoi(p_mon text)` → text
 - `_hs_on_thi_ky_mo()` → text[]
 - `_hs_ranh_lich_su_lam_moi()` → text
@@ -13673,10 +13685,10 @@ WITH luot AS (
 - `fn_de_thi_cau(p_de uuid)` → TABLE(stt integer, phan_id uuid, phan_thu_tu integer, phan_tieu_de text, ma_cau text, kho text, loai_cau text, dang_chinh text, dap_an text, lua_chon jsonb, menh_de jsonb, da_duyet boolean, xoa boolean, co_form boolean, form_duyet boolean, diem numeric)
 - `fn_de_thi_da_gan(p_de uuid)` → TABLE(tai_lieu_id uuid, loai text, ten text, lop_id uuid, lop_ten text, ngay date, created_at timestamp with time zone, bai_test_id uuid, so_da_lam integer)
 - `fn_de_thi_dang_moi(p_de uuid)` → TABLE(ma_cau text, kho text, he text, loai text, id text, ten text, chu_de_id text, chu_de text)
-- `fn_de_thi_dem(p_mon text, p_khoi text DEFAULT NULL::text, p_ky text DEFAULT NULL::text, p_nam_hoc text DEFAULT NULL::text)` → jsonb
+- `fn_de_thi_dem(p_mon text, p_khoi text DEFAULT NULL::text, p_ky text DEFAULT NULL::text, p_nam_hoc text DEFAULT NULL::text, p_standard boolean DEFAULT false)` → jsonb
 - `fn_de_thi_dich_moi(p_khoi text, p_kho text)` → jsonb
 - `fn_de_thi_diem_cua_toi(p_bai_test uuid)` → jsonb
-- `fn_de_thi_ds(p_mon text, p_khoi text DEFAULT NULL::text, p_tab text DEFAULT 'cho_duyet'::text, p_tim text DEFAULT NULL::text, p_gioi_han integer DEFAULT 25, p_truoc timestamp with time zone DEFAULT NULL::timestamp with time zone, p_ky text DEFAULT NULL::text, p_nam_hoc text DEFAULT NULL::text)` → TABLE(id uuid, ten text, khoi text, mon text, created_at timestamp with time zone, updated_at timestamp with time zone, duyet_at timestamp with time zone, nguon text, nam integer, co_de_goc boolean, so_cau integer, so_chan integer, so_chua_dang integer, so_canh_bao_nhap integer, so_luot integer, luot_gan_nhat date, ky text, nam_hoc integer)
+- `fn_de_thi_ds(p_mon text, p_khoi text DEFAULT NULL::text, p_tab text DEFAULT 'cho_duyet'::text, p_tim text DEFAULT NULL::text, p_gioi_han integer DEFAULT 25, p_truoc timestamp with time zone DEFAULT NULL::timestamp with time zone, p_ky text DEFAULT NULL::text, p_nam_hoc text DEFAULT NULL::text, p_standard boolean DEFAULT false)` → TABLE(id uuid, ten text, khoi text, mon text, created_at timestamp with time zone, updated_at timestamp with time zone, duyet_at timestamp with time zone, nguon text, nam integer, co_de_goc boolean, so_cau integer, so_chan integer, so_chua_dang integer, so_canh_bao_nhap integer, so_luot integer, luot_gan_nhat date, ky text, nam_hoc integer, sao boolean, ghim boolean, so_cho_de_xuat integer)
 - `fn_de_thi_duyet(p_de uuid)` → jsonb
 - `fn_de_thi_duyet_hinh(p_de uuid, p_ma_cau text DEFAULT NULL::text)` → TABLE(ma_cau text, loai_cau text, bai_hoc text, bai_hoc_ten text, bai_cho boolean, de_xuat jsonb, hoc_kho text, lop_ma text[], duyet_nguon text, duyet_at timestamp with time zone, duyet_boi_ten text, luyen jsonb, duoc_duyet boolean)
 - `fn_de_thi_duyet_hinh_vao_kho(p_de uuid, p_ma_cau text, p_loai text, p_dich_id text, p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
@@ -14362,6 +14374,8 @@ WITH luot AS (
 - `fn_ta_viec_thang(p_tu date, p_den date)` → TABLE(nhan_su_id uuid, ho_ten text, an_xep_hang boolean, ten_lop text, ngay date, tab text, kq text, ly_do text)
 - `fn_ta_xoa_don_gia(p_id uuid, p_ly_do text)` → void
 - `fn_tai_lieu_facets()` → TABLE(loai text, mon text)
+- `fn_tai_lieu_tag(p_de uuid)` → jsonb
+- `fn_tai_lieu_tag_gan(p_de uuid, p_tag text, p_bat boolean)` → jsonb
 - `fn_task_bang()` → TABLE(id uuid, tieu_de text, mo_ta text, trang_thai text, han date, han_goc date, so_lan_gia_han integer, den_han boolean, qua_han boolean, nguoi_lam_id uuid, nguoi_lam_ten text, nguoi_giao_id uuid, nguoi_giao_ten text, tien_do_bao_cao numeric, ket_qua_pct numeric, nhan_xet text, cap_nhat_cuoi_at timestamp with time zone, created_at timestamp with time zone, dong_at timestamp with time zone)
 - `fn_task_bang_v2()` → TABLE(id uuid, tieu_de text, mo_ta text, trang_thai text, han date, han_goc date, so_lan_gia_han integer, den_han boolean, qua_han boolean, nguoi_lam_id uuid, nguoi_lam_ten text, nguoi_giao_id uuid, nguoi_giao_ten text, tien_do_bao_cao numeric, ket_qua_pct numeric, nhan_xet text, cap_nhat_cuoi_at timestamp with time zone, created_at timestamp with time zone, dong_at timestamp with time zone, xong_at timestamp with time zone, dung_han boolean, xin_gia_han jsonb)
 - `fn_task_bao_xong(p_task uuid, p_ghi_chu text DEFAULT NULL::text)` → void
@@ -15155,6 +15169,8 @@ WITH luot AS (
 | ta_luong_lop | ta_luong_lop_muc_check | `CHECK ((muc >= (0)::numeric))` |
 | tai_lieu_phan | tai_lieu_phan_lui_bac_check | `CHECK ((lui_bac = ANY (ARRAY[1, 2])))` |
 | tai_lieu_phan | tai_lieu_phan_van_ban_du_check | `CHECK (((loai_phan <> 'van_ban'::text) OR ((cha_id IS NOT NULL) AND (btrim(COALESCE(tieu_de, ''::text)) <> ''::text) AND (btrim(COALESCE(noi_dung, ''::text)) <> ''::text))))` |
+| tai_lieu_tag | tai_lieu_tag_mon_check | `CHECK ((mon <> ''::text))` |
+| tai_lieu_tag | tai_lieu_tag_tag_check | `CHECK ((tag = 'standard'::text))` |
 | task_phat_trien | task_phat_trien_check | `CHECK ((nguoi_giao_id <> nguoi_lam_id))` |
 | task_phat_trien | task_phat_trien_check1 | `CHECK (((trang_thai = 'da_duyet'::text) = (ket_qua_pct IS NOT NULL)))` |
 | task_phat_trien | task_phat_trien_ket_qua_pct_check | `CHECK (((ket_qua_pct >= (0)::numeric) AND (ket_qua_pct <= (100)::numeric)))` |

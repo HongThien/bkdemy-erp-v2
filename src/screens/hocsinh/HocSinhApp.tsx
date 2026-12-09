@@ -986,7 +986,7 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
         ...KIT_O.bai_tap_giao, onClick: () => setDirect('bai_tap_giao') }]
     : []
   const theCardOnThi: HomeCard[] = monChon
-    ? [{ id: 'on_thi_gk1', ten: 'Ôn thi giữa kì I', nhom: 'hoc' as const, sub: 'Đề cương · Đề thi các trường', subMau: 'xam' as const,
+    ? [{ id: 'on_thi_gk1', ten: 'Ôn thi học kì I', nhom: 'hoc' as const, sub: 'Đề cương · Đề thi các trường', subMau: 'xam' as const,
         ill: 'orange_documents', emoji: '📝', icon: '📝', doodle: 'Ôn kĩ, thi vững!', tone: 'orange' as const,
         onClick: () => setDirect('on_thi') }]
     : []
