@@ -12,7 +12,7 @@
 > Spec này chỉ mô tả **QUY TRÌNH + CÔNG CỤ + DỮ LIỆU**: bước nào · lệnh nào · ghi bảng nào · ai duyệt · tệp trung gian ở đâu — và trỏ đúng mục luật khi cần.
 >
 > **Mục lục.** Phần I (nháp lượt 1): §0 Đích · §1 Một câu gồm gì · §2 Vào kho · §3 MCQ · §4 Điền ô · §5 Clone (mở rộng lượt 2) · §6 Báo sai · §7 Bảng & hàm · §8 Chờ Thùy · §9 Lịch sử.
-> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)** · **§17 Tag ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình + ⇄ Chuyển kho 3 kho (Thùy 05/12 — luật chốt; T1–T3 đã build 05–06/12, T4–T5 chưa)** · **§18 Duyệt câu vào kho BẰNG TAY ngay trong Kho đề thi (Thùy 08/12 — luật chốt; D0–D2 đã build 08/12 cho câu Đại + Hình giải tích, D3–D5 chưa)** · **⭐ luồng nhập chính 08/12: tài liệu vào → giải → ghi CHỜ DUYỆT → máy đề xuất dạng → người duyệt mới vào kho (§2, §10.1, §11, §18.1)**.
+> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§19 Đề ⭐ Standard — đề ưu tiên dùng ở Kho đề thi, Claude chỉ đề xuất dạng cho đề ⭐ (Thùy 09/12)** · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)** · **§17 Tag ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình + ⇄ Chuyển kho 3 kho (Thùy 05/12 — luật chốt; T1–T3 đã build 05–06/12, T4–T5 chưa)** · **§18 Duyệt câu vào kho BẰNG TAY ngay trong Kho đề thi (Thùy 08/12 — luật chốt; D0–D2 đã build 08/12 cho câu Đại + Hình giải tích, D3–D5 chưa)** · **⭐ luồng nhập chính 08/12: tài liệu vào → giải → ghi CHỜ DUYỆT → máy đề xuất dạng → người duyệt mới vào kho (§2, §10.1, §11, §18.1)**.
 > (Giữ số mục lượt 1 vì §8 và chỗ khác đã trỏ theo số.)
 >
 > **Lượt 2 đã sửa ở Phần I:** tiêu đề · khối "Không thuộc" (nhập kho chuyển vào spec này, luật vẫn ở `spec-giai-bai`) · §5 thêm §5.0 ba đường clone + hợp nhất `spec-clone-ai` · §7 thêm dòng nhập kho / đề thi / hiển thị / hình, bỏ `clone-batch-lap.mjs` (không tồn tại) · §8 thêm L14–L22, Q8–Q13 · §9 thêm dòng quyết định của phần mới.
@@ -946,3 +946,61 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 - **Hàm:** đọc `fn_de_thi_duyet_hinh(p_de, p_ma_cau)` · ghi `fn_de_thi_duyet_hinh_vao_kho(p_de, p_ma_cau, p_loai 'hoc' | 'luyen', p_dich_id, p_dich, p_vai)` — gọi lại lõi đã có, không chép công thức. Index mới `hinh_hoc_cau_lop_nguon_idx`. Client: `duyetHinhCuaDe` / `duyetHinhVaoKho` (`src/lib/dethi.ts`), `BangDuyetHinh` (`DuyetVaoKho.tsx`).
 - **Đã kiểm:** `node scripts/_test_duyet_hinh_man_de.mjs [--khoi 8]` (chạy thử trong giao dịch rồi huỷ, quyền trưởng khối thật) — 25 đạt: đọc · 10 ca từ chối · Hình học → Bài tập → Test → Bài tập → Trên lớp (bấm hai lần, một bản chép) · Hình luyện chép bài mới / dùng lại bản luyện 4 ý / → Test / bài bị bỏ qua · người không phải trưởng khối · chưa đăng nhập. **Chưa nhìn tận mắt trên app** (cần phiên đăng nhập thật).
 - **Chưa làm:** đề xuất bài học / mô hình của Claude cho câu Hình lúc nhập (D4 — hiện chỉ dùng lại cột `dang_ai_de_xuat` có sẵn, phần lớn là bài "chưa phân dạng") · tách ý tự động khi chép sang Hình–Luyện ngay lúc duyệt · nhãn lọc động (§14) trên bảng duyệt · khối 6 và khối 11 chưa có mô hình luyện nào (đo 08/12: mô hình luyện K7 12 · K8 11 · K9 5).
+
+## 19. Đề ⭐ Standard — đề ưu tiên dùng ở Kho đề thi (Thùy chốt 09/12/2026 — ĐÃ BUILD 09/12)
+
+> Thùy 09/12: "Trong kho có rất nhiều đề, nhưng t chỉ muốn sử dụng và thao tác trên 1 số đề. Cần tính năng highlight / standard để biết được đề nào được ưu tiên sử dụng. Cụ thể là t muốn Claude phân dạng đề xuất cho các đề thi theo spec mới, nhưng quá nhiều đề và t chỉ sử dụng 1 số thôi."
+> Mockup: `mockups/kho-de-thi-de-standard.html`. Số lúc làm (09/12, môn Toán): 2.059 đề thi + 197 đề cương, 1.663 đề còn chờ duyệt.
+
+### 19.1 Luật
+
+- **⭐ Standard là dấu của ĐỀ** (đề thi và đề cương ở Kho đề thi) — khác ⭐ Standard của CÂU (§18.3, bảng `kho_cau_tag`). Gắn ⭐ cho đề KHÔNG gắn ⭐ cho câu trong đề, và ngược lại.
+- **Nghĩa:** đề được ưu tiên dùng. Hệ quả duy nhất về vận hành: **Claude chỉ chạy đề xuất dạng (§18.2, `spec-giai-bai.md` §A3 + §C6) cho câu của đề ⭐.** Đề không ⭐ giữ nguyên trong kho, vẫn mở, vẫn duyệt tay được như thường — chỉ là máy không tốn công đề xuất cho nó.
+- **Ai gắn / gỡ:** trưởng khối đúng (môn × khối) của đề trở lên (cùng cổng với duyệt câu vào kho). Người khác thấy dấu, không bấm được.
+- **Gắn / gỡ không đụng gì khác:** không đổi trạng thái đề, không duyệt câu, không gán dạng. Gỡ ⭐ không xoá đề xuất Claude đã ghi.
+- **Gắn ⭐ không tự chạy máy.** Lượt đề xuất dạng chỉ chạy khi Thùy ra lệnh và nêu phạm vi (khối nào) — §19.4.
+- **Không ghi lịch sử gắn / gỡ** (giống ⭐ của câu): dòng dấu chỉ giữ người gắn + lúc gắn; gỡ là xoá dòng.
+
+### 19.2 Trên màn
+
+- **Danh sách Kho đề thi:** cột ⭐ đầu mỗi dòng (bấm gắn / gỡ, không mở đề) · đề ⭐ nền vàng nhạt, **nằm trên đầu** danh sách của tab đang xem, có vạch ngăn với phần còn lại · nút lọc **"⭐ Chỉ đề Standard"** kèm số đề ⭐ của tab · đề ⭐ còn câu chờ máy hiện nhãn **"n câu chờ Claude đề xuất dạng"**; máy đã đề xuất hết mà còn câu chưa có dạng ⇒ "Claude đã đề xuất · chờ duyệt".
+- **Bấm ⭐ ở danh sách: dòng đổi tại chỗ** (không nhảy, không tải lại — CLAUDE.md §2 "sau mutation không reload"); lần mở sau đề nằm trên đầu. *(Khác mockup: mockup cho dòng nhảy lên đầu ngay.)*
+- **Màn đề:** nút **"⭐ Đề Standard" / "☆ Đề Standard"** cạnh nhãn Môn · Khối; rê chuột thấy ai gắn, lúc nào.
+- Lọc ⭐ nhớ theo máy như các lựa chọn khác của màn (`NHO.chiSao`).
+
+### 19.3 Dữ liệu + hàm (mig `202612091536` + `202612091543`)
+
+- **Bảng `tai_lieu_tag (tai_lieu_id → tai_lieu, tag CHECK 'standard', mon, boi, at)`**, khoá chính `(tai_lieu_id, tag)`. Có dòng = có dấu. RLS: nhân sự đọc; không ai ghi thẳng — chỉ qua hàm. Thêm loại dấu mới ⇒ migration nới CHECK.
+- **`fn_tai_lieu_tag(p_de)`** → `{standard, boi_ten, at, duoc_gan}` · **`fn_tai_lieu_tag_gan(p_de, p_tag, p_bat)`** — cổng trưởng khối đúng khối, chỉ nhận đề thi, trả lại trạng thái vừa ghi để màn vá tại chỗ.
+- **`fn_de_thi_ds(..., p_standard default false)`** trả thêm `sao · ghim · so_cho_de_xuat`; **`fn_de_thi_dem(..., p_standard default false)`** trả thêm khoá `sao` (số đề ⭐ theo tab). Tham số mới có mặc định ⇒ bản app cũ còn mở vẫn chạy.
+- **Ghim trên đầu + phân trang theo ngày nhập:** tối đa **50 đề ⭐ mới nhất** của bộ lọc được ghim ở trang đầu và bị loại khỏi dòng chảy thường; đề ⭐ thứ 51 trở đi nằm ở vị trí ngày nhập của nó (bật lọc ⭐ thì thấy đủ). Màn tính "hết trang" theo số dòng KHÔNG ghim.
+- **`so_cho_de_xuat`** (khoá mới của `fn_de_thi_thieu`): câu thuộc kho đã có bản đồ mới (Đại · Hình giải tích), chưa có dạng / chủ đề, **chưa có dòng đề xuất** (`<kho>_bdm_de_xuat`; câu Đúng/Sai: `bdm_ds_de_xuat`) **và chưa nằm ở `<kho>_bdm_cau_thieu_dang`** (máy đã xem mà để trống — câu đó chờ NGƯỜI, không chờ máy). Câu Hình không tính (chưa có đề xuất máy — §18.4 D4).
+
+### 19.4 Lượt Claude đề xuất dạng cho đề ⭐ (dây chuyền — chỉ chạy khi Thùy ra lệnh)
+
+Dùng lại dây chuyền sổ phân dạng hai bước (`spec-giai-bai.md` Phần C, `kho-rules/dai/so-phan-dang/`), đổi hai đầu:
+
+1. **Xuất:** `node scripts/kho/so-phan-dang/xuat-de-thi.mjs <khối> <thư mục lô> --standard` — chỉ câu Đại của đề ⭐ khối đó còn "chờ Claude đề xuất" (đúng định nghĩa `so_cho_de_xuat`), mọi năm học; câu Đúng/Sai ra thư mục `ds/` riêng (chỉ chạy bước 1 — đề xuất chủ đề). In danh sách đề ⭐ và số câu từng đề.
+2. **Bước 1 → bước 2** như cũ. Brief bước 2 (sửa 09/12): kết quả chỉ là đề xuất; phân vân đúng hai dạng ⇒ ghi `dang_bai_id_2` + `ly_do_2`; `buoc2-gop.mjs` giữ ứng viên thứ hai.
+3. **Nạp:** `node scripts/kho/so-phan-dang/nap-de-xuat.mjs <ket_qua.json> [--ds <b1-ket_qua.json của lô Đúng/Sai>] [--ghi]` — chắc một dạng → `dai_bdm_de_xuat` mức `cao` · phân vân → mức `vua` + ứng viên thứ hai · để trống → `dai_bdm_cau_thieu_dang` · Đúng/Sai → `bdm_ds_de_xuat`. **Không bao giờ ghi `dai_bdm_gan_cau` / `dai_bdm_kho_ds`, không đụng `da_duyet`**; không đè câu đã có dạng / đã có đề xuất; mặc định chạy thử rồi huỷ; từ chối `--ghi` trong 17–22 giờ.
+4. **KHÔNG dùng `bdm-b3-ghi-de-xuat.mjs` / `bdm-b3-nap-de-xuat.mjs` cho lượt này** — cặp đó là luồng cũ (mức cao gán thẳng vào kho), trái luật 08/12.
+
+**Chưa phủ:** câu Hình giải tích (`xuat-de-thi.mjs` chỉ xuất kho Đại) · câu Hình (chưa có đề xuất máy) · môn khác Toán.
+
+### 19.5 Phiếu 10 câu (`spec-kien-truc.md` §9) — tóm tắt
+
+Nhãn môn: có (`mon` chép từ đề). · Mã gốc: `tai_lieu.id`, dấu bám id. · Bảng mới thuộc khuôn tài liệu, một bảng chung, không tách theo nhánh. · RLS + policy `(select …)` ngay trong migration; hàm ghi `security definer` có cổng ở đầu thân; `anon` không có quyền. · Một màn một lượt gọi: danh sách vẫn 1 lượt `fn_de_thi_ds` + 1 lượt `fn_de_thi_dem`; màn đề thêm 1 lượt `fn_tai_lieu_tag`. · Không polling, không cron, không bảng tính sẵn mới. · Mutation vá tại chỗ. · Khoá ngoại nằm trong khoá chính (có index).
+
+### 19.6 Đã kiểm
+
+- `node scripts/_test_de_thi_tag_standard.mjs [--khoi 8]` (chạy trong giao dịch rồi huỷ, quyền trưởng khối thật): 19 đạt — gắn / gỡ, 5 ca từ chối, ghim trên đầu, trang 2 không lặp đề ghim, lọc ⭐, đếm theo tab, `so_cho_de_xuat` khớp đếm độc lập. Trước khi áp: thêm 4 mục so cũ – mới (12 lượt danh sách, 220 dòng lệch 0, 3.660 → 3.562 ms; đếm; thiếu của 12 đề) = 23 đạt.
+- Mig `202612091543`: 24 đề so cũ – mới, các khoá cũ lệch 0; `so_cho_de_xuat` giảm ở 10 đề có câu nằm ở bảng thiếu dạng.
+- Trên app (tài khoản admin, máy dev): gắn ⭐ ở danh sách → dòng đổi tại chỗ, nhãn "4 câu chờ Claude đề xuất dạng", số ở nút lọc 0 → 1; bật lọc → còn đúng 1 đề; mở đề → nút "⭐ Đề Standard" ghi người gắn; gỡ ở màn đề → về ☆. Bảng `tai_lieu_tag` về 0 dòng sau khi thử.
+- `xuat-de-thi.mjs` không có `--standard`: đầu ra giống hệt bản trước khi sửa (K5, 33 câu). `nap-de-xuat.mjs` chạy thử 5 câu mẫu + 1 câu Đúng/Sai: đúng ba ca, bỏ qua câu đã có dạng và mã dạng không có trong bản đồ, 0 dòng gán.
+
+### 19.7 Chưa làm
+
+- Lượt đề xuất dạng đầu tiên cho đề ⭐ (chờ Thùy gắn ⭐ + ra lệnh theo khối).
+- Xuất câu Hình giải tích của đề ⭐; đề xuất máy cho câu Hình (§18.4 D4).
+- Gắn ⭐ hàng loạt (chọn nhiều đề một lần) — chưa có yêu cầu.
+- §18.4 D5 ("n / tổng câu đã vào kho" trên danh sách) vẫn chưa làm; §19 không thay D5.

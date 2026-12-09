@@ -180,7 +180,7 @@ export async function deThiCau(deId: string): Promise<DeThiCau[]> {
   return ((data ?? []) as DeThiCau[]).map((c) => ({ ...c, diem: Number(c.diem) }))
 }
 export type LoiDeThi = 'cau_da_xoa' | 'dang_cho' | 'thieu_dap_an' | 'thieu_phuong_an' | 'tln_chua_mcq' | 'thieu_menh_de' | 'md_thieu_dap_an' | 'md_dang_cho' | 'chua_chu_de' | 'tu_luan_chi_in'
-export type DeThiThieu = { tong: number; so_chan: number; so_canh: number; so_chua_dang: number; cau: { stt: number; ma_cau: string; kho: Kho; loai_cau: string | null; phan: string; loi: LoiDeThi[]; chan: boolean }[] }
+export type DeThiThieu = { tong: number; so_chan: number; so_canh: number; so_chua_dang: number; so_cho_de_xuat: number; cau: { stt: number; ma_cau: string; kho: Kho; loai_cau: string | null; phan: string; loi: LoiDeThi[]; chan: boolean }[] }
 export async function deThiThieu(deId: string): Promise<DeThiThieu> {
   const { data, error } = await supabase.rpc('fn_de_thi_thieu', { p_de: deId })
   if (error) throw error
@@ -284,6 +284,9 @@ export type DeThiDong = {
   nguon: string | null; nam: number | null; co_de_goc: boolean
   so_cau: number; so_chan: number; so_chua_dang: number; so_canh_bao_nhap: number; so_luot: number; luot_gan_nhat: string | null
   ky: KyDe; nam_hoc: number | null
+  // ⭐ Standard trên đề (Thùy 09/12, spec-kho-cau-hoi §19): sao = đề có dấu · ghim = dòng được ghim đầu trang đầu ·
+  // so_cho_de_xuat = câu Đại / Hình giải tích chưa có dạng VÀ chưa có đề xuất của Claude (đếm ở fn_de_thi_thieu)
+  sao: boolean; ghim: boolean; so_cho_de_xuat: number
 }
 // Lọc năm học: '2025' (= 2025–2026) | 'chua_ro' | null = mọi năm (Thùy 20/10, mig 202610201833)
 export type LocNamHoc = string | null
@@ -293,15 +296,30 @@ export async function namHocKhoDeThi(mon: string): Promise<{ nam: number[]; co_c
   if (error) throw error
   return data as { nam: number[]; co_chua_ro: boolean }
 }
-export async function demKhoDeThi(mon: string, khoi: string | null, ky: KyDe | null, namHoc: LocNamHoc): Promise<Record<TabKhoDe, number>> {
-  const { data, error } = await supabase.rpc('fn_de_thi_dem', { p_mon: mon, p_khoi: khoi, p_ky: ky, p_nam_hoc: namHoc })
+export type DemKhoDe = Record<TabKhoDe, number> & { sao: Record<TabKhoDe, number> }   // sao = số đề ⭐ của từng tab (luôn có)
+export async function demKhoDeThi(mon: string, khoi: string | null, ky: KyDe | null, namHoc: LocNamHoc, chiSao = false): Promise<DemKhoDe> {
+  const { data, error } = await supabase.rpc('fn_de_thi_dem', { p_mon: mon, p_khoi: khoi, p_ky: ky, p_nam_hoc: namHoc, p_standard: chiSao })
   if (error) throw error
-  return data as Record<TabKhoDe, number>
+  return data as DemKhoDe
 }
-export async function listKhoDeThi(mon: string, khoi: string | null, tab: TabKhoDe, tim: string, ky: KyDe | null, namHoc: LocNamHoc, truoc?: string | null): Promise<DeThiDong[]> {
-  const { data, error } = await supabase.rpc('fn_de_thi_ds', { p_mon: mon, p_khoi: khoi, p_tab: tab, p_tim: tim || null, p_gioi_han: 25, p_truoc: truoc ?? null, p_ky: ky, p_nam_hoc: namHoc })
+/** Trang đầu (truoc rỗng): đề ⭐ ghim trên cùng (ghim = true) rồi 25 dòng thường; trang sau chỉ dòng thường. chiSao ⇒ chỉ đề ⭐, không ghim. */
+export async function listKhoDeThi(mon: string, khoi: string | null, tab: TabKhoDe, tim: string, ky: KyDe | null, namHoc: LocNamHoc, truoc?: string | null, chiSao = false): Promise<DeThiDong[]> {
+  const { data, error } = await supabase.rpc('fn_de_thi_ds', { p_mon: mon, p_khoi: khoi, p_tab: tab, p_tim: tim || null, p_gioi_han: 25, p_truoc: truoc ?? null, p_ky: ky, p_nam_hoc: namHoc, p_standard: chiSao })
   if (error) throw error
   return (data ?? []) as DeThiDong[]
+}
+// Dấu ⭐ Standard của MỘT đề (mig 202612091536). duoc_gan = người xem là trưởng khối đúng (môn × khối của đề) trở lên.
+export type TagDe = { standard: boolean; boi_ten: string | null; at: string | null; duoc_gan: boolean }
+export async function tagCuaDe(deId: string): Promise<TagDe | null> {
+  const { data, error } = await supabase.rpc('fn_tai_lieu_tag', { p_de: deId })
+  if (error) throw error
+  return data as TagDe | null
+}
+/** Gắn / gỡ ⭐ Standard cho một đề; trả trạng thái MỚI của đúng đề đó (vá tại chỗ). */
+export async function ganTagDe(deId: string, bat: boolean): Promise<TagDe> {
+  const { data, error } = await supabase.rpc('fn_tai_lieu_tag_gan', { p_de: deId, p_tag: 'standard', p_bat: bat })
+  if (error) throw error
+  return data as TagDe
 }
 
 // ═══════════ DẠNG THEO BẢN ĐỒ MỚI (Thùy 20/10, mig 202610201623) ═══════════

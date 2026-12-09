@@ -1,7 +1,7 @@
 // SỔ PHÂN DẠNG — GỘP bước 2 + đo mẫu + so lượt cũ. Không đụng DB.
 //   node scripts/kho/so-phan-dang/buoc2-gop.mjs <khoi> <thư mục lượt> <mẫu.json> [ket_qua lượt cũ]
 // Đọc <lượt>/b1-ket_qua.json + <lượt>/<NCD>/lo-NN(.out).json (lai-NN.out.json ghi đè — lượt xếp lại).
-// Ghi <lượt>/ket_qua.json (đủ mọi câu, khuôn bdm-b3-ghi-de-xuat / nap-de-xuat) · mau_kiem_dap_an.json · lech-mau.json · tra-ve.json.
+// Ghi <lượt>/ket_qua.json (đủ mọi câu; ghi DB bằng so-phan-dang/nap-de-xuat.mjs — chỉ ĐỀ XUẤT, Thùy 08/12) · mau_kiem_dap_an.json · lech-mau.json · tra-ve.json.
 import fs from 'node:fs'
 import path from 'node:path'
 const [khoi, luot, fMau, fCu] = process.argv.slice(2)
@@ -29,7 +29,10 @@ const tepAll = fs.readdirSync(luot).filter((x) => /^NCD\d+$/.test(x)).flatMap((c
       let id = r.dang_bai_id ?? null, chac = id ? r.chac : null
       if (id && maCua[id] !== cd) { loi.push(`${cd}/${f}: ${v.ma_cau} mã ${id} không thuộc sổ ${cd} ⇒ trống`); id = null; chac = null }
       if (id && !['cao', 'vua'].includes(chac)) chac = 'vua'
-      ra.set(v.ma_cau, { ma_cau: v.ma_cau, dang_bai_id: id, chac, ly_do: r.ly_do ?? '', cd })
+      // ứng viên thứ hai (spec-giai-bai §A3, Thùy 08/12): chỉ khi mức vừa, mã có trong sổ của chủ đề này và khác ứng viên thứ nhất
+      const id2 = id && chac === 'vua' && r.dang_bai_id_2 && r.dang_bai_id_2 !== id && maCua[r.dang_bai_id_2] === cd ? r.dang_bai_id_2 : null
+      if (r.dang_bai_id_2 && !id2) loi.push(`${cd}/${f}: ${v.ma_cau} bỏ ứng viên thứ hai ${r.dang_bai_id_2} (không hợp lệ / không phải mức vừa)`)
+      ra.set(v.ma_cau, { ma_cau: v.ma_cau, dang_bai_id: id, chac, ly_do: r.ly_do ?? '', cd, ...(id2 ? { dang_bai_id_2: id2, ly_do_2: r.ly_do_2 ?? '' } : {}) })
     }
   }
 }
