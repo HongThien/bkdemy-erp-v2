@@ -729,6 +729,7 @@ function CayTrai({ nd, ten, nhan, onJump }: { nd: NoiDung; ten: string; nhan: st
 
 // ⭐ Thùy 28/10: Copy 1 buổi từ giáo trình LỚP KHÁC (cùng khối + môn + nhánh) sang giáo trình đang mở.
 // Flow: chọn lớp → chọn giáo trình của lớp đó → chọn 1 buổi → "📥 Copy vào cuối". Chép ĐỘC LẬP (câu + cấu hình).
+// 09/12: BTVN lấy đủ 3 phần — ô luyện lại của buổi nguồn gắn theo NHÓM vào 2 buổi trước của giáo trình đích (mig 202612091531, spec-builder §3.2).
 // 16/11: dùng chung cho builder giáo trình Hình (ChuyenDeHinhBuilder) — cùng khuôn buổi → phần → câu/bài, cùng hàm fn_tl_bdm_copy_buoi.
 //   tlLopId bỏ trống ⇒ tự lấy lớp của giáo trình đang mở từ chính danh sách giáo trình (không thêm lượt gọi).
 export function CopyBuoiModal({ tlId, tlLopId, khoi, mon, nhanh, moTa, onClose, onDone }: {
@@ -804,7 +805,8 @@ export function CopyBuoiModal({ tlId, tlLopId, khoi, mon, nhanh, moTa, onClose, 
         </Field>
       )}
       {err && <p className="mb-2 text-xs text-rose-600">{err}</p>}
-      <div className="mb-3 text-[11px] text-slate-400">Chép <b>ĐỘC LẬP</b>: {moTa ?? 'toàn bộ nhóm/dạng bài/BTVN/câu + cấu hình in của câu'}. Sau khi copy, 2 lớp sửa riêng không ảnh hưởng nhau.</div>
+      <div className="mb-3 text-[11px] text-slate-400">Chép <b>ĐỘC LẬP</b>: {moTa ?? 'toàn bộ nhóm/dạng bài/BTVN/câu + cấu hình in của câu'}. Sau khi copy, 2 lớp sửa riêng không ảnh hưởng nhau.
+        {!moTa && <> <b>BTVN lấy đủ 3 phần</b>: câu luyện lại buổi trước · buổi trước nữa của lớp nguồn được chép vào ô của nhóm đó ở 2 buổi trước của giáo trình này; nhóm nào 2 buổi trước của lớp này không học thì ô để trống (bấm Gợi ý ở chế độ 📝 BTVN).</>}</div>
       <div className="flex justify-end gap-2">
         <button onClick={onClose} className="rounded-md px-3 py-1.5 text-sm text-slate-500 hover:bg-slate-100">Huỷ</button>
         <button onClick={copy} disabled={!buoiId || busy} className="rounded-md bg-violet-600 px-4 py-1.5 text-sm font-medium text-white shadow-sm hover:bg-violet-500 disabled:opacity-40">{busy ? 'Đang copy…' : '📥 Copy vào cuối'}</button>

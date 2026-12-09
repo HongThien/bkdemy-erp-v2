@@ -401,7 +401,7 @@ TỰ LUYỆN TRÊN APP · KHÔNG BẮT BUỘC
 - **Gán lớp chỉ CHÉP** đúng 3 phần đã soạn (màn BTVN + Ôn tập: GV soát, ✕ bỏ câu nếu cần, có thể tick thêm ôn tập nhóm cũ hơn như trước). Không tự chia.
   Giáo trình chưa soạn phần luyện lại ⇒ phiếu như cũ (chỉ bài của buổi).
 - Đổi thứ tự / xoá buổi / bỏ nhóm làm phần luyện lại không còn khớp ⇒ **không tự xoá**; builder nêu khối đỏ "không còn khớp buổi trước", GV bấm bỏ.
-  Copy buổi sang giáo trình khác không chép phần luyện lại.
+  **Lấy buổi từ lớp khác chép đủ 3 phần (Thùy 09/12, mig `202612091531` — thay câu 13/11 "copy buổi không chép phần luyện lại"):** ô luyện lại của buổi nguồn gắn theo NHÓM vào 2 buổi trước của giáo trình đích; nhóm mà 2 buổi trước của đích không có ⇒ không chép; câu đã có ở đích ⇒ bỏ. Luật đầy đủ: `spec-builder.md` §3.2. Nhân bản giáo trình: chép ô khi buổi nó trỏ tới cũng được chép (06/12).
 - Được: mỗi nhóm ET + 3 lần BTVN = 4 lần đo trong ~1,5 tuần · luyện giãn cách · em vắng buổi 9 vẫn gặp bài buổi 9.
 - Chấm · nộp · thái độ · dòng "Bài về nhà" ở Việc của con: không đổi (vẫn một phiếu mỗi buổi, % tính trên cả phiếu). Mastery theo lần không đổi công thức.
 - **Mục tiêu tuần:** "nhóm của buổi" = kiến thức DẠY buổi đó (bỏ phần ôn / luyện lại trong phiếu); nhóm luyện lại trong phiếu của buổi thuộc cửa sổ
