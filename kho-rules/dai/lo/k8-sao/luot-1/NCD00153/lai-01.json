@@ -1,0 +1,9 @@
+[
+ {
+  "ma_cau": "T108000000244",
+  "loai": "tu_luan",
+  "de": "Khu vườn của nhà bác Trường có dạng hình vuông. Bác Trường muốn dành một mảnh đất có dạng hình chữ nhật ở góc khu vườn để trồng rau (như hình bên). Biết diện tích mảnh đất không trồng rau bằng $475$ ($m^2$).\na) Viết biểu thức biểu thị chiều dài, chiều rộng và diện tích mảnh đất trồng rau.\nb) Tính kích thước $x$ của khu vườn hình vuông.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích phần **không** trồng rau bằng diện tích cả khu vườn trừ diện tích mảnh trồng rau; khi trừ, hạng tử $x^2$ triệt tiêu nên chỉ còn một biểu thức bậc nhất theo $x$.\n\n**Bước 1.** Ý a: đọc hình, chiều dài và chiều rộng mảnh đất trồng rau bằng cạnh $x$ của vườn trừ đi phần $10$ m ở phía trên và phần $15$ m ở phía trái.\n\n**Bước 2.** Ý a: so sánh hai biểu thức vừa có để biết cạnh nào dài hơn (chiều dài), rồi nhân chiều dài với chiều rộng, thực hiện nhân đa thức với đa thức.\n\n**Bước 3.** Ý b: viết diện tích phần không trồng rau bằng diện tích khu vườn trừ diện tích mảnh trồng rau, bỏ ngoặc và thu gọn.\n\n**Bước 4.** Ý b: cho biểu thức vừa thu gọn bằng $475$ theo đề, rồi chuyển vế và chia để tìm $x$.\n\n**Chú ý:** khi lấy diện tích khu vườn trừ diện tích mảnh trồng rau, trước ngoặc là dấu trừ nên khi bỏ ngoặc phải đổi dấu mọi hạng tử bên trong; chiều dài là cạnh lớn hơn trong hai cạnh.\n\n**Phần 2. Trình bày**\n\na) Chiều dài mảnh đất trồng rau là $x-10$ (m).\n\nChiều rộng mảnh đất trồng rau là $x-15$ (m).\n\nDiện tích mảnh đất trồng rau là:\n\n$(x-10)(x-15)=x^2-15x-10x+150=x^2-25x+150$ ($m^2$)\n\nb) Diện tích khu vườn hình vuông là $x^2$ ($m^2$).\n\nDiện tích phần không trồng rau là:\n\n$x^2-(x^2-25x+150)=x^2-x^2+25x-150=25x-150$ ($m^2$)\n\nTheo đề, diện tích phần không trồng rau bằng $475$ ($m^2$) nên:\n\n$25x-150=475$\n\n$25x=475+150=625$\n\n$x=625:25=25$\n\nVậy khu vườn hình vuông có cạnh $x=25$ (m).",
+  "co_hinh": true
+ }
+]

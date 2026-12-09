@@ -1,0 +1,241 @@
+[
+ {
+  "ma_cau": "T1080000001060",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x}{x+3}$ và $B=\\dfrac{3x^2+9}{x^2-9}-\\dfrac{2x}{x-3}$ với $x\\neq3$, $x\\neq-3$.\na) Tính giá trị của biểu thức $A$ khi $x=12$.\nb) Rút gọn biểu thức $B$.\nc) Tìm các giá trị nguyên của $x$ để biểu thức $T=A-B$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý b cần phân tích mẫu $x^2-9$ để tìm mẫu chung, sau khi rút gọn thì $T$ chỉ còn một phân thức có tử là hằng số; ý c trở thành tìm ước của hằng số đó.\n\n**Bước 1.** Ý a: kiểm tra $x=12$ có thoả điều kiện $x\\neq3$, $x\\neq-3$ rồi thay vào $A$ và rút gọn phân số.\n\n**Bước 2.** Ý b: phân tích $x^2-9$ thành tích hai thừa số bằng hằng đẳng thức hiệu hai bình phương để thấy mẫu chung của hai phân thức.\n\n**Bước 3.** Quy đồng, trừ hai phân thức, thu gọn tử, nhận ra tử là một hằng đẳng thức rồi rút gọn thừa số chung ở tử và mẫu.\n\n**Bước 4.** Ý c: thay kết quả ý b vào $T=A-B$, trừ hai phân thức cùng mẫu để được phân thức có tử là một số cụ thể.\n\n**Bước 5.** Một phân thức có tử là số nguyên, $x$ nguyên, chỉ nhận giá trị nguyên khi mẫu là ước của tử; liệt kê các ước rồi tìm $x$ và đối chiếu điều kiện.\n\n**Phần 2. Trình bày**\n\na) Với $x=12$ (thoả mãn $x\\neq3$, $x\\neq-3$) ta có:\n\n$A=\\dfrac{12}{12+3}$\n\n$=\\dfrac{12}{15}$\n\n$=\\dfrac{4}{5}$\n\nVậy $A=\\dfrac{4}{5}$ khi $x=12$.\n\nb) Vì $x^2-9=(x-3)(x+3)$ nên:\n\n$B=\\dfrac{3x^2+9}{(x-3)(x+3)}-\\dfrac{2x}{x-3}$\n\n$=\\dfrac{3x^2+9}{(x-3)(x+3)}-\\dfrac{2x(x+3)}{(x-3)(x+3)}$\n\n$=\\dfrac{3x^2+9-2x(x+3)}{(x-3)(x+3)}$\n\n$=\\dfrac{3x^2+9-2x^2-6x}{(x-3)(x+3)}$\n\n$=\\dfrac{x^2-6x+9}{(x-3)(x+3)}$\n\n$=\\dfrac{(x-3)^2}{(x-3)(x+3)}$\n\n$=\\dfrac{x-3}{x+3}$\n\nVậy $B=\\dfrac{x-3}{x+3}$ với $x\\neq3$, $x\\neq-3$.\n\nc) $T=A-B=\\dfrac{x}{x+3}-\\dfrac{x-3}{x+3}$\n\n$=\\dfrac{x-(x-3)}{x+3}$\n\n$=\\dfrac{3}{x+3}$\n\nVì $x$ là số nguyên nên $x+3$ là số nguyên; $T$ là số nguyên khi $x+3$ là ước của $3$.\n\nCác ước nguyên của $3$ là $-3$; $-1$; $1$; $3$, nên:\n\n$x+3=-3$ thì $x=-6$\n\n$x+3=-1$ thì $x=-4$\n\n$x+3=1$ thì $x=-2$\n\n$x+3=3$ thì $x=0$\n\nCả bốn giá trị đều thoả mãn $x\\neq3$, $x\\neq-3$.\n\nVậy $x\\in\\{-6;-4;-2;0\\}$ thì $T$ nhận giá trị nguyên.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1080000001067",
+  "loai": "trac_nghiem",
+  "de": "Cho phân thức $\\dfrac{x+2}{x-3}$. Điều kiện của $x$ để phân thức xác định là:",
+  "lua_chon": [
+   "$x\\ne -2$",
+   "$x\\ne 0$",
+   "$x\\ne 3$",
+   "$x\\ne -2;\\ x\\ne 3$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân thức xác định khi mẫu thức khác $0$; tử thức không ảnh hưởng đến điều kiện xác định.\n\n**Bước 1.** Xác định mẫu thức của phân thức đã cho.\n\n**Bước 2.** Viết điều kiện mẫu thức khác $0$ và giải để tìm giá trị $x$ bị loại.\n\n**Bước 3.** Đối chiếu với các phương án, chú ý phương án nào có thêm điều kiện cho tử thức.\n\n**Chú ý:** giá trị làm tử thức bằng $0$ vẫn cho phân thức xác định (khi đó phân thức bằng $0$), nên không bị loại.\n\n**Phần 2. Trình bày**\n\nPhân thức $\\dfrac{x+2}{x-3}$ xác định khi $x-3\\ne 0$.\n\nChuyển vế: $x\\ne 3$.\n\nChọn C.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Phòng GD-ĐT Nam Từ Liêm, Hà Nội (Đề số 02)"
+ },
+ {
+  "ma_cau": "T1080000001068",
+  "loai": "trac_nghiem",
+  "de": "Cho đẳng thức $\\dfrac{x^2-9}{(x+3)(x-2)}=\\dfrac{P}{x-2}$. Kết quả của đa thức $P$ là:",
+  "lua_chon": [
+   "$x-3$",
+   "$x-9$",
+   "$3-x$",
+   "$x+3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn vế trái bằng cách phân tích tử thức thành nhân tử, rồi so hai vế có cùng mẫu $x-2$.\n\n**Bước 1.** Nhận ra tử thức $x^2-9$ có dạng hiệu hai bình phương nên phân tích được thành nhân tử.\n\n**Bước 2.** Chia cả tử và mẫu của vế trái cho nhân tử chung $x+3$.\n\n**Bước 3.** Hai vế đã có cùng mẫu $x-2$, so sánh hai tử thức để đọc ra $P$.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x^2-9}{(x+3)(x-2)}=\\dfrac{(x-3)(x+3)}{(x+3)(x-2)}=\\dfrac{x-3}{x-2}$\n\nDo đó $\\dfrac{x-3}{x-2}=\\dfrac{P}{x-2}$, suy ra $P=x-3$.\n\nChọn A.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Phòng GD-ĐT Nam Từ Liêm, Hà Nội (Đề số 02)"
+ },
+ {
+  "ma_cau": "T1080000001072",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính: $B=\\dfrac{4x+8}{6x-6} \\cdot \\dfrac{3x-3}{x+2}$.",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt nhân tử chung ở tử và mẫu của từng phân thức để thấy các nhân tử giống nhau, rồi nhân và rút gọn.\n\n**Bước 1.** Nêu điều kiện để các mẫu thức khác $0$.\n\n**Bước 2.** Phân tích tử và mẫu của mỗi phân thức bằng cách đặt nhân tử chung.\n\n**Bước 3.** Nhân hai phân thức (tử nhân tử, mẫu nhân mẫu), rồi gạch bỏ các nhân tử giống nhau ở tử và mẫu.\n\n**Bước 4.** Tính phần số còn lại để được giá trị của $B$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $6x-6\\ne 0$ và $x+2\\ne 0$, tức là $x\\ne 1$ và $x\\ne -2$.\n\n$B=\\dfrac{4x+8}{6x-6} \\cdot \\dfrac{3x-3}{x+2}$\n\n$=\\dfrac{4(x+2)}{6(x-1)} \\cdot \\dfrac{3(x-1)}{x+2}$\n\n$=\\dfrac{4(x+2) \\cdot 3(x-1)}{6(x-1)(x+2)}$\n\n$=\\dfrac{12}{6}$\n\n$=2$",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Phòng GD-ĐT Nam Từ Liêm, Hà Nội (Đề số 02)"
+ },
+ {
+  "ma_cau": "T1080000001073",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $P=\\dfrac{3}{y+1}$ và $Q=\\dfrac{y}{y-1}+\\dfrac{3-5y}{y^2-1}$ với $y\\ne 1;\\ y\\ne -1$.\n1) Tính giá trị của biểu thức $P$ khi $y=9$;\n2) Cho biểu thức $A=P+Q$. Chứng minh rằng $A=\\dfrac{y}{y+1}$;\n3) Tìm tất cả các giá trị nguyên của $y$ để biểu thức $A$ có giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý 2 là cộng ba phân thức nên phải quy đồng với mẫu chung $y^2-1=(y-1)(y+1)$; ý 3 tách $\\dfrac{y}{y+1}$ thành một số nguyên cộng một phân thức có tử là số, rồi dùng tính chất chia hết.\n\n**Bước 1.** Ý 1: thay $y=9$ vào $P$; $9$ thoả điều kiện $y\\ne \\pm 1$ nên được phép thay.\n\n**Bước 2.** Ý 2: phân tích mẫu $y^2-1$ thành tích, chọn mẫu chung rồi quy đồng từng phân thức về mẫu chung đó.\n\n**Bước 3.** Ý 2: cộng các tử, thu gọn tử thức, phân tích tử thành nhân tử rồi rút gọn nhân tử chung với mẫu để được biểu thức cần chứng minh.\n\n**Bước 4.** Ý 3: viết $y$ dưới dạng $(y+1)-1$ để tách $A$ thành một số nguyên trừ đi một phân thức có tử bằng $1$.\n\n**Bước 5.** Ý 3: để $A$ nguyên thì phân thức còn lại phải nguyên, tức $y+1$ phải là ước của tử; liệt kê các ước, tìm $y$ rồi đối chiếu điều kiện $y\\ne \\pm 1$.\n\n**Phần 2. Trình bày**\n\n1) Với $y=9$ (thoả mãn $y\\ne \\pm 1$) ta có:\n\n$P=\\dfrac{3}{9+1}=\\dfrac{3}{10}$\n\n2) Ta có $y^2-1=(y-1)(y+1)$ nên mẫu thức chung là $(y-1)(y+1)$.\n\n$A=P+Q=\\dfrac{3}{y+1}+\\dfrac{y}{y-1}+\\dfrac{3-5y}{(y-1)(y+1)}$\n\n$=\\dfrac{3(y-1)}{(y-1)(y+1)}+\\dfrac{y(y+1)}{(y-1)(y+1)}+\\dfrac{3-5y}{(y-1)(y+1)}$\n\n$=\\dfrac{3y-3+y^2+y+3-5y}{(y-1)(y+1)}$\n\n$=\\dfrac{y^2-y}{(y-1)(y+1)}$\n\n$=\\dfrac{y(y-1)}{(y-1)(y+1)}$\n\n$=\\dfrac{y}{y+1}$\n\nVậy $A=\\dfrac{y}{y+1}$.\n\n3) Ta có $A=\\dfrac{y}{y+1}=\\dfrac{(y+1)-1}{y+1}=1-\\dfrac{1}{y+1}$.\n\nVới $y$ nguyên, $A$ có giá trị nguyên khi $\\dfrac{1}{y+1}$ nguyên, tức là $y+1$ là ước nguyên của $1$.\n\nDo đó $y+1=1$ hoặc $y+1=-1$.\n\nVới $y+1=1$ thì $y=0$ (thoả điều kiện).\n\nVới $y+1=-1$ thì $y=-2$ (thoả điều kiện).\n\nVậy $y\\in\\{0;\\ -2\\}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Phòng GD-ĐT Nam Từ Liêm, Hà Nội (Đề số 02)"
+ },
+ {
+  "ma_cau": "T1080000001075",
+  "loai": "tu_luan",
+  "de": "Cho ba số thực $x, y, z\\ne 0$ và $x+y+z=0$. Tính giá trị của biểu thức: $T=\\dfrac{xy}{x^2+y^2-z^2}+\\dfrac{yz}{y^2+z^2-x^2}+\\dfrac{zx}{z^2+x^2-y^2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ $x+y+z=0$ biểu diễn một biến theo hai biến còn lại, bình phương lên thì mỗi mẫu thức biến thành $-2$ lần một tích hai biến, đúng bằng $-2$ lần tử thức của phân thức đó.\n\n**Bước 1.** Từ $x+y+z=0$ suy ra $z=-(x+y)$, rồi bình phương hai vế để có $z^2$ theo $x$, $y$.\n\n**Bước 2.** Thế $z^2$ vào mẫu thức thứ nhất $x^2+y^2-z^2$ và thu gọn để thấy mẫu liên hệ thế nào với tử $xy$.\n\n**Bước 3.** Làm tương tự cho hai mẫu còn lại bằng cách đổi vai trò các biến (từ $x+y+z=0$ cũng có $x=-(y+z)$ và $y=-(z+x)$).\n\n**Bước 4.** Vì $x,y,z\\ne 0$ nên các mẫu khác $0$, rút gọn từng phân thức rồi cộng ba kết quả.\n\n**Phần 2. Trình bày**\n\nVì $x+y+z=0$ nên $z=-(x+y)$, suy ra $z^2=(x+y)^2=x^2+2xy+y^2$.\n\nDo đó $x^2+y^2-z^2=x^2+y^2-x^2-2xy-y^2=-2xy$.\n\nChứng minh tương tự, từ $x=-(y+z)$ có $y^2+z^2-x^2=-2yz$, và từ $y=-(z+x)$ có $z^2+x^2-y^2=-2zx$.\n\nVì $x,y,z\\ne 0$ nên $-2xy\\ne 0$, $-2yz\\ne 0$, $-2zx\\ne 0$. Khi đó:\n\n$T=\\dfrac{xy}{-2xy}+\\dfrac{yz}{-2yz}+\\dfrac{zx}{-2zx}$\n\n$=-\\dfrac{1}{2}-\\dfrac{1}{2}-\\dfrac{1}{2}$\n\n$=-\\dfrac{3}{2}$\n\nVậy $T=-\\dfrac{3}{2}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Phòng GD-ĐT Nam Từ Liêm, Hà Nội (Đề số 02)"
+ },
+ {
+  "ma_cau": "T1080000001106",
+  "loai": "trac_nghiem",
+  "de": "Phân thức nghịch đảo của phân thức $\\dfrac{x}{x-1}$ là phân thức",
+  "lua_chon": [
+   "$\\dfrac{-x}{x-1}$",
+   "$\\dfrac{x}{1-x}$",
+   "$\\dfrac{x-1}{x}$",
+   "$\\dfrac{1-x}{x}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai phân thức nghịch đảo của nhau khi tích của chúng bằng $1$, nên phân thức nghịch đảo của $\\dfrac{A}{B}$ là $\\dfrac{B}{A}$.\n\n**Bước 1.** Nhắc lại: hai phân thức có tích bằng $1$ thì là nghịch đảo của nhau, và đảo tử với mẫu của một phân thức (khác $0$) ta được phân thức nghịch đảo.\n\n**Bước 2.** Xác định tử và mẫu của phân thức đã cho rồi đổi chỗ hai biểu thức đó cho nhau.\n\n**Bước 3.** So kết quả với bốn phương án, chú ý dấu của tử và mẫu.\n\n**Chú ý:** phân thức đối của $\\dfrac{x}{x-1}$ mới có thêm dấu trừ; nghịch đảo chỉ đổi chỗ tử và mẫu, không đổi dấu.\n\n**Phần 2. Trình bày**\n\nPhân thức nghịch đảo của $\\dfrac{x}{x-1}$ là $\\dfrac{x-1}{x}$, vì $\\dfrac{x}{x-1} \\cdot \\dfrac{x-1}{x}=1$.\n\nChọn C.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Sĩ Liên, phường Cửa Nam, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001107",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{(2-x)^2}{x^2-4}$ với $x\\ne 2$; $x\\ne -2$, sau khi rút gọn có kết quả là:",
+  "lua_chon": [
+   "$x+2$",
+   "$x-2$",
+   "$\\dfrac{x-2}{x+2}$",
+   "$\\dfrac{-(x-2)}{x+2}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết cả tử và mẫu thành tích rồi chia cả hai cho nhân tử chung; hai nhân tử $2-x$ và $x-2$ đối nhau nên bình phương của chúng bằng nhau.\n\n**Bước 1.** Phân tích mẫu $x^2-4$ thành tích hai thừa số bằng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 2.** Đổi tử về dạng $(x-2)^2$, vì bình phương của hai số đối nhau thì bằng nhau.\n\n**Bước 3.** Chia cả tử và mẫu cho nhân tử chung $x-2$ (khác $0$ vì $x\\ne 2$) rồi đối chiếu với các phương án.\n\n**Chú ý:** rút gọn xong vẫn còn phân thức, không được gạch tiếp $x$ ở tử với $x$ ở mẫu vì chúng là hạng tử chứ không phải nhân tử.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{(2-x)^2}{x^2-4}=\\dfrac{(x-2)^2}{(x-2)(x+2)}$\n\n$=\\dfrac{x-2}{x+2}$\n\nChọn C.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Sĩ Liên, phường Cửa Nam, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001108",
+  "loai": "trac_nghiem",
+  "de": "Phép tính $\\dfrac{4}{3x(x-y)} : \\dfrac{4}{x-y}$ với $x\\ne 0$; $y\\ne 0$; $x-y\\ne 0$ có kết quả là:",
+  "lua_chon": [
+   "$\\dfrac{1}{x}$",
+   "$\\dfrac{1}{3x}$",
+   "$3x$",
+   "$\\dfrac{3}{x}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia cho một phân thức bằng nhân với phân thức nghịch đảo của nó, rồi rút gọn các nhân tử chung.\n\n**Bước 1.** Đổi phép chia thành phép nhân với phân thức nghịch đảo của $\\dfrac{4}{x-y}$.\n\n**Bước 2.** Nhân hai phân thức: nhân tử với tử, mẫu với mẫu, giữ nguyên dạng tích để dễ thấy nhân tử chung.\n\n**Bước 3.** Rút gọn các nhân tử chung (số $4$ và nhân tử $x-y$ khác $0$) rồi so với các phương án.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{4}{3x(x-y)} : \\dfrac{4}{x-y}=\\dfrac{4}{3x(x-y)} \\cdot \\dfrac{x-y}{4}$\n\n$=\\dfrac{4(x-y)}{3x(x-y) \\cdot 4}$\n\n$=\\dfrac{1}{3x}$\n\nChọn B.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Sĩ Liên, phường Cửa Nam, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001109",
+  "loai": "trac_nghiem",
+  "de": "Một đoàn tàu chở khách đi một quãng đường $200$ km, trong đó có $80$ km đường qua thành phố và $120$ km đường qua vùng rừng núi. Biết tốc độ tàu khi chạy qua thành phố kém $40$ km/h so với tốc độ tàu khi chạy qua vùng rừng núi. Gọi $x$ (km/h) là tốc độ tàu chạy qua vùng rừng núi ($x>40$). Khi đó, thời gian tàu chạy qua vùng thành phố là:",
+  "lua_chon": [
+   "$\\dfrac{200}{x}$ (giờ)",
+   "$\\dfrac{80}{x}$ (giờ)",
+   "$\\dfrac{120}{x-40}$ (giờ)",
+   "$\\dfrac{80}{x-40}$ (giờ)"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng quãng đường chia cho tốc độ, và phải dùng đúng tốc độ của đoạn đường qua thành phố chứ không phải tốc độ của đoạn rừng núi.\n\n**Bước 1.** Xác định đoạn đường cần tính thời gian: đoạn qua thành phố, dài bao nhiêu kilômét.\n\n**Bước 2.** Biểu thị tốc độ tàu qua thành phố theo $x$ từ câu \"kém $40$ km/h so với tốc độ qua vùng rừng núi\".\n\n**Bước 3.** Lập phân thức thời gian bằng quãng đường chia cho tốc độ vừa biểu thị, rồi đối chiếu với các phương án.\n\n**Chú ý:** điều kiện $x>40$ để tốc độ qua thành phố dương, mẫu khác $0$.\n\n**Phần 2. Trình bày**\n\nTốc độ tàu chạy qua thành phố là $x-40$ (km/h).\n\nThời gian tàu chạy qua thành phố là $\\dfrac{80}{x-40}$ (giờ).\n\nChọn D.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Sĩ Liên, phường Cửa Nam, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001110",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{x^2-3x}{x^2-9}$ là:",
+  "lua_chon": [
+   "$x^2-3x\\ne 0$",
+   "$x+3\\ne 0$",
+   "$x\\ne 0$; $x\\ne 3$",
+   "$x^2-9\\ne 0$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** điều kiện xác định của một phân thức là điều kiện để mẫu thức khác $0$; tử thức không ảnh hưởng.\n\n**Bước 1.** Nhắc lại: phân thức $\\dfrac{A}{B}$ chỉ có nghĩa khi $B\\ne 0$.\n\n**Bước 2.** Chỉ ra mẫu thức của phân thức đã cho.\n\n**Bước 3.** Chọn phương án nêu đúng điều kiện cho mẫu thức; loại các phương án nói về tử hoặc chỉ nêu một phần điều kiện.\n\n**Chú ý:** phương án nói về tử thức, và phương án chỉ loại một nhân tử của mẫu, đều sai.\n\n**Phần 2. Trình bày**\n\nPhân thức $\\dfrac{x^2-3x}{x^2-9}$ có mẫu thức là $x^2-9$.\n\nPhân thức xác định khi mẫu thức khác $0$, tức là $x^2-9\\ne 0$.\n\nChọn D.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Sĩ Liên, phường Cửa Nam, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001111",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x-1}{x}$ và $B=\\dfrac{2x-4}{x^2-1}-\\dfrac{4}{x+1}+\\dfrac{x}{x-1}$ với $x\\ne \\pm 1$; $x\\ne 0$.\na) Tính giá trị của biểu thức $A$ khi $x=1{,}5$.\nb) Chứng tỏ rằng $B=\\dfrac{x}{x+1}$.\nc) Tìm số nguyên $x$ lớn nhất để biểu thức $P=A \\cdot B$ nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a chỉ thay số; ý b quy đồng ba phân thức về mẫu chung $(x-1)(x+1)$ rồi rút gọn; ý c đưa $P$ về dạng \"một số nguyên cộng (một số nguyên chia cho $x+1$)\" để dùng điều kiện chia hết.\n\n**Bước 1.** Ý a: giá trị $x=1{,}5$ có thoả điều kiện xác định không, nếu có thì thay vào $A$ và tính.\n\n**Bước 2.** Ý b: phân tích mẫu $x^2-1$ thành tích rồi chọn mẫu thức chung của ba phân thức.\n\n**Bước 3.** Ý b: quy đồng, cộng trừ các tử (chú ý đổi dấu khi bỏ ngoặc sau dấu trừ), thu gọn tử rồi đặt nhân tử chung để rút gọn.\n\n**Bước 4.** Ý c: nhân $A$ với $B$ (dùng kết quả ý b), rút gọn, rồi tách tử thành $(x+1)$ trừ đi một số để tách phân thức thành một số nguyên và một phân thức có tử là số.\n\n**Bước 5.** Ý c: $P$ nguyên với $x$ nguyên thì phân thức còn lại cũng phải nguyên, nên mẫu $x+1$ phải là ước của số ở tử; liệt kê các ước, tìm $x$.\n\n**Bước 6.** Ý c: loại các giá trị $x$ không thoả điều kiện xác định, rồi chọn số nguyên lớn nhất còn lại.\n\n**Chú ý:** các giá trị $x=0$ và $x=1$ tìm được ở ý c bị loại vì không thoả điều kiện xác định.\n\n**Phần 2. Trình bày**\n\na) Với $x=1{,}5$ (thoả mãn điều kiện xác định):\n\n$A=\\dfrac{1{,}5-1}{1{,}5}=\\dfrac{0{,}5}{1{,}5}=\\dfrac{1}{3}$\n\nVậy $A=\\dfrac{1}{3}$ khi $x=1{,}5$.\n\nb) Ta có $x^2-1=(x-1)(x+1)$ nên mẫu thức chung là $(x-1)(x+1)$.\n\n$B=\\dfrac{2x-4}{(x-1)(x+1)}-\\dfrac{4(x-1)}{(x+1)(x-1)}+\\dfrac{x(x+1)}{(x-1)(x+1)}$\n\n$=\\dfrac{2x-4-4(x-1)+x(x+1)}{(x-1)(x+1)}$\n\n$=\\dfrac{2x-4-4x+4+x^2+x}{(x-1)(x+1)}$\n\n$=\\dfrac{x^2-x}{(x-1)(x+1)}$\n\n$=\\dfrac{x(x-1)}{(x-1)(x+1)}$\n\n$=\\dfrac{x}{x+1}$\n\nVậy $B=\\dfrac{x}{x+1}$.\n\nc) $P=A \\cdot B=\\dfrac{x-1}{x} \\cdot \\dfrac{x}{x+1}=\\dfrac{x-1}{x+1}$\n\n$=\\dfrac{(x+1)-2}{x+1}=1-\\dfrac{2}{x+1}$\n\nVì $1$ là số nguyên nên $P$ nguyên khi $\\dfrac{2}{x+1}$ nguyên; với $x$ nguyên, điều này xảy ra khi $x+1$ là ước của $2$.\n\nƯớc của $2$ là $-2$; $-1$; $1$; $2$ nên $x+1\\in\\{-2;-1;1;2\\}$, suy ra $x\\in\\{-3;-2;0;1\\}$.\n\nVì $x\\ne 0$ và $x\\ne 1$ (điều kiện xác định) nên chỉ còn $x=-3$ hoặc $x=-2$.\n\nVới $x=-3$ thì $P=2$; với $x=-2$ thì $P=3$ (đều là số nguyên).\n\nVậy số nguyên $x$ lớn nhất cần tìm là $x=-2$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Sĩ Liên, phường Cửa Nam, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001112",
+  "loai": "tu_luan",
+  "de": "Hai bạn Minh và Phương cùng vào cửa hàng văn phòng phẩm để mua bút chì, Minh có $10$ nghìn đồng, Phương có $25$ nghìn đồng. Hai bạn dự định sẽ mua số bút chì vừa đủ với số tiền mình có. Biết bạn Minh chỉ mua bút chì loại I có giá $x$ nghìn đồng một chiếc ($x>0$), bạn Phương chỉ mua bút chì loại II có giá cao hơn giá bút chì loại I là $3$ nghìn đồng.\na) Viết phân thức biểu thị số chiếc bút chì mà bạn Minh đã mua;\nb) Viết phân thức biểu thị số chiếc bút chì mà bạn Phương đã mua;\nc) Biết hôm đó, bạn Phương mua được nhiều bút chì hơn bạn Minh. Viết phân thức biểu thị số bút chì mà bạn Phương mua được nhiều hơn;\nd) Giá bút chì loại I là bao nhiêu thì số chiếc bút chì hai bạn mua được bằng nhau?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số bút bằng số tiền chia cho giá một chiếc; ý c là hiệu hai phân thức, ý d là khi hiệu đó bằng $0$.\n\n**Bước 1.** Ý a: số bút Minh mua bằng số tiền của Minh chia cho giá một chiếc bút loại I.\n\n**Bước 2.** Ý b: tính giá bút loại II theo $x$ rồi lấy số tiền của Phương chia cho giá đó.\n\n**Bước 3.** Ý c: lấy số bút của Phương trừ số bút của Minh, quy đồng hai phân thức về mẫu chung $x(x+3)$ rồi thu gọn tử.\n\n**Bước 4.** Ý d: hai bạn mua được bằng nhau nghĩa là hiệu ở ý c bằng $0$; một phân thức có mẫu khác $0$ bằng $0$ khi tử bằng $0$, từ đó tìm $x$.\n\n**Chú ý:** nên thử lại giá trị $x$ tìm được bằng cách tính trực tiếp số bút của mỗi bạn.\n\n**Phần 2. Trình bày**\n\na) Số chiếc bút chì bạn Minh đã mua là $\\dfrac{10}{x}$ (chiếc).\n\nb) Giá bút chì loại II là $x+3$ (nghìn đồng).\n\nSố chiếc bút chì bạn Phương đã mua là $\\dfrac{25}{x+3}$ (chiếc).\n\nc) Số bút chì bạn Phương mua được nhiều hơn bạn Minh là:\n\n$\\dfrac{25}{x+3}-\\dfrac{10}{x}=\\dfrac{25x}{x(x+3)}-\\dfrac{10(x+3)}{x(x+3)}$\n\n$=\\dfrac{25x-10x-30}{x(x+3)}$\n\n$=\\dfrac{15x-30}{x(x+3)}$ (chiếc)\n\nd) Hai bạn mua được số bút bằng nhau khi hiệu ở ý c bằng $0$.\n\nTa có $\\dfrac{15x-30}{x(x+3)}=\\dfrac{15(x-2)}{x(x+3)}$.\n\nVì $x>0$ nên $x(x+3)\\ne 0$, do đó phân thức bằng $0$ khi $15(x-2)=0$.\n\nSuy ra $x-2=0$, tức $x=2$.\n\nThử lại: Minh mua $10:2=5$ (chiếc), Phương mua $25:(2+3)=5$ (chiếc).\n\nVậy giá bút chì loại I là $2$ nghìn đồng thì số bút hai bạn mua được bằng nhau.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngô Sĩ Liên, phường Cửa Nam, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001156",
+  "loai": "tu_luan",
+  "de": "(Dành cho HS học sách Cánh Diều) Cho hai biểu thức $A=\\dfrac{6}{x+2}$; $B=\\dfrac{x}{x^2-4}+\\dfrac{2}{2-x}+\\dfrac{1}{x+2}$ ($x\\ne\\pm2$).\na) Tính giá trị của $A$ khi $|x|=1$.\nb) Rút gọn $P=B:A$.\nc) Tìm các số nguyên $x$ để biểu thức $P$ cũng nhận giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn $B$ bằng cách quy đồng mẫu thức chung $x^2-4$, rồi chia cho $A$ bằng cách nhân với phân thức nghịch đảo.\n\n**Bước 1.** Ý a: từ $|x|=1$ tìm hai giá trị của $x$, kiểm tra thoả điều kiện $x\\ne\\pm2$ rồi thay vào $A$.\n\n**Bước 2.** Ý b: phân tích $x^2-4$ thành nhân tử, đổi $\\dfrac{2}{2-x}$ về mẫu $x-2$, rồi quy đồng và cộng các phân thức.\n\n**Bước 3.** Ý b: viết $P=B:A$ thành phép nhân với phân thức nghịch đảo của $A$ và rút gọn.\n\n**Bước 4.** Ý c: $P$ là phân thức có tử bằng $1$, nên $P$ nguyên khi mẫu là ước của $1$.\n\n**Bước 5.** Ý c: giải từng trường hợp mẫu bằng $1$ hoặc $-1$, đối chiếu với điều kiện $x\\ne\\pm2$.\n\n**Phần 2. Trình bày**\n\na) Vì $|x|=1$ nên $x=1$ hoặc $x=-1$ (đều thoả $x\\ne\\pm2$).\n\nVới $x=1$: $A=\\dfrac{6}{1+2}=2$.\n\nVới $x=-1$: $A=\\dfrac{6}{-1+2}=6$.\n\nVậy $A=2$ hoặc $A=6$.\n\nb) Với $x\\ne\\pm2$:\n\n$B=\\dfrac{x}{(x-2)(x+2)}-\\dfrac{2}{x-2}+\\dfrac{1}{x+2}$\n\n$=\\dfrac{x-2(x+2)+(x-2)}{(x-2)(x+2)}$\n\n$=\\dfrac{x-2x-4+x-2}{(x-2)(x+2)}$\n\n$=\\dfrac{-6}{(x-2)(x+2)}$\n\n$P=B:A=\\dfrac{-6}{(x-2)(x+2)} \\cdot \\dfrac{x+2}{6}$\n\n$=\\dfrac{-1}{x-2}=\\dfrac{1}{2-x}$.\n\nc) $P=\\dfrac{1}{2-x}$ nhận giá trị nguyên khi $2-x$ là ước của $1$.\n\nDo đó $2-x=1$ hoặc $2-x=-1$.\n\nVới $2-x=1$ thì $x=1$.\n\nVới $2-x=-1$ thì $x=3$.\n\nCả hai giá trị đều là số nguyên và thoả $x\\ne\\pm2$.\n\nVậy $x\\in\\{1;3\\}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Chương Mỹ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001224",
+  "loai": "trac_nghiem",
+  "de": "Kết quả rút gọn phân thức $\\dfrac{21x^3y^2}{14xy^6}$ là:",
+  "lua_chon": [
+   "$\\dfrac{3x^2}{2y^4}$.",
+   "$\\dfrac{2x^2}{3y^4}$.",
+   "$\\dfrac{2(x+5)}{3(y+5)}$.",
+   "$\\dfrac{2x^2y^4}{3y}$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn phân thức là chia cả tử và mẫu cho **nhân tử chung** (cả phần hệ số lẫn phần biến).\n\n**Bước 1.** Tìm nhân tử chung của tử và mẫu: ƯCLN của hai hệ số, rồi từng biến lấy số mũ nhỏ hơn.\n\n**Bước 2.** Viết tử và mẫu thành tích có chứa nhân tử chung đó.\n\n**Bước 3.** Chia cả tử và mẫu cho nhân tử chung rồi so với các phương án.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{21x^3y^2}{14xy^6}=\\dfrac{7xy^2 \\cdot 3x^2}{7xy^2 \\cdot 2y^4}$\n\n$=\\dfrac{3x^2}{2y^4}$\n\nChọn A.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thạch Thất, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001225",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phép tính $\\dfrac{6x+3}{9x}:\\dfrac{4x^2-1}{3x^2}$ ta được kết quả là:",
+  "lua_chon": [
+   "$\\dfrac{x}{2x-1}$.",
+   "$\\dfrac{3x}{2x+1}$.",
+   "$\\dfrac{x}{2x+1}$.",
+   "$\\dfrac{3x}{2x-1}$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia hai phân thức là nhân phân thức thứ nhất với **phân thức nghịch đảo** của phân thức thứ hai; nên phân tích tử và mẫu thành nhân tử để rút gọn.\n\n**Bước 1.** Đổi phép chia thành phép nhân với phân thức nghịch đảo của $\\dfrac{4x^2-1}{3x^2}$.\n\n**Bước 2.** Phân tích $6x+3$ bằng cách đặt nhân tử chung và $4x^2-1$ bằng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 3.** Nhân hai phân thức, rồi rút gọn các nhân tử chung ở tử và mẫu để được kết quả.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{6x+3}{9x}:\\dfrac{4x^2-1}{3x^2}=\\dfrac{6x+3}{9x} \\cdot \\dfrac{3x^2}{4x^2-1}$\n\n$=\\dfrac{3(2x+1) \\cdot 3x^2}{9x(2x-1)(2x+1)}$\n\n$=\\dfrac{9x^2(2x+1)}{9x(2x-1)(2x+1)}$\n\n$=\\dfrac{x}{2x-1}$\n\nChọn A.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thạch Thất, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001233",
+  "loai": "tu_luan",
+  "de": "Cho $P=\\dfrac{1}{x-1}+\\dfrac{2-x}{x^2-2x+1}$ với $x\\ne 1$.\na) Rút gọn biểu thức $P$.\nb) Tính giá trị của biểu thức $P$ tại $x=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhận ra mẫu của phân thức thứ hai là bình phương của $x-1$, nên mẫu chung của hai phân thức chính là mẫu đó.\n\n**Bước 1.** Ý a: phân tích mẫu $x^2-2x+1$ thành nhân tử bằng hằng đẳng thức để tìm mẫu chung.\n\n**Bước 2.** Ý a: quy đồng phân thức thứ nhất về mẫu chung, cộng hai tử rồi thu gọn tử và rút gọn.\n\n**Bước 3.** Ý b: kiểm tra $x=3$ có thoả điều kiện $x\\ne 1$ không, rồi thay vào biểu thức đã rút gọn (đơn giản hơn nhiều so với biểu thức ban đầu).\n\n**Phần 2. Trình bày**\n\na) $P=\\dfrac{1}{x-1}+\\dfrac{2-x}{x^2-2x+1}$\n\n$=\\dfrac{1}{x-1}+\\dfrac{2-x}{(x-1)^2}$\n\n$=\\dfrac{x-1}{(x-1)^2}+\\dfrac{2-x}{(x-1)^2}$\n\n$=\\dfrac{x-1+2-x}{(x-1)^2}$\n\n$=\\dfrac{1}{(x-1)^2}$\n\nb) Với $x=3$ (thoả mãn $x\\ne 1$) thì\n\n$P=\\dfrac{1}{(3-1)^2}=\\dfrac{1}{2^2}=\\dfrac{1}{4}$\n\nVậy $P=\\dfrac{1}{4}$ tại $x=3$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thạch Thất, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001303",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{x-1}{x-2}$ là:",
+  "lua_chon": [
+   "$x\\le 2$",
+   "$x\\ne 1$",
+   "$x\\ne -2$",
+   "$x\\ne 2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân thức xác định khi mẫu thức khác $0$; điều kiện chỉ phụ thuộc vào mẫu, không phụ thuộc vào tử.\n\n**Bước 1.** Xác định mẫu thức của phân thức đã cho.\n\n**Bước 2.** Viết điều kiện để mẫu thức khác $0$ rồi chuyển vế để tìm giá trị của $x$ bị loại.\n\n**Bước 3.** So kết quả với các phương án, chú ý đây là điều kiện \"khác\", không phải bất đẳng thức \"nhỏ hơn hoặc bằng\".\n\n**Phần 2. Trình bày**\n\nPhân thức $\\dfrac{x-1}{x-2}$ xác định khi $x-2\\ne 0$.\n\nSuy ra $x\\ne 2$.\n\nChọn D.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000001305",
+  "loai": "tu_luan",
+  "de": "Học sinh ghi chữ cái Đ hoặc S ở mỗi ý A, B:\nA. $\\dfrac{A}{B}=\\dfrac{A \\cdot M}{B \\cdot M}$ (với $M$ là một đa thức khác đa thức $0$)\nB. $\\dfrac{A}{B}=\\dfrac{A+M}{B+M}$ (với $M$ là một đa thức khác đa thức $0$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính chất cơ bản của phân thức nói về việc nhân (hoặc chia) cả tử và mẫu với cùng một đa thức khác $0$, không nói gì về việc cộng.\n\n**Bước 1.** Nhắc lại tính chất cơ bản của phân thức và xem ý A có đúng là nhân cả tử và mẫu với cùng $M\\ne 0$ hay không.\n\n**Bước 2.** Ý B: cộng cùng một đa thức vào tử và mẫu không phải phép biến đổi nào của tính chất cơ bản, nên cần thử một ví dụ bằng số cụ thể.\n\n**Bước 3.** Chọn số đơn giản cho $A$, $B$, $M$ để hai vế khác nhau, từ đó kết luận ý B.\n\n**Phần 2. Trình bày**\n\nA. Nhân cả tử và mẫu của phân thức $\\dfrac{A}{B}$ với cùng một đa thức $M$ khác $0$ thì được phân thức bằng nó (tính chất cơ bản của phân thức). Mệnh đề A đúng (Đ).\n\nB. Lấy $A=1$, $B=2$, $M=1$ thì $\\dfrac{A}{B}=\\dfrac{1}{2}$ còn $\\dfrac{A+M}{B+M}=\\dfrac{2}{3}$.\n\nMà $\\dfrac{1}{2}\\ne\\dfrac{2}{3}$ nên mệnh đề B sai (S).\n\nVậy A: Đ; B: S.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000001310",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức:\n$A=\\dfrac{x-3}{x+4}$ và $B=\\dfrac{x}{x+3}+\\dfrac{2}{x-3}+\\dfrac{4x-6}{x^2-9}$ (với $x\\ne -4$; $x\\ne \\pm 3$)\na) Tính giá trị của biểu thức $A$ tại $x=5$.\nb) Chứng minh $B=\\dfrac{x}{x-3}$.\nc) Tìm các số nguyên $x$ để giá trị của biểu thức $P=A \\cdot B$ là số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý b quy đồng ba phân thức về mẫu chung $x^2-9=(x-3)(x+3)$; ý c rút gọn $P$ rồi tách phần nguyên để quy về bài toán \"mẫu là ước của một số\".\n\n**Bước 1.** Ý a: kiểm tra $x=5$ thỏa mãn điều kiện xác định, rồi thay vào $A$ và tính.\n\n**Bước 2.** Ý b: phân tích mẫu $x^2-9$ thành $(x-3)(x+3)$ để chọn mẫu chung, quy đồng rồi cộng ba tử thức và thu gọn.\n\n**Bước 3.** Ý b: phân tích tử thức thu được thành nhân tử rồi rút gọn nhân tử chung với mẫu để ra phân thức đã cho.\n\n**Bước 4.** Ý c: nhân $A$ với $B$ (dùng kết quả ý b), rút gọn nhân tử chung $x-3$.\n\n**Bước 5.** Ý c: viết $P$ thành một số nguyên cộng với phân số có tử là hằng số, để $P$ nguyên thì mẫu phải là ước của hằng số đó.\n\n**Bước 6.** Ý c: liệt kê các ước, tìm $x$ và loại các giá trị không thỏa mãn điều kiện xác định.\n\n**Chú ý:** ở ý c phải đối chiếu từng giá trị $x$ tìm được với điều kiện $x\\ne -4$, $x\\ne \\pm 3$ trước khi kết luận.\n\n**Phần 2. Trình bày**\n\na) Với $x=5$ (thỏa mãn điều kiện xác định) ta có:\n\n$A=\\dfrac{5-3}{5+4}=\\dfrac{2}{9}$\n\nVậy $A=\\dfrac{2}{9}$ tại $x=5$.\n\nb) Ta có $x^2-9=(x-3)(x+3)$ nên mẫu chung là $(x-3)(x+3)$.\n\n$B=\\dfrac{x(x-3)}{(x+3)(x-3)}+\\dfrac{2(x+3)}{(x-3)(x+3)}+\\dfrac{4x-6}{(x-3)(x+3)}$\n\n$=\\dfrac{x^2-3x+2x+6+4x-6}{(x-3)(x+3)}$\n\n$=\\dfrac{x^2+3x}{(x-3)(x+3)}$\n\n$=\\dfrac{x(x+3)}{(x-3)(x+3)}$\n\n$=\\dfrac{x}{x-3}$\n\nVậy $B=\\dfrac{x}{x-3}$.\n\nc) $P=A \\cdot B=\\dfrac{x-3}{x+4} \\cdot \\dfrac{x}{x-3}$\n\n$=\\dfrac{x}{x+4}$\n\n$=\\dfrac{x+4-4}{x+4}=1-\\dfrac{4}{x+4}$\n\nVì $x$ là số nguyên nên $P$ là số nguyên khi và chỉ khi $\\dfrac{4}{x+4}$ là số nguyên, tức là $x+4$ là ước của $4$.\n\nCác ước của $4$ là $-4$; $-2$; $-1$; $1$; $2$; $4$.\n\nXét từng trường hợp:\n\n$x+4=-4\\Rightarrow x=-8$ (thỏa mãn)\n\n$x+4=-2\\Rightarrow x=-6$ (thỏa mãn)\n\n$x+4=-1\\Rightarrow x=-5$ (thỏa mãn)\n\n$x+4=1\\Rightarrow x=-3$ (loại vì $x\\ne -3$)\n\n$x+4=2\\Rightarrow x=-2$ (thỏa mãn)\n\n$x+4=4\\Rightarrow x=0$ (thỏa mãn)\n\nVậy $x\\in\\{-8;-6;-5;-2;0\\}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000001359",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{5x}{x+1}$ và $B=\\dfrac{x}{x-1}+\\dfrac{3}{x+1}+\\dfrac{6x-4}{1-x^2}$ với $x\\ne1$; $x\\ne-1$.\n1) Tính giá trị của $A$ khi $x=2$.\n2) Rút gọn biểu thức $B$.\n3) Đặt $P=A:B$. Tìm giá trị nguyên lớn nhất của $x$ để $P$ nhận giá trị là số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý 3 cần rút gọn $P$ rồi tách thành một số nguyên cộng với phân thức có tử là hằng số, để dùng điều kiện \"mẫu là ước của tử\".\n\n**Bước 1.** Ý 1: kiểm tra $x=2$ có thoả điều kiện $x\\ne\\pm1$ không, rồi thay vào biểu thức $A$ và tính.\n\n**Bước 2.** Ý 2: đổi dấu mẫu thức $1-x^2$ thành $-(x^2-1)=-(x-1)(x+1)$ để ba phân thức có mẫu chung $(x-1)(x+1)$, rồi quy đồng.\n\n**Bước 3.** Ý 2: cộng trừ các tử thức sau khi quy đồng, nhận ra tử thức thu được là một bình phương để rút gọn với mẫu.\n\n**Bước 4.** Ý 3: viết $P=A:B$ thành phép nhân với phân thức nghịch đảo của $B$, rồi rút gọn nhân tử chung $(x+1)$.\n\n**Bước 5.** Ý 3: tách tử thức của $P$ để có dạng \"số nguyên cộng phân thức có tử bằng hằng số\", rồi liệt kê các ước nguyên của hằng số đó để tìm $x$.\n\n**Bước 6.** Ý 3: đối chiếu mọi giá trị $x$ tìm được với điều kiện $x\\ne\\pm1$, rồi chọn giá trị lớn nhất.\n\n**Chú ý:** $P=A:B$ chỉ xác định khi $B\\ne0$; điều kiện này đã nằm trong điều kiện $x\\ne1$ nên không thêm điều kiện mới. Ở ý 3, đề hỏi $x$ nguyên nên mới dùng được điều kiện chia hết.\n\n**Phần 2. Trình bày**\n\n1) Với $x=2$ (thoả mãn điều kiện $x\\ne\\pm1$) ta có:\n\n$A=\\dfrac{5 \\cdot 2}{2+1}=\\dfrac{10}{3}$\n\nVậy khi $x=2$ thì $A=\\dfrac{10}{3}$.\n\n2) Với $x\\ne\\pm1$ ta có:\n\n$B=\\dfrac{x}{x-1}+\\dfrac{3}{x+1}+\\dfrac{6x-4}{1-x^2}$\n\n$=\\dfrac{x}{x-1}+\\dfrac{3}{x+1}-\\dfrac{6x-4}{(x-1)(x+1)}$\n\n$=\\dfrac{x(x+1)+3(x-1)-(6x-4)}{(x-1)(x+1)}$\n\n$=\\dfrac{x^2+x+3x-3-6x+4}{(x-1)(x+1)}$\n\n$=\\dfrac{x^2-2x+1}{(x-1)(x+1)}$\n\n$=\\dfrac{(x-1)^2}{(x-1)(x+1)}$\n\n$=\\dfrac{x-1}{x+1}$\n\nVậy $B=\\dfrac{x-1}{x+1}$.\n\n3) Với $x\\ne\\pm1$ thì $x-1\\ne0$ nên $B=\\dfrac{x-1}{x+1}\\ne0$, phép chia $A:B$ thực hiện được. Ta có:\n\n$P=A:B=\\dfrac{5x}{x+1}:\\dfrac{x-1}{x+1}=\\dfrac{5x}{x+1} \\cdot \\dfrac{x+1}{x-1}=\\dfrac{5x}{x-1}$\n\n$P=\\dfrac{5(x-1)+5}{x-1}=5+\\dfrac{5}{x-1}$\n\nVì $x$ nguyên nên $P$ nguyên khi $\\dfrac{5}{x-1}$ nguyên, tức là $x-1$ là ước của $5$.\n\nCác ước nguyên của $5$ là $1$; $-1$; $5$; $-5$.\n\nKhi $x-1=1$ thì $x=2$.\n\nKhi $x-1=-1$ thì $x=0$.\n\nKhi $x-1=5$ thì $x=6$.\n\nKhi $x-1=-5$ thì $x=-4$.\n\nCả bốn giá trị $x=2$; $x=0$; $x=6$; $x=-4$ đều thoả mãn điều kiện $x\\ne\\pm1$.\n\nVậy giá trị nguyên lớn nhất của $x$ để $P$ nhận giá trị nguyên là $x=6$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Chu Văn An, phường Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001363",
+  "loai": "tu_luan",
+  "de": "Một công ty thiết kế thời trang may mặc theo kế hoạch phải làm 10000 sản phẩm cho đối tác nước ngoài trong thời gian là $x$ ($x>1$) ngày. Do cải tiến kĩ thuật, công ty không những hoàn thành trước kế hoạch đề ra 1 ngày mà còn sản xuất thêm được 200 sản phẩm.\n1) Viết phân thức biểu thị theo $x$ số sản phẩm công ty làm trong một ngày theo kế hoạch.\n2) Viết biểu thức biểu thị theo $x$ số sản phẩm công ty làm trong một ngày theo thực tế.\n3) Tính số sản phẩm mỗi ngày công ty làm nhiều hơn so với kế hoạch, với $x=25$ (ngày).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số sản phẩm làm mỗi ngày bằng tổng số sản phẩm chia cho số ngày; kế hoạch và thực tế khác nhau ở cả tổng số sản phẩm lẫn số ngày.\n\n**Bước 1.** Ý 1: lấy số sản phẩm theo kế hoạch chia cho số ngày theo kế hoạch.\n\n**Bước 2.** Ý 2: tìm số ngày thực tế (ít hơn kế hoạch 1 ngày) và tổng số sản phẩm thực tế (nhiều hơn kế hoạch 200 sản phẩm), rồi lấy tổng chia cho số ngày.\n\n**Bước 3.** Ý 3: thay $x=25$ vào hai biểu thức vừa lập, tính số sản phẩm mỗi ngày của kế hoạch và của thực tế.\n\n**Bước 4.** Ý 3: lấy số sản phẩm mỗi ngày theo thực tế trừ số sản phẩm mỗi ngày theo kế hoạch.\n\n**Chú ý:** điều kiện $x>1$ bảo đảm số ngày thực tế $x-1$ dương, nên biểu thức ở ý 2 có nghĩa.\n\n**Phần 2. Trình bày**\n\n1) Số sản phẩm công ty làm trong một ngày theo kế hoạch là $\\dfrac{10000}{x}$ (sản phẩm).\n\n2) Thời gian làm thực tế là $x-1$ (ngày).\n\nSố sản phẩm làm thực tế là $10000+200=10200$ (sản phẩm).\n\nSố sản phẩm công ty làm trong một ngày theo thực tế là $\\dfrac{10200}{x-1}$ (sản phẩm).\n\n3) Với $x=25$ (thoả mãn $x>1$):\n\nSố sản phẩm làm mỗi ngày theo kế hoạch là $\\dfrac{10000}{25}=400$ (sản phẩm).\n\nSố sản phẩm làm mỗi ngày theo thực tế là $\\dfrac{10200}{25-1}=\\dfrac{10200}{24}=425$ (sản phẩm).\n\nSố sản phẩm mỗi ngày công ty làm nhiều hơn so với kế hoạch là $425-400=25$ (sản phẩm).\n\nVậy mỗi ngày công ty làm nhiều hơn kế hoạch $25$ sản phẩm.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Chu Văn An, phường Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001369",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{x-2}{x+2}+\\dfrac{6x-4}{x^2-4}$; $B=\\dfrac{x+1}{x-2}$ với $x\\neq\\pm 2$.\na) Tính giá trị biểu thức $B$ biết $x=3$.\nb) Chứng minh: $A=\\dfrac{x}{x-2}$.\nc) Tìm $x$ nguyên để biểu thức $P=A+B$ đạt giá trị nguyên?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý b rút gọn $A$ về một phân thức đơn giản, ý c dùng ngay kết quả đó và tách phân thức thành \"số nguyên cộng phân thức có tử là hằng số\".\n\n**Bước 1.** Ý a: kiểm tra $x=3$ thoả điều kiện $x\\neq\\pm 2$ rồi thay vào $B$.\n\n**Bước 2.** Ý b: phân tích mẫu $x^2-4$ để tìm mẫu chung của hai phân thức trong $A$, quy đồng rồi cộng hai tử.\n\n**Bước 3.** Ý b: thu gọn tử thức, phân tích tử thành nhân tử rồi rút gọn nhân tử chung với mẫu để được phân thức cần chứng minh.\n\n**Bước 4.** Ý c: vì $A$ và $B$ cùng mẫu nên cộng hai phân thức, sau đó tách tử để có \"số nguyên cộng phân thức có tử là hằng số\".\n\n**Bước 5.** Ý c: số nguyên cộng phân thức là số nguyên khi phân thức đó nguyên, tức mẫu $x-2$ phải là ước của hằng số ở tử.\n\n**Bước 6.** Ý c: lập bảng các giá trị của $x-2$ rồi loại những giá trị $x$ vi phạm điều kiện.\n\n**Chú ý:** ở ý c phải đối chiếu điều kiện $x\\neq\\pm 2$ ở cuối, vì có thể có giá trị làm mẫu bằng $0$.\n\n**Phần 2. Trình bày**\n\na) Với $x=3$ (thoả điều kiện $x\\neq\\pm 2$) ta có:\n\n$B=\\dfrac{3+1}{3-2}=\\dfrac{4}{1}=4$\n\nVậy $B=4$ khi $x=3$.\n\nb) Vì $x^2-4=(x-2)(x+2)$ nên:\n\n$A=\\dfrac{x-2}{x+2}+\\dfrac{6x-4}{x^2-4}$\n\n$=\\dfrac{(x-2)(x-2)}{(x+2)(x-2)}+\\dfrac{6x-4}{(x-2)(x+2)}$\n\n$=\\dfrac{x^2-4x+4+6x-4}{(x-2)(x+2)}$\n\n$=\\dfrac{x^2+2x}{(x-2)(x+2)}$\n\n$=\\dfrac{x(x+2)}{(x-2)(x+2)}$\n\n$=\\dfrac{x}{x-2}$\n\nVậy $A=\\dfrac{x}{x-2}$.\n\nc) $P=A+B=\\dfrac{x}{x-2}+\\dfrac{x+1}{x-2}$\n\n$=\\dfrac{2x+1}{x-2}$\n\n$=\\dfrac{2(x-2)+5}{x-2}$\n\n$=2+\\dfrac{5}{x-2}$\n\nVới $x$ nguyên thì $2$ là số nguyên, nên $P$ nguyên khi và chỉ khi $\\dfrac{5}{x-2}$ nguyên.\n\nĐiều đó xảy ra khi $x-2$ là ước của $5$, tức là $x-2\\in\\{-5;-1;1;5\\}$.\n\nTa có bảng:\n\n$x-2=-5$ thì $x=-3$.\n\n$x-2=-1$ thì $x=1$.\n\n$x-2=1$ thì $x=3$.\n\n$x-2=5$ thì $x=7$.\n\nCả bốn giá trị đều thoả mãn điều kiện $x\\neq\\pm 2$.\n\nVậy $x\\in\\{-3;1;3;7\\}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000001370",
+  "loai": "tu_luan",
+  "de": "Một đoàn tàu chở khách đi một quãng đường $400\\ km$, trong đó $50\\ km$ đi qua thành phố, quãng đường còn lại đi qua vùng rừng núi. Biết tốc độ tàu khi chạy qua thành phố kém hơn tốc độ tàu khi chạy qua vùng rừng núi là $30\\ km/h$. Gọi $x\\ (km/h)$ là tốc độ tàu chạy qua thành phố $(x>0)$. Viết phân thức biểu thị theo $x$:\na) Thời gian tàu chạy qua thành phố.\nb) Thời gian tàu chạy qua vùng rừng núi.\nc) Thời gian tàu chạy trên cả quãng đường.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng quãng đường chia cho tốc độ; việc còn lại là biểu thị quãng đường và tốc độ của vùng rừng núi theo $x$.\n\n**Bước 1.** Từ câu \"tốc độ qua thành phố kém hơn tốc độ qua vùng rừng núi $30\\ km/h$\" suy ra tốc độ qua vùng rừng núi lớn hơn $x$ bao nhiêu.\n\n**Bước 2.** Tính quãng đường qua vùng rừng núi bằng cách lấy cả quãng đường trừ quãng đường qua thành phố.\n\n**Bước 3.** Ý a và ý b: áp dụng công thức thời gian bằng quãng đường chia cho tốc độ cho từng đoạn đường.\n\n**Bước 4.** Ý c: cộng hai thời gian ở ý a và ý b, quy đồng mẫu thức rồi thu gọn tử thức.\n\n**Phần 2. Trình bày**\n\nTốc độ tàu chạy qua vùng rừng núi là $x+30\\ (km/h)$.\n\nQuãng đường qua vùng rừng núi là $400-50=350\\ (km)$.\n\na) Thời gian tàu chạy qua thành phố là $\\dfrac{50}{x}$ (giờ).\n\nb) Thời gian tàu chạy qua vùng rừng núi là $\\dfrac{350}{x+30}$ (giờ).\n\nc) Thời gian tàu chạy trên cả quãng đường là:\n\n$\\dfrac{50}{x}+\\dfrac{350}{x+30}$\n\n$=\\dfrac{50(x+30)}{x(x+30)}+\\dfrac{350x}{x(x+30)}$\n\n$=\\dfrac{50x+1500+350x}{x(x+30)}$\n\n$=\\dfrac{400x+1500}{x(x+30)}$ (giờ).",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội (mã đề 801)"
+ }
+]

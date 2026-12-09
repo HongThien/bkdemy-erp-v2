@@ -1,0 +1,9 @@
+[
+ {
+  "ma_cau": "T1080000001270",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $A=6x^3+5x-(2x-1)\\left[x^2+x(x-1)+(x-1)^2\\right]$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn biểu thức trong ngoặc vuông trước, nhân với $(2x-1)$, rồi mới trừ cho phần đứng trước.\n\n**Bước 1.** Khai triển từng hạng tử trong ngoặc vuông: $x(x-1)$ bằng quy tắc nhân đơn thức với đa thức, $(x-1)^2$ bằng hằng đẳng thức bình phương của một hiệu.\n\n**Bước 2.** Cộng các hạng tử đồng dạng trong ngoặc vuông để được một đa thức bậc hai gọn hơn.\n\n**Bước 3.** Nhân đa thức $(2x-1)$ với đa thức vừa thu gọn, nhân từng hạng tử với từng hạng tử rồi cộng các hạng tử đồng dạng.\n\n**Bước 4.** Đặt tích vừa tính vào trong ngoặc, đổi dấu tất cả hạng tử khi bỏ ngoặc có dấu trừ phía trước, rồi thu gọn với $6x^3+5x$.\n\n**Chú ý:** dấu trừ đứng trước tích $(2x-1)[\\dots]$ làm đổi dấu mọi hạng tử của tích sau khi khai triển.\n\n**Phần 2. Trình bày**\n\nTa có $x^2+x(x-1)+(x-1)^2$\n\n$=x^2+x^2-x+x^2-2x+1$\n\n$=3x^2-3x+1$\n\nDo đó $(2x-1)(3x^2-3x+1)$\n\n$=6x^3-6x^2+2x-3x^2+3x-1$\n\n$=6x^3-9x^2+5x-1$\n\nVậy $A=6x^3+5x-(6x^3-9x^2+5x-1)$\n\n$=6x^3+5x-6x^3+9x^2-5x+1$\n\n$=9x^2+1$",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THPT Chuyên Hà Nội – Amsterdam, Tổ Toán – Tin học"
+ }
+]

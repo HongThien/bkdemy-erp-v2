@@ -1,0 +1,19 @@
+[
+{"ma_cau":"T108030603055","cd":"NCD00155","chac":"cao","ly_do":""},
+{"ma_cau":"T108000000635","cd":"NCD00153","chac":"vua","ly_do":"Thay hệ số 18 bằng x-1 rồi triệt tiêu; đề ghi HĐT nên có thể NCD00154."},
+{"ma_cau":"T108050204001","cd":"NCD00154","chac":"vua","ly_do":"Dùng a²-c²=(a-c)(a+c) và cộng/nhân vế; có thể NCD00155."},
+{"ma_cau":"T1080000002509","cd":"NCD00155","chac":"cao","ly_do":""},
+{"ma_cau":"T108000000023","cd":"NCD00153","chac":"cao","ly_do":""},
+{"ma_cau":"T108000000331","cd":"NCD00154","chac":"cao","ly_do":""},
+{"ma_cau":"T1080000003024","cd":"NCD00155","chac":"cao","ly_do":""},
+{"ma_cau":"T108000000436","cd":"NCD00153","chac":"cao","ly_do":""},
+{"ma_cau":"T108000000442","cd":"NCD00154","chac":"cao","ly_do":""},
+{"ma_cau":"T108030603067","cd":"NCD00155","chac":"cao","ly_do":""},
+{"ma_cau":"T108000000182","cd":"NCD00153","chac":"cao","ly_do":""},
+{"ma_cau":"T108000000697","cd":"NCD00154","chac":"cao","ly_do":""},
+{"ma_cau":"T1080000002512","cd":"NCD00155","chac":"cao","ly_do":""},
+{"ma_cau":"T108000000274","cd":"NCD00153","chac":"cao","ly_do":""},
+{"ma_cau":"T108000000232","cd":"NCD00154","chac":"cao","ly_do":""},
+{"ma_cau":"T1080000003023","cd":"NCD00155","chac":"cao","ly_do":""},
+{"ma_cau":"T108000000394","cd":"NCD00153","chac":"vua","ly_do":"Ý a lập đa thức chu vi; ý b giải PT bậc nhất có thể NCD00281."}
+]

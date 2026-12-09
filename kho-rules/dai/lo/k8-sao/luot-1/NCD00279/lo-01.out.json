@@ -1,0 +1,13 @@
+[
+ {"ma_cau": "T1080000001056", "dang_bai_id": "NDB03832", "chac": "vua", "ly_do": "(f) ý a thu thập gián tiếp thuộc mục D chưa có dạng; ý b phân loại dữ liệu."},
+ {"ma_cau": "T1080000001138", "dang_bai_id": "NDB03836", "chac": "cao", "ly_do": "Có ý lập bảng từ biểu đồ, không vẽ; mục C #1."},
+ {"ma_cau": "T1080000001155", "dang_bai_id": "NDB03837", "chac": "cao", "ly_do": "Có ý vẽ biểu đồ cột kép từ bảng số liệu."},
+ {"ma_cau": "T1080000001254", "dang_bai_id": "NDB03835", "chac": "vua", "ly_do": "(e) đọc biểu đồ kép từ hình, số xấp xỉ; ý c mở, ý a hỏi lí do khí hậu."},
+ {"ma_cau": "T1080000001275", "dang_bai_id": "NDB03837", "chac": "cao", "ly_do": "Chọn biểu đồ rồi vẽ từ bảng số liệu."},
+ {"ma_cau": "T1080000001325", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu (trực tiếp / gián tiếp)."},
+ {"ma_cau": "T1080000001326", "dang_bai_id": "NDB03832", "chac": "cao", "ly_do": "Hỏi số liệu liên tục hay rời rạc."},
+ {"ma_cau": "T1080000001357", "dang_bai_id": "NDB03836", "chac": "cao", "ly_do": "Lập bảng từ biểu đồ cột kép, không vẽ; ý đọc tính sau; mục C #1."},
+ {"ma_cau": "T1080000001376", "dang_bai_id": "NDB03832", "chac": "cao", "ly_do": "Hỏi số liệu rời rạc trong các dữ liệu."},
+ {"ma_cau": "T1080000001383", "dang_bai_id": "NDB03836", "chac": "cao", "ly_do": "Lập bảng từ biểu đồ, kèm tính phần trăm; không vẽ."},
+ {"ma_cau": "T1080000001391", "dang_bai_id": "NDB03837", "chac": "cao", "ly_do": "Ý b chọn biểu đồ cột kép rồi vẽ; ý a đọc so sánh; mục C #1."}
+]

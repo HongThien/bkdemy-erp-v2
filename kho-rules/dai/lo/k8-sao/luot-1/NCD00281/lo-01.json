@@ -1,0 +1,197 @@
+[
+ {
+  "ma_cau": "T1080000001058",
+  "loai": "trac_nghiem",
+  "de": "Đường thẳng $y=-3x+2$ có hệ số góc là",
+  "lua_chon": [
+   "$2$",
+   "$3$",
+   "$-3$",
+   "$-2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đường thẳng $y=ax+b$ có hệ số góc là $a$, tức là số đứng trước $x$ (kể cả dấu), không phải số hạng tự do $b$.\n\n**Bước 1.** Nhắc lại dạng tổng quát của hàm số bậc nhất $y=ax+b$ và gọi tên hai hệ số: $a$ là hệ số góc, $b$ là tung độ gốc.\n\n**Bước 2.** Đối chiếu đường thẳng đã cho với dạng $y=ax+b$ để xác định số đứng trước $x$ và số hạng tự do.\n\n**Bước 3.** Chọn phương án trùng với số đứng trước $x$, nhớ giữ nguyên dấu của nó.\n\n**Chú ý:** số $2$ là tung độ gốc nên không phải hệ số góc; hệ số góc phải mang cả dấu trừ đứng trước số $3$.\n\n**Phần 2. Trình bày**\n\nĐường thẳng $y=-3x+2$ có dạng $y=ax+b$ với $a=-3$ và $b=2$.\n\nHệ số góc là $a=-3$.\n\nChọn C.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1080000001059",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=\\dfrac{1}{2}x+3$. Giá trị $y$ cần điền vào ô trống $?$ trong bảng giá trị (khi $x=0$ thì $y=3$; khi $x=-6$ thì $y$ là ô trống) là",
+  "lua_chon": [
+   "$0$",
+   "$6$",
+   "$4$",
+   "$-6$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ô trống là giá trị của hàm số tại $x=-6$, nên chỉ cần thay $x=-6$ vào công thức của hàm số.\n\n**Bước 1.** Xác định ô trống nằm ở cột $x=-6$ và hàng $y=\\dfrac{1}{2}x+3$ của bảng.\n\n**Bước 2.** Thay $x=-6$ vào công thức, chú ý số âm phải đặt trong ngoặc khi nhân với $\\dfrac{1}{2}$.\n\n**Bước 3.** Tính tích rồi cộng với $3$, sau đó đối chiếu kết quả với bốn phương án.\n\n**Thử lại:** với $x=0$ công thức cho đúng $y=3$ như bảng đã ghi, nên công thức đọc đúng.\n\n**Phần 2. Trình bày**\n\nThay $x=-6$ vào $y=\\dfrac{1}{2}x+3$ ta được:\n\n$y=\\dfrac{1}{2}\\cdot(-6)+3$\n\n$y=-3+3$\n\n$y=0$\n\nVậy giá trị cần điền vào ô trống là $0$.\n\nChọn A.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1080000001061",
+  "loai": "tu_luan",
+  "de": "Bạn Mai hiện có số tiền là $96\\,000$ đồng, bạn định sử dụng số tiền này để mua một số vở (như nhau), mỗi quyển vở bạn mua có giá $5\\,000$ đồng. Gọi $x$ là số quyển vở và $y$ là số tiền còn lại.\na) Lập hàm số của $y$ theo $x$.\nb) Sau khi mua $3$ quyển vở thì số tiền bạn Mai còn lại là bao nhiêu?\nc) Nếu bạn Mai mua $21$ quyển vở thì số tiền của Mai có đủ để trả không?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền còn lại bằng số tiền có trừ đi tiền đã tiêu, mà tiền đã tiêu bằng giá một quyển nhân với số quyển.\n\n**Bước 1.** Ý a: tính tiền mua $x$ quyển vở rồi lấy số tiền ban đầu trừ đi số đó để viết $y$ theo $x$.\n\n**Bước 2.** Ý b: thay $x=3$ vào hàm số vừa lập rồi tính, nhớ ghi đơn vị đồng.\n\n**Bước 3.** Ý c: thay $x=21$ vào hàm số, rồi xét dấu của $y$ để biết số tiền có đủ hay không.\n\n**Chú ý:** số tiền còn lại âm nghĩa là số tiền hiện có không đủ để mua số vở đó.\n\n**Phần 2. Trình bày**\n\na) Số tiền mua $x$ quyển vở là $5000x$ (đồng).\n\nSố tiền còn lại là:\n\n$y=96000-5000x$ (đồng).\n\nVậy hàm số cần lập là $y=96000-5000x$.\n\nb) Thay $x=3$ vào $y=96000-5000x$ ta được:\n\n$y=96000-5000\\cdot3$\n\n$y=96000-15000$\n\n$y=81000$\n\nVậy sau khi mua $3$ quyển vở, bạn Mai còn lại $81\\,000$ đồng.\n\nc) Thay $x=21$ vào $y=96000-5000x$ ta được:\n\n$y=96000-5000\\cdot21$\n\n$y=96000-105000$\n\n$y=-9000<0$\n\nVậy nếu mua $21$ quyển vở thì số tiền của bạn Mai không đủ để trả (thiếu $9\\,000$ đồng).",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1080000001063",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(2m-1)x+3$ ($m$ là tham số, $m\\neq\\dfrac{1}{2}$) có đồ thị hàm số là đường thẳng $(d)$.\na) Với giá trị nào của $m$ thì đồ thị hàm số đi qua điểm $A(-3;0)$.\nb) Hãy vẽ đồ thị của hàm số trên với giá trị $m$ vừa tìm được ở câu a.\nc) Tìm $m$ để $(d)$ cắt đường thẳng $y=2x-5$ tại điểm có hoành độ bằng $3$.\nd) Tìm $m$ để $(d)$ song song với đường thẳng $y=4x-7$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** điểm nằm trên đồ thị thì toạ độ của nó nghiệm đúng công thức hàm số; hai đường thẳng song song khi hệ số góc bằng nhau và tung độ gốc khác nhau.\n\n**Bước 1.** Ý a: vì đồ thị đi qua $A(-3;0)$ nên thay $x=-3$, $y=0$ vào công thức để được một đẳng thức chỉ chứa $m$, rồi tìm $m$ bằng quy tắc chuyển vế.\n\n**Bước 2.** Ý b: thay giá trị $m$ ở ý a để viết hàm số cụ thể, lập bảng hai điểm (giao với hai trục) rồi nối thành đường thẳng.\n\n**Bước 3.** Ý c: điểm chung có hoành độ $3$ nằm trên $y=2x-5$ nên tính được tung độ; điểm đó cũng thuộc $(d)$ nên thay toạ độ vào công thức của $(d)$.\n\n**Bước 4.** Ý d: hai đường thẳng $y=ax+b$ và $y=a'x+b'$ song song khi $a=a'$ và $b\\neq b'$; đặt $2m-1$ bằng hệ số góc của đường thẳng kia rồi kiểm tra tung độ gốc.\n\n**Chú ý:** mọi giá trị $m$ tìm được đều phải đối chiếu với điều kiện $m\\neq\\dfrac{1}{2}$ của đề.\n\n**Phần 2. Trình bày**\n\na) Đồ thị đi qua $A(-3;0)$ nên thay $x=-3$, $y=0$ vào $y=(2m-1)x+3$ ta được:\n\n$0=(2m-1)\\cdot(-3)+3$\n\n$(2m-1)\\cdot(-3)=-3$\n\n$2m-1=1$\n\n$2m=2$\n\n$m=1$\n\nGiá trị $m=1$ thoả mãn $m\\neq\\dfrac{1}{2}$.\n\nVậy $m=1$.\n\nb) Với $m=1$ ta có hàm số $y=x+3$.\n\nCho $x=0$ thì $y=3$, ta được điểm $B(0;3)$.\n\nCho $y=0$ thì $x=-3$, ta được điểm $A(-3;0)$.\n\nĐồ thị của hàm số là đường thẳng đi qua hai điểm $A(-3;0)$ và $B(0;3)$ (xem hình).\n\nc) Điểm trên đường thẳng $y=2x-5$ có hoành độ $3$ có tung độ là $y=2\\cdot3-5=1$.\n\nVậy giao điểm là $(3;1)$.\n\nGiao điểm này thuộc $(d)$ nên:\n\n$1=(2m-1)\\cdot3+3$\n\n$(2m-1)\\cdot3=-2$\n\n$2m-1=-\\dfrac{2}{3}$\n\n$2m=\\dfrac{1}{3}$\n\n$m=\\dfrac{1}{6}$\n\nGiá trị $m=\\dfrac{1}{6}$ thoả mãn $m\\neq\\dfrac{1}{2}$.\n\nKhi đó $(d)$ có hệ số góc $-\\dfrac{2}{3}\\neq2$ nên $(d)$ cắt đường thẳng $y=2x-5$, và giao điểm là $(3;1)$.\n\nVậy $m=\\dfrac{1}{6}$.\n\nd) Đường thẳng $(d)$ song song với $y=4x-7$ khi:\n\n$2m-1=4$ và $3\\neq-7$ (hai tung độ gốc khác nhau).\n\nTừ $2m-1=4$ suy ra $2m=5$, do đó $m=\\dfrac{5}{2}$.\n\nGiá trị $m=\\dfrac{5}{2}$ thoả mãn $m\\neq\\dfrac{1}{2}$.\n\nVậy $m=\\dfrac{5}{2}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1080000001064",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(1-m)x+m-1$ ($m$ là tham số, $m\\neq1$) có đồ thị hàm số là đường thẳng $(d)$.\na) Với giá trị nào của $m$ thì đồ thị hàm số đi qua điểm $M(2;1)$. Hãy vẽ đồ thị của hàm số trên với giá trị $m$ vừa tìm được.\nb) Tìm $m$ để đồ thị hàm số cắt trục tung tại điểm có tung độ bằng $-3$.\nc) Tìm điểm cố định mà đường thẳng $(d)$ luôn đi qua với mọi giá trị của $m$.\nd) Tìm $m$ để $(d)$ tạo với các trục toạ độ $Ox$, $Oy$ một tam giác có diện tích bằng $2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý c dùng đẳng thức đúng với mọi $m$, nên chỉ cần thử hai giá trị $m$ cụ thể rồi kiểm tra lại; ý d dùng giao điểm của $(d)$ với hai trục để tính diện tích tam giác vuông.\n\n**Bước 1.** Ý a và b: thay toạ độ điểm đã cho vào công thức hàm số để có một đẳng thức chỉ chứa $m$ rồi tìm $m$; ở ý b điểm cần dùng là $(0;-3)$ vì nó nằm trên trục tung.\n\n**Bước 2.** Ý a (vẽ): thay $m$ vừa tìm để được hàm số cụ thể, lập bảng giá trị hai điểm rồi nối thành đường thẳng.\n\n**Bước 3.** Ý c: điểm cố định có toạ độ không đổi dù $m$ lấy giá trị nào, nên thay hai giá trị $m$ khác $1$ vào công thức để tìm toạ độ, rồi thử lại với $m$ tuỳ ý.\n\n**Bước 4.** Ý d: tìm giao điểm của $(d)$ với $Ox$ (cho $y=0$) và với $Oy$ (cho $x=0$); hai giao điểm cùng gốc $O$ tạo tam giác vuông tại $O$.\n\n**Bước 5.** Diện tích tam giác vuông bằng nửa tích hai cạnh góc vuông, đặt bằng $2$ để tìm độ dài đoạn trên trục tung, rồi suy ra $m$ và đối chiếu điều kiện $m\\neq1$.\n\n**Phần 2. Trình bày**\n\na) Đồ thị đi qua $M(2;1)$ nên thay $x=2$, $y=1$ vào $y=(1-m)x+m-1$ ta được:\n\n$1=(1-m)\\cdot2+m-1$\n\n$1=2-2m+m-1$\n\n$1=1-m$\n\n$m=0$\n\nGiá trị $m=0$ thoả mãn $m\\neq1$.\n\nVới $m=0$ ta có hàm số $y=x-1$.\n\nCho $x=0$ thì $y=-1$, ta được điểm $B(0;-1)$.\n\nCho $y=0$ thì $x=1$, ta được điểm $A(1;0)$.\n\nĐồ thị của hàm số là đường thẳng đi qua hai điểm $B(0;-1)$ và $A(1;0)$ (xem hình).\n\nVậy $m=0$.\n\nb) Đồ thị cắt trục tung tại điểm có tung độ $-3$ nên đi qua điểm $(0;-3)$.\n\nThay $x=0$, $y=-3$ vào $y=(1-m)x+m-1$ ta được:\n\n$-3=(1-m)\\cdot0+m-1$\n\n$-3=m-1$\n\n$m=-2$\n\nGiá trị $m=-2$ thoả mãn $m\\neq1$.\n\nVậy $m=-2$.\n\nc) Gọi $I(x_0;y_0)$ là điểm cố định mà $(d)$ luôn đi qua với mọi $m$, tức là $y_0=(1-m)x_0+m-1$ với mọi $m\\neq1$.\n\nVới $m=0$ thì $y_0=x_0-1$.\n\nVới $m=2$ thì $y_0=(1-2)x_0+2-1=-x_0+1$.\n\nDo đó $x_0-1=-x_0+1$, suy ra $2x_0=2$ nên $x_0=1$, và $y_0=1-1=0$.\n\nThử lại: với $x=1$, $y=(1-m)\\cdot1+m-1=0$ với mọi $m$, nên $(d)$ luôn đi qua điểm $(1;0)$.\n\nVậy điểm cố định cần tìm là $I(1;0)$.\n\nd) Cho $y=0$ thì $(1-m)x+m-1=0$, tức là $(1-m)x=1-m$.\n\nVì $m\\neq1$ nên $1-m\\neq0$, do đó $x=1$.\n\nVậy $(d)$ cắt trục $Ox$ tại $A(1;0)$, suy ra $OA=1$.\n\nCho $x=0$ thì $y=m-1$.\n\nVậy $(d)$ cắt trục $Oy$ tại $B(0;m-1)$, suy ra $OB=|m-1|$.\n\nVì $m\\neq1$ nên $B$ khác $O$, và tam giác $OAB$ vuông tại $O$.\n\nDiện tích tam giác $OAB$ là $S=\\dfrac{1}{2}\\cdot OA\\cdot OB=\\dfrac{1}{2}\\cdot1\\cdot|m-1|$.\n\nTheo đề $S=2$ nên:\n\n$\\dfrac{1}{2}\\cdot|m-1|=2$\n\n$|m-1|=4$\n\nDo đó $m-1=4$ hoặc $m-1=-4$.\n\nSuy ra $m=5$ hoặc $m=-3$.\n\nCả hai giá trị đều thoả mãn $m\\neq1$.\n\nVậy $m=5$ hoặc $m=-3$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)"
+ },
+ {
+  "ma_cau": "T1080000001066",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=f(x)=40x-20$. Giá trị của $f(6)$ bằng:",
+  "lua_chon": [
+   "$f(6)=240$",
+   "$f(6)=220$",
+   "$f(6)=-20$",
+   "$f(6)=-560$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $f(6)$ là giá trị của hàm số tại $x=6$, nghĩa là thay $x$ bằng $6$ trong công thức.\n\n**Bước 1.** Đọc kí hiệu $f(6)$: đó là giá trị của $y=f(x)$ khi biến $x$ nhận giá trị $6$.\n\n**Bước 2.** Thay $x=6$ vào công thức $40x-20$, giữ nguyên thứ tự: nhân trước, trừ sau.\n\n**Bước 3.** Đối chiếu số tính được với bốn phương án.\n\n**Phần 2. Trình bày**\n\nThay $x=6$ vào $f(x)=40x-20$ ta được:\n\n$f(6)=40 \\cdot 6-20$\n\n$f(6)=240-20$\n\n$f(6)=220$\n\nChọn B.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Phòng GD-ĐT Nam Từ Liêm, Hà Nội (Đề số 02)"
+ },
+ {
+  "ma_cau": "T1080000001069",
+  "loai": "trac_nghiem",
+  "de": "Điểm nào dưới đây thuộc đồ thị hàm số $y=2x+3$?",
+  "lua_chon": [
+   "$O(0;0)$",
+   "$Q(-1;-1)$",
+   "$M(-1;1)$",
+   "$N(1;3)$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** điểm thuộc đồ thị khi toạ độ của nó nghiệm đúng công thức hàm số, tức là thay hoành độ vào thì ra đúng tung độ.\n\n**Bước 1.** Với mỗi điểm, lấy hoành độ thay vào vế phải $2x+3$ để tính tung độ ứng với hoành độ đó.\n\n**Bước 2.** So tung độ vừa tính với tung độ đã cho của điểm.\n\n**Bước 3.** Chọn điểm có hai tung độ bằng nhau.\n\n**Phần 2. Trình bày**\n\nĐiểm $O(0;0)$: với $x=0$ thì $y=2 \\cdot 0+3=3\\ne 0$ nên $O$ không thuộc đồ thị.\n\nĐiểm $Q(-1;-1)$: với $x=-1$ thì $y=2 \\cdot (-1)+3=1\\ne -1$ nên $Q$ không thuộc đồ thị.\n\nĐiểm $M(-1;1)$: với $x=-1$ thì $y=2 \\cdot (-1)+3=1$ nên $M$ thuộc đồ thị.\n\nĐiểm $N(1;3)$: với $x=1$ thì $y=2 \\cdot 1+3=5\\ne 3$ nên $N$ không thuộc đồ thị.\n\nChọn C.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Phòng GD-ĐT Nam Từ Liêm, Hà Nội (Đề số 02)"
+ },
+ {
+  "ma_cau": "T1080000001074",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng thu mua gạo cho biết: Giá nhập vào của $1$ kg gạo tám Hải hậu là $20\\,000$ đồng. Gọi $y$ (đồng) là số tiền cửa hàng phải trả để nhập $x$ (kg) gạo tám Hải hậu.\n1) Em hãy viết công thức biểu thị số tiền $y$ (đồng) theo $x$ (kg). Hỏi $y$ có phải là hàm số của $x$ không? Vì sao?\n2) Biết cửa hàng đó phải trả số tiền $19\\,800\\,000$ đồng để nhập gạo tám Hải hậu. Hỏi cửa hàng đã thu mua được bao nhiêu ki-lô-gam gạo tám Hải hậu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền bằng đơn giá nhân số ki-lô-gam; còn ý 2 là biết $y$ và đi tìm $x$ từ công thức ở ý 1.\n\n**Bước 1.** Ý 1: lập công thức bằng cách lấy giá của $1$ kg nhân với số ki-lô-gam $x$.\n\n**Bước 2.** Ý 1: kiểm tra định nghĩa hàm số — mỗi giá trị của $x$ có xác định được đúng một giá trị của $y$ hay không.\n\n**Bước 3.** Ý 2: thay số tiền đã cho vào vị trí của $y$ trong công thức.\n\n**Bước 4.** Ý 2: tìm $x$ bằng quy tắc tìm thừa số chưa biết (lấy tích chia cho thừa số đã biết), rồi trả lời kèm đơn vị.\n\n**Phần 2. Trình bày**\n\n1) Số tiền phải trả để nhập $x$ (kg) gạo là:\n\n$y=20\\,000x$ (đồng), với $x>0$.\n\nMỗi giá trị của $x$ ta tính được đúng một giá trị tương ứng của $y$ nên $y$ là hàm số của $x$.\n\n2) Khi $y=19\\,800\\,000$ thì $20\\,000x=19\\,800\\,000$.\n\n$x=19\\,800\\,000:20\\,000$\n\n$x=990$\n\nVậy cửa hàng đã thu mua được $990$ kg gạo tám Hải hậu.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Phòng GD-ĐT Nam Từ Liêm, Hà Nội (Đề số 02)"
+ },
+ {
+  "ma_cau": "T1080000001153",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $4(x+2)-3x-6=0$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bỏ ngoặc, thu gọn vế trái rồi chuyển vế để tìm $x$.\n\n**Bước 1.** Nhân $4$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n\n**Bước 2.** Gom các hạng tử chứa $x$ và các số hạng tự do ở vế trái.\n\n**Bước 3.** Chuyển số hạng tự do sang vế phải (đổi dấu) để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$4(x+2)-3x-6=0$\n\n$4x+8-3x-6=0$\n\n$x+2=0$\n\n$x=-2$\n\nVậy $x=-2$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Chương Mỹ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001226",
+  "loai": "trac_nghiem",
+  "de": "Hàm số $y=ax+b$ không là hàm số bậc nhất khi",
+  "lua_chon": [
+   "$a=0$",
+   "$a\\ne 0$.",
+   "$a>0$.",
+   "$a<0$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hàm số $y=ax+b$ là hàm số bậc nhất khi và chỉ khi hệ số $a$ **khác 0**.\n\n**Bước 1.** Nhắc lại định nghĩa: hàm số bậc nhất có dạng $y=ax+b$ với $a$, $b$ là hai số cho trước và $a\\ne 0$.\n\n**Bước 2.** Đề hỏi khi nào **không** phải hàm số bậc nhất, tức là điều kiện của $a$ bị vi phạm.\n\n**Bước 3.** Chọn phương án nêu giá trị của $a$ làm điều kiện của định nghĩa không còn đúng.\n\n**Phần 2. Trình bày**\n\nHàm số $y=ax+b$ là hàm số bậc nhất khi $a\\ne 0$.\n\nDo đó hàm số không là hàm số bậc nhất khi $a=0$ (lúc đó công thức chỉ còn $y=b$).\n\nChọn A.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thạch Thất, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001227",
+  "loai": "trac_nghiem",
+  "de": "Biết đồ thị hàm số $y=ax+1$ đi qua điểm $A(2;0)$. Giá trị của $a$ là",
+  "lua_chon": [
+   "$a=-\\dfrac{1}{4}$.",
+   "$a=-1$.",
+   "$a=-\\dfrac{1}{2}$.",
+   "$a=\\dfrac{1}{2}$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** điểm nằm trên đồ thị thì toạ độ của nó **thoả mãn** công thức hàm số.\n\n**Bước 1.** Lấy hoành độ và tung độ của điểm $A$ để thay vào $x$ và $y$ trong công thức $y=ax+1$.\n\n**Bước 2.** Thu được một đẳng thức chỉ chứa $a$; chuyển vế để đưa hạng tử chứa $a$ về một bên.\n\n**Bước 3.** Chia hai vế cho hệ số của $a$ rồi so với các phương án.\n\n**Phần 2. Trình bày**\n\nVì đồ thị hàm số $y=ax+1$ đi qua điểm $A(2;0)$ nên thay $x=2$, $y=0$ vào ta được:\n\n$0=a \\cdot 2+1$\n\n$2a=-1$\n\n$a=-\\dfrac{1}{2}$\n\nChọn C.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thạch Thất, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001231",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $2(x-4)+5x=-9$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bỏ ngoặc, gom các hạng tử chứa $x$ lại, rồi chuyển vế để tìm $x$.\n\n**Bước 1.** Nhân $2$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n\n**Bước 2.** Cộng các hạng tử chứa $x$ ở vế trái thành một hạng tử.\n\n**Bước 3.** Chuyển hạng tử tự do sang vế phải (đổi dấu), rồi chia hai vế cho hệ số của $x$.\n\n**Phần 2. Trình bày**\n\n$2(x-4)+5x=-9$\n\n$2x-8+5x=-9$\n\n$7x-8=-9$\n\n$7x=-9+8$\n\n$7x=-1$\n\n$x=-\\dfrac{1}{7}$\n\nVậy $x=-\\dfrac{1}{7}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thạch Thất, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001304",
+  "loai": "trac_nghiem",
+  "de": "Điểm $M$ trong mặt phẳng tọa độ $Oxy$ dưới đây có tọa độ:",
+  "lua_chon": [
+   "$(-1;1)$",
+   "$(-2;1)$",
+   "$(1;-1)$",
+   "$(1;-2)$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tọa độ của một điểm viết theo thứ tự (hoành độ; tung độ), mỗi số tìm được bằng cách hạ đường vuông góc xuống trục tương ứng.\n\n**Bước 1.** Từ điểm $M$ kẻ đường thẳng vuông góc với trục hoành; điểm cắt trục cho biết hoành độ, nhớ đếm đúng số đơn vị tính từ gốc $O$.\n\n**Bước 2.** Từ điểm $M$ kẻ đường thẳng vuông góc với trục tung; điểm cắt trục cho biết tung độ.\n\n**Bước 3.** Chú ý dấu: điểm nằm bên trái gốc $O$ thì hoành độ âm, nằm phía trên trục hoành thì tung độ dương; ghép hai số theo thứ tự (hoành độ; tung độ) rồi chọn phương án.\n\n**Phần 2. Trình bày**\n\nTừ $M$ hạ đường vuông góc xuống trục hoành, nó cắt trục tại điểm cách gốc $O$ hai đơn vị về bên trái nên hoành độ của $M$ là $-2$.\n\nTừ $M$ kẻ đường vuông góc với trục tung, nó cắt trục tại điểm $1$ nên tung độ của $M$ là $1$.\n\nVậy $M(-2;1)$.\n\nChọn B.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000001306",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hàm số $y=f(x)=2x-3$. Tính $f(4)$.",
+  "dap_an": "5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $f(4)$ là giá trị của hàm số tại $x=4$, nên chỉ cần thay $x$ bằng $4$ vào công thức.\n\n**Bước 1.** Đọc ký hiệu $f(4)$ như \"giá trị của hàm số khi $x$ bằng $4$\".\n\n**Bước 2.** Thay $x=4$ vào biểu thức $2x-3$, đặt số $4$ vào đúng chỗ của $x$.\n\n**Bước 3.** Tính phép nhân trước, phép trừ sau.\n\n**Phần 2. Trình bày**\n\n$f(4)=2 \\cdot 4-3$\n\n$=8-3$\n\n$=5$\n\nVậy $f(4)=5$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000001307",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$: $x(x+2)-x^2=4$",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức với đa thức để bỏ ngoặc thì hạng tử $x^2$ ở hai vế trừ nhau hết, chỉ còn một hạng tử chứa $x$.\n\n**Bước 1.** Nhân $x$ với từng hạng tử trong ngoặc để bỏ dấu ngoặc.\n\n**Bước 2.** Thu gọn vế trái: hai hạng tử bậc hai đối nhau nên triệt tiêu.\n\n**Bước 3.** Chuyển vế, chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x(x+2)-x^2=4$\n\n$x^2+2x-x^2=4$\n\n$2x=4$\n\n$x=2$\n\nVậy $x=2$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000001311",
+  "loai": "tu_luan",
+  "de": "Giá cước điện thoại cố định của một hãng viễn thông bao gồm cước thuê bao là $22\\,000$ đồng/tháng và cước gọi là $800$ đồng/phút.\na) Viết công thức tính số tiền cước điện thoại $y$ (đồng) phải trả trong tháng khi gọi $x$ phút.\nb) Tính số tiền cước điện thoại phải trả khi gọi $75$ phút.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng tiền = tiền cố định hằng tháng + tiền gọi; tiền gọi tỉ lệ với số phút nên bằng đơn giá nhân số phút.\n\n**Bước 1.** Ý a: tách tiền phải trả làm hai phần, phần cố định không phụ thuộc số phút và phần thay đổi theo số phút gọi $x$.\n\n**Bước 2.** Ý a: viết phần thay đổi bằng đơn giá mỗi phút nhân $x$, rồi cộng với phần cố định để được công thức $y$ theo $x$.\n\n**Bước 3.** Ý b: thay số phút đã cho vào công thức ở ý a rồi tính, nhớ ghi đơn vị đồng.\n\n**Phần 2. Trình bày**\n\na) Số tiền cước gọi trong tháng là $800x$ (đồng).\n\nSố tiền cước điện thoại phải trả là:\n\n$y=800x+22\\,000$ (đồng).\n\nb) Khi gọi $75$ phút thì $x=75$, ta có:\n\n$y=800 \\cdot 75+22\\,000$\n\n$=60\\,000+22\\,000$\n\n$=82\\,000$ (đồng).\n\nVậy khi gọi $75$ phút phải trả $82\\,000$ đồng.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000001366",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $f(x)=-x^2+1$, giá trị của hàm số tại $x=-3$ là:",
+  "lua_chon": [
+   "$10$",
+   "$-8$",
+   "$-10$",
+   "$8$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của hàm số tại $x=-3$ là kết quả của biểu thức $f(x)$ khi thay $x$ bằng $-3$; số âm thay vào phải đặt trong ngoặc.\n\n**Bước 1.** Thay $x=-3$ vào biểu thức $-x^2+1$, viết số $-3$ trong ngoặc.\n\n**Bước 2.** Tính luỹ thừa của $(-3)$ trước: luỹ thừa bậc chẵn của số âm là số dương.\n\n**Bước 3.** Giữ nguyên dấu trừ đứng trước $x^2$ trong biểu thức, rồi cộng với $1$.\n\n**Chú ý:** dấu trừ trong $-x^2$ là dấu của cả luỹ thừa, không nằm trong luỹ thừa; viết nhầm $-3^2$ cho $(-3)^2$ là lỗi hay gặp.\n\n**Phần 2. Trình bày**\n\n$f(-3)=-(-3)^2+1$\n\n$=-9+1$\n\n$=-8$\n\nChọn B.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội (mã đề 801)"
+ },
+ {
+  "ma_cau": "T1080000001380",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x(x^2+2)-x^3=8$",
+  "dap_an": "4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức vào ngoặc ở vế trái, hạng tử $x^3$ triệt tiêu nên chỉ còn lại một hạng tử bậc nhất.\n\n**Bước 1.** Nhân $x$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n\n**Bước 2.** Thu gọn vế trái: hai hạng tử bậc ba đối nhau sẽ mất đi.\n\n**Bước 3.** Chuyển các số sang một vế (quy tắc chuyển vế) rồi chia hai vế cho hệ số của $x$.\n\n**Phần 2. Trình bày**\n\n$x(x^2+2)-x^3=8$\n\n$x^3+2x-x^3=8$\n\n$2x=8$\n\n$x=8:2$\n\n$x=4$\n\nVậy $x=4$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000244",
+  "loai": "tu_luan",
+  "de": "Khu vườn của nhà bác Trường có dạng hình vuông. Bác Trường muốn dành một mảnh đất có dạng hình chữ nhật ở góc khu vườn để trồng rau (như hình bên). Biết diện tích mảnh đất không trồng rau bằng $475$ ($m^2$).\na) Viết biểu thức biểu thị chiều dài, chiều rộng và diện tích mảnh đất trồng rau.\nb) Tính kích thước $x$ của khu vườn hình vuông.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích phần **không** trồng rau bằng diện tích cả khu vườn trừ diện tích mảnh trồng rau; khi trừ, hạng tử $x^2$ triệt tiêu nên chỉ còn một biểu thức bậc nhất theo $x$.\n\n**Bước 1.** Ý a: đọc hình, chiều dài và chiều rộng mảnh đất trồng rau bằng cạnh $x$ của vườn trừ đi phần $10$ m ở phía trên và phần $15$ m ở phía trái.\n\n**Bước 2.** Ý a: so sánh hai biểu thức vừa có để biết cạnh nào dài hơn (chiều dài), rồi nhân chiều dài với chiều rộng, thực hiện nhân đa thức với đa thức.\n\n**Bước 3.** Ý b: viết diện tích phần không trồng rau bằng diện tích khu vườn trừ diện tích mảnh trồng rau, bỏ ngoặc và thu gọn.\n\n**Bước 4.** Ý b: cho biểu thức vừa thu gọn bằng $475$ theo đề, rồi chuyển vế và chia để tìm $x$.\n\n**Chú ý:** khi lấy diện tích khu vườn trừ diện tích mảnh trồng rau, trước ngoặc là dấu trừ nên khi bỏ ngoặc phải đổi dấu mọi hạng tử bên trong; chiều dài là cạnh lớn hơn trong hai cạnh.\n\n**Phần 2. Trình bày**\n\na) Chiều dài mảnh đất trồng rau là $x-10$ (m).\n\nChiều rộng mảnh đất trồng rau là $x-15$ (m).\n\nDiện tích mảnh đất trồng rau là:\n\n$(x-10)(x-15)=x^2-15x-10x+150=x^2-25x+150$ ($m^2$)\n\nb) Diện tích khu vườn hình vuông là $x^2$ ($m^2$).\n\nDiện tích phần không trồng rau là:\n\n$x^2-(x^2-25x+150)=x^2-x^2+25x-150=25x-150$ ($m^2$)\n\nTheo đề, diện tích phần không trồng rau bằng $475$ ($m^2$) nên:\n\n$25x-150=475$\n\n$25x=475+150=625$\n\n$x=625:25=25$\n\nVậy khu vườn hình vuông có cạnh $x=25$ (m).",
+  "co_hinh": true
+ }
+]

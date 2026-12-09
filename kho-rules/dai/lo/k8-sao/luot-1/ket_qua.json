@@ -1,0 +1,1597 @@
+[
+ {
+  "ma_cau": "T1080000001052",
+  "dang_bai_id": "NDB00696",
+  "chac": "vua",
+  "ly_do": "(f) ý a,b không HĐT; ý cuối tách tổng hai bình phương độc lập, không xy.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001053",
+  "dang_bai_id": "NDB00971",
+  "chac": "cao",
+  "ly_do": "Tính nhanh số bằng bình phương tổng (C#4).",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001054",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt 3xy chung, ngoặc còn lại là nhị thức bậc nhất.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001055",
+  "dang_bai_id": "NDB00691",
+  "chac": "cao",
+  "ly_do": "Đúng một tích (A−B)(A²+AB+B²) thành hiệu hai lập phương.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001056",
+  "dang_bai_id": "NDB03832",
+  "chac": "vua",
+  "ly_do": "(f) ý a thu thập gián tiếp thuộc mục D chưa có dạng; ý b phân loại dữ liệu.",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001057",
+  "dang_bai_id": "NDB00982",
+  "chac": "vua",
+  "ly_do": "Bài thực tế lập x^3-x=120, nhẩm nghiệm 5 rồi tách; không chắc dạng.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00980",
+  "ly_do_2": "Nhóm (x^3-125)-(x-5) rồi đặt chung."
+ },
+ {
+  "ma_cau": "T1080000001058",
+  "dang_bai_id": "NDB03878",
+  "chac": "cao",
+  "ly_do": "Đọc hệ số góc của y=-3x+2, không kèm điểm.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001059",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Thay x=-6 vào y=x/2+3 để tính giá trị hàm số.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001060",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài nhiều ý có ý rút gọn B; C#2 chốt.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001061",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập y rồi tính y tại x=3, xét đủ tiền; C#3 có ý tính.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001062",
+  "dang_bai_id": "NDB00469",
+  "chac": "vua",
+  "ly_do": "(d) 00469 thiếu mô tả; cho a³+b³+c³=3abc.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001063",
+  "dang_bai_id": "NDB03876",
+  "chac": "vua",
+  "ly_do": "(f) Bốn ý rải qua điểm, vẽ, cắt tại hoành độ, song song.",
+  "cd": "NCD00281",
+  "dang_bai_id_2": "NDB03882",
+  "ly_do_2": "Ý d tìm m để song song, không cho điểm."
+ },
+ {
+  "ma_cau": "T1080000001064",
+  "dang_bai_id": "NDB03885",
+  "chac": "vua",
+  "ly_do": "(f) Ý a qua điểm, b cắt trục tung, c điểm cố định, d tam giác diện tích.",
+  "cd": "NCD00281",
+  "dang_bai_id_2": "NDB03876",
+  "ly_do_2": "Ý a tìm m khi đồ thị đi qua điểm M, kèm vẽ."
+ },
+ {
+  "ma_cau": "T1080000001065",
+  "dang_bai_id": "NDB00973",
+  "chac": "vua",
+  "ly_do": "Hai bình phương rút gọn; cũng có thể coi A²−B² thành tích.",
+  "cd": "NCD00154",
+  "dang_bai_id_2": "NDB00692",
+  "ly_do_2": "Hiệu hai bình phương với A=x+3, B=x−3."
+ },
+ {
+  "ma_cau": "T1080000001066",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Cho f(x)=40x-20, tính f(6) bằng thay x.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001067",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định, mẫu khác 0.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001068",
+  "dang_bai_id": "NDB03842",
+  "chac": "cao",
+  "ly_do": "Tìm đa thức P chưa biết trong đẳng thức hai phân thức.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001069",
+  "dang_bai_id": "NDB03876",
+  "chac": "cao",
+  "ly_do": "Chọn điểm thuộc đồ thị y=2x+3.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001070",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút a chung, ngoặc là HĐT nhìn thấy ngay (C#1).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001071",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "Phân tích a^2-9 bằng HĐT rồi đặt (a-3) chung; ranh giới 00472.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00472",
+  "ly_do_2": "Đề có sẵn ngoặc (a-3) chung sau khi lộ ra."
+ },
+ {
+  "ma_cau": "T1080000001072",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân hai phân thức.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001073",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Nhiều ý có chứng minh A=P+Q; C#2 chốt.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001074",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập y=20000x rồi tìm x biết y; C#3 có ý tìm x.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001075",
+  "dang_bai_id": "NDB03852",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: điều kiện x+y+z=0 biến đổi, có thể NCD00154] Cho x+y+z=0 dùng viết lại từng mẫu rồi tính tổng.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001076",
+  "dang_bai_id": "NDB01356",
+  "chac": "vua",
+  "ly_do": "(d) 01356 thiếu lý thuyết; rào ba mặt, diện tích lớn nhất.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001106",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phân thức nghịch đảo (mục D).",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001107",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn một phân thức.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001108",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Chỉ phép chia, không cộng trừ, không ngoặc.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001109",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết thời gian thành phân thức theo x.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001110",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chọn điều kiện xác định: mẫu khác 0.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001111",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Nhiều ý có chứng tỏ B=...; C#2 chốt.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001112",
+  "dang_bai_id": "NDB03853",
+  "chac": "vua",
+  "ly_do": "Ba ý viết phân thức theo x, ý d tìm x để bằng nhau.",
+  "cd": "NCD00280",
+  "dang_bai_id_2": "NDB03849",
+  "ly_do_2": "Ý d giải hiệu bằng 0 tìm x."
+ },
+ {
+  "ma_cau": "T1080000001113",
+  "dang_bai_id": "NDB01356",
+  "chac": "vua",
+  "ly_do": "(d) 01356 thiếu lý thuyết; giá thuê tăng, doanh thu lớn nhất.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001129",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Một HĐT kèm phép chia đa thức, hỏi rút gọn.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001130",
+  "dang_bai_id": "NDB00683",
+  "chac": "cao",
+  "ly_do": "Hai biến, rút gọn bằng nhân đa thức rồi thay số; không HĐT dạng tích.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001131",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt 3xy chung, đơn thức.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001132",
+  "dang_bai_id": "NDB00976",
+  "chac": "cao",
+  "ly_do": "Bốn hạng tử nhóm 2–2, ngoặc (x-y) chung, x^2+4 không phân tích tiếp.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001133",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3–1: (x+y)^2-5^2, hiệu hai bình phương.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001134",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "Tìm x, tích hai ngoặc chứa x, x² triệt tiêu ra bậc nhất, không HĐT.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001135",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, rút x chung rồi ngoặc là HĐT nhìn thấy ngay.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001136",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, ngoặc (x+5) chung sau đổi dấu.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001137",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "Khai triển x(x-1) rồi nhóm 2–2 bốn hạng tử.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00979",
+  "ly_do_2": "Có thể coi (x-1) chung sau HĐT x^3-1."
+ },
+ {
+  "ma_cau": "T1080000001138",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Có ý lập bảng từ biểu đồ, không vẽ; mục C #1.",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001139",
+  "dang_bai_id": "NDB01356",
+  "chac": "vua",
+  "ly_do": "(d)(e) thực tế diện tích; nghi đề lỗi: lời giải bảo không có GTNN.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001147",
+  "dang_bai_id": "NDB00664",
+  "chac": "cao",
+  "ly_do": "Đếm biểu thức là đơn thức trong danh sách.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001148",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "Đa thức chia cho đơn thức, chia từng hạng tử.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001149",
+  "dang_bai_id": "NDB00689",
+  "chac": "cao",
+  "ly_do": "Điền hạng tử thiếu của bình phương tổng.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001150",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút 5x chung, ngoặc là HĐT nhìn thấy ngay (C#1).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001151",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhị thức A^2-B^2 với A=2x+1, B=x.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001152",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "Nhiều biến, có nhân và chia đơn–đa thức rồi thu gọn.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001153",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Số × ngoặc, bỏ ngoặc thu gọn ra bậc nhất.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001154",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, rút x chung, ngoặc là HĐT nhìn thấy ngay.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001155",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Có ý vẽ biểu đồ cột kép từ bảng số liệu.",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001156",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Nhiều ý có rút gọn P=B:A; C#2 chốt.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001157",
+  "dang_bai_id": "NDB00466",
+  "chac": "vua",
+  "ly_do": "(d) 00466 thiếu lý thuyết; giả thiết tổng nghịch đảo (C#8).",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001220",
+  "dang_bai_id": "NDB00664",
+  "chac": "cao",
+  "ly_do": "Chọn biểu thức là đơn thức; phương án nhiễu có biến ở mẫu.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001221",
+  "dang_bai_id": "NDB00664",
+  "chac": "vua",
+  "ly_do": "Nhận biết đơn thức thu gọn; sổ chưa có dạng riêng (mục D chưa ghi).",
+  "cd": "NCD00153",
+  "dang_bai_id_2": "NDB00665",
+  "ly_do_2": "Xét hệ số và phần biến của đơn thức."
+ },
+ {
+  "ma_cau": "T1080000001222",
+  "dang_bai_id": "NDB00689",
+  "chac": "cao",
+  "ly_do": "Điền chỗ trống của (x+1)² khai triển.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001223",
+  "dang_bai_id": "NDB00691",
+  "chac": "cao",
+  "ly_do": "Viết hiệu hai lập phương thành tích.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001224",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Rút gọn một phân thức đơn thức.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001225",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Chỉ phép chia hai phân thức.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001226",
+  "dang_bai_id": "NDB03875",
+  "chac": "cao",
+  "ly_do": "Điều kiện a≠0 để y=ax+b là hàm bậc nhất.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001227",
+  "dang_bai_id": "NDB03876",
+  "chac": "cao",
+  "ly_do": "Đồ thị qua A(2;0) đủ toạ độ, tìm a; C#5 chốt.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001228",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhị thức x^2-9 phân tích thành nhân tử (C#2).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001229",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút y chung, ngoặc là HĐT nhìn thấy ngay (C#1).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001230",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3–1: (x+y)^2-3^2.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001231",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Số × ngoặc, bỏ ngoặc rồi chuyển vế.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001232",
+  "dang_bai_id": "NDB00979",
+  "chac": "vua",
+  "ly_do": "Phải khai triển ra x^3-x^2=0 rồi đặt x^2 chung; có thể thuộc NCD00153 NDB00687 (C#4).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001233",
+  "dang_bai_id": "NDB03848",
+  "chac": "vua",
+  "ly_do": "Rút gọn P=A+B rồi tính giá trị; dạng sau thắng.",
+  "cd": "NCD00280",
+  "dang_bai_id_2": "NDB03845",
+  "ly_do_2": "Chỉ cộng hai phân thức, mẫu bình phương."
+ },
+ {
+  "ma_cau": "T1080000001234",
+  "dang_bai_id": "NDB01424",
+  "chac": "vua",
+  "ly_do": "(d) 01424 thiếu lý thuyết; cho a+b, ab tự triệt tiêu.",
+  "cd": "NCD00154",
+  "dang_bai_id_2": "NDB00970",
+  "ly_do_2": "Cho một giá trị a+b, gom về lập phương."
+ },
+ {
+  "ma_cau": "T1080000001235",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "Một tích đơn thức nhân đa thức.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001236",
+  "dang_bai_id": "NDB00672",
+  "chac": "cao",
+  "ly_do": "Hiệu hai đa thức có ngoặc, bỏ ngoặc gộp đồng dạng.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001237",
+  "dang_bai_id": "NDB00688",
+  "chac": "cao",
+  "ly_do": "Khai triển đúng một bình phương hiệu.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001238",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "Rút trước cụm để lộ ngoặc (x+2) chung sau đổi dấu.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001239",
+  "dang_bai_id": "NDB00683",
+  "chac": "cao",
+  "ly_do": "Cho x, y, tính giá trị biểu thức hai biến.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001240",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Hai HĐT kèm phép chia, hỏi rút gọn.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001241",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "Tích hai ngoặc cùng chứa x, x² triệt tiêu; mục C #4 chốt.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001242",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, rút 5x chung rồi hiệu hai bình phương (C#7).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001243",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút y^2 chung, ngoặc là HĐT nhìn thấy ngay (C#1).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001244",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "Dùng HĐT hiệu hai lập phương để lộ (x-2) rồi đặt chung.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00472",
+  "ly_do_2": "Đề có sẵn ngoặc x(x-2) chung với x^3-8."
+ },
+ {
+  "ma_cau": "T1080000001245",
+  "dang_bai_id": "NDB00468",
+  "chac": "vua",
+  "ly_do": "(d) 00468 thiếu lý thuyết; a+b+c và a²+b²+c², ra a=b=c.",
+  "cd": "NCD00154",
+  "dang_bai_id_2": "NDB00696",
+  "ly_do_2": "Cộng điều kiện ra tổng bình phương độc lập (C#9)."
+ },
+ {
+  "ma_cau": "T1080000001246",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Hai HĐT kèm cộng hằng số, hỏi rút gọn.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001247",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "HĐT tổng hai lập phương kèm phép nhân khác, rút gọn.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001248",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt xy chung, đơn thức.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001249",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm 2–2 có cặp hiệu hai bình phương x^2-y^2.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001250",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3–1: (x-2y)^2-2^2.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001251",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, gọn sẵn ax^2+bx=0, đặt 3x chung.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001252",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, ngoặc x-7 chung sau đổi dấu.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001253",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "Chuyển vế, 4x^2-9 hiệu hai bình phương lộ (2x+3) chung.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00979",
+  "ly_do_2": "Đề có sẵn ngoặc 2x+3 chung."
+ },
+ {
+  "ma_cau": "T1080000001254",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "(e) đọc biểu đồ kép từ hình, số xấp xỉ; ý c mở, ý a hỏi lí do khí hậu.",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001255",
+  "dang_bai_id": "NDB01356",
+  "chac": "vua",
+  "ly_do": "(d) 01356 thiếu lý thuyết; thực tế diện tích lớn nhất.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001270",
+  "dang_bai_id": "NDB00973",
+  "chac": "vua",
+  "ly_do": "[chủ đề chưa chắc: nhân đa thức rút gọn; có thể NCD00154] Rút gọn có (x-1)^2 kèm nhân đa thức, không thay giá trị; ưu tiên 00973.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001271",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tính giá trị biểu thức có điều kiện nhờ nhóm hạng tử; gần nhất NDB00976.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001272",
+  "dang_bai_id": "NDB00475",
+  "chac": "cao",
+  "ly_do": "Trùng phương x^4-7x^2-18, hệ số 1, tách (C#6).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001273",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "Rút x chung rồi gom 3–1 hiệu hai bình phương ở bước sau.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00470",
+  "ly_do_2": "Phương pháp đầu tiên là rút x chung."
+ },
+ {
+  "ma_cau": "T1080000001274",
+  "dang_bai_id": "NDB01419",
+  "chac": "vua",
+  "ly_do": "Tìm hằng số để chia có dư cho trước; mục C #6 và dạng chưa có lý thuyết.",
+  "cd": "NCD00153",
+  "dang_bai_id_2": "NDB00678",
+  "ly_do_2": "Làm tính chia đa thức một biến, dư theo tham số."
+ },
+ {
+  "ma_cau": "T1080000001275",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Chọn biểu đồ rồi vẽ từ bảng số liệu.",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001276",
+  "dang_bai_id": "NDB01427",
+  "chac": "vua",
+  "ly_do": "(c)(f) Tìm x,y nguyên, tích sẵn =0 chứ không phải phân tích; dạng ⚠ thiếu lý thuyết.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001301",
+  "dang_bai_id": "NDB00692",
+  "chac": "cao",
+  "ly_do": "Tích (x−3)(x+3) là hiệu hai bình phương.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001302",
+  "dang_bai_id": "NDB00668",
+  "chac": "cao",
+  "ly_do": "Chọn biểu thức không phải đa thức.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001303",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001304",
+  "dang_bai_id": "NDB03874",
+  "chac": "vua",
+  "ly_do": "(e) Đọc toạ độ M trên hình mà đề không tả hình.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001305",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001306",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(4) của f(x)=2x-3.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001307",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức × ngoặc, x^2 triệt tiêu ra bậc nhất.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001308",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, ngoặc x-5 chung sau đổi dấu.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001309",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "Phân tích x^2-9 bằng HĐT lộ (x-3) chung với 4(x-3).",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00979",
+  "ly_do_2": "Đề có sẵn ngoặc x-3 ở một hạng tử."
+ },
+ {
+  "ma_cau": "T1080000001310",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Nhiều ý có chứng minh B; C#2 chốt.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001311",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Lập công thức cước rồi tính y tại x=75; C#3.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001312",
+  "dang_bai_id": "NDB00971",
+  "chac": "cao",
+  "ly_do": "Ý cuối: rút gọn rồi thay x, chỉ HĐT bậc hai.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001313",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt 2xy chung, đơn thức.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001314",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3–1: (x+1)^2-(2y)^2.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001315",
+  "dang_bai_id": "NDB00976",
+  "chac": "vua",
+  "ly_do": "Nhóm 2–2 rồi x^2-1 HĐT nhìn thấy ngay; sổ B nói HĐT bước nào cũng sang 00977.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00977",
+  "ly_do_2": "Có HĐT ở bước cuối."
+ },
+ {
+  "ma_cau": "T1080000001316",
+  "dang_bai_id": "NDB00697",
+  "chac": "vua",
+  "ly_do": "Hai biến, luôn dương, ra (a+b)²+2025; chưa khớp rõ.",
+  "cd": "NCD00154",
+  "dang_bai_id_2": "NDB00698",
+  "ly_do_2": "Chỉ còn một bình phương cộng hằng số."
+ },
+ {
+  "ma_cau": "T1080000001317",
+  "dang_bai_id": "NDB00686",
+  "chac": "cao",
+  "ly_do": "Tích hai ngoặc cùng chứa x, 6x² triệt tiêu ra bậc nhất.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001318",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, ngoặc x-5 chung sau đổi dấu.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001319",
+  "dang_bai_id": "NDB00981",
+  "chac": "vua",
+  "ly_do": "Rút x chung rồi tách -11x cho tam thức x^2-11x+30.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00979",
+  "ly_do_2": "Phương pháp đầu tiên là rút x chung."
+ },
+ {
+  "ma_cau": "T1080000001320",
+  "dang_bai_id": "NDB00971",
+  "chac": "vua",
+  "ly_do": "Cho 2x+y=1, nhóm về (2x+y)²; cách giải lẫn nhóm nhân tử.",
+  "cd": "NCD00154",
+  "dang_bai_id_2": "NDB00970",
+  "ly_do_2": "Biểu thức bậc ba gom về lập phương."
+ },
+ {
+  "ma_cau": "T1080000001321",
+  "dang_bai_id": "NDB00688",
+  "chac": "cao",
+  "ly_do": "Khai triển đúng một bình phương hiệu.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001322",
+  "dang_bai_id": "NDB00972",
+  "chac": "cao",
+  "ly_do": "Có (A−B)(A²+AB+B²), rút gọn rồi thay số.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001323",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, rút 3x chung rồi hiệu hai bình phương (C#7).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001324",
+  "dang_bai_id": "NDB00976",
+  "chac": "cao",
+  "ly_do": "Bốn hạng tử nhóm 2–2, đặt chung, không HĐT.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001325",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu (trực tiếp / gián tiếp).",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001326",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "Hỏi số liệu liên tục hay rời rạc.",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001327",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "HĐT kèm phép nhân đơn thức, hỏi rút gọn.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001328",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "Lập biểu thức diện tích thực tế, có hình; dạng chưa có lý thuyết.",
+  "cd": "NCD00153",
+  "dang_bai_id_2": "NDB00683",
+  "ly_do_2": "Ý b thay số vào biểu thức hai biến."
+ },
+ {
+  "ma_cau": "T1080000001329",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt 5xy chung, đơn thức.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001330",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3–1: (2x+1)^2-(2y)^2.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001331",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, rút x chung, ngoặc là HĐT nhìn thấy ngay.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001332",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Tìm x, bốn hạng tử sẵn có nhóm 2–2 (mẫu của dạng).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001333",
+  "dang_bai_id": "NDB01428",
+  "chac": "vua",
+  "ly_do": "(c) Tìm n để A nguyên tố bằng phân tích tích; dạng ⚠ thiếu lý thuyết.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001347",
+  "dang_bai_id": "NDB00688",
+  "chac": "cao",
+  "ly_do": "Khai triển đúng một bình phương tổng.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001348",
+  "dang_bai_id": "NDB00972",
+  "chac": "cao",
+  "ly_do": "Có (A+B)(A²−AB+B²), rút gọn rồi thay số.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001349",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, rút 2x chung rồi hiệu hai bình phương (C#7).",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001350",
+  "dang_bai_id": "NDB00976",
+  "chac": "cao",
+  "ly_do": "Bốn hạng tử nhóm 2–2, đặt chung, không HĐT.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001351",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt 5x chung, đơn thức.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001352",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3–1: (x-2)^2-y^2.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001353",
+  "dang_bai_id": "NDB00475",
+  "chac": "vua",
+  "ly_do": "Rút (y-2) chung rồi tách x^2-2x-3 ở bước sau.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00472",
+  "ly_do_2": "Phương pháp đầu tiên là ngoặc y-2 chung sau đổi dấu."
+ },
+ {
+  "ma_cau": "T1080000001354",
+  "dang_bai_id": "NDB00974",
+  "chac": "cao",
+  "ly_do": "Có HĐT phải khai triển, x² triệt tiêu ra bậc nhất.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001355",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, ngoặc x+3 chung sẵn có.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001356",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "HĐT hiệu hai lập phương lộ (x-4) chung rồi đặt chung.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00979",
+  "ly_do_2": "Đề có sẵn ngoặc x-4 ở hạng tử thứ hai."
+ },
+ {
+  "ma_cau": "T1080000001357",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ biểu đồ cột kép, không vẽ; ý đọc tính sau; mục C #1.",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001358",
+  "dang_bai_id": "NDB00469",
+  "chac": "vua",
+  "ly_do": "(d) 00469 thiếu mô tả; x+y+z=0 dùng lập phương.",
+  "cd": "NCD00154",
+  "dang_bai_id_2": "NDB01423",
+  "ly_do_2": "Ba biến đối xứng, không khớp rõ dạng nào."
+ },
+ {
+  "ma_cau": "T1080000001359",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Nhiều ý có rút gọn B; C#2 chốt.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001360",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, gọn sẵn ax^2+bx=0, đặt 3x chung.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001361",
+  "dang_bai_id": "NDB00974",
+  "chac": "vua",
+  "ly_do": "Có tích dạng HĐT nhưng lời giải nhân thẳng; có thể là tìm x đa thức NDB00686.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001362",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "Chuyển vế, x^2-4 HĐT lộ (x+2) chung.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00979",
+  "ly_do_2": "Đề có sẵn ngoặc x+2 ở hạng tử thứ hai."
+ },
+ {
+  "ma_cau": "T1080000001363",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết số sản phẩm mỗi ngày thành phân thức theo x.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001364",
+  "dang_bai_id": "NDB01356",
+  "chac": "vua",
+  "ly_do": "(d) 01356 thiếu lý thuyết; tăng giá thuê, doanh thu lớn nhất.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001365",
+  "dang_bai_id": "NDB00671",
+  "chac": "cao",
+  "ly_do": "Thu gọn dãy đơn thức đồng dạng, không ngoặc, không nhân chia.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001366",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính giá trị f(x)=-x^2+1 tại x=-3, hàm không thực tế.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001367",
+  "dang_bai_id": "NDB00689",
+  "chac": "cao",
+  "ly_do": "Điền ô trống của (x+1)² khai triển.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001368",
+  "dang_bai_id": "NDB00691",
+  "chac": "cao",
+  "ly_do": "Viết hiệu hai lập phương thành tích.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001369",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Nhiều ý có chứng minh A; C#2 chốt.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001370",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết thời gian theo x, cộng hai phân thức.",
+  "cd": "NCD00280"
+ },
+ {
+  "ma_cau": "T1080000001371",
+  "dang_bai_id": "NDB01356",
+  "chac": "vua",
+  "ly_do": "(d) 01356 thiếu lý thuyết; hình chữ nhật trong tam giác vuông cân, hình có.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001372",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "A·B là đơn thức nhân đa thức.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001373",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Lập phương hiệu kèm phép nhân, hỏi rút gọn.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001374",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "Ngoặc x-3 và 3-x, đổi dấu rồi đặt chung.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001375",
+  "dang_bai_id": "NDB00676",
+  "chac": "cao",
+  "ly_do": "Phương án đúng là đơn thức chia đơn thức.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T1080000001376",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "Hỏi số liệu rời rạc trong các dữ liệu.",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001377",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Đặt 2x chung, đơn thức.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001378",
+  "dang_bai_id": "NDB00976",
+  "chac": "cao",
+  "ly_do": "Bốn hạng tử nhóm 2–2, đặt chung, không HĐT.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001379",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3–1: (3x-y)^2-(2z)^2.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001380",
+  "dang_bai_id": "NDB03857",
+  "chac": "vua",
+  "ly_do": "(a) x^3 triệt tiêu, mô tả sổ chỉ nêu x^2; cách giải giống.",
+  "cd": "NCD00281"
+ },
+ {
+  "ma_cau": "T1080000001381",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "Phân tích x^2-25 bằng HĐT lộ (x-5) chung với 6(x-5).",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00979",
+  "ly_do_2": "Đề có sẵn ngoặc x-5 ở một hạng tử."
+ },
+ {
+  "ma_cau": "T1080000001382",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "HĐT hiệu hai lập phương lộ (x-2) chung, đổi dấu 2-x.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00979",
+  "ly_do_2": "Đề có sẵn ngoặc 2-x, 2x+4 cùng nhân tử x-2."
+ },
+ {
+  "ma_cau": "T1080000001383",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "Lập bảng từ biểu đồ, kèm tính phần trăm; không vẽ.",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001384",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chứng minh bất đẳng thức đại số bằng tổng bình phương (mục D).",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001385",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Hiệu hai lập phương kèm phép cộng khác, hỏi rút gọn.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001386",
+  "dang_bai_id": "NDB00973",
+  "chac": "cao",
+  "ly_do": "Hai HĐT kèm phép cộng trừ khác, hỏi rút gọn.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001387",
+  "dang_bai_id": "NDB01424",
+  "chac": "vua",
+  "ly_do": "(d) 01424 thiếu lý thuyết; ra a−b và a²+b², tính ab.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000001388",
+  "dang_bai_id": "NDB00478",
+  "chac": "cao",
+  "ly_do": "Bậc ba, nghiệm 2 (không ±1), tách theo x-2.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000001389",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "Nhóm 2–2 lộ 4x^2-y^2 rồi hiệu hai bình phương.",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00976",
+  "ly_do_2": "Phương pháp tạo tích là nhóm đặt chung."
+ },
+ {
+  "ma_cau": "T1080000001390",
+  "dang_bai_id": "NDB01419",
+  "chac": "vua",
+  "ly_do": "Tìm hằng số để chia có dư cho trước; mục C #6 và dạng chưa có lý thuyết.",
+  "cd": "NCD00153",
+  "dang_bai_id_2": "NDB00678",
+  "ly_do_2": "Làm tính chia đa thức một biến, dư theo tham số."
+ },
+ {
+  "ma_cau": "T1080000001391",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "Ý b chọn biểu đồ cột kép rồi vẽ; ý a đọc so sánh; mục C #1.",
+  "cd": "NCD00279"
+ },
+ {
+  "ma_cau": "T1080000001392",
+  "dang_bai_id": "NDB00698",
+  "chac": "cao",
+  "ly_do": "Có xy; tam thức (x−y+1)² cộng đúng một bình phương (C#7).",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T108000000244",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "Thực tế, ẩn x đề cho, lập diện tích bằng nhân đa thức rồi tìm x; (d) dạng có ⚠.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T108020701036",
+  "dang_bai_id": "NDB00466",
+  "chac": "vua",
+  "ly_do": "(d) 00466 thiếu lý thuyết; giả thiết tổng nghịch đảo (C#8).",
+  "cd": "NCD00154",
+  "dang_bai_id_2": "NDB00468",
+  "ly_do_2": "Lời giải ra x=y=z từ tổng bình phương."
+ },
+ {
+  "ma_cau": "T1080000002517",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "(c) Chứng minh chia hết cho 8 bằng phân tích tích; dạng ⚠ thiếu lý thuyết.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000259",
+  "dang_bai_id": "NDB00681",
+  "chac": "cao",
+  "ly_do": "Hai biến, hai khối nhân đơn–đa thức rồi cộng trừ thu gọn.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T108000000165",
+  "dang_bai_id": "NDB00692",
+  "chac": "cao",
+  "ly_do": "Phương án đúng là hiệu hai bình phương x²−1=(x−1)(x+1).",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000003035",
+  "dang_bai_id": "NDB01427",
+  "chac": "vua",
+  "ly_do": "(c) Tìm x,y nguyên, nhóm thành tích =13; dạng ⚠ thiếu lý thuyết.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000802",
+  "dang_bai_id": "NDB00677",
+  "chac": "cao",
+  "ly_do": "Tìm N biết đơn thức nhân N bằng đa thức, phải chia đa thức cho đơn thức.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T108050102001",
+  "dang_bai_id": "NDB04107",
+  "chac": "vua",
+  "ly_do": "(c) Số chính phương, thay 1=ab+bc+ca rồi phân tích; dạng ⚠ thiếu lý thuyết.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T1080000002510",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "(c) Chứng minh chia hết cho 48 bằng nhóm thành tích; dạng ⚠ thiếu lý thuyết.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000021",
+  "dang_bai_id": "NDB00683",
+  "chac": "vua",
+  "ly_do": "Tính M theo a,b,c cho x; có thể thuộc NCD00154 (tính giá trị theo điều kiện).",
+  "cd": "NCD00153",
+  "dang_bai_id_2": "NDB00681",
+  "ly_do_2": "Khai triển nhiều biến rồi thu gọn bằng nhân đa thức."
+ },
+ {
+  "ma_cau": "T108050203001",
+  "dang_bai_id": "NDB00697",
+  "chac": "vua",
+  "ly_do": "Ba biến, tổng ba bình phương =0; (2z−x)² nhị thức, chưa rõ dạng.",
+  "cd": "NCD00154",
+  "dang_bai_id_2": "NDB00699",
+  "ly_do_2": "Kèm hai bình phương một biến."
+ },
+ {
+  "ma_cau": "T108000000205",
+  "dang_bai_id": "NDB01427",
+  "chac": "vua",
+  "ly_do": "(c) Tìm cặp nguyên, đưa về tích =13; dạng ⚠ thiếu lý thuyết.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000364",
+  "dang_bai_id": "NDB00671",
+  "chac": "cao",
+  "ly_do": "Thu gọn dãy đơn thức đồng dạng, không ngoặc.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T108000000695",
+  "dang_bai_id": "NDB00975",
+  "chac": "cao",
+  "ly_do": "Ra (x+1)²=0, đề sẵn bình phương đúng.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000002511",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "(c) Chứng minh chia hết cho 384 bằng nhóm thành tích; dạng ⚠ thiếu lý thuyết.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000640",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "Rút gọn một biến có nhân đa thức rồi CM chia hết cho 7.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T108000000040",
+  "dang_bai_id": "NDB00468",
+  "chac": "vua",
+  "ly_do": "(d) 00468 thiếu lý thuyết; a+b+c và a²+b²+c², ra a=b=c.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000002508",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "(c) Chứng minh chia hết cho 48, đặt n=2k và tách; dạng ⚠ thiếu lý thuyết.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000800",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "Rút gọn một biến, CM không phụ thuộc x.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T108000000679",
+  "dang_bai_id": "NDB01424",
+  "chac": "vua",
+  "ly_do": "(d) 01424 thiếu lý thuyết; cho x+a/x, tính x²+a²/x².",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000003021",
+  "dang_bai_id": "NDB00982",
+  "chac": "cao",
+  "ly_do": "Tìm x bậc ba, nhẩm nghiệm 1 rồi chia và tách.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000616",
+  "dang_bai_id": "NDB00680",
+  "chac": "cao",
+  "ly_do": "Rút gọn một biến, CM không phụ thuộc x.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T108000000071",
+  "dang_bai_id": "NDB00697",
+  "chac": "vua",
+  "ly_do": "Hai biến có xy, luôn dương, ra (2x−y)²+1; chưa khớp rõ.",
+  "cd": "NCD00154",
+  "dang_bai_id_2": "NDB00698",
+  "ly_do_2": "Chỉ còn một bình phương nhị thức cộng hằng số."
+ },
+ {
+  "ma_cau": "T108030603055",
+  "dang_bai_id": "NDB00982",
+  "chac": "vua",
+  "ly_do": "Lời giải nhẩm nghiệm 1 rồi tách, nhưng đề nhóm được ngay (x²(x-3)-(x-3)).",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00980",
+  "ly_do_2": "Bốn hạng tử nhóm 2–2 được ngay, không cần nhẩm nghiệm."
+ },
+ {
+  "ma_cau": "T108000000635",
+  "dang_bai_id": "NDB00682",
+  "chac": "vua",
+  "ly_do": "Tính giá trị một biến; đề ghi vận dụng HĐT nhưng lời giải chỉ nhân đa thức, có thể thuộc NCD00154.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T108050204001",
+  "dang_bai_id": "NDB01423",
+  "chac": "vua",
+  "ly_do": "(d) 01423 thiếu mô tả; ba biến vòng, cộng vế ra a+b+c=0.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000002509",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "Chứng minh chia hết cho 24 bằng tích ba số liên tiếp; (d) dạng có ⚠.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000023",
+  "dang_bai_id": "NDB00674",
+  "chac": "cao",
+  "ly_do": "Một tích đa thức nhân đơn thức.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T108000000331",
+  "dang_bai_id": "NDB00688",
+  "chac": "cao",
+  "ly_do": "Nhận biết công thức bình phương của một hiệu.",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000003024",
+  "dang_bai_id": "NDB00982",
+  "chac": "cao",
+  "ly_do": "Tìm x bậc ba không nhóm ngay được, nhẩm nghiệm 1 rồi tách.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000436",
+  "dang_bai_id": "NDB00679",
+  "chac": "cao",
+  "ly_do": "Tìm n (số mũ chứa ẩn) để đơn thức chia hết.",
+  "cd": "NCD00153"
+ },
+ {
+  "ma_cau": "T108000000442",
+  "dang_bai_id": "NDB00971",
+  "chac": "cao",
+  "ly_do": "Tính nhanh số bằng bình phương một hiệu (C#4).",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T108030603067",
+  "dang_bai_id": "NDB00982",
+  "chac": "vua",
+  "ly_do": "Lời giải nhẩm nghiệm 2 rồi tách, nhưng đề nhóm được ngay (x²(x-5)-4(x-5)).",
+  "cd": "NCD00155",
+  "dang_bai_id_2": "NDB00980",
+  "ly_do_2": "Bốn hạng tử nhóm 2–2 được ngay, không cần nhẩm nghiệm."
+ },
+ {
+  "ma_cau": "T108000000182",
+  "dang_bai_id": "NDB00672",
+  "chac": "vua",
+  "ly_do": "Cạnh còn thiếu bằng hiệu đa thức; số liệu nằm trong hình đề không tả.",
+  "cd": "NCD00153",
+  "dang_bai_id_2": "NDB01370",
+  "ly_do_2": "Bài thực tế viết biểu thức theo chu vi, có hình."
+ },
+ {
+  "ma_cau": "T108000000697",
+  "dang_bai_id": "NDB00697",
+  "chac": "cao",
+  "ly_do": "Có xy, x²+2(x−y)² nhị thức; trùng mẫu sổ (C#7).",
+  "cd": "NCD00154"
+ },
+ {
+  "ma_cau": "T1080000002512",
+  "dang_bai_id": "NDB03054",
+  "chac": "vua",
+  "ly_do": "Chứng minh chia hết cho 384 bằng phân tích tích; (d) dạng có ⚠.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000274",
+  "dang_bai_id": "NDB00672",
+  "chac": "vua",
+  "ly_do": "Hai ý: cộng đa thức rồi tính giá trị, rải hai dạng.",
+  "cd": "NCD00153",
+  "dang_bai_id_2": "NDB00683",
+  "ly_do_2": "Ý sau tính giá trị đa thức hai biến."
+ },
+ {
+  "ma_cau": "T108000000232",
+  "dang_bai_id": "NDB00697",
+  "chac": "vua",
+  "ly_do": "Có xy; (x−3y)² nhị thức kèm nhiều bình phương một biến.",
+  "cd": "NCD00154",
+  "dang_bai_id_2": "NDB00699",
+  "ly_do_2": "Có hai bình phương một biến đi kèm."
+ },
+ {
+  "ma_cau": "T1080000003023",
+  "dang_bai_id": "NDB00982",
+  "chac": "cao",
+  "ly_do": "Tìm x bậc ba không nhóm ngay được, nhẩm nghiệm -1 rồi tách.",
+  "cd": "NCD00155"
+ },
+ {
+  "ma_cau": "T108000000394",
+  "dang_bai_id": "NDB01370",
+  "chac": "vua",
+  "ly_do": "Lập đa thức chu vi thực tế, có hình, ý b tìm x; dạng chưa có lý thuyết.",
+  "cd": "NCD00153"
+ }
+]

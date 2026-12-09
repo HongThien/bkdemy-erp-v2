@@ -1,0 +1,21 @@
+[
+ {"ma_cau": "T1080000001058", "dang_bai_id": "NDB03878", "chac": "cao", "ly_do": "Đọc hệ số góc của y=-3x+2, không kèm điểm."},
+ {"ma_cau": "T1080000001059", "dang_bai_id": "NDB03873", "chac": "cao", "ly_do": "Thay x=-6 vào y=x/2+3 để tính giá trị hàm số."},
+ {"ma_cau": "T1080000001061", "dang_bai_id": "NDB03888", "chac": "cao", "ly_do": "Lập y rồi tính y tại x=3, xét đủ tiền; C#3 có ý tính."},
+ {"ma_cau": "T1080000001063", "dang_bai_id": "NDB03876", "chac": "vua", "ly_do": "(f) Bốn ý rải qua điểm, vẽ, cắt tại hoành độ, song song.", "dang_bai_id_2": "NDB03882", "ly_do_2": "Ý d tìm m để song song, không cho điểm."},
+ {"ma_cau": "T1080000001064", "dang_bai_id": "NDB03885", "chac": "vua", "ly_do": "(f) Ý a qua điểm, b cắt trục tung, c điểm cố định, d tam giác diện tích.", "dang_bai_id_2": "NDB03876", "ly_do_2": "Ý a tìm m khi đồ thị đi qua điểm M, kèm vẽ."},
+ {"ma_cau": "T1080000001066", "dang_bai_id": "NDB03873", "chac": "cao", "ly_do": "Cho f(x)=40x-20, tính f(6) bằng thay x."},
+ {"ma_cau": "T1080000001069", "dang_bai_id": "NDB03876", "chac": "cao", "ly_do": "Chọn điểm thuộc đồ thị y=2x+3."},
+ {"ma_cau": "T1080000001074", "dang_bai_id": "NDB03888", "chac": "cao", "ly_do": "Lập y=20000x rồi tìm x biết y; C#3 có ý tìm x."},
+ {"ma_cau": "T1080000001153", "dang_bai_id": "NDB03857", "chac": "cao", "ly_do": "Số × ngoặc, bỏ ngoặc thu gọn ra bậc nhất."},
+ {"ma_cau": "T1080000001226", "dang_bai_id": "NDB03875", "chac": "cao", "ly_do": "Điều kiện a≠0 để y=ax+b là hàm bậc nhất."},
+ {"ma_cau": "T1080000001227", "dang_bai_id": "NDB03876", "chac": "cao", "ly_do": "Đồ thị qua A(2;0) đủ toạ độ, tìm a; C#5 chốt."},
+ {"ma_cau": "T1080000001231", "dang_bai_id": "NDB03857", "chac": "cao", "ly_do": "Số × ngoặc, bỏ ngoặc rồi chuyển vế."},
+ {"ma_cau": "T1080000001304", "dang_bai_id": "NDB03874", "chac": "vua", "ly_do": "(e) Đọc toạ độ M trên hình mà đề không tả hình."},
+ {"ma_cau": "T1080000001306", "dang_bai_id": "NDB03873", "chac": "cao", "ly_do": "Tính f(4) của f(x)=2x-3."},
+ {"ma_cau": "T1080000001307", "dang_bai_id": "NDB03857", "chac": "cao", "ly_do": "Đơn thức × ngoặc, x^2 triệt tiêu ra bậc nhất."},
+ {"ma_cau": "T1080000001311", "dang_bai_id": "NDB03888", "chac": "cao", "ly_do": "Lập công thức cước rồi tính y tại x=75; C#3."},
+ {"ma_cau": "T1080000001366", "dang_bai_id": "NDB03873", "chac": "cao", "ly_do": "Tính giá trị f(x)=-x^2+1 tại x=-3, hàm không thực tế."},
+ {"ma_cau": "T1080000001380", "dang_bai_id": "NDB03857", "chac": "vua", "ly_do": "(a) x^3 triệt tiêu, mô tả sổ chỉ nêu x^2; cách giải giống."},
+ {"ma_cau": "T108000000244", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00153 (NDB01370) lập biểu thức diện tích bậc hai, không ra y=ax+b."}
+]

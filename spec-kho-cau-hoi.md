@@ -1000,7 +1000,7 @@ Nhãn môn: có (`mon` chép từ đề). · Mã gốc: `tai_lieu.id`, dấu bá
 
 ### 19.7 Chưa làm
 
-- Lượt đề xuất dạng đầu tiên cho đề ⭐ (chờ Thùy gắn ⭐ + ra lệnh theo khối).
+- Lượt đề xuất dạng cho đề ⭐ các khối khác (chờ Thùy gắn ⭐ + ra lệnh theo khối). **Đã chạy: khối 8 — 09/12, 18 đề ⭐, 177 câu Đại** (123 chắc một dạng · 49 phân vân, 29 câu có dạng thứ hai · 5 để trống; mẫu 40 câu nhãn người: mức chắc 16/16 đúng). Lượt: `kho-rules/dai/lo/k8-sao/luot-1/`.
 - Xuất câu Hình giải tích của đề ⭐; đề xuất máy cho câu Hình (§18.4 D4).
 - Gắn ⭐ hàng loạt (chọn nhiều đề một lần) — chưa có yêu cầu.
 - §18.4 D5 ("n / tổng câu đã vào kho" trên danh sách) vẫn chưa làm; §19 không thay D5.

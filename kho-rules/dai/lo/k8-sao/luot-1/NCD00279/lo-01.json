@@ -1,0 +1,104 @@
+[
+ {
+  "ma_cau": "T1080000001056",
+  "loai": "tu_luan",
+  "de": "Để khen thưởng cho học sinh có thành tích xuất sắc trong năm học, bác trưởng thôn yêu cầu các gia đình trong thôn nộp bản photo giấy khen của năm học.\na) Phương pháp thu thập dữ liệu như trên là thu thập gián tiếp hay trực tiếp.\nb) Mỗi học sinh giỏi cấp trường được thưởng 50 000 đồng, cấp huyện được thưởng 100 000 đồng, cấp thành phố được thưởng 200 000 đồng. Dữ liệu thu thập được gồm những dữ liệu gì?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu thập trực tiếp là tự tạo ra dữ liệu bằng quan sát, làm thí nghiệm, lập bảng hỏi, phỏng vấn; thu thập gián tiếp là lấy dữ liệu từ nguồn có sẵn. Mỗi loại dữ liệu được xếp theo việc nó là số hay không là số.\n\n**Bước 1.** Ý a: xem dữ liệu bác trưởng thôn nhận được là do bác tự quan sát, tự hỏi, tự đo mà có, hay đã ghi sẵn trên một văn bản có từ trước (giấy khen do nhà trường cấp).\n\n**Bước 2.** Ý b: liệt kê từng thông tin xuất hiện khi thu giấy khen và bảng thưởng trong đề: học sinh nào, khen ở cấp nào, được thưởng bao nhiêu tiền.\n\n**Bước 3.** Với mỗi thông tin, xét xem nó có là số hay không; nếu không là số thì xét tiếp có sắp thứ tự được hay không.\n\n**Bước 4.** Với thông tin là số, xét xem nó nhận các giá trị riêng lẻ (rời rạc) hay có thể lấy mọi giá trị trong một khoảng, rồi kết luận loại dữ liệu.\n\n**Phần 2. Trình bày**\n\na) Dữ liệu được lấy từ bản photo giấy khen, là nguồn có sẵn (không qua quan sát, làm thí nghiệm, lập bảng hỏi hay phỏng vấn) nên đây là phương pháp thu thập dữ liệu gián tiếp.\n\nb) Dữ liệu thu thập được gồm:\n\nHọ và tên học sinh: dữ liệu không là số, không thể sắp thứ tự.\n\nCấp của giấy khen (cấp trường, cấp huyện, cấp thành phố): dữ liệu không là số, có thể sắp thứ tự (cấp trường < cấp huyện < cấp thành phố).\n\nSố tiền thưởng (50 000 đồng, 100 000 đồng, 200 000 đồng): dữ liệu là số, rời rạc.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Thanh Trì, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001138",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ bên (Khách du lịch quốc tế đến Việt Nam, đơn vị: triệu người).\na) Lập bảng thống kê dữ liệu được biểu diễn trong biểu đồ.\nb) Lượng khách du lịch quốc tế đến Việt Nam năm 2023 nhiều hơn năm 2022 bao nhiêu triệu người?\nc) Theo em vì sao năm 2021 lượng khách du lịch quốc tế đến Việt Nam thấp như vậy?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng con số ghi trên đầu mỗi cột của biểu đồ cột và ghép với năm ở dưới cột.\n\n**Bước 1.** Ý a: đọc lần lượt từng cột từ trái sang phải, ghi năm ở dưới cột và số liệu ghi trên đầu cột.\n\n**Bước 2.** Ý a: trình bày các cặp (năm, số khách) thành một bảng thống kê theo thứ tự năm tăng dần, ghi rõ đơn vị triệu người.\n\n**Bước 3.** Ý b: tìm trong bảng số liệu của hai năm 2023 và 2022.\n\n**Bước 4.** Ý b: muốn biết năm này nhiều hơn năm kia bao nhiêu thì lấy số lớn trừ số bé.\n\n**Bước 5.** Ý c: nhìn xu hướng của các cột, thấy các năm quanh năm 2021 thấp bất thường so với trước và sau đó, rồi liên hệ với sự kiện lớn của thế giới trong những năm này.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê số lượng khách du lịch quốc tế đến Việt Nam:\n\n| Năm | Số khách (triệu người) |\n|---|---|\n| 2016 | $10$ |\n| 2017 | $12{,}9$ |\n| 2018 | $15{,}5$ |\n| 2019 | $18$ |\n| 2020 | $3{,}9$ |\n| 2021 | $0{,}15$ |\n| 2022 | $3{,}6$ |\n| 2023 | $12{,}6$ |\n\nb) Năm 2023 có 12,6 triệu người, năm 2022 có 3,6 triệu người.\n\nNăm 2023 nhiều hơn năm 2022 số triệu người là: $12{,}6-3{,}6=9$ (triệu người).\n\nc) Năm 2021 lượng khách du lịch quốc tế đến Việt Nam chỉ có 0,15 triệu người, rất thấp, là do đại dịch COVID-19: các nước hạn chế đi lại, đóng cửa biên giới nên hầu như không có khách quốc tế đến.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Thăng Long, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001155",
+  "loai": "tu_luan",
+  "de": "(Dành cho HS học sách KNTT) Điều tra số lượng học sinh tham gia Câu lạc bộ nghệ thuật và câu lạc bộ thể thao của các lớp khối 8 một trường thu được bảng thống kê sau:\nLớp 8A: CLB nghệ thuật 16 học sinh; CLB thể thao 8 học sinh.\nLớp 8B: CLB nghệ thuật 4 học sinh; CLB thể thao 12 học sinh.\nLớp 8C: CLB nghệ thuật 8 học sinh; CLB thể thao 10 học sinh.\nLớp 8D: CLB nghệ thuật 8 học sinh; CLB thể thao 5 học sinh.\na) Vẽ biểu đồ thích hợp thể hiện số lượng học sinh tham gia hai câu lạc bộ của các lớp.\nb) Cho biết số học sinh của lớp 8A là 45 học sinh. Hỏi số học sinh lớp 8A tham gia từng CLB nghệ thuật và thể thao chiếm bao nhiêu phần trăm? (Làm tròn đến số thập phân thứ nhất)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai dãy số liệu cùng đo trên bốn lớp nên so sánh bằng biểu đồ cột kép; phần trăm bằng số học sinh của CLB chia cho sĩ số lớp.\n\n**Bước 1.** Ý a: chọn biểu đồ cột kép, mỗi lớp là một nhóm hai cột (nghệ thuật, thể thao) cùng một thang chia.\n\n**Bước 2.** Vẽ trục ngang là tên lớp, trục dọc là số học sinh, chiều cao mỗi cột bằng số liệu trong bảng, có chú giải hai màu.\n\n**Bước 3.** Ý b: lấy số học sinh lớp 8A của từng CLB chia cho 45 rồi nhân với $100\\%$.\n\n**Bước 4.** Làm tròn từng kết quả đến một chữ số thập phân theo yêu cầu đề.\n\n**Phần 2. Trình bày**\n\na) Biểu đồ cột kép (xem hình): với mỗi lớp 8A, 8B, 8C, 8D vẽ hai cột liền nhau có chiều cao lần lượt bằng số học sinh CLB nghệ thuật và CLB thể thao.\n\nb) Tỉ lệ học sinh lớp 8A tham gia CLB nghệ thuật là:\n\n$\\dfrac{16}{45} \\cdot 100\\%\\approx 35{,}6\\%$\n\nTỉ lệ học sinh lớp 8A tham gia CLB thể thao là:\n\n$\\dfrac{8}{45} \\cdot 100\\%\\approx 17{,}8\\%$\n\nVậy lớp 8A có khoảng $35{,}6\\%$ học sinh tham gia CLB nghệ thuật và khoảng $17{,}8\\%$ tham gia CLB thể thao.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — Phòng GD&ĐT huyện Chương Mỹ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001254",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ về lượng mưa và nhiệt độ trong năm 2023 của Hà Nội (hình vẽ).\na) Tháng nào có nhiệt độ cao nhất, thấp nhất? Vì sao lại có sự khác biệt này?\nb) Tháng nào có lượng mưa nhiều nhất, ít nhất?\nc) Em thích tháng nào nhất trong năm và tháng đó có nhiệt độ và lượng mưa như thế nào?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai trục của biểu đồ có ý nghĩa khác nhau — cột (hình chữ nhật) đọc lượng mưa theo trục bên trái, đường gấp khúc đọc nhiệt độ theo trục bên phải.\n\n**Bước 1.** Ý a: nhìn đường gấp khúc nhiệt độ, tìm điểm cao nhất và điểm thấp nhất rồi đọc tháng ở trục ngang và giá trị ở trục bên phải.\n\n**Bước 2.** Ý a (lí do): so sánh hai mùa trong năm ở Hà Nội để giải thích vì sao nhiệt độ hai tháng đó chênh lệch lớn.\n\n**Bước 3.** Ý b: nhìn các cột, tìm cột cao nhất và cột thấp nhất rồi đọc tháng và giá trị ở trục bên trái.\n\n**Bước 4.** Ý c: tự chọn một tháng, đọc nhiệt độ từ đường gấp khúc và lượng mưa từ cột của tháng đó, rồi nhận xét ngắn gọn.\n\n**Chú ý:** đừng đọc nhiệt độ ở trục lượng mưa (hay ngược lại); hai trục có thang đo khác nhau.\n\n**Phần 2. Trình bày**\n\na) Theo biểu đồ, nhiệt độ cao nhất vào tháng 7 (khoảng $30^\\circ C$) và thấp nhất vào tháng 1 (khoảng $16^\\circ C$).\n\nSự khác biệt này do khí hậu Hà Nội có bốn mùa: tháng 7 là giữa mùa hè, Mặt Trời chiếu gần vuông góc với mặt đất nên trời nóng; tháng 1 là giữa mùa đông, Mặt Trời chiếu xiên và có gió mùa đông bắc nên trời lạnh.\n\nb) Lượng mưa nhiều nhất vào tháng 8 (khoảng $320$ mm) và ít nhất vào tháng 1 (khoảng $20$ mm).\n\nc) Ví dụ: em thích tháng 11 nhất. Tháng 11 có nhiệt độ khoảng $21^\\circ C$ nên trời mát mẻ, dễ chịu, lượng mưa khoảng $40$ mm nên ít mưa.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Phan Đình Giót, quận Thanh Xuân, Hà Nội (đề dành cho học sinh 8A1–8A5)"
+ },
+ {
+  "ma_cau": "T1080000001275",
+  "loai": "tu_luan",
+  "de": "Bảng sau cho biết số xe Vinfast VF9 bán ra từ tháng 3 đến tháng 7 năm 2023:\n\n| Tháng | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|\n| Số xe | 51 | 198 | 430 | 355 | 418 |\n\nLựa chọn biểu đồ phù hợp để biểu diễn bảng thống kê trên rồi vẽ biểu đồ đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số liệu được ghi theo từng tháng nối tiếp nhau, tức là thay đổi theo thời gian, nên chọn biểu đồ đoạn thẳng để thấy xu hướng tăng giảm.\n\n**Bước 1.** Xác định hai đại lượng cần biểu diễn: tháng (trục ngang) và số xe bán ra (trục dọc), rồi chọn loại biểu đồ hợp với số liệu theo thời gian.\n\n**Bước 2.** Chọn đơn vị chia trên trục dọc sao cho số lớn nhất $430$ vẫn nằm trong hình, ví dụ mỗi vạch ứng với $100$ xe.\n\n**Bước 3.** Chấm năm điểm có toạ độ (tháng, số xe), mỗi điểm nằm đúng chiều cao theo số liệu.\n\n**Bước 4.** Nối các điểm liên tiếp bằng đoạn thẳng, ghi số liệu cạnh mỗi điểm và đặt tên cho biểu đồ.\n\n**Phần 2. Trình bày**\n\nSố liệu cho biết số xe bán ra theo từng tháng liên tiếp (số liệu theo thời gian) nên ta chọn biểu đồ đoạn thẳng.\n\nVẽ hai trục: trục ngang ghi tháng 3, 4, 5, 6, 7; trục dọc ghi số xe, mỗi vạch ứng với $100$ xe.\n\nXác định các điểm $(3;\\,51)$, $(4;\\,198)$, $(5;\\,430)$, $(6;\\,355)$, $(7;\\,418)$ rồi nối các điểm liên tiếp bằng các đoạn thẳng.\n\nGhi số liệu cạnh mỗi điểm và tên biểu đồ \"Số xe Vinfast VF9 bán ra từ tháng 3 đến tháng 7 năm 2023\" như hình vẽ.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THPT Chuyên Hà Nội – Amsterdam, Tổ Toán – Tin học"
+ },
+ {
+  "ma_cau": "T1080000001325",
+  "loai": "trac_nghiem",
+  "de": "Trong các phương pháp thu thập dữ liệu sau, phương pháp nào là thu thập trực tiếp?",
+  "lua_chon": [
+   "Bạn Linh thu thập tên khai sinh của các thần tượng âm nhạc trên Internet.",
+   "Bạn Nam vào ứng dụng xem và ghi lại dự báo thời tiết 10 ngày tới ở Hà Nội.",
+   "Bạn Hùng đến chợ địa phương để phỏng vấn các tiểu thương về giá cả thực phẩm.",
+   "Bạn Hoa tra cứu thông tin danh sách 10 quốc gia đông dân nhất thế giới năm 2023 trên trang web: https://www.wikipedia.org/"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu thập trực tiếp là người thu thập tự mình hỏi, quan sát hay đo đạc để có số liệu; thu thập gián tiếp là lấy từ nguồn đã có sẵn.\n\n**Bước 1.** Nhắc lại hai cách thu thập dữ liệu: trực tiếp (tự khảo sát, phỏng vấn, quan sát, đo đạc) và gián tiếp (lấy từ sách báo, Internet, ứng dụng, trang web).\n\n**Bước 2.** Với mỗi phương án, hỏi xem số liệu do chính bạn đó tạo ra hay lấy từ nơi khác đã đăng sẵn.\n\n**Bước 3.** Loại các phương án lấy số liệu có sẵn và giữ lại phương án bạn đó tự đi hỏi.\n\n**Phần 2. Trình bày**\n\nCác phương án A, B, D đều lấy số liệu có sẵn từ Internet, ứng dụng, trang web nên là thu thập gián tiếp.\n\nPhương án C: bạn Hùng đến chợ phỏng vấn trực tiếp các tiểu thương nên là thu thập trực tiếp.\n\nChọn C.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Giảng Võ 2, quận Ba Đình, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001326",
+  "loai": "trac_nghiem",
+  "de": "Dữ liệu nào sau đây là số liệu liên tục?",
+  "lua_chon": [
+   "Dữ liệu về số lượng học sinh trong mỗi lớp học của một trường học.",
+   "Dữ liệu về cân nặng của học sinh trong một trường học.",
+   "Dữ liệu về số cuốn sách trong thư viện của trường.",
+   "Dữ liệu về số xe máy của các hộ gia đình trong một khu phố."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số liệu rời rạc có được nhờ đếm (các giá trị là số nguyên rời nhau); số liệu liên tục có được nhờ đo và có thể nhận mọi giá trị trong một khoảng.\n\n**Bước 1.** Nhắc lại sự khác nhau giữa số liệu rời rạc (kết quả của việc đếm) và số liệu liên tục (kết quả của việc đo).\n\n**Bước 2.** Với mỗi phương án, xét xem số liệu có được bằng cách đếm số lượng hay bằng cách đo một đại lượng.\n\n**Bước 3.** Loại các phương án đếm số lượng, giữ lại phương án là số đo.\n\n**Phần 2. Trình bày**\n\nSố học sinh trong mỗi lớp, số cuốn sách, số xe máy là các số đếm được nên là số liệu rời rạc.\n\nCân nặng của học sinh là kết quả của phép đo, có thể nhận nhiều giá trị khác nhau trong một khoảng (như 45,3 kg; 45,32 kg) nên là số liệu liên tục.\n\nChọn B.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024-2025 — THCS Giảng Võ 2, quận Ba Đình, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001357",
+  "loai": "tu_luan",
+  "de": "Chương trình \"Tết sẻ chia\" là hoạt động thường niên của trường THCS & THPT Lương Thế Vinh nhằm mang cái Tết ấm áp đến với trẻ em vùng cao.\nBiểu đồ cột kép dưới đây thống kê số lượng Bánh chưng (do học sinh tự gói) và Áo ấm (quyên góp) mà nhà trường đã gửi tặng trong 3 năm gần đây.\na) Lập bảng thống kê số lượng Bánh chưng và Áo ấm qua các năm.\nb) Số lượng Bánh chưng năm 2024 tăng bao nhiêu chiếc so với năm 2022?\nc) Tính tỉ lệ phần trăm số lượng Áo ấm so với tổng số phần quà (tính cả Bánh chưng và Áo ấm) trong năm 2024 (làm tròn kết quả đến chữ số thập phân thứ nhất).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng số liệu trên từng cột của biểu đồ (cột đậm là Bánh chưng, cột có gạch chéo là Áo ấm) rồi dùng các số đó ở cả ba ý.\n\n**Bước 1.** Ý a: đọc số ghi trên đầu mỗi cột theo từng năm và theo từng loại, rồi xếp vào bảng có một hàng cho mỗi loại quà.\n\n**Bước 2.** Ý b: lấy số Bánh chưng năm 2024 trừ đi số Bánh chưng năm 2022 từ bảng ở ý a.\n\n**Bước 3.** Ý c: tính tổng số phần quà năm 2024 bằng cách cộng số Bánh chưng và số Áo ấm của năm đó.\n\n**Bước 4.** Ý c: chia số Áo ấm năm 2024 cho tổng số phần quà, nhân $100\\%$ rồi làm tròn đến một chữ số thập phân.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê số lượng (đơn vị: chiếc):\n\nNăm 2022: Bánh chưng $800$; Áo ấm $500$.\n\nNăm 2023: Bánh chưng $1000$; Áo ấm $700$.\n\nNăm 2024: Bánh chưng $1200$; Áo ấm $900$.\n\nb) Số lượng Bánh chưng năm 2024 tăng so với năm 2022 là: $1200-800=400$ (chiếc).\n\nc) Tổng số phần quà năm 2024 là: $1200+900=2100$ (phần quà).\n\nTỉ lệ phần trăm số lượng Áo ấm so với tổng số phần quà năm 2024 là:\n\n$\\dfrac{900}{2100} \\cdot 100\\%\\approx 42{,}9\\%$.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS & THPT Lương Thế Vinh, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001376",
+  "loai": "trac_nghiem",
+  "de": "Trong các dữ liệu sau đây, dữ liệu nào là số liệu rời rạc?",
+  "lua_chon": [
+   "Tên các giống lúa được gieo trồng ở Việt Nam.",
+   "Thời gian đọc sách hằng ngày của các bạn học sinh trong lớp.",
+   "Chiều cao của một số bạn học sinh trong lớp.",
+   "Sĩ số của các lớp khối 8 của một trường THCS."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số liệu rời rạc là số liệu đếm được, nhận các giá trị riêng lẻ (thường là số nguyên); số liệu đo đạc như chiều cao, thời gian là số liệu liên tục.\n\n**Bước 1.** Phân loại trước: dữ liệu không phải là số (tên, nhãn) thì thuộc loại dữ liệu định tính, không phải số liệu.\n\n**Bước 2.** Với dữ liệu là số, hỏi xem nó có được tạo ra bằng cách đếm hay bằng cách đo.\n\n**Bước 3.** Chọn phương án cho dữ liệu đếm được từng đơn vị nguyên.\n\n**Chú ý:** chiều cao và thời gian đọc sách có thể là số thập phân, nhận vô số giá trị trong một khoảng nên không rời rạc.\n\n**Phần 2. Trình bày**\n\nTên các giống lúa không phải là số liệu (dữ liệu định tính).\n\nThời gian đọc sách và chiều cao là các số liệu đo được, nhận giá trị trong một khoảng nên là số liệu liên tục.\n\nSĩ số của một lớp là số học sinh đếm được, là số nguyên nên là số liệu rời rạc.\n\nChọn D.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001383",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ lượng khí thải $\\text{CO}_2$ của Việt Nam (theo Ngân hàng Thế giới – WB).\na) Lập bảng thống kê cho dữ liệu biểu diễn trên biểu đồ.\nb) Theo số liệu của ourworldindata.org, nguồn phát thải $\\text{CO}_2$ lớn nhất của Việt Nam trong năm 2023 là ngành năng lượng, chiếm $63{,}3\\%$ tổng lượng phát thải. Hãy tính lượng khí $\\text{CO}_2$ do ngành năng lượng tạo ra trong năm 2023.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a chỉ là đọc từng điểm trên biểu đồ và ghi lại thành bảng (năm, lượng khí thải); ý b là bài toán tìm phần trăm của một số, lấy số liệu năm 2023 ở ý a.\n\n**Bước 1.** Ý a: đọc lần lượt các điểm của biểu đồ từ trái sang phải, mỗi điểm cho một cặp (năm, lượng khí thải tính bằng nghìn tấn).\n\n**Bước 2.** Ý a: kẻ bảng hai hàng, hàng trên ghi các năm, hàng dưới ghi số liệu tương ứng.\n\n**Bước 3.** Ý b: lấy số liệu của năm 2023 trong bảng, đó là tổng lượng phát thải của năm.\n\n**Bước 4.** Ý b: ngành năng lượng chiếm $63{,}3\\%$ tổng, nên nhân tổng với $63{,}3$ rồi chia cho $100$.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê lượng khí thải $\\text{CO}_2$ của Việt Nam (đơn vị: nghìn tấn):\n\n| Năm | 2000 | 2005 | 2010 | 2015 | 2020 | 2023 |\n|---|---|---|---|---|---|---|\n| Lượng khí thải | 51210 | 92370 | 151410 | 220650 | 343184 | 372949 |\n\nb) Tổng lượng khí thải $\\text{CO}_2$ của Việt Nam năm 2023 là $372949$ nghìn tấn.\n\nLượng khí $\\text{CO}_2$ do ngành năng lượng tạo ra trong năm 2023 là:\n\n$372949 \\cdot 63{,}3\\%=372949 \\cdot \\dfrac{63{,}3}{100}=236076{,}717\\approx236077$ (nghìn tấn).\n\nVậy ngành năng lượng tạo ra khoảng $236077$ nghìn tấn $\\text{CO}_2$ trong năm 2023.",
+  "co_hinh": true,
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001391",
+  "loai": "tu_luan",
+  "de": "Số huy chương vàng qua các kỳ SEA Games của Việt Nam và Thái Lan đạt được cho bởi bảng sau:\n\n| SEA Games | 28 | 29 | 30 | 31 | 32 |\n|---|---|---|---|---|---|\n| Việt Nam | 73 | 59 | 98 | 205 | 136 |\n| Thái Lan | 95 | 72 | 92 | 92 | 108 |\n\na) Trong 5 kỳ SEA Games trên, có bao nhiêu kỳ Việt Nam đạt được nhiều huy chương vàng hơn Thái Lan? Kỳ SEA Games nào Việt Nam đạt được nhiều huy chương vàng nhất?\nb) Em hãy sử dụng một biểu đồ phù hợp, biểu diễn số huy chương vàng trong bảng thống kê trên của mỗi nước Việt Nam và Thái Lan trên cùng một biểu đồ rồi vẽ biểu đồ đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a là so sánh từng cặp số liệu cùng một kỳ; ý b cần so sánh hai nước theo từng kỳ nên chọn biểu đồ cột kép, mỗi kỳ có hai cột đặt cạnh nhau.\n\n**Bước 1.** Ý a: với mỗi kỳ SEA Games, so sánh số huy chương vàng của Việt Nam với Thái Lan rồi đếm các kỳ mà Việt Nam có số lớn hơn.\n\n**Bước 2.** Ý a: tìm số lớn nhất trong hàng số liệu của Việt Nam rồi đọc xem số đó ứng với kỳ nào.\n\n**Bước 3.** Ý b: chọn biểu đồ cột kép, trục ngang ghi các kỳ $28$ đến $32$, trục dọc ghi số huy chương vàng với đơn vị chia sao cho số lớn nhất vẫn nằm trong hình.\n\n**Bước 4.** Ý b: ở mỗi kỳ vẽ hai cột cạnh nhau có chiều cao đúng bằng số liệu của hai nước, dùng hai màu khác nhau, ghi chú thích cho từng màu và ghi số liệu trên đầu cột.\n\n**Phần 2. Trình bày**\n\na) So sánh số huy chương vàng của Việt Nam và Thái Lan ở từng kỳ:\n\nKỳ $28$: $73<95$.\n\nKỳ $29$: $59<72$.\n\nKỳ $30$: $98>92$.\n\nKỳ $31$: $205>92$.\n\nKỳ $32$: $136>108$.\n\nVậy có $3$ kỳ (kỳ $30$, $31$, $32$) Việt Nam đạt được nhiều huy chương vàng hơn Thái Lan.\n\nTrong các số $73$; $59$; $98$; $205$; $136$ số lớn nhất là $205$ nên Việt Nam đạt được nhiều huy chương vàng nhất ở kỳ SEA Games thứ $31$.\n\nb) Số liệu của hai nước ứng với từng kỳ nên ta chọn biểu đồ cột kép.\n\nVẽ hai trục: trục ngang ghi các kỳ $28$, $29$, $30$, $31$, $32$; trục dọc ghi số huy chương vàng, mỗi vạch ứng với $50$ huy chương.\n\nỞ mỗi kỳ vẽ hai cột cạnh nhau: một cột cho Việt Nam, một cột cho Thái Lan, chiều cao đúng bằng số liệu trong bảng.\n\nDùng hai màu khác nhau cho hai nước, ghi chú thích, ghi số liệu trên đầu mỗi cột và đặt tên biểu đồ \"Số huy chương vàng của Việt Nam và Thái Lan qua các kỳ SEA Games\" như hình vẽ.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2025-2026 — THPT Chuyên Hà Nội – Amsterdam, Tổ Toán – Tin học"
+ }
+]
