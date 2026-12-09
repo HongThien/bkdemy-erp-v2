@@ -14,8 +14,8 @@ import {
   getDeThi, createDeThi, renameDeThi, deThiMeta, updateDeThiMeta, attachPdfGoc, addPhanDeThi, listPhanDeThi,
   deThiCau, laBaiLuyen, deThiThieu, duyetDeThi, suaCauDeThi, themCauVaoPhan, bangCuaKho, nhanhCuaKhoPicker, canhBaoNhap, nhanGocCau, nhomBaiCuaDe, boLoiDan,
   demKhoDeThi, listKhoDeThi, tagCuaDe, ganTagDe, KHO_DE_CUA_MON, MON_DE_THI, soDongDeThi, setSoDongDeThi, coDongKeDeThi, dongMacDinhDeThi,
-  patchCauHinhDeThi, tronCauHinh, KY_DE, dangMoiCuaDe, duyetKhoCuaDe, duyetHinhCuaDe, dichMoi, ganDangMoi, namHocKhoDeThi, tenNamHoc,
-  type DeThi, type KyDe, type LocNamHoc, type DangMoi, type DuyetKho, type DuyetHinh, type DichMoi, type DeThiMeta, type DeThiCau, type DeThiThieu, type DeThiDong, type Kho, type LoiDeThi, type SuaCauPatch, type TabKhoDe, type DemKhoDe, type TagDe,
+  patchCauHinhDeThi, tronCauHinh, KY_DE, dangMoiCuaDe, duyetKhoCuaDe, duyetHinhCuaDe, ganDangMoi, namHocKhoDeThi, tenNamHoc,
+  type DeThi, type KyDe, type LocNamHoc, type DangMoi, type DuyetKho, type DuyetHinh, type DeThiMeta, type DeThiCau, type DeThiThieu, type DeThiDong, type Kho, type LoiDeThi, type SuaCauPatch, type TabKhoDe, type DemKhoDe, type TagDe,
 } from '../../lib/dethi'
 import { setCauOfPhan, deletePhan, updatePhan, anhPhaiCua, type TaiLieuPhan } from '../../lib/tailieu'
 import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
@@ -37,6 +37,7 @@ import { hlBaiTheoMa, type CdhBai } from '../../lib/chuyenDeHinh'
 import { BaiLuyenXem } from './bdm/ChuyenDeHinhBuilder'
 import type { CfgCau } from './bdm/BuilderBanDoMoi'
 import { BangDuyetKho, BangDuyetHinh, type DangChon } from './DuyetVaoKho'
+import ChonMotDangBai from './bdm/ChonMotDangBai'
 import NutMoChoHS from './NutMoChoHS'
 import { useTagCau, type TagCauApi } from '../kho/TagCau'
 import type { DauTag } from '../../lib/kho/tagCau'
@@ -715,7 +716,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
         )}
       </div>
 
-      {pickMoi && <ChonDangMoi khoi={d.khoi} kho={pickMoi.c.kho} laDS={pickMoi.c.loai_cau === 'dung_sai'} hien={(pickMoi.duyet ? chonThem[pickMoi.c.ma_cau]?.id : null) ?? moi[pickMoi.c.ma_cau]?.id ?? null} onClose={() => setPickMoi(null)} onPick={chonDangMoi} />}
+      {pickMoi && <ChonMotDangBai khoi={d.khoi} kho={pickMoi.c.kho} laDS={pickMoi.c.loai_cau === 'dung_sai'} hien={(pickMoi.duyet ? chonThem[pickMoi.c.ma_cau]?.id : null) ?? moi[pickMoi.c.ma_cau]?.id ?? null} onClose={() => setPickMoi(null)} onPick={chonDangMoi} />}
       {pick && <DangPickerOne khoi={d.khoi} mon={d.mon} nhanh={nhanhCuaKhoPicker(pick.c.kho)} onClose={() => setPick(null)} onPick={(ma) => chonDang(ma)} />}
       {/* Bảng duyệt Hình › "Bài học khác…": cùng hộp chọn bài học của kho Hình–Học; chưa ghi gì — DB ghi khi bấm ✓ Duyệt */}
       {pickHinh && <DangPickerOne khoi={d.khoi} mon={d.mon} nhanh={nhanhCuaKhoPicker(pickHinh.kho)} onClose={() => setPickHinh(null)} onPick={(ma) => {
@@ -808,53 +809,6 @@ function ThemCauCoSan({ mon, onPick }: { mon: string; onPick: (maCau: string, kh
           ))}
         </div>
       )}
-    </div>
-  )
-}
-
-// Chọn chỗ trên BẢN ĐỒ MỚI: câu thường ⇒ dạng bài; câu Đúng/Sai ⇒ chủ đề (kho Đ/S cấp chủ đề, Thùy 18/10 + 20/10).
-// Danh sách đích đọc từ DB theo khối + nhánh của kho câu (fn_de_thi_dich_moi); mặc định khối của đề, đổi được.
-function ChonDangMoi({ khoi: khoiDe, kho, laDS, hien, onClose, onPick }: { khoi: string; kho: Kho; laDS: boolean; hien: string | null; onClose: () => void; onPick: (id: string, ten?: string, phu?: string) => void }) {
-  const [khoi, setKhoi] = useState(khoiDe)
-  const [dich, setDich] = useState<DichMoi | null>(null)
-  const [loi, setLoi] = useState<string | null>(null)
-  const [tim, setTim] = useState('')
-  useEffect(() => { let song = true; setDich(null); setLoi(null); dichMoi(khoi, kho).then((r) => { if (song) setDich(r) }).catch((e) => { if (song) setLoi(e.message ?? String(e)) }); return () => { song = false } }, [khoi, kho])
-  const t = tim.trim().toLowerCase()
-  const nhomTheoCd = useMemo(() => {
-    const m = new Map<string, DichMoi['dang_bai']>()
-    for (const x of dich?.dang_bai ?? []) if (!t || `${x.ten} ${x.nhom} ${x.chuyen_de} ${x.chu_de} ${x.id}`.toLowerCase().includes(t)) m.set(x.chu_de, [...(m.get(x.chu_de) ?? []), x])
-    return [...m]
-  }, [dich, t])
-  const nut = (id: string, children: React.ReactNode, ten?: string, phu?: string) => (
-    <button key={id} onClick={() => onPick(id, ten, phu)} className={`block w-full rounded-lg border px-2.5 py-1.5 text-left text-[13px] ${id === hien ? 'border-indigo-400 bg-indigo-50' : 'border-slate-200 bg-white hover:border-indigo-300'}`}>{children}</button>
-  )
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/30 px-4" onClick={onClose}>
-      <div className="flex max-h-[85vh] w-[620px] max-w-full flex-col rounded-2xl bg-white p-4 shadow-xl" onClick={(e) => e.stopPropagation()}>
-        <div className="flex flex-wrap items-center gap-2">
-          <p className="text-[15px] font-semibold text-slate-900">{laDS ? 'Chọn chủ đề (kho Đúng/Sai)' : 'Chọn dạng bài — bản đồ mới'}</p>
-          <select value={khoi} onChange={(e) => setKhoi(e.target.value)} className="ml-auto rounded-md border border-slate-200 px-2 py-1 text-[13px]">
-            {KHOI_OPTIONS.map((k) => <option key={k} value={k}>Khối {k}</option>)}
-          </select>
-          <button onClick={onClose} className="text-[13px] text-slate-400 hover:text-slate-700">✕</button>
-        </div>
-        {laDS && <p className="mt-1 text-[12px] text-slate-500">Câu Đúng/Sai có 4 ý thuộc nhiều dạng khác nhau nên chỉ gắn CHỦ ĐỀ, không gắn dạng bài.</p>}
-        {!laDS && <input autoFocus value={tim} onChange={(e) => setTim(e.target.value)} placeholder="Tìm dạng bài, nhóm, mã…" className={`${inp} mt-2 w-full`} />}
-        <div className="mt-2 min-h-0 flex-1 space-y-1.5 overflow-auto">
-          {loi ? <p className="text-[13px] text-rose-600">Không tải được: {loi}</p>
-            : !dich ? <p className="text-[13px] text-slate-400">Đang tải…</p>
-            : laDS ? (dich.chu_de.length ? dich.chu_de.map((cd) => nut(cd.id, <><span className="font-medium text-slate-800">{cd.ten}</span> <span className="font-mono text-[11px] text-slate-400">{cd.id}</span></>, cd.ten, ''))
-                                         : <p className="text-[13px] text-slate-400">Khối {khoi} chưa có chủ đề nào ở bản đồ mới.</p>)
-            : nhomTheoCd.length ? nhomTheoCd.map(([cd, ds]) => (
-                <div key={cd}>
-                  <div className="sticky top-0 bg-white py-1 text-[12px] font-semibold text-indigo-700">{cd}</div>
-                  <div className="space-y-1">{ds.map((x) => nut(x.id, <><span className="text-slate-800">{x.ten}</span><span className="block text-[11px] text-slate-400">{x.chuyen_de} › {x.nhom} · {x.id}</span></>, x.ten, `${x.chu_de} › ${x.nhom}`))}</div>
-                </div>
-              ))
-            : <p className="text-[13px] text-slate-400">{t ? 'Không có dạng bài khớp.' : `Khối ${khoi} chưa có dạng bài nào ở bản đồ mới.`}</p>}
-        </div>
-      </div>
     </div>
   )
 }
