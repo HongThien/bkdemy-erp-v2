@@ -1000,7 +1000,7 @@ Nhãn môn: có (`mon` chép từ đề). · Mã gốc: `tai_lieu.id`, dấu bá
 
 ### 19.7 Chưa làm
 
-- Lượt đề xuất dạng cho đề ⭐ các khối khác (chờ Thùy gắn ⭐ + ra lệnh theo khối). **Đã chạy: khối 8 — 09/12, 18 đề ⭐, 177 câu Đại** (123 chắc một dạng · 49 phân vân, 29 câu có dạng thứ hai · 5 để trống; mẫu 40 câu nhãn người: mức chắc 16/16 đúng). Lượt: `kho-rules/dai/lo/k8-sao/luot-1/`. **Khối 9 — 09/12, 41 đề ⭐, 119 câu Đại** (53 chắc một dạng · 48 phân vân, 16 câu có dạng thứ hai · 18 để trống, phần lớn là phương trình chứa căn và cực trị nhiều biến bản đồ chưa có dạng; mẫu 40 câu: mức chắc 24/26 đúng). Lượt: `kho-rules/dai/lo/k9-sao/luot-1/`.
+- Lượt đề xuất dạng cho đề ⭐ các khối khác (chờ Thùy gắn ⭐ + ra lệnh theo khối). **Đã chạy: khối 8 — 09/12, 18 đề ⭐, 177 câu Đại** (123 chắc một dạng · 49 phân vân, 29 câu có dạng thứ hai · 5 để trống; mẫu 40 câu nhãn người: mức chắc 16/16 đúng). Lượt: `kho-rules/dai/lo/k8-sao/luot-1/`. **Khối 9 — 09/12, 41 đề ⭐, 119 câu Đại** (53 chắc một dạng · 48 phân vân, 16 câu có dạng thứ hai · 18 để trống, phần lớn là phương trình chứa căn và cực trị nhiều biến bản đồ chưa có dạng; mẫu 40 câu: mức chắc 24/26 đúng). Lượt: `kho-rules/dai/lo/k9-sao/luot-1/`. **Đề cương khối 8 — 09/12 tối, 15 đề cương ⭐, 700 câu Đại** (537 chắc một dạng · 132 phân vân, 78 câu có dạng thứ hai · 31 để trống; mẫu 40 câu: mức chắc 16/17 đúng). Lượt: `kho-rules/dai/lo/k8-sao/luot-2/`.
 - Xuất câu Hình giải tích của đề ⭐; đề xuất máy cho câu Hình (§18.4 D4).
 - Gắn ⭐ hàng loạt (chọn nhiều đề một lần) — chưa có yêu cầu.
 - §18.4 D5 ("n / tổng câu đã vào kho" trên danh sách) vẫn chưa làm; §19 không thay D5.
