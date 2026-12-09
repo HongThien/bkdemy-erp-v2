@@ -83812,3 +83812,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Quét lại 8 trang danh mục `thcs.toanmath.com/de-thi-hk1-toan-7`: **30 đề Hà Nội**, cả 30 đã nằm trong `hang-doi.json` (tải từ tháng 11) — không có đề mới.
 - **10 đề có trong kho** (Phan Đình Giót · Phúc Diễn · Nguyễn Trường Tộ 24-25 · Hát Môn · Đỗ Ngọc Du · Thái Thịnh · Thành Công · xã Đông Anh · Nguyễn Trường Tộ · Tân Triều 25-26). **20 đề bỏ 13/11** theo luật KNTT (`B017/bo.md` 12 · `B018/bo.md` 8 — gồm cả 2 Lomonoxop): hình khối / tỉ lệ thức / dãy tỉ số / đại lượng tỉ lệ ở HK1, hoặc Cánh Diều.
 - Thùy hỏi vì thấy thiếu Lomonoxop ⇒ không phải sót tải. **Chốt: không khớp KNTT thì bỏ cả đề** — kể cả 3 đề trước đó chờ quyết (Thạch Thất 24-25 · Ngô Gia Tự · Ngọc Thụy 25-26) và Lê Ngọc Hân. Không lấy phần HK1 riêng. Ghi vào cuối hai `bo.md`.
+
+## 09/12 — K7 đề cương HK1 2026-27: ĐÃ GHI DB (Thùy "ghi hết đi")
+- `ghi-batch.sh DC7 7 --ghi`: **DC7-03** (Lê Quý Đôn) `tai_lieu cd09a6d7-15bc-4e81-9cef-2458073bb7b1` — 202 câu trong đề (201 câu mới + 1 trỏ về câu cũ); **DC7-04** (ALPHA) `tai_lieu 063d8fd2-c484-4537-8f40-452208df4d62` — 38 câu mới. Kiểm lại DB: 202 và 38 dòng `tai_lieu_cau`. Câu ghi ở trạng thái CHỜ DUYỆT, máy chỉ đề xuất dạng (luật 08/12), không chạy bước tự duyệt nào.
+- ERP chỉ giữ hình giải đầu của câu Hình nhiều ý (16 câu: DC7-03 14 + DC7-04 2); hình các ý sau còn ở LV\img, gắn khi tách bài–ý.
+- THCS Tây Mỗ (DC7-05) chưa làm — chờ Thùy gửi lại ảnh.
