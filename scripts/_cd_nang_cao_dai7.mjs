@@ -181,7 +181,8 @@ if (TAO && vao.length) {
                        where d.id = any($1)`, [[...new Set(vao.map((x) => x.dang_bai_id))]])
   const dbMap = new Map(db.map((r) => [r.id, r]))
   const chuDe = [...new Map(db.sort((a, b) => a.cd_tt - b.cd_tt).map((r) => [r.chu_de_id, r.chu_de])).entries()]
-  const [tl] = await q(`insert into tai_lieu (loai, ten, khoi, mon, nhanh, ban_do, created_by) values ('chuyen_de', $1, $3, 'Toán', null, 'moi', $2) returning id`, [TEN, ad.id, KHOI])
+  // Chuyên đề CHỈ in bài tập — không lý thuyết, không ví dụ (Thùy 09/12)
+  const [tl] = await q(`insert into tai_lieu (loai, ten, khoi, mon, nhanh, ban_do, created_by, cau_hinh) values ('chuyen_de', $1, $3, 'Toán', null, 'moi', $2, '{"inLyThuyet":false,"inViDu":false}'::jsonb) returning id`, [TEN, ad.id, KHOI])
   let tt = 0
   for (const [cdId, cdTen] of chuDe) {
     const [b] = await q(`insert into tai_lieu_phan (tai_lieu_id, thu_tu, loai_phan, tieu_de) values ($1, $2, 'buoi', $3) returning id`, [tl.id, tt++, cdTen])
