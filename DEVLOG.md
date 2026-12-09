@@ -83807,3 +83807,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sửa công cụ:** `buoc2-gop.mjs` cho ứng viên thứ hai thuộc sổ chủ đề KHÁC cùng khối (câu ở ranh hai chủ đề; trước đó bị bỏ — T109000000027).
 - **Kiểm sau ghi:** `dai_bdm_de_xuat` 101 dòng (cao 53 · vua 48, 16 có `dang_bai_id_2`) · `dai_bdm_cau_thieu_dang` 18 dòng · 0 dòng gán · 0 dòng cho câu mẫu · 41 đề ⭐ K9: tổng "chờ Claude đề xuất" = 0.
 - **Sổ khối 9 còn hở (trạm báo, chưa sửa sổ):** mục A của NCD00158 / NCD00160 / NCD00192 không nói phương trình giải bằng đánh giá / tổng bình phương thuộc chủ đề nào · NCD00160 C#1 (bài rút gọn nhiều ý) chưa chốt ⇒ ~20 câu chỉ được mức phân vân · NCD00159 C#3, C#8 chưa chốt · NDB00727 ↔ NDB00728 · NDB00936 ↔ NDB00939 · NDB03684 ↔ NDB00726.
+
+## 09/12 (chiều 8) — Đề HK1 Toán 7 Hà Nội trên toanmath (2024-25 · 2025-26): đối chiếu kho — Thùy 09/12 "ko khớp KNTT thì bỏ luôn"
+- Quét lại 8 trang danh mục `thcs.toanmath.com/de-thi-hk1-toan-7`: **30 đề Hà Nội**, cả 30 đã nằm trong `hang-doi.json` (tải từ tháng 11) — không có đề mới.
+- **10 đề có trong kho** (Phan Đình Giót · Phúc Diễn · Nguyễn Trường Tộ 24-25 · Hát Môn · Đỗ Ngọc Du · Thái Thịnh · Thành Công · xã Đông Anh · Nguyễn Trường Tộ · Tân Triều 25-26). **20 đề bỏ 13/11** theo luật KNTT (`B017/bo.md` 12 · `B018/bo.md` 8 — gồm cả 2 Lomonoxop): hình khối / tỉ lệ thức / dãy tỉ số / đại lượng tỉ lệ ở HK1, hoặc Cánh Diều.
+- Thùy hỏi vì thấy thiếu Lomonoxop ⇒ không phải sót tải. **Chốt: không khớp KNTT thì bỏ cả đề** — kể cả 3 đề trước đó chờ quyết (Thạch Thất 24-25 · Ngô Gia Tự · Ngọc Thụy 25-26) và Lê Ngọc Hân. Không lấy phần HK1 riêng. Ghi vào cuối hai `bo.md`.

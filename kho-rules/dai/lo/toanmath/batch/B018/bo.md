@@ -22,3 +22,5 @@ Phúc Diễn 2024-25 · Đỗ Ngọc Du 2025-26 · Nguyễn Trường Tộ 2024-
 | …phong-gddt-thach-that… 2024-25 | **Có câu học kì 2 (Ch VI)** — ⚠ **cần Thùy xác nhận** | Phần còn lại thuần KNTT Ch I–III (không có hình khối, không có Ch IV–V). Nhưng Bài 2b $\dfrac{x}{3,6}=\dfrac{-5}{2,4}$ (tỉ lệ thức), Bài 2d $\dfrac{x}{y}=\dfrac{3}{5}$ và $2x-y=11$ và Bài 5 $\dfrac{x}{5}=\dfrac{y}{7}=\dfrac{z}{4}$ (dãy tỉ số bằng nhau) = 1,0/10 điểm. Bỏ theo tiền lệ CKI-14 (CEO 20/10 xoá cả đề vì 1 câu tỉ lệ thức) và CKI-33. Thùy muốn giữ ⇒ thêm lại vào `ds-de.json` (trang đề 1-2, hướng dẫn chấm 3-4) |
 
 Chưa làm đủ 2 nhân chứng tự động (8/13 bài là scan ⇒ do-trung `khong_doc`; tên slug khác tên trong kho) nên script không đánh dấu TRÙNG; mọi quyết định bỏ ở trên là do xem trang thật (render 70 dpi, đọc từng trang).
+
+**✅ Thùy chốt 09/12: "ko khớp KNTT thì bỏ luôn"** — Thạch Thất 2024-25 BỎ cả đề (không lấy phần HK1). Cả 10 bài trên giữ nguyên là BỎ.

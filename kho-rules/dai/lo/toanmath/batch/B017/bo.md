@@ -27,3 +27,5 @@ so câu đầu. 7 bài trùng với đề đã PHÂN LOẠI (và đã LOẠI) �
 
 **Hai bài cần Thùy quyết** (cùng ca CKI-14 20/10): Ngọc Thụy, Ngô Gia Tự — KHÔNG có hình khối, chỉ lẫn tỉ lệ thức / dãy tỉ số (Ngọc Thụy thêm quan hệ cạnh–góc).
 Luật hiện hành ⇒ bỏ cả đề. Nếu Thùy cho "giữ phần HK1, bỏ câu kì 2" thì thêm 2 đề này vào `ds-de.json` (Ngọc Thụy `de` "1" `hd` ""; Ngô Gia Tự `de` "1-2" `hd` "3-5").
+
+**✅ Thùy chốt 09/12: "ko khớp KNTT thì bỏ luôn"** — Ngọc Thụy 2025-26 và Ngô Gia Tự 2025-26 BỎ cả đề (không lấy phần HK1). Cả 12 bài trên giữ nguyên là BỎ, không đưa lại vào `ds-de.json`.
