@@ -1,0 +1,5426 @@
+{
+"002:1": {
+"loai": "LT",
+"de": "Điền từ vào chỗ trống cho đúng: \"Vật lí học là ngành KH cơ bản nghiên cứu thế giới vật chất và … của chúng trong tự nhiên\" (kho từ: thế giới vật chất, tự nhiên, con người, môi trường, sự vận động)",
+"viec": "điền \"sự vận động\"",
+"phan": ""
+},
+"002:2": {
+"loai": "LT",
+"de": "Mọi đối tượng vật chất tạo từ cùng một chất liệu gọi là? (năng lượng / sự sống / sự chuyển động / khối lượng)",
+"viec": "năng lượng",
+"phan": ""
+},
+"002:3": {
+"loai": "LT",
+"de": "Các loại vật chất khác nhau là do?",
+"viec": "\"hình thức tồn tại của năng lượng\"",
+"phan": ""
+},
+"002:4": {
+"loai": "NB",
+"de": "Hình thức biểu hiện của động năng là? (khối lượng / sự chuyển động / sự nóng / tương tác hút đẩy)",
+"viec": "sự chuyển động",
+"phan": ""
+},
+"002:5": {
+"loai": "NB",
+"de": "Khối lượng là hình thức biểu hiện của loại năng lượng nào? (quang năng / động năng / thế năng / năng lượng nghỉ)",
+"viec": "năng lượng nghỉ",
+"phan": ""
+},
+"002:6": {
+"loai": "LT",
+"de": "Sự vận động của thế giới vật chất có bản chất là?",
+"viec": "sự truyền năng lượng VÀ sự chuyển hóa năng lượng (phương án D)",
+"phan": ""
+},
+"002:7": {
+"loai": "LT",
+"de": "Khẳng định nào KHÔNG đúng về định nghĩa Vật lí học (4 cách phát biểu: thế giới vật chất & sự vận động / & hình thức tồn tại / năng lượng & chuyển hóa / năng lượng, chuyển động, lực)",
+"viec": "loại bỏ cách phát biểu sai (đề không đưa đáp án; phương án B \"thế giới vật chất và hình thức tồn tại của chúng\" lệch nhất so với bài giảng — không chắc)",
+"phan": ""
+},
+"002:8": {
+"loai": "LT",
+"de": "Chuyên ngành nào KHÔNG thuộc Vật lí? (Thiên văn / Điện học / Địa vật lí / Sinh học nghiên cứu vật thể sống)",
+"viec": "Sinh học (D)",
+"phan": ""
+},
+"002:9": {
+"loai": "LT",
+"de": "Để phân biệt các ngành KH căn cứ vào? (phương pháp NC / đối tượng NC / sự chuyển hóa NL / cấu tạo vật chất)",
+"viec": "đối tượng nghiên cứu",
+"phan": ""
+},
+"002:10": {
+"loai": "LT",
+"de": "Trong nghiên cứu Vật lí bao gồm những phương pháp nào?",
+"viec": "phương pháp thực nghiệm và phương pháp mô hình (D)",
+"phan": ""
+},
+"002:11": {
+"loai": "LT",
+"de": "Có mấy bước trong quy trình phương pháp nghiên cứu khoa học? (1/3/5/7)",
+"viec": "đối chiếu sơ đồ: bài giảng 7 bước (SGK Hình 1.8 chỉ vẽ 5 bước) — không chắc đề chọn 5 hay 7",
+"phan": ""
+},
+"002:12": {
+"loai": "LT",
+"de": "Ghép 7 nội dung (hiện tượng tự nhiên, quy luật, ứng dụng, thực nghiệm chứng minh, đề xuất giả thuyết, quan sát khoa học, đặt câu hỏi nghiên cứu) vào sơ đồ 7 ô có mũi tên \"Sai\" từ (5) về (3)",
+"viec": "thứ tự đúng: (1) hiện tượng → (2) quan sát → (3) câu hỏi → (4) giả thuyết → (5) thực nghiệm → (6) quy luật → (7) ứng dụng = phương án B",
+"phan": ""
+},
+"002:13": {
+"loai": "LT",
+"de": "Để chứng minh giả thuyết \"vật nặng rơi nhanh hơn vật nhẹ\" ta dùng?",
+"viec": "phương pháp thực nghiệm",
+"phan": ""
+},
+"002:14": {
+"loai": "LT",
+"de": "Khi thí nghiệm kiểm chứng cho thấy giả thuyết sai thì ta?",
+"viec": "đề xuất giả thuyết mới (quay lại vòng lặp)",
+"phan": ""
+},
+"002:15": {
+"loai": "HT",
+"de": "Coi ô tô trên đường dài là \"chất điểm\": phương pháp nào?",
+"viec": "phương pháp mô hình lý thuyết",
+"phan": ""
+},
+"002:16": {
+"loai": "LT",
+"de": "Giả thuyết đã được thực nghiệm kiểm chứng đúng thì trở thành?",
+"viec": "định luật Vật lí và được ứng dụng vào đời sống",
+"phan": ""
+},
+"002:17": {
+"loai": "HT",
+"de": "Bài đọc về James Joule (đo nhiệt tỏa ra trong dây dẫn, cuộn dây trong bình nước quay trong từ trường): \"Định luật nào được Joule tìm ra?\"",
+"viec": "Q tỉ lệ với điện trở và với bình phương cường độ dòng điện (phương án D)",
+"phan": ""
+},
+"002:18": {
+"loai": "LT",
+"de": "Cùng bài đọc: để tìm ra định luật, Joule dùng phương pháp nào?",
+"viec": "phương pháp thực nghiệm",
+"phan": ""
+},
+"002:19": {
+"loai": "LT",
+"de": "Đúng/Sai: \"Để có sự chuyển hóa năng lượng thì cần có sự chuyển động và lực\"",
+"viec": "Đúng",
+"phan": ""
+},
+"002:20": {
+"loai": "LT",
+"de": "Đúng/Sai: giả thuyết \"Vật có kích thước nhỏ hơn thì rơi nhanh hơn\"",
+"viec": "Sai (thí nghiệm Galilei: rơi nhanh chậm không phụ thuộc nặng nhẹ)",
+"phan": ""
+},
+"005:1": {
+"loai": "LT",
+"de": "Thế giới đã trải qua bao nhiêu cuộc cách mạng công nghiệp? (2/3/4/5)",
+"viec": "4 (đang ở lần 4)",
+"phan": ""
+},
+"005:2": {
+"loai": "LT",
+"de": "Ảnh động cơ hơi nước: ra đời từ cuộc CMCN nào?",
+"viec": "lần thứ nhất",
+"phan": ""
+},
+"005:3": {
+"loai": "LT",
+"de": "Động cơ hơi nước ứng dụng trong thiết bị nào? (tàu hỏa / điện thoại thông minh / máy chụp X-quang / không có)",
+"viec": "tàu hỏa",
+"phan": ""
+},
+"005:4": {
+"loai": "LT",
+"de": "CMCN lần hai là cuộc cách mạng về? (động cơ nhiệt / dòng điện / kĩ thuật số / công nghệ vật liệu siêu nhỏ)",
+"viec": "dòng điện",
+"phan": ""
+},
+"005:5": {
+"loai": "LT",
+"de": "Thành tựu của CMCN lần hai trong lĩnh vực thông tin truyền thông? (máy tính điện tử / máy in / điện thoại thông minh / động cơ đốt trong)",
+"viec": "đề lệch (máy tính, điện thoại là lần 3); không chắc đáp án đề chọn",
+"phan": ""
+},
+"005:6": {
+"loai": "LT",
+"de": "Máy tính điện tử là thành tựu nổi bật của CMCN lần nào?",
+"viec": "lần thứ ba",
+"phan": ""
+},
+"005:7": {
+"loai": "HT/NB hình",
+"de": "\"Thành tựu nào KHÔNG phải của vật lí trong ngành y học?\" (4 ảnh: chụp cộng hưởng từ / phẫu thuật bằng laser / chụp X-quang / nhà dùng pin Mặt Trời)",
+"viec": "pin Mặt Trời (D)",
+"phan": ""
+},
+"005:8": {
+"loai": "HT/NB hình",
+"de": "Thành tựu của vật lí trong NGHIÊN CỨU KHOA HỌC? (chụp cắt lớp CT / kính hiển vi điện tử / cảm biến độ ẩm đất / cửa tự động)",
+"viec": "kính hiển vi điện tử (B)",
+"phan": ""
+},
+"005:9": {
+"loai": "HT/NB hình",
+"de": "Thành tựu trong lĩnh vực NÔNG NGHIỆP? (cảm biến không dây kiểm soát chất lượng nông sản / điện thoại thông minh / ô tô điện / máy quang phổ)",
+"viec": "cảm biến không dây (A)",
+"phan": ""
+},
+"005:10": {
+"loai": "LT",
+"de": "CMCN lần thứ nhất là cuộc cách mạng trong lĩnh vực? (công nghiệp / sản xuất / truyền thông / y tế)",
+"viec": "sản xuất (thay sức cơ bắp bằng máy móc) — không chắc đề chọn \"công nghiệp\" hay \"sản xuất\"",
+"phan": ""
+},
+"005:11": {
+"loai": "HT hình",
+"de": "\"Trường hợp nào KHÔNG phải là tác hại của các cuộc CMCN?\" (khí thải nhà máy / bom nguyên tử / nước thải làm cá chết / sản xuất điện nhờ gió)",
+"viec": "điện gió (D)",
+"phan": ""
+},
+"005:12": {
+"loai": "HT/NB hình",
+"de": "Thành tựu của vật lí trong lĩnh vực QUÂN SỰ? (máy điện báo / máy tính điện tử / máy bơm nước / máy bay quân sự)",
+"viec": "máy bay quân sự (D) (ảnh phương án C bị lặp với ảnh cá chết ở C11 — lỗi đề)",
+"phan": ""
+},
+"005:13": {
+"loai": "LT",
+"de": "Truyền tải dữ liệu tốc độ cao (ảnh 6G) là thành tựu của CMCN lần?",
+"viec": "lần thứ tư",
+"phan": ""
+},
+"005:14": {
+"loai": "HT/NB hình",
+"de": "Ứng dụng của vật lí trong CƠ KHÍ, TỰ ĐỘNG HÓA? (vệ tinh VINASAT / hệ thống cảnh báo cháy rừng / ô tô tự lái / tivi)",
+"viec": "ô tô tự lái (C)",
+"phan": ""
+},
+"005:15": {
+"loai": "LT",
+"de": "Khẳng định nào KHÔNG phải vai trò của Vật lí học? (quan hệ mọi ngành, cơ sở KHTN / cơ sở của công nghệ / tăng cơ hội việc làm / gây nhiều tác động xấu tới môi trường)",
+"viec": "\"Vật lí gây ra nhiều tác động xấu…\" (D)",
+"phan": ""
+},
+"008:1": {
+"loai": "LT",
+"de": "Phòng thực hành là nơi thực hiện thí nghiệm phục vụ mục đích? (vui chơi / sản xuất / sinh hoạt tập thể / nghiên cứu khoa học)",
+"viec": "nghiên cứu khoa học",
+"phan": ""
+},
+"008:2": {
+"loai": "LT",
+"de": "Phòng thực hành ở trường KHÔNG chứa? (vũ khí / dụng cụ đo / hóa chất / thiết bị)",
+"viec": "vũ khí",
+"phan": ""
+},
+"008:3": {
+"loai": "LT",
+"de": "Phòng thực hành còn gọi là?",
+"viec": "phòng thí nghiệm",
+"phan": ""
+},
+"008:4": {
+"loai": "LT",
+"de": "Đâu KHÔNG phải mối nguy hiểm trong phòng thực hành? (chập cháy ổ điện / nổ thiết bị, hóa chất / bỏng nước hoặc hóa chất / thiên tai lũ lụt)",
+"viec": "thiên tai lũ lụt",
+"phan": ""
+},
+"008:5": {
+"loai": "LT",
+"de": "Quy tắc đầu tiên khi bắt đầu làm việc trong phòng thực hành?",
+"viec": "đọc kĩ nội quy phòng thực hành",
+"phan": ""
+},
+"008:6": {
+"loai": "HT",
+"de": "Gặp sự cố, để nhanh chóng di chuyển ra khỏi phòng cần làm gì?",
+"viec": "quan sát kĩ vị trí lối thoát hiểm",
+"phan": ""
+},
+"008:7": {
+"loai": "HT",
+"de": "Không biết cách sử dụng thiết bị, hóa chất thì?",
+"viec": "hỏi lại thầy cô giáo",
+"phan": ""
+},
+"008:8": {
+"loai": "LT",
+"de": "Sau thí nghiệm, rác thải xử lí thế nào?",
+"viec": "thu gom vào đúng nơi quy định",
+"phan": ""
+},
+"008:9": {
+"loai": "NB",
+"de": "Kí hiệu cảnh báo CẤM KHÔNG có đặc điểm nào? (viền đỏ / hình tròn / họa tiết trắng / nền trắng)",
+"viec": "\"họa tiết trắng\" (biển cấm có viền đỏ, hình tròn, nền trắng, họa tiết đen)",
+"phan": ""
+},
+"008:10": {
+"loai": "NB",
+"de": "Đâu là kí hiệu cảnh báo KHU VỰC NGUY HIỂM trong 4 hình (cấm lửa / tam giác vàng tia sét / hình thoi ăn mòn / cấm ăn uống)",
+"viec": "tam giác vàng tia sét (nguy hiểm điện) — B",
+"phan": ""
+},
+"008:11": {
+"loai": "NB",
+"de": "Có bao nhiêu kí hiệu thuộc nhóm \"cảnh báo nguy hại do hóa chất\" trong 6 hình (môi trường, cấm nước uống, sinh học, chất nổ, phóng xạ, ăn mòn)",
+"viec": "3 (môi trường, nổ, ăn mòn: nhóm hình thoi viền đỏ) — D",
+"phan": ""
+},
+"008:12": {
+"loai": "HT",
+"de": "Tại sao phòng thực hành đặt bình chữa cháy?",
+"viec": "đảm bảo an toàn cháy nổ",
+"phan": ""
+},
+"008:13": {
+"loai": "LT",
+"de": "Kí hiệu cảnh báo KHÔNG có đặc điểm nào?",
+"viec": "nằm ở chỗ khuất, khó nhìn thấy",
+"phan": ""
+},
+"008:14": {
+"loai": "LT",
+"de": "Đối với rác thải trong phòng thí nghiệm cần làm gì?",
+"viec": "phân loại",
+"phan": ""
+},
+"008:15": {
+"loai": "HT",
+"de": "Khu vực bị nhiễm phóng xạ xử lí thế nào?",
+"viec": "phong tỏa và đặt biển báo nguy hiểm",
+"phan": ""
+},
+"008:16": {
+"loai": "LT",
+"de": "Trước khi vào phòng thực hành vật lí cần tư duy về an toàn của?",
+"viec": "con người, thiết bị và môi trường",
+"phan": ""
+},
+"008:17": {
+"loai": "LT",
+"de": "Việc làm nào gây mất an toàn trong thí nghiệm về Điện học?",
+"viec": "để chất dễ cháy gần thiết bị điện",
+"phan": ""
+},
+"008:18": {
+"loai": "HT",
+"de": "Để xử lí sự cố điện cần? (ngắt nguồn và báo giáo viên / dùng nước dập lửa điện / dùng dụng cụ bảo hộ / dùng CO2 khi cháy trên người)",
+"viec": "ngắt nguồn điện và báo giáo viên thí nghiệm (A); phương án dùng nước là sai",
+"phan": ""
+},
+"008:19": {
+"loai": "LT",
+"de": "Quy tắc phù hợp trong thí nghiệm Quang học?",
+"viec": "không nhìn/tiếp xúc trực tiếp nguồn sáng; dùng kính chống tia độc hại (A và C đều đúng về mặt nội dung; không chắc đề lấy cái nào)",
+"phan": ""
+},
+"008:20": {
+"loai": "LT",
+"de": "Xử lí sự cố trong thí nghiệm Nhiệt học thì KHÔNG nên?",
+"viec": "dùng bình khí CO2 khi cháy trên cơ thể người (D)",
+"phan": ""
+},
+"011:1": {
+"loai": "NB",
+"de": "Hệ đơn vị SI gồm bao nhiêu đơn vị cơ bản? (5/6/7/8)",
+"viec": "7",
+"phan": ""
+},
+"011:2": {
+"loai": "LT",
+"de": "Phép đo các đại lượng vật lí gồm?",
+"viec": "phép đo trực tiếp và phép đo gián tiếp (C)",
+"phan": ""
+},
+"011:3": {
+"loai": "HT",
+"de": "Sơ đồ nguồn–ampe kế–điện trở R–khóa K nối tiếp, đo cường độ dòng điện qua R: là phép đo?",
+"viec": "trực tiếp (đọc trên ampe kế)",
+"phan": ""
+},
+"011:4": {
+"loai": "NB hình",
+"de": "Phép đo nào là GIÁN TIẾP? (đo chiều dài bút chì bằng thước / khối lượng 2 quả táo bằng cân / lực ma sát nghỉ bằng lực kế / tốc độ trung bình bằng thước và đồng hồ)",
+"viec": "tốc độ trung bình bằng thước và đồng hồ (D) — v = s/t",
+"phan": ""
+},
+"011:5": {
+"loai": "DT/TN",
+"de": "Đặt bút chì trên thước thẳng 0–30 cm (thước chia 0,1 cm?); chiều dài bút chì? (10 / 10,2 / 12 / 12,2 cm)",
+"viec": "đọc vạch gần nhất tại đầu bút; không đọc chắc từ ảnh (nghiêng về 12,2 cm hoặc 12 cm)",
+"phan": ""
+},
+"011:6": {
+"loai": "HT",
+"de": "Xác định tốc độ trung bình của người đi xe đạp trên đoạn A→B cần dụng cụ?",
+"viec": "đồng hồ và thước mét (C) vì v = s/t",
+"phan": ""
+},
+"011:7": {
+"loai": "NB",
+"de": "Trong SI, đại lượng có đơn vị tương ứng? (chiều dài km / khối lượng g / nhiệt độ °C / thời gian s)",
+"viec": "thời gian: s (D)",
+"phan": ""
+},
+"011:8": {
+"loai": "HT",
+"de": "Mạch có khóa K, biến trở, ampe kế, đèn Đ, vôn kế: \"xác định công suất của dụng cụ điện\" là phép đo?",
+"viec": "gián tiếp (P = U.I qua U, I đo trực tiếp) — đề có phương án \"trực tiếp và gián tiếp\"; không chắc",
+"phan": ""
+},
+"011:9": {
+"loai": "LT",
+"de": "Trong phép đo, ta có thể được? (giá trị của đại lượng / giá trị chính xác / giá trị gần đúng / cả hai)",
+"viec": "giá trị gần đúng",
+"phan": ""
+},
+"011:10": {
+"loai": "LT",
+"de": "Sai số hệ thống là?",
+"viec": "sai lệch do phần lẻ không đọc chính xác trên dụng cụ (sai số dụng cụ) hoặc điểm 0 ban đầu bị lệch (phương án B)",
+"phan": ""
+},
+"011:11": {
+"loai": "LT",
+"de": "Sai số ngẫu nhiên là?",
+"viec": "sai lệch do hạn chế về khả năng giác quan của con người và các yếu tố bên ngoài (phương án chỉ khác ở \"bên trong/bên ngoài\"; không đọc chắc)",
+"phan": ""
+},
+"011:12": {
+"loai": "TINH",
+"de": "Thước kẹp ĐCNN 0,1 mm đo 5 lần đường kính d trụ thép: 30,0 / 30,1 / 30,0 / 30,1 / 30,1 mm; giá trị trung bình?",
+"viec": "d̅ = (30,0+30,1+30,0+30,1+30,1)/5 = 30,06 mm",
+"phan": ""
+},
+"011:13": {
+"loai": "TINH",
+"de": "Cân treo mini (mặt đồng hồ tròn, vạch kg): sai số dụng cụ? (0,025 / 0,05 / 0,01 / 0,1 kg)",
+"viec": "ΔA_dpg = 1/2 ĐCNN; ĐCNN đọc trên mặt cân (không đọc chắc từ ảnh; nếu ĐCNN = 0,1 kg ⇒ 0,05 kg)",
+"phan": ""
+},
+"011:14": {
+"loai": "TINH hình",
+"de": "Vôn kế thang 0–20 V, cấp chính xác 2,5, vạch 0,5 V: sai số dụng cụ? (0,25 / 0,50 / 0,75 / 1,00 V)",
+"viec": "ΔA_dc = ΔA_dpg + ΔA_ccx = 0,25 + 2,5%×20 = 0,75 V (theo công thức bài giảng; không đọc chắc vạch chia)",
+"phan": ""
+},
+"011:15": {
+"loai": "TINH",
+"de": "5 lần đo thời gian 10 dao động toàn phần: 15,45; 15,10; 15,86; 15,25; 15,50 s; sai số trung bình?",
+"viec": "A̅ = 15,432; ΔAi = 0,018; 0,332; 0,428; 0,182; 0,068 ⇒ ΔA_tb = 0,2056 ≈ 0,21 s",
+"phan": ""
+},
+"014:1": {
+"loai": "LT",
+"de": "Điền: \"… của phép đo là tỉ lệ phần trăm giữa sai số tuyệt đối và giá trị trung bình của đại lượng đo, cho biết mức độ chính xác\"",
+"viec": "sai số tỉ đối",
+"phan": ""
+},
+"014:2": {
+"loai": "NB",
+"de": "Biểu thức biểu diễn kết quả đo của A (A = A̅; A̅ − ΔA; A̅ + ΔA; A̅ ± ΔA)",
+"viec": "A = A̅ ± ΔA",
+"phan": ""
+},
+"014:3": {
+"loai": "NB",
+"de": "Biểu thức đúng của sai số tương đối δA (ΔA/A̅·100 ; A̅/ΔA·100 ; (A̅ − ΔA)·100 ; ε = (ΔA + A̅)·100)",
+"viec": "δA = (ΔA/A̅)·100%",
+"phan": ""
+},
+"014:4": {
+"loai": "TINH",
+"de": "Cây gậy: sai số trung bình 0,257 cm, sai số dụng cụ 0,01 cm; sai số tuyệt đối?",
+"viec": "ΔA = 0,257 + 0,01 = 0,267 ⇒ làm tròn 2 CSCN = 0,27 cm",
+"phan": ""
+},
+"014:5": {
+"loai": "NB",
+"de": "Sai số tuyệt đối 0,0602: số chữ số có nghĩa?",
+"viec": "3 (6, 0, 2)",
+"phan": ""
+},
+"014:6": {
+"loai": "TINH",
+"de": "Thước chia đến cm, đo 3 lần chiều cao cánh cửa đều 2,27 m; kết quả viết?",
+"viec": "ΔA_tb = 0; ΔA_dc = ½ĐCNN = 0,5 cm = 0,005 m ⇒ d = 2,270 ± 0,005 m",
+"phan": ""
+},
+"014:7": {
+"loai": "TINH",
+"de": "Chiều dài ℓ bàn: trung bình 147,247 cm, sai số ngẫu nhiên 0,327 cm, sai số dụng cụ 0,01 cm",
+"viec": "ΔA = 0,327 + 0,01 = 0,337 ≈ 0,3; ℓ = 147,2 ± 0,3 cm",
+"phan": ""
+},
+"014:8": {
+"loai": "TINH",
+"de": "Đo chu kì chuyển động tròn: 5 lần đo thời gian 10 dao động: 15,45; 15,10; 15,86; 15,25; 15,50 s; thang chia 0,01 s; viết kết quả chu kì T?",
+"viec": "T̅ = 15,432/10 = 1,5432; ΔT_tb = 0,02056; ΔA_dpg = 0,005 s ⇒ ΔT = 0,02556 ≈ 0,026 ⇒ T = 1,543 ± 0,026 s",
+"phan": ""
+},
+"014:9": {
+"loai": "TINH",
+"de": "5 lần đo chu kì: 2,00; 2,05; 2,00; 2,05; 2,05 s, ĐCNN 0,01 s; viết kết quả (các phương án: T = 2,03 ± 1,18 / 2,030 ± 1,18 / 2,03 ± 1,43 / 2,030 ± 1,43)",
+"viec": "T̅ = 2,03; ΔT_tb = 0,024; ΔA_dpg = 0,005 ⇒ ΔT = 0,029 ≈ 0,03 s; δT = 0,029/2,03 = 1,43% ⇒ dạng \"T = 2,03 ± 1,43 (%)\" (số sau ± là sai số tỉ đối ở dạng %, đề không in dấu %; suy ra)",
+"phan": ""
+},
+"014:10": {
+"loai": "TINH",
+"de": "F = m·v²/R, m = 2,20 ± 0,01 kg; v = 8,20 ± 0,01 m/s; R = 6,42 ± 0,01 m; giá trị thực nghiệm lực hướng tâm?",
+"viec": "F̅ = 23,04; δF = 0,01/2,20 + 2·0,01/8,20 + 0,01/6,42 = 0,00854; ΔF = 0,197 ≈ 0,20 ⇒ F = 23,04 ± 0,20 N",
+"phan": ""
+},
+"014:11": {
+"loai": "TINH",
+"de": "Diện tích mặt tròn bán kính r = 20,2 ± 0,1 mm; S = πr²",
+"viec": "S̅ ≈ 1282; δS = 2·0,1/20,2 = 0,0099; ΔS = 12,7 ≈ 13 ⇒ S = 1282 ± 13 mm²",
+"phan": ""
+},
+"014:12": {
+"loai": "TN/TINH",
+"de": "Giao thoa khe Y-âng: a = 1,00 ± 0,01 mm; D = 100 ± 1 cm; khoảng vân i = 0,50 ± 0,01 mm; λ = i·a/D; bước sóng? (đề ghi i là \"λ\" — nhầm kí hiệu)",
+"viec": "λ̅ = 0,50·1,00/1000 mm = 0,5 µm; δλ = 0,01/0,50 + 0,01/1,00 + 1/100 = 0,04 ⇒ Δλ = 0,02 µm ⇒ λ = 0,50 ± 0,02 µm",
+"phan": ""
+},
+"014:13": {
+"loai": "TN/TINH",
+"de": "Con lắc đơn: ℓ = 119 ± 1 cm; T = 2,20 ± 0,02 s; π² = 9,87 (bỏ qua sai số π); T = 2π√(ℓ/g); g?",
+"viec": "g = 4π²ℓ/T² = 9,7; δg = Δℓ/ℓ + 2ΔT/T = 0,0084 + 0,0182 = 0,0266; Δg = 0,26 ≈ 0,3 ⇒ g = 9,7 ± 0,3 m/s²",
+"phan": ""
+},
+"014:14": {
+"loai": "TINH",
+"de": "Thời gian đi 3 đoạn: tAB = 12,20 ± 0,01; tBC = 10,42 ± 0,01; tCD = 4,24 ± 0,01 s; tổng thời gian cả ABCD",
+"viec": "26,86 ± 0,03 s (sai số tuyệt đối của tổng = tổng sai số)",
+"phan": ""
+},
+"014:15": {
+"loai": "LT",
+"de": "Con lắc đơn: g = 4π²ℓ/T²; bỏ qua sai số π; công thức sai số tỉ đối Δg/g? (4 phương án: có/không Δπ/π; hệ số 1 hoặc 2 trước ΔT/T; dấu + hoặc −)",
+"viec": "δg = Δℓ/ℓ + 2·ΔT/T (mũ 2 → hệ số 2, các số hạng cộng dồn); dấu và vài hạng tử trong phương án không đọc chắc; khi còn Δπ/π thì thêm 2Δπ/π",
+"phan": ""
+},
+"014:16": {
+"loai": "TINH",
+"de": "Thả viên bi xuống giếng sâu h = 495,2 ± 0,5 m, thời gian rơi t = 10,05 ± 0,01 s; h = g·t²/2; g?",
+"viec": "g = 2h/t² = 9,81; δg = 0,5/495,2 + 2·0,01/10,05 = 0,0030; Δg = 0,03 ⇒ g = 9,81 ± 0,03 m/s²",
+"phan": ""
+},
+"014:17": {
+"loai": "TN/TINH",
+"de": "Đo điện trở bằng vôn kế và ampe kế: I = 2,24 ± 0,01 A; U = 18,37 ± 0,01 V; R = U/I",
+"viec": "R̅ = 8,20; δR = 0,01/18,37 + 0,01/2,24 = 0,005; ΔR = 0,04 ⇒ R = 8,20 ± 0,04 Ω",
+"phan": ""
+},
+"014:18": {
+"loai": "TN/TINH",
+"de": "U1 = 8,262 ± 0,005 V; U2 = 7,738 ± 0,005 V; hiệu điện thế hai đầu đoạn mạch AB (nối tiếp)",
+"viec": "U = U1 + U2 = 16,000; ΔU = 0,010 ⇒ U = 16,00 ± 0,01 V (làm tròn mean theo ΔU)",
+"phan": ""
+},
+"017:1": {
+"loai": "LT",
+"de": "Điền từ (kích thước/bản chất/sự chuyển động/môi trường): \"Động học chất điểm là chuyên ngành vật lí nghiên cứu … của chất điểm\"",
+"viec": "điền \"sự chuyển động\"",
+"phan": ""
+},
+"017:2": {
+"loai": "HT",
+"de": "Trường hợp nào KHÔNG coi vật là chất điểm: VĐV chạy trên sân / tên lửa trên bầu trời / bóng trên sân bóng / ô tô trong ga-ra (có hình)",
+"viec": "so sánh kích thước vật với không gian chuyển động → ô tô trong ga-ra",
+"phan": ""
+},
+"017:3": {
+"loai": "HT",
+"de": "Trường hợp nào CÓ thể coi vật là chất điểm: Trái Đất tự quay / hai bi va chạm / ngư dân trên thuyền / giọt mưa rơi (có hình)",
+"viec": "kích thước nhỏ so với quãng đường, không xét quay/va chạm → giọt nước mưa",
+"phan": ""
+},
+"017:4": {
+"loai": "LT",
+"de": "Ghép: Quỹ đạo, chất điểm, Động học, Động học chất điểm ↔ 4 định nghĩa (a)–(d)",
+"viec": "thuộc định nghĩa",
+"phan": ""
+},
+"017:5": {
+"loai": "LT",
+"de": "Khẳng định SAI về chất điểm (không kích thước nhưng có khối lượng / kích thước nhỏ có thể bỏ qua / kích thước rất nhỏ so với không gian / ...)",
+"viec": "nắm định nghĩa chất điểm",
+"phan": ""
+},
+"017:6": {
+"loai": "HT",
+"de": "Người lái đò ngồi yên trên thuyền thả trôi theo dòng nước: câu mô tả nào đúng (đứng yên so với mặt nước/bờ sông, chuyển động so với dòng nước/thuyền)",
+"viec": "tính tương đối, chọn vật mốc",
+"phan": ""
+},
+"017:7": {
+"loai": "LT",
+"de": "Vật đứng yên khi nào (vị trí/khoảng cách so với vật cố định không đổi...)",
+"viec": "định nghĩa đứng yên theo vật mốc",
+"phan": ""
+},
+"017:8": {
+"loai": "LT",
+"de": "5 phát biểu (1)–(5) (đứng yên khi khoảng cách tới vật mốc không đổi; Mặt Trời mọc đằng Đông vì Trái Đất quay…; quỹ đạo đầu van xe là đường tròn; toạ độ là khoảng cách…; giao thừa là thời điểm): ví dụ nào đúng",
+"viec": "phân biệt vật mốc, quỹ đạo, toạ độ, thời điểm vs khoảng thời gian (chú ý: đề in có \"(6)\" trong đáp án nhưng chỉ có 5 ý)",
+"phan": ""
+},
+"017:9": {
+"loai": "HT",
+"de": "\"Trái Đất quay quanh Mặt Trời\": vật nào làm vật mốc",
+"viec": "vật mốc = Mặt Trời",
+"phan": ""
+},
+"017:10": {
+"loai": "HT",
+"de": "Hành khách trong tàu H thấy tàu N bên cạnh và gạch lát sân ga đều chuyển động như nhau: khẳng định nào đúng",
+"viec": "tính tương đối của chuyển động (tàu H chạy, tàu N đứng yên)",
+"phan": ""
+},
+"017:11": {
+"loai": "HT",
+"de": "Đứng trên Trái Đất ta thấy: Mặt Trời đứng yên/Trái Đất quay…; chọn đúng",
+"viec": "vật mốc = Trái Đất → Mặt Trời và Mặt Trăng quay quanh Trái Đất (tương đối)",
+"phan": ""
+},
+"017:12": {
+"loai": "TINH",
+"de": "Bảng giờ tàu (SE5: Hà Nội 08:50 → Đà Nẵng 01:16 hôm sau): thời gian đi Hà Nội–Đà Nẵng",
+"viec": "đọc bảng, tính khoảng thời gian = t2 − t1 qua nửa đêm; đáp án A–D: 17h34', 16h22', 15h50', 1h16'",
+"phan": ""
+},
+"017:13": {
+"loai": "TINH",
+"de": "Tàu Thống Nhất xuất phát Hà Nội 19:00 ngày 8/3/2022, tới Sài Gòn 4:00 ngày 10/3/2022, nghỉ trả khách tổng 39 phút: thời gian chạy",
+"viec": "Δt = t2 − t1 − thời gian nghỉ",
+"phan": ""
+},
+"017:14": {
+"loai": "TINH",
+"de": "Chuyến bay Hà Nội–Pari khởi hành 9h30 giờ HN, đến Pari 6h30 sáng hôm sau giờ Pari, Pari chậm hơn HN 6 giờ: máy bay đến Pari lúc mấy giờ giờ HN",
+"viec": "đổi múi giờ: 6h30 + 6 h = 12h30? (đề hỏi \"lúc máy bay đến Pari là mấy giờ theo giờ Hà Nội\", đáp án gồm 10 h/15 h/17 h/20 h → có vẻ hỏi thời gian bay; đề mơ hồ, ghi nguyên như thấy)",
+"phan": ""
+},
+"017:15": {
+"loai": "LT",
+"de": "Hệ quy chiếu gồm: (vật mốc+hệ toạ độ+mốc thời gian / hệ toạ độ+mốc thời gian+đồng hồ / vật mốc+mốc thời gian+đồng hồ / vật mốc+hệ toạ độ+mốc thời gian+đồng hồ)",
+"viec": "định nghĩa hệ quy chiếu (đáp án D)",
+"phan": ""
+},
+"017:16": {
+"loai": "LT",
+"de": "Khẳng định SAI: mốc thời gian t=0 luôn chọn lúc vật bắt đầu chuyển động / đồng hồ / Δt>0 / đơn vị SI giây",
+"viec": "mốc thời gian chọn tuỳ ý",
+"phan": ""
+},
+"017:17": {
+"loai": "LT",
+"de": "Trường hợp nào số chỉ thời điểm trùng số đo khoảng thời gian trôi: trận bóng 15h–16h45 / xe 8h sau 3h / tàu xuất phát lúc 0h đến 8h05 / không có",
+"viec": "gốc thời gian t=0 thì thời điểm = khoảng thời gian (đáp án C)",
+"phan": ""
+},
+"017:18": {
+"loai": "HT",
+"de": "Chỉ đường \"đi dọc phố…đến cuối đường, nhìn hướng Tây Bắc, thấy toà nhà màu vàng\": xác định vị trí khách sạn theo cách nào",
+"viec": "đường đi + vật làm mốc + hướng (trục toạ độ)",
+"phan": ""
+},
+"017:19": {
+"loai": "HT",
+"de": "\"Lúc 10 giờ 20 đoàn tàu cách ga Hà Nội 7 km\": còn thiếu yếu tố nào để xác định vị trí",
+"viec": "thiếu chiều chuyển động (vật mốc, thời gian đã có)",
+"phan": ""
+},
+"017:20": {
+"loai": "HT",
+"de": "Khảo sát vật nặng thả rơi tự do từ độ cao 5 m: hệ quy chiếu phù hợp (Ox gốc O vị trí thả / chiều hướng xuống / gốc thời gian lúc thả)",
+"viec": "chọn hệ quy chiếu đủ 3 yếu tố: gốc, chiều, mốc thời gian (đáp án D)",
+"phan": ""
+},
+"017:21": {
+"loai": "HT",
+"de": "Xác định hành trình tàu trên biển KHÔNG dùng thông tin nào: kinh độ/vĩ độ/ngày giờ tới điểm/hướng đi",
+"viec": "thông tin toạ độ địa lí + thời gian",
+"phan": ""
+},
+"017:22": {
+"loai": "HT",
+"de": "Máy bay đường dài: cách chọn hệ toạ độ + mốc thời gian phù hợp (khoảng cách tới 3 sân bay + t=0 lúc cất cánh / giờ quốc tế; kinh–vĩ độ + độ cao + t=0 lúc cất cánh hoặc 0 giờ quốc tế)",
+"viec": "hệ toạ độ địa lí 3 chiều (đáp án D/C)",
+"phan": ""
+},
+"017:23": {
+"loai": "LT",
+"de": "Đọc văn bản GPS (24–32 vệ tinh, ≥3 vệ tinh cho toạ độ, 4 vệ tinh cùng nhau trên 1 mặt phẳng quỹ đạo…): xác định vị trí vật cần ít nhất bao nhiêu vệ tinh",
+"viec": "đọc hiểu: ít nhất 3 vệ tinh",
+"phan": ""
+},
+"017:24": {
+"loai": "LT",
+"de": "Cùng văn bản: bao nhiêu hệ thống định vị được nhắc (GPS, GLONASS, GALILEO, BEIDOU, QZSS, IRNSS)",
+"viec": "đếm trong văn bản → 6",
+"phan": ""
+},
+"017:25": {
+"loai": "DT",
+"de": "Hồ Tây trên bản đồ Google \"21.051865, 105.821401\": toạ độ địa lí gồm vĩ độ ..° Bắc, kinh độ ..° Đông (4 phương án đổi chỗ Bắc/Nam, Đông/Tây, vĩ/kinh)",
+"viec": "đọc toạ độ bản đồ: vĩ độ trước (21,05° Bắc), kinh độ sau (105,82° Đông)",
+"phan": ""
+},
+"020:1": {
+"loai": "LT",
+"de": "Đúng/Sai: \"Độ lớn của vận tốc trung bình bằng tốc độ trung bình\"",
+"viec": "sai nếu đổi chiều/đường cong (chỉ bằng khi thẳng không đổi chiều)",
+"phan": ""
+},
+"020:2": {
+"loai": "LT",
+"de": "Điền từ (độ lớn/chiều/hướng/phương): \"Vectơ độ dịch chuyển gồm khoảng cách từ điểm đầu đến điểm cuối và … dịch chuyển\"",
+"viec": "điền \"hướng\"",
+"phan": ""
+},
+"020:3": {
+"loai": "LT",
+"de": "Vật đi từ A đến B quãng đường s, độ dịch chuyển d: biểu thức đúng (s = d vectơ / s <",
+"viec": "d",
+"phan": "/ s ≥"
+},
+"020:4": {
+"loai": "LT",
+"de": "Vật chuyển động THẲNG từ A đến B: biểu thức đúng (cùng 4 phương án)",
+"viec": "thẳng (không đổi chiều) thì s =",
+"phan": "d"
+},
+"020:5": {
+"loai": "DT",
+"de": "Hệ Oxy (ô vuông 1 km), vật đi A → B → C → D → E trên hình: mô tả vectơ độ dịch chuyển d (hướng (5,4) hay (4,5), khoảng cách √41 hay 5 km)",
+"viec": "đọc toạ độ điểm đầu–cuối, độ dịch chuyển = √(Δx² + Δy²), hướng (Δx, Δy)",
+"phan": ""
+},
+"020:6": {
+"loai": "TINH",
+"de": "Bạn Hoa đi nhà A → B → C trường: AB = 400 m hết 6 phút, BC = 300 m hết 4 phút (vuông góc): tốc độ trung bình (1 m/s; 7/6 m/s; 1 m/phút; 7/6 m/phút)",
+"viec": "v_tb = (400 + 300)/(10.60) = 7/6 m/s; chú ý đơn vị",
+"phan": ""
+},
+"020:7": {
+"loai": "TINH",
+"de": "Cùng bài trên: vận tốc trung bình (",
+"viec": "d",
+"phan": "= 500 m hướng A→C ...)"
+},
+"020:8": {
+"loai": "LT",
+"de": "Vận tốc trung bình của một chuyển động: tỉ lệ nghịch với thời gian / tỉ lệ thuận với quãng đường / không đổi khi đổi vật mốc / toạ độ tỉ lệ thuận thời gian",
+"viec": "v_tb = d/t (đáp án A hoặc theo đề)",
+"phan": ""
+},
+"020:9": {
+"loai": "NB",
+"de": "Đại lượng nào là vectơ: quãng đường / thời gian / tốc độ tb / độ dịch chuyển",
+"viec": "độ dịch chuyển",
+"phan": ""
+},
+"020:10": {
+"loai": "NB",
+"de": "Ghép: đơn vị tốc độ (m/s), tốc độ tb, độ dịch chuyển, tốc độ tức thời ↔ định nghĩa",
+"viec": "thuộc định nghĩa",
+"phan": ""
+},
+"020:11": {
+"loai": "NB",
+"de": "Sắp xếp tăng dần các tốc độ: 72 km/h; 60 m/phút; 10 m/s; 1200 cm/s",
+"viec": "đổi về cùng đơn vị (m/s): 20; 1; 10; 12 → 60 m/phút < 10 m/s < 1200 cm/s < 72 km/h",
+"phan": ""
+},
+"020:12": {
+"loai": "TINH",
+"de": "Máy bay bay tốc độ tb 800 km/h, Hà Nội–TP.HCM dài 1400 km: thời gian bay",
+"viec": "t = s/v = 1,75 h = 1 giờ 45 phút",
+"phan": ""
+},
+"020:13": {
+"loai": "TINH",
+"de": "Vật chuyển động thẳng trên quãng đường 35 m: nửa quãng đầu hết 5 s, nửa sau hết 2 s: tốc độ tb cả quãng",
+"viec": "v = s/(t1 + t2) = 35/7 = 5 m/s",
+"phan": ""
+},
+"020:14": {
+"loai": "TINH",
+"de": "Xe thẳng: 2 giờ đầu 50 km/h, 3 giờ sau 35 km/h: tốc độ tb cả thời gian",
+"viec": "v = (50.2 + 35.3)/5 = 41 km/h",
+"phan": ""
+},
+"020:15": {
+"loai": "TINH",
+"de": "Đi xe đạp: 2/3 đoạn đường đầu 15 km/h, 1/3 sau 20 km/h: tốc độ tb cả quãng",
+"viec": "v = s/(t1 + t2) với t1 = (2/3 s)/15, t2 = (1/3 s)/20 (≈16,36 km/h)",
+"phan": ""
+},
+"020:16": {
+"loai": "TINH",
+"de": "Đoạn AB: nửa đầu đoạn đường tốc độ 12 km/h, nửa cuối 18 km/h: tốc độ tb cả đoạn AB (điền số)",
+"viec": "v = 2v1v2/(v1 + v2) = 14,4 km/h",
+"phan": ""
+},
+"020:17": {
+"loai": "TINH",
+"de": "AB chia 3 phần bằng nhau: 14 km/h, 16 km/h, 8 km/h: tốc độ tb",
+"viec": "v = 3/(1/14 + 1/16 + 1/8)",
+"phan": ""
+},
+"020:18": {
+"loai": "TINH",
+"de": "AB: nửa đoạn đầu v1 = 25 km/h; nửa đoạn sau chia đôi theo QUÃNG ĐƯỜNG: nửa đầu của nó v2 = 18 km/h, nửa còn lại v3 = 12 km/h: tốc độ tb cả AB",
+"viec": "các đoạn s/2, s/4, s/4: t = s/50 + s/72 + s/48 → v = s/t ≈ 18,27 km/h (khớp đáp án D)",
+"phan": ""
+},
+"020:19": {
+"loai": "LT",
+"de": "Tại lân cận điểm chuyển động: v và",
+"viec": "v vectơ",
+"phan": "quan hệ (v = vectơ / v >"
+},
+"020:20": {
+"loai": "LT",
+"de": "Khẳng định SAI về vận tốc tức thời (tại một thời điểm / Δt rất nhỏ / \"đại lượng vô hướng\" / độ lớn vectơ vận tốc tức thời = tốc độ tức thời)",
+"viec": "vận tốc tức thời là vectơ",
+"phan": ""
+},
+"020:21": {
+"loai": "TINH",
+"de": "Chất điểm dọc Ox có v = 2 + 6t (m/s; t giây): tốc độ tức thời lúc t = 3 s",
+"viec": "thay t vào: 20 m/s",
+"phan": ""
+},
+"020:22": {
+"loai": "TN",
+"de": "Băng giấy dao động ký/cần rung: vị trí A,B,C,D,E,G,H cách A lần lượt 0, 22, 48, 78, 112, 150, 192 mm sau những khoảng 0,02 s: tốc độ tức thời lúc t = 0,02 s",
+"viec": "v = Δs/Δt trên khoảng nhỏ quanh B (vd AB/0,02 = 1,1 m/s; hoặc AC/0,04)",
+"phan": ""
+},
+"024:1": {
+"loai": "LT",
+"de": "Đồ thị quãng đường theo thời gian của chuyển động đều là: thẳng/tròn/cong/gấp khúc",
+"viec": "đường thẳng",
+"phan": ""
+},
+"024:2": {
+"loai": "LT",
+"de": "Điền từ (vận tốc/tốc độ/độ dịch chuyển/thời gian): \"Trên đồ thị s = s(t) thì độ dốc của đồ thị chính là … của chuyển động\"",
+"viec": "điền \"tốc độ\"",
+"phan": ""
+},
+"024:3": {
+"loai": "DT",
+"de": "Ô tô chuyển động đều Hà Nội → Thái Bình (130 km), đồ thị s–t (s = 40, 80, 120 km; t = 1, 2, 3 h): tốc độ chuyển động (60; 80/3; 50; 160/3 km/h)",
+"viec": "lấy một điểm trên đường thẳng, v = s/t (≈ 53,3 km/h)",
+"phan": ""
+},
+"024:4": {
+"loai": "DT",
+"de": "Cùng đồ thị: sau bao lâu về tới Thái Bình (2,5 h; 13/6 h; 39/16 h; 13/5 h)",
+"viec": "t = s/v = 130/(160/3) = 39/16 h",
+"phan": ""
+},
+"024:5": {
+"loai": "DT",
+"de": "Đồ thị s–t ô tô khách hành trình 5 giờ Hà Nội → Bắc Ninh (50, 100, 150, 150, 200 km ứng t = 1…5 h; dừng 3–4 h): tốc độ trong 3 giờ đầu (40; 45; 50; 55 km/h)",
+"viec": "v = Δs/Δt = 150/3 = 50 km/h",
+"phan": ""
+},
+"024:6": {
+"loai": "DT",
+"de": "Cùng đồ thị: quãng đường đi được sau 1,5 giờ (55; 60; 70; 75 km)",
+"viec": "s = vt = 50.1,5 = 75 km (đoạn đầu đều)",
+"phan": ""
+},
+"024:7": {
+"loai": "DT",
+"de": "Đồ thị s–t của người đi bộ (I) (bắt đầu 20 m) và người đi xe đạp (II) (từ O): xác định vị trí và thời điểm hai người gặp nhau (s = 40 km, t = 4 h…)",
+"viec": "giao điểm hai đồ thị → s = 40, t = 4 h",
+"phan": ""
+},
+"024:8": {
+"loai": "LT",
+"de": "Vận tốc trong chuyển động thẳng đều: độ lớn không đổi và chiều thay đổi / không đổi cả chiều và độ lớn / phụ thuộc bậc nhất vào t / …",
+"viec": "v không đổi (cả độ lớn, chiều)",
+"phan": ""
+},
+"024:9": {
+"loai": "LT",
+"de": "Đồ thị độ dịch chuyển – thời gian trong chuyển động thẳng đều là: cong/tròn/thẳng/gấp khúc",
+"viec": "đường thẳng",
+"phan": ""
+},
+"024:10": {
+"loai": "LT",
+"de": "Chuyển động thẳng đều là chuyển động của chất điểm trên đường thẳng và (đi quãng bằng nhau trong khoảng thời gian bằng nhau bất kì / vận tốc tb như nhau trên mọi quãng / vận tốc không đổi suốt quá trình / tốc độ tb như nhau trên mọi quãng đường)",
+"viec": "định nghĩa chuyển động thẳng đều: quãng bằng nhau trong những khoảng thời gian bằng nhau bất kì",
+"phan": ""
+},
+"024:11": {
+"loai": "LT",
+"de": "Chất điểm chuyển động thẳng trong hai khoảng thời gian t1, t2 với tốc độ tb v1, v2; điều nào SAI (v_tb = (v1 + v2)/2; v1 < v2 thì v_tb < v2; v1 > v2 thì v_tb > v2; v_tb = (v1t1 + v2t2)/(t1 + t2))",
+"viec": "tốc độ tb = tổng quãng đường / tổng thời gian, không phải trung bình cộng",
+"phan": ""
+},
+"024:12": {
+"loai": "LT",
+"de": "Chuyển động thẳng một chiều: hệ thức đúng (s = d vectơ; s > d; s = d; s < d)",
+"viec": "s = d (độ lớn độ dịch chuyển = quãng đường)",
+"phan": ""
+},
+"024:13": {
+"loai": "DT",
+"de": "Chất điểm thẳng đều trên Ox xuất phát từ O theo chiều dương, đồ thị d–t (d = 10 m, 20 m ứng t...): quãng đường sau 6 s (21; 22; 23; 24 m)",
+"viec": "v = d/t từ đồ thị (4 m/s), s = vt = 24 m",
+"phan": ""
+},
+"024:14": {
+"loai": "DT",
+"de": "Xe ô tô đồ chơi điều khiển từ xa đồ thị d–t (O→4 m ở 2 s; 4 m đến 4 s; về qua O ở 8 s, −1 m ở 9 s; −1 m đến 10 s): ghép khoảng 0–2 s, 2–4 s, 4–9 s, 9–10 s với mô tả (chuyển động đều quay ngược lại; chuyển động đều với tốc độ v; xe không chuyển động; xe dừng lại)",
+"viec": "đọc dạng từng đoạn: dốc lên = đều; nằm ngang = dừng; dốc xuống = quay ngược lại",
+"phan": ""
+},
+"024:15": {
+"loai": "DT",
+"de": "Cùng đồ thị: vị trí so với điểm xuất phát ở giây thứ 8 (8; 4; 2; 0 m)",
+"viec": "đọc toạ độ d tại t = 8 s → 0",
+"phan": ""
+},
+"024:16": {
+"loai": "DT",
+"de": "Cùng đồ thị: tốc độ trong 2 s đầu (1; 2; 4; 8 m/s)",
+"viec": "v =",
+"phan": "Δd/Δt"
+},
+"024:17": {
+"loai": "DT",
+"de": "Cùng đồ thị: vận tốc từ giây 2 đến 4 (2; 0; 4; 5 m/s)",
+"viec": "đoạn nằm ngang → 0",
+"phan": ""
+},
+"024:18": {
+"loai": "DT",
+"de": "Cùng đồ thị: quãng đường đi được sau 10 s (4; 5; 8; 9 m)",
+"viec": "cộng độ dài các đoạn: 4 + 5 = 9 m (0→4, 4→−1)",
+"phan": ""
+},
+"024:19": {
+"loai": "LT",
+"de": "Chuyển động thẳng, phát biểu SAI: độ dời bằng 0 thì vận tốc tb bằng 0; vận tốc tb là giá trị đại số; không đổi chiều thì tốc độ tb bằng độ lớn vận tốc tb; tốc độ tb là giá trị đại số",
+"viec": "tốc độ tb ≥ 0 (không phải giá trị đại số); vận tốc tb là đại số",
+"phan": ""
+},
+"024:20": {
+"loai": "DT",
+"de": "Người chạy bộ thẳng, đồ thị d–t (t = 0 ứng d = 10 m, d = 25 m ở t = 3 s rồi nằm ngang đến 5 s): tốc độ trong 3 s đầu (15; 5; 3; 0 m/s)",
+"viec": "v = Δd/Δt = (25 − 10)/3 = 5 m/s (chú ý gốc đồ thị không qua O)",
+"phan": ""
+},
+"027:1": {
+"loai": "NB",
+"de": "Tam giác ABC: câu đúng (AB − AC = BC; AB + CA + BC = 0; AC + BA = CB; AB + AC > BC)",
+"viec": "quy tắc ba điểm, tổng vòng = 0 (đáp án B)",
+"phan": ""
+},
+"027:2": {
+"loai": "NB",
+"de": "Tam giác ABC cân tại A: mệnh đề SAI (AB = AC vectơ;",
+"viec": "AB − AC",
+"phan": "="
+},
+"027:3": {
+"loai": "TINH",
+"de": "Tam giác đều ABC cạnh a:",
+"viec": "AB − AC",
+"phan": "bằng (0; a/2; a; a√3)"
+},
+"027:4": {
+"loai": "NB",
+"de": "Hình bình hành ABCD: BC − AB bằng (AC; DB; BD; CA)",
+"viec": "BC = AD → AD − AB = BD",
+"phan": ""
+},
+"027:5": {
+"loai": "NB",
+"de": "Hình chữ nhật ABCD: DA − DB + DC bằng (AB; AC; DB; 0)",
+"viec": "quy tắc hiệu: DA − DB = BA; DC = AB → 0",
+"phan": ""
+},
+"027:6": {
+"loai": "LT",
+"de": "Vật đi AB qua hai giai đoạn AC và CB: độ dịch chuyển tổng hợp d_AB = ? (d_AC + d_CB; hiệu; tích; bằng nhau)",
+"viec": "d_AB = d_AC + d_CB",
+"phan": ""
+},
+"027:7": {
+"loai": "TINH",
+"de": "Nhà A → B → trường C: AB = 400 m, BC = 300 m vuông góc: độ lớn độ dịch chuyển tổng hợp (100; 500; 700; 800 m)",
+"viec": "d = sqrt(400² + 300²) = 500 m",
+"phan": ""
+},
+"027:8": {
+"loai": "TINH",
+"de": "Ô tô đi 17,3 km hướng Đông rồi 10 km hướng Bắc (quãng đường 27,3 km): độ dịch chuyển tổng hợp (20 km, lệch Bắc 60° về Đông/Tây; 17 km…)",
+"viec": "d = sqrt(17,3² + 10²) ≈ 20 km; tan góc so với Bắc = 17,3/10 → 60° về phía Đông",
+"phan": ""
+},
+"027:9": {
+"loai": "TINH",
+"de": "Linh đi bộ: 8 phút 500 m hướng Đông; 5 phút 300 m Bắc; 7 phút 500 m Tây; 10 phút 300 m Nam: độ lớn độ dịch chuyển sau 30 phút (0; 300; 500; 1600 m)",
+"viec": "cộng toạ độ các đoạn: Đông − Tây = 0, Bắc − Nam = 0 → 0",
+"phan": ""
+},
+"027:10": {
+"loai": "TINH",
+"de": "Đạp xe: 8 phút 800 m Đông tới (2); 4 phút tới (3) cách (2) 500 m về phía Tây Bắc (hình, góc 60° với đường (2)→(1)): độ lớn độ dịch chuyển sau 12 phút (500; 700; 800; 943 m)",
+"viec": "hàm cos: d13² = 800² + 500² + 2.800.500.cos 120° → d13 = 700 m",
+"phan": ""
+},
+"027:11": {
+"loai": "LT",
+"de": "Từ v13 = v12 + v23: kết luận SAI (luôn có v13 > v12 − v23; ngược chiều v12 > v23 thì v13 = v12 − v23; cùng chiều thì v13 = v12 + v23; vuông góc thì v13 = sqrt(v12² + v23²))",
+"viec": "xét các trường hợp đặc biệt của tổng vectơ",
+"phan": ""
+},
+"027:12": {
+"loai": "TINH",
+"de": "Thuyền chạy ngược dòng 14 km/h so với mặt nước; nước chảy 9 km/h so với bờ; chiều dương là chiều chuyển động của thuyền: vận tốc thuyền so với bờ (−5; 5; 4,5; 7 km/h)",
+"viec": "v = v_thuyền/nước − v_nước/bờ = 14 − 9 = 5 km/h (cùng chiều dương)",
+"phan": ""
+},
+"027:13": {
+"loai": "TINH",
+"de": "Hai xe xuất phát từ ngã tư, hai đường vuông góc, 60 km/h và 80 km/h: vận tốc tương đối khi rời xa nhau (100; 30; 50; 70 km/h)",
+"viec": "v12 = v1 − v2 (vuông góc) = sqrt(60² + 80²) = 100 km/h",
+"phan": ""
+},
+"027:14": {
+"loai": "TINH",
+"de": "Hai xe A, B thẳng đều cùng chiều 9 km/h và 12 km/h: vận tốc tương đối của A đối với B (3 km/h ngược hướng; 21 km/h cùng; 3 km/h cùng; 21 ngược)",
+"viec": "v_AB = v_A − v_B = −3 → độ lớn 3, ngược hướng chuyển động",
+"phan": ""
+},
+"027:15": {
+"loai": "TINH",
+"de": "Thuyền 5 km/h so với bờ; em bé đi từ đầu tới cuối thuyền 6 km/h so với thuyền (bỏ qua dòng nước): tốc độ em bé so với bờ (1; 2; 5; 6 km/h)",
+"viec": "em bé đi ngược chiều thuyền: v = 5 − 6 = −1 → tốc độ 1 km/h",
+"phan": ""
+},
+"027:16": {
+"loai": "TINH",
+"de": "Hai bến A, B cách nhau 18 km: canô 16,2 km/h khi nước không chảy; nước chảy 1,5 m/s: thời gian canô đi A → B rồi về A (1,5; 2,25; 2,5; 3,5 h)",
+"viec": "đổi 1,5 m/s = 5,4 km/h; t = 18/(16,2 + 5,4) + 18/(16,2 − 5,4) = 2,5 h (xuôi + ngược)",
+"phan": ""
+},
+"027:17": {
+"loai": "TINH",
+"de": "Sông thẳng, nước chảy v0, người chèo thuyền từ A tới B ở bờ bên kia (AC = b vuông góc bờ, BC = a dọc bờ ngược chiều nước, hình): độ lớn vận tốc nhỏ nhất của thuyền so với nước (u_min = v0.b/√(a² + b²) ...)",
+"viec": "v31 hướng A→B cố định; u_min khi v32 vuông góc v31: u = v0.sin θ với sin θ = b/√(a² + b²)",
+"phan": ""
+},
+"027:18": {
+"loai": "LT",
+"de": "Biểu thức nào mô tả nguyên lí tương đối Galileo (v31 = v32 − v21; v32.v21; v32/v21; v31 = v32 + v21)",
+"viec": "công thức cộng vận tốc (đáp án D)",
+"phan": ""
+},
+"027:19": {
+"loai": "HT",
+"de": "Hai ô tô chạy trên hai đường vuông góc, gặp nhau ở ngã tư rồi một xe sang Đông (xe 1), xe kia (xe 2) sang Bắc, cùng vận tốc: người ngồi trên xe (2) thấy xe (1) chạy theo hướng nào",
+"viec": "v12 = v1 − v2 = Đông + Nam → hướng Đông–Nam",
+"phan": ""
+},
+"027:20": {
+"loai": "TINH",
+"de": "Phi công điều khiển máy bay bay về hướng Tây, gió thổi hướng Nam 50 km/h; máy bay 200 km/h khi không gió: vận tốc máy bay so với mặt đất (150; 250; 175,8; 193,7 km/h)",
+"viec": "v_đất = sqrt(200² − 50²) ≈ 193,7 km/h (v_so đất vuông góc v_gió → dùng hiệu bình phương)",
+"phan": ""
+},
+"027:21": {
+"loai": "TINH",
+"de": "Xe hơi 60 km/h đuổi theo đoàn tàu dài 200 m; từ lúc gặp tới khi vượt hết tàu 25 s: tốc độ đoàn tàu (36; 31,2; 25; 32 km/h)",
+"viec": "v tương đối = ℓ/t = 8 m/s = 28,8 km/h; v_tàu = 60 − 28,8 = 31,2 km/h",
+"phan": ""
+},
+"027:22": {
+"loai": "TINH",
+"de": "Đoàn tàu dài 110 m, 4 m/s; xe hơi 36 km/h ở sau đuôi tàu 10 m: xe vượt qua đoàn tàu sau bao lâu (20; 10; 30; 15 s)",
+"viec": "v tương đối = 10 − 4 = 6 m/s; quãng cần vượt = 110 + 10 = 120 m → t = 20 s",
+"phan": ""
+},
+"027:23": {
+"loai": "TINH",
+"de": "Hai ô tô khởi hành cùng lúc từ A, B cách nhau 10 km, cùng chiều: xe A 40 km/h, xe B 20 km/h (xe A xuất phát ở A đuổi theo xe ở B): thời gian đuổi kịp (1,5; 1; 0,5; 2 h)",
+"viec": "t = khoảng cách/(vA − vB) = 10/20 = 0,5 h",
+"phan": ""
+},
+"027:24": {
+"loai": "TINH",
+"de": "Ô tô thẳng đều 54 km/h; hành khách cách ô tô 400 m và cách đường 80 m muốn đón xe: tốc độ chạy nhỏ nhất (7,3; 9,7; 10,8; 12,8 km/h)",
+"viec": "u_min = v.sin α với sin α = 80/400 → 54.0,2 = 10,8 km/h (dùng vận tốc tương đối, vuông góc đường ngắm)",
+"phan": ""
+},
+"027:25": {
+"loai": "TINH",
+"de": "Đoàn xe cơ giới dài 1500 m đi 40 km/h; chiến sĩ đi mô tô chuyển lệnh từ đầu xuống xe cuối rồi quay về đầu, tổng thời gian 5 phút 24 s: tốc độ chiến sĩ (60; 54; 18; 20 km/h)",
+"viec": "t = L/(u − v) + L/(u + v) = 324 s → u = 60 km/h",
+"phan": ""
+},
+"030:1": {
+"loai": "LT",
+"de": "Trong chuyển động thẳng đều: vận tốc bằng 0 / vận tốc thay đổi / a tỉ lệ thuận t / gia tốc bằng 0",
+"viec": "gia tốc = 0, vận tốc không đổi",
+"phan": ""
+},
+"030:2": {
+"loai": "DT",
+"de": "Bốn đồ thị (x–t hằng v0, v–t đi lên từ v0, v–t đi xuống từ v0, v–t qua gốc): đồ thị nào mô tả chuyển động thẳng đều",
+"viec": "nhận ra thẳng đều = v–t nằm ngang (chú ý hình 1 vẽ x–t... hình đầu trục là x) — đọc kỹ trục",
+"phan": ""
+},
+"030:3": {
+"loai": "HT",
+"de": "Bốn hình vật trên mặt phẳng với vectơ v1, v2 (cùng/ngược chiều, dài bằng/khác): hình nào thẳng đều",
+"viec": "v1 = v2 cùng chiều, cùng độ lớn",
+"phan": ""
+},
+"030:4": {
+"loai": "NB",
+"de": "Đơn vị gia tốc: m/s, m, s, m/s²",
+"viec": "m/s²",
+"phan": ""
+},
+"030:5": {
+"loai": "HT",
+"de": "Chuyển động nào nhanh dần: máy bay Hà Nội–TP HCM / đoàn tàu bắt đầu rời ga / bóng lăn trên sân cỏ / bóng ném lên cao",
+"viec": "tàu rời ga (vận tốc tăng từ 0)",
+"phan": ""
+},
+"030:6": {
+"loai": "DT",
+"de": "Bốn đồ thị v–t (cong lên rồi bão hoà; thẳng đi xuống từ v0; cong xuống; thẳng đi lên qua gốc): đồ thị nào thẳng đều?? (câu hỏi in là \"thẳng đều\" nhưng đáp theo hình thẳng)",
+"viec": "đọc dạng đồ thị v–t (thẳng: biến đổi đều / ngang: thẳng đều) — đề có thể in nhầm",
+"phan": ""
+},
+"030:7": {
+"loai": "HT",
+"de": "Bốn hình vật có v1, v2: hình nào mô tả nhanh dần",
+"viec": "v2 cùng chiều v1 và lớn hơn v1",
+"phan": ""
+},
+"030:8": {
+"loai": "LT",
+"de": "Hình v và a: hình nào đúng cho chuyển động nhanh dần (a cùng chiều v / vuông góc / ngược chiều / vuông góc xuống)",
+"viec": "a cùng chiều v",
+"phan": ""
+},
+"030:9": {
+"loai": "DT",
+"de": "Đồ thị v–t đường thẳng từ gốc tới (5 s; 20 m/s): gia tốc 5 s đầu",
+"viec": "a = Δv/Δt = 20/5 = 4 m/s²",
+"phan": ""
+},
+"030:10": {
+"loai": "TN",
+"de": "Băng giấy khảo sát vị trí sau mỗi 0,02 s: 0; 22; 48; 78; 112; 150; 192 mm (khoảng cách tăng dần)",
+"viec": "nhận xét: quãng đường mỗi khoảng tăng dần ⇒ nhanh dần",
+"phan": ""
+},
+"030:11": {
+"loai": "LT",
+"de": "Đại lượng vô hướng: thời gian, gia tốc, vận tốc, độ dịch chuyển",
+"viec": "thời gian",
+"phan": ""
+},
+"030:12": {
+"loai": "HT",
+"de": "Chuyển động nào chậm dần: máy bay / tàu rời ga / ô tô hãm phanh gặp chướng ngại / kim phút đồng hồ",
+"viec": "ô tô hãm phanh",
+"phan": ""
+},
+"030:13": {
+"loai": "DT",
+"de": "Bốn đồ thị v–t (cong lên dốc; thẳng đi xuống; cong xuống về 0; thẳng đi lên): đồ thị chuyển động thẳng chậm dần",
+"viec": "v giảm dần theo t",
+"phan": ""
+},
+"030:14": {
+"loai": "HT",
+"de": "Bốn hình vật có v1, v2: hình nào mô tả chậm dần",
+"viec": "v2 cùng chiều v1 nhưng nhỏ hơn",
+"phan": ""
+},
+"030:15": {
+"loai": "LT",
+"de": "Hình v và a: hình đúng cho chậm dần",
+"viec": "a ngược chiều v",
+"phan": ""
+},
+"030:16": {
+"loai": "DT",
+"de": "Đồ thị v–t đi xuống từ 10 m/s tại t = 0 đến 0 tại t = 5 s: gia tốc 5 s đầu (1; 2; −1; −2 m/s²)",
+"viec": "a = (0 − 10)/5 = −2 m/s²",
+"phan": ""
+},
+"030:17": {
+"loai": "DT",
+"de": "Đồ thị xe máy: 0→20 m/s trong 5 s; giữ 20 đến 15 s; về 0 tại 20 s. Khẳng định SAI (nhanh dần 0–5; nhanh dần 5–15; chậm dần 15–20; đều 5–15)",
+"viec": "đọc từng đoạn: tăng/ngang/giảm",
+"phan": ""
+},
+"030:18": {
+"loai": "TINH",
+"de": "Người đi xe đạp: sau 5 s v = 2 m/s, 5 s tiếp 4 m/s, 5 s tiếp 6 m/s; gia tốc trung bình cả 15 s",
+"viec": "a = (6 − 0)/15 = 0,4 m/s²",
+"phan": ""
+},
+"030:19": {
+"loai": "TINH",
+"de": "Xe máy 12 m/s tăng tốc, sau 5 s đạt 15 m/s: gia tốc",
+"viec": "a = (15 − 12)/5 = 0,6 m/s²",
+"phan": ""
+},
+"030:20": {
+"loai": "TINH",
+"de": "(tiếp C19) Sau đó phanh chậm dần với",
+"viec": "a",
+"phan": "bằng gia tốc trên: sau bao lâu dừng (50/40/20/25 s)"
+},
+"033:1": {
+"loai": "TN",
+"de": "Phép đo gia tốc trung bình trong chuyển động thẳng nhanh/chậm dần là: trực tiếp / gián tiếp / ngẫu nhiên / trực tiếp kết hợp gián tiếp",
+"viec": "gián tiếp (qua v và t)",
+"phan": ""
+},
+"033:2": {
+"loai": "TN",
+"de": "Dụng cụ đo đường kính viên bi: thước thẳng / thước kẹp / thước dây / thước cuộn (4 ảnh)",
+"viec": "thước kẹp",
+"phan": ""
+},
+"033:3": {
+"loai": "TN",
+"de": "Để xác định vận tốc trung bình tại hai thời điểm t1, t2 cần đo gì (bán kính hay đường kính bi, thời gian giữa 2 lần chắn cổng hay thời gian chắn từng cổng)",
+"viec": "đường kính bi và thời gian bi chắn từng cổng",
+"phan": ""
+},
+"033:4": {
+"loai": "TN",
+"de": "Công thức giá trị trung bình của gia tốc: ā = Δv/Δt = (v2 − v1)/(t2 − t1) (4 phương án dấu)",
+"viec": "chọn (v2 − v1)/(t2 − t1)",
+"phan": ""
+},
+"033:5": {
+"loai": "TN",
+"de": "Công thức sai số tuyệt đối của gia tốc trung bình (4 phương án dấu ± ở số hạng)",
+"viec": "Δa/ā = (Δv1+Δv2)/(v2−v1) + (Δt1+Δt2)/(t2−t1): sai số tương đối của hiệu = tổng sai số ÷ hiệu, cộng hai số hạng",
+"phan": ""
+},
+"036:1": {
+"loai": "LT",
+"de": "Trong chuyển động thẳng đều: d tỉ lệ nghịch v / v tỉ lệ nghịch t / d tỉ lệ thuận v / v tỉ lệ thuận t",
+"viec": "d = vt",
+"phan": ""
+},
+"036:2": {
+"loai": "NB",
+"de": "Vật chuyển động thẳng đều dọc Ox với vận tốc v: biểu thức d (d = vt; v/t; d0 + vt; d0 + v/t)",
+"viec": "d = vt",
+"phan": ""
+},
+"036:3": {
+"loai": "TINH",
+"de": "Thẳng đều, tại t1 = 2 s d1 = 20 m (đồ thị v nằm ngang 10). Khẳng định sai: tốc độ 10; cùng chiều; a = 1 m/s²; d = 10t",
+"viec": "thẳng đều a = 0 nên \"a = 1\" sai",
+"phan": ""
+},
+"036:4": {
+"loai": "DT",
+"de": "Đồ thị v–t nằm ngang (v = ? lấy tại mốc 10 m/s, t = 2 s): độ dịch chuyển tại t = 2 s (20, 40, 100, 200 m)",
+"viec": "d = diện tích hình chữ nhật = v.t (đọc v và t từ đồ thị; hình có thể không đọc rõ v)",
+"phan": ""
+},
+"036:5": {
+"loai": "DT",
+"de": "Đồ thị v–t nằm ngang (mốc 5 m/s, t = 5 s): độ dịch chuyển tại 7,5 s (10, 75, 25, 50 m)",
+"viec": "d = v.t = diện tích dưới đồ thị",
+"phan": ""
+},
+"036:6": {
+"loai": "LT",
+"de": "Nhanh dần đều dọc chiều dương Ox: gia tốc không đổi và luôn dương / vận tốc không đổi / d tăng theo hàm bậc nhất của t / quãng đường những khoảng thời gian bằng nhau thì bằng nhau",
+"viec": "chọn mệnh đề đúng (a hằng; d bậc hai theo t)",
+"phan": ""
+},
+"036:7": {
+"loai": "LT",
+"de": "Nếu a > 0 và v < 0 thì nhanh dần đều? / a < 0 và v0 < 0 ... / tích a.v > 0 thì nhanh dần đều / a < 0 và v < 0 ...",
+"viec": "nhanh dần ⇔ a.v > 0",
+"phan": ""
+},
+"036:8": {
+"loai": "NB",
+"de": "Chuyển động thẳng nhanh dần đều, biểu thức vận tốc (v0 + at; at; at/2; v0 + at/2)",
+"viec": "v = v0 + at",
+"phan": ""
+},
+"036:9": {
+"loai": "TINH",
+"de": "Ô tô thẳng đều 8 m/s tăng tốc a = 1 m/s², tốc độ sau 10 s (10, 12, 15, 18)",
+"viec": "v = 8 + 10 = 18 m/s",
+"phan": ""
+},
+"036:10": {
+"loai": "TINH",
+"de": "Đoàn tàu rời ga nhanh dần đều, sau 20 s đạt 36 km/h; thời điểm đạt 54 km/h (30, 5, 10, 20 s)",
+"viec": "đổi km/h → m/s; a = 0,5 m/s²; t = v/a = 15/0,5 = 30 s",
+"phan": ""
+},
+"036:11": {
+"loai": "TINH",
+"de": "Đoạn đường đi được trong 0,5 s liên tiếp tăng đều mỗi lần 1 m; gia tốc (1, 2, 0,5, 4 m/s²)",
+"viec": "Δs = aT² ⇒ a = Δs/T² = 1/0,25 = 4 m/s²",
+"phan": ""
+},
+"036:12": {
+"loai": "DT",
+"de": "Đồ thị v–t nhanh dần đều bắt đầu v0 = 5 m/s (lưới, mốc t = 1,5 s): gia tốc (5; 4; 2,5; 2 m/s²)",
+"viec": "a = hệ số góc = Δv/Δt (đáp: 2,5)",
+"phan": ""
+},
+"036:13": {
+"loai": "DT",
+"de": "(tiếp C12) Quãng đường sau 7 s (96,25; 61,25; 157,5; 35 m)",
+"viec": "d = v0t + at²/2 = 5.7 + 2,5.49/2 = 96,25 m",
+"phan": ""
+},
+"036:14": {
+"loai": "LT",
+"de": "Khẳng định đúng: chậm dần đều a < 0 / chậm dần đều v < 0 / nhanh dần đều v, a luôn dương / chậm dần đều tích v.a luôn âm",
+"viec": "chậm dần đều ⇔ a.v < 0 (không phải a<0 tuyệt đối)",
+"phan": ""
+},
+"036:15": {
+"loai": "LT",
+"de": "Gia tốc có độ lớn 4 m/s² nghĩa là? Khẳng định SAI: 0→4 sau 1 s; 2→6 sau 1 s; 2→8 sau 2 s (đúng thì 2→10); 4→12 sau 2 s",
+"viec": "mỗi giây v tăng/giảm 4 m/s; kiểm từng phương án",
+"phan": ""
+},
+"036:16": {
+"loai": "TINH",
+"de": "Xe máy 8 m/s hãm phanh chậm dần đều a = −0,5 m/s²; tốc độ sau 4 s (10, 8, 6, 4; đề in sai đơn vị m/s²)",
+"viec": "v = 8 − 0,5.4 = 6 m/s",
+"phan": ""
+},
+"036:17": {
+"loai": "TINH",
+"de": "Xe 36 km/h hãm phanh chậm dần đều, sau 20 s vận tốc 18 km/h; vận tốc sau khi hãm 30 s (4; 3; 2,5; 1)",
+"viec": "a = (5 − 10)/20 = −0,25 m/s²; v = 10 − 0,25.30 = 2,5 m/s",
+"phan": ""
+},
+"036:18": {
+"loai": "TINH",
+"de": "Ô tô 72 km/h hãm phanh chậm dần đều, sau 20 s còn 50,4 km/h; thời điểm đạt 39,6 km/h (50; 40; 34; 30 s)",
+"viec": "đổi sang m/s: a = (14 − 20)/20 = −0,3; t = (11 − 20)/(−0,3) = 30 s",
+"phan": ""
+},
+"036:19": {
+"loai": "DT",
+"de": "Đồ thị v–t chậm dần đều (từ v0 cao đi xuống, trục có mốc 2 m/s tại t = ?, 1 s): gia tốc (5; 4; 3; 2 m/s²) — hình khó đọc",
+"viec": "a = Δv/Δt (đọc hai điểm; không đọc chắc số liệu)",
+"phan": ""
+},
+"036:20": {
+"loai": "DT",
+"de": "(tiếp C19) Quãng đường sau 2 s đầu (154; 160; 6; 35 m) — số liệu đáp án in có vẻ lệch với hình (không đọc chắc)",
+"viec": "d = v0t + at²/2",
+"phan": ""
+},
+"036:21": {
+"loai": "NB",
+"de": "Công thức liên hệ vận tốc, gia tốc, độ dịch chuyển: v + v0 = √(2ad); v² + v0² = 2ad; v − v0 = √(2ad); v² − v0² = 2ad",
+"viec": "v² − v0² = 2ad",
+"phan": ""
+},
+"036:22": {
+"loai": "LT",
+"de": "Khẳng định đúng về thẳng biến đổi đều: v tăng/giảm đều; gia tốc luôn không đổi; gia tốc cùng phương cùng chiều v; s = v_tb.t luôn đúng",
+"viec": "a không đổi (đúng); chú ý chậm dần thì a ngược chiều v",
+"phan": ""
+},
+"036:23": {
+"loai": "TINH",
+"de": "Ô tô giảm tốc chậm dần đều từ 54 km/h xuống 36 km/h trên 125 m; chọn chiều dương là chiều chuyển động; gia tốc (−1,48; −0,72; −0,5; −1 m/s²)",
+"viec": "v² − v0² = 2ad ⇒ a = (100 − 225)/250 = −0,5 m/s²",
+"phan": ""
+},
+"036:24": {
+"loai": "TINH",
+"de": "Đoàn tàu 36 km/h hãm phanh, sau 5 s dừng hẳn; quãng đường trong 3 s kể từ lúc hãm (21; 25,2; 52,2; 2,52 m)",
+"viec": "a = −2 m/s²; d = 10.3 − 2.9/2 = 21 m",
+"phan": ""
+},
+"036:25": {
+"loai": "TINH",
+"de": "Đoàn tàu rời ga nhanh dần đều a = 0,1 m/s², khi đi 500 m vận tốc (9,95; 9,59; 10; 10,5 m/s)",
+"viec": "v² = 2ad ⇒ v = √100 = 10 m/s",
+"phan": ""
+},
+"036:27": {
+"loai": "TINH",
+"de": "Nhanh dần đều v0 = 0, giây thứ nhất đi 3 m; trong giây thứ hai đi (3; 36; 9; 6 m)",
+"viec": "s1 = a/2 = 3 ⇒ a = 6; quãng đường giây thứ hai = s(2) − s(1) = 12 − 3 = 9 m",
+"phan": ""
+},
+"036:28": {
+"loai": "DT",
+"de": "Đồ thị v–t xe thẳng: từ 20 m/s giảm đều, qua (5 s; 10 m/s) về 0; thời điểm xe dừng (12,5; 15; 7,5; 10 s)",
+"viec": "a = −2 m/s²; t = 20/2 = 10 s",
+"phan": ""
+},
+"036:29": {
+"loai": "DT",
+"de": "Hai xe A, B (vA, vB đồ thị thẳng đi xuống, A dừng ở t2, B dừng ở t1 < t2, hai đường song song): phát biểu đúng (đều; chậm dần đều; nhanh dần đều; gia tốc A lớn hơn B)",
+"viec": "hai đường song song ⇒ cùng hệ số góc ⇒ cùng gia tốc, cùng chậm dần đều trong 0–t1",
+"phan": ""
+},
+"036:30": {
+"loai": "DT",
+"de": "Đồ thị v–t: 8 → 16 m/s trong 0–4 s, giữ 16 m/s đến 12 s, giảm về 0 tại 20 s; quãng đường 0 → 20 s (220; 440; 240; 480 m)",
+"viec": "diện tích hình thang + chữ nhật + tam giác: 48 + 128 + 64 = 240 m",
+"phan": ""
+},
+"039:1": {
+"loai": "LT",
+"de": "Khẳng định đúng: các vật rơi như nhau trong không khí / rơi nhanh dần / tốc độ như nhau / chậm dần",
+"viec": "trong không khí vật rơi nhanh chậm khác nhau; (chú ý đáp án chọn \"tốc độ tăng dần\" đúng)",
+"phan": ""
+},
+"039:2": {
+"loai": "LT",
+"de": "Vật rơi nhanh chậm khác nhau trong không khí là do: kích thước / hình dạng / sức cản không khí / cách thả",
+"viec": "sức cản của không khí",
+"phan": ""
+},
+"039:3": {
+"loai": "HT",
+"de": "Vật nào được coi là rơi tự do nếu thả rơi: sợi chỉ / khăn tay / lá cây rụng / mẩu phấn",
+"viec": "mẩu phấn (nhỏ, nặng, lực cản không đáng kể)",
+"phan": ""
+},
+"039:4": {
+"loai": "LT",
+"de": "Rơi tự do là sự rơi chỉ dưới tác dụng của: sức cản không khí / trọng lực / lực quán tính / lực ma sát",
+"viec": "trọng lực",
+"phan": ""
+},
+"039:5": {
+"loai": "LT",
+"de": "Điều kiện để vật rơi trong không khí là rơi tự do: nhỏ và nặng / nhỏ và nhẹ / to và nặng / to và nhẹ",
+"viec": "nhỏ và nặng (lực cản không đáng kể so với trọng lượng)",
+"phan": ""
+},
+"039:6": {
+"loai": "TN",
+"de": "Phép đo gia tốc rơi tự do là: trực tiếp / gián tiếp / ngẫu nhiên / kết hợp",
+"viec": "gián tiếp (qua d và t)",
+"phan": ""
+},
+"039:7": {
+"loai": "TN",
+"de": "Cơ sở lí thuyết thí nghiệm: giả sử rơi tự do là gì (nhanh dần / chậm dần / nhanh dần đều với gia tốc g / chậm dần đều)",
+"viec": "thẳng nhanh dần đều với gia tốc g",
+"phan": ""
+},
+"039:8": {
+"loai": "TN",
+"de": "Lưu ý SAI khi làm thí nghiệm giá đỡ thẳng đứng – cổng quang: dùng dây dọi chỉnh thẳng đứng; dùng vật hình trụ để chắn cổng quang; quãng đường từ đáy vật đến cổng; quãng đường từ tâm vật",
+"viec": "quãng đường đo từ vị trí ... (chọn phương án sai: tâm/đáy)",
+"phan": ""
+},
+"039:9": {
+"loai": "TN",
+"de": "Điền từ vào chỗ trống (nam châm điện, băng keo, đất nặn, thanh thép): \"Để đảm bảo cho vật rơi tự do, người ta sử dụng ... có hộp công tắc đóng ngắt điện để giữ và thả vật\"",
+"viec": "nam châm điện",
+"phan": ""
+},
+"039:10": {
+"loai": "TN",
+"de": "Giảm sai số: chọn quãng đường rơi ngắn / dài và đặt mắt đúng khi đọc / ngắn và đặt mắt đúng / đủ dài và đặt mắt đúng",
+"viec": "quãng đường rơi đủ dài, đặt mắt đúng",
+"phan": ""
+},
+"039:11": {
+"loai": "TN",
+"de": "Biểu thức giá trị trung bình g (2d̄/t̄²; d̄/t̄²; t̄²/2d̄; t̄²/d̄)",
+"viec": "g = 2d/t²",
+"phan": ""
+},
+"039:12": {
+"loai": "TN",
+"de": "Sai số dụng cụ của phần đo thời gian là: 1 s / 0,5 s / 1 ms / 0,5 ms",
+"viec": "0,5 ms (đồng hồ hiện số 0,001 s ⇒ sai số = nửa độ chia nhỏ nhất? — đọc theo độ chia)",
+"phan": ""
+},
+"039:13": {
+"loai": "TN",
+"de": "Sai số tương đối của g: Δg/g = Δd/d ± Δt/t hoặc ± 2Δt/t (4 phương án)",
+"viec": "Δg/g = Δd/d + 2Δt/t (g = 2d/t²: bậc 2 của t nhân hai)",
+"phan": ""
+},
+"039:14": {
+"loai": "TN",
+"de": "Bảng số liệu 5 lần (d = 0,300 → 0,700 m ± 0,002; t = 0,2500; 0,2878; 0,3216; 0,3522; 0,3804 s; g_k = 9,60; 9,66; 9,67; 9,67; 9,67 m/s², sai số 0,14–0,10): biểu thức g đo được (9,6 ± 0,12; 9,8 ± 0,12; 9,65 ± 0,12; 9,80 ± 0,12)",
+"viec": "g = trung bình các g_k ± sai số tuyệt đối trung bình ≈ 9,65 ± 0,12",
+"phan": ""
+},
+"039:15": {
+"loai": "LT",
+"de": "Chuyển động rơi tự do của một vật là chuyển động: nhanh dần / chậm dần / nhanh dần đều / chậm dần đều",
+"viec": "nhanh dần đều",
+"phan": ""
+},
+"042:1": {
+"loai": "TN",
+"de": "Thí nghiệm đo g: vẽ đồ thị (d – t²) có dạng: đường thẳng qua gốc / parabol / đường tròn / đường cong",
+"viec": "đường thẳng qua gốc toạ độ",
+"phan": ""
+},
+"042:2": {
+"loai": "TN",
+"de": "Đồ thị d theo t², α là hệ số góc: g = 2 sinα / 2 cosα / 2 tanα / 2/tanα",
+"viec": "g = 2 tanα",
+"phan": ""
+},
+"042:3": {
+"loai": "DT",
+"de": "Đồ thị d–t² thẳng qua gốc, góc α = 78,4°: giá trị g gần nhất (9,74; 9,86; 9,94; 9,84)",
+"viec": "g = 2 tan 78,4° ≈ 9,84 m/s²",
+"phan": ""
+},
+"042:4": {
+"loai": "DT",
+"de": "Đồ thị d(m) theo t²: (0,3; 0,0610), (0,4; 0,0830), (0,5; 0,102): g gần nhất (9,92; 9,86; 9,98; 9,84)",
+"viec": "g = 2·Δd/Δ(t²) = 2(0,5 − 0,3)/(0,102 − 0,061) ≈ 9,8 m/s²",
+"phan": ""
+},
+"042:5": {
+"loai": "DT",
+"de": "Đồ thị d–t² thực nghiệm (d 0,3→0,7; t² 0,06→0,145): nhận định đúng (nhanh dần đều; g = tanα; chậm dần đều; g = cosα)",
+"viec": "thẳng qua gốc ⇒ nhanh dần đều; g = 2 tanα",
+"phan": ""
+},
+"042:6": {
+"loai": "TN",
+"de": "Đo g tại một nơi nhờ: lò xo / con lắc đơn / sợi dây không giãn / ánh sáng",
+"viec": "con lắc đơn (g = 4π²l/T²)",
+"phan": ""
+},
+"042:7": {
+"loai": "LT",
+"de": "Bảng độ cao: Phú Sĩ 3776 m; Everest 8849 m; Kita 3193 m; Kilimanjaro 5895 m. Nơi g lớn nhất",
+"viec": "cao nhất ⇒ g nhỏ nhất; g lớn nhất ở nơi thấp nhất (Núi Kita)",
+"phan": ""
+},
+"042:8": {
+"loai": "LT",
+"de": "Bảng vĩ độ: Bắc Cực 90°B; Anh 54°B; Hoa Kì 38°N; Hà Nội 21°B. Nơi g nhỏ nhất",
+"viec": "gần xích đạo nhất (Hà Nội, vĩ độ nhỏ nhất)",
+"phan": ""
+},
+"042:9": {
+"loai": "LT",
+"de": "Khẳng định đúng: càng gần xích đạo g giảm / tăng / không đổi / không đổi mọi nơi",
+"viec": "càng gần xích đạo g càng giảm",
+"phan": ""
+},
+"042:10": {
+"loai": "LT",
+"de": "g phụ thuộc yếu tố: khối lượng và kích thước / độ cao và vĩ độ địa lí / vận tốc đầu và thời gian / áp suất, nhiệt độ",
+"viec": "độ cao và vĩ độ địa lí",
+"phan": ""
+},
+"045:1": {
+"loai": "HT",
+"de": "Ném thẳng đứng xuống với v0, trục Ox chiều dương hướng xuống (hình vẽ O gốc ở vị trí ném): phương trình chuyển động (x = gt²/2; −gt²/2; v0t + at²/2; v0t − at²/2)",
+"viec": "x = v0t + gt²/2 (a = g > 0)",
+"phan": ""
+},
+"045:2": {
+"loai": "LT",
+"de": "Ném vật lên cao theo phương thẳng đứng: công thức liên hệ vận tốc ném và độ cao cực đại (v0² = gh; v0² = 2gh; v0² = gh/2; v0 = 2gh)",
+"viec": "v² − v0² = −2gh với v = 0 ⇒ v0² = 2gh",
+"phan": ""
+},
+"045:3": {
+"loai": "LT",
+"de": "Vật rơi tự do không vận tốc đầu, điều nào SAI: phương thẳng đứng chiều xuống; chuyển động chậm dần đều với gia tốc g; v = gt; s = gt²/2",
+"viec": "rơi tự do nhanh dần đều",
+"phan": ""
+},
+"045:4": {
+"loai": "LT",
+"de": "Hai vật m1 < m2 rơi tự do cùng nơi, bỏ qua sức cản: so sánh thời gian chạm đất t1 và t2 (>, <, =, không kết luận)",
+"viec": "t1 = t2 (không phụ thuộc khối lượng)",
+"phan": ""
+},
+"045:5": {
+"loai": "LT",
+"de": "Hai vật m1 > m2 rơi tự do: so sánh tốc độ chạm đất v1, v2",
+"viec": "v1 = v2 (cùng độ cao: v = √2gh; chú ý nếu khác độ cao thì khác)",
+"phan": ""
+},
+"045:6": {
+"loai": "LT",
+"de": "s = v0t + at²/2 của vật chuyển động thẳng chậm dần đều: dấu của v0, a, s",
+"viec": "v0 > 0, a < 0, s > 0 (chiều dương = chiều chuyển động)",
+"phan": ""
+},
+"045:7": {
+"loai": "LT",
+"de": "Gia tốc có độ lớn 4 m/s²: khẳng định SAI (bốn phương án 0→4; 2→6; 2→8 sau 2 s; 4→12 sau 2 s)",
+"viec": "lặp lại C15 bài 8: mỗi giây v đổi 4 m/s",
+"phan": ""
+},
+"045:8": {
+"loai": "NB",
+"de": "Phương trình x = 2t² + 10t + 100 (m; s): khẳng định đúng (nhanh dần đều a = 2; chậm dần đều a = 4; x0 = 100 m; v = 10 m/s)",
+"viec": "đối chiếu x = x0 + v0t + at²/2 ⇒ x0 = 100, v0 = 10, a = 4 m/s² nhanh dần đều; v = 10 + 4t",
+"phan": ""
+},
+"045:9": {
+"loai": "NB",
+"de": "x = −t² + 10t + 8 (m; s): phương trình vận tốc (10 + 2t; 10 − t; 10 − 2t; 10 + t)",
+"viec": "v0 = 10; a = −2 ⇒ v = 10 − 2t",
+"phan": ""
+},
+"045:10": {
+"loai": "TINH",
+"de": "Ô tô 36 km/h tắt máy hãm phanh, chậm dần đều sau 50 m thì dừng; quãng đường trong 4 s kể từ lúc hãm (20; 32; 18; 2,5 m)",
+"viec": "a = −v0²/2d = −1 m/s²; d = v0t + at²/2 = 40 − 8 = 32 m (dừng sau 10 s nên t = 4 s chưa dừng)",
+"phan": ""
+},
+"045:11": {
+"loai": "TINH",
+"de": "v0 = 0, giây thứ nhất 3 m; quãng đường giây thứ hai (3; 36; 9; 6 m)",
+"viec": "a = 6; s2 = 12 − 3 = 9 m",
+"phan": ""
+},
+"045:12": {
+"loai": "TINH",
+"de": "Ô tô và xe đạp khởi hành cùng lúc từ A, B cách 120 m cùng chiều; ô tô đuổi xe đạp nhanh dần đều a = 0,4 m/s²; sau 40 s kịp; tốc độ xe đạp (5; 10; 8; 6 m/s)",
+"viec": "gặp nhau: x1 = x2; 0,2t² = 120 + vt ⇒ v = 5 m/s",
+"phan": ""
+},
+"045:13": {
+"loai": "TINH",
+"de": "Rơi tự do từ độ cao h; giây cuối đi 15 m; g = 10: thời gian rơi (1; 1,5; 2; 3 s)",
+"viec": "d(t) − d(t−1) = 15 ⇒ t = 2 s",
+"phan": ""
+},
+"045:14": {
+"loai": "TINH",
+"de": "Rơi tự do từ 45 m, g = 10: tốc độ khi chạm đất (20; 30; 90; 45 m/s)",
+"viec": "v = √(2gh) = 30 m/s",
+"phan": ""
+},
+"045:15": {
+"loai": "TINH",
+"de": "Hai vật thả rơi tự do đồng thời từ hai độ cao h1, h2; thời gian rơi vật 1 gấp 3 lần vật 2; tỉ số h1/h2 (2; 4; 5; 9)",
+"viec": "h ∝ t² ⇒ 9",
+"phan": ""
+},
+"045:16": {
+"loai": "TINH",
+"de": "Thả không vận tốc đầu: s1 trong giây đầu và s2 trong giây kế tiếp; tỉ số s2/s1 (1; 2; 3; 4)",
+"viec": "tỉ lệ 1 : 3 (quãng đường các giây liên tiếp tỉ lệ số lẻ 1:3:5)",
+"phan": ""
+},
+"045:17": {
+"loai": "TINH",
+"de": "Vật A thả rơi từ 45 m, g = 10; quãng đường trong 2 s cuối (40; 35; 30; 25 m)",
+"viec": "t = 3 s; 45 − d(1) = 45 − 5 = 40 m",
+"phan": ""
+},
+"045:18": {
+"loai": "TINH",
+"de": "Thả rơi tự do, vận tốc ngay trước chạm đất 30 m/s; g = 10; sau 2 s rơi vật cách đất bao nhiêu (30; 25; 20; 15 m)",
+"viec": "h = v²/2g = 45 m; d(2) = 20 ⇒ còn 25 m",
+"phan": ""
+},
+"045:19": {
+"loai": "TINH",
+"de": "Ở tầng tháp 45 m, thả vật 1; một giây sau ném vật 2 thẳng đứng xuống; hai vật chạm đất cùng lúc; vận tốc ném vật 2 (các phương án phân số: 15/3; 25/3; 35/3; 20/3 theo bản đọc — không chắc)",
+"viec": "vật 1 rơi 3 s; vật 2 chạm đất sau 2 s: 45 = 2v0 + 20 ⇒ v0 = 12,5 m/s (không trùng phương án đọc được; có thể ảnh in 25/2)",
+"phan": ""
+},
+"045:20": {
+"loai": "TINH",
+"de": "Thả hòn đá từ cửa sổ cao 8 m (v0 = 0) vào đúng một hòn bi thép rơi từ mái nhà xuống đi ngang qua cửa sổ với tốc độ 15 m/s; g = 10; hai vật chạm đất cách nhau một khoảng thời gian (0,463; 1,277; 0,814; 0,625 s)",
+"viec": "tính thời gian rơi của từng vật rồi lấy hiệu (đá: t = √1,6 ≈ 1,265 s; bi: 8 = 15t + 5t² ⇒ t ≈ 0,463 s)",
+"phan": ""
+},
+"048:1": {
+"loai": "LT",
+"de": "Chuyển động ném ngang phân tích theo: một chiều / hai chiều / ba chiều / không phân tích",
+"viec": "hai chiều (ngang đều + đứng rơi tự do)",
+"phan": ""
+},
+"048:2": {
+"loai": "LT",
+"de": "Ném ngang từ H với v0, g = 10: vận tốc theo phương ngang (vx = −gt; vx = v0 không đổi; vy = gt; không đổi = H/10)",
+"viec": "vx = v0",
+"phan": ""
+},
+"048:3": {
+"loai": "LT",
+"de": "(cùng đề) vận tốc theo phương thẳng đứng (vx = −gt; vx = v0; vx = gt; vy không đổi = H/10)",
+"viec": "vy = gt (tăng đều)",
+"phan": ""
+},
+"048:4": {
+"loai": "LT",
+"de": "Bi A thả rơi, bi B ném ngang tốc độ lớn, cùng lúc cùng độ cao, bi A nặng gấp đôi, bỏ sức cản: ai chạm đất trước",
+"viec": "cùng lúc",
+"phan": ""
+},
+"048:5": {
+"loai": "LT",
+"de": "A thả rơi tự do, B ném ngang cùng độ cao cùng lúc: nhận định đúng (cùng lúc, tốc độ bằng / A trước / B trước / cùng lúc và B tốc độ chạm đất lớn hơn)",
+"viec": "thời gian chạm đất bằng nhau; vận tốc chạm đất của B lớn hơn (v² = v0² + 2gH)",
+"phan": ""
+},
+"048:6": {
+"loai": "NB",
+"de": "Ném ngang từ H so với mặt đất, gia tốc g: thời gian chạm đất (√(2H/g); 2H/g; H/2g; √(H/2g))",
+"viec": "t = √(2H/g)",
+"phan": ""
+},
+"048:7": {
+"loai": "NB",
+"de": "Ném ngang H, v0: tầm bay xa (L = v0√(H/2g); v0·2H/g; v0 H/2g; v0√(2H/g))",
+"viec": "L = v0√(2H/g)",
+"phan": ""
+},
+"048:8": {
+"loai": "LT",
+"de": "Khẳng định KHÔNG đúng về ném ngang: quỹ đạo là đường thẳng; vectơ vận tốc trùng tiếp tuyến quỹ đạo; lực duy nhất là trọng lực; tầm xa phụ thuộc vận tốc ban đầu",
+"viec": "quỹ đạo là parabol, nên \"đường thẳng\" sai",
+"phan": ""
+},
+"048:9": {
+"loai": "TINH",
+"de": "Ném ngang ở độ cao 45 m, g = 10: thời gian rơi (√3; 4,5; 9; 3 s)",
+"viec": "t = √(2h/g) = 3 s",
+"phan": ""
+},
+"048:10": {
+"loai": "TINH",
+"de": "Ném ngang từ độ cao h, sau 5 s chạm đất, g = 10: độ cao h (100; 140; 125; 80 m)",
+"viec": "h = gt²/2 = 125 m",
+"phan": ""
+},
+"048:11": {
+"loai": "TINH",
+"de": "Bi ném ngang 2 m/s từ độ cao 5 m: tầm ném xa (2√2; 1; √2; 2 m)",
+"viec": "t = 1 s; L = 2 m",
+"phan": ""
+},
+"048:12": {
+"loai": "TINH",
+"de": "Bi lăn khỏi mép bàn cao 1,25 m, rơi xuống nền cách mép bàn 2 m theo phương ngang: tốc độ bi khi ở mép bàn (3; 4; 2; 1 m/s)",
+"viec": "t = 0,5 s; v0 = L/t = 4 m/s",
+"phan": ""
+},
+"048:13": {
+"loai": "TINH",
+"de": "Máy bay bay ngang, độ cao h = 2,5 km, v0 = 100 m/s thả vật; phương trình quỹ đạo (gốc O ở điểm thả, Ox theo v0, Oy xuống): y = x²/200; x²/2000; x²/100; x²/1000",
+"viec": "y = gx²/(2v0²) = x²/2000 (độ cao h không xuất hiện trong phương trình quỹ đạo)",
+"phan": ""
+},
+"048:14": {
+"loai": "LT",
+"de": "Quỹ đạo chuyển động ném xiên: đường thẳng / tròn / gấp khúc / parabol",
+"viec": "parabol",
+"phan": ""
+},
+"048:15": {
+"loai": "NB",
+"de": "Ném xiên góc α, v0: thời gian chuyển động (v0 sinα; v0 sinα/g; 2v0 sinα/g; v0 sinα/2g)",
+"viec": "t = 2v0 sinα/g (ném và chạm cùng độ cao)",
+"phan": ""
+},
+"048:16": {
+"loai": "NB",
+"de": "Tầm ném xa của ném xiên (v0 sin2α/g; v0² sin2α/g; v0² sinα/g; v0² sin2α)",
+"viec": "L = v0² sin2α/g",
+"phan": ""
+},
+"048:17": {
+"loai": "NB",
+"de": "Tầm bay cao của ném xiên (v0² sin²α/2g; v0² sin²α/g; v0² sinα/2g; v0² sinα/g)",
+"viec": "H = v0² sin²α/(2g)",
+"phan": ""
+},
+"048:18": {
+"loai": "TINH",
+"de": "Từ độ cao 15 m ném chếch lên v0 = 20 m/s hợp ngang 30°, g = 10: độ cao lớn nhất so với mặt đất (4; 5; 19,5; 20 m)",
+"viec": "độ cao tăng thêm = v0² sin²α/2g = 5 m ⇒ 15 + 5 = 20 m (ném từ độ cao ≠ 0)",
+"phan": ""
+},
+"048:19": {
+"loai": "TINH",
+"de": "Súng cối đặt trên mặt đất, đạn bay theo phương hợp ngang 30°, mục tiêu cách 100 m; v0 (25,5; 34; 56,5; 18,9 m/s)",
+"viec": "L = v0² sin2α/g ⇒ v0 = √(Lg/sin60°) ≈ 34 m/s",
+"phan": ""
+},
+"048:20": {
+"loai": "TINH",
+"de": "Từ đỉnh tháp 12 m ném hòn đá 15 m/s hợp ngang 45° (lên), g = 10: tốc độ khi chạm đất (18,6; 24,2; 28,8; 21,6 m/s)",
+"viec": "bảo toàn: v² = v0² + 2gh = 225 + 240 ⇒ v ≈ 21,6 m/s (không cần giải thời gian)",
+"phan": ""
+},
+"048:21": {
+"loai": "LT",
+"de": "Muốn quả bóng bay xa nhất cần ném hợp phương ngang góc (30°, 45°, 60°, 90°)",
+"viec": "45°",
+"phan": ""
+},
+"048:22": {
+"loai": "LT",
+"de": "Ném vật từ mặt đất v0, góc ném thay đổi: khẳng định đúng (45° tầm xa cực đại; 90° tầm cao cực đại; 45° tầm cao cực đại; 90° tầm xa bằng không)",
+"viec": "45° tầm xa lớn nhất; (90° tầm cao cực đại cũng đúng, tầm xa bằng 0 khi 90°) — đọc đúng phương án in",
+"phan": ""
+},
+"048:23": {
+"loai": "TINH",
+"de": "Bi thép bắn lên v0 = 25 m/s từ mặt đất, tầm xa 50 m, g = 10: góc ném (20°; 30°; 45°; 50°)",
+"viec": "sin2α = Lg/v0² = 0,8 ⇒ α ≈ 26,6° hoặc 63,4° (phương án in không khớp — không chắc đọc được số liệu)",
+"phan": ""
+},
+"048:24": {
+"loai": "TINH",
+"de": "Em bé ngồi trên sàn nhà ném bi lên bàn cao 1 m với v0 = 2√10 m/s; để rơi xuống mặt bàn ở B cách mép bàn A xa nhất thì v0 nghiêng góc bao nhiêu độ (45°; 90°; 60°; 35°)",
+"viec": "tối ưu hoá tầm xa trên mặt bàn (hình A, B, h, H, α); không giải được đáp án từ đề đọc",
+"phan": ""
+},
+"048:25": {
+"loai": "TINH",
+"de": "Hai viên đạn bắn lên bởi súng đại bác v0 = 250 m/s, góc α1 = 60° và α2 = 45°; để hai viên gặp nhau thì khoảng thời gian giữa hai lần bắn (10,72; 12,21; 12,72; 15,21 s)",
+"viec": "đặt x1 = x2 và y1 = y2 tại cùng điểm: t2 = t1·cos60°/cos45°; giải ⇒ t1 − t2 ≈ 10,72 s",
+"phan": ""
+},
+"053:1": {
+"loai": "LT",
+"de": "Tác dụng đẩy hoặc kéo của vật này lên vật khác gọi là gì (lực / tác dụng của lực / công suất / công)",
+"viec": "định nghĩa lực",
+"phan": ""
+},
+"053:2": {
+"loai": "HT",
+"de": "Công việc nào không cần dùng đến lực (xách xô nước, nâng tấm gỗ, đẩy xe, ngồi đọc sách)",
+"viec": "nhận ra tình huống không có tác dụng lực",
+"phan": ""
+},
+"053:3": {
+"loai": "LT",
+"de": "Khẳng định sai: lực tác dụng vào vật làm biến đổi chuyển động / biến dạng / đổi màu sắc",
+"viec": "tác dụng của lực (không làm đổi màu)",
+"phan": ""
+},
+"053:4": {
+"loai": "LT",
+"de": "Muốn biểu diễn lực cần biết yếu tố nào",
+"viec": "điểm đặt, phương, chiều, độ lớn",
+"phan": ""
+},
+"053:5": {
+"loai": "HT",
+"de": "Trường hợp nào vật không biến dạng khi chịu lực (kính vỡ, đất xốp được cày, cánh cửa mở, giấy bị vò) – 4 ảnh",
+"viec": "tác dụng của lực: biến dạng hay chỉ đổi chuyển động (cánh cửa mở)",
+"phan": ""
+},
+"053:6": {
+"loai": "LT",
+"de": "Khi biểu diễn lực, phương và chiều biểu diễn thế nào",
+"viec": "phương, chiều mũi tên trùng phương, chiều lực",
+"phan": ""
+},
+"053:7": {
+"loai": "LT",
+"de": "Lực biểu diễn bằng mũi tên có đặc điểm nào (6 mệnh đề I–VI: gốc là điểm đặt, độ dài tỉ lệ độ lớn…)",
+"viec": "chọn tổ hợp mệnh đề đúng (I, III, V)",
+"phan": ""
+},
+"053:8": {
+"loai": "DT",
+"de": "Hình người kéo thùng, thang 20 N, mũi tên hợp 30° với phương ngang; hình biểu diễn lực có đặc điểm nào",
+"viec": "đọc độ lớn theo tỉ xích (đếm bội của đoạn 20 N), phương hợp ngang 30°, chiều (sang phải/lên trên)",
+"phan": ""
+},
+"053:9": {
+"loai": "LT",
+"de": "Điền từ: lực là đại lượng cơ bản của vật lí thực hiện việc … (chuyển hóa năng lượng/đổi hướng chuyển động/kích thích chuyển động/biến dạng vật)",
+"viec": "điền khuyết khái niệm",
+"phan": ""
+},
+"053:10": {
+"loai": "LT",
+"de": "Điền từ: tổng hợp lực là … các lực tác dụng đồng thời vào cùng một vật bằng một lực có tác dụng giống hệt (phép thay thế/phân tích/cân bằng/tổng hợp)",
+"viec": "điền \"phép thay thế\"",
+"phan": ""
+},
+"053:11": {
+"loai": "LT",
+"de": "Hai lực đồng quy F1, F2 tạo hai cạnh hình bình hành thì lực tổng hợp F có thể … (đặt tại đỉnh, phương trùng đường chéo, F = F1 + F2 độ lớn, cùng chiều F1)",
+"viec": "hợp lực nằm theo đường chéo",
+"phan": ""
+},
+"053:12": {
+"loai": "LT",
+"de": "Ba lực đồng quy là ba lực có … (cùng độ lớn, cùng chiều, giá cắt nhau, giá không cắt nhau)",
+"viec": "giá cắt nhau tại một điểm",
+"phan": ""
+},
+"053:13": {
+"loai": "LT",
+"de": "Khi dùng quy tắc tính hợp lực không tổng hợp được các lực nào (cùng giá, đồng quy, tác dụng cùng một vật, cùng phương nhưng giá không trùng)",
+"viec": "giới hạn quy tắc: lực song song không trùng giá",
+"phan": ""
+},
+"053:14": {
+"loai": "DT",
+"de": "Hình nào (hình 1–4) biểu diễn đúng tổng hợp hai lực",
+"viec": "kiểm tra F là đường chéo hình bình hành dựng trên F1, F2 chung gốc",
+"phan": ""
+},
+"053:15": {
+"loai": "TINH",
+"de": "Hai lực vuông góc, hợp lực 50 N, F1 = 40 N, tìm F2",
+"viec": "F2 = √(F² − F1²) = 30 N",
+"phan": ""
+},
+"053:16": {
+"loai": "LT",
+"de": "F1, F2 là độ lớn hai lực thành phần, F là độ lớn hợp lực: mệnh đề đúng trong mọi trường hợp",
+"viec": "",
+"phan": "F1 − F2"
+},
+"053:17": {
+"loai": "TINH",
+"de": "Hai lực đồng quy cùng độ lớn 600 N, hợp lực 600 N, tìm góc",
+"viec": "F² = 2F1²(1 + cosφ) → cosφ = −1/2 → 120°",
+"phan": ""
+},
+"053:18": {
+"loai": "TINH",
+"de": "Ba lực cùng mặt phẳng, bằng nhau, từng đôi hợp 120° (hình): độ lớn hợp lực",
+"viec": "ba lực đối xứng 120° → hợp lực = 0",
+"phan": ""
+},
+"053:19": {
+"loai": "LT",
+"de": "Sợi dây khối lượng không đáng kể, một đầu cố định, đầu kia gắn vật nặng m đứng yên: vật chịu lực nào",
+"viec": "trọng lực và lực căng dây (cân bằng, hợp lực = 0)",
+"phan": ""
+},
+"053:20": {
+"loai": "LT",
+"de": "Các lực tác dụng lên vật gọi là cân bằng khi …",
+"viec": "hợp lực = 0",
+"phan": ""
+},
+"053:21": {
+"loai": "LT",
+"de": "Hai lực tác dụng lên một vật là hai lực cân bằng khi không thể … (cùng phương/hướng/giá/độ lớn)",
+"viec": "hai lực cân bằng cùng giá, cùng độ lớn, ngược chiều ⇒ không thể \"cùng hướng\"",
+"phan": ""
+},
+"053:22": {
+"loai": "LT",
+"de": "Vật chịu ba lực đồng phẳng F1, F2, F3; để cân bằng thì … (tổng hai lực cân bằng lực còn lại / đồng quy / đồng quy và F1 + F2 = −F3 / F1 + F2 = F3)",
+"viec": "điều kiện ba lực cân bằng",
+"phan": ""
+},
+"053:23": {
+"loai": "TINH",
+"de": "Vật cân bằng dưới ba lực đồng quy đồng phẳng 12 N, 20 N, 16 N; bỏ lực 20 N thì hợp lực hai lực còn lại có độ lớn",
+"viec": "hợp lực hai lực còn lại = lực bị bỏ = 20 N",
+"phan": ""
+},
+"053:24": {
+"loai": "TINH",
+"de": "Vật nhỏ đỡ bởi hai thanh (hình: thanh (1) ngang từ tường tới điểm O, thanh (2) xiên 45° so với sàn), g = 10, lực thanh (1) = 50 N; khối lượng vật",
+"viec": "phân tích/tam giác lực vuông cân: P = R1 (tan45° = 1) ⇒ m = 5 kg",
+"phan": ""
+},
+"053:25": {
+"loai": "TINH",
+"de": "Đèn 4 kg treo vào tường bằng dây AB hợp tường 30°, thanh chống ngang tại B, g = 10; lực căng dây và phản lực thanh",
+"viec": "T = P/cos30° ≈ 46 N, R = P·tan30° ≈ 23 N",
+"phan": ""
+},
+"055:1": {
+"loai": "LT",
+"de": "Điền từ: … là thay thế một lực bằng hai hay nhiều lực có tác dụng giống hệt (thay thế lực/phân tích lực/tổng hợp lực/cân bằng lực)",
+"viec": "phân tích lực",
+"phan": ""
+},
+"055:2": {
+"loai": "LT",
+"de": "Khẳng định sai về phép phân tích lực (4 mệnh đề, có \"phải tuân theo quy tắc hình bình hành\", \"thay các lực tác dụng đồng thời bằng một lực\")",
+"viec": "nhận mệnh đề sai (D là định nghĩa tổng hợp)",
+"phan": ""
+},
+"055:3": {
+"loai": "LT",
+"de": "Người ta hay phân tích lực thành hai thành phần sao cho …",
+"viec": "hai lực vuông góc nhau",
+"phan": ""
+},
+"055:4": {
+"loai": "LT",
+"de": "Điền từ: phân tích lực dựa trên quy tắc … (tam diện thuận/hình bình hành/cộng véctơ/bàn tay trái)",
+"viec": "quy tắc hình bình hành",
+"phan": ""
+},
+"055:5": {
+"loai": "DT",
+"de": "Hình nào biểu diễn đúng quy tắc phân tích lực F theo hai trục (4 hình)",
+"viec": "thành phần theo Ox, Oy tạo hình chữ nhật, F là đường chéo",
+"phan": ""
+},
+"055:6": {
+"loai": "LT",
+"de": "Khi tác dụng của F1, F2 tương đương F thì có thể …",
+"viec": "thay F bằng cả hai lực F1 và F2",
+"phan": ""
+},
+"055:7": {
+"loai": "DT",
+"de": "Giá treo: thanh nhẹ AB tựa vào tường ở A, dây BC ngang, vật m treo ở B; chọn hình phân tích trọng lực đúng (4 hình)",
+"viec": "phân tích P theo phương thanh AB (P2) và phương dây BC (P1)",
+"phan": ""
+},
+"055:8": {
+"loai": "DT",
+"de": "Quả cầu trên hai mặt phẳng nghiêng đối xứng 45°, bỏ ma sát; chọn hình phân tích trọng lực đúng (4 hình)",
+"viec": "P1, P2 vuông góc với từng mặt phẳng đỡ",
+"phan": ""
+},
+"055:9": {
+"loai": "TINH",
+"de": "(tiếp C8) m = 5 kg; độ lớn hai thành phần theo hai phương",
+"viec": "P = 50 N; P1 = P2 = P·cos45° = 25√2 N",
+"phan": ""
+},
+"055:10": {
+"loai": "DT",
+"de": "Vật trên sàn ngang, lực kéo F hợp sàn góc α; chọn hình phân tích F đúng (4 hình)",
+"viec": "Fx dọc sàn, Fy vuông sàn, hình chữ nhật",
+"phan": ""
+},
+"055:11": {
+"loai": "TINH",
+"de": "F = 20 N, hợp sàn 60°; độ lớn thành phần làm vật chuyển động trên sàn",
+"viec": "Fx = F·cos60° = 10 N",
+"phan": ""
+},
+"055:12": {
+"loai": "TINH",
+"de": "F = 20 N, hợp sàn 60°; thành phần không làm vật chuyển động trên sàn",
+"viec": "Fy = F·sin60° = 10√3 N",
+"phan": ""
+},
+"055:13": {
+"loai": "DT",
+"de": "Vật trên mặt phẳng nghiêng góc α giữ bằng dây song song mặt phẳng; chọn hình phân tích P đúng (4 hình)",
+"viec": "P2 dọc mặt phẳng nghiêng, P1 vuông góc mặt",
+"phan": ""
+},
+"055:14": {
+"loai": "TINH",
+"de": "m = 10 kg, nghiêng 30°, g = 10; thành phần lực có tác dụng làm vật chuyển động",
+"viec": "P2 = P·sinα = 100·0,5 = 50 N",
+"phan": ""
+},
+"055:15": {
+"loai": "TINH",
+"de": "m = 10 kg, nghiêng 30°, g = 10; thành phần không làm vật chuyển động",
+"viec": "P1 = P·cosα = 86,6 N",
+"phan": ""
+},
+"055:16": {
+"loai": "HT",
+"de": "Con nhện treo sợi tơ chịu P, T, lực đẩy F gió; T phân tích Tx (ngang trái), Ty (lên); Tx có tác dụng gì",
+"viec": "Tx cân bằng với lực đẩy F của gió",
+"phan": ""
+},
+"055:17": {
+"loai": "HT",
+"de": "(cùng tình huống) thành phần Ty có tác dụng gì",
+"viec": "Ty cân bằng với trọng lực P",
+"phan": ""
+},
+"055:18": {
+"loai": "TINH",
+"de": "Phân tích F theo hai phương OA, OB, F nằm giữa, hợp mỗi phương 30°; độ lớn hai thành phần",
+"viec": "F1 = F2 = F/(2cos30°) ≈ 0,58F",
+"phan": ""
+},
+"055:19": {
+"loai": "TN",
+"de": "Thí nghiệm kiểm chứng quy tắc tổng hợp lực dùng dụng cụ nào",
+"viec": "ròng rọc, các quả nặng, dây dẫn không giãn, thước đo góc, lực kế",
+"phan": ""
+},
+"055:20": {
+"loai": "TN",
+"de": "Thí nghiệm bài giảng: F1, F2 bằng nhau 10 N, góc hợp 120°; lực tổng hợp",
+"viec": "F = 2F1·cos60° = 10 N",
+"phan": ""
+},
+"055:21": {
+"loai": "TINH",
+"de": "Hai lực đồng quy cùng độ lớn 600 N, hợp lực 600 N; góc giữa hai lực",
+"viec": "120°",
+"phan": ""
+},
+"055:22": {
+"loai": "TINH",
+"de": "F = F1 + F2, F1 = F2 = 5√3 N, góc giữa F và F1 là 30°; độ lớn F và góc giữa F1, F2",
+"viec": "F = 2F1cos30° = 15 N; góc F1F2 = 60°",
+"phan": ""
+},
+"057:1": {
+"loai": "LT",
+"de": "ĐL1 Newton ra đời nhờ phát triển ý tưởng của nhà khoa học nào (Newton/Galilei/Einstein/Kepler)",
+"viec": "Galilei",
+"phan": ""
+},
+"057:2": {
+"loai": "LT",
+"de": "Ai được coi là ông tổ của Cơ học cổ điển",
+"viec": "Newton",
+"phan": ""
+},
+"057:3": {
+"loai": "TN",
+"de": "Thả bi từ độ cao h1 trên máng nghiêng, sang máng nghiêng bên kia đạt h2 rồi dừng; so sánh h1, h2",
+"viec": "nếu không ma sát h1 = h2 (thí nghiệm Galilei)",
+"phan": ""
+},
+"057:4": {
+"loai": "TN",
+"de": "Thí nghiệm Galilei dùng hai máng nghiêng, thả bi từ máng 1; phán đoán đúng (máng 2 nằm ngang rất nhẵn)",
+"viec": "bi lăn với vận tốc không đổi mãi mãi",
+"phan": ""
+},
+"057:5": {
+"loai": "LT",
+"de": "Trong thí nghiệm Galilei nếu loại bỏ ma sát thì vật sẽ",
+"viec": "duy trì trạng thái chuyển động",
+"phan": ""
+},
+"057:6": {
+"loai": "LT",
+"de": "Điền từ nội dung ĐL1 Newton (hợp lực, độ lớn, thẳng đều, dừng lại, mãi mãi, bảo toàn)",
+"viec": "điền \"hợp lực… bằng không… chuyển động thẳng đều\"",
+"phan": ""
+},
+"057:7": {
+"loai": "LT",
+"de": "Vật đang chuyển động mà hợp lực bỗng bằng 0 thì",
+"viec": "tiếp tục chuyển động thẳng đều ngay lập tức (không dừng/chậm dần)",
+"phan": ""
+},
+"057:8": {
+"loai": "LT",
+"de": "Khẳng định đúng (không lực thì không chuyển động; lực không đổi → nhanh dần đều; vật chịu nhiều lực vẫn thẳng đều; không có vật chuyển động ngược chiều lực)",
+"viec": "vật chịu nhiều lực mà hợp lực = 0 vẫn chuyển động thẳng đều",
+"phan": ""
+},
+"057:9": {
+"loai": "HT",
+"de": "Xe tải chạy thẳng ngang vận tốc không đổi, ta tin rằng …",
+"viec": "hợp lực bằng 0: lực động cơ cân bằng với tất cả lực cản",
+"phan": ""
+},
+"057:10": {
+"loai": "LT",
+"de": "Theo ĐL1 Newton thì …",
+"viec": "vật giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều nếu không chịu lực",
+"phan": ""
+},
+"057:11": {
+"loai": "TN",
+"de": "Để giảm ma sát trong thí nghiệm kiểm chứng ĐL1 ta dùng thiết bị nào (máng nghiêng/đệm không khí/máng thẳng đứng/cảm biến)",
+"viec": "đệm không khí",
+"phan": ""
+},
+"057:12": {
+"loai": "TN",
+"de": "Trong thí nghiệm kiểm chứng ĐL1 cần so sánh đại lượng nào (vận tốc tại 2 thời điểm, quãng đường, lực, khối lượng)",
+"viec": "vận tốc tại hai thời điểm khác nhau",
+"phan": ""
+},
+"057:13": {
+"loai": "LT",
+"de": "Điền từ: … là tính chất bảo toàn trạng thái đứng yên hay chuyển động của vật (chuyển động/đứng yên/quán tính/khối lượng)",
+"viec": "quán tính",
+"phan": ""
+},
+"057:14": {
+"loai": "LT",
+"de": "Khẳng định không đúng về quán tính (4 mệnh đề về xu hướng bảo toàn vận tốc/trạng thái)",
+"viec": "nhận mệnh đề sai: \"mọi vật không thể bảo toàn vận tốc\"",
+"phan": ""
+},
+"057:15": {
+"loai": "LT",
+"de": "Đại lượng đặc trưng mức quán tính",
+"viec": "khối lượng",
+"phan": ""
+},
+"057:16": {
+"loai": "HT",
+"de": "Xe buýt tăng tốc đột ngột thì hành khách",
+"viec": "ngả người về phía sau",
+"phan": ""
+},
+"057:17": {
+"loai": "HT",
+"de": "Ô tô phanh gấp thì hành khách",
+"viec": "chúi người về phía trước",
+"phan": ""
+},
+"057:18": {
+"loai": "HT",
+"de": "Vật đang chuyển động 5 m/s dưới tác dụng các lực; các lực bỗng mất đi thì",
+"viec": "tiếp tục chuyển động thẳng đều cùng hướng, vận tốc 5 m/s",
+"phan": ""
+},
+"057:19": {
+"loai": "HT",
+"de": "Đi xe đạp trên đường ngang, ngừng đạp xe vẫn tự di chuyển nhờ",
+"viec": "quán tính",
+"phan": ""
+},
+"057:20": {
+"loai": "LT",
+"de": "Vật nào chuyển động theo quán tính (tròn đều/quỹ đạo thẳng/thẳng đều/rơi tự do)",
+"viec": "chuyển động thẳng đều (không lực/hợp lực 0)",
+"phan": ""
+},
+"057:21": {
+"loai": "TINH",
+"de": "Xe máy chuyển động thẳng đều 30 km/h; hợp lực tác dụng",
+"viec": "0 N",
+"phan": ""
+},
+"057:22": {
+"loai": "LT",
+"de": "Khoảng cách an toàn tối thiểu là … (tổng/hiệu/tích/thương khoảng phản xạ và khoảng phanh)",
+"viec": "tổng",
+"phan": ""
+},
+"057:23": {
+"loai": "NB",
+"de": "Ô tô tốc độ khoảng 100–120 km/h thì khoảng cách an toàn tối thiểu (50/100/60/120 m)",
+"viec": "đọc bảng tham chiếu (96 km/h → 73 m; 112 km/h → 96 m) ≈ 100 m",
+"phan": ""
+},
+"057:24": {
+"loai": "TN",
+"de": "Xe tải dài 4 m, v = 80 km/h (hình), trong điều kiện bình thường; khoảng cách an toàn tối thiểu của xe sau",
+"viec": "đọc bảng: 80 km/h → 53 m",
+"phan": ""
+},
+"057:25": {
+"loai": "HT",
+"de": "Xe bus sông chuyển động thẳng đều trên sông, chỉ chịu lực đẩy động cơ và lực cản nước; khẳng định đúng",
+"viec": "hợp lực 0: hai lực cùng phương, ngược chiều, độ lớn bằng nhau (trực đối)",
+"phan": ""
+},
+"059:1": {
+"loai": "LT",
+"de": "Điền từ: theo ĐL2 Newton độ lớn gia tốc tỉ lệ thuận với độ lớn của lực và … với nghịch đảo khối lượng (tỉ lệ/tỉ lệ thuận/tỉ lệ nghịch/bằng)",
+"viec": "tỉ lệ thuận? (đọc câu: \"tỉ lệ thuận … với nghịch đảo khối lượng\" → điền \"tỉ lệ\" theo ngữ cảnh; đề không in đáp án)",
+"phan": ""
+},
+"059:2": {
+"loai": "NB",
+"de": "Biểu thức nào là biểu thức ĐL2 Newton khi khối lượng không đổi (a = F/m dạng véctơ, F = m·a, a = (v − v0)/(t − t0), …)",
+"viec": "a→ = F→/m",
+"phan": ""
+},
+"059:3": {
+"loai": "LT",
+"de": "Khẳng định đúng khi vật chịu tác dụng của lực (không lực thì không chuyển động; ngừng lực vật dừng; gia tốc cùng chiều lực; có lực vận tốc tăng)",
+"viec": "gia tốc luôn cùng chiều với lực",
+"phan": ""
+},
+"059:4": {
+"loai": "LT",
+"de": "Khẳng định đúng (vật chuyển động cùng chiều hợp lực; gia tốc cùng chiều hợp lực; hợp lực giảm dần thì chậm dần; hợp lực không đổi thì thẳng đều)",
+"viec": "gia tốc luôn cùng chiều hợp lực",
+"phan": ""
+},
+"059:5": {
+"loai": "LT",
+"de": "Lực đặc trưng cho tác dụng của vật này lên vật khác; dưới tác dụng của lực thì …",
+"viec": "vật được truyền gia tốc, làm thay đổi chuyển động hoặc biến dạng",
+"phan": ""
+},
+"059:6": {
+"loai": "TINH",
+"de": "Hai vật bắt đầu chuyển động dưới tác dụng của lực; quãng đường trong cùng khoảng thời gian",
+"viec": "s = at²/2, a = F/m ⇒ s tỉ lệ F nếu m bằng nhau (s ~ F/m)",
+"phan": ""
+},
+"059:7": {
+"loai": "TINH",
+"de": "Lực F tác dụng trong 2 s làm tốc độ đổi từ 0,8 đến 1 m/s; nếu F tác dụng 1,1 s thì tốc độ đổi bao nhiêu",
+"viec": "Δv = (F/m)·Δt ⇒ Δv tỉ lệ Δt: 0,2·1,1/2 = 0,11 m/s",
+"phan": ""
+},
+"059:8": {
+"loai": "TINH",
+"de": "F1 tác dụng lên m1, F2 tác dụng lên m2 = m1, F1 = 2F2/3; tỉ số a2/a1",
+"viec": "a ~ F ⇒ a2/a1 = F2/F1 = 3/2",
+"phan": ""
+},
+"059:9": {
+"loai": "TINH",
+"de": "Vật 2 kg ban đầu đứng yên chịu F1 = 4 N, F2 = 3 N hợp góc 30°; quãng đường sau 1,2 s",
+"viec": "F = √(F1² + F2² + 2F1F2cos30°) ≈ 6,76 N; a = F/m; s = at²/2 ≈ 2,44 m",
+"phan": ""
+},
+"059:10": {
+"loai": "TINH",
+"de": "Hai vật m1 = m2 chuyển động dưới F1, F2 cùng phương cùng chiều; quãng đường s1, s2 cùng khoảng thời gian",
+"viec": "s1/s2 = a1/a2 = F1/F2",
+"phan": ""
+},
+"059:11": {
+"loai": "TN",
+"de": "Thí nghiệm kiểm chứng ĐL2 là phép đo trực tiếp hay gián tiếp",
+"viec": "phép đo gián tiếp (a tính từ s, t)",
+"phan": ""
+},
+"059:12": {
+"loai": "TN",
+"de": "Sơ đồ thí nghiệm kiểm chứng ĐL2 (m2 trên mặt ngang nối m1 treo qua ròng rọc): mối liên hệ gia tốc",
+"viec": "a1 = a2 (dây không dãn)",
+"phan": ""
+},
+"059:13": {
+"loai": "TN",
+"de": "Phương án 1 giữ nguyên lực tác dụng và thay đổi khối lượng bằng cách",
+"viec": "giữ nguyên khối lượng m1 (vật kéo, F = P1) và thay đổi m (chuyển khối lượng giữa m1, m2 hoặc thêm vào m2)… (đề: A \"giữ nguyên m1, đổi m\"; đáp án theo sơ đồ F = m1g không đổi)",
+"phan": ""
+},
+"059:14": {
+"loai": "TN",
+"de": "Phương án 2 thay đổi lực và giữ khối lượng bằng cách",
+"viec": "giữ nguyên m = m1 + m2, di chuyển khối lượng m2 sang m1 (đổi F = m1g, tổng m không đổi)",
+"phan": ""
+},
+"059:15": {
+"loai": "TN",
+"de": "Chọn dụng cụ (lực kế, cân, cổng quang, đồng hồ bấm giây, kéo, vật nặng, mặt phẳng nghiêng, thanh chắn sáng, ròng rọc) dùng kiểm nghiệm ĐL2",
+"viec": "cân, cổng quang, vật nặng, thanh chắn sáng, ròng rọc: (2), (3), (6), (8), (9)",
+"phan": ""
+},
+"059:16": {
+"loai": "TN",
+"de": "Khi thay đổi khối lượng, xác định gia tốc theo biểu thức nào (v² − v0² = 2as, a = (v − v0)/(t − t0), s = at²/2, a = vt)",
+"viec": "s = at²/2 với v0 = 0 → a = 2s/t²",
+"phan": ""
+},
+"059:17": {
+"loai": "TN",
+"de": "Sai số tuyệt đối của phép đo (kiểm nghiệm ĐL2, thay đổi khối lượng) xác định theo công thức",
+"viec": "từ a = 2s/t²: Δa/a = Δs/s + 2Δt/t",
+"phan": ""
+},
+"059:18": {
+"loai": "TN",
+"de": "Khi đo gia tốc bằng cách thay đổi lực và khối lượng; sai số tuyệt đối của phép đo xác định theo công thức",
+"viec": "liên hệ Δa/a với ΔF/F và Δm/m (4 phương án dạng 2Δa/a = ΔF/F ± Δm/m…)",
+"phan": ""
+},
+"059:19": {
+"loai": "TN",
+"de": "Thay đổi khối lượng, để kết quả chính xác nên xử lí số liệu bằng phương pháp",
+"viec": "vẽ đồ thị a theo 1/m (đường thẳng qua gốc)",
+"phan": ""
+},
+"059:20": {
+"loai": "TN",
+"de": "Thay đổi lực tác dụng, xử lí số liệu chính xác nên",
+"viec": "vẽ đồ thị a theo F (đường thẳng qua gốc)",
+"phan": ""
+},
+"061:1": {
+"loai": "NB",
+"de": "Đại lượng đặc trưng cho mức quán tính: trọng lượng / khối lượng / vận tốc / lực",
+"viec": "khối lượng",
+"phan": ""
+},
+"061:2": {
+"loai": "LT",
+"de": "Sắp xếp theo mức quán tính tăng dần các vật: điện thoại 217 g, chồng sách 2400 g, xe máy 134 kg, laptop 2,2 kg, ô tô 1,4 tấn",
+"viec": "đổi về cùng đơn vị, xếp theo khối lượng tăng",
+"phan": ""
+},
+"061:3": {
+"loai": "HT",
+"de": "Thanh chắn đường sắt, tàu hỏa quán tính lớn; hỏi khẳng định SAI (chọn vế sai về nhường đường / tàu mất nhiều thời gian giảm tốc)",
+"viec": "quán tính ∝ khối lượng, vật lớn khó dừng",
+"phan": ""
+},
+"061:4": {
+"loai": "HT",
+"de": "Vì sao tốc độ giới hạn của xe con thường lớn hơn xe tải",
+"viec": "xe tải khối lượng lớn → quán tính lớn hơn (đáp án sách là \"xe con có quán tính nhỏ hơn\", đề viết ngược lựa chọn — cần đọc kỹ)",
+"phan": ""
+},
+"061:5": {
+"loai": "LT",
+"de": "Khẳng định đúng: phương tiện khối lượng càng lớn thì khoảng cách an toàn tối thiểu càng lớn",
+"viec": "khối lượng lớn → quán tính lớn → khoảng phanh dài",
+"phan": ""
+},
+"061:6": {
+"loai": "NB",
+"de": "Đơn vị: 1 nC = ... C (Cu-lông)",
+"viec": "đổi tiền tố nano = 10^-9 (câu ngoài phạm vi động lực học — đổi đơn vị/tiền tố)",
+"phan": ""
+},
+"061:7": {
+"loai": "NB",
+"de": "Cơ năng có đơn vị là gì (vật rơi tự do 10 m, động năng + thế năng)",
+"viec": "đơn vị J = N.m = kg.m²/s² (câu đơn vị, nằm ngoài chương)",
+"phan": ""
+},
+"061:8": {
+"loai": "NB",
+"de": "Thứ nguyên của thế năng đàn hồi Wt = k.Δl²/2 (k: N/m, Δl: m)",
+"viec": "N/m · m² = N.m",
+"phan": ""
+},
+"061:9": {
+"loai": "NB",
+"de": "Đổi 0,8 kHz = ... Hz",
+"viec": "tiền tố kilô = 10^3 (ngoài chương)",
+"phan": ""
+},
+"061:10": {
+"loai": "NB",
+"de": "Đơn vị của hằng số từ μ0 biết c = 1/√(μ0ε0), đơn vị ε0 là N^-1.C².m^-2",
+"viec": "phân tích thứ nguyên đại lượng, đối chiếu đơn vị cơ bản (ngoài chương)",
+"phan": ""
+},
+"063:1": {
+"loai": "LT",
+"de": "Khẳng định đúng về định luật III Newton (A: hai lực trực đối F_AB = –F_BA; C: \"cân bằng nhau\"…)",
+"viec": "chọn phát biểu có \"trực đối\", không \"cân bằng\"",
+"phan": ""
+},
+"063:2": {
+"loai": "LT",
+"de": "Lực và phản lực luôn: xuất hiện và mất đi đồng thời / cân bằng / khác bản chất / cùng hướng",
+"viec": "đồng thời, cùng bản chất, ngược chiều",
+"phan": ""
+},
+"063:3": {
+"loai": "LT",
+"de": "Lực và phản lực là hai lực: cùng giá, cùng độ lớn, ngược chiều",
+"viec": "đặc điểm cặp lực–phản lực",
+"phan": ""
+},
+"063:4": {
+"loai": "HT",
+"de": "Quyển sách nằm yên trên bàn, cặp lực–phản lực đúng là gì",
+"viec": "lực sách nén bàn ↔ lực bàn đỡ sách (không phải trọng lực với phản lực)",
+"phan": ""
+},
+"063:5": {
+"loai": "HT",
+"de": "Bóng bàn bay đập tường rồi bật lại: so sánh lực bóng lên tường và lực tường lên bóng",
+"viec": "bằng nhau (định luật 3)",
+"phan": ""
+},
+"063:6": {
+"loai": "LT",
+"de": "Vật đang chuyển động, hợp lực đột nhiên bằng 0 thì vật ...",
+"viec": "chuyển động thẳng đều (định luật 1)",
+"phan": ""
+},
+"063:7": {
+"loai": "HT",
+"de": "Cành cây gãy bay trúng kính làm kính vỡ: nhận xét về lực",
+"viec": "hai lực bằng nhau về độ lớn (định luật 3)",
+"phan": ""
+},
+"063:8": {
+"loai": "HT",
+"de": "Con ngựa kéo xe, lực làm ngựa chuyển động về trước là lực do ... tác dụng",
+"viec": "mặt đất đẩy ngựa (phản lực của lực chân đạp đất)",
+"phan": ""
+},
+"063:9": {
+"loai": "HT",
+"de": "Búa đóng đinh: lực búa lên đinh so với lực đinh lên búa",
+"viec": "bằng nhau",
+"phan": ""
+},
+"063:10": {
+"loai": "TINH",
+"de": "Bóng 200 g bay 15 m/s đập vuông góc tường, bật lại cùng vận tốc, thời gian va chạm 0,05 s; tìm lực tường lên bóng",
+"viec": "F = m",
+"phan": "Δv"
+},
+"063:11": {
+"loai": "TINH",
+"de": "Hai vật 1 và 2 cùng khối lượng, sát nhau trên mặt phẳng ngang nhẵn, chịu hai lực đẩy ngược chiều F1 > F2; lực vật 1 lên vật 2",
+"viec": "a = (F1–F2)/2m; F12 = F2 + m·a = (F1+F2)/2",
+"phan": ""
+},
+"063:12": {
+"loai": "TINH",
+"de": "Hai xe lăn lò xo, m1 = 400 g, đốt dây, v1 = 1,5 m/s, v2 = 1 m/s; tìm m2",
+"viec": "lực bằng nhau trong cùng Δt: m1v1 = m2v2 → m2 = 600 g",
+"phan": ""
+},
+"063:13": {
+"loai": "LT",
+"de": "Dây treo truyền lực gì: kéo / đẩy / cả hai / không",
+"viec": "chỉ truyền lực kéo",
+"phan": ""
+},
+"063:14": {
+"loai": "LT",
+"de": "Thanh cứng truyền lực gì",
+"viec": "cả kéo và đẩy",
+"phan": ""
+},
+"063:15": {
+"loai": "HT",
+"de": "Vật treo vào dây nhẹ buộc điểm cố định, hình có F1…F4; cặp lực–phản lực nào đúng",
+"viec": "nhận ra cặp lực tương tác giữa hai vật khác nhau (dây–vật, dây–điểm cố định), không chọn cặp tác dụng lên cùng vật",
+"phan": ""
+},
+"063:16": {
+"loai": "NB",
+"de": "Vật nặng treo bằng (1) và (2), (1) xiên, (2) ngang; khẳng định đúng",
+"viec": "nhận ra dây treo (chịu kéo) và thanh chống (chịu nén) theo hình",
+"phan": ""
+},
+"063:17": {
+"loai": "HT",
+"de": "Vật nặng giữ trên thanh cứng, hình F1…F4; khẳng định KHÔNG đúng",
+"viec": "phân biệt cặp lực–phản lực với cặp lực cân bằng",
+"phan": ""
+},
+"063:18": {
+"loai": "HT",
+"de": "Vật trên mặt phẳng nghiêng giữ bằng dây song song mặt nghiêng, các lực T, N, P, P1, P2; cặp lực–phản lực đúng",
+"viec": "cặp tác dụng giữa hai vật (T' của vật lên dây…), không chọn lực cân bằng cùng đặt trên vật",
+"phan": ""
+},
+"063:19": {
+"loai": "TINH",
+"de": "Vật 2 kg treo bằng hai dây (1), (2) vuông góc nhau, dây (1) hợp thanh 30°; độ lớn phản lực dây (2)",
+"viec": "cân bằng: T1 cos30 = T2 cos60, T1 sin30 + T2 sin60 = P → T2 = 10√3 N",
+"phan": ""
+},
+"063:20": {
+"loai": "TINH",
+"de": "(cùng đề C19) độ lớn phản lực dây (1)",
+"viec": "T1 = 10 N",
+"phan": ""
+},
+"063:21": {
+"loai": "DT",
+"de": "Quả tạ hình cầu đặt giữa hai mặt phẳng đỡ nghiêng 45°, bỏ qua ma sát; chọn hình biểu diễn đúng N1, N2",
+"viec": "N vuông góc mặt tiếp xúc, hướng ra khỏi mặt, đi qua tâm cầu",
+"phan": ""
+},
+"063:22": {
+"loai": "TINH",
+"de": "(cùng đề C21) tạ 5 kg; độ lớn N1, N2",
+"viec": "2N cos45° = P → N1 = N2 = 25√2 N",
+"phan": ""
+},
+"063:23": {
+"loai": "DT",
+"de": "Vật trên mặt ngang chịu lực F hợp góc α với phương ngang (kéo xiên lên); chọn hình đúng biểu diễn phản lực N của mặt bàn",
+"viec": "N vuông góc mặt bàn, hướng lên",
+"phan": ""
+},
+"063:24": {
+"loai": "TINH",
+"de": "(cùng đề C23) m = 2 kg, α = 30°, F = 20 N; độ lớn N",
+"viec": "cân bằng theo phương đứng: N = P – F sinα = 20 – 10 = 10 N (g = 10)",
+"phan": ""
+},
+"063:25": {
+"loai": "DT",
+"de": "Vật giữ yên trên mặt phẳng nghiêng bằng dây song song, bỏ qua ma sát; chọn hình biểu diễn đúng phản lực N",
+"viec": "N vuông góc mặt nghiêng, hướng lên",
+"phan": ""
+},
+"063:26": {
+"loai": "TINH",
+"de": "(cùng đề C25) m = 10 kg, nghiêng 45°, g = 10; độ lớn N",
+"viec": "N = P cosα = 100·cos45° ≈ 70,7 N",
+"phan": ""
+},
+"065:1": {
+"loai": "NB",
+"de": "Định luật vạn vật hấp dẫn do nhà vật lí nào tìm ra",
+"viec": "Newton",
+"phan": ""
+},
+"065:2": {
+"loai": "LT",
+"de": "Phát biểu KHÔNG đúng về lực hấp dẫn giữa hai chất điểm",
+"viec": "trực đối, không phải cân bằng",
+"phan": ""
+},
+"065:3": {
+"loai": "HT",
+"de": "Lực hấp dẫn do hòn đá trên mặt đất tác dụng vào Trái Đất so với trọng lượng hòn đá",
+"viec": "bằng nhau (cặp lực–phản lực)",
+"phan": ""
+},
+"065:4": {
+"loai": "HT",
+"de": "Các giọt mưa rơi xuống đất do nguyên nhân nào",
+"viec": "lực hấp dẫn của Trái Đất",
+"phan": ""
+},
+"065:5": {
+"loai": "TINH",
+"de": "Hai quả cầu chì mỗi quả 45 kg, bán kính 10 cm; lực hấp dẫn lớn nhất",
+"viec": "lớn nhất khi chạm nhau, r = 2R = 0,2 m: F = G m²/r²",
+"phan": ""
+},
+"065:6": {
+"loai": "TINH",
+"de": "Hai tàu thủy, mỗi tàu 100000 tấn, cách nhau 0,5 km; lực hấp dẫn",
+"viec": "F = G m²/r², đổi tấn → kg, km → m",
+"phan": ""
+},
+"065:7": {
+"loai": "TINH",
+"de": "TN Cavendish: m = 0,729 kg, M = 158 kg, cách nhau 3 m; lực hút",
+"viec": "F = G mM/r²",
+"phan": ""
+},
+"065:8": {
+"loai": "TINH",
+"de": "Khối lượng hai vật và khoảng cách đều tăng gấp đôi; lực hấp dẫn thay đổi",
+"viec": "tỉ lệ: F' = G(2m1)(2m2)/(2r)² = F, giữ nguyên",
+"phan": ""
+},
+"065:9": {
+"loai": "TINH",
+"de": "Hai vật bằng nhau, cách 10 cm, lực hút 1,0672·10^-7 N; tìm khối lượng mỗi vật",
+"viec": "m = r√(F/G)",
+"phan": ""
+},
+"065:10": {
+"loai": "TINH",
+"de": "Hai vật cách 8 cm, lực hút 125,25·10^-9 N, tổng khối lượng 8 kg; tìm từng khối lượng",
+"viec": "m1m2 = F r²/G, m1 + m2 = 8",
+"phan": ""
+},
+"065:11": {
+"loai": "TINH",
+"de": "Cặp A, B (2m, 2m, cách 20 m) và cặp C, D (m√3, m√3, cách 15 m); so sánh F1 với F2",
+"viec": "lập tỉ số F1/F2 theo công thức",
+"phan": ""
+},
+"065:12": {
+"loai": "TINH",
+"de": "Khoảng cách tâm Trái Đất–Mặt Trăng = 60R; M_MT = M_TĐ/81; vị trí lực hút hai thiên thể lên vật cân bằng nhau",
+"viec": "G M m/x² = G (M/81) m/(60R – x)² → x = 54R",
+"phan": ""
+},
+"065:13": {
+"loai": "TINH",
+"de": "Lực hút của Trái Đất lên vật ở mặt đất 45 N, ở độ cao h là 5 N; tìm h",
+"viec": "P'/P = R²/(R+h)² = 1/9 → h = 2R",
+"phan": ""
+},
+"065:14": {
+"loai": "LT",
+"de": "Phát biểu KHÔNG đúng về trọng lực: P = mg; điểm đặt; tỉ lệ nghịch khối lượng; trọng lượng",
+"viec": "trọng lực tỉ lệ THUẬN với khối lượng",
+"phan": ""
+},
+"065:15": {
+"loai": "LT",
+"de": "Vật nằm yên trên mặt đất, lực hấp dẫn của Trái Đất lên vật có độ lớn so với trọng lượng",
+"viec": "bằng (trọng lực ≈ lực hấp dẫn)",
+"phan": ""
+},
+"065:16": {
+"loai": "LT",
+"de": "Cùng nơi, hai vật m1 < m2, trọng lực P1, P2 thỏa điều kiện nào",
+"viec": "P1/P2 = m1/m2 (P tỉ lệ khối lượng)",
+"phan": ""
+},
+"065:17": {
+"loai": "NB",
+"de": "Công thức g0 theo G, M, R (gia tốc rơi tự do ở mặt đất)",
+"viec": "g0 = GM/R²",
+"phan": ""
+},
+"065:18": {
+"loai": "TINH",
+"de": "Nhà du hành 70 kg trên Trái Đất, g = 9,80 m/s²; trọng lượng",
+"viec": "P = mg = 686 N",
+"phan": ""
+},
+"065:19": {
+"loai": "TINH",
+"de": "Nhà du hành 70 kg trên Mặt Trăng, g = 1,67; trọng lượng",
+"viec": "P = mg = 116,9 N",
+"phan": ""
+},
+"065:20": {
+"loai": "TINH",
+"de": "Nhà du hành 70 kg trên Kim tinh, g = 8,70; trọng lượng",
+"viec": "P = mg = 609 N",
+"phan": ""
+},
+"065:21": {
+"loai": "LT",
+"de": "Để trong máy bay phi công chịu trạng thái không trọng lượng thì máy bay phải chuyển động thế nào",
+"viec": "rơi tự do: gia tốc g hướng xuống",
+"phan": ""
+},
+"065:22": {
+"loai": "TINH",
+"de": "Tại độ cao R so với mặt đất, gia tốc rơi tự do thay đổi thế nào",
+"viec": "g' = g R²/(2R)² = g/4, giảm 4 lần",
+"phan": ""
+},
+"065:23": {
+"loai": "TINH",
+"de": "R = 6400 km; độ cao mà g giảm một nửa so với mặt đất",
+"viec": "R²/(R+h)² = 1/2 → h = (√2 – 1)R ≈ 2650 km",
+"phan": ""
+},
+"065:24": {
+"loai": "TINH",
+"de": "g = 9,8; R = 6400 km; ở độ cao h = R/2 tính g",
+"viec": "g' = g/(1,5)² ≈ 4,36",
+"phan": ""
+},
+"065:25": {
+"loai": "TINH",
+"de": "Phi thuyền đi xuống bề mặt Mặt Trăng, vận tốc đều 10 m/s; ở độ cao 120 m thả vật; g_MT = 1,6; tốc độ vật khi chạm",
+"viec": "v² = v0² + 2gh, v0 = 10 (rơi tự do có vận tốc đầu)",
+"phan": ""
+},
+"065:26": {
+"loai": "TINH",
+"de": "Sao Hỏa bán kính 0,53 R_TĐ, khối lượng 0,11 M_TĐ, g = 9,8; gia tốc rơi tự do bề mặt Sao Hỏa",
+"viec": "g' = g (M'/M)(R/R')² = 9,8·0,11/0,53²",
+"phan": ""
+},
+"065:27": {
+"loai": "TINH",
+"de": "Vật 1 kg ở mặt đất có trọng lượng 10 N; ở cách tâm Trái Đất 2R thì trọng lượng",
+"viec": "P' = P/4 = 2,5 N",
+"phan": ""
+},
+"065:28": {
+"loai": "TINH",
+"de": "g0 ở Mặt Trăng, bán kính 1740 km; ở độ cao 3480 km so với bề mặt thì g",
+"viec": "h = 2R → g = g0/9",
+"phan": ""
+},
+"065:29": {
+"loai": "TINH",
+"de": "Sao Hỏa R = 3400 km, g = 0,38 g_TĐ; R0 = 6400 km, M0 = 6·10^24 kg; khối lượng Sao Hỏa",
+"viec": "M = M0 (g/g0)(R/R0)²",
+"phan": ""
+},
+"065:30": {
+"loai": "TINH",
+"de": "Ngọn núi: g ở đỉnh 9,809 và chân 9,810; tỉ số trọng lượng đỉnh/chân",
+"viec": "P1/P2 = g1/g2 = 0,9999",
+"phan": ""
+},
+"065:31": {
+"loai": "LT",
+"de": "Thủy triều được hình thành do: lực hút của thiên thể trong hệ Mặt Trời, chủ yếu ...",
+"viec": "lực hút của Mặt Trời và Mặt Trăng, trong đó lực hút của Mặt Trăng là chủ yếu",
+"phan": ""
+},
+"065:32": {
+"loai": "LT",
+"de": "Dao động thủy triều nhỏ nhất khi Trái Đất, Mặt Trăng, Mặt Trời tạo góc nào",
+"viec": "góc 90° (vuông góc)",
+"phan": ""
+},
+"065:33": {
+"loai": "LT",
+"de": "Triều cường thường xảy ra vào các ngày",
+"viec": "trăng tròn và không trăng",
+"phan": ""
+},
+"065:34": {
+"loai": "LT",
+"de": "Ngày không trăng thấy thủy triều thế nào",
+"viec": "dao động lớn nhất",
+"phan": ""
+},
+"065:35": {
+"loai": "LT",
+"de": "Ngày trăng tròn thủy triều thế nào",
+"viec": "lớn nhất",
+"phan": ""
+},
+"067:1": {
+"loai": "LT",
+"de": "Trọng tâm là điểm đặt của ... tác dụng lên vật",
+"viec": "trọng lực",
+"phan": ""
+},
+"067:2": {
+"loai": "LT",
+"de": "Khẳng định KHÔNG đúng về trọng tâm vật rắn (nằm bên trong vật; vật dời chỗ thì trọng tâm dời theo)",
+"viec": "trọng tâm có thể nằm ngoài vật (vành, nhẫn); trọng tâm cố định đối với vật",
+"phan": ""
+},
+"067:3": {
+"loai": "LT",
+"de": "Vành xe đạp phân bố đều, hình tròn tâm C; trọng tâm nằm tại",
+"viec": "điểm C (tâm đối xứng)",
+"phan": ""
+},
+"067:4": {
+"loai": "LT",
+"de": "Vật phẳng mỏng đồng chất dạng tam giác đều; trọng tâm không nằm tại (mệnh đề sai)",
+"viec": "trọng tâm = giao ba đường cao/trung tuyến/phân giác/trung trực; \"điểm bất kì\" là sai",
+"phan": ""
+},
+"067:5": {
+"loai": "HT",
+"de": "Trọng tâm của vật rắn phẳng đồng tính nào KHÔNG nằm trên vật: viên gạch / cái nhẫn / tấm đệm mút / tấm kính trong",
+"viec": "cái nhẫn (vật rỗng ở giữa — tâm không thuộc vật)",
+"phan": ""
+},
+"067:6": {
+"loai": "LT",
+"de": "Khẳng định đúng về trọng tâm (trục đối xứng, một trọng tâm, điểm đặt các lực, điểm trên vật)",
+"viec": "mỗi vật chỉ có một trọng tâm; trọng tâm là điểm đặt của trọng lực",
+"phan": ""
+},
+"067:7": {
+"loai": "LT",
+"de": "Vật không có tâm đối xứng thì trọng tâm",
+"viec": "xác định bằng thực nghiệm",
+"phan": ""
+},
+"067:8": {
+"loai": "LT",
+"de": "Dây mảnh không dãn đầu trên cố định O, đầu dưới treo vật rắn trọng tâm G; dây treo",
+"viec": "đi qua cả G và O (đường dây thẳng đứng qua trọng tâm)",
+"phan": ""
+},
+"067:9": {
+"loai": "LT",
+"de": "Treo vật rắn không đồng chất có trục đối xứng ở đầu một sợi dây mềm; khi cân bằng dây treo không trùng với",
+"viec": "trục đối xứng (hoặc đường qua N–G); thực tế: dây treo luôn qua G, nhưng không nhất thiết trùng trục đối xứng",
+"phan": ""
+},
+"067:10": {
+"loai": "DT",
+"de": "Hình vật treo dây không thẳng đứng; vật có cân bằng không",
+"viec": "không, vì T và P không cùng giá (không trực đối) → hợp lực ≠ 0",
+"phan": ""
+},
+"067:11": {
+"loai": "TN",
+"de": "Ảnh tấm bìa treo, các điểm (1)–(4); vị trí nào là trọng tâm",
+"viec": "giao điểm các đường dây dọi vẽ từ các lần treo = điểm (2)",
+"phan": ""
+},
+"067:12": {
+"loai": "TN",
+"de": "Cách xác định trọng tâm vật rắn đồng chất mỏng phẳng bằng dây dọi",
+"viec": "treo vật ở nhiều điểm, vẽ lại phương dây dọi mỗi lần, giao điểm các đường = trọng tâm",
+"phan": ""
+},
+"067:13": {
+"loai": "TINH",
+"de": "m1 = 1 kg, m2 = 2 kg nối bằng dây trên mặt ngang không ma sát; kéo m1 bằng F = 15 N; T và a",
+"viec": "a = F/(m1+m2) = 5 m/s²; T = m2 a = 10 N",
+"phan": ""
+},
+"067:14": {
+"loai": "TINH",
+"de": "Ba vật m1 = 2, m2 = 3, m3 = 4 kg nối bằng hai dây trên mặt ngang nhẵn; kéo m1 bằng 18 N; lực căng hai dây và a",
+"viec": "a = F/Σm = 2 m/s²; T12 = (m2+m3)a = 14 N; T23 = m3 a = 8 N",
+"phan": ""
+},
+"067:15": {
+"loai": "TINH",
+"de": "Ba vật m1 = 3, m2 = 2, m3 = 1 kg nối bằng hai dây, kéo m1 bằng F = 12 N; lực căng và a",
+"viec": "a = 12/6 = 2 m/s²; T12 = 6 N; T23 = 2 N",
+"phan": ""
+},
+"067:16": {
+"loai": "TINH",
+"de": "Ròng rọc cố định, m1 = 1 kg, m2 = 2 kg treo hai bên (hình); lực căng và a",
+"viec": "máy Atwood: a = (m2–m1)g/(m1+m2); T = 2m1m2g/(m1+m2) — ĐỀ trích dẫn phương án đáp án lạ, cần xem bảng đáp án (ở hình các vật cùng treo, nhưng phương án kết quả không khớp a = 3,3 m/s² T = 13,3 N → chọn C là phương án 13,3 N; 3,4 m/s² gần nhất)",
+"phan": ""
+},
+"067:17": {
+"loai": "TINH",
+"de": "m1 = m2 = 1 kg; F = 20 N hợp góc α = 30° với phương ngang tác dụng lên m1, hai vật nối dây trên mặt ngang nhẵn; T và a",
+"viec": "chiếu F lên phương ngang: Fx = F cosα = 10√3; a = Fx/(m1+m2) = 5√3 m/s²; T = m2 a = 5√3 N",
+"phan": ""
+},
+"067:18": {
+"loai": "TINH",
+"de": "m1 = 5 kg, m2 = 10 kg nối dây trên mặt ngang nhẵn, F = 18 N ngang lên m1; vận tốc và quãng đường mỗi vật sau 2 s",
+"viec": "a = 18/15 = 1,2 m/s²; v = at = 2,4 m/s; s = at²/2 = 2,4 m",
+"phan": ""
+},
+"067:19": {
+"loai": "TINH",
+"de": "Hệ như C18, dây chịu lực tối đa 15 N; F bằng bao nhiêu để dây đứt",
+"viec": "T = m2 a = m2 F/(m1+m2) = 15 → F = 22,5 N (phương án > 22,5: 25 N)",
+"phan": ""
+},
+"067:20": {
+"loai": "TINH",
+"de": "Ròng rọc ở mép bàn, m1 = 1,6 kg treo, m2 = 400 g trên bàn ngang nhẵn; gia tốc",
+"viec": "a = m1g/(m1+m2) = 8 m/s²",
+"phan": ""
+},
+"067:21": {
+"loai": "TINH",
+"de": "Hai vật m1 = 2, m2 = 3 kg nối bằng dây vắt qua hệ hai ròng rọc (một cố định, một di động, hình), g = 10; gia tốc m1 và lực căng",
+"viec": "hệ ròng rọc động: liên hệ gia tốc 2 vật (a1 = ... a2), viết định luật 2 từng vật; đáp án phương án gần 2,86 m/s², 12,86 N",
+"phan": ""
+},
+"067:22": {
+"loai": "TINH",
+"de": "Ba vật m1 = 2, m2 = 1, m3 = 3 kg nối dây trên mặt ngang nhẵn, F = 18 N hợp α = 30° với phương ngang kéo m1; lực căng hai dây",
+"viec": "a = F cosα/Σm = 9√3/6 = 1,5√3 m/s²; T12 = (m2+m3)a = 6√3 N; T23 = m3 a = 9√3/2 N",
+"phan": ""
+},
+"069:1": {
+"loai": "LT",
+"de": "Lực ma sát nghỉ xuất hiện khi: có ngoại lực tác dụng, ngoại lực có xu hướng làm vật chuyển động nhưng chưa đủ thắng lực ma sát (4 phương án ngoại/nội lực, đủ/chưa đủ)",
+"viec": "định nghĩa điều kiện xuất hiện",
+"phan": ""
+},
+"069:2": {
+"loai": "LT",
+"de": "Chiều của lực ma sát nghỉ (ngược gia tốc / ngược vận tốc / vuông góc / tiếp tuyến mặt tiếp xúc)",
+"viec": "tiếp tuyến mặt tiếp xúc",
+"phan": ""
+},
+"069:3": {
+"loai": "LT",
+"de": "Khẳng định KHÔNG đúng về đặc điểm lực ma sát nghỉ (vd \"độ lớn lớn hơn ngoại lực\")",
+"viec": "Fms = Fnl, không lớn hơn",
+"phan": ""
+},
+"069:4": {
+"loai": "DT",
+"de": "Chọn hình mô tả đúng quan hệ lực ma sát nghỉ và ngoại lực (4 hình vẽ vectơ Fnl, Fms trên khối)",
+"viec": "Fms ngược chiều Fnl, cùng độ lớn, đặt tại mặt tiếp xúc",
+"phan": ""
+},
+"069:5": {
+"loai": "LT",
+"de": "Nguyên nhân gây lực ma sát nghỉ: bề mặt không phẳng / nhẵn / hai bề mặt tiếp xúc / hai vật tác dụng lực",
+"viec": "bề mặt gồ ghề (đáp án đúng nhất theo dạy là mặt tiếp xúc có độ gồ ghề)",
+"phan": ""
+},
+"069:6": {
+"loai": "DT",
+"de": "Chọn đồ thị đúng Fms theo Fnl (4 hình: đường nằm ngang, đường dốc 30°, 45° đến Fmsm, Fmsm không đổi)",
+"viec": "đường thẳng 45° tới Fmsm",
+"phan": ""
+},
+"069:7": {
+"loai": "LT",
+"de": "Điều KHÔNG đúng về ma sát nghỉ (luôn xuất hiện giữa hai bề mặt / vật đứng yên trên mặt nghiêng không cần ma sát nghỉ / giữ điểm tiếp xúc không trượt / vật đứng yên mặt ngang không cần ma sát nghỉ)",
+"viec": "trên mặt nghiêng cần ma sát nghỉ; ngang không có ngoại lực thì không cần",
+"phan": ""
+},
+"069:8": {
+"loai": "LT",
+"de": "Chiều của lực ma sát nghỉ: ngược vận tốc / ngược gia tốc / ngược thành phần ngoại lực song song mặt tiếp xúc / vuông góc",
+"viec": "ngược thành phần ngoại lực song song mặt tiếp xúc",
+"phan": ""
+},
+"069:9": {
+"loai": "NB",
+"de": "Vật khối lượng m nằm yên mặt ngang, hệ số ma sát nghỉ µt, biểu thức Fmsm",
+"viec": "Fmsm = µmg",
+"phan": ""
+},
+"069:10": {
+"loai": "TN",
+"de": "Thí nghiệm kiểm chứng sự phụ thuộc Fmsm vào diện tích tiếp xúc: cần thay đổi đại lượng nào (khối lượng / kích thước / lực kéo / diện tích bề mặt tiếp xúc)",
+"viec": "thay đổi diện tích bề mặt tiếp xúc",
+"phan": ""
+},
+"069:11": {
+"loai": "TN",
+"de": "TN phụ thuộc diện tích, vật nặng 154 g, dùng lực kế nào để sai số ít nhất (GHĐ 2 N / 5 N / 10 N / 20 N)",
+"viec": "chọn GHĐ nhỏ nhất vẫn đo được (Fmsm ≈ 0,6 N → 2 N)",
+"phan": ""
+},
+"069:12": {
+"loai": "TN",
+"de": "Khảo sát phụ thuộc Fmsm vào diện tích tiếp xúc: đại lượng nào không đổi (vật liệu + khối lượng / áp lực / vật liệu + diện tích / khối lượng + kích thước)",
+"viec": "giữ không đổi vật liệu, khối lượng (áp lực)",
+"phan": ""
+},
+"069:13": {
+"loai": "TN",
+"de": "Kết luận khi bỏ qua sai số của thí nghiệm khảo sát phụ thuộc vào ... (4 phương án: Fmsm không/ có phụ thuộc diện tích)",
+"viec": "Fmsm không phụ thuộc diện tích tiếp xúc",
+"phan": ""
+},
+"069:14": {
+"loai": "TN",
+"de": "Thí nghiệm kiểm chứng phụ thuộc Fmsm vào áp lực, cần thay đổi (khối lượng vật / kích thước / lực kéo / diện tích)",
+"viec": "thay khối lượng vật",
+"phan": ""
+},
+"069:15": {
+"loai": "NB",
+"de": "Trong TN phụ thuộc vào áp lực, vật m nằm yên trên mặt ngang, độ lớn áp lực theo biểu thức: N = 10m / mg / m / m/g",
+"viec": "N = mg",
+"phan": ""
+},
+"069:16": {
+"loai": "TN",
+"de": "Khảo sát phụ thuộc Fmsm vào áp lực, đại lượng nào không đổi (vật liệu + khối lượng / áp lực / vật liệu + diện tích bề mặt / khối lượng + kích thước)",
+"viec": "giữ vật liệu và diện tích bề mặt",
+"phan": ""
+},
+"069:17": {
+"loai": "TN",
+"de": "Kết luận đúng khi bỏ qua sai số (Fmsm tỉ lệ thuận với áp lực và không phụ thuộc diện tích / tăng khi diện tích tăng / giảm khi diện tích giảm / tỉ lệ nghịch với áp lực)",
+"viec": "Fmsm tỉ lệ thuận áp lực, không phụ thuộc diện tích",
+"phan": ""
+},
+"069:18": {
+"loai": "HT",
+"de": "Trường hợp nào xuất hiện ma sát nghỉ: kéo trượt bàn / dừa rơi / cành cây gió / ô tô nằm yên trên đường dốc",
+"viec": "ô tô đứng yên trên dốc",
+"phan": ""
+},
+"069:19": {
+"loai": "HT",
+"de": "Trường hợp nào xuất hiện ma sát nghỉ: kéo trượt bàn / bóng lăn / cành cây gió / quyển sách đứng yên trên bàn dốc",
+"viec": "sách đứng yên trên bàn dốc",
+"phan": ""
+},
+"069:20": {
+"loai": "HT",
+"de": "Ma sát nghỉ xuất hiện khi: bao tải cùng chuyển động với băng tải / bóng xoay tại chỗ / hòm đồ bị kéo trượt / phấn rơi",
+"viec": "bao tải đứng yên tương đối với băng tải",
+"phan": ""
+},
+"069:21": {
+"loai": "TINH",
+"de": "Đẩy tủ cần tối thiểu 300 N để thắng ma sát nghỉ; người kéo 35 N, người đẩy 260 N → tủ thế nào (không dịch chuyển / dịch chuyển / đổ / không đủ điều kiện)",
+"viec": "tổng ngoại lực 295 N < 300 N ⇒ không dịch chuyển (Fms = Fnl)",
+"phan": ""
+},
+"069:22": {
+"loai": "HT",
+"de": "Móc lực kế vào vật nặng trên bàn, kéo nằm ngang, chưa chuyển động mà lực kế chỉ giá trị nào đó; tại sao vật vẫn đứng yên (có ma sát nghỉ / áp lực quá lớn / ma sát trượt / vật quá nặng)",
+"viec": "giữa vật và mặt sàn có ma sát nghỉ cân bằng với lực kéo",
+"phan": ""
+},
+"069:23": {
+"loai": "TINH",
+"de": "(chung đề câu 23–24) Thùng 60 kg trên sàn ngang, lực đẩy tối thiểu 120 N để bắt đầu chuyển động, g = 10. Độ lớn áp lực giữa sàn và thùng (60 / 100 / 300 / 600 N)",
+"viec": "N = mg = 600 N",
+"phan": ""
+},
+"069:24": {
+"loai": "TINH",
+"de": "Cùng dữ kiện, độ lớn lực ma sát nghỉ cực đại lên thùng (60 / 120 / 240 / 600 N)",
+"viec": "Fmsm = lực đẩy tối thiểu = 120 N",
+"phan": ""
+},
+"069:25": {
+"loai": "TINH",
+"de": "Tác dụng lực 9 N lên vật 10 kg nằm yên trên đất, µ = 0,1, g = 10; độ lớn lực ma sát tác dụng vào vật (9 / 10 / 19 / 1 N)",
+"viec": "Fmsm = µmg = 10 N > 9 N ⇒ vật đứng yên, Fms = Fnl = 9 N",
+"phan": ""
+},
+"071:1": {
+"loai": "LT",
+"de": "Lực ma sát trượt xuất hiện: ở phía dưới mặt tiếp xúc / ở mặt tiếp xúc khi hai vật trượt trên bề mặt nhau / hai vật gần nhau / ở cạnh nhau",
+"viec": "xuất hiện ở mặt tiếp xúc khi trượt",
+"phan": ""
+},
+"071:2": {
+"loai": "HT",
+"de": "Vật nằm trên máng ngang, sau khi được truyền vận tốc đầu thì chuyển động chậm dần vì có: lực ma sát / phản lực / lực tác dụng ban đầu / quán tính",
+"viec": "lực ma sát",
+"phan": ""
+},
+"071:3": {
+"loai": "LT",
+"de": "Lực ma sát trượt: chỉ khi chậm dần / phụ thuộc áp lực / tỉ lệ thuận vận tốc / phụ thuộc diện tích tiếp xúc",
+"viec": "phụ thuộc độ lớn áp lực",
+"phan": ""
+},
+"071:4": {
+"loai": "DT",
+"de": "Chọn hình mô tả đúng lực ma sát trượt lên vật (4 hình: Fmst ngược v dọc mặt / vuông góc / xiên / cùng chiều v)",
+"viec": "ngược chiều v, nằm trên mặt tiếp xúc",
+"phan": ""
+},
+"071:5": {
+"loai": "LT",
+"de": "Khẳng định KHÔNG đúng về lực ma sát trượt (cùng chiều chuyển động / độ lớn không đổi / ngược chiều vận tốc / xuất hiện ở mặt tiếp xúc khi trượt)",
+"viec": "cùng chiều chuyển động là sai",
+"phan": ""
+},
+"071:6": {
+"loai": "NB",
+"de": "Vật m trượt trên mặt ngang, µ, g; biểu thức Fmst",
+"viec": "Fmst = µmg",
+"phan": ""
+},
+"071:7": {
+"loai": "NB",
+"de": "Vật m trượt xuống mặt phẳng nghiêng (hình, góc α), µ; biểu thức Fmst (µmg cosα / µm/g / ...)",
+"viec": "Fmst = µmg cosα",
+"phan": ""
+},
+"071:8": {
+"loai": "LT",
+"de": "Vật trượt trên mặt phẳng, tốc độ tăng thì hệ số ma sát: không đổi / giảm / tăng tỉ lệ / tăng bình phương",
+"viec": "không đổi",
+"phan": ""
+},
+"071:9": {
+"loai": "LT",
+"de": "Hệ số ma sát trượt: không phụ thuộc vật liệu / luôn bằng hệ số ma sát nghỉ / không có đơn vị / có giá trị lớn nhất bằng 1",
+"viec": "không có đơn vị",
+"phan": ""
+},
+"071:10": {
+"loai": "LT",
+"de": "Vật khối lượng m chuyển động trên mặt phẳng đồng chất; tăng lực ép lên hai mặt tiếp xúc thì hệ số ma sát: giảm / tăng / không đổi / không đủ dữ kiện",
+"viec": "không đổi",
+"phan": ""
+},
+"071:11": {
+"loai": "TN",
+"de": "Thí nghiệm kiểm chứng phụ thuộc Fmst vào áp lực ta thay đổi: khối lượng vật / kích thước / lực kéo / màu sắc",
+"viec": "khối lượng vật",
+"phan": ""
+},
+"071:12": {
+"loai": "NB",
+"de": "TN kiểm chứng phụ thuộc Fmst vào áp lực, vật m trượt mặt ngang: N = 10m / mg / m / m/g",
+"viec": "N = mg",
+"phan": ""
+},
+"071:13": {
+"loai": "TN",
+"de": "Khảo sát phụ thuộc Fmst vào áp lực, đại lượng nào không đổi (khối lượng / áp lực / vật liệu và tình trạng bề mặt / khối lượng và kích thước)",
+"viec": "vật liệu và tình trạng bề mặt",
+"phan": ""
+},
+"071:14": {
+"loai": "DT",
+"de": "Đồ thị phụ thuộc Fmst vào áp lực N: 4 hình (đường dốc lên / ngang / dốc xuống / dọc)",
+"viec": "đường thẳng đi lên qua gốc, hình (1)",
+"phan": ""
+},
+"071:15": {
+"loai": "DT",
+"de": "Đồ thị thực nghiệm Fmst(N) theo N (điểm N từ ~1,5 đến 3,5 N, Fmst từ ~0,5 đến ~0,95 N); hệ số ma sát gần nhất: 0,15 / 0,3 / 1,5 / 3,3",
+"viec": "µ = hệ số góc = Fmst/N ≈ 0,3",
+"phan": ""
+},
+"071:16": {
+"loai": "HT",
+"de": "Trường hợp nào ma sát là có hại: đi trên sàn gỗ/đá hoa dễ ngã / giày mòn / khía rãnh lốp ô tô sâu 1,6 cm / bôi nhựa thông vào dây cung nhị",
+"viec": "giày đi mãi bị mòn",
+"phan": ""
+},
+"071:17": {
+"loai": "HT",
+"de": "Cách làm giảm lực ma sát: tăng độ nhám / tăng lực ép / tăng độ nhẵn / vừa tăng nhám vừa tăng lực ép",
+"viec": "tăng độ nhẵn",
+"phan": ""
+},
+"071:18": {
+"loai": "HT",
+"de": "Tại sao lốp ô tô, xe máy, xe đạp phải kẻ rãnh (hình lốp)",
+"viec": "tăng ma sát để không bị trơn trượt",
+"phan": ""
+},
+"071:19": {
+"loai": "HT",
+"de": "Trường hợp nào tăng ma sát nhưng KHÔNG mang lại lợi ích: quẹt diêm / mặt đường nhựa / bóng lăn trên sân / bảng trơn nhẵn (có hình)",
+"viec": "bóng lăn trên sân (ma sát cản trở)",
+"phan": ""
+},
+"071:20": {
+"loai": "HT",
+"de": "Đôi giày đã đi, đế giày bị mòn là do: người nặng / bị mòn do ma sát với mặt đường / người nhẹ / bước chân không đều",
+"viec": "do ma sát với mặt đường",
+"phan": ""
+},
+"071:21": {
+"loai": "HT",
+"de": "Nâng vật hình vuông lên cao bằng cách lăn hoặc kéo trên mặt phẳng nghiêng; cách nào tạo ma sát lớn hơn: lăn / kéo / như nhau / không so sánh",
+"viec": "kéo vật (ma sát trượt lớn hơn ma sát lăn)",
+"phan": ""
+},
+"071:22": {
+"loai": "TINH",
+"de": "Ô tô 1,2 tấn bắt đầu chuyển động trên đường ngang với lực kéo Fk, sau 5 s tốc độ 7,5 m/s; lực ma sát = 0,25Fk; g = 10; tính Fk",
+"viec": "a = v/t = 1,5; Fk − 0,25Fk = ma ⇒ Fk = 2400 N",
+"phan": ""
+},
+"071:23": {
+"loai": "TINH",
+"de": "Ô tô 2 tấn chuyển động thẳng đều trên đường ngang, µ = 0,023, g = 10; lực ma sát bánh xe–mặt đường",
+"viec": "chuyển động đều ⇒ F = Fms = µmg = 460 N",
+"phan": ""
+},
+"071:24": {
+"loai": "TINH",
+"de": "Vật 400 g trên mặt bàn ngang, µ = 0,3; bắt đầu được kéo bằng F = 2 N nằm ngang, g = 10; quãng đường sau 1 s",
+"viec": "a = (F − µmg)/m = 2; s = at²/2 = 1 m",
+"phan": ""
+},
+"071:25": {
+"loai": "TINH",
+"de": "Vật 400 g, µ = 0,3, kéo bằng F = 2 N nằm ngang, sau 1 s lực F ngừng; quãng đường đi tiếp tới lúc dừng",
+"viec": "giai đoạn 1: v = at = 2 m/s; giai đoạn 2: a' = −µg = −3; s = v²/(2",
+"phan": "a'"
+},
+"071:26": {
+"loai": "TINH",
+"de": "Vật 2 kg kéo không vận tốc đầu từ A tới B (AB = 4 m) trên mặt ngang bằng F = 8 N song song, µ = 0,2, g = 10; tốc độ tại B (hình có N, P, Fk, Fms)",
+"viec": "a = (F − µmg)/m = 2; v² = 2as ⇒ v = 4 m/s",
+"phan": ""
+},
+"071:27": {
+"loai": "TINH",
+"de": "Vật nhỏ trên máng nghiêng MN α = 20°, µ nghỉ = µ trượt = 0,2, truyền vận tốc v0 hướng LÊN dốc (hình), g = 10; gia tốc",
+"viec": "đi lên: a = −(g sinα + µg cosα) ≈ −5,3 m/s²",
+"phan": ""
+},
+"071:28": {
+"loai": "TINH",
+"de": "Vật trượt trên mặt phẳng nghiêng dài 5 m cao 3 m, µ = 0,2, g = 10; gia tốc",
+"viec": "sinα = 0,6, cosα = 0,8; a = g(sinα − µcosα) = 4,4 m/s²",
+"phan": ""
+},
+"071:29": {
+"loai": "LT",
+"de": "Vật m trên mặt nghiêng góc α, hệ số ma sát nghỉ µn, thả nhẹ: có trượt xuống hay không do yếu tố nào (m và µn / α và µn / α và m / α, m, µn)",
+"viec": "điều kiện trượt: tanα > µn ⇒ chỉ phụ thuộc α và µn",
+"phan": ""
+},
+"071:30": {
+"loai": "TINH",
+"de": "Vật nhỏ trên máng nghiêng α = 20°, µ = 0,2 (nghỉ = trượt), truyền v0 lên dốc; khẳng định đúng (chuyển động đều / chậm dần đều lên đến độ cao nhất rồi nhanh dần xuống / chậm dần rồi dừng / tùy v0)",
+"viec": "tan20° ≈ 0,36 > 0,2 ⇒ lên chậm dần, dừng, rồi trượt xuống nhanh dần",
+"phan": ""
+},
+"078:1": {
+"loai": "HT",
+"de": "Trường hợp nào chịu lực cản của nước (dừa rơi / bạn Lan tập bơi / đi xe đạp tới trường / máy bay)",
+"viec": "bơi",
+"phan": ""
+},
+"078:2": {
+"loai": "HT",
+"de": "Trường hợp nào chịu lực cản của không khí (thuyền chuyển động / cá bơi / đi bộ trên bãi biển / tay rửa rau)",
+"viec": "đi bộ trên bãi biển (trong không khí)",
+"phan": ""
+},
+"078:3": {
+"loai": "LT",
+"de": "Khẳng định đúng: lực cản càng lớn khi diện tích mặt cản càng lớn / càng nhỏ / vật đi càng nhanh lực cản không khí càng nhỏ / tờ giấy phẳng rơi nhanh hơn đá",
+"viec": "diện tích mặt cản lớn ⇒ lực cản lớn",
+"phan": ""
+},
+"078:4": {
+"loai": "LT",
+"de": "Khẳng định KHÔNG đúng: chất lỏng khác nhau lực cản khác nhau / lực cản nước muối lớn hơn nước lọc / chất lỏng khác nhau lực cản như nhau / lực cản nước lớn hơn không khí",
+"viec": "chất lỏng khác nhau cho lực cản như nhau là sai",
+"phan": ""
+},
+"078:5": {
+"loai": "NB",
+"de": "Đơn vị lực cản của nước: N / km / m/s / kg",
+"viec": "N",
+"phan": ""
+},
+"078:6": {
+"loai": "LT",
+"de": "Phát biểu đúng: chạy nhanh chịu lực cản ít hơn chạy chậm / xe máy nhanh ít cản hơn xe đạp chậm / cản của nước lớn hơn cản của không khí / xe máy nhanh không chịu lực cản",
+"viec": "lực cản của nước lớn hơn không khí",
+"phan": ""
+},
+"078:7": {
+"loai": "LT",
+"de": "Phát biểu KHÔNG đúng: người bơi chịu cản của không khí và nước / người đi bộ chịu cản không khí / xe ô tô đang chạy chịu cản không khí / máy bay chịu cản",
+"viec": "(đề cho 4 phát biểu về môi trường chịu lực cản; chọn câu sai) — cần xem kỹ, ở đây A đúng, B đúng, C đúng, D đúng gần nhau, đề hơi mơ hồ",
+"phan": ""
+},
+"078:8": {
+"loai": "HT",
+"de": "Thả bóng từ độ cao 3 m xuống đất; bóng chịu lực nào (chỉ hút Trái Đất / hút và cản không khí / hút và cản nước / chỉ cản không khí)",
+"viec": "lực hút Trái Đất và lực cản không khí",
+"phan": ""
+},
+"078:9": {
+"loai": "HT",
+"de": "Trường hợp nào lực cản không khí lớn nhất (tờ giấy phẳng / vo tròn / gấp thuyền / gấp máy bay)",
+"viec": "tờ giấy phẳng (diện tích cản lớn, hình dạng không khí động học)",
+"phan": ""
+},
+"078:10": {
+"loai": "HT",
+"de": "Người đạp xe, tư thế nào lực cản không khí nhỏ nhất (giữ lưng thẳng / khom lưng / nghiêng người sang phải / cúi gập xuống)",
+"viec": "cúi gập người xuống (giảm diện tích cản)",
+"phan": ""
+},
+"078:11": {
+"loai": "HT",
+"de": "Tại sao đi dưới nước khó hơn đi trên mặt đất (cản của nước và không khí / cản nước lớn hơn / Trái Đất hút nhiều hơn / không khí chuyển động nước đứng yên)",
+"viec": "lực cản của nước lớn hơn không khí",
+"phan": ""
+},
+"078:12": {
+"loai": "HT",
+"de": "Vì sao vận động viên chạy cự li dài chạy sau người khác phần lớn thời gian, gần đích mới vượt lên (giảm lực cản không khí / giữ tốc độ ổn định / dành sức cho nước rút / cả ba)",
+"viec": "cả ba",
+"phan": ""
+},
+"078:13": {
+"loai": "HT",
+"de": "Tại sao yên xe đạp thể thao thường cao hơn ghi-đông (giảm cản không khí / hợp kiểu dáng / điều khiển dễ / giữ tốc độ ổn định)",
+"viec": "tư thế khom giảm lực cản của không khí",
+"phan": ""
+},
+"078:14": {
+"loai": "LT",
+"de": "Lực cản của chất lưu phụ thuộc yếu tố nào (khối lượng / hình dạng / thể tích / độ đàn hồi)",
+"viec": "hình dạng của vật",
+"phan": ""
+},
+"078:15": {
+"loai": "HT",
+"de": "Chuồn chuồn bay lượn trong không trung, không rơi do lực hút Trái Đất là do (lực đẩy Archimedes / lực cản không khí / ma sát không khí / lực nâng của không khí từ dưới lên)",
+"viec": "lực nâng của không khí",
+"phan": ""
+},
+"078:16": {
+"loai": "LT",
+"de": "Chất lưu được dùng chỉ (chất lỏng / rắn / khí / lỏng và khí)",
+"viec": "chất lỏng và chất khí",
+"phan": ""
+},
+"078:17": {
+"loai": "LT",
+"de": "Tên lửa chuyển động từ Tây sang Đông (hình thuyền buồm, Fc), lực cản có hướng (Bắc→Nam / Nam→Bắc / Tây→Đông / Đông→Tây)",
+"viec": "ngược chiều chuyển động: Đông → Tây",
+"phan": ""
+},
+"078:18": {
+"loai": "TINH",
+"de": "Ô tô khối lượng 500 kg trên đường ngang, lực đẩy của động cơ 300 N, tổng lực cản 200 N; gia tốc",
+"viec": "a = (F − Fc)/m = 0,2 m/s²",
+"phan": ""
+},
+"078:19": {
+"loai": "TINH",
+"de": "Lực đẩy tối đa có thể tác dụng lên xe thể thao chuyển động trên mặt ngang là 500 N; lực cản không khí F = 0,2v²; tốc độ tối đa",
+"viec": "tốc độ tối đa khi F đẩy = Fc ⇒ 0,2v² = 500 ⇒ v = 50 m/s",
+"phan": ""
+},
+"078:20": {
+"loai": "TINH",
+"de": "Thuyền máy lái về phía tây ngược dòng; lực đẩy động cơ 560 N tây; ma sát thuyền–nước 180 N; cản không khí 60 N hướng đông; tổng hợp lực theo phương ngang",
+"viec": "560 − 180 − 60 = 320 N",
+"phan": ""
+},
+"078:21": {
+"loai": "HT",
+"de": "Hai tờ giấy giống nhau, một vo tròn, một để phẳng, thả cùng độ cao, rơi khác nhau; nguyên nhân (lực hút Trái Đất / lực đẩy / lực cản không khí lên hai tờ / lực đàn hồi)",
+"viec": "lực cản không khí khác nhau (do hình dạng, diện tích)",
+"phan": ""
+},
+"078:22": {
+"loai": "LT",
+"de": "Vật nặng kích thước nhỏ (bi thép) coi lực cản bỏ qua; vật kích thước lớn (dù lượn) lực cản đáng kể; khi đó chuyển động rơi có tính chất nào (giảm dần / nhanh dần / giảm dần và đổi chiều / vận tốc không đổi)",
+"viec": "lực cản tăng theo v đến cân bằng trọng lực: rơi đều (vận tốc không đổi); câu nhắm tới vật kích thước lớn khi cản bằng trọng lực",
+"phan": ""
+},
+"078:23": {
+"loai": "HT",
+"de": "Tàu ngầm thường thiết kế giống hình dạng cá heo để (giảm thiểu lực cản / đẹp mắt / tiết kiệm / tăng thể tích)",
+"viec": "giảm lực cản",
+"phan": ""
+},
+"078:24": {
+"loai": "HT",
+"de": "Hình dạng của vật cho lực cản nhỏ nhất (khối cầu / hình dạng khí động học / khối lập phương / trụ dài) (có hình cá hề)",
+"viec": "hình dạng khí động học",
+"phan": ""
+},
+"078:25": {
+"loai": "TINH",
+"de": "Cá hề bơi trong nước chịu lực cản F = 0,65v (v tính bằng m/s); bơi ngang để đạt tốc độ 6 m/s thì lực tối thiểu",
+"viec": "F = 0,65 × 6 = 3,9 N",
+"phan": ""
+},
+"081:1": {
+"loai": "LT",
+"de": "Khẳng định đúng về hướng lực đẩy Archimedes (thẳng đứng lên / xuống / mọi hướng / trái sang phải)",
+"viec": "thẳng đứng từ dưới lên",
+"phan": ""
+},
+"081:2": {
+"loai": "LT",
+"de": "Khẳng định đúng: cùng chiều trọng lực / theo mọi phương / điểm đặt ở vật / luôn bằng trọng lượng của vật",
+"viec": "điểm đặt ở vật (A sai: ngược chiều; D sai: bằng trọng lượng phần chất lỏng bị chiếm chỗ)",
+"phan": ""
+},
+"081:3": {
+"loai": "LT",
+"de": "Vật ở trong nước chịu những lực nào (đẩy Archimedes / đẩy Archimedes và ma sát / trọng lực / trọng lực và lực đẩy Archimedes)",
+"viec": "trọng lực và lực đẩy Archimedes",
+"phan": ""
+},
+"081:4": {
+"loai": "NB",
+"de": "Thả vật nặng vào chất lỏng khối lượng riêng ρ, phần thể tích chìm V, g = 10: FA = ρgV (4 phương án khác tỉ số)",
+"viec": "FA = ρgV",
+"phan": ""
+},
+"081:5": {
+"loai": "LT",
+"de": "Bỏ qua thay đổi của g, thả viên bi rơi vào cốc nước, càng xuống sâu: độ lớn lực đẩy Archimedes và áp suất thay đổi thế nào",
+"viec": "FA không đổi (V, ρ không đổi), áp suất tăng theo độ sâu",
+"phan": ""
+},
+"081:6": {
+"loai": "LT",
+"de": "Hai thỏi đồng cùng thể tích, một nhúng hoàn toàn trong nước, một trong dầu; thỏi nào chịu FA lớn hơn, vì sao",
+"viec": "thỏi trong nước (ρ nước > ρ dầu)",
+"phan": ""
+},
+"081:7": {
+"loai": "TINH",
+"de": "Ba quả cầu cùng thể tích: nhôm 2700, đồng 8900, sắt 7800 kg/m³, nhúng chìm trong nước; so sánh FA",
+"viec": "bằng nhau (FA chỉ phụ thuộc ρ lỏng và V chìm)",
+"phan": ""
+},
+"081:8": {
+"loai": "LT",
+"de": "Trong công thức FA = ρgV, V là gì (không đúng: thể tích phần chất lỏng bị vật chiếm chỗ / thể tích của cả vật / thể tích phần vật chìm / thể tích chất lỏng dâng lên)",
+"viec": "V là thể tích phần chìm, không phải cả vật",
+"phan": ""
+},
+"081:9": {
+"loai": "TN",
+"de": "Cách nào KHÔNG xác định được FA (đo P phần chìm / treo lực kế P1 ngoài không khí, P2 trong nước, FA = P1 − P2 / đo P vật nổi trên mặt nước FA = Pvật / đo P nước bị chiếm chỗ)",
+"viec": "cả bốn là phương án đề cho; câu hỏi tìm cách sai (đáp án sai thuộc nhóm đo \"P phần chìm\" và \"P vật nổi\" mô tả FA = P)",
+"phan": ""
+},
+"081:10": {
+"loai": "TN",
+"de": "Móc quả nặng vào lực kế ngoài không khí chỉ 30 N; nhúng chìm vào nước số chỉ thay đổi (tăng / giảm / không đổi / chỉ 0)",
+"viec": "giảm (số chỉ = P − FA)",
+"phan": ""
+},
+"081:11": {
+"loai": "HT",
+"de": "Hình thanh CD cân bằng (CO = OD), vật M sắt và N nhôm cùng khối lượng; nhúng ngập cả hai vào rượu, thanh sẽ (cân bằng / nghiêng về M / nghiêng về N / nghiêng về phía vật nhúng sâu)",
+"viec": "VN > VM... cùng m nên Vnhôm > Vsắt ⇒ FA lớn hơn lên nhôm ⇒ nghiêng về phía M (sắt)",
+"phan": ""
+},
+"081:12": {
+"loai": "TINH",
+"de": "Treo vật 0,5 dm³ vào lực kế, nhúng ngập vào nước thì lực kế chỉ 5 N; ρ nước 1000, g = 10; trọng lượng thực của vật",
+"viec": "FA = ρgV = 5 N ⇒ P = số chỉ + FA = 10 N",
+"phan": ""
+},
+"081:13": {
+"loai": "TINH",
+"de": "Vật 3,6 kg, ρ = 1800 kg/m³, thả vào chất lỏng 850 kg/m³ chìm hoàn toàn; thể tích chiếm chỗ",
+"viec": "V = m/ρ = 2×10⁻³ m³ = 2000 cm³",
+"phan": ""
+},
+"081:14": {
+"loai": "TINH",
+"de": "Quả cầu sắt 100 cm³ nhúng chìm trong nước, g = 10; FA",
+"viec": "FA = ρgV = 1 N",
+"phan": ""
+},
+"081:15": {
+"loai": "TINH",
+"de": "Vật 598,5 g, D = 10,5 g/cm³ nhúng hoàn toàn trong nước; FA",
+"viec": "V = m/D = 57 cm³; FA = ρ_nước gV = 0,57 N",
+"phan": ""
+},
+"081:16": {
+"loai": "TINH",
+"de": "Quả cầu sắt treo lực kế ngoài không khí 1,7 N, nhúng chìm vào nước chỉ 1,2 N; FA",
+"viec": "FA = P − số chỉ = 0,5 N",
+"phan": ""
+},
+"081:17": {
+"loai": "TINH",
+"de": "Quả cầu đồng treo lực kế chỉ 4,45 N; ρ rượu 800, ρ đồng 8900; nhúng chìm trong rượu số chỉ lực kế",
+"viec": "V = P/(ρ_đồng g) = 5×10⁻⁵ m³; FA = 0,4 N; số chỉ = 4,05 N",
+"phan": ""
+},
+"081:18": {
+"loai": "TINH",
+"de": "Vật hình cầu thể tích V thả vào chậu nước thì chỉ chìm một phần ba, hai phần ba nổi; khối lượng riêng chất làm quả cầu",
+"viec": "vật nổi FA = P: ρ_vật = ρ_nước × (V chìm / V) ≈ 333,3 kg/m³",
+"phan": ""
+},
+"081:19": {
+"loai": "TINH",
+"de": "Xà lan hình hộp dài 4 m, rộng 2 m, ngập sâu 0,5 m trong nước; trọng lượng xà lan",
+"viec": "nổi: P = FA = ρ g V chìm = 1000·10·(4·2·0,5) = 40 000 N",
+"phan": ""
+},
+"081:20": {
+"loai": "TINH",
+"de": "Cục đá 500 cm³ nổi trên nước, ρ đá 0,92 g/cm³; thể tích phần đá ló ra khỏi mặt nước",
+"viec": "V chìm = 0,92 × 500 / 1 = 460 cm³ ⇒ V ló = 40 cm³",
+"phan": ""
+},
+"081:21": {
+"loai": "TINH",
+"de": "Vật ρ = 400 kg/m³ thả vào cốc nước 1000 kg/m³; chìm bao nhiêu phần trăm thể tích",
+"viec": "% chìm = ρ_vật/ρ_nước = 40%",
+"phan": ""
+},
+"081:22": {
+"loai": "TINH",
+"de": "Miếng hợp kim gồm 35,4% vàng, còn lại đồng; treo lực kế trong không khí chỉ 0,576 N; ρ vàng 19,3·10³, ρ đồng 8900; số chỉ lực kế khi nhúng ngập trong nước",
+"viec": "tính m = P/g, khối lượng từng kim loại, V = m/ρ từng chất, FA = ρ_nước gV, số chỉ = P − FA (ra giá trị trong lựa chọn gần 0,548 N hoặc 0,592 N; chưa tự kiểm lại số)",
+"phan": ""
+},
+"081:23": {
+"loai": "TINH",
+"de": "Khối gỗ lập phương cạnh 10 cm nổi trong nước (ρ gỗ 400), đặt lên khối gỗ một miếng thép mỏng 100 g thì gỗ vẫn nổi; chiều cao phần gỗ chìm",
+"viec": "cân bằng: (m_gỗ + m_thép)g = ρ_nước g S h ⇒ h = 5 cm",
+"phan": ""
+},
+"081:24": {
+"loai": "TINH",
+"de": "Thỏi thép hình trụ cao 6,8 cm nổi trong chậu thủy ngân, phần nổi trên mặt thủy ngân cao 2,9 cm; đổ nước lên mặt thủy ngân cho vừa ngập thỏi thép; ρ nước 1000, thủy ngân 13600, thép 7800; chiều cao phần thép ngập trong nước",
+"viec": "cân bằng lực nổi từ hai lớp chất lỏng: P = FA_nước + FA_thủy ngân ⇒ h trong nước (đáp án đề cho 1,5–3 cm)",
+"phan": ""
+},
+"081:25": {
+"loai": "TINH",
+"de": "Bể thủy tinh tiết diện 2000 cm², ρ nước 1000, ρ gỗ 400; hỏi nước trong bể phải cao ít nhất bao nhiêu để thả khối gỗ lập phương cạnh 40 cm thì khối gỗ nổi",
+"viec": "phần chìm h = 0,4×40 = 16 cm; mực nước dâng thêm V chìm/S; h nước ban đầu tối thiểu ≈ 3,2 cm",
+"phan": ""
+},
+"084:1": {
+"loai": "LT",
+"de": "Biểu thức quy tắc hợp lực song song cùng chiều (A–D: F1d2=F2d1; F1/F2=d1/d2; F1/F2=d2/d1; F1/d1=F2/d2)",
+"viec": "F1d1 = F2d2 ⇔ F1/F2 = d2/d1",
+"phan": ""
+},
+"084:2": {
+"loai": "LT",
+"de": "Hợp của hai lực song song cùng chiều F1, F2 có độ lớn bằng?",
+"viec": "F = F1 + F2",
+"phan": ""
+},
+"084:3": {
+"loai": "TINH",
+"de": "F1 = 5 N, F2 = 15 N đặt hai đầu thanh nhẹ AB dài 20 cm; hợp lực cách A bao nhiêu, độ lớn?",
+"viec": "F = 20 N; F1·OA = F2·OB ⇒ OA = 15 cm",
+"phan": ""
+},
+"084:4": {
+"loai": "TINH",
+"de": "Gánh thùng gạo 200 N và thùng ngô 250 N, bỏ qua đòn gánh; vai chịu lực?",
+"viec": "F = 200 + 250 = 450 N (hợp lực song song)",
+"phan": ""
+},
+"084:5": {
+"loai": "TINH",
+"de": "Hai người khiêng hòm 500 N bằng đòn tre, hai vai cách nhau 2 m, lực lên vai thứ nhất lớn hơn vai thứ hai 100 N; tìm OA1",
+"viec": "F1 + F2 = 500, F1 − F2 = 100; F1·OA1 = F2·OA2",
+"phan": ""
+},
+"084:6": {
+"loai": "TINH",
+"de": "Thanh đồng chất AB 90 cm, 2 kg, đầu A treo 4 kg, đầu B treo 6 kg; vị trí giá đỡ O cân bằng cách A",
+"viec": "Moment quanh O, kể cả trọng lượng thanh tại trung điểm",
+"phan": ""
+},
+"084:7": {
+"loai": "TINH",
+"de": "Thanh AB 1 m khối lượng không đáng kể treo hai lò xo thẳng đứng k1 = 90, k2 = 60 N/m, chiều dài tự nhiên bằng nhau, treo vật tại C; tìm AC",
+"viec": "Thanh nằm ngang ⇒ lò xo dãn bằng nhau ⇒ F1/F2 = k1/k2, rồi quy tắc hợp lực song song",
+"phan": ""
+},
+"084:8": {
+"loai": "TINH",
+"de": "Gánh bị 60 N, buộc ở đầu gậy cách vai 50 cm, tay giữ đầu kia cách vai 25 cm, bỏ qua gậy; tìm lực tay và áp lực lên vai",
+"viec": "Moment quanh vai: P·50 = F·25; áp lực lên vai = P + F",
+"phan": ""
+},
+"084:9": {
+"loai": "TINH",
+"de": "Đòn bẩy nhẹ, đầu A treo 30 N, chiều dài 50 cm, OA = 20 cm; đầu B phải treo vật trọng lượng bao nhiêu để cân bằng",
+"viec": "P_A·OA = P_B·OB, OB = 50 − 20 = 30",
+"phan": ""
+},
+"084:10": {
+"loai": "TINH",
+"de": "Thanh AB đồng chất 4 N dài 8 cm, quả cân P1 = 10 N ở A, P2 ở B, trục quay cách A 2 cm",
+"viec": "Moment quanh O có kể trọng lượng thanh tại trung điểm; tìm P2",
+"phan": ""
+},
+"084:11": {
+"loai": "TINH",
+"de": "Thanh AB = 7,5 m nặng 200 N, trọng tâm cách A 2 m, trục O (OA = 2,5 m); lực F ở B để cân bằng",
+"viec": "Moment quanh O: P·OG = F·OB (OG = 0,5 m, OB = 5 m)",
+"phan": ""
+},
+"084:12": {
+"loai": "TINH",
+"de": "Ba viên gạch giống nhau dài L xếp chồng, viên trên đưa ra so với viên dưới; chiều dài lớn nhất của chồng gạch không đổ",
+"viec": "Điều kiện trọng tâm của phần trên nằm trên mặt chân đế; đáp án dạng 5L/4 hoặc 7L/4 (giống bài xếp gạch bài 15 cân bằng)",
+"phan": ""
+},
+"084:13": {
+"loai": "TINH",
+"de": "Thanh AB 1 m nặng 5 kg nằm ngang trên hai giá đỡ A, B; móc vật 10 kg tại C (AC = 60 cm); tìm lực nén lên hai giá",
+"viec": "Moment quanh A và quanh B (kể trọng lượng thanh); N1 + N2 = tổng trọng lực",
+"phan": ""
+},
+"084:14": {
+"loai": "TINH",
+"de": "Hai người khiêng thanh dầm gỗ dài L; người thứ hai chịu lực gấp đôi người thứ nhất; người thứ nhất nâng một đầu, người thứ hai đặt tay cách đầu kia bao nhiêu",
+"viec": "Moment quanh một đầu, F2 = 2F1",
+"phan": ""
+},
+"084:15": {
+"loai": "TINH",
+"de": "Hai lực song song cùng chiều F1, F2 cách nhau 0,2 m, tổng 13 N, hợp lực cách lực kia 0,08 m; độ lớn hợp lực",
+"viec": "Hợp lực song song: F = F1 + F2 = 13 N (câu có chủ ý gài số)",
+"phan": ""
+},
+"084:16": {
+"loai": "LT",
+"de": "Vật rắn cân bằng không quay khi tổng moment bằng 0, moment tính đối với ...",
+"viec": "Cùng một trục quay vuông góc mặt phẳng chứa lực (đáp án C)",
+"phan": ""
+},
+"084:17": {
+"loai": "LT",
+"de": "Cánh tay đòn của lực đối với tâm quay O là?",
+"viec": "Khoảng cách từ O đến giá của lực (đáp án C)",
+"phan": ""
+},
+"084:18": {
+"loai": "LT",
+"de": "Tác dụng làm quay của lực KHÔNG phụ thuộc vào? (cánh tay đòn / độ lớn / vị trí trục quay / điểm đặt)",
+"viec": "Chỉ phụ thuộc độ lớn, cánh tay đòn; điểm đặt trượt trên giá thì không đổi",
+"phan": ""
+},
+"084:19": {
+"loai": "LT",
+"de": "Vật quay quanh trục cố định, phát biểu đúng (D: muốn đổi tốc độ góc phải tác dụng moment lực)",
+"viec": "Moment lực làm đổi chuyển động quay (đáp án D)",
+"phan": ""
+},
+"084:20": {
+"loai": "NB",
+"de": "Biểu thức quy tắc moment lực khi vật cân bằng dưới hai lực F1,d1 và F2,d2",
+"viec": "F1d1 = F2d2 ⇔ F1/F2 = d2/d1",
+"phan": ""
+},
+"084:21": {
+"loai": "HT",
+"de": "Trường hợp nào KHÔNG vận dụng quy tắc moment (xà beng, càng xe cút kít, ép cuốn sách vào tường, cầm hòn gạch)",
+"viec": "Nhận ra tình huống không có trục quay",
+"phan": ""
+},
+"084:22": {
+"loai": "LT",
+"de": "Lực có tác dụng làm vật quay quanh trục khi giá của lực thế nào",
+"viec": "Giá nằm trong mặt phẳng vuông góc trục quay và không cắt trục",
+"phan": ""
+},
+"084:23": {
+"loai": "LT",
+"de": "Khẳng định KHÔNG đúng về moment lực đối với một trục quay (đơn vị N/m? ...)",
+"viec": "Đơn vị đúng là N.m, nên \"N/m\" sai",
+"phan": ""
+},
+"084:24": {
+"loai": "TINH",
+"de": "Lực 5,5 N, cánh tay đòn 2 m, moment",
+"viec": "M = F·d = 11 N.m (chú ý đơn vị)",
+"phan": ""
+},
+"084:25": {
+"loai": "NB",
+"de": "Công thức xác định moment lực",
+"viec": "M = F.d",
+"phan": ""
+},
+"084:26": {
+"loai": "LT",
+"de": "Moment lực với trục cố định là đại lượng đặc trưng cho ... đo bằng ...",
+"viec": "Tác dụng làm quay, đo bằng tích lực và cánh tay đòn",
+"phan": ""
+},
+"084:27": {
+"loai": "TINH",
+"de": "Thanh OA = 60 cm, P1 = 40 N, bản lề O, dây AD hợp góc 45°, vật P2 = 60 N treo tại B cách A 20 cm; moment P2 với O",
+"viec": "M = P2·OB = 60 × 0,4 = 24 N.m",
+"phan": ""
+},
+"084:28": {
+"loai": "HT",
+"de": "Mở/đóng cánh cửa có bản lề, tác dụng lực thế nào để dễ quay nhất",
+"viec": "Lực xa bản lề, vuông góc mặt phẳng cánh cửa (đáp án C)",
+"phan": ""
+},
+"084:29": {
+"loai": "LT",
+"de": "Lực nào làm vật rắn quay quanh trục (song song trục / cắt trục / nằm trong mặt phẳng vuông góc trục và cắt trục / ... và không cắt trục)",
+"viec": "Giá vuông góc trục và không cắt trục",
+"phan": ""
+},
+"084:30": {
+"loai": "LT",
+"de": "Vật quay quanh một trục thì tổng moment lực bằng (0 / dương / âm / khác 0)",
+"viec": "Khi cân bằng tổng moment = 0",
+"phan": ""
+},
+"084:31": {
+"loai": "LT",
+"de": "Điều kiện để vật có trục quay cố định nằm cân bằng",
+"viec": "Tổng moment cùng chiều = tổng moment ngược chiều",
+"phan": ""
+},
+"084:32": {
+"loai": "TINH",
+"de": "Thanh sắt đồng chất đặt trên bàn, 1/4 chiều dài nhô ra, lực 40 N đầu nhô ra làm đầu kia bắt đầu bênh lên; trọng lượng thanh",
+"viec": "Moment quanh mép bàn O: P·OG = F·OB với OG = L/4 (khi G cách O L/4), OB = L/4 ⇒ P = F?? (đọc kỹ hình: G cách O L/4, F cách O L/4)",
+"phan": ""
+},
+"084:33": {
+"loai": "TINH",
+"de": "Thanh chắn đường AB dài 9 m nặng 30 kg, BG = 6 m, trục O cách A 2 m, người tác dụng F = 100 N ở B; khối lượng vật nặng treo ở A",
+"viec": "Moment quanh O: m·g·OA + ... = F·OB; tìm m",
+"phan": ""
+},
+"084:34": {
+"loai": "TINH",
+"de": "Người nâng tấm gỗ dài 1,5 m nặng 30 kg, nghiêng 60° so với đất, trọng tâm cách đầu người nâng 120 cm, lực nâng vuông góc tấm gỗ",
+"viec": "Moment quanh đầu chạm đất: F·L = P·(cánh tay P = d·cos60°)",
+"phan": ""
+},
+"084:35": {
+"loai": "TINH",
+"de": "Thanh gỗ dài 1,5 m nặng 12 kg, một đầu bản lề, đầu kia buộc dây thẳng đứng; thanh nghiêng 30° so với trần, G cách bản lề 50 cm; lực căng",
+"viec": "Moment quanh bản lề, dây thẳng đứng; tính cánh tay đòn bằng cos của góc nghiêng",
+"phan": ""
+},
+"084:36": {
+"loai": "TINH",
+"de": "Thanh chắn đường AB 7,5 m nặng 25 kg, G cách A 1,2 m, trục cách A 1,5 m; lực ở B giữ thanh nằm ngang",
+"viec": "Moment quanh trục O: F·OB = P·OG",
+"phan": ""
+},
+"084:37": {
+"loai": "TINH",
+"de": "Thanh gỗ 1,8 m nặng 30 kg, đầu bản lề, đầu kia dây thẳng đứng, nghiêng 45°, G cách đầu buộc dây 60 cm; lực căng",
+"viec": "Moment quanh bản lề (cánh tay: dùng cos45°)",
+"phan": ""
+},
+"084:38": {
+"loai": "TINH",
+"de": "Thanh chắn đường AB 6 m nặng 15 kg, G cách A 1,2 m, trục cách A 1,5 m; lực ở B giữ cân bằng; lực trục quay tác dụng lên thanh",
+"viec": "Moment tìm F ở B, rồi cân bằng lực: N = P + F (hoặc P − F tùy chiều)",
+"phan": ""
+},
+"084:39": {
+"loai": "TINH",
+"de": "Thanh AB khối lượng không đáng kể nằm ngang, đầu A bản lề, đầu B nối tường bằng dây BC, treo vật 5 kg ở B; AB = 40 cm, AC = 60 cm; lực căng T",
+"viec": "Moment quanh A: T·AB·sinα = P·AB, sinα = AC/BC",
+"phan": ""
+},
+"084:40": {
+"loai": "HT/TINH",
+"de": "Búa nhổ đinh: lực 50 N, cánh tay đòn lực người 20 cm, cánh tay lực nhổ đinh 2 cm; lực cản gỗ lên đinh",
+"viec": "Quy tắc moment F1d1 = F2d2 ⇒ F2 = 500 N",
+"phan": ""
+},
+"087:1": {
+"loai": "LT",
+"de": "Ngẫu lực là hệ hai lực (A–D về song song/ngược chiều/độ lớn bằng nhau/cùng tác dụng vào một vật hay hai vật)",
+"viec": "Song song, ngược chiều, độ lớn bằng nhau, cùng tác dụng vào một vật",
+"phan": ""
+},
+"087:2": {
+"loai": "DT",
+"de": "Hình thanh gỗ có trục quay O và các lực F1…F6 vẽ trên hình; cặp lực nào là ngẫu lực",
+"viec": "Tìm hai lực song song, ngược chiều, bằng nhau (F1, F4 cùng giá song song hai đường nét đứt)",
+"phan": ""
+},
+"087:3": {
+"loai": "LT",
+"de": "Vật không có trục quay cố định chịu tác dụng của ngẫu lực sẽ (cân bằng / vừa quay vừa tịnh tiến / quay / tịnh tiến)",
+"viec": "Quay (hợp lực = 0 nên không tịnh tiến)",
+"phan": ""
+},
+"087:4": {
+"loai": "LT",
+"de": "Vật rắn không có trục cố định chịu moment ngẫu lực thì trọng tâm của vật (đứng yên / dọc trục / quay / lắc)",
+"viec": "Trọng tâm đứng yên",
+"phan": ""
+},
+"087:5": {
+"loai": "LT",
+"de": "Khi vật không có trục quay cố định chịu moment ngẫu lực thì vật quay quanh trục (đi qua trọng tâm / nằm ngang / ...)",
+"viec": "Trục đi qua trọng tâm",
+"phan": ""
+},
+"087:6": {
+"loai": "LT",
+"de": "Khi vật có trục quay cố định chịu moment ngẫu lực thì quay quanh trục (đi qua trọng tâm / cố định đó / xiên / bất kì)",
+"viec": "Trục cố định đó",
+"phan": ""
+},
+"087:7": {
+"loai": "HT",
+"de": "Chuyển động của đinh vít khi vặn vào tấm gỗ",
+"viec": "Vừa quay vừa tịnh tiến (đáp án D)",
+"phan": ""
+},
+"087:8": {
+"loai": "TINH",
+"de": "Ngẫu lực 20 N, d = 30 cm; moment",
+"viec": "M = F·d = 20 × 0,3 = 6 N.m",
+"phan": ""
+},
+"087:9": {
+"loai": "TINH",
+"de": "Ngẫu lực F = 50 N có moment 15 N.m; cánh tay đòn",
+"viec": "d = M/F = 0,3 m",
+"phan": ""
+},
+"087:10": {
+"loai": "TINH",
+"de": "Cánh cửa chịu moment M1 = 60 Nm đối với trục qua bản lề; F2 tác dụng moment ngược chiều, cánh tay d2 = 1,5 m; để cửa không quay F2",
+"viec": "Cân bằng moment: F2·d2 = M1 ⇒ F2 = 40 N",
+"phan": ""
+},
+"087:11": {
+"loai": "TINH",
+"de": "Tấm tam giác đều ABC cạnh 20 cm chịu ngẫu lực 8,0 N đặt tại A, B, các lực song song với AC; moment",
+"viec": "d = khoảng cách giữa hai giá = đường cao = 20·sin60°≈17,3 cm; M = 8·0,173 = 1,38 N.m",
+"phan": ""
+},
+"087:12": {
+"loai": "TINH",
+"de": "Như C11 nhưng các lực vuông góc với AC",
+"viec": "d = AB·cos60° = 10 cm; M = 8·0,1 = 0,8 N.m",
+"phan": ""
+},
+"087:13": {
+"loai": "TINH",
+"de": "A, B cách nhau 40 cm, hai lực bằng nhau song song ngược chiều hợp với AB góc 30°, tạo ngẫu lực 0,098 Nm; tìm F",
+"viec": "d = AB·sin30°; F = M/d (≈0,49 N)",
+"phan": ""
+},
+"087:14": {
+"loai": "TINH",
+"de": "Ngẫu lực F, F' tác dụng lên thanh, hình thanh có O trục quay, hai lực cách nhau d, một lực cách O khoảng x",
+"viec": "M = F·d (không phụ thuộc vị trí trục O) — đáp án Fd",
+"phan": ""
+},
+"087:15": {
+"loai": "TINH",
+"de": "Thước có trục qua trọng tâm O, hai ngón tay đặt ngẫu lực tại A, B cách nhau 4,5 cm, F = 1 N, thước quay đi góc α = 30°, lực luôn nằm ngang",
+"viec": "d = AB·cosα (hình thước nghiêng), M = F·d ≈ 0,039 N.m",
+"phan": ""
+},
+"090:1": {
+"loai": "TINH",
+"de": "Thanh đồng chất dài L nặng 200 N treo vật 450 N cách một đầu L/4, tìm lực hai điểm tựa A, B",
+"viec": "Moment quanh A hoặc B + FA + FB = 650 N",
+"phan": ""
+},
+"090:2": {
+"loai": "TINH",
+"de": "Thanh BC nhẹ gắn tường bởi bản lề C, đầu B treo vật 4 kg, giữ bằng dây nằm ngang AB; AB = 30 cm, AC = 40 cm; phản lực lên BC",
+"viec": "Thanh nhẹ chịu lực dọc: Q = P/sinα hoặc P·BC/AC (hệ ba lực đồng quy tại B)",
+"phan": ""
+},
+"090:3": {
+"loai": "TINH",
+"de": "Thanh AB đồng chất 2 m, 2 kg nghiêng góc α trên sàn, giữ bằng dây nằm ngang BC dài 2 m nối B với tường đứng, A tì sàn, μ = 0,5; điều kiện cân bằng của α",
+"viec": "ΣF, ΣM quanh A; Fms ≤ μN ⇒ tanα ≥ 1/(2μ) ⇒ α ≥ 45°",
+"phan": ""
+},
+"090:4": {
+"loai": "TINH",
+"de": "(cùng bài C3) Khoảng cách AD từ A đến góc tường D khi α = 60°",
+"viec": "Hình học: AD = AB·cos60° = 1 m",
+"phan": ""
+},
+"090:5": {
+"loai": "TINH",
+"de": "Thanh mảnh AB nằm ngang dài 2 m, khối lượng không đáng kể, đỡ ở B bằng dây nhẹ hợp thanh 30°, đầu A tì tường có ma sát μ = 0,5; vật 14 N cách A khoảng x nhỏ nhất để A không trượt",
+"viec": "Moment quanh A: T·AB·sin30° = P·x; ΣFx, ΣFy; Fms = μN ⇒ tìm x",
+"phan": ""
+},
+"090:6": {
+"loai": "TINH",
+"de": "(cùng bài C5) Độ lớn lực ma sát khi đó",
+"viec": "Fms = N, rút từ cân bằng lực theo phương ngang/đứng",
+"phan": ""
+},
+"090:7": {
+"loai": "TINH",
+"de": "Vật hình hộp 50 kg, tiết diện chữ nhật a = 1 m, b = 0,7 m đặt mặt BC xuống sàn, tác dụng lực ngang F vào giữa mặt DC; F để vật bị lật",
+"viec": "Lật quanh cạnh C: F·(b/... hoặc chiều cao) so với P·(nửa chiều rộng); xác định cánh tay theo hình (hộp a = 1 m cao, b = 0,7 m)",
+"phan": ""
+},
+"090:8": {
+"loai": "TINH",
+"de": "(cùng bài C7) Hệ số ma sát giữa vật và sàn khi bắt đầu lật (vật không trượt)",
+"viec": "Fms = F = μN = μ·mg",
+"phan": ""
+},
+"090:9": {
+"loai": "TINH",
+"de": "Thang 30 kg dựa tường trơn nhẵn góc 45°, μ sàn = 0,6; phản lực tại A (tường) và B (sàn) khi cân bằng",
+"viec": "Quanh B: N_A·AO = P·(cánh tay); ΣFx ⇒ Fms = N_A; N_B = P; phản lực tổng ở B = √(N² + Fms²)",
+"phan": ""
+},
+"090:10": {
+"loai": "TINH",
+"de": "Người 60 kg leo thang dài 2 m, đến vị trí M nào thì thang trượt",
+"viec": "Điều kiện cân bằng + Fms ≤ μN: moment quanh B với trọng lượng người tại M",
+"phan": ""
+},
+"090:11": {
+"loai": "HT/TINH",
+"de": "Cột điện, dây cáp thép hợp cột 30°, dây dẫn kéo ngang 500 N ở đầu cột; lực căng cáp thép",
+"viec": "Moment quanh chân cột: T·h·sin30° = F·H (hoặc phân tích theo phương ngang)",
+"phan": ""
+},
+"090:12": {
+"loai": "TINH",
+"de": "Thanh đồng chất dựng vào tường thẳng đứng, μ sàn = 0,4, μ tường = 0,5; góc α nhỏ nhất để thanh còn đứng yên",
+"viec": "Hệ phương trình cân bằng với hai lực ma sát: tanα = (1 − μ1μ2)/(2μ1)",
+"phan": ""
+},
+"090:13": {
+"loai": "TINH",
+"de": "Thanh đồng chất AB P1 = 10 N, A gắn tường bằng bản lề, B buộc dây ngang vào C, vật P2 = 15 N treo ở B; AC = 1 m, BC = 0,6 m; tổng độ lớn lực căng hai đoạn dây",
+"viec": "Moment quanh A: T·AC = P1·BC/2 + P2·BC; T = lực căng đoạn dây ngang; đoạn dây treo vật = 15 N",
+"phan": ""
+},
+"090:14": {
+"loai": "TINH",
+"de": "Con lăn nặng bán kính R đặt trên mặt phẳng, bị đẩy bằng lực ngang F = trọng lượng hướng tới trục, bậc thềm cao h; độ cao cực đại của bậc thềm",
+"viec": "Lăn qua bậc: tại lúc bắt đầu rời mặt đất, phản lực mặt đất = 0, moment quanh mép bậc: F·(R − h) = P·√(R² − (R−h)²); với F = P ⇒ h ≈ 0,29R",
+"phan": ""
+},
+"090:15": {
+"loai": "TINH",
+"de": "Hình trụ kim loại 100 kg, bán kính 10 cm, buộc dây ngang qua trục kéo lên bậc cao h = 5 cm; F tối thiểu",
+"viec": "Moment quanh mép bậc: F·(R − h) = P·√(R² − (R−h)²) ⇒ F ≈ 1732 N",
+"phan": ""
+},
+"093:1": {
+"loai": "LT",
+"de": "Mặt chân đế của vật là (A. toàn bộ diện tích tiếp xúc; B. đa giác lồi lớn nhất; C. phần chân; D. đa giác lồi nhỏ nhất bao tất cả diện tích tiếp xúc)",
+"viec": "Đa giác lồi nhỏ nhất bao mọi diện tích tiếp xúc",
+"phan": ""
+},
+"093:2": {
+"loai": "LT",
+"de": "Khẳng định KHÔNG đúng về cân bằng của vật (phiếm định: bị lệch thì trọng lực giữ vật ở vị trí mới; vật có trọng tâm càng thấp càng kém bền; trái bóng trên bàn là phiếm định ...)",
+"viec": "Trọng tâm càng thấp càng bền vững",
+"phan": ""
+},
+"093:3": {
+"loai": "LT",
+"de": "Khối trụ lăn trên mặt bàn ngang, trọng tâm nằm trên tâm hình học; dạng cân bằng",
+"viec": "Phiếm định (G luôn cùng độ cao)",
+"phan": ""
+},
+"093:4": {
+"loai": "DT/HT",
+"de": "Cái thước có trọng tâm G, treo vào cái đinh qua lỗ tròn, ba hình (1)(2)(3): O trùng/cao hơn/thấp hơn G",
+"viec": "O trên G ⇒ bền; O dưới G ⇒ không bền; O ≡ G ⇒ phiếm định",
+"phan": ""
+},
+"093:5": {
+"loai": "DT/HT",
+"de": "Bán cầu đồng (hồng nhạt) và bán cầu nhôm (xanh) gắn thành quả cầu, ba chân bàn; trạng thái cân bằng ở vị trí hình (1)(2)(3)",
+"viec": "So sánh vị trí trọng tâm: ở dưới tâm ⇒ bền, trên tâm ⇒ không bền, trùng ⇒ phiếm định",
+"phan": ""
+},
+"093:6": {
+"loai": "DT",
+"de": "Bàn tròn ba chân tròn; hình nào mô tả đúng mặt chân đế (màu xanh) khi ba chân đặt trên sàn",
+"viec": "Đa giác (tam giác) lồi nhỏ nhất bao ba chân (hình 4)",
+"phan": ""
+},
+"093:7": {
+"loai": "HT",
+"de": "Nghệ sĩ xiếc đứng trên dây; dạng cân bằng",
+"viec": "Cân bằng không bền",
+"phan": ""
+},
+"093:8": {
+"loai": "HT",
+"de": "Người làm xiếc đi trên dây cầm cây gậy nặng để (A: giữ giá trọng lực đi qua dây; B tăng ma sát; C biểu diễn; D tăng moment trọng lực)",
+"viec": "Điều chỉnh để giá trọng lực của hệ người + gậy đi qua dây (hạ trọng tâm)",
+"phan": ""
+},
+"093:9": {
+"loai": "HT",
+"de": "Để tăng mức vững vàng của cân bằng đối với xe cẩu (cần cẩu) người ta chế tạo xe có",
+"viec": "Mặt chân đế rộng và trọng tâm thấp",
+"phan": ""
+},
+"093:10": {
+"loai": "HT",
+"de": "Viên bi nằm cân bằng trong lỗ trên mặt đất",
+"viec": "Cân bằng bền",
+"phan": ""
+},
+"093:11": {
+"loai": "LT",
+"de": "Mức vững vàng của cân bằng phụ thuộc vào",
+"viec": "Độ cao của trọng tâm và diện tích mặt chân đế",
+"phan": ""
+},
+"093:12": {
+"loai": "LT",
+"de": "Cân bằng phiếm định thì trọng tâm",
+"viec": "Nằm ở độ cao không thay đổi",
+"phan": ""
+},
+"093:13": {
+"loai": "LT",
+"de": "Điều kiện cân bằng của vật có mặt chân đế là",
+"viec": "Giá của trọng lực xuyên qua mặt chân đế",
+"phan": ""
+},
+"093:14": {
+"loai": "DT",
+"de": "Ba vật bằng sắt (hình a, b, c: khối + tấm đặt ở các vị trí khác nhau); vật nào cân bằng bền hơn",
+"viec": "Trọng tâm thấp + chân đế rộng ⇒ bền hơn (hình c)",
+"phan": ""
+},
+"093:15": {
+"loai": "LT",
+"de": "Khi vật rắn treo bằng dây ở trạng thái cân bằng thì",
+"viec": "Dây treo trùng với đường thẳng đứng đi qua trọng tâm",
+"phan": ""
+},
+"093:16": {
+"loai": "DT",
+"de": "Ba vật (quả cầu trên mặt lõm / mặt phẳng / mặt lồi: hình a, b, c); vật nào cân bằng bền",
+"viec": "Mặt lõm (hình a) ⇒ bền; phẳng ⇒ phiếm định; lồi ⇒ không bền",
+"phan": ""
+},
+"093:17": {
+"loai": "DT",
+"de": "Thước dẹt quay quanh một trục, ba vị trí hình a, b, c; trường hợp nào cân bằng phiếm định",
+"viec": "Trục đi qua trọng tâm ⇒ phiếm định",
+"phan": ""
+},
+"093:18": {
+"loai": "LT",
+"de": "Khẳng định SAI: khi vật bị kéo khỏi vị trí cân bằng một chút mà trọng lực có xu hướng (kéo về / ra xa / giữ yên)",
+"viec": "Nhận biết định nghĩa ba dạng cân bằng",
+"phan": ""
+},
+"093:19": {
+"loai": "LT",
+"de": "Các dạng cân bằng của vật rắn là",
+"viec": "Cân bằng bền, không bền và phiếm định",
+"phan": ""
+},
+"093:20": {
+"loai": "HT",
+"de": "Tại sao không lật đổ được con lật đật",
+"viec": "Chế tạo ở trạng thái cân bằng bền (trọng tâm rất thấp)",
+"phan": ""
+},
+"093:21": {
+"loai": "HT",
+"de": "Ô tô chở nhiều hàng, chất đầy hàng nặng trên nóc xe dễ bị lật vì",
+"viec": "Trọng tâm cao + giá trọng lực dễ ra ngoài mặt chân đế",
+"phan": ""
+},
+"093:22": {
+"loai": "LT",
+"de": "Khẳng định KHÔNG đúng (lặp C2: bền vững tăng khi trọng tâm cao...)",
+"viec": "Trọng tâm càng thấp càng bền vững",
+"phan": ""
+},
+"093:23": {
+"loai": "LT",
+"de": "Đối với cân bằng bền thì trọng tâm",
+"viec": "Ở vị trí thấp nhất so với các vị trí lân cận",
+"phan": ""
+},
+"093:24": {
+"loai": "LT",
+"de": "Đối với cân bằng phiếm định thì trọng tâm",
+"viec": "Nằm ở độ cao không đổi",
+"phan": ""
+},
+"093:25": {
+"loai": "HT",
+"de": "Cách nào làm tăng mức vững vàng của vật",
+"viec": "Tăng diện tích chân đế hoặc hạ thấp trọng tâm",
+"phan": ""
+},
+"093:26": {
+"loai": "TINH",
+"de": "Thước đồng chất dài L đặt trên bàn, đẩy dần cho nhô ra; x là phần nhô; khi thước bắt đầu rơi thì x bằng",
+"viec": "G ở mép bàn ⇒ x = L/2",
+"phan": ""
+},
+"093:27": {
+"loai": "TINH",
+"de": "Khối lập phương đồng chất đặt trên mặt phẳng nhám; nghiêng tối đa bao nhiêu để không đổ",
+"viec": "Giá trọng lực qua mép chân đế: tanα = 1 ⇒ 45° (G ở độ cao a/2, mép a/2)",
+"phan": ""
+},
+"093:28": {
+"loai": "TINH",
+"de": "Xe tải cao 4 m, rộng 2,4 m, trọng tâm cách mặt đường 2,2 m; độ nghiêng tối đa của mặt đường để không lật",
+"viec": "tanα_m = (rộng/2)/(cao G) = 1,2/2,2 ⇒ αm ≈ 28,6°",
+"phan": ""
+},
+"093:29": {
+"loai": "TINH",
+"de": "Ba viên gạch giống nhau dài L xếp chồng, viên trên đưa ra một phần; chiều dài lớn nhất của chồng không đổ",
+"viec": "Từ trên xuống: nhô L/2, L/4, L/6… hoặc theo hình (đáp án chọn 5L/4 hay 7L/4)",
+"phan": ""
+},
+"093:30": {
+"loai": "TINH",
+"de": "Ba viên gạch dài ℓ xếp chồng, mép phải viên trên cùng nhô ra khỏi mép phải viên cuối một đoạn cực đại",
+"viec": "Tổng độ nhô cực đại: ℓ/2 + ℓ/4 + ℓ/6 → xét hình; đáp án dạng 3ℓ/4",
+"phan": ""
+},
+"051:1": {
+"loai": "LT",
+"de": "Vật được coi là chất điểm khi nào (kích thước rất nhỏ so với không gian chuyển động)",
+"viec": "khái niệm chất điểm",
+"phan": "DH"
+},
+"051:2": {
+"loai": "LT",
+"de": "Dấu hiệu nhận biết ô tô đang chuyển động đối với người quan sát đứng bên đường (khoảng cách xe–người thay đổi)",
+"viec": "khái niệm chuyển động cơ, vật mốc",
+"phan": "DH"
+},
+"051:3": {
+"loai": "LT",
+"de": "\"Lúc 7 giờ ô tô chạy trên QL1A cách Hà Nội 24 km\": xác định vị trí còn thiếu yếu tố nào (chiều chuyển động / vật làm mốc / mốc thời gian / thước đo và đồng hồ)",
+"viec": "hệ quy chiếu: vật mốc + thước đo; thời gian: mốc thời gian",
+"phan": "DH"
+},
+"051:4": {
+"loai": "LT",
+"de": "Trường hợp nào số chỉ thời điểm trùng với số đo khoảng thời gian trôi (4 tình huống: trận bóng 15h–16h45, xe Hà Nội–Hải Phòng, tàu xuất phát 0 giờ đến 16h05, tàu cách Hà Nội 7 km lúc 10h)",
+"viec": "phân biệt thời điểm / thời gian, mốc 0",
+"phan": "DH"
+},
+"051:5": {
+"loai": "HT",
+"de": "Người chỉ đường: đi dọc theo đường đến bờ hồ, nhìn sang bên kia hồ hướng Đông Bắc thấy khách sạn → cách xác định vị trí nào",
+"viec": "xác định vị trí: đường đi + vật mốc + trục tọa độ",
+"phan": "DH"
+},
+"051:6": {
+"loai": "LT",
+"de": "Xe chạy thẳng OA với tốc độ trung bình v_tb: khẳng định nào đúng (không chắc đều; quãng đường tỉ lệ thuận thời gian; tốc độ trên các quãng khác nhau có thể khác)",
+"viec": "khái niệm tốc độ trung bình",
+"phan": "DH"
+},
+"051:7": {
+"loai": "LT",
+"de": "Điền từ: \"Độ dịch chuyển là một đại lượng ____, cho biết độ dài và hướng của sự thay đổi vị trí\" (đáp: vectơ)",
+"viec": "độ dịch chuyển là vectơ",
+"phan": "DH"
+},
+"051:8": {
+"loai": "TINH",
+"de": "Đồ thị quỹ đạo trong hệ Oxy qua O, A, B, C, D, E trên lưới ô 1 km; chọn mô tả vectơ độ dịch chuyển d đúng (hướng (4,3) hay (3,4), độ lớn 5 km hay 7 km) — đề dùng chung dữ kiện với C9; hình đọc được, tọa độ điểm cuối E đọc từ lưới",
+"viec": "độ lớn d = căn(dx²+dy²)",
+"phan": "DH"
+},
+"051:9": {
+"loai": "LT",
+"de": "Cùng dữ kiện C8: so sánh quãng đường s và độ dịch chuyển d (s = d / s <",
+"viec": "d",
+"phan": "/ s >"
+},
+"051:10": {
+"loai": "TINH",
+"de": "Hai xe A, B chuyển động đều: đi ngược chiều, cứ 30 phút khoảng cách giảm 30 km; cùng chiều, cứ 20 phút khoảng cách giảm 8 km; vA > vB. Tốc độ xe A? (A 52, B 48, C 40, D 34 km/h)",
+"viec": "hệ: vA+vB = 60, vA−vB = 24",
+"phan": "DH"
+},
+"051:11": {
+"loai": "TINH",
+"de": "Ô tô thẳng không đổi chiều: 2 giờ đầu 60 km/h, 3 giờ sau 40 km/h; tốc độ trung bình?",
+"viec": "v_tb = tổng quãng đường / tổng thời gian",
+"phan": "DH"
+},
+"051:12": {
+"loai": "TINH",
+"de": "Xe đạp: 2/3 đoạn đường đầu 10 km/h, 1/3 sau 20 km/h; tốc độ trung bình cả quãng?",
+"viec": "v_tb = s/(s1/v1+s2/v2)",
+"phan": "DH"
+},
+"051:13": {
+"loai": "DT",
+"de": "Đồ thị v–t (v theo t, 0–10 s v = 8; 10–18 s v = 32; 18–32 s v = 15 m/s); quãng đường 32 s (km hay m)",
+"viec": "quãng đường = diện tích dưới đồ thị v–t",
+"phan": "DH"
+},
+"051:14": {
+"loai": "LT",
+"de": "Độ dịch chuyển và quãng đường có độ lớn bằng nhau khi vật nào (chuyển động tròn / thẳng không đổi chiều / ...)",
+"viec": "s =",
+"phan": "d"
+},
+"051:15": {
+"loai": "DT",
+"de": "Dựa vào đồ thị độ dịch chuyển–thời gian (d1 tại t = 0, lên d2 tại t1, nằm ngang tới t2, giảm về 0 tại t3), xác định công thức vận tốc chuyển động thẳng đều (4 phương án phân số d, t)",
+"viec": "v = (d2−d1)/(t1−0) hay độ dốc đồ thị; đề cho đáp án dạng (d2−d1)/(t2−t1) — đồ thị dùng chung với C16",
+"phan": "DH"
+},
+"051:16": {
+"loai": "DT",
+"de": "Cùng đồ thị d–t (xe ô tô đồ chơi điều khiển từ xa): vật chuyển động thẳng đều trong khoảng thời gian nào",
+"viec": "đoạn nghiêng = chuyển động đều, đoạn nằm ngang = đứng yên",
+"phan": "DH"
+},
+"051:17": {
+"loai": "LT",
+"de": "Trường hợp nào coi là rơi tự do (ném xiên / ném ngang / ném lên cao / thả hòn sỏi rơi xuống)",
+"viec": "định nghĩa rơi tự do",
+"phan": "DH"
+},
+"051:18": {
+"loai": "LT",
+"de": "Khẳng định SAI về chuyển động thẳng nhanh dần đều (quỹ đạo thẳng; gia tốc không đổi về độ lớn; quãng đường tỉ lệ thuận với thời gian; vận tốc bậc nhất theo thời gian)",
+"viec": "đặc điểm CĐ thẳng nhanh dần đều: s = v0t + at²/2 không tỉ lệ thuận t",
+"phan": "DH"
+},
+"051:19": {
+"loai": "LT",
+"de": "Tính chất đúng của chuyển động thẳng chậm dần đều (độ dịch chuyển giảm; vận tốc giảm đều; gia tốc giảm; quãng đường không đổi)",
+"viec": "đặc điểm CĐ thẳng chậm dần đều",
+"phan": "DH"
+},
+"051:20": {
+"loai": "NB",
+"de": "Phương trình chuyển động x = −9 + t (m; s); vị trí tại thời điểm chọn làm gốc",
+"viec": "x0 = x(t=0)",
+"phan": "DH"
+},
+"051:21": {
+"loai": "TINH",
+"de": "Xe đạp khởi hành, sau 10 s đạt 2,0 m/s; gia tốc độ lớn?",
+"viec": "a = (v−v0)/t",
+"phan": "DH"
+},
+"051:22": {
+"loai": "LT",
+"de": "KHÔNG ĐỌC ĐƯỢC phần đề bài (trang 3 kết thúc ở C21; trang 4 mở đầu bằng 4 phương án: \"chuyển động thẳng đều / chịu tác dụng của lực cản lớn / vận tốc giảm dần theo thời gian / có gia tốc như nhau\") — nhiều khả năng hỏi về đặc điểm của chuyển động rơi tự do / rơi trong không khí nhưng đề bài bị cắt",
+"viec": "không đọc được",
+"phan": "DH"
+},
+"051:23": {
+"loai": "LT",
+"de": "Đặc điểm KHÔNG phù hợp với chuyển động rơi tự do (phương thẳng đứng chiều từ trên xuống / chỉ chịu tác dụng trọng lực / thẳng nhanh dần đều / thẳng chậm dần đều)",
+"viec": "đặc điểm rơi tự do",
+"phan": "DH"
+},
+"051:24": {
+"loai": "TINH",
+"de": "Ô tô đang chạy 12 m/s trên đường thẳng, lái xe tăng ga, nhanh dần đều, sau 15 s đạt 15 m/s. Tốc độ sau 5 s kể từ khi tăng ga? (cặp với C25)",
+"viec": "a = (15−12)/15 = 0,2; v = v0 + at",
+"phan": "DH"
+},
+"051:25": {
+"loai": "TINH",
+"de": "Quãng đường ô tô đi được sau 5 s kể từ khi tăng ga? (cùng dữ kiện C24)",
+"viec": "s = v0t + at²/2",
+"phan": "DH"
+},
+"051:26": {
+"loai": "TINH",
+"de": "Ô tô nhanh dần đều, sau 10 s tốc độ tăng từ 4 m/s đến 6 m/s; quãng đường đi trong khoảng thời gian này",
+"viec": "s = (v+v0)t/2",
+"phan": "DH"
+},
+"051:27": {
+"loai": "TINH",
+"de": "Thuyền chuyển động ngược dòng với tốc độ 6,5 km/h đối với dòng nước, nước chảy 1,5 km/h đối với bờ; tốc độ thuyền đối với bờ",
+"viec": "công thức cộng vận tốc, v = v_tn − v_nb",
+"phan": "DH"
+},
+"051:28": {
+"loai": "TINH",
+"de": "Hai ô tô A (50 km/h) và B (40 km/h) cùng chiều; độ lớn vận tốc của A so với B",
+"viec": "v_AB = vA − vB",
+"phan": "DH"
+},
+"051:29": {
+"loai": "LT",
+"de": "Nếu xét trạng thái vật trong các hệ quy chiếu khác nhau, điều nào SAI (vận tốc khác / quỹ đạo khác / hình dạng khác / đứng yên hoặc chuyển động)",
+"viec": "tính tương đối của chuyển động",
+"phan": "DH"
+},
+"051:30": {
+"loai": "LT",
+"de": "Khảo sát đồng thời chuyển động của cùng một vật trong các hệ quy chiếu khác nhau: gì khác nhau (quỹ đạo, vận tốc, gia tốc)",
+"viec": "tính tương đối: quỹ đạo, vận tốc khác; gia tốc giống nhau",
+"phan": "DH"
+},
+"051:31": {
+"loai": "TINH",
+"de": "Ô tô 15 m/s trên đường thẳng, lái xe giảm ga, chậm dần đều, sau 15 s dừng lại; chiều dương là chiều chuyển động; gia tốc ô tô",
+"viec": "a = (0−15)/15 = −1 m/s², chú ý dấu",
+"phan": "DH"
+},
+"051:32": {
+"loai": "TINH",
+"de": "Ô tô đua phản lực gia tốc 25 m/s², sau 4 s khởi hành tốc độ bằng?",
+"viec": "v = at",
+"phan": "DH"
+},
+"051:33": {
+"loai": "LT",
+"de": "Rơi tự do: độ tăng tốc độ trong 1 s có độ lớn bằng (√g / g / g² / 0,5g)",
+"viec": "Δv = gΔt = g",
+"phan": "DH"
+},
+"051:34": {
+"loai": "TINH",
+"de": "Thả hai vật rơi tự do từ độ cao h1, h2; thời gian rơi vật 1 gấp 1,5 lần vật 2; hệ thức đúng",
+"viec": "h = gt²/2 → h1/h2 = (t1/t2)² = 2,25",
+"phan": "DH"
+},
+"051:35": {
+"loai": "TINH",
+"de": "Ô tô 54 km/h, hãm phanh chậm dần đều, sau 6 s dừng; quãng đường đi thêm kể từ lúc hãm",
+"viec": "đổi đơn vị 15 m/s; s = vt/2",
+"phan": "DH"
+},
+"051:36": {
+"loai": "LT",
+"de": "Vật chuyển động x = 2t² + 6t (s; m): kết luận SAI về chuyển động (x0 = 0 / a = 2 / v0 = 6 / nhanh dần đều)",
+"viec": "đối chiếu x = x0 + v0t + at²/2 → a = 4",
+"phan": "DH"
+},
+"051:37": {
+"loai": "TINH",
+"de": "Vật rơi tự do g = 9,8 m/s², rơi được 44,1 m; thời gian rơi",
+"viec": "t = √(2h/g)",
+"phan": "DH"
+},
+"051:38": {
+"loai": "TINH",
+"de": "Xe đạp chậm dần đều lên dốc dài 50 m, tốc độ đầu 6 m/s, tới đỉnh 3 m/s; thời gian lên dốc",
+"viec": "s = (v0+v)t/2 → t = 100/9",
+"phan": "DH"
+},
+"051:39": {
+"loai": "TINH",
+"de": "Vật bắt đầu CĐ nhanh dần đều đi quãng đường trong 6 s; thời gian đi hết 3/4 đoạn đường cuối",
+"viec": "s = at²/2, hiệu quãng đường theo tỉ lệ",
+"phan": "DH"
+},
+"051:40": {
+"loai": "TINH",
+"de": "Xe máy 36 km/h, thấy hố cách 20 m, phanh gấp, dừng sát miệng hố; thời gian hãm phanh",
+"viec": "s = (v0+0)t/2 → t = 2s/v0",
+"phan": "DH"
+},
+"051:41": {
+"loai": "TINH",
+"de": "Hai bến A, B cách 18 km; ca nô đối với nước 16,2 km/h, nước đối với bờ 5,4 km/h; thời gian chạy xuôi từ A đến B rồi ngược về A",
+"viec": "công thức cộng vận tốc, thời gian xuôi + ngược",
+"phan": "DH"
+},
+"051:42": {
+"loai": "TINH",
+"de": "Ném ngang với v0 từ độ cao h, chọn hệ Oxy gốc tại vị trí ném, Oy hướng xuống; phương trình quỹ đạo",
+"viec": "y = g x²/(2 v0²)",
+"phan": "DH"
+},
+"051:43": {
+"loai": "TINH",
+"de": "Ném ngang 20 m/s từ độ cao 45 m, rơi chạm đất sau 3 s, g = 10; tầm bay xa",
+"viec": "L = v0 t",
+"phan": "DH"
+},
+"051:44": {
+"loai": "TINH",
+"de": "Máy bay ném ngang ở độ cao 10 km, v = 720 km/h, g = 9,8; thả hàng cách mục tiêu bao xa (theo phương ngang)",
+"viec": "t = √(2h/g), L = v0t; đổi km/h → m/s",
+"phan": "DH"
+},
+"051:45": {
+"loai": "TINH",
+"de": "Vật ném ngang 30 m/s từ độ cao H; chạm đất vận tốc 50 m/s, g = 10; tính H",
+"viec": "v² = v0² + 2gH hoặc vy = √(v²−v0²), H = vy²/(2g)",
+"phan": "DH"
+},
+"051:46": {
+"loai": "TINH",
+"de": "Vật ném xiên lên từ độ cao 5 m, v0 = 20 m/s, góc 60° với phương ngang, g = 10; độ cao cực đại so với mặt đất",
+"viec": "h_max = h0 + v0² sin²α/(2g)",
+"phan": "DH"
+},
+"051:47": {
+"loai": "TINH",
+"de": "Đẩy tạ từ độ cao 2 m, v0 = 7,5 m/s, góc 45°, g = 9,8; tầm bay xa",
+"viec": "ném xiên từ độ cao: x = v0cosα t, giải y = 0",
+"phan": "DH"
+},
+"051:48": {
+"loai": "TINH",
+"de": "Ném thẳng đứng lên từ độ cao 20 m, v0 = 15 m/s, g = 10; tổng quãng đường và tốc độ ngay trước khi chạm đất",
+"viec": "s = h_lên + h_rơi; v = √(v0² + 2gh)",
+"phan": "DH"
+},
+"051:49": {
+"loai": "TINH",
+"de": "Hai vật thả rơi từ độ cao chênh nhau 25 m, chạm đất cùng lúc, vận tốc chạm đất hơn kém 10 m/s; khi vật thấp hơn bắt đầu thả, hai vật cách nhau bao nhiêu",
+"viec": "rơi tự do, thả không đồng thời",
+"phan": "DH"
+},
+"051:50": {
+"loai": "DT",
+"de": "Hai vật chuyển động thẳng biến đổi đều có đồ thị v–t (đường 1 từ 20 m/s xuống −10 tại t = 12 s; đường 2 từ −10 lên 10 m/s, đoạn thẳng tăng tới 10 rồi nằm ngang đến 12 s); phương trình vận tốc của mỗi vật (4 phương án dạng v1 = 20 − 2,5t... chữ trong đề in \"202,5t\" do lỗi hiển thị, nên số liệu chính xác không đọc chắc)",
+"viec": "đọc a và v0 từ đồ thị, v = v0 + at; vật 2 có hai đoạn",
+"phan": "DH"
+},
+"095:1": {
+"loai": "NB",
+"de": "Hai lực đồng quy F1, F2 hợp nhau góc α, hợp lực có độ lớn tính bằng công thức nào",
+"viec": "F = √(F1²+F2²+2F1F2cosα)",
+"phan": "DLH"
+},
+"095:2": {
+"loai": "LT",
+"de": "Chất điểm chịu hai lực đồng quy F1, F2 thì vectơ gia tốc cùng phương, chiều với đâu (hợp lực)",
+"viec": "a cùng hướng hợp lực F = F1+F2 (vectơ)",
+"phan": "DLH"
+},
+"095:3": {
+"loai": "LT",
+"de": "Phát biểu KHÔNG đúng về tổng hợp lực (độ lớn hợp lực luôn bằng tổng độ lớn các lực thành phần là sai)",
+"viec": "tổng hợp lực là cộng vectơ, quy tắc hình bình hành",
+"phan": "DLH"
+},
+"095:4": {
+"loai": "TINH",
+"de": "Hai lực đồng quy 9 N và 12 N hợp nhau góc 90°; hợp lực",
+"viec": "F = √(9²+12²) = 15",
+"phan": "DLH"
+},
+"095:5": {
+"loai": "LT",
+"de": "Chất điểm chịu ba lực cân bằng khi hợp lực của hai lực bất kì có đặc điểm gì (cùng giá, ngược chiều, cùng độ lớn với lực thứ 3)",
+"viec": "điều kiện cân bằng của ba lực",
+"phan": "DLH"
+},
+"095:6": {
+"loai": "TINH",
+"de": "Ba lực đồng phẳng, đồng quy, cùng độ lớn 15 N; góc (F1,F2) = (F2,F3) = 60°; độ lớn hợp lực",
+"viec": "tổng hợp lần lượt hoặc F2 + F1 + F3 phân tích",
+"phan": "DLH"
+},
+"095:7": {
+"loai": "TINH",
+"de": "Lực 12 N phân tích thành F1, F2, góc giữa chúng 150°, F2 có giá trị lớn nhất; độ lớn F1, F2 (8√3 N và 24 N; 4√3 N và 8√3 N; ...)",
+"viec": "phân tích lực, định lí hàm sin",
+"phan": "DLH"
+},
+"095:8": {
+"loai": "LT",
+"de": "Hai người cột hai sợi dây vào xe kéo; lực kéo lớn nhất khi hai lực kéo thế nào (vuông góc / ngược chiều / cùng chiều / góc 45°)",
+"viec": "hợp lực lớn nhất khi cùng chiều",
+"phan": "DLH"
+},
+"095:9": {
+"loai": "TINH",
+"de": "Vật m = 2 kg cân bằng dưới F1, F2 với F2 = 10 N; nếu đột ngột F2 mất đi thì vật chuyển động thế nào (gia tốc 5 m/s², chiều theo F1)",
+"viec": "a = F2/m, chiều ngược hướng F2",
+"phan": "DLH"
+},
+"095:10": {
+"loai": "TINH",
+"de": "Đèn tín hiệu 100 N treo giữa dây nằm ngang, góc giữa hai nhánh dây 150°; lực căng mỗi nhánh",
+"viec": "2T cos(75°) = P → T",
+"phan": "DLH"
+},
+"095:11": {
+"loai": "LT",
+"de": "Vật nào sau đây chuyển động theo quán tính (tròn đều / quỹ đạo thẳng / thẳng đều / rơi tự do)",
+"viec": "định luật I Newton, quán tính",
+"phan": "DLH"
+},
+"095:12": {
+"loai": "LT",
+"de": "Khối lượng là đại lượng đặc trưng cho gì (mức quán tính)",
+"viec": "khối lượng = số đo mức quán tính",
+"phan": "DLH"
+},
+"095:13": {
+"loai": "HT",
+"de": "Thuyền chuyển động thẳng đều trên sông, chỉ chịu lực đẩy của động cơ và lực cản của nước theo phương ngang: nhận xét đúng (hai lực trực đối / cân bằng)",
+"viec": "CĐ thẳng đều ⇒ hợp lực = 0, hai lực cân bằng",
+"phan": "DLH"
+},
+"095:14": {
+"loai": "HT",
+"de": "Chó sói đuổi cáo; cáo rẽ ngoặt bất ngờ đúng lúc chó ngoạm cắn thì chó sói chạy tiếp một đoạn; giải thích",
+"viec": "quán tính",
+"phan": "DLH"
+},
+"095:15": {
+"loai": "LT",
+"de": "Định luật II Newton: phát biểu đúng (khối lượng tỉ lệ nghịch với gia tốc / tỉ lệ thuận với lực / ... độ lớn gia tốc tỉ lệ thuận với lực)",
+"viec": "a = F/m",
+"phan": "DLH"
+},
+"095:16": {
+"loai": "LT",
+"de": "Chất điểm chuyển động thẳng đều chịu tác dụng một lực không đổi: kết luận nào đúng (vận tốc tăng / giảm / thay đổi / không đổi)",
+"viec": "lực không đổi gây gia tốc không đổi, vận tốc thay đổi",
+"phan": "DLH"
+},
+"095:17": {
+"loai": "TINH",
+"de": "Lực không đổi tác dụng vật 5,0 kg làm tốc độ tăng từ 2,0 đến 8,0 m/s trong 3,0 s; độ lớn lực",
+"viec": "a = Δv/t; F = ma = 10 N",
+"phan": "DLH"
+},
+"095:18": {
+"loai": "TINH",
+"de": "Lực 100 N cùng chiều chuyển động lên xe chở hàng 200 kg đang chuyển động thẳng đều; thời gian để tăng tốc từ 10 lên 12 m/s",
+"viec": "a = F/m = 0,5, t = Δv/a = 4 s",
+"phan": "DLH"
+},
+"095:19": {
+"loai": "TINH",
+"de": "Vật khối lượng m chịu F1 = 4 N, F2 = 6 N; gia tốc nhỏ nhất khi trường hợp nào (F1 ngược chiều F2, ...)",
+"viec": "hợp lực nhỏ nhất =",
+"phan": "F1−F2"
+},
+"095:20": {
+"loai": "NB",
+"de": "Lực F truyền cho m1 gia tốc a1, cho m2 gia tốc a2; truyền cho m1+m2 gia tốc",
+"viec": "a = a1a2/(a1+a2)",
+"phan": "DLH"
+},
+"095:21": {
+"loai": "TINH",
+"de": "Vật đứng yên chịu lực không đổi, sau Δt đạt tốc độ v; nếu lực tăng gấp đôi thì thời gian để đạt v",
+"viec": "a tăng gấp đôi, t = Δt/2",
+"phan": "DLH"
+},
+"095:22": {
+"loai": "TINH",
+"de": "Chất điểm chuyển động thẳng đều dọc Ox, t = 0 ở gốc; lực không đổi cùng phương tác dụng 0,6 s làm tốc độ từ 9 đến 6 cm/s; sau đó lực gấp ba trong 2,2 s hướng không đổi; đổi chiều tại thời điểm nào",
+"viec": "a = Δv/t, chuỗi giai đoạn, v = 0",
+"phan": "DLH"
+},
+"095:23": {
+"loai": "TINH",
+"de": "Hai vật M = 3 kg nối bằng dây nhẹ vắt qua ròng rọc; một vật nhỏ m = 2 kg đặt lên một vật M; g = 10; Q là phản lực M lên m, R là lực tác dụng lên ròng rọc; tính (2Q + R)",
+"viec": "hệ vật nối dây qua ròng rọc, Newton II cho từng vật",
+"phan": "DLH"
+},
+"095:24": {
+"loai": "DT",
+"de": "Chất điểm 500 g trượt trên mặt ngang chịu lực kéo ngang; µ = 0,4; g = 10; đồ thị v–t (OA tăng đến 9 m/s tại 2 s, AB đều đến 6 s, BC giảm về 0 tại 9 s); lực kéo trên OA, AB, BC",
+"viec": "a từng giai đoạn từ độ dốc, F − μmg = ma",
+"phan": "DLH"
+},
+"095:25": {
+"loai": "TINH",
+"de": "Hai vật nối bằng dây vắt qua ròng rọc: m2 nặng gấp đôi m1; m1 trên mặt bàn ngang nhẵn, dây nối m1 hợp phương ngang góc α; khi α = 45° m1 bắt đầu rời mặt bàn; tính (a1 − 2a2)",
+"viec": "m1 rời mặt bàn khi N = 0; hệ ràng buộc gia tốc",
+"phan": "DLH"
+},
+"095:26": {
+"loai": "LT",
+"de": "Theo định luật III Newton, cặp \"lực và phản lực\" (tác dụng vào hai vật khác nhau / bằng nhau về độ lớn / không cùng giá...)",
+"viec": "định luật III",
+"phan": "DLH"
+},
+"095:27": {
+"loai": "HT",
+"de": "Cành cây bị gãy bay trúng cửa kính làm vỡ kính: nhận xét đúng (lực của cành lên kính bằng lực của kính lên cành)",
+"viec": "định luật III",
+"phan": "DLH"
+},
+"095:28": {
+"loai": "LT",
+"de": "Vật đặt trên bàn nằm ngang, các lực tác dụng vào vật và bàn xác định như hình; khẳng định KHÔNG đúng (cặp lực cân bằng P1–N1 / P'= P2 + F / cặp trực đối không cân bằng F và N1)",
+"viec": "phân biệt lực cân bằng và cặp lực trực đối",
+"phan": "DLH"
+},
+"095:29": {
+"loai": "TINH",
+"de": "Xách túi đựng thức ăn, tay tác dụng lên túi 40 N hướng lên; độ lớn và hướng phản lực (định luật III)",
+"viec": "phản lực 40 N hướng xuống",
+"phan": "DLH"
+},
+"095:30": {
+"loai": "TINH",
+"de": "Quả bóng 200 g bay 90 km/h đập vuông góc tường rồi bật trở lại phương cũ với 54 km/h, thời gian chạm 0,05 s; lực tường tác dụng lên bóng",
+"viec": "F = m(v−v0)/Δt, chú ý dấu (đổi chiều)",
+"phan": "DLH"
+},
+"095:31": {
+"loai": "TINH",
+"de": "Hai xe lăn nằm ngang; đầu xe I có lò xo nhẹ, đặt sát nhau nén lò xo rồi buông; đi được S1 = 2 m, S2 = 6 m cùng thời gian t; xe II 2 kg; khối lượng xe I",
+"viec": "a1/a2 = m2/m1 = S1/S2 → m1",
+"phan": "DLH"
+},
+"095:32": {
+"loai": "TINH",
+"de": "Xe lăn 50 cm/s; xe khác 150 cm/s tới chạm phía sau; sau va chạm cùng vận tốc 100 cm/s; so sánh khối lượng hai xe",
+"viec": "định luật III Newton / bảo toàn động lượng (dạng độ biến thiên vận tốc)",
+"phan": "DLH"
+},
+"095:33": {
+"loai": "LT",
+"de": "Trọng lực tác dụng lên vật có đặc điểm gì (điểm đặt trọng tâm, phương thẳng đứng, chiều từ trên xuống)",
+"viec": "đặc điểm trọng lực",
+"phan": "DLH"
+},
+"095:34": {
+"loai": "LT",
+"de": "Khi đưa vật từ mặt đất lên cao: khối lượng không đổi, trọng lượng giảm",
+"viec": "P = mg, g giảm theo độ cao",
+"phan": "DLH"
+},
+"095:35": {
+"loai": "LT",
+"de": "Cùng độ cao h: vật m1 ném thẳng đứng lên, m2 rơi tự do, m3 ném thẳng đứng xuống, bỏ qua cản; so sánh gia tốc a1, g, a3",
+"viec": "gia tốc đều bằng g",
+"phan": "DLH"
+},
+"095:36": {
+"loai": "TINH",
+"de": "Lực kế treo gói hàng chỉ 20 N, g = 10; khối lượng gói hàng",
+"viec": "m = P/g = 2 kg",
+"phan": "DLH"
+},
+"095:37": {
+"loai": "TINH",
+"de": "g trên Trái Đất 9,8, Mặt Trăng 1,6, Kim Tinh 8,7; nhà du hành 75 kg; (P1 + P2 − P3)",
+"viec": "P = mg",
+"phan": "DLH"
+},
+"095:38": {
+"loai": "TINH",
+"de": "Kéo co: đội 1 kéo 70 N, đội 2 kéo 75 N; lực căng dây",
+"viec": "căng dây bằng lực kéo (cặp trực đối) — đề dự kiến đáp án 75 N hoặc... không chắc cách giải ở đây",
+"phan": "DLH"
+},
+"095:39": {
+"loai": "TINH",
+"de": "Cần cẩu nâng vật 500 kg gia tốc 1 m/s² theo phương thẳng đứng; lực căng dây cáp",
+"viec": "T − P = ma (chiều lên)",
+"phan": "DLH"
+},
+"095:40": {
+"loai": "TINH",
+"de": "Ngọn đèn 1,2 kg treo hai dây dài bằng nhau hợp góc 60°, g = 10; lực căng mỗi dây",
+"viec": "2T cos30° = P",
+"phan": "DLH"
+},
+"095:41": {
+"loai": "LT",
+"de": "Ô tô chuyển động từ Đông sang Tây, lực cản tác dụng lên ô tô có hướng (từ Tây sang Đông)",
+"viec": "lực cản ngược chiều chuyển động",
+"phan": "DLH"
+},
+"095:42": {
+"loai": "HT",
+"de": "Móc vật vào lực kế trong không khí chỉ 50 N; nhúng chìm trong nước, số chỉ lực kế thế nào (giảm)",
+"viec": "lực đẩy Archimedes",
+"phan": "DLH"
+},
+"095:43": {
+"loai": "HT",
+"de": "Cái diều 200 g lơ lửng trong không khí; so sánh lực cản không khí với trọng lượng",
+"viec": "cân bằng lực",
+"phan": "DLH"
+},
+"095:44": {
+"loai": "TINH",
+"de": "Vật kim loại chìm trong bình nước, nước dâng 100 cm³, ρ = 1000, g = 10; lực đẩy nước tác dụng",
+"viec": "F_A = ρgV = 1 N",
+"phan": "DLH"
+},
+"095:45": {
+"loai": "HT",
+"de": "Khi máy bay cất cánh, phần trước máy bay hướng lên để lực nâng tăng dần giúp máy bay lên cao hơn",
+"viec": "lực nâng",
+"phan": "DLH"
+},
+"095:46": {
+"loai": "HT",
+"de": "Bốn hiện tượng (đi trên sàn đá hoa mới lau; ô tô đi đường đất mềm sa lầy; giày mòn gót; bôi nhựa thông vào dây cung) — số hiện tượng ma sát có ích",
+"viec": "ma sát có ích / có hại",
+"phan": "DLH"
+},
+"095:47": {
+"loai": "LT",
+"de": "Hệ số ma sát giữa hai mặt tiếp xúc nếu lực ép tăng lên (không đổi)",
+"viec": "μ chỉ phụ thuộc bản chất và tình trạng bề mặt",
+"phan": "DLH"
+},
+"095:48": {
+"loai": "TINH",
+"de": "Vật 8 kg chuyển động gia tốc 2 m/s²; hợp lực",
+"viec": "F = ma = 16 N",
+"phan": "DLH"
+},
+"095:49": {
+"loai": "TINH",
+"de": "Vật 2 kg chịu lực 10 N đang nằm yên trở nên chuyển động; bỏ qua ma sát; vận tốc sau 0,6 s",
+"viec": "a = F/m = 5, v = at = 3",
+"phan": "DLH"
+},
+"095:50": {
+"loai": "TINH",
+"de": "Vật 2 kg nằm yên trên mặt bàn ngang, μ = 0,5; lực 14 N song song với bàn; g = 10; gia tốc",
+"viec": "a = (F − μmg)/m = 2",
+"phan": "DLH"
+},
+"095:51": {
+"loai": "TINH",
+"de": "Vật 100 kg trên mặt ngang; kéo bằng F hợp ngang góc 30° để chuyển động đều; μ = 0,2; g = 10; F",
+"viec": "F cos α = μ(mg − F sin α)",
+"phan": "DLH"
+},
+"095:52": {
+"loai": "TINH",
+"de": "Vật 20 kg đặt trên sàn; kéo bằng lực chếch lên hợp ngang góc 30° chuyển động đều; μ = 0,3; g = 9,8; lực kéo",
+"viec": "F cos α = μ(mg − F sin α)",
+"phan": "DLH"
+},
+"095:53": {
+"loai": "TINH",
+"de": "Ô tô 100 km/h hãm phanh; g = 10; đường ướt μ = 0,5; quãng đường đi được từ lúc hãm",
+"viec": "a = μg; s = v²/(2μg) = 77,2 m",
+"phan": "DLH"
+},
+"095:54": {
+"loai": "TINH",
+"de": "Ô tô 100 km/h hãm phanh; đường khô μ = 0,7; quãng đường kể từ khi hãm",
+"viec": "s = v²/(2μg)",
+"phan": "DLH"
+},
+"095:55": {
+"loai": "TINH",
+"de": "Người kéo kiện hàng 10 kg trượt đều trên mặt ngang bằng sợi dây hợp ngang góc α = 30°; μ = 0,25; lực kéo",
+"viec": "F cos α = μ(mg − F sin α)",
+"phan": "DLH"
+},
+"095:56": {
+"loai": "LT",
+"de": "Tác dụng làm quay vật của lực không phụ thuộc vào đại lượng nào (cánh tay đòn / độ lớn / vị trí trục quay / điểm đặt)",
+"viec": "moment lực M = Fd",
+"phan": "DLH"
+},
+"095:57": {
+"loai": "NB",
+"de": "Biểu thức quy tắc momen lực khi vật rắn cân bằng dưới hai lực",
+"viec": "F1d1 = F2d2 (tức F1/F2 = d2/d1)",
+"phan": "DLH"
+},
+"095:58": {
+"loai": "LT",
+"de": "Trường hợp nào KHÔNG vận dụng quy tắc moment lực (xà beng đẩy hòn đá / cầm càng xe cút kít / dùng tay ép sách vào tường / cầm hòn gạch trên tay)",
+"viec": "nhận ra tình huống dùng moment",
+"phan": "DLH"
+},
+"095:59": {
+"loai": "TINH",
+"de": "Thanh chắn AB dài 9 m, 30 kg, trọng tâm G cách B 6 m; trục quay O cách A 2 m; đầu A treo vật nặng, đầu B tác dụng F = 100 N; thanh cân bằng nằm ngang; khối lượng vật treo ở A",
+"viec": "tổng moment bằng 0 quanh O",
+"phan": "DLH"
+},
+"095:60": {
+"loai": "TINH",
+"de": "Người nâng tấm gỗ dài 1,5 m, 30 kg, giữ hợp mặt đất góc 60°; trọng tâm cách đầu 120 cm; lực nâng vuông góc tấm gỗ; lực nâng",
+"viec": "cân bằng moment, cánh tay đòn P = d cosα",
+"phan": "DLH"
+},
+"095:61": {
+"loai": "LT",
+"de": "(Tự luận) Xếp mức quán tính tăng dần: con chuột 100 g; cặp sách 2400 g; xe đạp 40 kg; laptop 2,2 kg; xe bus 1,4 tấn; giải thích",
+"viec": "quán tính tỉ lệ với khối lượng; đổi đơn vị",
+"phan": "DLH"
+},
+"095:62": {
+"loai": "HT",
+"de": "(Tự luận) Giải thích tác dụng của dây an toàn trên ô tô (kèm hình quả trứng của C63)",
+"viec": "quán tính",
+"phan": "DLH"
+},
+"095:63": {
+"loai": "TN",
+"de": "(Tự luận) Dựa vào định luật 1 Newton, trình bày phương án thí nghiệm phân biệt trứng sống với trứng chín mà không đập vỡ",
+"viec": "quán tính khi quay/dừng",
+"phan": "DLH"
+},
+"095:64": {
+"loai": "TINH",
+"de": "(Tự luận) Khối lượng 200 g đang chuyển động thẳng đều với 2 m/s, lực 0,1 N theo hướng chuyển động: a) gia tốc; b) vận tốc và quãng đường sau 10 s; c) quãng đường và độ biến thiên vận tốc từ đầu giây thứ 5 đến cuối giây thứ 10",
+"viec": "a = F/m; v = v0 + at; s = v0t + at²/2",
+"phan": "DLH"
+},
+"095:65": {
+"loai": "TINH",
+"de": "(Tự luận) Vật 30 kg lên dốc nghiêng 30°, g = 10, bỏ qua lực cản, lực kéo song song mặt dốc; vẽ các lực; a) F để vật đi đều trên mặt dốc; b) F để a = 2 m/s²",
+"viec": "F = P sinα (đều); F − P sinα = ma",
+"phan": "DLH"
+},
+"095:66": {
+"loai": "TINH",
+"de": "(Tự luận) Quả cầu I 2 kg bay 4 m/s đập vào quả cầu II đứng yên; sau va chạm quả I 1 m/s, quả II 1,5 m/s; khối lượng quả II",
+"viec": "định luật III Newton: m1Δv1 = m2Δv2 (hoặc bảo toàn động lượng)",
+"phan": "DLH"
+},
+"095:67": {
+"loai": "TINH",
+"de": "(Tự luận) Người leo núi 60 kg như hình (dây hợp với vách 30°, lực chân F_chân, góc 15°): a) tìm lực căng dây và lực chân khi đặt chân lên mặt đá để đứng yên (lực song song với chân và tay bám dây không đáng kể); b) hệ số ma sát tối thiểu giữa giày và vách đá",
+"viec": "cân bằng ba lực đồng quy, phân tích lực, μ = F_ms/N",
+"phan": "DLH"
+},
+"095:68": {
+"loai": "TINH",
+"de": "(Tự luận) Đứa trẻ 30 kg đu xích đu, tấm gỗ 5 kg; khi lên điểm cao nhất sợi dây treo hợp với phương thẳng đứng góc 45°; lực căng mỗi sợi dây",
+"viec": "cân bằng theo phương dây: 2T = P cos45°",
+"phan": "DLH"
+},
+"095:69": {
+"loai": "TINH",
+"de": "(Tự luận) Tảng băng khối lượng riêng 800 kg/m³ lơ lửng trên nước biển 1020 kg/m³: a) tỉ lệ phần trăm thể tích chìm dưới nước; b) lực đẩy nước 0,5% trọng lượng... tính gia tốc trôi khi đó (g = 10; bỏ qua lực cản)",
+"viec": "F_A = ρ_nước g V_chìm; a = F/m",
+"phan": "DLH"
+},
+"095:70": {
+"loai": "TINH",
+"de": "(Tự luận) Ô tô m lên dốc nghiêng α = 30° so với mặt ngang; lực phát động F, hệ số ma sát lăn μ; chọn Oxy, áp dụng định luật II Newton theo Ox và Oy",
+"viec": "phân tích lực trên mặt phẳng nghiêng, N = mg cosα, F − mg sinα − μN = ma",
+"phan": "DLH"
+},
+"097:1": {
+"loai": "LT",
+"de": "Động cơ hơi nước đầu tiên ra đời từ cuộc cách mạng công nghiệp nào (lần thứ nhất / hai / ba / kết hợp)",
+"viec": "lịch sử vật lí, các cuộc CMCN",
+"phan": "MD"
+},
+"097:2": {
+"loai": "LT",
+"de": "Nếu không biết cách sử dụng thiết bị, hoá chất thì nên làm gì (hỏi thầy cô giáo)",
+"viec": "quy tắc an toàn trong phòng thực hành",
+"phan": "MD"
+},
+"097:3": {
+"loai": "TN",
+"de": "Thước chia độ đến cm đo 3 lần chiều cao h cánh cửa đều ra 2,27 m; viết kết quả đo (d = 2,27 ± 0,01 m...)",
+"viec": "sai số: sai số dụng cụ = nửa/một độ chia nhỏ nhất; ghi kết quả đúng chữ số",
+"phan": "MD"
+},
+"097:4": {
+"loai": "LT",
+"de": "\"Lúc 7 giờ ô tô chạy trên QL1A cách Hà Nội 24 km\" còn thiếu yếu tố nào (chiều chuyển động / vật mốc ...)",
+"viec": "= 051-C3, hệ quy chiếu, vật mốc",
+"phan": "DH"
+},
+"097:5": {
+"loai": "TINH",
+"de": "Hệ Oxy quỹ đạo O→E (lưới 1 km): mô tả vectơ độ dịch chuyển (hướng và độ dài) — dùng chung với C6",
+"viec": "= 051-C8, d = √(dx²+dy²)",
+"phan": "DH"
+},
+"097:6": {
+"loai": "LT",
+"de": "So sánh s và",
+"viec": "d",
+"phan": "(s = d / s <"
+},
+"097:7": {
+"loai": "DT",
+"de": "Đồ thị d–t của chuyển động thẳng đều: công thức vận tốc (phân số d, t)",
+"viec": "= 051-C15",
+"phan": "DH"
+},
+"097:8": {
+"loai": "LT",
+"de": "Tính chất đúng của chuyển động thẳng chậm dần đều",
+"viec": "= 051-C19",
+"phan": "DH"
+},
+"097:9": {
+"loai": "NB",
+"de": "x = −9 + t (m; s): vị trí tại thời điểm chọn làm gốc thời gian",
+"viec": "= 051-C20",
+"phan": "DH"
+},
+"097:10": {
+"loai": "TINH",
+"de": "Hai ô tô A (50 km/h), B (40 km/h) cùng chiều; độ lớn vận tốc A so với B",
+"viec": "= 051-C28, v = vA − vB",
+"phan": "DH"
+},
+"097:11": {
+"loai": "TINH",
+"de": "Vật bắt đầu CĐ nhanh dần đều đi quãng đường trong 6 s; thời gian đi hết 3/4 đoạn cuối",
+"viec": "= 051-C39",
+"phan": "DH"
+},
+"097:12": {
+"loai": "TINH",
+"de": "Máy bay thả hàng cứu trợ độ cao 10 km, 720 km/h, g = 9,8; cách mục tiêu bao xa",
+"viec": "= 051-C44, ném ngang",
+"phan": "DH"
+},
+"097:13": {
+"loai": "TINH",
+"de": "Ô tô nhanh dần đều, 10 s tăng 4 → 6 m/s; quãng đường",
+"viec": "= 051-C26, s = (v0+v)t/2",
+"phan": "DH"
+},
+"097:14": {
+"loai": "NB",
+"de": "Hai lực đồng quy hợp nhau góc α, công thức độ lớn hợp lực",
+"viec": "= 095-C1",
+"phan": "DLH"
+},
+"097:15": {
+"loai": "TINH",
+"de": "Ba lực đồng phẳng đồng quy cùng độ lớn 15 N, góc 60°; hợp lực",
+"viec": "= 095-C6",
+"phan": "DLH"
+},
+"097:16": {
+"loai": "HT",
+"de": "Thuyền chuyển động thẳng đều trên sông, chỉ chịu lực đẩy động cơ và lực cản của nước: nhận xét đúng (cân bằng)",
+"viec": "= 095-C13",
+"phan": "DLH"
+},
+"097:17": {
+"loai": "LT",
+"de": "Theo định luật II Newton: phát biểu đúng (a tỉ lệ thuận lực)",
+"viec": "= 095-C15",
+"phan": "DLH"
+},
+"097:18": {
+"loai": "DT",
+"de": "Chất điểm 500 g trượt trên mặt ngang chịu lực kéo ngang; µ = 0,4; g = 10; đồ thị v–t (OA 0→9 m/s trong 2 s; AB đều; BC về 0 tại 9 s); lực kéo OA, AB, BC",
+"viec": "= 095-C24",
+"phan": "DLH"
+},
+"097:19": {
+"loai": "HT",
+"de": "Cành cây gãy bay trúng kính làm vỡ kính: nhận xét đúng về lực tương tác",
+"viec": "= 095-C27, định luật III",
+"phan": "DLH"
+},
+"097:20": {
+"loai": "TINH",
+"de": "Xe lăn 50 cm/s bị xe khác 150 cm/s tới chạm phía sau; sau va chạm cùng 100 cm/s; so sánh khối lượng",
+"viec": "= 095-C32",
+"phan": "DLH"
+},
+"097:21": {
+"loai": "LT",
+"de": "Trọng lực tác dụng lên vật có đặc điểm gì",
+"viec": "= 095-C33",
+"phan": "DLH"
+},
+"097:22": {
+"loai": "TINH",
+"de": "Lực kế treo gói hàng chỉ 20 N, g = 10; khối lượng",
+"viec": "= 095-C36",
+"phan": "DLH"
+},
+"097:23": {
+"loai": "TINH",
+"de": "g Trái Đất 9,8, Mặt Trăng 1,6, Kim Tinh 8,7; nhà du hành 75 kg; (P1+P2−P3)",
+"viec": "= 095-C37",
+"phan": "DLH"
+},
+"097:24": {
+"loai": "TINH",
+"de": "Đèn 1,2 kg treo bằng hai dây dài bằng nhau hợp góc 60°; lực căng mỗi dây",
+"viec": "= 095-C40",
+"phan": "DLH"
+},
+"097:25": {
+"loai": "TINH",
+"de": "Vật kim loại chìm làm nước dâng 100 cm³; lực đẩy nước",
+"viec": "= 095-C44, F_A = ρgV",
+"phan": "DLH"
+},
+"097:26": {
+"loai": "TINH",
+"de": "Vật 2 kg trên bàn ngang, μ = 0,5; lực 14 N song song bàn; gia tốc",
+"viec": "= 095-C50",
+"phan": "DLH"
+},
+"097:27": {
+"loai": "TINH",
+"de": "Vật 100 kg, lực F hợp ngang góc 30° kéo đều; μ = 0,2; F",
+"viec": "= 095-C51",
+"phan": "DLH"
+},
+"097:28": {
+"loai": "TINH",
+"de": "Ô tô 100 km/h hãm phanh, đường ướt μ = 0,5; quãng đường đi tiếp",
+"viec": "= 095-C53",
+"phan": "DLH"
+},
+"097:29": {
+"loai": "LT",
+"de": "Tác dụng làm quay của lực không phụ thuộc vào (cánh tay đòn / độ lớn / vị trí trục quay / điểm đặt)",
+"viec": "= 095-C56",
+"phan": "DLH"
+},
+"097:30": {
+"loai": "TINH",
+"de": "Khoảng cách trung bình tâm Trái Đất–Mặt Trăng = 60 R_TĐ; khối lượng Mặt Trăng nhỏ hơn Trái Đất 81 lần; lực hút của hai thiên thể lên vật cân bằng nhau tại điểm cách tâm Trái Đất bao nhiêu",
+"viec": "định luật vạn vật hấp dẫn F = GmM/r² (hai lực hút bằng nhau, r1/r2 = √(M1/M2) = 9)",
+"phan": "KHAC (lực hấp dẫn / vạn vật hấp dẫn — nằm ngoài các phần MD/DH/DLH của danh mục, thường thuộc chương Động lực học trong SGK nhưng đề tổng hợp tách riêng)"
+},
+"099:1": {
+"loai": "TINH",
+"de": "Thanh chắn AB dài 9 m, 30 kg, trọng tâm G cách B 6 m; trục O cách A 2 m; đầu A treo vật nặng, đầu B tác dụng F = 100 N; thanh cân bằng ngang; khối lượng vật treo ở A",
+"viec": "= 095-C59, tổng moment quanh O = 0",
+"phan": "DLH"
+},
+"099:2": {
+"loai": "TN",
+"de": "Đồng hồ bấm giây đo chu kì chuyển động tròn: 5 lần đo 2,00; 2,05; 2,00; 2,05; 2,05 s; độ chia nhỏ nhất 0,01 s; viết kết quả T = ... ± ... (4 phương án, số liệu sai số in \"1,43 / 1,18\")",
+"viec": "sai số: giá trị trung bình, sai số ngẫu nhiên + sai số dụng cụ; kết quả không đọc chắc phần ± trong phương án",
+"phan": "MD"
+},
+"099:3": {
+"loai": "TINH",
+"de": "Vật trên đoạn AB: nửa đoạn đầu v1 = 25 km/h; nửa đoạn sau gồm hai giai đoạn: nửa thời gian v2 = 18 km/h, nửa thời gian còn lại v3 = 12 km/h; tốc độ trung bình cả AB",
+"viec": "v_tb = s/t; đoạn nửa sau có v trung bình theo thời gian (v2+v3)/2",
+"phan": "DH"
+},
+"099:4": {
+"loai": "TINH",
+"de": "Kéo kiện hàng 10 kg trượt đều trên mặt ngang bằng một sợi dây hợp mặt ngang góc 30°, μ = 0,25; lực kéo",
+"viec": "= 095-C55",
+"phan": "DLH"
+},
+"099:5": {
+"loai": "NB",
+"de": "Biểu thức quy tắc momen lực khi vật rắn cân bằng dưới hai lực",
+"viec": "= 095-C57",
+"phan": "DLH"
+},
+"099:6": {
+"loai": "TINH",
+"de": "Lực 100 N cùng chiều chuyển động lên xe 200 kg đang chuyển động thẳng đều; thời gian tăng tốc từ 10 lên 12 m/s",
+"viec": "= 095-C18",
+"phan": "DLH"
+},
+"099:7": {
+"loai": "LT",
+"de": "Theo định luật I Newton: phát biểu đúng (giữ nguyên trạng thái đứng yên hoặc CĐ thẳng đều nếu không chịu tác dụng của lực / hợp lực = 0...)",
+"viec": "định luật I",
+"phan": "DLH"
+},
+"099:8": {
+"loai": "LT",
+"de": "Trường hợp nào số chỉ thời điểm trùng với số đo khoảng thời gian trôi",
+"viec": "= 051-C4",
+"phan": "DH"
+},
+"099:9": {
+"loai": "NB",
+"de": "Lực F truyền cho m1 gia tốc a1, cho m2 gia tốc a2; cho m1+m2 gia tốc",
+"viec": "= 095-C20",
+"phan": "DLH"
+},
+"099:10": {
+"loai": "TINH",
+"de": "Vật ném ngang 30 m/s từ độ cao H; chạm đất vận tốc 50 m/s, g = 10; H",
+"viec": "= 051-C45",
+"phan": "DH"
+},
+"099:11": {
+"loai": "TINH",
+"de": "Đèn 1,2 kg treo hai dây dài bằng nhau hợp góc 60°; lực căng mỗi dây",
+"viec": "= 095-C40",
+"phan": "DLH"
+},
+"099:12": {
+"loai": "LT",
+"de": "Độ dịch chuyển và quãng đường có độ lớn bằng nhau khi vật nào",
+"viec": "= 051-C14",
+"phan": "DH"
+},
+"099:13": {
+"loai": "TINH",
+"de": "Xách túi thức ăn, lực tay 40 N hướng lên; độ lớn và hướng phản lực (định luật III)",
+"viec": "= 095-C29",
+"phan": "DLH"
+},
+"099:14": {
+"loai": "TINH",
+"de": "Đèn tín hiệu giao thông 100 N treo giữa dây ngang, góc giữa hai nhánh dây 150°; lực căng mỗi nhánh",
+"viec": "= 095-C10",
+"phan": "DLH"
+},
+"099:15": {
+"loai": "TINH",
+"de": "Hai xe A, B chuyển động đều: ngược chiều 30 phút khoảng cách giảm 30 km; cùng chiều 20 phút giảm 8 km; vA > vB; tốc độ xe A",
+"viec": "= 051-C10",
+"phan": "DH"
+},
+"099:16": {
+"loai": "TINH",
+"de": "Vật nhỏ trên máng nghiêng MN hợp ngang α = 20°; hệ số ma sát nghỉ và trượt 0,2; truyền v0 hướng lên; g = 10; gia tốc chuyển động lên của vật",
+"viec": "a = −(g sinα + μ g cosα) (≈ −5,3 m/s²; mặt phẳng nghiêng, chiều dương theo chuyển động)",
+"phan": "DLH"
+},
+"099:17": {
+"loai": "LT",
+"de": "Vật nào sau đây chuyển động theo quán tính (CĐ thẳng đều / tròn đều / quỹ đạo thẳng / rơi tự do)",
+"viec": "= 095-C11",
+"phan": "DLH"
+},
+"099:18": {
+"loai": "HT",
+"de": "Móc vật vào lực kế trong không khí chỉ 50 N; nhúng chìm trong nước thì số chỉ thế nào",
+"viec": "= 095-C42, lực đẩy Archimedes",
+"phan": "DLH"
+},
+"099:19": {
+"loai": "LT",
+"de": "Khi tính tại lân cận điểm chuyển động của vật thì khẳng định nào đúng (v <",
+"viec": "v vectơ",
+"phan": "/ v ="
+},
+"099:20": {
+"loai": "LT",
+"de": "Trường hợp nào coi là rơi tự do",
+"viec": "= 051-C17",
+"phan": "DH"
+},
+"099:21": {
+"loai": "LT",
+"de": "Các loại vật chất khác nhau là do (vật liệu cấu thành vật; hình thức tồn tại của năng lượng; khối lượng và hình dạng...)",
+"viec": "khái niệm vật chất, đối tượng nghiên cứu vật lí",
+"phan": "MD"
+},
+"099:22": {
+"loai": "LT",
+"de": "Công việc nào không cần dùng đến lực (nâng tấm gỗ / xách xô nước / ngồi đọc một trang sách / đẩy xe)",
+"viec": "khái niệm lực, thực tế",
+"phan": "DLH"
+},
+"099:23": {
+"loai": "LT",
+"de": "Trường hợp nào có thể coi vật là chất điểm (4 phương án hình ảnh: ngư dân đi chuyển thuyền; Trái Đất tự quay quanh mình; hai hòn bi lúc va chạm; giọt nước mưa lúc đang rơi)",
+"viec": "chất điểm: kích thước nhỏ so với quãng đường; không xét tự quay, va chạm",
+"phan": "DH"
+},
+"099:24": {
+"loai": "TINH",
+"de": "Quãng đường ô tô đi được sau 5 s kể từ khi tăng ga (đề bị cắt, thiếu dữ kiện đầu: dữ kiện đúng như 051-C24/C25: v0 = 12 m/s, sau 15 s đạt 15 m/s)",
+"viec": "= 051-C25",
+"phan": "DH"
+},
+"099:25": {
+"loai": "TINH",
+"de": "Thuyền chuyển động ngược dòng 6,5 km/h đối với nước; nước chảy 1,5 km/h đối với bờ; tốc độ thuyền đối với bờ",
+"viec": "= 051-C27",
+"phan": "DH"
+},
+"099:26": {
+"loai": "TN",
+"de": "Đo cường độ dòng điện qua điện trở: mắc nguồn, ampe kế, điện trở và khóa K theo sơ đồ hình 1; phép đo là trực tiếp hay gián tiếp (hay cả hai / không xảy ra)",
+"viec": "phân loại phép đo trực tiếp / gián tiếp",
+"phan": "MD"
+},
+"099:27": {
+"loai": "TINH",
+"de": "Thỏi sắt hình lập phương cạnh 20 cm, lực F1 thẳng đứng hướng xuống 100 N; ρ_sắt = 7800 kg/m³; g = 10; áp suất tác dụng lên mặt bàn",
+"viec": "p = (F1 + mg)/S, S = 0,04 m², m = ρa³",
+"phan": "KHAC (áp suất chất rắn — kiến thức THCS/ứng dụng, dùng lực ép F/S)"
+},
+"099:28": {
+"loai": "TINH",
+"de": "Kéo co: đội 1 kéo 70 N, đội 2 kéo 75 N; lực căng dây",
+"viec": "= 095-C38",
+"phan": "DLH"
+},
+"099:29": {
+"loai": "LT",
+"de": "Chiều của lực ma sát nghỉ (tiếp tuyến mặt tiếp xúc / ngược chiều gia tốc / ngược chiều vận tốc / vuông góc mặt tiếp xúc)",
+"viec": "ma sát nghỉ, tiếp tuyến, ngược xu hướng trượt",
+"phan": "DLH"
+},
+"099:30": {
+"loai": "TINH",
+"de": "Hai vật giống nhau M = 3 kg nối dây nhẹ vắt qua ròng rọc; vật nhỏ m = 2 kg đặt lên một vật M; g = 10; (2Q + R)",
+"viec": "= 095-C23",
+"phan": "DLH"
+},
+"101:1": {
+"loai": "LT",
+"de": "Thành tựu của cách mạng công nghiệp lần thứ hai trong lĩnh vực thông tin truyền thông (máy tính điện tử / máy in / điện thoại thông minh / động cơ đốt trong)",
+"viec": "lịch sử các cuộc CMCN",
+"phan": "MD"
+},
+"101:2": {
+"loai": "LT",
+"de": "Để nhanh chóng di chuyển ra khỏi phòng thực hành khi gặp sự cố, việc quan trọng cần làm (quan sát kĩ vị trí lối thoát hiểm...)",
+"viec": "quy tắc an toàn phòng thực hành",
+"phan": "MD"
+},
+"101:3": {
+"loai": "TN",
+"de": "Đo chu kì chuyển động tròn đều bằng đồng hồ bấm giây: 5 lần đo thời gian 10 dao động: 15,45; 15,10; 15,86; 15,25; 15,50 s; tính sai số trung bình của phép đo (0,21 / 0,42 / 0,021 / 0,042 s)",
+"viec": "giá trị trung bình, sai số tuyệt đối từng lần, sai số trung bình ΔA = TB(",
+"phan": "ΔAi"
+},
+"101:4": {
+"loai": "DT",
+"de": "Bốn đồ thị (hình 1: x–t song song trục t với x = v0 (đứng yên/hằng số); hình 2: v tăng tuyến tính từ v0; hình 3: v giảm tuyến tính từ v0; hình 4: v tăng từ 0): đồ thị nào mô tả chuyển động thẳng đều (nhãn trục hình 1 in là x theo t)",
+"viec": "nhận dạng đồ thị chuyển động thẳng đều; lưu ý đề nhãn trục không nhất quán",
+"phan": "DH"
+},
+"101:5": {
+"loai": "LT",
+"de": "Chuyển động ném ngang là chuyển động có thể phân tích theo (một / hai / ba chiều / không phân tích được)",
+"viec": "ném ngang = hai chuyển động thành phần Ox đều, Oy rơi tự do",
+"phan": "DH"
+},
+"101:6": {
+"loai": "HT",
+"de": "Trong không khí các vật rơi nhanh chậm khác nhau do (kích thước / hình dạng / sức cản của không khí / cách thả)",
+"viec": "rơi tự do và lực cản không khí",
+"phan": "DH"
+},
+"101:7": {
+"loai": "LT",
+"de": "Dấu hiệu cho biết ô tô đang chuyển động đối với người quan sát đứng bên đường",
+"viec": "= 051-C2",
+"phan": "DH"
+},
+"101:8": {
+"loai": "TINH",
+"de": "Xe đạp: 2/3 đoạn đầu 10 km/h, 1/3 sau 20 km/h; v trung bình",
+"viec": "= 051-C12",
+"phan": "DH"
+},
+"101:9": {
+"loai": "DT",
+"de": "Đồ thị v–t (8 m/s đến 10 s; 32 đến 18 s; 15 đến 32 s); quãng đường 32 s (km hay m)",
+"viec": "= 051-C13, diện tích dưới đồ thị v–t",
+"phan": "DH"
+},
+"101:10": {
+"loai": "TINH",
+"de": "Ô tô 12 m/s, tăng ga nhanh dần đều, sau 15 s đạt 15 m/s; tốc độ sau 5 s kể từ khi tăng ga",
+"viec": "= 051-C24",
+"phan": "DH"
+},
+"101:11": {
+"loai": "TINH",
+"de": "Quãng đường của ô tô đi được sau 5 s kể từ khi tăng ga (cùng dữ kiện C10)",
+"viec": "= 051-C25",
+"phan": "DH"
+},
+"101:12": {
+"loai": "TINH",
+"de": "Bạn Linh đi bộ: 8 phút tới vị trí (2) cách (1) 500 m hướng Đông; 5 phút nữa tới (3) cách (2) 300 m phía Bắc; 7 phút tới (4) về phía Tây 500 m; 10 phút về phía Nam 300 m; độ lớn độ dịch chuyển sau 30 phút",
+"viec": "cộng vectơ độ dịch chuyển theo hai trục; tổng = 0",
+"phan": "DH"
+},
+"101:13": {
+"loai": "LT",
+"de": "Từ công thức v13 = v12 + v23 (vectơ): kết luận SAI (luôn có v13 > v12 − v23; ngược chiều; cùng chiều; vuông góc → căn(v12²+v23²))",
+"viec": "công thức cộng vận tốc, các trường hợp đặc biệt",
+"phan": "DH"
+},
+"101:14": {
+"loai": "HT",
+"de": "Trường hợp nào chịu lực cản của không khí (chiếc thuyền chuyển động / con cá bơi / bạn Mai đi bộ trên bãi biển / bàn tay mẹ em rửa rau)",
+"viec": "phân biệt lực cản của không khí/nước",
+"phan": "DLH"
+},
+"101:15": {
+"loai": "TINH",
+"de": "Muốn đẩy tủ cần lực ngang tối thiểu 300 N để thắng ma sát nghỉ; người kéo 35 N và người kia đẩy 260 N: tủ có dịch chuyển không",
+"viec": "so sánh hợp lực (295 N) với lực ma sát nghỉ cực đại",
+"phan": "DLH"
+},
+"101:16": {
+"loai": "LT",
+"de": "Lực ma sát nghỉ xuất hiện khi nào (ngoại lực có xu hướng làm vật chuyển động nhưng chưa đủ thắng ma sát)",
+"viec": "ma sát nghỉ, ngoại lực",
+"phan": "DLH"
+},
+"101:17": {
+"loai": "TINH",
+"de": "Vật 400 g trên mặt bàn nằm ngang, μ = 0,3; vật bắt đầu được kéo đi bằng lực F = 2 N nằm ngang; g = 10; sau 1 s lực F ngừng tác dụng; quãng đường đi tiếp đến lúc dừng",
+"viec": "giai đoạn 1: a1 = (F − μmg)/m, v = a1t; giai đoạn 2: a2 = −μg, s = v²/(2μg)",
+"phan": "DLH"
+},
+"101:18": {
+"loai": "NB",
+"de": "Vật nhỏ khối lượng m, thể tích V; công thức khối lượng riêng ρ (ρ = m/V...)",
+"viec": "khối lượng riêng ρ = m/V",
+"phan": "DLH"
+},
+"101:19": {
+"loai": "TINH",
+"de": "Viên gạch 5 × 10 × 20 cm xếp ở ba vị trí (hình 1 nằm 10 cm × 20 cm, hình 2 hai viên chồng nhau 5 cm cạnh dưới, hình 3 đứng 20 cm); tại vị trí trong hình nào độ lớn áp lực do các viên gạch tác dụng lên mặt đất lớn nhất (hay áp lực như nhau)",
+"viec": "áp lực N = trọng lượng; hình 2 có 2 viên gạch chồng lên nhau → áp lực lớn nhất (đề đặt tại vị trí 2)",
+"phan": "KHAC (áp lực – áp suất chất rắn)"
+},
+"101:20": {
+"loai": "LT",
+"de": "Khẳng định đúng về lực đẩy Archimedes (cùng chiều trọng lực / theo mọi phương / điểm đặt ở vật / độ lớn luôn bằng trọng lượng của vật)",
+"viec": "đặc điểm lực đẩy Archimedes",
+"phan": "DLH"
+},
+"101:21": {
+"loai": "TINH",
+"de": "Xà lan dạng hình hộp dài 4 m, rộng 2 m; ngập sâu trong nước 0,5 m; ρ_nước = 1000, g = 10; trọng lượng xà lan",
+"viec": "vật nổi: P = F_A = ρ g V_chìm = 40000 N",
+"phan": "DLH"
+},
+"101:22": {
+"loai": "LT",
+"de": "Chất điểm chịu hai lực có giá đồng quy: vectơ gia tốc cùng phương, chiều với đâu",
+"viec": "= 095-C2",
+"phan": "DLH"
+},
+"101:23": {
+"loai": "TINH",
+"de": "Lực 12 N phân tích thành F1, F2, góc 150°, F2 lớn nhất; độ lớn F1, F2",
+"viec": "= 095-C7",
+"phan": "DLH"
+},
+"101:24": {
+"loai": "LT",
+"de": "Chất điểm đang chuyển động thẳng đều chịu tác dụng của một lực không đổi: kết luận đúng",
+"viec": "= 095-C16",
+"phan": "DLH"
+},
+"101:25": {
+"loai": "TINH",
+"de": "Vật đứng yên chịu lực không đổi, sau Δt đạt v; lực tăng gấp đôi thì thời gian để đạt v",
+"viec": "= 095-C21",
+"phan": "DLH"
+},
+"101:26": {
+"loai": "TINH",
+"de": "Hai vật nối dây lí tưởng qua ròng rọc; m2 nặng gấp đôi m1 trên mặt bàn nhẵn; α = 45° khi m1 bắt đầu rời bàn; (a1 − 2a2)",
+"viec": "= 095-C25",
+"phan": "DLH"
+},
+"101:27": {
+"loai": "TINH",
+"de": "Cần cẩu nâng vật 500 kg gia tốc 1 m/s² theo phương thẳng đứng; lực căng dây cáp",
+"viec": "= 095-C39",
+"phan": "DLH"
+},
+"101:28": {
+"loai": "LT",
+"de": "Ô tô chuyển động từ Đông sang Tây, lực cản có hướng",
+"viec": "= 095-C41",
+"phan": "DLH"
+},
+"101:29": {
+"loai": "LT",
+"de": "Trường hợp nào KHÔNG vận dụng quy tắc momen lực",
+"viec": "= 095-C58",
+"phan": "DLH"
+},
+"101:30": {
+"loai": "TINH",
+"de": "Tấm gỗ dài 1,5 m, 30 kg, hợp mặt đất góc 60°; trọng tâm cách đầu nâng 120 cm; lực nâng vuông góc tấm gỗ",
+"viec": "= 095-C60",
+"phan": "DLH"
+}
+}
