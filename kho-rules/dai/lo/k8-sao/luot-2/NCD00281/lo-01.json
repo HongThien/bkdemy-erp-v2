@@ -1,0 +1,128 @@
+[
+ {
+  "ma_cau": "T1080000001143",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x(2x-3)-2x^2=12$.",
+  "dap_an": "-4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử bậc hai $2x^2$ triệt tiêu nhau, đẳng thức thu về dạng $\\text{số} \\cdot x=\\text{số}$.\n\n**Bước 1.** Nhân $x$ với từng hạng tử trong ngoặc để bỏ ngoặc ở vế trái.\n\n**Bước 2.** Thu gọn vế trái: hai hạng tử $2x^2$ trái dấu nên triệt tiêu, chỉ còn một hạng tử chứa $x$.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm $x$, rồi thay ngược vào đề để thử.\n\n**Chú ý:** hệ số của $x$ là số âm nên khi chia hai vế cho nó, kết quả cũng đổi dấu.\n\nThử lại: $x=-4$ thì $-4 \\cdot (2 \\cdot (-4)-3)-2 \\cdot 16=44-32=12$.\n\n**Phần 2. Trình bày**\n\n$x(2x-3)-2x^2=12$\n\n$2x^2-3x-2x^2=12$\n\n$-3x=12$\n\n$x=12:(-3)$\n\n$x=-4$\n\nVậy $x=-4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Thăng Long (Tổ Tự nhiên), Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001601",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $2x(3x+5)-x(6x-1)=33$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các hạng tử $6x^2$ trong hai tích đối nhau nên triệt tiêu, chỉ còn một biểu thức bậc nhất.\n\n**Bước 1.** Nhân đơn thức với từng hạng tử trong ngoặc ở cả hai tích.\n\n**Bước 2.** Bỏ ngoặc, chú ý dấu trừ đứng trước tích thứ hai, rồi thu gọn vế trái.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$2x(3x+5)-x(6x-1)=33$\n\n$6x^2+10x-6x^2+x=33$\n\n$11x=33$\n\n$x=3$\n\nVậy $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001619",
+  "loai": "tu_luan",
+  "de": "Cửa hàng A thực hiện chương trình giảm giá cho khách hàng mua sỉ tập vở học sinh loại thùng 100 quyển/thùng như sau: Nếu mua 1 thùng thì giảm $5\\%$ so với giá niêm yết. Nếu mua 2 thùng thì thùng thứ nhất giảm $5\\%$ còn thùng thứ hai được giảm $10\\%$ so với giá niêm yết. Nếu mua 3 thùng trở lên thì ngoài hai thùng đầu được hưởng chương trình giảm giá như trên thì từ thùng thứ ba trở đi mỗi thùng sẽ được giảm $20\\%$ so với giá niêm yết. Biết giá niêm yết của mỗi thùng tập loại 100 quyển/thùng là 450 000 đồng.\na) Anh Tùng mua 5 thùng tập loại 100 quyển/thùng ở cửa hàng A thì sẽ phải trả bao nhiêu tiền?\nb) Cửa hàng B lại có hình thức giảm giá khác cho loại thùng tập nêu trên là: nếu mua từ 3 thùng trở lên thì sẽ giảm $14\\%$ cho mỗi thùng. Nếu anh Tùng mua 5 thùng tập thì nên mua ở cửa hàng nào để số tiền phải trả là ít hơn? Biết giá niêm yết ở hai cửa hàng là bằng nhau.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi thùng được giảm theo thứ tự của nó, nên phải tính riêng tiền của từng nhóm thùng rồi cộng lại, không áp một mức giảm cho cả đơn hàng.\n\n**Bước 1.** Ý a: chia 5 thùng thành ba nhóm theo đề bài: thùng thứ nhất (giảm $5\\%$), thùng thứ hai (giảm $10\\%$) và ba thùng còn lại (mỗi thùng giảm $20\\%$).\n\n**Bước 2.** Với mỗi nhóm, tiền phải trả bằng giá niêm yết nhân với phần trăm còn phải trả (100% trừ đi mức giảm) rồi nhân với số thùng của nhóm đó; cộng ba kết quả lại.\n\n**Bước 3.** Ý b: ở cửa hàng B cả 5 thùng cùng được giảm một mức, nên tiền phải trả bằng số thùng nhân giá niêm yết nhân với $(100\\%-14\\%)$.\n\n**Bước 4.** So sánh hai số tiền vừa tính để kết luận nên mua ở cửa hàng nào.\n\n**Phần 2. Trình bày**\n\na) Tiền thùng thứ nhất: $450\\,000\\cdot(100\\%-5\\%)=450\\,000\\cdot 0{,}95=427\\,500$ (đồng).\n\nTiền thùng thứ hai: $450\\,000\\cdot(100\\%-10\\%)=450\\,000\\cdot 0{,}9=405\\,000$ (đồng).\n\nTiền ba thùng còn lại: $3\\cdot 450\\,000\\cdot(100\\%-20\\%)=3\\cdot 450\\,000\\cdot 0{,}8=1\\,080\\,000$ (đồng).\n\nSố tiền anh Tùng phải trả ở cửa hàng A là:\n\n$427\\,500+405\\,000+1\\,080\\,000=1\\,912\\,500$ (đồng).\n\nb) Số tiền anh Tùng phải trả ở cửa hàng B là:\n\n$5\\cdot 450\\,000\\cdot(100\\%-14\\%)=5\\cdot 450\\,000\\cdot 0{,}86=1\\,935\\,000$ (đồng).\n\nVì $1\\,912\\,500<1\\,935\\,000$ nên anh Tùng nên mua ở cửa hàng A (rẻ hơn $22\\,500$ đồng).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001620",
+  "loai": "tu_luan",
+  "de": "Ngân hàng thường tính lãi suất cho khách hàng theo thể thức lãi kép định kì, tức là nếu đến kì hạn người gửi không rút lãi ra thì tiền lãi được tính vào vốn của kì hạn kế tiếp.\na) Chị Mai gửi 300 triệu vào ngân hàng A với kì hạn 1 năm, lãi suất $5\\%$ một năm. Sau 3 năm chị Mai lĩnh cả gốc lẫn lãi bao nhiêu tiền?\nb) Ông Hùng gửi 200 triệu vào ngân hàng B, kì hạn 1 năm. Sau hai năm ông Hùng lĩnh cả gốc lẫn lãi được $221{,}3408$ triệu đồng. Tính lãi suất của ngân hàng B.\nc) Cùng thời điểm ông Hùng gửi tiền, anh Quyết cũng gửi một số tiền vào ngân hàng B, kì hạn 1 năm. Sau 3 năm anh Quyết lĩnh cả gốc lẫn lãi được $407{,}4884128$ triệu đồng. Hỏi ban đầu anh Quyết mang gửi bao nhiêu tiền? (Giả sử lãi suất ngân hàng không đổi trong suốt quá trình gửi)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lãi kép nghĩa là mỗi năm tiền lãi nhập vào vốn, nên sau mỗi năm số tiền được nhân thêm cùng một hệ số $(1+r)$.\n\n**Bước 1.** Lập quy luật: sau 1 năm có $A(1+r)$, sau 2 năm có $A(1+r)^2$, sau 3 năm có $A(1+r)^3$, trong đó $A$ là vốn ban đầu và $r$ là lãi suất mỗi năm.\n\n**Bước 2.** Ý a: thay $A$, $r$ đã biết vào công thức với số mũ bằng số năm gửi để tính tiền cả gốc lẫn lãi.\n\n**Bước 3.** Ý b: thay vốn, số tiền nhận được vào công thức rồi tính $(1+r)^2$; số này là bình phương của một số thập phân quen thuộc nên lấy căn bậc hai để tìm $1+r$.\n\n**Bước 4.** Ý c: dùng lãi suất vừa tìm ở ý b (cùng ngân hàng B), tính $(1+r)^3$ rồi chia số tiền nhận được cho hệ số đó để tìm vốn ban đầu.\n\n**Phần 2. Trình bày**\n\na) Sau 3 năm chị Mai lĩnh cả gốc lẫn lãi là:\n\n$300\\cdot(1+5\\%)^3=300\\cdot 1{,}05^3=347{,}2875$ (triệu đồng).\n\nb) Gọi lãi suất của ngân hàng B là $r$ một năm ($r>0$). Sau 2 năm ông Hùng lĩnh:\n\n$200\\cdot(1+r)^2=221{,}3408$\n\n$(1+r)^2=221{,}3408:200=1{,}106704$\n\nVì $1{,}052^2=1{,}106704$ và $1+r>0$ nên $1+r=1{,}052$.\n\n$r=0{,}052=5{,}2\\%$.\n\nVậy lãi suất của ngân hàng B là $5{,}2\\%$ một năm.\n\nc) Gọi số tiền anh Quyết gửi ban đầu là $A$ (triệu đồng). Sau 3 năm anh Quyết lĩnh:\n\n$A\\cdot 1{,}052^3=407{,}4884128$\n\nMà $1{,}052^3=1{,}164252608$ nên\n\n$A=407{,}4884128:1{,}164252608=350$.\n\nVậy ban đầu anh Quyết mang gửi $350$ triệu đồng.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001621",
+  "loai": "tu_luan",
+  "de": "Ngân hàng thường tính lãi suất cho khách hàng theo thể thức lãi kép định kì, tức là nếu đến kì hạn người gửi không rút lãi ra thì tiền lãi được tính vào vốn của kì hạn kế tiếp.\na) Bà Ngọc gửi 250 triệu vào ngân hàng, kì hạn 3 tháng với lãi suất $4{,}6\\%$/năm. Hỏi sau 2 năm bà Ngọc lĩnh cả gốc lẫn lãi được bao nhiêu tiền?\nb) Anh Minh lên kế hoạch đầu tư 700 triệu đồng để kinh doanh. Biết rằng lãi suất ngân hàng niêm yết vào ngày 1/1/2025 là $4{,}8\\%$ cho kì hạn 1 năm. Nếu anh Minh chọn gửi tiết kiệm kì hạn 1 năm thì ngày 1/1/2025 anh Minh phải gửi tối thiểu bao nhiêu tiền để ngày 1/1/2027 anh có đủ số tiền cần có để đầu tư kinh doanh? (Kết quả làm tròn đến triệu đồng)\nc) Ông Bảo gửi 500 triệu vào ngân hàng với kì hạn 1 năm. Sau 2 năm ông Bảo rút tiết kiệm được $563{,}922$ triệu đồng bao gồm cả tiền gốc và tiền lãi trong hai năm. Hỏi lãi suất của ngân hàng là bao nhiêu $\\%$ mỗi năm biết rằng lãi suất không thay đổi trong suốt quá trình ông Bảo gửi tiền.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lãi kép tính theo từng kì hạn; số kì bằng thời gian gửi chia cho độ dài một kì, và lãi suất mỗi kì phải đổi từ lãi suất năm.\n\n**Bước 1.** Ý a: kì hạn 3 tháng nên một năm có 4 kì, lãi suất mỗi kì bằng lãi suất năm chia cho 4, và 2 năm gồm 8 kì; áp dụng công thức lãi kép với 8 kì.\n\n**Bước 2.** Ý b: ngược lại với ý a, số tiền cần có sau 2 năm bằng vốn gửi nhân $(1+r)^2$, nên vốn gửi là số tiền cần có chia cho $(1+r)^2$.\n\n**Bước 3.** Với yêu cầu \"tối thiểu\" và làm tròn đến triệu, phải kiểm tra số tiền làm tròn có còn đủ số tiền cần có hay không.\n\n**Bước 4.** Ý c: lập tỉ số số tiền nhận được trên vốn để có $(1+r)^2$, nhận ra đó là bình phương của một số thập phân rồi lấy căn bậc hai để tìm $r$.\n\n**Phần 2. Trình bày**\n\na) Kì hạn 3 tháng nên mỗi kì có lãi suất $4{,}6\\%:4=1{,}15\\%$. Hai năm có $2\\cdot 4=8$ kì.\n\nSố tiền bà Ngọc lĩnh sau 2 năm là:\n\n$250\\cdot(1+1{,}15\\%)^8=250\\cdot 1{,}0115^8\\approx 273{,}947$ (triệu đồng).\n\nb) Gọi số tiền anh Minh gửi ngày 1/1/2025 là $A$ (triệu đồng). Đến ngày 1/1/2027 là sau 2 năm, số tiền nhận được là $A\\cdot(1+4{,}8\\%)^2=A\\cdot 1{,}048^2$.\n\nĐể có đủ 700 triệu thì $A\\cdot 1{,}048^2\\ge 700$, hay $A\\ge 700:1{,}048^2\\approx 637{,}35$.\n\nGửi $637$ triệu thì sau 2 năm nhận $637\\cdot 1{,}048^2\\approx 699{,}62<700$ (không đủ).\n\nGửi $638$ triệu thì sau 2 năm nhận $638\\cdot 1{,}048^2\\approx 700{,}72>700$ (đủ).\n\nVậy anh Minh phải gửi tối thiểu $638$ triệu đồng.\n\nc) Gọi lãi suất là $r$ một năm. Sau 2 năm ông Bảo rút được:\n\n$500\\cdot(1+r)^2=563{,}922$\n\n$(1+r)^2=563{,}922:500=1{,}127844$\n\nVì $1{,}062^2=1{,}127844$ và $1+r>0$ nên $1+r=1{,}062$, suy ra $r=0{,}062=6{,}2\\%$.\n\nVậy lãi suất của ngân hàng là $6{,}2\\%$ mỗi năm.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001622",
+  "loai": "tu_luan",
+  "de": "Bà Mai có 2 tỉ đồng tiền mặt.\na) Bà Mai muốn mang số tiền đó đi gửi tiết kiệm trong 3 năm, kì hạn gửi 1 năm với lãi suất $5{,}8\\%$ mỗi năm. Tính số tiền cả gốc lẫn lãi bà Mai được nhận sau 3 năm (giả thiết lãi suất của ngân hàng trong 3 năm không đổi và ngân hàng tính lãi theo thể thức lãi kép theo kì).\nb) Con trai của bà Mai khuyên bà nên vay ngân hàng 1,5 tỉ đồng bù vào số tiền hiện có để mua một căn hộ chung cư trị giá 3,5 tỉ đồng. Hiện lãi suất cho vay của ngân hàng đang là $10{,}5\\%$ một năm và tiền lãi vay mỗi năm được gộp vào tiền gốc để tính lãi cho năm tiếp theo. Sau 3 năm tính từ lúc kí hợp đồng vay tiền bà Mai phải trả cả gốc lẫn lãi bao nhiêu tiền?\nc) Sau ba năm giá trị căn hộ chung cư của bà Mai tăng $18\\%$ và trong 3 năm đó bà Mai đã cho thuê căn hộ trong thời gian 34 tháng với giá thuê 12 triệu đồng mỗi tháng. Tính xem trong hai phương án mang tiền đi gửi tiết kiệm và vay tiền để mua chung cư thì phương án nào bà Mai có lợi hơn và lợi hơn bao nhiêu tiền?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả tiền gửi lẫn tiền vay đều tính lãi kép theo năm nên dùng cùng một công thức; ý c so sánh số tiền bà Mai thực sự có sau 3 năm ở hai phương án.\n\n**Bước 1.** Ý a và ý b: nhân vốn với $(1+r)^3$, trong đó $r$ là lãi suất gửi ở ý a và là lãi suất vay ở ý b.\n\n**Bước 2.** Ý c, phương án gửi tiết kiệm: tài sản sau 3 năm chính là số tiền gốc lẫn lãi đã tính ở ý a.\n\n**Bước 3.** Ý c, phương án vay mua chung cư: tài sản sau 3 năm là giá căn hộ sau khi tăng giá, cộng tiền cho thuê 34 tháng, rồi trừ đi số tiền gốc lẫn lãi phải trả ngân hàng ở ý b.\n\n**Bước 4.** Lấy hiệu hai tài sản để biết phương án nào lợi hơn và lợi hơn bao nhiêu.\n\n**Phần 2. Trình bày**\n\na) Số tiền bà Mai nhận sau 3 năm là:\n\n$2000\\cdot(1+5{,}8\\%)^3=2000\\cdot 1{,}058^3=2368{,}574224$ (triệu đồng).\n\nb) Số tiền bà Mai phải trả sau 3 năm là:\n\n$1500\\cdot(1+10{,}5\\%)^3=1500\\cdot 1{,}105^3=2023{,}8489375$ (triệu đồng).\n\nc) Phương án gửi tiết kiệm: sau 3 năm bà Mai có $2368{,}574224$ triệu đồng.\n\nPhương án vay mua chung cư:\n\nGiá căn hộ sau 3 năm là $3500\\cdot(100\\%+18\\%)=3500\\cdot 1{,}18=4130$ (triệu đồng).\n\nTiền cho thuê trong 34 tháng là $34\\cdot 12=408$ (triệu đồng).\n\nTài sản bà Mai có sau khi trả nợ ngân hàng là:\n\n$4130+408-2023{,}8489375=2514{,}1510625$ (triệu đồng).\n\nTa có $2514{,}1510625>2368{,}574224$ nên phương án vay tiền mua chung cư có lợi hơn.\n\nSố tiền lợi hơn là $2514{,}1510625-2368{,}574224=145{,}5768385\\approx 145{,}58$ (triệu đồng).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001623",
+  "loai": "tu_luan",
+  "de": "Anh An vừa tốt nghiệp trường đại học kinh tế. Khi đến phỏng vấn tại một công ty nước ngoài danh tiếng, người quản lý nhân sự sau khi hỏi những câu hỏi liên quan đến công việc, anh An đều vượt qua xuất sắc. Cuối cùng người quản lý đưa ra bản hợp đồng với thời hạn 5 năm với 2 phương án nhận lương như sau:\nPhương án 1: Nhân viên sẽ nhận 36 000 USD cho năm làm việc đầu tiên và kể từ năm thứ hai, mức lương sẽ được tăng thêm 3 000 USD mỗi năm.\nPhương án 2: Nhân viên sẽ nhận 7 000 USD cho quý đầu tiên và kể từ quý làm việc thứ hai mức lương sẽ tăng thêm 500 USD (1 quý = 3 tháng).\nAnh An nên chọn phương án nào thì có lợi hơn?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** so sánh tổng tiền lương nhận được trong cả 5 năm ở hai phương án, trong đó mỗi lần tăng lương đều cộng thêm một số tiền cố định.\n\n**Bước 1.** Phương án 1: liệt kê lương từng năm trong 5 năm (năm đầu rồi cộng thêm mức tăng mỗi năm), sau đó cộng 5 số lại.\n\n**Bước 2.** Phương án 2: đổi 5 năm ra số quý, rồi viết lương quý đầu và lương quý cuối (quý đầu cộng thêm mức tăng nhân với số lần tăng).\n\n**Bước 3.** Cộng 20 số hạng của phương án 2 bằng cách ghép cặp đầu với cuối, vì mỗi cặp như vậy có cùng một tổng.\n\n**Bước 4.** So sánh hai tổng để chọn phương án có lợi hơn.\n\n**Phần 2. Trình bày**\n\nPhương án 1: lương các năm lần lượt là $36\\,000$; $39\\,000$; $42\\,000$; $45\\,000$; $48\\,000$ (USD).\n\nTổng lương 5 năm theo phương án 1 là:\n\n$36\\,000+39\\,000+42\\,000+45\\,000+48\\,000=210\\,000$ (USD).\n\nPhương án 2: 5 năm có $5\\cdot 4=20$ quý. Lương quý đầu là $7\\,000$ USD và mỗi quý tăng thêm $500$ USD nên lương quý thứ 20 là:\n\n$7\\,000+19\\cdot 500=16\\,500$ (USD).\n\nGhép 20 quý thành 10 cặp (quý 1 với quý 20, quý 2 với quý 19, ...), mỗi cặp có tổng lương là:\n\n$7\\,000+16\\,500=23\\,500$ (USD).\n\nTổng lương 5 năm theo phương án 2 là:\n\n$10\\cdot 23\\,500=235\\,000$ (USD).\n\nVì $235\\,000>210\\,000$ nên anh An nên chọn phương án 2 (lợi hơn $25\\,000$ USD).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nghĩa Tân, quận Cầu Giấy (Hà Nội)"
+ },
+ {
+  "ma_cau": "T1080000001847",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x(x+1)-x^2-2x=5$",
+  "dap_an": "-5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các hạng tử $x^2$ đối nhau nên triệt tiêu, chỉ còn một biểu thức bậc nhất theo $x$.\n\n**Bước 1.** Nhân $x$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n\n**Bước 2.** Thu gọn vế trái, chú ý các hạng tử $x^2$ mất đi.\n\n**Bước 3.** Chuyển vế và đổi dấu hai vế để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x(x+1)-x^2-2x=5$\n\n$x^2+x-x^2-2x=5$\n\n$-x=5$\n\n$x=-5$\n\nVậy $x=-5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001918",
+  "loai": "trac_nghiem",
+  "de": "Điểm $M$ nằm trên mặt phẳng tọa độ $Oxy$ (hình 1) có tọa độ là:",
+  "lua_chon": [
+   "$(2;-1)$",
+   "$(-1;2)$",
+   "$(1;-2)$",
+   "$(-2;0)$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tọa độ của một điểm viết theo thứ tự (hoành độ; tung độ), đọc bằng cách chiếu điểm xuống hai trục.\n\n**Bước 1.** Từ điểm $M$ nhìn đường nét đứt thẳng đứng, đường này vuông góc với trục $Ox$ và chỉ ra hoành độ của $M$.\n\n**Bước 2.** Từ điểm $M$ nhìn đường nét đứt nằm ngang, đường này vuông góc với trục $Oy$ và chỉ ra tung độ của $M$.\n\n**Bước 3.** Viết hai số vừa đọc thành cặp (hoành độ; tung độ) rồi đối chiếu với bốn phương án.\n\n**Phần 2. Trình bày**\n\nĐường nét đứt thẳng đứng từ $M$ cắt trục $Ox$ tại điểm có hoành độ $1$.\n\nĐường nét đứt nằm ngang từ $M$ cắt trục $Oy$ tại điểm có tung độ $-2$.\n\nVậy $M(1;-2)$.\n\nChọn C.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001920",
+  "loai": "trac_nghiem",
+  "de": "Trong các hàm số sau, hàm số bậc nhất là:",
+  "lua_chon": [
+   "$y=x+4$",
+   "$y=0x-7$",
+   "$y=-2x^2+3$",
+   "$y=\\dfrac{2}{x}+1$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hàm số bậc nhất có dạng $y=ax+b$ với $a\\neq0$.\n\n**Bước 1.** Nhớ dạng tổng quát của hàm số bậc nhất và điều kiện của hệ số $a$.\n\n**Bước 2.** Xét từng phương án: biến $x$ phải có số mũ $1$, không nằm ở mẫu, và hệ số của $x$ khác $0$.\n\n**Bước 3.** Loại các phương án vi phạm điều kiện rồi chọn phương án còn lại.\n\n**Phần 2. Trình bày**\n\n$y=x+4$ có dạng $y=ax+b$ với $a=1\\neq0$ nên là hàm số bậc nhất.\n\n$y=0x-7$ có $a=0$ nên không phải hàm số bậc nhất.\n\n$y=-2x^2+3$ có $x^2$ nên không phải hàm số bậc nhất.\n\n$y=\\dfrac{2}{x}+1$ có $x$ ở mẫu nên không phải hàm số bậc nhất.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001928",
+  "loai": "tu_luan",
+  "de": "Cốm được xem là đặc sản của Hà Nội, cốm được làm vào mùa thu, đây là thời điểm hạt lúa uống đủ dưỡng chất và căng mẩy, đủ độ để cho ra những hạt cốm non, thơm ngon và bổ dưỡng. Mỗi kg cốm có giá $220000$ đồng.\na) Viết công thức biểu thị số tiền $y$ (đồng) mà người mua phải trả khi mua $x$ kg cốm. Hỏi $y$ có phải là hàm số của $x$ không? Vì sao?\nb) Hãy tính số tiền mà người mua phải trả khi mua $1{,}2$ kg cốm.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền bằng giá một kg nhân với số kg, và $y$ là hàm số của $x$ khi mỗi giá trị của $x$ cho đúng một giá trị của $y$.\n\n**Bước 1.** Ý a: lập công thức số tiền bằng đơn giá nhân với khối lượng cốm mua.\n\n**Bước 2.** Ý a: kiểm tra định nghĩa hàm số, mỗi giá trị của $x$ có xác định đúng một giá trị của $y$ hay không.\n\n**Bước 3.** Ý b: thay khối lượng cốm đã cho vào công thức vừa lập rồi tính số tiền.\n\n**Phần 2. Trình bày**\n\na) Số tiền phải trả khi mua $x$ kg cốm là:\n\n$y=220000x$ (đồng)\n\nVới mỗi giá trị của $x$ ta xác định được đúng một giá trị của $y$\n\nnên $y$ là hàm số của $x$.\n\nb) Khi $x=1{,}2$ thì:\n\n$y=220000\\cdot1{,}2=264000$ (đồng)\n\nVậy mua $1{,}2$ kg cốm phải trả $264000$ đồng.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002189",
+  "loai": "tu_luan",
+  "de": "Cho hàm số: $y=x-3$ có đồ thị là đường thẳng $(d)$.\na) Tính giá trị của hàm số khi $x=0$; $x=-3$; $x=-\\dfrac{1}{3}$.\nb) Tính giá trị của biến số $x$ khi $y=0$; $y=-7^3$.\nc) Điểm $M(1;-2)$; $N(-1;-6)$ điểm nào thuộc đồ thị hàm số trên?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay giá trị đã cho vào công thức $y=x-3$; điểm thuộc đồ thị khi toạ độ của nó nghiệm đúng công thức của hàm số.\n\n**Bước 1.** Ý a: thay từng giá trị của $x$ vào công thức rồi tính $y$, chú ý số âm và phân số.\n\n**Bước 2.** Ý b: thay giá trị của $y$ vào công thức rồi tìm $x$ bằng quy tắc chuyển vế; tính $7^3$ trước khi thay.\n\n**Bước 3.** Ý c: thay hoành độ của mỗi điểm vào hàm số rồi so sánh với tung độ của điểm đó.\n\n**Chú ý:** $-7^3$ là số đối của $7^3$, tức là $-343$.\n\n**Phần 2. Trình bày**\n\na) Với $x=0$ thì $y=0-3=-3$.\n\nVới $x=-3$ thì $y=-3-3=-6$.\n\nVới $x=-\\dfrac{1}{3}$ thì $y=-\\dfrac{1}{3}-3=-\\dfrac{10}{3}$.\n\nb) Với $y=0$ thì $x-3=0$ nên $x=3$.\n\nVới $y=-7^3=-343$ thì $x-3=-343$ nên $x=-343+3=-340$.\n\nc) Với $x=1$ thì $y=1-3=-2$, trùng với tung độ của $M$ nên $M(1;-2)$ thuộc đồ thị.\n\nVới $x=-1$ thì $y=-1-3=-4\\ne -6$ nên $N(-1;-6)$ không thuộc đồ thị.\n\nVậy điểm $M$ thuộc đồ thị hàm số, điểm $N$ không thuộc đồ thị hàm số.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002190",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $f(x)=2x^2-4$. Tính $f(-1)$, $f(0)$, $f(1)$, $f\\left(\\dfrac{1}{3}\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $f(a)$ là giá trị của hàm số tại $x=a$, tính bằng cách thay $x$ trong công thức bằng $a$.\n\n**Bước 1.** Thay lần lượt từng giá trị $-1$, $0$, $1$ vào công thức, nhớ bình phương trước khi nhân với $2$.\n\n**Bước 2.** Với giá trị phân số, bình phương cả tử và mẫu rồi mới nhân với $2$ và trừ $4$.\n\n**Bước 3.** Ghi kết quả của từng giá trị và soát lại dấu của mỗi kết quả vừa tính.\n\n**Chú ý:** $(-1)^2=1$ chứ không phải $-1$, vì luỹ thừa bậc chẵn của số âm là số dương.\n\n**Phần 2. Trình bày**\n\n$f(-1)=2 \\cdot (-1)^2-4=2-4=-2$.\n\n$f(0)=2 \\cdot 0^2-4=-4$.\n\n$f(1)=2 \\cdot 1^2-4=2-4=-2$.\n\n$f\\left(\\dfrac{1}{3}\\right)=2 \\cdot \\left(\\dfrac{1}{3}\\right)^2-4=\\dfrac{2}{9}-4=-\\dfrac{34}{9}$.\n\nVậy $f(-1)=-2$, $f(0)=-4$, $f(1)=-2$, $f\\left(\\dfrac{1}{3}\\right)=-\\dfrac{34}{9}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002381",
+  "loai": "tra_loi_ngan",
+  "de": "Khu vườn nhà bác Xuân có dạng hình vuông. Bác Xuân muốn dành một mảnh đất hình chữ nhật ở góc khu vườn để trồng rau. Biết diện tích của mảnh đất không trồng rau bằng $475\\,m^2$. Tính độ dài cạnh $x$ (m) của khu vườn đó.",
+  "dap_an": "25",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích phần không trồng rau bằng diện tích cả vườn trừ diện tích mảnh trồng rau; mảnh trồng rau có hai cạnh viết được theo $x$.\n\n**Bước 1.** Đọc hình để tìm hai cạnh của mảnh rau: mỗi cạnh bằng $x$ trừ đi đoạn nằm ngoài mảnh rau trên cạnh đó.\n\n**Bước 2.** Lập đẳng thức: diện tích vườn trừ diện tích mảnh rau bằng $475$.\n\n**Bước 3.** Khai triển, các hạng tử $x^2$ triệt tiêu, còn lại biểu thức bậc nhất của $x$.\n\n**Bước 4.** Giải ra $x$ và đối chiếu điều kiện $x$ phải lớn hơn $15$.\n\n**Phần 2. Trình bày**\n\nKhu vườn hình vuông cạnh $x$ (m), điều kiện $x>15$, nên diện tích là $x^2$ ($m^2$).\n\nMảnh đất trồng rau là hình chữ nhật có hai cạnh là $x-15$ (m) và $x-10$ (m), diện tích là $(x-15)(x-10)$ ($m^2$).\n\nDiện tích mảnh đất không trồng rau là $475\\,m^2$ nên:\n\n$x^2-(x-15)(x-10)=475$\n\n$x^2-(x^2-25x+150)=475$\n\n$x^2-x^2+25x-150=475$\n\n$25x=625$\n\n$x=25$\n\nGiá trị $x=25$ thoả mãn $x>15$.\n\nVậy cạnh khu vườn là $25$ m.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000244",
+  "loai": "tu_luan",
+  "de": "Khu vườn của nhà bác Trường có dạng hình vuông. Bác Trường muốn dành một mảnh đất có dạng hình chữ nhật ở góc khu vườn để trồng rau (như hình bên). Biết diện tích mảnh đất không trồng rau bằng $475$ ($m^2$).\na) Viết biểu thức biểu thị chiều dài, chiều rộng và diện tích mảnh đất trồng rau.\nb) Tính kích thước $x$ của khu vườn hình vuông.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích phần **không** trồng rau bằng diện tích cả khu vườn trừ diện tích mảnh trồng rau; khi trừ, hạng tử $x^2$ triệt tiêu nên chỉ còn một biểu thức bậc nhất theo $x$.\n\n**Bước 1.** Ý a: đọc hình, chiều dài và chiều rộng mảnh đất trồng rau bằng cạnh $x$ của vườn trừ đi phần $10$ m ở phía trên và phần $15$ m ở phía trái.\n\n**Bước 2.** Ý a: so sánh hai biểu thức vừa có để biết cạnh nào dài hơn (chiều dài), rồi nhân chiều dài với chiều rộng, thực hiện nhân đa thức với đa thức.\n\n**Bước 3.** Ý b: viết diện tích phần không trồng rau bằng diện tích khu vườn trừ diện tích mảnh trồng rau, bỏ ngoặc và thu gọn.\n\n**Bước 4.** Ý b: cho biểu thức vừa thu gọn bằng $475$ theo đề, rồi chuyển vế và chia để tìm $x$.\n\n**Chú ý:** khi lấy diện tích khu vườn trừ diện tích mảnh trồng rau, trước ngoặc là dấu trừ nên khi bỏ ngoặc phải đổi dấu mọi hạng tử bên trong; chiều dài là cạnh lớn hơn trong hai cạnh.\n\n**Phần 2. Trình bày**\n\na) Chiều dài mảnh đất trồng rau là $x-10$ (m).\n\nChiều rộng mảnh đất trồng rau là $x-15$ (m).\n\nDiện tích mảnh đất trồng rau là:\n\n$(x-10)(x-15)=x^2-15x-10x+150=x^2-25x+150$ ($m^2$)\n\nb) Diện tích khu vườn hình vuông là $x^2$ ($m^2$).\n\nDiện tích phần không trồng rau là:\n\n$x^2-(x^2-25x+150)=x^2-x^2+25x-150=25x-150$ ($m^2$)\n\nTheo đề, diện tích phần không trồng rau bằng $475$ ($m^2$) nên:\n\n$25x-150=475$\n\n$25x=475+150=625$\n\n$x=625:25=25$\n\nVậy khu vườn hình vuông có cạnh $x=25$ (m).",
+  "co_hinh": true
+ }
+]

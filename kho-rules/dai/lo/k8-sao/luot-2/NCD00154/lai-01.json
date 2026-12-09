@@ -1,0 +1,8 @@
+[
+ {
+  "ma_cau": "T108000000021",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $M=(x-a)(x-b)+(x-b)(x-c)+(x-c)(x-a)+x^2$.\nTính $M$ theo $a$, $b$, $c$ biết rằng $x=\\dfrac{1}{2}a+\\dfrac{1}{2}b+\\dfrac{1}{2}c$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** không thay $x$ trực tiếp (rất rối); khai triển $M$ theo $x$, rồi dùng quan hệ $2x=a+b+c$ để đổi hạng tử $4x^2$ thành các hạng tử chứa $ax$, $bx$, $cx$ — chúng triệt tiêu với các hạng tử chứa $x$ còn lại.\n\n**Bước 1.** Từ giá trị của $x$ suy ra $2x=a+b+c$ bằng cách nhân hai vế với $2$.\n\n**Bước 2.** Nhân đa thức với đa thức ở ba tích, mỗi tích có bốn hạng tử, rồi cộng thêm $x^2$ và gom các hạng tử đồng dạng.\n\n**Bước 3.** Quan sát kết quả: có hạng tử $4x^2$ và ba hạng tử $-2ax$, $-2bx$, $-2cx$. Viết $4x^2=2x \\cdot 2x$, thay một thừa số $2x$ bằng $a+b+c$ rồi nhân đơn thức $2x$ với đa thức $a+b+c$.\n\n**Bước 4.** Thay kết quả vừa có vào $M$ rồi thu gọn: các hạng tử chứa $x$ triệt tiêu từng đôi, phần còn lại chỉ phụ thuộc $a$, $b$, $c$.\n\n**Chú ý:** khi nhân $(x-a)(x-b)$ phải đủ bốn hạng tử và giữ đúng dấu trừ của $-bx$, $-ax$. Đề này chưa kiểm tra tới đặt nhân tử chung nên ta không gom $-2ax-2bx-2cx$ lại, mà đổi $4x^2$ bằng phép nhân đơn thức với đa thức.\n\n**Phần 2. Trình bày**\n\nVì $x=\\dfrac{1}{2}a+\\dfrac{1}{2}b+\\dfrac{1}{2}c$ nên $2x=a+b+c$.\n\n$M=(x-a)(x-b)+(x-b)(x-c)+(x-c)(x-a)+x^2$\n\n$=(x^2-bx-ax+ab)+(x^2-cx-bx+bc)+(x^2-ax-cx+ca)+x^2$\n\n$=4x^2-2ax-2bx-2cx+ab+bc+ca$\n\nVì $2x=a+b+c$ nên:\n\n$4x^2=2x \\cdot 2x=2x(a+b+c)=2ax+2bx+2cx$\n\nDo đó:\n\n$M=2ax+2bx+2cx-2ax-2bx-2cx+ab+bc+ca$\n\n$=ab+bc+ca$\n\nVậy $M=ab+bc+ca$."
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {"ma_cau": "T1080000001143", "dang_bai_id": "NDB03857", "chac": "cao", "ly_do": "Đơn thức nhân ngoặc, x² triệt tiêu ra bậc nhất."},
+ {"ma_cau": "T1080000001601", "dang_bai_id": "NDB03857", "chac": "cao", "ly_do": "Đơn thức nhân ngoặc hai tích, x² triệt tiêu ra bậc nhất."},
+ {"ma_cau": "T1080000001619", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: Giảm giá / phần trăm tính trực tiếp"},
+ {"ma_cau": "T1080000001620", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: Toán lãi kép (tính trực tiếp)"},
+ {"ma_cau": "T1080000001621", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: Toán lãi kép (tính trực tiếp)"},
+ {"ma_cau": "T1080000001622", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: Toán lãi kép (tính trực tiếp)"},
+ {"ma_cau": "T1080000001623", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: So sánh tổng thu nhập hai phương án tăng đều"},
+ {"ma_cau": "T1080000001847", "dang_bai_id": "NDB03857", "chac": "cao", "ly_do": "Đơn thức nhân ngoặc, x² triệt tiêu ra bậc nhất."},
+ {"ma_cau": "T1080000001918", "dang_bai_id": "NDB03874", "chac": "vua", "ly_do": "(e) Đọc toạ độ trên hình, đề không tả hình."},
+ {"ma_cau": "T1080000001920", "dang_bai_id": "NDB03875", "chac": "cao", "ly_do": "Chọn hàm số y=ax+b với a khác 0."},
+ {"ma_cau": "T1080000001928", "dang_bai_id": "NDB03888", "chac": "cao", "ly_do": "Lập công thức thực tế rồi tính y tại x (C#3)."},
+ {"ma_cau": "T1080000002189", "dang_bai_id": "NDB03873", "chac": "vua", "ly_do": "(f) Ý a, b tính giá trị hàm số; ý c thuộc dạng khác.", "dang_bai_id_2": "NDB03876", "ly_do_2": "Ý c hỏi điểm có thuộc đồ thị không."},
+ {"ma_cau": "T1080000002190", "dang_bai_id": "NDB03873", "chac": "cao", "ly_do": "Cho f(x), tính f(a) bằng cách thay x."},
+ {"ma_cau": "T1080000002381", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00153 (lập biểu thức thực tế, tích hai ngoặc chứa x)"},
+ {"ma_cau": "T108000000244", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00153 (viết biểu thức diện tích, nhân hai đa thức)"}
+]

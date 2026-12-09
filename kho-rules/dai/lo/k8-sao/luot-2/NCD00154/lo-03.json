@@ -1,0 +1,275 @@
+[
+ {
+  "ma_cau": "T1080000002338",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(2x-1)^2-(4x^2-1)=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển bình phương của hiệu, các hạng tử $4x^2$ triệt tiêu và chỉ còn biểu thức bậc nhất.\n\n**Bước 1.** Khai triển $(2x-1)^2$ theo hằng đẳng thức.\n\n**Bước 2.** Bỏ ngoặc ở $-(4x^2-1)$ bằng cách đổi dấu từng hạng tử.\n\n**Bước 3.** Gộp rồi tìm $x$ bằng quy tắc chuyển vế.\n\n**Phần 2. Trình bày**\n\n$(2x-1)^2-(4x^2-1)=0$\n\n$4x^2-4x+1-4x^2+1=0$\n\n$-4x+2=0$\n\n$4x=2$\n\nVậy $x=\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002341",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $3x(1-x)-(x-2)^2=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển rồi hoàn thành bình phương để thấy biểu thức luôn khác $0$.\n\n**Bước 1.** Khai triển $3x(1-x)$ và $(x-2)^2$ rồi bỏ ngoặc đúng dấu.\n\n**Bước 2.** Gộp các hạng tử và đổi dấu để hệ số của $x^2$ dương.\n\n**Bước 3.** Viết biểu thức thành một bình phương cộng một số dương để kết luận về nghiệm.\n\n**Phần 2. Trình bày**\n\n$3x(1-x)-(x-2)^2=0$\n\n$3x-3x^2-x^2+4x-4=0$\n\n$-4x^2+7x-4=0$\n\n$4x^2-7x+4=0$\n\n$4x^2-7x+4=4\\left(x^2-2 \\cdot x \\cdot \\dfrac{7}{8}+\\dfrac{49}{64}\\right)+4-\\dfrac{49}{16}=4\\left(x-\\dfrac{7}{8}\\right)^2+\\dfrac{15}{16}$\n\nVì $4\\left(x-\\dfrac{7}{8}\\right)^2 \\ge 0$ nên $4\\left(x-\\dfrac{7}{8}\\right)^2+\\dfrac{15}{16} \\ge \\dfrac{15}{16}>0$.\n\nVậy không có giá trị nào của $x$ thoả mãn.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002347",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a$, $b$ là các số thực thỏa mãn $a^3-3a^2+6a=5$ và $b^3-6b^2+15b=13$.\nTính giá trị của biểu thức $M=a^2+b^2+2ab+14a+14b+49$.",
+  "dap_an": "100",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $M=(a+b+7)^2$, nên chỉ cần tìm $a+b$; đặt $u=a-1$, $v=b-2$ để hai điều kiện thành $u^3+3u=1$ và $v^3+3v=-1$.\n\n**Bước 1.** Gom các hạng tử của $M$ thành bình phương của $(a+b+7)$ để chỉ phụ thuộc vào $a+b$.\n\n**Bước 2.** Biến đổi điều kiện thứ nhất thành dạng $(a-1)^3+3(a-1)=1$ và điều kiện thứ hai thành $(b-2)^3+3(b-2)=-1$.\n\n**Bước 3.** Cộng hai điều kiện, phân tích thành tích có thừa số $u+v$ và chỉ ra thừa số còn lại luôn dương.\n\n**Bước 4.** Suy ra $a+b$ rồi thay vào $M$.\n\n**Phần 2. Trình bày**\n\n$M=a^2+b^2+2ab+14a+14b+49=(a+b)^2+14(a+b)+49=(a+b+7)^2$\n\nTừ $a^3-3a^2+6a=5$ ta có $(a-1)^3+3(a-1)=a^3-3a^2+3a-1+3a-3=a^3-3a^2+6a-4=1$.\n\nTừ $b^3-6b^2+15b=13$ ta có $(b-2)^3+3(b-2)=b^3-6b^2+12b-8+3b-6=b^3-6b^2+15b-14=-1$.\n\nĐặt $u=a-1$, $v=b-2$ thì $u^3+3u=1$ và $v^3+3v=-1$.\n\nCộng hai đẳng thức: $u^3+v^3+3(u+v)=0$\n\n$(u+v)(u^2-uv+v^2)+3(u+v)=0$\n\n$(u+v)(u^2-uv+v^2+3)=0$\n\nVì $u^2-uv+v^2+3=\\left(u-\\dfrac{v}{2}\\right)^2+\\dfrac{3v^2}{4}+3>0$ nên $u+v=0$.\n\nSuy ra $a-1+b-2=0$, tức $a+b=3$.\n\nVậy $M=(3+7)^2=100$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002348",
+  "loai": "tu_luan",
+  "de": "Với các số thực không âm $a$, $b$ thỏa mãn $a+b=2$, tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $P=(a+1)(2b+1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay $b=2-a$ để $P$ chỉ còn một biến $a$ với $0 \\le a \\le 2$, rồi dùng hoàn thành bình phương cho giá trị lớn nhất và phân tích thành tích cho giá trị nhỏ nhất.\n\n**Bước 1.** Từ $a+b=2$ và $a,b \\ge 0$, suy ra $b=2-a$ và $a$ chạy trong đoạn từ $0$ đến $2$.\n\n**Bước 2.** Thay vào $P$ và khai triển thành tam thức bậc hai theo $a$.\n\n**Bước 3.** Viết $P$ dưới dạng một số trừ đi bình phương để tìm giá trị lớn nhất và điểm xảy ra dấu bằng.\n\n**Bước 4.** Xét hiệu $P-3$ phân tích thành tích hai thừa số không âm để chứng minh giá trị nhỏ nhất.\n\n**Phần 2. Trình bày**\n\nVì $a+b=2$ nên $b=2-a$; do $a \\ge 0$ và $b \\ge 0$ nên $0 \\le a \\le 2$.\n\n$P=(a+1)(2b+1)=(a+1)(5-2a)=-2a^2+3a+5$\n\nGiá trị lớn nhất: $P=-2\\left(a-\\dfrac{3}{4}\\right)^2+\\dfrac{49}{8} \\le \\dfrac{49}{8}$\n\nDấu bằng xảy ra khi $a=\\dfrac{3}{4}$, khi đó $b=\\dfrac{5}{4}$ (thỏa $a,b \\ge 0$).\n\nGiá trị nhỏ nhất: $P-3=-2a^2+3a+2=-(2a+1)(a-2)=(2a+1)(2-a)$\n\nVì $0 \\le a \\le 2$ nên $2a+1>0$ và $2-a \\ge 0$, suy ra $P-3 \\ge 0$, tức $P \\ge 3$.\n\nDấu bằng xảy ra khi $a=2$, khi đó $b=0$.\n\nVậy giá trị lớn nhất của $P$ là $\\dfrac{49}{8}$ khi $a=\\dfrac{3}{4}$, $b=\\dfrac{5}{4}$; giá trị nhỏ nhất của $P$ là $3$ khi $a=2$, $b=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002350",
+  "loai": "tu_luan",
+  "de": "Cho $x$, $y$ là các số thực thỏa mãn $x^2+y^2+xy-3x-3y+3=0$.\nChứng minh biểu thức $P=(3x+2y-6)^{1010}+(x+y+1)^{1011}+2021$ có giá trị là một số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân điều kiện với $2$ rồi viết thành tổng ba bình phương bằng $0$, suy ra $x$ và $y$ đều bằng một số cụ thể.\n\n**Bước 1.** Nhân hai vế của điều kiện với $2$ để các hệ số của $x^2$, $y^2$, $xy$ chẵn.\n\n**Bước 2.** Nhóm thành tổng ba bình phương $(x-1)^2$, $(y-1)^2$ và $(x+y-2)^2$.\n\n**Bước 3.** Tổng các bình phương bằng $0$ thì từng bình phương bằng $0$, từ đó tìm $x$ và $y$.\n\n**Bước 4.** Thay $x$, $y$ vào $P$ để thấy $P$ là số nguyên.\n\n**Phần 2. Trình bày**\n\n$x^2+y^2+xy-3x-3y+3=0$\n\n$2x^2+2y^2+2xy-6x-6y+6=0$\n\n$(x-1)^2+(y-1)^2+(x+y-2)^2=0$\n\nVì mỗi bình phương không âm nên $(x-1)^2=0$, $(y-1)^2=0$ và $(x+y-2)^2=0$.\n\nSuy ra $x=1$ và $y=1$.\n\nThay vào $P$: $3x+2y-6=-1$ và $x+y+1=3$ nên\n\n$P=(-1)^{1010}+3^{1011}+2021=1+3^{1011}+2021=3^{1011}+2022$\n\nSố $3^{1011}+2022$ là một số nguyên nên $P$ có giá trị là một số nguyên.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002351",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau:\n$(2x+1)^2-2(2x+1)(3-x)+(x-3)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi nhận ra $(x-3)^2=(3-x)^2$, cả biểu thức có dạng $A^2-2AB+B^2$ với $A=2x+1$ và $B=3-x$.\n\n**Bước 1.** Nhận ra hạng tử thứ ba $(x-3)^2$ bằng $(3-x)^2$, vì hai biểu thức đối nhau có bình phương bằng nhau.\n\n**Bước 2.** Đối chiếu ba hạng tử với vế phải của hằng đẳng thức bình phương của một hiệu để viết cả biểu thức thành bình phương của một hiệu.\n\n**Bước 3.** Thu gọn biểu thức trong ngoặc, rồi khai triển bình phương bằng hằng đẳng thức.\n\n**Phần 2. Trình bày**\n\n$(2x+1)^2-2(2x+1)(3-x)+(x-3)^2$\n\n$=(2x+1)^2-2(2x+1)(3-x)+(3-x)^2$\n\n$=[(2x+1)-(3-x)]^2$\n\n$=(3x-2)^2$\n\n$=9x^2-12x+4$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002352",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau:\n$(x-1)^3-(x+1)(x^2-x+1)-(1-3x)(3x+1)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba hạng tử đều khai triển được bằng hằng đẳng thức: lập phương của một hiệu, tổng hai lập phương và hiệu hai bình phương.\n\n**Bước 1.** Nhận dạng hạng tử thứ nhất là lập phương của một hiệu và khai triển nó.\n\n**Bước 2.** Nhận dạng hạng tử thứ hai có dạng tích của một tổng với bình phương thiếu của một hiệu, hạng tử thứ ba có dạng tích của hai nhân tử chỉ khác nhau ở dấu một số hạng.\n\n**Bước 3.** Bỏ ngoặc (chú ý dấu trừ đứng trước mỗi hạng tử) rồi cộng các đơn thức đồng dạng.\n\n**Phần 2. Trình bày**\n\n$(x-1)^3-(x+1)(x^2-x+1)-(1-3x)(3x+1)$\n\n$=(x^3-3x^2+3x-1)-(x^3+1)-(1-9x^2)$\n\n$=x^3-3x^2+3x-1-x^3-1-1+9x^2$\n\n$=6x^2+3x-3$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002353",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau:\n$(x+2)(x^2-2x+4)-x(x-1)(x+1)+3x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích đầu đều là hằng đẳng thức quen thuộc: tổng hai lập phương và hiệu hai bình phương.\n\n**Bước 1.** Nhận ra tích $(x+2)(x^2-2x+4)$ có dạng $(A+B)(A^2-AB+B^2)$ với $B=2$ để viết gọn.\n\n**Bước 2.** Nhận ra $(x-1)(x+1)$ là hiệu hai bình phương rồi nhân tiếp với $x$ đứng ngoài.\n\n**Bước 3.** Bỏ ngoặc, chú ý dấu trừ, rồi cộng các đơn thức đồng dạng.\n\n**Phần 2. Trình bày**\n\n$(x+2)(x^2-2x+4)-x(x-1)(x+1)+3x$\n\n$=(x^3+8)-x(x^2-1)+3x$\n\n$=x^3+8-x^3+x+3x$\n\n$=4x+8$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002382",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng nếu $\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}=2$ và $a+b+c=abc$ thì $\\dfrac{1}{a^2}+\\dfrac{1}{b^2}+\\dfrac{1}{c^2}=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương tổng $\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}$ rồi dùng điều kiện $a+b+c=abc$ để tính tổng các tích đôi.\n\n**Bước 1.** Bình phương hai vế của đẳng thức thứ nhất bằng hằng đẳng thức bình phương của một tổng ba số hạng.\n\n**Bước 2.** Quy đồng tổng ba tích đôi $\\dfrac{1}{ab}+\\dfrac{1}{bc}+\\dfrac{1}{ca}$ về cùng mẫu $abc$.\n\n**Bước 3.** Thay điều kiện $a+b+c=abc$ để tính giá trị tổng này rồi suy ra tổng các bình phương cần tìm.\n\n**Phần 2. Trình bày**\n\nVì $\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}=2$ nên bình phương hai vế:\n\n$\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)^2=4$\n\n$\\dfrac{1}{a^2}+\\dfrac{1}{b^2}+\\dfrac{1}{c^2}+2\\left(\\dfrac{1}{ab}+\\dfrac{1}{bc}+\\dfrac{1}{ca}\\right)=4$ (1)\n\nTa có $\\dfrac{1}{ab}+\\dfrac{1}{bc}+\\dfrac{1}{ca}=\\dfrac{c+a+b}{abc}$.\n\nVì $a+b+c=abc$ nên $\\dfrac{a+b+c}{abc}=1$.\n\nThay vào (1): $\\dfrac{1}{a^2}+\\dfrac{1}{b^2}+\\dfrac{1}{c^2}+2\\cdot1=4$\n\nSuy ra $\\dfrac{1}{a^2}+\\dfrac{1}{b^2}+\\dfrac{1}{c^2}=2$ (điều phải chứng minh).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002383",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a$, $b$, $c$ thỏa mãn đồng thời $a+b+c=6$ và $a^2+b^2+c^2=12$. Tính giá trị của biểu thức: $P=(a-3)^{2025}+(b-3)^{2025}+(c-3)^{2025}$",
+  "dap_an": "-3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ hai điều kiện suy ra $(a-2)^2+(b-2)^2+(c-2)^2=0$, nên cả ba số đều bằng một giá trị xác định.\n\n**Bước 1.** Lập tổng $(a-2)^2+(b-2)^2+(c-2)^2$ rồi khai triển bằng hằng đẳng thức, chuẩn bị thay hai điều kiện đã cho.\n\n**Bước 2.** Thay $a+b+c=6$ và $a^2+b^2+c^2=12$ để tính giá trị của tổng bình phương này.\n\n**Bước 3.** Tổng các số không âm bằng 0 thì từng số bằng 0, từ đó tìm $a$, $b$, $c$.\n\n**Bước 4.** Thay vào $P$ và dùng luỹ thừa bậc lẻ của số âm.\n\n**Phần 2. Trình bày**\n\nTa có:\n\n$(a-2)^2+(b-2)^2+(c-2)^2=a^2+b^2+c^2-4(a+b+c)+12$\n\n$=12-4\\cdot6+12=0$\n\nVì $(a-2)^2\\ge0$, $(b-2)^2\\ge0$, $(c-2)^2\\ge0$ mà tổng bằng 0 nên $(a-2)^2=(b-2)^2=(c-2)^2=0$.\n\nSuy ra $a=b=c=2$.\n\nKhi đó $P=(2-3)^{2025}+(2-3)^{2025}+(2-3)^{2025}=3\\cdot(-1)^{2025}=3\\cdot(-1)=-3$.\n\nVậy $P=-3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002384",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số thực $a,b,c$ khác 0 thỏa mãn $a^2+b^2+c^2=ab+bc+ca$. Tính giá trị của biểu thức: $M=\\dfrac{a+3b}{b}\\cdot\\dfrac{b+3c}{c}\\cdot\\dfrac{c+3a}{a}$",
+  "dap_an": "64",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** điều kiện đã cho biến đổi được thành tổng các bình phương bằng 0, nên $a=b=c$.\n\n**Bước 1.** Chuyển mọi hạng tử về một vế rồi nhân hai vế với 2 để ghép thành ba bình phương của các hiệu.\n\n**Bước 2.** Tổng ba bình phương bằng 0 thì từng bình phương bằng 0, suy ra quan hệ giữa $a$, $b$, $c$.\n\n**Bước 3.** Thay $b$ và $c$ theo $a$ vào từng thừa số của $M$ rồi rút gọn (các biến khác 0 nên chia được).\n\n**Phần 2. Trình bày**\n\n$a^2+b^2+c^2=ab+bc+ca$\n\n$2a^2+2b^2+2c^2-2ab-2bc-2ca=0$\n\n$(a-b)^2+(b-c)^2+(c-a)^2=0$\n\nVì ba bình phương đều không âm mà tổng bằng 0 nên $a-b=0$, $b-c=0$, $c-a=0$.\n\nSuy ra $a=b=c$.\n\nKhi đó:\n\n$M=\\dfrac{a+3a}{a}\\cdot\\dfrac{a+3a}{a}\\cdot\\dfrac{a+3a}{a}=4\\cdot4\\cdot4=64$\n\nVậy $M=64$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002407",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(3x-5)(2x+11)-6(x+7)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai đa thức ở số hạng thứ nhất, khai triển hằng đẳng thức bình phương ở số hạng thứ hai, rồi trừ hai kết quả.\n\n**Bước 1.** Nhân $(3x-5)$ với $(2x+11)$ bằng cách nhân từng hạng tử rồi thu gọn.\n\n**Bước 2.** Khai triển $(x+7)^2$ bằng hằng đẳng thức bình phương của một tổng rồi nhân với $6$.\n\n**Bước 3.** Trừ hai kết quả, bỏ ngoặc cho đúng dấu rồi nhóm các hạng tử đồng dạng.\n\n**Phần 2. Trình bày**\n\n$(3x-5)(2x+11)-6(x+7)^2$\n\n$=6x^2+33x-10x-55-6(x^2+14x+49)$\n\n$=6x^2+23x-55-6x^2-84x-294$\n\n$=(6x^2-6x^2)+(23x-84x)+(-55-294)$\n\n$=-61x-349$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002445",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức: $A=(x+2)(x^2-2x+4)+2(x+1)(1-x)$; $B=(2x-y)^2-2(4x^2-y^2)+(2x+y)^2+4(y+2)$\n1) Thu gọn đa thức $A$ và $B$.\n2) Tính giá trị của $A$ tại $x=2$.\n3) Chứng minh rằng giá trị biểu thức $B$ luôn dương với mọi giá trị của $x$, $y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhận ra các hằng đẳng thức (tổng hai lập phương, hiệu hai bình phương, bình phương) để thu gọn nhanh; ý 3 đưa $B$ về dạng \"bình phương cộng một số dương\".\n\n**Bước 1.** Ý 1 với $A$: $(x+2)(x^2-2x+4)$ là tổng hai lập phương $x^3+8$, còn $2(x+1)(1-x)$ là hiệu hai bình phương nhân $2$.\n\n**Bước 2.** Ý 1 với $B$: khai triển hai bình phương $(2x-y)^2$, $(2x+y)^2$, phá ngoặc $-2(4x^2-y^2)$ và $4(y+2)$, rồi thu gọn.\n\n**Bước 3.** Ý 2: thay $x=2$ vào đa thức $A$ đã thu gọn và tính.\n\n**Bước 4.** Ý 3: tách $B$ thành một bình phương cộng một số dương, vì bình phương luôn không âm nên $B$ luôn dương.\n\n**Phần 2. Trình bày**\n\n1) $A=(x+2)(x^2-2x+4)+2(x+1)(1-x)$\n\n$A=x^3+8+2(1-x^2)$\n\n$A=x^3+8+2-2x^2$\n\n$A=x^3-2x^2+10$\n\n$B=(2x-y)^2-2(4x^2-y^2)+(2x+y)^2+4(y+2)$\n\n$B=4x^2-4xy+y^2-8x^2+2y^2+4x^2+4xy+y^2+4y+8$\n\n$B=(4x^2-8x^2+4x^2)+(-4xy+4xy)+(y^2+2y^2+y^2)+4y+8$\n\n$B=4y^2+4y+8$\n\n2) Thay $x=2$ vào $A$ ta được:\n\n$A=2^3-2 \\cdot 2^2+10=8-8+10=10$\n\nVậy $A=10$ tại $x=2$.\n\n3) $B=4y^2+4y+8$\n\n$B=(4y^2+4y+1)+7$\n\n$B=(2y+1)^2+7$\n\nVì $(2y+1)^2 \\ge 0$ với mọi $y$ nên $B \\ge 7>0$ với mọi $x$, $y$.\n\nVậy giá trị của $B$ luôn dương với mọi giá trị của $x$, $y$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002452",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $(x-1)(x^2+x+1)-x^3-6x=11$",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $(x-1)(x^2+x+1)$ chính là hiệu hai lập phương $x^3-1$, nên hạng tử $x^3$ triệt tiêu và còn lại biểu thức bậc nhất.\n\n**Bước 1.** Nhận ra dạng hằng đẳng thức hiệu hai lập phương và viết gọn tích đầu tiên.\n\n**Bước 2.** Rút gọn vế trái: hai hạng tử $x^3$ và $-x^3$ triệt tiêu.\n\n**Bước 3.** Chuyển các số hạng tự do sang một vế, chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$(x-1)(x^2+x+1)-x^3-6x=11$\n\n$x^3-1-x^3-6x=11$\n\n$-1-6x=11$\n\n$-6x=12$\n\n$x=-2$\n\nVậy $x=-2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002471",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức sau: $A=(y+1)^2+(y-2)^2+(y-3)^2-(y+4)^2$",
+  "dap_an": "-34",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển bốn bình phương thì $A$ là đa thức bậc hai của $y$ với hệ số $y^2$ dương; đưa về dạng \"số dương nhân một bình phương cộng một hằng số\".\n\n**Bước 1.** Khai triển từng bình phương bằng hằng đẳng thức bình phương của một tổng, một hiệu, chú ý bình phương cuối có dấu trừ đứng trước.\n\n**Bước 2.** Thu gọn các hạng tử đồng dạng để được đa thức bậc hai theo $y$.\n\n**Bước 3.** Đặt hệ số $2$ ra ngoài phần chứa $y$ và thêm bớt để trong ngoặc là một bình phương của một hiệu.\n\n**Bước 4.** Vì bình phương luôn không âm nên $A$ không nhỏ hơn hằng số còn lại; tìm $y$ để bình phương bằng $0$.\n\n**Phần 2. Trình bày**\n\n$A=(y+1)^2+(y-2)^2+(y-3)^2-(y+4)^2$\n\n$A=y^2+2y+1+y^2-4y+4+y^2-6y+9-y^2-8y-16$\n\n$A=2y^2-16y-2$\n\n$A=2(y^2-8y+16)-34$\n\n$A=2(y-4)^2-34$\n\nVì $(y-4)^2 \\ge 0$ với mọi $y$ nên $A \\ge -34$. Dấu \"$=$\" xảy ra khi $y-4=0$, tức $y=4$.\n\nVậy giá trị nhỏ nhất của $A$ là $-34$ khi $y=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002472",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức sau: $B=(x-3)(x-5)(x^2-8x+17)$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $(x-3)(x-5)=x^2-8x+15$ và thừa số còn lại là $x^2-8x+17$; hai thừa số chỉ hơn kém nhau $2$, nên lấy biểu thức ở giữa $x^2-8x+16=(x-4)^2$ làm ẩn phụ.\n\n**Bước 1.** Nhân hai thừa số đầu để thấy chúng có cùng phần $x^2-8x$ với thừa số thứ ba.\n\n**Bước 2.** Đặt $t$ bằng biểu thức ở giữa hai thừa số, khi đó tích có dạng $(t-1)(t+1)$.\n\n**Bước 3.** Dùng hằng đẳng thức hiệu hai bình phương, đưa $B$ về $t^2$ trừ một số.\n\n**Bước 4.** Vì $t^2$ không âm nên $B$ không nhỏ hơn số đó; tìm $x$ để $t=0$.\n\n**Phần 2. Trình bày**\n\n$B=(x-3)(x-5)(x^2-8x+17)$\n\n$B=(x^2-8x+15)(x^2-8x+17)$\n\nĐặt $t=x^2-8x+16=(x-4)^2$, khi đó $x^2-8x+15=t-1$ và $x^2-8x+17=t+1$.\n\n$B=(t-1)(t+1)=t^2-1=(x-4)^4-1$\n\nVì $(x-4)^4 \\ge 0$ với mọi $x$ nên $B \\ge -1$. Dấu \"$=$\" xảy ra khi $x-4=0$, tức $x=4$.\n\nVậy giá trị nhỏ nhất của $B$ là $-1$ khi $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002473",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị lớn nhất của biểu thức sau: $C=(y-2)(y-5)(y-6)(9-y)$",
+  "dap_an": "36",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép $(y-2)$ với $(9-y)$ và $(y-5)$ với $(y-6)$ thì hai tích có chung phần $y^2-11y$; đặt biểu thức ở giữa làm ẩn phụ để đưa về \"$36$ trừ một bình phương\".\n\n**Bước 1.** Ghép bốn thừa số thành hai cặp sao cho tổng các số trong mỗi cặp như nhau: $2+9=5+6=11$.\n\n**Bước 2.** Nhân từng cặp, thấy một tích là $-(y^2-11y+18)$, tích kia là $y^2-11y+30$.\n\n**Bước 3.** Đặt $u$ bằng biểu thức ở giữa $y^2-11y+24$, đưa $C$ về dạng $-(u-6)(u+6)$ rồi dùng hiệu hai bình phương.\n\n**Bước 4.** Vì $u^2$ không âm nên $C$ không lớn hơn $36$; tìm $y$ để $u=0$ bằng cách phân tích $u$ thành nhân tử.\n\n**Phần 2. Trình bày**\n\n$C=(y-2)(y-5)(y-6)(9-y)=[(y-2)(9-y)] \\cdot [(y-5)(y-6)]$\n\n$C=(-y^2+11y-18)(y^2-11y+30)$\n\nĐặt $u=y^2-11y+24$, khi đó $-y^2+11y-18=-(u-6)$ và $y^2-11y+30=u+6$.\n\n$C=-(u-6)(u+6)=-(u^2-36)=36-u^2$\n\nVì $u^2 \\ge 0$ nên $C \\le 36$.\n\nDấu \"$=$\" xảy ra khi $u=0$, tức $y^2-11y+24=0$, hay $(y-3)(y-8)=0$, nên $y=3$ hoặc $y=8$.\n\nVậy giá trị lớn nhất của $C$ là $36$ khi $y=3$ hoặc $y=8$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002474",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị lớn nhất của biểu thức sau: $D=(x^2-2)^2+2(x-1)^2+(2-x^2)(2+x^2)$",
+  "dap_an": "12",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển thì các hạng tử $x^4$ triệt tiêu, $D$ còn là đa thức bậc hai với hệ số $x^2$ âm; đưa về \"hằng số trừ một số dương nhân bình phương\".\n\n**Bước 1.** Khai triển $(x^2-2)^2$, $2(x-1)^2$ bằng hằng đẳng thức bình phương của một hiệu và $(2-x^2)(2+x^2)$ bằng hiệu hai bình phương.\n\n**Bước 2.** Thu gọn: hai hạng tử $x^4$ và $-x^4$ triệt tiêu, còn lại đa thức bậc hai.\n\n**Bước 3.** Đặt $-2$ ra ngoài phần chứa $x$ và thêm bớt để trong ngoặc là bình phương của một tổng.\n\n**Bước 4.** Vì $-2$ nhân bình phương luôn không dương nên $D$ không lớn hơn hằng số còn lại; tìm $x$ để bình phương bằng $0$.\n\n**Phần 2. Trình bày**\n\n$D=(x^2-2)^2+2(x-1)^2+(2-x^2)(2+x^2)$\n\n$D=x^4-4x^2+4+2x^2-4x+2+4-x^4$\n\n$D=-2x^2-4x+10$\n\n$D=-2(x^2+2x+1)+12$\n\n$D=-2(x+1)^2+12$\n\nVì $(x+1)^2 \\ge 0$ nên $-2(x+1)^2 \\le 0$, suy ra $D \\le 12$. Dấu \"$=$\" xảy ra khi $x+1=0$, tức $x=-1$.\n\nVậy giá trị lớn nhất của $D$ là $12$ khi $x=-1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002475",
+  "loai": "tu_luan",
+  "de": "Cho $x+y+z=0$. Chứng minh $2(x^5+y^5+z^5)=5xyz(x^2+y^2+z^2)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ $x+y+z=0$ rút $z=-(x+y)$ rồi thay vào cả hai vế; hai vế sẽ cùng bằng một biểu thức theo $x$, $y$.\n\n**Bước 1.** Rút $z$ theo $x$ và $y$ từ điều kiện đã cho, rồi thay vào vế trái.\n\n**Bước 2.** Khai triển $(x+y)^5$ bằng cách nhân dần các hằng đẳng thức, thu gọn vế trái và đặt nhân tử chung $xy(x+y)$.\n\n**Bước 3.** Thay $z=-(x+y)$ vào vế phải, thu gọn rồi đặt nhân tử chung và so sánh với vế trái.\n\n**Phần 2. Trình bày**\n\nVì $x+y+z=0$ nên $z=-(x+y)$.\n\nBiến đổi vế trái:\n\n$x^5+y^5+z^5=x^5+y^5-(x+y)^5$\n\n$=x^5+y^5-(x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5)$\n\n$=-5x^4y-10x^3y^2-10x^2y^3-5xy^4$\n\n$=-5xy(x^3+2x^2y+2xy^2+y^3)$\n\n$=-5xy(x+y)(x^2+xy+y^2)$\n\nDo đó $2(x^5+y^5+z^5)=-10xy(x+y)(x^2+xy+y^2)$. (1)\n\nBiến đổi vế phải:\n\n$5xyz(x^2+y^2+z^2)=5xy[-(x+y)][x^2+y^2+(x+y)^2]$\n\n$=-5xy(x+y)(2x^2+2xy+2y^2)$\n\n$=-10xy(x+y)(x^2+xy+y^2)$ (2)\n\nTừ (1) và (2) suy ra $2(x^5+y^5+z^5)=5xyz(x^2+y^2+z^2)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002476",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{x}{x^2+x+1}=-\\dfrac{2}{3}$. Tính giá trị của biểu thức $A=\\dfrac{x^2}{x^4+x^2+1}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lấy nghịch đảo hai vế rồi chia cho $x$ để được $x+\\dfrac{1}{x}$; biểu thức $A$ cũng đưa được về dạng chỉ chứa $x^2+\\dfrac{1}{x^2}$ bằng cách chia tử và mẫu cho $x^2$.\n\n**Bước 1.** Chỉ ra $x \\neq 0$ (vì nếu $x=0$ thì vế trái bằng $0$), rồi lấy nghịch đảo hai vế và tách thành $x+\\dfrac{1}{x}$ cộng $1$.\n\n**Bước 2.** Tính $x+\\dfrac{1}{x}$ rồi bình phương để suy ra giá trị của $x^2+\\dfrac{1}{x^2}$.\n\n**Bước 3.** Chia cả tử và mẫu của $A$ cho $x^2$, đưa mẫu về dạng $x^2+\\dfrac{1}{x^2}+1$ rồi thay giá trị vừa tìm.\n\n**Phần 2. Trình bày**\n\nNếu $x=0$ thì $\\dfrac{x}{x^2+x+1}=0 \\neq -\\dfrac{2}{3}$, nên $x \\neq 0$.\n\nTừ $\\dfrac{x}{x^2+x+1}=-\\dfrac{2}{3}$ lấy nghịch đảo hai vế ta được $\\dfrac{x^2+x+1}{x}=-\\dfrac{3}{2}$.\n\n$x+1+\\dfrac{1}{x}=-\\dfrac{3}{2}$\n\n$x+\\dfrac{1}{x}=-\\dfrac{3}{2}-1=-\\dfrac{5}{2}$\n\nBình phương hai vế: $x^2+2+\\dfrac{1}{x^2}=\\dfrac{25}{4}$, suy ra $x^2+\\dfrac{1}{x^2}=\\dfrac{25}{4}-2=\\dfrac{17}{4}$.\n\nChia cả tử và mẫu của $A$ cho $x^2$ (với $x \\neq 0$):\n\n$A=\\dfrac{x^2}{x^4+x^2+1}=\\dfrac{1}{x^2+1+\\dfrac{1}{x^2}}=\\dfrac{1}{\\dfrac{17}{4}+1}=\\dfrac{1}{\\dfrac{21}{4}}=\\dfrac{4}{21}$\n\nVậy $A=\\dfrac{4}{21}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000002477",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $x$, $y$, $z$ là các số thực khác $0$ thỏa mãn $x+y+z=xyz$ và $\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}=2$. Tính giá trị của biểu thức $\\dfrac{1}{x^2}+\\dfrac{1}{y^2}+\\dfrac{1}{z^2}$.",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương tổng $\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}$ sẽ cho tổng bình phương cộng hai lần tổng các tích đôi; tổng các tích đôi suy ra từ điều kiện $x+y+z=xyz$.\n\n**Bước 1.** Bình phương hai vế của $\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}=2$ để xuất hiện tổng cần tính cùng các tích $\\dfrac{1}{xy}$, $\\dfrac{1}{yz}$, $\\dfrac{1}{zx}$.\n\n**Bước 2.** Quy đồng ba tích đôi về mẫu chung $xyz$, tử là $x+y+z$.\n\n**Bước 3.** Dùng điều kiện $x+y+z=xyz$ để tính giá trị tổng các tích đôi, rồi suy ra tổng cần tìm.\n\n**Phần 2. Trình bày**\n\nBình phương hai vế của $\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}=2$ ta được:\n\n$\\dfrac{1}{x^2}+\\dfrac{1}{y^2}+\\dfrac{1}{z^2}+2\\left(\\dfrac{1}{xy}+\\dfrac{1}{yz}+\\dfrac{1}{zx}\\right)=4$\n\nTa có $\\dfrac{1}{xy}+\\dfrac{1}{yz}+\\dfrac{1}{zx}=\\dfrac{z+x+y}{xyz}=\\dfrac{x+y+z}{xyz}=1$ (vì $x+y+z=xyz$).\n\nDo đó $\\dfrac{1}{x^2}+\\dfrac{1}{y^2}+\\dfrac{1}{z^2}+2 \\cdot 1=4$\n\n$\\dfrac{1}{x^2}+\\dfrac{1}{y^2}+\\dfrac{1}{z^2}=2$\n\nVậy giá trị của biểu thức bằng $2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000003120",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số $x, y$ là hai số nguyên dương thỏa mãn $3x^2-4xy+2y^2=3$. Tính giá trị của biểu thức $A$ biết $A=(x-2)^{2025}+(y-3)^{2026}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $3x^2-4xy+2y^2=x^2+2(x-y)^2$ nên vế trái là tổng hai bình phương (có hệ số), suy ra $x^2\\le 3$; vì $x$ nguyên dương nên chỉ có $x=1$, từ đó tìm được $y$.\n\n**Bước 1.** Tách $3x^2-4xy+2y^2$ thành $x^2+2(x-y)^2$ bằng hằng đẳng thức hiệu hai bình phương dạng $(x-y)^2$.\n\n**Bước 2.** Vì $2(x-y)^2\\ge 0$ nên $x^2\\le 3$, rồi dùng $x$ nguyên dương để chọn $x$.\n\n**Bước 3.** Thay $x$ vào phương trình để tìm $y$ nguyên dương.\n\n**Bước 4.** Thay $x$, $y$ vào $A$ và tính, chú ý số mũ lẻ hay chẵn của cơ số $-1$.\n\n**Chú ý:** $y=0$ cũng thỏa phương trình theo $x=1$ nhưng bị loại vì đề cho $y$ nguyên dương.\n\n**Phần 2. Trình bày**\n\nTa có $3x^2-4xy+2y^2=x^2+2x^2-4xy+2y^2=x^2+2(x-y)^2$.\n\nDo đó $x^2+2(x-y)^2=3$.\n\nVì $2(x-y)^2\\ge 0$ nên $x^2\\le 3$.\n\nMà $x$ là số nguyên dương nên $x=1$.\n\nThay $x=1$ vào ta được $1+2(1-y)^2=3$\n\nnên $(1-y)^2=1$.\n\nSuy ra $1-y=1$ hoặc $1-y=-1$, tức $y=0$ hoặc $y=2$.\n\nVì $y$ là số nguyên dương nên $y=2$.\n\nKhi đó $x-2=-1$ và $y-3=-1$ nên:\n\n$A=(-1)^{2025}+(-1)^{2026}=-1+1=0$.\n\nVậy $A=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS và THPT M.V. Lômônôxốp, Hà Nội"
+ },
+ {
+  "ma_cau": "T108020701036",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $\\dfrac{1}{a} + \\dfrac{1}{b} + \\dfrac{1}{c} = 1$; $\\dfrac{1}{a^2} + \\dfrac{1}{b^2} + \\dfrac{1}{c^2} = \\dfrac{1}{3}$. Tính $M = 3a + 4b + 5c$",
+  "dap_an": "36",
+  "loi_giai": "Đặt $\\dfrac{1}{a} = x$; $\\dfrac{1}{b} = y$; $\\dfrac{1}{c} = z$.\nTừ đề bài suy ra : $x + y + z = 1$; $x^2 + y^2 + z^2 = \\dfrac{1}{3}$; $M = \\dfrac{3}{x} + \\dfrac{4}{y} + \\dfrac{5}{z}$\nTa có $(x + y + z)^2 = x^2 + y^2 + z^2 + 2(xy + yz + zx)$\nSuy ra $1^2 = \\dfrac{1}{3} + 2(xy + yz + zx) \\Rightarrow xy + yz + zx = \\dfrac{1}{3}$\nSuy ra $x^2 + y^2 + z^2 = xy + yz + zx$\n$\\Rightarrow x^2 + y^2 + z^2 - xy - yz - zx = 0$\n$\\dfrac{1}{2}[(x - y)^2 + (y - z)^2 + (z - x)^2] = 0$\n$\\Rightarrow x = y = z$\nMà $x + y + z = 1 \\Rightarrow x = y = z = \\dfrac{1}{3}$\nSuy ra $M = \\dfrac{3}{\\dfrac{1}{3}} + \\dfrac{4}{\\dfrac{1}{3}} + \\dfrac{5}{\\dfrac{1}{3}} = 36$"
+ },
+ {
+  "ma_cau": "T108000000165",
+  "loai": "trac_nghiem",
+  "de": "Chọn câu đúng",
+  "lua_chon": [
+   "$x^2-1=x^2+x+1$",
+   "$x^2-4=(x+4)(x-4)$",
+   "$x^2-1=x^2-2x-1$",
+   "$x^2-1=(x-1)(x+1)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hiệu hai bình phương: $A^2-B^2=(A-B)(A+B)$; mọi phương án còn lại đều có thể bác bằng phép thử.\n\n**Bước 1.** Nhắc lại hằng đẳng thức hiệu hai bình phương để kiểm tra phương án B và D.\n\n**Bước 2.** Viết $x^2-4=x^2-2^2$ để thấy nhân tử đúng phải chứa $2$ chứ không phải $4$.\n\n**Bước 3.** Với phương án A và C, thử một giá trị của $x$ (ví dụ $x=1$) để thấy hai vế khác nhau.\n\n**Phần 2. Trình bày**\n\n$x^2-4=x^2-2^2=(x-2)(x+2)\\neq(x+4)(x-4)$ nên B sai.\n\nThay $x=1$: vế trái của A bằng $0$, vế phải bằng $3$ nên A sai; vế trái của C bằng $0$, vế phải bằng $-2$ nên C sai.\n\n$x^2-1=x^2-1^2=(x-1)(x+1)$ nên D đúng.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T108050203001",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, $y$, $z$ biết $10x^2 + y^2 + 4z^2 + 6x - 4y - 4xz = -5$.",
+  "dap_an": "$x = -\\dfrac{1}{3}$, $y = 2$, $z = -\\dfrac{1}{6}$",
+  "loi_giai": "Ta có $10x^2 + y^2 + 4z^2 + 6x - 4y - 4xz + 5 = (3x+1)^2 + (y - 2)^2 + ( 2z - x)^2$\n$10x^2 + y^2 + 4z^2 + 6x - 4y - 4xz + 5 = 0$ khi và chỉ khi đồng thời xảy ra các kết quả sau:\n$(3x+1)^2 = 0$, $(y - 2)^2 = 0$, $( 2z - x)^2 = 0$ hay $x = -\\dfrac{1}{3}$ , $y = 2$ và $z = -\\dfrac{1}{6}$."
+ },
+ {
+  "ma_cau": "T108050204001",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a,b,c$ là các số thực khác $0$ thỏa mãn: $a^2 - c^2 = c; c^2 - b^2 = b; b^2 - a^2 = a$. Tính giá trị biểu thức $T=(a-b)(b-c)(c-a)$.",
+  "dap_an": "1",
+  "loi_giai": "Có: $a^2 - c^2 = c$ (1);\nc $c^2 - b^2 = b$ (2)\n$b^2 - a^2 = a$ (3)\nCộng vế với vế của (1), (2), (3), ta được:\n$a+b+c=0 \\Rightarrow a+b=-c, b+c=-a, c+a=-b$ (3)\nNhân vế với vế của (1), (2), (3) ta được:\n$(a-c)(a+c)(c-b)(c+b)(b-a)(b+a) = abc$ (4)\n(3), (4) =>\n$(a-c)(-b)(c-b)(-a)(b-a)(-c) = abc \\Leftrightarrow abc(a-b)(b-c)(c-a) = abc$\n=> $T = 1$ (do $abc \\neq 0$)"
+ },
+ {
+  "ma_cau": "T108000000695",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x^2+2x=-1$.",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chuyển $-1$ sang vế trái thì vế trái là $x^2+2x+1$, chính là **bình phương của một tổng**; một bình phương bằng $0$ khi và chỉ khi biểu thức trong ngoặc bằng $0$.\n\n**Bước 1.** Chuyển số hạng $-1$ từ vế phải sang vế trái (đổi dấu) để vế phải còn lại là $0$.\n\n**Bước 2.** Nhận ra $x^2+2x+1$ có dạng $a^2+2ab+b^2$ với $a=x$ và $b=1$, rồi viết thành bình phương của một tổng.\n\n**Bước 3.** Vì bình phương của một số bằng $0$ thì chính số đó bằng $0$ nên cho biểu thức trong ngoặc bằng $0$ và tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x^2+2x=-1$\n\n$x^2+2x+1=0$\n\n$x^2+2 \\cdot x \\cdot 1+1^2=0$\n\n$(x+1)^2=0$\n\n$x+1=0$\n\n$x=-1$\n\nVậy $x=-1$."
+ },
+ {
+  "ma_cau": "T108000000040",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a$, $b$, $c$ thỏa mãn đồng thời $a+b+c=6$ và $a^2+b^2+c^2=12$.\nTính giá trị của biểu thức: $P=(a-3)^{2023}+(b-3)^{2024}+(c-3)^{2025}$",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ hai điều kiện chỉ ra được $a=b=c=2$ nhờ tổng các bình phương $(a-2)^2+(b-2)^2+(c-2)^2$ bằng 0, vì số 2 là một phần ba của tổng $a+b+c$.\n\n**Bước 1.** Khai triển $(a-2)^2+(b-2)^2+(c-2)^2$ thành $a^2+b^2+c^2$ trừ bốn lần $a+b+c$ cộng 12, rồi thay hai giá trị đề cho.\n\n**Bước 2.** Mỗi bình phương của một số không nhỏ hơn 0, nên tổng ba bình phương bằng 0 thì từng bình phương phải bằng 0, từ đó tìm được $a$, $b$, $c$.\n\n**Bước 3.** Thay $a$, $b$, $c$ vừa tìm vào $P$, được các luỹ thừa của $-1$ với số mũ lớn.\n\n**Bước 4.** Luỹ thừa bậc lẻ của $-1$ bằng $-1$, luỹ thừa bậc chẵn bằng 1, rồi cộng ba kết quả.\n\n**Phần 2. Trình bày**\n\nTa có:\n\n$(a-2)^2+(b-2)^2+(c-2)^2$\n\n$=a^2-4a+4+b^2-4b+4+c^2-4c+4$\n\n$=(a^2+b^2+c^2)-4(a+b+c)+12$\n\n$=12-4 \\cdot 6+12$\n\n$=0$\n\nVì $(a-2)^2\\ge 0$; $(b-2)^2\\ge 0$; $(c-2)^2\\ge 0$ nên tổng ba số này bằng 0 khi và chỉ khi cả ba số đều bằng 0.\n\nSuy ra $a-2=0$; $b-2=0$; $c-2=0$, tức là $a=b=c=2$.\n\nKhi đó:\n\n$P=(2-3)^{2023}+(2-3)^{2024}+(2-3)^{2025}$\n\n$=(-1)^{2023}+(-1)^{2024}+(-1)^{2025}$\n\n$=-1+1+(-1)$\n\n$=-1$\n\nVậy $P=-1$."
+ },
+ {
+  "ma_cau": "T108000000679",
+  "loai": "tra_loi_ngan",
+  "de": "Cho số thực $x$ thoả mãn $x+\\dfrac{2}{x}-5=0$. Tính giá trị của biểu thức $P=x^2+\\dfrac{4}{x^2}$.",
+  "dap_an": "21",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x^2$ và $\\dfrac{4}{x^2}$ là bình phương của hai số hạng $x$ và $\\dfrac{2}{x}$ trong điều kiện, nên bình phương hai vế của điều kiện sẽ làm xuất hiện đúng biểu thức $P$.\n\n**Bước 1.** Vì $x$ đứng ở mẫu nên phải ghi $x\\neq 0$; chuyển vế để điều kiện chỉ còn tổng $x+\\dfrac{2}{x}$ ở vế trái và một số ở vế phải.\n\n**Bước 2.** Nhận ra $x^2$ và $\\dfrac{4}{x^2}$ lần lượt là bình phương của $x$ và $\\dfrac{2}{x}$, nên nghĩ đến hằng đẳng thức bình phương của một tổng $(A+B)^2$ với $A=x$ và $B=\\dfrac{2}{x}$.\n\n**Bước 3.** Bình phương hai vế và khai triển; chú ý hạng tử giữa là hai lần tích $x$ nhân $\\dfrac{2}{x}$ nên triệt tiêu $x$ và chỉ còn là một số.\n\n**Bước 4.** Chuyển hạng tử số đó sang vế phải để vế trái chỉ còn $P$.\n\n**Chú ý:** không cần tìm $x$ rồi thay vào; cách làm trên đúng với mọi số thực $x$ thoả mãn điều kiện.\n\n**Phần 2. Trình bày**\n\nVì $x$ ở mẫu nên $x\\neq 0$.\n\nTừ $x+\\dfrac{2}{x}-5=0$ ta có $x+\\dfrac{2}{x}=5$.\n\nBình phương hai vế:\n\n$\\left(x+\\dfrac{2}{x}\\right)^2=5^2$\n\n$x^2+2 \\cdot x \\cdot \\dfrac{2}{x}+\\dfrac{4}{x^2}=25$\n\n$x^2+4+\\dfrac{4}{x^2}=25$\n\n$x^2+\\dfrac{4}{x^2}=25-4=21$\n\nVậy $P=21$."
+ },
+ {
+  "ma_cau": "T108000000071",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng biểu thức $A=3x^2+x(x-4y)-(x+y)(x-y)+x^2+1$ luôn nhận giá trị dương với mọi giá trị của biến $x$ và $y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $A$ về dạng \"một **bình phương** cộng một số dương\"; bình phương luôn lớn hơn hoặc bằng 0 nên cả biểu thức lớn hơn 0.\n\n**Bước 1.** Bỏ ngoặc: nhân đơn thức $x$ với $(x-4y)$ và dùng hằng đẳng thức hiệu hai bình phương cho $(x+y)(x-y)$, chú ý dấu trừ đứng trước.\n\n**Bước 2.** Nhóm và thu gọn các hạng tử đồng dạng để được một đa thức gồm các hạng tử $x^2$, $xy$, $y^2$ và số 1.\n\n**Bước 3.** Nhận ra ba hạng tử đầu có dạng bình phương của một hiệu $a^2-2ab+b^2$ với $a=2x$, $b=y$ và viết gọn lại.\n\n**Bước 4.** Dùng tính chất bình phương không âm để so sánh toàn bộ biểu thức với 0 và kết luận.\n\n**Phần 2. Trình bày**\n\n$A=3x^2+x(x-4y)-(x+y)(x-y)+x^2+1$\n\n$=3x^2+x^2-4xy-(x^2-y^2)+x^2+1$\n\n$=3x^2+x^2-4xy-x^2+y^2+x^2+1$\n\n$=4x^2-4xy+y^2+1$\n\n$=(2x-y)^2+1$\n\nVì $(2x-y)^2\\ge 0$ với mọi $x$, $y$ nên $(2x-y)^2+1\\ge 1>0$.\n\nVậy $A$ luôn nhận giá trị dương với mọi giá trị của $x$ và $y$."
+ },
+ {
+  "ma_cau": "T108000000635",
+  "loai": "tra_loi_ngan",
+  "de": "Vận dụng hằng đẳng thức: Tính $C=-x^4+18x^3+18x^2+18x-161$ tại $x=19$.",
+  "dap_an": "-180",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** với $x=19$ thì hệ số 18 chính là $x-1$, nên viết thay mỗi hệ số 18 bằng $x-1$ để các luỹ thừa của $x$ triệt tiêu lẫn nhau.\n\n**Bước 1.** Nhận ra thay trực tiếp $x=19$ sẽ phải tính $19^4$ và $19^3$ rất lớn, nên tìm mối liên hệ giữa hệ số 18 và giá trị $x=19$.\n\n**Bước 2.** Vì $18=19-1=x-1$ nên thay ba hệ số 18 bằng $x-1$ rồi nhân $(x-1)$ với từng luỹ thừa của $x$ để bỏ ngoặc.\n\n**Bước 3.** Thu gọn: các hạng tử bậc cao đối nhau nên triệt tiêu từng đôi một, chỉ còn một hạng tử chứa $x$ và số hạng tự do.\n\n**Bước 4.** Thay $x=19$ vào biểu thức rất gọn vừa nhận được rồi tính.\n\n**Phần 2. Trình bày**\n\nVì $x=19$ nên $18=x-1$. Khi đó:\n\n$C=-x^4+(x-1)x^3+(x-1)x^2+(x-1)x-161$\n\n$=-x^4+x^4-x^3+x^3-x^2+x^2-x-161$\n\n$=-x-161$.\n\nThay $x=19$ ta được:\n\n$C=-19-161=-180$.\n\nVậy $C=-180$."
+ },
+ {
+  "ma_cau": "T108000000331",
+  "loai": "trac_nghiem",
+  "de": "Hằng đẳng thức bình phương của một hiệu là",
+  "lua_chon": [
+   "$(a-b)^2=a^2-2ab+b^2$",
+   "$(a+b)^2=a^2+2ab+b^2$",
+   "$a^2-b^2=(a+b)(a-b)$",
+   "$(a+b)^3=a^3+3a^2b+3ab^2+b^3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** câu hỏi kiểm tra **tên gọi** các hằng đẳng thức đáng nhớ: \"bình phương\" là luỹ thừa 2, \"một hiệu\" là $a-b$.\n\n**Bước 1.** Gạch chân hai từ khoá: \"bình phương\" (số mũ 2) và \"hiệu\" (dấu trừ giữa hai số hạng).\n\n**Bước 2.** Loại phương án có số mũ 3 và phương án có dạng hiệu hai bình phương, vì chúng thuộc hằng đẳng thức khác.\n\n**Bước 3.** Trong hai phương án còn lại, chọn phương án có vế trái là $(a-b)^2$ và vế phải có dấu trừ ở hạng tử giữa.\n\n**Phần 2. Trình bày**\n\nBình phương của một hiệu: $(a-b)^2=a^2-2ab+b^2$.\n\nB là bình phương của một tổng; C là hiệu hai bình phương; D là lập phương của một tổng.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000001392",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $A=x^2+4y^2+2x+4y-2xy-5$.",
+  "dap_an": "-9",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa biểu thức về dạng \"tổng các bình phương cộng một hằng số\"; vì bình phương luôn không âm nên giá trị nhỏ nhất bằng hằng số đó, đạt khi các bình phương cùng bằng $0$.\n\n**Bước 1.** Gom các hạng tử chứa $x$ cùng $y^2$ và hằng số $1$ để thành một bình phương dạng $(x-y+1)^2$, bằng cách nhận ra khai triển của nó là $x^2+y^2+1-2xy+2x-2y$.\n\n**Bước 2.** Phần còn lại của biểu thức chỉ chứa $y$; viết nó thành bình phương của một tổng cộng một hằng số bằng cách đặt hệ số $3$ ra ngoài.\n\n**Bước 3.** Dùng tính chất bình phương luôn không âm để đánh giá biểu thức, rồi giải các điều kiện làm cả hai bình phương bằng $0$ để biết giá trị đó đạt được.\n\n**Chú ý:** phải chỉ ra giá trị của $x$, $y$ để dấu \"$=$\" xảy ra, nếu không thì mới chỉ chứng minh biểu thức lớn hơn hoặc bằng một số chứ chưa chắc đó là giá trị nhỏ nhất.\n\n**Phần 2. Trình bày**\n\n$A=x^2+4y^2+2x+4y-2xy-5$\n\n$=(x^2+y^2+1-2xy+2x-2y)+3y^2+6y-6$\n\n$=(x-y+1)^2+3(y^2+2y+1)-9$\n\n$=(x-y+1)^2+3(y+1)^2-9$\n\nVì $(x-y+1)^2\\ge 0$ và $(y+1)^2\\ge 0$ với mọi $x$, $y$ nên $A\\ge -9$.\n\nDấu \"$=$\" xảy ra khi $x-y+1=0$ và $y+1=0$.\n\nTừ $y+1=0$ suy ra $y=-1$, thay vào $x-y+1=0$ được $x=-2$.\n\nVậy giá trị nhỏ nhất của $A$ bằng $-9$, đạt khi $x=-2$ và $y=-1$."
+ },
+ {
+  "ma_cau": "T108000000442",
+  "loai": "tra_loi_ngan",
+  "de": "Tính nhanh: $2025^2+2024^2-2 \\cdot 2025 \\cdot 2024$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có dạng $a^2+b^2-2ab$ nên là khai triển của bình phương một hiệu $(a-b)^2$; không cần tính từng luỹ thừa.\n\n**Bước 1.** Nhận ra hai bình phương $2025^2$, $2024^2$ và tích $2 \\cdot 2025 \\cdot 2024$ có dạng $a^2$, $b^2$, $2ab$ với $a=2025$, $b=2024$.\n\n**Bước 2.** Viết biểu thức thành $(a-b)^2$ theo hằng đẳng thức bình phương của một hiệu.\n\n**Bước 3.** Tính hiệu $2025-2024$ rồi bình phương để ra kết quả.\n\n**Phần 2. Trình bày**\n\n$2025^2+2024^2-2 \\cdot 2025 \\cdot 2024$\n\n$=2025^2-2 \\cdot 2025 \\cdot 2024+2024^2$\n\n$=(2025-2024)^2$\n\n$=1^2=1$"
+ },
+ {
+  "ma_cau": "T108000000697",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $x,\\ y$ là hai số nguyên dương thỏa mãn $3x^2-4xy+2y^2=3$.\nTính giá trị của biểu thức $A$ biết $A=(x-2)^{2025}+(y-3)^{2026}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** không thể giải hai ẩn từ một đẳng thức, nhưng vế trái viết được thành tổng của một bình phương và hai lần một bình phương, mà $x$, $y$ nguyên dương nên chỉ còn rất ít khả năng.\n\n**Bước 1.** Nhìn hệ số $3$, $-4$, $2$ và nghĩ tới bình phương của một hiệu $(x-y)^2$: tách $3x^2=x^2+2x^2$ rồi nhóm $2x^2-4xy+2y^2$ để ra $2(x-y)^2$.\n\n**Bước 2.** Sau khi viết vế trái dạng $x^2+2(x-y)^2$, để ý $2(x-y)^2$ không âm nên $x^2$ không thể vượt quá vế phải; dùng $x$ là số nguyên dương để chỉ ra $x$ chỉ nhận một giá trị.\n\n**Bước 3.** Thay giá trị của $x$ vừa tìm vào đẳng thức để được $(x-y)^2$ bằng một số cụ thể, lấy căn bậc hai (nhớ có hai dấu) rồi loại giá trị $y$ không nguyên dương.\n\n**Bước 4.** Có $x$ và $y$ thì thay vào $A$; hai cơ số đều là số nguyên âm đơn giản, nên chỉ cần nhớ luỹ thừa bậc lẻ của số âm là số âm, luỹ thừa bậc chẵn là số dương.\n\n**Chú ý:** nên thử lại cặp $x$, $y$ tìm được vào đẳng thức đề cho để chắc không sai dấu khi nhóm hạng tử.\n\n**Phần 2. Trình bày**\n\n$3x^2-4xy+2y^2=3$\n\n$x^2+2x^2-4xy+2y^2=3$\n\n$x^2+2(x^2-2xy+y^2)=3$\n\n$x^2+2(x-y)^2=3$\n\nVì $2(x-y)^2\\ge 0$ nên $x^2\\le 3$.\n\nVì $x$ là số nguyên dương, nếu $x\\ge 2$ thì $x^2\\ge 4>3$ (loại). Vậy $x=1$.\n\nThay $x=1$ vào $x^2+2(x-y)^2=3$ ta được:\n\n$1+2(1-y)^2=3$\n\n$2(1-y)^2=2$\n\n$(1-y)^2=1$\n\n$1-y=1$ hoặc $1-y=-1$\n\n$y=0$ (loại vì $y$ nguyên dương) hoặc $y=2$ (thỏa mãn).\n\nThử lại: $3 \\cdot 1^2-4 \\cdot 1 \\cdot 2+2 \\cdot 2^2=3-8+8=3$ (đúng).\n\nVới $x=1$; $y=2$ ta có:\n\n$A=(1-2)^{2025}+(2-3)^{2026}$\n\n$A=(-1)^{2025}+(-1)^{2026}$\n\n$A=-1+1$\n\n$A=0$\n\nVậy $A=0$."
+ },
+ {
+  "ma_cau": "T1080000003119",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số $x, y$ thỏa mãn đẳng thức $5x^2+5y^2+8xy-2x+2y+2=0$. Tính giá trị của biểu thức $M=(x+y)^{2023}+(x-2)^{2024}+(y+1)^{2025}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết vế trái thành tổng ba bình phương $(x-1)^2+(y+1)^2+4(x+y)^2$; tổng các bình phương bằng $0$ thì mỗi bình phương bằng $0$.\n\n**Bước 1.** Tách $5x^2+5y^2+8xy-2x+2y+2$ thành các nhóm có dạng bình phương của $x-1$, $y+1$ và $x+y$.\n\n**Bước 2.** Dùng tính chất bình phương luôn không âm để suy ra từng biểu thức trong ngoặc bằng $0$, từ đó tìm $x$ và $y$.\n\n**Bước 3.** Thay $x$, $y$ vào $M$ rồi tính, chú ý số mũ chẵn hay lẻ của cơ số $-1$.\n\n**Chú ý:** hệ ba phương trình $x-1=0$, $y+1=0$, $x+y=0$ phải thống nhất nghiệm; ở đây $x=1$, $y=-1$ thỏa cả ba.\n\n**Phần 2. Trình bày**\n\n$5x^2+5y^2+8xy-2x+2y+2=(x^2-2x+1)+(y^2+2y+1)+(4x^2+8xy+4y^2)$\n\n$=(x-1)^2+(y+1)^2+4(x+y)^2$.\n\nDo đó $(x-1)^2+(y+1)^2+4(x+y)^2=0$.\n\nVì mỗi số hạng đều không âm nên mỗi số hạng bằng $0$: $x-1=0$, $y+1=0$ và $x+y=0$.\n\nSuy ra $x=1$; $y=-1$ (thỏa mãn $x+y=0$).\n\nKhi đó $x+y=0$, $x-2=-1$, $y+1=0$ nên:\n\n$M=0^{2023}+(-1)^{2024}+0^{2025}=0+1+0=1$.\n\nVậy $M=1$."
+ }
+]

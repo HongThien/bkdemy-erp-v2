@@ -1,0 +1,11 @@
+[
+ {
+  "ma_cau": "T1080000001657",
+  "loai": "tra_loi_ngan",
+  "de": "Một mảnh đất hình chữ nhật có chiều dài bằng $(2x+5)^2$ mét, chiều rộng bằng $(4x^2+12x)$ mét. Biết chiều dài hơn chiều rộng là $41$ mét. Tính chu vi mảnh đất hình chữ nhật trên.",
+  "dap_an": "242",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chiều dài hơn chiều rộng $41$ mét cho một hiệu bằng $41$; hiệu đó khi rút gọn chỉ còn bậc nhất theo $x$, từ đó tìm được $x$.\n\n**Bước 1.** Lập hiệu chiều dài trừ chiều rộng và cho bằng $41$.\n\n**Bước 2.** Khai triển bình phương của một tổng, bỏ ngoặc rồi thu gọn để các hạng tử bậc hai triệt tiêu.\n\n**Bước 3.** Giải tìm $x$, thay vào để tính chiều dài và chiều rộng.\n\n**Bước 4.** Tính chu vi bằng hai lần tổng chiều dài và chiều rộng.\n\n**Phần 2. Trình bày**\n\nVì chiều dài hơn chiều rộng $41$ mét nên:\n\n$(2x+5)^2-(4x^2+12x)=41$\n\n$4x^2+20x+25-4x^2-12x=41$\n\n$8x+25=41$\n\n$8x=16$\n\n$x=2$\n\nChiều dài mảnh đất là $(2 \\cdot 2+5)^2=9^2=81$ (m).\n\nChiều rộng mảnh đất là $4 \\cdot 2^2+12 \\cdot 2=16+24=40$ (m).\n\nChu vi mảnh đất là $2 \\cdot (81+40)=242$ (m).\n\nVậy chu vi mảnh đất là $242$ m.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Thăng Long (Tổ Tự nhiên), Hà Nội"
+ }
+]

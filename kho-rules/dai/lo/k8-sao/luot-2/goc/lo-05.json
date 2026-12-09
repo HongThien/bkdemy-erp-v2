@@ -1,0 +1,503 @@
+[
+ {
+  "ma_cau": "T1080000001840",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $(x-3)(x^2+3x+9)-x(x^2-1)=-26$",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $(x-3)(x^2+3x+9)$ là hằng đẳng thức hiệu hai lập phương, nên các hạng tử $x^3$ triệt tiêu và còn một đẳng thức bậc nhất đối với $x$.\n\n**Bước 1.** Nhận ra $(x-3)(x^2+3x+9)=x^3-27$ và nhân $-x$ vào $x^2-1$.\n\n**Bước 2.** Rút gọn vế trái, các hạng tử $x^3$ đối nhau.\n\n**Bước 3.** Chuyển các hạng tử tự do sang một vế rồi chia hai vế để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$(x-3)(x^2+3x+9)-x(x^2-1)=-26$\n\n$x^3-27-x^3+x=-26$\n\n$x-27=-26$\n\n$x=1$.\n\nVậy $x=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001841",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x+1)^3-x(x-2)^2-5x^2=11$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển các hằng đẳng thức, các hạng tử $x^3$ triệt tiêu và còn đa thức bậc hai; đưa về dạng tích bằng $0$ bằng cách tách hạng tử.\n\n**Bước 1.** Khai triển $(x+1)^3$ và $x(x-2)^2$ bằng hằng đẳng thức.\n\n**Bước 2.** Rút gọn vế trái rồi chuyển $11$ sang vế trái để vế phải bằng $0$.\n\n**Bước 3.** Tách hạng tử $-x$ thành $4x-5x$ để nhóm và phân tích thành tích.\n\n**Bước 4.** Tích bằng $0$ thì một thừa số bằng $0$; xét từng thừa số để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$(x+1)^3-x(x-2)^2-5x^2=11$\n\n$x^3+3x^2+3x+1-x(x^2-4x+4)-5x^2=11$\n\n$x^3+3x^2+3x+1-x^3+4x^2-4x-5x^2=11$\n\n$2x^2-x+1=11$\n\n$2x^2-x-10=0$\n\n$2x^2+4x-5x-10=0$\n\n$2x(x+2)-5(x+2)=0$\n\n$(x+2)(2x-5)=0$\n\n$x+2=0$ hoặc $2x-5=0$\n\n$x=-2$ hoặc $x=\\dfrac{5}{2}$.\n\nVậy $x=-2$ hoặc $x=\\dfrac{5}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001842",
+  "loai": "tu_luan",
+  "de": "Điểm kiểm tra học kỳ I môn Toán của $25$ học sinh lớp $8A$ được ghi lại trong bảng sau:\nHàng 1: 8; 7; 9; 10; 8\nHàng 2: 7; 9; 6; 8; 7\nHàng 3: 9; 8; 10; 9; 8\nHàng 4: 8; 7; 8; 9; 10\nHàng 5: 7; 8; 6; 9; 8\na) Lập bảng tần số cho dãy số liệu trên.\nb) Vẽ biểu đồ cột để biểu diễn bảng tần số đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tần số của một điểm là số lần điểm đó xuất hiện trong dãy; tổng các tần số phải bằng số học sinh của lớp.\n\n**Bước 1.** Ý a: liệt kê các giá trị điểm khác nhau theo thứ tự tăng dần.\n\n**Bước 2.** Ý a: đếm số lần xuất hiện của từng điểm trong cả $5$ hàng rồi ghi vào bảng; kiểm tra tổng tần số bằng $25$.\n\n**Bước 3.** Ý b: vẽ biểu đồ cột với mỗi điểm một cột có chiều cao bằng tần số.\n\n**Phần 2. Trình bày**\n\na) Đếm số lần xuất hiện của từng điểm ta được bảng tần số:\n\nĐiểm: $6$; $7$; $8$; $9$; $10$.\n\nTần số: $2$; $5$; $9$; $6$; $3$.\n\nKiểm tra: $2+5+9+6+3=25$ (bằng số học sinh).\n\nb) Biểu đồ cột biểu diễn bảng tần số được vẽ ở hình giải.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001843",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số thực $a$, $b$, $c$ thoả mãn $a+b+c=0$. Tính giá trị biểu thức: $M=\\dfrac{a^2}{(a-b)(a-c)}+\\dfrac{b^2}{(b-a)(b-c)}+\\dfrac{c^2}{(c-a)(c-b)}$",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi dấu các thừa số ở mẫu để cả ba phân thức có chung mẫu $(a-b)(b-c)(c-a)$, rồi phân tích tử thức thành nhân tử.\n\n**Bước 1.** Nhận ra các mẫu chỉ khác nhau về dấu của các thừa số, nên chọn mẫu chung là $(a-b)(b-c)(c-a)$ và đổi dấu từng phân thức cho phù hợp.\n\n**Bước 2.** Quy đồng và cộng ba phân thức để được một phân thức có tử là tổng $a^2(b-c)+b^2(c-a)+c^2(a-b)$.\n\n**Bước 3.** Phân tích tử thức thành nhân tử bằng cách nhóm hạng tử và đặt nhân tử chung $(a-b)$.\n\n**Bước 4.** So sánh tử với mẫu chung để rút gọn phân thức về một số.\n\n**Phần 2. Trình bày**\n\nCác số $a$, $b$, $c$ đôi một khác nhau (để các mẫu khác $0$).\n\n$\\dfrac{a^2}{(a-b)(a-c)}=\\dfrac{-a^2(b-c)}{(a-b)(b-c)(c-a)}$\n\n$\\dfrac{b^2}{(b-a)(b-c)}=\\dfrac{-b^2(c-a)}{(a-b)(b-c)(c-a)}$\n\n$\\dfrac{c^2}{(c-a)(c-b)}=\\dfrac{-c^2(a-b)}{(a-b)(b-c)(c-a)}$\n\nDo đó $M=\\dfrac{-\\left[a^2(b-c)+b^2(c-a)+c^2(a-b)\\right]}{(a-b)(b-c)(c-a)}$\n\nTa có $a^2(b-c)+b^2(c-a)+c^2(a-b)=a^2b-a^2c+b^2c-ab^2+c^2a-c^2b$\n\n$=ab(a-b)-c(a^2-b^2)+c^2(a-b)$\n\n$=(a-b)(ab-ca-cb+c^2)$\n\n$=(a-b)\\left[a(b-c)-c(b-c)\\right]$\n\n$=(a-b)(a-c)(b-c)$\n\n$=-(a-b)(b-c)(c-a)$\n\nSuy ra $M=\\dfrac{(a-b)(b-c)(c-a)}{(a-b)(b-c)(c-a)}=1$\n\nVậy $M=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001844",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=(x-2)^2+(x-3)(x+3)+4x$.\na) Thu gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$ khi $x=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử đầu là hằng đẳng thức bình phương của một hiệu và hiệu hai bình phương; khai triển, gộp các hạng tử đồng dạng, rồi dùng biểu thức đã thu gọn để tính giá trị.\n\n**Bước 1.** Ý a: khai triển $(x-2)^2$ bằng hằng đẳng thức bình phương của một hiệu.\n\n**Bước 2.** Ý a: khai triển $(x-3)(x+3)$ bằng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 3.** Ý a: bỏ ngoặc, gộp các hạng tử đồng dạng và nhận xét hạng tử bậc nhất có triệt tiêu hay không.\n\n**Bước 4.** Ý b: thay $x=2$ vào biểu thức đã thu gọn ở ý a.\n\n**Phần 2. Trình bày**\n\na) $A=(x-2)^2+(x-3)(x+3)+4x$\n\n$=x^2-4x+4+x^2-9+4x$\n\n$=2x^2-5$\n\nVậy $A=2x^2-5$.\n\nb) Thay $x=2$ vào $A=2x^2-5$ ta được:\n\n$A=2 \\cdot 2^2-5=8-5=3$\n\nVậy $A=3$ khi $x=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001845",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-6x-7$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách hạng tử $-6x$ thành hai hạng tử có tích bằng tích của hệ số đầu và hệ số cuối để nhóm được nhân tử chung.\n\n**Bước 1.** Tìm hai số có tích bằng $-7$ và tổng bằng $-6$ để tách hạng tử bậc nhất.\n\n**Bước 2.** Viết lại đa thức với hạng tử đã tách, rồi nhóm hai hạng tử đầu và hai hạng tử sau.\n\n**Bước 3.** Đặt nhân tử chung trong từng nhóm, sau đó đặt tiếp nhân tử chung của cả biểu thức.\n\n**Phần 2. Trình bày**\n\n$x^2-6x-7$\n\n$=x^2-7x+x-7$\n\n$=x(x-7)+(x-7)$\n\n$=(x-7)(x+1)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001846",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $4x^2+6y-y^2-9$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba hạng tử chứa $y$ và hằng số lập thành hằng đẳng thức bình phương của một hiệu có dấu trừ đứng ngoài, nên đưa về hiệu hai bình phương.\n\n**Bước 1.** Nhóm các hạng tử chứa $y$ cùng hằng số và đặt dấu trừ ra ngoài ngoặc.\n\n**Bước 2.** Nhận ra biểu thức trong ngoặc là bình phương của một hiệu.\n\n**Bước 3.** Viết đa thức dưới dạng hiệu hai bình phương rồi phân tích tiếp.\n\n**Phần 2. Trình bày**\n\n$4x^2+6y-y^2-9$\n\n$=4x^2-(y^2-6y+9)$\n\n$=(2x)^2-(y-3)^2$\n\n$=(2x-y+3)(2x+y-3)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001847",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $x(x+1)-x^2-2x=5$",
+  "dap_an": "-5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các hạng tử $x^2$ đối nhau nên triệt tiêu, chỉ còn một biểu thức bậc nhất theo $x$.\n\n**Bước 1.** Nhân $x$ với từng hạng tử trong ngoặc để bỏ ngoặc.\n\n**Bước 2.** Thu gọn vế trái, chú ý các hạng tử $x^2$ mất đi.\n\n**Bước 3.** Chuyển vế và đổi dấu hai vế để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x(x+1)-x^2-2x=5$\n\n$x^2+x-x^2-2x=5$\n\n$-x=5$\n\n$x=-5$\n\nVậy $x=-5$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001848",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $36x^3-4x=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích vế trái thành tích các nhân tử rồi cho từng nhân tử bằng $0$.\n\n**Bước 1.** Đặt nhân tử chung $4x$ cho hai hạng tử ở vế trái.\n\n**Bước 2.** Nhận ra thừa số còn lại là hiệu hai bình phương nên phân tích tiếp.\n\n**Bước 3.** Một tích bằng $0$ khi có ít nhất một thừa số bằng $0$; xét từng thừa số để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$36x^3-4x=0$\n\n$4x(9x^2-1)=0$\n\n$4x(3x-1)(3x+1)=0$\n\nDo đó $x=0$ hoặc $3x-1=0$ hoặc $3x+1=0$.\n\n$x=0$ hoặc $x=\\dfrac{1}{3}$ hoặc $x=-\\dfrac{1}{3}$.\n\nVậy $x=0$, $x=\\dfrac{1}{3}$ hoặc $x=-\\dfrac{1}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001849",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^2(4x+1)-8x-2=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử cuối $-8x-2$ chứa nhân tử $(4x+1)$ sau khi đặt $-2$ ra ngoài, nên có thể đặt nhân tử chung cả biểu thức.\n\n**Bước 1.** Đặt $-2$ làm nhân tử chung của hai hạng tử $-8x-2$.\n\n**Bước 2.** Đặt nhân tử chung $(4x+1)$ cho cả vế trái.\n\n**Bước 3.** Cho từng thừa số bằng $0$ và giải; chú ý $x^2=2$ cho hai giá trị của $x$.\n\n**Phần 2. Trình bày**\n\n$x^2(4x+1)-8x-2=0$\n\n$x^2(4x+1)-2(4x+1)=0$\n\n$(4x+1)(x^2-2)=0$\n\nDo đó $4x+1=0$ hoặc $x^2-2=0$.\n\n$x=-\\dfrac{1}{4}$ hoặc $x^2=2$, tức $x=\\sqrt{2}$ hoặc $x=-\\sqrt{2}$.\n\nVậy $x=-\\dfrac{1}{4}$, $x=\\sqrt{2}$ hoặc $x=-\\sqrt{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001850",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x^2-4x)^2-2(x^2-4x)-15=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức $x^2-4x$ lặp lại hai lần, đặt nó làm một đại lượng chung để đưa về dạng tam thức bậc hai dễ phân tích.\n\n**Bước 1.** Đặt $t=x^2-4x$ để biểu thức trở thành $t^2-2t-15$.\n\n**Bước 2.** Phân tích $t^2-2t-15$ thành nhân tử bằng cách tách hạng tử $-2t$.\n\n**Bước 3.** Thay $t$ trở lại và phân tích tiếp từng thừa số theo $x$.\n\n**Bước 4.** Cho từng thừa số bằng $0$ để tìm tất cả các giá trị của $x$.\n\n**Phần 2. Trình bày**\n\nĐặt $t=x^2-4x$, ta có:\n\n$t^2-2t-15=0$\n\n$t^2-5t+3t-15=0$\n\n$t(t-5)+3(t-5)=0$\n\n$(t-5)(t+3)=0$\n\nThay $t=x^2-4x$ vào:\n\n$(x^2-4x-5)(x^2-4x+3)=0$\n\n$(x^2-5x+x-5)(x^2-x-3x+3)=0$\n\n$(x-5)(x+1)(x-1)(x-3)=0$\n\nDo đó $x=5$ hoặc $x=-1$ hoặc $x=1$ hoặc $x=3$.\n\nVậy $x=5$, $x=-1$, $x=1$ hoặc $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001851",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu đồ doanh thu 6 tháng cuối năm của hai công ty A và B (đơn vị: tỉ đồng).\na) Lập bảng thống kê cho dữ liệu trên hai biểu đồ.\nb) Có thể căn cứ vào độ dốc của 2 đường gấp khúc trên hai biểu đồ để đánh giá về tốc độ tăng doanh thu trong 6 tháng cuối năm của hai công ty không? Tại sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** độ dốc của đường gấp khúc chỉ so sánh được khi hai biểu đồ dùng cùng một khoảng chia trên trục tung; vì vậy phải đọc đúng số liệu từng tháng và xem hai trục chia như thế nào.\n\n**Bước 1.** Ý a: đọc số ghi trên từng điểm của mỗi đường gấp khúc theo thứ tự từ tháng 7 đến tháng 12 và ghi vào bảng.\n\n**Bước 2.** Ý b: nhìn hai trục tung xem mỗi vạch chia ứng với bao nhiêu tỉ đồng ở từng biểu đồ.\n\n**Bước 3.** Ý b: so sánh mức tăng thực tế giữa tháng 7 và tháng 12 của hai công ty để kết luận có thể dựa vào độ dốc hay không.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê doanh thu 6 tháng cuối năm (đơn vị: tỉ đồng):\n\nCông ty A: Tháng 7: $3$; Tháng 8: $5$; Tháng 9: $6$; Tháng 10: $6$; Tháng 11: $9$; Tháng 12: $11$.\n\nCông ty B: Tháng 7: $2$; Tháng 8: $4$; Tháng 9: $4$; Tháng 10: $5$; Tháng 11: $8$; Tháng 12: $10$.\n\nb) Không thể căn cứ vào độ dốc của hai đường gấp khúc để so sánh tốc độ tăng doanh thu.\n\nVì trục tung của hai biểu đồ chia khác nhau: ở biểu đồ A mỗi vạch chia ứng với $5$ tỉ đồng, ở biểu đồ B mỗi vạch chia ứng với $2$ tỉ đồng. Cùng một mức tăng thì đường ở biểu đồ B trông dốc hơn nhiều so với đường ở biểu đồ A.\n\nXét số liệu thực tế: doanh thu công ty A tăng $11-3=8$ (tỉ đồng), doanh thu công ty B tăng $10-2=8$ (tỉ đồng), hai công ty tăng bằng nhau về số tiền. Xét về tỉ lệ thì công ty B tăng từ $2$ lên $10$ (gấp $5$ lần), còn công ty A tăng từ $3$ lên $11$ (gấp khoảng $3{,}7$ lần).\n\nVậy muốn so sánh phải dựa vào số liệu cụ thể (hoặc vẽ hai biểu đồ cùng khoảng chia), không dựa vào độ dốc.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001852",
+  "loai": "tu_luan",
+  "de": "Cho các số thực $x$, $y$, $z$ thoả mãn $(x+y+z)(xy+yz+zx)=xyz$. Chứng minh rằng: $x^{2023}+y^{2023}+z^{2023}=(x+y+z)^{2023}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biến đổi giả thiết thành $(x+y)(y+z)(z+x)=0$, tức là có hai trong ba số đối nhau; số mũ $2023$ là số lẻ nên hai số đối nhau có luỹ thừa triệt tiêu.\n\n**Bước 1.** Khai triển $(x+y)(y+z)(z+x)$ và so sánh với $(x+y+z)(xy+yz+zx)-xyz$ để tìm mối liên hệ.\n\n**Bước 2.** Dùng giả thiết để suy ra tích $(x+y)(y+z)(z+x)$ bằng $0$, nên ít nhất một thừa số bằng $0$.\n\n**Bước 3.** Giả sử $x+y=0$, tính cả hai vế của đẳng thức cần chứng minh, chú ý luỹ thừa lẻ của hai số đối nhau.\n\n**Phần 2. Trình bày**\n\nTa có $(x+y)(y+z)(z+x)=x^2y+x^2z+xy^2+y^2z+z^2x+z^2y+2xyz$.\n\nLại có $(x+y+z)(xy+yz+zx)=x^2y+x^2z+xy^2+y^2z+z^2x+z^2y+3xyz$.\n\nDo đó $(x+y)(y+z)(z+x)=(x+y+z)(xy+yz+zx)-xyz$.\n\nTheo giả thiết $(x+y+z)(xy+yz+zx)=xyz$ nên $(x+y)(y+z)(z+x)=0$.\n\nSuy ra $x+y=0$ hoặc $y+z=0$ hoặc $z+x=0$.\n\nVai trò của $x$, $y$, $z$ như nhau nên giả sử $x+y=0$, tức $y=-x$.\n\nVì $2023$ là số lẻ nên $y^{2023}=(-x)^{2023}=-x^{2023}$.\n\nVế trái: $x^{2023}+y^{2023}+z^{2023}=x^{2023}-x^{2023}+z^{2023}=z^{2023}$.\n\nVế phải: $(x+y+z)^{2023}=(0+z)^{2023}=z^{2023}$.\n\nVậy $x^{2023}+y^{2023}+z^{2023}=(x+y+z)^{2023}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001853",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=(x-y)^2+2x(x+y)$.\na) Thu gọn biểu thức $A$.\nb) Tính giá trị biểu thức $A$ khi $x=1$ và $y=-3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển hằng đẳng thức bình phương của một hiệu và nhân đơn thức với đa thức, gộp các hạng tử đồng dạng; ý b thay số vào biểu thức đã thu gọn.\n\n**Bước 1.** Ý a: khai triển $(x-y)^2$ bằng hằng đẳng thức bình phương của một hiệu.\n\n**Bước 2.** Ý a: nhân $2x$ với từng hạng tử trong ngoặc $(x+y)$.\n\n**Bước 3.** Ý a: gộp các hạng tử đồng dạng và kiểm tra hạng tử $xy$ có triệt tiêu không.\n\n**Bước 4.** Ý b: thay $x=1$, $y=-3$ vào biểu thức đã thu gọn, chú ý bình phương của số âm.\n\n**Phần 2. Trình bày**\n\na) $A=(x-y)^2+2x(x+y)$\n\n$=x^2-2xy+y^2+2x^2+2xy$\n\n$=3x^2+y^2$\n\nVậy $A=3x^2+y^2$.\n\nb) Thay $x=1$, $y=-3$ vào $A=3x^2+y^2$ ta được:\n\n$A=3 \\cdot 1^2+(-3)^2=3+9=12$\n\nVậy $A=12$ khi $x=1$ và $y=-3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001854",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $16x^2-(x+1)^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức là hiệu của hai bình phương $(4x)^2$ và $(x+1)^2$.\n\n**Bước 1.** Viết $16x^2$ dưới dạng bình phương của một biểu thức.\n\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương cho hai biểu thức $4x$ và $x+1$.\n\n**Bước 3.** Bỏ ngoặc và thu gọn trong từng thừa số.\n\n**Phần 2. Trình bày**\n\n$16x^2-(x+1)^2$\n\n$=(4x)^2-(x+1)^2$\n\n$=(4x-x-1)(4x+x+1)$\n\n$=(3x-1)(5x+1)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001855",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2+4x-y^2-2y+3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $3=4-1$ để nhóm thành hai bình phương $(x+2)^2$ và $(y+1)^2$, đưa về hiệu hai bình phương.\n\n**Bước 1.** Tách hạng tử tự do $3$ thành $4-1$ để hai nhóm có thể hoàn thành bình phương.\n\n**Bước 2.** Nhóm $x^2+4x+4$ và $-(y^2+2y+1)$, nhận ra hai hằng đẳng thức bình phương.\n\n**Bước 3.** Viết dưới dạng hiệu hai bình phương rồi phân tích.\n\n**Phần 2. Trình bày**\n\n$x^2+4x-y^2-2y+3$\n\n$=(x^2+4x+4)-(y^2+2y+1)$\n\n$=(x+2)^2-(y+1)^2$\n\n$=(x+2-y-1)(x+2+y+1)$\n\n$=(x-y+1)(x+y+3)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001856",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3=\\dfrac{1}{4}x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chuyển hết các hạng tử sang một vế rồi đặt nhân tử chung $x$, phần còn lại là hiệu hai bình phương.\n\n**Bước 1.** Chuyển $\\dfrac{1}{4}x$ sang vế trái để vế phải bằng $0$.\n\n**Bước 2.** Đặt nhân tử chung $x$ và nhận ra $\\dfrac{1}{4}=\\left(\\dfrac{1}{2}\\right)^2$.\n\n**Bước 3.** Phân tích hiệu hai bình phương rồi cho từng thừa số bằng $0$.\n\n**Phần 2. Trình bày**\n\n$x^3=\\dfrac{1}{4}x$\n\n$x^3-\\dfrac{1}{4}x=0$\n\n$x\\left(x^2-\\dfrac{1}{4}\\right)=0$\n\n$x\\left(x-\\dfrac{1}{2}\\right)\\left(x+\\dfrac{1}{2}\\right)=0$\n\nDo đó $x=0$ hoặc $x=\\dfrac{1}{2}$ hoặc $x=-\\dfrac{1}{2}$.\n\nVậy $x=0$, $x=\\dfrac{1}{2}$ hoặc $x=-\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001857",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x^2+9)^2-36x^2=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là hiệu của hai bình phương $(x^2+9)^2$ và $(6x)^2$; mỗi thừa số sau đó lại là hằng đẳng thức bình phương.\n\n**Bước 1.** Viết $36x^2=(6x)^2$ để dùng hiệu hai bình phương.\n\n**Bước 2.** Phân tích thành tích hai nhân tử $(x^2+9-6x)$ và $(x^2+9+6x)$.\n\n**Bước 3.** Nhận ra mỗi nhân tử là bình phương của một hiệu hoặc một tổng, rồi cho từng nhân tử bằng $0$.\n\n**Phần 2. Trình bày**\n\n$(x^2+9)^2-36x^2=0$\n\n$(x^2+9)^2-(6x)^2=0$\n\n$(x^2+9-6x)(x^2+9+6x)=0$\n\n$(x-3)^2(x+3)^2=0$\n\nDo đó $x-3=0$ hoặc $x+3=0$.\n\nVậy $x=3$ hoặc $x=-3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001858",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3-2x^2-4x+8=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm hai hạng tử đầu và hai hạng tử sau để xuất hiện nhân tử chung $(x-2)$.\n\n**Bước 1.** Nhóm $x^3-2x^2$ và $-4x+8$ rồi đặt nhân tử chung trong từng nhóm.\n\n**Bước 2.** Đặt nhân tử chung $(x-2)$ cho cả hai nhóm.\n\n**Bước 3.** Phân tích $x^2-4$ và cho từng thừa số bằng $0$.\n\n**Phần 2. Trình bày**\n\n$x^3-2x^2-4x+8=0$\n\n$x^2(x-2)-4(x-2)=0$\n\n$(x-2)(x^2-4)=0$\n\n$(x-2)(x-2)(x+2)=0$\n\nDo đó $x-2=0$ hoặc $x+2=0$.\n\nVậy $x=2$ hoặc $x=-2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001859",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^3+9x^2-10x=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt nhân tử chung $x$, phần còn lại là tam thức bậc hai phân tích được bằng cách tách hạng tử.\n\n**Bước 1.** Đặt nhân tử chung $x$ cho cả ba hạng tử.\n\n**Bước 2.** Tách hạng tử $9x$ thành hai hạng tử để nhóm và phân tích $x^2+9x-10$.\n\n**Bước 3.** Cho từng thừa số bằng $0$ để tìm các giá trị của $x$.\n\n**Phần 2. Trình bày**\n\n$x^3+9x^2-10x=0$\n\n$x(x^2+9x-10)=0$\n\n$x(x^2-x+10x-10)=0$\n\n$x\\left[x(x-1)+10(x-1)\\right]=0$\n\n$x(x-1)(x+10)=0$\n\nDo đó $x=0$ hoặc $x=1$ hoặc $x=-10$.\n\nVậy $x=0$, $x=1$ hoặc $x=-10$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001860",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ xuất khẩu gạo của nước ta năm 2020.\na) Lập bảng thống kê cho biểu đồ trên.\nb) Biết rằng tổng lượng gạo xuất khẩu là $6{,}15$ triệu tấn. Hãy tính khối lượng gạo thơm nước ta xuất khẩu trong năm 2020.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu đồ quạt tròn cho tỉ lệ phần trăm từng loại gạo, nên khối lượng một loại bằng tỉ lệ phần trăm của loại đó nhân với tổng lượng.\n\n**Bước 1.** Ý a: đọc phần trăm ghi trên từng hình quạt và đối chiếu với chú thích màu để biết hình quạt ứng với loại gạo nào.\n\n**Bước 2.** Ý a: lập bảng gồm tên loại gạo và tỉ lệ phần trăm tương ứng.\n\n**Bước 3.** Ý b: tìm tỉ lệ phần trăm của gạo thơm rồi nhân với tổng lượng gạo xuất khẩu.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê tỉ lệ các loại gạo xuất khẩu của nước ta năm 2020:\n\nGạo trắng: $45\\%$; Gạo thơm: $26{,}80\\%$; Gạo nếp: $9\\%$; Gạo khác: $19\\%$.\n\nb) Gạo thơm chiếm $26{,}80\\%$ tổng lượng gạo xuất khẩu.\n\nKhối lượng gạo thơm xuất khẩu trong năm 2020 là:\n\n$6{,}15 \\cdot 26{,}8\\%=6{,}15 \\cdot 0{,}268=1{,}6482$ (triệu tấn).\n\nVậy khối lượng gạo thơm xuất khẩu khoảng $1{,}6482$ triệu tấn (xấp xỉ $1{,}65$ triệu tấn).",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001861",
+  "loai": "tu_luan",
+  "de": "Cho các số hữu tỉ $a$, $b$, $c$ thỏa mãn điều kiện $ab+bc+ca=3$. Chứng minh rằng biểu thức sau là bình phương của một số hữu tỉ: $S=\\dfrac{(a^2+3)(b^2+3)(c^2+3)}{16}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay số $3$ bằng $ab+bc+ca$ ở mỗi ngoặc, mỗi ngoặc trở thành một tích hai nhân tử, và tích ba ngoặc là một bình phương.\n\n**Bước 1.** Viết $a^2+3=a^2+ab+bc+ca$ rồi nhóm hạng tử để phân tích thành nhân tử.\n\n**Bước 2.** Làm tương tự với $b^2+3$ và $c^2+3$.\n\n**Bước 3.** Nhân ba kết quả để thấy mỗi thừa số xuất hiện hai lần.\n\n**Bước 4.** Viết $S$ dưới dạng bình phương của một biểu thức theo $a$, $b$, $c$ và kết luận nó hữu tỉ.\n\n**Phần 2. Trình bày**\n\nVì $ab+bc+ca=3$ nên:\n\n$a^2+3=a^2+ab+bc+ca=a(a+b)+c(a+b)=(a+b)(a+c)$\n\n$b^2+3=b^2+ab+bc+ca=b(b+a)+c(b+a)$ nên $b^2+3=(b+a)(b+c)$\n\n$c^2+3=c^2+ab+bc+ca=c(c+a)+b(c+a)$ nên $c^2+3=(c+a)(c+b)$\n\nDo đó $(a^2+3)(b^2+3)(c^2+3)=(a+b)^2(b+c)^2(c+a)^2$.\n\nSuy ra $S=\\dfrac{(a+b)^2(b+c)^2(c+a)^2}{16}=\\left[\\dfrac{(a+b)(b+c)(c+a)}{4}\\right]^2$.\n\nVì $a$, $b$, $c$ là các số hữu tỉ nên $\\dfrac{(a+b)(b+c)(c+a)}{4}$ cũng là số hữu tỉ.\n\nVậy $S$ là bình phương của một số hữu tỉ.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001862",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=9(x-2)(x+2)-(3x-1)^2$.\na) Thu gọn biểu thức $A$.\nb) Tính giá trị biểu thức $A$ khi $x=6$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhận ra $(x-2)(x+2)$ là hiệu hai bình phương và $(3x-1)^2$ là bình phương của một hiệu; sau khi thu gọn, hạng tử $x^2$ triệt tiêu nên ý b chỉ cần thay vào biểu thức bậc nhất.\n\n**Bước 1.** Ý a: khai triển $(x-2)(x+2)$ bằng hằng đẳng thức hiệu hai bình phương rồi nhân với $9$.\n\n**Bước 2.** Ý a: khai triển $(3x-1)^2$ bằng hằng đẳng thức bình phương của một hiệu.\n\n**Bước 3.** Ý a: bỏ ngoặc (chú ý dấu trừ đứng trước ngoặc thứ hai) và gộp các hạng tử đồng dạng.\n\n**Bước 4.** Ý b: thay $x=6$ vào biểu thức đã thu gọn ở ý a.\n\n**Phần 2. Trình bày**\n\na) $A=9(x-2)(x+2)-(3x-1)^2$\n\n$=9(x^2-4)-(9x^2-6x+1)$\n\n$=9x^2-36-9x^2+6x-1$\n\n$=6x-37$\n\nVậy $A=6x-37$.\n\nb) Thay $x=6$ vào $A=6x-37$ ta được:\n\n$A=6 \\cdot 6-37=36-37=-1$\n\nVậy $A=-1$ khi $x=6$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001863",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x(x-y)+2(x-y)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử có chung nhân tử là cả biểu thức trong ngoặc $(x-y)$.\n\n**Bước 1.** Nhận ra thừa số $(x-y)$ xuất hiện ở cả hai hạng tử.\n\n**Bước 2.** Đặt $(x-y)$ làm nhân tử chung ra ngoài, phần còn lại là tổng hai hạng tử đứng trước.\n\n**Bước 3.** Kiểm tra lại bằng cách nhân ngược ra xem có được đa thức ban đầu hay không.\n\n**Phần 2. Trình bày**\n\n$3x(x-y)+2(x-y)$\n\n$=(x-y)(3x+2)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001864",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^4+6x^3+7x^2-6x+1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết đa thức dưới dạng bình phương của một biểu thức bậc hai, bằng cách tách $7x^2=9x^2-2x^2$ để nhóm $x^4+6x^3+9x^2$ thành $(x^2+3x)^2$.\n\n**Bước 1.** Tách hạng tử $7x^2$ thành $9x^2-2x^2$ để ba hạng tử đầu tạo thành bình phương của một tổng.\n\n**Bước 2.** Viết ba hạng tử đầu là $(x^2+3x)^2$ và nhóm $-2x^2-6x$ thành $-2(x^2+3x)$.\n\n**Bước 3.** Đặt $t=x^2+3x$ thì đa thức có dạng $t^2-2t+1$, nhận ra bình phương của một hiệu.\n\n**Bước 4.** Thay $t$ trở lại để được dạng phân tích cuối cùng.\n\n**Phần 2. Trình bày**\n\n$x^4+6x^3+7x^2-6x+1$\n\n$=x^4+6x^3+9x^2-2x^2-6x+1$\n\n$=(x^2+3x)^2-2(x^2+3x)+1$\n\n$=(x^2+3x-1)^2$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001865",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x^2+25x=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái có nhân tử chung $x$, nên đưa về một tích bằng $0$.\n\n**Bước 1.** Đặt nhân tử chung $x$ cho hai hạng tử ở vế trái.\n\n**Bước 2.** Cho từng thừa số bằng $0$ để tìm các giá trị của $x$.\n\n**Bước 3.** Kết luận hai giá trị của $x$ vừa tìm được.\n\n**Phần 2. Trình bày**\n\n$x^2+25x=0$\n\n$x(x+25)=0$\n\nDo đó $x=0$ hoặc $x+25=0$.\n\n$x=0$ hoặc $x=-25$.\n\nVậy $x=0$ hoặc $x=-25$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001866",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $3x(x+3)-2x-6=0$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử $-2x-6$ có thể viết thành $-2(x+3)$, xuất hiện nhân tử chung $(x+3)$.\n\n**Bước 1.** Đặt $-2$ làm nhân tử chung của hai hạng tử $-2x-6$.\n\n**Bước 2.** Đặt nhân tử chung $(x+3)$ cho cả vế trái.\n\n**Bước 3.** Cho từng thừa số bằng $0$ và giải hai trường hợp.\n\n**Phần 2. Trình bày**\n\n$3x(x+3)-2x-6=0$\n\n$3x(x+3)-2(x+3)=0$\n\n$(x+3)(3x-2)=0$\n\nDo đó $x+3=0$ hoặc $3x-2=0$.\n\n$x=-3$ hoặc $x=\\dfrac{2}{3}$.\n\nVậy $x=-3$ hoặc $x=\\dfrac{2}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001867",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(2x+1)^2-x(x+4)=4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển bình phương của một tổng và nhân đơn thức; các hạng tử bậc nhất triệt tiêu, chỉ còn dạng $x^2$ bằng một số.\n\n**Bước 1.** Khai triển $(2x+1)^2$ bằng hằng đẳng thức bình phương của một tổng.\n\n**Bước 2.** Nhân $x$ với $(x+4)$ rồi bỏ ngoặc, chú ý dấu trừ đứng trước.\n\n**Bước 3.** Thu gọn vế trái, chuyển vế để được $x^2$ bằng một số.\n\n**Bước 4.** Tìm mọi số có bình phương bằng số đó.\n\n**Phần 2. Trình bày**\n\n$(2x+1)^2-x(x+4)=4$\n\n$4x^2+4x+1-x^2-4x=4$\n\n$3x^2+1=4$\n\n$3x^2=3$\n\n$x^2=1$\n\nDo đó $x=1$ hoặc $x=-1$.\n\nVậy $x=1$ hoặc $x=-1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001868",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $(x+3)(x^2-3x+9)-x^3-9x=0$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tích $(x+3)(x^2-3x+9)$ là hằng đẳng thức tổng hai lập phương, nên hạng tử $x^3$ triệt tiêu và còn lại biểu thức bậc nhất.\n\n**Bước 1.** Nhận ra $(x+3)(x^2-3x+9)$ có dạng tổng hai lập phương và viết kết quả.\n\n**Bước 2.** Bỏ ngoặc ở vế trái và triệt tiêu hạng tử $x^3$.\n\n**Bước 3.** Chuyển vế rồi chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$(x+3)(x^2-3x+9)-x^3-9x=0$\n\n$x^3+27-x^3-9x=0$\n\n$27-9x=0$\n\n$9x=27$\n\n$x=3$\n\nVậy $x=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001869",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ cột kép như hình vẽ.\na) Lập bảng thống kê trị giá xuất khẩu, nhập khẩu hàng hóa của nước ta trong quý I của giai đoạn 2020 – 2022 (đơn vị: tỉ USD).\nb) So với quý I năm 2020, trị giá xuất khẩu hàng hóa của nước ta trong quý I năm 2022 tăng hay giảm bao nhiêu phần trăm (làm tròn kết quả đến hàng phần mười)?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng số ghi trên đỉnh từng cột (cột đậm là xuất khẩu, cột trắng là nhập khẩu); phần trăm tăng bằng mức tăng chia cho giá trị ban đầu.\n\n**Bước 1.** Ý a: đọc số liệu trên từng cột theo từng quý và đối chiếu với chú thích để biết cột nào là xuất khẩu, cột nào là nhập khẩu.\n\n**Bước 2.** Ý a: ghi các số liệu vào bảng theo quý và theo loại.\n\n**Bước 3.** Ý b: tìm mức thay đổi của trị giá xuất khẩu giữa quý I/2022 và quý I/2020, rồi chia cho giá trị quý I/2020 và đổi sang phần trăm.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê (đơn vị: tỉ USD):\n\nQuý I/2020: Xuất khẩu $63{,}4$; Nhập khẩu $59{,}59$.\n\nQuý I/2021: Xuất khẩu $78{,}56$; Nhập khẩu $76{,}1$.\n\nQuý I/2022: Xuất khẩu $89{,}1$; Nhập khẩu $87{,}64$.\n\nb) Trị giá xuất khẩu quý I/2022 so với quý I/2020 tăng thêm:\n\n$89{,}1-63{,}4=25{,}7$ (tỉ USD).\n\nPhần trăm tăng: $\\dfrac{25{,}7}{63{,}4} \\cdot 100\\% \\approx 40{,}5\\%$.\n\nVậy trị giá xuất khẩu quý I năm 2022 tăng khoảng $40{,}5\\%$ so với quý I năm 2020.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001870",
+  "loai": "tra_loi_ngan",
+  "de": "Cho ba số thực $a$, $b$, $c$ khác $0$ thỏa mãn $\\dfrac{a^2}{bc}+\\dfrac{b^2}{ac}+\\dfrac{c^2}{ab}=3$ và $a+b+c \\neq 0$. Tính giá trị của biểu thức $P=\\dfrac{a^2+2b^2+c^2}{ab+2bc+ca}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quy đồng giả thiết thành $a^3+b^3+c^3=3abc$, dùng điều kiện $a+b+c \\neq 0$ để suy ra $a=b=c$.\n\n**Bước 1.** Quy đồng ba phân thức ở giả thiết về cùng mẫu $abc$ để được $a^3+b^3+c^3=3abc$.\n\n**Bước 2.** Phân tích $a^3+b^3+c^3-3abc$ thành tích của $(a+b+c)$ với một biểu thức bậc hai.\n\n**Bước 3.** Dùng $a+b+c \\neq 0$ để biểu thức bậc hai bằng $0$, rồi viết nó dưới dạng tổng các bình phương.\n\n**Bước 4.** Suy ra ba số bằng nhau và thay vào $P$.\n\n**Phần 2. Trình bày**\n\nTừ giả thiết: $\\dfrac{a^2}{bc}+\\dfrac{b^2}{ac}+\\dfrac{c^2}{ab}=\\dfrac{a^3+b^3+c^3}{abc}=3$, suy ra $a^3+b^3+c^3-3abc=0$.\n\nTa có $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)=a^3+b^3+c^3-3abc$ (khai triển: $a^3+ab^2+ac^2-a^2b-abc-a^2c+a^2b+b^3+bc^2-ab^2-b^2c-abc+a^2c+b^2c+c^3-abc-bc^2-ac^2=a^3+b^3+c^3-3abc$).\n\nDo đó $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)=0$.\n\nVì $a+b+c \\neq 0$ nên $a^2+b^2+c^2-ab-bc-ca=0$.\n\nSuy ra $\\dfrac{1}{2}\\left[(a-b)^2+(b-c)^2+(c-a)^2\\right]=0$.\n\nDo đó $(a-b)^2=(b-c)^2=(c-a)^2=0$, nên $a=b=c$.\n\nThay $b=c=a$ ($a \\neq 0$) vào $P$:\n\n$P=\\dfrac{a^2+2a^2+a^2}{a \\cdot a+2a \\cdot a+a \\cdot a}=\\dfrac{4a^2}{4a^2}=1$\n\nVậy $P=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001871",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $y^2-2y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả hai hạng tử đều chứa biến $y$, nên đặt $y$ làm nhân tử chung.\n\n**Bước 1.** Tìm nhân tử chung của hai hạng tử $y^2$ và $2y$.\n\n**Bước 2.** Viết mỗi hạng tử thành tích có chứa nhân tử chung rồi đặt nhân tử chung ra ngoài ngoặc.\n\n**Bước 3.** Nhân ngược lại để kiểm tra có trở về đa thức ban đầu hay không.\n\n**Phần 2. Trình bày**\n\n$y^2-2y$\n\n$=y \\cdot y-y \\cdot 2$\n\n$=y(y-2)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001872",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x^4-6x^3+3x^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt nhân tử chung $3x^2$ trước, phần còn lại trong ngoặc là một hằng đẳng thức.\n\n**Bước 1.** Tìm nhân tử chung của cả ba hạng tử: hệ số chung là 3 và luỹ thừa chung nhỏ nhất của $x$ là $x^2$.\n\n**Bước 2.** Đặt $3x^2$ ra ngoài ngoặc, các hạng tử còn lại viết trong ngoặc.\n\n**Bước 3.** Nhận ra biểu thức trong ngoặc có dạng bình phương của một hiệu rồi viết gọn.\n\n**Phần 2. Trình bày**\n\n$3x^4-6x^3+3x^2$\n\n$=3x^2(x^2-2x+1)$\n\n$=3x^2(x-1)^2$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001873",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $27x^2(y-1)-9x^3(1-y)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử có hai nhân tử $(y-1)$ và $(1-y)$ là hai biểu thức đối nhau; đổi dấu để chúng giống nhau.\n\n**Bước 1.** Nhận ra $1-y=-(y-1)$, nên đổi dấu hạng tử thứ hai để xuất hiện nhân tử chung $(y-1)$.\n\n**Bước 2.** Viết lại đa thức với nhân tử $(y-1)$ ở cả hai hạng tử.\n\n**Bước 3.** Đặt nhân tử chung $9x^2(y-1)$ ra ngoài ngoặc rồi viết phần còn lại.\n\n**Chú ý:** đổi dấu một nhân tử thì dấu trừ trước hạng tử đổi thành dấu cộng.\n\n**Phần 2. Trình bày**\n\n$27x^2(y-1)-9x^3(1-y)$\n\n$=27x^2(y-1)+9x^3(y-1)$\n\n$=9x^2(y-1)(3+x)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001874",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $y^3-2y^2+y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $y$ làm nhân tử chung thì trong ngoặc còn lại bình phương của một hiệu.\n\n**Bước 1.** Cả ba hạng tử đều chứa $y$ nên đặt $y$ ra ngoài ngoặc.\n\n**Bước 2.** Quan sát đa thức trong ngoặc: có dạng $A^2-2AB+B^2$ với $A=y$, $B=1$.\n\n**Bước 3.** Viết gọn đa thức trong ngoặc bằng hằng đẳng thức bình phương của một hiệu.\n\n**Phần 2. Trình bày**\n\n$y^3-2y^2+y$\n\n$=y(y^2-2y+1)$\n\n$=y(y-1)^2$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001875",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^3+6x^2+9x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $x$ ra ngoài, trong ngoặc còn lại bình phương của một tổng.\n\n**Bước 1.** Cả ba hạng tử đều chứa $x$ nên đặt $x$ làm nhân tử chung.\n\n**Bước 2.** Nhận ra đa thức trong ngoặc $x^2+6x+9$ có dạng $A^2+2AB+B^2$ với $A=x$, $B=3$.\n\n**Bước 3.** Viết gọn bằng hằng đẳng thức bình phương của một tổng.\n\n**Phần 2. Trình bày**\n\n$x^3+6x^2+9x$\n\n$=x(x^2+6x+9)$\n\n$=x(x+3)^2$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001876",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^3-2x^2y+xy^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $x$ làm nhân tử chung, phần trong ngoặc là bình phương của một hiệu hai biến.\n\n**Bước 1.** Cả ba hạng tử đều chứa $x$ nên đặt $x$ ra ngoài ngoặc.\n\n**Bước 2.** Nhận ra đa thức trong ngoặc $x^2-2xy+y^2$ có dạng $A^2-2AB+B^2$.\n\n**Bước 3.** Viết gọn bằng hằng đẳng thức bình phương của một hiệu.\n\n**Phần 2. Trình bày**\n\n$x^3-2x^2y+xy^2$\n\n$=x(x^2-2xy+y^2)$\n\n$=x(x-y)^2$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001877",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x(3-x)-x+3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử cuối $-x+3$ chính là $3-x$, trùng với nhân tử của hạng tử đầu.\n\n**Bước 1.** Viết lại $-x+3$ thành $3-x$ để thấy nhân tử $(3-x)$ xuất hiện ở cả hai nhóm.\n\n**Bước 2.** Coi $3-x$ là nhân tử chung của hai nhóm $x(3-x)$ và $1\\cdot(3-x)$.\n\n**Bước 3.** Đặt $(3-x)$ ra ngoài ngoặc và ghi phần còn lại.\n\n**Phần 2. Trình bày**\n\n$x(3-x)-x+3$\n\n$=x(3-x)+(3-x)$\n\n$=(3-x)(x+1)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001878",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $3x^2-5x-3xy+5y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm các hạng tử sao cho sau khi đặt nhân tử chung của từng nhóm thì hai nhóm có cùng nhân tử.\n\n**Bước 1.** Nhóm hai hạng tử đầu và hai hạng tử sau: $(3x^2-5x)$ và $(-3xy+5y)$.\n\n**Bước 2.** Đặt nhân tử chung từng nhóm, chú ý đặt $-y$ ở nhóm sau để xuất hiện nhân tử $(3x-5)$ giống nhóm đầu.\n\n**Bước 3.** Đặt nhân tử chung $(3x-5)$ ra ngoài ngoặc.\n\n**Phần 2. Trình bày**\n\n$3x^2-5x-3xy+5y$\n\n$=(3x^2-5x)-(3xy-5y)$\n\n$=x(3x-5)-y(3x-5)$\n\n$=(3x-5)(x-y)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001879",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-xy-10x+10y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm theo cặp để mỗi nhóm đều xuất hiện nhân tử $(x-y)$.\n\n**Bước 1.** Nhóm hai hạng tử đầu và hai hạng tử sau thành hai nhóm.\n\n**Bước 2.** Đặt $x$ ra ngoài nhóm đầu và đặt $-10$ ra ngoài nhóm sau để cùng xuất hiện nhân tử $(x-y)$.\n\n**Bước 3.** Đặt nhân tử chung $(x-y)$ ra ngoài ngoặc.\n\n**Phần 2. Trình bày**\n\n$x^2-xy-10x+10y$\n\n$=(x^2-xy)-(10x-10y)$\n\n$=x(x-y)-10(x-y)$\n\n$=(x-y)(x-10)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001880",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $2xy+x^2+y^2-16$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba hạng tử $x^2$, $2xy$, $y^2$ ghép thành bình phương của một tổng, rồi còn hiệu của hai bình phương.\n\n**Bước 1.** Sắp xếp lại và nhóm ba hạng tử $x^2+2xy+y^2$ vào một nhóm.\n\n**Bước 2.** Viết nhóm đó thành $(x+y)^2$ và viết 16 thành $4^2$ để có hiệu hai bình phương.\n\n**Bước 3.** Áp dụng hằng đẳng thức hiệu hai bình phương $A^2-B^2=(A-B)(A+B)$.\n\n**Phần 2. Trình bày**\n\n$2xy+x^2+y^2-16$\n\n$=(x^2+2xy+y^2)-16$\n\n$=(x+y)^2-4^2$\n\n$=(x+y-4)(x+y+4)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001881",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-y^2-4x-4y$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm $(x^2-y^2)$ dùng hằng đẳng thức, nhóm $(-4x-4y)$ đặt $-4$; hai nhóm cùng có nhân tử $(x+y)$.\n\n**Bước 1.** Nhóm hai hạng tử đầu thành $x^2-y^2$ và hai hạng tử sau thành $-(4x+4y)$.\n\n**Bước 2.** Phân tích $x^2-y^2$ bằng hằng đẳng thức hiệu hai bình phương, đặt $4$ ở nhóm sau.\n\n**Bước 3.** Đặt nhân tử chung $(x+y)$ ra ngoài ngoặc.\n\n**Phần 2. Trình bày**\n\n$x^2-y^2-4x-4y$\n\n$=(x^2-y^2)-(4x+4y)$\n\n$=(x-y)(x+y)-4(x+y)$\n\n$=(x+y)(x-y-4)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001882",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $9-4x^2+4xy-y^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba hạng tử $-4x^2+4xy-y^2$ là số đối của một bình phương, nên đưa chúng vào ngoặc có dấu trừ phía trước.\n\n**Bước 1.** Nhóm ba hạng tử cuối và đặt dấu trừ ra trước ngoặc để được $9-(4x^2-4xy+y^2)$.\n\n**Bước 2.** Nhận ra ngoặc là bình phương của một hiệu: $4x^2-4xy+y^2=(2x-y)^2$, và viết $9=3^2$.\n\n**Bước 3.** Áp dụng hằng đẳng thức hiệu hai bình phương rồi bỏ ngoặc ở mỗi nhân tử.\n\n**Chú ý:** khi đưa các hạng tử vào ngoặc có dấu trừ đứng trước thì phải đổi dấu tất cả hạng tử trong ngoặc.\n\n**Phần 2. Trình bày**\n\n$9-4x^2+4xy-y^2$\n\n$=9-(4x^2-4xy+y^2)$\n\n$=3^2-(2x-y)^2$\n\n$=(3-2x+y)(3+2x-y)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001883",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2+4x+3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách hạng tử $4x$ thành hai hạng tử sao cho nhóm lại có nhân tử chung.\n\n**Bước 1.** Tìm hai số có tích bằng hệ số tự do 3 và tổng bằng hệ số của $x$ là 4.\n\n**Bước 2.** Tách $4x$ thành tổng hai hạng tử theo hai số vừa tìm.\n\n**Bước 3.** Nhóm các hạng tử, đặt nhân tử chung của từng nhóm rồi đặt nhân tử chung của cả biểu thức.\n\n**Phần 2. Trình bày**\n\n$x^2+4x+3$\n\n$=x^2+x+3x+3$\n\n$=x(x+1)+3(x+1)$\n\n$=(x+1)(x+3)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001884",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $-x^2+2x+15$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt dấu trừ ra ngoài để hệ số của $x^2$ thành $1$, rồi tách hạng tử như thường.\n\n**Bước 1.** Đặt $-1$ ra ngoài ngoặc để được $-(x^2-2x-15)$.\n\n**Bước 2.** Trong ngoặc, tìm hai số có tích bằng $-15$ và tổng bằng $-2$, rồi tách hạng tử $-2x$.\n\n**Bước 3.** Nhóm các hạng tử và đặt nhân tử chung, nhớ giữ dấu trừ phía ngoài.\n\n**Phần 2. Trình bày**\n\n$-x^2+2x+15$\n\n$=-(x^2-2x-15)$\n\n$=-(x^2+3x-5x-15)$\n\n$=-[x(x+3)-5(x+3)]$\n\n$=-(x+3)(x-5)$\n\n$=(x+3)(5-x)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001885",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $2x^2+7x+5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hệ số của $x^2$ là 2 nên tìm hai số có tích bằng $2 \\cdot 5=10$ và tổng bằng 7 để tách hạng tử $7x$.\n\n**Bước 1.** Tính tích hệ số của $x^2$ với hệ số tự do rồi tìm hai số có tích đó và có tổng bằng hệ số của $x$.\n\n**Bước 2.** Tách $7x$ thành tổng hai hạng tử theo hai số vừa tìm.\n\n**Bước 3.** Nhóm các hạng tử, đặt nhân tử chung từng nhóm rồi đặt nhân tử chung của cả biểu thức.\n\n**Phần 2. Trình bày**\n\n$2x^2+7x+5$\n\n$=2x^2+2x+5x+5$\n\n$=2x(x+1)+5(x+1)$\n\n$=(x+1)(2x+5)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001886",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $2x^2+3x-5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm hai số có tích bằng $2 \\cdot (-5)=-10$ và tổng bằng 3 để tách hạng tử $3x$.\n\n**Bước 1.** Tính tích hệ số của $x^2$ với hệ số tự do rồi tìm hai số có tích đó và có tổng bằng 3.\n\n**Bước 2.** Tách $3x$ thành tổng hai hạng tử theo hai số vừa tìm.\n\n**Bước 3.** Nhóm các hạng tử, đặt nhân tử chung từng nhóm, rồi đặt nhân tử chung của cả biểu thức.\n\n**Phần 2. Trình bày**\n\n$2x^2+3x-5$\n\n$=2x^2-2x+5x-5$\n\n$=2x(x-1)+5(x-1)$\n\n$=(x-1)(2x+5)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001887",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^2-4x-5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm hai số có tích bằng $-5$ và tổng bằng $-4$ để tách hạng tử $-4x$.\n\n**Bước 1.** Liệt kê các cặp số có tích bằng $-5$ rồi chọn cặp có tổng bằng $-4$.\n\n**Bước 2.** Tách $-4x$ thành tổng hai hạng tử theo cặp số đó.\n\n**Bước 3.** Nhóm các hạng tử, đặt nhân tử chung từng nhóm rồi đặt nhân tử chung của cả biểu thức.\n\n**Phần 2. Trình bày**\n\n$x^2-4x-5$\n\n$=x^2+x-5x-5$\n\n$=x(x+1)-5(x+1)$\n\n$=(x+1)(x-5)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001888",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^3-3x^2+1-3x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép $x^3+1$ (tổng hai lập phương) với $-3x^2-3x$ (có nhân tử chung $-3x$) thì cả hai nhóm cùng chứa nhân tử $(x+1)$.\n\n**Bước 1.** Sắp xếp lại các hạng tử và nhóm thành $(x^3+1)$ và $(-3x^2-3x)$.\n\n**Bước 2.** Phân tích $x^3+1$ bằng hằng đẳng thức tổng hai lập phương và đặt $-3x$ ở nhóm sau.\n\n**Bước 3.** Đặt nhân tử chung $(x+1)$ ra ngoài rồi thu gọn nhân tử còn lại.\n\n**Phần 2. Trình bày**\n\n$x^3-3x^2+1-3x$\n\n$=(x^3+1)-(3x^2+3x)$\n\n$=(x+1)(x^2-x+1)-3x(x+1)$\n\n$=(x+1)(x^2-x+1-3x)$\n\n$=(x+1)(x^2-4x+1)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001889",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(a^2+1)^2-4a^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là hiệu hai bình phương vì $4a^2=(2a)^2$; sau đó mỗi nhân tử lại là một hằng đẳng thức.\n\n**Bước 1.** Viết $4a^2$ thành $(2a)^2$ để thấy hiệu hai bình phương.\n\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương để được tích hai ngoặc.\n\n**Bước 3.** Nhận ra mỗi ngoặc là bình phương của một hiệu hoặc một tổng rồi viết gọn.\n\n**Phần 2. Trình bày**\n\n$(a^2+1)^2-4a^2$\n\n$=(a^2+1)^2-(2a)^2$\n\n$=(a^2+1-2a)(a^2+1+2a)$\n\n$=(a-1)^2(a+1)^2$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001890",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^4+x^3+x+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm hai hạng tử đầu và hai hạng tử cuối; cả hai nhóm đều chứa nhân tử $(x+1)$.\n\n**Bước 1.** Nhóm $(x^4+x^3)$ và $(x+1)$ thành hai nhóm.\n\n**Bước 2.** Đặt $x^3$ ra ngoài nhóm đầu để xuất hiện nhân tử chung $(x+1)$.\n\n**Bước 3.** Đặt $(x+1)$ ra ngoài rồi phân tích tiếp nhân tử $x^3+1$ bằng hằng đẳng thức.\n\n**Phần 2. Trình bày**\n\n$x^4+x^3+x+1$\n\n$=x^3(x+1)+(x+1)$\n\n$=(x+1)(x^3+1)$\n\n$=(x+1)(x+1)(x^2-x+1)$\n\n$=(x+1)^2(x^2-x+1)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001891",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^4-x^3-x^2+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức có nghiệm $x=1$ (thay vào được 0) nên chia hết cho $(x-1)$; thêm bớt hạng tử $x$ để xuất hiện nhân tử $(x-1)$.\n\n**Bước 1.** Thử $x=1$ vào đa thức thấy bằng 0, nên dự đoán có nhân tử $(x-1)$.\n\n**Bước 2.** Thêm bớt hạng tử $x$: viết $x^4-x^3-x^2+x-x+1$ rồi nhóm bốn hạng tử đầu.\n\n**Bước 3.** Ở nhóm bốn hạng tử đầu, đặt $x$ ra ngoài và phân tích $x^3-x^2-x+1$ bằng cách nhóm cặp.\n\n**Bước 4.** Đặt nhân tử chung $(x-1)$ ra ngoài toàn biểu thức và thu gọn ngoặc còn lại.\n\n**Phần 2. Trình bày**\n\n$x^4-x^3-x^2+1$\n\n$=(x^4-x^3-x^2+x)-(x-1)$\n\n$=x(x^3-x^2-x+1)-(x-1)$\n\n$=x[x^2(x-1)-(x-1)]-(x-1)$\n\n$=x(x-1)(x^2-1)-(x-1)$\n\n$=(x-1)[x(x^2-1)-1]$\n\n$=(x-1)(x^3-x-1)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001892",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(2x+1)^2-(x-1)^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây đã là hiệu của hai bình phương với $A=2x+1$ và $B=x-1$.\n\n**Bước 1.** Xác định hai biểu thức $A$ và $B$ có bình phương xuất hiện trong đề.\n\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương, bỏ ngoặc ở từng nhân tử và đổi dấu cho đúng.\n\n**Bước 3.** Thu gọn mỗi nhân tử rồi đặt nhân tử chung nếu còn.\n\n**Chú ý:** khi bỏ ngoặc có dấu trừ đứng trước thì phải đổi dấu mọi hạng tử trong ngoặc.\n\n**Phần 2. Trình bày**\n\n$(2x+1)^2-(x-1)^2$\n\n$=[(2x+1)-(x-1)][(2x+1)+(x-1)]$\n\n$=(2x+1-x+1)(2x+1+x-1)$\n\n$=(x+2) \\cdot 3x$\n\n$=3x(x+2)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001893",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $x^4+4x^2-5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** coi $x^2$ như một biến mới; tách $4x^2=5x^2-x^2$ để nhóm được nhân tử $(x^2-1)$.\n\n**Bước 1.** Tìm hai số có tích bằng $-5$ và tổng bằng $4$ để tách hạng tử $4x^2$.\n\n**Bước 2.** Tách $4x^2=-x^2+5x^2$ rồi nhóm thành hai nhóm $(x^4-x^2)$ và $(5x^2-5)$.\n\n**Bước 3.** Đặt nhân tử chung $(x^2-1)$ ra ngoài rồi phân tích tiếp $x^2-1$ thành hiệu hai bình phương.\n\n**Phần 2. Trình bày**\n\n$x^4+4x^2-5$\n\n$=x^4-x^2+5x^2-5$\n\n$=x^2(x^2-1)+5(x^2-1)$\n\n$=(x^2-1)(x^2+5)$\n\n$=(x-1)(x+1)(x^2+5)$",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001894",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x^2-6x=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa vế trái về tích các nhân tử; tích bằng 0 thì ít nhất một thừa số bằng 0.\n\n**Bước 1.** Phân tích vế trái thành nhân tử bằng cách đặt $x$ làm nhân tử chung.\n\n**Bước 2.** Cho từng thừa số bằng 0 vì tích bằng 0 khi ít nhất một thừa số bằng 0.\n\n**Bước 3.** Giải từng trường hợp và kết luận các giá trị của $x$.\n\n**Phần 2. Trình bày**\n\n$x^2-6x=0$\n\n$x(x-6)=0$\n\nSuy ra $x=0$ hoặc $x-6=0$.\n\n$x=0$ hoặc $x=6$.\n\nVậy $x=0$ hoặc $x=6$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001895",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(3x-1)^2-(x+5)^2=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là hiệu hai bình phương nên phân tích thành tích hai nhân tử rồi cho từng nhân tử bằng 0.\n\n**Bước 1.** Nhận ra vế trái có dạng $A^2-B^2$ với $A=3x-1$ và $B=x+5$.\n\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương và thu gọn từng nhân tử.\n\n**Bước 3.** Cho từng nhân tử bằng 0, chuyển vế để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$(3x-1)^2-(x+5)^2=0$\n\n$[(3x-1)-(x+5)][(3x-1)+(x+5)]=0$\n\n$(2x-6)(4x+4)=0$\n\nSuy ra $2x-6=0$ hoặc $4x+4=0$.\n\n$2x=6$ hoặc $4x=-4$.\n\n$x=3$ hoặc $x=-1$.\n\nVậy $x=3$ hoặc $x=-1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001896",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $9x^2(x-1)=x-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** không chia hai vế cho $x-1$ vì có thể mất nghiệm; chuyển hết sang một vế rồi đặt nhân tử chung $(x-1)$.\n\n**Bước 1.** Chuyển $x-1$ sang vế trái để vế phải bằng 0.\n\n**Bước 2.** Đặt nhân tử chung $(x-1)$ rồi phân tích tiếp $9x^2-1$ bằng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm các giá trị của $x$.\n\n**Chú ý:** nếu chia hai vế cho $x-1$ thì mất nghiệm $x=1$.\n\n**Phần 2. Trình bày**\n\n$9x^2(x-1)=x-1$\n\n$9x^2(x-1)-(x-1)=0$\n\n$(x-1)(9x^2-1)=0$\n\n$(x-1)(3x-1)(3x+1)=0$\n\nSuy ra $x-1=0$ hoặc $3x-1=0$ hoặc $3x+1=0$.\n\n$x=1$ hoặc $x=\\dfrac{1}{3}$ hoặc $x=-\\dfrac{1}{3}$.\n\nVậy $x=1$; $x=\\dfrac{1}{3}$ hoặc $x=-\\dfrac{1}{3}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001897",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $x^2-4=(x-2)^2$.",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái $x^2-4$ là hiệu hai bình phương nên có nhân tử chung $(x-2)$ với vế phải.\n\n**Bước 1.** Phân tích vế trái $x^2-4$ thành tích $(x-2)(x+2)$ bằng hằng đẳng thức.\n\n**Bước 2.** Chuyển vế phải sang trái rồi đặt nhân tử chung $(x-2)$.\n\n**Bước 3.** Thu gọn ngoặc còn lại thì được tích của một số với $(x-2)$, từ đó tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x^2-4=(x-2)^2$\n\n$(x-2)(x+2)-(x-2)^2=0$\n\n$(x-2)[(x+2)-(x-2)]=0$\n\n$(x-2) \\cdot 4=0$\n\n$x-2=0$\n\n$x=2$\n\nVậy $x=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001898",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x+3-(x+3)^2=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử $x+3$ và $(x+3)^2$ có nhân tử chung $(x+3)$.\n\n**Bước 1.** Đặt nhân tử chung $(x+3)$ ra ngoài ngoặc.\n\n**Bước 2.** Thu gọn nhân tử còn lại bằng cách bỏ ngoặc và đổi dấu cho đúng.\n\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x+3-(x+3)^2=0$\n\n$(x+3)[1-(x+3)]=0$\n\n$(x+3)(-x-2)=0$\n\nSuy ra $x+3=0$ hoặc $-x-2=0$.\n\n$x=-3$ hoặc $x=-2$.\n\nVậy $x=-3$ hoặc $x=-2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001899",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x^3-0{,}36x=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $x$ làm nhân tử chung, nhân tử còn lại là hiệu hai bình phương vì $0{,}36=0{,}6^2$.\n\n**Bước 1.** Đặt $x$ ra ngoài ngoặc ở vế trái.\n\n**Bước 2.** Viết $0{,}36$ thành $0{,}6^2$ rồi phân tích hiệu hai bình phương.\n\n**Bước 3.** Cho từng nhân tử bằng 0 để tìm cả ba giá trị của $x$.\n\n**Phần 2. Trình bày**\n\n$x^3-0{,}36x=0$\n\n$x(x^2-0{,}36)=0$\n\n$x(x^2-0{,}6^2)=0$\n\n$x(x-0{,}6)(x+0{,}6)=0$\n\nSuy ra $x=0$ hoặc $x-0{,}6=0$ hoặc $x+0{,}6=0$.\n\n$x=0$ hoặc $x=0{,}6$ hoặc $x=-0{,}6$.\n\nVậy $x=0$; $x=0{,}6$ hoặc $x=-0{,}6$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001900",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $5x(x-2018)-x+2018=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $-x+2018=-(x-2018)$ nên hai nhóm có nhân tử chung $(x-2018)$.\n\n**Bước 1.** Nhóm hai hạng tử cuối và đặt dấu trừ ra ngoài để xuất hiện $(x-2018)$.\n\n**Bước 2.** Đặt nhân tử chung $(x-2018)$ ra ngoài ngoặc.\n\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm $x$.\n\n**Phần 2. Trình bày**\n\n$5x(x-2018)-x+2018=0$\n\n$5x(x-2018)-(x-2018)=0$\n\n$(x-2018)(5x-1)=0$\n\nSuy ra $x-2018=0$ hoặc $5x-1=0$.\n\n$x=2018$ hoặc $x=\\dfrac{1}{5}$.\n\nVậy $x=2018$ hoặc $x=\\dfrac{1}{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001901",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x(x-5)-4x+20=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $-4x+20=-4(x-5)$ nên hai nhóm có nhân tử chung $(x-5)$.\n\n**Bước 1.** Đặt $-4$ ra ngoài hai hạng tử cuối để xuất hiện nhân tử $(x-5)$.\n\n**Bước 2.** Đặt nhân tử chung $(x-5)$ ra ngoài ngoặc.\n\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x(x-5)-4x+20=0$\n\n$x(x-5)-4(x-5)=0$\n\n$(x-5)(x-4)=0$\n\nSuy ra $x-5=0$ hoặc $x-4=0$.\n\n$x=5$ hoặc $x=4$.\n\nVậy $x=5$ hoặc $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001902",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $5x(x-3)=x-3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chuyển $x-3$ sang vế trái rồi đặt nhân tử chung $(x-3)$, không chia hai vế cho $x-3$.\n\n**Bước 1.** Chuyển $x-3$ sang vế trái để vế phải bằng 0.\n\n**Bước 2.** Đặt nhân tử chung $(x-3)$ ra ngoài ngoặc.\n\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm $x$.\n\n**Phần 2. Trình bày**\n\n$5x(x-3)=x-3$\n\n$5x(x-3)-(x-3)=0$\n\n$(x-3)(5x-1)=0$\n\nSuy ra $x-3=0$ hoặc $5x-1=0$.\n\n$x=3$ hoặc $x=\\dfrac{1}{5}$.\n\nVậy $x=3$ hoặc $x=\\dfrac{1}{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001903",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x^3-\\dfrac{1}{4}x=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $x$ ra ngoài, nhân tử còn lại là hiệu hai bình phương vì $\\dfrac{1}{4}=\\left(\\dfrac{1}{2}\\right)^2$.\n\n**Bước 1.** Đặt $x$ làm nhân tử chung ở vế trái.\n\n**Bước 2.** Viết $\\dfrac{1}{4}$ thành $\\left(\\dfrac{1}{2}\\right)^2$ rồi phân tích hiệu hai bình phương.\n\n**Bước 3.** Cho từng nhân tử bằng 0 để tìm ba giá trị của $x$.\n\n**Phần 2. Trình bày**\n\n$x^3-\\dfrac{1}{4}x=0$\n\n$x\\left(x^2-\\dfrac{1}{4}\\right)=0$\n\n$x\\left(x-\\dfrac{1}{2}\\right)\\left(x+\\dfrac{1}{2}\\right)=0$\n\nSuy ra $x=0$ hoặc $x-\\dfrac{1}{2}=0$ hoặc $x+\\dfrac{1}{2}=0$.\n\n$x=0$ hoặc $x=\\dfrac{1}{2}$ hoặc $x=-\\dfrac{1}{2}$.\n\nVậy $x=0$; $x=\\dfrac{1}{2}$ hoặc $x=-\\dfrac{1}{2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001904",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x^2-7x+6=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách hạng tử $-7x$ thành hai hạng tử để phân tích vế trái thành tích hai nhân tử.\n\n**Bước 1.** Tìm hai số có tích bằng 6 và tổng bằng $-7$ để tách $-7x$.\n\n**Bước 2.** Nhóm các hạng tử và đặt nhân tử chung để đưa vế trái về tích.\n\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x^2-7x+6=0$\n\n$x^2-x-6x+6=0$\n\n$x(x-1)-6(x-1)=0$\n\n$(x-1)(x-6)=0$\n\nSuy ra $x-1=0$ hoặc $x-6=0$.\n\n$x=1$ hoặc $x=6$.\n\nVậy $x=1$ hoặc $x=6$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001905",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x^2-4+(x-2)^2=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x^2-4=(x-2)(x+2)$ nên hai hạng tử có nhân tử chung $(x-2)$.\n\n**Bước 1.** Phân tích vế trái $x^2-4$ thành tích $(x-2)(x+2)$ bằng hằng đẳng thức.\n\n**Bước 2.** Đặt nhân tử chung $(x-2)$ ra ngoài ngoặc và thu gọn nhân tử còn lại.\n\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x^2-4+(x-2)^2=0$\n\n$(x-2)(x+2)+(x-2)^2=0$\n\n$(x-2)[(x+2)+(x-2)]=0$\n\n$(x-2) \\cdot 2x=0$\n\nSuy ra $x-2=0$ hoặc $2x=0$.\n\n$x=2$ hoặc $x=0$.\n\nVậy $x=2$ hoặc $x=0$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001906",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $x^2-16-(x+4)^2=0$.",
+  "dap_an": "-4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x^2-16=(x-4)(x+4)$ nên hai hạng tử có nhân tử chung $(x+4)$.\n\n**Bước 1.** Phân tích $x^2-16$ thành tích $(x-4)(x+4)$ bằng hằng đẳng thức.\n\n**Bước 2.** Đặt nhân tử chung $(x+4)$ ra ngoài ngoặc, chú ý dấu trừ trước $(x+4)^2$.\n\n**Bước 3.** Thu gọn nhân tử còn lại thì chỉ còn tích của một số khác 0 với $(x+4)$, từ đó tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x^2-16-(x+4)^2=0$\n\n$(x-4)(x+4)-(x+4)^2=0$\n\n$(x+4)[(x-4)-(x+4)]=0$\n\n$(x+4) \\cdot (-8)=0$\n\n$x+4=0$\n\n$x=-4$\n\nVậy $x=-4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001907",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $x^2+x-2=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách hạng tử $x$ thành hai hạng tử để phân tích vế trái thành tích.\n\n**Bước 1.** Tìm hai số có tích bằng $-2$ và tổng bằng 1 để tách hạng tử $x$.\n\n**Bước 2.** Nhóm các hạng tử và đặt nhân tử chung để đưa vế trái về tích.\n\n**Bước 3.** Cho từng nhân tử bằng 0 và tìm $x$.\n\n**Phần 2. Trình bày**\n\n$x^2+x-2=0$\n\n$x^2-x+2x-2=0$\n\n$x(x-1)+2(x-1)=0$\n\n$(x-1)(x+2)=0$\n\nSuy ra $x-1=0$ hoặc $x+2=0$.\n\n$x=1$ hoặc $x=-2$.\n\nVậy $x=1$ hoặc $x=-2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001908",
+  "loai": "tu_luan",
+  "de": "Theo WHO khuyến cáo, thuốc lá điện tử (làm nóng) tạo ra chất khí độc hại, có nhiều chất độc giống như trong khói thuốc lá điếu thông thường.\na) Em thu thập dữ liệu các chất độc hại đó bằng cách nào? Cách thu thập đó là trực tiếp hay gián tiếp.\nb) Em hãy thu thập thêm các dữ liệu về tác hại của thuốc lá điện tử và cho biết các dữ liệu đó có phải là số liệu hay không, hay là loại dữ liệu gì?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân biệt hai cách thu thập dữ liệu (trực tiếp là tự đo, tự khảo sát; gián tiếp là lấy từ nguồn đã có) và hai loại dữ liệu (số liệu hay không phải số liệu).\n\n**Bước 1.** Ý a: xem em có tự đo đạc, thí nghiệm hay khảo sát để lấy dữ liệu về chất độc hại không, hay chỉ tìm trong tài liệu đã được công bố.\n\n**Bước 2.** Từ đó kết luận cách thu thập là trực tiếp hay gián tiếp, kèm một nguồn cụ thể.\n\n**Bước 3.** Ý b: nêu hai ba dữ liệu về tác hại, trong đó có cả dữ liệu là số (tỉ lệ, số lượng) và dữ liệu là chữ (tên chất, tên bệnh).\n\n**Bước 4.** Phân loại từng dữ liệu: dữ liệu là số thì là số liệu; dữ liệu mô tả bằng lời, phân loại thì không phải số liệu (dữ liệu định tính).\n\n**Phần 2. Trình bày**\n\na) Em tìm các thông tin về chất độc hại trong khí thải của thuốc lá điện tử trên trang web của Tổ chức Y tế Thế giới (WHO), các báo cáo của Bộ Y tế hoặc báo chí chính thống.\n\nEm không tự đo đạc hay làm thí nghiệm để lấy dữ liệu mà lấy từ nguồn đã được người khác công bố, nên đây là cách thu thập dữ liệu gián tiếp.\n\nb) Một số dữ liệu em thu thập thêm:\n\n- Tỉ lệ học sinh từng dùng thuốc lá điện tử trong một khảo sát của một trường (ví dụ dữ liệu dạng \"tỉ lệ phần trăm\"): đây là số liệu (dữ liệu định lượng).\n\n- Số học sinh bị ho kéo dài sau khi dùng thuốc lá điện tử: đây là số liệu.\n\n- Tên các chất có hại trong khí thải (nicotine, các hợp chất gây ung thư…): đây không phải là số liệu mà là dữ liệu định tính (phân loại, mô tả bằng lời).\n\n- Các bệnh có thể gặp khi dùng (viêm đường hô hấp, nghiện nicotine…): không phải số liệu, là dữ liệu định tính.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ },
+ {
+  "ma_cau": "T1080000001909",
+  "loai": "tu_luan",
+  "de": "Biểu đồ sau đây cho biết số lượng quạt máy mà một cửa hàng đã bán được trong năm vừa qua:\na) Tính tổng số quạt máy bán được trong năm vừa qua.\nb) Tìm ba tháng bán được nhiều quạt máy nhất? Tìm ba tháng bán được ít quạt máy nhất?\nc) Bạn Cường kết luận rằng: Cửa hàng buôn bán tốt vào các tháng mùa hè. Em hãy cho biết bạn Cường kết luận đúng hay sai?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc số liệu từng tháng từ biểu đồ đoạn thẳng, lập danh sách đủ 12 giá trị rồi mới tính và so sánh.\n\n**Bước 1.** Đọc giá trị ở từng điểm trên biểu đồ (ghi sẵn số bên cạnh mỗi điểm) và liệt kê 12 số liệu theo tháng.\n\n**Bước 2.** Ý a: cộng 12 số liệu đó để được tổng số quạt bán trong năm.\n\n**Bước 3.** Ý b: sắp xếp các số liệu theo thứ tự rồi lấy ba số lớn nhất và ba số nhỏ nhất, ghi kèm tháng tương ứng.\n\n**Bước 4.** Ý c: xác định các tháng mùa hè rồi so sánh số quạt bán các tháng đó với các tháng còn lại để kết luận.\n\n**Phần 2. Trình bày**\n\nSố quạt bán được theo từng tháng (từ tháng 1 đến tháng 12): 25; 35; 30; 120; 140; 150; 130; 140; 80; 50; 35; 20.\n\na) Tổng số quạt máy bán được trong năm là:\n\n$25+35+30+120+140+150+130+140+80+50+35+20=955$ (chiếc).\n\nb) Ba tháng bán được nhiều quạt nhất là tháng 6 (150 chiếc), tháng 5 và tháng 8 (cùng 140 chiếc).\n\nBa tháng bán được ít quạt nhất là tháng 12 (20 chiếc), tháng 1 (25 chiếc) và tháng 3 (30 chiếc).\n\nc) Mùa hè gồm các tháng 5, 6, 7, 8 (có thể tính tháng 6, 7, 8) bán được lần lượt 140; 150; 130; 140 chiếc, đều từ 130 chiếc trở lên và cao hơn hẳn các tháng còn lại (trừ tháng 4 bán 120 chiếc nhưng vẫn thấp hơn).\n\nVậy kết luận của bạn Cường là đúng.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Mỹ Đình I, Hà Nội"
+ }
+]

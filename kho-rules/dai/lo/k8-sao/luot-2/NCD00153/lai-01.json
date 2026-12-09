@@ -1,0 +1,25 @@
+[
+ {
+  "ma_cau": "T1080000002381",
+  "loai": "tra_loi_ngan",
+  "de": "Khu vườn nhà bác Xuân có dạng hình vuông. Bác Xuân muốn dành một mảnh đất hình chữ nhật ở góc khu vườn để trồng rau. Biết diện tích của mảnh đất không trồng rau bằng $475\\,m^2$. Tính độ dài cạnh $x$ (m) của khu vườn đó.",
+  "dap_an": "25",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích phần không trồng rau bằng diện tích cả vườn trừ diện tích mảnh trồng rau; mảnh trồng rau có hai cạnh viết được theo $x$.\n\n**Bước 1.** Đọc hình để tìm hai cạnh của mảnh rau: mỗi cạnh bằng $x$ trừ đi đoạn nằm ngoài mảnh rau trên cạnh đó.\n\n**Bước 2.** Lập đẳng thức: diện tích vườn trừ diện tích mảnh rau bằng $475$.\n\n**Bước 3.** Khai triển, các hạng tử $x^2$ triệt tiêu, còn lại biểu thức bậc nhất của $x$.\n\n**Bước 4.** Giải ra $x$ và đối chiếu điều kiện $x$ phải lớn hơn $15$.\n\n**Phần 2. Trình bày**\n\nKhu vườn hình vuông cạnh $x$ (m), điều kiện $x>15$, nên diện tích là $x^2$ ($m^2$).\n\nMảnh đất trồng rau là hình chữ nhật có hai cạnh là $x-15$ (m) và $x-10$ (m), diện tích là $(x-15)(x-10)$ ($m^2$).\n\nDiện tích mảnh đất không trồng rau là $475\\,m^2$ nên:\n\n$x^2-(x-15)(x-10)=475$\n\n$x^2-(x^2-25x+150)=475$\n\n$x^2-x^2+25x-150=475$\n\n$25x=625$\n\n$x=25$\n\nGiá trị $x=25$ thoả mãn $x>15$.\n\nVậy cạnh khu vườn là $25$ m.",
+  "co_hinh": true,
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội"
+ },
+ {
+  "ma_cau": "T108000000244",
+  "loai": "tu_luan",
+  "de": "Khu vườn của nhà bác Trường có dạng hình vuông. Bác Trường muốn dành một mảnh đất có dạng hình chữ nhật ở góc khu vườn để trồng rau (như hình bên). Biết diện tích mảnh đất không trồng rau bằng $475$ ($m^2$).\na) Viết biểu thức biểu thị chiều dài, chiều rộng và diện tích mảnh đất trồng rau.\nb) Tính kích thước $x$ của khu vườn hình vuông.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích phần **không** trồng rau bằng diện tích cả khu vườn trừ diện tích mảnh trồng rau; khi trừ, hạng tử $x^2$ triệt tiêu nên chỉ còn một biểu thức bậc nhất theo $x$.\n\n**Bước 1.** Ý a: đọc hình, chiều dài và chiều rộng mảnh đất trồng rau bằng cạnh $x$ của vườn trừ đi phần $10$ m ở phía trên và phần $15$ m ở phía trái.\n\n**Bước 2.** Ý a: so sánh hai biểu thức vừa có để biết cạnh nào dài hơn (chiều dài), rồi nhân chiều dài với chiều rộng, thực hiện nhân đa thức với đa thức.\n\n**Bước 3.** Ý b: viết diện tích phần không trồng rau bằng diện tích khu vườn trừ diện tích mảnh trồng rau, bỏ ngoặc và thu gọn.\n\n**Bước 4.** Ý b: cho biểu thức vừa thu gọn bằng $475$ theo đề, rồi chuyển vế và chia để tìm $x$.\n\n**Chú ý:** khi lấy diện tích khu vườn trừ diện tích mảnh trồng rau, trước ngoặc là dấu trừ nên khi bỏ ngoặc phải đổi dấu mọi hạng tử bên trong; chiều dài là cạnh lớn hơn trong hai cạnh.\n\n**Phần 2. Trình bày**\n\na) Chiều dài mảnh đất trồng rau là $x-10$ (m).\n\nChiều rộng mảnh đất trồng rau là $x-15$ (m).\n\nDiện tích mảnh đất trồng rau là:\n\n$(x-10)(x-15)=x^2-15x-10x+150=x^2-25x+150$ ($m^2$)\n\nb) Diện tích khu vườn hình vuông là $x^2$ ($m^2$).\n\nDiện tích phần không trồng rau là:\n\n$x^2-(x^2-25x+150)=x^2-x^2+25x-150=25x-150$ ($m^2$)\n\nTheo đề, diện tích phần không trồng rau bằng $475$ ($m^2$) nên:\n\n$25x-150=475$\n\n$25x=475+150=625$\n\n$x=625:25=25$\n\nVậy khu vườn hình vuông có cạnh $x=25$ (m).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T108000000635",
+  "loai": "tra_loi_ngan",
+  "de": "Vận dụng hằng đẳng thức: Tính $C=-x^4+18x^3+18x^2+18x-161$ tại $x=19$.",
+  "dap_an": "-180",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** với $x=19$ thì hệ số 18 chính là $x-1$, nên viết thay mỗi hệ số 18 bằng $x-1$ để các luỹ thừa của $x$ triệt tiêu lẫn nhau.\n\n**Bước 1.** Nhận ra thay trực tiếp $x=19$ sẽ phải tính $19^4$ và $19^3$ rất lớn, nên tìm mối liên hệ giữa hệ số 18 và giá trị $x=19$.\n\n**Bước 2.** Vì $18=19-1=x-1$ nên thay ba hệ số 18 bằng $x-1$ rồi nhân $(x-1)$ với từng luỹ thừa của $x$ để bỏ ngoặc.\n\n**Bước 3.** Thu gọn: các hạng tử bậc cao đối nhau nên triệt tiêu từng đôi một, chỉ còn một hạng tử chứa $x$ và số hạng tự do.\n\n**Bước 4.** Thay $x=19$ vào biểu thức rất gọn vừa nhận được rồi tính.\n\n**Phần 2. Trình bày**\n\nVì $x=19$ nên $18=x-1$. Khi đó:\n\n$C=-x^4+(x-1)x^3+(x-1)x^2+(x-1)x-161$\n\n$=-x^4+x^4-x^3+x^3-x^2+x^2-x-161$\n\n$=-x-161$.\n\nThay $x=19$ ta được:\n\n$C=-19-161=-180$.\n\nVậy $C=-180$."
+ }
+]

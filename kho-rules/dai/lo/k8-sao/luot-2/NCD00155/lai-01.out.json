@@ -1,0 +1,4 @@
+[
+ {"ma_cau": "T1080000001663", "dang_bai_id": "NDB00981", "chac": "vua", "ly_do": "(b) Khai triển HĐT ra bậc ba 3x(2x²−x−3)=0, rút x rồi tách tam thức; hai dạng cùng hợp.", "dang_bai_id_2": "NDB00979", "ly_do_2": "Bước tạo tích đầu tiên là rút nhân tử chung 3x."},
+ {"ma_cau": "T1080000001841", "dang_bai_id": "NDB00981", "chac": "cao", "ly_do": "Khai triển HĐT ra tam thức 2x²−x−10=0 không bình phương đúng, phải tách (C#2)."}
+]

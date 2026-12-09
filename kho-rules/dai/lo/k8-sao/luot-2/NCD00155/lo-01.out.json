@@ -1,0 +1,448 @@
+[
+ {
+  "ma_cau": "T1080000001104",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, rút cụm x+3 làm nhân tử chung rồi tích bằng 0"
+ },
+ {
+  "ma_cau": "T1080000001404",
+  "dang_bai_id": "NDB00976",
+  "chac": "vua",
+  "ly_do": "Nhóm 2-2 rồi lộ x²-4; sổ B và C#1 chưa thống nhất",
+  "dang_bai_id_2": "NDB00977",
+  "ly_do_2": "Có hiệu hai bình phương ở bước sau"
+ },
+ {
+  "ma_cau": "T1080000001554",
+  "dang_bai_id": "NDB00979",
+  "chac": "vua",
+  "ly_do": "Tìm x: HĐT lộ nhân tử chung 3x+4 rồi đặt chung",
+  "dang_bai_id_2": "NDB00980",
+  "ly_do_2": "Dùng hiệu hai bình phương, mô tả 00980 cho phép"
+ },
+ {
+  "ma_cau": "T1080000001560",
+  "dang_bai_id": "NDB00981",
+  "chac": "cao",
+  "ly_do": "Tìm x, tam thức 8x²+30x+7 phải tách"
+ },
+ {
+  "ma_cau": "T1080000001561",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Tìm x, nhóm 2-2 sẵn có 4 hạng tử"
+ },
+ {
+  "ma_cau": "T1080000001571",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút nhân tử chung đơn thức 3x"
+ },
+ {
+  "ma_cau": "T1080000001572",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "Có sẵn ngoặc chung (x+2y)"
+ },
+ {
+  "ma_cau": "T1080000001573",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút đơn thức chung 3xy"
+ },
+ {
+  "ma_cau": "T1080000001574",
+  "dang_bai_id": "NDB00976",
+  "chac": "cao",
+  "ly_do": "Bốn đơn thức rời, nhóm 2-2"
+ },
+ {
+  "ma_cau": "T1080000001575",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "Đổi dấu 1-x để lộ ngoặc chung x-1"
+ },
+ {
+  "ma_cau": "T1080000001576",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "Đổi dấu y-x, ngoặc chung x-y"
+ },
+ {
+  "ma_cau": "T1080000001577",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001578",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3-1 thành hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001579",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút đơn thức chung 3xy"
+ },
+ {
+  "ma_cau": "T1080000001580",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3-1 thành hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001581",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3-1 thành hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001582",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "Rút 3 rồi gom 3-1 HĐT, HĐT là bước chính",
+  "dang_bai_id_2": "NDB00470",
+  "ly_do_2": "Bước đầu là rút nhân tử chung 3"
+ },
+ {
+  "ma_cau": "T1080000001583",
+  "dang_bai_id": "NDB00976",
+  "chac": "vua",
+  "ly_do": "Nhóm 2-2 rồi lộ x²-9; sổ B và C#1 chưa thống nhất",
+  "dang_bai_id_2": "NDB00977",
+  "ly_do_2": "Có hiệu hai bình phương ở bước sau"
+ },
+ {
+  "ma_cau": "T1080000001584",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Năm hạng tử nhóm theo bậc dùng HĐT"
+ },
+ {
+  "ma_cau": "T1080000001585",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001586",
+  "dang_bai_id": "NDB00475",
+  "chac": "cao",
+  "ly_do": "Tam thức hệ số x² là 1, tách"
+ },
+ {
+  "ma_cau": "T1080000001587",
+  "dang_bai_id": "NDB00476",
+  "chac": "cao",
+  "ly_do": "Tam thức hệ số x² khác 1, tách"
+ },
+ {
+  "ma_cau": "T1080000001588",
+  "dang_bai_id": "NDB00475",
+  "chac": "cao",
+  "ly_do": "Tam thức hệ số x² là 1, tách"
+ },
+ {
+  "ma_cau": "T1080000001589",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Tách x³-27 hiệu hai lập phương làm bước tạo tích"
+ },
+ {
+  "ma_cau": "T1080000001590",
+  "dang_bai_id": "NDB00978",
+  "chac": "cao",
+  "ly_do": "Cụm x²+2x lặp lại, đặt ẩn phụ"
+ },
+ {
+  "ma_cau": "T1080000001591",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm 2-2 có cặp hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001592",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm 2-2 có cặp hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001593",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3-1 thành hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001594",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Tách x³+1 tổng hai lập phương làm bước tạo tích"
+ },
+ {
+  "ma_cau": "T1080000001595",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001596",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3-1 thành hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001597",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Tách x³-8 hiệu hai lập phương làm bước tạo tích"
+ },
+ {
+  "ma_cau": "T1080000001598",
+  "dang_bai_id": "NDB00977",
+  "chac": "vua",
+  "ly_do": "x³+27 tổng hai lập phương lộ nhân tử chung",
+  "dang_bai_id_2": "NDB00472",
+  "ly_do_2": "Hạng tử sau là tích có ngoặc x+3"
+ },
+ {
+  "ma_cau": "T1080000001599",
+  "dang_bai_id": "NDB00978",
+  "chac": "cao",
+  "ly_do": "Cụm x²+y lặp lại, đặt ẩn phụ"
+ },
+ {
+  "ma_cau": "T1080000001603",
+  "dang_bai_id": "NDB00979",
+  "chac": "vua",
+  "ly_do": "Tìm x: HĐT x²-9 lộ nhân tử chung x+3 hai vế",
+  "dang_bai_id_2": "NDB00980",
+  "ly_do_2": "Dùng hiệu hai bình phương rồi chung"
+ },
+ {
+  "ma_cau": "T1080000001605",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, rút 4x rồi HĐT, C#7"
+ },
+ {
+  "ma_cau": "T1080000001607",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, rút cụm x+4 làm nhân tử chung"
+ },
+ {
+  "ma_cau": "T1080000001608",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "A²=B² với B chứa x"
+ },
+ {
+  "ma_cau": "T1080000001609",
+  "dang_bai_id": "NDB00979",
+  "chac": "vua",
+  "ly_do": "Tìm x: tổng lập phương lộ chung x+3 rồi rút",
+  "dang_bai_id_2": "NDB00980",
+  "ly_do_2": "Dùng HĐT lập phương trước khi đặt chung"
+ },
+ {
+  "ma_cau": "T1080000001610",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Tìm x, nhóm 2-2 bốn hạng tử sẵn có"
+ },
+ {
+  "ma_cau": "T1080000001611",
+  "dang_bai_id": "NDB00981",
+  "chac": "vua",
+  "ly_do": "Rút x rồi tách tam thức, dạng sau thắng",
+  "dang_bai_id_2": "NDB00979",
+  "ly_do_2": "Bước đầu rút nhân tử chung x"
+ },
+ {
+  "ma_cau": "T1080000001612",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "Tìm x, nhóm 2-2 bốn hạng tử sẵn có"
+ },
+ {
+  "ma_cau": "T1080000001613",
+  "dang_bai_id": "NDB00980",
+  "chac": "vua",
+  "ly_do": "Nhóm x³-8 hiệu lập phương rồi đặt chung",
+  "dang_bai_id_2": "NDB00982",
+  "ly_do_2": "Bậc ba có nghiệm x=2, có thể nhẩm"
+ },
+ {
+  "ma_cau": "T1080000001615",
+  "dang_bai_id": "NDB00979",
+  "chac": "vua",
+  "ly_do": "Tìm x: HĐT (x-3)² lộ nhân tử chung x-3 sau đổi dấu",
+  "dang_bai_id_2": "NDB00980",
+  "ly_do_2": "Dùng HĐT trước khi đặt chung"
+ },
+ {
+  "ma_cau": "T1080000001616",
+  "dang_bai_id": "NDB00979",
+  "chac": "vua",
+  "ly_do": "Tìm x: tổng lập phương lộ chung x+3 rồi rút",
+  "dang_bai_id_2": "NDB00980",
+  "ly_do_2": "Dùng HĐT lập phương trước khi đặt chung"
+ },
+ {
+  "ma_cau": "T1080000001617",
+  "dang_bai_id": "NDB00979",
+  "chac": "vua",
+  "ly_do": "Tìm x: HĐT (x-2)² lộ nhân tử chung x-2 hai vế",
+  "dang_bai_id_2": "NDB00980",
+  "ly_do_2": "Dùng HĐT trước khi đặt chung"
+ },
+ {
+  "ma_cau": "T1080000001637",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút nhân tử chung đơn thức x²"
+ },
+ {
+  "ma_cau": "T1080000001638",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút y, ngoặc là HĐT nhìn thấy ngay, C#1"
+ },
+ {
+  "ma_cau": "T1080000001639",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút x, ngoặc là HĐT nhìn thấy ngay, C#1"
+ },
+ {
+  "ma_cau": "T1080000001640",
+  "dang_bai_id": "NDB00472",
+  "chac": "vua",
+  "ly_do": "Phân tích x²-1 để lộ ngoặc chung x-1",
+  "dang_bai_id_2": "NDB00977",
+  "ly_do_2": "Dùng hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001641",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "Đổi dấu y-x, ngoặc chung x-y"
+ },
+ {
+  "ma_cau": "T1080000001642",
+  "dang_bai_id": "NDB00472",
+  "chac": "cao",
+  "ly_do": "Ngoặc chung sẵn có x+1"
+ },
+ {
+  "ma_cau": "T1080000001643",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút x, ngoặc là HĐT nhìn thấy ngay, C#1"
+ },
+ {
+  "ma_cau": "T1080000001644",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Nhóm (x+y) với hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001645",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Tam thức bình phương đúng, C#2"
+ },
+ {
+  "ma_cau": "T1080000001646",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Gom 3-1 thành hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001647",
+  "dang_bai_id": "NDB00977",
+  "chac": "cao",
+  "ly_do": "Hiệu hai bình phương"
+ },
+ {
+  "ma_cau": "T1080000001648",
+  "dang_bai_id": "NDB00476",
+  "chac": "cao",
+  "ly_do": "Tam thức hệ số x² khác 1, tách"
+ },
+ {
+  "ma_cau": "T1080000001649",
+  "dang_bai_id": "NDB00476",
+  "chac": "cao",
+  "ly_do": "Tam thức hệ số x² khác 1, tách"
+ },
+ {
+  "ma_cau": "T1080000001650",
+  "dang_bai_id": "NDB00475",
+  "chac": "cao",
+  "ly_do": "Trùng phương x⁴+bx²+c, C#6"
+ },
+ {
+  "ma_cau": "T1080000001651",
+  "dang_bai_id": "NDB00476",
+  "chac": "cao",
+  "ly_do": "Hệ số x² âm, đặt dấu trừ rồi tách"
+ },
+ {
+  "ma_cau": "T1080000001652",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, 4046=2·2023 lộ ngoặc chung x-2023"
+ },
+ {
+  "ma_cau": "T1080000001654",
+  "dang_bai_id": "NDB00980",
+  "chac": "cao",
+  "ly_do": "A²=B² với B chứa x"
+ },
+ {
+  "ma_cau": "T1080000001655",
+  "dang_bai_id": "NDB00979",
+  "chac": "cao",
+  "ly_do": "Tìm x, rút x rồi HĐT, C#7"
+ },
+ {
+  "ma_cau": "T1080000001706",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút nhân tử chung đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001707",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút nhân tử chung đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001708",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút nhân tử chung đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001709",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút nhân tử chung đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001710",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút nhân tử chung đơn thức"
+ },
+ {
+  "ma_cau": "T1080000001711",
+  "dang_bai_id": "NDB00470",
+  "chac": "cao",
+  "ly_do": "Rút nhân tử chung đơn thức"
+ }
+]

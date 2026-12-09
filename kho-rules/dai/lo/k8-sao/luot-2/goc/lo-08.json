@@ -1,0 +1,570 @@
+[
+ {
+  "ma_cau": "T1080000002169",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{6x+48}{7x-7}:\\dfrac{x^2-64}{x^2-2x+1}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích thành nhân tử bằng đặt nhân tử chung và hằng đẳng thức, rồi nhân với nghịch đảo.\n\n**Bước 1.** Phân tích thành nhân tử, bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức: $6x+48=6(x+8)$, $7x-7=7(x-1)$, $x^2-64=(x-8)(x+8)$ và $x^2-2x+1=(x-1)^2$.\n\n**Bước 2.** Đổi phép chia thành phép nhân với phân thức nghịch đảo.\n\n**Bước 3.** Rút gọn các nhân tử chung $x+8$ và $x-1$ rồi viết kết quả.\n\n**Chú ý:** điều kiện còn phải có $x^2-64\\ne 0$, vì phân thức chia khác $0$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne 1$, $x\\ne 8$, $x\\ne -8$.\n\n$\\dfrac{6x+48}{7x-7}:\\dfrac{x^2-64}{x^2-2x+1}=\\dfrac{6(x+8)}{7(x-1)} \\cdot \\dfrac{(x-1)^2}{(x-8)(x+8)}$\n\n$=\\dfrac{6(x-1)}{7(x-8)}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002170",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{2x}{x^2+2xy}+\\dfrac{y}{xy-2y^2}+\\dfrac{4}{x^2-4y^2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích ba mẫu thành nhân tử, rút gọn hai phân thức đầu rồi quy đồng với mẫu thức chung $x^2-4y^2$.\n\n**Bước 1.** Phân tích thành nhân tử, bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức: $x^2+2xy=x(x+2y)$, $xy-2y^2=y(x-2y)$ và $x^2-4y^2=(x-2y)(x+2y)$.\n\n**Bước 2.** Rút gọn $\\dfrac{2x}{x(x+2y)}$ và $\\dfrac{y}{y(x-2y)}$ để mẫu chỉ còn các thừa số $x\\pm 2y$.\n\n**Bước 3.** Quy đồng ba phân thức với mẫu thức chung $(x-2y)(x+2y)$, cộng các tử rồi thu gọn.\n\n**Chú ý:** điều kiện xác định là $x\\ne 0$, $y\\ne 0$, $x\\ne 2y$, $x\\ne -2y$; kết quả không rút gọn thêm được.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne 0$, $y\\ne 0$, $x\\ne 2y$, $x\\ne -2y$.\n\n$\\dfrac{2x}{x^2+2xy}+\\dfrac{y}{xy-2y^2}+\\dfrac{4}{x^2-4y^2}=\\dfrac{2}{x+2y}+\\dfrac{1}{x-2y}+\\dfrac{4}{(x-2y)(x+2y)}$\n\n$=\\dfrac{2(x-2y)+(x+2y)+4}{(x-2y)(x+2y)}$\n\n$=\\dfrac{2x-4y+x+2y+4}{x^2-4y^2}$\n\n$=\\dfrac{3x-2y+4}{x^2-4y^2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002171",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{1}{x-y}+\\dfrac{3xy}{y^3-x^3}+\\dfrac{x-y}{x^2+xy+y^2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích $y^3-x^3$ bằng hằng đẳng thức hiệu hai lập phương để tìm mẫu thức chung của ba phân thức.\n\n**Bước 1.** Phân tích thành nhân tử, bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức: $y^3-x^3=-(x-y)(x^2+xy+y^2)$.\n\n**Bước 2.** Chọn mẫu thức chung $(x-y)(x^2+xy+y^2)$ và đưa phân thức thứ hai về mẫu đó bằng cách đổi dấu.\n\n**Bước 3.** Quy đồng, cộng các tử, thu gọn rồi rút gọn nhân tử chung $x-y$.\n\n**Chú ý:** đổi dấu mẫu thứ hai thì tử $3xy$ cũng đổi dấu.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne y$.\n\n$\\dfrac{1}{x-y}+\\dfrac{3xy}{y^3-x^3}+\\dfrac{x-y}{x^2+xy+y^2}=\\dfrac{1}{x-y}-\\dfrac{3xy}{(x-y)(x^2+xy+y^2)}+\\dfrac{x-y}{x^2+xy+y^2}$\n\n$=\\dfrac{(x^2+xy+y^2)-3xy+(x-y)^2}{(x-y)(x^2+xy+y^2)}$\n\n$=\\dfrac{x^2+xy+y^2-3xy+x^2-2xy+y^2}{(x-y)(x^2+xy+y^2)}$\n\n$=\\dfrac{2x^2-4xy+2y^2}{(x-y)(x^2+xy+y^2)}$\n\n$=\\dfrac{2(x-y)^2}{(x-y)(x^2+xy+y^2)}$\n\n$=\\dfrac{2(x-y)}{x^2+xy+y^2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002172",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{2x+y}{2x^2-xy}+\\dfrac{16x}{y^2-4x^2}+\\dfrac{2x-y}{2x^2+xy}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích mẫu thành nhân tử rồi đổi dấu mẫu $y^2-4x^2$ để mẫu thức chung là $x(2x-y)(2x+y)$.\n\n**Bước 1.** Phân tích thành nhân tử, bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức: $2x^2-xy=x(2x-y)$, $2x^2+xy=x(2x+y)$ và $y^2-4x^2=-(2x-y)(2x+y)$.\n\n**Bước 2.** Chọn mẫu thức chung $x(2x-y)(2x+y)$ và tìm nhân tử phụ của từng phân thức.\n\n**Bước 3.** Quy đồng, cộng các tử (hai tử đầu và cuối dùng hằng đẳng thức bình phương), rồi rút gọn.\n\n**Chú ý:** phân thức thứ hai mang mẫu ngược dấu nên tử $16x$ đổi thành $-16x$ sau khi đổi dấu mẫu.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne 0$, $2x\\ne y$, $2x\\ne -y$.\n\n$\\dfrac{2x+y}{2x^2-xy}+\\dfrac{16x}{y^2-4x^2}+\\dfrac{2x-y}{2x^2+xy}=\\dfrac{2x+y}{x(2x-y)}-\\dfrac{16x}{(2x-y)(2x+y)}+\\dfrac{2x-y}{x(2x+y)}$\n\n$=\\dfrac{(2x+y)^2-16x^2+(2x-y)^2}{x(2x-y)(2x+y)}$\n\n$=\\dfrac{4x^2+4xy+y^2-16x^2+4x^2-4xy+y^2}{x(2x-y)(2x+y)}$\n\n$=\\dfrac{-8x^2+2y^2}{x(2x-y)(2x+y)}$\n\n$=\\dfrac{-2(2x-y)(2x+y)}{x(2x-y)(2x+y)}$\n\n$=-\\dfrac{2}{x}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002173",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{3x}{1-3x}+\\dfrac{2x}{3x+1}\\right):\\dfrac{6x^2+10x}{1-6x+9x^2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm phép cộng trong ngoặc trước, rồi đổi phép chia thành nhân với nghịch đảo và phân tích nhân tử để rút gọn.\n\n**Bước 1.** Quy đồng hai phân thức trong ngoặc với mẫu thức chung $(1-3x)(1+3x)$, cộng các tử và đặt nhân tử chung.\n\n**Bước 2.** Phân tích thành nhân tử, bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức: $6x^2+10x=2x(3x+5)$ và $1-6x+9x^2=(1-3x)^2$.\n\n**Bước 3.** Nhân kết quả trong ngoặc với phân thức nghịch đảo của phân thức chia rồi rút gọn.\n\n**Chú ý:** điều kiện còn phải có $6x^2+10x\\ne 0$, vì phân thức chia khác $0$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne \\dfrac{1}{3}$, $x\\ne -\\dfrac{1}{3}$, $x\\ne 0$, $x\\ne -\\dfrac{5}{3}$.\n\n$\\dfrac{3x}{1-3x}+\\dfrac{2x}{3x+1}=\\dfrac{3x(3x+1)+2x(1-3x)}{(1-3x)(1+3x)}$\n\n$=\\dfrac{9x^2+3x+2x-6x^2}{(1-3x)(1+3x)}$\n\n$=\\dfrac{3x^2+5x}{(1-3x)(1+3x)}=\\dfrac{x(3x+5)}{(1-3x)(1+3x)}$.\n\nDo đó:\n\n$\\left(\\dfrac{3x}{1-3x}+\\dfrac{2x}{3x+1}\\right):\\dfrac{6x^2+10x}{1-6x+9x^2}=\\dfrac{x(3x+5)}{(1-3x)(1+3x)} \\cdot \\dfrac{(1-3x)^2}{2x(3x+5)}$\n\n$=\\dfrac{1-3x}{2(1+3x)}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002174",
+  "loai": "tu_luan",
+  "de": "Cho phân thức: $A=\\dfrac{2x-1}{x^2-x}$.\na. Tìm điều kiện để giá trị của phân thức $A$ được xác định.\nb. Tính giá trị của phân thức khi $x=0$ và khi $x=3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân thức xác định khi mẫu khác $0$; chỉ thay vào những giá trị của $x$ thoả điều kiện đó.\n\n**Bước 1.** Ý a: phân tích mẫu $x^2-x$ thành nhân tử rồi cho từng nhân tử khác $0$.\n\n**Bước 2.** Ý b: đối chiếu từng giá trị $x=0$ và $x=3$ với điều kiện vừa tìm được để biết giá trị nào được phép thay.\n\n**Bước 3.** Với giá trị thoả điều kiện, thay trực tiếp vào phân thức rồi tính.\n\n**Chú ý:** với giá trị làm mẫu bằng $0$ thì phân thức không có giá trị, không được ghi kết quả.\n\n**Phần 2. Trình bày**\n\na) Phân thức $A$ xác định khi $x^2-x\\ne 0$, tức là $x(x-1)\\ne 0$.\n\nDo đó $x\\ne 0$ và $x\\ne 1$.\n\nb) Với $x=0$: không thoả điều kiện ($x\\ne 0$) nên phân thức $A$ không xác định, không có giá trị.\n\nVới $x=3$ (thoả điều kiện):\n\n$A=\\dfrac{2 \\cdot 3-1}{3^2-3}=\\dfrac{5}{6}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002175",
+  "loai": "tu_luan",
+  "de": "Cho phân thức: $P=\\dfrac{3x^2+3x}{(x+1)(2x-6)}$.\na. Tìm điều kiện của $x$ để $P$ xác định.\nb. Tìm giá trị của $x$ để $P=1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm điều kiện từ mẫu, rút gọn $P$ rồi cho $P=1$ và đối chiếu lại với điều kiện xác định.\n\n**Bước 1.** Ý a: cho từng thừa số của mẫu khác $0$ để tìm các giá trị bị loại của $x$.\n\n**Bước 2.** Ý b: đặt nhân tử chung ở tử, rút gọn thừa số chung với mẫu để được phân thức gọn hơn.\n\n**Bước 3.** Cho phân thức gọn bằng $1$, nhân chéo theo tỉ lệ thức rồi giải tìm $x$ bằng quy tắc chuyển vế.\n\n**Bước 4.** Kiểm tra giá trị tìm được có thoả điều kiện xác định hay không rồi kết luận.\n\n**Chú ý:** giá trị của $x$ tìm được bị loại nếu vi phạm điều kiện đã nêu ở ý a.\n\n**Phần 2. Trình bày**\n\na) $P$ xác định khi $(x+1)(2x-6)\\ne 0$, tức là $x+1\\ne 0$ và $2x-6\\ne 0$.\n\nDo đó $x\\ne -1$ và $x\\ne 3$.\n\nb) Với $x\\ne -1$, $x\\ne 3$ ta có:\n\n$P=\\dfrac{3x(x+1)}{(x+1) \\cdot 2(x-3)}=\\dfrac{3x}{2(x-3)}$.\n\n$P=1$ nên $\\dfrac{3x}{2(x-3)}=1$\n\n$3x=2(x-3)$\n\n$3x=2x-6$\n\n$3x-2x=-6$\n\n$x=-6$ (thoả điều kiện).\n\nVậy $x=-6$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002176",
+  "loai": "tu_luan",
+  "de": "Cho phân thức $\\dfrac{x^2-10x+25}{x^2-5x}$.\na. Tìm giá trị của $x$ để phân thức có giá trị bằng $0$.\nb. Tìm $x$ để giá trị của phân thức bằng $2{,}5$.\nc. Tìm $x$ nguyên để phân thức trên có giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn phân thức trước rồi mọi ý đều làm trên phân thức gọn, nhớ đối chiếu điều kiện $x\\ne 0$, $x\\ne 5$.\n\n**Bước 1.** Phân tích tử bằng hằng đẳng thức bình phương một hiệu và mẫu bằng đặt nhân tử chung, nêu điều kiện, rồi rút gọn.\n\n**Bước 2.** Ý a và ý b: cho phân thức gọn bằng số đã cho, giải tìm $x$ rồi kiểm tra với điều kiện xác định.\n\n**Bước 3.** Ý c: tách phân thức gọn thành một số nguyên cộng với phân thức có tử là số, rồi tìm $x$ để mẫu là ước của tử.\n\n**Bước 4.** Với mỗi $x$ tìm được, loại giá trị vi phạm điều kiện xác định rồi kết luận.\n\n**Chú ý:** ở ý a, nghiệm của tử có thể trùng với giá trị làm mẫu bằng $0$, khi đó phải loại.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x^2-5x\\ne 0$ hay $x(x-5)\\ne 0$, tức là $x\\ne 0$ và $x\\ne 5$.\n\n$\\dfrac{x^2-10x+25}{x^2-5x}=\\dfrac{(x-5)^2}{x(x-5)}=\\dfrac{x-5}{x}$.\n\na) Phân thức bằng $0$ khi $\\dfrac{x-5}{x}=0$, suy ra $x-5=0$ nên $x=5$.\n\nNhưng $x=5$ không thoả điều kiện $x\\ne 5$ nên không có giá trị nào của $x$ để phân thức bằng $0$.\n\nb) $\\dfrac{x-5}{x}=2{,}5=\\dfrac{5}{2}$\n\n$2(x-5)=5x$\n\n$2x-10=5x$\n\n$2x-5x=10$\n\n$-3x=10$\n\n$x=-\\dfrac{10}{3}$ (thoả điều kiện).\n\nVậy $x=-\\dfrac{10}{3}$.\n\nc) $\\dfrac{x-5}{x}=1-\\dfrac{5}{x}$.\n\nVới $x$ nguyên, phân thức có giá trị nguyên khi $\\dfrac{5}{x}$ nguyên, tức là $x$ là ước của $5$.\n\nDo đó $x\\in\\{1;\\ -1;\\ 5;\\ -5\\}$.\n\nLoại $x=5$ vì không thoả điều kiện. Thử lại: $x=1$ cho giá trị $-4$; $x=-1$ cho giá trị $6$; $x=-5$ cho giá trị $2$ (đều nguyên).\n\nVậy $x\\in\\{1;\\ -1;\\ -5\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002177",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $C=\\dfrac{x}{2x-2}+\\dfrac{x^2+1}{2-2x^2}$.\na. Tìm $x$ để biểu thức $C$ có nghĩa.\nb. Rút gọn biểu thức $C$.\nc. Tìm giá trị của $x$ để biểu thức có giá trị $-0{,}5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích hai mẫu thành nhân tử, đổi dấu một mẫu để có mẫu thức chung rồi quy đồng, cộng và rút gọn.\n\n**Bước 1.** Ý a: phân tích $2x-2$ và $2-2x^2$ thành nhân tử, cho từng thừa số khác $0$.\n\n**Bước 2.** Ý b: viết mẫu thứ hai dưới dạng $-2(x-1)(x+1)$ và chọn mẫu thức chung là $2(x-1)(x+1)$.\n\n**Bước 3.** Quy đồng, cộng các tử, thu gọn rồi rút gọn nhân tử chung của tử và mẫu.\n\n**Bước 4.** Ý c: cho biểu thức gọn bằng $-0{,}5$, nhân chéo giải tìm $x$ rồi đối chiếu điều kiện.\n\n**Chú ý:** đổi dấu mẫu thứ hai thì phải đổi dấu cả phân thức đó.\n\n**Phần 2. Trình bày**\n\na) $C$ có nghĩa khi $2x-2\\ne 0$ và $2-2x^2\\ne 0$.\n\n$2x-2=2(x-1)\\ne 0$ nên $x\\ne 1$.\n\n$2-2x^2=2(1-x)(1+x)\\ne 0$ nên $x\\ne 1$ và $x\\ne -1$.\n\nVậy $x\\ne 1$ và $x\\ne -1$.\n\nb) Với $x\\ne 1$, $x\\ne -1$:\n\n$C=\\dfrac{x}{2(x-1)}-\\dfrac{x^2+1}{2(x-1)(x+1)}$\n\n$=\\dfrac{x(x+1)-(x^2+1)}{2(x-1)(x+1)}$\n\n$=\\dfrac{x^2+x-x^2-1}{2(x-1)(x+1)}$\n\n$=\\dfrac{x-1}{2(x-1)(x+1)}$\n\n$=\\dfrac{1}{2(x+1)}$.\n\nc) $C=-0{,}5=-\\dfrac{1}{2}$ nên $\\dfrac{1}{2(x+1)}=-\\dfrac{1}{2}$\n\n$2(x+1)=-2$\n\n$x+1=-1$\n\n$x=-2$ (thoả điều kiện).\n\nVậy $x=-2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002178",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{1}{x+5}+\\dfrac{2}{x-5}-\\dfrac{2x+10}{(x+5)(x-5)}$.\na. Rút gọn $A$.\nb. Cho $A=-3$. Tính giá trị của biểu thức $9x^2-42x+49$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn $A$ trước, rồi tìm $x$ từ $A=-3$ và viết $9x^2-42x+49$ thành bình phương để thay $x$ gọn.\n\n**Bước 1.** Ý a: chọn mẫu thức chung $(x+5)(x-5)$, quy đồng các phân thức và cộng trừ các tử.\n\n**Bước 2.** Ý a: đặt nhân tử chung ở tử vừa thu gọn rồi rút gọn với mẫu để được phân thức gọn.\n\n**Bước 3.** Ý b: cho phân thức gọn bằng $-3$ và giải tìm $x$.\n\n**Bước 4.** Ý b: nhận ra $9x^2-42x+49$ là bình phương của một hiệu rồi thay giá trị $x$ vừa tìm được.\n\n**Chú ý:** điều kiện xác định là $x\\ne 5$ và $x\\ne -5$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne 5$, $x\\ne -5$.\n\na) $A=\\dfrac{x-5}{(x+5)(x-5)}+\\dfrac{2(x+5)}{(x+5)(x-5)}-\\dfrac{2x+10}{(x+5)(x-5)}$\n\n$=\\dfrac{x-5+2x+10-2x-10}{(x+5)(x-5)}$\n\n$=\\dfrac{x-5}{(x+5)(x-5)}$\n\n$=\\dfrac{1}{x+5}$.\n\nb) $A=-3$ nên $\\dfrac{1}{x+5}=-3$\n\n$1=-3(x+5)$\n\n$x+5=-\\dfrac{1}{3}$\n\n$x=-\\dfrac{16}{3}$ (thoả điều kiện).\n\nTa có $9x^2-42x+49=(3x-7)^2$.\n\nVới $x=-\\dfrac{16}{3}$ thì $3x-7=-16-7=-23$.\n\nDo đó $9x^2-42x+49=(-23)^2=529$.\n\nVậy giá trị của biểu thức bằng $529$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002179",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{3}{x+3}+\\dfrac{1}{x-3}-\\dfrac{18}{9-x^2}$.\na. Rút gọn $A$.\nb. Tìm $x$ để $A=4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi dấu mẫu $9-x^2$ thành $-(x^2-9)$ để cả ba phân thức có mẫu thức chung $(x+3)(x-3)$.\n\n**Bước 1.** Ý a: viết $9-x^2=-(x-3)(x+3)$ và đưa phân thức thứ ba về mẫu $(x+3)(x-3)$, chú ý dấu.\n\n**Bước 2.** Quy đồng, cộng các tử, thu gọn rồi đặt nhân tử chung và rút gọn.\n\n**Bước 3.** Ý b: cho phân thức gọn bằng $4$ rồi giải tìm $x$ và đối chiếu điều kiện xác định.\n\n**Chú ý:** trước dấu trừ của phân thức thứ ba là mẫu đã đổi dấu nên phân thức đó trở thành số hạng cộng.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne 3$, $x\\ne -3$.\n\na) $A=\\dfrac{3}{x+3}+\\dfrac{1}{x-3}+\\dfrac{18}{(x-3)(x+3)}$\n\n$=\\dfrac{3(x-3)+(x+3)+18}{(x+3)(x-3)}$\n\n$=\\dfrac{3x-9+x+3+18}{(x+3)(x-3)}$\n\n$=\\dfrac{4x+12}{(x+3)(x-3)}$\n\n$=\\dfrac{4(x+3)}{(x+3)(x-3)}=\\dfrac{4}{x-3}$.\n\nb) $A=4$ nên $\\dfrac{4}{x-3}=4$\n\n$x-3=1$\n\n$x=4$ (thoả điều kiện).\n\nVậy $x=4$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002180",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+2}{x+3}-\\dfrac{5}{x^2+x-6}+\\dfrac{1}{2-x}$.\na. Tìm điều kiện của $x$ để $A$ có nghĩa.\nb. Rút gọn $A$.\nc. Tìm $x$ để $A=-\\dfrac{3}{4}$.\nd. Tìm $x$ để biểu thức $A$ có giá trị nguyên.\ne. Tính giá trị của biểu thức $A$ khi $x^2-9=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích $x^2+x-6=(x+3)(x-2)$ để có mẫu thức chung, rút gọn $A$ rồi dùng phân thức gọn cho các ý sau.\n\n**Bước 1.** Ý a và b: phân tích mẫu thứ hai bằng cách tách hạng tử, tìm điều kiện, quy đồng với mẫu thức chung $(x+3)(x-2)$ và rút gọn.\n\n**Bước 2.** Ý c: cho phân thức gọn bằng $-\\dfrac{3}{4}$, nhân chéo giải tìm $x$ rồi đối chiếu điều kiện.\n\n**Bước 3.** Ý d: tách phân thức gọn thành một số nguyên cộng với phân thức có tử là số, rồi tìm $x$ để mẫu là ước của tử.\n\n**Bước 4.** Ý e: giải $x^2-9=0$ bằng hằng đẳng thức, loại giá trị không thoả điều kiện rồi thay giá trị còn lại.\n\n**Chú ý:** hai nghiệm của $x^2-9=0$ là $x=3$ và $x=-3$ nhưng chỉ một giá trị thoả điều kiện xác định.\n\n**Phần 2. Trình bày**\n\na) Ta có $x^2+x-6=x^2+3x-2x-6=x(x+3)-2(x+3)=(x+3)(x-2)$.\n\n$A$ có nghĩa khi $x+3\\ne 0$, $x^2+x-6\\ne 0$ và $2-x\\ne 0$.\n\nDo đó $x\\ne -3$ và $x\\ne 2$.\n\nb) Với $x\\ne -3$, $x\\ne 2$:\n\n$A=\\dfrac{x+2}{x+3}-\\dfrac{5}{(x+3)(x-2)}-\\dfrac{1}{x-2}$\n\n$=\\dfrac{(x+2)(x-2)-5-(x+3)}{(x+3)(x-2)}$\n\n$=\\dfrac{x^2-4-5-x-3}{(x+3)(x-2)}$\n\n$=\\dfrac{x^2-x-12}{(x+3)(x-2)}$\n\n$=\\dfrac{(x-4)(x+3)}{(x+3)(x-2)}$\n\n$=\\dfrac{x-4}{x-2}$.\n\nc) $A=-\\dfrac{3}{4}$ nên $\\dfrac{x-4}{x-2}=-\\dfrac{3}{4}$\n\n$4(x-4)=-3(x-2)$\n\n$4x-16=-3x+6$\n\n$4x+3x=6+16$\n\n$7x=22$\n\n$x=\\dfrac{22}{7}$ (thoả điều kiện).\n\nVậy $x=\\dfrac{22}{7}$.\n\nd) $A=\\dfrac{x-4}{x-2}=1-\\dfrac{2}{x-2}$.\n\nVới $x$ nguyên, $A$ nguyên khi $\\dfrac{2}{x-2}$ nguyên, tức là $x-2$ là ước của $2$.\n\n$x-2\\in\\{1;\\ -1;\\ 2;\\ -2\\}$ nên $x\\in\\{3;\\ 1;\\ 4;\\ 0\\}$ (đều thoả điều kiện).\n\nVậy $x\\in\\{0;\\ 1;\\ 3;\\ 4\\}$.\n\ne) $x^2-9=0$ nên $(x-3)(x+3)=0$, suy ra $x=3$ hoặc $x=-3$.\n\nLoại $x=-3$ vì không thoả điều kiện.\n\nVới $x=3$: $A=\\dfrac{3-4}{3-2}=-1$.\n\nVậy $A=-1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002181",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{2+x}{2-x}-\\dfrac{4x^2}{x^2-4}-\\dfrac{2-x}{2+x}\\right):\\dfrac{1-2x}{2-x}$.\na) Tìm điều kiện để biểu thức $A$ xác định.\nb) Rút gọn $A$.\nc) Tìm giá trị biểu thức $A$ khi $x=-\\dfrac{3}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn biểu thức trong ngoặc về một phân thức, rồi chia cho phân thức sau dấu chia bằng cách nhân với nghịch đảo.\n\n**Bước 1.** Ý a: tìm các giá trị làm mẫu bằng $0$, kể cả điều kiện để phân thức chia khác $0$.\n\n**Bước 2.** Ý b: đổi $x^2-4=-(2-x)(2+x)$ và chọn mẫu thức chung $(2-x)(2+x)$ cho ba phân thức trong ngoặc.\n\n**Bước 3.** Quy đồng, cộng trừ các tử, đặt nhân tử chung rồi rút gọn kết quả trong ngoặc.\n\n**Bước 4.** Nhân với phân thức nghịch đảo của phân thức chia rồi rút gọn; ý c: kiểm tra $x=-\\dfrac{3}{4}$ thoả điều kiện rồi thay vào.\n\n**Chú ý:** điều kiện còn phải có $1-2x\\ne 0$, vì phân thức chia khác $0$.\n\n**Phần 2. Trình bày**\n\na) $A$ xác định khi $2-x\\ne 0$, $x^2-4\\ne 0$, $2+x\\ne 0$ và $\\dfrac{1-2x}{2-x}\\ne 0$.\n\nDo đó $x\\ne 2$, $x\\ne -2$ và $x\\ne \\dfrac{1}{2}$.\n\nb) Với $x\\ne 2$, $x\\ne -2$, $x\\ne \\dfrac{1}{2}$:\n\n$\\dfrac{2+x}{2-x}-\\dfrac{4x^2}{x^2-4}-\\dfrac{2-x}{2+x}=\\dfrac{(2+x)^2+4x^2-(2-x)^2}{(2-x)(2+x)}$\n\n$=\\dfrac{4+4x+x^2+4x^2-4+4x-x^2}{(2-x)(2+x)}$\n\n$=\\dfrac{4x^2+8x}{(2-x)(2+x)}=\\dfrac{4x(x+2)}{(2-x)(2+x)}=\\dfrac{4x}{2-x}$.\n\n$A=\\dfrac{4x}{2-x} \\cdot \\dfrac{2-x}{1-2x}=\\dfrac{4x}{1-2x}$.\n\nc) Với $x=-\\dfrac{3}{4}$ (thoả điều kiện):\n\n$A=\\dfrac{4 \\cdot \\left(-\\dfrac{3}{4}\\right)}{1-2 \\cdot \\left(-\\dfrac{3}{4}\\right)}=\\dfrac{-3}{1+\\dfrac{3}{2}}=\\dfrac{-3}{\\dfrac{5}{2}}=-\\dfrac{6}{5}$.\n\nVậy $A=-\\dfrac{6}{5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002182",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{2x}{x-3}+\\dfrac{3x^2+3}{9-x^2}+\\dfrac{x}{x+3}\\right):\\dfrac{x-1}{x+3}$.\na) Tìm điều kiện để biểu thức $A$ xác định.\nb) Rút gọn $A$.\nc) Tìm giá trị biểu thức $A$ khi $x=-\\dfrac{2}{3}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi dấu mẫu $9-x^2$ để mẫu thức chung của ngoặc là $(x-3)(x+3)$, thu gọn ngoặc rồi chia cho phân thức sau dấu chia.\n\n**Bước 1.** Ý a: tìm các giá trị làm mẫu bằng $0$ và giá trị làm phân thức chia bằng $0$.\n\n**Bước 2.** Ý b: quy đồng ba phân thức trong ngoặc, chú ý phân thức thứ hai có tử mang dấu trừ sau khi đổi dấu mẫu.\n\n**Bước 3.** Thu gọn tử, đặt nhân tử chung rồi nhân với phân thức nghịch đảo của phân thức chia và rút gọn.\n\n**Bước 4.** Ý c: kiểm tra $x=-\\dfrac{2}{3}$ thoả điều kiện rồi thay vào phân thức gọn.\n\n**Chú ý:** điều kiện $x\\ne 1$ đến từ yêu cầu phân thức chia $\\dfrac{x-1}{x+3}$ phải khác $0$.\n\n**Phần 2. Trình bày**\n\na) $A$ xác định khi $x-3\\ne 0$, $9-x^2\\ne 0$, $x+3\\ne 0$ và $\\dfrac{x-1}{x+3}\\ne 0$.\n\nDo đó $x\\ne 3$, $x\\ne -3$ và $x\\ne 1$.\n\nb) Với $x\\ne 3$, $x\\ne -3$, $x\\ne 1$:\n\n$\\dfrac{2x}{x-3}+\\dfrac{3x^2+3}{9-x^2}+\\dfrac{x}{x+3}=\\dfrac{2x(x+3)-(3x^2+3)+x(x-3)}{(x-3)(x+3)}$\n\n$=\\dfrac{2x^2+6x-3x^2-3+x^2-3x}{(x-3)(x+3)}$\n\n$=\\dfrac{3x-3}{(x-3)(x+3)}=\\dfrac{3(x-1)}{(x-3)(x+3)}$.\n\n$A=\\dfrac{3(x-1)}{(x-3)(x+3)} \\cdot \\dfrac{x+3}{x-1}=\\dfrac{3}{x-3}$.\n\nc) Với $x=-\\dfrac{2}{3}$ (thoả điều kiện):\n\n$A=\\dfrac{3}{-\\dfrac{2}{3}-3}=\\dfrac{3}{-\\dfrac{11}{3}}=-\\dfrac{9}{11}$.\n\nVậy $A=-\\dfrac{9}{11}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002183",
+  "loai": "tu_luan",
+  "de": "Cho $S=\\left(\\dfrac{x}{x^2-36}-\\dfrac{x-6}{x^2+6x}\\right):\\dfrac{2x-6}{x^2+6x}+\\dfrac{x}{6-x}$.\na) Rút gọn biểu thức $S$.\nb) Tìm $x$ để giá trị của $S=-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn ngoặc, thực hiện phép chia trước, rồi cộng với phân thức cuối; kết quả rút gọn là một hằng số.\n\n**Bước 1.** Nêu điều kiện: các mẫu khác $0$ và phân thức chia $\\dfrac{2x-6}{x^2+6x}$ khác $0$.\n\n**Bước 2.** Trong ngoặc, phân tích $x^2-36$ và $x^2+6x$ thành nhân tử, quy đồng rồi thu gọn tử.\n\n**Bước 3.** Chia kết quả trong ngoặc cho phân thức chia bằng cách nhân với nghịch đảo và rút gọn.\n\n**Bước 4.** Đổi dấu $6-x=-(x-6)$ rồi cộng với phân thức vừa tìm được; ý b: đối chiếu hằng số nhận được với giá trị đề yêu cầu.\n\n**Chú ý:** phép chia thực hiện trước phép cộng nên dấu $+\\dfrac{x}{6-x}$ nằm ngoài phép chia.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne 0$, $x\\ne 6$, $x\\ne -6$ và $2x-6\\ne 0$ nên $x\\ne 3$.\n\na) $\\dfrac{x}{x^2-36}-\\dfrac{x-6}{x^2+6x}=\\dfrac{x}{(x-6)(x+6)}-\\dfrac{x-6}{x(x+6)}$\n\n$=\\dfrac{x^2-(x-6)^2}{x(x-6)(x+6)}$\n\n$=\\dfrac{12x-36}{x(x-6)(x+6)}=\\dfrac{12(x-3)}{x(x-6)(x+6)}$.\n\n$\\left(\\dfrac{x}{x^2-36}-\\dfrac{x-6}{x^2+6x}\\right):\\dfrac{2x-6}{x^2+6x}=\\dfrac{12(x-3)}{x(x-6)(x+6)} \\cdot \\dfrac{x(x+6)}{2(x-3)}=\\dfrac{6}{x-6}$.\n\n$S=\\dfrac{6}{x-6}+\\dfrac{x}{6-x}=\\dfrac{6}{x-6}-\\dfrac{x}{x-6}=\\dfrac{6-x}{x-6}=-1$.\n\nVậy $S=-1$.\n\nb) Theo ý a, $S=-1$ với mọi giá trị của $x$ thoả điều kiện.\n\nVậy giá trị $S=-1$ với mọi $x$ thoả $x\\ne 0$, $x\\ne 3$, $x\\ne 6$, $x\\ne -6$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002184",
+  "loai": "tu_luan",
+  "de": "Cho $P=\\left(\\dfrac{2+x}{2-x}+\\dfrac{4x^2}{x^2-4}-\\dfrac{2-x}{2+x}\\right):\\dfrac{x^2-3x}{2x^2-x^3}$.\na) Tìm điều kiện của $x$ để giá trị của biểu thức $P$ xác định.\nb) Rút gọn $P$.\nc) Tính giá trị của $S$ với $|x-5|=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn ngoặc bằng mẫu thức chung $(2-x)(2+x)$, rồi nhân với nghịch đảo của phân thức chia sau khi phân tích nhân tử.\n\n**Bước 1.** Ý a: tìm mọi giá trị làm mẫu bằng $0$, kể cả mẫu $2x^2-x^3$ và điều kiện phân thức chia khác $0$.\n\n**Bước 2.** Ý b: đổi $x^2-4=-(2-x)(2+x)$, quy đồng ba phân thức trong ngoặc và thu gọn.\n\n**Bước 3.** Phân tích $x^2-3x$ và $2x^2-x^3$ thành nhân tử, nhân với nghịch đảo rồi rút gọn.\n\n**Bước 4.** Ý c: giải $|x-5|=2$ được hai giá trị, loại giá trị không thoả điều kiện rồi thay giá trị còn lại.\n\n**Chú ý:** hạng tử $\\dfrac{4x^2}{x^2-4}$ mang dấu cộng nên sau khi đổi dấu mẫu nó thành $-\\dfrac{4x^2}{(2-x)(2+x)}$.\n\n**Phần 2. Trình bày**\n\na) $P$ xác định khi $2-x\\ne 0$, $x^2-4\\ne 0$, $2+x\\ne 0$, $2x^2-x^3=x^2(2-x)\\ne 0$ và $\\dfrac{x^2-3x}{2x^2-x^3}\\ne 0$.\n\nDo đó $x\\ne 2$, $x\\ne -2$, $x\\ne 0$ và $x\\ne 3$.\n\nb) Với $x\\ne 2$, $x\\ne -2$, $x\\ne 0$, $x\\ne 3$:\n\n$\\dfrac{2+x}{2-x}+\\dfrac{4x^2}{x^2-4}-\\dfrac{2-x}{2+x}=\\dfrac{(2+x)^2-4x^2-(2-x)^2}{(2-x)(2+x)}$\n\n$=\\dfrac{4+4x+x^2-4x^2-4+4x-x^2}{(2-x)(2+x)}$\n\n$=\\dfrac{8x-4x^2}{(2-x)(2+x)}=\\dfrac{4x(2-x)}{(2-x)(2+x)}=\\dfrac{4x}{2+x}$.\n\n$\\dfrac{x^2-3x}{2x^2-x^3}=\\dfrac{x(x-3)}{x^2(2-x)}=\\dfrac{x-3}{x(2-x)}$.\n\n$P=\\dfrac{4x}{2+x} \\cdot \\dfrac{x(2-x)}{x-3}=\\dfrac{4x^2(2-x)}{(x+2)(x-3)}$.\n\nc) $|x-5|=2$ nên $x-5=2$ hoặc $x-5=-2$, suy ra $x=7$ hoặc $x=3$.\n\nLoại $x=3$ vì không thoả điều kiện.\n\nVới $x=7$: $P=\\dfrac{4 \\cdot 7^2 \\cdot (2-7)}{(7+2)(7-3)}=\\dfrac{4 \\cdot 49 \\cdot (-5)}{9 \\cdot 4}=-\\dfrac{245}{9}$.\n\nVậy $P=-\\dfrac{245}{9}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002185",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $B=\\left[\\dfrac{x+1}{2x-2}+\\dfrac{3}{x^2-1}-\\dfrac{x+3}{2x+2}\\right] \\cdot \\dfrac{4x^2-4}{5}$.\na) Tìm điều kiện của $x$ để biểu thức $B$ được xác định?\nb) CMR: Khi giá trị của biểu thức được xác định thì nó không phụ thuộc vào giá trị của biến $x$?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn trong ngoặc bằng mẫu thức chung $2(x-1)(x+1)$, nhân với phân thức cuối và rút gọn đến khi mất hết biến.\n\n**Bước 1.** Ý a: phân tích các mẫu $2x-2$, $x^2-1$, $2x+2$ thành nhân tử và tìm giá trị làm mẫu bằng $0$.\n\n**Bước 2.** Ý b: quy đồng ba phân thức trong ngoặc về mẫu thức chung rồi cộng trừ các tử.\n\n**Bước 3.** Nhân kết quả với $\\dfrac{4x^2-4}{5}$, phân tích $4x^2-4$ thành nhân tử và rút gọn tới khi được một số.\n\n**Chú ý:** kết luận không phụ thuộc vào biến khi kết quả cuối cùng là một hằng số.\n\n**Phần 2. Trình bày**\n\na) $B$ xác định khi $2x-2\\ne 0$, $x^2-1\\ne 0$ và $2x+2\\ne 0$.\n\nDo đó $x\\ne 1$ và $x\\ne -1$.\n\nb) Với $x\\ne 1$, $x\\ne -1$:\n\n$\\dfrac{x+1}{2x-2}+\\dfrac{3}{x^2-1}-\\dfrac{x+3}{2x+2}=\\dfrac{(x+1)^2+6-(x+3)(x-1)}{2(x-1)(x+1)}$\n\n$=\\dfrac{x^2+2x+1+6-x^2-2x+3}{2(x-1)(x+1)}$\n\n$=\\dfrac{10}{2(x-1)(x+1)}=\\dfrac{5}{(x-1)(x+1)}$.\n\n$B=\\dfrac{5}{(x-1)(x+1)} \\cdot \\dfrac{4(x-1)(x+1)}{5}=4$.\n\nVậy khi $B$ được xác định thì $B=4$, không phụ thuộc vào giá trị của biến $x$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002186",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $A=\\dfrac{x^2+x}{x^2-2x+1}:\\left(\\dfrac{x+1}{x}-\\dfrac{1}{1-x}+\\dfrac{2-x^2}{x^2-x}\\right)$\na) Rút gọn biểu thức $A$\nb) Tìm $x$ để $A=-\\dfrac{1}{2}$\nc) Tìm $x$ nguyên để $A$ có giá trị nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn ngoặc bằng mẫu thức chung $x(x-1)$, chia với nghịch đảo để rút gọn $A$, rồi dùng phân thức gọn cho hai ý sau.\n\n**Bước 1.** Ý a: nêu điều kiện, kể cả điều kiện biểu thức trong ngoặc khác $0$, rồi quy đồng ba phân thức trong ngoặc.\n\n**Bước 2.** Thu gọn tử trong ngoặc, nhân phân thức đầu với nghịch đảo của kết quả và rút gọn nhân tử chung.\n\n**Bước 3.** Ý b: cho phân thức gọn bằng $-\\dfrac{1}{2}$, nhân chéo, đưa về dạng tích bằng $0$ bằng cách tách hạng tử, rồi đối chiếu điều kiện.\n\n**Bước 4.** Ý c: tách phân thức gọn thành đa thức cộng với phân thức có tử là số rồi tìm $x$ để mẫu là ước của tử.\n\n**Chú ý:** điều kiện $x\\ne -1$ đến từ việc biểu thức trong ngoặc (số chia) phải khác $0$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne 0$, $x\\ne 1$ và biểu thức trong ngoặc khác $0$.\n\na) $\\dfrac{x+1}{x}-\\dfrac{1}{1-x}+\\dfrac{2-x^2}{x^2-x}=\\dfrac{x+1}{x}+\\dfrac{1}{x-1}+\\dfrac{2-x^2}{x(x-1)}$\n\n$=\\dfrac{(x+1)(x-1)+x+2-x^2}{x(x-1)}$\n\n$=\\dfrac{x^2-1+x+2-x^2}{x(x-1)}=\\dfrac{x+1}{x(x-1)}$.\n\nBiểu thức trong ngoặc khác $0$ nên $x+1\\ne 0$, tức là $x\\ne -1$.\n\nVậy điều kiện: $x\\ne 0$, $x\\ne 1$, $x\\ne -1$.\n\n$A=\\dfrac{x(x+1)}{(x-1)^2}:\\dfrac{x+1}{x(x-1)}=\\dfrac{x(x+1)}{(x-1)^2} \\cdot \\dfrac{x(x-1)}{x+1}=\\dfrac{x^2}{x-1}$.\n\nb) $A=-\\dfrac{1}{2}$ nên $\\dfrac{x^2}{x-1}=-\\dfrac{1}{2}$\n\n$2x^2=-(x-1)$\n\n$2x^2+x-1=0$\n\n$2x^2+2x-x-1=0$\n\n$2x(x+1)-(x+1)=0$\n\n$(x+1)(2x-1)=0$\n\nSuy ra $x=-1$ hoặc $x=\\dfrac{1}{2}$.\n\nLoại $x=-1$ vì không thoả điều kiện. Vậy $x=\\dfrac{1}{2}$.\n\nc) $A=\\dfrac{x^2}{x-1}=\\dfrac{x^2-1+1}{x-1}=x+1+\\dfrac{1}{x-1}$.\n\nVới $x$ nguyên, $A$ nguyên khi $\\dfrac{1}{x-1}$ nguyên, tức là $x-1$ là ước của $1$.\n\n$x-1=1$ hoặc $x-1=-1$ nên $x=2$ hoặc $x=0$.\n\nLoại $x=0$ vì không thoả điều kiện. Thử lại: $x=2$ cho $A=4$ (nguyên).\n\nVậy $x=2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002187",
+  "loai": "tu_luan",
+  "de": "Công ty da giày Hải Phòng nhận sản xuất $10000$ đôi giày cho một đối tác nước ngoài với thời hạn là $x$ ngày. Do cải tiến kĩ thuật, công ty không những hoàn thành trước kế hoạch đề ra một ngày mà còn sản xuất thêm được $200$ đôi giày.\na) Hãy biểu diễn qua $x$:\ni) Số lượng đôi giày công ty phải sản xuất trong một ngày theo kế hoạch.\nii) Số lượng đôi giày thực tế công ty đã sản xuất được trong một ngày.\niii) Số lượng đôi giày làm thêm trong một ngày.\nb) Tính số lượng đôi giày mà công ty làm thêm trong một ngày với $x=25$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số giày mỗi ngày bằng tổng số giày chia cho số ngày làm; thực tế thì cả tổng số giày và số ngày đều thay đổi.\n\n**Bước 1.** Ý i: lấy tổng số giày theo kế hoạch chia cho số ngày theo kế hoạch.\n\n**Bước 2.** Ý ii: tìm tổng số giày thực tế và số ngày làm thực tế (ít hơn kế hoạch một ngày) rồi chia.\n\n**Bước 3.** Ý iii: số giày làm thêm trong một ngày là hiệu của số giày mỗi ngày thực tế và số giày mỗi ngày theo kế hoạch.\n\n**Bước 4.** Ý b: thay $x=25$ vào biểu thức ý iii rồi tính từng phân thức.\n\n**Chú ý:** nhớ điều kiện $x>1$ để số ngày thực tế $x-1$ là số dương.\n\n**Phần 2. Trình bày**\n\na) i) Số đôi giày phải sản xuất trong một ngày theo kế hoạch là $\\dfrac{10000}{x}$ (đôi).\n\nii) Thời gian làm thực tế là $x-1$ (ngày); số giày thực tế sản xuất được là $10000+200=10200$ (đôi).\n\nSố đôi giày thực tế sản xuất trong một ngày là $\\dfrac{10200}{x-1}$ (đôi).\n\niii) Số đôi giày làm thêm trong một ngày là $\\dfrac{10200}{x-1}-\\dfrac{10000}{x}$ (đôi).\n\nb) Với $x=25$:\n\n$\\dfrac{10200}{25-1}-\\dfrac{10000}{25}=\\dfrac{10200}{24}-400=425-400=25$ (đôi).\n\nVậy mỗi ngày công ty làm thêm $25$ đôi giày.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002188",
+  "loai": "tu_luan",
+  "de": "Một tàu thủy du lịch đi từ Hà Nội tới Việt Trì, sau đó nó nghỉ lại tại Việt Trì $2$ giờ trước khi quay trở lại Hà Nội. Quãng đường từ Hà Nội tới Việt Trì là $70$ km. Vận tốc của dòng nước là $5$ km/h. Gọi vận tốc thực của tàu là $x$ km/h.\na) Hãy biểu diễn:\ni) Thời gian tàu đi ngược dòng từ Hà Nội tới Việt Trì;\nii) Thời gian tàu đi xuôi dòng từ Việt Trì tới Hà Nội;\niii) Thời gian kể từ lúc tàu xuất phát đến khi tàu quay trở về Hà Nội.\nb) Tính thời gian kể từ lúc xuất phát đến khi tàu về tới Hà Nội, biết rằng vận tốc lúc ngược dòng của tàu là $20$ km/h.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng quãng đường chia cho vận tốc; vận tốc ngược dòng bằng vận tốc thực trừ vận tốc dòng nước, xuôi dòng thì cộng.\n\n**Bước 1.** Ý i: tìm vận tốc ngược dòng rồi lấy quãng đường chia cho vận tốc đó.\n\n**Bước 2.** Ý ii: tìm vận tốc xuôi dòng rồi lấy quãng đường chia cho vận tốc đó.\n\n**Bước 3.** Ý iii: cộng thời gian đi, thời gian nghỉ lại ở Việt Trì và thời gian về.\n\n**Bước 4.** Ý b: từ vận tốc ngược dòng đã cho tìm vận tốc thực $x$, rồi thay vào biểu thức ý iii.\n\n**Chú ý:** thời gian nghỉ $2$ giờ phải được tính vào tổng thời gian từ lúc xuất phát đến khi về lại Hà Nội.\n\n**Phần 2. Trình bày**\n\na) i) Vận tốc ngược dòng là $x-5$ (km/h) nên thời gian đi ngược dòng từ Hà Nội tới Việt Trì là $\\dfrac{70}{x-5}$ (giờ).\n\nii) Vận tốc xuôi dòng là $x+5$ (km/h) nên thời gian đi xuôi dòng từ Việt Trì tới Hà Nội là $\\dfrac{70}{x+5}$ (giờ).\n\niii) Thời gian từ lúc xuất phát đến khi về tới Hà Nội là $\\dfrac{70}{x-5}+2+\\dfrac{70}{x+5}$ (giờ).\n\nb) Vận tốc ngược dòng là $20$ km/h nên $x-5=20$, suy ra $x=25$.\n\nThay $x=25$ vào biểu thức ở ý iii:\n\n$\\dfrac{70}{25-5}+2+\\dfrac{70}{25+5}=\\dfrac{70}{20}+2+\\dfrac{70}{30}$\n\n$=\\dfrac{7}{2}+2+\\dfrac{7}{3}$\n\n$=\\dfrac{21+12+14}{6}=\\dfrac{47}{6}$ (giờ).\n\nVậy thời gian từ lúc xuất phát đến khi về tới Hà Nội là $\\dfrac{47}{6}$ giờ (tức $7$ giờ $50$ phút).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002189",
+  "loai": "tu_luan",
+  "de": "Cho hàm số: $y=x-3$ có đồ thị là đường thẳng $(d)$.\na) Tính giá trị của hàm số khi $x=0$; $x=-3$; $x=-\\dfrac{1}{3}$.\nb) Tính giá trị của biến số $x$ khi $y=0$; $y=-7^3$.\nc) Điểm $M(1;-2)$; $N(-1;-6)$ điểm nào thuộc đồ thị hàm số trên?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay giá trị đã cho vào công thức $y=x-3$; điểm thuộc đồ thị khi toạ độ của nó nghiệm đúng công thức của hàm số.\n\n**Bước 1.** Ý a: thay từng giá trị của $x$ vào công thức rồi tính $y$, chú ý số âm và phân số.\n\n**Bước 2.** Ý b: thay giá trị của $y$ vào công thức rồi tìm $x$ bằng quy tắc chuyển vế; tính $7^3$ trước khi thay.\n\n**Bước 3.** Ý c: thay hoành độ của mỗi điểm vào hàm số rồi so sánh với tung độ của điểm đó.\n\n**Chú ý:** $-7^3$ là số đối của $7^3$, tức là $-343$.\n\n**Phần 2. Trình bày**\n\na) Với $x=0$ thì $y=0-3=-3$.\n\nVới $x=-3$ thì $y=-3-3=-6$.\n\nVới $x=-\\dfrac{1}{3}$ thì $y=-\\dfrac{1}{3}-3=-\\dfrac{10}{3}$.\n\nb) Với $y=0$ thì $x-3=0$ nên $x=3$.\n\nVới $y=-7^3=-343$ thì $x-3=-343$ nên $x=-343+3=-340$.\n\nc) Với $x=1$ thì $y=1-3=-2$, trùng với tung độ của $M$ nên $M(1;-2)$ thuộc đồ thị.\n\nVới $x=-1$ thì $y=-1-3=-4\\ne -6$ nên $N(-1;-6)$ không thuộc đồ thị.\n\nVậy điểm $M$ thuộc đồ thị hàm số, điểm $N$ không thuộc đồ thị hàm số.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002190",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $f(x)=2x^2-4$. Tính $f(-1)$, $f(0)$, $f(1)$, $f\\left(\\dfrac{1}{3}\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $f(a)$ là giá trị của hàm số tại $x=a$, tính bằng cách thay $x$ trong công thức bằng $a$.\n\n**Bước 1.** Thay lần lượt từng giá trị $-1$, $0$, $1$ vào công thức, nhớ bình phương trước khi nhân với $2$.\n\n**Bước 2.** Với giá trị phân số, bình phương cả tử và mẫu rồi mới nhân với $2$ và trừ $4$.\n\n**Bước 3.** Ghi kết quả của từng giá trị và soát lại dấu của mỗi kết quả vừa tính.\n\n**Chú ý:** $(-1)^2=1$ chứ không phải $-1$, vì luỹ thừa bậc chẵn của số âm là số dương.\n\n**Phần 2. Trình bày**\n\n$f(-1)=2 \\cdot (-1)^2-4=2-4=-2$.\n\n$f(0)=2 \\cdot 0^2-4=-4$.\n\n$f(1)=2 \\cdot 1^2-4=2-4=-2$.\n\n$f\\left(\\dfrac{1}{3}\\right)=2 \\cdot \\left(\\dfrac{1}{3}\\right)^2-4=\\dfrac{2}{9}-4=-\\dfrac{34}{9}$.\n\nVậy $f(-1)=-2$, $f(0)=-4$, $f(1)=-2$, $f\\left(\\dfrac{1}{3}\\right)=-\\dfrac{34}{9}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002191",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả cặp số nguyên $(x,\\ y)$ thỏa mãn đẳng thức: $xy+2x-2y-21=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa đẳng thức về dạng một tích hai thừa số nguyên bằng một số nguyên, rồi xét các ước của số đó.\n\n**Bước 1.** Nhóm các hạng tử để đặt nhân tử chung: ghép $xy+2x$ và $-2y$, thêm bớt một hằng số để xuất hiện thừa số $y+2$ ở cả hai nhóm.\n\n**Bước 2.** Viết đẳng thức thành dạng tích hai nhị thức bằng một số nguyên dương.\n\n**Bước 3.** Liệt kê các ước nguyên của số đó, lập bảng giá trị của hai nhị thức.\n\n**Bước 4.** Từ mỗi cặp ước suy ra $x$ và $y$, đều là số nguyên nên nhận cả bốn cặp.\n\n**Chú ý:** các ước phải xét cả ước âm, vì $x$ và $y$ là số nguyên chứ không chỉ là số tự nhiên.\n\n**Phần 2. Trình bày**\n\n$xy+2x-2y-21=0$\n\n$x(y+2)-2y-21=0$\n\n$x(y+2)-2(y+2)+4-21=0$\n\n$x(y+2)-2(y+2)=17$\n\n$(x-2)(y+2)=17$.\n\nVì $x$, $y$ là số nguyên nên $x-2$ và $y+2$ là các ước nguyên của $17$, tích bằng $17$.\n\nCác ước của $17$ là $1;\\ -1;\\ 17;\\ -17$.\n\nNếu $x-2=1$ thì $y+2=17$, suy ra $x=3$, $y=15$.\n\nNếu $x-2=17$ thì $y+2=1$, suy ra $x=19$, $y=-1$.\n\nNếu $x-2=-1$ thì $y+2=-17$, suy ra $x=1$, $y=-19$.\n\nNếu $x-2=-17$ thì $y+2=-1$, suy ra $x=-15$, $y=-3$.\n\nVậy $(x,\\ y)\\in\\{(3;\\ 15),\\ (19;\\ -1),\\ (1;\\ -19),\\ (-15;\\ -3)\\}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002192",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}=0$. Hãy tính giá trị biểu thức $A=\\dfrac{xy}{z^2}+\\dfrac{xz}{y^2}+\\dfrac{yz}{x^2}$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quy đồng điều kiện đã cho để có tổng các tích đôi bằng $0$, rồi đưa $A$ về tổng các lập phương của ba tích đôi đó.\n\n**Bước 1.** Quy đồng $\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}=0$ để suy ra tổng ba tích $xy$, $yz$, $zx$ bằng $0$.\n\n**Bước 2.** Quy đồng $A$ với mẫu chung $x^2y^2z^2$ và viết tử thành tổng ba lập phương $(xy)^3$, $(yz)^3$, $(zx)^3$.\n\n**Bước 3.** Với ba số có tổng bằng $0$, dùng hằng đẳng thức tổng ba lập phương để đổi tổng ba lập phương thành ba lần tích của chúng.\n\n**Bước 4.** Rút gọn với mẫu để được một số.\n\n**Chú ý:** các số $x$, $y$, $z$ đều phải khác $0$ vì chúng nằm ở mẫu.\n\n**Phần 2. Trình bày**\n\nVì $x$, $y$, $z$ ở mẫu nên $x$, $y$, $z$ khác $0$.\n\nTừ $\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}=0$, nhân hai vế với $xyz$ ta được $yz+xz+xy=0$.\n\nĐặt $a=xy$, $b=yz$, $c=zx$ thì $a+b+c=0$, suy ra $c=-(a+b)$.\n\nKhi đó $a^3+b^3+c^3=a^3+b^3-(a+b)^3=a^3+b^3-a^3-3a^2b-3ab^2-b^3=-3ab(a+b)=3abc$.\n\nTa có $A=\\dfrac{xy}{z^2}+\\dfrac{xz}{y^2}+\\dfrac{yz}{x^2}=\\dfrac{(xy)^3+(xz)^3+(yz)^3}{x^2y^2z^2}=\\dfrac{a^3+b^3+c^3}{x^2y^2z^2}$.\n\nDo đó $A=\\dfrac{3abc}{x^2y^2z^2}=\\dfrac{3 \\cdot xy \\cdot yz \\cdot zx}{x^2y^2z^2}=\\dfrac{3x^2y^2z^2}{x^2y^2z^2}=3$.\n\nVậy $A=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002193",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $a^3+b^3+c^3-3abc$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $a^3+b^3$ qua $(a+b)^3$ để ghép với $c^3$ thành tổng hai lập phương, rồi đặt nhân tử chung $a+b+c$.\n\n**Bước 1.** Dùng hằng đẳng thức lập phương một tổng để viết $a^3+b^3=(a+b)^3-3ab(a+b)$.\n\n**Bước 2.** Nhóm $(a+b)^3+c^3$ và dùng hằng đẳng thức tổng hai lập phương, còn các hạng tử $-3ab(a+b)-3abc$ đặt $-3ab$ ra ngoài.\n\n**Bước 3.** Cả hai nhóm đều có nhân tử chung $a+b+c$, đặt ra ngoài rồi thu gọn thừa số còn lại.\n\n**Chú ý:** thừa số còn lại là $a^2+b^2+c^2-ab-bc-ca$, kiểm tra bằng cách nhân lại với $a+b+c$.\n\n**Phần 2. Trình bày**\n\n$a^3+b^3+c^3-3abc$\n\n$=\\left[(a+b)^3-3ab(a+b)\\right]+c^3-3abc$\n\n$=\\left[(a+b)^3+c^3\\right]-3ab(a+b+c)$\n\n$=(a+b+c)\\left[(a+b)^2-(a+b)c+c^2\\right]-3ab(a+b+c)$\n\n$=(a+b+c)(a^2+2ab+b^2-ac-bc+c^2-3ab)$\n\n$=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$.\n\nVậy $a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002194",
+  "loai": "tu_luan",
+  "de": "Phân tích đa thức sau thành nhân tử: $(a+b+c)^3-a^3-b^3-c^3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm $(a+b+c)^3-a^3$ và $b^3+c^3$, cả hai nhóm đều chia hết cho $b+c$ nhờ hằng đẳng thức hiệu và tổng hai lập phương.\n\n**Bước 1.** Phân tích $(a+b+c)^3-a^3$ bằng hằng đẳng thức hiệu hai lập phương với $A=a+b+c$ và $B=a$.\n\n**Bước 2.** Phân tích $b^3+c^3$ bằng hằng đẳng thức tổng hai lập phương, rồi đặt $b+c$ làm nhân tử chung của cả biểu thức.\n\n**Bước 3.** Khai triển và thu gọn biểu thức trong ngoặc vuông, các hạng tử bậc hai của $b$ và $c$ triệt tiêu.\n\n**Bước 4.** Phần còn lại là ba lần một đa thức có thể đặt nhân tử chung bằng cách nhóm hạng tử.\n\n**Chú ý:** nhớ dấu trừ trước $b^3+c^3$ khi gộp hai nhóm, nên phần của nhóm thứ hai bị đổi dấu.\n\n**Phần 2. Trình bày**\n\n$(a+b+c)^3-a^3-b^3-c^3$\n\n$=\\left[(a+b+c)^3-a^3\\right]-(b^3+c^3)$\n\n$=(b+c)\\left[(a+b+c)^2+a(a+b+c)+a^2\\right]-(b+c)(b^2-bc+c^2)$\n\n$=(b+c)\\left[(a+b+c)^2+a(a+b+c)+a^2-b^2+bc-c^2\\right]$\n\n$=(b+c)(3a^2+3ab+3ac+3bc)$\n\n$=3(b+c)\\left[a(a+b)+c(a+b)\\right]$\n\n$=3(b+c)(a+b)(a+c)$.\n\nVậy $(a+b+c)^3-a^3-b^3-c^3=3(a+b)(b+c)(c+a)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002195",
+  "loai": "tra_loi_ngan",
+  "de": "Cho ba số $x$, $y$, $z$ thỏa mãn đồng thời: $x^2+2y+1=0$ và $y^2+2z+1=0$ và $z^2+2x+1=0$. Tính giá trị biểu thức $A=x^{2017}+y^{2018}+z^{2019}$.",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng ba đẳng thức theo vế rồi nhóm thành tổng ba bình phương bằng $0$, từ đó mỗi số bằng một giá trị cố định.\n\n**Bước 1.** Cộng ba đẳng thức theo từng vế để được một đẳng thức chứa $x$, $y$, $z$.\n\n**Bước 2.** Nhóm các hạng tử thành từng bình phương: mỗi biến đi với hạng tử bậc nhất và một hằng số $1$.\n\n**Bước 3.** Tổng ba bình phương bằng $0$ nên mỗi bình phương bằng $0$, suy ra giá trị của $x$, $y$, $z$.\n\n**Bước 4.** Thay các giá trị vào $A$ và chú ý số mũ chẵn hay lẻ của số âm.\n\n**Chú ý:** số mũ $2017$ và $2019$ lẻ, số mũ $2018$ chẵn nên dấu của ba số hạng khác nhau.\n\n**Phần 2. Trình bày**\n\nCộng ba đẳng thức theo vế:\n\n$x^2+2y+1+y^2+2z+1+z^2+2x+1=0$\n\n$(x^2+2x+1)+(y^2+2y+1)+(z^2+2z+1)=0$\n\n$(x+1)^2+(y+1)^2+(z+1)^2=0$.\n\nVì mỗi bình phương không âm nên $(x+1)^2=0$, $(y+1)^2=0$, $(z+1)^2=0$.\n\nSuy ra $x=y=z=-1$ (thoả cả ba đẳng thức đã cho).\n\nDo đó $A=(-1)^{2017}+(-1)^{2018}+(-1)^{2019}=-1+1-1=-1$.\n\nVậy $A=-1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002196",
+  "loai": "tu_luan",
+  "de": "Cho $a+b+c=1$ và $\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}=0$. Chứng minh $a^2+b^2+c^2=1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ điều kiện nghịch đảo suy ra tổng các tích đôi bằng $0$, rồi dùng hằng đẳng thức bình phương của tổng ba số.\n\n**Bước 1.** Quy đồng $\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}=0$ để suy ra tổng ba tích đôi $ab$, $bc$, $ca$ bằng $0$.\n\n**Bước 2.** Bình phương hai vế của $a+b+c=1$ bằng hằng đẳng thức bình phương của một tổng ba số hạng.\n\n**Bước 3.** Thay tổng các tích đôi bằng $0$ vào để thu được $a^2+b^2+c^2$.\n\n**Chú ý:** $a$, $b$, $c$ ở mẫu nên đều khác $0$.\n\n**Phần 2. Trình bày**\n\nVì $a$, $b$, $c$ ở mẫu nên $a$, $b$, $c$ khác $0$.\n\nTừ $\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}=0$, nhân hai vế với $abc$ ta được $bc+ac+ab=0$.\n\nTừ $a+b+c=1$, bình phương hai vế:\n\n$(a+b+c)^2=1$\n\n$a^2+b^2+c^2+2(ab+bc+ca)=1$\n\n$a^2+b^2+c^2+2 \\cdot 0=1$\n\n$a^2+b^2+c^2=1$.\n\nVậy $a^2+b^2+c^2=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002197",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của $A=2x^2+y^2+6x+2y+2xy+2023$.",
+  "dap_an": "2018",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biến đổi $A$ thành tổng các bình phương cộng một hằng số, giá trị nhỏ nhất là hằng số đó khi các bình phương cùng bằng $0$.\n\n**Bước 1.** Nhóm các hạng tử chứa $y$ để tạo bình phương của một tổng ba số hạng có $x$, $y$ và $1$.\n\n**Bước 2.** Phần còn lại chỉ chứa $x$, nhóm lại thành bình phương của một tổng cộng một hằng số.\n\n**Bước 3.** Mỗi bình phương không âm nên $A$ lớn hơn hoặc bằng hằng số đó, rồi chỉ ra giá trị của $x$, $y$ làm các bình phương cùng bằng $0$.\n\n**Chú ý:** phải chỉ ra dấu bằng xảy ra thì mới kết luận được đó là giá trị nhỏ nhất.\n\n**Phần 2. Trình bày**\n\n$A=2x^2+y^2+6x+2y+2xy+2023$\n\n$=(x^2+y^2+1+2xy+2x+2y)+(x^2+4x+4)+2018$\n\n$=(x+y+1)^2+(x+2)^2+2018$.\n\nVì $(x+y+1)^2\\ge 0$ và $(x+2)^2\\ge 0$ với mọi $x$, $y$ nên $A\\ge 2018$.\n\nDấu \"$=$\" xảy ra khi $x+2=0$ và $x+y+1=0$, tức là $x=-2$ và $y=1$.\n\nVậy giá trị nhỏ nhất của $A$ là $2018$, đạt được khi $x=-2$, $y=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Lê Quý Đôn"
+ },
+ {
+  "ma_cau": "T1080000002198",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{2x+1}{x+5}$ là:",
+  "lua_chon": [
+   "$2x+1\\neq 0$",
+   "$2x+1\\neq 0$ và $x+5\\neq 0$",
+   "$x+5\\neq 0$",
+   "$2x+1\\neq 0$ hoặc $x+5\\neq 0$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân thức xác định khi **mẫu thức khác 0**, tử thức không ảnh hưởng đến điều kiện xác định.\n\n**Bước 1.** Xác định đâu là tử thức và đâu là mẫu thức của phân thức đã cho.\n\n**Bước 2.** Viết điều kiện để mẫu thức khác 0, không cần xét tử thức.\n\n**Bước 3.** Đối chiếu với bốn phương án và chọn phương án chỉ nói về mẫu thức.\n\n**Phần 2. Trình bày**\n\nPhân thức $\\dfrac{2x+1}{x+5}$ có mẫu thức là $x+5$.\n\nPhân thức xác định khi $x+5\\neq 0$.\n\nChọn C.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002199",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{2x+1}{x^3-x}$ là:",
+  "lua_chon": [
+   "$x\\neq 0$",
+   "$x\\neq 1$",
+   "$x\\neq 0$; $x\\neq 1$",
+   "$x\\neq 0$; $x\\neq \\pm 1$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** điều kiện xác định là mẫu thức khác 0; muốn biết mẫu bằng 0 khi nào thì phải **phân tích mẫu thành nhân tử**.\n\n**Bước 1.** Phân tích mẫu thức $x^3-x$ thành nhân tử bằng cách đặt nhân tử chung rồi dùng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 2.** Một tích khác 0 khi và chỉ khi từng thừa số khác 0, từ đó viết điều kiện cho từng thừa số.\n\n**Bước 3.** Gộp các điều kiện và đối chiếu với bốn phương án.\n\n**Phần 2. Trình bày**\n\nTa có $x^3-x=x(x^2-1)=x(x-1)(x+1)$.\n\nPhân thức xác định khi $x(x-1)(x+1)\\neq 0$, tức là $x\\neq 0$, $x\\neq 1$ và $x\\neq -1$.\n\nHay $x\\neq 0$; $x\\neq \\pm 1$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002200",
+  "loai": "trac_nghiem",
+  "de": "Phân tích đa thức $x^3-x^2-4x+4$ thành nhân tử ta được:",
+  "lua_chon": [
+   "$x^2(x-1)$",
+   "$(x-1)(x-2)(x+2)$",
+   "$(x-1)(x-4)$",
+   "$(x-1)(x-2)^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức có bốn hạng tử, thử **nhóm hạng tử** sao cho mỗi nhóm đặt được một nhân tử chung và xuất hiện thừa số chung $(x-1)$.\n\n**Bước 1.** Nhóm hai hạng tử đầu và hai hạng tử cuối.\n\n**Bước 2.** Đặt nhân tử chung ở từng nhóm để lộ ra thừa số chung của cả hai nhóm.\n\n**Bước 3.** Đặt thừa số chung ra ngoài, rồi phân tích tiếp thừa số còn lại bằng hằng đẳng thức hiệu hai bình phương.\n\n**Phần 2. Trình bày**\n\n$x^3-x^2-4x+4=(x^3-x^2)-(4x-4)$\n\n$=x^2(x-1)-4(x-1)$\n\n$=(x-1)(x^2-4)$\n\n$=(x-1)(x-2)(x+2)$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002201",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{2x^2}{3y}$ bằng phân thức nào?",
+  "lua_chon": [
+   "$\\dfrac{4x}{6y}$",
+   "$\\dfrac{6x^2}{9y}$",
+   "$\\dfrac{8x^2y}{-12y}$",
+   "$\\dfrac{4x^3}{6y}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai phân thức bằng nhau khi phân thức này có được từ phân thức kia bằng cách **nhân (hoặc chia) cả tử và mẫu với cùng một đa thức khác 0**.\n\n**Bước 1.** Với mỗi phương án, so mẫu thức mới với mẫu $3y$ để tìm đa thức đã nhân vào mẫu.\n\n**Bước 2.** Kiểm tra xem tử thức mới có đúng bằng tử cũ $2x^2$ nhân với cùng đa thức đó hay không.\n\n**Bước 3.** Loại các phương án mà tử và mẫu không được nhân với cùng một đa thức.\n\n**Phần 2. Trình bày**\n\nNhân cả tử và mẫu của $\\dfrac{2x^2}{3y}$ với $3$ ta được $\\dfrac{2x^2\\cdot 3}{3y\\cdot 3}=\\dfrac{6x^2}{9y}$.\n\nCác phương án A, C, D có tử và mẫu không được nhân với cùng một đa thức nên không bằng $\\dfrac{2x^2}{3y}$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002202",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của đa thức $2x-y$ tại $x=1$, $y=2$ là:",
+  "lua_chon": [
+   "$0$",
+   "$3$",
+   "$1$",
+   "$2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay giá trị của các biến vào đa thức rồi thực hiện phép tính theo đúng thứ tự.\n\n**Bước 1.** Thay $x=1$ và $y=2$ vào đa thức, viết số âm hoặc số cần thiết trong ngoặc.\n\n**Bước 2.** Tính tích $2\\cdot x$ trước, rồi trừ đi giá trị của $y$.\n\n**Bước 3.** Đối chiếu kết quả với bốn phương án.\n\n**Phần 2. Trình bày**\n\nThay $x=1$, $y=2$ vào $2x-y$ ta được:\n\n$2\\cdot 1-2=2-2=0$.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002203",
+  "loai": "trac_nghiem",
+  "de": "Chọn đáp án đúng: Với đa thức $B$ khác đa thức $0$ thì:",
+  "lua_chon": [
+   "$\\dfrac{A}{B}=\\dfrac{A\\cdot M}{B\\cdot M}$, $M$ là một đa thức khác đa thức $0$",
+   "$\\dfrac{A}{B}=\\dfrac{A+M}{B+M}$",
+   "$\\dfrac{A}{B}=\\dfrac{A-M}{B-M}$",
+   "$\\dfrac{A}{B}=\\dfrac{A\\cdot M}{B\\cdot M}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính chất cơ bản của phân thức: nhân cả tử và mẫu với **cùng một đa thức khác 0** thì được phân thức bằng phân thức đã cho.\n\n**Bước 1.** Nhớ lại phát biểu tính chất cơ bản của phân thức, chú ý phép toán là nhân chứ không phải cộng hay trừ.\n\n**Bước 2.** Loại các phương án cộng hoặc trừ cùng một đa thức vào cả tử và mẫu.\n\n**Bước 3.** Trong hai phương án còn lại, chọn phương án có nêu điều kiện của đa thức nhân thêm.\n\n**Phần 2. Trình bày**\n\nPhương án B và C cộng (trừ) cùng một đa thức vào tử và mẫu nên không đúng, chẳng hạn $\\dfrac{1}{2}\\neq\\dfrac{1+1}{2+1}=\\dfrac{2}{3}$.\n\nTheo tính chất cơ bản của phân thức, $\\dfrac{A}{B}=\\dfrac{A\\cdot M}{B\\cdot M}$ với $M$ là đa thức khác đa thức $0$ (phương án A có nêu điều kiện này).\n\nPhương án D thiếu điều kiện đó: nếu $M=0$ thì $B\\cdot M=0$, phân thức $\\dfrac{A\\cdot M}{B\\cdot M}$ không xác định, nên D không đúng.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002204",
+  "loai": "trac_nghiem",
+  "de": "Mẫu thức chung của các phân thức $\\dfrac{5}{x+3}$; $\\dfrac{x-1}{3-x}$; $\\dfrac{2x+1}{x^2-9}$ là:",
+  "lua_chon": [
+   "$(x+3)^2$",
+   "$(x-3)^2$",
+   "$(x+3)(x-9)$",
+   "$(x+3)(x-3)$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn tìm mẫu thức chung, **phân tích mọi mẫu thành nhân tử** rồi lấy tích các nhân tử với số mũ lớn nhất; chú ý $3-x$ và $x-3$ là hai biểu thức đối nhau.\n\n**Bước 1.** Phân tích mẫu của phân thức thứ ba $x^2-9$ thành nhân tử.\n\n**Bước 2.** Nhận xét mẫu $3-x=-(x-3)$ nên có thể dùng nhân tử $x-3$ cho mẫu này.\n\n**Bước 3.** Lấy tích các nhân tử khác nhau xuất hiện trong các mẫu, mỗi nhân tử một lần.\n\n**Phần 2. Trình bày**\n\nTa có $x^2-9=(x-3)(x+3)$ và $3-x=-(x-3)$.\n\nCác mẫu có nhân tử $x+3$ và $x-3$, mỗi nhân tử xuất hiện nhiều nhất một lần.\n\nVậy mẫu thức chung là $(x+3)(x-3)$.\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002205",
+  "loai": "trac_nghiem",
+  "de": "Chọn khẳng định đúng:",
+  "lua_chon": [
+   "$\\dfrac{x}{y}=\\dfrac{2x}{3y}$",
+   "$\\dfrac{3x}{y}=\\dfrac{6x}{2y}$",
+   "$\\dfrac{x(x+y)}{5(x+y)}=\\dfrac{5}{x}$",
+   "$\\dfrac{x}{x+y}=\\dfrac{1}{y}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất cơ bản của phân thức hoặc quy tắc rút gọn để biến đổi một vế, rồi xem có ra đúng vế còn lại hay không.\n\n**Bước 1.** Với phương án A, so tử và mẫu để xem hai phân thức có được nhân cùng một số hay không.\n\n**Bước 2.** Với phương án B, chia cả tử và mẫu của vế phải cho cùng một nhân tử chung.\n\n**Bước 3.** Với phương án C và D, rút gọn nhân tử chung (nếu có) rồi so sánh với vế bên kia.\n\n**Phần 2. Trình bày**\n\nA: tử nhân với $2$, mẫu nhân với $3$ (hai số khác nhau) nên $\\dfrac{x}{y}\\neq\\dfrac{2x}{3y}$.\n\nB: $\\dfrac{6x}{2y}=\\dfrac{6x:2}{2y:2}=\\dfrac{3x}{y}$ nên đẳng thức đúng.\n\nC: $\\dfrac{x(x+y)}{5(x+y)}=\\dfrac{x}{5}\\neq\\dfrac{5}{x}$.\n\nD: $\\dfrac{x}{x+y}\\neq\\dfrac{1}{y}$ vì tử và mẫu không có nhân tử chung để rút gọn thành $\\dfrac{1}{y}$.\n\nChọn B.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002206",
+  "loai": "trac_nghiem",
+  "de": "Chọn cách viết đúng.",
+  "lua_chon": [
+   "$\\dfrac{A}{B}=\\dfrac{-A}{-B}$",
+   "$\\dfrac{A}{B}=\\dfrac{-A}{B}$",
+   "$\\dfrac{A}{B}=\\dfrac{A}{-B}$",
+   "$\\dfrac{A}{B}=-\\dfrac{A}{B}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi dấu **cả tử và mẫu** thì giá trị phân thức không đổi; đổi dấu chỉ một trong hai thì phân thức đổi thành phân thức đối.\n\n**Bước 1.** Nhớ quy tắc đổi dấu: nhân cả tử và mẫu với $-1$ thì được phân thức bằng phân thức ban đầu.\n\n**Bước 2.** Với mỗi phương án, xem tử và mẫu có cùng bị đổi dấu hay không.\n\n**Bước 3.** Loại các phương án chỉ đổi dấu một phía.\n\n**Phần 2. Trình bày**\n\nNhân cả tử và mẫu của $\\dfrac{A}{B}$ với $-1$ ta được $\\dfrac{A}{B}=\\dfrac{-A}{-B}$.\n\nCác phương án B, C, D chỉ đổi dấu tử hoặc mẫu (hoặc cả phân thức) nên cho phân thức đối của $\\dfrac{A}{B}$, không bằng $\\dfrac{A}{B}$.\n\nChọn A.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002207",
+  "loai": "trac_nghiem",
+  "de": "Hai vòi cùng chảy vào một bể, nếu chảy riêng thì vòi thứ nhất cần $x$ giờ, vòi thứ hai cần $y$ giờ thì đầy bể. Trong một giờ cả hai vòi chảy được số phần bể là:",
+  "lua_chon": [
+   "$x+y$",
+   "$\\dfrac{1}{x+y}$",
+   "$\\dfrac{1}{x-y}$",
+   "$\\dfrac{1}{x}+\\dfrac{1}{y}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lượng công việc làm trong một giờ bằng $1$ chia cho thời gian làm xong cả công việc; hai vòi cùng chảy thì **cộng** phần bể mỗi vòi chảy được trong một giờ.\n\n**Bước 1.** Tính phần bể mà riêng vòi thứ nhất chảy được trong một giờ, biết nó cần $x$ giờ để đầy bể.\n\n**Bước 2.** Tính tương tự cho vòi thứ hai với $y$ giờ.\n\n**Bước 3.** Cộng hai phần bể đó để được phần bể cả hai vòi cùng chảy trong một giờ.\n\n**Phần 2. Trình bày**\n\nTrong một giờ, vòi thứ nhất chảy được $\\dfrac{1}{x}$ (bể).\n\nTrong một giờ, vòi thứ hai chảy được $\\dfrac{1}{y}$ (bể).\n\nTrong một giờ cả hai vòi cùng chảy được $\\dfrac{1}{x}+\\dfrac{1}{y}$ (bể).\n\nChọn D.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002208",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $x(x+3y)-2xy$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phá ngoặc bằng tính chất phân phối của phép nhân đối với phép cộng, rồi gộp các hạng tử đồng dạng.\n\n**Bước 1.** Nhân đơn thức $x$ với từng hạng tử trong ngoặc để bỏ dấu ngoặc.\n\n**Bước 2.** Nhận ra các hạng tử đồng dạng (cùng phần biến) trong biểu thức vừa được.\n\n**Bước 3.** Cộng trừ các hệ số của hạng tử đồng dạng để được biểu thức thu gọn.\n\n**Phần 2. Trình bày**\n\n$x(x+3y)-2xy$\n\n$=x^2+3xy-2xy$\n\n$=x^2+xy$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002209",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $x(x-2y)-y(y^2-2x)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức với đa thức ở từng ngoặc, chú ý dấu của hạng tử khi có dấu trừ đứng trước, rồi gộp hạng tử đồng dạng.\n\n**Bước 1.** Nhân $x$ với từng hạng tử của $(x-2y)$.\n\n**Bước 2.** Nhân $-y$ với từng hạng tử của $(y^2-2x)$, cẩn thận dấu của mỗi tích.\n\n**Bước 3.** Gộp các hạng tử đồng dạng, hai hạng tử đối nhau triệt tiêu.\n\n**Phần 2. Trình bày**\n\n$x(x-2y)-y(y^2-2x)$\n\n$=x^2-2xy-y^3+2xy$\n\n$=x^2-y^3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002210",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $(x-y)(2x+y)-4x^2+y^2+3xy$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đa thức với đa thức (mỗi hạng tử của ngoặc này nhân với từng hạng tử của ngoặc kia), rồi gộp hạng tử đồng dạng.\n\n**Bước 1.** Nhân từng hạng tử của $(x-y)$ với từng hạng tử của $(2x+y)$.\n\n**Bước 2.** Viết kết quả cùng các hạng tử còn lại $-4x^2+y^2+3xy$ của đề.\n\n**Bước 3.** Gộp theo từng nhóm hạng tử đồng dạng: nhóm $x^2$, nhóm $xy$, nhóm $y^2$.\n\n**Phần 2. Trình bày**\n\n$(x-y)(2x+y)-4x^2+y^2+3xy$\n\n$=2x^2+xy-2xy-y^2-4x^2+y^2+3xy$\n\n$=(2x^2-4x^2)+(xy-2xy+3xy)+(-y^2+y^2)$\n\n$=-2x^2+2xy$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002211",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $(-x^4y-2x^2y^2+3x^2):(-x^2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia đa thức cho đơn thức bằng cách chia từng hạng tử của đa thức cho đơn thức đó rồi cộng các kết quả.\n\n**Bước 1.** Viết phép chia từng hạng tử của đa thức cho đơn thức $-x^2$.\n\n**Bước 2.** Chia hệ số cho hệ số, chia phần biến theo quy tắc chia hai luỹ thừa cùng cơ số.\n\n**Bước 3.** Cộng các thương lại, chú ý dấu của từng thương.\n\n**Phần 2. Trình bày**\n\n$(-x^4y-2x^2y^2+3x^2):(-x^2)$\n\n$=(-x^4y):(-x^2)+(-2x^2y^2):(-x^2)+3x^2:(-x^2)$\n\n$=x^2y+2y^2-3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002212",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $(x+2)(y-1)+4x^2y^3:2xy^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thực hiện phép chia đơn thức cho đơn thức và phép nhân đa thức trước, rồi mới cộng và gộp hạng tử đồng dạng.\n\n**Bước 1.** Nhân hai đa thức $(x+2)(y-1)$ bằng cách nhân từng hạng tử với nhau.\n\n**Bước 2.** Chia đơn thức $4x^2y^3$ cho $2xy^2$: chia hệ số và chia luỹ thừa của từng biến.\n\n**Bước 3.** Cộng hai kết quả và gộp các hạng tử đồng dạng.\n\n**Phần 2. Trình bày**\n\n$(x+2)(y-1)+4x^2y^3:2xy^2$\n\n$=xy-x+2y-2+2xy$\n\n$=3xy-x+2y-2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002213",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $(x+4)^2+(3-x)(3+x)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhận ra hai hằng đẳng thức: bình phương của một tổng và hiệu hai bình phương.\n\n**Bước 1.** Khai triển $(x+4)^2$ theo hằng đẳng thức bình phương của một tổng.\n\n**Bước 2.** Khai triển $(3-x)(3+x)$ theo hằng đẳng thức hiệu hai bình phương.\n\n**Bước 3.** Cộng hai kết quả và gộp hạng tử đồng dạng.\n\n**Phần 2. Trình bày**\n\n$(x+4)^2+(3-x)(3+x)$\n\n$=x^2+8x+16+9-x^2$\n\n$=8x+25$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002214",
+  "loai": "tu_luan",
+  "de": "Thu gọn biểu thức: $(2x-3y)(4x^2+6xy+9y^2)-(2x+3y)(4x^2-6xy+9y^2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi tích có dạng hằng đẳng thức hiệu hai lập phương và tổng hai lập phương, nên áp dụng thẳng thay vì nhân từng hạng tử.\n\n**Bước 1.** Nhận ra $4x^2=(2x)^2$, $9y^2=(3y)^2$, $6xy=2x\\cdot 3y$ để thấy dạng $(a-b)(a^2+ab+b^2)$ với $a=2x$, $b=3y$.\n\n**Bước 2.** Nhận ra tích thứ hai có dạng $(a+b)(a^2-ab+b^2)$ với cùng $a$, $b$.\n\n**Bước 3.** Áp dụng hằng đẳng thức rồi trừ hai kết quả.\n\n**Phần 2. Trình bày**\n\n$(2x-3y)(4x^2+6xy+9y^2)-(2x+3y)(4x^2-6xy+9y^2)$\n\n$=[(2x)^3-(3y)^3]-[(2x)^3+(3y)^3]$\n\n$=8x^3-27y^3-8x^3-27y^3$\n\n$=-54y^3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002215",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $\\dfrac{1}{4}x^2-9y^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức có hai hạng tử, là hiệu của hai bình phương nên dùng hằng đẳng thức $A^2-B^2=(A-B)(A+B)$.\n\n**Bước 1.** Viết từng hạng tử dưới dạng bình phương của một biểu thức.\n\n**Bước 2.** Xác định $A$ và $B$ rồi áp dụng hằng đẳng thức.\n\n**Bước 3.** Viết kết quả dưới dạng tích của hai thừa số.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{1}{4}x^2-9y^2$\n\n$=\\left(\\dfrac{1}{2}x\\right)^2-(3y)^2$\n\n$=\\left(\\dfrac{1}{2}x-3y\\right)\\left(\\dfrac{1}{2}x+3y\\right)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002216",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $x^2-8x+16$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba hạng tử có dạng $A^2-2AB+B^2$, là bình phương của một hiệu.\n\n**Bước 1.** Nhận ra $x^2=x^2$ và $16=4^2$ để xác định $A=x$, $B=4$.\n\n**Bước 2.** Kiểm tra hạng tử giữa bằng $2AB=2\\cdot x\\cdot 4$ rồi viết dưới dạng bình phương một hiệu.\n\n**Bước 3.** Viết kết quả gọn dưới dạng luỹ thừa bậc hai.\n\n**Phần 2. Trình bày**\n\n$x^2-8x+16$\n\n$=x^2-2\\cdot x\\cdot 4+4^2$\n\n$=(x-4)^2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002217",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $3x^3y-12x^2y^2+12xy^3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trước hết đặt nhân tử chung của cả ba hạng tử, sau đó xem đa thức còn lại có phải hằng đẳng thức không.\n\n**Bước 1.** Tìm nhân tử chung của hệ số và của từng biến ở ba hạng tử.\n\n**Bước 2.** Đặt nhân tử chung ra ngoài ngoặc.\n\n**Bước 3.** Nhận ra đa thức trong ngoặc là bình phương của một hiệu và viết gọn.\n\n**Phần 2. Trình bày**\n\n$3x^3y-12x^2y^2+12xy^3$\n\n$=3xy(x^2-4xy+4y^2)$\n\n$=3xy(x-2y)^2$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002218",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $x^2-y^2-2x+2y$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bốn hạng tử, nhóm thành hai nhóm sao cho xuất hiện thừa số chung $(x-y)$.\n\n**Bước 1.** Nhóm hai hạng tử có bình phương thành một nhóm và hai hạng tử bậc nhất thành nhóm kia.\n\n**Bước 2.** Phân tích nhóm đầu bằng hiệu hai bình phương, đặt nhân tử chung ở nhóm sau.\n\n**Bước 3.** Đặt thừa số chung $(x-y)$ ra ngoài.\n\n**Phần 2. Trình bày**\n\n$x^2-y^2-2x+2y$\n\n$=(x^2-y^2)-(2x-2y)$\n\n$=(x-y)(x+y)-2(x-y)$\n\n$=(x-y)(x+y-2)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002219",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $x^2-2x-4y^2-4y$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm hạng tử sao cho nhóm đầu là hiệu hai bình phương $x^2-4y^2$ và nhóm sau có thừa số chung $(x+2y)$.\n\n**Bước 1.** Nhóm $x^2-4y^2$ và nhóm $-2x-4y$, chú ý dấu khi nhóm.\n\n**Bước 2.** Phân tích $x^2-4y^2$ bằng hằng đẳng thức, đặt nhân tử chung $-2$ ở nhóm sau để lộ thừa số $(x+2y)$.\n\n**Bước 3.** Đặt thừa số chung ra ngoài.\n\n**Phần 2. Trình bày**\n\n$x^2-2x-4y^2-4y$\n\n$=(x^2-4y^2)-(2x+4y)$\n\n$=(x-2y)(x+2y)-2(x+2y)$\n\n$=(x+2y)(x-2y-2)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002220",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $9-6y+y^2-4x^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba hạng tử đầu $9-6y+y^2$ là bình phương của một hiệu, sau đó còn lại hiệu hai bình phương.\n\n**Bước 1.** Nhóm ba hạng tử $9-6y+y^2$ và nhận ra nó là $(3-y)^2$.\n\n**Bước 2.** Viết $4x^2=(2x)^2$ để đưa về hiệu hai bình phương.\n\n**Bước 3.** Áp dụng hằng đẳng thức $A^2-B^2=(A-B)(A+B)$ với $A=3-y$, $B=2x$.\n\n**Phần 2. Trình bày**\n\n$9-6y+y^2-4x^2$\n\n$=(3-y)^2-(2x)^2$\n\n$=(3-y-2x)(3-y+2x)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002221",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $25x^2-y^2+4y-4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba hạng tử cuối $-y^2+4y-4$ viết được thành $-(y-2)^2$, từ đó đưa về hiệu hai bình phương.\n\n**Bước 1.** Nhóm ba hạng tử cuối và đặt dấu trừ ra ngoài ngoặc.\n\n**Bước 2.** Nhận ra biểu thức trong ngoặc là bình phương của $(y-2)$.\n\n**Bước 3.** Áp dụng hiệu hai bình phương với $A=5x$ và $B=y-2$.\n\n**Phần 2. Trình bày**\n\n$25x^2-y^2+4y-4$\n\n$=25x^2-(y^2-4y+4)$\n\n$=(5x)^2-(y-2)^2$\n\n$=(5x-y+2)(5x+y-2)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002222",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $x^2+9-4y^2+6x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sắp xếp lại để $x^2+6x+9$ thành bình phương của một tổng, rồi dùng hiệu hai bình phương.\n\n**Bước 1.** Sắp xếp lại các hạng tử, nhóm $x^2+6x+9$ và để riêng $-4y^2$.\n\n**Bước 2.** Nhận ra nhóm đầu bằng $(x+3)^2$.\n\n**Bước 3.** Áp dụng hằng đẳng thức hiệu hai bình phương với $A=x+3$ và $B=2y$.\n\n**Phần 2. Trình bày**\n\n$x^2+9-4y^2+6x$\n\n$=(x^2+6x+9)-4y^2$\n\n$=(x+3)^2-(2y)^2$\n\n$=(x+3-2y)(x+3+2y)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002223",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $x^2+xy+3y-9$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhóm $x^2-9$ (hiệu hai bình phương) và $xy+3y$ (có nhân tử chung $y$) để cùng xuất hiện thừa số $(x+3)$.\n\n**Bước 1.** Nhóm $x^2-9$ lại với nhau và nhóm $xy+3y$ với nhau.\n\n**Bước 2.** Phân tích nhóm đầu bằng hằng đẳng thức và đặt nhân tử chung $y$ ở nhóm sau.\n\n**Bước 3.** Đặt thừa số chung $(x+3)$ ra ngoài.\n\n**Phần 2. Trình bày**\n\n$x^2+xy+3y-9$\n\n$=(x^2-9)+(xy+3y)$\n\n$=(x-3)(x+3)+y(x+3)$\n\n$=(x+3)(x-3+y)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002224",
+  "loai": "tu_luan",
+  "de": "Phân tích các đa thức thành nhân tử: $3a^2-6ab+3b^2-12c^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt nhân tử chung $3$ trước, trong ngoặc nhận ra bình phương của một hiệu rồi dùng hiệu hai bình phương.\n\n**Bước 1.** Đặt nhân tử chung $3$ của cả bốn hạng tử ra ngoài ngoặc.\n\n**Bước 2.** Nhóm ba hạng tử đầu trong ngoặc thành $(a-b)^2$ và viết $4c^2=(2c)^2$.\n\n**Bước 3.** Áp dụng hiệu hai bình phương với $A=a-b$ và $B=2c$.\n\n**Phần 2. Trình bày**\n\n$3a^2-6ab+3b^2-12c^2$\n\n$=3(a^2-2ab+b^2-4c^2)$\n\n$=3[(a-b)^2-(2c)^2]$\n\n$=3(a-b-2c)(a-b+2c)$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002225",
+  "loai": "tu_luan",
+  "de": "Một sân vận động hình chữ nhật có chiều dài $5x+3y$ (m) và chiều rộng là $5x-3y$ (m). Người ta làm lối đi xung quanh sân vận động, độ rộng của lối đi là $3$ m, phần trong là phần sân trồng cỏ phục vụ cho các trận bóng đá.\na) Viết biểu thức biểu thị diện tích mặt sân có trồng cỏ theo $x$ và $y$.\nb) Tính số tiền trồng cỏ cho mặt sân trên khi $x=10$, $y=2$. Biết số tiền để trồng $1$ $m^2$ cỏ là $50\\,000$ đồng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lối đi rộng $3$ m chạy xung quanh nên mỗi kích thước của phần trồng cỏ giảm đi $3+3=6$ m so với kích thước sân.\n\n**Bước 1.** Ý a: tính chiều dài và chiều rộng của phần trồng cỏ bằng cách trừ đi hai lần độ rộng lối đi.\n\n**Bước 2.** Ý a: nhân chiều dài với chiều rộng, rút gọn bằng hằng đẳng thức hiệu hai bình phương với $A=5x-6$ và $B=3y$.\n\n**Bước 3.** Ý b: thay $x=10$, $y=2$ vào diện tích (hoặc vào từng kích thước) để tính diện tích mét vuông.\n\n**Bước 4.** Ý b: nhân diện tích với giá tiền cho mỗi mét vuông.\n\n**Phần 2. Trình bày**\n\na) Chiều dài phần sân trồng cỏ: $5x+3y-2\\cdot 3=5x+3y-6$ (m).\n\nChiều rộng phần sân trồng cỏ: $5x-3y-2\\cdot 3=5x-3y-6$ (m).\n\nDiện tích phần sân trồng cỏ:\n\n$S=(5x+3y-6)(5x-3y-6)$\n\n$=[(5x-6)+3y][(5x-6)-3y]$\n\n$=(5x-6)^2-(3y)^2$\n\n$=25x^2-60x+36-9y^2$ ($m^2$).\n\nb) Khi $x=10$, $y=2$: chiều dài $50+6-6=50$ (m), chiều rộng $50-6-6=38$ (m).\n\nDiện tích phần trồng cỏ: $50\\cdot 38=1\\,900$ ($m^2$).\n\nSố tiền trồng cỏ: $1\\,900\\cdot 50\\,000=95\\,000\\,000$ (đồng).",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002226",
+  "loai": "tu_luan",
+  "de": "Hai máy bay cùng bay quãng đường $600$ km. Biết tốc độ của máy bay thứ hai lớn hơn tốc độ của máy bay thứ nhất là $300$ km/h. Gọi $x$ (km/h) là tốc độ của máy bay thứ nhất ($x>0$). Viết phân thức biểu thị theo $x$:\na) Thời gian máy bay thứ nhất đã bay quãng đường trên.\nb) Thời gian máy bay thứ hai đã bay quãng đường trên.\nc) Tỉ số của thời gian máy bay thứ nhất đã bay và thời gian máy bay thứ hai đã bay.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng quãng đường chia cho tốc độ; tốc độ máy bay thứ hai phải biểu thị qua $x$ trước.\n\n**Bước 1.** Ý a: lập thời gian máy bay thứ nhất bằng quãng đường $600$ chia cho tốc độ $x$.\n\n**Bước 2.** Ý b: tính tốc độ máy bay thứ hai theo $x$, rồi lập thời gian bằng $600$ chia cho tốc độ đó.\n\n**Bước 3.** Ý c: lập tỉ số hai thời gian vừa có và rút gọn bằng quy tắc chia phân thức.\n\n**Phần 2. Trình bày**\n\na) Thời gian máy bay thứ nhất bay là $\\dfrac{600}{x}$ (giờ).\n\nb) Tốc độ máy bay thứ hai là $x+300$ (km/h) nên thời gian máy bay thứ hai bay là $\\dfrac{600}{x+300}$ (giờ).\n\nc) Tỉ số của thời gian máy bay thứ nhất và thời gian máy bay thứ hai là:\n\n$\\dfrac{600}{x}:\\dfrac{600}{x+300}=\\dfrac{600}{x}\\cdot\\dfrac{x+300}{600}=\\dfrac{x+300}{x}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002227",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x+1}{x-5}+\\dfrac{x-18}{x-5}+\\dfrac{x+2}{x-5}$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các phân thức có cùng mẫu thức nên cộng các tử thức, giữ nguyên mẫu thức, rồi rút gọn.\n\n**Bước 1.** Nhận ra ba phân thức cùng mẫu $x-5$ (điều kiện $x\\neq 5$).\n\n**Bước 2.** Cộng ba tử thức lại với nhau và gộp hạng tử đồng dạng.\n\n**Bước 3.** Đặt nhân tử chung ở tử rồi rút gọn với mẫu.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 5$:\n\n$\\dfrac{x+1}{x-5}+\\dfrac{x-18}{x-5}+\\dfrac{x+2}{x-5}$\n\n$=\\dfrac{x+1+x-18+x+2}{x-5}$\n\n$=\\dfrac{3x-15}{x-5}$\n\n$=\\dfrac{3(x-5)}{x-5}=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002228",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x+1}{x-2}+\\dfrac{x-10}{x-2}+\\dfrac{x+3}{x-2}$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba phân thức cùng mẫu $x-2$, cộng các tử thức rồi rút gọn.\n\n**Bước 1.** Ghi điều kiện xác định $x\\neq 2$ vì mẫu thức phải khác $0$.\n\n**Bước 2.** Cộng ba tử thức, gộp hạng tử đồng dạng.\n\n**Bước 3.** Đặt nhân tử chung ở tử để rút gọn cho mẫu thức.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 2$:\n\n$\\dfrac{x+1}{x-2}+\\dfrac{x-10}{x-2}+\\dfrac{x+3}{x-2}$\n\n$=\\dfrac{x+1+x-10+x+3}{x-2}$\n\n$=\\dfrac{3x-6}{x-2}$\n\n$=\\dfrac{3(x-2)}{x-2}=3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002229",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{4-x^2}{x-3}+\\dfrac{2x-2x^2}{3-x}+\\dfrac{5-4x}{x-3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai mẫu $x-3$ và $3-x$ là hai biểu thức đối nhau; đổi dấu để đưa về cùng mẫu $x-3$ rồi cộng tử.\n\n**Bước 1.** Đổi dấu phân thức thứ hai: $\\dfrac{2x-2x^2}{3-x}=\\dfrac{-(2x-2x^2)}{x-3}$.\n\n**Bước 2.** Cộng ba tử thức trên cùng mẫu $x-3$ và gộp hạng tử đồng dạng.\n\n**Bước 3.** Nhận ra tử thức là bình phương của một hiệu rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 3$:\n\n$\\dfrac{4-x^2}{x-3}+\\dfrac{2x-2x^2}{3-x}+\\dfrac{5-4x}{x-3}$\n\n$=\\dfrac{4-x^2}{x-3}-\\dfrac{2x-2x^2}{x-3}+\\dfrac{5-4x}{x-3}$\n\n$=\\dfrac{4-x^2-2x+2x^2+5-4x}{x-3}$\n\n$=\\dfrac{x^2-6x+9}{x-3}$\n\n$=\\dfrac{(x-3)^2}{x-3}=x-3$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002230",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x^2-1}{2x-y}-\\dfrac{3x^2-3}{2x-y}-\\dfrac{2x^2+7}{y-2x}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mẫu $y-2x$ là biểu thức đối của $2x-y$; đổi dấu để có cùng mẫu rồi trừ, cộng các tử thức.\n\n**Bước 1.** Đổi dấu phân thức cuối: trừ cho $\\dfrac{2x^2+7}{y-2x}$ thành cộng với $\\dfrac{2x^2+7}{2x-y}$.\n\n**Bước 2.** Viết ba tử thức trên cùng mẫu $2x-y$, chú ý dấu trừ trước tử thức thứ hai.\n\n**Bước 3.** Gộp hạng tử đồng dạng ở tử thức để được kết quả.\n\n**Phần 2. Trình bày**\n\nVới $2x-y\\neq 0$:\n\n$\\dfrac{x^2-1}{2x-y}-\\dfrac{3x^2-3}{2x-y}-\\dfrac{2x^2+7}{y-2x}$\n\n$=\\dfrac{x^2-1}{2x-y}-\\dfrac{3x^2-3}{2x-y}+\\dfrac{2x^2+7}{2x-y}$\n\n$=\\dfrac{x^2-1-3x^2+3+2x^2+7}{2x-y}$\n\n$=\\dfrac{9}{2x-y}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002231",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x+1}{x-5}-\\left[\\dfrac{1-x}{x+5}+\\dfrac{2x(1-x)}{25-x^2}\\right]$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm phép tính trong ngoặc vuông trước; quy đồng mẫu $x+5$ và $25-x^2=(5-x)(5+x)$, sau đó trừ hai phân thức cùng mẫu.\n\n**Bước 1.** Phân tích $25-x^2$ thành nhân tử để chọn mẫu thức chung cho hai phân thức trong ngoặc.\n\n**Bước 2.** Quy đồng và cộng hai phân thức trong ngoặc, đặt nhân tử chung $(1-x)$ ở tử.\n\n**Bước 3.** Rút gọn kết quả trong ngoặc rồi đổi dấu để có mẫu $x-5$.\n\n**Bước 4.** Thực hiện phép trừ hai phân thức cùng mẫu $x-5$.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 5$ và $x\\neq -5$:\n\n$\\dfrac{1-x}{x+5}+\\dfrac{2x(1-x)}{25-x^2}=\\dfrac{1-x}{x+5}+\\dfrac{2x(1-x)}{(5-x)(5+x)}$\n\n$=\\dfrac{(1-x)(5-x)+2x(1-x)}{(5-x)(5+x)}$\n\n$=\\dfrac{(1-x)(5-x+2x)}{(5-x)(5+x)}=\\dfrac{(1-x)(5+x)}{(5-x)(5+x)}$\n\n$=\\dfrac{1-x}{5-x}=\\dfrac{x-1}{x-5}$.\n\nDo đó $\\dfrac{x+1}{x-5}-\\left[\\dfrac{1-x}{x+5}+\\dfrac{2x(1-x)}{25-x^2}\\right]=\\dfrac{x+1}{x-5}-\\dfrac{x-1}{x-5}$\n\n$=\\dfrac{x+1-x+1}{x-5}=\\dfrac{2}{x-5}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002232",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x^2+y^2}{x^2-y^2}-\\left(\\dfrac{y^2}{xy-y^2}+\\dfrac{x^2}{x^2-xy}\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích mẫu của hai phân thức trong ngoặc ($xy-y^2=y(x-y)$, $x^2-xy=x(x-y)$) để rút gọn trước, rồi mới trừ.\n\n**Bước 1.** Phân tích các mẫu thành nhân tử và rút gọn từng phân thức trong ngoặc.\n\n**Bước 2.** Cộng hai phân thức đã rút gọn (cùng mẫu $x-y$).\n\n**Bước 3.** Quy đồng mẫu với $x^2-y^2=(x-y)(x+y)$ rồi trừ các tử thức.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 0$, $y\\neq 0$, $x\\neq \\pm y$:\n\n$\\dfrac{y^2}{xy-y^2}+\\dfrac{x^2}{x^2-xy}=\\dfrac{y^2}{y(x-y)}+\\dfrac{x^2}{x(x-y)}=\\dfrac{y}{x-y}+\\dfrac{x}{x-y}=\\dfrac{x+y}{x-y}$.\n\n$\\dfrac{x^2+y^2}{x^2-y^2}-\\dfrac{x+y}{x-y}=\\dfrac{x^2+y^2}{(x-y)(x+y)}-\\dfrac{(x+y)^2}{(x-y)(x+y)}$\n\n$=\\dfrac{x^2+y^2-x^2-2xy-y^2}{(x-y)(x+y)}$\n\n$=\\dfrac{-2xy}{x^2-y^2}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002233",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x-y}{xy+y^2}-\\dfrac{3x+y}{x^2-xy}\\cdot\\dfrac{y-x}{x+y}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thứ tự thực hiện phép tính là nhân trước, trừ sau; phân tích mẫu thành nhân tử để rút gọn tích, chú ý $y-x=-(x-y)$.\n\n**Bước 1.** Phân tích các mẫu: $xy+y^2=y(x+y)$ và $x^2-xy=x(x-y)$.\n\n**Bước 2.** Thực hiện phép nhân, rút gọn nhân tử $(x-y)$ và để ý dấu âm của $y-x$.\n\n**Bước 3.** Chuyển phép trừ thành phép cộng rồi quy đồng với mẫu chung $xy(x+y)$.\n\n**Bước 4.** Gộp tử thức thành bình phương của một tổng và rút gọn.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 0$, $y\\neq 0$, $x\\neq \\pm y$:\n\n$\\dfrac{3x+y}{x^2-xy}\\cdot\\dfrac{y-x}{x+y}=\\dfrac{3x+y}{x(x-y)}\\cdot\\dfrac{-(x-y)}{x+y}=-\\dfrac{3x+y}{x(x+y)}$.\n\n$\\dfrac{x-y}{xy+y^2}-\\dfrac{3x+y}{x^2-xy}\\cdot\\dfrac{y-x}{x+y}=\\dfrac{x-y}{y(x+y)}+\\dfrac{3x+y}{x(x+y)}$\n\n$=\\dfrac{x(x-y)+y(3x+y)}{xy(x+y)}$\n\n$=\\dfrac{x^2-xy+3xy+y^2}{xy(x+y)}=\\dfrac{(x+y)^2}{xy(x+y)}=\\dfrac{x+y}{xy}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002234",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x+1}{x-1}+\\dfrac{1-3x}{x^3+x}:\\dfrac{x-1}{x^2+1}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thứ tự thực hiện phép tính là chia trước, cộng sau; phân tích $x^3+x=x(x^2+1)$ để rút gọn khi chia.\n\n**Bước 1.** Thực hiện phép chia: đổi thành nhân với phân thức nghịch đảo.\n\n**Bước 2.** Phân tích $x^3+x$ thành nhân tử và rút gọn nhân tử chung $(x^2+1)$.\n\n**Bước 3.** Quy đồng hai phân thức với mẫu chung $x(x-1)$ rồi cộng.\n\n**Bước 4.** Nhận ra tử thức là bình phương của một hiệu và rút gọn.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 0$ và $x\\neq 1$:\n\n$\\dfrac{1-3x}{x^3+x}:\\dfrac{x-1}{x^2+1}=\\dfrac{1-3x}{x(x^2+1)}\\cdot\\dfrac{x^2+1}{x-1}=\\dfrac{1-3x}{x(x-1)}$.\n\n$\\dfrac{x+1}{x-1}+\\dfrac{1-3x}{x(x-1)}=\\dfrac{x(x+1)+1-3x}{x(x-1)}$\n\n$=\\dfrac{x^2-2x+1}{x(x-1)}=\\dfrac{(x-1)^2}{x(x-1)}=\\dfrac{x-1}{x}$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002235",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn các biểu thức sau: $A=\\left(\\dfrac{x}{xy-y^2}+\\dfrac{2x-y}{xy-x^2}\\right)\\cdot\\dfrac{x^2y-xy^2}{x^2-2xy+y^2}$",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích tất cả các mẫu thành nhân tử trước ($xy-x^2=-x(x-y)$), cộng hai phân thức trong ngoặc rồi nhân và rút gọn.\n\n**Bước 1.** Phân tích $xy-y^2$, $xy-x^2$ thành nhân tử, chú ý $xy-x^2=-x(x-y)$.\n\n**Bước 2.** Quy đồng và cộng hai phân thức trong ngoặc, tử thức thu được là bình phương của một hiệu.\n\n**Bước 3.** Phân tích tử và mẫu của phân thức thứ hai rồi thực hiện phép nhân và rút gọn.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 0$, $y\\neq 0$, $x\\neq y$:\n\n$\\dfrac{x}{xy-y^2}+\\dfrac{2x-y}{xy-x^2}=\\dfrac{x}{y(x-y)}-\\dfrac{2x-y}{x(x-y)}=\\dfrac{x^2-y(2x-y)}{xy(x-y)}$\n\n$=\\dfrac{x^2-2xy+y^2}{xy(x-y)}=\\dfrac{(x-y)^2}{xy(x-y)}=\\dfrac{x-y}{xy}$.\n\n$\\dfrac{x^2y-xy^2}{x^2-2xy+y^2}=\\dfrac{xy(x-y)}{(x-y)^2}=\\dfrac{xy}{x-y}$.\n\n$A=\\dfrac{x-y}{xy}\\cdot\\dfrac{xy}{x-y}=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002236",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn các biểu thức sau: $B=\\left(\\dfrac{x+y}{2x-2y}-\\dfrac{x-y}{2x+2y}-\\dfrac{2y^2}{y^2-x^2}\\right):\\dfrac{2y}{x-y}$",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích mẫu: $2x-2y=2(x-y)$, $2x+2y=2(x+y)$, $y^2-x^2=-(x-y)(x+y)$; quy đồng với mẫu chung $2(x-y)(x+y)$ rồi chia.\n\n**Bước 1.** Phân tích ba mẫu thành nhân tử và chọn mẫu thức chung cho ba phân thức trong ngoặc.\n\n**Bước 2.** Quy đồng, đổi dấu phân thức cuối và cộng trừ các tử thức.\n\n**Bước 3.** Rút gọn kết quả trong ngoặc rồi thực hiện phép chia cho $\\dfrac{2y}{x-y}$.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq \\pm y$, $y\\neq 0$:\n\n$\\dfrac{x+y}{2x-2y}-\\dfrac{x-y}{2x+2y}-\\dfrac{2y^2}{y^2-x^2}=\\dfrac{x+y}{2(x-y)}-\\dfrac{x-y}{2(x+y)}+\\dfrac{2y^2}{(x-y)(x+y)}$\n\n$=\\dfrac{(x+y)^2-(x-y)^2+4y^2}{2(x-y)(x+y)}$\n\n$=\\dfrac{4xy+4y^2}{2(x-y)(x+y)}=\\dfrac{4y(x+y)}{2(x-y)(x+y)}=\\dfrac{2y}{x-y}$.\n\n$B=\\dfrac{2y}{x-y}:\\dfrac{2y}{x-y}=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002237",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn các biểu thức sau: $C=\\left(\\dfrac{x^3+y^3}{x+y}-xy\\right):(x^2-y^2)+\\dfrac{2y}{x+y}$",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn $\\dfrac{x^3+y^3}{x+y}$ bằng hằng đẳng thức tổng hai lập phương, sau đó biểu thức trong ngoặc là bình phương của một hiệu.\n\n**Bước 1.** Phân tích $x^3+y^3=(x+y)(x^2-xy+y^2)$ để rút gọn phân thức trong ngoặc.\n\n**Bước 2.** Thu gọn biểu thức trong ngoặc, nhận ra bình phương của một hiệu.\n\n**Bước 3.** Thực hiện phép chia cho $x^2-y^2=(x-y)(x+y)$ rồi cộng với $\\dfrac{2y}{x+y}$.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq \\pm y$:\n\n$\\dfrac{x^3+y^3}{x+y}-xy=\\dfrac{(x+y)(x^2-xy+y^2)}{x+y}-xy=x^2-xy+y^2-xy=(x-y)^2$.\n\n$C=(x-y)^2:\\big[(x-y)(x+y)\\big]+\\dfrac{2y}{x+y}=\\dfrac{x-y}{x+y}+\\dfrac{2y}{x+y}$\n\n$=\\dfrac{x-y+2y}{x+y}=\\dfrac{x+y}{x+y}=1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ },
+ {
+  "ma_cau": "T1080000002238",
+  "loai": "tu_luan",
+  "de": "Rút gọn các biểu thức sau: $D=\\left(\\dfrac{x}{x-1}-\\dfrac{4x}{x^2+x+1}-\\dfrac{2x+1}{x^3-1}\\right)\\cdot\\left(x+\\dfrac{2x+1}{x-1}\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x^3-1=(x-1)(x^2+x+1)$ là mẫu thức chung của ba phân thức trong ngoặc thứ nhất; ngoặc thứ hai quy đồng với mẫu $x-1$.\n\n**Bước 1.** Phân tích $x^3-1$ thành nhân tử rồi chọn mẫu thức chung cho ngoặc thứ nhất.\n\n**Bước 2.** Quy đồng, cộng trừ tử thức và nhận ra tử thức là lập phương của một hiệu để rút gọn.\n\n**Bước 3.** Quy đồng và thu gọn ngoặc thứ hai, nhận ra tử thức là $x^2+x+1$.\n\n**Bước 4.** Nhân hai kết quả và rút gọn.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 1$:\n\n$\\dfrac{x}{x-1}-\\dfrac{4x}{x^2+x+1}-\\dfrac{2x+1}{x^3-1}=\\dfrac{x(x^2+x+1)-4x(x-1)-(2x+1)}{(x-1)(x^2+x+1)}$\n\n$=\\dfrac{x^3+x^2+x-4x^2+4x-2x-1}{(x-1)(x^2+x+1)}=\\dfrac{x^3-3x^2+3x-1}{(x-1)(x^2+x+1)}$\n\n$=\\dfrac{(x-1)^3}{(x-1)(x^2+x+1)}=\\dfrac{(x-1)^2}{x^2+x+1}$.\n\n$x+\\dfrac{2x+1}{x-1}=\\dfrac{x(x-1)+2x+1}{x-1}=\\dfrac{x^2+x+1}{x-1}$.\n\n$D=\\dfrac{(x-1)^2}{x^2+x+1}\\cdot\\dfrac{x^2+x+1}{x-1}=x-1$.",
+  "de_thi": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2024-2025 — THCS Nguyễn Trường Tộ"
+ }
+]
