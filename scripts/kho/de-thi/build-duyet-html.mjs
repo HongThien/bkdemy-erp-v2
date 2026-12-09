@@ -48,7 +48,7 @@ for (const ma of MAS) {
       const m = dong.match(/^### (.+?) \| (.+)$/)
       const kv = Object.fromEntries(m[2].split('|').map((x) => x.trim().split('=').map((y) => y.trim())).map(([k, ...v]) => [k, v.join('=')]))
       const than = kc.slice(kc.indexOf('\n') + 1)
-      const i1 = than.indexOf('**Phần 1. Hướng dẫn**'), i2 = than.indexOf('**Phần 2. Trình bày**')
+      const iP1 = than.indexOf('**Phần 1. Hướng dẫn**'), i2 = than.indexOf('**Phần 2. Trình bày**'), i1 = iP1 >= 0 ? iP1 : i2 // 09/12: đề thi chỉ Phần 2
       const de = [], lc = [], hinhs = [], notes = []
       let cur = null, coChua = false
       for (const d of than.slice(0, i1).split('\n')) {
@@ -68,12 +68,12 @@ for (const ma of MAS) {
           dsQuyet.set(m[1], { ma, tieu, cau: m[1], anh: anhCuaCau(ma, m[1]), trang: '', vd: x[1] })
         } else if (cur === 'de' && d.trim()) de.push(d)
       }
-      const p1 = than.slice(i1 + '**Phần 1. Hướng dẫn**'.length, i2).trim()
+      const p1 = iP1 >= 0 ? than.slice(i1 + '**Phần 1. Hướng dẫn**'.length, i2).trim() : ''
       const p2 = than.slice(i2 + '**Phần 2. Trình bày**'.length).trim()
       const dap = kv.dap_an && kv.dap_an !== '—' ? `<span class="dap">Đáp số: <b>${fmt(kv.dap_an)}</b></span>` : ''
       sec.push(`<section class="cau${coChua ? ' coc' : ''}" id="${idOf(ma, m[1])}"><div class="tit"><b>${esc(m[1])}</b> <span class="tag">${kv.loai === 'trac_nghiem' ? 'trắc nghiệm' : kv.loai === 'tra_loi_ngan' ? 'trả lời ngắn' : 'tự luận'}</span> <span class="tag">${kv.kho === 'hinh_hoc' ? 'hình học' : 'đại số'}</span> ${dap}</div>
 <div class="de">${de.map((x) => `<p>${fmt(x)}</p>`).join('')}${lc.length ? `<ul class="lc">${lc.join('')}</ul>` : ''}${hinhs.join('')}</div>${notes.join('')}
-<details><summary>Lời giải chi tiết</summary><div class="lg"><div class="ph">Phần 1. Hướng dẫn</div>${para(p1)}<div class="ph">Phần 2. Trình bày</div>${para(p2)}</div></details></section>`)
+<details><summary>Lời giải chi tiết</summary><div class="lg">${p1 ? `<div class="ph">Phần 1. Hướng dẫn</div>${para(p1)}` : ''}<div class="ph">Phần 2. Trình bày</div>${para(p2)}</div></details></section>`)
     }
   }
   // bảng "ẢNH CHO CEO" của biên bản soát: bổ sung / ghi đè (có trang PDF gốc + ảnh chuẩn)

@@ -9,7 +9,8 @@ argument-hint: <khối>
 
 **LUẬT: `spec-giai-bai.md` — đọc Phần A + mục khối $ARGUMENTS ở Phần B + Phần C TRƯỚC khi làm.** File này chỉ là THAO TÁC MÁY;
 mọi luật phân dạng / giải / trình bày / kiểm / điều kiện vào kho nằm ở spec, không nằm ở đây. Lệch nhau ⇒ spec đúng.
-**Câu Hình K7 · K8 · K9 (đề thi, đề cương): lời giải theo KHUÔN BƯỚC (spec §A6b, 07/12)** — Phần 1 card + Phần 2 `Bước N: <đích>` + `Vậy …`, mỗi ý một `**Hình giải:**` riêng; không viết `**Sơ đồ tư duy**`.
+**Đề thi / đề cương CHỈ GIẢI CHI TIẾT (spec §A5, Thùy 09/12)** — mỗi câu chỉ `**Phần 2. Trình bày**`; KHÔNG viết `**Phần 1. Hướng dẫn**`, KHÔNG viết `**Sơ đồ tư duy**` (hướng dẫn trưởng khối yêu cầu sau ở kho).
+**Câu Hình K7 · K8 · K9: Phần 2 theo KHUÔN BƯỚC (spec §A6b, 07/12)** — `Bước N: <đích>` + `Vậy …`, mỗi ý một `**Hình giải:**` riêng.
 Nhiều đề cùng loại (bộ đề toanmath…) ⇒ chạy theo batch, sổ `kho-rules/dai/lo/toanmath/TINH-TRANG.md` (spec §C8).
 
 **LUỒNG (Thùy 08/12, spec §C6):** đưa đề vào → giải → ghi DB ở trạng thái **CHỜ DUYỆT** + **ĐỀ XUẤT dạng** → người duyệt (trưởng khối đúng khối) bấm Duyệt trên màn đề thì câu mới vào kho.

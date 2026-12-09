@@ -83848,3 +83848,11 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
   - **Dựng lại** (tai_lieu ffa81854-d23d-4b59-8771-bbdfa3eb3608): Hằng đẳng thức 1 câu (T1080000001392) · PTĐTTNT 1 câu (T1080000001333) · Chưa phân dạng 87 câu. Bản in dựng thử: 14 trang, 89/89 câu. Bản cũ d8022bf0 đổi tên "[CŨ — chờ xoá] …", CHƯA xoá (chờ Thùy gật).
   - **PrintView:** khối chua_khop của chuyên đề ghi "Chưa phân dạng" thay "Bài luyện thêm" (giáo trình giữ nguyên) — cần deploy.
 - **Thùy "Xoá đi":** đã xoá tai_lieu d8022bf0 (bản cũ "[CŨ — chờ xoá] …", 40 phần + 89 dòng tai_lieu_cau, cascade). Câu trong kho không đụng. Còn lại đúng 1 chuyên đề ffa81854.
+
+### 09/12 — Đề thi · đề cương CHỈ GIẢI CHI TIẾT (bỏ Phần 1 Hướng dẫn)
+- **Thùy:** "Khi giải đề thi đề cương — chỉ thực hiện giải chi tiết. Ko làm phần hướng dẫn. Phần hướng dẫn trưởng khối sẽ chủ động yêu cầu ở trong kho sau."
+- **Spec `spec-giai-bai.md`:** đầu file (Cập nhật 09/12) · §A5 (luật mới: đề thi / đề cương chỉ `Phần 2. Trình bày`, không Phần 1, không Sơ đồ tư duy; luật "Phần 1 phải nói" ở Phần B chỉ áp nguồn khác; khi trưởng khối yêu cầu hướng dẫn thì viết Phần 1 + đặt lời giải đang có thành Phần 2, không sửa chữ) · §A6b.1 · §A6b.7 · §A9 · §A10 (mục 4 bỏ, mục 5: cổng bỏ tiêu đề Phần 2 khi dựng de.json) · §A15 · §C4 (chuyển tiếp: tệp soạn cũ có Phần 1 vẫn ghi như cũ) · E3. Đổi mã `luat:` mọi khối.
+- **Lệnh `/nhap-de-thi`:** dòng luật đầu file theo luật mới.
+- **Cổng `dung-de-tu-soan.mjs`:** thôi bắt Phần 1; không Phần 1 ⇒ lời giải = phần trình bày, bỏ tiêu đề; còn Phần 1 / Sơ đồ ⇒ vẫn nhận + kiểm card như cũ, gom MỘT dòng nhắc. `build-duyet-html.mjs` hiện được câu không có Phần 1.
+- **Thử:** 5 tệp soạn thật (DC9-03 · B013-07 · CKI-28 · NT-CKI-2025 · DC7-04) chạy cổng cũ (HEAD) và mới: de.json giống hệt, lỗi giống hệt (B013-07 · CKI-28 lỗi khuôn Bước có sẵn). Cắt hết Phần 1 khỏi DC9-03 (89 câu) · NT-CKI-2025 (122) · DC7-04 (38, có 8 câu Hình K7 khuôn Bước): qua cổng, lời giải mới = Phần 2 cũ từng câu, mọi trường khác y hệt (trừ dòng lý do mang tên tệp), không còn tiêu đề.
+- **Chưa có:** đường để trưởng khối YÊU CẦU hướng dẫn cho một câu ở kho (nhãn / nút) — chưa chốt.

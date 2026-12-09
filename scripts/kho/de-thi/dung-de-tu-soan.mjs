@@ -12,9 +12,10 @@
 //   ## PHẦN <n> | <tên phần> | trac_nghiem|tu_luan|tra_loi_ngan
 //   ### <nhãn gốc: Câu 3 / Bài 2a> | kho=dai|hgt | loai=trac_nghiem|tra_loi_ngan|tu_luan | dap_an=<A–D | số | —>
 //   **Đề:** …  (TN: 4 dòng `A. ` `B. ` `C. ` `D. `)   [**Hình:** tệp trong img/]   [**Ghi chú:** …]   [**Chưa chắc:** …]
-//   **Phần 1. Hướng dẫn** … **Phần 2. Trình bày** …
+//   **Phần 2. Trình bày** …        (⭐ 09/12 Thùy, spec-giai-bai §A5: đề thi / đề cương CHỈ giải chi tiết — không Phần 1, không Sơ đồ tư duy;
+//                                   tệp soạn cũ có "**Phần 1. Hướng dẫn**" / "**Sơ đồ tư duy**" trước Phần 2 vẫn nhận, chỉ nhắc)
 //
-// CỔNG (lỗi nào cũng từ chối dựng): thiếu phần / thiếu đề · Phần 1 không đúng khuôn card 3–6 bước (kiem-p1-card.mjs) · TN không đủ 4 phương án
+// CỔNG (lỗi nào cũng từ chối dựng): thiếu phần / thiếu đề / thiếu Phần 2 · Phần 1 (nếu còn) không đúng khuôn card 3–6 bước (kiem-p1-card.mjs) · TN không đủ 4 phương án
 // hoặc dòng cuối "Chọn X." lệch `dap_an` · trả lời ngắn không tô được 4 ô · công thức KaTeX hỏng / số `$` lẻ · dấu nhân `\cdot` `\times`
 // (K6 viết dấu chấm như SGK) · hình khai mà không có tệp.
 // ============================================================================
@@ -42,6 +43,8 @@ const mdDu = readFileSync(tep, 'utf8').replace(/\r\n/g, '\n')
 const iGhiChu = mdDu.search(/^## GHI CHÚ/m)
 const md = iGhiChu >= 0 ? mdDu.slice(0, iGhiChu) : mdDu
 const loi = [], nhac = []
+const coHuongDan = [] // ⭐ 09/12: câu còn Phần 1 / Sơ đồ tư duy (tệp soạn trước luật 09/12) — gom thành MỘT dòng nhắc
+const P2_TIEU_DE = '**Phần 2. Trình bày**'
 // Theo khối: khối 6 dấu nhân là dấu chấm như SGK, hình vào HGT (k6.md) · khối 8 dấu nhân \cdot, hình phẳng vào kho Hình học (k8.md §10)
 // · khối 9 dấu nhân \cdot (k9.md §3), hệ thức lượng vào HGT (hgt/k9.md).
 // · tiểu học (khối 3–5, 4T, 5T) dấu nhân \times như vở (k5T.md §3) — không dấu chấm, không \cdot
@@ -171,10 +174,12 @@ for (const kp of khoiPhan) {
     const than = kc.slice(kc.indexOf('\n') + 1)
     // ⭐ 14/11 (Thùy): câu Hình chứng minh có thể thay Phần 1 bằng "**Sơ đồ tư duy**" — lưu RIÊNG (bảng hinh_hoc_cau_so_do), không vào lời giải;
     //   lời giải = Phần 2, chia khúc theo sơ đồ xuôi, mỗi khúc mở bằng dòng `[[so-do:<k>]]`. Xem docSoDo() dưới.
-    const iSd = than.indexOf('**Sơ đồ tư duy**')
-    const i1 = iSd >= 0 ? iSd : than.indexOf('**Phần 1. Hướng dẫn**'), i2 = than.indexOf('**Phần 2. Trình bày**')
-    if (i1 < 0 || i2 < i1) { loi.push(`${nhan}: thiếu Phần 1 (hoặc Sơ đồ tư duy) / Phần 2`); continue }
-    if (iSd >= 0 && than.includes('**Phần 1. Hướng dẫn**')) loi.push(`${nhan}: đã có Sơ đồ tư duy thì bỏ Phần 1 (sơ đồ ngược chính là Phần 1)`)
+    // ⭐ 09/12 (Thùy, spec-giai-bai §A5): đề thi / đề cương CHỈ Phần 2 ⇒ thiếu Phần 1 là ĐÚNG khuôn; còn Phần 1 / Sơ đồ (tệp soạn cũ) ⇒ nhận + nhắc.
+    const iSd = than.indexOf('**Sơ đồ tư duy**'), iP1 = than.indexOf('**Phần 1. Hướng dẫn**'), i2 = than.indexOf(P2_TIEU_DE)
+    const i1 = iSd >= 0 ? iSd : iP1 >= 0 ? iP1 : i2
+    if (i2 < 0 || i2 < i1) { loi.push(`${nhan}: thiếu "${P2_TIEU_DE}" (hoặc nó đứng trước Phần 1 / Sơ đồ)`); continue }
+    if (iSd >= 0 && iP1 >= 0) loi.push(`${nhan}: đã có Sơ đồ tư duy thì bỏ Phần 1 (sơ đồ ngược chính là Phần 1)`)
+    if (iSd >= 0 || iP1 >= 0) coHuongDan.push(mc[1].trim())
     // phần trước lời giải: đề · phương án · hình · ghi chú
     const noiDung = [], luaChon = {}, menh = [], anh = [], anhGiai = [], canhBao = []
     let khongCanHinhGiai = false // `**Hình giải:** KHONG_CAN` = câu thuần tính, không có gì để dựng (§A6b.3)
@@ -199,7 +204,8 @@ for (const kp of khoiPhan) {
       else if (d.trim()) loi.push(`${nhan}: dòng lạc trước lời giải: «${d.slice(0, 60)}»`)
     }
     const nd = gon(noiDung.join('\n'))
-    const loiGiai = gon(than.slice(iSd >= 0 ? i2 : i1)) // có sơ đồ ⇒ lời giải chỉ còn Phần 2 (sơ đồ lưu riêng)
+    // có sơ đồ ⇒ lời giải chỉ còn Phần 2 (sơ đồ lưu riêng) · không Phần 1 (luật 09/12) ⇒ lời giải = phần trình bày, BỎ tiêu đề Phần 2
+    const loiGiai = gon(iSd >= 0 ? than.slice(i2) : iP1 >= 0 ? than.slice(i1) : than.slice(i2 + P2_TIEU_DE.length))
     const p1 = gon(than.slice(i1, i2))
     if (!nd) loi.push(`${nhan}: thiếu "**Đề:**"`)
     if (!KHO_DUOC.includes(kv.kho)) loi.push(`${nhan}: kho phải là ${KHO_DUOC.join(' / ')}`)
@@ -218,7 +224,7 @@ for (const kp of khoiPhan) {
     if (iSd >= 0) {
       if (kv.kho !== 'hinh_hoc') loi.push(`${nhan}: Sơ đồ tư duy hiện chỉ cho câu kho=hinh_hoc`)
       soDo = docSoDo(nhan, p1, loiGiai)
-    } else for (const l of kiemP1(p1)) loi.push(`${nhan} Phần 1: ${l}`)
+    } else if (iP1 >= 0) for (const l of kiemP1(p1)) loi.push(`${nhan} Phần 1: ${l}`)
     kiemCongThuc(nhan, 'đề', nd); kiemCongThuc(nhan, 'lời giải', loiGiai)
     let dapAn = null, lc = null
     if (kv.loai === 'trac_nghiem') {
@@ -260,6 +266,7 @@ for (const kp of khoiPhan) {
 
 console.log(`${basename(tep)} — ${phan.length} phần · ${cau.length} câu (${cau.filter((q) => q.loai_cau === 'trac_nghiem').length} TN · ${cau.filter((q) => q.loai_cau === 'dung_sai').length} Đ/S · ${cau.filter((q) => q.loai_cau === 'tra_loi_ngan').length} TLN · ${cau.filter((q) => q.loai_cau === 'tu_luan').length} tự luận) · HGT ${cau.filter((q) => q.kho === 'hgt').length} · hình ${cau.filter((q) => q.anh.length).length} · chưa chắc ${cau.filter((q) => q.canh_bao.some((x) => x.startsWith('CHƯA CHẮC'))).length}`)
 { const d = cau.filter((q) => q.dang_bai); if (d.length || cau.some((q) => q.chu_de)) console.log(`  dạng từ tệp soạn: ${d.length} câu (cao ${d.filter((q) => q.dang_bai_chac === 'cao').length} · vừa ${d.filter((q) => q.dang_bai_chac === 'vua').length}) · Đ/S có đề xuất chủ đề ${cau.filter((q) => q.chu_de).length}${cau.some((q) => q.dang_bai_2 || q.chu_de_2) ? ` · phân vân hai ứng viên ${cau.filter((q) => q.dang_bai_2 || q.chu_de_2).length}` : ''}`) }
+if (coHuongDan.length) nhac.push(`${coHuongDan.length} câu còn Phần 1 / Sơ đồ tư duy — luật 09/12 (spec §A5): đề thi / đề cương chỉ giải chi tiết; tệp soạn CŨ vẫn ghi được (§C4), tệp mới thì xoá: ${coHuongDan.slice(0, 8).join(', ')}${coHuongDan.length > 8 ? ' …' : ''}`)
 for (const n of nhac) console.log('  ⚠ ' + n)
 if (loi.length) { console.error(`❌ ${loi.length} lỗi:\n  ` + loi.join('\n  ')); process.exit(1) }
 if (CHI_KIEM) { console.log('✔ đạt cổng (chỉ kiểm, không ghi de.json)'); process.exit(0) }
