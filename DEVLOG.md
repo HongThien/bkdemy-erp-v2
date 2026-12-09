@@ -83847,3 +83847,4 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
   - **Sửa script:** `--chi-gan` = dạng bài CHỈ lấy từ gán thật ở kho (`_bdm_cau_giai`), còn lại ⇒ phần cuối "Chưa phân dạng" (khối chua_khop, thứ tự theo đề); thu_tu phần mới = max+1 sau khi phần trước có con; kiểm "con đứng trước mốc phần" ⇒ ROLLBACK.
   - **Dựng lại** (tai_lieu ffa81854-d23d-4b59-8771-bbdfa3eb3608): Hằng đẳng thức 1 câu (T1080000001392) · PTĐTTNT 1 câu (T1080000001333) · Chưa phân dạng 87 câu. Bản in dựng thử: 14 trang, 89/89 câu. Bản cũ d8022bf0 đổi tên "[CŨ — chờ xoá] …", CHƯA xoá (chờ Thùy gật).
   - **PrintView:** khối chua_khop của chuyên đề ghi "Chưa phân dạng" thay "Bài luyện thêm" (giáo trình giữ nguyên) — cần deploy.
+- **Thùy "Xoá đi":** đã xoá tai_lieu d8022bf0 (bản cũ "[CŨ — chờ xoá] …", 40 phần + 89 dòng tai_lieu_cau, cascade). Câu trong kho không đụng. Còn lại đúng 1 chuyên đề ffa81854.
