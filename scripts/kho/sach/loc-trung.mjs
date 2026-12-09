@@ -133,7 +133,7 @@ export function taoChiMuc(ds) {
   }
   return { chu, toan, khuon }
 }
-function khoaNghi(c) {
+export function khoaNghi(c) {
   const yeu = [...khoaToan(c).yeu, ...khoaCongThucDai(c.noi_dung).map((k) => 'cc:' + k)]
   if (!c.dap_an || /^chứngminh$/.test(khoaDapAn(c.dap_an))) return yeu
   const da = khoaDapAn(c.dap_an), ct = khoaCongThuc(c.noi_dung)

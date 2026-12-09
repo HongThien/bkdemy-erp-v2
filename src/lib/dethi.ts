@@ -180,7 +180,7 @@ export async function deThiCau(deId: string): Promise<DeThiCau[]> {
   return ((data ?? []) as DeThiCau[]).map((c) => ({ ...c, diem: Number(c.diem) }))
 }
 export type LoiDeThi = 'cau_da_xoa' | 'dang_cho' | 'thieu_dap_an' | 'thieu_phuong_an' | 'tln_chua_mcq' | 'thieu_menh_de' | 'md_thieu_dap_an' | 'md_dang_cho' | 'chua_chu_de' | 'tu_luan_chi_in'
-export type DeThiThieu = { tong: number; so_chan: number; so_canh: number; so_chua_dang: number; so_cho_de_xuat: number; cau: { stt: number; ma_cau: string; kho: Kho; loai_cau: string | null; phan: string; loi: LoiDeThi[]; chan: boolean }[] }
+export type DeThiThieu = { tong: number; so_chan: number; so_canh: number; so_chua_dang: number; so_cho_de_xuat: number; so_trung?: number; cau: { stt: number; ma_cau: string; kho: Kho; loai_cau: string | null; phan: string; loi: LoiDeThi[]; chan: boolean }[] }
 export async function deThiThieu(deId: string): Promise<DeThiThieu> {
   const { data, error } = await supabase.rpc('fn_de_thi_thieu', { p_de: deId })
   if (error) throw error
@@ -345,15 +345,25 @@ export async function ganDangMoi(deId: string, maCau: string, id: string): Promi
 // Một lượt đọc cho cả đề: 8 cột của DangMoi + đề xuất của Claude (≤ 2 dạng) + câu đang ở kho nào (SUY ở DB) + ai duyệt + người xem có quyền duyệt.
 export type DeXuatDang = { id: string; ten: string; nhom: string; chu_de: string; chac: 'cao' | 'vua'; ly_do: string }
 export type DichDuyet = 'bai_tap' | 'test' | 'lop'
+// Nhóm câu TRÙNG đề bài giữa các đề (Thùy 09/12, spec-kho-cau-hoi §20, mig 202612092059). da_co = câu này CHƯA ở kho mà một bản khác của nhóm
+// ĐÃ ở kho ⇒ thẻ câu hiện "Câu này đã có trong kho", không còn bảng duyệt. Trạng thái do DB suy lúc đọc (view kho_cau_trung_v).
+export type TrungCau = { nhom: string; kieu: 'chu' | 'toan' | 'claude' | 'nguoi'; so_ban: number; da_co: boolean; ma_trong_kho: string | null; dang_trong_kho: string | null; ban_khac: string[] }
 export type DuyetKho = DangMoi & {
   co_gan: boolean; dang_nguon: 'ai' | 'nguoi' | null; de_xuat: DeXuatDang[]
   o_kho: DichDuyet | null; lop_ma: string[]
   duyet_nguon: string | null; duyet_at: string | null; duyet_boi_ten: string | null; duoc_duyet: boolean
+  trung: TrungCau | null
 }
 export async function duyetKhoCuaDe(deId: string): Promise<DuyetKho[]> {
   const { data, error } = await supabase.rpc('fn_de_thi_duyet_kho', { p_de: deId }).limit(800)   // đề cương dài nhất hiện ~510 câu
   if (error) throw error
   return (data ?? []) as DuyetKho[]
+}
+/** Máy đánh dấu trùng nhầm ⇒ trưởng khối gỡ: câu rời nhóm trùng, hiện lại bảng duyệt. Trả trạng thái MỚI của đúng câu đó. */
+export async function goTrungCau(deId: string, maCau: string): Promise<DuyetKho> {
+  const { data, error } = await supabase.rpc('fn_kho_cau_trung_go', { p_de: deId, p_ma_cau: maCau })
+  if (error) throw error
+  return data as DuyetKho
 }
 /** Người chọn dạng + kho đích rồi bấm Duyệt ⇒ câu vào thẳng kho đó. Trả trạng thái MỚI của đúng câu đó (vá tại chỗ). */
 export async function duyetVaoKho(deId: string, maCau: string, dang: string, dich: DichDuyet, vai?: 'giang' | 'luyen'): Promise<DuyetKho> {

@@ -5,7 +5,7 @@
 // Mọi quyết định (ai được duyệt, câu đang ở kho nào) do DB trả (fn_de_thi_duyet_kho); bấm Duyệt = một RPC, vá đúng câu đó.
 // ⭐ / 🔁 / 🖼 dùng lại module nhãn của kho (TagCau) — 🔁 / 🖼 ghi ngay, không chờ Duyệt.
 import { useEffect, useMemo, useState } from 'react'
-import { duyetVaoKho, duyetHinhVaoKho, type DeThiCau, type DichDuyet, type DuyetKho, type DuyetHinh, type LoaiHinh } from '../../lib/dethi'
+import { duyetVaoKho, duyetHinhVaoKho, goTrungCau, type DeThiCau, type DichDuyet, type DuyetKho, type DuyetHinh, type LoaiHinh } from '../../lib/dethi'
 import { moHinhLuyenCuaKhoi, type MoHinhLuyen } from '../../lib/kho/hinhCay'
 import { ChonMoHinh } from '../duyetloigiai/HinhLuyenChuaPhanTab'
 import type { DauTag, KhoTag } from '../../lib/kho/tagCau'
@@ -21,6 +21,12 @@ const BIEU: Record<DichDuyet, string> = { lop: '🏫', bai_tap: '📚', test: '�
 const MUC: Record<Ung['muc'], [string, string]> = {
   gan: ['đang gán', 'bg-slate-100 text-slate-600'], cao: ['chắc', 'bg-emerald-100 text-emerald-700'],
   vua: ['phân vân', 'bg-amber-100 text-amber-800'], nguoi: ['bạn chọn', 'bg-indigo-100 text-indigo-700'],
+}
+// Câu TRÙNG đề bài giữa các đề (Thùy 09/12, spec-kho-cau-hoi §20): ai kết luận là trùng
+const TRUNG_KIEU: Record<string, string> = { chu: 'máy so: cùng đề', toan: 'máy so: cùng biểu thức', claude: 'Claude so từng cặp', nguoi: 'người đánh dấu' }
+const TRUNG_GIAI: Record<string, string> = {
+  chu: 'Hai đề giống nhau sau khi bỏ lời dẫn, dấu cách, cách gõ công thức', toan: 'Cùng loại yêu cầu và biểu thức bằng nhau về mặt toán (máy thay số kiểm)',
+  claude: 'Máy chỉ nghi; Claude đọc từng cặp và kết luận cùng đề bài', nguoi: 'Người duyệt đánh dấu',
 }
 const loiChu = (e: unknown) => (e instanceof Error ? e.message : typeof e === 'object' && e && 'message' in e ? String((e as { message: unknown }).message) : String(e))
 const ngayVN = (s: string | null) => (s ? new Date(s).toLocaleDateString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', day: '2-digit', month: '2-digit' }).replace(/-/g, '/') : '')
@@ -89,6 +95,37 @@ export function BangDuyetKho({ deId, c, dk, them, tag, dau, coHinh, onDangKhac, 
   const nutLamLai = <NutTagCau d={dau} ma={c.ma_cau} laGoc={false} veLai={coHinh} api={tag} onLoi={(s) => onTb(false, s)} onTb={(s) => onTb(true, s)} />
   const hopTag = <HopTagCau d={dau} ma={c.ma_cau} api={tag} onLoi={(s) => onTb(false, s)} onTb={(s) => onTb(true, s)} />
 
+  // ── Câu TRÙNG mà kho ĐÃ CÓ bản khác (Thùy 09/12, §20): không duyệt thêm bản lặp — chỉ báo + nút gỡ khi máy đánh dấu nhầm ──
+  const tr = dk.trung
+  async function goTrung() {
+    if (ban) return
+    setBan(true)
+    try { onXong(await goTrungCau(deId, c.ma_cau)); onTb(true, `${c.ma_cau}: đã gỡ đánh dấu trùng — duyệt như câu thường`) }
+    catch (e) { onTb(false, loiChu(e)) } finally { setBan(false) }
+  }
+  if (tr?.da_co && !dk.o_kho) {
+    return (
+      <div className="space-y-1 rounded-[10px] border border-sky-200 bg-sky-50 px-2.5 py-2 text-[12.5px] text-sky-900">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <b className="text-[13.5px]">✓ Câu này đã có trong kho</b>
+          <code className="rounded bg-white/70 px-1.5 text-[11px]" title="Mã câu đang ở kho — cùng đề bài với câu này">{tr.ma_trong_kho}</code>
+          <span className="text-[11.5px] opacity-75" title={TRUNG_GIAI[tr.kieu]}>{TRUNG_KIEU[tr.kieu]}</span>
+          {dk.duoc_duyet && <button type="button" disabled={ban} onClick={() => void goTrung()} title="Hai câu KHÁC đề bài (máy đánh dấu nhầm) ⇒ gỡ; câu này hiện lại bảng duyệt như câu thường"
+            className="ml-auto whitespace-nowrap rounded-md border border-sky-300 bg-white px-2 py-0.5 text-[12px] font-medium text-sky-800 hover:bg-sky-100 disabled:opacity-50">Không phải trùng</button>}
+        </div>
+        <div className="min-w-0 truncate opacity-85">
+          {tr.dang_trong_kho ? <>Câu kho thuộc dạng: <b className="font-semibold"><TenCT ten={tr.dang_trong_kho} /></b> · </> : null}Không cần duyệt lại — đề vẫn giữ nguyên văn câu này.
+        </div>
+      </div>
+    )
+  }
+  const ghiChuTrung = tr && !tr.da_co && !dk.o_kho && tr.ban_khac.length > 0 && (
+    <div className="flex flex-wrap items-center gap-x-2 rounded-md border border-sky-200 bg-sky-50 px-2 py-1 text-[11.5px] text-sky-900" title={`Cùng đề bài: ${tr.ban_khac.join(', ')}`}>
+      <span>🔁 Trùng với <b>{tr.ban_khac.length}</b> câu chờ duyệt khác — duyệt MỘT bản, các bản còn lại tự thành “đã có trong kho”.</span>
+      {dk.duoc_duyet && <button type="button" disabled={ban} onClick={() => void goTrung()} className="ml-auto whitespace-nowrap text-sky-700 underline decoration-dotted hover:text-sky-900 disabled:opacity-50">Không phải trùng</button>}
+    </div>
+  )
+
   // ── Câu ĐÃ Ở KHO: ô xanh hai dòng + nút duyệt lại ──
   if (dk.o_kho && !mo) {
     const nguoi = dk.o_kho === 'lop' ? null : dk.duyet_nguon === 'ai' ? 'Claude tự duyệt' : dk.duyet_boi_ten
@@ -126,6 +163,7 @@ export function BangDuyetKho({ deId, c, dk, them, tag, dau, coHinh, onDangKhac, 
   )
   return (
     <div className="space-y-1.5">
+      {ghiChuTrung}
       <div className="flex flex-col gap-1.5 rounded-[10px] border border-indigo-200 bg-[#f8f9ff] p-2">
         <div className="flex items-start gap-1.5">
           <div className="flex min-w-0 flex-1 flex-col gap-1">

@@ -2,6 +2,8 @@
 //   node scripts/kho/so-phan-dang/xuat-de-thi.mjs <khoi> <thư mục lô> [--nam 2025,2026] [--bo <ket_qua.json>,…] [--co 70] [--standard]
 // --standard (Thùy 09/12, spec-kho-cau-hoi §19): CHỈ câu của đề có dấu ⭐ Standard (tai_lieu_tag), mọi năm học (trừ khi có --nam), và chỉ câu
 //   "chờ Claude đề xuất" = chưa có dạng, chưa có dòng đề xuất, chưa nằm ở bảng thiếu dạng (đúng cột so_cho_de_xuat của fn_de_thi_thieu).
+//   Câu TRÙNG (spec-kho-cau-hoi §20 — chạy scripts/kho/trung/kiem-trung.mjs TRƯỚC): bỏ câu kho đã có bản khác; một nhóm trùng chỉ xuất MỘT bản
+//   (mã nhỏ nhất trong các bản còn chờ) — nap-de-xuat.mjs lan đề xuất sang các bản còn lại.
 //   Thêm thư mục <thư mục lô>/ds/lo-NN.json = câu ĐÚNG/SAI của đề ⭐ chưa có chủ đề và chưa có đề xuất chủ đề (chỉ chạy bước 1).
 // Lấy: tai_lieu loai='de_thi', mon Toán, đúng khối, năm học (_de_thi_nam_hoc) trong --nam; câu kho 'dai', chưa xoá, không phải Đúng/Sai,
 // _de_thi_dang_moi(kho, ma_cau) rỗng (đúng điều kiện "dang_cho" của fn_de_thi_thieu). --bo: bỏ câu đã có trong ket_qua.json của lượt khác.
@@ -37,12 +39,17 @@ const sqlCau = (ds) => `
                  ${!STD ? '' : ds
                    ? `and not exists (select 1 from bdm_ds_de_xuat x where x.kho = 'dai' and x.ma_cau = c.ma_cau)`
                    : `and not exists (select 1 from dai_bdm_de_xuat x where x.ma_cau = c.ma_cau) and not exists (select 1 from dai_bdm_cau_thieu_dang x where x.ma_cau = c.ma_cau)`}
+                 ${!STD ? '' : `and not exists (select 1 from kho_cau_trung_v v where v.kho = 'dai' and v.ma_cau = c.ma_cau and v.da_co)`}
                group by c.ma_cau)
-  select q.ma_cau, q.loai_cau loai, q.noi_dung de, q.lua_chon, q.menh_de, q.dap_an, q.loi_giai, (q.anh_de is not null) co_hinh, cau.de_thi
+  select q.ma_cau, q.loai_cau loai, q.noi_dung de, q.lua_chon, q.menh_de, q.dap_an, q.loi_giai, (q.anh_de is not null) co_hinh, cau.de_thi,
+         (select k.nhom from kho_cau_trung k where k.kho = 'dai' and k.ma_cau = q.ma_cau and k.go_at is null) nhom_trung
     from cau join dai_cau_hoi q on q.ma_cau = cau.ma_cau and q.xoa_at is null
    order by q.ma_cau`
-const rows = (await c.query(sqlCau(false), [khoi, nam, coNam])).rows
-const rowsDs = STD ? (await c.query(sqlCau(true), [khoi, nam, coNam])).rows : []
+// một nhóm trùng ⇒ giữ bản mã nhỏ nhất (rows đã xếp theo mã)
+let boTrung = 0
+const motBan = (ds) => { const thay = new Set(); return ds.filter((r) => { if (!r.nhom_trung) return true; if (thay.has(r.nhom_trung)) { boTrung++; return false } thay.add(r.nhom_trung); return true }) }
+const rows = motBan((await c.query(sqlCau(false), [khoi, nam, coNam])).rows)
+const rowsDs = STD ? motBan((await c.query(sqlCau(true), [khoi, nam, coNam])).rows) : []
 const soDe = STD ? (await c.query(`select count(*)::int n from (${sqlDe}) d`, [khoi, nam, coNam])).rows[0].n : null
 await c.query('rollback'); await c.end()
 
@@ -56,6 +63,7 @@ const gon = (r) => {
   o.de_thi = r.de_thi
   return o
 }
+if (boTrung) console.log(`  (bỏ ${boTrung} bản trùng cùng nhóm — mỗi nhóm trùng chỉ xuất một bản)`)
 const xuat = (ds, thuMuc) => {
   fs.mkdirSync(thuMuc, { recursive: true })
   let n = 0

@@ -10,6 +10,7 @@
 import { readFileSync } from 'node:fs'
 import pg from 'pg'
 import { bien } from '../cau-hinh.mjs'
+import { lanDeXuat } from '../trung/lan-de-xuat.mjs'
 
 const args = process.argv.slice(2)
 const GHI = args.includes('--ghi')
@@ -62,6 +63,8 @@ try {
       join dai_bdm_chu_de cd on cd.id = t.cd
      where not exists (select 1 from dai_bdm_kho_ds k where k.ma_cau in (t.ma_cau, coalesce(q.parent_ma_cau, t.ma_cau)))
     on conflict (kho, ma_cau) do nothing`, [ds.map((x) => x.ma_cau), ds.map((x) => x.cd), ds.map((x) => x.chac ?? 'vua'), ds.map((x) => x.ly_do ?? '')])
+  const lan = await lanDeXuat(c)   // một nhóm trùng chỉ phân dạng một bản ⇒ lan sang các bản cùng nhóm còn chờ (spec-kho-cau-hoi §20.4)
+  if (lan.de_xuat + lan.de_trong + lan.dung_sai) console.log(`lan sang bản trùng: đề xuất dạng ${lan.de_xuat} · để trống ${lan.de_trong} · Đúng/Sai ${lan.dung_sai}`)
   console.log(`nạp: đề xuất dạng ${a.rowCount}/${co.length} · thiếu dạng (để trống) ${b.rowCount}/${trong.length}${opt('--ds') ? ` · đề xuất chủ đề Đúng/Sai ${d.rowCount}/${ds.length}` : ''}  (phần chênh = câu đã có dạng / đã có đề xuất / đã xoá / mã không có trong bản đồ)`)
   const [{ n }] = (await c.query(`select count(*)::int n from dai_bdm_gan_cau g where g.ma_cau = any($1) and g.at = now()`, [kq.map((x) => x.ma_cau)])).rows
   if (n) throw new Error(`có ${n} dòng gán dạng mới sinh trong lượt này — script này không được gán; dừng.`)

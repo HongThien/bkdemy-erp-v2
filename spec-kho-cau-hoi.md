@@ -12,7 +12,7 @@
 > Spec này chỉ mô tả **QUY TRÌNH + CÔNG CỤ + DỮ LIỆU**: bước nào · lệnh nào · ghi bảng nào · ai duyệt · tệp trung gian ở đâu — và trỏ đúng mục luật khi cần.
 >
 > **Mục lục.** Phần I (nháp lượt 1): §0 Đích · §1 Một câu gồm gì · §2 Vào kho · §3 MCQ · §4 Điền ô · §5 Clone (mở rộng lượt 2) · §6 Báo sai · §7 Bảng & hàm · §8 Chờ Thùy · §9 Lịch sử.
-> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§19 Đề ⭐ Standard — đề ưu tiên dùng ở Kho đề thi, Claude chỉ đề xuất dạng cho đề ⭐ (Thùy 09/12)** · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)** · **§17 Tag ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình + ⇄ Chuyển kho 3 kho (Thùy 05/12 — luật chốt; T1–T3 đã build 05–06/12, T4–T5 chưa)** · **§18 Duyệt câu vào kho BẰNG TAY ngay trong Kho đề thi (Thùy 08/12 — luật chốt; D0–D2 đã build 08/12 cho câu Đại + Hình giải tích, D3–D5 chưa)** · **⭐ luồng nhập chính 08/12: tài liệu vào → giải → ghi CHỜ DUYỆT → máy đề xuất dạng → người duyệt mới vào kho (§2, §10.1, §11, §18.1)**.
+> Phần II (lượt 2): §10 Nhập kho từ ảnh / tài liệu · §11 Nhập kho từ đề thi · §12 Quy chuẩn hiển thị · §13 Vẽ lại hình · **§19 Đề ⭐ Standard — đề ưu tiên dùng ở Kho đề thi, Claude chỉ đề xuất dạng cho đề ⭐ (Thùy 09/12)** · **§20 Câu TRÙNG giữa các đề — Claude kiểm trùng trước khi đề xuất dạng, thẻ hiện "Câu này đã có trong kho" (Thùy 09/12)** · **§14 Nhãn lọc động của kho (Thùy 23/11 — kho Hình)** · **§15 Chuyển câu giữa kho Đại số ↔ Hình giải tích (Thùy 01/12)** · **§16 Kho Test (Thùy 01/12 — luật chốt, CHƯA build)** · **§17 Tag ⭐ Standard · 🔁 Giải lại · 🖼 Vẽ lại hình + ⇄ Chuyển kho 3 kho (Thùy 05/12 — luật chốt; T1–T3 đã build 05–06/12, T4–T5 chưa)** · **§18 Duyệt câu vào kho BẰNG TAY ngay trong Kho đề thi (Thùy 08/12 — luật chốt; D0–D2 đã build 08/12 cho câu Đại + Hình giải tích, D3–D5 chưa)** · **⭐ luồng nhập chính 08/12: tài liệu vào → giải → ghi CHỜ DUYỆT → máy đề xuất dạng → người duyệt mới vào kho (§2, §10.1, §11, §18.1)**.
 > (Giữ số mục lượt 1 vì §8 và chỗ khác đã trỏ theo số.)
 >
 > **Lượt 2 đã sửa ở Phần I:** tiêu đề · khối "Không thuộc" (nhập kho chuyển vào spec này, luật vẫn ở `spec-giai-bai`) · §5 thêm §5.0 ba đường clone + hợp nhất `spec-clone-ai` · §7 thêm dòng nhập kho / đề thi / hiển thị / hình, bỏ `clone-batch-lap.mjs` (không tồn tại) · §8 thêm L14–L22, Q8–Q13 · §9 thêm dòng quyết định của phần mới.
@@ -1004,3 +1004,65 @@ Nhãn môn: có (`mon` chép từ đề). · Mã gốc: `tai_lieu.id`, dấu bá
 - Xuất câu Hình giải tích của đề ⭐; đề xuất máy cho câu Hình (§18.4 D4).
 - Gắn ⭐ hàng loạt (chọn nhiều đề một lần) — chưa có yêu cầu.
 - §18.4 D5 ("n / tổng câu đã vào kho" trên danh sách) vẫn chưa làm; §19 không thay D5.
+
+---
+
+## 20. Câu TRÙNG giữa các đề — "Câu này đã có trong kho" (Thùy chốt 09/12/2026 — ĐÃ BUILD 09/12, mig `202612092059`)
+
+> Thùy 09/12: "1 bài có thể thuộc nhiều đề cương - đề thi của nhiều trường nên nó sẽ trùng. Claude sẽ cần check trùng. Câu nào trùng thì claude tự duyệt luôn và không đưa vào DB chứ ko sẽ rất nhiều câu lặp đấy" · "ý là claude tự duyệt và hiện thông báo: câu này đã có trong kho".
+> Đứng trên vai: khử trùng bản ghi (record linkage / entity resolution) — gom bản ghi thành NHÓM tương đương, không chọn "bản gốc".
+
+### 20.1 Luật
+
+- **Trùng** = học sinh làm câu này cũng chính là làm câu kia: cùng dữ kiện, cùng mọi con số, cùng yêu cầu, cùng hình thức câu. Chỉ khác lời dẫn, cách gõ công thức, thứ tự hạng tử, tên biến đổi đồng loạt thì vẫn là trùng. Khác bất kỳ số / dấu / điều kiện nào, thêm bớt ý, đổi yêu cầu (rút gọn ↔ tính giá trị), trắc nghiệm ↔ tự làm ⇒ KHÔNG trùng. **Tự luận và trả lời ngắn là cùng một hình thức** (đều tự làm, không phương án).
+- **Claude kiểm trùng TRƯỚC khi đề xuất dạng**, cho câu chờ duyệt của đề ⭐. Câu trùng được gom thành **nhóm trùng**.
+- **Nhóm đã có một bản ở kho** ⇒ các bản còn lại hiện **"✓ Câu này đã có trong kho"** + mã câu kho + dạng của câu kho. Không có bảng duyệt, không tính vào "chưa có dạng" / "chờ Claude", không duyệt được (hàm duyệt từ chối). Đề vẫn giữ nguyên văn câu của mình — không xoá, không đổi đề trỏ sang câu kho.
+- **Nhóm chưa có bản nào ở kho** ⇒ mọi bản duyệt được như thường, thẻ có dòng "🔁 Trùng với n câu chờ duyệt khác". Người duyệt MỘT bản, các bản còn lại tự thành "đã có trong kho" — không ai phải làm gì thêm.
+- **Máy đánh dấu nhầm** ⇒ trưởng khối đúng khối bấm **"Không phải trùng"**: câu ra khỏi nhóm, hiện lại bảng duyệt. Máy không bao giờ đánh dấu lại câu đã được người gỡ.
+- **Không chắc ⇒ không trùng.** Đánh dấu nhầm làm một câu thật biến mất khỏi hàng duyệt; bỏ sót chỉ làm người duyệt thêm một câu lặp.
+- Trạng thái "đã có trong kho" **không lưu** — tính lúc đọc từ nhóm trùng + trạng thái duyệt của các bản. Câu kho bị thu hồi / xoá ⇒ các bản trùng tự hiện lại bảng duyệt.
+
+### 20.2 Trên màn (màn đề ở Kho đề thi)
+
+- Thẻ câu "đã có trong kho": ô xanh dương `✓ Câu này đã có trong kho` · mã câu kho · ai kết luận (máy so: cùng đề · máy so: cùng biểu thức · Claude so từng cặp · người đánh dấu) · nút **Không phải trùng** (chỉ người duyệt được khối đó) · dòng "Câu kho thuộc dạng: … · Không cần duyệt lại".
+- Đầu màn: "Đã vào kho x / tổng · n đã có sẵn" — câu đã có sẵn được tính là xong. Ô "Chỉ câu chưa vào kho" ẩn luôn các câu này.
+- Sau khi bấm, màn vá đúng thẻ đó, không tải lại danh sách.
+
+### 20.3 Dữ liệu + hàm
+
+| Thứ | Vai trò |
+|---|---|
+| `kho_cau_trung` (kho, mon, ma_cau, nhom, kieu, ly_do, nguon, at, go_at, go_boi) | Sổ nhóm trùng. Khoá `(kho, ma_cau)` — một câu thuộc tối đa một nhóm. `nhom` = nhãn nhóm (mã câu nhỏ nhất lúc lập nhóm, KHÔNG phải "câu gốc"). `kieu`: `chu` · `toan` · `claude` · `nguoi`. `go_at` có giá trị = người đã gỡ (dòng giữ lại để máy không đánh dấu lại). Người dùng chỉ đọc; ghi qua script của dây chuyền và hàm gỡ. |
+| `kho_cau_trung_v` | Trạng thái suy ra cho từng câu trong nhóm: `so_ban`, `ma_trong_kho` (bản đang ở kho: `da_duyet` + chưa xoá, hoặc có bản đã duyệt ở Kho trên lớp), `da_co` (kho có bản KHÁC), `ban_khac`. |
+| `fn_de_thi_duyet_kho` | Thêm cột `trung` (null hoặc `{nhom, kieu, so_ban, da_co, ma_trong_kho, dang_trong_kho, ban_khac}`). |
+| `fn_de_thi_thieu` | Câu `da_co` không còn tính "chưa có dạng" / "chờ Claude"; thêm khoá `so_trung`. |
+| `fn_de_thi_duyet_vao_kho` | Từ chối duyệt câu `da_co`. |
+| `fn_kho_cau_trung_go(p_de, p_ma_cau)` | Nút "Không phải trùng" — chỉ trưởng khối trở lên của môn × khối của đề; trả lại dòng trạng thái của câu để màn vá tại chỗ. |
+
+### 20.4 Dây chuyền (Claude chạy — cùng lệnh với lượt đề xuất dạng cho đề ⭐, §19.4)
+
+1. `node scripts/kho/trung/kiem-trung.mjs <khối> <thư mục lượt> --standard [--ghi]` — **bước máy**. So câu chờ duyệt trong đề ⭐ với MỌI câu Đại còn sống của khối. Cùng hình thức câu và (trùng CHỮ hoặc trùng TOÁN — `scripts/kho/sach/loc-trung.mjs`) ⇒ ghi nhóm ngay. Chỉ giống khuôn / chung công thức dài ⇒ KHÔNG ghi, xuất `nghi-NN.json`.
+2. **Trạm Claude (Sonnet)** đọc từng cặp nghi theo `scripts/kho/trung/brief-nghi.md` ⇒ `nghi-NN.out.json`.
+3. `node scripts/kho/trung/kiem-trung.mjs <khối> <thư mục lượt> --standard --nap-nghi [--ghi]` — nạp kết luận của trạm (kiểu `claude`); chỉ nhận mã nằm trong ứng viên đã xuất.
+4. Rồi mới chạy đề xuất dạng: `xuat-de-thi.mjs --standard` **bỏ câu kho đã có** và **mỗi nhóm trùng chỉ xuất một bản**; `nap-de-xuat.mjs` (và chính `kiem-trung.mjs`) **lan đề xuất sang các bản cùng nhóm** còn chờ (`scripts/kho/trung/lan-de-xuat.mjs`).
+
+Mọi bước mặc định chạy thử rồi huỷ; `--ghi` mới ghi. Script chỉ ghi `kho_cau_trung` và dòng ĐỀ XUẤT — không gán dạng, không duyệt, không sửa câu, không sửa đề, không xoá. Hiện chỉ câu Đại (kho `dai`).
+
+### 20.5 Đã kiểm
+
+- `node scripts/_test_kho_cau_trung.mjs` (chạy thử rồi huỷ): 17 ca đạt — trạng thái view, số đếm, quyền gỡ, hàm duyệt từ chối câu đã có, nhóm chờ: duyệt một bản thì bản kia thành "đã có trong kho" và không sinh dòng gán / duyệt nào. `fn_de_thi_ds` 528 → 487 ms.
+- Trên app (phiên đăng nhập thật, qua API): đề cương Mỹ Đình I khối 8 hiện 16 thẻ "đã có trong kho", "Đã vào kho 20 / 54 · 16 đã có sẵn"; bấm "Không phải trùng" ⇒ thẻ về bảng duyệt, số đếm 19 / 54 · 15 (đã trả lại trạng thái sau khi thử).
+- Soát tay 18 cặp "trùng toán" lệch nhau nhiều nhất của khối 8: đúng cả 18.
+
+### 20.6 Lượt đã chạy
+
+- **Khối 8 — 09/12 tối, đề ⭐ (đề thi + đề cương), 796 câu Đại chờ duyệt:** máy 190 cặp (chữ 103 · toán 87) + trạm Claude 16 / 42 cặp nghi ⇒ **65 câu đã có trong kho** · **97 câu thuộc 63 nhóm chờ** (duyệt 63 bản là đủ, bớt 34) · lan đề xuất dạng sang 34 bản trùng. Lượt: `kho-rules/dai/lo/k8-sao/trung-1/`.
+- **Khối 9 — 09/12 tối, 19 câu Đại chờ duyệt:** máy 0 cặp · trạm Claude 2 / 4 ⇒ 1 câu đã có trong kho · 1 nhóm chờ. Lượt: `kho-rules/dai/lo/k9-sao/trung-1/`.
+
+### 20.7 Chưa làm / biết trước
+
+- **Đo:** bản "đã có trong kho" không có dạng riêng. Giao đề đó cho học sinh thì câu này chưa được tính mastery theo dạng của câu kho — cần nối bản trùng sang dạng của câu kho ở tầng đo. Chờ Thùy quyết.
+- Câu Hình, Hình giải tích, câu Đúng/Sai nhiều mệnh đề: chưa kiểm trùng (Đúng/Sai chỉ bắt được khi trùng chữ).
+- Kiểm trùng ngay lúc nhập đề (`/nhap-de-thi`) và cho đề không ⭐: chưa nối — hiện chạy theo lượt đề ⭐.
+- Nút "Đánh dấu trùng với câu …" cho người (kiểu `nguoi`): bảng đã có chỗ, màn chưa có nút.
+- Danh sách đề (cột Tình trạng) chưa hiện số câu đã có sẵn.

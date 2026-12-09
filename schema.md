@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-640 bảng · 43 view · 0 enum · 534 trigger · 2238 function
+641 bảng · 44 view · 0 enum · 534 trigger · 2239 function
 
 ## _app_secrets
 
@@ -5254,7 +5254,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→thanh_tuu.mon |  |
+| mon | text |  |  | PK FK→huy_hieu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -5359,6 +5359,21 @@ END |  |  |
 | mon | text |  |  |  |  |
 | boi | uuid |  |  |  |  |
 | at | timestamp with time zone |  | now() |  |  |
+
+## kho_cau_trung
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| kho | text |  |  | PK | `dai` · `hgt` |
+| mon | text |  |  |  |  |
+| ma_cau | text |  |  | PK |  |
+| nhom | text |  |  |  |  |
+| kieu | text |  |  |  | `chu` · `toan` · `claude` · `nguoi` |
+| ly_do | text | Y |  |  |  |
+| nguon | text |  | 'ai'::text |  | `ai` · `nguoi` |
+| at | timestamp with time zone |  | now() |  |  |
+| go_at | timestamp with time zone | Y |  |  |  |
+| go_boi | uuid | Y |  | FK→nhan_su.id |  |
 
 ## kho_de_sau
 
@@ -7307,7 +7322,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
-| mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
+| mon | text |  |  | FK→sotay_ct_hinh.mon |  |
 | khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
@@ -9810,6 +9825,52 @@ SELECT NULL::text AS ma_cum,
 SELECT ma AS ma_dang,
     NULL::text AS noi_dung
    FROM hinh_baitoan b;
+```
+
+### kho_cau_trung_v
+
+| cột | kiểu |
+|---|---|
+| kho | text |
+| ma_cau | text |
+| nhom | text |
+| kieu | text |
+| ly_do | text |
+| so_ban | integer |
+| ma_trong_kho | text |
+| da_co | boolean |
+| ban_khac | text[] |
+
+```sql
+SELECT g.kho,
+    g.ma_cau,
+    g.nhom,
+    g.kieu,
+    g.ly_do,
+    x.so_ban,
+    x.ma_trong_kho,
+    x.ma_trong_kho IS NOT NULL AND NOT tu.o_kho AS da_co,
+    x.ban_khac
+   FROM kho_cau_trung g
+     CROSS JOIN LATERAL ( SELECT (EXISTS ( SELECT 1
+                   FROM dai_cau_hoi q
+                  WHERE g.kho = 'dai'::text AND q.ma_cau = g.ma_cau AND q.xoa_at IS NULL AND q.da_duyet)) OR (EXISTS ( SELECT 1
+                   FROM hgt_cau_hoi q
+                  WHERE g.kho = 'hgt'::text AND q.ma_cau = g.ma_cau AND q.xoa_at IS NULL AND q.da_duyet)) OR (EXISTS ( SELECT 1
+                   FROM dai_cau_lop l
+                  WHERE l.nguon_ma_cau = g.ma_cau AND l.xoa_at IS NULL AND l.da_duyet)) AS o_kho) tu
+     CROSS JOIN LATERAL ( SELECT count(*)::integer + 1 AS so_ban,
+            min(o.ma_cau) FILTER (WHERE (EXISTS ( SELECT 1
+                   FROM dai_cau_hoi q
+                  WHERE o.kho = 'dai'::text AND q.ma_cau = o.ma_cau AND q.xoa_at IS NULL AND q.da_duyet)) OR (EXISTS ( SELECT 1
+                   FROM hgt_cau_hoi q
+                  WHERE o.kho = 'hgt'::text AND q.ma_cau = o.ma_cau AND q.xoa_at IS NULL AND q.da_duyet)) OR (EXISTS ( SELECT 1
+                   FROM dai_cau_lop l
+                  WHERE l.nguon_ma_cau = o.ma_cau AND l.xoa_at IS NULL AND l.da_duyet))) AS ma_trong_kho,
+            COALESCE(array_agg(o.ma_cau ORDER BY o.ma_cau), '{}'::text[]) AS ban_khac
+           FROM kho_cau_trung o
+          WHERE o.kho = g.kho AND o.nhom = g.nhom AND o.go_at IS NULL AND o.ma_cau <> g.ma_cau) x
+  WHERE g.go_at IS NULL;
 ```
 
 ### qlht_v_so_du_xu
@@ -13706,7 +13767,7 @@ WITH luot AS (
 - `fn_de_thi_duyet(p_de uuid)` → jsonb
 - `fn_de_thi_duyet_hinh(p_de uuid, p_ma_cau text DEFAULT NULL::text)` → TABLE(ma_cau text, loai_cau text, bai_hoc text, bai_hoc_ten text, bai_cho boolean, de_xuat jsonb, hoc_kho text, lop_ma text[], duyet_nguon text, duyet_at timestamp with time zone, duyet_boi_ten text, luyen jsonb, duoc_duyet boolean)
 - `fn_de_thi_duyet_hinh_vao_kho(p_de uuid, p_ma_cau text, p_loai text, p_dich_id text, p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
-- `fn_de_thi_duyet_kho(p_de uuid, p_ma_cau text DEFAULT NULL::text)` → TABLE(ma_cau text, kho text, he text, loai text, id text, ten text, chu_de_id text, chu_de text, co_gan boolean, dang_nguon text, de_xuat jsonb, o_kho text, lop_ma text[], duyet_nguon text, duyet_at timestamp with time zone, duyet_boi_ten text, duoc_duyet boolean)
+- `fn_de_thi_duyet_kho(p_de uuid, p_ma_cau text DEFAULT NULL::text)` → TABLE(ma_cau text, kho text, he text, loai text, id text, ten text, chu_de_id text, chu_de text, co_gan boolean, dang_nguon text, de_xuat jsonb, o_kho text, lop_ma text[], duyet_nguon text, duyet_at timestamp with time zone, duyet_boi_ten text, duoc_duyet boolean, trung jsonb)
 - `fn_de_thi_duyet_vao_kho(p_de uuid, p_ma_cau text, p_dang text, p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
 - `fn_de_thi_gan(p_de uuid, p_lop uuid, p_ngay date, p_loai text)` → uuid
 - `fn_de_thi_gan_dang_moi(p_de uuid, p_ma_cau text, p_id text)` → jsonb
@@ -14039,6 +14100,7 @@ WITH luot AS (
 - `fn_kho_cau_chuyen_3kho(p_kho text, p_ma text[], p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
 - `fn_kho_cau_chuyen_kho(p_ma_cau text[], p_kho_dich text)` → jsonb
 - `fn_kho_cau_dang_lech()` → TABLE(kho text, ma_cau text, luu text, dung text)
+- `fn_kho_cau_trung_go(p_de uuid, p_ma_cau text)` → jsonb
 - `fn_kho_dat_giai(p_mon text, p_ma_cau text[], p_ghi_chu text, p_nguoi uuid)` → integer
 - `fn_kho_de_sau_ds(p_doi_tuong text, p_mon text DEFAULT NULL::text)` → TABLE(mon text, ma text, at timestamp with time zone)
 - `fn_kho_de_sau_ghi(p_doi_tuong text, p_mon text, p_ma text, p_man text DEFAULT ''::text)` → timestamp with time zone

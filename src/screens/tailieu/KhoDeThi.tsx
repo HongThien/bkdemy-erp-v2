@@ -531,7 +531,9 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
   // câu Hình: "đã vào kho" = đã ở bài học (Hình học) hoặc bản luyện đã vào mô hình (Hình luyện) — cả hai do DB trả
   const oKhoCua = (c: DeThiCau) => dkCua(c)?.o_kho ?? dkhCua(c)?.hoc_kho ?? dkhCua(c)?.luyen?.o_kho ?? null
   const cauDuyet = (caus ?? []).filter((c) => dkCua(c) || dkhCua(c))
-  const soDaKho = cauDuyet.filter((c) => oKhoCua(c)).length   // đếm thẻ đang hiện (badge) — trạng thái từng câu do DB trả
+  const trungKho = (c: DeThiCau) => !!dkCua(c)?.trung?.da_co && !oKhoCua(c)   // bản trùng của câu kho đã có (§20): coi như xong, không cần duyệt
+  const soTrungKho = cauDuyet.filter(trungKho).length
+  const soDaKho = cauDuyet.filter((c) => oKhoCua(c)).length + soTrungKho   // đếm thẻ đang hiện (badge) — trạng thái từng câu do DB trả
   const soDong = soDongDeThi(d)
   const ch = d.cau_hinh as { colByCau?: Record<string, number>; hinhCheDoByCau?: Record<string, CheDoHinh>; anhMmByCau?: Record<string, number>; anhPctByCau?: Record<string, number>; mau?: string }
   const jump = (elId: string) => document.getElementById(elId)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -591,7 +593,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
           ? <span className="rounded bg-rose-50 px-2 py-0.5 text-[12px] font-medium text-rose-700">{soChan}/{thieu.tong} câu thiếu đáp án</span>
           : <span className="rounded bg-emerald-50 px-2 py-0.5 text-[12px] font-medium text-emerald-700">Đủ đáp án · {thieu.tong} câu</span>)}
         {!laSoTay && soChuaDang > 0 && <span className="rounded bg-amber-50 px-2 py-0.5 text-[12px] text-amber-800" title="Đề vẫn dùng được; câu chưa có dạng chưa tính mastery cho tới khi gán dạng">{soChuaDang} câu chưa đủ dạng</span>}
-        {cauDuyet.length > 0 && <span className="flex items-center gap-2 rounded-md bg-indigo-50 px-2.5 py-0.5 text-[12px] font-bold text-indigo-700" title="Số câu Đại · Hình giải tích · Hình của đề đã ở Kho trên lớp / Kho bài tập / Kho Test">Đã vào kho {soDaKho} / {cauDuyet.length}
+        {cauDuyet.length > 0 && <span className="flex items-center gap-2 rounded-md bg-indigo-50 px-2.5 py-0.5 text-[12px] font-bold text-indigo-700" title="Số câu Đại · Hình giải tích · Hình của đề đã ở Kho trên lớp / Kho bài tập / Kho Test">Đã vào kho {soDaKho} / {cauDuyet.length}{soTrungKho > 0 && <span className="font-medium text-sky-700" title="Câu trùng đề bài với một câu kho đã có — Claude tự xử, không cần duyệt">· {soTrungKho} đã có sẵn</span>}
           <span className="inline-block h-1.5 w-[120px] overflow-hidden rounded bg-indigo-200"><span className="block h-full bg-indigo-600" style={{ width: `${(soDaKho / cauDuyet.length) * 100}%` }} /></span></span>}
         {soGhiChu > 0 && <span className="rounded bg-sky-50 px-2 py-0.5 text-[12px] text-sky-800">{soGhiChu} ghi chú lúc nhập</span>}
         {msg && <span className={`text-[12px] ${msg.ok ? 'text-emerald-600' : 'text-rose-600'}`}>{msg.ok ? '✓ ' : '⚠ '}{msg.t}</span>}
@@ -634,7 +636,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
 
             {!caus ? <p className="text-sm text-slate-400">Đang tải câu…</p> : phans.map((p) => {
               const cs = cauCuaPhan(p.id)
-              const hien = cs.filter((c) => !(chiCanXem && !canXem(c)) && !(chiChuaKho && oKhoCua(c)))
+              const hien = cs.filter((c) => !(chiCanXem && !canXem(c)) && !(chiChuaKho && (oKhoCua(c) || trungKho(c))))
               const nlCua = (c: DeThiCau) => nd[c.ma_cau]?.ngu_lieu ?? null
               return (
                 <div key={p.id} id={`p-${p.id}`} className="scroll-mt-3 overflow-hidden rounded-xl border border-indigo-200 bg-white">
