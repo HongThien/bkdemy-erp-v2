@@ -1,0 +1,9 @@
+[
+ {"ma_cau": "T1090000001088", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: Biết tổng độ dài, tìm tổng diện tích NHỎ nhất (ba hình vuông từ dây 60 cm)"},
+ {"ma_cau": "T1090000001109", "dang_bai_id": "NDB01208", "chac": "vua", "ly_do": "(c) Chu vi đáy cố định, tích x(30-x) lớn nhất; khuôn tổng cố định thuộc C#5 chưa chốt."},
+ {"ma_cau": "T109000000822", "dang_bai_id": "NDB01209", "chac": "vua", "ly_do": "(c) Diện tích cố định, lối đi trừ lớn nhất: ca đảo của 01209, C#6 chưa chốt."},
+ {"ma_cau": "T109000000829", "dang_bai_id": "NDB01209", "chac": "vua", "ly_do": "(c) Tích ab cố định, tìm a²+b² nhỏ nhất; hình tròn không phải HCN thuần, C#6."},
+ {"ma_cau": "T109000000882", "dang_bai_id": "NDB01203", "chac": "vua", "ly_do": "(c) Tăng giá x% bớt phòng, doanh thu lớn nhất; ca tăng giá thuộc C#3 chưa chốt."},
+ {"ma_cau": "T109000000893", "dang_bai_id": "NDB01209", "chac": "cao", "ly_do": "Phần chữ diện tích cố định, cộng lề, trang giấy nhỏ nhất: đúng mẫu 01209."},
+ {"ma_cau": "T109000000899", "dang_bai_id": "NDB01209", "chac": "cao", "ly_do": "Phần chữ 384 cm² cộng lề, diện tích trang giấy nhỏ nhất: đúng mẫu 01209."}
+]

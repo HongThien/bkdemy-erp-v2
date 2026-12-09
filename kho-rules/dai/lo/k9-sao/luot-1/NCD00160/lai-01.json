@@ -1,0 +1,9 @@
+[
+ {
+  "ma_cau": "T1090000001006",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^2+31=4\\sqrt{x+1}+8\\sqrt{5x+1}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đoán nghiệm $x=3$ rồi đánh giá từng căn bằng $(\\sqrt{a}-k)^2 \\ge 0$ sao cho dấu bằng xảy ra tại $x=3$, đưa về $(x-3)^2 \\le 0$.\n\n**Bước 1.** Tìm điều kiện xác định, thử nghiệm thấy $x=3$ làm hai căn đều ra số nguyên ($\\sqrt{4}=2$, $\\sqrt{16}=4$) nên đoán đây là nghiệm.\n\n**Bước 2.** Đánh giá $4\\sqrt{x+1}$ bằng bình phương $(\\sqrt{x+1}-2)^2 \\ge 0$, vì tại $x=3$ có $\\sqrt{x+1}=2$.\n\n**Bước 3.** Đánh giá $8\\sqrt{5x+1}$ bằng bình phương $(\\sqrt{5x+1}-4)^2 \\ge 0$, vì tại $x=3$ có $\\sqrt{5x+1}=4$.\n\n**Bước 4.** Cộng hai đánh giá, thay vào phương trình để được $(x-3)^2 \\le 0$, từ đó suy ra $x=3$ rồi thử lại.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x+1 \\ge 0$ và $5x+1 \\ge 0$, tức là $x \\ge -\\dfrac{1}{5}$.\n\nVì $(\\sqrt{x+1}-2)^2 \\ge 0$ nên $x+1+4 \\ge 4\\sqrt{x+1}$, tức là $4\\sqrt{x+1} \\le x+5$.\n\nVì $(\\sqrt{5x+1}-4)^2 \\ge 0$ nên $5x+1+16 \\ge 8\\sqrt{5x+1}$, tức là $8\\sqrt{5x+1} \\le 5x+17$.\n\nCộng hai bất đẳng thức: $4\\sqrt{x+1}+8\\sqrt{5x+1} \\le 6x+22$.\n\nTừ phương trình ta có $x^2+31=4\\sqrt{x+1}+8\\sqrt{5x+1} \\le 6x+22$.\n\nSuy ra $x^2-6x+9 \\le 0$, tức là $(x-3)^2 \\le 0$.\n\nMà $(x-3)^2 \\ge 0$ nên $(x-3)^2=0$, suy ra $x=3$.\n\nThử lại: với $x=3$ thì vế trái $=9+31=40$, vế phải $=4 \\cdot 2+8 \\cdot 4=40$ (thoả điều kiện, hai vế bằng nhau).\n\nVậy phương trình có nghiệm duy nhất $x=3$.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 12)"
+ }
+]

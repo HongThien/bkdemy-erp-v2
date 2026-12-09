@@ -1,0 +1,9 @@
+[
+ {
+  "ma_cau": "T109000000888",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $7x^2+y^2+4xy-24x-6y+21=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết vế trái thành tổng của các bình phương; tổng bình phương bằng $0$ thì từng bình phương bằng $0$.\n\n**Bước 1.** Gom các hạng tử chứa $y$ và dùng $y^2+2y(2x-3)+(2x-3)^2=(y+2x-3)^2$ để hoàn thành bình phương theo $y$.\n\n**Bước 2.** Phần còn lại sau khi tách $(2x-3)^2$ là một tam thức theo $x$; thu gọn và nhận ra nó bằng $3(x-2)^2$.\n\n**Bước 3.** Vì tổng của hai số không âm bằng $0$ nên cả hai cùng bằng $0$, từ đó giải hệ hai phương trình bậc nhất để tìm $x$, $y$.\n\n**Chú ý:** phải thử lại nghiệm vào phương trình ban đầu để chắc không sai dấu.\n\n**Phần 2. Trình bày**\n\n$7x^2+y^2+4xy-24x-6y+21=0$\n\n$y^2+4xy-6y+7x^2-24x+21=0$\n\n$y^2+2y(2x-3)+(2x-3)^2+7x^2-24x+21-(2x-3)^2=0$\n\n$(y+2x-3)^2+7x^2-24x+21-4x^2+12x-9=0$\n\n$(y+2x-3)^2+3x^2-12x+12=0$\n\n$(y+2x-3)^2+3(x-2)^2=0$\n\nVì $(y+2x-3)^2\\ge0$ và $3(x-2)^2\\ge0$ nên tổng của chúng bằng $0$ khi cả hai cùng bằng $0$.\n\nSuy ra $x-2=0$ và $y+2x-3=0$.\n\nTừ $x-2=0$ ta có $x=2$.\n\nThay $x=2$ vào $y+2x-3=0$, ta được $y+4-3=0$, suy ra $y=-1$.\n\nVậy phương trình đã cho có nghiệm là $x=2$; $y=-1$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Chương Mỹ, Hà Nội"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "ma_cau": "T1090000001006",
+  "tu": "NCD00160",
+  "ve": "NCD00192",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC — PT căn giải bằng đánh giá bình phương/BĐT (x-3)^2≤0, không đưa thừa số hay |A| (nghiêng NCD00192)."
+ },
+ {
+  "ma_cau": "T1090000001099",
+  "tu": "NCD00160",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (bài thực tế thể tích hình lập phương, căn bậc ba)"
+ },
+ {
+  "ma_cau": "T109000000888",
+  "tu": "NCD00158",
+  "ve": "NCD00192",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC — PT hai ẩn bậc hai, tổng bình phương bằng 0, không phải hệ bậc nhất (nghiêng NCD00192)."
+ }
+]

@@ -1,0 +1,354 @@
+[
+ {
+  "ma_cau": "T1090000001001",
+  "loai": "tra_loi_ngan",
+  "de": "Một doanh nghiệp sản xuất áo phông có tổng chi phí là 500 triệu đồng/tháng. Giá bán của mỗi chiếc áo là 350 nghìn đồng. Mục tiêu của doanh nghiệp này là thu được lợi nhuận ít nhất là 1,5 tỉ đồng sau 2 năm. Hỏi trung bình mỗi tháng doanh nghiệp phải bán được ít nhất bao nhiêu chiếc áo phông?",
+  "dap_an": "1608",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lợi nhuận bằng doanh thu trừ chi phí, nên lập bất phương trình \"lợi nhuận hai năm không nhỏ hơn 1,5 tỉ\" theo số áo bán mỗi tháng, rồi lấy số nguyên nhỏ nhất thoả mãn.\n\n**Bước 1.** Đổi mọi số tiền về cùng một đơn vị (triệu đồng) và đổi 2 năm thành 24 tháng.\n\n**Bước 2.** Gọi số áo trung bình bán mỗi tháng là ẩn, biểu diễn doanh thu và chi phí của một tháng rồi của 24 tháng.\n\n**Bước 3.** Lập bất phương trình bậc nhất: lợi nhuận 24 tháng không nhỏ hơn $1500$ triệu đồng và giải.\n\n**Bước 4.** Vì số áo là số nguyên dương, chọn số nguyên nhỏ nhất thoả mãn bất phương trình, chú ý phải làm tròn lên.\n\n**Phần 2. Trình bày**\n\nĐổi: $350$ nghìn đồng $=0{,}35$ triệu đồng; $1{,}5$ tỉ đồng $=1500$ triệu đồng; 2 năm $=24$ tháng.\n\nGọi $x$ là số chiếc áo phông trung bình mỗi tháng doanh nghiệp bán được ($x\\in\\mathbb{N}^*$).\n\nDoanh thu mỗi tháng là $0{,}35x$ (triệu đồng); lợi nhuận mỗi tháng là $0{,}35x-500$ (triệu đồng).\n\nLợi nhuận sau 24 tháng là $24(0{,}35x-500)$ (triệu đồng).\n\nĐể lợi nhuận ít nhất là $1500$ triệu đồng, ta có bất phương trình:\n\n$24(0{,}35x-500)\\ge1500$\n\n$8{,}4x-12000\\ge1500$\n\n$8{,}4x\\ge13500$\n\n$x\\ge\\dfrac{13500}{8{,}4}=\\dfrac{11250}{7}\\approx1607{,}14$\n\nVì $x$ là số nguyên nên số áo nhỏ nhất thoả mãn là $x=1608$.\n\nVậy trung bình mỗi tháng doanh nghiệp phải bán được ít nhất $1608$ chiếc áo phông.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 11)"
+ },
+ {
+  "ma_cau": "T1090000001005",
+  "loai": "tra_loi_ngan",
+  "de": "Hằng ngày, Nam tập thể dục với hai hoạt động là bơi lội và đi bộ, nhằm đốt cháy tổng cộng 800 calo trong không quá 90 phút. Theo hướng dẫn của huấn luyện viên:\n- Khi bơi lội, Nam tiêu thụ 10 calo/phút.\n- Khi đi bộ, Nam tiêu thụ 5 calo/phút.\nHỏi: Nam cần dành tối thiểu bao nhiêu thời gian cho hoạt động bơi lội mỗi ngày?",
+  "dap_an": "70",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lấy ẩn là số phút bơi và số phút đi bộ, một phương trình cho tổng calo, một bất phương trình cho tổng thời gian, rồi khử ẩn đi bộ.\n\n**Bước 1.** Gọi số phút bơi và số phút đi bộ là hai ẩn, viết phương trình tổng calo bằng $800$.\n\n**Bước 2.** Rút số phút đi bộ theo số phút bơi từ phương trình calo.\n\n**Bước 3.** Viết điều kiện \"tổng thời gian không quá $90$ phút\" thành bất phương trình rồi thay số phút đi bộ vừa rút được.\n\n**Bước 4.** Giải bất phương trình bậc nhất một ẩn để được giới hạn dưới của số phút bơi, rồi kết luận thời gian bơi tối thiểu.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số phút bơi lội và $y$ là số phút đi bộ mỗi ngày ($x \\ge 0$, $y \\ge 0$).\n\nTổng số calo đốt cháy là $10x+5y=800$, suy ra $y=160-2x$.\n\nTổng thời gian không quá 90 phút nên $x+y \\le 90$.\n\nThay $y=160-2x$ vào ta được $x+160-2x \\le 90$.\n\n$160-x \\le 90$\n\n$x \\ge 70$.\n\nVới $x=70$ thì $y=160-140=20 \\ge 0$ (thoả điều kiện).\n\nVậy Nam cần dành tối thiểu $70$ phút cho hoạt động bơi lội mỗi ngày.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 12)"
+ },
+ {
+  "ma_cau": "T1090000001051",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(x-2)^2-5x(2-x)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử có nhân tử chung nếu để ý $2-x$ và $x-2$ là hai biểu thức đối nhau; đưa về phương trình tích.\n\n**Bước 1.** Đổi dấu $2-x=-(x-2)$ để hai hạng tử cùng chứa nhân tử $x-2$, chú ý dấu trừ đứng trước $5x$ sẽ đổi thành dấu cộng.\n\n**Bước 2.** Đặt nhân tử chung $x-2$ ra ngoài để đưa vế trái thành tích hai biểu thức bậc nhất.\n\n**Bước 3.** Một tích bằng $0$ khi một thừa số bằng $0$: giải từng phương trình bậc nhất rồi kết luận có hai nghiệm.\n\n**Chú ý:** không được chia hai vế cho $x-2$, vì như vậy sẽ mất nghiệm $x=2$.\n\n**Phần 2. Trình bày**\n\n$(x-2)^2-5x(2-x)=0$\n\n$(x-2)^2+5x(x-2)=0$\n\n$(x-2)(x-2+5x)=0$\n\n$(x-2)(6x-2)=0$\n\nSuy ra $x-2=0$ hoặc $6x-2=0$.\n\n• $x-2=0$ suy ra $x=2$.\n\n• $6x-2=0$ suy ra $6x=2$, suy ra $x=\\dfrac{1}{3}$.\n\nVậy phương trình đã cho có hai nghiệm là $x=2$ và $x=\\dfrac{1}{3}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Phúc Thọ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001052",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x}{2-x}-\\dfrac{x^2+7}{4-x^2}=\\dfrac{1}{2+x}$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình chứa ẩn ở mẫu: phải nêu điều kiện xác định trước, khử mẫu rồi đối chiếu nghiệm với điều kiện.\n\n**Bước 1.** Tìm điều kiện để các mẫu khác $0$ và phân tích $4-x^2$ thành $(2-x)(2+x)$ để biết mẫu chung.\n\n**Bước 2.** Quy đồng ba phân thức về mẫu chung $(2-x)(2+x)$ rồi khử mẫu, chú ý dấu trừ trước phân thức $\\dfrac{x^2+7}{4-x^2}$ khi bỏ ngoặc.\n\n**Bước 3.** Thu gọn: các hạng tử $x^2$ triệt tiêu nên phương trình còn lại là phương trình bậc nhất, giải bằng chuyển vế.\n\n**Bước 4.** Đối chiếu nghiệm tìm được với điều kiện xác định rồi kết luận.\n\n**Chú ý:** bỏ qua bước đối chiếu điều kiện sẽ dễ nhận nhầm nghiệm ngoại lai.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne2$ và $x\\ne-2$.\n\nVì $4-x^2=(2-x)(2+x)$ nên ta quy đồng:\n\n$\\dfrac{x(2+x)}{(2-x)(2+x)}-\\dfrac{x^2+7}{(2-x)(2+x)}=\\dfrac{2-x}{(2-x)(2+x)}$\n\nKhử mẫu: $x(2+x)-(x^2+7)=2-x$\n\n$2x+x^2-x^2-7=2-x$\n\n$2x-7=2-x$\n\n$3x=9$\n\n$x=3$ (thoả mãn điều kiện xác định).\n\nVậy phương trình đã cho có nghiệm là $x=3$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Phúc Thọ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001054",
+  "loai": "tra_loi_ngan",
+  "de": "Trong một kì thi gồm ba môn Toán, Ngữ văn và Tiếng Anh. Điểm môn Toán và môn Ngữ văn tính theo hệ số $2$, điểm môn Tiếng Anh tính theo hệ số $1$. Để trúng tuyển, điểm số trung bình của ba môn ít nhất phải bằng $8$. Bạn Linh đã đạt $9{,}0$ điểm môn Toán và $7{,}5$ điểm môn Ngữ văn. Hãy tìm điểm số tối thiểu môn Tiếng Anh mà bạn Linh phải đạt để trúng tuyển.",
+  "dap_an": "7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** điểm trung bình có hệ số bằng tổng các (điểm nhân hệ số) chia cho tổng các hệ số, không phải chia cho số môn; điều kiện \"ít nhất bằng $8$\" dẫn tới bất phương trình bậc nhất.\n\n**Bước 1.** Gọi điểm môn Tiếng Anh cần tìm là một ẩn, rồi tính tổng hệ số của ba môn để biết phải chia cho bao nhiêu.\n\n**Bước 2.** Lập biểu thức điểm trung bình theo hệ số từ điểm hai môn đã có và điểm môn Tiếng Anh.\n\n**Bước 3.** Đặt điều kiện điểm trung bình lớn hơn hoặc bằng $8$, nhân hai vế với số dương để khử mẫu rồi chuyển vế giải bất phương trình.\n\n**Bước 4.** Đối chiếu với thang điểm $10$ rồi kết luận điểm tối thiểu cần đạt.\n\n**Chú ý:** nhân hai vế với số dương nên chiều bất đẳng thức không đổi.\n\n**Phần 2. Trình bày**\n\nGọi $t$ là điểm môn Tiếng Anh bạn Linh cần đạt ($0\\le t\\le10$).\n\nĐiểm trung bình của ba môn là:\n\n$\\dfrac{2 \\cdot 9{,}0+2 \\cdot 7{,}5+1 \\cdot t}{2+2+1}=\\dfrac{33+t}{5}$\n\nĐể trúng tuyển thì điểm trung bình ít nhất bằng $8$, nên $\\dfrac{33+t}{5}\\ge8$.\n\nNhân hai vế với $5>0$ ta được $33+t\\ge40$.\n\nChuyển vế: $t\\ge7$ (thoả mãn $t\\le10$).\n\nVậy bạn Linh phải đạt tối thiểu $7$ điểm môn Tiếng Anh để trúng tuyển.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Phúc Thọ, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001059",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x+3}{4}-\\dfrac{3x-2}{6}<-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quy đồng khử mẫu bằng một mẫu chung **dương** nên chiều của bất phương trình giữ nguyên; chiều chỉ đổi khi chia hay nhân hai vế với số âm.\n\n**Bước 1.** Tìm mẫu chung của hai phân số rồi nhân hai vế với mẫu chung dương đó để khử mẫu.\n\n**Bước 2.** Bỏ ngoặc, thu gọn các hạng tử chứa $x$ và các hạng tử tự do ở vế trái.\n\n**Bước 3.** Chuyển số hạng tự do sang vế phải để còn một hạng tử chứa $x$ ở vế trái.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$, chú ý hệ số này âm nên phải đổi chiều bất phương trình.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x+3}{4}-\\dfrac{3x-2}{6}<-1$\n\nNhân hai vế với $12>0$, ta được $3(x+3)-2(3x-2)<-12$.\n\n$3x+9-6x+4<-12$\n\n$-3x+13<-12$\n\n$-3x<-25$\n\nChia hai vế cho $-3<0$ nên đổi chiều, ta được $x>\\dfrac{25}{3}$.\n\nVậy nghiệm của bất phương trình là $x>\\dfrac{25}{3}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — THCS Phan Đình Giót, quận Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001062",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình, hệ phương trình, bất phương trình.\nBạn Mai làm một bài thi Toán gồm 30 câu hỏi trắc nghiệm, mỗi câu đúng được cộng 4 điểm, mỗi câu sai bị trừ 1 điểm, câu nào không làm thì không bị trừ cũng không được cộng điểm. Bạn Mai đã làm 25 câu và đạt hơn 82 điểm. Hãy cho biết bạn Mai cần trả lời ít nhất bao nhiêu câu hỏi đúng để đạt số điểm như trên?",
+  "dap_an": "22",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"đạt hơn 82 điểm\" là một điều kiện **bất đẳng thức**, nên lập bất phương trình bậc nhất một ẩn rồi tìm số nguyên nhỏ nhất thoả mãn.\n\n**Bước 1.** Gọi ẩn là số câu trả lời đúng và nêu điều kiện: ẩn là số tự nhiên không vượt quá số câu đã làm.\n\n**Bước 2.** Biểu diễn số câu sai qua ẩn, vì bạn Mai đã làm $25$ câu gồm câu đúng và câu sai.\n\n**Bước 3.** Viết tổng điểm bằng điểm cộng của câu đúng trừ điểm trừ của câu sai, rồi lập bất phương trình với mức điểm đề cho.\n\n**Bước 4.** Giải bất phương trình, rồi chọn số nguyên nhỏ nhất thoả mãn và kiểm tra lại với điều kiện của ẩn.\n\n**Chú ý:** đề yêu cầu \"hơn $82$ điểm\" nên dùng dấu $>$; kết quả phải là số nguyên vì số câu là số tự nhiên.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số câu bạn Mai trả lời đúng ($x\\in\\mathbb{N}$, $x\\le25$).\n\nSố câu trả lời sai là $25-x$.\n\nSố điểm được cộng là $4x$ và số điểm bị trừ là $25-x$.\n\nTổng số điểm của bạn Mai là $4x-(25-x)$.\n\nTheo đề bài, bạn Mai đạt hơn $82$ điểm nên ta có bất phương trình $4x-(25-x)>82$.\n\n$4x-25+x>82$\n\n$5x-25>82$\n\n$5x>107$\n\n$x>\\dfrac{107}{5}=21{,}4$\n\nVì $x$ là số tự nhiên nên $x\\ge22$ (và $22\\le25$ thoả mãn điều kiện).\n\nThử lại: với $x=22$ thì số điểm là $4 \\cdot 22-3=85>82$; với $x=21$ thì số điểm là $4 \\cdot 21-4=80$, không lớn hơn $82$.\n\nVậy bạn Mai cần trả lời đúng ít nhất $22$ câu.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — THCS Phan Đình Giót, quận Thanh Xuân, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001082",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^2-4+(x-2)(2x+1)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hiệu $x^2-4$ là hiệu hai bình phương nên chứa nhân tử $x-2$, giống nhân tử của hạng tử còn lại; đặt nhân tử chung để đưa về phương trình tích.\n\n**Bước 1.** Phân tích $x^2-4$ thành tích hai nhân tử bằng hằng đẳng thức hiệu hai bình phương để thấy nhân tử $x-2$.\n\n**Bước 2.** Đặt nhân tử chung $x-2$ ra ngoài, rồi thu gọn biểu thức trong ngoặc còn lại.\n\n**Bước 3.** Phương trình đã có dạng tích bằng $0$, nên cho từng nhân tử bằng $0$ và giải hai phương trình bậc nhất.\n\n**Chú ý:** không chia hai vế cho $x-2$ vì có thể bỏ sót nghiệm $x=2$.\n\n**Phần 2. Trình bày**\n\n$x^2-4+(x-2)(2x+1)=0$\n\n$(x-2)(x+2)+(x-2)(2x+1)=0$\n\n$(x-2)(x+2+2x+1)=0$\n\n$(x-2)(3x+3)=0$\n\nSuy ra $x-2=0$ hoặc $3x+3=0$.\n\n• $x-2=0$ suy ra $x=2$.\n\n• $3x+3=0$ suy ra $3x=-3$, suy ra $x=-1$.\n\nVậy phương trình đã cho có hai nghiệm là $x=2$ và $x=-1$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Hai Bà Trưng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001085",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $5x-1>3x+3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gom các hạng tử chứa $x$ về một vế, các số về vế kia (chuyển vế đổi dấu), rồi chia hai vế cho hệ số của $x$.\n\n**Bước 1.** Chuyển các hạng tử chứa $x$ sang vế trái và các số sang vế phải, nhớ đổi dấu khi chuyển vế.\n\n**Bước 2.** Thu gọn hai vế để được bất phương trình dạng $ax>b$.\n\n**Bước 3.** Chia hai vế cho hệ số $a$; hệ số này dương nên chiều bất đẳng thức giữ nguyên.\n\n**Phần 2. Trình bày**\n\n$5x-1>3x+3$\n\n$5x-3x>3+1$ (chuyển vế)\n\n$2x>4$\n\n$x>2$ (chia hai vế cho $2>0$)\n\nVậy nghiệm của bất phương trình là $x>2$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Hai Bà Trưng, Hà Nội"
+ },
+ {
+  "ma_cau": "T1090000001091",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình:\nSắp đến Tết Ất Tỵ 2025, bà Hoa dự định dùng 800 nghìn đồng để mua một số tấm thảm trải sàn đồng giá để trang trí nhà cửa. Nhưng do cửa hàng tăng giá thêm 20 nghìn đồng/tấm nên với số tiền trên, bà Hoa chỉ mua được một số tấm thảm bằng 0,8 lần so với số lượng dự kiến. Tính giá tiền mỗi tấm thảm mà bà Hoa đã mua.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền $800$ nghìn đồng không đổi, nên số tấm thảm bằng $800$ chia cho giá một tấm; hai số tấm (lúc dự định và lúc thực mua) liên hệ nhau bởi hệ số $0{,}8$.\n\n**Bước 1.** Chọn ẩn là đại lượng đề hỏi: giá mỗi tấm thảm đã mua; đặt điều kiện cho ẩn, chú ý giá lúc dự định ít hơn giá đã mua $20$ nghìn đồng và cũng phải là số dương.\n\n**Bước 2.** Biểu diễn giá dự định theo ẩn rồi biểu diễn hai số tấm thảm bằng cách lấy $800$ chia cho từng giá.\n\n**Bước 3.** Lập phương trình từ quan hệ \"số tấm đã mua bằng $0{,}8$ lần số tấm dự kiến\", rồi khử mẫu và giải phương trình.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện, kiểm tra lại số tấm có là số nguyên không, rồi kết luận có đơn vị.\n\n**Chú ý:** nhớ đưa về cùng đơn vị là nghìn đồng để hai vế cùng thang đo.\n\n**Phần 2. Trình bày**\n\nGọi giá tiền mỗi tấm thảm bà Hoa đã mua là $x$ (nghìn đồng), điều kiện $x>20$.\n\nGiá tiền mỗi tấm thảm theo dự định là $x-20$ (nghìn đồng).\n\nSố tấm thảm bà Hoa dự định mua là $\\dfrac{800}{x-20}$ (tấm).\n\nSố tấm thảm bà Hoa đã mua là $\\dfrac{800}{x}$ (tấm).\n\nTheo đề bài, số tấm đã mua bằng $0{,}8$ lần số tấm dự kiến nên ta có phương trình:\n\n$\\dfrac{800}{x}=0{,}8\\cdot\\dfrac{800}{x-20}$\n\nChia hai vế cho $800$, ta được $\\dfrac{1}{x}=\\dfrac{0{,}8}{x-20}$.\n\nNhân hai vế với $x(x-20)>0$, ta được $x-20=0{,}8x$.\n\nSuy ra $0{,}2x=20$, do đó $x=100$ (thoả mãn điều kiện).\n\nKiểm tra: giá dự định là $80$ nghìn đồng nên dự định mua $800:80=10$ tấm; thực mua $800:100=8$ tấm, và $8=0{,}8\\cdot10$ (đúng).\n\nVậy giá tiền mỗi tấm thảm mà bà Hoa đã mua là $100$ nghìn đồng.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000816",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $x(x-7)+x-7=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử $x(x-7)$ và $x-7$ có chung nhân tử $x-7$, nên đặt nhân tử chung sẽ đưa được vế trái về một tích.\n\n**Bước 1.** Nhận ra $x-7$ xuất hiện ở cả hai hạng tử (viết $x-7=1\\cdot(x-7)$) rồi đặt nhân tử chung để vế trái thành một tích.\n\n**Bước 2.** Vì tích bằng $0$ khi có ít nhất một thừa số bằng $0$ nên tách thành hai phương trình bậc nhất.\n\n**Bước 3.** Giải từng phương trình bậc nhất rồi kết luận bằng lời, nêu đủ hai nghiệm.\n\n**Phần 2. Trình bày**\n\n$x(x-7)+x-7=0$\n\n$(x-7)(x+1)=0$\n\nSuy ra $x-7=0$ hoặc $x+1=0$.\n\nVới $x-7=0$ thì $x=7$.\n\nVới $x+1=0$ thì $x=-1$.\n\nVậy phương trình đã cho có hai nghiệm là $x=7$ và $x=-1$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Ba Đình, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000817",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x-1}{x-2}+3=\\dfrac{x-8}{2-x}$.",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai mẫu $x-2$ và $2-x$ là hai biểu thức đối nhau, nên đổi dấu một mẫu để có mẫu chung $x-2$ rồi mới khử mẫu.\n\n**Bước 1.** Tìm điều kiện xác định: các mẫu phải khác $0$.\n\n**Bước 2.** Viết $\\dfrac{x-8}{2-x}=-\\dfrac{x-8}{x-2}$, chuyển mọi hạng tử sang một vế và quy đồng với mẫu chung $x-2$ rồi khử mẫu.\n\n**Bước 3.** Giải phương trình bậc nhất thu được, sau đó đối chiếu với điều kiện xác định để nhận hoặc loại nghiệm.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne2$.\n\n$\\dfrac{x-1}{x-2}+3=\\dfrac{x-8}{2-x}$\n\n$\\dfrac{x-1}{x-2}+\\dfrac{3(x-2)}{x-2}+\\dfrac{x-8}{x-2}=0$\n\nSuy ra $x-1+3(x-2)+x-8=0$.\n\nSuy ra $5x-15=0$.\n\nSuy ra $x=3$ (thoả mãn điều kiện xác định).\n\nVậy phương trình đã cho có nghiệm là $x=3$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Ba Đình, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000819",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $x^2-3x+1\\ge2(x-1)-x(3-x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai vế đều có $x^2$, khi bỏ ngoặc và thu gọn thì $x^2$ triệt tiêu và còn lại bất phương trình bậc nhất.\n\n**Bước 1.** Bỏ ngoặc ở vế phải, chú ý dấu trừ đứng trước $x(3-x)$ làm đổi dấu cả hai hạng tử.\n\n**Bước 2.** Chuyển các hạng tử chứa $x$ sang một vế, hằng số sang vế còn lại và thu gọn.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ (xét hệ số dương hay âm để biết có đổi chiều hay không) rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$x^2-3x+1\\ge2(x-1)-x(3-x)$\n\n$x^2-3x+1\\ge2x-2-3x+x^2$\n\n$x^2-3x+1\\ge x^2-x-2$\n\nChuyển vế, ta được $-3x+x\\ge-2-1$.\n\nSuy ra $-2x\\ge-3$.\n\nChia hai vế cho $-2<0$ nên đổi chiều, ta được $x\\le\\dfrac{3}{2}$.\n\nVậy nghiệm của bất phương trình là $x\\le\\dfrac{3}{2}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Ba Đình, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000823",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $2x(x-3)+x-3=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai hạng tử $2x(x-3)$ và $x-3$ có chung nhân tử $x-3$, nên đặt nhân tử chung sẽ đưa vế trái về một tích.\n\n**Bước 1.** Nhận ra $x-3$ xuất hiện ở cả hai hạng tử của vế trái (hạng tử thứ hai là $1\\cdot(x-3)$).\n\n**Bước 2.** Đặt nhân tử chung $x-3$ để vế trái thành tích của hai thừa số, vế phải bằng $0$.\n\n**Bước 3.** Một tích bằng $0$ khi có ít nhất một thừa số bằng $0$, nên giải từng phương trình bậc nhất rồi kết luận.\n\n**Chú ý:** không chia hai vế cho $x-3$ vì $x=3$ cũng là một nghiệm, chia sẽ làm mất nghiệm này.\n\n**Phần 2. Trình bày**\n\n$2x(x-3)+x-3=0$\n\n$(x-3)(2x+1)=0$\n\n$x-3=0$ hoặc $2x+1=0$\n\n• $x-3=0$ suy ra $x=3$\n\n• $2x+1=0$ suy ra $x=-\\dfrac{1}{2}$\n\nVậy phương trình đã cho có hai nghiệm là $x=3$ và $x=-\\dfrac{1}{2}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Hoài Đức, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000824",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{14}{3x-12}-\\dfrac{2+x}{x-4}=\\dfrac{-3}{2x-8}-\\dfrac{5}{6}$.",
+  "dap_an": "5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích các mẫu $3x-12$ và $2x-8$ thành nhân tử thì cả ba mẫu chứa ẩn đều có thừa số chung $x-4$, từ đó chọn được mẫu chung.\n\n**Bước 1.** Đặt điều kiện xác định: các mẫu chứa ẩn phải khác $0$.\n\n**Bước 2.** Phân tích $3x-12=3(x-4)$, $2x-8=2(x-4)$ rồi quy đồng hai vế với mẫu chung $6(x-4)$ và khử mẫu.\n\n**Bước 3.** Giải phương trình bậc nhất thu được rồi đối chiếu nghiệm với điều kiện xác định.\n\n**Chú ý:** quên đối chiếu điều kiện xác định sẽ nhận nhầm nghiệm ngoại lai; khi nhân khử mẫu phải nhân cả phân số $-\\dfrac{5}{6}$ ở vế phải.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne4$.\n\n$\\dfrac{14}{3(x-4)}-\\dfrac{2+x}{x-4}=\\dfrac{-3}{2(x-4)}-\\dfrac{5}{6}$\n\nQuy đồng và khử mẫu (nhân hai vế với $6(x-4)$), ta được:\n\n$28-6(2+x)=-9-5(x-4)$\n\n$28-12-6x=-9-5x+20$\n\n$16-6x=11-5x$\n\n$-6x+5x=11-16$\n\n$-x=-5$\n\n$x=5$ (thoả mãn điều kiện xác định).\n\nVậy phương trình đã cho có nghiệm là $x=5$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Hoài Đức, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000831",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{2x}{3}-\\dfrac{1}{2}\\le-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quy đồng và khử mẫu bằng số **dương** nên chiều của bất đẳng thức giữ nguyên.\n\n**Bước 1.** Tìm mẫu chung của hai phân số: mẫu chung nhỏ nhất của $3$ và $2$ là $6$.\n\n**Bước 2.** Nhân cả hai vế với $6$ (số dương nên không đổi chiều) để khử mẫu, rồi chuyển hạng tử tự do sang vế phải.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ (số dương) và kết luận nghiệm của bất phương trình.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2x}{3}-\\dfrac{1}{2}\\le-2$\n\nNhân hai vế với $6>0$, ta được $4x-3\\le-12$.\n\n$4x\\le-9$ (chuyển vế)\n\n$x\\le-\\dfrac{9}{4}$ (chia hai vế cho $4>0$)\n\nVậy nghiệm của bất phương trình là $x\\le-\\dfrac{9}{4}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Long Biên, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000832",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x}{2x+1}-\\dfrac{x+1}{1-2x}=\\dfrac{1}{4x^2-1}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai mẫu $2x+1$ và $1-2x$ liên hệ qua mẫu $4x^2-1=(2x-1)(2x+1)$; đưa về mẫu chung rồi nhớ đối chiếu điều kiện xác định.\n\n**Bước 1.** Phân tích $4x^2-1$ thành nhân tử và viết $1-2x=-(2x-1)$ để các mẫu cùng dạng $2x+1$ và $2x-1$, từ đó nêu điều kiện xác định.\n\n**Bước 2.** Đổi dấu phép trừ thành phép cộng, quy đồng hai vế về mẫu chung $(2x-1)(2x+1)$ rồi khử mẫu.\n\n**Bước 3.** Giải phương trình thu được bằng cách phân tích thành nhân tử (phương trình tích).\n\n**Bước 4.** Đối chiếu từng nghiệm với điều kiện xác định để loại nghiệm ngoại lai.\n\n**Chú ý:** một trong hai nghiệm của phương trình tích không thoả điều kiện xác định, không được giữ lại.\n\n**Phần 2. Trình bày**\n\nĐiều kiện xác định: $x\\ne-\\dfrac{1}{2}$ và $x\\ne\\dfrac{1}{2}$.\n\nVì $1-2x=-(2x-1)$ và $4x^2-1=(2x-1)(2x+1)$ nên phương trình trở thành:\n\n$\\dfrac{x}{2x+1}+\\dfrac{x+1}{2x-1}=\\dfrac{1}{(2x-1)(2x+1)}$\n\nQuy đồng và khử mẫu, ta được:\n\n$x(2x-1)+(x+1)(2x+1)=1$\n\n$2x^2-x+2x^2+3x+1=1$\n\n$4x^2+2x=0$\n\n$2x(2x+1)=0$\n\n$x=0$ hoặc $2x+1=0$.\n\nVới $2x+1=0$ thì $x=-\\dfrac{1}{2}$, không thoả mãn điều kiện xác định nên loại.\n\nVới $x=0$ thoả mãn điều kiện xác định.\n\nVậy phương trình đã cho có nghiệm là $x=0$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Long Biên, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000880",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^2(x-3)+4(3-x)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $3-x$ là số đối của $x-3$, nên đổi dấu để xuất hiện nhân tử chung $x-3$ và đưa phương trình về dạng tích.\n\n**Bước 1.** Viết $4(3-x)=-4(x-3)$ để hai hạng tử cùng chứa nhân tử $x-3$.\n\n**Bước 2.** Đặt nhân tử chung $x-3$ ra ngoài, rồi phân tích tiếp thừa số còn lại thành tích hai nhân tử bậc nhất bằng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 3.** Cho từng nhân tử bằng $0$ và giải các phương trình bậc nhất thu được.\n\n**Phần 2. Trình bày**\n\nTa có $x^2(x-3)+4(3-x)=0$.\n\n$x^2(x-3)-4(x-3)=0$\n\n$(x-3)(x^2-4)=0$\n\n$(x-3)(x-2)(x+2)=0$\n\nSuy ra $x-3=0$ hoặc $x-2=0$ hoặc $x+2=0$.\n\n• $x-3=0$ suy ra $x=3$.\n\n• $x-2=0$ suy ra $x=2$.\n\n• $x+2=0$ suy ra $x=-2$.\n\nVậy phương trình đã cho có ba nghiệm là $x=3$, $x=2$ và $x=-2$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Cầu Giấy, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000881",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $4x(3x-1)\\ge3(2x+5)^2-11$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai vế đều chứa $12x^2$, khi khai triển và chuyển vế thì $x^2$ triệt tiêu, còn lại bất phương trình bậc nhất một ẩn.\n\n**Bước 1.** Khai triển vế trái bằng phép nhân đơn thức với đa thức và vế phải bằng hằng đẳng thức bình phương của một tổng.\n\n**Bước 2.** Chuyển các hạng tử chứa $x$ về một vế, hằng số về vế còn lại, nhận ra các hạng tử $x^2$ triệt tiêu nhau.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ và chú ý chiều bất đẳng thức khi hệ số đó âm, rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$4x(3x-1)\\ge3(2x+5)^2-11$\n\n$12x^2-4x\\ge3(4x^2+20x+25)-11$\n\n$12x^2-4x\\ge12x^2+60x+75-11$\n\n$12x^2-4x\\ge12x^2+60x+64$\n\nChuyển vế ta được $-4x-60x\\ge64$, tức là $-64x\\ge64$.\n\nChia hai vế cho $-64<0$ nên đổi chiều bất đẳng thức, ta được $x\\le-1$.\n\nVậy nghiệm của bất phương trình là $x\\le-1$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Cầu Giấy, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000889",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(x-3)(2x+4)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái đã là tích của hai thừa số, vế phải bằng $0$, nên dùng tính chất: tích bằng $0$ khi có ít nhất một thừa số bằng $0$.\n\n**Bước 1.** Nhận ra phương trình đã ở dạng tích $A\\cdot B=0$ nên không cần khai triển.\n\n**Bước 2.** Cho từng thừa số bằng $0$ để được hai phương trình bậc nhất một ẩn.\n\n**Bước 3.** Giải từng phương trình rồi kết luận bằng lời, nêu đủ hai nghiệm.\n\n**Phần 2. Trình bày**\n\n$(x-3)(2x+4)=0$\n\nSuy ra $x-3=0$ hoặc $2x+4=0$.\n\nVới $x-3=0$ thì $x=3$.\n\nVới $2x+4=0$ thì $2x=-4$, do đó $x=-2$.\n\nVậy phương trình đã cho có hai nghiệm là $x=3$ và $x=-2$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Thanh Trì, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000890",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $-2x+6\\ge0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là bất phương trình bậc nhất, hệ số của $x$ là số âm nên khi chia hai vế phải đổi chiều bất đẳng thức.\n\n**Bước 1.** Chuyển hạng tử tự do sang vế phải để vế trái chỉ còn hạng tử chứa $x$.\n\n**Bước 2.** Chia hai vế cho hệ số của $x$, chú ý hệ số này âm hay dương để quyết định có đổi chiều hay không.\n\n**Bước 3.** Kết luận nghiệm của bất phương trình bằng lời.\n\n**Phần 2. Trình bày**\n\n$-2x+6\\ge0$\n\nChuyển vế, ta được $-2x\\ge-6$.\n\nChia hai vế cho $-2<0$ nên đổi chiều, ta được $x\\le3$.\n\nVậy nghiệm của bất phương trình là $x\\le3$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Thanh Trì, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000891",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-7}{2}+\\dfrac{3x-5}{8}>\\dfrac{x}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bất phương trình có ba mẫu $2$, $8$, $4$ đều dương, nên quy đồng về mẫu chung $8$ rồi khử mẫu mà không phải đổi chiều.\n\n**Bước 1.** Tìm mẫu chung nhỏ nhất của $2$, $8$, $4$ rồi quy đồng từng phân thức.\n\n**Bước 2.** Vì mẫu chung dương nên bỏ mẫu hai vế, được bất phương trình không còn phân thức; bỏ ngoặc và thu gọn.\n\n**Bước 3.** Chuyển các hạng tử chứa $x$ sang một vế, hằng số sang vế còn lại, chia hai vế cho hệ số dương của $x$ rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x-7}{2}+\\dfrac{3x-5}{8}>\\dfrac{x}{4}$\n\n$\\dfrac{4(x-7)}{8}+\\dfrac{3x-5}{8}>\\dfrac{2x}{8}$\n\nNhân hai vế với $8>0$, ta được $4(x-7)+3x-5>2x$.\n\nSuy ra $4x-28+3x-5>2x$.\n\nChuyển vế, ta được $4x+3x-2x>28+5$.\n\nSuy ra $5x>33$.\n\nChia hai vế cho $5>0$, ta được $x>\\dfrac{33}{5}$.\n\nVậy nghiệm của bất phương trình là $x>\\dfrac{33}{5}$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Thanh Trì, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000895",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $1+\\dfrac{2x-5}{x-2}-\\dfrac{3x-5}{x-1}=0$ (với $x\\ne1$; $x\\ne2$).",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là phương trình chứa ẩn ở mẫu, quy đồng khử mẫu rồi các số hạng bậc hai triệt tiêu, còn lại phương trình bậc nhất.\n\n**Bước 1.** Quy đồng ba số hạng về mẫu chung $(x-2)(x-1)$ vì hai mẫu $x-2$, $x-1$ không có nhân tử chung.\n\n**Bước 2.** Khử mẫu (mẫu khác $0$ theo điều kiện) rồi khai triển từng tích ở tử.\n\n**Bước 3.** Rút gọn các số hạng đồng dạng, các số hạng $x^2$ sẽ triệt tiêu và còn một phương trình bậc nhất.\n\n**Bước 4.** Giải phương trình bậc nhất rồi đối chiếu nghiệm với điều kiện $x\\ne1$, $x\\ne2$.\n\n**Phần 2. Trình bày**\n\nVới $x\\ne1$; $x\\ne2$, quy đồng và khử mẫu ta được:\n\n$(x-2)(x-1)+(x-1)(2x-5)-(x-2)(3x-5)=0$\n\n$x^2-3x+2+2x^2-7x+5-3x^2+11x-10=0$\n\n$x-3=0$\n\n$x=3$\n\nGiá trị $x=3$ thoả mãn điều kiện $x\\ne1$; $x\\ne2$.\n\nVậy phương trình có nghiệm $x=3$.",
+  "de_thi": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Gia Lâm, Hà Nội"
+ },
+ {
+  "ma_cau": "T109000000961",
+  "loai": "tra_loi_ngan",
+  "de": "Người ta dùng một loại xe tải để chở sữa tươi cho một nhà máy. Biết mỗi thùng sữa loại $180 \\text{ ml}$ nặng trung bình $10 \\text{ kg}$. Theo khuyến nghị, trọng tải của xe (tức là tổng khối lượng tối đa cho phép mà xe có thể chở) là $5$ tấn. Hỏi xe có thể chở được tối đa bao nhiêu thùng sữa như vậy, biết bác lái xe nặng $75 \\text{ kg}$?",
+  "dap_an": "492",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng khối lượng thùng sữa cộng với bác lái xe không được vượt quá trọng tải, đó là một bất phương trình bậc nhất một ẩn; số thùng phải là số nguyên.\n\n**Bước 1.** Đổi trọng tải sang cùng đơn vị với các khối lượng khác, tức là đổi tấn ra ki-lô-gam.\n\n**Bước 2.** Gọi số thùng sữa là ẩn và viết tổng khối lượng của xe gồm thùng sữa và bác lái xe.\n\n**Bước 3.** Lập bất phương trình \"tổng khối lượng không vượt quá trọng tải\" và giải bất phương trình bậc nhất một ẩn.\n\n**Bước 4.** Vì số thùng là số nguyên nên chọn số nguyên lớn nhất thoả mãn bất phương trình vừa giải.\n\n**Phần 2. Trình bày**\n\nĐổi $5$ tấn $=5000 \\text{ kg}$.\n\nGọi $x$ là số thùng sữa xe chở được ($x$ là số nguyên dương).\n\nKhối lượng $x$ thùng sữa là $10x$ ($\\text{kg}$).\n\nTổng khối lượng xe phải chở gồm thùng sữa và bác lái xe là $10x+75$ ($\\text{kg}$).\n\nĐể xe chở được thì tổng khối lượng không vượt quá trọng tải nên:\n\n$10x+75\\le5000$\n\n$10x\\le4925$\n\n$x\\le492{,}5$\n\nVì $x$ là số nguyên nên giá trị lớn nhất của $x$ là $492$.\n\nVậy xe chở được tối đa $492$ thùng sữa.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 1)"
+ },
+ {
+  "ma_cau": "T109000000965",
+  "loai": "tra_loi_ngan",
+  "de": "Đến nay, cô Trang tiết kiệm được 500 triệu đồng. Sau đó, mỗi tháng gia đình cô Trang tiết kiệm thêm 8 triệu đồng. Gia đình dự định mua một chiếc xe ô tô có giá 650 triệu đồng. Hỏi sau ít nhất bao nhiêu tháng cô Trang có thể mua được xe?",
+  "dap_an": "19",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền có sau một số tháng phải **lớn hơn hoặc bằng** giá xe, nên lập bất phương trình rồi lấy số nguyên nhỏ nhất thoả mãn.\n\n**Bước 1.** Gọi số tháng là ẩn và biểu diễn số tiền có được: 500 triệu ban đầu cộng 8 triệu mỗi tháng.\n\n**Bước 2.** Lập bất phương trình: số tiền đó không nhỏ hơn 650 triệu.\n\n**Bước 3.** Giải bất phương trình bậc nhất một ẩn, chú ý số tháng phải là số nguyên dương nên làm tròn lên.\n\n**Phần 2. Trình bày**\n\nGọi $n$ là số tháng cần tiết kiệm ($n$ là số nguyên dương).\n\nSau $n$ tháng, số tiền cô Trang có là $500+8n$ (triệu đồng).\n\nĐể mua được xe thì $500+8n\\ge 650$.\n\n$8n\\ge 150$\n\n$n\\ge 18{,}75$\n\nVì $n$ là số nguyên nên $n$ nhỏ nhất là 19.\n\nVậy sau ít nhất 19 tháng cô Trang có thể mua được xe.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 2)"
+ },
+ {
+  "ma_cau": "T109000000968",
+  "loai": "tra_loi_ngan",
+  "de": "Một tàu tuần tra chạy ngược dòng $60 \\text{ km}$, sau đó chạy xuôi dòng $48 \\text{ km}$ trên cùng một dòng sông có vận tốc dòng nước là $2 \\text{ km/h}$. Tính vận tốc của tàu tuần tra khi nước yên lặng, biết thời gian xuôi dòng ít hơn thời gian ngược dòng $1$ giờ.",
+  "dap_an": "22",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vận tốc xuôi dòng bằng vận tốc tàu cộng vận tốc dòng nước, vận tốc ngược dòng bằng hiệu của chúng; thời gian bằng quãng đường chia vận tốc, rồi lập phương trình từ chênh lệch thời gian.\n\n**Bước 1.** Chọn ẩn là vận tốc của tàu khi nước yên lặng và đặt điều kiện để vận tốc ngược dòng còn dương.\n\n**Bước 2.** Biểu diễn vận tốc xuôi dòng, ngược dòng rồi thời gian đi mỗi đoạn bằng quãng đường chia vận tốc.\n\n**Bước 3.** Lập phương trình \"thời gian ngược dòng trừ thời gian xuôi dòng bằng $1$ giờ\", quy đồng và đưa về phương trình bậc hai dạng đầy đủ.\n\n**Bước 4.** Phân tích vế trái thành nhân tử, tìm các giá trị của ẩn rồi đối chiếu điều kiện để chọn nghiệm.\n\n**Phần 2. Trình bày**\n\nGọi vận tốc của tàu khi nước yên lặng là $x$ ($\\text{km/h}$, $x>2$).\n\nVận tốc ngược dòng là $x-2$ ($\\text{km/h}$), vận tốc xuôi dòng là $x+2$ ($\\text{km/h}$).\n\nThời gian ngược dòng là $\\dfrac{60}{x-2}$ (giờ), thời gian xuôi dòng là $\\dfrac{48}{x+2}$ (giờ).\n\nVì thời gian xuôi dòng ít hơn thời gian ngược dòng $1$ giờ nên:\n\n$\\dfrac{60}{x-2}-\\dfrac{48}{x+2}=1$\n\n$60(x+2)-48(x-2)=(x-2)(x+2)$\n\n$12x+216=x^2-4$\n\n$x^2-12x-220=0$\n\n$(x-22)(x+10)=0$\n\nSuy ra $x=22$ hoặc $x=-10$.\n\nĐối chiếu điều kiện $x>2$ nên chỉ nhận $x=22$.\n\nVậy vận tốc của tàu tuần tra khi nước yên lặng là $22 \\text{ km/h}$.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 3)"
+ },
+ {
+  "ma_cau": "T109000000969",
+  "loai": "tra_loi_ngan",
+  "de": "Một hãng taxi có giá mở cửa là $15$ nghìn đồng và giá $12$ nghìn đồng cho mỗi ki-lô-mét tiếp theo. Với $300$ nghìn đồng thì hành khách có thể di chuyển được tối đa là bao nhiêu ki-lô-mét (làm tròn đến hàng đơn vị)?",
+  "dap_an": "24",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng tiền phải trả gồm giá mở cửa (cho km đầu) và tiền các km tiếp theo, không được vượt quá $300$ nghìn đồng; đó là một bất phương trình bậc nhất một ẩn.\n\n**Bước 1.** Gọi ẩn là quãng đường đi được và nhận ra km đầu đã nằm trong giá mở cửa, chỉ $(x-1)$ km còn lại tính giá $12$ nghìn đồng.\n\n**Bước 2.** Lập bất phương trình \"tổng tiền không vượt quá $300$ nghìn\" và giải bất phương trình bậc nhất đó.\n\n**Bước 3.** Đọc yêu cầu làm tròn: số tiền không được vượt nên phải lấy phần nguyên (làm tròn xuống) của nghiệm.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số ki-lô-mét hành khách đi được ($x\\ge1$).\n\nSố tiền phải trả (nghìn đồng) là $15+12(x-1)$.\n\nVới $300$ nghìn đồng ta có:\n\n$15+12(x-1)\\le300$\n\n$12x+3\\le300$\n\n$12x\\le297$\n\n$x\\le24{,}75$\n\nVì số tiền không được vượt quá $300$ nghìn đồng nên làm tròn đến hàng đơn vị là $24$.\n\nVậy hành khách đi được tối đa $24$ km.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 3)"
+ },
+ {
+  "ma_cau": "T109000000972",
+  "loai": "tra_loi_ngan",
+  "de": "Một phân xưởng theo kế hoạch cần phải sản xuất 1100 sản phẩm trong một số ngày quy định. Do mỗi ngày phân xưởng đó sản xuất vượt mức 5 sản phẩm nên phân xưởng đã hoàn thành kế hoạch sớm hơn thời gian quy định 2 ngày. Hỏi theo kế hoạch, mỗi ngày phân xưởng phải sản xuất bao nhiêu sản phẩm?",
+  "dap_an": "50",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian = số sản phẩm : năng suất mỗi ngày; lập phương trình từ việc thời gian thực tế ít hơn thời gian kế hoạch 2 ngày.\n\n**Bước 1.** Chọn ẩn là số sản phẩm mỗi ngày theo kế hoạch, đặt điều kiện cho ẩn rồi biểu thị năng suất thực tế qua ẩn đó.\n\n**Bước 2.** Biểu thị thời gian theo kế hoạch và thời gian thực tế bằng cách lấy 1100 chia cho năng suất tương ứng.\n\n**Bước 3.** Lập phương trình từ điều kiện \"sớm hơn 2 ngày\", quy đồng khử mẫu rồi đưa về dạng $x^2+5x-2750=0$.\n\n**Bước 4.** Giải phương trình bằng cách phân tích vế trái thành tích, loại nghiệm không thoả điều kiện rồi kết luận.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm phân xưởng phải sản xuất mỗi ngày theo kế hoạch là $x$ (sản phẩm, $x \\in \\mathbb{N}^*$).\n\nThực tế mỗi ngày phân xưởng sản xuất được $x+5$ sản phẩm.\n\nThời gian hoàn thành theo kế hoạch là $\\dfrac{1100}{x}$ (ngày).\n\nThời gian hoàn thành thực tế là $\\dfrac{1100}{x+5}$ (ngày).\n\nVì hoàn thành sớm hơn 2 ngày nên ta có phương trình:\n\n$\\dfrac{1100}{x}-\\dfrac{1100}{x+5}=2$\n\n$1100(x+5)-1100x=2x(x+5)$\n\n$5500=2x^2+10x$\n\n$x^2+5x-2750=0$\n\n$x^2-50x+55x-2750=0$\n\n$x(x-50)+55(x-50)=0$\n\n$(x-50)(x+55)=0$\n\nSuy ra $x=50$ (thoả điều kiện) hoặc $x=-55$ (không thoả điều kiện, loại).\n\nVậy theo kế hoạch, mỗi ngày phân xưởng phải sản xuất $50$ sản phẩm.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 4)"
+ },
+ {
+  "ma_cau": "T109000000973",
+  "loai": "tra_loi_ngan",
+  "de": "Người ta dùng một loại xe tải để chở bia cho một nhà máy. Mỗi thùng bia 24 lon nặng trung bình 8 kg. Theo khuyến nghị, trọng tải của xe (tức là tổng khối lượng tối đa cho phép mà xe có thể chở) là 3,5 tấn. Xe có thể chở được tối đa bao nhiêu thùng bia, biết bác lái xe nặng 65 kg?",
+  "dap_an": "429",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng khối lượng người lái và các thùng bia không được vượt quá trọng tải, nên ta lập bất phương trình bậc nhất một ẩn.\n\n**Bước 1.** Đổi trọng tải 3,5 tấn sang kilôgam để cùng đơn vị với khối lượng thùng bia và bác lái xe.\n\n**Bước 2.** Gọi số thùng bia là ẩn, viết tổng khối lượng của bác lái xe và các thùng bia theo ẩn đó.\n\n**Bước 3.** Lập bất phương trình \"tổng khối lượng không vượt quá trọng tải\" rồi giải ra giới hạn của ẩn.\n\n**Bước 4.** Vì số thùng bia là số nguyên không âm nên chọn số nguyên lớn nhất thoả bất phương trình.\n\n**Phần 2. Trình bày**\n\nĐổi $3{,}5$ tấn $=3500$ kg.\n\nGọi số thùng bia xe chở được là $x$ (thùng, $x \\in \\mathbb{N}$).\n\nTổng khối lượng bác lái xe và $x$ thùng bia là $65+8x$ (kg).\n\nĐể xe chở được thì $65+8x \\le 3500$\n\n$8x \\le 3435$\n\n$x \\le 429{,}375$.\n\nVì $x$ là số tự nhiên nên $x$ lớn nhất bằng $429$.\n\nVậy xe chở được tối đa $429$ thùng bia.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 4)"
+ },
+ {
+  "ma_cau": "T109000000977",
+  "loai": "tu_luan",
+  "de": "Một ngân hàng đưa ra lãi suất kỳ hạn $1$ năm là $6\\%$. Nếu khách hàng muốn có số tiền lãi hàng tháng ít nhất là $6$ triệu đồng, số tiền gửi tiết kiệm ít nhất là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lãi mỗi tháng ít nhất $6$ triệu nghĩa là lãi một năm ít nhất $12$ lần số đó, và lãi một năm là $6\\%$ số tiền gửi, nên được một bất phương trình bậc nhất một ẩn.\n\n**Bước 1.** Gọi số tiền gửi tiết kiệm là $x$ (triệu đồng) và biểu diễn tiền lãi một năm theo $x$.\n\n**Bước 2.** Đổi yêu cầu \"lãi hàng tháng ít nhất $6$ triệu\" thành yêu cầu về lãi cả năm.\n\n**Bước 3.** Lập bất phương trình, giải ra $x$ và kết luận số tiền gửi ít nhất.\n\n**Phần 2. Trình bày**\n\nGọi số tiền gửi tiết kiệm là $x$ (triệu đồng), $x>0$.\n\nTiền lãi một năm là $6\\%\\cdot x=0{,}06x$ (triệu đồng).\n\nLãi hàng tháng ít nhất $6$ triệu đồng nên lãi một năm ít nhất $12\\cdot6=72$ (triệu đồng).\n\nTa có bất phương trình $0{,}06x\\ge72$.\n\nSuy ra $x\\ge72:0{,}06=1200$.\n\nVậy số tiền gửi tiết kiệm ít nhất là $1200$ triệu đồng, tức $1{,}2$ tỉ đồng.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 5)"
+ },
+ {
+  "ma_cau": "T109000000981",
+  "loai": "tu_luan",
+  "de": "Chị My gửi tiền tiết kiệm kì hạn 12 tháng ở một ngân hàng với lãi suất 6,5% một năm. Chị My dự định tổng số tiền nhận được sau khi gửi 12 tháng ít nhất là 319 500 000 đồng. Hỏi Chị My phải gửi số tiền tiết kiệm ít nhất là bao nhiêu để đạt được dự định đó?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau 12 tháng tổng tiền nhận được bằng số tiền gửi cộng thêm 6,5% số tiền gửi, từ đó lập bất phương trình bậc nhất một ẩn.\n\n**Bước 1.** Gọi số tiền chị My gửi là ẩn, đặt điều kiện cho ẩn và biểu thị tiền lãi sau một năm theo ẩn đó.\n\n**Bước 2.** Viết tổng số tiền nhận được sau 12 tháng bằng gốc cộng lãi, rồi gom thành một biểu thức bậc nhất của ẩn.\n\n**Bước 3.** Lập bất phương trình \"tổng tiền nhận được không ít hơn 319 500 000 đồng\" và giải bằng cách chia hai vế cho số dương.\n\n**Bước 4.** Từ nghiệm của bất phương trình chọn giá trị nhỏ nhất của số tiền gửi rồi kết luận có đơn vị.\n\n**Phần 2. Trình bày**\n\nGọi số tiền chị My gửi là $x$ (đồng, $x>0$).\n\nTiền lãi sau 12 tháng là $x \\cdot 6{,}5\\%=0{,}065x$ (đồng).\n\nTổng số tiền nhận được sau 12 tháng là $x+0{,}065x=1{,}065x$ (đồng).\n\nĐể nhận được ít nhất $319\\,500\\,000$ đồng thì\n\n$1{,}065x \\ge 319\\,500\\,000$\n\n$x \\ge 319\\,500\\,000 : 1{,}065$\n\n$x \\ge 300\\,000\\,000$.\n\nVậy chị My phải gửi ít nhất $300\\,000\\,000$ đồng.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 6)"
+ },
+ {
+  "ma_cau": "T109000000985",
+  "loai": "tra_loi_ngan",
+  "de": "Trong một cuộc thi toán học, mỗi thí sinh phải làm 20 bài toán. Mỗi bài làm đúng được cộng 4 điểm, làm sai bị trừ 2 điểm (bỏ trống tính là sai). Thí sinh được tặng trước 10 điểm và cần đạt ít nhất 50 điểm để qua vòng tiếp theo. Hỏi thí sinh cần làm đúng ít nhất bao nhiêu bài toán để qua vòng?",
+  "dap_an": "14",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"ít nhất 50 điểm\" là một bất phương trình bậc nhất; số bài làm sai bằng $20$ trừ số bài làm đúng.\n\n**Bước 1.** Gọi ẩn là số bài làm đúng, tìm số bài làm sai (kể cả bỏ trống) theo ẩn đó.\n\n**Bước 2.** Viết tổng điểm: điểm tặng trước, cộng điểm các bài đúng, trừ điểm các bài sai.\n\n**Bước 3.** Lập bất phương trình \"tổng điểm không nhỏ hơn 50\" rồi giải.\n\n**Bước 4.** Vì số bài làm đúng là số nguyên nên lấy giá trị nguyên nhỏ nhất thoả bất phương trình.\n\n**Chú ý:** nghiệm của bất phương trình là một số thập phân, phải làm tròn **lên** vì số bài là số nguyên và yêu cầu \"ít nhất\".\n\n**Phần 2. Trình bày**\n\nGọi $n$ là số bài làm đúng ($n$ là số tự nhiên, $n\\le20$).\n\nSố bài làm sai hoặc bỏ trống là $20-n$.\n\nTổng điểm của thí sinh là $10+4n-2(20-n)$.\n\nĐể qua vòng tiếp theo cần $10+4n-2(20-n)\\ge50$.\n\n$10+4n-40+2n\\ge50$\n\n$6n\\ge80$\n\n$n\\ge\\dfrac{40}{3}$\n\nVì $\\dfrac{40}{3}=13{,}33\\ldots$ và $n$ là số nguyên nên $n\\ge14$ (thoả $n\\le20$).\n\nVậy thí sinh cần làm đúng ít nhất 14 bài toán.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 7)"
+ },
+ {
+  "ma_cau": "T109000000989",
+  "loai": "tra_loi_ngan",
+  "de": "Một người chạy bộ quãng đường dài $20$ km. Ban đầu, người đó chạy với tốc độ $10$ km/h, sau đó giảm xuống còn $6$ km/h. Hỏi người đó cần chạy ít nhất bao nhiêu ki-lô-mét với tốc độ $10$ km/h để hoàn thành quãng đường trong $3$ giờ?",
+  "dap_an": "5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng thời gian chạy ở hai tốc độ không được vượt quá $3$ giờ, đó là một bất phương trình bậc nhất.\n\n**Bước 1.** Gọi quãng đường chạy với tốc độ $10$ km/h là ẩn, nêu điều kiện, rồi viết quãng đường còn lại chạy với tốc độ $6$ km/h.\n\n**Bước 2.** Dùng công thức thời gian bằng quãng đường chia vận tốc để viết tổng thời gian hai đoạn, rồi lập bất phương trình với mức $3$ giờ.\n\n**Bước 3.** Quy đồng khử mẫu, giải bất phương trình, chú ý đổi chiều khi chia cho số âm, rồi đối chiếu điều kiện của ẩn.\n\n**Phần 2. Trình bày**\n\nGọi $x$ (km) là quãng đường người đó chạy với tốc độ $10$ km/h ($0\\le x\\le20$).\n\nQuãng đường chạy với tốc độ $6$ km/h là $20-x$ (km).\n\nThời gian chạy với tốc độ $10$ km/h là $\\dfrac{x}{10}$ (giờ), thời gian chạy với tốc độ $6$ km/h là $\\dfrac{20-x}{6}$ (giờ).\n\nĐể hoàn thành quãng đường trong $3$ giờ thì $\\dfrac{x}{10}+\\dfrac{20-x}{6}\\le3$.\n\nNhân hai vế với $30$, ta được $3x+5(20-x)\\le90$.\n\nSuy ra $3x+100-5x\\le90$.\n\nSuy ra $-2x\\le-10$.\n\nChia hai vế cho $-2<0$ nên đổi chiều: $x\\ge5$ (thoả mãn $0\\le x\\le20$).\n\nVậy người đó cần chạy ít nhất $5$ km với tốc độ $10$ km/h.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 8)"
+ },
+ {
+  "ma_cau": "T109000000993",
+  "loai": "tra_loi_ngan",
+  "de": "Một chiếc cầu có tải trọng $30$ tấn. Một xe tải nặng $5{,}5$ tấn. Hỏi nếu xe tải đi qua chiếc cầu đó thì chở được tối đa bao nhiêu tấn hàng?",
+  "dap_an": "24,5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** để xe qua cầu an toàn thì tổng khối lượng của xe và hàng không được vượt quá tải trọng của cầu, tức là một bất phương trình bậc nhất.\n\n**Bước 1.** Gọi khối lượng hàng là ẩn $x$ (tấn), nêu điều kiện của $x$ phù hợp với thực tế.\n\n**Bước 2.** Lập bất phương trình: khối lượng xe cộng khối lượng hàng không quá tải trọng của cầu.\n\n**Bước 3.** Giải bất phương trình bậc nhất một ẩn rồi chọn giá trị lớn nhất của $x$ và kết luận bằng lời.\n\n**Phần 2. Trình bày**\n\nGọi $x$ (tấn) là khối lượng hàng xe chở ($x>0$).\n\nTổng khối lượng của xe và hàng là $5{,}5+x$ (tấn).\n\nĐể xe đi qua được cầu thì $5{,}5+x\\le 30$.\n\n$x\\le 30-5{,}5$\n\n$x\\le 24{,}5$\n\nVậy xe tải chở được tối đa $24{,}5$ tấn hàng.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 9)"
+ },
+ {
+  "ma_cau": "T109000000997",
+  "loai": "tra_loi_ngan",
+  "de": "Một nhà máy sản xuất giấy có 1500 tấn giấy tồn trong kho. Mỗi ngày nhà máy sản xuất thêm 300 tấn giấy. Tổng số giấy cần để xuất kho là 35000 tấn. Hỏi nhà máy cần sản xuất trong ít nhất bao nhiêu ngày để đủ số giấy?",
+  "dap_an": "112",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng số giấy (tồn kho cộng sản xuất thêm) phải đạt ít nhất 35000 tấn, nên ta lập bất phương trình bậc nhất một ẩn.\n\n**Bước 1.** Gọi số ngày sản xuất là ẩn, biểu thị tổng số giấy có được sau số ngày đó theo ẩn.\n\n**Bước 2.** Lập bất phương trình \"tổng số giấy không ít hơn 35000 tấn\" rồi giải ra giới hạn của ẩn.\n\n**Bước 3.** Vì số ngày là số nguyên dương nên chọn số nguyên nhỏ nhất thoả bất phương trình.\n\n**Phần 2. Trình bày**\n\nGọi số ngày nhà máy cần sản xuất là $x$ (ngày, $x \\in \\mathbb{N}^*$).\n\nSau $x$ ngày, tổng số giấy nhà máy có là $1500+300x$ (tấn).\n\nĐể đủ số giấy xuất kho thì $1500+300x \\ge 35000$\n\n$300x \\ge 33500$\n\n$x \\ge \\dfrac{335}{3}=111{,}666\\ldots$\n\nVì $x$ là số tự nhiên nên $x$ nhỏ nhất bằng $112$.\n\nVậy nhà máy cần sản xuất trong ít nhất $112$ ngày.",
+  "de_thi": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 10)"
+ },
+ {
+  "ma_cau": "T109000000523",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{8-3x}{2}-x<5$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế với số dương thì giữ nguyên chiều bất đẳng thức, còn chia hai vế cho số âm thì phải đổi chiều.\n\n**Bước 1.** Khử mẫu bằng cách nhân hai vế với $2$ (số dương nên không đổi chiều).\n\n**Bước 2.** Thu gọn vế trái rồi chuyển hạng tử tự do sang vế phải để được dạng $ax<b$.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$; hệ số này âm nên phải đổi chiều bất đẳng thức.\n\n**Bước 4.** Kết luận nghiệm của bất phương trình bằng lời.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{8-3x}{2}-x<5$\n\nNhân hai vế với $2$ ta được:\n\n$8-3x-2x<10$\n\n$8-5x<10$\n\n$-5x<10-8$\n\n$-5x<2$\n\nChia hai vế cho $-5<0$ nên đổi chiều bất đẳng thức:\n\n$x>-\\dfrac{2}{5}$\n\nVậy nghiệm của bất phương trình là $x>-\\dfrac{2}{5}$."
+ },
+ {
+  "ma_cau": "T109000000528",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình: $3x-5-2x>25+4x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn hai vế rồi chuyển các hạng tử chứa $x$ về một vế; khi chia cho số âm thì đổi chiều bất đẳng thức.\n\n**Bước 1.** Thu gọn vế trái bằng cách cộng các hạng tử đồng dạng chứa $x$.\n\n**Bước 2.** Chuyển các hạng tử chứa $x$ sang một vế và các số sang vế còn lại, nhớ đổi dấu khi chuyển vế.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$; hệ số này là số âm nên phải đổi chiều bất đẳng thức, rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$3x-5-2x>25+4x$\n\n$x-5>25+4x$\n\n$x-4x>25+5$\n\n$-3x>30$\n\n$x<-10$ (chia hai vế cho $-3<0$ nên đổi chiều)\n\nVậy nghiệm của bất phương trình là $x<-10$."
+ },
+ {
+  "ma_cau": "T109000000060",
+  "loai": "tu_luan",
+  "de": "Bạn Hoa dự định dùng hết số tiền $600$ nghìn đồng để mua một số chiếc áo đồng giá tặng các bạn có hoàn cảnh khó khăn. Khi đến cửa hàng, loại áo mà bạn Hoa dự định mua được giảm giá $30$ nghìn đồng/chiếc. Do vậy bạn Hoa đã mua số lượng áo gấp $1{,}25$ lần so với số lượng dự định. Tính giá tiền mỗi chiếc áo mà bạn Hoa đã mua.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số áo mua được bằng tổng tiền chia giá một chiếc; giá thực mua thấp hơn giá dự định $30$ nghìn đồng và số áo thực mua bằng $1{,}25$ lần số áo dự định.\n\n**Bước 1.** Gọi ẩn là giá tiền mỗi chiếc áo thực mua (đúng đại lượng đề hỏi) rồi suy ra giá dự định theo ẩn.\n\n**Bước 2.** Biểu diễn số áo dự định mua và số áo thực mua theo ẩn, cùng chia số tiền $600$ nghìn đồng.\n\n**Bước 3.** Viết quan hệ số áo thực mua gấp $1{,}25$ lần số áo dự định để lập phương trình chứa ẩn ở mẫu, rút gọn rồi nhân chéo.\n\n**Bước 4.** Giải phương trình bậc nhất vừa có, kiểm tra điều kiện và số áo là số nguyên rồi trả lời.\n\n**Phần 2. Trình bày**\n\nGọi giá tiền mỗi chiếc áo bạn Hoa đã mua là $x$ (nghìn đồng), điều kiện $x>0$. Khi đó giá dự định là $x+30$ (nghìn đồng).\n\nSố áo dự định mua là $\\dfrac{600}{x+30}$ (chiếc).\n\nSố áo thực mua là $\\dfrac{600}{x}$ (chiếc).\n\nTheo đề bài ta có phương trình $\\dfrac{600}{x}=1{,}25\\cdot\\dfrac{600}{x+30}$.\n\nChia hai vế cho $600$ ta được $\\dfrac{1}{x}=\\dfrac{1{,}25}{x+30}$.\n\nSuy ra $x+30=1{,}25x$.\n\nSuy ra $30=1{,}25x-x$.\n\nSuy ra $30=0{,}25x$.\n\nSuy ra $x=30:0{,}25=120$ (thoả mãn điều kiện).\n\nKiểm tra: số áo dự định là $600:150=4$ chiếc, số áo thực mua là $600:120=5$ chiếc và $5=1{,}25\\cdot4$.\n\nVậy giá tiền mỗi chiếc áo bạn Hoa đã mua là $120$ nghìn đồng, tức 120 000 đồng."
+ },
+ {
+  "ma_cau": "T109000000508",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(x+1)(2x-3)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái đã là một **tích** của hai thừa số còn vế phải bằng $0$, nên tích bằng $0$ khi có ít nhất một thừa số bằng $0$.\n\n**Bước 1.** Nhận ra phương trình đã ở dạng phương trình tích $A \\cdot B=0$ với $A=x+1$ và $B=2x-3$, không cần khai triển.\n\n**Bước 2.** Tách thành hai phương trình bậc nhất $A=0$ và $B=0$, vì tích hai số bằng $0$ thì một trong hai số bằng $0$.\n\n**Bước 3.** Giải từng phương trình bậc nhất rồi kết luận bằng lời, nêu đủ hai nghiệm.\n\n**Phần 2. Trình bày**\n\n$(x+1)(2x-3)=0$\n\nSuy ra $x+1=0$ hoặc $2x-3=0$.\n\nVới $x+1=0$ thì $x=-1$.\n\nVới $2x-3=0$ thì $2x=3$, suy ra $x=\\dfrac{3}{2}$.\n\nVậy phương trình đã cho có hai nghiệm là $x=-1$ và $x=\\dfrac{3}{2}$."
+ },
+ {
+  "ma_cau": "T109000000645",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x(x-4)-3x+12=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái có thể đưa về một tích nhờ nhân tử chung giữa hai nhóm hạng tử, khi đó phương trình trở thành phương trình tích.\n\n**Bước 1.** Nhìn vế trái thành hai nhóm: $x(x-4)$ và $-3x+12$, rồi để ý nhóm thứ hai có thể viết lại với thừa số giống thừa số của nhóm thứ nhất.\n\n**Bước 2.** Đặt nhân tử chung ra ngoài để vế trái thành tích của hai biểu thức bậc nhất, vế phải vẫn bằng $0$.\n\n**Bước 3.** Dùng tính chất: một tích bằng $0$ khi ít nhất một thừa số bằng $0$, rồi giải từng phương trình bậc nhất nhận được.\n\n**Bước 4.** Gom các giá trị tìm được và kết luận bằng lời, nêu đủ mọi nghiệm.\n\n**Phần 2. Trình bày**\n\n$x(x-4)-3x+12=0$\n\n$x(x-4)-3(x-4)=0$\n\n$(x-4)(x-3)=0$\n\nSuy ra $x-4=0$ hoặc $x-3=0$.\n\n• $x-4=0$ suy ra $x=4$\n\n• $x-3=0$ suy ra $x=3$\n\nVậy phương trình đã cho có hai nghiệm là $x=3$ và $x=4$."
+ },
+ {
+  "ma_cau": "T109000000303",
+  "loai": "tra_loi_ngan",
+  "de": "Một nhóm học sinh lập kế hoạch làm một số sản phẩm thủ công để bán nhằm gây quỹ ủng hộ đồng bào bị thiệt hại do hai cơn bão Bualoi và Matmo gây ra. Theo kế hoạch đó, mỗi ngày nhóm phải làm $15$ sản phẩm. Trên thực tế, mỗi ngày nhóm đã làm được $20$ sản phẩm nên không những nhóm đã hoàn thành kế hoạch trước thời hạn $1$ ngày và còn làm được thêm $5$ sản phẩm nữa. Hỏi theo kế hoạch nhóm học sinh đó phải làm bao nhiêu sản phẩm?",
+  "dap_an": "75",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai cách làm (kế hoạch và thực tế) cùng nói về một tổng số sản phẩm, chỉ khác nhau $5$ sản phẩm, nên lập phương trình bằng cách so sánh số sản phẩm thực tế làm được với số sản phẩm theo kế hoạch.\n\n**Bước 1.** Chọn ẩn là số sản phẩm theo kế hoạch, đặt điều kiện cho ẩn rồi tính số ngày làm theo kế hoạch (số sản phẩm chia cho số sản phẩm mỗi ngày).\n\n**Bước 2.** Từ đó tính số ngày làm thực tế (ít hơn kế hoạch $1$ ngày) và số sản phẩm thực tế đã làm (số ngày nhân với $20$).\n\n**Bước 3.** Số sản phẩm thực tế nhiều hơn số sản phẩm theo kế hoạch $5$ sản phẩm; từ đó lập và giải phương trình bậc nhất một ẩn.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện của ẩn rồi trả lời đúng câu hỏi của đề.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số sản phẩm nhóm phải làm theo kế hoạch ($x>0$).\n\nThời gian làm theo kế hoạch là $\\dfrac{x}{15}$ (ngày).\n\nThời gian làm thực tế là $\\dfrac{x}{15}-1$ (ngày).\n\nSố sản phẩm thực tế làm được là $20\\left(\\dfrac{x}{15}-1\\right)$ (sản phẩm).\n\nVì thực tế nhóm làm được nhiều hơn kế hoạch $5$ sản phẩm nên ta có phương trình:\n\n$20\\left(\\dfrac{x}{15}-1\\right)=x+5$\n\n$\\dfrac{4x}{3}-20=x+5$\n\n$\\dfrac{4x}{3}-x=25$\n\n$\\dfrac{x}{3}=25$\n\n$x=75$ (thoả mãn điều kiện).\n\nVậy theo kế hoạch nhóm học sinh đó phải làm $75$ sản phẩm."
+ },
+ {
+  "ma_cau": "T109000000653",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $(4y+14)^2=(7y+21)^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai vế là hai bình phương nên chuyển vế rồi dùng hằng đẳng thức hiệu hai bình phương để đưa về phương trình tích.\n\n**Bước 1.** Chuyển vế phải sang vế trái để vế phải bằng $0$, nhận ra vế trái có dạng hiệu của hai bình phương.\n\n**Bước 2.** Áp dụng hằng đẳng thức hiệu hai bình phương, rồi rút gọn từng thừa số bằng cách bỏ ngoặc và gộp hạng tử đồng dạng.\n\n**Bước 3.** Cho từng thừa số bằng $0$, giải hai phương trình bậc nhất nhận được rồi kết luận.\n\n**Chú ý:** không khai căn hai vế một cách vội vàng mà quên xét cả hai trường hợp dấu.\n\n**Phần 2. Trình bày**\n\n$(4y+14)^2=(7y+21)^2$\n\n$(4y+14)^2-(7y+21)^2=0$\n\n$(4y+14-7y-21)(4y+14+7y+21)=0$\n\n$(-3y-7)(11y+35)=0$\n\nSuy ra $-3y-7=0$ hoặc $11y+35=0$.\n\n• $-3y-7=0$ suy ra $-3y=7$, do đó $y=-\\dfrac{7}{3}$.\n\n• $11y+35=0$ suy ra $11y=-35$, do đó $y=-\\dfrac{35}{11}$.\n\nVậy phương trình đã cho có hai nghiệm là $y=-\\dfrac{7}{3}$ và $y=-\\dfrac{35}{11}$."
+ },
+ {
+  "ma_cau": "T109000000460",
+  "loai": "tra_loi_ngan",
+  "de": "Một tổ dự định mỗi ngày may $50$ cái áo. Khi thực hiện, do cải tiến kĩ thuật, mỗi ngày tổ may được $55$ chiếc áo. Vì vậy tổ đã may xong trước thời hạn $2$ ngày và còn dư ra $15$ chiếc áo. Tính số áo mà tổ phải may theo dự định.",
+  "dap_an": "1250",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng số áo chia cho số áo may mỗi ngày; thời gian dự định hơn thời gian thực tế đúng $2$ ngày nên lập được phương trình bậc nhất (mẫu là các số $50$, $55$).\n\n**Bước 1.** Gọi số áo phải may theo dự định là ẩn $x$ và nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn thời gian dự định theo $x$; số áo thực tế may được nhiều hơn dự định $15$ chiếc nên biểu diễn tiếp thời gian thực tế.\n\n**Bước 3.** Lập phương trình từ dữ kiện thời gian dự định hơn thời gian thực tế $2$ ngày.\n\n**Bước 4.** Quy đồng, khử mẫu, giải phương trình bậc nhất, đối chiếu điều kiện rồi trả lời đúng đại lượng đề hỏi.\n\n**Thử lại:** tính số ngày dự định và số ngày thực tế theo giá trị tìm được rồi so hiệu hai số ngày với dữ kiện của đề.\n\n**Phần 2. Trình bày**\n\nGọi số áo tổ phải may theo dự định là $x$ (chiếc), $x$ nguyên dương.\n\nThời gian may theo dự định là $\\dfrac{x}{50}$ (ngày).\n\nSố áo thực tế tổ đã may là $x+15$ (chiếc), nên thời gian may thực tế là $\\dfrac{x+15}{55}$ (ngày).\n\nVì tổ may xong trước thời hạn $2$ ngày nên ta có phương trình:\n\n$\\dfrac{x}{50}-\\dfrac{x+15}{55}=2$\n\nQuy đồng mẫu chung $550$ và khử mẫu, ta được:\n\n$11x-10(x+15)=1100$\n\n$11x-10x-150=1100$\n\n$x-150=1100$\n\n$x=1250$\n\nGiá trị $x=1250$ thoả mãn điều kiện.\n\nVậy theo dự định tổ phải may $1250$ chiếc áo."
+ },
+ {
+  "ma_cau": "T109000000520",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(-x+5)(x-7)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái đã là tích của hai biểu thức và vế phải bằng $0$; một tích bằng $0$ khi có ít nhất một thừa số bằng $0$.\n\n**Bước 1.** Nhận ra phương trình đã ở dạng phương trình tích $A \\cdot B=0$ nên không cần khai triển.\n\n**Bước 2.** Cho từng thừa số bằng $0$ để được hai phương trình bậc nhất một ẩn.\n\n**Bước 3.** Giải từng phương trình rồi kết luận bằng lời, ghi đủ cả hai nghiệm.\n\n**Phần 2. Trình bày**\n\nTa có $(-x+5)(x-7)=0$.\n\nSuy ra $-x+5=0$ hoặc $x-7=0$.\n\n• $-x+5=0$ suy ra $x=5$.\n\n• $x-7=0$ suy ra $x=7$.\n\nVậy phương trình đã cho có hai nghiệm là $x=5$ và $x=7$."
+ },
+ {
+  "ma_cau": "T109000000031",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^4+2x^3+5x^2+4x-12=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $5x^2$ thành $x^2+4x^2$ để ba hạng tử đầu tạo thành bình phương của $x^2+x$, khi đó vế trái viết được theo biểu thức $x^2+x$.\n\n**Bước 1.** Nhận thấy $x^4+2x^3+x^2$ là bình phương của một tam thức, nên tách hạng tử $5x^2$ thành hai phần để tách riêng bình phương này.\n\n**Bước 2.** Phần còn lại $4x^2+4x$ cũng chứa chính biểu thức $x^2+x$, nhờ vậy vế trái được viết theo biểu thức đó như một tam thức bậc hai của một biến mới.\n\n**Bước 3.** Phân tích tam thức theo biến mới thành tích hai nhị thức bằng cách tách hạng tử, rồi trả lại biến $x$ để được tích của hai tam thức theo $x$.\n\n**Bước 4.** Phân tích tiếp tam thức có nghiệm nhờ tách hạng tử, còn tam thức kia chứng minh luôn dương bằng hoàn thành bình phương.\n\n**Phần 2. Trình bày**\n\n$x^4+2x^3+5x^2+4x-12=0$\n\n$(x^4+2x^3+x^2)+4x^2+4x-12=0$\n\n$(x^2+x)^2+4(x^2+x)-12=0$\n\n$(x^2+x)^2-2(x^2+x)+6(x^2+x)-12=0$\n\n$(x^2+x)(x^2+x-2)+6(x^2+x-2)=0$\n\n$(x^2+x-2)(x^2+x+6)=0$\n\nSuy ra $x^2+x-2=0$ hoặc $x^2+x+6=0$.\n\n• $x^2+x-2=0$\n\n$x^2-x+2x-2=0$\n\n$x(x-1)+2(x-1)=0$\n\n$(x-1)(x+2)=0$\n\nSuy ra $x-1=0$ hoặc $x+2=0$, tức là $x=1$ hoặc $x=-2$.\n\n• $x^2+x+6=0$\n\nTa có $x^2+x+6=x^2+2\\cdot x\\cdot\\dfrac{1}{2}+\\dfrac{1}{4}+\\dfrac{23}{4}=\\left(x+\\dfrac{1}{2}\\right)^2+\\dfrac{23}{4}$.\n\nVì $\\left(x+\\dfrac{1}{2}\\right)^2\\ge0$ với mọi $x$ nên $x^2+x+6\\ge\\dfrac{23}{4}>0$ với mọi $x$.\n\nDo đó phương trình $x^2+x+6=0$ vô nghiệm.\n\nVậy phương trình đã cho có hai nghiệm là $x=1$ và $x=-2$."
+ },
+ {
+  "ma_cau": "T109000000510",
+  "loai": "tu_luan",
+  "de": "Giải bất phương trình $\\dfrac{x-3}{2}-\\dfrac{2x-1}{3}>\\dfrac{x}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khử mẫu bằng cách nhân hai vế với **số dương** (mẫu chung), nhờ vậy chiều của bất phương trình giữ nguyên.\n\n**Bước 1.** Tìm mẫu chung nhỏ nhất của $2$, $3$, $4$ rồi nhân cả hai vế với số đó để khử mẫu; số này dương nên không đổi chiều.\n\n**Bước 2.** Bỏ ngoặc, nhớ dấu trừ trước $4(2x-1)$ đổi dấu cả hai hạng tử trong ngoặc.\n\n**Bước 3.** Chuyển các hạng tử chứa $x$ về một vế, hằng số về vế còn lại, rồi chia hai vế cho hệ số của $x$ (kiểm tra hệ số dương hay âm để biết có đổi chiều hay không).\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x-3}{2}-\\dfrac{2x-1}{3}>\\dfrac{x}{4}$\n\nNhân hai vế với $12>0$, ta được $6(x-3)-4(2x-1)>3x$.\n\nSuy ra $6x-18-8x+4>3x$.\n\nSuy ra $-2x-14>3x$.\n\nChuyển vế, ta được $-14>3x+2x$, suy ra $-14>5x$.\n\nChia hai vế cho $5>0$, ta được $x<-\\dfrac{14}{5}$.\n\nVậy nghiệm của bất phương trình là $x<-\\dfrac{14}{5}$."
+ },
+ {
+  "ma_cau": "T109000000156",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội sản xuất dự định mỗi ngày làm $48$ sản phẩm. Khi thực hiện, mỗi ngày đội làm được $60$ sản phẩm. Vì vậy không những hoàn thành xong trước kế hoạch $2$ ngày mà còn làm thêm được $24$ sản phẩm. Tính số sản phẩm mà đội phải làm theo kế hoạch?",
+  "dap_an": "576",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian làm việc bằng số sản phẩm chia cho số sản phẩm làm mỗi ngày, và thời gian theo kế hoạch lớn hơn thời gian thực tế đúng $2$ ngày.\n\n**Bước 1.** Chọn ẩn là số sản phẩm phải làm theo kế hoạch, nêu đơn vị và điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn thời gian dự định và thời gian thực tế theo ẩn; chú ý số sản phẩm thực tế làm được bằng số sản phẩm kế hoạch cộng thêm $24$.\n\n**Bước 3.** Lập phương trình từ quan hệ \"thời gian theo kế hoạch trừ thời gian thực tế bằng $2$ ngày\".\n\n**Bước 4.** Quy đồng, giải phương trình bậc nhất một ẩn, kiểm tra điều kiện rồi trả lời đúng câu hỏi của đề.\n\n**Chú ý:** hai thời gian tính bằng ngày, không phải bằng sản phẩm; hỏi số sản phẩm theo kế hoạch nên không cộng thêm $24$ vào đáp số.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm đội phải làm theo kế hoạch là $x$ (sản phẩm), $x>0$.\n\nThời gian làm theo kế hoạch là $\\dfrac{x}{48}$ (ngày).\n\nSố sản phẩm thực tế làm được là $x+24$ (sản phẩm), nên thời gian thực tế là $\\dfrac{x+24}{60}$ (ngày).\n\nVì đội hoàn thành xong trước kế hoạch $2$ ngày nên:\n\n$\\dfrac{x}{48}-\\dfrac{x+24}{60}=2$\n\nQuy đồng mẫu số với mẫu chung là $240$:\n\n$\\dfrac{5x}{240}-\\dfrac{4(x+24)}{240}=\\dfrac{480}{240}$\n\n$5x-4(x+24)=480$\n\n$5x-4x-96=480$\n\n$x=576$ (thoả mãn điều kiện).\n\nVậy đội phải làm $576$ sản phẩm theo kế hoạch."
+ },
+ {
+  "ma_cau": "T109000000652",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $3x^2-3x=(x-1)(x+3)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chuyển mọi hạng tử về một vế rồi tìm nhân tử chung $x-1$ xuất hiện ở cả hai nhóm, để đưa về phương trình tích.\n\n**Bước 1.** Chuyển vế phải sang vế trái để vế phải bằng $0$, rồi đặt nhân tử chung ở nhóm $3x^2-3x$ để thấy thừa số trùng với vế phải.\n\n**Bước 2.** Đặt thừa số trùng đó làm nhân tử chung của cả vế trái và rút gọn biểu thức còn lại trong ngoặc.\n\n**Bước 3.** Dùng tính chất tích bằng $0$ khi có một thừa số bằng $0$, giải từng phương trình bậc nhất rồi kết luận.\n\n**Chú ý:** không chia hai vế cho $x-1$ vì có thể làm mất nghiệm.\n\n**Phần 2. Trình bày**\n\n$3x^2-3x=(x-1)(x+3)$\n\n$3x(x-1)-(x-1)(x+3)=0$\n\n$(x-1)(3x-x-3)=0$\n\n$(x-1)(2x-3)=0$\n\nSuy ra $x-1=0$ hoặc $2x-3=0$.\n\n• $x-1=0$ suy ra $x=1$.\n\n• $2x-3=0$ suy ra $2x=3$, do đó $x=\\dfrac{3}{2}$.\n\nVậy phương trình đã cho có hai nghiệm là $x=1$ và $x=\\dfrac{3}{2}$."
+ },
+ {
+  "ma_cau": "T109000000053",
+  "loai": "tu_luan",
+  "de": "Bác An có một mảnh đất hình chữ nhật với chiều dài $14\\ \\text{m}$ và chiều rộng $12\\ \\text{m}$. Bác dự định xây nhà trên mảnh đất đó và dành một phần diện tích để làm sân vườn như hình vẽ. Biết diện tích đất làm nhà là $100\\ \\text{m}^2$. Hỏi $x$ bằng bao nhiêu mét?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần đất làm nhà là hình chữ nhật có chiều rộng bằng cả chiều rộng mảnh đất, còn chiều dài bằng chiều dài mảnh đất bớt đi bề ngang $x$ của sân vườn.\n\n**Bước 1.** Quan sát hình: sân vườn là một dải có bề ngang $x$ chạy suốt chiều rộng, nên phải biểu diễn chiều dài phần đất làm nhà theo $x$.\n\n**Bước 2.** Viết diện tích phần làm nhà bằng chiều dài nhân chiều rộng rồi cho bằng diện tích đề đã cho để lập phương trình bậc nhất một ẩn.\n\n**Bước 3.** Giải phương trình vừa lập bằng cách chia hai vế rồi chuyển vế để tìm $x$.\n\n**Bước 4.** Đối chiếu $x$ với điều kiện trên hình (dương và nhỏ hơn chiều dài mảnh đất) rồi kết luận.\n\n**Phần 2. Trình bày**\n\nTheo hình vẽ, $x\\ (\\text{m})$ là bề rộng của phần sân vườn; điều kiện $0<x<14$.\n\nPhần đất làm nhà là hình chữ nhật có chiều dài $14-x\\ (\\text{m})$ và chiều rộng $12\\ \\text{m}$.\n\nDiện tích phần đất làm nhà là $12(14-x)\\ (\\text{m}^2)$.\n\nTheo đề bài ta có phương trình $12(14-x)=100$.\n\nSuy ra $14-x=100:12$.\n\nSuy ra $14-x=\\dfrac{25}{3}$.\n\nSuy ra $x=14-\\dfrac{25}{3}$.\n\nSuy ra $x=\\dfrac{17}{3}$ (thoả mãn điều kiện).\n\nVậy $x=\\dfrac{17}{3}\\ \\text{m}$.",
+  "co_hinh": true
+ }
+]

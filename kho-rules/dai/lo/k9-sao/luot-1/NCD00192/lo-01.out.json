@@ -1,0 +1,14 @@
+[
+ {"ma_cau": "T1090000001002", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: cực trị ba biến tổng căn thức, đánh giá từng căn bằng bậc nhất"},
+ {"ma_cau": "T1090000001006", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (giải phương trình vô tỉ, không phải bất đẳng thức)"},
+ {"ma_cau": "T1090000001055", "dang_bai_id": "NDB01629", "chac": "vua", "ly_do": "(c) 01629 là luật đề xuất C#4; mỗi vế chỉ chứa a hoặc b, khớp dấu hiệu"},
+ {"ma_cau": "T1090000001056", "dang_bai_id": "NDB01395", "chac": "cao", "ly_do": "Chứng minh bất đẳng thức hai vế đa thức, dùng (x-y)^2>=0"},
+ {"ma_cau": "T1090000001120", "dang_bai_id": "NDB01396", "chac": "cao", "ly_do": "Chứng minh bất đẳng thức có biến ở mẫu, biến dương"},
+ {"ma_cau": "T109000000888", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (giải phương trình hai ẩn bằng tổng bình phương)"},
+ {"ma_cau": "T109000000962", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: cực trị ba biến có căn ở mẫu"},
+ {"ma_cau": "T109000000970", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: cực trị ba biến có căn ở mẫu, điều kiện a+b+c=3"},
+ {"ma_cau": "T109000000974", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: cực trị đối xứng hai biến điều kiện bậc hai (mục D), gần nhất NDB01389"},
+ {"ma_cau": "T109000000978", "dang_bai_id": "NDB01396", "chac": "vua", "ly_do": "(a) chứng minh phân thức ba biến, lời giải đổi biến Nesbitt, không xét hiệu quy đồng"},
+ {"ma_cau": "T109000000990", "dang_bai_id": "NDB01396", "chac": "cao", "ly_do": "Chứng minh phân thức biến ở mẫu, xét hiệu rồi bình phương"},
+ {"ma_cau": "T109000000994", "dang_bai_id": null, "chac": null, "ly_do": "THIẾU DẠNG: cực trị phân thức hai biến với điều kiện x>=2y"}
+]
