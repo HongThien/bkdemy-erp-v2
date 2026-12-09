@@ -737,7 +737,7 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
             ))}
             {(b.chua_khop?.caus.length ?? 0) > 0 && (
               <section className="pv-sec gtbk-card">
-                <div className="gtbk-card-head"><div className="gtbk-card-title">Bài luyện thêm</div><span className="gtbk-pill">{pill}</span></div>
+                <div className="gtbk-card-head"><div className="gtbk-card-title">{taiLieu.loai === 'chuyen_de' ? 'Chưa phân dạng' : 'Bài luyện thêm'}</div><span className="gtbk-pill">{pill}</span></div>
                 <div className="gtbk-card-body">
                   <CauFlow hop items={cauItems(caus(b.chua_khop!.caus))} />
                 </div>

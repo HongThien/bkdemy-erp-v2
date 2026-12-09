@@ -109,6 +109,19 @@ if (process.argv.includes('--xep')) {
   for (const x of con) vao.push({ ...x, dang_bai_id: xep.dang[x.ma_cau], nguon: 'xep' })
   console.log(`--xep: ${vao.length} câu theo xep.json · loại ${ds.length - con.length}`)
 }
+// --chi-gan (Thùy 09/12 "bài nào đã được phân dạng mới đưa vào dạng, còn chưa phân dạng thì hiện ở nhóm chưa phân dạng"):
+// dạng bài CHỈ lấy từ gán thật ở kho (_bdm_cau_giai — không đề xuất, không xếp tay); còn lại ⇒ phần "Chưa phân dạng" (khối chua_khop),
+// giữ thứ tự theo đề. Câu loại trừ đọc ${OUT}/xep.json (loai_tru) nếu có.
+const CHI_GAN = process.argv.includes('--chi-gan')
+if (CHI_GAN) {
+  const bo = new Set(fs.existsSync(`${OUT}/xep.json`) ? JSON.parse(fs.readFileSync(`${OUT}/xep.json`, 'utf8')).loai_tru ?? [] : [])
+  const con = ds.filter((x) => !bo.has(x.ma_cau))
+  const cg = new Map((await q(`select g.ma_cau, g.dang_bai_id from _bdm_cau_giai(array(select b.ma_dang from dai_ban_do b where b.khoi = $2 union select unnest(_bdm_dang_cu_cua_khoi($2)))) g
+                                where g.ma_cau = any($1) and g.dang_bai_id is not null`, [con.map((x) => x.ma_cau), KHOI])).map((r) => [r.ma_cau, r.dang_bai_id]))
+  vao.length = 0; khongVao.length = 0; khop.length = 0
+  for (const x of con) if (cg.has(x.ma_cau)) vao.push({ ...x, dang_bai_id: cg.get(x.ma_cau), nguon: 'gan' }); else khop.push(x)
+  console.log(`--chi-gan: ${vao.length} câu đã phân dạng · ${khop.length} câu chưa phân dạng · loại ${ds.length - con.length}`)
+}
 console.log(`${des.length} đề · ${ds.length} câu nâng cao (sau bỏ trùng) · vào chuyên đề ${vao.length} · chưa vào ${khongVao.length}`)
 const dem = {}; for (const x of khongVao) dem[x.vi_sao] = (dem[x.vi_sao] ?? 0) + 1
 console.log(dem)
@@ -183,9 +196,11 @@ if (TAO && vao.length) {
   const chuDe = [...new Map(db.sort((a, b) => a.cd_tt - b.cd_tt).map((r) => [r.chu_de_id, r.chu_de])).entries()]
   // Chuyên đề CHỈ in bài tập — không lý thuyết, không ví dụ (Thùy 09/12)
   const [tl] = await q(`insert into tai_lieu (loai, ten, khoi, mon, nhanh, ban_do, created_by, cau_hinh) values ('chuyen_de', $1, $3, 'Toán', null, 'moi', $2, '{"inLyThuyet":false,"inViDu":false}'::jsonb) returning id`, [TEN, ad.id, KHOI])
-  let tt = 0
+  // thu_tu phần mới = max + 1 SAU khi phần trước đã có nhóm / dạng (09/12: cấp 0,1,2 trước ⇒ 3 phần đứng liền nhau, con dồn xuống cuối
+  // ⇒ "xem phần" (sliceBuoi lấy các dòng liền sau mốc phần) nạp không ra câu, thẻ in rỗng).
+  const ttMoi = async () => (await q(`select coalesce(max(thu_tu), -1) + 1 m from tai_lieu_phan where tai_lieu_id = $1`, [tl.id]))[0].m
   for (const [cdId, cdTen] of chuDe) {
-    const [b] = await q(`insert into tai_lieu_phan (tai_lieu_id, thu_tu, loai_phan, tieu_de) values ($1, $2, 'buoi', $3) returning id`, [tl.id, tt++, cdTen])
+    const [b] = await q(`insert into tai_lieu_phan (tai_lieu_id, thu_tu, loai_phan, tieu_de) values ($1, $2, 'buoi', $3) returning id`, [tl.id, await ttMoi(), cdTen])
     const dbs = db.filter((r) => r.chu_de_id === cdId).sort((a, b) => a.n_tt - b.n_tt || a.d_tt - b.d_tt)
     const nhoms = [...new Set(dbs.map((r) => r.nhom_id))]
     const chonBuoi = nhoms.map((n) => ({ nhom: n, dang_bai: dbs.filter((r) => r.nhom_id === n).map((r) => r.id) }))
@@ -199,9 +214,18 @@ if (TAO && vao.length) {
       await q(`select fn_tl_bdm_dat_cau($1, $2)`, [d.phan_id, mas])
     }
   }
+  if (CHI_GAN && khop.length) {   // phần cuối "Chưa phân dạng": một khối chua_khop, câu theo thứ tự đề
+    const [b] = await q(`insert into tai_lieu_phan (tai_lieu_id, thu_tu, loai_phan, tieu_de) values ($1, $2, 'buoi', 'Chưa phân dạng') returning id`, [tl.id, await ttMoi()])
+    const [pk] = await q(`insert into tai_lieu_phan (tai_lieu_id, thu_tu, loai_phan, cha_id) values ($1, $2, 'chua_khop', $3) returning id`, [tl.id, await ttMoi(), b.id])
+    await q(`select fn_tl_bdm_dat_cau($1, $2)`, [pk.id, khop.map((x) => x.ma_cau)])
+  }
+  const tong = vao.length + (CHI_GAN ? khop.length : 0)
   const [{ n }] = await q(`select count(*)::int n from tai_lieu_cau tc join tai_lieu_phan p on p.id = tc.phan_id where p.tai_lieu_id = $1`, [tl.id])
-  console.log(`TẠO "${TEN}" id=${tl.id}: ${chuDe.length} phần · ${n} câu (phải = ${vao.length})`)
-  if (n !== vao.length) { await q('rollback'); console.log('LỆCH SỐ CÂU ⇒ ROLLBACK, không tạo gì'); process.exit(1) }
+  console.log(`TẠO "${TEN}" id=${tl.id}: ${chuDe.length} phần dạng · ${n} câu (phải = ${tong})`)
+  const ttSai = await q(`select p.tieu_de from tai_lieu_phan p where p.tai_lieu_id = $1 and p.loai_phan = 'buoi'
+                           and exists (select 1 from tai_lieu_phan x where x.tai_lieu_id = p.tai_lieu_id and x.cha_id = p.id and x.thu_tu < p.thu_tu)`, [tl.id])
+  if (ttSai.length) { await q('rollback'); console.log('THỨ TỰ PHẦN SAI (con đứng trước mốc phần) ⇒ ROLLBACK:', ttSai.map((r) => r.tieu_de).join(', ')); process.exit(1) }
+  if (n !== tong) { await q('rollback'); console.log('LỆCH SỐ CÂU ⇒ ROLLBACK, không tạo gì'); process.exit(1) }
   const [{ nd: ndTao }] = await q(`select fn_tl_bdm_noi_dung($1) nd`, [tl.id])
   for (const b of ndTao.buoi) console.log(`  ${b.tieu_de}: ` + b.nhom.map((nh) => `${nh.ten ?? nh.id} [${nh.dang_bai.map((d) => d.caus.length).join('+')}]`).join(' · '))
   if (THU) { await q('rollback'); console.log('--tao --thu ⇒ ROLLBACK, không tạo gì') } else await q('commit')
