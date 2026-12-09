@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-639 bảng · 43 view · 0 enum · 533 trigger · 2235 function
+640 bảng · 43 view · 0 enum · 534 trigger · 2238 function
 
 ## _app_secrets
 
@@ -7308,7 +7308,7 @@ END |  |  |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
 | mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
-| khoi | text |  |  | FK→sotay_ct_hinh.khoi |  |
+| khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
 | ten | text |  |  |  |  |
@@ -7593,6 +7593,7 @@ END |  |  |
 | luu_tru_tu | uuid | Y |  | FK→tai_lieu.id |  |
 | phase | smallint | Y |  |  |  |
 | hs_mo_at | timestamp with time zone | Y |  |  |  |
+| hs_mo_boi | uuid | Y |  |  |  |
 
 ## tai_lieu_cau
 
@@ -7613,6 +7614,17 @@ END |  |  |
 | duyet_cu | timestamp with time zone | Y |  |  |  |
 | duyet_moi | timestamp with time zone | Y |  |  |  |
 | nhan_su_id | uuid | Y |  | FK→nhan_su.id |  |
+| at | timestamp with time zone |  | now() |  |  |
+
+## tai_lieu_mo_hs_log
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | uuid |  | gen_random_uuid() | PK |  |
+| tai_lieu_id | uuid |  |  | FK→tai_lieu.id |  |
+| mo_cu | timestamp with time zone | Y |  |  |  |
+| mo_moi | timestamp with time zone | Y |  |  |  |
+| nhan_su_id | uuid | Y |  |  |  |
 | at | timestamp with time zone |  | now() |  |  |
 
 ## tai_lieu_phan
@@ -12386,6 +12398,7 @@ WITH luot AS (
 | tai_lieu | trg_kho_test_roi_hinh | AFTER | INSERT/UPDATE | _trg_kho_test_roi_hinh |
 | tai_lieu | trg_kho_test_roi_ma_de | AFTER | INSERT/UPDATE | _trg_kho_test_roi_ma_de |
 | tai_lieu | trg_tai_lieu_duyet_log | AFTER | UPDATE | _trg_tai_lieu_duyet_log |
+| tai_lieu | trg_tai_lieu_mo_hs_log | AFTER | UPDATE | _trg_tai_lieu_mo_hs_log |
 | tai_lieu | trg_tl_dong_bo_cau_hinh_in | AFTER | UPDATE | _tl_dong_bo_cau_hinh_in |
 | tai_lieu_cau | trg_kho_test_roi_cau_ins | AFTER | INSERT | _trg_kho_test_roi_cau |
 | tai_lieu_cau | trg_kho_test_roi_cau_upd | AFTER | UPDATE | _trg_kho_test_roi_cau |
@@ -13245,6 +13258,7 @@ WITH luot AS (
 - `_trg_ta_buoi_hoc_push()` → trigger
 - `_trg_ta_retest_push()` → trigger
 - `_trg_tai_lieu_duyet_log()` → trigger
+- `_trg_tai_lieu_mo_hs_log()` → trigger
 - `_trg_thu_hoi_form_tn()` → trigger
 - `_trg_vi_tri_dong_bo_team()` → trigger
 - `_troly_bc_btvn_ti_le(p_tu date, p_den date)` → jsonb
@@ -13699,6 +13713,8 @@ WITH luot AS (
 - `fn_de_thi_hoan_thien_bai_test(p_bt uuid)` → jsonb
 - `fn_de_thi_ket_qua(p_bai_test uuid)` → jsonb
 - `fn_de_thi_mo(p_de uuid, p_lop uuid, p_ngay date, p_thoi_gian_phut integer, p_khoa_dap_an boolean DEFAULT true)` → uuid
+- `fn_de_thi_mo_hs(p_de uuid)` → jsonb
+- `fn_de_thi_mo_hs_dat(p_de uuid, p_mo boolean)` → jsonb
 - `fn_de_thi_nam_hoc(p_mon text)` → jsonb
 - `fn_de_thi_thieu(p_de uuid)` → jsonb
 - `fn_de_thi_thu_bai(p_bai_test uuid)` → integer

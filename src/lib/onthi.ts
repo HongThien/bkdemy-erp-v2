@@ -84,3 +84,16 @@ export async function xoaAnhTuLuan(id: string): Promise<void> {
   const { error } = await supabase.from('thi_thu_anh').delete().eq('id', id)
   if (error) throw error
 }
+
+// ── Phía NHÂN SỰ: nút "📱 Mở cho HS" trên màn đề ở Kho đề thi (mig 202612091549). Chỉ đề cương; không duyệt câu, không đụng kho.
+export type MoChoHs = { ap_dung: boolean; mo?: boolean; at?: string | null; boi_ten?: string | null; duoc_mo?: boolean }
+export async function moChoHsCuaDe(deId: string): Promise<MoChoHs> {
+  const { data, error } = await supabase.rpc('fn_de_thi_mo_hs', { p_de: deId })
+  if (error) throw error
+  return data as MoChoHs
+}
+export async function datMoChoHs(deId: string, mo: boolean): Promise<MoChoHs> {
+  const { data, error } = await supabase.rpc('fn_de_thi_mo_hs_dat', { p_de: deId, p_mo: mo })
+  if (error) throw error
+  return data as MoChoHs
+}
