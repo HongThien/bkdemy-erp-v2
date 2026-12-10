@@ -22,7 +22,7 @@ import katex from 'katex'
 const CSS_THEM = `
 .hinh-phai img{display:block;width:100%;height:auto;margin-left:auto}.anh-rong{text-align:center;margin:8px 0 4px}.anh-rong img{width:100%;height:auto}
 .pa{display:grid;gap:0 18px;margin:4px 0 2px}.pa.c4{grid-template-columns:repeat(4,minmax(0,1fr))}.pa.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.pa.c1{grid-template-columns:1fr}.pa b{color:#b23a72}
-@media (max-width:640px){.pa.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.pa.c2{grid-template-columns:1fr}}`
+@media screen and (max-width:640px){.pa.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.pa.c2{grid-template-columns:1fr}}`
 
 export function dungSoTay(ch) {
 const HINH = ch.hinh ?? {}
@@ -296,7 +296,7 @@ p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bol
 .giai p{overflow:visible}
 .giai{--w:40%}.giu{width:var(--w);height:0;padding-bottom:calc(var(--w) * var(--tl) + 10px);margin-bottom:calc(-1 * (var(--w) * var(--tl) + 10px))}
 .hinh-phai{float:right;width:var(--w);margin:2px 0 8px 18px}.hinh-phai svg{width:100%;height:auto}
-@media (max-width:640px){.hinh-phai{float:none;width:100%;margin:0 0 8px}.giu{display:none}.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
+@media screen and (max-width:640px){.hinh-phai{float:none;width:100%;margin:0 0 8px}.giu{display:none}.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
 p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1em}
 /* Thùy 06/12: phông KaTeX (Computer Modern) bè, thấp cạnh Times ⇒ nhìn dẹt. Chữ cái + số trong công thức dùng Times như chữ thường; ký hiệu giữ phông KaTeX. */
 .katex .mathnormal{font-family:"Times New Roman",serif;font-style:italic}.katex .mord:not(.mathnormal):not(.accent),.katex .mathrm,.katex .text{font-family:"Times New Roman",serif}

@@ -76,7 +76,7 @@ Với $I$ thoả mãn $\alpha\overrightarrow{IA}+\beta\overrightarrow{IB}+\gamma
 $\alpha MA^2+\beta MB^2+\gamma MC^2=(\alpha+\beta+\gamma)MI^2+\alpha IA^2+\beta IB^2+\gamma IC^2$.
 Thay toạ độ $A$, $B$ vào vế trái phương trình $(P)$: cùng dấu thì $A,B$ cùng phía, trái dấu thì khác phía.
 $M$ thuộc $(P)$: nếu $A,B$ khác phía thì $MA+MB\ge AB$; nếu cùng phía thì $MA+MB=MA'+MB\ge A'B$ với $A'$ đối xứng với $A$ qua $(P)$; dấu "$=$" khi $M$ nằm trên đoạn thẳng đó.
-Đường thẳng $\Delta$ nằm trong $(\alpha)$ tạo với $d$ góc nhỏ nhất khi $\vec{u}_\Delta$ là hình chiếu của $\vec{u}_d$ lên $(\alpha)$: $\vec{u}_\Delta=\vec{u}_d-\dfrac{\vec{u}_d\cdot\vec{n}_\alpha}{|\vec{n}_\alpha|^2}\,\vec{n}_\alpha$.
+$\vec{u}_\Delta=\vec{u}_d-\dfrac{\vec{u}_d\cdot\vec{n}_\alpha}{|\vec{n}_\alpha|^2}\,\vec{n}_\alpha$ (hình chiếu của $\vec{u}_d$ lên $(\alpha)$) là vectơ chỉ phương của đường thẳng $\Delta$ nằm trong $(\alpha)$ tạo với $d$ góc nhỏ nhất.
 Mặt phẳng $(P)$ chứa $d$ tạo với $(Q)$ góc nhỏ nhất khi $\vec{n}_P=\vec{n}_Q-\dfrac{\vec{n}_Q\cdot\vec{u}_d}{|\vec{u}_d|^2}\,\vec{u}_d$.
 Mặt phẳng cắt mặt cầu tâm $I$, bán kính $R$ theo đường tròn bán kính $r=\sqrt{R^2-d^2}$, với $d$ là khoảng cách từ $I$ đến mặt phẳng.
 
@@ -84,7 +84,7 @@ Mặt phẳng cắt mặt cầu tâm $I$, bán kính $R$ theo đường tròn b�
 
 ##TC
 $P(A)=P(B)\cdot P(A|B)+P(\overline{B})\cdot P(A|\overline{B})$.
-Nhiều trường hợp $B_1,\ldots,B_k$ (đôi một xung khắc, hợp lại là chắc chắn): $P(A)=P(B_1)P(A|B_1)+\ldots+P(B_k)P(A|B_k)$.
+$P(A)=P(B_1)P(A|B_1)+\ldots+P(B_k)P(A|B_k)$ với $B_1,\ldots,B_k$ đôi một xung khắc, hợp lại là biến cố chắc chắn.
 $P(B|A)=\dfrac{P(B)\cdot P(A|B)}{P(A)}$, với $P(A)$ tính bằng công thức xác suất toàn phần.
 
 # PHẦN 2. BÀI TẬP ỨNG DỤNG
@@ -115,7 +115,8 @@ Hàm số $y=\dfrac{2x-1}{x+1}$ có tiệm cận đứng $x=-1$ và tiệm cận
 Gọi $M(x_0;y_0)$ thuộc $(C)$, ta có $y_0-2=\dfrac{2x_0-1}{x_0+1}-2=\dfrac{-3}{x_0+1}$.
 Khoảng cách từ $M$ đến tiệm cận đứng: $d_1=|x_0+1|$.
 Khoảng cách từ $M$ đến tiệm cận ngang: $d_2=|y_0-2|=\dfrac{3}{|x_0+1|}$.
-Theo bất đẳng thức Cô-si: $d_1+d_2=|x_0+1|+\dfrac{3}{|x_0+1|}\ge2\sqrt{|x_0+1|\cdot\dfrac{3}{|x_0+1|}}=2\sqrt{3}$.
+Theo bất đẳng thức Cô-si: $d_1+d_2=|x_0+1|+\dfrac{3}{|x_0+1|}$
+$\ge2\sqrt{|x_0+1|\cdot\dfrac{3}{|x_0+1|}}=2\sqrt{3}$.
 Dấu "$=$" xảy ra khi $|x_0+1|=\dfrac{3}{|x_0+1|}\Leftrightarrow(x_0+1)^2=3\Leftrightarrow x_0=-1\pm\sqrt{3}$.
 Với $x_1=-1+\sqrt{3}$ thì $y_1=2-\dfrac{3}{\sqrt{3}}=2-\sqrt{3}$.
 Với $x_2=-1-\sqrt{3}$ thì $y_2=2+\dfrac{3}{\sqrt{3}}=2+\sqrt{3}$.
@@ -131,7 +132,8 @@ Tiệm cận đứng của $(C)$ là $x=-b$, mà tiệm cận đứng là $x=1$ 
 $(C)$ đi qua $(2;3)$ nên $\dfrac{2+a}{2-1}=3\Leftrightarrow a=1$.
 Do đó $(C):y=\dfrac{x+1}{x-1}$; khu vườn ứng với nhánh $x>1$ (theo hình).
 Gọi $M\left(x_0;\dfrac{x_0+1}{x_0-1}\right)$ với $x_0>1$.
-Khoảng cách từ $M$ đến $\Delta_1$: $d_1=\dfrac{\left|2x_0+\frac{x_0+1}{x_0-1}-4\right|}{\sqrt{5}}=\dfrac{2x_0^2-5x_0+5}{\sqrt{5}(x_0-1)}$.
+Khoảng cách từ $M$ đến $\Delta_1$: $d_1=\dfrac{\left|2x_0+\frac{x_0+1}{x_0-1}-4\right|}{\sqrt{5}}$
+$=\dfrac{2x_0^2-5x_0+5}{\sqrt{5}(x_0-1)}$.
 Khoảng cách từ $M$ đến $\Delta_2$: $d_2=\dfrac{\left|x_0+\frac{2(x_0+1)}{x_0-1}-2\right|}{\sqrt{5}}=\dfrac{x_0^2-x_0+4}{\sqrt{5}(x_0-1)}$.
 (Hai tử số luôn dương vì có biệt thức âm.)
 $d_1+d_2=\dfrac{3x_0^2-6x_0+9}{\sqrt{5}(x_0-1)}=\dfrac{3\left[(x_0-1)^2+2\right]}{\sqrt{5}(x_0-1)}=\dfrac{3}{\sqrt{5}}\left(x_0-1+\dfrac{2}{x_0-1}\right)$.
@@ -149,7 +151,8 @@ Bài giải:
 Gọi cạnh hình vuông cắt bỏ là $x$ (cm), điều kiện $0<x<6$.
 Hộp có đáy là hình vuông cạnh $12-2x$, chiều cao $x$.
 Thể tích hộp: $V(x)=x(12-2x)^2$.
-$V'(x)=(12-2x)^2+x\cdot2(12-2x)\cdot(-2)=(12-2x)(12-2x-4x)=(12-2x)(12-6x)$.
+$V'(x)=(12-2x)^2+x\cdot2(12-2x)\cdot(-2)$
+$=(12-2x)(12-2x-4x)=(12-2x)(12-6x)$.
 $V'(x)=0\Leftrightarrow x=2$ (loại $x=6$ vì $0<x<6$).
 $V'(x)>0$ khi $0<x<2$ và $V'(x)<0$ khi $2<x<6$, nên $V(x)$ lớn nhất tại $x=2$.
 $V(2)=2\cdot(12-4)^2=128$.
@@ -259,7 +262,8 @@ Bài giải:
 Chọn hệ trục gốc $A$: $B(20;0;0)$, $D(0;20;0)$, $D'(0;20;20)$.
 Kiến vàng đi trên $AD'$ (hướng $(0;1;1)$, dài $\sqrt{2}$) với tốc độ $2$: sau $t$ giây ở $P(0;\sqrt{2}t;\sqrt{2}t)$.
 Kiến đen đi trên $DB$ (hướng $(1;-1;0)$, dài $\sqrt{2}$) với tốc độ $3$: sau $t$ giây ở $Q\left(\dfrac{3t}{\sqrt{2}};\,20-\dfrac{3t}{\sqrt{2}};\,0\right)$.
-$PQ^2=\dfrac{9t^2}{2}+\left(20-\dfrac{5t}{\sqrt{2}}\right)^2+2t^2=19t^2-100\sqrt{2}t+400$.
+$PQ^2=\dfrac{9t^2}{2}+\left(20-\dfrac{5t}{\sqrt{2}}\right)^2+2t^2$
+$=19t^2-100\sqrt{2}t+400$.
 $PQ^2$ nhỏ nhất tại $t=\dfrac{100\sqrt{2}}{2\cdot19}=\dfrac{50\sqrt{2}}{19}$ (lúc này cả hai kiến vẫn đang đi).
 $PQ^2_{\min}=400-\dfrac{(100\sqrt{2})^2}{4\cdot19}=\dfrac{2600}{19}$, suy ra $PQ_{\min}\approx11{,}7$.
 Vậy khoảng cách ngắn nhất là $11{,}7$ cm.
@@ -272,8 +276,10 @@ Bài giải:
 Vận tốc máy bay 1: $900\cdot\dfrac{(3;4;0)}{5}=(540;720;0)$; máy bay 2: $910\cdot\dfrac{(5;12;0)}{13}=(350;840;0)$.
 Sau $t$ giờ: $P_1(540t;\,35+720t;\,10)$, $P_2(31+350t;\,10+840t;\,11)$.
 $\overrightarrow{P_1P_2}=(31-190t;\,120t-25;\,1)$.
-$d^2=(31-190t)^2+(120t-25)^2+1=50500t^2-17780t+1587$.
-Vi phạm khoảng cách an toàn khi $d\le9{,}3\Leftrightarrow50500t^2-17780t+1587\le86{,}49$.
+$d^2=(31-190t)^2+(120t-25)^2+1$
+$=50500t^2-17780t+1587$.
+Vi phạm khoảng cách an toàn khi $d\le9{,}3$
+$\Leftrightarrow50500t^2-17780t+1587\le86{,}49$.
 $\Leftrightarrow50500t^2-17780t+1500{,}51\le0\Leftrightarrow t_1\le t\le t_2$ với $t_1\approx0{,}1403$.
 Thời điểm sớm nhất: $t_1\approx0{,}1403$ giờ $\approx0{,}1403\cdot60\approx8{,}42$ phút.
 Vậy sau ít nhất $8{,}42$ phút.
@@ -285,7 +291,8 @@ Có ba lực cùng tác động vào một cái bàn như hình vẽ. Trong đó
 Bài giải:
 $|\vec{F}_1+\vec{F}_2|^2=9^2+4^2+2\cdot9\cdot4\cos100^\circ\approx84{,}50$.
 $\vec{F}_3$ vuông góc với $\vec{F}_1$ và $\vec{F}_2$ nên vuông góc với $\vec{F}_1+\vec{F}_2$.
-Suy ra $|\vec{F}|^2=|\vec{F}_1+\vec{F}_2|^2+F_3^2\approx84{,}50+49=133{,}50$.
+Suy ra $|\vec{F}|^2=|\vec{F}_1+\vec{F}_2|^2+F_3^2$
+$\approx84{,}50+49=133{,}50$.
 $a=|\vec{F}|\approx\sqrt{133{,}50}\approx11{,}55$.
 Vậy $a\approx12$.
 
@@ -318,7 +325,8 @@ Một chiếc ô tô được đặt trên mặt đáy dưới của một khung
 Bài giải:
 Mỗi dây tạo với mặt phẳng ngang góc $60^\circ$ nên thành phần thẳng đứng của mỗi lực căng là $4700\sin60^\circ=2350\sqrt{3}$ N.
 Hệ cân bằng: tổng thành phần thẳng đứng của bốn lực căng bằng trọng lượng xe cộng trọng lượng khung.
-$4\cdot2350\sqrt{3}=P_{xe}+3000\Rightarrow P_{xe}=9400\sqrt{3}-3000\approx13281$.
+$4\cdot2350\sqrt{3}=P_{xe}+3000$
+$\Rightarrow P_{xe}=9400\sqrt{3}-3000\approx13281$.
 Vậy trọng lượng ô tô khoảng $13281$ N.
 
 ### 2.3. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm
@@ -611,7 +619,8 @@ Bài giải:
 a) Trên $(-\infty;1)$ và $(1;+\infty)$, $f(x)$ là hàm đa thức, phân thức nên liên tục.
 Tại $x=1$: $\lim\limits_{x\to1^-}f(x)=\lim\limits_{x\to1^-}x^2=1$; $\lim\limits_{x\to1^+}f(x)=\lim\limits_{x\to1^+}\dfrac{1}{x}=1$; $f(1)=1$.
 Suy ra $f$ liên tục tại $x=1$, do đó $f$ liên tục trên $\mathbb{R}$.
-b) $\displaystyle\int_{-1}^{2}f(x)\,dx=\int_{-1}^{1}x^2\,dx+\int_{1}^{2}\dfrac{1}{x}\,dx=\left.\dfrac{x^3}{3}\right|_{-1}^{1}+\left.\ln x\right|_{1}^{2}=\dfrac{2}{3}+\ln2$.
+b) $\displaystyle\int_{-1}^{2}f(x)\,dx=\int_{-1}^{1}x^2\,dx+\int_{1}^{2}\dfrac{1}{x}\,dx$
+$=\left.\dfrac{x^3}{3}\right|_{-1}^{1}+\left.\ln x\right|_{1}^{2}=\dfrac{2}{3}+\ln2$.
 Vậy $\displaystyle\int_{-1}^{2}f(x)\,dx=\dfrac{2}{3}+\ln2$.
 
 [HÌNH: c42-do-thi]
@@ -658,7 +667,8 @@ Bài giải:
 Xe dừng khi $v(t)=0\Leftrightarrow-2t+10=0\Leftrightarrow t=5$: xe phanh trong $5$ giây.
 Vậy $8$ giây cuối gồm $3$ giây chạy đều $10$ m/s trước khi phanh và $5$ giây phanh.
 Quãng đường chạy đều: $3\cdot10=30$ m.
-Quãng đường phanh: $\displaystyle\int_0^5(-2t+10)\,dt=\left.(-t^2+10t)\right|_0^5=25$ m.
+Quãng đường phanh: $\displaystyle\int_0^5(-2t+10)\,dt$
+$=\left.(-t^2+10t)\right|_0^5=25$ m.
 $s=30+25=55$ m.
 Vậy chọn A.
 
@@ -667,7 +677,9 @@ Vậy chọn A.
 ##VD
 Khảo sát chuyển động của xe khách A trong $30$ phút trên một quãng đường ta thu được kết quả: vận tốc $v$ (m/phút) của xe khách theo thời gian $t$ (phút) được biểu diễn bởi hàm số $v(t)=\begin{cases}100t,&0\le t\le10\\20t+800,&10<t\le20\\-10t+1400,&20<t\le30\end{cases}$. Tính vận tốc trung bình của xe khách trong $30$ phút đã khảo sát (kết quả làm tròn đến hàng đơn vị).
 Bài giải:
-Quãng đường trong $30$ phút: $s=\displaystyle\int_0^{30}v(t)\,dt=\int_0^{10}100t\,dt+\int_{10}^{20}(20t+800)\,dt+\int_{20}^{30}(-10t+1400)\,dt$.
+Quãng đường trong $30$ phút: $s=\displaystyle\int_0^{30}v(t)\,dt$
+$=\displaystyle\int_0^{10}100t\,dt+\int_{10}^{20}(20t+800)\,dt$
+$+\displaystyle\int_{20}^{30}(-10t+1400)\,dt$.
 $\displaystyle\int_0^{10}100t\,dt=\left.50t^2\right|_0^{10}=5000$.
 $\displaystyle\int_{10}^{20}(20t+800)\,dt=\left.(10t^2+800t)\right|_{10}^{20}=11000$.
 $\displaystyle\int_{20}^{30}(-10t+1400)\,dt=\left.(-5t^2+1400t)\right|_{20}^{30}=11500$.
@@ -683,7 +695,8 @@ Bài giải:
 Trên $[0;2]$: parabol đỉnh $I(2;7)$ có dạng $v=a(t-2)^2+7$, đi qua $(0;3)$ nên $4a+7=3\Leftrightarrow a=-1$.
 Suy ra $v=-(t-2)^2+7=-t^2+4t+3$.
 Trên $[2;4]$: đoạn thẳng $IA$ với $A(4;3)$ có hệ số góc $\dfrac{3-7}{4-2}=-2$, nên $v=-2(t-2)+7=-2t+11$.
-$s=\displaystyle\int_0^2(-t^2+4t+3)\,dt+\int_2^4(-2t+11)\,dt=\dfrac{34}{3}+10=\dfrac{64}{3}\approx21{,}3$.
+$s=\displaystyle\int_0^2(-t^2+4t+3)\,dt+\int_2^4(-2t+11)\,dt$
+$=\dfrac{34}{3}+10=\dfrac{64}{3}\approx21{,}3$.
 Vậy quãng đường khoảng $21{,}3$ km.
 
 [ẢNH: T1120000002510]
@@ -720,7 +733,8 @@ Khí bên trong ống được duy trì ở $150\,{}^{\circ}$. Biết rằng nhi
 Tìm nhiệt độ mặt ngoài của ống.
 Bài giải:
 Mặt trong của ống ($x=6$) có nhiệt độ bằng khí bên trong: $T(6)=150$.
-Mặt ngoài ứng với $x=8$: $T(8)=T(6)+\displaystyle\int_6^8T'(x)\,dx=150+\int_6^8\left(-\dfrac{30}{x}\right)dx$.
+Mặt ngoài ứng với $x=8$: $T(8)=T(6)+\displaystyle\int_6^8T'(x)\,dx$
+$=\displaystyle150+\int_6^8\left(-\dfrac{30}{x}\right)dx$.
 $=150-30(\ln8-\ln6)=150-30\ln\dfrac{4}{3}\approx141{,}4$.
 Vậy nhiệt độ mặt ngoài của ống khoảng $141{,}4^\circ$C.
 
@@ -731,7 +745,8 @@ Một cái chậu đựng nước có dạng hình chóp cụt đều, đáy ch�
 Bài giải:
 Cạnh mặt nước tăng đều từ $2$ dm (đáy) đến $5$ dm (miệng, cao $3$ dm) nên ở độ cao $x$ cạnh mặt nước là $x+2$.
 Diện tích mặt nước: $S(x)=\dfrac{\sqrt{3}}{4}(x+2)^2$.
-Thể tích nước khi cao $x$: $V(x)=\displaystyle\int_0^x\dfrac{\sqrt{3}}{4}(u+2)^2\,du=\dfrac{\sqrt{3}}{12}\left[(x+2)^3-8\right]$.
+Thể tích nước khi cao $x$: $V(x)=\displaystyle\int_0^x\dfrac{\sqrt{3}}{4}(u+2)^2\,du$
+$=\dfrac{\sqrt{3}}{12}\left[(x+2)^3-8\right]$.
 Sau $14$ phút: $V=14\cdot\dfrac{\sqrt{3}}{3}=\dfrac{14\sqrt{3}}{3}$ (lít $=$ dm$^3$).
 $\dfrac{\sqrt{3}}{12}\left[(x+2)^3-8\right]=\dfrac{14\sqrt{3}}{3}\Leftrightarrow(x+2)^3=64\Leftrightarrow x=2$.
 Ta có $\dfrac{dV}{dt}=S(x)\cdot\dfrac{dx}{dt}$, với $\dfrac{dV}{dt}=\dfrac{\sqrt{3}}{3}$ và $S(2)=4\sqrt{3}$.
@@ -744,8 +759,10 @@ Vậy $a=12$.
 Trong một mô hình kinh tế, hàm cung $y=S\left(x\right)$ là giá của một sản phẩm khi nhà sản xuất sẵn sàng bán ra $x$ sản phẩm, hàm cầu $y=D\left(x\right)$ là giá của một sản phẩm khi người tiêu dùng có nhu cầu mua $x$ sản phẩm. Điểm cắt nhau $\left(x_{0};y_{0}\right)$ của đồ thị hàm cầu và hàm cung được gọi là điểm cân bằng thị trường. Các nhà kinh tế gọi thặng dư tiêu dùng là diện tích của hình giới hạn bởi đồ thị hàm cầu, đường ngang $y=y_{0}$ và trục tung. Tương tự, thặng dư sản xuất là diện tích của hình giới hạn bởi đồ thị của hàm cung, đường ngang $y=y_{0}$ và trục tung (Hình vẽ). Xem xét thị trường tấm pin năng lượng mặt trời thế hệ mới được mô hình hóa theo mô hình kinh tế này. Hàm cầu là $p=D\left(x\right)=4-0,2x$ (triệu đồng/tấm). Hàm cung là $p=S\left(x\right)=0,4+0,1x+\dfrac{1}{m}x^{2}$ (triệu đồng/tấm). Trong đó $x$ là sản lượng (đơn vị: nghìn sản phẩm), $p$ là giá bán (đơn vị: triệu đồng/sản phẩm) và $m$ là chỉ số hiệu quả công nghệ ($m>0$). Biết rằng tại trạng thái cân bằng thị trường, thặng dư sản xuất đạt được là $4,2$ tỷ đồng. Tại thời điểm này, thặng dư tiêu dùng là bao nhiêu tỷ đồng?
 Bài giải:
 Tại điểm cân bằng $D(x_0)=S(x_0)$: $4-0{,}2x_0=0{,}4+0{,}1x_0+\dfrac{x_0^2}{m}$, suy ra $\dfrac{x_0^2}{m}=3{,}6-0{,}3x_0$.
-Thặng dư sản xuất: $\displaystyle\int_0^{x_0}\left(y_0-S(x)\right)dx=y_0x_0-\left(0{,}4x_0+0{,}05x_0^2+\dfrac{x_0^3}{3m}\right)$.
-Thay $y_0=4-0{,}2x_0$ và $\dfrac{x_0^3}{3m}=\dfrac{x_0(3{,}6-0{,}3x_0)}{3}=1{,}2x_0-0{,}1x_0^2$, được thặng dư sản xuất $=2{,}4x_0-0{,}15x_0^2$.
+Thặng dư sản xuất: $\displaystyle\int_0^{x_0}\left(y_0-S(x)\right)dx$
+$=y_0x_0-\left(0{,}4x_0+0{,}05x_0^2+\dfrac{x_0^3}{3m}\right)$.
+Thay $y_0=4-0{,}2x_0$ và $\dfrac{x_0^3}{3m}=\dfrac{x_0(3{,}6-0{,}3x_0)}{3}$
+$=1{,}2x_0-0{,}1x_0^2$, được thặng dư sản xuất $=2{,}4x_0-0{,}15x_0^2$.
 $2{,}4x_0-0{,}15x_0^2=4{,}2\Leftrightarrow x_0^2-16x_0+28=0\Leftrightarrow x_0=2$ hoặc $x_0=14$.
 $x_0=14$ cho $\dfrac{x_0^2}{m}=3{,}6-4{,}2<0$, trái với $m>0$, nên $x_0=2$, $y_0=4-0{,}4=3{,}6$.
 Thặng dư tiêu dùng: $\displaystyle\int_0^2\left(D(x)-y_0\right)dx=\int_0^2(0{,}4-0{,}2x)\,dx=\left.(0{,}4x-0{,}1x^2)\right|_0^2=0{,}4$.
@@ -758,7 +775,8 @@ Mặt sàn của một thang máy có dạng hình vuông $ABCD$ cạnh bằng $
 Bài giải:
 Diện tích mặt sàn là $4$ nên hình sẫm có diện tích $\dfrac{4}{3}$, mỗi cánh có diện tích $\dfrac{1}{3}$.
 Đường $y=ax^3+bx$ đi qua $A(1;1)$ nên $a+b=1$.
-Diện tích một cánh: $\displaystyle\int_0^1\left|ax^3+bx-x^2\right|dx=\left|\dfrac{a}{4}+\dfrac{b}{2}-\dfrac{1}{3}\right|=\left|\dfrac{1}{6}-\dfrac{a}{4}\right|$ (thay $b=1-a$).
+Diện tích một cánh: $\displaystyle\int_0^1\left|ax^3+bx-x^2\right|dx$
+$=\left|\dfrac{a}{4}+\dfrac{b}{2}-\dfrac{1}{3}\right|=\left|\dfrac{1}{6}-\dfrac{a}{4}\right|$ (thay $b=1-a$).
 $\left|\dfrac{1}{6}-\dfrac{a}{4}\right|=\dfrac{1}{3}\Leftrightarrow a=2$ hoặc $a=-\dfrac{2}{3}$.
 Theo hình, đường $y=ax^3+bx$ đi xuống dưới trục hoành ở gần $O$ nên $b<0$, do đó $a=2$, $b=-1$.
 Vậy $ab=-2$.
@@ -771,7 +789,8 @@ Bài giải:
 Theo hình, mỗi đường tròn có bán kính $R=20$ cm; hai tâm cách nhau $20\sqrt{2}=R\sqrt{2}$.
 Hai bán kính tới giao điểm tạo với đoạn nối tâm tam giác vuông cân, nên dây chung chắn cung $90^\circ$ trên mỗi đường tròn.
 Mỗi cánh hoa gồm hai hình viên phân chắn cung $90^\circ$: $2\left(\dfrac{\pi R^2}{4}-\dfrac{R^2}{2}\right)=2(100\pi-200)=200\pi-400$.
-Mỗi viên gạch có $16$ cánh: $S=16(200\pi-400)=3200\pi-6400\approx3653$.
+Mỗi viên gạch có $16$ cánh: $S=16(200\pi-400)$
+$=3200\pi-6400\approx3653$.
 Vậy diện tích hoa khoảng $3653\ \text{cm}^2$.
 
 [ẢNH: T1120000001396]
@@ -797,7 +816,8 @@ Vậy chi phí lát gạch khoảng $32{,}2$ triệu đồng.
 Sử dụng tích phân, tính thể tích khối cầu có bán kính $R$.
 Bài giải:
 Đặt tâm khối cầu tại $O$; thiết diện vuông góc với $Ox$ tại $x$ ($-R\le x\le R$) là hình tròn bán kính $\sqrt{R^2-x^2}$.
-$V=\pi\displaystyle\int_{-R}^{R}(R^2-x^2)\,dx=\pi\left.\left(R^2x-\dfrac{x^3}{3}\right)\right|_{-R}^{R}=\pi\left(2R^3-\dfrac{2R^3}{3}\right)=\dfrac{4}{3}\pi R^3$.
+$V=\pi\displaystyle\int_{-R}^{R}(R^2-x^2)\,dx=\pi\left.\left(R^2x-\dfrac{x^3}{3}\right)\right|_{-R}^{R}$
+$=\pi\left(2R^3-\dfrac{2R^3}{3}\right)=\dfrac{4}{3}\pi R^3$.
 Vậy $V=\dfrac{4}{3}\pi R^3$.
 
 [ẢNH: T112000000524]
@@ -835,7 +855,9 @@ Một nghệ nhân tại làng nghề đúc đồng, nhận chế tác các mẫ
 Bài giải:
 Đặt gốc ở tâm đôn, trục đôn là $Oy$; đường sinh là parabol $x=ky^2+15$ ($y\in[-25;25]$).
 Tại $y=25$ thì $x=20$: $625k+15=20\Leftrightarrow k=\dfrac{1}{125}$.
-$V=\pi\displaystyle\int_{-25}^{25}\left(\dfrac{y^2}{125}+15\right)^2dy=2\pi\int_0^{25}\left(\dfrac{y^4}{15625}+\dfrac{6y^2}{25}+225\right)dy=2\pi(125+1250+5625)=14000\pi$ (cm$^3$).
+$V=\pi\displaystyle\int_{-25}^{25}\left(\dfrac{y^2}{125}+15\right)^2dy$
+$=2\pi\displaystyle\int_0^{25}\left(\dfrac{y^4}{15625}+\dfrac{6y^2}{25}+225\right)dy$
+$=2\pi(125+1250+5625)=14000\pi$ (cm$^3$).
 Đổi: $14000\pi$ cm$^3=0{,}014\pi$ m$^3$; khối lượng đồng $0{,}014\pi\cdot8960\approx394{,}08$ kg.
 Chi phí: $394{,}08\cdot0{,}22+10\approx96{,}7$ (triệu đồng).
 Vậy tổng chi phí khoảng $96{,}7$ triệu đồng.
@@ -862,7 +884,9 @@ Bán kính cung $MN$: $IM=\sqrt{2^2+1{,}5^2}=2{,}5$; cung $MN$: $y=\sqrt{6{,}25-
 Tiếp tuyến tại $N$ vuông góc với $IN=(2;1{,}5)$ nên có hệ số góc $-\dfrac{4}{3}$.
 Cung parabol $NP$ đi qua $N(4;1{,}5)$, $P(5;1{,}5)$ nên có trục $x=4{,}5$: $y=k(x-4{,}5)^2+c$.
 $y'(4)=-k=-\dfrac{4}{3}\Rightarrow k=\dfrac{4}{3}$; $y(4)=1{,}5\Rightarrow c=\dfrac{7}{6}$.
-$V=\pi\displaystyle\int_0^4\left[6{,}25-(x-2)^2\right]dx+\pi\int_4^5\left[\dfrac{4}{3}(x-4{,}5)^2+\dfrac{7}{6}\right]^2dx\approx\pi(19{,}667+1{,}643)\approx66{,}9$.
+$V=\pi\displaystyle\int_0^4\left[6{,}25-(x-2)^2\right]dx$
+$+\displaystyle\pi\int_4^5\left[\dfrac{4}{3}(x-4{,}5)^2+\dfrac{7}{6}\right]^2dx$
+$\approx\pi(19{,}667+1{,}643)\approx66{,}9$.
 Vậy bình chứa tối đa khoảng $66{,}9$ lít.
 
 [ẢNH: T1120000001340]
@@ -888,7 +912,8 @@ Bài giải:
 Đặt $O$ là trung điểm $AB$, $AB$ nằm trên $Ox$: đường tròn đường kính $AB$ là $x^2+y^2=25$, $B(5;0)$.
 $BK=2$ nên $K(3;0)$; điểm của đường tròn nằm trên $K$ là $(3;4)$.
 Cung tâm $B$ đi qua $(3;4)$ có bán kính $\sqrt{2^2+4^2}=\sqrt{20}$: $(x-5)^2+y^2=20$, cắt $Ox$ tại $x=5-2\sqrt{5}$.
-Do đối xứng, $V=2V_{\text{phải}}$, với $V_{\text{phải}}=\pi\displaystyle\int_0^3(25-x^2)\,dx-\pi\int_{5-2\sqrt{5}}^{3}\left[20-(x-5)^2\right]dx$.
+Do đối xứng, $V=2V_{\text{phải}}$, với $V_{\text{phải}}$
+$=\pi\displaystyle\int_0^3(25-x^2)\,dx-\pi\int_{5-2\sqrt{5}}^{3}\left[20-(x-5)^2\right]dx$.
 $=\pi\left(66-\dfrac{80\sqrt{5}-112}{3}\right)=\dfrac{\pi(310-80\sqrt{5})}{3}$.
 $V=\dfrac{2\pi(310-80\sqrt{5})}{3}\approx275$.
 Vậy thể tích khoảng $275\ \text{cm}^3$.
@@ -912,7 +937,8 @@ Một cơ sở sản xuất làm những chiếc bể cá bằng thủy tinh có
 Bài giải:
 Mặt trong là mặt cầu bán kính $r=20$ cm, mặt ngoài bán kính $R=20{,}3$ cm; miệng bể cách tâm $10$ cm.
 Đặt tâm tại $O$, trục $Oz$ thẳng đứng; phần cầu bán kính $R_0$ từ đáy lên tới miệng ($z\le10$) có thể tích:
-$V(R_0)=\pi\displaystyle\int_{-R_0}^{10}(R_0^2-z^2)\,dz=\pi\left(\dfrac{2}{3}R_0^3+10R_0^2-\dfrac{1000}{3}\right)$.
+$V(R_0)=\pi\displaystyle\int_{-R_0}^{10}(R_0^2-z^2)\,dz$
+$=\pi\left(\dfrac{2}{3}R_0^3+10R_0^2-\dfrac{1000}{3}\right)$.
 Thể tích thuỷ tinh: $V(20{,}3)-V(20)=\pi\left[\dfrac{2}{3}(20{,}3^3-20^3)+10(20{,}3^2-20^2)\right]\approx1145$.
 Vậy cần khoảng $1145\ \text{cm}^3$ thuỷ tinh.
 
@@ -923,7 +949,9 @@ Một cơ sở sản xuất thiết bị cứu hộ chế tạo một chiếc ph
 Bài giải:
 Mặt cắt của phao là hình tròn có bán kính $\dfrac{35-25}{2}=5$ cm, tâm cách trục phao $\dfrac{35+25}{2}=30$ cm.
 Phao là khối sinh ra khi quay hình tròn $(x-30)^2+y^2=25$ quanh $Oy$.
-$V=\pi\displaystyle\int_{-5}^{5}\left[\left(30+\sqrt{25-y^2}\right)^2-\left(30-\sqrt{25-y^2}\right)^2\right]dy=120\pi\int_{-5}^{5}\sqrt{25-y^2}\,dy$.
+Đặt $u=\sqrt{25-y^2}$, ta có $(30+u)^2-(30-u)^2=120u$.
+$V=\pi\displaystyle\int_{-5}^{5}\left[(30+u)^2-(30-u)^2\right]dy$
+$=\displaystyle120\pi\int_{-5}^{5}\sqrt{25-y^2}\,dy$.
 $\displaystyle\int_{-5}^{5}\sqrt{25-y^2}\,dy$ là diện tích nửa hình tròn bán kính $5$, bằng $\dfrac{25\pi}{2}$, nên $V=1500\pi^2$ (cm$^3$).
 Khối lượng: $m=1500\pi^2\cdot0{,}05=75\pi^2\approx740$ g.
 Vậy khối lượng phao khoảng $0{,}74$ kg.
@@ -936,7 +964,8 @@ Vậy khối lượng phao khoảng $0{,}74$ kg.
 Trong không gian với hệ tọa độ $Oxyz$, gọi $H\left( a;b;c \right)$ là hình chiếu của điểm $A\left( 1;0;0 \right)$ lên mặt phẳng $\left( P \right):x-2y-2z+8=0$. Tính $a+b+c$.
 Bài giải:
 $\vec{n}=(1;-2;-2)$; $H=A+t\vec{n}=(1+t;\,-2t;\,-2t)$.
-$H\in(P)$: $(1+t)-2(-2t)-2(-2t)+8=0\Leftrightarrow9t+9=0\Leftrightarrow t=-1$.
+$H\in(P)$: $(1+t)-2(-2t)-2(-2t)+8=0$
+$\Leftrightarrow9t+9=0\Leftrightarrow t=-1$.
 Suy ra $H(0;2;2)$.
 Vậy $a+b+c=4$.
 
@@ -1077,7 +1106,9 @@ Trong số $45$ hệ nhóm máu được ghi nhận, ABO vẫn là hệ thống 
 Bài giải:
 Gọi $T$: truyền được máu.
 Người nhận O chỉ nhận từ O; A nhận từ O, A; B nhận từ O, B; AB nhận từ mọi nhóm.
-$P(T)=0{,}45\cdot0{,}45+0{,}2\cdot(0{,}45+0{,}2)+0{,}3\cdot(0{,}45+0{,}3)+0{,}05\cdot1=0{,}6075$.
+$P(T)=0{,}45\cdot0{,}45+0{,}2\cdot(0{,}45+0{,}2)$
+$+0{,}3\cdot(0{,}45+0{,}3)+0{,}05\cdot1$
+$=0{,}6075$.
 $P(\text{nhận O}|T)=\dfrac{0{,}45\cdot0{,}45}{0{,}6075}=\dfrac{1}{3}\approx33{,}3\%$.
 Vậy kết quả là $33{,}3$.
 
