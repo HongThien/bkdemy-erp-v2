@@ -83918,3 +83918,4 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Đo (Chrome headless, câu 5 chuyên đề 6 CKI):** ý a) b) đi khuôn phương án trắc nghiệm `.pv-opt` line-height 2 (34px) + khe 11px; thân câu 1,55 (26px).
 - **Sửa (`PrintView.tsx`):** đầu file chuyên đề = `BuoiMasthead` (logo BK, nhãn "Chuyên đề", Khối · bản) một lần, gọn (bỏ min-height 40mm); `BuoiMasthead` thêm prop `tag` / `sub` (mặc định như cũ). `.pv-doc-cd` line-height 1,4 cho cả thân câu và ý a) b), khe ý 2px. Chỉ áp chuyên đề.
 - **Kiểm:** 6 CKI 10 → 9 trang, 88/88 câu, ảnh trang 1 có masthead BK. `check:kien-truc`: 2 ✗ nợ cũ như trên, diff không thêm.
+- **Dựng lại 5 link PDF** (máy dựng `npm run worker` đã có người bật lại lúc 17:23, hàng chờ đã chạy hết — xếp lại 5 chuyên đề, xong sau 48 s): 6 → 7 trang / 67 câu · 6 CKI → 9 / 88 · 7 → 8 / 78 · 8 → 7 / 49 · 8 CKI → 10 / 89; mở PDF 6 CKI thấy masthead BK (in thành ảnh nên đọc chữ không ra — đừng kiểm masthead bằng trích chữ).
