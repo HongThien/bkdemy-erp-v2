@@ -69,7 +69,7 @@ export function pruneGhostBlankPages(container: HTMLElement) {
 // nên break-after:avoid của tiêu đề Nhóm / đầu card bị paged.js BỎ QUA ⇒ tiêu đề kẹt cuối trang, nội dung sang trang sau (14/36 trang ở
 // giáo trình 6S1 tắt LT+VD); giáo trình đủ LT/VD thì có 6 trang HOÀN TOÀN TRẮNG giữa tài liệu. Thử avoid trên card / trên section: TỆ HƠN
 // (thêm trang, hở ~50% trang, tiêu đề vẫn kẹt). Cách bền: dựng → tìm tiêu đề đứng CUỐI trang → ép NGẮT TRANG trước nó (class pv-ngat) → dựng lại.
-const TIEU_DE_SEL = '.pv-h-lt, .gtbk-card-head'
+const TIEU_DE_SEL = '.pv-h-lt, .gtbk-card-head, .pv-cd-h'
 // ⚠ paged.js đôi khi NHÂN ĐÔI tiêu đề/đầu card (đo 6S1: bản dựng 128 tiêu đề, nguồn 122) ⇒ KHÔNG định danh theo thứ tự trong bản dựng;
 // gắn khoá data-pvk vào nguồn TRƯỚC khi dựng, bản sao giữ nguyên khoá.
 export function danhSoTieuDe(html: string): string {
@@ -96,6 +96,8 @@ export function epNgatTruocTieuDe(html: string, keys: Iterable<number>): string 
   for (const k of keys) {
     const h = root.querySelector<HTMLElement>('[data-pvk="' + k + '"]'); if (!h) continue
     let tgt: Element = h.closest('.gtbk-card') ?? h.closest('.pv-sec') ?? h
+    // Chuyên đề dạng danh sách (Thùy 10/12): chủ đề → nhóm → dạng là các dòng tiêu đề liền nhau ⇒ ngắt trước dòng ĐẦU của cụm, giữ cả cụm đi với câu
+    if (h.classList.contains('pv-cd-h')) { while (tgt.previousElementSibling?.classList.contains('pv-cd-h')) tgt = tgt.previousElementSibling; tgt.classList.add('pv-ngat'); continue }
     const truoc = tgt.previousElementSibling
     if (tgt.classList.contains('gtbk-card') && truoc?.classList.contains('pv-sec') && truoc.querySelector('.pv-h-lt') && !truoc.querySelector('.pv-blk, .pv-box-lt, .pv-filelink')) tgt = truoc
     tgt.classList.add('pv-ngat')
@@ -667,6 +669,65 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
   // Mục kiến thức (sổ tay): khung ##VD in là "Câu N", số NỐI TIẾP cả tài liệu, không đếm lại mỗi mục (Thùy 05/12).
   const cauTruoc = new Map<string, number>()
   { let dem = 0; for (const b of bdm.buoi) for (const v of b.van_ban ?? []) { cauTruoc.set(v.phan_id, dem); dem += demViDu(v.noi_dung) } }
+  // ⭐ CHUYÊN ĐỀ in kiểu DANH SÁCH BÀI kèm phân loại (Thùy 10/12: "in chuyên đề ko giống tài liệu… thiên về danh sách các bài toán kèm phân loại"):
+  // không masthead / không ngắt trang mỗi chủ đề · nhóm + dạng chỉ là một dòng tiêu đề nhỏ · không khung "Bài tập tự luyện" · số bài chạy liên tục cả file.
+  if (taiLieu.loai === 'chuyen_de' && scope !== 'btvn') {
+    let dem = 0
+    const cauItemsDs = (cs: CauHoi[]) => itemsGomY(cs, { next: () => ++dem, gv, dong: () => 0, col: (c) => colByCau[c.ma_cau] ?? 1, cheDo: (c) => hinhCheDoByCau[c.ma_cau] },
+      (c, no) => ({ key: c.ma_cau, cols: colByCau[c.ma_cau] ?? 1, ...cauItemParts({ no, c, gv, cheDoHinh: hinhCheDoByCau[c.ma_cau], nguon: nguon?.[c.ma_cau] }) }))
+    const soLaMa = (i: number) => ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'][i] ?? String(i + 1)
+    return (
+      <div className="pv-doc pv-doc-cd" style={{ '--pv-accent': accent } as CSSProperties}>
+        {!onlyBuoiId && (
+          <div className="pv-cd-cover">
+            <div className="pv-cd-title">{taiLieu.ten}</div>
+            <div className="pv-cd-sub">KHỐI {taiLieu.khoi} · {gv ? 'BẢN GIÁO VIÊN' : 'BẢN HỌC SINH'}</div>
+          </div>
+        )}
+        {bdm.buoi.map((b, bi) => (
+          <section key={b.id} className="pv-cd-phan">
+            {b.tieu_de && <h2 className="pv-cd-h pv-cd-chude">{soLaMa(bi)}. <TenCT ten={b.tieu_de} /></h2>}
+            {lt && (b.van_ban ?? []).map((v) => (
+              <section key={v.phan_id} className="pv-sec">
+                <h3 className="pv-h-bt"><TenCT ten={v.tieu_de} /></h3>
+                <LyThuyetBody text={v.noi_dung} tuyChon={{ nhanViDu: 'Câu', viDuTruoc: cauTruoc.get(v.phan_id) ?? 0 }} />
+              </section>
+            ))}
+            {b.nhom.map((n) => (
+              <Fragment key={n.phan_id}>
+                <h3 className="pv-cd-h pv-cd-nhom">Nhóm {n.stt}: <TenCT ten={n.ten} /></h3>
+                {/* Lý thuyết / ví dụ vẫn in khi tài liệu BẬT (chuyên đề KHTN, sổ tay…) — chỉ bỏ khung card; chuyên đề nâng cao tắt cả hai ⇒ thuần danh sách. */}
+                {lt && n.hien_lt && n.ly_thuyet?.trim() && <LyThuyetBody text={n.ly_thuyet} />}
+                {lt && n.hien_lt && n.ly_thuyet_file_url && <a href={n.ly_thuyet_file_url} className="pv-filelink">📎 Tài liệu kèm</a>}
+                {n.dang_bai.filter((d) => d.caus.length || (lt && d.hien_lt && d.ly_thuyet?.trim()) || (vd && d.hien_vi_du && (d.vi_du?.trim() || d.vi_du_file_url))).map((d) => (
+                  <Fragment key={d.phan_id}>
+                    <h4 className="pv-cd-h pv-cd-dang">{n.stt}.{d.stt}. <TenCT ten={d.ten} /></h4>
+                    {lt && d.hien_lt && d.ly_thuyet?.trim() && <LyThuyetBody text={d.ly_thuyet} />}
+                    {vd && d.hien_vi_du && d.vi_du?.trim() && parseLyThuyetBlocks(d.vi_du).some((x) => x.loai !== 'text')
+                      ? <LyThuyetBody text={d.vi_du} />
+                      : vd && d.hien_vi_du && <LtBlock title="Ví dụ" lt={d.vi_du?.trim() || d.vi_du_file_url ? { noi_dung: d.vi_du ?? '', file_url: d.vi_du_file_url, ten_file: null } : null} />}
+                    {d.caus.length > 0 && <CauFlow items={cauItemsDs(caus(d.caus))} />}
+                  </Fragment>
+                ))}
+                {(n.chua_phan?.caus.length ?? 0) > 0 && (
+                  <Fragment>
+                    {n.dang_bai.length > 0 && <h4 className="pv-cd-h pv-cd-dang">Luyện thêm</h4>}
+                    <CauFlow items={cauItemsDs(caus(n.chua_phan!.caus))} />
+                  </Fragment>
+                )}
+              </Fragment>
+            ))}
+            {(b.chua_khop?.caus.length ?? 0) > 0 && (
+              <Fragment>
+                {b.tieu_de !== 'Chưa phân dạng' && <h4 className="pv-cd-h pv-cd-dang">Chưa phân dạng</h4>}
+                <CauFlow items={cauItemsDs(caus(b.chua_khop!.caus))} />
+              </Fragment>
+            )}
+          </section>
+        ))}
+      </div>
+    )
+  }
   return (
     <div className={`pv-doc${scope === 'btvn' ? ' pv-doc-btvn' : ''}`} style={{ '--pv-accent': accent } as CSSProperties}>
       {!onlyBuoiId && scope !== 'btvn' && taiLieu.loai !== 'giao_trinh_buoi' && (
@@ -1399,6 +1460,17 @@ export const CHROME_CSS = `
 // Style nội dung (pv-*) — dùng chung cho mọi trang paged.js.
 const CONTENT_CSS = `
 .pv-cover{text-align:center;padding-bottom:14px;margin:8mm 0 18px;border-bottom:2px solid var(--pv-accent,#E91E8C)}
+/* CHUYÊN ĐỀ dạng danh sách (Thùy 10/12): tiêu đề gọn, không ngắt trang giữa chủ đề, câu được chảy qua trang như giáo trình. */
+.pv-cd-cover{text-align:center;padding-bottom:6px;margin:2mm 0 8px;border-bottom:1.5px solid var(--pv-accent,#E91E8C)}
+.pv-cd-title{font-size:18px;font-weight:800;color:#23272b}
+.pv-cd-sub{color:#8a9097;font-size:11px;margin-top:2px;letter-spacing:1px}
+.pv-cd-phan{break-before:auto}
+.pv-cd-h{break-after:avoid;break-inside:avoid}
+.pv-cd-chude{font-size:15px;font-weight:800;color:#fff;background:var(--pv-accent,#E91E8C);padding:3px 10px;border-radius:5px;margin:12px 0 4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pv-cd-nhom{font-size:13.5px;font-weight:800;color:#2D9CDB;margin:9px 0 1px}
+.pv-cd-dang{font-size:12.5px;font-weight:700;font-style:italic;color:#203454;margin:5px 0 0;padding-left:8px;border-left:3px solid #cfe0f0}
+.pv-doc-cd .pv-cau{margin:6px 0;break-inside:auto}
+.pv-doc-cd .pv-cau .pv-math:first-child{break-after:avoid}
 .pv-title{font-size:25px;font-weight:800;color:#23272b}
 .pv-sub{color:#8a9097;font-size:12.5px;margin-top:5px;letter-spacing:1px}
 .pv-sec{margin-top:18px}
