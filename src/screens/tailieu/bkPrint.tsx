@@ -55,9 +55,10 @@ export const BK_PAGE_CSS = `
 // số ô = SỐ CÂU của đề. Bản GV bỏ bảng HS + lưới chấm. DÙNG CHUNG ET Đại (ETPrintView) + ET Hình
 // (HinhPrintView, Thùy 21/08: "làm giống bên Đại số đi, cứ sáng tạo thêm làm gì" — 1 component, không
 // tự vẽ header riêng cho Hình).
-export function ETHeaderBK({ title, ngay, lop, made, hoTen, soCau, gv, nhan = 'Bài test cuối giờ' }: {
+export function ETHeaderBK({ title, ngay, lop, made, hoTen, soCau, gv, nhan = 'Bài test cuối giờ', khongDcs }: {
   title: string; ngay: string; lop: string; made: string; hoTen?: string; soCau: number; gv: boolean
   nhan?: string   // nhãn góc trên (bổ trợ sau giờ: "Bài test bổ trợ" / "Bài luyện bổ trợ")
+  khongDcs?: boolean  // Thùy 10/12: phiếu LUYỆN bổ trợ không chấm ⇒ không in khối "Đánh giá từng câu" Đ/C/S (chỉ TEST mới nhập)
 }) {
   return (
     <div className="pv-bkh">
@@ -85,7 +86,7 @@ export function ETHeaderBK({ title, ngay, lop, made, hoTen, soCau, gv, nhan = 'B
           <div className="pv-bkh-field"><div className="pv-bkh-flbl">Mã đề</div><div className="pv-bkh-fval">{made || ' '}</div></div>
         </div>
       )}
-      {!gv && (
+      {!gv && !khongDcs && (
         <div className="pv-bkh-assess">
           <div className="pv-bkh-ahead"><div className="pv-bkh-atitle">Đánh giá từng câu</div><div className="pv-bkh-anote">Trợ giảng tích Đ / C / S cho mỗi câu</div></div>
           <div className="pv-bkh-grid">

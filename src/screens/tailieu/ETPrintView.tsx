@@ -46,7 +46,7 @@ const DEFAULT_TLN_LINES = 2
 // PREVIEW ngay trong màn tạo ET, chưa cần lưu (Thùy 07-31).
 // deRieng / nhanDe (Thùy 11/11, bổ trợ sau giờ "header giống ET, bản HS – GV như builder"): mỗi em 1 ĐỀ RIÊNG (câu khác nhau) in cùng khuôn ET.
 export type DeRiengET = { id: string; hoTen: string; caus: CauHoi[]; ch?: CauHinh }   // ch = cấu hình in riêng của đề (dòng/cột/hình)
-export default function ETPrintView({ id, onClose, headless, linkOnly, onFail, onReady, onRenderErr, perHS, fullOverride, varCauOverride, hinhOverride, deRieng, nhanDe }: { id: string; onClose: () => void; headless?: boolean; linkOnly?: boolean; onFail?: () => void; onReady?: () => void; onRenderErr?: (msg: string) => void; perHS?: { id: string; ho_ten: string; maDe: number }[]; fullOverride?: TaiLieuFull; varCauOverride?: Record<string, CauHoi>; hinhOverride?: EtHinh; deRieng?: DeRiengET[]; nhanDe?: { tieuDe: string; nhan: string; tlnTheoDong?: boolean } }) {
+export default function ETPrintView({ id, onClose, headless, linkOnly, onFail, onReady, onRenderErr, perHS, fullOverride, varCauOverride, hinhOverride, deRieng, nhanDe }: { id: string; onClose: () => void; headless?: boolean; linkOnly?: boolean; onFail?: () => void; onReady?: () => void; onRenderErr?: (msg: string) => void; perHS?: { id: string; ho_ten: string; maDe: number }[]; fullOverride?: TaiLieuFull; varCauOverride?: Record<string, CauHoi>; hinhOverride?: EtHinh; deRieng?: DeRiengET[]; nhanDe?: { tieuDe: string; nhan: string; tlnTheoDong?: boolean; khongDcs?: boolean } }) {
   const [full, setFull] = useState<TaiLieuFull | null>(null)
   const [err, setErr] = useState<string | null>(null)
   const [gv, setGv] = useState(false)
@@ -270,7 +270,7 @@ export default function ETPrintView({ id, onClose, headless, linkOnly, onFail, o
 // 3 MÃ ĐỀ (Thùy 07-31): đề gốc = câu phan 'custom'; đề 2/3 = thay từng câu bằng ma_cau trong etMaDe
 // (neo theo CÂU GỐC, đúng thứ tự gốc → cùng nhóm form → in ra 3 phiếu cấu trúc y hệt, khác câu). ET cũ
 // (không etMaDe / chưa đủ) → in 1 đề như trước (backward-compatible).
-function ETAllDe({ full, gv, varCau, perHS, hinhDe, deRieng, nhanDe }: { full: TaiLieuFull; gv: boolean; varCau: Record<string, CauHoi>; perHS?: { id: string; ho_ten: string; maDe: number }[]; hinhDe?: HinhDe | null; deRieng?: DeRiengET[]; nhanDe?: { tieuDe: string; nhan: string; tlnTheoDong?: boolean } }) {
+function ETAllDe({ full, gv, varCau, perHS, hinhDe, deRieng, nhanDe }: { full: TaiLieuFull; gv: boolean; varCau: Record<string, CauHoi>; perHS?: { id: string; ho_ten: string; maDe: number }[]; hinhDe?: HinhDe | null; deRieng?: DeRiengET[]; nhanDe?: { tieuDe: string; nhan: string; tlnTheoDong?: boolean; khongDcs?: boolean } }) {
   const ch = full.taiLieu.cau_hinh ?? {}
   if (deRieng) return <>{deRieng.map((d) => <div key={d.id} className="pv-de-recto"><ETDoc ten={full.taiLieu.ten} nhanh={full.taiLieu.nhanh} caus={d.caus} ch={{ ...ch, ...(d.ch ?? {}) }} gv={gv} hoTen={d.hoTen} nhanDe={nhanDe} /></div>)}</>
   const base = full.phans.find((p) => p.loai_phan === 'custom')?.caus ?? []
@@ -317,7 +317,7 @@ function ETAllDe({ full, gv, varCau, perHS, hinhDe, deRieng, nhanDe }: { full: T
   return <>{des.map((d, i) => <div key={i} className="pv-de-recto"><ETDoc ten={full.taiLieu.ten} nhanh={full.taiLieu.nhanh} caus={d.caus} ch={d.ch} hinh={d.hinh} gv={gv} badge={d.label} /></div>)}</>
 }
 
-function ETDoc({ ten, nhanh, caus, ch, hinh, gv, badge, hoTen, nhanDe }: { ten: string; nhanh?: string | null; caus: CauHoi[]; ch: CauHinh; hinh?: MucIn[]; gv: boolean; badge?: string; hoTen?: string; nhanDe?: { tieuDe: string; nhan: string; tlnTheoDong?: boolean } }) {
+function ETDoc({ ten, nhanh, caus, ch, hinh, gv, badge, hoTen, nhanDe }: { ten: string; nhanh?: string | null; caus: CauHoi[]; ch: CauHinh; hinh?: MucIn[]; gv: boolean; badge?: string; hoTen?: string; nhanDe?: { tieuDe: string; nhan: string; tlnTheoDong?: boolean; khongDcs?: boolean } }) {
   const lines = ch.btvnLinesByCau ?? {}
   // ⭐ 07-20: KHÔNG gom lại theo loại ở đây nữa. Thứ tự in = ĐÚNG `thu_tu` của DB (đã gom theo nhóm
   // từ lúc LƯU — sortETCaus trong ETScreen.luu). Trước đây gom ở render nên "Câu 3" trên giấy khác
@@ -362,7 +362,7 @@ function ETDoc({ ten, nhanh, caus, ch, hinh, gv, badge, hoTen, nhanDe }: { ten: 
     <AnhMmCtx.Provider value={ch.anhMmByCau ?? {}}>
     <AnhPhaiCtx.Provider value={anhPhaiCua(ch, nhanh)}>
     <div className="pv-et pv-et-bk">
-      <ETHeaderBK title={tenDe} ngay={ngayDe} lop={tenLop} made={made} hoTen={hoTen} soCau={caus.length + soBaiHinh} gv={gv} nhan={nhanDe?.nhan} />
+      <ETHeaderBK title={tenDe} ngay={ngayDe} lop={tenLop} made={made} hoTen={hoTen} soCau={caus.length + soBaiHinh} gv={gv} nhan={nhanDe?.nhan} khongDcs={nhanDe?.khongDcs} />
       {runs.map((run, ri) => (
         <section key={ri} className="pv-sec"><h2 className="pv-h-dang">Phần {part()} · {GLBL[run.g]}</h2>
           {chiaTln(run.g, run.items).map((k, ki) => k.bang ? (
