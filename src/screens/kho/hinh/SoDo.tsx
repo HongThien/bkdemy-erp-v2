@@ -485,7 +485,7 @@ function DetailBaiToan({ L, bt, onSua, onTaoKeTiep, onChon, onClose, reload }: {
                   {v.de_bai && <div className="text-[15px] leading-relaxed text-slate-700"><MathText>{deBaiHienThi(v.de_bai)}</MathText></div>}
                   {v.anh && <img src={v.anh} alt="" className="mt-1 max-h-44 rounded border border-slate-100 bg-white object-contain" />}
                   {v.loi_giai && !loiGiaiDungDuoc(v) && <NhanChuaDuyet />}
-                  {v.loi_giai && <div className="mt-1 rounded bg-white/70 p-1.5 text-[14px] leading-relaxed text-slate-600"><MathText>{v.loi_giai}</MathText></div>}
+                  {v.loi_giai && <div className="lg-dong mt-1 rounded bg-white/70 p-1.5 text-[14px] leading-relaxed text-slate-600"><MathText>{v.loi_giai}</MathText></div>}
                 </div>
               ))}
 

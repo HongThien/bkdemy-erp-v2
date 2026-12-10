@@ -290,7 +290,7 @@ export default function HinhLuyenChuaPhanTab({ khoi, onChanged }: { khoi: string
                     </div>
                     {y.dap_an && <div className="mt-2 rounded-md bg-emerald-50 px-2.5 py-1 text-[14px] font-semibold"><span className="mr-1 text-[11px] font-semibold uppercase text-emerald-700">Đáp án</span><MathText className="inline">{y.dap_an}</MathText></div>}
                     {y.loi_giai
-                      ? <div className="mt-2 rounded-lg border border-emerald-200 bg-emerald-50/50 p-3 text-[14px] leading-relaxed"><MathText>{y.loi_giai}</MathText></div>
+                      ? <div className="lg-dong mt-2 rounded-lg border border-emerald-200 bg-emerald-50/50 p-3 text-[14px] leading-relaxed"><MathText>{y.loi_giai}</MathText></div>
                       : <div className="mt-2 text-[12px] text-rose-500">chưa có lời giải</div>}
                     <div className="mt-2.5 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-2.5">
                       {!motY && !y.anh_de && <span className="text-[11.5px] text-slate-400">không dựng thêm — dùng hình bên cạnh</span>}

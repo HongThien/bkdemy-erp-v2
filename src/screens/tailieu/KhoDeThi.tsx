@@ -995,7 +995,7 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
                   {m.loi_giai && (
                     <details open={coBang ? hienLG : undefined} className="mt-1 pl-6 text-[12.5px] text-slate-600">
                       <summary className="cursor-pointer text-[12px] text-slate-400">Lời giải ý {'abcd'[i]}</summary>
-                      <div className="mt-1"><ChuMon mon={mon}>{m.loi_giai}</ChuMon></div>
+                      <div className="lg-dong mt-1"><ChuMon mon={mon}>{m.loi_giai}</ChuMon></div>
                     </details>
                   )}
                 </div>
@@ -1022,13 +1022,13 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
                     : <span className="text-[12px] text-slate-400">chưa có lời giải</span>}
                   {c.loai_cau === 'tu_luan' && <span className="text-[11.5px] text-slate-400" title="Câu tự luận giữ nguyên để in; học sinh không làm câu này trên app">tự luận — chỉ in</span>}
                 </div>
-                {coLG && hienLG && <div className="mt-2 rounded-lg border-l-[3px] border-indigo-300 bg-slate-50 px-3 py-2 text-[13.5px] leading-relaxed text-slate-700"><ChuMon mon={mon} hinh={nd?.anh_dap_an} hinhClassName="mt-2 max-h-72 rounded border border-slate-200">{nd?.loi_giai}</ChuMon></div>}
+                {coLG && hienLG && <div className="lg-dong mt-2 rounded-lg border-l-[3px] border-indigo-300 bg-slate-50 px-3 py-2 text-[13.5px] leading-relaxed text-slate-700"><ChuMon mon={mon} hinh={nd?.anh_dap_an} hinhClassName="mt-2 max-h-72 rounded border border-slate-200">{nd?.loi_giai}</ChuMon></div>}
               </div>
             )
           })() : (nd?.loi_giai || nd?.anh_dap_an) && (
             <details open={!!soTay} className="mt-2 rounded-lg bg-slate-50 px-3 py-1.5 text-[13px] text-slate-700">
               <summary className="cursor-pointer text-[12px] font-medium text-slate-500">Lời giải</summary>
-              <div className="mt-1"><ChuMon mon={mon} hinh={nd?.anh_dap_an} hinhClassName="mt-2 max-h-72 rounded border border-slate-200">{nd?.loi_giai}</ChuMon></div>
+              <div className="lg-dong mt-1"><ChuMon mon={mon} hinh={nd?.anh_dap_an} hinhClassName="mt-2 max-h-72 rounded border border-slate-200">{nd?.loi_giai}</ChuMon></div>
             </details>
           )}
         </>)

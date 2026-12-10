@@ -123,7 +123,7 @@ export default function ChoDuyetPanel({ onClose }: { onClose: () => void }) {
                             </div>
                             <div>
                               <div className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-slate-400">Lời giải</div>
-                              {r.loi_giai ? <MathText>{r.loi_giai}</MathText> : <span className="text-[13px] text-slate-300">(không có)</span>}
+                              {r.loi_giai ? <MathText className="lg-dong">{r.loi_giai}</MathText> : <span className="text-[13px] text-slate-300">(không có)</span>}
                             </div>
                           </div>
                           <div className="mt-3 flex items-center justify-end gap-2 border-t border-slate-100 pt-3">

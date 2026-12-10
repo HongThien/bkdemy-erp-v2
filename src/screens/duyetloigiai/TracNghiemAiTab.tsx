@@ -211,7 +211,7 @@ export default function TracNghiemAiTab({ mon, khoi }: { mon: string; khoi: stri
                       <MathText>{r.noi_dung}</MathText>
                       {r.anh_de && <img src={r.anh_de} alt="" className="mt-2 max-h-48 rounded border border-slate-200" />}
                       {r.loi_giai && (
-                        <div className="mt-2 rounded-lg bg-slate-50 px-2.5 py-2 text-[13px] text-slate-600 ring-1 ring-slate-200">
+                        <div className="lg-dong mt-2 rounded-lg bg-slate-50 px-2.5 py-2 text-[13px] text-slate-600 ring-1 ring-slate-200">
                           <div className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-slate-400">Lời giải trong kho</div>
                           <MathText>{r.loi_giai}</MathText>
                         </div>

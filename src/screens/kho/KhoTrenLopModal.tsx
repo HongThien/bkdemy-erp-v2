@@ -240,7 +240,7 @@ function SoanCau({ vai, cau, onHuy, onLuu }: { vai: VaiLop; cau: CauLop | null; 
             {f.anh_de && <img src={f.anh_de} alt="" className="mt-1.5 max-h-48 rounded border" />}
             {tn && <ul className="mt-1 grid grid-cols-2 gap-x-3 text-[13px]">{lc.map((o, i) => <li key={i} className={f.dap_an === 'ABCD'[i] ? 'font-semibold text-emerald-700' : ''}><b className="mr-1">{'ABCD'[i]}.</b><MathText>{o}</MathText></li>)}</ul>}
             {!tn && f.dap_an && <div className="mt-1 text-[12.5px]">Đáp án: <b><MathText>{f.dap_an}</MathText></b></div>}
-            {f.loi_giai && <div className="mt-2 border-t border-slate-200 pt-2 text-[12.5px] leading-relaxed text-slate-700 whitespace-pre-wrap"><MathText>{f.loi_giai}</MathText></div>}
+            {f.loi_giai && <div className="lg-dong mt-2 border-t border-slate-200 pt-2 text-[12.5px] leading-relaxed text-slate-700 whitespace-pre-wrap"><MathText>{f.loi_giai}</MathText></div>}
             {f.anh_dap_an && <img src={f.anh_dap_an} alt="" className="mt-1.5 max-h-48 rounded border" />}
           </div>
         </div>

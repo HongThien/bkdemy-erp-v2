@@ -32,7 +32,7 @@ function DapAnTest({ baiTestId }: { baiTestId: string }) {
                 {k.noi_dung && <div><MathText>{k.noi_dung}</MathText></div>}
                 {k.anh_de && <img src={k.anh_de} alt="hình của câu" className="mt-1 max-h-[200px] max-w-full rounded border border-slate-200 bg-white" />}
                 {(k.lua_chon ?? []).length > 0 && <div className="mt-1">{(k.lua_chon ?? []).map((lc, i) => <div key={i}><b>{'ABCDEF'[i]}.</b> <MathText>{lc}</MathText></div>)}</div>}
-                {k.loi_giai && <div className="mt-1 border-t border-dashed border-[#D8DEEC] pt-1"><b>Lời giải:</b> <MathText>{k.loi_giai}</MathText></div>}
+                {k.loi_giai && <div className="mt-1 border-t border-dashed border-[#D8DEEC] pt-1"><b>Lời giải:</b> <MathText className="lg-dong">{k.loi_giai}</MathText></div>}
               </div>
             </details>
           </div>

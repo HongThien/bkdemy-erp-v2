@@ -185,7 +185,7 @@ export default function GanMauDungSai({ lo, onClose, onDoiBanDo, nutChe }: { lo:
                               ? <span className="rounded-md bg-emerald-50 px-2 py-0.5 font-medium text-emerald-800"><TenCT ten={m.ten_dang ?? m.ma_dang} />{m.ten_chuyen_de ? <span className="font-normal text-emerald-700/80"> · <TenCT ten={m.ten_chuyen_de} /></span> : null}</span>
                               : <span className="rounded-md bg-slate-100 px-2 py-0.5 text-slate-500">chưa gán dạng</span>}
                           </div>
-                          {xemGiai && m.loi_giai && <div className="mt-2 border-t border-slate-100 pl-6 pt-2 text-[13px] text-slate-600"><MathText>{m.loi_giai}</MathText></div>}
+                          {xemGiai && m.loi_giai && <div className="lg-dong mt-2 border-t border-slate-100 pl-6 pt-2 text-[13px] text-slate-600"><MathText>{m.loi_giai}</MathText></div>}
                         </button>
                       </li>
                     )

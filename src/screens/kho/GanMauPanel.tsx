@@ -176,7 +176,7 @@ function GanMauCau({ lo, onClose, onDoiBanDo, nutChe }: { lo: LoGanMau; onClose:
                 {xemGiai && (
                   <div className="mt-2 rounded-xl border border-slate-200 bg-white p-4 text-[14px] text-slate-700">
                     <div><b>Đáp án:</b> {cau.dap_an ? <MathText>{cau.dap_an}</MathText> : <span className="text-slate-400">chưa có</span>}</div>
-                    <div className="mt-2"><b>Lời giải:</b> {cau.loi_giai ? <MathText>{cau.loi_giai}</MathText> : <span className="text-slate-400">chưa có</span>}</div>
+                    <div className="mt-2"><b>Lời giải:</b> {cau.loi_giai ? <MathText className="lg-dong">{cau.loi_giai}</MathText> : <span className="text-slate-400">chưa có</span>}</div>
                   </div>
                 )}
               </div>

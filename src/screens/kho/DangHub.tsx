@@ -835,7 +835,7 @@ export function CauEditor({ item, label, onChange, onToggle, fill }: {
       <div className={`${box} text-slate-800`}><span className={ilbl}>Đáp án</span><MathText>{item.dap_an || '—'}</MathText></div>
     )
     const lgImg = <ImageSlot url={item.anhDapAn} label="Ảnh giải" onChange={(v) => onChange({ anhDapAn: v })} />
-    const lgBox = (full: boolean) => <div className={`${box} text-slate-700 ${full ? 'min-h-0 flex-1 overflow-auto' : ''}`}><span className={ilbl}>Lời giải</span><MathText>{item.loi_giai || '—'}</MathText></div>
+    const lgBox = (full: boolean) => <div className={`lg-dong ${box} text-slate-700 ${full ? 'min-h-0 flex-1 overflow-auto' : ''}`}><span className={ilbl}>Lời giải</span><MathText>{item.loi_giai || '—'}</MathText></div>
     // Quy tắc ảnh: ảnh đề DƯỚI đề–TRÊN đáp án · ảnh giải TRÊN CÙNG phần lời giải.
     // FILL: trái = đề + ảnh đề + đáp án · phải = ảnh giải + lời giải (tận dụng bề ngang)
     if (fill) return (

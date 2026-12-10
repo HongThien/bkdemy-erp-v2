@@ -386,7 +386,7 @@ function MenhDeRow({ r, h, mon, bdm, busyAll, onVa }: { r: Row; h: MenhDeHop; mo
             <button onClick={() => setSuaLg((v) => !v)} className="font-medium text-slate-400 hover:text-indigo-600">{suaLg ? '✓ Xong lời giải' : lg ? '✎ Lời giải' : '+ Lời giải'}</button>
           </div>
           {suaLg ? <div className="mt-1.5"><SolutionField value={lg} onChange={setLg} taClassName={`${inp} min-h-[90px] font-mono text-[13px]`} /></div>
-            : lg ? <div className="mt-1.5 rounded-md bg-slate-50/70 px-2.5 py-1.5 text-[13px] text-slate-700"><MathText>{lg}</MathText></div> : null}
+            : lg ? <div className="lg-dong mt-1.5 rounded-md bg-slate-50/70 px-2.5 py-1.5 text-[13px] text-slate-700"><MathText>{lg}</MathText></div> : null}
           {err && <p className="mt-1.5 text-xs text-rose-600">{err}</p>}
         </div>
         <div className="flex shrink-0 flex-col items-end gap-1">

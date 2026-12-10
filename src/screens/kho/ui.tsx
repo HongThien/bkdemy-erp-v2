@@ -291,6 +291,7 @@ const docTab = (mac_dinh: LoiGiaiTab): LoiGiaiTab => {
 export function LoiGiaiXem({ raw, className, mac_dinh = 'loi_giai', caHai = true, nho = true, chiLoiGiai = false, hinh }: { raw: unknown; className?: string; mac_dinh?: LoiGiaiTab; caHai?: boolean; nho?: boolean; chiLoiGiai?: boolean; hinh?: string | null }) {
   const [tab, setTab] = useState<LoiGiaiTab>(() => (nho ? docTab(mac_dinh) : mac_dinh))
   const text = epChuoi(raw)
+  const cls = `lg-dong ${className ?? ''}`   // giãn dòng lời giải = dòng đơn + 20% (index.css, Thùy 10/12)
   const anhDuoi = (url: string) => <img src={url} alt="" className="mt-2 max-h-64 rounded border border-slate-200 bg-white object-contain" />
   if (!text.trim()) return hinh ? anhDuoi(hinh) : null
   const buoc = coKhuonBuoc(text)
@@ -298,9 +299,9 @@ export function LoiGiaiXem({ raw, className, mac_dinh = 'loi_giai', caHai = true
   const hinhPhai = hinh && buoc ? htmlHinhPhai(hinh) : ''
   const t = tach2Phan(text)
   if (!t) return buoc
-    ? <div className={className}><div className="katex-text lgb-khung" dangerouslySetInnerHTML={{ __html: hinhPhai + htmlKhuonBuoc(text) }} /></div>
-    : <><MathText className={className}>{text}</MathText>{hinhDuoi}</>
-  if (chiLoiGiai) return <div className={className}><div className="katex-text lgb-khung" dangerouslySetInnerHTML={{ __html: t.truoc_html + hinhPhai + t.p2_html }} />{hinhDuoi}</div>
+    ? <div className={cls}><div className="katex-text lgb-khung" dangerouslySetInnerHTML={{ __html: hinhPhai + htmlKhuonBuoc(text) }} /></div>
+    : <><MathText className={cls}>{text}</MathText>{hinhDuoi}</>
+  if (chiLoiGiai) return <div className={cls}><div className="katex-text lgb-khung" dangerouslySetInnerHTML={{ __html: t.truoc_html + hinhPhai + t.p2_html }} />{hinhDuoi}</div>
   const chon = (k: LoiGiaiTab) => { setTab(k); if (nho) { try { localStorage.setItem(LS_LG_TAB, k) } catch { /* bỏ qua */ } } }
   const html = tab === 'huong_dan'
     ? t.truoc_html + `<div class="lg-tieude">Phần 1. Hướng dẫn</div><div class="lg-p1">${t.p1_html}</div>`
@@ -308,7 +309,7 @@ export function LoiGiaiXem({ raw, className, mac_dinh = 'loi_giai', caHai = true
       ? t.truoc_html + `<div class="lg-tieude">Phần 2. Trình bày</div>${hinhPhai}${t.p2_html}`
       : t.truoc_html + `<div class="lg-tieude">Phần 1. Hướng dẫn</div><div class="lg-p1">${t.p1_html}</div><div class="lg-tieude lg-tieude2">Phần 2. Trình bày</div>${hinhPhai}${t.p2_html}`
   return (
-    <div className={className}>
+    <div className={cls}>
       <div className="mb-1.5 flex w-fit gap-0.5 rounded-lg bg-slate-100 p-0.5 text-[11.5px]">
         {([['loi_giai', '📝 Lời giải'], ['huong_dan', '💡 Hướng dẫn'], ['ca_hai', '📑 Cả 2']] as [LoiGiaiTab, string][]).filter(([k]) => caHai || k !== 'ca_hai').map(([k, nhan]) => (
           <button key={k} type="button" onClick={() => chon(k)}

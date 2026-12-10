@@ -53,6 +53,14 @@ html { touch-action: manipulation; -webkit-text-size-adjust: 100%; text-size-adj
 .lg-y + .lg-y { margin-top: .9em; }
 .lg-ynhan { display: inline-block; font-weight: 700; padding: 0 .6em; border-radius: 999px; background: rgba(37,99,235,.12); color: #1d4ed8; margin-bottom: .4em; }
 .lg-ds > * + * { margin-top: .5em; }
+/* ⭐ LỜI GIẢI / ĐÁP ÁN — giãn dòng = dòng đơn + 20% (Thùy 10/12 "bỏ quy tắc cách dòng… tăng khoảng cách giữa 2 dòng thêm 20%", "mọi chỗ đáp án… câu hỏi trong kho cũng thế"):
+   line-height 1,4 và BỎ khe 0,55 dòng giữa các dòng (.mline + .mline). Chỉ trước ý b) c)… còn khe nhỏ. Áp cho mọi khối lời giải:
+   lg-dong (LoiGiaiXem tự gắn; chỗ hiện lời giải bằng MathText trực tiếp gắn ở khung bọc) · pv-loigiai (bản in GV) · hp-giai (bản in Hình).
+   Đè cả lg-hinh (1,65) và khuôn Bước .lgb (1,7). Thân câu hỏi KHÔNG đổi. */
+:is(.lg-dong, .pv-loigiai, .hp-giai) .katex-text, .katex-text.lg-dong,
+:is(.lg-dong, .pv-loigiai, .hp-giai) :is(.lg-hinh, .lgb), :is(.lg-hinh, .lgb).lg-dong { line-height: 1.4; }
+:is(.lg-dong, .pv-loigiai, .hp-giai) .mline + .mline, .lg-dong.katex-text .mline + .mline { margin-top: 0 !important; }
+:is(.lg-dong, .pv-loigiai, .hp-giai) .mline.lg-cach-y, .lg-dong.katex-text .mline.lg-cach-y { margin-top: .35em !important; }
 .lg-the { border: 1px solid rgba(100,116,139,.32); border-radius: 12px; overflow: hidden; background: rgba(255,255,255,.7); }
 .lg-the-nhan { font-size: .78em; font-weight: 700; padding: .3em .75em; background: rgba(100,116,139,.12); color: #334155; }
 .lg-k-mc .lg-the-nhan { background: rgba(245,158,11,.16); color: #b45309; }

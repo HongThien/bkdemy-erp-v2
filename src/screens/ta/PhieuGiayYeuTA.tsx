@@ -73,7 +73,7 @@ function PhieuInBody({ bai }: { bai: BaiInGiay }) {
           <h2 className="mb-2 border-b border-slate-400 pb-1 text-[15px] font-bold">ĐÁP ÁN (dành cho thầy cô) — {bai.hs.ho_ten} · {ddmmVN(bai.ngay)}</h2>
           <div className="mb-3 flex flex-wrap gap-x-5 gap-y-1 text-[14px]">{bai.caus.map((k) => <span key={k.id}>{k.thu_tu}. <b>{String(k.dap_an_key ?? '—')}</b></span>)}</div>
           {bai.caus.filter((k) => k.loi_giai).map((k) => (
-            <div key={k.id} className="bk-cau mb-2 text-[12.5px]"><b>Câu {k.thu_tu}{k.dap_an_key == null ? '' : ` (${String(k.dap_an_key)})`}:</b> <MathText>{k.loi_giai}</MathText></div>
+            <div key={k.id} className="bk-cau mb-2 text-[12.5px]"><b>Câu {k.thu_tu}{k.dap_an_key == null ? '' : ` (${String(k.dap_an_key)})`}:</b> <MathText className="lg-dong">{k.loi_giai}</MathText></div>
           ))}
           <p className="mt-3 text-[11.5px] italic text-slate-600">Chấm xong: ERP → Xếp bổ trợ yếu → Đang diễn ra → "Nhập KQ" của phiếu này, bấm lại đáp án em đã khoanh — máy tự chấm và tính vào tiến độ ca.</p>
         </div>

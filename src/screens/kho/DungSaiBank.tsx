@@ -301,7 +301,7 @@ export function DungSaiModal({ cau, dangChinhMoi, tbl, dangOpts, onClose, onSave
             <textarea ref={lgRef} value={loiGiai} onChange={(e) => setLoiGiai(e.target.value)}
               onPaste={(e) => { const f = Array.from(e.clipboardData.files).find((x) => x.type.startsWith('image/')); if (f) { e.preventDefault(); void insertImageAtCursor(f, lgRef, loiGiai, setLoiGiai).catch((err: any) => alert('Upload ảnh lỗi: ' + (err?.message ?? err))) } }}
               className={`${inp} h-20 leading-relaxed`} />
-            {loiGiai.trim() && <div className="mt-1 rounded-lg bg-slate-50 px-3 py-2 text-[14px] text-slate-700"><MathText>{loiGiai}</MathText></div>}
+            {loiGiai.trim() && <div className="lg-dong mt-1 rounded-lg bg-slate-50 px-3 py-2 text-[14px] text-slate-700"><MathText>{loiGiai}</MathText></div>}
           </div>
         </div>
         <div className="flex justify-end gap-2 border-t border-slate-200 px-5 py-3">

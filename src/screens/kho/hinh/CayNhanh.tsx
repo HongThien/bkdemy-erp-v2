@@ -751,7 +751,7 @@ function TabKho({ gocId, L, khoi, coBai, onMo }: { gocId: string; L: Luoi; khoi:
                       </>}
                     </div>
                     {dangMo && y.loi_giai && (
-                      <div className="mt-2 border-t border-slate-200 pt-2 text-[14px] leading-relaxed text-slate-700"><MathText>{y.loi_giai}</MathText></div>)}
+                      <div className="lg-dong mt-2 border-t border-slate-200 pt-2 text-[14px] leading-relaxed text-slate-700"><MathText>{y.loi_giai}</MathText></div>)}
                     {dangMo && y.anh_de && <img src={y.anh_de} alt="" className="mt-2 max-h-64 rounded border border-violet-200 bg-white object-contain" />}
                   </div>))}
                 <button onClick={() => setMo(dangMo ? null : c.id)} className="text-[12.5px] font-medium text-teal-700 hover:underline">
@@ -1253,7 +1253,7 @@ function FormBai({ L, sua, sau, nhanhMacDinh, gocId, nhanhs, bais, doSau, ban, o
           <div>
             <div className="mb-1 flex items-center justify-between"><NhanO>Lời giải / đáp án</NhanO><OcrButton onText={(t) => setLg((p) => (p ? p + '\n' : '') + t)} /></div>
             <textarea className={inpCls + ' h-56 font-mono text-[12.5px]'} value={lg} onChange={(e) => setLg(e.target.value)} placeholder="Lời giải chi tiết…" />
-            {lg.trim() && <div className="mt-1 max-h-64 overflow-auto rounded-md border border-emerald-200 bg-emerald-50/60 p-2 text-[13px]"><MathText>{lg}</MathText></div>}
+            {lg.trim() && <div className="lg-dong mt-1 max-h-64 overflow-auto rounded-md border border-emerald-200 bg-emerald-50/60 p-2 text-[13px]"><MathText>{lg}</MathText></div>}
           </div>
         </div>
         <div className="mt-4 flex items-center justify-end gap-2">
