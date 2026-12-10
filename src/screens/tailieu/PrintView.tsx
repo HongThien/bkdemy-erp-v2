@@ -679,10 +679,8 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
     return (
       <div className="pv-doc pv-doc-cd" style={{ '--pv-accent': accent } as CSSProperties}>
         {!onlyBuoiId && (
-          <div className="pv-cd-cover">
-            <div className="pv-cd-title">{taiLieu.ten}</div>
-            <div className="pv-cd-sub">KHỐI {taiLieu.khoi} · {gv ? 'BẢN GIÁO VIÊN' : 'BẢN HỌC SINH'}</div>
-          </div>
+          // Đầu tài liệu = masthead BK (logo + nhãn) MỘT lần ở đầu file — Thùy 10/12 "header tài liệu vẫn phải có thông tin BK"
+          <BuoiMasthead title={taiLieu.ten} tag="Chuyên đề" sub={`Khối ${taiLieu.khoi}  ·  ${gv ? 'Bản giáo viên' : 'Bản học sinh'}`} />
         )}
         {bdm.buoi.map((b, bi) => (
           <section key={b.id} className="pv-cd-phan">
@@ -886,9 +884,9 @@ function BuoiBlock({ buoi, gv, scope, lt = true, docTitle, ltCd, tenCd, linesByC
 
 // Masthead buổi (dùng chung giáo trình cũ + bản đồ mới): khung gradient bo góc · logo thật · pill Buổi/Bài luyện ·
 // tiêu đề chủ đề · dòng phụ = Lớp · Ngày · huy hiệu tròn "BUỔI N" bên phải. (Redesign v2 08-08 — mockup BK Buổi10 v2.)
-function BuoiMasthead({ title, lopTen = '', ngayPhat = '' }: { title: string; lopTen?: string; ngayPhat?: string }) {
+function BuoiMasthead({ title, lopTen = '', ngayPhat = '', tag = 'Bài luyện', sub: subRieng }: { title: string; lopTen?: string; ngayPhat?: string; tag?: string; sub?: string }) {
   const { num, heading } = parseBuoiTitle(title || '')
-  const sub = [lopTen && `Lớp ${lopTen}`, ngayPhat && `Ngày ${ngayPhat}`].filter(Boolean).join('  ·  ')
+  const sub = subRieng ?? [lopTen && `Lớp ${lopTen}`, ngayPhat && `Ngày ${ngayPhat}`].filter(Boolean).join('  ·  ')
   const logoUrl = location.origin + '/Logo.png' // logo THẬT của trung tâm (không dùng ô vuông placeholder mockup)
   return (
       <div className={`gtbk-mh${num ? '' : ' gtbk-mh-nobadge'}`}>
@@ -897,7 +895,7 @@ function BuoiMasthead({ title, lopTen = '', ngayPhat = '' }: { title: string; lo
           <div className="gtbk-mh-brand"><img className="gtbk-mh-logo" src={logoUrl} alt="BK Academy" /></div>
           <div className="gtbk-mh-kicker">
             {num && <span className="gtbk-mh-pill">Buổi {num}</span>}
-            <span className="gtbk-mh-tag">Bài luyện</span>
+            <span className="gtbk-mh-tag">{tag}</span>
           </div>
           <h1 className="gtbk-mh-title">{heading}</h1>
           {sub && <div className="gtbk-mh-sub">{sub}</div>}
@@ -1461,9 +1459,13 @@ export const CHROME_CSS = `
 const CONTENT_CSS = `
 .pv-cover{text-align:center;padding-bottom:14px;margin:8mm 0 18px;border-bottom:2px solid var(--pv-accent,#E91E8C)}
 /* CHUYÊN ĐỀ dạng danh sách (Thùy 10/12): tiêu đề gọn, không ngắt trang giữa chủ đề, câu được chảy qua trang như giáo trình. */
-.pv-cd-cover{text-align:center;padding-bottom:6px;margin:2mm 0 8px;border-bottom:1.5px solid var(--pv-accent,#E91E8C)}
-.pv-cd-title{font-size:18px;font-weight:800;color:#23272b}
-.pv-cd-sub{color:#8a9097;font-size:11px;margin-top:2px;letter-spacing:1px}
+/* Giãn dòng = dòng đơn + 20% (Thùy 10/12 "tăng khoảng cách giữa 2 dòng thêm 20%, không cách dòng như này"): cả thân câu lẫn ý a) b) —
+   ý a) b) mặc định theo khuôn phương án trắc nghiệm (line-height 2 + khe 11px) ⇒ hở quá. Masthead BK gọn (không chừa chiều cao cho huy hiệu buổi). */
+.pv-doc-cd{line-height:1.4}
+.pv-doc-cd .pv-opt{line-height:1.4}
+.pv-doc-cd .pv-opts{row-gap:2px;margin-top:2px}
+.pv-doc-cd .gtbk-mh{min-height:0;padding:4mm 6mm;margin:1mm 0 3mm}
+.pv-doc-cd .gtbk-mh-title{font-size:18pt}
 .pv-cd-phan{break-before:auto}
 .pv-cd-h{break-after:avoid;break-inside:avoid}
 .pv-cd-chude{font-size:15px;font-weight:800;color:#fff;background:var(--pv-accent,#E91E8C);padding:3px 10px;border-radius:5px;margin:12px 0 4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
