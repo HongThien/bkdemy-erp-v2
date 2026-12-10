@@ -1,10 +1,95 @@
-# PHẦN 1. ỨNG DỤNG ĐẠO HÀM
+# PHẦN 1. KIẾN THỨC CẦN NHỚ
 
-### 1.1. Viết phương trình tiếp tuyến tại điểm có hoành độ $x_0$
+### 1.1. Ứng dụng đạo hàm
 
 ##TC
 Tiếp tuyến của đồ thị $y=f(x)$ tại điểm có hoành độ $x_0$: $y=f'(x_0)(x-x_0)+f(x_0)$.
 Đạo hàm của hàm phân thức bậc nhất: $\left(\dfrac{ax+b}{cx+d}\right)'=\dfrac{ad-bc}{(cx+d)^2}$.
+Đồ thị $y=\dfrac{ax+b}{cx+d}$ có tiệm cận đứng $x=-\dfrac{d}{c}$ và tiệm cận ngang $y=\dfrac{a}{c}$.
+Khoảng cách từ $M(x_0;y_0)$ đến đường thẳng $x=m$ là $|x_0-m|$, đến đường thẳng $y=n$ là $|y_0-n|$.
+Khoảng cách từ $M(x_0;y_0)$ đến đường thẳng $\Delta:Ax+By+C=0$ là $d(M,\Delta)=\dfrac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}$.
+Bất đẳng thức Cô-si: $u+v\ge2\sqrt{uv}$ với $u,v\ge0$; dấu "$=$" xảy ra khi $u=v$.
+Hàm số $y=ax^2+bx+c$ với $a<0$ đạt giá trị lớn nhất tại $x=-\dfrac{b}{2a}$; với $a>0$ đạt giá trị nhỏ nhất tại $x=-\dfrac{b}{2a}$.
+
+##CY
+Nhớ so sánh với giá trị tại các đầu mút của đoạn. Thi trắc nghiệm có thể dò nhanh bằng chức năng bảng giá trị (TABLE) của máy tính.
+
+### 1.2. Vectơ và hệ trục toạ độ trong không gian
+
+##TC
+$\overrightarrow{AB}=(x_B-x_A;\,y_B-y_A;\,z_B-z_A)$.
+$A,B,N$ thẳng hàng $\Leftrightarrow\overrightarrow{AN}=t\overrightarrow{AB}\Leftrightarrow N=(x_A+ta;\,y_A+tb;\,z_A+tc)$ với $\overrightarrow{AB}=(a;b;c)$.
+$N\in(Oxy)\Leftrightarrow z_N=0$; $N\in(Oyz)\Leftrightarrow x_N=0$; $N\in(Oxz)\Leftrightarrow y_N=0$.
+Khoảng cách từ $M(x;y;z)$ đến $(Oyz)$, $(Oxz)$, $(Oxy)$ lần lượt là $|x|$, $|y|$, $|z|$.
+Vật xuất phát từ $A$, đi theo hướng $\vec{u}$ với tốc độ $v$: sau thời gian $t$ vật đi được $s=vt$ và ở vị trí $M$ với $\overrightarrow{AM}=\dfrac{s}{|\vec{u}|}\,\vec{u}$.
+Hợp lực: $\vec{F}=\vec{F}_1+\vec{F}_2+\vec{F}_3$; vật cân bằng khi tổng các lực tác dụng (kể cả trọng lực) bằng $\vec{0}$.
+$|\vec{F}_1+\vec{F}_2|^2=F_1^2+F_2^2+2F_1F_2\cos(\vec{F}_1,\vec{F}_2)$.
+Ba lực đôi một vuông góc: $|\vec{F}_1+\vec{F}_2+\vec{F}_3|=\sqrt{F_1^2+F_2^2+F_3^2}$.
+
+### 1.3. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm
+
+##TC
+Mẫu ghép nhóm $[a_1;a_2),\ldots,[a_k;a_{k+1})$: khoảng biến thiên $R=a_{k+1}-a_1$ (đầu mút phải nhóm cuối trừ đầu mút trái nhóm đầu).
+Mẫu số liệu gốc: $R=$ giá trị lớn nhất $-$ giá trị nhỏ nhất.
+Giá trị đại diện của nhóm $[a_i;a_{i+1})$: $x_i=\dfrac{a_i+a_{i+1}}{2}$.
+Số trung bình: $\overline{x}=\dfrac{n_1x_1+n_2x_2+\ldots+n_kx_k}{n}$, với $n=n_1+n_2+\ldots+n_k$.
+$Q_1,Q_2,Q_3$ ứng với vị trí $\dfrac{n}{4}$, $\dfrac{2n}{4}$, $\dfrac{3n}{4}$; nhóm chứa $Q_k$ là nhóm đầu tiên có tần số tích luỹ $\ge\dfrac{kn}{4}$.
+$Q_k=u_m+\dfrac{\frac{kn}{4}-C_{m-1}}{n_m}\cdot(u_{m+1}-u_m)$, với $[u_m;u_{m+1})$ là nhóm chứa $Q_k$, $n_m$ là tần số của nhóm đó, $C_{m-1}$ là tần số tích luỹ của nhóm đứng trước.
+Khoảng tứ phân vị: $\Delta_Q=Q_3-Q_1$.
+Phương sai: $s^2=\dfrac{n_1x_1^2+n_2x_2^2+\ldots+n_kx_k^2}{n}-\overline{x}^2$, với $x_i$ là giá trị đại diện.
+Độ lệch chuẩn: $s=\sqrt{s^2}$, cùng đơn vị với số liệu.
+Phương sai, độ lệch chuẩn càng lớn thì số liệu càng phân tán (càng kém đồng đều).
+Các số đặc trưng của mẫu ghép nhóm chỉ xấp xỉ các số đặc trưng của mẫu số liệu gốc.
+So sánh độ phân tán bằng độ lệch chuẩn khi hai mẫu cùng đơn vị đo và có số trung bình bằng (hoặc xấp xỉ) nhau.
+
+##CY
+Nhóm đầu, nhóm cuối là các nhóm có tần số khác $0$.
+Có thể bấm máy tính ở chế độ thống kê một biến (bật cột tần số): nhập giá trị đại diện và tần số, đọc $\overline{x}$ và $\sigma_x$ (chính là $s$).
+
+### 1.4. Nguyên hàm, tích phân và ứng dụng
+
+##TC
+$\displaystyle\int_a^c f(x)\,dx=\int_a^b f(x)\,dx+\int_b^c f(x)\,dx$ — tách tại điểm hàm số đổi công thức.
+Đồ thị nằm phía trên trục $Ox$ trên $[a;b]$: $\displaystyle\int_a^b f(x)\,dx$ bằng diện tích hình giới hạn bởi đồ thị, trục $Ox$ và hai đường $x=a$, $x=b$.
+Đổi biến $u=1-x$: $\displaystyle\int_a^b f(1-x)\,dx=\int_{1-b}^{1-a}f(u)\,du$.
+$v(t)=s'(t)$, $a(t)=v'(t)$.
+Quãng đường từ thời điểm $t_1$ đến $t_2$ (khi $v\ge0$): $s=\displaystyle\int_{t_1}^{t_2}v(t)\,dt$.
+Vận tốc trung bình $=\dfrac{\text{quãng đường}}{\text{thời gian}}$.
+Biết tốc độ thay đổi $F'(x)$ thì $F(b)=F(a)+\displaystyle\int_a^b F'(x)\,dx$.
+Thể tích chất lỏng có diện tích mặt thoáng $S(x)$ ở độ cao $x$: $V(x)=\displaystyle\int_0^x S(u)\,du$ và $\dfrac{dV}{dt}=S(x)\cdot\dfrac{dx}{dt}$.
+Hình giới hạn bởi $y=f(x)$, $y=g(x)$, $x=a$, $x=b$: $S=\displaystyle\int_a^b|f(x)-g(x)|\,dx$.
+Hình giới hạn bởi $x=f(y)$, $x=g(y)$, $y=c$, $y=d$: $S=\displaystyle\int_c^d|f(y)-g(y)|\,dy$.
+Hình có tính đối xứng: tính một phần rồi nhân lên.
+Quay hình giới hạn bởi $y=f(x)$, $y=0$, $x=a$, $x=b$ quanh $Ox$: $V=\pi\displaystyle\int_a^b f^2(x)\,dx$.
+Quay hình giới hạn bởi $x=g(y)$, $x=0$, $y=c$, $y=d$ quanh $Oy$: $V=\pi\displaystyle\int_c^d g^2(y)\,dy$.
+Vật thể có diện tích thiết diện $S(x)$: $V=\displaystyle\int_a^b S(x)\,dx$.
+Phần nằm giữa $y=f(x)$ và $y=g(x)$ ($0\le g\le f$) quay quanh $Ox$: $V=\pi\displaystyle\int_a^b\left(f^2(x)-g^2(x)\right)dx$.
+
+### 1.5. Phương pháp toạ độ trong không gian
+
+##TC
+Hình chiếu $H$ của $A$ lên $(P):ax+by+cz+d=0$: $H=A+t\vec{n}$ với $\vec{n}=(a;b;c)$; thay toạ độ $H$ vào $(P)$ để tìm $t$.
+Điểm đối xứng của $A$ qua $(P)$: $A'=2H-A$.
+$d(d_1,d_2)=\dfrac{\left|[\vec{u}_1,\vec{u}_2]\cdot\overrightarrow{AB}\right|}{\left|[\vec{u}_1,\vec{u}_2]\right|}$, với $A\in d_1$, $B\in d_2$.
+$[\vec{u}_1,\vec{u}_2]=(b_1c_2-c_1b_2;\,c_1a_2-a_1c_2;\,a_1b_2-b_1a_2)$ với $\vec{u}_1=(a_1;b_1;c_1)$, $\vec{u}_2=(a_2;b_2;c_2)$.
+Với $I$ thoả mãn $\alpha\overrightarrow{IA}+\beta\overrightarrow{IB}+\gamma\overrightarrow{IC}=\vec{0}$, tức $I=\dfrac{\alpha A+\beta B+\gamma C}{\alpha+\beta+\gamma}$ ($\alpha+\beta+\gamma>0$):
+$\alpha MA^2+\beta MB^2+\gamma MC^2=(\alpha+\beta+\gamma)MI^2+\alpha IA^2+\beta IB^2+\gamma IC^2$.
+Thay toạ độ $A$, $B$ vào vế trái phương trình $(P)$: cùng dấu thì $A,B$ cùng phía, trái dấu thì khác phía.
+$M$ thuộc $(P)$: nếu $A,B$ khác phía thì $MA+MB\ge AB$; nếu cùng phía thì $MA+MB=MA'+MB\ge A'B$ với $A'$ đối xứng với $A$ qua $(P)$; dấu "$=$" khi $M$ nằm trên đoạn thẳng đó.
+Đường thẳng $\Delta$ nằm trong $(\alpha)$ tạo với $d$ góc nhỏ nhất khi $\vec{u}_\Delta$ là hình chiếu của $\vec{u}_d$ lên $(\alpha)$: $\vec{u}_\Delta=\vec{u}_d-\dfrac{\vec{u}_d\cdot\vec{n}_\alpha}{|\vec{n}_\alpha|^2}\,\vec{n}_\alpha$.
+Mặt phẳng $(P)$ chứa $d$ tạo với $(Q)$ góc nhỏ nhất khi $\vec{n}_P=\vec{n}_Q-\dfrac{\vec{n}_Q\cdot\vec{u}_d}{|\vec{u}_d|^2}\,\vec{u}_d$.
+Mặt phẳng cắt mặt cầu tâm $I$, bán kính $R$ theo đường tròn bán kính $r=\sqrt{R^2-d^2}$, với $d$ là khoảng cách từ $I$ đến mặt phẳng.
+
+### 1.6. Xác suất có điều kiện
+
+##TC
+$P(A)=P(B)\cdot P(A|B)+P(\overline{B})\cdot P(A|\overline{B})$.
+Nhiều trường hợp $B_1,\ldots,B_k$ (đôi một xung khắc, hợp lại là chắc chắn): $P(A)=P(B_1)P(A|B_1)+\ldots+P(B_k)P(A|B_k)$.
+$P(B|A)=\dfrac{P(B)\cdot P(A|B)}{P(A)}$, với $P(A)$ tính bằng công thức xác suất toàn phần.
+
+# PHẦN 2. BÀI TẬP ỨNG DỤNG
+
+### 2.1. Ứng dụng đạo hàm
 
 ##VD
 Cho hàm số $y=\dfrac{2x-1}{x-1}$. Tiếp tuyến của đồ thị hàm số tại điểm có hoành độ bằng $2$ có phương trình là:
@@ -18,19 +103,6 @@ Ta có $f(2)=\dfrac{2\cdot2-1}{2-1}=3$.
 $f'(x)=\dfrac{2\cdot(-1)-(-1)\cdot1}{(x-1)^2}=\dfrac{-1}{(x-1)^2}$, suy ra $f'(2)=\dfrac{-1}{(2-1)^2}=-1$.
 Tiếp tuyến: $y=-1\cdot(x-2)+3=-x+5$.
 Vậy chọn A.
-
-### 1.2. Điểm trên đồ thị có tổng khoảng cách đến hai đường thẳng nhỏ nhất
-
-##TC
-Đồ thị $y=\dfrac{ax+b}{cx+d}$ có tiệm cận đứng $x=-\dfrac{d}{c}$ và tiệm cận ngang $y=\dfrac{a}{c}$.
-Khoảng cách từ $M(x_0;y_0)$ đến đường thẳng $x=m$ là $|x_0-m|$, đến đường thẳng $y=n$ là $|y_0-n|$.
-Khoảng cách từ $M(x_0;y_0)$ đến đường thẳng $\Delta:Ax+By+C=0$ là $d(M,\Delta)=\dfrac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}$.
-Bất đẳng thức Cô-si: $u+v\ge2\sqrt{uv}$ với $u,v\ge0$; dấu "$=$" xảy ra khi $u=v$.
-
-##PP
-Gọi $M(x_0;y_0)$ thuộc đồ thị, viết $y_0$ theo $x_0$.
-Viết tổng khoảng cách thành một biểu thức theo $x_0$.
-Dùng bất đẳng thức Cô-si (hoặc đạo hàm) tìm giá trị nhỏ nhất và điểm $M$ tương ứng.
 
 ##VD
 Cho hàm số $y=\dfrac{2x-1}{x+1}\left(C\right)$. Biết rằng $M_{1}\left(x_{1};y_{1}\right)$ và $M_{2}\left(x_{2};y_{2}\right)$ là hai điểm trên đồ thị $\left(C\right)$ có tổng khoảng cách đến hai đường tiệm cận của $\left(C\right)$ nhỏ nhất. Tính giá trị $P=x_{1}.x_{2}+y_{1}y_{2}$.
@@ -64,21 +136,6 @@ Khi đó $y_0=\dfrac{2+\sqrt{2}}{\sqrt{2}}=\sqrt{2}+1$, tức $M(1+\sqrt{2};1+\s
 $OM=\sqrt{2(1+\sqrt{2})^2}=\sqrt{2}(1+\sqrt{2})=2+\sqrt{2}\approx3{,}414$ (đơn vị).
 Mỗi đơn vị là $10$ m nên $OM\approx34{,}1$ m.
 Vậy khoảng cách là $34{,}1$ m.
-
-### 1.3. Bài toán tối ưu thực tế — cách làm chung
-
-##PP
-Chọn ẩn là đại lượng thay đổi và tìm điều kiện của ẩn.
-Biểu diễn đại lượng cần tìm lớn nhất, nhỏ nhất thành một hàm số theo ẩn.
-Tìm giá trị lớn nhất, nhỏ nhất của hàm số trên miền điều kiện (lập bảng biến thiên; hàm bậc hai thì dùng đỉnh parabol) và kết luận.
-
-##TC
-Hàm số $y=ax^2+bx+c$ với $a<0$ đạt giá trị lớn nhất tại $x=-\dfrac{b}{2a}$; với $a>0$ đạt giá trị nhỏ nhất tại $x=-\dfrac{b}{2a}$.
-
-##CY
-Nhớ so sánh với giá trị tại các đầu mút của đoạn. Thi trắc nghiệm có thể dò nhanh bằng chức năng bảng giá trị (TABLE) của máy tính.
-
-### 1.4. Tối ưu hình học thực tế
 
 [ẢNH: T11200000010625]
 
@@ -123,8 +180,6 @@ Khi đó $AE=\dfrac{2\sqrt{712}}{13}$, $FB=\dfrac{11\sqrt{712}}{13}$ nên $T\lef
 So sánh: $T(0)\approx126{,}80$; $T(6)\approx129{,}21$.
 Vậy chi phí thấp nhất khoảng $127$ tỷ đồng.
 
-### 1.5. Tối ưu kinh tế — lợi nhuận, doanh thu
-
 ##VD
 Một cơ sở sản xuất khăn mặt đang bán mỗi chiếc khăn với giá 40.000 đồng một chiếc và mỗi tháng cơ sở bán được trung bình 3.000 chiếc khăn. Cơ sở sản xuất đang có kế hoạch tăng giá bán để có lợi nhận tốt hơn. Sau khi tham khảo thị trường, người quản lý thấy rằng nếu từ mức giá 40.000 đồng mà cứ tăng giá thêm 1.000 đồng thì mỗi tháng sẽ bán ít hơn 100 chiếc. Biết vốn sản xuất một chiếc khăn không thay đổi là 22.000 đồng. Để đạt lợi nhuận lớn nhất thì mỗi chiếc khăn cần tăng thêm x đồng. Tính giá trị của x.
 Bài giải:
@@ -145,15 +200,7 @@ Khi đó tổng tiền thuế: $S=T\cdot x=\dfrac{T(160-T)}{4}=\dfrac{-T^2+160T}
 $S$ lớn nhất tại $T=\dfrac{160}{2}=80$; lúc này $x=\dfrac{160-80}{4}=20$, thoả mãn $0\le x\le40$.
 Vậy mức thuế mỗi bộ sách là $80$ nghìn đồng.
 
-# PHẦN 2. VECTƠ VÀ HỆ TRỤC TOẠ ĐỘ TRONG KHÔNG GIAN
-
-### 2.1. Ba điểm thẳng hàng — giao điểm với mặt phẳng toạ độ
-
-##TC
-$\overrightarrow{AB}=(x_B-x_A;\,y_B-y_A;\,z_B-z_A)$.
-$A,B,N$ thẳng hàng $\Leftrightarrow\overrightarrow{AN}=t\overrightarrow{AB}\Leftrightarrow N=(x_A+ta;\,y_A+tb;\,z_A+tc)$ với $\overrightarrow{AB}=(a;b;c)$.
-$N\in(Oxy)\Leftrightarrow z_N=0$; $N\in(Oyz)\Leftrightarrow x_N=0$; $N\in(Oxz)\Leftrightarrow y_N=0$.
-Khoảng cách từ $M(x;y;z)$ đến $(Oyz)$, $(Oxz)$, $(Oxy)$ lần lượt là $|x|$, $|y|$, $|z|$.
+### 2.2. Vectơ và hệ trục toạ độ trong không gian
 
 ##VD
 Trong không gian $Oxyz$, cho hai điểm $A(4;2;-1)$, $B(1;-1;2)$. Điểm $N(a;b;0)$ thuộc mặt phẳng $(Oxy)$ sao cho $A,B,N$ thẳng hàng. Khi đó giá trị $P=a+2b$ bằng bao nhiêu?
@@ -178,11 +225,6 @@ Suy ra $x=3+\dfrac{25}{68}$, $y=5-\dfrac{25}{34}$, $z=0$.
 $x-y+z=-2+\dfrac{75}{68}=-\dfrac{61}{68}\approx-0{,}90$.
 Vậy $x-y+z\approx-0{,}90$.
 
-### 2.2. Vật chuyển động thẳng đều theo một vectơ
-
-##TC
-Vật xuất phát từ $A$, đi theo hướng $\vec{u}$ với tốc độ $v$: sau thời gian $t$ vật đi được $s=vt$ và ở vị trí $M$ với $\overrightarrow{AM}=\dfrac{s}{|\vec{u}|}\,\vec{u}$.
-
 ##VD
 Trong không gian với hệ tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), một flycam đang ở vị trí $A(10;20;30)$ thì bay thẳng theo hướng của vectơ $\overrightarrow{u}=(2;1;2)$ với tốc độ không đổi $6$ m/s. Sau $10$ giây, flycam ở vị trí $B(a;b;c)$. Tính $a+b+c$.
 Bài giải:
@@ -202,13 +244,6 @@ $OB^2=\left(-33+\dfrac{3s}{5}\right)^2+\left(12-\dfrac{4s}{5}\right)^2+18^2=s^2-
 $OB^2=4s^2\Leftrightarrow3s^2+58{,}8s-1557=0\Leftrightarrow s=15$ (loại nghiệm âm).
 Suy ra $B(-24;0;18)$ và $OB=\sqrt{24^2+18^2}=30$ km (nhỏ hơn tầm bắn $40$ km).
 Vậy khoảng cách là $30$ km.
-
-### 2.3. Khoảng cách giữa hai vật chuyển động
-
-##PP
-Viết toạ độ hai vật theo thời gian $t$.
-Tính bình phương khoảng cách $d^2(t)$ — thường là một tam thức bậc hai theo $t$.
-Tìm giá trị nhỏ nhất của $d^2(t)$ (đỉnh parabol), hoặc giải bất phương trình theo yêu cầu.
 
 [ẢNH: T1120000003196]
 
@@ -236,13 +271,6 @@ Vi phạm khoảng cách an toàn khi $d\le9{,}3\Leftrightarrow50500t^2-17780t+1
 $\Leftrightarrow50500t^2-17780t+1500{,}51\le0\Leftrightarrow t_1\le t\le t_2$ với $t_1\approx0{,}1403$.
 Thời điểm sớm nhất: $t_1\approx0{,}1403$ giờ $\approx0{,}1403\cdot60\approx8{,}42$ phút.
 Vậy sau ít nhất $8{,}42$ phút.
-
-### 2.4. Hợp lực — vật cân bằng
-
-##TC
-Hợp lực: $\vec{F}=\vec{F}_1+\vec{F}_2+\vec{F}_3$; vật cân bằng khi tổng các lực tác dụng (kể cả trọng lực) bằng $\vec{0}$.
-$|\vec{F}_1+\vec{F}_2|^2=F_1^2+F_2^2+2F_1F_2\cos(\vec{F}_1,\vec{F}_2)$.
-Ba lực đôi một vuông góc: $|\vec{F}_1+\vec{F}_2+\vec{F}_3|=\sqrt{F_1^2+F_2^2+F_3^2}$.
 
 [ẢNH: T1120000003568]
 
@@ -287,16 +315,7 @@ Hệ cân bằng: tổng thành phần thẳng đứng của bốn lực căng b
 $4\cdot2350\sqrt{3}=P_{xe}+3000\Rightarrow P_{xe}=9400\sqrt{3}-3000\approx13281$.
 Vậy trọng lượng ô tô khoảng $13281$ N.
 
-# PHẦN 3. CÁC SỐ ĐẶC TRƯNG ĐO MỨC ĐỘ PHÂN TÁN CỦA MẪU SỐ LIỆU GHÉP NHÓM
-
-### 3.1. Khoảng biến thiên
-
-##TC
-Mẫu ghép nhóm $[a_1;a_2),\ldots,[a_k;a_{k+1})$: khoảng biến thiên $R=a_{k+1}-a_1$ (đầu mút phải nhóm cuối trừ đầu mút trái nhóm đầu).
-Mẫu số liệu gốc: $R=$ giá trị lớn nhất $-$ giá trị nhỏ nhất.
-
-##CY
-Nhóm đầu, nhóm cuối là các nhóm có tần số khác $0$.
+### 2.3. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm
 
 ##VD
 Mỗi ngày bác Bình đều đi bộ để rèn luyện sức khoẻ. Quãng đường đi bộ mỗi ngày (đơn vị: $km$) của bác Bình trong $20$ ngày được thống kê lại ở bảng sau:
@@ -335,12 +354,6 @@ Mẫu ghép nhóm độ dài $5$: $[40;45),\ldots,[65;70)$ (nhóm cuối chứa 
 Hiệu: $30-28=2$.
 Vậy chọn B.
 
-### 3.2. Số trung bình
-
-##TC
-Giá trị đại diện của nhóm $[a_i;a_{i+1})$: $x_i=\dfrac{a_i+a_{i+1}}{2}$.
-Số trung bình: $\overline{x}=\dfrac{n_1x_1+n_2x_2+\ldots+n_kx_k}{n}$, với $n=n_1+n_2+\ldots+n_k$.
-
 ##VD
 Thành tích môn nhảy cao của các vận động viên tại một giải điền kinh dành cho học sinh trung học phổ thông được cho ở bảng phân bố ghép lớp sau.
 $\begin{array}{|c|c|c|c|c|}\hline\text{Mức xà (cm)}&[170;172)&[172;174)&[174;176)&[176;178)\\\hline\text{Số vận động viên}&3&10&6&1\\\hline\end{array}$
@@ -367,13 +380,6 @@ Bài giải:
 Giá trị đại diện: $7{,}3;7{,}5;7{,}7;7{,}9$.
 $\overline{x}=\dfrac{2\cdot7{,}3+4\cdot7{,}5+7\cdot7{,}7+5\cdot7{,}9}{18}=\dfrac{138}{18}=\dfrac{23}{3}$.
 Vậy chọn C.
-
-### 3.3. Tứ phân vị, khoảng tứ phân vị
-
-##TC
-$Q_1,Q_2,Q_3$ ứng với vị trí $\dfrac{n}{4}$, $\dfrac{2n}{4}$, $\dfrac{3n}{4}$; nhóm chứa $Q_k$ là nhóm đầu tiên có tần số tích luỹ $\ge\dfrac{kn}{4}$.
-$Q_k=u_m+\dfrac{\frac{kn}{4}-C_{m-1}}{n_m}\cdot(u_{m+1}-u_m)$, với $[u_m;u_{m+1})$ là nhóm chứa $Q_k$, $n_m$ là tần số của nhóm đó, $C_{m-1}$ là tần số tích luỹ của nhóm đứng trước.
-Khoảng tứ phân vị: $\Delta_Q=Q_3-Q_1$.
 
 ##VD
 Thời gian hoàn thành một bài tập khó (đơn vị là phút) của học sinh nữ lớp 12E thu được kết quả thống kê sau:
@@ -479,15 +485,6 @@ Bài giải:
 $\Delta_Q=Q_3-Q_1=7{,}0-4{,}0=3$.
 Vậy chọn D.
 
-### 3.4. Phương sai, độ lệch chuẩn
-
-##TC
-Phương sai: $s^2=\dfrac{n_1x_1^2+n_2x_2^2+\ldots+n_kx_k^2}{n}-\overline{x}^2$, với $x_i$ là giá trị đại diện.
-Độ lệch chuẩn: $s=\sqrt{s^2}$, cùng đơn vị với số liệu.
-
-##CY
-Có thể bấm máy tính ở chế độ thống kê một biến (bật cột tần số): nhập giá trị đại diện và tần số, đọc $\overline{x}$ và $\sigma_x$ (chính là $s$).
-
 ##VD
 Bạn An rất thích nhảy hiện đại. Thời gian tập nhảy mỗi ngày của bạn An được thống kê lại ở bảng sau:
 $\begin{array}{|c|c|c|c|c|c|} \hline \text{Thời gian (phút)} & [20;25) & [25;30) & [30;35) & [35;40) & [40;45) \\ \hline \text{Số ngày} & 6 & 6 & 4 & 1 & 1 \\ \hline \end{array}$
@@ -544,13 +541,6 @@ $s_A^2=\dfrac{2196}{40}-7{,}325^2=1{,}244375$; $s_B^2=\dfrac{2406}{40}-7{,}675^2
 Lớp 12B có điểm trung bình cao hơn, độ lệch chuẩn hai lớp bằng nhau.
 Vậy chọn C.
 
-### 3.5. Ý nghĩa của phương sai, độ lệch chuẩn
-
-##TC
-Phương sai, độ lệch chuẩn càng lớn thì số liệu càng phân tán (càng kém đồng đều).
-Các số đặc trưng của mẫu ghép nhóm chỉ xấp xỉ các số đặc trưng của mẫu số liệu gốc.
-So sánh độ phân tán bằng độ lệch chuẩn khi hai mẫu cùng đơn vị đo và có số trung bình bằng (hoặc xấp xỉ) nhau.
-
 ##VD
 Trong các mệnh đề sau mệnh đề nào sai ?
 A. Độ lệch chuẩn có cùng đơn vị với đơn vị của mẫu số liệu.
@@ -603,14 +593,7 @@ Bài giải:
 Hai lớp có điểm trung bình bằng nhau và $s_1<s_2$ nên điểm lớp 12A ít phân tán hơn, tức đồng đều hơn.
 Vậy chọn D.
 
-# PHẦN 4. NGUYÊN HÀM, TÍCH PHÂN VÀ ỨNG DỤNG
-
-### 4.1. Tích phân hàm nhiều công thức — tích phân đọc từ đồ thị
-
-##TC
-$\displaystyle\int_a^c f(x)\,dx=\int_a^b f(x)\,dx+\int_b^c f(x)\,dx$ — tách tại điểm hàm số đổi công thức.
-Đồ thị nằm phía trên trục $Ox$ trên $[a;b]$: $\displaystyle\int_a^b f(x)\,dx$ bằng diện tích hình giới hạn bởi đồ thị, trục $Ox$ và hai đường $x=a$, $x=b$.
-Đổi biến $u=1-x$: $\displaystyle\int_a^b f(1-x)\,dx=\int_{1-b}^{1-a}f(u)\,du$.
+### 2.4. Nguyên hàm, tích phân và ứng dụng
 
 ##VD
 Cho hàm số $f(x)=\left\{ \begin{array}{cc} x^{2}, & x\le 1, \\ \dfrac{1}{x}, & x>1. \end{array} \right.$
@@ -654,13 +637,6 @@ Phần dưới nửa đường tròn (tới trục $Ox$) gồm hình chữ nhậ
 Phần này gồm $(H)$ và phần dưới đồ thị $(C)$ nên $\displaystyle\int_{-1}^{3}f(x)\,dx=8+2\pi-\dfrac{31}{4}=2\pi+\dfrac{1}{4}$.
 So sánh với $a\pi+\dfrac{b}{2}$: $a=2$, $b=\dfrac{1}{2}$, nên $a+b=\dfrac{5}{2}$.
 Vậy chọn B.
-
-### 4.2. Bài toán chuyển động
-
-##TC
-$v(t)=s'(t)$, $a(t)=v'(t)$.
-Quãng đường từ thời điểm $t_1$ đến $t_2$ (khi $v\ge0$): $s=\displaystyle\int_{t_1}^{t_2}v(t)\,dt$.
-Vận tốc trung bình $=\dfrac{\text{quãng đường}}{\text{thời gian}}$.
 
 [ẢNH: T1120000002520]
 
@@ -726,12 +702,6 @@ Hai chất điểm gặp nhau: $\dfrac{225a}{2}=225\Leftrightarrow a=2$.
 Vận tốc của B lúc đó: $v_B(15)=2\cdot15=30$ m/s.
 Vậy chọn D.
 
-### 4.3. Tìm đại lượng khi biết tốc độ thay đổi của nó
-
-##TC
-Biết tốc độ thay đổi $F'(x)$ thì $F(b)=F(a)+\displaystyle\int_a^b F'(x)\,dx$.
-Thể tích chất lỏng có diện tích mặt thoáng $S(x)$ ở độ cao $x$: $V(x)=\displaystyle\int_0^x S(u)\,du$ và $\dfrac{dV}{dt}=S(x)\cdot\dfrac{dx}{dt}$.
-
 [ẢNH: T1120000002856]
 
 ##VD
@@ -757,13 +727,6 @@ $\dfrac{\sqrt{3}}{12}\left[(x+2)^3-8\right]=\dfrac{14\sqrt{3}}{3}\Leftrightarrow
 Ta có $\dfrac{dV}{dt}=S(x)\cdot\dfrac{dx}{dt}$, với $\dfrac{dV}{dt}=\dfrac{\sqrt{3}}{3}$ và $S(2)=4\sqrt{3}$.
 Suy ra $\dfrac{dx}{dt}=\dfrac{\sqrt{3}}{3}:4\sqrt{3}=\dfrac{1}{12}$.
 Vậy $a=12$.
-
-### 4.4. Diện tích hình phẳng
-
-##TC
-Hình giới hạn bởi $y=f(x)$, $y=g(x)$, $x=a$, $x=b$: $S=\displaystyle\int_a^b|f(x)-g(x)|\,dx$.
-Hình giới hạn bởi $x=f(y)$, $x=g(y)$, $y=c$, $y=d$: $S=\displaystyle\int_c^d|f(y)-g(y)|\,dy$.
-Hình có tính đối xứng: tính một phần rồi nhân lên.
 
 [ẢNH: T112000000016]
 
@@ -817,18 +780,6 @@ Phần lát gạch gồm hình tròn (diện tích $4\pi$) và phần giữa hai
 $S=4\pi+2\displaystyle\int_{2\sqrt{2}}^{8}\left(\dfrac{y^2}{2}-4\right)dy=4\pi+\dfrac{320+32\sqrt{2}}{3}\approx134{,}32\ \text{m}^2$.
 Chi phí: $134{,}32\cdot0{,}24\approx32{,}2$ (triệu đồng).
 Vậy chi phí lát gạch khoảng $32{,}2$ triệu đồng.
-
-### 4.5. Thể tích khối tròn xoay — một đường cong quay quanh trục
-
-##TC
-Quay hình giới hạn bởi $y=f(x)$, $y=0$, $x=a$, $x=b$ quanh $Ox$: $V=\pi\displaystyle\int_a^b f^2(x)\,dx$.
-Quay hình giới hạn bởi $x=g(y)$, $x=0$, $y=c$, $y=d$ quanh $Oy$: $V=\pi\displaystyle\int_c^d g^2(y)\,dy$.
-Vật thể có diện tích thiết diện $S(x)$: $V=\displaystyle\int_a^b S(x)\,dx$.
-
-##PP
-Chọn hệ trục: trục quay là $Ox$ (hoặc $Oy$), gốc ở điểm đặc biệt (đỉnh, tâm).
-Viết phương trình đường cong từ dữ kiện (đi qua điểm, đỉnh, bán kính).
-Lắp vào công thức thể tích.
 
 [ẢNH: T1120000002881]
 
@@ -890,15 +841,6 @@ $(H_1)$: $a^2=35$, $c^2=175$, $b^2=140$, nên $x^2=35+\dfrac{y^2}{4}=\dfrac{y^2+
 $(H_2)$: $a^2=30$, $c^2=150$, $b^2=120$, nên $x^2=30+\dfrac{y^2}{4}=\dfrac{y^2+120}{4}$.
 Lớp vỏ là phần giữa hai mặt tròn xoay: $V=\pi\displaystyle\int_{-12}^{6}\left(\dfrac{y^2+140}{4}-\dfrac{y^2+120}{4}\right)dy=\pi\int_{-12}^{6}5\,dy=90\pi\approx283$.
 Vậy cần khoảng $283\ \text{m}^3$ kim loại.
-
-### 4.6. Thể tích khối tròn xoay — hình ghép nhiều đường
-
-##TC
-Phần nằm giữa $y=f(x)$ và $y=g(x)$ ($0\le g\le f$) quay quanh $Ox$: $V=\pi\displaystyle\int_a^b\left(f^2(x)-g^2(x)\right)dx$.
-
-##PP
-Chọn hệ trục, viết phương trình từng đường (cung tròn, parabol, đoạn thẳng).
-Chia đoạn tích phân tại các điểm đổi đường, tính từng phần rồi cộng (phần rỗng thì trừ).
 
 [ẢNH: T1120000001140]
 
@@ -976,13 +918,7 @@ $\displaystyle\int_{-5}^{5}\sqrt{25-y^2}\,dy$ là diện tích nửa hình tròn
 Khối lượng: $m=1500\pi^2\cdot0{,}05=75\pi^2\approx740$ g.
 Vậy khối lượng phao khoảng $0{,}74$ kg.
 
-# PHẦN 5. PHƯƠNG PHÁP TOẠ ĐỘ TRONG KHÔNG GIAN
-
-### 5.1. Hình chiếu của điểm lên mặt phẳng
-
-##TC
-Hình chiếu $H$ của $A$ lên $(P):ax+by+cz+d=0$: $H=A+t\vec{n}$ với $\vec{n}=(a;b;c)$; thay toạ độ $H$ vào $(P)$ để tìm $t$.
-Điểm đối xứng của $A$ qua $(P)$: $A'=2H-A$.
+### 2.5. Phương pháp toạ độ trong không gian
 
 ##VD
 Trong không gian với hệ tọa độ $Oxyz$, gọi $H\left( a;b;c \right)$ là hình chiếu của điểm $A\left( 1;0;0 \right)$ lên mặt phẳng $\left( P \right):x-2y-2z+8=0$. Tính $a+b+c$.
@@ -992,12 +928,6 @@ $H\in(P)$: $(1+t)-2(-2t)-2(-2t)+8=0\Leftrightarrow9t+9=0\Leftrightarrow t=-1$.
 Suy ra $H(0;2;2)$.
 Vậy $a+b+c=4$.
 
-### 5.2. Khoảng cách giữa hai đường thẳng chéo nhau
-
-##TC
-$d(d_1,d_2)=\dfrac{\left|[\vec{u}_1,\vec{u}_2]\cdot\overrightarrow{AB}\right|}{\left|[\vec{u}_1,\vec{u}_2]\right|}$, với $A\in d_1$, $B\in d_2$.
-$[\vec{u}_1,\vec{u}_2]=(b_1c_2-c_1b_2;\,c_1a_2-a_1c_2;\,a_1b_2-b_1a_2)$ với $\vec{u}_1=(a_1;b_1;c_1)$, $\vec{u}_2=(a_2;b_2;c_2)$.
-
 ##VD
 Trong hệ thống quản lý bay tại sân bay Cam Ranh (Nha Trang), người ta thiết lập hệ thống tọa độ $Oxyz$ với $O$ là trạm kiểm soát không lưu, mặt phẳng $(Oxy)$ trùng với mặt đất (coi như mặt phẳng). Đơn vị đo trên các trục là km.
 Một chiếc máy bay thương mại $M_{1}$ đang bay theo lộ trình là đường thẳng $d_{1}$ đi qua điểm $A(2;4;10)$ và có vectơ chỉ phương $\overrightarrow{u_{1}}=(1;\,\,\,1;\,\,-0,5)$. Cùng lúc đó, một máy bay không người lái (drone) giám sát $M_{2}$ đang bay trên đường thẳng $d_{2}$ đi qua điểm $B(5;-1;12)$ và có vectơ chỉ phương $\overrightarrow{u_{2}}=(0;\,\,\,1;\,\,\,0,2)$.Tính khoảng cách ngắn nhất giữa hai máy bay trong quá trình di chuyển để đảm bảo an toàn hàng không. (Kết quả làm tròn đến hàng phần trăm)
@@ -1006,17 +936,6 @@ $[\vec{u}_1,\vec{u}_2]=(1\cdot0{,}2-(-0{,}5)\cdot1;\ (-0{,}5)\cdot0-1\cdot0{,}2;
 $\overrightarrow{AB}=(3;-5;2)$; $[\vec{u}_1,\vec{u}_2]\cdot\overrightarrow{AB}=2{,}1+1+2=5{,}1$.
 $d=\dfrac{5{,}1}{\sqrt{0{,}7^2+0{,}2^2+1^2}}=\dfrac{5{,}1}{\sqrt{1{,}53}}\approx4{,}12$.
 Vậy khoảng cách ngắn nhất khoảng $4{,}12$ km.
-
-### 5.3. Cực trị tổng bình phương khoảng cách
-
-##TC
-Với $I$ thoả mãn $\alpha\overrightarrow{IA}+\beta\overrightarrow{IB}+\gamma\overrightarrow{IC}=\vec{0}$, tức $I=\dfrac{\alpha A+\beta B+\gamma C}{\alpha+\beta+\gamma}$ ($\alpha+\beta+\gamma>0$):
-$\alpha MA^2+\beta MB^2+\gamma MC^2=(\alpha+\beta+\gamma)MI^2+\alpha IA^2+\beta IB^2+\gamma IC^2$.
-
-##PP
-Tìm điểm $I$ như trên; biểu thức nhỏ nhất khi $MI$ nhỏ nhất.
-$M$ tự do: $M\equiv I$.
-$M$ thuộc mặt cầu tâm $J$ bán kính $R$, $I$ ở ngoài mặt cầu: $M$ là giao điểm của đoạn $JI$ với mặt cầu, $\overrightarrow{JM}=\dfrac{R}{JI}\overrightarrow{JI}$.
 
 ##VD
 Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(3;4;-1)$, $B(1;-1;2)$, $C(-3;1;4)$, biết tọa độ $M(a;b;c)$ để $P=MA^2+2MB^2+MC^2$ đạt giá trị nhỏ nhất. Tính giá trị $T=20a+2025b-3c$. (Kết quả làm tròn đến hàng đơn vị)
@@ -1036,15 +955,6 @@ Mặt cầu có tâm $I(2;1;3)$, bán kính $R=3$; $\overrightarrow{IE}=(4;2;-4)
 $ME$ nhỏ nhất khi $M$ là giao điểm của đoạn $IE$ với mặt cầu: $\overrightarrow{IM}=\dfrac{3}{6}\overrightarrow{IE}=(2;1;-2)$.
 Suy ra $M(4;2;1)$.
 Vậy $T=4\cdot2\cdot1=8$.
-
-### 5.4. Tổng khoảng cách $MA+MB$ nhỏ nhất — lấy đối xứng
-
-##TC
-Thay toạ độ $A$, $B$ vào vế trái phương trình $(P)$: cùng dấu thì $A,B$ cùng phía, trái dấu thì khác phía.
-
-##PP
-$A,B$ khác phía $(P)$: $MA+MB\ge AB$, dấu "$=$" khi $M$ là giao điểm của $AB$ với $(P)$.
-$A,B$ cùng phía $(P)$: lấy $A'$ đối xứng với $A$ qua $(P)$, khi đó $MA+MB=MA'+MB\ge A'B$, dấu "$=$" khi $M$ là giao điểm của $A'B$ với $(P)$.
 
 [ẢNH: T1120000003287]
 
@@ -1081,13 +991,6 @@ Khi đó $A_2(4;5;-3)$, $\overrightarrow{A_2B}=(6;8;9)$; $N$ là giao điểm c�
 $x_M=x_N-3=3$.
 Vậy $x_M+x_N=9$.
 
-### 5.5. Cực trị về góc và bán kính
-
-##TC
-Đường thẳng $\Delta$ nằm trong $(\alpha)$ tạo với $d$ góc nhỏ nhất khi $\vec{u}_\Delta$ là hình chiếu của $\vec{u}_d$ lên $(\alpha)$: $\vec{u}_\Delta=\vec{u}_d-\dfrac{\vec{u}_d\cdot\vec{n}_\alpha}{|\vec{n}_\alpha|^2}\,\vec{n}_\alpha$.
-Mặt phẳng $(P)$ chứa $d$ tạo với $(Q)$ góc nhỏ nhất khi $\vec{n}_P=\vec{n}_Q-\dfrac{\vec{n}_Q\cdot\vec{u}_d}{|\vec{u}_d|^2}\,\vec{u}_d$.
-Mặt phẳng cắt mặt cầu tâm $I$, bán kính $R$ theo đường tròn bán kính $r=\sqrt{R^2-d^2}$, với $d$ là khoảng cách từ $I$ đến mặt phẳng.
-
 ##VD
 Trong không gian với hệ tọa độ $Oxyz$, xét đường thẳng $\left(\Delta \right)$ đi qua điểm $M\left(3;1;1\right)$, nằm trong mặt phẳng $\left(\alpha \right) :x+y-z-3=0$. Khi $\left(\Delta \right)$ tạo với đường thẳng $\left(d\right) :\begin{cases} x=1 \\ y=4+3t \\ z=-3-2t \end{cases}$ một góc nhỏ nhất thì đường thẳng $\left(\Delta \right)$ có một vectơ chỉ phương là $\overrightarrow{u}_{\Delta }=\left(5;b;c\right)$. Giá trị của $b+c$ bằng bao nhiêu?
 Bài giải:
@@ -1117,16 +1020,7 @@ Suy ra $H(1;0;2)$, $\overrightarrow{IH}=(0;-2;-1)$.
 $(P)$ đi qua $B(0;1;0)$, nhận $(0;2;1)$ làm pháp tuyến: $2(y-1)+z=0\Leftrightarrow2y+z-2=0$, tức $a=0$, $b=2$, $c=1$.
 Vậy $M=2a+b-c=1$.
 
-# PHẦN 6. XÁC SUẤT CÓ ĐIỀU KIỆN
-
-### 6.1. Công thức xác suất toàn phần
-
-##TC
-$P(A)=P(B)\cdot P(A|B)+P(\overline{B})\cdot P(A|\overline{B})$.
-Nhiều trường hợp $B_1,\ldots,B_k$ (đôi một xung khắc, hợp lại là chắc chắn): $P(A)=P(B_1)P(A|B_1)+\ldots+P(B_k)P(A|B_k)$.
-
-##PP
-Chia trường hợp theo bước đầu tiên (vẽ sơ đồ cây), nhân xác suất dọc mỗi nhánh rồi cộng các nhánh.
+### 2.6. Xác suất có điều kiện
 
 ##VD
 Có hai hộp đựng các viên bi: Hộp thứ nhất có 9 viên bi trắng và 2 viên bi xanh, hộp thứ hai có 4 viên bi trắng và 5 viên bi xanh. Lấy ngẫu nhiên từ mỗi hộp ra một viên bi (không hoàn lại), sau đó đem số bi còn lại ở hai hộp này cho vào hộp thứ ba (hộp thứ ba trước đó không chứa viên bi nào). Lấy ngẫu nhiên một viên bi từ hộp thứ ba, xác suất để lấy được bi xanh là bao nhiêu (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm)?
@@ -1161,11 +1055,6 @@ Nam rút số không nguyên tố, xác suất $\dfrac{1}{2}$: hộp có thẻ $
 Số bộ thắng: $C_5^2+C_4^2=16$; xác suất thắng $\dfrac{16}{C_9^3}=\dfrac{16}{84}$.
 $P=\dfrac{1}{2}\cdot\dfrac{12}{56}+\dfrac{1}{2}\cdot\dfrac{16}{84}=\dfrac{17}{84}\approx0{,}2$.
 Vậy xác suất Việt thắng là $0{,}2$.
-
-### 6.2. Công thức Bayes
-
-##TC
-$P(B|A)=\dfrac{P(B)\cdot P(A|B)}{P(A)}$, với $P(A)$ tính bằng công thức xác suất toàn phần.
 
 [ẢNH: T1120000005120]
 
@@ -1214,12 +1103,6 @@ Bỏ vào hộp III ($6$ bi): $P(D|\overline{C})=\dfrac{3}{10}\cdot\dfrac{C_4^2}
 $P(C|D)=\dfrac{\frac{1}{2}\cdot\frac{31}{70}}{\frac{1}{2}\cdot\frac{31}{70}+\frac{1}{2}\cdot\frac{31}{50}}=\dfrac{5}{12}\approx0{,}42$.
 Vậy xác suất là $0{,}42$.
 
-### 6.3. Trò chơi nhiều bước
-
-##PP
-Liệt kê các khả năng theo từng bước (ghép cặp, đường đi, …), nhân xác suất dọc nhánh, cộng các nhánh thoả mãn.
-Bài có trạng thái lặp lại (đi qua lại giữa các phòng): đặt $P_i$ là xác suất thắng khi đang ở trạng thái $i$ rồi lập hệ phương trình.
-
 ##VD
 Bốn tay vợt Tennis An, Bình, Công và Duy tham gia vào một giải đấu có tổng cộng ba trận đấu. Đầu tiên, hai người chơi được chọn ngẫu nhiên để chơi với nhau; hai người chơi còn lại cùng chơi với nhau. Những người chiến thắng trong hai trận đấu đó sẽ thi đấu với nhau để quyết định nhà vô địch giải đấu. An, Bình và Công ngang sức nhau (nghĩa là, khi một trận đấu được chơi giữa hai người trong ba người An, Bình, Công, xác suất mỗi người chơi thắng là $\dfrac{1}{2}$). Khi Duy đấu với An, Bình hoặc Công, xác suất Duy thắng là $0,7$. Xác định xác suất Bình vô địch giải đấu.
 Bài giải:
@@ -1254,4 +1137,5 @@ Phòng 4 có $3$ cửa (phòng 2, phòng 3, bẫy): $P_4=\dfrac{1}{3}P_2+\dfrac{
 Suy ra $P_2=\dfrac{1}{2}P_1+\dfrac{1}{3}P_2\Rightarrow P_2=\dfrac{3}{4}P_1$.
 $P_1=\dfrac{1}{3}+\dfrac{2}{3}\cdot\dfrac{3}{4}P_1=\dfrac{1}{3}+\dfrac{1}{2}P_1\Rightarrow P_1=\dfrac{2}{3}\approx0{,}67$.
 Vậy xác suất tìm được kho báu là $0{,}67$.
+
 
