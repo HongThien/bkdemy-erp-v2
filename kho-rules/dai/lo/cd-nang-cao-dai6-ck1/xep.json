@@ -1,0 +1,16 @@
+{
+ "ghi_chu": "Thùy 10/12 — chuyên đề nâng cao Đại số 6 cuối kì 1, giống lớp 8 (--chi-gan): chỉ dùng loai_tru = câu Đại cuối đề nhưng KHÔNG phải nâng cao. Không xếp dạng tay.",
+ "loai_tru": [
+  "T106000000442",
+  "T106000000600",
+  "T1060000001649",
+  "T1060000002196"
+ ],
+ "loai_tru_vi_sao": {
+  "T106000000442": "BMS 24-25: cộng trừ nhiệt độ (số nguyên cơ bản)",
+  "T106000000600": "Lê Ngọc Hân 25-26: bài BCNN thực tế cơ bản (12, 18, 30; 500–700)",
+  "T1060000001649": "Giang Biên 25-26: bài BCNN thực tế cơ bản (10, 18, 20; 100–300)",
+  "T1060000002196": "Đề cương Thành Công 25-26: nhiệt độ dưới 0°C (số nguyên cơ bản)"
+ },
+ "dang": {}
+}

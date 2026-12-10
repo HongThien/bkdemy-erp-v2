@@ -1,0 +1,421 @@
+{
+ "vao": [
+  {
+   "ma_cau": "T106000000041",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, Nam Từ Liêm (đề 02)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01230",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000302",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội (mã đề 601)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00391",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000311",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ngọc Thụy, phường Bồ Đề, Hà Nội (đề 01)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00394",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000415",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2024-2025 — THCS Ngọc Lâm, quận Long Biên (mã đề 601)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00416",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000470",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Tân Triều, Hà Nội (đề không ghi mã đề)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000485",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2024-2025 — Phòng GD&ĐT Quốc Oai, Hà Nội (đề chính thức)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00390",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000497",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — Phòng Văn hóa – Xã hội xã Đông Anh, Hà Nội (đề chính thức)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00381",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000513",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2024-2025 — Phòng GD&ĐT huyện Chương Mỹ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00390",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000529",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề (mã đề T601)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01416",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000545",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Đồng, phường Phúc Lợi (mã đề 601)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00399",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000575",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — Cụm chuyên môn số 14 (bộ sách Cánh Diều)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00382",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000614",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — Cụm chuyên môn số 14, bộ sách Kết nối tri thức (đề không ghi mã đề)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00365",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000624",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2024-2025 — THCS Phan Đình Giót, quận Thanh Xuân (đề chính thức)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00385",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000637",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2024-2025 — THCS Phúc Đồng, quận Long Biên, Hà Nội (mã đề 601)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00411",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T106000000653",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — Cụm chuyên môn số 14, bộ sách Chân trời sáng tạo (đề không ghi mã đề)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00381",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001635",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Hát Môn, xã Hát Môn, Hà Nội (đề chính thức)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001661",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Lý Sơn, phường Việt Hưng, Hà Nội (mã đề T602)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00390",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001674",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ngô Gia Tự, phường Việt Hưng, Hà Nội (Đề 1)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB04118",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001688",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2024-2025 — THCS Phúc Diễn, quận Bắc Từ Liêm, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00381",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001700",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Đỗ Ngọc Du, xã Đại Thanh, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01327",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001716",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi, Hà Nội (mã đề 601)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00385",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001815",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB01229",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001816",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB00365",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001817",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Thanh Am, phường Việt Hưng, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB00380",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001360",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01330",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001361",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01330",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000002057",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03068",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000002058",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00415",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001588",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01335",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000001962",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB00394",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000002818",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": [],
+   "dang_bai_id": "NDB00394",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000002922",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00388",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000002923",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00388",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000002924",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2025-2026 — THCS Ái Mộ, phường Bồ Đề, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00415",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005437",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005438",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005439",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005440",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005441",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005442",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005443",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005444",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005445",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB04096",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005446",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00416",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005447",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB03068",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005448",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — Trường Tiểu học, THCS & THPT Archimedes Đông Anh, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00415",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005708",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — THCS Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01327",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005709",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — THCS Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01327",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000002883",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — THCS Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00394",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005711",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — THCS Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01332",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005712",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — THCS Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01334",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1060000005713",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm 2026-2027 — THCS Tây Mỗ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB02801",
+   "nguon": "gan"
+  }
+ ],
+ "khongVao": []
+}
