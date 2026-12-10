@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { dungSoTay } from '../../../../scripts/so-tay/xem.mjs'
+import { HINH } from './hinh.mjs'
 
 const thuMuc = dirname(fileURLToPath(import.meta.url))
 dungSoTay({
@@ -14,5 +15,6 @@ dungSoTay({
   title: 'Sổ tay Toán 12 (bản xem thử)',
   biaTieuDe: 'SỔ TAY TOÁN 12',
   biaPhu: 'Bài tập chọn lọc theo chủ đề · bản xem thử (chưa ghi vào hệ thống)',
+  hinh: HINH,
   anh: JSON.parse(readFileSync(join(thuMuc, 'anh.json'), 'utf8')),
 })

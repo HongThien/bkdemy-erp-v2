@@ -60,6 +60,25 @@ export function boHinh({ mau = '#1f3a5f', co: coGoc = 15 } = {}) {
       ve.push(`<polyline points="${ds.map((p) => `${f(p[0])},${f(p[1])}`).join(' ')}" fill="none" stroke="${m}" stroke-width="${day}"/>`)
       doanHoc.push(...thanhDoan(ds)); return h
     },
+    // Đường gấp khúc / đường cong cho qua dãy điểm (đồ thị hàm, elip vẽ bằng điểm…) — được ghi nhận như đoạn, tên điểm tránh nó.
+    duong(ds, { mau: m = mau, dut = false, day = 1.8, kin = false } = {}) {
+      const pts = kin ? [...ds, ds[0]] : ds
+      ve.push(`<polyline points="${pts.map((p) => `${f(p[0])},${f(p[1])}`).join(' ')}" fill="none" stroke="${m}" stroke-width="${day}" stroke-linejoin="round"${dut ? ' stroke-dasharray="6 4"' : ''}/>`)
+      doanHoc.push(...thanhDoan(pts)); return h
+    },
+    // Vùng tô (nền) — KHÔNG phải vật cản cho tên điểm. Gọi TRƯỚC các nét để nằm dưới.
+    vung(ds, { to = '#cfe3f7', mo = 1 } = {}) {
+      ve.push(`<polygon points="${ds.map((p) => `${f(p[0])},${f(p[1])}`).join(' ')}" fill="${to}" fill-opacity="${mo}" stroke="none"/>`); return h
+    },
+    // Mũi tên p → q (vectơ, trục toạ độ).
+    mui(p, q, { mau: m = mau, day = 1.8, dau = 9, dut = false } = {}) {
+      const dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy), u = [dx / l, dy / l], n = [-u[1], u[0]]
+      const goc = [q[0] - u[0] * dau, q[1] - u[1] * dau]
+      ve.push(`<line x1="${f(p[0])}" y1="${f(p[1])}" x2="${f(goc[0] + u[0] * 2)}" y2="${f(goc[1] + u[1] * 2)}" stroke="${m}" stroke-width="${day}"${dut ? ' stroke-dasharray="6 4"' : ''}/>`)
+      ve.push(`<polygon points="${f(q[0])},${f(q[1])} ${f(goc[0] + n[0] * dau * 0.38)},${f(goc[1] + n[1] * dau * 0.38)} ${f(goc[0] - n[0] * dau * 0.38)},${f(goc[1] - n[1] * dau * 0.38)}" fill="${m}"/>`)
+      const t1 = [goc[0] + n[0] * dau * 0.38, goc[1] + n[1] * dau * 0.38], t2 = [goc[0] - n[0] * dau * 0.38, goc[1] - n[1] * dau * 0.38]
+      doanHoc.push([p, q], [q, t1], [t1, t2], [t2, q]); return h
+    },
     vuong(p, u, v, k = 7) { // dấu góc vuông tại p theo hai hướng đơn vị u, v
       const a = [p[0] + u[0] * k, p[1] + u[1] * k], b = [a[0] + v[0] * k, a[1] + v[1] * k], c = [p[0] + v[0] * k, p[1] + v[1] * k]
       ve.push(`<polyline points="${f(a[0])},${f(a[1])} ${f(b[0])},${f(b[1])} ${f(c[0])},${f(c[1])}" fill="none" stroke="${mau}" stroke-width="1.2"/>`)

@@ -91,6 +91,8 @@ $P(B|A)=\dfrac{P(B)\cdot P(A|B)}{P(A)}$, với $P(A)$ tính bằng công thức 
 
 ### 2.1. Ứng dụng đạo hàm
 
+[HÌNH: c1-tiep-tuyen]
+
 ##VD
 Cho hàm số $y=\dfrac{2x-1}{x-1}$. Tiếp tuyến của đồ thị hàm số tại điểm có hoành độ bằng $2$ có phương trình là:
 A. $y=-x+5$.
@@ -103,6 +105,8 @@ Ta có $f(2)=\dfrac{2\cdot2-1}{2-1}=3$.
 $f'(x)=\dfrac{2\cdot(-1)-(-1)\cdot1}{(x-1)^2}=\dfrac{-1}{(x-1)^2}$, suy ra $f'(2)=\dfrac{-1}{(2-1)^2}=-1$.
 Tiếp tuyến: $y=-1\cdot(x-2)+3=-x+5$.
 Vậy chọn A.
+
+[HÌNH: c2-tiem-can]
 
 ##VD
 Cho hàm số $y=\dfrac{2x-1}{x+1}\left(C\right)$. Biết rằng $M_{1}\left(x_{1};y_{1}\right)$ và $M_{2}\left(x_{2};y_{2}\right)$ là hai điểm trên đồ thị $\left(C\right)$ có tổng khoảng cách đến hai đường tiệm cận của $\left(C\right)$ nhỏ nhất. Tính giá trị $P=x_{1}.x_{2}+y_{1}y_{2}$.
@@ -137,7 +141,7 @@ $OM=\sqrt{2(1+\sqrt{2})^2}=\sqrt{2}(1+\sqrt{2})=2+\sqrt{2}\approx3{,}414$ (đơn
 Mỗi đơn vị là $10$ m nên $OM\approx34{,}1$ m.
 Vậy khoảng cách là $34{,}1$ m.
 
-[ẢNH: T11200000010625]
+[HÌNH: c4-hop]
 
 ##VD
 Từ một tấm bìa hình vuông cạnh $12$ cm, người ta cắt bỏ ở bốn góc bốn hình vuông bằng nhau cạnh $x$ (cm) rồi gấp lên thành một chiếc hộp không nắp (hình vẽ). Thể tích lớn nhất của chiếc hộp bằng bao nhiêu $\text{cm}^3$?
@@ -151,7 +155,7 @@ $V'(x)>0$ khi $0<x<2$ và $V'(x)<0$ khi $2<x<6$, nên $V(x)$ lớn nhất tại 
 $V(2)=2\cdot(12-4)^2=128$.
 Vậy thể tích lớn nhất của hộp là $128\ \text{cm}^3$.
 
-[ẢNH: T11200000010623]
+[HÌNH: c5-bo-bien]
 
 ##VD
 Một nhà máy điện đặt tại vị trí $A$ trên bờ biển (coi bờ biển là một đường thẳng). Cần kéo đường dây điện từ $A$ ra một hòn đảo tại vị trí $C$. Khoảng cách ngắn nhất từ $C$ đến bờ biển là $CB=1$ km, khoảng cách $AB=4$ km (hình vẽ). Người ta kéo dây trên bờ từ $A$ đến điểm $M$ thuộc đoạn $AB$, rồi kéo dây dưới nước từ $M$ thẳng đến $C$. Chi phí lắp đặt mỗi km dây trên bờ là $40$ triệu đồng, mỗi km dây dưới nước là $50$ triệu đồng. Chi phí lắp đặt nhỏ nhất bằng bao nhiêu triệu đồng?
@@ -202,6 +206,8 @@ Vậy mức thuế mỗi bộ sách là $80$ nghìn đồng.
 
 ### 2.2. Vectơ và hệ trục toạ độ trong không gian
 
+[HÌNH: c9-thang-hang]
+
 ##VD
 Trong không gian $Oxyz$, cho hai điểm $A(4;2;-1)$, $B(1;-1;2)$. Điểm $N(a;b;0)$ thuộc mặt phẳng $(Oxy)$ sao cho $A,B,N$ thẳng hàng. Khi đó giá trị $P=a+2b$ bằng bao nhiêu?
 Bài giải:
@@ -245,7 +251,7 @@ $OB^2=4s^2\Leftrightarrow3s^2+58{,}8s-1557=0\Leftrightarrow s=15$ (loại nghi�
 Suy ra $B(-24;0;18)$ và $OB=\sqrt{24^2+18^2}=30$ km (nhỏ hơn tầm bắn $40$ km).
 Vậy khoảng cách là $30$ km.
 
-[ẢNH: T1120000003196]
+[HÌNH: c13-lap-phuong]
 
 ##VD
 Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng 20 cm. Hai chú kiến vàng và đen xuất phát cùng một lúc tại các vị trí $A$ và $D$, kiến vàng đi từ $A$ đến $D'$ với vận tốc 2 cm/s và kiến đen đi từ $D$ đến $B$ với vận tốc 3 cm/s. Hỏi khoảng cách ngắn giữa hai chú kiến là bao nhiêu cm. Viết kết quả làm tròn đến hàng phần chục.
@@ -272,7 +278,7 @@ $\Leftrightarrow50500t^2-17780t+1500{,}51\le0\Leftrightarrow t_1\le t\le t_2$ v�
 Thời điểm sớm nhất: $t_1\approx0{,}1403$ giờ $\approx0{,}1403\cdot60\approx8{,}42$ phút.
 Vậy sau ít nhất $8{,}42$ phút.
 
-[ẢNH: T1120000003568]
+[HÌNH: c15-ba-luc]
 
 ##VD
 Có ba lực cùng tác động vào một cái bàn như hình vẽ. Trong đó hai lực $\vec F_1,\vec F_2$ tạo với nhau một góc $100^\circ$ và có độ lớn lần lượt là $9N$ và $4N$, lực $\vec F_3$ vuông góc hai lực $\vec F_1,\vec F_2$ và có độ lớn $7N$. Độ lớn hợp lực của ba lực trên là $a\,(N)$, tìm giá trị của $a$ (làm tròn số đến hàng đơn vị).
@@ -283,7 +289,7 @@ Suy ra $|\vec{F}|^2=|\vec{F}_1+\vec{F}_2|^2+F_3^2\approx84{,}50+49=133{,}50$.
 $a=|\vec{F}|\approx\sqrt{133{,}50}\approx11{,}55$.
 Vậy $a\approx12$.
 
-[ẢNH: T112070109005]
+[HÌNH: c16-tam-go]
 
 ##VD
 Một tấm gỗ tròn được treo song song với mặt phẳng nằm ngang bởi ba sợi dây không giãn xuất phát từ điểm $O$ trên trần nhà và lần lượt buộc vào ba điểm $A$, $B$, $C$ trên tấm gỗ tròn sao cho các lực căng $F_1$, $F_2$, $F_3$ lần lượt trên mỗi dây $OA$, $OB$, $OC$ đôi một vuông góc với nhau và có độ lớn $|F_1| = |F_2| = |F_3| = 10$ (N) (xem hình vẽ).
@@ -595,6 +601,8 @@ Vậy chọn D.
 
 ### 2.4. Nguyên hàm, tích phân và ứng dụng
 
+[HÌNH: c41-dien-tich]
+
 ##VD
 Cho hàm số $f(x)=\left\{ \begin{array}{cc} x^{2}, & x\le 1, \\ \dfrac{1}{x}, & x>1. \end{array} \right.$
 a) Chứng tỏ rằng hàm số $f(x)$ liên tục trên $\mathbb{R}$.
@@ -606,7 +614,7 @@ Suy ra $f$ liên tục tại $x=1$, do đó $f$ liên tục trên $\mathbb{R}$.
 b) $\displaystyle\int_{-1}^{2}f(x)\,dx=\int_{-1}^{1}x^2\,dx+\int_{1}^{2}\dfrac{1}{x}\,dx=\left.\dfrac{x^3}{3}\right|_{-1}^{1}+\left.\ln x\right|_{1}^{2}=\dfrac{2}{3}+\ln2$.
 Vậy $\displaystyle\int_{-1}^{2}f(x)\,dx=\dfrac{2}{3}+\ln2$.
 
-[ẢNH: T1120000002451]
+[HÌNH: c42-do-thi]
 
 ##VD
 Cho hàm số $y=f(x)$ có đồ thị trên đoạn $[0;6]$ như hình vẽ (một phần là nửa đường tròn, một phần là đường gấp khúc). Tích phân $\int\limits_{0}^{7} f(x)dx$ bằng
@@ -638,7 +646,7 @@ Phần này gồm $(H)$ và phần dưới đồ thị $(C)$ nên $\displaystyle
 So sánh với $a\pi+\dfrac{b}{2}$: $a=2$, $b=\dfrac{1}{2}$, nên $a+b=\dfrac{5}{2}$.
 Vậy chọn B.
 
-[ẢNH: T1120000002520]
+[HÌNH: c44-van-toc]
 
 ##VD
 Một ô tô đang chạy với vận tốc $10m/s$ thì gặp chướng ngại vật, người lái xe đạp phanh. Từ thời điểm đó, ô tô chuyển động chậm dần đều với vận tốc $v\left( t \right)=-2t+10\left( m/s \right)$, trong đó $t$ là khoảng thời gian tính bằng giây, kể từ lúc bắt đầu đạp phanh. Tính quãng đường ô tô di chuyển được trong $8$ giây cuối cùng.
@@ -653,6 +661,8 @@ Quãng đường chạy đều: $3\cdot10=30$ m.
 Quãng đường phanh: $\displaystyle\int_0^5(-2t+10)\,dt=\left.(-t^2+10t)\right|_0^5=25$ m.
 $s=30+25=55$ m.
 Vậy chọn A.
+
+[HÌNH: c45-van-toc]
 
 ##VD
 Khảo sát chuyển động của xe khách A trong $30$ phút trên một quãng đường ta thu được kết quả: vận tốc $v$ (m/phút) của xe khách theo thời gian $t$ (phút) được biểu diễn bởi hàm số $v(t)=\begin{cases}100t,&0\le t\le10\\20t+800,&10<t\le20\\-10t+1400,&20<t\le30\end{cases}$. Tính vận tốc trung bình của xe khách trong $30$ phút đã khảo sát (kết quả làm tròn đến hàng đơn vị).
@@ -830,7 +840,7 @@ $V=\pi\displaystyle\int_{-25}^{25}\left(\dfrac{y^2}{125}+15\right)^2dy=2\pi\int_
 Chi phí: $394{,}08\cdot0{,}22+10\approx96{,}7$ (triệu đồng).
 Vậy tổng chi phí khoảng $96{,}7$ triệu đồng.
 
-[ẢNH: T1120000002668]
+[HÌNH: c59-hypebol]
 
 ##VD
 Lớp vỏ của một lò phản ứng hạt nhân bằng kim loại và được tạo bởi hình phẳng $(S)$giới hạn bởi nhánh bên phải trục tung của các đường hypebol $\left( H_{1} \right)$, $\left( H_{2} \right)$và hai đường thẳng $y=-12,y=6$ khi quay quanh trục$Oy$ (tham khảo hình vẽ).
@@ -920,6 +930,8 @@ Vậy khối lượng phao khoảng $0{,}74$ kg.
 
 ### 2.5. Phương pháp toạ độ trong không gian
 
+[HÌNH: c66-hinh-chieu]
+
 ##VD
 Trong không gian với hệ tọa độ $Oxyz$, gọi $H\left( a;b;c \right)$ là hình chiếu của điểm $A\left( 1;0;0 \right)$ lên mặt phẳng $\left( P \right):x-2y-2z+8=0$. Tính $a+b+c$.
 Bài giải:
@@ -956,7 +968,7 @@ $ME$ nhỏ nhất khi $M$ là giao điểm của đoạn $IE$ với mặt cầu:
 Suy ra $M(4;2;1)$.
 Vậy $T=4\cdot2\cdot1=8$.
 
-[ẢNH: T1120000003287]
+[HÌNH: c70-flycam]
 
 ##VD
 Hai chiếc flycam được điều khiển cùng bay lên tại một địa điểm. Sau một thời gian bay, chiếc flycam $A$ cách mặt đất $5m$, cách điểm xuất phát $3m$ về phía Nam và $2m$ về phía Đông. Chiếc flycam $B$ cách mặt đất $5m$, cách điểm xuất phát $6m$ về phía Bắc và $6m$ về phía Tây. Chọn hệ trục toạ độ $Oxyz$ với gốc $O$ đặt tại điểm xuất phát của hai chiếc flycam, mặt phẳng $(Oxy)$ trùng với mặt đất có trục $Ox$ hướng về phía Nam, trục $Oy$ hướng về phía Đông và trục $Oz$ hướng thẳng đứng lên trời, đơn vị đo lấy theo mét (xem hình vẽ).
@@ -969,6 +981,8 @@ $\overrightarrow{A'B}=(-9;-8;10)$; điểm trên $A'B$: $(3-9t;\,2-8t;\,-5+10t)$
 $z=0\Leftrightarrow t=\dfrac{1}{2}$, suy ra $M\left(-\dfrac{3}{2};-2;0\right)$.
 Vậy $a+b-c=-\dfrac{3}{2}-2-0=-3{,}5$.
 
+[HÌNH: c71-doi-xung]
+
 ##VD
 Trong không gian $Oxyz$, cho mặt phẳng $x-y+z-2=0$ và hai điểm $A\left( 1;2;-1 \right),B\left( 2;3;0 \right)$. Xét điểm $M\in\left( P \right)$, tìm giá trị nhỏ nhất của $MA+MB$ (kết quả làm tròn đến chữ số thập phân thứ hai sau dấu phẩy)
 Bài giải:
@@ -978,7 +992,7 @@ Hình chiếu của $A$ lên $(P)$: $H=A+t(1;-1;1)$, $3t-4=0\Leftrightarrow t=\d
 $MA+MB=MA'+MB\ge A'B=\sqrt{\left(\dfrac{5}{3}\right)^2+\left(\dfrac{11}{3}\right)^2+\left(\dfrac{5}{3}\right)^2}=\sqrt{19}\approx4{,}36$.
 Vậy giá trị nhỏ nhất là $4{,}36$.
 
-[ẢNH: T312000000209]
+[HÌNH: c72-tram]
 
 ##VD
 Trong không gian $Oxyz$, mặt đất là mặt phẳng $\left(Oxy\right)$, có hai trạm phát sóng trên không: trạm $A$đặt trên không tại vị trí $A\left(1;1;3\right)$, trạm $B$ đặt trên không tại vị trí $B\left(10;13;6\right)$. Trên mặt đất người ta cần đặt hai trạm thu tín hiệu $M$ và $N$ sao cho khoảng cách giữa hai trạm thu là cố định: $MN=5$ và tổng chiều dài dây nối từ trạm $A$ đến $M$ và từ trạm $B$ đến $N$ là ngắn nhất. Khi đó, tổng hoành độ hai điểm $M$ và $N$ bằng
