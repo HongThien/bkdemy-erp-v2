@@ -17,6 +17,7 @@ const DS = [
   ['202611041729_ta_chan_duyet_viec_ca_tu_choi_va_bo_viec_khac.sql', null],
   ['202611042237_ta_loai_viec_co_che_sua_tren_man.sql', null],
   ['202611102253_ta_luong_theo_lop.sql', 'ta_luong_lop'],
+  ['202612101731_ta_bo_tro_cong_theo_si_so_ca.sql', null],   // công ca bổ trợ theo sĩ số ca (vắng hết ⇒ ½, 0 em từ 15/11 ⇒ 0)
 ];
 export async function apMigration(c) {
   const da = (await c.query('select ten from _migrations')).rows.map((r) => r.ten);

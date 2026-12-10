@@ -13,7 +13,7 @@ import { lienKetTgCuaToi, linkKetNoiTg, type LienKetTg } from '../../lib/telegra
 import { homNayVN, congNgay, ddmmVN, thuCuaNgay, ngayCuaTs, soNgayGiua } from '../../lib/tuan'
 import {
   checkin, checkout, khaiBuCa, goiYViec, congCuaToi, khaiBuChoPhep, boViec, ghiCong, dsLoaiViec, dsLop, luongCuaToi, suaCa, huyCa, suaViec,
-  gioVN, hm, nhanCo, type GoiY, type DongCong, type KhoangKhaiBu, type LoaiViec, type LuongThang,
+  gioVN, hm, nhanCo, dongCaGiam, type GoiY, type DongCong, type KhoangKhaiBu, type LoaiViec, type LuongThang,
 } from '../../lib/tacong'
 
 type Tab = 'nay' | 'bang' | 'luong'
@@ -536,6 +536,7 @@ function Luong({ nsId }: { nsId: string }) {
                 <div className="flex items-baseline justify-between gap-2"><p className="text-[14px] font-bold text-[#16224D]">Bổ trợ</p><p className="text-[14px] font-bold text-[#16224D]">{tien(l.bo_tro_tien)}</p></div>
                 <p className="text-[12px] text-[#63709A]">{so(bt.gio)}/{so(bt.chi_tieu)} giờ ({bt.so_lop} lớp × {so(bt.chi_tieu_moi_lop)} giờ){bt.ti_le != null ? ` · ${so(bt.ti_le * 100)}%` : ''}</p>
                 {Number(bt.gio_trung) > 0 && <p className="text-[12px] text-[#C27A00]">Bạn khai {so(bt.gio_khai ?? 0)} giờ, trong đó {so(bt.gio_trung ?? 0)} giờ các việc bổ trợ chồng giờ nhau — chỉ tính 1 lần.</p>}
+                {(bt.ca_giam?.length ?? 0) > 0 && <div className="text-[12px] text-[#C27A00]"><p>{bt.ca_giam!.length} ca tính dưới đủ giờ theo sĩ số ca:</p>{bt.ca_giam!.map((x, i) => <p key={i}>· {dongCaGiam(x)}</p>)}</div>}
               </div>
             )}
             {l.chi_tiet.ngoai_package.map((x, i) => (

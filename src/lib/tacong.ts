@@ -23,13 +23,20 @@ export type LuongThang = {
   ngoai_package: number; gross: number; tien_phat: number; net: number
   chi_tiet: {
     lop: { lop: string; la_chu: boolean; si_tb: number; bac: number; thieu_muc?: boolean; tg_lam: number; so_buoi: number; ti_le_tg: number; btvn_lam: number; btvn_dinh_muc: number; ti_le_btvn: number; tien: number }[]
-    bo_tro: { gio: number; gio_khai?: number; gio_trung?: number; so_lop: number; chi_tieu_moi_lop: number; chi_tieu: number; ti_le: number | null; tong_bac: number; lop_chinh: string | null; tien: number }
+    bo_tro: { gio: number; gio_khai?: number; gio_trung?: number; gio_giam?: number; ca_giam?: CaGiam[]; so_lop: number; chi_tieu_moi_lop: number; chi_tieu: number; ti_le: number | null; tong_bac: number; lop_chinh: string | null; tien: number }
     ngoai_package: { loai: string; ngay: string; lop: string | null; so_luong: number; don_gia: number | null; thieu_don_gia: boolean }[]
     day_thay: number; tien_phat: number
   }
   // fn_ta_luong_ky (mig 202610141527): kỳ đã chốt ⇒ dòng bản chốt (da_chot, lần, lúc chốt); chưa chốt ⇒ tạm tính.
   da_chot?: boolean; lan?: number | null; chot_at?: string | null
 }
+// Ca bổ trợ tính dưới đủ giờ theo sĩ số ca (TBM Toán, từ 01/11/2026 — luật + hệ số ở DB _ta_luong_tinh); ở đây chỉ nhãn hiển thị
+export type CaGiam = { ngay: string; loai: string; khung: string; gio: number; he_so: number; ly_do: 'vang_het' | 'khong_em' | 'chua_diem_danh' | 'huy' }
+export const LY_DO_GIAM: Record<CaGiam['ly_do'], string> = {
+  vang_het: 'không em nào đến (0/N) — tính nửa giờ', khong_em: 'ca không xếp em nào — 0 giờ',
+  chua_diem_danh: 'chưa điểm danh em nào — 0 giờ', huy: 'ca / buổi đã huỷ — 0 giờ',
+}
+export const dongCaGiam = (x: CaGiam) => `${x.ngay.slice(8, 10)}/${x.ngay.slice(5, 7)} ${x.khung}: ${LY_DO_GIAM[x.ly_do] ?? x.ly_do}`
 // Tình trạng chốt kỳ lương (fn_ta_ky_trang_thai) — mọi điều kiện tính ở DB.
 export type LichSuChot = { lan: number; chot_at: string; chot_boi: string | null; tong_net: number; so_ta: number; ghi_chu: string; mo_lai_at: string | null; mo_lai_boi: string | null; ly_do_mo_lai: string | null }
 export type KyTrangThai = {

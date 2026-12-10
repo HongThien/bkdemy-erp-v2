@@ -10,7 +10,7 @@
 import { Fragment, useCallback, useEffect, useMemo, useState } from 'react'
 import { useStore } from '../../store/useStore'
 import { homNayVN, congNgay, ddmmVN } from '../../lib/tuan'
-import { luongThang, luongTong, type LuongTong, bangDonGia, datDonGia, suaDonGia, xoaDonGia, thongSoKy, dsLoaiViec, dsLoaiViecQL, luuLoaiViec, dungLoaiViec, type LoaiViecQL, dsLuongLop, datLuongLop, xoaLuongLop, type LuongLop, kyTrangThai, chotKy, moLaiKy, gioVN, type LuongThang, type DonGia, type LoaiViec, type KyTrangThai, type ThongSoKy } from '../../lib/tacong'
+import { luongThang, luongTong, type LuongTong, bangDonGia, datDonGia, suaDonGia, xoaDonGia, thongSoKy, dsLoaiViec, dsLoaiViecQL, luuLoaiViec, dungLoaiViec, type LoaiViecQL, dsLuongLop, datLuongLop, xoaLuongLop, type LuongLop, kyTrangThai, chotKy, moLaiKy, gioVN, dongCaGiam, type LuongThang, type DonGia, type LoaiViec, type KyTrangThai, type ThongSoKy } from '../../lib/tacong'
 
 type Tab = 'luong' | 'gia' | 'loai' | 'lop'
 const inputCls = 'rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-sm text-slate-700 outline-none focus:border-indigo-400'
@@ -228,7 +228,7 @@ function FragmentLuong({ r, mo, onMo, tenLoai }: { r: LuongThang; mo: boolean; o
               ))}
               <tr className="border-t border-slate-200">
                 <td className="py-1 pr-2 font-medium text-slate-800">Bổ trợ</td>
-                <td className="py-1 pr-2 text-right" colSpan={3}>{so(bt.gio)} giờ ÷ ({bt.so_lop} lớp × {so(bt.chi_tieu_moi_lop)} giờ) = {pct(bt.ti_le)} · Σ bậc {tien(bt.tong_bac)}{Number(bt.gio_trung) > 0 && <span className="text-amber-700"> · khai {so(bt.gio_khai ?? 0)} giờ, {so(bt.gio_trung ?? 0)} giờ chồng nhau chỉ tính 1 lần</span>}</td>
+                <td className="py-1 pr-2 text-right" colSpan={3}>{so(bt.gio)} giờ ÷ ({bt.so_lop} lớp × {so(bt.chi_tieu_moi_lop)} giờ) = {pct(bt.ti_le)} · Σ bậc {tien(bt.tong_bac)}{Number(bt.gio_trung) > 0 && <span className="text-amber-700"> · khai {so(bt.gio_khai ?? 0)} giờ, {so(bt.gio_trung ?? 0)} giờ chồng nhau chỉ tính 1 lần</span>}{(bt.ca_giam?.length ?? 0) > 0 && <span className="text-amber-700" title={bt.ca_giam!.map(dongCaGiam).join('\n')}> · {bt.ca_giam!.length} ca tính dưới đủ giờ (sĩ số ca)</span>}</td>
                 <td className="py-1 text-right">{tien(bt.tien)}</td>
               </tr>
               {r.chi_tiet.ngoai_package.map((x, i) => (
