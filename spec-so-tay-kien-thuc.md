@@ -118,13 +118,13 @@ Vậy …                                       ← dòng kết: in đậm, có 
 
 ---
 
-## 6. Công cụ (hiện ở `kho-rules/dai/lo/k9-so-tay-hk1/`)
+## 6. Công cụ (dựng HTML: `scripts/so-tay/xem.mjs` chung; PDF + ghi DB: còn ở `kho-rules/dai/lo/k9-so-tay-hk1/`)
 
 | File | Việc |
 |---|---|
 | `*.md` | Nguồn nội dung (thẻ §1, khuôn Bước §3). Hình nâng cao: `kho-rules/hinh/lo/k9-so-tay-mo-hinh/m9.md`, `m2t.md` |
 | `hinh.mjs` | Gom hình: hình Phần cơ bản vẽ tại chỗ + import `hinh-m9.mjs`, `hinh-m2t.mjs` |
-| `xem.mjs` | Dựng HTML xem thử vào `reports/`. Làm hết phần "tự động" của §3, §5: khuôn Bước (`dungLoiGiai`), một lần suy ra / dòng (`tachSuyRa`), ngắt trước dấu bằng (`ngatBang`, ước độ dài, ngưỡng 72), công thức ngắn không bẻ (`.ct-ngan`), chữ Việt trong công thức (`VNQ<k>Z` → `span.vn`), `[ĐẾM CÂU LẠI]`, hình góc phải (`.giai`/`.giu`/`.hinh-phai`) |
+| `scripts/so-tay/xem.mjs` | **Công cụ chung (tách 10/12, khi làm K12)** — hàm `dungSoTay(cauHinh)`; mỗi cuốn có `xem.mjs` cấu hình trong thư mục của nó (nguồn, tên file ra, tiêu đề bìa, hình, ảnh có sẵn `[ẢNH: khoá]` từ `anh.json`, Phần khuôn gọn). Phương án trắc nghiệm `A. … D. …` cuối đề tự xếp 4 / 2 / 1 cột. Bản K9 dựng ra giống hệt từng byte như trước khi tách. Dựng HTML xem thử vào `reports/`. Làm hết phần "tự động" của §3, §5: khuôn Bước (`dungLoiGiai`), một lần suy ra / dòng (`tachSuyRa`), ngắt trước dấu bằng (`ngatBang`, ước độ dài, ngưỡng 72), công thức ngắn không bẻ (`.ct-ngan`), chữ Việt trong công thức (`VNQ<k>Z` → `span.vn`), `[ĐẾM CÂU LẠI]`, hình góc phải (`.giai`/`.giu`/`.hinh-phai`) |
 | `xuat-pdf.mjs` | Xuất PDF A4 từ HTML (puppeteer): lề gương, đầu/chân trang, masthead Phần (`TEN_PHAN`), bìa có Họ tên + Lớp, soát gãy dòng |
 | `ghi.mjs` | Ghi DB (Chuyên đề + Phần + mục `van_ban`): mặc định chỉ kiểm; `--ghi` · `--them-phan` · `--cap-nhat` |
 | `cho-erp/` | Bản vá ERP đã viết, chưa áp (§7) |
@@ -135,8 +135,8 @@ node kho-rules/dai/lo/k9-so-tay-hk1/xem.mjs so-tay-hk1.md,nang-cao-dai.md,../../
 node kho-rules/dai/lo/k9-so-tay-hk1/xuat-pdf.mjs reports/so-tay-k9-day-du.html So-tay-kien-thuc-HK1-Toan-9-ban-in-<ngày>.pdf
 ```
 
-**Làm khối mới:** công cụ đang gắn cứng K9 (`TEN_PHAN`, tên tiêu đề bìa, danh sách import hình trong `hinh.mjs`, điều kiện "PHẦN 4" của khuôn gọn).
-Khối thứ hai ⇒ **tách thành công cụ chung `scripts/so-tay/`** nhận một file cấu hình mỗi cuốn (tên sổ, khối, học kì, danh sách nguồn, tên Phần, file hình, Phần nào khuôn gọn) —
+**Làm khối mới:** bước dựng HTML đã chung (K12: `kho-rules/dai/lo/k12-so-tay/xem.mjs`). `xuat-pdf.mjs` (`TEN_PHAN`) và `ghi.mjs` CÒN gắn cứng K9 —
+khi một khối khác cần in PDF / ghi ERP thì **tách tiếp vào `scripts/so-tay/`** nhận một file cấu hình mỗi cuốn (tên sổ, khối, học kì, danh sách nguồn, tên Phần, file hình, Phần nào khuôn gọn) —
 không chép thư mục K9 rồi sửa (hai bản công cụ = hai bộ luật trình bày lệch nhau). Nguồn khối mới đặt ở `kho-rules/<nhánh>/lo/k<khối>-so-tay-hk<k>/`.
 
 ---
