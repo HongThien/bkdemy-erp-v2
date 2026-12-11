@@ -144,7 +144,8 @@ try {
     const cauList = grp.map((q) => {
       const [anhDe, anhGiai] = anhCua.get(q)
       const base = { dang_chinh: q.dang || 'CHUA', khoi: String(de.khoi), loai_cau: q.loai_cau, noi_dung: q.noi_dung,
-        nguon: 'de_thi', nguon_giai: 'ai', giai_method: de.chi_de ? null : 'claude_code', ai_model: de.chi_de ? null : MODEL_LAM, // chi_de (11/12, spec §C0 bước 1): chưa giải ⇒ không nhãn cách giải ten_de_goc: q.ten_de_goc ?? de.ten, anh_de: anhDe, anh_dap_an: anhGiai,
+        nguon: 'de_thi', nguon_giai: 'ai', giai_method: de.chi_de ? null : 'claude_code', ai_model: de.chi_de ? null : MODEL_LAM,
+        ten_de_goc: q.ten_de_goc ?? de.ten, anh_de: anhDe, anh_dap_an: anhGiai, // chi_de (11/12, spec §C0 bước 1): chưa giải ⇒ không nhãn cách giải. ⚠ 11/12 tối: comment này từng nằm GIỮA dòng ⇒ nuốt ten_de_goc + anh_de của 66 đề (vá bằng kho-rules/dai/lo/dot-1112-chi-de/va-hinh.mjs)
         anh_nguon: q.anh_nguon ?? null, // nhãn nguồn hình do _kho_insert.mjs ghi cùng transaction (mặc định 'goc' — Q10)
         dang_bai: q.dang_bai ?? null, dang_bai_chac: q.dang_bai_chac, dang_bai_ly_do: q.dang_bai_ly_do, dang_bai_chot: q.dang_bai_chot,
         dang_bai_2: q.dang_bai_2 ?? null, dang_bai_ly_do_2: q.dang_bai_ly_do_2, // phân vân hai dạng (spec-giai-bai §A10 `dang2=`)

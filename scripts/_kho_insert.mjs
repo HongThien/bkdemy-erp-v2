@@ -212,6 +212,9 @@ export async function insertCauBatch({ client, subject, cauList, choTrung = fals
     )
     const seen = new Map()   // khoá → idx đầu tiên trong lô
     for (const r of tr) {
+      // 11/12 (K5 bộ đề 5A): câu CÓ HÌNH thì chữ đề + phương án trùng KHÔNG nói lên câu trùng — 'Hình nào dưới đây là tam giác vuông?'
+      // ở mỗi đề một hình, đáp án khác nhau ⇒ gộp là gắn nhầm hình/lời giải. Không so được hình ⇒ không coi là trùng (§1.5, spec-kho-cau-hoi §20).
+      if (cauList[r.idx].anh_de) continue
       if (r.ma_cau_cu) { skip.add(r.idx); trung.push({ idx: r.idx, ma_cau_cu: r.ma_cau_cu }); continue }
       if (seen.has(r.k)) { skip.add(r.idx); trung.push({ idx: r.idx, ma_cau_cu: null, trong_lo: true, idx_goc: seen.get(r.k) }) }
       else seen.set(r.k, r.idx)
