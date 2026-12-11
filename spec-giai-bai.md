@@ -15,6 +15,10 @@
 > **⭐ Cập nhật 09/12 (Thùy) — ĐỀ THI · ĐỀ CƯƠNG CHỈ GIẢI CHI TIẾT:** *"Khi giải đề thi đề cương — chỉ thực hiện giải chi tiết. Ko làm phần hướng dẫn. Phần hướng dẫn trưởng khối sẽ chủ động yêu cầu ở trong kho sau."*
 > Câu của đề thi / đề cương chỉ có lời giải chi tiết (Phần 2. Trình bày) — **không viết Phần 1. Hướng dẫn, không viết Sơ đồ tư duy**. Hướng dẫn viết SAU, ở kho, khi trưởng khối yêu cầu cho từng câu. Nguồn khác (sách, bài học, bài lẻ, clone) vẫn đủ hai phần. Sửa ở §A5 · §A6b · §A9 · §A10 · §A15 · §C4 · E3.
 >
+> **⭐⭐ Cập nhật 11/12 (Thùy) — QUY TRÌNH 3 BƯỚC cho tài liệu đưa vào Kho đề thi (đề thi · đề cương · tài liệu):**
+> *"Bước 1: Claude chỉ đưa đề bài vào kho — không giải · Bước 2: Nhân sự tích standard các tài liệu · Bước 3: Claude chỉ giải các đề có nhãn standard theo quy chuẩn — mặc định không có bước hướng dẫn, cái này chỉ khi người yêu cầu mới cần — các bài toán dài cần được chia nhỏ thành các bước, có header các bước đầy đủ; cái này chỉ làm với các câu Hình và Đại nâng cao (Hình chủ yếu là ý c — ý khó; Đại là bài cuối trong đề thi và bài nâng cao trong đề cương), tham khảo spec giải Hình 8."*
+> Luật ở **§C0** (mới) · **§A6c** (chia Bước theo độ dài) · sửa §A5 · §A6b · §A9 · §C2 · §C4 · §C10. Từ 11/12 nhập đề thi / đề cương KHÔNG còn "giải ngay lúc nhập" (luồng 08/12 vẫn đúng cho phần sau: câu chờ duyệt, máy chỉ đề xuất dạng, người duyệt mới vào kho).
+>
 > | Phần | Nội dung | Ai đọc, lúc nào |
 > |---|---|---|
 > | **A** | Luật CHUNG mọi khối, mọi phần kiến thức | Mọi trạm, đầu mỗi batch |
@@ -105,6 +109,7 @@
   - Mọi luật ở Phần B nói "Phần 1 phải nói / Phần 1 nêu …" chỉ áp cho nguồn KHÁC đề thi / đề cương. Điều Phần 1 thường gánh mà học sinh cần đọc thấy (tự chứng minh một kết quả chưa học, quy ước hiểu đề) ⇒ viết thẳng vào Phần 2 (một dòng dẫn) hoặc `**Ghi chú:**` cho người duyệt.
   - Lời giải ghi vào kho = phần trình bày thôi (máy bỏ tiêu đề `Phần 2. Trình bày` khi ghi — §A10). Khi trưởng khối yêu cầu hướng dẫn cho một câu: viết `**Phần 1. Hướng dẫn**` theo §A5 (Hình K7–K9: card như §A6b.1) rồi đặt lời giải đang có thành `**Phần 2. Trình bày**`, KHÔNG sửa chữ của lời giải đang có.
   - Tệp soạn làm theo luật trước 09/12 (đã có Phần 1 / Sơ đồ tư duy) vẫn ghi được như cũ — chuyển tiếp ở §C4.
+  - **⭐ 11/12 (Thùy) — MẶC ĐỊNH KHÔNG CÓ HƯỚNG DẪN cho mọi lời giải viết ở BƯỚC 3 (§C0)**: "chỉ khi người yêu cầu mới cần". Hướng dẫn (Phần 1) chỉ viết khi có người yêu cầu cho câu / đề / lô cụ thể (trưởng khối ở kho, hoặc Thùy ra lệnh) — khi đó viết đúng khuôn card bên dưới.
 - **Phần 1 dạng card**: `**Mấu chốt:**` một câu → các đoạn `**Bước 1.**` `**Bước 2.**`… → `**Chú ý:**` nếu có.
   **3–6 bước mỗi bài**, mỗi bước một ý trọn vẹn có động từ (≥ 5 chữ ngoài công thức), là bước NGHĨ chứ không chép dòng tính của Phần 2; không bịa bước "Đọc kĩ đề"; không ghi đáp số cuối trong các bước. Dòng trống là ranh giới card.
 - **Câu Hình K7 · K8 · K9 ⇒ Phần 2 theo KHUÔN BƯỚC, Phần 1 vẫn là card §A5** (Thùy 07/12) — khuôn ở §A6b. Khối Sơ đồ tư duy (Thùy 14/11, §A6) chỉ còn cho K6 và K11–K12.
@@ -192,6 +197,18 @@ Vậy $ES\cdot JH=EH\cdot JS$ (đpcm).               ← kết luận của ý, 
 
 **8. Lô CHUẨN HOÁ lại câu CŨ** (Thùy 07/12, đợt Thales K8): chỉ viết lại **Phần 2**, Phần 1 giữ nguyên trên ERP (`ghi.mjs` ghép Phần 1 cũ lấy từ DB + Phần 2 mới; biên bản lời giải cũ ở `bien-ban/`); soạn bằng **Sonnet**, không Opus — người hậu kiểm sau; chạy theo ĐƠN VỊ một bài (`HHB…` hoặc lô `DON-<dạng>`); chưa có lệnh thì KHÔNG chuẩn hoá chủ đề / khối khác. Công cụ ở thư mục `kho-rules/hinh/lo/k8-chuan-hoa-loi-giai/` (bảng "Công cụ Hình"). Đã xong 07/12: 11 chuyên đề Thales K8 (595 câu); K7, K9, các chuyên đề K8 khác chưa.
 
+## A6c. CHIA BƯỚC THEO ĐỘ DÀI — lời giải viết ở BƯỚC 3 (Thùy 11/12)
+
+> *"Các bài toán dài cần được chia nhỏ thành các bước — có header các bước đầy đủ. Cái này chỉ làm với các câu Hình và Đại nâng cao (Hình chủ yếu là ý c — ý khó; còn Đại là bài cuối trong đề thi và bài nâng cao trong đề cương) (tham khảo spec giải Hình 8)."*
+
+- **Khuôn** = khuôn Bước của §A6b mục 1 (mẫu "spec giải Hình 8": `kho-rules/hinh/lo/k8-chuan-hoa-loi-giai/HHB000941.md`): mỗi bước một dòng tiêu đề `Bước N: <đích của bước>` — đọc riêng các tiêu đề là ra trình tự cả bài — rồi các dòng chi tiết; kết bằng dòng `Vậy …` / `Do đó …`. Không bước rỗng, 3–7 bước mỗi ý, mỗi ý đánh số lại từ Bước 1.
+- **CHIA BƯỚC khi (và chỉ khi) bài DÀI, thuộc một trong hai nhóm — mọi khối:**
+  1. **Câu HÌNH**: ý khó — thường là ý c / ý cuối của bài nhiều ý, ý cần đường phụ hoặc qua ≥ 2 mốc trung gian. Ý ngắn (a, b chứng minh một cặp tam giác, tính một đại lượng) viết thẳng các dòng như luật Hình + `Vậy …`, không tiêu đề Bước.
+  2. **Câu ĐẠI NÂNG CAO**: **bài cuối của đề thi** (bài vận dụng cao, thường 0,5–1 điểm) · **bài nâng cao trong đề cương** (mục "nâng cao", "dành cho HS khá giỏi", cực trị, chia hết, tính tổng dãy, phương trình nghiệm nguyên…).
+- **Mọi câu còn lại** (trắc nghiệm, tính, tìm $x$, toán lời văn thường, thống kê) viết lời giải chi tiết thường — dòng liền, không tiêu đề Bước.
+- Bài Hình được chia Bước vẫn theo §A6b mục 3 (hình lời giải riêng của ý — K7–K9). Câu K6 / K10–K12 chia Bước thì KHÔNG viết Sơ đồ tư duy (§A6) cho câu đó.
+- **Quan hệ với §A6b ("mọi lời giải Hình K7–K9 theo khuôn Bước", 07/12):** với lời giải viết ở bước 3 (đề thi · đề cương · tài liệu ở Kho đề thi), §A6c thay §A6b về PHẠM VI (chỉ ý dài mới chia Bước); các đường khác (bài học, sách, chuẩn hoá lời giải cũ §A6b.8) giữ §A6b cho tới khi Thùy nói khác.
+
 ## A7. Tách ý và cấu trúc đề
 
 - **ĐỀ giữ cấu trúc gốc** (Thùy 13/10): Bài 2 có 4 ý a–d thì trong đề vẫn hiện một Bài 2 đủ 4 ý.
@@ -225,6 +242,7 @@ Vậy $ES\cdot JH=EH\cdot JS$ (đpcm).               ← kết luận của ý, 
 
 - **Mọi loại nguồn đi MỘT luồng (Thùy 08/12):** đưa tài liệu vào → giải theo file này → ghi DB ở trạng thái CHỜ DUYỆT + đề xuất dạng → người duyệt mới vào kho (§C6). Các dòng dưới chỉ nói cái RIÊNG của từng loại nguồn.
 - **Đề thi / đề cương**: một đầu vào → hai đầu ra: câu ghi vào bảng câu ở trạng thái chờ duyệt + đề lưu cấu trúc (`tai_lieu` đề thi) — người duyệt đi từng câu ngay trên màn đề ở Kho đề thi. Cấu trúc đề: `spec-kho-cau-hoi.md` §11; màn duyệt: §18. **Chỉ giải chi tiết (Phần 2), không viết hướng dẫn (Thùy 09/12, §A5)** — hướng dẫn trưởng khối yêu cầu sau ở kho.
+- **⭐ 11/12 — tài liệu ở Kho đề thi đi 3 BƯỚC (§C0):** lúc nhập CHỈ đưa đề bài (không giải, không đáp án, không phân dạng) · nhân sự gắn ⭐ Standard · Claude chỉ giải đề ⭐ khi có lệnh.
 - **Sách tham khảo** (Thùy 27/10): **ví dụ hướng dẫn → KHO TRÊN LỚP** (vai giảng), **bài tập → KHO VỀ NHÀ** (kho câu luyện). Một câu không vào cả hai. Khối / nhánh chưa có kho trên lớp ⇒ để riêng ví dụ, báo. *(Từ 08/12 đây là kho đích trạm ĐỀ XUẤT lúc ghi; kho đích cuối cùng do người duyệt chọn — trên lớp · bài tập · test.)*
 - **Bài học Hình từ Word bài giảng**: ra đủ bài + lý thuyết + câu + hình; lý thuyết của bài chính là phạm vi kiến thức của bài.
 - **Trùng kho**: đo trùng TRƯỚC khi giải; câu trùng trỏ về câu cũ, không đẻ bản sao. Một đề không nhập từ cả hai nguồn Word và PDF (LaTeX hai nguồn khác nhau nên máy không nhận ra trùng).
@@ -2417,6 +2435,22 @@ Biến thể còn thiếu mẫu (gặp thì soạn theo cách giải của dạn
 
 # PHẦN C — DÂY CHUYỀN
 
+## C0. QUY TRÌNH 3 BƯỚC — tài liệu đưa vào Kho đề thi (Thùy 11/12)
+
+Áp cho đề thi · đề cương · phiếu ôn · tài liệu nhập thành đề ở Kho đề thi (mọi khối, mọi môn có kho câu). Thay việc "giải ngay lúc nhập" của `/nhap-de-thi`.
+
+| Bước | Ai | Làm gì | KHÔNG làm |
+|---|---|---|---|
+| **1. Đưa đề bài vào kho** | Claude (điều phối + trạm gõ Sonnet) | Chép đề từ tệp gốc thành tệp soạn khuôn CHỈ-ĐỀ (§A10, không `dap_an` / `dang` / Phần 2) → đối chiếu ảnh (người gõ ≠ người đối chiếu, §A11) → cổng `dung-de-tu-soan.mjs --chi-de` → `ghi.mjs` ⇒ đề ở Kho đề thi + câu `da_duyet = false`, `loi_giai` / `dap_an` trống | không giải, không ghi đáp án (kể cả đáp án in kèm / vết khoanh của học sinh — bản in giữ ở PDF gốc làm nhân chứng cho bước 3), không phân dạng, không đề xuất dạng, không kiểm trùng bằng trạm |
+| **2. Gắn ⭐ Standard** | Nhân sự (trưởng khối đúng khối) trên ERP | Mở Kho đề thi, gắn ⭐ cho đề muốn dùng (`spec-kho-cau-hoi.md` §19) | — |
+| **3. Giải đề ⭐** | Claude, **chỉ khi Thùy ra lệnh** và nêu phạm vi (khối / đề) | Với câu của đề ⭐ còn chưa có lời giải: kiểm trùng (`spec-kho-cau-hoi.md` §20) → đề xuất dạng (§19.4, §A3) → giải theo Phần A/B (Sonnet) → kiểm (§C5) → cổng → cập nhật lời giải + đáp án vào câu chờ duyệt của đề (không tạo câu / đề mới) | không giải đề không ⭐; không viết Hướng dẫn (§A5, trừ khi có người yêu cầu); không chia Bước cho bài ngắn (§A6c) |
+
+- **Bước 1 chi tiết:** Word ⇒ đọc thẳng (`boc-word.mjs`; công thức Office OMML ⇒ pandoc ra Markdown + LaTeX) · PDF có lớp chữ / scan / ảnh chụp ⇒ trạm Sonnet gõ từ ảnh trang (hoặc `boc-pdf.mjs` Gemini) · tài liệu có nhiều "ĐỀ SỐ n" ⇒ mỗi đề số một đề · đề cương nhiều mục ⇒ một đề, mỗi mục một PHẦN. Tách ý theo §A7 (Đại: chỉ "Tính" và "Tìm $x$"); bài Hình nhiều ý giữ MỘT câu ở bước 1 — tách bài–ý (§B "Tách ý — mô hình bài–ý") làm ở bước 3 khi viết lời giải riêng từng ý. Câu Đúng/Sai ⇒ `loai=tu_luan` nguyên văn (DB bắt buộc đáp án từng mệnh đề; bước 3 đổi về Đúng/Sai nếu đúng khuôn THPT). Hình đề cắt từ bản gốc (`nguon=goc`). Brief trạm gõ: `kho-rules/dai/lo/dot-1112-chi-de/brief-go-de.md`.
+- **Nhãn dữ liệu bước 1:** câu `nguon = 'de_thi'`, `nguon_giai = 'ai'` (lời giải sẽ do Claude viết ở bước 3), `loi_giai` / `dap_an` null = CHƯA GIẢI; `de.json` mang `chi_de: true`. Đề ⭐ còn câu chưa có lời giải = việc tồn của bước 3 (suy ra, không cột trạng thái).
+- **Người duyệt (§C6 trạm 9) vẫn là cửa cuối:** câu chỉ có đề vẫn chờ duyệt; người duyệt nên duyệt sau bước 3 (câu không lời giải vào kho thì kho chuẩn có câu thiếu lời giải). DB hiện CHƯA chặn duyệt câu thiếu lời giải — §C10 #24.
+- **Đề đã nhập trước 11/12** (đã giải lúc nhập) giữ nguyên.
+
+
 ## C1. Vai
 
 | Vai | Ai | Làm gì |
@@ -2435,6 +2469,7 @@ Luồng một phiên tự giải – tự kiểm – tự ghi (`auto-giai-schedu
 ## C2. Một batch đi qua 8 trạm của dây chuyền, rồi tới NGƯỜI DUYỆT
 
 **Luồng chính (Thùy 08/12):** đưa tài liệu vào (trạm 1–2) → giải theo file này và ghi DB ở trạng thái CHỜ DUYỆT (trạm 3–8) → máy ĐỀ XUẤT dạng, người duyệt xong câu mới vào kho chính thức (trạm 9).
+**Từ 11/12 (§C0), tài liệu ở Kho đề thi:** trạm 1–2 + ghi chỉ-đề là BƯỚC 1; trạm 3–8 chỉ chạy ở BƯỚC 3, cho đề ⭐, khi có lệnh — kết quả cập nhật vào câu đã ghi, không ghi câu mới.
 
 | # | Trạm | Ai | Ra |
 |---|---|---|---|
@@ -2464,7 +2499,9 @@ Xong mỗi trạm của mỗi đề ⇒ chạy lại sổ tình trạng (§C8). 
 - Tệp soạn có mã khác mã hiện hành = soạn theo luật cũ, không được lọt. Trạm kiểm đối chiếu mã bằng tay cho tới khi cổng kiểm được (§C10 mục 4).
 - Brief giao trạm **không chép lại luật** — chỉ gồm: phần cắt từ file này + danh sách đề + đường dẫn. Không còn brief viết tay theo batch.
 - **Chuyển tiếp lượt sửa luật 08/12 (luồng nhập chính):** lượt này đổi mã `luat:` của MỌI khối (sửa Phần A + Phần C) nhưng **không đổi luật giải / trình bày / kiểm** — chỉ đổi chỗ câu đi sau khi ghi (chờ duyệt, người duyệt) và thêm trường tuỳ chọn `dang2=` (§A10). Vì vậy: tệp soạn + biên bản đã làm theo mã NGAY TRƯỚC lượt này **vẫn hợp lệ, không soạn lại**, ghi theo luồng mới (chờ duyệt + đề xuất); thiếu `dang2` không phải lỗi. Brief giao MỚI từ 08/12 phải cắt lại (`cat-luat.mjs`) để mang mã mới. Ngoại lệ chuyển tiếp này chỉ cho lượt 08/12. *Lượt 08/12 gồm HAI lần đổi mã trong cùng ngày: lần sửa luật, và lần cập nhật tình trạng code sau khi dây chuyền đã ghi đề xuất chủ đề cho câu Đúng/Sai + đọc `dang2` (§A10, §C6, §C10 #23 — không đổi luật giải); mã trước lượt và mã giữa hai lần đều hợp lệ như nhau.*
-- **Chuyển tiếp lượt sửa luật 09/12 (đề thi · đề cương chỉ giải chi tiết, §A5):** lượt này đổi mã `luat:` mọi khối (sửa Phần A). Tệp soạn + biên bản đã làm theo mã NGAY TRƯỚC lượt này (có Phần 1 / Sơ đồ tư duy) **vẫn hợp lệ, không soạn lại, không cắt Phần 1** — ghi như cũ (cổng chỉ nhắc). Lời giải chi tiết của chúng không đổi luật, nên cũng không phải kiểm lại. Tệp soạn MỚI (brief cắt từ 09/12) không viết Phần 1; trạm kiểm thấy Phần 1 trong tệp mã mới ⇒ `nen_sua` (xoá Phần 1), không phải `sai`.
+- **Chuyển tiếp lượt sửa luật 09/12 (đề thi · đề cương chỉ giải chi tiết, §A5):** *(Xem thêm dòng 11/12 bên dưới.)* lượt này đổi mã `luat:` mọi khối (sửa Phần A). Tệp soạn + biên bản đã làm theo mã NGAY TRƯỚC lượt này (có Phần 1 / Sơ đồ tư duy) **vẫn hợp lệ, không soạn lại, không cắt Phần 1** — ghi như cũ (cổng chỉ nhắc). Lời giải chi tiết của chúng không đổi luật, nên cũng không phải kiểm lại. Tệp soạn MỚI (brief cắt từ 09/12) không viết Phần 1; trạm kiểm thấy Phần 1 trong tệp mã mới ⇒ `nen_sua` (xoá Phần 1), không phải `sai`.
+
+- **Chuyển tiếp lượt sửa luật 11/12 (quy trình 3 bước §C0, chia Bước theo độ dài §A6c):** lượt này đổi mã `luat:` mọi khối. Tệp soạn + biên bản làm theo mã trước lượt này **vẫn hợp lệ, không soạn lại** (kể cả câu ngắn đã chia Bước). Tệp chỉ-đề của bước 1 ghi `luat: chi-de-11-12` (cổng `--chi-de` không đọc mã).
 
 ## C5. Opus kiểm phần nào
 
@@ -2567,6 +2604,7 @@ Hậu kiểm đo tỉ lệ lọt riêng cho từng đường (`scripts/kho/do-lo
 | 21 | **Cổng kiểm KHUÔN BƯỚC Hình K7–K9** (§A6b, Thùy 07/12) | **Làm 07/12 (một phần):** module `scripts/kho/kiem-khuon-buoc.mjs` gắn vào `dung-de-tu-soan.mjs` (đề thi / đề cương Hình K7–K9) và `nhap_lo.mjs` (lô 8T / K8), cả hai chặn Sơ đồ tư duy; `k8-chuan-hoa-loi-giai/ghi.mjs` có cổng riêng. `nhap_hh_tu_draft.mjs` kiểm khuôn Bước · cả ba cổng chặn cứng thiếu hình giải riêng (lối thoát `KHONG_CAN`). **Còn:** chưa kiểm tên điểm không đè đường (`kiemSvg`) lúc nhập hình · chưa kiểm dòng ngắn / căn cứ |
 | 22 | Chuẩn hoá lời giải Hình **cũ** sang khuôn Bước: K8 các chuyên đề ngoài Thales, K7, K9 (đo 07/12: 604 / 10.149 câu `hinh_hoc_cau_hoi` có `Bước 1:`, hầu hết là Thales K8) | Chỉ làm theo lệnh từng khối / chuyên đề của Thùy (§A6b.8) |
 | 23 | **Dây chuyền theo luồng nhập 08/12** (§C6: ghi chờ duyệt + đề xuất dạng, người duyệt mới vào kho) | **Làm một phần 08/12 (lệnh Thùy "làm việc 1 và 2"); phần còn lại chờ lệnh** (`spec-kho-cau-hoi.md` §18.4 đợt D3–D4). Đã ĐÚNG luật: câu thường Đại / HGT — `ghi.mjs`, `_kho_insert.mjs`, `nhap_kho.mjs`, `kho/sach/ghi-lo.mjs` ghi `da_duyet = false` + ĐỀ XUẤT `*_bdm_de_xuat`; màn duyệt + hàm ghi cho câu Đại / HGT có từ 08/12. **✅ (a) XONG 08/12** — câu Đúng/Sai: `_kho_insert.mjs` ghi ĐỀ XUẤT chủ đề vào bảng chung `bdm_ds_de_xuat` (mig `202612081722`; cột `kho`, tối đa hai chủ đề, chỉ đọc với app), không ghi `*_bdm_kho_ds` nguồn `ai` nữa ⇒ không còn tự duyệt lúc ghi; `chu_de_chot: true` (người đã chốt) mới ghi thẳng nguồn `nguoi`; `fn_de_thi_duyet_kho` trả đề xuất chủ đề cho màn đề. Áp cho mọi script dùng `_kho_insert.mjs` (`ghi.mjs` · `nhap_kho.mjs` · `kho/sach/ghi-lo.mjs`). **✅ (c) XONG 08/12** — cổng `dung-de-tu-soan.mjs` đọc `dang2=` (câu thường `NDB…`, Đúng/Sai `NCD…`; kiểm loại mã · khác `dang` · `chac=vua`), `ghi.mjs` + `_kho_insert.mjs` ghi `dang_bai_id_2` / `ly_do_2` và `chu_de_id_2` / `ly_do_2`; script gọi thẳng `_kho_insert.mjs` truyền `dang_bai_2` / `chu_de_2` trong câu. Máy kiểm cả hai: `scripts/_test_kho_insert_bdm.mjs`. **Còn LỆCH:** (b) trigger `_bdm_tu_duyet_sau_gan` còn sống (đường clone và mọi lệnh gán nguồn `ai` còn dựa vào) — thu hẹp / gỡ theo quyết định về clone · (d) câu Hình: cổng chưa đọc `dang=HH…` (mục 11), màn đề chưa có bảng duyệt cho Hình–Học · (e) script còn chế độ tự duyệt: `kho/sach/gan-bdm-nhom.mjs` · `kho/sach/tu-duyet.mjs` (8T) · `nhap_hh_tu_draft.mjs --duyet-ai` · `nhap_lo.mjs` (8T Hình, mặc định `da_duyet = true`) — phải có công tắc ghi chờ duyệt · (f) `/nhap-kho` chưa dựng tài liệu ở Kho đề thi ⇒ câu của sách / tài liệu duyệt ở màn Duyệt lời giải AI, màn đó chưa có ô chọn kho đích và chưa hiện đề xuất chủ đề của câu Đúng/Sai (`bdm_ds_de_xuat`) — người duyệt tự chọn chủ đề |
+| 24 | **Bước 3 của §C0 — công cụ ghi lời giải vào câu chỉ-đề** (Thùy 11/12) | **Bước 1 ĐÃ có 11/12:** `dung-de-tu-soan.mjs --chi-de` (không Phần 2 / đáp án / dạng; từ chối Đúng/Sai) + `ghi.mjs` ghi `loi_giai` / `dap_an` null. **Còn:** `cap-nhat-loi-giai.mjs` chỉ đổi `loi_giai` câu Đại / HGT — bước 3 cần ghi cả `dap_an`, câu Hình (kèm tách bài–ý + hình giải từng ý), đổi `tu_luan` ↔ Đúng/Sai, đề xuất dạng trong cùng lượt · cổng `kiem-khuon-buoc.mjs` còn bắt MỌI câu Hình K7–K9 `tu_luan` có `Bước N:` — phải nới theo §A6c (ý ngắn không Bước) · DB chưa chặn người duyệt bấm Duyệt câu chưa có lời giải · `ghi.mjs` (cả luồng cũ) chưa tách bài–ý cho câu Hình của đề thi. Làm khi Thùy ra lệnh bước 3 lần đầu |
 
 Cho tới khi các mục trên xong: batch chạy bằng script hiện có, áp luật Phần A/B; câu ghi `da_duyet = false` + đề xuất dạng, **điều phối KHÔNG chạy bước gán / tự duyệt nào** (§C6) — người duyệt đưa câu vào kho. Làn tự vào kho (trigger 05/11) đã đóng về LUẬT từ 08/12; trigger còn trong DB tới khi làm mục 23.
 

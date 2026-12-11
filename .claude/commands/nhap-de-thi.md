@@ -13,6 +13,12 @@ mọi luật phân dạng / giải / trình bày / kiểm / điều kiện vào 
 **Câu Hình K7 · K8 · K9: Phần 2 theo KHUÔN BƯỚC (spec §A6b, 07/12)** — `Bước N: <đích>` + `Vậy …`, mỗi ý một `**Hình giải:**` riêng.
 Nhiều đề cùng loại (bộ đề toanmath…) ⇒ chạy theo batch, sổ `kho-rules/dai/lo/toanmath/TINH-TRANG.md` (spec §C8).
 
+**⭐⭐ QUY TRÌNH 3 BƯỚC (Thùy 11/12, spec `spec-giai-bai.md` §C0) — THAY Bước 2 bên dưới khi nhập tài liệu mới:**
+1. **Chỉ đưa ĐỀ BÀI vào kho — KHÔNG giải, không đáp án, không phân dạng.** Bóc (Bước 1 dưới) → trạm Sonnet gõ tệp soạn khuôn chỉ-đề theo `kho-rules/dai/lo/dot-1112-chi-de/brief-go-de.md` → đối chiếu ảnh → `dung-de-tu-soan.mjs <MA>.soan.md --lam-viec "<work>" --khoi <k> --chi-de` → `ghi.mjs` (Bước 3 dưới). Thư mục làm việc cần `de.boc.json` (`file`, `sha256` của tệp gốc / của đề con).
+2. **Nhân sự gắn ⭐ Standard** cho đề muốn dùng (Kho đề thi).
+3. **Claude chỉ giải đề ⭐, khi Thùy ra lệnh**: kiểm trùng → đề xuất dạng → giải chi tiết (không Hướng dẫn trừ khi có người yêu cầu; chia `Bước N:` chỉ cho câu Hình ý khó + Đại nâng cao — spec §A6c) → kiểm → cập nhật lời giải vào câu đã ghi (công cụ còn nợ: spec §C10 #24).
+Bước 2 "Phân dạng + giải + kiểm" bên dưới chỉ còn là việc của bước 3.
+
 **LUỒNG (Thùy 08/12, spec §C6):** đưa đề vào → giải → ghi DB ở trạng thái **CHỜ DUYỆT** + **ĐỀ XUẤT dạng** → người duyệt (trưởng khối đúng khối) bấm Duyệt trên màn đề thì câu mới vào kho.
 Lệnh này DỪNG ở bước ghi chờ duyệt: **không gán dạng, không duyệt câu, không chạy** `bdm-b3-duyet-cao.mjs` / `bdm-de-xuat-duyet.mjs` / `duyet-de-ai.mjs` (chỉ khi Thùy ra lệnh riêng).
 

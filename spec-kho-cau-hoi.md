@@ -453,6 +453,8 @@ Một đề (Word / PDF) ⇒ **(1)** từng câu ghi vào bảng câu ở trạn
 
 ### 11.2 Quy trình (`.claude/commands/nhap-de-thi.md`, `spec-de-thi` §10.3, §10.8)
 
+> **⭐ 11/12 (Thùy) — QUY TRÌNH 3 BƯỚC (`spec-giai-bai.md` §C0):** (1) Claude chỉ đưa ĐỀ BÀI vào kho — bảng dưới chạy bước 0 → 1 → 1b → ghi bằng tệp soạn chỉ-đề (`dung-de-tu-soan.mjs --chi-de`), BỎ bước 2 · (2) nhân sự gắn ⭐ Standard (§19) · (3) Claude chỉ giải đề ⭐ khi có lệnh (bước 2 của bảng + cập nhật lời giải vào câu đã ghi). Câu chỉ-đề: `loi_giai` / `dap_an` null.
+
 | Bước | Lệnh | Ra |
 |---|---|---|
 | 0. Thả đề | `E:\BK ACADEMY\Tài liệu Claude nhập kho\DE_THI\L<khối>\` → chép `goc.docx` / `goc.pdf` vào `<KHO_LAM_VIEC>/de-thi/<TÊN_NGẮN>/` | có Word ⇒ Word là nguồn chữ, PDF đối chiếu |
@@ -957,6 +959,7 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 
 - **⭐ Standard là dấu của ĐỀ** (đề thi và đề cương ở Kho đề thi) — khác ⭐ Standard của CÂU (§18.3, bảng `kho_cau_tag`). Gắn ⭐ cho đề KHÔNG gắn ⭐ cho câu trong đề, và ngược lại.
 - **Nghĩa:** đề được ưu tiên dùng. Hệ quả duy nhất về vận hành: **Claude chỉ chạy đề xuất dạng (§18.2, `spec-giai-bai.md` §A3 + §C6) cho câu của đề ⭐.** Đề không ⭐ giữ nguyên trong kho, vẫn mở, vẫn duyệt tay được như thường — chỉ là máy không tốn công đề xuất cho nó.
+- **⭐ 11/12 (Thùy, `spec-giai-bai.md` §C0):** ⭐ còn quyết định **đề nào được Claude GIẢI** — tài liệu mới chỉ vào kho dạng đề bài (bước 1); nhân sự gắn ⭐ (bước 2); Claude chỉ giải câu của đề ⭐, khi Thùy ra lệnh (bước 3).
 - **Ai gắn / gỡ:** trưởng khối đúng (môn × khối) của đề trở lên (cùng cổng với duyệt câu vào kho). Người khác thấy dấu, không bấm được.
 - **Gắn / gỡ không đụng gì khác:** không đổi trạng thái đề, không duyệt câu, không gán dạng. Gỡ ⭐ không xoá đề xuất Claude đã ghi.
 - **Gắn ⭐ không tự chạy máy.** Lượt đề xuất dạng chỉ chạy khi Thùy ra lệnh và nêu phạm vi (khối nào) — §19.4.

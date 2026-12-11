@@ -33,9 +33,14 @@ const lay = (k, md) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] 
 const tep = args.find((a, i) => !a.startsWith('--') && !['--lam-viec', '--khoi'].includes(args[i - 1]))
 const LV = lay('--lam-viec'), KHOI = lay('--khoi', '6'), CHI_KIEM = args.includes('--chi-kiem')
 const BO_THIEU_HINH = args.includes('--bo-cau-thieu-hinh'), boThieuHinh = [] // xem chỗ kiểm hình bên dưới (01/12)
+// ⭐ 11/12 (Thùy — spec-giai-bai §C0 BƯỚC 1): `--chi-de` = tệp soạn CHỈ CÓ ĐỀ BÀI (Claude đưa đề vào Kho đề thi, KHÔNG giải, KHÔNG đáp án, KHÔNG phân dạng).
+//   Mỗi câu: dòng `### <nhãn> | kho=… | loai=…` (không dap_an / dang) + `**Đề:**` (+ phương án, `**Hình:**`, `**Ghi chú:**`) — KHÔNG có `**Phần 2. Trình bày**`.
+//   Cổng bỏ các kiểm của lời giải / đáp án / khuôn Bước; câu Đúng/Sai bị từ chối (DB bắt buộc đáp án từng mệnh đề) ⇒ để nguyên văn thành loai=tu_luan.
+//   Lời giải + đáp án vào sau, ở BƯỚC 3, chỉ cho đề ⭐ Standard.
+const CHI_DE = args.includes('--chi-de')
 // ⭐ 07/12 (Thùy; spec-giai-bai §A6b): câu Hình (kho=hinh_hoc) K7 · K8 · K9 ⇒ KHUÔN BƯỚC (Phần 1 card + Phần 2 `Bước N:` + `Vậy …`, mỗi ý một **Hình giải:**),
 //   KHÔNG viết "**Sơ đồ tư duy**". `--cho-phep-so-do` chỉ để kiểm lại tệp soạn CŨ đã ghi trước 07/12.
-const KHUON_BUOC = ['7', '8', '9'].includes(String(KHOI)) && !args.includes('--cho-phep-so-do')
+const KHUON_BUOC = ['7', '8', '9'].includes(String(KHOI)) && !args.includes('--cho-phep-so-do') && !args.includes('--chi-de')
 if (!tep || !LV) { console.error('Dùng: node scripts/kho/de-thi/dung-de-tu-soan.mjs <x.soan.md> --lam-viec <thư mục> [--khoi 6] [--chi-kiem]'); process.exit(2) }
 
 // mục "## GHI CHÚ CHO NGƯỜI DUYỆT" ở cuối tệp (câu bỏ, điều chưa chắc chung) KHÔNG thuộc đề — cắt ra trước khi tách phần
@@ -176,8 +181,12 @@ for (const kp of khoiPhan) {
     //   lời giải = Phần 2, chia khúc theo sơ đồ xuôi, mỗi khúc mở bằng dòng `[[so-do:<k>]]`. Xem docSoDo() dưới.
     // ⭐ 09/12 (Thùy, spec-giai-bai §A5): đề thi / đề cương CHỈ Phần 2 ⇒ thiếu Phần 1 là ĐÚNG khuôn; còn Phần 1 / Sơ đồ (tệp soạn cũ) ⇒ nhận + nhắc.
     const iSd = than.indexOf('**Sơ đồ tư duy**'), iP1 = than.indexOf('**Phần 1. Hướng dẫn**'), i2 = than.indexOf(P2_TIEU_DE)
-    const i1 = iSd >= 0 ? iSd : iP1 >= 0 ? iP1 : i2
-    if (i2 < 0 || i2 < i1) { loi.push(`${nhan}: thiếu "${P2_TIEU_DE}" (hoặc nó đứng trước Phần 1 / Sơ đồ)`); continue }
+    if (CHI_DE && (iSd >= 0 || iP1 >= 0 || i2 >= 0)) { loi.push(`${nhan}: --chi-de (bước 1) KHÔNG có lời giải — bỏ Phần 1 / Phần 2 / Sơ đồ`); continue }
+    if (CHI_DE && kv.loai === 'dung_sai') { loi.push(`${nhan}: --chi-de không nhận câu Đúng/Sai (DB bắt buộc đáp án từng mệnh đề) — chép nguyên văn thành loai=tu_luan`); continue }
+    if (CHI_DE && kv.dap_an && kv.dap_an !== '—') { loi.push(`${nhan}: --chi-de (bước 1) không ghi đáp án — bỏ trường dap_an`); continue }
+    if (CHI_DE && kv.dang && kv.dang !== '—') { loi.push(`${nhan}: --chi-de (bước 1) không phân dạng — bỏ trường dang`); continue }
+    const i1 = CHI_DE ? than.length : iSd >= 0 ? iSd : iP1 >= 0 ? iP1 : i2
+    if (!CHI_DE && (i2 < 0 || i2 < i1)) { loi.push(`${nhan}: thiếu "${P2_TIEU_DE}" (hoặc nó đứng trước Phần 1 / Sơ đồ)`); continue }
     if (iSd >= 0 && iP1 >= 0) loi.push(`${nhan}: đã có Sơ đồ tư duy thì bỏ Phần 1 (sơ đồ ngược chính là Phần 1)`)
     if (iSd >= 0 || iP1 >= 0) coHuongDan.push(mc[1].trim())
     // phần trước lời giải: đề · phương án · hình · ghi chú
@@ -205,8 +214,8 @@ for (const kp of khoiPhan) {
     }
     const nd = gon(noiDung.join('\n'))
     // có sơ đồ ⇒ lời giải chỉ còn Phần 2 (sơ đồ lưu riêng) · không Phần 1 (luật 09/12) ⇒ lời giải = phần trình bày, BỎ tiêu đề Phần 2
-    const loiGiai = gon(iSd >= 0 ? than.slice(i2) : iP1 >= 0 ? than.slice(i1) : than.slice(i2 + P2_TIEU_DE.length))
-    const p1 = gon(than.slice(i1, i2))
+    const loiGiai = CHI_DE ? null : gon(iSd >= 0 ? than.slice(i2) : iP1 >= 0 ? than.slice(i1) : than.slice(i2 + P2_TIEU_DE.length))
+    const p1 = CHI_DE ? '' : gon(than.slice(i1, i2))
     if (!nd) loi.push(`${nhan}: thiếu "**Đề:**"`)
     if (!KHO_DUOC.includes(kv.kho)) loi.push(`${nhan}: kho phải là ${KHO_DUOC.join(' / ')}`)
     if (!['trac_nghiem', 'dung_sai', 'tra_loi_ngan', 'tu_luan'].includes(kv.loai)) loi.push(`${nhan}: loai sai «${kv.loai}»`)
@@ -231,18 +240,18 @@ for (const kp of khoiPhan) {
       lc = ['A', 'B', 'C', 'D'].map((k) => luaChon[k])
       if (lc.some((x) => !x)) loi.push(`${nhan}: trắc nghiệm phải đủ 4 dòng A. B. C. D.`)
       lc.forEach((x, i) => kiemCongThuc(nhan, 'phương án ' + 'ABCD'[i], x))
-      dapAn = kv.dap_an
-      if (!/^[ABCD]$/.test(dapAn ?? '')) loi.push(`${nhan}: dap_an TN phải là A/B/C/D`)
-      const cuoi = loiGiai.split('\n').filter((x) => x.trim()).pop()
-      if (cuoi !== `Chọn ${dapAn}.`) loi.push(`${nhan}: dòng cuối lời giải phải là "Chọn ${dapAn}." — gặp «${cuoi.slice(0, 40)}»`)
+      dapAn = CHI_DE ? null : kv.dap_an
+      if (!CHI_DE && !/^[ABCD]$/.test(dapAn ?? '')) loi.push(`${nhan}: dap_an TN phải là A/B/C/D`)
+      const cuoi = (loiGiai ?? '').split('\n').filter((x) => x.trim()).pop() ?? ''
+      if (!CHI_DE && cuoi !== `Chọn ${dapAn}.`) loi.push(`${nhan}: dòng cuối lời giải phải là "Chọn ${dapAn}." — gặp «${cuoi.slice(0, 40)}»`)
     } else if (kv.loai === 'dung_sai') {
       dapAn = kv.dap_an
       if (menh.length !== 4) loi.push(`${nhan}: Đúng/Sai phải đủ 4 ý a) b) c) d) — có ${menh.length}`)
       if (!/^[DS]{4}$/.test(dapAn ?? '')) loi.push(`${nhan}: dap_an Đúng/Sai phải là 4 chữ D/S (vd DSSD) — gặp «${dapAn}»`)
       menh.forEach((x, i) => kiemCongThuc(nhan, 'ý ' + 'abcd'[i], x))
     } else if (kv.loai === 'tra_loi_ngan') {
-      dapAn = kv.dap_an
-      // phiếu trả lời 4 ô: chữ số, dấu "-" chỉ ở ô 1, dấu "," ở ô 2 hoặc 3
+      dapAn = CHI_DE ? null : kv.dap_an
+      if (!CHI_DE) // phiếu trả lời 4 ô: chữ số, dấu "-" chỉ ở ô 1, dấu "," ở ô 2 hoặc 3
       if (!/^-?\d+(,\d+)?$/.test(dapAn ?? '') || dapAn.length > 4) loi.push(`${nhan}: đáp số «${dapAn}» không tô được trên 4 ô ⇒ để loai=tu_luan`)
     }
     // ⭐ 01/12 (Thùy: "câu có hình tạm gác lại, đẩy các câu khác vào kho trước"): `--bo-cau-thieu-hinh` ⇒ câu thiếu tệp hình ở <LV>/img bị BỎ khỏi de.json
@@ -256,7 +265,7 @@ for (const kp of khoiPhan) {
     let lyDo2 = null
     { const i = canhBao.findIndex((x) => /^dang2\s*:/i.test(x)); if (i >= 0) { const t = canhBao[i].replace(/^dang2\s*:\s*/i, '').trim(); if (dangBai2 || chuDe2) { lyDo2 = t; canhBao.splice(i, 1) } else nhac.push(`${nhan}: có ghi chú «dang2: …» mà dòng câu không có trường dang2= — ghi chú giữ nguyên, không thành đề xuất`) } }
     if ((dangBai2 || chuDe2) && !lyDo2) lyDo2 = `ứng viên thứ hai ở tệp soạn ${basename(tep)}`
-    cau.push({ phan: thuTu, so: ++so, nhan: chuanNhan(mc[1].trim()), kho: kv.kho, loai_cau: kv.loai, noi_dung: nd, lua_chon: lc, dap_an: kv.loai === 'dung_sai' ? null : dapAn, dap_an_nguon: 'claude_giai',
+    cau.push({ phan: thuTu, so: ++so, nhan: chuanNhan(mc[1].trim()), kho: kv.kho, loai_cau: kv.loai, noi_dung: nd, lua_chon: lc, dap_an: kv.loai === 'dung_sai' ? null : dapAn, dap_an_nguon: CHI_DE ? null : 'claude_giai',
       menh_de: kv.loai === 'dung_sai' ? menh.map((t, i) => ({ noi_dung: t, dap_an: dapAn?.[i], dang: null, loi_giai: null })) : null, loi_giai: loiGiai, ...(soDo ? { so_do: soDo } : {}), anh, anh_nguon: anhNguon, anh_giai: anhGiai, dang: String(KHOI) === '9' && kv.kho === 'hinh_hoc' ? DANG_HINH_K9 : null,
       ...(dangBai ? { dang_bai: dangBai, dang_bai_chac: dangChac, dang_bai_ly_do: `phân dạng ở tệp soạn ${basename(tep)}`, ...(dangBai2 ? { dang_bai_2: dangBai2, dang_bai_ly_do_2: lyDo2 } : {}) } : {}),
       ...(chuDe ? { chu_de: chuDe, chu_de_chac: chuDeChac, chu_de_ly_do: `phân chủ đề ở tệp soạn ${basename(tep)}`, ...(chuDe2 ? { chu_de_2: chuDe2, chu_de_ly_do_2: lyDo2 } : {}) } : {}), canh_bao: canhBao })
@@ -277,7 +286,7 @@ const boc = JSON.parse(readFileSync(fBoc, 'utf8'))
 const de = { file: boc.file, sha256: boc.sha256, ten: mTen[1].trim(), khoi: String(KHOI), mon: 'Toán', nguon: 'le', nam: meta.nam ? Number(meta.nam) : null,
   // dòng `kieu: de_cuong` ở đầu tệp ⇒ ĐỀ CƯƠNG ôn tập (tab "Đề cương" của Kho đề thi, tách khỏi đề thi; không có thời gian làm bài) — CEO 10–11/10
   ...(meta.kieu === 'de_cuong' ? { kieu: 'de_cuong' } : {}),
-  thoi_gian_phut: meta.kieu === 'de_cuong' ? null : Number(meta.thoi_gian_phut ?? 90), thang_diem: 10, bo_sach: meta.bo_sach ?? null, soan: basename(tep), phan, cau }
+  thoi_gian_phut: meta.kieu === 'de_cuong' ? null : Number(meta.thoi_gian_phut ?? 90), thang_diem: 10, bo_sach: meta.bo_sach ?? null, soan: basename(tep), ...(CHI_DE ? { chi_de: true } : {}), phan, cau }
 if (BO_THIEU_HINH) { // luôn ghi lại (kể cả rỗng) để lượt chạy sau không đọc nhầm sổ cũ
   writeFileSync(join(LV, 'bo-thieu-hinh.json'), JSON.stringify(boThieuHinh, null, 1))
   if (boThieuHinh.length) { de.thieu_cau_do_hinh = boThieuHinh.length; console.log(`  ⚠ BỎ ${boThieuHinh.length} câu thiếu hình (xem bo-thieu-hinh.json) — de.json này CHỈ dùng cho ghi.mjs --chi-cau`) }
