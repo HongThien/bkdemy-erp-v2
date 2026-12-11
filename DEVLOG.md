@@ -83957,3 +83957,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sửa:** mig `202612111519_btyeu_giay_luyen_khong_can_nhap` ĐÃ ÁP (`--only`) — dạng × cụm đã IN trên phiếu luyện giấy (`bai_test.in_giay_at`) cũng tính là đã luyện; ca 📱 app giữ nguyên. Thử thật trong transaction ROLLBACK trên 2 ca giấy đang mở: ra test 6 và 5 câu (trước: không học).
 - **App TA `CaBoTroTA` + ERP `TheoDoiCaBoTroTab`:** bỏ nút "Nhập kết quả" ở phiếu luyện (chỉ bài TEST), sửa chữ hướng dẫn. Hôm qua (10/12) đã bỏ ô Đ/C/S in trên phiếu luyện sau giờ (`f0a76f8f`).
 - **Chưa làm:** 4 ca giấy đã hoàn tất "không học" (04–08/12) không tự sinh test lại.
+
+## 2026-12-11 — Sổ tay bài tập: câu khối nào chỉ vào sổ tay khối đó (Thùy "Bài của kho lớp 9 thì chỉ có thể đẩy vào sổ tay lớp 9")
+- **Gốc:** hộp 📓 (`SoTayDay.tsx`) gọi `fn_so_tay_ds` chỉ lọc theo MÔN của câu ⇒ câu lớp 9 thấy cả sổ tay lớp 8, lớp 12; `fn_so_tay_them` cũng không kiểm khối.
+- **Sửa:** mig `202612111531_so_tay_chi_dung_khoi_cua_cau` ĐÃ ÁP (`--only`) — `fn_so_tay_ds` lấy khối theo câu (`hinh_bai.khoi` cho HLB · `_kho_khoi_cua_cau` = khối của dạng) và chỉ trả sổ tay đúng khối, trả thêm `khoi`; khối null ⇒ như cũ (không đoán). `fn_so_tay_them` chặn câu / bài lệch khối (trả vào `loi`). Hộp: tiêu đề hiện "Toán · Khối 9", sổ tay mới khoá đúng khối câu, chưa có sổ khối đó thì báo tạo mới.
+- **Đo trước:** 126/126 dòng trong 3 sổ tay hiện có đúng khối; mẫu 400 câu Đại / Hình / HGT đều suy được khối. Thử thật (ROLLBACK): câu K9 → chỉ "Sổ tay lớp 9", K12 → "Sổ tay toán 12", K6 → rỗng, HLB K9 → lớp 9; đẩy câu K12 vào sổ lớp 9 ⇒ lỗi "câu thuộc khối 12, sổ tay là khối 9".
+- `check:kien-truc` còn 2 ✗ KHÔNG do việc này ('Toán' gõ cứng +8, hàm `_` +1 — việc dở của phiên khác trong checkout).

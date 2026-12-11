@@ -9,11 +9,12 @@ import { supabase } from './supabase'
 export type SoTayMuc = { id: string; tieu_de: string | null; so_bai: number }
 export type SoTayDong = { id: string; ten: string; khoi: string; updated_at: string; so_bai: number; da_co: boolean; muc: SoTayMuc[] }
 
-/** Sổ tay của một môn (mới sửa trước). `maCau` có ⇒ môn lấy theo câu đó và mỗi sổ kèm `da_co` (câu đã nằm trong sổ chưa). */
-export async function listSoTay(o: { mon?: string | null; khoi?: string | null; maCau?: string | null }): Promise<{ mon: string; so_tay: SoTayDong[] }> {
+/** Sổ tay của một môn (mới sửa trước). `maCau` có ⇒ môn + KHỐI lấy theo câu đó (chỉ sổ tay đúng khối câu — Thùy 11/12) và mỗi sổ kèm `da_co`.
+ *  `khoi` trả về = khối của câu (null = chưa xác định, khi đó DB trả mọi sổ của môn). */
+export async function listSoTay(o: { mon?: string | null; khoi?: string | null; maCau?: string | null }): Promise<{ mon: string; khoi: string | null; so_tay: SoTayDong[] }> {
   const { data, error } = await supabase.rpc('fn_so_tay_ds', { p_mon: o.mon ?? null, p_khoi: o.khoi ?? null, p_ma: o.maCau ?? null })
   if (error) throw error
-  return data as { mon: string; so_tay: SoTayDong[] }
+  return data as { mon: string; khoi: string | null; so_tay: SoTayDong[] }
 }
 export async function taoSoTay(ten: string, mon: string, khoi: string): Promise<string> {
   const { data, error } = await supabase.rpc('fn_so_tay_tao', { p_ten: ten, p_mon: mon, p_khoi: khoi })

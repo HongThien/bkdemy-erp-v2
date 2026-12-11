@@ -2,6 +2,7 @@
 // Cùng khuôn với nút 🚩 (BaoSaiCau): <NutSoTay maCau="…" /> hoặc moSoTay(maCau, { tuDe, onXong }); MỘT <SoTayHost /> gắn ở TopBar vẽ hộp.
 // Hộp mở mới gọi DB (một lượt: môn của câu + sổ tay của môn đó + câu đã nằm trong sổ nào) — không tải trước cho từng thẻ câu.
 // Bài nhiều ý: đẩy một ý là cả bài đi theo (DB lo). Nhớ sổ tay + mục chọn lần cuối theo MÔN trên máy này.
+// Câu khối nào chỉ thấy sổ tay khối đó, sổ tay mới khoá đúng khối câu (Thùy 11/12, mig 202612111531 — DB cũng chặn lệch khối).
 import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { listSoTay, taoSoTay, dayVaoSoTay, type SoTayDong } from '../lib/sotayBaiTap'
@@ -43,16 +44,18 @@ export default function SoTayHost() {
   const [tenMuc, setTenMuc] = useState('')
   const [tenSo, setTenSo] = useState('')
   const [khoi, setKhoi] = useState<string>(DEFAULT_KHOI)
+  const [khoiCau, setKhoiCau] = useState<string | null>(null)   // khối của câu (DB suy) — có thì khoá khối sổ tay mới
   const [ban, setBan] = useState(false)
   const [loi, setLoi] = useState<string | null>(null)
   const [xong, setXong] = useState<string | null>(null)
 
   useEffect(() => {
     mo = (yeu) => {
-      setY(yeu); setDs(null); setLoi(null); setXong(null); setBan(false); setTenMuc(''); setTenSo(''); setMon('')
+      setY(yeu); setDs(null); setLoi(null); setXong(null); setBan(false); setTenMuc(''); setTenSo(''); setMon(''); setKhoiCau(null)
       setKhoi(yeu.opts.khoi && (KHOI_OPTIONS as readonly string[]).includes(yeu.opts.khoi) ? yeu.opts.khoi : DEFAULT_KHOI)
       listSoTay({ maCau: yeu.maCau }).then((r) => {
-        setMon(r.mon); setDs(r.so_tay)
+        setMon(r.mon); setDs(r.so_tay); setKhoiCau(r.khoi)
+        if (r.khoi) setKhoi(r.khoi)
         const cu = NHO.cuoi[r.mon]
         const s = r.so_tay.find((x) => x.id === cu?.soTay && !x.da_co) ?? r.so_tay.find((x) => !x.da_co) ?? null
         setChon(s ? s.id : r.so_tay.length ? null : MUC_MOI)
@@ -72,7 +75,7 @@ export default function SoTayHost() {
     if (!y || !duoc) return
     setBan(true); setLoi(null)
     try {
-      const id = taoMoi ? await taoSoTay(tenSo.trim(), mon, khoi) : so!.id
+      const id = taoMoi ? await taoSoTay(tenSo.trim(), mon, khoiCau ?? khoi) : so!.id
       const ten = taoMoi ? tenSo.trim() : so!.ten
       const r = await dayVaoSoTay(id, [y.maCau], { phanId: !taoMoi && muc && muc !== MUC_MOI ? muc : null, mucMoi: muc === MUC_MOI ? tenMuc.trim() : null, tuDe: y.opts.tuDe ?? null })
       if (r.loi.length) throw new Error(r.loi.map((l) => l.loi).join('; '))
@@ -91,7 +94,7 @@ export default function SoTayHost() {
         <div className="mb-2 flex items-center gap-2">
           <span className="text-[15px] font-semibold text-slate-900">📓 Đẩy vào Sổ tay bài tập</span>
           <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] text-slate-600">{y.maCau}</span>
-          {mon && <span className="rounded bg-violet-50 px-1.5 py-0.5 text-[11px] font-medium text-violet-700">{mon}</span>}
+          {mon && <span className="rounded bg-violet-50 px-1.5 py-0.5 text-[11px] font-medium text-violet-700">{mon}{khoiCau ? ` · Khối ${khoiCau}` : ''}</span>}
           <button onClick={dong} className="ml-auto text-slate-400 hover:text-slate-600">✕</button>
         </div>
         {xong ? <div className="py-6 text-center text-[14px] font-medium text-emerald-600">✓ {xong}</div>
@@ -99,6 +102,7 @@ export default function SoTayHost() {
           : (
             <>
               <div className="min-h-0 flex-1 space-y-1 overflow-auto">
+                {ds.length === 0 && khoiCau && <div className="px-1 py-2 text-[12.5px] text-slate-500">Chưa có sổ tay {mon} khối {khoiCau} — tạo sổ tay mới bên dưới.</div>}
                 {ds.map((s) => (
                   <button key={s.id} disabled={s.da_co} onClick={() => { setChon(s.id); setMuc(null) }}
                     className={`flex w-full items-center gap-2 rounded-lg border px-3 py-2 text-left text-[13px] ${chon === s.id ? 'border-amber-400 bg-amber-50' : 'border-slate-200 hover:border-amber-300'} ${s.da_co ? 'opacity-60' : ''}`}>
@@ -118,7 +122,9 @@ export default function SoTayHost() {
                   <input autoFocus value={tenSo} onChange={(e) => setTenSo(e.target.value)} maxLength={200} placeholder="Tên sổ tay (ví dụ: Sổ tay Hình 8 — bài hay giữa kì)"
                     className="w-full rounded-md border border-slate-300 px-2.5 py-1.5 text-[13px] outline-none focus:border-amber-400" />
                   <div className="mt-2 flex flex-wrap items-center gap-1.5"><span className="text-[12px] text-slate-500">Khối</span>
-                    {KHOI_OPTIONS.map((k) => <button key={k} onClick={() => setKhoi(k)} className={nut(khoi === k)}>{k}</button>)}
+                    {khoiCau
+                      ? <span className="rounded-lg bg-amber-500 px-2.5 py-1 text-[12.5px] font-medium text-white" title="Câu thuộc khối này — sổ tay mới cùng khối">{khoiCau}</span>
+                      : KHOI_OPTIONS.map((k) => <button key={k} onClick={() => setKhoi(k)} className={nut(khoi === k)}>{k}</button>)}
                   </div>
                 </div>
               )}
