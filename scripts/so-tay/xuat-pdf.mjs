@@ -59,6 +59,14 @@ h3{break-after:avoid;font-family:${SANS};font-size:12.5pt;font-weight:800;color:
 /* Hình chèn góc trên phải lời giải (Thùy 05/12): không cắt hình qua trang; câu dính với lời giải; hình lý thuyết không sticky khi in */
 h3.sang-trang{break-before:page}.hang.gon{margin:2mm 0}.giai{--w:42%}.buoc-dau{break-after:avoid}.hinh-phai{break-inside:avoid}.giu{break-inside:avoid}.hang .phai{position:static}.hang{break-inside:avoid}
 p,li{overflow:visible}
+/* Mục lục (xem.mjs, mucLuc: true): riêng một trang ngay sau bìa — trang 2; số trang do xuatPdf điền (xem dưới). */
+.muc-luc{break-after:page;border:0;background:none;padding:0;margin:0}
+.muc-luc>b{font-family:${SANS};font-size:20pt;font-weight:900;letter-spacing:-.01em;color:#142744;margin:0 0 7mm;padding-bottom:3mm;border-bottom:.6mm solid #142744}
+.ml-cot{column-gap:9mm}.ml-phan{margin:0 0 6mm}
+.ml-phan>a{display:flex;align-items:flex-end;gap:3mm;font-family:${SANS};font-size:9.5pt;font-weight:800;line-height:1.3;color:#142744;border-bottom:.4mm solid #142744;padding-bottom:1mm;margin:0 0 1.5mm}
+.ml-phan li{font-size:10pt;line-height:1.3;margin:0;padding:.9mm 0;border-bottom:.2mm dotted #b9c7d6}
+.ml-phan a u{flex:none;margin-left:auto;padding-left:2mm;font-family:${SANS};font-weight:800;font-size:9.5pt;color:#142744;text-decoration:none}
+.moc-trang{position:absolute;font:1px/1 Arial,sans-serif;color:#fff}
 `
 const GOC = '<style>#header,#footer{padding:0!important;margin:0!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>'
 // ĐẦU TRANG ĐẦY ĐỦ (Thùy 05/12): dải màu BK trên cùng + logo + tên sổ tay, gạch mảnh ngăn với nội dung.
@@ -93,6 +101,7 @@ try {
         + `<div class="mh-kicker"><span class="mh-pill">Phần ${i + 1}</span><span class="mh-tag">${nhan}</span></div>`
         + `<h2 class="mh-title"></h2></div><div class="mh-badge"><small>Phần</small><strong>${i + 1}</strong></div>`
       mh.querySelector('.mh-title').textContent = tenPhan[i] ?? h.textContent
+      if (h.id) mh.id = h.id // mục lục trỏ tới Phần bằng id của h1
       h.replaceWith(mh)
     })
     return ds.length
@@ -110,12 +119,38 @@ try {
   if (gay.length) console.log(`⚠ ${gay.length} công thức bị gãy dòng:\n  ` + gay.join('\n  '))
   const fontCongThuc = await trang.evaluate(() => [...document.fonts].filter((f) => f.family.includes('KaTeX') && f.status === 'loaded').length)
   if (!fontCongThuc) throw new Error('Font công thức KaTeX chưa tải được (mất mạng?) — không xuất, tránh PDF sai phông.')
-  await trang.pdf({
-    path: DICH, format: 'A4', printBackground: true,
-    // Lề lấy từ @page :left / :right trong CSS_IN (lề gáy đổi bên theo trang chẵn / lẻ).
-    preferCSSPageSize: true,
-    displayHeaderFooter: true, headerTemplate, footerTemplate,
+  // Lề lấy từ @page :left / :right trong CSS_IN (lề gáy đổi bên theo trang chẵn / lẻ).
+  const thamSoIn = { format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true, headerTemplate, footerTemplate }
+  // MỤC LỤC có số trang (Thùy 11/12): xuất thử một lượt trong bộ nhớ với dấu mốc ẩn ở mỗi tiêu đề, đọc PDF xem mốc rơi vào trang nào,
+  // rồi điền số vào mục lục và xuất thật. Lượt thử điền sẵn "00" để mục lục dài đúng như bản thật ⇒ số trang không xê dịch.
+  const coMucLuc = await trang.evaluate(() => {
+    const o = [...document.querySelectorAll('.muc-luc [data-trang]')]
+    for (const u of o) {
+      u.textContent = '00'
+      const dich = document.getElementById(u.dataset.trang); if (!dich) continue
+      const moc = document.createElement('span'); moc.className = 'moc-trang'; moc.textContent = `QZ${u.dataset.trang}ZQ`
+      ;(dich.querySelector('.mh-main') ?? dich).prepend(moc)
+    }
+    return o.length
   })
+  if (coMucLuc) {
+    const { getDocument } = await import('pdfjs-dist/legacy/build/pdf.mjs')
+    const pdf = await getDocument({ data: new Uint8Array(await trang.pdf(thamSoIn)), verbosity: 0 }).promise
+    const trangCua = {}
+    for (let i = 1; i <= pdf.numPages; i++) {
+      const chu = (await (await pdf.getPage(i)).getTextContent()).items.map((x) => x.str).join('')
+      for (const m of chu.matchAll(/QZ(m\d+)ZQ/g)) trangCua[m[1]] ??= i
+    }
+    const thieu = await trang.evaluate((trangCua) => {
+      document.querySelectorAll('.moc-trang').forEach((m) => m.remove())
+      const thieu = []
+      for (const u of document.querySelectorAll('.muc-luc [data-trang]')) { const so = trangCua[u.dataset.trang]; if (so) u.textContent = so; else { u.textContent = ''; thieu.push(u.dataset.trang) } }
+      return thieu
+    }, trangCua)
+    if (thieu.length) throw new Error(`Mục lục: ${thieu.length} mục không dò được số trang (${thieu.slice(0, 5).join(', ')}…) — không xuất.`)
+    console.log(`Mục lục: đã điền số trang cho ${coMucLuc} mục (${pdf.numPages} trang).`)
+  }
+  await trang.pdf({ path: DICH, ...thamSoIn })
   console.log('Đã xuất', DICH, '· font công thức đã tải:', fontCongThuc)
 } finally { await trinhDuyet.close() }
 }
