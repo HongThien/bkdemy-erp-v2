@@ -210,7 +210,7 @@ export function BangDuyetKho({ deId, c, dk, them, tag, dau, coHinh, onDangKhac, 
 // Người duyệt chọn TRƯỚC "Hình học" hay "Hình luyện" (không chọn sẵn thay người):
 //   · Hình học  → chọn BÀI HỌC (đang xếp · Claude đề xuất · "Bài học khác…") + kho 🏫 Lớp · 📚 Bài tập · 🎯 Test
 //   · Hình luyện → chọn MÔ HÌNH (dùng lại ô ChonMoHinh của kho Hình–Luyện) + kho 📚 Bài tập · 🎯 Test (Hình–Luyện chưa có Kho trên lớp)
-// Hai đường độc lập — một câu có thể vừa ở bài học, vừa có bản luyện trong mô hình. Trạng thái do DB trả (fn_de_thi_duyet_hinh).
+// MỘT câu MỘT đường (Thùy 11/12, mig 202612111601): duyệt đường này thì DB gỡ đường kia trong cùng lượt ghi. Trạng thái do DB trả (fn_de_thi_duyet_hinh).
 const MH_NHO = new Map<string, Promise<MoHinhLuyen[]>>()   // mô hình luyện theo khối: hỏi MỘT lần cho cả màn, lúc có người bấm "Hình luyện"
 function moHinhCuaKhoi(khoi: string) {
   let p = MH_NHO.get(khoi)
@@ -373,7 +373,7 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
             <DauTagCau d={dau} />
             <span className="ml-auto flex items-center gap-1">
               {oHoc && oHoc !== 'lop' && nutSt}{nutLamLai}
-              {dk.duoc_duyet && <button type="button" onClick={() => setMo(true)} title="Đổi bài học / mô hình / kho, duyệt thêm đường còn lại (Hình học · Hình luyện), hoặc chuyển câu không phải Hình sang kho Đại số / Hình giải tích"
+              {dk.duoc_duyet && <button type="button" onClick={() => setMo(true)} title="Đổi bài học / mô hình / kho, đổi đường Hình học ⇄ Hình luyện (đường cũ được gỡ), hoặc chuyển câu không phải Hình sang kho Đại số / Hình giải tích"
                 className="whitespace-nowrap rounded-md border border-emerald-300 bg-white px-2 py-0.5 text-[12px] font-medium text-emerald-700 hover:bg-emerald-100">✎ Duyệt lại</button>}
             </span>
           </div>
@@ -456,6 +456,7 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
           {(oHoc || oLuyen) && <button type="button" onClick={() => setMo(false)} className={`${dk.duoc_duyet && !khac ? '' : 'ml-auto '}text-[12px] text-slate-400 hover:text-slate-700`}>Thôi</button>}
         </div>
         {khac && <HopKhongPhaiHinh deId={deId} c={c} onThoi={() => setKhac(false)} onDoiKho={onDoiKho} onTb={onTb} />}
+        {loai && (loai === 'luyen' ? oHoc : oLuyen) && <div className="text-[11.5px] text-amber-700">⚠ Câu đang ở {loai === 'luyen' ? 'Hình học' : 'Hình luyện'} — bấm ✓ Duyệt thì câu được gỡ khỏi {loai === 'luyen' ? 'Hình học' : 'Hình luyện'} (mỗi câu chỉ ở một đường).</div>}
         {loai === 'luyen' && dk.luyen?.bo_qua && <div className="text-[11.5px] text-rose-600">Bài luyện {dk.luyen.ma_bai} của câu này đang “bỏ qua” — khôi phục ở kho Hình–Luyện rồi mới duyệt được.</div>}
         {!dk.duoc_duyet && <div className="text-[11.5px] text-slate-500">Bạn xem được trạng thái; duyệt vào kho là việc của trưởng khối đúng khối.</div>}
       </div>
