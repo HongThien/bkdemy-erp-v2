@@ -84122,3 +84122,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Công cụ chung `scripts/so-tay/xem.mjs` (thêm, bản cũ không đổi):** trong khung câu, dòng đề mở bằng `(*) ` = ý được giải ⇒ nhãn ý ("c)") in đậm đỏ; CSS chỉ chèn khi nguồn có dùng. 
 - **Kiểm:** `node kho-rules/hinh/lo/k8-so-tay-hinh/xem.mjs` → 14 ví dụ, 7 mục, 0 công thức lỗi · `kiem-html.mjs` ở 900 / 760 px: 0 dòng tràn, 10 link mục lục, 0 hình sai cỡ · soát mắt cả 8 ảnh chụp trang + ảnh ghép hình sau khi chỉnh 5 hình (023 · 018 · 950 · 038 · 925 cho thoáng / tam giác lệch hẳn) · dựng lại Sổ tay cơ bản Toán 9 bằng công cụ đã sửa: HTML giống hệt từng byte.
 - **Ra:** `reports/so-tay-hinh-k8.html` (+ bản cạnh nguồn `so-tay-hinh-8.html`). **Chưa xuất PDF, chưa ghi ERP** — chờ Thùy duyệt HTML. Lời giải a, b không có trong sổ tay theo đúng lệnh.
+
+### 11/12 tối — Sổ tay Hình 8: xuất PDF (15 trang) — CHƯA ghi ERP
+- **Lệnh Thùy:** "file pdf đi" (sau khi xem bản HTML).
+- `kho-rules/hinh/lo/k8-so-tay-hinh/xuat-pdf.mjs` (cấu hình cho `scripts/so-tay/xuat-pdf.mjs`, công cụ chung không sửa) → `reports/So-tay-Hinh-8.pdf`: 15 trang A4 — trang 1 bìa, trang 2 mục lục (10 mục, số trang tự điền), 3 băng Phần.
+- Soát mắt cả 15 trang: không công thức lỗi, hình nằm bên phải lời giải, không lời giải nào bị cắt ngang trang. Trang 3 và trang 9 còn khoảng trống cuối trang (lời giải + hình giữ liền một khối nên nhảy sang trang sau; Phần mới mở trang mới) — để nguyên.
+- Nội dung không đổi so với bản HTML đã commit `a76bc9df`.
