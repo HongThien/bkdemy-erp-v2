@@ -22,7 +22,7 @@ import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
 import { ColSel, AnhXem, AnhMmCtl, CheDoHinhBtn, MAU_PRESET } from './TaiLieuBuilder'
 import { AnhMmEditCtx } from './anhMmCtx'
 import { KHOI_OPTIONS, DEFAULT_KHOI, uploadKhoFile, searchCau, chuyenKhoCau, type CauTimThay, type MenhDe } from '../../lib/kho/api'
-import { MathText, ChuMon, NguLieuBlock, inp, TenCT } from '../kho/ui'
+import { MathText, ChuMon, NguLieuBlock, inp, TenCT, LoiGiaiDuyet } from '../kho/ui'
 import { MathTextarea } from '../../components/math/MathTextarea'
 import { CauEditor, type ReviewItem } from '../kho/DangHub'
 import DangPickerOne from '../../components/DangPickerOne'
@@ -1038,7 +1038,7 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
                     : <span className="text-[12px] text-slate-400">chưa có lời giải</span>}
                   {c.loai_cau === 'tu_luan' && <span className="text-[11.5px] text-slate-400" title="Câu tự luận giữ nguyên để in; học sinh không làm câu này trên app">tự luận — chỉ in</span>}
                 </div>
-                {coLG && hienLG && <div className="lg-dong mt-2 rounded-lg border-l-[3px] border-indigo-300 bg-slate-50 px-3 py-2 text-[13.5px] leading-relaxed text-slate-700"><ChuMon mon={mon} hinh={nd?.anh_dap_an} hinhClassName="mt-2 max-h-72 rounded border border-slate-200">{nd?.loi_giai}</ChuMon></div>}
+                {coLG && hienLG && <div className="mt-2 rounded-lg border-l-[3px] border-indigo-300 bg-slate-50 px-3 py-2 text-[13.5px] leading-relaxed text-slate-700"><LoiGiaiDuyet mon={mon} raw={nd?.loi_giai} hinh={nd?.anh_dap_an} /></div>}
               </div>
             )
           })() : (nd?.loi_giai || nd?.anh_dap_an) && (

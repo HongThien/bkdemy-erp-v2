@@ -321,6 +321,15 @@ export function LoiGiaiXem({ raw, className, mac_dinh = 'loi_giai', caHai = true
     </div>
   )
 }
+// Lời giải ở MÀN DUYỆT ĐỀ (Kho đề thi — Thùy 11/12: "Lời giải bài hình mặc định ko hiện phần hướng dẫn, và hình hiện trên cùng thay vì dưới cùng"):
+// mặc định tab Lời giải (Hướng dẫn bấm mới xem, không nhớ lựa chọn) · hình lời giải ở TRÊN: khuôn Bước ⇒ góc trên phải (chữ chảy quanh),
+// lời giải kiểu cũ ⇒ ảnh đặt trước lời giải. Môn chữ thường (registry MON_CHU_THUONG) ⇒ chữ thường, ảnh trên.
+export function LoiGiaiDuyet({ mon, raw, hinh }: { mon: string | null | undefined; raw: string | null | undefined; hinh?: string | null }) {
+  const anhTren = (url: string) => <img src={url} alt="" className="mb-2 max-h-72 rounded border border-slate-200 bg-white object-contain" />
+  if (mon && MON_CHU_THUONG.includes(mon)) return <>{hinh && anhTren(hinh)}<TextAnh>{raw ?? ''}</TextAnh></>
+  const buoc = coKhuonBuoc(raw)
+  return <>{hinh && !buoc && anhTren(hinh)}<LoiGiaiXem raw={raw ?? ''} mac_dinh="loi_giai" nho={false} hinh={buoc ? hinh : null} /></>
+}
 // Thùy 09/10 (nhắc lại luật 07/10): Phần 2 KHÔNG hiện kiểu "mỗi dòng cách 1 dòng trống". Dòng trống trong dữ liệu (luật viết
 // README §3) chỉ là ranh giới đoạn ⇒ hiện liền dòng; riêng dòng mở ý b) c) d)… thì chừa khoảng cách trước (lg-cach-y). Dữ liệu không đổi.
 const Y_HTML_RE = /^[a-h]\)/

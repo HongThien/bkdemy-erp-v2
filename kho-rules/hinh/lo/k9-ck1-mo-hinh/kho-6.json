@@ -1,0 +1,104 @@
+[
+ {
+  "ma_cau": "HHC014080",
+  "kho": "hgt",
+  "chac": "cao",
+  "ly_do": "bài thực tế đo đạc, tỉ số lượng giác"
+ },
+ {
+  "ma_cau": "HHC014082",
+  "kho": "hgt",
+  "chac": "cao",
+  "ly_do": "bài thực tế đo đạc, tỉ số lượng giác"
+ },
+ {
+  "ma_cau": "HHC014084",
+  "kho": "hgt",
+  "chac": "cao",
+  "ly_do": "bài thực tế đo đạc, tỉ số lượng giác"
+ },
+ {
+  "ma_cau": "HHC014087",
+  "kho": "hgt",
+  "chac": "cao",
+  "ly_do": "bài thực tế đo đạc, tỉ số lượng giác"
+ },
+ {
+  "ma_cau": "HHC014091",
+  "kho": "hgt",
+  "chac": "cao",
+  "ly_do": "bài thực tế đo đạc, tỉ số lượng giác"
+ },
+ {
+  "ma_cau": "HHC014098",
+  "kho": "hgt",
+  "chac": "cao",
+  "ly_do": "bài thực tế đo đạc, tỉ số lượng giác"
+ },
+ {
+  "ma_cau": "HHC014100",
+  "kho": "hgt",
+  "chac": "cao",
+  "ly_do": "bài thực tế đo đạc, tỉ số lượng giác"
+ },
+ {
+  "ma_cau": "HHC014103",
+  "kho": "hgt",
+  "chac": "cao",
+  "ly_do": "bài thực tế đo đạc, tỉ số lượng giác"
+ },
+ {
+  "ma_cau": "HHC014396",
+  "kho": "hgt",
+  "chac": "cao",
+  "ly_do": "bài thực tế đo đạc, tỉ số lượng giác"
+ },
+ {
+  "ma_cau": "HHC014398",
+  "kho": "hgt",
+  "chac": "cao",
+  "ly_do": "bài thực tế đo đạc, tỉ số lượng giác"
+ },
+ {
+  "ma_cau": "HHC021924",
+  "kho": "hgt",
+  "chac": "vua",
+  "ly_do": "thực tế, tiếp tuyến + Pythagore"
+ },
+ {
+  "ma_cau": "HHC014086",
+  "kho": "dai",
+  "chac": "cao",
+  "ly_do": "cực trị diện tích, lời giải đại số"
+ },
+ {
+  "ma_cau": "HHC014092",
+  "kho": "dai",
+  "chac": "cao",
+  "ly_do": "cực trị diện tích, lời giải đại số"
+ },
+ {
+  "ma_cau": "HHC014860",
+  "kho": "dai",
+  "chac": "cao",
+  "ly_do": "cực trị diện tích, lời giải đại số"
+ },
+ {
+  "ma_cau": "HHC014861",
+  "kho": "dai",
+  "chac": "cao",
+  "ly_do": "cực trị diện tích, lời giải đại số"
+ },
+ {
+  "ma_cau": "HHC021922",
+  "kho": "dai",
+  "chac": "vua",
+  "ly_do": "cực trị, đánh giá bình phương"
+ },
+ {
+  "ma_cau": "HHC021295",
+  "kho": "dai",
+  "chac": "vua",
+  "ly_do": "đường đi ngắn nhất, đối xứng + Pythagore"
+ }
+]
