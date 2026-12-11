@@ -82,6 +82,9 @@ let html = '', soVd = 0
 let hinhCho = null
 // Ảnh có sẵn: rongCho = bề rộng tối đa (px) của ảnh nhỏ (không phóng quá 1,5 lần) · anhRongCho = ảnh dẹt chờ chèn vào khung câu kế tiếp.
 let rongCho = null, anhRongCho = null, coAnh = false, coPa = false
+// Bài nhiều ý mà sổ tay CHỈ GIẢI MỘT Ý (sổ tay Hình 8, Thùy 11/12): trong đề, dòng của ý được giải mở bằng "(*) " ⇒ nhãn ý ("c)") in đậm màu đỏ.
+let coYGiai = false
+const dongDe = (l) => { if (!l.startsWith('(*) ')) return `<p>${esc(l)}</p>`; coYGiai = true; return `<p class="y-giai">${esc(l.slice(4)).replace(/^([a-z0-9]{1,2}\))/, '<b>$1</b>')}</p>` }
 // Phần 4 (công thức hình tròn) gọn 2 trang (Thùy 06/12): hình nhỏ lại, trang 1 = 4.1–4.3, trang 2 = 4.4 Vành khăn + 4.5 Viên phân.
 let phanGon = false
 // Mục lục (chỉ khi cấu hình bật mucLuc): mỗi tiêu đề Phần / mục nhận một id để mục lục trỏ tới. Không bật ⇒ HTML y như cũ.
@@ -269,7 +272,7 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
     const dai = Math.max(0, ...pa.map((l) => doDaiDong(l)))
     if (pa.length) coPa = true
     const luoiPa = pa.length ? `<div class="pa c${dai <= 18 ? 4 : dai <= 38 ? 2 : 1}">${pa.map((l) => `<p><b>${l[0]}.</b> ${esc(l.slice(3))}</p>`).join('')}</div>` : ''
-    html += `<div class="cau"><div class="khoi vd"><span class="tag">Câu ${soVd}</span>${deChu.map((l) => `<p>${esc(l)}</p>`).join('')}${anhRongCho ?? ''}${luoiPa}</div>`
+    html += `<div class="cau"><div class="khoi vd"><span class="tag">Câu ${soVd}</span>${deChu.map(dongDe).join('')}${anhRongCho ?? ''}${luoiPa}</div>`
     anhRongCho = null
     // Thùy 06/12: bỏ chữ "Bài giải:" cho đỡ tốn dòng — lời giải đi ngay dưới khung câu.
     raGiai(`<div class="loi-giai">${dungLoiGiai(giai)}</div>`)
@@ -328,7 +331,7 @@ p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1em}
 .katex .text,.katex .text .mord{font-family:KaTeX_Main,"Times New Roman",serif !important}.katex .vn{font-family:"Times New Roman",serif !important;font-style:normal;white-space:nowrap}
 /* Dấu "khác" (≠): KaTeX vẽ bằng nét gạch chéo riêng của phông KaTeX_Main đè lên dấu bằng; nét gạch nằm trong .mord nên bị đổi sang Times ⇒ hiện ô vuông đè dấu bằng (Thùy 11/12, câu 10 mục 1.13). Giữ phông KaTeX cho nét gạch. */
 .katex .rlap .mrel{font-family:KaTeX_Main,serif}
-${coAnh || coPa ? CSS_THEM : ''}${ch.mucLuc ? CSS_MUC_LUC : ''}</style></head><body>
+${coAnh || coPa ? CSS_THEM : ''}${ch.mucLuc ? CSS_MUC_LUC : ''}${coYGiai ? '.y-giai b{color:#d1495b}\n' : ''}</style></head><body>
 <div class="bia"><b>${ch.biaTieuDe}</b><span>${ch.biaPhu}</span></div>
 ${ch.mucLuc ? raMucLuc(dsMucLuc, esc) : ''}${html}
 </body></html>`
