@@ -83986,3 +83986,4 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ### 11/12 — Bản in chuyên đề: tiêu đề NHÓM có khung, DẠNG to hơn
 - **Thùy:** "Phần header của nhóm vẫn nên có khung. Còn dạng bài ko cần khung nhưng cho to lên."
 - **Sửa (`PrintView.tsx` CSS):** `.pv-cd-nhom` nền xanh nhạt + viền + bo góc, chữ 14,5px · `.pv-cd-dang` bỏ vạch trái + nghiêng, chữ 15px đậm. Kiểm 6 CKI: 9 trang, 88/88 câu (như trước).
+- **Dựng lại 5 link PDF** (máy dựng lại đang tắt, 74 tài liệu khác chờ — bật worker, dựng đúng 5 chuyên đề nâng cao rồi tắt, không chạy hàng chờ khác): 6 → 7 trang / 67 · 6 CKI → 9 / 88 · 7 → 8 / 78 · 8 → 7 / 49 · 8 CKI → 10 / 89 câu, không còn "Bài tập tự luyện". Hai job K8 mang `loai = giao_trinh` (ai đó bấm ↻) — không ảnh hưởng: PrintView đọc loại từ `tai_lieu`.
