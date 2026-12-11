@@ -41,6 +41,9 @@ const CHI_DE = args.includes('--chi-de')
 // ⭐ 07/12 (Thùy; spec-giai-bai §A6b): câu Hình (kho=hinh_hoc) K7 · K8 · K9 ⇒ KHUÔN BƯỚC (Phần 1 card + Phần 2 `Bước N:` + `Vậy …`, mỗi ý một **Hình giải:**),
 //   KHÔNG viết "**Sơ đồ tư duy**". `--cho-phep-so-do` chỉ để kiểm lại tệp soạn CŨ đã ghi trước 07/12.
 const KHUON_BUOC = ['7', '8', '9'].includes(String(KHOI)) && !args.includes('--cho-phep-so-do') && !args.includes('--chi-de')
+// ⭐ 11/12 (Thùy; spec-giai-bai §A6c + §C0 BƯỚC 3): `--buoc-3` = tệp GIẢI của bước 3 ⇒ chỉ ý dài / ý khó mới chia Bước (ý ngắn không có dòng "Bước N:" là đúng khuôn);
+//   câu Hình của đề giữ MỘT câu đủ các ý (màn duyệt đề, spec-kho-cau-hoi §18.6) ⇒ MỘT hình giải cho cả câu (cột anh_dap_an chỉ giữ một ảnh).
+const BUOC_3 = args.includes('--buoc-3')
 if (!tep || !LV) { console.error('Dùng: node scripts/kho/de-thi/dung-de-tu-soan.mjs <x.soan.md> --lam-viec <thư mục> [--khoi 6] [--chi-kiem]'); process.exit(2) }
 
 // mục "## GHI CHÚ CHO NGƯỜI DUYỆT" ở cuối tệp (câu bỏ, điều chưa chắc chung) KHÔNG thuộc đề — cắt ra trước khi tách phần
@@ -223,7 +226,7 @@ for (const kp of khoiPhan) {
     if (KHUON_BUOC && kv.kho === 'hinh_hoc') {
       if (iSd >= 0) loi.push(`${nhan}: Hình K${KHOI} không viết Sơ đồ tư duy — dùng khuôn Bước (spec-giai-bai §A6b); kiểm lại tệp cũ: thêm --cho-phep-so-do`)
       else {
-        const k = kiemKhuonBuoc(than.slice(i2), { loai: kv.loai })
+        const k = kiemKhuonBuoc(than.slice(i2), { loai: kv.loai, theoDoDai: BUOC_3 })
         for (const l of k.loi) loi.push(`${nhan} Phần 2 (khuôn Bước §A6b): ${l}`)
         for (const l of k.nhac) nhac.push(`${nhan}: ${l}`)
         if (kv.loai === 'tu_luan' && !anhGiai.length && !khongCanHinhGiai) loi.push(`${nhan}: thiếu "**Hình giải:**" riêng cho ý này (§A6b.3) — câu thuần tính không có gì để dựng ⇒ "**Hình giải:** KHONG_CAN"`)
@@ -241,9 +244,11 @@ for (const kp of khoiPhan) {
       if (lc.some((x) => !x)) loi.push(`${nhan}: trắc nghiệm phải đủ 4 dòng A. B. C. D.`)
       lc.forEach((x, i) => kiemCongThuc(nhan, 'phương án ' + 'ABCD'[i], x))
       dapAn = CHI_DE ? null : kv.dap_an
-      if (!CHI_DE && !/^[ABCD]$/.test(dapAn ?? '')) loi.push(`${nhan}: dap_an TN phải là A/B/C/D`)
+      const tnTrong = BUOC_3 && (dapAn == null || dapAn === '—') && canhBao.some((x) => /^CHƯA CHẮC/.test(x)) // bước 3: đề không có phương án đúng / không chắc ⇒ để TRỐNG đáp án (không chọn gần nhất)
+      if (tnTrong) dapAn = null
+      if (!CHI_DE && !tnTrong && !/^[ABCD]$/.test(dapAn ?? '')) loi.push(`${nhan}: dap_an TN phải là A/B/C/D`)
       const cuoi = (loiGiai ?? '').split('\n').filter((x) => x.trim()).pop() ?? ''
-      if (!CHI_DE && cuoi !== `Chọn ${dapAn}.`) loi.push(`${nhan}: dòng cuối lời giải phải là "Chọn ${dapAn}." — gặp «${cuoi.slice(0, 40)}»`)
+      if (!CHI_DE && !tnTrong && cuoi !== `Chọn ${dapAn}.`) loi.push(`${nhan}: dòng cuối lời giải phải là "Chọn ${dapAn}." — gặp «${cuoi.slice(0, 40)}»`)
     } else if (kv.loai === 'dung_sai') {
       dapAn = kv.dap_an
       if (menh.length !== 4) loi.push(`${nhan}: Đúng/Sai phải đủ 4 ý a) b) c) d) — có ${menh.length}`)

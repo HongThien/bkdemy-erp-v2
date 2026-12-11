@@ -1,0 +1,45 @@
+# Giải mù — LMN6-HK1 khúc k2 (trạm kiểm Opus, chưa mở tệp giải; kiểm bằng tam-k2-kiem/mu.mjs)
+Bài 1a: -196
+Bài 1b: 6
+Bài 1c: -32
+Bài 1d: -4000
+Bài 1e: 700
+Bài 1f: -3800
+Bài 1g: -16536
+Bài 1h: 230
+Bài 1i: -3600
+Bài 1j: 35
+Bài 1k: -30
+Bài 1m: -102
+Bài 1n: -8500
+Bài 1o: 25
+Bài 2a: -41
+Bài 2b: 1859
+Bài 3a: x=-7
+Bài 3b: x=-15
+Bài 3c: x=161
+Bài 3d: x∈{0;3}
+Bài 3e: x∈{-3;3}
+Bài 3f: x=-4
+Bài 3g: x=5
+Bài 3h: x∈{-2;4}
+Bài 3i: x∈{-3;1;2}
+Bài 3j: x=1 (theo mũ 3; nếu mũ 2 thì không có số nguyên x)
+Bài 4a: x∈{-5;5}
+Bài 4b: x=-2
+Bài 4c: x=0
+Bài 4d: x=-2
+Bài 4e: x=2023 (theo mũ 3; nếu mũ 2 thì vô nghiệm)
+Bài 4f: x∈{-1;1}
+Bài 4g: x=-3
+Bài 4h: x∈{-4;6}
+Bài 4i: x∈{2;9}
+Bài 4k: x∈{-3;8}
+Bài 4l: x∈{-5;11}
+Bài 4m: x=-8
+Bài 4n: x∈{1;5}
+Bài 4o: x∈{-4;5}
+Bài 4p: x∈{6;8}
+Bài 4q: x∈{1;2}
+Bài 4r: x∈{1;2;3}
+Bài 4s: x∈{-3;-2}

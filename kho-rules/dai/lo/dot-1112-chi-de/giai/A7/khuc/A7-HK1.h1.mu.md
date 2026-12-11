@@ -1,0 +1,6 @@
+# Giải mù — A7-HK1 khúc h1 (Câu 42–45), trạm kiểm Opus, viết TRƯỚC khi mở tệp giải
+
+Câu 42: dap_an=— · a) △ABD=△AED (c.g.c: AB=AE gt, ∠BAD=∠EAD phân giác, AD chung) — đúng · b) BD=ED (hai cạnh tương ứng ý a) — đúng · c) gọi I=AD∩BE, △ABI=△AEI (c.g.c) ⇒ ∠AIB=∠AIE, kề bù ⇒ 90° ⇒ AD⊥BE — đúng (không dùng chiều đảo trung trực)
+Câu 43: dap_an=— · a) △ABK=△AEK (c.c.c: AB=AE, BK=EK, AK chung) — đúng · b) ∠BAK=∠EAK (tương ứng) + tia AK nằm giữa AB, AE (K thuộc đoạn BE) ⇒ phân giác — đúng · c) ∠AKB=∠AKE (tương ứng), kề bù ⇒ 90° — đúng
+Câu 44: dap_an=— · hiểu A nằm giữa O, C và B nằm giữa O, D (theo hình) ⇒ OC=OD · a) △OAD=△OBC (c.g.c: OA=OB, góc O chung, OD=OC) ⇒ AD=BC — đúng · b) ∠EAC=∠EBD (bù của ∠OAD=∠OBC), AC=BD, ∠ECA=∠EDB (∠OCB=∠ODA) ⇒ △EAC=△EBD (g.c.g) — đúng · c) EA=EB ⇒ △OAE=△OBE (c.c.c) ⇒ ∠AOE=∠BOE ⇒ OE phân giác; gọi H=OE∩CD, △OCH=△ODH (c.g.c) ⇒ ∠OHC=∠OHD=90° ⇒ OE⊥CD — đúng
+Câu 45: dap_an=— · a) △ABD=△EBD (ch - gn: BD chung, ∠ABD=∠EBD) — đúng · b) BA=BE; I=BD∩AE, △ABI=△EBI (c.g.c) ⇒ ∠BIA=90° ⇒ BD⊥AE — đúng · c) △ADF=△EDC (g.c.g: ∠DAF=∠DEC=90°, DA=DE ý a, ∠ADF=∠EDC đối đỉnh) ⇒ DF=DC — đúng · d) AF=EC (ý c) ⇒ BF=BC; △BAE, △BFC cân tại B chung góc B ⇒ ∠BAE=∠BFC (=(180°−∠B):2), đồng vị ⇒ AE∥FC — đúng

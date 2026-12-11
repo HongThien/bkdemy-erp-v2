@@ -1,0 +1,6 @@
+# Giải mù — A7-HK1 khúc h2 (Câu 46–49), trạm kiểm Opus, viết TRƯỚC khi mở tệp giải
+
+Câu 46: dap_an=— · a) nối MK; △MBK=△KIM (g.c.g: ∠BMK=∠IKM so le trong AB∥IK, MK chung, ∠BKM=∠IMK so le trong MI∥BC) ⇒ MB=IK; AM=MB ⇒ AM=IK — đúng · b) ∠MAI=∠KIC (đồng vị AB∥IK), AM=IK, ∠AMI=∠ABC=∠IKC (đồng vị hai lần) ⇒ △AMI=△IKC (g.c.g) — đúng · c) AI=IC (hai cạnh tương ứng ý b) — đúng; không dùng đường trung bình
+Câu 47: dap_an=— · a) △AME=△CBE (c.g.c: EA=EC, ∠AEM=∠CEB đối đỉnh, EM=EB) — đúng · b) AM=BC tương ứng; ∠MAE=∠BCE tương ứng, so le trong ⇒ AM∥BC — đúng · c) △ANF=△BCF (c.g.c) ⇒ AN=BC ⇒ AM=AN — đúng · d) AN∥BC (so le trong ∠NAF=∠CBF), AM∥BC, cùng qua A ⇒ M, A, N thẳng hàng (tiên đề Ơ-clit) — đúng
+Câu 48: dap_an=— · a) △ABD=△AED (c.g.c) — đúng · b) DB=DE, ∠FBD=∠CED (bù của ∠ABD=∠AED), BF=EC ⇒ △FBD=△CED (c.g.c) ⇒ DF=DC — đúng · c) ∠BDF=∠EDC (ý b) + ∠BDE+∠EDC=180° (kề bù) ⇒ ∠FDB+∠BDE=180°, F, E khác phía BC ⇒ F, D, E thẳng hàng (cộng góc) — đúng · d) AF=AB+BF=AE+EC=AC; H=AD∩FC, △AFH=△ACH (c.g.c) ⇒ ∠AHF=90° ⇒ AD⊥FC — đúng
+Câu 49: dap_an=— · a) △ANE=△CNM (c.g.c: NA=NC, đối đỉnh, NE=NM) ⇒ AE=MC; ∠EAN=∠MCN so le trong ⇒ AE∥MC — đúng · b) EA=MC=BM, ∠EAM=∠BMA (so le trong AE∥BC), AM chung ⇒ △MEA=△ABM (c.g.c), thứ tự đỉnh M↔A, E↔B, A↔M đúng — đúng · c) ∠EMA=∠BAM (tương ứng ý b), so le trong ⇒ ME∥AB ⇒ MN∥AB — đúng; không dùng đường trung bình

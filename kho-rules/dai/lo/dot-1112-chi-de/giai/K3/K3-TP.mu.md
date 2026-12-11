@@ -1,0 +1,6 @@
+# Giải mù K3-TP (trạm kiểm Opus, trước khi mở tệp giải)
+Câu 1: a) A (54) · b) B (Thứ Hai — 21 = 15 + 6, Thứ Ba lùi... tiến 6 ngày là Thứ Hai) · c) B (12) · d) A (15 dm)
+Câu 2: a) S (30 mm = 3 cm < 4 cm) · b) Đ · c) Đ (960 ml < 1000 ml) · d) S (200 g)
+Câu 3: C (70)
+Câu 4: D (32 tuổi)
+Câu 5: C (10 lần)
