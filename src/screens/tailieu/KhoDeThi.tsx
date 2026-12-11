@@ -21,7 +21,7 @@ import { setCauOfPhan, deletePhan, updatePhan, anhPhaiCua, type TaiLieuPhan } fr
 import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
 import { ColSel, AnhXem, AnhMmCtl, CheDoHinhBtn, MAU_PRESET } from './TaiLieuBuilder'
 import { AnhMmEditCtx } from './anhMmCtx'
-import { KHOI_OPTIONS, DEFAULT_KHOI, uploadKhoFile, searchCau, type CauTimThay, type MenhDe } from '../../lib/kho/api'
+import { KHOI_OPTIONS, DEFAULT_KHOI, uploadKhoFile, searchCau, chuyenKhoCau, type CauTimThay, type MenhDe } from '../../lib/kho/api'
 import { MathText, ChuMon, NguLieuBlock, inp, TenCT } from '../kho/ui'
 import { MathTextarea } from '../../components/math/MathTextarea'
 import { CauEditor, type ReviewItem } from '../kho/DangHub'
@@ -442,9 +442,23 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
     if (!tenDang[maDang]) taiTenDang(d.mon, [{ kho: c.kho, dang_chinh: maDang, menh_de: null }]).then((t) => setTenDang((s) => ({ ...s, ...t })))
   }
   // Bản đồ mới: ghi ở DB (fn_de_thi_gan_dang_moi) rồi VÁ đúng câu đó, quét lại cảnh báo nền.
-  async function chonDangMoi(idDich: string, tenDich?: string, phu?: string) {
+  async function chonDangMoi(idDich: string, tenDich?: string, phu?: string, khoMoi?: 'dai' | 'hgt') {
     if (!pickMoi) return
     const { c, duyet: choDuyet } = pickMoi; setPickMoi(null)
+    // Chủ đề / dạng của kho KIA (Đại ↔ Hình giải tích — Thùy 11/12): chuyển câu sang kho đó trước (mã mới, rào + cổng ở DB),
+    // tải lại đề ở nền rồi mới chọn / gán dạng cho mã mới.
+    if (khoMoi && khoMoi !== c.kho) {
+      try {
+        const kq = await chuyenKhoCau([c.ma_cau], khoMoi)
+        if (kq.loi.length || !kq.ok.length) throw new Error(kq.loi[0]?.loi ?? 'Không chuyển được kho')
+        const maMoi = kq.ok[0].ma_moi
+        if (choDuyet) setChonThem((s) => ({ ...s, [maMoi]: { id: idDich, ten: tenDich ?? idDich, phu: phu ?? '' } }))
+        else await ganDangMoi(id, maMoi, idDich)
+        const de = await getDeThi(id); setD(de); await taiCau(de.mon)
+        flash(true, `${c.ma_cau} đã sang ${khoMoi === 'hgt' ? 'kho Hình giải tích' : 'kho Đại số'} — mã mới ${maMoi}${choDuyet ? '. Chọn kho rồi bấm ✓ Duyệt.' : ''}`)
+      } catch (e: any) { flash(false, e.message ?? String(e)) }
+      return
+    }
     // Bảng duyệt: chỉ thành MỘT lựa chọn của câu đó — DB ghi khi người bấm ✓ Duyệt.
     if (choDuyet) { setChonThem((s) => ({ ...s, [c.ma_cau]: { id: idDich, ten: tenDich ?? idDich, phu: phu ?? '' } })); return }
     try {

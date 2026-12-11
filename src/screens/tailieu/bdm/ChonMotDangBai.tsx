@@ -2,6 +2,8 @@
 //   · một chỗ chọn CHỦ ĐỀ (đầu hộp) · cột trái = CHUYÊN ĐỀ của chủ đề đó · giữa = NHÓM BÀI + các DẠNG BÀI (bấm dạng = chọn + đóng).
 // Câu Đúng/Sai chỉ gắn CHỦ ĐỀ (kho Đ/S cấp chủ đề) ⇒ giữa là danh sách chủ đề, không có cột chuyên đề.
 // Cây đọc cùng hàm của builder (fn_tl_bdm_cay_chon — số câu đọc bản lưu sẵn); bộ chọn KHÔNG ghi gì, người gọi quyết định ghi hay chỉ nhớ lựa chọn.
+// Câu Đại / Hình giải tích: hiện chủ đề của CẢ HAI kho (Thùy 11/12 — K10 Véc tơ, K12 Toạ độ không gian là kho Hình giải tích, câu Đ/S
+// nằm kho Đại không chọn được). Chủ đề của kho kia có nhãn "kho … · chuyển kho"; chọn nó ⇒ onPick báo kho mới, người gọi chuyển kho câu.
 import { useEffect, useMemo, useState } from 'react'
 import { cayChon, type ChonChuDe } from '../../../lib/tailieuBdm'
 import { KHOI_OPTIONS } from '../../../lib/kho/api'
@@ -11,16 +13,19 @@ import { TenCT } from '../../kho/ui'
 
 // Nhánh bản đồ mới của kho câu (cùng luật fn_de_thi_dich_moi: Đại → 'toan', Hình giải tích → 'hgt'; kho khác chưa có bản đồ mới).
 const nhanhBdmCuaKho = (kho: Kho): string | null => (kho === 'dai' ? 'toan' : kho === 'hgt' ? 'hgt' : null)
+type KhoBdm = 'dai' | 'hgt'
+const TEN_KHO_BDM: Record<KhoBdm, string> = { dai: 'kho Đại số', hgt: 'kho Hình giải tích' }
+type ChuDeKho = ChonChuDe & { kho: KhoBdm }
 
 export default function ChonMotDangBai({ khoi: khoiDe, kho, laDS, hien, onClose, onPick }: {
   khoi: string; kho: Kho; laDS: boolean
   hien: string | null                     // dạng bài (hoặc chủ đề với câu Đ/S) đang chọn — tô sáng + mở sẵn đúng chỗ
   onClose: () => void
-  onPick: (id: string, ten?: string, phu?: string) => void
+  onPick: (id: string, ten?: string, phu?: string, khoMoi?: KhoBdm) => void   // khoMoi: mục thuộc kho KHÁC kho của câu
 }) {
   const nhanh = nhanhBdmCuaKho(kho)
   const [khoi, setKhoi] = useState(khoiDe)
-  const [cay, setCay] = useState<ChonChuDe[] | null>(null)
+  const [cay, setCay] = useState<ChuDeKho[] | null>(null)
   const [loi, setLoi] = useState<string | null>(null)
   const [chuDe, setChuDe] = useState<string | null>(null)
   const [chuyenDe, setChuyenDe] = useState<string | null>(null)
@@ -30,8 +35,11 @@ export default function ChonMotDangBai({ khoi: khoiDe, kho, laDS, hien, onClose,
     let song = true
     setCay(null); setLoi(null)
     if (!nhanh) { setCay([]); return }
-    cayChon(khoi, nhanh).then((c) => {
+    // Kho của câu đứng trước, kho kia sau (chỉ Đại ↔ Hình giải tích).
+    const hai: [KhoBdm, string][] = kho === 'hgt' ? [['hgt', 'hgt'], ['dai', 'toan']] : [['dai', 'toan'], ['hgt', 'hgt']]
+    Promise.all(hai.map(([k, nh]) => cayChon(khoi, nh).then((r) => r.map((x): ChuDeKho => ({ ...x, kho: k }))))).then((ab) => {
       if (!song) return
+      const c = ab.flat()
       setCay(c)
       // Mở sẵn chỗ của lựa chọn hiện tại; không có thì chủ đề đầu · chuyên đề đầu.
       let cd = c[0], ch = c[0]?.chuyen_de[0]
@@ -48,6 +56,10 @@ export default function ChonMotDangBai({ khoi: khoiDe, kho, laDS, hien, onClose,
   }, [khoi, nhanh]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const cdDang = cay?.find((x) => x.id === chuDe) ?? null
+  const khac = (cd: ChuDeKho) => (cd.kho !== kho ? cd.kho : undefined)   // mục của kho kia ⇒ trả kho mới cho người gọi
+  const nhanKhac = (cd: ChuDeKho) => cd.kho !== kho && (
+    <span className="ml-1.5 whitespace-nowrap rounded bg-amber-100 px-1.5 py-px text-[10.5px] font-semibold text-amber-800" title={`Chủ đề của ${TEN_KHO_BDM[cd.kho]} — chọn thì câu được chuyển sang ${TEN_KHO_BDM[cd.kho]} (mã mới)`}>{TEN_KHO_BDM[cd.kho]} · chuyển kho</span>
+  )
   const chonChuDe = (id: string) => { setChuDe(id); setChuyenDe(cay?.find((x) => x.id === id)?.chuyen_de[0]?.id ?? null); setTim('') }
 
   // Ô tìm: tìm XUYÊN chủ đề theo tên nhóm / dạng bài / mã (bỏ dấu). Có chữ ⇒ bỏ qua chủ đề · chuyên đề đang chọn.
@@ -58,7 +70,7 @@ export default function ChonMotDangBai({ khoi: khoiDe, kho, laDS, hien, onClose,
       const ch = cdDang?.chuyen_de.find((y) => y.id === chuyenDe)
       return cdDang && ch ? [{ cd: cdDang, ch, nhom: ch.nhom }] : []
     }
-    const ra: { cd: ChonChuDe; ch: ChonChuDe['chuyen_de'][number]; nhom: ChonChuDe['chuyen_de'][number]['nhom'] }[] = []
+    const ra: { cd: ChuDeKho; ch: ChonChuDe['chuyen_de'][number]; nhom: ChonChuDe['chuyen_de'][number]['nhom'] }[] = []
     for (const cd of cay) for (const ch of cd.chuyen_de) {
       const nhom = ch.nhom
         .map((n) => (norm(n.ten).includes(q) ? n : { ...n, dang_bai: n.dang_bai.filter((d) => norm(`${d.ten} ${d.id}`).includes(q)) }))
@@ -87,7 +99,7 @@ export default function ChonMotDangBai({ khoi: khoiDe, kho, laDS, hien, onClose,
               <select value={q ? '' : chuDe ?? ''} onChange={(e) => chonChuDe(e.target.value)}
                 className="h-8 max-w-[340px] rounded-md border border-indigo-300 bg-indigo-50 px-2 text-[13px] font-semibold normal-case tracking-normal text-indigo-800 outline-none focus:border-indigo-500">
                 {q && <option value="">— đang tìm trên mọi chủ đề —</option>}
-                {cay.map((cd) => <option key={cd.id} value={cd.id}>{cd.ten}</option>)}
+                {cay.map((cd) => <option key={cd.id} value={cd.id}>{cd.ten}{cd.kho !== kho ? ` — ${TEN_KHO_BDM[cd.kho]} (chuyển kho)` : ''}</option>)}
               </select>
             </label>
           )}
@@ -104,9 +116,9 @@ export default function ChonMotDangBai({ khoi: khoiDe, kho, laDS, hien, onClose,
               <p className="mb-3 text-[12px] text-slate-500">Câu Đúng/Sai có 4 ý thuộc nhiều dạng khác nhau nên chỉ gắn CHỦ ĐỀ, không gắn dạng bài.</p>
               <div className="grid grid-cols-1 gap-2 md:grid-cols-2 xl:grid-cols-3">
                 {cay.map((cd) => (
-                  <button key={cd.id} onClick={() => onPick(cd.id, cd.ten, '')}
+                  <button key={cd.id} onClick={() => onPick(cd.id, cd.ten, '', khac(cd))}
                     className={`rounded-xl border px-3 py-2.5 text-left text-[13.5px] ${cd.id === hien ? 'border-indigo-400 bg-indigo-50 font-semibold text-indigo-900 ring-1 ring-indigo-200' : 'border-slate-200 text-slate-800 hover:border-indigo-300 hover:bg-indigo-50/40'}`}>
-                    <TenCT ten={cd.ten} /> <span className="ml-1 font-mono text-[11px] font-normal text-slate-400">{cd.id}</span>
+                    <TenCT ten={cd.ten} /> <span className="ml-1 font-mono text-[11px] font-normal text-slate-400">{cd.id}</span>{nhanKhac(cd)}
                   </button>
                 ))}
               </div>
@@ -135,7 +147,7 @@ export default function ChonMotDangBai({ khoi: khoiDe, kho, laDS, hien, onClose,
                 {hienGiua.length === 0 && <p className="text-sm text-slate-400">{q ? `Không có nhóm / dạng bài khớp “${tim}”.` : 'Chuyên đề này chưa có nhóm bài.'}</p>}
                 {hienGiua.map(({ cd, ch, nhom }) => (
                   <section key={`${cd.id}:${ch.id}`} className="mb-5">
-                    <div className="mb-2 text-[12px] font-semibold text-slate-500">{q && <span className="uppercase tracking-wide"><TenCT ten={cd.ten} /> › </span>}{ch.so}. <TenCT ten={ch.ten} /></div>
+                    <div className="mb-2 text-[12px] font-semibold text-slate-500">{q && <span className="uppercase tracking-wide"><TenCT ten={cd.ten} /> › </span>}{ch.so}. <TenCT ten={ch.ten} />{nhanKhac(cd)}</div>
                     <div className="grid grid-cols-1 gap-3 xl:grid-cols-2">
                       {nhom.map((n) => {
                         const coHien = !!hien && n.dang_bai.some((d) => d.id === hien)
@@ -151,7 +163,7 @@ export default function ChonMotDangBai({ khoi: khoiDe, kho, laDS, hien, onClose,
                                 : n.dang_bai.map((d) => {
                                   const on = d.id === hien
                                   return (
-                                    <button key={d.id} onClick={() => onPick(d.id, d.ten, `${cd.ten} › ${n.ten}`)} title={`${d.ten} · ${d.id}`}
+                                    <button key={d.id} onClick={() => onPick(d.id, d.ten, `${cd.ten} › ${n.ten}`, khac(cd))} title={`${d.ten} · ${d.id}`}
                                       className={`flex w-full items-center gap-2 rounded-md border px-2 py-1.5 text-left text-[12.5px] ${on ? 'border-indigo-400 bg-indigo-50 font-semibold text-indigo-900' : 'border-slate-100 text-slate-700 hover:border-indigo-300 hover:bg-indigo-50/40'}`}>
                                       <span className={`h-[13px] w-[13px] shrink-0 rounded-full border-2 ${on ? 'border-indigo-600 bg-indigo-600 shadow-[inset_0_0_0_2px_#fff]' : 'border-slate-300'}`} />
                                       <span className="min-w-0 flex-1"><TenCT ten={d.ten} /></span>
