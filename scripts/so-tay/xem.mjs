@@ -326,6 +326,8 @@ p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1em}
 .katex .mathnormal{font-family:"Times New Roman",serif;font-style:italic}.katex .mord:not(.mathnormal):not(.accent),.katex .mathrm,.katex .text{font-family:"Times New Roman",serif}
 /* 	ext{…} tiếng Việt: KaTeX tách "ố" = o + dấu và tự đặt dấu theo số đo phông KaTeX ⇒ đổi phông là dấu lệch (trang 15, bảng). Giữ phông KaTeX cho chữ trong 	ext. */
 .katex .text,.katex .text .mord{font-family:KaTeX_Main,"Times New Roman",serif !important}.katex .vn{font-family:"Times New Roman",serif !important;font-style:normal;white-space:nowrap}
+/* Dấu "khác" (≠): KaTeX vẽ bằng nét gạch chéo riêng của phông KaTeX_Main đè lên dấu bằng; nét gạch nằm trong .mord nên bị đổi sang Times ⇒ hiện ô vuông đè dấu bằng (Thùy 11/12, câu 10 mục 1.13). Giữ phông KaTeX cho nét gạch. */
+.katex .rlap .mrel{font-family:KaTeX_Main,serif}
 ${coAnh || coPa ? CSS_THEM : ''}${ch.mucLuc ? CSS_MUC_LUC : ''}</style></head><body>
 <div class="bia"><b>${ch.biaTieuDe}</b><span>${ch.biaPhu}</span></div>
 ${ch.mucLuc ? raMucLuc(dsMucLuc, esc) : ''}${html}

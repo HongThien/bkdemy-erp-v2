@@ -505,7 +505,9 @@ Diện tích hình vành khăn: $S = \pi R^2 - \pi r^2 = \pi (R^2 - r^2)$.
 [HÌNH: vien-phan]
 
 ##TC
-Hình viên phân giới hạn bởi cung nhỏ $AB$ (số đo $n^\circ$) và dây $AB$ của đường tròn tâm $O$, bán kính $R$. Gọi $OH$ là khoảng cách từ $O$ đến dây $AB$.
+Hình viên phân giới hạn bởi cung nhỏ $AB$ (số đo $n^\circ$) và dây $AB$ của đường tròn tâm $O$, bán kính $R$. Kẻ $OH \perp AB$ tại $H$ ($OH$ là khoảng cách từ $O$ đến dây $AB$).
+$H$ là trung điểm của $AB$ và $\widehat{AOH} = \frac{n^\circ}{2}$ (tam giác $OAB$ cân tại $O$).
+Tam giác $OAH$ vuông tại $H$: $OH = R\cos\frac{n^\circ}{2}$; $AB = 2AH = 2R\sin\frac{n^\circ}{2}$.
 Chu vi hình viên phân = Độ dài cung $AB$ + Độ dài dây $AB$: $C = \frac{\pi R n}{180} + AB$.
 Diện tích hình viên phân = Diện tích hình quạt $OAB$ − Diện tích tam giác $OAB$: $S = \frac{\pi R^2 n}{360} - \frac{1}{2} \cdot AB \cdot OH$.
 
