@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-641 bảng · 44 view · 0 enum · 534 trigger · 2240 function
+641 bảng · 44 view · 0 enum · 534 trigger · 2243 function
 
 ## _app_secrets
 
@@ -12906,6 +12906,7 @@ WITH luot AS (
 - `_kho_cau_dang_lam_lai(p_kho text, p_ma text[])` → void
 - `_kho_cau_dang_tinh(p_kho text DEFAULT NULL::text, p_ma text[] DEFAULT NULL::text[])` → TABLE(kho text, ma_cau text, dang_bai_id text, nguon text)
 - `_kho_cau_duyet_nguon()` → trigger
+- `_kho_cau_hinh_sang(p_ma text, p_kho_dich text, p_khoi text, p_phien uuid)` → text
 - `_kho_cau_tbl(p_mon text, p_nhanh text DEFAULT NULL::text)` → text
 - `_kho_chan_xoa_cau_dang_dung()` → trigger
 - `_kho_co_mon(p_mon text)` → boolean
@@ -13759,6 +13760,7 @@ WITH luot AS (
 - `fn_de_test_dat_dang_dung(p_tai_lieu_id uuid)` → void
 - `fn_de_test_xoa(p_tai_lieu_id uuid)` → void
 - `fn_de_thi_cau(p_de uuid)` → TABLE(stt integer, phan_id uuid, phan_thu_tu integer, phan_tieu_de text, ma_cau text, kho text, loai_cau text, dang_chinh text, dap_an text, lua_chon jsonb, menh_de jsonb, da_duyet boolean, xoa boolean, co_form boolean, form_duyet boolean, diem numeric)
+- `fn_de_thi_cau_chuyen_kho(p_de uuid, p_ma_cau text, p_kho_dich text)` → jsonb
 - `fn_de_thi_da_gan(p_de uuid)` → TABLE(tai_lieu_id uuid, loai text, ten text, lop_id uuid, lop_ten text, ngay date, created_at timestamp with time zone, bai_test_id uuid, so_da_lam integer)
 - `fn_de_thi_dang_moi(p_de uuid)` → TABLE(ma_cau text, kho text, he text, loai text, id text, ten text, chu_de_id text, chu_de text)
 - `fn_de_thi_dem(p_mon text, p_khoi text DEFAULT NULL::text, p_ky text DEFAULT NULL::text, p_nam_hoc text DEFAULT NULL::text, p_standard boolean DEFAULT false)` → jsonb
@@ -13774,6 +13776,7 @@ WITH luot AS (
 - `fn_de_thi_gan_dang_moi(p_de uuid, p_ma_cau text, p_id text)` → jsonb
 - `fn_de_thi_hoan_thien_bai_test(p_bt uuid)` → jsonb
 - `fn_de_thi_ket_qua(p_bai_test uuid)` → jsonb
+- `fn_de_thi_kho_dich(p_de uuid)` → TABLE(kho text, co_kho boolean, chu_de text[])
 - `fn_de_thi_mo(p_de uuid, p_lop uuid, p_ngay date, p_thoi_gian_phut integer, p_khoa_dap_an boolean DEFAULT true)` → uuid
 - `fn_de_thi_mo_hs(p_de uuid)` → jsonb
 - `fn_de_thi_mo_hs_dat(p_de uuid, p_mo boolean)` → jsonb

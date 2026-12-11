@@ -693,6 +693,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
                             dkh={dkhCua(c)} themHinh={chonHinh[c.ma_cau] ? { id: chonHinh[c.ma_cau], ten: tenDang[chonHinh[c.ma_cau]] ?? chonHinh[c.ma_cau], phu: '' } : undefined}
                             tagHinh={tagHinh} dauTagHinh={tagHinh.dau.get(c.ma_cau)} onBaiKhac={() => setPickHinh(c)}
                             onDaDuyetHinh={(kq) => { setHinh((s) => ({ ...s, [c.ma_cau]: kq })); setChonHinh((s) => { const r = { ...s }; delete r[c.ma_cau]; return r }); va(c.ma_cau, { dang_chinh: kq.bai_hoc, da_duyet: c.da_duyet || !!kq.hoc_kho && kq.hoc_kho !== 'lop' }); quetLai() }}
+                            onDoiKhoHinh={() => { getDeThi(id).then(async (de) => { setD(de); await taiCau(de.mon) }).catch((e) => flash(false, e.message ?? String(e))) }}
                             onDaDuyet={(kq) => { setMoi((s) => ({ ...s, [c.ma_cau]: kq })); setChonThem((s) => { const r = { ...s }; delete r[c.ma_cau]; return r }); quetLai() }} />
                         </div>
                       )
@@ -861,9 +862,10 @@ function TheBaiLuyen({ c, b, so, nguon, cfg, dau, cuoi, onBo, onDoiCho }: {
 }
 
 function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nhom, dau, cuoi, soDong, onSoDong, cot, onCot, cheDo, onCheDo, onChonDang, onSua, onBo, onDoiCho, nx, onCanSua,
-  dk, them, tag, dauTag, hep, moiLG, onTb, onDangKhac, onDaDuyet, dkh, themHinh, tagHinh, dauTagHinh, onBaiKhac, onDaDuyetHinh }: {
+  dk, them, tag, dauTag, hep, moiLG, onTb, onDangKhac, onDaDuyet, dkh, themHinh, tagHinh, dauTagHinh, onBaiKhac, onDaDuyetHinh, onDoiKhoHinh }: {
   // Câu Hình (Thùy 08/12 tối, §18.6): dkh = trạng thái duyệt của câu kho Hình–Học (null ⇒ không phải câu Hình / sổ tay / câu đã xoá)
   dkh?: DuyetHinh | null; themHinh?: DangChon; tagHinh: TagCauApi; dauTagHinh?: DauTag; onBaiKhac: () => void; onDaDuyetHinh: (kq: DuyetHinh) => void
+  onDoiKhoHinh: (maMoi: string) => void   // câu Hình đã chuyển sang kho Đại / Hình giải tích (mã mới) ⇒ tải lại đề ở nền, không xoá danh sách
   nx?: TrangThaiNX; onCanSua: (t: TrangThaiNX) => void
   // Duyệt vào kho ngay trên thẻ (Thùy 08/12, §18): dk = dòng trạng thái của câu (null ⇒ không có bảng duyệt: sổ tay, kho chưa có bản đồ mới, câu đã xoá)
   dk?: DuyetKho | null; them?: DangChon; tag: TagCauApi; dauTag?: DauTag; hep?: boolean; moiLG?: boolean
@@ -1038,7 +1040,7 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
             <div className="min-w-0">{than}</div>
             <div className="min-w-0">
               {dk ? <BangDuyetKho deId={deId} c={c} dk={dk} them={them} tag={tag} dau={dauTag} coHinh={!!nd?.anh_de} onDangKhac={onDangKhac} onXong={onDaDuyet} onTb={onTb} />
-                : <BangDuyetHinh deId={deId} khoi={khoi} c={c} dk={dkh!} them={themHinh} tag={tagHinh} dau={dauTagHinh} coHinh={!!nd?.anh_de} onBaiKhac={onBaiKhac} onXong={onDaDuyetHinh} onTb={onTb} />}
+                : <BangDuyetHinh deId={deId} khoi={khoi} c={c} dk={dkh!} them={themHinh} tag={tagHinh} dau={dauTagHinh} coHinh={!!nd?.anh_de} onBaiKhac={onBaiKhac} onXong={onDaDuyetHinh} onDoiKho={onDoiKhoHinh} onTb={onTb} />}
             </div>
           </div>
         )

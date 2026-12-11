@@ -400,6 +400,19 @@ export async function duyetHinhVaoKho(deId: string, maCau: string, loai: LoaiHin
   if (error) throw error
   return data as DuyetHinh
 }
+// ⇄ Câu bị xếp nhầm vào kho Hình (vd câu lượng giác — Thùy 11/12, mig 202612111535 + 202612111537): chuyển sang kho Đại số / Hình giải tích.
+// Câu nhận MÃ MỚI ở kho đích (chưa duyệt, dạng chờ), đề trỏ sang mã mới, câu cũ vào kho rác. Cổng + rào (câu đã dùng ở đâu…) ở DB.
+export type KhoDichDe = { kho: 'dai' | 'hgt'; co_kho: boolean; chu_de: string[] }
+export async function khoDichCuaDe(deId: string): Promise<KhoDichDe[]> {
+  const { data, error } = await supabase.rpc('fn_de_thi_kho_dich', { p_de: deId }).limit(2)
+  if (error) throw error
+  return (data ?? []) as KhoDichDe[]
+}
+export async function chuyenKhoCauHinh(deId: string, maCau: string, sang: 'dai' | 'hgt'): Promise<{ ma_cau: string; ma_moi: string; kho: 'dai' | 'hgt' }> {
+  const { data, error } = await supabase.rpc('fn_de_thi_cau_chuyen_kho', { p_de: deId, p_ma_cau: maCau, p_kho_dich: sang })
+  if (error) throw error
+  return data as { ma_cau: string; ma_moi: string; kho: 'dai' | 'hgt' }
+}
 // Thêm 1 câu ĐÃ CÓ trong kho vào cuối một phần của đề. Câu thuộc kho khác nhánh mặc định của đề ⇒ ghi nhánh của câu vào
 // cau_hinh.nhanhByCau (khoá tự nhiên ma_cau) để mọi chỗ resolve (`_de_thi_kho`) tìm đúng bảng.
 export async function themCauVaoPhan(deId: string, phanId: string, maCau: string, kho: Kho): Promise<void> {

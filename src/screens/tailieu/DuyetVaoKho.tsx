@@ -5,7 +5,7 @@
 // Mọi quyết định (ai được duyệt, câu đang ở kho nào) do DB trả (fn_de_thi_duyet_kho); bấm Duyệt = một RPC, vá đúng câu đó.
 // ⭐ / 🔁 / 🖼 dùng lại module nhãn của kho (TagCau) — 🔁 / 🖼 ghi ngay, không chờ Duyệt.
 import { useEffect, useMemo, useState } from 'react'
-import { duyetVaoKho, duyetHinhVaoKho, goTrungCau, type DeThiCau, type DichDuyet, type DuyetKho, type DuyetHinh, type LoaiHinh } from '../../lib/dethi'
+import { duyetVaoKho, duyetHinhVaoKho, goTrungCau, khoDichCuaDe, chuyenKhoCauHinh, type DeThiCau, type DichDuyet, type DuyetKho, type DuyetHinh, type KhoDichDe, type LoaiHinh } from '../../lib/dethi'
 import { moHinhLuyenCuaKhoi, type MoHinhLuyen } from '../../lib/kho/hinhCay'
 import { ChonMoHinh } from '../duyetloigiai/HinhLuyenChuaPhanTab'
 import type { DauTag, KhoTag } from '../../lib/kho/tagCau'
@@ -217,16 +217,74 @@ function moHinhCuaKhoi(khoi: string) {
   if (!p) { p = moHinhLuyenCuaKhoi(khoi); p.catch(() => MH_NHO.delete(khoi)); MH_NHO.set(khoi, p) }
   return p
 }
+// ⇄ "Không phải Hình" (Thùy 11/12): câu Claude xếp nhầm vào kho Hình (vd lượng giác) ⇒ chuyển sang kho Đại số / Hình giải tích.
+// Kho đích của "lượng giác" khác theo khối (K9 ở Hình giải tích · K11 ở Đại số) ⇒ hiện chủ đề của từng kho để người chọn đúng.
+const KHO_DICH_NHO = new Map<string, Promise<KhoDichDe[]>>()   // theo đề: hỏi MỘT lần, lúc có người mở hộp
+function khoDichCua(deId: string) {
+  let p = KHO_DICH_NHO.get(deId)
+  if (!p) { p = khoDichCuaDe(deId); p.catch(() => KHO_DICH_NHO.delete(deId)); KHO_DICH_NHO.set(deId, p) }
+  return p
+}
+const TEN_KHO_DICH: Record<KhoDichDe['kho'], string> = { dai: 'Đại số · Giải tích', hgt: 'Hình giải tích' }
+
+function HopKhongPhaiHinh({ deId, c, onThoi, onDoiKho, onTb }: {
+  deId: string; c: DeThiCau; onThoi: () => void
+  onDoiKho: (maMoi: string) => void; onTb: (ok: boolean, t: string) => void
+}) {
+  const [ds, setDs] = useState<KhoDichDe[] | null>(null)
+  const [chon, setChon] = useState<KhoDichDe['kho'] | null>(null)
+  const [ban, setBan] = useState(false)
+  useEffect(() => {
+    let song = true
+    khoDichCua(deId).then((r) => { if (song) setDs(r) }).catch((e) => { if (song) onTb(false, `Không tải được kho đích — ${loiChu(e)}`) })
+    return () => { song = false }
+  }, [deId]) // eslint-disable-line react-hooks/exhaustive-deps
+  async function chuyen() {
+    if (!chon || ban) return
+    setBan(true)
+    try {
+      const kq = await chuyenKhoCauHinh(deId, c.ma_cau, chon)
+      onTb(true, `${c.ma_cau} đã sang kho ${TEN_KHO_DICH[chon]} — mã mới ${kq.ma_moi}. Chọn dạng rồi duyệt như câu ${TEN_KHO_DICH[chon]}.`)
+      onDoiKho(kq.ma_moi)
+    } catch (e) { onTb(false, loiChu(e)); setBan(false) }
+  }
+  return (
+    <div className="space-y-1.5 rounded-md border border-amber-300 bg-amber-50/60 p-2 text-[12.5px]">
+      <div className="flex items-center gap-2">
+        <b className="text-amber-900">Câu này không phải Hình — chuyển sang kho:</b>
+        <button type="button" onClick={onThoi} className="ml-auto text-[12px] text-slate-400 hover:text-slate-700">Thôi</button>
+      </div>
+      {!ds ? <div className="text-slate-500">Đang tải…</div> : ds.map((k) => (
+        <button key={k.kho} type="button" disabled={!k.co_kho || ban} onClick={() => setChon(k.kho)}
+          title={k.co_kho ? `Chủ đề của kho ${TEN_KHO_DICH[k.kho]} ở khối này: ${k.chu_de.join(' · ') || '—'}` : 'Khối này chưa có kho này'}
+          className={`flex w-full min-w-0 items-start gap-1.5 rounded-md border px-2 py-1 text-left disabled:cursor-not-allowed disabled:opacity-45 ${chon === k.kho ? 'border-indigo-500 bg-indigo-50' : 'border-slate-200 bg-white hover:border-indigo-300'}`}>
+          <span className={`mt-[3px] h-[13px] w-[13px] shrink-0 rounded-full border-2 ${chon === k.kho ? 'border-indigo-600 bg-indigo-600 shadow-[inset_0_0_0_2px_#fff]' : 'border-slate-300'}`} />
+          <span className="min-w-0 flex-1">
+            <b className="font-semibold text-slate-800">{TEN_KHO_DICH[k.kho]}</b>
+            <span className="ml-1.5 text-[11.5px] text-slate-500">{k.co_kho ? k.chu_de.join(' · ') || '—' : 'khối này chưa có kho này'}</span>
+          </span>
+        </button>
+      ))}
+      <div className="flex items-center gap-2">
+        <span className="min-w-0 flex-1 text-[11.5px] text-slate-500">Câu nhận mã mới ở kho đích (chưa duyệt, chưa có dạng), đề trỏ sang mã mới, câu Hình cũ vào kho rác. Câu đã dùng ở bài / buổi học thì không chuyển được.</span>
+        <button type="button" disabled={!chon || ban} onClick={() => void chuyen()}
+          className="h-[27px] shrink-0 whitespace-nowrap rounded-md bg-amber-600 px-3 text-[12.5px] font-bold text-white hover:bg-amber-500 disabled:cursor-not-allowed disabled:bg-slate-300">{ban ? 'Đang chuyển…' : '⇄ Chuyển kho'}</button>
+      </div>
+    </div>
+  )
+}
+
 const NHAN_BAI: Record<'gan' | 'vua' | 'nguoi', [string, string]> = {
   gan: ['đang xếp', 'bg-slate-100 text-slate-600'], vua: ['Claude đề xuất', 'bg-amber-100 text-amber-800'], nguoi: ['bạn chọn', 'bg-indigo-100 text-indigo-700'],
 }
 
-export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBaiKhac, onXong, onTb }: {
+export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBaiKhac, onXong, onDoiKho, onTb }: {
   deId: string; khoi: string; c: DeThiCau; dk: DuyetHinh
   them?: DangChon | null                 // bài học vừa chọn ở "Bài học khác…"
   tag: TagCauApi; dau: DauTag | undefined; coHinh: boolean
   onBaiKhac: () => void                  // mở hộp chọn bài học (cha giữ hộp, trả về qua `them`)
   onXong: (kq: DuyetHinh) => void        // DB đã ghi — cha vá đúng câu này
+  onDoiKho: (maMoi: string) => void      // câu đã chuyển sang kho Đại / Hình giải tích (mã mới) — cha tải lại đề ở nền
   onTb: (ok: boolean, t: string) => void
 }) {
   const laDS = c.loai_cau === 'dung_sai'
@@ -243,6 +301,7 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
   const [st, setSt] = useState(false)
   const [mo, setMo] = useState(false)
   const [ban, setBan] = useState(false)
+  const [khac, setKhac] = useState(false)  // hộp "Không phải Hình" đang mở
   useEffect(() => { if (them) { setLoai('hoc'); setBai(them.id); setMo(true) } }, [them?.id]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (loai !== 'luyen' || dsMh) return
@@ -314,7 +373,7 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
             <DauTagCau d={dau} />
             <span className="ml-auto flex items-center gap-1">
               {oHoc && oHoc !== 'lop' && nutSt}{nutLamLai}
-              {dk.duoc_duyet && <button type="button" onClick={() => setMo(true)} title="Đổi bài học / mô hình / kho, hoặc duyệt thêm đường còn lại (Hình học · Hình luyện)"
+              {dk.duoc_duyet && <button type="button" onClick={() => setMo(true)} title="Đổi bài học / mô hình / kho, duyệt thêm đường còn lại (Hình học · Hình luyện), hoặc chuyển câu không phải Hình sang kho Đại số / Hình giải tích"
                 className="whitespace-nowrap rounded-md border border-emerald-300 bg-white px-2 py-0.5 text-[12px] font-medium text-emerald-700 hover:bg-emerald-100">✎ Duyệt lại</button>}
             </span>
           </div>
@@ -392,8 +451,11 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
           <span className="inline-flex gap-1">{nutKho('bai_tap', '📚 Bài tập')}{nutKho('test', '🎯 Test')}</span>
           <span className="h-4 w-px bg-slate-300" />
           {nutSt}{nutLamLai}
-          {(oHoc || oLuyen) && <button type="button" onClick={() => setMo(false)} className="ml-auto text-[12px] text-slate-400 hover:text-slate-700">Thôi</button>}
+          {dk.duoc_duyet && !khac && <button type="button" onClick={() => setKhac(true)} title="Câu bị xếp nhầm vào kho Hình (vd câu lượng giác) — chuyển sang kho Đại số / Hình giải tích"
+            className="ml-auto whitespace-nowrap rounded-md border border-amber-300 bg-white px-2 py-0.5 text-[12px] font-medium text-amber-800 hover:bg-amber-50">⇄ Không phải Hình…</button>}
+          {(oHoc || oLuyen) && <button type="button" onClick={() => setMo(false)} className={`${dk.duoc_duyet && !khac ? '' : 'ml-auto '}text-[12px] text-slate-400 hover:text-slate-700`}>Thôi</button>}
         </div>
+        {khac && <HopKhongPhaiHinh deId={deId} c={c} onThoi={() => setKhac(false)} onDoiKho={onDoiKho} onTb={onTb} />}
         {loai === 'luyen' && dk.luyen?.bo_qua && <div className="text-[11.5px] text-rose-600">Bài luyện {dk.luyen.ma_bai} của câu này đang “bỏ qua” — khôi phục ở kho Hình–Luyện rồi mới duyệt được.</div>}
         {!dk.duoc_duyet && <div className="text-[11.5px] text-slate-500">Bạn xem được trạng thái; duyệt vào kho là việc của trưởng khối đúng khối.</div>}
       </div>
