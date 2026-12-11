@@ -496,7 +496,7 @@ Nếu biết độ dài cung $l$ thì: $S_q = \frac{l \cdot R}{2}$.
 [HÌNH: vanh-khan]
 
 ##TC
-Hình vành khăn giới hạn bởi hai đường tròn cùng tâm, bán kính $R$ và $r$ ($R > r$).
+Hình vành khăn (còn gọi là hình vành khuyên) giới hạn bởi hai đường tròn cùng tâm, bán kính $R$ và $r$ ($R > r$).
 Độ dài đường tròn ngoài: $C = 2\pi R$. Độ dài đường tròn trong: $C = 2\pi r$.
 Diện tích hình vành khăn: $S = \pi R^2 - \pi r^2 = \pi (R^2 - r^2)$.
 

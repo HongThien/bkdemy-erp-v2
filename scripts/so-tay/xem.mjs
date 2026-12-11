@@ -12,6 +12,9 @@
 //   anh:  { khoá: { url, w, h } }, ảnh có sẵn (ảnh đề trong kho), gọi bằng [ẢNH: khoá] — ảnh dẹt (rộng ≥ 2,2 × cao) nằm full dòng trong khung câu
 //   phanGon(tenPhan),       Phần nào dùng khuôn "gọn" (hình nhỏ 27%) — mặc định không Phần nào
 //   sangTrang(tenMuc),      mục nào (trong Phần gọn) phải sang trang mới khi in
+//   mucLuc: true,           chèn MỤC LỤC ngay sau bìa (trang 2 khi in) — liệt kê Phần + mục, bấm vào là nhảy tới (Thùy 11/12)
+//   canh: 'ten.html',       tên file ghi cạnh nguồn (mặc định = tên file nguồn đầu tiên đổi đuôi .html)
+// Hình vẽ bằng code có thuộc tính data-w="NN" trên thẻ <svg> ⇒ hình cạnh lời giải rộng NN% (mặc định 40%) — mỗi hình tự chọn cỡ hợp với nó.
 // }
 import { readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -23,6 +26,24 @@ const CSS_THEM = `
 .hinh-phai img{display:block;width:100%;height:auto;margin-left:auto}.anh-rong{text-align:center;margin:8px 0 4px}.anh-rong img{width:100%;height:auto}
 .pa{display:grid;gap:0 18px;margin:4px 0 2px}.pa.c4{grid-template-columns:repeat(4,minmax(0,1fr))}.pa.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.pa.c1{grid-template-columns:1fr}.pa b{color:#b23a72}
 @media screen and (max-width:640px){.pa.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.pa.c2{grid-template-columns:1fr}}`
+
+// Mục lục ngay sau bìa: mỗi Phần một khối (tên Phần + các mục), hai cột; khi in chiếm riêng một trang (trang 2).
+const CSS_MUC_LUC = `
+.muc-luc{margin:0 0 30px;padding:14px 20px 18px;border:1px solid #d6e2ec;border-radius:10px;background:#f8fbfd}
+.muc-luc>b{display:block;text-align:center;font-size:22px;color:#1f3a5f;letter-spacing:.5px;margin-bottom:8px}
+.ml-cot{columns:2;column-gap:34px}.ml-phan{break-inside:avoid;margin:0 0 12px}
+.ml-phan>a{display:block;font-weight:bold;color:#1f3a5f;text-decoration:none;margin:4px 0 3px;padding-bottom:2px;border-bottom:1.5px solid #1f3a5f}
+.ml-phan ol{list-style:none;margin:0;padding:0}.ml-phan li{margin:2px 0;padding:0;overflow:visible;font-size:.92em;line-height:1.35}
+.ml-phan li a{display:flex;gap:6px;color:#22303f;text-decoration:none}.ml-phan li a:hover,.ml-phan>a:hover{color:#b23a72}
+.ml-phan li a i{flex:none;font-style:normal;font-weight:bold;color:#1f5f8b;min-width:2.3em}.ml-phan li a u{flex:none;text-decoration:none;color:#5b6b7b;margin-left:auto;padding-left:8px}
+@media screen and (max-width:640px){.ml-cot{columns:1}}
+@media print{.bia{break-after:page}.muc-luc{break-after:page;border:0;background:none;padding:0}}`
+const raMucLuc = (ds, esc) => {
+  const phan = []
+  for (const m of ds) { if (m.cap === 1 || !phan.length) phan.push({ dau: m.cap === 1 ? m : null, muc: [] }); if (m.cap !== 1) phan[phan.length - 1].muc.push(m) }
+  const dong = (m) => { const t = m.ten.match(/^(\d+(?:\.\d+)*)\.\s+(.*)$/); return `<li><a href="#${m.id}">${t ? `<i>${t[1]}.</i><span>${esc(t[2])}</span>` : `<span>${esc(m.ten)}</span>`}<u data-trang="${m.id}"></u></a></li>` }
+  return `<nav class="muc-luc"><b>MỤC LỤC</b><div class="ml-cot">${phan.map(p => `<div class="ml-phan">${p.dau ? `<a href="#${p.dau.id}">${esc(p.dau.ten)}<u data-trang="${p.dau.id}"></u></a>` : ''}<ol>${p.muc.map(dong).join('')}</ol></div>`).join('')}</div></nav>\n`
+}
 
 export function dungSoTay(ch) {
 const HINH = ch.hinh ?? {}
@@ -63,13 +84,16 @@ let hinhCho = null
 let rongCho = null, anhRongCho = null, coAnh = false, coPa = false
 // Phần 4 (công thức hình tròn) gọn 2 trang (Thùy 06/12): hình nhỏ lại, trang 1 = 4.1–4.3, trang 2 = 4.4 Vành khăn + 4.5 Viên phân.
 let phanGon = false
+// Mục lục (chỉ khi cấu hình bật mucLuc): mỗi tiêu đề Phần / mục nhận một id để mục lục trỏ tới. Không bật ⇒ HTML y như cũ.
+const dsMucLuc = []
+const neo = (cap, ten) => { if (!ch.mucLuc) return ''; const id = 'm' + (dsMucLuc.length + 1); dsMucLuc.push({ cap, ten, id }); return ` id="${id}"` }
 const ra = (khoiHtml) => { if (hinhCho) { html += `<div class="hang${phanGon ? ' gon' : ''}"><div class="trai">${khoiHtml}</div><div class="phai">${hinhCho}</div></div>`; hinhCho = null } else html += khoiHtml }
 // Hình CHÈN GÓC TRÊN BÊN PHẢI lời giải (float): lời giải dài hơn hình thì phần dưới hình chạy full dòng như thường (Thùy 05/12).
 // .giu = khối GIỮ CHỖ vô hình cao đúng bằng hình (padding % tính theo bề rộng ⇒ cao = rộng hình × cao/rộng viewBox), tự trừ lại bằng margin âm
 // nên không chiếm chỗ. Bản in: nó không được cắt ⇒ chỗ bắt đầu lời giải không đủ cao cho hình thì lời giải sang trang mới cùng hình;
 // còn lời giải dài thì vẫn được chia 2 trang (Thùy 06/12: "sang trang vô tội vạ… một bài chia 2 phần ở 2 trang vẫn ok").
 const tiLe = (svg) => { const d = svg.match(/data-tl="([0-9.]+)"/); if (d) return Number(d[1]); const v = svg.match(/viewBox="([^"]*)"/); if (!v) return 0.8; const [, , w, h] = v[1].trim().split(/s+/).map(Number); return h / w }
-const raGiai = (giaiHtml) => { if (hinhCho) { html += `<div class="giai" style="--tl:${tiLe(hinhCho).toFixed(4)}${rongCho ? `;--w:min(40%,${rongCho}px)` : ''}"><div class="giu"></div><div class="hinh-phai">${hinhCho}</div>${giaiHtml}</div>`; hinhCho = null; rongCho = null } else html += giaiHtml }
+const raGiai = (giaiHtml) => { if (hinhCho) { const dw = hinhCho.match(/<svg[^>]*\sdata-w="(\d+)"/); html += `<div class="giai" style="--tl:${tiLe(hinhCho).toFixed(4)}${rongCho ? `;--w:min(40%,${rongCho}px)` : dw ? `;--w:${dw[1]}%` : ''}"><div class="giu"></div><div class="hinh-phai">${hinhCho}</div>${giaiHtml}</div>`; hinhCho = null; rongCho = null } else html += giaiHtml }
 const xaHinh = () => { if (hinhCho) { html += `<div class="hinh">${hinhCho}</div>`; hinhCho = null } }
 // Bản in: tiêu đề bài toán (### ) + Đề bài + câu đầu tiên gói trong .dau-bai — không để tiêu đề / đề / khung câu đứng trơ cuối trang.
 let viTriH3 = -1, choDongDauBai = false
@@ -205,8 +229,8 @@ const thieuThe = []
 for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean)) {
   const dong = doan.split('\n')
   // Thùy 05/12: khung ##VD gọi là "Câu", số đếm NỐI TIẾP cả sổ tay — không đếm lại khi sang phần / mục mới.
-  if (doan.startsWith('# ')) { xaHinh(); phanGon = !!ch.phanGon?.(doan.slice(2)); html += `<h1>${esc(doan.slice(2))}</h1>`; continue }
-  if (doan.startsWith('### ')) { xaHinh(); viTriH3 = html.length; html += `<h3${phanGon && ch.sangTrang?.(doan.slice(4)) ? ' class="sang-trang"' : ''}>${esc(doan.slice(4))}</h3>`; continue }
+  if (doan.startsWith('# ')) { xaHinh(); phanGon = !!ch.phanGon?.(doan.slice(2)); html += `<h1${neo(1, doan.slice(2))}>${esc(doan.slice(2))}</h1>`; continue }
+  if (doan.startsWith('### ')) { xaHinh(); viTriH3 = html.length; html += `<h3${neo(3, doan.slice(4))}${phanGon && ch.sangTrang?.(doan.slice(4)) ? ' class="sang-trang"' : ''}>${esc(doan.slice(4))}</h3>`; continue }
   // Thùy 06/12: phần Hình đếm câu RIÊNG với phần Đại — dòng [ĐẾM CÂU LẠI] ngay dưới tiêu đề Phần ⇒ câu kế tiếp là Câu 1.
   if (doan === '[ĐẾM CÂU LẠI]') { soVd = 0; continue }
   const mh = doan.match(/^\[HÌNH: ([a-z0-9-]+)\]/)
@@ -302,11 +326,11 @@ p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1em}
 .katex .mathnormal{font-family:"Times New Roman",serif;font-style:italic}.katex .mord:not(.mathnormal):not(.accent),.katex .mathrm,.katex .text{font-family:"Times New Roman",serif}
 /* 	ext{…} tiếng Việt: KaTeX tách "ố" = o + dấu và tự đặt dấu theo số đo phông KaTeX ⇒ đổi phông là dấu lệch (trang 15, bảng). Giữ phông KaTeX cho chữ trong 	ext. */
 .katex .text,.katex .text .mord{font-family:KaTeX_Main,"Times New Roman",serif !important}.katex .vn{font-family:"Times New Roman",serif !important;font-style:normal;white-space:nowrap}
-${coAnh || coPa ? CSS_THEM : ''}</style></head><body>
+${coAnh || coPa ? CSS_THEM : ''}${ch.mucLuc ? CSS_MUC_LUC : ''}</style></head><body>
 <div class="bia"><b>${ch.biaTieuDe}</b><span>${ch.biaPhu}</span></div>
-${html}
+${ch.mucLuc ? raMucLuc(dsMucLuc, esc) : ''}${html}
 </body></html>`
-writeFileSync(join(thuMuc, ch.nguon[0].trim().replace(/\.md$/, '.html')), trang, 'utf8')
+writeFileSync(join(thuMuc, ch.canh ?? ch.nguon[0].trim().replace(/\.md$/, '.html')), trang, 'utf8')
 // Bản thứ hai ở reports/ để mở qua máy chủ xem thử 'reports' (cổng 5291) — khung xem file không mở được file lớn.
 writeFileSync(join(dirname(fileURLToPath(import.meta.url)), '../../reports/' + FILE_RA), trang, 'utf8')
 console.log('Đã dựng', FILE_RA, '—', (nguon.match(/^##VD/gm) || []).length, 'ví dụ,', (nguon.match(/^### /gm) || []).length, 'mục,', loiCt.length, 'công thức lỗi')
