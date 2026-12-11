@@ -84057,3 +84057,8 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 ## 2026-12-11 — Màn duyệt đề: lời giải mặc định KHÔNG hiện Hướng dẫn, hình lời giải lên TRÊN (Thùy "Lời giải bài hình mặc định ko hiện phần hướng dẫn, và hình hiện trên cùng thay vì dưới cùng như hiện tại") + luật lượng giác có hình
 - `LoiGiaiDuyet` (src/screens/kho/ui.tsx) dùng lại `LoiGiaiXem`: tab mặc định 📝 Lời giải, không nhớ lựa chọn (💡 Hướng dẫn bấm mới xem); hình: khuôn Bước ⇒ góc trên phải, kiểu cũ ⇒ ảnh đặt trước lời giải. KhoDeThi bảng duyệt dùng nó. App: HHC011383 (đề cương Nguyễn Du phần Hình) hình trên cùng, tab Lời giải.
 - Thùy: "Thực ra vấn đề gốc của claude là nhận định sai: Các bài toán lượng giác có hình, thì tính là Hình giải tích, ko tính là Hình" — luật đã có từ 15/11 (spec-giai-bai Phần B K9 Phân kho), lô đề cương K9 nhập 03/11 nên chưa theo. Ghi nhắc vào dòng luật. 2 trạm Sonnet đối chiếu lại 451 câu Hình K9 cuối kì (kết quả `kho-rules/hinh/lo/k9-ck1-mo-hinh/kho-*.json`) — CHƯA chuyển câu nào, chờ Thùy.
+
+## 2026-12-11 — Chuyển 144 câu Hình K9 cuối kì sang đúng kho (Thùy "Chuyển 144 câu")
+- Theo kết quả đối chiếu Sonnet (`kho-*.json`, chỉ câu `chac=cao`): 133 câu → Hình giải tích (lượng giác, bài thực tế đo đạc), 11 câu → Đại số (cực trị bối cảnh hình, giải thuần đại số). Mỗi câu một giao dịch qua `fn_de_thi_cau_chuyen_kho` với quyền Thùy.
+- Kết quả: 144/144, 0 lỗi; 10 câu cũ GIỮ (đã dùng ở BTVN/ET/app, bỏ duyệt), 134 câu cũ vào kho rác. Kiểm: đề thi / đề cương còn trỏ mã cũ = 0, mã mới có trong đề 144/144 (hgt 133 · dai 11). Sổ mã cũ → mới: `kho-rules/hinh/lo/k9-ck1-mo-hinh/chuyen-kho-1112.json`.
+- 20 câu phân vân (12 hgt · 8 dai) để nguyên ở Hình — Thùy tự quyết bằng ⇄ trên màn.
