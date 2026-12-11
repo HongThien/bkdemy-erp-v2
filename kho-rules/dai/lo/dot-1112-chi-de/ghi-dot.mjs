@@ -1,7 +1,7 @@
 // ghi-dot.mjs — BƯỚC 1 (spec-giai-bai §C0, Thùy 11/12): ghi các đề CHỈ-ĐỀ của đợt 11/12 vào Kho đề thi.
 //
 //   node kho-rules/dai/lo/dot-1112-chi-de/ghi-dot.mjs <NHOM> [<MA> …] [--ghi]
-//     NHOM = K5OL | K5CK | TM5 | LTV6 | NTL6 | A7 · không --ghi ⇒ cổng + ghi.mjs chạy thử (ROLLBACK)
+//     NHOM = K5OL | K5CK | TM5 | LTV6 | NTL6 | A7 | K3 | K3L5 | A9 | LMN6 · không --ghi ⇒ cổng + ghi.mjs chạy thử (ROLLBACK)
 //
 // Mỗi đề: tệp soạn kho-rules/dai/lo/dot-1112-chi-de/<NHOM>/<MA>.soan.md · thư mục làm việc <LAM>/<NHOM>/<MA>/ (img/).
 // Script dựng de.boc.json (file + sha256 = vân tay tệp gốc nối mã đề ⇒ mỗi đề con một vân tay, chạy lại báo "đã có"),
@@ -24,13 +24,18 @@ const NGUON = {
   LTV6: { khoi: 6, goc: () => `${LAM}/LTV6/goc.pdf` },
   NTL6: { khoi: 6, goc: () => `${LAM}/NTL6/goc.pdf` },
   A7: { khoi: 7, goc: () => `${LAM}/A7/goc.pdf` },
+  // lượt 2 (11/12 tối): đề cương K3 nhiều đề · Alpha Toán 9 · Lômônôxốp Tây Hà Nội 6
+  K3: { khoi: 3, goc: () => `${LAM}/K3/goc.pdf`, tachTrang: true },
+  A9: { khoi: 9, goc: () => `${LAM}/K9/goc.pdf`, env: { DANG_HINH_K9: 'HH00105' } }, // K9 không có bài "chưa phân dạng" ⇒ câu Hình tạm ở HH00105 Đường tròn, chưa duyệt
+  K3L5: { khoi: 5, goc: () => `${LAM}/K3/goc.pdf`, tachTrang: true }, // tệp K3 kẹp 2 đề lớp 5 ở trang 15–19 ⇒ ghi khối 5
+  LMN6: { khoi: 6, goc: () => `${LAM}/LMN6/goc.pdf` },
 }[NHOM]
-if (!NGUON) { console.error('NHOM phải là K5OL | K5CK | TM5 | LTV6 | NTL6 | A7'); process.exit(2) }
+if (!NGUON) { console.error('NHOM phải là K5OL | K5CK | TM5 | LTV6 | NTL6 | A7 | K3 | K3L5 | A9 | LMN6'); process.exit(2) }
 const thuMucSoan = `${REPO}/kho-rules/dai/lo/dot-1112-chi-de/${NHOM}`
 const ds = readdirSync(thuMucSoan).filter((f) => f.endsWith('.soan.md')).map((f) => f.replace('.soan.md', '')).sort()
   .filter((ma) => !chon.length || chon.includes(ma))
 const sha = (b) => createHash('sha256').update(b).digest('hex')
-const chay = (lenh, ts) => execFileSync(lenh, ts, { cwd: REPO, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] })
+const chay = (lenh, ts) => execFileSync(lenh, ts, { cwd: REPO, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, ...(NGUON.env ?? {}) } })
 
 let loi = 0
 for (const ma of ds) {

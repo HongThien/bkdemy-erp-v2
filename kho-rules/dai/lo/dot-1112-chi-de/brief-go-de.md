@@ -58,3 +58,9 @@ Sửa tới khi "✔ đạt cổng". Viết tệp có LaTeX bằng công cụ Wr
 
 ## Báo lại (ngắn)
 Mỗi đề: mã · tên · số câu (TN / tự luận) · số hình · chỗ Chưa chắc / Ghi chú · cổng ✔. Không tóm tắt nội dung câu.
+
+## Phụ lục lượt 2 (11/12 tối) — khối 3 và khối 9
+- **Khối 3 (tiểu học):** như khối 5 — mọi câu `kho=dai`, dấu nhân `\times`, chia `:`. `--khoi 3` khi chạy cổng.
+- **Khối 9:** dấu nhân `\cdot` (KHÔNG `\times`, KHÔNG dấu chấm làm dấu nhân). `kho`: đại số, căn thức, phương trình, hệ, bất phương trình, hàm số $y=ax^2$, bài toán lời văn / thực tế không hình ⇒ `dai`; **chu vi / diện tích hình tròn, độ dài cung, diện tích hình quạt / hình viên phân / hình vành khuyên** ⇒ `hgt`; các câu Hình khác (đường tròn, tiếp tuyến, góc ở tâm, góc nội tiếp, tứ giác nội tiếp, đường tròn ngoại tiếp / nội tiếp tam giác, tỉ số lượng giác, hệ thức cạnh – góc) ⇒ `hinh_hoc`. Bài Hình nhiều ý a) b) c) **giữ MỘT câu** (bước 1). `--khoi 9` khi chạy cổng.
+- Ảnh chụp có vết khoanh đáp án của học sinh: KHÔNG chép, KHÔNG ghi đáp án đã khoanh.
+- Máy này PIL hỏng: cắt hình bằng `pdftoppm -r 200 -f <tr> -l <tr> -x <x> -y <y> -W <w> -H <h> -png -singlefile goc.pdf img/<tên>` (toạ độ theo ảnh 200 dpi).
