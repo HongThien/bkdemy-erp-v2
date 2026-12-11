@@ -713,6 +713,19 @@ function DocBdm({ full, bdm, nguon, gv, scope, lt = true, onlyBuoiId, perHS = fa
                     <CauFlow items={cauItemsDs(caus(n.chua_phan!.caus))} />
                   </Fragment>
                 )}
+                {/* BTVN của nhóm (11/12): bản cũ in thành phiếu riêng cuối phần khi "Toàn bộ"; danh sách in ngay dưới nhóm. "Chỉ BTVN" vẫn đi phiếu BtvnSheet. */}
+                {scope === 'all' && (n.btvn?.caus.length ?? 0) > 0 && (
+                  <Fragment>
+                    <h4 className="pv-cd-h pv-cd-dang">Bài tập về nhà</h4>
+                    <CauFlow items={cauItemsDs(caus(n.btvn!.caus))} />
+                  </Fragment>
+                )}
+              </Fragment>
+            ))}
+            {scope === 'all' && (b.on_tap ?? []).filter((o) => o.caus.length).map((o) => (
+              <Fragment key={o.phan_id}>
+                <h4 className="pv-cd-h pv-cd-dang">{o.lui_bac ? 'Luyện lại' : 'Ôn tập'}{o.ten ? <>: <TenCT ten={o.ten} /></> : null}</h4>
+                <CauFlow items={cauItemsDs(caus(o.caus))} />
               </Fragment>
             ))}
             {(b.chua_khop?.caus.length ?? 0) > 0 && (
@@ -1467,11 +1480,13 @@ const CONTENT_CSS = `
 .pv-doc-cd .gtbk-mh{min-height:0;padding:4mm 6mm;margin:1mm 0 3mm}
 .pv-doc-cd .gtbk-mh-title{font-size:18pt}
 .pv-cd-phan{break-before:auto}
-.pv-cd-h{break-after:avoid;break-inside:avoid}
-.pv-cd-chude{font-size:15px;font-weight:800;color:#fff;background:var(--pv-accent,#E91E8C);padding:3px 10px;border-radius:5px;margin:12px 0 4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-/* Thùy 11/12: tiêu đề NHÓM có khung (nền nhạt + viền) · DẠNG không khung nhưng chữ to hơn. */
-.pv-cd-nhom{font-size:14.5px;font-weight:800;color:#1b6fa8;background:#eef6fc;border:1px solid #bfdcf1;border-radius:6px;padding:3px 10px;margin:10px 0 2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.pv-cd-dang{font-size:15px;font-weight:700;color:#203454;margin:6px 0 0}
+/* ⚠ KHÔNG break-after:avoid ở tiêu đề chuyên đề (11/12): chuỗi chủ đề → nhóm → dạng → nguồn câu đều "avoid" ⇒ paged.js "Layout repeated at <h4>"
+   rồi BỎ phần đuôi (Chuyên đề Đại số ôn thi HKI K8: mất 55/246 câu). Tiêu đề kẹt cuối trang do hậu kỳ xử (timTieuDeMoCoi → pv-ngat trước cụm tiêu đề). */
+.pv-cd-h{break-inside:avoid}
+.pv-cd-chude{font-size:18px;font-weight:800;color:#fff;background:var(--pv-accent,#E91E8C);padding:3px 10px;border-radius:5px;margin:12px 0 4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+/* Thùy 11/12: tiêu đề NHÓM có khung (nền nhạt + viền) · DẠNG không khung nhưng chữ to hơn — bằng cỡ chữ đề (17px), đậm. */
+.pv-cd-nhom{font-size:17px;font-weight:800;color:#1b6fa8;background:#eef6fc;border:1px solid #bfdcf1;border-radius:6px;padding:3px 10px;margin:10px 0 2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pv-cd-dang{font-size:17px;font-weight:800;color:#203454;margin:6px 0 0}
 .pv-doc-cd .pv-cau{margin:6px 0;break-inside:auto}
 .pv-doc-cd .pv-cau .pv-math:first-child{break-after:avoid}
 .pv-title{font-size:25px;font-weight:800;color:#23272b}
