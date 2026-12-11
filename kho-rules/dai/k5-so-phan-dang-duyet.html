@@ -1,0 +1,747 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>K5 — Sổ phân dạng: chờ Thùy duyệt</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css"><script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})"></script>
+<style>:root{--bg:#f6f7f9;--c:#fff;--t:#1b1f24;--m:#5b6573;--b:#d9dee5;--a:#1f5fbf;--ok:#1a7f4b}@media(prefers-color-scheme:dark){:root{--bg:#14171b;--c:#1d2127;--t:#e8ebef;--m:#9aa5b1;--b:#333a43;--a:#7fb0ff;--ok:#5fcf93}}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.55 system-ui,sans-serif}main{max-width:1000px;margin:0 auto;padding:16px 16px 150px}h1{font-size:22px}h2{font-size:20px;color:var(--a);margin:0 0 6px}h3{font-size:16px;margin:16px 0 6px}h4{font-size:15px;margin:12px 0 4px;color:var(--a)}
+.cd{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:0 0 18px}.q{border:1px solid var(--b);border-radius:10px;padding:8px 12px;margin:0 0 10px}.mt{border:2px solid var(--a)}.q.xong{border-color:var(--ok);border-width:2px}
+.lab{color:var(--m);font-size:14px}.m{color:var(--m);font-size:14px}.o{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px}.o label{cursor:pointer}.gc{width:100%;box-sizing:border-box;margin-top:6px;padding:6px 8px;border:1px solid var(--b);border-radius:6px;background:var(--bg);color:var(--t)}
+details{margin-top:10px}summary{cursor:pointer;color:var(--a)}.md{font-size:14.5px}.li{margin:2px 0}code{font-size:13px;background:var(--bg);padding:0 4px;border-radius:4px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--c);border-top:2px solid var(--a);padding:8px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.bar button{background:var(--a);color:#fff;border:0;border-radius:8px;padding:8px 14px;font-size:15px;cursor:pointer}textarea{width:100%;height:90px}</style></head><body><main>
+<h1>K5 — Sổ phân dạng (đọc bản đồ một lần, trạm chỉ đọc sổ)</h1>
+<p class="m">Mỗi chủ đề: <b>Ranh giới đề xuất</b> (chỗ hai dạng chồng nhau — chị chốt một lần, mọi trạm theo) · <b>Kiểu bài chưa có dạng</b> (thấy ở đề thi thật). Phần gập là nội dung sổ để tra. Chưa ghi DB, chưa sửa bản đồ.</p>
+<section class="cd"><h2>Phép toán với các số (NCD00228)</h2>
+<h3>Ranh giới đề xuất (15)</h3><div class="q" data-k="NCD00228-C1" data-nhan="NCD00228 · C1 · Tìm hai số biết tổng và hiệu (khâu chính)"><div class="t"><b>C1. Tìm hai số biết tổng và hiệu (khâu chính)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02080</code> (mô tả: "kể cả bài tìm hai số khi biết tổng và hiệu", ví dụ 2) vs NCD00229 <code>NDB03594</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00229 <code>NDB03594</code> (<code>NDB03595</code> / <code>NDB03596</code> khi tổng ẩn qua chu vi / trung bình cộng); <code>NDB02080</code> không nhận tổng–hiệu</b><br><span class="lab">Vì sao:</span> Chủ đề Sơ đồ có dạng mang đúng tên kiểu bài; giữ cả hai thì hai sổ viết ngược nhau. <b>Bản đồ tự mâu thuẫn</b> — đề nghị bỏ cụm "kể cả tổng hiệu" khỏi mô tả <code>NDB02080</code><br><span class="lab">Câu chứng:</span> <span class="m">T105000000188 (máy cao 02080)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C2" data-nhan="NCD00228 · C2 · Trung bình cộng kèm tỉ / hiệu"><div class="t"><b>C2. Trung bình cộng kèm tỉ / hiệu</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02671</code> (mô tả: "kết hợp với tổng – hiệu") vs NCD00229 <code>NDB01856</code>, <code>NDB03596</code><br><span class="lab">Đề xuất:</span> <b>Cho TBC hai số + tỉ ⇒ <code>NDB01856</code>; + hiệu ⇒ <code>NDB03596</code>; TBC còn lại (tính TBC, tìm số hạng, hơn kém TBC) ⇒ <code>NDB02671</code></b><br><span class="lab">Vì sao:</span> Như #1, khâu quyết định là sơ đồ tổng–tỉ / tổng–hiệu. <b>Bản đồ tự mâu thuẫn</b><br><span class="lab">Câu chứng:</span> <span class="m">T105000000528 (ở lại 02671), T105000000041</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C3" data-nhan="NCD00228 · C3 · Lời văn có kiến thức đặc trưng nhưng số liệu số thập phân"><div class="t"><b>C3. Lời văn có kiến thức đặc trưng nhưng số liệu số thập phân</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02089</code>, <code>NDB02671</code>, <code>NDB02674</code> (đứng trước) vs <code>NDB02115</code> (đứng sau)<br><span class="lab">Đề xuất:</span> <b>Kiến thức đặc trưng (phân số của số, tìm cả, TBC, %, tỉ lệ bản đồ) thắng loại số — NGOẠI LỆ của "dạng sau thắng"; <code>NDB02115</code> / <code>NDB02080</code> chỉ nhận lời văn không có kiến thức đặc trưng</b><br><span class="lab">Vì sao:</span> Nhãn người: 3 câu số thập phân vào 02089, 2 câu vào 02671<br><span class="lab">Câu chứng:</span> <span class="m">T105000000123, 303, 323 (người 02089); T105000000041, 322 (người 02671)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C4" data-nhan="NCD00228 · C4 · Hỗn số ↔ số thập phân"><div class="t"><b>C4. Hỗn số ↔ số thập phân</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02092</code> vs <code>NDB02098</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02098</code></b><br><span class="lab">Vì sao:</span> Mô tả 02098 nêu đích danh "hỗn số sang số thập phân và ngược lại"; mô tả 02092 không có số thập phân; dạng sau. Hai nhãn người lệch — đề nghị sửa nhãn<br><span class="lab">Câu chứng:</span> <span class="m">T105000000003, T105000000027 (người 02092)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C5" data-nhan="NCD00228 · C5 · Phân số (mẫu 5, 25, 40…) viết thành số thập phân"><div class="t"><b>C5. Phân số (mẫu 5, 25, 40…) viết thành số thập phân</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02091</code> (mô tả có "rồi viết thành số thập phân") vs <code>NDB02098</code><br><span class="lab">Đề xuất:</span> <b>Đích là số thập phân ⇒ <code>NDB02098</code>; <code>NDB02091</code> chỉ khi dừng ở phân số thập phân</b><br><span class="lab">Vì sao:</span> Dạng sau thắng; nhãn người T1050000001910 ($\frac{19}{5}$ → STP) vào 02098. <b>Mô tả hai dạng chồng nhau</b><br><span class="lab">Câu chứng:</span> <span class="m">T105000000393 (máy cao 02091 → 02098); T105000000829 (người 02091, ở lại)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C6" data-nhan="NCD00228 · C6 · Chọn số lớn / bé nhất trong nhóm số thập phân"><div class="t"><b>C6. Chọn số lớn / bé nhất trong nhóm số thập phân</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02099</code> vs <code>NDB02101</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02099</code>; <code>NDB02101</code> chỉ khi xếp thứ tự cả dãy hoặc tìm số nằm giữa</b><br><span class="lab">Vì sao:</span> 3 nhãn người; khớp <code>NDB02073</code> (STN) gồm "số lớn nhất – bé nhất"<br><span class="lab">Câu chứng:</span> <span class="m">T105000000016, T1050000001739, 1907 (người 02099); T105000000515 (máy cao 02101 → 02099)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C6" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C7" data-nhan="NCD00228 · C7 · Đổi số đo diện tích có kết quả số thập phân"><div class="t"><b>C7. Đổi số đo diện tích có kết quả số thập phân</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02103</code> vs NCD00235 <code>NDB02141</code> / <code>NDB02143</code><br><span class="lab">Đề xuất:</span> <b>Hai tên đơn vị → một đơn vị dạng số thập phân, hoặc đề nói rõ "số thập phân" ⇒ <code>NDB02103</code>; một tên đơn vị, so sánh / chọn số đo, đáp số phân số ⇒ NCD00235</b><br><span class="lab">Vì sao:</span> Khớp cả 3 nhãn người ở hai chủ đề<br><span class="lab">Câu chứng:</span> <span class="m">T105000000140 (người 02103); T1050000001912, T105110103022 (người 02143)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C7" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C7" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C7" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C8" data-nhan="NCD00228 · C8 · Đổi / so sánh số đo độ dài, khối lượng khác đơn vị"><div class="t"><b>C8. Đổi / so sánh số đo độ dài, khối lượng khác đơn vị</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02102</code> vs NCD00235 <code>NDB02142</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02102</code>; <code>NDB02142</code> chỉ bài thực hành đo phòng, lát nền nhiều bước (theo mô tả)</b><br><span class="lab">Vì sao:</span> NCD00235 không có dạng đổi độ dài / khối lượng; mô tả 02142 là lát nền. Hai nhãn người vào 02142 lệch mô tả — đề nghị sửa nhãn (báo trạm viết sổ NCD00235)<br><span class="lab">Câu chứng:</span> <span class="m">T105000000186 (người 02102); T105000000085, T105000000148 (người 02142, ở tệp NCD00235)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C8" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C8" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C8" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C9" data-nhan="NCD00228 · C9 · Nhân số thập phân với 10, 100, 0,1, 0,01…"><div class="t"><b>C9. Nhân số thập phân với 10, 100, 0,1, 0,01…</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02113</code> vs <code>NDB02108</code> (đứng sau)<br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02113</code> — ngoại lệ "dạng sau thắng"</b><br><span class="lab">Vì sao:</span> Mô tả 02113 "tính nhẩm, không đặt tính"; 3 nhãn người<br><span class="lab">Câu chứng:</span> <span class="m">T1050000001933, 1936, 1938 (người 02113); T105000000290, 516</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C9" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C9" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C9" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C10" data-nhan="NCD00228 · C10 · Phép tính với %"><div class="t"><b>C10. Phép tính với %</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02121</code> (mô tả gồm cả nhân, chia) vs <code>NDB03598</code>, <code>NDB03599</code><br><span class="lab">Đề xuất:</span> <b>CHỈ cộng, trừ ⇒ <code>NDB02121</code>; CHỈ nhân, chia ⇒ <code>NDB03598</code>; có cả hai loại ⇒ <code>NDB03599</code></b><br><span class="lab">Vì sao:</span> Theo tên ba dạng; mô tả 02121 viết trước khi có 03598 / 03599. <b>Bản đồ tự mâu thuẫn</b><br><span class="lab">Câu chứng:</span> <span class="m">T105000000409 (PA đúng là phép cộng ⇒ 02121)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C10" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C10" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C10" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C11" data-nhan="NCD00228 · C11 · Lời văn phần trăm"><div class="t"><b>C11. Lời văn phần trăm</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02119</code> / <code>NDB02120</code> vs <code>NDB03600</code> / <code>NDB03601</code> (đều không mô tả)<br><span class="lab">Đề xuất:</span> <b>Tính thẳng hoặc lời văn MỘT khâu % (thêm được một bước cộng / trừ với giá gốc) ⇒ 02119 / 02120; lời văn ≥2 khâu %, hoặc phải tính toàn thể / phần còn lại trước ⇒ 03600 / 03601</b><br><span class="lab">Vì sao:</span> Ví dụ bản đồ của 02119 / 02120 đã là lời văn một khâu (giảm giá); "dạng sau thắng" thuần sẽ rút hết lời văn khỏi 02119 / 02120<br><span class="lab">Câu chứng:</span> <span class="m">— (T105000000597, 603 tính thẳng, ở lại 02119)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C11" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C11" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C11" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C12" data-nhan="NCD00228 · C12 · Tìm thành phần chưa biết ($x$, ô trống)"><div class="t"><b>C12. Tìm thành phần chưa biết ($x$, ô trống)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> trống vs dạng phép tính<br><span class="lab">Đề xuất:</span> <b>⇒ dạng của phép tính đó theo loại số và số phép: một phép phân số <code>NDB02085</code>, ≥2 phép <code>NDB02086</code>; số thập phân <code>NDB02107</code> / <code>NDB02108</code> / <code>NDB02109</code> / <code>NDB02110</code>; hỗn số <code>NDB02094</code>–<code>NDB02096</code>; STN <code>NDB02076</code> / <code>NDB02077</code></b><br><span class="lab">Vì sao:</span> Nhãn người T105000000208 vào 02085; bản đồ chưa có dạng tìm x (mục D)<br><span class="lab">Câu chứng:</span> <span class="m">T105000000208 (người 02085); T105000000211, 460, 503, 832, 847 (trống)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C12" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C12" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C12" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C13" data-nhan="NCD00228 · C13 · Bài nhiều ý / Đúng–Sai trộn loại số hoặc phép (đặt tính, tính nhẩm, biểu thức, thuận tiện, bảng tỉ lệ bản đồ)"><div class="t"><b>C13. Bài nhiều ý / Đúng–Sai trộn loại số hoặc phép (đặt tính, tính nhẩm, biểu thức, thuận tiện, bảng tỉ lệ bản đồ)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> nhiều dạng cùng kỹ năng<br><span class="lab">Đề xuất:</span> <b><code>vua</code>; <code>dang</code> = dạng có nhiều ý nhất (hoà ⇒ dạng đứng sau trong bản đồ), <code>dang2</code> = dạng nhiều ý thứ hai</b><br><span class="lab">Vì sao:</span> Luật chung 6; luật cụ thể để hai trạm chọn giống nhau<br><span class="lab">Câu chứng:</span> <span class="m">T1050000001588, 1304, 1591, 1595, 1660, 1599, 1306, 1589, 1596, 1662, 1592, 1600, 1661, 1028, 1029, 1080, 1288, 1573, 1652, 1292</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C13" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C13" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C13" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C14" data-nhan="NCD00228 · C14 · Thí nghiệm lặp lại (lấy kẹo, tung xu) hỏi tỉ số số lần"><div class="t"><b>C14. Thí nghiệm lặp lại (lấy kẹo, tung xu) hỏi tỉ số số lần</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02116</code> vs NCD00231 <code>NDB02795</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00231 <code>NDB02795</code></b><br><span class="lab">Vì sao:</span> Mô tả 02795 nêu đích danh "lấy … kẹo"; nhãn người lệch — đề nghị sửa nhãn<br><span class="lab">Câu chứng:</span> <span class="m">T105000000346 (người 02116)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C14" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C14" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C14" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00228-C15" data-nhan="NCD00228 · C15 · Biểu đồ cột / bảng rồi tính tỉ số %"><div class="t"><b>C15. Biểu đồ cột / bảng rồi tính tỉ số %</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02117</code> vs NCD00231 <code>NDB02137</code><br><span class="lab">Đề xuất:</span> <b>Khâu chính tính tỉ số % / tìm % ⇒ ở đây; đọc, so sánh, cộng trừ số trong bảng ⇒ <code>NDB02137</code>; biểu đồ quạt ⇒ <code>NDB02138</code></b><br><span class="lab">Vì sao:</span> Chủ đề theo cách giải (luật chung 1)<br><span class="lab">Câu chứng:</span> <span class="m">T1050000001052 (máy vừa 02117)</span></div>
+<div class="o"><label><input type="radio" name="NCD00228-C15" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00228-C15" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00228-C15" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (1)</h3><div class="q" data-k="NCD00228-D1" data-nhan="NCD00228 · D1 · Tìm thành phần chưa biết (tìm $x$) với phân số, số thập phân"><div class="t"><b>D1. Tìm thành phần chưa biết (tìm $x$) với phân số, số thập phân</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> "Tìm $x$", ô trống / "……" đứng trong phép tính có kết quả cho sẵn; giải bằng phép tính ngược<br><span class="lab">Câu chứng:</span> <span class="m">T105000000211, 460, 503, 832, 847</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB02085</code> / <code>NDB02086</code> / <code>NDB02107</code> (tạm theo C#12)</div>
+<div class="o"><label><input type="radio" name="NCD00228-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00228-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00228-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00228-D1" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: đề hỏi về chính CON SỐ hoặc PHÉP TÍNH với số tự nhiên · phân số · hỗn số · số thập phân · tỉ số / tỉ số phần trăm · tỉ lệ bản đồ $1:n$ — đọc, viết, hàng, so sánh, sắp xếp, làm tròn, lập số, đổi cách viết (phân số ↔ hỗn số ↔ số thập phân ↔ %), viết số đo độ dài / khối lượng / dung tích thành số thập phân, đặt tính, biểu thức, tính thuận tiện, tìm thành phần chưa biết.</div>
+<div class="li" style="margin-left:0px">• Thuộc cả bài LỜI VĂN mà khâu giải là: các phép tính thường · tìm phân số của một số · tìm một số biết phân số của nó · trung bình cộng thuần · phần trăm · tỉ lệ bản đồ (kể cả khi sau đó tính chu vi / diện tích thật).</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Tìm hai (ba) số biết tổng–tỉ, hiệu–tỉ (sơ đồ phần bằng nhau), cho–nhận, cùng tăng–giảm ⇒ NCD00229 (<code>NDB01854</code>, <code>NDB02126</code>, <code>NDB01855</code>–<code>NDB01858</code>, <code>NDB02127</code>, <code>NDB03592</code>, <code>NDB03593</code>, <code>NDB02125</code>, <code>NDB03597</code>).</div>
+<div class="li" style="margin-left:18px">• Tìm hai số biết TỔNG và HIỆU (khâu chính là tổng–hiệu, kể cả số liệu là số đo) ⇒ NCD00229 <code>NDB03594</code> (ẩn tổng qua chu vi HCN <code>NDB03595</code>, qua trung bình cộng <code>NDB03596</code>). (C#1)</div>
+<div class="li" style="margin-left:18px">• Cho trung bình cộng của hai số kèm TỈ ⇒ NCD00229 <code>NDB01856</code>; kèm HIỆU ⇒ NCD00229 <code>NDB03596</code>. Trung bình cộng còn lại ⇒ ở đây <code>NDB02671</code>. (C#2)</div>
+<div class="li" style="margin-left:18px">• Vận tốc, quãng đường, thời gian chuyển động ⇒ NCD00230. Số đo THỜI GIAN (cộng trừ, đổi giờ–phút, nhân chia, so sánh) ⇒ NCD00235 (<code>NDB02128</code>–<code>NDB02131</code>).</div>
+<div class="li" style="margin-left:18px">• Đọc / hoàn thiện bảng số liệu, đọc biểu đồ cột rồi so sánh, cộng trừ ⇒ NCD00231 (<code>NDB02136</code>, <code>NDB02137</code>); biểu đồ QUẠT TRÒN ⇒ NCD00231 <code>NDB02138</code>; thí nghiệm lặp lại (tung xu, gieo xúc xắc, lấy kẹo / bút, vòng quay) — tỉ số số lần ⇒ NCD00231 <code>NDB02795</code> (C#14). Bảng / biểu đồ cột chỉ là nguồn số, khâu chính tính tỉ số % hay tìm % ⇒ ở đây (C#15).</div>
+<div class="li" style="margin-left:18px">• Chu vi, diện tích, thể tích hình (tam giác, hình thang, hình tròn, diện tích HCN thực tế, hình hộp, lập phương) ⇒ NCD00232, kể cả số liệu là số thập phân. Ngoại lệ: đề có tỉ lệ bản đồ $1:n$ ⇒ ở đây <code>NDB02123</code> / <code>NDB02122</code> (nhãn người). Chu vi HCN đơn giản trong bài lời văn số thập phân ⇒ ở đây <code>NDB02115</code> (ví dụ bản đồ).</div>
+<div class="li" style="margin-left:18px">• Đổi đơn vị DIỆN TÍCH một tên đơn vị, so sánh / sắp xếp / chọn số đo diện tích, kết quả là phân số ⇒ NCD00235 <code>NDB02141</code> (chỉ km², ha, m²) / <code>NDB02143</code> (có dm², cm², mm²). Ở đây chỉ khi đề đòi viết số đo diện tích HAI tên đơn vị (hoặc nói rõ "số thập phân") thành số thập phân ⇒ <code>NDB02103</code>. (C#7)</div>
+<div class="li" style="margin-left:18px">• Đổi đơn vị THỂ TÍCH m³, dm³, cm³ ⇒ NCD00235 (<code>NDB02144</code>, <code>NDB02145</code>). Bài thực hành đo phòng, lát nền ⇒ NCD00235 <code>NDB02142</code>. Đổi / so sánh số đo ĐỘ DÀI, KHỐI LƯỢNG, DUNG TÍCH (l, ml) về số thập phân ⇒ ở đây <code>NDB02102</code> (C#8).</div>
+
+</div></details>
+<details><summary>Sổ 61 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02071 · 02072 · 02073 · 02074 · 02075 · 02076 · 02077 · 02078 · 02079 · 02080 · 02081 · 02082 · 02083 · 02084 · 02085 · 02086 · 02087 · 02088 · 02089 · 02671 · 02674 · 02090 · 02091 · 02092 · 02093 · 02094 · 02095 · 02096 · 02097 · 02100 · 02106 · 02098 · 02099 · 02101 · 02104 · 02105 · 02102 · 02103 · 02107 · 02110 · 02115 · 02113 · 02108 · 02109 · 02114 · 02111 · 02112 · 02116 · 02117 · 02118 · 02121 · 03598 · 03599 · 02119 · 02120 · 03600 · 03601 · 03053 · 02122 · 02123 · 02124.</p>
+
+<p>Luật chung của sổ:</p>
+<div class="li" style="margin-left:0px">• <b>Loại số chọn nhóm</b>: số tự nhiên → phân số → hỗn số → số thập phân → %. Một biểu thức có hỗn số (không STP, %) ⇒ nhóm hỗn số; có số thập phân lẫn phân số / hỗn số (không phải tính thuận tiện) ⇒ dạng số thập phân (dạng sau).</div>
+<div class="li" style="margin-left:0px">• <b>Số phép tính chọn dạng</b>: đúng MỘT phép ⇒ dạng "đơn lẻ / đặt tính" (đề có nhiều phép rời mỗi phép một ô vẫn là đơn lẻ); ≥2 phép trong một biểu thức ⇒ dạng "biểu thức".</div>
+<div class="li" style="margin-left:0px">• <b>Tính thuận tiện</b>: lệnh "thuận tiện / tính nhanh / hợp lí" ⇒ dạng thuận tiện; lệnh "tính giá trị" mà biểu thức dựng sẵn thừa số chung ở mọi tích hoặc cặp ra số tròn ⇒ vẫn dạng thuận tiện (luật chung 3).</div>
+<div class="li" style="margin-left:0px">• <b>Tìm thành phần chưa biết</b> (tìm $x$, điền số vào ô trống trong phép tính) ⇒ dạng của phép tính đó theo loại số và số phép. (đề xuất, C#12)</div>
+<div class="li" style="margin-left:0px">• <b>Lời văn</b>: kiến thức đặc trưng (phân số của số · tìm cả biết phần · trung bình cộng · % · tỉ lệ bản đồ) thắng loại số; chỉ khi không có kiến thức đặc trưng mới theo loại số (<code>NDB02080</code> STN, <code>NDB02115</code> STP). (đề xuất, C#3)</div>
+<div class="li" style="margin-left:0px">• <b>Câu chọn "phép tính có kết quả lớn / nhỏ nhất"</b>: dạng của phương án ĐÚNG; các phương án thuộc nhiều dạng ⇒ <code>vua</code>.</div>
+<div class="li" style="margin-left:0px">• <b>Bài nhiều ý, kể cả câu "Đúng ghi Đ, sai ghi S" lớp 5</b> (nhập như tự luận nhiều ý — luật chung 6): ý dồn một dạng ⇒ dạng đó <code>cao</code>; ý rải ≥2 dạng ⇒ <code>vua</code>, <code>dang</code> = dạng có nhiều ý nhất (hoà ⇒ dạng đứng sau trong bản đồ), <code>dang2</code> = dạng nhiều ý thứ hai. (đề xuất, C#13)</div>
+
+<h4>Số tự nhiên › Tính chất của số tự nhiên</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02071</b> · Đọc và viết số tự nhiên</div>
+<div class="li" style="margin-left:18px">• Nhận: cho số theo hàng (mấy triệu, mấy trăm nghìn…) hoặc lời đọc ⇒ viết số (hàng thiếu điền 0); cho số ⇒ đọc; viết số thành tổng theo hàng.</div>
+<div class="li" style="margin-left:18px">• Khác: <code>NDB02072</code> khi số cho sẵn, hỏi hàng / lớp / giá trị chữ số · số thập phân ⇒ <code>NDB02100</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Số gồm 8 trăm nghìn, 5 chục nghìn, 4 nghìn, 2 trăm và 7 đơn vị được viết là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02072</b> · Cấu trúc hàng và lớp của số tự nhiên</div>
+<div class="li" style="margin-left:18px">• Nhận: số cho sẵn; hỏi chữ số ở hàng / lớp nào, lớp gồm những chữ số nào, giá trị của một chữ số, số có bao nhiêu chữ số 0.</div>
+<div class="li" style="margin-left:18px">• Khác: số thập phân ⇒ <code>NDB02106</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Cho số $60481925$. Lớp nghìn gồm những chữ số nào? Chữ số 8 có giá trị bao nhiêu?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02073</b> · So sánh số tự nhiên</div>
+<div class="li" style="margin-left:18px">• Nhận: điền $>,&lt;,=$; chọn số lớn nhất / bé nhất trong nhóm số cho sẵn; tìm chữ số thay dấu ? để so sánh đúng.</div>
+<div class="li" style="margin-left:18px">• Khác: lập số từ chữ số ⇒ <code>NDB02074</code> · số thập phân ⇒ <code>NDB02099</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm chữ số lớn nhất thay ? để $7?218&lt;73500$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02074</b> · Tìm số tự nhiên lớn nhất - nhỏ nhất từ các chữ số cho trước</div>
+<div class="li" style="margin-left:18px">• Nhận: cho nhóm chữ số (hoặc điều kiện "các chữ số khác nhau") ⇒ lập số lớn / bé nhất, chẵn / lẻ lớn / bé nhất, đếm số lập được.</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ "số bé nhất có n chữ số", số chẵn / lẻ có n chữ số, không ràng buộc chữ số ⇒ <code>NDB02075</code> · có thẻ dấu phẩy ⇒ <code>NDB02105</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Từ $1,4,6,0,9$ lập số chẵn lớn nhất có 5 chữ số khác nhau.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02075</b> · Ôn tập làm tròn số tự nhiên; số liền trước, liền sau</div>
+<div class="li" style="margin-left:18px">• Nhận: làm tròn đến hàng cho trước; số liền trước / liền sau; số chẵn / lẻ lớn / bé nhất có n chữ số.</div>
+<div class="li" style="margin-left:18px">• Khác: làm tròn số thập phân ⇒ <code>NDB02104</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Làm tròn số $36\,570\,230$ đến hàng triệu.</div>
+
+<h4>Số tự nhiên › Các phép tính với số tự nhiên</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02076</b> · Các phép tính đơn lẻ dạng đặt tính</div>
+<div class="li" style="margin-left:18px">• Nhận: mỗi ô đúng MỘT phép $+,-,\times,:$ với số tự nhiên nhiều chữ số; đặt tính rồi tính. Gồm tìm thành phần chưa biết một phép với số tự nhiên (C#12).</div>
+<div class="li" style="margin-left:18px">• Khác: ≥2 phép ⇒ <code>NDB02077</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đặt tính rồi tính: $5087\times64$; $88200:63$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02077</b> · Tính giá trị của biểu thức hỗn hợp</div>
+<div class="li" style="margin-left:18px">• Nhận: ≥2 phép số tự nhiên (có thể ngoặc); tính theo thứ tự.</div>
+<div class="li" style="margin-left:18px">• Khác: dựng sẵn cặp tròn / thừa số chung ⇒ <code>NDB02078</code> / <code>NDB02079</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(1260-840):7+36\times5$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02078</b> · Tính thuận tiện dạng tổng với số tự nhiên</div>
+<div class="li" style="margin-left:18px">• Nhận: dãy CHỈ cộng, trừ; ghép cặp ra số tròn chục / trăm / nghìn.</div>
+<div class="li" style="margin-left:18px">• Khác: có tích chung thừa số ⇒ <code>NDB02079</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $5872+1245-872-245+650$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02079</b> · Tính thuận tiện dạng tổng tích, hiệu tích với số tự nhiên</div>
+<div class="li" style="margin-left:18px">• Nhận: các tích chung một thừa số nối bằng $+,-$ (số đứng riêng $=\times1$); đặt thừa số chung. Gồm phân số có tử, mẫu là biểu thức tích số tự nhiên phải biến đổi để giản ước (nhãn người T105000000035).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $48\times36+48\times63+48$; $\dfrac{2023\times2022-1}{2021\times2023+2022}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02080</b> · Bài toán thực tế áp dụng các phép tính với số tự nhiên</div>
+<div class="li" style="margin-left:18px">• Nhận: lời văn số liệu số tự nhiên, giải bằng một hay nhiều phép thường (rút về đơn vị, nhiều bước mua bán, chia nhóm).</div>
+<div class="li" style="margin-left:18px">• Khác: phân số của số ⇒ <code>NDB02089</code> · trung bình cộng ⇒ <code>NDB02671</code> · số liệu số thập phân ⇒ <code>NDB02115</code> · khâu chính tổng–hiệu ⇒ NCD00229 <code>NDB03594</code> (mô tả ghi "kể cả tổng hiệu" — C#1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: May 35 bộ quần áo hết 70 m vải; may 60 bộ như thế cần bao nhiêu mét?</div>
+
+<h4>Phân số › Tính chất của phân số</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02081</b> · Nhận biết phân số</div>
+<div class="li" style="margin-left:18px">• Nhận: hình / nhóm vật có phần tô màu, được chọn ⇒ viết phân số chỉ phần đó so với cả (có thể phải trừ để ra số phần).</div>
+<div class="li" style="margin-left:18px">• Khác: "tỉ số của A và B" ⇒ <code>NDB02116</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hộp 12 bi, 5 đỏ, 4 xanh, còn lại vàng. Viết phân số chỉ số bi vàng so với cả hộp.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02082</b> · Quy đồng phân số</div>
+<div class="li" style="margin-left:18px">• Nhận: chỉ đòi viết các phân số về cùng mẫu, chưa hỏi lớn bé.</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi so sánh / sắp xếp ⇒ <code>NDB02084</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Quy đồng mẫu số $\dfrac{5}{12}$ và $\dfrac{7}{18}$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02083</b> · Rút gọn phân số</div>
+<div class="li" style="margin-left:18px">• Nhận: rút gọn đến tối giản; nhận ra phân số tối giản; "$\dfrac35$ là phân số rút gọn của phân số nào"; tử, mẫu là TÍCH, gạch thừa số chung.</div>
+<div class="li" style="margin-left:18px">• Khác: tử, mẫu là tổng / hiệu các tích phải đặt thừa số chung ⇒ <code>NDB02079</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Rút gọn $\dfrac{84}{126}$ đến tối giản.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02084</b> · So sánh phân số sử dụng quy đồng</div>
+<div class="li" style="margin-left:18px">• Nhận: điền dấu, chọn phân số lớn / bé nhất, sắp xếp — kể cả cùng mẫu (nhãn người T105000000840), so với 1; lời văn so sánh nhanh / chậm qua phân số (nhãn người T105000000204).</div>
+<div class="li" style="margin-left:18px">• Khác: số thập phân ⇒ <code>NDB02099</code> / <code>NDB02101</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Sắp xếp $\dfrac34;\dfrac56;\dfrac7{10}$ từ bé đến lớn.</div>
+
+<h4>Phân số › Các phép toán với phân số</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02085</b> · Các phép toán đơn lẻ với phân số</div>
+<div class="li" style="margin-left:18px">• Nhận: đúng MỘT phép giữa hai phân số hoặc phân số với số tự nhiên. Gồm điền phân số vào ô trống trong một phép (nhãn người T105000000208); chọn phép tính có kết quả lớn / nhỏ nhất mà mỗi phương án là một phép phân số.</div>
+<div class="li" style="margin-left:18px">• Khác: ≥2 phép ⇒ <code>NDB02086</code> · có hỗn số ⇒ <code>NDB02094</code> / <code>NDB02095</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\dfrac9{10}:\dfrac65$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02086</b> · Tính giá trị của biểu thức chứa phân số chứa nhiều phép tính</div>
+<div class="li" style="margin-left:18px">• Nhận: ≥2 phép giữa các phân số (ngoặc, số tự nhiên); gồm tìm thành phần chưa biết qua ≥2 phép (C#12).</div>
+<div class="li" style="margin-left:18px">• Khác: có hỗn số ⇒ <code>NDB02096</code> · có số thập phân ⇒ <code>NDB02110</code> · dựng sẵn để tính nhanh ⇒ <code>NDB02087</code> / <code>NDB02088</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\dfrac{27}{48}:\left(\dfrac{10}7-\dfrac58\right)$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02087</b> · Tính thuận tiện dạng tổng với phân số</div>
+<div class="li" style="margin-left:18px">• Nhận: CHỈ cộng, trừ; nhóm cùng mẫu (rút gọn trước) / tổng bằng 1. Gồm dãy tách hiệu $\dfrac1{a\times b}=\dfrac1a-\dfrac1b$ (nhãn người T105000000012, 023, 855).</div>
+<div class="li" style="margin-left:18px">• Khác: có tích chung thừa số ⇒ <code>NDB02088</code> · có số thập phân hoặc % ⇒ <code>NDB02112</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\dfrac{11}{25}+\dfrac{13}{27}+\dfrac{14}{27}+\dfrac{14}{25}$; $\dfrac12+\dfrac16+\dots+\dfrac1{110}$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02088</b> · Tính thuận tiện dạng tổng tích, hiệu tích với phân số</div>
+<div class="li" style="margin-left:18px">• Nhận: tổng / hiệu các tích có thừa số chung (đổi chỗ trước khi đặt), cả khi một thừa số là hỗn số; tích nhiều ngoặc giản ước dây chuyền (nhãn người T105000000887).</div>
+<div class="li" style="margin-left:18px">• Khác: có số thập phân hoặc % ⇒ <code>NDB02112</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $\dfrac{12}{13}\times\dfrac7{15}+\dfrac8{15}\times\dfrac{12}{13}$; $\left(1-\dfrac15\right)\times\dots\times\left(1-\dfrac1{10}\right)$</div>
+
+<h4>Phân số › Bài toán lời văn</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02089</b> · Tìm phân số của 1 số, nhiều hơn, ít hơn</div>
+<div class="li" style="margin-left:18px">• Nhận: biết CẢ và phân số ⇒ tìm phần, phần còn lại, nhiều hơn / ít hơn, lấy phân số của phần còn lại. Số liệu số thập phân vẫn ở đây (nhãn người T105000000123, 303, 323; C#3).</div>
+<div class="li" style="margin-left:18px">• Khác: biết phần tìm cả ⇒ <code>NDB02674</code> · % ⇒ <code>NDB02119</code>… · biết tổng / hiệu và tỉ của hai số ⇒ NCD00229.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Cửa hàng có 420 m vải, hôm qua bán $\dfrac27$, hôm nay bán $\dfrac35$ số còn lại. Hôm nay bán bao nhiêu mét?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02671</b> · Bài toán trung bình cộng</div>
+<div class="li" style="margin-left:18px">• Nhận: tính trung bình cộng; biết trung bình cộng ⇒ tìm tổng / số hạng thiếu; hơn / kém trung bình cộng; mọi loại số, có đổi đơn vị (nhãn người T105000000041, 322).</div>
+<div class="li" style="margin-left:18px">• Khác: trung bình cộng hai số + tỉ ⇒ NCD00229 <code>NDB01856</code>; + hiệu ⇒ NCD00229 <code>NDB03596</code> (C#2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hai ngày sửa đường, trung bình mỗi ngày 99,6 m, ngày thứ nhất 111,8 m. Ngày thứ hai sửa bao nhiêu mét?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu ví dụ (lý thuyết chỉ ở cấp nhóm) — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB02674</b> · Tìm một số khi biết giá trị phân số của số đó</div>
+<div class="li" style="margin-left:18px">• Nhận: biết giá trị một phần (hoặc phần còn lại sau khi lấy đi các phần) và phân số ứng với nó ⇒ tìm cả; giá trị : phân số.</div>
+<div class="li" style="margin-left:18px">• Khác: biết cả tìm phần ⇒ <code>NDB02089</code> · % ⇒ <code>NDB02120</code> / <code>NDB03601</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Giờ đầu ô tô đi $\dfrac14$ quãng đường, giờ hai $\dfrac25$, giờ ba 28 km. Quãng đường dài bao nhiêu?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu ví dụ (lý thuyết chỉ ở cấp nhóm) — tối đa <code>vua</code></div>
+
+<h4>Phân số › Phân số thập phân</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02090</b> · Nhận biết phân số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn phân số là (không là) phân số thập phân — chỉ nhìn mẫu; viết phân số thập phân khi đổi số đo độ dài, khối lượng ($7$ dm $=\dfrac7{10}$ m).</div>
+<div class="li" style="margin-left:18px">• Khác: phải biến đổi mẫu ⇒ <code>NDB02091</code> · số đo diện tích ⇒ NCD00235 <code>NDB02143</code> (nhãn người T105110103022).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Phân số nào không phải phân số thập phân: $\dfrac{27}{10};\dfrac3{25};\dfrac7{100};\dfrac{23}{1000}$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02091</b> · Viết phân số thành số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: biến đổi phân số (mẫu 2, 4, 5, 25, 40…) thành phân số thập phân; điền số vào bước nhân / chia; hỏi phân số nào chuyển được thành phân số thập phân (nhãn người T105000000829). Đích DỪNG ở phân số thập phân.</div>
+<div class="li" style="margin-left:18px">• Khác: đích là SỐ THẬP PHÂN ⇒ <code>NDB02098</code> (C#5).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Viết $\dfrac7{25}$ thành phân số thập phân có mẫu số 100.</div>
+
+<h4>Hỗn số › Tính chất của hỗn số</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02092</b> · Chuyển từ hỗn số sang phân số, phân số thập phân và ngược lại</div>
+<div class="li" style="margin-left:18px">• Nhận: hỗn số → phân số (phân số thập phân); phân số → hỗn số; phân số nào không viết được thành hỗn số.</div>
+<div class="li" style="margin-left:18px">• Khác: có số thập phân ở đề hoặc đáp số (hỗn số ↔ số thập phân) ⇒ <code>NDB02098</code> (C#4) · "chuyển thành phân số rồi thực hiện phép tính" ⇒ <code>NDB02094</code> / <code>NDB02095</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Phân số $\dfrac{173}{100}$ viết dưới dạng hỗn số là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02093</b> · Viết, đọc hỗn số, biểu diễn hỗn số trên tia số</div>
+<div class="li" style="margin-left:18px">• Nhận: đọc / viết hỗn số từ lời; hỗn số chỉ số đơn vị trong hình; hỗn số ứng với vạch trên tia số.</div>
+<div class="li" style="margin-left:18px">• Khác: số thập phân trên tia số ⇒ <code>NDB02097</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hỗn số $23\dfrac5{79}$ đọc là?</div>
+
+<h4>Hỗn số › Phép toán hỗn số</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02094</b> · Cộng - trừ hỗn số</div>
+<div class="li" style="margin-left:18px">• Nhận: MỘT phép cộng hoặc trừ có ít nhất một hỗn số (hỗn số ± hỗn số / phân số / số tự nhiên).</div>
+<div class="li" style="margin-left:18px">• Khác: ≥2 phép ⇒ <code>NDB02096</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $6\dfrac14-2\dfrac56$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02095</b> · Nhân, chia hỗn số</div>
+<div class="li" style="margin-left:18px">• Nhận: MỘT phép nhân hoặc chia có ít nhất một hỗn số (với hỗn số, phân số, số tự nhiên); đổi ra phân số.</div>
+<div class="li" style="margin-left:18px">• Khác: ≥2 phép ⇒ <code>NDB02096</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $8:2\dfrac23$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02096</b> · Biểu thức hỗn hợp</div>
+<div class="li" style="margin-left:18px">• Nhận: ≥2 phép có ít nhất một hỗn số (phân số, số tự nhiên, ngoặc); gồm so sánh hai biểu thức có hỗn số (nhãn người T105000000065).</div>
+<div class="li" style="margin-left:18px">• Khác: dựng sẵn thừa số chung để tính nhanh ⇒ <code>NDB02088</code> · có số thập phân / % ⇒ <code>NDB02110</code> (tính thường) / <code>NDB02112</code> (thuận tiện).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $1\dfrac47\times1\dfrac34-1\dfrac14$</div>
+
+<h4>Số thập phân › Tính chất của số thập phân</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02097</b> · Biểu diễn số thập phân trên tia số</div>
+<div class="li" style="margin-left:18px">• Nhận: các vạch cách đều, biết số ở vài vạch ⇒ tìm khoảng cách rồi điền số ở vạch khác.</div>
+<div class="li" style="margin-left:18px">• Khác: hỗn số trên tia số ⇒ <code>NDB02093</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Vạch thứ hai ghi 3,2, vạch thứ năm ghi 3,8. Vạch thứ bảy ghi số nào?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02100</b> · Đọc, viết số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: lời đọc hoặc cấu tạo (mấy chục, mấy đơn vị, mấy phần mười / trăm / nghìn) ⇒ viết số; số ⇒ đọc.</div>
+<div class="li" style="margin-left:18px">• Khác: số cho sẵn, hỏi hàng / giá trị chữ số ⇒ <code>NDB02106</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Số thập phân gồm 6 chục, 5 phần mười, 3 phần nghìn viết là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02106</b> · Giá trị của các chữ số trong số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: số cho sẵn; hỏi phần nguyên, phần thập phân, chữ số ở hàng nào, giá trị bao nhiêu.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chữ số 1 trong số $23{,}012$ có giá trị là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02098</b> · Chuyển từ phân số thập phân, hỗn số sang số thập phân và ngược lại</div>
+<div class="li" style="margin-left:18px">• Nhận: phân số (mọi mẫu), phân số thập phân, hỗn số → số thập phân; số thập phân → phân số / hỗn số / phân số thập phân; viết các số thập phân bằng một phân số.</div>
+<div class="li" style="margin-left:18px">• Khác: không có số thập phân ở đề lẫn đáp số ⇒ <code>NDB02091</code> / <code>NDB02092</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Phân số $\dfrac{19}5$ viết dưới dạng số thập phân là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02099</b> · So sánh số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: điền dấu cho một cặp; tìm chữ số thiếu; số thập phân bằng nhau (thêm / bớt 0 tận cùng); chọn số lớn / bé nhất trong nhóm (nhãn người T105000000016, T1050000001739, 1907; C#6).</div>
+<div class="li" style="margin-left:18px">• Khác: xếp thứ tự cả dãy, tìm số nằm giữa ⇒ <code>NDB02101</code> · số đo khác đơn vị ⇒ <code>NDB02102</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm chữ số $a$ để $12{,}7a>12{,}78$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02101</b> · Sắp xếp dãy số thập phân theo thứ tự</div>
+<div class="li" style="margin-left:18px">• Nhận: xếp ≥3 số theo thứ tự; tìm số thập phân / số tự nhiên nằm giữa hai số (nhãn người T1050000001915); xếp đồ vật theo số đo dù phải đổi đơn vị (nhãn người T105000000173).</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ chọn một số lớn / bé nhất ⇒ <code>NDB02099</code> (C#6).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Có bao nhiêu số tự nhiên $a$ thoả mãn $24{,}3&lt;a&lt;31{,}402$?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02104</b> · Làm tròn số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: làm tròn đến đơn vị / phần mười / phần trăm; số nào làm tròn thì được số cho trước; tính biểu thức rồi làm tròn khi các phương án chỉ khác nhau ở cách làm tròn.</div>
+<div class="li" style="margin-left:18px">• Khác: số tự nhiên ⇒ <code>NDB02075</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Làm tròn $45{,}569$ đến hàng đơn vị.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02105</b> · Lập số thập phân từ các chữ số đã cho</div>
+<div class="li" style="margin-left:18px">• Nhận: thẻ chữ số (+ dấu phẩy) ⇒ lập số thập phân lớn / bé nhất hoặc liệt kê theo điều kiện; kèm làm tròn / tính tổng các số lập được vẫn ở đây.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Từ $0,2,4,6$ viết các số thập phân có đủ bốn chữ số, lớn hơn 40 và nhỏ hơn 60.</div>
+
+<h4>Số thập phân › Đổi đơn vị ứng dụng số thập phân</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02102</b> · Viết số đo đại lượng dưới dạng số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: số đo độ dài, khối lượng, dung tích (một hay hai tên đơn vị) ↔ số thập phân theo đơn vị cho trước, cả chiều ngược ($0{,}198$ l $=\dots$ ml); chọn số đo bé / lớn nhất khi khác đơn vị (nhãn người T105000000186); bảng điền trộn nhiều đại lượng, đa số độ dài / khối lượng (nhãn người T105000000101, 163).</div>
+<div class="li" style="margin-left:18px">• Khác: xếp cả dãy ⇒ <code>NDB02101</code> · chỉ diện tích ⇒ <code>NDB02103</code> / NCD00235 · thể tích m³ ⇒ NCD00235 <code>NDB02144</code> / <code>NDB02145</code> · thời gian ⇒ NCD00235 <code>NDB02129</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Viết $5$ tấn $8$ kg dưới dạng số thập phân với đơn vị tấn.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02103</b> · Viết số đo diện tích dưới dạng số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: số đo diện tích HAI tên đơn vị (hoặc đề nói rõ "số thập phân") ⇒ số thập phân theo một đơn vị; hệ số 100 (ha–m² 10 000).</div>
+<div class="li" style="margin-left:18px">• Khác: một tên đơn vị, so sánh / chọn số đo, đáp số phân số ⇒ NCD00235 <code>NDB02141</code> / <code>NDB02143</code> (C#7).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Số thập phân thích hợp: $20$ km² $5$ ha $=\dots$ km²</div>
+
+<h4>Số thập phân › Bài toán về cộng trừ số thập phân</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02107</b> · Cộng, trừ số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: MỘT phép cộng hoặc trừ số thập phân (có thể với số tự nhiên); gồm tìm $x$ / ô trống một phép cộng, trừ (C#12).</div>
+<div class="li" style="margin-left:18px">• Khác: ≥2 phép ⇒ <code>NDB02110</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đặt tính rồi tính: $34{,}7-9{,}74$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02110</b> · Tính biểu thức hỗn hợp số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: ≥2 phép với số thập phân, tính theo thứ tự; biểu thức trộn số thập phân với phân số / hỗn số tính thường.</div>
+<div class="li" style="margin-left:18px">• Khác: lệnh thuận tiện hoặc dựng sẵn thừa số chung / cặp tròn ⇒ <code>NDB02111</code> / <code>NDB02112</code> · kết quả rồi làm tròn (phương án khác nhau ở làm tròn) ⇒ <code>NDB02104</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $(25{,}16-1{,}245)-1{,}376:0{,}32$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02115</b> · 1 số bài toán lời văn liên quan số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: lời văn số liệu số thập phân, tự lập phép tính: mua bán, gấp / hơn kém số lần, chu vi HCN đơn giản, viết nhầm dấu phẩy (nhãn người T1050000001949, 1950, 1952).</div>
+<div class="li" style="margin-left:18px">• Khác: phân số của số ⇒ <code>NDB02089</code> · trung bình cộng ⇒ <code>NDB02671</code> · % ⇒ <code>NDB02119</code>… · tỉ lệ bản đồ ⇒ <code>NDB02122</code>–<code>NDB02124</code> · diện tích hình ⇒ NCD00232 (C#3).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tổng hai số thập phân là 27,9; viết nhầm dấu phẩy số lớn sang phải một chữ số được tổng 211,5. Tìm số bé.</div>
+
+<h4>Số thập phân › Các bài toán liên quan đến nhân số thập phân</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02113</b> · Nhân số thập phân với số 10; 100; 1000; ..... hoặc 0,1; 0,01; 0,001;.....</div>
+<div class="li" style="margin-left:18px">• Nhận: nhân với $10,100,1000$ hoặc $0{,}1;0{,}01;0{,}001$ — tính nhẩm, dịch dấu phẩy, không đặt tính.</div>
+<div class="li" style="margin-left:18px">• Khác: thắng <code>NDB02108</code> dù đứng trước (C#9) · trộn cả chia cho 10 / 0,1 ⇒ bài nhiều ý (<code>dang</code> <code>NDB02114</code>, <code>dang2</code> <code>NDB02113</code> khi số ý bằng nhau).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $251{,}4\times0{,}1$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02108</b> · Phép nhân số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: đặt tính số thập phân × số tự nhiên hoặc × số thập phân; đếm chữ số thập phân để đặt dấu phẩy.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $6{,}53\times0{,}46$</div>
+
+<h4>Số thập phân › Bài toán về chia số thập phân</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02109</b> · Phép chia số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: đặt tính chia: STP : STN, STN : STN ra thương thập phân, STN : STP, STP : STP (mô tả chưa nêu ca chia cho STP; lý thuyết và nhãn người T105000000415, 537, 550 có).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $85{,}19:3{,}5$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02114</b> · Chia số thập phân với số 10; 100; 1000; ..... hoặc 0,1; 0,01; 0,001;.....</div>
+<div class="li" style="margin-left:18px">• Nhận: chia cho $10,100,1000$ hoặc $0{,}1;0{,}01;0{,}001$ — tính nhẩm.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $12{,}75:0{,}01$</div>
+
+<h4>Số thập phân › Bài toán về tính thuận tiện với số thập phân</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02111</b> · Tính thuận tiện với biểu thức số thập phân</div>
+<div class="li" style="margin-left:18px">• Nhận: chỉ số thập phân (và số tự nhiên): nhóm cặp tổng tròn, cặp tích tròn ($0{,}25\times4$, $1{,}25\times8$), thừa số chung (kể cả phải dịch dấu phẩy $3{,}65\times320=36{,}5\times32$), chia cho $0{,}125;0{,}25;0{,}5$ đưa về thừa số chung (nhãn người T1050000001958).</div>
+<div class="li" style="margin-left:18px">• Khác: có phân số, hỗn số hoặc % ⇒ <code>NDB02112</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $87{,}65\times165{,}5-87{,}65\times65{,}5$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02112</b> · Tính thuận tiện biểu thức hỗn hợp số thập phân và hỗn số</div>
+<div class="li" style="margin-left:18px">• Nhận: thuận tiện với số thập phân / % trộn phân số, hỗn số (dù chỉ một số là $0{,}5$ hay một số %); đổi về một loại rồi nhóm (nhãn người T1050000001909, 1917).</div>
+<div class="li" style="margin-left:18px">• Khác: không có số thập phân lẫn % ⇒ <code>NDB02087</code> / <code>NDB02088</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $5\dfrac34+2\dfrac15-75\%+1{,}8$</div>
+
+<h4>Tỉ số phần trăm › Tính chất của tỉ số phần trăm</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02116</b> · Tỉ số của 2 đại lượng</div>
+<div class="li" style="margin-left:18px">• Nhận: viết tỉ số $a:b=\dfrac ab$ của hai đại lượng cùng loại (đổi cùng đơn vị); nhận ra tỉ số đã cho ứng với cặp nào (nhãn người T1050000001011). Chưa có %.</div>
+<div class="li" style="margin-left:18px">• Khác: phần tô màu so với cả ⇒ <code>NDB02081</code> · thí nghiệm lặp lại ⇒ NCD00231 <code>NDB02795</code> (C#14) · tìm hai số biết tổng / hiệu và tỉ ⇒ NCD00229.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chiều dài 3 m, chiều rộng 60 cm. Tìm tỉ số của chiều rộng và chiều dài.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02117</b> · Tính tỉ số phần trăm của 2 đại lượng</div>
+<div class="li" style="margin-left:18px">• Nhận: cho hai đại lượng (hoặc tính ra một đại lượng trước) ⇒ A bằng / chiếm bao nhiêu % B, nhiều hơn bao nhiêu %.</div>
+<div class="li" style="margin-left:18px">• Khác: cho sẵn một phân số / số thập phân / $a:b$ để đổi ⇒ <code>NDB02118</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Trồng 350 cây: 125 đào, 120 mận, còn lại mơ. Tỉ số phần trăm số cây mơ và tổng số cây?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02118</b> · Đổi phân số, số thập phân sang tỉ số phần trăm và ngược lại</div>
+<div class="li" style="margin-left:18px">• Nhận: phân số, số thập phân, $a:b$ ↔ %; nối tỉ số với % (nhãn người T1050000001022–1024); bảng phân số → mẫu 100 → %.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Viết thành tỉ số phần trăm: $\dfrac78$; $1{,}6$; $9:25$.</div>
+
+<h4>Tỉ số phần trăm › Nhân chia tỉ số phần trăm</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02121</b> · Cộng trừ tỉ số phần trăm</div>
+<div class="li" style="margin-left:18px">• Nhận: CHỈ cộng, trừ giữa các tỉ số phần trăm (một hay nhiều phép). (đề xuất, C#10)</div>
+<div class="li" style="margin-left:18px">• Khác: có nhân / chia ⇒ <code>NDB03598</code>; có cả cộng–trừ và nhân–chia ⇒ <code>NDB03599</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $27\%+38\%-15\%$</div>
+<div class="li" style="margin-left:0px">• <b>NDB03598</b> · Nhân chia tỉ số phần trăm</div>
+<div class="li" style="margin-left:18px">• Nhận: CHỈ nhân, chia: % với một số, % với % ($120\%\times35\%$, $50\%:20\%$).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $65\%:2$</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu ví dụ, lý thuyết riêng — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03599</b> · Tính biểu thức hỗn hợp</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức có % chứa cả (cộng hoặc trừ) và (nhân hoặc chia), tính lần lượt.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $45\%+12\%\times3$</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu ví dụ, lý thuyết riêng — tối đa <code>vua</code></div>
+
+<h4>Tỉ số phần trăm › Bài toán ứng dụng tỉ số phần trăm</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02119</b> · Tìm phần trăm của 1 số</div>
+<div class="li" style="margin-left:18px">• Nhận: biết TOÀN THỂ và $a\%$ ⇒ tìm phần ($M\times a\%$): tính thẳng ("65% của 2450", điền số) hoặc lời văn MỘT khâu %, kể cả thêm một bước cộng / trừ với giá gốc (giảm giá → giá mới).</div>
+<div class="li" style="margin-left:18px">• Khác: biết phần tìm toàn thể ⇒ <code>NDB02120</code> · lời văn ≥2 khâu % hoặc phải tính toàn thể / phần còn lại trước ⇒ <code>NDB03600</code> (C#11) · biểu đồ quạt ⇒ NCD00231 <code>NDB02138</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $65\%$ của $2450$ là?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02120</b> · Tìm 1 số khi biết tỉ số phần trăm của nó</div>
+<div class="li" style="margin-left:18px">• Nhận: biết giá trị một phần và % của nó ⇒ tìm toàn thể ($M:b\%$); gồm giá sau giảm $b\%$ ⇒ giá gốc (đổi $100\%-b\%$).</div>
+<div class="li" style="margin-left:18px">• Khác: lời văn nhiều khâu ⇒ <code>NDB03601</code> (C#11).</div>
+<div class="li" style="margin-left:18px">• Mẫu: 36 học sinh đạt điểm 10, chiếm 40% cả khối. Khối có bao nhiêu học sinh?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03600</b> · Bài toán lời văn về tìm phần trăm của một số</div>
+<div class="li" style="margin-left:18px">• Nhận: (đề xuất, C#11) lời văn tìm phần bằng % mà có ≥2 khâu %, hoặc phải tính toàn thể / phần còn lại trước rồi mới lấy %, hoặc % nối tiếp (lãi qua nhiều tháng, % của số còn lại).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Lớp có 40 học sinh, 25% giỏi, 60% số còn lại là khá. Lớp có bao nhiêu học sinh khá?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03601</b> · Bài toán lời văn về tìm một số khi biết phần trăm của nó</div>
+<div class="li" style="margin-left:18px">• Nhận: (đề xuất, C#11) lời văn tìm toàn thể từ % qua ≥2 khâu (bán $a\%$ rồi $b\%$ số còn lại, còn lại $M$; % của một phần chưa biết).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bán 30% số gạo, rồi 40% số còn lại, còn 84 kg. Lúc đầu có bao nhiêu ki-lô-gam?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+
+<h4>Tỉ số phần trăm › Máy tính cầm tay</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03053</b> · Sử dụng máy tính cầm tay</div>
+<div class="li" style="margin-left:18px">• Nhận: đề nhắc máy tính cầm tay / phím (ON/C, %, =): nối phím với phép tính, bấm để tính, kiểm tra, tính % bằng máy, nhận ra máy bấm sai thứ tự.</div>
+<div class="li" style="margin-left:18px">• Khác: không nhắc máy tính ⇒ dạng của phép tính.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dùng máy tính cầm tay tính tỉ số phần trăm của 3 và 40; nêu các phím bấm.</div>
+
+<h4>Tỉ lệ bản đồ › Tỉ lệ độ dài trên bản đồ</h4>
+<p>Đích cuối của đề quyết dạng; bảng điền trộn nhiều ô ⇒ bài nhiều ý.</p>
+<div class="li" style="margin-left:0px">• <b>NDB02122</b> · Tìm độ dài trên bản đồ khi biết độ dài thật và tỉ lệ bản đồ</div>
+<div class="li" style="margin-left:18px">• Nhận: biết độ dài thật + tỉ lệ ⇒ độ dài trên bản đồ (chia $n$); gồm chuyển giữa hai bản đồ tỉ lệ khác khi đích là độ dài trên bản đồ (nhãn người T105000000444).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Quãng đường dài 180 km; trên bản đồ $1:1000000$ dài bao nhiêu xăng-ti-mét?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02123</b> · Tìm độ dài thật khi biết tỉ lệ bản đồ và độ dài trên bản đồ</div>
+<div class="li" style="margin-left:18px">• Nhận: biết độ dài trên bản đồ + tỉ lệ ⇒ độ dài thật (nhân $n$, đổi m / km); kể cả tính tiếp chu vi, diện tích thật (nhãn người T105000000278, 360, 845).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Trên bản đồ $1:500$, thửa ruộng hình vuông cạnh 5,8 cm. Diện tích thật bao nhiêu mét vuông?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02124</b> · Tìm tỉ lệ bản đồ khi biết độ dài thật và độ dài trên bản đồ</div>
+<div class="li" style="margin-left:18px">• Nhận: biết cả hai độ dài ⇒ đổi cùng đơn vị, chia, viết $1:n$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Thật 36 km, trên bản đồ 9 cm. Tìm tỉ lệ bản đồ.</div>
+
+</div></details></section><section class="cd"><h2>Các bài toán lời văn dùng sơ đồ (NCD00229)</h2>
+<h3>Ranh giới đề xuất (5)</h3><div class="q" data-k="NCD00229-C1" data-nhan="NCD00229 · C1 · Nhiều bước: sơ đồ lấy kích thước / thời gian rồi tính diện tích, thể tích, vận tốc, tiền, %"><div class="t"><b>C1. Nhiều bước: sơ đồ lấy kích thước / thời gian rồi tính diện tích, thể tích, vận tốc, tiền, %</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00229 vs NCD00232 / 00230 / 00228<br><span class="lab">Đề xuất:</span> <b>Bước đầu là sơ đồ ⇒ NCD00229; tỉ lệ bản đồ ⇒ NCD00228 <code>NDB0212x</code>; một phép tính lấy số (phân số của, %, TBC) ⇒ dạng hình / chuyển động. Cùng luật sổ NCD00230, NCD00232</b><br><span class="lab">Vì sao:</span> Luật chung 2; khớp nhãn người T1863–1865 (⇒ 02126), T1844 (⇒ 01855), NCD00228 T278, T845 (bản đồ ⇒ 02123), NCD00232 T1903, T1922 (phân số ⇒ hình)<br><span class="lab">Câu chứng:</span> <span class="m">Đổi nhãn máy: T105000000451, 600, 540, 513, 534</span></div>
+<div class="o"><label><input type="radio" name="NCD00229-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00229-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00229-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00229-C2" data-nhan="NCD00229 · C2 · Tỉ số có thay đổi"><div class="t"><b>C2. Tỉ số có thay đổi</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> 02127 / 01857 vs 03592 vs 03593<br><span class="lab">Đề xuất:</span> <b>Tuổi ⇒ 01857 (tổng) / 02127 (hiệu). Không phải tuổi: chuyển, hoặc cùng thêm / bớt ở cả hai ⇒ 03592; một bên (hoặc khác lượng) đổi rồi tỉ mới ⇒ 03593; thêm một bên cho bằng nhau ⇒ 02127</b><br><span class="lab">Vì sao:</span> Khớp cả 9 nhãn người. LỆCH chữ mô tả 03593 ("cả 2 đại lượng cùng tăng giảm"): người đặt "thêm 5 l vào mỗi thùng" ở 03592 và "một bên đổi" ở 03593 ⇒ chia theo đại lượng giữ nguyên, sửa mô tả 03593<br><span class="lab">Câu chứng:</span> <span class="m">03592: T1050000001851, 1854, 1868 · 03593: T1050000001871, T105000000382, 586 · 02127: T1050000001856, 1866, 1867</span></div>
+<div class="o"><label><input type="radio" name="NCD00229-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00229-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00229-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00229-C3" data-nhan="NCD00229 · C3 · Ba đại lượng có quan hệ tỉ"><div class="t"><b>C3. Ba đại lượng có quan hệ tỉ</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> 02125 vs 03597<br><span class="lab">Đề xuất:</span> <b>Chỉ tỉ ⇒ 03597; có thêm hơn / kém ⇒ 02125</b><br><span class="lab">Vì sao:</span> Mô tả + ví dụ 02125 là tỉ thuần, trùng mô tả 03597 (dạng sau nuốt 02125); tên "kết hợp tổng hiệu" cho nó nghĩa riêng. Bản đồ tự mâu thuẫn<br><span class="lab">Câu chứng:</span> <span class="m">T105000000485</span></div>
+<div class="o"><label><input type="radio" name="NCD00229-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00229-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00229-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00229-C4" data-nhan="NCD00229 · C4 · Tìm hai số biết tổng và hiệu"><div class="t"><b>C4. Tìm hai số biết tổng và hiệu</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB03594</code> vs NCD00228 <code>NDB02080</code> ("kể cả … tổng và hiệu"), <code>NDB02671</code> ("kết hợp tổng – hiệu")<br><span class="lab">Đề xuất:</span> <b>⇒ NCD00229 03594 / 03595 / 03596; bỏ vế đó ở mô tả NCD00228</b><br><span class="lab">Vì sao:</span> Chủ đề này có nhóm Tổng – hiệu riêng, cách giải là sơ đồ<br><span class="lab">Câu chứng:</span> <span class="m">T105000000188 (NCD00228, máy 02080)</span></div>
+<div class="o"><label><input type="radio" name="NCD00229-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00229-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00229-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00229-C5" data-nhan="NCD00229 · C5 · Mô tả nhóm "ẩn tổng - ẩn hiệu - ẩn tỉ""><div class="t"><b>C5. Mô tả nhóm "ẩn tổng - ẩn hiệu - ẩn tỉ"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> —<br><span class="lab">Đề xuất:</span> <b>Bỏ qua mô tả nhóm</b><br><span class="lab">Vì sao:</span> Ghi "Đề cho hiệu …" nhưng 4/5 dạng là tổng ẩn<br><span class="lab">Câu chứng:</span> <span class="m">—</span></div>
+<div class="o"><label><input type="radio" name="NCD00229-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00229-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00229-C5" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (0)</h3><p class="m">Không có kiểu bài thiếu dạng.</p>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: tìm hai (ba) đại lượng bằng SƠ ĐỒ PHẦN BẰNG NHAU — biết tổng (hoặc hiệu) và TỈ SỐ GIỮA các đại lượng ("gấp", "bằng $\frac mn$", "bằng $a\%$" của nhau), hoặc biết TỔNG và HIỆU; kể cả tổng / hiệu ẩn qua chu vi HCN, TBC, tuổi, thêm – bớt – chuyển.</div>
+<div class="li" style="margin-left:0px">• Bài nhiều bước: bước sơ đồ tạo số liệu chính ĐẦU TIÊN ⇒ ở đây, dù sau đó tính tiền, %, diện tích, thể tích, vận tốc (C #1). Bước đầu là tỉ lệ bản đồ ⇒ NCD00228 (<code>NDB02122</code>–<code>NDB02124</code>).</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Phân số / phần trăm của CẢ ("$\frac14$ quãng đường", "40% số HS"), tìm phần hoặc tìm cả ⇒ NCD00228 (<code>NDB02089</code>, <code>NDB02674</code>, <code>NDB02119</code>, <code>NDB02120</code>, <code>NDB03600</code>, <code>NDB03601</code>).</div>
+<div class="li" style="margin-left:18px">• TBC thuần (tìm tổng, số còn thiếu, nhiều số), không tỉ / hiệu giữa hai số ⇒ NCD00228 <code>NDB02671</code>.</div>
+<div class="li" style="margin-left:18px">• Lập tỉ số, tỉ số phần trăm của hai đại lượng ⇒ NCD00228 (<code>NDB02116</code>, <code>NDB02117</code>).</div>
+<div class="li" style="margin-left:18px">• Bước đầu chỉ là một phép tính lấy số (nhân phân số, %, đổi đơn vị) rồi áp công thức hình / chuyển động ⇒ NCD00232 / NCD00230 (nhãn người T1050000001903).</div>
+<div class="li" style="margin-left:18px">• Bài thời gian giải bằng tổng – tỉ (24 giờ chia theo tỉ) vẫn ở ĐÂY <code>NDB01854</code>, không NCD00235.</div>
+
+</div></details>
+<details><summary>Sổ 14 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 01854 · 02126 · 01855 · 01856 · 01857 · 01858 · 02127 · 03592 · 03593 · 02125 · 03597 · 03594 · 03595 · 03596.</p>
+<p>Bước sau (tiền, %, diện tích…) không đổi dạng. Tỉ số thay đổi (thời gian, thêm, bớt, chuyển) ⇒ C #2.</p>
+
+<h4>Bài toán Tổng tỉ - Hiệu tỉ cơ bản › Bài toán tỉ số cơ bản</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01854</b> · Bài toán tổng tỉ 2 đại lượng</div>
+<div class="li" style="margin-left:18px">• Nhận: cho THẲNG tổng hai đại lượng + tỉ số (gấp, phân số, % — đổi ra phân số); tìm từng đại lượng, có thể tính tiếp.</div>
+<div class="li" style="margin-left:18px">• Khác: tổng qua chu vi HCN / TBC / tuổi khác thời điểm ⇒ <code>NDB01855</code> / <code>NDB01856</code> / <code>NDB01857</code> · "5 lần A = 4 lần B" ⇒ <code>NDB01858</code> · ba đại lượng ⇒ <code>NDB02125</code>/<code>NDB03597</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hai lớp trồng 96 cây, số cây 5A bằng $\frac35$ số cây 5B. Mỗi lớp?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02126</b> · Bài toán hiệu tỉ cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: cho THẲNG hiệu (hơn / kém) + tỉ số CÙNG thời điểm; tìm từng số, có thể tính tiếp tiền, % (nhãn người T1050000001863–1865).</div>
+<div class="li" style="margin-left:18px">• Khác: hiệu ẩn (tuổi, thêm cho bằng nhau) ⇒ <code>NDB02127</code> · tỉ ở thời điểm / sau thay đổi khác ⇒ C #2.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bao to nặng hơn bao nhỏ 24 kg và gấp 3 lần bao nhỏ. Mỗi bao?</div>
+
+<h4>Bài toán Tổng tỉ - Hiệu tỉ cơ bản › Các bài toán ẩn tổng - ẩn hiệu - ẩn tỉ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB01855</b> · Bài toán tông tỉ ẩn tổng qua chu vi của hình chữ nhật</div>
+<div class="li" style="margin-left:18px">• Nhận: CHU VI HCN + tỉ số hai cạnh (nửa chu vi là tổng); gồm hỏi tiếp diện tích (nhãn người T1050000001844–1847).</div>
+<div class="li" style="margin-left:18px">• Khác: chu vi + hiệu ⇒ <code>NDB03595</code> · cho sẵn một cạnh, cạnh kia bằng phân số của nó ⇒ NCD00232 <code>NDB02672</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: HCN chu vi 60 cm, chiều rộng bằng $\frac23$ chiều dài. Tính các cạnh.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01856</b> · Bài toán tổng tỉ ẩn tổng bằng trung bình cộng</div>
+<div class="li" style="margin-left:18px">• Nhận: TBC hai số ("trung bình mỗi bạn có …") + tỉ số; tổng = TBC × 2.</div>
+<div class="li" style="margin-left:18px">• Khác: TBC + hiệu ⇒ <code>NDB03596</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: TBC hai số là 45, số thứ nhất bằng $\frac45$ số thứ hai. Tìm hai số.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01857</b> · Bài toán tổng tỉ ẩn tổng qua số tuổi</div>
+<div class="li" style="margin-left:18px">• Nhận: bài TUỔI, TỔNG tuổi và tỉ số ở HAI thời điểm khác nhau (cả hai chiều, nhãn người T1050000001876–1878); đưa tổng về thời điểm của tỉ (± n × 2).</div>
+<div class="li" style="margin-left:18px">• Khác: cho hiệu tuổi ⇒ <code>NDB02127</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Sau 5 năm tổng tuổi hai anh em là 30; hiện nay em bằng $\frac23$ anh. Tính tuổi.</div>
+<div class="li" style="margin-left:0px">• <b>NDB01858</b> · Bài toán tổng tỉ ẩn tỉ - miêu tả tỉ lệ 2 số</div>
+<div class="li" style="margin-left:18px">• Nhận: tỉ số mô tả: "5 lần A bằng 4 lần B", "$\frac13$ A bằng $\frac15$ B"; suy số phần rồi tổng – tỉ.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tổng hai số 81, 5 lần số thứ nhất bằng 4 lần số thứ hai. Tìm hai số.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02127</b> · Bài toán tổng tỉ ẩn hiệu</div>
+<div class="li" style="margin-left:18px">• Nhận: hiệu – tỉ mà hiệu phải suy: hiệu TUỔI không đổi ("mẹ hơn con 24 tuổi, sau 3 năm con bằng $\frac14$ mẹ" — nhãn người T1050000001856, 1866, 1867; "mẹ sinh con năm 28 tuổi") · thêm / bớt ở MỘT bên thì hai số BẰNG NHAU.</div>
+<div class="li" style="margin-left:18px">• Khác: CHUYỂN sang bên kia cho bằng nhau, hoặc đồ vật thay đổi rồi có TỈ MỚI ⇒ <code>NDB03592</code>/<code>NDB03593</code> (C #2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Thùng 1 bằng $\frac38$ thùng 2; đổ thêm 20 l vào thùng 1 thì bằng nhau. Mỗi thùng?</div>
+
+<h4>Bài toán Tổng tỉ - Hiệu tỉ cơ bản › Bài toán tỉ số có sự thay đổi đại lượng</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03592</b> · Bài toán dạng cho - nhận</div>
+<div class="li" style="margin-left:18px">• Nhận: (không phải tuổi) thay đổi GIỮ NGUYÊN tổng hoặc hiệu: CHUYỂN từ A sang B · thêm / bớt CÙNG một lượng ở cả hai rồi có tỉ mới (C #2).</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ một bên đổi rồi có tỉ mới ⇒ <code>NDB03593</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Giỏ 1 bằng $\frac53$ giỏ 2; chuyển 10 quả từ giỏ 1 sang giỏ 2 thì bằng nhau. Lúc đầu?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03593</b> · Bài toán dạng hai đại lượng tăng - giảm</div>
+<div class="li" style="margin-left:18px">• Nhận: (không phải tuổi) CHỈ MỘT bên tăng / giảm (hoặc hai bên đổi lượng KHÁC nhau), cho tỉ trước và sau; tính lại hiệu / tổng mới hoặc so hai tỉ qua đại lượng không đổi (C #2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Mái gấp 3 trống; bán 15 trống thì trống còn bằng $\frac14$ mái. Lúc đầu bao nhiêu trống?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu lý thuyết, ví dụ — tối đa <code>vua</code></div>
+
+<h4>Bài toán Tổng tỉ - Hiệu tỉ cơ bản › Bài toán tỉ số nhiều đại lượng</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02125</b> · Bài toán tổng tỉ kết hợp tổng hiệu</div>
+<div class="li" style="margin-left:18px">• Nhận: các đại lượng (thường ba) vừa có quan hệ TỈ vừa có quan hệ HƠN / KÉM, biết tổng (theo tên dạng, C #3).</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ quan hệ tỉ ⇒ <code>NDB03597</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Ba kho 20,4 tấn; kho 1 bằng $\frac13$ kho 2; kho 3 ít hơn tổng hai kho kia 1,32 tấn. Tìm kho 1, kho 2.</div>
+<div class="li" style="margin-left:0px">• <b>NDB03597</b> · Bài toán tỉ số 3 đại lượng</div>
+<div class="li" style="margin-left:18px">• Nhận: ba đại lượng CHỈ có quan hệ tỉ (cùng so một đại lượng, hoặc nối tiếp — đưa đại lượng chung về cùng số phần), biết tổng; một sơ đồ ba đoạn.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Ba tổ trồng 140 cây; tổ 1 bằng $\frac23$ tổ 2, tổ 2 bằng $\frac45$ tổ 3. Mỗi tổ?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu lý thuyết, ví dụ — tối đa <code>vua</code></div>
+
+<h4>Bài toán Tổng - hiệu › Bài toán tổng hiệu và ứng dụng</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03594</b> · Bài toán tổng hiệu cơ bản</div>
+<div class="li" style="margin-left:18px">• Nhận: cho THẲNG tổng và hiệu hai số, không tỉ (tuổi, hai mảnh đất, kích thước trước khi tính thể tích…) (C #1, #4).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tổng hai số 90, hiệu 18. Tìm hai số.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03595</b> · Bài toán tổng hiệu ẩn tổng bằng chu vi hình chữ nhật</div>
+<div class="li" style="margin-left:18px">• Nhận: chu vi HCN + chiều dài hơn chiều rộng; có thể hỏi tiếp diện tích.</div>
+<div class="li" style="margin-left:18px">• Mẫu: HCN chu vi 64 m, dài hơn rộng 8 m. Tính diện tích.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03596</b> · Bài toán tổng hiệu ẩn tổng bằng trung bình cộng</div>
+<div class="li" style="margin-left:18px">• Nhận: TBC hai số + hiệu của chúng.</div>
+<div class="li" style="margin-left:18px">• Mẫu: TBC hai số là 36, số lớn hơn số bé 12. Tìm hai số.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+
+</div></details></section><section class="cd"><h2>Toán chuyển động (NCD00230)</h2>
+<h3>Ranh giới đề xuất (2)</h3><div class="q" data-k="NCD00230-C1" data-nhan="NCD00230 · C1 · Tính $v$, $s$, $t$ có thời gian giờ – phút"><div class="t"><b>C1. Tính $v$, $s$, $t$ có thời gian giờ – phút</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02132</code> vs <code>NDB02134</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>Đổi một bước ra số giờ gọn, không yếu tố khác ⇒ 02132; đổi đơn vị khác, giờ đến / giờ đi, phút ra giờ không gọn ⇒ 02134</b><br><span class="lab">Vì sao:</span> Mô tả 02132 cho "đổi thời gian đơn giản" (ví dụ 1 giờ 30 phút), mô tả 02134 cũng nhận "giờ – phút" ⇒ không có mốc thì dạng sau nuốt 02132<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ)</span></div>
+<div class="o"><label><input type="radio" name="NCD00230-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00230-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00230-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00230-C2" data-nhan="NCD00230 · C2 · Một vật, quãng đường phải tính trước (tàu qua cầu, chu vi sân)"><div class="t"><b>C2. Một vật, quãng đường phải tính trước (tàu qua cầu, chu vi sân)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02134</code> vs NCD00232 (chu vi) / mục D<br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02134</code></b><br><span class="lab">Vì sao:</span> Vẫn một chuyển động đều; bước lấy $s$ là một phép cộng / chu vi (sổ NCD00229 C #1)<br><span class="lab">Câu chứng:</span> <span class="m">T105000000390 (máy 02134), T1050000001547 (máy vừa 02134)</span></div>
+<div class="o"><label><input type="radio" name="NCD00230-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00230-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00230-C2" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (1)</h3><div class="q" data-k="NCD00230-D1" data-nhan="NCD00230 · D1 · Hai chuyển động (ngược chiều gặp nhau / cùng chiều đuổi kịp)"><div class="t"><b>D1. Hai chuyển động (ngược chiều gặp nhau / cùng chiều đuổi kịp)</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Hai vật cùng xuất phát, dùng tổng (hiệu) vận tốc<br><span class="lab">Câu chứng:</span> <span class="m">T105000000288</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB02134</code></div>
+<div class="o"><label><input type="radio" name="NCD00230-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00230-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00230-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00230-D1" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: đề có VẬN TỐC (km/giờ, m/phút, m/giây) hoặc lời giải dùng $v = s : t$, $s = v \times t$, $t = s : v$; đổi đơn vị vận tốc; chuyển động nhiều chặng, vận tốc trung bình.</div>
+<div class="li" style="margin-left:0px">• Bài nhiều bước: bước lấy $s$ / $t$ chỉ là một phép tính (cộng độ dài, chu vi đường chạy, trừ giờ) ⇒ vẫn ở đây; bước đầu là sơ đồ tổng / hiệu – tỉ (thời gian chạy hai bạn bằng hiệu – tỉ rồi tính vận tốc, T105000000534) ⇒ NCD00229 <code>NDB02126</code> (sổ NCD00229 C #1).</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Số đo thời gian thuần (cộng, trừ, nhân, chia, đổi, so sánh, tính khoảng thời gian giờ đi – giờ đến) không có vận tốc / quãng đường ⇒ NCD00235 (<code>NDB02128</code>–<code>NDB02131</code>).</div>
+<div class="li" style="margin-left:18px">• Chia quãng đường theo phân số ("giờ đầu đi $\frac14$ quãng đường…, còn 28 km"), không dùng vận tốc ⇒ NCD00228 <code>NDB02674</code>.</div>
+<div class="li" style="margin-left:18px">• Bánh xe lăn n vòng đi được bao xa (chu vi × số vòng) ⇒ NCD00232 <code>NDB02151</code>.</div>
+<div class="li" style="margin-left:18px">• Độ dài thật / trên bản đồ ⇒ NCD00228 (<code>NDB02122</code>–<code>NDB02124</code>).</div>
+
+</div></details>
+<details><summary>Sổ 4 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02132 · 02133 · 02134 · 02135.</p>
+<p>Luật chung: MỘT vật chuyển động đều. Có hai vật cùng chạy (gặp nhau, đuổi kịp) ⇒ để trống <code>THIẾU DẠNG</code> (mục D).</p>
+
+<h4>Bài toán chuyển động › Chuyển động</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02132</b> · Làm quen với đại lượng chuyển động</div>
+<div class="li" style="margin-left:18px">• Nhận: hiểu ý nghĩa vận tốc ("40 km/giờ nghĩa là…"), hoặc tính một đại lượng trong tình huống đơn giản: đơn vị đã khớp, hoặc chỉ đổi thời gian một bước ra số giờ gọn (1 giờ 30 phút = 1,5 giờ); không giờ xuất phát / đến, không nghỉ (đề xuất, C #1).</div>
+<div class="li" style="margin-left:18px">• Khác: phải đổi km ↔ m, phút ra giờ không gọn, hỏi giờ đến, thời gian phải tính từ giờ đi – giờ đến ⇒ <code>NDB02134</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Xe đạp đi 45 km trong 3 giờ. Tính vận tốc.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02133</b> · Đổi đơn vị đo vận tốc</div>
+<div class="li" style="margin-left:18px">• Nhận: CHỈ đổi vận tốc km/giờ ↔ m/phút ↔ m/giây ("24 km/h = … m/s"); không có quãng đường, thời gian của bài toán.</div>
+<div class="li" style="margin-left:18px">• Khác: phải tính vận tốc từ $s$, $t$ rồi mới đổi / so sánh (vd ba xe đi các quãng trong các thời gian khác đơn vị, xe nào nhanh nhất) ⇒ <code>NDB02134</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đổi 72 km/giờ ra m/giây.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02134</b> · Bài toán tìm các đại lượng chuyển động</div>
+<div class="li" style="margin-left:18px">• Nhận: một chuyển động, cho hai trong ba đại lượng (có thể phải đổi đơn vị, thời gian giờ – phút, giờ khởi hành), tìm đại lượng thứ ba hoặc giờ đến nơi. Gồm quãng đường phải tính trước một bước: tàu qua cầu ($s$ = cầu + tàu), chạy quanh sân (chu vi) (đề xuất, C #2).</div>
+<div class="li" style="margin-left:18px">• Khác: hành trình chia chặng có vận tốc / thời gian khác nhau ⇒ <code>NDB02135</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đi từ A lúc 6 giờ 30 phút, vận tốc 12 km/giờ, AB dài 45 km. Đến B lúc mấy giờ?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02135</b> · Bài toán chuyển động nhiều chặng</div>
+<div class="li" style="margin-left:18px">• Nhận: một vật đi nhiều chặng với vận tốc hoặc thời gian khác nhau (đổi vận tốc giữa đường, nửa quãng đầu / sau, có nghỉ); tính từng chặng rồi cộng, có thể hỏi vận tốc trung bình hoặc giờ đến.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Ô tô đi 2 giờ đầu 50 km/giờ, 3 giờ sau 40 km/giờ. Đi được tất cả bao nhiêu km?</div>
+
+</div></details></section><section class="cd"><h2>Thống kê xác suất (NCD00231)</h2>
+<h3>Ranh giới đề xuất (1)</h3><div class="q" data-k="NCD00231-C1" data-nhan="NCD00231 · C1 · Đọc biểu đồ cột / biểu đồ tranh"><div class="t"><b>C1. Đọc biểu đồ cột / biểu đồ tranh</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02137</code> vs trống<br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02137</code></b><br><span class="lab">Vì sao:</span> Mô tả 02137 chỉ nói "bảng", nhưng đọc biểu đồ cột cùng kỹ năng (tìm đúng số liệu rồi so sánh, cộng trừ); chủ đề không có dạng biểu đồ cột<br><span class="lab">Câu chứng:</span> <span class="m">T105000000287 (máy 02137)</span></div>
+<div class="o"><label><input type="radio" name="NCD00231-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00231-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00231-C1" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (1)</h3><div class="q" data-k="NCD00231-D1" data-nhan="NCD00231 · D1 · Khả năng xảy ra của sự kiện (chắc chắn / có thể / không thể)"><div class="t"><b>D1. Khả năng xảy ra của sự kiện (chắc chắn / có thể / không thể)</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Lấy đồ vật không nhìn, hỏi chắc chắn lấy được gì; không tính tỉ số<br><span class="lab">Câu chứng:</span> <span class="m">T105000000381</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB02795</code></div>
+<div class="o"><label><input type="radio" name="NCD00231-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00231-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00231-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00231-D1" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: đề cho DÃY số liệu / kết quả điều tra, BẢNG số liệu, BIỂU ĐỒ (cột, quạt tròn), hoặc kết quả một thí nghiệm lặp lại (tung đồng xu, gieo xúc xắc, quay vòng quay, lấy đồ vật); hỏi lập bảng, đọc – so sánh – cộng trừ số liệu, phần trăm trên biểu đồ quạt, tỉ số số lần xảy ra sự kiện.</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Tỉ số / tỉ số phần trăm, phần trăm của một số KHÔNG có biểu đồ quạt ⇒ NCD00228 (<code>NDB02116</code>, <code>NDB02117</code>, <code>NDB02119</code>, <code>NDB02120</code>).</div>
+<div class="li" style="margin-left:18px">• Trung bình cộng của các số (dù số liệu là điểm, chiều cao) khi đề chỉ hỏi TBC ⇒ NCD00228 <code>NDB02671</code>.</div>
+<div class="li" style="margin-left:18px">• Bài lời văn số liệu tự chọn / đổi đồ theo tỉ lệ ("cứ 2 áo đổi 1 cây"), không có bảng / biểu đồ để đọc ⇒ NCD00228 <code>NDB02080</code>.</div>
+<div class="li" style="margin-left:18px">• "Chắc chắn / có thể / không thể" xảy ra ⇒ ở ĐÂY nhưng chưa có dạng (mục D).</div>
+
+</div></details>
+<details><summary>Sổ 4 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02136 · 02137 · 02138 · 02795.</p>
+
+<h4>Thống kê và xác suất › Số liệu</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02136</b> · Dựa vào dãy số liệu, hoàn thiện bảng số liệu</div>
+<div class="li" style="margin-left:18px">• Nhận: đề cho DÃY số liệu chưa sắp xếp (điểm, môn yêu thích, chiều cao, lượng mưa…), yêu cầu kiểm đếm, điền bảng (kể cả bảng theo khoảng "dưới 130 cm…"), rồi có thể hỏi giá trị nhiều / ít nhất.</div>
+<div class="li" style="margin-left:18px">• Khác: bảng đã lập sẵn ⇒ <code>NDB02137</code> · dãy là kết quả thí nghiệm, hỏi tỉ số số lần ⇒ <code>NDB02795</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Điểm của 15 bạn: 8, 7, 9, 8, 10… Hoàn thành bảng số bạn đạt từng mức điểm.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02137</b> · Quan sát bảng số liệu và trả lời câu hỏi</div>
+<div class="li" style="margin-left:18px">• Nhận: bảng số liệu (hoặc biểu đồ CỘT / tranh) có sẵn; đọc ô theo hàng – cột rồi so sánh, cộng, trừ, tìm lớn nhất / bé nhất (biểu đồ cột: đề xuất, C #1).</div>
+<div class="li" style="margin-left:18px">• Khác: biểu đồ quạt tròn ⇒ <code>NDB02138</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bảng số sách cho mượn 4 ngày: ngày nào nhiều nhất? Cả 4 ngày bao nhiêu quyển?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02138</b> · Bài toán về biểu đồ quạt tròn</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu đồ quạt tròn (các phần + %), kèm tổng số hoặc số lượng một phần; hỏi % còn thiếu (100% trừ), số lượng một loại, tổng số; cả bài ước lượng phần quạt khi hình thiếu số.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Quạt tròn 200 HS: cam 35%, táo 25%, chuối 30%, còn lại loại khác. Loại khác bao nhiêu %? Bao nhiêu HS thích cam?</div>
+
+<h4>Thống kê và xác suất › Xác suất</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02795</b> · Tỉ số mô tả số lần lặp lại của một sự kiện</div>
+<div class="li" style="margin-left:18px">• Nhận: bảng / lời kết quả thí nghiệm lặp lại; hỏi tổng số lần thực hiện hoặc tỉ số (số lần xảy ra sự kiện : tổng số lần), viết phân số, rút gọn.</div>
+<div class="li" style="margin-left:18px">• Khác: hỏi sự kiện chắc chắn / có thể / không thể xảy ra (không tính tỉ số) ⇒ trống <code>THIẾU DẠNG</code> (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tung đồng xu 20 lần, được 7 lần mặt hình. Viết tỉ số mô tả số lần được mặt hình.</div>
+
+</div></details></section><section class="cd"><h2>Diện tích các hình (NCD00232)</h2>
+<h3>Ranh giới đề xuất (6)</h3><div class="q" data-k="NCD00232-C1" data-nhan="NCD00232 · C1 · Bài hình có bước lấy kích thước bằng phương pháp khác"><div class="t"><b>C1. Bài hình có bước lấy kích thước bằng phương pháp khác</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00232 vs NCD00229 / NCD00228<br><span class="lab">Đề xuất:</span> <b>Bước đầu là sơ đồ (tổng / hiệu – tỉ, tổng – hiệu) ⇒ NCD00229; tỉ lệ bản đồ ⇒ NCD00228 <code>NDB0212x</code>; một phép tính lấy số (phân số của, %, TBC, cộng trừ) ⇒ dạng hình. Cùng luật sổ NCD00229 C #1</b><br><span class="lab">Vì sao:</span> Luật chung 2; khớp nhãn người T1903, T1922 (⇒ hình), NCD00228 T278, T845 (⇒ 02123), T1844 (⇒ 01855); T1919 (người 02149) có sẵn tổng hai đáy, không cần tổng – hiệu<br><span class="lab">Câu chứng:</span> <span class="m">Đổi nhãn máy: T105000000451, 600, 540, 513, 579</span></div>
+<div class="o"><label><input type="radio" name="NCD00232-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00232-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00232-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00232-C2" data-nhan="NCD00232 · C2 · Mở rộng dạng 02140; đổi đơn vị trong nhóm "Ôn""><div class="t"><b>C2. Mở rộng dạng 02140; đổi đơn vị trong nhóm "Ôn"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02140</code> vs trống / NCD00235<br><span class="lab">Đề xuất:</span> <b>Đo góc bằng thước đo góc ⇒ 02140. Đổi đơn vị độ dài, khối lượng, thời gian KHÔNG vào 02140</b><br><span class="lab">Vì sao:</span> Mô tả NHÓM nhắc đơn vị đo, mô tả DẠNG chỉ nói góc, đường thẳng, hình thoi, HBH<br><span class="lab">Câu chứng:</span> <span class="m">T105000000631 (máy vừa 02140)</span></div>
+<div class="o"><label><input type="radio" name="NCD00232-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00232-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00232-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00232-C3" data-nhan="NCD00232 · C3 · Hai tam giác CHUNG ĐÁY (so diện tích qua chiều cao)"><div class="t"><b>C3. Hai tam giác CHUNG ĐÁY (so diện tích qua chiều cao)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB03603</code> vs <code>NDB02147</code> / trống<br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB03603</code> (trên lưới ô vuông đếm ô ⇒ 03617)</b><br><span class="lab">Vì sao:</span> Tên "chung đáy", mô tả chỉ nói chung chiều cao (bản đồ tự lệch); nhận cả hai ca<br><span class="lab">Câu chứng:</span> <span class="m">T105000000728 (máy vừa 02147, trên lưới)</span></div>
+<div class="o"><label><input type="radio" name="NCD00232-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00232-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00232-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00232-C4" data-nhan="NCD00232 · C4 · Độ dài đường ghép từ nửa đường tròn (chu vi hình ghép)"><div class="t"><b>C4. Độ dài đường ghép từ nửa đường tròn (chu vi hình ghép)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02151</code> vs <code>NDB02152</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02151</code></b><br><span class="lab">Vì sao:</span> 02152 chỉ nói diện tích; kỹ năng đo là chu vi hình tròn<br><span class="lab">Câu chứng:</span> <span class="m">T105000000753 (máy vừa 02151)</span></div>
+<div class="o"><label><input type="radio" name="NCD00232-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00232-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00232-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00232-C5" data-nhan="NCD00232 · C5 · Diện tích có phần hình tròn: lời văn vs hình tô đậm"><div class="t"><b>C5. Diện tích có phần hình tròn: lời văn vs hình tô đậm</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02152</code> vs <code>NDB03616</code> (dạng sau, không mô tả)<br><span class="lab">Đề xuất:</span> <b>Lời văn "hình lớn có hình tròn ở giữa / bỏ hình tròn" ⇒ 02152; HÌNH VẼ phần tô đậm giới hạn bởi cung tròn, phải ghép – bù ⇒ 03616</b><br><span class="lab">Vì sao:</span> Mô tả 02152 nêu "hình vuông khoét hình tròn", nhãn người T1899, T1922 ⇒ 02152; 03616 trống mô tả<br><span class="lab">Câu chứng:</span> <span class="m">T105000000505 (máy 02152)</span></div>
+<div class="o"><label><input type="radio" name="NCD00232-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00232-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00232-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00232-C6" data-nhan="NCD00232 · C6 · Nhóm hình khối (11 dạng không mô tả)"><div class="t"><b>C6. Nhóm hình khối (11 dạng không mô tả)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> 03606 / 03612 / 03613 / 03614 / 03615; 03609 / 03610<br><span class="lab">Đề xuất:</span> <b>Như mục B: căn phòng có trừ cửa ⇒ 03613; bể / hộp không nắp ⇒ 03606; mực nước, thả vật ⇒ 03614; lượng nước có / bơm thêm ⇒ 03615; chỉ sức chứa cả bể ⇒ 03612; cạnh lập phương lấy bằng một phép chia (tổng 12 cạnh) ⇒ 03609</b><br><span class="lab">Vì sao:</span> Theo tên dạng + nhãn máy đề thi (khớp, trừ T105000000424 máy 03610 ⇒ 03609); cần điền mô tả bản đồ<br><span class="lab">Câu chứng:</span> <span class="m">T105000000433, 252, 366, 391, 546, 273, 338, 424, 438</span></div>
+<div class="o"><label><input type="radio" name="NCD00232-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00232-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00232-C6" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (3)</h3><div class="q" data-k="NCD00232-D1" data-nhan="NCD00232 · D1 · Hình trụ (nhận biết, khai triển)"><div class="t"><b>D1. Hình trụ (nhận biết, khai triển)</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Hình khai triển của hình trụ: HCN + hai hình tròn<br><span class="lab">Câu chứng:</span> <span class="m">T105000000581</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB03605</code></div>
+<div class="o"><label><input type="radio" name="NCD00232-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00232-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00232-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00232-D1" placeholder="ghi chú"></div><div class="q" data-k="NCD00232-D2" data-nhan="NCD00232 · D2 · Điểm trong / ngoài hình tròn"><div class="t"><b>D2. Điểm trong / ngoài hình tròn</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Vùng phủ sóng bán kính r, vị trí nào nhận được sóng (so khoảng cách với bán kính, trên lưới)<br><span class="lab">Câu chứng:</span> <span class="m">T105000000750</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB02150</code></div>
+<div class="o"><label><input type="radio" name="NCD00232-D2" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00232-D2" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00232-D2" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00232-D2" placeholder="ghi chú"></div><div class="q" data-k="NCD00232-D3" data-nhan="NCD00232 · D3 · Chia / xếp hình chữ nhật thành các hình nhỏ cho trước"><div class="t"><b>D3. Chia / xếp hình chữ nhật thành các hình nhỏ cho trước</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Vẽ cách chia HCN 12 m × 7 m thành 7 ô 4 m × 3 m; không tính diện tích<br><span class="lab">Câu chứng:</span> <span class="m">T105000000654, T105000000681</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB02152</code></div>
+<div class="o"><label><input type="radio" name="NCD00232-D3" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00232-D3" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00232-D3" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00232-D3" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: câu về HÌNH (lớp 5 nằm ở kho Đại, không phải HINH): nhận biết / đếm / vẽ góc, đường song song – vuông góc, hình thoi, hình bình hành, tam giác, hình thang, đường tròn · chu vi, diện tích tam giác, hình thang, hình tròn, HCN, HV, hình ghép, hình trên lưới ô vuông · hình hộp chữ nhật, hình lập phương (khai triển, $S_{xq}$, $S_{tp}$, thể tích) và bài thực tế (sơn phòng, bể nước).</div>
+<div class="li" style="margin-left:0px">• Bài nhiều bước: bước lấy số liệu chỉ là một phép tính (nhân phân số, %, TBC, cộng trừ, đổi đơn vị) rồi áp công thức hình ⇒ ở đây (nhãn người T1050000001903, 1922). Bước đầu là sơ đồ tổng / hiệu – tỉ, tổng – hiệu ⇒ NCD00229; bước đầu là tỉ lệ bản đồ ⇒ NCD00228 <code>NDB02123</code> (nhãn người T105000000278, 845) (C #1).</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• HCN cho CHU VI + tỉ / hiệu hai cạnh (có thể hỏi tiếp diện tích) ⇒ NCD00229 <code>NDB01855</code> / <code>NDB03595</code>.</div>
+<div class="li" style="margin-left:18px">• Đổi, so sánh số đo diện tích / thể tích; tính diện tích khu đất rồi hỏi kết quả theo ha / km² ⇒ NCD00235 (<code>NDB02141</code>, <code>NDB02143</code>); lát nền bằng gạch (số viên, số hộp, tiền) ⇒ NCD00235 <code>NDB02142</code>.</div>
+<div class="li" style="margin-left:18px">• Thể tích bằng cách ĐẾM hình lập phương đơn vị ⇒ NCD00235 <code>NDB02791</code>.</div>
+<div class="li" style="margin-left:18px">• Quãng đường / thời gian chuyển động (dù quãng đường là chu vi sân) ⇒ NCD00230 <code>NDB02134</code>.</div>
+<div class="li" style="margin-left:18px">• Đổi đơn vị độ dài, khối lượng ⇒ NCD00228 <code>NDB02102</code>; thời gian ⇒ NCD00235 — dù mô tả nhóm "Ôn Hình học và đo lường" có nhắc (C #2).</div>
+<div class="li" style="margin-left:18px">• Chu vi HCN đơn giản trong bài lời văn số thập phân ⇒ NCD00228 <code>NDB02115</code> (ví dụ bản đồ NCD00228; chủ đề này không có dạng chu vi HCN).</div>
+
+</div></details>
+<details><summary>Sổ 26 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02140 · 02146 · 02147 · 02675 · 03603 · 02148 · 02149 · 02796 · 03604 · 02150 · 02151 · 02797 · 02672 · 02152 · 03616 · 03617 · 03605 · 03606 · 03612 · 03607 · 03608 · 03609 · 03610 · 03613 · 03614 · 03615.</p>
+<p>Luật chung: hỏi diện tích / chu vi của MỘT hình quen thuộc ⇒ dạng của hình đó, kể cả khi sau đó tính tiếp thực tế (phần còn lại, sản lượng, tiền — nhãn người 02149). Câu nhiều ý tính riêng từng hình khác loại ⇒ <code>vua</code> hai dạng chính.</p>
+
+<h4>Tính chất cơ bản của các hình › Ôn Hình học và đo lường</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02140</b> · Góc, đường thẳng, hình thoi, hình bình hành</div>
+<div class="li" style="margin-left:18px">• Nhận: đếm / gọi tên góc nhọn – vuông – tù, cặp đường song song, vuông góc; nhận biết, đếm, vẽ hình thoi, HBH (cả trên lưới); chu vi hình thoi, HBH (ví dụ bản đồ); đo góc bằng thước đo góc (C #2). Không diện tích.</div>
+<div class="li" style="margin-left:18px">• Khác: hình được hỏi là tam giác ⇒ <code>NDB02146</code>; là hình thang ⇒ <code>NDB02148</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình chữ nhật có mấy cặp cạnh song song?</div>
+<h4>Tính diện tích các hình › Diện tích tam giác</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02146</b> · Nhận diện các loại tam giác, Xác định đường cao hình tam giác</div>
+<div class="li" style="margin-left:18px">• Nhận: gọi tên cạnh, đỉnh, góc; phân loại tam giác nhọn / vuông / tù (cả đồ vật dạng tam giác); đếm, chỉ ra các hình tam giác trong hình; chỉ ra hoặc VẼ đường cao ứng với đáy (cả trên lưới, đường cao ngoài tam giác tù). Chưa tính toán.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tam giác MNP có các góc 50°, 60°, 70°. Là tam giác gì?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02147</b> · Diện tích hình tam giác</div>
+<div class="li" style="margin-left:18px">• Nhận: cho đáy và chiều cao tương ứng (có thể khác đơn vị; tam giác vuông cho hai cạnh góc vuông; đọc trên hình có số đo), tính diện tích.</div>
+<div class="li" style="margin-left:18px">• Khác: biết diện tích, tìm đáy / chiều cao ⇒ <code>NDB02675</code> · hai tam giác chung chiều cao ⇒ <code>NDB03603</code> · đo trên lưới ô vuông ⇒ <code>NDB03617</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tam giác đáy 6 dm, chiều cao 45 cm. Tính diện tích.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02675</b> · Tìm đáy hoặc chiều cao khi biết diện tích tam giác</div>
+<div class="li" style="margin-left:18px">• Nhận: biết diện tích (hoặc suy ra bằng một phép tính, vd "cắt đôi thành hai mảnh mỗi mảnh …") và một yếu tố, tìm yếu tố kia ($\times 2$ rồi chia). Gồm "kéo dài đáy thêm … thì diện tích tăng …" (lý thuyết bản đồ ghi rõ) rồi hỏi tiếp diện tích ban đầu.</div>
+<div class="li" style="margin-left:18px">• Khác: điểm chia nằm TRÊN cạnh, hai tam giác chung chiều cao ⇒ <code>NDB03603</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tam giác diện tích 420 cm², chiều cao 24 cm. Tính đáy.</div>
+<div class="li" style="margin-left:0px">• <b>NDB03603</b> · Tỉ lệ diện tích 2 tam giác chung đáy</div>
+<div class="li" style="margin-left:18px">• Nhận: một điểm trên một cạnh chia tam giác thành hai tam giác chung chiều cao; cho hai đoạn (hoặc tỉ số đoạn, trung điểm) + một diện tích, hỏi diện tích tam giác kia / cả tam giác, hoặc ngược lại hỏi đoạn. Gồm hai tam giác CHUNG ĐÁY so diện tích qua chiều cao (đề xuất theo tên, C #3).</div>
+<div class="li" style="margin-left:18px">• Khác: đo bằng đếm ô trên lưới ⇒ <code>NDB03617</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tam giác ABC, M là trung điểm BC, diện tích ACM là 46 m². Tính diện tích ABC.</div>
+<h4>Tính diện tích các hình › Hình thang</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02148</b> · Nhận diện hình thang, xác định đường cao hình thang</div>
+<div class="li" style="margin-left:18px">• Nhận: nhận ra / đếm / VẼ hình thang (cả lưới ô vuông), hình thang vuông (kiểm bằng ê ke), chỉ ra đáy, đường cao. Chưa tính diện tích.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tứ giác ABCD có AB song song CD, AD không song song BC. ABCD là hình gì?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02149</b> · Diện tích hình thang</div>
+<div class="li" style="margin-left:18px">• Nhận: cho hai đáy (hoặc tổng hai đáy) và chiều cao — có thể lấy bằng một phép tính (đáy bé bằng $\frac58$ đáy lớn, kém đáy lớn 9 m, chiều cao bằng TBC hai đáy) — tính diện tích, có thể tính tiếp phần còn lại, sản lượng (nhãn người T1050000001903, 1913, 1919).</div>
+<div class="li" style="margin-left:18px">• Khác: phải giải tổng – hiệu (tổng và hiệu hai đáy) mới có đáy dùng tiếp ⇒ NCD00229 <code>NDB03594</code> (C #1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình thang hai đáy 14 cm và 10 cm, chiều cao 6 cm. Tính diện tích.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02796</b> · Tìm đáy hoặc chiều cao khi biết diện tích hình thang</div>
+<div class="li" style="margin-left:18px">• Nhận: biết diện tích, tìm chiều cao / tổng hai đáy / một đáy; gồm biết tổng hai đáy rồi dùng hiệu để tách hai đáy (ví dụ bản đồ).</div>
+<div class="li" style="margin-left:18px">• Khác: kéo dài đáy, phần tăng là tam giác ⇒ <code>NDB03604</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình thang diện tích 360 cm², hai đáy 30 cm và 18 cm. Tính chiều cao.</div>
+<div class="li" style="margin-left:0px">• <b>NDB03604</b> · Bài toán hình thang mở rộng thêm hình tam giác</div>
+<div class="li" style="margin-left:18px">• Nhận: kéo dài một đáy (hình vẽ, hoặc lời "mở rộng / tăng đáy lớn thêm … m thì diện tích tăng … m²"); chiều cao tìm qua tam giác thêm (hoặc ngược lại); hỏi diện tích lúc đầu / sau, một đáy, đoạn kéo dài.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Kéo dài đáy lớn thêm 5 m thì diện tích tăng 30 m²; hai đáy 12 m, 20 m. Tính diện tích lúc đầu.</div>
+<h4>Tính diện tích các hình › Hình tròn</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02150</b> · Vẽ đường tròn</div>
+<div class="li" style="margin-left:18px">• Nhận: vẽ đường tròn cho tâm và bán kính / đường kính (mở com pa bao nhiêu); xác định tâm, bán kính, đường kính. Không tính chu vi, diện tích.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Vẽ đường tròn đường kính 70 mm. Mở com pa bao nhiêu xăng-ti-mét?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02151</b> · Chu vi, diện tích hình tròn</div>
+<div class="li" style="margin-left:18px">• Nhận: cho bán kính / đường kính (vật tròn: đĩa, bánh xe, vòng dây), tính chu vi hoặc diện tích; bánh xe lăn n vòng đi bao xa; dây uốn vòng tròn còn thừa (nhãn người). Gồm độ dài đường ghép từ các nửa đường tròn (đề xuất, C #4).</div>
+<div class="li" style="margin-left:18px">• Khác: biết chu vi / diện tích, tìm $r$, $d$ (hoặc từ chu vi tìm diện tích) ⇒ <code>NDB02797</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bánh xe đường kính 0,6 m lăn 100 vòng thì đi được bao xa?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02797</b> · Tìm bán kính, đường kính khi biết chu vi hoặc diện tích hình tròn</div>
+<div class="li" style="margin-left:18px">• Nhận: tính ngược: chu vi (hoặc diện tích) ⇒ $d$, $r$; biết chu vi tính diện tích; quãng đường + số vòng ⇒ đường kính bánh xe.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bồn hoa tròn chu vi 31,4 m. Tính diện tích.</div>
+<h4>Tính diện tích các hình › Hình chữ nhật và hình vuông</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02672</b> · Bài toán thực tế về diện tích hình chữ nhật, hình vuông</div>
+<div class="li" style="margin-left:18px">• Nhận: diện tích HCN / HV khi kích thước cho sẵn hoặc lấy bằng một phép tính (rộng bằng $\frac35$ dài; HV biết chu vi), rồi dùng diện tích trả lời câu thực tế (sản lượng mỗi 100 m², số cây…), có thể đổi đơn vị giữa chừng.</div>
+<div class="li" style="margin-left:18px">• Khác: chu vi + tỉ / hiệu hai cạnh ⇒ NCD00229 (<code>NDB01855</code>, <code>NDB03595</code>) · ĐÍCH là số đo theo ha / km² ⇒ NCD00235 <code>NDB02141</code> · lát gạch ⇒ NCD00235 <code>NDB02142</code> · HCN bớt / ghép hình khác ⇒ <code>NDB02152</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình vuông chu vi 36 cm. Diện tích là bao nhiêu?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<h4>Tính diện tích các hình đặc biệt › Hình ghép (chia hình)</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02152</b> · Tính diện tích các hình kì dị bằng phương pháp chia hình</div>
+<div class="li" style="margin-left:18px">• Nhận: hình ghép / bị khoét gồm các hình KHÁC LOẠI, tự chia hoặc lấy hình lớn trừ phần bỏ: mảnh đất nhiều cạnh, HCN + tam giác, hình vuông cắt bốn góc, sân / vườn có ao – bồn hoa tròn ở giữa (nhãn người T1050000001899, 1922), biển báo tròn trừ HCN.</div>
+<div class="li" style="margin-left:18px">• Khác: ghép từ các hình GIỐNG HỆT đã chia sẵn, hoặc bản thân là hình thang / tam giác chỉ thiếu một cạnh ⇒ dạng của hình đó (mô tả) · HÌNH VẼ có phần tô đậm tạo bởi cung tròn ⇒ <code>NDB03616</code> · đo bằng đếm ô ⇒ <code>NDB03617</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Sân HCN dài 40 m, rộng bằng $\frac35$ dài, giữa sân có bồn hoa tròn bán kính 3 m. Tính phần sân còn lại.</div>
+<h4>Tính diện tích các hình đặc biệt › Tính diện tích phần in đậm</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03616</b> · Bài toán hình in đậm liên quan đến hình tròn</div>
+<div class="li" style="margin-left:18px">• Nhận: đề cho HÌNH VẼ có phần tô đậm / gạch chéo giới hạn bởi cung tròn (nửa, phần tư hình tròn ghép với hình vuông, HCN, tam giác; hình tròn trong / ngoài hình vuông), phải ghép – bù các phần mới tính được (đề xuất, C #5).</div>
+<div class="li" style="margin-left:18px">• Khác: bài lời văn "hình lớn có ao / bồn hoa tròn ở giữa" ⇒ <code>NDB02152</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình vuông cạnh 10 cm có bốn phần tư hình tròn ở bốn góc; tính phần tô đậm còn lại.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<h4>Tính diện tích các hình đặc biệt › Tính diện tích trên lưới ô vuông</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03617</b> · Tính diện tích hình trên lưới ô vuông</div>
+<div class="li" style="margin-left:18px">• Nhận: hình (đơn hay ghép: cái chậu, cây thông, hai tam giác…) vẽ trên lưới, độ dài đọc bằng ĐẾM ô (mỗi ô 1 cm); hỏi diện tích hoặc so diện tích.</div>
+<div class="li" style="margin-left:18px">• Khác: lưới chỉ để vẽ / nhận diện hình, không hỏi diện tích ⇒ <code>NDB02140</code>/<code>NDB02146</code>/<code>NDB02148</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Trên giấy ô vuông cạnh 1 cm có cây thông gồm ba tam giác và một hình vuông. Tính diện tích.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<h4>Diện tích -  thể tích của hình khối › Hình hộp chữ nhật</h4>
+<p>(Nhóm hình khối thiếu mô tả — ranh giới là đề xuất, C #6.)</p>
+<div class="li" style="margin-left:0px">• <b>NDB03605</b> · Hình khai triển của hình hộp chữ nhật</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn / nhận ra / vẽ hình khai triển của HHCN, mặt nào đối diện mặt nào.</div>
+<div class="li" style="margin-left:18px">• Khác: hình lập phương ⇒ <code>NDB03608</code> · hình trụ ⇒ trống <code>THIẾU DẠNG</code> (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình nào sau đây là hình khai triển của hình hộp chữ nhật?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03606</b> · Tính diện tích xung quanh - diện tích toàn phần hình hộp chữ nhật</div>
+<div class="li" style="margin-left:18px">• Nhận: $S_{xq}$, $S_{tp}$ HHCN, kể cả lời văn đúng một trong hai (sơn xung quanh khối gỗ) hoặc hộp / bể không nắp ($S_{xq}$ + một đáy: ốp gạch đáy và xung quanh bể).</div>
+<div class="li" style="margin-left:18px">• Khác: căn phòng (tường ± trần) có trừ cửa ⇒ <code>NDB03613</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bể dài 4,5 m, rộng 2,5 m, cao 1,5 m; ốp gạch đáy và xung quanh. Tính diện tích ốp.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03612</b> · Thể tích hình hộp chữ nhật</div>
+<div class="li" style="margin-left:18px">• Nhận: thể tích HHCN từ ba kích thước (kích thước lấy bằng một phép tính được), kể cả sức chứa cả bể ra lít.</div>
+<div class="li" style="margin-left:18px">• Khác: tìm kích thước khi biết $V$ / $S$ ⇒ <code>NDB03607</code> · mực nước, thả vật ⇒ <code>NDB03614</code> · nước đang có / bơm thêm ⇒ <code>NDB03615</code> · kích thước phải giải tổng – hiệu / hiệu – tỉ trước ⇒ NCD00229 (C #1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hộp dài 12 cm, rộng 8 cm, cao 5 cm. Tính thể tích.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03607</b> · Tính kích thước của hình hộp chữ nhật khi biết diện tích - thể tích</div>
+<div class="li" style="margin-left:18px">• Nhận: biết $V$ (hoặc $S_{xq}$, $S_{đáy}$) và hai kích thước / diện tích đáy, tính ngược kích thước còn lại (chiều cao bể = $V : S_{đáy}$).</div>
+<div class="li" style="margin-left:18px">• Mẫu: HHCN thể tích 2,52 m³, diện tích đáy 1,8 m². Tính chiều cao.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<h4>Diện tích -  thể tích của hình khối › Hình lập phương</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03608</b> · Hình khai triển của hình lập phương</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn / nhận ra hình khai triển của hình lập phương.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Trong các hình dưới đây, hình nào là hình khai triển của hình lập phương?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03609</b> · Tính diện tích xung quanh - diện tích toàn phần - thể tích hình lập phương</div>
+<div class="li" style="margin-left:18px">• Nhận: biết cạnh (hoặc lấy cạnh bằng một phép chia, vd tổng 12 cạnh), tính $S_{xq}$, $S_{tp}$, $V$.</div>
+<div class="li" style="margin-left:18px">• Khác: biết $S$ / $V$, tính ngược ⇒ <code>NDB03610</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình lập phương cạnh 5,5 dm. Thể tích là bao nhiêu?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03610</b> · Tính cạnh hình lập phương khi biết diện tích - thể tích</div>
+<div class="li" style="margin-left:18px">• Nhận: biết $S_{xq}$ / $S_{tp}$ / $V$, tìm cạnh (một mặt = $S_{tp}:6$, cạnh × cạnh = …), hoặc từ $S_{tp}$ suy $S_{xq}$.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình lập phương có $S_{tp}$ = 37,5 cm². Tính $S_{xq}$.</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<h4>Diện tích -  thể tích của hình khối › Bài toán thực tế liên quan đến diện tích - thể tích hình khối</h4>
+<div class="li" style="margin-left:0px">• <b>NDB03613</b> · Bài toán sơn phòng</div>
+<div class="li" style="margin-left:18px">• Nhận: căn phòng HHCN: sơn / quét vôi / dán tường xung quanh (± trần, ± nền), TRỪ diện tích cửa hoặc phần không sơn.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Phòng dài 7 m, rộng 5 m, cao 3,8 m; quét vôi tường và trần, cửa 8,5 m². Diện tích quét vôi?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03614</b> · Bài toán bể cá</div>
+<div class="li" style="margin-left:18px">• Nhận: MỰC NƯỚC trong bể: thả vật (hòn non bộ, đá) làm nước dâng ⇒ thể tích vật; mực nước theo % / phân số chiều cao; mực nước = thể tích nước : diện tích đáy.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bể dài 1,5 m, rộng 0,6 m; mực nước 0,45 m; thả hòn non bộ thì nước dâng bằng 60% chiều cao 1 m. Thể tích hòn non bộ?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+<div class="li" style="margin-left:0px">• <b>NDB03615</b> · Bài toán bơm nước</div>
+<div class="li" style="margin-left:18px">• Nhận: LƯỢNG NƯỚC trong bể: nước chiếm % thể tích bể, cần bơm thêm bao nhiêu lít cho đầy, vòi chảy mỗi phút bao nhiêu lít ⇒ bao lâu đầy (đổi m³ ↔ lít).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bể 4,2 m × 2 m × 1,5 m đang chứa 40% thể tích. Bơm thêm bao nhiêu lít thì đầy?</div>
+<div class="li" style="margin-left:18px">• ⚠ Bản đồ thiếu mô tả, lý thuyết, ví dụ — tối đa <code>vua</code></div>
+
+</div></details></section><section class="cd"><h2>Đơn vị đo lường (NCD00235)</h2>
+<h3>Ranh giới đề xuất (2)</h3><div class="q" data-k="NCD00235-C1" data-nhan="NCD00235 · C1 · Đổi / so sánh số đo độ dài, khối lượng, dung tích (cả câu trộn loại)"><div class="t"><b>C1. Đổi / so sánh số đo độ dài, khối lượng, dung tích (cả câu trộn loại)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00228 <code>NDB02102</code> vs <code>NDB02142</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00228 <code>NDB02102</code>; <code>NDB02142</code> chỉ bài lát nền (theo mô tả). Hai nhãn người ở 02142 đề nghị sửa sang 02102</b><br><span class="lab">Vì sao:</span> Mô tả 02142 là lát nền, nhiều bước; mô tả 02102 nhận độ dài, khối lượng; nhãn người NCD00228 T105000000186 (so sánh khối lượng ⇒ 02102), T101, T163 (trộn loại ⇒ 02102). Cùng luật sổ NCD00228 C#8<br><span class="lab">Câu chứng:</span> <span class="m">T105000000085, 148 (người 02142); máy: T105000000017, 170 (02142), 614, 524</span></div>
+<div class="o"><label><input type="radio" name="NCD00235-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00235-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00235-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00235-C2" data-nhan="NCD00235 · C2 · Tính diện tích khu đất rồi đổi đơn vị"><div class="t"><b>C2. Tính diện tích khu đất rồi đổi đơn vị</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00235 <code>NDB02141</code> vs NCD00232 <code>NDB02672</code><br><span class="lab">Đề xuất:</span> <b>ĐÍCH là số đo theo ha / $km^2$ (khác đơn vị đề cho) ⇒ 02141 / 02143; dùng diện tích trả lời câu thực tế (sản lượng, số cây, tiền) ⇒ 02672</b><br><span class="lab">Vì sao:</span> Mô tả + ví dụ 02141 nêu rõ "khu đất … tính ra ha"; mô tả 02672 là câu thực tế, đổi đơn vị chỉ giữa chừng<br><span class="lab">Câu chứng:</span> <span class="m">T105000000018 (máy 02141)</span></div>
+<div class="o"><label><input type="radio" name="NCD00235-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00235-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00235-C2" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (1)</h3><div class="q" data-k="NCD00235-D1" data-nhan="NCD00235 · D1 · Khối lập phương sơn mặt"><div class="t"><b>D1. Khối lập phương sơn mặt</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Xếp n × n × n khối nhỏ thành khối lớn, sơn mặt ngoài; đếm khối được sơn 3 / 2 / 1 / 0 mặt<br><span class="lab">Câu chứng:</span> <span class="m">T1050000001623</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB02791</code></div>
+<div class="o"><label><input type="radio" name="NCD00235-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00235-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00235-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00235-D1" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: đọc, viết, đổi, so sánh, sắp xếp, ước lượng, tính với SỐ ĐO diện tích ($mm^2$…$km^2$, ha), thể tích ($cm^3$, $dm^3$, $m^3$, lít ↔ $dm^3$), thời gian (giây … thế kỉ); thể tích bằng đếm hình lập phương đơn vị; bài lát nền bằng gạch; khu đất tính ra ha / $km^2$.</div>
+<div class="li" style="margin-left:0px">• <b>Số đo độ dài, khối lượng, dung tích</b> (l, ml) — đổi, so sánh, sắp xếp, kể cả câu trộn với diện tích ⇒ NCD00228 <code>NDB02102</code> (C #1; cùng luật sổ NCD00228 C#8). Chủ đề này không có dạng độ dài / khối lượng; <code>NDB02142</code> chỉ là bài lát nền.</div>
+<div class="li" style="margin-left:0px">• <b>Số đo diện tích</b>: số đo HAI tên đơn vị viết thành số thập phân, hoặc lệnh nói rõ "số thập phân" ⇒ NCD00228 <code>NDB02103</code> (nhãn người T105000000140); còn lại — một tên đơn vị, so sánh, sắp xếp, chọn số đo, đáp số phân số thập phân ⇒ ở ĐÂY <code>NDB02141</code>/<code>NDB02143</code> (nhãn người T1050000001912, T105110103022) (cùng luật sổ NCD00228 C#7).</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Có vận tốc / quãng đường của chuyển động ⇒ NCD00230.</div>
+<div class="li" style="margin-left:18px">• Tính diện tích / thể tích của hình rồi dùng vào câu thực tế (không hỏi kết quả theo đơn vị khác) ⇒ NCD00232; thể tích hình hộp bằng công thức ⇒ NCD00232 <code>NDB03612</code>.</div>
+<div class="li" style="margin-left:18px">• Bài thời gian giải bằng sơ đồ (vd "thời gian từ giờ đến nửa đêm bằng $\frac12$ thời gian từ 0 giờ đến giờ") ⇒ NCD00229 <code>NDB01854</code>.</div>
+<div class="li" style="margin-left:18px">• Bài tổng – tỉ có đơn vị lít / $dm^3$ ⇒ NCD00229 (bước sơ đồ đi trước).</div>
+<div class="li" style="margin-left:18px">• Phân số của một diện tích (bác có 0,15 ha, dùng $\frac7{10}$ …) mà khâu chính là nhân phân số ⇒ NCD00228 <code>NDB02089</code> (nhãn người).</div>
+
+</div></details>
+<details><summary>Sổ 12 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02141 · 02143 · 02142 · 02791 · 02792 · 02144 · 02145 · 02793 · 02128 · 02129 · 02130 · 02131.</p>
+
+<h4>Đơn vị đo › Đơn vị đo diện tích</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02141</b> · Ki-lô-mét vuông. Héc-ta</div>
+<div class="li" style="margin-left:18px">• Nhận: câu CHỈ dùng $km^2$, ha, $m^2$: đọc, viết, đổi (một hay hai tên đơn vị), so sánh, sắp xếp, chọn số đo hợp địa danh; khu đất / vùng đất tính diện tích (HCN, HV) rồi trả lời theo ha / $km^2$, cộng trừ diện tích vườn quốc gia rồi đổi.</div>
+<div class="li" style="margin-left:18px">• Khác: có $dm^2$, $cm^2$, $mm^2$ ⇒ <code>NDB02143</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Khu đất hình vuông cạnh 200 m. Diện tích bao nhiêu héc-ta?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02143</b> · Các đơn vị đo diện tích</div>
+<div class="li" style="margin-left:18px">• Nhận: câu có $dm^2$, $cm^2$ hoặc $mm^2$ (có thể kèm $km^2$, ha, $m^2$): đổi một / hai tên đơn vị, so sánh, sắp xếp, chọn số đo hợp đồ vật, bài toán đổi đơn vị diện tích; cả viết ra phân số thập phân.</div>
+<div class="li" style="margin-left:18px">• Khác: chỉ $km^2$, ha, $m^2$ ⇒ <code>NDB02141</code> · hai tên đơn vị viết ra số thập phân ⇒ NCD00228 <code>NDB02103</code> · trộn với độ dài / khối lượng ⇒ NCD00228 <code>NDB02102</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Lá cờ diện tích 135 000 cm². Tính theo mét vuông là bao nhiêu?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02142</b> · Thực hành và trải nghiệm với một số đơn vị đo đại lượng</div>
+<div class="li" style="margin-left:18px">• Nhận: bài thực hành nhiều bước: diện tích mặt sàn, lát nền bằng gạch vuông ⇒ số viên, số hộp, tiền, có đổi độ dài – diện tích.</div>
+<div class="li" style="margin-left:18px">• Khác: đổi / so sánh số đo độ dài, khối lượng (dù không có bài toán) ⇒ NCD00228 <code>NDB02102</code> (C #1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Phòng 8 m × 6 m lát gạch vuông cạnh 50 cm, hộp 4 viên giá 140 000 đồng. Tiền mua gạch?</div>
+<h4>Đơn vị đo › Đơn vị đo thể tích</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02791</b> · Thể tích của một hình (đếm hình lập phương đơn vị)</div>
+<div class="li" style="margin-left:18px">• Nhận: hình xếp từ hình lập phương nhỏ (1 $cm^3$): đếm số khối (theo tầng), nêu thể tích, so sánh thể tích các hình. Chưa dùng công thức.</div>
+<div class="li" style="margin-left:18px">• Khác: đếm khối nhỏ được sơn mấy mặt ⇒ trống <code>THIẾU DẠNG</code> (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình A gồm 16 hình lập phương nhỏ, hình B gồm 18. Hình nào thể tích lớn hơn?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02792</b> · Đọc, viết số đo thể tích</div>
+<div class="li" style="margin-left:18px">• Nhận: CHỈ chuyển giữa chữ và số ("Hai trăm linh năm xăng-ti-mét khối" ↔ $205\ cm^3$, đọc $84{,}25\ m^3$); không đổi đơn vị.</div>
+<div class="li" style="margin-left:18px">• Khác: có đổi đơn vị (dù hỏi "= ? $dm^3$") ⇒ <code>NDB02144</code>/<code>NDB02145</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đọc số đo $84{,}25\ m^3$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02144</b> · Chuyển đại lượng thể tích một đơn vị về một đơn vị</div>
+<div class="li" style="margin-left:18px">• Nhận: số đo MỘT tên đơn vị đổi sang đơn vị khác (×/: 1000); so sánh, sắp xếp các số đo thể tích mỗi số một tên đơn vị (nhãn người T105000000571, 575).</div>
+<div class="li" style="margin-left:18px">• Khác: có số đo HAI tên đơn vị ($3\ m^3\ 250\ dm^3$) ⇒ <code>NDB02145</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đổi $7500\ cm^3$ ra $dm^3$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02145</b> · Chuyển đại lượng thể tích hai đơn vị về một đơn vị</div>
+<div class="li" style="margin-left:18px">• Nhận: có số đo HAI tên đơn vị: đổi về một đơn vị (kể cả ra số thập phân $3\ dm^3\ 12\ cm^3 = 3{,}012\ dm^3$), hoặc so sánh có mặt số đo hai tên đơn vị (dạng sau).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $6\ m^3\ 8\ dm^3$ = … $dm^3$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02793</b> · Ước lượng và bài toán thực tế với số đo thể tích</div>
+<div class="li" style="margin-left:18px">• Nhận: chọn số đo thể tích hợp đồ vật; cộng trừ nhân chia số đo thể tích; đổi lít ↔ $dm^3$; tiền nước theo bậc $m^3$.</div>
+<div class="li" style="margin-left:18px">• Khác: thể tích HHCN / lượng nước trong bể ⇒ NCD00232 (<code>NDB03612</code>, <code>NDB03615</code>).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dùng 15 m³ nước, 10 m³ đầu giá 5 973 đ, 5 m³ sau giá 7 052 đ. Tiền nước?</div>
+<h4>Đơn vị đo › Đơn vị đo thời gian</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02128</b> · Cộng trừ số đo thời gian</div>
+<div class="li" style="margin-left:18px">• Nhận: cộng / trừ hai số đo thời gian nhiều đơn vị (đổi, mượn 60), cả tính khoảng thời gian giờ đi – giờ đến.</div>
+<div class="li" style="margin-left:18px">• Khác: biểu thức có cả nhân / chia số đo ⇒ <code>NDB02130</code> · câu nhiều ý vừa cộng trừ vừa nhân chia ⇒ <code>vua</code> 02128 / 02130.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Xe khởi hành 7 giờ 45 phút, đến 11 giờ 20 phút. Đi hết bao lâu?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02129</b> · Đổi đơn vị đo thời gian</div>
+<div class="li" style="margin-left:18px">• Nhận: đổi số đo thời gian (giờ ↔ phút, số đo phức ↔ đơn, $\frac14$ ngày = … giờ, 3,9 giờ = … phút); không có phép tính giữa hai số đo.</div>
+<div class="li" style="margin-left:18px">• Khác: đổi để so sánh / sắp xếp ⇒ <code>NDB02131</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: 4 giờ 12 phút = … giờ.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02130</b> · Nhân chia số đo thời gian với 1 số</div>
+<div class="li" style="margin-left:18px">• Nhận: nhân / chia số đo thời gian (nhiều đơn vị hoặc số thập phân) với một số; gồm biểu thức trộn nhân chia với cộng trừ ("1 phút 11 giây × 4 − 1 phút 55 giây").</div>
+<div class="li" style="margin-left:18px">• Mẫu: Làm 4 sản phẩm hết 6 giờ 20 phút. Một sản phẩm hết bao lâu?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02131</b> · So sánh các đại lượng thời gian</div>
+<div class="li" style="margin-left:18px">• Nhận: điền dấu, sắp xếp, tìm lớn / bé nhất, ai nhanh nhất giữa các số đo thời gian khác đơn vị / dạng.</div>
+<div class="li" style="margin-left:18px">• Mẫu: An chạy 5 phút 40 giây, Bình 335 giây, Cường 5,5 phút. Ai nhanh nhất?</div>
+
+</div></details></section></main>
+<div class="bar"><b id="dem"></b><button id="sao">Sao chép câu trả lời</button><textarea id="kq" readonly placeholder="Bấm Sao chép — nội dung hiện ở đây"></textarea></div>
+<script>
+const K='so-phan-dang-k5';let s={};try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const luu=()=>{try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}};
+const ve=()=>{let n=0;document.querySelectorAll('.q').forEach(q=>{const k=q.dataset.k,ok=!!(s[k]&&s[k].c);q.classList.toggle('xong',ok);if(ok)n++});document.getElementById('dem').textContent=n+' / 38 mục đã chọn'};
+document.querySelectorAll('input[type=radio]').forEach(r=>{if(s[r.name]&&s[r.name].c===r.value)r.checked=true;r.onchange=()=>{(s[r.name]=s[r.name]||{}).c=r.value;luu();ve()}});
+document.querySelectorAll('.gc').forEach(g=>{const k=g.dataset.g;if(s[k]&&s[k].g)g.value=s[k].g;g.oninput=()=>{(s[k]=s[k]||{}).g=g.value;luu()}});
+document.getElementById('sao').onclick=()=>{const t=[...document.querySelectorAll('.q')].filter(q=>s[q.dataset.k]&&(s[q.dataset.k].c||s[q.dataset.k].g)).map(q=>{const v=s[q.dataset.k];return q.dataset.nhan+' → '+(v.c||'—')+(v.g?' · '+v.g:'')}).join('\n');const a=document.getElementById('kq');a.value=t||'(chưa chọn mục nào)';a.select();try{navigator.clipboard.writeText(a.value)}catch(e){}};
+ve();
+</script></body></html>

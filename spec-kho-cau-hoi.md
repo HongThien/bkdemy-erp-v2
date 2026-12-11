@@ -1025,6 +1025,7 @@ Nhãn môn: có (`mon` chép từ đề). · Mã gốc: `tai_lieu.id`, dấu bá
 - **Nhóm chưa có bản nào ở kho** ⇒ mọi bản duyệt được như thường, thẻ có dòng "🔁 Trùng với n câu chờ duyệt khác". Người duyệt MỘT bản, các bản còn lại tự thành "đã có trong kho" — không ai phải làm gì thêm.
 - **Máy đánh dấu nhầm** ⇒ trưởng khối đúng khối bấm **"Không phải trùng"**: câu ra khỏi nhóm, hiện lại bảng duyệt. Máy không bao giờ đánh dấu lại câu đã được người gỡ.
 - **Không chắc ⇒ không trùng.** Đánh dấu nhầm làm một câu thật biến mất khỏi hàng duyệt; bỏ sót chỉ làm người duyệt thêm một câu lặp.
+- **Máy KHÔNG ghép (11/12, sau đợt K5):** câu **có hình** (chữ đề trùng mà hình khác ⇒ bài khác: "Hình nào dưới đây là tam giác vuông?" ở 4 đề, 3 đáp án) · hai câu khác **bộ số** (giữ dấu phẩy thập phân: 95,2 ≠ 9,52 — khoá chữ cũ bỏ dấu phẩy) · câu trắc nghiệm khác **bộ phương án** (thứ tự được khác). Cùng luật ở bộ lọc trùng lúc ghi câu (`_kho_insert.mjs`: câu có hình luôn ghi thành câu riêng).
 - Trạng thái "đã có trong kho" **không lưu** — tính lúc đọc từ nhóm trùng + trạng thái duyệt của các bản. Câu kho bị thu hồi / xoá ⇒ các bản trùng tự hiện lại bảng duyệt.
 
 ### 20.2 Trên màn (màn đề ở Kho đề thi)
@@ -1063,6 +1064,8 @@ Mọi bước mặc định chạy thử rồi huỷ; `--ghi` mới ghi. Script 
 
 - **Khối 8 — 09/12 tối, đề ⭐ (đề thi + đề cương), 796 câu Đại chờ duyệt:** máy 190 cặp (chữ 103 · toán 87) + trạm Claude 16 / 42 cặp nghi ⇒ **65 câu đã có trong kho** · **97 câu thuộc 63 nhóm chờ** (duyệt 63 bản là đủ, bớt 34) · lan đề xuất dạng sang 34 bản trùng. Lượt: `kho-rules/dai/lo/k8-sao/trung-1/`.
 - **Khối 9 — 09/12 tối, 19 câu Đại chờ duyệt:** máy 0 cặp · trạm Claude 2 / 4 ⇒ 1 câu đã có trong kho · 1 nhóm chờ. Lượt: `kho-rules/dai/lo/k9-sao/trung-1/`.
+
+- **Khối 5 — 11/12 tối, 854 câu Đại chờ duyệt của 98 đề ⭐:** máy 11 cặp (sau khi thêm luật hình / bộ số / phương án — trước đó máy bắt 14, có cặp khác phương án) + trạm Claude 0 / 31 cặp nghi ⇒ 5 câu đã có trong kho · 5 nhóm chờ. Lượt: `C:/Users/WBPC/bk-kho-lam-viec/trung/k5-1112/`.
 
 ### 20.7 Chưa làm / biết trước
 

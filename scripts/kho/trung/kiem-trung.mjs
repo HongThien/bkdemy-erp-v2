@@ -31,7 +31,7 @@ await c.query(`set statement_timeout = '120s'; set lock_timeout = '5s'`)
 await c.query('begin')
 try {
   const tienTo = 'T1' + String(KHOI).padStart(2, '0') + '%'
-  const { rows: kho } = await c.query(`select ma_cau, noi_dung, dap_an, da_duyet, coalesce(loai_cau, 'tu_luan') loai from dai_cau_hoi where xoa_at is null and ma_cau like $1 order by ma_cau`, [tienTo])
+  const { rows: kho } = await c.query(`select ma_cau, noi_dung, dap_an, da_duyet, coalesce(loai_cau, 'tu_luan') loai, anh_de is not null as co_hinh, lua_chon from dai_cau_hoi where xoa_at is null and ma_cau like $1 order by ma_cau`, [tienTo])
   const { rows: trongDe } = await c.query(`
     select distinct c.ma_cau from tai_lieu t
       ${STD ? `join tai_lieu_tag g on g.tai_lieu_id = t.id and g.tag = 'standard'` : ''}
@@ -49,20 +49,27 @@ try {
   if (!NAP) {
     const ds = kho.map((r) => ({ id: r.ma_cau, noi_dung: r.noi_dung ?? '', dap_an: r.dap_an }))
     const cm = taoChiMuc(ds), theoDs = new Map(ds.map((x) => [x.id, x]))
-    const hopLe = (x, id) => id !== x && !daGo.has(id) && hinhThuc(theoMa.get(id).loai) === hinhThuc(theoMa.get(x).loai)   // cùng hình thức câu; không kéo câu người đã gỡ
+    const hopLe = (x, id) => id !== x && !daGo.has(id) && hinhThuc(theoMa.get(id).loai) === hinhThuc(theoMa.get(x).loai)
+      && !theoMa.get(x).co_hinh && !theoMa.get(id).co_hinh   // cùng hình thức câu; không kéo câu người đã gỡ
+    // 11/12 (K5): khoaChu bỏ dấu phẩy ⇒ '95,2 : 68' ≡ '9,52 : 68'; và không xét phương án ⇒ cùng câu hỏi khác phương án bị ghép. Hai điều kiện thêm:
+    // cùng bộ SỐ (giữ dấu phẩy thập phân) và — câu trắc nghiệm — cùng bộ PHƯƠNG ÁN (không kể thứ tự).
+    const boSo = (t) => (String(t ?? '').replace(/\\[ ,;!]/g, ' ').replaceAll('{,}', ',').replace(/\$/g, '').match(/\d+(?:[.,]\d+)*/g) ?? []).sort().join('|')
+    const boPa = (r) => Array.isArray(r.lua_chon) ? r.lua_chon.map((o) => khoaChu(String(o)) + '#' + boSo(o)).sort().join('¦') : ''
+    const cungBai = (x, id) => { const p = theoMa.get(x), q = theoMa.get(id); return boSo(p.noi_dung) === boSo(q.noi_dung) && boPa(p) === boPa(q) }
+    // ↑ 11/12: câu CÓ HÌNH không ghép trùng — 'Hình nào dưới đây là tam giác vuông?' mỗi đề một hình, đáp án khác (đợt K5 5A); máy không so được hình
     const uuTien = (ids) => [...new Set(ids)].sort((p, q) => (theoMa.get(q).da_duyet - theoMa.get(p).da_duyet) || (p < q ? -1 : 1))   // câu đã ở kho trước
     for (const x of xet) {
       if (nhomCu.has(x)) continue
       const d = theoDs.get(x)
-      const chu = (cm.chu.get(khoaChu(d.noi_dung)) ?? []).filter((id) => hopLe(x, id))
-      const toan = khoaToan(d).manh.flatMap((k) => cm.toan.get(k) ?? []).filter((id) => hopLe(x, id) && !chu.includes(id))
+      const chu = (cm.chu.get(khoaChu(d.noi_dung)) ?? []).filter((id) => hopLe(x, id) && cungBai(x, id))
+      const toan = khoaToan(d).manh.flatMap((k) => cm.toan.get(k) ?? []).filter((id) => hopLe(x, id) && cungBai(x, id) && !chu.includes(id))
       if (chu.length || toan.length) {
         for (const id of uuTien(chu)) cap.push({ a: x, b: id, kieu: 'chu', ly_do: 'máy: cùng đề sau khi chuẩn hoá chữ' })
         for (const id of uuTien(toan)) cap.push({ a: x, b: id, kieu: 'toan', ly_do: 'máy: cùng loại lệnh, biểu thức bằng nhau' })
         continue
       }
       const uv = uuTien(khoaNghi(d).flatMap((k) => cm.khuon.get(k) ?? []).filter((id) => hopLe(x, id))).slice(0, TOI_DA_UV)
-      if (uv.length) nghi.push({ ma_cau: x, de: d.noi_dung, dap_an: d.dap_an ?? null, ung_vien: uv.map((id) => ({ ma_cau: id, de: theoMa.get(id).noi_dung, dap_an: theoMa.get(id).dap_an ?? null, trong_kho: theoMa.get(id).da_duyet })) })
+      if (uv.length) nghi.push({ ma_cau: x, de: d.noi_dung, lua_chon: theoMa.get(x).lua_chon ?? null, dap_an: d.dap_an ?? null, ung_vien: uv.map((id) => ({ ma_cau: id, de: theoMa.get(id).noi_dung, lua_chon: theoMa.get(id).lua_chon ?? null, dap_an: theoMa.get(id).dap_an ?? null, trong_kho: theoMa.get(id).da_duyet })) })
     }
     // một cặp nghi chỉ hỏi MỘT lần (A nghi B và B nghi A ⇒ giữ dòng của câu mã nhỏ)
     const daHoi = new Set()
