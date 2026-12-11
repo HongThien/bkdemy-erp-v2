@@ -234,6 +234,7 @@ function HopKhongPhaiHinh({ deId, c, onThoi, onDoiKho, onTb }: {
   const [ds, setDs] = useState<KhoDichDe[] | null>(null)
   const [chon, setChon] = useState<KhoDichDe['kho'] | null>(null)
   const [ban, setBan] = useState(false)
+  const [loi, setLoi] = useState<string | null>(null)   // lỗi hiện NGAY trong hộp (Thùy 11/12: "click vào ko làm được gì" — lỗi chỉ hiện ở thanh báo xa chỗ bấm)
   useEffect(() => {
     let song = true
     khoDichCua(deId).then((r) => { if (song) setDs(r) }).catch((e) => { if (song) onTb(false, `Không tải được kho đích — ${loiChu(e)}`) })
@@ -241,12 +242,12 @@ function HopKhongPhaiHinh({ deId, c, onThoi, onDoiKho, onTb }: {
   }, [deId]) // eslint-disable-line react-hooks/exhaustive-deps
   async function chuyen() {
     if (!chon || ban) return
-    setBan(true)
+    setBan(true); setLoi(null)
     try {
       const kq = await chuyenKhoCauHinh(deId, c.ma_cau, chon)
       onTb(true, `${c.ma_cau} đã sang kho ${TEN_KHO_DICH[chon]} — mã mới ${kq.ma_moi}. Chọn dạng rồi duyệt như câu ${TEN_KHO_DICH[chon]}.`)
       onDoiKho(kq.ma_moi)
-    } catch (e) { onTb(false, loiChu(e)); setBan(false) }
+    } catch (e) { setLoi(loiChu(e)); onTb(false, loiChu(e)); setBan(false) }
   }
   return (
     <div className="space-y-1.5 rounded-md border border-amber-300 bg-amber-50/60 p-2 text-[12.5px]">
@@ -255,7 +256,7 @@ function HopKhongPhaiHinh({ deId, c, onThoi, onDoiKho, onTb }: {
         <button type="button" onClick={onThoi} className="ml-auto text-[12px] text-slate-400 hover:text-slate-700">Thôi</button>
       </div>
       {!ds ? <div className="text-slate-500">Đang tải…</div> : ds.map((k) => (
-        <button key={k.kho} type="button" disabled={!k.co_kho || ban} onClick={() => setChon(k.kho)}
+        <button key={k.kho} type="button" disabled={!k.co_kho || ban} onClick={() => { setChon(k.kho); setLoi(null) }}
           title={k.co_kho ? `Chủ đề của kho ${TEN_KHO_DICH[k.kho]} ở khối này: ${k.chu_de.join(' · ') || '—'}` : 'Khối này chưa có kho này'}
           className={`flex w-full min-w-0 items-start gap-1.5 rounded-md border px-2 py-1 text-left disabled:cursor-not-allowed disabled:opacity-45 ${chon === k.kho ? 'border-indigo-500 bg-indigo-50' : 'border-slate-200 bg-white hover:border-indigo-300'}`}>
           <span className={`mt-[3px] h-[13px] w-[13px] shrink-0 rounded-full border-2 ${chon === k.kho ? 'border-indigo-600 bg-indigo-600 shadow-[inset_0_0_0_2px_#fff]' : 'border-slate-300'}`} />
@@ -266,10 +267,11 @@ function HopKhongPhaiHinh({ deId, c, onThoi, onDoiKho, onTb }: {
         </button>
       ))}
       <div className="flex items-center gap-2">
-        <span className="min-w-0 flex-1 text-[11.5px] text-slate-500">Câu nhận mã mới ở kho đích (chưa duyệt, chưa có dạng), đề trỏ sang mã mới, câu Hình cũ vào kho rác. Câu đã dùng ở bài / buổi học thì không chuyển được.</span>
+        <span className="min-w-0 flex-1 text-[11.5px] text-slate-500">{chon ? 'Câu nhận mã mới ở kho đích (chưa duyệt, chưa có dạng); đề thi / đề cương trỏ sang mã mới. Câu Hình cũ vào kho rác — hoặc giữ lại (bỏ duyệt) nếu đã dùng ở BTVN / buổi học / app, để lịch sử không mất.' : 'Chọn kho đích ở trên rồi bấm ⇄ Chuyển kho.'}</span>
         <button type="button" disabled={!chon || ban} onClick={() => void chuyen()}
           className="h-[27px] shrink-0 whitespace-nowrap rounded-md bg-amber-600 px-3 text-[12.5px] font-bold text-white hover:bg-amber-500 disabled:cursor-not-allowed disabled:bg-slate-300">{ban ? 'Đang chuyển…' : '⇄ Chuyển kho'}</button>
       </div>
+      {loi && <div className="rounded border border-rose-200 bg-rose-50 px-2 py-1 text-[12px] text-rose-700">Chưa chuyển được: {loi}</div>}
     </div>
   )
 }
