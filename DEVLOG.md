@@ -83982,3 +83982,7 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Thử:** ROLLBACK quyền Thùy — HHC002957 → luyện: Hình học về chưa vào kho, luyện giữ MH.131; HHC013999 → học: bản luyện HLB01604 bỏ duyệt + gỡ mô hình, Hình học giữ. App: dòng ⚠ hiện đúng ở HHC002957.
 - **Dữ liệu cũ KHÔNG tự gỡ:** 67 câu đang ở cả hai đường (63 bản luyện chép lô 17–29/10, 4 câu duyệt hôm nay — Cường 3, Hải 1). Chờ Thùy quyết.
 - **Thùy "Gỡ 4 câu đó" — ĐÃ LÀM:** HHC002957 · HHC014406 · HHC014409 · HHC013999 bỏ duyệt ở Hình–Học (`da_duyet=false`, giữ bài học đang xếp; không có bản chép Kho trên lớp, không có dấu Kho Test — kiểm trước trong cùng giao dịch). Hình luyện giữ nguyên (MH.131 · MH.132 · MH.130 · MH.128, Kho bài tập). 63 câu lô 17–29/10 không đụng.
+
+### 11/12 — Bản in chuyên đề: tiêu đề NHÓM có khung, DẠNG to hơn
+- **Thùy:** "Phần header của nhóm vẫn nên có khung. Còn dạng bài ko cần khung nhưng cho to lên."
+- **Sửa (`PrintView.tsx` CSS):** `.pv-cd-nhom` nền xanh nhạt + viền + bo góc, chữ 14,5px · `.pv-cd-dang` bỏ vạch trái + nghiêng, chữ 15px đậm. Kiểm 6 CKI: 9 trang, 88/88 câu (như trước).

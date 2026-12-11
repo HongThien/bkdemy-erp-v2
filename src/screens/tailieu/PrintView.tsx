@@ -1469,8 +1469,9 @@ const CONTENT_CSS = `
 .pv-cd-phan{break-before:auto}
 .pv-cd-h{break-after:avoid;break-inside:avoid}
 .pv-cd-chude{font-size:15px;font-weight:800;color:#fff;background:var(--pv-accent,#E91E8C);padding:3px 10px;border-radius:5px;margin:12px 0 4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.pv-cd-nhom{font-size:13.5px;font-weight:800;color:#2D9CDB;margin:9px 0 1px}
-.pv-cd-dang{font-size:12.5px;font-weight:700;font-style:italic;color:#203454;margin:5px 0 0;padding-left:8px;border-left:3px solid #cfe0f0}
+/* Thùy 11/12: tiêu đề NHÓM có khung (nền nhạt + viền) · DẠNG không khung nhưng chữ to hơn. */
+.pv-cd-nhom{font-size:14.5px;font-weight:800;color:#1b6fa8;background:#eef6fc;border:1px solid #bfdcf1;border-radius:6px;padding:3px 10px;margin:10px 0 2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pv-cd-dang{font-size:15px;font-weight:700;color:#203454;margin:6px 0 0}
 .pv-doc-cd .pv-cau{margin:6px 0;break-inside:auto}
 .pv-doc-cd .pv-cau .pv-math:first-child{break-after:avoid}
 .pv-title{font-size:25px;font-weight:800;color:#23272b}
