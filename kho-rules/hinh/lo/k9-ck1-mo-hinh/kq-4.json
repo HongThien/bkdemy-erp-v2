@@ -1,0 +1,170 @@
+[
+ {
+  "ma_cau": "HHC011533",
+  "mo_hinh": "MH.128",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai tiếp tuyến MA, MB từ M tới bánh đà"
+ },
+ {
+  "ma_cau": "HHC011544",
+  "mo_hinh": "MH.307",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai đường cao BD, CE cắt tại H"
+ },
+ {
+  "ma_cau": "HHC011545",
+  "mo_hinh": "MH.129",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "đường kính AB, tiếp tuyến Ax, By và tại M"
+ },
+ {
+  "ma_cau": "HHC011546",
+  "mo_hinh": "MH.128",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai tiếp tuyến MA, MD từ M tới đường tròn đường kính AC"
+ },
+ {
+  "ma_cau": "HHC011547",
+  "mo_hinh": "MH.128",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai tiếp tuyến AB, AC từ A"
+ },
+ {
+  "ma_cau": "HHC011548",
+  "mo_hinh": "MH.309",
+  "mo_hinh_2": "MH.128",
+  "chac": "vua",
+  "ly_do": "tiếp tuyến CA + cát tuyến CEB; ý d hai tiếp tuyến"
+ },
+ {
+  "ma_cau": "HHC011552",
+  "mo_hinh": "MH.307",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "H là trực tâm tam giác MAB, đường cao AF, BE"
+ },
+ {
+  "ma_cau": "HHC011553",
+  "mo_hinh": "MH.307",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai đường cao BM, CN cắt tại G, tứ giác nội tiếp"
+ },
+ {
+  "ma_cau": "HHC011574",
+  "mo_hinh": "MH.128",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai tiếp tuyến AB, AC từ A"
+ },
+ {
+  "ma_cau": "HHC011575",
+  "mo_hinh": "MH.307",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "Q là trực tâm tam giác NAB, đường cao BM, AP"
+ },
+ {
+  "ma_cau": "HHC011577",
+  "mo_hinh": "MH.128",
+  "mo_hinh_2": "MH.309",
+  "chac": "vua",
+  "ly_do": "hai tiếp tuyến SA, SB kèm cát tuyến SDC"
+ },
+ {
+  "ma_cau": "HHC011578",
+  "mo_hinh": "MH.128",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai tiếp tuyến MA, MC từ M"
+ },
+ {
+  "ma_cau": "HHC011579",
+  "mo_hinh": "MH.129",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "đường kính AB, tiếp tuyến Ax, By và MC"
+ },
+ {
+  "ma_cau": "HHC011580",
+  "mo_hinh": "MH.128",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai tiếp tuyến AM, AN từ A, thêm cát tuyến ACB"
+ },
+ {
+  "ma_cau": "HHC011581",
+  "mo_hinh": "MH.307",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai đường cao BD, CE cắt tại H"
+ },
+ {
+  "ma_cau": "HHC011594",
+  "mo_hinh": "MH.128",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai tiếp tuyến CA, CM từ C"
+ },
+ {
+  "ma_cau": "HHC011595",
+  "mo_hinh": "MH.307",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "ba đường cao AD, BE, CF cắt tại H"
+ },
+ {
+  "ma_cau": "HHC011596",
+  "mo_hinh": "MH.307",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai đường cao AD, BE cắt tại H"
+ },
+ {
+  "ma_cau": "HHC011597",
+  "mo_hinh": "MH.129",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "đường kính AD, tiếp tuyến tại A, D và BM"
+ },
+ {
+  "ma_cau": "HHC011599",
+  "mo_hinh": "MH.128",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai tiếp tuyến BA, BM từ B tới (C;CA)"
+ },
+ {
+  "ma_cau": "HHC011602",
+  "mo_hinh": "MH.309",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "tiếp tuyến SA và cát tuyến SBC"
+ },
+ {
+  "ma_cau": "HHC011603",
+  "mo_hinh": "MH.307",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "hai đường cao BE, CF cắt tại H, BCEF nội tiếp"
+ },
+ {
+  "ma_cau": "HHC011604",
+  "mo_hinh": "MH.307",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "H là trực tâm tam giác MAB"
+ },
+ {
+  "ma_cau": "HHC011605",
+  "mo_hinh": "MH.307",
+  "mo_hinh_2": null,
+  "chac": "cao",
+  "ly_do": "ba đường cao AD, BE, CF cắt tại H"
+ }
+]

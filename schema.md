@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-641 bảng · 44 view · 0 enum · 534 trigger · 2243 function
+642 bảng · 44 view · 0 enum · 534 trigger · 2243 function
 
 ## _app_secrets
 
@@ -3677,6 +3677,18 @@ END |  |  |
 | tien_de_id | uuid |  |  | PK FK→hinh_baitoan.id |  |
 | keo_gt_phu | boolean |  | false |  |  |
 
+## hinh_cau_de_xuat_mo_hinh
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| ma_cau | text |  |  | PK FK→hinh_hoc_cau_hoi.ma_cau |  |
+| mo_hinh_id | uuid |  |  | FK→hinh_mo_hinh.id |  |
+| mo_hinh_id_2 | uuid | Y |  | FK→hinh_mo_hinh.id |  |
+| chac | text |  |  |  | `cao` · `vua` |
+| ly_do | text | Y |  |  |  |
+| lo | text |  |  |  |  |
+| tao_at | timestamp with time zone |  | now() |  |  |
+
 ## hinh_dang
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
@@ -7322,7 +7334,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
-| mon | text |  |  | FK→sotay_ct_hinh.mon |  |
+| mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
 | khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
@@ -13768,7 +13780,7 @@ WITH luot AS (
 - `fn_de_thi_diem_cua_toi(p_bai_test uuid)` → jsonb
 - `fn_de_thi_ds(p_mon text, p_khoi text DEFAULT NULL::text, p_tab text DEFAULT 'cho_duyet'::text, p_tim text DEFAULT NULL::text, p_gioi_han integer DEFAULT 25, p_truoc timestamp with time zone DEFAULT NULL::timestamp with time zone, p_ky text DEFAULT NULL::text, p_nam_hoc text DEFAULT NULL::text, p_standard boolean DEFAULT false)` → TABLE(id uuid, ten text, khoi text, mon text, created_at timestamp with time zone, updated_at timestamp with time zone, duyet_at timestamp with time zone, nguon text, nam integer, co_de_goc boolean, so_cau integer, so_chan integer, so_chua_dang integer, so_canh_bao_nhap integer, so_luot integer, luot_gan_nhat date, ky text, nam_hoc integer, sao boolean, ghim boolean, so_cho_de_xuat integer)
 - `fn_de_thi_duyet(p_de uuid)` → jsonb
-- `fn_de_thi_duyet_hinh(p_de uuid, p_ma_cau text DEFAULT NULL::text)` → TABLE(ma_cau text, loai_cau text, bai_hoc text, bai_hoc_ten text, bai_cho boolean, de_xuat jsonb, hoc_kho text, lop_ma text[], duyet_nguon text, duyet_at timestamp with time zone, duyet_boi_ten text, luyen jsonb, duoc_duyet boolean)
+- `fn_de_thi_duyet_hinh(p_de uuid, p_ma_cau text DEFAULT NULL::text)` → TABLE(ma_cau text, loai_cau text, bai_hoc text, bai_hoc_ten text, bai_cho boolean, de_xuat jsonb, hoc_kho text, lop_ma text[], duyet_nguon text, duyet_at timestamp with time zone, duyet_boi_ten text, luyen jsonb, duoc_duyet boolean, de_xuat_mh jsonb)
 - `fn_de_thi_duyet_hinh_vao_kho(p_de uuid, p_ma_cau text, p_loai text, p_dich_id text, p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
 - `fn_de_thi_duyet_kho(p_de uuid, p_ma_cau text DEFAULT NULL::text)` → TABLE(ma_cau text, kho text, he text, loai text, id text, ten text, chu_de_id text, chu_de text, co_gan boolean, dang_nguon text, de_xuat jsonb, o_kho text, lop_ma text[], duyet_nguon text, duyet_at timestamp with time zone, duyet_boi_ten text, duoc_duyet boolean, trung jsonb)
 - `fn_de_thi_duyet_vao_kho(p_de uuid, p_ma_cau text, p_dang text, p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
@@ -15027,6 +15039,8 @@ WITH luot AS (
 | hgt_mcq_rule | hgt_mcq_rule_kho_chk | `CHECK ((kho = 'hgt'::text))` |
 | hinh_bai | hinh_bai_bo_qua_co_ly_do | `CHECK (((bo_qua_at IS NULL) OR (length(btrim(COALESCE(bo_qua_ly_do, ''::text))) > 0)))` |
 | hinh_baitoan_do_kho | hinh_baitoan_do_kho_do_kho_check | `CHECK (((do_kho >= 1) AND (do_kho <= 5)))` |
+| hinh_cau_de_xuat_mo_hinh | hinh_cau_de_xuat_mo_hinh_check | `CHECK ((mo_hinh_id_2 IS DISTINCT FROM mo_hinh_id))` |
+| hinh_cau_de_xuat_mo_hinh | hinh_cau_de_xuat_mo_hinh_check1 | `CHECK (((chac = 'vua'::text) = (mo_hinh_id_2 IS NOT NULL)))` |
 | hinh_form_dien | hinh_form_dien_check | `CHECK (((cach_giai_id IS NULL) <> (bien_the_id IS NULL)))` |
 | hinh_hoc_cau_hoi | hinh_hoc_cau_hoi_y_du | `CHECK ((((bai_y IS NULL) = (nhan_y IS NULL)) AND ((bai_y IS NULL) = (cau_hoi_y IS NULL))))` |
 | hinh_hoc_cau_lop | hinh_hoc_cau_lop_noi_dung_check | `CHECK ((btrim(noi_dung) <> ''::text))` |

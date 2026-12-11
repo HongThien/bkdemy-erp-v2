@@ -277,6 +277,10 @@ function HopKhongPhaiHinh({ deId, c, onThoi, onDoiKho, onTb }: {
 const NHAN_BAI: Record<'gan' | 'vua' | 'nguoi', [string, string]> = {
   gan: ['đang xếp', 'bg-slate-100 text-slate-600'], vua: ['Claude đề xuất', 'bg-amber-100 text-amber-800'], nguoi: ['bạn chọn', 'bg-indigo-100 text-indigo-700'],
 }
+const NHAN_MH: Record<'gan' | 'cao' | 'vua' | 'nguoi', [string, string]> = {
+  gan: ['bản luyện đang gán', 'bg-slate-100 text-slate-600'], cao: ['Claude đề xuất', 'bg-emerald-100 text-emerald-800'],
+  vua: ['Claude phân vân', 'bg-amber-100 text-amber-800'], nguoi: ['bạn chọn', 'bg-indigo-100 text-indigo-700'],
+}
 
 export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBaiKhac, onXong, onDoiKho, onTb }: {
   deId: string; khoi: string; c: DeThiCau; dk: DuyetHinh
@@ -291,10 +295,13 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
   const duocLuyen = c.loai_cau === 'tu_luan' || c.loai_cau === 'tra_loi_ngan'
   const oHoc = dk.hoc_kho, oLuyen = dk.luyen?.o_kho ?? null
   const khoCua = (l: LoaiHinh | null): DichDuyet | null => (l === 'hoc' ? (oHoc && oHoc !== 'lop' ? oHoc : null) : l === 'luyen' ? oLuyen : null)
-  const loaiDau: LoaiHinh | null = them ? 'hoc' : oHoc ? 'hoc' : oLuyen ? 'luyen' : null
+  // Câu chưa vào kho + Claude CHẮC một mô hình ⇒ chọn sẵn Hình luyện + mô hình đó (như dạng chắc của câu Đại); phân vân ⇒ chỉ hiện hai lựa chọn
+  const dxMh = dk.de_xuat_mh ?? []
+  const mhChac = dxMh.length === 1 && dxMh[0].chac === 'cao' ? dxMh[0].id : null
+  const loaiDau: LoaiHinh | null = them ? 'hoc' : oHoc ? 'hoc' : oLuyen ? 'luyen' : mhChac || dxMh.length ? 'luyen' : null
   const [loai, setLoai] = useState<LoaiHinh | null>(loaiDau)
   const [bai, setBai] = useState<string | null>(them?.id ?? (!dk.bai_cho ? dk.bai_hoc : null))
-  const [mh, setMh] = useState<string | null>(dk.luyen?.mo_hinh_id ?? null)
+  const [mh, setMh] = useState<string | null>(oLuyen ? dk.luyen?.mo_hinh_id ?? null : mhChac ?? (dxMh.length ? null : dk.luyen?.mo_hinh_id ?? null))
   const [dsMh, setDsMh] = useState<MoHinhLuyen[] | null>(null)
   const [dich, setDich] = useState<DichDuyet | null>(khoCua(loaiDau))
   const [vai, setVai] = useState<'giang' | 'luyen'>('giang')
@@ -318,7 +325,15 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
     if (them && !ds.some((u) => u.id === them.id)) ds.push({ id: them.id, ten: them.ten, muc: 'nguoi' })
     return ds
   }, [dk, them])
-  const mhChon = mh ? dsMh?.find((m) => m.id === mh) ?? (dk.luyen?.mo_hinh_id === mh ? { id: mh, ma: dk.luyen.mo_hinh_ma ?? '', ten: dk.luyen.mo_hinh_ten ?? mh } : null) : null
+  const mhChon = mh ? dsMh?.find((m) => m.id === mh) ?? dxMh.find((m) => m.id === mh) ?? (dk.luyen?.mo_hinh_id === mh ? { id: mh, ma: dk.luyen.mo_hinh_ma ?? '', ten: dk.luyen.mo_hinh_ten ?? mh } : null) : null
+  // lựa chọn mô hình hiện thành hàng: đề xuất của Claude + mô hình bản luyện đang gán + mô hình người vừa chọn
+  const ungMh = useMemo(() => {
+    const ds: { id: string; ma: string; ten: string; muc: 'gan' | 'cao' | 'vua' | 'nguoi'; lyDo?: string | null }[] = []
+    if (dk.luyen?.mo_hinh_id && !dk.luyen.bo_qua) ds.push({ id: dk.luyen.mo_hinh_id, ma: dk.luyen.mo_hinh_ma ?? '', ten: dk.luyen.mo_hinh_ten ?? '', muc: 'gan' })
+    for (const x of dxMh) { const o = ds.find((u) => u.id === x.id); if (o) { o.muc = x.chac; o.lyDo = x.ly_do } else ds.push({ id: x.id, ma: x.ma, ten: x.ten, muc: x.chac, lyDo: x.ly_do }) }
+    if (mh && !ds.some((u) => u.id === mh)) { const m = dsMh?.find((u) => u.id === mh); if (m) ds.push({ id: m.id, ma: m.ma, ten: m.ten, muc: 'nguoi' }) }
+    return ds
+  }, [dk, mh, dsMh]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const choLamLai = !!dau?.giai_lai?.cho.length || !!dau?.ve_lai?.cho.length
   const khoaLop = loai === 'luyen' ? 'Hình–Luyện chưa có Kho trên lớp — chọn Kho bài tập hoặc Kho Test' : laDS ? 'Câu Đúng/Sai chưa đưa lên Kho trên lớp được'
@@ -430,13 +445,21 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
                 <span className={`shrink-0 rounded px-1.5 text-[10px] font-bold ${NHAN_BAI[u.muc][1]}`}>{NHAN_BAI[u.muc][0]}</span>
               </button>
             ))}
-            {loai === 'luyen' && (
-              <div className={`flex h-[27px] min-w-0 items-center gap-1.5 rounded-md border px-2 text-[12.5px] ${mhChon ? 'border-teal-500 bg-teal-50' : 'border-dashed border-amber-300 bg-amber-50 text-amber-800'}`}
-                title={dk.luyen && !dk.luyen.bo_qua ? `Câu đã có bản luyện ${dk.luyen.ma_bai} (${dk.luyen.so_y} ý) — duyệt sẽ dùng lại bài đó` : 'Câu chưa có bản luyện — duyệt sẽ chép nguyên bài sang kho Hình–Luyện (một ý; đề nhiều ý thì tách ý sau ở kho Hình–Luyện)'}>
-                <span className="min-w-0 flex-1 truncate">{mhChon ? <><b className="font-semibold text-slate-800"><TenCT ten={mhChon.ten} /></b><small className="ml-1.5 text-[11px] text-slate-400">{mhChon.ma}</small></> : !dsMh ? 'Đang tải mô hình…' : 'Chưa chọn mô hình — bấm “Chọn mô hình…”'}</span>
-                <span className="shrink-0 text-[11px] text-slate-500">{dk.luyen && !dk.luyen.bo_qua ? chipLuyen : 'chưa có bản luyện — sẽ chép'}</span>
+            {loai === 'luyen' && ungMh.length === 0 && (
+              <div className="flex h-[27px] min-w-0 items-center gap-1.5 rounded-md border border-dashed border-amber-300 bg-amber-50 px-2 text-[12.5px] text-amber-800">
+                <span className="min-w-0 flex-1 truncate">{!dsMh ? 'Đang tải mô hình…' : 'Claude chưa đề xuất mô hình — bấm “Chọn mô hình…”'}</span>
               </div>
             )}
+            {loai === 'luyen' && ungMh.map((u) => (
+              <button key={u.id} type="button" disabled={!dk.duoc_duyet} onClick={() => setMh(u.id)} title={`${u.ma} ${u.ten}${u.lyDo ? ` — Claude: ${u.lyDo}` : ''}`}
+                className={`flex h-[27px] w-full min-w-0 items-center gap-1.5 rounded-md border px-2 text-left text-[12.5px] ${mh === u.id ? 'border-teal-500 bg-teal-50' : 'border-slate-200 bg-white hover:border-teal-300'}`}>
+                <span className={`h-[13px] w-[13px] shrink-0 rounded-full border-2 ${mh === u.id ? 'border-teal-600 bg-teal-600 shadow-[inset_0_0_0_2px_#fff]' : 'border-slate-300'}`} />
+                <span className="min-w-0 flex-1 truncate"><b className="font-semibold text-slate-800"><TenCT ten={u.ten} /></b><small className="ml-1.5 text-[11px] text-slate-400">{u.ma}</small>{u.lyDo && <small className="ml-1.5 text-[11px] text-slate-500">· {u.lyDo}</small>}</span>
+                <span className={`shrink-0 rounded px-1.5 text-[10px] font-bold ${NHAN_MH[u.muc][1]}`}>{NHAN_MH[u.muc][0]}</span>
+              </button>
+            ))}
+            {loai === 'luyen' && <div className="truncate text-[11px] text-slate-500" title={dk.luyen && !dk.luyen.bo_qua ? `Câu đã có bản luyện ${dk.luyen.ma_bai} (${dk.luyen.so_y} ý) — duyệt sẽ dùng lại bài đó` : 'Câu chưa có bản luyện — duyệt sẽ chép nguyên bài sang kho Hình–Luyện (một ý; đề nhiều ý thì tách ý sau ở kho Hình–Luyện)'}>
+              {dk.luyen && !dk.luyen.bo_qua ? <>Bản luyện: {chipLuyen}</> : 'Chưa có bản luyện — duyệt sẽ chép sang kho Hình–Luyện'}</div>}
           </div>
           {dk.duoc_duyet && loai === 'hoc' && <button type="button" onClick={onBaiKhac}
             className="h-[27px] shrink-0 whitespace-nowrap rounded-md border border-indigo-200 bg-white px-2 text-[12px] font-medium text-indigo-700 hover:bg-indigo-50">{ungBai.length ? 'Bài học khác…' : 'Chọn bài học…'}</button>}

@@ -388,6 +388,8 @@ export type DuyetHinh = {
   duyet_nguon: string | null; duyet_at: string | null; duyet_boi_ten: string | null
   luyen: BanLuyen | null                                             // bản luyện ở kho Hình–Luyện (null = chưa có)
   duoc_duyet: boolean
+  // mô hình luyện Claude đề xuất (bảng hinh_cau_de_xuat_mo_hinh, mig 202612111722): 1 mô hình chac 'cao' · 2 mô hình chac 'vua' · null = không đề xuất
+  de_xuat_mh: { id: string; ma: string; ten: string; chac: 'cao' | 'vua'; ly_do: string | null }[] | null
 }
 export async function duyetHinhCuaDe(deId: string): Promise<DuyetHinh[]> {
   const { data, error } = await supabase.rpc('fn_de_thi_duyet_hinh', { p_de: deId }).limit(800)

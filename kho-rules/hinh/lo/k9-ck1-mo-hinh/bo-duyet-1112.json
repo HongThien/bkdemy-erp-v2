@@ -1,0 +1,2315 @@
+{
+ "ghi": "Thùy 11/12 \"Bỏ duyệt hết\" — câu Hình K9 đề thi + đề cương Cuối kì I. Trạng thái TRƯỚC khi bỏ duyệt (để khôi phục nếu cần). Dấu Kho Test (nguồn bai_test = đã thi thật) giữ nguyên.",
+ "tong_cau": 451,
+ "hinh_hoc": [
+  {
+   "ma_cau": "HHC002093",
+   "dang_chinh": "HH00109",
+   "duyet_boi": "626427c3-d82d-468d-9f47-eb29d1981ee5",
+   "duyet_at": "2026-10-11T08:49:49.598Z",
+   "duyet_nguon": null
+  },
+  {
+   "ma_cau": "HHC003217",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003218",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003219",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003220",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003221",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003222",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003223",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003224",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003225",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003229",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003231",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003233",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003234",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003235",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003238",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003239",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003240",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003241",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003242",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003243",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003244",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003245",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003246",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003247",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003248",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003251",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003252",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003253",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003254",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003255",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003256",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003257",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003258",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003259",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC003523",
+   "dang_chinh": "HH00095",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-10-23T13:17:34.290Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC011298",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011299",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011300",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011301",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011302",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011303",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011304",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011305",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011306",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011307",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011308",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011309",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011310",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011311",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011313",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011314",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011315",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011316",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011317",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011318",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011319",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011320",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011321",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011322",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011323",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011324",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011325",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011326",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011327",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011328",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011329",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011330",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011331",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011332",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011333",
+   "dang_chinh": "HH00086",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011334",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011335",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011336",
+   "dang_chinh": "HH00110",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011337",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011338",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011339",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011340",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011341",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011342",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011343",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011344",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011345",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011346",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011349",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011350",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011352",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011353",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011354",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011355",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011356",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011357",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011358",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011360",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011361",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011362",
+   "dang_chinh": "HH00140",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011363",
+   "dang_chinh": "HH00140",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011364",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011365",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011366",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011367",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011368",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011369",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011370",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011371",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011372",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011375",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011376",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011377",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011378",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011380",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011383",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011384",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011385",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011386",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011387",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011391",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011392",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011393",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011394",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011395",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011396",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011397",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011398",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011399",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011400",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011401",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011402",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011404",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011405",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011406",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011407",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011408",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011409",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011410",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011411",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011412",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011414",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011415",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011416",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011417",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011418",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011419",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011420",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011421",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011422",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011423",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011424",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011425",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011426",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011427",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011428",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011432",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011433",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011434",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011435",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011436",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011437",
+   "dang_chinh": "HH00140",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011438",
+   "dang_chinh": "HH00140",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011439",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011440",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011441",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011442",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011443",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011444",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011445",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011446",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011447",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011448",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011449",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011450",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011451",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011452",
+   "dang_chinh": "HH00110",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011453",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011454",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011455",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011461",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011462",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011463",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011464",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011465",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011466",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011467",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011468",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011469",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011470",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011471",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011473",
+   "dang_chinh": "HH00106",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011475",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011476",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011477",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011478",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011479",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011480",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011481",
+   "dang_chinh": "HH00140",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011482",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011483",
+   "dang_chinh": "HH00110",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011484",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011486",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011487",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011488",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011489",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011490",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011491",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011492",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011493",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011494",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011495",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011496",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011498",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011499",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011500",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011502",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011503",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011504",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011505",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011506",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011507",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011508",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011509",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011510",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011512",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011513",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011514",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011515",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011516",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011517",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011518",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011519",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011520",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011521",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011522",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011523",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011524",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011525",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011529",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011530",
+   "dang_chinh": "HH00106",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011532",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011533",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011534",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011535",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011536",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011537",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011542",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011544",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011545",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011546",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011547",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011548",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011549",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011550",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011551",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011552",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011553",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011555",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011561",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011562",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011563",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011565",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011566",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011567",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011568",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011569",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011570",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011571",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011574",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011575",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011576",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011577",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011578",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011579",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011580",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011581",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011582",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011583",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011584",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011585",
+   "dang_chinh": "HH00095",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011586",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011587",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011588",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011590",
+   "dang_chinh": "HH00107",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011591",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011592",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011593",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011594",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011595",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011596",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011597",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011598",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011599",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011600",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011601",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011602",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011603",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011604",
+   "dang_chinh": "HH00108",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011605",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011606",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011607",
+   "dang_chinh": "HH00105",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC011609",
+   "dang_chinh": "HH00109",
+   "duyet_boi": null,
+   "duyet_at": "2026-11-04T14:14:25.100Z",
+   "duyet_nguon": "ai"
+  },
+  {
+   "ma_cau": "HHC013974",
+   "dang_chinh": "HH00108",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-05T08:52:44.494Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC013975",
+   "dang_chinh": "HH00108",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-05T08:52:44.494Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC013986",
+   "dang_chinh": "HH00108",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-05T08:28:40.202Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC013987",
+   "dang_chinh": "HH00108",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-05T08:28:40.202Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC013998",
+   "dang_chinh": "HH00108",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:34:14.110Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014000",
+   "dang_chinh": "HH00108",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:33:04.387Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014078",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:30:33.524Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014079",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:30:33.524Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014080",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:29:17.785Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014081",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:29:17.785Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014084",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:27:59.753Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014085",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:27:59.753Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014086",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:27:59.753Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014089",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:26:36.097Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014090",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:26:36.097Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014091",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:25:57.884Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014092",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:25:57.884Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014093",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:25:35.135Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014094",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:25:35.135Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014095",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:24:19.781Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014098",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-11T07:47:31.390Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014100",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "626427c3-d82d-468d-9f47-eb29d1981ee5",
+   "duyet_at": "2026-12-09T12:31:03.645Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014101",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "626427c3-d82d-468d-9f47-eb29d1981ee5",
+   "duyet_at": "2026-12-09T12:31:03.645Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014103",
+   "dang_chinh": "HH00140",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:21:35.981Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014396",
+   "dang_chinh": "HH00108",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:20:49.915Z",
+   "duyet_nguon": "nguoi"
+  },
+  {
+   "ma_cau": "HHC014397",
+   "dang_chinh": "HH00108",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-04T13:20:49.915Z",
+   "duyet_nguon": "nguoi"
+  }
+ ],
+ "hinh_luyen": [
+  {
+   "id": "c57f9f25-31c0-48f2-90e5-585c052ffba0",
+   "ma_bai": "HLB01604",
+   "nguon_ma_cau": "HHC013999",
+   "mo_hinh_id": "c0fae5a5-a3ea-492e-9c2f-620c2378cf2f",
+   "duyet_boi": "e2253835-ec57-46e0-b351-a26065501547",
+   "duyet_at": "2026-12-11T08:45:54.261Z"
+  },
+  {
+   "id": "8f823670-8b91-4ab1-a2e1-8a2d61dbf1dc",
+   "ma_bai": "HLB01615",
+   "nguon_ma_cau": "HHC014096",
+   "mo_hinh_id": "c0fae5a5-a3ea-492e-9c2f-620c2378cf2f",
+   "duyet_boi": "626427c3-d82d-468d-9f47-eb29d1981ee5",
+   "duyet_at": "2026-12-11T10:17:24.774Z"
+  },
+  {
+   "id": "bd83af1b-7d88-4ba6-8890-df320d703bd3",
+   "ma_bai": "HLB01614",
+   "nguon_ma_cau": "HHC014099",
+   "mo_hinh_id": "195ba557-5707-4d87-a36f-d01559deefb7",
+   "duyet_boi": "626427c3-d82d-468d-9f47-eb29d1981ee5",
+   "duyet_at": "2026-12-11T10:17:05.652Z"
+  },
+  {
+   "id": "7887fcf8-752e-49e3-b969-5109817a03e7",
+   "ma_bai": "HLB01613",
+   "nguon_ma_cau": "HHC014104",
+   "mo_hinh_id": "c0fae5a5-a3ea-492e-9c2f-620c2378cf2f",
+   "duyet_boi": "626427c3-d82d-468d-9f47-eb29d1981ee5",
+   "duyet_at": "2026-12-11T10:04:42.493Z"
+  }
+ ]
+}
