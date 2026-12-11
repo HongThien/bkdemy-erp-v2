@@ -1,0 +1,760 @@
+[
+ {
+  "ma": "HHC002033",
+  "dang": "NDB04101",
+  "chac": "cao",
+  "ly_do": "Tính độ dài cung tròn"
+ },
+ {
+  "ma": "HHC002034",
+  "dang": "NDB04101",
+  "chac": "cao",
+  "ly_do": "Tính độ dài cung tròn"
+ },
+ {
+  "ma": "HHC002035",
+  "dang": "NDB04102",
+  "chac": "cao",
+  "ly_do": "Tình huống thực tế hỏi độ dài cung/quãng đường"
+ },
+ {
+  "ma": "HHC002039",
+  "dang": "NDB04102",
+  "chac": "cao",
+  "ly_do": "Tình huống thực tế hỏi độ dài cung/quãng đường"
+ },
+ {
+  "ma": "HHC002040",
+  "dang": "NDB04101",
+  "chac": "vua",
+  "ly_do": "Độ dài đường cong chữ S (hai nửa đường tròn)",
+  "dang2": "NDB04137",
+  "ly_do_2": "Hình ghép nhiều phần"
+ },
+ {
+  "ma": "HHC002043",
+  "dang": "NDB04101",
+  "chac": "cao",
+  "ly_do": "Tính độ dài cung tròn"
+ },
+ {
+  "ma": "HHC002044",
+  "dang": "NDB04101",
+  "chac": "cao",
+  "ly_do": "Tính độ dài cung tròn"
+ },
+ {
+  "ma": "HHC002045",
+  "dang": "NDB04139",
+  "chac": "vua",
+  "ly_do": "Tìm số đo cung lớn từ góc ở tâm",
+  "dang2": "NDB04101",
+  "ly_do_2": "Thuần tính cung tròn"
+ },
+ {
+  "ma": "HHC002046",
+  "dang": "NDB04101",
+  "chac": "cao",
+  "ly_do": "Tính độ dài cung tròn"
+ },
+ {
+  "ma": "HHC002047",
+  "dang": "NDB04139",
+  "chac": "cao",
+  "ly_do": "Cho độ dài cung, tìm số đo cung"
+ },
+ {
+  "ma": "HHC002048",
+  "dang": "NDB04139",
+  "chac": "cao",
+  "ly_do": "Cho độ dài cung, tìm số đo cung"
+ },
+ {
+  "ma": "HHC002049",
+  "dang": "NDB04101",
+  "chac": "cao",
+  "ly_do": "Tính độ dài cung tròn"
+ },
+ {
+  "ma": "HHC002058",
+  "dang": "NDB04101",
+  "chac": "cao",
+  "ly_do": "Tính độ dài cung tròn"
+ },
+ {
+  "ma": "HHC002060",
+  "dang": "NDB04102",
+  "chac": "vua",
+  "ly_do": "Bánh xe lăn: số vòng theo độ dài chu vi",
+  "dang2": "NDB04101",
+  "ly_do_2": "Tỉ số chu vi hai đường tròn"
+ },
+ {
+  "ma": "HHC002061",
+  "dang": "NDB04102",
+  "chac": "vua",
+  "ly_do": "Cung kinh tuyến Trái Đất thực tế",
+  "dang2": "NDB04101",
+  "ly_do_2": "Tính độ dài cung từ số đo"
+ },
+ {
+  "ma": "HHC002062",
+  "dang": "NDB04102",
+  "chac": "vua",
+  "ly_do": "Đường chạy sân vận động, tìm bán kính",
+  "dang2": "NDB04140",
+  "ly_do_2": "Tìm bán kính từ độ dài"
+ },
+ {
+  "ma": "HHC002064",
+  "dang": "NDB04102",
+  "chac": "cao",
+  "ly_do": "Tình huống thực tế hỏi độ dài cung/quãng đường"
+ },
+ {
+  "ma": "HHC002066",
+  "dang": "NDB04102",
+  "chac": "cao",
+  "ly_do": "Tình huống thực tế hỏi độ dài cung/quãng đường"
+ },
+ {
+  "ma": "HHC011373",
+  "dang": "NDB04102",
+  "chac": "cao",
+  "ly_do": "Tình huống thực tế hỏi độ dài cung/quãng đường"
+ },
+ {
+  "ma": "HHC011382",
+  "dang": "NDB04101",
+  "chac": "cao",
+  "ly_do": "Tính độ dài cung tròn"
+ },
+ {
+  "ma": "HHC011389",
+  "dang": "NDB04097",
+  "chac": "vua",
+  "ly_do": "Diện tích hình quạt và độ dài cung",
+  "dang2": "NDB04101",
+  "ly_do_2": "Phần hỏi độ dài cung"
+ },
+ {
+  "ma": "HHC011431",
+  "dang": "NDB04140",
+  "chac": "cao",
+  "ly_do": "Tìm bán kính từ dây 120m và chiều cao vòm"
+ },
+ {
+  "ma": "HHC011558",
+  "dang": "NDB04102",
+  "chac": "cao",
+  "ly_do": "Tình huống thực tế hỏi độ dài cung/quãng đường"
+ },
+ {
+  "ma": "HHC002293",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002294",
+  "dang": "NDB04139",
+  "chac": "vua",
+  "ly_do": "Tìm số đo cung từ OA=AB (hình quạt)",
+  "dang2": "NDB04097",
+  "ly_do_2": "Hình quạt tròn"
+ },
+ {
+  "ma": "HHC002295",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002296",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002297",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002298",
+  "dang": "NDB04098",
+  "chac": "cao",
+  "ly_do": "Diện tích hình viên phân"
+ },
+ {
+  "ma": "HHC002299",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002300",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002301",
+  "dang": "NDB04099",
+  "chac": "vua",
+  "ly_do": "Quạt giấy: nửa hình tròn trừ phần nhỏ đồng tâm",
+  "dang2": "NDB04097",
+  "ly_do_2": "Hình quạt giấy"
+ },
+ {
+  "ma": "HHC002302",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002303",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002304",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002306",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002307",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002308",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002309",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002310",
+  "dang": "NDB04098",
+  "chac": "cao",
+  "ly_do": "Diện tích hình viên phân"
+ },
+ {
+  "ma": "HHC002311",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002312",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002313",
+  "dang": "NDB04137",
+  "chac": "vua",
+  "ly_do": "Hình trăng khuyết giữa hai cung",
+  "dang2": "NDB04098",
+  "ly_do_2": "Hiệu hai viên phân"
+ },
+ {
+  "ma": "HHC002318",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002319",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002320",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002321",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002322",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002326",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002327",
+  "dang": "NDB04099",
+  "chac": "cao",
+  "ly_do": "Diện tích 1/4 vành khuyên (giữa hai cung đồng tâm)"
+ },
+ {
+  "ma": "HHC002328",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002329",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002330",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002331",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002333",
+  "dang": "NDB04097",
+  "chac": "vua",
+  "ly_do": "Diện tích quạt cho trước, tìm số đo cung",
+  "dang2": "NDB04139",
+  "ly_do_2": "Tìm số đo cung"
+ },
+ {
+  "ma": "HHC002334",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002335",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002336",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002340",
+  "dang": "NDB04098",
+  "chac": "cao",
+  "ly_do": "Diện tích hình viên phân"
+ },
+ {
+  "ma": "HHC002342",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002345",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002346",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002348",
+  "dang": "NDB04100",
+  "chac": "vua",
+  "ly_do": "Đồng xu có lỗ: diện tích tròn trừ lỗ vuông",
+  "dang2": "NDB04137",
+  "ly_do_2": "Hình phức hợp"
+ },
+ {
+  "ma": "HHC002349",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC002358",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002359",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC002360",
+  "dang": "",
+  "chac": "trong",
+  "ly_do": "Số đo cung tam giác Reuleaux, nhận xét; không khớp rõ"
+ },
+ {
+  "ma": "HHC002362",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002364",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002365",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002366",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002368",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002369",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002370",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC002372",
+  "dang": "NDB04098",
+  "chac": "cao",
+  "ly_do": "Diện tích hình viên phân"
+ },
+ {
+  "ma": "HHC003226",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC003228",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC003230",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC003236",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC003250",
+  "dang": "",
+  "chac": "trong",
+  "ly_do": "Diện tích khăn bàn là hình tròn lớn"
+ },
+ {
+  "ma": "HHC011312",
+  "dang": "NDB04099",
+  "chac": "cao",
+  "ly_do": "Diện tích 1/4 vành khuyên (giữa hai cung đồng tâm)"
+ },
+ {
+  "ma": "HHC011347",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC011348",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011351",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011374",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011379",
+  "dang": "NDB04099",
+  "chac": "cao",
+  "ly_do": "Diện tích 1/4 vành khuyên (giữa hai cung đồng tâm)"
+ },
+ {
+  "ma": "HHC011381",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC011388",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011390",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC011403",
+  "dang": "",
+  "chac": "trong",
+  "ly_do": "Diện tích hình tròn, không thuộc 10 dạng"
+ },
+ {
+  "ma": "HHC011413",
+  "dang": "NDB04137",
+  "chac": "vua",
+  "ly_do": "Mở rộng vườn thành hình tròn, chia phần",
+  "dang2": "NDB04098",
+  "ly_do_2": "Phần đất dạng viên phân"
+ },
+ {
+  "ma": "HHC011429",
+  "dang": "NDB04099",
+  "chac": "vua",
+  "ly_do": "Quạt giấy: phần giấy giữa hai cung đồng tâm",
+  "dang2": "NDB04097",
+  "ly_do_2": "Hình quạt giấy"
+ },
+ {
+  "ma": "HHC011430",
+  "dang": "NDB04137",
+  "chac": "cao",
+  "ly_do": "Hình phức hợp phải chia thành các phần"
+ },
+ {
+  "ma": "HHC011456",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011457",
+  "dang": "NDB04100",
+  "chac": "vua",
+  "ly_do": "Vườn trừ giếng, tìm bán kính giếng",
+  "dang2": "NDB04137",
+  "ly_do_2": "Hình trừ hình tròn"
+ },
+ {
+  "ma": "HHC011458",
+  "dang": "",
+  "chac": "trong",
+  "ly_do": "Đề thiếu dữ kiện, phụ thuộc hình vẽ (quạt)"
+ },
+ {
+  "ma": "HHC011459",
+  "dang": "",
+  "chac": "trong",
+  "ly_do": "Diện tích hình tròn từ chu vi, không thuộc dạng"
+ },
+ {
+  "ma": "HHC011460",
+  "dang": "NDB04099",
+  "chac": "cao",
+  "ly_do": "Diện tích 1/4 vành khuyên (giữa hai cung đồng tâm)"
+ },
+ {
+  "ma": "HHC011472",
+  "dang": "",
+  "chac": "trong",
+  "ly_do": "Diện tích hình tròn từ chu vi, không thuộc dạng"
+ },
+ {
+  "ma": "HHC011474",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011497",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011501",
+  "dang": "",
+  "chac": "trong",
+  "ly_do": "Đề thiếu dữ kiện, phụ thuộc hình vẽ (quạt)"
+ },
+ {
+  "ma": "HHC011526",
+  "dang": "NDB04099",
+  "chac": "vua",
+  "ly_do": "Quạt giấy: phần giấy giữa hai cung đồng tâm",
+  "dang2": "NDB04097",
+  "ly_do_2": "Hình quạt giấy"
+ },
+ {
+  "ma": "HHC011527",
+  "dang": "",
+  "chac": "trong",
+  "ly_do": "Diện tích khăn bàn là hình tròn lớn (thuần tính hình tròn)"
+ },
+ {
+  "ma": "HHC011528",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011531",
+  "dang": "NDB04099",
+  "chac": "cao",
+  "ly_do": "Diện tích 1/4 vành khuyên (giữa hai cung đồng tâm)"
+ },
+ {
+  "ma": "HHC011538",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC011539",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011540",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011541",
+  "dang": "NDB04099",
+  "chac": "vua",
+  "ly_do": "Quạt giấy: phần giấy giữa hai cung đồng tâm",
+  "dang2": "NDB04097",
+  "ly_do_2": "Hình quạt giấy"
+ },
+ {
+  "ma": "HHC011543",
+  "dang": "NDB04100",
+  "chac": "vua",
+  "ly_do": "Đĩa mài vành khuyên, tính lõi thép",
+  "dang2": "NDB04137",
+  "ly_do_2": "Chia hình"
+ },
+ {
+  "ma": "HHC011556",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC011557",
+  "dang": "NDB04099",
+  "chac": "vua",
+  "ly_do": "Quạt giấy: phần giấy giữa hai cung đồng tâm",
+  "dang2": "NDB04097",
+  "ly_do_2": "Hình quạt giấy"
+ },
+ {
+  "ma": "HHC011559",
+  "dang": "",
+  "chac": "trong",
+  "ly_do": "Diện tích khăn bàn là hình tròn lớn (thuần tính hình tròn)"
+ },
+ {
+  "ma": "HHC011560",
+  "dang": "NDB04102",
+  "chac": "cao",
+  "ly_do": "Tình huống thực tế hỏi độ dài cung/quãng đường"
+ },
+ {
+  "ma": "HHC011572",
+  "dang": "NDB04100",
+  "chac": "cao",
+  "ly_do": "Diện tích vành khuyên giữa hai đường tròn đồng tâm"
+ },
+ {
+  "ma": "HHC011573",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC011589",
+  "dang": "NDB04097",
+  "chac": "cao",
+  "ly_do": "Tính diện tích hình quạt (trùng tên 04138)"
+ },
+ {
+  "ma": "HHC011608",
+  "dang": "NDB04097",
+  "chac": "vua",
+  "ly_do": "Tối ưu diện tích quạt khi biết chu vi",
+  "dang2": "NDB04101",
+  "ly_do_2": "Liên quan chu vi/độ dài cung"
+ },
+ {
+  "ma": "HHC014097",
+  "dang": "NDB04102",
+  "chac": "cao",
+  "ly_do": "Tình huống thực tế hỏi độ dài cung/quãng đường"
+ }
+]

@@ -1,0 +1,1330 @@
+[
+ {
+  "cu": "HHC002033",
+  "nguon": "HHC002033",
+  "tach": null,
+  "moi": "T309000000051",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002034",
+  "nguon": "HHC002034",
+  "tach": null,
+  "moi": "T309000000052",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002035",
+  "nguon": "HHC002035",
+  "tach": null,
+  "moi": "T309000000053",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002039",
+  "nguon": "HHC002039",
+  "tach": null,
+  "moi": "T309000000054",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002040",
+  "nguon": "HHC002040",
+  "tach": null,
+  "moi": "T309000000055",
+  "dang": "NDB04101",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC002043",
+  "nguon": "HHC002043",
+  "tach": null,
+  "moi": "T309000000056",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002044",
+  "nguon": "HHC002044",
+  "tach": null,
+  "moi": "T309000000057",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002045",
+  "nguon": "HHC002045",
+  "tach": null,
+  "moi": "T309000000058",
+  "dang": "NDB04139",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC002046",
+  "nguon": "HHC002046",
+  "tach": null,
+  "moi": "T309000000059",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002047",
+  "nguon": "HHC002047",
+  "tach": null,
+  "moi": "T309000000060",
+  "dang": "NDB04139",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002048",
+  "nguon": "HHC002048",
+  "tach": null,
+  "moi": "T309000000061",
+  "dang": "NDB04139",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002049",
+  "nguon": "HHC002049",
+  "tach": null,
+  "moi": "T309000000062",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002058",
+  "nguon": "HHC002058",
+  "tach": null,
+  "moi": "T309000000063",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002060",
+  "nguon": "HHC002060",
+  "tach": null,
+  "moi": "T309000000064",
+  "dang": "NDB04102",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC002061",
+  "nguon": "HHC002061",
+  "tach": null,
+  "moi": "T309000000065",
+  "dang": "NDB04102",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC002062",
+  "nguon": "HHC002062",
+  "tach": null,
+  "moi": "T309000000066",
+  "dang": "NDB04102",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC002064",
+  "nguon": "HHC002064",
+  "tach": null,
+  "moi": "T309000000067",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002066",
+  "nguon": "HHC002066",
+  "tach": null,
+  "moi": "T309000000068",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011373",
+  "nguon": "HHC011373",
+  "tach": null,
+  "moi": "T309000000069",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011382",
+  "nguon": "HHC011382",
+  "tach": null,
+  "moi": "T309000000070",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011389",
+  "nguon": "HHC011389",
+  "tach": null,
+  "moi": "T309000000071",
+  "dang": "NDB04097",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC011431",
+  "nguon": "HHC011431",
+  "tach": null,
+  "moi": "T309000000072",
+  "dang": "NDB04140",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011558",
+  "nguon": "HHC011558",
+  "tach": null,
+  "moi": "T309000000073",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002293",
+  "nguon": "HHC002293",
+  "tach": null,
+  "moi": "T309000000074",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002294",
+  "nguon": "HHC002294",
+  "tach": null,
+  "moi": "T309000000075",
+  "dang": "NDB04139",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC002295",
+  "nguon": "HHC002295",
+  "tach": null,
+  "moi": "T309000000076",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002296",
+  "nguon": "HHC002296",
+  "tach": null,
+  "moi": "T309000000077",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002297",
+  "nguon": "HHC002297",
+  "tach": null,
+  "moi": "T309000000078",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002298",
+  "nguon": "HHC002298",
+  "tach": null,
+  "moi": "T309000000079",
+  "dang": "NDB04098",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002299",
+  "nguon": "HHC002299",
+  "tach": null,
+  "moi": "T309000000080",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002300",
+  "nguon": "HHC002300",
+  "tach": null,
+  "moi": "T309000000081",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002301",
+  "nguon": "HHC002301",
+  "tach": null,
+  "moi": "T309000000082",
+  "dang": "NDB04099",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC002302",
+  "nguon": "HHC002302",
+  "tach": null,
+  "moi": "T309000000083",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002303",
+  "nguon": "HHC002303",
+  "tach": null,
+  "moi": "T309000000084",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002304",
+  "nguon": "HHC002304",
+  "tach": null,
+  "moi": "T309000000085",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002306",
+  "nguon": "HHC002306",
+  "tach": null,
+  "moi": "T309000000086",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002307",
+  "nguon": "HHC002307",
+  "tach": null,
+  "moi": "T309000000087",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002308",
+  "nguon": "HHC002308",
+  "tach": null,
+  "moi": "T309000000088",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002309",
+  "nguon": "HHC002309",
+  "tach": null,
+  "moi": "T309000000089",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002310",
+  "nguon": "HHC002310",
+  "tach": null,
+  "moi": "T309000000090",
+  "dang": "NDB04098",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002311",
+  "nguon": "HHC002311",
+  "tach": null,
+  "moi": "T309000000091",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002312",
+  "nguon": "HHC002312",
+  "tach": null,
+  "moi": "T309000000092",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002313",
+  "nguon": "HHC002313",
+  "tach": null,
+  "moi": "T309000000093",
+  "dang": "NDB04137",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC002318",
+  "nguon": "HHC002318",
+  "tach": null,
+  "moi": "T309000000094",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002319",
+  "nguon": "HHC002319",
+  "tach": null,
+  "moi": "T309000000095",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002320",
+  "nguon": "HHC002320",
+  "tach": null,
+  "moi": "T309000000096",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002321",
+  "nguon": "HHC002321",
+  "tach": null,
+  "moi": "T309000000097",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002322",
+  "nguon": "HHC002322",
+  "tach": null,
+  "moi": "T309000000098",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002326",
+  "nguon": "HHC002326",
+  "tach": null,
+  "moi": "T309000000099",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002327",
+  "nguon": "HHC002327",
+  "tach": null,
+  "moi": "T309000000100",
+  "dang": "NDB04099",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002328",
+  "nguon": "HHC002328",
+  "tach": null,
+  "moi": "T309000000101",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002329",
+  "nguon": "HHC002329",
+  "tach": null,
+  "moi": "T309000000102",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002330",
+  "nguon": "HHC002330",
+  "tach": null,
+  "moi": "T309000000103",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002331",
+  "nguon": "HHC002331",
+  "tach": null,
+  "moi": "T309000000104",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002333",
+  "nguon": "HHC002333",
+  "tach": null,
+  "moi": "T309000000105",
+  "dang": "NDB04097",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC002334",
+  "nguon": "HHC002334",
+  "tach": null,
+  "moi": "T309000000106",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002335",
+  "nguon": "HHC002335",
+  "tach": null,
+  "moi": "T309000000107",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002336",
+  "nguon": "HHC002336",
+  "tach": null,
+  "moi": "T309000000108",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002340",
+  "nguon": "HHC002340",
+  "tach": null,
+  "moi": "T309000000109",
+  "dang": "NDB04098",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002342",
+  "nguon": "HHC002342",
+  "tach": null,
+  "moi": "T309000000110",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002345",
+  "nguon": "HHC002345",
+  "tach": null,
+  "moi": "T309000000111",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002346",
+  "nguon": "HHC002346",
+  "tach": null,
+  "moi": "T309000000112",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002348",
+  "nguon": "HHC002348",
+  "tach": null,
+  "moi": "T309000000113",
+  "dang": "NDB04100",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC002349",
+  "nguon": "HHC002349",
+  "tach": null,
+  "moi": "T309000000114",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002358",
+  "nguon": "HHC002358",
+  "tach": null,
+  "moi": "T309000000115",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002359",
+  "nguon": "HHC002359",
+  "tach": null,
+  "moi": "T309000000116",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002360",
+  "nguon": "HHC002360",
+  "tach": null,
+  "moi": "T309000000117",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC002362",
+  "nguon": "HHC002362",
+  "tach": null,
+  "moi": "T309000000118",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002364",
+  "nguon": "HHC002364",
+  "tach": null,
+  "moi": "T309000000119",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002365",
+  "nguon": "HHC002365",
+  "tach": null,
+  "moi": "T309000000120",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002366",
+  "nguon": "HHC002366",
+  "tach": null,
+  "moi": "T309000000121",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002368",
+  "nguon": "HHC002368",
+  "tach": null,
+  "moi": "T309000000122",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002369",
+  "nguon": "HHC002369",
+  "tach": null,
+  "moi": "T309000000123",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002370",
+  "nguon": "HHC002370",
+  "tach": null,
+  "moi": "T309000000124",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002372",
+  "nguon": "HHC002372",
+  "tach": null,
+  "moi": "T309000000125",
+  "dang": "NDB04098",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC003226",
+  "nguon": "HHC003226",
+  "tach": null,
+  "moi": "T309000000126",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC003228",
+  "nguon": "HHC003228",
+  "tach": null,
+  "moi": "T309000000127",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC003230",
+  "nguon": "HHC003230",
+  "tach": null,
+  "moi": "T309000000128",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC003236",
+  "nguon": "HHC003236",
+  "tach": null,
+  "moi": "T309000000129",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC003250",
+  "nguon": "HHC003250",
+  "tach": null,
+  "moi": "T309000000130",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC011312",
+  "nguon": "HHC011312",
+  "tach": null,
+  "moi": "T309000000131",
+  "dang": "NDB04099",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011347",
+  "nguon": "HHC011347",
+  "tach": null,
+  "moi": "T309000000132",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011348",
+  "nguon": "HHC011348",
+  "tach": null,
+  "moi": "T309000000133",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011351",
+  "nguon": "HHC011351",
+  "tach": null,
+  "moi": "T309000000134",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011374",
+  "nguon": "HHC011374",
+  "tach": null,
+  "moi": "T309000000135",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011379",
+  "nguon": "HHC011379",
+  "tach": null,
+  "moi": "T309000000136",
+  "dang": "NDB04099",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011381",
+  "nguon": "HHC011381",
+  "tach": null,
+  "moi": "T309000000137",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011388",
+  "nguon": "HHC011388",
+  "tach": null,
+  "moi": "T309000000138",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011390",
+  "nguon": "HHC011390",
+  "tach": null,
+  "moi": "T309000000139",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011403",
+  "nguon": "HHC011403",
+  "tach": null,
+  "moi": "T309000000140",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC011413",
+  "nguon": "HHC011413",
+  "tach": null,
+  "moi": "T309000000141",
+  "dang": "NDB04137",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC011429",
+  "nguon": "HHC011429",
+  "tach": null,
+  "moi": "T309000000142",
+  "dang": "NDB04099",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC011430",
+  "nguon": "HHC011430",
+  "tach": null,
+  "moi": "T309000000143",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011456",
+  "nguon": "HHC011456",
+  "tach": null,
+  "moi": "T309000000144",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011457",
+  "nguon": "HHC011457",
+  "tach": null,
+  "moi": "T309000000145",
+  "dang": "NDB04100",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC011458",
+  "nguon": "HHC011458",
+  "tach": null,
+  "moi": "T309000000146",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC011459",
+  "nguon": "HHC011459",
+  "tach": null,
+  "moi": "T309000000147",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC011460",
+  "nguon": "HHC011460",
+  "tach": null,
+  "moi": "T309000000148",
+  "dang": "NDB04099",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011472",
+  "nguon": "HHC011472",
+  "tach": null,
+  "moi": "T309000000149",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC011474",
+  "nguon": "HHC011474",
+  "tach": null,
+  "moi": "T309000000150",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011497",
+  "nguon": "HHC011497",
+  "tach": null,
+  "moi": "T309000000151",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011501",
+  "nguon": "HHC011501",
+  "tach": null,
+  "moi": "T309000000152",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC011526",
+  "nguon": "HHC011526",
+  "tach": null,
+  "moi": "T309000000153",
+  "dang": "NDB04099",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC011527",
+  "nguon": "HHC011527",
+  "tach": null,
+  "moi": "T309000000154",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC011528",
+  "nguon": "HHC011528",
+  "tach": null,
+  "moi": "T309000000155",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011531",
+  "nguon": "HHC011531",
+  "tach": null,
+  "moi": "T309000000156",
+  "dang": "NDB04099",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011538",
+  "nguon": "HHC011538",
+  "tach": null,
+  "moi": "T309000000157",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011539",
+  "nguon": "HHC011539",
+  "tach": null,
+  "moi": "T309000000158",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011540",
+  "nguon": "HHC011540",
+  "tach": null,
+  "moi": "T309000000159",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011541",
+  "nguon": "HHC011541",
+  "tach": null,
+  "moi": "T309000000160",
+  "dang": "NDB04099",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC011543",
+  "nguon": "HHC011543",
+  "tach": null,
+  "moi": "T309000000161",
+  "dang": "NDB04100",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC011556",
+  "nguon": "HHC011556",
+  "tach": null,
+  "moi": "T309000000162",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011557",
+  "nguon": "HHC011557",
+  "tach": null,
+  "moi": "T309000000163",
+  "dang": "NDB04099",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC011559",
+  "nguon": "HHC011559",
+  "tach": null,
+  "moi": "T309000000164",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC011560",
+  "nguon": "HHC011560",
+  "tach": null,
+  "moi": "T309000000165",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011572",
+  "nguon": "HHC011572",
+  "tach": null,
+  "moi": "T309000000166",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011573",
+  "nguon": "HHC011573",
+  "tach": null,
+  "moi": "T309000000167",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011589",
+  "nguon": "HHC011589",
+  "tach": null,
+  "moi": "T309000000168",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC011608",
+  "nguon": "HHC011608",
+  "tach": null,
+  "moi": "T309000000169",
+  "dang": "NDB04097",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC014097",
+  "nguon": "HHC014097",
+  "tach": null,
+  "moi": "T309000000170",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017829",
+  "nguon": "HHB001144",
+  "tach": null,
+  "moi": "T309000000171",
+  "dang": "NDB04101",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC017830",
+  "nguon": "HHB001144",
+  "tach": null,
+  "moi": "T309000000172",
+  "dang": "NDB04139",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017840",
+  "nguon": "HHB001148",
+  "tach": null,
+  "moi": "T309000000173",
+  "dang": "NDB04140",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017841",
+  "nguon": "HHB001148",
+  "tach": null,
+  "moi": "T309000000174",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017844",
+  "nguon": "HHB001150",
+  "tach": null,
+  "moi": "T309000000175",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017845",
+  "nguon": "HHB001150",
+  "tach": null,
+  "moi": "T309000000176",
+  "dang": "NDB04099",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC017852",
+  "nguon": "HHB001153",
+  "tach": null,
+  "moi": "T309000000177",
+  "dang": "NDB04137",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC017853",
+  "nguon": "HHB001153",
+  "tach": null,
+  "moi": "T309000000178",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC017856",
+  "nguon": "HHB001155",
+  "tach": null,
+  "moi": "T309000000179",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017857",
+  "nguon": "HHB001155",
+  "tach": null,
+  "moi": "T309000000180",
+  "dang": "NDB04098",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017867",
+  "nguon": "HHB001159",
+  "tach": null,
+  "moi": "T309000000181",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC017868",
+  "nguon": "HHB001159",
+  "tach": null,
+  "moi": "T309000000182",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017877",
+  "nguon": "HHB001163",
+  "tach": null,
+  "moi": "T309000000183",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017878",
+  "nguon": "HHB001163",
+  "tach": null,
+  "moi": "T309000000184",
+  "dang": "NDB04137",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC017879",
+  "nguon": "HHB001163",
+  "tach": null,
+  "moi": "T309000000185",
+  "dang": "NDB04098",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017880",
+  "nguon": "HHB001164",
+  "tach": null,
+  "moi": "T309000000186",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017881",
+  "nguon": "HHB001164",
+  "tach": null,
+  "moi": "T309000000187",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017882",
+  "nguon": "HHB001164",
+  "tach": null,
+  "moi": "T309000000188",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017883",
+  "nguon": "HHB001165",
+  "tach": null,
+  "moi": "T309000000189",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017884",
+  "nguon": "HHB001165",
+  "tach": null,
+  "moi": "T309000000190",
+  "dang": "NDB04098",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC017885",
+  "nguon": "HHB001166",
+  "tach": null,
+  "moi": "T309000000191",
+  "dang": "NDB04137",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC017886",
+  "nguon": "HHB001166",
+  "tach": null,
+  "moi": "T309000000192",
+  "dang": "NDB04102",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC017889",
+  "nguon": "HHB001168",
+  "tach": null,
+  "moi": "T309000000193",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017890",
+  "nguon": "HHB001168",
+  "tach": null,
+  "moi": "T309000000194",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017893",
+  "nguon": "HHB001170",
+  "tach": null,
+  "moi": "T309000000195",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC017894",
+  "nguon": "HHB001170",
+  "tach": null,
+  "moi": "T309000000196",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017895",
+  "nguon": "HHB001171",
+  "tach": null,
+  "moi": "T309000000197",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017896",
+  "nguon": "HHB001171",
+  "tach": null,
+  "moi": "T309000000198",
+  "dang": "NDB04097",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC017897",
+  "nguon": "HHB001172",
+  "tach": null,
+  "moi": "T309000000199",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017898",
+  "nguon": "HHB001172",
+  "tach": null,
+  "moi": "T309000000200",
+  "dang": "NDB04099",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC017899",
+  "nguon": "HHB001173",
+  "tach": null,
+  "moi": "T309000000201",
+  "dang": "NDB04102",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017900",
+  "nguon": "HHB001173",
+  "tach": null,
+  "moi": "T309000000202",
+  "dang": "NDB04099",
+  "chac": "vua"
+ },
+ {
+  "cu": "HHC017901",
+  "nguon": "HHB001174",
+  "tach": null,
+  "moi": "T309000000203",
+  "dang": "NDB04100",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017902",
+  "nguon": "HHB001174",
+  "tach": null,
+  "moi": "T309000000204",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC017903",
+  "nguon": "HHB001175",
+  "tach": null,
+  "moi": "T309000000205",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017904",
+  "nguon": "HHB001175",
+  "tach": null,
+  "moi": "T309000000206",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017907",
+  "nguon": "HHB001177",
+  "tach": null,
+  "moi": "T309000000207",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017908",
+  "nguon": "HHB001177",
+  "tach": null,
+  "moi": "T309000000208",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC017909",
+  "nguon": "HHB001178",
+  "tach": null,
+  "moi": "T309000000209",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017910",
+  "nguon": "HHB001178",
+  "tach": null,
+  "moi": "T309000000210",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017913",
+  "nguon": "HHB001180",
+  "tach": null,
+  "moi": "T309000000211",
+  "dang": "NDB04097",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC017914",
+  "nguon": "HHB001180",
+  "tach": null,
+  "moi": "T309000000212",
+  "dang": null,
+  "chac": "trong"
+ },
+ {
+  "cu": "HHC002063",
+  "nguon": "HHC002063",
+  "tach": "a",
+  "moi": "T309000000213",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002063",
+  "nguon": "HHC002063",
+  "tach": "b",
+  "moi": "T309000000214",
+  "dang": "NDB04101",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002367",
+  "nguon": "HHC002367",
+  "tach": "a",
+  "moi": "T309000000215",
+  "dang": "NDB04137",
+  "chac": "cao"
+ },
+ {
+  "cu": "HHC002367",
+  "nguon": "HHC002367",
+  "tach": "b",
+  "moi": "T309000000216",
+  "dang": "NDB04137",
+  "chac": "cao"
+ }
+]

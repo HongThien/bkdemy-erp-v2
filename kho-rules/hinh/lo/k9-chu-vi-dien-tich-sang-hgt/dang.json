@@ -1,0 +1,62 @@
+[
+ {
+  "id": "NDB04097",
+  "nhom": "Các bài toán liên quan đến diện tích",
+  "ten": "Hình quạt tròn và các bài liên quan",
+  "mo_ta": "Liên quan đến tính diện tích hình quạt"
+ },
+ {
+  "id": "NDB04098",
+  "nhom": "Các bài toán liên quan đến diện tích",
+  "ten": "Hình viên phân và các bài liên quan",
+  "mo_ta": "Hình viên phân và các bài liên quan"
+ },
+ {
+  "id": "NDB04099",
+  "nhom": "Các bài toán liên quan đến diện tích",
+  "ten": "Diện tích phần giới hạn bởi 2 cung tròn đồng tâm",
+  "mo_ta": "Diện tích phần giới hạn bởi 2 cung tròn đồng tâm"
+ },
+ {
+  "id": "NDB04138",
+  "nhom": "Các bài toán liên quan đến diện tích",
+  "ten": "Hình quạt và các bài toán liên quan",
+  "mo_ta": "Hình quạt và các bài toán liên quan"
+ },
+ {
+  "id": "NDB04100",
+  "nhom": "Các bài toán liên quan đến diện tích",
+  "ten": "Hình vành khuyên và các bài liên quan",
+  "mo_ta": "Hình vành khuyên và các bài liên quan"
+ },
+ {
+  "id": "NDB04137",
+  "nhom": "Các bài toán liên quan đến diện tích",
+  "ten": "Bài toán chia hình",
+  "mo_ta": "Chia phần diện tích cần tính thành các phần nhỏ dễ tính được diện tích"
+ },
+ {
+  "id": "NDB04101",
+  "nhom": "Các bài toán liên quan đến chu vi",
+  "ten": "Tính độ dài cung tròn",
+  "mo_ta": "Tính độ dài cung tròn"
+ },
+ {
+  "id": "NDB04139",
+  "nhom": "Các bài toán liên quan đến chu vi",
+  "ten": "Tính góc chắn cung",
+  "mo_ta": "Cho độ dài cung tròn. tính góc chắn cung"
+ },
+ {
+  "id": "NDB04102",
+  "nhom": "Các bài toán liên quan đến chu vi",
+  "ten": "Bài toán thực tế về độ dài cung tròn",
+  "mo_ta": "Bài toán thực tế về độ dài cung tròn - lăn bánh, quạt..."
+ },
+ {
+  "id": "NDB04140",
+  "nhom": "Các bài toán liên quan đến chu vi",
+  "ten": "Tính bán kính hình tròn khi biết độ dài dây",
+  "mo_ta": ""
+ }
+]
