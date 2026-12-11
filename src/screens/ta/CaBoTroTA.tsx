@@ -162,7 +162,7 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
     setBusy('in'); setLoi(null); setOk(null)
     try {
       const r = await inSinhHinhGiay(buoiId, 2)
-      setOk(`Đã tạo phiếu Hình ${r.so_cau} câu — in ra cho em, dạy và chấm trên giấy rồi bấm "Nhập kết quả".`)
+      setOk(`Đã tạo phiếu Hình ${r.so_cau} câu — in ra cho em, TA dạy trên giấy — phần luyện không cần nhập kết quả.`)
       setPhieuIn(await inLayBaiGiay(r.bai_test_id)); taiPhieu()
     } catch (e: any) { setLoi(e?.message ?? String(e)) } finally { setBusy(null) }
   }
@@ -254,7 +254,7 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
           <div className={`mb-3 rounded-2xl p-3 ring-1 ${cheDo ? 'bg-white ring-slate-200' : 'bg-amber-50 ring-amber-300'}`}>
             <p className="mb-2 text-[13.5px] font-bold text-slate-800">Em làm bài bằng gì? {!cheDo && <span className="font-medium text-amber-700">— chọn 1 trong 2 để bắt đầu</span>}</p>
             <div className="grid grid-cols-2 gap-2">
-              {([['app', '📱', 'Trên iPad', 'Em tự làm trên app — máy chấm, TA theo dõi tiến độ.'], ['giay', '📄', 'In giấy', 'Thiếu iPad: in phiếu cho em làm, TA nhập đáp án em khoanh.']] as const).map(([v, icon, ten, mo]) => (
+              {([['app', '📱', 'Trên iPad', 'Em tự làm trên app — máy chấm, TA theo dõi tiến độ.'], ['giay', '📄', 'In giấy', 'Thiếu iPad: in phiếu cho em luyện; TA chỉ nhập kết quả bài test cuối ca.']] as const).map(([v, icon, ten, mo]) => (
                 <button key={v} disabled={daDong && cheDo !== v} onClick={() => chonCheDo(v)}
                   className={`rounded-xl px-3 py-2.5 text-left transition disabled:opacity-40 ${cheDo === v ? (v === 'giay' ? 'bg-amber-500 text-white shadow' : 'bg-indigo-600 text-white shadow') : 'border border-slate-200 bg-white text-slate-700'}`}>
                   <span className="block text-[15px] font-bold">{icon} {ten}{cheDo === v ? ' ✓' : ''}</span>
@@ -267,7 +267,7 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
 
         {/* 2. Tiến độ luyện */}
         <Khoi so={2} ten={cheDo === 'giay' ? 'Luyện trên GIẤY' : 'Luyện'} trang={!coMat ? 'cho' : daDong ? 'xong' : 'dang'}
-          phu={coMat && !daDong ? (cheDo === 'giay' ? (phieu.length ? `${phieu.length} phiếu đã in · nhập kết quả để tính tiến độ` : 'in phiếu đầu tiên ở khối dưới') : tongCau === 0 ? 'em chưa làm câu nào' : imPhut != null && imPhut >= 5 ? `⚠ im ${imPhut} phút` : 'đang làm · tự cập nhật 10s') : undefined}>
+          phu={coMat && !daDong ? (cheDo === 'giay' ? (phieu.length ? `${phieu.length} phiếu đã in · luyện không cần nhập kết quả` : 'in phiếu đầu tiên ở khối dưới') : tongCau === 0 ? 'em chưa làm câu nào' : imPhut != null && imPhut >= 5 ? `⚠ im ${imPhut} phút` : 'đang làm · tự cập nhật 10s') : undefined}>
           {ca.dangs.length === 0 ? <p className="text-[13px] text-slate-400">Ca chưa có dạng — chọn ở "Nội dung bổ trợ yếu".</p> : (
             <div className="flex flex-col gap-2">
               {ca.dangs.map((d) => (
@@ -302,7 +302,7 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
           <div className="mb-3 rounded-2xl bg-white p-3 ring-1 ring-slate-200">
             <div className="flex flex-wrap items-center gap-2">
               <p className="text-[13.5px] font-bold text-slate-800">📄 Phiếu giấy</p>
-              <span className="text-[11.5px] text-slate-500">{cheDo !== 'giay' && coHinh ? 'bài Hình theo mô hình học trên giấy — in riêng cho em, TA dạy rồi nhập Đúng/Sai' : 'thiếu iPad thì in — cùng bộ câu app sẽ đưa, né câu em đã gặp'}</span>
+              <span className="text-[11.5px] text-slate-500">{cheDo !== 'giay' && coHinh ? 'bài Hình theo mô hình học trên giấy — in riêng cho em, TA dạy — không cần nhập kết quả' : 'thiếu iPad thì in — cùng bộ câu app sẽ đưa, né câu em đã gặp'}</span>
               {coMat && !daDong && cheDo !== 'giay' && coHinh && (
                 <button disabled={!!busy} onClick={inPhieuHinh} className="ml-auto rounded-lg bg-violet-600 px-3 py-1.5 text-[12.5px] font-semibold text-white disabled:opacity-50">{busy === 'in' ? 'Đang chọn bài…' : '🖨 In phiếu Hình'}</button>
               )}
@@ -319,8 +319,8 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
                   <div key={g.bai_test_id} className="flex items-center gap-2 rounded-xl bg-slate-50 px-3 py-2 text-[13px]">
                     <span className="font-semibold text-slate-700">Phiếu {i + 1}</span>
                     <span className="text-slate-500">{g.so_cau} câu · in lúc {new Date(g.in_giay_at).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}</span>
-                    <button disabled={busy === g.bai_test_id} onClick={() => moPhieu(g.bai_test_id, 'nhap')} className="ml-auto rounded-lg bg-amber-500 px-3 py-1.5 text-[12.5px] font-bold text-white disabled:opacity-50">✎ Nhập kết quả</button>
-                    <button disabled={busy === g.bai_test_id} onClick={() => moPhieu(g.bai_test_id, 'in')} className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-[12.5px] text-slate-600">🖨 In lại</button>
+                    {/* Thùy 11/12: phần LUYỆN không đánh giá — phiếu luyện không có nút nhập kết quả, chỉ bài TEST cuối ca mới nhập */}
+                    <button disabled={busy === g.bai_test_id} onClick={() => moPhieu(g.bai_test_id, 'in')} className="ml-auto rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-[12.5px] text-slate-600">🖨 In lại</button>
                   </div>
                 ))}
               </div>
@@ -380,7 +380,7 @@ export function CaDetail({ buoiId, onBack, nhe }: { buoiId: string; onBack: () =
           {!daDong ? (
             hoiDong ? (
               <div className="flex flex-wrap items-center gap-2 text-[13px]">
-                <span className="text-slate-600">Đóng ca? Em không luyện thêm được; hệ sinh test từ {ca.dangs.filter((d) => d.so_cau > 0).length} dạng đã luyện{tongCau === 0 ? ' — chưa luyện gì → ca đóng "không học", không test' : ''}.</span>
+                <span className="text-slate-600">Đóng ca? Em không luyện thêm được; hệ sinh test từ {phieu.length ? 'các dạng đã luyện / đã in phiếu' : `${ca.dangs.filter((d) => d.so_cau > 0).length} dạng đã luyện`}{tongCau === 0 && phieu.length === 0 ? ' — chưa luyện gì → ca đóng "không học", không test' : ''}.</span>
                 <button disabled={!!busy} onClick={() => chay('dong', async () => { const r = await dongCa(ca.buoi_id); setHoiDong(false); if (r.khong_hoc) setOk('Ca đóng "không học" — không có test. Nhận xét rồi hoàn tất.') }, undefined)}
                   className="rounded-lg bg-indigo-600 px-3 py-1.5 font-semibold text-white disabled:opacity-50">{busy === 'dong' ? 'Đang sinh test…' : 'Đóng ca & sinh test'}</button>
                 <button onClick={() => setHoiDong(false)} className="rounded-lg px-3 py-1.5 text-slate-500">Thôi</button>

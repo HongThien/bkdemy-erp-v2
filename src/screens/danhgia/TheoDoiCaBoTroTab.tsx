@@ -152,9 +152,10 @@ export default function TheoDoiCaBoTroTab({ monF, khoiF, ngay: ngayNgoai, anBuoi
                       <span className="text-slate-500">{c.so_dang} dạng · đã làm <b className={c.so_cau && c.so_dung / c.so_cau >= 0.7 ? 'text-emerald-700' : 'text-slate-700'}>{c.so_dung}/{c.so_cau}</b> câu đúng</span>
                       {c.bai_giay.map((g, i) => (
                         <span key={g.bai_test_id} className="flex items-center gap-1 rounded-lg bg-white px-2 py-0.5 ring-1 ring-slate-200">
-                          <span className="text-slate-600">📄 {g.loai === 'bo_tro_test' ? 'TEST cuối ca' : `Phiếu ${i + 1}`} · {g.so_cau} câu · nhập <b className={g.da_nhap >= g.so_cau ? 'text-emerald-700' : 'text-amber-700'}>{g.da_nhap}/{g.so_cau}</b></span>
-                          <button disabled={busy === g.bai_test_id} onClick={() => moBai(g.bai_test_id, 'nhap')}
-                            className={`rounded-md px-2 py-0.5 text-[11.5px] font-bold ${g.da_nhap >= g.so_cau ? 'border border-slate-200 bg-white text-slate-600' : 'bg-amber-500 text-white hover:bg-amber-600'}`}>✎ {g.da_nhap >= g.so_cau ? 'Sửa kết quả' : 'Nhập kết quả'}</button>
+                          <span className="text-slate-600">📄 {g.loai === 'bo_tro_test' ? 'TEST cuối ca' : `Phiếu ${i + 1}`} · {g.so_cau} câu{g.loai === 'bo_tro_test' && <> · nhập <b className={g.da_nhap >= g.so_cau ? 'text-emerald-700' : 'text-amber-700'}>{g.da_nhap}/{g.so_cau}</b></>}</span>
+                          {/* Thùy 11/12: chỉ bài TEST nhập kết quả — phiếu luyện chỉ in */}
+                          {g.loai === 'bo_tro_test' && <button disabled={busy === g.bai_test_id} onClick={() => moBai(g.bai_test_id, 'nhap')}
+                            className={`rounded-md px-2 py-0.5 text-[11.5px] font-bold ${g.da_nhap >= g.so_cau ? 'border border-slate-200 bg-white text-slate-600' : 'bg-amber-500 text-white hover:bg-amber-600'}`}>✎ {g.da_nhap >= g.so_cau ? 'Sửa kết quả' : 'Nhập kết quả'}</button>}
                           <button disabled={busy === g.bai_test_id} onClick={() => moBai(g.bai_test_id, 'in')} className="rounded-md border border-slate-200 bg-white px-2 py-0.5 text-[11.5px] text-slate-600 hover:bg-slate-50">🖨 In lại</button>
                         </span>
                       ))}

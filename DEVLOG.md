@@ -83951,3 +83951,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sai đã sửa:** bộ soát gãy dòng đo ở bề rộng 165 mm = 624 px < 640 ⇒ HTML áp kiểu ĐIỆN THOẠI (hình xuống dưới chữ) ⇒ không đo được cột chữ hẹp cạnh hình, báo 3 trong khi PDF gãy 26 chỗ. Sửa `@media (max-width:640px)` → `@media screen and (max-width:640px)` trong `scripts/so-tay/xem.mjs`.
 - **Gãy dòng K12:** tách 26 dòng biến đổi tại dấu quan hệ gần giữa (đo thật bằng trình duyệt, lặp tới khi hết; dòng nối có tích phân giữ `\displaystyle`); 2 dòng Phần 1 viết lại cho công thức đứng đầu dòng; câu phao: đặt $u=\sqrt{25-y^2}$ cho ngắn. Còn 1 báo = hệ `cases` câu 45 (báo nhầm). 0 dấu chấm rớt dòng.
 - **Ngắt trang Phần 1:** khung "Kiến thức cần nhớ" dài bị đẩy nguyên sang trang ⇒ trang trống nửa dưới; K12 cho khung chảy qua trang (giữ nguyên từng dòng) qua `cssThem`.
+
+## 2026-12-11 — Bổ trợ yếu: phần luyện không đánh giá, chỉ test nhập (Thùy "Chỉ phần test thôi. Sửa đi")
+- **Gốc:** `fn_btyeu_dong_ca` sinh test cuối ca chỉ từ dạng có câu luyện ĐÃ CÓ KẾT QUẢ (`_btyeu_tien_do.so_cau > 0`) ⇒ ca 📄 giấy mà TA không nhập phiếu luyện bị đóng "không học", không test ⇒ TA bị ép nhập Đ/S phần luyện. 30 ngày: 10/120 ca giấy có phiếu in mà không có test (4 ca đã hoàn tất kiểu "không học", 6 ca còn mở).
+- **Sửa:** mig `202612111519_btyeu_giay_luyen_khong_can_nhap` ĐÃ ÁP (`--only`) — dạng × cụm đã IN trên phiếu luyện giấy (`bai_test.in_giay_at`) cũng tính là đã luyện; ca 📱 app giữ nguyên. Thử thật trong transaction ROLLBACK trên 2 ca giấy đang mở: ra test 6 và 5 câu (trước: không học).
+- **App TA `CaBoTroTA` + ERP `TheoDoiCaBoTroTab`:** bỏ nút "Nhập kết quả" ở phiếu luyện (chỉ bài TEST), sửa chữ hướng dẫn. Hôm qua (10/12) đã bỏ ô Đ/C/S in trên phiếu luyện sau giờ (`f0a76f8f`).
+- **Chưa làm:** 4 ca giấy đã hoàn tất "không học" (04–08/12) không tự sinh test lại.
