@@ -12,7 +12,7 @@ import { useStore } from '../../store/useStore'
 import { useMonScope } from '../../hooks/useMonScope'
 import {
   getDeThi, createDeThi, renameDeThi, deThiMeta, updateDeThiMeta, attachPdfGoc, addPhanDeThi, listPhanDeThi,
-  deThiCau, laBaiLuyen, deThiThieu, duyetDeThi, suaCauDeThi, themCauVaoPhan, bangCuaKho, nhanhCuaKhoPicker, canhBaoNhap, nhanGocCau, nhomBaiCuaDe, boLoiDan,
+  deThiCau, laBaiLuyen, deThiThieu, duyetDeThi, xoaCauVaoRac, suaCauDeThi, themCauVaoPhan, bangCuaKho, nhanhCuaKhoPicker, canhBaoNhap, nhanGocCau, nhomBaiCuaDe, boLoiDan,
   demKhoDeThi, listKhoDeThi, tagCuaDe, ganTagDe, KHO_DE_CUA_MON, MON_DE_THI, soDongDeThi, setSoDongDeThi, coDongKeDeThi, dongMacDinhDeThi,
   patchCauHinhDeThi, tronCauHinh, KY_DE, dangMoiCuaDe, duyetKhoCuaDe, duyetHinhCuaDe, ganDangMoi, namHocKhoDeThi, tenNamHoc,
   type DeThi, type KyDe, type LocNamHoc, type DangMoi, type DuyetKho, type DuyetHinh, type DeThiMeta, type DeThiCau, type DeThiThieu, type DeThiDong, type Kho, type LoiDeThi, type SuaCauPatch, type TabKhoDe, type DemKhoDe, type TagDe,
@@ -485,7 +485,21 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
     try { await setCauOfPhan(pid, mas); await supabase.from('tai_lieu').update({ updated_at: new Date().toISOString() }).eq('id', id); await taiCau(d.mon); flash(true, 'Đã lưu') }
     catch (e: any) { flash(false, e.message ?? String(e)) }
   }
-  function boCau(c: DeThiCau) {
+  // Đề thi / đề cương là TÀI LIỆU GỐC: không gỡ được câu khỏi đề — "xoá" = đưa câu vào KHO RÁC, đề giữ dòng câu (Cường 12/12, §18.7).
+  // Sổ tay bài tập là bản tự soạn: vẫn gỡ khỏi sổ tay như cũ.
+  async function boCau(c: DeThiCau) {
+    if (!soTayRef.current) {
+      if (c.xoa) return
+      const lyDo = prompt(`Xoá câu ${c.ma_cau} vào KHO RÁC?\nCâu bị gỡ khỏi kho (kể cả bản chép Trên lớp và dấu Kho Test); đề gốc VẪN giữ câu này (báo "câu đã vào kho rác"), nên đề chưa duyệt được cho tới khi câu được xử lý.\n\nLý do xoá (bắt buộc):`)?.trim()
+      if (!lyDo) return
+      try {
+        await xoaCauVaoRac(id, c.ma_cau, lyDo)
+        va(c.ma_cau, { xoa: true, da_duyet: false })
+        setMoi((s) => { const r = { ...s }; delete r[c.ma_cau]; return r }); setHinh((s) => { const r = { ...s }; delete r[c.ma_cau]; return r })
+        quetLai(); flash(true, `${c.ma_cau} đã vào kho rác`)
+      } catch (e: any) { flash(false, e.message ?? String(e)) }
+      return
+    }
     if (!confirm(`Bỏ câu ${c.ma_cau} khỏi ${soTayRef.current ? 'sổ tay' : 'đề'}? (Câu VẪN CÒN trong kho, chỉ gỡ khỏi ${soTayRef.current ? 'sổ tay' : 'đề'} này.)`)) return
     datThuTu(c.phan_id, cauCuaPhan(c.phan_id).map((x) => x.ma_cau).filter((m) => m !== c.ma_cau))
   }
@@ -548,6 +562,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
   const trungKho = (c: DeThiCau) => !!dkCua(c)?.trung?.da_co && !oKhoCua(c)   // bản trùng của câu kho đã có (§20): coi như xong, không cần duyệt
   const soTrungKho = cauDuyet.filter(trungKho).length
   const soDaKho = cauDuyet.filter((c) => oKhoCua(c)).length + soTrungKho   // đếm thẻ đang hiện (badge) — trạng thái từng câu do DB trả
+  const soChuaKho = cauDuyet.filter((c) => !c.xoa && !oKhoCua(c) && !trungKho(c)).length   // chỉ đếm câu có bảng duyệt; DB là cổng thật (fn_de_thi_duyet)
   const soDong = soDongDeThi(d)
   const ch = d.cau_hinh as { colByCau?: Record<string, number>; hinhCheDoByCau?: Record<string, CheDoHinh>; anhMmByCau?: Record<string, number>; anhPctByCau?: Record<string, number>; mau?: string }
   const jump = (elId: string) => document.getElementById(elId)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -587,8 +602,8 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
           {!laSoTay && <><button onClick={() => setGiao(true)} disabled={!caus?.length} className="whitespace-nowrap rounded-md border border-emerald-300 bg-emerald-50 px-3 py-1.5 text-sm font-medium text-emerald-700 hover:bg-emerald-100 disabled:opacity-40">📱 Giao</button>
           <NutCanSua doiTuong="de_thi" mon={monDe} ma={id} man={`Kho đề thi › ${ten}`} khau="khac"
             onXong={(t) => { nxDe.vaNX(t); flash(true, 'Đã gửi nhận xét cho cả đề — chờ Claude sửa') }} />
-          <button onClick={duyet} disabled={busy || !thieu || soChan > 0 || !caus?.length}
-            title={soChan ? 'Còn câu thiếu đáp án / phương án — bổ sung rồi mới duyệt được' : 'Xác nhận nội dung + đáp án cả đề. Không cần phân đủ dạng — câu chưa có dạng phân sau.'}
+          <button onClick={duyet} disabled={busy || !thieu || soChan > 0 || soChuaKho > 0 || !caus?.length}
+            title={soChan ? 'Còn câu thiếu đáp án / phương án / câu đã xoá — xử lý rồi mới duyệt được' : soChuaKho ? `Còn ${soChuaKho} câu chưa duyệt vào kho — duyệt từng câu (hoặc gỡ / xoá) rồi mới duyệt được đề` : 'Xác nhận cả đề: mọi câu đã duyệt vào kho.'}
             className="whitespace-nowrap rounded-md bg-emerald-600 px-4 py-1.5 text-sm font-semibold text-white shadow-sm hover:bg-emerald-500 disabled:opacity-40">
             {busy ? 'Đang duyệt…' : d.duyet_at ? '✅ Duyệt lại' : '✅ Duyệt đề'}
           </button></>}
@@ -922,7 +937,7 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
           <button disabled={cuoi} onClick={() => onDoiCho(1)} title="Đưa xuống" className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-500 hover:border-indigo-300 disabled:opacity-30">↓</button>
           {!c.xoa && <NutCanSua nho doiTuong="cau" mon={monTuKho(c.kho)} ma={c.ma_cau} man={`Kho đề thi · ${nhan ?? `câu ${so}`}`} onXong={onCanSua} />}
           {!c.xoa && <button onClick={() => setSoan((v) => !v)} className={`rounded border px-2 py-0.5 text-[12px] font-medium ${soan ? 'border-indigo-400 bg-indigo-50 text-indigo-700' : 'border-slate-200 text-slate-600 hover:border-indigo-300'}`}>{soan ? 'Đóng sửa' : '✎ Sửa nội dung'}</button>}
-          <button onClick={onBo} title={soTay ? 'Bỏ khỏi sổ tay (câu vẫn còn trong kho)' : 'Bỏ khỏi đề (câu vẫn còn trong kho)'} className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600">✕</button>
+          <button onClick={onBo} disabled={!soTay && c.xoa} title={soTay ? 'Bỏ khỏi sổ tay (câu vẫn còn trong kho)' : c.xoa ? 'Câu đã ở kho rác' : 'Xoá câu vào KHO RÁC (đề gốc vẫn giữ câu này)'} className="rounded border border-slate-200 px-1.5 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600 disabled:opacity-30">{soTay ? '✕' : '🗑'}</button>
         </span>
       </div>
 

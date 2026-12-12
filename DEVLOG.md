@@ -84134,3 +84134,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - Sau lượt giải 14 đề cương 11/12 tôi hỏi "giữ mỗi câu Hình một hình giải hay phải làm mỗi ý một hình"; Thùy chọn **"Giữ một hình / câu"**. Phạm vi: câu Hình nằm ở Kho đề thi (một dòng `hinh_hoc_cau_hoi` gồm đủ các ý, `anh_dap_an` một hình). Luật "mỗi ý một hình riêng" của §A6b vẫn áp cho Hình–Luyện / bài học Hình (bài–ý tách dòng).
 - ⇒ 33 hình giải K7 / K9 đã ghi 11/12 là bản dùng, không phải làm lại; không cần đổi cách lưu câu Hình của đề thi.
 - Ghi vào `spec-giai-bai.md` §E3 (Lịch sử) — ngoài vùng tính mã `luat:`. **Chưa sửa §A6b / §C0 / §C10 #24** (Phần A / C đổi mã luật) — gom vào lượt sửa luật kế tiếp, cùng hai điểm của lượt 11/12: trắc nghiệm đề sai để trống đáp án, và chạy thử phải đo DB.
+
+
+## 12/12/2026 — Duyệt câu vào kho: gỡ khỏi kho, xoá câu vào rác, cổng duyệt đề (Cường phản ánh)
+- **Làm:** viết mig `202612121530_de_thi_go_khoi_kho_xoa_cau_cong_duyet_de.sql` (CHƯA ÁP — cần role ghi): `fn_de_thi_go_khoi_kho`, `fn_de_thi_xoa_cau_vao_rac`, viết lại `fn_de_thi_duyet` (cổng: còn câu chưa vào kho thì không duyệt đề; bỏ đặt `da_duyet` hàng loạt). UI: nút "↩ Gỡ khỏi kho" ở ô xanh (Đại + Hình), ✕ của đề thi/đề cương đổi thành 🗑 xoá vào kho rác (đề giữ dòng câu), ✅ Duyệt đề khoá khi còn câu chưa vào kho. Spec: `spec-kho-cau-hoi.md` §18.7.
+- **Nguyên nhân gốc:** `fn_de_thi_duyet` ký `da_duyet` MỌI câu, mà "đã vào kho" suy từ `da_duyet` + có gán dạng ⇒ câu Claude đã gán dạng tự thành "Claude tự duyệt".
+- **Chưa kiểm:** SQL chưa chạy (role ghi không nằm trên đĩa); UI mới qua `tsc`. Cần áp mig rồi thử trong giao dịch huỷ + bấm thật trên app.

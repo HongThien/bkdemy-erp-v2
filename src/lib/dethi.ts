@@ -371,6 +371,17 @@ export async function duyetVaoKho(deId: string, maCau: string, dang: string, dic
   if (error) throw error
   return data as DuyetKho
 }
+/** "Bỏ tick": câu ra khỏi kho (chưa duyệt), vẫn nằm trong đề; giữ dòng gán dạng. Trả trạng thái mới của đúng câu đó. (mig 202612121530) */
+export async function goKhoiKho(deId: string, maCau: string): Promise<DuyetKho & DuyetHinh> {
+  const { data, error } = await supabase.rpc('fn_de_thi_go_khoi_kho', { p_de: deId, p_ma_cau: maCau })
+  if (error) throw error
+  return data as DuyetKho & DuyetHinh
+}
+/** Xoá câu = vào KHO RÁC (lý do bắt buộc). Đề gốc GIỮ dòng câu — chỉ báo "câu đã vào kho rác". (mig 202612121530) */
+export async function xoaCauVaoRac(deId: string, maCau: string, lyDo: string): Promise<void> {
+  const { error } = await supabase.rpc('fn_de_thi_xoa_cau_vao_rac', { p_de: deId, p_ma_cau: maCau, p_ly_do: lyDo })
+  if (error) throw error
+}
 // ═══════════ DUYỆT CÂU HÌNH VÀO KHO NGAY TRÊN MÀN ĐỀ (Thùy 08/12 tối, spec-kho-cau-hoi §18.6, mig 202612081808) ═══════════
 // Người duyệt chọn TRƯỚC: Hình học (đích = BÀI HỌC `HH…`, kho Trên lớp · Bài tập · Test) hay Hình luyện (đích = MÔ HÌNH luyện,
 // kho Bài tập · Test — câu được chép sang kho Hình–Luyện nếu chưa có bản luyện). Hai đường độc lập: một câu có thể ở cả hai.

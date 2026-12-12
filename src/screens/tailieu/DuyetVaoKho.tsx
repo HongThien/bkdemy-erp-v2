@@ -5,7 +5,7 @@
 // Mọi quyết định (ai được duyệt, câu đang ở kho nào) do DB trả (fn_de_thi_duyet_kho); bấm Duyệt = một RPC, vá đúng câu đó.
 // ⭐ / 🔁 / 🖼 dùng lại module nhãn của kho (TagCau) — 🔁 / 🖼 ghi ngay, không chờ Duyệt.
 import { useEffect, useMemo, useState } from 'react'
-import { duyetVaoKho, duyetHinhVaoKho, goTrungCau, khoDichCuaDe, chuyenKhoCauHinh, type DeThiCau, type DichDuyet, type DuyetKho, type DuyetHinh, type KhoDichDe, type LoaiHinh } from '../../lib/dethi'
+import { duyetVaoKho, duyetHinhVaoKho, goKhoiKho, goTrungCau, khoDichCuaDe, chuyenKhoCauHinh, type DeThiCau, type DichDuyet, type DuyetKho, type DuyetHinh, type KhoDichDe, type LoaiHinh } from '../../lib/dethi'
 import { moHinhLuyenCuaKhoi, type MoHinhLuyen } from '../../lib/kho/hinhCay'
 import { ChonMoHinh } from '../duyetloigiai/HinhLuyenChuaPhanTab'
 import type { DauTag, KhoTag } from '../../lib/kho/tagCau'
@@ -95,6 +95,13 @@ export function BangDuyetKho({ deId, c, dk, them, tag, dau, coHinh, onDangKhac, 
   const nutLamLai = <NutTagCau d={dau} ma={c.ma_cau} laGoc={false} veLai={coHinh} api={tag} onLoi={(s) => onTb(false, s)} onTb={(s) => onTb(true, s)} />
   const hopTag = <HopTagCau d={dau} ma={c.ma_cau} api={tag} onLoi={(s) => onTb(false, s)} onTb={(s) => onTb(true, s)} />
 
+  // ── "Bỏ tick": gỡ câu khỏi kho, câu vẫn ở trong đề (Cường 12/12 — mig 202612121530) ──
+  async function goKho() {
+    if (ban || !confirm(`Gỡ câu ${c.ma_cau} khỏi kho?\nCâu vẫn nằm trong đề, về trạng thái CHƯA DUYỆT (dạng đang gán giữ nguyên). Bản chép Trên lớp và dấu Kho Test bị gỡ.`)) return
+    setBan(true)
+    try { onXong(await goKhoiKho(deId, c.ma_cau)); setMo(false); onTb(true, `${c.ma_cau} đã ra khỏi kho — chọn lại dạng rồi ✓ Duyệt nếu muốn đưa vào`) }
+    catch (e) { onTb(false, loiChu(e)) } finally { setBan(false) }
+  }
   // ── Câu TRÙNG mà kho ĐÃ CÓ bản khác (Thùy 09/12, §20): không duyệt thêm bản lặp — chỉ báo + nút gỡ khi máy đánh dấu nhầm ──
   const tr = dk.trung
   async function goTrung() {
@@ -141,6 +148,8 @@ export function BangDuyetKho({ deId, c, dk, them, tag, dau, coHinh, onDangKhac, 
               {dk.o_kho !== 'lop' && nutSt}{nutLamLai}
               {dk.duoc_duyet && <button type="button" onClick={() => setMo(true)} title="Đổi dạng / đổi kho / ký duyệt lại câu này"
                 className="whitespace-nowrap rounded-md border border-emerald-300 bg-white px-2 py-0.5 text-[12px] font-medium text-emerald-700 hover:bg-emerald-100">✎ Duyệt lại</button>}
+              {dk.duoc_duyet && <button type="button" disabled={ban} onClick={() => void goKho()} title="Bỏ duyệt: câu ra khỏi kho, vẫn nằm trong đề"
+                className="whitespace-nowrap rounded-md border border-rose-300 bg-white px-2 py-0.5 text-[12px] font-medium text-rose-700 hover:bg-rose-50 disabled:opacity-50">↩ Gỡ khỏi kho</button>}
             </span>
           </div>
           <div className="flex min-w-0 items-center gap-2">
@@ -310,6 +319,12 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
   const [st, setSt] = useState(false)
   const [mo, setMo] = useState(false)
   const [ban, setBan] = useState(false)
+  async function goKho() {   // "Bỏ tick" (Cường 12/12): câu ra khỏi kho, vẫn ở trong đề
+    if (ban || !confirm(`Gỡ câu ${c.ma_cau} khỏi kho?\nCâu vẫn nằm trong đề, về trạng thái CHƯA DUYỆT. Bản chép Trên lớp và dấu Kho Test bị gỡ. (Câu đang ở Hình luyện thì gỡ ở kho Hình–Luyện trước.)`)) return
+    setBan(true)
+    try { onXong(await goKhoiKho(deId, c.ma_cau)); setMo(false); onTb(true, `${c.ma_cau} đã ra khỏi kho`) }
+    catch (e) { onTb(false, loiChu(e)) } finally { setBan(false) }
+  }
   const [khac, setKhac] = useState(false)  // hộp "Không phải Hình" đang mở
   useEffect(() => { if (them) { setLoai('hoc'); setBai(them.id); setMo(true) } }, [them?.id]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
@@ -392,6 +407,8 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
               {oHoc && oHoc !== 'lop' && nutSt}{nutLamLai}
               {dk.duoc_duyet && <button type="button" onClick={() => setMo(true)} title="Đổi bài học / mô hình / kho, đổi đường Hình học ⇄ Hình luyện (đường cũ được gỡ), hoặc chuyển câu không phải Hình sang kho Đại số / Hình giải tích"
                 className="whitespace-nowrap rounded-md border border-emerald-300 bg-white px-2 py-0.5 text-[12px] font-medium text-emerald-700 hover:bg-emerald-100">✎ Duyệt lại</button>}
+              {dk.duoc_duyet && <button type="button" disabled={ban} onClick={() => void goKho()} title="Bỏ duyệt: câu ra khỏi kho, vẫn nằm trong đề"
+                className="whitespace-nowrap rounded-md border border-rose-300 bg-white px-2 py-0.5 text-[12px] font-medium text-rose-700 hover:bg-rose-50 disabled:opacity-50">↩ Gỡ khỏi kho</button>}
             </span>
           </div>
           {oHoc && (

@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-642 bảng · 44 view · 0 enum · 534 trigger · 2243 function
+642 bảng · 44 view · 0 enum · 534 trigger · 2248 function
 
 ## _app_secrets
 
@@ -12760,10 +12760,13 @@ WITH luot AS (
 - `_de_test_chi_nguon_mt()` → trigger
 - `_de_thi_da_giao(p_de uuid)` → boolean
 - `_de_thi_dang_moi(p_kho text, p_ma_cau text)` → TABLE(he text, loai text, id text, ten text, chu_de_id text, chu_de text)
+- `_de_thi_don_khi_roi_kho(p_kho text, p_ma_cau text)` → void
+- `_de_thi_go_ban_luyen(p_ma_cau text)` → void
 - `_de_thi_hop_le_4o(p text)` → boolean
 - `_de_thi_key_4o(p text)` → text
 - `_de_thi_kho(p_cau_hinh jsonb, p_nhanh text, p_mon text, p_ma_cau text)` → text
 - `_de_thi_khop_nam_hoc(p_cau_hinh jsonb, p_ten text, p_nam_hoc text)` → boolean
+- `_de_thi_kiem_cau_de(p_de uuid, p_ma_cau text)` → text
 - `_de_thi_ky(p_cau_hinh jsonb, p_ten text)` → text
 - `_de_thi_ky_doan(p_ten text)` → text
 - `_de_thi_nam_hoc(p_cau_hinh jsonb, p_ten text)` → integer
@@ -13786,6 +13789,7 @@ WITH luot AS (
 - `fn_de_thi_duyet_vao_kho(p_de uuid, p_ma_cau text, p_dang text, p_dich text, p_vai text DEFAULT NULL::text)` → jsonb
 - `fn_de_thi_gan(p_de uuid, p_lop uuid, p_ngay date, p_loai text)` → uuid
 - `fn_de_thi_gan_dang_moi(p_de uuid, p_ma_cau text, p_id text)` → jsonb
+- `fn_de_thi_go_khoi_kho(p_de uuid, p_ma_cau text)` → jsonb
 - `fn_de_thi_hoan_thien_bai_test(p_bt uuid)` → jsonb
 - `fn_de_thi_ket_qua(p_bai_test uuid)` → jsonb
 - `fn_de_thi_kho_dich(p_de uuid)` → TABLE(kho text, co_kho boolean, chu_de text[])
@@ -13795,6 +13799,7 @@ WITH luot AS (
 - `fn_de_thi_nam_hoc(p_mon text)` → jsonb
 - `fn_de_thi_thieu(p_de uuid)` → jsonb
 - `fn_de_thi_thu_bai(p_bai_test uuid)` → integer
+- `fn_de_thi_xoa_cau_vao_rac(p_de uuid, p_ma_cau text, p_ly_do text)` → jsonb
 - `fn_dgcc_hs(p_hs uuid[], p_mon text DEFAULT NULL::text)` → TABLE(hoc_sinh_id uuid, tang text, nut text, cha text, ten text, thu_tu integer, so_lan integer, cua_so_ngan integer, cua_so_dai integer, tb_ngan numeric, tb_dai numeric, chenh numeric, xu_huong text, lan_cuoi date)
 - `fn_dgcc_lan_nut(p_hs uuid, p_tang text, p_nut text, p_cha text DEFAULT NULL::text, p_mon text DEFAULT NULL::text)` → TABLE(stt integer, ngay date, kenh text, so_cau integer, diem numeric, ti_le numeric, trong_ngan boolean, trong_dai boolean)
 - `fn_dgcc_lich_su_nut(p_hs uuid, p_tang text, p_nut text, p_cha text DEFAULT NULL::text, p_mon text DEFAULT NULL::text)` → TABLE(stt integer, ngay date, kenh text, so_cau integer, diem numeric, ti_le numeric, hien_tai numeric, tang_giam numeric, tb_ngan numeric, chenh numeric, trong_ngan boolean, trong_dai boolean)
