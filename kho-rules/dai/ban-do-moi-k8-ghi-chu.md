@@ -205,7 +205,7 @@ Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<ch
 - `NDB03835` VD2 và `NDB03836` VD2 dùng chung bảng xuất nhập khẩu (B072-04), câu hỏi khác nhau.
 - Chủ đề này ở **tập 1 chương V** (trường kiểm tra vào học kì II) và lý thuyết viết theo trí nhớ SGK KNTT bài 18–20, máy này không có sách; thuật ngữ định tính / định lượng theo mô tả dạng trên bản đồ.
 
-## L. Phân dạng 117 câu B066 trên DB vào 82 dạng học kì II (05/12) — mới chạy thử, CHƯA ghi DB
+## L. Phân dạng 117 câu B066 trên DB vào 82 dạng học kì II (05/12 làm · 12/12 ĐÃ GHI DB)
 
 - **Cách làm (Thùy gật 05/12):** bảng đích chỉ 5 chủ đề HK2 (`bdm-b3-xuat-lo.mjs` nay nhận `--chu-de` nhiều mã, cách nhau dấu phẩy) · hai trạm Sonnet phân độc lập · cùng dạng và cùng `cao` ⇒ gán; còn lại ⇒ hàng đề xuất. **Không có câu mẫu** nên không đo được ngưỡng 97 %; thay bằng đối chiếu hai trạm + điều phối đọc lướt cả 90 câu đồng ý (đọc kĩ 18 câu), không thấy câu gán lệch.
 - **Kết quả:** gán mức cao **90** · hàng đề xuất **17** · thiếu dạng **4** · ngoài bảng đích để trống **6**. Tệp: `lo/b3/k8-b066/` (`ket_qua.json`, `tram-a/`, `tram-b/`, `bo-qua-ngoai-chu-de.json`).
@@ -219,3 +219,8 @@ Mỗi chủ đề một tệp nháp ở `kho-rules/dai/lo/toanmath/k8-hk2-lt/<ch
 - **Thiếu dạng:** nhận biết / chọn phương pháp thu thập dữ liệu (`…2922`, `…2923`) · lập phương trình bài điểm thưởng – phạt (`…3011`) · xác suất chọn ba đối tượng, đếm tam giác từ đỉnh đa giác (`…2931`).
 - **Để trống vì ngoài bảng đích:** hằng đẳng thức (`…3017`, `…2999`, `…2951`, `…2944`) · phân tích đa thức thành nhân tử (`…2982`) · hình học (`…2960`).
 - **Nội dung câu:** `…2905`, `…2932` hỏi "xác suất của biến cố" nhưng đáp án là xác suất thực nghiệm · `…2973` và `…2986` trùng đề · `…2922` phương án "Quan sát trực tiếp" có thể bị tranh cãi. (Không giải lại toàn bộ 117 câu; câu có hình chưa đối chiếu hình.)
+
+**Kết quả ghi 12/12 (Thùy "Ghi"; script chỉ chèn câu CHƯA có dòng gán, không đè):** gán `ai` **44** · hàng đề xuất **7** · thiếu dạng **4**. Không ghi thêm vì **một lượt khác đã ghi 52 câu trong 117 vào lúc 15:02 ngày 07/12** (phân dạng đề K6–9, DEVLOG 07/12): 52 gán + 14 đề xuất + 2 thiếu dạng. Sau ghi: 96 câu có gán · 15 chỉ ở hàng đề xuất · 5 chỉ ở thiếu dạng · 1 trống. Đọc lại khớp; không câu nào được duyệt (lô mẫu chờ).
+- **12 câu đã gán từ 07/12 mà dạng KHÁC đề nghị của em** (không đè; Thùy quyết bên nào đúng). Tám câu biểu thức phân thức nhiều ý (`…2937`, `…2976`, `…2984`, `…2997` em `NDB03850` · `…2956`, `…2961`, `…2990` em `NDB03849` · `…2939` em `NDB03851`) ở DB đều là `NDB03848` Rút gọn — theo luật "dạng sau thắng" phải là dạng đứng sau. Ba câu đọc biểu đồ + lập bảng (`…2934`, `…2950`, `…2972`) ở DB là `NDB03836`, em để `NDB03835` mức vừa. `…2982` ở DB là `NDB00979` (nhân tử chung, học kì I) — **đúng hơn** phần để trống của em vì bảng đích lần này không có dạng học kì I.
+- **6 câu vừa được gán còn dòng đề xuất cũ (07/12)** nằm cả hai chỗ: `…2932`, `…2936` (đề xuất cũ `NDB00469`), `…2964`, `…2971`, `…2980`, `…2992`. Chưa xoá (luật xoá chờ Thùy gật).
+
