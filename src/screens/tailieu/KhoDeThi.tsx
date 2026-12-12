@@ -370,6 +370,11 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
   const [saved, setSaved] = useState(false)                    // "✓ Đã lưu" như builder giáo trình
   const [xemPhan, setXemPhan] = useState<string | null>(null)  // 👁 Xem nhanh bản in 1 phần
   const pdfRef = useRef<HTMLInputElement>(null)
+  // ⭐ Thùy 12/12: đóng màn đề CHỈ xếp dựng lại link PDF khi bản in thực sự đổi trong lượt mở này (hoặc đề chưa có link).
+  // Trước đó cứ đóng là xếp ⇒ một buổi sáng nhân sự mở 45 đề để duyệt câu là 45 job dựng lại thừa. Bật cờ ở MỌI thao tác làm đổi
+  // bản in (sửa câu · thứ tự / thêm / bớt câu · phần · tên · thông tin đề · dòng kẻ · cấu hình in); duyệt · gắn ⭐ · gán dạng · nhận xét thì không.
+  const banInDoi = useRef(false)
+  const danhDauDoi = () => { banInDoi.current = true }
   // SỔ TAY BÀI TẬP (Thùy 02/12, spec-builder §7b) dùng lại chính màn này: cùng khuôn Phần → Câu, bỏ duyệt / giao / điểm, lời giải mở sẵn + nguồn bài.
   const soTayRef = useRef(false)
   const [nguon, setNguon] = useState<Record<string, string>>({})        // sổ tay: nguồn từng bài (fn_tl_nguon_cau)
@@ -429,6 +434,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
       await suaCauDeThi(d.mon, c.kho, c.ma_cau, patch, d.id)
       const { noi_dung, loi_giai, anh_de, anh_dap_an, ...cauPatch } = patch; void noi_dung; void loi_giai; void anh_de; void anh_dap_an
       va(c.ma_cau, cauPatch as Partial<DeThiCau>)
+      if (Object.keys(patch).some((k) => k !== 'dang_chinh')) danhDauDoi()   // chỉ gán dạng thì bản in không đổi
       if (localNd) setNd((s) => ({ ...s, [c.ma_cau]: { ...(s[c.ma_cau] ?? { ma_cau: c.ma_cau, noi_dung: null, anh_de: null, loi_giai: null, anh_dap_an: null }), ...localNd } }))
       quetLai(); flash(true, 'Đã lưu')
       return true
@@ -454,6 +460,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
         const maMoi = kq.ok[0].ma_moi
         if (choDuyet) setChonThem((s) => ({ ...s, [maMoi]: { id: idDich, ten: tenDich ?? idDich, phu: phu ?? '' } }))
         else await ganDangMoi(id, maMoi, idDich)
+        danhDauDoi()
         const de = await getDeThi(id); setD(de); await taiCau(de.mon)
         flash(true, `${c.ma_cau} đã sang ${khoMoi === 'hgt' ? 'kho Hình giải tích' : 'kho Đại số'} — mã mới ${maMoi}${choDuyet ? '. Chọn kho rồi bấm ✓ Duyệt.' : ''}`)
       } catch (e: any) { flash(false, e.message ?? String(e)) }
@@ -482,7 +489,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
   const cauCuaPhan = (pid: string) => (caus ?? []).filter((c) => c.phan_id === pid)
   async function datThuTu(pid: string, mas: string[]) {
     if (!d) return
-    try { await setCauOfPhan(pid, mas); await supabase.from('tai_lieu').update({ updated_at: new Date().toISOString() }).eq('id', id); await taiCau(d.mon); flash(true, 'Đã lưu') }
+    try { await setCauOfPhan(pid, mas); danhDauDoi(); await supabase.from('tai_lieu').update({ updated_at: new Date().toISOString() }).eq('id', id); await taiCau(d.mon); flash(true, 'Đã lưu') }
     catch (e: any) { flash(false, e.message ?? String(e)) }
   }
   // Đề thi / đề cương là TÀI LIỆU GỐC: không gỡ được câu khỏi đề — "xoá" = đưa câu vào KHO RÁC, đề giữ dòng câu (Cường 12/12, §18.7).
@@ -493,7 +500,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
       const lyDo = prompt(`Xoá câu ${c.ma_cau} vào KHO RÁC?\nCâu bị gỡ khỏi kho (kể cả bản chép Trên lớp và dấu Kho Test); đề gốc VẪN giữ câu này (báo "câu đã vào kho rác"), nên đề chưa duyệt được cho tới khi câu được xử lý.\n\nLý do xoá (bắt buộc):`)?.trim()
       if (!lyDo) return
       try {
-        await xoaCauVaoRac(id, c.ma_cau, lyDo)
+        await xoaCauVaoRac(id, c.ma_cau, lyDo); danhDauDoi()
         va(c.ma_cau, { xoa: true, da_duyet: false })
         setMoi((s) => { const r = { ...s }; delete r[c.ma_cau]; return r }); setHinh((s) => { const r = { ...s }; delete r[c.ma_cau]; return r })
         quetLai(); flash(true, `${c.ma_cau} đã vào kho rác`)
@@ -511,41 +518,41 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
   }
   async function themCau(pid: string, maCau: string, kho: Kho) {
     if (!d) return
-    try { await themCauVaoPhan(id, pid, maCau, kho); setThemVao(null); const de = await getDeThi(id); setD(de); await taiCau(de.mon); flash(true, `Đã thêm ${maCau}`) }
+    try { await themCauVaoPhan(id, pid, maCau, kho); danhDauDoi(); setThemVao(null); const de = await getDeThi(id); setD(de); await taiCau(de.mon); flash(true, `Đã thêm ${maCau}`) }
     catch (e: any) { flash(false, e.message ?? String(e)) }
   }
   async function themPhan() {
     if (!d) return
     const tieuDe = prompt(soTayRef.current ? 'Tên mục:' : 'Tên phần:', soTayRef.current ? `Mục ${phans.length + 1}` : `Phần ${phans.length + 1}`)?.trim(); if (!tieuDe) return
-    try { await addPhanDeThi(id, tieuDe); await taiCau(d.mon) } catch (e: any) { flash(false, e.message ?? String(e)) }
+    try { await addPhanDeThi(id, tieuDe); danhDauDoi(); await taiCau(d.mon) } catch (e: any) { flash(false, e.message ?? String(e)) }
   }
   async function xoaPhan(p: TaiLieuPhan) {
     if (!d) return
     if (!confirm(`Xoá "${p.tieu_de}" khỏi đề? ${cauCuaPhan(p.id).length} câu của phần này bị gỡ khỏi đề (câu VẪN CÒN trong kho).`)) return
-    try { await deletePhan(p.id); await taiCau(d.mon); flash(true, 'Đã xoá phần') } catch (e: any) { flash(false, e.message ?? String(e)) }
+    try { await deletePhan(p.id); danhDauDoi(); await taiCau(d.mon); flash(true, 'Đã xoá phần') } catch (e: any) { flash(false, e.message ?? String(e)) }
   }
-  async function luuMeta(patch: Partial<DeThiMeta>) { setMeta((m) => (m ? { ...m, ...patch } : m)); try { await updateDeThiMeta(id, patch); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) } }
-  async function luuTen() { if (d && ten.trim() && ten.trim() !== d.ten) { try { await renameDeThi(id, ten.trim()); setD({ ...d, ten: ten.trim() }); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) } } }
+  async function luuMeta(patch: Partial<DeThiMeta>) { setMeta((m) => (m ? { ...m, ...patch } : m)); try { await updateDeThiMeta(id, patch); danhDauDoi(); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) } }
+  async function luuTen() { if (d && ten.trim() && ten.trim() !== d.ten) { try { await renameDeThi(id, ten.trim()); danhDauDoi(); setD({ ...d, ten: ten.trim() }); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) } } }
   async function dinhKemGoc(f: File) { try { const { url } = await uploadKhoFile(f); await attachPdfGoc(id, url); setMeta((m) => (m ? { ...m, pdfGocUrl: url } : m)); setXemGoc(true) } catch (e: any) { flash(false, e.message ?? String(e)) } }
   // Số dòng kẻ câu TỰ LUẬN trên bản in: vá `d.cau_hinh` tại chỗ rồi ghi (không tải lại đề). patch = 1 câu hoặc cả phần.
   async function datSoDong(patch: Record<string, number>) {
     setD((x) => (x ? { ...x, cau_hinh: { ...x.cau_hinh, btvnLinesByCau: { ...soDongDeThi(x), ...patch } } } : x))
-    try { await setSoDongDeThi(id, patch); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) }
+    try { await setSoDongDeThi(id, patch); danhDauDoi(); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) }
   }
   // Cấu hình IN theo câu như builder giáo trình (2 cột · chế độ hình · cỡ ảnh · màu): vá `d.cau_hinh` tại chỗ rồi ghi đúng khoá đó.
   async function luuCh(patch: Record<string, unknown>) {
     setD((x) => (x ? { ...x, cau_hinh: tronCauHinh(x.cau_hinh, patch) } : x))
-    try { await patchCauHinhDeThi(id, patch); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) }
+    try { await patchCauHinhDeThi(id, patch); danhDauDoi(); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) }
   }
   const onAnhMm = (ma: string, v: { pct: number; mm: number } | null) => {
     const co = v && v.mm > 0
     luuCh({ anhMmByCau: { [ma]: co ? v!.mm : null }, anhPctByCau: { [ma]: co ? v!.pct : null } })
   }
   async function doiTenPhan(p: TaiLieuPhan, t: string) {
-    try { await updatePhan(p.id, { tieu_de: t }); setPhans((ps) => ps.map((x) => (x.id === p.id ? { ...x, tieu_de: t } : x))); flash(true, 'Đã lưu') }
+    try { await updatePhan(p.id, { tieu_de: t }); danhDauDoi(); setPhans((ps) => ps.map((x) => (x.id === p.id ? { ...x, tieu_de: t } : x))); flash(true, 'Đã lưu') }
     catch (e: any) { flash(false, e.message ?? String(e)) }
   }
-  function dong() { useStore.getState().enqueueLinkGen(id, soTayRef.current ? 'so_tay' : 'de_thi'); onClose() }
+  function dong() { if (banInDoi.current || (d && !d.file_url)) useStore.getState().enqueueLinkGen(id, soTayRef.current ? 'so_tay' : 'de_thi'); onClose() }
 
   if (!d || !meta) return <div className="p-8 text-sm text-slate-400">{msg && !msg.ok ? <span className="text-rose-600">Lỗi: {msg.t}</span> : 'Đang tải đề…'}</div>
   const laSoTay = d.loai === 'so_tay'
@@ -722,7 +729,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
                             dkh={dkhCua(c)} themHinh={chonHinh[c.ma_cau] ? { id: chonHinh[c.ma_cau], ten: tenDang[chonHinh[c.ma_cau]] ?? chonHinh[c.ma_cau], phu: '' } : undefined}
                             tagHinh={tagHinh} dauTagHinh={tagHinh.dau.get(c.ma_cau)} onBaiKhac={() => setPickHinh(c)}
                             onDaDuyetHinh={(kq) => { setHinh((s) => ({ ...s, [c.ma_cau]: kq })); setChonHinh((s) => { const r = { ...s }; delete r[c.ma_cau]; return r }); va(c.ma_cau, { dang_chinh: kq.bai_hoc, da_duyet: c.da_duyet || !!kq.hoc_kho && kq.hoc_kho !== 'lop' }); quetLai() }}
-                            onDoiKhoHinh={() => { getDeThi(id).then(async (de) => { setD(de); await taiCau(de.mon) }).catch((e) => flash(false, e.message ?? String(e))) }}
+                            onDoiKhoHinh={() => { danhDauDoi(); getDeThi(id).then(async (de) => { setD(de); await taiCau(de.mon) }).catch((e) => flash(false, e.message ?? String(e))) }}
                             onDaDuyet={(kq) => { setMoi((s) => ({ ...s, [c.ma_cau]: kq })); setChonThem((s) => { const r = { ...s }; delete r[c.ma_cau]; return r }); quetLai() }} />
                         </div>
                       )

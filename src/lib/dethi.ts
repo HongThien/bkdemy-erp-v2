@@ -32,6 +32,7 @@ export type DeThi = {
   id: string; ten: string; khoi: string; mon: string
   loai?: string            // 'de_thi' | 'so_tay' — Sổ tay bài tập dùng lại màn soạn / bản in của đề thi (spec-builder §7b)
   duyet_at?: string | null // dấu "Duyệt đề" (fn_de_thi_duyet) — NULL = chưa duyệt
+  file_url?: string | null // link PDF dựng sẵn (máy dựng PDF ghi) — NULL = chưa có link
   cau_hinh: { deThi?: DeThiMeta;[k: string]: unknown }
   created_at?: string; updated_at?: string
 }
