@@ -331,6 +331,7 @@ p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1em}
 .katex .text,.katex .text .mord{font-family:KaTeX_Main,"Times New Roman",serif !important}.katex .vn{font-family:"Times New Roman",serif !important;font-style:normal;white-space:nowrap}
 /* Dấu "khác" (≠): KaTeX vẽ bằng nét gạch chéo riêng của phông KaTeX_Main đè lên dấu bằng; nét gạch nằm trong .mord nên bị đổi sang Times ⇒ hiện ô vuông đè dấu bằng (Thùy 11/12, câu 10 mục 1.13). Giữ phông KaTeX cho nét gạch. */
 .katex .rlap .mrel{font-family:KaTeX_Main,serif}
+.katex .mord.mathbb{font-family:KaTeX_AMS,serif !important}
 ${coAnh || coPa ? CSS_THEM : ''}${ch.mucLuc ? CSS_MUC_LUC : ''}${coYGiai ? '.y-giai b{color:#d1495b}\n' : ''}</style></head><body>
 <div class="bia"><b>${ch.biaTieuDe}</b><span>${ch.biaPhu}</span></div>
 ${ch.mucLuc ? raMucLuc(dsMucLuc, esc) : ''}${html}
