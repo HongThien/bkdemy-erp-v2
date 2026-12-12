@@ -12,6 +12,8 @@
 //   → job 'done'. Lỗi: attempt+1, quá MAX_ATTEMPTS → 'failed' + error (UI Kho
 //     hiện "⚠ lỗi, bấm ↻" — không nuốt im lặng).
 // Chạy:  node worker/index.mjs        (cần `npm run build` trước — serve dist/)
+//        node worker/index.mjs --chi <id>[,<id>…]   ⇒ CHỈ dựng link các tài liệu này (job của chúng phải đang 'pending'),
+//        không đụng job khác trong hàng đợi, xong thì tự thoát (Thùy 12/12: làm 1 chuyên đề mới không lý gì dựng lại 45 đề người khác vừa mở).
 // Env:   đọc .env.local — VITE_SUPABASE_URL, VITE_SUPABASE_KEY, SUPABASE_SERVICE_ROLE,
 //        VITE_DEV_ACCOUNTS (tài khoản đăng nhập cho phiên trong Chrome).
 // ⭐ 22/08 — Hình (mô hình): job RIÊNG (`hinh_linkgen_jobs`, khoá (buoi_id,phan) — không PK đơn như
@@ -163,6 +165,9 @@ async function processHinhJob(browser, job, session) {
 }
 console.log('[worker] đã đăng nhập, bắt đầu quét jobs mỗi', POLL_MS / 1000, 's')
 
+const CHI = (() => { const i = process.argv.indexOf('--chi'); return i < 0 ? null : (process.argv[i + 1] ?? '').split(',').map((x) => x.trim()).filter(Boolean) })()
+if (CHI && !CHI.length) { console.error('--chi cần danh sách id tài liệu'); process.exit(1) }
+if (CHI) console.log('[worker] chế độ --chi: chỉ dựng', CHI.length, 'tài liệu, xong tự thoát')
 const browser = await launchBrowser()
 let busy = false
 setInterval(async () => {
@@ -178,7 +183,9 @@ setInterval(async () => {
       if (eSi || !si.session) throw new Error('đăng nhập cho job lỗi: ' + (eSi?.message ?? 'không có session'))
       return si.session
     }
-    const { data: jobs } = await svc.from('linkgen_jobs').select('*').eq('status', 'pending').order('updated_at').limit(1)
+    let qJob = svc.from('linkgen_jobs').select('*').eq('status', 'pending')
+    if (CHI) qJob = qJob.in('tai_lieu_id', CHI)
+    const { data: jobs } = await qJob.order('updated_at').limit(1)
     const job = jobs?.[0]
     if (job) {
       const session = await dangNhap()
@@ -186,6 +193,7 @@ setInterval(async () => {
       await processJob(browser, job, session)
       return
     }
+    if (CHI) { console.log('[worker] --chi: hết job chờ của danh sách, thoát'); await browser.close().catch(() => {}); process.exit(0) }
     // ⭐ 22/08 — Hình: chỉ quét khi Đại KHÔNG có job chờ (worker đơn luồng, 1 job/lượt là đủ — traffic
     // gen-link không cần song song, đơn giản hơn đáng kể so với round-robin 2 bảng).
     const { data: hinhJobs } = await svc.from('hinh_linkgen_jobs').select('*').eq('status', 'pending').order('updated_at').limit(1)
