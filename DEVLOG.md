@@ -84128,3 +84128,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - `kho-rules/hinh/lo/k8-so-tay-hinh/xuat-pdf.mjs` (cấu hình cho `scripts/so-tay/xuat-pdf.mjs`, công cụ chung không sửa) → `reports/So-tay-Hinh-8.pdf`: 15 trang A4 — trang 1 bìa, trang 2 mục lục (10 mục, số trang tự điền), 3 băng Phần.
 - Soát mắt cả 15 trang: không công thức lỗi, hình nằm bên phải lời giải, không lời giải nào bị cắt ngang trang. Trang 3 và trang 9 còn khoảng trống cuối trang (lời giải + hình giữ liền một khối nên nhảy sang trang sau; Phần mới mở trang mới) — để nguyên.
 - Nội dung không đổi so với bản HTML đã commit `a76bc9df`.
+
+### 12/12 — Thùy chốt: câu Hình của đề thi / đề cương giữ MỘT hình giải cho cả câu
+
+- Sau lượt giải 14 đề cương 11/12 tôi hỏi "giữ mỗi câu Hình một hình giải hay phải làm mỗi ý một hình"; Thùy chọn **"Giữ một hình / câu"**. Phạm vi: câu Hình nằm ở Kho đề thi (một dòng `hinh_hoc_cau_hoi` gồm đủ các ý, `anh_dap_an` một hình). Luật "mỗi ý một hình riêng" của §A6b vẫn áp cho Hình–Luyện / bài học Hình (bài–ý tách dòng).
+- ⇒ 33 hình giải K7 / K9 đã ghi 11/12 là bản dùng, không phải làm lại; không cần đổi cách lưu câu Hình của đề thi.
+- Ghi vào `spec-giai-bai.md` §E3 (Lịch sử) — ngoài vùng tính mã `luat:`. **Chưa sửa §A6b / §C0 / §C10 #24** (Phần A / C đổi mã luật) — gom vào lượt sửa luật kế tiếp, cùng hai điểm của lượt 11/12: trắc nghiệm đề sai để trống đáp án, và chạy thử phải đo DB.
