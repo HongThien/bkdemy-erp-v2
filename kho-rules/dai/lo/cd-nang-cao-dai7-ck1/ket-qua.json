@@ -1,0 +1,437 @@
+{
+ "vao": [
+  {
+   "ma_cau": "T107000000347",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 7 năm 2024-2025 — Phòng GD-ĐT Bình Xuyên, huyện Bình Xuyên (Gia Khánh)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01340",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107000000372",
+   "de": "Đề kiểm tra đánh giá cuối học kì 1 Toán 7 năm 2025-2026 — THCS Tân Triều",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00810",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107000000407",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 7 năm 2025-2026 — THCS Tây Sơn, phường Hoà Cường",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01339",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107000000463",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 7 năm 2025-2026 — THCS Thành Công, phường Giảng Võ",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01339",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107000000473",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 7 năm 2025-2026 — Phòng Văn hóa - Xã hội, xã Đông Anh (đề chính thức)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00808",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107000000499",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 7 năm 2025-2026 — THCS Nguyễn Trường Tộ (đề chính thức)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01339",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107000000949",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 7 năm 2025-2026 — THCS Hát Môn (Phòng VH-XH xã Hát Môn), Hà Nội (đề chính thức)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01339",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107000000958",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 7 năm 2024-2025 — THCS Phan Đình Giót, quận Thanh Xuân, Hà Nội (đề chính thức)",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00808",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107000000972",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 7 năm 2024-2025 — THCS Phúc Diễn, quận Bắc Từ Liêm, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00439",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107000000984",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 7 năm 2025-2026 — THCS Đỗ Ngọc Du, xã Đại Thanh, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB01339",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107000000998",
+   "de": "Đề kiểm tra cuối học kì 1 Toán 7 năm 2024-2025 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "câu Đại cuối đề",
+   "de2": [],
+   "dang_bai_id": "NDB00462",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001092",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01341",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001093",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00440",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001094",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00455",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001095",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01340",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001489",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00808",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001490",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00462",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001491",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00808",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001492",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00808",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001493",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00463",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001495",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00465",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001294",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01340",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001496",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01340",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001300",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01339",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001211",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01235",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001212",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01235",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001215",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01348",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001216",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00935",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001544",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00809",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001547",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01339",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001548",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB01344",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001593",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00439",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001594",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00461",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001603",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thăng Long",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00461",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T107010504019",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thăng Long",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00910",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000001375",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thăng Long",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00810",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000003591",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00808",
+   "nguon": "gan"
+  },
+  {
+   "ma_cau": "T1070000003593",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": [],
+   "dang_bai_id": "NDB00462",
+   "nguon": "gan"
+  }
+ ],
+ "khongVao": [],
+ "khop": [
+  {
+   "ma_cau": "T1070000001090",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001091",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026 — THCS Thọ Lộc, xã Phúc Thọ",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001291",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001494",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001297",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001298",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001299",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Hệ thống giáo dục Archimedes School",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001542",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001214",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001218",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001219",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001217",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001543",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001545",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001546",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — Trường Ngôi Sao Hoàng Mai",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001592",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Phúc Diễn, phường Phú Diễn",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000001371",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2025–2026 — THCS Thăng Long",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000003592",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội",
+   "ly_do": "phần nâng cao",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000003664",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000003814",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2026-2027 — Hệ thống trường liên cấp Lê Quý Đôn, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": []
+  },
+  {
+   "ma_cau": "T1070000003844",
+   "de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm 2026-2027 — Hệ thống Giáo dục ALPHA School, Hà Nội",
+   "ly_do": "câu Đại cuối đề cương (không có phần nâng cao)",
+   "de2": []
+  }
+ ]
+}

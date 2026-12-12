@@ -573,7 +573,7 @@ function DocInner(props: DocProps) {
   if (props.bdm) return <DocBdm {...props} bdm={props.bdm} />
   return <DocInnerCu {...props} />
 }
-function DocInnerCu({ full, hl, gv, scope, lt = true, onlyBuoiId, perHS = false, roster = [], ngayNop = '', lopTen = '' }: DocProps) {
+function DocInnerCu({ full, hl, nguon, gv, scope, lt = true, onlyBuoiId, perHS = false, roster = [], ngayNop = '', lopTen = '' }: DocProps) {
   const { taiLieu, phans, ltChuyenDe, tenChuyenDe } = full
   const ch = taiLieu.cau_hinh ?? {}
   const accent = ch.mau || '#E91E8C'
@@ -588,6 +588,44 @@ function DocInnerCu({ full, hl, gv, scope, lt = true, onlyBuoiId, perHS = false,
   if (onlyBuoiId) buois = buois.filter((b) => b.id === onlyBuoiId)
   // BTVN gán từ đề thi (fn_de_thi_gan chép cau_hinh.deThi) ⇒ phiếu in theo khuôn đề, không chia dạng (Thùy 22/10)
   const deBtvn = taiLieu.loai === 'btvn' && (ch as { deThi?: unknown }).deThi ? { cau_hinh: ch } : undefined
+  // ⭐ CHUYÊN ĐỀ HÌNH có phần HỌC (câu kho Hình học xếp theo bài học — "Chuyên đề tuyển tập Hình 7", Thùy 12/12) in kiểu DANH SÁCH như
+  // chuyên đề Đại (DocBdm, Thùy 10/12): masthead BK một lần · chủ đề "I., II." · bài học = một dòng tiêu đề · không khung "Bài tập tự luyện",
+  // không ngắt trang mỗi chủ đề · "Bài N. (nguồn)" đánh số liên tục cả file. Khối Luyện (mô hình) của cùng phần in tiếp theo cùng khuôn.
+  if (taiLieu.loai === 'chuyen_de' && hl && scope !== 'btvn') {   // hl chỉ nạp cho chuyên đề Hình bản đồ mới
+    let dem = 0
+    const soLaMa = (i: number) => ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'][i] ?? String(i + 1)
+    return (
+      <div className="pv-doc pv-doc-cd" style={{ '--pv-accent': ch.mau || '#2D9CDB' } as CSSProperties}>
+        {!onlyBuoiId && <BuoiMasthead title={taiLieu.ten} tag="Chuyên đề" sub={`Khối ${taiLieu.khoi}  ·  ${gv ? 'Bản giáo viên' : 'Bản học sinh'}`} />}
+        {buois.map((b, bi) => {
+          const lu = hl?.buoi.find((x) => x.id === b.id)
+          const moHinh = [...(lu?.mo_hinh ?? []), ...(lu?.khac?.bai.length ? [{ phan_id: lu.khac.phan_id, ten: 'Bài tập khác', bai: lu.khac.bai }] : [])].filter((m) => m.bai.length)
+          return (
+            <section key={b.id} className="pv-cd-phan">
+              {b.title && <h2 className="pv-cd-h pv-cd-chude">{soLaMa(bi)}. <TenCT ten={b.title} /></h2>}
+              {b.dangs.filter((d) => d.caus.length).map((d) => {
+                const ten = d.dang?.ten_dang ?? d.tieu_de ?? ''
+                return (
+                  <Fragment key={d.id}>
+                    {/* bài học trùng tên phần (phần chỉ một bài học) hoặc "Chưa phân dạng" ⇒ không lặp dòng tiêu đề */}
+                    {ten && ten !== b.title && !ten.startsWith('Chưa phân dạng') && <h4 className="pv-cd-h pv-cd-dang"><TenCT ten={ten} /></h4>}
+                    <CauFlow items={itemsGomY(d.caus, { next: () => ++dem, gv, dong: () => 0, col: (c) => colByCau[c.ma_cau] ?? 1, cheDo: (c) => hinhCheDoByCau?.[c.ma_cau] },
+                      (c, no) => ({ key: c.ma_cau, cols: colByCau[c.ma_cau] ?? 1, ...cauItemParts({ no, c, gv, tienTo: 'Bài', cheDoHinh: hinhCheDoByCau?.[c.ma_cau], nguon: nguon?.[c.ma_cau] }) }))} />
+                  </Fragment>
+                )
+              })}
+              {moHinh.map((m) => (
+                <Fragment key={m.phan_id}>
+                  <h4 className="pv-cd-h pv-cd-dang"><TenCT ten={m.ten} fallback="(mô hình đã xoá khỏi bản đồ)" /></h4>
+                  <div className="pv-cdh">{m.bai.map((x) => { dem += 1; return <BaiHinhIn key={x.ma_bai} b={x} no={dem} gv={gv} nguon={nguon?.[x.ma_bai]} cheDo={hinhCheDoByCau?.[x.ma_bai]} /> })}</div>
+                </Fragment>
+              ))}
+            </section>
+          )
+        })}
+      </div>
+    )
+  }
   // ⭐ 07-24 (Thùy chốt): BỎ đánh số dạng chạy 1,2,3… toàn giáo trình — số đó nhảy mỗi lần thêm/bớt/đổi
   // thứ tự dạng nên "Dạng 5" của bản in hôm nay ≠ hôm qua ≠ trong builder → đối chiếu là loạn. Tiêu đề
   // dạng giờ mang MÃ DẠNG của bản đồ kiến thức (bất biến, trỏ thẳng về đúng KP) — xem DangBlock/BtvnSheet.

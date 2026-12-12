@@ -1,0 +1,24 @@
+{
+ "ghi_chu": "Thùy 12/12 — chuyên đề nâng cao Đại số 7 cuối kì 1, như lớp 6 và 8 (--chi-gan). loai_tru = câu Đại cuối đề / trong phần nâng cao nhưng KHÔNG phải nâng cao. Lọc trùng §20: 67 câu, máy (chữ · toán · nghi) 0 cặp, đọc tay 0 cặp — không câu nào trùng (các cặp gần giống đều khác số / dấu / yêu cầu).",
+ "loai_tru": [
+  "T107000000359",
+  "T107000000395",
+  "T107000000420",
+  "T107000000430",
+  "T107000000444",
+  "T107000000455",
+  "T107000000485",
+  "T1070000001130"
+ ],
+ "loai_tru_vi_sao": {
+  "T107000000359": "Thái Thịnh 25-26: cặp sách 10% khối lượng cơ thể (thực tế cơ bản)",
+  "T107000000395": "Phương Đông 25-26: dãy số liệu / đại diện (thống kê cơ bản)",
+  "T107000000420": "Nguyễn Trãi 24-25: tính hợp lý 3/5·7/9 + … (cơ bản)",
+  "T107000000430": "Lê Lợi 25-26: |3,5 − x| + 0,25 = 2,25 (cơ bản)",
+  "T107000000444": "Nguyễn Huệ 25-26: giảm giá 20% rồi 5% (thực tế cơ bản)",
+  "T107000000455": "Phước Bửu 25-26: lãi suất tiết kiệm 1 năm (cơ bản)",
+  "T107000000485": "Nghĩa An 25-26: biểu đồ quạt — lập bảng, phân loại dữ liệu (thống kê cơ bản)",
+  "T1070000001130": "Đề cương Thành Công 25-26: vẽ biểu đồ đoạn thẳng (thống kê cơ bản)"
+ },
+ "dang": {}
+}

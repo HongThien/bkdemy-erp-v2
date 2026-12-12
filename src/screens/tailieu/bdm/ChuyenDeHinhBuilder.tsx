@@ -187,7 +187,7 @@ export default function ChuyenDeHinhBuilder({ id, onClose, laGiaoTrinh = false }
                   <span className="text-[14px]">📑</span>
                   <input defaultValue={p.tieu_de ?? ''} onBlur={(e) => { const v = e.target.value.trim(); if (v && v !== p.tieu_de) doiTenPhan(p, v) }}
                     className="w-[220px] rounded-md border border-transparent bg-transparent px-1.5 py-1 text-[15px] font-bold text-indigo-800 outline-none hover:border-slate-200 focus:border-indigo-400 focus:bg-white" />
-                  <span className="text-[12px] text-slate-400">{laGiaoTrinh ? `${(p.hoc ?? []).length} bài học · ` : ''}{p.mo_hinh.length} mô hình · {p.mo_hinh.reduce((s, m) => s + m.bai.length, 0) + (p.khac?.bai.length ?? 0)} bài</span>
+                  <span className="text-[12px] text-slate-400">{laGiaoTrinh || (p.hoc ?? []).length ? `${(p.hoc ?? []).length} bài học · ` : ''}{p.mo_hinh.length} mô hình · {p.mo_hinh.reduce((s, m) => s + m.bai.length, 0) + (p.khac?.bai.length ?? 0)} bài</span>
                   {ngayKeHoach.get(p.id) && <span title="Giáo trình tuần: buổi này đã lên kế hoạch cho ca của lớp ngày này (sửa bài học / mô hình ở đây là sửa luôn kế hoạch)" className="shrink-0 rounded-full bg-blue-100 px-2 py-0.5 text-[11.5px] font-semibold text-blue-700">📅 {THU[(tuDate(ngayKeHoach.get(p.id)!).getDay() + 6) % 7]} {ddmm(ngayKeHoach.get(p.id)!)}</span>}
                   <button onClick={() => setXemPhan(p.id)} className="ml-auto shrink-0 whitespace-nowrap rounded-md border border-indigo-200 bg-white px-2.5 py-1 text-[12px] font-medium text-indigo-600 hover:bg-indigo-50">👁 Xem {nhan}</button>
                   {laGiaoTrinh && <button onClick={() => setChonHoc(p)} className="shrink-0 whitespace-nowrap rounded-md bg-sky-600 px-2.5 py-1 text-[12px] font-medium text-white hover:bg-sky-500">+ Bài học</button>}
@@ -195,14 +195,14 @@ export default function ChuyenDeHinhBuilder({ id, onClose, laGiaoTrinh = false }
                   <button onClick={() => xoaPhan(p)} title={`Xoá ${nhan}`} className="rounded border border-slate-200 px-1.5 py-1 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600">✕</button>
                 </div>
                 <div className="space-y-4 p-4">
-                  {laGiaoTrinh && (p.hoc ?? []).map((h, i) => (
+                  {(laGiaoTrinh || (p.hoc ?? []).length > 0) && (p.hoc ?? []).map((h, i) => (
                     <HocCard key={h.phan_id} h={h} cfg={cfgCau} xemLop={xemLop} xemBtvn={xemBtvn} canUp={i > 0} canDown={i < (p.hoc ?? []).length - 1}
                       onMove={(d) => doiChoHoc(p, i, i + d)} onBo={() => datBaiHoc(p, (p.hoc ?? []).filter((x) => x.phan_id !== h.phan_id).map((x) => x.ma_bai))}
                       onLt={() => batLtHoc(p, h)} onXoaCau={(phanId, mas) => datCauHoc(p, phanId, mas)} onDoiCau={(phanId, mas) => doiNhanhHoc(p, phanId, mas)} onGoiY={(phanId, n) => goiYHoc(p, phanId, n)}
                       onChonCau={(btvn) => setChonCauHoc({ p, h, btvn })} />
                   ))}
                   {laGiaoTrinh && !(p.hoc ?? []).length && !p.mo_hinh.length && !p.khac?.bai.length && <div className="text-[12px] italic text-slate-400">Buổi trống — bấm “+ Bài học” (📖 Học: lý thuyết + bài luyện + BTVN) hoặc “+ Mô hình” (🌿 Luyện).</div>}
-                  {!laGiaoTrinh && p.mo_hinh.length === 0 && !p.khac?.bai.length && <div className="text-[12px] italic text-slate-400">Chưa có mô hình — bấm “+ Chọn mô hình”.</div>}
+                  {!laGiaoTrinh && !(p.hoc ?? []).length && p.mo_hinh.length === 0 && !p.khac?.bai.length && <div className="text-[12px] italic text-slate-400">Chưa có mô hình — bấm “+ Chọn mô hình”.</div>}
                   {p.mo_hinh.map((m, i) => (
                     <div key={m.phan_id} id={`cdh-${m.phan_id}`} className="scroll-mt-3 overflow-hidden rounded-xl border border-teal-200">
                       <div className="flex items-center gap-2 bg-teal-600 px-3 py-2 text-white">

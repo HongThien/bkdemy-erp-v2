@@ -1,0 +1,23 @@
+{
+ "ghi_chu": "Thùy 12/12 — lọc trùng bài Hình tự luận K7 cuối kì 1 theo spec-kho-cau-hoi §20 (cùng dữ kiện + cùng yêu cầu; chỉ khác lời dẫn / cách gõ ⇒ trùng). Máy xếp cặp theo độ giống chữ (19 cặp > 0,45), Claude đọc từng cặp. Mỗi nhóm giữ bản có hình. KHÔNG ghi kho_cau_trung (§20 hiện chỉ câu Đại) — chỉ dùng cho chuyên đề này.",
+ "nhom": [
+  { "giu": "HHC001971", "bo": ["HHC015150"], "vi_sao": "Archimedes 25-26 = 26-27, giống từng chữ" },
+  { "giu": "HHC021167", "bo": ["HHC015151", "HHC021146"], "vi_sao": "Archimedes 25-26 = 26-27; Nguyễn Trường Tộ 26-27 chỉ khác lời 'Đường thẳng MD cắt đường thẳng AB' / 'Kéo dài MD cắt AB'" },
+  { "giu": "HHC021169", "bo": ["HHC015153"], "vi_sao": "Archimedes 25-26 = 26-27" },
+  { "giu": "HHC021170", "bo": ["HHC015154"], "vi_sao": "Archimedes 25-26 = 26-27" },
+  { "giu": "HHC021171", "bo": ["HHC015155"], "vi_sao": "Archimedes 25-26 = 26-27" },
+  { "giu": "HHC021174", "bo": ["HHC015158"], "vi_sao": "Archimedes 25-26 = 26-27" },
+  { "giu": "HHC021166", "bo": ["HHC015149"], "vi_sao": "Archimedes 25-26 = 26-27 ('tia đối của EA' / 'tia đối của tia EA')" },
+  { "giu": "HHC021165", "bo": ["HHC015148"], "vi_sao": "Archimedes 25-26 = 26-27" },
+  { "giu": "HHC021168", "bo": ["HHC015152"], "vi_sao": "Archimedes 25-26 = 26-27" },
+  { "giu": "HHC021177", "bo": ["HHC015115"], "vi_sao": "Ngôi Sao Hoàng Mai 25-26 = Archimedes 26-27" }
+ ],
+ "khong_trung": {
+  "HHC015157 ~ HHC021173": "ý b khác: BH = CK / AH = DK",
+  "HHC015134 ~ HHC015148/HHC021165": "bản 015134 không có ý 'H trung điểm EC, AH ⊥ BD'",
+  "HHC015072 ~ HHC021963": "ý a khác: chứng minh tam giác bằng nhau + AK = KE / so sánh AK và KE",
+  "HHC015156 ~ HHC021172": "ý c, d khác",
+  "HHC015086 ~ HHC015139": "ý c khác",
+  "HHC021986 ~ HHC021987": "giả thiết + các ý khác"
+ }
+}

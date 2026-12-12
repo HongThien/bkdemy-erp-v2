@@ -7,7 +7,7 @@ import { Previewer } from 'pagedjs'
 import { cdhNoiDung, type CdhNoiDung } from '../../../lib/chuyenDeHinh'
 import { nguonCau } from '../../../lib/tailieuBdm'
 import { BaiHinhIn, CDH_CSS } from './HinhLuyenIn'
-import { CHROME_CSS, buildPagedCss, printWithFilename } from '../PrintView'
+import PrintView, { CHROME_CSS, buildPagedCss, printWithFilename } from '../PrintView'
 import { AnhMmCtx, AnhPhaiCtx } from '../anhMmCtx'
 import { anhPhaiCua, type CauHinh } from '../../../lib/tailieu'
 import { TenCT } from '../../kho/ui'
@@ -59,6 +59,9 @@ export default function ChuyenDeHinhPrintView({ id, onlyPhanId, onClose }: { id:
 
   const seg = (on: boolean) => `rounded-md px-3 py-1 text-[13px] font-medium transition ${on ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`
   const ten = nd?.tai_lieu?.ten ?? 'Chuyên đề'
+  // Chuyên đề có phần HỌC (câu kho Hình học theo bài học — tuyển tập Hình 7, 12/12): view này chỉ biết khối Luyện ⇒ in bằng PrintView
+  // (đọc câu Hình học + khối Luyện, cùng khuôn danh sách chuyên đề).
+  if (nd?.buoi.some((b) => (b.hoc ?? []).length)) return <PrintView id={id} onlyBuoiId={onlyPhanId} onClose={onClose} />
   return createPortal(
     <div className="pv-overlay fixed inset-0 z-[80] flex flex-col bg-slate-300/90">
       <div className="no-print flex items-center gap-3 border-b border-slate-300 bg-white px-5 py-2.5 shadow-sm">

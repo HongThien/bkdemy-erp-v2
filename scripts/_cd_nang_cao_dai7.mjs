@@ -126,7 +126,7 @@ console.log(`${des.length} đề · ${ds.length} câu nâng cao (sau bỏ trùng
 const dem = {}; for (const x of khongVao) dem[x.vi_sao] = (dem[x.vi_sao] ?? 0) + 1
 console.log(dem)
 fs.mkdirSync(OUT, { recursive: true })
-if (!THU && !TAT_CA) fs.writeFileSync(`${OUT}/ket-qua.json`, JSON.stringify({ vao, khongVao }, null, 1))   // --thu: số liệu giả lập, không ghi đè kết quả thật
+if (!THU && !TAT_CA) fs.writeFileSync(`${OUT}/ket-qua.json`, JSON.stringify({ vao, khongVao, khop }, null, 1))   // --thu: số liệu giả lập, không ghi đè kết quả thật
 
 // --them: chuyên đề ĐÃ CÓ (Thùy có thể đã sửa) ⇒ chỉ THÊM câu nâng cao mới vào kho từ lần trước (vd sau khi duyệt đề), không đụng phần đã có.
 if (process.argv.includes('--them')) {
