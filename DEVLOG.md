@@ -84235,3 +84235,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sửa:** `kho-rules/dai/lo/k7-so-tay-hk1/dai.md` — câu 9: đánh giá tử `7-3|x+1| ≤ 7` và mẫu `2|x+1|+5 ≥ 5` trực tiếp; câu 11: tách `P = 1 + 12/(|x+2|+|x-1|+3)`, đánh giá mẫu `≥ 6` bằng `|a|+|b| ≥ |a+b|`. Đáp số không đổi (7/5 khi x = −1 · 3 khi −2 ≤ x ≤ 1). Cả file không còn chỗ nào đặt ẩn phụ.
 - **Luật:** ghi vào dòng mẫu K7 ở `spec-so-tay-kien-thuc.md` §6 — Đại lớp 7 không đặt ẩn phụ cho biểu thức chứa giá trị tuyệt đối.
 - **Kiểm:** dựng lại 46 câu, 0 công thức lỗi · `kiem-html` Đạt · xem ảnh chụp hai câu. Vẫn CHƯA xuất PDF, CHƯA ghi ERP.
+
+### 13/12 sáng — Kho đề thi: đề cương đợt 11/12 "không thấy" (Thùy chửi) — do lọc kì, không phải mất đề
+- **Gốc:** cả 68 đề đợt 11/12 đều có trong DB, nhưng `_de_thi_ky_doan` chỉ nhận "giữa kì / cuối kì" ⇒ tên "Đề cương ôn tập **học kì I** …" / "Đề ôn luyện học kì I số …" rơi về kì 'khac' ⇒ lọc Cuối kì I là mất: Alpha 7 (bản HS) · Alpha 9 · Lômônôxốp Tây Hà Nội 6 · 9 đề ôn luyện 5A. Tôi ghi đề mà không kiểm đề hiện ở bộ lọc mặc định của màn.
+- **Sửa:** 12 đề trên đặt `cau_hinh.deThi.ky = 'ck1'` (UPDATE trong transaction, đúng 12 dòng) · mig `202612131048_de_thi_ky_hoc_ki_la_cuoi_ki`: "học kì I/1, HK1" (không kèm giữa) ⇒ ck1, "học kì II/2, HK2" ⇒ ck2 — 38 đề cũ toàn hệ đổi theo (23 ck1 · 15 ck2, đọc mẫu đều đúng).
+- **Sót đề:** `Tay_Mo_7.pdf` (tải 11/12 16:25 cùng đợt) chưa từng được nhập ⇒ trạm Sonnet gõ (chỉ đề, 9 trang ảnh chụp, 89 câu: 66 Đại · 23 Hình, 7 hình; Câu 1 phương án B/C in ô vuông lỗi phông — để Chưa chắc) → `ghi-dot.mjs TM7 --ghi`: 88 câu mới + 1 trỏ câu cũ, tai_lieu ff13db79. Chưa gắn ⭐.
+- **Kiểm:** `fn_de_thi_ds('Toán', k, 'de_cuong', ky ck1, năm 2026)` ra đủ: K5 20 · K6 2 · K7 3 · K9 2 đề của đợt.
+- **Bài học:** ghi đề vào Kho đề thi xong phải gọi đúng hàm danh sách của màn với bộ lọc người dùng hay để (Cuối kì I + năm học hiện tại) — "có trong DB" chưa phải "thấy trên màn".

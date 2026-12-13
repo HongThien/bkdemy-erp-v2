@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-642 bảng · 44 view · 0 enum · 534 trigger · 2248 function
+643 bảng · 44 view · 0 enum · 536 trigger · 2249 function
 
 ## _app_secrets
 
@@ -4394,6 +4394,16 @@ END |  |  |
 | at | timestamp with time zone |  | now() |  |  |
 | kho | text |  | 'hoahoc'::text |  |  |
 
+## hoahoc_bdm_kho_ds
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| ma_cau | text |  |  | PK FK→hoahoc_cau_hoi.ma_cau |  |
+| chu_de_id | text |  |  | FK→hoahoc_bdm_chu_de.id |  |
+| nguon | text |  | 'ai'::text |  | `nguoi` · `ai` |
+| actor | uuid | Y | jwt_uid() |  |  |
+| at | timestamp with time zone |  | now() |  |  |
+
 ## hoahoc_bdm_kiem_mau
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
@@ -5266,7 +5276,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→huy_hieu.mon |  |
+| mon | text |  |  | PK FK→thanh_tuu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -7334,7 +7344,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
-| mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
+| mon | text |  |  | FK→sotay_ct_hinh.mon |  |
 | khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
@@ -12331,6 +12341,8 @@ WITH luot AS (
 | hoahoc_bdm_gan_cau | trg_mastery_ban_del | AFTER | DELETE | _mastery_ban_tg |
 | hoahoc_bdm_gan_cau | trg_mastery_ban_ins | AFTER | INSERT | _mastery_ban_tg |
 | hoahoc_bdm_gan_cau | trg_mastery_ban_upd | AFTER | UPDATE | _mastery_ban_tg |
+| hoahoc_bdm_kho_ds | trg_hoahoc_bdm_kho_ds_log | AFTER | INSERT/DELETE/UPDATE | _hoahoc_bdm_ghi_log |
+| hoahoc_bdm_kho_ds | trg_hoahoc_bdm_kho_ds_tu_duyet | AFTER | INSERT/UPDATE | _bdm_tu_duyet_sau_gan |
 | hoahoc_bdm_nhom | trg_ban_do_khoa | BEFORE | INSERT/DELETE/UPDATE | _ban_do_khoa_ghi |
 | hoahoc_bdm_nhom | trg_hoahoc_bdm_nhom_log | AFTER | INSERT/DELETE/UPDATE | _hoahoc_bdm_ghi_log |
 | hoahoc_bdm_nhom | trg_hoahoc_bdm_nhom_thu_tu | BEFORE | INSERT | _hoahoc_bdm_thu_tu |
@@ -12876,6 +12888,7 @@ WITH luot AS (
 - `_hoahoc_bdm_tien_de_kiem()` → trigger
 - `_hoahoc_bdm_xoa_cac_nhom(p_nhom text[])` → jsonb
 - `_hoahoc_do_o_bdm(p_ma_cau text, p_ma_dang_chep text)` → text
+- `_hoahoc_ds_trong_kho(p_ma_cau text, p_ma_goc text)` → boolean
 - `_hoahoc_la_lan_do(p_ma_cau text, p_ma_dang_chep text)` → boolean
 - `_hom_thu_gui(p_nhan uuid, p_loai text, p_tieu_de text, p_noi_dung text, p_lien_ket text, p_tu uuid)` → void
 - `_hom_thu_tg_gay()` → trigger
