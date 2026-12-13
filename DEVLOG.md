@@ -84314,3 +84314,13 @@ Lệnh Thùy: "Hệ thống lỗi nên hôm nay mới update 1 số đề cươn
 - **Sai / sửa (dàn trang):** dòng "Vậy …" của câu 39 (cuối Phần 5) rớt một mình sang trang 36 ⇒ gộp hai dòng ngắn của Bước 2 (`nang-cao-dai.md`), còn 85 trang, không trang nào chỉ có một dòng.
 - **Bài học:** thêm câu vào sổ tay thì chạy `xuat-pdf.mjs` ngay ở lượt dựng HTML để bắt gãy dòng ở bề rộng in, không đợi tới lúc Thùy bảo xuất.
 - **Kiểm:** bộ soát gãy dòng 0 · `kiem-html.mjs` đạt (900 px, 760 px) · soát bằng mắt ảnh thu nhỏ trang 25–85 và phóng to trang 35, 79.
+
+## 2026-12-13 — Sổ tay lớp 9: xuất NHẦM bản đủ 7 Phần ⇒ dựng đúng quyển "Sổ tay nâng cao" (Đại nâng cao + Hình nâng cao), PDF 64 trang — CHƯA ghi ERP
+
+- **Thùy:** "M làm t nhầm rồi. Sổ tay kiến thức cơ bản riêng. Đại chỉ tính phần nâng cao cơ mà."
+- **Sai:** lượt trước xuất `So-tay-kien-thuc-HK1-Toan-9-ban-in-13-12.pdf` = bản đủ 7 Phần (4 Phần cơ bản + nâng cao), trong khi từ 11/12 Thùy đã tách sổ tay lớp 9 thành HAI quyển (cơ bản · nâng cao) và quyển cơ bản đã có PDF riêng. Tôi dùng lệnh cũ trong spec §6 mà không đối chiếu quyết định tách quyển. Câu báo "Đại 39 câu" cũng sai theo nghĩa đó: quyển nâng cao chỉ có 17 câu Đại.
+- **Sửa:** thêm cấu hình quyển nâng cao `kho-rules/dai/lo/k9-so-tay-hk1/xem-nang-cao.mjs` + `xuat-pdf-nang-cao.mjs` — nguồn `nang-cao-dai.md` + `m9.md` + `m2t.md`, có mục lục, Phần đánh lại 1 · 2 · 3 lúc dựng (file nguồn giữ "PHẦN 5 · 6 · 7" vì bản đủ 7 Phần và `ghi.mjs` còn dùng). Công cụ chung `scripts/so-tay/xem.mjs` thêm tuỳ chọn `suaNguon(md)` (không cấu hình ⇒ kết quả y như cũ: bản đủ 7 Phần dựng lại không đổi byte nào).
+- **Kết quả:** `reports/so-tay-nang-cao-k9.html` (108 câu: Đại 17, Hình 91; 40 mục) · `reports/So-tay-nang-cao-Toan-9.pdf` 64 trang — trang 1 mục lục (43 dòng, số trang tự điền), Phần 1 trang 2–14, Phần 2 trang 15–42, Phần 3 trang 43–64.
+- **Kiểm:** 0 công thức lỗi · `kiem-html.mjs` đạt (900 px, 760 px; 43 link mục lục, 0 hỏng) · bộ soát gãy dòng của `xuat-pdf.mjs` 0 · không trang nào chỉ có một dòng · soát bằng mắt ảnh thu nhỏ trang 1–54 và phóng to trang mục lục.
+- **Chưa làm / chờ Thùy:** file xuất nhầm `reports/So-tay-kien-thuc-HK1-Toan-9-ban-in-13-12.pdf` còn nguyên (xoá phải có lệnh) · chưa ghi ERP · `spec-so-tay-kien-thuc.md` §6 thêm một dòng về hai quyển K9.
+- **Bài học:** trước khi xuất một cuốn, kiểm cuốn đó hiện gồm những Phần nào theo quyết định MỚI NHẤT (DEVLOG), không chạy thẳng lệnh mẫu trong spec.

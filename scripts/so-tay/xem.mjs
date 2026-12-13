@@ -14,6 +14,7 @@
 //   sangTrang(tenMuc),      mục nào (trong Phần gọn) phải sang trang mới khi in
 //   mucLuc: true,           chèn MỤC LỤC ngay sau bìa (trang 2 khi in) — liệt kê Phần + mục, bấm vào là nhảy tới (Thùy 11/12)
 //   canh: 'ten.html',       tên file ghi cạnh nguồn (mặc định = tên file nguồn đầu tiên đổi đuôi .html)
+//   suaNguon(md),           sửa nguồn đã ghép trước khi dựng — vd một cuốn dùng chung file nguồn với cuốn khác nhưng đánh số Phần riêng (K9 nâng cao, 13/12)
 // Hình vẽ bằng code có thuộc tính data-w="NN" trên thẻ <svg> ⇒ hình cạnh lời giải rộng NN% (mặc định 40%) — mỗi hình tự chọn cỡ hợp với nó.
 // }
 import { readFileSync, writeFileSync } from 'node:fs'
@@ -50,7 +51,8 @@ const HINH = ch.hinh ?? {}
 const ANH = ch.anh ?? {}
 const thuMuc = ch.thuMuc
 const FILE_RA = ch.ra
-const nguon = ch.nguon.map((t) => readFileSync(join(thuMuc, t.trim()), 'utf8').replace(/\r\n/g, '\n').trim()).join('\n\n')
+const nguonGoc = ch.nguon.map((t) => readFileSync(join(thuMuc, t.trim()), 'utf8').replace(/\r\n/g, '\n').trim()).join('\n\n')
+const nguon = ch.suaNguon ? ch.suaNguon(nguonGoc) : nguonGoc
 const escTho = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 // Công thức dựng SẴN lúc build (khung xem file của app không chạy script). Phân số hiện cỡ lớn như MathText của app.
 const loiCt = []
