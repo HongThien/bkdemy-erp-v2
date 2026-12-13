@@ -9,8 +9,11 @@
 //
 // Khuôn x.soan.md (mẫu: kho-rules/dai/lo/k6/GKI-01.soan.md):
 //   # ĐỀ | <tên đề>            · dòng `nam: 2024` · `bo_sach: KNTT`
-//   ## PHẦN <n> | <tên phần> | trac_nghiem|tu_luan|tra_loi_ngan
-//   ### <nhãn gốc: Câu 3 / Bài 2a> | kho=dai|hgt | loai=trac_nghiem|tra_loi_ngan|tu_luan | dap_an=<A–D | số | —>
+//   ## PHẦN <n> | <tên phần> | trac_nghiem|tu_luan|tra_loi_ngan [| diem=0.5]
+//   ### <nhãn gốc: Câu 3 / Bài 2a> | kho=dai|hgt | loai=trac_nghiem|tra_loi_ngan|tu_luan | dap_an=<A–D | số | —> [| diem=1.5]
+//   ⭐ 13/12 (Thùy — "Sửa script"): `diem=` (tuỳ chọn) = điểm theo ĐỀ GỐC. Ở dòng PHẦN ⇒ điểm mỗi câu của phần (vắng ⇒ TN 0,25 · khác 0,5);
+//   ở dòng câu ⇒ điểm RIÊNG câu đó (đè điểm phần). Câu tách ý: chia điểm cho từng ý theo đề gốc. ghi.mjs ghi vào tai_lieu_phan.diem_moi_cau /
+//   tai_lieu_cau.diem; cổng in tổng điểm và cảnh báo khi ≠ thang điểm (10).
 //   **Đề:** …  (TN: 4 dòng `A. ` `B. ` `C. ` `D. `)   [**Hình:** tệp trong img/]   [**Ghi chú:** …]   [**Chưa chắc:** …]
 //   **Phần 2. Trình bày** …        (⭐ 09/12 Thùy, spec-giai-bai §A5: đề thi / đề cương CHỈ giải chi tiết — không Phần 1, không Sơ đồ tư duy;
 //                                   tệp soạn cũ có "**Phần 1. Hướng dẫn**" / "**Sơ đồ tư duy**" trước Phần 2 vẫn nhận, chỉ nhắc)
@@ -140,13 +143,16 @@ function docSoDo(nhan, khoi, p2) {
 }
 
 const phan = [], cau = []
+// điểm khai ở tệp soạn: số dương, dấu phẩy hay chấm đều nhận (0,5 = 0.5)
+const docDiem = (t, ten) => { const n = Number(String(t).replace(',', '.')); if (!(n > 0 && n <= 10)) { loi.push(`${ten}: diem= phải là số dương ≤ 10 (gặp «${t}»)`); return null } return n }
 const khoiPhan = md.split(/^(?=## PHẦN )/m).slice(1)
 if (!khoiPhan.length) loi.push('không có "## PHẦN …"')
 for (const kp of khoiPhan) {
-  const mh = kp.match(/^## PHẦN (\d+) \| (.+?) \| (trac_nghiem|dung_sai|tu_luan|tra_loi_ngan)\s*$/m)
+  const mh = kp.match(/^## PHẦN (\d+) \| (.+?) \| (trac_nghiem|dung_sai|tu_luan|tra_loi_ngan)(?:\s*\|\s*diem=([^|\s]+))?\s*$/m)
   if (!mh) { loi.push('tiêu đề phần sai khuôn: ' + kp.split('\n')[0]); continue }
   const thuTu = +mh[1]
-  phan.push({ thu_tu: thuTu, ten: mh[2].trim(), dang_thuc: mh[3], diem_moi_cau: mh[3] === 'trac_nghiem' ? 0.25 : 0.5 })
+  const diemPhan = mh[4] != null ? docDiem(mh[4], `Phần ${thuTu}`) : null
+  phan.push({ thu_tu: thuTu, ten: mh[2].trim(), dang_thuc: mh[3], diem_moi_cau: diemPhan ?? (mh[3] === 'trac_nghiem' ? 0.25 : 0.5) })
   let so = 0
   for (const kc of kp.split(/^(?=### )/m).slice(1)) {
     const dongDau = kc.slice(0, kc.indexOf('\n'))
@@ -273,7 +279,7 @@ for (const kp of khoiPhan) {
     cau.push({ phan: thuTu, so: ++so, nhan: chuanNhan(mc[1].trim()), kho: kv.kho, loai_cau: kv.loai, noi_dung: nd, lua_chon: lc, dap_an: kv.loai === 'dung_sai' ? null : dapAn, dap_an_nguon: CHI_DE ? null : 'claude_giai',
       menh_de: kv.loai === 'dung_sai' ? menh.map((t, i) => ({ noi_dung: t, dap_an: dapAn?.[i], dang: null, loi_giai: null })) : null, loi_giai: loiGiai, ...(soDo ? { so_do: soDo } : {}), anh, anh_nguon: anhNguon, anh_giai: anhGiai, dang: String(KHOI) === '9' && kv.kho === 'hinh_hoc' ? DANG_HINH_K9 : null,
       ...(dangBai ? { dang_bai: dangBai, dang_bai_chac: dangChac, dang_bai_ly_do: `phân dạng ở tệp soạn ${basename(tep)}`, ...(dangBai2 ? { dang_bai_2: dangBai2, dang_bai_ly_do_2: lyDo2 } : {}) } : {}),
-      ...(chuDe ? { chu_de: chuDe, chu_de_chac: chuDeChac, chu_de_ly_do: `phân chủ đề ở tệp soạn ${basename(tep)}`, ...(chuDe2 ? { chu_de_2: chuDe2, chu_de_ly_do_2: lyDo2 } : {}) } : {}), canh_bao: canhBao })
+      ...(chuDe ? { chu_de: chuDe, chu_de_chac: chuDeChac, chu_de_ly_do: `phân chủ đề ở tệp soạn ${basename(tep)}`, ...(chuDe2 ? { chu_de_2: chuDe2, chu_de_ly_do_2: lyDo2 } : {}) } : {}), canh_bao: canhBao, ...(kv.diem != null && kv.diem !== '' && kv.diem !== '—' ? { diem: docDiem(kv.diem, nhan) } : {}) })
   }
   if (!so && !boThieuHinh.length) loi.push(`Phần ${thuTu}: không có câu nào`)
 }
@@ -282,6 +288,11 @@ console.log(`${basename(tep)} — ${phan.length} phần · ${cau.length} câu ($
 { const d = cau.filter((q) => q.dang_bai); if (d.length || cau.some((q) => q.chu_de)) console.log(`  dạng từ tệp soạn: ${d.length} câu (cao ${d.filter((q) => q.dang_bai_chac === 'cao').length} · vừa ${d.filter((q) => q.dang_bai_chac === 'vua').length}) · Đ/S có đề xuất chủ đề ${cau.filter((q) => q.chu_de).length}${cau.some((q) => q.dang_bai_2 || q.chu_de_2) ? ` · phân vân hai ứng viên ${cau.filter((q) => q.dang_bai_2 || q.chu_de_2).length}` : ''}`) }
 if (coHuongDan.length) nhac.push(`${coHuongDan.length} câu còn Phần 1 / Sơ đồ tư duy — luật 09/12 (spec §A5): đề thi / đề cương chỉ giải chi tiết; tệp soạn CŨ vẫn ghi được (§C4), tệp mới thì xoá: ${coHuongDan.slice(0, 8).join(', ')}${coHuongDan.length > 8 ? ' …' : ''}`)
 for (const n of nhac) console.log('  ⚠ ' + n)
+// tổng điểm theo khai báo (điểm riêng câu ?? điểm phần) — chỉ CẢNH BÁO: đề cương / đề tách ý có thể khai thiếu, người duyệt sửa trên đề
+if (!loi.length) {
+  const tong = cau.reduce((t, q) => t + (q.diem ?? phan.find((p) => p.thu_tu === q.phan)?.diem_moi_cau ?? 0), 0)
+  console.log(`  tổng điểm theo tệp soạn: ${+tong.toFixed(2)}${Math.abs(tong - 10) > 1e-9 ? ' ⚠ khác 10 — khai diem= ở dòng PHẦN / dòng câu theo đề gốc' : ''}`)
+}
 if (loi.length) { console.error(`❌ ${loi.length} lỗi:\n  ` + loi.join('\n  ')); process.exit(1) }
 if (CHI_KIEM) { console.log('✔ đạt cổng (chỉ kiểm, không ghi de.json)'); process.exit(0) }
 

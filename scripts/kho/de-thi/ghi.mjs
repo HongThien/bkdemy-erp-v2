@@ -14,6 +14,8 @@
 //   câu thường điền `dang_bai` (NDB…) ⇒ ĐỀ XUẤT chờ duyệt (`dang_bai_chac` 'cao'|'vua', `dang_bai_ly_do`); câu Đ/S điền `chu_de`
 //   (NCD…) ⇒ kho Đ/S của chủ đề, mệnh đề KHÔNG điền `dang`. Người đã chốt trong chat ⇒ `dang_bai_chot`/`chu_de_chot: true`.
 // Cảnh báo từng câu (đáp án 2 nguồn lệch, hình thiếu…) lưu vào cau_hinh.deThi.canhBaoCau[ma_cau] cho người duyệt đọc.
+// ⭐ 13/12 (Thùy — "Sửa script"): ĐIỂM — de.phan[].diem_moi_cau ⇒ tai_lieu_phan.diem_moi_cau · câu có `diem` ⇒ tai_lieu_cau.diem (trước đây không ghi ⇒
+//   ERP lấy mặc định TN 0,25 / TL 0,5, đề K4 Tây Mỗ phải vá tay). In tổng điểm đọc lại qua fn_de_thi_cau, lệch thang điểm ⇒ cảnh báo.
 // ============================================================================
 import { readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
@@ -218,11 +220,12 @@ try {
   for (let pi = 0; pi < de.phan.length; pi++) {
     const p = de.phan[pi]
     const { rows: [ph] } = await c.query(
-      `insert into tai_lieu_phan (tai_lieu_id, thu_tu, loai_phan, ref_ma, tieu_de, noi_dung) values ($1, $2, 'custom', null, $3, null) returning id`,
-      [tl.id, pi, `Phần ${p.thu_tu}: ${p.ten}`])
+      `insert into tai_lieu_phan (tai_lieu_id, thu_tu, loai_phan, ref_ma, tieu_de, noi_dung, diem_moi_cau) values ($1, $2, 'custom', null, $3, null, $4) returning id`,
+      [tl.id, pi, `Phần ${p.thu_tu}: ${p.ten}`, p.diem_moi_cau ?? null])
     let tt = 0
     for (const q of de.cau.filter((x) => x.phan === p.thu_tu).sort((a, b) => a.so - b.so)) {
-      await c.query(`insert into tai_lieu_cau (phan_id, ma_cau, thu_tu) values ($1, $2, $3)`, [ph.id, maCua.get(q).ma_cau, tt++])
+      // điểm RIÊNG câu (`diem=` ở dòng câu của tệp soạn) ⇒ tai_lieu_cau.diem; vắng ⇒ null, DB lấy điểm phần (fn_de_thi_cau)
+      await c.query(`insert into tai_lieu_cau (phan_id, ma_cau, thu_tu, diem) values ($1, $2, $3, $4)`, [ph.id, maCua.get(q).ma_cau, tt++, q.diem ?? null])
     }
   }
   const maList = de.cau.map((q) => maCua.get(q).ma_cau)
@@ -244,6 +247,8 @@ try {
     const m = maCua.get(q)
     console.log(`  ${String(r.stt).padStart(3)} | ${String(r.phan_thu_tu + 1).padStart(4)} | ${r.kho.padEnd(3)} | ${r.loai_cau.padEnd(13)} | ${r.ma_cau.padEnd(15)} | ${(laDangCho(r.dang_chinh) ? 'CHỜ' : r.dang_chinh).padEnd(12)} | ${(r.dap_an ?? (r.loai_cau === 'dung_sai' ? q.menh_de.map((x) => x.dap_an).join('') : '—')).padEnd(6)} | ${String(r.diem).padStart(4)} | ${[m.trung ? 'TRÙNG câu cũ' : '', ...(canhBaoCau[r.ma_cau] ?? [])].filter(Boolean).join(' · ').slice(0, 110)}`)
   }
+  const tongDiem = doc.reduce((t, r) => t + Number(r.diem ?? 0), 0) // đọc lại từ fn_de_thi_cau — đúng con số ERP hiện
+  console.log(`  tổng điểm (fn_de_thi_cau): ${+tongDiem.toFixed(2)}/${de.thang_diem ?? 10}${Math.abs(tongDiem - (de.thang_diem ?? 10)) > 1e-9 ? ' ⚠ LỆCH thang điểm — khai diem= ở tệp soạn rồi dựng lại de.json' : ''}`)
   console.log(`  fn_de_thi_thieu: ${thieu.length} dòng` + (thieu.length ? ' — ' + JSON.stringify(thieu.slice(0, 4)).slice(0, 400) : ''))
 
   if (GHI) { await c.query('commit'); console.log(`\n✔ Đã ghi. Đề: tai_lieu ${tl.id}`) }
