@@ -1,0 +1,38 @@
+{
+ "ghi_chu": "Thùy 13/12 — Chuyên đề nâng cao Đại số 9 — Cuối kì 1. Chạy: node scripts/_cd_nang_cao_dai7.mjs --khoi 9 --ki ck1 --chi-gan --de-trong [--tao]. Bộ đề: đề thi 2024-2025 · 2025-2026 + đề cương 2025-2026 · 2026-2027 (đề cương K9 không ghi năm trong tên ⇒ đọc cau_hinh.deThi.nam). 139 câu ứng viên − 11 loại − 15 bản trùng = 113 câu. Lọc trùng §20: máy (trungTrongDanhSach) 0 cặp; Claude đọc 65 cặp giống chữ > 0,4 — cùng dữ kiện + cùng số + cùng yêu cầu, chỉ khác lời dẫn / tự luận ↔ trả lời ngắn ⇒ trùng; khác số hoặc khác yêu cầu ⇒ giữ cả hai.",
+ "loai_tru": ["T109000000525", "T1090000001019", "T109000000842", "T109000000917", "T109000000946", "T1090000002068", "T1090000002185", "T1090000002393", "T1090000002448", "T1090000003209", "T1090000003393"],
+ "ly_do_loai": {
+  "T109000000525": "chuyển động cơ bản (câu cuối đề nhưng không nâng cao)",
+  "T1090000001019": "năng suất hai tổ — lập hệ cơ bản",
+  "T109000000842": "tính giá trị biểu thức căn cơ bản",
+  "T109000000917": "làm chung công việc — lập hệ cơ bản",
+  "T109000000946": "chuyển động — lập phương trình cơ bản",
+  "T1090000002068": "bài rút gọn (câu cuối đề cương không có phần nâng cao)",
+  "T1090000002185": "bài rút gọn (câu cuối đề cương không có phần nâng cao)",
+  "T1090000002393": "bất phương trình thực tế cơ bản",
+  "T1090000002448": "bài rút gọn",
+  "T1090000003209": "chuyển động cơ bản (câu cuối đề tham khảo)",
+  "T1090000003393": "câu đồ thị hàm số cơ bản"
+ },
+ "trung": [
+  { "giu": "T1090000001063", "bo": ["T1090000002537"], "vi_sao": "8000 quả bóng tennis · 30 quả/giờ · 200 nghìn · 192 nghìn — giống từng số (Phan Đình Giót = Tây Mỗ)" },
+  { "giu": "T109000000533", "bo": ["T1090000001102"], "vi_sao": "10 000 quả pickleball · 40 · 200 · 180 (Hoàng Liệt = Ngô Sĩ Liên)" },
+  { "giu": "T109000000899", "bo": ["T109000000893", "T109000000547", "T109000000619", "T1090000002132"], "vi_sao": "trang giấy phần chữ 384 cm², lề 3 – 3 – 2 – 2, diện tích trang nhỏ nhất (Gia Lâm · Thanh Trì · Phúc Đồng 901 · Cụm 14 · Nguyễn Bỉnh Khiêm) — chỉ khác lời dẫn" },
+  { "giu": "T109000000571", "bo": ["T1090000003387"], "vi_sao": "máy tính nhập 18, bán 22, 500 chiếc, giảm 200 nghìn tăng 50 (Nhật Tân = ALPHA)" },
+  { "giu": "T109000000882", "bo": ["T1090000002331"], "vi_sao": "khách sạn 100 phòng 480 nghìn, tăng x% giảm 4x/5 % (Cầu Giấy = Thanh Âm; trả lời ngắn ↔ tự luận)" },
+  { "giu": "T109000000590", "bo": ["T1090000003409"], "vi_sao": "nửa hình tròn bán kính 10 cm, tính AB (hai đề Giảng Võ, giống từng chữ)" },
+  { "giu": "T1090000001035", "bo": ["T1090000003408"], "vi_sao": "cổng trại tam giác đều cạnh 6 m, hình chữ nhật MNPQ lớn nhất (Lý Sơn = Đông Anh, chỉ khác năm / nơi)" },
+  { "giu": "T109000000937", "bo": ["T1090000002128"], "vi_sao": "tể tướng căng dây 400 m (Cổ Loa = Lômônôxốp)" },
+  { "giu": "T109000000962", "bo": ["T1090000002224"], "vi_sao": "x, y, z > 2, GTNN P = x/√(y+z−4) + … (Nghĩa Tân = Nguyễn Trường Tộ)" },
+  { "giu": "T1090000001027", "bo": ["T1090000001092"], "vi_sao": "bể 400 m³, dài gấp 4 rộng, 500 000 đ/m², chi phí thấp nhất (Giang Biên = Chu Văn An)" },
+  { "giu": "T1090000001075", "bo": ["T1090000003336"], "vi_sao": "hộp quà 4 dm³ đáy vuông, mạ 4 mặt bên + đáy trên (Đức Giang = Tây Mỗ)" },
+  { "giu": "T1090000002220", "bo": ["T1090000002115"], "vi_sao": "nghiệm nguyên 2x² − xy + x − y − y² = 5 (Nguyễn Trường Tộ = Lômônôxốp)" }
+ ],
+ "khong_trung": {
+  "T1090000001081 ~ T1090000001027": "cùng bể 400 m³ nhưng hỏi chiều rộng, không hỏi chi phí",
+  "T109000000611 ~ T1090000001063": "8000 chiếc bánh, hai người giám sát — khác đối tượng và dữ kiện lời",
+  "T109000000513 ~ T1090000001063": "9000 quả, 40 quả/giờ, 180 / 320 nghìn — khác số",
+  "T1090000003404 ~ T109000000590": "cùng nửa hình tròn bán kính 10 nhưng ẩn x theo hình riêng — không chắc ⇒ không trùng",
+  "T1090000003250 ~ T1090000001075": "bể 4 m³ (4 mặt bên + đáy) ↔ hộp 4 dm³ (4 mặt bên + đáy trên) — khác bối cảnh, đơn vị"
+ }
+}

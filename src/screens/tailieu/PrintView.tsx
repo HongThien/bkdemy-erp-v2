@@ -607,8 +607,8 @@ function DocInnerCu({ full, hl, nguon, gv, scope, lt = true, onlyBuoiId, perHS =
                 const ten = d.dang?.ten_dang ?? d.tieu_de ?? ''
                 return (
                   <Fragment key={d.id}>
-                    {/* bài học trùng tên phần (phần chỉ một bài học) hoặc "Chưa phân dạng" ⇒ không lặp dòng tiêu đề */}
-                    {ten && ten !== b.title && !ten.startsWith('Chưa phân dạng') && <h4 className="pv-cd-h pv-cd-dang"><TenCT ten={ten} /></h4>}
+                    {/* bài học trùng tên phần (phần chỉ một bài học), "Chưa phân dạng", hoặc bài học gom "Ôn thi …" (ngăn chứa bài chưa xếp, không phải một dạng) ⇒ không in dòng tiêu đề */}
+                    {ten && ten !== b.title && !/^(Chưa phân dạng|Ôn thi)/.test(ten) && <h4 className="pv-cd-h pv-cd-dang"><TenCT ten={ten} /></h4>}
                     <CauFlow items={itemsGomY(d.caus, { next: () => ++dem, gv, dong: () => 0, col: (c) => colByCau[c.ma_cau] ?? 1, cheDo: (c) => hinhCheDoByCau?.[c.ma_cau] },
                       (c, no) => ({ key: c.ma_cau, cols: colByCau[c.ma_cau] ?? 1, ...cauItemParts({ no, c, gv, tienTo: 'Bài', cheDoHinh: hinhCheDoByCau?.[c.ma_cau], nguon: nguon?.[c.ma_cau] }) }))} />
                   </Fragment>

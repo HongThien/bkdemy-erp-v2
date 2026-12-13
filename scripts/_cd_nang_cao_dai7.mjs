@@ -27,9 +27,11 @@ await q("select set_config('request.jwt.claims', $1, true)", [JSON.stringify({ s
 
 // CHỈ đề GIỮA KÌ (đề kiểm tra giữa kì + đề cương ôn tập giữa kì) — Thùy 21/10 "chỉ tính đề giữa kì thôi"
 const des = KI === 'ck1'
-  ? await q(`select id, ten, cau_hinh from tai_lieu where loai = 'de_thi' and mon = 'Toán' and khoi = $1 and ten not ilike '%giữa%' and ten ~* 'cuối học kì (1|I)\\M'
-               and ((coalesce(cau_hinh->'deThi'->>'kieu', 'de_thi') = 'de_thi' and ten ~ '(2024 *[-–] *2025|2025 *[-–] *2026)')
-                 or (cau_hinh->'deThi'->>'kieu' = 'de_cuong' and ten ~ '(2025 *[-–] *2026|2026 *[-–] *2027)'))
+  // 13/12 (K9): đề cương "ôn tập học kì I" cũng là cuối kì 1; tên KHÔNG ghi năm (52 đề cương K9 "… · phần Đại số / phần Hình") ⇒ đọc năm ở cau_hinh.deThi.nam (năm đầu của năm học).
+  ? await q(`select id, ten, cau_hinh from tai_lieu where loai = 'de_thi' and mon = 'Toán' and khoi = $1 and ten not ilike '%giữa%'
+               and ((coalesce(cau_hinh->'deThi'->>'kieu', 'de_thi') = 'de_thi' and ten ~* 'cuối học kì (1|I)\\M' and ten ~ '(2024 *[-–] *2025|2025 *[-–] *2026)')
+                 or (cau_hinh->'deThi'->>'kieu' = 'de_cuong' and ten ~* '(cuối|ôn tập) học kì (1|I)\\M'
+                     and (ten ~ '(2025 *[-–] *2026|2026 *[-–] *2027)' or (ten !~ '20[0-9]{2} *[-–] *20[0-9]{2}' and cau_hinh->'deThi'->>'nam' in ('2025', '2026')))))
              order by created_at`, [KHOI])
   : await q(`select id, ten, cau_hinh from tai_lieu where loai = 'de_thi' and mon = 'Toán' and khoi = $1 and ten ilike '%giữa%' order by created_at`, [KHOI])
 const chon = []   // { ma_cau, de, ly_do }
@@ -37,8 +39,19 @@ for (const d of des) {
   const cs = await q(`select stt, ma_cau, kho, phan_tieu_de, xoa from fn_de_thi_cau($1) order by stt`, [d.id])
   const dai = cs.filter((x) => x.kho === 'dai' && !x.xoa)
   const laDeCuong = d.cau_hinh?.deThi?.kieu === 'de_cuong'
-  let lay = dai.filter((x) => /nâng cao/i.test(x.phan_tieu_de ?? ''))
+  // --de-trong (13/12, K9): phần "dành cho học sinh khá giỏi" cũng là phần nâng cao; đề cương kèm ĐỀ THAM KHẢO bên trong ("ĐỀ SỐ 01", "Đề kiểm tra
+  // tham khảo", "Đề ôn tập — … tự luận") ⇒ lấy thêm câu Đại cuối của TỪNG đề tham khảo (cùng luật "câu Đại cuối đề"). Cờ riêng để không đổi kết quả khối đã làm.
+  const DE_TRONG = process.argv.includes('--de-trong')
+  let lay = dai.filter((x) => (DE_TRONG ? /nâng cao|khá giỏi/i : /nâng cao/i).test(x.phan_tieu_de ?? ''))
   let ly = 'phần nâng cao'
+  if (DE_TRONG && laDeCuong) {
+    const theoPhan = new Map()
+    for (const x of dai) if (/đề (số|tham khảo|ôn tập|kiểm tra)/i.test(x.phan_tieu_de ?? '') && !/trắc nghiệm/i.test(x.phan_tieu_de ?? '')) theoPhan.set(x.phan_tieu_de, x)   // giữ câu Đại cuối của phần
+    for (const cuoi of theoPhan.values()) if (!lay.some((y) => y.ma_cau === cuoi.ma_cau)) {
+      const nhom = (d.cau_hinh?.deThi?.nhomBai ?? []).find((g) => Array.isArray(g.cau) && g.cau.some((y) => y.ma_cau === cuoi.ma_cau))
+      for (const y of nhom ? dai.filter((z) => nhom.cau.some((w) => w.ma_cau === z.ma_cau)) : [cuoi]) chon.push({ ma_cau: y.ma_cau, de: d.ten, ly_do: 'câu Đại cuối đề tham khảo trong đề cương' })
+    }
+  }
   if (!lay.length) {
     const cuoi = dai[dai.length - 1]
     if (!cuoi) continue
@@ -114,7 +127,11 @@ if (process.argv.includes('--xep')) {
 // giữ thứ tự theo đề. Câu loại trừ đọc ${OUT}/xep.json (loai_tru) nếu có.
 const CHI_GAN = process.argv.includes('--chi-gan')
 if (CHI_GAN) {
-  const bo = new Set(fs.existsSync(`${OUT}/xep.json`) ? JSON.parse(fs.readFileSync(`${OUT}/xep.json`, 'utf8')).loai_tru ?? [] : [])
+  // xep.json: loai_tru = câu không phải nâng cao · trung[] = nhóm câu trùng (§20), giữ `giu`, bỏ các `bo` (13/12, K9)
+  const xepCG = fs.existsSync(`${OUT}/xep.json`) ? JSON.parse(fs.readFileSync(`${OUT}/xep.json`, 'utf8')) : {}
+  const bo = new Set([...(xepCG.loai_tru ?? []), ...(xepCG.trung ?? []).flatMap((g) => g.bo)])
+  const lac = [...bo, ...(xepCG.trung ?? []).map((g) => g.giu)].filter((m) => !ds.some((x) => x.ma_cau === m))
+  if (lac.length) { console.log('xep.json có mã không nằm trong danh sách câu nâng cao:', lac.join(', ')); await q('rollback'); process.exit(1) }
   const con = ds.filter((x) => !bo.has(x.ma_cau))
   const cg = new Map((await q(`select g.ma_cau, g.dang_bai_id from _bdm_cau_giai(array(select b.ma_dang from dai_ban_do b where b.khoi = $2 union select unnest(_bdm_dang_cu_cua_khoi($2)))) g
                                 where g.ma_cau = any($1) and g.dang_bai_id is not null`, [con.map((x) => x.ma_cau), KHOI])).map((r) => [r.ma_cau, r.dang_bai_id]))

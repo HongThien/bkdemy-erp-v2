@@ -1,0 +1,183 @@
+{
+ "ghi_chu": "Thùy 13/12 — Chuyên đề nâng cao Hình 9 — Cuối kì 1 (node scripts/_cd_hinh_ck1.mjs --khoi 9). Nguồn: 196 bài Hình tự luận (kho Hình học) của 94 đề thi / đề cương cuối kì 1 khối 9 — cùng bộ đề với chuyên đề nâng cao Đại 9. Chỉ lấy BÀI HÌNH CHỨNG MINH tổng hợp (câu hình nhiều ý của đề thi, bài \"Hình tổng hợp\" / phần Nâng cao của đề cương, bài cực trị hình học); loai_tru = bài toán thực tế / tính đo lường (quạt, vành khuyên, pizza, vệ tinh…) + bài luyện cơ bản 1 – 2 ý tính toán. Lọc trùng §20: máy xếp 40 cặp giống chữ > 0,42, Claude đọc từng cặp — cùng hình, cùng mọi ý ⇒ trùng (giữ bản có hình); khác dù một ý / thêm một yêu cầu ⇒ không trùng, giữ cả hai. KHÔNG ghi kho_cau_trung.",
+ "loai_tru": {
+  "HHC003221": "bài toán thực tế / tính đo lường",
+  "HHC003234": "bài toán thực tế / tính đo lường",
+  "HHC003238": "bài toán thực tế / tính đo lường",
+  "HHC003244": "bài toán thực tế / tính đo lường",
+  "HHC003256": "bài toán thực tế / tính đo lường",
+  "HHC003258": "bài toán thực tế / tính đo lường",
+  "HHC011362": "bài toán thực tế / tính đo lường",
+  "HHC011363": "bài toán thực tế / tính đo lường",
+  "HHC011372": "bài toán thực tế / tính đo lường",
+  "HHC011380": "bài toán thực tế / tính đo lường",
+  "HHC011473": "bài toán thực tế / tính đo lường",
+  "HHC011418": "bài toán thực tế / tính đo lường",
+  "HHC011529": "bài toán thực tế / tính đo lường",
+  "HHC011530": "bài toán thực tế / tính đo lường",
+  "HHC011532": "bài toán thực tế / tính đo lường",
+  "HHC011533": "bài toán thực tế / tính đo lường",
+  "HHC013981": "bài toán thực tế / tính đo lường",
+  "HHC013988": "bài toán thực tế / tính đo lường",
+  "HHC014006": "bài toán thực tế / tính đo lường",
+  "HHC021899": "bài toán thực tế / tính đo lường",
+  "HHC021902": "bài toán thực tế / tính đo lường",
+  "HHC021904": "bài toán thực tế / tính đo lường",
+  "HHC021906": "bài toán thực tế / tính đo lường",
+  "HHC021910": "bài toán thực tế / tính đo lường",
+  "HHC021911": "bài toán thực tế / tính đo lường",
+  "HHC021912": "bài toán thực tế / tính đo lường",
+  "HHC021913": "bài toán thực tế / tính đo lường",
+  "HHC021914": "bài toán thực tế / tính đo lường",
+  "HHC021915": "bài toán thực tế / tính đo lường",
+  "HHC022240": "bài toán thực tế / tính đo lường",
+  "HHC022241": "bài toán thực tế / tính đo lường",
+  "HHC022242": "bài toán thực tế / tính đo lường",
+  "HHC011327": "bài luyện cơ bản",
+  "HHC011328": "bài luyện cơ bản",
+  "HHC011510": "bài luyện cơ bản",
+  "HHC011511": "bài luyện cơ bản",
+  "HHC011513": "bài luyện cơ bản"
+ },
+ "nhom": [
+  {
+   "giu": "HHC011440",
+   "bo": [
+    "HHC021900"
+   ],
+   "vi_sao": "hai tiếp tuyến MA, MB, đường kính AD, OHBI hình chữ nhật, K trung điểm DQ — giống từng chữ (Nguyễn Trường Tộ = Từ Liêm 2)"
+  },
+  {
+   "giu": "HHC011446",
+   "bo": [
+    "HHC011514"
+   ],
+   "vi_sao": "AB = AC ⇒ AC tiếp tuyến, DE tiếp tuyến, CK ∥ AO (Nguyễn Trường Tộ = Thành Công)"
+  },
+  {
+   "giu": "HHC011479",
+   "bo": [
+    "HHC011424",
+    "HHC022249"
+   ],
+   "vi_sao": "dây MN ⊥ AB, bốn ý a – d, MNKC hình thoi (Phúc Diễn = Lômônôxốp = ALPHA)"
+  },
+  {
+   "giu": "HHC013993",
+   "bo": [
+    "HHC014085"
+   ],
+   "vi_sao": "tiếp tuyến AB, AC; AM·AN = AH·AO; K trung điểm CE (Ngọc Thụy = Đông Anh)"
+  },
+  {
+   "giu": "HHC021919",
+   "bo": [
+    "HHC014076"
+   ],
+   "vi_sao": "nửa đường tròn, tiếp tuyến Ax, CM; MC·MD = R²; chu vi OMK lớn nhất (Tây Mỗ = Quốc Oai)"
+  },
+  {
+   "giu": "HHC011299",
+   "bo": [
+    "HHC011365"
+   ],
+   "vi_sao": "OM > 2R, tiếp tuyến MA, MB, đường kính AC, F trung điểm EB (Nguyễn Bỉnh Khiêm = Thanh Âm)"
+  },
+  {
+   "giu": "HHC011434",
+   "bo": [
+    "HHC014101"
+   ],
+   "vi_sao": "dây AB, tiếp tuyến tại A cắt OI ở D; giải tam giác OAD; KE tiếp tuyến (Phan Chu Trinh = Chu Văn An)"
+  },
+  {
+   "giu": "HHC021901",
+   "bo": [
+    "HHC014090"
+   ],
+   "vi_sao": "tiếp tuyến MA, MB; OH·OM = R²; QN ⊥ MO — cùng hình, cùng ba ý; bản Từ Liêm 2 chỉ thêm điều kiện OM ≠ R√2 để loại trường hợp suy biến"
+  },
+  {
+   "giu": "HHC011364",
+   "bo": [
+    "HHC013979"
+   ],
+   "vi_sao": "nửa đường tròn, H, K hình chiếu của M; AI·AN = AH·AB; IP ∥ MN (Thanh Âm = Long Biên)"
+  },
+  {
+   "giu": "HHC003237",
+   "bo": [
+    "HHC014099"
+   ],
+   "vi_sao": "nửa đường tròn, tiếp tuyến tại A và M cắt nhau tại C; OH = AM/2; HE ⊥ MK (Tân Triều = Hai Bà Trưng)"
+  },
+  {
+   "giu": "HHC021922",
+   "bo": [
+    "HHC014077"
+   ],
+   "vi_sao": "M thuộc AB, góc CMD = 90°, diện tích tam giác CMD nhỏ nhất (Tây Mỗ = Quốc Oai)"
+  },
+  {
+   "giu": "HHC013982",
+   "bo": [
+    "HHC021923"
+   ],
+   "vi_sao": "OA = 2R, diện tích phần tứ giác OBAC nằm ngoài hình tròn (Ban Mai = Tây Mỗ)"
+  },
+  {
+   "giu": "HHC011435",
+   "bo": [
+    "HHC014019"
+   ],
+   "vi_sao": "nửa đường tròn đường kính MN, tiếp tuyến tại A cắt Mx, Ny; ME + NF = EF; H trung điểm AK (Phan Chu Trinh = Nghĩa Tân)"
+  },
+  {
+   "giu": "HHC014397",
+   "bo": [
+    "HHC022252"
+   ],
+   "vi_sao": "nửa đường tròn đường kính BC, CA·CE = 4R², AH, KI, CD đồng quy (Nguyễn Bỉnh Khiêm = ALPHA)"
+  },
+  {
+   "giu": "HHC011436",
+   "bo": [
+    "HHC014038"
+   ],
+   "vi_sao": "tiếp tuyến xy tại M, AD, BC ⊥ xy; AD + BC không đổi; đường tròn đường kính CD tiếp xúc ba đường; diện tích ABCD lớn nhất (Phan Chu Trinh = Nghĩa Tân)"
+  },
+  {
+   "giu": "HHC011386",
+   "bo": [
+    "HHC011477"
+   ],
+   "vi_sao": "tiếp tuyến AB, AC, đường kính CD, sáu ý giống nhau (Nguyễn Du = Phúc Diễn)"
+  },
+  {
+   "giu": "HHC011493",
+   "bo": [
+    "HHC022247"
+   ],
+   "vi_sao": "nửa đường tròn, phân giác góc CAx, bốn ý a – d, quỹ tích D (Lômônôxốp = ALPHA)"
+  },
+  {
+   "giu": "HHC011366",
+   "bo": [
+    "HHC013995"
+   ],
+   "vi_sao": "tiếp tuyến AB, đường kính BC, CH·CA = 2R², C, N, I thẳng hàng (Thanh Âm = Cầu Giấy)"
+  }
+ ],
+ "khong_trung": {
+  "HHC003229 ~ HHC013993": "ý a thêm \"xác định tâm và bán kính\", ý b là AH·AO = AB² (bản kia AM·AN = AH·AO)",
+  "HHC003231 ~ HHC021901": "ý a thêm \"xác định tâm và bán kính của đường tròn đó\"",
+  "HHC003222 ~ HHC013991": "ý c thêm BC = 2·IO",
+  "HHC014015 ~ HHC014023": "bản Cổ Loa thêm AM·AC = 4R²",
+  "HHC011383 ~ HHC011462": "bản Nguyễn Du thêm DC·AM = AD·AC",
+  "HHC014073 ~ HHC014083": "ý b khác (sin² ↔ OA ⊥ BC)",
+  "HHC011441 ~ HHC011516 ~ HHC003218": "cùng hình nhưng số ý và yêu cầu khác nhau (hình chữ nhật, hình thang cân, OP ⊥ AM)",
+  "HHC011423 ~ HHC011515": "ý c, d khác nhau",
+  "HHC003257 ~ HHC013993": "bản Nguyễn Trường Tộ tách thành 4 ý, thêm OA·OH = R²",
+  "HHC011440 ~ HHC021921": "bản Tây Mỗ thêm ý tính chu vi tam giác AKD"
+ }
+}
