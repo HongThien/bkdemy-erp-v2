@@ -1,5 +1,5 @@
 {
- "ghi_chu": "Thùy 12/12 — chuyên đề nâng cao Đại số 7 cuối kì 1, như lớp 6 và 8 (--chi-gan). loai_tru = câu Đại cuối đề / trong phần nâng cao nhưng KHÔNG phải nâng cao. Lọc trùng §20: 67 câu, máy (chữ · toán · nghi) 0 cặp, đọc tay 0 cặp — không câu nào trùng (các cặp gần giống đều khác số / dấu / yêu cầu).",
+ "ghi_chu": "Thùy 12/12 — chuyên đề nâng cao Đại số 7 cuối kì 1, như lớp 6 và 8 (--chi-gan). loai_tru = câu Đại cuối đề / trong phần nâng cao nhưng KHÔNG phải nâng cao. Lọc trùng §20: 67 câu, máy (chữ · toán · nghi) 0 cặp, đọc tay 0 cặp — không câu nào trùng (các cặp gần giống đều khác số / dấu / yêu cầu). — 13/12 bổ sung hai đề cương mới (ALPHA \"ôn tập học kì I\" 26-27 + Tây Mỗ 26-27, lệnh Thùy \"bổ sung vào file chuyên đề\"): chạy --chi-gan --de-trong --chi-de <2 đề> --them; 14 câu ứng viên (phần nâng cao + câu Đại cuối đề minh hoạ / đề ôn tập), loại 10, thêm 4 câu của Tây Mỗ vào \"Chưa phân dạng\". Chuyên đề lúc này còn 36 câu (Thùy đã rút 23 câu so với bản 12/12) — KHÔNG đưa lại câu đã rút.",
  "loai_tru": [
   "T107000000359",
   "T107000000395",
@@ -8,7 +8,17 @@
   "T107000000444",
   "T107000000455",
   "T107000000485",
-  "T1070000001130"
+  "T1070000001130",
+  "T1070000003989",
+  "T1070000003903",
+  "T1070000003904",
+  "T1070000003922",
+  "T1070000003905",
+  "T1070000003906",
+  "T1070000003907",
+  "T1070000003908",
+  "T1070000003909",
+  "T1070000003933"
  ],
  "loai_tru_vi_sao": {
   "T107000000359": "Thái Thịnh 25-26: cặp sách 10% khối lượng cơ thể (thực tế cơ bản)",
@@ -18,7 +28,17 @@
   "T107000000444": "Nguyễn Huệ 25-26: giảm giá 20% rồi 5% (thực tế cơ bản)",
   "T107000000455": "Phước Bửu 25-26: lãi suất tiết kiệm 1 năm (cơ bản)",
   "T107000000485": "Nghĩa An 25-26: biểu đồ quạt — lập bảng, phân loại dữ liệu (thống kê cơ bản)",
-  "T1070000001130": "Đề cương Thành Công 25-26: vẽ biểu đồ đoạn thẳng (thống kê cơ bản)"
+  "T1070000001130": "Đề cương Thành Công 25-26: vẽ biểu đồ đoạn thẳng (thống kê cơ bản)",
+  "T1070000003989": "Đề cương Tây Mỗ 26-27, phần nâng cao: GTLN 5 ý một bước (−(x+3)²+6, 26−√(x−3), …) — cơ bản, cùng loại các câu Thùy đã rút 13/12 (T1070000001546, T1070000003593)",
+  "T1070000003903": "Đề cương ALPHA 26-27, phần nâng cao: GTNN 3|x−2|−5 … — cơ bản; ý B đề in bất thường (không đạt dấu bằng)",
+  "T1070000003904": "Đề cương ALPHA 26-27, phần nâng cao: GTLN 10−5|x+2|, 2026−3(2x−1)², 2/(|x|+3) — cơ bản",
+  "T1070000003922": "Đề cương ALPHA 26-27, đề ôn tập số 1: GTLN √25−|x−1|−(2y+5)² — cơ bản, cùng loại T1070000001489 / 1491 Thùy đã rút",
+  "T1070000003905": "Đề cương ALPHA 26-27: tỉ lệ thức — ngoài phạm vi học kì 1 của BK (chuyên đề ôn thi HKI khối 7 của BK không có tỉ lệ thức; Thùy đã rút câu dãy tỉ số T1070000003844)",
+  "T1070000003906": "Đề cương ALPHA 26-27: tỉ lệ thức — ngoài phạm vi học kì 1 của BK",
+  "T1070000003907": "Đề cương ALPHA 26-27: dãy tỉ số bằng nhau — ngoài phạm vi học kì 1 của BK",
+  "T1070000003908": "Đề cương ALPHA 26-27: dãy tỉ số bằng nhau — ngoài phạm vi học kì 1 của BK",
+  "T1070000003909": "Đề cương ALPHA 26-27: dãy tỉ số bằng nhau — ngoài phạm vi; đề gốc in lỗi (lời giải kho phải thêm điều kiện)",
+  "T1070000003933": "Đề cương ALPHA 26-27, đề ôn tập số 2: trùng T1070000003844 (Thùy đã rút khỏi chuyên đề 13/12); dãy tỉ số — ngoài phạm vi"
  },
  "dang": {}
 }

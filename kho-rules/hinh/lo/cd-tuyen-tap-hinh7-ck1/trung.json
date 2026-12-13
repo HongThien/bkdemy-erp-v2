@@ -1,16 +1,99 @@
 {
- "ghi_chu": "Thùy 12/12 — lọc trùng bài Hình tự luận K7 cuối kì 1 theo spec-kho-cau-hoi §20 (cùng dữ kiện + cùng yêu cầu; chỉ khác lời dẫn / cách gõ ⇒ trùng). Máy xếp cặp theo độ giống chữ (19 cặp > 0,45), Claude đọc từng cặp. Mỗi nhóm giữ bản có hình. KHÔNG ghi kho_cau_trung (§20 hiện chỉ câu Đại) — chỉ dùng cho chuyên đề này.",
+ "ghi_chu": "Thùy 12/12 — lọc trùng bài Hình tự luận K7 cuối kì 1 theo spec-kho-cau-hoi §20 (cùng dữ kiện + cùng yêu cầu; chỉ khác lời dẫn / cách gõ ⇒ trùng). Máy xếp cặp theo độ giống chữ (19 cặp > 0,45), Claude đọc từng cặp. Mỗi nhóm giữ bản có hình. KHÔNG ghi kho_cau_trung (§20 hiện chỉ câu Đại) — chỉ dùng cho chuyên đề này. — 13/12 bổ sung hai đề cương mới (ALPHA \"ôn tập học kì I\" 26-27, Tây Mỗ 26-27; lệnh Thùy \"đọc các đề cương mới update hôm nay và bổ sung vào file chuyên đề\"): 27 bài tự luận, máy xếp theo độ giống chữ với 118 bài đang có + giữa các bài mới, Claude đọc các cặp > 0,55 ⇒ 4 bài trùng, 2 bài loại, thêm 21 bài.",
  "nhom": [
-  { "giu": "HHC001971", "bo": ["HHC015150"], "vi_sao": "Archimedes 25-26 = 26-27, giống từng chữ" },
-  { "giu": "HHC021167", "bo": ["HHC015151", "HHC021146"], "vi_sao": "Archimedes 25-26 = 26-27; Nguyễn Trường Tộ 26-27 chỉ khác lời 'Đường thẳng MD cắt đường thẳng AB' / 'Kéo dài MD cắt AB'" },
-  { "giu": "HHC021169", "bo": ["HHC015153"], "vi_sao": "Archimedes 25-26 = 26-27" },
-  { "giu": "HHC021170", "bo": ["HHC015154"], "vi_sao": "Archimedes 25-26 = 26-27" },
-  { "giu": "HHC021171", "bo": ["HHC015155"], "vi_sao": "Archimedes 25-26 = 26-27" },
-  { "giu": "HHC021174", "bo": ["HHC015158"], "vi_sao": "Archimedes 25-26 = 26-27" },
-  { "giu": "HHC021166", "bo": ["HHC015149"], "vi_sao": "Archimedes 25-26 = 26-27 ('tia đối của EA' / 'tia đối của tia EA')" },
-  { "giu": "HHC021165", "bo": ["HHC015148"], "vi_sao": "Archimedes 25-26 = 26-27" },
-  { "giu": "HHC021168", "bo": ["HHC015152"], "vi_sao": "Archimedes 25-26 = 26-27" },
-  { "giu": "HHC021177", "bo": ["HHC015115"], "vi_sao": "Ngôi Sao Hoàng Mai 25-26 = Archimedes 26-27" }
+  {
+   "giu": "HHC001971",
+   "bo": [
+    "HHC015150"
+   ],
+   "vi_sao": "Archimedes 25-26 = 26-27, giống từng chữ"
+  },
+  {
+   "giu": "HHC021167",
+   "bo": [
+    "HHC015151",
+    "HHC021146"
+   ],
+   "vi_sao": "Archimedes 25-26 = 26-27; Nguyễn Trường Tộ 26-27 chỉ khác lời 'Đường thẳng MD cắt đường thẳng AB' / 'Kéo dài MD cắt AB'"
+  },
+  {
+   "giu": "HHC021169",
+   "bo": [
+    "HHC015153"
+   ],
+   "vi_sao": "Archimedes 25-26 = 26-27"
+  },
+  {
+   "giu": "HHC021170",
+   "bo": [
+    "HHC015154"
+   ],
+   "vi_sao": "Archimedes 25-26 = 26-27"
+  },
+  {
+   "giu": "HHC021171",
+   "bo": [
+    "HHC015155"
+   ],
+   "vi_sao": "Archimedes 25-26 = 26-27"
+  },
+  {
+   "giu": "HHC021174",
+   "bo": [
+    "HHC015158"
+   ],
+   "vi_sao": "Archimedes 25-26 = 26-27"
+  },
+  {
+   "giu": "HHC021166",
+   "bo": [
+    "HHC015149"
+   ],
+   "vi_sao": "Archimedes 25-26 = 26-27 ('tia đối của EA' / 'tia đối của tia EA')"
+  },
+  {
+   "giu": "HHC021165",
+   "bo": [
+    "HHC015148"
+   ],
+   "vi_sao": "Archimedes 25-26 = 26-27"
+  },
+  {
+   "giu": "HHC021168",
+   "bo": [
+    "HHC015152"
+   ],
+   "vi_sao": "Archimedes 25-26 = 26-27"
+  },
+  {
+   "giu": "HHC021177",
+   "bo": [
+    "HHC015115",
+    "HHC022199"
+   ],
+   "vi_sao": "Ngôi Sao Hoàng Mai 25-26 = Archimedes 26-27; ALPHA 26-27 (bản phát cho học sinh) giống từng chữ, bản này còn gõ nhầm ý d \"E, I, M\" (đúng là E, I, N)"
+  },
+  {
+   "giu": "HHC015169",
+   "bo": [
+    "HHC022200"
+   ],
+   "vi_sao": "ALPHA 26-27 (bản phát cho học sinh) = bài đã có, giống từng chữ"
+  },
+  {
+   "giu": "HHC021991",
+   "bo": [
+    "HHC022207"
+   ],
+   "vi_sao": "ALPHA 26-27 (bản phát cho học sinh), đề ôn tập số 1 = bài đã có của đề cương ALPHA nhập 09/12"
+  },
+  {
+   "giu": "HHC021995",
+   "bo": [
+    "HHC022211"
+   ],
+   "vi_sao": "ALPHA 26-27 (bản phát cho học sinh), đề ôn tập số 2 = bài đã có của đề cương ALPHA nhập 09/12"
+  }
  ],
  "khong_trung": {
   "HHC015157 ~ HHC021173": "ý b khác: BH = CK / AH = DK",
@@ -18,6 +101,15 @@
   "HHC015072 ~ HHC021963": "ý a khác: chứng minh tam giác bằng nhau + AK = KE / so sánh AK và KE",
   "HHC015156 ~ HHC021172": "ý c, d khác",
   "HHC015086 ~ HHC015139": "ý c khác",
-  "HHC021986 ~ HHC021987": "giả thiết + các ý khác"
+  "HHC021986 ~ HHC021987": "giả thiết + các ý khác",
+  "HHC022325 ~ HHC022333": "Tây Mỗ: bài đề cương và bài đề minh hoạ cùng hình (khác tên điểm) nhưng ý b khác (trung điểm / vuông góc), ý c bài đề cương thêm một yêu cầu",
+  "HHC022187 ~ HHC022188 ~ HHC002945": "cùng hình phân giác + AE = AB nhưng giả thiết (phân giác / trung điểm BE) và các ý khác nhau",
+  "HHC022192 ~ HHC015189": "cùng hình hai trung điểm, bài ALPHA tách thêm ý AM = AN và ba điểm thẳng hàng",
+  "HHC022190 ~ HHC015086 / HHC002956": "cùng hình vuông + phân giác, các ý khác nhau",
+  "HHC022196 ~ HHC014406 / HHC015088": "cùng hình cân + trung điểm đáy, số ý và yêu cầu khác nhau"
+ },
+ "loai_tru": {
+  "HHC022323": "Tây Mỗ 26-27, phần trắc nghiệm: câu Đúng / Sai 4 khẳng định (lưu loại tự luận), không phải bài Hình tự luận",
+  "HHC022324": "Tây Mỗ 26-27, phần trắc nghiệm: câu Đúng / Sai 4 khẳng định (lưu loại tự luận), không phải bài Hình tự luận"
  }
 }

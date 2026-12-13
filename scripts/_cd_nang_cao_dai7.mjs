@@ -8,6 +8,8 @@
 //       node scripts/_cd_nang_cao_dai7.mjs --them     → chuyên đề đã có: chỉ THÊM câu mới vào kho (sau khi Thùy duyệt đề), giữ chỗ đã sửa
 //       thêm --thu để chạy thử trong ROLLBACK (giả lập mọi câu đã duyệt)
 //       --them --tat-ca (Thùy 21/10: chuyên đề ÔN TẬP ⇒ không cần duyệt): đưa HẾT câu nâng cao vào — dạng bài đã gán → đề xuất → khối chưa khớp
+//       --chi-de <id,id…> (13/12, K7: "đọc các đề cương mới update hôm nay và bổ sung vào file chuyên đề"): chỉ xét các đề này — dùng với --them để
+//       nối câu nâng cao của đề MỚI vào chuyên đề đã có mà không đưa lại câu Thùy đã rút. Kết quả ghi ket-qua-bo-sung.json (không đè ket-qua.json).
 import pg from 'pg'
 import fs from 'node:fs'
 const url = fs.readFileSync('.env', 'utf8').match(/^\s*DATABASE_URL\s*=\s*(.+?)\s*$/m)[1].replace(/^["']|["']$/g, '')
@@ -34,6 +36,12 @@ const des = KI === 'ck1'
                      and (ten ~ '(2025 *[-–] *2026|2026 *[-–] *2027)' or (ten !~ '20[0-9]{2} *[-–] *20[0-9]{2}' and cau_hinh->'deThi'->>'nam' in ('2025', '2026')))))
              order by created_at`, [KHOI])
   : await q(`select id, ten, cau_hinh from tai_lieu where loai = 'de_thi' and mon = 'Toán' and khoi = $1 and ten ilike '%giữa%' order by created_at`, [KHOI])
+const CHI_DE = process.argv.includes('--chi-de') ? process.argv[process.argv.indexOf('--chi-de') + 1].split(',') : null
+if (CHI_DE) {
+  const la = CHI_DE.filter((id) => !des.some((d) => d.id === id))
+  if (la.length) { console.log('--chi-de có đề không thuộc bộ đề của chuyên đề:', la.join(', ')); await q('rollback'); process.exit(1) }
+  des.splice(0, des.length, ...des.filter((d) => CHI_DE.includes(d.id)))
+}
 const chon = []   // { ma_cau, de, ly_do }
 for (const d of des) {
   const cs = await q(`select stt, ma_cau, kho, phan_tieu_de, xoa from fn_de_thi_cau($1) order by stt`, [d.id])
@@ -46,7 +54,7 @@ for (const d of des) {
   let ly = 'phần nâng cao'
   if (DE_TRONG && laDeCuong) {
     const theoPhan = new Map()
-    for (const x of dai) if (/đề (số|tham khảo|ôn tập|kiểm tra)/i.test(x.phan_tieu_de ?? '') && !/trắc nghiệm/i.test(x.phan_tieu_de ?? '')) theoPhan.set(x.phan_tieu_de, x)   // giữ câu Đại cuối của phần
+    for (const x of dai) if (/đề (số|tham khảo|ôn tập|kiểm tra|minh ho[ạa])/i.test(x.phan_tieu_de ?? '') && !/trắc nghiệm/i.test(x.phan_tieu_de ?? '')) theoPhan.set(x.phan_tieu_de, x)   // giữ câu Đại cuối của phần
     for (const cuoi of theoPhan.values()) if (!lay.some((y) => y.ma_cau === cuoi.ma_cau)) {
       const nhom = (d.cau_hinh?.deThi?.nhomBai ?? []).find((g) => Array.isArray(g.cau) && g.cau.some((y) => y.ma_cau === cuoi.ma_cau))
       for (const y of nhom ? dai.filter((z) => nhom.cau.some((w) => w.ma_cau === z.ma_cau)) : [cuoi]) chon.push({ ma_cau: y.ma_cau, de: d.ten, ly_do: 'câu Đại cuối đề tham khảo trong đề cương' })
@@ -131,7 +139,7 @@ if (CHI_GAN) {
   const xepCG = fs.existsSync(`${OUT}/xep.json`) ? JSON.parse(fs.readFileSync(`${OUT}/xep.json`, 'utf8')) : {}
   const bo = new Set([...(xepCG.loai_tru ?? []), ...(xepCG.trung ?? []).flatMap((g) => g.bo)])
   const lac = [...bo, ...(xepCG.trung ?? []).map((g) => g.giu)].filter((m) => !ds.some((x) => x.ma_cau === m))
-  if (lac.length) { console.log('xep.json có mã không nằm trong danh sách câu nâng cao:', lac.join(', ')); await q('rollback'); process.exit(1) }
+  if (lac.length && !CHI_DE) { console.log('xep.json có mã không nằm trong danh sách câu nâng cao:', lac.join(', ')); await q('rollback'); process.exit(1) }
   const con = ds.filter((x) => !bo.has(x.ma_cau))
   const cg = new Map((await q(`select g.ma_cau, g.dang_bai_id from _bdm_cau_giai(array(select b.ma_dang from dai_ban_do b where b.khoi = $2 union select unnest(_bdm_dang_cu_cua_khoi($2)))) g
                                 where g.ma_cau = any($1) and g.dang_bai_id is not null`, [con.map((x) => x.ma_cau), KHOI])).map((r) => [r.ma_cau, r.dang_bai_id]))
@@ -143,7 +151,7 @@ console.log(`${des.length} đề · ${ds.length} câu nâng cao (sau bỏ trùng
 const dem = {}; for (const x of khongVao) dem[x.vi_sao] = (dem[x.vi_sao] ?? 0) + 1
 console.log(dem)
 fs.mkdirSync(OUT, { recursive: true })
-if (!THU && !TAT_CA) fs.writeFileSync(`${OUT}/ket-qua.json`, JSON.stringify({ vao, khongVao, khop }, null, 1))   // --thu: số liệu giả lập, không ghi đè kết quả thật
+if (!THU && !TAT_CA) fs.writeFileSync(`${OUT}/${CHI_DE ? 'ket-qua-bo-sung' : 'ket-qua'}.json`, JSON.stringify({ vao, khongVao, khop }, null, 1))   // --thu: số liệu giả lập, không ghi đè kết quả thật
 
 // --them: chuyên đề ĐÃ CÓ (Thùy có thể đã sửa) ⇒ chỉ THÊM câu nâng cao mới vào kho từ lần trước (vd sau khi duyệt đề), không đụng phần đã có.
 if (process.argv.includes('--them')) {
@@ -178,11 +186,12 @@ if (process.argv.includes('--them')) {
     }
   }
   // câu chưa có dạng bài (--tat-ca) ⇒ khối "chưa khớp" của phần chủ đề (không có chủ đề ⇒ phần "Chưa xếp chủ đề")
+  const TEN_KHOP = CHI_GAN ? 'Chưa phân dạng' : 'Chưa xếp chủ đề'
   if (khopMoi.length) {
     const tenCd = new Map((await q(`select id, ten from dai_bdm_chu_de where id = any($1)`, [[...new Set(khopMoi.map((x) => x.chu_de_id).filter(Boolean))]])).map((r) => [r.id, r.ten]))
     const [{ nd: ndK }] = await q(`select fn_tl_bdm_noi_dung($1) nd`, [tl.id])
-    for (const tenPhan of [...new Set(khopMoi.map((x) => tenCd.get(x.chu_de_id) ?? 'Chưa xếp chủ đề'))]) {
-      const mas = khopMoi.filter((x) => (tenCd.get(x.chu_de_id) ?? 'Chưa xếp chủ đề') === tenPhan).map((x) => x.ma_cau)
+    for (const tenPhan of [...new Set(khopMoi.map((x) => tenCd.get(x.chu_de_id) ?? TEN_KHOP))]) {
+      const mas = khopMoi.filter((x) => (tenCd.get(x.chu_de_id) ?? TEN_KHOP) === tenPhan).map((x) => x.ma_cau)
       const b = ndK.buoi.find((x) => x.tieu_de === tenPhan)
       let bId = b?.id
       if (!bId) { const [{ m }] = await q(`select coalesce(max(thu_tu), -1) + 1 m from tai_lieu_phan where tai_lieu_id = $1`, [tl.id]); bId = (await q(`insert into tai_lieu_phan (tai_lieu_id, thu_tu, loai_phan, tieu_de) values ($1, $2, 'buoi', $3) returning id`, [tl.id, m, tenPhan]))[0].id }
@@ -192,7 +201,7 @@ if (process.argv.includes('--them')) {
         pk = (await q(`insert into tai_lieu_phan (tai_lieu_id, thu_tu, loai_phan, cha_id) values ($1, $2, 'chua_khop', $3) returning id`, [tl.id, m, bId]))[0].id
       }
       await q(`select fn_tl_bdm_dat_cau($1, $2)`, [pk, [...(b?.chua_khop?.caus ?? []), ...mas]])
-      await q(`select fn_tl_bdm_dat_buoi($1, $2, $3::jsonb)`, [tl.id, bId, JSON.stringify((ndK.buoi.find((x) => x.id === bId)?.nhom ?? []).map((n) => ({ nhom: n.id, dang_bai: n.dang_bai.map((d) => d.id) })))])   // xếp lại thứ tự phần con
+      if (!CHI_GAN) await q(`select fn_tl_bdm_dat_buoi($1, $2, $3::jsonb)`, [tl.id, bId, JSON.stringify((ndK.buoi.find((x) => x.id === bId)?.nhom ?? []).map((n) => ({ nhom: n.id, dang_bai: n.dang_bai.map((d) => d.id) })))])   // xếp lại thứ tự phần con
     }
   }
   const [{ n }] = await q(`select count(*)::int n from tai_lieu_cau tc join tai_lieu_phan p on p.id = tc.phan_id where p.tai_lieu_id = $1`, [tl.id])

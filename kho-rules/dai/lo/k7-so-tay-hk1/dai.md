@@ -74,6 +74,8 @@ Vậy $A<\dfrac{7}{36}$.
 ##TC
 $|A|\ge0$; $A^2\ge0$; $\sqrt{A}\ge0$. Dấu "$=$" xảy ra khi $A=0$.
 $m-|A|\le m$: giá trị lớn nhất là $m$. $m+|A|\ge m$: giá trị nhỏ nhất là $m$.
+$|A|\ge A$. Dấu "$=$" xảy ra khi $A\ge0$.
+Tử và mẫu cùng chứa biến: tách phần nguyên trước, rồi đánh giá mẫu.
 Cách dùng: đánh giá từng phần không âm, rồi chỉ ra giá trị của biến để dấu "$=$" xảy ra.
 
 ##VD
@@ -125,6 +127,26 @@ Bước 2: Đánh giá $M$
 - $\dfrac{7}{2|x+1|+5}\le\dfrac{7}{5}$ (cùng tử dương, mẫu lớn hơn)
 - Dấu "$=$" xảy ra khi $|x+1|=0$, tức $x=-1$
 Vậy giá trị lớn nhất của $M$ là $\dfrac{7}{5}$ khi $x=-1$.
+
+##VD
+Tìm giá trị nhỏ nhất của các biểu thức sau:
+a) $C=\left|x+\dfrac{1}{2}\right|-x+3$
+b) $E=\dfrac{x^2+5}{x^2+7}$
+c) $F=\dfrac{\sqrt{x}+2022}{\sqrt{x}+2023}$
+Bài giải:
+Bước 1: Ý a
+- $\left|x+\dfrac{1}{2}\right|\ge x+\dfrac{1}{2}$ $\Rightarrow C\ge x+\dfrac{1}{2}-x+3=\dfrac{7}{2}$
+- Dấu "$=$" xảy ra khi $x+\dfrac{1}{2}\ge0$, tức $x\ge-\dfrac{1}{2}$
+Bước 2: Ý b
+- $E=\dfrac{(x^2+7)-2}{x^2+7}=1-\dfrac{2}{x^2+7}$
+- $x^2+7\ge7$ $\Rightarrow\dfrac{2}{x^2+7}\le\dfrac{2}{7}$ $\Rightarrow E\ge1-\dfrac{2}{7}=\dfrac{5}{7}$
+- Dấu "$=$" xảy ra khi $x=0$
+Bước 3: Ý c
+- Điều kiện: $x\ge0$
+- $F=\dfrac{(\sqrt{x}+2023)-1}{\sqrt{x}+2023}=1-\dfrac{1}{\sqrt{x}+2023}$
+- $\sqrt{x}+2023\ge2023$ $\Rightarrow\dfrac{1}{\sqrt{x}+2023}\le\dfrac{1}{2023}$ $\Rightarrow F\ge1-\dfrac{1}{2023}=\dfrac{2022}{2023}$
+- Dấu "$=$" xảy ra khi $x=0$
+Vậy giá trị nhỏ nhất của $C$ là $\dfrac{7}{2}$ khi $x\ge-\dfrac{1}{2}$; của $E$ là $\dfrac{5}{7}$ khi $x=0$; của $F$ là $\dfrac{2022}{2023}$ khi $x=0$.
 
 ### 2.2. Bất đẳng thức $|a|+|b|\ge|a+b|$
 
@@ -184,6 +206,17 @@ Bước 2: Hai vế cùng bằng $5$
 - $|y-3|=0$ $\Rightarrow y=3$
 - $(2x+6)^2=0$ $\Rightarrow x=-3$
 Vậy $x=-3$; $y=3$.
+
+##VD
+Tìm các cặp số nguyên $x$, $y$ thoả mãn: $|x-5|+|1-x|=\dfrac{12}{|y+1|+3}$
+Bài giải:
+Bước 1: Đánh giá hai vế
+- Vế trái: $|x-5|+|1-x|\ge|x-5+1-x|=4$; dấu "$=$" khi $(x-5).(1-x)\ge0$, tức $1\le x\le5$
+- Vế phải: $|y+1|+3\ge3$ $\Rightarrow\dfrac{12}{|y+1|+3}\le4$; dấu "$=$" khi $y=-1$
+Bước 2: Hai vế cùng bằng $4$
+- $y=-1$
+- $1\le x\le5$, $x$ là số nguyên $\Rightarrow x\in\{1;2;3;4;5\}$
+Vậy $y=-1$ và $x\in\{1;2;3;4;5\}$.
 
 ### 2.4. Xét dấu của $x$ để bỏ dấu giá trị tuyệt đối
 
@@ -265,6 +298,7 @@ Vậy a) $(x;y)\in\{(1;4);(0;-7);(4;-11);(-3;8)\}$; b) $(x;y)\in\{(2;1);(0;7);(4
 ##TC
 $\dfrac{x+a}{x+b}=1+\dfrac{a-b}{x+b}$. Với $x$ nguyên: phân thức có giá trị nguyên khi $x+b$ là ước của $a-b$.
 Cách dùng: tách phần nguyên; liệt kê các ước của tử; chọn ước cho giá trị nhỏ nhất (lớn nhất).
+Hệ số của biến ở tử khác ở mẫu: viết tử thành bội của mẫu cộng một số, ví dụ $10n+7=2.(5n-1)+9$.
 
 ##VD
 a) Cho $P=\dfrac{x+2}{x-3}$. Tìm $x$ nguyên để $P$ có giá trị nguyên nhỏ nhất.
@@ -277,6 +311,21 @@ Bước 2: Ý b
 - $P=1+\dfrac{3}{x-2}$; $P$ nguyên khi $x-2\in\{1;-1;3;-3\}$
 - $\dfrac{3}{x-2}$ lớn nhất bằng $3$ khi $x-2=1$ $\Rightarrow x=3$, $P=4$
 Vậy a) $x=2$ (khi đó $P=-4$); b) $x=3$ (khi đó $P=4$).
+
+##VD
+Tìm các số tự nhiên $n$ để các biểu thức sau nhận giá trị nguyên:
+a) $A=\dfrac{10n+7}{5n-1}$
+b) $B=\dfrac{1-6n}{2n-3}$
+Bài giải:
+Bước 1: Ý a
+- $A=\dfrac{2.(5n-1)+9}{5n-1}=2+\dfrac{9}{5n-1}$
+- $A$ nguyên khi $5n-1\in\{1;-1;3;-3;9;-9\}$
+- $5n\in\{2;0;4;-2;10;-8\}$, $n$ là số tự nhiên $\Rightarrow n\in\{0;2\}$
+Bước 2: Ý b
+- $B=\dfrac{-3.(2n-3)-8}{2n-3}=-3-\dfrac{8}{2n-3}$
+- $B$ nguyên khi $2n-3$ là ước của $8$; $2n-3$ là số lẻ $\Rightarrow2n-3\in\{1;-1\}$
+- $2n\in\{4;2\}$ $\Rightarrow n\in\{2;1\}$
+Vậy a) $n\in\{0;2\}$; b) $n\in\{1;2\}$.
 
 ### 3.5. Chia hết: ghép nhóm các số hạng
 
@@ -355,11 +404,11 @@ Vậy $1<M<2$ nên $M$ không là số nguyên.
 ##VD
 Cho các số nguyên dương $a$, $b$, $c$ thỏa mãn $a+b+c=2025$. Chứng minh rằng giá trị của biểu thức sau không phải là một số nguyên: $A=\dfrac{a}{2025-c}+\dfrac{b}{2025-a}+\dfrac{c}{2025-b}$
 Bài giải:
-Bước 1: Đưa về câu 22
+Bước 1: Đưa về câu 25
 - $2025-c=a+b$; $2025-a=b+c$; $2025-b=c+a$
 - $A=\dfrac{a}{a+b}+\dfrac{b}{b+c}+\dfrac{c}{c+a}$
 Bước 2: Kẹp $A$ giữa hai số nguyên liên tiếp
-- $a,b,c>0$ $\Rightarrow1<A<2$ (câu 22)
+- $a,b,c>0$ $\Rightarrow1<A<2$ (câu 25)
 Vậy $A$ không phải là số nguyên.
 
 ### 4.2. Sắp thứ tự các số để chặn giá trị
