@@ -45,6 +45,9 @@ Bước 3: Tìm giá trị lớn nhất, nhỏ nhất và kết luận
 - Suy ra $L\le8988$, dấu "$=$" khi $x=6$.
 Vậy nên thêm $6$ xe, lợi nhuận lớn nhất $8988$ nghìn đồng một ngày.
 
+##CY
+Dấu "$=$" của tam thức rơi đúng giữa hai số tự nhiên liên tiếp (ví dụ $x=6{,}5$) thì hai số hai bên ($x=6$ và $x=7$) cho cùng một giá trị lớn nhất: trả lời cả hai. Đề hỏi "ít nhất" hoặc "nhiều nhất" thì chọn số tương ứng.
+
 ### 5.3. Chi phí lắp đặt tăng theo số máy, chi phí thời gian giảm — tìm số máy
 
 ##VD
@@ -95,6 +98,9 @@ Bước 3: Tìm giá trị lớn nhất, nhỏ nhất và kết luận
 - $S=882-2(x-21)^2\le882$.
 - Dấu "$=$" xảy ra khi $x=21$, khi đó cạnh kia dài $84-42=42$ (m).
 Vậy vườn có kích thước $21$ m $\times$ $42$ m, diện tích lớn nhất $882\ \text{m}^2$.
+
+##CY
+Ẩn có thêm điều kiện (ví dụ tường chỉ dài $30$ m nên $84-2x\le30$, tức $x\ge27$) mà giá trị làm dấu "$=$" không thoả mãn thì tam thức không đạt được giá trị đó. Làm như mục 5.2: thử giá trị ở biên của điều kiện ($x=27$) rồi xét hiệu.
 
 ### 5.6. Biết diện tích — tìm kích thước để chu vi, vật liệu nhỏ nhất
 
@@ -225,6 +231,25 @@ Bước 3: Tìm giá trị lớn nhất, nhỏ nhất và kết luận
 - Dấu "$=$" xảy ra khi $\begin{cases}x+2y=100\\2x+y=80\end{cases}\Rightarrow\begin{cases}x=20\\y=40\end{cases}$
 Vậy sản xuất $20$ kg loại I và $40$ kg loại II, lãi lớn nhất $2000$ nghìn đồng.
 
+##VD
+Một gia đình cần ít nhất $900$ đơn vị protein và $400$ đơn vị lipit mỗi ngày. Mỗi kg thịt bò chứa $800$ đơn vị protein, $200$ đơn vị lipit, giá $250$ nghìn đồng; mỗi kg thịt lợn chứa $600$ đơn vị protein, $400$ đơn vị lipit, giá $160$ nghìn đồng. Gia đình mua nhiều nhất $1{,}6$ kg thịt bò và $1{,}1$ kg thịt lợn. Mua mỗi loại bao nhiêu kg để chi phí ít nhất?
+Bài giải:
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi số kg thịt bò và thịt lợn là $x$ và $y$ ($0\le x\le1{,}6$; $0\le y\le1{,}1$).
+- Từ đề bài: $\begin{cases}800x+600y\ge900\\200x+400y\ge400\end{cases}\Leftrightarrow\begin{cases}4x+3y\ge4{,}5\\x+2y\ge2\end{cases}$
+Bước 2: Biểu diễn đại lượng cần tìm lớn nhất, nhỏ nhất theo ẩn
+- Chi phí: $C=250x+160y$ (nghìn đồng).
+- Tách theo hai điều kiện protein, lipit: $250x+160y=a(4x+3y)+b(x+2y)$ với $\begin{cases}4a+b=250\\3a+2b=160\end{cases}\Rightarrow a=68,\ b=-22$.
+- $b<0$ nên không thay được giới hạn "$\ge$" của điều kiện lipit; đổi sang tách theo điều kiện protein và $y\le1{,}1$: $C=62{,}5(4x+3y)-27{,}5y$.
+Bước 3: Tìm giá trị lớn nhất, nhỏ nhất và kết luận
+- $4x+3y\ge4{,}5$ và $y\le1{,}1$ nên $C\ge62{,}5\cdot4{,}5-27{,}5\cdot1{,}1=251$.
+- Dấu "$=$" xảy ra khi $\begin{cases}4x+3y=4{,}5\\y=1{,}1\end{cases}\Rightarrow\begin{cases}x=0{,}3\\y=1{,}1\end{cases}$
+- Kiểm tra điều kiện chưa dùng: $x+2y=2{,}5\ge2$ và $0\le0{,}3\le1{,}6$ (thoả mãn).
+Vậy mua $0{,}3$ kg thịt bò và $1{,}1$ kg thịt lợn, chi phí ít nhất $251$ nghìn đồng.
+
+##CY
+Tìm nhỏ nhất thì điều kiện "$\ge$" phải đi với hệ số dương, điều kiện "$\le$" đi với hệ số âm (tìm lớn nhất thì ngược lại). Tách ra hệ số sai dấu thì đổi sang cặp điều kiện khác, và luôn kiểm tra giá trị tìm được với các điều kiện chưa dùng.
+
 ### 5.13. Hai ẩn nguyên — đưa chi phí về một ẩn rồi xét giá trị nguyên
 
 ##VD
@@ -240,3 +265,54 @@ Bước 3: Tìm giá trị lớn nhất, nhỏ nhất và kết luận
 - $y=0$: $7x=129$, không có $x$ nguyên.
 - $y=1$: $7x=119$, được $x=17$.
 Vậy thuê $17$ xe $35$ chỗ và $1$ xe $50$ chỗ, chi phí ít nhất $64{,}7$ triệu đồng.
+
+### 5.14. Hình chữ nhật trong nửa hình tròn — diện tích lớn nhất
+
+[HÌNH: hcn-nua-tron]
+
+##VD
+Từ một miếng bìa hình nửa hình tròn tâm $O$, bán kính $10$ cm, cắt một hình chữ nhật $ABCD$ có cạnh $AB$ nằm trên đường kính, hai đỉnh $C$, $D$ nằm trên nửa đường tròn. Tính độ dài $AB$ để diện tích hình chữ nhật lớn nhất.
+Bài giải:
+Bước 1: Gọi ẩn và đặt điều kiện
+- $OD=OC=10$, $AD=BC$ nên $\triangle OAD=\triangle OBC$ (cạnh huyền – cạnh góc vuông), suy ra $OA=OB$.
+- Gọi $OB=x$ (cm), $0<x<10$.
+Bước 2: Biểu diễn đại lượng cần tìm lớn nhất, nhỏ nhất theo ẩn
+- $\triangle OBC$ vuông tại $B$: $BC=\sqrt{100-x^2}$ (Pythagore).
+- Diện tích: $S=AB\cdot BC=2x\sqrt{100-x^2}$.
+Bước 3: Tìm giá trị lớn nhất, nhỏ nhất và kết luận
+- Với mọi $a$, $b$: $(a-b)^2\ge0$ nên $2ab\le a^2+b^2$, dấu "$=$" khi $a=b$.
+- $S=2\cdot x\cdot\sqrt{100-x^2}\le x^2+(100-x^2)=100$.
+- Dấu "$=$" xảy ra khi $x=\sqrt{100-x^2}$, hay $x^2=50$, $x=5\sqrt2$.
+Vậy $AB=10\sqrt2$ cm, diện tích lớn nhất $100\ \text{cm}^2$.
+
+### 5.15. Cắt một sợi dây uốn thành nhiều hình — tổng diện tích nhỏ nhất
+
+##TC
+Tổng độ dài các đoạn dây không đổi, tổng diện tích là tổng các bình phương: đưa về một ẩn rồi hoàn thành bình phương. Các hình cùng loại thì tổng diện tích nhỏ nhất khi các đoạn dây bằng nhau.
+
+##VD
+Dùng hết một sợi dây thép dài $7$ m để uốn thành một hình vuông và một hình chữ nhật có chiều rộng bằng $\dfrac13$ chiều dài. Tìm cạnh hình vuông để tổng diện tích hai hình nhỏ nhất.
+Bài giải:
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi cạnh hình vuông là $x$ (m), chiều rộng hình chữ nhật là $y$ (m), chiều dài là $3y$ (m) ($x,y>0$).
+- Dùng hết $7$ m dây: $4x+2(y+3y)=7$, suy ra $y=\dfrac{7-4x}{8}$ ($0<x<1{,}75$).
+Bước 2: Biểu diễn đại lượng cần tìm lớn nhất, nhỏ nhất theo ẩn
+- Tổng diện tích: $S=x^2+3y^2=x^2+\dfrac{3(7-4x)^2}{64}=\dfrac{112x^2-168x+147}{64}$.
+Bước 3: Tìm giá trị lớn nhất, nhỏ nhất và kết luận
+- $S=\dfrac{112(x-0{,}75)^2+84}{64}\ge\dfrac{84}{64}=\dfrac{21}{16}$.
+- Dấu "$=$" xảy ra khi $x=0{,}75$ (thoả mãn điều kiện).
+Vậy cạnh hình vuông là $0{,}75$ m, tổng diện tích nhỏ nhất $\dfrac{21}{16}\ \text{m}^2$.
+
+##VD
+Cắt một đoạn dây dài $60$ cm thành $3$ đoạn, uốn mỗi đoạn thành một hình vuông. Chia đoạn dây thế nào để tổng diện tích ba hình vuông nhỏ nhất?
+Bài giải:
+Bước 1: Gọi ẩn và đặt điều kiện
+- Gọi độ dài ba đoạn là $a$, $b$, $c$ (cm) ($a,b,c>0$), $a+b+c=60$.
+Bước 2: Biểu diễn đại lượng cần tìm lớn nhất, nhỏ nhất theo ẩn
+- Cạnh ba hình vuông: $\dfrac a4$, $\dfrac b4$, $\dfrac c4$ (cm).
+- Tổng diện tích: $S=\dfrac{a^2+b^2+c^2}{16}$.
+Bước 3: Tìm giá trị lớn nhất, nhỏ nhất và kết luận
+- $3(a^2+b^2+c^2)-(a+b+c)^2=(a-b)^2+(b-c)^2+(c-a)^2\ge0$.
+- Suy ra $a^2+b^2+c^2\ge\dfrac{60^2}{3}=1200$, nên $S\ge75$.
+- Dấu "$=$" xảy ra khi $a=b=c=20$.
+Vậy chia thành ba đoạn bằng nhau, mỗi đoạn $20$ cm; tổng diện tích nhỏ nhất $75\ \text{cm}^2$.

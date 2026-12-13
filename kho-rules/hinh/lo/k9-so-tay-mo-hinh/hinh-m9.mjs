@@ -57,15 +57,15 @@ function dung(tren = 30) {
   h.ten([A[0], tren], 'x', { huong: 160 }).ten([B[0], tren], 'y', { huong: 20 })
   return h
 }
-function xong(h, tren = 30, trai = 18) {
+function xong(h, tren = 30, trai = 18, duoi = 232) {
   h.diem(A, 'A', { huong: 200 }).diem(B, 'B', { huong: -20 }).diem(O, 'O', { huong: -90 }).diem(C, 'C', { huong: 100 })
     .diem(D, 'D', { huong: 180 }).diem(E, 'E', { huong: 0 })
   const y0 = tren - 16
   const rong = 288 - trai
-  return h.svg([trai, y0, rong, 232 - y0], Math.round(380 * rong / 270), O, 15 * Math.max(1, rong / 270))   // tên điểm to theo bề rộng (Thùy 06/12)
+  return h.svg([trai, y0, rong, duoi - y0], Math.round(380 * rong / 270), O, 15 * Math.max(1, rong / 270))   // tên điểm to theo bề rộng (Thùy 06/12)
 }
 // tren = đỉnh hai tiếp tuyến (kéo lên khi có điểm cao như T); trai = mép trái khung (kéo sang khi có S nằm ngoài AB).
-const lop = (...buoc) => (tren = 30, trai = 18) => { const h = dung(tren); for (const b of buoc) b(h); return xong(h, tren, trai) }
+const lop = (...buoc) => (tren = 30, trai = 18, duoi = 232) => { const h = dung(tren); for (const b of buoc) b(h); return xong(h, tren, trai, duoi) }
 
 // ── các lớp giả thiết / vẽ thêm ──
 const tiepTuyenBang = (nD = 1, nE = 2, mau = XANH) => (h) => { gach(h, A, D, nD, mau); gach(h, D, C, nD, mau); gach(h, B, E, nE, mau); gach(h, E, C, nE, mau) }
@@ -153,3 +153,144 @@ export const HINH_M9 = {
 
 // Tự kiểm: giao AE ∩ BD phải là trung điểm CH (đúng mô hình) — lệch thì toạ độ sai.
 if (Math.hypot(IAE[0] - I[0], IAE[1] - I[1]) > 1e-6) throw new Error('hinh-m9: AE ∩ BD không trùng trung điểm CH — toạ độ sai')
+
+// ══ BỔ SUNG 13/12 — câu thêm vào Bài toán 1, 2, 4, 7 và Bài toán 8 – 11 mới (Thùy duyệt đề xuất từ Chuyên đề nâng cao Hình 9 cuối kì 1) ══
+const tru = (p, q) => [p[0] - q[0], p[1] - q[1]], vh = (u, v) => u[0] * v[0] + u[1] * v[1]
+const giao2 = (P, u) => { const t = -2 * vh(tru(P, O), u) / vh(u, u); return [P[0] + u[0] * t, P[1] + u[1] * t] }   // giao thứ hai của đường thẳng qua P ∈ (O) theo hướng u
+const chan = (P, a, b) => { const u = tru(b, a), t = vh(tru(P, a), u) / vh(u, u); return [a[0] + u[0] * t, a[1] + u[1] * t] }
+const keo = (p, q, k) => [q[0] + (q[0] - p[0]) * k, q[1] + (q[1] - p[1]) * k]   // kéo dài pq qua q thêm k lần độ dài
+const dai = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1])
+const goc = (d) => [O[0] + R * Math.cos(d * Math.PI / 180), O[1] - R * Math.sin(d * Math.PI / 180)]
+const C2 = [C[0], 2 * O[1] - C[1]]        // C′: đường thẳng CH cắt (O) lần nữa
+const ACBC = (h) => { h.doan(A, C).doan(B, C) }
+const veFde = (h) => { h.doan(C, F); h.diem(F, 'F', { huong: 180 }) }     // F cho trong câu hỏi (nét liền)
+const SOC = (h) => { h.doan(O, C); vuong(h, C, O, S) }
+
+// Hình không theo khung Ax – By: khung tự tính theo các điểm đã ghi.
+function tuDo(ve) {
+  const h = boHinh({ mau: XANH }), ds = []
+  ve(h, (...ps) => ds.push(...ps))
+  const xs = ds.map((p) => p[0]), ys = ds.map((p) => p[1])
+  const x0 = Math.min(...xs) - 26, y0 = Math.min(...ys) - 22, w = Math.max(...xs) - x0 + 26, cao = Math.max(...ys) - y0 + 26
+  return h.svg([x0, y0, w, cao], Math.round(380 * w / 270), O, 15 * Math.max(1, w / 270))
+}
+const ve = (...lops) => tuDo((h, ghi) => { for (const l of lops) l(h, ghi) })
+const nuaTron = (h, ghi) => { h.cung(O, R, Math.PI, 2 * Math.PI); h.doan(A, B, { day: 2 }); ghi(A, B, [O[0], O[1] - R]) }
+const tiaAx = (yTren) => (h, ghi) => { h.doan(A, [A[0], yTren]); vuong(h, A, B, [A[0], yTren]); h.ten([A[0], yTren], 'x', { huong: 160 }); ghi([A[0], yTren - 8]) }
+const tenABO = (h) => h.diem(A, 'A', { huong: 200 }).diem(B, 'B', { huong: -20 }).diem(O, 'O', { huong: -90 })
+
+// Bài toán 2, câu 12 – 13: đặt C ở 75° (ở vị trí chung 112° bốn điểm D, P, Q, M dính chùm, không đọc được).
+const C12 = goc(75), D12 = [A[0], A[1] - R * Math.tan(52.5 * Math.PI / 180)], E12 = [B[0], B[1] - R * Math.tan(37.5 * Math.PI / 180)]
+const M12 = giua(A, C12), P12 = giao2(B, tru(M12, B)), Q12 = cat(A, P12, O, D12)
+const bt2b = (h, ghi) => {
+  const yT = D12[1] - 28
+  nuaTron(h, ghi); tiaAx(yT)(h, ghi); h.doan(B, [B[0], yT]); vuong(h, B, A, [B[0], yT]); h.ten([B[0], yT], 'y', { huong: 20 })
+  h.doan(D12, E12, { day: 2 }).doan(O, D12).doan(A, C12).doan(B, P12); vuong(h, M12, A, O)
+  tenABO(h); h.diem(C12, 'C', { huong: 80 }).diem(D12, 'D', { huong: 180 }).diem(E12, 'E', { huong: 0 }).diem(M12, 'M', { huong: -60 }).diem(P12, 'P', { huong: 150 })
+  ghi(D12, E12)
+}
+
+// Bài toán 8: D ∈ Ax (AD = 1,5R), tiếp tuyến DC, đường vuông góc với AB tại O cắt tia BC tại N.
+const AD8 = 1.5 * R, PHI8 = 2 * Math.atan(AD8 / R)
+const D8 = [A[0], A[1] - AD8], C8 = [O[0] - R * Math.cos(PHI8), O[1] - R * Math.sin(PHI8)], N8 = [O[0], O[1] - AD8]
+const K8 = giua(O, D8), T8 = cat(D8, C8, O, N8), J8 = cat(D8, N8, O, C8), X8 = cat(O, D8, A, C8)
+const bt8 = (h, ghi) => {
+  nuaTron(h, ghi); tiaAx(D8[1] - 30)(h, ghi)
+  h.doan(D8, C8, { day: 2 }).doan(B, N8).doan(O, keo(O, N8, 0.12)); vuong(h, O, B, N8)
+  tenABO(h); h.diem(D8, 'D', { huong: 180 }).diem(C8, 'C', { huong: 60 }).diem(N8, 'N', { huong: 45 }); ghi(D8, keo(O, N8, 0.12))
+}
+// Bài toán 9: tiếp tuyến d tại C, AP ⊥ d, BQ ⊥ d, CH ⊥ AB.
+const Cd = [C[0] - (C[1] - O[1]), C[1] + (C[0] - O[0])]
+const P9 = chan(A, C, Cd), Q9 = chan(B, C, Cd), D9a = keo(Q9, P9, 0.16), D9b = keo(P9, Q9, 0.16), rC9 = dai(C, P9)
+const bt9 = (h, ghi) => {
+  nuaTron(h, ghi); h.doan(D9a, D9b, { day: 2 }).doan(A, P9).doan(B, Q9).doan(C, H)
+  vuong(h, P9, A, C); vuong(h, Q9, B, C); vuong(h, H, B, C)
+  tenABO(h); h.diem(C, 'C', { huong: 100 }).diem(P9, 'P', { huong: 150 }).diem(Q9, 'Q', { huong: 60 }).diem(H, 'H', { huong: -90 }); h.ten(D9b, 'd', { huong: 0 }); ghi(D9a, D9b)
+}
+// Bài toán 10: phân giác của góc CAx cắt nửa đường tròn tại K, cắt BC tại F; AC ∩ BK = I. (C ở 50°, K ở 115° ⇒ ∠KAC = ∠KAx = 32,5°.)
+const C10 = goc(50), K10 = goc(115), F10 = [2 * K10[0] - A[0], 2 * K10[1] - A[1]], I10 = cat(A, C10, B, K10), G10 = giua(F10, I10)
+const bt10 = (h, ghi) => {
+  nuaTron(h, ghi); tiaAx(F10[1] - 6)(h, ghi)
+  h.doan(A, C10).doan(A, F10).doan(B, F10).doan(B, K10)
+  tenABO(h); h.diem(C10, 'C', { huong: 20 }).diem(K10, 'K', { huong: 160 }).diem(F10, 'F', { huong: 60 }).diem(I10, 'I', { huong: -90 }); ghi(F10)
+}
+const vuongKC = (h) => { vuong(h, K10, A, B); vuong(h, C10, A, B) }
+// Bài toán 11: tam giác DOE vuông tại O, đường cao OC, đường tròn (O; OC), tiếp tuyến DA, đường kính AB — cùng toạ độ với Bài toán 1.
+const aPQ = R * R / (2 * rK2), P11 = [O[0] - Math.sqrt(R * R - aPQ * aPQ), O[1] - aPQ], Q11 = [O[0] + Math.sqrt(R * R - aPQ * aPQ), O[1] - aPQ]
+const bt11 = (h, ghi) => {
+  h.duongTron(O, R, { day: 2 }); h.doan(D, E, { day: 2 }).doan(O, D, { day: 2 }).doan(O, E, { day: 2 }).doan(O, C).doan(D, A).doan(A, B)
+  vuong(h, O, D, E); vuong(h, C, O, E); vuong(h, A, O, D)
+  h.diem(O, 'O', { huong: -90 }).diem(A, 'A', { huong: 200 }).diem(B, 'B', { huong: -20 }).diem(C, 'C', { huong: 100 }).diem(D, 'D', { huong: 180 }).diem(E, 'E', { huong: 0 })
+  ghi(D, E, [O[0] - R, O[1] + R], [O[0] + R, O[1] + R])
+}
+
+Object.assign(HINH_M9, {
+  // Câu 8 (△ACB ∽ △DOE): ∠ACB = ∠DOE = 90°, OD ⊥ AC.
+  'm9-bt1-c8': lop(ODOE, ACBC, (h) => { h.doan(O, C); vuong(h, C, A, B); vuong(h, O, D, E); vuong(h, M, A, O) })(),
+  // Câu 11 (đường tròn qua H, M, N đi qua O): T trung điểm OC, TM = TN = TH = TO.
+  'm9-bt2-c3': lop(MNgt, CHgt, vuongMN, (h) => h.doan(O, C), trungTuyen(O, C, [M, N, H], 'T'))(),
+  // Câu 12 (△ODP ∽ △OPM): OM·OD = OA² = OP².
+  'm9-bt2-c4': ve(bt2b, (h) => { h.doan(O, P12).doan(D12, P12); gach(h, O, A, 1); gach(h, O, P12, 1) }),
+  // Câu 13 (Q trung điểm DM): △AMQ vuông tại M, MP ⊥ AQ; △QDP ∽ △QAD.
+  'm9-bt2-c5': ve(bt2b, (h) => {
+    h.doan(A, Q12); h.doan(O, P12, { mau: DO, dut: true }).doan(D12, P12, { mau: DO, dut: true }); vuong(h, P12, A, B)
+    gach(h, Q12, D12, 2, DO); gach(h, Q12, M12, 2, DO); h.diem(Q12, 'Q', { huong: 60 })
+  }),
+  // Câu 18 (HC phân giác góc DHE): AD ∥ CH ∥ BE, △DAH ∽ △EBH.
+  'm9-bt4-c4': lop(tiepTuyenBang(), CHgt, (h) => { h.doan(H, D).doan(H, E) })(),
+  // Câu 19 (D trung điểm AF): △ACF vuông tại C, DA = DC ⇒ DC = DF.
+  'm9-bt4-c5': lop(ACBC, veFde, (h) => { vuong(h, C, A, F); gach(h, A, D, 1); gach(h, D, C, 1); gach(h, D, F, 1, DO) })(),
+  // Câu 20 (CF·CB = AH·AB): AC là đường cao của △ABF và CH là đường cao của △ACB.
+  'm9-bt4-c6': lop(ACBC, veFde, CHgt, (h) => vuong(h, C, A, F))(),
+  // Câu 21 (chu vi △OCH lớn nhất).
+  'm9-bt4-c7': lop(CHgt, (h) => h.doan(O, C))(),
+  // Câu 30 (SC² = SA·SB): △SCO vuông tại C.
+  'm9-bt7-c3': lop(veS, SOC)(30, S[0] - 22),
+  // Câu 31 (SA·HB = SB·HA): CH là đường cao của △SCO.
+  'm9-bt7-c4': lop(veS, SOC, CHgt)(30, S[0] - 22),
+  // Câu 32 (SC′ là tiếp tuyến): C′ đối xứng với C qua AB.
+  'm9-bt7-c5': lop(veS, SOC, CHgt, (h) => {
+    h.cung(O, R, 0, Math.PI, { day: 1.4 }); h.doan(H, C2)
+    h.doan(S, C2, { mau: DO, dut: true }).doan(O, C2, { mau: DO, dut: true }); vuong(h, C2, O, S, DO); h.diem(C2, "C'", { huong: -90 })
+  })(30, S[0] - 22, C2[1] + 34),
+  // Bài toán 8.
+  'm9-bt8-c1': ve(bt8, (h) => { h.doan(O, D8).doan(A, C8); vuong(h, X8, A, O, DO); vuong(h, C8, A, B); gach(h, D8, A, 1); gach(h, D8, C8, 1) }),
+  'm9-bt8-c2': ve(bt8, (h) => { h.doan(O, D8).doan(D8, N8); gach(h, O, A, 1); gach(h, O, B, 1); gach(h, O, D8, 2, DO); gach(h, B, N8, 2, DO) }),
+  'm9-bt8-c3': ve(bt8, (h) => { h.doan(D8, N8); gach(h, D8, N8, 1); gach(h, O, A, 1); gach(h, O, B, 1); vuong(h, N8, O, D8, DO); vuong(h, D8, A, N8, DO) }),
+  'm9-bt8-c4': ve(bt8, (h) => { h.doan(O, D8).doan(D8, N8).doan(O, C8); gach(h, D8, A, 1); gach(h, D8, C8, 1); gach(h, O, N8, 1) }),
+  'm9-bt8-c5': ve(bt8, (h, ghi) => {
+    h.doan(O, D8).doan(A, N8).doan(D8, J8).doan(O, J8); vuong(h, C8, O, D8); vuong(h, N8, O, D8)
+    h.doan(J8, K8, { mau: DO, dut: true }); h.diem(K8, 'K', { huong: 200 }).diem(T8, 'T', { huong: 160 }).diem(J8, 'J', { huong: 45 }); ghi(J8)
+  }),
+  // Bài toán 9.
+  'm9-bt9-c1': ve(bt9, (h) => h.doan(A, C), trungTuyen(A, C, [H, P9], 'T')),
+  'm9-bt9-c2': ve(bt9, (h) => { h.doan(O, C); gach(h, O, A, 1); gach(h, O, B, 1); gach(h, C, P9, 2, DO); gach(h, C, Q9, 2, DO) }),
+  'm9-bt9-c3': ve(bt9, (h) => { h.doan(O, C).doan(A, C); gach(h, O, A, 1); gach(h, O, C, 1); gach(h, C, P9, 2, DO); gach(h, C, H, 2, DO) }),
+  'm9-bt9-c4': ve(bt9, (h, ghi) => { h.duongTron(C, rC9, { mau: DO, dut: true }); gach(h, C, P9, 2); gach(h, C, Q9, 2); gach(h, C, H, 2); ghi([C[0] - rC9, C[1] - rC9]) }),
+  'm9-bt9-c5': ve(bt9, (h) => h.doan(O, C)),
+  // Bài toán 10.
+  'm9-bt10-c1': ve(bt10, vuongKC, trungTuyen(F10, I10, [K10, C10], 'G')),
+  'm9-bt10-c2': ve(bt10, vuongKC),
+  'm9-bt10-c3': ve(bt10, (h) => { vuong(h, K10, A, B); h.doan(O, K10, { mau: DO, dut: true }); gach(h, A, K10, 2); gach(h, K10, F10, 2); gach(h, O, A, 1); gach(h, O, B, 1) }),
+  'm9-bt10-c4': ve(bt10, vuongKC, (h) => { const X = [F10[0], O[1]]; h.doan(F10, X, { mau: DO, dut: true }); vuong(h, X, B, F10, DO) }),
+  'm9-bt10-c5': ve(bt10, (h, ghi) => { h.cung(B, 2 * R, Math.PI, 1.5 * Math.PI, { mau: DO, day: 1.4 }); h.doan(B, [B[0], B[1] - 2 * R - 14]); ghi([B[0], B[1] - 2 * R - 14]) }),
+  // Bài toán 11.
+  'm9-bt11-c1': tuDo((h, ghi) => { bt11(h, ghi); h.doan(B, E, { mau: DO }); vuong(h, B, O, E, DO); gach(h, O, C, 1); gach(h, O, B, 1) }),
+  'm9-bt11-c2': tuDo((h, ghi) => { bt11(h, ghi); h.doan(A, C); vuong(h, M, A, O); h.diem(M, 'M') }),
+  'm9-bt11-c3': tuDo((h, ghi) => {
+    bt11(h, ghi); h.doan(B, E); vuong(h, B, O, E); h.duongTron(K2, rK2, { day: 1.4 }); h.doan(P11, Q11)
+    h.doan(O, K2, { mau: DO, dut: true }); vuong(h, O, B, K2, DO); h.diem(K2, 'K', { mau: DO, huong: 60 }).diem(P11, 'P', { huong: 180 }).diem(Q11, 'Q', { huong: 0 })
+    ghi([K2[0] - rK2, K2[1] - rK2], [K2[0] + rK2, K2[1] - rK2])
+  }),
+})
+
+// Tự kiểm phần bổ sung — lệch thì toạ độ sai.
+const gan = (p, q, ten) => { if (dai(p, q) > 1e-6) throw new Error('hinh-m9 (bổ sung): ' + ten) }
+gan(Q12, giua(D12, M12), 'Q không là trung điểm DM')
+gan(chan(D12, C12, E12), D12, 'câu 12 – 13: D không nằm trên tiếp tuyến tại C')
+if (Math.abs(vh(tru(D12, C12), tru(O, C12))) > 1e-6) throw new Error('hinh-m9 (bổ sung): câu 12 – 13 — DC không vuông góc với OC')
+gan(cat(B, C8, O, N8), N8, 'Bài toán 8: tia BC không qua N')
+gan(chan(K8, J8, T8), K8, 'Bài toán 8: J, T, K không thẳng hàng')
+gan(chan(F10, B, C10), F10, 'Bài toán 10: F không nằm trên BC')
+gan(C, giua(P9, Q9), 'Bài toán 9: C không là trung điểm PQ')
+if (Math.abs(dai(K2, P11) - rK2) > 1e-6) throw new Error('hinh-m9 (bổ sung): Bài toán 11 — P không thuộc đường tròn đường kính DE')
