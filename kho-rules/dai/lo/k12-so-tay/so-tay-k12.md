@@ -60,12 +60,37 @@ Thể tích chất lỏng có diện tích mặt thoáng $S(x)$ ở độ cao $x
 Hình giới hạn bởi $y=f(x)$, $y=g(x)$, $x=a$, $x=b$: $S=\displaystyle\int_a^b|f(x)-g(x)|\,dx$.
 Hình giới hạn bởi $x=f(y)$, $x=g(y)$, $y=c$, $y=d$: $S=\displaystyle\int_c^d|f(y)-g(y)|\,dy$.
 Hình có tính đối xứng: tính một phần rồi nhân lên.
+
+### 1.5. Thể tích vật thể theo thiết diện
+
+##TC
+Vật thể nằm giữa hai mặt phẳng vuông góc với $Ox$ tại $x=a$, $x=b$; thiết diện tại $x$ có diện tích $S(x)$: $V=\displaystyle\int_a^b S(x)\,dx$.
+Cách làm: chọn trục $Ox$ vuông góc với các thiết diện đã biết hình dạng, viết kích thước thiết diện theo $x$, tính $S(x)$ rồi lấy tích phân.
+Tam giác đều cạnh $a$: $S=\dfrac{\sqrt{3}}{4}a^2$. Lục giác đều cạnh $a$: $S=\dfrac{3\sqrt{3}}{2}a^2$. Hình vuông cạnh $a$: $S=a^2$.
+Hình giới hạn bởi parabol và dây cung dài $d$, đỉnh parabol cách dây một khoảng $h$: $S=\dfrac{2}{3}dh$.
+Đường tròn $x^2+y^2=R^2$: dây cung vuông góc với $Ox$ tại $x$ dài $2\sqrt{R^2-x^2}$.
+Elip $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$: dây cung vuông góc với $Ox$ tại $x$ dài $\dfrac{2b}{a}\sqrt{a^2-x^2}$.
+Hai dải song song có bề rộng $d_1$, $d_2$ cắt nhau theo góc $\alpha$: phần chung là hình bình hành, $S=\dfrac{d_1d_2}{\sin\alpha}$.
+Hai hình tròn bán kính $r$, $R$, tâm cách nhau $d$: phần chung có diện tích
+$S=r^2\arccos\alpha+R^2\arccos\beta-\dfrac{1}{2}\sqrt{(r+R-d)(d+r-R)(d-r+R)(d+r+R)}$,
+với $\alpha=\dfrac{d^2+r^2-R^2}{2dr}$, $\beta=\dfrac{d^2+R^2-r^2}{2dR}$.
+Vật thể có thiết diện không đổi (lăng trụ): $V=S_{\text{đáy}}\cdot h$.
+Hồ có mặt nước là miền $0\le y\le f(x)$, $a\le x\le b$, độ sâu tại hoành độ $x$ là $h(x)$: $V=\displaystyle\int_a^b h(x)\,f(x)\,dx$.
+
+##CY
+Tích phân khó lấy nguyên hàm (chứa căn, arccos, …): bấm máy tính tích phân, chỉ làm tròn ở kết quả cuối.
+
+### 1.6. Khối tròn xoay
+
+##TC
+Thiết diện vuông góc với trục là hình tròn bán kính $R(x)$: $V=\pi\displaystyle\int_a^b R^2(x)\,dx$.
+Mực chất lỏng cao $h$ (tính từ đáy $x=0$): $V(h)=\pi\displaystyle\int_0^h R^2(x)\,dx$.
 Quay hình giới hạn bởi $y=f(x)$, $y=0$, $x=a$, $x=b$ quanh $Ox$: $V=\pi\displaystyle\int_a^b f^2(x)\,dx$.
 Quay hình giới hạn bởi $x=g(y)$, $x=0$, $y=c$, $y=d$ quanh $Oy$: $V=\pi\displaystyle\int_c^d g^2(y)\,dy$.
-Vật thể có diện tích thiết diện $S(x)$: $V=\displaystyle\int_a^b S(x)\,dx$.
 Phần nằm giữa $y=f(x)$ và $y=g(x)$ ($0\le g\le f$) quay quanh $Ox$: $V=\pi\displaystyle\int_a^b\left(f^2(x)-g^2(x)\right)dx$.
+Khối cầu bán kính $R$: $V=\dfrac{4}{3}\pi R^3$.
 
-### 1.5. Phương pháp toạ độ trong không gian
+### 1.7. Phương pháp toạ độ trong không gian
 
 ##TC
 Hình chiếu $H$ của $A$ lên $(P):ax+by+cz+d=0$: $H=A+t\vec{n}$ với $\vec{n}=(a;b;c)$; thay toạ độ $H$ vào $(P)$ để tìm $t$.
@@ -80,9 +105,10 @@ $\vec{u}_\Delta=\vec{u}_d-\dfrac{\vec{u}_d\cdot\vec{n}_\alpha}{|\vec{n}_\alpha|^
 Mặt phẳng $(P)$ chứa $d$ tạo với $(Q)$ góc nhỏ nhất khi $\vec{n}_P=\vec{n}_Q-\dfrac{\vec{n}_Q\cdot\vec{u}_d}{|\vec{u}_d|^2}\,\vec{u}_d$.
 Mặt phẳng cắt mặt cầu tâm $I$, bán kính $R$ theo đường tròn bán kính $r=\sqrt{R^2-d^2}$, với $d$ là khoảng cách từ $I$ đến mặt phẳng.
 
-### 1.6. Xác suất có điều kiện
+### 1.8. Xác suất có điều kiện
 
 ##TC
+$P(A|B)=\dfrac{P(AB)}{P(B)}$; $P(\overline{A}|B)=1-P(A|B)$.
 $P(A)=P(B)\cdot P(A|B)+P(\overline{B})\cdot P(A|\overline{B})$.
 $P(A)=P(B_1)P(A|B_1)+\ldots+P(B_k)P(A|B_k)$ với $B_1,\ldots,B_k$ đôi một xung khắc, hợp lại là biến cố chắc chắn.
 $P(B|A)=\dfrac{P(B)\cdot P(A|B)}{P(A)}$, với $P(A)$ tính bằng công thức xác suất toàn phần.
@@ -675,7 +701,9 @@ Vậy chọn A.
 [HÌNH: c45-van-toc]
 
 ##VD
-Khảo sát chuyển động của xe khách A trong $30$ phút trên một quãng đường ta thu được kết quả: vận tốc $v$ (m/phút) của xe khách theo thời gian $t$ (phút) được biểu diễn bởi hàm số $v(t)=\begin{cases}100t,&0\le t\le10\\20t+800,&10<t\le20\\-10t+1400,&20<t\le30\end{cases}$. Tính vận tốc trung bình của xe khách trong $30$ phút đã khảo sát (kết quả làm tròn đến hàng đơn vị).
+Khảo sát chuyển động của xe khách A trong $30$ phút trên một quãng đường ta thu được kết quả: vận tốc $v$ (m/phút) của xe khách theo thời gian $t$ (phút) được biểu diễn bởi hàm số
+$v(t)=\begin{cases}100t,&0\le t\le10\\20t+800,&10<t\le20\\-10t+1400,&20<t\le30\end{cases}$
+Tính vận tốc trung bình của xe khách trong $30$ phút đã khảo sát (kết quả làm tròn đến hàng đơn vị).
 Bài giải:
 Quãng đường trong $30$ phút: $s=\displaystyle\int_0^{30}v(t)\,dt$
 $=\displaystyle\int_0^{10}100t\,dt+\int_{10}^{20}(20t+800)\,dt$
@@ -810,6 +838,197 @@ $S=4\pi+2\displaystyle\int_{2\sqrt{2}}^{8}\left(\dfrac{y^2}{2}-4\right)dy=4\pi+\
 Chi phí: $134{,}32\cdot0{,}24\approx32{,}2$ (triệu đồng).
 Vậy chi phí lát gạch khoảng $32{,}2$ triệu đồng.
 
+### 2.5. Thể tích vật thể theo thiết diện
+
+[ẢNH: T1120000001134]
+
+##VD
+Một khối gỗ có chiều cao $2$ mét được đặt trên mặt đất. Nếu cắt khối gỗ bởi một mặt phẳng nằm ngang và cách mặt đất $x$ mét ($0\le x\le 2$) thì được mặt cắt là một hình chữ nhật có chiều dài $5$ mét và chiều rộng bằng $\left(0,5\right)^{x}$ mét (xem hình dưới). Thể tích của khối gỗ đó bằng bao nhiêu mét khối (Kết quả làm tròn đến hàng phần chục)?
+Bài giải:
+Mặt cắt cách mặt đất $x$ m là hình chữ nhật $5\times(0{,}5)^x$ nên $S(x)=5\cdot(0{,}5)^x$.
+$V=\displaystyle\int_0^2 5\cdot(0{,}5)^x\,dx=\left.\dfrac{5\cdot(0{,}5)^x}{\ln0{,}5}\right|_0^2$
+$=\dfrac{5\cdot(0{,}25-1)}{-\ln2}=\dfrac{3{,}75}{\ln2}\approx5{,}41$.
+Vậy thể tích khối gỗ xấp xỉ $5{,}4\ \text{m}^3$.
+
+[ẢNH: T1120000001244]
+
+##VD
+Một chiếc lều mái vòm có hình dạng như hình dưới đây. Nếu cắt lều bằng mặt phẳng song song với mặt đáy một khoảng $x$ (mét) ($0\le x\le 3$) thì được hình chữ nhật có các kích thước lần lượt là $x$ và $\sqrt{9-x^{2}}$. Thể tích cái lều bằng bao nhiêu (đơn vị $m^{3}$)?
+Bài giải:
+Mặt cắt là hình chữ nhật $x\times\sqrt{9-x^2}$ nên $S(x)=x\sqrt{9-x^2}$.
+$V=\displaystyle\int_0^3x\sqrt{9-x^2}\,dx$. Đặt $u=9-x^2$ thì $x\,dx=-\dfrac{1}{2}du$.
+$V=\dfrac{1}{2}\displaystyle\int_0^9\sqrt{u}\,du=\dfrac{1}{2}\cdot\left.\dfrac{2}{3}u\sqrt{u}\right|_0^9=\dfrac{1}{3}\cdot27=9$.
+Vậy thể tích cái lều là $9\ \text{m}^3$.
+
+[ẢNH: T1120000002880]
+
+##VD
+Một bình chứa nước có hình dạng như hình sau. Biết rằng khi nước trong bình có chiều cao $x$ (dm) ($0\le x\le 4$) thì mặt nước là hình vuông có cạnh $\sqrt{2+\dfrac{x^{2}}{4}}$ (dm). Tính dung tích của bình.
+Bài giải:
+Mặt nước là hình vuông cạnh $\sqrt{2+\dfrac{x^2}{4}}$ nên $S(x)=2+\dfrac{x^2}{4}$.
+$V=\displaystyle\int_0^4\left(2+\dfrac{x^2}{4}\right)dx=\left.\left(2x+\dfrac{x^3}{12}\right)\right|_0^4$
+$=8+\dfrac{16}{3}=\dfrac{40}{3}$.
+Vậy dung tích của bình là $\dfrac{40}{3}\ \text{dm}^3\approx13{,}33$ lít.
+
+[ẢNH: T1120000002683]
+
+##VD
+Cho khối $V$ có đáy là miền phẳng bị giới hạn bởi: đồ thị hàm số $y=3x+\dfrac{2}{x}$, $x>0$; trục $Ox$; hai đường thẳng $x=1$ và $x=2$. Khi đó, mỗi tiết diện của khối $V$ cắt bởi mặt phẳng vuông góc với trục $Ox$ đều là một tam giác đều. Hỏi thể tích của khối $V$ bằng bao nhiêu? (làm tròn kết quả đến hàng đơn vị)
+Bài giải:
+Tiết diện tại $x$ là tam giác đều cạnh $3x+\dfrac{2}{x}$:
+$S(x)=\dfrac{\sqrt{3}}{4}\left(3x+\dfrac{2}{x}\right)^2=\dfrac{\sqrt{3}}{4}\left(9x^2+12+\dfrac{4}{x^2}\right)$.
+$V=\dfrac{\sqrt{3}}{4}\displaystyle\int_1^2\left(9x^2+12+\dfrac{4}{x^2}\right)dx$
+$=\dfrac{\sqrt{3}}{4}\left.\left(3x^3+12x-\dfrac{4}{x}\right)\right|_1^2$
+$=\dfrac{\sqrt{3}}{4}\cdot(46-11)=\dfrac{35\sqrt{3}}{4}\approx15{,}16$.
+Vậy thể tích khối $V$ xấp xỉ $15$.
+
+[ẢNH: T1120000002914]
+
+##VD
+Một vật có kích thước và hình dáng như hình vẽ dưới đây. Đáy là hình tròn giới hạn bởi đường tròn $x^{2}+y^{2}=16$, cắt vật bởi các mặt phẳng vuông góc với trục $Ox$ ta được thiết diện là tam giác đều. Khi đó thể tích của vật thể có dạng $\dfrac{a\sqrt{3}}{b}$ với $\dfrac{a}{b}$ là phân số tối giản. Tính $S=a+b$.
+Bài giải:
+Thiết diện tại $x$ ($-4\le x\le4$) là tam giác đều có cạnh là dây cung $2\sqrt{16-x^2}$.
+$S(x)=\dfrac{\sqrt{3}}{4}\cdot4(16-x^2)=\sqrt{3}(16-x^2)$.
+$V=\sqrt{3}\displaystyle\int_{-4}^{4}(16-x^2)\,dx$
+$=\sqrt{3}\left.\left(16x-\dfrac{x^3}{3}\right)\right|_{-4}^{4}=\dfrac{256\sqrt{3}}{3}$.
+Suy ra $a=256$, $b=3$.
+Vậy $S=a+b=259$.
+
+[ẢNH: T1120000002743]
+
+##VD
+Gọi $\left(H\right)$ là phần giao của hai khối $\dfrac{1}{4}$ hình trụ có bán kính $a$, hai trục hình trụ vuông góc với nhau như hình vẽ sau. Tính thể tích của khối $\left(H\right)$.
+Bài giải:
+Đặt hệ trục như hình; mặt cắt vuông góc với $Ox$ tại $x$ ($0\le x\le a$) là hình vuông cạnh $\sqrt{a^2-x^2}$.
+$S(x)=a^2-x^2$.
+$V=\displaystyle\int_0^a(a^2-x^2)\,dx=\left.\left(a^2x-\dfrac{x^3}{3}\right)\right|_0^a=\dfrac{2a^3}{3}$.
+Vậy $V_{(H)}=\dfrac{2a^3}{3}$.
+
+[ẢNH: T1120000001262]
+
+##VD
+Có một cốc thủy tinh hình trụ, bán kính trong lòng đáy cốc là $6\ cm$, chiều cao trong lòng cốc là $10\ cm$ đang đựng một lượng nước. Tính thể tích (đơn vị ${cm}^{3}$) lượng nước trong cốc, biết khi nghiêng cốc nước vừa lúc khi nước chạm miệng cốc thì ở đáy mực nước trùng với đường kính đáy.
+Bài giải:
+Đặt $O$ là tâm đáy, $Oy$ dọc đường kính mà mặt nước đi qua; nước nằm ở phần đáy $0\le x\le6$.
+Chiều cao cột nước tỉ lệ với $x$, bằng $10$ khi $x=6$: $z(x)=\dfrac{5}{3}x$.
+Mặt cắt vuông góc với $Ox$ tại $x$ là hình chữ nhật có đáy là dây cung $2\sqrt{36-x^2}$, cao $\dfrac{5}{3}x$:
+$S(x)=\dfrac{10}{3}x\sqrt{36-x^2}$.
+$V=\dfrac{10}{3}\displaystyle\int_0^6x\sqrt{36-x^2}\,dx=\dfrac{10}{3}\left.\left(-\dfrac{1}{3}(36-x^2)\sqrt{36-x^2}\right)\right|_0^6=\dfrac{10}{3}\cdot72=240$.
+Vậy lượng nước trong cốc là $240\ \text{cm}^3$.
+
+[ẢNH: T1120000001405]
+
+##VD
+Một kiến trúc sư thiết kế một hồ bơi vô cực có mặt trên của bể bơi nằm trong mặt phẳng $Oxy$ (đơn vị trục là mét). Một cạnh của hồ bơi dài $12\ m$ nằm trên trục $Ox$; hai cạnh bên lần lượt nằm trên trục $Oy$ và đường thẳng $x=12$; cạnh còn lại (mặt vô cực) là một phần đồ thị của hàm số $y=-\dfrac{1}{18}x^{2}+\dfrac{2}{3}x+4$. Đáy hồ bơi không phẳng mà độ sâu tại điểm $\left(a;b\right)$ được tính theo công thức $h\left(a\right)=\dfrac{1}{4}a+1$ (mét). Thể tích nước tối đa mà hồ bơi có thể chứa là bao nhiêu $m^{3}$?
+Bài giải:
+Mặt hồ là miền $0\le y\le f(x)=-\dfrac{1}{18}x^2+\dfrac{2}{3}x+4$, $0\le x\le12$; độ sâu chỉ phụ thuộc $x$: $h(x)=\dfrac{1}{4}x+1$.
+Mặt cắt vuông góc với $Ox$ là hình chữ nhật $f(x)\times h(x)$ nên $V=\displaystyle\int_0^{12}h(x)\,f(x)\,dx$.
+$V=\displaystyle\int_0^{12}\left(-\dfrac{x^3}{72}+\dfrac{x^2}{9}+\dfrac{5x}{3}+4\right)dx=\left.\left(-\dfrac{x^4}{288}+\dfrac{x^3}{27}+\dfrac{5x^2}{6}+4x\right)\right|_0^{12}$
+$=-72+64+120+48=160$.
+Vậy hồ chứa tối đa $160\ \text{m}^3$ nước.
+
+[ẢNH: T1120000001492]
+
+##VD
+Mép dưới của một gầu xúc được mô tả theo từng đoạn bởi một hàm bậc hai chứa đường cong $AC$ và một hàm bậc nhất chứa đoạn thẳng $BC$ (tất cả kích thước tính bằng cm). Tính dung tích (thể tích chứa) của gầu xúc bằng bao nhiêu lít?
+Bài giải:
+Gầu xúc là lăng trụ có đáy là hình $ACB$, chiều dài $120$ cm: $V=S_{ACB}\cdot120$.
+Đặt gốc toạ độ tại điểm thấp nhất của cung $AC$: parabol $y=kx^2$ đi qua $A(-30;22{,}5)$ nên $k=\dfrac{1}{40}$.
+$C$ có hoành độ $10$ nên $y_C=2{,}5$; $B(50;22{,}5)$ nên $AB$ nằm trên đường thẳng $y=22{,}5$.
+$S_{ACB}=\displaystyle\int_{-30}^{10}\left(22{,}5-\dfrac{x^2}{40}\right)dx+\dfrac{1}{2}\cdot40\cdot20=\dfrac{2000}{3}+400=\dfrac{3200}{3}$ (cm$^2$).
+$V=\dfrac{3200}{3}\cdot120=128\,000\ \text{cm}^3=128$ lít.
+Vậy dung tích gầu xúc là $128$ lít.
+
+[ẢNH: T112000000670]
+
+##VD
+Một mô hình $\left(H\right)$ cao $1\ m$ có dạng hình "chóp lục giác cong đều" như hình vẽ bên dưới. Hai đáy của $\left(H\right)$ là hai hình lục giác đều bằng nhau tâm $O$ và $O'$, cạnh bằng $3\ dm$. Các cạnh bên của $\left(H\right)$ là các sợi dây thép $C_{1},C_{2},C_{3},C_{4},C_{5},C_{6}$ nằm trên các đường hypebol có trục đối xứng $OO'$. Biết hình tạo bởi các đoạn giao tuyến của $\left(H\right)$ với mặt phẳng $\left(\alpha \right)$ vuông góc với $OO'$ là một lục giác đều. Khi mặt phẳng $\left(\alpha \right)$ đi qua trung điểm của $OO'$ thì lục giác đều có cạnh $l=2\ dm$. Thể tích mô hình là bao nhiêu ${dm}^{3}$? (Kết quả làm tròn đến hàng đơn vị).
+Bài giải:
+Đặt gốc tại trung điểm $OO'$, trục $Oy\equiv OO'$ ($-5\le y\le5$, đơn vị dm); cạnh $x$ của lục giác thiết diện thoả $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$.
+$y=0$, $x=2$: $a^2=4$; $y=5$, $x=3$: $\dfrac{9}{4}-\dfrac{25}{b^2}=1\Rightarrow b^2=20$.
+Suy ra $x^2=4+\dfrac{y^2}{5}$ và $S(y)=\dfrac{3\sqrt{3}}{2}x^2=\dfrac{3\sqrt{3}}{2}\left(4+\dfrac{y^2}{5}\right)$.
+$V=\dfrac{3\sqrt{3}}{2}\displaystyle\int_{-5}^{5}\left(4+\dfrac{y^2}{5}\right)dy=\dfrac{3\sqrt{3}}{2}\left.\left(4y+\dfrac{y^3}{15}\right)\right|_{-5}^{5}$
+$=\dfrac{3\sqrt{3}}{2}\cdot\dfrac{170}{3}=85\sqrt{3}\approx147{,}2$.
+Vậy thể tích mô hình xấp xỉ $147\ \text{dm}^3$.
+
+[ẢNH: T112000000497]
+
+##VD
+Để làm một chân đế để trang trí, người ta thiết kế chân đế như sau. Lấy một khối khô dạng hình chóp cụt tứ giác đều với độ dài cạnh đáy nhỏ là $8\ cm$, cạnh đáy lớn là $16\ cm$, chiều cao $10\ cm$. Sau đó khoét các mặt bên sao cho hình thu được vật thể $H$ có dạng như sau. Lấy một mặt cắt bất kì song song với đáy ta được mặt cắt là một "tứ giác cong" $MNPQ$, trong đó các đỉnh $M,N,P,Q$ là các giao điểm của mặt cắt lần lượt với các cạnh bên của hình chóp cụt ban đầu, các cung $MN,NP,PQ,QM$ là các đường có dạng parabol tiếp xúc với các đường chéo của hình vuông $MNPQ$ tại các đỉnh của hình vuông đó (xem hình dưới). Thể tích của vật $H$ là bao nhiêu ${cm}^{3}$? (Làm tròn đến hàng đơn vị).
+Bài giải:
+Ở độ cao $h$ tính từ đáy lớn ($0\le h\le10$), hình vuông $MNPQ$ có cạnh $a=16-0{,}8h$.
+Đặt gốc tại tâm hình vuông: cung $MN$ là parabol $y=px^2+r$ đi qua $N\left(\dfrac{a}{2};\dfrac{a}{2}\right)$ và tiếp xúc với đường chéo $y=x$ tại $N$.
+$y'\left(\dfrac{a}{2}\right)=pa=1\Rightarrow p=\dfrac{1}{a}$; $\dfrac{a}{4}+r=\dfrac{a}{2}\Rightarrow r=\dfrac{a}{4}$.
+Phần khoét ở một cạnh: $\displaystyle\int_{-a/2}^{a/2}\left(\dfrac{a}{4}-\dfrac{x^2}{a}\right)dx=\dfrac{a^2}{6}$.
+$S(h)=a^2-4\cdot\dfrac{a^2}{6}=\dfrac{a^2}{3}=\dfrac{1}{3}(16-0{,}8h)^2$.
+$V=\dfrac{1}{3}\displaystyle\int_0^{10}(16-0{,}8h)^2\,dh=\dfrac{1}{3}\left.\dfrac{(16-0{,}8h)^3}{-2{,}4}\right|_0^{10}=\dfrac{16^3-8^3}{7{,}2}=\dfrac{4480}{9}\approx497{,}8$.
+Vậy thể tích vật $H$ xấp xỉ $498\ \text{cm}^3$.
+
+[ẢNH: T1120000001014]
+
+##VD
+Khi thi công tuyến cao tốc Nghi Sơn – Bãi Vọt, đơn vị thi công cần san một ngọn núi nhỏ. Biết đường viền chân núi là một elip có trục lớn $AB=400\ m$ và trục bé $CD=200\ m$; mặt cắt bởi mặt phẳng chứa $AB$ và vuông góc với mặt đất là nửa hình tròn đường kính $AB$; mặt cắt bởi các mặt phẳng vuông góc với $AB$ có dạng parabol với đỉnh thuộc nửa đường tròn đường kính $AB$ (tham khảo hình vẽ). Tính thể tích ngọn núi đó theo đơn vị triệu $m^{3}$ (làm tròn đến hàng phần trăm).
+Bài giải:
+Đặt $O$ là tâm elip, $Ox\equiv AB$: chân núi $\dfrac{x^2}{200^2}+\dfrac{y^2}{100^2}=1$, nửa đường tròn $x^2+z^2=200^2$ ($z\ge0$).
+Mặt cắt vuông góc với $AB$ tại $x$ là parabol có đáy $2y=\sqrt{200^2-x^2}$ và chiều cao $z=\sqrt{200^2-x^2}$.
+$S(x)=\dfrac{2}{3}\cdot2y\cdot z=\dfrac{2}{3}\left(200^2-x^2\right)$.
+$V=\dfrac{2}{3}\displaystyle\int_{-200}^{200}\left(200^2-x^2\right)dx=\dfrac{2}{3}\cdot\dfrac{4}{3}\cdot200^3$
+$=\dfrac{64\,000\,000}{9}\approx7\,111\,111$.
+Vậy thể tích ngọn núi xấp xỉ $7{,}11$ triệu $\text{m}^3$.
+
+[ẢNH: T1120000005007]
+
+##VD
+Một cái lavabo có vành mép là một đường tròn bán kính $20$ cm. Cắt dọc lavabo theo đường kính của vành mép bởi một mặt phẳng vuông góc với mặt phẳng chứa vành mép lavabo thì thiết diện là một nửa đường tròn bán kính $20$ cm. Nhưng nếu cắt lavabo bởi một mặt phẳng vuông góc với đường kính vành mép mà ta đã cắt dọc thì thiết diện là một parabol có đỉnh thuộc nửa đường tròn cắt dọc. Tính thể tích chứa nước của lavabo (thể tích tính theo lít, làm tròn đến hàng phần mười).
+Bài giải:
+Đặt $O$ là tâm vành mép, $Ox$ dọc đường kính đã cắt dọc ($-20\le x\le20$).
+Mặt cắt tại $x$ giới hạn bởi parabol và dây cung dài $2\sqrt{400-x^2}$; đỉnh parabol thuộc nửa đường tròn cắt dọc nên cách dây cung $\sqrt{400-x^2}$.
+$S(x)=\dfrac{2}{3}\cdot2\sqrt{400-x^2}\cdot\sqrt{400-x^2}=\dfrac{4}{3}\left(400-x^2\right)$.
+$V=\dfrac{4}{3}\displaystyle\int_{-20}^{20}\left(400-x^2\right)dx=\dfrac{4}{3}\cdot\dfrac{4}{3}\cdot20^3=\dfrac{128\,000}{9}\approx14\,222\ \text{cm}^3$.
+Vậy lavabo chứa được xấp xỉ $14{,}2$ lít nước.
+
+[ẢNH: T112000000995]
+
+##VD
+Một quả khế được mô hình hóa cân đối, có chiều dài $18\ cm$. Mỗi thiết diện vuông góc với chiều dài quả khế là một hình sao $5$ cánh cân đối: gồm $5$ đỉnh nhọn cách đều quanh tâm và $5$ rãnh xen kẽ, cũng cách đều quanh tâm. Trên mỗi thiết diện, gọi $A_{n}$ là một đỉnh nhọn và $B_{n}$ là rãnh đối diện với đỉnh nhọn đó. Quan sát mặt cắt dọc (chứa trục quả khế) đi qua các điểm $A_{n}$ và $B_{n}$: parabol giới hạn cánh quả khế, tức tập hợp các điểm $A_{n}$, có bề rộng (chiều dài quả khế) gấp $5$ lần chiều cao (khoảng cách từ đỉnh parabol đến trục quả khế); parabol giới hạn rãnh quả khế, tức tập hợp các điểm $B_{n}$, có bề rộng gấp $8$ lần chiều cao. Hai parabol này cùng đi qua hai đầu quả khế. Tính thể tích quả khế theo mô hình trên. Làm tròn kết quả đến hàng đơn vị của ${cm}^{3}$.
+Bài giải:
+Đặt $Ox$ dọc trục quả khế, gốc ở chính giữa ($-9\le x\le9$); parabol cánh cao $\dfrac{18}{5}=3{,}6$, parabol rãnh cao $\dfrac{18}{8}=2{,}25$, cùng đi qua $(\pm9;0)$:
+$R(x)=3{,}6\left(1-\dfrac{x^2}{81}\right)$, $r(x)=2{,}25\left(1-\dfrac{x^2}{81}\right)$.
+Hình sao gồm $10$ tam giác (tâm, một đỉnh nhọn, một rãnh kề), góc ở tâm $36^\circ$:
+$S(x)=10\cdot\dfrac{1}{2}R(x)\,r(x)\sin36^\circ=40{,}5\sin36^\circ\left(1-\dfrac{x^2}{81}\right)^2$.
+$\displaystyle\int_{-9}^{9}\left(1-\dfrac{x^2}{81}\right)^2dx=2\left.\left(x-\dfrac{2x^3}{243}+\dfrac{x^5}{32805}\right)\right|_0^9=9{,}6$.
+$V=40{,}5\cdot9{,}6\cdot\sin36^\circ=388{,}8\sin36^\circ\approx228{,}5$.
+Vậy thể tích quả khế xấp xỉ $229\ \text{cm}^3$.
+
+[ẢNH: T1120000002680]
+
+##VD
+Cho một thanh gỗ hình trụ $A$ có đáy là hình tròn bán kính $1$ và một thanh gỗ hình lăng trụ đứng $B$ có đáy là hình vuông cạnh $\sqrt{2}$ như hình vẽ. Hai thanh gỗ có trục chính cắt nhau và tạo với nhau một góc $30^\circ$. Trong hai đường chéo của tiết diện vuông góc với trục của thanh gỗ $B$, có một đường chéo vuông góc với mặt phẳng chứa trục của cả hai thanh gỗ, còn đường chéo còn lại thì nằm trong mặt phẳng đó. Khi đó, phần thể tích chung của hai thanh gỗ là $a\pi+b$. Hãy tính giá trị của biểu thức $10a+3b$, biết rằng $a$ và $b$ là các số hữu tỉ.
+Bài giải:
+Cắt bằng mặt phẳng song song với mặt phẳng chứa hai trục, cách mặt phẳng đó một khoảng $x$ ($-1\le x\le1$).
+Mặt cắt của $A$ là một dải rộng $2\sqrt{1-x^2}$; tiết diện của $B$ có nửa đường chéo bằng $1$ nên mặt cắt của $B$ là một dải rộng $2(1-|x|)$.
+Hai dải cắt nhau theo góc $30^\circ$ nên phần chung là hình bình hành:
+$S(x)=\dfrac{2\sqrt{1-x^2}\cdot2(1-|x|)}{\sin30^\circ}=8(1-|x|)\sqrt{1-x^2}$.
+$V=2\displaystyle\int_0^1 8(1-x)\sqrt{1-x^2}\,dx=16\left(\int_0^1\sqrt{1-x^2}\,dx-\int_0^1x\sqrt{1-x^2}\,dx\right)$.
+$\displaystyle\int_0^1\sqrt{1-x^2}\,dx=\dfrac{\pi}{4}$ (một phần tư hình tròn bán kính $1$) và $\displaystyle\int_0^1x\sqrt{1-x^2}\,dx=\dfrac{1}{3}$.
+$V=16\left(\dfrac{\pi}{4}-\dfrac{1}{3}\right)=4\pi-\dfrac{16}{3}$, suy ra $a=4$, $b=-\dfrac{16}{3}$.
+Vậy $10a+3b=40-16=24$.
+
+[ẢNH: T112000000416]
+
+##VD
+Tìm thể tích phần giao nhau của khối nón $\left(N\right)$ và khối trụ $\left(T\right)$ biết rằng chúng có cùng chiều cao $4\ dm$, hai đường tròn đáy đồng phẳng và có bán kính cùng bằng $2\ dm$, đồng thời trục của hình nón là một đường sinh của hình trụ (tham khảo hình vẽ). Kết quả được làm tròn đến hàng phần trăm.
+Bài giải:
+Đặt hai đáy trên mặt phẳng $Oxy$, trục nón là $Oz$ (đơn vị dm); đáy trụ là hình tròn tâm $(2;0)$ bán kính $2$.
+Ở độ cao $z$, mặt cắt của nón là hình tròn tâm $O$ bán kính $\rho=2-\dfrac{z}{2}$, mặt cắt của trụ là hình tròn tâm $(2;0)$ bán kính $2$; hai tâm cách nhau $2$.
+Diện tích phần chung (công thức hai hình tròn với $r=\rho$, $R=2$, $d=2$):
+$S(\rho)=\rho^2\arccos\dfrac{\rho}{4}+4\arccos\left(1-\dfrac{\rho^2}{8}\right)-\dfrac{\rho}{2}\sqrt{16-\rho^2}$.
+Đổi biến $z=4-2\rho$, $dz=-2\,d\rho$: $V=\displaystyle\int_0^4 S\,dz=2\int_0^2S(\rho)\,d\rho$.
+Bấm máy tính: $V\approx7{,}02$.
+Vậy thể tích phần giao xấp xỉ $7{,}02\ \text{dm}^3$.
+
+### 2.6. Khối tròn xoay
+
 [ẢNH: T1120000002881]
 
 ##VD
@@ -819,6 +1038,29 @@ Bài giải:
 $V=\pi\displaystyle\int_{-R}^{R}(R^2-x^2)\,dx=\pi\left.\left(R^2x-\dfrac{x^3}{3}\right)\right|_{-R}^{R}$
 $=\pi\left(2R^3-\dfrac{2R^3}{3}\right)=\dfrac{4}{3}\pi R^3$.
 Vậy $V=\dfrac{4}{3}\pi R^3$.
+
+[ẢNH: T1120000002669]
+
+##VD
+Nếu cắt chậu nước có hình dạng như hình bên bằng mặt phẳng song song và cách mặt đáy $x$ (cm) ($0\le x\le 16$) thì mặt cắt là hình tròn có bán kính $R=10+\sqrt{x}$ (cm). Tìm $x$ (đơn vị cm, làm tròn kết quả đến hàng phần trăm) để dung tích nước trong chậu bằng $\dfrac{1}{2}$ thể tích của chậu?
+Bài giải:
+Mặt cắt cách đáy $u$ cm là hình tròn bán kính $10+\sqrt{u}$: $S(u)=\pi\left(10+\sqrt{u}\right)^2=\pi\left(100+20\sqrt{u}+u\right)$.
+Thể tích nước khi mực nước cao $x$: $V(x)=\pi\displaystyle\int_0^x\left(100+20\sqrt{u}+u\right)du=\pi\left(100x+\dfrac{40}{3}x\sqrt{x}+\dfrac{x^2}{2}\right)$.
+Thể tích chậu: $V(16)=\pi\left(1600+\dfrac{2560}{3}+128\right)=\dfrac{7744\pi}{3}$.
+$V(x)=\dfrac{1}{2}V(16)\Leftrightarrow100x+\dfrac{40}{3}x\sqrt{x}+\dfrac{x^2}{2}=\dfrac{3872}{3}$.
+Bấm máy (SOLVE) với $0\le x\le16$: $x\approx8{,}94$.
+Vậy $x\approx8{,}94$ cm.
+
+[ẢNH: T1120000002697]
+
+##VD
+Một bình hoa có dạng khối tròn xoay với chiều cao là $25$ cm (tham khảo hình vẽ). Khi cắt bình hoa theo một mặt phẳng vuông góc với trục của nó thì ta luôn được thiết diện là một hình tròn có bán kính $R=\dfrac{4}{9}x^{3}-\dfrac{5}{3}x^{2}+\dfrac{4}{3}x+\dfrac{25}{36}$ (dm) với $x\in\left[ 0;\dfrac{5}{2} \right]$ là khoảng cách từ mặt cắt tới mặt đáy của bình hoa (tính theo đơn vị dm). Lượng nước cần đổ vào bình để mức nước trong bình cao bằng $\dfrac{2}{3}$ chiều cao của bình chiếm tỉ lệ bao nhiêu phần trăm so với thể tích của bình hoa? (Kết quả làm tròn đến hàng đơn vị).
+Bài giải:
+Thể tích phần bình cao $h$ (tính từ đáy): $V(h)=\pi\displaystyle\int_0^hR^2(x)\,dx$.
+Bình cao $25$ cm $=\dfrac{5}{2}$ dm; mực nước cao $\dfrac{2}{3}\cdot\dfrac{5}{2}=\dfrac{5}{3}$ dm.
+Bấm máy: $V\left(\dfrac{5}{2}\right)\approx3{,}658$; $V\left(\dfrac{5}{3}\right)\approx3{,}371$ (dm$^3$).
+Tỉ lệ: $\dfrac{3{,}371}{3{,}658}\approx0{,}92$.
+Vậy lượng nước chiếm xấp xỉ $92\%$ thể tích bình.
 
 [ẢNH: T112000000524]
 
@@ -956,7 +1198,7 @@ $\displaystyle\int_{-5}^{5}\sqrt{25-y^2}\,dy$ là diện tích nửa hình tròn
 Khối lượng: $m=1500\pi^2\cdot0{,}05=75\pi^2\approx740$ g.
 Vậy khối lượng phao khoảng $0{,}74$ kg.
 
-### 2.5. Phương pháp toạ độ trong không gian
+### 2.7. Phương pháp toạ độ trong không gian
 
 [HÌNH: c66-hinh-chieu]
 
@@ -1063,7 +1305,27 @@ Suy ra $H(1;0;2)$, $\overrightarrow{IH}=(0;-2;-1)$.
 $(P)$ đi qua $B(0;1;0)$, nhận $(0;2;1)$ làm pháp tuyến: $2(y-1)+z=0\Leftrightarrow2y+z-2=0$, tức $a=0$, $b=2$, $c=1$.
 Vậy $M=2a+b-c=1$.
 
-### 2.6. Xác suất có điều kiện
+### 2.8. Xác suất có điều kiện
+
+##VD
+Cho hai biến cố $A,B$ thỏa mãn $P(A)=0{,}4$; $P(A|B)=0{,}5$; $P(A|\overline{B})=0{,}1$. Khi đó, $P(B)$ bằng
+A. $0{,}9$.
+B. $0{,}25$.
+C. $0{,}2$.
+D. $0{,}75$.
+Bài giải:
+Công thức xác suất toàn phần: $P(A)=P(B)\cdot P(A|B)+P(\overline{B})\cdot P(A|\overline{B})$.
+Đặt $p=P(B)$: $0{,}4=0{,}5p+0{,}1(1-p)=0{,}1+0{,}4p\Rightarrow p=0{,}75$.
+Vậy chọn D.
+
+##VD
+Số liệu thống kê tại một vùng cho thấy trong các vụ tai nạn ô tô có: $0{,}37\%$ người tử vong; $29\%$ người không thắt dây an toàn; $0{,}28\%$ người không thắt dây an toàn và tử vong. Chọn ngẫu nhiên một người đã bị tai nạn ô tô trong vùng này. Xác suất người đó không tử vong là bao nhiêu $\%$, biết rằng người đó có thắt dây an toàn? (Làm tròn kết quả đến hàng phần mười)
+Bài giải:
+Gọi $A$: người đó thắt dây an toàn; $B$: người đó tử vong.
+$P(A)=1-29\%=71\%$; $P(AB)=P(B)-P(\overline{A}B)=0{,}37\%-0{,}28\%=0{,}09\%$.
+$P(B|A)=\dfrac{P(AB)}{P(A)}=\dfrac{0{,}09}{71}\approx0{,}00127$.
+$P(\overline{B}|A)=1-P(B|A)\approx0{,}99873$.
+Vậy xác suất cần tìm xấp xỉ $99{,}9\%$.
 
 ##VD
 Có hai hộp đựng các viên bi: Hộp thứ nhất có 9 viên bi trắng và 2 viên bi xanh, hộp thứ hai có 4 viên bi trắng và 5 viên bi xanh. Lấy ngẫu nhiên từ mỗi hộp ra một viên bi (không hoàn lại), sau đó đem số bi còn lại ở hai hộp này cho vào hộp thứ ba (hộp thứ ba trước đó không chứa viên bi nào). Lấy ngẫu nhiên một viên bi từ hộp thứ ba, xác suất để lấy được bi xanh là bao nhiêu (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm)?
@@ -1121,6 +1383,36 @@ $P(B|I)=0{,}04\cdot0{,}95+0{,}96\cdot0{,}08=0{,}1148$; $P(B|\overline{I})=0{,}06
 $P(B)=0{,}75\cdot0{,}1148+0{,}25\cdot0{,}1322=0{,}11915$.
 $P(I|B)=\dfrac{0{,}75\cdot0{,}1148}{0{,}11915}=\dfrac{0{,}0861}{0{,}11915}\approx0{,}72$.
 Vậy xác suất là $0{,}72$.
+
+##VD
+Giải bóng đá Ngoại hạng Anh là một giải đấu lớn nhất hành tinh có $20$ đội tham gia. Hiện tại Manchester United xếp vị trí thứ $5$. Trong trận tới nếu gặp đội xếp trên thì Manchester United có xác suất thắng là $0{,}2$; xác suất thua là $0{,}5$. Nếu gặp đội xếp dưới thì Manchester United có xác suất thắng là $0{,}5$ và xác suất thua là $0{,}3$. Bốc thăm ngẫu nhiên một đội đấu với Manchester United trong trận tới. Tính xác suất để Manchester United hoà trong trận tới (Kết quả làm tròn đến hàng phần trăm)?
+Bài giải:
+Trong $19$ đối thủ có $4$ đội xếp trên và $15$ đội xếp dưới.
+Xác suất hoà khi gặp đội xếp trên: $1-0{,}2-0{,}5=0{,}3$; khi gặp đội xếp dưới: $1-0{,}5-0{,}3=0{,}2$.
+Công thức xác suất toàn phần: $P=\dfrac{4}{19}\cdot0{,}3+\dfrac{15}{19}\cdot0{,}2=\dfrac{4{,}2}{19}\approx0{,}221$.
+Vậy xác suất hoà xấp xỉ $0{,}22$.
+
+##VD
+Trong quân sự, một máy bay chiến đấu của đối phương có thể xuất hiện ở vị trí $X$ với xác suất $0{,}55$. Nếu máy bay đó không xuất hiện ở vị trí $X$ thì nó xuất hiện ở vị trí $Y$. Để phòng thủ, các bệ phóng tên lửa được bố trí tại các vị trí $X$ và $Y$. Khi máy bay đối phương xuất hiện ở vị trí $X$ hoặc $Y$ thì tên lửa sẽ được phóng để hạ máy bay đó. Nếu máy bay xuất hiện tại $X$ thì bắn $2$ quả tên lửa và nếu máy bay xuất hiện tại $Y$ thì bắn $1$ quả tên lửa. Biết rằng, xác suất bắn trúng máy bay của mỗi quả tên lửa là $0{,}8$ và các bệ phóng tên lửa hoạt động độc lập. Máy bay bị bắn hạ nếu nó trúng ít nhất $1$ quả tên lửa. Biết rằng máy bay đối phương đã bị bắn hạ, tính xác suất để máy bay đối phương xuất hiện ở vị trí $Y$ (kết quả làm tròn đến hàng phần trăm).
+A. $0{,}59$.
+B. $0{,}41$.
+C. $0{,}8$.
+D. $0{,}89$.
+Bài giải:
+Gọi $H$: máy bay bị bắn hạ. $P(X)=0{,}55$, $P(Y)=0{,}45$.
+$P(H|X)=1-0{,}2^2=0{,}96$; $P(H|Y)=0{,}8$.
+$P(H)=0{,}55\cdot0{,}96+0{,}45\cdot0{,}8=0{,}888$.
+Công thức Bayes: $P(Y|H)=\dfrac{P(Y)\cdot P(H|Y)}{P(H)}=\dfrac{0{,}45\cdot0{,}8}{0{,}888}\approx0{,}41$.
+Vậy chọn B.
+
+##VD
+Một cặp sinh đôi có thể sinh đôi cùng trứng hoặc sinh đôi khác trứng. Các cặp sinh đôi cùng trứng luôn cùng giới tính. Đối với cặp sinh đôi khác trứng, thì giới tính của mỗi đứa trẻ là độc lập và có xác suất $0{,}5$ là con trai. Một thống kê cho thấy, có khoảng $34\%$ cặp sinh đôi đều là trai, $30\%$ cặp sinh đôi đều là gái, $36\%$ cặp sinh đôi là một trai và một gái. Chọn ngẫu nhiên một cặp sinh đôi. Tính xác suất để cặp sinh đôi đó là sinh đôi cùng trứng, biết cặp sinh đôi đó cùng giới tính (làm tròn kết quả đến hàng phần trăm).
+Bài giải:
+Gọi $p$ là xác suất cặp sinh đôi cùng trứng. Một trai một gái chỉ xảy ra khi khác trứng:
+$(1-p)\cdot2\cdot0{,}5\cdot0{,}5=0{,}36\Rightarrow1-p=0{,}72\Rightarrow p=0{,}28$.
+Cặp cùng trứng luôn cùng giới; $P(\text{cùng giới})=0{,}34+0{,}30=0{,}64$.
+$P(\text{cùng trứng}\,|\,\text{cùng giới})=\dfrac{0{,}28}{0{,}64}=0{,}4375$.
+Vậy xác suất cần tìm xấp xỉ $0{,}44$.
 
 ##VD
 Có hai chiếc hộp, hộp I có 6 quả bóng màu đỏ và một số quả bóng màu xanh, hộp II có 7 quả bóng màu đỏ và 3 quả bóng màu xanh, các quả bóng có cùng kích thước và khối lượng. Lấy ngẫu nhiên một quả bóng từ hộp I bỏ vào hộp II. Sau đó, lấy ra ngẫu nhiên hai quả bóng từ hộp II. Xác suất lấy được ít nhất một quả bóng đỏ từ hộp II bằng $\frac{32}{35}$. Tính xác suất để quả bóng được lấy ra từ hộp I là quả bóng đỏ, biết rằng hai quả bóng lấy ra từ hộp II có ít nhất một quả bóng đỏ (làm tròn kết quả đến hàng phần trăm).
