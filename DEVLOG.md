@@ -84183,3 +84183,24 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Thiết kế:** `mockups/bia-so-tay-kien-thuc.html` — A4 dọc, gáy trái là dải bốn màu 8 mm (chỗ ghim), logo thật, bốn hình phép tính lấy từ logo, số lớp to trong hình tròn, khung trắng "Sổ tay này của" có dòng chấm Họ và tên + Lớp. Hai loại cùng bố cục: **Phần cơ bản** nền sáng ô li · **Phần nâng cao** nền xanh đêm, hình tròn cam – hồng. Thanh công cụ đổi khối / môn / dòng thêm ("Học kì 1"), xem cả bộ 12 khối. Phông Be Vietnam Pro (Google Fonts, cần mạng).
 - **Xuất riêng:** `scripts/so-tay/xuat-bia.mjs` (`--khoi 6,9 --loai cb|nc --mon … --phu … --dich …`) mở mockup ở chế độ một bìa (`?khoi=…&loai=…`), soát phông + logo + đúng một trang rồi mới ghi. Đã xuất cả bộ Toán lớp 1–12 × 2 loại = 24 file vào `reports/bia-so-tay/` (`Bia-So-tay-Toan-<khối>-co-ban.pdf` · `…-nang-cao.pdf`).
 - **Chưa làm:** `scripts/so-tay/xuat-pdf.mjs` vẫn in bìa cũ ở trang 1 của từng sổ tay — chưa gỡ, chờ Thùy quyết. Chữ tự đặt trên bìa ("Lưu hành nội bộ", hai dòng mô tả cạnh nhãn, `bkacademy.edu.vn`) chờ Thùy xem.
+
+### 13/12 sáng — Kiểm trùng + đề xuất dạng cho 14 đề ⭐ đợt 11/12 (K3 · K6 · K7 · K9) — ĐÃ GHI DB (lệnh Thùy "Chạy luôn")
+
+- **Kiểm trùng (§20)** — `kiem-trung.mjs <k> trung/k<k>-1312 --standard` rồi trạm Sonnet đọc cặp nghi (`brief-nghi.md`) → `--nap-nghi`, mọi bước chạy thử trước rồi mới `--ghi`. Cặp máy bắt (19) tôi đọc lại từng cặp: đều trùng thật (chỉ khác dấu chấm, cách gõ). Kết quả: K3 0 nhóm · K6 2 câu đã có bản trong kho · K7 5 câu đã có trong kho + 14 nhóm trùng nội bộ đề cương ALPHA (Đề ôn tập chép lại câu phần trước) · K9 4 câu đã có trong kho + 2 nhóm. Không xoá câu, không sửa đề.
+- **Sổ phân dạng:**
+  - **K3 viết mới** (chưa có sổ): `nguon.mjs 3` → `cau-mau-db.mjs 3` → một trạm Opus viết 6 sổ (52 dạng) → `kiem.mjs 3` ✔ → trang duyệt `kho-rules/dai/k3-so-phan-dang-duyet.html` (30 ranh giới mục C + 2 kiểu thiếu dạng, **chờ Thùy chốt**). Mục A phân 4 chủ đề số học theo phép tính chính + độ lớn số (bảng 2–5 ⇒ NCD00226, bảng 6–9 ⇒ NCD00264, vượt bảng ⇒ NCD00265, số ba chữ số ⇒ NCD00267). Trạm viết sổ nêu nhãn người trái mô tả bản đồ (T103000000011 116×6 gán NDB02050, T103000000012 963:3 gán NDB02052…) và bản đồ thiếu dạng "độ dài đường gấp khúc".
+  - **K7 / K9 vá theo bản đồ đổi** (`nguon.mjs` chạy lại lộ vân tay lệch): K7 NCD00152 thêm dạng mới `NDB04148` (Tìm x số thực chứa GTTĐ của số — bản đồ chưa có mô tả, sổ ghi ⚠ tối đa vừa) · K9 NCD00159 chỉ sửa chính tả tên `NDB00727` · K9 NCD00165 gộp hai nhóm chu vi – diện tích, đổi tên `NDB01208` / `NDB01209`. `kiem.mjs` ✔; trang duyệt K7 / K9 dựng lại.
+- **Đề xuất dạng (§19)** — `xuat-de-thi.mjs <k> --standard` → bước 1 (Sonnet, gán chủ đề) → bước 2 (Sonnet theo chủ đề, đọc sổ) → `buoc2-gop` → `nap-de-xuat --ghi` (chỉ ĐỀ XUẤT; không gán, không duyệt). **Ghi 269 câu:**
+
+  | Khối | Câu | Chắc một dạng | Phân vân (có ứng viên 2) | Để trống | Đo |
+  |---|---|---|---|---|---|
+  | K3 | 120 | 76 | 36 (18) | 8 | kiểm mù Opus 77 câu chắc: khớp 76, hạ 1 |
+  | K6 | 12 | 7 | 5 (5) | 0 | mẫu nhãn người: chắc 11/11 đúng |
+  | K7 | 76 | 51 | 23 (14) | 2 | mẫu: chắc 11/11 đúng |
+  | K9 | 61 | 31 | 22 (13) | 8 | mẫu: chắc 12/12 đúng |
+
+  K6 chỉ 12 câu vì trưởng khối đã duyệt phần lớn câu của ba đề cương K6 từ trước lượt này. K9 có 1 câu của đề ⭐ khác (Đông Anh 2024–2025) đang chờ nên đi cùng lượt. K3 hầu như không có câu nhãn người (1 câu mẫu) nên thay mẫu bằng kiểm mù lần hai (`kiem-mu.mjs`). Đo lại sau ghi: cả 4 khối 0 câu đề ⭐ còn chờ đề xuất.
+- **Để trống đáng chú ý:** K9 6 câu `THIẾU DẠNG` phương trình vô tỉ (đặt ẩn phụ, nhân liên hợp, đánh giá, √A = B) + rút gọn căn bậc ba · K3 2 câu đường gấp khúc (bản đồ chưa có dạng) + 2 câu Đúng/Sai + 2 câu ngoài bản đồ (dãy khối lặp, đọc thước) · K7 / K9 4 câu `ĐỀ LỖI` (câu trắc nghiệm không phương án đúng; bài có ý e đề sai).
+- **Sửa công cụ:** `scripts/kho/so-phan-dang/kiem-mu.mjs` — cờ `--goc` được đọc mà không dùng (luôn tìm `<lượt>/goc`), nay dùng đúng thư mục truyền vào.
+- **Thư mục lượt:** `C:/Users/WBPC/bk-kho-lam-viec/trung/k{3,6,7,9}-1312/` · `C:/Users/WBPC/bk-kho-lam-viec/so-phan-dang/k{3,6,7,9}-1312/`.
+- **Chờ Thùy:** chốt mục C sổ K3 (trang duyệt k3) — lượt này mọi câu dựa vào mục C đều để phân vân; K3 cũng nên có dạng "độ dài đường gấp khúc", K9 nên có các dạng phương trình vô tỉ nâng cao.

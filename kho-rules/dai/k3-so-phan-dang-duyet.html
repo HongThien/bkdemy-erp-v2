@@ -1,0 +1,414 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>K3 — Sổ phân dạng: chờ Thùy duyệt</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css"><script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})"></script>
+<style>:root{--bg:#f6f7f9;--c:#fff;--t:#1b1f24;--m:#5b6573;--b:#d9dee5;--a:#1f5fbf;--ok:#1a7f4b}@media(prefers-color-scheme:dark){:root{--bg:#14171b;--c:#1d2127;--t:#e8ebef;--m:#9aa5b1;--b:#333a43;--a:#7fb0ff;--ok:#5fcf93}}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.55 system-ui,sans-serif}main{max-width:1000px;margin:0 auto;padding:16px 16px 150px}h1{font-size:22px}h2{font-size:20px;color:var(--a);margin:0 0 6px}h3{font-size:16px;margin:16px 0 6px}h4{font-size:15px;margin:12px 0 4px;color:var(--a)}
+.cd{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:0 0 18px}.q{border:1px solid var(--b);border-radius:10px;padding:8px 12px;margin:0 0 10px}.mt{border:2px solid var(--a)}.q.xong{border-color:var(--ok);border-width:2px}
+.lab{color:var(--m);font-size:14px}.m{color:var(--m);font-size:14px}.o{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px}.o label{cursor:pointer}.gc{width:100%;box-sizing:border-box;margin-top:6px;padding:6px 8px;border:1px solid var(--b);border-radius:6px;background:var(--bg);color:var(--t)}
+details{margin-top:10px}summary{cursor:pointer;color:var(--a)}.md{font-size:14.5px}.li{margin:2px 0}code{font-size:13px;background:var(--bg);padding:0 4px;border-radius:4px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--c);border-top:2px solid var(--a);padding:8px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.bar button{background:var(--a);color:#fff;border:0;border-radius:8px;padding:8px 14px;font-size:15px;cursor:pointer}textarea{width:100%;height:90px}</style></head><body><main>
+<h1>K3 — Sổ phân dạng (đọc bản đồ một lần, trạm chỉ đọc sổ)</h1>
+<p class="m">Mỗi chủ đề: <b>Ranh giới đề xuất</b> (chỗ hai dạng chồng nhau — chị chốt một lần, mọi trạm theo) · <b>Kiểu bài chưa có dạng</b> (thấy ở đề thi thật). Phần gập là nội dung sổ để tra. Chưa ghi DB, chưa sửa bản đồ.</p>
+<section class="cd"><h2>Ôn tập và bổ sung (NCD00226)</h2>
+<h3>Ranh giới đề xuất (6)</h3><div class="q" data-k="NCD00226-C1" data-nhan="NCD00226 · C1 · Dãy số cách đều bước khác $1$ ($120, 130, …, 150$) không vẽ tia số"><div class="t"><b>C1. Dãy số cách đều bước khác $1$ ($120, 130, …, 150$) không vẽ tia số</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02031</code> vs <code>NDB02032</code> vs trống<br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02032</code></b><br><span class="lab">Vì sao:</span> Cùng cách giải (tìm bước rồi cộng / trừ); <code>NDB02031</code> chỉ hơn kém đúng $1$<br><span class="lab">Câu chứng:</span> <span class="m">—</span></div>
+<div class="o"><label><input type="radio" name="NCD00226-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00226-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00226-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00226-C2" data-nhan="NCD00226 · C2 · Phép $\times$ / $:$ có cả hai số trong 2…9 ($6\times4$); lời văn một phép trong bảng"><div class="t"><b>C2. Phép $\times$ / $:$ có cả hai số trong 2…9 ($6\times4$); lời văn một phép trong bảng</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> bảng a vs bảng b (có khi khác chủ đề: bảng 4 ở đây, bảng 6 NCD00264); dạng bảng vs NCD00265 <code>NDB02799</code><br><span class="lab">Đề xuất:</span> <b>Nhân: bảng = thừa số THỨ NHẤT nếu nó là 2…9, không thì thừa số kia (lời văn: số "mỗi … có n"); chia: bảng = SỐ CHIA. Lời văn MỘT phép trong bảng ⇒ dạng bảng; vượt bảng ⇒ <code>NDB02799</code></b><br><span class="lab">Vì sao:</span> Khớp 8/8 nhãn người; sách viết bảng n là $n\times1 … n\times10$; mô tả dạng bảng ghi rõ "bài toán lời văn một bước"<br><span class="lab">Câu chứng:</span> <span class="m">T103000000226, 227, 232, 234, 221, 260; NCD00264: T103000000269, 275</span></div>
+<div class="o"><label><input type="radio" name="NCD00226-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00226-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00226-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00226-C3" data-nhan="NCD00226 · C3 · Một câu trộn phép của ≥2 bảng"><div class="t"><b>C3. Một câu trộn phép của ≥2 bảng</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> dạng bảng vs NCD00264 <code>NDB02806</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02806</code>, kể cả chỉ trộn bảng 2–5</b><br><span class="lab">Vì sao:</span> Mô tả <code>NDB02806</code>: "không xoay quanh một bảng duy nhất"; nhóm ôn 2–5 không có dạng trộn. Nhãn người T103000000308 (bảng 9 + bảng 6, gán <code>NDB02047</code>) trái mô tả — có lẽ gán theo bài học<br><span class="lab">Câu chứng:</span> <span class="m">T103000000308</span></div>
+<div class="o"><label><input type="radio" name="NCD00226-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00226-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00226-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00226-C4" data-nhan="NCD00226 · C4 · Biểu thức có $\times$ / $:$; điền dấu giữa hai biểu thức"><div class="t"><b>C4. Biểu thức có $\times$ / $:$; điền dấu giữa hai biểu thức</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> dạng bảng vs NCD00267 <code>NDB02780</code>; <code>NDB02033</code> vs <code>NDB02780</code> (vs NCD00265 <code>NDB02051</code> theo nhãn người)<br><span class="lab">Đề xuất:</span> <b>Đúng hai phép: một phép trong bảng + một phép $+$ $-$, không ngoặc ⇒ dạng bảng; còn lại (ngoặc, ≥3 phép, hai phép $\times$ $:$, vượt bảng) ⇒ <code>NDB02780</code>. So sánh: mỗi vế / phương án là MỘT phép ⇒ <code>NDB02033</code>; mỗi vế là biểu thức ≥2 phép có $\times$ / $:$ ⇒ <code>NDB02780</code></b><br><span class="lab">Vì sao:</span> Ví dụ mọi dạng bảng đúng mẫu "một phép bảng ± một số"; <code>NDB02033</code> có nhãn người với phép $\times$ / $:$ đơn; 3 nhãn người gán <code>NDB02051</code> cho điền dấu biểu thức trái mô tả <code>NDB02051</code> (không có cụm "gấp … lần")<br><span class="lab">Câu chứng:</span> <span class="m">T103000000293; T1030000001352, 1353, 1354</span></div>
+<div class="o"><label><input type="radio" name="NCD00226-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00226-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00226-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00226-C5" data-nhan="NCD00226 · C5 · Lời văn hai bước chỉ $+$ $-$"><div class="t"><b>C5. Lời văn hai bước chỉ $+$ $-$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02036</code> vs NCD00265 <code>NDB02057</code><br><span class="lab">Đề xuất:</span> <b>Nhiều hơn / ít hơn rồi tổng ⇒ <code>NDB02036</code>; chuỗi thêm – bớt (có, bán, nhập thêm, còn) ⇒ <code>NDB02057</code>; có $\times$ / $:$ ⇒ <code>NDB02057</code></b><br><span class="lab">Vì sao:</span> Mô tả <code>NDB02036</code> ghi "một hoặc hai bước dùng phép cộng, trừ" (ví dụ 2 hai bước); mô tả <code>NDB02057</code> nêu "số lượng sau khi thêm bớt". Ví dụ 1 của <code>NDB02057</code> (Lan 25, Minh nhiều hơn 8, cả hai) lệch ⇒ theo mô tả <code>NDB02036</code><br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ)</span></div>
+<div class="o"><label><input type="radio" name="NCD00226-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00226-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00226-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00226-C6" data-nhan="NCD00226 · C6 · Độ dài đường gấp khúc (cộng các đoạn)"><div class="t"><b>C6. Độ dài đường gấp khúc (cộng các đoạn)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02037</code> vs trống<br><span class="lab">Đề xuất:</span> <b>Chủ đề NCD00227, để trống <code>THIẾU DẠNG: Độ dài đường gấp khúc</code></b><br><span class="lab">Vì sao:</span> Khâu chính là hiểu đường gấp khúc, không phải thứ tự cộng trừ; bản đồ K3 chưa có dạng; <code>spec-giai-bai.md</code> Khối 3 ghi hai câu đang ở <code>NDB02037</code> là lệch<br><span class="lab">Câu chứng:</span> <span class="m">T1030000001499, 1493 (nêu trong <code>spec-giai-bai.md</code> Khối 3, không có trong <code>_cau-mau</code>)</span></div>
+<div class="o"><label><input type="radio" name="NCD00226-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00226-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00226-C6" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (1)</h3><div class="q" data-k="NCD00226-D1" data-nhan="NCD00226 · D1 · Xem lịch: ngày ⇄ thứ trong tuần"><div class="t"><b>D1. Xem lịch: ngày ⇄ thứ trong tuần</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Cho thứ của một ngày, hỏi thứ của ngày khác (đếm thêm / bớt theo tuần 7 ngày)<br><span class="lab">Câu chứng:</span> <span class="m">T103000000238</span><br><span class="lab">Dạng gần nhất:</span> — (không có; phép tính là <code>NDB02035</code>)</div>
+<div class="o"><label><input type="radio" name="NCD00226-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00226-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00226-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00226-D1" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: (1) SỐ trong phạm vi 1000: đọc, viết, giá trị chữ số theo hàng, tách tổng, liền trước – liền sau, tia số, so sánh, sắp xếp, lập số · (2) CỘNG / TRỪ số đến ba chữ số (có nhớ hay không): đặt tính, biểu thức chỉ có $+$ $-$, lời văn nhiều hơn / ít hơn / tổng, tìm số hạng – số bị trừ – số trừ · (3) bảng nhân, chia 2, 3, 4, 5: tính nhẩm, điền số, biểu thức "một phép $\times$ / $:$ trong bảng + một phép $+$ $-$", lời văn MỘT phép trong bảng.</div>
+<div class="li" style="margin-left:0px">• Phân biệt các chủ đề SỐ HỌC khối 3 theo CÁCH GIẢI (chỗ dễ lẫn nhất):</div>
+<div class="li" style="margin-left:18px">• Phép quyết định là $+$ / $-$ (mọi độ lớn đến 1000, có nhớ hay không) ⇒ ở đây.</div>
+<div class="li" style="margin-left:18px">• $\times$ / $:$ TRONG BẢNG (một thừa số 2…9, thừa số kia 1…10; chia: số chia 2…9, thương 1…10): bảng 2, 3, 4, 5 ⇒ ở đây; bảng 6, 7, 8, 9 ⇒ NCD00264 (<code>NDB02044</code>–<code>NDB02047</code>). Bảng nào: phép nhân theo THỪA SỐ THỨ NHẤT (lời văn: số trong "mỗi … có n"), phép chia theo SỐ CHIA (C#2). Lệnh "đặt tính" phép chia ⇒ NCD00265 <code>NDB02052</code>.</div>
+<div class="li" style="margin-left:18px">• Thừa số 0 hoặc 1 ⇒ NCD00264 <code>NDB02781</code>. Một câu trộn phép của ≥2 bảng (kể cả chỉ bảng 2–5) ⇒ NCD00264 <code>NDB02806</code> (C#3).</div>
+<div class="li" style="margin-left:18px">• $\times$ / $:$ VƯỢT bảng: số hai chữ số $\times$ một chữ số, mọi phép chia có dư, chia hai lượt (thương hai chữ số) ⇒ NCD00265 · số BA chữ số $\times$ / $:$ một chữ số ⇒ NCD00267.</div>
+<div class="li" style="margin-left:18px">• Biểu thức có ngoặc kèm $\times$ / $:$, hoặc ≥3 phép có $\times$ / $:$, hoặc hai phép $\times$ / $:$, hoặc phép $\times$ / $:$ vượt bảng ⇒ NCD00267 <code>NDB02780</code> (C#4).</div>
+<div class="li" style="margin-left:18px">• Tìm thừa số, số bị chia, số chia (mọi độ lớn) ⇒ NCD00264 (<code>NDB02048</code>, <code>NDB02049</code>). Ở đây chỉ tìm số hạng, số bị trừ, số trừ.</div>
+<div class="li" style="margin-left:0px">• Không thuộc — khác:</div>
+<div class="li" style="margin-left:18px">• "Gấp … lên … lần", "giảm … đi … lần" ⇒ NCD00265 (<code>NDB02051</code>, <code>NDB02054</code>) · "gấp mấy lần" ⇒ NCD00267 <code>NDB02798</code>.</div>
+<div class="li" style="margin-left:18px">• Lời văn hai bước có ít nhất một $\times$ / $:$ (mỗi … có, chia đều, gấp), hoặc chuỗi thêm – bớt (có, bán, nhập thêm, còn lại) ⇒ NCD00265 <code>NDB02057</code>. Hai bước chỉ $+$ $-$ kiểu "tìm số của bạn thứ hai (nhiều hơn / ít hơn) rồi tổng" ⇒ ở đây <code>NDB02036</code> (C#5).</div>
+<div class="li" style="margin-left:18px">• "Một phần mấy" ($\frac12$, $\frac13$…) ⇒ NCD00264 (<code>NDB02055</code>, <code>NDB02056</code>).</div>
+<div class="li" style="margin-left:18px">• Khâu chính là đổi đơn vị / so sánh số đo khác đơn vị (mm, cm, dm, m, g, kg, ml, l) hoặc nhiệt độ °C ⇒ NCD00266. Số đo cùng đơn vị chỉ là nhãn, khâu chính là nhiều hơn / ít hơn / cộng trừ ⇒ ở đây.</div>
+<div class="li" style="margin-left:18px">• Hình (điểm, đoạn thẳng, góc, hình tròn, tam giác, tứ giác, khối) ⇒ NCD00227; độ dài đường gấp khúc ⇒ NCD00227, chưa có dạng (C#6).</div>
+<div class="li" style="margin-left:18px">• Xem lịch (ngày ⇄ thứ), xem đồng hồ ⇒ ở ĐÂY nhưng chưa có dạng (mục D).</div>
+
+</div></details>
+<details><summary>Sổ 16 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02029 · 02030 · 02031 · 02032 · 02033 · 02034 · 02807 · 02035 · 02036 · 02037 · 02038 · 02039 · 02040 · 02041 · 02042 · 02043.</p>
+<p>Luật chung phần cộng trừ: đúng MỘT phép ⇒ <code>NDB02035</code> (nhiều phép rời mỗi phép một ô vẫn là một phép) · ≥2 phép trong một biểu thức ⇒ <code>NDB02037</code> · lời văn ⇒ <code>NDB02036</code> · phép có ô trống / $x$ ⇒ <code>NDB02038</code> / <code>NDB02039</code>.</p>
+
+<h4>Ôn tập và bổ sung › Ôn tập các số trong phạm vi 1000</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02029</b> · Đọc và viết số tự nhiên</div>
+<div class="li" style="margin-left:18px">• Nhận: số ba chữ số → đọc thành lời (linh, mốt, tư, lăm); cách đọc hoặc "a trăm, b chục, c đơn vị" → viết số. Kết quả là chữ hoặc một số.</div>
+<div class="li" style="margin-left:18px">• Khác: <code>NDB02030</code> khi kết quả là một tổng, viết tổng $800+60+4$ thành số, hoặc hỏi giá trị của một chữ số theo hàng.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Viết số: chín trăm hai mươi lăm.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02030</b> · Tách số thành tổng các số</div>
+<div class="li" style="margin-left:18px">• Nhận: viết số thành tổng trăm + chục + đơn vị, hoặc tổng → số; giá trị của chữ số ở một hàng (nhãn người T103000000556).</div>
+<div class="li" style="margin-left:18px">• Khác: điền dấu "$300+40+2$ … $342$" ⇒ <code>NDB02033</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Trong số $863$, chữ số $6$ có giá trị là bao nhiêu?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02031</b> · Số liền trước, số liền sau</div>
+<div class="li" style="margin-left:18px">• Nhận: số liền trước / liền sau; điền để được ba số liên tiếp (hơn kém đúng $1$).</div>
+<div class="li" style="margin-left:18px">• Khác: tia số hoặc dãy cách đều bước $10$, $50$, $100$… ⇒ <code>NDB02032</code> (C#1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Số liền sau của $799$ là số nào?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02032</b> · Biểu diễn số trên tia số</div>
+<div class="li" style="margin-left:18px">• Nhận: tia số vạch cách đều, điền vạch trống; tìm mỗi khoảng hơn kém bao nhiêu (hiệu chia số khoảng) rồi cộng / trừ. Gồm dãy số cách đều bước khác $1$ không vẽ tia (đề xuất, C#1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Vạch thứ nhất ghi $300$, vạch thứ tư ghi $600$; điền vạch thứ hai, ba, sáu.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02033</b> · So sánh số tự nhiên</div>
+<div class="li" style="margin-left:18px">• Nhận: điền $>,&lt;,=$ giữa hai số hoặc hai vế là MỘT phép tính / tổng trăm–chục–đơn vị; cho nhiều PHÉP TÍNH, tính rồi chọn kết quả lớn nhất / bé nhất, ghép cặp bằng nhau, đếm phép lớn hơn / bé hơn một số. Mỗi phép có thể là $+$, $-$, $\times$, $:$ (nhãn người T103000000070, 075, 293).</div>
+<div class="li" style="margin-left:18px">• Khác: cho SỐ sẵn (không phải phép tính), tìm lớn nhất / bé nhất hay xếp thứ tự ⇒ <code>NDB02034</code> · mỗi vế là biểu thức ≥2 phép có $\times$ / $:$ ⇒ NCD00267 <code>NDB02780</code> (C#4).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $900-30$ … $800+80$</div>
+<div class="li" style="margin-left:0px">• <b>NDB02034</b> · Sắp xếp dãy số theo thứ tự</div>
+<div class="li" style="margin-left:18px">• Nhận: ≥3 số cho sẵn; xếp bé → lớn / lớn → bé, hoặc chọn số lớn nhất / bé nhất trong các số đó.</div>
+<div class="li" style="margin-left:18px">• Khác: phải TỰ LẬP số (thẻ chữ số, điều kiện) ⇒ <code>NDB02807</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Xếp $84, 408, 480, 57, 840$ theo thứ tự từ lớn đến bé.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02807</b> · Lập số, tìm số theo điều kiện</div>
+<div class="li" style="margin-left:18px">• Nhận: thẻ chữ số (mỗi thẻ một lần) hoặc điều kiện (tròn chục, tròn trăm, trong một khoảng, chữ số ở một hàng, lớn nhất / bé nhất có ba chữ số khác nhau…) → lập, liệt kê, đếm số thoả.</div>
+<div class="li" style="margin-left:18px">• Khác: "số bé nhất có ba chữ số" chỉ là một số liệu trong bài tính khác ⇒ dạng của khâu tính đó.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dùng ba thẻ $1, 4, 7$ lập số bé nhất có ba chữ số lớn hơn $400$.</div>
+
+<h4>Ôn tập và bổ sung › Phép cộng-trừ trong phạm vi 1000</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02035</b> · Phép cộng-trừ 2 số</div>
+<div class="li" style="margin-left:18px">• Nhận: đúng MỘT phép $+$ hoặc $-$ với số đến ba chữ số (có nhớ / không nhớ); đặt tính rồi tính, tính.</div>
+<div class="li" style="margin-left:18px">• Khác: ≥2 phép trong một biểu thức ⇒ <code>NDB02037</code> · có ô trống / $x$ ⇒ <code>NDB02038</code> / <code>NDB02039</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đặt tính rồi tính $705-368$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02036</b> · Bài toán lời văn (nhiều/ít hơn, tổng)</div>
+<div class="li" style="margin-left:18px">• Nhận: lời văn MỘT bước $+$ / $-$ (nhiều hơn, ít hơn, thêm, bớt, còn lại, tất cả, cả hai), hoặc HAI bước chỉ $+$ $-$: tìm số của bạn thứ hai bằng nhiều hơn / ít hơn rồi tính tổng.</div>
+<div class="li" style="margin-left:18px">• Khác: hai bước có $\times$ / $:$, hoặc chuỗi thêm rồi bớt ⇒ NCD00265 <code>NDB02057</code> (C#5) · so sánh bằng "lần" ⇒ NCD00265 / NCD00267.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Thùng một có $125$ l dầu, thùng hai ít hơn $38$ l. Cả hai thùng có bao nhiêu lít?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02037</b> · Biểu thức chứa cộng trừ hỗn hợp</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức ≥2 phép, CHỈ $+$ và $-$ (có thể có ngoặc): tính giá trị, tính thuận tiện (nhóm thành tròn chục, tròn trăm).</div>
+<div class="li" style="margin-left:18px">• Khác: có $\times$ / $:$ ⇒ dạng bảng bên dưới / NCD00267 <code>NDB02780</code> · độ dài đường gấp khúc ⇒ trống (C#6).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính bằng cách thuận tiện: $186+349+214+51$.</div>
+
+<h4>Ôn tập và bổ sung › Tìm thành phần trong phép cộng, trừ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02038</b> · Tìm số hạng trong tổng</div>
+<div class="li" style="margin-left:18px">• Nhận: phép CỘNG thiếu một số hạng (chỗ chấm, ô trống, $x$), hoặc "tổng là …, một số hạng là …, tìm số hạng kia".</div>
+<div class="li" style="margin-left:18px">• Khác: thiếu số trong phép $\times$ / $:$ ⇒ NCD00264.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $x$: $x+36=90$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02039</b> · Tìm số bị trừ, số trừ</div>
+<div class="li" style="margin-left:18px">• Nhận: phép TRỪ thiếu số bị trừ (hiệu + số trừ) hoặc số trừ (số bị trừ − hiệu).</div>
+<div class="li" style="margin-left:18px">• Khác: <code>NDB02038</code> khi phép đề cho là phép cộng.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $x$: $400-x=158$.</div>
+
+<h4>Ôn tập và bổ sung › Ôn tập bảng nhân, bảng chia 2, 5, 3, 4</h4>
+<p>Luật chung nhóm: mọi phép thuộc MỘT bảng (chọn bảng theo C#2) ⇒ dạng bảng đó. Nhận chung: tính nhẩm, điền số, biểu thức "một phép bảng + một phép $+$ $-$" (không ngoặc), lời văn MỘT phép trong bảng (mỗi nhóm có n…, chia đều cho n…, mỗi nhóm n thì được mấy nhóm). Khác chung: thừa số 0 / 1 ⇒ NCD00264 <code>NDB02781</code> · trộn ≥2 bảng ⇒ NCD00264 <code>NDB02806</code> (C#3) · lời văn một phép vượt bảng ⇒ NCD00265 <code>NDB02799</code> · biểu thức khác ⇒ NCD00267 <code>NDB02780</code> (C#4).</p>
+<div class="li" style="margin-left:0px">• <b>NDB02040</b> · Bảng nhân, chia 2</div>
+<div class="li" style="margin-left:18px">• Nhận: như luật nhóm, bảng 2.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính: $18:2-4$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02041</b> · Bảng nhân chia 5</div>
+<div class="li" style="margin-left:18px">• Nhận: như luật nhóm, bảng 5.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Mua $15$ kg gạo, mỗi tuần ăn hết $5$ kg. Mấy tuần thì hết? (nhãn người)</div>
+<div class="li" style="margin-left:0px">• <b>NDB02042</b> · Bảng nhân, chia 3</div>
+<div class="li" style="margin-left:18px">• Nhận: như luật nhóm, bảng 3.</div>
+<div class="li" style="margin-left:18px">• Mẫu: $30$ bạn chia thành các nhóm, mỗi nhóm $3$ bạn. Được mấy nhóm? (nhãn người)</div>
+<div class="li" style="margin-left:0px">• <b>NDB02043</b> · Bảng nhân, chia 4</div>
+<div class="li" style="margin-left:18px">• Nhận: như luật nhóm, bảng 4.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Mỗi con thỏ có $4$ chân. $6$ con thỏ có bao nhiêu chân? (nhãn người — bảng theo số "mỗi … có")</div>
+
+</div></details></section><section class="cd"><h2>Bảng nhân, bảng chia (NCD00264)</h2>
+<h3>Ranh giới đề xuất (4)</h3><div class="q" data-k="NCD00264-C1" data-nhan="NCD00264 · C1 · Một câu trộn phép của ≥2 bảng"><div class="t"><b>C1. Một câu trộn phép của ≥2 bảng</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> dạng bảng (<code>NDB02047</code>) vs <code>NDB02806</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02806</code>, kể cả chỉ trộn bảng 2–5 (NCD00226 C#3)</b><br><span class="lab">Vì sao:</span> Mô tả <code>NDB02806</code> "không xoay quanh một bảng duy nhất". Nhãn người T103000000308 ($9\times5$; $6\times4$; $72:9$; $42:6$ gán <code>NDB02047</code>) trái mô tả — có lẽ gán theo bài học "Bảng nhân 9"<br><span class="lab">Câu chứng:</span> <span class="m">T103000000308</span></div>
+<div class="o"><label><input type="radio" name="NCD00264-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00264-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00264-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00264-C2" data-nhan="NCD00264 · C2 · Lời văn MỘT phép, chia đều / chia nhóm / mỗi … có, trong bảng"><div class="t"><b>C2. Lời văn MỘT phép, chia đều / chia nhóm / mỗi … có, trong bảng</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02048</code> (ví dụ 2 + lý thuyết: túi gạo, ca nước) vs dạng bảng vs NCD00265 <code>NDB02799</code><br><span class="lab">Đề xuất:</span> <b>Trong bảng ⇒ dạng bảng (theo số chia / thừa số thứ nhất); vượt bảng ⇒ <code>NDB02799</code>. <code>NDB02048</code> / <code>NDB02049</code> chỉ khi đề cho PHÉP TÍNH thiếu số (chỗ chấm, ô trống, $x$, lời "một số nhân / chia … được …")</b><br><span class="lab">Vì sao:</span> Nhãn người "36 ghế xếp 6 hàng đều, mỗi hàng?" và "cắm đều 3 lọ" đều vào dạng bảng; mô tả dạng bảng ghi rõ lời văn một bước; ví dụ 2 <code>NDB02048</code> lệch ⇒ theo nhãn người + mô tả dạng bảng<br><span class="lab">Câu chứng:</span> <span class="m">T103000000275, 269; NCD00226: T103000000260</span></div>
+<div class="o"><label><input type="radio" name="NCD00264-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00264-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00264-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00264-C3" data-nhan="NCD00264 · C3 · Tìm số qua hai phép ("lấy một số nhân với 9 rồi cộng 19 được số bé nhất có ba chữ số")"><div class="t"><b>C3. Tìm số qua hai phép ("lấy một số nhân với 9 rồi cộng 19 được số bé nhất có ba chữ số")</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02048</code> vs NCD00226 <code>NDB02038</code> vs trống<br><span class="lab">Đề xuất:</span> <b>⇒ dạng tìm thành phần của phép gắn TRỰC TIẾP với số cần tìm (phép nhân ⇒ <code>NDB02048</code>, phép chia ⇒ <code>NDB02049</code>)</b><br><span class="lab">Vì sao:</span> Bước cuối ra đáp số và là kiến thức của chủ đề này; bước tính ngược phép cộng chỉ là bước phụ; bản đồ chưa có dạng "tìm số hai bước"<br><span class="lab">Câu chứng:</span> <span class="m">T1030000001554 (máy <code>NDB02048</code> vừa)</span></div>
+<div class="o"><label><input type="radio" name="NCD00264-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00264-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00264-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00264-C4" data-nhan="NCD00264 · C4 · Câu nhiều ý trộn tìm thừa số và tìm số bị chia / số chia"><div class="t"><b>C4. Câu nhiều ý trộn tìm thừa số và tìm số bị chia / số chia</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02048</code> vs <code>NDB02049</code><br><span class="lab">Đề xuất:</span> <b>Dạng có nhiều ý hơn (hoà ⇒ dạng sau <code>NDB02049</code>), <code>vua</code>, <code>dang2</code> = dạng kia</b><br><span class="lab">Vì sao:</span> Luật chung câu nhiều ý; hai dạng cùng nhóm nên đề xuất cả hai thay vì để trống<br><span class="lab">Câu chứng:</span> <span class="m">T1030000001556 (máy <code>NDB02049</code> vừa)</span></div>
+<div class="o"><label><input type="radio" name="NCD00264-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00264-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00264-C4" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (0)</h3><p class="m">Không có kiểu bài thiếu dạng.</p>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: $\times$ / $:$ TRONG bảng 6, 7, 8, 9 (tính nhẩm, điền số, biểu thức "một phép bảng + một phép $+$ $-$", lời văn MỘT phép trong bảng) · nhân, chia với 0 và 1 · một câu trộn phép của ≥2 bảng (2…9), tam giác số / ô số tích · TÌM thừa số, số bị chia, số chia (chỗ chấm, ô trống, $x$, "một số nhân với 4 được 32"), mọi độ lớn số · MỘT PHẦN MẤY: nhận biết $\frac1n$ trên hình, tìm $\frac1n$ của một số lượng (kể cả phần còn lại).</div>
+<div class="li" style="margin-left:0px">• Phân biệt các chủ đề SỐ HỌC khối 3 theo CÁCH GIẢI:</div>
+<div class="li" style="margin-left:18px">• Trong bảng nghĩa là: một thừa số 2…9, thừa số kia 1…10; chia: số chia 2…9, thương 1…10. Chọn bảng: phép nhân theo thừa số THỨ NHẤT (lời văn: số "mỗi … có n"), phép chia theo SỐ CHIA (NCD00226 C#2). Chỉ một bảng 2, 3, 4 hoặc 5 ⇒ NCD00226 (<code>NDB02040</code>–<code>NDB02043</code>).</div>
+<div class="li" style="margin-left:18px">• Lệnh "đặt tính" phép chia một lượt ⇒ NCD00265 <code>NDB02052</code>; mọi phép chia có dư ⇒ NCD00265 <code>NDB02053</code>.</div>
+<div class="li" style="margin-left:18px">• Vượt bảng (số hai chữ số $\times$ một chữ số, chia hai lượt) ⇒ NCD00265; lời văn một phép vượt bảng ⇒ NCD00265 <code>NDB02799</code>; số ba chữ số $\times$ / $:$ ⇒ NCD00267.</div>
+<div class="li" style="margin-left:18px">• Biểu thức có ngoặc / ≥3 phép / hai phép $\times$ $:$ / vượt bảng ⇒ NCD00267 <code>NDB02780</code>.</div>
+<div class="li" style="margin-left:18px">• So sánh, chọn kết quả lớn nhất / bé nhất của các phép (mỗi phương án MỘT phép, kể cả $\times$ $:$) ⇒ NCD00226 <code>NDB02033</code> (nhãn người T103000000293).</div>
+<div class="li" style="margin-left:18px">• Tìm số hạng, số bị trừ, số trừ ⇒ NCD00226 (<code>NDB02038</code>, <code>NDB02039</code>).</div>
+<div class="li" style="margin-left:18px">• "Gấp / giảm … lần" ⇒ NCD00265 (<code>NDB02051</code>, <code>NDB02054</code>); "gấp mấy lần" ⇒ NCD00267 <code>NDB02798</code>.</div>
+<div class="li" style="margin-left:18px">• Lời văn hai bước ⇒ NCD00265 <code>NDB02057</code> — trừ "$\frac1n$ … rồi phần còn lại" ở đây <code>NDB02056</code>.</div>
+
+</div></details>
+<details><summary>Sổ 10 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02044 · 02045 · 02046 · 02047 · 02781 · 02806 · 02048 · 02049 · 02055 · 02056.</p>
+
+<h4>Bảng nhân, bảng chia › Bảng nhân, bảng chia 6, 7, 8, 9</h4>
+<p>Luật chung nhóm: mọi phép thuộc MỘT bảng ⇒ dạng bảng đó; ≥2 bảng ⇒ <code>NDB02806</code> (C#1); thừa số 0 / 1 ⇒ <code>NDB02781</code>. Nhận chung của bốn dạng bảng: tính nhẩm, điền số, biểu thức "một phép bảng + một phép $+$ $-$" (không ngoặc), lời văn MỘT phép trong bảng — chia đều, chia nhóm, mỗi … có … (nhãn người); lời văn kiểu này KHÔNG vào <code>NDB02048</code> / <code>NDB02049</code> (C#2).</p>
+<div class="li" style="margin-left:0px">• <b>NDB02044</b> · Bảng nhân, chia 6</div>
+<div class="li" style="margin-left:18px">• Nhận: như luật nhóm, bảng 6.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Xếp $48$ cái bánh vào các hộp, mỗi hộp $6$ cái. Được mấy hộp? (nhãn người)</div>
+<div class="li" style="margin-left:0px">• <b>NDB02045</b> · Bảng nhân, chia 7</div>
+<div class="li" style="margin-left:18px">• Nhận: như luật nhóm, bảng 7.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính: $56:7-3$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02046</b> · Bảng nhân, chia 8</div>
+<div class="li" style="margin-left:18px">• Nhận: như luật nhóm, bảng 8.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính: $8\times9-40$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02047</b> · Bảng nhân, chia 9</div>
+<div class="li" style="margin-left:18px">• Nhận: như luật nhóm, bảng 9.</div>
+<div class="li" style="margin-left:18px">• Khác: câu có cả phép bảng 9 lẫn bảng khác ⇒ <code>NDB02806</code> (C#1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính nhẩm: $9\times6$; $45:9$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02781</b> · Nhân, chia với 0 và 1</div>
+<div class="li" style="margin-left:18px">• Nhận: thừa số 0 hoặc 1, chia cho 1, 0 chia cho một số; khẳng định đúng / sai về các quy tắc này (không có phép chia cho 0).</div>
+<div class="li" style="margin-left:18px">• Khác: so sánh nhiều phép mà một phương án có $\times1$ ⇒ NCD00226 <code>NDB02033</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính: $8\times1$; $8\times0$; $0:8$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02806</b> · Ôn tập các bảng nhân, bảng chia</div>
+<div class="li" style="margin-left:18px">• Nhận: một câu trộn phép của ≥2 bảng khác nhau (2…9, kể cả chỉ bảng 2–5); tam giác số / ô số mỗi ô là tích hai số (nhân để tìm ô trên, chia để tìm thừa số).</div>
+<div class="li" style="margin-left:18px">• Khác: mọi phép cùng một bảng ⇒ dạng bảng đó (bảng 2–5: NCD00226).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính nhẩm: $6\times7$; $48:8$; $9\times4$; $35:5$.</div>
+
+<h4>Bảng nhân, bảng chia › Tìm thành phần chưa biết trong phép nhân, chia</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02048</b> · Tìm thừa số trong 1 tích</div>
+<div class="li" style="margin-left:18px">• Nhận: phép NHÂN thiếu một thừa số (chỗ chấm, ô trống, $x$, "số nào nhân với 4 thì được 32"), mọi độ lớn số: tích chia thừa số kia.</div>
+<div class="li" style="margin-left:18px">• Khác: lời văn tình huống chia đều ("… như nhau có tất cả …, mỗi … bao nhiêu") ⇒ dạng bảng / NCD00265 <code>NDB02799</code> (C#2) · tìm số qua hai phép ("nhân 9 rồi cộng 19 được …") ⇒ ở đây (C#3).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $x$: $x\times4=32$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02049</b> · Tìm số bị chia, số chia trong 1 thương</div>
+<div class="li" style="margin-left:18px">• Nhận: phép CHIA thiếu số bị chia (thương $\times$ số chia) hoặc số chia (số bị chia : thương); phải nhận ra đang tìm cái nào.</div>
+<div class="li" style="margin-left:18px">• Khác: <code>NDB02048</code> khi phép đề cho là phép nhân · câu nhiều ý trộn tìm thừa số với tìm số bị chia / số chia ⇒ dạng nhiều ý hơn, <code>vua</code> (C#4).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tìm $x$: $56:x=8$.</div>
+
+<h4>Bảng nhân, bảng chia › Một phần mấy</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02055</b> · Nhận biết và cách viết 1 phần mấy</div>
+<div class="li" style="margin-left:18px">• Nhận: hình / vật (hình tròn, hình vuông, băng giấy, bánh) chia phần bằng nhau, tô hay lấy một phần → gọi tên, viết $\frac1n$; cho $\frac1n$ hỏi chia mấy phần; chọn hình đã tô $\frac1n$. Không tính ra số lượng.</div>
+<div class="li" style="margin-left:18px">• Khác: <code>NDB02056</code> khi phải tính ra một số cụ thể.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bánh chia $3$ phần bằng nhau, Nam ăn $1$ phần. Nam ăn một phần mấy chiếc bánh?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02056</b> · Bài toán lời văn liên quán 1 phần mấy</div>
+<div class="li" style="margin-left:18px">• Nhận: một số lượng và $\frac1n$ của nó → số lượng ứng với phần đó (chia cho n), hoặc phần còn lại (thêm một phép trừ — mô tả ghi rõ, vẫn ở đây).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Lớp có $32$ bạn, $\frac14$ số bạn học cờ vua. Bao nhiêu bạn không học cờ vua?</div>
+
+</div></details></section><section class="cd"><h2>Làm quen với hình phẳng, hình khối (NCD00227)</h2>
+<h3>Ranh giới đề xuất (4)</h3><div class="q" data-k="NCD00227-C1" data-nhan="NCD00227 · C1 · Vẽ hình tròn (compa) theo bán kính / đường kính cho trước"><div class="t"><b>C1. Vẽ hình tròn (compa) theo bán kính / đường kính cho trước</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02062</code> vs trống<br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02062</code></b><br><span class="lab">Vì sao:</span> Kiến thức đo là bán kính / đường kính; bản đồ không có dạng vẽ hình tròn; <code>spec-giai-bai.md</code> Khối 3 có khuôn trình bày bài vẽ hình tròn<br><span class="lab">Câu chứng:</span> <span class="m">—</span></div>
+<div class="o"><label><input type="radio" name="NCD00227-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00227-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00227-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00227-C2" data-nhan="NCD00227 · C2 · Tổng độ dài các cạnh hình vuông / chữ nhật (chưa học chu vi)"><div class="t"><b>C2. Tổng độ dài các cạnh hình vuông / chữ nhật (chưa học chu vi)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02067</code> vs <code>NDB02068</code> vs trống<br><span class="lab">Đề xuất:</span> <b>Không vẽ ⇒ <code>NDB02067</code>; có vẽ ⇒ <code>NDB02068</code></b><br><span class="lab">Vì sao:</span> Ví dụ 2 của <code>NDB02068</code> (vẽ rồi tính tổng bốn cạnh); không vẽ thì khâu chính là tìm độ dài các cạnh<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ)</span></div>
+<div class="o"><label><input type="radio" name="NCD00227-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00227-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00227-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00227-C3" data-nhan="NCD00227 · C3 · Đếm số hình tam giác / tứ giác, số góc vuông trong hình ghép"><div class="t"><b>C3. Đếm số hình tam giác / tứ giác, số góc vuông trong hình ghép</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02065</code> / <code>NDB02063</code> vs trống<br><span class="lab">Đề xuất:</span> <b>Đếm hình ⇒ <code>NDB02065</code>; đếm góc vuông ⇒ <code>NDB02063</code></b><br><span class="lab">Vì sao:</span> Gần nhất kỹ năng nhận biết hình / góc; bản đồ chưa có dạng đếm hình<br><span class="lab">Câu chứng:</span> <span class="m">—</span></div>
+<div class="o"><label><input type="radio" name="NCD00227-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00227-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00227-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00227-C4" data-nhan="NCD00227 · C4 · Câu hỏi chung khối lập phương và khối hộp chữ nhật (cùng có $6$ mặt, $8$ đỉnh, $12$ cạnh)"><div class="t"><b>C4. Câu hỏi chung khối lập phương và khối hộp chữ nhật (cùng có $6$ mặt, $8$ đỉnh, $12$ cạnh)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02069</code> vs <code>NDB02070</code><br><span class="lab">Đề xuất:</span> <b>Theo khối ở phương án đúng / khối đề hỏi; ngang nhau ⇒ <code>NDB02070</code> (dạng sau)</b><br><span class="lab">Vì sao:</span> Áp "dạng sau thắng" khi cả hai hợp<br><span class="lab">Câu chứng:</span> <span class="m">—</span></div>
+<div class="o"><label><input type="radio" name="NCD00227-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00227-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00227-C4" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (0)</h3><p class="m">Không có kiểu bài thiếu dạng.</p>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: điểm ở giữa, trung điểm đoạn thẳng · hình tròn: tâm, bán kính, đường kính · góc vuông / không vuông (nhận biết, vẽ bằng ê ke) · tam giác, tứ giác: tên, đỉnh, cạnh · hình vuông, hình chữ nhật: nhận dạng, độ dài cạnh, vẽ · khối lập phương, khối hộp chữ nhật (mặt, đỉnh, cạnh, vật quen thuộc). Kể cả khi phải làm một phép tính trên hình (nửa đoạn thẳng, đường kính $=$ bán kính $\times2$, cạnh kém nhau mấy cm).</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Đổi đơn vị độ dài (mm, cm, dm, m) là khâu chính ⇒ NCD00266 <code>NDB02058</code>.</div>
+<div class="li" style="margin-left:18px">• Lời văn về độ dài sợi dây, đoạn thẳng không xét hình: "gấp / giảm … lần" ⇒ NCD00265; "gấp mấy lần" ⇒ NCD00267 <code>NDB02798</code>; nhiều hơn / ít hơn ⇒ NCD00226 <code>NDB02036</code>.</div>
+<div class="li" style="margin-left:18px">• Độ dài đường gấp khúc (cộng các đoạn) ⇒ ở ĐÂY nhưng chưa có dạng: để trống <code>THIẾU DẠNG: Độ dài đường gấp khúc</code> (NCD00226 C#6).</div>
+<div class="li" style="margin-left:18px">• Chu vi, diện tích (học kì II) chưa có trong bản đồ; tổng độ dài các cạnh hình vuông / chữ nhật ⇒ ở đây <code>NDB02067</code> / <code>NDB02068</code> (C#2).</div>
+
+</div></details>
+<details><summary>Sổ 10 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02061 · 02062 · 02063 · 02064 · 02065 · 02066 · 02067 · 02068 · 02069 · 02070.</p>
+
+<h4>Hình học › Hình học phẳng</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02061</b> · Điểm ở giữa, trung điểm của đoạn thẳng</div>
+<div class="li" style="margin-left:18px">• Nhận: ba điểm thẳng hàng (hoặc hình có đoạn qua điểm) — điểm nào ở giữa hai điểm nào; trung điểm (chia đoạn thành hai đoạn bằng nhau); tính nửa đoạn ($AM=AB:2$) hoặc cả đoạn từ nửa.</div>
+<div class="li" style="margin-left:18px">• Khác: tâm hình tròn, hỏi bán kính / đường kính ⇒ <code>NDB02062</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đoạn $AB$ dài $12$ cm, $M$ là trung điểm của $AB$. Tính $AM$, $MB$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02062</b> · Xác định tâm, bán kính, đường kính hình tròn</div>
+<div class="li" style="margin-left:18px">• Nhận: gọi tên tâm, bán kính (nối tâm với điểm trên đường tròn), đường kính (qua tâm, hai đầu trên đường tròn); cho bán kính tính đường kính ($\times2$) hay ngược lại ($:2$); vẽ hình tròn theo bán kính / đường kính cho trước (đề xuất, C#1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình tròn tâm $O$ có đường kính $AB=16$ cm. Tính $OA$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02063</b> · Nhận biết góc vuông, không vuông</div>
+<div class="li" style="margin-left:18px">• Nhận: cho góc (trên hình, trên vật), dùng ê ke xác định góc vuông / không vuông; đếm số góc vuông của một hình (C#3).</div>
+<div class="li" style="margin-left:18px">• Khác: phải vẽ ⇒ <code>NDB02064</code> · dùng số góc vuông + độ dài cạnh để kết luận hình vuông / chữ nhật ⇒ <code>NDB02066</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tứ giác có $3$ góc khớp ê ke, $1$ góc không khớp. Có mấy góc vuông, mấy góc không vuông?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02064</b> · Thực hành vẽ góc vuông</div>
+<div class="li" style="margin-left:18px">• Nhận: vẽ góc vuông bằng ê ke (cho đỉnh, một cạnh, độ dài cạnh); vẽ xong hỏi hình vừa vẽ có mấy góc vuông vẫn ở đây.</div>
+<div class="li" style="margin-left:18px">• Khác: vẽ hình vuông / chữ nhật ⇒ <code>NDB02068</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Dùng ê ke vẽ góc vuông đỉnh $O$, cạnh $OA$ dài $4$ cm.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02065</b> · Nêu tên hình, đỉnh, cạnh trong hình tam giác, tứ giác</div>
+<div class="li" style="margin-left:18px">• Nhận: nêu tên hình, các đỉnh, các cạnh (hai đỉnh liền nhau) của tam giác / tứ giác; đếm số đỉnh, số cạnh; đếm số hình tam giác / tứ giác trong hình ghép (đề xuất, C#3). Không xét độ dài hay góc.</div>
+<div class="li" style="margin-left:18px">• Khác: xét góc vuông, cạnh bằng nhau để gọi tên hình vuông / chữ nhật ⇒ <code>NDB02066</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Nêu tên các đỉnh, các cạnh của tứ giác $MNPQ$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02066</b> · Nhận dạng hình vuông, hình chữ nhật</div>
+<div class="li" style="margin-left:18px">• Nhận: cho đặc điểm (số góc vuông, độ dài cạnh) hoặc hình vẽ, hỏi hình vuông hay hình chữ nhật; chỉ ra hình vuông / chữ nhật trong nhiều hình.</div>
+<div class="li" style="margin-left:18px">• Khác: biết hình rồi, hỏi độ dài cạnh còn lại ⇒ <code>NDB02067</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tứ giác $ABCD$ có $4$ góc vuông, $AB=CD=9$ cm, $BC=DA=4$ cm. Hình gì?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02067</b> · Đo độ dài các cạnh hình vuông, hình chữ nhật</div>
+<div class="li" style="margin-left:18px">• Nhận: đo cạnh bằng thước, hoặc từ độ dài đã biết suy ra các cạnh còn lại (bốn cạnh bằng nhau; cạnh đối bằng nhau; cạnh này ngắn hơn cạnh kia mấy cm); tổng độ dài các cạnh khi không phải vẽ (đề xuất, C#2).</div>
+<div class="li" style="margin-left:18px">• Khác: phải vẽ ⇒ <code>NDB02068</code> · đổi mm ⇄ cm là khâu chính ⇒ NCD00266 <code>NDB02058</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hình chữ nhật $ABCD$ có $AB=9$ cm, $BC$ ngắn hơn $AB$ $4$ cm. Tìm $BC$, $CD$, $DA$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02068</b> · Thực hành vẽ hình vuông, hình chữ nhật</div>
+<div class="li" style="margin-left:18px">• Nhận: vẽ hình vuông / chữ nhật có cạnh cho trước (giấy ô vuông, thước và ê ke); vẽ xong tính tổng độ dài các cạnh vẫn ở đây (ví dụ bản đồ).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Vẽ hình chữ nhật $ABCD$ dài $5$ cm, rộng $3$ cm.</div>
+
+<h4>Hình học › Hình khối</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02069</b> · Nhận biết khối lập phương</div>
+<div class="li" style="margin-left:18px">• Nhận: đề nói khối lập phương — số mặt ($6$, hình vuông bằng nhau), đỉnh ($8$), cạnh ($12$, bằng nhau); nhận vật dạng lập phương (xúc xắc, hộp vuông); cạnh dài $5$ cm thì bao nhiêu cạnh dài $5$ cm.</div>
+<div class="li" style="margin-left:18px">• Khác: mặt là hình chữ nhật / đề nói khối hộp chữ nhật ⇒ <code>NDB02070</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Khối lập phương có mấy mặt, mấy đỉnh, mấy cạnh? Các mặt là hình gì?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02070</b> · Nhận biết khối hộp chữ nhật</div>
+<div class="li" style="margin-left:18px">• Nhận: đề nói khối hộp chữ nhật — $6$ mặt hình chữ nhật (hai mặt đối diện bằng nhau), $8$ đỉnh, $12$ cạnh; nhận vật dạng hộp (hộp bánh, hộp bút, viên gạch); bài đếm áp dụng (nơ ở mỗi đỉnh, dải giấy ở mỗi cạnh).</div>
+<div class="li" style="margin-left:18px">• Khác: câu hỏi chung cả hai khối, chọn vật trong nhiều vật ⇒ dạng của khối ở phương án đúng; hai khối ngang nhau ⇒ ở đây (dạng sau, C#4).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Hộp quà dạng khối hộp chữ nhật, thắt nơ ở mỗi đỉnh. Cần mấy chiếc nơ?</div>
+
+</div></details></section><section class="cd"><h2>Phép nhân, phép chia trong phạm vi 100 (NCD00265)</h2>
+<h3>Ranh giới đề xuất (9)</h3><div class="q" data-k="NCD00265-C1" data-nhan="NCD00265 · C1 · Nhân / chia số BA chữ số với số một chữ số"><div class="t"><b>C1. Nhân / chia số BA chữ số với số một chữ số</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02050</code> / <code>NDB02052</code> (nhãn người) vs NCD00267 <code>NDB02783</code> / <code>NDB02784</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00267</b><br><span class="lab">Vì sao:</span> Mô tả <code>NDB02783</code>, <code>NDB02784</code> phân biệt đúng bằng "thừa số / số bị chia có ba chữ số"; hai nhãn người có lẽ gán trước khi có chủ đề 6<br><span class="lab">Câu chứng:</span> <span class="m">T103000000011 ($116\times6$), T103000000012 ($963:3$)</span></div>
+<div class="o"><label><input type="radio" name="NCD00265-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00265-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00265-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00265-C2" data-nhan="NCD00265 · C2 · Điền dấu $&gt;,&lt;,=$ giữa hai biểu thức có $\times$ / $:$ và $+$ $-$"><div class="t"><b>C2. Điền dấu $>,&lt;,=$ giữa hai biểu thức có $\times$ / $:$ và $+$ $-$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02051</code> (3 nhãn người) vs NCD00226 <code>NDB02033</code> vs NCD00267 <code>NDB02780</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00267 <code>NDB02780</code> (NCD00226 C#4)</b><br><span class="lab">Vì sao:</span> Đề không có cụm "gấp … lần" mà mô tả <code>NDB02051</code> đòi; khâu chính là thứ tự thực hiện; <code>NDB02033</code> chỉ nhận vế là một phép<br><span class="lab">Câu chứng:</span> <span class="m">T1030000001352, 1353, 1354</span></div>
+<div class="o"><label><input type="radio" name="NCD00265-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00265-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00265-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00265-C3" data-nhan="NCD00265 · C3 · Phép chia trong bảng; ví dụ `NDB02052` thương hai chữ số"><div class="t"><b>C3. Phép chia trong bảng; ví dụ <code>NDB02052</code> thương hai chữ số</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02052</code> vs dạng bảng (NCD00226 / NCD00264) vs <code>NDB03065</code><br><span class="lab">Đề xuất:</span> <b>Lệnh đặt tính, chia hết một lượt ⇒ <code>NDB02052</code>; tính nhẩm / điền / biểu thức / lời văn chia đều trong bảng ⇒ dạng bảng; thương hai chữ số ⇒ <code>NDB03065</code>; nhận biết hết / có dư ⇒ <code>NDB02053</code> (dạng sau, mô tả ghi rõ)</b><br><span class="lab">Vì sao:</span> Nhãn người lời văn trong bảng ⇒ dạng bảng; mô tả <code>NDB02052</code> "chia một lượt" mà ví dụ $48:4$, $75:5$ và lý thuyết PP là chia hai lượt ⇒ theo mô tả<br><span class="lab">Câu chứng:</span> <span class="m">NCD00264: T103000000269, 275</span></div>
+<div class="o"><label><input type="radio" name="NCD00265-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00265-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00265-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00265-C4" data-nhan="NCD00265 · C4 · Số hai chữ số $\times$ một chữ số, tích vượt 100 ($24\times6$)"><div class="t"><b>C4. Số hai chữ số $\times$ một chữ số, tích vượt 100 ($24\times6$)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02050</code> ("tích không quá 100") vs NCD00267 <code>NDB02783</code> (thừa số ba chữ số)<br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02050</code> (số chữ số của thừa số thứ nhất quyết)</b><br><span class="lab">Vì sao:</span> <code>NDB02783</code> tự phân biệt bằng số chữ số thừa số thứ nhất; cách giải hai lượt nhân như <code>NDB02050</code>; ví dụ 2 <code>NDB02057</code> có $24\times6=144$<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ)</span></div>
+<div class="o"><label><input type="radio" name="NCD00265-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00265-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00265-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00265-C5" data-nhan="NCD00265 · C5 · Gấp / giảm … lần rồi hỏi "cả hai""><div class="t"><b>C5. Gấp / giảm … lần rồi hỏi "cả hai"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02051</code> / <code>NDB02054</code> vs <code>NDB02057</code> (dạng sau)<br><span class="lab">Đề xuất:</span> <b>Giữ <code>NDB02051</code> / <code>NDB02054</code></b><br><span class="lab">Vì sao:</span> Lý thuyết PP và ví dụ 2 của chính hai dạng này làm bài "cả hai" — nguồn ghi rõ, ngoại lệ của "dạng sau thắng"<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ)</span></div>
+<div class="o"><label><input type="radio" name="NCD00265-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00265-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00265-C5" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00265-C6" data-nhan="NCD00265 · C6 · Chuỗi thao tác bằng lời "giảm / thêm n đơn vị rồi gấp / giảm m lần""><div class="t"><b>C6. Chuỗi thao tác bằng lời "giảm / thêm n đơn vị rồi gấp / giảm m lần"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> NCD00267 <code>NDB02780</code> vs <code>NDB02051</code> / <code>NDB02054</code><br><span class="lab">Đề xuất:</span> <b>Theo thao tác "lần" trong đề: gấp ⇒ <code>NDB02051</code>, giảm … lần ⇒ <code>NDB02054</code>; có cả hai ⇒ thao tác "lần" sau cùng</b><br><span class="lab">Vì sao:</span> Mô tả <code>NDB02051</code> gồm "bài toán lời văn hoặc phép tính" có cụm gấp; bẫy chính là "đơn vị" với "lần"; <code>NDB02780</code> dành cho biểu thức viết sẵn bằng kí hiệu<br><span class="lab">Câu chứng:</span> <span class="m">T1030000001548 (máy <code>NDB02780</code> vừa, ở NCD00267)</span></div>
+<div class="o"><label><input type="radio" name="NCD00265-C6" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00265-C6" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00265-C6" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00265-C7" data-nhan="NCD00265 · C7 · Lời văn chia có dư (thừa / nhiều nhất / ít nhất) mà phải chia hai lượt"><div class="t"><b>C7. Lời văn chia có dư (thừa / nhiều nhất / ít nhất) mà phải chia hai lượt</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02053</code> ("một lượt") vs <code>NDB03065</code> vs <code>NDB02799</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02053</code></b><br><span class="lab">Vì sao:</span> Kỹ năng đo là xử lý số dư (thương hay thương + 1); mô tả <code>NDB02053</code> liệt kê đúng các kiểu này; <code>NDB03065</code> tự đẩy lời văn đi; <code>NDB02799</code> là "đúng một phép" không thêm bước<br><span class="lab">Câu chứng:</span> <span class="m">—</span></div>
+<div class="o"><label><input type="radio" name="NCD00265-C7" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00265-C7" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00265-C7" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00265-C8" data-nhan="NCD00265 · C8 · Lời văn chia đều hai lượt ("tìm cân nặng mỗi phần")"><div class="t"><b>C8. Lời văn chia đều hai lượt ("tìm cân nặng mỗi phần")</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB03065</code> vs <code>NDB02799</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02799</code> (dạng sau); <code>NDB03065</code> chỉ giữ phép tính trần</b><br><span class="lab">Vì sao:</span> Mô tả <code>NDB03065</code> vừa nhận "tìm cân nặng / số lượng mỗi phần khi chia đều" vừa nói "lời văn một phép chia vẫn thuộc <code>NDB02799</code>" — tự mâu thuẫn; dạng sau thắng<br><span class="lab">Câu chứng:</span> <span class="m">—</span></div>
+<div class="o"><label><input type="radio" name="NCD00265-C8" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00265-C8" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00265-C8" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00265-C9" data-nhan="NCD00265 · C9 · Lời văn một phép trong bảng"><div class="t"><b>C9. Lời văn một phép trong bảng</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02799</code> (ví dụ $6\times5$, $24:4$, $30:6$) vs dạng bảng<br><span class="lab">Đề xuất:</span> <b>⇒ dạng bảng; <code>NDB02799</code> chỉ khi vượt bảng (NCD00226 C#2)</b><br><span class="lab">Vì sao:</span> 8/8 nhãn người vào dạng bảng; mô tả dạng bảng ghi rõ lời văn một bước<br><span class="lab">Câu chứng:</span> <span class="m">NCD00226: T103000000221, 226, 227, 232, 234, 260</span></div>
+<div class="o"><label><input type="radio" name="NCD00265-C9" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00265-C9" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00265-C9" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (1)</h3><div class="q" data-k="NCD00265-D1" data-nhan="NCD00265 · D1 · Cân thăng bằng đổi vật (suy luận bắc cầu)"><div class="t"><b>D1. Cân thăng bằng đổi vật (suy luận bắc cầu)</b></div>
+<div class="v"><span class="lab">Dấu hiệu:</span> Nhiều cân thăng bằng: vật A bằng mấy vật B, vật B bằng mấy vật C; hỏi bao nhiêu vật C cân bằng vật A; không có đơn vị đo<br><span class="lab">Câu chứng:</span> <span class="m">T1030000001564 (máy <code>NDB02057</code> vừa)</span><br><span class="lab">Dạng gần nhất:</span> <code>NDB02057</code></div>
+<div class="o"><label><input type="radio" name="NCD00265-D1" value="thêm dạng mới"> Thêm dạng mới</label><label><input type="radio" name="NCD00265-D1" value="xếp vào dạng gần nhất"> Xếp vào dạng gần nhất</label><label><input type="radio" name="NCD00265-D1" value="khác"> Khác (ghi dưới)</label></div><input class="gc" data-g="NCD00265-D1" placeholder="ghi chú"></div>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: NHÂN số HAI chữ số với số một chữ số · CHIA số hai chữ số cho số một chữ số: đặt tính phép chia hết một lượt, mọi phép chia có dư, chia hai lượt (thương hai chữ số) · GẤP một số lên / GIẢM một số đi … lần · lời văn HAI bước tính · lời văn MỘT phép $\times$ / $:$ mà phép tính VƯỢT bảng.</div>
+<div class="li" style="margin-left:0px">• Phân biệt các chủ đề SỐ HỌC khối 3 theo CÁCH GIẢI:</div>
+<div class="li" style="margin-left:18px">• $\times$ / $:$ TRONG BẢNG (một thừa số 2…9, thừa số kia 1…10; chia: số chia 2…9, thương 1…10) mà tính nhẩm, điền số, biểu thức "một phép bảng + một phép $+$ $-$", lời văn một phép ⇒ bảng 2–5 NCD00226 / bảng 6–9 NCD00264 (NCD00226 C#2). Ngoại lệ về đây: lệnh "đặt tính" phép chia hết một lượt ⇒ <code>NDB02052</code>; phép chia CÓ DƯ ⇒ <code>NDB02053</code> (C#3).</div>
+<div class="li" style="margin-left:18px">• Thừa số thứ nhất / số bị chia có BA chữ số ⇒ NCD00267 (<code>NDB02783</code>, <code>NDB02784</code>), kể cả lời văn một phép (C#1).</div>
+<div class="li" style="margin-left:18px">• Biểu thức có $\times$ / $:$ mà không phải "một phép bảng ± một số" (ngoặc, ≥3 phép, hai phép $\times$ $:$, vượt bảng) và điền dấu giữa hai biểu thức như vậy ⇒ NCD00267 <code>NDB02780</code> (C#2).</div>
+<div class="li" style="margin-left:18px">• Hỏi SỐ LẦN ("số lớn gấp mấy lần số bé") ⇒ NCD00267 <code>NDB02798</code>.</div>
+<div class="li" style="margin-left:18px">• Tìm thừa số, số bị chia, số chia ⇒ NCD00264 (<code>NDB02048</code>, <code>NDB02049</code>). Một phần mấy (kể cả phần còn lại) ⇒ NCD00264 <code>NDB02056</code>.</div>
+<div class="li" style="margin-left:18px">• Lời văn hai bước CHỈ $+$ $-$ kiểu nhiều hơn / ít hơn rồi tổng ⇒ NCD00226 <code>NDB02036</code>; hai bước có $\times$ / $:$ hoặc chuỗi thêm – bớt ⇒ ở đây <code>NDB02057</code> (NCD00226 C#5).</div>
+<div class="li" style="margin-left:18px">• Khâu chính là đổi đơn vị / so sánh số đo khác đơn vị ⇒ NCD00266.</div>
+
+</div></details>
+<details><summary>Sổ 8 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02050 · 02051 · 02052 · 02053 · 03065 · 02054 · 02057 · 02799.</p>
+
+<h4>Phép nhân, phép chia trong phạm vi 100 › Phép nhân, phép chia trong phạm vi 100</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02050</b> · Nhân số có 2 chữ số với số có 1 chữ số</div>
+<div class="li" style="margin-left:18px">• Nhận: thừa số thứ nhất HAI chữ số (từ 11, kể cả tròn chục $30\times3$) nhân một chữ số, có nhớ / không nhớ; đặt tính, tính. Kể cả tích vượt 100 (đề xuất, C#4).</div>
+<div class="li" style="margin-left:18px">• Khác: thừa số ba chữ số ⇒ NCD00267 <code>NDB02783</code> (C#1) · $n\times10$ trong bảng ⇒ dạng bảng · cụm "gấp … lần" ⇒ <code>NDB02051</code> · lời văn một phép ⇒ <code>NDB02799</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đặt tính rồi tính $46\times2$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02051</b> · Gấp một số lên một số lần</div>
+<div class="li" style="margin-left:18px">• Nhận: cụm "gấp … lên … lần" / "gấp … lần" với SỐ LẦN ĐÃ BIẾT (nhân), lời văn hoặc phép tính; kể cả hỏi thêm "cả hai" (C#5); chuỗi bằng lời "bớt / thêm n đơn vị rồi gấp m lần" (C#6).</div>
+<div class="li" style="margin-left:18px">• Khác: "nhiều hơn n" (cộng) ⇒ NCD00226 <code>NDB02036</code> · hỏi số lần ⇒ NCD00267 <code>NDB02798</code> · điền dấu giữa hai biểu thức (không có cụm "gấp … lần") ⇒ NCD00267 <code>NDB02780</code> (C#2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Lan có $6$ bông hoa, số hoa của Mai gấp $4$ lần. Mai có bao nhiêu bông?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02052</b> · Phép chia hết</div>
+<div class="li" style="margin-left:18px">• Nhận: lệnh "đặt tính rồi tính" phép chia hết MỘT lượt (thương một chữ số: $24:6$, $56:8$).</div>
+<div class="li" style="margin-left:18px">• Khác: thương hai chữ số ($48:4$, $75:5$) ⇒ <code>NDB03065</code> (ví dụ bản đồ lệch mô tả, C#3) · nhận biết phép nào chia hết / có dư ⇒ <code>NDB02053</code> · tính nhẩm, điền, lời văn trong bảng ⇒ dạng bảng (C#3) · số bị chia ba chữ số ⇒ NCD00267 <code>NDB02784</code> (C#1).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đặt tính rồi tính $56:8$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02053</b> · Phép chia có dư</div>
+<div class="li" style="margin-left:18px">• Nhận: chia một lượt có dư (thương, số dư, dư &lt; số chia); xếp nhóm "còn thừa"; lời văn lấy thương ("nhiều nhất") hoặc thương + 1 ("cần ít nhất"); nhận ra phép chia hết / có dư; tìm phép chia có số dư cho trước.</div>
+<div class="li" style="margin-left:18px">• Khác: đặt tính chia hai lượt có dư ⇒ <code>NDB03065</code> · lời văn có dư hỏi thừa / nhiều nhất / ít nhất mà chia hai lượt vẫn ở đây (đề xuất, C#7).</div>
+<div class="li" style="margin-left:18px">• Mẫu: $50$ cái bánh xếp vào hộp, mỗi hộp $6$ cái. Nhiều nhất mấy hộp, thừa mấy cái?</div>
+<div class="li" style="margin-left:0px">• <b>NDB03065</b> · Chia số có hai chữ số cho số có một chữ số</div>
+<div class="li" style="margin-left:18px">• Nhận: phép chia số hai chữ số mà thương HAI chữ số (chia hàng chục, hạ hàng đơn vị), hết hoặc có dư: đặt tính, tính nhẩm tròn chục ($90:3$), tìm trong các phép chia hai lượt phép có số dư cho trước.</div>
+<div class="li" style="margin-left:18px">• Khác: lời văn một phép chia (cả "mỗi phần nặng bao nhiêu") ⇒ <code>NDB02799</code> (C#8) · lời văn có dư hỏi thừa / ít nhất ⇒ <code>NDB02053</code> (C#7) · tìm thừa số, số bị chia, số chia ⇒ NCD00264.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đặt tính rồi tính $74:3$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02054</b> · Giảm một số đi một số lần</div>
+<div class="li" style="margin-left:18px">• Nhận: cụm "giảm … đi … lần" / "giảm … lần" (chia cho số lần), lời văn hoặc phép tính; kể cả hỏi thêm "cả hai" (C#5).</div>
+<div class="li" style="margin-left:18px">• Khác: "bớt / giảm đi n đơn vị" (trừ) ⇒ NCD00226 · chuỗi "giảm n đơn vị rồi gấp m lần" ⇒ <code>NDB02051</code> (theo thao tác "lần", C#6).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Mai có $40$ viên bi, số bi của Nam bằng số bi của Mai giảm đi $5$ lần. Nam có mấy viên?</div>
+
+<h4>Phép nhân, phép chia trong phạm vi 100 › Bài toán 2 bước tính</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02057</b> · Giải bài toán bằng 2 bước tính</div>
+<div class="li" style="margin-left:18px">• Nhận: lời văn cần hai phép liên tiếp (kết quả bước một là số liệu bước hai), có ít nhất một $\times$ / $:$ (mỗi … có, chia đều, thành tiền…), hoặc chuỗi thêm – bớt (có, bán, nhập thêm, còn lại).</div>
+<div class="li" style="margin-left:18px">• Khác: hai bước chỉ $+$ $-$ kiểu nhiều hơn / ít hơn rồi tổng ⇒ NCD00226 <code>NDB02036</code> (ví dụ 1 bản đồ lệch, NCD00226 C#5) · gấp / giảm … lần rồi "cả hai" ⇒ <code>NDB02051</code> / <code>NDB02054</code> (C#5) · $\frac1n$ rồi phần còn lại ⇒ NCD00264 <code>NDB02056</code> · có đổi đơn vị đo ⇒ NCD00266 · cân thăng bằng đổi vật ⇒ trống (mục D).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Có $6$ thùng, mỗi thùng $24$ hộp sữa; đã bán $100$ hộp. Còn lại bao nhiêu hộp?</div>
+
+<h4>Phép nhân, phép chia trong phạm vi 100 › Bài toán một phép nhân, chia</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02799</b> · Bài toán giải bằng một phép nhân hoặc phép chia</div>
+<div class="li" style="margin-left:18px">• Nhận: lời văn trả lời bằng ĐÚNG một $\times$ hoặc một $:$ mà phép VƯỢT bảng (số hai chữ số $\times$ một chữ số, chia hai lượt): mỗi … có …, hỏi tất cả; chia đều, hỏi mỗi phần; mỗi nhóm …, hỏi mấy nhóm.</div>
+<div class="li" style="margin-left:18px">• Khác: phép trong bảng ⇒ dạng bảng NCD00226 / NCD00264 (ví dụ bản đồ $6\times5$, $24:4$, $30:6$ lệch, C#9) · có dư hỏi thừa / ít nhất ⇒ <code>NDB02053</code> · số ba chữ số ⇒ NCD00267 (<code>NDB02783</code>, <code>NDB02784</code>).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Có $75$ quyển vở chia đều cho $5$ bạn. Mỗi bạn được mấy quyển?</div>
+
+</div></details></section><section class="cd"><h2>Một số đơn vị đo độ dài, khối lượng, dung tích, nhiệt độ (NCD00266)</h2>
+<h3>Ranh giới đề xuất (2)</h3><div class="q" data-k="NCD00266-C1" data-nhan="NCD00266 · C1 · Bài có số đo (cm, kg, l…) mà khâu chính là kiến thức khác"><div class="t"><b>C1. Bài có số đo (cm, kg, l…) mà khâu chính là kiến thức khác</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02058</code> ("dấu hiệu: có đơn vị độ dài") / <code>NDB02059</code> vs dạng của kiến thức đó (NCD00226 · NCD00227 · NCD00265 · NCD00267)<br><span class="lab">Đề xuất:</span> <b>Có ĐỔI đơn vị, so sánh khác đơn vị, ước lượng, kiến thức đơn vị ⇒ ở đây; cùng đơn vị mà khâu chính là nhiều hơn / ít hơn, bảng, gấp / giảm lần, gấp mấy lần, hai bước, hình ⇒ chủ đề của khâu đó; cộng trừ trần cùng đơn vị không kiến thức khác ($25$ cm $+$ $37$ cm) ⇒ ở đây</b><br><span class="lab">Vì sao:</span> Ví dụ bản đồ của <code>NDB02036</code> (cm), <code>NDB02798</code> (kg, cm), <code>NDB02061</code>, <code>NDB02062</code> (cm), <code>NDB02048</code> (kg) đều có đơn vị mà nằm dạng khác; nhãn người T103000000234 (kg ⇒ <code>NDB02041</code>)<br><span class="lab">Câu chứng:</span> <span class="m">NCD00226: T103000000234</span></div>
+<div class="o"><label><input type="radio" name="NCD00266-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00266-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00266-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00266-C2" data-nhan="NCD00266 · C2 · Lời văn hai bước có số đo"><div class="t"><b>C2. Lời văn hai bước có số đo</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02058</code> / <code>NDB02059</code> / <code>NDB02060</code> vs NCD00265 <code>NDB02057</code><br><span class="lab">Đề xuất:</span> <b>Có đổi đơn vị trong lời giải ⇒ dạng đơn vị ở đây; không đổi ⇒ <code>NDB02057</code></b><br><span class="lab">Vì sao:</span> Ví dụ 2 của cả ba dạng đơn vị đều là lời văn hai bước có đổi; đổi là khâu đặc trưng của chủ đề<br><span class="lab">Câu chứng:</span> <span class="m">— (ví dụ bản đồ)</span></div>
+<div class="o"><label><input type="radio" name="NCD00266-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00266-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00266-C2" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (0)</h3><p class="m">Không có kiểu bài thiếu dạng.</p>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: khâu chính là KIẾN THỨC ĐƠN VỊ ĐO — độ dài mm, cm, dm, m · khối lượng g, kg · dung tích ml, l · nhiệt độ °C: đổi đơn vị, so sánh / cộng trừ số đo (nhất là khác đơn vị, phải đổi trước), ước lượng số đo hợp thực tế, đọc nhiệt kế, cân bằng quả cân, đong bằng hai dụng cụ. Mọi câu có °C ⇒ ở đây.</div>
+<div class="li" style="margin-left:0px">• Không thuộc:</div>
+<div class="li" style="margin-left:18px">• Số đo cùng đơn vị chỉ là nhãn, không phải đổi, khâu chính là kiến thức chủ đề khác ⇒ chủ đề đó (C#1): nhiều hơn / ít hơn / tổng ⇒ NCD00226 <code>NDB02036</code>; lời văn một phép trong bảng ⇒ dạng bảng (nhãn người: "$15$ kg gạo, mỗi tuần ăn $5$ kg" ⇒ NCD00226 <code>NDB02041</code>); gấp / giảm … lần, hai bước không đổi đơn vị ⇒ NCD00265; gấp mấy lần ⇒ NCD00267 <code>NDB02798</code>; trung điểm, bán kính, cạnh hình ⇒ NCD00227.</div>
+<div class="li" style="margin-left:18px">• Đo / tìm độ dài cạnh hình vuông, hình chữ nhật ⇒ NCD00227 <code>NDB02067</code> (về đây chỉ khi đổi mm ⇄ cm là khâu chính).</div>
+<div class="li" style="margin-left:18px">• Cân thăng bằng đổi vật, không có đơn vị đo ⇒ NCD00265, chưa có dạng (mục D sổ đó).</div>
+<div class="li" style="margin-left:18px">• Xem lịch, đồng hồ ⇒ NCD00226, chưa có dạng.</div>
+
+</div></details>
+<details><summary>Sổ 4 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02058 · 02059 · 02060 · 02779.</p>
+<p>Chọn dạng theo LOẠI ĐẠI LƯỢNG trong đề: độ dài ⇒ <code>NDB02058</code> · khối lượng (cân nặng) ⇒ <code>NDB02059</code> · dung tích (chất lỏng đong được) ⇒ <code>NDB02060</code> · nhiệt độ ⇒ <code>NDB02779</code>.</p>
+
+<h4>Đơn vị đo độ dài, khối lượng, dung tích, nhiệt độ › Đơn vị đo độ dài</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02058</b> · Mi-li-mét</div>
+<div class="li" style="margin-left:18px">• Nhận: đơn vị độ dài mm, cm, dm, m: đổi (kể cả số đo hai tên đơn vị $5$ dm $2$ cm $=$ … cm, $460$ mm $=$ … cm), so sánh hai độ dài khác đơn vị, cộng trừ độ dài. Bản đồ ghi dấu hiệu "có đơn vị độ dài trong đề / đáp số" — nhưng bài mà kiến thức khác là khâu chính thì không về đây (C#1).</div>
+<div class="li" style="margin-left:18px">• Khác: đo cạnh hình bằng thước ⇒ NCD00227 <code>NDB02067</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Bút chì dài $15$ cm, tẩy dài $25$ mm. Bút chì dài hơn tẩy bao nhiêu mi-li-mét?</div>
+
+<h4>Đơn vị đo độ dài, khối lượng, dung tích, nhiệt độ › Đơn vị đo khối lượng</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02059</b> · Gam</div>
+<div class="li" style="margin-left:18px">• Nhận: khối lượng g, kg: đổi, so sánh, cộng trừ; cân thăng bằng có quả cân (cộng các quả cân cùng đĩa); ước lượng cân nặng hợp thực tế (g hay kg); cách cân một lượng bằng các quả cân có sẵn.</div>
+<div class="li" style="margin-left:18px">• Khác: <code>NDB02060</code> khi đề nói lượng chất lỏng đong được (l, ml), không phải cân nặng.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Mẹ mua $1$ kg đường, dùng $350$ g. Còn lại bao nhiêu gam?</div>
+<div class="li" style="margin-left:0px">• <b>NDB02060</b> · Mi-li-lít</div>
+<div class="li" style="margin-left:18px">• Nhận: dung tích ml, l (chai, cốc, bình, can): đổi, so sánh, cộng trừ nhân chia; rót nhiều cốc như nhau rồi tìm phần còn lại (có đổi l ⇄ ml); ước lượng dung tích; đong một lượng bằng hai dụng cụ có sẵn.</div>
+<div class="li" style="margin-left:18px">• Khác: <code>NDB02059</code> khi hỏi cân nặng · không có đổi đơn vị, khâu chính là hai bước ⇒ NCD00265 <code>NDB02057</code> (C#2).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Chai chứa $1$ l nước, rót ra $3$ cốc, mỗi cốc $200$ ml. Còn lại bao nhiêu mi-li-lít?</div>
+
+<h4>Đơn vị đo độ dài, khối lượng, dung tích, nhiệt độ › Đo nhiệt độ</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02779</b> · Đo nhiệt độ (độ C)</div>
+<div class="li" style="margin-left:18px">• Nhận: nhiệt độ °C (thời tiết, cơ thể, nước): đọc nhiệt kế, so sánh, chọn nhiệt độ hợp tình huống (nước đá tan $0$°C, cơ thể $37$°C, nước sôi $100$°C), tính chênh lệch (phép trừ). Có °C trong đề / đáp số ⇒ ở đây.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Trưa $34$°C, tối $25$°C. Trưa nóng hơn tối bao nhiêu độ C?</div>
+
+</div></details></section><section class="cd"><h2>Phép nhân, phép chia trong phạm vi 1000 (NCD00267)</h2>
+<h3>Ranh giới đề xuất (5)</h3><div class="q" data-k="NCD00267-C1" data-nhan="NCD00267 · C1 · Điền $&gt;,&lt;,=$ giữa hai biểu thức có $\times$ / $:$ và $+$ $-$"><div class="t"><b>C1. Điền $>,&lt;,=$ giữa hai biểu thức có $\times$ / $:$ và $+$ $-$</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02780</code> vs NCD00265 <code>NDB02051</code> (3 nhãn người) vs NCD00226 <code>NDB02033</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02780</code> (cùng NCD00226 C#4, NCD00265 C#2)</b><br><span class="lab">Vì sao:</span> Không có cụm "gấp … lần"; khâu chính là thứ tự thực hiện; <code>NDB02033</code> chỉ nhận vế là một phép<br><span class="lab">Câu chứng:</span> <span class="m">T1030000001352, 1353, 1354</span></div>
+<div class="o"><label><input type="radio" name="NCD00267-C1" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00267-C1" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00267-C1" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00267-C2" data-nhan="NCD00267 · C2 · Điền dấu phép tính để đẳng thức đúng ($80 … 5 … 2 = 32$)"><div class="t"><b>C2. Điền dấu phép tính để đẳng thức đúng ($80 … 5 … 2 = 32$)</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02780</code> vs trống<br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02780</code></b><br><span class="lab">Vì sao:</span> Mỗi lần thử là tính giá trị biểu thức theo thứ tự thực hiện ($80:5\times2$) — đúng kỹ năng của dạng<br><span class="lab">Câu chứng:</span> <span class="m">T1030000001561 (máy <code>NDB02780</code> vừa)</span></div>
+<div class="o"><label><input type="radio" name="NCD00267-C2" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00267-C2" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00267-C2" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00267-C3" data-nhan="NCD00267 · C3 · Nhân / chia số ba chữ số đang gán dạng hai chữ số"><div class="t"><b>C3. Nhân / chia số ba chữ số đang gán dạng hai chữ số</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02783</code> / <code>NDB02784</code> vs NCD00265 <code>NDB02050</code> / <code>NDB02052</code> (nhãn người)<br><span class="lab">Đề xuất:</span> <b>⇒ ở đây (cùng NCD00265 C#1)</b><br><span class="lab">Vì sao:</span> Mô tả hai dạng này phân biệt bằng "ba chữ số"<br><span class="lab">Câu chứng:</span> <span class="m">T103000000011, T103000000012</span></div>
+<div class="o"><label><input type="radio" name="NCD00267-C3" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00267-C3" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00267-C3" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00267-C4" data-nhan="NCD00267 · C4 · Chuỗi bằng lời "giảm 36 đi 6 đơn vị rồi gấp lên 5 lần""><div class="t"><b>C4. Chuỗi bằng lời "giảm 36 đi 6 đơn vị rồi gấp lên 5 lần"</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02780</code> vs NCD00265 <code>NDB02051</code><br><span class="lab">Đề xuất:</span> <b>⇒ NCD00265 theo thao tác "lần" (cùng NCD00265 C#6)</b><br><span class="lab">Vì sao:</span> Cụm "gấp … lần" là tên kỹ năng; bẫy là "đơn vị" với "lần"; <code>NDB02780</code> cho biểu thức viết sẵn<br><span class="lab">Câu chứng:</span> <span class="m">T1030000001548 (máy <code>NDB02780</code> vừa)</span></div>
+<div class="o"><label><input type="radio" name="NCD00267-C4" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00267-C4" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00267-C4" placeholder="ghi chú / luật đúng"></div><div class="q" data-k="NCD00267-C5" data-nhan="NCD00267 · C5 · Số hai chữ số $\times$ một chữ số, tích vượt 100"><div class="t"><b>C5. Số hai chữ số $\times$ một chữ số, tích vượt 100</b></div>
+<div class="v"><span class="lab">Đang lẫn:</span> <code>NDB02783</code> vs NCD00265 <code>NDB02050</code><br><span class="lab">Đề xuất:</span> <b>⇒ <code>NDB02050</code> (cùng NCD00265 C#4)</b><br><span class="lab">Vì sao:</span> <code>NDB02783</code> phân biệt bằng số chữ số thừa số thứ nhất<br><span class="lab">Câu chứng:</span> <span class="m">—</span></div>
+<div class="o"><label><input type="radio" name="NCD00267-C5" value="đồng ý"> Đồng ý</label><label><input type="radio" name="NCD00267-C5" value="sửa"> Sửa (ghi dưới)</label></div><input class="gc" data-g="NCD00267-C5" placeholder="ghi chú / luật đúng"></div>
+<h3>Kiểu bài chưa có dạng (0)</h3><p class="m">Không có kiểu bài thiếu dạng.</p>
+<details><summary>Nhận biết chủ đề (bước 1)</summary><div class="md"><div class="li" style="margin-left:0px">• Thuộc khi: NHÂN số BA chữ số với số một chữ số · CHIA số ba chữ số cho số một chữ số (hết / có dư) — đặt tính, nhẩm tròn trăm, lời văn MỘT phép · BIỂU THỨC có $\times$ / $:$ không thuộc mẫu "một phép bảng ± một số" (có ngoặc, ≥3 phép, hai phép $\times$ $:$, phép vượt bảng) — tính giá trị, điền dấu so sánh giữa hai biểu thức như vậy, điền dấu phép tính · hỏi số lớn GẤP MẤY LẦN số bé.</div>
+<div class="li" style="margin-left:0px">• Phân biệt các chủ đề SỐ HỌC khối 3 theo CÁCH GIẢI:</div>
+<div class="li" style="margin-left:18px">• Thừa số / số bị chia có HAI chữ số ⇒ NCD00265 (<code>NDB02050</code>, <code>NDB02052</code>, <code>NDB02053</code>, <code>NDB03065</code>); trong bảng ⇒ NCD00226 / NCD00264.</div>
+<div class="li" style="margin-left:18px">• Biểu thức đúng hai phép, một phép $\times$ / $:$ TRONG bảng + một phép $+$ $-$, không ngoặc ⇒ dạng bảng (NCD00226 <code>NDB02040</code>–<code>NDB02043</code> / NCD00264 <code>NDB02044</code>–<code>NDB02047</code>); chỉ $+$ $-$ ⇒ NCD00226 <code>NDB02037</code> (NCD00226 C#4).</div>
+<div class="li" style="margin-left:18px">• So sánh: mỗi vế / phương án là MỘT phép ⇒ NCD00226 <code>NDB02033</code>; mỗi vế là biểu thức ≥2 phép có $\times$ / $:$ ⇒ ở đây.</div>
+<div class="li" style="margin-left:18px">• Đã biết số lần, tìm kết quả: "gấp … lên … lần" ⇒ NCD00265 <code>NDB02051</code>, "giảm … đi … lần" ⇒ NCD00265 <code>NDB02054</code>; chuỗi bằng lời "bớt n đơn vị rồi gấp m lần" ⇒ NCD00265 theo thao tác "lần" (C#4).</div>
+<div class="li" style="margin-left:18px">• Lời văn HAI bước (kể cả có số ba chữ số) ⇒ NCD00265 <code>NDB02057</code>.</div>
+<div class="li" style="margin-left:18px">• Tìm thừa số, số bị chia, số chia (kể cả số ba chữ số) ⇒ NCD00264 (<code>NDB02048</code>, <code>NDB02049</code>).</div>
+
+</div></details>
+<details><summary>Sổ 4 dạng (bước 2 — trạm đọc phần này thay bản đồ)</summary><div class="md"><p>Thứ tự bản đồ (dạng sau thắng): 02783 · 02784 · 02780 · 02798.</p>
+
+<h4>Phép nhân, phép chia trong phạm vi 1000 › Phép nhân, chia trong phạm vi 1000</h4>
+<div class="li" style="margin-left:0px">• <b>NDB02783</b> · Nhân số có ba chữ số với số có một chữ số</div>
+<div class="li" style="margin-left:18px">• Nhận: thừa số thứ nhất BA chữ số nhân một chữ số (tích đến 1000), có nhớ / không nhớ: đặt tính, nhẩm tròn trăm ($200\times3$), lời văn một phép nhân.</div>
+<div class="li" style="margin-left:18px">• Khác: thừa số hai chữ số, kể cả tích vượt 100 ⇒ NCD00265 <code>NDB02050</code> (C#3, C#5) · biểu thức ≥2 phép ⇒ <code>NDB02780</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đặt tính rồi tính $172\times4$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02784</b> · Chia số có ba chữ số cho số có một chữ số</div>
+<div class="li" style="margin-left:18px">• Nhận: số bị chia BA chữ số chia một chữ số, hết hoặc có dư (dư &lt; số chia): đặt tính, nhẩm tròn trăm, lời văn một phép chia.</div>
+<div class="li" style="margin-left:18px">• Khác: số bị chia hai chữ số ⇒ NCD00265 (<code>NDB02052</code>, <code>NDB02053</code>, <code>NDB03065</code>) (C#3).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Đặt tính rồi tính $425:3$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02780</b> · Tính giá trị biểu thức có nhân, chia và dấu ngoặc</div>
+<div class="li" style="margin-left:18px">• Nhận: biểu thức ≥2 phép có $\times$ hoặc $:$, hoặc có ngoặc: tính giá trị (ngoặc trước; nhân chia trước, cộng trừ sau; cùng cấp trái sang phải); điền $>,&lt;,=$ giữa hai biểu thức như vậy (C#1); điền dấu $+$ $-$ $\times$ $:$ để đẳng thức đúng (C#2).</div>
+<div class="li" style="margin-left:18px">• Khác: hai phép, một phép bảng + một phép $+$ $-$, không ngoặc ⇒ dạng bảng NCD00226 / NCD00264 · chỉ $+$ $-$ ⇒ NCD00226 <code>NDB02037</code> · chuỗi thao tác bằng lời có "gấp / giảm … lần" ⇒ NCD00265 (C#4).</div>
+<div class="li" style="margin-left:18px">• Mẫu: Tính giá trị biểu thức $9\times(75-63)$.</div>
+<div class="li" style="margin-left:0px">• <b>NDB02798</b> · So sánh số lớn gấp mấy lần số bé</div>
+<div class="li" style="margin-left:18px">• Nhận: hai số / hai đại lượng cùng loại, hỏi số lớn GẤP MẤY LẦN số bé (số lần chưa biết): số lớn chia số bé. Phải đổi về cùng đơn vị trước vẫn ở đây.</div>
+<div class="li" style="margin-left:18px">• Khác: đã biết số lần, tìm kết quả ⇒ NCD00265 <code>NDB02051</code>.</div>
+<div class="li" style="margin-left:18px">• Mẫu: Ngỗng nặng $6$ kg, vịt nặng $2$ kg. Ngỗng nặng gấp mấy lần vịt?</div>
+
+</div></details></section></main>
+<div class="bar"><b id="dem"></b><button id="sao">Sao chép câu trả lời</button><textarea id="kq" readonly placeholder="Bấm Sao chép — nội dung hiện ở đây"></textarea></div>
+<script>
+const K='so-phan-dang-k3';let s={};try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const luu=()=>{try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}};
+const ve=()=>{let n=0;document.querySelectorAll('.q').forEach(q=>{const k=q.dataset.k,ok=!!(s[k]&&s[k].c);q.classList.toggle('xong',ok);if(ok)n++});document.getElementById('dem').textContent=n+' / 32 mục đã chọn'};
+document.querySelectorAll('input[type=radio]').forEach(r=>{if(s[r.name]&&s[r.name].c===r.value)r.checked=true;r.onchange=()=>{(s[r.name]=s[r.name]||{}).c=r.value;luu();ve()}});
+document.querySelectorAll('.gc').forEach(g=>{const k=g.dataset.g;if(s[k]&&s[k].g)g.value=s[k].g;g.oninput=()=>{(s[k]=s[k]||{}).g=g.value;luu()}});
+document.getElementById('sao').onclick=()=>{const t=[...document.querySelectorAll('.q')].filter(q=>s[q.dataset.k]&&(s[q.dataset.k].c||s[q.dataset.k].g)).map(q=>{const v=s[q.dataset.k];return q.dataset.nhan+' → '+(v.c||'—')+(v.g?' · '+v.g:'')}).join('\n');const a=document.getElementById('kq');a.value=t||'(chưa chọn mục nào)';a.select();try{navigator.clipboard.writeText(a.value)}catch(e){}};
+ve();
+</script></body></html>

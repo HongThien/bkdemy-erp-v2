@@ -17,8 +17,9 @@ if (lenh === 'xuat') {
   const co = +(coArg ?? 60)
   const kq = doc('ket_qua.json')
   const goc = new Map()
-  for (const f of fs.readdirSync(path.join(luot, 'goc')).filter((x) => /^lo-\d+\.json$/.test(x)))
-    for (const c of JSON.parse(fs.readFileSync(path.join(luot, 'goc', f), 'utf8'))) goc.set(c.ma_cau, c)
+  const gocThuc = gocDir ?? path.join(luot, 'goc') // 13/12: --goc trước đây đọc mà không dùng
+  for (const f of fs.readdirSync(gocThuc).filter((x) => /^lo-\d+\.json$/.test(x)))
+    for (const c of JSON.parse(fs.readFileSync(path.join(gocThuc, f), 'utf8'))) goc.set(c.ma_cau, c)
   const theoCd = new Map()
   for (const r of kq) if (r.chac === 'cao' && r.dang_bai_id) (theoCd.get(r.cd) ?? theoCd.set(r.cd, []).get(r.cd)).push(r.ma_cau)
   fs.mkdirSync(d2, { recursive: true })
