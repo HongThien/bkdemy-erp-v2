@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bìa Sổ tay kiến thức — BK Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* BÌA SỔ TAY KIẾN THỨC — BK Academy. Khổ A4 dọc, gáy đóng ghim bên TRÁI (dải màu 8 mm).
+   Hai loại: .cb = Phần cơ bản (nền sáng ô li) · .nc = Phần nâng cao (nền xanh đêm).
+   Mọi số đo trong bìa tính bằng mm ⇒ in ra đúng khổ; trên màn chỉ thu nhỏ bằng zoom. */
+:root{--navy:#142744;--hong:#e83483;--cam:#f0a63b;--xanh:#1997d4;--la:#18a889;
+  --dai:linear-gradient(90deg,#1997d4 0%,#18a889 34%,#f0a63b 66%,#e83483 100%)}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0}
+body{background:#e6ebf2;color:var(--navy);font-family:'Be Vietnam Pro','Noto Sans','Segoe UI',Arial,sans-serif}
+
+/* ───── thanh công cụ (chỉ trên màn) ───── */
+.cong-cu{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:10px 20px;background:#fff;border-bottom:1px solid #d5deea}
+.cong-cu b.ten{font-size:15px;font-weight:800;margin-right:6px}
+.cong-cu label{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4c5d78}
+.cong-cu select,.cong-cu input{font:inherit;font-size:13px;font-weight:600;color:var(--navy);padding:6px 9px;border:1px solid #c5d1e0;border-radius:8px;background:#fff}
+.cong-cu input{width:120px}
+.cong-cu .nhom{display:flex;border:1px solid #c5d1e0;border-radius:9px;overflow:hidden}
+.cong-cu .nhom button{border:0;border-radius:0;background:#fff;color:#4c5d78}
+.cong-cu .nhom button.chon{background:var(--navy);color:#fff}
+.cong-cu button{font:inherit;font-size:13px;font-weight:700;padding:7px 13px;border:1px solid #c5d1e0;border-radius:9px;background:#fff;color:var(--navy);cursor:pointer}
+.cong-cu button.in{margin-left:auto;background:var(--hong);border-color:var(--hong);color:#fff}
+
+.san{display:flex;justify-content:center;align-items:flex-start;gap:34px;padding:22px 20px 40px}
+.o{display:flex;flex-direction:column;align-items:center;gap:9px}
+.o p{margin:0;font-size:13px;font-weight:700;color:#4c5d78}
+.khung{zoom:var(--z,.6);box-shadow:0 10px 40px rgba(20,39,68,.22);border-radius:1mm;overflow:hidden}
+.bo{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:20px 16px;padding:22px 24px 44px}
+.bo .khung{--z:.225;box-shadow:0 4px 16px rgba(20,39,68,.2)}
+body:not(.ca-bo) .bo,body.ca-bo .san{display:none}
+
+/* ───── BÌA ───── */
+.bia{position:relative;width:210mm;height:297mm;overflow:hidden;background:#fffdf9;color:var(--navy)}
+.bia .nen{position:absolute;left:0;top:0;width:210mm;height:297mm;display:block}
+.bia .gay{position:absolute;left:0;top:0;bottom:0;width:8mm;background:linear-gradient(180deg,#1997d4 0%,#18a889 34%,#f0a63b 66%,#e83483 100%)}
+
+.bia .dau{position:absolute;left:24mm;right:14mm;top:13mm;display:flex;justify-content:space-between;align-items:center}
+.bia .logo{display:block}
+.bia .logo img{height:10mm;display:block}
+.bia .noi-bo{font-size:7.5pt;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6a7a93}
+
+.bia .nhan{position:absolute;left:24mm;top:37.5mm;display:flex;align-items:center;gap:3.5mm;font-size:13.5pt;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--xanh)}
+.bia .nhan i{width:12mm;height:1.4mm;border-radius:1mm;background:var(--dai)}
+.bia h1{position:absolute;left:23.2mm;top:51mm;margin:0;font-size:60pt;line-height:1.1;font-weight:900;letter-spacing:-.025em;text-transform:uppercase;color:var(--navy)}
+.bia .phan{position:absolute;left:24mm;top:102.5mm;display:flex;align-items:center;gap:5mm}
+.bia .phan b{display:flex;align-items:center;gap:2.2mm;padding:2.5mm 6.5mm;border-radius:99mm;background:linear-gradient(90deg,#1997d4,#18a889);color:#fff;font-size:15pt;font-weight:800;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
+.bia .phan b svg{width:5mm;height:5mm;display:block}
+.bia .phan span{font-size:10pt;font-weight:600;color:#5b6b85;white-space:nowrap}
+
+.bia .ten-hs{position:absolute;left:24mm;right:14mm;top:239mm;height:25mm;display:flex;align-items:flex-end;gap:7mm;padding:0 8mm 7.5mm;background:#fff;border:.4mm solid #c9d6e3;border-radius:5mm}
+.bia .ten-hs em{position:absolute;left:7mm;top:-3.4mm;padding:1.4mm 3.8mm;border-radius:99mm;background:var(--navy);color:#fff;font-style:normal;font-size:7.5pt;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.bia .ten-hs div{flex:1;display:flex;align-items:flex-end;gap:2.5mm;font-size:12pt;font-weight:700;color:var(--navy);white-space:nowrap}
+.bia .ten-hs div.lop{flex:0 0 48mm}
+.bia .ten-hs div i{flex:1;height:6mm;border-bottom:.45mm dotted #7d8ea6}
+
+.bia .chan{position:absolute;left:24mm;right:14mm;top:275mm;display:flex;justify-content:space-between;font-size:8.5pt;font-weight:600;color:#6a7a93}
+.bia .chan b{font-weight:800;color:var(--navy)}
+
+/* Phần nâng cao — nền xanh đêm */
+.bia.nc{background:#10213f;color:#fff}
+.bia.nc .logo{padding:2.4mm 4.2mm;border-radius:3.2mm;background:#fff}
+.bia.nc .logo img{height:8.6mm}
+.bia.nc .noi-bo{color:rgba(255,255,255,.62)}
+.bia.nc .nhan{color:#ffc65c}
+.bia.nc h1{color:#fff}
+.bia.nc .phan b{background:linear-gradient(90deg,#f6a02d,#e83483)}
+.bia.nc .phan span{color:rgba(255,255,255,.78)}
+.bia.nc .ten-hs{border-color:#fff}
+.bia.nc .ten-hs em{background:linear-gradient(90deg,#f6a02d,#e83483)}
+.bia.nc .chan{color:rgba(255,255,255,.62)}
+.bia.nc .chan b{color:#fff}
+
+/* ───── in ───── */
+@page{size:A4;margin:0}
+@media print{
+  body{background:#fff}
+  .cong-cu,.o p{display:none}
+  .san,.bo{display:block;padding:0;gap:0}
+  body:not(.ca-bo) .bo,body.ca-bo .san{display:none}
+  .o{display:block}
+  .khung,.bo .khung{zoom:1;box-shadow:none;border-radius:0;break-after:page}
+}
+</style>
+</head>
+<body>
+
+<!-- Bảng màu + hoạ tiết dùng chung cho mọi bìa (không display:none — bìa nào cũng trỏ vào đây) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-hong" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2689f"/><stop offset="1" stop-color="#e62a88"/></linearGradient>
+    <linearGradient id="g-cam" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f0762f"/><stop offset="1" stop-color="#f9b42b"/></linearGradient>
+    <linearGradient id="g-xanh" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4cc3d5"/><stop offset="1" stop-color="#4a8bcf"/></linearGradient>
+    <linearGradient id="g-la" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#43b34a"/><stop offset="1" stop-color="#c2d82e"/></linearGradient>
+    <linearGradient id="g-tam-cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d3a66"/><stop offset="1" stop-color="#101f3a"/></linearGradient>
+    <linearGradient id="g-tam-nc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbb36"/><stop offset=".5" stop-color="#f17a3a"/><stop offset="1" stop-color="#e83483"/></linearGradient>
+    <linearGradient id="g-nen-nc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b36"/><stop offset="1" stop-color="#183763"/></linearGradient>
+    <pattern id="o-li-cb" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5 0H0V5" fill="none" stroke="#1997d4" stroke-opacity=".12" stroke-width=".18"/></pattern>
+    <pattern id="o-li-nc" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5 0H0V5" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width=".18"/></pattern>
+    <pattern id="cham-cb" width="3.2" height="3.2" patternUnits="userSpaceOnUse"><circle cx="1.6" cy="1.6" r=".42" fill="#53739c" fill-opacity=".42"/></pattern>
+    <pattern id="cham-nc" width="3.2" height="3.2" patternUnits="userSpaceOnUse"><circle cx="1.6" cy="1.6" r=".42" fill="#ffffff" fill-opacity=".3"/></pattern>
+  </defs>
+</svg>
+
+<div class="cong-cu">
+  <b class="ten">Bìa Sổ tay kiến thức</b>
+  <div class="nhom"><button id="xem-1" class="chon">Một khối</button><button id="xem-bo">Cả bộ 12 khối</button></div>
+  <label id="chon-khoi">Khối <select id="khoi"></select></label>
+  <label>Môn <input id="mon" value="Toán"></label>
+  <label>Dòng thêm <input id="phu" placeholder="vd. Học kì 1"></label>
+  <button class="in" onclick="window.print()">In / Lưu PDF</button>
+</div>
+
+<div class="san" id="san"></div>
+<div class="bo" id="bo"></div>
+
+<script>
+const LOGO = '../public/Logo.png'
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+
+// Ký hiệu phép tính trắng (như trong logo BK): thanh bo tròn.
+const thanh = (cx, cy, L, t, goc = 0) => `<rect x="${cx - L / 2}" y="${cy - t / 2}" width="${L}" height="${t}" rx="${t / 2}" fill="#fff" transform="rotate(${goc} ${cx} ${cy})"/>`
+const KY = {
+  cong: (cx, cy, L, t) => thanh(cx, cy, L, t) + thanh(cx, cy, L, t, 90),
+  tru: (cx, cy, L, t) => thanh(cx, cy, L, t),
+  nhan: (cx, cy, L, t) => thanh(cx, cy, L, t, 45) + thanh(cx, cy, L, t, -45),
+  chia: (cx, cy, L, t) => thanh(cx, cy, L, t) + `<circle cx="${cx}" cy="${cy - L * .37}" r="${t * .6}" fill="#fff"/><circle cx="${cx}" cy="${cy + L * .37}" r="${t * .6}" fill="#fff"/>`,
+}
+
+// Hình nền của một bìa (toạ độ = mm trên khổ A4).
+function hinhNen(nc, khoi) {
+  const k = nc ? 'nc' : 'cb'
+  const vien = nc ? '#132a50' : '#fffdf9'             // viền "miếng dán" = màu nền quanh hình
+  const bong = nc ? 'rgba(4,10,24,.38)' : 'rgba(20,39,68,.13)'
+  const net = nc ? 'rgba(255,255,255,.42)' : 'rgba(20,39,68,.34)'
+  const so = String(khoi), haiSo = so.length > 1
+  const co = haiSo ? 56 : 76                           // cỡ chữ số khối
+  const TX = 148, TY = 166, R = 50                     // hình tròn chính
+
+  const vuong = (cx, cy, a, goc, mau, ky) => `<g transform="rotate(${goc} ${cx} ${cy})">
+      <rect x="${cx - a / 2 + 1.3}" y="${cy - a / 2 + 1.7}" width="${a}" height="${a}" rx="${a * .24}" fill="${bong}"/>
+      <rect x="${cx - a / 2}" y="${cy - a / 2}" width="${a}" height="${a}" rx="${a * .24}" fill="url(#${mau})" stroke="${vien}" stroke-width="1.5"/>
+      ${ky}</g>`
+  const tron = (cx, cy, r, mau, ky) => `<circle cx="${cx + 1.2}" cy="${cy + 1.7}" r="${r}" fill="${bong}"/>
+      <circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#${mau})" stroke="${vien}" stroke-width="1.5"/>${ky}`
+  const tamGiac = (d, mau, ky) => `<path d="${d}" fill="${bong}" stroke="${bong}" stroke-width="7.5" stroke-linejoin="round" transform="translate(1.3 1.8)"/>
+      <path d="${d}" fill="${vien}" stroke="${vien}" stroke-width="10.5" stroke-linejoin="round"/>
+      <path d="${d}" fill="url(#${mau})" stroke="url(#${mau})" stroke-width="7.5" stroke-linejoin="round"/>${ky}`
+  const dauCong = (x, y, s = 1.7) => `<path d="M${x - s} ${y}H${x + s}M${x} ${y - s}V${y + s}" stroke="${net}" stroke-width=".5" stroke-linecap="round"/>`
+
+  return `<svg class="nen" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg">
+    ${nc ? '<rect width="210" height="297" fill="url(#g-nen-nc)"/>' : ''}
+    <rect width="210" height="297" fill="url(#o-li-${k})"/>
+    <circle cx="204" cy="14" r="74" fill="${nc ? '#ffffff' : '#1997d4'}" fill-opacity="${nc ? '.035' : '.06'}"/>
+    <circle cx="204" cy="14" r="48" fill="none" stroke="${nc ? '#ffffff' : '#1997d4'}" stroke-opacity="${nc ? '.07' : '.1'}" stroke-width="7"/>
+    <rect x="163" y="52" width="33" height="40" fill="url(#cham-${k})"/>
+
+    <g transform="translate(0 7)">
+    <circle cx="${TX}" cy="${TY}" r="${R + 8}" fill="none" stroke="${net}" stroke-width=".4" stroke-dasharray="1.1 2.3" stroke-linecap="round"/>
+    <circle cx="195.5" cy="132.7" r="1.7" fill="${nc ? '#ffc65c' : '#e83483'}"/>
+    <circle cx="96" cy="191" r="1.3" fill="${nc ? '#4cc3d5' : '#1997d4'}"/>
+
+    <circle cx="${TX + 1.6}" cy="${TY + 2.2}" r="${R}" fill="${bong}"/>
+    <circle cx="${TX}" cy="${TY}" r="${R}" fill="url(#g-tam-${k})"/>
+    <circle cx="${TX}" cy="${TY}" r="${R - 4.2}" fill="none" stroke="#fff" stroke-opacity="${nc ? '.4' : '.16'}" stroke-width=".35"/>
+    <text x="${TX + 1.2}" y="${TY - 28.5}" text-anchor="middle" font-family="'Be Vietnam Pro','Noto Sans',Arial,sans-serif" font-weight="800" font-size="6.2" letter-spacing="2.4" fill="${nc ? '#fff' : '#8fd3ff'}">LỚP</text>
+    <text x="${TX - (haiSo ? 2.5 : 0)}" y="${TY + 5 + co * .355}" text-anchor="middle" font-family="'Be Vietnam Pro','Noto Sans',Arial,sans-serif" font-weight="900" font-size="${co}" ${haiSo ? 'letter-spacing="-3"' : ''} fill="#fff">${so}</text>
+
+    ${vuong(47, 147, 38, -10, 'g-hong', KY.nhan(47, 147, 19, 5.4))}
+    ${tamGiac('M58 177L80 212H36Z', 'g-xanh', KY.cong(58, 200.5, 13.5, 4.2))}
+    ${tron(104, 131, 14, 'g-la', KY.tru(104, 131, 13, 4.4))}
+    ${vuong(188, 204, 25, 12, 'g-cam', KY.chia(188, 204, 12.5, 3.4))}
+
+    ${dauCong(27, 181)}${dauCong(90, 168)}${dauCong(201, 172, 1.4)}
+    <circle cx="80" cy="134" r="1.9" fill="none" stroke="${net}" stroke-width=".5"/>
+    <path d="M86 214V197L101 214Z M86 210.5h3.5V214" fill="none" stroke="${net}" stroke-width=".5" stroke-linejoin="round"/>
+    </g>
+  </svg>`
+}
+
+function bia({ khoi, loai, mon, phu }) {
+  const nc = loai === 'nc'
+  const sao = '<svg viewBox="0 0 24 24"><path fill="#fff" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3 6 20.6l1.3-6.7-5-4.7 6.8-.8z"/></svg>'
+  return `<section class="bia ${nc ? 'nc' : 'cb'}">
+    ${hinhNen(nc, khoi)}
+    <div class="gay"></div>
+    <div class="dau"><span class="logo"><img src="${LOGO}" alt="BK Academy"></span><span class="noi-bo">Lưu hành nội bộ</span></div>
+    <div class="nhan"><i></i>${esc(mon)} · Lớp ${khoi}${phu ? ' · ' + esc(phu) : ''}</div>
+    <h1>Sổ tay<br>kiến thức</h1>
+    <div class="phan"><b>${nc ? sao + 'Phần nâng cao' : 'Phần cơ bản'}</b><span>${nc ? 'Chuyên đề nâng cao · Lời giải từng bước' : 'Kiến thức trọng tâm · Dạng bài thường gặp'}</span></div>
+    <div class="ten-hs"><em>Sổ tay này của</em><div><label>Họ và tên:</label><i></i></div><div class="lop"><label>Lớp:</label><i></i></div></div>
+    <div class="chan"><span><b>BK Academy</b> · Tel: 0963.209.309 · 17A10 KĐT Geleximco</span><span>bkacademy.edu.vn</span></div>
+  </section>`
+}
+
+const $ = id => document.getElementById(id)
+const NHO = 'bia-so-tay'
+const tt = Object.assign({ khoi: 9, mon: 'Toán', phu: '', caBo: false }, JSON.parse(localStorage.getItem(NHO) || '{}'))
+$('khoi').innerHTML = Array.from({ length: 12 }, (_, i) => `<option value="${i + 1}">${i + 1}</option>`).join('')
+$('khoi').value = tt.khoi; $('mon').value = tt.mon; $('phu').value = tt.phu
+
+function ve() {
+  const chung = { mon: tt.mon || 'Toán', phu: tt.phu }
+  document.body.classList.toggle('ca-bo', tt.caBo)
+  $('xem-1').classList.toggle('chon', !tt.caBo); $('xem-bo').classList.toggle('chon', tt.caBo)
+  $('chon-khoi').style.display = tt.caBo ? 'none' : ''
+  if (tt.caBo) {
+    $('san').innerHTML = ''
+    $('bo').innerHTML = Array.from({ length: 12 }, (_, i) => ['cb', 'nc'].map(loai => `<div class="o"><div class="khung">${bia({ khoi: i + 1, loai, ...chung })}</div><p>Lớp ${i + 1} · ${loai === 'nc' ? 'Nâng cao' : 'Cơ bản'}</p></div>`).join('')).join('')
+  } else {
+    $('bo').innerHTML = ''
+    $('san').innerHTML = ['cb', 'nc'].map(loai => `<div class="o"><p>Lớp ${tt.khoi} — ${loai === 'nc' ? 'Phần nâng cao' : 'Phần cơ bản'}</p><div class="khung">${bia({ khoi: tt.khoi, loai, ...chung })}</div></div>`).join('')
+  }
+  localStorage.setItem(NHO, JSON.stringify(tt))
+}
+function co() {   // thu bìa cho vừa màn (A4 ở 96 dpi = 794 × 1123 px)
+  const z = Math.max(.3, Math.min((innerHeight - 130) / 1123, (innerWidth - 110) / 2 / 794, 1))
+  $('san').style.setProperty('--z', z.toFixed(3))
+}
+$('khoi').onchange = e => { tt.khoi = +e.target.value; ve() }
+$('mon').oninput = e => { tt.mon = e.target.value; ve() }
+$('phu').oninput = e => { tt.phu = e.target.value; ve() }
+$('xem-1').onclick = () => { tt.caBo = false; ve() }
+$('xem-bo').onclick = () => { tt.caBo = true; ve() }
+addEventListener('resize', co)
+co(); ve()
+</script>
+</body>
+</html>
