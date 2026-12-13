@@ -84228,3 +84228,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sai / sửa:** `scripts/so-tay/kiem-html.mjs` chỉ chờ 3 giây sau `domcontentloaded` — mạng chậm thì CSS công thức chưa tải ⇒ báo "tràn" nhầm (K7 142 chỗ, K8 32 chỗ, toàn dòng có mũ góc / căn). Sửa: chờ `networkidle0` + `document.fonts.ready`, CSS công thức không tải được thì dừng báo rõ. Chạy lại: K7 và K8 đều "Đạt".
 - **Kiểm:** `hinh.mjs` 21 hình · 0 lỗi nhãn · `xem.mjs` 46 câu, 21 mục, 0 công thức lỗi · `kiem-html` 900 / 760 px: 0 dòng tràn, 26 link mục lục, 0 hình sai cỡ · xem tận mắt lưới 21 hình + ảnh chụp các trang.
 - **Còn lại:** Thùy duyệt HTML (cách gộp, bố cục 4 Phần Đại) → bỏ khung "Đề xuất gộp" → xuất PDF → ghi ERP khi Thùy nói "ghi" (`ghi.mjs` còn gắn cứng K9, phải tách vào `scripts/so-tay/` trước). Trong 36 câu nguồn có 3 câu Đại + 9 câu Hình đang `da_duyet = false`.
+
+## 2026-12-13 — Sổ tay kiến thức lớp 7: câu 9, câu 11 bỏ ẩn phụ (Thùy "Bài 9,11 ko đặt ẩn phụ, xử lý trực tiếp với giá trị tuyệt đối")
+
+- **Sai:** câu 9 (`T107000000998`, biểu thức M) đặt `t = |x+1|`, câu 11 (`T1070000003814`, biểu thức P) đặt `t = |x+2|+|x-1|` rồi mới đánh giá.
+- **Sửa:** `kho-rules/dai/lo/k7-so-tay-hk1/dai.md` — câu 9: đánh giá tử `7-3|x+1| ≤ 7` và mẫu `2|x+1|+5 ≥ 5` trực tiếp; câu 11: tách `P = 1 + 12/(|x+2|+|x-1|+3)`, đánh giá mẫu `≥ 6` bằng `|a|+|b| ≥ |a+b|`. Đáp số không đổi (7/5 khi x = −1 · 3 khi −2 ≤ x ≤ 1). Cả file không còn chỗ nào đặt ẩn phụ.
+- **Luật:** ghi vào dòng mẫu K7 ở `spec-so-tay-kien-thuc.md` §6 — Đại lớp 7 không đặt ẩn phụ cho biểu thức chứa giá trị tuyệt đối.
+- **Kiểm:** dựng lại 46 câu, 0 công thức lỗi · `kiem-html` Đạt · xem ảnh chụp hai câu. Vẫn CHƯA xuất PDF, CHƯA ghi ERP.

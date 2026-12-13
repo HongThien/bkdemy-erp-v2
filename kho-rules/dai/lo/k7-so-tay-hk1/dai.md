@@ -117,12 +117,13 @@ Vậy $A\le2025$ với mọi $x$, $y$; $A=2025$ khi $x=\dfrac{5}{2}$, $y=\dfrac{
 ##VD
 Tìm giá trị lớn nhất của biểu thức $M=\dfrac{7-3|x+1|}{2|x+1|+5}$.
 Bài giải:
-Bước 1: Đặt $t=|x+1|$ ($t\ge0$)
-- $M=\dfrac{7-3t}{2t+5}$, mẫu $2t+5\ge5>0$
-Bước 2: Đánh giá
-- $7-3t\le7$ $\Rightarrow M\le\dfrac{7}{2t+5}$ (cùng mẫu dương, tử nhỏ hơn)
-- $2t+5\ge5$ $\Rightarrow\dfrac{7}{2t+5}\le\dfrac{7}{5}$ (cùng tử dương, mẫu lớn hơn)
-- Dấu "$=$" xảy ra khi $t=0$, tức $x=-1$
+Bước 1: Đánh giá tử và mẫu
+- $|x+1|\ge0$ $\Rightarrow7-3|x+1|\le7$
+- $|x+1|\ge0$ $\Rightarrow2|x+1|+5\ge5>0$
+Bước 2: Đánh giá $M$
+- $M\le\dfrac{7}{2|x+1|+5}$ (cùng mẫu dương, tử nhỏ hơn)
+- $\dfrac{7}{2|x+1|+5}\le\dfrac{7}{5}$ (cùng tử dương, mẫu lớn hơn)
+- Dấu "$=$" xảy ra khi $|x+1|=0$, tức $x=-1$
 Vậy giá trị lớn nhất của $M$ là $\dfrac{7}{5}$ khi $x=-1$.
 
 ### 2.2. Bất đẳng thức $|a|+|b|\ge|a+b|$
@@ -144,13 +145,14 @@ Vậy giá trị nhỏ nhất của $E$ là $10$ khi $-5\le x\le1$ ($E$ không c
 ##VD
 Tìm giá trị lớn nhất của biểu thức $P=\dfrac{|x+2|+|x-1|+15}{|x+2|+|x-1|+3}$.
 Bài giải:
-Bước 1: Đặt $t=|x+2|+|x-1|$
-- $P=\dfrac{t+15}{t+3}=1+\dfrac{12}{t+3}$
-Bước 2: Giá trị nhỏ nhất của $t$
-- $t=|x+2|+|1-x|\ge|x+2+1-x|=3$
+Bước 1: Tách phần nguyên
+- $P=1+\dfrac{12}{|x+2|+|x-1|+3}$
+Bước 2: Đánh giá mẫu
+- $|x+2|+|x-1|=|x+2|+|1-x|\ge|x+2+1-x|=3$
+- $|x+2|+|x-1|+3\ge6$
 - Dấu "$=$" xảy ra khi $(x+2).(1-x)\ge0$, tức $-2\le x\le1$
 Bước 3: Đánh giá $P$
-- $t+3\ge6$ $\Rightarrow\dfrac{12}{t+3}\le2$ $\Rightarrow P\le3$
+- $\dfrac{12}{|x+2|+|x-1|+3}\le\dfrac{12}{6}=2$ $\Rightarrow P\le3$
 Vậy giá trị lớn nhất của $P$ là $3$ khi $-2\le x\le1$.
 
 ### 2.3. Tổng các số không âm bằng 0. Hai vế cùng bằng một số
