@@ -8,8 +8,6 @@ const thuMuc = dirname(fileURLToPath(import.meta.url))
 await xuatPdf({
   nguon: join(thuMuc, 'so-tay-k12.html'),
   dich: join(thuMuc, '../../../../reports/So-tay-Toan-12.pdf'),
-  biaTieuDe: 'SỔ TAY TOÁN 12',
-  biaPhu: 'Bài tập chọn lọc theo chủ đề',
   dauTrang: 'SỔ TAY TOÁN 12',
   tenPhan: ['Kiến thức cần nhớ', 'Bài tập ứng dụng'],
   // Phần 1 gom kiến thức cả chủ đề thành một khung dài ⇒ cho khung chảy qua trang (giữ nguyên từng dòng), tránh trang trống nửa dưới.

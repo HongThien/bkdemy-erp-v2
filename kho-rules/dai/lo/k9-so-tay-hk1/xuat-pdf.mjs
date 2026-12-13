@@ -9,8 +9,6 @@ const thuMuc = dirname(fileURLToPath(import.meta.url))
 await xuatPdf({
   nguon: process.argv[2] ? join(thuMuc, '../../../..', process.argv[2]) : join(thuMuc, 'so-tay-hk1.html'),
   dich: join(thuMuc, '../../../../reports/' + (process.argv[3] ?? 'So-tay-kien-thuc-hoc-ki-1-Toan-9.pdf')),
-  biaTieuDe: 'SỔ TAY KIẾN THỨC HỌC KÌ 1',
-  biaPhu: 'Toán 9',
   dauTrang: 'SỔ TAY KIẾN THỨC HỌC KÌ 1  ·  TOÁN 9',
   // Tên Phần viết thường (masthead) — cùng bảng với ghi.mjs.
   tenPhan: ['Căn thức', 'Giải bài toán bằng cách lập phương trình, hệ phương trình', 'Giải bài toán bằng cách lập bất phương trình', 'Độ dài cung tròn. Diện tích hình quạt, hình vành khăn',

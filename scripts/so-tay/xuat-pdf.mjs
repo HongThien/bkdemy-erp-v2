@@ -4,7 +4,10 @@
 // chân trang liên hệ + số trang, đầu mỗi Phần là khung masthead có logo. KHÔNG dùng dải sóng `pageChrome` — kiểu đó đã bỏ
 // (PrintView ép header / footer 'none'); 04/12 chép nhầm kiểu cũ, Thùy bắt lại.
 //
-// Cấu hình: { nguon: <đường dẫn html>, dich: <đường dẫn pdf>, biaTieuDe, biaPhu, dauTrang: <chữ đầu trang>, tenPhan: [tên từng Phần], nhanPhan? }
+// KHÔNG CÒN TRANG BÌA trong PDF này (Thùy 13/12: bìa in riêng) — ruột bắt đầu từ mục lục (trang 1), không có mục lục thì từ Phần 1.
+// Bìa = file PDF riêng do scripts/so-tay/xuat-bia.mjs xuất (thiết kế: mockups/bia-so-tay-kien-thuc.html).
+//
+// Cấu hình: { nguon: <đường dẫn html>, dich: <đường dẫn pdf>, dauTrang: <chữ đầu trang>, tenPhan: [tên từng Phần], nhanPhan? }
 import { existsSync, readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
@@ -27,14 +30,6 @@ const CSS_IN = `
 @page :left{margin:${LE.tren}mm ${LE.gay}mm ${LE.duoi}mm ${LE.ngoai}mm}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{max-width:none;margin:0;padding:0;font-size:11.5pt;line-height:1.6}
-.bia{margin:70mm 0 0;break-after:page;text-align:center}
-.bia img{height:13mm;display:block;margin:0 auto 14mm}
-.bia b{font-family:${SANS};font-size:30pt;font-weight:900;letter-spacing:-.02em;color:#142744}
-.bia span{display:block;margin-top:6mm;font-family:${SANS};font-size:14pt;font-weight:600;color:#6a7a93}
-/* Ô ghi tên HS (Thùy 06/12) */
-.bia .ten-hs{width:125mm;margin:38mm auto 0;padding:7mm 9mm 3mm;border:1.2px solid #c9d6e3;border-radius:5mm;text-align:left;font-family:${SANS};font-size:12.5pt;color:#142744}
-.bia .ten-hs div{display:flex;align-items:flex-end;gap:3mm;margin-bottom:6mm;font-weight:700}
-.bia .ten-hs i{flex:1;border-bottom:1.2px dotted #7d8ea6;height:6mm}
 .mh{position:relative;overflow:hidden;margin:2mm 0 5mm;min-height:40mm;padding:5mm 6mm;box-sizing:border-box;border:1px solid #dbe7f4;border-radius:5mm;background:linear-gradient(112deg,#f5fbff 0%,#f8fbff 42%,#fff7fb 100%);break-before:page;break-inside:avoid;break-after:avoid}
 .mh.dau{break-before:auto}
 .mh:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2.3mm;background:linear-gradient(180deg,#1997d4 0%,#18a889 36%,#f0a63b 68%,#e83483 100%)}
@@ -59,7 +54,7 @@ h3{break-after:avoid;font-family:${SANS};font-size:12.5pt;font-weight:800;color:
 /* Hình chèn góc trên phải lời giải (Thùy 05/12): không cắt hình qua trang; câu dính với lời giải; hình lý thuyết không sticky khi in */
 h3.sang-trang{break-before:page}.hang.gon{margin:2mm 0}.giai{--w:42%}.buoc-dau{break-after:avoid}.hinh-phai{break-inside:avoid}.giu{break-inside:avoid}.hang .phai{position:static}.hang{break-inside:avoid}
 p,li{overflow:visible}
-/* Mục lục (xem.mjs, mucLuc: true): riêng một trang ngay sau bìa — trang 2; số trang do xuatPdf điền (xem dưới). */
+/* Mục lục (xem.mjs, mucLuc: true): riêng một trang, là TRANG 1 của ruột (bìa in riêng); số trang do xuatPdf điền (xem dưới). */
 .muc-luc{break-after:page;border:0;background:none;padding:0;margin:0}
 .muc-luc>b{font-family:${SANS};font-size:20pt;font-weight:900;letter-spacing:-.01em;color:#142744;margin:0 0 7mm;padding-bottom:3mm;border-bottom:.6mm solid #142744}
 .ml-cot{column-gap:9mm}.ml-phan{margin:0 0 6mm}
@@ -81,7 +76,7 @@ const footerTemplate = GOC + `<div style="position:relative;width:100%;height:18
   <div style="position:absolute;left:0;right:0;top:8mm;text-align:center;color:#6a7a93;font-weight:700;font-size:7.5pt;white-space:pre">BK Academy   ·   Tel: 0963.209.309   ·   17A10 KĐT Geleximco</div>
   <div style="position:absolute;left:0;right:0;bottom:0;height:3mm;background:${GRAD}"></div></div>`
 
-export async function xuatPdf({ nguon: NGUON, dich: DICH, biaTieuDe, biaPhu, dauTrang, tenPhan: TEN_PHAN, nhanPhan = 'Sổ tay kiến thức', cssThem = '' }) {
+export async function xuatPdf({ nguon: NGUON, dich: DICH, dauTrang, tenPhan: TEN_PHAN, nhanPhan = 'Sổ tay kiến thức', cssThem = '' }) {
 // cssThem: CSS in riêng của một sổ tay (vd khung kiến thức dài được chảy qua trang) — không đổi bản của khối khác.
 if (!CHROME) throw new Error('Không thấy Chrome / Edge trên máy.')
 const headerTemplate = dauTrangMau(dauTrang)
@@ -90,9 +85,8 @@ try {
   const trang = await trinhDuyet.newPage()
   await trang.goto(pathToFileURL(NGUON).href, { waitUntil: 'networkidle0' })
   await trang.addStyleTag({ content: CSS_IN + cssThem })
-  const soPhan = await trang.evaluate((logo, tenPhan, bTieuDe, bPhu, nhan) => {
-    const bia = document.querySelector('.bia')
-    bia.innerHTML = `<img src="${logo}" alt="BK Academy"/><b>${bTieuDe}</b><span>${bPhu}</span><div class="ten-hs"><div>Họ và tên:<i></i></div><div>Lớp:<i></i></div></div>`
+  const soPhan = await trang.evaluate((logo, tenPhan, nhan) => {
+    document.querySelector('.bia')?.remove() // khối tiêu đề của bản xem thử — không in: bìa là file riêng (xuat-bia.mjs)
     const ds = [...document.querySelectorAll('h1')]
     ds.forEach((h, i) => {
       const mh = document.createElement('div')
@@ -105,7 +99,7 @@ try {
       h.replaceWith(mh)
     })
     return ds.length
-  }, LOGO, TEN_PHAN, biaTieuDe, biaPhu, nhanPhan)
+  }, LOGO, TEN_PHAN, nhanPhan)
   if (soPhan > TEN_PHAN.length) throw new Error(`Số Phần trong bản xem thử (${soPhan}) khác bảng tên (${TEN_PHAN.length}) — sửa TEN_PHAN rồi xuất lại.`)
   await trang.evaluate(() => document.fonts.ready)
   // Soát công thức bị trình duyệt tự gãy dòng (Thùy 06/12: biến đổi dài phải ngắt trước dấu bằng, không gãy giữa chừng).

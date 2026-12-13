@@ -84204,3 +84204,9 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sửa công cụ:** `scripts/kho/so-phan-dang/kiem-mu.mjs` — cờ `--goc` được đọc mà không dùng (luôn tìm `<lượt>/goc`), nay dùng đúng thư mục truyền vào.
 - **Thư mục lượt:** `C:/Users/WBPC/bk-kho-lam-viec/trung/k{3,6,7,9}-1312/` · `C:/Users/WBPC/bk-kho-lam-viec/so-phan-dang/k{3,6,7,9}-1312/`.
 - **Chờ Thùy:** chốt mục C sổ K3 (trang duyệt k3) — lượt này mọi câu dựa vào mục C đều để phân vân; K3 cũng nên có dạng "độ dài đường gấp khúc", K9 nên có các dạng phương trình vô tỉ nâng cao.
+
+### 13/12 — Sổ tay: BỎ trang bìa cũ khỏi PDF ruột (Thùy: "Có, bỏ bìa cũ" — bìa in riêng)
+- **Sửa:** `scripts/so-tay/xuat-pdf.mjs` không dựng trang bìa nữa (gỡ khối `.bia` + CSS bìa; bỏ tham số `biaTieuDe` / `biaPhu`, gỡ luôn 2 dòng đó ở 5 file cấu hình K6 · K8 Hình · K9 HK1 · K9 cơ bản · K12). Ruột bắt đầu từ mục lục = trang 1, nội dung từ trang 2; không có mục lục thì từ Phần 1. Bản xem thử HTML (`xem.mjs`) không đổi. Bìa = file riêng từ `scripts/so-tay/xuat-bia.mjs`.
+- **Xuất lại + kiểm:** `So-tay-nang-cao-Toan-6.pdf` 21 → 20 trang · `So-tay-co-ban-Toan-9.pdf` 44 → 43 · `So-tay-Toan-12.pdf` 57 → 56. So chữ từng trang cũ ↔ mới bằng `pdfjs-dist`: mọi trang nội dung trùng khớp, chỉ mất trang bìa; mục lục K6 (18 số) và K9 cơ bản (42 số) đều lùi đúng 1; chân trang đầu là số 1.
+- **Chưa xuất lại:** `So-tay-Hinh-8.pdf` (nguồn `so-tay-hinh-8.html` + `hinh.mjs` đang có phiên khác sửa dở — lần xuất kế của phiên đó sẽ tự không còn bìa) · các bản K9 HK1 cũ `So-tay-kien-thuc-HK1-Toan-9-*.pdf` (bản 05–06/12, vẫn còn bìa cũ ở trang 1).
+- **Spec:** `spec-so-tay-kien-thuc.md` — mục Bìa viết lại (file riêng, 2 loại × khối), mục lục = trang 1, chữ ký `xuatPdf` bỏ tham số bìa.
