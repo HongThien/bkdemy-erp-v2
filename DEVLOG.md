@@ -84249,3 +84249,17 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Đọc (chỉ SELECT):** tài liệu `32723265-…` "Chuyên đề tuyển tập Hình 7 — Cuối kì 1", 118 bài `hinh_hoc_cau_hoi` (48 bài nằm ở phần "Bài chưa phân dạng"). Xếp theo giả thiết: vuông + phân giác ~16 bài · cân + trung điểm đáy ~20 · trung điểm + MD = MA ~20 · phân giác góc A + AE = AB (tam giác thường) 8 · cân + hai điểm trên hai cạnh bên cách đều đỉnh ~7 · cân + BD = CE trên đường thẳng đáy 4 · cân + phân giác góc ngoài ở đỉnh 3 · lấy điểm đối xứng qua chân đường cao 4 · hai đoạn cắt nhau tại O 3 · tính góc / song song cơ bản ~20 · thực tế 4 · lẻ ~10.
 - **Đề xuất đưa Thùy (CHƯA làm gì trong sổ tay):** thêm hai bài toán mới (phân giác + AE = AB; cân + hai điểm trên cạnh bên) và bổ sung câu cho ba bài toán đã có (vuông ⇒ BC = 2AM; hai đường vuông góc xuống trung tuyến; điểm đối xứng qua BC; B, D, trung điểm FC thẳng hàng; điểm trên AM cách đều B, C).
 - **Thấy khi đọc (chưa sửa):** các cặp bài gần như trùng trong chuyên đề — HHC015086 / HHC015139 · HHC015072 / HHC021963 · HHC015157 / HHC021173 · HHC021172 / HHC015156 · HHC015134 / HHC021165; HHC015156 ý c ghi "H ∈ BC" (đúng là H ∈ EF).
+
+## 2026-12-13 — Sổ tay kiến thức lớp 7: phần Hình từ 4 lên 6 bài toán, 21 lên 38 câu (Thùy "làm theo m đề xuất đi")
+
+- **Làm** (`kho-rules/dai/lo/k7-so-tay-hk1/hinh.md`, `hinh.mjs`), nguồn bổ sung = "Chuyên đề tuyển tập Hình 7 — Cuối kì 1" (`tai_lieu` `32723265-…`), chỉ SELECT:
+  - Bài toán 1 (vuông + phân giác): thêm câu 8 (P trung điểm FC ⇒ B, D, P thẳng hàng) + khung "Cách cho khác" (cho trung điểm của AE thay cho tia phân giác).
+  - Bài toán 2 (cân + trung điểm đáy): thêm câu 15 (G bất kì trên AM ⇒ GB = GC, kèm khung "Chiều ngược lại") + câu 16 (CH ∥ AM cắt tia BA tại H ⇒ A là trung điểm BH).
+  - Bài toán 3 (trung điểm, MD = MA): thêm câu 23 (vuông tại A ⇒ CD ⊥ AC, BC = 2.AM, kèm nhận xét "nối đỉnh góc vuông với trung điểm cạnh huyền") + câu 24 (BR ⊥ AM, CS ⊥ AM ⇒ MR = MS, BS ∥ CR) + câu 25 (G đối xứng với A qua BC ⇒ BD = AC = CG, DG ∥ BC).
+  - **Bài toán 5 mới** (tam giác AB < AC, phân giác góc A, AE = AB trên AC — gộp 8 bài): câu 28–33; ghi rõ Bài toán 1 là trường hợp riêng.
+  - **Bài toán 6 mới** (tam giác cân, AM = AN trên hai cạnh bên, H = BN ∩ CM — gộp 7 bài): câu 34–38; khung "Cách cho khác" (MN ∥ BC · hai đường vuông góc · hai trung điểm).
+  - Tên Phần đổi thành "SÁU MÔ HÌNH TAM GIÁC BẰNG NHAU". 17 hình mới vẽ bằng code, mỗi câu một hình, có `kiem(…)` thử bằng số.
+- **Đánh lại số câu:** chèn câu vào Bài toán 1–3 nên câu cũ đổi số (8–13 → 9–14 · 14–19 → 17–22 · 20–21 → 26–27); mọi chỗ "(câu N)" trong lời giải và id hình `k7-m<bài>-c<câu>` đổi theo bằng một lượt script, rồi soát lại từng dòng.
+- **Sai / sửa:** hình câu 25 — dấu gạch "bằng nhau" trên BD, CG rơi đúng giao điểm với MG, MD (hai hình bình hành, đường chéo cắt nhau tại trung điểm) ⇒ đặt dấu ở 1/4 đoạn.
+- **Kiểm:** `hinh.mjs` 38 hình · 0 lỗi nhãn · `xem.mjs` 63 câu (25 Đại + 38 Hình), 23 mục, 0 công thức lỗi · `kiem-html` Đạt (0 dòng tràn, 28 link mục lục) · xem tận mắt lưới 17 hình mới + ảnh chụp các đoạn trang mới.
+- **Còn lại:** Thùy duyệt phần bổ sung → bỏ các khung "Đề xuất gộp" → xuất PDF → ghi ERP khi Thùy nói "ghi". Chưa đụng DB. Chưa thêm 3 mô hình tôi xếp "không ưu tiên" (cân + BD = CE trên đường thẳng đáy · cân + phân giác góc ngoài · đối xứng qua chân đường cao).
