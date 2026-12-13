@@ -84324,3 +84324,8 @@ Lệnh Thùy: "Hệ thống lỗi nên hôm nay mới update 1 số đề cươn
 - **Kiểm:** 0 công thức lỗi · `kiem-html.mjs` đạt (900 px, 760 px; 43 link mục lục, 0 hỏng) · bộ soát gãy dòng của `xuat-pdf.mjs` 0 · không trang nào chỉ có một dòng · soát bằng mắt ảnh thu nhỏ trang 1–54 và phóng to trang mục lục.
 - **Chưa làm / chờ Thùy:** file xuất nhầm `reports/So-tay-kien-thuc-HK1-Toan-9-ban-in-13-12.pdf` còn nguyên (xoá phải có lệnh) · chưa ghi ERP · `spec-so-tay-kien-thuc.md` §6 thêm một dòng về hai quyển K9.
 - **Bài học:** trước khi xuất một cuốn, kiểm cuốn đó hiện gồm những Phần nào theo quyết định MỚI NHẤT (DEVLOG), không chạy thẳng lệnh mẫu trong spec.
+
+## 2026-12-13 — Sổ tay lớp 9: xoá file PDF bản gộp xuất nhầm
+
+- **Thùy:** "Xoá đi" (trả lời câu hỏi có xoá `reports/So-tay-kien-thuc-HK1-Toan-9-ban-in-13-12.pdf` không).
+- **Đã gỡ khỏi repo:** đúng một file đó (85 trang, bản gộp 7 Phần xuất nhầm chiều 13/12; vẫn lấy lại được từ commit `6d4e9b95a`). **Bản trên đĩa CHƯA xoá được** — file đang bị một chương trình khác mở ("Device or resource busy"), tôi không tắt chương trình của người khác; đóng file rồi xoá sau. Không đụng file nào khác: quyển cơ bản `So-tay-co-ban-Toan-9.pdf`, quyển nâng cao `So-tay-nang-cao-Toan-9.pdf` và các bản in 06/12 còn nguyên.
