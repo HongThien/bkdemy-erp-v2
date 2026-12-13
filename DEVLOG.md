@@ -84305,3 +84305,12 @@ Lệnh Thùy: "Hệ thống lỗi nên hôm nay mới update 1 số đề cươn
 - **Hình vẽ:** 56 hình mới bằng code, mỗi câu một hình (`hinh-m9.mjs`, `hinh-m2t.mjs` — phần "BỔ SUNG 13/12" có tự kiểm toạ độ: Q trung điểm DM, J–T–K thẳng hàng, D–H–N thẳng hàng, QN ⊥ MO, MD ⊥ OK, KE là tiếp tuyến, ME ⊥ OE…). Câu 12–13 đặt C ở 75° vì ở vị trí chung 112° bốn điểm D, P, Q, M dính chùm. Hình không theo khung Ax – By dùng khung tự tính (`tuDo` / `ve`).
 - **Kiểm:** dựng `reports/so-tay-k9-day-du.html` — 130 câu (Đại 39, Hình 91), 0 công thức lỗi · `scripts/so-tay/kiem-html.mjs` đạt ở 900 px và 760 px · 94 hình được gọi, 0 thiếu, 0 trùng, 0 tên điểm đè đường · thử số 62 khẳng định của các câu mới trên nhiều vị trí điểm: đạt hết · soát bằng mắt 57 hình.
 - **Chờ Thùy:** xem HTML ⇒ nói "ghi" mới xuất PDF + ghi ERP. Trang đề xuất cũ giữ nguyên làm chỗ tra đề gốc.
+
+## 2026-12-13 — Sổ tay kiến thức lớp 9: xuất PDF bản in sau khi bổ sung (85 trang) — CHƯA ghi ERP
+
+- **Lệnh:** Thùy "Xuất pdf đi" (sau khi xem bản HTML đã bổ sung). Chỉ xuất PDF; ghi ERP vẫn chờ Thùy nói "ghi".
+- **File:** `reports/So-tay-kien-thuc-HK1-Toan-9-ban-in-13-12.pdf` — 85 trang A4, 130 câu (Đại 39, Hình 91). Lệnh: `node kho-rules/dai/lo/k9-so-tay-hk1/xuat-pdf.mjs reports/so-tay-k9-day-du.html So-tay-kien-thuc-HK1-Toan-9-ban-in-13-12.pdf`.
+- **Sai / sửa (bộ soát của `xuat-pdf.mjs` báo 4 công thức gãy dòng — bản HTML rộng hơn vùng in nên `kiem-html.mjs` không thấy):** sửa trong nguồn, tách thành các dòng ngắn, nội dung chứng minh không đổi — câu 21 (`m9.md`: $(OH+CH)^2\le2R^2$ đi qua $2\cdot OH\cdot CH\le OH^2+CH^2$), câu 63, câu 68, câu 77 (`m2t.md`).
+- **Sai / sửa (dàn trang):** dòng "Vậy …" của câu 39 (cuối Phần 5) rớt một mình sang trang 36 ⇒ gộp hai dòng ngắn của Bước 2 (`nang-cao-dai.md`), còn 85 trang, không trang nào chỉ có một dòng.
+- **Bài học:** thêm câu vào sổ tay thì chạy `xuat-pdf.mjs` ngay ở lượt dựng HTML để bắt gãy dòng ở bề rộng in, không đợi tới lúc Thùy bảo xuất.
+- **Kiểm:** bộ soát gãy dòng 0 · `kiem-html.mjs` đạt (900 px, 760 px) · soát bằng mắt ảnh thu nhỏ trang 25–85 và phóng to trang 35, 79.

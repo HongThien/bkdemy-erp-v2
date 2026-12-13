@@ -309,8 +309,7 @@ Bài giải:
 Bước 1: Gọi ẩn và đặt điều kiện
 - Gọi độ dài ba đoạn là $a$, $b$, $c$ (cm) ($a,b,c>0$), $a+b+c=60$.
 Bước 2: Biểu diễn đại lượng cần tìm lớn nhất, nhỏ nhất theo ẩn
-- Cạnh ba hình vuông: $\dfrac a4$, $\dfrac b4$, $\dfrac c4$ (cm).
-- Tổng diện tích: $S=\dfrac{a^2+b^2+c^2}{16}$.
+- Cạnh ba hình vuông: $\dfrac a4$, $\dfrac b4$, $\dfrac c4$ (cm), tổng diện tích: $S=\dfrac{a^2+b^2+c^2}{16}$.
 Bước 3: Tìm giá trị lớn nhất, nhỏ nhất và kết luận
 - $3(a^2+b^2+c^2)-(a+b+c)^2=(a-b)^2+(b-c)^2+(c-a)^2\ge0$.
 - Suy ra $a^2+b^2+c^2\ge\dfrac{60^2}{3}=1200$, nên $S\ge75$.

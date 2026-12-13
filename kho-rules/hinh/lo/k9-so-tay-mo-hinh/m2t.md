@@ -171,7 +171,8 @@ Chứng minh $DE\parallel AB$.
 Bài giải:
 Bước 1: $\widehat{OHD}=\widehat{OHE}$
 - $\widehat{BHD}=\widehat{BHC}$ (câu 62), $\widehat{BHC}=\widehat{AHE}$ (đối đỉnh)
-- $AB\perp OM$ $\Rightarrow\widehat{OHD}=90^\circ-\widehat{BHD}=90^\circ-\widehat{AHE}=\widehat{OHE}$
+- $AB\perp OM$ $\Rightarrow\widehat{OHD}=90^\circ-\widehat{BHD}$, $\widehat{OHE}=90^\circ-\widehat{AHE}$
+- $\Rightarrow\widehat{OHD}=\widehat{OHE}$
 Bước 2: $DE\perp OM$
 - $D'$ đối xứng với $D$ qua $OM$ $\Rightarrow D'\in(O)$, $D'\in$ tia $HE$ $\Rightarrow D'\equiv E$
 Bước 3: $DE\parallel AB$
@@ -255,7 +256,9 @@ Bài giải:
 Gọi $N'$ là giao điểm của $DH$ và $AT$.
 Bước 1: $\widehat{AN'H}=90^\circ$
 - $\triangle DBH\backsim\triangle AHT$ (câu 67) $\Rightarrow\widehat{BDH}=\widehat{HAN'}$
-- $\widehat{BHD}=\widehat{AHN'}$ (đối đỉnh) $\Rightarrow\widehat{HAN'}+\widehat{AHN'}=\widehat{BDH}+\widehat{BHD}=90^\circ$
+- $\widehat{BHD}=\widehat{AHN'}$ (đối đỉnh)
+- $\triangle DBH$ vuông tại $B$ $\Rightarrow\widehat{BDH}+\widehat{BHD}=90^\circ$
+- $\Rightarrow\widehat{HAN'}+\widehat{AHN'}=90^\circ$
 Bước 2: $N'\in(O)$
 - $\triangle AN'D$ vuông tại $N'$, $O$ là trung điểm của $AD$ $\Rightarrow ON'=\dfrac{AD}{2}=R$ (trung tuyến ứng với cạnh huyền)
 Bước 3: $N'\equiv N$
@@ -387,7 +390,8 @@ Vậy $GA=GB=GT=GO=GM$ $\Rightarrow M, A, T, O, B\in(G)$.
 Chứng minh $ME\cdot MF=MA^2=MH\cdot MO$.
 Bài giải:
 Bước 1: $ME\cdot MF=MT^2-TE^2$
-- $TE=TF$ $\Rightarrow ME\cdot MF=(MT-TE)(MT+TE)=MT^2-TE^2$
+- $TE=TF$ $\Rightarrow ME=MT-TE$, $MF=MT+TE$
+- $\Rightarrow ME\cdot MF=MT^2-TE^2$
 Bước 2: $MT^2-TE^2=MA^2$
 - $OT\perp EF$ $\Rightarrow MT^2=MO^2-OT^2$, $TE^2=OE^2-OT^2$ (Pythagore)
 - $\Rightarrow MT^2-TE^2=MO^2-R^2=MA^2$ (Pythagore trong $\triangle MAO$)
