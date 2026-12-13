@@ -28,7 +28,7 @@ const iM = args.indexOf('--model'), MODEL = iM >= 0 ? args[iM + 1] : 'claude-son
 const iS = args.indexOf('--sua-lai'), SUA = new Set(iS >= 0 ? args[iS + 1].split(';').map((x) => x.trim()).filter(Boolean) : [])
 const [NHOM, ...chon] = args.filter((a, i) => !a.startsWith("--") && (iM < 0 || i !== iM + 1) && (iS < 0 || i !== iS + 1))
 if (SUA.size && chon.length !== 1) { console.error('--sua-lai phải đi kèm đúng MỘT mã đề'); process.exit(2) }
-const KHOI = { K5OL: 5, K5CK: 5, TM5: 5, K3L5: 5, K3: 3, LTV6: 6, NTL6: 6, LMN6: 6, A7: 7, A9: 9 }[NHOM]
+const KHOI = { K5OL: 5, K5CK: 5, TM5: 5, K3L5: 5, K3: 3, LTV6: 6, NTL6: 6, LMN6: 6, A7: 7, TM7: 7, A9: 9 }[NHOM]
 if (!KHOI) { console.error('NHOM không hợp lệ'); process.exit(2) }
 const thuMuc = `${REPO}/kho-rules/dai/lo/dot-1112-chi-de/giai/${NHOM}`
 const ds = execFileSync('node', ['-e', `console.log(require('fs').readdirSync(${JSON.stringify(thuMuc)}).filter(f=>f.endsWith('.soan.md')).join('\\n'))`], { encoding: 'utf8' })

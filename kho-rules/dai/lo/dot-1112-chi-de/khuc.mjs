@@ -17,7 +17,7 @@ const args = process.argv.slice(2)
 const [lenh, NHOM, MA, KHUC] = args.filter((a, i) => !a.startsWith('--') && !['--co', '--co-hinh'].includes(args[i - 1]))
 const opt = (k, md) => { const i = args.indexOf(k); return i >= 0 ? Number(args[i + 1]) : md }
 if (!['chia', 'ghep', 'kiem'].includes(lenh) || !NHOM || !MA) { console.error('Dùng: khuc.mjs chia|ghep|kiem <NHOM> <MA> [khúc]'); process.exit(2) }
-const KHOI = { K3: 3, LTV6: 6, NTL6: 6, LMN6: 6, A7: 7, A9: 9 }[NHOM]
+const KHOI = { K3: 3, LTV6: 6, NTL6: 6, LMN6: 6, A7: 7, TM7: 7, A9: 9 }[NHOM]
 const tepDe = `${GOC}/${NHOM}/${MA}.soan.md`, dirKhuc = `${GOC}/giai/${NHOM}/khuc`
 
 // tách tệp soạn: đầu tệp · các mục (PHẦN / câu) · ghi chú cuối
