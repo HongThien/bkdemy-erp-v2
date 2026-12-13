@@ -84242,3 +84242,10 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Sót đề:** `Tay_Mo_7.pdf` (tải 11/12 16:25 cùng đợt) chưa từng được nhập ⇒ trạm Sonnet gõ (chỉ đề, 9 trang ảnh chụp, 89 câu: 66 Đại · 23 Hình, 7 hình; Câu 1 phương án B/C in ô vuông lỗi phông — để Chưa chắc) → `ghi-dot.mjs TM7 --ghi`: 88 câu mới + 1 trỏ câu cũ, tai_lieu ff13db79. Chưa gắn ⭐.
 - **Kiểm:** `fn_de_thi_ds('Toán', k, 'de_cuong', ky ck1, năm 2026)` ra đủ: K5 20 · K6 2 · K7 3 · K9 2 đề của đợt.
 - **Bài học:** ghi đề vào Kho đề thi xong phải gọi đúng hàm danh sách của màn với bộ lọc người dùng hay để (Cuối kì I + năm học hiện tại) — "có trong DB" chưa phải "thấy trên màn".
+
+## 2026-12-13 — Sổ tay kiến thức lớp 7: Thùy duyệt cách gộp Hình ("Cách gộp ok") + đọc Chuyên đề tuyển tập Hình 7 cuối kì 1 để đề xuất thêm
+
+- **Quyết định:** cách gộp 11 bài Hình → 4 bài toán cùng mô hình đã được duyệt. Khung "Đề xuất gộp" trong `hinh.md` giữ tới khi chốt phần bổ sung, bỏ trước khi xuất PDF.
+- **Đọc (chỉ SELECT):** tài liệu `32723265-…` "Chuyên đề tuyển tập Hình 7 — Cuối kì 1", 118 bài `hinh_hoc_cau_hoi` (48 bài nằm ở phần "Bài chưa phân dạng"). Xếp theo giả thiết: vuông + phân giác ~16 bài · cân + trung điểm đáy ~20 · trung điểm + MD = MA ~20 · phân giác góc A + AE = AB (tam giác thường) 8 · cân + hai điểm trên hai cạnh bên cách đều đỉnh ~7 · cân + BD = CE trên đường thẳng đáy 4 · cân + phân giác góc ngoài ở đỉnh 3 · lấy điểm đối xứng qua chân đường cao 4 · hai đoạn cắt nhau tại O 3 · tính góc / song song cơ bản ~20 · thực tế 4 · lẻ ~10.
+- **Đề xuất đưa Thùy (CHƯA làm gì trong sổ tay):** thêm hai bài toán mới (phân giác + AE = AB; cân + hai điểm trên cạnh bên) và bổ sung câu cho ba bài toán đã có (vuông ⇒ BC = 2AM; hai đường vuông góc xuống trung tuyến; điểm đối xứng qua BC; B, D, trung điểm FC thẳng hàng; điểm trên AM cách đều B, C).
+- **Thấy khi đọc (chưa sửa):** các cặp bài gần như trùng trong chuyên đề — HHC015086 / HHC015139 · HHC015072 / HHC021963 · HHC015157 / HHC021173 · HHC021172 / HHC015156 · HHC015134 / HHC021165; HHC015156 ý c ghi "H ∈ BC" (đúng là H ∈ EF).
