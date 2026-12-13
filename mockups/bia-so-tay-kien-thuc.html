@@ -36,6 +36,10 @@ body{background:#e6ebf2;color:var(--navy);font-family:'Be Vietnam Pro','Noto San
 .bo{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:20px 16px;padding:22px 24px 44px}
 .bo .khung{--z:.225;box-shadow:0 4px 16px rgba(20,39,68,.2)}
 body:not(.ca-bo) .bo,body.ca-bo .san{display:none}
+/* Chế độ một bìa (?khoi=…&loai=…) — dùng khi xuất file bìa riêng: trang chỉ có đúng một bìa A4 */
+body.mot-bia{background:#fff}
+body.mot-bia .cong-cu{display:none}
+body.mot-bia .san{display:block;padding:0}
 
 /* ───── BÌA ───── */
 .bia{position:relative;width:210mm;height:297mm;overflow:hidden;background:#fffdf9;color:var(--navy)}
@@ -230,7 +234,12 @@ $('phu').oninput = e => { tt.phu = e.target.value; ve() }
 $('xem-1').onclick = () => { tt.caBo = false; ve() }
 $('xem-bo').onclick = () => { tt.caBo = true; ve() }
 addEventListener('resize', co)
-co(); ve()
+// Chế độ một bìa cho scripts/so-tay/xuat-bia.mjs: ?khoi=9&loai=cb|nc[&mon=Toán&phu=Học kì 1] ⇒ không thanh công cụ, không thu nhỏ, không đụng lựa chọn đã nhớ.
+const Q = new URLSearchParams(location.search)
+if (Q.has('khoi')) {
+  document.body.classList.add('mot-bia')
+  $('san').innerHTML = bia({ khoi: +Q.get('khoi'), loai: Q.get('loai') === 'nc' ? 'nc' : 'cb', mon: Q.get('mon') || 'Toán', phu: Q.get('phu') || '' })
+} else { co(); ve() }
 </script>
 </body>
 </html>
