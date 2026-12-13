@@ -84210,3 +84210,21 @@ Cách soát: xuất `pg_get_functiondef` 16 hàm, ĐỌC thân từng hàm (bả
 - **Xuất lại + kiểm:** `So-tay-nang-cao-Toan-6.pdf` 21 → 20 trang · `So-tay-co-ban-Toan-9.pdf` 44 → 43 · `So-tay-Toan-12.pdf` 57 → 56. So chữ từng trang cũ ↔ mới bằng `pdfjs-dist`: mọi trang nội dung trùng khớp, chỉ mất trang bìa; mục lục K6 (18 số) và K9 cơ bản (42 số) đều lùi đúng 1; chân trang đầu là số 1.
 - **Chưa xuất lại:** `So-tay-Hinh-8.pdf` (nguồn `so-tay-hinh-8.html` + `hinh.mjs` đang có phiên khác sửa dở — lần xuất kế của phiên đó sẽ tự không còn bìa) · các bản K9 HK1 cũ `So-tay-kien-thuc-HK1-Toan-9-*.pdf` (bản 05–06/12, vẫn còn bìa cũ ở trang 1).
 - **Spec:** `spec-so-tay-kien-thuc.md` — mục Bìa viết lại (file riêng, 2 loại × khối), mục lục = trang 1, chữ ký `xuatPdf` bỏ tham số bìa.
+
+## 2026-12-13 — Sổ tay kiến thức lớp 7 — bản xem thử HTML, CHƯA xuất PDF, CHƯA ghi ERP (Thùy "Làm sổ tay kiến thức lớp 7 … những bài giả thiết cho giống nhau mà câu hỏi khác nhau thì m có thể lồng chung vào 1 bài toán - chỗ này m cứ đề xuất · output : dựng html để t duyệt")
+
+- **Nguồn:** tài liệu "Sổ tay lớp 7" trên ERP (`tai_lieu` `91b61013-…`, loại `so_tay`, 1 phần "Bài tập", 36 câu: 25 Đại `dai_cau_hoi` + 11 Hình `hinh_hoc_cau_hoi`). Chỉ SELECT, không ghi DB.
+- **Làm:** `kho-rules/dai/lo/k7-so-tay-hk1/` — `dai.md` (25 câu, 4 Phần, 16 mục, mỗi mục một khung Kiến thức cần nhớ + "Cách dùng", lời giải khuôn Bước) · `hinh.md` (Phần 5, 21 câu, đếm câu lại) · `hinh.mjs` (21 hình vẽ bằng code, mỗi câu một hình, có `kiem(…)` thử bằng số) · `xem.mjs` (cấu hình). Ra `reports/so-tay-kien-thuc-k7.html`.
+  - Phần 1 Tổng của dãy số có quy luật · Phần 2 Giá trị tuyệt đối, bình phương, căn bậc hai · Phần 3 Tìm x, số nguyên, chia hết · Phần 4 Phân số: đánh giá và biến đổi có điều kiện · Phần 5 Hình học — bốn mô hình tam giác bằng nhau.
+- **Đề xuất gộp Hình (chờ Thùy duyệt):** 11 bài → 4 bài toán, giả thiết chung nêu một lần, mỗi câu hỏi gốc thành một câu, tên điểm đổi về một bộ.
+  - Bài toán 1 (tam giác vuông tại A, phân giác góc B, BE = BA): HHC021170 + HHC021167 + HHC021957 → câu 1–7.
+  - Bài toán 2 (tam giác cân, trung điểm cạnh đáy, hai đường vuông góc xuống cạnh bên): HHC021171 + HHC021986 + HHC014405 → câu 8–13.
+  - Bài toán 3 (trung điểm M của BC, MD = MA): HHC002957 + HHC021166 + HHC015189 + HHC021964 → câu 14–19.
+  - Bài toán 4 (giao điểm hai tia phân giác): HHC021168, không gộp → câu 20–21.
+  - Bỏ 2 ý không phải chứng minh: tính góc C khi góc B = 53° (HHC021957 ý a) · vẽ hình ghi giả thiết – kết luận (HHC014405 ý a). Câu trùng giữa các bài chỉ giữ một.
+  - Mỗi bài toán có khung "Đề xuất gộp — ghi chú để duyệt, bỏ khi in" (bài gốc nào → câu nào, đổi tên điểm gì) — phải bỏ trước khi xuất PDF.
+- **Lệch so với kho (chưa sửa kho, chờ Thùy):** `T107000000949` — đề trong kho ghi 5^2028 nhưng lời giải kho làm với 2022 số hạng rồi kết luận "đề in sai"; với 2028 đề đúng (2028 chia hết cho 3 và 4 ⇒ chia hết cho 31 và 26 ⇒ chia hết cho 806) — sổ tay giải theo 2028. Câu 9 (biểu thức M) đánh giá tử / mẫu thay vì xét hiệu; câu 18 chọn thẳng ước cho giá trị nhỏ nhất / lớn nhất.
+- **Công cụ chung:** tách bộ vẽ hình của Sổ tay Hình 8 ra `scripts/so-tay/ve-hinh.mjs` (K8 `hinh.mjs` chỉ còn toạ độ + import; thêm `vung` tô nền tam giác, `cheo`). Dựng lại K8: 14 hình giống hệt, HTML K8 chỉ thêm 1 dòng CSS `mathbb` (có sẵn trong `xem.mjs` từ 12/12, lần dựng trước chưa mang).
+- **Sai / sửa:** `scripts/so-tay/kiem-html.mjs` chỉ chờ 3 giây sau `domcontentloaded` — mạng chậm thì CSS công thức chưa tải ⇒ báo "tràn" nhầm (K7 142 chỗ, K8 32 chỗ, toàn dòng có mũ góc / căn). Sửa: chờ `networkidle0` + `document.fonts.ready`, CSS công thức không tải được thì dừng báo rõ. Chạy lại: K7 và K8 đều "Đạt".
+- **Kiểm:** `hinh.mjs` 21 hình · 0 lỗi nhãn · `xem.mjs` 46 câu, 21 mục, 0 công thức lỗi · `kiem-html` 900 / 760 px: 0 dòng tràn, 26 link mục lục, 0 hình sai cỡ · xem tận mắt lưới 21 hình + ảnh chụp các trang.
+- **Còn lại:** Thùy duyệt HTML (cách gộp, bố cục 4 Phần Đại) → bỏ khung "Đề xuất gộp" → xuất PDF → ghi ERP khi Thùy nói "ghi" (`ghi.mjs` còn gắn cứng K9, phải tách vào `scripts/so-tay/` trước). Trong 36 câu nguồn có 3 câu Đại + 9 câu Hình đang `da_duyet = false`.

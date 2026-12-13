@@ -17,8 +17,11 @@ const t = await b.newPage()
 let loi = 0
 for (const rong of [900, 760]) {
   await t.setViewport({ width: rong, height: 1200, deviceScaleFactor: 1 })
-  await t.goto(pathToFileURL(resolve(tep)).href, { waitUntil: 'domcontentloaded' })
-  await new Promise(r => setTimeout(r, 3000))
+  // Chờ CSS + phông công thức tải XONG (mạng chậm mà chỉ chờ 3 giây thì công thức chưa có kiểu ⇒ báo tràn nhầm hàng loạt — dính 13/12).
+  await t.goto(pathToFileURL(resolve(tep)).href, { waitUntil: 'networkidle0', timeout: 90000 })
+  await t.evaluate(() => document.fonts.ready)
+  const coKieu = await t.evaluate(() => { const k = document.querySelector('.katex-html'); return !k || getComputedStyle(k.closest('.katex')).fontFamily.includes('KaTeX') || document.fonts.size > 0 })
+  if (!coKieu) { console.error('CSS công thức (KaTeX) không tải được — kết quả đo không tin được, kiểm mạng rồi chạy lại.'); await b.close(); process.exit(2) }
   const kq = await t.evaluate(() => {
     const tran = [...document.querySelectorAll('p,li')].filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.textContent.trim().slice(0, 80))
     const linkHong = [...document.querySelectorAll('.muc-luc a')].filter(a => !document.querySelector(a.getAttribute('href'))).map(a => a.textContent.slice(0, 40))
