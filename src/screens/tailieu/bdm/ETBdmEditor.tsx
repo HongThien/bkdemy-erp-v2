@@ -18,15 +18,15 @@
 //   ('khtn', kho khtn_cau_hoi); hàm fn_tl_bdm_* đi theo môn (mig 202611031655). Lá ET cũ KHTN vẫn chạy song song.
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
-  createET, updateET, getETMoiByBuoi, getTaiLieuFull, coKhoHinh, setETCaus, getETByBuoi, fetchCausCuaTaiLieu, maET, ET_FORMS, etFormOf, sortETCaus,
+  createET, updateET, getETMoiByBuoi, getTaiLieuFull, coKhoHinh, setETCaus, getETByBuoi, fetchCausCuaTaiLieu, maET, ET_FORMS, etFormOf, etGroupOf, etDongCaBai, etChiaDong, sortETCaus,
   type CauHinh, type ETForm as ETFormKind, type TaiLieuFull,
 } from '../../../lib/tailieu'
 import { oTrongMaDe, usedMoiDe as usedMoiDeLib, setVarInCh } from '../../../lib/made'
 import { listLop, type Lop } from '../../../lib/nhansu'
 import { hsCuaBuoiEt, type HsBuoiEt } from '../../../lib/gami'
-import { LOAI_CAU, type CauHoi } from '../../../lib/kho/api'
+import { LOAI_CAU, tachLoiDanY, type CauHoi } from '../../../lib/kho/api'
 import { cayChon, etDeXuat, etViTri, etMaDe, goiYDangBai, loiDoc, type ChonBuoi } from '../../../lib/tailieuBdm'
-import { MathText, TenCT } from '../../kho/ui'
+import { MathText, TenCT, DeY } from '../../kho/ui'
 import ETPrintView, { sigPickHinh, type EtHinh } from '../ETPrintView'
 import SearchSelect from '../../../components/SearchSelect'
 import BuoiNgaySelect from '../../../components/BuoiNgaySelect'
@@ -263,6 +263,8 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
 
   // ── soạn ──
   const usedExcept = (idx: number) => rows.filter((_, i) => i !== idx).map((r) => r.maCau).filter((m): m is string => !!m)
+  // câu đã dùng NGOÀI khúc hàng [dau..cuoi] (bài nhiều ý = một khúc hàng)
+  const usedNgoai = (dau: number, cuoi: number) => rows.filter((_, i) => i < dau || i > cuoi).map((r) => r.maCau).filter((m): m is string => !!m)
   // gợi ý N câu ít dùng của 1 dạng bài (Hình học: theo bài học) — tính ở DB
   async function goiYN(db: string, n: number, tru: string[]): Promise<string[]> {
     const info = dbs.get(db); if (!info) return []
@@ -276,8 +278,9 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
     if (m) await napNoiDung([m])
     return m ?? null
   }
-  async function datDangHang(idx: number, db: string) {
-    try { const m = await goiY1(db, usedExcept(idx)); setRows((rs) => rs.map((r, i) => (i === idx ? { db, maCau: m } : r))) }
+  // cuoi > idx = hàng đầu của một bài nhiều ý: đổi dạng bài là thay CẢ khúc hàng của bài bằng 1 câu gợi ý mới
+  async function datDangHang(idx: number, db: string, cuoi = idx) {
+    try { const m = await goiY1(db, usedNgoai(idx, cuoi)); setRows((rs) => [...rs.slice(0, idx), { db, maCau: m }, ...rs.slice(cuoi + 1)]) }
     catch (e) { setErr(loiDoc(e)) }
   }
   async function doiCau(idx: number) {
@@ -309,16 +312,22 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
   }
   const themHang = () => setRows((rs) => [...rs, { db: null, maCau: null }])
   const xoaHang = (idx: number) => setRows((rs) => rs.filter((_, i) => i !== idx))
+  const xoaKhuc = (dau: number, cuoi: number) => setRows((rs) => rs.filter((_, i) => i < dau || i > cuoi))
+  // Cấu hình in nhận MỘT mã câu hoặc MỌI ý của một bài nhiều ý (Thùy 14/12): cấu hình của bài ghi vào mọi ý ⇒ ý nào đứng đầu khi in,
+  // và đề 2/3 (kế thừa theo từng ý) đều đọc ra cùng một giá trị.
+  const dsMa = (m: string | string[]) => (Array.isArray(m) ? m : [m])
   const setLines = (m: string, n: number) => setCh((c) => ({ ...c, btvnLinesByCau: { ...(c.btvnLinesByCau ?? {}), [m]: n } }))
-  const setForm = (m: string, f: ETFormKind) => setCh((c) => ({ ...c, etFormByCau: { ...(c.etFormByCau ?? {}), [m]: f } }))
-  const setColCau = (m: string, n: number) => setCh((c) => ({ ...c, colByCau: { ...(c.colByCau ?? {}), [m]: n } }))
+  const setLinesBai = (maY: string[], n: number) => setCh((c) => ({ ...c, btvnLinesByCau: { ...(c.btvnLinesByCau ?? {}), ...etChiaDong(maY, n) } }))   // ô "dòng cả bài"
+  const setForm = (m: string | string[], f: ETFormKind) => setCh((c) => ({ ...c, etFormByCau: { ...(c.etFormByCau ?? {}), ...Object.fromEntries(dsMa(m).map((x) => [x, f])) } }))
+  const setColCau = (m: string | string[], n: number) => setCh((c) => ({ ...c, colByCau: { ...(c.colByCau ?? {}), ...Object.fromEntries(dsMa(m).map((x) => [x, n])) } }))
   // Hình của câu khi IN (như builder giáo trình — Thùy 28/10): chế độ hiện/ô trống/bỏ + cỡ % ảnh gốc; đề 2/3 kế thừa câu gốc lúc in
-  const setCheDo = (m: string, v: CheDoHinh) => setCh((c) => ({ ...c, hinhCheDoByCau: { ...(c.hinhCheDoByCau ?? {}), [m]: v } }))
-  const setAnhMm = (m: string, v: { pct: number; mm: number } | null) => setCh((c) => {
+  const setCheDo = (m: string | string[], v: CheDoHinh) => setCh((c) => ({ ...c, hinhCheDoByCau: { ...(c.hinhCheDoByCau ?? {}), ...Object.fromEntries(dsMa(m).map((x) => [x, v])) } }))
+  const setAnhMm = (m: string | string[], v: { pct: number; mm: number } | null) => setCh((c) => {
     const mm = { ...(c.anhMmByCau ?? {}) }, pct = { ...(c.anhPctByCau ?? {}) }
-    if (v && v.mm > 0) { mm[m] = v.mm; pct[m] = v.pct } else { delete mm[m]; delete pct[m] }
+    for (const x of dsMa(m)) { if (v && v.mm > 0) { mm[x] = v.mm; pct[x] = v.pct } else { delete mm[x]; delete pct[x] } }
     return { ...c, anhMmByCau: mm, anhPctByCau: pct }
   })
+  const setAnhPhai = (m: string | string[], v: boolean) => setCh((c) => ({ ...c, anhPhaiByCau: { ...(c.anhPhaiByCau ?? {}), ...Object.fromEntries(dsMa(m).map((x) => [x, v])) } }))
 
   // ── 3 mã đề — tính ở DB ──
   const baseRows = () => rows.filter((r) => r.maCau && r.db).map((r) => ({ maDang: r.db!, maCau: r.maCau! }))
@@ -489,8 +498,9 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
     const cu = new Map(plan.map((p) => [p.db, p.soCau]))
     setPlan([...plan.filter((p) => nhCuaDb(p.db) !== nh), ...ids.map((db) => ({ db, soCau: cu.get(db) ?? SO_CAU_MAC_DINH }))])
   }
-  async function chotCauHang(i: number, ms: string[]) {
-    const used = new Set(usedExcept(i))
+  // cuoi > i = đang chọn lại cho một bài nhiều ý ⇒ thay CẢ khúc hàng [i..cuoi] của bài bằng các ý vừa chọn
+  async function chotCauHang(i: number, ms: string[], cuoi = i) {
+    const used = new Set(usedNgoai(i, cuoi))
     // Hình – Học bài nhiều ý (Thùy 09/11): chọn được NHIỀU ý trong 1 lần ⇒ ý đầu vào hàng này, các ý sau thêm hàng NGAY DƯỚI, cùng dạng bài
     // (1 ý = 1 câu = 1 hàng, chấm từng ý). Câu thường vẫn 1 câu/hàng như cũ.
     let picks = ms.filter((m) => !used.has(m))
@@ -501,7 +511,7 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
       if (picks.every((m) => bk[m])) picks = sortETCaus(picks.map((m) => bk[m]), ch).map((c) => c.ma_cau)   // ý cùng bài theo nhãn a → b → c
     }
     const pick = picks[0] ?? null
-    setRows((rs) => [...rs.slice(0, i), { ...rs[i], maCau: pick }, ...picks.slice(1).map((m) => ({ db, maCau: m })), ...rs.slice(i + 1)])
+    setRows((rs) => [...rs.slice(0, i), { ...rs[i], maCau: pick }, ...picks.slice(1).map((m) => ({ db, maCau: m })), ...rs.slice(cuoi + 1)])
     setChonCau(null)
   }
   async function chotCauDe(ms: string[]) {
@@ -519,6 +529,127 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
     for (const p of plan) { const d = dbs.get(p.db); if (d && d.nh === chonPlan) m.set(d.nhom_id, [...(m.get(d.nhom_id) ?? []), p.db]) }
     return [...m.entries()].map(([nhom, dang_bai]) => ({ nhom, dang_bai }))
   })()
+
+  // ── Hình–Học BÀI NHIỀU Ý (Thùy 14/12 "3 ý cùng 1 bài hình thì không hiện thành 3 câu mà ghép thành 1 trên builder — dòng chung tổng
+  // cả 3 ý, hiện 3 ý rồi hiện dòng"): các hàng ý CÙNG BÀI (bai_y) liền nhau, cùng dạng bài, cùng nhóm in ⇒ vẽ MỘT thẻ, MỘT ô "dòng cả bài".
+  // Chỉ gom HIỂN THỊ — dữ liệu vẫn 1 ý = 1 hàng = 1 câu (chấm từng ý, số câu trên phiếu không đổi). Điều kiện gom khớp bản in
+  // (yCungBai của ETPrintView: cùng bài, cùng nhóm in, tách được lời dẫn).
+  const cauHang = (i: number) => (rows[i]?.maCau ? cau[rows[i].maCau!] ?? null : null)
+  const khoiY = (() => {
+    const dau = new Map<number, number>(); const sau = new Set<number>()
+    for (let i = 0; i < rows.length; i++) {
+      const c = cauHang(i)
+      if (!c?.bai_y || tachLoiDanY(c) === null) continue
+      let j = i
+      for (; j + 1 < rows.length; j++) { const n = cauHang(j + 1); if (!n || n.bai_y !== c.bai_y || rows[j + 1].db !== rows[i].db || etGroupOf(n, ch) !== etGroupOf(c, ch)) break }
+      if (j > i) { dau.set(i, j); for (let t = i + 1; t <= j; t++) sau.add(t); i = j }
+    }
+    return { dau, sau }
+  })()
+  const cuoiKhoi = (i: number) => khoiY.dau.get(i) ?? i
+  // 1 dòng "Mã đề 2 / 3" của câu gốc c. Bài nhiều ý: nhan = "a)" — đề 2/3 vẫn đổi theo TỪNG ý, hiện ý thay thuộc bài nào.
+  const hangMaDe = (c: CauHoi, db: string | null, v: number, nhan?: string) => {
+    const vm = ch.etMaDe?.[c.ma_cau]?.[v] ?? null
+    const vc = vm ? cau[vm] : null
+    return (
+      <div key={`${c.ma_cau}:${v}`} className="flex items-center gap-2 text-[12px]">
+        <span className="shrink-0 rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-500">{nhan && <b className="mr-1 text-violet-700">{nhan}</b>}Mã đề {v + 2}</span>
+        {vm ? (<>
+          <span className="shrink-0 rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] text-slate-400">{vm}</span>
+          {vm === c.ma_cau && <span className="shrink-0 rounded bg-amber-50 px-1.5 py-0.5 text-[10px] font-medium text-amber-700" title="Cụm của câu này không còn câu khác cùng form — đề này dùng lại câu gốc. Bấm ✎ để chọn tay câu khác cùng dạng bài nếu muốn.">= câu gốc</span>}
+          {nhan && vc?.bai_y && vc.cau_hoi_y && <span className="shrink-0 font-mono text-[10.5px] text-teal-700" title="Ý thay thuộc bài này">{vc.bai_y} · {vc.nhan_y})</span>}
+          <span className="min-w-0 flex-1 line-clamp-2 text-slate-600">{!vc ? '…' : <MathText>{nhan && vc.bai_y && vc.cau_hoi_y ? vc.cau_hoi_y : vc.noi_dung}</MathText>}</span>
+        </>) : <span className="min-w-0 flex-1 font-medium text-rose-500">⚠ TRỐNG — bấm Sinh đề 2 &amp; 3 hoặc chọn tay</span>}
+        {db && <button onClick={() => setChonVar({ base: c.ma_cau, v, db, form: etFormOf(c, ch) })}
+          className="shrink-0 rounded-md border border-slate-300 px-2 py-0.5 text-[11px] font-medium text-slate-600 hover:border-violet-400">✎ {vm ? 'Đổi' : 'Chọn'}</button>}
+      </div>
+    )
+  }
+  // Thẻ của MỘT bài nhiều ý = khúc hàng [i..j]: lời dẫn + hình 1 lần → các ý a) b) c) → ô "dòng cả bài" (đúng thứ tự phiếu in).
+  const theBai = (i: number, j: number) => {
+    const r = rows[i]
+    const info = r.db ? dbs.get(r.db) : null
+    // ý theo nhãn a → b → c = thứ tự in (sortETCaus xếp lúc lưu); idx = hàng của ý trong rows
+    const ys = rows.slice(i, j + 1).map((x, t) => ({ idx: i + t, c: cau[x.maCau!] })).sort((a, b) => (a.c.nhan_y ?? '').localeCompare(b.c.nhan_y ?? '') || a.idx - b.idx)
+    const dau = ys[0].c, mas = ys.map((y) => y.c.ma_cau)
+    const form = etFormOf(dau, ch)
+    const formOpts = ET_FORMS.filter((f) => f.v !== 'trac_nghiem' || ys.every((y) => !!(y.c.lua_chon && y.c.lua_chon.length)))
+    const cheDo = ch.hinhCheDoByCau?.[dau.ma_cau] ?? 'hien'
+    const soDong = etDongCaBai(ch, mas)   // tổng dòng các ý — ET cũ đặt dòng từng ý thì hiện đúng tổng đó
+    return (
+      <div key={`bai:${dau.bai_y}:${i}`} className="rounded-xl border border-slate-200 border-l-4 border-l-amber-300 bg-white p-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="shrink-0 text-center text-[13px] font-bold text-violet-600" title="Mỗi ý vẫn là 1 câu chấm riêng">{i + 1}–{j + 1}</span>
+          <button onClick={() => khoi && setChonHang({ i, nh: info?.nh ?? nhChinh })} disabled={!khoi} title={info ? `${TEN_NH[info.nh]} · ${info.nhom_ten} › ${info.ten}` : undefined}
+            className="min-w-[14rem] max-w-[26rem] shrink rounded-md border border-slate-300 bg-white px-2.5 py-1.5 text-left text-[13px] hover:border-indigo-400 disabled:cursor-not-allowed disabled:bg-slate-50 disabled:text-slate-300">
+            <span className="line-clamp-2 text-slate-700">{info && info.nh !== nhChinh && <span className="mr-1 rounded bg-sky-50 px-1 text-[10.5px] font-semibold text-sky-700">{TEN_NH[info.nh]}</span>}<TenCT ten={tenDb(r.db)} /></span>
+          </button>
+          <span className="shrink-0 rounded bg-amber-50 px-2 py-0.5 text-[11px] font-medium text-amber-800" title="Bài nhiều ý — các ý in chung lời dẫn + hình, một khối dòng kẻ sau ý cuối; mỗi ý vẫn chấm riêng"><span className="font-mono">{dau.bai_y}</span> · bài {ys.length} ý</span>
+          {r.db && <button onClick={() => setChonCau(i)} title="Chọn lại bài / các ý của bài" className="shrink-0 rounded-md border border-slate-300 px-2 py-1 text-[12px] font-medium text-slate-600 hover:border-indigo-400">✎ Chọn</button>}
+          {coTest && dauTest.has(dau.ma_cau) && (laCauTest(dauTest.get(dau.ma_cau))
+            ? <span title={dauTest.get(dau.ma_cau)!.chon ? 'Bài trưởng khối chọn vào Kho Test' : 'Câu đã nằm trong một bài test trước'} className="shrink-0 rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11px] font-semibold text-amber-700">★ Kho Test</span>
+            : <span title="Dạng này chưa đủ bài trong Kho Test — câu lấy từ kho bài tập" className="shrink-0 rounded-full border border-orange-200 bg-orange-50 px-2 py-0.5 text-[11px] font-medium text-orange-700">ngoài Kho Test</span>)}
+          <div className="ml-auto flex flex-wrap items-center justify-end gap-2">
+            {dau.anh_de && (
+              // hình là của CẢ BÀI ⇒ một bộ chỉnh, ghi vào mọi ý
+              <AnhMmEditCtx.Provider value={{ mm: ch.anhMmByCau ?? {}, pct: ch.anhPctByCau ?? {}, set: (_m, v) => setAnhMm(mas, v), baChe: info?.nh === 'hinh_hoc',
+                phai: (m) => ch.anhPhaiByCau?.[m] ?? nhRef.current[m] === 'hinh_hoc', setPhai: (_m, v) => setAnhPhai(mas, v) }}>
+                <CheDoHinhBtn cur={cheDo} onChange={(v) => setCheDo(mas, v)} />
+                {cheDo !== 'khong' && <AnhMmCtl ma={dau.ma_cau} url={dau.anh_de} />}
+              </AnhMmEditCtx.Provider>
+            )}
+            <label className="flex shrink-0 items-center gap-1 text-[11px] text-slate-500" title="Tích = các ý in 2 cột cạnh nhau (ý ngắn); khối dòng kẻ chung vẫn trải hết bề ngang">
+              <input type="checkbox" checked={mas.every((m) => (ch.colByCau?.[m] ?? 1) === 2)} onChange={(e) => setColCau(mas, e.target.checked ? 2 : 1)} className="h-3.5 w-3.5 accent-sky-600" />
+              2 cột
+            </label>
+            <button onClick={() => xoaKhuc(i, j)} title="Bỏ cả bài khỏi ET" className="shrink-0 px-1 text-[13px] text-slate-300 hover:text-rose-600">✕</button>
+          </div>
+        </div>
+        <div className="ml-8 mt-2">
+          <div className="flex items-start gap-4">
+            <div className="min-w-0 flex-1 text-[14px] leading-relaxed text-slate-800">
+              <MathText>{tachLoiDanY(dau) ?? ''}</MathText>
+              <div className="mt-1.5 space-y-1">
+                {ys.map(({ idx, c: y }) => (
+                  <div key={y.ma_cau} className="flex items-start gap-2 rounded-md border border-slate-100 bg-slate-50/60 px-2 py-1">
+                    <b className="shrink-0 text-violet-700">{y.nhan_y})</b>
+                    <div className="min-w-0 flex-1"><DeY daBiet={y.da_biet} cauHoi={y.cau_hoi_y ?? ''} /></div>
+                    <span className="mt-0.5 shrink-0 rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] text-slate-500" title="Mã câu của ý">{y.ma_cau}</span>
+                    <button onClick={() => xoaHang(idx)} title="Bỏ ý này" className="shrink-0 px-1 text-[12px] text-slate-300 hover:text-rose-600">✕</button>
+                  </div>
+                ))}
+              </div>
+              {form === 'tu_luan' && (
+                // dòng kẻ chung của cả bài — nằm SAU các ý, đúng chỗ nó được in
+                <label className="mt-1.5 flex items-center gap-2 rounded-md border border-dashed border-slate-300 px-2 py-1.5 text-[12px] text-slate-500" title="Tổng số dòng kẻ chung cho cả bài — in MỘT khối sau ý cuối (bản in)">
+                  <span>▤ Dòng kẻ chung cả bài</span>
+                  <input type="number" min={0} max={100} value={soDong} onChange={(e) => setLinesBai(mas, Math.max(0, Math.min(100, +e.target.value || 0)))} className="h-7 w-14 rounded border border-slate-300 px-1 text-center text-[12px] text-slate-800" />
+                  <span>dòng — in một khối sau ý {ys[ys.length - 1].c.nhan_y})</span>
+                </label>
+              )}
+            </div>
+            {dau.anh_de && (
+              <AnhMmEditCtx.Provider value={{ mm: ch.anhMmByCau ?? {}, pct: ch.anhPctByCau ?? {}, set: setAnhMm, baChe: false }}>
+                <div className="shrink-0"><AnhXem ma={dau.ma_cau} url={dau.anh_de} cheDo={cheDo} /></div>
+              </AnhMmEditCtx.Provider>
+            )}
+          </div>
+          <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
+            <span className="text-[10px] text-slate-400">kho: {loaiLabel(dau.loai_cau)} · in dạng (cả bài):</span>
+            <div className="flex gap-0.5">
+              {formOpts.map((f) => (
+                <button key={f.v} onClick={() => setForm(mas, f.v)} title="Form hiển thị trong đề — đặt cho mọi ý của bài"
+                  className={`rounded px-1.5 py-0.5 text-[10px] font-medium ${form === f.v ? 'bg-violet-600 text-white' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}`}>{f.lbl}</button>
+              ))}
+            </div>
+          </div>
+        </div>
+        <div className="ml-8 mt-2 space-y-1 border-t border-dashed border-slate-100 pt-2">
+          {ys.flatMap(({ c: y }) => [0, 1].map((v) => hangMaDe(y, r.db, v, `${y.nhan_y})`)))}
+        </div>
+      </div>
+    )
+  }
 
   return (
     <div className="flex h-full flex-col bg-[#fafafb]">
@@ -612,6 +743,8 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
 
             <div className="space-y-2">
               {rows.map((r, i) => {
+                if (khoiY.sau.has(i)) return null                       // ý sau của bài nhiều ý — đã vẽ trong thẻ của bài
+                if (khoiY.dau.has(i)) return theBai(i, khoiY.dau.get(i)!)
                 const c = r.maCau ? cau[r.maCau] : null
                 const form = c ? etFormOf(c, ch) : null
                 const formOpts = ET_FORMS.filter((f) => f.v !== 'trac_nghiem' || !!(c?.lua_chon && c.lua_chon.length))
@@ -647,7 +780,7 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
                         {c && c.anh_de && (
                           // 3 chế độ (có ô trống cho HS vẽ) chỉ ở câu Hình học, như builder; Đại / HGT: hiện ↔ bỏ
                           <AnhMmEditCtx.Provider value={{ mm: ch.anhMmByCau ?? {}, pct: ch.anhPctByCau ?? {}, set: setAnhMm, baChe: info?.nh === 'hinh_hoc',
-                            phai: (m) => ch.anhPhaiByCau?.[m] ?? nhRef.current[m] === 'hinh_hoc', setPhai: (m, v) => setCh((x) => ({ ...x, anhPhaiByCau: { ...(x.anhPhaiByCau ?? {}), [m]: v } })) }}>
+                            phai: (m) => ch.anhPhaiByCau?.[m] ?? nhRef.current[m] === 'hinh_hoc', setPhai: setAnhPhai }}>
                             <CheDoHinhBtn cur={ch.hinhCheDoByCau?.[c.ma_cau] ?? 'hien'} onChange={(v) => setCheDo(c.ma_cau, v)} />
                             {(ch.hinhCheDoByCau?.[c.ma_cau] ?? 'hien') !== 'khong' && <AnhMmCtl ma={c.ma_cau} url={c.anh_de} />}
                           </AnhMmEditCtx.Provider>
@@ -688,22 +821,7 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
                     </div>
                     {c && (
                       <div className="ml-8 mt-2 space-y-1 border-t border-dashed border-slate-100 pt-2">
-                        {[0, 1].map((v) => {
-                          const vm = ch.etMaDe?.[c.ma_cau]?.[v] ?? null
-                          const vc = vm ? cau[vm] : null
-                          return (
-                            <div key={v} className="flex items-center gap-2 text-[12px]">
-                              <span className="shrink-0 rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-500">Mã đề {v + 2}</span>
-                              {vm ? (<>
-                                <span className="shrink-0 rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] text-slate-400">{vm}</span>
-                                {vm === c.ma_cau && <span className="shrink-0 rounded bg-amber-50 px-1.5 py-0.5 text-[10px] font-medium text-amber-700" title="Cụm của câu này không còn câu khác cùng form — đề này dùng lại câu gốc. Bấm ✎ để chọn tay câu khác cùng dạng bài nếu muốn.">= câu gốc</span>}
-                                <span className="min-w-0 flex-1 line-clamp-2 text-slate-600">{vc ? <MathText>{vc.noi_dung}</MathText> : '…'}</span>
-                              </>) : <span className="min-w-0 flex-1 font-medium text-rose-500">⚠ TRỐNG — bấm Sinh đề 2 &amp; 3 hoặc chọn tay</span>}
-                              {r.db && <button onClick={() => setChonVar({ base: c.ma_cau, v, db: r.db!, form: etFormOf(c, ch) })}
-                                className="shrink-0 rounded-md border border-slate-300 px-2 py-0.5 text-[11px] font-medium text-slate-600 hover:border-violet-400">✎ {vm ? 'Đổi' : 'Chọn'}</button>}
-                            </div>
-                          )
-                        })}
+                        {[0, 1].map((v) => hangMaDe(c, r.db, v))}
                       </div>
                     )}
                   </div>
@@ -842,8 +960,8 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
               onClose={() => setChonHang(null)}
               onConfirm={async (mas) => {
                 const db = mas.find((d) => d !== rows[chonHang.i]?.db) ?? mas[0]
-                const i = chonHang.i; setChonHang(null)
-                if (db) await datDangHang(i, db)
+                const i = chonHang.i, cuoi = cuoiKhoi(i); setChonHang(null)
+                if (db && !(cuoi > i && db === rows[i]?.db)) await datDangHang(i, db, cuoi)   // bài nhiều ý: chọn lại đúng bài học cũ ⇒ giữ nguyên
               }} />
           : <BoChonNhom key={chonHang.nh} khoi={khoi} nhanh={chonHang.nh}
               daChon={rows[chonHang.i]?.db && nhCuaDb(rows[chonHang.i].db) === chonHang.nh ? [{ nhom: dbs.get(rows[chonHang.i].db!)?.nhom_id ?? '', dang_bai: [rows[chonHang.i].db!] }].filter((x) => x.nhom) : []}
@@ -851,13 +969,15 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
               onConfirm={async (c) => {
                 const db = c.flatMap((x) => x.dang_bai).find((d) => d !== rows[chonHang.i]?.db) ?? c.flatMap((x) => x.dang_bai)[0]
                 const i = chonHang.i; setChonHang(null)
-                if (db) await datDangHang(i, db)
+                if (db) await datDangHang(i, db, cuoiKhoi(i))
               }} />}
       </>)}
       {chonCau !== null && rows[chonCau]?.db && dbs.get(rows[chonCau].db!) && (nhCuaDb(rows[chonCau].db) === 'hinh_hoc'
-        ? <ChonCauHoc uuTienTest={coTest} maBai={rows[chonCau].db!} ten={tenDb(rows[chonCau].db)} daChon={rows[chonCau].maCau ? [rows[chonCau].maCau!] : []} khoa={usedExcept(chonCau)}
+        // bài nhiều ý: mở sẵn MỌI ý đang chọn của bài, xác nhận là thay cả khúc hàng của bài
+        ? <ChonCauHoc uuTienTest={coTest} maBai={rows[chonCau].db!} ten={tenDb(rows[chonCau].db)}
+            daChon={rows.slice(chonCau, cuoiKhoi(chonCau) + 1).map((x) => x.maCau).filter((m): m is string => !!m)} khoa={usedNgoai(chonCau, cuoiKhoi(chonCau))}
             onClose={() => setChonCau(null)}
-            onConfirm={async (ms) => { await chotCauHang(chonCau, ms) }} />
+            onConfirm={async (ms) => { await chotCauHang(chonCau, ms, cuoiKhoi(chonCau)) }} />
         : <ChonCauBdm uuTienTest={coTest} tl={tlCua(rows[chonCau].db)} coKhoLop={false} nhomId={dbs.get(rows[chonCau].db!)!.nhom_id} uuTien={rows[chonCau].db}
             selected={rows[chonCau].maCau ? [rows[chonCau].maCau!] : []} khoa={usedExcept(chonCau)}
             onClose={() => setChonCau(null)}

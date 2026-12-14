@@ -314,6 +314,22 @@ export function sortETCaus<T extends ETCauLike>(caus: T[], ch: CauHinh): T[] {
     .sort((a, b) => a.g - b.g || a.neo - b.neo || (a.c.nhan_y ?? '').localeCompare(b.c.nhan_y ?? '') || a.i - b.i)
     .map((e) => e.c)
 }
+// ⭐ ET — bài nhiều ý (Thùy 14/12 "dòng chung tổng cả 3 ý — hiện 3 ý rồi hiện dòng"): MỘT khối dòng kẻ cho cả bài, in sau ý cuối.
+// Số dòng của bài = TỔNG số dòng các ý (`maY` = mã các ý theo thứ tự in). Vì sao là tổng: đo 14/12, cả 40 bài nhiều ý trong ET đã lưu đều đặt
+// dòng riêng từng ý (vd a=0 c=0 d=30 · a=10 b=12 c=12) ⇒ cộng lại thì ET cũ in ra đủ số dòng như trước, chỉ dồn về sau ý cuối.
+// Ý chưa đặt: ý đầu cũng chưa đặt ⇒ mỗi ý `moiY` dòng (mặc định cũ của ET); ý đầu đã đặt ⇒ 0 (khối câu KhoiCau của bổ trợ sau giờ ghi
+// "dòng cả bài" vào riêng ý đầu). MỘT nguồn cho builder (ETBdmEditor) lẫn bản in (ETPrintView) — đừng chép công thức.
+export function etDongCaBai(ch: CauHinh, maY: string[], moiY = 4): number {
+  const d = ch.btvnLinesByCau ?? {}
+  const thieu = d[maY[0]] == null ? moiY : 0
+  return maY.reduce((s, m) => s + (d[m] ?? thieu), 0)
+}
+// Ô "dòng cả bài" của builder ET: chia đều `n` dòng cho các ý (dư dồn về các ý cuối) ⇒ tổng đúng `n`; đề 2/3 kế thừa số dòng theo
+// từng ý nên nếu ý thay rơi vào bài khác (in thành câu rời) thì câu rời vẫn có phần dòng của nó, không ý nào 0 dòng.
+export function etChiaDong(maY: string[], n: number): Record<string, number> {
+  const k = maY.length, moi = Math.floor(n / k), du = n % k
+  return Object.fromEntries(maY.map((m, i) => [m, moi + (i >= k - du ? 1 : 0)]))
+}
 // file_url = link PDF public (bucket 'kho-tailieu') của bản export GẦN NHẤT — ghi đè mỗi lần "🔗 Lấy link" (uploadPagesAsLink, PrintView.tsx). "🖨 In / Xuất PDF" giờ dùng native window.print(), không upload.
 // stt_lop = SỐ BUỔI CỦA LỚP (1,2,3…) cho doc vận hành bám (lop_id, ngay) — xem §"Bộ giáo trình riêng
 // của lớp" phía dưới. NULL với master/ET/đề thi (không thuộc lớp nào).

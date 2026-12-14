@@ -7,7 +7,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { Previewer } from 'pagedjs'
-import { getTaiLieuFull, fetchCausMaDe, etGroupOf, etFormOf, anhPhaiCua, type ETGroup, type TaiLieuFull, type CauHinh } from '../../lib/tailieu'
+import { getTaiLieuFull, fetchCausMaDe, etGroupOf, etFormOf, etDongCaBai, anhPhaiCua, type ETGroup, type TaiLieuFull, type CauHinh } from '../../lib/tailieu'
 import { hsCoMatCuaBuoi } from '../../lib/gami'
 import { BK_CSS, BK_PAGE_CSS, ETHeaderBK } from './bkPrint'
 import { tachLoiDanY, type CauHoi } from '../../lib/kho/api'
@@ -383,6 +383,9 @@ function ETDoc({ ten, nhanh, caus, ch, hinh, gv, badge, hoTen, nhanDe }: { ten: 
               const nhom = yCungBai(k.items, i)
               if (nhom) {
                 const dau = k.items[nhom.dau], cdDau = cheDo(dau)
+                // ⭐ Thùy 14/12 "dòng chung tổng cả 3 ý — hiện 3 ý rồi hiện dòng": MỘT khối dòng kẻ cho cả bài (= tổng dòng các ý), in sau ý cuối; các ý trước 0 dòng.
+                const dongBai = gv ? 0 : etDongCaBai(ch, k.items.slice(nhom.dau, nhom.cuoi + 1).map((y) => y.ma_cau), run.g === 1 ? DEFAULT_TLN_LINES : DEFAULT_TL_LINES)
+                const laCuoi = i === nhom.cuoi
                 const ra: { key: string; cols: number; content: ReactNode; lines: number; hasImg: boolean }[] = []
                 if (i === nhom.dau) ra.push({
                   key: `${c.bai_y}:dan`, cols: 1, lines: 0, hasImg: !!dau.anh_de && cdDau !== 'khong',
@@ -397,8 +400,10 @@ function ETDoc({ ten, nhanh, caus, ch, hinh, gv, badge, hoTen, nhanDe }: { ten: 
                     <div className="pv-math"><MathText prefix={`<span class="pv-cau-no">${c.nhan_y})</span> `}>{c.cau_hoi_y ?? ''}</MathText></div>
                     {gv && <GvAnswer c={c} />}
                   </>),
-                  lines: gv ? 0 : (lines[c.ma_cau] ?? (run.g === 1 ? DEFAULT_TLN_LINES : DEFAULT_TL_LINES)),
+                  lines: laCuoi && cols <= 1 ? dongBai : 0,
                 })
+                // ý xếp 2 cột ⇒ khối dòng chung thành một mục RIÊNG trải hết bề ngang (không nằm nửa trang dưới ý cuối)
+                if (laCuoi && cols > 1 && dongBai > 0) ra.push({ key: `${c.bai_y}:dong`, cols: 1, hasImg: false, content: null, lines: dongBai })
                 return ra
               }
               const { stem, grid, emb } = splitStem(c)
