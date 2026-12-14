@@ -8,12 +8,7 @@
 
 # ───────── Chủ đề Đơn thức – đa thức (NCD00153)
 @ NDB00680
-+ NC45 | tb | Rút gọn rồi chứng minh chia hết: nhân ra thì các hạng tử bậc ba triệt tiêu, còn $-5n^2-5n$.
-= NC19 NC44 NC46 | Cùng khuôn "rút gọn rồi chứng minh chia hết với mọi số nguyên $n$".
 + NC15 | db | Biểu thức chứa ba tham số, thay $x=\dfrac{a+b+c}{2}$: rút gọn còn $ab+bc+ca$.
-@ NDB00681
-+ NC47 | tb | Hai biến: nhân ra, các hạng tử $ab$ và số triệt tiêu, còn $16(b-a)$. Đề gốc ghi $a,b\in\mathbb{R}$ — đưa vào sổ tay phải sửa thành số nguyên.
-+ NC26 | db | Số mũ $2023$: không tính được từng luỹ thừa, phải nhân ra để các hạng tử triệt tiêu, còn $2(xy^{2024}-x^{2023})$.
 @ NDB00682
 + NC16 | db | Thay $2026=x+1$ rồi các hạng tử triệt tiêu dần từ trái sang phải.
 = NC40 | Cùng đề, chỉ đổi năm.
@@ -97,6 +92,10 @@
 + CK2 | tb | Thêm bớt $36n^2$ để có hiệu hai bình phương.
 + CK36 | tb | Nhẩm nghiệm $n=3$, tách nhân tử $(n-3)$ rồi xét từng trường hợp.
 @ NDB03054
++ NC45 | tb | Một biến: nhân ra thì các hạng tử bậc ba triệt tiêu, còn $-5n^2-5n$.
+= NC19 NC44 NC46 | Cùng khuôn "rút gọn rồi chứng minh chia hết với mọi số nguyên $n$".
++ NC47 | tb | Hai biến: nhân ra, các hạng tử $ab$ và số triệt tiêu, còn $16(b-a)$. Đề gốc ghi $a,b\in\mathbb{R}$ — đưa vào sổ tay phải sửa thành số nguyên.
++ NC26 | db | Số mũ $2023$: không tính được từng luỹ thừa, phải nhân ra để các hạng tử triệt tiêu, còn $2(xy^{2024}-x^{2023})$.
 + CK44 | tb | Tự đặt hai số lẻ liên tiếp là $2n+1$, $2n+3$ rồi dùng hiệu hai bình phương.
 = CK45 | Cùng khuôn, biểu thức cho sẵn.
 @ NDB04107
