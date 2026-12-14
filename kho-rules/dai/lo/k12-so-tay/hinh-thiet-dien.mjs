@@ -235,16 +235,26 @@ export function hinhC58() {
   const h = boHinh({ mau: XANH, co: 20 })
   const f = (x) => 3 * x + 2 / x, r3 = Math.sqrt(3)
   const trong = ([x, y, z]) => x > 1 && x < 2 && y > 0 && y < f(x) && z > 0 && z < r3 * Math.min(y, f(x) - y)
-  // như Câu 59: Ox nằm ngang, y chạy chéo ra sau, z lên
-  const K = khong(h, { O: [-62, 292], ex: [104, 0], ey: [15, -13], ez: [0, -24], trong, L: 7 })
-  const S = K.S
-  h.vung([...daySo(1, 2, 30).map((x) => S([x, 0, 0])), ...daySo(2, 1, 30).map((x) => S([x, f(x), 0]))], { to: '#eaf2fb' })
-  for (const x of [1, 2]) K.ve([[x, 0, 0], [x, f(x), 0], [x, f(x) / 2, r3 * f(x) / 2], [x, 0, 0]].flatMap((p, i, m) => i ? thang(m[i - 1], p, 30) : []))
-  K.ve(daySo(1, 2, 40).map((x) => [x, f(x), 0])); K.ve(daySo(1, 2, 40).map((x) => [x, f(x) / 2, r3 * f(x) / 2]))
-  K.ve(thang([0.82, 0, 0], [2.3, 0, 0]), { day: 1.4 }); h.mui(S([2.25, 0, 0]), S([2.55, 0, 0]), { day: 1.2, dau: 8 }).ten(S([2.55, 0, 0]), 'x', { huong: -80 })
+  // Thùy 14/12: tam giác phải RA tam giác đều, đáy phải khớp Hình 2, đường cong phải ghi hàm số.
+  // ⇒ Oy nằm ngang, Oz thẳng đứng, CÙNG tỉ lệ ⇒ mặt phẳng x = const song song mặt giấy ⇒ mọi thiết diện hiện đúng là tam giác đều;
+  // Ox chạy chéo ra sau (lên phải). f tăng trên [1; 2] nên tam giác sau to hơn tam giác trước, không bị che.
   const x0 = 1.5, f0 = f(x0)
-  K.thietDien([[x0, 0, 0], [x0, f0, 0], [x0, f0 / 2, r3 * f0 / 2]])
-  h.diem(S([1, 0, 0]), '1', { huong: -90, nghieng: false }).diem(S([2, 0, 0]), '2', { huong: -90, nghieng: false }).diem(S([x0, 0, 0]), 'x', { huong: -90, mau: DO })
+  const K = khong(h, { O: [40, 296], ex: [34, -30], ey: [20, 0], ez: [0, -20], trong, L: 7, sau: [1, 0, 0] })
+  const S = K.S, tg = (x) => [[x, 0, 0], [x, f(x), 0], [x, f(x) / 2, r3 * f(x) / 2]], vien3 = (p) => [...p, p[0]].flatMap((q, i, m) => (i ? thang(m[i - 1], q, 30) : []))
+  h.vung([...daySo(1, 2, 30).map((x) => S([x, 0, 0])), ...daySo(2, 1, 30).map((x) => S([x, f(x), 0]))], { to: '#eaf2fb' })
+  // trục Ox, Oy trên mặt đáy (như Hình 2)
+  K.ve(thang([0, 0, 0], [2.4, 0, 0]), { day: 1.2 }); h.mui(S([2.3, 0, 0]), S([2.6, 0, 0]), { day: 1.2, dau: 8 })
+  K.ve(thang([0, 0, 0], [0, 7.4, 0]), { day: 1.2 }); h.mui(S([0, 7.2, 0]), S([0, 7.7, 0]), { day: 1.2, dau: 8 }).ten(S([0, 7.7, 0]), 'y', { huong: -90 })
+  // đường cong y = 3x + 2/x trên đáy; ngoài [1; 2] vẽ nhạt
+  h.duong(daySo(0.62, 1, 20).map((x) => S([x, f(x), 0])), { mau: NHAT, day: 1.2 }).duong(daySo(2, 2.3, 12).map((x) => S([x, f(x), 0])), { mau: NHAT, day: 1.2 })
+  for (const x of [1, 2]) K.ve(vien3(tg(x)))
+  K.ve(daySo(1, 2, 40).map((x) => [x, f(x), 0]), { day: 2 }); K.ve(daySo(1, 2, 40).map((x) => [x, f(x) / 2, r3 * f(x) / 2]))
+  K.thietDien(tg(x0))
+  // cạnh đáy của thiết diện = đoạn đỏ của Hình 2; dấu ba cạnh bằng nhau
+  h.doan(S([x0, 0, 0]), S([x0, f0, 0]), { mau: DO, day: 2.6 })
+  const t3 = tg(x0).map(S)
+  for (let i = 0; i < 3; i++) { const p = t3[i], q = t3[(i + 1) % 3], m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], l = Math.hypot(q[0] - p[0], q[1] - p[1]), n = [-(q[1] - p[1]) / l * 6, (q[0] - p[0]) / l * 6]; h.doan([m[0] - n[0], m[1] - n[1]], [m[0] + n[0], m[1] + n[1]], { mau: DO, day: 1.6 }) }
+  h.diem(S([0, 0, 0]), 'O', { huong: 180 }).diem(S([1, 0, 0]), '1', { huong: 180, nghieng: false }).diem(S([2, 0, 0]), '2', { huong: 180, nghieng: false }).diem(S([x0, 0, 0]), 'x', { huong: 180, mau: DO })
   // hình 2: đáy trong mặt phẳng Oxy
   const O2 = [378, 282], P = (x, y) => [O2[0] + x * 56, O2[1] - y * 25]
   h.vung([...daySo(1, 2, 30).map((x) => P(x, 0)), ...daySo(2, 1, 30).map((x) => P(x, f(x)))], { to: '#eaf2fb' })
@@ -258,6 +268,9 @@ export function hinhC58() {
     chu(P(1, 0)[0], P(1, 0)[1] + 20, '1'), chu(P(2, 0)[0], P(2, 0)[1] + 20, '2'), chu(P(x0, 0)[0], P(x0, 0)[1] + 20, 'x', { nghieng: true, mau: DO }),
     chu(P(x0, f0 / 2)[0] + 6, P(x0, f0 / 2)[1], '3x + 2/x', { giua: false, mau: DO, co: 17 }),
     chu(P(1.25, 8.6)[0] + 40, P(1.25, 8.6)[1], 'y = 3x + 2/x', { co: 17 }),
+    chu(S([x0, f0 / 2, 0])[0] + 34, S([x0, f0 / 2, 0])[1] + 30, '3x + 2/x', { mau: DO, co: 16 }),
+    chu(S([2.6, 0, 0])[0] - 26, S([2.6, 0, 0])[1] + 2, 'x', { nghieng: true }),
+    chu(S([2, f(2), 0])[0] - 30, S([2, f(2), 0])[1] + 34, 'y = 3x + 2/x', { co: 16, giua: false }),
     tieuDe(165, 'Hình 1. Khối V, thiết diện tại x'), tieuDe(455, 'Hình 2. Đáy trong mặt phẳng Oxy'), tieuDe(718, 'Hình 3. Thiết diện'),
   ]
   const a3 = 150, M3 = [643, 190], N3 = [M3[0] + a3, M3[1]], H3 = [M3[0] + a3 / 2, M3[1]], A3 = [H3[0], M3[1] - a3 * r3 / 2]

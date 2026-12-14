@@ -84418,3 +84418,11 @@ Lệnh Thùy: "Hệ thống lỗi nên hôm nay mới update 1 số đề cươn
 - **Sai có từ trước, lộ ra khi thử:** đề test đầu vào bấm In ở Kho rơi vào `PrintView` của giáo trình ⇒ **trang trắng** (chỉ có tiêu đề). Chuyển sang `MTPrintView` (vốn đã có đầu trang "Kiểm tra đầu vào") — thử lại ra đủ câu.
 - **Kiểm:** tsc sạch phần sửa (còn lỗi cũ `pdfRender.ts`). Mở màn thật bằng phiên Admin: 6 tab đúng loại, lọc con (ET ra cả ET Hình), ô tìm, in phiếu ca, in bài tập cá nhân, in đề test đầu vào; console không lỗi. `check:kien-truc` báo 2 mục tăng không do lượt này (`src/_xem_bt.tsx` chưa commit của phiên khác +8 · hàm nội bộ DB +2).
 - **Bài học:** tính năng gác sau một công tắc mà không ai bật = người dùng coi như chưa có; build xong phải nói rõ "muốn thấy thì bật ở đâu".
+
+## 2026-12-14 (tối) — Sổ tay Toán 12: vẽ lại Hình 1 Câu 58
+- **Thùy:** Hình 1 không ra tam giác đều, không liên quan Hình 2, đường cong chưa ghi hàm số; ảnh của đề vẽ sai thì đừng vẽ theo. Chỉ làm HTML, đừng chốt PDF.
+- **Sai:** Hình 1 cũ dùng phép chiếu xiên với Ox nằm ngang. Như vậy mặt phẳng x = const bị xô lệch, nên tam giác đều hiện ra thành tam giác lệch.
+- **Sửa:** Oy nằm ngang, Oz thẳng đứng, cùng tỉ lệ ⇒ mặt phẳng x = const song song mặt giấy ⇒ mọi thiết diện hiện đúng là tam giác đều (có dấu ba cạnh bằng nhau). Ox chạy chéo ra sau. Đáy tô như Hình 2: trục O, x, y, các điểm 1, x, 2, đường cong ghi "y = 3x + 2/x", cạnh đáy thiết diện tô đỏ và ghi 3x + 2/x.
+  - Bài học: muốn thiết diện hiện đúng hình dạng thì đặt mặt cắt song song mặt giấy, cho trục vuông góc mặt cắt chạy chéo ra sau.
+  - Bản cắt bỏ một nửa khối thì thiết diện che hết phần còn lại vì f tăng ⇒ vẽ nguyên khối.
+- Đã dựng lại HTML. **PDF CHƯA xuất lại** (Thùy dặn), nên `reports/So-tay-Toan-12.pdf` vẫn là bản trước khi sửa Câu 58.
