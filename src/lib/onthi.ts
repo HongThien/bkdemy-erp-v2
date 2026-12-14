@@ -1,5 +1,6 @@
 // onthi.ts — Box "Ôn thi học kì I" của app HS (Thùy 16/10). Chỉ GỌI RPC (mig 202610161054): HS thấy đề ĐÃ DUYỆT đúng khối của em.
 // 09/12 (mig 202612091542): đề cương còn hiện khi đã MỞ CHO HS (tai_lieu.hs_mo_at) dù chưa Duyệt đề vào kho.
+// 14/12 (mig 202612142058): đề có ⭐ Standard + đã Duyệt đề hiện ở MỌI kỳ; câu TỰ LUẬN chỉ hiện đề + lời giải — không ô nhập, không chấm, không nộp ảnh.
 import { supabase } from './supabase'
 import type { MenhDe } from './kho/api'
 
@@ -25,8 +26,9 @@ export async function onThiXem(deId: string): Promise<DeOnThiXem | null> {
 }
 
 // Luyện tập đề cương (pha 1): sinh 1 lượt bai_test loai 'on_thi_luyen' — không ghi mastery.
+// p_tu_luan: câu tự luận nằm trong lượt, đúng thứ tự đề; màn làm bài chỉ hiện đề + lời giải (LamBai tuLuanChiXem).
 export async function onThiLuyenSinh(deId: string): Promise<{ baiTestId: string; soCau: number; soBoQua: number }> {
-  const { data, error } = await supabase.rpc('fn_hs_on_thi_luyen_sinh', { p_de: deId })
+  const { data, error } = await supabase.rpc('fn_hs_on_thi_luyen_sinh', { p_de: deId, p_tu_luan: true })
   if (error) throw error
   const d = data as { bai_test_id: string; so_cau: number; so_bo_qua: number }
   return { baiTestId: d.bai_test_id, soCau: d.so_cau, soBoQua: d.so_bo_qua }
@@ -42,9 +44,10 @@ export async function onThiBatDau(deId: string): Promise<{ baiTestId: string; la
   return { baiTestId: d.bai_test_id, lai: d.lai }
 }
 
-// ── Điểm Thi thử (pha 3): còn câu tự luận chưa chấm ⇒ dang_cham, chỉ lộ phần trắc nghiệm ──
+// ── Điểm Thi thử: chỉ tính câu MÁY CHẤM (trắc nghiệm · đúng–sai · trả lời ngắn). so_tu_luan > 0 ⇒ đề còn câu tự luận em tự đối chiếu.
+// (dang_cham / so_cho_cham còn trong kết quả cho bản app cũ, từ 14/12 luôn false / 0.)
 export type DiemThiThu = {
-  dang_cham: boolean; so_cho_cham: number; tn_diem: number; tn_toi_da: number; toi_da: number
+  dang_cham: boolean; so_cho_cham: number; so_tu_luan?: number; tn_diem: number; tn_toi_da: number; toi_da: number
   diem: number | null; diem_10: number | null; phan: { phan: string; toi_da: number; diem: number }[]
 }
 export async function onThiDiem(baiTestId: string): Promise<DiemThiThu | null> {
@@ -53,7 +56,8 @@ export async function onThiDiem(baiTestId: string): Promise<DiemThiThu | null> {
   return (data ?? null) as DiemThiThu | null
 }
 
-// ── Ảnh tự luận (bucket PRIVATE 'thi-thu-anh', scripts/sql_thi_thu_anh_storage.sql) ──
+// ── Ảnh tự luận (bucket PRIVATE 'thi-thu-anh', scripts/sql_thi_thu_anh_storage.sql) — từ 14/12 app KHÔNG còn chỗ nộp ảnh (Thùy: câu tự luận
+// chỉ hiện đề); các hàm dưới + AnhTuLuanHS.tsx còn trong repo nhưng không màn nào gọi (bảng thi_thu_anh 0 dòng). Gỡ = việc riêng theo Luật xoá. ──
 export const ANH_TL_BUCKET = 'thi-thu-anh'
 export const ANH_TL_TOI_DA = 8 // khớp policy thi_thu_anh_hs_insert
 export type AnhTuLuan = { id: string; bai_test_cau_id: string; path: string; thu_tu: number }

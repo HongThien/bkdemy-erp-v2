@@ -8,8 +8,8 @@ import { TheHS, NutHS, MAU, HEAD } from './skin/KhungHS'
 const BUOC: { icon: string; tieuDe: string; noi: string }[] = [
   { icon: '⏱️', tieuDe: 'Đồng hồ chạy ngay', noi: 'Em bấm vào là đồng hồ bắt đầu đếm ngược. Hết giờ bài tự nộp, nên em phân bổ thời gian cho hợp lý nhé.' },
   { icon: '🔢', tieuDe: 'Câu trắc nghiệm và trả lời ngắn', noi: 'Câu trắc nghiệm: chọn đáp án đúng. Câu trả lời ngắn: điền số vào các ô trống (mỗi ô một chữ số, dấu phẩy hoặc dấu trừ).' },
-  { icon: '📷', tieuDe: 'Câu tự luận: chụp ảnh nộp', noi: 'Em làm câu tự luận ra giấy, rồi bấm “Chụp / chọn ảnh bài làm” ngay tại câu đó để nộp ảnh. Chụp đủ sáng, rõ chữ, đủ các trang; nộp được nhiều ảnh cho một câu.' },
-  { icon: '📨', tieuDe: 'Nộp bài và nhận điểm', noi: 'Nộp xong không sửa được nữa. Phần trắc nghiệm có điểm ngay; phần tự luận chờ thầy cô chấm. Có đủ điểm thì điểm thi mới vào xếp hạng.' },
+  { icon: '✍️', tieuDe: 'Câu tự luận: làm ra giấy', noi: 'Câu tự luận chỉ hiện đề, không có chỗ nhập. Em làm ra giấy như đi thi thật; nộp bài xong em xem lời giải để tự đối chiếu.' },
+  { icon: '📨', tieuDe: 'Nộp bài và nhận điểm', noi: 'Nộp xong không sửa được nữa. Điểm có ngay, tính trên các câu trắc nghiệm và trả lời ngắn; câu tự luận không tính điểm.' },
 ]
 
 export default function HuongDanThiThuHS({ onXong, nutCuoi = 'Đã hiểu' }: { onXong: () => void; nutCuoi?: string }) {

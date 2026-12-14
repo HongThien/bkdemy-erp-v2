@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-642 bảng · 44 view · 0 enum · 535 trigger · 2250 function
+642 bảng · 44 view · 0 enum · 535 trigger · 2251 function
 
 ## _app_secrets
 
@@ -12896,6 +12896,7 @@ WITH luot AS (
 - `_hs_on_thi_hien(p_duyet_at timestamp with time zone, p_hs_mo_at timestamp with time zone, p_cau_hinh jsonb, p_ten text)` → boolean
 - `_hs_on_thi_khoi(p_mon text)` → text
 - `_hs_on_thi_ky_mo()` → text[]
+- `_hs_on_thi_thay(p_id uuid, p_duyet_at timestamp with time zone, p_hs_mo_at timestamp with time zone, p_cau_hinh jsonb, p_ten text)` → boolean
 - `_hs_ranh_lich_su_lam_moi()` → text
 - `_hs_ranh_ls(p_hs uuid[])` → TABLE(hoc_sinh_id uuid, thu smallint, gio_tu time without time zone, gio_den time without time zone, so_co_mat integer, so_vang integer, lan_cuoi date)
 - `_hs_ranh_ls_nguon(p_tu date, p_den date, p_hs uuid[] DEFAULT NULL::uuid[])` → TABLE(hoc_sinh_id uuid, thu smallint, gio_tu time without time zone, gio_den time without time zone, so_co_mat integer, so_vang integer, lan_cuoi date)
@@ -14079,7 +14080,7 @@ WITH luot AS (
 - `fn_hs_nhan_vat_cua_toi()` → text
 - `fn_hs_nhiem_vu_cua_toi(p_mon text)` → jsonb
 - `fn_hs_on_thi_ds(p_mon text)` → jsonb
-- `fn_hs_on_thi_luyen_sinh(p_de uuid)` → jsonb
+- `fn_hs_on_thi_luyen_sinh(p_de uuid, p_tu_luan boolean DEFAULT false)` → jsonb
 - `fn_hs_on_thi_xem(p_de uuid)` → jsonb
 - `fn_hs_ranh_nhan_buoi(p_hs uuid, p_buoi uuid[])` → jsonb
 - `fn_hs_rank_cua_toi(p_mon text)` → jsonb

@@ -309,7 +309,7 @@ Không in tên / mô tả / lý thuyết chuyên đề; builder không hiện ch
 - Đồng hồ: hạn của một HS = `bai_lam.bat_dau_at + thoi_gian_phut` (suy, không job), **server là trọng tài**, ân hạn 2 phút; trigger `_trg_bai_lam_thi` / `_trg_bai_lam_cau_thi` chặn HS tự ghi verdict / điểm, ghi sau nộp, sửa `bat_dau_at` (nộp phải qua `et_nop`).
 - **Khoá đáp án** (`khoa_reveal`) ẩn **cả đúng/sai lẫn điểm** tới khi GV mở; đang thi ẩn 💡 Gợi ý. Staff: `fn_de_thi_ket_qua` · `fn_de_thi_thu_bai` (HS tắt app vẫn có điểm) · HS `fn_de_thi_diem_cua_toi`. Điểm thang 10 = Σ đạt / Σ tối đa × 10 (`_et_cham`).
 - Câu còn dạng chờ ⇒ `bai_test_cau.ma_dang` **trống** (không tính cho dạng nào — tránh "dạng yếu" giả); gán dạng sau ⇒ trigger `_trg_de_thi_dien_dang` điền vào mọi bài đã phát hành từ đề, chỉ điền chỗ trống (K6c). `fn_de_thi_hoan_thien_bai_test` = một chỗ hoàn thiện bài phát hành từ đề.
-- **Chưa làm:** thư viện đề tự luyện (P4, `de_thi_luyen` — chưa có trong CHECK `bai_test.loai`) · xếp hạng · mastery theo từng mệnh đề Đ/S · đổi ngày / xoá bản gán ngay trong Kho đề thi · gán một phần đề · giám sát rời tab (còn mở từ 20/09).
+- **Chưa làm:** thư viện đề tự luyện (P4, `de_thi_luyen` — chưa có trong CHECK `bai_test.loai`; **nhưng** từ 16/10 em đã tự mở được đề của kho ở ô Ôn thi của app HS — Luyện tập đề cương + Thi thử, không tính mastery; từ 14/12 gồm mọi đề ⭐ Standard đã Duyệt đề — `spec-on-thi-gk1.md` §5) · xếp hạng · mastery theo từng mệnh đề Đ/S · đổi ngày / xoá bản gán ngay trong Kho đề thi · gán một phần đề · giám sát rời tab (còn mở từ 20/09).
 
 ## 9. In ấn
 

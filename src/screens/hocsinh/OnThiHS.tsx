@@ -1,6 +1,7 @@
 // ============================================================================
 // OnThiHS — Box "Ôn thi học kì I" (Thùy 16/10, đổi tên 09/12 khi mở đề cương cuối kì I): 2 tab ĐỀ CƯƠNG · ĐỀ THI CÁC TRƯỜNG.
-// Chỉ XEM (đọc đề + đáp án + lời giải), không chấm, không đo mastery. Dữ liệu = Kho đề thi, chỉ đề ĐÃ DUYỆT đúng khối em
+// Không đo mastery. Dữ liệu = Kho đề thi, đúng khối em: đề đã duyệt của kỳ đang mở · đề cương thầy cô bấm "Mở cho HS" ·
+// đề ⭐ Standard đã Duyệt đề ở MỌI kỳ (Thùy 14/12, mig 202612142058) ⇒ danh sách có nhiều kỳ, lọc bằng hàng nút kỳ.
 // (RPC fn_hs_on_thi_ds / fn_hs_on_thi_xem). Danh sách = menu (ManHS); bấm 1 đề ⇒ màn đọc riêng (ManDocHS) — STYLE-HS §2.
 // ============================================================================
 import { useEffect, useState } from 'react'
@@ -11,7 +12,7 @@ import { mauDocMon } from './skin/registry'
 import HuongDanThiThuHS from './HuongDanThiThuHS'
 
 // Nhớ tab đang xem khi rời màn (vd vào Luyện tập rồi quay lại) — sống tới F5 (CLAUDE §2 "rời màn quay lại = đúng chỗ cũ").
-const NHO: { tab: TabOnThi } = { tab: 'de_cuong' }
+const NHO: { tab: TabOnThi; ky: string | null } = { tab: 'de_cuong', ky: null }   // ky null = mọi kỳ
 
 // Hướng dẫn Thi thử: tự hiện LẦN ĐẦU (nhớ ở trình duyệt — chỉ là tiện lợi của riêng em, mất cũng chỉ hiện lại).
 const KHOA_HD = 'bk_hd_thi_thu_da_xem'
@@ -29,6 +30,7 @@ const TAB: { id: TabOnThi; ten: string; trong: string }[] = [
 export default function OnThiHS({ mon, onBack, onLuyen, onThi }: { mon: string; onBack: () => void; onLuyen: (baiTestId: string) => void; onThi: (baiTestId: string) => void }) {
   const [ds, setDs] = useState<DeOnThi[] | null | 'loi'>(null)
   const [tab, setTab] = useState<TabOnThi>(NHO.tab)
+  const [ky, setKy] = useState<string | null>(NHO.ky)
   const [mo, setMo] = useState<DeOnThi | null>(null)
   const [busy, setBusy] = useState<string | null>(null)
   const [loi, setLoi] = useState<string | null>(null)
@@ -58,7 +60,12 @@ export default function OnThiHS({ mon, onBack, onLuyen, onThi }: { mon: string; 
 
   if (mo) return <DocDe de={mo} mon={mon} onBack={() => setMo(null)} />
 
-  const hien = Array.isArray(ds) ? ds.filter((d) => d.tab === tab) : []
+  const cuaTab = Array.isArray(ds) ? ds.filter((d) => d.tab === tab) : []
+  // Hàng nút lọc kỳ: chỉ hiện khi tab đang xem có từ 2 kỳ trở lên (lọc theo lựa chọn của em trên danh sách đã tải — không phải phép tính nghiệp vụ).
+  const dsKy = Object.keys(TEN_KY).filter((k) => cuaTab.some((d) => d.ky === k))
+  const kyDung = ky && dsKy.includes(ky) && dsKy.length > 1 ? ky : null
+  const hien = kyDung ? cuaTab.filter((d) => d.ky === kyDung) : cuaTab
+  const chonKy = (k: string | null) => { NHO.ky = k; setKy(k) }
   return (
     <ManHS>
       <DauTrangHS tieuDe="Ôn thi học kì I" phu={`Môn ${mon}`} onBack={onBack} />
@@ -69,6 +76,14 @@ export default function OnThiHS({ mon, onBack, onLuyen, onThi }: { mon: string; 
           </NutHS>
         ))}
       </div>
+      {dsKy.length > 1 && (
+        <div className="flex flex-wrap gap-2">
+          <NutHS phu={kyDung !== null} onClick={() => chonKy(null)}>Tất cả ({cuaTab.length})</NutHS>
+          {dsKy.map((k) => (
+            <NutHS key={k} phu={kyDung !== k} onClick={() => chonKy(k)}>{TEN_KY[k]} ({cuaTab.filter((d) => d.ky === k).length})</NutHS>
+          ))}
+        </div>
+      )}
       {loi && <TrongHS>{loi}</TrongHS>}
       {ds === null ? <TrongHS>Đang tải…</TrongHS>
         : ds === 'loi' ? <TrongHS>Không tải được. Em thử lại sau nhé.</TrongHS>

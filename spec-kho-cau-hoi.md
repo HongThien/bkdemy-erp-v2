@@ -973,7 +973,8 @@ Thùy 05/12 chọn **DI CHUYỂN — câu rời kho cũ** (không phải chép).
 - **Nghĩa:** đề được ưu tiên dùng. Hệ quả duy nhất về vận hành: **Claude chỉ chạy đề xuất dạng (§18.2, `spec-giai-bai.md` §A3 + §C6) cho câu của đề ⭐.** Đề không ⭐ giữ nguyên trong kho, vẫn mở, vẫn duyệt tay được như thường — chỉ là máy không tốn công đề xuất cho nó.
 - **⭐ 11/12 (Thùy, `spec-giai-bai.md` §C0):** ⭐ còn quyết định **đề nào được Claude GIẢI** — tài liệu mới chỉ vào kho dạng đề bài (bước 1); nhân sự gắn ⭐ (bước 2); Claude chỉ giải câu của đề ⭐, khi Thùy ra lệnh (bước 3).
 - **Ai gắn / gỡ:** trưởng khối đúng (môn × khối) của đề trở lên (cùng cổng với duyệt câu vào kho). Người khác thấy dấu, không bấm được.
-- **Gắn / gỡ không đụng gì khác:** không đổi trạng thái đề, không duyệt câu, không gán dạng. Gỡ ⭐ không xoá đề xuất Claude đã ghi.
+- **⭐ 14/12 (Thùy, `spec-on-thi-gk1.md` §5 — mig `202612142058`):** đề có ⭐ **và đã Duyệt đề** thì HIỆN cho học sinh đúng khối ở ô Ôn thi của app (mọi kỳ; câu tự luận chỉ hiện đề). Tức gắn ⭐ cho đề đã duyệt = đưa đề lên app ngay; gỡ ⭐ = đề xuống (trừ khi còn hiện theo kỳ đang mở hoặc "Mở cho HS"). Đề ⭐ chưa duyệt thì chưa lên.
+- **Gắn / gỡ không đụng gì khác trong kho:** không đổi trạng thái đề, không duyệt câu, không gán dạng. Gỡ ⭐ không xoá đề xuất Claude đã ghi.
 - **Gắn ⭐ không tự chạy máy.** Lượt đề xuất dạng chỉ chạy khi Thùy ra lệnh và nêu phạm vi (khối nào) — §19.4.
 - **Không ghi lịch sử gắn / gỡ** (giống ⭐ của câu): dòng dấu chỉ giữ người gắn + lúc gắn; gỡ là xoá dòng.
 

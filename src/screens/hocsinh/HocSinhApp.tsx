@@ -81,8 +81,7 @@ import RankHS from './RankHS'
 import NhiemVuHS from './NhiemVuHS'
 import ThuVienHS from './ThuVienHS'
 import OnThiHS from './OnThiHS'
-import AnhTuLuanHS from './AnhTuLuanHS'
-import { onThiDiem, listAnhTuLuan, kyAnhTuLuan, type AnhTuLuan, type DiemThiThu } from '../../lib/onthi'
+import { onThiDiem, type DiemThiThu } from '../../lib/onthi'
 import HuongDanHS from './huongdan/HuongDanHS'
 import TroChoiHS, { BaoTriNongTraiHS, GameNongTraiHS } from './trochoi/TroChoiHS'
 import { rankBat } from './phieuluu/coBat'
@@ -767,7 +766,7 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
   if (direct === 'rank') return <RankHS gioiTinh={gt} onBack={() => setDirect(tuHoSo ? 'ho_so' : tuThuVien ? 'thu_vien' : tuHome ? null : 'tu_luyen_chon')} onThuThach={() => setDirect('thu_thach')} />
   // THƯ VIỆN BK (Thùy 03/10): "nơi tìm hiểu mọi thông tin trên app" — thẻ con: Rank (của môn đang chọn).
   // ÔN THI GIỮA KÌ I (Thùy 16/10): 2 tab Đề cương · Đề thi các trường — chỉ xem, đề đã duyệt đúng khối.
-  if (direct === 'on_thi_luyen' && onThiBt) return <LamBai key={onThiBt} baiTestId={onThiBt} hocSinhId={hocSinhId} desktop={manRong} choBoQua
+  if (direct === 'on_thi_luyen' && onThiBt) return <LamBai key={onThiBt} baiTestId={onThiBt} hocSinhId={hocSinhId} desktop={manRong} choBoQua tuLuanChiXem
     doneCaption="Luyện tập đề cương — không tính vào mastery." onXong={() => { setOnThiBt(null); setDirect('on_thi') }} />
   if (direct === 'on_thi_thi' && onThiBt) return <LamThiThu key={onThiBt} baiTestId={onThiBt} hocSinhId={hocSinhId} onXong={() => { setOnThiBt(null); setDirect('on_thi') }} />
   if (direct === 'on_thi' && monChon) return <OnThiHS mon={monChon} onBack={() => setDirect(null)} onLuyen={(id) => { setOnThiBt(id); setDirect('on_thi_luyen') }} onThi={(id) => { setOnThiBt(id); setDirect('on_thi_thi') }} />
@@ -1119,12 +1118,15 @@ function KhungCau({ nhung, cls, children }: { nhung: boolean; cls: string; child
   return nhung ? <TheTran className={cls}>{children}</TheTran> : <div className={cls} style={THE}>{children}</div>
 }
 
-export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, desktop, nhung, choLamLaiSai, choBoQua }: {
+export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, desktop, nhung, choLamLaiSai, choBoQua, tuLuanChiXem }: {
   baiTestId: string; hocSinhId: string; onXong: () => void
   /** Cấp 3, bài trên lớp: màn kết quả có nút "Làm lại câu sai" (vòng luyện, KHÔNG ghi đè lượt đầu). */
   choLamLaiSai?: boolean
   /** Ôn thi (đề cương): thêm nút "Bỏ qua, xem đáp án" — câu bỏ qua KHÔNG ghi bai_lam_cau (không verdict, không mastery). */
   choBoQua?: boolean
+  /** Ôn thi (Thùy 14/12): câu TỰ LUẬN chỉ hiện đề — không ô nhập, không chấm; em bấm "Xem lời giải" để tự đối chiếu (không ghi bai_lam_cau).
+   *  KHÔNG bật cho bổ trợ / học từ đầu: ở đó câu tự luận có đáp số, em nhập và máy chấm như trả lời ngắn. */
+  tuLuanChiXem?: boolean
   doneCaption?: string; doneExtra?: React.ReactNode; desktop?: boolean
   /** NHÚNG trong khung đấu 3D (phieuluu/DauView): ẩn thanh tiến độ + màn kết quả cũ, báo kết quả từng câu ra ngoài. */
   nhung?: NhungDau
@@ -1197,6 +1199,8 @@ export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, d
   const laTN = cau?.loai_cau === 'trac_nghiem'
   const laDS = cau?.loai_cau === 'dung_sai'
   const laKT = cau?.loai_cau === 'keo_tha'   // KÉO THẢ (TSA) — KeoThaCau.tsx
+  const laTL = !!tuLuanChiXem && cau?.loai_cau === 'tu_luan'   // tự luận chỉ hiện đề (Ôn thi)
+  const dapSoTL = laTL && typeof cau!.dap_an_key === 'string' && cau!.dap_an_key.trim() !== '' ? cau!.dap_an_key : null
   const keyKT: string[] = laKT ? ((cau!.dap_an_key as string[]) ?? []) : []
   const chonKT: (string | null)[] = laKT ? ((cs?.chon as (string | null)[]) ?? keyKT.map(() => null)) : []
   const menhDe: MenhDeSnap[] = laDS ? ((cau!.menh_de as MenhDeSnap[]) ?? []) : []
@@ -1269,6 +1273,7 @@ export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, d
   // Màn kết quả cuối
   if (idx >= total) {
     const dung = caus.filter((c) => st[c.id]?.kq?.verdict === 'correct').length
+    const soTL = tuLuanChiXem ? caus.filter((c) => c.loai_cau === 'tu_luan').length : 0   // câu tự luận chỉ xem: không tính vào tổng chấm
     const conSai = caus.filter((c) => st[c.id]?.kq?.verdict !== 'correct').map((c) => c.id)
     const batDauLamLai = () => {
       setSt((s) => { const n = { ...s }; for (const id of conSai) delete n[id]; return n })
@@ -1278,7 +1283,8 @@ export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, d
     return (
       <ManGiua>
         <div className={`flex items-center justify-center rounded-full ${desktop ? 'h-24 w-24 text-[53px]' : 'h-20 w-20 text-[39.5px]'}`} style={{ ...THE_TRON, borderRadius: '999px', background: NEN_DUNG }}>🏆</div>
-        <p className={`mt-4 font-bold tracking-tight ${desktop ? 'text-[33px]' : 'text-[26.5px]'}`} style={{ ...HEAD, color: MAU.ink, textShadow: '0 1px 8px var(--sk-bg)' }}>{dung} / {total} đúng</p>
+        <p className={`mt-4 font-bold tracking-tight ${desktop ? 'text-[33px]' : 'text-[26.5px]'}`} style={{ ...HEAD, color: MAU.ink, textShadow: '0 1px 8px var(--sk-bg)' }}>{total - soTL > 0 ? `${dung} / ${total - soTL} đúng` : 'Đã xem hết đề'}</p>
+        {soTL > 0 && <p className="mt-1 text-[17.5px]" style={{ color: MAU.muted, textShadow: '0 1px 8px var(--sk-bg)' }}>{soTL} câu tự luận em tự đối chiếu với lời giải — không tính điểm.</p>}
         <p className="mt-1 text-[17.5px]" style={{ color: MAU.muted, textShadow: '0 1px 8px var(--sk-bg)' }}>{doneCaption ?? 'Làm lại được tới hạn nộp. Kết quả gửi thầy cô tham khảo.'}</p>
         {/* lượt luyện thêm: báo có tính vào chuỗi/nhiệm vụ không (BTVN, giáo trình… tự ẩn) */}
         {!vongLai && <BaoLuotHS baiLamId={baiLamId} className={`mt-4 ${desktop ? 'max-w-sm' : ''}`} />}
@@ -1391,6 +1397,8 @@ export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, d
                 )
               })}
             </div>
+          ) : laTL ? (
+            !daLo && <p className="p-3 text-[18px] leading-relaxed" style={{ background: MAU.surface2, border: `1px solid ${MAU.line}`, borderRadius: R_TRONG, color: MAU.muted }}>✍️ Câu tự luận — em làm ra giấy, làm xong bấm <b style={{ color: MAU.ink }}>Xem lời giải</b> để tự đối chiếu.</p>
           ) : cau.kieu_nhap === 'phieu_4o' ? (
             <ONhap4O value={(cs?.chon as string) ?? ''} onChange={setChon} disabled={daLo} co={19} />
           ) : (
@@ -1400,11 +1408,13 @@ export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, d
           )}
 
           {boQua && (
-            <div className="mt-4 p-3" style={{ background: NEN_CB, borderRadius: R_TRONG }}>
-              <p className="text-[21px] font-semibold" style={{ color: MAU.canhBao }}>⏭ Đã bỏ qua — đây là đáp án</p>
+            <div className="mt-4 p-3" style={laTL ? { background: MAU.surface2, border: `1px solid ${MAU.line}`, borderRadius: R_TRONG } : { background: NEN_CB, borderRadius: R_TRONG }}>
+              <p className="text-[21px] font-semibold" style={{ color: laTL ? MAU.ink : MAU.canhBao }}>{laTL ? '📖 Em tự đối chiếu với lời giải' : '⏭ Đã bỏ qua — đây là đáp án'}</p>
               {laTN && correctOrigTN >= 0 && <p className="mt-1 text-[19px]" style={{ color: MAU.ink }}>Đáp án đúng: <b>{chuCaiChon(correctOrigTN)}</b></p>}
               {laDS && <p className="mt-1 text-[19px]" style={{ color: MAU.ink }}>Đáp án: {keyDS.map((k, i) => `${'abcd'[i] ?? i + 1}) ${String(k).toUpperCase() === 'D' ? 'Đúng' : 'Sai'}`).join(' · ')}</p>}
-              {!laTN && !laDS && !laKT && <p className="mt-1 text-[19px]" style={{ color: MAU.ink }}>Đáp án đúng: {cau.kieu_nhap === 'phieu_4o' ? <O4Hien gia={cau.dap_an_key} /> : <b>{String(cau.dap_an_key)}</b>}</p>}
+              {!laTN && !laDS && !laKT && !laTL && <p className="mt-1 text-[19px]" style={{ color: MAU.ink }}>Đáp án đúng: {cau.kieu_nhap === 'phieu_4o' ? <O4Hien gia={cau.dap_an_key} /> : <b>{String(cau.dap_an_key)}</b>}</p>}
+              {dapSoTL && <div className="mt-1 text-[19px]" style={{ color: MAU.ink }}><b>Đáp án:</b> <ChuMon mon={monBai}>{dapSoTL}</ChuMon></div>}
+              {laTL && !dapSoTL && !cau.loi_giai && !cau.anh_dap_an && <p className="mt-1 text-[18px]" style={{ color: MAU.muted }}>Câu này chưa có lời giải.</p>}
               {cau.loi_giai && (
                 <div className="mt-2 pt-2 text-[20px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}>
                   <p className="mb-1 text-[16.5px] font-semibold uppercase" style={{ color: MAU.muted }}>Lời giải</p>
@@ -1454,12 +1464,15 @@ export function LamBai({ baiTestId, hocSinhId, onXong, doneCaption, doneExtra, d
         {!daLo ? (
           <>
           {!nhung && cauChuaLamKe >= 0 && <button onClick={() => setIdx(cauChuaLamKe)} disabled={busy} className={desktop ? 'px-6 py-3.5 text-[19px] font-medium disabled:opacity-40' : 'px-3 py-3 text-[16.5px] disabled:opacity-40'} style={NUT_PHU}>Làm sau</button>}
+          {laTL && <button onClick={() => cau && setSt((s) => ({ ...s, [cau.id]: { chon: null, kq: null, boQua: true } }))} className={`flex-1 font-semibold ${desktop ? 'py-3.5 text-[21px]' : 'py-3 text-[20px]'}`} style={NUT_CHINH}>Xem lời giải</button>}
+          {!laTL && <>
           {!choBoQua && !nhung && <button onClick={() => { if (confirm('Bỏ qua câu này? Câu sẽ tính là chưa đúng.')) void boQuaSai() }} disabled={busy} className={desktop ? 'px-6 py-3.5 text-[19px] font-medium disabled:opacity-40' : 'px-3 py-3 text-[16.5px] disabled:opacity-40'} style={NUT_PHU}>Bỏ qua</button>}
           {choBoQua && <button onClick={() => cau && setSt((s) => ({ ...s, [cau.id]: { chon: s[cau.id]?.chon ?? null, kq: null, boQua: true } }))} className={desktop ? 'px-6 py-3.5 text-[19px] font-medium' : 'px-3 py-3 text-[16.5px]'} style={NUT_PHU}>Bỏ qua, xem đáp án</button>}
           <button onClick={xacNhan} disabled={busy || !daDu}
             className={`flex-1 font-semibold disabled:opacity-40 ${nhung ? 'tran-phien ' : ''}${desktop ? 'py-3.5 text-[21px]' : 'py-3 text-[20px]'}`} style={nhung ? NUT_TRAN : NUT_CHINH}>
             {busy ? (nhung ? 'Đang niệm phép…' : 'Đang chấm…') : nhung ? '⚔ Tung phép' : 'Xác nhận'}
           </button>
+          </>}
           </>
         ) : (
           // Câu CUỐI mà còn câu chưa làm (em lướt qua bằng "Câu tiếp" hay ô số câu): trước đây nút ghi "Câu tiếp" nhưng
@@ -1939,16 +1952,14 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
   const [conLai, setConLai] = useState<number | null>(null) // giây
   const [loi, setLoi] = useState<string | null>(null)
   const [diem, setDiem] = useState<DiemCuaToi | null>(null)
-  const [diemTT, setDiemTT] = useState<DiemThiThu | null>(null) // Thi thử còn tự luận chờ chấm: chỉ lộ phần trắc nghiệm
-  const [anhTL, setAnhTL] = useState<AnhTuLuan[]>([]) // ảnh bài tự luận (Thi thử)
-  const [urlTL, setUrlTL] = useState<Record<string, string>>({})
+  const [diemTT, setDiemTT] = useState<DiemThiThu | null>(null) // Thi thử, đề có câu tự luận: điểm chỉ tính phần máy chấm (Thùy 14/12)
   const nopRef = useRef(false)
 
   function nhanReveal(rev: ETReveal[]) {
     setReveal(Object.fromEntries(rev.map((r) => [r.bai_test_cau_id, r])))
     if (test.loai === 'thi_thu') onThiDiem(test.id).then((d) => {
       if (!d) return
-      if (d.dang_cham) setDiemTT(d); else setDiem({ diem: d.diem ?? 0, toi_da: d.toi_da, diem_10: d.diem_10, phan: d.phan })
+      if ((d.so_tu_luan ?? 0) > 0 || d.dang_cham) setDiemTT(d); else setDiem({ diem: d.diem ?? 0, toi_da: d.toi_da, diem_10: d.diem_10, phan: d.phan })
     }).catch(() => {})
     else if (laDeThi && !rev.some((r) => r.khoa)) diemDeThiCuaToi(test.id).then(setDiem).catch(() => {})
   }
@@ -1959,10 +1970,6 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
       const bl = await moBaiLam(test.id, hocSinhId)
       const d = await getETDe(test.id)
       setDe(d); setBaiLamId(bl.id)
-      if (test.loai === 'thi_thu') {
-        const ds = await listAnhTuLuan(bl.id).catch(() => [] as AnhTuLuan[])
-        setAnhTL(ds); setUrlTL(await kyAnhTuLuan(ds.map((a) => a.path)).catch(() => ({})))
-      }
       if (bl.bat_dau_at) setBatDau(new Date(bl.bat_dau_at).getTime())
       // GỘP, không thay: đề bấm được từ setDe ở trên, đáp án đã lưu về SAU (thi thử còn chờ ký URL ảnh) — thay cả
       // map thì câu em vừa bấm trong khoảng đó bị nhảy về lựa chọn cũ (HS báo 12/10 "ấn câu này chọn câu khác").
@@ -1995,9 +2002,12 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
 
   if (!de) return <ManCho>Đang tải đề…</ManCho>
   const total = caus.length
-  const coAnh = (id: string) => anhTL.some((a) => a.bai_test_cau_id === id)
-  const soTLThieuAnh = caus.filter((c) => c.loai_cau === 'tu_luan' && !coAnh(c.id)).length
-  const daTraLoi = caus.filter((c) => c.loai_cau === 'tu_luan' ? coAnh(c.id) : ans[c.id] != null && ans[c.id] !== '' && !(Array.isArray(ans[c.id]) && (ans[c.id] as unknown[]).some((x) => x == null))).length
+  // Câu TỰ LUẬN chỉ hiện đề (Thùy 14/12): không ô nhập, không chấm ⇒ "đã trả lời x / y" chỉ đếm câu có chỗ nhập.
+  // Thi thử: câu tự luận không ai chấm (em tự đối chiếu lời giải). Bài test bổ trợ / học từ đầu / retest: trợ giảng chấm bài giấy rồi nhập điểm.
+  const soTL = caus.filter((c) => c.loai_cau === 'tu_luan').length
+  const tongNhap = total - soTL
+  const tlTuDoiChieu = test.loai === 'thi_thu'
+  const daTraLoi = caus.filter((c) => c.loai_cau !== 'tu_luan' && ans[c.id] != null && ans[c.id] !== '' && !(Array.isArray(ans[c.id]) && (ans[c.id] as unknown[]).some((x) => x == null))).length
 
   async function luu(cauId: string, v: Chon) {
     if (daNop || !baiLamId) return
@@ -2027,7 +2037,7 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
       <TheHS className="flex w-full flex-col items-center gap-3 p-6">
         <p className="text-[53px]">📨</p>
         <p className="text-[20px] font-bold" style={{ ...HEAD, color: MAU.ink }}>Đã nộp bài thi</p>
-        <p className="text-[15.5px]" style={{ color: MAU.muted }}>Em đã trả lời {daTraLoi}/{total} câu. Đáp án và điểm sẽ hiện khi thầy/cô mở đáp án.</p>
+        <p className="text-[15.5px]" style={{ color: MAU.muted }}>Em đã trả lời {daTraLoi}/{tongNhap} câu. Đáp án và điểm sẽ hiện khi thầy/cô mở đáp án.</p>
       </TheHS>
       <div className="mt-3 flex w-full gap-2">
         <button onClick={onXong} className="flex-1 py-3 text-[15.5px]" style={{ ...NUT_PHU, color: MAU.muted }}>Về trang chính</button>
@@ -2065,13 +2075,13 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
         {dongHo && <span className="rounded-lg px-2 py-1 font-mono text-[14.5px] font-semibold"
           style={conLai! <= 300 ? { background: NEN_SAI, color: MAU.sai, border: `1px solid ${VIEN_SAI}` } : { ...THE_TRON, color: MAU.ink }}>⏱ {dongHo}</span>}
       </div>
-      {!daNop && <p className="px-4 pb-1 text-center text-[13px]" style={{ color: MAU.muted, textShadow: '0 1px 8px var(--sk-bg)' }}>📝 {laBtvnDe ? 'BTVN · làm cả đề rồi nộp một lần' : 'Bài THI'} · nộp xong mới hiện đáp án · đã trả lời {daTraLoi}/{total}</p>}
+      {!daNop && <p className="px-4 pb-1 text-center text-[13px]" style={{ color: MAU.muted, textShadow: '0 1px 8px var(--sk-bg)' }}>📝 {laBtvnDe ? 'BTVN · làm cả đề rồi nộp một lần' : 'Bài THI'} · nộp xong mới hiện đáp án · đã trả lời {daTraLoi}/{tongNhap}{soTL > 0 ? ` · ${soTL} câu tự luận làm ra giấy` : ''}</p>}
       {loi && <p className="mx-4 mb-1 px-3 py-1.5 text-center text-[13px]" style={{ background: `linear-gradient(${NEN_SAI}, ${NEN_SAI}), var(--sk-surface)`, color: MAU.sai, borderRadius: R_TRONG }}>{loi}</p>}
       {daNop && diemTT && (
         <div className="mx-4 mb-2 p-3 text-center" style={THE}>
           <p className="text-[13px]" style={{ color: MAU.muted }}>Phần trắc nghiệm và trả lời ngắn</p>
-          <p className="text-[31px] font-bold" style={{ ...HEAD, color: MAU.ink }}>{diemTT.tn_diem}<span className="text-[16.5px]" style={{ color: MAU.muted }}>/{diemTT.tn_toi_da}</span></p>
-          <p className="mt-1 text-[13px]" style={{ color: MAU.muted }}>Còn {diemTT.so_cho_cham} câu tự luận chờ thầy cô chấm. Điểm tổng và xếp hạng sẽ có sau khi chấm xong.</p>
+          <p className="text-[31px] font-bold" style={{ ...HEAD, color: MAU.ink }}>{diemTT.tn_toi_da > 0 ? diemTT.tn_diem : '—'}<span className="text-[16.5px]" style={{ color: MAU.muted }}>/{diemTT.tn_toi_da}</span></p>
+          <p className="mt-1 text-[13px]" style={{ color: MAU.muted }}>{diemTT.so_tu_luan ?? soTL} câu tự luận không tính điểm — em xem lời giải từng câu để tự đối chiếu.</p>
         </div>
       )}
       {daNop && diem && (
@@ -2136,10 +2146,8 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
                 )
               })}
             </div>
-          ) : cau.loai_cau === 'tu_luan' && baiLamId ? (
-            <AnhTuLuanHS hocSinhId={hocSinhId} baiLamId={baiLamId} cauId={cau.id} anh={anhTL.filter((a) => a.bai_test_cau_id === cau.id)} url={urlTL} khoa={daNop}
-              onThem={(a) => { setAnhTL((l) => [...l, a]); kyAnhTuLuan([a.path]).then((u) => setUrlTL((m) => ({ ...m, ...u }))).catch(() => {}) }}
-              onXoa={(id) => setAnhTL((l) => l.filter((a) => a.id !== id))} />
+          ) : cau.loai_cau === 'tu_luan' ? (
+            !daNop && <p className="p-3 text-[15.5px] leading-relaxed" style={{ background: MAU.surface2, border: `1px solid ${MAU.line}`, borderRadius: R_TRONG, color: MAU.muted }}>✍️ Câu tự luận — em làm ra giấy. {tlTuDoiChieu ? 'Nộp bài xong sẽ có lời giải để em tự đối chiếu.' : 'Thầy cô chấm bài giấy của em.'}</p>
           ) : cau.kieu_nhap === 'phieu_4o' ? (
             <ONhap4O value={(ans[cau.id] as string) ?? ''} onChange={(v) => luu(cau.id, v)} disabled={daNop} co={15} />
           ) : (
@@ -2148,8 +2156,9 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
           )}
 
           {daNop && cau.loai_cau === 'tu_luan' && !rv?.verdict && (
-            <div className="mt-4 p-3" style={{ background: NEN_CB, borderRadius: R_TRONG }}>
-              <p className="text-[16.5px] font-semibold" style={{ color: MAU.canhBao }}>⏳ Đã nộp ảnh — chờ thầy cô chấm</p>
+            <div className="mt-4 p-3" style={{ background: MAU.surface2, border: `1px solid ${MAU.line}`, borderRadius: R_TRONG }}>
+              <p className="text-[16.5px] font-semibold" style={{ color: MAU.ink }}>{tlTuDoiChieu ? '📖 Câu tự luận — em tự đối chiếu với lời giải' : '✍️ Câu tự luận — thầy cô chấm bài giấy của em'}</p>
+              {tlTuDoiChieu && !rv?.loi_giai && !rv?.anh_dap_an && <p className="mt-1 text-[14.5px]" style={{ color: MAU.muted }}>Câu này chưa có lời giải.</p>}
               {rv?.loi_giai && <div className="mt-2 pt-2 text-[15.5px] leading-relaxed" style={{ borderTop: `1px solid ${MAU.line}`, color: MAU.ink }}><p className="mb-1 text-[13px] font-semibold uppercase" style={{ color: MAU.muted }}>Lời giải tham khảo</p><ChuMon mon={test.mon} hinh={rv?.anh_dap_an as string | null | undefined} hinhClassName="mt-2 max-h-72 rounded-lg bg-white" hinhStyle={{ border: `1px solid ${MAU.line}` }}>{rv.loi_giai as string}</ChuMon></div>}
               {!rv?.loi_giai && rv?.anh_dap_an && <img src={rv.anh_dap_an} alt="lời giải" className="mt-2 max-h-72 rounded-lg bg-white" style={{ border: `1px solid ${MAU.line}` }} />}
             </div>
@@ -2178,8 +2187,8 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
         <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/50 px-4 pb-6" onClick={() => setConfNop(false)}>
           <div className="w-full max-w-md p-5" style={THE_TRON} onClick={(e) => e.stopPropagation()}>
             <p className="text-[16.5px] font-semibold" style={{ ...HEAD, color: MAU.ink }}>{laBtvnDe ? 'Nộp bài?' : 'Nộp bài thi?'}</p>
-            <p className="mt-1 text-[14.5px]" style={{ color: MAU.muted }}>Đã trả lời {daTraLoi}/{total} câu. Nộp xong sẽ chấm và <b style={{ color: MAU.ink }}>không sửa được</b> nữa.</p>
-            {soTLThieuAnh > 0 && <p className="mt-2 text-[14.5px] font-medium" style={{ color: MAU.canhBao }}>⚠ Còn {soTLThieuAnh} câu tự luận chưa nộp ảnh.</p>}
+            <p className="mt-1 text-[14.5px]" style={{ color: MAU.muted }}>Đã trả lời {daTraLoi}/{tongNhap} câu. Nộp xong sẽ chấm và <b style={{ color: MAU.ink }}>không sửa được</b> nữa.</p>
+            {soTL > 0 && <p className="mt-2 text-[14.5px]" style={{ color: MAU.muted }}>{tlTuDoiChieu ? `${soTL} câu tự luận không tính điểm — nộp xong em xem lời giải để tự đối chiếu.` : `${soTL} câu tự luận em làm ra giấy — thầy cô chấm bài giấy.`}</p>}
             <div className="mt-4 flex gap-2">
               <button onClick={() => setConfNop(false)} className="flex-1 py-3 text-[15.5px]" style={{ ...NUT_PHU, color: MAU.muted }}>Để xem lại</button>
               <button onClick={doNop} disabled={busy} className="flex-1 py-3 text-[15.5px] font-medium disabled:opacity-40" style={NUT_NOP}>{busy ? 'Đang nộp…' : 'Nộp bài'}</button>
