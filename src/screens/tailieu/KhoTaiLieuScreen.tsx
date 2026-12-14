@@ -25,6 +25,7 @@ import DeThiPrintView from './DeThiPrintView'
 import MTPrintView from './MTPrintView'
 import BTPrintView from './BTPrintView'
 import KhoBoTroCa from './KhoBoTroCa'
+import KhoBaiTapGiao from './KhoBaiTapGiao'
 import TaiLieuBuilder from './TaiLieuBuilder'
 import { ETEditor, type ETView } from './ETScreen'
 import ETBdmEditor from './bdm/ETBdmEditor'
@@ -59,7 +60,9 @@ const LOAI_TEN: Record<string, string> = { giao_trinh: 'Giáo trình gốc', gia
 //   buoi   — Giáo trình buổi · BTVN · ET: ba thứ cùng đi theo buổi học (+ giáo trình gốc mà buổi lấy từ đó)
 //   mt     — MT gốc + MT đã gán buổi           · dau_vao — đề test đầu vào
 //   bt_ca  — phiếu của CA BỔ TRỢ xếp ca (L1–L4): không nằm ở tai_lieu ⇒ màn riêng KhoBoTroCa, xem theo ngày
-//   bt_cn  — bài tập bổ trợ CÁ NHÂN (giao thêm cho từng em, không tính bổ trợ yếu): tai_lieu loai='bo_tro'
+//   bt_cn  — bài tập bổ trợ CÁ NHÂN (giao thêm cho từng em, không tính bổ trợ yếu), hai nguồn — chọn bằng chip ở hàng 2:
+//            "Giao theo nhóm" (mặc định) = các lần giao ở Hồ sơ học tập, không nằm ở tai_lieu ⇒ màn riêng KhoBaiTapGiao (14/12 bước 3)
+//            "Soạn tay" = tai_lieu loai='bo_tro' (bài soạn riêng cho từng em bằng builder)
 //   khac   — chuyên đề · sổ tay bài tập
 // Loại mới thêm vào tai_lieu mà chưa có trong nhóm nào ⇒ KHÔNG hiện ở tab nào: thêm vào đúng nhóm ở đây.
 type NhomKho = 'buoi' | 'mt' | 'dau_vao' | 'bt_ca' | 'bt_cn' | 'khac'
@@ -98,7 +101,9 @@ export default function KhoTaiLieuScreen() {
   const doiNhom = (k: NhomKho) => { setNhom(k); setLoai('__all__') }
   // Loại gửi xuống query: một loại (đang lọc con) hoặc cả nhóm.
   const loaiLoc: string | string[] = loai !== '__all__' ? loai : nhomCua(nhom).loai
-  const laBtCa = nhom === 'bt_ca'   // tab phiếu ca bổ trợ: nguồn khác hẳn (KhoBoTroCa) ⇒ không tải tai_lieu
+  const [btCn, setBtCn] = useState<'giao' | 'soan'>('giao')   // tab Bài tập bổ trợ cá nhân: nguồn đang xem
+  const laBtGiao = nhom === 'bt_cn' && btCn === 'giao'
+  const laBtCa = nhom === 'bt_ca' || laBtGiao   // nguồn khác hẳn (KhoBoTroCa · KhoBaiTapGiao) ⇒ không tải tai_lieu
   const [monF, setMonF] = useState<string>('__all__')
   const { allowedMons: myMons, isAll: laAdmin } = useMonScope()
   // Tham số `mon` đẩy server-side: tab đang chọn 1 môn cụ thể → đúng môn đó; "Mọi môn" → theo RBAC
@@ -187,7 +192,7 @@ export default function KhoTaiLieuScreen() {
     } finally { setLoading(false) }
   }
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  useEffect(() => { reload() }, [monParam, nhom, loai, laBtCa ? '' : q])   // tab ca bổ trợ tự lọc ô tìm ở client, không tải lại
+  useEffect(() => { reload() }, [monParam, nhom, loai, laBtCa, laBtCa ? '' : q])   // tab ca bổ trợ tự lọc ô tìm ở client, không tải lại
 
   // "Tải thêm" — nạp tiếp PAGE dòng theo cursor, nối vào cuối (không tải lại từ đầu). Không cho gọi khi
   // đang search (search đã quét rộng 1 lượt, xem PAGE_SEARCH ở lib/tailieu.ts).
@@ -413,10 +418,17 @@ export default function KhoTaiLieuScreen() {
             {nhomCua(nhom).loai.map((l) => <button key={l} onClick={() => setLoai(l)} className={chip(loai === l)}>{loaiTen(l)}</button>)}
           </>
         )}
+        {nhom === 'bt_cn' && (
+          <>
+            <button onClick={() => setBtCn('giao')} title="Các lần giao bài tập bổ trợ ở Hồ sơ học tập — in / in lại phiếu giấy" className={chip(btCn === 'giao')}>Giao theo nhóm</button>
+            <button onClick={() => setBtCn('soan')} title="Bài soạn riêng cho từng em bằng builder" className={chip(btCn === 'soan')}>Soạn tay</button>
+          </>
+        )}
       </div>
 
       <div className="min-h-0 flex-1 overflow-auto p-6">
-        {laBtCa ? <KhoBoTroCa mon={monParam} q={qLive} />
+        {laBtGiao ? <KhoBaiTapGiao mon={monParam} q={qLive} />
+          : laBtCa ? <KhoBoTroCa mon={monParam} q={qLive} />
           : loading ? <p className="text-sm text-slate-400">Đang tải…</p>
           : shown.length === 0 ? <div className="rounded-xl border border-dashed border-slate-200 py-14 text-center text-sm text-slate-400">{q.trim() ? 'Không tìm thấy tài liệu khớp.' : `Chưa có tài liệu nào ở “${loai !== '__all__' ? loaiTen(loai) : nhomCua(nhom).ten}”.`}</div>
           : (

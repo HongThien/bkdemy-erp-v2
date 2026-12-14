@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-643 bảng · 44 view · 0 enum · 536 trigger · 2249 function
+643 bảng · 44 view · 0 enum · 536 trigger · 2253 function
 
 ## _app_secrets
 
@@ -988,7 +988,7 @@
 | giao_at | timestamp with time zone |  | now() |  |  |
 | giao_boi | uuid | Y |  | FK→nhan_su.id |  |
 | dong_at | timestamp with time zone | Y |  |  |  |
-| dong_kieu | text | Y |  |  | `test` · `huy` |
+| dong_kieu | text | Y |  |  | `test` · `huy` · `giay` |
 | dong_boi | uuid | Y |  | FK→nhan_su.id |  |
 | dong_ly_do | text | Y |  |  |  |
 | dong_bai_test_id | uuid | Y |  | FK→bai_test.id |  |
@@ -1002,6 +1002,7 @@
 | loai | text |  |  |  | `luyen` · `test` |
 | ma_dang | text | Y |  |  |  |
 | tao_at | timestamp with time zone |  | now() |  |  |
+| chi_giay | boolean |  | false |  |  |
 
 ## bt_nhom_treo_giao
 
@@ -12664,6 +12665,7 @@ WITH luot AS (
 - `_bt_dong_hd(p_id uuid, p_ly_do text, p_boi uuid)` → void
 - `_bt_duoc_chot(p_mon text, p_khoi text)` → boolean
 - `_bt_em_da_co_mat(p_dx uuid)` → boolean
+- `_bt_giao(p_hs uuid, p_mon text, p_nhom text[], p_ghi_chu text, p_hien_app boolean)` → jsonb
 - `_bt_lich_su_hs(p_hs uuid, p_mon text, p_tu date)` → jsonb
 - `_bt_lop_luyen_de(p_hs uuid, p_mon text)` → boolean
 - `_bt_moc_bat()` → timestamp with time zone
@@ -13580,6 +13582,7 @@ WITH luot AS (
 - `fn_bt_dong_cau(p_bt uuid, p_cau uuid[])` → jsonb
 - `fn_bt_ds(p_mon text, p_khoi text, p_tu date, p_den date, p_hs uuid DEFAULT NULL::uuid, p_lop uuid DEFAULT NULL::uuid, p_muc integer DEFAULT NULL::integer)` → jsonb
 - `fn_bt_giao_bai_tap(p_hs uuid, p_mon text, p_nhom text[], p_ghi_chu text DEFAULT NULL::text)` → jsonb
+- `fn_bt_giao_phieu_giay(p_hs uuid, p_mon text, p_nhom text[], p_ghi_chu text DEFAULT NULL::text)` → jsonb
 - `fn_bt_hien_tai_hs(p_hs uuid, p_mon text)` → jsonb
 - `fn_bt_huy(p_id uuid, p_ly_do text)` → jsonb
 - `fn_bt_huy_nhom(p_id uuid, p_ly_do text)` → jsonb
@@ -13589,6 +13592,8 @@ WITH luot AS (
 - `fn_bt_mo_toan_bo(p_bt uuid)` → jsonb
 - `fn_bt_nhom_treo_lop(p_mon text, p_lop uuid DEFAULT NULL::uuid, p_cua_toi boolean DEFAULT false)` → jsonb
 - `fn_bt_phat_hanh_dang(p_bt uuid, p_ma_dang text)` → timestamp with time zone
+- `fn_bt_phieu_in(p_nhom uuid[])` → jsonb
+- `fn_bt_phieu_kho(p_mon text[] DEFAULT NULL::text[], p_tu date DEFAULT NULL::date, p_den date DEFAULT NULL::date)` → jsonb
 - `fn_bt_review_hang(p_mon text, p_khoi text)` → jsonb
 - `fn_bt_thu_hoi_dang(p_bt uuid, p_ma_dang text)` → void
 - `fn_bt_tu_phat_hanh_dang1()` → trigger

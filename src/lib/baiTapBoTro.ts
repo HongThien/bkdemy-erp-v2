@@ -1,7 +1,9 @@
-// BÀI TẬP BỔ TRỢ TỰ LÀM (spec-luyen-de.md; mig 202612042138 · 202612042139 · 202612042141 · 202612141750).
+// BÀI TẬP BỔ TRỢ TỰ LÀM (spec-luyen-de.md; mig 202612042138 · 202612042139 · 202612042141 · 202612141750 · 202612141921).
 // Thùy 14/12: giao THÊM cho MỌI em (không còn điều kiện "lớp ở giai đoạn luyện đề"), không tính bổ trợ yếu, đứng song song với bổ trợ L1–L4.
 // Đơn vị treo = (em × môn × NHÓM). Giao nhiều lần ⇒ cộng dồn; nhóm đang treo được giao lại ⇒ "nhắc lại · lần n".
 // Nhóm CHỈ rời khi em NỘP bài test của nhóm (trigger ở DB) hoặc trưởng khối huỷ (bắt buộc lý do).
+// Thùy 14/12 (bước 3): lúc giao có ô "hiện trên app học sinh" (mặc định bật). TẮT ⇒ chỉ phát PHIẾU GIẤY: nhóm không treo, không lên app em
+//   (dong_kieu 'giay'). Nhóm nào cũng IN được: phiếu giấy = lô luyện chưa làm kế tiếp của từng dạng, đúng lô em gặp trên app. Giấy không chấm.
 // Mọi luật + số đếm ở DB — file này chỉ gọi hàm và gõ kiểu.
 import { supabase } from './supabase'
 
@@ -22,7 +24,7 @@ export type NhomTreo = {
   vi_sao: ViSao[]                                                          // câu sai ở đề nào (30 ngày trước lần giao đầu)
 }
 export type NhomXong = {
-  id: string; mon: string; ten: string; giao_at: string; dong_at: string; dong_kieu: 'test' | 'huy'; dong_ly_do: string | null
+  id: string; mon: string; ten: string; giao_at: string; dong_at: string; dong_kieu: 'test' | 'huy' | 'giay'; dong_ly_do: string | null   // giay = chỉ phát phiếu giấy (không treo)
   lan: number; so_ngay: number; test_dung: number | null; test_tong: number | null
 }
 export type BaiTapDs = { treo: NhomTreo[]; xong: NhomXong[]; buoi?: (LichBoTroLop & { ten_lop: string; mon: string })[] }   // buoi: chỉ app em
@@ -32,9 +34,33 @@ export const mauNgayTreo = (n: number): 'xam' | 'vang' | 'do' => (n >= 9 ? 'do' 
 export const CLS_NGAY_TREO = { xam: 'bg-slate-100 text-slate-600', vang: 'bg-amber-100 text-amber-800', do: 'bg-rose-100 text-rose-700' } as const
 
 // ── nhân sự ──
-export type KqGiao = { ket_luan_id: string; moi: number; nhac_lai: number; nhom: { id: string; ma: string; ten: string; lan: number }[] }
-export const giaoBaiTapBoTro = (x: { hs: string; mon: string; nhom: string[]; ghiChu: string }) =>
-  rpc<KqGiao>('fn_bt_giao_bai_tap', { p_hs: x.hs, p_mon: x.mon, p_nhom: x.nhom, p_ghi_chu: x.ghiChu })
+// moi = nhóm mới treo trên app · nhac_lai = nhóm đang treo được chọn lại (vẫn ở trên app, kể cả khi tắt ô hiện app) · giay = nhóm chỉ phát phiếu giấy
+export type KqGiao = { ket_luan_id: string; moi: number; nhac_lai: number; giay: number; nhom: { id: string; ma: string; ten: string; lan: number; giay: boolean }[] }
+export const giaoBaiTapBoTro = (x: { hs: string; mon: string; nhom: string[]; ghiChu: string; hienApp?: boolean }) =>
+  rpc<KqGiao>(x.hienApp === false ? 'fn_bt_giao_phieu_giay' : 'fn_bt_giao_bai_tap', { p_hs: x.hs, p_mon: x.mon, p_nhom: x.nhom, p_ghi_chu: x.ghiChu })
+
+// ── phiếu giấy (bước 3) ──
+export type CauPhieu = {
+  id: string; thu_tu: number; ma_cau: string | null; loai_cau: string | null; la_hinh_mh: boolean
+  noi_dung: string | null; lua_chon: string[] | null; anh_de: string | null; dap_an_key: unknown; loi_giai: string | null
+}
+export type PhieuEm = {
+  hs: { id: string; ho_ten: string; ma_hs: string | null; khoi: string | null }; mon: string; ten_lop: string | null
+  nhom: { id: string; ten: string; cha: string | null; giay: boolean; giao_at: string
+          dang: { ma_dang: string; ten: string; bai_test_id: string | null; chi_giay: boolean | null; caus: CauPhieu[] }[] }[]   // bai_test_id null = dạng chưa có câu trong kho
+}
+export type PhieuBaiTap = { ngay: string; phieu: PhieuEm[]; bo_qua: { id: string; ten: string; ly_do: string }[] }
+// In (và in lại): còn lô chưa làm thì ra đúng lô đó, hết thì DB sinh lô mới — gọi lúc người dùng bấm In, không gọi trước.
+export const inPhieuBaiTap = (nhom: string[]) => rpc<PhieuBaiTap>('fn_bt_phieu_in', { p_nhom: nhom })
+
+// Kho tài liệu › Bài tập bổ trợ cá nhân: các LẦN GIAO trong khoảng ngày (mặc định 14 ngày gần nhất). tt của nhóm: treo · giay · test · huy
+export type GiaoKho = {
+  ket_luan_id: string; giao_at: string; mon: string; khoi: string | null; ghi_chu: string | null; nguoi_ten: string | null
+  hs: { id: string; ho_ten: string; ma_hs: string | null }; ten_lop: string | null
+  nhom: { id: string; ten: string; lan: number; tt: 'treo' | 'giay' | 'test' | 'huy' }[]
+}
+export const phieuKho = (x: { mon?: string[] | null; tu?: string | null; den?: string | null }) =>
+  rpc<{ tu: string; den: string; giao: GiaoKho[] }>('fn_bt_phieu_kho', { p_mon: x.mon ?? null, p_tu: x.tu ?? null, p_den: x.den ?? null })
 export const huyNhomTreo = (id: string, lyDo: string) => rpc<{ id: string; ket_luan_id: string }>('fn_bt_huy_nhom', { p_id: id, p_ly_do: lyDo })
 
 export type NhomTreoLop = {
@@ -54,7 +80,7 @@ export const nhomTreoLop = (x: { mon: string | null; lop?: string | null; cuaToi
 export const baiTapCuaToi = () => rpc<BaiTapDs>('fn_hs_bai_tap_bo_tro')
 export const demBaiTapCuaToi = () => rpc<number>('fn_hs_bai_tap_dem')   // nhẹ: chỉ đếm nhóm đang treo — cho thẻ ở màn chính
 export const sinhLoLuyenBt = (nhomTreo: string, maDang: string, soCau = 3) =>
-  rpc<{ bai_test_id: string; so_cau: number }>('fn_hs_bt_luyen_sinh', { p_nhom_treo: nhomTreo, p_ma_dang: maDang, p_so_cau: soCau })
+  rpc<{ bai_test_id: string; so_cau: number; da_co?: boolean }>('fn_hs_bt_luyen_sinh', { p_nhom_treo: nhomTreo, p_ma_dang: maDang, p_so_cau: soCau })   // da_co: lô chưa làm sẵn có (em mở dở / thầy cô đã in)
 export const sinhTestBt = (nhomTreo: string) => rpc<{ bai_test_id: string; so_cau?: number; da_co: boolean }>('fn_hs_bt_test_sinh', { p_nhom_treo: nhomTreo })
 
 // ── buổi bổ trợ của lớp (tự nguyện, spec-luyen-de §7; mig 202612042140) ──

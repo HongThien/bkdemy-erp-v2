@@ -5,6 +5,7 @@
 // bấm là hiệu lực ngay (fn_bt_chot — không Nháp → Gửi → Duyệt). `dau` = hoạt động đang mở cần sửa mức / nhóm.
 // 04/12 — cheDo="bai_tap": GIAO BÀI TẬP BỔ TRỢ tự làm (14/12: cho MỌI em, là giao thêm — không tính bổ trợ yếu) — không ô mức L, không ưu tiên;
 // nhóm đang treo (`treo`) chọn lại = "nhắc lại · lần n", không thẻ thứ hai (fn_bt_giao_bai_tap).
+// 14/12 (bước 3) — bài tập có ô "Hiện trên app học sinh" (mặc định BẬT). Tắt ⇒ chỉ phát phiếu giấy (fn_bt_giao_phieu_giay): nhóm không treo, không lên app em.
 import { useEffect, useState } from 'react'
 import { goiYBoTro, tatCaNhomBoTro, luuBoTro, dangTrongNhom, TEN_MUC, TEN_UU_TIEN, NHAN_TT, type GoiY, type NhomChon, type NhomGoiY, type DangTrongNhom } from '../../lib/boTroTk'
 import { chotBoTro, type KqChot } from '../../lib/boTroNgay'
@@ -35,6 +36,7 @@ export default function BoTroPopup({ hs, mon, onDong, onXong, cheDo = 'nhap', da
   const [uuTien, setUuTien] = useState(2)
   const [ghiChu, setGhiChu] = useState('')
   const [dangLuu, setDangLuu] = useState(false)
+  const [hienApp, setHienApp] = useState(true)   // chỉ dùng ở cheDo "bai_tap"
   // 11/11 (Thùy): mở rộng từ 5 nhóm thấp nhất ra MỌI nhóm em đã đo — gọi DB lúc bấm
   const [tatCa, setTatCa] = useState<NhomGoiY[] | null>(null)
   const [dangMo, setDangMo] = useState(false)
@@ -69,7 +71,7 @@ export default function BoTroPopup({ hs, mon, onDong, onXong, cheDo = 'nhap', da
   async function luu() {
     setDangLuu(true); setLoi(null)
     try {
-      if (baiTap) { onGiao?.(await giaoBaiTapBoTro({ hs: hs.id, mon, nhom: [...chon], ghiChu })); return }
+      if (baiTap) { onGiao?.(await giaoBaiTapBoTro({ hs: hs.id, mon, nhom: [...chon], ghiChu, hienApp })); return }
       if (chot) { onChot?.(await chotBoTro({ hs: hs.id, mon, nhom: [...chon], muc, uuTien, ghiChu })); return }
       const id = await luuBoTro({ id: gy?.de_xuat?.id ?? null, hs: hs.id, mon, nhom: [...chon], muc, uuTien, ghiChu })
       onXong?.({ id, tt: 'nhap', muc })
@@ -133,7 +135,18 @@ export default function BoTroPopup({ hs, mon, onDong, onXong, cheDo = 'nhap', da
               {moRong && tatCa && <button onClick={() => setMoRong(false)} className="mt-2 w-full rounded-lg py-1 text-[12px] font-semibold text-slate-500 hover:bg-slate-50">▴ Thu gọn về 5 nhóm thấp nhất</button>}
               {baiTap ? (
                 <div className="mt-4">
-                  <p className="mb-2 rounded-lg bg-indigo-50 px-3 py-2 text-[12.5px] leading-relaxed text-indigo-800">Mỗi nhóm thành một thẻ trên app của em: luyện theo dạng (lô 3 câu, có lời giải) → một bài test. Không ca, không mức L — nhóm chỉ rời danh sách khi em nộp test.</p>
+                  <label className={`mb-2 flex cursor-pointer items-start gap-3 rounded-xl border px-3 py-2 ${hienApp ? 'border-indigo-300 bg-indigo-50/60' : 'border-amber-300 bg-amber-50/70'}`}>
+                    <input type="checkbox" checked={hienApp} onChange={(e) => setHienApp(e.target.checked)} className="mt-0.5 h-4 w-4 accent-indigo-600" />
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-[13.5px] font-semibold text-slate-800">📱 Hiện trên app học sinh</span>
+                      <span className="block text-[12px] leading-relaxed text-slate-600">
+                        {hienApp
+                          ? 'Mỗi nhóm thành một thẻ trên app của em: luyện theo dạng (lô 3 câu, có lời giải) → một bài test. Nhóm treo tới khi em nộp test. Vẫn in được phiếu giấy cho em.'
+                          : 'Chỉ phát phiếu giấy: nhóm KHÔNG hiện trên app của em và không vào danh sách đang treo (giấy không chấm, không ai nhập Đúng / Sai). Giao xong sẽ mở trang in.'}
+                      </span>
+                      {!hienApp && [...chon].some((m) => lanTreo.has(m)) && <span className="mt-0.5 block text-[12px] font-medium text-amber-800">Nhóm đang treo trên app mà chọn lại thì vẫn ở trên app (ghi là nhắc lại).</span>}
+                    </span>
+                  </label>
                   <div className="mb-1 text-[12px] font-semibold uppercase tracking-wider text-slate-500">Ghi chú</div>
                   <textarea value={ghiChu} onChange={(e) => setGhiChu(e.target.value)} rows={2} placeholder="Lý do, lưu ý cho trợ giảng (tuỳ chọn)"
                     className="w-full resize-none rounded-lg border border-slate-300 px-2 py-1.5 text-[13px] text-slate-800 outline-none focus:border-slate-500" />
@@ -160,7 +173,7 @@ export default function BoTroPopup({ hs, mon, onDong, onXong, cheDo = 'nhap', da
           {chot && <span className="mr-auto text-[12.5px] text-slate-500">{chon.size === 0 ? 'Chưa chọn nhóm nào' : `Đã chọn ${chon.size} nhóm`}</span>}
           <button onClick={onDong} className="rounded-lg bg-slate-100 px-4 py-1.5 text-[13px] font-semibold text-slate-700 hover:bg-slate-200">Đóng</button>
           {!khoa && <button onClick={luu} disabled={!gy || chon.size === 0 || dangLuu || (!chot && gy.dang_bo_tro && !gy.de_xuat)}
-            className="rounded-lg bg-indigo-600 px-4 py-1.5 text-[13px] font-bold text-white shadow-sm disabled:opacity-40">{dangLuu ? 'Đang lưu…' : baiTap ? 'Giao — hiệu lực ngay' : chot ? (dau ? 'Lưu — hiệu lực ngay' : 'Chốt — hiệu lực ngay') : gy?.de_xuat ? 'Lưu thay đổi' : 'Thêm vào Danh sách bổ trợ'}</button>}
+            className="rounded-lg bg-indigo-600 px-4 py-1.5 text-[13px] font-bold text-white shadow-sm disabled:opacity-40">{dangLuu ? 'Đang lưu…' : baiTap ? (hienApp ? 'Giao — hiệu lực ngay' : 'Giao + in phiếu giấy') : chot ? (dau ? 'Lưu — hiệu lực ngay' : 'Chốt — hiệu lực ngay') : gy?.de_xuat ? 'Lưu thay đổi' : 'Thêm vào Danh sách bổ trợ'}</button>}
         </div>
       </div>
     </div>

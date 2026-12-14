@@ -17,6 +17,7 @@ import { ddmmVN, thuCuaNgay, ngayCuaTs, homNayVN, soNgayGiua } from '../../lib/t
 import { nhoBen } from '../../lib/nho'
 import BoTroPopup from '../phongtk/BoTroPopup'
 import { huyNhomTreo, mauNgayTreo, CLS_NGAY_TREO, type NhomTreo } from '../../lib/baiTapBoTro'
+import PhieuBaiTapIn from '../botro/PhieuBaiTapIn'
 import { TenCT } from '../kho/ui'
 
 // Nhớ khối "Đạt" đang mở trên từng máy — chỉ lựa chọn, không dữ liệu (CLAUDE §2 React).
@@ -524,7 +525,9 @@ function KhoiKeHoach({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; 
 // Mỗi nhóm một dòng (ngày giao · số ngày treo · lần nhắc · em đã luyện gì). Không mức L, không ca.
 // Nhóm chỉ rời khi em nộp test (DB tự đóng) hoặc trưởng khối huỷ (bắt buộc lý do). Màu số ngày chỉ để nhìn.
 // "Kết luận hôm nay" chỉ nằm ở khối Kế hoạch (nói về bổ trợ L1–L4); giao bài tập cũng được DB ghi là một lần đã xem em.
-function DongNhomTreo({ t, quyen, dang, onHuy }: { t: NhomTreo; quyen: boolean; dang: boolean; onHuy: (lyDo: string) => void }) {
+// 14/12 (bước 3): nhóm nào cũng IN được phiếu giấy (lô chưa làm kế tiếp của từng dạng — đúng lô em gặp trên app; giấy không chấm).
+//   Giao mà tắt "hiện trên app học sinh" ⇒ nhóm chỉ là phiếu giấy: không treo, hiện ở dòng "Chỉ phát phiếu giấy" 14 ngày + Kho tài liệu.
+function DongNhomTreo({ t, quyen, dang, onHuy, onIn }: { t: NhomTreo; quyen: boolean; dang: boolean; onHuy: (lyDo: string) => void; onIn: () => void }) {
   const [mo, setMo] = useState(false)
   const [lyDo, setLyDo] = useState('')
   return (
@@ -539,7 +542,12 @@ function DongNhomTreo({ t, quyen, dang, onHuy }: { t: NhomTreo; quyen: boolean; 
           t.so_dang_da_luyen ? `đã luyện ${t.so_dang_da_luyen}/${t.dang.length} dạng (${t.luyen_dung}/${t.luyen_tra_loi} câu đúng)` : 'chưa luyện',
           t.test ? `đang làm test (${t.test.tra_loi}/${t.test.so_cau} câu)` : null].filter(Boolean).join(' · ')}
       </div>
-      {quyen && !mo && <button disabled={dang} onClick={() => setMo(true)} className="mt-1 text-[11.5px] font-medium text-rose-600 hover:underline disabled:opacity-40">Huỷ nhóm này…</button>}
+      {!mo && (
+        <div className="mt-1 flex items-center gap-3">
+          <button onClick={onIn} className="text-[11.5px] font-medium text-indigo-600 hover:underline">🖨 In phiếu</button>
+          {quyen && <button disabled={dang} onClick={() => setMo(true)} className="text-[11.5px] font-medium text-rose-600 hover:underline disabled:opacity-40">Huỷ nhóm này…</button>}
+        </div>
+      )}
       {mo && (
         <div className="mt-2 rounded-lg bg-rose-50/70 p-2.5">
           <textarea value={lyDo} onChange={(e) => setLyDo(e.target.value)} rows={2} placeholder="Lý do huỷ (bắt buộc — ví dụ: giao nhầm nhóm)…"
@@ -558,24 +566,36 @@ function KhoiBaiTap({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; h
   const [popup, setPopup] = useState(false)
   const [dang, setDang] = useState(false)
   const [loi, setLoi] = useState<string | null>(null)
-  useEffect(() => { setPopup(false); setLoi(null) }, [hsId, mon])
+  const [inNhom, setInNhom] = useState<string[] | null>(null)   // id các nhóm đang mở trang in phiếu giấy
+  useEffect(() => { setPopup(false); setLoi(null); setInNhom(null) }, [hsId, mon])
   async function lam(viec: () => Promise<unknown>, tin: string) {
     setDang(true); setLoi(null)
     try { await viec(); onXong(tin) } catch (e: any) { setLoi(e?.message ?? String(e)) } finally { setDang(false) }
   }
   const coTreo = bt.treo.length > 0
+  const giay = bt.xong.filter((v) => v.dong_kieu === 'giay')   // nhóm chỉ phát phiếu giấy (không treo) trong 14 ngày
+  const roi = bt.xong.filter((v) => v.dong_kieu !== 'giay')
   return (
     <The className="border-l-4 border-sky-400">
-      <Tieu phu="giao thêm · em tự làm trên app · rời khi em nộp test">Bài tập bổ trợ{coTreo ? ` · ${bt.treo.length} nhóm đang treo` : ''}</Tieu>
+      <Tieu phu="giao thêm · em tự làm trên app · rời khi em nộp test · in được phiếu giấy"
+        phai={bt.treo.length > 1 ? <button onClick={() => setInNhom(bt.treo.map((t) => t.id))} className={NUT}>🖨 In phiếu {bt.treo.length} nhóm</button> : undefined}>
+        Bài tập bổ trợ{coTreo ? ` · ${bt.treo.length} nhóm đang treo` : ''}
+      </Tieu>
       {!coTreo ? <div className="text-[14px] text-slate-500">Chưa có nhóm nào đang treo.</div> : (
         <div className="space-y-1.5">
-          {bt.treo.map((t) => <DongNhomTreo key={t.id} t={t} quyen={n.quyen_chot} dang={dang} onHuy={(ly) => lam(() => huyNhomTreo(t.id, ly), `Đã huỷ nhóm ${t.ten}`)} />)}
+          {bt.treo.map((t) => <DongNhomTreo key={t.id} t={t} quyen={n.quyen_chot} dang={dang} onIn={() => setInNhom([t.id])} onHuy={(ly) => lam(() => huyNhomTreo(t.id, ly), `Đã huỷ nhóm ${t.ten}`)} />)}
         </div>
       )}
-      {bt.xong.length > 0 && (
+      {giay.length > 0 && (
+        <div className="mt-2.5 text-[12px] leading-relaxed text-slate-500">
+          <span className="font-medium text-slate-600">📄 Chỉ phát phiếu giấy (14 ngày, không treo): </span>
+          {giay.map((v, i) => <span key={v.id}>{i ? ' · ' : ''}{v.ten} — {ddmmVN(ngayCua(v.giao_at))} <button onClick={() => setInNhom([v.id])} className="font-medium text-indigo-600 hover:underline">in lại</button></span>)}
+        </div>
+      )}
+      {roi.length > 0 && (
         <div className="mt-2.5 text-[12px] leading-relaxed text-slate-500">
           <span className="font-medium text-slate-600">Đã xong 14 ngày: </span>
-          {bt.xong.map((v, i) => <span key={v.id}>{i ? ' · ' : ''}{v.ten} — {v.dong_kieu === 'test' ? `test ${v.test_dung ?? 0}/${v.test_tong ?? 0} sau ${v.so_ngay} ngày` : <span className="text-rose-700">huỷ: {v.dong_ly_do}</span>}</span>)}
+          {roi.map((v, i) => <span key={v.id}>{i ? ' · ' : ''}{v.ten} — {v.dong_kieu === 'test' ? `test ${v.test_dung ?? 0}/${v.test_tong ?? 0} sau ${v.so_ngay} ngày` : <span className="text-rose-700">huỷ: {v.dong_ly_do}</span>}</span>)}
         </div>
       )}
       <div className="mt-3 border-t border-slate-100 pt-3">
@@ -590,8 +610,13 @@ function KhoiBaiTap({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; h
       {popup && (
         <BoTroPopup cheDo="bai_tap" hs={{ id: hsId, ten: x.hs.ho_ten, lop: x.hs.lop }} mon={mon} treo={bt.treo.map((t) => ({ ma: t.ma, lan: t.lan }))}
           onDong={() => setPopup(false)}
-          onGiao={(kq) => { setPopup(false); onXong('Bài tập bổ trợ: ' + [kq.moi && `giao ${kq.moi} nhóm`, kq.nhac_lai && `nhắc lại ${kq.nhac_lai} nhóm`].filter(Boolean).join(' · ') + ' — hiệu lực ngay') }} />
+          onGiao={(kq) => {
+            setPopup(false)
+            if (kq.giay) setInNhom(kq.nhom.filter((x) => x.giay).map((x) => x.id))   // tắt "hiện trên app" ⇒ mở luôn trang in phiếu giấy
+            onXong('Bài tập bổ trợ: ' + [kq.moi && `giao ${kq.moi} nhóm trên app`, kq.giay && `${kq.giay} nhóm phiếu giấy`, kq.nhac_lai && `nhắc lại ${kq.nhac_lai} nhóm`].filter(Boolean).join(' · ') + ' — hiệu lực ngay')
+          }} />
       )}
+      {inNhom && <PhieuBaiTapIn nhom={inNhom} onDong={() => setInNhom(null)} />}
     </The>
   )
 }

@@ -6,6 +6,7 @@
 //   Số theo lớp: đang treo · đầu tuần (suy từ sổ: đang treo lúc 00:00 thứ Hai) · gỡ trong tuần (em test xong) · mới giao · treo lâu nhất.
 //   Bảng TỪNG EM (em treo nhiều nhất ở trên) và bảng THEO NHÓM (nhóm nhiều em treo ⇒ nên giảng chung ở buổi bổ trợ của lớp).
 //   Mỗi thẻ lớp có dòng BUỔI BỔ TRỢ CỦA LỚP (BuoiBoTroLop): đặt khung hằng tuần + tick em có đến (tự nguyện, spec §7).
+//   14/12 (bước 3): mỗi em có nút 🖨 In phiếu (các nhóm đang treo của em — lô chưa làm kế tiếp, giấy không chấm). Nhóm chỉ phát phiếu giấy không vào các số ở đây.
 //   Màu số ngày treo chỉ để nhìn (< 5 xám · 5–8 vàng · ≥ 9 đỏ). Mọi số do DB trả — màn chỉ hiện. Đọc một lần lúc mở; ↻ để đọc lại (không polling).
 import { useEffect, useState } from 'react'
 import { nhomTreoLop, mauNgayTreo, CLS_NGAY_TREO, type NhomTreoLop } from '../../lib/baiTapBoTro'
@@ -13,6 +14,7 @@ import { MON_CO_KHO } from '../../lib/mon'
 import { useMonChon } from '../../hooks/useMonScope'
 import { ddmmVN, ngayCuaTs } from '../../lib/tuan'
 import BuoiBoTroLop from './BuoiBoTroLop'
+import PhieuBaiTapIn from './PhieuBaiTapIn'
 import { TenCT } from '../kho/ui'
 
 const O_LOC = 'h-9 rounded-lg border border-slate-200 bg-white px-3 text-[13px] font-medium text-slate-700 outline-none focus:border-indigo-400 disabled:opacity-100'
@@ -30,6 +32,7 @@ export default function BaiTapBoTroTab({ cuaToi = false, onMoHoSo }: { cuaToi?: 
   const [loi, setLoi] = useState<string | null>(null)
   const [dangTai, setDangTai] = useState(false)
   const [luot, setLuot] = useState(0)
+  const [inNhom, setInNhom] = useState<string[] | null>(null)   // id các nhóm đang mở trang in phiếu giấy (14/12 bước 3)
   useEffect(() => { setLop('') }, [mon])
   useEffect(() => {
     if (!cuaToi && !mon) return
@@ -82,10 +85,10 @@ export default function BaiTapBoTroTab({ cuaToi = false, onMoHoSo }: { cuaToi?: 
         <div className="mt-4 grid grid-cols-1 items-start gap-4 xl:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
           <div className="overflow-x-auto rounded-2xl bg-white shadow-sm">
             <div className="px-4 pb-1 pt-3 text-[14px] font-semibold text-slate-800">Từng em <span className="text-[12px] font-normal text-slate-400">· treo nhiều nhất ở trên{onMoHoSo ? ' · bấm tên mở Hồ sơ' : ''}</span></div>
-            <table className="w-full min-w-[720px] border-collapse text-[13px] text-slate-700">
-              <thead><tr>{['Em', 'Lớp', 'Treo', 'Lâu nhất', 'Các nhóm', 'Luyện gần nhất', 'Gỡ tuần này'].map((t) => <th key={t} className={TH}>{t}</th>)}</tr></thead>
+            <table className="w-full min-w-[800px] border-collapse text-[13px] text-slate-700">
+              <thead><tr>{['Em', 'Lớp', 'Treo', 'Lâu nhất', 'Các nhóm', 'Luyện gần nhất', 'Gỡ tuần này', 'Phiếu giấy'].map((t) => <th key={t} className={TH}>{t}</th>)}</tr></thead>
               <tbody>
-                {d.em.length === 0 ? <tr><td colSpan={7} className="px-3 py-6 text-center text-slate-400">Không em nào đang treo nhóm.</td></tr> : d.em.map((e) => (
+                {d.em.length === 0 ? <tr><td colSpan={8} className="px-3 py-6 text-center text-slate-400">Không em nào đang treo nhóm.</td></tr> : d.em.map((e) => (
                   <tr key={`${e.hoc_sinh_id}|${e.mon}`}>
                     <td className={TD}>
                       {onMoHoSo ? <button onClick={() => onMoHoSo(e.hoc_sinh_id, e.mon)} className="text-left font-medium text-indigo-700 hover:underline">{e.ho_ten}</button> : <span className="font-medium text-slate-800">{e.ho_ten}</span>}
@@ -101,6 +104,7 @@ export default function BaiTapBoTroTab({ cuaToi = false, onMoHoSo }: { cuaToi?: 
                     </td>
                     <td className={`${TD} text-[12.5px] text-slate-500`}>{e.luyen_gan_nhat ? ddmmVN(ngayCuaTs(Date.parse(e.luyen_gan_nhat))) : <span className="text-slate-300">chưa luyện</span>}</td>
                     <td className={TD}>{e.go_tuan || <span className="text-slate-300">—</span>}</td>
+                    <td className={TD}><button onClick={() => setInNhom(e.nhom.map((n) => n.id))} title="In phiếu bài tập của em (các nhóm đang treo) — giấy để em làm, không nhập Đúng / Sai" className="whitespace-nowrap rounded-md border border-slate-200 bg-white px-2 py-0.5 text-[12px] font-medium text-slate-600 hover:border-indigo-300">🖨 In</button></td>
                   </tr>
                 ))}
               </tbody>
@@ -126,8 +130,10 @@ export default function BaiTapBoTroTab({ cuaToi = false, onMoHoSo }: { cuaToi?: 
         <p className="mt-2 text-[11.5px] leading-relaxed text-slate-400">
           Nhóm chỉ rời danh sách khi em nộp bài test của nhóm (hoặc trưởng khối huỷ). “Đầu tuần” = nhóm đang treo lúc 00:00 thứ Hai, đọc từ sổ (ngày giao · ngày rời không đổi được).
           Màu số ngày chỉ để nhìn: dưới 5 ngày xám · 5–8 vàng · từ 9 ngày đỏ. Số nhóm treo chưa tính vào hiệu suất / lương.
+          Phiếu giấy chỉ để em làm ở nhà (không nhập Đúng / Sai); nhóm chỉ phát phiếu giấy không nằm ở bảng này.
         </p>
       </>}
+      {inNhom && <PhieuBaiTapIn nhom={inNhom} onDong={() => setInNhom(null)} />}
     </div>
   )
 }

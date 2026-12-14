@@ -2,7 +2,7 @@
 
 > **⭐⭐ Trạng thái 14/12/2026 — Thùy ĐỔI LOGIC (§0a): BỎ "giai đoạn luyện đề" của lớp. ĐỌC §0a TRƯỚC — chỗ nào bên dưới trái §0a thì §0a đúng.**
 > Bản 04–05/12 đã build đủ và nằm ở main, nhưng mọi thứ gác sau công tắc giai đoạn mà **0 / 77 lớp bật** ⇒ không ai dùng được. Đợt đổi 14/12 làm 5 bước (§0a.3);
-> **đã xong: bước 1 (Kho tài liệu chia tab) · bước 2 (giao bài tập bổ trợ cho MỌI em, Hồ sơ hai khối song song — mig `202612141750`). Bước 3–5 CHƯA build, chờ lệnh từng bước.**
+> **đã xong: bước 1 (Kho tài liệu chia tab) · bước 2 (giao bài tập bổ trợ cho MỌI em, Hồ sơ hai khối song song — mig `202612141750`) · bước 3 (ô "hiện trên app học sinh" + in phiếu giấy, §6.5 — mig `202612141921`). Bước 4–5 CHƯA build, chờ lệnh từng bước.**
 > Nguồn: Thùy nêu đích + trả lời ba vòng hỏi ngày 04/12 (bảng §14). Chỗ CTO tự suy ghi ở §12; chỗ còn chờ Thùy ở §13.
 > Mockup: `mockups/luyen-de-k12.html` (5 màn: làm đề — tô trả lời ngắn · Bài tập bổ trợ · màn chính + Luyện đề · trợ giảng · khối thêm ở Hồ sơ).
 > Spec liên quan — **không chép lại, lệch thì spec đó đúng cho phần của nó**: đề thi / giao đề / phát hành `spec-builder.md` §8, §10 ·
@@ -31,7 +31,7 @@
 
    Một em có thể có **cả hai cùng lúc**. "Kết luận hôm nay" (không cần bổ trợ · giữ nguyên) chỉ nói về bổ trợ L1–L4: nhóm bài tập đang treo **không chặn** "không cần bổ trợ" và không phải thứ để "giữ nguyên".
    Giao bài tập vẫn được ghi là một lần trưởng khối đã xem em (em rời hàng việc tồn của ngày).
-3. **Giao bài tập có ô "hiện trên app học sinh"** (mặc định bật) và **in được** — *bước 3, chưa build*. Thùy: *"bài tập bổ trợ chủ yếu là giao điện thoại, in giấy là option hỗ trợ học sinh"* · *"làm giấy thì ko tính nhập DCS, vì cái này là phát về nhà cho học sinh"* ⇒ **không ai nhập Đúng/Sai từ giấy; kết quả chỉ đến từ điện thoại.**
+3. **Giao bài tập có ô "hiện trên app học sinh"** (mặc định bật) và **in được** — *bước 3, ĐÃ build 14/12; luật chi tiết ở §6.5*. Thùy: *"bài tập bổ trợ chủ yếu là giao điện thoại, in giấy là option hỗ trợ học sinh"* · *"làm giấy thì ko tính nhập DCS, vì cái này là phát về nhà cho học sinh"* ⇒ **không ai nhập Đúng/Sai từ giấy; kết quả chỉ đến từ điện thoại.**
 4. **Lớp 12 có ca bổ trợ CỐ ĐỊNH hằng tuần, mặc định cả lớp đi** (Thùy: *"học sinh 12 có các ca bổ trợ cố định hàng tuần, mặc định là đi học, ko phải yếu hay gì cũng vẫn đi học như thường"*) — thay "tự nguyện, tick ai đến" của §7 — *bước 5, chưa build*.
    Đề xuất đã duyệt: dùng lại khung `lop_bo_tro_lich`; mặc định mọi em của lớp có mặt, người đứng **đánh dấu em vắng**; vắng không sinh bù; buổi không có ET / BTVN / đánh giá; màn người đứng thấy nhóm đang treo của từng em + in bài tập của cả lớp. Lớp 12 **không bị code chặn** khỏi L1–L4 (không có `khối = 12` trong code).
 5. **Kho tài liệu chia tab nhóm** (bước 1, ĐÃ build): Theo buổi học · MT · Đề test đầu vào · Bổ trợ (L1–L4) · Bài tập bổ trợ cá nhân · Khác.
@@ -56,7 +56,7 @@
 |---|---|---|
 | 1 | Kho tài liệu → 6 tab nhóm, tab Bổ trợ (L1–L4) xem + in lại phiếu ca theo ngày | ✅ 14/12 |
 | 2 | Giao bài tập bổ trợ cho mọi em (`fn_bt_giao_bai_tap` bỏ cổng giai đoạn; `fn_bt_chot` bỏ chặn; `fn_bt_ket_luan` bỏ nhánh riêng; `_ho_so_ngay` bỏ cờ `luyen_de`; `fn_bt_nhom_treo_lop` lọc lớp theo "có bài tập") + Hồ sơ hai khối song song | ✅ 14/12 — mig `202612141750` |
-| 3 | Ô "hiện trên app học sinh" + in phiếu bài tập (phiếu giấy = đúng lô luyện đầu trên app; giấy không chấm) | chờ lệnh |
+| 3 | Ô "hiện trên app học sinh" + in phiếu bài tập (phiếu giấy = lô luyện chưa làm kế tiếp của từng dạng, đúng lô em gặp trên app; giấy không chấm; tắt ô ⇒ chỉ phiếu giấy, không treo) — §6.5 | ✅ 14/12 — mig `202612141921` |
 | 4 | Giao "làm cả đề" cho mọi lớp; gỡ nút Giai đoạn + cột / bảng / hàm giai đoạn (Luật xoá) | chờ lệnh |
 | 5 | Ca bổ trợ cố định của lớp: mặc định cả lớp đi, đánh dấu vắng, in bài tập cả lớp | chờ lệnh |
 
@@ -162,6 +162,25 @@ Khác: popup không có ô mức L; danh sách đề xuất có thêm các mục
 - Thẻ Đúng/Sai: luyện bằng câu Đ/S trong kho của chủ đề; test = 4 câu Đ/S (16 ý).
 - Thẻ cho em biết **vì sao có bài này**: các câu em sai ở đề nào, bấm xem lại câu + lời giải.
 - Test của bài tập bổ trợ **tính vào đo như bài test** (cùng kênh với test bổ trợ yếu hiện nay); luyện không tính.
+
+**6.5 Hiện trên app · phiếu giấy (Thùy 14/12 — ĐÃ build, mig `202612141921`).**
+> Thùy: *"Giao bài tập này có tuỳ chọn hiện trên app của học sinh không — và vẫn phải có chế độ để in như bình thường."* · *"Bài tập bổ trợ chủ yếu là giao điện thoại, in giấy là option hỗ trợ học sinh."* · *"Làm giấy thì ko tính nhập DCS, vì cái này là phát về nhà cho học sinh."*
+
+- **Ô "📱 Hiện trên app học sinh" trong hộp Giao bài tập bổ trợ, mặc định BẬT.**
+  - **Bật** (đường chính): như §6.3–§6.4 — nhóm treo trên app tới khi em nộp test.
+  - **Tắt** = chỉ phát **phiếu giấy**: nhóm **không** hiện trên app em, **không** vào bất kỳ danh sách / số đếm "đang treo" nào (Hồ sơ, Danh sách bổ trợ, số của trợ giảng), không có test, không có gì để huỷ.
+    Vẫn là một lần trưởng khối đã xem em; còn trong lịch sử (Hồ sơ: dòng "Chỉ phát phiếu giấy" 14 ngày) và Kho tài liệu để in lại. *(Thùy duyệt đề xuất này 14/12 — giấy không chấm nên không có gì đóng nó lại.)*
+  - Tắt ô mà chọn nhóm **đang treo trên app** ⇒ nhóm vẫn ở trên app, ghi là "nhắc lại" như thường (ô này không gỡ được nhóm khỏi app — muốn gỡ thì Huỷ, có lý do).
+- **Nhóm nào cũng IN được** (đang treo trên app lẫn phiếu giấy): mỗi em một phiếu, các nhóm → các dạng → **mỗi dạng một lô 3 câu**; kèm trang đáp án + lời giải (bỏ được bằng ô tick lúc in) để em tự dò.
+  - **Phiếu giấy = lô luyện CHƯA LÀM kế tiếp của dạng.** Dạng còn lô em chưa trả lời câu nào ⇒ in đúng lô đó (in lại bao nhiêu lần cũng ra y phiếu cũ); hết ⇒ sinh lô mới, né câu em đã gặp ở nhóm đó (mọi lần giao).
+  - Nhóm đang treo trên app: lô in chọn bằng bộ chọn của app (MCQ trước, chừa câu cho test) và **chính là lô em gặp khi bấm Luyện** — em làm giấy hay app đều là một bộ câu. Dạng không có câu làm được trên app (Hình mô hình, dạng chỉ có tự luận) ⇒ lô lấy bằng bộ chọn của giấy (mọi loại câu) và chỉ nằm trên giấy.
+  - Nhóm phiếu giấy: luôn bộ chọn của giấy.
+  - Lô in sẵn mà em chưa làm **không tính** là "đã luyện" (số lô, "luyện gần nhất" chỉ đếm bài em có trả lời); điều kiện mở Test không đổi (mỗi dạng phải có câu trả lời trên app).
+- **Giấy KHÔNG chấm:** không có màn / hàm nào nhập Đúng / Sai từ phiếu này. Kết quả, đo, nhóm rời — chỉ từ bài em làm trên app. Phiếu là bản hỗ trợ em làm ở nhà.
+- **In ở đâu:** Hồ sơ học tập (từng nhóm · cả các nhóm đang treo · in lại phiếu giấy) · Danh sách bổ trợ › Bài tập bổ trợ (nút 🖨 theo từng em) · Kho tài liệu › Bài tập bổ trợ cá nhân › "Giao theo nhóm" (mọi lần giao theo khoảng ngày). In cả lớp một lượt: bước 5.
+- **Ai in:** nhân sự xem được môn, hoặc được phân công lớp của em. **Ai giao** (cả hai kiểu): như cũ — trưởng khối đúng khối / trưởng bộ môn.
+- **DB:** `bt_nhom_treo.dong_kieu` thêm `'giay'` (dòng sinh ra đã đóng, `dong_at = giao_at`) · `bt_nhom_treo_bai.chi_giay` (lô chỉ để in) · `fn_bt_giao_phieu_giay` (giao tắt ô) · `fn_bt_phieu_in` (nội dung phiếu, sinh lô khi cần) · `fn_bt_phieu_kho` (danh sách ở Kho) · `fn_hs_bt_luyen_sinh` trả lại lô chưa làm.
+- **CTO tự quyết, Thùy nói ngược thì đổi:** (1) phiếu kèm trang đáp án + lời giải theo mặc định — vì không ai chấm, em cần cái để tự dò; (2) mỗi dạng 3 câu như một lô trên app, không có ô chọn số câu; (3) in **không** ghi dấu "đã in" — in là đọc, chỉ sinh lô khi dạng chưa có lô chưa làm.
 
 ## 7. Buổi bổ trợ của lớp
 
@@ -302,7 +321,7 @@ Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây
 
 **Thêm 14/12 (từ đợt đổi logic §0a):**
 
-10. **Bài tập giao mà TẮT "hiện trên app học sinh"** (bước 3): đề xuất — chỉ là phiếu giấy, có trong Kho tài liệu + lịch sử của em, **không** vào danh sách "đang treo" (vì không có đường nào đóng: giấy không chấm). Thùy chưa trả lời.
+10. **Bài tập giao mà TẮT "hiện trên app học sinh"** (bước 3): đề xuất — chỉ là phiếu giấy, có trong Kho tài liệu + lịch sử của em, **không** vào danh sách "đang treo" (vì không có đường nào đóng: giấy không chấm). **✅ Thùy duyệt 14/12 ("Làm bước 3") — đã build, §6.5.**
 11. **14 đề xuất L2 Toán khối 12 đang "chờ duyệt"** (12A1 × 9, 12B1 × 5, luật cũ) + 1 đã duyệt ở 12B1: giữ để chốt xếp ca, hay đóng và chuyển sang giao bài tập? Thùy quyết từng lớp.
 12. **Em vắng ca bổ trợ cố định của lớp 12** (bước 5): có tính chuyên cần / báo phụ huynh không? Đề xuất: hiện ở Hồ sơ, không tự báo phụ huynh, không sinh bù.
 13. **App học sinh khối 12 có còn cần bộ ô gọn (§9) không**, khi không còn công tắc giai đoạn? Nếu còn ⇒ cần một công tắc khác theo lớp (`tinh_nang_lop`).
@@ -317,6 +336,7 @@ Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây
 | Lớp thường: Chốt bổ trợ và Giao bài tập | Song song, hai nút riêng |
 | Lớp 12 | *"Học sinh 12 có các ca bổ trợ cố định hàng tuần, mặc định là đi học, ko phải yếu hay gì cũng vẫn đi học như thường."* |
 | Hiện trên app · in giấy | *"Giao bài tập này có tuỳ chọn hiện trên app của học sinh không — và vẫn phải có chế độ để in như bình thường."* · *"Bài tập bổ trợ chủ yếu là giao điện thoại, in giấy là option hỗ trợ học sinh."* · *"Làm giấy thì ko tính nhập DCS, vì cái này là phát về nhà cho học sinh."* |
+| Bài giao mà tắt "hiện trên app" | Duyệt đề xuất của CTO (14/12, *"Làm bước 3"*): chỉ là phiếu giấy — có ở Kho tài liệu + lịch sử của em, không vào danh sách đang treo |
 | Kho tài liệu | Các **tab bật / tắt** (không phải cột): giáo trình + BTVN + ET (đi theo buổi) · MT · đề test đầu vào · bài tập bổ trợ · bài tập bổ trợ cá nhân |
 | Thứ tự làm | Kho tài liệu → mở giao bài tập cho mọi em → ô hiện app + in → làm cả đề cho mọi lớp, gỡ giai đoạn → ca cố định lớp 12 |
 
