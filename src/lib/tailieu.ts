@@ -382,18 +382,21 @@ export async function listTaiLieu(khoi?: string, loai = 'giao_trinh', mon?: stri
   return (data ?? []) as TaiLieu[]
 }
 // Kho tài liệu = MỌI loại (giáo trình/ET/…). lop_id/ngay cho ET. mon = undefined → mọi môn (admin); set → lọc môn.
-export async function listAllTaiLieu(mon?: string | string[], opts?: ListPageOpts & { loai?: string }): Promise<TaiLieu[]> {
+// loai: một loại hoặc MỘT NHÓM loại (tab nhóm của Kho tài liệu — Thùy 14/12). hoc_sinh = em của tài liệu gán theo học sinh (bo_tro); loại khác không có.
+export type TaiLieuKho = TaiLieu & { hoc_sinh?: { ho_ten: string; ma_hs: string | null } | null }
+export async function listAllTaiLieu(mon?: string | string[], opts?: ListPageOpts & { loai?: string | string[] }): Promise<TaiLieuKho[]> {
   // Đề thi KHÔNG nằm ở Kho tài liệu — chỗ của nó là Học thuật › Kho đề thi (Thùy 02/11)
-  let q = supabase.from('tai_lieu').select('*').neq('loai', 'de_thi').order('created_at', { ascending: false })
+  let q = supabase.from('tai_lieu').select('*, hoc_sinh:hoc_sinh_id(ho_ten, ma_hs)').neq('loai', 'de_thi').order('created_at', { ascending: false })
   if (Array.isArray(mon)) { if (mon.length) q = q.in('mon', mon) }
   else if (mon) q = q.eq('mon', mon)
-  if (opts?.loai) q = q.eq('loai', opts.loai)
+  if (Array.isArray(opts?.loai)) q = q.in('loai', opts.loai)
+  else if (opts?.loai) q = q.eq('loai', opts.loai)
   if (opts?.before) q = q.lt('created_at', opts.before)
   if (opts?.search?.trim()) q = q.ilike('ten', `%${opts.search.trim()}%`)
   q = q.limit(opts?.limit ?? (opts?.search?.trim() ? PAGE_SEARCH : PAGE_MOI_NHAT))
   const { data, error } = await q
   if (error) throw error
-  return (data ?? []) as TaiLieu[]
+  return (data ?? []) as TaiLieuKho[]
 }
 // Facet cho tab lọc Loại/Môn ở Kho tài liệu — cần THẤY HẾT giá trị phân biệt kể cả ở tài liệu cũ (ngoài
 // trang "20 mới nhất"). DISTINCT = phép tổng hợp (§2.0 CLAUDE.md) → chạy Ở POSTGRES (fn_tai_lieu_facets,

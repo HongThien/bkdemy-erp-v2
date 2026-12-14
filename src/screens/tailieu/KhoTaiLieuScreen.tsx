@@ -1,7 +1,7 @@
 // KHO TÀI LIỆU = bảng tổng MỌI tài liệu đã tạo trong hệ (giáo trình · ET · MT · chuyên đề…).
 // Cột thông tin + nút IN (giáo trình→PrintView, ET→ETPrintView) + Nhân bản (tái sử dụng) + Xoá.
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { listAllTaiLieu, listTaiLieuFacets, deleteTaiLieu, duplicateTaiLieu, updateTaiLieu, renumberBuoiLop, type TaiLieu } from '../../lib/tailieu'
+import { listAllTaiLieu, listTaiLieuFacets, deleteTaiLieu, duplicateTaiLieu, updateTaiLieu, renumberBuoiLop, type TaiLieuKho } from '../../lib/tailieu'
 import { phatHanhTest, PHAT_HANH_DUOC, type CheDoPhatHanh } from '../../lib/testonline'
 import { listLinkGenJobs, SU_KIEN_JOB_MOI, type LinkGenJobRow } from '../../lib/linkgen'
 import { listLop, type Lop } from '../../lib/nhansu'
@@ -23,6 +23,8 @@ import PrintView from './PrintView'
 import ETPrintView from './ETPrintView'
 import DeThiPrintView from './DeThiPrintView'
 import MTPrintView from './MTPrintView'
+import BTPrintView from './BTPrintView'
+import KhoBoTroCa from './KhoBoTroCa'
 import TaiLieuBuilder from './TaiLieuBuilder'
 import { ETEditor, type ETView } from './ETScreen'
 import ETBdmEditor from './bdm/ETBdmEditor'
@@ -42,7 +44,7 @@ import { saveOnTapConfig, rebuildOnTapInDoc, btvnDaDong, type OnTapConfig } from
 const EDITABLE = new Set(['et', 'giao_trinh', 'giao_trinh_buoi', 'btvn', 'mt', 'chuyen_de'])
 const CHI_IN = new Set(['de_thi', 'so_tay'])   // Sổ tay bài tập: soạn ở lá Làm tài liệu › Sổ tay bài tập (spec-builder §7b)
 
-type DaiRow = TaiLieu & { nguon: 'dai'; lop_id?: string | null; ngay?: string | null; nguon_id?: string | null; nguon_buoi?: string | null }
+type DaiRow = TaiLieuKho & { nguon: 'dai'; lop_id?: string | null; ngay?: string | null; nguon_id?: string | null; nguon_buoi?: string | null }
 type Row = DaiRow | (HinhKhoRow & { nguon: 'hinh' })
 // loai mà Hình CÓ THỂ tạo ra (chung vocabulary với Đại, xem HinhKhoRow.loai) — chọn tab loai khác thì
 // Hình chắc chắn không khớp, khỏi tốn 1 lượt query (§"Kho tài liệu tải cực lâu" 09-10).
@@ -52,7 +54,24 @@ const PAGE = 20
 // ⭐ 21/08: Hình dùng CHUNG các khoá 'giao_trinh'/'giao_trinh_buoi'/'btvn' với Đại (HinhKhoRow.loai) —
 // để rơi vào ĐÚNG 1 tab lọc thay vì tự đẻ nhãn "Giáo trình Hình" riêng (Thùy: "vẫn thấy Hình riêng
 // không chung ở tab Tất cả"). KHÔNG còn 'hinh_giao_trinh*' — cột "Loại" tự nhiên đọc đúng nhãn Đại.
-const LOAI_TEN: Record<string, string> = { giao_trinh: 'Giáo trình', giao_trinh_buoi: 'Giáo trình buổi', btvn: 'BTVN', et: 'ET', de_thi: 'Đề thi', bo_tro: 'Tài liệu bổ trợ', mt: 'MT', mt_buoi: 'MT buổi', chuyen_de: 'Chuyên đề', so_tay: 'Sổ tay bài tập' }
+const LOAI_TEN: Record<string, string> = { giao_trinh: 'Giáo trình gốc', giao_trinh_buoi: 'Giáo trình buổi', btvn: 'BTVN', et: 'ET', de_thi: 'Đề thi', bo_tro: 'Bài tập bổ trợ cá nhân', mt: 'MT gốc', mt_buoi: 'MT buổi', de_test_dau_vao: 'Đề test đầu vào', chuyen_de: 'Chuyên đề', so_tay: 'Sổ tay bài tập' }
+// ⭐ TAB NHÓM (Thùy 14/12: "đừng để tab Tất cả lẫn lộn") — thay "Tất cả" + một tab cho từng loại. Mỗi tab = một NHÓM loại đi cùng nhau:
+//   buoi   — Giáo trình buổi · BTVN · ET: ba thứ cùng đi theo buổi học (+ giáo trình gốc mà buổi lấy từ đó)
+//   mt     — MT gốc + MT đã gán buổi           · dau_vao — đề test đầu vào
+//   bt_ca  — phiếu của CA BỔ TRỢ xếp ca (L1–L4): không nằm ở tai_lieu ⇒ màn riêng KhoBoTroCa, xem theo ngày
+//   bt_cn  — bài tập bổ trợ CÁ NHÂN (giao thêm cho từng em, không tính bổ trợ yếu): tai_lieu loai='bo_tro'
+//   khac   — chuyên đề · sổ tay bài tập
+// Loại mới thêm vào tai_lieu mà chưa có trong nhóm nào ⇒ KHÔNG hiện ở tab nào: thêm vào đúng nhóm ở đây.
+type NhomKho = 'buoi' | 'mt' | 'dau_vao' | 'bt_ca' | 'bt_cn' | 'khac'
+const NHOM: { k: NhomKho; ten: string; loai: string[]; mo_ta: string }[] = [
+  { k: 'buoi', ten: 'Theo buổi học', loai: ['giao_trinh_buoi', 'btvn', 'et', 'giao_trinh'], mo_ta: 'Giáo trình · BTVN · ET — ba thứ đi cùng nhau theo từng buổi học' },
+  { k: 'mt', ten: 'MT', loai: ['mt', 'mt_buoi'], mo_ta: 'MT gốc và MT đã gán vào buổi' },
+  { k: 'dau_vao', ten: 'Đề test đầu vào', loai: ['de_test_dau_vao'], mo_ta: 'Đề dùng cho ca test đầu vào' },
+  { k: 'bt_ca', ten: 'Bổ trợ (L1–L4)', loai: [], mo_ta: 'Phiếu luyện + phiếu test của các ca bổ trợ xếp ca — xem theo ngày' },
+  { k: 'bt_cn', ten: 'Bài tập bổ trợ cá nhân', loai: ['bo_tro'], mo_ta: 'Bài giao thêm cho từng em — không tính bổ trợ yếu' },
+  { k: 'khac', ten: 'Khác', loai: ['chuyen_de', 'so_tay'], mo_ta: 'Chuyên đề · Sổ tay bài tập' },
+]
+const nhomCua = (k: NhomKho) => NHOM.find((x) => x.k === k)!
 const loaiTen = (l: string) => LOAI_TEN[l] ?? l
 // Chuyên đề nhánh Hình in bằng màn riêng (bài Hình–Luyện, không phải câu) — Thùy 21/10
 const loaiIn = (r: { loai: string; nhanh?: string | null }) => (r.loai === 'chuyen_de' && r.nhanh === 'hinh' ? 'chuyen_de_hinh' : r.loai)
@@ -74,7 +93,12 @@ export default function KhoTaiLieuScreen() {
   const [q, setQ] = useState('')
   const [qLive, setQLive] = useState('') // ô nhập gõ tự do; debounce 300ms mới thật sự query (đỡ gõ 1 chữ = 1 query)
   useEffect(() => { const t = setTimeout(() => setQ(qLive), 300); return () => clearTimeout(t) }, [qLive])
-  const [loai, setLoai] = useState<string>('__all__')
+  const [nhom, setNhom] = useState<NhomKho>('buoi')
+  const [loai, setLoai] = useState<string>('__all__')   // lọc CON trong nhóm đang mở ('__all__' = cả nhóm)
+  const doiNhom = (k: NhomKho) => { setNhom(k); setLoai('__all__') }
+  // Loại gửi xuống query: một loại (đang lọc con) hoặc cả nhóm.
+  const loaiLoc: string | string[] = loai !== '__all__' ? loai : nhomCua(nhom).loai
+  const laBtCa = nhom === 'bt_ca'   // tab phiếu ca bổ trợ: nguồn khác hẳn (KhoBoTroCa) ⇒ không tải tai_lieu
   const [monF, setMonF] = useState<string>('__all__')
   const { allowedMons: myMons, isAll: laAdmin } = useMonScope()
   // Tham số `mon` đẩy server-side: tab đang chọn 1 môn cụ thể → đúng môn đó; "Mọi môn" → theo RBAC
@@ -82,7 +106,7 @@ export default function KhoTaiLieuScreen() {
   // xuống query luôn, staff không còn kéo về dữ liệu môn mình không được xem nữa).
   const monParam = monF !== '__all__' ? monF : (laAdmin ? undefined : myMons)
   const hinhKhopMon = monF === '__all__' ? (laAdmin || myMons.includes('Toán')) : monF === 'Toán'
-  const hinhKhopLoai = loai === '__all__' || LOAI_HINH_CO_THE.has(loai)
+  const hinhKhopLoai = nhom === 'buoi' && (loai === '__all__' || LOAI_HINH_CO_THE.has(loai))
   const canHinh = hinhKhopMon && hinhKhopLoai
   // Trạng thái gen-link ĐỜI 2: đọc từ bảng `linkgen_jobs` (worker server xử lý — xem lib/linkgen.ts),
   // KHÔNG còn từ store client. Poll nhẹ khi đang mở màn để nhãn "⏳ đang tạo…" tự đổi thành link.
@@ -144,15 +168,16 @@ export default function KhoTaiLieuScreen() {
   // Trang ĐẦU (mở màn / đổi tab Loại-Môn / gõ tìm) — reset cursor, tải lại từ đầu.
   async function fetchFirstPage(): Promise<{ dai: DaiRow[]; hinh: (HinhKhoRow & { nguon: 'hinh' })[] }> {
     const isSearch = !!q.trim()
+    if (laBtCa) { daiCursor.current = undefined; hinhCursor.current = undefined; setHasMoreDai(false); setHasMoreHinh(false); return { dai: [], hinh: [] } }
     const [d, h] = await Promise.all([
-      listAllTaiLieu(monParam, { loai: loai !== '__all__' ? loai : undefined, search: q || undefined }),
+      listAllTaiLieu(monParam, { loai: loaiLoc, search: q || undefined }),
       canHinh ? listAllBuoiHinh({ unbounded: isSearch }) : Promise.resolve([] as HinhKhoRow[]),
     ])
     daiCursor.current = d.length ? d[d.length - 1].created_at : undefined
     hinhCursor.current = h.length ? h[h.length - 1].created_at : undefined
     setHasMoreDai(!isSearch && d.length === PAGE)
     setHasMoreHinh(!isSearch && canHinh && h.length === PAGE)
-    return { dai: (d as TaiLieu[]).map((r) => ({ ...r, nguon: 'dai' as const })), hinh: mapHinh(h) }
+    return { dai: d.map((r) => ({ ...r, nguon: 'dai' as const })), hinh: mapHinh(h) }
   }
   async function reload() {
     setLoading(true)
@@ -162,7 +187,7 @@ export default function KhoTaiLieuScreen() {
     } finally { setLoading(false) }
   }
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  useEffect(() => { reload() }, [monParam, loai, q])
+  useEffect(() => { reload() }, [monParam, nhom, loai, laBtCa ? '' : q])   // tab ca bổ trợ tự lọc ô tìm ở client, không tải lại
 
   // "Tải thêm" — nạp tiếp PAGE dòng theo cursor, nối vào cuối (không tải lại từ đầu). Không cho gọi khi
   // đang search (search đã quét rộng 1 lượt, xem PAGE_SEARCH ở lib/tailieu.ts).
@@ -171,10 +196,10 @@ export default function KhoTaiLieuScreen() {
     setLoadingMore(true)
     try {
       const [d, h] = await Promise.all([
-        hasMoreDai ? listAllTaiLieu(monParam, { loai: loai !== '__all__' ? loai : undefined, before: daiCursor.current }) : Promise.resolve([] as TaiLieu[]),
+        hasMoreDai ? listAllTaiLieu(monParam, { loai: loaiLoc, before: daiCursor.current }) : Promise.resolve([] as TaiLieuKho[]),
         hasMoreHinh && canHinh ? listAllBuoiHinh({ before: hinhCursor.current }) : Promise.resolve([] as HinhKhoRow[]),
       ])
-      if (d.length) { daiCursor.current = d[d.length - 1].created_at; setDaiRows((prev) => [...prev, ...(d as TaiLieu[]).map((r) => ({ ...r, nguon: 'dai' as const }))]) }
+      if (d.length) { daiCursor.current = d[d.length - 1].created_at; setDaiRows((prev) => [...prev, ...d.map((r) => ({ ...r, nguon: 'dai' as const }))]) }
       if (h.length) { hinhCursor.current = h[h.length - 1].created_at; setHinhRows((prev) => [...prev, ...mapHinh(h)]) }
       setHasMoreDai(hasMoreDai && d.length === PAGE)
       setHasMoreHinh(hasMoreHinh && canHinh && h.length === PAGE)
@@ -289,7 +314,6 @@ export default function KhoTaiLieuScreen() {
   // còn suy từ trang đang tải (sẽ rụng tab dần theo trang — đúng bug phải tránh khi thêm phân trang).
   const facetsRbac = useMemo(() => laAdmin ? facets : facets.filter((f) => myMons.includes(f.mon)), [facets, laAdmin, myMons])
   const monsCo = useMemo(() => [...new Set(facetsRbac.map((f) => f.mon).filter(Boolean))].sort(), [facetsRbac])
-  const loais = useMemo(() => [...new Set(facetsRbac.map((f) => f.loai))], [facetsRbac])
 
   // Nhân bản = MỘT LƯỢT GÁN (Thùy 07-12: "phải được coi như 1 lần gán... như gán ET bình thường, khác
   // cái là có nội dung sẵn") — KHÔNG còn prompt() tên tự do + lop_id/ngay null. Mở modal bắt buộc chọn
@@ -363,7 +387,8 @@ export default function KhoTaiLieuScreen() {
   if (editDeThi) return <DeThiEditor id={editDeThi} onClose={() => { setEditDeThi(null); reload() }} />
   if (editMT) return <MTEditor key={editMT} id={editMT} onClose={() => { setEditMT(null); reload() }} onMo={setEditMT} />
 
-  const tab = (on: boolean) => `h-7 rounded-md px-2.5 text-xs font-semibold transition ${on ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-500 hover:bg-slate-100'}`
+  const tab = (on: boolean) => `h-7 rounded-md px-3 text-xs font-semibold transition ${on ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-500 hover:bg-white'}`
+  const chip = (on: boolean) => `h-6 rounded-full border px-2.5 text-[11px] font-medium transition ${on ? 'border-indigo-200 bg-indigo-50 text-indigo-700' : 'border-slate-200 text-slate-500 hover:border-indigo-200'}`
   return (
     <div className="flex h-full flex-col bg-[#fafafb]">
       <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 bg-white px-6 py-2.5">
@@ -374,14 +399,26 @@ export default function KhoTaiLieuScreen() {
             {monsCo.map((m) => <button key={m} onClick={() => setMonF(m)} className={`h-6 rounded-md px-2.5 text-xs font-semibold transition ${monF === m ? 'bg-violet-600 text-white shadow-sm' : 'text-violet-600 hover:bg-violet-100'}`}>{m}</button>)}
           </div>
         )}
-        <button onClick={() => setLoai('__all__')} className={tab(loai === '__all__')}>Tất cả</button>
-        {loais.map((l) => <button key={l} onClick={() => setLoai(l)} className={tab(loai === l)}>{loaiTen(l)}</button>)}
-        <input value={qLive} onChange={(e) => setQLive(e.target.value)} placeholder="Tìm theo tên…" className="ml-auto h-7 w-52 rounded-md border border-slate-200 px-2.5 text-[13px] outline-none focus:border-indigo-400" />
+        <div className="flex gap-0.5 rounded-lg bg-slate-100 p-0.5">
+          {NHOM.map((x) => <button key={x.k} onClick={() => doiNhom(x.k)} title={x.mo_ta} className={tab(nhom === x.k)}>{x.ten}</button>)}
+        </div>
+        <input value={qLive} onChange={(e) => setQLive(e.target.value)} placeholder={laBtCa ? 'Tìm theo tên / mã học sinh…' : 'Tìm theo tên…'} className="ml-auto h-7 w-52 rounded-md border border-slate-200 px-2.5 text-[13px] outline-none focus:border-indigo-400" />
+      </div>
+      {/* Hàng 2: tab này gồm gì + lọc con theo từng loại (chỉ nhóm có từ 2 loại). */}
+      <div className="flex flex-wrap items-center gap-1.5 border-b border-slate-200 bg-white px-6 py-1.5">
+        <span className="mr-1 text-[12px] text-slate-400">{nhomCua(nhom).mo_ta}</span>
+        {nhomCua(nhom).loai.length > 1 && (
+          <>
+            <button onClick={() => setLoai('__all__')} className={chip(loai === '__all__')}>Cả nhóm</button>
+            {nhomCua(nhom).loai.map((l) => <button key={l} onClick={() => setLoai(l)} className={chip(loai === l)}>{loaiTen(l)}</button>)}
+          </>
+        )}
       </div>
 
       <div className="min-h-0 flex-1 overflow-auto p-6">
-        {loading ? <p className="text-sm text-slate-400">Đang tải…</p>
-          : shown.length === 0 ? <div className="rounded-xl border border-dashed border-slate-200 py-14 text-center text-sm text-slate-400">Chưa có tài liệu nào{loai !== '__all__' ? ` loại “${loaiTen(loai)}”` : ''}.</div>
+        {laBtCa ? <KhoBoTroCa mon={monParam} q={qLive} />
+          : loading ? <p className="text-sm text-slate-400">Đang tải…</p>
+          : shown.length === 0 ? <div className="rounded-xl border border-dashed border-slate-200 py-14 text-center text-sm text-slate-400">{q.trim() ? 'Không tìm thấy tài liệu khớp.' : `Chưa có tài liệu nào ở “${loai !== '__all__' ? loaiTen(loai) : nhomCua(nhom).ten}”.`}</div>
           : (
             <div className="rounded-xl border border-slate-200 bg-white">
               <table className="w-full text-[13px]">
@@ -390,7 +427,7 @@ export default function KhoTaiLieuScreen() {
                     <th className="sticky top-0 z-10 bg-slate-50 px-4 py-2.5">Tên tài liệu</th>
                     <th className="sticky top-0 z-10 bg-slate-50 px-3">Loại</th>
                     <th className="sticky top-0 z-10 bg-slate-50 px-3">Khối</th>
-                    <th className="sticky top-0 z-10 bg-slate-50 px-3">Gắn buổi</th>
+                    <th className="sticky top-0 z-10 bg-slate-50 px-3">{nhom === 'bt_cn' ? 'Học sinh' : 'Gắn buổi'}</th>
                     <th className="sticky top-0 z-10 bg-slate-50 px-3">Ngày tạo</th>
                     <th className="sticky top-0 z-10 bg-slate-50 px-3 text-right">Thao tác</th>
                   </tr>
@@ -418,7 +455,7 @@ export default function KhoTaiLieuScreen() {
                       </td>
                       <td className="whitespace-nowrap px-3"><span className="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] font-medium text-slate-600">{loaiTen(r.loai)}</span></td>
                       <td className="whitespace-nowrap px-3 text-slate-500">{r.khoi || '—'}</td>
-                      <td className="whitespace-nowrap px-3 text-slate-500">{r.lop_id && r.ngay ? `${lopTen(r.lop_id)} · ${fmt(r.ngay)}` : (r.loai === 'et' || r.loai === 'mt' || r.loai === 'giao_trinh' ? <span className="text-violet-500">mẫu</span> : '—')}</td>
+                      <td className="whitespace-nowrap px-3 text-slate-500">{r.nguon === 'dai' && r.loai === 'bo_tro' ? (r.hoc_sinh ? `${r.hoc_sinh.ho_ten}${r.hoc_sinh.ma_hs ? ' · ' + r.hoc_sinh.ma_hs : ''}` : '—') : r.lop_id && r.ngay ? `${lopTen(r.lop_id)} · ${fmt(r.ngay)}` : (r.loai === 'et' || r.loai === 'mt' || r.loai === 'giao_trinh' ? <span className="text-violet-500">mẫu</span> : '—')}</td>
                       <td className="whitespace-nowrap px-3 text-slate-500">{fmt(r.created_at)}</td>
                       <td className="whitespace-nowrap px-3 py-2">
                         {r.nguon === 'hinh' ? (
@@ -485,7 +522,7 @@ export default function KhoTaiLieuScreen() {
                               thì hiện ở lượt xem sau, ĐÚNG tinh thần "không chờ đợi gì cả" của Thùy. */}
                           <button onClick={() => useStore.getState().enqueueLinkGen(r.id, r.loai)} title="Tạo lại link (dùng khi mãi không thấy link, hoặc nội dung vừa đổi ở nơi khác)"
                             className="shrink-0 rounded-md border border-slate-200 px-2 py-1 text-[12px] text-slate-400 hover:border-sky-300 hover:text-sky-600">↻</button>
-                          {!CHI_IN.has(r.loai) && <button onClick={() => nhanBan(r)} className="shrink-0 rounded-md border border-slate-200 px-2.5 py-1 text-[12px] font-medium text-slate-600 hover:border-indigo-300">Nhân bản</button>}
+                          {!CHI_IN.has(r.loai) && r.loai !== 'bo_tro' && <button onClick={() => nhanBan(r)} className="shrink-0 rounded-md border border-slate-200 px-2.5 py-1 text-[12px] font-medium text-slate-600 hover:border-indigo-300">Nhân bản</button>}
                           {/* Xoá 1 buổi GIỮA lịch của lớp ⇒ các buổi sau dồn số (deleteTaiLieu tự đánh
                               số lại cả lớp) → doc nào đổi tiêu đề buổi thì phải làm mới link PDF. */}
                           {!CHI_IN.has(r.loai) && <button onClick={async () => { if (confirm(`Xoá “${r.ten}”?`)) { for (const d of await deleteTaiLieu(r.id)) useStore.getState().enqueueLinkGen(d.id, d.loai); reload() } }} className="shrink-0 rounded-md border border-slate-200 px-2.5 py-1 text-[12px] text-slate-400 hover:border-rose-300 hover:text-rose-600">Xoá</button>}
@@ -513,8 +550,10 @@ export default function KhoTaiLieuScreen() {
         ? <ETPrintView id={print.id} onClose={() => { setPrint(null); reload() }} />
         : print.loai === 'de_thi' || print.loai === 'so_tay'
         ? <DeThiPrintView id={print.id} onClose={() => { setPrint(null); reload() }} />
-        : print.loai === 'mt' || print.loai === 'mt_buoi'
+        : print.loai === 'mt' || print.loai === 'mt_buoi' || print.loai === 'de_test_dau_vao'   // đề test đầu vào = bản sao MT/đề thi (phần 'custom') ⇒ bộ in MT (đã có đầu trang "Kiểm tra đầu vào"); trước 14/12 rơi vào PrintView giáo trình ⇒ trang trắng
         ? <MTPrintView id={print.id} onClose={() => { setPrint(null); reload() }} />
+        : print.loai === 'bo_tro'
+        ? <BTPrintView id={print.id} onClose={() => setPrint(null)} />
         : <PrintView id={print.id} onClose={() => { setPrint(null); reload() }} />)}
 
       {hinhBan && <HinhPrintView ban={hinhBan} perHS={hinhBanPerHS} onClose={() => { setHinhBan(null); setHinhBanPerHS(undefined) }} />}
@@ -529,8 +568,10 @@ export default function KhoTaiLieuScreen() {
         ? <ETPrintView id={dlDoc.id} headless onClose={() => { setDlDoc(null); reload() }} />
         : dlDoc.loai === 'de_thi' || dlDoc.loai === 'so_tay'
         ? <DeThiPrintView id={dlDoc.id} headless onClose={() => { setDlDoc(null); reload() }} />
-        : dlDoc.loai === 'mt' || dlDoc.loai === 'mt_buoi'
+        : dlDoc.loai === 'mt' || dlDoc.loai === 'mt_buoi' || dlDoc.loai === 'de_test_dau_vao'
         ? <MTPrintView id={dlDoc.id} headless onClose={() => { setDlDoc(null); reload() }} />
+        : dlDoc.loai === 'bo_tro'
+        ? <BTPrintView id={dlDoc.id} headless onClose={() => setDlDoc(null)} />
         : <PrintView id={dlDoc.id} headless onClose={() => { setDlDoc(null); reload() }} />)}
 
       {dup && (
