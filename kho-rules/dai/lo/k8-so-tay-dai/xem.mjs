@@ -14,7 +14,7 @@ dungSoTay({
   canh: 'so-tay-nang-cao-dai-8.html',
   title: 'Sổ tay nâng cao Đại số 8',
   biaTieuDe: 'SỔ TAY NÂNG CAO ĐẠI SỐ 8',
-  biaPhu: 'Toán 8 · các bài nâng cao Đại số theo dạng của bản đồ kiến thức · bản chờ Thùy duyệt 14/12 (chưa ghi vào hệ thống)',
+  biaPhu: 'Toán 8 · các bài nâng cao Đại số theo dạng của bản đồ kiến thức · Thùy duyệt 14/12 (chưa ghi vào hệ thống)',
   hinh: HINH_K8_DAI,
   mucLuc: true,
 })
