@@ -127,10 +127,9 @@ const nGop = [...cho.values()].filter((x) => x.kieu === 'gop').length, nLoai = [
 // đề xuất chia mục của sổ tay nâng cao: theo chủ đề / chuyên đề / nhóm của bản đồ
 const cuaDang = (m) => dang.get(m.ma)
 const MUC_ST = [
-  ['Mục 1. Đa thức: rút gọn, tính giá trị, tìm đa thức', (m) => cuaDang(m)?.chu_de_id === 'NCD00153'],
-  ['Mục 2. Giá trị lớn nhất – nhỏ nhất và toán thực tế', (m) => cuaDang(m)?.chuyen_de_id === 'NCH00289' || cuaDang(m)?.nhom_id === 'NNB02448'],
-  ['Mục 3. Biến đổi biểu thức có điều kiện, xét dấu biểu thức', (m) => m.ma === 'X' || cuaDang(m)?.chuyen_de_id === 'NCH00294' || cuaDang(m)?.nhom_id === 'NNB01673'],
-  ['Mục 4. Nghiệm nguyên, số nguyên tố, số chính phương, chia hết', (m) => cuaDang(m)?.nhom_id === 'NNB01676'],
+  // Thùy 14/12: tên theo bản đồ, không tự đặt — mỗi Phần của sổ tay là MỘT chuyên đề của bản đồ (tên nguyên văn), thứ tự theo bản đồ.
+  ...[...new Map(tatCa.filter((y) => cuaDang(y.m)).map((y) => [cuaDang(y.m).chuyen_de_id, cuaDang(y.m).chuyen_de])).entries()]
+    .map(([id, ten], i) => [`Phần ${i + 1}. ${dung(ten)}`, (m) => cuaDang(m)?.chuyen_de_id === id]),
 ].map(([ten, loc]) => { const x = tatCa.filter((y) => loc(y.m)); for (const y of x) y.daXep = (y.daXep ?? 0) + 1
   return { ten, n: x.length, tb: x.filter((y) => y.b.muc === 'tb').length, db: x.filter((y) => y.b.muc === 'db').length, cn: x.filter((y) => y.b.muc === 'cn').length, ma: x.map((y) => `<a class="tro" href="#${y.b.so}">${y.b.so}</a>`).join(' ') } })
 for (const y of tatCa) if (y.daXep !== 1) bao('bài chưa vào đúng một mục sổ tay:', y.b.so, y.b.id, y.daXep ?? 0)
@@ -212,8 +211,8 @@ ${CHU_DE.filter((cd) => CHU[cd.id]).map((cd) => { const t = tk[cd.id]; return `<
 <tr><td><a href="#ngoai">D. Ngoài bản đồ</a></td><td class="so">–</td><td class="so">${dem.D}</td><td class="so">0</td><td class="so">${dem.D}</td><td class="so">0</td><td class="so">0</td><td class="so">0</td></tr>
 <tr><td>Câu đã xoá khỏi kho</td><td class="so">–</td><td class="so">3</td><td class="so">–</td><td class="so">–</td><td class="so">–</td><td class="so">–</td><td class="so">3</td></tr></table>
 
-<h3>Đề xuất chia mục của sổ tay</h3>
-<table><tr><th>Mục</th><th class="so">Số bài</th><th class="so">Tiêu biểu</th><th class="so">Đặc biệt</th><th class="so">Cân nhắc</th><th>Mã bài</th></tr>
+<h3>Chia Phần của sổ tay: mỗi Phần là một chuyên đề của bản đồ, mỗi mục là một dạng của bản đồ</h3>
+<table><tr><th>Phần</th><th class="so">Số bài</th><th class="so">Tiêu biểu</th><th class="so">Đặc biệt</th><th class="so">Cân nhắc</th><th>Mã bài</th></tr>
 ${MUC_ST.map((p) => `<tr><td>${p.ten}</td><td class="so">${p.n}</td><td class="so">${p.tb}</td><td class="so">${p.db}</td><td class="so">${p.cn}</td><td>${p.ma}</td></tr>`).join('')}</table>
 <p class="phu">Trong mỗi mục, bài đi theo thứ tự nhóm → dạng của bản đồ. Bài cùng khuôn chỉ khác số đã gộp, mỗi khuôn giữ một bài.</p>
 

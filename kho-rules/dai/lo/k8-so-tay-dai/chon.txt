@@ -24,14 +24,7 @@
 + CK47 | db | Tìm cả giá trị lớn nhất và nhỏ nhất khi biến bị chặn ($a,b\ge0$, $a+b=2$): giá trị nhỏ nhất đạt ở đầu mút.
 + CK33 | db | Bậc bốn đưa về bậc hai: ghép cặp $(x-1)(x+6)$ và $(x+2)(x+3)$ để có $(x^2+5x)^2-36$.
 @ NDB01356
-+ CK4 | tb | Hàng rào ba mặt, một mặt giáp bờ sông: $S=x(180-2x)$. Cần hình.
-= NC9 NC20 CK18 CK55 | Cùng khuôn hàng rào ba mặt; NC9 cùng số liệu với CK4, CK55 cho số tiền nên phải đổi ra $24$ m lưới.
-+ CK37 | db | Hàng rào ba mặt có thêm ràng buộc bề ngang không quá $20$ m: đỉnh nằm ngoài miền nên giá trị lớn nhất đạt ở biên.
-+ CK23 | tb | Doanh thu khi tăng giá: số phòng giảm đều theo giá.
-= NC8 CK7 CK14 NC10 | Cùng khuôn "giá tăng (giảm) thì số lượng giảm (tăng) đều"; NC8 gần như cùng đề với CK23, CK14 là bản giảm giá vé, NC10 là năng suất cây trồng.
-+ CK16 | tb | Tổng hai kích thước không đổi: diện tích lớn nhất khi thành hình vuông.
-= CK43 | Cùng khuôn (khung ảnh, chu vi $60$ cm).
-+ CK24 | db | Hình chữ nhật nội tiếp tam giác vuông cân: phải dùng hình học để viết hai cạnh theo $x$. Cần hình.
+- CK4 NC9 NC20 CK18 CK55 CK37 CK23 NC8 CK7 CK14 NC10 CK16 CK43 CK24 | Thùy 14/12: bỏ phần toán thực tế, không đưa vào sổ tay.
 - CK9 | Đề hỏi diện tích trang giấy "nhỏ nhất" nhưng với số liệu của đề diện tích chỉ có giá trị lớn nhất (lời giải trong kho đã ghi chú điều này). Không lấy.
 @ NDB00697
 + NC28 | db | Tổng của một bình phương và một giá trị tuyệt đối bằng $0$: $(x-5y)^2+|x-2|=0$.
@@ -124,12 +117,9 @@
 + CK27 | tb | Thay số $2$ bằng $abc$ để ba phân thức có cùng mẫu.
 + CK51 | cn | Cộng $am$ vào hai vế của điều kiện đầu để có $m(1+a)=am+bn+cp$; tương tự với $n$, $p$.
 + CK25 | cn | Bất đẳng thức có điều kiện $a^2+b^2=a+b$.
++ CK32 | db | $4x^2y^2-(x^2+y^2-z^2)^2$ phân tích thành bốn nhân tử; dùng bất đẳng thức tam giác để thấy cả bốn đều dương. Bản đồ không có dạng riêng cho kiểu bài này, xếp vào dạng "Biển đổi bất quy tắc theo đề bài" (Thùy 14/12: tên theo bản đồ, không tự đặt dạng).
 @ NDB04129
-+ CK3 | tb | Thể tích còn lại $x^3-x=120$: phân tích thành nhân tử để tìm cạnh. Cần hình.
-
-# ───────── Ngoài bản đồ
-@ X | Phân tích thành nhân tử rồi xét dấu từng nhân tử
-+ CK32 | db | $4x^2y^2-(x^2+y^2-z^2)^2$ phân tích thành bốn nhân tử; dùng bất đẳng thức tam giác để thấy cả bốn đều dương.
+- CK3 | Thùy 14/12: bỏ phần toán thực tế, không đưa vào sổ tay.
 
 # ───────── Loại
 @ LOAI

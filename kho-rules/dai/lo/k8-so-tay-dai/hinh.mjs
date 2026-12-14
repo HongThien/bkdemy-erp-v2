@@ -1,3 +1,4 @@
+// KHÔNG CÒN DÙNG từ 14/12: Thùy bỏ phần toán thực tế khỏi sổ tay (xem.mjs không nhập file này nữa). Giữ lại cùng da-bo-toan-thuc-te.md để lấy lại được.
 // Hình vẽ bằng code cho SỔ TAY NÂNG CAO ĐẠI SỐ 8 — bốn bài toán thực tế có hình (spec-so-tay-kien-thuc.md §4: không cắt ảnh sách).
 // Hình minh hoạ cho bài tối ưu: kích thước ghi theo ẨN của lời giải (y, x, 180 − 2y…), không phải theo đáp số.
 const XANH = '#1f3a5f', NHAT = '#9db4cc', DO = '#d1495b'

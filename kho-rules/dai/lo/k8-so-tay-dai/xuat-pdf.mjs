@@ -12,9 +12,11 @@ await xuatPdf({
   dauTrang: 'SỔ TAY NÂNG CAO  ·  ĐẠI SỐ 8',
   nhanPhan: 'Sổ tay nâng cao',
   tenPhan: [
-    'Đa thức: rút gọn, tính giá trị, tìm đa thức',
-    'Giá trị lớn nhất, nhỏ nhất và toán thực tế',
-    'Biến đổi biểu thức có điều kiện',
-    'Số nguyên: nghiệm nguyên, số nguyên tố, chia hết, số chính phương',
+    // Tên Phần = tên chuyên đề của bản đồ kiến thức lớp 8, nguyên văn (Thùy 14/12: không tự đặt tên).
+    'Rút gọn biểu thức',
+    'Các bài toán nâng cao về Đa thức',
+    'GTLN - GTNN của biểu thức',
+    'Các bài toán biến đổi đặc biệt về hằng đẳng thức',
+    'Các bài toán nâng cao về PTĐTTNT',
   ],
 })
