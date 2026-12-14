@@ -882,14 +882,15 @@ $=\dfrac{\sqrt{3}}{4}\left.\left(3x^3+12x-\dfrac{4}{x}\right)\right|_1^2$
 $=\dfrac{\sqrt{3}}{4}\cdot(46-11)=\dfrac{35\sqrt{3}}{4}\approx15{,}16$.
 Vậy thể tích khối $V$ xấp xỉ $15$.
 
-[ẢNH: T1120000002914]
+[HÌNH: c59-thiet-dien]
 
 ##VD
 Một vật có kích thước và hình dáng như hình vẽ dưới đây. Đáy là hình tròn giới hạn bởi đường tròn $x^{2}+y^{2}=16$, cắt vật bởi các mặt phẳng vuông góc với trục $Ox$ ta được thiết diện là tam giác đều. Khi đó thể tích của vật thể có dạng $\dfrac{a\sqrt{3}}{b}$ với $\dfrac{a}{b}$ là phân số tối giản. Tính $S=a+b$.
 Bài giải:
-Thiết diện tại $x$ ($-4\le x\le4$) là tam giác đều có cạnh là dây cung $2\sqrt{16-x^2}$.
-$S(x)=\dfrac{\sqrt{3}}{4}\cdot4(16-x^2)=\sqrt{3}(16-x^2)$.
-$V=\sqrt{3}\displaystyle\int_{-4}^{4}(16-x^2)\,dx$
+Đặt trục $Ox$ như Hình 1. Mặt phẳng vuông góc với $Ox$ tại điểm $H$ có hoành độ $x$ ($-4\le x\le4$) cắt đáy theo dây cung $MN$ và cắt vật theo tam giác đều $AMN$.
+Hình 2: tam giác $OHM$ vuông tại $H$, $OH=|x|$, $OM=4$ nên $HM=\sqrt{16-x^2}$, suy ra $MN=2\sqrt{16-x^2}$.
+Hình 3: tam giác đều cạnh $MN$ có $S(x)=\dfrac{\sqrt{3}}{4}MN^2=\dfrac{\sqrt{3}}{4}\cdot4(16-x^2)=\sqrt{3}(16-x^2)$.
+$V=\displaystyle\int_{-4}^{4}S(x)\,dx=\sqrt{3}\int_{-4}^{4}(16-x^2)\,dx$
 $=\sqrt{3}\left.\left(16x-\dfrac{x^3}{3}\right)\right|_{-4}^{4}=\dfrac{256\sqrt{3}}{3}$.
 Suy ra $a=256$, $b=3$.
 Vậy $S=a+b=259$.

@@ -84362,3 +84362,10 @@ Lệnh Thùy: "Hệ thống lỗi nên hôm nay mới update 1 số đề cươn
 - **Kiểm:** `hinh.mjs` 42 hình · 0 lỗi nhãn · `xem.mjs` 70 ví dụ, 0 công thức lỗi · `kiem-html` Đạt · bộ soát gãy dòng của `xuat-pdf.mjs` không báo dòng nào · dựng ảnh cả 47 trang (`pdftoppm`) xem tận mắt.
 - **Sai / sửa:** mục lục in ra "PHẦN 3. TÌM  x  . SỐ NGUYÊN" hở chữ — dòng Phần của mục lục là hàng ngang (`display:flex; gap:3mm`) nên công thức `$x$` thành một ô riêng ⇒ tiêu đề Phần 3 viết chữ thường "TÌM x." (luật ghi vào spec §6: tiêu đề Phần không viết công thức).
 - **Còn lại:** ghi ERP khi Thùy nói "ghi" (`ghi.mjs` còn gắn cứng K9 — phải tách trước).
+
+## 2026-12-14 — Sổ tay Toán 12: DEMO hình cho bài thể tích theo thiết diện (Câu 59) — chờ Thùy duyệt
+- **Thùy:** "hình của đề bài là hình thực tế, học sinh không hiểu — bài tích phân thể tích dùng thiết diện thì vẽ 3D có thiết diện + 1 hình 2D thiết diện đó và cách tính diện tích … làm demo 1 bài".
+- **Làm (Câu 59, T1120000002914 — đáy $x^2+y^2=16$, thiết diện tam giác đều):** thay ảnh đề bằng DẢI 3 HÌNH vẽ bằng code, full dòng giữa đề và lời giải: Hình 1 vật thể 3D (x ngang, y chạy chéo ra sau, z lên), vài thiết diện mờ, thiết diện $AMN$ tại $x$ tô đỏ, nét khuất đứt · Hình 2 đáy nhìn từ trên ($OH=x$, $OM=4$, $HM=\sqrt{16-x^2}$) · Hình 3 thiết diện vẽ phẳng + công thức $MN$, $AH$, $S$. Lời giải viết lại bám hình: "Đặt trục như Hình 1 … Hình 2: … Hình 3: …".
+- **Công cụ:** `kho-rules/dai/lo/k12-so-tay/hinh-thiet-dien.mjs` (mới) — nét khuất tính bằng tia từ điểm về phía người nhìn; đoạn liền cùng thấy/khuất gộp thành một nét (đoạn ngắn từng mẩu thì nét đứt hiện như liền); viền ngoài = bao lồi vì khối lồi; `data-w="100"` ⇒ hình full dòng. `kiem-html.mjs` bỏ qua hình full dòng ở luật cỡ 22–46%.
+- Bài học: lần đầu chiếu x chéo / y ngang ⇒ thiết diện quay mặt thẳng ra nhưng che hết khối, sống lưng méo — đổi sang x ngang, y chéo ra sau (kiểu SGK) mới thấy các lát xếp dọc Ox. Chữ trong dải hình co ~0,7 khi in A4 ⇒ cỡ nhãn 19–20.
+- **Còn:** Thùy duyệt mẫu ⇒ làm tiếp 15 câu còn lại của mục 2.5 theo khuôn này. Chưa ghi ERP.
