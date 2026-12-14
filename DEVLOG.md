@@ -84392,3 +84392,8 @@ Lệnh Thùy: "Hệ thống lỗi nên hôm nay mới update 1 số đề cươn
   - Hệ quả: gần như mỗi câu 2.5 một trang, PDF 71 → 76 trang.
 - Câu 63: giữ số đo gốc (22,5 · 20) trên hình 2 vì đề chỉ cho số trong ảnh. Câu 56: hình vẽ đúng theo công thức đề (đáy là đoạn thẳng), khác ảnh gốc.
 - Chưa ghi ERP.
+
+## 2026-12-14 (tối) — Sổ tay Đại số 8: SAI PHẠM VI, dựng lại chỉ còn nâng cao
+- **Sai:** Thùy: "t bảo m làm mỗi sổ tay nâng cao đại số thôi". Lượt trước tôi coi "Chuyên đề Đại số 8" là cả ba chuyên đề, kéo 246 câu cơ bản của chuyên đề ôn thi HKI vào ⇒ trang 122 bài, hơn nửa là bài nhận biết / phân tích nhân tử cơ bản, kèm 4 câu hỏi không cần.
+- **Sửa:** `chon.txt` bỏ mọi bài `ON…`; `de-xuat.mjs` lọc `cd !== 'ON'`, chỉ còn "Chuyên đề nâng cao Đại số 8" (49) + "… — Cuối kì 1" (55) = 104 câu → **65 bài đề xuất** (33 tiêu biểu · 20 đặc biệt · 12 cân nhắc), gộp 34, loại 5 (3 câu đã xoá mềm · CK9 đề lỗi · NC1 bài tìm x cơ bản lẫn trong chuyên đề nâng cao). Chia 4 mục; mục "dạng chưa có bài" chỉ còn 11 dạng thuộc các chuyên đề nâng cao của bản đồ. Trang vẫn ở `reports/so-tay-dai-k8-de-xuat.html`.
+- **Bài học:** sổ tay Đại số của một khối = sổ tay NÂNG CAO (như Phần Đại nâng cao lớp 9, sổ tay nâng cao lớp 6) — nguồn là các Chuyên đề nâng cao; chuyên đề ôn thi cơ bản không vào. Thấy nhiều tài liệu cùng tên gần giống thì chọn theo loại sổ tay các khối trước đã làm, không lấy hết.

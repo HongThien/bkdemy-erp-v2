@@ -1,7 +1,8 @@
-// Dựng trang ĐỀ XUẤT bài cho Sổ tay Đại số 8 (Thùy 14/12): bài tiêu biểu theo từng dạng của bản đồ + bài đặc biệt.
+// Dựng trang ĐỀ XUẤT bài cho Sổ tay NÂNG CAO Đại số 8 (Thùy 14/12): bài tiêu biểu theo từng dạng của bản đồ + bài đặc biệt.
+// Thùy 14/12 (sửa): chỉ làm sổ tay nâng cao ⇒ chỉ lấy hai chuyên đề nâng cao (NC, CK); chuyên đề ôn thi cơ bản (ON) có trong chup.json nhưng KHÔNG dùng.
 // Chỉ dựng HTML để duyệt — không đọc DB, không ghi DB.
 //   node kho-rules/dai/lo/k8-so-tay-dai/de-xuat.mjs
-// Nguồn: chup.json (350 câu của ba chuyên đề Đại số 8 + cây bản đồ lớp 8, chụp từ DB ngày 14/12)
+// Nguồn: chup.json (câu của các chuyên đề Đại số 8 + cây bản đồ lớp 8, chụp từ DB ngày 14/12)
 //        chon.txt  (dạng nào lấy bài nào · gộp bài nào · loại bài nào)
 import { readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -11,7 +12,9 @@ import katex from 'katex'
 const DAY = dirname(fileURLToPath(import.meta.url))
 const GOC = join(DAY, '../../../..')
 const chup = JSON.parse(readFileSync(join(DAY, 'chup.json'), 'utf8'))
+chup.cau = chup.cau.filter((c) => c.cd !== 'ON')   // chỉ bài nâng cao
 const chonTxt = readFileSync(join(DAY, 'chon.txt'), 'utf8')
+const CD_NC = new Set(['NCH00289', 'NCH00294', 'NCH00477', 'NCH00476'])   // các chuyên đề nâng cao của bản đồ
 
 let loi = 0
 const bao = (...a) => { loi++; console.error('  ✗', ...a) }
@@ -105,11 +108,12 @@ for (const cd of CHU_DE) {
   than += `<h2 id="${cd.id}">${CHU[cd.id]}. ${esc(cd.ten)} <span class="phu">${t.coBai} / ${t.dang} dạng có bài · ${t.tb + t.db + t.cn} bài đề xuất</span></h2>`
   let chuyenDe = '', nhom = ''
   for (const d of ds) {
-    if (d.chuyen_de_id !== chuyenDe) { chuyenDe = d.chuyen_de_id; than += `<h3>${esc(d.chuyen_de)}</h3>` }
-    if (d.nhom_id !== nhom) { nhom = d.nhom_id; const cung = ds.filter((x) => x.nhom_id === nhom); const thieu = cung.filter((x) => !mucTheoDang.has(x.id))
-      than += `<div class="nhom"><b>Nhóm:</b> ${dung(d.nhom)}${thieu.length ? `<span class="thieu"> · ${thieu.length === cung.length ? 'cả nhóm' : thieu.length + ' dạng'} chưa có bài trong ba chuyên đề: ${thieu.map((x) => dung(x.ten)).join('; ')}</span>` : ''}</div>` }
+    const nc = CD_NC.has(d.chuyen_de_id), co1 = (x) => mucTheoDang.has(x.id)
+    if (d.chuyen_de_id !== chuyenDe) { chuyenDe = d.chuyen_de_id; if (nc || ds.some((x) => x.chuyen_de_id === chuyenDe && co1(x))) than += `<h3>${esc(d.chuyen_de)}</h3>` }
+    if (d.nhom_id !== nhom) { nhom = d.nhom_id; const cung = ds.filter((x) => x.nhom_id === nhom); const thieu = nc ? cung.filter((x) => !co1(x)) : []
+      if (nc || cung.some(co1)) than += `<div class="nhom"><b>Nhóm:</b> ${dung(d.nhom)}${thieu.length ? `<span class="thieu"> · ${thieu.length === cung.length ? 'cả nhóm' : thieu.length + ' dạng'} chưa có bài trong hai chuyên đề: ${thieu.map((x) => dung(x.ten)).join('; ')}</span>` : ''}</div>` }
     const m = mucTheoDang.get(d.id); if (!m) continue
-    than += `<div class="dang"><div class="dt"><b>${dung(d.ten)}</b><span class="mc">${d.id}</span>${d.muc_do ? `<span class="phu nho">mức ${d.muc_do} của bản đồ</span>` : ''}<span class="phu nho">${soBai(m)} câu trong chuyên đề → ${m.bai.length} bài đề xuất</span></div>
+    than += `<div class="dang"><div class="dt"><b>${dung(d.ten)}</b><span class="mc">${d.id}</span>${d.muc_do ? `<span class="phu nho">mức ${d.muc_do} của bản đồ</span>` : ''}<span class="phu nho">${soBai(m)} câu trong hai chuyên đề → ${m.bai.length} bài đề xuất</span></div>
 <div class="db">${m.bai.map((b) => theBai(m, b)).join('')}${khoiLoai(m)}</div></div>`
   }
 }
@@ -120,30 +124,32 @@ than += `<h2 id="ngoai">D. Bài không khớp dạng nào của bản đồ <spa
 const tatCa = thuTu.flatMap((m) => m.bai.map((b) => ({ m, b, c: cau.get(b.id) })))
 const nMuc = (k) => tatCa.filter((x) => x.b.muc === k).length
 const nGop = [...cho.values()].filter((x) => x.kieu === 'gop').length, nLoai = [...cho.values()].filter((x) => x.kieu === 'loai').length
-const CD_NC = new Set(['NCH00289', 'NCH00294', 'NCH00477', 'NCH00476'])   // các chuyên đề nâng cao của bản đồ
-const laNC = (m) => m.ma === 'X' || CD_NC.has(dang.get(m.ma).chuyen_de_id)
-const phan = [['Phần 1. Đơn thức – đa thức', (m) => !laNC(m) && dang.get(m.ma).chu_de_id === 'NCD00153'], ['Phần 2. Hằng đẳng thức', (m) => !laNC(m) && dang.get(m.ma).chu_de_id === 'NCD00154'],
-  ['Phần 3. Phân tích đa thức thành nhân tử', (m) => !laNC(m) && dang.get(m.ma).chu_de_id === 'NCD00155'], ['Phần 4. Nâng cao', laNC]]
-  .map(([ten, loc]) => { const x = tatCa.filter((y) => loc(y.m)); return { ten, n: x.length, ma: x.length ? `${x[0].b.so} … ${x[x.length - 1].b.so}` : '', tb: x.filter((y) => y.b.muc === 'tb').length, db: x.filter((y) => y.b.muc === 'db').length, cn: x.filter((y) => y.b.muc === 'cn').length } })
-const dongNC = (ten, cdIds) => { const x = tatCa.filter((y) => dang.has(y.m.ma) && cdIds.includes(dang.get(y.m.ma).chuyen_de_id)); return `<tr><td>${ten}</td><td class="so">${x.length}</td><td>${x.map((y) => `<a class="tro" href="#${y.b.so}">${y.b.so}</a>`).join(' ')}</td></tr>` }
+// đề xuất chia mục của sổ tay nâng cao: theo chủ đề / chuyên đề / nhóm của bản đồ
+const cuaDang = (m) => dang.get(m.ma)
+const MUC_ST = [
+  ['Mục 1. Đa thức: rút gọn, chứng minh chia hết, lập biểu thức, tìm đa thức', (m) => cuaDang(m)?.chu_de_id === 'NCD00153'],
+  ['Mục 2. Giá trị lớn nhất – nhỏ nhất và toán thực tế', (m) => cuaDang(m)?.chuyen_de_id === 'NCH00289' || cuaDang(m)?.nhom_id === 'NNB02448'],
+  ['Mục 3. Biến đổi biểu thức có điều kiện, xét dấu biểu thức', (m) => m.ma === 'X' || cuaDang(m)?.chuyen_de_id === 'NCH00294' || cuaDang(m)?.nhom_id === 'NNB01673'],
+  ['Mục 4. Nghiệm nguyên, số nguyên tố, số chính phương, chia hết', (m) => cuaDang(m)?.nhom_id === 'NNB01676'],
+].map(([ten, loc]) => { const x = tatCa.filter((y) => loc(y.m)); for (const y of x) y.daXep = (y.daXep ?? 0) + 1
+  return { ten, n: x.length, tb: x.filter((y) => y.b.muc === 'tb').length, db: x.filter((y) => y.b.muc === 'db').length, cn: x.filter((y) => y.b.muc === 'cn').length, ma: x.map((y) => `<a class="tro" href="#${y.b.so}">${y.b.so}</a>`).join(' ') } })
+for (const y of tatCa) if (y.daXep !== 1) bao('bài chưa vào đúng một mục sổ tay:', y.b.so, y.b.id, y.daXep ?? 0)
 
-const thieuMau = thuTu.filter((m) => dang.has(m.ma) && m.bai.length && !m.bai.some((b) => b.muc === 'tb'))
 const dacBiet = tatCa.filter((x) => x.b.muc !== 'tb')
 const bangDacBiet = `<table><tr><th>Mã</th><th>Mức</th><th>Dạng của bản đồ</th><th>Đề bài</th><th>Điểm đặc biệt</th></tr>${dacBiet.map(({ m, b, c }) => `<tr><td class="hep"><a class="tro" href="#${b.so}"><b>${b.so}</b></a></td><td class="hep"><span class="muc ${b.muc}">${MUC[b.muc][0]}</span></td><td>${dung(dang.get(m.ma)?.ten ?? m.ten)}</td><td>${dung(c.nd.trim().length > 230 ? c.nd.trim().slice(0, c.nd.trim().lastIndexOf(' ', 230)) + ' …' : c.nd.trim())}</td><td>${dung(b.vi)}</td></tr>`).join('')}</table>`
 
-const nhomTrong = (cdId) => { const ds = trong.filter((d) => d.chu_de_id === cdId); const theoNhom = new Map(); for (const d of ds) (theoNhom.get(d.nhom) ?? theoNhom.set(d.nhom, []).get(d.nhom)).push(d)
-  return [...theoNhom.entries()].map(([n, x]) => `<tr><td>${dung(n)}</td><td>${x.map((d) => `${dung(d.ten)} <span class="mc">${d.id}</span>`).join('<br>')}</td></tr>`).join('') }
-const bangTrong = CHU_DE.map((cd) => { const t = tk[cd.id]; const n = t.dang - t.coBai; if (!n) return ''
-  return CHU[cd.id] ? `<h3>${esc(cd.ten)} — ${n} / ${t.dang} dạng chưa có bài</h3><table><tr><th style="width:32%">Nhóm</th><th>Dạng chưa có bài</th></tr>${nhomTrong(cd.id)}</table>`
-    : `<p><b>${esc(cd.ten)}</b> <span class="mc">${cd.id}</span> — cả ${t.dang} dạng, ba chuyên đề không có câu nào.</p>` }).join('')
+const trongNC = trong.filter((d) => CD_NC.has(d.chuyen_de_id))
+const bangTrong = (() => { const theoNhom = new Map(); for (const d of trongNC) (theoNhom.get(d.nhom) ?? theoNhom.set(d.nhom, []).get(d.nhom)).push(d)
+  return `<table><tr><th style="width:24%">Chủ đề</th><th style="width:30%">Nhóm</th><th>Dạng nâng cao chưa có bài</th></tr>${[...theoNhom.entries()].map(([n, x]) => `<tr><td>${esc(x[0].chu_de)}</td><td>${dung(n)}</td><td>${x.map((d) => `${dung(d.ten)} <span class="mc">${d.id}</span>`).join('<br>')}</td></tr>`).join('')}</table>` })()
 
 const bangKhac = `<table><tr><th>Câu</th><th>Kho đang gán</th><th>Trang này xếp vào</th><th>Ở đâu</th></tr>${khacGan.map(({ c, xep, so }) => `<tr><td class="hep">${nhanCau(c)}</td><td>${dung(dang.get(c.dang)?.ten ?? c.dang)} <span class="mc">${c.dang}</span></td><td>${dung(dang.get(xep).ten)} <span class="mc">${xep}</span></td><td class="hep">${esc(so)}</td></tr>`).join('')}</table>`
 const tro = (id) => { const c = cau.get(id); if (!c) { bao('trỏ câu không có', id); return id } return nhanCau(c) }
 const loaiChung = muc.filter((m) => m.ma === 'LOAI').map(khoiLoai).join('')
+const ctx = (s) => s.replace(/\$([^$<]+?)\$/g, (_, q) => ct(q, false))
 
 const html = `<!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sổ tay Đại số 8 — đề xuất bài theo bản đồ</title>
+<title>Sổ tay nâng cao Đại số 8 — đề xuất bài theo bản đồ</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.17.0/dist/katex.min.css">
 <style>
 :root{--muc:#1f2937;--nhat:#6b7280;--vien:#e5e7eb;--nen:#f8fafc;--xanh:#0f766e;--xanhn:#ecfdf5;--cam:#b45309;--camn:#fffbeb;--lam:#1d4ed8;--lamn:#eff6ff;--do:#b91c1c;--don:#fef2f2}
@@ -184,78 +190,58 @@ ul{margin:6px 0;padding-left:22px}li{margin:4px 0}
 @media (max-width:900px){body{padding:20px 16px 70px}nav{margin:14px -16px 0;padding:9px 16px}.dang{grid-template-columns:1fr}.dt{position:static}}
 @media print{nav{display:none}details.gop{display:none}}
 </style></head><body>
-<h1>Sổ tay Đại số 8 — đề xuất bài theo bản đồ kiến thức</h1>
-<p class="phu">Bản để Thùy duyệt · 14/12/2026 · Mới là danh sách bài. Chưa viết lời giải theo khuôn sổ tay, chưa dựng sổ tay, chưa ghi gì lên ERP. Mỗi bài đề xuất có một mã (A… B… C… D…) để Thùy trả lời "bỏ" hoặc "đổi" theo mã.</p>
-<nav><a href="#tom">1. Tóm tắt</a><a href="#NCD00153">A. Đơn thức – đa thức</a><a href="#NCD00154">B. Hằng đẳng thức</a><a href="#NCD00155">C. Phân tích thành nhân tử</a><a href="#ngoai">D. Ngoài bản đồ</a><a href="#dacbiet">2. Bài đặc biệt</a><a href="#trong">3. Dạng chưa có bài</a><a href="#thay">4. Thấy khi đọc</a></nav>
+<h1>Sổ tay nâng cao Đại số 8 — đề xuất bài theo bản đồ kiến thức</h1>
+<p class="phu">Bản để Thùy duyệt · 14/12/2026 · Chỉ bài nâng cao. Mới là danh sách bài: chưa viết lời giải theo khuôn sổ tay, chưa dựng sổ tay, chưa ghi gì lên ERP. Mỗi bài đề xuất có một mã (A… B… C… D…) để Thùy trả lời "bỏ" hoặc "đổi" theo mã.</p>
+<nav><a href="#tom">1. Tóm tắt</a><a href="#NCD00153">A. Đơn thức – đa thức</a><a href="#NCD00154">B. Hằng đẳng thức</a><a href="#NCD00155">C. Phân tích thành nhân tử</a><a href="#ngoai">D. Ngoài bản đồ</a><a href="#dacbiet">2. Bài đặc biệt</a><a href="#trong">3. Dạng nâng cao chưa có bài</a><a href="#thay">4. Thấy khi đọc</a></nav>
 
 <h2 id="tom">1. Tóm tắt</h2>
-<p><b>Đã đọc</b> ba chuyên đề Đại số 8 đang có trên ERP — ${chup.cau.length} câu, không câu nào nằm ở hai chuyên đề:</p>
+<p><b>Đã đọc</b> hai chuyên đề nâng cao Đại số 8 trên ERP — ${chup.cau.length} câu, không câu nào nằm ở cả hai chuyên đề theo mã. Chuyên đề Đại số ôn thi HKI (bài cơ bản) không dùng cho sổ tay này.</p>
 <table><tr><th>Kí hiệu</th><th>Chuyên đề</th><th class="so">Số câu</th><th>Nội dung</th></tr>
-<tr><td class="hep"><span class="ma">ON</span></td><td>${esc(TEN_CD.ON)}</td><td class="so">${chup.cau.filter((c) => c.cd === 'ON').length}</td><td>Bài cơ bản xếp sẵn theo dạng: trắc nghiệm nhận biết, hằng đẳng thức, phân tích thành nhân tử, tìm $x$. Hơn nửa là câu clone chỉ khác số.</td></tr>
-<tr><td class="hep"><span class="ma">NC</span></td><td>${esc(TEN_CD.NC)}</td><td class="so">${chup.cau.filter((c) => c.cd === 'NC').length}</td><td>Bài nâng cao lấy từ đề thi; 33 câu còn nằm ở mục "Chưa xếp chủ đề".</td></tr>
+<tr><td class="hep"><span class="ma">NC</span></td><td>${esc(TEN_CD.NC)}</td><td class="so">${chup.cau.filter((c) => c.cd === 'NC').length}</td><td>Bài nâng cao lấy từ đề thi, đề cương giữa kì; 33 câu còn nằm ở mục "Chưa xếp chủ đề".</td></tr>
 <tr><td class="hep"><span class="ma">CK</span></td><td>${esc(TEN_CD.CK)}</td><td class="so">${chup.cau.filter((c) => c.cd === 'CK').length}</td><td>Bài nâng cao của đề thi, đề cương cuối kì 1; 53 câu còn nằm ở mục "Chưa phân dạng".</td></tr></table>
-`.replace(/\$([^$]+?)\$/g, (_, q) => ct(q, false)) + `
-<p><b>Bản đồ kiến thức lớp 8</b> có ${chup.bando.length} dạng trong ${CHU_DE.length} chủ đề. Ba chuyên đề chỉ nằm trong ba chủ đề đầu (Đơn thức – đa thức, Hằng đẳng thức, Phân tích đa thức thành nhân tử). Năm chủ đề còn lại (Dữ liệu và biểu đồ, Phân thức đại số, Phương trình và hàm số bậc nhất, Xác suất, Hình chóp) không có câu nào.</p>
 <div class="luoi">
   <div class="o"><b>${tatCa.length}</b><span>bài đề xuất đưa vào sổ tay</span></div>
   <div class="o"><b>${nMuc('tb')}</b><span>bài tiêu biểu của dạng</span></div>
-  <div class="o"><b>${nMuc('db')}</b><span>bài đặc biệt (có bẫy hoặc cách làm khác bài mẫu)</span></div>
-  <div class="o"><b>${nMuc('cn')}</b><span>bài cân nhắc (khó, ít gặp)</span></div>
-  <div class="o"><b>${nGop}</b><span>câu cùng khuôn, gộp vào bài đề xuất</span></div>
-  <div class="o"><b>${nLoai}</b><span>câu loại (đã xoá, đề khuyết, đề lỗi)</span></div>
+  <div class="o"><b>${nMuc('db')}</b><span>bài đặc biệt (cách làm khác bài mẫu của dạng)</span></div>
+  <div class="o"><b>${nMuc('cn')}</b><span>bài cân nhắc (khó hơn hẳn mặt bằng đề cuối kì)</span></div>
+  <div class="o"><b>${nGop}</b><span>câu trùng hoặc cùng khuôn, gộp vào bài đề xuất</span></div>
+  <div class="o"><b>${nLoai}</b><span>câu loại (đã xoá khỏi kho, đề lỗi, bài cơ bản)</span></div>
 </div>
-<table><tr><th>Chủ đề của bản đồ</th><th class="so">Dạng</th><th class="so">Dạng có bài</th><th class="so">Câu của chuyên đề</th><th class="so">Tiêu biểu</th><th class="so">Đặc biệt</th><th class="so">Cân nhắc</th><th class="so">Gộp</th><th class="so">Loại</th></tr>
-${CHU_DE.filter((cd) => CHU[cd.id]).map((cd) => { const t = tk[cd.id]; return `<tr><td><a href="#${cd.id}">${CHU[cd.id]}. ${esc(cd.ten)}</a></td><td class="so">${t.dang}</td><td class="so">${t.coBai}</td><td class="so">${t.cau}</td><td class="so">${t.tb}</td><td class="so">${t.db}</td><td class="so">${t.cn}</td><td class="so">${t.gop}</td><td class="so">${t.loai}</td></tr>` }).join('')}
-<tr><td><a href="#ngoai">D. Ngoài bản đồ</a></td><td class="so">–</td><td class="so">–</td><td class="so">${dem.D}</td><td class="so">0</td><td class="so">${dem.D}</td><td class="so">0</td><td class="so">0</td><td class="so">0</td></tr>
-<tr><td>Câu đã xoá khỏi kho</td><td class="so">–</td><td class="so">–</td><td class="so">3</td><td class="so">–</td><td class="so">–</td><td class="so">–</td><td class="so">–</td><td class="so">3</td></tr></table>
+<table><tr><th>Chủ đề của bản đồ</th><th class="so">Dạng có bài</th><th class="so">Câu của hai chuyên đề</th><th class="so">Tiêu biểu</th><th class="so">Đặc biệt</th><th class="so">Cân nhắc</th><th class="so">Gộp</th><th class="so">Loại</th></tr>
+${CHU_DE.filter((cd) => CHU[cd.id]).map((cd) => { const t = tk[cd.id]; return `<tr><td><a href="#${cd.id}">${CHU[cd.id]}. ${esc(cd.ten)}</a></td><td class="so">${t.coBai}</td><td class="so">${t.cau}</td><td class="so">${t.tb}</td><td class="so">${t.db}</td><td class="so">${t.cn}</td><td class="so">${t.gop}</td><td class="so">${t.loai}</td></tr>` }).join('')}
+<tr><td><a href="#ngoai">D. Ngoài bản đồ</a></td><td class="so">–</td><td class="so">${dem.D}</td><td class="so">0</td><td class="so">${dem.D}</td><td class="so">0</td><td class="so">0</td><td class="so">0</td></tr>
+<tr><td>Câu đã xoá khỏi kho</td><td class="so">–</td><td class="so">3</td><td class="so">–</td><td class="so">–</td><td class="so">–</td><td class="so">–</td><td class="so">3</td></tr></table>
 
-<h3>Đề xuất chia sổ tay</h3>
-<table><tr><th>Phần</th><th class="so">Số bài</th><th class="so">Tiêu biểu</th><th class="so">Đặc biệt</th><th class="so">Cân nhắc</th><th>Gồm</th></tr>
-${phan.map((p, i) => `<tr><td>${p.ten}</td><td class="so">${p.n}</td><td class="so">${p.tb}</td><td class="so">${p.db}</td><td class="so">${p.cn}</td><td>${['Tính chất của đơn thức, đa thức · rút gọn và tính giá trị · lập biểu thức đại số', 'Bảy hằng đẳng thức · rút gọn · tính giá trị · tìm x', 'Đặt nhân tử chung · nhóm · hằng đẳng thức · tách hạng tử · tìm x', 'Ba mục, xem bảng dưới'][i]}</td></tr>`).join('')}</table>
-<table><tr><th>Mục của Phần 4</th><th class="so">Số bài</th><th>Mã</th></tr>
-${dongNC('Giá trị lớn nhất – nhỏ nhất và toán thực tế', ['NCH00289'])}
-${dongNC('Biến đổi biểu thức có điều kiện', ['NCH00294'])}
-${dongNC('Nâng cao về đa thức và phân tích thành nhân tử: nghiệm nguyên, số nguyên tố, số chính phương, chia hết, biến đổi đặc biệt', ['NCH00476', 'NCH00477'])}
-<tr><td>Ngoài bản đồ</td><td class="so">${dem.D}</td><td>${ngoai.flatMap((m) => m.bai).map((b) => `<a class="tro" href="#${b.so}">${b.so}</a>`).join(' ')}</td></tr></table>
-<p class="phu">Phần 1 – 3 đi theo đúng thứ tự chủ đề → nhóm → dạng của bản đồ. Phần 4 gom các chuyên đề nâng cao của bản đồ lại, như Phần Đại nâng cao của sổ tay lớp 9.</p>
+<h3>Đề xuất chia mục của sổ tay</h3>
+<table><tr><th>Mục</th><th class="so">Số bài</th><th class="so">Tiêu biểu</th><th class="so">Đặc biệt</th><th class="so">Cân nhắc</th><th>Mã bài</th></tr>
+${MUC_ST.map((p) => `<tr><td>${p.ten}</td><td class="so">${p.n}</td><td class="so">${p.tb}</td><td class="so">${p.db}</td><td class="so">${p.cn}</td><td>${p.ma}</td></tr>`).join('')}</table>
+<p class="phu">Trong mỗi mục, bài đi theo thứ tự nhóm → dạng của bản đồ. Bài cùng khuôn chỉ khác số đã gộp, mỗi khuôn giữ một bài.</p>
 
 <div class="hop"><b>Cần Thùy quyết</b>
 <ul>
-<li><b>Dạng chưa có bài</b> (mục 3): ${trong.filter((d) => CHU[d.chu_de_id]).length} dạng của ba chủ đề không có câu nào trong ba chuyên đề — nhiều nhất là nhóm phép toán với đơn thức, đa thức (cộng trừ, nhân, chia). Sổ tay bỏ trống các dạng này, hay tôi lấy bài từ Kho đề thi lớp 8 để bù?</li>
-<li><b>Dạng thiếu bài mẫu cơ bản</b> (cuối mục 3): ${thieuMau.length} dạng chỉ có bài đặc biệt hoặc bài khó — ví dụ giá trị lớn nhất, nhỏ nhất của biểu thức bậc hai không có bài thuần nào. Có lấy thêm bài mẫu từ Kho đề thi không?</li>
-<li><b>Nhóm nhận biết</b> (A1 – ${tatCa.filter((x) => dang.get(x.m.ma)?.chuyen_de_id === 'NCH00283').slice(-1)[0]?.b.so}): toàn câu trắc nghiệm một bước. Giữ mỗi dạng một câu như đề xuất, hay đưa cả nhóm vào khung "Kiến thức cần nhớ" và không tính là câu?</li>
-<li><b>Bài "Cân nhắc"</b> (${nMuc('cn')} bài, mục 2): khó hơn hẳn mặt bằng đề cuối kì. Lấy hết, lấy một phần hay bỏ?</li>
-<li><b>Phạm vi</b>: sổ tay này chỉ có ba chủ đề đầu. Phân thức đại số và các chủ đề sau chưa có chuyên đề nào trên ERP nên chưa đưa vào.</li>
+<li><b>Bài "Cân nhắc"</b> (${nMuc('cn')} bài, xem mục 2): lấy hết, lấy một phần hay bỏ?</li>
+<li><b>Dạng nâng cao của bản đồ chưa có bài</b> (${trongNC.length} dạng, mục 3): để trống, hay lấy thêm bài từ Kho đề thi lớp 8?</li>
 </ul></div>
 
 ${than}
 
 <h2 id="dacbiet">2. Bài đặc biệt và bài cân nhắc <span class="phu">${dacBiet.length} bài</span></h2>
-<p class="phu">Gom lại từ các mục A – D để xem một lượt. "Đặc biệt" = có bẫy hoặc cách làm khác bài mẫu của dạng. "Cân nhắc" = khó, ít gặp ở đề cuối kì.</p>
+<p class="phu">Gom lại từ các mục A – D để xem một lượt. "Đặc biệt" = cách làm khác bài mẫu của dạng. "Cân nhắc" = khó hơn hẳn mặt bằng đề cuối kì.</p>
 ${bangDacBiet}
 
-<h2 id="trong">3. Dạng của bản đồ chưa có bài <span class="phu">${trong.length} / ${chup.bando.length} dạng</span></h2>
+<h2 id="trong">3. Dạng nâng cao của bản đồ chưa có bài <span class="phu">${trongNC.length} dạng</span></h2>
+<p class="phu">Chỉ tính các chuyên đề nâng cao của bản đồ lớp 8: giá trị lớn nhất – nhỏ nhất, biến đổi đặc biệt về hằng đẳng thức, nâng cao về đa thức, nâng cao về phân tích thành nhân tử.</p>
 ${bangTrong}
-<h3>Dạng có bài nhưng chưa có bài mẫu cơ bản — ${thieuMau.length} dạng</h3>
-<p class="phu">Ba chuyên đề chỉ có bài đặc biệt hoặc bài khó cho các dạng này. Nếu sổ tay cần một bài mẫu dễ đứng trước thì phải lấy thêm từ Kho đề thi.</p>
-<table><tr><th style="width:32%">Dạng</th><th>Bài đang có</th></tr>${thieuMau.map((m) => `<tr><td>${dung(dang.get(m.ma).ten)} <span class="mc">${m.ma}</span></td><td>${m.bai.map((b) => `<a class="tro" href="#${b.so}">${b.so}</a> <span class="muc ${b.muc}">${MUC[b.muc][0]}</span>`).join(' &nbsp; ')}</td></tr>`).join('')}</table>
 
 <h2 id="thay">4. Thấy khi đọc</h2>
-<p class="phu">Chưa sửa gì trong kho và trong chuyên đề. Máy đã kiểm đáp án của 101 câu trả lời ngắn loại phân tích thành nhân tử và tìm $x$ (so đa thức, giải lại phương trình — <code>kiem-dap-an.py</code>): 96 khớp, 5 sai.</p>
-<table><tr><th style="width:21%">Câu</th><th>Vấn đề</th></tr>
-<tr><td>${tro('ON144')}</td><td>Đáp án trong kho $4x(3-x)$ sai. Đúng: $(x+2)^2-(3x-1)^2=(3-2x)(4x+1)$.</td></tr>
-<tr><td>${tro('ON123')}</td><td>Đáp án trong kho $(x+1)(x^3-x+1)$ sai (nhân lại ra $x^4+x^3-x^2+1$). Đúng: $(x-1)(x^3+2x^2+x+1)$.</td></tr>
-<tr><td>${tro('ON175')}</td><td>Đáp án trong kho $(x-1)(x^3-2x^2-x-3)$ sai. Đúng: $(x-1)(x^3-2x^2-3x-3)$.</td></tr>
-<tr><td>${tro('ON211')}</td><td>Đáp án trong kho $x=1;\\ x=7$ sai. Đúng: $x=-1;\\ x=7$.</td></tr>
-<tr><td>${tro('ON244')}</td><td>Đáp án trong kho $x=-1;\\ x=5$ sai. Đúng: $x=1;\\ x=5$.</td></tr>
-<tr><td>${tro('ON53')}</td><td>Đáp án ghi "3 đa thức" vì loại ba đơn thức ra. Theo sách giáo khoa mỗi đơn thức cũng là một đa thức, nên cả 6 biểu thức đều là đa thức.</td></tr>
-<tr><td>${tro('ON68')} ${tro('ON69')} ${tro('ON70')}</td><td>Đề khuyết: chỉ còn dãy dấu chấm và chữ "Ví dụ", không đủ dữ kiện để làm.</td></tr>
+<p class="phu">Chưa sửa gì trong kho và trong chuyên đề.</p>
+` + ctx(`<table><tr><th style="width:24%">Câu</th><th>Vấn đề</th></tr>
 <tr><td>${tro('CK9')}</td><td>Đề hỏi diện tích "nhỏ nhất" nhưng với số liệu đã cho diện tích chỉ có giá trị lớn nhất (lời giải trong kho đã ghi chú).</td></tr>
 <tr><td>${tro('NC47')}</td><td>Đề ghi "chia hết cho 16 với mọi $a,b\\in\\mathbb{R}$" — chia hết chỉ có nghĩa với số nguyên.</td></tr>
 <tr><td>${tro('NC17')} ${tro('NC35')} ${tro('NC49')}</td><td>Ba câu đã xoá khỏi kho nhưng chuyên đề nâng cao vẫn còn trỏ tới.</td></tr>
-<tr><td>Cùng một đề, hai mã</td><td>${[['ON239', 'ON241'], ['ON225', 'ON234'], ['ON227', 'ON245'], ['ON162', 'ON166'], ['ON161', 'ON168'], ['ON34', 'ON62'], ['CK35', 'CK40'], ['NC6', 'CK54']].map(([a, b]) => `${tro(a)} = ${tro(b)}`).join('<br>')}</td></tr>
-</table>
-`.replace(/\$([^$<]+?)\$/g, (_, q) => ct(q, false)) + `
+<tr><td>${tro('NC1')}</td><td>Bài tìm $x$ cơ bản nằm trong chuyên đề nâng cao.</td></tr>
+<tr><td>Cùng một đề, hai mã</td><td>${[['CK35', 'CK40'], ['NC6', 'CK54']].map(([a, b]) => `${tro(a)} = ${tro(b)}`).join('<br>')}<br>${tro('NC9')} và ${tro('CK4')} cùng số liệu, khác lời · ${tro('NC8')} và ${tro('CK23')} cùng bài, số liệu tương đương</td></tr>
+</table>`) + `
 <details class="gop" style="font-size:15px"><summary>${khacGan.length} câu trang này xếp vào dạng khác với dạng đang gán trong kho</summary>${bangKhac}</details>
 <h3>Câu loại vì đã xoá khỏi kho</h3>
 <div class="db">${loaiChung}</div>
@@ -264,6 +250,6 @@ ${bangTrong}
 const ra = join(GOC, 'reports/so-tay-dai-k8-de-xuat.html')
 writeFileSync(ra, html)
 console.log(`${chup.cau.length} câu → ${tatCa.length} bài đề xuất (${nMuc('tb')} tiêu biểu · ${nMuc('db')} đặc biệt · ${nMuc('cn')} cân nhắc) · gộp ${nGop} · loại ${nLoai}`)
-console.log(`dạng có bài ${mucTheoDang.size} · dạng chưa có bài ${trong.length} · xếp khác kho ${khacGan.length} · ${loi} lỗi`)
+console.log(`dạng có bài ${mucTheoDang.size} · dạng nâng cao chưa có bài ${trongNC.length} · xếp khác kho ${khacGan.length} · ${loi} lỗi`)
 console.log('→', ra, `(${Math.round(html.length / 1024)} KB)`)
 if (loi) process.exit(1)
