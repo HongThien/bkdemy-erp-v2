@@ -84481,3 +84481,9 @@ Lệnh Thùy: "Hệ thống lỗi nên hôm nay mới update 1 số đề cươn
 - **PDF:** `reports/So-tay-kien-thuc-Toan-7-v2.pdf` — tên mới vì `So-tay-kien-thuc-Toan-7.pdf` (bản 42 câu Hình) đang mở trên máy Thùy, không ghi đè được; bản cũ còn trong repo, chưa xoá.
 - **Luật ghi lại:** `spec-so-tay-kien-thuc.md` §4 — một câu chỉ một lệnh "Chứng minh"; đề `##VD` có từ hai chữ "chứng minh" là phải tách.
 - **Còn mở:** chưa ghi ERP (chờ Thùy nói "ghi"). Bài gốc HHC021964 trong kho vẫn là một bài ba ý a, b, c — không đụng.
+
+## 2026-12-14 (tối) — Sổ tay nâng cao Toán 6: Thùy bỏ ba mục vừa thêm
+- **Thùy:** "bỏ cái 2.6, 4.5, 2.3 đi".
+- **Làm:** bỏ khỏi nguồn md ba mục (mỗi mục 2 câu): 2.3 Tích các số tự nhiên liên tiếp · 2.6 Tìm số để biểu thức là số chính phương · 4.5 Giá trị lớn nhất, giá trị nhỏ nhất. Đánh lại số: 2.4 → 2.3 (biểu thức chia hết cho biểu thức), 2.5 → 2.4 (số chính phương và số dư). Tiêu đề Phần 4 về như cũ "Tìm số tự nhiên, số nguyên thoả mãn đẳng thức". Còn **47 câu, 16 mục** (17 câu thêm so với bản 30 câu, 12 câu từ ba đề cương mới).
+- **Kiểm:** `xem.mjs` 0 công thức lỗi · `kiem-html.mjs` Đạt · PDF `reports/So-tay-nang-cao-Toan-6-bo-sung-14-12.pdf` xuất lại, 28 trang, 0 công thức gãy dòng. Chưa ghi ERP.
+- **Ghi nhớ:** ba dạng này (NDB01368 · NDB01369 · NDB03050 · NDB01335 và bài hiệu hai tổng) không đưa lại vào sổ tay nâng cao 6 nếu Thùy không yêu cầu.

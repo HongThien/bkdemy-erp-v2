@@ -253,38 +253,7 @@ Bước 2: $b\ \vdots\ 2021$
 - $5.(13a+8b)-13.(5a+3b)=65a+40b-65a-39b=b$ $\Rightarrow b\ \vdots\ 2021$
 Vậy $a$ và $b$ cùng chia hết cho $2021$.
 
-### 2.3. Tích các số tự nhiên liên tiếp
-
-##TC
-Trong hai số tự nhiên liên tiếp có một số chia hết cho $2$; trong ba số tự nhiên liên tiếp có một số chia hết cho $3$.
-$a\ \vdots\ m$, $a\ \vdots\ n$, $\text{ƯCLN}(m,n)=1$ $\Rightarrow a\ \vdots\ m.n$.
-Cách dùng: tách số chia thành tích hai số nguyên tố cùng nhau rồi chứng minh chia hết cho từng số. Tổng các tích liên tiếp thì nhóm hai số hạng có thừa số chung.
-
-##VD
-Cho $p$ là số nguyên tố lớn hơn 3. Chứng minh: $(p-1).(p+1)$ chia hết cho 24.
-Bài giải:
-Bước 1: $(p-1).(p+1)\ \vdots\ 8$
-- $p>3$ là số nguyên tố $\Rightarrow p$ lẻ $\Rightarrow p-1$, $p+1$ là hai số chẵn liên tiếp
-- Trong hai số chẵn liên tiếp có một số chia hết cho $4$ $\Rightarrow (p-1).(p+1)\ \vdots\ 2.4$
-Bước 2: $(p-1).(p+1)\ \vdots\ 3$
-- $p-1$, $p$, $p+1$ là ba số tự nhiên liên tiếp nên có một số chia hết cho $3$
-- $p$ không chia hết cho $3$ $\Rightarrow (p-1).(p+1)\ \vdots\ 3$
-- $\text{ƯCLN}(8,3)=1$ $\Rightarrow (p-1).(p+1)\ \vdots\ 8.3$
-Vậy $(p-1).(p+1)$ chia hết cho $24$.
-
-##VD
-Cho $S=1.2+2.3+3.4+\dots+2025.2026$. Chứng minh $S+2$ chia hết cho 4.
-Bài giải:
-Bước 1: Nhóm hai số hạng liên tiếp
-- $S$ có $2025$ số hạng $\Rightarrow$ được $1012$ nhóm, còn lại số hạng $2025.2026$
-- $1.2+2.3=2.(1+3)$; $3.4+4.5=4.(3+5)$; $\dots$; $2023.2024+2024.2025=2024.(2023+2025)$
-- Mỗi nhóm là tích của một số chẵn với tổng hai số lẻ (cũng là số chẵn) nên chia hết cho $4$
-Bước 2: Phần còn lại
-- $2025.2026+2=2024.2026+2026+2=2024.2026+2028$
-- $2024=4.506$, $2028=4.507$ $\Rightarrow (2025.2026+2)\ \vdots\ 4$
-Vậy $S+2$ chia hết cho $4$.
-
-### 2.4. Tìm số để biểu thức này chia hết cho biểu thức kia
+### 2.3. Tìm số để biểu thức này chia hết cho biểu thức kia
 
 ##TC
 $A\ \vdots\ B$, $k.B\ \vdots\ B$ $\Rightarrow (A-k.B)\ \vdots\ B$.
@@ -333,7 +302,7 @@ Bước 2: Tìm $n$
 - $n-1\in\text{Ư}(4)=\{-4;-2;-1;1;2;4\}$
 Vậy $n\in\{-3;-1;0;2;3;5\}$.
 
-### 2.5. Số chính phương và số dư
+### 2.4. Số chính phương và số dư
 
 ##TC
 Số chính phương chia cho $4$ chỉ dư $0$ hoặc $1$: $(2k)^2=4k^2$, $(2k+1)^2=4k.(k+1)+1$.
@@ -366,35 +335,6 @@ Bước 2: $M$ không là số chính phương
 - $M=5+5^2.(1+5+\dots+5^{78})$ $\Rightarrow M$ chia cho $25$ dư $5$
 - Số chính phương chia hết cho $5$ thì chia hết cho $25$; mà $M$ không chia hết cho $25$
 Vậy $M$ chia hết cho $6$ và $M$ không là số chính phương.
-
-### 2.6. Tìm số để biểu thức là số chính phương
-
-##TC
-Số chính phương là bình phương của một số tự nhiên: $0;1;4;9;16;25;\dots$
-Cách dùng: giới hạn biểu thức trong một khoảng rồi liệt kê các số chính phương trong khoảng đó. Hoặc đặt biểu thức bằng $k^2$ rồi đưa về tích hai số bằng một số.
-
-##VD
-Tìm số tự nhiên $n$ có hai chữ số biết rằng $2n+1$ và $3n+1$ đều là các số chính phương.
-Bài giải:
-Bước 1: Các giá trị của $2n+1$
-- $10\le n\le99$ $\Rightarrow 21\le2n+1\le199$
-- $2n+1$ là số chính phương lẻ $\Rightarrow 2n+1\in\{25;49;81;121;169\}$ $\Rightarrow n\in\{12;24;40;60;84\}$
-Bước 2: Chọn $n$ để $3n+1$ là số chính phương
-- $3n+1$ lần lượt bằng $37$; $73$; $121$; $181$; $253$
-- Chỉ có $121=11^2$ là số chính phương $\Rightarrow n=40$
-Vậy $n=40$.
-
-##VD
-Tìm số nguyên $n$ sao cho $n^2+7$ là số chính phương.
-Bài giải:
-Bước 1: Đưa về tích
-- $n^2+7=k^2$ với $k\in\mathbb{N}$ $\Rightarrow k^2-n^2=7$
-- $(k-n).(k+n)=k^2+k.n-n.k-n^2=k^2-n^2$ $\Rightarrow (k-n).(k+n)=7$
-Bước 2: Xét các trường hợp
-- Tích hai số bằng $7>0$, tổng hai số bằng $2k\ge0$ $\Rightarrow$ hai số cùng dương
-- $k-n=1$, $k+n=7$ $\Rightarrow k=4$, $n=3$
-- $k-n=7$, $k+n=1$ $\Rightarrow k=4$, $n=-3$
-Vậy $n=3$ hoặc $n=-3$.
 
 # PHẦN 3. SỐ NGUYÊN TỐ
 
@@ -581,7 +521,7 @@ Bước 2: Thử $n\in\{0;1;2;3\}$
 - $n=3$: $p=1.7=7$ là số nguyên tố (nhận)
 Vậy $n=1$ hoặc $n=3$.
 
-# PHẦN 4. TÌM SỐ THOẢ MÃN ĐẲNG THỨC. TỔNG, GIÁ TRỊ LỚN NHẤT, NHỎ NHẤT
+# PHẦN 4. TÌM SỐ TỰ NHIÊN, SỐ NGUYÊN THOẢ MÃN ĐẲNG THỨC
 
 ### 4.1. Đẳng thức chứa luỹ thừa
 
@@ -687,30 +627,3 @@ Bước 1: Chia nhóm
 Bước 2: Tính tổng
 - $1-2-3+4=0$, $5-6-7+8=0$; mỗi nhóm đều bằng $0$
 Vậy $B=0$.
-
-### 4.5. Giá trị lớn nhất, giá trị nhỏ nhất
-
-##TC
-Bình phương của một số nguyên luôn lớn hơn hoặc bằng $0$; bằng $0$ khi số đó bằng $0$.
-Cách dùng: biểu thức bằng một bình phương cộng với một số thì giá trị nhỏ nhất bằng số đó.
-Hiệu của hai tổng lớn nhất khi tổng bị trừ lớn nhất và tổng trừ nhỏ nhất; nhỏ nhất thì ngược lại.
-
-##VD
-Tìm giá trị nhỏ nhất của biểu thức: $C=(x-5)^2+10$.
-Bài giải:
-Bước 1: $C\ge10$
-- $(x-5)^2\ge0$ với mọi $x$ $\Rightarrow (x-5)^2+10\ge10$
-Bước 2: Dấu bằng
-- $C=10$ khi $(x-5)^2=0$ $\Rightarrow x-5=0$ $\Rightarrow x=5$
-Vậy giá trị nhỏ nhất của $C$ là $10$, đạt khi $x=5$.
-
-##VD
-Cho 5 số nguyên $a$, $b$, $c$, $d$, $e$ là các số nguyên khác nhau từ 1 đến 2021 và $A=(a+b)-(c+d+e)$. Tìm giá trị lớn nhất và giá trị nhỏ nhất của $A$.
-Bài giải:
-Bước 1: Giá trị lớn nhất
-- $a+b\le2021+2020=4041$, $c+d+e\ge1+2+3=6$ $\Rightarrow A\le4041-6=4035$
-- $A=4035$ khi $a$, $b$ là $2021$, $2020$ và $c$, $d$, $e$ là $1$, $2$, $3$
-Bước 2: Giá trị nhỏ nhất
-- $a+b\ge1+2=3$, $c+d+e\le2021+2020+2019=6060$ $\Rightarrow A\ge3-6060=-6057$
-- $A=-6057$ khi $a$, $b$ là $1$, $2$ và $c$, $d$, $e$ là $2021$, $2020$, $2019$
-Vậy giá trị lớn nhất của $A$ là $4035$, giá trị nhỏ nhất của $A$ là $-6057$.
