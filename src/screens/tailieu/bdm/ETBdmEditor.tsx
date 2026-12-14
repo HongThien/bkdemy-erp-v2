@@ -18,7 +18,7 @@
 //   ('khtn', kho khtn_cau_hoi); hàm fn_tl_bdm_* đi theo môn (mig 202611031655). Lá ET cũ KHTN vẫn chạy song song.
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
-  createET, updateET, getETMoiByBuoi, getTaiLieuFull, coKhoHinh, setETCaus, getETByBuoi, fetchCausCuaTaiLieu, maET, ET_FORMS, etFormOf, etGroupOf, etDongCaBai, etChiaDong, sortETCaus,
+  createET, updateET, getETMoiByBuoi, getTaiLieuFull, coKhoHinh, setETCaus, getETByBuoi, fetchCausCuaTaiLieu, maET, ET_FORMS, etFormOf, etGroupOf, etDongCaBai, etChiaDong, etYChungBai, sortETCaus,
   type CauHinh, type ETForm as ETFormKind, type TaiLieuFull,
 } from '../../../lib/tailieu'
 import { oTrongMaDe, usedMoiDe as usedMoiDeLib, setVarInCh } from '../../../lib/made'
@@ -332,12 +332,21 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
   // ── 3 mã đề — tính ở DB ──
   const baseRows = () => rows.filter((r) => r.maCau && r.db).map((r) => ({ maDang: r.db!, maCau: r.maCau! }))
   async function tinhMaDe(chGoc: CauHinh, bank: Record<string, CauHoi>): Promise<CauHinh> {
-    const base = baseRows().map((b) => ({ ma_cau: b.maCau, dang_bai: b.maDang, form: bank[b.maCau] ? etFormOf(bank[b.maCau], chGoc) : 'tra_loi_ngan' }))
+    const rs = baseRows()
+    const base = rs.map((b) => ({ ma_cau: b.maCau, dang_bai: b.maDang, form: bank[b.maCau] ? etFormOf(bank[b.maCau], chGoc) : 'tra_loi_ngan' }))
     const kq = await etMaDe(khoi, base)
-    for (const b of baseRows()) ghiNh(kq.etMaDe[b.maCau] ?? [], b.maDang)   // đề 2/3 cùng dạng bài ⇒ cùng nhánh với câu gốc
-    await napNoiDung(Object.values(kq.etMaDe).flat().filter((m): m is string => !!m), bank)
-    return { ...chGoc, etMaDe: kq.etMaDe, etFormByCau: { ...(chGoc.etFormByCau ?? {}), ...kq.etFormByCau } }
+    // ⭐ Bài Hình–Học nhiều ý: 3 mã đề DÙNG CHUNG một bài (Thùy 14/12 "làm như MT") — đề 2 / 3 của mỗi ý = chính ý đó, bỏ câu DB vừa chọn cho ý.
+    //   Vẫn gửi các ý lên DB để hàm coi chúng là câu đã dùng (không lấy ý của bài này làm đề 2 / 3 cho câu khác cùng dạng bài).
+    const chung = etYChungBai(rs.map((b) => bank[b.maCau]).filter((c): c is CauHoi => !!c))
+    const etm: Record<string, string[]> = { ...kq.etMaDe }
+    for (const m of chung) etm[m] = [m, m]
+    const dung = new Set([...rs.map((b) => b.maCau), ...Object.values(etm).flat()])
+    for (const b of rs) ghiNh(etm[b.maCau] ?? [], b.maDang)   // đề 2/3 cùng dạng bài ⇒ cùng nhánh với câu gốc
+    await napNoiDung(Object.values(etm).flat().filter((m): m is string => !!m), bank)
+    return { ...chGoc, etMaDe: etm, etFormByCau: { ...(chGoc.etFormByCau ?? {}), ...Object.fromEntries(Object.entries(kq.etFormByCau).filter(([m]) => dung.has(m))) } }
   }
+  // Thẻ bài nhiều ý của ET lưu TRƯỚC 14/12 (đề 2 / 3 còn đổi theo từng ý): một nút đưa cả bài về "3 mã đề dùng chung", không phải sinh lại cả đề.
+  const dungChungBai = (maY: string[]) => setCh((c) => ({ ...c, etMaDe: { ...(c.etMaDe ?? {}), ...Object.fromEntries(maY.map((m) => [m, [m, m]])) } }))
   // Mã đề 2/3 của bài Hình (khuôn MT): bài kho ⇒ bài kho khác cùng mô hình, cùng số ý; chuỗi ⇒ bản khác cùng node.
   //   Thiếu bản khác ⇒ dùng lại bài gốc (Thùy 24/08 — không để trống chặn in). chiThieu = chỉ bài chưa có mã đề.
   async function tinhMaDeHinh(h: EtHinh, chiThieu: boolean): Promise<EtHinh> {
@@ -547,7 +556,7 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
     return { dau, sau }
   })()
   const cuoiKhoi = (i: number) => khoiY.dau.get(i) ?? i
-  // 1 dòng "Mã đề 2 / 3" của câu gốc c. Bài nhiều ý: nhan = "a)" — đề 2/3 vẫn đổi theo TỪNG ý, hiện ý thay thuộc bài nào.
+  // 1 dòng "Mã đề 2 / 3" của câu gốc c. Bài nhiều ý: nhan = "a)" — chỉ còn hiện cho ET lưu trước 14/12 (đề 2/3 đổi theo TỪNG ý), kèm ý thay thuộc bài nào.
   const hangMaDe = (c: CauHoi, db: string | null, v: number, nhan?: string) => {
     const vm = ch.etMaDe?.[c.ma_cau]?.[v] ?? null
     const vc = vm ? cau[vm] : null
@@ -576,6 +585,9 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
     const formOpts = ET_FORMS.filter((f) => f.v !== 'trac_nghiem' || ys.every((y) => !!(y.c.lua_chon && y.c.lua_chon.length)))
     const cheDo = ch.hinhCheDoByCau?.[dau.ma_cau] ?? 'hien'
     const soDong = etDongCaBai(ch, mas)   // tổng dòng các ý — ET cũ đặt dòng từng ý thì hiện đúng tổng đó
+    // 3 mã đề dùng chung bài (Thùy 14/12 "làm như MT"): đề 2 / 3 của mọi ý = chính ý đó. ET lưu trước đó còn đổi theo từng ý ⇒ hiện từng ý + nút đưa về chung.
+    const chungDe = mas.every((m) => { const a = ch.etMaDe?.[m]; return !!a && a[0] === m && a[1] === m })
+    const coDe = mas.some((m) => !!ch.etMaDe?.[m])
     return (
       <div key={`bai:${dau.bai_y}:${i}`} className="rounded-xl border border-slate-200 border-l-4 border-l-amber-300 bg-white p-3">
         <div className="flex flex-wrap items-center gap-2">
@@ -644,8 +656,21 @@ export default function ETBdmEditor({ et, onClose }: { et?: ETView; onClose?: ()
             </div>
           </div>
         </div>
-        <div className="ml-8 mt-2 space-y-1 border-t border-dashed border-slate-100 pt-2">
-          {ys.flatMap(({ c: y }) => [0, 1].map((v) => hangMaDe(y, r.db, v, `${y.nhan_y})`)))}
+        <div className="ml-8 mt-2 space-y-1 border-t border-dashed border-slate-100 pt-2 text-[12px]">
+          {chungDe ? (
+            <div className="flex items-center gap-2">
+              <span className="shrink-0 rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-500">Mã đề 2 · 3</span>
+              <span className="text-slate-600">dùng chung bài này — ba mã đề cùng một bài, cùng các ý</span>
+            </div>
+          ) : coDe ? (<>
+            {ys.flatMap(({ c: y }) => [0, 1].map((v) => hangMaDe(y, r.db, v, `${y.nhan_y})`)))}
+            <div className="flex flex-wrap items-center gap-2 pt-1">
+              <span className="text-amber-700">Đề 2 · 3 đang đổi theo từng ý ⇒ các ý rơi vào bài khác nhau, phiếu in thành câu rời.</span>
+              <button onClick={() => dungChungBai(mas)} className="shrink-0 rounded-md border border-violet-300 bg-violet-50 px-2 py-0.5 text-[11px] font-medium text-violet-700 hover:border-violet-500">Dùng chung bài này cho 3 mã đề</button>
+            </div>
+          </>) : (
+            <span className="text-amber-700">Mã đề 2 · 3: chưa sinh — bấm 🎲 Sinh đề 2 &amp; 3 hoặc Lưu ET (bài nhiều ý: ba mã đề dùng chung bài này)</span>
+          )}
         </div>
       </div>
     )

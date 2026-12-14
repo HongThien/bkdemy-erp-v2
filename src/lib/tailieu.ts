@@ -330,6 +330,14 @@ export function etChiaDong(maY: string[], n: number): Record<string, number> {
   const k = maY.length, moi = Math.floor(n / k), du = n % k
   return Object.fromEntries(maY.map((m, i) => [m, moi + (i >= k - du ? 1 : 0)]))
 }
+// ⭐ ET — bài Hình–Học nhiều ý: 3 MÃ ĐỀ DÙNG CHUNG MỘT BÀI (Thùy 14/12 "làm như MT" — MT đã vậy từ 26/11). Trả mã các ý thuộc bài có
+// ≥ 2 ý trong đề: đề 2 / 3 của mỗi ý đó = chính nó (`etMaDe[ma] = [ma, ma]`). Vì sao: `fn_tl_bdm_et_ma_de` thay TỪNG ý bằng một câu khác cùng
+// bài học ⇒ ý a / b / c của đề 2 / 3 rơi vào các bài khác nhau, bản in không gom được, phiếu ra ba câu rời. Ý đứng một mình vẫn đổi câu như cũ.
+export function etYChungBai(caus: { ma_cau: string; bai_y?: string | null }[]): Set<string> {
+  const soY = new Map<string, number>()
+  for (const c of caus) if (c.bai_y) soY.set(c.bai_y, (soY.get(c.bai_y) ?? 0) + 1)
+  return new Set(caus.filter((c) => !!c.bai_y && soY.get(c.bai_y)! >= 2).map((c) => c.ma_cau))
+}
 // file_url = link PDF public (bucket 'kho-tailieu') của bản export GẦN NHẤT — ghi đè mỗi lần "🔗 Lấy link" (uploadPagesAsLink, PrintView.tsx). "🖨 In / Xuất PDF" giờ dùng native window.print(), không upload.
 // stt_lop = SỐ BUỔI CỦA LỚP (1,2,3…) cho doc vận hành bám (lop_id, ngay) — xem §"Bộ giáo trình riêng
 // của lớp" phía dưới. NULL với master/ET/đề thi (không thuộc lớp nào).
