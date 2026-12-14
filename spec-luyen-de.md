@@ -2,7 +2,7 @@
 
 > **⭐⭐ Trạng thái 14/12/2026 — Thùy ĐỔI LOGIC (§0a): BỎ "giai đoạn luyện đề" của lớp. ĐỌC §0a TRƯỚC — chỗ nào bên dưới trái §0a thì §0a đúng.**
 > Bản 04–05/12 đã build đủ và nằm ở main, nhưng mọi thứ gác sau công tắc giai đoạn mà **0 / 77 lớp bật** ⇒ không ai dùng được. Đợt đổi 14/12 làm 5 bước (§0a.3);
-> **đã xong: bước 1 (Kho tài liệu chia tab) · bước 2 (giao bài tập bổ trợ cho MỌI em, Hồ sơ hai khối song song — mig `202612141750`) · bước 3 (ô "hiện trên app học sinh" + in phiếu giấy, §6.5 — mig `202612141921`) · bước 4 phần MỞ (làm cả đề cho mọi lớp theo từng lượt giao, nút Giai đoạn đã gỡ khỏi màn Lớp — mig `202612141941`). Bước 4 phần GỠ cột / bảng / hàm giai đoạn: đã liệt kê, chờ Thùy gật (Luật xoá). Bước 5 CHƯA build.**
+> **đã xong: bước 1 (Kho tài liệu chia tab) · bước 2 (giao bài tập bổ trợ cho MỌI em, Hồ sơ hai khối song song — mig `202612141750`) · bước 3 (ô "hiện trên app học sinh" + in phiếu giấy, §6.5 — mig `202612141921`) · bước 4 phần MỞ (làm cả đề cho mọi lớp theo từng lượt giao, nút Giai đoạn đã gỡ khỏi màn Lớp — mig `202612141941`). Bước 4 phần XOÁ: Thùy gật 14/12 "Gật, xoá đi" — cột `lop.giai_doan`, bảng `lop_giai_doan_log`, trigger và 3 hàm giai đoạn đã xoá khỏi DB (mig `202612142058`). Bước 5 CHƯA build.**
 > Nguồn: Thùy nêu đích + trả lời ba vòng hỏi ngày 04/12 (bảng §14). Chỗ CTO tự suy ghi ở §12; chỗ còn chờ Thùy ở §13.
 > Mockup: `mockups/luyen-de-k12.html` (5 màn: làm đề — tô trả lời ngắn · Bài tập bổ trợ · màn chính + Luyện đề · trợ giảng · khối thêm ở Hồ sơ).
 > Spec liên quan — **không chép lại, lệch thì spec đó đúng cho phần của nó**: đề thi / giao đề / phát hành `spec-builder.md` §8, §10 ·
@@ -41,7 +41,7 @@
 | Mục | Còn đúng không |
 |---|---|
 | §0 vòng lặp làm đề → lộ phần yếu → giao bài tập | Còn — nhưng không gắn với "giai đoạn"; bài tập bổ trợ là giao thêm, đứng cạnh L1–L4 chứ không thay |
-| §1 Lớp ở giai đoạn luyện đề | **BỎ.** Cột `lop.giai_doan`, bảng `lop_giai_doan_log`, hàm `fn_lop_giai_doan_dat` / `_bt_lop_luyen_de`, nút Giai đoạn ở màn Lớp : **từ 14/12 không hàm nghiệp vụ nào đọc nữa, nút Giai đoạn đã gỡ khỏi màn Lớp**; các thứ này còn nằm trong DB tới khi Thùy gật xoá (Luật xoá) |
+| §1 Lớp ở giai đoạn luyện đề | **BỎ.** Cột `lop.giai_doan`, bảng `lop_giai_doan_log`, hàm `fn_lop_giai_doan_dat` / `_bt_lop_luyen_de`, nút Giai đoạn ở màn Lớp : **ĐÃ XOÁ khỏi DB 14/12** (Thùy "Gật, xoá đi" — mig `202612142058`, không CASCADE; lúc xoá 77 / 77 lớp = `hoc`, sổ vết 0 dòng); nút Giai đoạn đã gỡ khỏi màn Lớp. `lop` còn 14 cột, không còn trigger nào |
 | §2–§5 làm đề, tấm tô, đo | Còn — "chỉ lớp luyện đề mới giao được" **đã bỏ 14/12**: lớp nào cũng giao được, chọn ở từng lượt giao (§2) |
 | §6 Bài tập bổ trợ | Còn, trừ §6.1 (đã viết lại bên dưới) |
 | §7 Buổi bổ trợ của lớp | **Đổi ở bước 5** (cố định, mặc định cả lớp đi). Tới lúc đó khung cũ không đặt mới được trên màn |
@@ -57,7 +57,7 @@
 | 1 | Kho tài liệu → 6 tab nhóm, tab Bổ trợ (L1–L4) xem + in lại phiếu ca theo ngày | ✅ 14/12 |
 | 2 | Giao bài tập bổ trợ cho mọi em (`fn_bt_giao_bai_tap` bỏ cổng giai đoạn; `fn_bt_chot` bỏ chặn; `fn_bt_ket_luan` bỏ nhánh riêng; `_ho_so_ngay` bỏ cờ `luyen_de`; `fn_bt_nhom_treo_lop` lọc lớp theo "có bài tập") + Hồ sơ hai khối song song | ✅ 14/12 — mig `202612141750` |
 | 3 | Ô "hiện trên app học sinh" + in phiếu bài tập (phiếu giấy = lô luyện chưa làm kế tiếp của từng dạng, đúng lô em gặp trên app; giấy không chấm; tắt ô ⇒ chỉ phiếu giấy, không treo) — §6.5 | ✅ 14/12 — mig `202612141921` |
-| 4 | Giao "làm cả đề" cho mọi lớp; gỡ nút Giai đoạn + cột / bảng / hàm giai đoạn (Luật xoá) | ✅ 14/12 phần mở + gỡ nút — mig `202612141941` · ⏳ xoá cột `lop.giai_doan`, bảng `lop_giai_doan_log`, trigger `lop_giai_doan_vet`, hàm `fn_lop_giai_doan_dat` · `_lop_giai_doan_tg` · `_bt_lop_luyen_de`: chờ Thùy gật |
+| 4 | Giao "làm cả đề" cho mọi lớp; gỡ nút Giai đoạn + cột / bảng / hàm giai đoạn (Luật xoá) | ✅ 14/12 phần mở + gỡ nút — mig `202612141941` · ✅ 14/12 xoá cột `lop.giai_doan` + CHECK, bảng `lop_giai_doan_log`, trigger `lop_giai_doan_vet`, hàm `fn_lop_giai_doan_dat` · `_lop_giai_doan_tg` · `_bt_lop_luyen_de` — mig `202612142058` (Thùy "Gật, xoá đi") |
 | 5 | Ca bổ trợ cố định của lớp: mặc định cả lớp đi, đánh dấu vắng, in bài tập cả lớp | chờ lệnh |
 
 ## 0. Đích
@@ -80,7 +80,7 @@ Ba thứ khác các lớp còn lại: **(1)** tài liệu trên lớp là đề 
 
 ## 1. "Lớp ở giai đoạn luyện đề"
 
-> ⛔ **BỎ 14/12 (§0a).** Mục này là luật 04/12, giữ để hiểu code / DB còn sót tới bước 4. Không thiết kế gì mới dựa vào `lop.giai_doan`.
+> ⛔ **BỎ 14/12 (§0a).** Mục này là luật 04/12, giữ làm lịch sử. Cột `lop.giai_doan`, sổ vết và các hàm nêu trong mục này (cả ở §14 mục (1), (8)) **không còn trong DB** từ mig `202612142058`.
 
 - Là **thuộc tính của LỚP** (lớp × môn), không phải của khối: hôm nay là 12A1 · 12B1 · 12C1 môn Toán (16 em đang học, đo 04/12). Lớp khác, khối khác, môn khác bật được y như vậy — code không có chỗ nào so `khối = 12` (CLAUDE.md §1.6 symmetry).
 - Bật / tắt do trưởng khối (hoặc trưởng bộ môn) làm trên màn; mỗi lần đổi có vết (ai · lúc nào) do trigger ghi.
