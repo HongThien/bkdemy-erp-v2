@@ -56,9 +56,9 @@ export type CaLs = {
 export type GhiChuHoSo = { id: string; at: string; nguon: NguonGhiChu; noi_dung: string; nguoi: string | null }
 export type HoSoNgay = {
   khoi: string | null; quyen_chot: boolean
-  luyen_de?: boolean        // lớp của em ở giai đoạn luyện đề ⇒ bổ trợ = BÀI TẬP tự làm (spec-luyen-de §6), không xếp ca
-  bai_tap?: BaiTapDs        // nhóm đang treo + đã xong 14 ngày (mig 202612042141)
-  ket_luan: { at: string; kieu: KieuKetLuan; nguoi: string | null; ghi_chu: string; hom_nay: boolean } | null
+  bai_tap?: BaiTapDs        // bài tập bổ trợ (giao thêm) của em: nhóm đang treo + đã xong 14 ngày — MỌI em, song song với ke_hoach (Thùy 14/12, mig 202612141750)
+  // hinh_thuc: 'tu_lam' = kết luận của đường bài tập (giao / huỷ nhóm) · 'ca' = của bổ trợ L1–L4
+  ket_luan: { at: string; kieu: KieuKetLuan; hinh_thuc?: 'ca' | 'tu_lam'; nguoi: string | null; ghi_chu: string; hom_nay: boolean } | null
   xem: { at: string; kieu: KieuKetLuan | 'xem'; nguoi: string | null; hom_nay: boolean } | null   // lần XEM (mở hồ sơ) / kết luận gần nhất — mốc "đã xem" (mig 202612041442)
   moi_tu: string | null            // ngày của hoạt động sớm nhất chưa xem — null = không có việc tồn
   su_kien: SuKienNgay[]            // 7 ngày (Thùy 04/12 "tối đa 1 tuần"), mới nhất trước; moi = xảy ra sau mốc đã xem

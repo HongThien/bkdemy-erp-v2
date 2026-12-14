@@ -3,7 +3,7 @@
 //         Sau giờ  = L1: khởi tạo ca, in, nhập test (màn BoTroNheScreen bóc từ lá Bổ trợ)
 //         Yếu      = L2–L4: Nội dung · Xếp bổ trợ · Trạng thái ca · Đánh giá ca (4 màn bóc từ lá Bổ trợ)
 //         Dashboard= số hoạt động đang mở + review hằng ngày của trưởng khối theo khối (fn_bt_dashboard)
-//         Bài tập bổ trợ (04/12, spec-luyen-de §10) = hình thức TỰ LÀM của lớp luyện đề — nhóm đang treo theo lớp / em / nhóm (BaiTapBoTroTab)
+//         Bài tập bổ trợ (04/12; 14/12 mở cho mọi em) = bài GIAO THÊM em tự làm, không tính bổ trợ yếu — nhóm đang treo theo lớp / em / nhóm (BaiTapBoTroTab)
 // Chốt KHÔNG ở đây — trưởng khối chốt ở Hồ sơ học tập; bấm một dòng ở tab Tổng là sang Hồ sơ của em.
 // Mọi số đếm do DB trả. Sau mutation (huỷ): đọc lại NỀN, giữ danh sách cũ tới khi có danh sách mới (CLAUDE §2 React).
 import { useEffect, useState, type ReactNode } from 'react'
@@ -28,7 +28,7 @@ const TABS: { k: DsBoTroTab; ten: string; mo_ta: string }[] = [
   { k: 'tong', ten: 'Tổng', mo_ta: 'Mỗi hoạt động bổ trợ một dòng (em × môn × một lần chốt) — theo dõi từ lúc chốt tới lúc có kết quả' },
   { k: 'saugio', ten: 'Sau giờ', mo_ta: 'L1: khởi tạo ca 15–20 phút sau buổi cho em đã chốt — in lý thuyết / luyện / test, TA nhập test là xong' },
   { k: 'yeu', ten: 'Yếu', mo_ta: 'L2–L4 ca khối: nội dung → xếp → trạng thái → đánh giá ca' },
-  { k: 'bai_tap', ten: 'Bài tập bổ trợ', mo_ta: 'Lớp luyện đề: nhóm bài em tự làm đang treo — theo lớp, từng em, theo nhóm (không lẫn với Yếu L2–L4)' },
+  { k: 'bai_tap', ten: 'Bài tập bổ trợ', mo_ta: 'Bài giao thêm cho em tự làm trên app (không tính bổ trợ yếu): nhóm đang treo — theo lớp, từng em, theo nhóm' },
   { k: 'dashboard', ten: 'Dashboard', mo_ta: 'Số hoạt động đang mở và nhịp review hằng ngày của từng khối' },
 ]
 const YEU_SUB: [YeuSub, string][] = [['noidung', 'Nội dung'], ['xep', 'Xếp bổ trợ'], ['trangthai', 'Trạng thái ca'], ['danhgia', 'Đánh giá ca']]

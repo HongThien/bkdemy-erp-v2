@@ -151,7 +151,9 @@ export default function HoSoMotMan({ hsId, mon, onDoi }: { hsId: string; mon: st
           {n && <KhoiGhiChu n={n} hsId={hsId} mon={mon} onXong={sauGhiChu} />}
         </div>
         <div className="grid min-w-0 grid-cols-1 gap-3">
-          {n && (n.luyen_de ? <KhoiBaiTap n={n} x={x} hsId={hsId} mon={mon} onXong={sauKeHoach} /> : <KhoiKeHoach n={n} x={x} hsId={hsId} mon={mon} onXong={sauKeHoach} />)}
+          {/* Thùy 14/12: hai khối SONG SONG cho mọi em — Kế hoạch (bổ trợ L1–L4, phải đi ca) · Bài tập bổ trợ (giao thêm, không tính bổ trợ yếu) */}
+          {n && <KhoiKeHoach n={n} x={x} hsId={hsId} mon={mon} onXong={sauKeHoach} />}
+          {n && <KhoiBaiTap n={n} x={x} hsId={hsId} mon={mon} onXong={sauKeHoach} />}
           <KhoiLichRanh hsId={hsId} />
           {n && <KhoiLichSu n={n} hs={{ id: hsId, ten: x.hs.ho_ten }} mon={mon} />}
           <KhoiBuoi buoi={x.buoi} />
@@ -419,6 +421,8 @@ function Buoc({ k }: { k: KeHoach }) {
     </div>
   )
 }
+// Tên kết luận gần nhất — kết luận của đường bài tập (hinh_thuc = 'tu_lam') gọi đúng tên việc đã làm, không gọi là "Chốt bổ trợ"
+const tenKL = (kl: NonNullable<HoSoNgay['ket_luan']>) => kl.hinh_thuc === 'tu_lam' ? (kl.kieu === 'huy' ? 'Huỷ nhóm bài tập' : 'Giao bài tập bổ trợ') : TEN_KET_LUAN[kl.kieu]
 function KhoiKeHoach({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; hsId: string; mon: string; onXong: (tin: string) => void }) {
   const k = n.ke_hoach
   const [popup, setPopup] = useState(false)
@@ -477,8 +481,8 @@ function KhoiKeHoach({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; 
         <div className="mb-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12.5px]">
           <span className="font-medium text-slate-700">Kết luận hôm nay</span>
           {n.moi_tu ? <span className="text-amber-700">có hoạt động mới từ {ddmmVN(n.moi_tu)} — chưa có kết luận</span>
-            : kl?.hom_nay ? <span className="text-emerald-700">✓ {gioCua(kl.at)} — {TEN_KET_LUAN[kl.kieu]}{kl.nguoi ? ` · ${kl.nguoi}` : ''}</span>
-              : <span className="text-slate-400">{kl ? `lần gần nhất ${ddmmVN(ngayCua(kl.at))} — ${TEN_KET_LUAN[kl.kieu].toLowerCase()}; chưa có gì mới` : 'chưa có hoạt động mới'}</span>}
+            : kl?.hom_nay ? <span className="text-emerald-700">✓ {gioCua(kl.at)} — {tenKL(kl)}{kl.nguoi ? ` · ${kl.nguoi}` : ''}</span>
+              : <span className="text-slate-400">{kl ? `lần gần nhất ${ddmmVN(ngayCua(kl.at))} — ${tenKL(kl).toLowerCase()}; chưa có gì mới` : 'chưa có hoạt động mới'}</span>}
         </div>
         {!n.quyen_chot ? <p className="text-[12.5px] text-slate-400">Chỉ trưởng khối {n.khoi ?? ''} môn {mon} (hoặc trưởng bộ môn) kết luận và chốt bổ trợ.</p> : !k ? (
           <div className="flex flex-wrap gap-2">
@@ -515,9 +519,11 @@ function KhoiKeHoach({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; 
   )
 }
 
-// ── ④b BÀI TẬP BỔ TRỢ ĐANG TREO (lớp giai đoạn luyện đề — spec-luyen-de §6, §10) ──
-// Thay "Kế hoạch đang triển khai": mỗi nhóm một dòng (ngày giao · số ngày treo · lần nhắc · em đã luyện gì). Không mức L, không ca.
-// Nhóm chỉ rời khi em nộp test (DB tự đóng) hoặc trưởng khối huỷ (bắt buộc lý do). Màu số ngày chỉ để nhìn (§8).
+// ── ④b BÀI TẬP BỔ TRỢ — giao THÊM (Thùy 14/12; trước 14/12 chỉ lớp "giai đoạn luyện đề" mới có và nó THAY khối Kế hoạch) ──
+// Đứng song song với "Kế hoạch đang triển khai" cho MỌI em: bổ trợ L1–L4 = phải đi ca · bài tập bổ trợ = giao thêm, KHÔNG tính bổ trợ yếu.
+// Mỗi nhóm một dòng (ngày giao · số ngày treo · lần nhắc · em đã luyện gì). Không mức L, không ca.
+// Nhóm chỉ rời khi em nộp test (DB tự đóng) hoặc trưởng khối huỷ (bắt buộc lý do). Màu số ngày chỉ để nhìn.
+// "Kết luận hôm nay" chỉ nằm ở khối Kế hoạch (nói về bổ trợ L1–L4); giao bài tập cũng được DB ghi là một lần đã xem em.
 function DongNhomTreo({ t, quyen, dang, onHuy }: { t: NhomTreo; quyen: boolean; dang: boolean; onHuy: (lyDo: string) => void }) {
   const [mo, setMo] = useState(false)
   const [lyDo, setLyDo] = useState('')
@@ -557,12 +563,11 @@ function KhoiBaiTap({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; h
     setDang(true); setLoi(null)
     try { await viec(); onXong(tin) } catch (e: any) { setLoi(e?.message ?? String(e)) } finally { setDang(false) }
   }
-  const kl = n.ket_luan
   const coTreo = bt.treo.length > 0
   return (
-    <The className="border-l-4 border-indigo-400">
-      <Tieu phu="tự làm trên app · rời khi em nộp test">Bài tập bổ trợ đang treo{coTreo ? ` · ${bt.treo.length}` : ''}</Tieu>
-      {!coTreo ? <div className="text-[14px] text-slate-500">Không có nhóm nào đang treo.</div> : (
+    <The className="border-l-4 border-sky-400">
+      <Tieu phu="giao thêm · em tự làm trên app · rời khi em nộp test">Bài tập bổ trợ{coTreo ? ` · ${bt.treo.length} nhóm đang treo` : ''}</Tieu>
+      {!coTreo ? <div className="text-[14px] text-slate-500">Chưa có nhóm nào đang treo.</div> : (
         <div className="space-y-1.5">
           {bt.treo.map((t) => <DongNhomTreo key={t.id} t={t} quyen={n.quyen_chot} dang={dang} onHuy={(ly) => lam(() => huyNhomTreo(t.id, ly), `Đã huỷ nhóm ${t.ten}`)} />)}
         </div>
@@ -573,21 +578,11 @@ function KhoiBaiTap({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; h
           {bt.xong.map((v, i) => <span key={v.id}>{i ? ' · ' : ''}{v.ten} — {v.dong_kieu === 'test' ? `test ${v.test_dung ?? 0}/${v.test_tong ?? 0} sau ${v.so_ngay} ngày` : <span className="text-rose-700">huỷ: {v.dong_ly_do}</span>}</span>)}
         </div>
       )}
-
-      {/* KẾT LUẬN HÔM NAY */}
-      <div className="mt-3.5 border-t border-slate-100 pt-3">
-        <div className="mb-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12.5px]">
-          <span className="font-medium text-slate-700">Kết luận hôm nay</span>
-          {n.moi_tu ? <span className="text-amber-700">có hoạt động mới từ {ddmmVN(n.moi_tu)} — chưa có kết luận</span>
-            : kl?.hom_nay ? <span className="text-emerald-700">✓ {gioCua(kl.at)} — {kl.kieu === 'chot' ? 'Giao bài tập bổ trợ' : TEN_KET_LUAN[kl.kieu]}{kl.nguoi ? ` · ${kl.nguoi}` : ''}</span>
-              : <span className="text-slate-400">{kl ? `lần gần nhất ${ddmmVN(ngayCua(kl.at))}; chưa có gì mới` : 'chưa có hoạt động mới'}</span>}
-        </div>
-        {!n.quyen_chot ? <p className="text-[12.5px] text-slate-400">Chỉ trưởng khối {n.khoi ?? ''} môn {mon} (hoặc trưởng bộ môn) kết luận và giao bài tập bổ trợ.</p> : (
-          <div className="flex flex-wrap gap-2">
-            {coTreo
-              ? <button disabled={dang} onClick={() => lam(() => ketLuanBoTro(hsId, mon, 'giu'), 'Đã kết luận: giữ nguyên')} className={NUT}>Giữ nguyên</button>
-              : <button disabled={dang} onClick={() => lam(() => ketLuanBoTro(hsId, mon, 'khong_can'), 'Đã kết luận: không cần bổ trợ')} className={NUT}>Không cần bổ trợ</button>}
+      <div className="mt-3 border-t border-slate-100 pt-3">
+        {!n.quyen_chot ? <p className="text-[12.5px] text-slate-400">Chỉ trưởng khối {n.khoi ?? ''} môn {mon} (hoặc trưởng bộ môn) giao bài tập bổ trợ.</p> : (
+          <div className="flex flex-wrap items-center gap-2">
             <button disabled={dang} onClick={() => setPopup(true)} className={NUT_CHINH}>Giao bài tập bổ trợ ▸</button>
+            <span className="text-[12px] text-slate-400">không tính bổ trợ yếu · không xếp ca</span>
           </div>
         )}
         {loi && <p className="mt-2 rounded-lg bg-rose-50 px-3 py-1.5 text-[12.5px] text-rose-700">{loi}</p>}
@@ -595,7 +590,7 @@ function KhoiBaiTap({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; h
       {popup && (
         <BoTroPopup cheDo="bai_tap" hs={{ id: hsId, ten: x.hs.ho_ten, lop: x.hs.lop }} mon={mon} treo={bt.treo.map((t) => ({ ma: t.ma, lan: t.lan }))}
           onDong={() => setPopup(false)}
-          onGiao={(kq) => { setPopup(false); onXong([kq.moi && `giao ${kq.moi} nhóm`, kq.nhac_lai && `nhắc lại ${kq.nhac_lai} nhóm`].filter(Boolean).join(' · ') + ' — hiệu lực ngay') }} />
+          onGiao={(kq) => { setPopup(false); onXong('Bài tập bổ trợ: ' + [kq.moi && `giao ${kq.moi} nhóm`, kq.nhac_lai && `nhắc lại ${kq.nhac_lai} nhóm`].filter(Boolean).join(' · ') + ' — hiệu lực ngay') }} />
       )}
     </The>
   )

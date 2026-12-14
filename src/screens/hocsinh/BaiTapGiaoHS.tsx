@@ -1,6 +1,6 @@
 // ============================================================================
 // BaiTapGiaoHS — "Bài tập bổ trợ" (ô bai_tap_giao). Thùy 11/09 đặt chỗ; 04/12 thành màn thật (spec-luyen-de.md §6.4, §9).
-// Trưởng khối giao NHÓM bài em còn yếu (lớp giai đoạn luyện đề). Mỗi nhóm một thẻ, cũ nhất ở trên:
+// Trưởng khối giao THÊM nhóm bài cho em (14/12: mọi em, mọi lớp — không còn "lớp giai đoạn luyện đề"). Mỗi nhóm một thẻ, cũ nhất ở trên:
 //   các dạng của nhóm → LUYỆN theo dạng (lô 3 câu, có lời giải ngay, bao nhiêu cũng được) → TEST một lượt (nộp 1 lần).
 //   Không khoá, không cần có mặt ở trung tâm. Nộp test là nhóm rời danh sách (DB tự đóng — trigger).
 //   Thẻ nói VÌ SAO có bài: câu em sai ở đề nào (bấm xem lại bài đó nếu là bài làm kiểu thi).

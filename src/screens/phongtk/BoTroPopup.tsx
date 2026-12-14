@@ -3,7 +3,7 @@
 // Lưu ⇒ em vào Danh sách bổ trợ (nháp). Số liệu + luật ở DB; popup chỉ chọn và gửi.
 // 03/12 — cheDo="chot" (bổ trợ theo NGÀY, spec-bo-tro §0b.3): mở từ Hồ sơ học tập, KHÔNG tick sẵn nhóm nào (hệ đề xuất, người chốt tự chọn),
 // bấm là hiệu lực ngay (fn_bt_chot — không Nháp → Gửi → Duyệt). `dau` = hoạt động đang mở cần sửa mức / nhóm.
-// 04/12 — cheDo="bai_tap" (lớp giai đoạn luyện đề, spec-luyen-de §6.2): GIAO BÀI TẬP BỔ TRỢ tự làm — không ô mức L, không ưu tiên;
+// 04/12 — cheDo="bai_tap": GIAO BÀI TẬP BỔ TRỢ tự làm (14/12: cho MỌI em, là giao thêm — không tính bổ trợ yếu) — không ô mức L, không ưu tiên;
 // nhóm đang treo (`treo`) chọn lại = "nhắc lại · lần n", không thẻ thứ hai (fn_bt_giao_bai_tap).
 import { useEffect, useState } from 'react'
 import { goiYBoTro, tatCaNhomBoTro, luuBoTro, dangTrongNhom, TEN_MUC, TEN_UU_TIEN, NHAN_TT, type GoiY, type NhomChon, type NhomGoiY, type DangTrongNhom } from '../../lib/boTroTk'

@@ -1,4 +1,6 @@
-// BÀI TẬP BỔ TRỢ — NHÓM ĐANG TREO theo lớp (spec-luyen-de.md §8, §10; mig 202612042141 fn_bt_nhom_treo_lop).
+// BÀI TẬP BỔ TRỢ — NHÓM ĐANG TREO theo lớp (spec-luyen-de.md; mig 202612042141 fn_bt_nhom_treo_lop).
+// Thùy 14/12: bài tập bổ trợ = giao THÊM cho mọi em (không còn "lớp luyện đề") ⇒ lớp hiện ở đây = lớp CÓ bài tập bổ trợ
+//   (đang treo, hoặc giao / rời trong tuần — mig 202612141750). Dòng "buổi bổ trợ của lớp" chỉ hiện ở lớp đã có khung; đặt khung mới chờ luật ca cố định.
 // Thùy 04/12: "Nhiệm vụ của TA là phải giảm số nhóm bài đang treo."
 //   Dùng 2 nơi: tab "Bài tập bổ trợ" ở Danh sách bổ trợ (môn trong phạm vi xem) · lá "Bài tập bổ trợ" của trợ giảng (cuaToi: lớp mình phụ trách).
 //   Số theo lớp: đang treo · đầu tuần (suy từ sổ: đang treo lúc 00:00 thứ Hai) · gỡ trong tuần (em test xong) · mới giao · treo lâu nhất.
@@ -47,7 +49,7 @@ export default function BaiTapBoTroTab({ cuaToi = false, onMoHoSo }: { cuaToi?: 
           </select>
         )}
         <select value={lop} onChange={(e) => setLop(e.target.value)} className={O_LOC}>
-          <option value="">{cuaToi ? 'Mọi lớp luyện đề của tôi' : 'Mọi lớp luyện đề'}</option>
+          <option value="">{cuaToi ? 'Mọi lớp của tôi có bài tập' : 'Mọi lớp có bài tập'}</option>
           {(d?.lop ?? []).map((l) => <option key={l.lop_id} value={l.lop_id}>{l.ten_lop}</option>)}
         </select>
         <button onClick={() => setLuot((v) => v + 1)} title="Đọc lại" className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-[13px] text-slate-600 hover:bg-slate-50">↻</button>
@@ -55,7 +57,7 @@ export default function BaiTapBoTroTab({ cuaToi = false, onMoHoSo }: { cuaToi?: 
       </div>
       {loi && <p className="mb-3 rounded-xl bg-rose-50 px-4 py-2 text-[13px] text-rose-700">Không đọc được: {loi}</p>}
       {!d ? (!loi && <p className="text-[13px] text-slate-400">Đang đọc…</p>) : d.lop.length === 0 ? (
-        <p className="rounded-2xl bg-white px-4 py-6 text-center text-[13px] text-slate-400 shadow-sm">{cuaToi ? 'Bạn chưa phụ trách lớp nào ở giai đoạn luyện đề.' : 'Môn này chưa có lớp nào ở giai đoạn luyện đề.'}</p>
+        <p className="rounded-2xl bg-white px-4 py-6 text-center text-[13px] text-slate-400 shadow-sm">{cuaToi ? 'Các lớp bạn phụ trách chưa có em nào được giao bài tập bổ trợ.' : 'Môn này chưa có em nào được giao bài tập bổ trợ. Trưởng khối giao ở Hồ sơ học tập của từng em (nút “Giao bài tập bổ trợ”).'}</p>
       ) : <>
         <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
           {d.lop.map((l) => (
@@ -71,8 +73,8 @@ export default function BaiTapBoTroTab({ cuaToi = false, onMoHoSo }: { cuaToi?: 
                   đầu tuần <b className="font-semibold">{l.dau_tuan}</b> · gỡ <b className="font-semibold text-emerald-700">{l.go_tuan}</b> · mới giao <b className="font-semibold">{l.moi_tuan}</b>{l.huy_tuan ? ` · huỷ ${l.huy_tuan}` : ''}
                 </div>
               </div>
-              <BuoiBoTroLop lop={l} lich={l.lich} onMoHoSo={onMoHoSo}
-                onDoi={(lich) => setD((p) => p && { ...p, lop: p.lop.map((x) => x.lop_id === l.lop_id ? { ...x, lich } : x) })} />
+              {l.lich && <BuoiBoTroLop lop={l} lich={l.lich} onMoHoSo={onMoHoSo}
+                onDoi={(lich) => setD((p) => p && { ...p, lop: p.lop.map((x) => x.lop_id === l.lop_id ? { ...x, lich } : x) })} />}
             </div>
           ))}
         </div>

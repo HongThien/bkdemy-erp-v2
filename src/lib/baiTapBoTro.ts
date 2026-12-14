@@ -1,4 +1,5 @@
-// BÀI TẬP BỔ TRỢ TỰ LÀM — lớp ở giai đoạn luyện đề (spec-luyen-de.md §6, §8; mig 202612042138 · 202612042139 · 202612042141).
+// BÀI TẬP BỔ TRỢ TỰ LÀM (spec-luyen-de.md; mig 202612042138 · 202612042139 · 202612042141 · 202612141750).
+// Thùy 14/12: giao THÊM cho MỌI em (không còn điều kiện "lớp ở giai đoạn luyện đề"), không tính bổ trợ yếu, đứng song song với bổ trợ L1–L4.
 // Đơn vị treo = (em × môn × NHÓM). Giao nhiều lần ⇒ cộng dồn; nhóm đang treo được giao lại ⇒ "nhắc lại · lần n".
 // Nhóm CHỈ rời khi em NỘP bài test của nhóm (trigger ở DB) hoặc trưởng khối huỷ (bắt buộc lý do).
 // Mọi luật + số đếm ở DB — file này chỉ gọi hàm và gõ kiểu.
@@ -44,8 +45,8 @@ export type NhomTreoLop = {
         nhom: { id: string; ten: string; ngay: number; lan: number }[]; luyen_gan_nhat: string | null; go_tuan: number }[]
   nhom: { ma: string; mon: string; ten: string; so_em: number; lau_nhat: number; lop: string[] }[]
 }
-// cuaToi = false: môn trong phạm vi xem, lop = null ⇒ mọi lớp luyện đề của môn (Danh sách bổ trợ)
-// cuaToi = true : chỉ lớp luyện đề người gọi được phân công, mon = null ⇒ mọi môn (lá của trợ giảng)
+// cuaToi = false: môn trong phạm vi xem, lop = null ⇒ mọi lớp CÓ bài tập bổ trợ của môn (Danh sách bổ trợ)
+// cuaToi = true : chỉ lớp có bài tập mà người gọi được phân công, mon = null ⇒ mọi môn (lá của trợ giảng)
 export const nhomTreoLop = (x: { mon: string | null; lop?: string | null; cuaToi?: boolean }) =>
   rpc<NhomTreoLop>('fn_bt_nhom_treo_lop', { p_mon: x.mon, p_lop: x.lop ?? null, p_cua_toi: !!x.cuaToi })
 

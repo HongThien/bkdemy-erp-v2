@@ -30,6 +30,10 @@
 > **Đọc thế nào:** thiết kế mới · màn mới · hàm mới của bổ trợ Yếu / Sau giờ ⇒ theo mục này. Đã làm gì · còn lệch gì so với luật đích: §0b.8.
 > **Phạm vi:** Yếu ca khối (L2–L4) + Sau giờ (L1). **Bù · Đuổi · Ôn thi không đổi** (§7.3, §7.4, §7.6).
 
+> **14/12 — BÀI TẬP BỔ TRỢ đứng song song (luật ở `spec-luyen-de.md` §0a, §6):** ngoài "Chốt bổ trợ" (L1–L4, phải đi ca), Hồ sơ của MỌI em có thêm khối **Bài tập bổ trợ** + nút "Giao bài tập bổ trợ" —
+> là giao THÊM cho em tự làm trên app, **không tính bổ trợ yếu**, không mức L, không ca. Mọi luật ở §0b (một hoạt động mở mỗi em × môn, Kết luận hôm nay, Danh sách bổ trợ tab Tổng / Sau giờ / Yếu) chỉ nói về L1–L4;
+> nhóm bài tập đang treo không chặn "Không cần bổ trợ". Giao bài tập cũng tính là một lần đã xem em trong vòng mỗi ngày.
+
 ### 0b.1 Vòng mỗi ngày — trưởng khối xem TỪNG em
 - **Mỗi ngày trưởng khối (đúng phạm vi môn × khối) mở xem Hồ sơ học tập của từng em có hoạt động mới; cần thì ghi một kết luận / chốt bổ trợ.** Xem hết từng em, không chỉ em có vấn đề — có chủ ý: *"đang muốn rèn luyện: cấp thấp nhất là phải view đến từng học sinh"* (Thùy 03/12). Em có vấn đề thì xem kỹ.
 - **Hoạt động mới** của (em × môn) = thứ xảy ra SAU kết luận gần nhất của em đó: buổi học chính (ET · BTVN được chấm · đánh giá) · ca bổ trợ (yếu · sau giờ · bù · đuổi) · báo động của GV / TA · ghi chú hồ sơ do người khác ghi (§0b.6).
