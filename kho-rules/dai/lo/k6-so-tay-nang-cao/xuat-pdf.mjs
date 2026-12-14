@@ -11,5 +11,5 @@ await xuatPdf({
   dich: join(thuMuc, '../../../../reports/' + (process.argv[2] ?? 'So-tay-nang-cao-Toan-6.pdf')),
   dauTrang: 'SỔ TAY NÂNG CAO  ·  TOÁN 6',
   nhanPhan: 'Sổ tay nâng cao 6',
-  tenPhan: ['Ước chung lớn nhất. Bội chung nhỏ nhất', 'Chia hết. Số chính phương', 'Số nguyên tố', 'Tìm số thoả mãn đẳng thức'],
+  tenPhan: ['Ước chung lớn nhất. Bội chung nhỏ nhất', 'Chia hết. Số chính phương', 'Số nguyên tố', 'Tìm số thoả mãn đẳng thức. Tổng, giá trị lớn nhất, nhỏ nhất'],
 })
