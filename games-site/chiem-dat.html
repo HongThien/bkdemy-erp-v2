@@ -4052,7 +4052,7 @@ async function animateOpen(i,info,big){const o=tv3[i];if(!o||o.content)return;co
   const top=pos.clone().add(new T.Vector3(0,2.6,0));
   beep(420+t*140,.3,'triangle',.1,900+t*200);
   await tween(900,(p,raw)=>{holder.position.lerpVectors(pos.clone().add(new T.Vector3(0,.8,0)),top,p);holder.scale.setScalar(Math.max(.01,E.back(raw)));holder.rotation.y=raw*Math.PI*4;glow.position.copy(holder.position);glow.material.opacity=p*.9},E.out);
-  const lbl=labelSprite('+'+info.val+' xu',TCOL[t],info.name||slotName(info.slot));lbl.position.copy(top).add(new T.Vector3(0,1.25,0));scene.add(lbl);
+  const lbl=labelSprite('+'+info.val+' '+DV,TCOL[t],info.name||slotName(info.slot));lbl.position.copy(top).add(new T.Vector3(0,1.25,0));scene.add(lbl);
   if(t===4){fanfare();burst(top,'#ff7bd1',120);burst(top,'#ffd166',80);confetti(400);shake=.35}
   else if(t===3){beep(880,.25,'triangle',.12);setTimeout(()=>beep(1175,.35,'triangle',.12),150);burst(top,TCOL[t],50);if(big)confetti(120);shake=.12}
   else{beep(660+t*160,.2,'triangle',.1);burst(top,TCOL[t],16)}
@@ -4107,13 +4107,14 @@ function tvDoOpen(ti,slot,name,req){const m=TV.map;if(!m)return {ok:false,reason
     players:[{slot,student_id:null,name:name||'',stake:P,xu:val,extra:{k,jack,scene:sceneOf(lvl,m.sc[ti],jack).n}}],thu:P,chi:val,mode});
   if(openCount()>=NT-1)m.done=true;
   tvSave();return {ok:true,info}}
-let revealing=false;// false | 'anim' | 'card'
+let revealing=false;// false | 'anim' | 'card' | 'calop' | 'calop_done'
+const anO=new Set();// bản lớp: ô đã ghi kết quả nhưng CHƯA diễn xong ⇒ chưa hiện số ở cột bên (chống lộ EXP)
 function tvHandleOpen(ti,name){if(revealing)return;const r=tvDoOpen(ti,colorSlot(name),name,'l'+Date.now());if(!r.ok){toast(r.reason);return r}
   const info=r.info;revealing='anim';refreshFrontier(TV.open);tvFeed(ti,info);tvUI();tvReveal(ti,info);return r}
 async function tvReveal(ti,info){selTile=-1;tv3.forEach(o=>{if(o.badge)o.badge.material.opacity=.12});await camToTile(ti);animateOpen(ti,info,true);await wait(info.jack?2600:2000);
   const t=info.jack?4:info.tier,sc=sceneOf(info.lvl,TV.map.sc[ti],info.jack).n;
   $('rcScene').textContent=(info.name?info.name+' khám phá':'Khám phá')+' được: '+sc;$('rcVal').textContent='+'+info.val+' '+DV;$('rcTier').className='tier t'+t;$('rcTier').textContent=LOP?TIERS_LOP[t]:TIERS[t];
-  $('rcNote').textContent=LOP?GIAI_LOP[info.giai]+' · EXP đã vào tài khoản 🎉':info.jack?'🎉 TRÚNG Ô ĐỘC ĐẮC '+info.val+' XU!':'Mở ô '+STARS(info.lvl)+' giá '+info.price+' xu';$('resCard').classList.add('show');if(info.jack)confetti(350);revealing='card';if(LOP&&window.BKLopBang)BKLopBang.xong(info.name);
+  $('rcNote').textContent=LOP?GIAI_LOP[info.giai]+' · EXP đã vào tài khoản 🎉':info.jack?'🎉 TRÚNG Ô ĐỘC ĐẮC '+info.val+' XU!':'Mở ô '+STARS(info.lvl)+' giá '+info.price+' xu';$('resCard').classList.add('show');if(info.jack)confetti(350);revealing='card';if(LOP){if(anO.delete(ti)){tvFeed(ti,info);tvUI()}if(window.BKLopBang)BKLopBang.xong(info.name)}
   if(LOP&&info.qua==='tra_sua'){shake=.35;if(window.bkTraSua)return void window.bkTraSua({ten:info.name,giai:info.giai,exp:info.val,sound:C.sound});/* lib chưa tải kịp ⇒ bản dự phòng */fanfare();confetti(500);showOv('🧋 TRÚNG TRÀ SỮA!',(info.name?info.name+' · ':'')+GIAI_LOP[info.giai],'Quà đặc biệt SIÊU HIẾM — nhận trà sữa từ thầy cô nhé! (+'+info.val+' EXP vẫn vào tài khoản)',[['Tuyệt vời ▶',()=>$('bigOv').classList.remove('show'),true]])}}
 function tvCardDone(){if(revealing!=='card')return;$('resCard').classList.remove('show');revealing=false;if(LOP){if(KENH_LOP&&choLop&&choLop.hid)KENH_LOP.send({type:'broadcast',event:'mo',payload:{game:'chiem_dat',loai:'xong',hid:choLop.hid,t:Date.now()}});choLop=null}refreshFrontier(TV.open);camTo(camHomePos.clone(),camHomeTgt.clone(),800);tvUI();if(TV.map.done)setTimeout(tvMapDone,700);else if(LOP)setTimeout(bomHang,300)}
 function tvFeed(ti,info){const f=$('feed');if(f.firstChild&&f.firstChild.classList.contains('muted'))f.innerHTML='';const d=document.createElement('div');
@@ -4121,7 +4122,7 @@ function tvFeed(ti,info){const f=$('feed');if(f.firstChild&&f.firstChild.classLi
 function tvUI(){if(!TV.map)return;const n=openCount();$('prog').innerHTML=`${n} <small>/ ${NT-1} ô</small>`;$('progBar').style.width=(n/(NT-1)*100)+'%';
   const cnt=levelCounts(TV.map);$('mapInfo').textContent=`Bản đồ #${TV.maps} · mã ${TV.map.seed} · ${cnt[1]} ô ★ · ${cnt[2]} ô ★★ · ${cnt[3]} ô ★★★`;
   const jf=TV.open.find(o=>o&&o.jack);jackPill(jf);
-  const by={};TV.open.forEach((o,i)=>{if(!o||o.base)return;const k=o.name||'Khách';by[k]=by[k]||{n:0,xu:0,s:o.slot};by[k].n++;by[k].xu+=o.val});
+  const by={};TV.open.forEach((o,i)=>{if(!o||o.base||anO.has(i))return;const k=o.name||'Khách';by[k]=by[k]||{n:0,xu:0,s:o.slot};by[k].n++;by[k].xu+=o.val});
   const rows=Object.keys(by).sort((a,b)=>by[b].n-by[a].n||by[b].xu-by[a].xu).slice(0,10);
   $('terr').innerHTML=rows.length&&rows.some(k=>k!=='Khách')?rows.map(k=>`<span class="sw" style="background:${PCOL[by[k].s]}"></span><span>${esc(k)}</span><b>${by[k].n} ô</b><span class="muted">${by[k].xu} ${DV}</span>`).join(''):`<span></span><span class="muted">${openCount()?'Đã mở '+openCount()+' ô':'Chưa có ai mở đất.'}</span><span></span><span></span>`;
   $('hintBar').innerHTML=LOP?(revealing?'':choLop?`<b>${esc(choLop.ten||'Bạn')}</b> (${GIAI_LOP[choLop.giai]}) — chọn <b>1 ô ${STARS(LV_GIAI[choLop.giai])} bất kì</b>${frontierSet.size?'':' · <span style="color:#ff5c5c">HẾT ô cấp này — bấm 🗺 Bản đồ mới</span>'}`:TV.map.done?'Đã chiếm hết bản đồ · bấm <b>🗺 Bản đồ mới</b>':'Chờ thầy cô mở đất cho bạn tiếp theo…'):TV.map.done?'Đã chiếm hết bản đồ · bấm <b>🗺 Bản đồ mới</b>':revealing?'':'Bấm vào ô <b>sáng viền màu</b> để mở đất · chỉ mở được ô sát đất đã khám phá'}
@@ -4183,13 +4184,13 @@ function openSummary(){let h='';
     h+='<h4>20 lượt gần nhất</h4><table><thead><tr><th>#</th><th>Giờ</th><th>Ai</th><th>Ô</th><th>Giá</th><th>Nhận</th><th>Bộ</th></tr></thead><tbody>'+TV.hist.slice(-20).reverse().map(x=>{const p=x.players[0];return `<tr><td>${x.round}</td><td>${new Date(x.at).toLocaleTimeString('vi-VN')}</td><td>${esc(p.name||slotName(p.slot))}</td><td>${STARS(x.lvl)} ${esc(p.extra.scene)}</td><td>${x.thu}</td><td><b>${x.chi}</b>${p.extra.jack?' 💰':''}</td><td>${PROF_NAMES[x.mode]}</td></tr>`}).join('')+'</tbody></table>'}
   $('sumBody').innerHTML=h;if(dlg.open)dlg.close();sum.showModal()}
 addEventListener('keydown',e=>{if(e.ctrlKey&&e.shiftKey&&e.key.toLowerCase()==='t'){e.preventDefault();sum.open?sum.close():openSummary();return}
-  if(!dlg.open&&!sum.open&&!$('openDlg').open&&e.target.tagName!=='INPUT'&&(e.key===' '||e.key==='Enter')){e.preventDefault();if(revealing==='card')tvCardDone();else if(TV.map&&TV.map.done&&!revealing)tvNewMap();else $('bigOv').classList.remove('show')}});
+  if(!dlg.open&&!sum.open&&!$('openDlg').open&&e.target.tagName!=='INPUT'&&(e.key===' '||e.key==='Enter')){e.preventDefault();if(revealing==='card')tvCardDone();else if(revealing==='calop_done')caLopDong();else if(TV.map&&TV.map.done&&!revealing)tvNewMap();else $('bigOv').classList.remove('show')}});
 $('bigOv').addEventListener('click',e=>{if(e.target===$('bigOv')&&!(TV.map&&TV.map.done))$('bigOv').classList.remove('show')});
 
 // ================= Bản buổi học: nhận lệnh từ ERP =================
 const TIERS_LOP={1:'Quà nhỏ',2:'Quà ngon',3:'Quà lớn',4:'SIÊU QUÀ'};
 const hangLop=[];let choLop=null,KENH_LOP=null;// choLop = bạn đang chờ chọn ô (đã có EXP từ DB)
-function bomHang(){if(!LOP||choLop||revealing||!TV.map||!hangLop.length)return;choLop=hangLop.shift();refreshFrontier(TV.open);tvUI();
+function bomHang(){if(!LOP||!TV.map||!hangLop.length)return;if(revealing==='calop_done'){caLopDong();return}if(choLop||revealing)return;if(hangLop[0].loai==='ca_lop'){moCaLop(hangLop.shift());return}choLop=hangLop.shift();refreshFrontier(TV.open);tvUI();
   if(!frontierSet.size)toast('Hết ô '+STARS(LV_GIAI[choLop.giai])+' — bấm 🗺 Bản đồ mới rồi chọn tiếp',4000)}
 // Hình quà theo GIÁ TRỊ THẬT của EXP, ngưỡng chung mọi giải (như Mở Rương bản lớp): ≤140 nhỏ · ≤200 ngon · ≤280 lớn · >280 siêu quà
 function tvDoOpenLop(ti,ep){const m=TV.map;if(!m||m.done)return {ok:false,reason:'Bản đồ đã chiếm hết, bấm Bản đồ mới'};
@@ -4202,26 +4203,47 @@ function tvDoOpenLop(ti,ep){const m=TV.map;if(!m||m.done)return {ok:false,reason
   if(openCount()>=NT-1)m.done=true;
   tvSave();return {ok:true,info}}
 function tvHandleOpenLop(ti){if(revealing||!choLop)return;const r=tvDoOpenLop(ti,choLop);if(!r.ok){toast(r.reason);return r}
-  const info=r.info;revealing='anim';refreshFrontier(TV.open);tvFeed(ti,info);tvUI();tvReveal(ti,info);return r}
+  const info=r.info;revealing='anim';anO.add(ti);refreshFrontier(TV.open);tvUI();tvReveal(ti,info);return r} // "Vừa mở" + "Bảng lãnh thổ" chỉ ghi số khi thẻ kết quả hiện (tvReveal) — Thùy 14/12
+// ⚡ MỞ CẢ LỚP (Thùy 14/12): ERP gửi 1 tin {loai:'ca_lop',ds:[{ten,hid,giai,exp,qua}]} cho MỌI bạn chưa mở ⇒ máy tự chọn cho mỗi bạn 1 ô
+// ĐÚNG CẤP giải còn trống (hết ô cấp đó ⇒ bạn ấy chỉ có trên bảng), mở dồn dập ⇒ bảng kết quả (lib/bk-ca-lop.js) ⇒ xong mới báo ERP 'xong' {hids}.
+async function moCaLop(p){const ds=(p.ds||[]).filter(x=>x&&x.ten!=null);if(revealing||choLop||!TV.map||!ds.length){setTimeout(bomHang,60);return}
+  revealing='calop';selTile=-1;if(TV.map.done)tvNewMap();$('bigOv').classList.remove('show');
+  const con={1:[],2:[],3:[]};for(let i=0;i<NT;i++){const l=TV.map.lvl[i];if(!TV.open[i]&&con[l])con[l].push(i)}
+  const mo=[];for(const x of ds){const a=con[LV_GIAI[+x.giai]||1];if(!a.length)continue;const ti=a.splice(cryptoInt(a.length),1)[0];const r=tvDoOpenLop(ti,x);if(r.ok){anO.add(ti);mo.push([ti,r.info])}}
+  refreshFrontier(TV.open);tvUI();$('hintBar').innerHTML='⚡ Mở đất <b>CẢ LỚP</b> · '+ds.length+' bạn';
+  tv3.forEach(o=>{if(o.badge)o.badge.material.opacity=.12});
+  await camTo(camHomePos.clone(),camHomeTgt.clone(),600);
+  const buoc=Math.max(60,Math.min(200,Math.round(2200/Math.max(1,mo.length))));
+  mo.forEach(([ti,info],k)=>setTimeout(()=>animateOpen(ti,info,false),k*buoc));
+  await wait(mo.length?(mo.length-1)*buoc+3500:300);
+  if(window.BKCaLop)await BKCaLop.chieu(ds,{tieuDe:'🏯 CHIẾM ĐẤT CẢ LỚP',beep,nhanh:mo.length>0,onDong:caLopDong});
+  mo.forEach(([ti,info])=>{anO.delete(ti);tvFeed(ti,info)});tvUI();
+  fanfare();confetti(260);
+  ds.forEach(x=>window.BKLopBang&&BKLopBang.xong(x.ten));
+  const hids=ds.map(x=>x.hid).filter(Boolean);
+  if(KENH_LOP&&hids.length)KENH_LOP.send({type:'broadcast',event:'mo',payload:{game:'chiem_dat',loai:'xong',hids,t:Date.now()}});
+  for(const x of ds)if(x.qua==='tra_sua'&&window.bkTraSua)await window.bkTraSua({ten:x.ten,giai:+x.giai||3,exp:+x.exp||0,sound:C.sound});
+  revealing='calop_done';$('hintBar').innerHTML='Space / Enter: đóng bảng'}
+function caLopDong(){if(revealing!=='calop_done')return;window.BKCaLop&&BKCaLop.dong();revealing=false;refreshFrontier(TV.open);tvUI();if(TV.map.done)setTimeout(tvMapDone,700);else setTimeout(bomHang,300)}
 function ketNoiLop(){
   document.body.classList.add('lop');
   // Chế độ 1 (TV riêng): bảng cả lớp ERP gửi qua kênh (lib/bk-lop-bang.js). Chế độ 2 nhúng trong ERP đã có danh sách ⇒ không nạp.
   if(!NHUNG){const lb=document.createElement('script');lb.src='lib/bk-lop-bang.js';document.head.appendChild(lb)}
   const st=document.createElement('style');st.textContent='body.lop #btnSettings,body.lop #jackPill{display:none!important}';document.head.appendChild(st);
   $('side').querySelector('.tip').innerHTML='Thầy cô bấm <b>Mở cho bạn này</b> trên ERP → ô đúng cấp sáng lên → bạn chọn ô bất kì → bấm ô để mở. Space / Enter: bạn tiếp.';
-  const ts=document.createElement('script');ts.src='lib/bk-tra-sua.js';document.head.appendChild(ts); // hiệu ứng 🧋 dùng chung mọi game bản lớp (xem thử: Ctrl+Shift+M)
+  const ts=document.createElement('script');ts.src='lib/bk-tra-sua.js';document.head.appendChild(ts);const cl=document.createElement('script');cl.src='lib/bk-ca-lop.js';document.head.appendChild(cl); // hiệu ứng 🧋 dùng chung mọi game bản lớp (xem thử: Ctrl+Shift+M)
   if(!BUOI){$('hintBar').innerHTML='Thiếu mã buổi — mở từ màn Buổi học trên ERP';return}
   const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';
   s.onload=()=>{const sb=window.supabase.createClient(SB_URL,SB_KEY);
     const ch=sb.channel('bk-lop:'+BUOI,{config:{broadcast:{self:false},presence:{key:'tv'}}});KENH_LOP=ch;
     // cùng kênh với TV Mở Rương ⇒ chỉ nhận lệnh của ĐÚNG game này
-    ch.on('broadcast',{event:'mo'},m=>{const p=m.payload||{};if(p.game&&p.game!=='chiem_dat')return;if(p.loai)return;window.BKLopBang&&BKLopBang.cho(p.ten);hangLop.push(p);bomHang()});
+    ch.on('broadcast',{event:'mo'},m=>{const p=m.payload||{};if(p.game&&p.game!=='chiem_dat')return;if(p.loai==='ca_lop'){(p.ds||[]).forEach(x=>window.BKLopBang&&BKLopBang.cho(x.ten));hangLop.push(p);bomHang();return}if(p.loai)return;window.BKLopBang&&BKLopBang.cho(p.ten);hangLop.push(p);bomHang()});
     ch.on('broadcast',{event:'ds'},m=>{window.BKLopBang&&BKLopBang.cap(m.payload)}); // bảng lớp (chế độ 1)
-    ch.subscribe(t=>{if(t==='SUBSCRIBED')ch.track({role:'tv'})})}; // ERP thấy "● TV đã nối" qua presence
+    ch.subscribe(t=>{if(t==='SUBSCRIBED')ch.track({role:'tv',ca_lop:true})})}; // ERP thấy "● TV đã nối" qua presence · ca_lop = bản game biết diễn "mở cả lớp"
   s.onerror=()=>toast('Không tải được thư viện kết nối — kiểm tra mạng',5000);
   document.head.appendChild(s)}
 
-window.__dbg={TILES,NB,genMap,frontier,payOf,mapEV,get TV(){return TV},C,tvHandleOpen,tvCardDone,get revealing(){return revealing},get camera(){return camera},tv3,get choLop(){return choLop},hangLop,bomHang};
+window.__dbg={TILES,NB,genMap,frontier,payOf,mapEV,get TV(){return TV},C,tvHandleOpen,tvCardDone,get revealing(){return revealing},get camera(){return camera},tv3,get choLop(){return choLop},hangLop,bomHang,anO};
 tvBoot();
 })();
 </script>

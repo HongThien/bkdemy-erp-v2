@@ -177,6 +177,35 @@ Trúng thì vẫn nhận EXP như thường + 1 trà sữa (quà thật, trao ta
   toàn màn TRONG ERP: game (iframe `game.bkacademy.edu.vn/<game>.html?che_do=lop&buoi=`) + cột danh sách cả lớp theo giải (+EXP, 🧋),
   GV bấm "Mở" trên tên. Trang game không đổi (vẫn nghe kênh `bk-lop:<buổi>`). "tab riêng" còn cho ca 2 màn.
 
+## 5e. ⚡ MỞ CẢ LỚP + KHÔNG LỘ EXP TRƯỚC KHI DIỄN XONG (Thùy 14/12 — ĐÃ BUILD, Mở Rương + Chiếm Đất)
+
+Thùy 14/12: "Cần có chế độ cả lớp — bấm 1 phát là xong hết những người chưa mở cho nhanh" · "Không được hiện EXP trước khi animation xong".
+
+**Mở cả lớp**
+- ERP: nút **⚡ Mở cả lớp — N bạn chưa mở** (khung Game của buổi + cột bên của màn Cast chung). Bấm 1 lần ⇒ mỗi bạn chưa mở vẫn là MỘT lượt
+  `fn_buoi_game_choi` (DB rút + ghi sổ, bấm lặp không cộng đúp; không thêm hàm DB). Bạn nào lỗi thì vẫn "chưa mở", bấm lại được.
+  Nút "Mở cho bạn này" từng bạn giữ nguyên — hai cách dùng lẫn nhau được.
+- Kênh `bk-lop:<buổi>`, event `mo`: ERP gửi MỘT tin `{game, loai:'ca_lop', ds:[{ten, hid, giai, exp, qua}]}`; game diễn xong gửi MỘT tin
+  `{game, loai:'xong', hids:[…]}`. Game báo mình biết diễn cả lớp qua presence `{role:'tv', ca_lop:true}`.
+- Game (`lib/bk-ca-lop.js` dùng chung — bảng kết quả phủ khung game, mỗi bạn 1 thẻ, lúc đầu chỉ có tên + 🎁, số lật lần lượt Giải 3 → Nhì → Nhất):
+  - Mở Rương: các rương có bạn nhận cùng rung + bật nắp ⇒ bảng kết quả (~6 giây cho 12 bạn).
+  - Chiếm Đất: **máy tự chọn cho mỗi bạn 1 ô đúng cấp giải còn trống** (em không chọn ô), mở dồn dập ⇒ bảng kết quả (~8 giây cho 12 bạn).
+    Hết ô cấp đó ⇒ bạn ấy chỉ có trên bảng; bản đồ đã chiếm hết ⇒ tự tạo bản đồ mới trước khi mở.
+  - Lệnh cả lớp tới lúc đang diễn 1 bạn ⇒ xếp hàng, diễn sau. Space / Enter / nút "Xong ▶" đóng bảng. Trúng 🧋 ⇒ thẻ có 🧋 + hiệu ứng trà sữa sau bảng.
+- Game chưa mở, hoặc là bản cũ chưa có `ca_lop` ⇒ không có hoạt cảnh nào để chờ ⇒ ERP hiện số luôn (bản cũ: kèm lời nhắc tải lại trang game).
+
+**Không lộ EXP** — số của một bạn chỉ hiện khi hoạt cảnh của bạn đó đã xong:
+- ERP: **bỏ đồng hồ dự phòng** (cũ: 25 giây Mở Rương / 3 phút Chiếm Đất — hết giờ là hiện số dù em chưa mở xong, nhất là khi nhiều bạn xếp hàng).
+  Số hiện khi (a) game báo `xong`, (b) game rời kênh quá 5 giây (đóng trình chiếu / tắt tab — không còn ai diễn), (c) thầy cô **nhấp đúp** chữ "🎁 đang mở…".
+- ERP không gửi số của bạn đang diễn xuống bảng lớp trên TV (`ds`: `exp:null, dang_mo:true`) ⇒ TV tải lại giữa chừng cũng không lộ.
+- Màn Cast chung: nút Mở / Mở cả lớp khoá tới khi game trong khung nối xong (trước đó bấm là số hiện luôn, không có hoạt cảnh).
+- Chiếm Đất bản lớp: cột "Vừa mở" + "Bảng lãnh thổ" chỉ ghi `+EXP` khi thẻ kết quả hiện (cũ: ghi ngay lúc bấm ô, trước cả hoạt cảnh). Nhãn bay trên ô ghi đúng đơn vị EXP (cũ: "xu").
+- Bản SỰ KIỆN của 2 game không đổi.
+
+Đã thử (trang game chạy cục bộ, tiêm lệnh giả, không nối kênh, không ghi DB): cả lớp 12 bạn ở 2 game, xếp hàng sau lượt đơn, đóng bằng Space / nút,
+20 bạn Giải 3 khi còn 8 ô ★, bản sự kiện mở bình thường. **CHƯA thử trên buổi thật** (bấm là cộng EXP thật) — lần đầu dùng trên lớp là lần thử thật.
+Cần deploy CẢ HAI: ERP + trang game (`game.bkacademy.edu.vn`).
+
 ## 6. Đường nối ERP (đã dò DB/code thật 27/09 — sự thật, không phải đề xuất)
 
 - **Buổi → lớp → môn:** `buoi_hoc.lop_id` → `lop.mon` (lop có cột `mon`, `khoi`). Danh sách + điểm danh: `getRoster(buoiId)` (src/lib/gami.ts:203), đổi điểm danh `diemDanh` (:270).

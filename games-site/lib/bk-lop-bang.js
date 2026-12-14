@@ -1,7 +1,8 @@
 /* BẢNG LỚP trên TV — CHẾ ĐỘ 1 "TV riêng" của game bản buổi học (spec-game-buoi-hoc §5d, Thùy 28/09).
    TV riêng chiếu game + bảng cả lớp suốt buổi để HS thi đua; GV làm việc trên ERP ở máy tính.
    Trang game không đăng nhập ⇒ không đọc DB: ERP gửi bảng qua kênh bk-lop:<buổi>, event 'ds':
-     { game, so_co_mat, so_da_choi, hs:[{ten, giai:1|2|3, exp:number|null, qua:string|null}] }
+     { game, so_co_mat, so_da_choi, hs:[{ten, giai:1|2|3, exp:number|null, qua:string|null, dang_mo?:true}] }
+   Bạn đang diễn dở: ERP gửi exp=null + dang_mo=true (số KHÔNG rời ERP tới khi game báo 'xong') ⇒ TV tải lại giữa chừng cũng không lộ.
    Chống lộ kết quả: game gọi BKLopBang.cho(ten) khi NHẬN lệnh mở ⇒ dòng đó hiện "🎁 đang mở…" dù ERP đã gửi +EXP;
    game diễn xong gọi BKLopBang.xong(ten) ⇒ mới hiện số. Chế độ 2 (nhúng trong ERP, ?nhung=1) KHÔNG nạp file này.
    Có #side (Chiếm Đất) ⇒ chèn lên đầu cột đó; không có (Mở Rương) ⇒ cột cố định bên phải + thu #stage lại rồi báo resize. */
@@ -54,7 +55,7 @@
       ds3.sort((a, b) => ((b.exp != null && !cho.has(b.ten)) - (a.exp != null && !cho.has(a.ten))) || ((b.exp || 0) - (a.exp || 0)) || String(a.ten).localeCompare(String(b.ten), 'vi'))
       h += `<div class="lb-g" style="background:${GIAI[g][1]}">${GIAI[g][0]}</div>`
       for (const x of ds3) {
-        const dang = cho.has(x.ten), da = x.exp != null && !dang
+        const dang = cho.has(x.ten) || !!x.dang_mo, da = x.exp != null && !dang // dang_mo: ERP báo bạn này đang diễn (ERP không gửi số — Thùy 14/12)
         const moi = da && vuaXong.ten === x.ten && Date.now() - vuaXong.t < 4000
         h += `<div class="lb-r${da ? ' da' : ''}${moi ? ' moi' : ''}"><span class="lb-ten">${esc(x.ten)}</span>` +
           (dang ? '<span class="lb-dang">🎁 đang mở…</span>' : da ? `${x.qua ? '<span title="quà đặc biệt">🧋</span>' : ''}<span class="lb-exp">+${x.exp}</span>` : '<span class="lb-cho">chờ</span>') + '</div>'

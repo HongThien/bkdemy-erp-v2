@@ -4132,6 +4132,7 @@ const ASSETS = {"chests":{"wood":"Z2xURgIAAAAEPgEAZA0AAEpTT057ImFzc2V0Ijp7Imdlbm
   canvas.addEventListener('pointerdown',e=>{
     if(phase==='loot'){reveal();return}
     if(phase==='done'){nextTurn();return}
+    if(phase==='calop_done'){dongCaLop();return}
     if(phase!=='pick')return;
     const r=canvas.getBoundingClientRect();mouse.set(((e.clientX-r.left)/r.width)*2-1,-((e.clientY-r.top)/r.height)*2+1);
     ray.setFromCamera(mouse,camera);const hits=ray.intersectObjects(chestObjs,true);
@@ -4143,7 +4144,7 @@ const ASSETS = {"chests":{"wood":"Z2xURgIAAAAEPgEAZA0AAEpTT057ImFzc2V0Ijp7Imdlbm
   addEventListener('keydown',e=>{
     if(e.ctrlKey&&e.shiftKey&&e.key.toLowerCase()==='t'){e.preventDefault();sum.open?sum.close():openSummary();return}
     if(dlg.open||sum.open||e.target.tagName==='INPUT')return;
-    if(e.key===' '||e.key==='Enter'){e.preventDefault();if(phase==='pick')startOpen();else if(phase==='loot')reveal();else if(phase==='done')nextTurn()}
+    if(e.key===' '||e.key==='Enter'){e.preventDefault();if(phase==='pick')startOpen();else if(phase==='loot')reveal();else if(phase==='done')nextTurn();else if(phase==='calop_done')dongCaLop()}
     if(phase==='pick'&&['1','2','3'].includes(e.key))selectChest(+e.key-1);
   });
 
@@ -4212,28 +4213,65 @@ const ASSETS = {"chests":{"wood":"Z2xURgIAAAAEPgEAZA0AAEpTT057ImFzc2V0Ijp7Imdlbm
   const tierExp=v=>v<=30?1:v<=60?2:v<=110?3:v<=180?4:5;
   function curLop(ep){const exp=Math.max(10,Math.round((+ep.exp||0)/10)*10),g=+ep.giai||3,vals=chiaKichBan(exp,10);
     return {name:ep.ten||'',hid:ep.hid||null,giai:g,chest:g===1?2:g===2?1:0,price:0,k:0,vals,mults:[0,0,0],tiers:vals.map(tierExp),revealed:0,mode:'lop',n:++nLop,qua:ep.qua||null}}
-  function bomHang(){if(!hangLop.length||!chestObjs.length)return;if(phase==='pick')startOpen(hangLop.shift());else if(phase==='done')nextTurn()}
+  function bomHang(){if(!hangLop.length||!chestObjs.length)return;if(phase==='pick'){const p=hangLop.shift();if(p.loai==='ca_lop')moCaLop(p);else startOpen(p)}else if(phase==='done')nextTurn();else if(phase==='calop_done')dongCaLop()}
+  // ⚡ MỞ CẢ LỚP (Thùy 14/12): ERP gửi 1 tin {loai:'ca_lop',ds:[{ten,hid,giai,exp,qua}]} cho MỌI bạn chưa mở ⇒ các rương có bạn nhận
+  // cùng bật nắp ⇒ bảng kết quả (lib/bk-ca-lop.js) lật số từng bạn ⇒ lật XONG mới báo ERP 'xong' {hids} — trước đó ERP + bảng lớp giấu số.
+  let caLopIdx=[];
+  async function moCaLop(p){
+    const ds=(p.ds||[]).filter(x=>x&&x.ten!=null);
+    if(phase!=='pick'||!ds.length){setTimeout(bomHang,60);return}
+    phase='calop';
+    const idx=caLopIdx=[0,1,2].filter(i=>ds.some(x=>(+x.giai===1?2:+x.giai===2?1:0)===i));
+    $('pickUI').classList.add('hide');$('histPanel').classList.remove('show');
+    hint('Mở rương <b>CẢ LỚP</b> · '+ds.length+' bạn','BUỔI HỌC');
+    chestObjs.forEach((g,i)=>{g.rotation.y=0;g.position.y=0;rings[i].scale.setScalar(1);rings[i].material.opacity=0});
+    beep(160,.5,'sawtooth',.05);
+    await tween(700,(q,raw)=>idx.forEach(i=>{const ch=chestObjs[i];ch.rotation.z=Math.sin(raw*Math.PI*8)*.09*(1-raw);ch.position.y=Math.abs(Math.sin(raw*Math.PI*4))*.25*(1-raw)}),E.linear);
+    idx.forEach(i=>{chestObjs[i].rotation.z=0;chestObjs[i].position.y=0});
+    beep(300,.6,'triangle',.1,1200);
+    await tween(800,q=>idx.forEach(i=>{if(lids[i])lids[i].rotation.x=-2.0*q;rings[i].material.opacity=.7*q}),E.back);
+    shake=.1;idx.forEach(i=>burst(new T.Vector3(CHEST_X[i],1.2,0),0xffe9a0,30));
+    await wait(500);
+    if(window.BKCaLop)await BKCaLop.chieu(ds,{tieuDe:'🎁 MỞ RƯƠNG CẢ LỚP',beep,onDong:dongCaLop});
+    fanfare();confetti(260);
+    ds.forEach(x=>window.BKLopBang&&BKLopBang.xong(x.ten));
+    const hids=ds.map(x=>x.hid).filter(Boolean);
+    if(KENH_LOP&&hids.length)KENH_LOP.send({type:'broadcast',event:'mo',payload:{game:'mo_ruong',loai:'xong',hids,t:Date.now()}});
+    for(const x of ds)if(x.qua==='tra_sua'&&window.bkTraSua)await window.bkTraSua({ten:x.ten,giai:+x.giai||3,exp:+x.exp||0,sound:S.cfg.sound});
+    phase='calop_done';
+    hint($('hintT').innerHTML,'SPACE ĐỂ ĐÓNG BẢNG');
+  }
+  async function dongCaLop(){
+    if(phase!=='calop_done')return;phase='closing';
+    window.BKCaLop&&BKCaLop.dong();
+    const idx=caLopIdx;caLopIdx=[];
+    beep(500,.25,'triangle',.06,200);
+    await tween(500,q=>idx.forEach(i=>{if(lids[i])lids[i].rotation.x=-2.0*(1-q);rings[i].material.opacity=.7*(1-q)}),E.inout);
+    phase='pick';
+    $('pickUI').classList.remove('hide');
+    hint('Chờ thầy cô mở rương cho bạn tiếp theo…','BUỔI HỌC');setTimeout(bomHang,60);
+  }
   function ketNoiLop(){
     document.body.classList.add('lop');
   // Chế độ 1 (TV riêng): bảng cả lớp ERP gửi qua kênh (lib/bk-lop-bang.js). Chế độ 2 nhúng trong ERP đã có danh sách ⇒ không nạp.
   if(!NHUNG){const lb=document.createElement('script');lb.src='lib/bk-lop-bang.js';document.head.appendChild(lb)}
     const st=document.createElement('style');st.textContent='body.lop #pname,body.lop .nameRow,body.lop #chestBtns,body.lop #btnOpen,body.lop #legend,body.lop #btnSettings,body.lop #histBtn,body.lop #btnReset{display:none!important}';document.head.appendChild(st);
-    const ts=document.createElement('script');ts.src='lib/bk-tra-sua.js';document.head.appendChild(ts); // hiệu ứng 🧋 dùng chung mọi game bản lớp (xem thử: Ctrl+Shift+M)
+    const ts=document.createElement('script');ts.src='lib/bk-tra-sua.js';document.head.appendChild(ts);const cl=document.createElement('script');cl.src='lib/bk-ca-lop.js';document.head.appendChild(cl); // hiệu ứng 🧋 dùng chung mọi game bản lớp (xem thử: Ctrl+Shift+M)
     hint(BUOI?'Chờ thầy cô mở rương cho bạn…':'Thiếu mã buổi — mở từ màn Buổi học trên ERP','BUỔI HỌC');
     if(!BUOI)return;
     const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';
     s.onload=()=>{const sb=window.supabase.createClient(SB_URL,SB_KEY);
       const ch=sb.channel('bk-lop:'+BUOI,{config:{broadcast:{self:false},presence:{key:'tv'}}});KENH_LOP=ch;
       // cùng kênh bk-lop:<buổi> với các TV game khác ⇒ chỉ nhận lệnh của ĐÚNG game này (GV có thể mở 2 tab TV)
-      ch.on('broadcast',{event:'mo'},m=>{const p=m.payload||{};if(p.game&&p.game!=='mo_ruong')return;if(p.loai)return; // loai = tin báo (xong…), không phải lệnh mở
+      ch.on('broadcast',{event:'mo'},m=>{const p=m.payload||{};if(p.game&&p.game!=='mo_ruong')return;if(p.loai==='ca_lop'){(p.ds||[]).forEach(x=>window.BKLopBang&&BKLopBang.cho(x.ten));hangLop.push(p);bomHang();return}if(p.loai)return; // loai = tin báo (xong…), không phải lệnh mở
 window.BKLopBang&&BKLopBang.cho(p.ten);hangLop.push(p);bomHang()});
       ch.on('broadcast',{event:'ds'},m=>{window.BKLopBang&&BKLopBang.cap(m.payload)}); // bảng lớp (chế độ 1)
-    ch.subscribe(t=>{if(t==='SUBSCRIBED')ch.track({role:'tv'})})}; // ERP thấy "● TV đã nối" qua presence
+    ch.subscribe(t=>{if(t==='SUBSCRIBED')ch.track({role:'tv',ca_lop:true})})}; // ERP thấy "● TV đã nối" qua presence · ca_lop = bản game biết diễn "mở cả lớp"
     s.onerror=()=>hint('Không tải được thư viện kết nối — kiểm tra mạng','BUỔI HỌC');
     document.head.appendChild(s)}
   if(LOP)ketNoiLop();
   renderBtns();renderNames();renderHist();
-  window.__dbg={renderer,scene,camera,get phase(){return phase},get sparks(){return sparks.length}};
+  window.__dbg={renderer,scene,camera,get phase(){return phase},get sparks(){return sparks.length},lop:p=>{hangLop.push(p);bomHang()}};
   loadAll().then(()=>{if(LOP)bomHang()}).catch(e=>{$('loading').textContent='Không tải được model 3D: '+e.message;console.error(e)});
 })();
 </script>

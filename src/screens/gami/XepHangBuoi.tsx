@@ -29,11 +29,22 @@ export default function XepHangBuoi({ buoiId, soCoMat }: { buoiId: string; soCoM
   // Dự phòng 25s (TV rớt mạng). Ref giữ dữ liệu, state chỉ để vẽ lại.
   const dangMoRef = useRef(new Map<string, string | null>()) // hid → tin 🧋 hoãn (null = không có)
   const [, veLai] = useState(0)
-  const xongMo = (hid: string) => {
-    if (!dangMoRef.current.has(hid)) return
-    const tin = dangMoRef.current.get(hid); dangMoRef.current.delete(hid); veLai((x) => x + 1); if (tin) bao(tin)
+  // Thùy 14/12 "không được hiện EXP trước khi animation xong": BỎ đồng hồ dự phòng (25 giây / 3 phút — hết giờ là lộ số khi em mở chậm hoặc
+  // nhiều bạn xếp hàng). Số chỉ hiện khi (a) game báo 'xong', (b) game rời kênh (không còn ai diễn), (c) thầy cô nhấp đúp "đang mở…".
+  const xongNhieu = (hids: string[]) => {
+    const tin: string[] = []; let doi = false
+    for (const hid of hids) {
+      if (!dangMoRef.current.has(hid)) continue
+      const t = dangMoRef.current.get(hid); dangMoRef.current.delete(hid); doi = true; if (t) tin.push(t)
+    }
+    if (!doi) return
+    veLai((x) => x + 1); guiDsRef.current() // bảng lớp trên TV nhận số của các bạn vừa diễn xong
+    if (tin.length) bao(tin.join(' · '))
   }
+  const xongMo = (hid: string) => xongNhieu([hid])
   const dangMo = (hid: string) => dangMoRef.current.has(hid)
+  const coTvRef = useRef(false)
+  const [tvCaLop, setTvCaLop] = useState(false) // game đang nối là bản biết diễn "mở cả lớp" (presence ca_lop)
   const ngheTV = useRef<((p: Record<string, unknown>) => void) | null>(null) // tin TV gửi về (Bắn Quà: điểm ván)
   useEffect(() => { NHO_GAME[buoiId] = game }, [buoiId, game])
 
@@ -64,15 +75,22 @@ export default function XepHangBuoi({ buoiId, soCoMat }: { buoiId: string; soCoM
     if (!daChot) return
     const ch = supabase.channel(kenhTV(buoiId), { config: { broadcast: { self: false } } })
     ch.on('presence', { event: 'sync' }, () => {
-      const co = Object.values(ch.presenceState()).flat().some((x) => (x as { role?: string }).role === 'tv')
-      setCoTv(co); if (co) window.setTimeout(() => guiDsRef.current(), 300) // TV vừa nối/tải lại ⇒ gửi bảng lớp
+      const tv = (Object.values(ch.presenceState()).flat() as { role?: string; ca_lop?: boolean }[]).filter((x) => x.role === 'tv')
+      const co = tv.length > 0
+      coTvRef.current = co; setCoTv(co); setTvCaLop(tv.some((x) => x.ca_lop === true))
+      if (co) window.setTimeout(() => guiDsRef.current(), 300) // TV vừa nối/tải lại ⇒ gửi bảng lớp
+      // game rời kênh (đóng trình chiếu, tắt tab) ⇒ không còn ai diễn ⇒ hiện số các bạn đang giấu. Chờ 5 giây phòng mạng chập chờn.
+      else window.setTimeout(() => { if (!coTvRef.current) xongNhieu([...dangMoRef.current.keys()]) }, 5000)
     }).on('broadcast', { event: 'mo' }, (m) => {
       const p = (m.payload ?? {}) as Record<string, unknown>
-      if (p.loai === 'xong' && typeof p.hid === 'string') xongMo(p.hid)
+      if (p.loai === 'xong') {
+        if (typeof p.hid === 'string') xongMo(p.hid)
+        if (Array.isArray(p.hids)) xongNhieu(p.hids.filter((x): x is string => typeof x === 'string')) // mở cả lớp: 1 tin cho mọi bạn
+      }
       ngheTV.current?.(p)
     }).subscribe()
     chRef.current = ch
-    return () => { chRef.current = null; supabase.removeChannel(ch); setCoTv(false) }
+    return () => { chRef.current = null; supabase.removeChannel(ch); coTvRef.current = false; setCoTv(false); setTvCaLop(false) }
   }, [buoiId, daChot])
   const guiTV = (k: KetQuaLuot, hid?: string) => {
     // `game` để TV lọc (2 TV game có thể cùng nghe 1 kênh) · `qua` = quà đặc biệt (🧋) DB đã rút — TV chỉ báo
@@ -83,7 +101,8 @@ export default function XepHangBuoi({ buoiId, soCoMat }: { buoiId: string; soCoM
   const guiDs = () => {
     const d = tt; if (!d?.da_chot || !chRef.current) return
     chRef.current.send({ type: 'broadcast', event: 'ds', payload: { game, so_co_mat: d.so_co_mat, so_da_choi: d.so_da_choi,
-      hs: d.hs.map((h) => ({ ten: h.ho_ten, giai: h.giai, exp: h.exp, qua: h.qua })) } })
+      // bạn đang diễn dở: KHÔNG gửi số xuống TV (TV tải lại giữa chừng cũng không lộ) — chỉ báo dang_mo
+      hs: d.hs.map((h) => (dangMo(h.hoc_sinh_id) ? { ten: h.ho_ten, giai: h.giai, exp: null, qua: null, dang_mo: true } : { ten: h.ho_ten, giai: h.giai, exp: h.exp, qua: h.qua })) } })
   }
   const guiDsRef = useRef(guiDs); guiDsRef.current = guiDs
   useEffect(() => { if (coTv) guiDs() }, [tt, game, coTv]) // eslint-disable-line
@@ -95,10 +114,37 @@ export default function XepHangBuoi({ buoiId, soCoMat }: { buoiId: string; soCoM
     try {
       const k = await choiLuot(buoiId, hid, game)
       guiTV(k, hid)
-      if (coTv && !k.da_choi) { dangMoRef.current.set(hid, k.qua ? `🧋 ${k.ho_ten} TRÚNG ${TEN_QUA[k.qua] ?? k.qua}! Trao xong bấm "Đã trao".` : null); window.setTimeout(() => xongMo(hid), k.game === 'chiem_dat' ? 180000 : 25000) }   // dự phòng khi TV không báo 'xong'. Chiếm Đất: em còn phải CHỌN Ô rồi thầy cô bấm ô ⇒ 25 giây là lộ EXP trước khi hoạt cảnh xong (Thùy 18/11) — chờ 3 phút
+      if (coTv && !k.da_choi) dangMoRef.current.set(hid, k.qua ? `🧋 ${k.ho_ten} TRÚNG ${TEN_QUA[k.qua] ?? k.qua}! Trao xong bấm "Đã trao".` : null) // giấu tới khi game báo 'xong' — không còn đồng hồ dự phòng (Thùy 14/12)
       setTt((p) => p && ({ ...p, so_da_choi: p.so_da_choi + (k.da_choi ? 0 : 1), so_qua_chua_trao: p.so_qua_chua_trao + (k.qua && !k.da_choi ? 1 : 0), hs: p.hs.map((x) => (x.hoc_sinh_id === hid ? { ...x, exp: k.exp, game: k.game, qua: k.qua, qua_trao_at: x.qua_trao_at ?? null } : x)) }))
       if (k.qua && !k.da_choi && !dangMo(hid)) bao(`🧋 ${k.ho_ten} TRÚNG ${TEN_QUA[k.qua] ?? k.qua}! Trao xong bấm "Đã trao".`)
     } catch (e) { bao('❌ ' + (e as Error).message) } finally { setBan(null) }
+  }
+  // ⚡ MỞ CẢ LỚP (Thùy 14/12): 1 lần bấm = mở cho MỌI bạn chưa mở. Mỗi bạn vẫn là 1 lượt fn_buoi_game_choi (DB rút + ghi sổ, bấm lặp không
+  // cộng đúp); bạn nào lỗi thì vẫn "chưa mở", bấm lại được. Game nhận MỘT tin {loai:'ca_lop', ds} ⇒ diễn 1 hoạt cảnh chung rồi báo 'xong' {hids}.
+  // Game chưa mở / là bản cũ chưa biết diễn cả lớp ⇒ không có hoạt cảnh nào để chờ ⇒ hiện số luôn.
+  const moCaLop = async () => {
+    const chua = (tt?.hs ?? []).filter((h) => h.exp == null)
+    if (!chua.length || ban) return
+    setBan('ca_lop')
+    try {
+      const kq = await Promise.allSettled(chua.map((h) => choiLuot(buoiId, h.hoc_sinh_id, game)))
+      const ok = new Map<string, KetQuaLuot>(); let loi = ''
+      for (let i = 0; i < kq.length; i++) { const r = kq[i]; if (r.status === 'fulfilled') ok.set(chua[i].hoc_sinh_id, r.value); else loi = (r.reason as Error).message }
+      const moi = [...ok].filter(([, k]) => !k.da_choi)
+      const tinQua = (k: KetQuaLuot) => (k.qua ? `🧋 ${k.ho_ten} TRÚNG ${TEN_QUA[k.qua] ?? k.qua}! Trao xong bấm "Đã trao".` : null)
+      const dien = coTv && tvCaLop && ok.size > 0
+      if (dien) {
+        moi.forEach(([hid, k]) => dangMoRef.current.set(hid, tinQua(k)))
+        guiTVTho({ game, loai: 'ca_lop', ds: [...ok].map(([hid, k]) => ({ ten: k.ho_ten, hid, giai: k.giai, exp: k.exp, qua: k.qua })), t: Date.now() })
+      }
+      setTt((p) => p && ({ ...p, so_da_choi: p.so_da_choi + moi.length, so_qua_chua_trao: p.so_qua_chua_trao + moi.filter(([, k]) => k.qua).length,
+        hs: p.hs.map((x) => { const k = ok.get(x.hoc_sinh_id); return k ? { ...x, exp: k.exp, game: k.game, qua: k.qua, qua_trao_at: x.qua_trao_at ?? null } : x }) }))
+      const tin = dien ? [] : moi.map(([, k]) => tinQua(k)).filter((x): x is string => !!x)
+      if (loi) bao(`❌ ${chua.length - ok.size} bạn chưa mở được: ${loi}`)
+      else if (tin.length) bao(tin.join(' · '))
+      else if (!dien && coTv) bao(`✓ Đã mở ${ok.size} bạn — game trên TV là bản cũ, tải lại trang game để xem hoạt cảnh cả lớp`)
+      else bao(`✓ Đã mở cho ${ok.size} bạn`)
+    } finally { setBan(null) }
   }
   const chieuLai = async (hid: string, gm: string | null) => {
     setBan(hid)
@@ -107,6 +153,7 @@ export default function XepHangBuoi({ buoiId, soCoMat }: { buoiId: string; soCoM
   const soNhiCan = tt ? (tt.so_co_mat >= 2 ? 1 : 0) : 0
   const duChon = !!nhat && nhi.length >= soNhiCan && (!tt || nhi.length <= tt.toi_da_nhi)
   const theoGiai = useMemo(() => (tt ? [1, 2, 3].map((gi) => tt.hs.filter((h) => h.giai === gi)) : []), [tt])
+  const soChuaMo = tt ? tt.hs.filter((h) => h.exp == null).length : 0 // số nút "Mở" đang hiện (nhãn nút Mở cả lớp)
 
   if (loi) return <div className="mb-4 rounded-xl border border-rose-200 bg-rose-50 p-3 text-sm text-rose-700">Xếp hạng buổi: {loi}</div>
   if (!tt) return <div className="mb-4 rounded-xl bg-white p-3 text-sm text-slate-400 shadow-sm">Đang tải xếp hạng buổi…</div>
@@ -197,12 +244,17 @@ export default function XepHangBuoi({ buoiId, soCoMat }: { buoiId: string; soCoM
               <BanQuaLop buoiId={buoiId} coTv={coTv} guiTV={guiTVTho} ngheTV={ngheTV} onXong={() => tai()}
                 coMat={tt.hs.map((h) => ({ hoc_sinh_id: h.hoc_sinh_id, ho_ten: h.ho_ten, giai: h.giai }))} />
             )}
+            {!g.ca_lop && g.co_luat && soChuaMo > 0 && (
+              <button disabled={ban != null} onClick={moCaLop} className="mt-2 min-h-10 w-full rounded-lg bg-amber-500 px-3 text-sm font-black text-white hover:bg-amber-600 disabled:opacity-40"
+                title="Mở một lượt cho mọi bạn chưa mở — game diễn chung 1 hoạt cảnh rồi hiện bảng kết quả cả lớp">
+                {ban === 'ca_lop' ? 'Đang mở cả lớp…' : `⚡ Mở cả lớp — ${soChuaMo} bạn chưa mở`}</button>
+            )}
             <div className="mt-2 space-y-1">
               {tt.hs.filter((h) => !g.ca_lop || h.exp != null).map((h) => (
                 <div key={h.hoc_sinh_id} className="flex items-center gap-2 rounded-lg bg-indigo-50/60 px-2 py-1.5">
                   <span className="w-16 shrink-0 text-xs font-bold text-slate-500">{TEN_GIAI[h.giai]}</span>
                   <span className="min-w-0 flex-1 truncate text-sm font-semibold text-slate-800">{h.ho_ten}</span>
-                  {h.exp != null && dangMo(h.hoc_sinh_id) ? <span className="text-sm font-bold text-amber-600">🎁 đang mở…</span> : h.exp != null ? (
+                  {h.exp != null && dangMo(h.hoc_sinh_id) ? <span onDoubleClick={() => xongMo(h.hoc_sinh_id)} className="cursor-default select-none text-sm font-bold text-amber-600" title="Số hiện khi game diễn xong. Game đã xong mà số chưa hiện ⇒ nhấp đúp vào đây.">🎁 đang mở…</span> : h.exp != null ? (
                     <>
                       <span className="text-sm font-black text-emerald-700">+{h.exp} EXP</span>
                       {h.qua && (h.qua_trao_at
@@ -214,13 +266,14 @@ export default function XepHangBuoi({ buoiId, soCoMat }: { buoiId: string; soCoM
                       {!g.ca_lop && <button disabled={ban === h.hoc_sinh_id} onClick={() => chieuLai(h.hoc_sinh_id, h.game)} className="rounded-md px-2 py-1 text-xs text-indigo-600 hover:bg-white" title="Chiếu lại lên TV (không cộng thêm)">↻ TV</button>}
                     </>
                   ) : (
-                    <button disabled={ban === h.hoc_sinh_id || !g.co_luat} onClick={() => moChoBan(h.hoc_sinh_id)} className="min-h-9 rounded-md bg-indigo-600 px-3 text-xs font-bold text-white disabled:opacity-40">{g.ten.split(' ')[0]} Mở cho bạn này</button>
+                    <button disabled={ban === h.hoc_sinh_id || ban === 'ca_lop' || !g.co_luat} onClick={() => moChoBan(h.hoc_sinh_id)} className="min-h-9 rounded-md bg-indigo-600 px-3 text-xs font-bold text-white disabled:opacity-40">{g.ten.split(' ')[0]} Mở cho bạn này</button>
                   )}
                 </div>
               ))}
             </div>
             <p className="mt-2 text-[11px] text-slate-500">{g.ca_lop ? 'Bắn Quà: cả lớp chơi 1 ván trên TV; hệ thống quay đạn, xếp hạng và cộng EXP khi thầy cô bấm Chốt (nguồn "Trên lớp"). Mỗi buổi 1 game.' : 'Mỗi bạn 1 lượt/buổi. Kết quả do hệ thống rút và cộng EXP ngay (nguồn "Trên lớp"); TV chỉ chiếu lại cho cả lớp xem.'}
               {game === 'chiem_dat' && ' Chiếm Đất: bạn chọn ô bất kì đúng cấp giải trên TV (Giải 3 ★ · Nhì ★★ · Nhất ★★★), thầy cô bấm ô đó.'}
+              {!g.ca_lop && ` ⚡ Mở cả lớp: mở một lượt cho mọi bạn chưa mở${game === 'chiem_dat' ? ' (máy tự chọn ô đúng cấp giải cho từng bạn)' : ''}. Số EXP chỉ hiện ở đây sau khi game diễn xong.`}
               {' '}Quà đặc biệt 🧋 trà sữa: rất hiếm, giải càng cao càng dễ trúng; trúng thì ERP báo và có nút "Đã trao".</p>
           </div>
 
@@ -235,7 +288,7 @@ export default function XepHangBuoi({ buoiId, soCoMat }: { buoiId: string; soCoM
       )}
       {msg && <div className="border-t border-slate-100 px-4 py-1.5 text-xs font-medium text-slate-600">{msg}</div>}
       {trinhChieu && tt.da_chot && createPortal(
-        <TrinhChieu tt={tt} g={g} buoiId={buoiId} ban={ban} coTv={coTv} msg={msg} onMo={moChoBan} onChieuLai={chieuLai} dangMo={dangMo}
+        <TrinhChieu tt={tt} g={g} buoiId={buoiId} ban={ban} coTv={coTv} msg={msg} onMo={moChoBan} onChieuLai={chieuLai} dangMo={dangMo} onMoCaLop={moCaLop} onHien={xongMo} soChuaMo={soChuaMo}
           onDong={() => { setTrinhChieu(false); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}) }}>
           {g.ca_lop && (
             <BanQuaLop buoiId={buoiId} coTv={coTv} guiTV={guiTVTho} ngheTV={ngheTV} onXong={() => tai()}
@@ -249,9 +302,10 @@ export default function XepHangBuoi({ buoiId, soCoMat }: { buoiId: string; soCoM
 // ───────── 🖥 MÀN TRÌNH CHIẾU: game (iframe bản lớp) + bảng cả lớp — 1 màn để cast lên TV ─────────
 // iframe vẫn là trang game `?che_do=lop` (nghe kênh bk-lop:<buổi>, báo presence) ⇒ không đổi gì phía game.
 // Danh sách chữ TO để cả lớp đọc từ TV: nhóm theo giải, ai đã mở thì hiện +EXP (và 🧋 nếu trúng), GV bấm "Mở" ngay trên tên.
-function TrinhChieu({ tt, g, buoiId, ban, coTv, msg, onMo, onChieuLai, onDong, dangMo, children }: {
+function TrinhChieu({ tt, g, buoiId, ban, coTv, msg, onMo, onChieuLai, onDong, dangMo, onMoCaLop, onHien, soChuaMo, children }: {
   tt: GiaiBuoi; g: (typeof GAME_LOP)[number]; buoiId: string; ban: string | null; coTv: boolean; msg: string | null
-  onMo: (hid: string) => void; onChieuLai: (hid: string, gm: string | null) => void; onDong: () => void; dangMo: (hid: string) => boolean; children?: React.ReactNode
+  onMo: (hid: string) => void; onChieuLai: (hid: string, gm: string | null) => void; onDong: () => void; dangMo: (hid: string) => boolean
+  onMoCaLop: () => void; onHien: (hid: string) => void; soChuaMo: number; children?: React.ReactNode
 }) {
   const vungRef = useRef<HTMLDivElement | null>(null)
   useEffect(() => { const k = (e: KeyboardEvent) => { if (e.key === 'Escape' && !document.fullscreenElement) onDong() }; addEventListener('keydown', k); return () => removeEventListener('keydown', k) }, [onDong])
@@ -273,6 +327,12 @@ function TrinhChieu({ tt, g, buoiId, ban, coTv, msg, onMo, onChieuLai, onDong, d
         </div>
         <div className="min-h-0 flex-1 overflow-auto p-3">
           {children}
+          {/* Game trong khung chưa nối kênh (coTv=false) thì bấm Mở sẽ không có hoạt cảnh mà số hiện luôn ⇒ khoá nút tới khi "Đang nối game…" tắt */}
+          {!g.ca_lop && soChuaMo > 0 && (
+            <button disabled={ban != null || !coTv} onClick={onMoCaLop} title="Mở một lượt cho mọi bạn chưa mở"
+              className="mb-3 min-h-12 w-full rounded-xl bg-amber-500 px-4 text-lg font-black text-white shadow hover:bg-amber-400 disabled:opacity-40">
+              {ban === 'ca_lop' ? 'Đang mở cả lớp…' : `⚡ Mở cả lớp · ${soChuaMo} bạn`}</button>
+          )}
           {!g.ca_lop && nhom.map((ds, i) => ds.length > 0 && (
             <div key={i} className="mb-3">
               <div className={`mb-1.5 inline-block rounded-lg bg-gradient-to-r px-3 py-1 text-base font-black text-white shadow ${MAU[i + 1]}`}>{TEN_GIAI[(i + 1) as 1 | 2 | 3]}</div>
@@ -280,14 +340,14 @@ function TrinhChieu({ tt, g, buoiId, ban, coTv, msg, onMo, onChieuLai, onDong, d
                 {ds.map((h) => (
                   <div key={h.hoc_sinh_id} className={`flex items-center gap-2 rounded-xl px-3 py-2 ${h.exp != null && !dangMo(h.hoc_sinh_id) ? 'bg-emerald-500/15' : 'bg-white/5'}`}>
                     <span className="min-w-0 flex-1 break-words text-lg font-bold leading-tight">{h.ho_ten}</span>
-                    {h.exp != null && dangMo(h.hoc_sinh_id) ? <span className="text-lg font-black text-amber-300">🎁 đang mở…</span> : h.exp != null ? (
+                    {h.exp != null && dangMo(h.hoc_sinh_id) ? <span onDoubleClick={() => onHien(h.hoc_sinh_id)} className="cursor-default select-none text-lg font-black text-amber-300" title="Số hiện khi game diễn xong. Game đã xong mà số chưa hiện ⇒ nhấp đúp vào đây.">🎁 đang mở…</span> : h.exp != null ? (
                       <>
                         {h.qua && <span className="text-lg" title={TEN_QUA[h.qua] ?? h.qua}>🧋</span>}
                         <span className="text-xl font-black text-emerald-300 tabular-nums">+{h.exp}</span>
                         <button disabled={ban === h.hoc_sinh_id} onClick={() => onChieuLai(h.hoc_sinh_id, h.game)} className="rounded-md px-1.5 text-sm text-white/60 hover:bg-white/10" title="Chiếu lại (không cộng thêm)">↻</button>
                       </>
                     ) : (
-                      <button disabled={ban === h.hoc_sinh_id} onClick={() => onMo(h.hoc_sinh_id)}
+                      <button disabled={ban === h.hoc_sinh_id || ban === 'ca_lop' || !coTv} onClick={() => onMo(h.hoc_sinh_id)}
                         className="min-h-10 rounded-lg bg-indigo-500 px-4 text-base font-black text-white hover:bg-indigo-400 disabled:opacity-40">{g.ten.split(' ')[0]} Mở</button>
                     )}
                   </div>
@@ -297,7 +357,7 @@ function TrinhChieu({ tt, g, buoiId, ban, coTv, msg, onMo, onChieuLai, onDong, d
           ))}
         </div>
         {msg && <div className="border-t border-white/10 px-4 py-2 text-sm font-bold text-amber-200">{msg}</div>}
-        <div className="border-t border-white/10 px-4 py-2 text-xs text-white/50">EXP cộng ngay khi bấm Mở (nguồn "Trên lớp"). Esc: thoát trình chiếu.</div>
+        <div className="border-t border-white/10 px-4 py-2 text-xs text-white/50">EXP cộng ngay khi bấm Mở (nguồn "Trên lớp"); số chỉ hiện ở cột này sau khi game diễn xong. Esc: thoát trình chiếu.</div>
       </aside>
     </div>
   )
