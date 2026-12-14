@@ -1,0 +1,250 @@
+# Sổ tay Đại số 8 — CHỌN BÀI từ ba chuyên đề Đại số 8 (Thùy 14/12). Chỉ là ĐỀ XUẤT, chưa ghi gì.
+# Kí hiệu câu: NC = Chuyên đề nâng cao Đại số 8 · ON = Chuyên đề Đại số ôn thi HKI · CK = Chuyên đề nâng cao Đại số 8 — Cuối kì 1 (số = thứ tự trong chuyên đề, xem chup.json)
+# @ <mã dạng bản đồ>            mở một dạng
+# + <câu> | <mức> | <vì sao>    bài đề xuất. Mức: tb = tiêu biểu · db = đặc biệt · cn = cân nhắc (khó / ít gặp)
+# = <câu> <câu> … | <ghi chú>   bài cùng khuôn, gộp vào bài đề xuất ngay phía trên
+# - <câu> … | <lí do>           loại
+# @ X | <tên>                   bài không khớp dạng nào của bản đồ
+
+# ───────── Chủ đề Đơn thức – đa thức (NCD00153)
+@ NDB00664
++ ON5 | tb | Đếm số đơn thức trong một dãy: có đủ ba bẫy — căn chứa biến, biến ở mẫu, tích hai đơn thức chưa thu gọn.
+= ON1 ON2 ON3 ON4 ON47 ON48 | Cùng khuôn "biểu thức nào là đơn thức"; ON48 là bản đếm trong 10 biểu thức.
+@ NDB00665
++ ON8 | tb | Phải nhân các thừa số số với nhau rồi mới đọc hệ số.
+= ON6 ON7 ON9 ON49 | Cùng khuôn đọc hệ số.
+= ON10 | Hỏi phần biến của đơn thức chưa thu gọn — có thể làm ý b của bài trên.
+@ NDB00666
++ ON11 | tb | Bẫy $-3^2$: đó là hệ số, không tính vào bậc.
+= ON12 ON13 ON14 ON15 | Cùng khuôn tìm bậc đơn thức.
+@ NDB00667
++ ON50 | tb | Xếp các đơn thức thành nhóm đồng dạng (tự luận), có hệ số là số vô tỉ.
+= ON16 ON17 ON51 | Cùng khuôn; ON51 có hệ số chứa hằng số $a$.
+@ NDB00668
++ ON54 | tb | Nhận biết đa thức (tự luận): có biến ở mẫu, có hệ số vô tỉ, có số.
++ ON19 | tb | Đa thức thu gọn: không còn hai hạng tử đồng dạng.
+= ON18 ON20 ON52 | Cùng khuôn nhận biết đa thức / đa thức thu gọn.
+- ON53 | Đáp án trong kho ghi "3 đa thức" vì loại ba đơn thức ra; theo sách giáo khoa mỗi đơn thức cũng là một đa thức nên cả 6 biểu thức đều là đa thức. Câu cần sửa trong kho.
+@ NDB00669
++ ON22 | tb | Phải nhân ra và thu gọn rồi mới đọc hệ số cao nhất.
+= ON21 ON55 | Cùng khuôn đọc hệ số của đa thức.
+@ NDB00670
++ ON56 | tb | Thu gọn rồi mới xác định bậc (tự luận).
++ ON25 | db | Thu gọn xong các hạng tử chứa biến triệt tiêu hết, đa thức còn lại số $3$ nên bậc $0$.
+= ON23 ON24 ON26 ON27 | Cùng khuôn tìm bậc đa thức; ON26 cũng có hạng tử triệt tiêu.
+@ NDB00680
++ NC45 | tb | Rút gọn rồi chứng minh chia hết: nhân ra thì các hạng tử bậc ba triệt tiêu, còn $-5n^2-5n$.
+= NC19 NC44 NC46 | Cùng khuôn "rút gọn rồi chứng minh chia hết với mọi số nguyên $n$".
++ NC15 | db | Biểu thức chứa ba tham số, thay $x=\dfrac{a+b+c}{2}$: rút gọn còn $ab+bc+ca$.
+@ NDB00681
++ NC47 | tb | Hai biến: nhân ra, các hạng tử $ab$ và số triệt tiêu, còn $16(b-a)$. Đề gốc ghi $a,b\in\mathbb{R}$ — đưa vào sổ tay phải sửa thành số nguyên.
++ NC26 | db | Số mũ $2023$: không tính được từng luỹ thừa, phải nhân ra để các hạng tử triệt tiêu, còn $2(xy^{2024}-x^{2023})$.
+@ NDB00682
++ NC16 | db | Thay $2026=x+1$ rồi các hạng tử triệt tiêu dần từ trái sang phải.
+= NC40 | Cùng đề, chỉ đổi năm.
+@ NDB01370
++ NC42 | tb | Diện tích còn lại = diện tích mảnh đất trừ diện tích ao; nhân đa thức rồi thu gọn.
+= NC21 NC30 NC34 | Cùng cách: viết chu vi, diện tích hình chữ nhật theo biến (ba bài đều cần hình).
++ NC36 | tb | Hộp không nắp gấp từ tấm bìa: viết kích thước đáy và chiều cao theo $x$, $y$, có ý thay số. Cần hình.
++ NC37 | db | Giá điện bậc thang: cộng tiền từng bậc rồi thu gọn thành đa thức một biến.
++ NC33 | cn | Chuyển động ngược chiều trên sông: khoảng cách = tổng hai quãng đường; có ý suy ngược tìm $x$.
+@ NDB01419
++ NC39 | db | Xác định đa thức biết số dư khi chia cho $x-1$, $x-2$ và thương khi chia cho $(x-1)(x-2)$: đặt dư là $ax+b$.
+
+# ───────── Chủ đề Hằng đẳng thức (NCD00154)
+@ NDB00688
++ ON57 | tb | Khai triển bình phương của hiệu, hệ số là phân số.
++ ON30 | tb | Chiều ngược: viết đa thức thành bình phương của một hiệu.
+= ON28 ON29 ON31 ON32 ON33 ON58 ON59 ON60 | Cùng khuôn khai triển / viết gọn bình phương của tổng, hiệu.
+@ NDB00692
++ ON75 | tb | $(3x+y)(y-3x)$: xếp lại thứ tự để thấy $(y+3x)(y-3x)$.
++ ON76 | db | Tích hai đa thức bốn hạng tử: nhóm thành $[(x-w)-(y-z)][(x-w)+(y-z)]$.
+= ON41 ON42 ON43 ON44 ON45 ON46 ON72 ON73 ON74 | Cùng khuôn hiệu hai bình phương (trắc nghiệm nhận biết).
+@ NDB00690
++ ON35 | tb | Khai triển lập phương của hiệu, hai biến.
++ ON63 | db | Chỉ hỏi hệ số của một hạng tử trong khai triển, không cần viết cả khai triển.
+= ON34 ON36 ON62 ON64 ON65 ON66 | Cùng khuôn khai triển lập phương; ON34 và ON62 cùng một biểu thức.
+@ NDB00691
++ ON67 | tb | Viết hiệu hai lập phương thành tích. Đề gốc mở đầu bằng chữ "Vd :" — sửa lời khi đưa vào sổ tay.
++ ON39 | tb | Chiều ngược: viết tích thành hiệu hai lập phương.
+= ON37 ON38 ON40 ON71 | Cùng khuôn tổng, hiệu hai lập phương.
+- ON68 ON69 ON70 | Đề khuyết: chỉ có dãy dấu chấm, không đủ dữ kiện để điền (câu của phiếu điền ô, mất phần đề).
+@ NDB00973
++ ON79 | tb | Ba hằng đẳng thức bậc hai trong một biểu thức.
++ ON100 | tb | Hai lập phương của tổng, hiệu.
++ ON82 | tb | Chứng minh giá trị không phụ thuộc biến, có hiệu hai lập phương.
++ ON80 | db | $(x+2)(x^2-2x+5)$ trông giống tổng hai lập phương nhưng $x^2-2x+5$ không phải bình phương thiếu của hiệu — phải nhân thường.
+= ON77 ON78 ON81 ON83 ON84 ON97 ON98 ON99 ON101 | Cùng khuôn rút gọn bằng hằng đẳng thức; ON84 và ON97 chỉ khác số.
+@ NDB00971
++ ON90 | tb | Tính nhanh: nhận ra bình phương của một hiệu.
++ ON87 | tb | Tính nhanh bằng hiệu hai bình phương.
++ ON88 | tb | Viết biểu thức thành bình phương rồi mới thay số.
++ ON103 | db | Cho tổng và hiệu của hai số, tính $x^2-y^2$ mà không cần tìm $x$, $y$.
+= ON61 ON85 ON86 ON89 ON102 ON104 ON105 ON106 | Cùng khuôn tính nhanh / tính giá trị bằng hằng đẳng thức bậc hai.
+@ NDB00970
++ ON91 | tb | Nhận ra lập phương của một hiệu rồi thay số.
++ ON92 | db | Không khớp ngay hằng đẳng thức: thêm bớt để có $(3x+1)^3-5$.
+@ NDB00972
++ ON94 | tb | Viết thành hiệu hai lập phương rồi thay số.
+= ON93 ON95 ON96 | Cùng khuôn; ON95 và ON96 chỉ khác số.
+@ NDB00974
++ ON194 | tb | Ba hằng đẳng thức bậc hai, các hạng tử $x^2$ triệt tiêu.
++ ON197 | tb | Hai lập phương: các hạng tử bậc ba và bậc hai triệt tiêu.
++ ON240 | tb | Hiệu hai lập phương ở vế trái.
+= NC1 ON190 ON191 ON192 ON193 ON195 ON196 ON198 ON199 ON237 ON238 ON239 ON241 | Cùng khuôn "khai triển, thu gọn còn bậc nhất"; ON239 và ON241 cùng một đề.
+@ NDB00695
++ CK47 | db | Tìm cả giá trị lớn nhất và nhỏ nhất khi biến bị chặn ($a,b\ge0$, $a+b=2$): giá trị nhỏ nhất đạt ở đầu mút.
++ CK33 | db | Bậc bốn đưa về bậc hai: ghép cặp $(x-1)(x+6)$ và $(x+2)(x+3)$ để có $(x^2+5x)^2-36$.
+@ NDB01356
++ CK4 | tb | Hàng rào ba mặt, một mặt giáp bờ sông: $S=x(180-2x)$. Cần hình.
+= NC9 NC20 CK18 CK55 | Cùng khuôn hàng rào ba mặt; NC9 cùng số liệu với CK4, CK55 cho số tiền nên phải đổi ra $24$ m lưới.
++ CK37 | db | Hàng rào ba mặt có thêm ràng buộc bề ngang không quá $20$ m: đỉnh nằm ngoài miền nên giá trị lớn nhất đạt ở biên.
++ CK23 | tb | Doanh thu khi tăng giá: số phòng giảm đều theo giá.
+= NC8 CK7 CK14 NC10 | Cùng khuôn "giá tăng (giảm) thì số lượng giảm (tăng) đều"; NC8 gần như cùng đề với CK23, CK14 là bản giảm giá vé, NC10 là năng suất cây trồng.
++ CK16 | tb | Tổng hai kích thước không đổi: diện tích lớn nhất khi thành hình vuông.
+= CK43 | Cùng khuôn (khung ảnh, chu vi $60$ cm).
++ CK24 | db | Hình chữ nhật nội tiếp tam giác vuông cân: phải dùng hình học để viết hai cạnh theo $x$. Cần hình.
+- CK9 | Đề hỏi diện tích trang giấy "nhỏ nhất" nhưng với số liệu của đề diện tích chỉ có giá trị lớn nhất (lời giải trong kho đã ghi chú điều này). Không lấy.
+@ NDB00697
++ NC28 | db | Tổng của một bình phương và một giá trị tuyệt đối bằng $0$: $(x-5y)^2+|x-2|=0$.
+@ NDB00698
++ NC11 | tb | Tách thành $(x-2y-2)^2+(y-3)^2+2$; tìm giá trị nhỏ nhất rồi tính tiếp một biểu thức luỹ thừa.
++ NC48 | tb | Cùng cách tách nhưng đề cho "bằng $0$" để tìm $x$, $y$.
+= NC12 NC14 CK1 | Cùng khuôn tìm giá trị nhỏ nhất bằng cách tách thành hai bình phương.
+@ NDB00699
++ NC5 | tb | Tách thành ba bình phương: $4(x+y)^2+(x-1)^2+(y+1)^2=0$.
++ NC13 | db | Phải nhân hai vế với $2$ rồi mới tách được ba bình phương.
++ NC7 | db | Ba biến: $(x-y-z)^2+(x-4)^2+(y-3)^2=0$.
+@ NDB04131
++ CK29 | db | Đặt $a=x^2-2x$, $b=y^2+6y$ để viết $M=(a+3)(b+12)+1987$.
+@ NDB04130
++ NC6 | tb | $x$, $y$ nguyên dương: viết $2(x-y)^2+x^2=3$ rồi xét từng trường hợp.
+= NC41 CK54 | CK54 cùng đề với NC6; NC41 cùng giả thiết, hỏi biểu thức khác.
+@ NDB04150
++ CK8 | tb | Mẫu là một bình phương: đặt $t=\dfrac{1}{x-2}$ để có biểu thức bậc hai theo $t$.
++ CK19 | tb | Tách phần nguyên; mẫu luôn dương và nhỏ nhất khi $x=1$.
++ CK41 | db | Có cả giá trị lớn nhất và nhỏ nhất: thêm bớt để tử thành một bình phương.
+= CK42 | Cùng cách với CK41.
+@ NDB01424
++ NC25 | tb | Biết $a^2+b^2$ và $ab$, tính $a+b$. Đề xuất gộp với NC23 thành một bài hai ý.
+= NC23 | Cùng giả thiết, tính $a-b$.
++ CK15 | tb | Tính giá trị biểu thức khi biết $a+b=1$: nhóm để xuất hiện $a+b$.
+= CK20 | Cùng khuôn với điều kiện $2x+y=1$.
++ CK11 | db | Giá trị nhỏ nhất có điều kiện: nhờ $x+y=1$ biểu thức rút về $x^2+y^2$.
+@ NDB04121
++ CK13 | tb | Chứng minh phân thức không âm: tử phân tích thành $(x-1)^2(x^2+x+1)$.
+@ NDB00468
++ NC2 | tb | Từ $a+b+c$ và $a^2+b^2+c^2$ suy ra $a=b=c$.
+= NC3 CK6 | Cùng khuôn, khác số và số mũ.
++ NC4 | db | Cho $a+b+c=0$ và $ab+bc+ca=0$: suy ra $a^2+b^2+c^2=0$ nên $a=b=c=0$.
+@ NDB00466
++ CK31 | tb | Bình phương điều kiện thứ nhất, dùng điều kiện thứ hai để triệt tiêu các tích chéo.
+@ NDB04122
++ CK10 | cn | Đặt ẩn là các nghịch đảo, đưa về tổng hai bình phương bằng $0$.
+@ NDB00469
++ CK22 | cn | $x+y+z=0$ kèm đẳng thức bậc ba, bậc năm.
++ NC38 | cn | $a+b+c=0$: chứng minh đẳng thức bậc năm.
+@ NDB04123
++ CK5 | tb | $a+b+c=0$ nên $a^2+b^2-c^2=-2ab$: mỗi phân thức bằng $-\dfrac12$.
+
+# ───────── Chủ đề Phân tích đa thức thành nhân tử (NCD00155)
+@ NDB00976
++ ON125 | tb | Nhóm hai – hai, hai biến.
++ ON124 | tb | Nhóm xong còn hiệu hai bình phương, ra ba nhân tử.
++ ON128 | db | Nhóm theo hằng đẳng thức: $(9x^2-y^2)-(3x+y)$.
+= ON126 ON127 ON129 ON130 ON131 ON132 ON133 ON134 ON135 ON136 ON137 ON176 | Cùng khuôn nhóm hạng tử.
+@ NDB00470
++ ON110 | tb | Ba hạng tử, hai biến: nhân tử chung $4x^2y$.
++ ON108 | tb | Hệ số đầu âm: đặt $-4x^2$ ra ngoài.
+= ON107 ON109 ON111 ON112 ON177 ON178 | Cùng khuôn đặt nhân tử chung là đơn thức.
+@ NDB00472
++ ON114 | tb | Đổi dấu $y-2x=-(2x-y)$, còn thừa số chung $4$.
++ ON117 | db | Đổi dấu với luỹ thừa bậc lẻ: $(4-x)^3=-(x-4)^3$, nhân tử chung $(x-4)^2$.
+= ON113 ON115 ON116 ON118 ON119 ON120 ON121 ON122 ON179 | Cùng khuôn đặt nhân tử chung là đa thức.
+@ NDB00977
++ ON141 | tb | Hiệu hai lập phương.
++ ON138 | tb | Bình phương của hiệu rồi hiệu hai bình phương.
++ ON146 | tb | Đa thức trùng phương: bình phương rồi hiệu hai bình phương.
++ ON153 | db | Lập phương của hiệu cộng hiệu hai bình phương: nhân tử chung $(x-y)$.
++ ON148 | db | Tổng hai lập phương cộng bội của bình phương thiếu: nhân tử chung $x^2-xy+y^2$.
+= ON139 ON140 ON142 ON143 ON144 ON145 ON147 ON149 ON150 ON151 ON152 ON154 ON155 ON156 ON157 ON158 ON159 ON180 ON181 ON182 ON183 ON184 | Cùng khuôn dùng hằng đẳng thức (kèm nhóm hoặc đặt nhân tử chung). ON144 đáp án trong kho sai.
+@ NDB00475
++ ON162 | tb | Tách hạng tử bậc nhất: $x^2-7x-18$.
++ ON160 | tb | Hệ số của $x^2$ là $-1$: đưa dấu trừ ra trước.
++ ON169 | db | Trùng phương: tách xong còn hiệu hai bình phương.
+= ON161 ON163 ON164 ON165 ON166 ON167 ON168 ON171 ON185 ON186 ON187 ON188 | Cùng khuôn tách hạng tử; ON166 cùng đa thức với ON162, ON168 cùng đa thức với ON161.
+@ NDB00476
++ ON173 | tb | Hệ số của $x^2$ khác $1$: tách $-11x=-15x+4x$.
++ ON170 | db | Hai biến: tách $-17xy=-16xy-xy$.
+= ON172 ON174 ON189 | Cùng khuôn.
+@ NDB00979
++ ON201 | tb | Đặt nhân tử chung rồi còn hiệu hai bình phương.
++ ON205 | tb | Đổi dấu để có nhân tử chung $(x-5)$.
++ ON203 | db | Hai vế có chung nhân tử $(x+4)$: chuyển vế, không được chia hai vế cho $x+4$.
+= ON200 ON202 ON204 ON206 ON207 ON208 ON209 ON242 ON243 | Cùng khuôn tìm $x$ bằng đặt nhân tử chung.
+@ NDB00980
++ ON213 | tb | Chuyển vế rồi nhóm hai – hai.
++ ON214 | tb | Nhóm thành hiệu hai bình phương.
++ ON217 | db | Sau khi nhóm có nhân tử $x^2+1$ không có nghiệm.
+= ON210 ON211 ON212 ON215 ON216 ON218 ON219 ON220 ON221 ON222 ON223 ON224 ON244 | Cùng khuôn tìm $x$ bằng nhóm hạng tử. ON211 và ON244 đáp án trong kho sai.
+@ NDB00981
++ ON225 | tb | Tách hạng tử bậc nhất rồi giải.
++ ON231 | tb | Phải khai triển, thu gọn rồi mới tách.
+= ON226 ON227 ON228 ON229 ON230 ON232 ON233 ON234 ON235 ON236 ON245 ON246 | Cùng khuôn tìm $x$ bằng tách hạng tử; ON234 cùng đề với ON225, ON245 cùng đề với ON227.
+@ NDB01427
++ NC27 | tb | Nhóm thành $(x+2)(y-1)=11$ rồi xét ước.
+= NC29 | Cùng đề, vế phải là $13$.
++ CK35 | tb | $4y^2-x^2=55$: hiệu hai bình phương bằng một số.
+= CK40 | Cùng đề với CK35.
++ CK30 | db | Tam thức bậc hai hai biến: viết thành $(x-2y+3)(x+3y-2)=11$.
+= CK39 | Cùng khuôn, dễ hơn: $(x-y)(x-2y)=18$.
++ CK17 | cn | Tích bằng $0$, mỗi thừa số là một phương trình nghiệm nguyên; một thừa số phải xét chia hết cho $3$ để loại.
+@ NDB01428
++ CK2 | tb | Thêm bớt $36n^2$ để có hiệu hai bình phương.
++ CK36 | tb | Nhẩm nghiệm $n=3$, tách nhân tử $(n-3)$ rồi xét từng trường hợp.
+@ NDB03054
++ CK44 | tb | Tự đặt hai số lẻ liên tiếp là $2n+1$, $2n+3$ rồi dùng hiệu hai bình phương.
+= CK45 | Cùng khuôn, biểu thức cho sẵn.
+@ NDB04107
++ NC32 | tb | Tích bốn số nguyên liên tiếp cộng $1$: ghép cặp để có $(n^2+3n+1)^2$.
++ NC43 | cn | Chứng minh không là số chính phương: $A=n^2(n+1)^2(n^2-2n+2)$, thừa số cuối kẹp giữa hai số chính phương liên tiếp.
++ NC24 | cn | Từ $3m^2+m=4n^2+n$ suy ra $(m-n)(4m+4n+1)=m^2$, rồi chứng minh hai thừa số nguyên tố cùng nhau.
+@ NDB00477
++ ON123 | cn | Không nhóm được; phải nhẩm nghiệm $x=1$. Đáp án trong kho sai — nếu lấy thì giải lại.
+= ON175 | Cùng khuôn, đáp án trong kho cũng sai.
+@ NDB04124
++ CK46 | cn | Viết hai điều kiện thành $(a-1)^3+3(a-1)=1$ và $(b-2)^3+3(b-2)=-1$, suy ra $a+b=3$.
+@ NDB01423
++ NC22 | tb | Chứng minh đẳng thức có điều kiện $a+b+c=2p$: vế trái là $(b+c)^2-a^2$.
++ CK34 | db | Bốn số có tổng bằng $0$: lập phương hai vế của $a+b=-(c+d)$.
++ NC31 | cn | Giá trị lớn nhất có ràng buộc $0\le x,y,z\le2$: dùng $(2-x)(2-y)(2-z)\ge0$ hoặc xét biến lớn nhất.
+@ NDB04125
++ CK49 | tb | $x^3+y^3+z^3=3xyz$: hai trường hợp $x+y+z=0$ hoặc $x=y=z$.
++ CK12 | db | Phải nhận ra $x^3+(2y)^3+1^3-3\cdot x\cdot 2y\cdot 1$.
+= CK21 | Cùng khuôn, các số dương nên chỉ còn trường hợp $a=b=c$.
+@ NDB04126
++ CK28 | cn | Khai triển $(a-1)(3b-1)(c-2)$ rồi dùng hai điều kiện để chứng minh bằng $0$.
+@ NDB04128
++ CK50 | tb | Điều kiện nghịch đảo đưa về $(x+y)(y+z)(z+x)=0$.
+= NC18 | Cùng khuôn.
+@ NDB04132
++ CK26 | tb | Quy đồng, đưa về $(a-b)^2(ab-1)=0$ nên $ab=1$.
+@ NDB04133
++ CK53 | tb | Xét hiệu hai biểu thức: mỗi cặp rút gọn thành hiệu hai biến, tổng bằng $0$.
+@ NDB04134
++ CK38 | tb | Điều kiện đẳng cấp bậc hai: tính $M^2$ rồi xét dấu.
+= CK48 CK52 | Cùng khuôn; CK48 đổi thứ tự $a>b$ nên kết quả đổi dấu.
+@ NDB04135
++ CK27 | tb | Thay số $2$ bằng $abc$ để ba phân thức có cùng mẫu.
++ CK51 | cn | Cộng $am$ vào hai vế của điều kiện đầu để có $m(1+a)=am+bn+cp$; tương tự với $n$, $p$.
++ CK25 | cn | Bất đẳng thức có điều kiện $a^2+b^2=a+b$.
+@ NDB04129
++ CK3 | tb | Thể tích còn lại $x^3-x=120$: phân tích thành nhân tử để tìm cạnh. Cần hình.
+
+# ───────── Ngoài bản đồ
+@ X | Phân tích thành nhân tử rồi xét dấu từng nhân tử
++ CK32 | db | $4x^2y^2-(x^2+y^2-z^2)^2$ phân tích thành bốn nhân tử; dùng bất đẳng thức tam giác để thấy cả bốn đều dương.
+
+# ───────── Loại
+@ LOAI
+- NC17 NC35 NC49 | Câu đã bị xoá khỏi kho (xoá mềm) nhưng chuyên đề còn trỏ tới.
