@@ -14,9 +14,9 @@ dungSoTay({
   nguon: ['dai.md', 'hinh.md'],
   ra: 'so-tay-kien-thuc-k7.html',
   canh: 'so-tay-kien-thuc-7.html',
-  title: 'Sổ tay kiến thức lớp 7 (bản xem thử)',
+  title: 'Sổ tay kiến thức lớp 7',
   biaTieuDe: 'SỔ TAY KIẾN THỨC LỚP 7',
-  biaPhu: 'Toán 7 · Học kì 1 · các bài nâng cao Đại số và Hình học · bản xem thử (chưa ghi vào hệ thống)',
+  biaPhu: 'Toán 7 · Học kì 1 · các bài nâng cao Đại số và Hình học · Thùy duyệt 14/12 (chưa ghi vào hệ thống)',
   hinh: HINH_K7,
   mucLuc: true,
 })

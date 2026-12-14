@@ -239,7 +239,7 @@ Bước 3: Tính tổng
 - $\dfrac{1}{1.3}+\dfrac{1}{3.5}+\ldots+\dfrac{1}{19.21}=\dfrac{1}{2}.\left(1-\dfrac{1}{21}\right)=\dfrac{10}{21}$
 Vậy $x=-\dfrac{10}{21}$.
 
-# PHẦN 3. TÌM $x$. SỐ NGUYÊN. CHIA HẾT
+# PHẦN 3. TÌM x. SỐ NGUYÊN. CHIA HẾT
 
 ### 3.1. Luỹ thừa: đặt thừa số chung, đưa về cùng cơ số
 
