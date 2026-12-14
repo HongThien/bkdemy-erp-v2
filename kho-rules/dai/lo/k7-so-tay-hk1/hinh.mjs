@@ -1,4 +1,4 @@
-// Hình vẽ bằng code cho SỔ TAY KIẾN THỨC LỚP 7 — phần Hình (6 mô hình, 42 câu — 13/12 thêm câu 9, 27, 28, 42 từ đề cương ALPHA + Tây Mỗ 2026–2027; nguồn: 11 bài Hình của "Sổ tay lớp 7" + bổ sung từ "Chuyên đề tuyển tập Hình 7 — Cuối kì 1" trên ERP) — Thùy 13/12.
+// Hình vẽ bằng code cho SỔ TAY KIẾN THỨC LỚP 7 — phần Hình (6 mô hình, 43 câu — 14/12 tách câu 23 cũ thành câu 23 + 24, số dưới đây là số mới; 13/12 thêm câu 9, 28, 29, 43 từ đề cương ALPHA + Tây Mỗ 2026–2027; nguồn: 11 bài Hình của "Sổ tay lớp 7" + bổ sung từ "Chuyên đề tuyển tập Hình 7 — Cuối kì 1" trên ERP) — Thùy 13/12.
 // Mỗi CÂU một hình riêng (spec-so-tay-kien-thuc.md §4): hình = đề bài gốc của mô hình + đúng phần câu đó dùng.
 //  · điều phải chứng minh tô ĐỎ; đường kẻ thêm trong lời giải = nét đứt đỏ; phần của đề bài gốc mà câu không dùng = nét mảnh nhạt.
 //  · hai tam giác bằng nhau cần chỉ ra thì tô nền (xanh nhạt – hồng nhạt).
@@ -181,7 +181,7 @@ const m2 = (b, h) => {
 
   const G = doiXung(A, H)
   kiem(bang(dai(B, D), dai(C, G)) && bang(dai(A, C), dai(C, G)) && songSong(D, G, B, C) && bang(dai(M, G), dai(M, D)), 'm3 BD = AC = CG, DG ∥ BC')
-  H7['k7-m3-c26'] = ve({ A, B, C, M, D, H, G })
+  H7['k7-m3-c27'] = ve({ A, B, C, M, D, H, G })
     .daGiac([A, B, C]).doan(A, D).doan(A, G).doan(B, D).doan(C, G).vuong(H, A, C).gach(H, A).gach(H, G).gach(M, A, 2).gach(M, giua(M, D), 2)
     // BD ∩ MG và CG ∩ MD đúng tại trung điểm (hai hình bình hành) ⇒ dấu gạch đặt ở 1/4 đoạn cho khỏi chồng lên giao điểm.
     .net(M, G).gach(B, giua(B, D), 3, DO).gach(A, C, 3, DO).gach(C, giua(C, G), 3, DO)
@@ -189,46 +189,54 @@ const m2 = (b, h) => {
     .diem('A:90 B:200 C:-20 M:45 D:-45 H:135 G:-135').xong()
 
   const O = cat(B, D, C, G), T = giua(D, G)
-  kiem(bang(dai(O, B), dai(O, C)) && vuongGoc(O, M, B) && vuongGoc(M, T, D) && thangHang(M, O, T), 'm3 câu 27: M, O, T thẳng hàng')
-  H7['k7-m3-c27'] = ve({ A, B, C, M, D, H, G, O, T }, { cao: 320 })
+  kiem(bang(dai(O, B), dai(O, C)) && vuongGoc(O, M, B) && vuongGoc(M, T, D) && thangHang(M, O, T), 'm3 câu 28: M, O, T thẳng hàng')
+  H7['k7-m3-c28'] = ve({ A, B, C, M, D, H, G, O, T }, { cao: 320 })
     .daGiac([A, B, C]).doan(A, D).doan(A, G).doan(B, D).doan(C, G).doan(D, G).vuong(H, A, C)
     .goc(B, C, O, 1, XANH, 22).goc(C, B, O, 1, XANH, 22).goc(C, A, B, 1, XANH, 30)
     .do(M, T).vuong(M, O, C, DO, 8).vuong(T, M, G, DO, 8).gach(T, D, 2, DO).gach(T, G, 2, DO)
     .diem('A:90 B:200 C:-20 M:45 D:-45 H:135 G:-135 O:0 T:-90').xong()
 
   const L = doiXung(M, I)
-  kiem(songSong(M, I, A, B) && bang(2 * dai(M, I), dai(A, B)) && songSong(A, L, B, C) && bang(dai(A, L), dai(M, C)), 'm3 câu 28: MI ∥ AB, MI = AB : 2')
-  H7['k7-m3-c28'] = ve({ A, B, C, M, I, L })
+  kiem(songSong(M, I, A, B) && bang(2 * dai(M, I), dai(A, B)) && songSong(A, L, B, C) && bang(dai(A, L), dai(M, C)), 'm3 câu 29: MI ∥ AB, MI = AB : 2')
+  H7['k7-m3-c29'] = ve({ A, B, C, M, I, L })
     .daGiac([A, B, C]).doan(A, M).gach(M, B).gach(M, C).gach(I, A, 2).gach(I, C, 2)
     .net(I, L).net(A, L).gach(I, L, 3, DO).gach(I, M, 3, DO)
     .do(M, I).do(A, B)
     .diem('A:120 B:200 C:-20 M:-90 I:-10 L:45').xong()
 }
 {
-  // Câu 23: thêm giả thiết tam giác vuông tại B (BA đứng, BC ngang).
+  // Câu 23, 24: thêm giả thiết tam giác vuông tại B (BA đứng, BC ngang). Thùy 14/12: một câu một điều chứng minh ⇒ tách câu 23 cũ thành hai câu.
   const B = [0, 0], A = [0, 3], C = [4, 0], M = giua(B, C), D = doiXung(A, M), N = cat(A, [A[0] + 1, A[1]], D, C)
-  kiem(vuongGoc(D, C, B) && bang(dai(C, N), dai(B, A)) && thangHang(D, C, N), 'm3 câu 23')
-  H7['k7-m3-c23'] = ve({ A, B, C, M, D, N }, { cao: 320 })
+  kiem(vuongGoc(D, C, B), 'm3 câu 23: CD ⊥ BC')
+  kiem(bang(dai(C, N), dai(B, A)) && thangHang(D, C, N) && bang(dai(M, A), dai(M, N)), 'm3 câu 24: tam giác BAM = tam giác CNM')
+  // Câu 23: CD ⊥ BC — hai tam giác AMB, DMC (câu 18) tô nền.
+  H7['k7-m3-c23'] = ve({ A, B, C, M, D }, { cao: 320 })
+    .vung([A, M, B], LAM).vung([D, M, C], HONG)
+    .daGiac([A, B, C]).doan(A, D).vuong(B, A, C).gach(M, B).gach(M, C).gach(M, A, 2).gach(M, D, 2)
+    .do(C, D).vuong(C, D, M, DO, 8)
+    .diem('A:160 B:200 C:20 M:-90 D:-90').xong()
+  // Câu 24: kẻ AN ∥ BC cắt tia DC tại N — tam giác BAM = tam giác CNM; góc vuông tại C đã có từ câu 23.
+  H7['k7-m3-c24'] = ve({ A, B, C, M, D, N }, { cao: 320 })
     .vung([B, A, M], LAM).vung([C, N, M], HONG)
-    .daGiac([A, B, C]).doan(A, D).doan(D, C).doan(A, N).vuong(B, A, C).gach(M, B).gach(M, C).gach(M, A, 2).gach(M, D, 2)
-    .do(C, N).do(M, N).vuong(C, D, M, DO, 8)
+    .daGiac([A, B, C]).doan(A, D).doan(D, C).doan(A, N).vuong(B, A, C).vuong(C, N, M).gach(M, B).gach(M, C).gach(M, A, 2).gach(M, D, 2)
+    .do(C, N).do(M, N)
     .diem('A:160 B:200 C:-20 M:-90 D:-90 N:20').xong()
 }
 
 {
-  // Câu 24: thêm giả thiết tam giác vuông tại A (AB đứng, AC ngang).
+  // Câu 25: thêm giả thiết tam giác vuông tại A (AB đứng, AC ngang).
   const A = [0, 0], B = [0, 3], C = [4, 0], M = giua(B, C), D = doiXung(A, M)
-  kiem(vuongGoc(A, C, D) && bang(dai(B, C), 2 * dai(A, M)), 'm3 câu 24')
-  H7['k7-m3-c24'] = ve({ A, B, C, M, D })
+  kiem(vuongGoc(A, C, D) && bang(dai(B, C), 2 * dai(A, M)), 'm3 câu 25')
+  H7['k7-m3-c25'] = ve({ A, B, C, M, D })
     .daGiac([A, B, C]).doan(A, D).vuong(A, B, C).gach(M, B).gach(M, C).gach(M, A, 2).gach(M, D, 2).gach(A, B, 3).gach(C, D, 3)
     .do(C, D).vuong(C, A, D, DO, 8)
     .diem('A:200 B:160 C:-20 M:90 D:20').xong()
 }
 {
-  // Câu 25: tam giác lệch hơn để hai chân đường vuông góc R, S tách hẳn khỏi M.
+  // Câu 26: tam giác lệch hơn để hai chân đường vuông góc R, S tách hẳn khỏi M.
   const A = [0.5, 3.1], B = [0, 0], C = [4.4, 0], M = giua(B, C), D = doiXung(A, M), R = chan(B, A, M), S = chan(C, A, M)
   kiem(bang(dai(M, R), dai(M, S)) && songSong(B, S, C, R) && songSong(B, R, C, S) && bang(dai(B, R), dai(C, S)), 'm3 BR ∥ CS, BR = CS, MR = MS, BS ∥ CR')
-  H7['k7-m3-c25'] = ve({ A, B, C, M, D, R, S })
+  H7['k7-m3-c26'] = ve({ A, B, C, M, D, R, S })
     .daGiac([A, B, C]).doan(A, D).doan(B, R).doan(C, S).vuong(R, B, A).vuong(S, C, D).gach(M, B).gach(M, C)
     .do(B, S).do(C, R).gach(M, R, 2, DO).gach(M, S, 2, DO).gach(B, R, 3, DO).gach(C, S, 3, DO)
     .diem('A:90 B:200 C:-20 M:70 D:-90 R:160 S:-20').xong()
@@ -241,13 +249,13 @@ const m2 = (b, h) => {
   const M = chan(I, B, C), N = chan(I, A, C), P = chan(I, A, B)
   kiem(c < b && bang(dai(I, M), dai(I, N)) && bang(dai(I, M), dai(I, P)) && bang(dai(B, P) + dai(C, N), a), 'm4 IM = IN = IP, BP + CN = BC')
 
-  H7['k7-m4-c29'] = ve({ A, B, C, I, M, N, P })
+  H7['k7-m4-c30'] = ve({ A, B, C, I, M, N, P })
     .daGiac([A, B, C]).doan(B, I).doan(C, I).doan(I, M).doan(I, N).doan(I, P).vuong(M, I, C).vuong(N, I, A).vuong(P, I, A)
     .goc(B, P, I, 1, XANH, 26).goc(B, I, M, 1, XANH, 31).goc(C, M, I, 2, XANH, 26).goc(C, I, N, 2, XANH, 26)
     .gach(B, M, 1, DO).gach(B, P, 1, DO).gach(I, M, 2, DO).gach(I, N, 2, DO).gach(C, M, 3, DO).gach(C, N, 3, DO)
     .diem('A:90 B:200 C:-20 I:90 M:-90 N:40 P:160').xong()
 
-  H7['k7-m4-c30'] = ve({ A, B, C, I, M, N, P })
+  H7['k7-m4-c31'] = ve({ A, B, C, I, M, N, P })
     .nhat(B, I).nhat(C, I).daGiac([A, B, C]).doan(I, M).doan(I, N).doan(I, P).vuong(M, I, C).vuong(N, I, A).vuong(P, I, A)
     .gach(I, M, 2).gach(I, N, 2).gach(I, P, 2)
     .do(A, I).goc(A, P, I, 1, DO, 26).goc(A, I, N, 1, DO, 31)
@@ -261,39 +269,39 @@ const m2 = (b, h) => {
   kiem(c < b && bang(dai(D, B), dai(D, E)) && vuongGoc(A, O, B) && bang(dai(O, B), dai(O, E)), 'm5 DB = DE, AD trung trực BE')
   kiem(bang(dai(A, F), b) && bang(dai(D, F), dai(D, C)) && bang(dai(B, F), dai(E, C)) && songSong(B, E, F, C) && thangHang(A, D, H), 'm5 AF = AC, BE ∥ FC; A, D, H thẳng hàng')
 
-  H7['k7-m5-c31'] = ve({ A, B, C, D, E })
+  H7['k7-m5-c32'] = ve({ A, B, C, D, E })
     .vung([A, B, D], LAM).vung([A, E, D], HONG)
     .daGiac([A, B, C]).doan(A, D).gach(A, B).gach(A, E).goc(A, B, D, 1, XANH, 26).goc(A, D, E, 1, XANH, 31)
     .do(D, E).gach(D, B, 2, DO).gach(D, E, 2, DO)
     .diem('A:90 B:200 C:-20 D:-90 E:45').xong()
 
-  H7['k7-m5-c32'] = ve({ A, B, C, D, E, O })
+  H7['k7-m5-c33'] = ve({ A, B, C, D, E, O })
     .daGiac([A, B, C]).doan(D, E).doan(B, E).gach(A, B).gach(A, E).goc(A, B, D, 1, XANH, 26).goc(A, D, E, 1, XANH, 31)
     .do(A, D).vuong(O, A, E, DO, 8).gach(O, B, 2, DO).gach(O, E, 2, DO)
     .diem('A:90 B:200 C:-20 D:-90 E:45 O:200').xong()
 
-  H7['k7-m5-c33'] = ve({ A, B, C, D, E, F })
+  H7['k7-m5-c34'] = ve({ A, B, C, D, E, F })
     .vung([D, B, F], LAM).vung([D, E, C], HONG)
     .daGiac([A, B, C]).doan(A, D).doan(B, F).doan(E, F).doan(F, C).gach(D, B).gach(D, E)
     .gach(D, F, 2, DO).gach(D, C, 2, DO).gach(B, F, 3, DO).gach(E, C, 3, DO)
     .diem('A:90 B:180 C:-10 D:90 E:45 F:200').xong()
 
-  H7['k7-m5-c34'] = ve({ A, B, C, D, E, F, H })
+  H7['k7-m5-c35'] = ve({ A, B, C, D, E, F, H })
     .daGiac([A, B, C]).doan(A, H).doan(B, F).doan(E, F).gach(A, B).gach(A, E)
     .do(B, E).do(F, C).goc(B, A, E, 1, DO, 18).goc(F, A, C, 1, DO, 18).vuong(H, A, C, DO, 8)
     .diem('A:90 B:180 C:-10 D:20 E:45 F:200').xong()
 
-  H7['k7-m5-c35'] = ve({ A, B, C, D, E, F, H })
+  H7['k7-m5-c36'] = ve({ A, B, C, D, E, F, H })
     .daGiac([A, B, C]).doan(B, F).doan(E, F).doan(F, C).doan(B, E).gach(A, F).gach(A, C)
     .do(A, H).gach(H, F, 2, DO).gach(H, C, 2, DO).goc(A, F, H, 1, DO, 28).goc(A, H, C, 1, DO, 33)
     .diem('A:90 B:180 C:-10 D:20 E:45 F:200 H:-90').xong()
 }
 {
-  // Câu 36: thêm giả thiết góc B = 2 góc C (70° và 35°).
+  // Câu 37: thêm giả thiết góc B = 2 góc C (70° và 35°).
   const rad = Math.PI / 180, a = 4.8, c = a * Math.sin(35 * rad) / Math.sin(75 * rad), b = a * Math.sin(70 * rad) / Math.sin(75 * rad)
   const B = [0, 0], C = [a, 0], A = [c * Math.cos(70 * rad), c * Math.sin(70 * rad)], D = giua(B, C, c / (b + c)), E = giua(A, C, c / b)
-  kiem(bang(dai(A, C), b) && bang(c + dai(B, D), b) && bang(dai(E, D), dai(E, C)), 'm5 câu 36: AB + BD = AC')
-  H7['k7-m5-c36'] = ve({ A, B, C, D, E }, { rong: 320 })
+  kiem(bang(dai(A, C), b) && bang(c + dai(B, D), b) && bang(dai(E, D), dai(E, C)), 'm5 câu 37: AB + BD = AC')
+  H7['k7-m5-c37'] = ve({ A, B, C, D, E }, { rong: 320 })
     .daGiac([A, B, C]).doan(A, D).doan(D, E).gach(A, B).gach(A, E)
     .goc(B, A, C, 2, XANH, 15).goc(E, A, D, 2, XANH, 13).goc(C, A, B, 1, DO, 28).goc(D, E, C, 1, DO, 22)
     .gach(D, B, 2, DO).gach(D, E, 2, DO).gach(E, C, 2, DO)
@@ -306,37 +314,37 @@ const m2 = (b, h) => {
   kiem(bang(dai(B, N), dai(C, M)) && songSong(M, N, B, C) && bang(dai(H, B), dai(H, C)) && bang(dai(H, M), dai(H, N)), 'm6 BN = CM, MN ∥ BC, HB = HC, HM = HN')
   kiem(vuongGoc(A, I, M) && bang(dai(I, M), dai(I, N)) && vuongGoc(A, K, B) && bang(dai(K, B), dai(K, C)), 'm6 AH trung trực MN và BC')
 
-  H7['k7-m6-c37'] = ve({ A, B, C, M, N, H })
+  H7['k7-m6-c38'] = ve({ A, B, C, M, N, H })
     .vung([A, B, N], LAM, 0.5).vung([A, C, M], HONG, 0.5)
     .daGiac([A, B, C]).gach(A, M).gach(A, N)
     .do(B, N).do(C, M)
     .diem('A:90 B:200 C:-20 M:160 N:20 H:-90').xong()
 
-  H7['k7-m6-c38'] = ve({ A, B, C, M, N, H })
+  H7['k7-m6-c39'] = ve({ A, B, C, M, N, H })
     .daGiac([A, B, C]).doan(B, N).doan(C, M).gach(A, M).gach(A, N)
     .do(M, N).goc(M, A, N, 1, DO, 16).goc(B, A, C, 1, DO, 16)
     .diem('A:90 B:200 C:-20 M:160 N:20 H:-90').xong()
 
-  H7['k7-m6-c39'] = ve({ A, B, C, M, N, H })
+  H7['k7-m6-c40'] = ve({ A, B, C, M, N, H })
     .daGiac([A, B, C]).doan(B, N).doan(C, M).goc(B, H, C, 1, XANH, 30).goc(C, H, B, 1, XANH, 30)
     .gach(H, B, 2, DO).gach(H, C, 2, DO).gach(H, M, 1, DO).gach(H, N, 1, DO)
     .diem('A:90 B:200 C:-20 M:160 N:20 H:-90').xong()
 
-  H7['k7-m6-c40'] = ve({ A, B, C, M, N, H, I })
+  H7['k7-m6-c41'] = ve({ A, B, C, M, N, H, I })
     .daGiac([A, B, C]).doan(B, N).doan(C, M).doan(M, N)
     .do(A, H).vuong(I, A, N, DO, 8).gach(I, M, 1, DO).gach(I, N, 1, DO).goc(A, B, H, 1, DO, 28).goc(A, H, C, 1, DO, 33)
     .diem('A:90 B:200 C:-20 M:160 N:20 H:-90 I:45').xong()
 
-  H7['k7-m6-c41'] = ve({ A, B, C, M, N, H, K })
+  H7['k7-m6-c42'] = ve({ A, B, C, M, N, H, K })
     .daGiac([A, B, C]).doan(B, N).doan(C, M)
     .do(A, K).vuong(K, A, C, DO, 8).gach(K, B, 2, DO).gach(K, C, 2, DO)
     .diem('A:90 B:200 C:-20 M:160 N:20 H:15 K:-90').xong()
 }
 {
-  // Câu 42: BN, CM là hai tia phân giác (một cách cho khác của AM = AN) — chân phân giác: AN / NC = AB / BC.
+  // Câu 43: BN, CM là hai tia phân giác (một cách cho khác của AM = AN) — chân phân giác: AN / NC = AB / BC.
   const A = [0, 3.8], B = [-2.2, 0], C = [2.2, 0], t = dai(A, B) / (dai(A, B) + dai(B, C)), M = giua(A, B, t), N = giua(A, C, t), H = cat(B, N, C, M)
-  kiem(bang(dai(A, M), dai(A, N)) && songSong(M, N, B, C) && bang(dai(B, M), dai(M, N)) && bang(dai(M, N), dai(N, C)), 'm6 câu 42: BM = MN = NC')
-  H7['k7-m6-c42'] = ve({ A, B, C, M, N, H })
+  kiem(bang(dai(A, M), dai(A, N)) && songSong(M, N, B, C) && bang(dai(B, M), dai(M, N)) && bang(dai(M, N), dai(N, C)), 'm6 câu 43: BM = MN = NC')
+  H7['k7-m6-c43'] = ve({ A, B, C, M, N, H })
     .daGiac([A, B, C]).doan(B, N).doan(C, M)
     .goc(B, M, N, 1, XANH, 24).goc(B, N, C, 1, XANH, 29).goc(C, N, M, 1, XANH, 24).goc(C, M, B, 1, XANH, 29)
     .do(M, N).do(B, M).do(N, C).gach(B, M, 1, DO).gach(M, N, 1, DO).gach(N, C, 1, DO)

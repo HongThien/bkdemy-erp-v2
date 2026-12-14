@@ -335,22 +335,29 @@ Vậy $A$ là trung điểm của $EF$.
 [HÌNH: k7-m3-c23]
 
 ##VD
-Cho thêm $\triangle ABC$ vuông tại $B$. Chứng minh $CD\perp BC$. Đường thẳng qua $A$ song song với $BC$ cắt tia $DC$ tại $N$; chứng minh $\triangle BAM=\triangle CNM$.
+Cho thêm $\triangle ABC$ vuông tại $B$. Chứng minh $CD\perp BC$.
 Bài giải:
-Bước 1: $CD\perp BC$
+Bước 1: $\widehat{MCD}=90^\circ$
 - $\triangle AMB=\triangle DMC$ (câu 18) $\Rightarrow\widehat{MCD}=\widehat{MBA}=90^\circ$
-Bước 2: $CN=BA$
+Vậy $CD\perp BC$.
+
+[HÌNH: k7-m3-c24]
+
+##VD
+Cho thêm $\triangle ABC$ vuông tại $B$. Đường thẳng qua $A$ song song với $BC$ cắt tia $DC$ tại $N$. Chứng minh $\triangle BAM=\triangle CNM$.
+Bài giải:
+Bước 1: $CN=BA$
 - $AB\parallel CN$ (câu 18) $\Rightarrow\widehat{BAC}=\widehat{NCA}$ (so le trong)
 - $AN\parallel BC$ (gt) $\Rightarrow\widehat{BCA}=\widehat{NAC}$ (so le trong)
 - $AC$ chung $\Rightarrow\triangle ABC=\triangle CNA$ (g.c.g) $\Rightarrow BA=NC$
-Bước 3: $\triangle BAM=\triangle CNM$
-- $BA=CN$, $\widehat{ABM}=\widehat{NCM}=90^\circ$, $BM=CM$ (gt) $\Rightarrow\triangle BAM=\triangle CNM$ (c.g.c)
-Vậy $CD\perp BC$ và $\triangle BAM=\triangle CNM$.
+Bước 2: $\triangle BAM=\triangle CNM$
+- $BA=CN$, $\widehat{ABM}=\widehat{NCM}=90^\circ$ (câu 23), $BM=CM$ (gt) $\Rightarrow\triangle BAM=\triangle CNM$ (c.g.c)
+Vậy $\triangle BAM=\triangle CNM$.
 
 ##NX Cách cho khác
 Đề cho "trên tia đối của tia $CD$ lấy $N$ sao cho $CN=CD$" thay cho "đường thẳng qua $A$ song song với $BC$" (tam giác $ABC$ bất kì): $CN=AB$, $\widehat{NCA}=\widehat{BAC}$ (so le trong), $AC$ chung $\Rightarrow\triangle CNA=\triangle ABC$ (c.g.c) $\Rightarrow\widehat{NAC}=\widehat{BCA}$ $\Rightarrow AN\parallel BC$ — vẫn là điểm $N$ này.
 
-[HÌNH: k7-m3-c24]
+[HÌNH: k7-m3-c25]
 
 ##VD
 Cho thêm $\triangle ABC$ vuông tại $A$. Chứng minh $CD\perp AC$ và $BC=2.AM$.
@@ -368,7 +375,7 @@ Vậy $CD\perp AC$ và $BC=2.AM$.
 Trong tam giác vuông, đoạn thẳng nối đỉnh góc vuông với trung điểm của cạnh huyền bằng nửa cạnh huyền: $AM=\dfrac{1}{2}BC$.
 Khi đó $MA=MC$. Gọi $I$ là trung điểm của $AC$: $\triangle MIA=\triangle MIC$ (c.c.c) $\Rightarrow MI\perp AC$, nên $I$ chính là điểm $P$ của câu 20 — ba điểm $I$, $M$, $Q$ thẳng hàng.
 
-[HÌNH: k7-m3-c25]
+[HÌNH: k7-m3-c26]
 
 ##VD
 Kẻ $BR\perp AM$ tại $R$, $CS\perp AM$ tại $S$. Chứng minh $BR\parallel CS$, $BR=CS$, $MR=MS$ và $BS\parallel CR$.
@@ -383,7 +390,7 @@ Bước 3: $BS\parallel CR$
 - $\widehat{MBS}=\widehat{MCR}$ (so le trong) $\Rightarrow BS\parallel CR$
 Vậy $BR\parallel CS$, $BR=CS$, $MR=MS$ và $BS\parallel CR$.
 
-[HÌNH: k7-m3-c26]
+[HÌNH: k7-m3-c27]
 
 ##VD
 Kẻ $AH\perp BC$ tại $H$. Trên tia đối của tia $HA$ lấy điểm $G$ sao cho $HG=HA$. Chứng minh $BD=AC=CG$ và $DG\parallel BC$.
@@ -400,27 +407,27 @@ Bước 3: $DG\parallel BC$
 - $\widehat{HMG}=\widehat{MGD}$ (so le trong) $\Rightarrow DG\parallel BC$
 Vậy $BD=AC=CG$ và $DG\parallel BC$.
 
-[HÌNH: k7-m3-c27]
+[HÌNH: k7-m3-c28]
 
 ##VD
 Kẻ $AH\perp BC$ tại $H$. Trên tia đối của tia $HA$ lấy điểm $G$ sao cho $HG=HA$. Gọi $O$ là giao điểm của $BD$ và $CG$, $T$ là trung điểm của $DG$. Chứng minh ba điểm $M$, $O$, $T$ thẳng hàng.
 Bài giải:
 Bước 1: $\triangle OBC$ cân tại $O$
 - $BD\parallel AC$ (câu 18) $\Rightarrow\widehat{OBC}=\widehat{ACB}$ (so le trong)
-- $\triangle AHC=\triangle GHC$ (câu 26) $\Rightarrow\widehat{ACB}=\widehat{OCB}$
+- $\triangle AHC=\triangle GHC$ (câu 27) $\Rightarrow\widehat{ACB}=\widehat{OCB}$
 - $\widehat{OBC}=\widehat{OCB}$ $\Rightarrow\triangle OBC$ cân tại $O$ $\Rightarrow OB=OC$
 Bước 2: $OM\perp BC$
 - $OB=OC$, $MB=MC$ (gt), $OM$ chung $\Rightarrow\triangle OMB=\triangle OMC$ (c.c.c)
 - $\widehat{OMB}=\widehat{OMC}$, mà $\widehat{OMB}+\widehat{OMC}=180^\circ$ (kề bù) $\Rightarrow\widehat{OMB}=90^\circ$
 Bước 3: $MT\perp DG$
-- $MD=MG$ (câu 26), $TD=TG$ (gt), $MT$ chung $\Rightarrow\triangle MTD=\triangle MTG$ (c.c.c)
+- $MD=MG$ (câu 27), $TD=TG$ (gt), $MT$ chung $\Rightarrow\triangle MTD=\triangle MTG$ (c.c.c)
 - $\widehat{MTD}=\widehat{MTG}$, mà $\widehat{MTD}+\widehat{MTG}=180^\circ$ (kề bù) $\Rightarrow\widehat{MTD}=90^\circ$
 Bước 4: $M$, $O$, $T$ thẳng hàng
-- $DG\parallel BC$ (câu 26), $MT\perp DG$ $\Rightarrow MT\perp BC$
+- $DG\parallel BC$ (câu 27), $MT\perp DG$ $\Rightarrow MT\perp BC$
 - $MO\perp BC$, $MT\perp BC$ $\Rightarrow$ hai đường thẳng $MO$, $MT$ trùng nhau
 Vậy $M$, $O$, $T$ thẳng hàng.
 
-[HÌNH: k7-m3-c28]
+[HÌNH: k7-m3-c29]
 
 ##VD
 Gọi $I$ là trung điểm của $AC$. Chứng minh $MI\parallel AB$ và $MI=\dfrac{1}{2}AB$.
@@ -446,7 +453,7 @@ Vậy $MI\parallel AB$ và $MI=\dfrac{1}{2}AB$.
 ##TC Đề bài
 Cho $\triangle ABC$ nhọn có $AB<AC$. Gọi $I$ là giao điểm của các tia phân giác của góc $B$ và góc $C$. Từ $I$ kẻ $IM\perp BC$ tại $M$, $IN\perp AC$ tại $N$, $IP\perp AB$ tại $P$.
 
-[HÌNH: k7-m4-c29]
+[HÌNH: k7-m4-c30]
 
 ##VD
 Chứng minh $BM=BP$, $IM=IN$ và $BP+CN=BC$.
@@ -461,13 +468,13 @@ Bước 3: $BP+CN=BC$
 - $BP+CN=BM+CM=BC$
 Vậy $BM=BP$, $IM=IN$ và $BP+CN=BC$.
 
-[HÌNH: k7-m4-c30]
+[HÌNH: k7-m4-c31]
 
 ##VD
 Chứng minh $AI$ là tia phân giác của $\widehat{BAC}$.
 Bài giải:
 Bước 1: $\triangle API=\triangle ANI$
-- $\widehat{API}=\widehat{ANI}=90^\circ$, $AI$ chung, $IP=IN$ (cùng bằng $IM$, câu 29) $\Rightarrow\triangle API=\triangle ANI$ (ch – cgv)
+- $\widehat{API}=\widehat{ANI}=90^\circ$, $AI$ chung, $IP=IN$ (cùng bằng $IM$, câu 30) $\Rightarrow\triangle API=\triangle ANI$ (ch – cgv)
 - $\widehat{PAI}=\widehat{NAI}$
 Vậy $AI$ là tia phân giác của $\widehat{BAC}$.
 
@@ -479,7 +486,7 @@ Vậy $AI$ là tia phân giác của $\widehat{BAC}$.
 ##TC Đề bài
 Cho $\triangle ABC$ có $AB<AC$. Tia phân giác của góc $A$ cắt $BC$ tại $D$. Trên cạnh $AC$ lấy điểm $E$ sao cho $AE=AB$.
 
-[HÌNH: k7-m5-c31]
+[HÌNH: k7-m5-c32]
 
 ##VD
 Chứng minh $\triangle ABD=\triangle AED$ và $DB=DE$.
@@ -491,7 +498,7 @@ Vậy $DB=DE$; ngoài ra $\widehat{ABD}=\widehat{AED}$.
 ##NX
 Khi $\widehat{ABC}=90^\circ$ thì $\widehat{AED}=90^\circ$: đó là Bài toán 1 (đổi vai trò hai đỉnh $A$ và $B$). Bài toán 1 là trường hợp riêng của bài toán này.
 
-[HÌNH: k7-m5-c32]
+[HÌNH: k7-m5-c33]
 
 ##VD
 Chứng minh $AD$ là đường trung trực của $BE$.
@@ -507,63 +514,63 @@ Vậy $AD$ là đường trung trực của $BE$.
 ##NX Cách cho khác
 Đề cho "$O$ là trung điểm của $BE$, tia $AO$ cắt $BC$ tại $D$" thay cho "tia phân giác của góc $A$": $\triangle ABO=\triangle AEO$ (c.c.c) $\Rightarrow\widehat{BAO}=\widehat{EAO}$ — vẫn là mô hình này.
 
-[HÌNH: k7-m5-c33]
+[HÌNH: k7-m5-c34]
 
 ##VD
 Tia $ED$ cắt tia $AB$ tại $F$. Chứng minh $\triangle DBF=\triangle DEC$, $\triangle DFC$ cân và $AF=AC$.
 Bài giải:
 Bước 1: $\triangle DBF=\triangle DEC$
-- $\widehat{ABD}=\widehat{AED}$ (câu 31) $\Rightarrow\widehat{DBF}=\widehat{DEC}$ (cùng kề bù với hai góc bằng nhau)
-- $\widehat{DBF}=\widehat{DEC}$, $DB=DE$ (câu 31), $\widehat{BDF}=\widehat{EDC}$ (đối đỉnh) $\Rightarrow\triangle DBF=\triangle DEC$ (g.c.g)
+- $\widehat{ABD}=\widehat{AED}$ (câu 32) $\Rightarrow\widehat{DBF}=\widehat{DEC}$ (cùng kề bù với hai góc bằng nhau)
+- $\widehat{DBF}=\widehat{DEC}$, $DB=DE$ (câu 32), $\widehat{BDF}=\widehat{EDC}$ (đối đỉnh) $\Rightarrow\triangle DBF=\triangle DEC$ (g.c.g)
 Bước 2: $\triangle DFC$ cân, $AF=AC$
 - $DF=DC$ $\Rightarrow\triangle DFC$ cân tại $D$
 - $BF=EC$ $\Rightarrow AB+BF=AE+EC$ $\Rightarrow AF=AC$
 Vậy $\triangle DBF=\triangle DEC$, $\triangle DFC$ cân tại $D$ và $AF=AC$.
 
 ##NX Ba cách cho điểm $F$
-Giao điểm của $ED$ và $AB$ (câu 33) · $AF=AC$ trên tia $AB$, cũng là $BF=EC$ trên tia đối của tia $BA$ · đường thẳng qua $C$ song song với $BE$ cắt tia $AB$ tại $F$: cả ba cách cho cùng một điểm $F$.
+Giao điểm của $ED$ và $AB$ (câu 34) · $AF=AC$ trên tia $AB$, cũng là $BF=EC$ trên tia đối của tia $BA$ · đường thẳng qua $C$ song song với $BE$ cắt tia $AB$ tại $F$: cả ba cách cho cùng một điểm $F$.
 Đề cho $AF=AC$: $BF=AF-AB=AC-AE=EC$ $\Rightarrow\triangle DBF=\triangle DEC$ (c.g.c) $\Rightarrow\widehat{BDF}=\widehat{EDC}$.
 Khi đó $\widehat{BDF}+\widehat{BDE}=\widehat{EDC}+\widehat{BDE}=180^\circ$ $\Rightarrow$ ba điểm $F$, $D$, $E$ thẳng hàng.
-Đề cho $CF\parallel BE$: $AD\perp BE$ (câu 32) $\Rightarrow AD\perp CF$ tại $H$; $\triangle AHF=\triangle AHC$ (g.c.g) $\Rightarrow AF=AC$ — trở về cách cho thứ hai.
+Đề cho $CF\parallel BE$: $AD\perp BE$ (câu 33) $\Rightarrow AD\perp CF$ tại $H$; $\triangle AHF=\triangle AHC$ (g.c.g) $\Rightarrow AF=AC$ — trở về cách cho thứ hai.
 
-[HÌNH: k7-m5-c34]
+[HÌNH: k7-m5-c35]
 
 ##VD
 Tia $ED$ cắt tia $AB$ tại $F$. Chứng minh $BE\parallel FC$ và $AD\perp FC$.
 Bài giải:
 Bước 1: Hai tam giác cân chung đỉnh $A$
 - $AB=AE$ (gt) $\Rightarrow\triangle ABE$ cân tại $A$ $\Rightarrow\widehat{ABE}=\dfrac{180^\circ-\widehat{A}}{2}$
-- $AF=AC$ (câu 33) $\Rightarrow\triangle AFC$ cân tại $A$ $\Rightarrow\widehat{AFC}=\dfrac{180^\circ-\widehat{A}}{2}$
+- $AF=AC$ (câu 34) $\Rightarrow\triangle AFC$ cân tại $A$ $\Rightarrow\widehat{AFC}=\dfrac{180^\circ-\widehat{A}}{2}$
 Bước 2: $BE\parallel FC$
 - $\widehat{ABE}=\widehat{AFC}$ (đồng vị) $\Rightarrow BE\parallel FC$
 Bước 3: $AD\perp FC$
-- $AD\perp BE$ (câu 32), $BE\parallel FC$ $\Rightarrow AD\perp FC$
+- $AD\perp BE$ (câu 33), $BE\parallel FC$ $\Rightarrow AD\perp FC$
 Vậy $BE\parallel FC$ và $AD\perp FC$.
 
-[HÌNH: k7-m5-c35]
+[HÌNH: k7-m5-c36]
 
 ##VD
 Tia $ED$ cắt tia $AB$ tại $F$. Gọi $H$ là trung điểm của $FC$. Chứng minh ba điểm $A$, $D$, $H$ thẳng hàng và $AH\perp BE$.
 Bài giải:
 Bước 1: $AH$ là tia phân giác của $\widehat{BAC}$
-- $AF=AC$ (câu 33), $HF=HC$ (gt), $AH$ chung $\Rightarrow\triangle AFH=\triangle ACH$ (c.c.c)
+- $AF=AC$ (câu 34), $HF=HC$ (gt), $AH$ chung $\Rightarrow\triangle AFH=\triangle ACH$ (c.c.c)
 - $\widehat{FAH}=\widehat{CAH}$
 Bước 2: Hai tia $AD$, $AH$ trùng nhau
 - $AD$ và $AH$ cùng là tia phân giác của $\widehat{BAC}$ $\Rightarrow A$, $D$, $H$ thẳng hàng
-- $AD\perp BE$ (câu 32) $\Rightarrow AH\perp BE$
+- $AD\perp BE$ (câu 33) $\Rightarrow AH\perp BE$
 Vậy $A$, $D$, $H$ thẳng hàng và $AH\perp BE$.
 
-[HÌNH: k7-m5-c36]
+[HÌNH: k7-m5-c37]
 
 ##VD
 Cho thêm $\widehat{ABC}=2.\widehat{ACB}$. Chứng minh $AB+BD=AC$.
 Bài giải:
 Bước 1: $\triangle EDC$ cân tại $E$
-- $\widehat{AED}=\widehat{ABD}=2.\widehat{C}$ (câu 31)
+- $\widehat{AED}=\widehat{ABD}=2.\widehat{C}$ (câu 32)
 - $\widehat{AED}=\widehat{EDC}+\widehat{C}$ (góc ngoài của $\triangle EDC$) $\Rightarrow\widehat{EDC}=\widehat{C}$
 - $\triangle EDC$ cân tại $E$ $\Rightarrow ED=EC$
 Bước 2: $AB+BD=AC$
-- $BD=ED=EC$ (câu 31), $AB=AE$ (gt) $\Rightarrow AB+BD=AE+EC=AC$
+- $BD=ED=EC$ (câu 32), $AB=AE$ (gt) $\Rightarrow AB+BD=AE+EC=AC$
 Vậy $AB+BD=AC$.
 
 ### 5.6. Bài toán 6 — Tam giác cân và hai điểm trên hai cạnh bên
@@ -571,7 +578,7 @@ Vậy $AB+BD=AC$.
 ##TC Đề bài
 Cho $\triangle ABC$ cân tại $A$. Trên cạnh $AB$ lấy điểm $M$, trên cạnh $AC$ lấy điểm $N$ sao cho $AM=AN$. Gọi $H$ là giao điểm của $BN$ và $CM$.
 
-[HÌNH: k7-m6-c37]
+[HÌNH: k7-m6-c38]
 
 ##VD
 Chứng minh $\triangle ABN=\triangle ACM$ và $BN=CM$.
@@ -587,7 +594,7 @@ Bốn cách cho khác đều dẫn về $AM=AN$ — vẫn là mô hình này:
 "$M$, $N$ là trung điểm của $AB$, $AC$": $AM=\dfrac{1}{2}AB=\dfrac{1}{2}AC=AN$.
 "$BN$, $CM$ là tia phân giác của góc $B$, góc $C$": $\widehat{ABN}=\dfrac{1}{2}\widehat{ABC}=\dfrac{1}{2}\widehat{ACB}=\widehat{ACM}$ $\Rightarrow\triangle ABN=\triangle ACM$ (g.c.g) $\Rightarrow AN=AM$.
 
-[HÌNH: k7-m6-c38]
+[HÌNH: k7-m6-c39]
 
 ##VD
 Chứng minh $MN\parallel BC$.
@@ -599,27 +606,27 @@ Bước 2: $MN\parallel BC$
 - $\widehat{AMN}=\widehat{ABC}$ (đồng vị) $\Rightarrow MN\parallel BC$
 Vậy $MN\parallel BC$.
 
-[HÌNH: k7-m6-c39]
+[HÌNH: k7-m6-c40]
 
 ##VD
 Chứng minh $\triangle HBC$ cân và $HM=HN$.
 Bài giải:
 Bước 1: $\triangle HBC$ cân tại $H$
-- $\widehat{ABC}=\widehat{ACB}$ ($\triangle ABC$ cân), $\widehat{ABN}=\widehat{ACM}$ (câu 37)
+- $\widehat{ABC}=\widehat{ACB}$ ($\triangle ABC$ cân), $\widehat{ABN}=\widehat{ACM}$ (câu 38)
 - $\widehat{ABC}-\widehat{ABN}=\widehat{ACB}-\widehat{ACM}$ $\Rightarrow\widehat{HBC}=\widehat{HCB}$
 - $\triangle HBC$ cân tại $H$ $\Rightarrow HB=HC$
 Bước 2: $HM=HN$
-- $BN=CM$ (câu 37), $HB=HC$ $\Rightarrow BN-HB=CM-HC$ $\Rightarrow HN=HM$
+- $BN=CM$ (câu 38), $HB=HC$ $\Rightarrow BN-HB=CM-HC$ $\Rightarrow HN=HM$
 Vậy $\triangle HBC$ cân tại $H$ và $HM=HN$.
 
-[HÌNH: k7-m6-c40]
+[HÌNH: k7-m6-c41]
 
 ##VD
 Chứng minh $AH$ là tia phân giác của $\widehat{BAC}$ và $AH$ là đường trung trực của $MN$.
 Bài giải:
 Gọi $I$ là giao điểm của $AH$ và $MN$.
 Bước 1: $AH$ là tia phân giác của $\widehat{BAC}$
-- $AB=AC$ (gt), $HB=HC$ (câu 39), $AH$ chung $\Rightarrow\triangle ABH=\triangle ACH$ (c.c.c)
+- $AB=AC$ (gt), $HB=HC$ (câu 40), $AH$ chung $\Rightarrow\triangle ABH=\triangle ACH$ (c.c.c)
 - $\widehat{BAH}=\widehat{CAH}$
 Bước 2: $AH\perp MN$ tại trung điểm $I$
 - $AM=AN$ (gt), $\widehat{MAI}=\widehat{NAI}$, $AI$ chung $\Rightarrow\triangle AMI=\triangle ANI$ (c.g.c)
@@ -627,13 +634,13 @@ Bước 2: $AH\perp MN$ tại trung điểm $I$
 - $\widehat{AIM}=\widehat{AIN}$, mà $\widehat{AIM}+\widehat{AIN}=180^\circ$ (kề bù) $\Rightarrow\widehat{AIM}=90^\circ$
 Vậy $AH$ là tia phân giác của $\widehat{BAC}$ và là đường trung trực của $MN$.
 
-[HÌNH: k7-m6-c41]
+[HÌNH: k7-m6-c42]
 
 ##VD
 Đường thẳng $AH$ cắt $BC$ tại $K$. Chứng minh $K$ là trung điểm của $BC$ và $AK\perp BC$.
 Bài giải:
 Bước 1: $\triangle ABK=\triangle ACK$
-- $AB=AC$ (gt), $\widehat{BAK}=\widehat{CAK}$ (câu 40), $AK$ chung $\Rightarrow\triangle ABK=\triangle ACK$ (c.g.c)
+- $AB=AC$ (gt), $\widehat{BAK}=\widehat{CAK}$ (câu 41), $AK$ chung $\Rightarrow\triangle ABK=\triangle ACK$ (c.g.c)
 Bước 2: $AK\perp BC$ tại trung điểm $K$
 - $KB=KC$
 - $\widehat{AKB}=\widehat{AKC}$, mà $\widehat{AKB}+\widehat{AKC}=180^\circ$ (kề bù) $\Rightarrow\widehat{AKB}=90^\circ$
@@ -642,13 +649,13 @@ Vậy $K$ là trung điểm của $BC$ và $AK\perp BC$.
 ##NX
 Bốn điểm $A$, $I$, $H$, $K$ cùng nằm trên một đường thẳng: đường trung trực chung của $MN$ và $BC$.
 
-[HÌNH: k7-m6-c42]
+[HÌNH: k7-m6-c43]
 
 ##VD
 Cho thêm $BN$, $CM$ là tia phân giác của $\widehat{ABC}$, $\widehat{ACB}$. Chứng minh $BM=MN=NC$.
 Bài giải:
 Bước 1: $\triangle MBN$ cân tại $M$
-- $MN\parallel BC$ (câu 38) $\Rightarrow\widehat{MNB}=\widehat{NBC}$ (so le trong)
+- $MN\parallel BC$ (câu 39) $\Rightarrow\widehat{MNB}=\widehat{NBC}$ (so le trong)
 - $\widehat{NBC}=\widehat{MBN}$ (phân giác) $\Rightarrow\widehat{MNB}=\widehat{MBN}$
 - $\triangle MBN$ cân tại $M$ $\Rightarrow MB=MN$
 Bước 2: $\triangle NMC$ cân tại $N$
