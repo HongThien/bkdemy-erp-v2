@@ -1,7 +1,7 @@
 // Hình vẽ bằng code cho Sổ tay Toán 12 (Thùy 10/12: "bài liên quan đến đồ thị hoặc hình vẽ nên có hình minh hoạ; hình xấu thì vẽ lại").
 // Tên điểm do nhan_khong_de.mjs tự đặt chỗ (không đè nét). Gọi trong sổ tay bằng [HÌNH: id]; khoá = id.
 import { boHinh } from '../../../../scripts/anh/nhan_khong_de.mjs'
-import { hinhC59 } from './hinh-thiet-dien.mjs'
+import * as TD from './hinh-thiet-dien.mjs'
 
 const XANH = '#1f3a5f', DO = '#d1495b', VANG = '#c98a00', TO = '#cfe3f7', NHAT = '#9db4cc'
 const B = () => boHinh({ mau: XANH, co: 15 })
@@ -33,7 +33,7 @@ const vua = (ds, le = 26) => { const xs = ds.map((p) => p[0]), ys = ds.map((p) =
 export const HINH = {}
 
 // Bài thể tích theo thiết diện: dải 3 hình (hinh-thiet-dien.mjs)
-HINH['c59-thiet-dien'] = hinhC59()
+for (const n of [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]) HINH[`c${n}-thiet-dien`] = TD[`hinhC${n}`]()
 
 // Câu 1 — tiếp tuyến của y = (2x−1)/(x−1) tại x = 2
 {

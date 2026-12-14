@@ -84377,3 +84377,18 @@ Lệnh Thùy: "Hệ thống lỗi nên hôm nay mới update 1 số đề cươn
 - **Thấy khi đọc (chưa sửa kho):** `kiem-dap-an.py` (sympy) kiểm 101 câu trả lời ngắn loại phân tích thành nhân tử / tìm x ⇒ 5 đáp án sai, đều là câu clone: `T108030201086`, `T108030301084`, `T108030301085`, `T108030603045`, `T108030603046`. `T108010101026` đáp án "3 đa thức" (đúng là 6). `T108020501044` · `…1023` · `…1036` đề khuyết. `T1080000001139` đề hỏi nhỏ nhất nhưng chỉ có lớn nhất. 8 cặp cùng một đề hai mã.
 - **Bài học:** trang > ~1 MB không mở được bằng Browser pane dạng file ⇒ kiểm bằng Chrome không giao diện (tràn, ảnh hỏng, link hỏng, chụp từng đoạn). Chọn bài mẫu cho sổ tay phải kiểm đáp án kho trước — câu clone có đáp án sai lẫn trong các dạng cơ bản.
 - **Còn:** Thùy duyệt danh sách (bỏ / đổi theo mã A… B… C… D…) + quyết 4 việc ghi ở đầu trang (dạng chưa có bài, dạng thiếu bài mẫu, nhóm nhận biết, bài cân nhắc) ⇒ mới viết lời giải theo khuôn sổ tay, dựng HTML sổ tay, PDF. Không ghi DB, không đụng vỏ "Sổ tay Đại số 8" trên ERP.
+
+## 2026-12-14 (chiều) — Sổ tay Toán 12: dải hình thiết diện cho CẢ mục 2.5 (Câu 55–70)
+- **Thùy:** "Duyệt, làm tiếp" (mẫu Câu 59).
+- **Làm:** 15 câu còn lại của 2.5 bỏ ảnh đề, thay bằng dải hình vẽ bằng code, đặt giữa đề và lời giải. Câu nào kích thước thiết diện đề đã cho sẵn thì 2 hình (3D + thiết diện phẳng): 55, 56, 57, 63. Còn lại 3 hình: 3D · hình phẳng giải thích kích thước (đáy nhìn từ trên / cắt dọc / đồ thị) · thiết diện + công thức S. Lời giải từng câu thêm chỗ trỏ "Hình 1/2/3" (giữ nguyên phép tính, đáp án).
+- **Công cụ** `hinh-thiet-dien.mjs`: `khong()` = không gian vẽ chung (phép chiếu xiên `xien` hoặc vuông góc `xoay`; hướng nhìn = vectơ không của phép chiếu; nét khuất bằng tia; `vien` bao lồi; `thietDien` tô hồng viền đỏ) · `xuat()` tự cắt khoảng trắng phía trên. `hinh.mjs` đăng ký `c55…c70-thiet-dien`.
+- **Sai / sửa:**
+  - Bao lồi Câu 60 thiếu gốc O ⇒ viền cắt góc thành đường chéo giả. Phải đưa đủ đỉnh vào tập điểm.
+  - Câu 60 nhìn từ phía x < 0 thì thấy cả mặt x = 0, rối hình ⇒ chọn góc nhìn từ phía dương các trục.
+  - Câu 69 nhìn đúng dọc trục (psi = 0) làm đáy trụ dẹt thành đoạn thẳng.
+  - Regex viewBox: h.svg ghi "0 0.0 …", không phải "0 0 …".
+- **xem.mjs (dùng chung):**
+  - Ảnh float rộng 100% khi in bị đẩy sang trang sau, còn lời giải chảy lên trước. Sửa: hình `data-w="100"` ra khối thường, `break-inside: avoid`, và khung đề `break-after: avoid` để đề đi liền hình. Chỉ sổ 12 dùng data-w=100.
+  - Hệ quả: gần như mỗi câu 2.5 một trang, PDF 71 → 76 trang.
+- Câu 63: giữ số đo gốc (22,5 · 20) trên hình 2 vì đề chỉ cho số trong ảnh. Câu 56: hình vẽ đúng theo công thức đề (đáy là đoạn thẳng), khác ảnh gốc.
+- Chưa ghi ERP.

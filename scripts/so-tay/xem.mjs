@@ -98,7 +98,10 @@ const ra = (khoiHtml) => { if (hinhCho) { html += `<div class="hang${phanGon ? '
 // nên không chiếm chỗ. Bản in: nó không được cắt ⇒ chỗ bắt đầu lời giải không đủ cao cho hình thì lời giải sang trang mới cùng hình;
 // còn lời giải dài thì vẫn được chia 2 trang (Thùy 06/12: "sang trang vô tội vạ… một bài chia 2 phần ở 2 trang vẫn ok").
 const tiLe = (svg) => { const d = svg.match(/data-tl="([0-9.]+)"/); if (d) return Number(d[1]); const v = svg.match(/viewBox="([^"]*)"/); if (!v) return 0.8; const [, , w, h] = v[1].trim().split(/s+/).map(Number); return h / w }
-const raGiai = (giaiHtml) => { if (hinhCho) { const dw = hinhCho.match(/<svg[^>]*\sdata-w="(\d+)"/); html += `<div class="giai" style="--tl:${tiLe(hinhCho).toFixed(4)}${rongCho ? `;--w:min(40%,${rongCho}px)` : dw ? `;--w:${dw[1]}%` : ''}"><div class="giu"></div><div class="hinh-phai">${hinhCho}</div>${giaiHtml}</div>`; hinhCho = null; rongCho = null } else html += giaiHtml }
+// Dải hình full dòng (data-w="100", bài thể tích theo thiết diện — Thùy 14/12): KHÔNG thả nổi — float full dòng bị in đẩy sang trang sau còn lời giải chảy lên trước;
+// ra khối thường, không tách trang, luôn đứng TRƯỚC lời giải.
+const raGiai = (giaiHtml) => { if (hinhCho && /<svg[^>]*\sdata-w="100"/.test(hinhCho)) { html += `<div class="hinh-dai">${hinhCho}</div>${giaiHtml}`; hinhCho = null; rongCho = null; return }
+  if (hinhCho) { const dw = hinhCho.match(/<svg[^>]*\sdata-w="(\d+)"/); html += `<div class="giai" style="--tl:${tiLe(hinhCho).toFixed(4)}${rongCho ? `;--w:min(40%,${rongCho}px)` : dw ? `;--w:${dw[1]}%` : ''}"><div class="giu"></div><div class="hinh-phai">${hinhCho}</div>${giaiHtml}</div>`; hinhCho = null; rongCho = null } else html += giaiHtml }
 const xaHinh = () => { if (hinhCho) { html += `<div class="hinh">${hinhCho}</div>`; hinhCho = null } }
 // Bản in: tiêu đề bài toán (### ) + Đề bài + câu đầu tiên gói trong .dau-bai — không để tiêu đề / đề / khung câu đứng trơ cuối trang.
 let viTriH3 = -1, choDongDauBai = false
@@ -325,6 +328,7 @@ p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bol
 .giai p{overflow:visible}
 .giai{--w:40%}.giu{width:var(--w);height:0;padding-bottom:calc(var(--w) * var(--tl) + 10px);margin-bottom:calc(-1 * (var(--w) * var(--tl) + 10px))}
 .hinh-phai{float:right;width:var(--w);margin:2px 0 8px 18px}.hinh-phai svg{width:100%;height:auto}
+.hinh-dai{margin:6px 0 10px;break-inside:avoid;page-break-inside:avoid}.khoi.vd:has(+ .hinh-dai){break-after:avoid;page-break-after:avoid}.hinh-dai svg{display:block;width:100%;height:auto}
 @media screen and (max-width:640px){.hinh-phai{float:none;width:100%;margin:0 0 8px}.giu{display:none}.hang{grid-template-columns:1fr}.hang .phai{order:-1;position:static}}
 p,li{overflow-x:auto;overflow-y:hidden}.katex{font-size:1em}
 /* Thùy 06/12: phông KaTeX (Computer Modern) bè, thấp cạnh Times ⇒ nhìn dẹt. Chữ cái + số trong công thức dùng Times như chữ thường; ký hiệu giữ phông KaTeX. */
