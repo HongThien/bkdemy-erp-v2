@@ -127,7 +127,7 @@ const nGop = [...cho.values()].filter((x) => x.kieu === 'gop').length, nLoai = [
 // đề xuất chia mục của sổ tay nâng cao: theo chủ đề / chuyên đề / nhóm của bản đồ
 const cuaDang = (m) => dang.get(m.ma)
 const MUC_ST = [
-  ['Mục 1. Đa thức: rút gọn, tính giá trị, lập biểu thức, tìm đa thức', (m) => cuaDang(m)?.chu_de_id === 'NCD00153'],
+  ['Mục 1. Đa thức: rút gọn, tính giá trị, tìm đa thức', (m) => cuaDang(m)?.chu_de_id === 'NCD00153'],
   ['Mục 2. Giá trị lớn nhất – nhỏ nhất và toán thực tế', (m) => cuaDang(m)?.chuyen_de_id === 'NCH00289' || cuaDang(m)?.nhom_id === 'NNB02448'],
   ['Mục 3. Biến đổi biểu thức có điều kiện, xét dấu biểu thức', (m) => m.ma === 'X' || cuaDang(m)?.chuyen_de_id === 'NCH00294' || cuaDang(m)?.nhom_id === 'NNB01673'],
   ['Mục 4. Nghiệm nguyên, số nguyên tố, số chính phương, chia hết', (m) => cuaDang(m)?.nhom_id === 'NNB01676'],

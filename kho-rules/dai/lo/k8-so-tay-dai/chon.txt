@@ -13,11 +13,7 @@
 + NC16 | db | Thay $2026=x+1$ rồi các hạng tử triệt tiêu dần từ trái sang phải.
 = NC40 | Cùng đề, chỉ đổi năm.
 @ NDB01370
-+ NC42 | tb | Diện tích còn lại = diện tích mảnh đất trừ diện tích ao; nhân đa thức rồi thu gọn.
-= NC21 NC30 NC34 | Cùng cách: viết chu vi, diện tích hình chữ nhật theo biến (ba bài đều cần hình).
-+ NC36 | tb | Hộp không nắp gấp từ tấm bìa: viết kích thước đáy và chiều cao theo $x$, $y$, có ý thay số. Cần hình.
-+ NC37 | db | Giá điện bậc thang: cộng tiền từng bậc rồi thu gọn thành đa thức một biến.
-+ NC33 | cn | Chuyển động ngược chiều trên sông: khoảng cách = tổng hai quãng đường; có ý suy ngược tìm $x$.
+- NC42 NC21 NC30 NC34 NC36 NC37 NC33 | Thùy 14/12: bỏ nhóm lập biểu thức đại số, không đưa vào sổ tay.
 @ NDB01419
 + NC39 | db | Xác định đa thức biết số dư khi chia cho $x-1$, $x-2$ và thương khi chia cho $(x-1)(x-2)$: đặt dư là $ax+b$.
 
