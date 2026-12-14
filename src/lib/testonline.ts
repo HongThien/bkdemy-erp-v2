@@ -118,7 +118,7 @@ export async function phatHanhTest(taiLieuId: string, override?: { lopId: string
   const existed = await getBaiTestByDoc(doc.id, lopId, ngay, map.testLoai)
   if (existed) throw new Error('Doc này đã phát hành rồi cho lớp+ngày này (1 doc×lớp×ngày = 1 test). Xoá test cũ nếu muốn phát lại.')
 
-  // Lớp luyện đề: Giáo trình buổi gán từ đề mà buổi đó ĐÃ có lượt làm cả đề trên lớp (fn_luyen_de_giao) ⇒ không mở thêm bản
+  // Giao làm cả đề (mọi lớp, 14/12): Giáo trình buổi gán từ đề mà buổi đó ĐÃ có lượt làm cả đề trên lớp (fn_luyen_de_giao) ⇒ không mở thêm bản
   // làm-từng-câu của cùng đề (một buổi, một đề, một lần đo).
   if (doc.loai === 'giao_trinh_buoi' && doc.nguon_id) {
     const luot = await getBaiTestByDoc(doc.nguon_id, lopId, ngay, 'de_thi')

@@ -18,10 +18,13 @@ import { homNayVN } from '../../lib/tuan'
 // in phiếu, chấm, mở app đi đường cũ). Kiểm tra = lượt thi tính giờ, giấu đáp án (fn_de_thi_mo).
 type CachGiao = LoaiGan | 'kiem_tra'
 const CACH: { v: CachGiao; ten: string; mo_ta: string }[] = [
-  { v: 'giao_trinh_buoi', ten: '📘 Bài trên lớp', mo_ta: 'Đề thành Giáo trình của buổi: in phiếu phát tại lớp, hoặc mở cho học sinh làm trên app — làm tới đâu biết đúng sai tới đó.' },
-  { v: 'btvn', ten: '📝 BTVN', mo_ta: 'Đề thành BTVN của buổi: in phiếu mang về, hoặc làm trên app. Hạn nộp tính theo buổi kế tiếp của lớp như mọi BTVN.' },
+  { v: 'giao_trinh_buoi', ten: '📘 Bài trên lớp', mo_ta: 'Đề thành Giáo trình của buổi. Chọn bên dưới: chỉ in phiếu · làm từng câu trên app · hay làm cả đề trên điện thoại rồi nộp một lần.' },
+  { v: 'btvn', ten: '📝 BTVN', mo_ta: 'Đề thành BTVN của buổi; hạn nộp tính theo buổi kế tiếp của lớp như mọi BTVN. Chọn bên dưới: chỉ in phiếu · làm từng câu trên app · hay làm cả đề trên điện thoại rồi nộp một lần.' },
   { v: 'kiem_tra', ten: '⏱ Kiểm tra', mo_ta: 'Thi trên app: tính giờ, giấu đáp án, chấm ở máy chủ, mỗi em nộp 1 lần. Không tạo tài liệu của buổi.' },
 ]
+// Học sinh làm thế nào (bài trên lớp / BTVN) — chọn theo TỪNG LƯỢT giao, lớp nào cũng như nhau (Thùy 14/12 bỏ "giai đoạn luyện đề" của lớp):
+// in = chỉ in phiếu · tung_cau = mở trên app làm từng câu (đường cũ, phatHanhTest) · ca_de = làm CẢ ĐỀ trên điện thoại, nộp một lần (fn_luyen_de_giao).
+type CachLam = 'in' | 'tung_cau' | 'ca_de'
 export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeThi; thoiGianMacDinh: number | null; onClose: () => void; onDone: () => void }) {
   const [lops, setLops] = useState<Lop[]>([])
   const [cach, setCach] = useState<CachGiao>('giao_trinh_buoi')
@@ -29,7 +32,7 @@ export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeTh
   const [ngay, setNgay] = useState('')
   const [phut, setPhut] = useState<string>(String(thoiGianMacDinh ?? 90))
   const [khoa, setKhoa] = useState(true)
-  const [moApp, setMoApp] = useState(false)
+  const [cachLam, setCachLam] = useState<CachLam>('in')
   // 2 chế độ phát hành của bài trên lớp (CEO 02/10): từng phần = buổi học (mặc định) · toàn bộ = luyện tập
   const [cheDo, setCheDo] = useState<CheDoPhatHanh>('tung_phan')
   const [busy, setBusy] = useState(false)
@@ -41,16 +44,16 @@ export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeTh
   }, [de.mon, de.khoi])
   const lop = lops.find((l) => l.id === lopId)
   const lopTen = lop?.ten_lop ?? ''
-  // ⭐ Lớp ở giai đoạn LUYỆN ĐỀ (spec-luyen-de.md §2 — thuộc tính của lớp, không theo khối): "Trên lớp" = học sinh làm CẢ ĐỀ trên app
-  // (đồng hồ, máy chủ chấm, nộp xong thấy đáp án, tính như bài test) + bản gán vào buổi để in — một lượt gọi fn_luyen_de_giao.
-  // "BTVN" = bản gán BTVN của buổi + bài làm cả đề rồi nộp một lần trên app, không khoá giờ, hạn và cách tính như mọi BTVN.
-  // Lượt "Kiểm tra" gộp vào "Trên lớp" nên ẩn. Cả hai chỉ nhận đề đúng khuôn 12 – 4 – 6 (fn_luyen_de_kiem_de).
-  const lopLuyenDe = lop?.giai_doan === 'luyen_de'
-  const laLuyenDe = lopLuyenDe
+  // ⭐ LÀM CẢ ĐỀ TRÊN ĐIỆN THOẠI (spec-luyen-de.md §0a, §2): lớp nào cũng giao được, chọn theo từng lượt — không còn "lớp ở giai đoạn luyện đề".
+  // "Bài trên lớp" = bản gán vào buổi (in đề) + học sinh làm CẢ ĐỀ trên app (đồng hồ theo đề, máy chủ chấm, nộp xong thấy đáp án, tính như
+  // bài test) — một lượt gọi fn_luyen_de_giao. "BTVN" = bản gán BTVN của buổi + bài làm cả đề rồi nộp một lần, không khoá giờ, hạn và cách
+  // tính như mọi BTVN. Chỉ nhận đề đúng khuôn 12 – 4 – 6 (fn_luyen_de_kiem_de) — đề khác khuôn thì lựa chọn này khoá, kèm lý do.
+  const laThi = cach === 'kiem_tra'
+  const laLuyenDe = !laThi && cachLam === 'ca_de'
+  const moApp = !laThi && cachLam === 'tung_cau'
   const duongLD: DuongLuyenDe = cach === 'btvn' ? 'btvn' : 'tren_lop'
-  const laThi = cach === 'kiem_tra' && !lopLuyenDe
   const [kiem, setKiem] = useState<KiemLuyenDe | null>(null)
-  useEffect(() => { if (lopLuyenDe && !kiem) kiemLuyenDe(de.id).then(setKiem).catch(() => {}) }, [lopLuyenDe, de.id]) // eslint-disable-line
+  useEffect(() => { if (de.duyet_at) kiemLuyenDe(de.id).then(setKiem).catch(() => {}) }, [de.id, de.duyet_at])
   async function xacNhan() {
     if (!lopId || !ngay) return
     setBusy(true)
@@ -109,20 +112,13 @@ export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeTh
           </>
         ) : (
           <>
-            <div className="mt-3 grid gap-1 rounded-lg bg-slate-100 p-1" style={{ gridTemplateColumns: `repeat(${lopLuyenDe ? 2 : 3}, minmax(0, 1fr))` }}>
-              {CACH.filter((c) => !(lopLuyenDe && c.v === 'kiem_tra')).map((c) => {
-                const dangChon = lopLuyenDe ? (c.v === 'btvn') === (cach === 'btvn') : cach === c.v
-                return (
-                  <button key={c.v} onClick={() => { setCach(c.v); setNgay(c.v === 'kiem_tra' ? homNayVN() : '') }}
-                    className={`rounded-md px-2 py-1.5 text-[13px] font-medium ${dangChon ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}>{lopLuyenDe ? (c.v === 'btvn' ? '📝 BTVN · làm cả đề' : '📘 Trên lớp · làm cả đề') : c.ten}</button>
-                )
-              })}
+            <div className="mt-3 grid grid-cols-3 gap-1 rounded-lg bg-slate-100 p-1">
+              {CACH.map((c) => (
+                <button key={c.v} onClick={() => { setCach(c.v); setNgay(c.v === 'kiem_tra' ? homNayVN() : '') }}
+                  className={`rounded-md px-2 py-1.5 text-[13px] font-medium ${cach === c.v ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}>{c.ten}</button>
+              ))}
             </div>
-            <p className="mt-2 text-[12px] leading-relaxed text-slate-500">{laLuyenDe && duongLD === 'btvn'
-              ? `Lớp ${lopTen} đang ở giai đoạn luyện đề: đề thành BTVN của buổi (in đề giấy) và mở luôn trên app — học sinh làm cả đề rồi nộp một lần, không khoá giờ, máy chấm, nộp xong thấy đáp án. Hạn nộp và cách tính như mọi BTVN; không ai phải chấm.`
-              : laLuyenDe
-              ? `Lớp ${lopTen} đang ở giai đoạn luyện đề: đề thành tài liệu của buổi (in đề giấy) và mở luôn trên app — học sinh làm cả đề, có đồng hồ theo đề, máy chấm, nộp xong thấy đáp án. Tính như bài test; buổi này không cần ET.`
-              : CACH.find((c) => c.v === (lopLuyenDe ? 'btvn' : cach))!.mo_ta}</p>
+            <p className="mt-2 text-[12px] leading-relaxed text-slate-500">{CACH.find((c) => c.v === cach)!.mo_ta}</p>
             <label className="mt-3 block text-[12px] font-medium text-slate-600">Lớp <span className="font-normal text-slate-400">(môn {de.mon})</span></label>
             <div className="mt-1"><SearchSelect value={lopId} onChange={(v) => { setLopId(v); if (!laThi) setNgay('') }} placeholder="Chọn lớp…" options={lops.map((l) => ({ id: l.id, label: l.ten_lop, sub: `${l.mon}${l.khoi ? ' · K' + l.khoi : ''}` }))} /></div>
             {laThi ? (
@@ -139,12 +135,24 @@ export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeTh
               <>
                 <label className="mt-3 block text-[12px] font-medium text-slate-600">Buổi học <span className="font-normal text-slate-400">(theo thời khoá biểu của lớp)</span></label>
                 <BuoiNgaySelect lopId={lopId} value={ngay} onChange={setNgay} className={`${inp} mt-1 w-full disabled:bg-slate-50 disabled:text-slate-300`} defaultToday />
-                {laLuyenDe && kiem && !kiem.hop_le && <LyDoLuyenDe k={kiem} />}
-                {!laLuyenDe && <label className="mt-3 flex items-center gap-2 text-[13px] text-slate-700">
-                  <input type="checkbox" checked={moApp} onChange={(e) => setMoApp(e.target.checked)} /> Mở cho học sinh làm trên app ngay
-                </label>}
-                {!laLuyenDe && <p className="ml-6 text-[12px] text-slate-400">Không tick = chỉ in phiếu; mở trên app sau cũng được, ở bảng "Đã gán vào buổi của lớp".</p>}
-                {!laLuyenDe && moApp && cach === 'giao_trinh_buoi' && (
+                <div className="mt-3 text-[12px] font-medium text-slate-600">Học sinh làm thế nào</div>
+                <div className="mt-1 space-y-1.5">
+                  {([['in', 'Chỉ in phiếu', 'Làm trên giấy. Mở trên app sau cũng được, ở bảng "Đã gán vào buổi của lớp".'],
+                     ['tung_cau', 'Mở trên app · làm từng câu', 'Học sinh làm trên app, làm tới đâu biết đúng sai tới đó.'],
+                     ['ca_de', '📱 Làm cả đề trên điện thoại · nộp một lần', cach === 'btvn'
+                       ? 'Không khoá giờ, máy chấm, nộp xong thấy đáp án. Hạn nộp và cách tính như mọi BTVN; không ai phải chấm. Vẫn in được đề giấy.'
+                       : 'Có đồng hồ theo đề, máy chấm, nộp xong thấy đáp án. Tính như bài test; buổi này không cần ET. Vẫn in được đề giấy.']] as [CachLam, string, string][]).map(([v, ten, moTa]) => {
+                    const khoa = v === 'ca_de' && !kiem?.hop_le   // đề không đúng khuôn 12 – 4 – 6 (hoặc chưa kiểm xong) ⇒ chưa chọn được
+                    return (
+                      <label key={v} className={`flex items-start gap-2 text-[13px] ${khoa ? 'cursor-not-allowed text-slate-400' : 'cursor-pointer text-slate-700'}`}>
+                        <input type="radio" name="cach_lam" className="mt-0.5" disabled={khoa} checked={cachLam === v} onChange={() => setCachLam(v)} />
+                        <span><b className="font-medium">{ten}</b><span className={`block text-[12px] ${khoa ? 'text-slate-400' : 'text-slate-500'}`}>{moTa}</span></span>
+                      </label>
+                    )
+                  })}
+                </div>
+                {!kiem ? <p className="ml-6 mt-1 text-[12px] text-slate-400">Đang kiểm khuôn của đề…</p> : !kiem.hop_le && <LyDoLuyenDe k={kiem} />}
+                {moApp && cach === 'giao_trinh_buoi' && (
                   <div className="ml-6 mt-2 space-y-1.5 rounded-lg border border-slate-200 bg-slate-50 p-2.5">
                     {([['tung_phan', 'Phát hành từng phần', 'Buổi học: chỉ Phần I mở. Thầy cô bấm mở Phần II, III… ở tab Live của buổi khi dạy tới.'],
                        ['toan_bo', 'Phát hành toàn bộ', 'Luyện tập: mở sẵn cả đề, học sinh làm theo nhịp của mình.']] as [CheDoPhatHanh, string, string][]).map(([v, ten, moTa]) => (
@@ -160,7 +168,7 @@ export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeTh
             <p className="mt-3 text-[12px] text-slate-400">Trên app: trắc nghiệm, đúng/sai và trả lời ngắn (ô 4 ký tự như phiếu thi). Câu tự luận chỉ có trên phiếu in.</p>
             <div className="mt-4 flex justify-end gap-2">
               <button onClick={onClose} className="rounded-lg border border-slate-300 px-3 py-1.5 text-[13px] text-slate-600">Huỷ</button>
-              <button disabled={!lopId || !ngay || busy || (laLuyenDe && !kiem?.hop_le)} onClick={xacNhan} className="rounded-lg bg-emerald-600 px-4 py-1.5 text-[13px] font-medium text-white disabled:opacity-40">{busy ? 'Đang giao…' : laLuyenDe ? (duongLD === 'btvn' ? 'Giao BTVN · làm cả đề' : 'Giao làm trên lớp') : laThi ? 'Mở bài kiểm tra' : `Gán làm ${cach === 'btvn' ? 'BTVN' : 'bài trên lớp'}`}</button>
+              <button disabled={!lopId || !ngay || busy || (laLuyenDe && !kiem?.hop_le)} onClick={xacNhan} className="rounded-lg bg-emerald-600 px-4 py-1.5 text-[13px] font-medium text-white disabled:opacity-40">{busy ? 'Đang giao…' : laLuyenDe ? (duongLD === 'btvn' ? 'Giao BTVN · làm cả đề' : 'Giao trên lớp · làm cả đề') : laThi ? 'Mở bài kiểm tra' : `Gán làm ${cach === 'btvn' ? 'BTVN' : 'bài trên lớp'}`}</button>
             </div>
           </>
         )}
@@ -170,7 +178,8 @@ export function GiaoDeModal({ de, thoiGianMacDinh, onClose, onDone }: { de: DeTh
   )
 }
 
-// Vì sao một đề chưa giao luyện đề được (fn_luyen_de_kiem_de) — nói rõ câu nào vướng để người sửa đề biết sửa gì.
+// Vì sao một đề chưa giao LÀM CẢ ĐỀ trên điện thoại được (fn_luyen_de_kiem_de) — nói rõ câu nào vướng để người sửa đề biết sửa gì.
+// Hiện ngay dưới lựa chọn bị khoá; màu nhạt vì với đề có tự luận đây là chuyện thường, không phải lỗi (vẫn in / làm từng câu được).
 function LyDoLuyenDe({ k }: { k: KiemLuyenDe }) {
   const d: string[] = []
   if (k.loi.includes('chua_duyet')) d.push('Đề chưa duyệt.')
@@ -178,9 +187,9 @@ function LyDoLuyenDe({ k }: { k: KiemLuyenDe }) {
   if (k.loi.includes('sai_khuon')) d.push(`Không đúng khuôn 12 – 4 – 6: đề có ${k.so.trac_nghiem} trắc nghiệm · ${k.so.dung_sai} đúng/sai · ${k.so.tra_loi_ngan} trả lời ngắn${k.so.khac ? ` · ${k.so.khac} câu loại khác` : ''}${k.so.dung_sai_khong_du_4_y ? ` · ${k.so.dung_sai_khong_du_4_y} câu đúng/sai không đủ 4 ý` : ''}.`)
   if (k.loi.includes('dap_so_khong_to_duoc')) d.push(`Đáp số không tô được trên 4 ô: ${k.khong_to_duoc.map((c) => `câu ${c.stt} (${c.dap_an?.trim() || 'trống'})`).join(', ')}.`)
   return (
-    <div className="mt-3 rounded-lg border border-rose-200 bg-rose-50 p-2.5 text-[12.5px] text-rose-700">
-      <b className="font-semibold">Đề này chưa giao luyện đề được:</b>
-      <ul className="mt-1 list-disc pl-5">{d.map((x) => <li key={x}>{x}</li>)}</ul>
+    <div className="ml-6 mt-1.5 rounded-lg bg-slate-50 px-2.5 py-2 text-[12px] leading-relaxed text-slate-500">
+      <b className="font-medium text-slate-600">Đề này chưa làm cả đề trên điện thoại được</b> (chỉ đề đúng khuôn 12 trắc nghiệm – 4 đúng/sai – 6 trả lời ngắn):
+      <ul className="mt-0.5 list-disc pl-5">{d.map((x) => <li key={x}>{x}</li>)}</ul>
     </div>
   )
 }
@@ -278,7 +287,7 @@ export function LuotThiPanel({ deId, lamMoi }: { deId: string; lamMoi: number })
               <span className="text-slate-500">{l.ngay.split('-').reverse().join('/')}</span>
               <span className="text-slate-500">{l.thoi_gian_phut ? `${l.thoi_gian_phut} phút` : 'không giới hạn'}</span>
               <span className="text-slate-500">{l.so_cau} câu</span>
-              {l.luyen_de === 'tren_lop' && <span className="rounded bg-sky-50 px-1.5 py-0.5 text-[11px] text-sky-700">bài trên lớp · luyện đề</span>}
+              {l.luyen_de === 'tren_lop' && <span className="rounded bg-sky-50 px-1.5 py-0.5 text-[11px] text-sky-700">bài trên lớp · làm cả đề</span>}
               <span className={`rounded px-1.5 py-0.5 text-[11px] ${l.khoa_reveal ? 'bg-amber-50 text-amber-700' : 'bg-emerald-50 text-emerald-700'}`}>{l.khoa_reveal ? 'đáp án đang khoá' : 'đã mở đáp án'}</span>
               <button onClick={() => setMo(mo === l.id ? null : l.id)} className="ml-auto rounded border border-slate-300 px-2 py-0.5 text-[12px] text-slate-700 hover:border-indigo-300">{mo === l.id ? 'Ẩn kết quả' : 'Kết quả'}</button>
             </div>

@@ -2,7 +2,7 @@
 
 > **⭐⭐ Trạng thái 14/12/2026 — Thùy ĐỔI LOGIC (§0a): BỎ "giai đoạn luyện đề" của lớp. ĐỌC §0a TRƯỚC — chỗ nào bên dưới trái §0a thì §0a đúng.**
 > Bản 04–05/12 đã build đủ và nằm ở main, nhưng mọi thứ gác sau công tắc giai đoạn mà **0 / 77 lớp bật** ⇒ không ai dùng được. Đợt đổi 14/12 làm 5 bước (§0a.3);
-> **đã xong: bước 1 (Kho tài liệu chia tab) · bước 2 (giao bài tập bổ trợ cho MỌI em, Hồ sơ hai khối song song — mig `202612141750`) · bước 3 (ô "hiện trên app học sinh" + in phiếu giấy, §6.5 — mig `202612141921`). Bước 4–5 CHƯA build, chờ lệnh từng bước.**
+> **đã xong: bước 1 (Kho tài liệu chia tab) · bước 2 (giao bài tập bổ trợ cho MỌI em, Hồ sơ hai khối song song — mig `202612141750`) · bước 3 (ô "hiện trên app học sinh" + in phiếu giấy, §6.5 — mig `202612141921`) · bước 4 phần MỞ (làm cả đề cho mọi lớp theo từng lượt giao, nút Giai đoạn đã gỡ khỏi màn Lớp — mig `202612141941`). Bước 4 phần GỠ cột / bảng / hàm giai đoạn: đã liệt kê, chờ Thùy gật (Luật xoá). Bước 5 CHƯA build.**
 > Nguồn: Thùy nêu đích + trả lời ba vòng hỏi ngày 04/12 (bảng §14). Chỗ CTO tự suy ghi ở §12; chỗ còn chờ Thùy ở §13.
 > Mockup: `mockups/luyen-de-k12.html` (5 màn: làm đề — tô trả lời ngắn · Bài tập bổ trợ · màn chính + Luyện đề · trợ giảng · khối thêm ở Hồ sơ).
 > Spec liên quan — **không chép lại, lệch thì spec đó đúng cho phần của nó**: đề thi / giao đề / phát hành `spec-builder.md` §8, §10 ·
@@ -17,7 +17,7 @@
 **0a.1 Luật mới**
 
 1. **Không còn "lớp ở giai đoạn luyện đề"** (§1 hết hiệu lực). Hai thứ nó gác thành dùng được cho **mọi lớp, mọi em**, mỗi thứ tự đứng một mình:
-   - **Làm cả đề trên điện thoại** (§2–§4): giao cho lớp nào cũng được, theo từng lượt giao — *bước 4, chưa build*.
+   - **Làm cả đề trên điện thoại** (§2–§4): giao cho lớp nào cũng được, theo từng lượt giao — *bước 4, ĐÃ build 14/12 (§2, mig `202612141941`)*.
    - **Giao bài tập bổ trợ** (§6): em nào đang học môn cũng được giao — *bước 2, ĐÃ build*.
 2. **Hai loại bổ trợ tách bạch, đứng SONG SONG** (Thùy: *"phân biệt ra 2 loại: 1 là phải đi bổ trợ L1–L4, còn giao bài tập bổ trợ nghĩa là giao thêm, ko tính bổ trợ yếu"*):
 
@@ -41,8 +41,8 @@
 | Mục | Còn đúng không |
 |---|---|
 | §0 vòng lặp làm đề → lộ phần yếu → giao bài tập | Còn — nhưng không gắn với "giai đoạn"; bài tập bổ trợ là giao thêm, đứng cạnh L1–L4 chứ không thay |
-| §1 Lớp ở giai đoạn luyện đề | **BỎ.** Cột `lop.giai_doan`, bảng `lop_giai_doan_log`, hàm `fn_lop_giai_doan_dat` / `_bt_lop_luyen_de`, nút Giai đoạn ở màn Lớp còn trong DB + code tới bước 4 (gỡ theo Luật xoá, hỏi Thùy lúc làm) |
-| §2–§5 làm đề, tấm tô, đo | Còn — phần "chỉ lớp luyện đề mới giao được" đổi ở bước 4 |
+| §1 Lớp ở giai đoạn luyện đề | **BỎ.** Cột `lop.giai_doan`, bảng `lop_giai_doan_log`, hàm `fn_lop_giai_doan_dat` / `_bt_lop_luyen_de`, nút Giai đoạn ở màn Lớp : **từ 14/12 không hàm nghiệp vụ nào đọc nữa, nút Giai đoạn đã gỡ khỏi màn Lớp**; các thứ này còn nằm trong DB tới khi Thùy gật xoá (Luật xoá) |
+| §2–§5 làm đề, tấm tô, đo | Còn — "chỉ lớp luyện đề mới giao được" **đã bỏ 14/12**: lớp nào cũng giao được, chọn ở từng lượt giao (§2) |
 | §6 Bài tập bổ trợ | Còn, trừ §6.1 (đã viết lại bên dưới) |
 | §7 Buổi bổ trợ của lớp | **Đổi ở bước 5** (cố định, mặc định cả lớp đi). Tới lúc đó khung cũ không đặt mới được trên màn |
 | §8 Trợ giảng giảm số nhóm treo | Còn — áp cho mọi lớp có bài tập bổ trợ |
@@ -57,7 +57,7 @@
 | 1 | Kho tài liệu → 6 tab nhóm, tab Bổ trợ (L1–L4) xem + in lại phiếu ca theo ngày | ✅ 14/12 |
 | 2 | Giao bài tập bổ trợ cho mọi em (`fn_bt_giao_bai_tap` bỏ cổng giai đoạn; `fn_bt_chot` bỏ chặn; `fn_bt_ket_luan` bỏ nhánh riêng; `_ho_so_ngay` bỏ cờ `luyen_de`; `fn_bt_nhom_treo_lop` lọc lớp theo "có bài tập") + Hồ sơ hai khối song song | ✅ 14/12 — mig `202612141750` |
 | 3 | Ô "hiện trên app học sinh" + in phiếu bài tập (phiếu giấy = lô luyện chưa làm kế tiếp của từng dạng, đúng lô em gặp trên app; giấy không chấm; tắt ô ⇒ chỉ phiếu giấy, không treo) — §6.5 | ✅ 14/12 — mig `202612141921` |
-| 4 | Giao "làm cả đề" cho mọi lớp; gỡ nút Giai đoạn + cột / bảng / hàm giai đoạn (Luật xoá) | chờ lệnh |
+| 4 | Giao "làm cả đề" cho mọi lớp; gỡ nút Giai đoạn + cột / bảng / hàm giai đoạn (Luật xoá) | ✅ 14/12 phần mở + gỡ nút — mig `202612141941` · ⏳ xoá cột `lop.giai_doan`, bảng `lop_giai_doan_log`, trigger `lop_giai_doan_vet`, hàm `fn_lop_giai_doan_dat` · `_lop_giai_doan_tg` · `_bt_lop_luyen_de`: chờ Thùy gật |
 | 5 | Ca bổ trợ cố định của lớp: mặc định cả lớp đi, đánh dấu vắng, in bài tập cả lớp | chờ lệnh |
 
 ## 0. Đích
@@ -88,6 +88,11 @@ Ba thứ khác các lớp còn lại: **(1)** tài liệu trên lớp là đề 
 - Em học nhiều môn: chế độ tính theo lớp của **môn đang chọn** trên app.
 
 ## 2. Ba đường làm đề
+
+> **14/12 (bước 4, ĐÃ build — mig `202612141941`): LỚP NÀO CŨNG GIAO ĐƯỢC, chọn ở TỪNG LƯỢT giao.** Hộp "Giao đề cho lớp" ở Kho đề thi giữ ba ô *Bài trên lớp · BTVN · Kiểm tra* cho mọi lớp;
+> với *Bài trên lớp* và *BTVN* có mục **"Học sinh làm thế nào"**: *Chỉ in phiếu* (mặc định) · *Mở trên app, làm từng câu* (đường cũ) · **📱 *Làm cả đề trên điện thoại, nộp một lần*** (hai cột *Trên lớp* · *BTVN* của bảng dưới).
+> Lựa chọn thứ ba chỉ bật với đề đúng khuôn 12 – 4 – 6; đề khác khuôn thì khoá và nói rõ vì sao, vẫn in / làm từng câu được. Ô *Kiểm tra* (lượt thi giấu đáp án) **không còn bị gộp** — lớp nào cũng dùng được như trước.
+> Điều kiện về ĐỀ ở dưới giữ nguyên; điều kiện về LỚP (giai đoạn) đã bỏ. Buổi có lượt "làm cả đề · trên lớp" thì không cần ET (§4) — luật này bám theo lượt giao, không theo lớp.
 
 Chỉ dùng **đề khuôn Bộ 3 phần** (Thùy: *"Chỉ dùng form chuẩn"*): Phần I 12 câu A–D × 0,25 · Phần II 4 câu Đúng/Sai × 4 ý (0,1 · 0,25 · 0,5 · 1) · Phần III 6 câu trả lời ngắn × 0,5.
 Đề phải đã duyệt và không thiếu đáp án (luật sẵn có của Kho đề thi). Đề có câu tự luận, hoặc có đáp số Phần III không tô được trên 4 ô ⇒ không giao được theo ba đường này (màn đề báo rõ câu nào).
@@ -232,7 +237,7 @@ Sổ tay mới (sổ tay bài tập — `spec-builder.md` §7) xong thì thêm l
   - "Lịch sử bổ trợ" thêm dòng kiểu *Bài tập* (giao → test, sau mấy ngày, điểm test);
   - "Từng buổi học": buổi luyện đề hiện card điểm đề thay card ET.
 - **Danh sách bổ trợ:** thêm tab thứ năm **Bài tập bổ trợ** (hình thức tự làm; 14/12: liệt kê mọi lớp CÓ bài tập — đang treo, hoặc giao / rời trong tuần) — không lẫn vào tab Yếu L2–L4; tab Tổng thêm cột hình thức; Dashboard có khối số nhóm treo theo lớp.
-- **Kho đề thi:** công tắc "cho tự luyện" trên từng đề; nút Giao của lớp luyện đề còn hai lựa chọn *Trên lớp* · *BTVN* (lượt "Kiểm tra" gộp vào *Trên lớp*).
+- **Kho đề thi:** công tắc "cho tự luyện" trên từng đề; ~~nút Giao của lớp luyện đề còn hai lựa chọn *Trên lớp* · *BTVN*~~ → **14/12:** hộp Giao của mọi lớp có mục "Học sinh làm thế nào", trong đó có *Làm cả đề trên điện thoại* (§2).
 - **Thời khoá biểu:** ca của lớp có loại *buổi thường* / *buổi bổ trợ*.
 
 ## 11. Hiện trạng (dò 04/12) → việc phải làm
@@ -337,6 +342,7 @@ Chỉ làm khi Thùy ra lệnh, từng đợt. Tên bảng / cột dưới đây
 | Lớp 12 | *"Học sinh 12 có các ca bổ trợ cố định hàng tuần, mặc định là đi học, ko phải yếu hay gì cũng vẫn đi học như thường."* |
 | Hiện trên app · in giấy | *"Giao bài tập này có tuỳ chọn hiện trên app của học sinh không — và vẫn phải có chế độ để in như bình thường."* · *"Bài tập bổ trợ chủ yếu là giao điện thoại, in giấy là option hỗ trợ học sinh."* · *"Làm giấy thì ko tính nhập DCS, vì cái này là phát về nhà cho học sinh."* |
 | Bài giao mà tắt "hiện trên app" | Duyệt đề xuất của CTO (14/12, *"Làm bước 3"*): chỉ là phiếu giấy — có ở Kho tài liệu + lịch sử của em, không vào danh sách đang treo |
+| Làm cả đề cho mọi lớp (bước 4) | *"Làm bước 4"* (14/12). CTO tự quyết trong lượt, Thùy nói ngược thì đổi: mặc định của hộp Giao vẫn là *Chỉ in phiếu* (không đổi thói quen của lớp thường; lớp 12 bấm thêm một lựa chọn) · ô *Kiểm tra* giữ cho mọi lớp · khung buổi bổ trợ của lớp không còn đòi "giai đoạn" (màn vẫn ẩn nút tới bước 5) |
 | Kho tài liệu | Các **tab bật / tắt** (không phải cột): giáo trình + BTVN + ET (đi theo buổi) · MT · đề test đầu vào · bài tập bổ trợ · bài tập bổ trợ cá nhân |
 | Thứ tự làm | Kho tài liệu → mở giao bài tập cho mọi em → ô hiện app + in → làm cả đề cho mọi lớp, gỡ giai đoạn → ca cố định lớp 12 |
 
