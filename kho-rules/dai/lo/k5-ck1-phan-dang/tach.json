@@ -1,0 +1,559 @@
+{
+ "tach": [
+  {
+   "id": "NDB02107",
+   "ten": "Cộng, trừ số thập phân",
+   "nhom": [
+    {
+     "ten": "Cộng hai số thập phân",
+     "mo": "Đề ghi \"Đặt tính rồi tính\" + phép CỘNG hai số thập phân (có thể khác số chữ số phần thập phân).",
+     "so_cau": 63
+    },
+    {
+     "ten": "Trừ hai số thập phân",
+     "mo": "Đề ghi \"Đặt tính rồi tính\" + phép TRỪ hai số thập phân.",
+     "so_cau": 51
+    },
+    {
+     "ten": "Số tự nhiên trừ số thập phân",
+     "mo": "Số bị trừ là số tự nhiên, số trừ là số thập phân (phải viết thêm \",0…\" rồi mới trừ).",
+     "so_cau": 12
+    },
+    {
+     "ten": "Chọn / so kết quả phép cộng, trừ số thập phân (trắc nghiệm)",
+     "mo": "Không yêu cầu đặt tính: chọn phép tính có kết quả lớn nhất, cặp số có hiệu cho trước…",
+     "so_cau": 2
+    }
+   ]
+  },
+  {
+   "id": "NDB02108",
+   "ten": "Phép nhân số thập phân",
+   "nhom": [
+    {
+     "ten": "Nhân số thập phân với số thập phân",
+     "mo": "\"Đặt tính rồi tính\" + tích hai số thập phân (đếm chữ số phần thập phân để đặt dấu phẩy).",
+     "so_cau": 64
+    },
+    {
+     "ten": "Nhân số thập phân với số tự nhiên",
+     "mo": "Một thừa số là số tự nhiên.",
+     "so_cau": 1
+    },
+    {
+     "ten": "Suy kết quả từ một phép nhân đã biết / chọn tích đúng",
+     "mo": "Cho sẵn một tích, hỏi tích khác chỉ khác vị trí dấu phẩy; hoặc trắc nghiệm chọn tích.",
+     "so_cau": 3
+    }
+   ]
+  },
+  {
+   "id": "NDB02109",
+   "ten": "Phép chia số thập phân",
+   "nhom": [
+    {
+     "ten": "Tìm thành phần chưa biết của phép nhân, phép chia số thập phân",
+     "mo": "Đề có chỗ trống hoặc chữ x trong phép nhân / chia: \"x × 2,5 = 7,5\", \"12,6 : … = 3\".",
+     "so_cau": 3
+    },
+    {
+     "ten": "Chia số thập phân cho số thập phân",
+     "mo": "\"Đặt tính rồi tính\" + số chia là số thập phân (phải chuyển dấu phẩy ở cả hai số).",
+     "so_cau": 56
+    },
+    {
+     "ten": "Chia số thập phân cho số tự nhiên",
+     "mo": "Số chia là số tự nhiên.",
+     "so_cau": 5
+    },
+    {
+     "ten": "Chia số tự nhiên cho số tự nhiên, thương là số thập phân",
+     "mo": "Hai số tự nhiên chia không hết, phải thêm dấu phẩy vào thương.",
+     "so_cau": 1
+    }
+   ]
+  },
+  {
+   "id": "NDB02110",
+   "ten": "Tính biểu thức hỗn hợp số thập phân",
+   "nhom": [
+    {
+     "ten": "Tìm x khi vế còn lại là một biểu thức",
+     "mo": "\"Tìm x\" mà vế phải còn phép tính: phải tính vế phải trước rồi mới tìm x.",
+     "so_cau": 4
+    },
+    {
+     "ten": "So sánh giá trị hai biểu thức số thập phân (điền >, <, =)",
+     "mo": "Mỗi ý có hai vế, ít nhất một vế là phép tính.",
+     "so_cau": 3
+    },
+    {
+     "ten": "Biểu thức số thập phân có dấu ngoặc",
+     "mo": "Có ngoặc đơn: tính trong ngoặc trước.",
+     "so_cau": 7
+    },
+    {
+     "ten": "Biểu thức số thập phân không có ngoặc",
+     "mo": "Cộng trừ lẫn nhân chia, không ngoặc: nhân chia trước, cộng trừ sau.",
+     "so_cau": 24
+    }
+   ]
+  },
+  {
+   "id": "NDB02111",
+   "ten": "Tính thuận tiện với biểu thức số thập phân",
+   "nhom": [
+    {
+     "ten": "Đặt thừa số chung (nhân một số với một tổng / hiệu)",
+     "mo": "Các số hạng là tích (hoặc thương) có chung một số: a × b + a × c; a : 0,5 + a : 0,25.",
+     "so_cau": 24
+    },
+    {
+     "ten": "Nhóm thừa số để được số tròn",
+     "mo": "Chỉ có phép nhân: 0,25 × 4; 0,125 × 8; 2,5 × 4.",
+     "so_cau": 10
+    },
+    {
+     "ten": "Nhóm số hạng để được số tròn",
+     "mo": "Chỉ có cộng / trừ: ghép các số có tổng tròn.",
+     "so_cau": 4
+    }
+   ]
+  },
+  {
+   "id": "NDB02115",
+   "ten": "1 số bài toán lời văn liên quan số thập phân",
+   "nhom": [
+    {
+     "ten": "Quan hệ giữa thành phần và kết quả phép tính (→ dạng mới, mục 3)",
+     "mo": "Không có bối cảnh thực tế: \"gấp thừa số thứ nhất lên 5 lần… tích mới là\", \"tổng mới là\".",
+     "so_cau": 2
+    },
+    {
+     "ten": "Rút về đơn vị với số thập phân",
+     "mo": "Có \"cứ … thì …\", \"như nhau\", \"như thế\", \"cùng loại\": tìm giá trị một phần rồi nhân lên.",
+     "so_cau": 17
+    },
+    {
+     "ten": "Trung bình với số thập phân",
+     "mo": "Có chữ \"trung bình\".",
+     "so_cau": 2
+    },
+    {
+     "ten": "Tính tiền (giá × số lượng, tổng tiền, tiền thừa)",
+     "mo": "Có đơn vị \"đồng\".",
+     "so_cau": 22
+    },
+    {
+     "ten": "Chu vi, diện tích hình chữ nhật với số đo thập phân",
+     "mo": "Bối cảnh mảnh đất / tấm bìa hình chữ nhật, số đo là số thập phân.",
+     "so_cau": 1
+    },
+    {
+     "ten": "Bài hai bước cộng, trừ (nhiều hơn, ít hơn, còn lại, tất cả)",
+     "mo": "Hai đại lượng hơn kém nhau, hỏi tổng / phần còn lại.",
+     "so_cau": 27
+    },
+    {
+     "ten": "Bài một phép nhân / một phép chia (mỗi … có …, chia đều)",
+     "mo": "Một bước: mỗi phần bao nhiêu, có mấy phần.",
+     "so_cau": 9
+    }
+   ]
+  },
+  {
+   "id": "NDB02149",
+   "ten": "Diện tích hình thang",
+   "nhom": [
+    {
+     "ten": "Bài thực tế hình thang nhiều bước (diện tích rồi sản lượng / phần diện tích / tiền)",
+     "mo": "Sau khi có diện tích còn hỏi thu hoạch, phần đất trồng, tiền.",
+     "so_cau": 21
+    },
+    {
+     "ten": "Diện tích hình thang đọc số đo từ hình vẽ",
+     "mo": "Đề chỉ ghi \"như hình vẽ\": phải tự nhận ra hai đáy và chiều cao trên hình.",
+     "so_cau": 8
+    },
+    {
+     "ten": "Diện tích hình thang khi đáy / chiều cao cho gián tiếp",
+     "mo": "Một kích thước cho qua kích thước khác: \"đáy bé bằng 2/3 đáy lớn\", \"kém đáy lớn 4 m\", \"trung bình cộng hai đáy\".",
+     "so_cau": 4
+    },
+    {
+     "ten": "Diện tích hình thang khi cho đủ hai đáy và chiều cao",
+     "mo": "Thay thẳng vào quy tắc (đáy lớn + đáy bé) × chiều cao : 2.",
+     "so_cau": 10
+    }
+   ]
+  },
+  {
+   "id": "NDB02151",
+   "ten": "Chu vi, diện tích hình tròn",
+   "nhom": [
+    {
+     "ten": "Bánh xe lăn n vòng (quãng đường = chu vi × số vòng)",
+     "mo": "Có \"bánh xe\", \"lăn\", \"vòng\".",
+     "so_cau": 6
+    },
+    {
+     "ten": "Nửa hình tròn, hình tạo từ hình tròn",
+     "mo": "Có \"nửa hình tròn\": chu vi phải cộng thêm đường kính.",
+     "so_cau": 1
+    },
+    {
+     "ten": "Bài thực tế hình tròn có bước sau",
+     "mo": "Sau chu vi / diện tích còn hỏi số cây, số cá, tiền.",
+     "so_cau": 6
+    },
+    {
+     "ten": "Tính cả chu vi và diện tích hình tròn",
+     "mo": "Một câu hỏi cả hai đại lượng (thường là bảng điền).",
+     "so_cau": 7
+    },
+    {
+     "ten": "Chu vi hình tròn",
+     "mo": "Cho bán kính hoặc đường kính, hỏi chu vi.",
+     "so_cau": 5
+    },
+    {
+     "ten": "Diện tích hình tròn",
+     "mo": "Cho bán kính hoặc đường kính, hỏi diện tích.",
+     "so_cau": 14
+    }
+   ]
+  },
+  {
+   "id": "NDB02147",
+   "ten": "Diện tích hình tam giác",
+   "nhom": [
+    {
+     "ten": "Tam giác nằm trong hình khác (phải tự tìm đáy và chiều cao)",
+     "mo": "Tam giác là một phần của hình thang / hình chữ nhật trong hình vẽ.",
+     "so_cau": 6
+    },
+    {
+     "ten": "Diện tích tam giác vuông",
+     "mo": "Hai cạnh góc vuông là đáy và chiều cao.",
+     "so_cau": 2
+    },
+    {
+     "ten": "Bài thực tế tam giác có bước sau",
+     "mo": "Sau diện tích còn hỏi phần đất / tiền.",
+     "so_cau": 6
+    },
+    {
+     "ten": "Diện tích tam giác — đáy và chiều cao khác đơn vị",
+     "mo": "Đáy cm, chiều cao mm; hoặc đề bắt trả lời theo đơn vị khác.",
+     "so_cau": 3
+    },
+    {
+     "ten": "Diện tích tam giác khi cho đáy và chiều cao",
+     "mo": "Thay thẳng vào quy tắc đáy × chiều cao : 2.",
+     "so_cau": 17
+    }
+   ]
+  },
+  {
+   "id": "NDB02146",
+   "ten": "Nhận diện các loại tam giác, Xác định đường cao hình tam giác",
+   "nhom": [
+    {
+     "ten": "Đếm số hình tam giác trong hình",
+     "mo": "\"Trong hình có bao nhiêu hình tam giác?\"",
+     "so_cau": 3
+    },
+    {
+     "ten": "Xác định / vẽ đường cao của tam giác",
+     "mo": "Hỏi đường cao ứng với một đáy, hoặc yêu cầu vẽ.",
+     "so_cau": 7
+    },
+    {
+     "ten": "Nhận diện loại tam giác (vuông, nhọn, tù, đều)",
+     "mo": "\"Hình nào là tam giác vuông / tù / đều?\"",
+     "so_cau": 10
+    }
+   ]
+  },
+  {
+   "id": "NDB02148",
+   "ten": "Nhận diện hình thang, xác định đường cao hình thang",
+   "nhom": [
+    {
+     "ten": "Đếm số hình thang trong hình",
+     "mo": "\"Trong hình có bao nhiêu hình thang?\"",
+     "so_cau": 4
+    },
+    {
+     "ten": "Xác định chiều cao hình thang",
+     "mo": "Hỏi đoạn nào là chiều cao (kể cả hình thang vuông).",
+     "so_cau": 5
+    },
+    {
+     "ten": "Nhận diện hình thang",
+     "mo": "\"Hình nào là hình thang?\"",
+     "so_cau": 4
+    }
+   ]
+  },
+  {
+   "id": "NDB02152",
+   "ten": "Tính diện tích các hình kì dị bằng phương pháp chia hình",
+   "nhom": [
+    {
+     "ten": "Diện tích phần còn lại sau khi cắt / khoét",
+     "mo": "Hình lớn trừ hình nhỏ bên trong: sân có bồn hoa, bìa bị cắt góc, bồn cỏ có bể nước.",
+     "so_cau": 10
+    },
+    {
+     "ten": "Diện tích hình ghép từ các hình cơ bản",
+     "mo": "Cộng diện tích: chữ nhật + tam giác, vuông + nửa hình tròn.",
+     "so_cau": 17
+    }
+   ]
+  },
+  {
+   "id": "NDB02102",
+   "ten": "Viết số đo đại lượng dưới dạng số thập phân",
+   "nhom": [
+    {
+     "ten": "Đúng / Sai · so sánh các số đo đại lượng",
+     "mo": "Nhiều ý, mỗi ý một đẳng thức / bất đẳng thức giữa hai số đo.",
+     "so_cau": 8
+    },
+    {
+     "ten": "Tính với số đo đại lượng rồi viết dưới dạng số thập phân",
+     "mo": "\"Tính: 3 tấn 50 kg + 2,5 tấn = … tấn\".",
+     "so_cau": 2
+    },
+    {
+     "ten": "Số đo hai đơn vị → số thập phân một đơn vị",
+     "mo": "\"5 tấn 25 kg = … tấn\", \"12 m 6 cm = … m\".",
+     "so_cau": 18
+    },
+    {
+     "ten": "Số đo thập phân → đơn vị khác (một đơn vị)",
+     "mo": "\"2,5 km = … m\", \"350 g = … kg\".",
+     "so_cau": 7
+    }
+   ]
+  },
+  {
+   "id": "NDB02141",
+   "ten": "Ki-lô-mét vuông. Héc-ta",
+   "nhom": [
+    {
+     "ten": "Đúng / Sai · so sánh · nối các số đo diện tích",
+     "mo": "Nhiều ý, hoặc nối cột A với cột B.",
+     "so_cau": 3
+    },
+    {
+     "ten": "Tính với số đo diện tích",
+     "mo": "\"Tính: 2,5 km² + 30 ha = … km²\".",
+     "so_cau": 4
+    },
+    {
+     "ten": "Chọn đơn vị đo diện tích phù hợp",
+     "mo": "\"Diện tích một xã khoảng 12 … — đơn vị thích hợp là\".",
+     "so_cau": 2
+    },
+    {
+     "ten": "Số đo hai đơn vị (km² ha · ha m²) → một đơn vị",
+     "mo": "\"3 km² 25 ha = … ha\".",
+     "so_cau": 5
+    },
+    {
+     "ten": "Đổi km² ↔ ha ↔ m² (một đơn vị)",
+     "mo": "\"5 km² = … ha\", \"4,5 ha = … m²\".",
+     "so_cau": 16
+    }
+   ]
+  },
+  {
+   "id": "NDB02104",
+   "ten": "Làm tròn số thập phân",
+   "nhom": [
+    {
+     "ten": "Làm tròn kết quả của một phép tính",
+     "mo": "Phải tính (tổng, thương) rồi mới làm tròn.",
+     "so_cau": 5
+    },
+    {
+     "ten": "Làm tròn số thập phân đến số tự nhiên gần nhất",
+     "mo": "Có \"số tự nhiên gần nhất\".",
+     "so_cau": 6
+    },
+    {
+     "ten": "Làm tròn số thập phân đến hàng phần mười / phần trăm / phần nghìn",
+     "mo": "Nêu rõ hàng cần làm tròn.",
+     "so_cau": 20
+    }
+   ]
+  },
+  {
+   "id": "NDB02106",
+   "ten": "Giá trị của các chữ số trong số thập phân",
+   "nhom": [
+    {
+     "ten": "So sánh giá trị của hai chữ số trong một số thập phân",
+     "mo": "\"Giá trị chữ số 5 này gấp giá trị chữ số 5 kia bao nhiêu lần\".",
+     "so_cau": 5
+    },
+    {
+     "ten": "Giá trị của một chữ số trong số thập phân",
+     "mo": "\"Chữ số 8 trong số 5,148 có giá trị là\".",
+     "so_cau": 12
+    },
+    {
+     "ten": "Chữ số thuộc hàng nào · phần nguyên, phần thập phân",
+     "mo": "\"Chữ số 7 thuộc hàng\", \"phần nguyên của số … là\".",
+     "so_cau": 12
+    }
+   ]
+  },
+  {
+   "id": "NDB02100",
+   "ten": "Đọc, viết số thập phân",
+   "nhom": [
+    {
+     "ten": "Viết số thập phân từ cấu tạo hàng",
+     "mo": "\"Số gồm 2 trăm, 2 đơn vị, 3 phần mười, 3 phần nghìn viết là\".",
+     "so_cau": 9
+    },
+    {
+     "ten": "Đọc số thập phân",
+     "mo": "\"Số 12,045 đọc là\".",
+     "so_cau": 7
+    },
+    {
+     "ten": "Viết số thập phân từ cách đọc",
+     "mo": "\"Mười bảy phẩy bốn mươi hai viết là\".",
+     "so_cau": 8
+    }
+   ]
+  },
+  {
+   "id": "NDB02099",
+   "ten": "So sánh số thập phân",
+   "nhom": [
+    {
+     "ten": "Tìm số lớn nhất / bé nhất trong một nhóm số",
+     "mo": "Cho 4–5 số (có thể lẫn phân số), hỏi số lớn nhất / bé nhất.",
+     "so_cau": 15
+    },
+    {
+     "ten": "Tìm chữ số / số tự nhiên thoả mãn một so sánh",
+     "mo": "\"Tìm chữ số x biết 35,8x5 > 35,889\", \"tìm hai số tự nhiên liên tiếp m < 4,7 < n\".",
+     "so_cau": 2
+    },
+    {
+     "ten": "Điền dấu >, <, = giữa hai số thập phân",
+     "mo": "So sánh trực tiếp hai số.",
+     "so_cau": 8
+    }
+   ]
+  }
+ ],
+ "moi": [
+  {
+   "ten": "Tìm thành phần chưa biết của phép tính (tìm x) — phân số",
+   "mo": "Đề có chỗ trống hoặc chữ x trong phép tính PHÂN SỐ: \"8/9 + … = 47/36\". Giải bằng quy tắc tìm số hạng / thừa số / số bị chia.",
+   "cho": "Phân số › Các phép toán với phân số",
+   "cau": [
+    "T105000000460",
+    "T105000000503"
+   ],
+   "ghi": "Bản đồ chưa có dạng tìm x nào cho phân số."
+  },
+  {
+   "ten": "Tìm thành phần chưa biết của phép tính (tìm x) — số thập phân",
+   "mo": "Như trên nhưng với số thập phân: \"x × 2,5 = 7,5\", \"… + 3,6 = 9,4\", \"x : 0,5 = 6,2 × 3\".",
+   "cho": "Số thập phân › (nhóm mới) Tìm thành phần chưa biết",
+   "cau": [
+    "T1050000002735",
+    "T1050000002740",
+    "T1050000002741",
+    "T1050000002359"
+   ],
+   "ghi": "Hiện 10 câu tìm x của 67 đề đang nằm rải ở: NDB02109 Phép chia số thập phân (3) · NDB02110 Tính biểu thức hỗn hợp số thập phân (4) · chưa có dạng (2) · NDB02107 Cộng, trừ số thập phân (1)."
+  },
+  {
+   "ten": "Tính thuận tiện chỉ có phép nhân số tự nhiên (ghép thừa số tròn)",
+   "mo": "\"32 × 125 × 25\": tách một thừa số rồi ghép 8 × 125, 4 × 25.",
+   "cho": "Số tự nhiên › Các phép tính với số tự nhiên",
+   "cau": [
+    "T1050000002596"
+   ],
+   "ghi": "1 câu. Gần nhất là NDB02079 (tổng tích, hiệu tích) — gộp vào đó nếu không muốn thêm dạng."
+  },
+  {
+   "ten": "Quan hệ giữa thành phần và kết quả phép tính",
+   "mo": "Hỏi kết quả đổi thế nào khi thay đổi thành phần: \"tăng số bị trừ 2,3 và giảm số trừ 1,2 thì hiệu mới là\"; \"tổng của số bị trừ, số trừ và hiệu là 65,4\".",
+   "cho": "Số thập phân › Bài toán về cộng trừ số thập phân",
+   "cau": [
+    "T1050000002750",
+    "T1050000002684",
+    "T1050000002240",
+    "T1050000001968"
+   ],
+   "ghi": "Hiện các câu này phải xếp tạm vào NDB02115 (lời văn số thập phân) dù không có lời văn thực tế."
+  },
+  {
+   "ten": "Tìm số thập phân thoả điều kiện về chữ số",
+   "mo": "\"Số thập phân lớn nhất bé hơn 10 có hai chữ số ở phần thập phân\". Cùng họ với NDB02105 (lập số thập phân từ các chữ số đã cho).",
+   "cho": "Số thập phân › Tính chất của số thập phân",
+   "cau": [
+    "T1050000002140"
+   ],
+   "ghi": "1 câu — đề nghị NỚI mô tả NDB02105 để nhận cả kiểu này thay vì thêm dạng."
+  },
+  {
+   "ten": "Lập hỗn số lớn nhất / bé nhất từ các thẻ số",
+   "mo": "\"Cho bốn thẻ 5, 3, 8, 4. Hỗn số lớn nhất có phần phân số nhỏ hơn 1 lập từ cả bốn thẻ\".",
+   "cho": "Hỗn số › Tính chất của hỗn số",
+   "cau": [
+    "T1050000002094"
+   ],
+   "ghi": "1 câu."
+  },
+  {
+   "ten": "Dãy số thập phân: tìm quy luật, tính tổng dãy cách đều",
+   "mo": "\"0,25; 0,5; 1; 2; 4; … số tiếp theo là\"; \"0,1 + 0,2 + … + 0,19\".",
+   "cho": "Số thập phân › (nhóm mới) Nâng cao — dãy số",
+   "cau": [
+    "T1050000002095",
+    "T1050000002093"
+   ],
+   "ghi": "2 câu, đều là câu cuối đề ôn luyện."
+  },
+  {
+   "ten": "So sánh không tính trực tiếp (hai tích, tổng dãy phân số với 1)",
+   "mo": "\"So sánh A = 1995 × 1995 và B = 1994 × 1996\"; \"so sánh 1/9 + 1/16 + … + 1/400 với 1\".",
+   "cho": "(nhóm mới) Nâng cao — so sánh",
+   "cau": [
+    "T1050000002010",
+    "T1050000002025"
+   ],
+   "ghi": "2 câu nâng cao, hai cách làm khác nhau — tách đôi nếu muốn mỗi dạng một cách làm."
+  },
+  {
+   "ten": "Chu vi hình tam giác",
+   "mo": "Cho ba cạnh (hoặc cạnh này hơn cạnh kia), hỏi chu vi, có thể đổi đơn vị.",
+   "cho": "Tính diện tích các hình › Diện tích tam giác",
+   "cau": [
+    "T1050000001982"
+   ],
+   "ghi": "1 câu. Nhóm tam giác hiện chỉ có dạng diện tích."
+  },
+  {
+   "ten": "Điền chữ số còn thiếu vào phép tính số thập phân",
+   "mo": "Phép cộng / trừ viết theo cột có ô trống ở vài chữ số.",
+   "cho": "Số thập phân › Bài toán về cộng trừ số thập phân",
+   "cau": [
+    "T1050000002207",
+    "T1050000002791"
+   ],
+   "ghi": "Câu có hình; một câu đang để ở NDB02107."
+  }
+ ]
+}

@@ -169,7 +169,9 @@ const P = (s) => `<p contenteditable>${s}</p>`, LI = (s) => `<p class="li" conte
 let h = ''
 const soDangTach = tachRa.reduce((s, d) => s + d.nhom.filter((n) => n.cau.length).length, 0)
 h += `<h1 contenteditable>Toán 5 — kì 1: kết quả kiểm 67 đề cuối kì I ⭐ và ĐỀ XUẤT phân dạng (15/12/2026, chờ Thùy chốt)</h1>`
-h += P(`<b>Vai trò:</b> Claude chỉ ĐỀ XUẤT; Thùy / trưởng khối 5 quyết. Trang này <b>chưa ghi gì vào DB, chưa sửa bản đồ</b>. Bấm vào chữ để sửa, ✕ để gạch dòng, cuối trang có nút tải bản đã sửa. Số liệu chụp từ kho lúc ${new Date(chup_luc).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' })}.`)
+const idsF = new URL('ban-do-ids.json', dir), GHI_BD = fs.existsSync(idsF) ? JSON.parse(fs.readFileSync(idsF, 'utf8')) : null
+const daGhi = GHI_BD ? `<b>ĐÃ GHI vào bản đồ khối 5 ngày ${new Date(GHI_BD.ghi_luc).toLocaleDateString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' })}</b> (Thùy: "Có, ghi bản đồ"): thêm ${Object.keys(GHI_BD.nhom_moi).length} nhóm và ${GHI_BD.dang.length} dạng (<code>${GHI_BD.dang[0].id}</code> … <code>${GHI_BD.dang[GHI_BD.dang.length - 1].id}</code>, mã từng dạng ở <code>kho-rules/dai/lo/k5-ck1-phan-dang/ban-do-ids.json</code>). ${tachRa.length} dạng cũ giữ nguyên, <b>chưa chuyển câu nào</b> sang dạng mới. Sửa tiếp trên trang này không tự đổi bản đồ.` : `Trang này <b>chưa ghi gì vào DB, chưa sửa bản đồ</b>.`
+h += P(`<b>Vai trò:</b> Claude chỉ ĐỀ XUẤT; Thùy / trưởng khối 5 quyết. ${daGhi} Bấm vào chữ để sửa, ✕ để gạch dòng, cuối trang có nút tải bản đã sửa. Số liệu chụp từ kho lúc ${new Date(chup_luc).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' })}.`)
 h += `<h2 contenteditable>1. Kết quả kiểm đề cuối kì I lớp 5</h2>`
 h += LI(`<b>Phạm vi:</b> ${DE.length} đề ⭐ Standard khối 5 thuộc kì "Cuối kì I" ở Kho đề thi = <b>${CAU.length} câu</b> khác nhau.`)
 h += table(['Nguồn', 'Số đề', 'Số câu', 'Câu đã duyệt vào kho'], theoNguon.map((r) => row([esc(r.n), r.de, r.cau, r.duyet])))
@@ -238,6 +240,11 @@ document.getElementById('rs').onclick=()=>{if(confirm('Bỏ hết chỗ đã s�
 </script></body></html>`
 const ra = new URL('../../k5-ck1-phan-dang-de-xuat.html', dir)
 fs.writeFileSync(ra, html)
+// danh sách dạng tách + dạng mới đúng như trang hiện (dòng có câu) — nguồn cho ghi-ban-do.mjs
+fs.writeFileSync(new URL('tach.json', dir), JSON.stringify({
+  tach: tachRa.map((d) => ({ id: d.id, ten: d.ten, nhom: d.nhom.filter((n) => n.cau.length).map((n) => ({ ten: n.ten, mo: n.mo, so_cau: n.cau.length })) })),
+  moi: MOI.map(([ten, mo, cho, cau, ghi]) => ({ ten, mo, cho, cau, ghi })),
+}, null, 1))
 
 // ───────── in số để điều phối soát
 console.log(`✔ ${ra.pathname.slice(1)} · ${(html.length / 1024).toFixed(0)} KB`)

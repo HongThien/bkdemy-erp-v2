@@ -1,0 +1,691 @@
+{
+ "ghi_luc": "2026-12-15T08:48:27.896Z",
+ "nhom_moi": {
+  "timx": {
+   "id": "NNB02463",
+   "chuyen_de": "NCH00582",
+   "thu_tu": 7,
+   "ten": "Tìm thành phần chưa biết của phép tính số thập phân"
+  },
+  "day": {
+   "id": "NNB02464",
+   "chuyen_de": "NCH00582",
+   "thu_tu": 8,
+   "ten": "Nâng cao — dãy số thập phân"
+  },
+  "ss_tn": {
+   "id": "NNB02465",
+   "chuyen_de": "NCH00579",
+   "thu_tu": 3,
+   "ten": "Nâng cao — so sánh không tính trực tiếp"
+  },
+  "ss_ps": {
+   "id": "NNB02466",
+   "chuyen_de": "NCH00580",
+   "thu_tu": 5,
+   "ten": "Nâng cao — so sánh không tính trực tiếp"
+  }
+ },
+ "dang": [
+  {
+   "id": "NDB04315",
+   "nhom": "NNB02463",
+   "thu_tu": 1,
+   "ten": "Tìm thành phần chưa biết của phép cộng, phép trừ số thập phân",
+   "moi": true,
+   "cau_chung": [
+    "T1050000002040"
+   ]
+  },
+  {
+   "id": "NDB04316",
+   "nhom": "NNB02463",
+   "thu_tu": 2,
+   "ten": "Tìm thành phần chưa biết của phép nhân, phép chia số thập phân",
+   "tach_tu": "NDB02109",
+   "so_cau_may_dem": 3
+  },
+  {
+   "id": "NDB04317",
+   "nhom": "NNB02463",
+   "thu_tu": 3,
+   "ten": "Tìm x khi vế còn lại là một biểu thức",
+   "tach_tu": "NDB02110",
+   "so_cau_may_dem": 4
+  },
+  {
+   "id": "NDB04318",
+   "nhom": "NNB01888",
+   "thu_tu": 10,
+   "ten": "Cộng hai số thập phân",
+   "tach_tu": "NDB02107",
+   "so_cau_may_dem": 63
+  },
+  {
+   "id": "NDB04319",
+   "nhom": "NNB01888",
+   "thu_tu": 11,
+   "ten": "Trừ hai số thập phân",
+   "tach_tu": "NDB02107",
+   "so_cau_may_dem": 51
+  },
+  {
+   "id": "NDB04320",
+   "nhom": "NNB01888",
+   "thu_tu": 12,
+   "ten": "Số tự nhiên trừ số thập phân",
+   "tach_tu": "NDB02107",
+   "so_cau_may_dem": 12
+  },
+  {
+   "id": "NDB04321",
+   "nhom": "NNB01888",
+   "thu_tu": 13,
+   "ten": "Chọn / so kết quả phép cộng, trừ số thập phân (trắc nghiệm)",
+   "tach_tu": "NDB02107",
+   "so_cau_may_dem": 2
+  },
+  {
+   "id": "NDB04322",
+   "nhom": "NNB02307",
+   "thu_tu": 3,
+   "ten": "Nhân số thập phân với số thập phân",
+   "tach_tu": "NDB02108",
+   "so_cau_may_dem": 64
+  },
+  {
+   "id": "NDB04323",
+   "nhom": "NNB02307",
+   "thu_tu": 4,
+   "ten": "Nhân số thập phân với số tự nhiên",
+   "tach_tu": "NDB02108",
+   "so_cau_may_dem": 1
+  },
+  {
+   "id": "NDB04324",
+   "nhom": "NNB02307",
+   "thu_tu": 5,
+   "ten": "Suy kết quả từ một phép nhân đã biết / chọn tích đúng",
+   "tach_tu": "NDB02108",
+   "so_cau_may_dem": 3
+  },
+  {
+   "id": "NDB04325",
+   "nhom": "NNB02308",
+   "thu_tu": 3,
+   "ten": "Chia số thập phân cho số thập phân",
+   "tach_tu": "NDB02109",
+   "so_cau_may_dem": 56
+  },
+  {
+   "id": "NDB04326",
+   "nhom": "NNB02308",
+   "thu_tu": 4,
+   "ten": "Chia số thập phân cho số tự nhiên",
+   "tach_tu": "NDB02109",
+   "so_cau_may_dem": 5
+  },
+  {
+   "id": "NDB04327",
+   "nhom": "NNB02308",
+   "thu_tu": 5,
+   "ten": "Chia số tự nhiên cho số tự nhiên, thương là số thập phân",
+   "tach_tu": "NDB02109",
+   "so_cau_may_dem": 1
+  },
+  {
+   "id": "NDB04328",
+   "nhom": "NNB01888",
+   "thu_tu": 14,
+   "ten": "So sánh giá trị hai biểu thức số thập phân (điền >, <, =)",
+   "tach_tu": "NDB02110",
+   "so_cau_may_dem": 3
+  },
+  {
+   "id": "NDB04329",
+   "nhom": "NNB01888",
+   "thu_tu": 15,
+   "ten": "Biểu thức số thập phân có dấu ngoặc",
+   "tach_tu": "NDB02110",
+   "so_cau_may_dem": 7
+  },
+  {
+   "id": "NDB04330",
+   "nhom": "NNB01888",
+   "thu_tu": 16,
+   "ten": "Biểu thức số thập phân không có ngoặc",
+   "tach_tu": "NDB02110",
+   "so_cau_may_dem": 24
+  },
+  {
+   "id": "NDB04331",
+   "nhom": "NNB02309",
+   "thu_tu": 3,
+   "ten": "Đặt thừa số chung (nhân một số với một tổng / hiệu)",
+   "tach_tu": "NDB02111",
+   "so_cau_may_dem": 24
+  },
+  {
+   "id": "NDB04332",
+   "nhom": "NNB02309",
+   "thu_tu": 4,
+   "ten": "Nhóm thừa số để được số tròn",
+   "tach_tu": "NDB02111",
+   "so_cau_may_dem": 10
+  },
+  {
+   "id": "NDB04333",
+   "nhom": "NNB02309",
+   "thu_tu": 5,
+   "ten": "Nhóm số hạng để được số tròn",
+   "tach_tu": "NDB02111",
+   "so_cau_may_dem": 4
+  },
+  {
+   "id": "NDB04334",
+   "nhom": "NNB01888",
+   "thu_tu": 17,
+   "ten": "Rút về đơn vị với số thập phân",
+   "tach_tu": "NDB02115",
+   "so_cau_may_dem": 17
+  },
+  {
+   "id": "NDB04335",
+   "nhom": "NNB01888",
+   "thu_tu": 18,
+   "ten": "Trung bình với số thập phân",
+   "tach_tu": "NDB02115",
+   "so_cau_may_dem": 2
+  },
+  {
+   "id": "NDB04336",
+   "nhom": "NNB01888",
+   "thu_tu": 19,
+   "ten": "Tính tiền (giá × số lượng, tổng tiền, tiền thừa)",
+   "tach_tu": "NDB02115",
+   "so_cau_may_dem": 22
+  },
+  {
+   "id": "NDB04337",
+   "nhom": "NNB01888",
+   "thu_tu": 20,
+   "ten": "Chu vi, diện tích hình chữ nhật với số đo thập phân",
+   "tach_tu": "NDB02115",
+   "so_cau_may_dem": 1
+  },
+  {
+   "id": "NDB04338",
+   "nhom": "NNB01888",
+   "thu_tu": 21,
+   "ten": "Bài hai bước cộng, trừ (nhiều hơn, ít hơn, còn lại, tất cả)",
+   "tach_tu": "NDB02115",
+   "so_cau_may_dem": 27
+  },
+  {
+   "id": "NDB04339",
+   "nhom": "NNB01888",
+   "thu_tu": 22,
+   "ten": "Bài một phép nhân / một phép chia (mỗi … có …, chia đều)",
+   "tach_tu": "NDB02115",
+   "so_cau_may_dem": 9
+  },
+  {
+   "id": "NDB04340",
+   "nhom": "NNB02084",
+   "thu_tu": 5,
+   "ten": "Bài thực tế hình thang nhiều bước (diện tích rồi sản lượng / phần diện tích / tiền)",
+   "tach_tu": "NDB02149",
+   "so_cau_may_dem": 21
+  },
+  {
+   "id": "NDB04341",
+   "nhom": "NNB02084",
+   "thu_tu": 6,
+   "ten": "Diện tích hình thang đọc số đo từ hình vẽ",
+   "tach_tu": "NDB02149",
+   "so_cau_may_dem": 8
+  },
+  {
+   "id": "NDB04342",
+   "nhom": "NNB02084",
+   "thu_tu": 7,
+   "ten": "Diện tích hình thang khi đáy / chiều cao cho gián tiếp",
+   "tach_tu": "NDB02149",
+   "so_cau_may_dem": 4
+  },
+  {
+   "id": "NDB04343",
+   "nhom": "NNB02084",
+   "thu_tu": 8,
+   "ten": "Diện tích hình thang khi cho đủ hai đáy và chiều cao",
+   "tach_tu": "NDB02149",
+   "so_cau_may_dem": 10
+  },
+  {
+   "id": "NDB04344",
+   "nhom": "NNB02085",
+   "thu_tu": 4,
+   "ten": "Bánh xe lăn n vòng (quãng đường = chu vi × số vòng)",
+   "tach_tu": "NDB02151",
+   "so_cau_may_dem": 6
+  },
+  {
+   "id": "NDB04345",
+   "nhom": "NNB02085",
+   "thu_tu": 5,
+   "ten": "Nửa hình tròn, hình tạo từ hình tròn",
+   "tach_tu": "NDB02151",
+   "so_cau_may_dem": 1
+  },
+  {
+   "id": "NDB04346",
+   "nhom": "NNB02085",
+   "thu_tu": 6,
+   "ten": "Bài thực tế hình tròn có bước sau",
+   "tach_tu": "NDB02151",
+   "so_cau_may_dem": 6
+  },
+  {
+   "id": "NDB04347",
+   "nhom": "NNB02085",
+   "thu_tu": 7,
+   "ten": "Tính cả chu vi và diện tích hình tròn",
+   "tach_tu": "NDB02151",
+   "so_cau_may_dem": 7
+  },
+  {
+   "id": "NDB04348",
+   "nhom": "NNB02085",
+   "thu_tu": 8,
+   "ten": "Chu vi hình tròn",
+   "tach_tu": "NDB02151",
+   "so_cau_may_dem": 5
+  },
+  {
+   "id": "NDB04349",
+   "nhom": "NNB02085",
+   "thu_tu": 9,
+   "ten": "Diện tích hình tròn",
+   "tach_tu": "NDB02151",
+   "so_cau_may_dem": 14
+  },
+  {
+   "id": "NDB04350",
+   "nhom": "NNB02083",
+   "thu_tu": 5,
+   "ten": "Tam giác nằm trong hình khác (phải tự tìm đáy và chiều cao)",
+   "tach_tu": "NDB02147",
+   "so_cau_may_dem": 6
+  },
+  {
+   "id": "NDB04351",
+   "nhom": "NNB02083",
+   "thu_tu": 6,
+   "ten": "Diện tích tam giác vuông",
+   "tach_tu": "NDB02147",
+   "so_cau_may_dem": 2
+  },
+  {
+   "id": "NDB04352",
+   "nhom": "NNB02083",
+   "thu_tu": 7,
+   "ten": "Bài thực tế tam giác có bước sau",
+   "tach_tu": "NDB02147",
+   "so_cau_may_dem": 6
+  },
+  {
+   "id": "NDB04353",
+   "nhom": "NNB02083",
+   "thu_tu": 8,
+   "ten": "Diện tích tam giác — đáy và chiều cao khác đơn vị",
+   "tach_tu": "NDB02147",
+   "so_cau_may_dem": 3
+  },
+  {
+   "id": "NDB04354",
+   "nhom": "NNB02083",
+   "thu_tu": 9,
+   "ten": "Diện tích tam giác khi cho đáy và chiều cao",
+   "tach_tu": "NDB02147",
+   "so_cau_may_dem": 17
+  },
+  {
+   "id": "NDB04355",
+   "nhom": "NNB02083",
+   "thu_tu": 10,
+   "ten": "Đếm số hình tam giác trong hình",
+   "tach_tu": "NDB02146",
+   "so_cau_may_dem": 3
+  },
+  {
+   "id": "NDB04356",
+   "nhom": "NNB02083",
+   "thu_tu": 11,
+   "ten": "Xác định / vẽ đường cao của tam giác",
+   "tach_tu": "NDB02146",
+   "so_cau_may_dem": 7
+  },
+  {
+   "id": "NDB04357",
+   "nhom": "NNB02083",
+   "thu_tu": 12,
+   "ten": "Nhận diện loại tam giác (vuông, nhọn, tù, đều)",
+   "tach_tu": "NDB02146",
+   "so_cau_may_dem": 10
+  },
+  {
+   "id": "NDB04358",
+   "nhom": "NNB02084",
+   "thu_tu": 9,
+   "ten": "Đếm số hình thang trong hình",
+   "tach_tu": "NDB02148",
+   "so_cau_may_dem": 4
+  },
+  {
+   "id": "NDB04359",
+   "nhom": "NNB02084",
+   "thu_tu": 10,
+   "ten": "Xác định chiều cao hình thang",
+   "tach_tu": "NDB02148",
+   "so_cau_may_dem": 5
+  },
+  {
+   "id": "NDB04360",
+   "nhom": "NNB02084",
+   "thu_tu": 11,
+   "ten": "Nhận diện hình thang",
+   "tach_tu": "NDB02148",
+   "so_cau_may_dem": 4
+  },
+  {
+   "id": "NDB04361",
+   "nhom": "NNB01901",
+   "thu_tu": 8,
+   "ten": "Diện tích phần còn lại sau khi cắt / khoét",
+   "tach_tu": "NDB02152",
+   "so_cau_may_dem": 10
+  },
+  {
+   "id": "NDB04362",
+   "nhom": "NNB01901",
+   "thu_tu": 9,
+   "ten": "Diện tích hình ghép từ các hình cơ bản",
+   "tach_tu": "NDB02152",
+   "so_cau_may_dem": 17
+  },
+  {
+   "id": "NDB04363",
+   "nhom": "NNB02310",
+   "thu_tu": 3,
+   "ten": "Đúng / Sai · so sánh các số đo đại lượng",
+   "tach_tu": "NDB02102",
+   "so_cau_may_dem": 8
+  },
+  {
+   "id": "NDB04364",
+   "nhom": "NNB02310",
+   "thu_tu": 4,
+   "ten": "Tính với số đo đại lượng rồi viết dưới dạng số thập phân",
+   "tach_tu": "NDB02102",
+   "so_cau_may_dem": 2
+  },
+  {
+   "id": "NDB04365",
+   "nhom": "NNB02310",
+   "thu_tu": 5,
+   "ten": "Số đo hai đơn vị → số thập phân một đơn vị",
+   "tach_tu": "NDB02102",
+   "so_cau_may_dem": 18
+  },
+  {
+   "id": "NDB04366",
+   "nhom": "NNB02310",
+   "thu_tu": 6,
+   "ten": "Số đo thập phân → đơn vị khác (một đơn vị)",
+   "tach_tu": "NDB02102",
+   "so_cau_may_dem": 7
+  },
+  {
+   "id": "NDB04367",
+   "nhom": "NNB01899",
+   "thu_tu": 4,
+   "ten": "Đúng / Sai · so sánh · nối các số đo diện tích",
+   "tach_tu": "NDB02141",
+   "so_cau_may_dem": 3
+  },
+  {
+   "id": "NDB04368",
+   "nhom": "NNB01899",
+   "thu_tu": 5,
+   "ten": "Tính với số đo diện tích",
+   "tach_tu": "NDB02141",
+   "so_cau_may_dem": 4
+  },
+  {
+   "id": "NDB04369",
+   "nhom": "NNB01899",
+   "thu_tu": 6,
+   "ten": "Chọn đơn vị đo diện tích phù hợp",
+   "tach_tu": "NDB02141",
+   "so_cau_may_dem": 2
+  },
+  {
+   "id": "NDB04370",
+   "nhom": "NNB01899",
+   "thu_tu": 7,
+   "ten": "Số đo hai đơn vị (km² ha · ha m²) → một đơn vị",
+   "tach_tu": "NDB02141",
+   "so_cau_may_dem": 5
+  },
+  {
+   "id": "NDB04371",
+   "nhom": "NNB01899",
+   "thu_tu": 8,
+   "ten": "Đổi km² ↔ ha ↔ m² (một đơn vị)",
+   "tach_tu": "NDB02141",
+   "so_cau_may_dem": 16
+  },
+  {
+   "id": "NDB04372",
+   "nhom": "NNB01887",
+   "thu_tu": 9,
+   "ten": "Làm tròn kết quả của một phép tính",
+   "tach_tu": "NDB02104",
+   "so_cau_may_dem": 5
+  },
+  {
+   "id": "NDB04373",
+   "nhom": "NNB01887",
+   "thu_tu": 10,
+   "ten": "Làm tròn số thập phân đến số tự nhiên gần nhất",
+   "tach_tu": "NDB02104",
+   "so_cau_may_dem": 6
+  },
+  {
+   "id": "NDB04374",
+   "nhom": "NNB01887",
+   "thu_tu": 11,
+   "ten": "Làm tròn số thập phân đến hàng phần mười / phần trăm / phần nghìn",
+   "tach_tu": "NDB02104",
+   "so_cau_may_dem": 20
+  },
+  {
+   "id": "NDB04375",
+   "nhom": "NNB01887",
+   "thu_tu": 12,
+   "ten": "So sánh giá trị của hai chữ số trong một số thập phân",
+   "tach_tu": "NDB02106",
+   "so_cau_may_dem": 5
+  },
+  {
+   "id": "NDB04376",
+   "nhom": "NNB01887",
+   "thu_tu": 13,
+   "ten": "Giá trị của một chữ số trong số thập phân",
+   "tach_tu": "NDB02106",
+   "so_cau_may_dem": 12
+  },
+  {
+   "id": "NDB04377",
+   "nhom": "NNB01887",
+   "thu_tu": 14,
+   "ten": "Chữ số thuộc hàng nào · phần nguyên, phần thập phân",
+   "tach_tu": "NDB02106",
+   "so_cau_may_dem": 12
+  },
+  {
+   "id": "NDB04378",
+   "nhom": "NNB01887",
+   "thu_tu": 15,
+   "ten": "Viết số thập phân từ cấu tạo hàng",
+   "tach_tu": "NDB02100",
+   "so_cau_may_dem": 9
+  },
+  {
+   "id": "NDB04379",
+   "nhom": "NNB01887",
+   "thu_tu": 16,
+   "ten": "Đọc số thập phân",
+   "tach_tu": "NDB02100",
+   "so_cau_may_dem": 7
+  },
+  {
+   "id": "NDB04380",
+   "nhom": "NNB01887",
+   "thu_tu": 17,
+   "ten": "Viết số thập phân từ cách đọc",
+   "tach_tu": "NDB02100",
+   "so_cau_may_dem": 8
+  },
+  {
+   "id": "NDB04381",
+   "nhom": "NNB01887",
+   "thu_tu": 18,
+   "ten": "Tìm số lớn nhất / bé nhất trong một nhóm số",
+   "tach_tu": "NDB02099",
+   "so_cau_may_dem": 15
+  },
+  {
+   "id": "NDB04382",
+   "nhom": "NNB01887",
+   "thu_tu": 19,
+   "ten": "Tìm chữ số / số tự nhiên thoả mãn một so sánh",
+   "tach_tu": "NDB02099",
+   "so_cau_may_dem": 2
+  },
+  {
+   "id": "NDB04383",
+   "nhom": "NNB01887",
+   "thu_tu": 20,
+   "ten": "Điền dấu >, <, = giữa hai số thập phân",
+   "tach_tu": "NDB02099",
+   "so_cau_may_dem": 8
+  },
+  {
+   "id": "NDB04384",
+   "nhom": "NNB01882",
+   "thu_tu": 5,
+   "ten": "Tìm thành phần chưa biết của phép tính (tìm x) — phân số",
+   "moi": true,
+   "cau_chung": [
+    "T105000000460",
+    "T105000000503"
+   ]
+  },
+  {
+   "id": "NDB04385",
+   "nhom": "NNB01880",
+   "thu_tu": 6,
+   "ten": "Tính thuận tiện chỉ có phép nhân số tự nhiên (ghép thừa số tròn)",
+   "moi": true,
+   "cau_chung": [
+    "T1050000002596"
+   ]
+  },
+  {
+   "id": "NDB04386",
+   "nhom": "NNB01888",
+   "thu_tu": 23,
+   "ten": "Quan hệ giữa thành phần và kết quả phép tính",
+   "moi": true,
+   "cau_chung": [
+    "T1050000002750",
+    "T1050000002684",
+    "T1050000002240",
+    "T1050000001968"
+   ]
+  },
+  {
+   "id": "NDB04387",
+   "nhom": "NNB01887",
+   "thu_tu": 21,
+   "ten": "Tìm số thập phân thoả điều kiện về chữ số",
+   "moi": true,
+   "cau_chung": [
+    "T1050000002140"
+   ]
+  },
+  {
+   "id": "NDB04388",
+   "nhom": "NNB01885",
+   "thu_tu": 3,
+   "ten": "Lập hỗn số lớn nhất / bé nhất từ các thẻ số",
+   "moi": true,
+   "cau_chung": [
+    "T1050000002094"
+   ]
+  },
+  {
+   "id": "NDB04389",
+   "nhom": "NNB02464",
+   "thu_tu": 1,
+   "ten": "Dãy số thập phân: tìm quy luật, tính tổng dãy cách đều",
+   "moi": true,
+   "cau_chung": [
+    "T1050000002095",
+    "T1050000002093"
+   ]
+  },
+  {
+   "id": "NDB04390",
+   "nhom": "NNB02465",
+   "thu_tu": 1,
+   "ten": "So sánh hai tích không tính trực tiếp",
+   "moi": true,
+   "cau_chung": [
+    "T1050000002010"
+   ]
+  },
+  {
+   "id": "NDB04391",
+   "nhom": "NNB02466",
+   "thu_tu": 1,
+   "ten": "So sánh tổng dãy phân số với một số",
+   "moi": true,
+   "cau_chung": [
+    "T1050000002025"
+   ]
+  },
+  {
+   "id": "NDB04392",
+   "nhom": "NNB02083",
+   "thu_tu": 13,
+   "ten": "Chu vi hình tam giác",
+   "moi": true,
+   "cau_chung": [
+    "T1050000001982"
+   ]
+  },
+  {
+   "id": "NDB04393",
+   "nhom": "NNB01888",
+   "thu_tu": 24,
+   "ten": "Điền chữ số còn thiếu vào phép tính số thập phân",
+   "moi": true,
+   "cau_chung": [
+    "T1050000002207",
+    "T1050000002791"
+   ]
+  }
+ ]
+}
