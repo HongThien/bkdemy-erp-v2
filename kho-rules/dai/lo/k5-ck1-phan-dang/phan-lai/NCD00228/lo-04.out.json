@@ -1,0 +1,434 @@
+[
+ {
+  "ma_cau": "T1050000002302",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP"
+ },
+ {
+  "ma_cau": "T1050000002303",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP"
+ },
+ {
+  "ma_cau": "T1050000002307",
+  "dang_bai_id": "NDB04333",
+  "chac": "cao",
+  "ly_do": "Thuận tiện chỉ cộng trừ, ghép số tròn"
+ },
+ {
+  "ma_cau": "T1050000002308",
+  "dang_bai_id": "NDB04377",
+  "chac": "cao",
+  "ly_do": "Chữ số thuộc hàng nào"
+ },
+ {
+  "ma_cau": "T1050000002309",
+  "dang_bai_id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần mười"
+ },
+ {
+  "ma_cau": "T1050000002311",
+  "dang_bai_id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "Biểu thức STP không ngoặc, nhân rồi cộng"
+ },
+ {
+  "ma_cau": "T1050000002313",
+  "dang_bai_id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "Mỗi bình 1,5 l, 4 bình: một phép nhân"
+ },
+ {
+  "ma_cau": "T1050000002315",
+  "dang_bai_id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "Đúng/Sai hai ý số đo; ý a đổi một đơn vị, ý b hai đơn vị",
+  "dang_bai_id_2": "NDB04366",
+  "ly_do_2": "Ý a là số thập phân sang đơn vị khác"
+ },
+ {
+  "ma_cau": "T1050000002316",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP"
+ },
+ {
+  "ma_cau": "T1050000002317",
+  "dang_bai_id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai STP"
+ },
+ {
+  "ma_cau": "T1050000002318",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP"
+ },
+ {
+  "ma_cau": "T1050000002319",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP"
+ },
+ {
+  "ma_cau": "T1050000002323",
+  "dang_bai_id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "Thuận tiện chỉ nhân, ghép 0,25×0,4 và 12,5×8"
+ },
+ {
+  "ma_cau": "T1050000002324",
+  "dang_bai_id": "NDB04378",
+  "chac": "cao",
+  "ly_do": "Viết số từ cấu tạo hàng"
+ },
+ {
+  "ma_cau": "T1050000002325",
+  "dang_bai_id": "NDB04383",
+  "chac": "cao",
+  "ly_do": "Điền dấu hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002327",
+  "dang_bai_id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "Tính giá trị có sẵn cặp 2,5×4 chỉ nhân (luật chung 3)"
+ },
+ {
+  "ma_cau": "T1050000002328",
+  "dang_bai_id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "Số bé nhất trong nhóm lẫn phân số"
+ },
+ {
+  "ma_cau": "T1050000002332",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP"
+ },
+ {
+  "ma_cau": "T1050000002333",
+  "dang_bai_id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số tự nhiên trừ STP"
+ },
+ {
+  "ma_cau": "T1050000002334",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP"
+ },
+ {
+  "ma_cau": "T1050000002335",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP"
+ },
+ {
+  "ma_cau": "T1050000002339",
+  "dang_bai_id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Hai bước nhân rồi trừ so hơn kém, mô tả 04338 mơ hồ",
+  "dang_bai_id_2": "NDB04339",
+  "ly_do_2": "Có phép nhân mỗi vòng dài"
+ },
+ {
+  "ma_cau": "T1050000002340",
+  "dang_bai_id": "NDB04377",
+  "chac": "cao",
+  "ly_do": "Phần nguyên của số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002343",
+  "dang_bai_id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "Đặt thừa số chung 7,25"
+ },
+ {
+  "ma_cau": "T1050000002344",
+  "dang_bai_id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "Số lớn nhất trong nhóm lẫn phân số"
+ },
+ {
+  "ma_cau": "T1050000002346",
+  "dang_bai_id": "NDB02080",
+  "chac": "vua",
+  "ly_do": "Lời văn số liệu STN, nhân rồi đổi g sang kg",
+  "dang_bai_id_2": "NDB04339",
+  "ly_do_2": "Một phép nhân mỗi gói"
+ },
+ {
+  "ma_cau": "T1050000002347",
+  "dang_bai_id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "Số đo hai đơn vị sang STP một đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002348",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP"
+ },
+ {
+  "ma_cau": "T1050000002349",
+  "dang_bai_id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai STP"
+ },
+ {
+  "ma_cau": "T1050000002350",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP"
+ },
+ {
+  "ma_cau": "T1050000002351",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP"
+ },
+ {
+  "ma_cau": "T1050000002353",
+  "dang_bai_id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền, tiền thừa, đơn vị đồng"
+ },
+ {
+  "ma_cau": "T1050000002356",
+  "dang_bai_id": "NDB04379",
+  "chac": "cao",
+  "ly_do": "Đọc số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002357",
+  "dang_bai_id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần trăm"
+ },
+ {
+  "ma_cau": "T1050000002358",
+  "dang_bai_id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền giá × số lượng"
+ },
+ {
+  "ma_cau": "T1050000002359",
+  "dang_bai_id": "NDB04316",
+  "chac": "cao",
+  "ly_do": "Ô trống phép chia, thương nhân 100"
+ },
+ {
+  "ma_cau": "T1050000002360",
+  "dang_bai_id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "Số bé nhất trong nhóm lẫn phân số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002362",
+  "dang_bai_id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Một phép trừ còn lại; 04338 ghi hai bước, mơ hồ"
+ },
+ {
+  "ma_cau": "T1050000002364",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP"
+ },
+ {
+  "ma_cau": "T1050000002365",
+  "dang_bai_id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số tự nhiên trừ STP"
+ },
+ {
+  "ma_cau": "T1050000002366",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP"
+ },
+ {
+  "ma_cau": "T1050000002367",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP"
+ },
+ {
+  "ma_cau": "T1050000002371",
+  "dang_bai_id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Hai bước nhân rồi trừ còn lại, mô tả 04338 mơ hồ",
+  "dang_bai_id_2": "NDB04339",
+  "ly_do_2": "Có phép nhân mỗi bộ hết"
+ },
+ {
+  "ma_cau": "T1050000002373",
+  "dang_bai_id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "Giá trị của một chữ số"
+ },
+ {
+  "ma_cau": "T1050000002375",
+  "dang_bai_id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "Mỗi chai 0,75 l, 6 chai: một phép nhân"
+ },
+ {
+  "ma_cau": "T1050000002377",
+  "dang_bai_id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "Rút về đơn vị, mức chảy như vậy"
+ },
+ {
+  "ma_cau": "T1050000002378",
+  "dang_bai_id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "Số đo hai đơn vị sang STP một đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002380",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP"
+ },
+ {
+  "ma_cau": "T1050000002381",
+  "dang_bai_id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai STP"
+ },
+ {
+  "ma_cau": "T1050000002382",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP"
+ },
+ {
+  "ma_cau": "T1050000002383",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP"
+ },
+ {
+  "ma_cau": "T1050000002391",
+  "dang_bai_id": "NDB02114",
+  "chac": "vua",
+  "ly_do": "Nhân 100 rồi chia 10 tính nhẩm, trộn hai dạng; C#9 chưa chốt",
+  "dang_bai_id_2": "NDB02113",
+  "ly_do_2": "Có phép nhân với 100"
+ },
+ {
+  "ma_cau": "T1050000002392",
+  "dang_bai_id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "Số lớn nhất trong nhóm lẫn phân số"
+ },
+ {
+  "ma_cau": "T1050000002394",
+  "dang_bai_id": "NDB04366",
+  "chac": "cao",
+  "ly_do": "Số đo thập phân sang đơn vị khác"
+ },
+ {
+  "ma_cau": "T1050000002395",
+  "dang_bai_id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền, tiền trả lại"
+ },
+ {
+  "ma_cau": "T1050000002396",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP"
+ },
+ {
+  "ma_cau": "T1050000002397",
+  "dang_bai_id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số tự nhiên trừ STP"
+ },
+ {
+  "ma_cau": "T1050000002398",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP"
+ },
+ {
+  "ma_cau": "T1050000002399",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP"
+ },
+ {
+  "ma_cau": "T1050000002408",
+  "dang_bai_id": "NDB04373",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến số tự nhiên gần nhất"
+ },
+ {
+  "ma_cau": "T1050000002410",
+  "dang_bai_id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "Biểu thức STP không ngoặc, chia trước trừ sau"
+ },
+ {
+  "ma_cau": "T1050000002412",
+  "dang_bai_id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "Mỗi chai 0,8 l, 5 chai: một phép nhân"
+ },
+ {
+  "ma_cau": "T1050000002414",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP"
+ },
+ {
+  "ma_cau": "T1050000002415",
+  "dang_bai_id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số tự nhiên trừ STP"
+ },
+ {
+  "ma_cau": "T1050000002416",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP"
+ },
+ {
+  "ma_cau": "T1050000002417",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP"
+ },
+ {
+  "ma_cau": "T1050000002420",
+  "dang_bai_id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Ba bước cộng trừ còn lại có đổi tấn; 04338 mơ hồ",
+  "dang_bai_id_2": "NDB02115",
+  "ly_do_2": "Không khớp rõ dạng tách nào"
+ },
+ {
+  "ma_cau": "T1050000002422",
+  "dang_bai_id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "Số đo hai đơn vị sang STP một đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002424",
+  "dang_bai_id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền giá × số lượng"
+ },
+ {
+  "ma_cau": "T1050000002425",
+  "dang_bai_id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "Biểu thức STP không ngoặc, chia nhân rồi cộng"
+ }
+]

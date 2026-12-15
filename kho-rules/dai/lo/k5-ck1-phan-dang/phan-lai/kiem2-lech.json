@@ -1,0 +1,93 @@
+[
+ {
+  "ma_cau": "T1050000001991",
+  "tram": "NDB04362",
+  "kiem": "NDB04362",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "HCN cộng hai nửa hình tròn trên hình vẽ; ranh với 03616 (cung tròn, ghép) dựa C #5 chưa chốt."
+ },
+ {
+  "ma_cau": "T1050000002057",
+  "tram": "NDB04374",
+  "kiem": "NDB04374",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Bảng nhiều ý: 4 ý làm tròn phần mười/phần trăm (04374), 2 ý hàng đơn vị (gần 04373)."
+ },
+ {
+  "ma_cau": "T1050000002240",
+  "tram": "NDB04386",
+  "kiem": "NDB04386",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Đổi thừa số thì tích đổi thế nào; dạng nằm nhóm cộng trừ, ví dụ chỉ cộng trừ."
+ },
+ {
+  "ma_cau": "T1050000002246",
+  "tram": "NDB04338",
+  "kiem": "NDB02115",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Lời văn STP một phép trừ (ít hơn); không khớp rõ dạng tách nào, gần NDB04338."
+ },
+ {
+  "ma_cau": "T1050000002412",
+  "tram": "NDB04339",
+  "kiem": "NDB04339",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Một phép nhân mỗi chai 0,8 l × 5; có chữ 'như thế' nên 04334 cũng có thể."
+ },
+ {
+  "ma_cau": "T1050000002437",
+  "tram": "NDB04333",
+  "kiem": "NDB04389",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Tổng dãy thập phân cách đều 1,1…9,9 (dạng sau); cũng khớp 04333 nhóm số hạng tròn."
+ },
+ {
+  "ma_cau": "T1050000002475",
+  "tram": "NDB04369",
+  "kiem": "NDB04369",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Chọn đơn vị hợp diện tích xã; phương án có dm², cm² — dòng Khác đẩy NDB02143."
+ },
+ {
+  "ma_cau": "T1050000002514",
+  "tram": "NDB04361",
+  "kiem": "NDB04361",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Bồn cỏ trừ bể nước tròn; hai hình cùng loại, có hình vẽ, có thể 03616 (C #5)."
+ },
+ {
+  "ma_cau": "T1050000002561",
+  "tram": "NDB04329",
+  "kiem": "NDB04329",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Biểu thức có ngoặc; nhưng 9,75 + 6,25 cặp tròn dựng sẵn, có thể bị coi thuận tiện."
+ },
+ {
+  "ma_cau": "T1050000002568",
+  "tram": "NDB04329",
+  "kiem": "NDB04329",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Biểu thức có ngoặc chia và nhân; cặp 2,5 × 4 tròn dựng sẵn, ranh thuận tiện."
+ },
+ {
+  "ma_cau": "T1050000002587",
+  "tram": "NDB04369",
+  "kiem": "NDB04369",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Chọn đơn vị hợp sân vận động; phương án có dm², cm² — dòng Khác đẩy NDB02143."
+ },
+ {
+  "ma_cau": "T1050000002738",
+  "tram": "NDB04320",
+  "kiem": "NDB04320",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Số tự nhiên 90 trừ số thập phân; thứ tự cụm đặt 04319 trước 04320 gây phân vân."
+ },
+ {
+  "ma_cau": "T1050000002774",
+  "tram": "NDB02099",
+  "kiem": "NDB02099",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Số thập phân bằng nhau (thêm 0): không khớp dạng tách nào của 02099, giữ dạng cũ."
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "ma_cau": "T1050000002789",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác tù?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Tam giác tù là tam giác có một góc tù (lớn hơn góc vuông).\n\nHình A có một góc vuông nên là tam giác vuông.\n\nHình C và hình D có ba góc đều nhọn.\n\nHình B có một góc ở đỉnh bên trái lớn hơn góc vuông nên là tam giác tù.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002790",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác tù?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình tam giác tù là hình tam giác có một góc tù.\n\nHình A có một góc vuông, hình B và hình D có ba góc nhọn, chỉ hình C có một góc tù ở đỉnh bên trái.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002792",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác đều?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình tam giác đều có ba cạnh bằng nhau.\n\nHình A và hình D là tam giác có ba cạnh dài khác nhau, hình B là tam giác vuông, chỉ hình C có ba cạnh bằng nhau.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002795",
+  "loai": "trac_nghiem",
+  "de": "Diện tích hình tam giác vuông $BAC$ dưới đây là:",
+  "lua_chon": [
+   "$3\\ cm^2$",
+   "$4\\ cm^2$",
+   "$5\\ cm^2$",
+   "$6\\ cm^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Tam giác $BAC$ vuông tại $A$, hai cạnh góc vuông là $AB = 3\\ cm$ và $AC = 4\\ cm$.\n\nDiện tích tam giác là:\n\n$3 \\times 4 : 2 = 6\\ (cm^2)$\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000682",
+  "loai": "tu_luan",
+  "de": "Mỗi đồ vật dưới đây có dạng hình tam giác gì? (khung kệ, lá cờ, cầu trượt, thước ê ke)",
+  "dap_an": "Khung kệ: tam giác đều (ba góc nhọn); lá cờ: tam giác nhọn; cầu trượt: tam giác tù; thước ê ke: tam giác vuông",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phân loại tam giác theo góc: có một góc vuông là tam giác vuông, có một góc tù là tam giác tù, ba góc đều nhọn là tam giác nhọn; ba cạnh bằng nhau là tam giác đều.\n\n**Bước 1.** Khung kệ có ba cạnh dài bằng nhau nên là hình tam giác đều, ba góc của nó đều bằng 60° nên cũng là tam giác nhọn.\n\n**Bước 2.** Lá cờ có ba góc đều bé hơn góc vuông nên có dạng hình tam giác nhọn.\n\n**Bước 3.** Cầu trượt có góc ở đỉnh trên mở rất rộng, lớn hơn góc vuông, nên có dạng hình tam giác tù.\n\n**Bước 4.** Thước ê ke có một góc vuông nên có dạng hình tam giác vuông.\n\n**Phần 2. Trình bày**\n\nKhung kệ có dạng hình tam giác đều.\nLá cờ có dạng hình tam giác nhọn.\nCầu trượt có dạng hình tam giác tù.\nThước ê ke có dạng hình tam giác vuông.",
+  "co_hinh": true
+ }
+]

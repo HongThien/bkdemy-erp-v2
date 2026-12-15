@@ -1,0 +1,202 @@
+[
+ {
+  "ma_cau": "T1050000001304",
+  "cu": "NDB02107",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Đ/S nhiều ý lớp 5, rải 3 dạng 2-2-2, hoà; (c) C#13 chưa chốt"
+ },
+ {
+  "ma_cau": "T1050000001595",
+  "cu": "NDB02108",
+  "tram": "NDB02085",
+  "tram_chac": "vua",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lượt trước",
+  "ly_do": "Đ/S 9 ý: 3 ý phân số một phép nhiều nhất; còn STN và STP; (f) C#13 chưa chốt"
+ },
+ {
+  "ma_cau": "T1050000001738",
+  "cu": "NDB02141",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Bài toán so sánh hai diện tích ha/km² rồi trừ; không khớp rõ dạng tách nào, giữ dạng cũ."
+ },
+ {
+  "ma_cau": "T1050000001743",
+  "cu": "NDB02080",
+  "cu2": "NDB02102",
+  "tram": "NDB02080",
+  "vi": "dạng cha chỉ là ứng viên 2 — trạm không chọn dạng tách nào của nó",
+  "ly_do": "Lời văn đổi tạ yến kg rồi cộng, kết quả STN; không rõ thuộc NCD00235 hay đây"
+ },
+ {
+  "ma_cau": "T1050000001985",
+  "cu": "NDB02141",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Bài toán so sánh m² với ha rồi trừ; không khớp rõ dạng tách nào, giữ dạng cũ."
+ },
+ {
+  "ma_cau": "T1050000002015",
+  "cu": "NDB02115",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Lời văn nhân rồi cộng, không khớp dạng tách nào nên giữ dạng cũ"
+ },
+ {
+  "ma_cau": "T1050000002031",
+  "cu": "NDB02147",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Diện tích tam giác đổi theo đáy, không khớp dạng tách nào; kiểu bài tính chất công thức."
+ },
+ {
+  "ma_cau": "T1050000002108",
+  "cu": "NDB03616",
+  "cu2": "NDB02152",
+  "tram": "NDB03616",
+  "vi": "dạng cha chỉ là ứng viên 2 — trạm không chọn dạng tách nào của nó",
+  "ly_do": "Hình vẽ gạch chéo hình vuông trừ hình tròn; 03616 có ⚠, C#5 chưa chốt."
+ },
+ {
+  "ma_cau": "T1050000002154",
+  "cu": "NDB02115",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Lời văn nhiều bước có đổi ml sang l, không khớp dạng tách nào."
+ },
+ {
+  "ma_cau": "T1050000002163",
+  "cu": "NDB02151",
+  "vi": "trạm để trống",
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1050000002322",
+  "cu": "NDB03616",
+  "cu2": "NDB02152",
+  "tram": "NDB03616",
+  "vi": "dạng cha chỉ là ứng viên 2 — trạm không chọn dạng tách nào của nó",
+  "ly_do": "Hình vuông và bốn phần tư hình tròn, tô đậm; 03616 có ⚠, C#5 chưa chốt."
+ },
+ {
+  "ma_cau": "T1050000002352",
+  "cu": "NDB02141",
+  "vi": "trạm để trống",
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1050000002379",
+  "cu": "NDB02149",
+  "vi": "trạm để trống",
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1050000002391",
+  "cu": "NDB02110",
+  "tram": "NDB02114",
+  "tram_chac": "vua",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lượt trước",
+  "ly_do": "Nhân 100 rồi chia 10 tính nhẩm, trộn hai dạng; C#9 chưa chốt"
+ },
+ {
+  "ma_cau": "T1050000002440",
+  "cu": "NDB02115",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Hai bước nhân rồi chia đều, không khớp 04339 (một bước); không dạng tách khác khớp."
+ },
+ {
+  "ma_cau": "T1050000002445",
+  "cu": "NDB02152",
+  "vi": "trạm để trống",
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1050000002498",
+  "cu": "NDB02115",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Lời văn STP nhiều bước trừ, nhân, chia; không dạng tách nào khớp rõ."
+ },
+ {
+  "ma_cau": "T1050000002515",
+  "cu": "NDB02115",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Lời văn nhiều bước trừ, đổi đơn vị, chia đều; không dạng tách khớp rõ."
+ },
+ {
+  "ma_cau": "T1050000002563",
+  "cu": "NDB02115",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "lời văn đổi đơn vị nhiều bước, không khớp dạng tách nào; giữ dạng cũ"
+ },
+ {
+  "ma_cau": "T1050000002671",
+  "cu": "NDB02113",
+  "cu2": "NDB02106",
+  "tram": "NDB02113",
+  "vi": "dạng cha chỉ là ứng viên 2 — trạm không chọn dạng tách nào của nó",
+  "ly_do": "Hỏi số tăng mấy lần khi dịch dấu phẩy, không phải phép nhân tường minh; chưa chắc thuộc 02113."
+ },
+ {
+  "ma_cau": "T1050000002764",
+  "cu": "NDB02099",
+  "tram": "NDB02098",
+  "tram_chac": "vua",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lượt trước",
+  "ly_do": "Nối số bằng nhau: hỗn số, phân số ↔ số thập phân và bỏ 0 tận cùng; câu có hình."
+ },
+ {
+  "ma_cau": "T1050000002774",
+  "cu": "NDB02099",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "[kiểm mù: NDB02099 vừa] Số thập phân bằng nhau (thêm 0 tận cùng); không khớp dạng tách nào, giữ dạng cũ."
+ },
+ {
+  "ma_cau": "T1050000002781",
+  "cu": "NDB02151",
+  "vi": "trạm để trống",
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1050000002793",
+  "cu": "NDB02110",
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU HÌNH: đề chỉ 'Điền số vào chỗ chấm', sơ đồ chuỗi phép tính nằm trong hình."
+ },
+ {
+  "ma_cau": "T105000000673",
+  "cu": "NDB02148",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Vẽ ba hình khác loại trên lưới: hình thang, thoi, bình hành; nhiều ý hai dạng."
+ },
+ {
+  "ma_cau": "T105000000681",
+  "cu": "NDB02152",
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU DẠNG: Chia / xếp hình chữ nhật thành các hình nhỏ cho trước (mục D)"
+ },
+ {
+  "ma_cau": "T105000000688",
+  "cu": "NDB02152",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lượt trước",
+  "ly_do": "(d) Hình chậu trên lưới đếm ô, dạng 03617 có ⚠ tối đa vua."
+ },
+ {
+  "ma_cau": "T105000000728",
+  "cu": "NDB02147",
+  "tram": "NDB03603",
+  "tram_chac": "vua",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lượt trước",
+  "ly_do": "(c) Chung đáy so diện tích theo C#3 chưa chốt; trên lưới có thể 03617."
+ },
+ {
+  "ma_cau": "T105000000759",
+  "cu": "NDB02152",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lượt trước",
+  "ly_do": "(d) Cây thông trên lưới đếm ô; dạng 03617 có ⚠ tối đa vua."
+ },
+ {
+  "ma_cau": "T105000000891",
+  "cu": "NDB02152",
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU HÌNH: đề ghi chưa đưa hình, đáp án cần đối chiếu hình (hình ghép thang + tam giác)."
+ }
+]

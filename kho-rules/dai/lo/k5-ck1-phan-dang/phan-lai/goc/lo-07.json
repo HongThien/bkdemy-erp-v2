@@ -1,0 +1,653 @@
+[
+ {
+  "ma_cau": "T1050000002480",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $4,32 : 0,18$",
+  "loi_giai": "$4,32:0,18=432:18$\n\n$43:18=2$ (dư $7$); viết $2$ ở thương.\n\nHạ $2$ được $72$; $72:18=4$ (dư $0$).\n\n$4,32:0,18=24$"
+ },
+ {
+  "ma_cau": "T1050000002481",
+  "loai": "tu_luan",
+  "de": "Viết số đo thích hợp vào ô trống:\nHình tròn (1): bán kính $6\\ cm$, chu vi …, diện tích …\nHình tròn (2): bán kính $5\\ dm$, chu vi …, diện tích …",
+  "loi_giai": "Hình tròn (1):\n\nChu vi là: $6\\times 2\\times 3,14=37,68\\ (cm)$\n\nDiện tích là: $6\\times 6\\times 3,14=113,04\\ (cm^2)$\n\nHình tròn (2):\n\nChu vi là: $5\\times 2\\times 3,14=31,4\\ (dm)$\n\nDiện tích là: $5\\times 5\\times 3,14=78,5\\ (dm^2)$\n\nVậy hình tròn (1): chu vi $37,68\\ cm$, diện tích $113,04\\ cm^2$; hình tròn (2): chu vi $31,4\\ dm$, diện tích $78,5\\ dm^2$."
+ },
+ {
+  "ma_cau": "T1050000002482",
+  "loai": "tu_luan",
+  "de": "Cô Mai mua $3,5$ kg đường hết $87500$ đồng. Cô Lan mua $5,2$ kg đường cùng loại. Hỏi cô Lan phải trả nhiều hơn cô Mai bao nhiêu tiền?",
+  "loi_giai": "Giá tiền $1$ kg đường là:\n\n$87500:3,5=25000$ (đồng)\n\nSố tiền cô Lan phải trả là:\n\n$25000\\times 5,2=130000$ (đồng)\n\nCô Lan phải trả nhiều hơn cô Mai số tiền là:\n\n$130000-87500=42500$ (đồng)\n\nĐáp số: $42500$ đồng."
+ },
+ {
+  "ma_cau": "T1050000002483",
+  "loai": "tu_luan",
+  "de": "Một tấm kính hình tam giác có độ dài đáy $1,2\\ m$ và chiều cao $0,8\\ m$. Tính diện tích tấm kính theo đơn vị đề-xi-mét vuông.",
+  "loi_giai": "Đổi: $1,2\\ m=12\\ dm$; $0,8\\ m=8\\ dm$\n\nDiện tích tấm kính là:\n\n$12\\times 8:2=48\\ (dm^2)$\n\nĐáp số: $48\\ dm^2$."
+ },
+ {
+  "ma_cau": "T1050000002485",
+  "loai": "trac_nghiem",
+  "de": "Chữ số $9$ trong số thập phân $136,09$ thuộc hàng:",
+  "lua_chon": [
+   "Phần mười",
+   "Phần trăm",
+   "Phần nghìn",
+   "Đơn vị"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Phần thập phân của $136,09$ là $09$: chữ số $0$ ở hàng phần mười, chữ số $9$ ở hàng phần trăm.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002487",
+  "loai": "trac_nghiem",
+  "de": "Một tấm kính hình tam giác có độ dài đáy $1,5\\ m$, chiều cao $0,8\\ m$. Giá mỗi mét vuông kính là $200000$ đồng. Tấm kính đó giá:",
+  "lua_chon": [
+   "$120000$ đồng",
+   "$240000$ đồng",
+   "$60000$ đồng",
+   "$1200000$ đồng"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Diện tích tấm kính là:\n\n$1,5\\times 0,8:2=0,6\\ (m^2)$\n\nTấm kính đó giá là:\n\n$200000\\times 0,6=120000$ (đồng)\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002488",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $12,5 \\times 8 : 100$ là:",
+  "lua_chon": [
+   "$10$",
+   "$0,01$",
+   "$1$",
+   "$100$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "$12,5\\times 8:100$\n\n$=100:100$\n\n$=1$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002489",
+  "loai": "trac_nghiem",
+  "de": "Số tự nhiên lớn nhất bé hơn giá trị của biểu thức $2,5 \\times 3,2 + 0,7$ là:",
+  "lua_chon": [
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "$2,5\\times 3,2+0,7=8+0,7=8,7$\n\nSố tự nhiên lớn nhất bé hơn $8,7$ là $8$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002490",
+  "loai": "trac_nghiem",
+  "de": "Cho hình thang vuông $ABCD$ như hình dưới đây. Chiều cao của hình thang $ABCD$ là:",
+  "lua_chon": [
+   "$AB$",
+   "$BC$",
+   "$DC$",
+   "$AD$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Hình thang vuông $ABCD$ có hai đáy là $AB$ và $DC$, cạnh bên $AD$ vuông góc với hai đáy.\n\nChiều cao của hình thang chính là cạnh bên vuông góc với đáy: $AD$.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002491",
+  "loai": "trac_nghiem",
+  "de": "Mẹ mua $1,5$ kg cam và $750$ g táo. Mẹ đã mua tất cả số ki-lô-gam hoa quả là:",
+  "lua_chon": [
+   "$2,25$ kg",
+   "$1,575$ kg",
+   "$9$ kg",
+   "$2,5$ kg"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Đổi: $750\\ g=0,75\\ kg$\n\nMẹ đã mua tất cả số ki-lô-gam hoa quả là:\n\n$1,5+0,75=2,25\\ (kg)$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002492",
+  "loai": "trac_nghiem",
+  "de": "Một bánh xe có đường kính $0,5\\ m$. Chu vi của bánh xe đó là:",
+  "lua_chon": [
+   "$3,14\\ m$",
+   "$1\\ m$",
+   "$0,785\\ m$",
+   "$1,57\\ m$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Chu vi của bánh xe là:\n\n$0,5\\times 3,14=1,57\\ (m)$\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002493",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $19,6 + 7,48$",
+  "loi_giai": "$\\begin{array}{r}19,60\\\\ +\\ \\ 7,48\\\\ \\hline 27,08\\end{array}$\n\n$19,6+7,48=27,08$"
+ },
+ {
+  "ma_cau": "T1050000002494",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $63 - 25,74$",
+  "loi_giai": "$\\begin{array}{r}63,00\\\\ -\\ \\ 25,74\\\\ \\hline 37,26\\end{array}$\n\n$63-25,74=37,26$"
+ },
+ {
+  "ma_cau": "T1050000002495",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $0,96 \\times 7,5$",
+  "loi_giai": "$\\begin{array}{r}96\\\\ \\times\\ \\ 75\\\\ \\hline 480\\\\ 672\\phantom{0}\\\\ \\hline 7200\\end{array}$\n\nHai thừa số có tất cả $3$ chữ số ở phần thập phân nên $0,96\\times 7,5=7,200=7,2$"
+ },
+ {
+  "ma_cau": "T1050000002496",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $38,7 : 4,5$",
+  "loi_giai": "$38,7:4,5=387:45$\n\n$387:45=8$ (dư $27$); viết $8$ ở thương, viết dấu phẩy ở thương.\n\nViết thêm chữ số $0$ vào bên phải số dư $27$ được $270$; $270:45=6$ (dư $0$).\n\n$38,7:4,5=8,6$"
+ },
+ {
+  "ma_cau": "T1050000002497",
+  "loai": "tu_luan",
+  "de": "Nối mỗi số đo ở cột A với số đo bằng nó ở cột B:\nCột A:\na) $2$ tấn $5$ kg\nb) $2,5$ tấn\nc) $2$ tấn $50$ kg\nd) $2,05$ tạ\nCột B:\n1) $2050$ kg\n2) $205$ kg\n3) $2005$ kg\n4) $2500$ kg",
+  "loi_giai": "a) Đổi: $2$ tấn $5$ kg $=2000\\ kg+5\\ kg=2005\\ kg$. Nối a với 3).\n\nb) Đổi: $2,5$ tấn $=2,5\\times 1000=2500\\ kg$. Nối b với 4).\n\nc) Đổi: $2$ tấn $50$ kg $=2000\\ kg+50\\ kg=2050\\ kg$. Nối c với 1).\n\nd) Đổi: $2,05$ tạ $=2,05\\times 100=205\\ kg$. Nối d với 2).\n\nVậy: a nối 3); b nối 4); c nối 1); d nối 2)."
+ },
+ {
+  "ma_cau": "T1050000002498",
+  "loai": "tu_luan",
+  "de": "Một thùng sơn cân nặng $18,6$ kg, trong đó vỏ thùng nặng $1,2$ kg. Người ta dùng hết $5$ thùng sơn như thế để sơn tường, cứ mỗi mét vuông tường cần $0,3$ kg sơn. Hỏi người ta đã sơn được bao nhiêu mét vuông tường?",
+  "loi_giai": "Số ki-lô-gam sơn trong mỗi thùng là:\n\n$18,6-1,2=17,4\\ (kg)$\n\nSố ki-lô-gam sơn trong $5$ thùng là:\n\n$17,4\\times 5=87\\ (kg)$\n\nSố mét vuông tường đã sơn được là:\n\n$87:0,3=290\\ (m^2)$\n\nĐáp số: $290\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002499",
+  "loai": "tu_luan",
+  "de": "Một ô cửa sổ gồm một hình vuông cạnh $6\\ dm$ và một nửa hình tròn (như hình vẽ). Tính diện tích ô cửa sổ.",
+  "loi_giai": "Diện tích hình vuông là:\n\n$6\\times 6=36\\ (dm^2)$\n\nNửa hình tròn có đường kính bằng cạnh hình vuông là $6\\ dm$ nên bán kính là:\n\n$6:2=3\\ (dm)$\n\nDiện tích nửa hình tròn là:\n\n$3\\times 3\\times 3,14:2=14,13\\ (dm^2)$\n\nDiện tích ô cửa sổ là:\n\n$36+14,13=50,13\\ (dm^2)$\n\nĐáp số: $50,13\\ dm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002501",
+  "loai": "trac_nghiem",
+  "de": "$350$ g $=$ … kg. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$3,5$",
+   "$0,035$",
+   "$0,35$",
+   "$35$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Vì $1000\\ g=1\\ kg$ nên $350\\ g=350:1000=0,35\\ kg$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002503",
+  "loai": "trac_nghiem",
+  "de": "Hình thang vuông $ABCD$ gồm hình chữ nhật $ABED$ và hình tam giác $BEC$ (như hình dưới đây). Diện tích hình thang $ABCD$ là:",
+  "lua_chon": [
+   "$21\\ cm^2$",
+   "$18\\ cm^2$",
+   "$24\\ cm^2$",
+   "$42\\ cm^2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Hình chữ nhật $ABED$ có $AB=4,5\\ cm$, $AD=4\\ cm$ nên diện tích là:\n\n$4,5\\times 4=18\\ (cm^2)$\n\nCạnh $EC$ của hình tam giác $BEC$ dài là:\n\n$6-4,5=1,5\\ (cm)$\n\nDiện tích hình tam giác $BEC$ (đáy $EC$, chiều cao $BE=4\\ cm$) là:\n\n$1,5\\times 4:2=3\\ (cm^2)$\n\nDiện tích hình thang $ABCD$ là:\n\n$18+3=21\\ (cm^2)$\n\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002504",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $6,8 \\times 2,5 \\times 4$ là:",
+  "lua_chon": [
+   "$6,8$",
+   "$68$",
+   "$680$",
+   "$13,3$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "$6,8\\times 2,5\\times 4$\n\n$=6,8\\times(2,5\\times 4)$\n\n$=6,8\\times 10$\n\n$=68$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002506",
+  "loai": "trac_nghiem",
+  "de": "Mỗi hộp sữa chứa $180\\ ml$. Năm hộp sữa như thế chứa:",
+  "lua_chon": [
+   "$9\\ l$",
+   "$0,9\\ l$",
+   "$0,09\\ l$",
+   "$90\\ l$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Năm hộp sữa chứa số mi-li-lít sữa là:\n\n$180\\times 5=900\\ (ml)$\n\nĐổi: $900\\ ml=0,9\\ l$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002507",
+  "loai": "tu_luan",
+  "de": "Cam giá $30000$ đồng một ki-lô-gam. Mẹ mua $1,5$ kg cam và đưa cô bán hàng $100000$ đồng. Đúng ghi Đ, sai ghi S vào ô trống:\na) Mẹ phải trả $45000$ đồng. …\nb) Cô bán hàng trả lại mẹ $65000$ đồng. …",
+  "loi_giai": "a) Số tiền mẹ phải trả là $30000\\times 1,5=45000$ (đồng). Mệnh đề đúng: Đ.\n\nb) Số tiền cô bán hàng trả lại mẹ là $100000-45000=55000$ (đồng), không phải $65000$ đồng. Mệnh đề sai: S."
+ },
+ {
+  "ma_cau": "T1050000002508",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $6,57 + 28,9$",
+  "loi_giai": "$\\begin{array}{r}6,57\\\\ +\\ \\ 28,90\\\\ \\hline 35,47\\end{array}$\n\n$6,57+28,9=35,47$"
+ },
+ {
+  "ma_cau": "T1050000002509",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $91,3 - 46,85$",
+  "loi_giai": "$\\begin{array}{r}91,30\\\\ -\\ \\ 46,85\\\\ \\hline 44,45\\end{array}$\n\n$91,3-46,85=44,45$"
+ },
+ {
+  "ma_cau": "T1050000002510",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $2,35 \\times 0,8$",
+  "loi_giai": "$\\begin{array}{r}235\\\\ \\times\\ \\ 8\\\\ \\hline 1880\\end{array}$\n\nHai thừa số có tất cả $3$ chữ số ở phần thập phân nên $2,35\\times 0,8=1,880=1,88$"
+ },
+ {
+  "ma_cau": "T1050000002511",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $6,08 : 0,16$",
+  "loi_giai": "$6,08:0,16=608:16$\n\n$60:16=3$ (dư $12$); viết $3$ ở thương.\n\nHạ $8$ được $128$; $128:16=8$ (dư $0$).\n\n$6,08:0,16=38$"
+ },
+ {
+  "ma_cau": "T1050000002514",
+  "loai": "tu_luan",
+  "de": "Một bồn cỏ hình tròn có bán kính $3\\ m$. Chính giữa bồn cỏ có một bể nước hình tròn có bán kính bằng $\\dfrac{1}{3}$ bán kính bồn cỏ (như hình vẽ). Tính diện tích phần trồng cỏ.",
+  "loi_giai": "Bán kính bể nước là:\n\n$3\\times\\dfrac{1}{3}=1\\ (m)$\n\nDiện tích bồn cỏ là:\n\n$3\\times 3\\times 3,14=28,26\\ (m^2)$\n\nDiện tích bể nước là:\n\n$1\\times 1\\times 3,14=3,14\\ (m^2)$\n\nDiện tích phần trồng cỏ là:\n\n$28,26-3,14=25,12\\ (m^2)$\n\nĐáp số: $25,12\\ m^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002515",
+  "loai": "tu_luan",
+  "de": "Một sợi dây dài $6,4\\ m$. Người ta cắt đi $1,6\\ m$, phần còn lại cắt thành $6$ đoạn dài bằng nhau. Hỏi mỗi đoạn dây dài bao nhiêu xăng-ti-mét?",
+  "loi_giai": "Phần dây còn lại dài là:\n\n$6,4-1,6=4,8\\ (m)$\n\nĐổi: $4,8\\ m=480\\ cm$\n\nMỗi đoạn dây dài là:\n\n$480:6=80\\ (cm)$\n\nĐáp số: $80\\ cm$."
+ },
+ {
+  "ma_cau": "T1050000002518",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số $15,349$ đến hàng phần mười ta được:",
+  "lua_chon": [
+   "$15,4$",
+   "$15,3$",
+   "$15,35$",
+   "$15$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Hàng phần mười của số $15,349$ là chữ số $3$.\n\nChữ số ở hàng phần trăm là $4$, bé hơn $5$ nên giữ nguyên chữ số hàng phần mười.\n\nVậy $15,349$ làm tròn đến hàng phần mười là $15,3$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002519",
+  "loai": "trac_nghiem",
+  "de": "Mỗi bao gạo cân nặng $45$ kg. Tám bao gạo như thế cân nặng:",
+  "lua_chon": [
+   "$3,6$ tấn",
+   "$0,36$ tấn",
+   "$36$ tấn",
+   "$0,036$ tấn"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Tám bao gạo cân nặng là: $45\\times8=360$ (kg)\n\nĐổi: $360$ kg $=0,36$ tấn\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002520",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $0,5 \\times 7,3 \\times 20$ là:",
+  "lua_chon": [
+   "$7,3$",
+   "$730$",
+   "$14,6$",
+   "$73$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "$0,5\\times7,3\\times20=7,3\\times(0,5\\times20)$\n\n$=7,3\\times10=73$\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002521",
+  "loai": "trac_nghiem",
+  "de": "Số bé nhất trong các số $2,06$; $2,6$; $2,066$; $2,006$ là:",
+  "lua_chon": [
+   "$2,06$",
+   "$2,6$",
+   "$2,066$",
+   "$2,006$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Cả bốn số đều có phần nguyên là $2$.\n\nSo sánh hàng phần mười: $2,6$ có chữ số $6$, ba số còn lại đều có chữ số $0$ nên $2,6$ lớn nhất.\n\nSo sánh hàng phần trăm của ba số còn lại: $2,06$ có chữ số $6$; $2,066$ có chữ số $6$; $2,006$ có chữ số $0$.\n\nChữ số $0$ bé nhất nên $2,006$ là số bé nhất.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002522",
+  "loai": "trac_nghiem",
+  "de": "$5$ ha $=$ … $m^2$. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$500$",
+   "$5000$",
+   "$50000$",
+   "$500000$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Đổi: $1$ ha $=10000\\ m^2$\n\n$5$ ha $=5\\times10000=50000\\ m^2$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002523",
+  "loai": "trac_nghiem",
+  "de": "Nhãn giá $45000$ đồng một ki-lô-gam. Bác Ba mua $3,5$ kg nhãn thì phải trả:",
+  "lua_chon": [
+   "$157500$ đồng",
+   "$135000$ đồng",
+   "$180000$ đồng",
+   "$48500$ đồng"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Số tiền bác Ba phải trả là: $45000\\times3,5=157500$ (đồng)\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002524",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $45,9 + 6,27$",
+  "loi_giai": "$\\begin{array}{r}45,9\\phantom{0}\\\\ +\\ \\ 6,27\\\\ \\hline 52,17\\end{array}$\n\n$45,9+6,27=52,17$"
+ },
+ {
+  "ma_cau": "T1050000002525",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $70,2 - 34,56$",
+  "loi_giai": "$\\begin{array}{r}70,2\\phantom{0}\\\\ -\\ 34,56\\\\ \\hline 35,64\\end{array}$\n\n$70,2-34,56=35,64$"
+ },
+ {
+  "ma_cau": "T1050000002526",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $4,8 \\times 1,25$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $125\\times48$\n\n$\\begin{array}{r}125\\\\ \\times\\ \\ 48\\\\ \\hline 1000\\\\ 500\\phantom{0}\\\\ \\hline 6000\\end{array}$\n\nHai thừa số có tất cả $3$ chữ số ở phần thập phân nên ở tích ta tách ra $3$ chữ số kể từ phải sang trái: $6,000=6$.\n\n$4,8\\times1,25=6$"
+ },
+ {
+  "ma_cau": "T1050000002527",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $13,23 : 2,7$",
+  "loi_giai": "Số chia $2,7$ có một chữ số ở phần thập phân nên chuyển dấu phẩy của số bị chia và số chia sang bên phải một chữ số: $13,23:2,7=132,3:27$.\n\n$132:27=4$ (dư $24$); viết $4$ ở thương, viết dấu phẩy ở thương.\n\nHạ $3$ được $243$; $243:27=9$ (dư $0$).\n\nVậy $13,23:2,7=4,9$"
+ },
+ {
+  "ma_cau": "T1050000002530",
+  "loai": "tu_luan",
+  "de": "Bạn Lan cao $1,42\\ m$. Bạn Hoa cao hơn bạn Lan $9\\ cm$. Hỏi trung bình mỗi bạn cao bao nhiêu mét?",
+  "loi_giai": "Đổi: $9\\ cm=0,09\\ m$\n\nBạn Hoa cao là:\n\n$1,42+0,09=1,51\\ (m)$\n\nTrung bình mỗi bạn cao là:\n\n$(1,42+1,51):2=1,465\\ (m)$\n\nĐáp số: $1,465\\ m$."
+ },
+ {
+  "ma_cau": "T1050000002532",
+  "loai": "trac_nghiem",
+  "de": "$7$ km $50$ m $=$ … km. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$7,05$",
+   "$7,005$",
+   "$7,5$",
+   "$750$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Đổi: $50\\ m=0,05\\ km$\n\n$7$ km $50$ m $=7,05$ km\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002534",
+  "loai": "trac_nghiem",
+  "de": "Một bình có $1,8\\ l$ nước cam. Rót hết nước cam vào các cốc, mỗi cốc $0,3\\ l$. Số cốc rót được là:",
+  "lua_chon": [
+   "$5$ cốc",
+   "$6$ cốc",
+   "$54$ cốc",
+   "$60$ cốc"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Số cốc rót được là: $1,8:0,3=6$ (cốc)\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002537",
+  "loai": "trac_nghiem",
+  "de": "Cho hình tam giác $ABC$ như hình dưới đây. Đường cao ứng với đáy $BC$ là:",
+  "lua_chon": [
+   "$AB$",
+   "$AC$",
+   "$AH$",
+   "$BH$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Đường cao ứng với đáy $BC$ là đoạn thẳng kẻ từ đỉnh $A$ vuông góc với đáy $BC$.\n\nTrong hình, $AH$ vuông góc với $BC$ tại $H$.\n\nVậy đường cao ứng với đáy $BC$ là $AH$.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002538",
+  "loai": "tu_luan",
+  "de": "Viết số thích hợp vào chỗ chấm:\n$2\\ ha\\ 50\\ m^2 =$ … $m^2$",
+  "loi_giai": "Đổi: $2\\ ha=2\\times10000=20000\\ m^2$\n\n$2\\ ha\\ 50\\ m^2=20000+50=20050\\ m^2$\n\nVậy số thích hợp là $20050$."
+ },
+ {
+  "ma_cau": "T1050000002539",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $8,95 + 47,6$",
+  "loi_giai": "$\\begin{array}{r}8,95\\\\ +\\ 47,6\\phantom{0}\\\\ \\hline 56,55\\end{array}$\n\n$8,95+47,6=56,55$"
+ },
+ {
+  "ma_cau": "T1050000002540",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $84,2 - 9,57$",
+  "loi_giai": "$\\begin{array}{r}84,20\\\\ -\\ \\ 9,57\\\\ \\hline 74,63\\end{array}$\n\n$84,2-9,57=74,63$"
+ },
+ {
+  "ma_cau": "T1050000002541",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $0,65 \\times 9,2$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $65\\times92$\n\n$\\begin{array}{r}65\\\\ \\times\\ 92\\\\ \\hline 130\\\\ 585\\phantom{0}\\\\ \\hline 5980\\end{array}$\n\nHai thừa số có tất cả $3$ chữ số ở phần thập phân nên ở tích ta tách ra $3$ chữ số kể từ phải sang trái: $5,980=5,98$.\n\n$0,65\\times9,2=5,98$"
+ },
+ {
+  "ma_cau": "T1050000002542",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $35,7 : 8,5$",
+  "loi_giai": "Số chia $8,5$ có một chữ số ở phần thập phân nên chuyển dấu phẩy của số bị chia và số chia sang bên phải một chữ số: $35,7:8,5=357:85$.\n\n$357:85=4$ (dư $17$); viết $4$ ở thương rồi viết dấu phẩy.\n\nViết thêm $0$ vào bên phải số dư được $170$; $170:85=2$ (dư $0$).\n\nVậy $35,7:8,5=4,2$"
+ },
+ {
+  "ma_cau": "T1050000002545",
+  "loai": "tu_luan",
+  "de": "Một tấm bìa hình chữ nhật $ABCD$ có chiều dài $48\\ cm$, chiều rộng bằng $\\dfrac{3}{4}$ chiều dài. Bạn Hà cắt từ tấm bìa đó hình tam giác $EDC$ (phần tô đậm trong hình vẽ). Tính diện tích phần bìa còn lại.",
+  "loi_giai": "Chiều rộng tấm bìa là:\n\n$48\\times\\dfrac{3}{4}=36\\ (cm)$\n\nDiện tích tấm bìa hình chữ nhật là:\n\n$48\\times36=1728\\ (cm^2)$\n\nTam giác $EDC$ có đáy $DC=48\\ cm$ và chiều cao bằng chiều rộng $36\\ cm$ (vì $E$ nằm trên cạnh $AB$).\n\nDiện tích tam giác $EDC$ là:\n\n$48\\times36:2=864\\ (cm^2)$\n\nDiện tích phần bìa còn lại là:\n\n$1728-864=864\\ (cm^2)$\n\nĐáp số: $864\\ cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002546",
+  "loai": "tu_luan",
+  "de": "Một xe tải chở $2$ tấn $500$ kg xi măng. Người ta đã dỡ xuống $1,75$ tấn xi măng. Hỏi trên xe còn lại bao nhiêu ki-lô-gam xi măng?",
+  "loi_giai": "Đổi: $2$ tấn $500$ kg $=2500$ kg\n\nĐổi: $1,75$ tấn $=1750$ kg\n\nTrên xe còn lại số ki-lô-gam xi măng là:\n\n$2500-1750=750$ (kg)\n\nĐáp số: $750$ kg."
+ },
+ {
+  "ma_cau": "T1050000002548",
+  "loai": "trac_nghiem",
+  "de": "$1254\\ m =$ … $km$. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$1,254$",
+   "$12,54$",
+   "$125,4$",
+   "$0,1254$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Đổi: $1\\ m=0,001\\ km$\n\n$1254\\ m=1254\\times0,001=1,254\\ km$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002549",
+  "loai": "trac_nghiem",
+  "de": "Số tự nhiên gần nhất với số $19,51$ là:",
+  "lua_chon": [
+   "$19$",
+   "$20$",
+   "$19,5$",
+   "$21$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Số tự nhiên gần $19,51$ nhất chỉ có thể là $19$ hoặc $20$.\n\n$19,51-19=0,51$\n\n$20-19,51=0,49$\n\nVì $0,49<0,51$ nên $19,51$ gần $20$ hơn.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002550",
+  "loai": "trac_nghiem",
+  "de": "Sữa tươi giá $32000$ đồng một lít. Mua $1,5\\ l$ sữa tươi phải trả:",
+  "lua_chon": [
+   "$33500$ đồng",
+   "$46000$ đồng",
+   "$64000$ đồng",
+   "$48000$ đồng"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Số tiền phải trả là: $32000\\times1,5=48000$ (đồng)\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002551",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $3,6 \\times 101 - 3,6$ là:",
+  "lua_chon": [
+   "$363,6$",
+   "$3600$",
+   "$356,4$",
+   "$360$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "$3,6\\times101-3,6=3,6\\times101-3,6\\times1$\n\n$=3,6\\times(101-1)$\n\n$=3,6\\times100=360$\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002552",
+  "loai": "trac_nghiem",
+  "de": "Số lớn nhất trong các số $0,505$; $0,5055$; $0,55$; $\\dfrac{13}{25}$ là:",
+  "lua_chon": [
+   "$0,505$",
+   "$0,5055$",
+   "$0,55$",
+   "$\\dfrac{13}{25}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Đổi: $\\dfrac{13}{25}=\\dfrac{13\\times4}{25\\times4}=\\dfrac{52}{100}=0,52$\n\nSo sánh các số $0,505$; $0,5055$; $0,55$; $0,52$.\n\nỞ hàng phần mười, cả bốn số đều có chữ số $5$.\n\nỞ hàng phần trăm, $0,55$ có chữ số $5$ lớn nhất (các số còn lại có chữ số $0$; $0$; $2$).\n\nVậy số lớn nhất là $0,55$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002553",
+  "loai": "trac_nghiem",
+  "de": "Một can đựng $5\\ l$ nước. Đã dùng hết $1750\\ ml$. Trong can còn lại:",
+  "lua_chon": [
+   "$3,25\\ l$",
+   "$3,75\\ l$",
+   "$4,25\\ l$",
+   "$1,75\\ l$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Đổi: $1750\\ ml=1,75\\ l$\n\nTrong can còn lại số lít nước là: $5-1,75=3,25$ ($l$)\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002554",
+  "loai": "trac_nghiem",
+  "de": "$7000000\\ m^2 =$ … $km^2$. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$70$",
+   "$7$",
+   "$700$",
+   "$0,7$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $1\\ km^2=1000000\\ m^2$\n\n$7000000\\ m^2=7000000:1000000=7\\ km^2$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002555",
+  "loai": "trac_nghiem",
+  "de": "Cho hình thang $ABCD$ như hình dưới đây. Diện tích hình thang $ABCD$ là:",
+  "lua_chon": [
+   "$52\\ cm^2$",
+   "$17\\ cm^2$",
+   "$26\\ cm^2$",
+   "$160\\ cm^2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình thang $ABCD$ có đáy bé $AB=5\\ cm$, đáy lớn $DC=8\\ cm$, chiều cao $AH=4\\ cm$.\n\nDiện tích hình thang $ABCD$ là: $(5+8)\\times4:2=26\\ (cm^2)$\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002556",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $72,08 + 9,6$",
+  "loi_giai": "$\\begin{array}{r}72,08\\\\ +\\ \\ 9,6\\phantom{0}\\\\ \\hline 81,68\\end{array}$\n\n$72,08+9,6=81,68$"
+ },
+ {
+  "ma_cau": "T1050000002557",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $46,3 - 18,75$",
+  "loi_giai": "$\\begin{array}{r}46,30\\\\ -\\ 18,75\\\\ \\hline 27,55\\end{array}$\n\n$46,3-18,75=27,55$"
+ },
+ {
+  "ma_cau": "T1050000002558",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $3,25 \\times 4,4$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $325\\times44$\n\n$\\begin{array}{r}325\\\\ \\times\\ \\ 44\\\\ \\hline 1300\\\\ 1300\\phantom{0}\\\\ \\hline 14300\\end{array}$\n\nHai thừa số có tất cả $3$ chữ số ở phần thập phân nên ở tích ta tách ra $3$ chữ số kể từ phải sang trái: $14,300=14,3$.\n\n$3,25\\times4,4=14,3$"
+ },
+ {
+  "ma_cau": "T1050000002559",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $59,8 : 0,46$",
+  "loi_giai": "Số chia $0,46$ có hai chữ số ở phần thập phân nên chuyển dấu phẩy của số bị chia và số chia sang bên phải hai chữ số: $59,8:0,46=5980:46$.\n\n$598:46=13$ (dư $0$).\n\nHạ $0$ xuống được $0$; $0:46=0$.\n\nVậy $59,8:0,46=130$"
+ },
+ {
+  "ma_cau": "T1050000002560",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $20,5 - 2,4 \\times 3,5$",
+  "loi_giai": "Biểu thức có phép nhân và phép trừ nên làm phép nhân trước.\n\n$20,5-2,4\\times3,5=20,5-8,4$\n\n$=12,1$"
+ },
+ {
+  "ma_cau": "T1050000002561",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $(9,75 + 6,25) : 0,8$",
+  "loi_giai": "$(9,75+6,25):0,8=16:0,8$\n\n$=20$"
+ },
+ {
+  "ma_cau": "T1050000002562",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình tam giác có độ dài đáy $45\\ m$, chiều cao bằng $\\dfrac{4}{5}$ độ dài đáy. Người ta trồng ngô trên mảnh đất đó, cứ $10\\ m^2$ thu hoạch được $6$ kg ngô. Hỏi trên cả mảnh đất thu hoạch được bao nhiêu ki-lô-gam ngô?",
+  "loi_giai": "Chiều cao mảnh đất là:\n\n$45\\times\\dfrac{4}{5}=36\\ (m)$\n\nDiện tích mảnh đất là:\n\n$45\\times36:2=810\\ (m^2)$\n\nDiện tích $810\\ m^2$ gấp $10\\ m^2$ số lần là:\n\n$810:10=81$ (lần)\n\nSố ki-lô-gam ngô thu hoạch được là:\n\n$6\\times81=486$ (kg)\n\nĐáp số: $486$ kg ngô."
+ },
+ {
+  "ma_cau": "T1050000002563",
+  "loai": "tu_luan",
+  "de": "Một hộp bánh cân nặng $450$ g, một hộp kẹo cân nặng $0,35$ kg. Hỏi $12$ hộp bánh và $8$ hộp kẹo như thế cân nặng tất cả bao nhiêu ki-lô-gam?",
+  "loi_giai": "Đổi: $450$ g $=0,45$ kg\n\n$12$ hộp bánh cân nặng là:\n\n$0,45\\times12=5,4$ (kg)\n\n$8$ hộp kẹo cân nặng là:\n\n$0,35\\times8=2,8$ (kg)\n\n$12$ hộp bánh và $8$ hộp kẹo cân nặng tất cả là:\n\n$5,4+2,8=8,2$ (kg)\n\nĐáp số: $8,2$ kg."
+ },
+ {
+  "ma_cau": "T1050000002565",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân “không phẩy không trăm linh bảy” viết là:",
+  "lua_chon": [
+   "$0,07$",
+   "$0,007$",
+   "$0,0007$",
+   "$0,700$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Phần nguyên là $0$.\n\nPhần thập phân đọc là “không trăm linh bảy” nên là $007$, có ba chữ số.\n\nVậy số cần viết là $0,007$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002567",
+  "loai": "trac_nghiem",
+  "de": "Một bao đường nặng $50$ kg được chia đều vào các túi, mỗi túi $2,5$ kg. Số túi đường là:",
+  "lua_chon": [
+   "$125$ túi",
+   "$25$ túi",
+   "$20$ túi",
+   "$200$ túi"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Số túi đường là: $50:2,5=20$ (túi)\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002568",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $48 : (2,5 \\times 4)$ là:",
+  "lua_chon": [
+   "$4,8$",
+   "$48$",
+   "$0,48$",
+   "$76,8$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Làm phép tính trong ngoặc trước.\n\n$48:(2,5\\times4)=48:10$\n\n$=4,8$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002569",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $12,5 \\times 7,3 \\times 0,8$ là:",
+  "lua_chon": [
+   "$730$",
+   "$7,3$",
+   "$73$",
+   "$0,73$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "$12,5\\times7,3\\times0,8=7,3\\times(12,5\\times0,8)$\n\n$=7,3\\times10=73$\n\nChọn C."
+ }
+]

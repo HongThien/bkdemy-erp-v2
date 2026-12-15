@@ -1,0 +1,440 @@
+[
+ {
+  "ma_cau": "T1050000002549",
+  "dang_bai_id": "NDB04373",
+  "chac": "cao",
+  "ly_do": "\"số tự nhiên gần nhất\" làm tròn trực tiếp"
+ },
+ {
+  "ma_cau": "T1050000002550",
+  "dang_bai_id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "giá × số lượng, đơn vị đồng"
+ },
+ {
+  "ma_cau": "T1050000002551",
+  "dang_bai_id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "a×101−a: thừa số chung 3,6"
+ },
+ {
+  "ma_cau": "T1050000002552",
+  "dang_bai_id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "chọn số lớn nhất trong 4 số lẫn phân số"
+ },
+ {
+  "ma_cau": "T1050000002553",
+  "dang_bai_id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "đổi ml rồi trừ, lời văn; hai bước còn lại; chưa chắc dạng tách",
+  "dang_bai_id_2": "NDB04364",
+  "ly_do_2": "đổi số đo rồi tính trừ, đích số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002556",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002557",
+  "dang_bai_id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002558",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP"
+ },
+ {
+  "ma_cau": "T1050000002559",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002560",
+  "dang_bai_id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "biểu thức không ngoặc, nhân trước trừ sau"
+ },
+ {
+  "ma_cau": "T1050000002561",
+  "dang_bai_id": "NDB04329",
+  "chac": "cao",
+  "ly_do": "biểu thức có ngoặc"
+ },
+ {
+  "ma_cau": "T1050000002563",
+  "dang_bai_id": "NDB02115",
+  "chac": "vua",
+  "ly_do": "lời văn đổi đơn vị nhiều bước, không khớp dạng tách nào; giữ dạng cũ",
+  "dang_bai_id_2": "NDB04339",
+  "ly_do_2": "nhiều phép nhân rồi cộng, \"như thế\""
+ },
+ {
+  "ma_cau": "T1050000002565",
+  "dang_bai_id": "NDB04380",
+  "chac": "cao",
+  "ly_do": "viết số từ cách đọc"
+ },
+ {
+  "ma_cau": "T1050000002567",
+  "dang_bai_id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "chia đều, một phép chia 50:2,5"
+ },
+ {
+  "ma_cau": "T1050000002568",
+  "dang_bai_id": "NDB04329",
+  "chac": "cao",
+  "ly_do": "biểu thức có ngoặc"
+ },
+ {
+  "ma_cau": "T1050000002569",
+  "dang_bai_id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "chỉ nhân, cặp 12,5×0,8 tròn (luật chung 3)"
+ },
+ {
+  "ma_cau": "T1050000002572",
+  "dang_bai_id": "NDB04336",
+  "chac": "vua",
+  "ly_do": "Đ/S 2 ý cùng tính tiền; (c) luật bài nhiều ý C#13 chưa chốt"
+ },
+ {
+  "ma_cau": "T1050000002573",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002574",
+  "dang_bai_id": "NDB04320",
+  "chac": "vua",
+  "ly_do": "STN − STP khớp 04320 nhưng cũng \"trừ hai số thập phân\" 04319 đứng trước",
+  "dang_bai_id_2": "NDB04319",
+  "ly_do_2": "sổ xếp 04319 trước 04320 trong cụm"
+ },
+ {
+  "ma_cau": "T1050000002575",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP"
+ },
+ {
+  "ma_cau": "T1050000002576",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002578",
+  "dang_bai_id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "tiền nhập, bán, lãi; đơn vị đồng"
+ },
+ {
+  "ma_cau": "T1050000002581",
+  "dang_bai_id": "NDB04379",
+  "chac": "cao",
+  "ly_do": "đọc số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002585",
+  "dang_bai_id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "thùng như nhau, rút về đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002586",
+  "dang_bai_id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "nhân rồi trừ \"còn lại\"; chưa rõ hai bước cộng trừ hay một phép nhân",
+  "dang_bai_id_2": "NDB04339",
+  "ly_do_2": "mỗi gáo 1,5 l, nhân"
+ },
+ {
+  "ma_cau": "T1050000002589",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002590",
+  "dang_bai_id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002591",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP"
+ },
+ {
+  "ma_cau": "T1050000002592",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002597",
+  "dang_bai_id": "NDB04378",
+  "chac": "cao",
+  "ly_do": "viết số từ cấu tạo hàng"
+ },
+ {
+  "ma_cau": "T1050000002598",
+  "dang_bai_id": "NDB04382",
+  "chac": "vua",
+  "ly_do": "chọn số bé hơn 3,07 trong 4 số; không hẳn tìm chữ số",
+  "dang_bai_id_2": "NDB04381",
+  "ly_do_2": "chọn số trong nhóm 4 số"
+ },
+ {
+  "ma_cau": "T1050000002601",
+  "dang_bai_id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "hộp như nhau, rút về đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002604",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002605",
+  "dang_bai_id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002606",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP"
+ },
+ {
+  "ma_cau": "T1050000002607",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002608",
+  "dang_bai_id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "biểu thức không ngoặc"
+ },
+ {
+  "ma_cau": "T1050000002609",
+  "dang_bai_id": "NDB04329",
+  "chac": "cao",
+  "ly_do": "biểu thức có ngoặc"
+ },
+ {
+  "ma_cau": "T1050000002618",
+  "dang_bai_id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "Đ/S nhiều ý số đo, lẫn diện tích và thời gian (NCD00235); C#13 chưa chốt",
+  "dang_bai_id_2": "NDB04365",
+  "ly_do_2": "hai ý đổi số đo hai đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002620",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002621",
+  "dang_bai_id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002622",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP"
+ },
+ {
+  "ma_cau": "T1050000002623",
+  "dang_bai_id": "NDB04326",
+  "chac": "cao",
+  "ly_do": "đặt tính chia STP cho STN"
+ },
+ {
+  "ma_cau": "T1050000002630",
+  "dang_bai_id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "Đ/S nhiều ý số đo, lẫn diện tích và thời gian (NCD00235); C#13 chưa chốt",
+  "dang_bai_id_2": "NDB04365",
+  "ly_do_2": "hai ý đổi số đo hai đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002631",
+  "dang_bai_id": "NDB04377",
+  "chac": "cao",
+  "ly_do": "chữ số thuộc hàng nào"
+ },
+ {
+  "ma_cau": "T1050000002632",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002633",
+  "dang_bai_id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002634",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP"
+ },
+ {
+  "ma_cau": "T1050000002635",
+  "dang_bai_id": "NDB04327",
+  "chac": "vua",
+  "ly_do": "STN : STN ra thương thập phân khớp 04327 nhưng cũng \"số chia STN\" 04326 đứng trước",
+  "dang_bai_id_2": "NDB04326",
+  "ly_do_2": "sổ xếp 04326 trước 04327 trong cụm"
+ },
+ {
+  "ma_cau": "T1050000002636",
+  "dang_bai_id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "biểu thức không ngoặc"
+ },
+ {
+  "ma_cau": "T1050000002637",
+  "dang_bai_id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "biểu thức không ngoặc"
+ },
+ {
+  "ma_cau": "T1050000002639",
+  "dang_bai_id": "NDB04378",
+  "chac": "cao",
+  "ly_do": "viết số từ cấu tạo hàng"
+ },
+ {
+  "ma_cau": "T1050000002641",
+  "dang_bai_id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "chọn số lớn nhất trong 4 số"
+ },
+ {
+  "ma_cau": "T1050000002647",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002648",
+  "dang_bai_id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002649",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP"
+ },
+ {
+  "ma_cau": "T1050000002650",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002651",
+  "dang_bai_id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "Đ/S nhiều ý số đo, lẫn diện tích và thời gian (NCD00235); C#13 chưa chốt",
+  "dang_bai_id_2": "NDB04365",
+  "ly_do_2": "ý đổi số đo hai đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002653",
+  "dang_bai_id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "thừa số chung 9,3"
+ },
+ {
+  "ma_cau": "T1050000002654",
+  "dang_bai_id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "chỉ nhân, cặp 0,04×25 tròn"
+ },
+ {
+  "ma_cau": "T1050000002655",
+  "dang_bai_id": "NDB04377",
+  "chac": "cao",
+  "ly_do": "chữ số thuộc hàng nào"
+ },
+ {
+  "ma_cau": "T1050000002657",
+  "dang_bai_id": "NDB04382",
+  "chac": "cao",
+  "ly_do": "tìm chữ số x thoả so sánh"
+ },
+ {
+  "ma_cau": "T1050000002658",
+  "dang_bai_id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "\"cùng loại\", rút về đơn vị giá 1 m"
+ },
+ {
+  "ma_cau": "T1050000002663",
+  "dang_bai_id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "điền dấu hai ý số đo, ý a diện tích (NCD00235); C#13 chưa chốt"
+ },
+ {
+  "ma_cau": "T1050000002664",
+  "dang_bai_id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002665",
+  "dang_bai_id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002666",
+  "dang_bai_id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP"
+ },
+ {
+  "ma_cau": "T1050000002667",
+  "dang_bai_id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002669",
+  "dang_bai_id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "giá trị của một chữ số"
+ },
+ {
+  "ma_cau": "T1050000002670",
+  "dang_bai_id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "chọn số lớn nhất trong 4 số"
+ }
+]

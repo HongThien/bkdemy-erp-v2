@@ -1,0 +1,6522 @@
+[
+ {
+  "ma_cau": "T1050000001306",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04333",
+  "chac": "vua",
+  "ly_do": "Nhiều ý: 2 ý STP nhóm số hạng; còn STN và phân số; (f) C#13 chưa chốt",
+  "id2": "NDB02087",
+  "ly2": "Ý d phân số nhóm cùng mẫu; ý a STN là 02078."
+ },
+ {
+  "ma_cau": "T1050000001589",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04333",
+  "chac": "vua",
+  "ly_do": "Nhiều ý: 2 ý STP nhóm số hạng; còn STN và phân số; (f) C#13 chưa chốt",
+  "id2": "NDB02087",
+  "ly2": "Ý d phân số nhóm cùng mẫu; ý a STN là 02078."
+ },
+ {
+  "ma_cau": "T1050000001592",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04329",
+  "chac": "vua",
+  "ly_do": "Hai ý hoà: STP có ngoặc 04329, phân số ≥2 phép 02086; (f) C#13 chưa chốt",
+  "id2": "NDB02086",
+  "ly2": "Ý b biểu thức phân số nhiều phép."
+ },
+ {
+  "ma_cau": "T1050000001596",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "vua",
+  "ly_do": "Hai ý hoà: ý a nhóm thừa số STP, ý b phân số thừa số chung; (f) C#13 chưa chốt",
+  "id2": "NDB02088",
+  "ly2": "Ý b phân số tổng tích có thừa số chung."
+ },
+ {
+  "ma_cau": "T1050000001600",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04329",
+  "chac": "vua",
+  "ly_do": "Hai ý hoà: STP có ngoặc 04329, phân số ≥2 phép 02086; (f) C#13 chưa chốt",
+  "id2": "NDB02086",
+  "ly2": "Ý b biểu thức phân số nhiều phép."
+ },
+ {
+  "ma_cau": "T1050000001615",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04350",
+  "chac": "vua",
+  "ly_do": "Hai ý khác loại: tam giác trong hình thang và diện tích hình thang.",
+  "id2": "NDB04343",
+  "ly2": "Ý b thay thẳng hai đáy và chiều cao."
+ },
+ {
+  "ma_cau": "T1050000001618",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04347",
+  "chac": "vua",
+  "ly_do": "Ý b chu vi và diện tích hình tròn; ý a chu vi, diện tích HCN không có dạng rõ.",
+  "id2": "NDB02672",
+  "ly2": "Ý a diện tích HCN sân bóng rổ."
+ },
+ {
+  "ma_cau": "T1050000001660",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "vua",
+  "ly_do": "Bốn ý hoà 04318/04319/04322/04325, dạng sau trong bản đồ là 04325; (f) C#13 chưa chốt",
+  "id2": "NDB04322",
+  "ly2": "Ý c nhân STP với STP đặt tính."
+ },
+ {
+  "ma_cau": "T1050000001661",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04329",
+  "chac": "vua",
+  "ly_do": "Ba ý ba dạng (STN 02077, STP ngoặc 04329, phân số 02086); (f) C#13 chưa chốt",
+  "id2": "NDB02086",
+  "ly2": "Ý c phân số ba số hạng, nhiều phép."
+ },
+ {
+  "ma_cau": "T1050000001662",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04333",
+  "chac": "vua",
+  "ly_do": "Ba ý ba dạng (02079, 02087, 04333), hoà, lấy dạng sau; (f) C#13 chưa chốt",
+  "id2": "NDB02087",
+  "ly2": "Ý b phân số nhóm số hạng tổng bằng 1."
+ },
+ {
+  "ma_cau": "T1050000001667",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04348",
+  "chac": "vua",
+  "ly_do": "Nhiều hình khác loại, so sánh diện tích rồi chu vi hình tròn; không dạng nào bao trọn.",
+  "id2": "NDB04347",
+  "ly2": "Có cả diện tích và chu vi hình tròn."
+ },
+ {
+  "ma_cau": "T1050000001720",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04377",
+  "chac": "cao",
+  "ly_do": "Hỏi phần nguyên của số thập phân; không khớp 04375, 04376",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001723",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần mười, không phải tính rồi làm tròn",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001724",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "7 kg 50 g đổi thành số thập phân một đơn vị kg",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001730",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "vua",
+  "ly_do": "Ý rải: 2 ý 04365; ý thời gian và 7500 m² một tên đơn vị thuộc NCD00235; (f)",
+  "id2": "NDB02103",
+  "ly2": "Ý d diện tích sang ha (nhưng một tên đơn vị, nghiêng NCD00235)."
+ },
+ {
+  "ma_cau": "T1050000001745",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "vua",
+  "ly_do": "Ý rải: a,b hai đơn vị 04365; c diện tích hai tên 02103; d một đơn vị 04366; (f)",
+  "id2": "NDB02103",
+  "ly2": "Ý c số đo diện tích hai tên đơn vị."
+ },
+ {
+  "ma_cau": "T1050000001746",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001747",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001748",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001749",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001750",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04333",
+  "chac": "cao",
+  "ly_do": "Thuận tiện chỉ cộng STP, ghép 14,75 và 6,25 tròn",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001751",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04333",
+  "chac": "cao",
+  "ly_do": "Thuận tiện chỉ trừ STP, ghép 18,89 và 12,11 thành tròn",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001963",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi ha → km², một đơn vị.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000001966",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "Hỏi giá trị của một chữ số trong số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001967",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Lời văn hai bước nhiều hơn rồi còn lại, nhưng có đổi tấn kg; không chắc dạng tách",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001968",
+  "cu1": "NDB02115",
+  "cu2": "NDB02110",
+  "id": "NDB04386",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Thay đổi số hạng thì tổng mới, không bối cảnh thực tế",
+  "id2": "NDB02110",
+  "ly2": "thực chất một biểu thức STP"
+ },
+ {
+  "ma_cau": "T1050000001969",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001970",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001971",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân STP với STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001972",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04326",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia STP cho số tự nhiên",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001974",
+  "cu1": "NDB02102",
+  "cu2": "NDB02103",
+  "id": "NDB04365",
+  "chac": "vua",
+  "ly_do": "Ý rải nhiều dạng: thời gian, diện tích một tên (NCD00235), 02103, 04365; (f)",
+  "id2": "NDB02103",
+  "ly2": "Ý c ha m² sang km² diện tích hai tên."
+ },
+ {
+  "ma_cau": "T1050000001975",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04342",
+  "chac": "cao",
+  "ly_do": "Đáy bé cho gián tiếp: ngắn hơn đáy lớn 8 cm.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001977",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "vua",
+  "ly_do": "Có cả nhóm thừa số 04332 và đặt thừa số chung 04331; cụm tách chọn 04331, ý hai ý",
+  "id2": "NDB04332",
+  "ly2": "Phép đầu chỉ nhân ghép 0,25×4 và 1,25×8."
+ },
+ {
+  "ma_cau": "T1050000001980",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần trăm, không phải tính rồi làm tròn",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001983",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho bán kính, hỏi diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001984",
+  "cu1": "NDB02110",
+  "cu2": "NDB02099",
+  "id": "NDB04328",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Điền dấu so sánh hai vế đều là biểu thức số thập phân",
+  "id2": "NDB02099",
+  "ly2": "khâu cuối là so sánh số thập phân"
+ },
+ {
+  "ma_cau": "T1050000001986",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001987",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001988",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân STP với STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001989",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04326",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia STP cho số tự nhiên",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001991",
+  "cu1": "NDB02152",
+  "cu2": "NDB03616",
+  "id": "NDB04362",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04362 vừa] Cộng HCN với hình tròn ghép từ hai nửa hình tròn; không tô đậm.",
+  "id2": "NDB03616",
+  "ly2": "Hình vẽ ghép cung tròn"
+ },
+ {
+  "ma_cau": "T1050000001992",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04361",
+  "chac": "cao",
+  "ly_do": "Hình thang trừ tam giác bên trong để ra phần gạch chéo.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001994",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "Hỏi giá trị của một chữ số trong số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000001995",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04373",
+  "chac": "vua",
+  "ly_do": "Làm tròn 86,75 đến hàng đơn vị: nghiêng 'số tự nhiên gần nhất', ranh giới 04373/04374 mơ hồ",
+  "id2": "NDB04374",
+  "ly2": "Đề nêu rõ hàng cần làm tròn (hàng đơn vị)."
+ },
+ {
+  "ma_cau": "T1050000001998",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04343",
+  "chac": "vua",
+  "ly_do": "Cho tổng hai đáy và chiều cao, thay thẳng; không rõ có tính là cho gián tiếp.",
+  "id2": "NDB04342",
+  "ly2": "Đáy cho qua tổng hai đáy."
+ },
+ {
+  "ma_cau": "T1050000002001",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002002",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002003",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân STP với STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002004",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia STP cho số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002005",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "Hai tích chung thừa số 14,25, đặt thừa số chung",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002006",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "Thuận tiện chỉ nhân: ghép 12,5×0,8 tròn",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002007",
+  "cu1": "NDB02103",
+  "cu2": "NDB02102",
+  "id": "NDB02103",
+  "chac": "vua",
+  "ly_do": "4 ý: 2 độ dài khối lượng, 2 diện tích, hoà lấy dạng sau",
+  "id2": "NDB04365",
+  "ly2": "Hai ý hai đơn vị độ dài, khối lượng 04365; hai ý diện tích 02103, hoà lấy dạng sau; (f)"
+ },
+ {
+  "ma_cau": "T1050000002008",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04347",
+  "chac": "cao",
+  "ly_do": "Hỏi cả chu vi và diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002009",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04362",
+  "chac": "cao",
+  "ly_do": "Cộng diện tích HCN và nửa hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002012",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "vua",
+  "ly_do": "Chọn tích hai STP trắc nghiệm, không đặt tính: ranh giới 04322/04324",
+  "id2": "NDB04324",
+  "ly2": "Trắc nghiệm chọn tích."
+ },
+ {
+  "ma_cau": "T1050000002016",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04348",
+  "chac": "cao",
+  "ly_do": "Cho bán kính, hỏi chu vi hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002017",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002018",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002019",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân STP với STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002020",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia STP cho số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002021",
+  "cu1": "NDB02110",
+  "cu2": "NDB02107",
+  "id": "NDB04315",
+  "chac": "vua",
+  "ly_do": "Hai ý: a tìm số trừ (04315); b qua nhiều phép cộng chia; (f) ý rải",
+  "id2": "NDB04317",
+  "ly2": "Ý b vế trái có hai phép cộng và chia."
+ },
+ {
+  "ma_cau": "T1050000002022",
+  "cu1": "NDB02102",
+  "cu2": "NDB02103",
+  "id": "NDB04366",
+  "chac": "vua",
+  "ly_do": "Ý rải: 04366, 02103, 04365 và diện tích một tên (NCD00235); (f)",
+  "id2": "NDB02103",
+  "ly2": "Hai ý m² dm², m² cm² diện tích hai tên."
+ },
+ {
+  "ma_cau": "T1050000002023",
+  "cu1": "NDB02672",
+  "cu2": "NDB02152",
+  "id": "NDB02672",
+  "chac": "vua",
+  "ly_do": "(d) 02672 có ⚠; HCN, ao chiếm 1/6 diện tích",
+  "id2": "NDB04361",
+  "ly2": "Phần còn lại sau khi đào ao."
+ },
+ {
+  "ma_cau": "T1050000002024",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04346",
+  "chac": "vua",
+  "ly_do": "Chu vi thân cây rồi nhân 6 vòng, cộng dây thừa: bước sau chu vi.",
+  "id2": "NDB04344",
+  "ly2": "Chu vi nhân số vòng, nhưng không phải bánh xe lăn."
+ },
+ {
+  "ma_cau": "T1050000002027",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "Giá trị 8/1000 của chữ số 8 trong số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002028",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04373",
+  "chac": "vua",
+  "ly_do": "Làm tròn 129,845 đến hàng đơn vị: ranh giới 04373/04374 mơ hồ",
+  "id2": "NDB04374",
+  "ly2": "Đề nêu rõ hàng cần làm tròn (hàng đơn vị)."
+ },
+ {
+  "ma_cau": "T1050000002030",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi 0,05 km² ra ha, một đơn vị.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002034",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002035",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002036",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân STP với STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002037",
+  "cu1": "NDB02101",
+  "cu2": "NDB02099",
+  "id": "NDB02101",
+  "chac": "vua",
+  "ly_do": "ý a sắp xếp, ý b lớn nhất nhỏ nhất rồi trừ",
+  "id2": "NDB04381",
+  "ly2": "Hai ý: a sắp xếp dãy 02101, b tìm lớn nhất bé nhất 04381; hoà lấy dạng sau; (f)"
+ },
+ {
+  "ma_cau": "T1050000002039",
+  "cu1": "NDB02103",
+  "cu2": "NDB02102",
+  "id": "NDB02103",
+  "chac": "vua",
+  "ly_do": "4 ý: 2 độ dài khối lượng, 2 diện tích, hoà lấy dạng sau",
+  "id2": "NDB04365",
+  "ly2": "Ý rải: a,b 04365; c diện tích một tên (NCD00235); d 02103; (f)"
+ },
+ {
+  "ma_cau": "T1050000002040",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04315",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Ô trống trong phép cộng STP, vế kia là một số",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002041",
+  "cu1": "NDB02110",
+  "cu2": "NDB02109",
+  "id": "NDB04317",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Ô trống trong phép chia, vế phải còn phép tính 12,4×2",
+  "id2": "NDB02109",
+  "ly2": "một phép chia"
+ },
+ {
+  "ma_cau": "T1050000002042",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi hỏi sản lượng thóc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002043",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04346",
+  "chac": "cao",
+  "ly_do": "Diện tích hình tròn rồi tính tiền sơn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002044",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "vua",
+  "ly_do": "Có nhóm thừa số 12,5×8 rồi đặt thừa số chung ×100; cụm tách chọn 04331, hai bước",
+  "id2": "NDB04332",
+  "ly2": "Bước đầu ghép 12,5×8 thành tròn."
+ },
+ {
+  "ma_cau": "T1050000002045",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần mười, không phải tính rồi làm tròn",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002047",
+  "cu1": "NDB02107",
+  "cu2": "NDB02108",
+  "id": "NDB04321",
+  "chac": "vua",
+  "ly_do": "Chọn phép tính lớn nhất, phương án thuộc nhiều dạng (nhân, chia, cộng, trừ); đáp án là phép trừ",
+  "id2": "NDB02108",
+  "ly2": "phương án nhân 12,5×0,4"
+ },
+ {
+  "ma_cau": "T1050000002048",
+  "cu1": "NDB02141",
+  "cu2": null,
+  "id": "NDB04368",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tính 34,8 ha × 5 rồi ra km²: tính với số đo.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002049",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04375",
+  "chac": "cao",
+  "ly_do": "So sánh giá trị hai chữ số trong một số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002050",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04344",
+  "chac": "cao",
+  "ly_do": "Bánh xe quay 1000 vòng, quãng đường bằng chu vi nhân số vòng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002051",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002052",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002053",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân STP với STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002054",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính, số chia là số thập phân (cụm tách NDB02109).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002055",
+  "cu1": "NDB02086",
+  "cu2": "NDB02110",
+  "id": "NDB02086",
+  "chac": "vua",
+  "ly_do": "4 ý so sánh biểu thức: 2 phân số, 1 hỗn số, 2 STP... lấy dạng nhiều ý nhất",
+  "id2": "NDB04328",
+  "ly2": "Ý b so sánh hai biểu thức số thập phân; ý d hỗn số."
+ },
+ {
+  "ma_cau": "T1050000002056",
+  "cu1": "NDB03616",
+  "cu2": "NDB02152",
+  "id": "NDB03616",
+  "chac": "vua",
+  "ly_do": "(d) 03616 có ⚠; nửa hình tròn trừ tam giác, phần tô đậm",
+  "id2": "NDB04361",
+  "ly2": "Hình lớn trừ hình nhỏ bên trong."
+ },
+ {
+  "ma_cau": "T1050000002057",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04374 vừa] Làm tròn nêu rõ hàng cần làm tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002058",
+  "cu1": "NDB02103",
+  "cu2": "NDB02102",
+  "id": "NDB02103",
+  "chac": "vua",
+  "ly_do": "4 ý: 2 diện tích, 2 độ dài khối lượng, hoà lấy dạng sau",
+  "id2": "NDB04365",
+  "ly2": "Bảng trộn số đo: hai ý hai tên đơn vị độ dài/khối lượng, hai ý diện tích."
+ },
+ {
+  "ma_cau": "T1050000002059",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi sản lượng thóc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002060",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "Thuận tiện, đặt thừa số chung 18,45 (số lẻ là ×1).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002061",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04378",
+  "chac": "cao",
+  "ly_do": "Viết số thập phân từ cấu tạo hàng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002062",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04377",
+  "chac": "vua",
+  "ly_do": "Hỏi chữ số thuộc hàng nào nhưng ngược chiều (cho hàng, chọn số); sổ không có mẫu.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002063",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần trăm.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002065",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04368",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tính cộng km² + ha = … ha.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002066",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Thay thẳng đáy 6,4 và chiều cao 3,5, không bước sau.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002067",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002068",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002069",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002071",
+  "cu1": "NDB02104",
+  "cu2": "NDB02100",
+  "id": "NDB04373",
+  "chac": "vua",
+  "ly_do": "Bảng trộn đọc, viết, làm tròn số tự nhiên gần nhất (nhiều dạng).",
+  "id2": "NDB04380",
+  "ly2": "Các ý đọc / viết số thập phân từ cách đọc."
+ },
+ {
+  "ma_cau": "T1050000002072",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "Thuận tiện, thừa số chung 2,48 (số lẻ là ×1).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002073",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "Tổng hai tích chung thừa số 12,5.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002074",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04341",
+  "chac": "vua",
+  "ly_do": "Hỏi diện tích hình thang đề ghi 'hình sau', số đo cũng có trong chữ.",
+  "id2": "NDB04343",
+  "ly2": "Số đo cho đủ trong đề, thay thẳng."
+ },
+ {
+  "ma_cau": "T1050000002075",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho bán kính hình tròn, hỏi diện tích.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002076",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04361",
+  "chac": "cao",
+  "ly_do": "Hình thang trừ hình tròn ở giữa.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002077",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04378",
+  "chac": "vua",
+  "ly_do": "Tổng theo hàng viết thành số thập phân; cũng giống biểu thức cộng.",
+  "id2": "NDB04330",
+  "ly2": "Có thể coi là biểu thức nhiều phép cộng."
+ },
+ {
+  "ma_cau": "T1050000002078",
+  "cu1": "NDB02109",
+  "cu2": "NDB02114",
+  "id": "NDB04316",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Ô trống số chia trong phép chia số thập phân.",
+  "id2": "NDB02114",
+  "ly2": "kết quả thực chất chia cho 0,1"
+ },
+ {
+  "ma_cau": "T1050000002081",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi 4,8 km² ra ha.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002082",
+  "cu1": "NDB02104",
+  "cu2": "NDB02109",
+  "id": "NDB04372",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tính phép chia rồi làm tròn kết quả.",
+  "id2": "NDB02109",
+  "ly2": "phép chia STP"
+ },
+ {
+  "ma_cau": "T1050000002085",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002086",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002087",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002088",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002090",
+  "cu1": "NDB02103",
+  "cu2": "NDB02102",
+  "id": "NDB02103",
+  "chac": "vua",
+  "ly_do": "4 ý: 2 độ dài khối lượng, 2 diện tích, hoà lấy dạng sau",
+  "id2": "NDB04365",
+  "ly2": "Ý a số đo hai đơn vị sang một đơn vị."
+ },
+ {
+  "ma_cau": "T1050000002092",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04346",
+  "chac": "cao",
+  "ly_do": "Chu vi hình tròn rồi tính tiền hàng rào.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002096",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04321",
+  "chac": "cao",
+  "ly_do": "Trắc nghiệm chọn cặp số có hiệu cho trước.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002097",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04324",
+  "chac": "vua",
+  "ly_do": "Trắc nghiệm chọn tích đúng, đề không ghi đặt tính.",
+  "id2": "NDB04322",
+  "ly2": "Tích hai số thập phân, có thể xếp nhóm nhân."
+ },
+ {
+  "ma_cau": "T1050000002098",
+  "cu1": "NDB02106",
+  "cu2": "NDB02114",
+  "id": "NDB04376",
+  "chac": "vua",
+  "ly_do": "Giá trị chữ số nhưng phải dịch dấu phẩy trước; kiểu lạ so với mẫu.",
+  "id2": "NDB02106",
+  "ly2": "Không khớp hẳn dạng tách nào."
+ },
+ {
+  "ma_cau": "T1050000002099",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho bán kính, hỏi diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002102",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002103",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002104",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002105",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002106",
+  "cu1": "NDB02103",
+  "cu2": "NDB02102",
+  "id": "NDB02103",
+  "chac": "vua",
+  "ly_do": "4 ý cộng số đo: 2 diện tích, 2 khối lượng, hoà lấy dạng sau",
+  "id2": "NDB04364",
+  "ly2": "Cộng hai số đo rồi đổi đơn vị; kết quả không luôn là số thập phân."
+ },
+ {
+  "ma_cau": "T1050000002107",
+  "cu1": "NDB02110",
+  "cu2": "NDB02086",
+  "id": "NDB04328",
+  "chac": "vua",
+  "ly_do": "Nhiều ý điền dấu rải dạng (C#13 chưa chốt): hai ý số thập phân.",
+  "id2": "NDB02086",
+  "ly2": "Ý a phân số, ý b hỗn số biểu thức nhiều phép."
+ },
+ {
+  "ma_cau": "T1050000002110",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04379",
+  "chac": "cao",
+  "ly_do": "Chọn cách đọc số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002116",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002117",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002118",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002119",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002121",
+  "cu1": "NDB02104",
+  "cu2": "NDB02101",
+  "id": "NDB04374",
+  "chac": "vua",
+  "ly_do": "Hai ý hai dạng (sắp xếp và làm tròn), hoà ⇒ dạng sau.",
+  "id2": "NDB02101",
+  "ly2": "Ý a sắp xếp dãy số thập phân."
+ },
+ {
+  "ma_cau": "T1050000002123",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi sản lượng thóc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002125",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "Hỏi giá trị của một chữ số trong số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002126",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04373",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến số tự nhiên gần nhất.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002127",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền: giá × số lượng, đơn vị đồng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002128",
+  "cu1": "NDB02113",
+  "cu2": "NDB02108",
+  "id": "NDB02113",
+  "chac": "vua",
+  "ly_do": "tìm thừa số 2,58×…=258, C#12 chưa chốt",
+  "id2": "NDB04316",
+  "ly2": "Ô trống phép nhân với 100, tính nhẩm."
+ },
+ {
+  "ma_cau": "T1050000002130",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04356",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi đường cao ứng với đáy BC.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002131",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi 5 km² = … ha.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002132",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04348",
+  "chac": "cao",
+  "ly_do": "Chu vi bánh xe từ đường kính, không lăn số vòng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002133",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002134",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002135",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002136",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002138",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04339",
+  "chac": "vua",
+  "ly_do": "Hai ý hai dạng, hoà ⇒ dạng sau: ý b chia đều ra chai.",
+  "id2": "NDB04338",
+  "ly2": "Ý a hai bước nhiều hơn rồi tổng."
+ },
+ {
+  "ma_cau": "T1050000002139",
+  "cu1": "NDB03616",
+  "cu2": "NDB02152",
+  "id": "NDB03616",
+  "chac": "vua",
+  "ly_do": "(d) 03616 có ⚠; (e) hình tròn trong hình vuông, đề không tả vị trí",
+  "id2": "NDB04361",
+  "ly2": "Hình lớn trừ hình nhỏ bên trong."
+ },
+ {
+  "ma_cau": "T1050000002143",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền và tiền trả lại, đơn vị đồng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002145",
+  "cu1": "NDB02108",
+  "cu2": "NDB02113",
+  "id": "NDB04324",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Suy tích từ phép nhân đã biết, đổi vị trí dấu phẩy.",
+  "id2": "NDB02113",
+  "ly2": "gấp 10 giảm 10 lần"
+ },
+ {
+  "ma_cau": "T1050000002146",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hình nào là tam giác vuông.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002147",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04358",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đếm số hình thang trong hình.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002148",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho bán kính, hỏi diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002149",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002150",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002151",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002152",
+  "cu1": "NDB02110",
+  "cu2": "NDB02099",
+  "id": "NDB04328",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Bốn ý đều điền dấu so hai biểu thức số thập phân.",
+  "id2": "NDB02099",
+  "ly2": "khâu cuối so sánh"
+ },
+ {
+  "ma_cau": "T1050000002153",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04352",
+  "chac": "cao",
+  "ly_do": "Diện tích tam giác rồi sản lượng rau.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002155",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "vua",
+  "ly_do": "Phải nhóm 0,25×40 rồi đặt thừa số chung 10.",
+  "id2": "NDB04332",
+  "ly2": "Bước đầu nhóm thừa số để được số tròn."
+ },
+ {
+  "ma_cau": "T1050000002157",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04373",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến số tự nhiên gần nhất.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002158",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "Một phép chia 6 : 0,5, lời văn số lần đong.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002160",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "Túi như nhau: rút về đơn vị rồi nhân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002161",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04360",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hình nào là hình thang.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002162",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04355",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đếm số hình tam giác trong hình.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002164",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002165",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số tự nhiên 70 trừ số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002166",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002167",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002169",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04368",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tính trừ km² − ha = … ha.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002171",
+  "cu1": "NDB02141",
+  "cu2": null,
+  "id": "NDB04368",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tính chia số đo ha m² cho 4, đứng trước 04370 trong cụm.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002173",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Cho đáy BC và đường cao AH, thay thẳng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002174",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04333",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng: ghép số hạng có tổng tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002175",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04378",
+  "chac": "cao",
+  "ly_do": "Viết số thập phân từ cấu tạo hàng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002176",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04373",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến số tự nhiên gần nhất.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002177",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04362",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Cộng diện tích HCN và tam giác.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002178",
+  "cu1": "NDB02114",
+  "cu2": "NDB02110",
+  "id": "NDB02114",
+  "chac": "vua",
+  "ly_do": "biểu thức hai phép nhân 10 và chia 0,1",
+  "id2": "NDB04330",
+  "ly2": "Biểu thức hai phép không ngoặc, nhân và chia với 10 / 0,1."
+ },
+ {
+  "ma_cau": "T1050000002179",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "vua",
+  "ly_do": "Có ô trống nhưng giải bằng đặt thừa số chung.",
+  "id2": "NDB04316",
+  "ly2": "Ô trống trong phép nhân."
+ },
+ {
+  "ma_cau": "T1050000002180",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hình nào là tam giác tù.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002181",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04359",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi chiều cao của hình thang.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002182",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền: giá × số lượng, đơn vị đồng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002183",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002184",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002185",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002186",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia STP cho STP, tách từ 02109.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002187",
+  "cu1": "NDB02102",
+  "cu2": "NDB02103",
+  "id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "(b) nhiều ý so sánh số đo, ý a diện tích hai đơn vị lệch sang 02103/NCD00235.",
+  "id2": "NDB02102",
+  "ly2": "Số đo khác đơn vị, chưa tách dạng so sánh nhiều ý."
+ },
+ {
+  "ma_cau": "T1050000002188",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04339",
+  "chac": "vua",
+  "ly_do": "(f) hai ý một nhân, một chia kèm đổi đơn vị; phân vân dạng lời văn STP.",
+  "id2": "NDB02115",
+  "ly2": "Lời văn STP nhiều bước, không khớp rõ dạng tách."
+ },
+ {
+  "ma_cau": "T1050000002189",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04347",
+  "chac": "cao",
+  "ly_do": "Hỏi cả chu vi và diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002191",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "7 m 5 cm sang số thập phân một đơn vị.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002192",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04383",
+  "chac": "cao",
+  "ly_do": "Điền dấu so sánh trực tiếp hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002193",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04361",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] HCN cắt tam giác vuông, tính phần còn lại.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002195",
+  "cu1": "NDB02099",
+  "cu2": "NDB02098",
+  "id": "NDB04381",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chọn số bé nhất trong nhóm 4 số lẫn phân số.",
+  "id2": "NDB02098",
+  "ly2": "phải đổi 4/5 sang STP"
+ },
+ {
+  "ma_cau": "T1050000002196",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04356",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi AH là đường cao ứng với đáy nào.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002197",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04364",
+  "chac": "vua",
+  "ly_do": "(e) phụ thuộc hình cân không tả; cộng số đo rồi đổi ra số thập phân.",
+  "id2": "NDB04365",
+  "ly2": "Kết quả cuối là đổi 2 kg 400 g sang kg."
+ },
+ {
+  "ma_cau": "T1050000002198",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Giá × số lượng, đơn vị đồng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002199",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002200",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số bị trừ tự nhiên 100 trừ số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002201",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002202",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002203",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "Biểu thức STP không ngoặc, nhân trước trừ sau.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002204",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04329",
+  "chac": "cao",
+  "ly_do": "Biểu thức STP có dấu ngoặc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002206",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Hai bước nhân rồi trừ (còn lại); 04338 mô tả hơn kém, chưa khớp hẳn.",
+  "id2": "NDB02115",
+  "ly2": "Lời văn STP không rõ thuộc dạng tách nào."
+ },
+ {
+  "ma_cau": "T1050000002208",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04380",
+  "chac": "cao",
+  "ly_do": "Viết số từ cách đọc hai mươi sáu phẩy không bảy.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002211",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân, ghép 2,5×4 ra số tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002213",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04356",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi đường cao ứng với đáy AC.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002214",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "Một phép chia đều 3 : 0,25.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002215",
+  "cu1": "NDB02147",
+  "cu2": "NDB02152",
+  "id": "NDB04350",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tam giác EDC nằm trong HCN, tự tìm đáy và chiều cao.",
+  "id2": "NDB02152",
+  "ly2": "Tô đậm trong hình chữ nhật"
+ },
+ {
+  "ma_cau": "T1050000002216",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002217",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002218",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002219",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002222",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "vua",
+  "ly_do": "(f) bài nhiều bước có đồng nhưng cũng đổi đơn vị, trừ, chia; dạng tách chưa rõ.",
+  "id2": "NDB04338",
+  "ly2": "Nhiều bước còn lại rồi tính tiền."
+ },
+ {
+  "ma_cau": "T1050000002223",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04347",
+  "chac": "cao",
+  "ly_do": "Hỏi cả chu vi và diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002227",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04350",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tam giác BEC nằm trong hình thang, tự tìm đáy EC.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002229",
+  "cu1": "NDB02099",
+  "cu2": "NDB02098",
+  "id": "NDB04381",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chọn số lớn nhất trong nhóm số lẫn phân số.",
+  "id2": "NDB02098",
+  "ly2": "phải đổi phân số sang STP"
+ },
+ {
+  "ma_cau": "T1050000002230",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chọn số đo bằng 222 km², đổi km² → ha.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002231",
+  "cu1": "NDB02115",
+  "cu2": "NDB02080",
+  "id": "NDB04336",
+  "chac": "vua",
+  "ly_do": "Đ/S hai ý cùng tính tiền; (c) luật bài nhiều ý C#13 chưa chốt.",
+  "id2": "NDB02080",
+  "ly2": "ý a lời văn STN"
+ },
+ {
+  "ma_cau": "T1050000002232",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002233",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số bị trừ tự nhiên 81 trừ số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002234",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002235",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002236",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "Biểu thức STP không ngoặc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002237",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04329",
+  "chac": "cao",
+  "ly_do": "Biểu thức STP có dấu ngoặc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002238",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04346",
+  "chac": "cao",
+  "ly_do": "Diện tích hình tròn rồi tính tiền cỏ.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002239",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Nhân, đổi tạ, trừ nhiều bước; có 'như thế' nhưng không rút về đơn vị.",
+  "id2": "NDB04334",
+  "ly2": "Có 'như thế' theo dấu hiệu chữ."
+ },
+ {
+  "ma_cau": "T1050000002240",
+  "cu1": "NDB02115",
+  "cu2": "NDB02113",
+  "id": "NDB04386",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04386 vừa] Hỏi tích đổi thế nào khi thay đổi thừa số, không bối cảnh.",
+  "id2": "NDB02113",
+  "ly2": "có thể xếp dạng khác; chưa rõ"
+ },
+ {
+  "ma_cau": "T1050000002242",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04382",
+  "chac": "vua",
+  "ly_do": "Chọn số thoả điều kiện lớn hơn 6,9, không phải lớn nhất.",
+  "id2": "NDB04383",
+  "ly2": "So sánh trực tiếp từng phương án với 6,9."
+ },
+ {
+  "ma_cau": "T1050000002243",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Giá × số lượng thu tiền, đơn vị đồng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002244",
+  "cu1": "NDB02110",
+  "cu2": "NDB02114",
+  "id": "NDB04330",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Biểu thức STP không ngoặc nhân chia cộng.",
+  "id2": "NDB02114",
+  "ly2": "chia cho 0,1 nhẩm"
+ },
+ {
+  "ma_cau": "T1050000002245",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân, ghép cặp ra số tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002246",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB02115 vừa] Hai đại lượng ít hơn một phép trừ.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002247",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04370",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] 4 ha 25 m² hai đơn vị → m².",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002248",
+  "cu1": "NDB02152",
+  "cu2": "NDB02672",
+  "id": "NDB04361",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] HCN cắt hình vuông ở góc, tính phần còn lại.",
+  "id2": "NDB02672",
+  "ly2": "HCN, HV; 02672 có ⚠"
+ },
+ {
+  "ma_cau": "T1050000002249",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002250",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số bị trừ tự nhiên 43 trừ số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002251",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002252",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002255",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi 1/3 diện tích trồng ngô.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002256",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Nhiều bước nhân, cộng, đổi tấn; không khớp rõ dạng tách.",
+  "id2": "NDB02115",
+  "ly2": "Lời văn STP nhiều bước chưa có dạng tách riêng."
+ },
+ {
+  "ma_cau": "T1050000002259",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần trăm.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002260",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04350",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tam giác BEC nằm trong hình thang, tự tìm đáy EC.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002261",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "Biểu thức STP không ngoặc chia, nhân, cộng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002262",
+  "cu1": "NDB02080",
+  "cu2": "NDB02115",
+  "id": "NDB02080",
+  "chac": "vua",
+  "ly_do": "rút về đơn vị, số liệu tự nhiên nhưng giải bằng số lần 2,5",
+  "id2": "NDB04334",
+  "ly2": "Có 'cứ … thì' nhưng đề toàn số tự nhiên, loại số kéo về 02080."
+ },
+ {
+  "ma_cau": "T1050000002263",
+  "cu1": "NDB02080",
+  "cu2": "NDB02102",
+  "id": "NDB02080",
+  "chac": "vua",
+  "ly_do": "lời văn tự nhiên rồi đổi kg sang tạ",
+  "id2": "NDB04339",
+  "ly2": "Một phép nhân rồi đổi kg sang tạ; không rõ trọng tâm."
+ },
+ {
+  "ma_cau": "T1050000002265",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002266",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002267",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002268",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002269",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04343",
+  "chac": "cao",
+  "ly_do": "Cho đủ hai đáy và chiều cao, thay thẳng vào quy tắc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002270",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "(f) hai ý nhiều bước nhân, trừ rồi chia; không rõ dạng tách.",
+  "id2": "NDB02115",
+  "ly2": "Lời văn STP nhiều bước chưa có dạng tách riêng."
+ },
+ {
+  "ma_cau": "T1050000002271",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04347",
+  "chac": "cao",
+  "ly_do": "Hỏi cả chu vi và diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002274",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần mười.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002275",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04352",
+  "chac": "cao",
+  "ly_do": "Diện tích tam giác rồi phần đất làm lối đi.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002277",
+  "cu1": "NDB02089",
+  "cu2": "NDB02115",
+  "id": "NDB02089",
+  "chac": "vua",
+  "ly_do": "phân số của số rồi chia số thập phân, dựa C#3 chưa chốt",
+  "id2": "NDB04339",
+  "ly2": "Khâu cuối chia 9 : 0,3."
+ },
+ {
+  "ma_cau": "T1050000002278",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "1 kg 750 g sang số thập phân kg.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002279",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04356",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi đường cao ứng với đáy NP.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002280",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền mua thịt, rau, đơn vị đồng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002281",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002282",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002283",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002284",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002285",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04368",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tính cộng km² + ha = … km².",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002286",
+  "cu1": "NDB02141",
+  "cu2": null,
+  "id": "NDB04368",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tính nhân số đo ha m² với 3.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002287",
+  "cu1": "NDB02102",
+  "cu2": "NDB02107",
+  "id": "NDB04364",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tính với số đo rồi viết ra số thập phân tấn.",
+  "id2": "NDB02107",
+  "ly2": "phép cộng số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002288",
+  "cu1": "NDB02102",
+  "cu2": "NDB02109",
+  "id": "NDB04364",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tính số đo chia 4 rồi viết ra mét.",
+  "id2": "NDB02109",
+  "ly2": "phép chia số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002289",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "vua",
+  "ly_do": "(f) ý a 'cứ … thì', ý b thêm phép trừ.",
+  "id2": "NDB04338",
+  "ly2": "Ý b là bước trừ còn lại."
+ },
+ {
+  "ma_cau": "T1050000002290",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi phần đất trồng rau.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002291",
+  "cu1": "NDB02099",
+  "cu2": "NDB02101",
+  "id": "NDB04382",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tìm hai số tự nhiên liên tiếp m < 16,29 < n.",
+  "id2": "NDB02101",
+  "ly2": "số tự nhiên nằm giữa"
+ },
+ {
+  "ma_cau": "T1050000002293",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04373",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến số tự nhiên gần nhất.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002294",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04362",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Cộng diện tích HCN và tam giác.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002296",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "Xe như nhau, tìm một xe rồi nhân lên.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002297",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "Một phép chia đều 2,5 : 5.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002299",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Giá × số lượng, đơn vị đồng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002300",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002301",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số bị trừ tự nhiên 52 trừ số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002302",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002303",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002306",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04350",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tam giác BDC nằm trong hình thang vuông, tự tìm chiều cao.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002307",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04333",
+  "chac": "cao",
+  "ly_do": "Thuận tiện chỉ cộng trừ, ghép số tròn",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002308",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04377",
+  "chac": "cao",
+  "ly_do": "Chữ số thuộc hàng nào",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002309",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần mười",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002310",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04362",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Cộng diện tích HCN và hai tam giác.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002311",
+  "cu1": "NDB02110",
+  "cu2": "NDB02113",
+  "id": "NDB04330",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Biểu thức STP không ngoặc, nhân rồi cộng",
+  "id2": "NDB02113",
+  "ly2": "nhân với 0,1"
+ },
+ {
+  "ma_cau": "T1050000002313",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "Mỗi bình 1,5 l, 4 bình: một phép nhân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002314",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04358",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đếm số hình thang trong hình.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002315",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "Đúng/Sai hai ý số đo; ý a đổi một đơn vị, ý b hai đơn vị",
+  "id2": "NDB04366",
+  "ly2": "Ý a là số thập phân sang đơn vị khác"
+ },
+ {
+  "ma_cau": "T1050000002316",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002317",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002318",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002319",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002320",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04367",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Nối cột A với cột B các số đo diện tích.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002323",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "Thuận tiện chỉ nhân, ghép 0,25×0,4 và 12,5×8",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002324",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04378",
+  "chac": "cao",
+  "ly_do": "Viết số từ cấu tạo hàng",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002325",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04383",
+  "chac": "cao",
+  "ly_do": "Điền dấu hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002326",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04361",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] HCN cắt tam giác vuông, tính phần còn lại.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002327",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "Tính giá trị có sẵn cặp 2,5×4 chỉ nhân (luật chung 3)",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002328",
+  "cu1": "NDB02099",
+  "cu2": "NDB02101",
+  "id": "NDB04381",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Số bé nhất trong nhóm lẫn phân số",
+  "id2": "NDB02101",
+  "ly2": "phải đổi và so cả nhóm"
+ },
+ {
+  "ma_cau": "T1050000002329",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04359",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi chiều cao hình thang vuông.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002330",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04355",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đếm số hình tam giác trong hình.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002331",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi 2,5 ha ra m², một đơn vị.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002332",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002333",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số tự nhiên trừ STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002334",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002335",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002339",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Hai bước nhân rồi trừ so hơn kém, mô tả 04338 mơ hồ",
+  "id2": "NDB04339",
+  "ly2": "Có phép nhân mỗi vòng dài"
+ },
+ {
+  "ma_cau": "T1050000002340",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04377",
+  "chac": "cao",
+  "ly_do": "Phần nguyên của số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002342",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi 2/5 diện tích trồng hoa.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002343",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "Đặt thừa số chung 7,25",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002344",
+  "cu1": "NDB02099",
+  "cu2": "NDB02084",
+  "id": "NDB04381",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Số lớn nhất trong nhóm lẫn phân số",
+  "id2": "NDB02084",
+  "ly2": "có phân số cần so sánh"
+ },
+ {
+  "ma_cau": "T1050000002345",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hình nào là tam giác đều.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002346",
+  "cu1": "NDB02080",
+  "cu2": "NDB02102",
+  "id": "NDB02080",
+  "chac": "vua",
+  "ly_do": "lời văn tự nhiên rồi đổi g sang kg",
+  "id2": "NDB04339",
+  "ly2": "Một phép nhân mỗi gói"
+ },
+ {
+  "ma_cau": "T1050000002347",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "Số đo hai đơn vị sang STP một đơn vị",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002348",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002349",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002350",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002351",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002353",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền, tiền thừa, đơn vị đồng",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002354",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04353",
+  "chac": "cao",
+  "ly_do": "Đáy, chiều cao bằng cm, đề bắt trả lời theo dm².",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002356",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04379",
+  "chac": "cao",
+  "ly_do": "Đọc số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002357",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần trăm",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002358",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền giá × số lượng",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002359",
+  "cu1": "NDB02109",
+  "cu2": "NDB02114",
+  "id": "NDB04316",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Ô trống phép chia, thương nhân 100",
+  "id2": "NDB02114",
+  "ly2": "kết quả chia cho 0,01"
+ },
+ {
+  "ma_cau": "T1050000002360",
+  "cu1": "NDB02099",
+  "cu2": "NDB02101",
+  "id": "NDB04381",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Số bé nhất trong nhóm lẫn phân số thập phân",
+  "id2": "NDB02101",
+  "ly2": "phải đổi và so cả nhóm"
+ },
+ {
+  "ma_cau": "T1050000002361",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04359",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi chiều cao hình thang.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002362",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Một phép trừ còn lại; 04338 ghi hai bước, mơ hồ",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002363",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04362",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Cộng diện tích hình vuông và tam giác.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002364",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002365",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số tự nhiên trừ STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002366",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002367",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002370",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04346",
+  "chac": "cao",
+  "ly_do": "Diện tích ao tròn rồi nhân số cá: hình tròn có bước sau.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002371",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Hai bước nhân rồi trừ còn lại, mô tả 04338 mơ hồ",
+  "id2": "NDB04339",
+  "ly2": "Có phép nhân mỗi bộ hết"
+ },
+ {
+  "ma_cau": "T1050000002373",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "Giá trị của một chữ số",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002375",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "Mỗi chai 0,75 l, 6 chai: một phép nhân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002377",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "Rút về đơn vị, mức chảy như vậy",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002378",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "Số đo hai đơn vị sang STP một đơn vị",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002380",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002381",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính trừ hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002382",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002383",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002384",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Bảng điền, cho đáy và chiều cao cùng đơn vị, thay thẳng quy tắc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002386",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04347",
+  "chac": "cao",
+  "ly_do": "Một câu hỏi cả chu vi và diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002390",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính tiền thảm.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002392",
+  "cu1": "NDB02099",
+  "cu2": "NDB02101",
+  "id": "NDB04381",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Số lớn nhất trong nhóm lẫn phân số",
+  "id2": "NDB02101",
+  "ly2": "phải đổi và so cả nhóm"
+ },
+ {
+  "ma_cau": "T1050000002393",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04358",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi đếm số hình thang trong hình.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002394",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04366",
+  "chac": "cao",
+  "ly_do": "Số đo thập phân sang đơn vị khác",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002395",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền, tiền trả lại",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002396",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002397",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số tự nhiên trừ STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002398",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002399",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002404",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04344",
+  "chac": "cao",
+  "ly_do": "Bánh xe lăn 500 vòng, quãng đường = chu vi × số vòng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002405",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04351",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tam giác vuông, hai cạnh góc vuông là đáy và chiều cao.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002408",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04373",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến số tự nhiên gần nhất",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002410",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "Biểu thức STP không ngoặc, chia trước trừ sau",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002412",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04339",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04339 vừa] Mỗi chai 0,8 l, 5 chai: một phép nhân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002413",
+  "cu1": "NDB02141",
+  "cu2": null,
+  "id": "NDB04370",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] 8 km² 5 ha hai đơn vị → ha.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002414",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính cộng hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002415",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số tự nhiên trừ STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002416",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính tích hai STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002417",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia cho STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002419",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính phần trồng rau (cụm: 04340 đứng trước 04342).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002420",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Ba bước cộng trừ còn lại có đổi tấn; 04338 mơ hồ",
+  "id2": "NDB02115",
+  "ly2": "Không khớp rõ dạng tách nào"
+ },
+ {
+  "ma_cau": "T1050000002422",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "Số đo hai đơn vị sang STP một đơn vị",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002424",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền giá × số lượng",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002425",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "Biểu thức STP không ngoặc, chia nhân rồi cộng",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002426",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "Lời văn STP, 'như nhau', 'như thế': tìm giá trị một phần rồi nhân lên.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002427",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi 1 km² = … ha.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002428",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04341",
+  "chac": "vua",
+  "ly_do": "(e) số đo đáy, cao chỉ có trên hình ghép, đề không tả.",
+  "id2": "NDB04343",
+  "ly2": "Nếu coi như cho đủ hai đáy và chiều cao."
+ },
+ {
+  "ma_cau": "T1050000002429",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002430",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002431",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002432",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia số thập phân cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002436",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "cao",
+  "ly_do": "Hai đại lượng hơn kém nhau (nhẹ hơn), hỏi tổng; chỉ cộng trừ.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002437",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04333",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04389 vừa] Tính nhanh dãy chỉ cộng, ghép cặp số hạng được tổng tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002439",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04383",
+  "chac": "cao",
+  "ly_do": "Điền dấu giữa hai số thập phân trực tiếp (12,05 và 12,050).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002442",
+  "cu1": "NDB02099",
+  "cu2": "NDB02101",
+  "id": "NDB04381",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chọn số bé nhất trong nhóm 4 số, lẫn phân số.",
+  "id2": "NDB02101",
+  "ly2": "phải đổi và so cả nhóm"
+ },
+ {
+  "ma_cau": "T1050000002443",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04356",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi đường cao ứng với đáy BC.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002444",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04348",
+  "chac": "cao",
+  "ly_do": "Cho bán kính, hỏi chu vi; không lăn, không số vòng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002446",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002447",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002448",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002449",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia số thập phân cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002450",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04367",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Điền dấu so sánh nhiều ý các số đo diện tích.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002452",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính phần trồng rau.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002454",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "3 kg 45 g đổi thành số thập phân một đơn vị (kg).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002455",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04382",
+  "chac": "cao",
+  "ly_do": "Tìm chữ số thoả mãn một so sánh số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002456",
+  "cu1": "NDB02102",
+  "cu2": "NDB02115",
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Lời văn trừ hai số đo (còn lại) có đổi đơn vị; có thể là tính với số đo.",
+  "id2": "NDB04364",
+  "ly2": "Tính với số đo đại lượng rồi viết số thập phân theo m."
+ },
+ {
+  "ma_cau": "T1050000002459",
+  "cu1": "NDB02080",
+  "cu2": "NDB02102",
+  "id": "NDB02080",
+  "chac": "vua",
+  "ly_do": "lời văn tự nhiên nhân rồi đổi g sang kg",
+  "id2": "NDB04339",
+  "ly2": "Mỗi quả nặng 55 g, mười quả: một phép nhân rồi đổi sang kg."
+ },
+ {
+  "ma_cau": "T1050000002460",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho bán kính, hỏi diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002461",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002462",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002463",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002464",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia số thập phân cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002465",
+  "cu1": "NDB02149",
+  "cu2": "NDB02147",
+  "id": "NDB04353",
+  "chac": "vua",
+  "ly_do": "Hai ý khác hình: tam giác và hình thang, đều đổi đơn vị.",
+  "id2": "NDB04343",
+  "ly2": "Ý b hình thang cho đủ đáy, cao sau khi đổi đơn vị."
+ },
+ {
+  "ma_cau": "T1050000002466",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Tính tiền: giá × số lượng, tổng tiền, tiền còn lại (đồng).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002467",
+  "cu1": "NDB03616",
+  "cu2": "NDB02152",
+  "id": "NDB03616",
+  "chac": "vua",
+  "ly_do": "(d) 03616 có ⚠; HCN trừ hai hình tròn tô đậm",
+  "id2": "NDB04361",
+  "ly2": "HCN trừ hai hình tròn là hình lớn trừ hình nhỏ."
+ },
+ {
+  "ma_cau": "T1050000002470",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn số thập phân đến hàng phần trăm nêu rõ.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002471",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Hỏi phần còn lại nhưng bước đầu là nhân, không thuần cộng trừ.",
+  "id2": "NDB04339",
+  "ly2": "Có phép nhân 'mỗi chai' ở bước đầu."
+ },
+ {
+  "ma_cau": "T1050000002472",
+  "cu1": "NDB02110",
+  "cu2": "NDB02111",
+  "id": "NDB04329",
+  "chac": "vua",
+  "ly_do": "Có ngoặc; nhưng cặp 6,4+3,6 tròn dựng sẵn có thể là thuận tiện (luật chung 3).",
+  "id2": "NDB04333",
+  "ly2": "Cặp tổng tròn trong ngoặc, nhóm số hạng được số tròn."
+ },
+ {
+  "ma_cau": "T1050000002473",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "'như nhau', 'như thế': tìm một cuộn rồi nhân lên.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002474",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04355",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi đếm số hình tam giác trong hình.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002475",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04369",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04369 vừa] Chọn đơn vị thích hợp cho diện tích một xã.",
+  "id2": "NDB02143",
+  "ly2": "Phương án có dm², cm² theo Khác của 02141"
+ },
+ {
+  "ma_cau": "T1050000002476",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Giá tiền một mét × số mét, đơn vị đồng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002477",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002478",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002479",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002480",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia số thập phân cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002481",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04347",
+  "chac": "cao",
+  "ly_do": "Bảng điền cả chu vi và diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002482",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "'cùng loại': tìm giá 1 kg rồi nhân; có 'đồng' nhưng 04334 đứng trước trong cụm.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002483",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04353",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tam giác tính diện tích, đề bắt trả lời theo đơn vị khác (dm²).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002485",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04377",
+  "chac": "cao",
+  "ly_do": "Hỏi chữ số 9 thuộc hàng nào.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002487",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04352",
+  "chac": "cao",
+  "ly_do": "Diện tích tấm kính tam giác rồi tính tiền.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002488",
+  "cu1": "NDB02110",
+  "cu2": "NDB02114",
+  "id": "NDB04332",
+  "chac": "vua",
+  "ly_do": "Dựng sẵn 12,5×8=100 (luật chung 3) nhưng có thêm phép chia 100.",
+  "id2": "NDB04330",
+  "ly2": "Biểu thức không ngoặc nhân chia, tính theo thứ tự."
+ },
+ {
+  "ma_cau": "T1050000002489",
+  "cu1": "NDB02110",
+  "cu2": "NDB02101",
+  "id": "NDB04330",
+  "chac": "vua",
+  "ly_do": "Tính biểu thức không ngoặc rồi tìm số tự nhiên lớn nhất bé hơn kết quả.",
+  "id2": "NDB04382",
+  "ly2": "Phần cuối là tìm số tự nhiên thoả so sánh."
+ },
+ {
+  "ma_cau": "T1050000002490",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04359",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi chiều cao hình thang vuông.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002491",
+  "cu1": "NDB02115",
+  "cu2": "NDB02102",
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Lời văn cộng hai số đo có đổi 750 g ra kg.",
+  "id2": "NDB04364",
+  "ly2": "Giống tính với số đo đại lượng rồi viết số thập phân."
+ },
+ {
+  "ma_cau": "T1050000002492",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04348",
+  "chac": "cao",
+  "ly_do": "Cho đường kính, hỏi chu vi; không lăn, không số vòng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002493",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002494",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "cao",
+  "ly_do": "Số bị trừ là số tự nhiên 63, số trừ là số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002495",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002496",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia số thập phân cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002497",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04366",
+  "chac": "vua",
+  "ly_do": "Nối số đo tấn/tạ với kg, hai ý mỗi loại; hoà ⇒ dạng sau.",
+  "id2": "NDB04365",
+  "ly2": "Hai ý là số đo hai đơn vị đổi ra một đơn vị."
+ },
+ {
+  "ma_cau": "T1050000002499",
+  "cu1": "NDB02152",
+  "cu2": "NDB03616",
+  "id": "NDB04362",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hình vuông cộng nửa hình tròn, tính diện tích.",
+  "id2": "NDB03616",
+  "ly2": "Hình vẽ ghép nửa hình tròn"
+ },
+ {
+  "ma_cau": "T1050000002501",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04366",
+  "chac": "cao",
+  "ly_do": "350 g = … kg, đổi một đơn vị sang số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002503",
+  "cu1": "NDB02149",
+  "cu2": "NDB02152",
+  "id": "NDB04341",
+  "chac": "vua",
+  "ly_do": "(e) số đo chỉ có trên hình; hình thang gồm HCN + tam giác.",
+  "id2": "NDB04362",
+  "ly2": "Lời giải ghép hình chữ nhật cộng tam giác."
+ },
+ {
+  "ma_cau": "T1050000002504",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân, ghép 2,5×4 tròn; lời giải nhóm thừa số.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002506",
+  "cu1": "NDB02080",
+  "cu2": "NDB02102",
+  "id": "NDB02080",
+  "chac": "vua",
+  "ly_do": "lời văn tự nhiên nhân rồi đổi ml sang l",
+  "id2": "NDB04339",
+  "ly2": "Mỗi hộp 180 ml, năm hộp: một phép nhân rồi đổi sang l."
+ },
+ {
+  "ma_cau": "T1050000002507",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "vua",
+  "ly_do": "Đ/S hai ý cùng tính tiền; luật nhiều ý C#13 chưa chốt (c).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002508",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002509",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002510",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002511",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia số thập phân cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002514",
+  "cu1": "NDB02152",
+  "cu2": "NDB03616",
+  "id": "NDB04361",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04361 vừa] Bồn cỏ trừ bể nước ở giữa, phần còn lại.",
+  "id2": "NDB03616",
+  "ly2": "Phần tô trong hình tròn"
+ },
+ {
+  "ma_cau": "T1050000002518",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn số thập phân đến hàng phần mười nêu rõ.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002519",
+  "cu1": "NDB02080",
+  "cu2": "NDB02102",
+  "id": "NDB02080",
+  "chac": "vua",
+  "ly_do": "lời văn nhân STN rồi đổi kg→tấn STP",
+  "id2": "NDB04339",
+  "ly2": "Mỗi bao 45 kg, tám bao: một phép nhân rồi đổi sang tấn."
+ },
+ {
+  "ma_cau": "T1050000002520",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân, ghép 0,5×20 tròn; lời giải nhóm thừa số.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002521",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "Chọn số bé nhất trong nhóm 4 số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002522",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi 5 ha ra m².",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002523",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "Giá tiền một ki-lô-gam × số ki-lô-gam, đơn vị đồng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002524",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002525",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002526",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002527",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia số thập phân cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002530",
+  "cu1": "NDB02671",
+  "cu2": "NDB02115",
+  "id": "NDB02671",
+  "chac": "vua",
+  "ly_do": "trung bình cộng lời văn, đổi cm; (⚠ 02671 chưa có ví dụ, tối đa vua)",
+  "id2": "NDB04335",
+  "ly2": "Có 'trung bình'; nhưng sổ 02115 đẩy trung bình cộng sang 02671 (⚠, C#3 chưa chốt)."
+ },
+ {
+  "ma_cau": "T1050000002532",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "7 km 50 m đổi thành số thập phân một đơn vị km.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002534",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "Một phép chia đều: 1,8 l chia mỗi cốc 0,3 l.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002537",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04356",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi đường cao ứng với đáy BC.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002538",
+  "cu1": "NDB02141",
+  "cu2": null,
+  "id": "NDB04370",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] 2 ha 50 m² hai đơn vị → m².",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002539",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002540",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính phép trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002541",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002542",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính chia số thập phân cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002545",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04361",
+  "chac": "vua",
+  "ly_do": "(e) vị trí E trên AB chỉ có trên hình; hỏi phần bìa còn lại.",
+  "id2": "NDB04350",
+  "ly2": "Tam giác nằm trong hình chữ nhật."
+ },
+ {
+  "ma_cau": "T1050000002546",
+  "cu1": "NDB02115",
+  "cu2": "NDB02102",
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "Lời văn trừ hai khối lượng (còn lại) có đổi đơn vị.",
+  "id2": "NDB04364",
+  "ly2": "Tính với số đo đại lượng có đổi tấn, kg."
+ },
+ {
+  "ma_cau": "T1050000002548",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04366",
+  "chac": "cao",
+  "ly_do": "1254 m = … km, đổi một đơn vị sang số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002549",
+  "cu1": "NDB02104",
+  "cu2": "NDB02099",
+  "id": "NDB04373",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] \"số tự nhiên gần nhất\" làm tròn trực tiếp",
+  "id2": "NDB02099",
+  "ly2": "so sánh khoảng cách tới 19 và 20"
+ },
+ {
+  "ma_cau": "T1050000002550",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "giá × số lượng, đơn vị đồng",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002551",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "a×101−a: thừa số chung 3,6",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002552",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "chọn số lớn nhất trong 4 số lẫn phân số",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002553",
+  "cu1": "NDB02115",
+  "cu2": "NDB02102",
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "đổi ml rồi trừ, lời văn; hai bước còn lại; chưa chắc dạng tách",
+  "id2": "NDB04364",
+  "ly2": "đổi số đo rồi tính trừ, đích số thập phân"
+ },
+ {
+  "ma_cau": "T1050000002554",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi m² → km², một đơn vị.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002555",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04341",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi diện tích hình thang đọc số đo từ hình vẽ.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002556",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002557",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002558",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002559",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002560",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "biểu thức không ngoặc, nhân trước trừ sau",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002561",
+  "cu1": "NDB02110",
+  "cu2": "NDB02111",
+  "id": "NDB04329",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04329 vừa] biểu thức có ngoặc",
+  "id2": "NDB02111",
+  "ly2": "có thể xét cặp tổng tròn"
+ },
+ {
+  "ma_cau": "T1050000002562",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04352",
+  "chac": "cao",
+  "ly_do": "Diện tích tam giác rồi tính sản lượng ngô.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002565",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04380",
+  "chac": "cao",
+  "ly_do": "viết số từ cách đọc",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002567",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04339",
+  "chac": "cao",
+  "ly_do": "chia đều, một phép chia 50:2,5",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002568",
+  "cu1": "NDB02110",
+  "cu2": "NDB02111",
+  "id": "NDB04329",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04329 vừa] biểu thức có ngoặc",
+  "id2": "NDB02111",
+  "ly2": "ngoặc dựng sẵn cặp tròn"
+ },
+ {
+  "ma_cau": "T1050000002569",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "chỉ nhân, cặp 12,5×0,8 tròn (luật chung 3)",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002570",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04359",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi đoạn là chiều cao hình thang.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002571",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi 400 ha ra km².",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002572",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "vua",
+  "ly_do": "Đ/S 2 ý cùng tính tiền; (c) luật bài nhiều ý C#13 chưa chốt",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002573",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002574",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "vua",
+  "ly_do": "STN − STP khớp 04320 nhưng cũng \"trừ hai số thập phân\" 04319 đứng trước",
+  "id2": "NDB04319",
+  "ly2": "sổ xếp 04319 trước 04320 trong cụm"
+ },
+ {
+  "ma_cau": "T1050000002575",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002576",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002577",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04343",
+  "chac": "cao",
+  "ly_do": "Bảng điền hình thang cho đủ hai đáy và chiều cao.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002578",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04336",
+  "chac": "cao",
+  "ly_do": "tiền nhập, bán, lãi; đơn vị đồng",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002579",
+  "cu1": "NDB02147",
+  "cu2": "NDB02152",
+  "id": "NDB04350",
+  "chac": "vua",
+  "ly_do": "(e) kích thước chỉ có trên hình; tam giác là nửa hình chữ nhật.",
+  "id2": "NDB04353",
+  "ly2": "Đáp số yêu cầu đổi sang dm²."
+ },
+ {
+  "ma_cau": "T1050000002581",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04379",
+  "chac": "cao",
+  "ly_do": "đọc số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002583",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04352",
+  "chac": "cao",
+  "ly_do": "Diện tích tam giác rồi tính phần trồng cây.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002585",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "thùng như nhau, rút về đơn vị",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002586",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04338",
+  "chac": "vua",
+  "ly_do": "nhân rồi trừ \"còn lại\"; chưa rõ hai bước cộng trừ hay một phép nhân",
+  "id2": "NDB04339",
+  "ly2": "mỗi gáo 1,5 l, nhân"
+ },
+ {
+  "ma_cau": "T1050000002587",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04369",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04369 vừa] Chọn đơn vị thích hợp cho diện tích sân vận động.",
+  "id2": "NDB02143",
+  "ly2": "Phương án có dm², cm² theo Khác của 02141"
+ },
+ {
+  "ma_cau": "T1050000002589",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002590",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002591",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002592",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002595",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Cho đáy EG và đường cao DK, thay thẳng quy tắc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002597",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04378",
+  "chac": "cao",
+  "ly_do": "viết số từ cấu tạo hàng",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002598",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04382",
+  "chac": "vua",
+  "ly_do": "chọn số bé hơn 3,07 trong 4 số; không hẳn tìm chữ số",
+  "id2": "NDB04381",
+  "ly2": "chọn số trong nhóm 4 số"
+ },
+ {
+  "ma_cau": "T1050000002599",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi 0,6 ha ra m².",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002601",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "hộp như nhau, rút về đơn vị",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002602",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04370",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] 2 km² 30 ha hai đơn vị → ha.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002603",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04362",
+  "chac": "vua",
+  "ly_do": "(e) số đo chỉ có trên hình; hình chữ nhật cộng tam giác.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002604",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002605",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002606",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002607",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002608",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "biểu thức không ngoặc",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002609",
+  "cu1": "NDB02110",
+  "cu2": "NDB02111",
+  "id": "NDB04329",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] biểu thức có ngoặc",
+  "id2": "NDB02111",
+  "ly2": "có thể xét cặp tổng tròn"
+ },
+ {
+  "ma_cau": "T1050000002610",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04346",
+  "chac": "cao",
+  "ly_do": "Diện tích vườn tròn rồi tính tiền cây giống.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002611",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04350",
+  "chac": "vua",
+  "ly_do": "(e) số đo chỉ có trên hình; tam giác nằm trong hình thang.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002614",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho bán kính, hỏi diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002615",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04353",
+  "chac": "cao",
+  "ly_do": "Đáy cm, chiều cao mm: khác đơn vị.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002616",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04343",
+  "chac": "cao",
+  "ly_do": "Cho đủ hai đáy và chiều cao, thay thẳng quy tắc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002618",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "Đ/S nhiều ý số đo, lẫn diện tích và thời gian (NCD00235); C#13 chưa chốt",
+  "id2": "NDB04365",
+  "ly2": "hai ý đổi số đo hai đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002619",
+  "cu1": "NDB02152",
+  "cu2": "NDB03616",
+  "id": "NDB04361",
+  "chac": "vua",
+  "ly_do": "(c) C #5: tô đậm vs lời văn chưa chốt.",
+  "id2": "NDB03616",
+  "ly2": "Phần tô đậm trong hình có hình tròn."
+ },
+ {
+  "ma_cau": "T1050000002620",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002621",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002622",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002623",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04326",
+  "chac": "cao",
+  "ly_do": "đặt tính chia STP cho STN",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002624",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính sản lượng rau (04340 đứng trước 04342).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002626",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho bán kính, hỏi diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002627",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Cho đáy và chiều cao, thay thẳng quy tắc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002628",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04343",
+  "chac": "cao",
+  "ly_do": "Cho đủ hai đáy và chiều cao.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002630",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "Đ/S nhiều ý số đo, lẫn diện tích và thời gian (NCD00235); C#13 chưa chốt",
+  "id2": "NDB04365",
+  "ly2": "hai ý đổi số đo hai đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002631",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04377",
+  "chac": "cao",
+  "ly_do": "chữ số thuộc hàng nào",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002632",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002633",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002634",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002635",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04327",
+  "chac": "vua",
+  "ly_do": "STN : STN ra thương thập phân khớp 04327 nhưng cũng \"số chia STN\" 04326 đứng trước",
+  "id2": "NDB04326",
+  "ly2": "sổ xếp 04326 trước 04327 trong cụm"
+ },
+ {
+  "ma_cau": "T1050000002636",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "biểu thức không ngoặc",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002637",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "biểu thức không ngoặc",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002638",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính sản lượng rau.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002639",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04378",
+  "chac": "cao",
+  "ly_do": "viết số từ cấu tạo hàng",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002641",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "chọn số lớn nhất trong 4 số",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002642",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Cho đáy và chiều cao cùng đơn vị.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002645",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04343",
+  "chac": "cao",
+  "ly_do": "Cho đủ hai đáy và chiều cao.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002647",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002648",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002649",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002650",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002651",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "Đ/S nhiều ý số đo, lẫn diện tích và thời gian (NCD00235); C#13 chưa chốt",
+  "id2": "NDB04365",
+  "ly2": "ý đổi số đo hai đơn vị"
+ },
+ {
+  "ma_cau": "T1050000002652",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính sản lượng rau theo tấn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002653",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "thừa số chung 9,3",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002654",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "chỉ nhân, cặp 0,04×25 tròn",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002655",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04377",
+  "chac": "cao",
+  "ly_do": "chữ số thuộc hàng nào",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002657",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04382",
+  "chac": "cao",
+  "ly_do": "tìm chữ số x thoả so sánh",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002658",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "cao",
+  "ly_do": "\"cùng loại\", rút về đơn vị giá 1 m",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002660",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho đường kính, hỏi diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002661",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Cho đáy 10 và chiều cao 6, thay thẳng quy tắc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002663",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "điền dấu hai ý số đo, ý a diện tích (NCD00235); C#13 chưa chốt",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002664",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "đặt tính cộng hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002665",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "đặt tính trừ hai số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002666",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "đặt tính nhân STP × STP",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002667",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "đặt tính chia cho số thập phân",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002668",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04361",
+  "chac": "vua",
+  "ly_do": "Hình thang khoét ao tròn, phần còn lại; đáy cho gián tiếp, ranh giới 02149/02152 mơ hồ.",
+  "id2": "NDB04340",
+  "ly2": "Diện tích hình thang rồi tính phần đất còn lại."
+ },
+ {
+  "ma_cau": "T1050000002669",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "giá trị của một chữ số",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002670",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "chọn số lớn nhất trong 4 số",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002673",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Cho đáy và chiều cao cùng đơn vị.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002674",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04345",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chu vi nửa hình tròn, cộng thêm đường kính.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002675",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "Đ/S bốn ý so sánh số đo; lẫn diện tích, thời gian (NCD00235); C#13 chưa chốt.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002676",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04356",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Yêu cầu vẽ đường cao ứng với đáy.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002677",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính, phép cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002678",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính rồi tính, phép trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002679",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính, nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002680",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính, chia cho số chia là số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002681",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04330",
+  "chac": "cao",
+  "ly_do": "Biểu thức số thập phân không ngoặc, cộng chia nhân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002682",
+  "cu1": "NDB02110",
+  "cu2": null,
+  "id": "NDB04329",
+  "chac": "cao",
+  "ly_do": "Biểu thức số thập phân có dấu ngoặc đơn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002683",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính phần đất trồng rau.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002685",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04378",
+  "chac": "cao",
+  "ly_do": "Viết số thập phân từ cấu tạo hàng (chục, phần mười, phần nghìn).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002686",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "Hỏi giá trị của một chữ số trong số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002687",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần mười nêu rõ hàng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002688",
+  "cu1": "NDB02114",
+  "cu2": "NDB02109",
+  "id": "NDB02114",
+  "chac": "vua",
+  "ly_do": "tìm số chia, kết quả ÷0,01; (c) C#12 chưa chốt",
+  "id2": "NDB04316",
+  "ly2": "Ô trống trong phép chia số thập phân, vế phải là một số."
+ },
+ {
+  "ma_cau": "T1050000002689",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "Chọn số lớn nhất trong nhóm 5 số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002690",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04343",
+  "chac": "cao",
+  "ly_do": "Cho đủ hai đáy và chiều cao.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002693",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính, cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002694",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính, trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002695",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính, nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002696",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính, chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002697",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04366",
+  "chac": "vua",
+  "ly_do": "Hai ý: ha→m² (một tên đơn vị diện tích, NCD00235) và kg→tấn (04366); ý rải hai chủ đề.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002698",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính sản lượng thóc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002699",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "Hỏi giá trị của chữ số 4 trong số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002702",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04344",
+  "chac": "cao",
+  "ly_do": "Bánh xe lăn 10 vòng, tính quãng đường.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002703",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04342",
+  "chac": "cao",
+  "ly_do": "Đáy bé cho qua 3/4 đáy lớn, hỏi diện tích.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002704",
+  "cu1": "NDB02113",
+  "cu2": "NDB02108",
+  "id": "NDB02113",
+  "chac": "vua",
+  "ly_do": "tìm thừa số, kết quả ×100; (c) C#12 chưa chốt",
+  "id2": "NDB04316",
+  "ly2": "Ô trống trong phép nhân số thập phân, vế phải là một số."
+ },
+ {
+  "ma_cau": "T1050000002707",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính, cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002708",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính, trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002709",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính, nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002710",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính, chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002711",
+  "cu1": "NDB02102",
+  "cu2": "NDB02103",
+  "id": "NDB04366",
+  "chac": "vua",
+  "ly_do": "Bốn ý rải: km→m, tấn kg→tấn, l→l ml, ha→m² (diện tích, NCD00235); C#13 chưa chốt.",
+  "id2": "NDB04365",
+  "ly2": "Ý b là số đo hai đơn vị sang một đơn vị."
+ },
+ {
+  "ma_cau": "T1050000002712",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính phần trồng cam.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002713",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04332",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân, ghép 2,5 × 4 ra số tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002714",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04331",
+  "chac": "cao",
+  "ly_do": "Đặt thừa số chung 32,5 (cả thương chia 100 đổi về nhân).",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002715",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "Hỏi giá trị chữ số 4 trong số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002716",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần trăm nêu rõ hàng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002717",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "Chọn số lớn nhất trong nhóm số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002719",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04365",
+  "chac": "cao",
+  "ly_do": "Số đo hai đơn vị (tấn kg) sang số thập phân một đơn vị.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002720",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04348",
+  "chac": "cao",
+  "ly_do": "Cho đường kính, hỏi chu vi hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002722",
+  "cu1": "NDB02103",
+  "cu2": "NDB02102",
+  "id": "NDB02103",
+  "chac": "vua",
+  "ly_do": "Ý b hai tên đơn vị diện tích ra STP (02103); ý a 02102 hoà; ý c,d diện tích ở NCD00235.",
+  "id2": "NDB04363",
+  "ly2": "Đ/S bốn ý đẳng thức số đo, có diện tích hai đơn vị; C#13 chưa chốt."
+ },
+ {
+  "ma_cau": "T1050000002723",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính, cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002724",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính, trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002725",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính, nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002726",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính, chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002729",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04380",
+  "chac": "cao",
+  "ly_do": "Viết số thập phân từ cách đọc bằng lời.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002732",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Cho đáy và chiều cao cùng đơn vị.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002735",
+  "cu1": "NDB02109",
+  "cu2": "NDB02108",
+  "id": "NDB04316",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hai ý tìm x phép nhân, chia số thập phân, vế phải là số.",
+  "id2": "NDB02108",
+  "ly2": "ý a thừa số chưa biết"
+ },
+ {
+  "ma_cau": "T1050000002736",
+  "cu1": "NDB03616",
+  "cu2": "NDB02152",
+  "id": "NDB03616",
+  "chac": "vua",
+  "ly_do": "(d)(e) 03616 có ⚠; hình vuông trừ hình tròn, vị trí hình tròn chỉ trên hình",
+  "id2": "NDB04361",
+  "ly2": "(c) C #5: tô đậm vs lời văn chưa chốt; có hình."
+ },
+ {
+  "ma_cau": "T1050000002737",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính, cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002738",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04320",
+  "chac": "vua",
+  "ly_do": "[kiểm mù: NDB04320 vừa] Số tự nhiên 90 trừ số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002739",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính, chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002740",
+  "cu1": "NDB02110",
+  "cu2": "NDB02107",
+  "id": "NDB04317",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tìm x mà vế phải là biểu thức 50,5 - 20,5.",
+  "id2": "NDB02107",
+  "ly2": "một phép cộng nếu tính vế phải riêng"
+ },
+ {
+  "ma_cau": "T1050000002741",
+  "cu1": "NDB02110",
+  "cu2": "NDB02109",
+  "id": "NDB04317",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tìm x mà vế phải là biểu thức 4,2 × 3.",
+  "id2": "NDB02109",
+  "ly2": "phép chia STP"
+ },
+ {
+  "ma_cau": "T1050000002742",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04340",
+  "chac": "vua",
+  "ly_do": "Ghi chú đề bị cắt lề; dữ kiện hiệu hai đáy thừa; nghi đề.",
+  "id2": "NDB04342",
+  "ly2": "Chiều cao cho gián tiếp qua trung bình cộng hai đáy."
+ },
+ {
+  "ma_cau": "T1050000002744",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04378",
+  "chac": "cao",
+  "ly_do": "Viết số thập phân từ cấu tạo hàng bằng lời.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002748",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho bán kính, hỏi diện tích hình tròn.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002749",
+  "cu1": "NDB02114",
+  "cu2": "NDB02104",
+  "id": "NDB02114",
+  "chac": "vua",
+  "ly_do": "ý rải 02099, 02098, 02104, 02114 mỗi dạng một ý; hoà ⇒ dạng sau",
+  "id2": "NDB04383",
+  "ly2": "Ý a là so sánh trực tiếp hai số thập phân."
+ },
+ {
+  "ma_cau": "T1050000002751",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính, cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002752",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính, trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002753",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính, nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002755",
+  "cu1": "NDB02103",
+  "cu2": "NDB02102",
+  "id": "NDB02103",
+  "chac": "vua",
+  "ly_do": "ý a,b,d diện tích hai tên; ý c đổi khối lượng",
+  "id2": "NDB04366",
+  "ly2": "Ý c là số đo thập phân sang đơn vị khác."
+ },
+ {
+  "ma_cau": "T1050000002756",
+  "cu1": "NDB02152",
+  "cu2": null,
+  "id": "NDB04361",
+  "chac": "cao",
+  "ly_do": "Sân hình chữ nhật trừ bồn hoa tròn, phần còn lại.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002757",
+  "cu1": "NDB02111",
+  "cu2": null,
+  "id": "NDB04333",
+  "chac": "vua",
+  "ly_do": "Ghép cặp số hạng tổng tròn nhưng có thêm phép chia 0,9; không khớp hẳn dạng tách.",
+  "id2": "NDB02111",
+  "ly2": "Không khớp rõ dạng tách nào, có thể giữ dạng cũ."
+ },
+ {
+  "ma_cau": "T1050000002758",
+  "cu1": "NDB02106",
+  "cu2": null,
+  "id": "NDB04376",
+  "chac": "cao",
+  "ly_do": "Hỏi giá trị chữ số 9 trong số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002759",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "Chọn số lớn nhất trong nhóm số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002762",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Cho đáy 10 và chiều cao 6, thay thẳng quy tắc.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002763",
+  "cu1": "NDB02102",
+  "cu2": null,
+  "id": "NDB04363",
+  "chac": "vua",
+  "ly_do": "Đ/S bốn ý đổi số đo, có ý giờ→phút (NCD00235); C#13 chưa chốt.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002765",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04318",
+  "chac": "cao",
+  "ly_do": "Đặt tính, cộng hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002766",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04319",
+  "chac": "cao",
+  "ly_do": "Đặt tính, trừ hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002767",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính, nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002768",
+  "cu1": "NDB02115",
+  "cu2": null,
+  "id": "NDB04334",
+  "chac": "vua",
+  "ly_do": "Lời văn 'cùng loại', giá một lượng rồi nhân lên; cũng khớp tính tiền, cụm ưu tiên 04334.",
+  "id2": "NDB04336",
+  "ly2": "Có đơn vị đồng, tính tiền thừa."
+ },
+ {
+  "ma_cau": "T1050000002769",
+  "cu1": "NDB02149",
+  "cu2": "NDB02152",
+  "id": "NDB04341",
+  "chac": "vua",
+  "ly_do": "(e) số đo chỉ có trên hình; hai ý: diện tích rồi phần mở rộng.",
+  "id2": "NDB04361",
+  "ly2": "Ý b là hình chữ nhật lớn trừ hình thang."
+ },
+ {
+  "ma_cau": "T1050000002770",
+  "cu1": "NDB02100",
+  "cu2": null,
+  "id": "NDB04380",
+  "chac": "cao",
+  "ly_do": "Viết số thập phân từ cách đọc bằng lời.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002771",
+  "cu1": "NDB02099",
+  "cu2": null,
+  "id": "NDB04381",
+  "chac": "cao",
+  "ly_do": "Chọn số lớn nhất trong nhóm số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002772",
+  "cu1": "NDB02104",
+  "cu2": null,
+  "id": "NDB04374",
+  "chac": "cao",
+  "ly_do": "Làm tròn đến hàng phần mười nêu rõ hàng.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002773",
+  "cu1": "NDB02141",
+  "cu2": "NDB02143",
+  "id": "NDB04371",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đổi 2 km² = … ha.",
+  "id2": "NDB02143",
+  "ly2": "nhãn người: câu chỉ km²/ha/m² đều ở 02143, mô tả bản đồ nói 02141 — chờ Thùy"
+ },
+ {
+  "ma_cau": "T1050000002776",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Phân loại tam giác theo góc/cạnh của đồ vật; không đếm, không đường cao.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002777",
+  "cu1": "NDB02102",
+  "cu2": "NDB02103",
+  "id": "NDB04365",
+  "chac": "vua",
+  "ly_do": "Bốn ý rải: tấn kg→tấn, m² dm²→m², ha→km² (NCD00235), g→kg g; C#13 chưa chốt.",
+  "id2": "NDB02103",
+  "ly2": "Ý b là số đo diện tích hai tên đơn vị."
+ },
+ {
+  "ma_cau": "T1050000002778",
+  "cu1": "NDB02108",
+  "cu2": null,
+  "id": "NDB04322",
+  "chac": "cao",
+  "ly_do": "Đặt tính, nhân hai số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002779",
+  "cu1": "NDB02109",
+  "cu2": null,
+  "id": "NDB04325",
+  "chac": "cao",
+  "ly_do": "Đặt tính, chia cho số thập phân.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002782",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chọn hình nào là tam giác vuông.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002783",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chọn hình nào là tam giác vuông.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002784",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chọn hình nào là tam giác vuông.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002785",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04358",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hỏi trong hình có bao nhiêu hình thang.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002786",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04360",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hình nào là hình thang.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002787",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04360",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hình nào là hình thang.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002788",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04360",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Hình nào là hình thang.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002789",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chọn hình nào là tam giác tù.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002790",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chọn hình nào là tam giác tù.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002791",
+  "cu1": "NDB02107",
+  "cu2": null,
+  "id": "NDB04393",
+  "chac": "vua",
+  "ly_do": "(e) đề không có phép tính, phụ thuộc hình; lời giải cho thấy điền chữ số phép trừ cột.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002792",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Chọn hình nào là tam giác đều.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T1050000002794",
+  "cu1": "NDB02149",
+  "cu2": null,
+  "id": "NDB04341",
+  "chac": "vua",
+  "ly_do": "(e) Diện tích hai hình thang, số đo đọc từ hình mà đề không tả; thêm ý hiệu.",
+  "id2": "NDB04343",
+  "ly2": "Lời giải thay thẳng hai đáy và chiều cao vào quy tắc."
+ },
+ {
+  "ma_cau": "T1050000002795",
+  "cu1": "NDB02147",
+  "cu2": null,
+  "id": "NDB04351",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Tam giác vuông, hai cạnh góc vuông là đáy và chiều cao; đứng trước 04353/04354 trong cụm.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T105000000633",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04360",
+  "chac": "vua",
+  "ly_do": "Nhận diện hình thang vuông bằng ê ke; không khớp rõ mẫu 04360.",
+  "id2": "NDB02148",
+  "ly2": "Không khớp dạng tách nào, giữ dạng cũ (hình thang vuông kiểm bằng ê ke)."
+ },
+ {
+  "ma_cau": "T105000000677",
+  "cu1": "NDB02148",
+  "cu2": null,
+  "id": "NDB04360",
+  "chac": "vua",
+  "ly_do": "Tìm miếng hình thang trong ba hình ghép; gần mẫu nhận diện nhưng bối cảnh hình ghép, hình không tả.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T105000000682",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "[lượt trước chỉ mức vừa] Đồ vật dạng tam giác gì: đều, nhọn, tù, vuông.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T105000000703",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04355",
+  "chac": "vua",
+  "ly_do": "(f) Hai ý: chỉ ra các tam giác, rồi phân loại tô màu.",
+  "id2": "NDB04357",
+  "ly2": "Ý b phân loại nhọn, vuông, tù, đều."
+ },
+ {
+  "ma_cau": "T105000000732",
+  "cu1": "NDB02146",
+  "cu2": null,
+  "id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "Chọn tam giác vuông trong hình, nhưng thiếu ý a và hình không tả.",
+  "id2": null,
+  "ly2": null
+ },
+ {
+  "ma_cau": "T105000000753",
+  "cu1": "NDB02151",
+  "cu2": null,
+  "id": "NDB04345",
+  "chac": "vua",
+  "ly_do": "(c) Chu vi đường ghép nửa đường tròn, C#4 chưa chốt.",
+  "id2": "NDB02151",
+  "ly2": "Không hẳn là nửa hình tròn đơn; giữ dạng cũ."
+ }
+]

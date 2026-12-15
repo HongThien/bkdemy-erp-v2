@@ -1,0 +1,284 @@
+[
+ {
+  "ma_cau": "T1050000001963",
+  "loai": "trac_nghiem",
+  "de": "Tìm số thích hợp để điền vào chỗ chấm:\n$85200\\ ha$ = … $km^2$",
+  "lua_chon": [
+   "$852$",
+   "$85,2$",
+   "$8,52$",
+   "$8520$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Đổi: $1\\ km^2=100\\ ha$ nên $1\\ ha=0,01\\ km^2$.\n\n$85200\\ ha=85200\\times 0,01=852\\ (km^2)$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002030",
+  "loai": "trac_nghiem",
+  "de": "Một khu đất hình chữ nhật có diện tích là $0,05\\ km^2$. Diện tích khu đất đó đổi ra đơn vị ha (héc-ta) là:",
+  "lua_chon": [
+   "$0,5\\ ha$",
+   "$5\\ ha$",
+   "$50\\ ha$",
+   "$500\\ ha$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $1\\ km^2=100\\ ha$\n\n$0,05\\ km^2=0,05\\times 100=5\\ (ha)$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002048",
+  "loai": "trac_nghiem",
+  "de": "Số thích hợp điền vào chỗ chấm là:\n$34,8\\ ha \\times 5$ = … $km^2$",
+  "lua_chon": [
+   "$1,74$",
+   "$17,4$",
+   "$174$",
+   "$0,174$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "$34,8\\ ha\\times 5=174\\ ha$\n\nĐổi: $100\\ ha=1\\ km^2$ nên $174\\ ha=1,74\\ km^2$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002065",
+  "loai": "trac_nghiem",
+  "de": "Số thích hợp điền vào chỗ chấm là:\n$0,3402\\ km^2 + 28,6\\ ha$ = … $ha$",
+  "lua_chon": [
+   "$62,62$",
+   "$62,623$",
+   "$62,02$",
+   "$62,3402$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Đổi: $0,3402\\ km^2=34,02\\ ha$.\n\n$34,02+28,6=62,62\\ (ha)$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002081",
+  "loai": "trac_nghiem",
+  "de": "Một nông trường trồng cà phê có diện tích là $4,8\\ km^2$. Hỏi diện tích nông trường đó bằng bao nhiêu héc-ta ($ha$)?",
+  "lua_chon": [
+   "$48\\ ha$",
+   "$480\\ ha$",
+   "$4800\\ ha$",
+   "$48000\\ ha$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $1\\ km^2=100\\ ha$.\n\n$4,8\\ km^2=4,8\\times 100=480\\ ha$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002131",
+  "loai": "trac_nghiem",
+  "de": "$5\\ km^2$ = … ha. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$50$",
+   "$5000$",
+   "$500$",
+   "$50000$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Đổi: $1\\ km^2 = 100\\ ha$\n\n$5\\ km^2 = 5 \\times 100 = 500\\ ha$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002169",
+  "loai": "tu_luan",
+  "de": "Tính: $6\\ km^2 - 250\\ ha$ = … ha",
+  "loi_giai": "Đổi: $6\\ km^2 = 600\\ ha$\n\n$6\\ km^2 - 250\\ ha = 600 - 250 = 350\\ ha$\n\nVậy số cần điền là $350$."
+ },
+ {
+  "ma_cau": "T1050000002171",
+  "loai": "tu_luan",
+  "de": "Tính: $3\\ ha\\ 600\\ m^2 : 4$ = … $m^2$",
+  "loi_giai": "Đổi: $3\\ ha\\ 600\\ m^2 = 30000 + 600 = 30600\\ m^2$\n\n$3\\ ha\\ 600\\ m^2 : 4 = 30600 : 4 = 7650\\ m^2$\n\nVậy số cần điền là $7650$."
+ },
+ {
+  "ma_cau": "T1050000002230",
+  "loai": "trac_nghiem",
+  "de": "Vườn quốc gia Cúc Phương có diện tích khoảng $222\\ km^2$. Số đo đó bằng:",
+  "lua_chon": [
+   "$2220$ ha",
+   "$22200$ ha",
+   "$222000$ ha",
+   "$222$ ha"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $1\\ km^2=100$ ha.\n\n$222\\ km^2=222\\times 100=22200$ ha\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002247",
+  "loai": "trac_nghiem",
+  "de": "$4$ ha $25\\ m^2$ = … $m^2$. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$425$",
+   "$4025$",
+   "$40025$",
+   "$400025$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Đổi: $1$ ha $=10000\\ m^2$.\n\n$4$ ha $=40000\\ m^2$\n\n$4$ ha $25\\ m^2=40000+25=40025\\ (m^2)$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002285",
+  "loai": "tu_luan",
+  "de": "Tính: $4,5\\ km^2 + 75\\ ha$ = … $km^2$",
+  "loi_giai": "Đổi: $75$ ha $=0,75\\ km^2$ (vì $1\\ km^2=100$ ha).\n\n$4,5\\ km^2+75\\ ha=4,5+0,75=5,25\\ (km^2)$\n\nVậy kết quả là $5,25\\ km^2$."
+ },
+ {
+  "ma_cau": "T1050000002286",
+  "loai": "tu_luan",
+  "de": "Tính: $2\\ ha\\ 500\\ m^2 \\times 3$ = … $m^2$",
+  "loi_giai": "Đổi: $2$ ha $500\\ m^2=20000+500=20500\\ (m^2)$.\n\n$20500\\times 3=61500\\ (m^2)$\n\nVậy kết quả là $61500\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002320",
+  "loai": "tu_luan",
+  "de": "Nối mỗi số đo ở cột A với số đo bằng nó ở cột B:\nCột A: $5\\ km^2$; $5$ ha; $0,5$ ha; $50$ ha\nCột B: $50000\\ m^2$; $0,5\\ km^2$; $500$ ha; $5000\\ m^2$",
+  "loi_giai": "Đổi: $1\\ km^2=100$ ha; $1$ ha $=10000\\ m^2$.\n\n$5\\ km^2=5\\times 100=500$ ha nên nối $5\\ km^2$ với $500$ ha.\n\n$5$ ha $=5\\times 10000=50000\\ m^2$ nên nối $5$ ha với $50000\\ m^2$.\n\n$0,5$ ha $=0,5\\times 10000=5000\\ m^2$ nên nối $0,5$ ha với $5000\\ m^2$.\n\n$50$ ha $=50:100=0,5\\ km^2$ nên nối $50$ ha với $0,5\\ km^2$.\n\nVậy: $5\\ km^2$ nối $500$ ha; $5$ ha nối $50000\\ m^2$; $0,5$ ha nối $5000\\ m^2$; $50$ ha nối $0,5\\ km^2$."
+ },
+ {
+  "ma_cau": "T1050000002331",
+  "loai": "trac_nghiem",
+  "de": "Một thửa ruộng có diện tích $2,5$ ha. Diện tích đó bằng:",
+  "lua_chon": [
+   "$250\\ m^2$",
+   "$2500\\ m^2$",
+   "$250000\\ m^2$",
+   "$25000\\ m^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "$1$ ha $= 10000\\ m^2$ nên $2,5$ ha $= 2,5 \\times 10000 = 25000\\ m^2$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002413",
+  "loai": "tu_luan",
+  "de": "Viết số thích hợp vào chỗ chấm:\n$8\\ km^2\\ 5\\ ha =$ … ha",
+  "loi_giai": "$1\\ km^2 = 100$ ha nên $8\\ km^2 = 800$ ha.\n\n$8\\ km^2\\ 5\\ ha = 800 + 5 = 805$ ha.\n\nSố cần điền là $805$."
+ },
+ {
+  "ma_cau": "T1050000002427",
+  "loai": "trac_nghiem",
+  "de": "$1\\ km^2 =$ … ha. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$10$",
+   "$100$",
+   "$1000$",
+   "$10000$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "$1\\ km^2=100\\ ha$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002450",
+  "loai": "tu_luan",
+  "de": "Điền dấu $>$, $<$, $=$ thích hợp vào chỗ chấm:\na) $3\\ km^2$ … $290\\ ha$\nb) $7500\\ m^2$ … $0,75\\ ha$\nc) $2\\ km^2\\ 5\\ ha$ … $250\\ ha$\nd) $80000\\ m^2$ … $9\\ ha$",
+  "loi_giai": "a) Đổi: $3\\ km^2=300\\ ha$. Vì $300>290$ nên $3\\ km^2>290\\ ha$.\n\nb) Đổi: $7500\\ m^2=0,75\\ ha$. Vậy $7500\\ m^2=0,75\\ ha$.\n\nc) Đổi: $2\\ km^2\\ 5\\ ha=200\\ ha+5\\ ha=205\\ ha$. Vì $205<250$ nên $2\\ km^2\\ 5\\ ha<250\\ ha$.\n\nd) Đổi: $80000\\ m^2=8\\ ha$. Vì $8<9$ nên $80000\\ m^2<9\\ ha$."
+ },
+ {
+  "ma_cau": "T1050000002475",
+  "loai": "trac_nghiem",
+  "de": "Diện tích của một xã khoảng $24$ …. Đơn vị đo thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$m^2$",
+   "$dm^2$",
+   "$km^2$",
+   "$cm^2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Diện tích của một xã rất lớn nên dùng đơn vị đo lớn là ki-lô-mét vuông ($km^2$).\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002522",
+  "loai": "trac_nghiem",
+  "de": "$5$ ha $=$ … $m^2$. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$500$",
+   "$5000$",
+   "$50000$",
+   "$500000$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Đổi: $1$ ha $=10000\\ m^2$\n\n$5$ ha $=5\\times10000=50000\\ m^2$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002538",
+  "loai": "tu_luan",
+  "de": "Viết số thích hợp vào chỗ chấm:\n$2\\ ha\\ 50\\ m^2 =$ … $m^2$",
+  "loi_giai": "Đổi: $2\\ ha=2\\times10000=20000\\ m^2$\n\n$2\\ ha\\ 50\\ m^2=20000+50=20050\\ m^2$\n\nVậy số thích hợp là $20050$."
+ },
+ {
+  "ma_cau": "T1050000002554",
+  "loai": "trac_nghiem",
+  "de": "$7000000\\ m^2 =$ … $km^2$. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$70$",
+   "$7$",
+   "$700$",
+   "$0,7$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $1\\ km^2=1000000\\ m^2$\n\n$7000000\\ m^2=7000000:1000000=7\\ km^2$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002571",
+  "loai": "trac_nghiem",
+  "de": "$400$ ha $=$ … $km^2$. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$40$",
+   "$4$",
+   "$0,4$",
+   "$4000$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $100$ ha $=1\\ km^2$\n\n$400$ ha $=400:100=4\\ km^2$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002587",
+  "loai": "trac_nghiem",
+  "de": "Diện tích một sân vận động khoảng $2$ …. Đơn vị đo thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$km^2$",
+   "ha",
+   "$dm^2$",
+   "$cm^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Sân vận động khá rộng, diện tích khoảng vài héc-ta ($1$ ha $=10000\\ m^2$).\n\n$km^2$ quá lớn (một ki-lô-mét vuông bằng $100$ ha); $dm^2$ và $cm^2$ quá bé.\n\nVậy đơn vị thích hợp là ha.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002599",
+  "loai": "trac_nghiem",
+  "de": "Một thửa ruộng có diện tích $0,6$ ha. Diện tích đó bằng:",
+  "lua_chon": [
+   "$600\\ m^2$",
+   "$6000\\ m^2$",
+   "$60000\\ m^2$",
+   "$60\\ m^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $1$ ha $=10000\\ m^2$\n\n$0,6$ ha $=0,6\\times10000=6000\\ m^2$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002602",
+  "loai": "trac_nghiem",
+  "de": "$2\\ km^2\\ 30\\ ha =$ … ha. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$2030$",
+   "$230$",
+   "$23$",
+   "$2,3$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $1\\ km^2=100$ ha nên $2\\ km^2=200$ ha\n\n$2\\ km^2\\ 30\\ ha=200+30=230$ ha\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002773",
+  "loai": "trac_nghiem",
+  "de": "Cho: $2\\ km^2 = \\ldots$ ha. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$20$ ha",
+   "$0,2$ ha",
+   "$20000$ ha",
+   "$200$ ha"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Ta có $1\\ km^2 = 100$ ha.\n\nDo đó $2\\ km^2 = 2 \\times 100 = 200$ ha.\n\nChọn D."
+ }
+]

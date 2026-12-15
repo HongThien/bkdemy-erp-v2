@@ -1,0 +1,537 @@
+[
+ {
+  "ma_cau": "T1050000002351",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $15,96 : 0,42$",
+  "loi_giai": "Số chia $0,42$ có hai chữ số ở phần thập phân, nên ta chuyển dấu phẩy của số bị chia và số chia sang phải hai chữ số: $1596 : 42$.\n\n$159 : 42 = 3$ (dư $33$); viết $3$ ở thương.\n\nHạ $6$ được $336$; $336 : 42 = 8$ (dư $0$).\n\nVậy $15,96 : 0,42 = 38$"
+ },
+ {
+  "ma_cau": "T1050000002353",
+  "loai": "tu_luan",
+  "de": "Bác Tư mua $4,5$ kg táo, giá $52000$ đồng một ki-lô-gam, và $2$ hộp sữa, giá $38500$ đồng một hộp. Bác đưa cho người bán hàng $4$ tờ tiền loại $100000$ đồng. Hỏi người bán hàng phải trả lại bác Tư bao nhiêu tiền?",
+  "loi_giai": "Số tiền mua táo là:\n\n$52000 \\times 4,5 = 234000$ (đồng)\n\nSố tiền mua sữa là:\n\n$38500 \\times 2 = 77000$ (đồng)\n\nTổng số tiền bác Tư phải trả là:\n\n$234000 + 77000 = 311000$ (đồng)\n\nBác Tư đưa người bán hàng số tiền là:\n\n$100000 \\times 4 = 400000$ (đồng)\n\nNgười bán hàng phải trả lại bác Tư số tiền là:\n\n$400000 - 311000 = 89000$ (đồng)\n\nĐáp số: $89000$ đồng."
+ },
+ {
+  "ma_cau": "T1050000002356",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân $8,045$ đọc là:",
+  "lua_chon": [
+   "Tám phẩy bốn mươi lăm",
+   "Tám phẩy không trăm bốn mươi lăm",
+   "Tám phẩy bốn trăm linh năm",
+   "Tám mươi phẩy bốn mươi lăm"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Phần nguyên là $8$ đọc là \"tám\". Phần thập phân $045$ đọc là \"không trăm bốn mươi lăm\".\n\nSố $8,045$ đọc là: tám phẩy không trăm bốn mươi lăm.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002357",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số $12,996$ đến hàng phần trăm ta được:",
+  "lua_chon": [
+   "$12,99$",
+   "$12,9$",
+   "$13,00$",
+   "$13,10$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Làm tròn đến hàng phần trăm thì nhìn chữ số hàng phần nghìn. Chữ số hàng phần nghìn là $6$, lớn hơn $5$ nên ta làm tròn lên: $12,99 + 0,01 = 13,00$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002358",
+  "loai": "trac_nghiem",
+  "de": "Một ki-lô-gam nho giá $85000$ đồng. Cô Hoa mua $1,2$ kg nho thì phải trả:",
+  "lua_chon": [
+   "$102000$ đồng",
+   "$96000$ đồng",
+   "$85120$ đồng",
+   "$120000$ đồng"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Số tiền cô Hoa phải trả là:\n\n$85000 \\times 1,2 = 102000$ (đồng)\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002359",
+  "loai": "trac_nghiem",
+  "de": "Số thích hợp điền vào chỗ chấm: $38,5 :$ … $= 3850$ là:",
+  "lua_chon": [
+   "$100$",
+   "$0,1$",
+   "$10$",
+   "$0,01$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Số chia bằng số bị chia chia cho thương: $38,5 : 3850 = 0,01$.\n\nThử lại: $38,5 : 0,01 = 38,5 \\times 100 = 3850$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002360",
+  "loai": "trac_nghiem",
+  "de": "Số bé nhất trong các số $4,3$; $4,03$; $4,33$; $\\dfrac{43}{10}$ là:",
+  "lua_chon": [
+   "$4,3$",
+   "$4,03$",
+   "$4,33$",
+   "$\\dfrac{43}{10}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "$\\dfrac{43}{10} = 4,3$.\n\nCác số cùng phần nguyên $4$; so sánh hàng phần mười: $4,03$ có $0$ phần mười, các số còn lại có $3$ phần mười.\n\nVậy số bé nhất là $4,03$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002364",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $47,6 + 5,85$",
+  "loi_giai": "Viết $47,6 = 47,60$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r}47,60\\\\ +\\ \\ 5,85\\\\ \\hline 53,45\\end{array}$\n\nVậy $47,6 + 5,85 = 53,45$"
+ },
+ {
+  "ma_cau": "T1050000002365",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $90 - 36,48$",
+  "loi_giai": "Viết $90 = 90,00$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r}90,00\\\\ -\\ \\ 36,48\\\\ \\hline 53,52\\end{array}$\n\nVậy $90 - 36,48 = 53,52$"
+ },
+ {
+  "ma_cau": "T1050000002366",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $2,6 \\times 3,15$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $315 \\times 26$\n\n$\\begin{array}{r}315\\\\ \\times\\ \\ 26\\\\ \\hline 1890\\\\ 630\\phantom{0}\\\\ \\hline 8190\\end{array}$\n\nHai thừa số có tất cả $1 + 2 = 3$ chữ số ở phần thập phân nên ở tích ta tách ra $3$ chữ số kể từ phải sang trái: $8,190 = 8,19$.\n\n$2,6 \\times 3,15 = 8,19$"
+ },
+ {
+  "ma_cau": "T1050000002367",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $46,2 : 0,55$",
+  "loi_giai": "Số chia $0,55$ có hai chữ số ở phần thập phân. Viết $46,2 = 46,20$ rồi chuyển dấu phẩy của số bị chia và số chia sang phải hai chữ số: $4620 : 55$.\n\n$462 : 55 = 8$ (dư $22$); viết $8$ ở thương.\n\nHạ $0$ được $220$; $220 : 55 = 4$ (dư $0$).\n\nVậy $46,2 : 0,55 = 84$"
+ },
+ {
+  "ma_cau": "T1050000002373",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của chữ số $7$ trong số $35,078$ là:",
+  "lua_chon": [
+   "$\\dfrac{7}{100}$",
+   "$\\dfrac{7}{10}$",
+   "$\\dfrac{7}{1000}$",
+   "$7$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Trong số $35,078$: chữ số $0$ ở hàng phần mười, chữ số $7$ ở hàng phần trăm, chữ số $8$ ở hàng phần nghìn.\n\nVậy chữ số $7$ có giá trị là $\\dfrac{7}{100}$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002375",
+  "loai": "trac_nghiem",
+  "de": "Rót đầy $6$ chai nước, mỗi chai chứa $0,75\\ l$. Lượng nước đã rót là:",
+  "lua_chon": [
+   "$45\\ l$",
+   "$6,75\\ l$",
+   "$0,45\\ l$",
+   "$4,5\\ l$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Lượng nước đã rót là:\n\n$0,75 \\times 6 = 4,5\\ (l)$\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002377",
+  "loai": "trac_nghiem",
+  "de": "Một vòi nước chảy trong $5$ phút được $72,5\\ l$ nước. Với mức chảy như vậy, trong $12$ phút vòi chảy được:",
+  "lua_chon": [
+   "$145\\ l$",
+   "$174\\ l$",
+   "$870\\ l$",
+   "$290\\ l$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Mỗi phút vòi chảy được số lít nước là:\n\n$72,5 : 5 = 14,5\\ (l)$\n\nTrong $12$ phút vòi chảy được số lít nước là:\n\n$14,5 \\times 12 = 174\\ (l)$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002378",
+  "loai": "trac_nghiem",
+  "de": "$4$ tấn $25$ kg $=$ … tấn. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$4,25$",
+   "$4,025$",
+   "$4,0025$",
+   "$425$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "$25$ kg $= 0,025$ tấn nên $4$ tấn $25$ kg $= 4,025$ tấn.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002380",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $38,47 + 6,9$",
+  "loi_giai": "Viết $6,9 = 6,90$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r}38,47\\\\ +\\ \\ 6,90\\\\ \\hline 45,37\\end{array}$\n\nVậy $38,47 + 6,9 = 45,37$"
+ },
+ {
+  "ma_cau": "T1050000002381",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $61,2 - 27,58$",
+  "loi_giai": "Viết $61,2 = 61,20$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r}61,20\\\\ -\\ \\ 27,58\\\\ \\hline 33,62\\end{array}$\n\nVậy $61,2 - 27,58 = 33,62$"
+ },
+ {
+  "ma_cau": "T1050000002382",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $5,08 \\times 4,5$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $508 \\times 45$\n\n$\\begin{array}{r}508\\\\ \\times\\ \\ 45\\\\ \\hline 2540\\\\ 2032\\phantom{0}\\\\ \\hline 22860\\end{array}$\n\nHai thừa số có tất cả $2 + 1 = 3$ chữ số ở phần thập phân nên ở tích ta tách ra $3$ chữ số kể từ phải sang trái: $22,860 = 22,86$.\n\n$5,08 \\times 4,5 = 22,86$"
+ },
+ {
+  "ma_cau": "T1050000002383",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $21,84 : 5,2$",
+  "loi_giai": "Số chia $5,2$ có một chữ số ở phần thập phân, nên ta chuyển dấu phẩy của số bị chia và số chia sang phải một chữ số: $218,4 : 52$.\n\n$218 : 52 = 4$ (dư $10$); viết $4$ ở thương, viết dấu phẩy ở thương.\n\nHạ $4$ được $104$; $104 : 52 = 2$ (dư $0$).\n\nVậy $21,84 : 5,2 = 4,2$"
+ },
+ {
+  "ma_cau": "T1050000002392",
+  "loai": "trac_nghiem",
+  "de": "Số lớn nhất trong các số $9,09$; $\\dfrac{99}{10}$; $9,099$; $9,809$ là:",
+  "lua_chon": [
+   "$9,09$",
+   "$\\dfrac{99}{10}$",
+   "$9,099$",
+   "$9,809$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "$\\dfrac{99}{10} = 9,9$.\n\nSo sánh $9,09$; $9,9$; $9,099$; $9,809$: các số đều có phần nguyên $9$; hàng phần mười của $9,9$ là $9$, lớn hơn các số còn lại.\n\nVậy số lớn nhất là $9,9 = \\dfrac{99}{10}$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002394",
+  "loai": "trac_nghiem",
+  "de": "Đặt một túi táo lên cân, kim cân chỉ $1,2$ kg. Túi táo cân nặng:",
+  "lua_chon": [
+   "$120$ g",
+   "$12000$ g",
+   "$1200$ g",
+   "$1020$ g"
+  ],
+  "dap_an": "C",
+  "loi_giai": "$1,2$ kg $= 1,2 \\times 1000 = 1200$ g.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002395",
+  "loai": "trac_nghiem",
+  "de": "Vải giá $45000$ đồng một mét. Lan mua $2,4\\ m$ vải và đưa cô bán hàng $200000$ đồng. Cô bán hàng trả lại Lan:",
+  "lua_chon": [
+   "$92000$ đồng",
+   "$108000$ đồng",
+   "$155000$ đồng",
+   "$82000$ đồng"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Số tiền Lan mua vải là:\n\n$45000 \\times 2,4 = 108000$ (đồng)\n\nCô bán hàng trả lại Lan số tiền là:\n\n$200000 - 108000 = 92000$ (đồng)\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002396",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $7,29 + 58,6$",
+  "loi_giai": "Viết $58,6 = 58,60$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r}7,29\\\\ +\\ \\ 58,60\\\\ \\hline 65,89\\end{array}$\n\nVậy $7,29 + 58,6 = 65,89$"
+ },
+ {
+  "ma_cau": "T1050000002397",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $100 - 47,35$",
+  "loi_giai": "Viết $100 = 100,00$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r}100,00\\\\ -\\ \\ 47,35\\\\ \\hline 52,65\\end{array}$\n\nVậy $100 - 47,35 = 52,65$"
+ },
+ {
+  "ma_cau": "T1050000002398",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $9,6 \\times 0,35$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $96 \\times 35$\n\n$\\begin{array}{r}96\\\\ \\times\\ \\ 35\\\\ \\hline 480\\\\ 288\\phantom{0}\\\\ \\hline 3360\\end{array}$\n\nHai thừa số có tất cả $1 + 2 = 3$ chữ số ở phần thập phân nên ở tích ta tách ra $3$ chữ số kể từ phải sang trái: $3,360 = 3,36$.\n\n$9,6 \\times 0,35 = 3,36$"
+ },
+ {
+  "ma_cau": "T1050000002399",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $52,26 : 6,7$",
+  "loi_giai": "Số chia $6,7$ có một chữ số ở phần thập phân, nên ta chuyển dấu phẩy của số bị chia và số chia sang phải một chữ số: $522,6 : 67$.\n\n$522 : 67 = 7$ (dư $53$); viết $7$ ở thương, viết dấu phẩy ở thương.\n\nHạ $6$ được $536$; $536 : 67 = 8$ (dư $0$).\n\nVậy $52,26 : 6,7 = 7,8$"
+ },
+ {
+  "ma_cau": "T1050000002408",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số $27,5$ đến số tự nhiên gần nhất ta được:",
+  "lua_chon": [
+   "$27$",
+   "$28$",
+   "$27,5$",
+   "$30$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Làm tròn đến số tự nhiên thì nhìn chữ số hàng phần mười. Chữ số hàng phần mười là $5$ nên làm tròn lên.\n\n$27,5$ làm tròn thành $28$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002410",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $8,4 - 2,4 : 0,6$ là:",
+  "lua_chon": [
+   "$10$",
+   "$7$",
+   "$4,4$",
+   "$4$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Biểu thức có phép chia và phép trừ nên thực hiện phép chia trước.\n\n$8,4 - 2,4 : 0,6 = 8,4 - 4$\n\n$= 4,4$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002412",
+  "loai": "trac_nghiem",
+  "de": "Mỗi chai dầu ăn chứa $0,8\\ l$. Năm chai dầu ăn như thế chứa:",
+  "lua_chon": [
+   "$4\\ l$",
+   "$40\\ l$",
+   "$0,4\\ l$",
+   "$5,8\\ l$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Năm chai dầu ăn chứa số lít dầu là:\n\n$0,8 \\times 5 = 4\\ (l)$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002414",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $15,75 + 8,6$",
+  "loi_giai": "Viết $8,6 = 8,60$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r}15,75\\\\ +\\ \\ 8,60\\\\ \\hline 24,35\\end{array}$\n\nVậy $15,75 + 8,6 = 24,35$"
+ },
+ {
+  "ma_cau": "T1050000002415",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $43 - 16,28$",
+  "loi_giai": "Viết $43 = 43,00$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r}43,00\\\\ -\\ \\ 16,28\\\\ \\hline 26,72\\end{array}$\n\nVậy $43 - 16,28 = 26,72$"
+ },
+ {
+  "ma_cau": "T1050000002416",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $7,25 \\times 0,48$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $725 \\times 48$\n\n$\\begin{array}{r}725\\\\ \\times\\ \\ 48\\\\ \\hline 5800\\\\ 2900\\phantom{0}\\\\ \\hline 34800\\end{array}$\n\nHai thừa số có tất cả $2 + 2 = 4$ chữ số ở phần thập phân nên ở tích ta tách ra $4$ chữ số kể từ phải sang trái: $3,4800 = 3,48$.\n\n$7,25 \\times 0,48 = 3,48$"
+ },
+ {
+  "ma_cau": "T1050000002417",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $9,52 : 0,34$",
+  "loi_giai": "Số chia $0,34$ có hai chữ số ở phần thập phân, nên ta chuyển dấu phẩy của số bị chia và số chia sang phải hai chữ số: $952 : 34$.\n\n$95 : 34 = 2$ (dư $27$); viết $2$ ở thương.\n\nHạ $2$ được $272$; $272 : 34 = 8$ (dư $0$).\n\nVậy $9,52 : 0,34 = 28$"
+ },
+ {
+  "ma_cau": "T1050000002422",
+  "loai": "trac_nghiem",
+  "de": "$5\\ m\\ 7\\ cm =$ … $m$. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$5,7$",
+   "$5,07$",
+   "$5,007$",
+   "$57$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $7\\ cm=0,07\\ m$\n\n$5\\ m\\ 7\\ cm=5,07\\ m$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002424",
+  "loai": "trac_nghiem",
+  "de": "Thịt bò giá $280000$ đồng một ki-lô-gam. Mẹ mua $0,75$ kg thịt bò thì phải trả:",
+  "lua_chon": [
+   "$280750$ đồng",
+   "$21000$ đồng",
+   "$200000$ đồng",
+   "$210000$ đồng"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Số tiền mẹ phải trả là:\n\n$280000\\times 0,75=210000$ (đồng)\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002425",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $24,5 : 3,5 + 3 \\times 1,5$ là:",
+  "lua_chon": [
+   "$11,5$",
+   "$15$",
+   "$10,5$",
+   "$4,5$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "$24,5:3,5+3\\times 1,5$\n\n$=7+4,5$\n\n$=11,5$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002426",
+  "loai": "trac_nghiem",
+  "de": "Có $5$ can dầu như nhau chứa được $18,5\\ l$ dầu. Hỏi $8$ can dầu như thế chứa được bao nhiêu lít dầu?",
+  "lua_chon": [
+   "$29,6\\ l$",
+   "$3,7\\ l$",
+   "$23,7\\ l$",
+   "$92,5\\ l$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Một can dầu chứa được số lít dầu là:\n\n$18,5:5=3,7\\ (l)$\n\n$8$ can dầu chứa được số lít dầu là:\n\n$3,7\\times 8=29,6\\ (l)$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002429",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $0,85 + 49,7$",
+  "loi_giai": "$\\begin{array}{r}0,85\\\\ +\\ \\ 49,70\\\\ \\hline 50,55\\end{array}$\n\n$0,85+49,7=50,55$"
+ },
+ {
+  "ma_cau": "T1050000002430",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $72,4 - 38,96$",
+  "loi_giai": "$\\begin{array}{r}72,40\\\\ -\\ \\ 38,96\\\\ \\hline 33,44\\end{array}$\n\n$72,4-38,96=33,44$"
+ },
+ {
+  "ma_cau": "T1050000002431",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $6,05 \\times 2,4$",
+  "loi_giai": "$\\begin{array}{r}605\\\\ \\times\\ \\ 24\\\\ \\hline 2420\\\\ 1210\\phantom{0}\\\\ \\hline 14520\\end{array}$\n\nHai thừa số có tất cả $3$ chữ số ở phần thập phân nên $6,05\\times 2,4=14,520=14,52$"
+ },
+ {
+  "ma_cau": "T1050000002432",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $17,1 : 0,45$",
+  "loi_giai": "$17,1:0,45=1710:45$\n\n$171:45=3$ (dư $36$); viết $3$ ở thương.\n\nHạ $0$ được $360$; $360:45=8$ (dư $0$).\n\n$17,1:0,45=38$"
+ },
+ {
+  "ma_cau": "T1050000002436",
+  "loai": "tu_luan",
+  "de": "Một quả dưa hấu cân nặng $2,4$ kg. Một quả bưởi nhẹ hơn quả dưa hấu $850$ g. Hỏi cả hai quả cân nặng bao nhiêu ki-lô-gam?",
+  "loi_giai": "Đổi: $850\\ g=0,85\\ kg$\n\nQuả bưởi cân nặng là:\n\n$2,4-0,85=1,55\\ (kg)$\n\nCả hai quả cân nặng là:\n\n$2,4+1,55=3,95\\ (kg)$\n\nĐáp số: $3,95\\ kg$."
+ },
+ {
+  "ma_cau": "T1050000002437",
+  "loai": "tu_luan",
+  "de": "Tính nhanh: $1,1 + 2,2 + 3,3 + 4,4 + 5,5 + 6,6 + 7,7 + 8,8 + 9,9$",
+  "loi_giai": "**Bước 1:** Nhóm các số hạng thành từng cặp có tổng bằng nhau\n\nCặp đầu và cặp cuối: $1,1+9,9=11$; $2,2+8,8=11$; $3,3+7,7=11$; $4,4+6,6=11$.\n\nSố $5,5$ đứng giữa, không ghép cặp.\n\n**Bước 2:** Tính tổng các cặp\n\n$1,1+2,2+\\ldots+9,9=(1,1+9,9)+(2,2+8,8)+(3,3+7,7)+(4,4+6,6)+5,5$\n\n$=11+11+11+11+5,5$\n\n$=11\\times 4+5,5$\n\n**Bước 3:** Tính kết quả\n\n$=44+5,5=49,5$\n\nVậy $1,1+2,2+3,3+4,4+5,5+6,6+7,7+8,8+9,9=49,5$."
+ },
+ {
+  "ma_cau": "T1050000002439",
+  "loai": "trac_nghiem",
+  "de": "Dấu thích hợp điền vào chỗ chấm: $12,05$ … $12,050$ là:",
+  "lua_chon": [
+   "$>$",
+   "$<$",
+   "$=$",
+   "Không so sánh được"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Viết thêm chữ số $0$ vào bên phải phần thập phân thì giá trị của số không thay đổi nên $12,05=12,050$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002442",
+  "loai": "trac_nghiem",
+  "de": "Số bé nhất trong các số $\\dfrac{7}{2}$; $3,45$; $3,405$; $\\dfrac{17}{5}$ là:",
+  "lua_chon": [
+   "$\\dfrac{7}{2}$",
+   "$3,45$",
+   "$3,405$",
+   "$\\dfrac{17}{5}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Đổi: $\\dfrac{7}{2}=3,5$; $\\dfrac{17}{5}=3,4$\n\nSo sánh các số $3,5$; $3,45$; $3,405$; $3,4$ có cùng phần nguyên là $3$.\n\nViết cùng ba chữ số ở phần thập phân: $3,4=3,400$; $3,405$; $3,45=3,450$; $3,5=3,500$.\n\nVì $3,400<3,405<3,450<3,500$ nên số bé nhất là $3,4=\\dfrac{17}{5}$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002446",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $26,05 + 9,8$",
+  "loi_giai": "$\\begin{array}{r}26,05\\\\ +\\ \\ 9,80\\\\ \\hline 35,85\\end{array}$\n\n$26,05+9,8=35,85$"
+ },
+ {
+  "ma_cau": "T1050000002447",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $50,4 - 23,76$",
+  "loi_giai": "$\\begin{array}{r}50,40\\\\ -\\ \\ 23,76\\\\ \\hline 26,64\\end{array}$\n\n$50,4-23,76=26,64$"
+ },
+ {
+  "ma_cau": "T1050000002448",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $3,6 \\times 0,85$",
+  "loi_giai": "$\\begin{array}{r}85\\\\ \\times\\ \\ 36\\\\ \\hline 510\\\\ 255\\phantom{0}\\\\ \\hline 3060\\end{array}$\n\nHai thừa số có tất cả $3$ chữ số ở phần thập phân nên $3,6\\times 0,85=3,060=3,06$"
+ },
+ {
+  "ma_cau": "T1050000002449",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $44,8 : 3,2$",
+  "loi_giai": "$44,8:3,2=448:32$\n\n$44:32=1$ (dư $12$); viết $1$ ở thương.\n\nHạ $8$ được $128$; $128:32=4$ (dư $0$).\n\n$44,8:3,2=14$"
+ },
+ {
+  "ma_cau": "T1050000002454",
+  "loai": "trac_nghiem",
+  "de": "$3$ kg $45$ g $=$ … kg. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$3,45$",
+   "$345$",
+   "$3,0045$",
+   "$3,045$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Đổi: $45\\ g=0,045\\ kg$\n\n$3\\ kg\\ 45\\ g=3,045\\ kg$\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002455",
+  "loai": "trac_nghiem",
+  "de": "Chữ số thích hợp điền vào chỗ chấm để $5,\\ldots 8 < 5,18$ là:",
+  "lua_chon": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$9$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Hai số có cùng phần nguyên là $5$, nên so sánh hàng phần mười: để $5,\\ldots 8<5,18$ thì chữ số hàng phần mười phải bé hơn $1$, tức là bằng $0$.\n\nThử lại: $5,08<5,18$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002461",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $54,3 + 8,75$",
+  "loi_giai": "$\\begin{array}{r}54,30\\\\ +\\ \\ 8,75\\\\ \\hline 63,05\\end{array}$\n\n$54,3+8,75=63,05$"
+ },
+ {
+  "ma_cau": "T1050000002462",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $30,5 - 12,78$",
+  "loi_giai": "$\\begin{array}{r}30,50\\\\ -\\ \\ 12,78\\\\ \\hline 17,72\\end{array}$\n\n$30,5-12,78=17,72$"
+ },
+ {
+  "ma_cau": "T1050000002463",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $8,25 \\times 0,6$",
+  "loi_giai": "$\\begin{array}{r}825\\\\ \\times\\ \\ 6\\\\ \\hline 4950\\end{array}$\n\nHai thừa số có tất cả $3$ chữ số ở phần thập phân nên $8,25\\times 0,6=4,950=4,95$"
+ },
+ {
+  "ma_cau": "T1050000002464",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $27,54 : 8,1$",
+  "loi_giai": "$27,54:8,1=275,4:81$\n\n$275:81=3$ (dư $32$); viết $3$ ở thương, viết dấu phẩy ở thương.\n\nHạ $4$ được $324$; $324:81=4$ (dư $0$).\n\n$27,54:8,1=3,4$"
+ },
+ {
+  "ma_cau": "T1050000002466",
+  "loai": "tu_luan",
+  "de": "Cô Lan mang $500000$ đồng đi chợ. Cô mua $2,5$ kg thịt lợn, giá $140000$ đồng một ki-lô-gam, và $1,5$ kg cá, giá $85000$ đồng một ki-lô-gam. Hỏi cô Lan còn lại bao nhiêu tiền?",
+  "loi_giai": "Số tiền mua thịt lợn là:\n\n$140000\\times 2,5=350000$ (đồng)\n\nSố tiền mua cá là:\n\n$85000\\times 1,5=127500$ (đồng)\n\nSố tiền cô Lan đã tiêu là:\n\n$350000+127500=477500$ (đồng)\n\nSố tiền cô Lan còn lại là:\n\n$500000-477500=22500$ (đồng)\n\nĐáp số: $22500$ đồng."
+ },
+ {
+  "ma_cau": "T1050000002470",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số $0,467$ đến hàng phần trăm ta được:",
+  "lua_chon": [
+   "$0,46$",
+   "$0,5$",
+   "$0,47$",
+   "$0,4$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Số $0,467$ có chữ số hàng phần nghìn là $7$, lớn hơn $5$ nên làm tròn lên: chữ số hàng phần trăm $6$ tăng thêm $1$ thành $7$.\n\nSố $0,467$ làm tròn đến hàng phần trăm được $0,47$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002473",
+  "loai": "trac_nghiem",
+  "de": "Có $3$ cuộn vải như nhau dài $112,5\\ m$. Hỏi $8$ cuộn vải như thế dài bao nhiêu mét?",
+  "lua_chon": [
+   "$337,5\\ m$",
+   "$900\\ m$",
+   "$312,5\\ m$",
+   "$300\\ m$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Mỗi cuộn vải dài là:\n\n$112,5:3=37,5\\ (m)$\n\n$8$ cuộn vải dài là:\n\n$37,5\\times 8=300\\ (m)$\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002476",
+  "loai": "tu_luan",
+  "de": "Viết số thích hợp vào chỗ chấm:\nDây điện giá $8500$ đồng một mét. Mua $2,6\\ m$ dây điện hết … đồng.",
+  "loi_giai": "Số tiền mua $2,6\\ m$ dây điện là:\n\n$8500\\times 2,6=22100$ (đồng)\n\nĐáp số: $22100$ đồng."
+ },
+ {
+  "ma_cau": "T1050000002477",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $7,8 + 36,94$",
+  "loi_giai": "$\\begin{array}{r}7,80\\\\ +\\ \\ 36,94\\\\ \\hline 44,74\\end{array}$\n\n$7,8+36,94=44,74$"
+ }
+]

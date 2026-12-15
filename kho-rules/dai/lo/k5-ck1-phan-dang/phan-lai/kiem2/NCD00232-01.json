@@ -1,0 +1,632 @@
+[
+ {
+  "ma_cau": "T1050000001975",
+  "loai": "tu_luan",
+  "de": "Cho hình thang $ABCD$ có đáy lớn $CD = 28\\ cm$, đáy bé $AB$ ngắn hơn đáy lớn $8\\ cm$. Chiều cao $AH$ dài $12\\ cm$. Tính diện tích hình thang $ABCD$.",
+  "loi_giai": "Đáy bé $AB$ dài là: $28-8=20\\ (cm)$\n\nDiện tích hình thang $ABCD$ là: $(20+28)\\times 12:2=288\\ (cm^2)$\n\nĐáp số: $288\\ cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000001983",
+  "loai": "trac_nghiem",
+  "de": "Diện tích của hình tròn có bán kính $r = 6\\ cm$ là:",
+  "lua_chon": [
+   "$37,68\\ cm^2$",
+   "$113,04\\ cm^2$",
+   "$18,84\\ cm^2$",
+   "$75,36\\ cm^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Diện tích hình tròn là: $6\\times 6\\times 3,14=113,04\\ (cm^2)$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000001991",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật $ABCD$ có $AB = 16\\ cm$, $AD = 6\\ cm$. Hai nửa hình tròn đường kính $AD$ và $BC$ lần lượt có tâm $M$ và $N$ ($M$ là trung điểm của $AD$, $N$ là trung điểm của $BC$). Tính diện tích hình vẽ sau.",
+  "loi_giai": "Hai nửa hình tròn có cùng đường kính $6\\ cm$ nên ghép lại được một hình tròn bán kính $3\\ cm$.\n\nDiện tích hình chữ nhật $ABCD$ là: $16\\times 6=96\\ (cm^2)$\n\nDiện tích hình tròn là: $3\\times 3\\times 3,14=28,26\\ (cm^2)$\n\nDiện tích hình vẽ là: $96+28,26=124,26\\ (cm^2)$\n\nĐáp số: $124,26\\ cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000001992",
+  "loai": "tu_luan",
+  "de": "Cho hình thang có đáy bé bằng $18\\ dm$, đáy lớn bằng $26\\ dm$ và chiều cao bằng $12\\ dm$. Ở bên trong hình thang có một hình tam giác chung đáy lớn $26\\ dm$ và có chiều cao tương ứng là $6\\ dm$. Tính diện tích phần gạch chéo.",
+  "loi_giai": "Diện tích hình thang là: $(18+26)\\times 12:2=264\\ (dm^2)$\n\nDiện tích hình tam giác là: $26\\times 6:2=78\\ (dm^2)$\n\nDiện tích phần gạch chéo là: $264-78=186\\ (dm^2)$\n\nĐáp số: $186\\ dm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002008",
+  "loai": "tu_luan",
+  "de": "Một biển báo giao thông hình tròn có đường kính $0,8\\ m$.\na) Tính chu vi của biển báo giao thông đó.\nb) Tính diện tích của biển báo giao thông đó.",
+  "loi_giai": "a) Chu vi biển báo là: $0,8\\times 3,14=2,512\\ (m)$\n\nb) Bán kính biển báo là: $0,8:2=0,4\\ (m)$\n\nDiện tích biển báo là: $0,4\\times 0,4\\times 3,14=0,5024\\ (m^2)$\n\nĐáp số: a) $2,512\\ m$; b) $0,5024\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002009",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn gồm một hình chữ nhật có chiều dài $20\\ m$, chiều rộng $14\\ m$ và một nửa hình tròn có đường kính bằng chiều rộng hình chữ nhật (như hình dưới). Tính tổng diện tích của mảnh vườn đó.",
+  "loi_giai": "Diện tích hình chữ nhật là: $20\\times 14=280\\ (m^2)$\n\nBán kính nửa hình tròn là: $14:2=7\\ (m)$\n\nDiện tích nửa hình tròn là: $7\\times 7\\times 3,14:2=76,93\\ (m^2)$\n\nTổng diện tích mảnh vườn là: $280+76,93=356,93\\ (m^2)$\n\nĐáp số: $356,93\\ m^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002016",
+  "loai": "trac_nghiem",
+  "de": "Một hình tròn có bán kính $r = 5\\ cm$. Chu vi của hình tròn đó là:",
+  "lua_chon": [
+   "$15,7\\ cm$",
+   "$31,4\\ cm$",
+   "$78,5\\ cm$",
+   "$62,8\\ cm$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Chu vi hình tròn là: $2\\times 5\\times 3,14=31,4\\ (cm)$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002042",
+  "loai": "tu_luan",
+  "de": "Một thửa ruộng hình thang có đáy lớn $120\\ m$, đáy bé bằng $\\dfrac{2}{3}$ đáy lớn, chiều cao bằng $40\\ m$.\na) Tính diện tích thửa ruộng hình thang đó.\nb) Trung bình cứ $100\\ m^2$ thu hoạch được $65\\ kg$ thóc. Hỏi trên cả thửa ruộng đó người ta thu hoạch được bao nhiêu tấn thóc?",
+  "loi_giai": "a) Đáy bé của thửa ruộng là: $120\\times 2:3=80\\ (m)$\n\nDiện tích thửa ruộng là: $(120+80)\\times 40:2=4000\\ (m^2)$\n\nb) $4000\\ m^2$ gấp $100\\ m^2$ số lần là: $4000:100=40$ (lần)\n\nSố ki-lô-gam thóc thu hoạch được là: $65\\times 40=2600\\ (kg)$\n\nĐổi: $2600\\ kg=2,6$ tấn\n\nĐáp số: a) $4000\\ m^2$; b) $2,6$ tấn."
+ },
+ {
+  "ma_cau": "T1050000002043",
+  "loai": "tu_luan",
+  "de": "Một biển báo giao thông hình tròn có đường kính là $0,8\\ m$.\na) Tính diện tích của biển báo giao thông đó.\nb) Người ta sơn hai mặt của biển báo đó, mỗi mét vuông sơn hết $150000$ đồng. Tính tổng số tiền sơn biển báo đó.",
+  "loi_giai": "a) Bán kính biển báo là: $0,8:2=0,4\\ (m)$\n\nDiện tích một mặt biển báo là: $0,4\\times 0,4\\times 3,14=0,5024\\ (m^2)$\n\nb) Diện tích hai mặt biển báo là: $0,5024\\times 2=1,0048\\ (m^2)$\n\nTổng số tiền sơn là: $1,0048\\times 150000=150720$ (đồng)\n\nĐáp số: a) $0,5024\\ m^2$; b) $150720$ đồng."
+ },
+ {
+  "ma_cau": "T1050000002050",
+  "loai": "trac_nghiem",
+  "de": "Bánh xe có đường kính $50\\ cm$. Vậy khi quay được $1000$ vòng, bánh xe đã di chuyển được quãng đường là:",
+  "lua_chon": [
+   "$1570\\ m$",
+   "$3140\\ m$",
+   "$157\\ m$",
+   "$314\\ m$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Chu vi bánh xe là: $50\\times 3,14=157\\ (cm)$\n\nQuãng đường bánh xe đi được khi quay $1000$ vòng là: $157\\times 1000=157000\\ (cm)$\n\nĐổi: $157000\\ cm=1570\\ m$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002059",
+  "loai": "tu_luan",
+  "de": "Một thửa ruộng hình thang có đáy lớn là $32\\ m$, đáy bé bằng $\\dfrac{3}{4}$ đáy lớn, chiều cao là $20\\ m$. Người ta trồng lúa trên thửa ruộng đó, trung bình cứ $100\\ m^2$ thu hoạch được $65\\ kg$ thóc. Hỏi trên cả thửa ruộng đó người ta thu hoạch được bao nhiêu ki-lô-gam thóc?",
+  "loi_giai": "Đáy bé của thửa ruộng là: $32\\times\\dfrac{3}{4}=24\\ (m)$\n\nDiện tích thửa ruộng là: $(32+24)\\times 20:2=560\\ (m^2)$\n\nTrung bình $1\\ m^2$ thu hoạch được số thóc là: $65:100=0,65\\ (kg)$\n\nSố ki-lô-gam thóc thu hoạch được trên cả thửa ruộng là: $0,65\\times 560=364\\ (kg)$\n\nĐáp số: $364\\ kg$."
+ },
+ {
+  "ma_cau": "T1050000002066",
+  "loai": "trac_nghiem",
+  "de": "Một bảng hiệu quảng cáo hình tam giác có độ dài cạnh đáy là $6,4\\ cm$ và chiều cao tương ứng là $3,5\\ cm$. Diện tích của bảng hiệu đó là:",
+  "lua_chon": [
+   "$11,2\\ cm^2$",
+   "$22,4\\ cm^2$",
+   "$9,9\\ cm^2$",
+   "$12,8\\ cm^2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Diện tích bảng hiệu là: $6,4\\times 3,5:2=11,2\\ (cm^2)$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002075",
+  "loai": "tu_luan",
+  "de": "Tính diện tích của hình sau (hình tròn có bán kính $3,6\\ m$).",
+  "loi_giai": "Diện tích hình tròn là: $3,6\\times 3,6\\times 3,14=40,6944\\ (m^2)$\n\nĐáp số: $40,6944\\ m^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002076",
+  "loai": "tu_luan",
+  "de": "Để chuẩn bị cho lễ hội hoa của trường, các bạn học sinh lớp 5A thiết kế một bồn hoa hình thang có hai đáy lần lượt là $14\\ m$ và $26\\ m$, chiều cao $12\\ m$. Ở chính giữa bồn hoa, các bạn dành ra một phần đất hình tròn có bán kính $2\\ m$ để trồng hoa hồng, phần đất còn lại dùng để trồng cỏ xanh. Tính diện tích phần đất trồng cỏ xanh.",
+  "loi_giai": "Diện tích bồn hoa hình thang là: $(14+26)\\times 12:2=240\\ (m^2)$\n\nDiện tích phần đất hình tròn trồng hoa hồng là: $2\\times 2\\times 3,14=12,56\\ (m^2)$\n\nDiện tích phần đất trồng cỏ xanh là: $240-12,56=227,44\\ (m^2)$\n\nĐáp số: $227,44\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002092",
+  "loai": "tu_luan",
+  "de": "Một hợp tác xã muốn làm hàng rào bao quanh một bồn hoa lớn hình tròn. Khu vườn có đường kính $10\\ m$. Biết mỗi mét hàng rào có giá $120000$ đồng. Em hãy trình bày cách tính theo các yêu cầu dưới đây:\na) Tính chu vi khu vườn hình tròn đó.\nb) Dựa vào chu vi vừa tính, tính số tiền cần trả để làm hàng rào quanh khu vườn.",
+  "loi_giai": "a) Chu vi khu vườn hình tròn là: $10\\times 3,14=31,4\\ (m)$\n\nb) Số tiền cần trả để làm hàng rào là: $31,4\\times 120000=3768000$ (đồng)\n\nĐáp số: a) $31,4\\ m$; b) $3768000$ đồng."
+ },
+ {
+  "ma_cau": "T1050000002099",
+  "loai": "trac_nghiem",
+  "de": "Một hình tròn có bán kính $6\\ dm$. Diện tích của hình tròn đó là:",
+  "lua_chon": [
+   "$113,04\\ dm^2$",
+   "$37,68\\ dm^2$",
+   "$18,84\\ dm^2$",
+   "$452,16\\ dm^2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Diện tích hình tròn là: $6\\times 6\\times 3,14=113,04\\ (dm^2)$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002123",
+  "loai": "tu_luan",
+  "de": "Đội thợ cấy tiến hành gặt lúa trên một thửa ruộng hình thang có đáy lớn $40\\ m$, đáy bé $25\\ m$ và chiều cao $16\\ m$. Trung bình cứ $100\\ m^2$ thửa ruộng đó thu hoạch được $75\\ kg$ thóc. Hỏi trên cả thửa ruộng đó, đội thợ thu hoạch được bao nhiêu ki-lô-gam thóc?",
+  "loi_giai": "Diện tích thửa ruộng là: $(40+25)\\times 16:2=520\\ (m^2)$\n\nTrung bình $1\\ m^2$ thu hoạch được số thóc là: $75:100=0,75\\ (kg)$\n\nSố ki-lô-gam thóc thu hoạch được trên cả thửa ruộng là: $0,75\\times 520=390\\ (kg)$\n\nĐáp số: $390\\ kg$."
+ },
+ {
+  "ma_cau": "T1050000002130",
+  "loai": "trac_nghiem",
+  "de": "Cho hình tam giác $ABC$ như hình vẽ. Đường cao ứng với đáy $BC$ của hình tam giác $ABC$ là:",
+  "lua_chon": [
+   "$AB$",
+   "$AH$",
+   "$AC$",
+   "$BH$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đường cao ứng với đáy $BC$ là đoạn thẳng kẻ từ đỉnh $A$ vuông góc với đáy $BC$.\n\nTrên hình, $AH$ vuông góc với $BC$ tại $H$.\n\nVậy đường cao ứng với đáy $BC$ là $AH$.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002132",
+  "loai": "trac_nghiem",
+  "de": "Một bánh xe hình tròn có đường kính $0,6$ m. Chu vi của bánh xe đó là:",
+  "lua_chon": [
+   "$3,768$ m",
+   "$1,884$ m",
+   "$1,1304$ m",
+   "$0,942$ m"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Chu vi của bánh xe là:\n\n$0,6 \\times 3,14 = 1,884$ (m)\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002146",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác vuông?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình tam giác vuông là hình tam giác có một góc vuông.\n\nTrong bốn hình, chỉ có hình C có ký hiệu góc vuông ở một đỉnh.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002147",
+  "loai": "trac_nghiem",
+  "de": "Trong hình dưới đây có bao nhiêu hình thang?",
+  "lua_chon": [
+   "$1$ hình",
+   "$2$ hình",
+   "$4$ hình",
+   "$3$ hình"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Hình thang là hình tứ giác có một cặp cạnh đối song song.\n\nHình vẽ có $AB$, $MN$, $DC$ song song với nhau nên các hình thang là:\n\nHình thang $ABNM$, hình thang $MNCD$ và hình thang $ABCD$.\n\nVậy có $3$ hình thang.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002148",
+  "loai": "trac_nghiem",
+  "de": "Diện tích hình tròn có bán kính $3$ dm là:",
+  "lua_chon": [
+   "$18,84\\ dm^2$",
+   "$9,42\\ dm^2$",
+   "$113,04\\ dm^2$",
+   "$28,26\\ dm^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Diện tích hình tròn là:\n\n$3 \\times 3 \\times 3,14 = 28,26$ ($dm^2$)\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002153",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình tam giác có độ dài đáy $24$ m, chiều cao bằng $\\dfrac{5}{8}$ độ dài đáy. Người ta trồng rau trên mảnh đất đó, cứ $5\\ m^2$ thu hoạch được $12$ kg rau. Hỏi trên cả mảnh đất đó người ta thu hoạch được bao nhiêu ki-lô-gam rau?",
+  "loi_giai": "Chiều cao của mảnh đất là:\n\n$24 \\times \\dfrac{5}{8} = 15$ (m)\n\nDiện tích mảnh đất là:\n\n$24 \\times 15 : 2 = 180$ ($m^2$)\n\nDiện tích mảnh đất gấp $5\\ m^2$ số lần là:\n\n$180 : 5 = 36$ (lần)\n\nSố ki-lô-gam rau thu hoạch được là:\n\n$12 \\times 36 = 432$ (kg)\n\nĐáp số: $432$ kg."
+ },
+ {
+  "ma_cau": "T1050000002161",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình thang?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Hình thang là hình tứ giác có hai cạnh đối song song.\n\nHình A là hình tứ giác nhưng không có cặp cạnh đối nào song song.\n\nHình B là hình tam giác.\n\nHình C là hình ngũ giác.\n\nHình D là hình tứ giác có hai cạnh đối (cạnh trên và cạnh dưới) song song.\n\nVậy hình D là hình thang.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002162",
+  "loai": "trac_nghiem",
+  "de": "Trong hình dưới đây có bao nhiêu hình tam giác?",
+  "lua_chon": [
+   "$6$ hình",
+   "$3$ hình",
+   "$4$ hình",
+   "$5$ hình"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Mỗi hình tam giác có đỉnh $A$ và hai đỉnh nằm trên cạnh $BC$.\n\nTrên cạnh $BC$ có bốn điểm là $B$, $M$, $N$, $C$.\n\nCác hình tam giác có trong hình là: $ABM$, $ABN$, $ABC$, $AMN$, $AMC$, $ANC$.\n\nVậy có $6$ hình tam giác.\n\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002173",
+  "loai": "tu_luan",
+  "de": "Cho hình tam giác $ABC$ có $AH$ là đường cao (như hình vẽ). Biết $BC = 9$ cm, $AH = 4$ cm. Tính diện tích hình tam giác $ABC$.",
+  "loi_giai": "Đáy $BC = 9$ cm, đường cao ứng với đáy $BC$ là $AH = 4$ cm.\n\nDiện tích hình tam giác $ABC$ là:\n\n$9 \\times 4 : 2 = 18$ ($cm^2$)\n\nĐáp số: $18\\ cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002177",
+  "loai": "trac_nghiem",
+  "de": "Một mảnh bìa gồm một hình chữ nhật và một hình tam giác có kích thước như hình dưới đây. Diện tích mảnh bìa là:",
+  "lua_chon": [
+   "$31,5\\ cm^2$",
+   "$39\\ cm^2$",
+   "$25,5\\ cm^2$",
+   "$24\\ cm^2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Hình chữ nhật có chiều dài $6$ cm, chiều rộng $4$ cm.\n\nDiện tích hình chữ nhật là:\n\n$6 \\times 4 = 24$ ($cm^2$)\n\nHình tam giác có đáy $6$ cm, chiều cao $2,5$ cm.\n\nDiện tích hình tam giác là:\n\n$6 \\times 2,5 : 2 = 7,5$ ($cm^2$)\n\nDiện tích mảnh bìa là:\n\n$24 + 7,5 = 31,5$ ($cm^2$)\n\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002180",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác tù?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Hình tam giác tù là hình tam giác có một góc tù.\n\nHình A có một góc vuông.\n\nHình B và hình C có ba góc nhọn.\n\nHình D có một góc tù.\n\nVậy hình D là hình tam giác tù.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002181",
+  "loai": "trac_nghiem",
+  "de": "Cho hình thang $ABCD$ như hình dưới đây. Chiều cao của hình thang $ABCD$ là:",
+  "lua_chon": [
+   "$AD$",
+   "$AH$",
+   "$BC$",
+   "$DC$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Chiều cao của hình thang là đoạn thẳng vuông góc với hai đáy.\n\nTrên hình, $AH$ vuông góc với đáy $DC$ (có kí hiệu góc vuông) và nối hai đáy $AB$, $DC$.\n\nVậy chiều cao của hình thang $ABCD$ là $AH$.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002189",
+  "loai": "tu_luan",
+  "de": "Một bồn hoa hình tròn có bán kính $3$ m. Tính chu vi và diện tích bồn hoa.",
+  "loi_giai": "Chu vi bồn hoa là:\n\n$2 \\times 3 \\times 3,14 = 18,84$ (m)\n\nDiện tích bồn hoa là:\n\n$3 \\times 3 \\times 3,14 = 28,26$ ($m^2$)\n\nĐáp số: chu vi $18,84$ m; diện tích $28,26\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002193",
+  "loai": "trac_nghiem",
+  "de": "Từ một tấm bìa hình chữ nhật, người ta cắt đi một hình tam giác vuông ở một góc (như hình dưới đây). Diện tích phần bìa còn lại là:",
+  "lua_chon": [
+   "$34\\ cm^2$",
+   "$40\\ cm^2$",
+   "$37\\ cm^2$",
+   "$43\\ cm^2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Tấm bìa hình chữ nhật có chiều dài $8$ cm, chiều rộng $5$ cm.\n\nDiện tích tấm bìa hình chữ nhật là:\n\n$8 \\times 5 = 40$ ($cm^2$)\n\nHình tam giác vuông bị cắt đi có hai cạnh góc vuông là $3$ cm và $2$ cm.\n\nDiện tích hình tam giác bị cắt đi là:\n\n$3 \\times 2 : 2 = 3$ ($cm^2$)\n\nDiện tích phần bìa còn lại là:\n\n$40 - 3 = 37$ ($cm^2$)\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002196",
+  "loai": "trac_nghiem",
+  "de": "Cho hình tam giác $ABC$ như hình dưới đây. $AH$ là đường cao ứng với đáy nào?",
+  "lua_chon": [
+   "$AB$",
+   "$AC$",
+   "$BC$",
+   "$BH$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Trên hình, $AH$ vuông góc với $BC$ tại $H$ (có kí hiệu góc vuông).\n\nVậy $AH$ là đường cao ứng với đáy $BC$.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002213",
+  "loai": "trac_nghiem",
+  "de": "Cho hình tam giác vuông $ABC$ như hình vẽ. Đường cao ứng với đáy $AC$ là:",
+  "lua_chon": [
+   "$BC$",
+   "$AB$",
+   "$AC$",
+   "Không có"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Tam giác $ABC$ vuông tại $A$ nên $AB$ vuông góc với $AC$.\n\nĐường cao ứng với đáy $AC$ là đoạn thẳng kẻ từ đỉnh $B$ vuông góc với $AC$.\n\nĐoạn $AB$ vuông góc với $AC$ nên $AB$ chính là đường cao ứng với đáy $AC$.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002215",
+  "loai": "trac_nghiem",
+  "de": "Cho hình chữ nhật $ABCD$ như hình dưới đây, điểm $E$ nằm trên cạnh $AB$. Diện tích hình tam giác $EDC$ (phần tô đậm) là:",
+  "lua_chon": [
+   "$30\\ cm^2$",
+   "$11,5\\ cm^2$",
+   "$23\\ cm^2$",
+   "$15\\ cm^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Hình tam giác $EDC$ có đáy $DC = 7,5$ cm.\n\nChiều cao ứng với đáy $DC$ bằng chiều rộng hình chữ nhật là $4$ cm.\n\nDiện tích hình tam giác $EDC$ là:\n\n$7,5 \\times 4 : 2 = 15$ ($cm^2$)\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002223",
+  "loai": "tu_luan",
+  "de": "Mặt một chiếc đồng hồ treo tường có dạng hình tròn, bán kính $20$ cm. Tính chu vi và diện tích mặt đồng hồ.",
+  "loi_giai": "Chu vi mặt đồng hồ là:\n\n$2 \\times 20 \\times 3,14 = 125,6$ (cm)\n\nDiện tích mặt đồng hồ là:\n\n$20 \\times 20 \\times 3,14 = 1256$ ($cm^2$)\n\nĐáp số: chu vi $125,6$ cm; diện tích $1256\\ cm^2$."
+ },
+ {
+  "ma_cau": "T1050000002227",
+  "loai": "trac_nghiem",
+  "de": "Hình thang vuông $ABCD$ gồm hình chữ nhật $ABED$ và hình tam giác $BEC$ (như hình dưới đây). Diện tích hình tam giác $BEC$ là:",
+  "lua_chon": [
+   "$16\\ cm^2$",
+   "$6,4\\ cm^2$",
+   "$3,2\\ cm^2$",
+   "$19,2\\ cm^2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Vì $ABED$ là hình chữ nhật nên $DE=AB=5$ cm.\n\nCạnh đáy $EC$ của tam giác $BEC$ là:\n\n$7-5=2\\ (cm)$\n\nChiều cao $BE$ bằng $AD=3,2$ cm.\n\nDiện tích tam giác $BEC$ là:\n\n$2\\times 3,2:2=3,2\\ (cm^2)$\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002238",
+  "loai": "tu_luan",
+  "de": "Một bồn hoa hình tròn có đường kính $4$ m. Người ta trồng cỏ kín bồn hoa, mỗi mét vuông cỏ giá $40000$ đồng. Hỏi tiền mua cỏ để trồng kín bồn hoa là bao nhiêu?",
+  "loi_giai": "Bán kính bồn hoa là:\n\n$4:2=2\\ (m)$\n\nDiện tích bồn hoa là:\n\n$2\\times 2\\times 3,14=12,56\\ (m^2)$\n\nSố tiền mua cỏ là:\n\n$40000\\times 12,56=502400$ (đồng)\n\nĐáp số: $502400$ đồng."
+ },
+ {
+  "ma_cau": "T1050000002248",
+  "loai": "trac_nghiem",
+  "de": "Từ một tấm bìa hình chữ nhật dài $6,5$ cm, rộng $4$ cm, người ta cắt đi một hình vuông cạnh $2$ cm ở một góc (như hình dưới đây). Diện tích phần bìa còn lại là:",
+  "lua_chon": [
+   "$30\\ cm^2$",
+   "$26\\ cm^2$",
+   "$24\\ cm^2$",
+   "$22\\ cm^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Diện tích tấm bìa hình chữ nhật là:\n\n$6,5\\times 4=26\\ (cm^2)$\n\nDiện tích hình vuông bị cắt đi là:\n\n$2\\times 2=4\\ (cm^2)$\n\nDiện tích phần bìa còn lại là:\n\n$26-4=22\\ (cm^2)$\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002255",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình thang có trung bình cộng độ dài hai đáy là $27$ m, chiều cao bằng $\\dfrac{5}{9}$ trung bình cộng đó. Người ta dùng $\\dfrac{1}{3}$ diện tích mảnh vườn để trồng ngô. Hỏi diện tích trồng ngô là bao nhiêu mét vuông?",
+  "loi_giai": "Chiều cao mảnh vườn là:\n\n$27\\times \\dfrac{5}{9}=15\\ (m)$\n\nDiện tích hình thang bằng trung bình cộng hai đáy nhân với chiều cao.\n\nDiện tích mảnh vườn là:\n\n$27\\times 15=405\\ (m^2)$\n\nDiện tích trồng ngô là:\n\n$405\\times \\dfrac{1}{3}=135\\ (m^2)$\n\nĐáp số: $135\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002260",
+  "loai": "trac_nghiem",
+  "de": "Hình thang vuông $ABCD$ gồm hình chữ nhật $ABED$ và hình tam giác $BEC$ (như hình dưới đây). Diện tích hình tam giác $BEC$ là:",
+  "lua_chon": [
+   "$8\\ cm^2$",
+   "$12,8\\ cm^2$",
+   "$5\\ cm^2$",
+   "$4\\ cm^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Vì $ABED$ là hình chữ nhật nên $DE=AB=4$ cm.\n\nCạnh đáy $EC$ của tam giác $BEC$ là:\n\n$6,5-4=2,5\\ (cm)$\n\nChiều cao $BE$ bằng $AD=3,2$ cm.\n\nDiện tích tam giác $BEC$ là:\n\n$2,5\\times 3,2:2=4\\ (cm^2)$\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002269",
+  "loai": "tu_luan",
+  "de": "Viết số đo thích hợp vào ô trống (bảng có các cột: Hình thang, Đáy lớn, Đáy bé, Chiều cao, Diện tích):\n(1) Đáy lớn $12$ cm, đáy bé $8$ cm, chiều cao $7$ cm, diện tích …\n(2) Đáy lớn $3,6$ m, đáy bé $2,4$ m, chiều cao $1,5$ m, diện tích …",
+  "loi_giai": "(1) Diện tích hình thang là:\n\n$(12+8)\\times 7:2=70\\ (cm^2)$\n\n(2) Diện tích hình thang là:\n\n$(3,6+2,4)\\times 1,5:2=4,5\\ (m^2)$\n\nVậy ô diện tích điền lần lượt là $70\\ cm^2$ và $4,5\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002271",
+  "loai": "tu_luan",
+  "de": "Mặt một chiếc đĩa có dạng hình tròn, bán kính $10$ cm. Tính chu vi và diện tích mặt chiếc đĩa.",
+  "loi_giai": "Chu vi mặt chiếc đĩa là:\n\n$10\\times 2\\times 3,14=62,8\\ (cm)$\n\nDiện tích mặt chiếc đĩa là:\n\n$10\\times 10\\times 3,14=314\\ (cm^2)$\n\nĐáp số: chu vi $62,8$ cm; diện tích $314\\ cm^2$."
+ },
+ {
+  "ma_cau": "T1050000002275",
+  "loai": "trac_nghiem",
+  "de": "Một mảnh đất hình tam giác có độ dài đáy $32$ m, chiều cao $25$ m. Người ta dùng $\\dfrac{1}{4}$ diện tích mảnh đất để làm lối đi. Diện tích làm lối đi là:",
+  "lua_chon": [
+   "$400\\ m^2$",
+   "$100\\ m^2$",
+   "$200\\ m^2$",
+   "$300\\ m^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Diện tích mảnh đất là:\n\n$32\\times 25:2=400\\ (m^2)$\n\nDiện tích làm lối đi là:\n\n$400\\times \\dfrac{1}{4}=100\\ (m^2)$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002279",
+  "loai": "trac_nghiem",
+  "de": "Cho hình tam giác $MNP$ như hình dưới đây. Đường cao ứng với đáy $NP$ là:",
+  "lua_chon": [
+   "$MN$",
+   "$MK$",
+   "$MP$",
+   "$NP$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đường cao ứng với đáy $NP$ là đoạn thẳng kẻ từ đỉnh $M$ vuông góc với đáy $NP$.\n\nTrên hình, $MK$ vuông góc với $NP$ tại $K$.\n\nVậy đường cao ứng với đáy $NP$ là $MK$.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002290",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình thang có trung bình cộng độ dài hai đáy là $10$ m, chiều cao $6$ m. Người ta dành $12\\ m^2$ làm lối đi, phần còn lại trồng rau. Hỏi diện tích trồng rau là bao nhiêu mét vuông?",
+  "loi_giai": "Diện tích hình thang bằng trung bình cộng hai đáy nhân với chiều cao.\n\nDiện tích mảnh vườn là:\n\n$10\\times 6=60\\ (m^2)$\n\nDiện tích trồng rau là:\n\n$60-12=48\\ (m^2)$\n\nĐáp số: $48\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002294",
+  "loai": "trac_nghiem",
+  "de": "Một mảnh bìa gồm một hình chữ nhật và một hình tam giác có kích thước như hình dưới đây. Diện tích mảnh bìa đó là:",
+  "lua_chon": [
+   "$33\\ cm^2$",
+   "$42\\ cm^2$",
+   "$27\\ cm^2$",
+   "$36\\ cm^2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Diện tích hình chữ nhật là:\n\n$6\\times 4=24\\ (cm^2)$\n\nHình tam giác có đáy là $4$ cm, chiều cao là $4,5$ cm.\n\nDiện tích hình tam giác là:\n\n$4\\times 4,5:2=9\\ (cm^2)$\n\nDiện tích mảnh bìa là:\n\n$24+9=33\\ (cm^2)$\n\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002306",
+  "loai": "tu_luan",
+  "de": "Cho hình thang vuông $ABCD$ như hình vẽ. Tính diện tích hình tam giác $BDC$.",
+  "loi_giai": "Tam giác $BDC$ có đáy $DC=5$ cm.\n\nChiều cao của tam giác $BDC$ hạ từ $B$ xuống đáy $DC$ bằng chiều cao của hình thang vuông $ABCD$.\n\nHình thang vuông $ABCD$ có cạnh $AD$ vuông góc với hai đáy nên chiều cao là $AD=2$ cm.\n\nVậy chiều cao của tam giác $BDC$ ứng với đáy $DC$ là $2$ cm.\n\nDiện tích hình tam giác $BDC$ là:\n\n$5\\times 2:2=5\\ (cm^2)$\n\nĐáp số: $5\\ cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002310",
+  "loai": "trac_nghiem",
+  "de": "Một mảnh bìa gồm một hình chữ nhật và hai hình tam giác bằng nhau có kích thước như hình dưới đây. Diện tích mảnh bìa là:",
+  "lua_chon": [
+   "$27\\ cm^2$",
+   "$15\\ cm^2$",
+   "$18\\ cm^2$",
+   "$21\\ cm^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Diện tích hình chữ nhật là:\n\n$5\\times 3=15\\ (cm^2)$\n\nMỗi hình tam giác có đáy $3$ cm, chiều cao $2$ cm nên diện tích mỗi hình tam giác là:\n\n$3\\times 2:2=3\\ (cm^2)$\n\nDiện tích hai hình tam giác là:\n\n$3\\times 2=6\\ (cm^2)$\n\nDiện tích mảnh bìa là:\n\n$15+6=21\\ (cm^2)$\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002314",
+  "loai": "trac_nghiem",
+  "de": "Trong hình dưới đây có bao nhiêu hình thang?",
+  "lua_chon": [
+   "$1$ hình",
+   "$2$ hình",
+   "$3$ hình",
+   "$4$ hình"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình thang là hình tứ giác có một cặp cạnh đối diện song song.\n\nTrong hình, $AB$ song song với $MN$ và song song với $DC$.\n\nCác hình thang có trong hình là: $ABNM$, $MNCD$, $ABCD$.\n\nVậy có $3$ hình thang.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002326",
+  "loai": "trac_nghiem",
+  "de": "Từ một tấm bìa hình chữ nhật, người ta cắt đi một hình tam giác vuông ở một góc (như hình dưới đây). Diện tích phần bìa còn lại là:",
+  "lua_chon": [
+   "$58,5\\ cm^2$",
+   "$52,5\\ cm^2$",
+   "$46,5\\ cm^2$",
+   "$64,5\\ cm^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Diện tích tấm bìa hình chữ nhật là:\n\n$9 \\times 6,5 = 58,5\\ (cm^2)$\n\nHình tam giác vuông bị cắt đi có hai cạnh góc vuông dài $4\\ cm$ và $3\\ cm$. Diện tích hình tam giác là:\n\n$4 \\times 3 : 2 = 6\\ (cm^2)$\n\nDiện tích phần bìa còn lại là:\n\n$58,5 - 6 = 52,5\\ (cm^2)$\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002329",
+  "loai": "trac_nghiem",
+  "de": "Cho hình thang vuông $ABCD$ như hình dưới đây. Chiều cao của hình thang $ABCD$ là:",
+  "lua_chon": [
+   "$AB$",
+   "$DC$",
+   "$AD$",
+   "$BC$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình thang vuông $ABCD$ có hai đáy là $AB$ và $DC$. Cạnh $AD$ vuông góc với hai đáy nên $AD$ là chiều cao của hình thang.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002330",
+  "loai": "trac_nghiem",
+  "de": "Trong hình dưới đây có bao nhiêu hình tam giác?",
+  "lua_chon": [
+   "$3$ hình",
+   "$4$ hình",
+   "$5$ hình",
+   "$6$ hình"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Các hình tam giác đều có đỉnh $A$ và đáy nằm trên $BC$. Trên $BC$ có $4$ điểm $B$, $M$, $N$, $C$ nên các đoạn làm đáy là: $BM$, $BN$, $BC$, $MN$, $MC$, $NC$.\n\nCó $6$ hình tam giác: $ABM$, $ABN$, $ABC$, $AMN$, $AMC$, $ANC$.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002342",
+  "loai": "trac_nghiem",
+  "de": "Một khu vườn hình thang có đáy lớn $30$ m, đáy bé $20$ m, chiều cao $16$ m. Người ta trồng hoa trên $\\dfrac{2}{5}$ diện tích khu vườn. Diện tích trồng hoa là:",
+  "lua_chon": [
+   "$400\\ m^2$",
+   "$240\\ m^2$",
+   "$160\\ m^2$",
+   "$200\\ m^2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Diện tích khu vườn là:\n\n$(30 + 20) \\times 16 : 2 = 400\\ (m^2)$\n\nDiện tích trồng hoa là:\n\n$400 \\times \\dfrac{2}{5} = 160\\ (m^2)$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002345",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác đều?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Hình A là tam giác vuông, hình B là tam giác có một cạnh dài hơn hẳn hai cạnh kia, hình C là tam giác có ba cạnh không bằng nhau. Hình D có ba cạnh bằng nhau nên là tam giác đều.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002354",
+  "loai": "tu_luan",
+  "de": "Một lá cờ hình tam giác có độ dài đáy $30$ cm, chiều cao $20$ cm. Tính diện tích lá cờ theo đơn vị đề-xi-mét vuông.",
+  "loi_giai": "Diện tích lá cờ là:\n\n$30 \\times 20 : 2 = 300\\ (cm^2)$\n\nĐổi: $100\\ cm^2 = 1\\ dm^2$ nên $300\\ cm^2 = 3\\ dm^2$.\n\nĐáp số: $3\\ dm^2$."
+ },
+ {
+  "ma_cau": "T1050000002361",
+  "loai": "trac_nghiem",
+  "de": "Cho hình thang $ABCD$ như hình dưới đây. Chiều cao của hình thang $ABCD$ là:",
+  "lua_chon": [
+   "$AH$",
+   "$AD$",
+   "$BC$",
+   "$AB$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Chiều cao của hình thang là đoạn thẳng vuông góc với đáy $DC$ kẻ từ đỉnh $A$ của đáy bé $AB$. Trong hình, $AH$ vuông góc với $DC$ nên $AH$ là chiều cao.\n\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002363",
+  "loai": "trac_nghiem",
+  "de": "Một mảnh bìa gồm một hình vuông và một hình tam giác có kích thước như hình dưới đây. Diện tích mảnh bìa là:",
+  "lua_chon": [
+   "$28\\ cm^2$",
+   "$16\\ cm^2$",
+   "$34\\ cm^2$",
+   "$22\\ cm^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Diện tích hình vuông cạnh $4$ cm là:\n\n$4 \\times 4 = 16\\ (cm^2)$\n\nHình tam giác có đáy $4$ cm, chiều cao $3$ cm nên diện tích là:\n\n$4 \\times 3 : 2 = 6\\ (cm^2)$\n\nDiện tích mảnh bìa là:\n\n$16 + 6 = 22\\ (cm^2)$\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002370",
+  "loai": "tu_luan",
+  "de": "Một cái ao hình tròn có đường kính $10$ m. Người ta thả cá giống xuống ao, cứ $1\\ m^2$ mặt ao thả $4$ con cá. Hỏi cần thả tất cả bao nhiêu con cá giống?",
+  "loi_giai": "Bán kính của ao là:\n\n$10 : 2 = 5\\ (m)$\n\nDiện tích mặt ao là:\n\n$5 \\times 5 \\times 3,14 = 78,5\\ (m^2)$\n\nSố con cá giống cần thả là:\n\n$78,5 \\times 4 = 314$ (con)\n\nĐáp số: $314$ con cá."
+ },
+ {
+  "ma_cau": "T1050000002384",
+  "loai": "tu_luan",
+  "de": "Viết số đo thích hợp vào ô trống:\nHình tam giác (1): độ dài đáy $15\\ cm$, chiều cao $8\\ cm$, diện tích …\nHình tam giác (2): độ dài đáy $4,2\\ dm$, chiều cao $2,5\\ dm$, diện tích …",
+  "loi_giai": "Hình tam giác (1): diện tích là $15 \\times 8 : 2 = 60\\ (cm^2)$.\n\nHình tam giác (2): diện tích là $4,2 \\times 2,5 : 2 = 5,25\\ (dm^2)$.\n\nSố cần điền: hình (1) là $60\\ cm^2$; hình (2) là $5,25\\ dm^2$."
+ },
+ {
+  "ma_cau": "T1050000002386",
+  "loai": "tu_luan",
+  "de": "Một chiếc bánh có mặt hình tròn, bán kính $5\\ cm$. Tính chu vi và diện tích mặt chiếc bánh.",
+  "loi_giai": "Chu vi mặt chiếc bánh là:\n\n$5 \\times 2 \\times 3,14 = 31,4\\ (cm)$\n\nDiện tích mặt chiếc bánh là:\n\n$5 \\times 5 \\times 3,14 = 78,5\\ (cm^2)$\n\nĐáp số: chu vi $31,4$ cm; diện tích $78,5\\ cm^2$."
+ }
+]

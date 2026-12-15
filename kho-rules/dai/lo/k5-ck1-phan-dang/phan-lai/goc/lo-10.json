@@ -1,0 +1,494 @@
+[
+ {
+  "ma_cau": "T1050000002751",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $375,86 + 29,05$",
+  "loi_giai": "Đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 375,86 \\\\ +\\ \\ 29,05 \\\\ \\hline 404,91 \\end{array}$\n\nVậy $375,86 + 29,05 = 404,91$."
+ },
+ {
+  "ma_cau": "T1050000002752",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $80,475 - 26,827$",
+  "loi_giai": "Đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 80,475 \\\\ -\\ \\ 26,827 \\\\ \\hline 53,648 \\end{array}$\n\nVậy $80,475 - 26,827 = 53,648$."
+ },
+ {
+  "ma_cau": "T1050000002753",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $48,16 \\times 3,4$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $4816 \\times 4 = 19264$; $4816 \\times 3 = 14448$ (viết lùi sang trái một cột).\n\n$\\begin{array}{r} 48,16 \\\\ \\times\\ \\ 3,4 \\\\ \\hline 19264 \\\\ 14448\\phantom{0} \\\\ \\hline 163,744 \\end{array}$\n\nHai thừa số có tất cả $2 + 1 = 3$ chữ số ở phần thập phân nên ở tích tách ba chữ số bằng dấu phẩy.\n\nVậy $48,16 \\times 3,4 = 163,744$."
+ },
+ {
+  "ma_cau": "T1050000002755",
+  "loai": "tu_luan",
+  "de": "Viết số thập phân thích hợp vào chỗ chấm:\na) $3\\ km^2\\ 5$ ha $= \\ldots\\ km^2$\nb) $7$ ha $250\\ m^2 = \\ldots$ ha\nc) $4,5$ tấn $= \\ldots\\ kg$\nd) $2\\ m^2\\ 7\\ cm^2 = \\ldots\\ m^2$",
+  "loi_giai": "a) $1\\ km^2 = 100$ ha nên $5$ ha $= 0,05\\ km^2$.\n\nVậy $3\\ km^2\\ 5$ ha $= 3,05\\ km^2$.\n\nb) $1$ ha $= 10000\\ m^2$ nên $250\\ m^2 = 0,025$ ha.\n\nVậy $7$ ha $250\\ m^2 = 7,025$ ha.\n\nc) $1$ tấn $= 1000\\ kg$ nên $4,5$ tấn $= 4,5 \\times 1000 = 4500\\ kg$.\n\nVậy $4,5$ tấn $= 4500\\ kg$.\n\nd) $1\\ m^2 = 10000\\ cm^2$ nên $7\\ cm^2 = 0,0007\\ m^2$.\n\nVậy $2\\ m^2\\ 7\\ cm^2 = 2,0007\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002756",
+  "loai": "tu_luan",
+  "de": "Một sân trường hình chữ nhật có chiều dài $40\\ m$, chiều rộng bằng $\\dfrac{3}{5}$ chiều dài. Giữa sân có một bồn hoa hình tròn bán kính $3\\ m$. Tính diện tích phần sân còn lại.",
+  "loi_giai": "Chiều rộng sân trường là:\n\n$40 \\times \\dfrac{3}{5} = 24\\ (m)$\n\nDiện tích sân trường là:\n\n$40 \\times 24 = 960\\ (m^2)$\n\nDiện tích bồn hoa là:\n\n$3 \\times 3 \\times 3,14 = 28,26\\ (m^2)$\n\nDiện tích phần sân còn lại là:\n\n$960 - 28,26 = 931,74\\ (m^2)$\n\nĐáp số: $931,74\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002757",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: $(1,1 + 2,2 + 3,3 + 4,4 + 5,5 + 6,6 + 7,7 + 8,8 + 9,9) : 0,9$",
+  "loi_giai": "$(1,1 + 2,2 + 3,3 + 4,4 + 5,5 + 6,6 + 7,7 + 8,8 + 9,9) : 0,9$\n\n$= \\big[(1,1 + 9,9) + (2,2 + 8,8) + (3,3 + 7,7) + (4,4 + 6,6) + 5,5\\big] : 0,9$\n\n$= (11 + 11 + 11 + 11 + 5,5) : 0,9$\n\n$= 49,5 : 0,9$\n\n$= 495 : 9$\n\n$= 55$"
+ },
+ {
+  "ma_cau": "T1050000002758",
+  "loai": "trac_nghiem",
+  "de": "Chữ số $9$ trong số thập phân $68,479$ có giá trị là:",
+  "lua_chon": [
+   "$9$",
+   "$\\dfrac{9}{10}$",
+   "$\\dfrac{9}{100}$",
+   "$\\dfrac{9}{1000}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Trong số $68,479$: chữ số $4$ ở hàng phần mười, chữ số $7$ ở hàng phần trăm, chữ số $9$ ở hàng phần nghìn.\n\nVậy chữ số $9$ có giá trị là $\\dfrac{9}{1000}$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002759",
+  "loai": "trac_nghiem",
+  "de": "Số lớn nhất trong các số: $5,907$; $5,709$; $5,509$; $5,059$ là:",
+  "lua_chon": [
+   "$5,709$",
+   "$5,059$",
+   "$5,907$",
+   "$5,509$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Các số đều có phần nguyên là $5$. So sánh hàng phần mười: $9$; $7$; $5$; $0$.\n\nChữ số hàng phần mười của $5,907$ lớn nhất nên $5,907$ là số lớn nhất.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002762",
+  "loai": "trac_nghiem",
+  "de": "Diện tích tam giác $ABC$ có độ dài đáy là $10$ cm và chiều cao $6$ cm như hình bên là:",
+  "lua_chon": [
+   "$60\\ cm^2$",
+   "$30\\ cm$",
+   "$30\\ cm^2$",
+   "$3\\ dm^2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Diện tích tam giác $ABC$ là:\n\n$10 \\times 6 : 2 = 30\\ (cm^2)$\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002763",
+  "loai": "tu_luan",
+  "de": "Đúng điền Đ, sai điền S vào ô trống.\na) $0,4$ km $= 4000$ m …\nb) $3$ ha $= 30000\\ m^2$ …\nc) $16,3$ kg $= 16300$ g …\nd) $\\dfrac{2}{3}$ giờ $= 40$ phút …",
+  "loi_giai": "a) $1$ km $= 1000$ m nên $0,4$ km $= 0,4 \\times 1000 = 400$ m, không phải $4000$ m. Vậy ý a) Sai (S).\n\nb) $1$ ha $= 10000\\ m^2$ nên $3$ ha $= 30000\\ m^2$. Vậy ý b) Đúng (Đ).\n\nc) $1$ kg $= 1000$ g nên $16,3$ kg $= 16,3 \\times 1000 = 16300$ g. Vậy ý c) Đúng (Đ).\n\nd) $1$ giờ $= 60$ phút nên $\\dfrac{2}{3}$ giờ $= 60 \\times \\dfrac{2}{3} = 40$ phút. Vậy ý d) Đúng (Đ)."
+ },
+ {
+  "ma_cau": "T1050000002764",
+  "loai": "tu_luan",
+  "de": "Nối. (Nối mỗi số ở khung chữ nhật với số bằng nó ở khung hình bầu dục: các khung chữ nhật ghi $7,050$; $2\\dfrac{3}{100}$; $\\dfrac{53}{10}$; $32,500$; các khung bầu dục ghi $2,03$; $32,5$; $7,05$; $5,3$.)",
+  "loi_giai": "$7,050 = 7,05$ (bỏ chữ số $0$ ở tận cùng bên phải phần thập phân).\n\n$2\\dfrac{3}{100} = 2 + 0,03 = 2,03$.\n\n$\\dfrac{53}{10} = 5,3$.\n\n$32,500 = 32,5$ (bỏ hai chữ số $0$ ở tận cùng bên phải phần thập phân).\n\nVậy ta nối: $7,050$ với $7,05$; $2\\dfrac{3}{100}$ với $2,03$; $\\dfrac{53}{10}$ với $5,3$; $32,500$ với $32,5$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002765",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính.\n$705,16 + 24,774$",
+  "loi_giai": "Viết $705,16$ thành $705,160$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 705,160 \\\\ +\\ \\ 24,774 \\\\ \\hline 729,934 \\end{array}$\n\nVậy $705,16 + 24,774 = 729,934$."
+ },
+ {
+  "ma_cau": "T1050000002766",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính.\n$424,3 - 36,37$",
+  "loi_giai": "Viết $424,3$ thành $424,30$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 424,30 \\\\ -\\ \\ 36,37 \\\\ \\hline 387,93 \\end{array}$\n\nVậy $424,3 - 36,37 = 387,93$."
+ },
+ {
+  "ma_cau": "T1050000002767",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính.\n$3,4 \\times 4,5$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $34 \\times 5 = 170$; $34 \\times 4 = 136$ (viết lùi sang trái một cột).\n\n$\\begin{array}{r} 3,4 \\\\ \\times\\ \\ 4,5 \\\\ \\hline 170 \\\\ 136\\phantom{0} \\\\ \\hline 15,30 \\end{array}$\n\nHai thừa số có tất cả $1 + 1 = 2$ chữ số ở phần thập phân nên ở tích tách hai chữ số bằng dấu phẩy: $15,30 = 15,3$.\n\nVậy $3,4 \\times 4,5 = 15,3$."
+ },
+ {
+  "ma_cau": "T1050000002768",
+  "loai": "tu_luan",
+  "de": "Mua $2,5$ kg táo hết $75000$ đồng. Bác Nam mua $5$ kg cùng loại đó, bác đưa cho người bán hàng tờ tiền $200000$ đồng. Hỏi người bán hàng phải trả lại bác Nam bao nhiêu tiền?",
+  "loi_giai": "$5$ kg gấp $2,5$ kg số lần là:\n\n$5 : 2,5 = 2$ (lần)\n\nSố tiền bác Nam phải trả để mua $5$ kg táo là:\n\n$75000 \\times 2 = 150000$ (đồng)\n\nSố tiền người bán hàng phải trả lại bác Nam là:\n\n$200000 - 150000 = 50000$ (đồng)\n\nĐáp số: $50000$ đồng."
+ },
+ {
+  "ma_cau": "T1050000002769",
+  "loai": "tu_luan",
+  "de": "Nhà An có một thửa ruộng hình thang $ABCD$ có các kích thước như hình vẽ.\na) Em hãy giúp An tính diện tích thửa ruộng.\nb) Bố An muốn mở rộng diện tích thửa ruộng thành hình chữ nhật. Tính diện tích phần mở rộng.",
+  "loi_giai": "a) Hình thang $ABCD$ có đáy bé $AB = 20,5\\ m$, đáy lớn $CD = 31,5\\ m$, chiều cao $AD = 10\\ m$.\n\nDiện tích thửa ruộng là:\n\n$(20,5 + 31,5) \\times 10 : 2 = 260\\ (m^2)$\n\nb) Mở rộng thành hình chữ nhật $AECD$ có chiều dài $31,5\\ m$ và chiều rộng $10\\ m$.\n\nDiện tích hình chữ nhật $AECD$ là:\n\n$31,5 \\times 10 = 315\\ (m^2)$\n\nDiện tích phần mở rộng là:\n\n$315 - 260 = 55\\ (m^2)$\n\nĐáp số: a) $260\\ m^2$; b) $55\\ m^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002770",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân \"Ba mươi hai phẩy mười tám\" được viết là:",
+  "lua_chon": [
+   "$342,18$",
+   "$32,08$",
+   "$320,08$",
+   "$32,18$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "“Ba mươi hai” viết là $32$ (phần nguyên); sau dấu phẩy đọc “mười tám” là $18$ (phần thập phân).\n\nSố đó là $32,18$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002771",
+  "loai": "trac_nghiem",
+  "de": "Trong các số thập phân $6,86$; $5,68$; $6,78$; $5,76$; số thập phân lớn nhất là:",
+  "lua_chon": [
+   "$6,86$",
+   "$5,68$",
+   "$6,78$",
+   "$5,76$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Hai số có phần nguyên lớn hơn là $6,86$ và $6,78$ (phần nguyên $6 > 5$).\n\nTrong hai số đó, hàng phần mười: $8 > 7$ nên $6,86 > 6,78$.\n\nVậy $6,86$ là số lớn nhất.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002772",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số thập phân $47,35$ đến hàng phần mười, ta được số:",
+  "lua_chon": [
+   "$47,3$",
+   "$47,4$",
+   "$47,5$",
+   "$47,6$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Làm tròn đến hàng phần mười thì xét chữ số hàng phần trăm.\n\nChữ số hàng phần trăm là $5$ nên làm tròn lên: $47,35$ thành $47,4$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002773",
+  "loai": "trac_nghiem",
+  "de": "Cho: $2\\ km^2 = \\ldots$ ha. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$20$ ha",
+   "$0,2$ ha",
+   "$20000$ ha",
+   "$200$ ha"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Ta có $1\\ km^2 = 100$ ha.\n\nDo đó $2\\ km^2 = 2 \\times 100 = 200$ ha.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002774",
+  "loai": "trac_nghiem",
+  "de": "Số $92,7$ bằng số thập phân nào dưới đây?",
+  "lua_chon": [
+   "$92,070$",
+   "$92,70$",
+   "$92,07$",
+   "$927$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Thêm chữ số $0$ vào bên phải phần thập phân của một số thập phân thì được số thập phân bằng nó.\n\n$92,7 = 92,70$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002776",
+  "loai": "tu_luan",
+  "de": "Mỗi đồ vật dưới đây có dạng hình tam giác gì? (Dưới mỗi đồ vật có một ô để ghi tên loại tam giác; bốn đồ vật theo thứ tự từ trái sang phải: khung tranh hình tam giác, lá cờ, cầu trượt, ê ke.)",
+  "loi_giai": "Quan sát các góc của mỗi hình tam giác:\n\nKhung tranh có ba cạnh bằng nhau nên có dạng hình tam giác đều.\n\nLá cờ có ba góc đều nhọn nên có dạng hình tam giác nhọn.\n\nCầu trượt có một góc lớn hơn góc vuông nên có dạng hình tam giác tù.\n\nÊ ke có một góc vuông nên có dạng hình tam giác vuông.\n\nVậy theo thứ tự từ trái sang phải: tam giác đều; tam giác nhọn; tam giác tù; tam giác vuông.\n\n**Ghi chú:** Loại tam giác đọc từ hình: khung tranh ba cạnh bằng nhau (tam giác đều — cũng có ba góc nhọn), lá cờ hai cạnh bên bằng nhau nhưng góc ở đầu nhọn hẹp hơn hẳn hai góc sát cán (không đều), nên bốn hình là bốn loại khác nhau.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002777",
+  "loai": "tu_luan",
+  "de": "Viết số thích hợp vào chỗ trống:\na) $7$ tấn $236$ kg $= …$ tấn\nb) $9\\ m^2\\ 5\\ dm^2 = …\\ m^2$\nc) $9500$ ha $= …\\ km^2$\nd) $7350$ g $= …$ kg $…$ g",
+  "loi_giai": "a) $236$ kg $= 0,236$ tấn nên $7$ tấn $236$ kg $= 7,236$ tấn.\n\nVậy $7$ tấn $236$ kg $= 7,236$ tấn.\n\nb) $1\\ m^2 = 100\\ dm^2$ nên $5\\ dm^2 = 0,05\\ m^2$.\n\nVậy $9\\ m^2\\ 5\\ dm^2 = 9,05\\ m^2$.\n\nc) $1\\ km^2 = 100$ ha nên $9500$ ha $= 9500 : 100 = 95\\ km^2$.\n\nVậy $9500$ ha $= 95\\ km^2$.\n\nd) $7350$ g $= 7000$ g $+ 350$ g $= 7$ kg $350$ g.\n\nVậy $7350$ g $= 7$ kg $350$ g."
+ },
+ {
+  "ma_cau": "T1050000002778",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính:\n$9,4 \\times 4,5$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $94 \\times 5 = 470$; $94 \\times 4 = 376$ (viết lùi sang trái một cột).\n\n$\\begin{array}{r} 9,4 \\\\ \\times\\ \\ 4,5 \\\\ \\hline 470 \\\\ 376\\phantom{0} \\\\ \\hline 42,30 \\end{array}$\n\nHai thừa số có tất cả $1 + 1 = 2$ chữ số ở phần thập phân nên ở tích tách hai chữ số bằng dấu phẩy: $42,30 = 42,3$.\n\nVậy $9,4 \\times 4,5 = 42,3$."
+ },
+ {
+  "ma_cau": "T1050000002779",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính:\n$5,75 : 2,5$",
+  "loi_giai": "Số chia có một chữ số ở phần thập phân nên chuyển dấu phẩy của số bị chia và số chia sang phải một chữ số: $5,75 : 2,5 = 57,5 : 25$.\n\n$57 : 25 = 2$ (dư $7$); hết phần nguyên, viết dấu phẩy vào bên phải thương; hạ $5$ được $75$; $75 : 25 = 3$ (dư $0$).\n\nVậy $5,75 : 2,5 = 2,3$."
+ },
+ {
+  "ma_cau": "T1050000002781",
+  "loai": "tu_luan",
+  "de": "Đúng ghi Đ, sai ghi S vào ô trống:\nBãi thả khí cầu của một công ty có dạng hình tròn, đường kính $20$ m.\na) Bán kính bãi thả khí cầu đó là: $20 : 2 = 10$ (m) …\nb) Diện tích bãi thả khí cầu đó là: $20 \\times 20 \\times 3,14 = 1256$ ($m^2$) …",
+  "loi_giai": "a) Bán kính bằng một nửa đường kính: $20 : 2 = 10$ (m). Vậy ý a) Đúng (Đ).\n\nb) Diện tích hình tròn $=$ bán kính $\\times$ bán kính $\\times 3,14$.\n\nDiện tích bãi thả khí cầu là: $10 \\times 10 \\times 3,14 = 314\\ (m^2)$.\n\nPhép tính trong đề dùng đường kính ($20 \\times 20 \\times 3,14 = 1256$) nên không đúng. Vậy ý b) Sai (S)."
+ },
+ {
+  "ma_cau": "T1050000002782",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác vuông?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Hình tam giác vuông là hình tam giác có một góc vuông.\n\nHình A có ba góc nhọn.\n\nHình B có một góc vuông (có kí hiệu góc vuông).\n\nHình C có ba góc nhọn.\n\nHình D có một góc tù.\n\nVậy hình B là hình tam giác vuông.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002783",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác vuông?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình tam giác vuông có một góc vuông. Trong các hình, chỉ hình C có kí hiệu góc vuông.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002784",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác vuông?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Hình tam giác vuông là hình tam giác có một góc vuông.\n\nTrong bốn hình, chỉ có hình D có ký hiệu góc vuông ở một đỉnh.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002785",
+  "loai": "trac_nghiem",
+  "de": "Trong hình dưới đây có bao nhiêu hình thang?",
+  "lua_chon": [
+   "$1$ hình",
+   "$2$ hình",
+   "$4$ hình",
+   "$3$ hình"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Hình thang là hình tứ giác có hai cạnh đối song song.\n\nTrong hình, $AB$, $MN$, $DC$ song song với nhau.\n\nCác hình thang có trong hình là: hình thang $ABCD$, hình thang $ABNM$, hình thang $MNCD$.\n\nVậy có $3$ hình thang.\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002786",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình thang?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình thang là hình tứ giác có một cặp cạnh đối diện song song.\n\nHình A là tứ giác nhưng không có cặp cạnh đối diện nào song song.\n\nHình B là hình tam giác, hình D là hình ngũ giác.\n\nHình C là tứ giác có hai cạnh đáy song song (một cạnh nằm ngang ở trên, một cạnh nằm ngang ở dưới).\n\nVậy hình C là hình thang.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002787",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình thang?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình thang là hình tứ giác có một cặp cạnh đối diện song song. Hình A là tứ giác không có cặp cạnh đối nào song song, hình B là tam giác, hình D là hình ngũ giác. Hình C là tứ giác có hai cạnh đáy song song nên là hình thang.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002788",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình thang?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình thang là hình tứ giác có một cặp cạnh đối song song.\n\nHình A là tứ giác không có cặp cạnh đối nào song song, hình B là hình tam giác, hình D là hình ngũ giác, chỉ hình C có hai cạnh đáy song song.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002789",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác tù?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Tam giác tù là tam giác có một góc tù (lớn hơn góc vuông).\n\nHình A có một góc vuông nên là tam giác vuông.\n\nHình C và hình D có ba góc đều nhọn.\n\nHình B có một góc ở đỉnh bên trái lớn hơn góc vuông nên là tam giác tù.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002790",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác tù?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình tam giác tù là hình tam giác có một góc tù.\n\nHình A có một góc vuông, hình B và hình D có ba góc nhọn, chỉ hình C có một góc tù ở đỉnh bên trái.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002791",
+  "loai": "tu_luan",
+  "de": "Điền chữ số thích hợp vào ô trống:",
+  "loi_giai": "**Bước 1:** Tìm chữ số ở hàng phần trăm của số trừ\n\nHàng phần trăm: $3$ trừ đi một chữ số mà được $5$. Vì $3$ bé hơn $5$ nên phải lấy $13$ trừ (mượn $1$ phần mười).\n\nSố trừ bằng số bị trừ trừ đi hiệu: $13 - 5 = 8$. Chữ số cần điền ở số trừ là $8$, số trừ là $2,88$.\n\n**Bước 2:** Tìm chữ số ở hàng phần mười của số bị trừ\n\nHàng phần mười: hiệu là $4$, số trừ là $8$, cộng thêm $1$ đã mượn ở hàng phần trăm là $9$.\n\nSố bị trừ bằng hiệu cộng số trừ: $4 + 9 = 13$. Vì $13$ lớn hơn $9$ nên hàng phần mười đã mượn $1$ ở hàng đơn vị, chữ số cần điền ở số bị trừ là $3$.\n\nSố bị trừ là $7,33$.\n\n**Bước 3:** Tìm chữ số ở hàng đơn vị của hiệu\n\nHàng đơn vị: số trừ $2$ thêm $1$ đã mượn là $3$; $7 - 3 = 4$.\n\nHiệu là $4,45$.\n\nThử lại: $7,33 - 2,88 = 4,45$.\n\nVậy các chữ số cần điền theo thứ tự từ trái sang phải là $3$, $8$, $4$ (phép tính: $7,33 - 2,88 = 4,45$).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002792",
+  "loai": "trac_nghiem",
+  "de": "Hình nào dưới đây là hình tam giác đều?",
+  "lua_chon": [
+   "Hình A",
+   "Hình B",
+   "Hình C",
+   "Hình D"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Hình tam giác đều có ba cạnh bằng nhau.\n\nHình A và hình D là tam giác có ba cạnh dài khác nhau, hình B là tam giác vuông, chỉ hình C có ba cạnh bằng nhau.\n\nChọn C.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002793",
+  "loai": "tra_loi_ngan",
+  "de": "Điền số thích hợp vào chỗ chấm",
+  "loi_giai": "Ô thứ nhất: $3,75+14,2=17,95$\n\nÔ thứ hai: $17,95-8,95=9$\n\nÔ thứ ba: $9\\times 4=36$\n\nCác số cần điền theo thứ tự là $17,95$; $9$; $36$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002794",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào chỗ trống:\na. Diện tích của hình 1 là … $cm^2$.\nb. Diện tích của hình 2 là … $cm^2$.\nc. Diện tích hình 2 lớn hơn diện tích hình 1 là … $cm^2$.",
+  "loi_giai": "a) Diện tích hình $1$ là: $(2,5+3,5)\\times 2:2=6\\ (cm^2)$\n\nb) Diện tích hình $2$ là: $(3+4,5)\\times 2:2=7,5\\ (cm^2)$\n\nc) Diện tích hình $2$ lớn hơn diện tích hình $1$ là: $7,5-6=1,5\\ (cm^2)$\n\nVậy a) $6\\ cm^2$; b) $7,5\\ cm^2$; c) $1,5\\ cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002795",
+  "loai": "trac_nghiem",
+  "de": "Diện tích hình tam giác vuông $BAC$ dưới đây là:",
+  "lua_chon": [
+   "$3\\ cm^2$",
+   "$4\\ cm^2$",
+   "$5\\ cm^2$",
+   "$6\\ cm^2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Tam giác $BAC$ vuông tại $A$, hai cạnh góc vuông là $AB = 3\\ cm$ và $AC = 4\\ cm$.\n\nDiện tích tam giác là:\n\n$3 \\times 4 : 2 = 6\\ (cm^2)$\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000633",
+  "loai": "tu_luan",
+  "de": "Hình thang có một cạnh bên vuông góc với hai đáy gọi là hình thang vuông.\nSử dụng ê ke để kiểm tra xem mỗi hình thang dưới đây có phải là hình thang vuông hay không.",
+  "dap_an": "Hình bên trái: không phải hình thang vuông; hình bên phải: là hình thang vuông",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Muốn biết hình thang có vuông hay không, phải tìm đúng hai đáy (cặp cạnh song song) trước, rồi mới dùng ê ke xem có cạnh bên nào vuông góc với hai đáy.\n\n**Bước 1.** Hình bên trái có cạnh trên và cạnh dưới nằm ngang, song song với nhau nên đó là hai đáy; hai cạnh còn lại là cạnh bên.\n\n**Bước 2.** Đặt ê ke vào góc giữa từng cạnh bên và đáy của hình bên trái: cả hai cạnh bên đều xiên, không tạo góc vuông với đáy, nên hình này không phải hình thang vuông.\n\n**Bước 3.** Hình bên phải đặt nghiêng: cạnh xiên dài bên trái và cạnh bên phải song song với nhau nên đó là hai đáy; cạnh phía trên và cạnh phía dưới là hai cạnh bên.\n\n**Bước 4.** Đặt ê ke vào góc giữa cạnh bên phía trên và hai đáy: các góc đó là góc vuông, nên cạnh bên này vuông góc với hai đáy và hình bên phải là hình thang vuông.\n\n**Chú ý:** Hình thang vuông có thể đặt nghiêng, hai đáy không nhất thiết nằm ngang.\n\n**Phần 2. Trình bày**\n\nHình bên trái: hai cạnh bên đều không vuông góc với hai đáy nên không phải hình thang vuông.\nHình bên phải: cạnh bên phía trên vuông góc với hai đáy nên là hình thang vuông.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000673",
+  "loai": "tu_luan",
+  "de": "Vẽ vào vở các hình sau (hình thang ABCD, hình thoi MNPQ và hình bình hành HIKL vẽ trên lưới ô vuông như hình).",
+  "dap_an": "Hình thang ABCD: đáy AB 3 ô, đáy DC 7 ô, cao 4 ô. Hình thoi MNPQ: hai đường chéo MP, NQ cùng dài 4 ô, cắt nhau ở trung điểm. Hình bình hành HIKL: HL và IK thẳng đứng dài 2 ô, I lệch sang phải 3 ô và xuống 2 ô so với H.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Vẽ trên lưới ô vuông thì đếm ô để đặt đúng từng đỉnh, rồi nối các đỉnh theo thứ tự tên hình.\n\n**Bước 1.** Hình thang ABCD: vẽ đáy lớn DC nằm ngang dài 7 ô. Lên trên 4 ô, lệch sang phải 1 ô so với D, vẽ đáy bé AB dài 3 ô song song với DC, rồi nối AD và BC.\n\n**Bước 2.** Hình thoi MNPQ: đặt M và P trên cùng một hàng cách nhau 4 ô, đặt N cao hơn 2 ô và Q thấp hơn 2 ô ở cột chính giữa MP, rồi nối M, N, P, Q.\n\n**Bước 3.** Hình bình hành HIKL: vẽ HL thẳng đứng dài 2 ô, từ H đi sang phải 3 ô, xuống 2 ô được I, vẽ IK thẳng đứng dài 2 ô, rồi nối LK.\n\n**Bước 4.** Kiểm tra lại: hình thang có đúng một cặp cạnh song song (AB và DC), hình thoi có bốn cạnh bằng nhau, hình bình hành có hai cặp cạnh đối song song và bằng nhau.\n\n**Phần 2. Trình bày**\n\nHình thang ABCD: đáy DC dài 7 ô, đáy AB dài 3 ô, A cao hơn D 4 ô và lệch sang phải 1 ô.\nHình thoi MNPQ: MP dài 4 ô nằm ngang, NQ dài 4 ô thẳng đứng, cắt nhau tại trung điểm mỗi đoạn.\nHình bình hành HIKL: HL và IK thẳng đứng dài 2 ô, I lệch sang phải 3 ô và xuống 2 ô so với H.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000677",
+  "loai": "trac_nghiem",
+  "de": "Khoanh vào chữ đặt trước câu trả lời đúng.\nViệt cắt các miếng bìa rồi ghép thành các hình như dưới đây (Hình 1, Hình 2, Hình 3).\nViệt đã sử dụng miếng bìa hình thang để ghép ở hình nào?",
+  "lua_chon": [
+   "Hình 1",
+   "Hình 2",
+   "Hình 3",
+   "Hình 2 và hình 3"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình thang là tứ giác có một cặp cạnh đối diện song song, nên phải xét từng miếng bìa bốn cạnh trong ba hình.\n\n**Bước 1.** Xét Hình 1: thân cá là tứ giác có bốn cạnh đều xiên, không có cặp cạnh đối diện nào song song, nên không phải hình thang; các miếng còn lại là hình tam giác.\n\n**Bước 2.** Xét Hình 2: thân xe có cạnh trên và cạnh dưới song song với nhau, hai cạnh bên xiên, nên thân xe là hình thang.\n\n**Bước 3.** Xét Hình 3: thân thuyền có cạnh trên nằm ngang nhưng cạnh dưới xiên lên, không song song với cạnh trên; hai cạnh bên cũng không song song, nên thân thuyền không phải hình thang.\n\n**Chú ý:** Thân thuyền nhìn thoáng qua giống hình thang, nhưng cạnh dưới bị nghiêng nên dễ chọn nhầm phương án D.\n\n**Phần 2. Trình bày**\n\nChỉ Hình 2 có miếng bìa hình thang (thân xe).\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000681",
+  "loai": "tu_luan",
+  "de": "Rô-bốt có một tấm kính dạng hình chữ nhật với chiều dài 18 dm và chiều rộng 15 dm.\nb) Vẽ cách chia tấm kính của Rô-bốt thành 5 tấm kính hình chữ nhật, mỗi tấm kính có chiều dài 9 dm và chiều rộng 6 dm.",
+  "dap_an": "Dải trên cao 6 dm chia đôi thành 2 tấm (chiều dài 9 dm nằm ngang), dải dưới cao 9 dm chia thành 3 tấm (rộng 6 dm, chiều dài 9 dm đứng dọc)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tấm nhỏ có thể đặt nằm (9 dm theo chiều ngang) hoặc đặt đứng (9 dm theo chiều dọc). Phải ghép sao cho các cạnh cộng lại vừa đúng 18 dm và 15 dm.\n\n**Bước 1.** Thấy $15=6+9$ nên chia tấm kính theo chiều cao thành một dải cao 6 dm và một dải cao 9 dm.\n\n**Bước 2.** Dải cao 6 dm, dài 18 dm: đặt tấm nhỏ nằm, $18=9+9$ nên được 2 tấm dài 9 dm, rộng 6 dm.\n\n**Bước 3.** Dải cao 9 dm, dài 18 dm: đặt tấm nhỏ đứng, $18=6+6+6$ nên được 3 tấm rộng 6 dm, dài 9 dm.\n\n**Bước 4.** Kiểm tra: $2+3=5$ tấm, đúng yêu cầu của đề.\n\n**Phần 2. Trình bày**\n\nKẻ một đường ngang cách cạnh trên 6 dm, chia tấm kính thành dải trên cao 6 dm và dải dưới cao 9 dm.\nDải trên: kẻ một đường dọc cách cạnh trái 9 dm, được 2 tấm, mỗi tấm dài 9 dm, rộng 6 dm.\nDải dưới: kẻ hai đường dọc cách cạnh trái 6 dm và 12 dm, được 3 tấm, mỗi tấm dài 9 dm, rộng 6 dm.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000682",
+  "loai": "tu_luan",
+  "de": "Mỗi đồ vật dưới đây có dạng hình tam giác gì? (khung kệ, lá cờ, cầu trượt, thước ê ke)",
+  "dap_an": "Khung kệ: tam giác đều (ba góc nhọn); lá cờ: tam giác nhọn; cầu trượt: tam giác tù; thước ê ke: tam giác vuông",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phân loại tam giác theo góc: có một góc vuông là tam giác vuông, có một góc tù là tam giác tù, ba góc đều nhọn là tam giác nhọn; ba cạnh bằng nhau là tam giác đều.\n\n**Bước 1.** Khung kệ có ba cạnh dài bằng nhau nên là hình tam giác đều, ba góc của nó đều bằng 60° nên cũng là tam giác nhọn.\n\n**Bước 2.** Lá cờ có ba góc đều bé hơn góc vuông nên có dạng hình tam giác nhọn.\n\n**Bước 3.** Cầu trượt có góc ở đỉnh trên mở rất rộng, lớn hơn góc vuông, nên có dạng hình tam giác tù.\n\n**Bước 4.** Thước ê ke có một góc vuông nên có dạng hình tam giác vuông.\n\n**Phần 2. Trình bày**\n\nKhung kệ có dạng hình tam giác đều.\nLá cờ có dạng hình tam giác nhọn.\nCầu trượt có dạng hình tam giác tù.\nThước ê ke có dạng hình tam giác vuông.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000688",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm cho thích hợp.\nCho hình vẽ cái chậu gồm 3 hình A, B và C (như hình dưới đây), biết rằng mỗi ô vuông có cạnh dài 1 cm.\n– Diện tích hình A là ………\n– Diện tích hình B là ………\n– Diện tích hình C là ………\n– Diện tích hình cái chậu là ………",
+  "dap_an": "A: $30\\,cm^2$; B: $4,5\\,cm^2$; C: $4,5\\,cm^2$; cái chậu: $39\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình A là hình thang có hai đáy nằm ngang, hình B và hình C là tam giác vuông; đếm ô vuông để lấy số đo rồi tính từng hình, cái chậu là tổng ba hình.\n\n**Bước 1.** Đếm số đo hình A: đáy trên dài 13 ô, đáy dưới dài 7 ô, khoảng cách giữa hai đáy là 3 ô; tính diện tích hình thang A.\n\n**Bước 2.** Đếm số đo hình B: là tam giác vuông có cạnh thẳng đứng 3 ô và cạnh nằm ngang phía trên 3 ô; lấy hai cạnh góc vuông nhân với nhau rồi chia 2.\n\n**Bước 3.** Hình C giống hình B (hai cạnh góc vuông cùng 3 ô), nên diện tích bằng diện tích hình B.\n\n**Bước 4.** Cộng diện tích ba hình A, B, C để được diện tích cái chậu.\n\n**Chú ý:** Đáy dưới của hình A gồm cả phần trên hình B, khe hở ở giữa và phần trên hình C (3 + 1 + 3 = 7 ô).\n\n**Phần 2. Trình bày**\n\nDiện tích hình A là:\n$(13+7)\\times 3:2=30\\,(cm^2)$\nDiện tích hình B là:\n$3\\times 3:2=4,5\\,(cm^2)$\nDiện tích hình C là:\n$3\\times 3:2=4,5\\,(cm^2)$\nDiện tích hình cái chậu là:\n$30+4,5+4,5=39\\,(cm^2)$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000703",
+  "loai": "tu_luan",
+  "de": "Quan sát tranh sau (một hình chữ nhật được chia thành 11 mảnh, ghi số từ 1 đến 11).\na) Viết tiếp vào chỗ chấm cho thích hợp.\nCác hình tam giác là các hình ghi số ………\nb) Tô màu vàng vào các hình tam giác nhọn, màu đỏ vào các hình tam giác vuông, màu xanh vào các hình tam giác tù và màu tím vào hình tam giác đều.",
+  "dap_an": "a) 1, 3, 4, 5, 7, 8, 9. b) Vàng: 3, 5. Đỏ: 1, 8. Xanh: 7, 9. Tím: 4",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình tam giác là mảnh có đúng ba cạnh, ba đỉnh. Sau khi tìm được các tam giác mới xét góc của từng tam giác để tô màu.\n\n**Bước 1.** Đếm số cạnh từng mảnh: mảnh 1, 3, 4, 5, 7, 8, 9 có 3 cạnh. Mảnh 6, 10, 11 có 4 cạnh, mảnh 2 có 5 cạnh nên không phải tam giác.\n\n**Bước 2.** Tìm tam giác vuông: mảnh 1 và mảnh 8 có một góc là góc của hình chữ nhật nên có một góc vuông.\n\n**Bước 3.** Tìm tam giác tù bằng ê ke: mảnh 7 (góc ở cạnh bên phải) và mảnh 9 (góc ở đỉnh trên) rộng hơn góc vuông.\n\n**Bước 4.** Mảnh 4 có ba cạnh bằng nhau nên là tam giác đều. Mảnh 3 và mảnh 5 có ba góc đều hẹp hơn góc vuông nên là tam giác nhọn.\n\n**Chú ý:** Tam giác đều 4 cũng có ba góc nhọn nhưng đề dành riêng màu tím cho nó.\n\n**Phần 2. Trình bày**\n\na) Các hình tam giác là các hình ghi số 1, 3, 4, 5, 7, 8, 9.\nb) Tô màu vàng: hình 3, hình 5.\nTô màu đỏ: hình 1, hình 8.\nTô màu xanh: hình 7, hình 9.\nTô màu tím: hình 4.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000728",
+  "loai": "tu_luan",
+  "de": "Đúng ghi Đ, sai ghi S.\nTrên lưới ô vuông có hai hình tam giác TIA và NIA (như hình vẽ).\nDiện tích hình tam giác TIA bằng một nửa diện tích hình tam giác NIA. ………",
+  "dap_an": "Đ",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác có chung đáy AI thì tam giác nào có chiều cao gấp đôi sẽ có diện tích gấp đôi.\n\n**Bước 1.** Hai tam giác TIA và NIA có chung đáy AI nằm ngang.\n\n**Bước 2.** Chiều cao là khoảng cách theo đường kẻ dọc từ đỉnh xuống đường thẳng AI: từ T xuống là 3 ô, từ N xuống là 6 ô.\n\n**Bước 3.** Chiều cao của tam giác TIA bằng một nửa chiều cao của tam giác NIA, đáy như nhau, nên diện tích tam giác TIA bằng một nửa diện tích tam giác NIA.\n\n**Chú ý:** Điểm A không nằm ngay dưới T và N, nhưng chiều cao vẫn đo theo đường thẳng đứng xuống đường thẳng AI.\n\n**Phần 2. Trình bày**\n\nHai tam giác TIA và NIA có chung đáy AI.\nChiều cao từ T là 3 ô, chiều cao từ N là 6 ô.\n$6:3=2$ nên diện tích tam giác NIA gấp 2 lần diện tích tam giác TIA.\nVậy câu đã cho đúng, ghi Đ.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000732",
+  "loai": "tu_luan",
+  "de": "Cho hình vẽ bên.\nb) Khoanh vào chữ đặt trước câu trả lời đúng.\nTrong hình vẽ trên, hình tam giác nào là hình tam giác vuông?\nA. Hình tam giác ABD\nB. Hình tam giác BCD\nC. Hình tam giác EGH",
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác vuông là tam giác có một góc vuông, nên dùng ê ke kiểm góc lớn nhất của từng tam giác.\n\n**Bước 1.** Tam giác ABD: các góc đỉnh A, B, D đều hẹp hơn góc vuông nên là tam giác nhọn.\n\n**Bước 2.** Tam giác BCD: đặt ê ke vào góc đỉnh C, hai cạnh CB và CD trùng khít hai cạnh góc vuông của ê ke nên góc đỉnh C vuông.\n\n**Bước 3.** Tam giác EGH: góc đỉnh G rộng hơn góc vuông nên là tam giác tù.\n\n**Bước 4.** Chỉ có tam giác BCD có một góc vuông.\n\n**Phần 2. Trình bày**\n\nTam giác ABD có ba góc nhọn.\nTam giác BCD có góc đỉnh C vuông.\nTam giác EGH có góc đỉnh G tù.\nVậy hình tam giác vuông là hình tam giác BCD.\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000753",
+  "loai": "tu_luan",
+  "de": "Viết số thập phân thích hợp vào chỗ chấm.\nRô-bốt chuột chở miếng pho-mát đi một vòng từ điểm A men theo đường màu xanh (như hình bên). Rô-bốt chuột đã đi được ……… m.",
+  "dap_an": "$31,4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đường màu xanh gồm ba nửa đường tròn: nửa nhỏ bán kính 2, nửa vừa bán kính 3 ở phía trên, và nửa lớn ở phía dưới có đường kính bằng tổng hai đường kính kia.\n\n**Bước 1.** Đọc hình: mũi tên 2 cm và 3 cm đều đi từ mép tới tâm của nửa đường tròn, nên đó là bán kính; từ đó tìm đường kính nửa đường tròn lớn.\n\n**Bước 2.** Độ dài một nửa đường tròn bằng chu vi cả đường tròn chia 2; tính lần lượt cho nửa nhỏ và nửa vừa.\n\n**Bước 3.** Tính độ dài nửa đường tròn lớn phía dưới theo đường kính vừa tìm.\n\n**Bước 4.** Cộng ba độ dài để được quãng đường rô-bốt đi một vòng.\n\n**Chú ý:** Hình ghi số đo bằng cm nhưng chỗ chấm ghi m (sách in lệch đơn vị); số cần điền là kết quả tính theo số đo trên hình.\n\n**Phần 2. Trình bày**\n\nBài giải\nĐường kính nửa hình tròn lớn là:\n$2\\times 2+3\\times 2=10\\,(cm)$\nĐộ dài nửa đường tròn bán kính $2\\,cm$ là:\n$2\\times 2\\times 3,14:2=6,28\\,(cm)$\nĐộ dài nửa đường tròn bán kính $3\\,cm$ là:\n$3\\times 2\\times 3,14:2=9,42\\,(cm)$\nĐộ dài nửa đường tròn đường kính $10\\,cm$ là:\n$10\\times 3,14:2=15,7\\,(cm)$\nQuãng đường rô-bốt chuột đã đi là:\n$6,28+9,42+15,7=31,4\\,(cm)$\nĐáp số: $31,4$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000759",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào chỗ chấm: Diện tích cây thông trong hình vẽ bên là ……… $cm^2$. (Hình vẽ trên giấy kẻ ô vuông, mỗi ô có cạnh 1 cm; cây thông gồm ba hình tam giác và một thân hình vuông.)",
+  "dap_an": "$54$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cây thông ghép từ ba hình tam giác và một hình vuông (thân cây); đếm ô để biết đáy, chiều cao rồi cộng các diện tích.\n\n**Bước 1.** Đếm ô ở tam giác đỏ: đáy 6 ô, chiều cao 3 ô, tức đáy 6 cm, cao 3 cm.\n\n**Bước 2.** Tam giác xanh: đáy 8 cm, chiều cao 4 cm; tam giác cam: đáy 10 cm, chiều cao 5 cm.\n\n**Bước 3.** Thân cây là hình vuông cạnh 2 ô, tức cạnh 2 cm.\n\n**Bước 4.** Tính diện tích từng phần rồi cộng lại; các phần chỉ chạm nhau, không chồng lên nhau.\n\n**Phần 2. Trình bày**\n\nDiện tích tam giác đỏ: $6\\times 3:2=9$ $(cm^2)$\nDiện tích tam giác xanh: $8\\times 4:2=16$ $(cm^2)$\nDiện tích tam giác cam: $10\\times 5:2=25$ $(cm^2)$\nDiện tích thân cây: $2\\times 2=4$ $(cm^2)$\nDiện tích cây thông: $9+16+25+4=54$ $(cm^2)$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000891",
+  "loai": "tu_luan",
+  "de": "**Bài tập 4:** Hình dưới được tạo bởi một hình tam giác và một hình thang (hình thang đáy lớn 22cm, cao 12cm; tam giác có cạnh 13cm và 9cm). Hãy tính diện tích hình đó. [có hình — chưa đưa hình]",
+  "dap_an": "268,5 cm² (cần đối chiếu hình)",
+  "loi_giai": "Chia hình thành hình thang và tam giác, tính riêng rồi cộng (số đo đọc từ hình: thang đáy lớn 22cm, đáy bé 13cm, cao 12cm; tam giác đáy 13cm, cao 9cm).\nThang: (22 + 13) × 12 : 2 = 210 (cm²)\nTam giác: 13 × 9 : 2 = 58,5 (cm²)\nCả hình: 210 + 58,5 = 268,5 (cm²)\nĐáp số: 268,5 cm²"
+ }
+]

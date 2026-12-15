@@ -1,0 +1,190 @@
+[
+ {
+  "ma_cau": "T1050000002729",
+  "loai": "trac_nghiem",
+  "de": "Số “Mười bảy phẩy bốn mươi hai” viết là:",
+  "lua_chon": [
+   "$107,402$",
+   "$17,402$",
+   "$17,42$",
+   "$107,42$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "“Mười bảy” viết là $17$ (phần nguyên); sau dấu phẩy đọc “bốn mươi hai” là $42$ (phần thập phân).\n\nSố đó là $17,42$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002735",
+  "loai": "tu_luan",
+  "de": "Viết số thích hợp vào chỗ chấm:\na) $x \\times 1,5 = 7,5$ thì $x = \\ldots$\nb) $x : 0,25 = 8$ thì $x = \\ldots$",
+  "loi_giai": "a) $x$ là thừa số chưa biết nên lấy tích chia cho thừa số đã biết:\n\n$x = 7,5 : 1,5$\n\n$x = 5$\n\nVậy $x = 5$.\n\nb) $x$ là số bị chia nên lấy thương nhân với số chia:\n\n$x = 8 \\times 0,25$\n\n$x = 2$\n\nVậy $x = 2$."
+ },
+ {
+  "ma_cau": "T1050000002737",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $268,4 + 57,96$",
+  "loi_giai": "Viết $268,4$ thành $268,40$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 268,40 \\\\ +\\ \\ 57,96 \\\\ \\hline 326,36 \\end{array}$\n\nVậy $268,4 + 57,96 = 326,36$."
+ },
+ {
+  "ma_cau": "T1050000002738",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $90 - 37,85$",
+  "loi_giai": "Viết $90$ thành $90,00$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 90,00 \\\\ -\\ \\ 37,85 \\\\ \\hline 52,15 \\end{array}$\n\nVậy $90 - 37,85 = 52,15$."
+ },
+ {
+  "ma_cau": "T1050000002739",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $21,45 : 6,5$",
+  "loi_giai": "Số chia có một chữ số ở phần thập phân nên chuyển dấu phẩy của số bị chia và số chia sang phải một chữ số: $21,45 : 6,5 = 214,5 : 65$.\n\n$214 : 65 = 3$ (dư $19$); hết phần nguyên, viết dấu phẩy vào bên phải thương; hạ $5$ được $195$; $195 : 65 = 3$ (dư $0$).\n\nVậy $21,45 : 6,5 = 3,3$."
+ },
+ {
+  "ma_cau": "T1050000002740",
+  "loai": "tu_luan",
+  "de": "Tìm $x$: $x + 18,7 = 50,5 - 20,5$",
+  "loi_giai": "$x + 18,7 = 50,5 - 20,5$\n\n$x + 18,7 = 30$\n\n$x$ là số hạng chưa biết nên lấy tổng trừ số hạng đã biết:\n\n$x = 30 - 18,7$\n\n$x = 11,3$"
+ },
+ {
+  "ma_cau": "T1050000002741",
+  "loai": "tu_luan",
+  "de": "Tìm $x$: $x : 2,5 = 4,2 \\times 3$",
+  "loi_giai": "$x : 2,5 = 4,2 \\times 3$\n\n$x : 2,5 = 12,6$\n\n$x$ là số bị chia nên lấy thương nhân với số chia:\n\n$x = 12,6 \\times 2,5$\n\n$x = 31,5$"
+ },
+ {
+  "ma_cau": "T1050000002744",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân gồm sáu mươi hai đơn vị, sáu phần mười, bảy phần trăm và tám phần nghìn là:",
+  "lua_chon": [
+   "$6,768$",
+   "$62,768$",
+   "$62,678$",
+   "$62,867$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Phần nguyên là $62$.\n\nPhần thập phân: hàng phần mười là $6$, hàng phần trăm là $7$, hàng phần nghìn là $8$ nên phần thập phân là $678$.\n\nSố đó là $62,678$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002751",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $375,86 + 29,05$",
+  "loi_giai": "Đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 375,86 \\\\ +\\ \\ 29,05 \\\\ \\hline 404,91 \\end{array}$\n\nVậy $375,86 + 29,05 = 404,91$."
+ },
+ {
+  "ma_cau": "T1050000002752",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $80,475 - 26,827$",
+  "loi_giai": "Đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 80,475 \\\\ -\\ \\ 26,827 \\\\ \\hline 53,648 \\end{array}$\n\nVậy $80,475 - 26,827 = 53,648$."
+ },
+ {
+  "ma_cau": "T1050000002753",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $48,16 \\times 3,4$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $4816 \\times 4 = 19264$; $4816 \\times 3 = 14448$ (viết lùi sang trái một cột).\n\n$\\begin{array}{r} 48,16 \\\\ \\times\\ \\ 3,4 \\\\ \\hline 19264 \\\\ 14448\\phantom{0} \\\\ \\hline 163,744 \\end{array}$\n\nHai thừa số có tất cả $2 + 1 = 3$ chữ số ở phần thập phân nên ở tích tách ba chữ số bằng dấu phẩy.\n\nVậy $48,16 \\times 3,4 = 163,744$."
+ },
+ {
+  "ma_cau": "T1050000002758",
+  "loai": "trac_nghiem",
+  "de": "Chữ số $9$ trong số thập phân $68,479$ có giá trị là:",
+  "lua_chon": [
+   "$9$",
+   "$\\dfrac{9}{10}$",
+   "$\\dfrac{9}{100}$",
+   "$\\dfrac{9}{1000}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Trong số $68,479$: chữ số $4$ ở hàng phần mười, chữ số $7$ ở hàng phần trăm, chữ số $9$ ở hàng phần nghìn.\n\nVậy chữ số $9$ có giá trị là $\\dfrac{9}{1000}$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002759",
+  "loai": "trac_nghiem",
+  "de": "Số lớn nhất trong các số: $5,907$; $5,709$; $5,509$; $5,059$ là:",
+  "lua_chon": [
+   "$5,709$",
+   "$5,059$",
+   "$5,907$",
+   "$5,509$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Các số đều có phần nguyên là $5$. So sánh hàng phần mười: $9$; $7$; $5$; $0$.\n\nChữ số hàng phần mười của $5,907$ lớn nhất nên $5,907$ là số lớn nhất.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002765",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính.\n$705,16 + 24,774$",
+  "loi_giai": "Viết $705,16$ thành $705,160$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 705,160 \\\\ +\\ \\ 24,774 \\\\ \\hline 729,934 \\end{array}$\n\nVậy $705,16 + 24,774 = 729,934$."
+ },
+ {
+  "ma_cau": "T1050000002766",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính.\n$424,3 - 36,37$",
+  "loi_giai": "Viết $424,3$ thành $424,30$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 424,30 \\\\ -\\ \\ 36,37 \\\\ \\hline 387,93 \\end{array}$\n\nVậy $424,3 - 36,37 = 387,93$."
+ },
+ {
+  "ma_cau": "T1050000002767",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính.\n$3,4 \\times 4,5$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $34 \\times 5 = 170$; $34 \\times 4 = 136$ (viết lùi sang trái một cột).\n\n$\\begin{array}{r} 3,4 \\\\ \\times\\ \\ 4,5 \\\\ \\hline 170 \\\\ 136\\phantom{0} \\\\ \\hline 15,30 \\end{array}$\n\nHai thừa số có tất cả $1 + 1 = 2$ chữ số ở phần thập phân nên ở tích tách hai chữ số bằng dấu phẩy: $15,30 = 15,3$.\n\nVậy $3,4 \\times 4,5 = 15,3$."
+ },
+ {
+  "ma_cau": "T1050000002770",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân \"Ba mươi hai phẩy mười tám\" được viết là:",
+  "lua_chon": [
+   "$342,18$",
+   "$32,08$",
+   "$320,08$",
+   "$32,18$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "“Ba mươi hai” viết là $32$ (phần nguyên); sau dấu phẩy đọc “mười tám” là $18$ (phần thập phân).\n\nSố đó là $32,18$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002771",
+  "loai": "trac_nghiem",
+  "de": "Trong các số thập phân $6,86$; $5,68$; $6,78$; $5,76$; số thập phân lớn nhất là:",
+  "lua_chon": [
+   "$6,86$",
+   "$5,68$",
+   "$6,78$",
+   "$5,76$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Hai số có phần nguyên lớn hơn là $6,86$ và $6,78$ (phần nguyên $6 > 5$).\n\nTrong hai số đó, hàng phần mười: $8 > 7$ nên $6,86 > 6,78$.\n\nVậy $6,86$ là số lớn nhất.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002772",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số thập phân $47,35$ đến hàng phần mười, ta được số:",
+  "lua_chon": [
+   "$47,3$",
+   "$47,4$",
+   "$47,5$",
+   "$47,6$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Làm tròn đến hàng phần mười thì xét chữ số hàng phần trăm.\n\nChữ số hàng phần trăm là $5$ nên làm tròn lên: $47,35$ thành $47,4$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002774",
+  "loai": "trac_nghiem",
+  "de": "Số $92,7$ bằng số thập phân nào dưới đây?",
+  "lua_chon": [
+   "$92,070$",
+   "$92,70$",
+   "$92,07$",
+   "$927$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Thêm chữ số $0$ vào bên phải phần thập phân của một số thập phân thì được số thập phân bằng nó.\n\n$92,7 = 92,70$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002778",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính:\n$9,4 \\times 4,5$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $94 \\times 5 = 470$; $94 \\times 4 = 376$ (viết lùi sang trái một cột).\n\n$\\begin{array}{r} 9,4 \\\\ \\times\\ \\ 4,5 \\\\ \\hline 470 \\\\ 376\\phantom{0} \\\\ \\hline 42,30 \\end{array}$\n\nHai thừa số có tất cả $1 + 1 = 2$ chữ số ở phần thập phân nên ở tích tách hai chữ số bằng dấu phẩy: $42,30 = 42,3$.\n\nVậy $9,4 \\times 4,5 = 42,3$."
+ },
+ {
+  "ma_cau": "T1050000002779",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính:\n$5,75 : 2,5$",
+  "loi_giai": "Số chia có một chữ số ở phần thập phân nên chuyển dấu phẩy của số bị chia và số chia sang phải một chữ số: $5,75 : 2,5 = 57,5 : 25$.\n\n$57 : 25 = 2$ (dư $7$); hết phần nguyên, viết dấu phẩy vào bên phải thương; hạ $5$ được $75$; $75 : 25 = 3$ (dư $0$).\n\nVậy $5,75 : 2,5 = 2,3$."
+ }
+]

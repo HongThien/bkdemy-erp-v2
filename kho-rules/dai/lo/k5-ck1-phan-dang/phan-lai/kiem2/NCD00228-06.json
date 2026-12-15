@@ -1,0 +1,495 @@
+[
+ {
+  "ma_cau": "T1050000002608",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $24,6 - 3,2 \\times 4,5$",
+  "loi_giai": "Biểu thức có phép nhân và phép trừ nên làm phép nhân trước.\n\n$24,6-3,2\\times4,5=24,6-14,4$\n\n$=10,2$"
+ },
+ {
+  "ma_cau": "T1050000002609",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $(18,72 + 5,28) : 1,6$",
+  "loi_giai": "$(18,72+5,28):1,6=24:1,6$\n\n$=15$"
+ },
+ {
+  "ma_cau": "T1050000002620",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $32,8 + 1,76$",
+  "loi_giai": "$\\begin{array}{r}32,80\\\\ +\\ \\ 1,76\\\\ \\hline 34,56\\end{array}$\n\n$32,8 + 1,76 = 34,56$"
+ },
+ {
+  "ma_cau": "T1050000002621",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $156,27 - 12,9$",
+  "loi_giai": "$\\begin{array}{r}156,27\\\\ -\\ \\ 12,90\\\\ \\hline 143,37\\end{array}$\n\n$156,27 - 12,9 = 143,37$"
+ },
+ {
+  "ma_cau": "T1050000002622",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $25,4 \\times 1,3$",
+  "loi_giai": "$\\begin{array}{r}25,4\\\\ \\times\\ \\ 1,3\\\\ \\hline 762\\\\ 254\\phantom{0}\\\\ \\hline 33,02\\end{array}$\n\nHai thừa số có tất cả $2$ chữ số ở phần thập phân nên ở tích tách ra $2$ chữ số kể từ phải sang trái.\n\n$25,4 \\times 1,3 = 33,02$"
+ },
+ {
+  "ma_cau": "T1050000002623",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $32,5 : 13$",
+  "loi_giai": "$32 : 13 = 2$ (dư $6$), viết dấu phẩy ở thương, hạ $5$ được $65$; $65 : 13 = 5$ (dư $0$).\n\n$32,5 : 13 = 2,5$"
+ },
+ {
+  "ma_cau": "T1050000002631",
+  "loai": "trac_nghiem",
+  "de": "Trong các số thập phân dưới đây, chữ số $5$ của số nào thuộc hàng phần trăm?",
+  "lua_chon": [
+   "$501,47$",
+   "$123,05$",
+   "$653,1$",
+   "$235,41$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Hàng phần trăm là hàng thứ hai sau dấu phẩy.\n\nỞ $501,47$ chữ số $5$ thuộc hàng trăm.\n\nỞ $123,05$ chữ số $5$ thuộc hàng phần trăm.\n\nỞ $653,1$ chữ số $5$ thuộc hàng chục.\n\nỞ $235,41$ chữ số $5$ thuộc hàng đơn vị.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002632",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $45,6 + 1,79$",
+  "loi_giai": "$\\begin{array}{r}45,60\\\\ +\\ \\ 1,79\\\\ \\hline 47,39\\end{array}$\n\n$45,6 + 1,79 = 47,39$"
+ },
+ {
+  "ma_cau": "T1050000002633",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $243,9 - 53,8$",
+  "loi_giai": "$\\begin{array}{r}243,9\\\\ -\\ \\ 53,8\\\\ \\hline 190,1\\end{array}$\n\n$243,9 - 53,8 = 190,1$"
+ },
+ {
+  "ma_cau": "T1050000002634",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $37,8 \\times 2,5$",
+  "loi_giai": "$\\begin{array}{r}37,8\\\\ \\times\\ \\ 2,5\\\\ \\hline 1890\\\\ 756\\phantom{0}\\\\ \\hline 94,50\\end{array}$\n\nHai thừa số có tất cả $2$ chữ số ở phần thập phân nên ở tích tách ra $2$ chữ số kể từ phải sang trái.\n\n$37,8 \\times 2,5 = 94,50 = 94,5$"
+ },
+ {
+  "ma_cau": "T1050000002636",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $14,4 : 2,4 + 9,5$",
+  "loi_giai": "$14,4 : 2,4 + 9,5 = 6 + 9,5$\n\n$= 15,5$"
+ },
+ {
+  "ma_cau": "T1050000002637",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $63,5 - 2,6 \\times 3,2$",
+  "loi_giai": "Biểu thức có phép nhân và phép trừ nên thực hiện phép nhân trước.\n\n$63,5 - 2,6 \\times 3,2 = 63,5 - 8,32$\n\n$= 55,18$"
+ },
+ {
+  "ma_cau": "T1050000002639",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân gồm hai trăm, hai đơn vị, ba phần mười, ba phần nghìn được viết là:",
+  "lua_chon": [
+   "$22,33$",
+   "$202,303$",
+   "$202,33$",
+   "$22,303$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Phần nguyên gồm $2$ trăm, $0$ chục, $2$ đơn vị nên là $202$.\n\nPhần thập phân gồm $3$ phần mười, $0$ phần trăm, $3$ phần nghìn nên là $303$.\n\nSố cần viết là $202,303$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002641",
+  "loai": "trac_nghiem",
+  "de": "Số lớn nhất trong các số $23,05$; $23,10$; $23,091$; $23,5$ là:",
+  "lua_chon": [
+   "$23,05$",
+   "$23,10$",
+   "$23,091$",
+   "$23,5$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Các số đều có phần nguyên là $23$ nên so sánh phần thập phân.\n\nViết cùng ba chữ số ở phần thập phân: $23,050$; $23,100$; $23,091$; $23,500$.\n\nSố lớn nhất là $23,5$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002647",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $32,7 + 9,05$",
+  "loi_giai": "$\\begin{array}{r}32,70\\\\ +\\ \\ 9,05\\\\ \\hline 41,75\\end{array}$\n\n$32,7 + 9,05 = 41,75$"
+ },
+ {
+  "ma_cau": "T1050000002648",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $93,8 - 27,45$",
+  "loi_giai": "$\\begin{array}{r}93,80\\\\ -\\ \\ 27,45\\\\ \\hline 66,35\\end{array}$\n\n$93,8 - 27,45 = 66,35$"
+ },
+ {
+  "ma_cau": "T1050000002649",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $53,6 \\times 4,7$",
+  "loi_giai": "$\\begin{array}{r}53,6\\\\ \\times\\ \\ 4,7\\\\ \\hline 3752\\\\ 2144\\phantom{0}\\\\ \\hline 251,92\\end{array}$\n\nHai thừa số có tất cả $2$ chữ số ở phần thập phân nên ở tích tách ra $2$ chữ số kể từ phải sang trái.\n\n$53,6 \\times 4,7 = 251,92$"
+ },
+ {
+  "ma_cau": "T1050000002650",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $32,472 : 7,2$",
+  "loi_giai": "Số chia $7,2$ có một chữ số ở phần thập phân nên chuyển dấu phẩy ở số bị chia sang phải một chữ số và bỏ dấu phẩy ở số chia.\n\n$32,472 : 7,2 = 324,72 : 72$\n\n$324 : 72 = 4$ (dư $36$), viết dấu phẩy ở thương, hạ $7$ được $367$; $367 : 72 = 5$ (dư $7$), hạ $2$ được $72$; $72 : 72 = 1$ (dư $0$).\n\n$32,472 : 7,2 = 4,51$"
+ },
+ {
+  "ma_cau": "T1050000002653",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện nhất: $6,7 \\times 9,3 + 3,3 \\times 9,3$",
+  "loi_giai": "$6,7 \\times 9,3 + 3,3 \\times 9,3 = (6,7 + 3,3) \\times 9,3$\n\n$= 10 \\times 9,3$\n\n$= 93$"
+ },
+ {
+  "ma_cau": "T1050000002654",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện nhất: $0,04 \\times 47 \\times 25$",
+  "loi_giai": "Nhóm hai thừa số $0,04$ và $25$ có tích tròn.\n\n$0,04 \\times 47 \\times 25 = 47 \\times (0,04 \\times 25)$\n\n$= 47 \\times 1$\n\n$= 47$"
+ },
+ {
+  "ma_cau": "T1050000002655",
+  "loai": "trac_nghiem",
+  "de": "Trong các số thập phân dưới đây, chữ số $5$ của số nào thuộc hàng phần trăm?",
+  "lua_chon": [
+   "$123,05$",
+   "$501,47$",
+   "$653,1$",
+   "$235,41$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Hàng phần trăm là hàng thứ hai sau dấu phẩy.\n\nỞ $123,05$ chữ số $5$ thuộc hàng phần trăm.\n\nỞ $501,47$ chữ số $5$ thuộc hàng trăm; ở $653,1$ thuộc hàng chục; ở $235,41$ thuộc hàng đơn vị.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002657",
+  "loai": "trac_nghiem",
+  "de": "Tìm chữ số $x$, biết: $35,8x5 > 35,889$",
+  "lua_chon": [
+   "$x = 9$",
+   "$x = 8$",
+   "$x = 7$",
+   "$x = 6$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Hai số có cùng phần nguyên là $35$ và cùng chữ số hàng phần mười là $8$ nên so sánh tiếp hàng phần trăm.\n\nSố $35,8x5$ có chữ số hàng phần trăm là $x$, số $35,889$ có chữ số hàng phần trăm là $8$.\n\nNếu $x = 8$ thì so sánh hàng phần nghìn: $5 < 9$ nên $35,885 < 35,889$, không thoả mãn.\n\nVậy $x$ phải lớn hơn $8$, nên $x = 9$ ($35,895 > 35,889$).\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002658",
+  "loai": "trac_nghiem",
+  "de": "Mua $3\\ m$ vải phải trả $135000$ đồng. Hỏi mua $3,8\\ m$ vải cùng loại phải trả bao nhiêu tiền?",
+  "lua_chon": [
+   "$45000$ đồng",
+   "$138000$ đồng",
+   "$513000$ đồng",
+   "$171000$ đồng"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Giá tiền $1\\ m$ vải là:\n\n$135000 : 3 = 45000$ (đồng)\n\nSố tiền phải trả khi mua $3,8\\ m$ vải là:\n\n$45000 \\times 3,8 = 171000$ (đồng)\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002664",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $658,3 + 96,28$",
+  "loi_giai": "$\\begin{array}{r}658,30\\\\ +\\ \\ 96,28\\\\ \\hline 754,58\\end{array}$\n\n$658,3 + 96,28 = 754,58$"
+ },
+ {
+  "ma_cau": "T1050000002665",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $93,813 - 46,47$",
+  "loi_giai": "$\\begin{array}{r}93,813\\\\ -\\ \\ 46,470\\\\ \\hline 47,343\\end{array}$\n\n$93,813 - 46,47 = 47,343$"
+ },
+ {
+  "ma_cau": "T1050000002666",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $37,4 \\times 8,2$",
+  "loi_giai": "$\\begin{array}{r}37,4\\\\ \\times\\ \\ 8,2\\\\ \\hline 748\\\\ 2992\\phantom{0}\\\\ \\hline 306,68\\end{array}$\n\nHai thừa số có tất cả $2$ chữ số ở phần thập phân nên ở tích tách ra $2$ chữ số kể từ phải sang trái.\n\n$37,4 \\times 8,2 = 306,68$"
+ },
+ {
+  "ma_cau": "T1050000002667",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $0,144 : 1,2$",
+  "loi_giai": "Số chia $1,2$ có một chữ số ở phần thập phân nên chuyển dấu phẩy ở số bị chia sang phải một chữ số và bỏ dấu phẩy ở số chia.\n\n$0,144 : 1,2 = 1,44 : 12$\n\n$1 : 12 = 0$, viết $0$ ở thương, viết dấu phẩy ở thương, hạ $4$ được $14$; $14 : 12 = 1$ (dư $2$), hạ $4$ được $24$; $24 : 12 = 2$ (dư $0$).\n\n$0,144 : 1,2 = 0,12$"
+ },
+ {
+  "ma_cau": "T1050000002669",
+  "loai": "trac_nghiem",
+  "de": "Chữ số $9$ trong số $167,59$ có giá trị là:",
+  "lua_chon": [
+   "$9$",
+   "$\\dfrac{9}{10}$",
+   "$90$",
+   "$\\dfrac{9}{100}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Trong số $167,59$ chữ số $9$ đứng ở hàng phần trăm nên có giá trị là $\\dfrac{9}{100}$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002670",
+  "loai": "trac_nghiem",
+  "de": "Số lớn nhất trong các số $6,455$; $6,444$; $6,454$; $6,445$ là:",
+  "lua_chon": [
+   "$6,444$",
+   "$6,455$",
+   "$6,454$",
+   "$6,445$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Các số có phần nguyên bằng nhau ($6$), hàng phần mười bằng nhau ($4$), hàng phần trăm: $5$; $4$; $5$; $4$.\n\nHai số $6,455$ và $6,454$ có hàng phần trăm lớn hơn. So sánh hàng phần nghìn: $5 > 4$.\n\nSố lớn nhất là $6,455$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002677",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $345,75 + 34,905$",
+  "loi_giai": "$\\begin{array}{r}345,750\\\\ +\\ \\ 34,905\\\\ \\hline 380,655\\end{array}$\n\n$345,75 + 34,905 = 380,655$"
+ },
+ {
+  "ma_cau": "T1050000002678",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $23,6 - 2,05$",
+  "loi_giai": "$\\begin{array}{r}23,60\\\\ -\\ \\ 2,05\\\\ \\hline 21,55\\end{array}$\n\n$23,6 - 2,05 = 21,55$"
+ },
+ {
+  "ma_cau": "T1050000002679",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $24,05 \\times 6,4$",
+  "loi_giai": "$\\begin{array}{r}24,05\\\\ \\times\\ \\ 6,4\\\\ \\hline 9620\\\\ 14430\\phantom{0}\\\\ \\hline 153,920\\end{array}$\n\nHai thừa số có tất cả $3$ chữ số ở phần thập phân nên ở tích tách ra $3$ chữ số kể từ phải sang trái.\n\n$24,05 \\times 6,4 = 153,920 = 153,92$"
+ },
+ {
+  "ma_cau": "T1050000002680",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $12,96 : 3,2$",
+  "loi_giai": "Số chia $3,2$ có một chữ số ở phần thập phân nên chuyển dấu phẩy ở số bị chia sang phải một chữ số và bỏ dấu phẩy ở số chia.\n\n$12,96 : 3,2 = 129,6 : 32$\n\n$129 : 32 = 4$ (dư $1$), viết dấu phẩy ở thương, hạ $6$ được $16$; $16 : 32 = 0$, viết $0$ ở thương.\n\nViết thêm chữ số $0$ vào bên phải $16$ được $160$; $160 : 32 = 5$ (dư $0$).\n\n$12,96 : 3,2 = 4,05$"
+ },
+ {
+  "ma_cau": "T1050000002681",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $15,6 + 35,72 : 4 \\times 100$",
+  "loi_giai": "Biểu thức có phép cộng, chia, nhân: thực hiện chia và nhân từ trái sang phải trước, cộng sau.\n\n$15,6 + 35,72 : 4 \\times 100 = 15,6 + 8,93 \\times 100$\n\n$= 15,6 + 893$\n\n$= 908,6$"
+ },
+ {
+  "ma_cau": "T1050000002682",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $(147,6 - 24,55) \\times 3 - 65$",
+  "loi_giai": "Thực hiện phép tính trong ngoặc trước, rồi nhân, sau cùng trừ.\n\n$(147,6 - 24,55) \\times 3 - 65 = 123,05 \\times 3 - 65$\n\n$= 369,15 - 65$\n\n$= 304,15$"
+ },
+ {
+  "ma_cau": "T1050000002685",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân gồm $6$ chục, $5$ phần mười, $3$ phần nghìn được viết là:",
+  "lua_chon": [
+   "$60,53$",
+   "$6,503$",
+   "$60,053$",
+   "$60,503$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "$6$ chục là $60$ nên phần nguyên là $60$.\n\n$5$ phần mười viết ở hàng phần mười là $5$; không có phần trăm nên hàng phần trăm là $0$; $3$ phần nghìn viết ở hàng phần nghìn là $3$.\n\nSố đó là $60,503$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002686",
+  "loai": "trac_nghiem",
+  "de": "Chữ số $6$ ở phần thập phân trong số $65,268$ có giá trị là:",
+  "lua_chon": [
+   "$6$",
+   "$\\dfrac{6}{10}$",
+   "$\\dfrac{6}{100}$",
+   "$60$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Trong số $65,268$, phần thập phân là $268$: chữ số $2$ ở hàng phần mười, chữ số $6$ ở hàng phần trăm, chữ số $8$ ở hàng phần nghìn.\n\nVậy chữ số $6$ có giá trị là $\\dfrac{6}{100}$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002687",
+  "loai": "trac_nghiem",
+  "de": "Điểm môn Toán của Mai là $9,75$. Làm tròn số này đến hàng phần mười thì điểm của Mai là:",
+  "lua_chon": [
+   "$10$ điểm",
+   "$9,8$ điểm",
+   "$9$ điểm",
+   "$9,75$ điểm"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Làm tròn $9,75$ đến hàng phần mười thì xét chữ số hàng phần trăm.\n\nChữ số hàng phần trăm là $5$ nên làm tròn lên: $9,75$ thành $9,8$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002688",
+  "loai": "trac_nghiem",
+  "de": "$36,475 : \\ldots = 3647,5$. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$0,1$",
+   "$0,01$",
+   "$10$",
+   "$100$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Số chia $= 36,475 : 3647,5$.\n\nTa thấy $3647,5$ gấp $100$ lần $36,475$ (dời dấu phẩy sang phải $2$ chữ số).\n\nVậy số chia là $1 : 100 = 0,01$.\n\nThử lại: $36,475 : 0,01 = 3647,5$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002689",
+  "loai": "trac_nghiem",
+  "de": "Số lớn nhất trong các số $5,798$; $5,897$; $5,9$; $5,789$; $5,879$ là:",
+  "lua_chon": [
+   "$5,9$",
+   "$5,897$",
+   "$5,798$",
+   "$5,879$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Các số đều có phần nguyên là $5$. So sánh hàng phần mười: $5,9$ có chữ số $9$, các số còn lại có chữ số $7$ hoặc $8$.\n\nViết $5,9 = 5,900$ thì $5,900 > 5,897 > 5,879 > 5,798 > 5,789$.\n\nSố lớn nhất là $5,9$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002693",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $658,26 + 47,6$",
+  "loi_giai": "Viết $47,6$ thành $47,60$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 658,26 \\\\ +\\ \\ 47,60 \\\\ \\hline 705,86 \\end{array}$\n\nVậy $658,26 + 47,6 = 705,86$."
+ },
+ {
+  "ma_cau": "T1050000002694",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $324,62 - 85,37$",
+  "loi_giai": "Đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 324,62 \\\\ -\\ \\ 85,37 \\\\ \\hline 239,25 \\end{array}$\n\nVậy $324,62 - 85,37 = 239,25$."
+ },
+ {
+  "ma_cau": "T1050000002695",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $46,5 \\times 0,54$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $465 \\times 4 = 1860$; $465 \\times 5 = 2325$ (viết lùi sang trái một cột).\n\n$\\begin{array}{r} 46,5 \\\\ \\times\\ \\ 0,54 \\\\ \\hline 1860 \\\\ 2325\\phantom{0} \\\\ \\hline 25,110 \\end{array}$\n\nHai thừa số có tất cả $1 + 2 = 3$ chữ số ở phần thập phân nên ở tích tách ba chữ số bằng dấu phẩy: $25,110 = 25,11$.\n\nVậy $46,5 \\times 0,54 = 25,11$."
+ },
+ {
+  "ma_cau": "T1050000002696",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $11,52 : 3,6$",
+  "loi_giai": "Số chia có một chữ số ở phần thập phân nên chuyển dấu phẩy của số bị chia và số chia sang phải một chữ số: $11,52 : 3,6 = 115,2 : 36$.\n\n$115 : 36 = 3$ (dư $7$); hết phần nguyên, viết dấu phẩy vào bên phải thương; hạ $2$ được $72$; $72 : 36 = 2$ (dư $0$).\n\nVậy $11,52 : 3,6 = 3,2$."
+ },
+ {
+  "ma_cau": "T1050000002699",
+  "loai": "trac_nghiem",
+  "de": "Chữ số $4$ trong số $15,405$ có giá trị là:",
+  "lua_chon": [
+   "$4$",
+   "$400$",
+   "$405$",
+   "$\\dfrac{4}{10}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Trong số $15,405$: chữ số $4$ đứng ngay sau dấu phẩy nên ở hàng phần mười.\n\nVậy chữ số $4$ có giá trị là $\\dfrac{4}{10}$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002704",
+  "loai": "trac_nghiem",
+  "de": "Số thích hợp điền vào chỗ chấm: $20,22 \\times \\ldots = 2022$",
+  "lua_chon": [
+   "$1000$",
+   "$0,01$",
+   "$100$",
+   "$0,001$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Thừa số chưa biết $= 2022 : 20,22$.\n\nTa thấy $2022$ gấp $100$ lần $20,22$ (dời dấu phẩy sang phải $2$ chữ số).\n\nVậy số cần điền là $100$.\n\nThử lại: $20,22 \\times 100 = 2022$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002707",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $97,06 + 48,17$",
+  "loi_giai": "Đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 97,06 \\\\ +\\ \\ 48,17 \\\\ \\hline 145,23 \\end{array}$\n\nVậy $97,06 + 48,17 = 145,23$."
+ },
+ {
+  "ma_cau": "T1050000002708",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $608,7 - 67,45$",
+  "loi_giai": "Viết $608,7$ thành $608,70$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 608,70 \\\\ -\\ \\ 67,45 \\\\ \\hline 541,25 \\end{array}$\n\nVậy $608,7 - 67,45 = 541,25$."
+ },
+ {
+  "ma_cau": "T1050000002709",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $52,8 \\times 6,4$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $528 \\times 4 = 2112$; $528 \\times 6 = 3168$ (viết lùi sang trái một cột).\n\n$\\begin{array}{r} 52,8 \\\\ \\times\\ \\ 6,4 \\\\ \\hline 2112 \\\\ 3168\\phantom{0} \\\\ \\hline 337,92 \\end{array}$\n\nHai thừa số có tất cả $1 + 1 = 2$ chữ số ở phần thập phân nên ở tích tách hai chữ số bằng dấu phẩy.\n\nVậy $52,8 \\times 6,4 = 337,92$."
+ },
+ {
+  "ma_cau": "T1050000002710",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $7,25 : 2,5$",
+  "loi_giai": "Số chia có một chữ số ở phần thập phân nên chuyển dấu phẩy của số bị chia và số chia sang phải một chữ số: $7,25 : 2,5 = 72,5 : 25$.\n\n$72 : 25 = 2$ (dư $22$); hết phần nguyên, viết dấu phẩy vào bên phải thương; hạ $5$ được $225$; $225 : 25 = 9$ (dư $0$).\n\nVậy $7,25 : 2,5 = 2,9$."
+ },
+ {
+  "ma_cau": "T1050000002713",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: $2,5 \\times 8,6 \\times 4$",
+  "loi_giai": "$2,5 \\times 8,6 \\times 4 = (2,5 \\times 4) \\times 8,6$\n\n$= 10 \\times 8,6$\n\n$= 86$"
+ },
+ {
+  "ma_cau": "T1050000002714",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: $32,5 \\times 0,04 + 32,5 \\times 0,07 - 32,5 : 100$",
+  "loi_giai": "Chia một số cho $100$ bằng nhân số đó với $0,01$ nên $32,5 : 100 = 32,5 \\times 0,01$.\n\n$32,5 \\times 0,04 + 32,5 \\times 0,07 - 32,5 : 100$\n\n$= 32,5 \\times 0,04 + 32,5 \\times 0,07 - 32,5 \\times 0,01$\n\n$= 32,5 \\times (0,04 + 0,07 - 0,01)$\n\n$= 32,5 \\times 0,1$\n\n$= 3,25$"
+ },
+ {
+  "ma_cau": "T1050000002715",
+  "loai": "trac_nghiem",
+  "de": "Chữ số $4$ trong số $506,045$ có giá trị là:",
+  "lua_chon": [
+   "$4$",
+   "$0,4$",
+   "$0,04$",
+   "$40$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Trong số $506,045$, phần thập phân là $045$: chữ số $0$ ở hàng phần mười, chữ số $4$ ở hàng phần trăm, chữ số $5$ ở hàng phần nghìn.\n\nChữ số $4$ ở hàng phần trăm nên có giá trị là $\\dfrac{4}{100} = 0,04$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002716",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số thập phân $56,389$ đến hàng phần trăm thì được số nào?",
+  "lua_chon": [
+   "$56$",
+   "$56,3$",
+   "$56,38$",
+   "$56,39$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "Làm tròn đến hàng phần trăm thì xét chữ số hàng phần nghìn.\n\nChữ số hàng phần nghìn là $9$, lớn hơn $5$ nên làm tròn lên: $56,38$ thành $56,39$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000002717",
+  "loai": "trac_nghiem",
+  "de": "Số lớn nhất trong các số $0,326$; $0,39$; $0,45$; $0,4$ là:",
+  "lua_chon": [
+   "$0,326$",
+   "$0,39$",
+   "$0,45$",
+   "$0,4$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Các số đều có phần nguyên là $0$. So sánh hàng phần mười: $3$; $3$; $4$; $4$.\n\nHai số có hàng phần mười là $4$ là $0,45$ và $0,4 = 0,40$. Vì $0,45 > 0,40$ nên $0,45 > 0,4$.\n\nVậy $0,45 > 0,4 > 0,39 > 0,326$.\n\nSố lớn nhất là $0,45$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000002719",
+  "loai": "trac_nghiem",
+  "de": "$2$ tấn $54\\ kg = \\ldots$ tấn. Số thích hợp viết vào chỗ chấm là:",
+  "lua_chon": [
+   "$2,54$",
+   "$2,054$",
+   "$2,0054$",
+   "$20,54$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $54\\ kg = \\dfrac{54}{1000}$ tấn $= 0,054$ tấn.\n\nDo đó $2$ tấn $54\\ kg = 2 + 0,054 = 2,054$ tấn.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002723",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $36,457 + 42,86$",
+  "loi_giai": "Viết $42,86$ thành $42,860$ rồi đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 36,457 \\\\ +\\ \\ 42,860 \\\\ \\hline 79,317 \\end{array}$\n\nVậy $36,457 + 42,86 = 79,317$."
+ },
+ {
+  "ma_cau": "T1050000002724",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $28,42 - 3,27$",
+  "loi_giai": "Đặt tính sao cho các dấu phẩy thẳng cột.\n\n$\\begin{array}{r} 28,42 \\\\ -\\ \\ 3,27 \\\\ \\hline 25,15 \\end{array}$\n\nVậy $28,42 - 3,27 = 25,15$."
+ },
+ {
+  "ma_cau": "T1050000002725",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $23,35 \\times 7,9$",
+  "loi_giai": "Nhân như nhân số tự nhiên: $2335 \\times 9 = 21015$; $2335 \\times 7 = 16345$ (viết lùi sang trái một cột).\n\n$\\begin{array}{r} 23,35 \\\\ \\times\\ \\ 7,9 \\\\ \\hline 21015 \\\\ 16345\\phantom{0} \\\\ \\hline 184,465 \\end{array}$\n\nHai thừa số có tất cả $2 + 1 = 3$ chữ số ở phần thập phân nên ở tích tách ba chữ số bằng dấu phẩy.\n\nVậy $23,35 \\times 7,9 = 184,465$."
+ },
+ {
+  "ma_cau": "T1050000002726",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $77,52 : 3,4$",
+  "loi_giai": "Số chia có một chữ số ở phần thập phân nên chuyển dấu phẩy của số bị chia và số chia sang phải một chữ số: $77,52 : 3,4 = 775,2 : 34$.\n\n$77 : 34 = 2$ (dư $9$); hạ $5$ được $95$; $95 : 34 = 2$ (dư $27$); hết phần nguyên, viết dấu phẩy vào bên phải thương; hạ $2$ được $272$; $272 : 34 = 8$ (dư $0$).\n\nVậy $77,52 : 3,4 = 22,8$."
+ }
+]

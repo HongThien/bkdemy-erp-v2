@@ -1,0 +1,565 @@
+[
+ {
+  "ma_cau": "T1050000001304",
+  "loai": "tra_loi_ngan",
+  "de": "Đúng ghi Đ, sai ghi S.\na) 536 817 + 82 579 = 619 386 .........; 981 759 – 645 267 = 336 492 .........\nb) 64,38 + 93,46 = 157,84 .........; 86,09 – 54,3 = 31,79 .........\nc) $\\dfrac{4}{7} + \\dfrac{3}{5} = \\dfrac{41}{35}$ .........; $\\dfrac{10}{9} - \\dfrac{5}{6} = \\dfrac{5}{18}$ .........",
+  "dap_an": "a) S; Đ. b) Đ; Đ. c) Đ; Đ",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** tự tính lại từng phép rồi so với kết quả cho sẵn.\n\n**Phần 2. Trình bày**\na) 536 817 + 82 579 = 619 396 ≠ 619 386 ⇒ S; 981 759 – 645 267 = 336 492 ⇒ Đ.\nb) 64,38 + 93,46 = 157,84 ⇒ Đ; 86,09 – 54,30 = 31,79 ⇒ Đ.\nc) $\\dfrac{4}{7} + \\dfrac{3}{5} = \\dfrac{20}{35} + \\dfrac{21}{35} = \\dfrac{41}{35}$ ⇒ Đ; $\\dfrac{10}{9} - \\dfrac{5}{6} = \\dfrac{20}{18} - \\dfrac{15}{18} = \\dfrac{5}{18}$ ⇒ Đ."
+ },
+ {
+  "ma_cau": "T1050000001306",
+  "loai": "tra_loi_ngan",
+  "de": "Tính bằng cách thuận tiện.\na) 275 + (725 + 486)\nb) (3,29 + 4,63) + 5,37\nc) 63,4 + 597 + 36,6\nd) $\\dfrac{4}{9} + \\dfrac{7}{12} + \\dfrac{5}{12} + \\dfrac{5}{9}$",
+  "dap_an": "a) 1 486; b) 13,29; c) 697; d) 2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n**Mấu chốt:** nhóm các số có tổng tròn (tròn trăm, tròn chục, bằng 1) bằng tính chất giao hoán và kết hợp.\n\n**Phần 2. Trình bày**\na) 275 + (725 + 486) = (275 + 725) + 486 = 1 000 + 486 = 1 486\nb) (3,29 + 4,63) + 5,37 = 3,29 + (4,63 + 5,37) = 3,29 + 10 = 13,29\nc) 63,4 + 597 + 36,6 = (63,4 + 36,6) + 597 = 100 + 597 = 697\nd) $\\left(\\dfrac{4}{9} + \\dfrac{5}{9}\\right) + \\left(\\dfrac{7}{12} + \\dfrac{5}{12}\\right) = 1 + 1 = 2$"
+ },
+ {
+  "ma_cau": "T1050000001589",
+  "loai": "tra_loi_ngan",
+  "de": "Tính bằng cách thuận tiện:\na) 275 + (725 + 486)\nb) (3,29 + 4,63) + 5,37\nc) 63,4 + 597 + 36,6\nd) 4/9 + 7/12 + 5/12 + 5/9",
+  "dap_an": "a) 1 486; b) 13,29; c) 697; d) 2",
+  "loi_giai": "a) 275 + (725 + 486) = (275 + 725) + 486 = 1 000 + 486 = 1 486.\nb) (3,29 + 4,63) + 5,37 = 3,29 + (4,63 + 5,37) = 3,29 + 10 = 13,29.\nc) 63,4 + 597 + 36,6 = (63,4 + 36,6) + 597 = 100 + 597 = 697.\nd) 4/9 + 7/12 + 5/12 + 5/9 = (4/9 + 5/9) + (7/12 + 5/12) = 1 + 1 = 2."
+ },
+ {
+  "ma_cau": "T1050000001592",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị của biểu thức:\na) 175 − (59,3 + 35,7) − 24,5\nb) 13/18 + (7/6 − 7/12 − 1/4)",
+  "dap_an": "a) 55,5; b) 19/18",
+  "loi_giai": "a) 175 − (59,3 + 35,7) − 24,5 = 175 − 95 − 24,5 = 80 − 24,5 = 55,5.\nb) 13/18 + (7/6 − 7/12 − 1/4) = 13/18 + (14/12 − 7/12 − 3/12) = 13/18 + 4/12 = 13/18 + 6/18 = 19/18."
+ },
+ {
+  "ma_cau": "T1050000001595",
+  "loai": "tra_loi_ngan",
+  "de": "Đúng ghi Đ, sai ghi S.\na) 2 508 × 34 = 85 242 …; 617 × 4,5 = 2 776,5 …; 32,6 × 0,58 = 18,98 …\nb) 45 276 : 98 = 462 …; 544,7 : 65 = 83,8 …; 98,28 : 3,6 = 27,3 …\nc) 15/8 × 6/5 = 3/4 …; 33/14 : 11/7 = 3/2 …; 16/9 : 4 = 4/9 …",
+  "dap_an": "a) S; Đ; S. b) Đ; S; Đ. c) S; Đ; Đ",
+  "loi_giai": "a) 2 508 × 34 = 85 272 ≠ 85 242 → S. 617 × 4,5 = 2 776,5 → Đ. 32,6 × 0,58 = 18,908 ≠ 18,98 → S.\nb) 45 276 : 98 = 462 → Đ. 544,7 : 65 = 8,38 ≠ 83,8 → S. 98,28 : 3,6 = 27,3 → Đ.\nc) 15/8 × 6/5 = 90/40 = 9/4 ≠ 3/4 → S. 33/14 : 11/7 = 231/154 = 3/2 → Đ. 16/9 : 4 = 16/36 = 4/9 → Đ."
+ },
+ {
+  "ma_cau": "T1050000001596",
+  "loai": "tra_loi_ngan",
+  "de": "Tính bằng cách thuận tiện:\na) (125 × 0,67) × 8\nb) 8/9 × 7/11 + 4/11 × 8/9",
+  "dap_an": "a) 670; b) 8/9",
+  "loi_giai": "a) (125 × 0,67) × 8 = (125 × 8) × 0,67 = 1 000 × 0,67 = 670.\nb) 8/9 × 7/11 + 4/11 × 8/9 = 8/9 × (7/11 + 4/11) = 8/9 × 1 = 8/9."
+ },
+ {
+  "ma_cau": "T1050000001600",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị của biểu thức:\na) 61,4 × (15 : 0,25) − 2 024\nb) 15/14 × 28/9 + 7/4 : 3/5",
+  "dap_an": "a) 1 660; b) 25/4",
+  "loi_giai": "a) 61,4 × (15 : 0,25) − 2 024 = 61,4 × 60 − 2 024 = 3 684 − 2 024 = 1 660.\nb) 15/14 × 28/9 + 7/4 : 3/5 = 420/126 + 7/4 × 5/3 = 10/3 + 35/12 = 40/12 + 35/12 = 75/12 = 25/4."
+ },
+ {
+  "ma_cau": "T1050000001615",
+  "loai": "tra_loi_ngan",
+  "de": "Có một mảnh đất dạng hình thang ABCD (AB song song DC) với kích thước: đáy bé AB = 30 m, đáy lớn DC = 50 m, chiều cao AH = 25 m.\na) Diện tích mảnh đất hình tam giác ACD là … m².\nb) Diện tích mảnh đất hình thang ABCD là … m².",
+  "dap_an": "a) 625 m²; b) 1 000 m²",
+  "loi_giai": "a) Tam giác ACD có đáy DC = 50 m, chiều cao AH = 25 m: diện tích = 50 × 25 : 2 = 625 (m²).\nb) Hình thang ABCD: (30 + 50) × 25 : 2 = 1 000 (m²).\nĐáp số: a) 625 m²; b) 1 000 m²."
+ },
+ {
+  "ma_cau": "T1050000001618",
+  "loai": "tra_loi_ngan",
+  "de": "Một sân bóng rổ dạng hình chữ nhật có chiều dài 28 m, chiều rộng 15 m. Ở giữa sân có một hình tròn đường kính 3,6 m.\na) Tính chu vi và diện tích sân bóng rổ.\nb) Tính chu vi và diện tích hình tròn ở giữa sân bóng rổ. (lấy π ≈ 3,14)",
+  "dap_an": "a) Chu vi 86 m; diện tích 420 m². b) Chu vi 11,304 m; diện tích 10,1736 m²",
+  "loi_giai": "a) Chu vi sân: (28 + 15) × 2 = 86 (m). Diện tích sân: 28 × 15 = 420 (m²).\nb) Chu vi hình tròn: 3,6 × 3,14 = 11,304 (m). Bán kính = 1,8 m; diện tích = 1,8 × 1,8 × 3,14 = 10,1736 (m²).\nĐáp số: a) 86 m; 420 m². b) 11,304 m; 10,1736 m²."
+ },
+ {
+  "ma_cau": "T1050000001660",
+  "loai": "tra_loi_ngan",
+  "de": "Đặt tính rồi tính:\na) 148,32 + 270,84\nb) 197,25 − 92,73\nc) 34,6 × 5,7\nd) 28,8 : 4,5",
+  "dap_an": "a) 419,16; b) 104,52; c) 197,22; d) 6,4",
+  "loi_giai": "a) 148,32 + 270,84 = 419,16.\nb) 197,25 − 92,73 = 104,52.\nc) 34,6 × 5,7 = 197,22.\nd) 28,8 : 4,5 = 6,4."
+ },
+ {
+  "ma_cau": "T1050000001661",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị của biểu thức:\na) 2 354 + 1 736 : 4\nb) 21,4 × (37,8 − 32,5)\nc) 5/6 − 2/3 + 2/5",
+  "dap_an": "a) 2 788; b) 113,42; c) 17/30",
+  "loi_giai": "a) 2 354 + 1 736 : 4 = 2 354 + 434 = 2 788.\nb) 21,4 × (37,8 − 32,5) = 21,4 × 5,3 = 113,42.\nc) 5/6 − 2/3 + 2/5 = 25/30 − 20/30 + 12/30 = 17/30."
+ },
+ {
+  "ma_cau": "T1050000001662",
+  "loai": "tra_loi_ngan",
+  "de": "Tính bằng cách thuận tiện:\na) 137 × 25 + 137 × 75\nb) (4/9 + 3/5) + 5/9\nc) 124,46 + 98,31 + 75,54",
+  "dap_an": "a) 13 700; b) 8/5; c) 298,31",
+  "loi_giai": "a) 137 × 25 + 137 × 75 = 137 × (25 + 75) = 137 × 100 = 13 700.\nb) (4/9 + 3/5) + 5/9 = (4/9 + 5/9) + 3/5 = 1 + 3/5 = 8/5.\nc) 124,46 + 98,31 + 75,54 = (124,46 + 75,54) + 98,31 = 200 + 98,31 = 298,31."
+ },
+ {
+  "ma_cau": "T1050000001667",
+  "loai": "tra_loi_ngan",
+  "de": "Nam cắt giấy màu được 3 hình: hình tam giác có đáy 14 cm và chiều cao 10 cm; hình thang có hai đáy 8 cm và 12 cm, chiều cao 8 cm; hình tròn bán kính 5 cm.\na) Trong các hình trên, hình nào có diện tích lớn nhất?\nb) Tính chu vi hình tròn. (lấy π ≈ 3,14)",
+  "dap_an": "a) Hình thang (80 cm²); b) chu vi hình tròn 31,4 cm",
+  "loi_giai": "Diện tích tam giác: 14 × 10 : 2 = 70 (cm²). Diện tích hình thang: (8 + 12) × 8 : 2 = 80 (cm²). Diện tích hình tròn: 5 × 5 × 3,14 = 78,5 (cm²).\na) So sánh 70 < 78,5 < 80 nên hình thang có diện tích lớn nhất.\nb) Chu vi hình tròn: 5 × 2 × 3,14 = 31,4 (cm)."
+ },
+ {
+  "ma_cau": "T1050000001720",
+  "loai": "trac_nghiem",
+  "de": "Phần nguyên của số thập phân $47,08$ là:",
+  "lua_chon": [
+   "4",
+   "7",
+   "08",
+   "47"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dấu phẩy chia số thập phân thành hai phần: bên trái là phần nguyên, bên phải là phần thập phân.\n\n**Bước 1.** Tìm dấu phẩy trong số đã cho để làm mốc.\n\n**Bước 2.** Lấy toàn bộ các chữ số đứng bên trái dấu phẩy, đó là phần nguyên.\n\n**Bước 3.** Đối chiếu với các phương án, loại phương án chỉ lấy một chữ số hoặc lấy phần sau dấu phẩy.\n\n**Chú ý:** phần nguyên gồm tất cả các chữ số bên trái dấu phẩy, không chỉ một chữ số.\n\n**Phần 2. Trình bày**\n\nSố $47,08$ có phần nguyên là 47 (bên trái dấu phẩy) và phần thập phân là 08.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000001723",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số $128,64$ đến hàng phần mười ta được:",
+  "lua_chon": [
+   "$128,6$",
+   "$128,7$",
+   "$129$",
+   "$128$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm tròn đến hàng phần mười thì nhìn chữ số ở hàng phần trăm, ngay bên phải hàng phần mười.\n\n**Bước 1.** Xác định chữ số hàng phần mười, đó là chữ số được giữ lại hoặc tăng thêm 1.\n\n**Bước 2.** Nhìn chữ số hàng phần trăm: nhỏ hơn 5 thì giữ nguyên chữ số hàng phần mười, từ 5 trở lên thì thêm 1.\n\n**Bước 3.** Bỏ các chữ số bên phải hàng phần mười rồi đối chiếu với các phương án.\n\n**Chú ý:** làm tròn đến hàng phần mười thì kết quả còn một chữ số sau dấu phẩy, khác với làm tròn đến hàng đơn vị.\n\n**Phần 2. Trình bày**\n\nSố $128,64$ có chữ số hàng phần mười là 6, chữ số hàng phần trăm là 4.\n\nVì $4<5$ nên giữ nguyên chữ số hàng phần mười, bỏ chữ số 4.\n\nVậy làm tròn $128,64$ đến hàng phần mười được $128,6$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000001724",
+  "loai": "trac_nghiem",
+  "de": "7 kg 50 g = … kg. Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "$7,5$",
+   "$7,005$",
+   "$7,05$",
+   "$750$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** 1 kg = 1000 g, nên phần số gam đổi thành phân số thập phân có mẫu số 1000 rồi viết thành số thập phân.\n\n**Bước 1.** Giữ nguyên phần 7 kg làm phần nguyên của số thập phân.\n\n**Bước 2.** Đổi 50 g sang ki-lô-gam bằng phân số thập phân có mẫu số 1000.\n\n**Bước 3.** Viết hỗn số thành số thập phân rồi bỏ chữ số 0 thừa ở tận cùng phần thập phân và đối chiếu với các phương án.\n\n**Chú ý:** hai đơn vị liền nhau của khối lượng hơn kém nhau 10 lần, nhưng từ gam lên ki-lô-gam là 1000 lần nên phần thập phân có ba chữ số.\n\n**Phần 2. Trình bày**\n\nĐổi: $7\\ kg\\ 50\\ g=7\\dfrac{50}{1000}\\ kg=7,050\\ kg=7,05\\ kg$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000001730",
+  "loai": "tu_luan",
+  "de": "Viết số thích hợp vào chỗ chấm:\na) $\\dfrac{1}{4}$ giờ = … phút\nb) 4 m 6 dm = … m\nc) 2 tạ 3 kg = … tạ\nd) $7500\\ m^2$ = … ha",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhớ quan hệ giữa hai đơn vị trong từng ý, ý nào đổi sang đơn vị lớn hơn thì viết thành số thập phân.\n\n**Bước 1.** Ý a: đổi 1 giờ ra phút rồi lấy một phần tư của số phút đó.\n\n**Bước 2.** Ý b: viết 6 dm thành phân số thập phân của mét rồi ghép với 4 m thành số thập phân.\n\n**Bước 3.** Ý c: nhớ 1 tạ bằng bao nhiêu ki-lô-gam, rồi đổi 3 kg sang tạ và ghép với 2 tạ.\n\n**Bước 4.** Ý d: nhớ 1 ha bằng bao nhiêu mét vuông rồi chia số mét vuông cho số đó.\n\n**Chú ý:** 1 giờ bằng 60 phút chứ không phải 100 phút; 1 ha bằng 10000 $m^2$.\n\n**Phần 2. Trình bày**\n\na) Đổi: 1 giờ = 60 phút\n\n$\\dfrac{1}{4}$ giờ $=60:4=15$ phút\n\nb) Đổi: $4\\ m\\ 6\\ dm=4\\dfrac{6}{10}\\ m=4,6\\ m$\n\nc) Đổi: 1 tạ = 100 kg\n\n2 tạ 3 kg $=2\\dfrac{3}{100}$ tạ $=2,03$ tạ\n\nd) Đổi: $1\\ ha=10000\\ m^2$\n\n$7500\\ m^2=\\dfrac{7500}{10000}\\ ha=0,75\\ ha$"
+ },
+ {
+  "ma_cau": "T1050000001738",
+  "loai": "trac_nghiem",
+  "de": "Hồ Ladoga (Châu Âu) có diện tích 1 830 000 ha, hồ Caspi (Châu Á) có diện tích $371000\\ km^2$. Hỏi hồ nào có diện tích lớn hơn và lớn hơn bao nhiêu ki-lô-mét vuông?",
+  "lua_chon": [
+   "Hồ Ladoga có diện tích lớn hơn và lớn hơn $352700\\ km^2$.",
+   "Hồ Caspi có diện tích lớn hơn và lớn hơn $188000\\ km^2$.",
+   "Hồ Ladoga có diện tích lớn hơn và lớn hơn $188000\\ km^2$.",
+   "Hồ Caspi có diện tích lớn hơn và lớn hơn $352700\\ km^2$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn so sánh hai diện tích thì đổi về cùng một đơn vị rồi mới so sánh và trừ.\n\n**Bước 1.** Nhận ra hai diện tích đang dùng hai đơn vị khác nhau (héc-ta và ki-lô-mét vuông) nên chưa so sánh ngay được.\n\n**Bước 2.** Đổi diện tích hồ Ladoga từ héc-ta sang ki-lô-mét vuông, nhớ quan hệ giữa hai đơn vị này.\n\n**Bước 3.** So sánh hai số đo cùng đơn vị để biết hồ nào có diện tích lớn hơn.\n\n**Bước 4.** Lấy số đo lớn trừ số đo bé để tìm lớn hơn bao nhiêu ki-lô-mét vuông, rồi đối chiếu với các phương án.\n\n**Chú ý:** $1\\ km^2=100\\ ha$, không phải $10000\\ ha$; và phải chọn đúng cả tên hồ lẫn số chênh lệch.\n\n**Phần 2. Trình bày**\n\nĐổi: $1830000\\ ha=18300\\ km^2$ (vì $1\\ km^2=100\\ ha$)\n\nVì $371000>18300$ nên hồ Caspi có diện tích lớn hơn hồ Ladoga.\n\nHồ Caspi lớn hơn hồ Ladoga số ki-lô-mét vuông là: $371000-18300=352700$ ($km^2$)\n\nVậy hồ Caspi có diện tích lớn hơn và lớn hơn $352700\\ km^2$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1050000001743",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm: Một cửa hàng ngày thứ nhất bán được 3 tạ gạo, ngày thứ hai bán được 14 yến 5 kg gạo. Sau hai ngày cửa hàng bán được … kg gạo.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi các số đo gạo về cùng đơn vị ki-lô-gam rồi mới cộng.\n\n**Bước 1.** Nhớ quan hệ giữa các đơn vị khối lượng: tạ, yến và ki-lô-gam.\n\n**Bước 2.** Đổi số gạo ngày thứ nhất từ tạ sang ki-lô-gam.\n\n**Bước 3.** Đổi số gạo ngày thứ hai gồm hai đơn vị: đổi phần yến sang ki-lô-gam rồi cộng với phần ki-lô-gam còn lại.\n\n**Bước 4.** Cộng số gạo hai ngày để được số ki-lô-gam gạo cửa hàng đã bán.\n\n**Chú ý:** $1$ tạ $=100\\ kg$ và $1$ yến $=10\\ kg$, đừng lẫn hai quan hệ này.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nĐổi: $3$ tạ $=300\\ kg$\n\nĐổi: $14$ yến $5\\ kg=14\\times 10+5=145\\ kg$\n\nSau hai ngày cửa hàng bán được số ki-lô-gam gạo là: $300+145=445$ (kg)\n\nĐáp số: 445 kg gạo."
+ },
+ {
+  "ma_cau": "T1050000001745",
+  "loai": "tu_luan",
+  "de": "Điền số thập phân thích hợp vào chỗ chấm.\na) $5\\ m\\ 6\\ dm=$ … $m$\nb) $8\\ kg\\ 852\\ g=$ … $kg$\nc) $12\\ cm^2\\ 8\\ mm^2=$ … $cm^2$\nd) $8652\\ g=$ … $kg$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số đo gồm hai đơn vị thành số thập phân bằng cách đổi phần đơn vị bé thành phân số thập phân của đơn vị lớn.\n\n**Bước 1.** Nhớ mối quan hệ giữa các cặp đơn vị: mét và đề-xi-mét, ki-lô-gam và gam, xăng-ti-mét vuông và mi-li-mét vuông.\n\n**Bước 2.** Với số đo hai đơn vị (ý a, b, c), viết phần đơn vị bé thành phân số thập phân của đơn vị lớn rồi ghép với phần nguyên.\n\n**Bước 3.** Với số đo một đơn vị (ý d), viết số đo thành phân số thập phân của đơn vị cần đổi ra.\n\n**Bước 4.** Viết các phân số thập phân và hỗn số vừa tìm thành số thập phân.\n\n**Chú ý:** diện tích hơn kém nhau 100 lần mỗi bậc, nên $8\\ mm^2$ là $\\dfrac{8}{100}\\ cm^2$ chứ không phải $\\dfrac{8}{10}\\ cm^2$.\n\n**Phần 2. Trình bày**\n\na) $5\\ m\\ 6\\ dm=5\\dfrac{6}{10}\\ m=5,6\\ m$\n\nb) $8\\ kg\\ 852\\ g=8\\dfrac{852}{1000}\\ kg=8,852\\ kg$\n\nc) $12\\ cm^2\\ 8\\ mm^2=12\\dfrac{8}{100}\\ cm^2=12,08\\ cm^2$\n\nd) $8652\\ g=\\dfrac{8652}{1000}\\ kg=8,652\\ kg$"
+ },
+ {
+  "ma_cau": "T1050000001746",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $7,5+9,8$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt tính sao cho các dấu phẩy thẳng cột, rồi cộng như cộng số tự nhiên và viết dấu phẩy ở tổng thẳng cột với các dấu phẩy ở trên.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho các chữ số cùng hàng và hai dấu phẩy thẳng cột.\n\n**Bước 2.** Cộng từ phải sang trái như cộng số tự nhiên, hàng nào có tổng từ 10 trở lên thì viết hàng đó và nhớ 1 sang hàng bên trái.\n\n**Bước 3.** Viết dấu phẩy ở tổng thẳng cột với các dấu phẩy ở hai số hạng.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}7,5\\\\ +\\ 9,8\\\\ \\hline 17,3\\end{array}$\n\n$7,5+9,8=17,3$"
+ },
+ {
+  "ma_cau": "T1050000001747",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $35,92+58,76$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt tính thẳng cột dấu phẩy rồi cộng từ phải sang trái như cộng số tự nhiên.\n\n**Bước 1.** Viết hai số hạng sao cho các chữ số cùng hàng thẳng cột, hai số đều có hai chữ số ở phần thập phân.\n\n**Bước 2.** Cộng lần lượt các hàng từ hàng phần trăm sang hàng chục, nhớ 1 sang hàng bên trái khi tổng từ 10 trở lên.\n\n**Bước 3.** Đặt dấu phẩy ở tổng thẳng cột với các dấu phẩy ở hai số hạng.\n\n**Chú ý:** nhớ cộng thêm số nhớ vào hàng kế tiếp, đặc biệt ở hàng phần mười và hàng đơn vị.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}35,92\\\\ +\\ 58,76\\\\ \\hline 94,68\\end{array}$\n\n$35,92+58,76=94,68$"
+ },
+ {
+  "ma_cau": "T1050000001748",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $78,2-24,6$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt tính thẳng cột dấu phẩy rồi trừ từ phải sang trái, hàng nào không trừ được thì mượn 1 ở hàng bên trái.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho các chữ số cùng hàng và hai dấu phẩy thẳng cột.\n\n**Bước 2.** Trừ ở hàng phần mười trước; vì số bị trừ ở hàng này bé hơn số trừ nên phải mượn 1 ở hàng đơn vị.\n\n**Bước 3.** Trừ tiếp các hàng đơn vị và hàng chục, nhớ trừ cả phần đã mượn ở hàng liền trước.\n\n**Bước 4.** Viết dấu phẩy ở hiệu thẳng cột với các dấu phẩy ở số bị trừ và số trừ.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}78,2\\\\ -\\ 24,6\\\\ \\hline 53,6\\end{array}$\n\n$78,2-24,6=53,6$"
+ },
+ {
+  "ma_cau": "T1050000001749",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $60,203-24,096$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt tính thẳng cột dấu phẩy rồi trừ từ phải sang trái, hàng nào không trừ được thì mượn 1 ở hàng bên trái.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho các chữ số cùng hàng thẳng cột; hai số đều có ba chữ số ở phần thập phân.\n\n**Bước 2.** Trừ từ hàng phần nghìn sang trái; ở những hàng số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền trước.\n\n**Bước 3.** Chú ý hàng phần trăm của số bị trừ là chữ số 0, mà số trừ cộng với số đã mượn lại là một số lớn nên phải mượn tiếp.\n\n**Bước 4.** Viết dấu phẩy ở hiệu thẳng cột với các dấu phẩy ở số bị trừ và số trừ.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}60,203\\\\ -\\ 24,096\\\\ \\hline 36,107\\end{array}$\n\n$60,203-24,096=36,107$"
+ },
+ {
+  "ma_cau": "T1050000001750",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện nhất: $14,75+8,96+6,25$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất giao hoán và kết hợp của phép cộng để nhóm hai số hạng có tổng là số tròn.\n\n**Bước 1.** Quan sát các số hạng và tìm hai số có phần thập phân cộng lại thành một số tự nhiên.\n\n**Bước 2.** Nhóm hai số hạng đó vào một ngoặc, viết số hạng còn lại ra ngoài.\n\n**Bước 3.** Tính tổng trong ngoặc trước rồi cộng với số hạng còn lại.\n\n**Chú ý:** không cần cộng từ trái sang phải; nhóm được số tròn thì phép cộng cuối cùng đơn giản hơn nhiều.\n\n**Phần 2. Trình bày**\n\n$14,75+8,96+6,25$\n\n$=(14,75+6,25)+8,96$\n\n$=21+8,96$\n\n$=29,96$"
+ },
+ {
+  "ma_cau": "T1050000001751",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện nhất: $66,89-18,89-12,11$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ liên tiếp hai số thì có thể trừ đi tổng của hai số đó: $a-b-c=a-(b+c)$.\n\n**Bước 1.** Nhận ra hai số bị trừ đi có phần thập phân cộng lại thành một số tự nhiên.\n\n**Bước 2.** Viết hai số đó vào một ngoặc có dấu trừ đứng trước, tức là trừ đi tổng của chúng.\n\n**Bước 3.** Tính tổng trong ngoặc trước rồi lấy số bị trừ ban đầu trừ đi tổng vừa tìm.\n\n**Chú ý:** khi bỏ ngoặc có dấu trừ đứng trước thì mọi số trong ngoặc đều phải trừ đi, không đổi thành dấu cộng.\n\n**Phần 2. Trình bày**\n\n$66,89-18,89-12,11$\n\n$=66,89-(18,89+12,11)$\n\n$=66,89-31$\n\n$=35,89$"
+ },
+ {
+  "ma_cau": "T1050000001963",
+  "loai": "trac_nghiem",
+  "de": "Tìm số thích hợp để điền vào chỗ chấm:\n$85200\\ ha$ = … $km^2$",
+  "lua_chon": [
+   "$852$",
+   "$85,2$",
+   "$8,52$",
+   "$8520$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Đổi: $1\\ km^2=100\\ ha$ nên $1\\ ha=0,01\\ km^2$.\n\n$85200\\ ha=85200\\times 0,01=852\\ (km^2)$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000001966",
+  "loai": "trac_nghiem",
+  "de": "Chữ số $8$ trong số thập phân $35,482$ có giá trị là:",
+  "lua_chon": [
+   "$\\dfrac{8}{10}$",
+   "$800$",
+   "$\\dfrac{8}{100}$",
+   "$80$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Số $35,482$ có phần thập phân là $482$: chữ số $4$ ở hàng phần mười, chữ số $8$ ở hàng phần trăm.\n\nChữ số $8$ ở hàng phần trăm nên có giá trị là $\\dfrac{8}{100}$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000001967",
+  "loai": "trac_nghiem",
+  "de": "Một kho lương thực nhập về $3,5$ tấn ngô. Chuyến xe đầu tiên chở được $1250\\ kg$ ngô, chuyến xe thứ hai chở được nhiều hơn chuyến đầu $300\\ kg$. Hỏi sau hai chuyến xe, trong kho còn lại bao nhiêu tấn ngô?",
+  "lua_chon": [
+   "$0,7$ tấn",
+   "$0,95$ tấn",
+   "$2,8$ tấn",
+   "$1,95$ tấn"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Chuyến thứ hai chở được: $1250+300=1550\\ (kg)$\n\nHai chuyến chở được: $1250+1550=2800\\ (kg)$\n\nĐổi: $3,5$ tấn $=3500\\ kg$\n\nTrong kho còn lại: $3500-2800=700\\ (kg)$\n\nĐổi: $700\\ kg=0,7$ tấn\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000001968",
+  "loai": "trac_nghiem",
+  "de": "Tổng của hai số là $350$. Nếu bớt đi ở số thứ nhất $22,5$ đơn vị và thêm vào số thứ hai $15,3$ đơn vị thì ta được tổng mới là:",
+  "lua_chon": [
+   "$342,8$",
+   "$357,2$",
+   "$312,2$",
+   "$387,8$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Tổng mới bằng tổng cũ bớt đi $22,5$ rồi thêm $15,3$.\n\nTổng mới là: $350-22,5+15,3=342,8$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000001969",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $62,45 + 28,7$",
+  "loi_giai": "$\\begin{array}{r}62,45\\\\ +\\ \\ 28,7\\phantom{0}\\\\ \\hline 91,15\\end{array}$\n\n$62,45+28,7=91,15$"
+ },
+ {
+  "ma_cau": "T1050000001970",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $245,2 - 83,64$",
+  "loi_giai": "$\\begin{array}{r}245,2\\phantom{0}\\\\ -\\ \\ 83,64\\\\ \\hline 161,56\\end{array}$\n\n$245,2-83,64=161,56$"
+ },
+ {
+  "ma_cau": "T1050000001971",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $42,8 \\times 6,5$",
+  "loi_giai": "$\\begin{array}{r}42,8\\\\ \\times\\ \\ 6,5\\\\ \\hline 2140\\\\ 2568\\phantom{0}\\\\ \\hline 278,20\\end{array}$\n\n$42,8\\times 6,5=278,2$"
+ },
+ {
+  "ma_cau": "T1050000001972",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $752,4 : 24$",
+  "loi_giai": "$75:24=3$ (dư 3), hạ 2 được $32$; $32:24=1$ (dư 8).\n\nViết dấu phẩy ở thương, hạ 4 được $84$; $84:24=3$ (dư 12).\n\nViết thêm chữ số 0 vào bên phải số dư được $120$; $120:24=5$ (dư 0).\n\n$752,4:24=31,35$"
+ },
+ {
+  "ma_cau": "T1050000001974",
+  "loai": "tu_luan",
+  "de": "Viết số thập phân hoặc số thích hợp vào chỗ chấm:\na) $4$ tấn $25$ yến = … $kg$\nb) $6,5\\ m^2$ = … $dm^2$\nc) $12\\ ha\\ 500\\ m^2$ = … $km^2$\nd) $3\\ m\\ 45\\ mm$ = … $m$\ne) $2$ giờ $15$ phút = … phút\ng) $8$ yến $5\\ kg$ = … yến",
+  "loi_giai": "a) $4$ tấn $25$ yến $=4000\\ kg+250\\ kg=4250\\ kg$\n\nb) Đổi: $1\\ m^2=100\\ dm^2$; $6,5\\ m^2=650\\ dm^2$\n\nc) Đổi: $12\\ ha\\ 500\\ m^2=12,05\\ ha$ (vì $500\\ m^2=0,05\\ ha$); $12,05\\ ha=0,1205\\ km^2$\n\nd) $3\\ m\\ 45\\ mm=3\\ m+0,045\\ m=3,045\\ m$\n\ne) $2$ giờ $15$ phút $=120$ phút $+15$ phút $=135$ phút\n\ng) $5\\ kg=0,5$ yến nên $8$ yến $5\\ kg=8,5$ yến"
+ },
+ {
+  "ma_cau": "T1050000001975",
+  "loai": "tu_luan",
+  "de": "Cho hình thang $ABCD$ có đáy lớn $CD = 28\\ cm$, đáy bé $AB$ ngắn hơn đáy lớn $8\\ cm$. Chiều cao $AH$ dài $12\\ cm$. Tính diện tích hình thang $ABCD$.",
+  "loi_giai": "Đáy bé $AB$ dài là: $28-8=20\\ (cm)$\n\nDiện tích hình thang $ABCD$ là: $(20+28)\\times 12:2=288\\ (cm^2)$\n\nĐáp số: $288\\ cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000001977",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện nhất:\n$A = 0,25 \\times 1,25 \\times 4 \\times 8 + 19,8 \\times 4,5 - 19,8 \\times 3,5$",
+  "loi_giai": "**Bước 1:** Nhóm các thừa số để được số tròn ở tích thứ nhất\n\n$0,25\\times 1,25\\times 4\\times 8=(0,25\\times 4)\\times(1,25\\times 8)$\n\n$=1\\times 10=10$\n\n**Bước 2:** Đưa thừa số chung $19,8$ ra ngoài ở hiệu\n\n$19,8\\times 4,5-19,8\\times 3,5=19,8\\times(4,5-3,5)$\n\n$=19,8\\times 1=19,8$\n\n**Bước 3:** Cộng hai kết quả\n\n$A=10+19,8=29,8$\n\nVậy $A=29,8$."
+ },
+ {
+  "ma_cau": "T1050000001980",
+  "loai": "trac_nghiem",
+  "de": "Khi làm tròn số thập phân $18,3756$ đến hàng phần trăm (chữ số thập phân thứ hai), ta được số nào sau đây?",
+  "lua_chon": [
+   "$18,37$",
+   "$18,38$",
+   "$18,40$",
+   "$18,376$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Làm tròn đến hàng phần trăm: nhìn chữ số hàng phần nghìn của $18,3756$ là $5$.\n\nChữ số hàng phần nghìn là $5$ nên tăng chữ số hàng phần trăm lên $1$ đơn vị: $7+1=8$.\n\nVậy làm tròn $18,3756$ đến hàng phần trăm được $18,38$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000001983",
+  "loai": "trac_nghiem",
+  "de": "Diện tích của hình tròn có bán kính $r = 6\\ cm$ là:",
+  "lua_chon": [
+   "$37,68\\ cm^2$",
+   "$113,04\\ cm^2$",
+   "$18,84\\ cm^2$",
+   "$75,36\\ cm^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Diện tích hình tròn là: $6\\times 6\\times 3,14=113,04\\ (cm^2)$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000001984",
+  "loai": "trac_nghiem",
+  "de": "Điền dấu thích hợp điền vào chỗ trống:\n$(6,8 + 3,2) \\times 0,1$ … $6,8 \\times 0,1 + 3,2 \\times 0,01$",
+  "lua_chon": [
+   "$>$",
+   "$<$",
+   "$=$",
+   "Không dấu"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Biểu thức bên trái: $(6,8+3,2)\\times 0,1=10\\times 0,1=1$\n\nBiểu thức bên phải: $6,8\\times 0,1+3,2\\times 0,01=0,68+0,032=0,712$\n\nVì $1>0,712$ nên điền dấu $>$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000001985",
+  "loai": "trac_nghiem",
+  "de": "Mảnh đất thứ nhất có diện tích $5200\\ m^2$, mảnh đất thứ hai có diện tích $0,48\\ ha$. Hỏi diện tích mảnh đất thứ nhất lớn hơn diện tích mảnh đất thứ hai bao nhiêu mét vuông?",
+  "lua_chon": [
+   "$40\\ m^2$",
+   "$400\\ m^2$",
+   "$4000\\ m^2$",
+   "$40\\ ha$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi: $0,48\\ ha=4800\\ m^2$\n\nDiện tích mảnh đất thứ nhất lớn hơn mảnh đất thứ hai là: $5200-4800=400\\ (m^2)$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000001986",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $45,63 + 28,5$",
+  "loi_giai": "$\\begin{array}{r}45,63\\\\ +\\ \\ 28,5\\phantom{0}\\\\ \\hline 74,13\\end{array}$\n\n$45,63+28,5=74,13$"
+ },
+ {
+  "ma_cau": "T1050000001987",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $154,2 - 67,84$",
+  "loi_giai": "$\\begin{array}{r}154,2\\phantom{0}\\\\ -\\ \\ 67,84\\\\ \\hline 86,36\\end{array}$\n\n$154,2-67,84=86,36$"
+ },
+ {
+  "ma_cau": "T1050000001988",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $34,8 \\times 7,5$",
+  "loi_giai": "$\\begin{array}{r}34,8\\\\ \\times\\ \\ 7,5\\\\ \\hline 1740\\\\ 2436\\phantom{0}\\\\ \\hline 261,00\\end{array}$\n\n$34,8\\times 7,5=261$"
+ },
+ {
+  "ma_cau": "T1050000001989",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $85,2 : 15$",
+  "loi_giai": "$85:15=5$ (dư 10).\n\nViết dấu phẩy ở thương, hạ 2 được $102$; $102:15=6$ (dư 12).\n\nViết thêm chữ số 0 vào bên phải số dư được $120$; $120:15=8$ (dư 0).\n\n$85,2:15=5,68$"
+ },
+ {
+  "ma_cau": "T1050000001991",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật $ABCD$ có $AB = 16\\ cm$, $AD = 6\\ cm$. Hai nửa hình tròn đường kính $AD$ và $BC$ lần lượt có tâm $M$ và $N$ ($M$ là trung điểm của $AD$, $N$ là trung điểm của $BC$). Tính diện tích hình vẽ sau.",
+  "loi_giai": "Hai nửa hình tròn có cùng đường kính $6\\ cm$ nên ghép lại được một hình tròn bán kính $3\\ cm$.\n\nDiện tích hình chữ nhật $ABCD$ là: $16\\times 6=96\\ (cm^2)$\n\nDiện tích hình tròn là: $3\\times 3\\times 3,14=28,26\\ (cm^2)$\n\nDiện tích hình vẽ là: $96+28,26=124,26\\ (cm^2)$\n\nĐáp số: $124,26\\ cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000001992",
+  "loai": "tu_luan",
+  "de": "Cho hình thang có đáy bé bằng $18\\ dm$, đáy lớn bằng $26\\ dm$ và chiều cao bằng $12\\ dm$. Ở bên trong hình thang có một hình tam giác chung đáy lớn $26\\ dm$ và có chiều cao tương ứng là $6\\ dm$. Tính diện tích phần gạch chéo.",
+  "loi_giai": "Diện tích hình thang là: $(18+26)\\times 12:2=264\\ (dm^2)$\n\nDiện tích hình tam giác là: $26\\times 6:2=78\\ (dm^2)$\n\nDiện tích phần gạch chéo là: $264-78=186\\ (dm^2)$\n\nĐáp số: $186\\ dm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000001994",
+  "loai": "trac_nghiem",
+  "de": "Chữ số $8$ trong số thập phân $105,482$ có giá trị là:",
+  "lua_chon": [
+   "$8$ đơn vị",
+   "$\\dfrac{8}{10}$",
+   "$\\dfrac{8}{100}$",
+   "$\\dfrac{8}{1000}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Số $105,482$ có phần thập phân là $482$: chữ số $4$ ở hàng phần mười, chữ số $8$ ở hàng phần trăm.\n\nChữ số $8$ có giá trị là $\\dfrac{8}{100}$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000001995",
+  "loai": "trac_nghiem",
+  "de": "Một lớp học quyên góp được $86,75\\ kg$ giấy vụn. Nếu làm tròn số $kg$ giấy đó đến hàng đơn vị, ta được khoảng:",
+  "lua_chon": [
+   "$86\\ kg$",
+   "$86,7\\ kg$",
+   "$87\\ kg$",
+   "$90\\ kg$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "Làm tròn đến hàng đơn vị: nhìn chữ số hàng phần mười của $86,75$ là $7$.\n\nChữ số hàng phần mười là $7$, lớn hơn $5$ nên tăng chữ số hàng đơn vị lên $1$: $86+1=87$.\n\nVậy khoảng $87\\ kg$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1050000001998",
+  "loai": "trac_nghiem",
+  "de": "Một thửa ruộng hình thang có tổng độ dài hai đáy là $24\\ m$, chiều cao là $12,5\\ m$. Diện tích thửa ruộng đó là:",
+  "lua_chon": [
+   "$150\\ m^2$",
+   "$300\\ m^2$",
+   "$75\\ m^2$",
+   "$200\\ m^2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "Diện tích hình thang bằng tổng hai đáy nhân chiều cao rồi chia $2$.\n\nDiện tích thửa ruộng là: $24\\times 12,5:2=150\\ (m^2)$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1050000002001",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $45,78 + 38,45$",
+  "loi_giai": "$\\begin{array}{r}45,78\\\\ +\\ \\ 38,45\\\\ \\hline 84,23\\end{array}$\n\n$45,78+38,45=84,23$"
+ },
+ {
+  "ma_cau": "T1050000002002",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $91,5 - 28,64$",
+  "loi_giai": "$\\begin{array}{r}91,5\\phantom{0}\\\\ -\\ \\ 28,64\\\\ \\hline 62,86\\end{array}$\n\n$91,5-28,64=62,86$"
+ },
+ {
+  "ma_cau": "T1050000002003",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $12,5 \\times 3,4$",
+  "loi_giai": "$\\begin{array}{r}12,5\\\\ \\times\\ \\ 3,4\\\\ \\hline 500\\\\ 375\\phantom{0}\\\\ \\hline 42,50\\end{array}$\n\n$12,5\\times 3,4=42,5$"
+ },
+ {
+  "ma_cau": "T1050000002004",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $75,52 : 3,2$",
+  "loi_giai": "Viết $75,52:3,2$ thành $755,2:32$ (nhân cả số bị chia và số chia với $10$).\n\n$75:32=2$ (dư 11), hạ 5 được $115$; $115:32=3$ (dư 19).\n\nViết dấu phẩy ở thương, hạ 2 được $192$; $192:32=6$ (dư 0).\n\n$75,52:3,2=23,6$"
+ },
+ {
+  "ma_cau": "T1050000002005",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: $14,25 \\times 4,8 + 14,25 \\times 5,2$",
+  "loi_giai": "$14,25\\times 4,8+14,25\\times 5,2=14,25\\times(4,8+5,2)$\n\n$=14,25\\times 10=142,5$"
+ },
+ {
+  "ma_cau": "T1050000002006",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: $8,4 \\times 12,5 \\times 0,8$",
+  "loi_giai": "$8,4\\times 12,5\\times 0,8=8,4\\times(12,5\\times 0,8)$\n\n$=8,4\\times 10=84$"
+ },
+ {
+  "ma_cau": "T1050000002007",
+  "loai": "tu_luan",
+  "de": "Viết số thập phân thích hợp vào chỗ chấm:\na) $4\\ m\\ 25\\ cm$ = … $m$\nb) $9$ tấn $50\\ kg$ = … tấn\nc) $3\\ ha\\ 400\\ m^2$ = … $ha$\nd) $12\\ km^2\\ 5\\ ha$ = … $km^2$",
+  "loi_giai": "a) $4\\ m\\ 25\\ cm=4\\ m+0,25\\ m=4,25\\ m$\n\nb) $50\\ kg=0,05$ tấn nên $9$ tấn $50\\ kg=9,05$ tấn\n\nc) $400\\ m^2=0,04\\ ha$ nên $3\\ ha\\ 400\\ m^2=3,04\\ ha$\n\nd) $5\\ ha=0,05\\ km^2$ nên $12\\ km^2\\ 5\\ ha=12,05\\ km^2$"
+ },
+ {
+  "ma_cau": "T1050000002008",
+  "loai": "tu_luan",
+  "de": "Một biển báo giao thông hình tròn có đường kính $0,8\\ m$.\na) Tính chu vi của biển báo giao thông đó.\nb) Tính diện tích của biển báo giao thông đó.",
+  "loi_giai": "a) Chu vi biển báo là: $0,8\\times 3,14=2,512\\ (m)$\n\nb) Bán kính biển báo là: $0,8:2=0,4\\ (m)$\n\nDiện tích biển báo là: $0,4\\times 0,4\\times 3,14=0,5024\\ (m^2)$\n\nĐáp số: a) $2,512\\ m$; b) $0,5024\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002009",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn gồm một hình chữ nhật có chiều dài $20\\ m$, chiều rộng $14\\ m$ và một nửa hình tròn có đường kính bằng chiều rộng hình chữ nhật (như hình dưới). Tính tổng diện tích của mảnh vườn đó.",
+  "loi_giai": "Diện tích hình chữ nhật là: $20\\times 14=280\\ (m^2)$\n\nBán kính nửa hình tròn là: $14:2=7\\ (m)$\n\nDiện tích nửa hình tròn là: $7\\times 7\\times 3,14:2=76,93\\ (m^2)$\n\nTổng diện tích mảnh vườn là: $280+76,93=356,93\\ (m^2)$\n\nĐáp số: $356,93\\ m^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1050000002012",
+  "loai": "trac_nghiem",
+  "de": "Tích của $3,5$ và $4,6$ là số nào dưới đây?",
+  "lua_chon": [
+   "$15,1$",
+   "$16,1$",
+   "$16,01$",
+   "$15,9$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "$3,5\\times 4,6=16,1$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002015",
+  "loai": "trac_nghiem",
+  "de": "Một can nhựa chứa $4,5$ lít dầu hoả. Biết mỗi lít dầu hoả cân nặng $0,8\\ kg$ và vỏ can rỗng cân nặng $0,3\\ kg$. Hỏi can dầu đó cân nặng tất cả bao nhiêu ki-lô-gam?",
+  "lua_chon": [
+   "$3,6\\ kg$",
+   "$3,9\\ kg$",
+   "$4,8\\ kg$",
+   "$4,2\\ kg$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Số ki-lô-gam dầu hoả là: $4,5\\times 0,8=3,6\\ (kg)$\n\nCan dầu cân nặng tất cả là: $3,6+0,3=3,9\\ (kg)$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002016",
+  "loai": "trac_nghiem",
+  "de": "Một hình tròn có bán kính $r = 5\\ cm$. Chu vi của hình tròn đó là:",
+  "lua_chon": [
+   "$15,7\\ cm$",
+   "$31,4\\ cm$",
+   "$78,5\\ cm$",
+   "$62,8\\ cm$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "Chu vi hình tròn là: $2\\times 5\\times 3,14=31,4\\ (cm)$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1050000002017",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $64,85 + 475,39$",
+  "loi_giai": "$\\begin{array}{r}64,85\\\\ +\\ \\ 475,39\\\\ \\hline 540,24\\end{array}$\n\n$64,85+475,39=540,24$"
+ },
+ {
+  "ma_cau": "T1050000002018",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $94,36 - 48,725$",
+  "loi_giai": "$\\begin{array}{r}94,36\\phantom{0}\\\\ -\\ \\ 48,725\\\\ \\hline 45,635\\end{array}$\n\n$94,36-48,725=45,635$"
+ },
+ {
+  "ma_cau": "T1050000002019",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $48,5 \\times 7,6$",
+  "loi_giai": "$\\begin{array}{r}48,5\\\\ \\times\\ \\ 7,6\\\\ \\hline 2910\\\\ 3395\\phantom{0}\\\\ \\hline 368,60\\end{array}$\n\n$48,5\\times 7,6=368,6$"
+ },
+ {
+  "ma_cau": "T1050000002020",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $856,8 : 3,6$",
+  "loi_giai": "Viết $856,8:3,6$ thành $8568:36$ (nhân cả số bị chia và số chia với $10$).\n\n$85:36=2$ (dư 13), hạ 6 được $136$; $136:36=3$ (dư 28).\n\nHạ 8 được $288$; $288:36=8$ (dư 0).\n\n$856,8:3,6=238$"
+ },
+ {
+  "ma_cau": "T1050000002021",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào chỗ chấm:\na) $168,45 -$ … $= 39,28$\nb) $482,75 + 5,4 :$ … $= 486,35$",
+  "loi_giai": "a) Số trừ bằng hiệu của số bị trừ và hiệu.\n\n$168,45-39,28=129,17$\n\nSố cần điền là $129,17$.\n\nb) Số hạng $5,4:\\ldots$ bằng tổng trừ số hạng đã biết: $486,35-482,75=3,6$\n\nSố chia bằng số bị chia chia cho thương: $5,4:3,6=1,5$\n\nSố cần điền là $1,5$."
+ },
+ {
+  "ma_cau": "T1050000002022",
+  "loai": "tu_luan",
+  "de": "Viết số thích hợp vào chỗ trống:\na) $6$ tấn $45\\ kg$ = … $kg$\nb) $8,24\\ dm^2$ = … $cm^2$\nc) $45,068\\ km$ = … $km$ … $m$\nd) $35\\ m\\ 6\\ mm$ = … $m$\ne) $9\\ m^2\\ 8\\ dm^2$ = … $m^2$\ng) $4,007\\ kg$ = … $g$\nh) $8\\ m^2\\ 9\\ cm^2$ = … $m^2$\ni) $3,08\\ kg$ = … $g$",
+  "loi_giai": "a) $6$ tấn $45\\ kg=6000\\ kg+45\\ kg=6045\\ kg$\n\nb) $8,24\\ dm^2=8,24\\times 100=824\\ cm^2$\n\nc) $45,068\\ km=45\\ km\\ 68\\ m$ (vì $0,068\\ km=68\\ m$)\n\nd) $6\\ mm=0,006\\ m$ nên $35\\ m\\ 6\\ mm=35,006\\ m$\n\ne) $8\\ dm^2=0,08\\ m^2$ nên $9\\ m^2\\ 8\\ dm^2=9,08\\ m^2$\n\ng) $4,007\\ kg=4,007\\times 1000=4007\\ g$\n\nh) $9\\ cm^2=0,0009\\ m^2$ nên $8\\ m^2\\ 9\\ cm^2=8,0009\\ m^2$\n\ni) $3,08\\ kg=3,08\\times 1000=3080\\ g$"
+ },
+ {
+  "ma_cau": "T1050000002023",
+  "loai": "tu_luan",
+  "de": "Bác An có một thửa ruộng hình chữ nhật có chiều dài $24\\ m$ và chiều rộng bằng $\\dfrac{2}{3}$ chiều dài. Ở giữa thửa ruộng, bác đào một ao nuôi cá chiếm $\\dfrac{1}{6}$ diện tích thửa ruộng, phần diện tích còn lại dùng để trồng rau. Tính diện tích phần đất trồng rau?",
+  "loi_giai": "Chiều rộng thửa ruộng là: $24\\times 2:3=16\\ (m)$\n\nDiện tích thửa ruộng là: $24\\times 16=384\\ (m^2)$\n\nDiện tích ao cá là: $384:6=64\\ (m^2)$\n\nDiện tích phần đất trồng rau là: $384-64=320\\ (m^2)$\n\nĐáp số: $320\\ m^2$."
+ },
+ {
+  "ma_cau": "T1050000002024",
+  "loai": "tu_luan",
+  "de": "Bác bảo vệ dùng một sợi dây quấn $6$ vòng quanh một thân cây lớn hình tròn có bán kính là $5\\ dm$. Sau khi quấn xong, sợi dây còn thừa $2,4\\ m$ để buộc nút. Biết rằng mỗi vòng dây quấn vừa đúng một chu vi của thân cây và lấy giá trị $\\pi = 3,14$. Em hãy trình bày lời giải bài toán theo các yêu cầu sau:\na) Tính độ dài của một vòng dây quấn quanh thân cây.\nb) Dựa vào kết quả vừa tìm được, tính tổng độ dài phần dây đã dùng để quấn quanh thân cây.\nc) Tính chiều dài ban đầu của cả sợi dây (kể cả phần dây thừa dùng để buộc nút).",
+  "loi_giai": "a) Bán kính $5\\ dm$ nên chu vi thân cây là: $2\\times 5\\times 3,14=31,4\\ (dm)$\n\nMột vòng dây quấn dài $31,4\\ dm$.\n\nb) Độ dài dây dùng để quấn $6$ vòng là: $31,4\\times 6=188,4\\ (dm)$\n\nc) Đổi: $2,4\\ m=24\\ dm$\n\nChiều dài ban đầu của sợi dây là: $188,4+24=212,4\\ (dm)$\n\nĐổi: $212,4\\ dm=21,24\\ m$\n\nĐáp số: a) $31,4\\ dm$; b) $188,4\\ dm$; c) $212,4\\ dm$ (tức $21,24\\ m$)."
+ }
+]
