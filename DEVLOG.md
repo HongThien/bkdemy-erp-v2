@@ -84639,3 +84639,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Chạy thử (`node scripts/_test_chuyen_kho_dau_duyet.mjs --mig <tệp> --khoi N`, ROLLBACK, không ghi gì):** K10 21/21 đạt — 159/159 câu mang dấu duyệt chuyển được (18 câu cũ giữ), 22/22 câu vectơ kẹt chuyển + duyệt vào dạng Véc tơ, màn đề đọc "đã ở Kho bài tập"; K12 593/593 (81 giữ); K9 43/43 (32 giữ, đóng vai Nguyễn Công Hải); mỗi khối 100/100 câu chưa duyệt chuyển như cũ; còn chặn đúng: đã gán dạng bài · kho rác · đã có dạng · bản chép lớp còn sống (gỡ xong chuyển được) · không phải trưởng khối. Hàm lõi vẫn đóng với người đăng nhập.
 - **Chưa làm / chưa kiểm:** CHƯA áp lên DB thật (chờ Thùy gật; áp bằng `node scripts/migrate.mjs --only 202612151709_kho_cau_chuyen_kho_mo_rao_dau_duyet.sql` vì còn 32 file treo của việc khác) · chưa bấm trên app bằng phiên đăng nhập thật · câu ĐÃ GÁN dạng bài ở kho sai vẫn không đổi kho được (chưa có đường gỡ dạng trên màn) · câu cũ được giữ mà chưa duyệt vẫn nằm ở hàng chờ kho cũ (chỉ có ghi chú "KHÔNG phân dạng / duyệt thêm").
 - **`check:kien-truc` đang ✗ 2 mục không do việc này** (mig chưa áp, không đụng `src/`): môn 'Toán' gõ cứng ở màn 36 > trần 28 · hàm nội bộ client gọi được 324 > trần 322.
+
+## 2026-12-15 — Sổ tay Hình nâng cao Toán 9: quyển riêng chỉ có Hình, PDF 51 trang — CHƯA ghi ERP
+
+- **Thùy:** "Sổ tay hình nâng cao có chưa. xuất pdf đi." (hiểu là lớp 9 — phiên này đang làm sổ tay lớp 9; lớp 8 đã có `So-tay-Hinh-8.pdf` từ 11/12).
+- **Hiện trạng trước lượt:** nội dung Hình nâng cao lớp 9 đã có (91 câu, 23 Bài toán) nhưng chỉ nằm trong quyển gộp `So-tay-nang-cao-Toan-9.pdf` (Đại + Hình); chưa có quyển Hình riêng.
+- **Làm:** thêm cấu hình `kho-rules/hinh/lo/k9-so-tay-mo-hinh/xem-hinh-nang-cao.mjs` + `xuat-pdf-hinh-nang-cao.mjs` — nguồn `m9.md` + `m2t.md` (không sửa nguồn), Phần đánh lại 1 · 2, tên Phần bỏ tiền tố "Hình học nâng cao —", có mục lục.
+- **Kết quả:** `reports/so-tay-hinh-nang-cao-k9.html` · `reports/So-tay-Hinh-nang-cao-Toan-9.pdf` 51 trang — trang 1 mục lục, Phần 1 "Nửa đường tròn và ba tiếp tuyến" (50 câu, trang 2–29), Phần 2 "Hai tiếp tuyến cắt nhau" (41 câu, trang 30–51).
+- **Kiểm:** 0 công thức lỗi · `kiem-html.mjs` đạt (26 link mục lục, 0 hỏng) · bộ soát gãy dòng 0 · không trang nào chỉ có một dòng · xem tận mắt trang mục lục và trang 2.
+- **Chờ Thùy:** quyển gộp `So-tay-nang-cao-Toan-9.pdf` còn nguyên; có tách Đại nâng cao 9 thành quyển riêng như lớp 8 hay không là quyết định của Thùy. Chưa ghi ERP.
