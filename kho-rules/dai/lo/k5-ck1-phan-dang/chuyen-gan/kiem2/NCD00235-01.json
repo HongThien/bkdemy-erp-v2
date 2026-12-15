@@ -1,0 +1,81 @@
+[
+ {
+  "ma_cau": "T105000000005",
+  "loai": "trac_nghiem",
+  "de": "$15~km^2=.........~ha$? Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "500 000",
+   "150 000",
+   "15 000",
+   "1 500"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhớ $1\\ km^2=100\\ ha$.\n\n**Bước 1.** Đổi từ đơn vị lớn ($km^2$) sang đơn vị bé hơn ($ha$) nên ta làm phép nhân.\n\n**Bước 2.** Vì $1\\ km^2=100\\ ha$ nên lấy 15 nhân với 100.\n\n**Bước 3.** Tính ra kết quả rồi đối chiếu với bốn phương án của đề.\n\n**Chú ý:** $1\\ ha=10000\\ m^2$, còn $1\\ km^2=100\\ ha$; đừng nhầm hai mối liên hệ này.\n\n**Phần 2. Trình bày**\n\n$15\\ km^2=15\\times 100\\ ha=1500\\ ha$\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000071",
+  "loai": "trac_nghiem",
+  "de": "Số? $16\\dfrac{7}{100}~ha=.........~m^2$",
+  "lua_chon": [
+   "$1607$",
+   "$160700$",
+   "$16070$",
+   "$16070000$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi hỗn số ra số thập phân rồi đổi đơn vị diện tích, và nhớ $1\\ ha=10000\\ m^2$.\n\n**Bước 1.** Đổi hỗn số $16\\dfrac{7}{100}$ thành số thập phân: phần thập phân có hai chữ số.\n\n**Bước 2.** Hecta lớn hơn mét vuông nên đổi từ ha sang $m^2$ thì nhân, mỗi ha bằng 10000 $m^2$.\n\n**Bước 3.** Nhân số thập phân vừa tìm với 10000, tức là dịch dấu phẩy sang phải bốn chữ số, rồi chọn phương án.\n\n**Chú ý:** $1\\ ha=10000\\ m^2$, không phải 100 $m^2$ hay 1000 $m^2$.\n\n**Phần 2. Trình bày**\n\n$16\\dfrac{7}{100}\\ ha=16,07\\ ha$\n\n$16,07\\ ha=16,07\\times 10000\\ m^2=160700\\ m^2$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000530",
+  "loai": "trac_nghiem",
+  "de": "Số? $4,231~km^2=.........~ha$",
+  "lua_chon": [
+   "$42310$",
+   "$4231$",
+   "$423,1$",
+   "$42,31$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi từ đơn vị lớn sang đơn vị bé thì nhân, và $1\\ km^2=100\\ ha$.\n\n**Bước 1.** Ki-lô-mét vuông lớn hơn héc-ta nên khi đổi sang héc-ta ta làm phép nhân.\n\n**Bước 2.** Vì $1\\ km^2=100\\ ha$ nên lấy $4,231$ nhân với $100$, tức là dịch dấu phẩy sang phải hai chữ số.\n\n**Bước 3.** Viết kết quả rồi tìm phương án có cùng giá trị.\n\n**Chú ý:** $1\\ km^2=100\\ ha$ chứ không phải $1000\\ ha$ hay $10000\\ ha$, nên đáp số không thể là $4231$ hay $42310$.\n\n**Phần 2. Trình bày**\n\n$4,231\\ km^2=4,231\\times 100\\ ha=423,1\\ ha$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000814",
+  "loai": "trac_nghiem",
+  "de": "Chọn câu trả lời đúng.\nSố thích hợp với dấu ? của $1052\\,ha=?\\,km^2$ là:",
+  "lua_chon": [
+   "$0,1052$",
+   "$1,052$",
+   "$10,52$",
+   "$105,2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $1\\,km^2=100\\,ha$, nên đổi từ héc-ta sang ki-lô-mét vuông (đơn vị lớn hơn) thì chia cho 100.\n\n**Bước 1.** Nhớ quan hệ giữa hai đơn vị: $1\\,km^2=100\\,ha$.\n\n**Bước 2.** Đổi sang đơn vị lớn hơn nên lấy $1052$ chia cho $100$, tức dời dấu phẩy sang trái hai chữ số.\n\n**Bước 3.** So kết quả với các phương án.\n\n**Chú ý:** Không nhầm với $1\\,km^2=1000000\\,m^2$ — đề đang đổi từ héc-ta.\n\n**Phần 2. Trình bày**\n\nVì $1\\,km^2=100\\,ha$ nên:\n$1052:100=10,52$\n$1052\\,ha=10,52\\,km^2$\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000820",
+  "loai": "trac_nghiem",
+  "de": "Khoanh vào chữ đặt trước câu trả lời đúng.\nSố thích hợp điền vào chỗ chấm trong $2015\\,ha=.........\\,km^2$ là:",
+  "lua_chon": [
+   "0,2015",
+   "2,015",
+   "20,15",
+   "201,5"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $1\\,km^2=100\\,ha$, đổi từ đơn vị bé (ha) sang đơn vị lớn ($km^2$) thì chia cho 100.\n\n**Bước 1.** Nhớ quan hệ: 1 ki-lô-mét vuông bằng 100 héc-ta.\n\n**Bước 2.** Đổi sang đơn vị lớn hơn nên lấy 2015 chia cho 100.\n\n**Bước 3.** Chia cho 100 là dời dấu phẩy sang trái hai chữ số, được 20,15.\n\n**Chú ý:** Nếu nhầm $1\\,km^2=1000\\,ha$ sẽ chọn sai 2,015.\n\n**Phần 2. Trình bày**\n\n$2015:100=20,15$\n$2015\\,ha=20,15\\,km^2$\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000865",
+  "loai": "tra_loi_ngan",
+  "de": "Nối địa danh / đồ vật với số đo diện tích thích hợp:\n1. Phường Ô Chợ Dừa\n2. Công viên Thống Nhất\n3. Viên gạch lát nền nhà\nA. $0,25$ $m^2$\nB. $1,83$ $km^2$\nC. 50 ha",
+  "dap_an": "1 – B; 2 – C; 3 – A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ước lượng độ lớn thật của từng vật rồi so với độ lớn của các đơn vị đo: $km^2$ lớn nhất, rồi đến ha, $m^2$ nhỏ nhất.\n\n**Bước 1.** Viên gạch lát nền nhỏ, cỡ nửa mét mỗi cạnh, nên diện tích chưa đến $1$ $m^2$: $0,25$ $m^2$.\n\n**Bước 2.** Một phường rộng hơn một công viên: phường ứng với số đo lớn nhất $1,83$ $km^2$.\n\n**Bước 3.** Công viên ứng với 50 ha (50 ha = $0,5$ $km^2$, bé hơn $1,83$ $km^2$).\n\n**Phần 2. Trình bày**\n\n1 – B: Phường Ô Chợ Dừa rộng $1,83$ $km^2$.\n\n2 – C: Công viên Thống Nhất rộng 50 ha.\n\n3 – A: Viên gạch lát nền nhà rộng $0,25$ $m^2$."
+ },
+ {
+  "ma_cau": "T105100205030",
+  "loai": "tra_loi_ngan",
+  "de": "Viết số thập phân thích hợp vào chỗ chấm.\n17 ha 500 m² = ................................ ha.\n500 ha 500 m² = ............................. km².",
+  "dap_an": "17,05; 5,0005",
+  "loi_giai": "Ta có: 1 ha = 10 000 m².\n500 m² = 0,05 ha.\n17 ha 500 m² = 17,05 ha.\nTa có: 100 ha = 1 km² và 1 km² = 1 000 000 m².\n500 ha = 5 km².\n500 m² = 0,0005 km².\n500 ha 500 m² = 5,0005 km²."
+ }
+]

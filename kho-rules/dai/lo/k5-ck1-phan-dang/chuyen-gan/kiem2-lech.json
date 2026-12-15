@@ -1,0 +1,44 @@
+[
+ {
+  "ma_cau": "T105000000505",
+  "tram": "NDB04361",
+  "kiem": "NDB04361",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Hình tròn trừ HCN ở giữa; ranh 02152/03616 dựa C #5 chưa chốt, dạng hai NDB03616."
+ },
+ {
+  "ma_cau": "T105000000711",
+  "tram": "NDB04361",
+  "kiem": "NDB04361",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Vành tròn: hình tròn lớn trừ miệng giếng; hai hình cùng loại, có hình vẽ, ranh giới 03616 dựa C #5."
+ },
+ {
+  "ma_cau": "T105000000782",
+  "tram": "NDB04343",
+  "kiem": "NDB04341",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Hình thang 'dưới đây', số đo ghi trên hình; nếu coi là cho sẵn số thì NDB04343."
+ },
+ {
+  "ma_cau": "T105000000783",
+  "tram": "NDB04343",
+  "kiem": "NDB04341",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Hình thang vuông theo hình, nhận cạnh EK là chiều cao; ứng viên hai NDB04343."
+ },
+ {
+  "ma_cau": "T105000000865",
+  "tram": "NDB04367",
+  "kiem": "NDB04367",
+  "kiem_chac": "vua",
+  "kiem_ly_do": "Nối cột (04367 đứng đầu cụm) nhưng nội dung là ước lượng số đo hợp địa danh, gần 04369."
+ },
+ {
+  "ma_cau": "T105100205030",
+  "tram": "NDB04370",
+  "kiem": null,
+  "kiem_chac": null,
+  "kiem_ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00228 — số đo hai tên đơn vị viết thành số thập phân (NDB02103)."
+ }
+]

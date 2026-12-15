@@ -1,0 +1,497 @@
+[
+ {
+  "ma_cau": "T105000000649",
+  "loai": "tu_luan",
+  "de": "Vẽ đường cao lần lượt ứng với đáy BC, EG và IK của các hình tam giác ABC, DEG, HIK.",
+  "dap_an": "Tam giác ABC: đường cao AH vuông góc với BC (H nằm trên BC). Tam giác DEG: kéo dài GE, đường cao DM vuông góc với đường kéo dài (M nằm ngoài đoạn EG). Tam giác HIK: đường cao chính là cạnh HI.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đường cao ứng với một đáy là đoạn thẳng kẻ từ đỉnh đối diện và vuông góc với đáy đó. Trên lưới ô vuông, ba đáy BC, EG, IK đều nằm ngang nên đường cao là đoạn thẳng đứng theo đường kẻ ô.\n\n**Bước 1.** Vẽ lại từng hình tam giác vào vở ô li, đếm ô để đặt các đỉnh đúng vị trí như trong hình.\n\n**Bước 2.** Với tam giác ABC, chân đường cao rơi vào giữa đáy: từ A kẻ đoạn thẳng đứng theo đường kẻ ô xuống gặp BC tại H, đánh dấu góc vuông ở H.\n\n**Bước 3.** Với tam giác DEG, đỉnh D nằm lệch ra ngoài phía trên đoạn EG, nên phải kéo dài đáy GE về phía E rồi từ D kẻ đoạn thẳng đứng xuống gặp đường kéo dài tại M.\n\n**Bước 4.** Với tam giác HIK, góc đỉnh I là góc vuông, cạnh HI đã vuông góc với IK nên HI chính là đường cao, không phải kẻ thêm.\n\n**Chú ý:** Tam giác có một góc tù (như DEG) thì đường cao ứng với đáy kề góc tù nằm ngoài tam giác, phải kéo dài đáy.\n\n**Phần 2. Trình bày**\n\nTam giác ABC: kẻ AH vuông góc với BC (H nằm trên BC), AH là đường cao ứng với đáy BC.\nTam giác DEG: kéo dài GE về phía E, kẻ DM vuông góc với đường kéo dài đó (M nằm ngoài đoạn EG), DM là đường cao ứng với đáy EG.\nTam giác HIK: HI vuông góc với IK nên HI là đường cao ứng với đáy IK.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000651",
+  "loai": "tu_luan",
+  "de": "Tính diện tích con thuyền như hình dưới đây, biết rằng mỗi ô vuông có cạnh dài 1 cm.",
+  "dap_an": "$36\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Con thuyền ghép từ ba hình quen thuộc: hai cánh buồm hình tam giác vuông và thân thuyền hình thang; đếm ô để biết các độ dài rồi cộng diện tích ba hình.\n\n**Bước 1.** Cánh buồm màu cam là tam giác vuông có hai cạnh góc vuông dài 3 ô và 4 ô, tức là 3 cm và 4 cm; cánh buồm màu đỏ cũng vậy.\n\n**Bước 2.** Thân thuyền là hình thang có đáy trên dài 11 ô, đáy dưới dài 5 ô và chiều cao 3 ô, tức là 11 cm, 5 cm và 3 cm.\n\n**Bước 3.** Tính diện tích mỗi cánh buồm (đáy nhân chiều cao chia 2) và diện tích thân thuyền (tổng hai đáy nhân chiều cao chia 2).\n\n**Bước 4.** Cộng diện tích hai cánh buồm và thân thuyền được diện tích con thuyền.\n\n**Chú ý:** Phần trắng giữa hai cánh buồm không thuộc con thuyền nên không tính.\n\n**Phần 2. Trình bày**\n\nBài giải\nDiện tích mỗi cánh buồm là:\n$3\\times 4:2=6\\,(cm^2)$\nDiện tích thân thuyền là:\n$(11+5)\\times 3:2=24\\,(cm^2)$\nDiện tích con thuyền là:\n$6+6+24=36\\,(cm^2)$\nĐáp số: $36\\,cm^2$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000652",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất dạng hình thang có độ dài hai đáy là 35 m và 15 m, chiều cao là 20 m. Tính số tiền mua cỏ để vừa đủ phủ kín mảnh đất đó, biết rằng mỗi mét vuông cỏ có giá tiền là 45 000 đồng.",
+  "dap_an": "$22500000$ đồng",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Giá cỏ tính theo từng mét vuông, nên phải biết mảnh đất rộng bao nhiêu mét vuông trước, tức là tính diện tích hình thang.\n\n**Bước 1.** Tính diện tích mảnh đất hình thang: tổng hai đáy 35 m và 15 m nhân chiều cao 20 m rồi chia 2.\n\n**Bước 2.** Mỗi mét vuông cần 45000 đồng, nên lấy diện tích (số mét vuông) nhân với 45000 để được số tiền mua cỏ.\n\n**Bước 3.** Ghi đáp số bằng đồng.\n\n**Chú ý:** Diện tích phải tính bằng mét vuông thì mới nhân được với giá của một mét vuông.\n\n**Phần 2. Trình bày**\n\nBài giải\nDiện tích mảnh đất là:\n$(35+15)\\times 20:2=500\\,(m^2)$\nSố tiền mua cỏ là:\n$45000\\times 500=22500000$ (đồng)\nĐáp số: $22500000$ đồng"
+ },
+ {
+  "ma_cau": "T105000000656",
+  "loai": "tu_luan",
+  "de": "Viết câu trả lời thích hợp vào chỗ chấm.\nDiện tích của hình thang có độ dài hai đáy là 12 dm và 8 dm, chiều cao 5 dm là: ………",
+  "dap_an": "$50\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đề cho đủ hai đáy và chiều cao cùng đơn vị đề-xi-mét, nên áp dụng thẳng công thức diện tích hình thang.\n\n**Bước 1.** Kiểm tra đơn vị: hai đáy và chiều cao đều đo bằng dm, không cần đổi.\n\n**Bước 2.** Cộng độ dài hai đáy để được tổng hai đáy.\n\n**Bước 3.** Nhân tổng hai đáy với chiều cao rồi chia cho 2, viết đơn vị $dm^2$.\n\n**Chú ý:** Diện tích viết đơn vị $dm^2$, không viết dm.\n\n**Phần 2. Trình bày**\n\nDiện tích của hình thang là:\n$(12+8)\\times 5:2=50\\,(dm^2)$\nĐáp số: $50\\,dm^2$"
+ },
+ {
+  "ma_cau": "T105000000657",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm cho thích hợp.\nDùng 6 cái bàn giống nhau với mặt bàn hình thang có kích thước như hình 1 để ghép thành một bàn đa năng như hình 2.\nDiện tích mặt bàn đa năng là ………",
+  "dap_an": "$20250\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mặt bàn đa năng ghép từ 6 mặt bàn hình thang giống hệt nhau, nên diện tích của nó gấp 6 lần diện tích một mặt bàn.\n\n**Bước 1.** Đọc số đo ở hình 1: mặt bàn là hình thang có hai đáy 50 cm và 100 cm, chiều cao 45 cm.\n\n**Bước 2.** Tính diện tích một mặt bàn theo công thức diện tích hình thang: tổng hai đáy nhân chiều cao rồi chia 2.\n\n**Bước 3.** Lấy diện tích một mặt bàn nhân với 6 để được diện tích mặt bàn đa năng.\n\n**Chú ý:** Các mặt bàn ghép sát nhau, không chồng lên nhau nên diện tích cộng đủ 6 lần.\n\n**Phần 2. Trình bày**\n\nBài giải\nDiện tích một mặt bàn là:\n$(50+100)\\times 45:2=3375\\,(cm^2)$\nDiện tích mặt bàn đa năng là:\n$3375\\times 6=20250\\,(cm^2)$\nĐáp số: $20250\\,cm^2$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000658",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có ba hình tam giác HAN, SGN và HUI (như hình vẽ). Biết cạnh mỗi ô vuông là 2 cm. Hãy hoàn thành bảng sau.\nHình tam giác: HAN; SGN; HUI.\nDiện tích ($cm^2$): ………; ………; ……….",
+  "dap_an": "HAN: $24\\,cm^2$; SGN: $6\\,cm^2$; HUI: $18\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đếm số ô để biết độ dài đáy và chiều cao, nhân với 2 cm để ra xăng-ti-mét, rồi tính diện tích tam giác bằng đáy nhân chiều cao chia 2.\n\n**Bước 1.** Tam giác HAN: đáy HA dài 4 ô, chiều cao từ N xuống HA dài 3 ô; đổi ra xăng-ti-mét được đáy 8 cm, chiều cao 6 cm.\n\n**Bước 2.** Tam giác SGN: đáy SG dài 1 ô, chiều cao từ N tới đường thẳng SG dài 3 ô; đổi ra được đáy 2 cm, chiều cao 6 cm.\n\n**Bước 3.** Tam giác HUI: đáy UI dài 3 ô, chiều cao từ H tới UI dài 3 ô; đổi ra được đáy 6 cm, chiều cao 6 cm.\n\n**Bước 4.** Lấy đáy nhân chiều cao rồi chia 2 cho từng tam giác và điền vào bảng.\n\n**Chú ý:** Chiều cao của tam giác SGN nằm ngoài tam giác nhưng vẫn dài 3 ô.\n\n**Phần 2. Trình bày**\n\nBài giải\nDiện tích hình tam giác HAN là:\n$8\\times 6:2=24$ ($cm^2$)\nDiện tích hình tam giác SGN là:\n$2\\times 6:2=6$ ($cm^2$)\nDiện tích hình tam giác HUI là:\n$6\\times 6:2=18$ ($cm^2$)\nĐáp số: HAN: $24\\,cm^2$; SGN: $6\\,cm^2$; HUI: $18\\,cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000663",
+  "loai": "tu_luan",
+  "de": "Hoàn thành bảng sau (theo mẫu).",
+  "dap_an": "$21,98$ mm; $9,42$ cm; $31,4$ m",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bảng cho đường kính, nên chu vi bằng 3,14 nhân với đường kính, làm giống cột mẫu.\n\n**Bước 1.** Ở mỗi cột, lấy 3,14 nhân với đường kính đã cho.\n\n**Bước 2.** Thực hiện phép nhân số thập phân, đếm đủ hai chữ số ở phần thập phân của 3,14 khi đặt dấu phẩy.\n\n**Bước 3.** Ghi đơn vị chu vi trùng đơn vị của đường kính (mm, cm, m).\n\n**Chú ý:** Chu vi là độ dài nên đơn vị không có số mũ.\n\n**Phần 2. Trình bày**\n\nĐường kính 7 mm: $3,14\\times 7=21,98$ (mm)\nĐường kính 3 cm: $3,14\\times 3=9,42$ (cm)\nĐường kính 10 m: $3,14\\times 10=31,4$ (m)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000665",
+  "loai": "tu_luan",
+  "de": "Hình dưới đây cho biết phần trồng lúa và trồng ngô trên một thửa ruộng có dạng hình thang vuông. Tính diện tích thửa ruộng đó.",
+  "dap_an": "$700\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cả thửa ruộng là một hình thang vuông: đáy bé là cạnh trên 30 m, chiều cao là cạnh bên trái 20 m, còn đáy lớn là cạnh dưới gồm 30 m của phần lúa và 10 m của phần ngô.\n\n**Bước 1.** Đọc hình: phần trồng lúa là hình chữ nhật dài 30 m, rộng 20 m; phần trồng ngô là tam giác ghép bên phải, cạnh đáy 10 m.\n\n**Bước 2.** Tìm đáy lớn của thửa ruộng: cạnh dưới hình chữ nhật cũng dài 30 m, cộng thêm 10 m của phần ngô.\n\n**Bước 3.** Cạnh bên trái 20 m vuông góc với hai đáy nên là chiều cao của hình thang vuông.\n\n**Bước 4.** Áp dụng công thức diện tích hình thang với hai đáy và chiều cao vừa tìm.\n\n**Chú ý:** Có thể làm cách khác: diện tích phần lúa cộng diện tích phần ngô, kết quả như nhau.\n\n**Phần 2. Trình bày**\n\nBài giải\nĐáy lớn của thửa ruộng là:\n$30+10=40\\,(m)$\nDiện tích thửa ruộng đó là:\n$(30+40)\\times 20:2=700\\,(m^2)$\nĐáp số: $700\\,m^2$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000666",
+  "loai": "tu_luan",
+  "de": "Một cái ao dạng nửa hình tròn có kích thước như hình vẽ (đường kính 12 m). Tính chu vi cái ao.",
+  "dap_an": "$30,84\\,m$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bờ ao gồm hai phần: nửa đường tròn cong và đoạn thẳng là đường kính $12$ m, nên chu vi ao bằng nửa chu vi hình tròn cộng thêm đường kính.\n\n**Bước 1.** Tính chu vi cả hình tròn có đường kính $12$ m bằng cách nhân đường kính với $3,14$.\n\n**Bước 2.** Lấy kết quả chia 2 để được độ dài phần bờ cong (nửa đường tròn).\n\n**Bước 3.** Cộng thêm bờ thẳng dài bằng đường kính $12$ m để ra chu vi cái ao.\n\n**Chú ý:** Hay quên cộng đoạn đường kính — chu vi nửa hình tròn không chỉ là nửa chu vi hình tròn.\n\n**Phần 2. Trình bày**\n\nBài giải\nChu vi hình tròn có đường kính 12 m là:\n$12\\times 3,14=37,68\\,(m)$\nĐộ dài nửa đường tròn là:\n$37,68:2=18,84\\,(m)$\nChu vi cái ao là:\n$18,84+12=30,84\\,(m)$\nĐáp số: $30,84\\,m$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000667",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có AD = a cm, DC = b cm, điểm E nằm trên đoạn thẳng AB (như hình). Bạn Rô-bốt nói: «Dù lấy điểm E ở vị trí nào trên đoạn thẳng AB thì diện tích hình tam giác ECD không thay đổi.» Bạn Rô-bốt nói đúng hay sai?",
+  "dap_an": "Đúng (diện tích tam giác ECD luôn bằng $b\\times a:2\\,(cm^2)$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác ECD luôn có đáy DC và chiều cao bằng chiều rộng AD của hình chữ nhật, dù E ở đâu trên AB.\n\n**Bước 1.** Chọn DC làm đáy của tam giác ECD, đáy này dài $b$ cm và không đổi khi E di chuyển.\n\n**Bước 2.** Chiều cao ứng với đáy DC là khoảng cách từ E xuống DC. Vì E luôn nằm trên AB mà AB song song với DC, khoảng cách này luôn bằng AD, tức $a$ cm.\n\n**Bước 3.** Đáy và chiều cao đều không đổi nên diện tích $b\\times a:2$ không đổi, vậy Rô-bốt nói đúng.\n\n**Chú ý:** Hình dạng tam giác thay đổi (nhọn, vuông, tù) nhưng diện tích thì không.\n\n**Phần 2. Trình bày**\n\nTam giác ECD có đáy DC = b cm, chiều cao ứng với đáy DC bằng AD = a cm (vì E nằm trên AB, AB song song với DC).\nDiện tích hình tam giác ECD là: $b\\times a:2\\,(cm^2)$, không phụ thuộc vị trí của E.\nVậy bạn Rô-bốt nói đúng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000668",
+  "loai": "tu_luan",
+  "de": "Hoàn thành bảng sau (theo mẫu).",
+  "dap_an": "$31,4$ dm; $18,84$ m; $25,12$ km",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bảng cho bán kính, mà đường kính gấp 2 lần bán kính, nên chu vi bằng 3,14 nhân 2 rồi nhân bán kính, giống cột mẫu.\n\n**Bước 1.** Ở mỗi cột, lấy 3,14 nhân với 2 được 6,28.\n\n**Bước 2.** Nhân 6,28 với bán kính đã cho để được chu vi.\n\n**Bước 3.** Ghi đơn vị chu vi trùng đơn vị của bán kính (dm, m, km).\n\n**Chú ý:** Đề cho bán kính, đừng quên nhân 2; nếu chỉ nhân 3,14 với bán kính thì chỉ được nửa chu vi.\n\n**Phần 2. Trình bày**\n\nBán kính 5 dm: $3,14\\times 2\\times 5=31,4$ (dm)\nBán kính 3 m: $3,14\\times 2\\times 3=18,84$ (m)\nBán kính 4 km: $3,14\\times 2\\times 4=25,12$ (km)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000669",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào chỗ chấm:\nBiết chiều dài phần hai đầu tre buộc vào nhau của cái cạp rổ là 15 cm (như hình dưới đây). Chiều dài của thanh tre uốn thành cái cạp rổ là ……… cm.",
+  "dap_an": "$329$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thanh tre uốn thành đúng một vòng tròn rồi còn chồng thêm 15 cm ở chỗ buộc, nên chiều dài thanh tre bằng chu vi hình tròn cộng 15 cm.\n\n**Bước 1.** Đọc trên hình: đoạn 50 cm nối từ tâm đến vành cạp rổ, đó là bán kính.\n\n**Bước 2.** Tính chu vi cạp rổ: 3,14 nhân 2 rồi nhân với bán kính 50 cm.\n\n**Bước 3.** Cộng thêm 15 cm phần hai đầu tre buộc chồng lên nhau để được chiều dài thanh tre.\n\n**Chú ý:** 50 cm là bán kính, không phải đường kính, nên phải nhân 2.\n\n**Phần 2. Trình bày**\n\nBài giải\nChu vi cái cạp rổ là:\n$3,14\\times 2\\times 50=314$ (cm)\nChiều dài thanh tre là:\n$314+15=329$ (cm)\nĐáp số: 329 cm",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000671",
+  "loai": "trac_nghiem",
+  "de": "Khoanh vào chữ đặt trước câu trả lời đúng.\nHình thang MNPQ được vẽ trên lưới ô vuông, mỗi ô vuông có cạnh 1 cm (như hình bên).\nDiện tích hình thang MNPQ là:",
+  "lua_chon": [
+   "$15\\,cm^2$",
+   "$30\\,cm$",
+   "$15\\,cm$",
+   "$30\\,cm^2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đếm ô vuông để biết độ dài hai đáy MN, QP và chiều cao (khoảng cách giữa hai dòng kẻ chứa hai đáy), mỗi ô dài 1 cm.\n\n**Bước 1.** Đếm đáy MN: từ M đến N có 3 ô, nên MN dài 3 cm.\n\n**Bước 2.** Đếm đáy QP: từ Q đến P có 7 ô, nên QP dài 7 cm.\n\n**Bước 3.** Đếm chiều cao: từ dòng kẻ chứa MN xuống dòng kẻ chứa QP có 3 ô, nên chiều cao là 3 cm.\n\n**Bước 4.** Tính diện tích theo công thức hình thang rồi chọn phương án có đúng số và đúng đơn vị $cm^2$.\n\n**Chú ý:** Phương án C có số đúng nhưng đơn vị cm là đơn vị độ dài, sai.\n\n**Phần 2. Trình bày**\n\n$MN=3\\,cm$; $QP=7\\,cm$; chiều cao $3\\,cm$.\nDiện tích hình thang MNPQ là:\n$(3+7)\\times 3:2=15\\,(cm^2)$\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000674",
+  "loai": "tu_luan",
+  "de": "Tính diện tích hình thang ABCD vẽ trên lưới ô vuông như hình, biết rằng mỗi ô vuông có cạnh 2,5 cm.",
+  "dap_an": "$125\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đếm số ô của hai đáy và chiều cao, đổi ra xăng-ti-mét bằng cách nhân với $2,5$ rồi dùng công thức diện tích hình thang.\n\n**Bước 1.** Đếm trên lưới: đáy bé AB dài 3 ô, đáy lớn DC dài 7 ô, chiều cao (khoảng cách giữa hai đáy) dài 4 ô.\n\n**Bước 2.** Nhân mỗi số ô với $2,5$ cm để được độ dài thật của hai đáy và chiều cao.\n\n**Bước 3.** Lấy tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Chiều cao là đoạn thẳng đứng giữa hai đáy, không phải cạnh bên AD hay BC.\n\n**Phần 2. Trình bày**\n\nBài giải\nĐộ dài đáy AB là:\n$2,5\\times 3=7,5\\,(cm)$\nĐộ dài đáy DC là:\n$2,5\\times 7=17,5\\,(cm)$\nChiều cao hình thang là:\n$2,5\\times 4=10\\,(cm)$\nDiện tích hình thang ABCD là:\n$(7,5+17,5)\\times 10:2=125\\,(cm^2)$\nĐáp số: $125\\,cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000675",
+  "loai": "tu_luan",
+  "de": "Hình nào dưới đây có chu vi lớn nhất?\n(Hình vuông ABCD cạnh 5 cm; hình chữ nhật EGHK có chiều dài 7 cm, chiều rộng 3 cm; hình tròn tâm O bán kính 4 cm.)",
+  "dap_an": "Hình tròn tâm O (chu vi $25,12$ cm)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Muốn biết hình nào có chu vi lớn nhất thì tính chu vi cả ba hình rồi so sánh; mỗi hình dùng đúng công thức của nó.\n\n**Bước 1.** Chu vi hình vuông bằng cạnh nhân 4.\n\n**Bước 2.** Chu vi hình chữ nhật bằng chiều dài cộng chiều rộng rồi nhân 2.\n\n**Bước 3.** Chu vi hình tròn bằng 3,14 nhân 2 rồi nhân bán kính, vì đề cho bán kính 4 cm.\n\n**Bước 4.** So sánh ba số đo cùng đơn vị xăng-ti-mét để tìm số lớn nhất.\n\n**Chú ý:** Hình tròn cho bán kính, nhớ nhân 2 trước khi nhân 3,14.\n\n**Phần 2. Trình bày**\n\nBài giải\nChu vi hình vuông ABCD là:\n$5\\times 4=20$ (cm)\nChu vi hình chữ nhật EGHK là:\n$(7+3)\\times 2=20$ (cm)\nChu vi hình tròn tâm O là:\n$3,14\\times 2\\times 4=25,12$ (cm)\nVì $25,12>20$ nên hình tròn tâm O có chu vi lớn nhất.\nĐáp số: Hình tròn tâm O",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000676",
+  "loai": "tu_luan",
+  "de": "Bờm uốn sợi dây thép thành cái khung gồm một hình tròn đường kính d (cm) và hai thanh làm tay cán, mỗi thanh dài b (cm).\nBác nói: «Chiều dài sợi dây thép uốn thành cái khung này là $b+3,14\\times d$.»\nBờm nói: «Chiều dài sợi dây thép ấy là $b\\times 2+3,14\\times d$ chứ bác.»\nHỏi ai nói đúng?",
+  "dap_an": "Bờm nói đúng",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Sợi dây thép gồm hai phần: phần uốn thành hình tròn (bằng chu vi) và phần làm tay cán gồm HAI thanh.\n\n**Bước 1.** Phần dây uốn thành hình tròn đường kính d dài bằng chu vi hình tròn, tức là $3,14\\times d$.\n\n**Bước 2.** Tay cán gồm hai thanh, mỗi thanh dài b, nên phần dây làm tay cán dài $b\\times 2$.\n\n**Bước 3.** Cộng hai phần được cả sợi dây: $b\\times 2+3,14\\times d$, đúng như Bờm nói; bác chỉ tính một thanh b nên thiếu.\n\n**Chú ý:** Đọc kĩ đề: có hai thanh tay cán chứ không phải một.\n\n**Phần 2. Trình bày**\n\nChiều dài phần dây uốn thành hình tròn là: $3,14\\times d$ (cm)\nChiều dài phần dây làm hai thanh tay cán là: $b\\times 2$ (cm)\nChiều dài sợi dây thép là: $b\\times 2+3,14\\times d$ (cm)\nVậy Bờm nói đúng."
+ },
+ {
+  "ma_cau": "T105000000679",
+  "loai": "tu_luan",
+  "de": "Hoàn thành bảng dưới đây, biết hình thang có độ dài hai đáy là m và n, chiều cao là h.\nCột 1: m = 7 cm; n = 5 cm; h = 9 cm; diện tích hình thang: ………\nCột 2: m = 11 cm; n = 7 cm; h = 10 cm; diện tích hình thang: ………\nCột 3: m = 8 dm; n = 4 dm; h = 6 dm; diện tích hình thang: ………\nCột 4: m = 10 m; n = 20 m; h = 4 m; diện tích hình thang: ………",
+  "dap_an": "$54\\,cm^2$; $90\\,cm^2$; $36\\,dm^2$; $60\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mỗi cột là một hình thang riêng, đều tính bằng cùng một công thức: tổng hai đáy nhân chiều cao rồi chia 2.\n\n**Bước 1.** Kiểm tra đơn vị trong từng cột: m, n, h của mỗi cột cùng một đơn vị nên không phải đổi.\n\n**Bước 2.** Với mỗi cột, cộng m với n để được tổng hai đáy.\n\n**Bước 3.** Nhân tổng đó với h rồi chia cho 2, ghi đơn vị diện tích tương ứng ($cm^2$, $dm^2$, $m^2$).\n\n**Chú ý:** Đơn vị diện tích đi theo đơn vị độ dài của cột đó.\n\n**Phần 2. Trình bày**\n\nCột 1: $(7+5)\\times 9:2=54\\,(cm^2)$\nCột 2: $(11+7)\\times 10:2=90\\,(cm^2)$\nCột 3: $(8+4)\\times 6:2=36\\,(dm^2)$\nCột 4: $(10+20)\\times 4:2=60\\,(m^2)$"
+ },
+ {
+  "ma_cau": "T105000000680",
+  "loai": "trac_nghiem",
+  "de": "Diện tích hình thang có độ dài hai đáy là 32 cm và 28 cm, chiều cao 2 dm là:",
+  "lua_chon": [
+   "$12\\,cm^2$",
+   "$6\\,cm^2$",
+   "$6\\,dm^2$",
+   "$12\\,dm^2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chiều cao đo bằng dm còn hai đáy đo bằng cm, nên phải đổi về cùng một đơn vị trước khi tính, rồi đổi kết quả cho khớp các phương án.\n\n**Bước 1.** Đổi chiều cao 2 dm ra xăng-ti-mét để cùng đơn vị với hai đáy.\n\n**Bước 2.** Tính diện tích hình thang bằng công thức: tổng hai đáy nhân chiều cao rồi chia 2, được kết quả theo $cm^2$.\n\n**Bước 3.** Các phương án ghi số nhỏ, nên đổi kết quả từ $cm^2$ sang $dm^2$ (chia cho 100 vì $1\\,dm^2=100\\,cm^2$).\n\n**Bước 4.** So với bốn phương án để chọn.\n\n**Chú ý:** Nếu không đổi đơn vị mà nhân thẳng với 2 sẽ ra 60, không khớp phương án nào.\n\n**Phần 2. Trình bày**\n\nĐổi: $2\\,dm=20\\,cm$\n$(32+28)\\times 20:2=600\\,(cm^2)$\n$600\\,cm^2=6\\,dm^2$\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000683",
+  "loai": "tu_luan",
+  "de": "Hãy chỉ ra đáy và đường cao tương ứng được vẽ trong hình tam giác ABC dưới đây (BH vuông góc với AC tại H).",
+  "dap_an": "Đáy AC, đường cao BH",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đường cao là đoạn thẳng kẻ từ một đỉnh và vuông góc với cạnh đối diện; cạnh đó là đáy.\n\n**Bước 1.** Tìm đoạn thẳng được vẽ thêm có kí hiệu góc vuông: đó là đoạn BH (màu đỏ), H nằm trên cạnh AC.\n\n**Bước 2.** BH xuất phát từ đỉnh B và vuông góc với cạnh AC nên BH là đường cao.\n\n**Bước 3.** Cạnh mà đường cao vuông góc là cạnh AC, nên AC là đáy tương ứng.\n\n**Phần 2. Trình bày**\n\nHình tam giác ABC có đáy AC, đường cao tương ứng là BH.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000684",
+  "loai": "tu_luan",
+  "de": "Một sợi dây thừng quấn quanh một gốc cây hình tròn có đường kính 4 dm đúng 3 vòng. Phần dây không quấn vào thân cây dài 2,8 m. Hỏi sợi dây thừng đó dài bao nhiêu mét?",
+  "dap_an": "$6,568$ m",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mỗi vòng quấn dài bằng chu vi gốc cây, nên phần quấn bằng 3 lần chu vi; cộng thêm phần không quấn là cả sợi dây.\n\n**Bước 1.** Tính chu vi gốc cây: 3,14 nhân với đường kính 4 dm.\n\n**Bước 2.** Nhân chu vi với 3 để được chiều dài phần dây quấn 3 vòng.\n\n**Bước 3.** Đề hỏi bằng mét và phần còn lại cho bằng mét, nên đổi phần dây quấn từ đề-xi-mét ra mét.\n\n**Bước 4.** Cộng phần dây quấn với 2,8 m phần không quấn.\n\n**Chú ý:** Hai số đo khác đơn vị (dm và m), phải đổi cùng đơn vị rồi mới cộng.\n\n**Phần 2. Trình bày**\n\nBài giải\nChu vi gốc cây là:\n$3,14\\times 4=12,56$ (dm)\nChiều dài phần dây quấn quanh gốc cây là:\n$12,56\\times 3=37,68$ (dm)\nĐổi: 37,68 dm = 3,768 m\nSợi dây thừng dài là:\n$3,768+2,8=6,568$ (m)\nĐáp số: 6,568 m"
+ },
+ {
+  "ma_cau": "T105000000685",
+  "loai": "tu_luan",
+  "de": "Chú rùa màu vàng bò từ A đến B theo đường màu đỏ, chú rùa màu nâu bò từ B đến A theo đường màu xanh (như hình vẽ). Hỏi chú rùa nào bò quãng đường dài hơn?\n(Trên hình: đường màu đỏ gồm ba nửa đường tròn nối tiếp nhau có bán kính lần lượt là 3 dm, 1 dm, 5 dm, các đường kính nằm liền nhau trên đoạn AB; đường màu xanh là nửa đường tròn đường kính AB.)",
+  "dap_an": "Hai chú rùa bò quãng đường dài bằng nhau ($28,26$ dm)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cả hai đường đều do các nửa đường tròn tạo thành; độ dài một nửa đường tròn bằng chu vi hình tròn đó chia 2.\n\n**Bước 1.** Đường đỏ gồm ba nửa đường tròn bán kính 3 dm, 1 dm, 5 dm, tức là đường kính 6 dm, 2 dm, 10 dm; tính độ dài từng nửa đường tròn.\n\n**Bước 2.** Cộng ba độ dài đó được quãng đường của rùa vàng.\n\n**Bước 3.** Ba đường kính nằm liền nhau trên AB nên $AB=6+2+10=18$ dm; đường xanh là nửa đường tròn đường kính 18 dm, tính độ dài của nó.\n\n**Bước 4.** So sánh hai quãng đường.\n\n**Chú ý:** Đường đỏ trông dài hơn vì uốn lượn, nhưng tính ra hai quãng đường bằng nhau.\n\n**Phần 2. Trình bày**\n\nBài giải\nĐộ dài đoạn AB là:\n$3\\times 2+1\\times 2+5\\times 2=18$ (dm)\nQuãng đường rùa vàng bò (đường đỏ) là:\n$3,14\\times 6:2+3,14\\times 2:2+3,14\\times 10:2=28,26$ (dm)\nQuãng đường rùa nâu bò (đường xanh) là:\n$3,14\\times 18:2=28,26$ (dm)\nVậy hai chú rùa bò quãng đường dài bằng nhau.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000686",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào ô có dấu ?.\nMột mảnh đất ABCDE có hình dạng như hình vẽ. Chia mảnh đất thành hai phần: hình thang ABCD (đáy BC = 30 m, đáy AD = 55 m, chiều cao BM = 25 m) và hình tam giác AED (đáy AD = 55 m, chiều cao EN = 27 m).\nBài giải\nDiện tích hình thang ABCD là: $\\dfrac{(55+30)\\times ?}{?}=?\\,(m^2)$\nDiện tích hình tam giác AED là: $\\dfrac{55\\times ?}{?}=?\\,(m^2)$\nDiện tích mảnh đất ABCDE là: $?+?=?\\,(m^2)$\nĐáp số: $?\\,m^2$.",
+  "dap_an": "Hình thang $1062,5\\,m^2$, tam giác $742,5\\,m^2$, mảnh đất $1805\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mảnh đất năm cạnh được chia sẵn bằng đoạn AD thành một hình thang và một hình tam giác, nên tính diện tích từng phần rồi cộng lại.\n\n**Bước 1.** Hình thang ABCD có hai đáy AD = 55 m, BC = 30 m và chiều cao BM = 25 m, nên điền chiều cao 25 và số chia 2 vào công thức diện tích hình thang.\n\n**Bước 2.** Hình tam giác AED có đáy AD = 55 m và chiều cao EN = 27 m, nên điền 27 và số chia 2 vào công thức diện tích tam giác.\n\n**Bước 3.** Cộng diện tích hai phần để được diện tích cả mảnh đất và điền vào đáp số.\n\n**Chú ý:** Đoạn AD vừa là đáy lớn của hình thang vừa là đáy của tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\nDiện tích hình thang ABCD là: $\\dfrac{(55+30)\\times 25}{2}=1062,5\\,(m^2)$\nDiện tích hình tam giác AED là: $\\dfrac{55\\times 27}{2}=742,5\\,(m^2)$\nDiện tích mảnh đất ABCDE là: $1062,5+742,5=1805\\,(m^2)$\nĐáp số: $1805\\,m^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000687",
+  "loai": "tu_luan",
+  "de": "Viết hình tam giác nhọn, hình tam giác vuông, hình tam giác tù, hình tam giác đều thích hợp vào chỗ chấm.\n(Các đồ vật trong hình theo thứ tự: móc treo quần áo, cây thông, giá để đồ, biển báo đường dành cho người đi bộ.)\nMóc treo quần áo: ………\nCây thông: ………\nGiá để đồ: ………\nBiển báo: ………",
+  "dap_an": "Móc treo quần áo: hình tam giác tù. Cây thông: hình tam giác nhọn. Giá để đồ: hình tam giác vuông. Biển báo: hình tam giác đều",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phân loại tam giác theo góc lớn nhất: có một góc tù là tam giác tù, có một góc vuông là tam giác vuông, ba góc nhọn là tam giác nhọn. Tam giác có ba cạnh bằng nhau là tam giác đều.\n\n**Bước 1.** Móc treo quần áo: góc ở đỉnh trên (chỗ móc) rất rộng, lớn hơn góc vuông, nên là tam giác tù.\n\n**Bước 2.** Cây thông: cả ba góc đều hẹp hơn góc vuông, nên là tam giác nhọn.\n\n**Bước 3.** Giá để đồ: cạnh đứng và cạnh nằm dưới đáy tạo thành góc vuông, nên là tam giác vuông.\n\n**Bước 4.** Biển báo: ba cạnh dài bằng nhau, nên là tam giác đều.\n\n**Chú ý:** Tam giác đều cũng có ba góc nhọn, nhưng đề có sẵn tên tam giác đều nên điền tên này cho biển báo.\n\n**Phần 2. Trình bày**\n\nMóc treo quần áo: hình tam giác tù.\nCây thông: hình tam giác nhọn.\nGiá để đồ: hình tam giác vuông.\nBiển báo: hình tam giác đều.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000691",
+  "loai": "tu_luan",
+  "de": "Tính diện tích mảnh đất ABCD có hình dạng như hình bên (AE vuông góc với BG tại E, BG vuông góc với DC tại G), biết:\nAD = 64 m,\nAE = 72 m,\nBE = 26 m,\nGC = 30 m.",
+  "dap_an": "$6894\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai đường kẻ AE và BG chia mảnh đất thành một hình chữ nhật AEGD và hai hình tam giác vuông ABE, BGC — đều là hình đã biết công thức.\n\n**Bước 1.** Nhận ra AEGD là hình chữ nhật có chiều dài AE = 72 m và chiều rộng AD = 64 m, nên EG = AD = 64 m.\n\n**Bước 2.** Tam giác ABE vuông tại E có hai cạnh góc vuông AE = 72 m và BE = 26 m, tính diện tích bằng tích hai cạnh góc vuông chia 2.\n\n**Bước 3.** Tam giác BGC vuông tại G có cạnh GC = 30 m và cạnh BG = BE + EG, tính BG trước rồi tính diện tích.\n\n**Bước 4.** Cộng diện tích ba phần để được diện tích mảnh đất.\n\n**Chú ý:** BG không cho sẵn, phải ghép BE với EG (bằng AD).\n\n**Phần 2. Trình bày**\n\nBài giải\nDiện tích hình chữ nhật AEGD là:\n$72\\times 64=4608\\,(m^2)$\nDiện tích hình tam giác ABE là:\n$72\\times 26:2=936\\,(m^2)$\nĐộ dài đoạn BG là:\n$26+64=90\\,(m)$\nDiện tích hình tam giác BGC là:\n$90\\times 30:2=1350\\,(m^2)$\nDiện tích mảnh đất là:\n$4608+936+1350=6894\\,(m^2)$\nĐáp số: $6894\\,m^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000692",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm cho thích hợp.\nTrong hình tam giác DEG, ……… là đường cao ứng với đáy ………\nTrong hình tam giác MNK, ……… là đường cao ứng với đáy ………\nTrong hình tam giác ABC, AB là đường cao ứng với đáy ………\nTrong hình tam giác ABC, CB là đường cao ứng với đáy ………",
+  "dap_an": "GH ứng với đáy DE. MI ứng với đáy NK. AB ứng với đáy BC. CB ứng với đáy AB",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đường cao là đoạn thẳng kẻ từ một đỉnh và vuông góc với cạnh đối diện (đáy). Kí hiệu góc vuông trên hình cho biết đoạn nào vuông góc với cạnh nào.\n\n**Bước 1.** Tam giác DEG: GH đi từ đỉnh G và vuông góc với cạnh DE tại H, nên GH là đường cao ứng với đáy DE.\n\n**Bước 2.** Tam giác MNK: MI đi từ đỉnh M và vuông góc với đường thẳng chứa cạnh NK (kéo dài KN tới I), nên MI là đường cao ứng với đáy NK.\n\n**Bước 3.** Tam giác ABC có góc đỉnh B vuông: AB vuông góc với BC nên AB là đường cao ứng với đáy BC.\n\n**Bước 4.** Cũng vì góc đỉnh B vuông, CB vuông góc với AB nên CB là đường cao ứng với đáy AB.\n\n**Chú ý:** Với tam giác tù, chân đường cao có thể nằm trên phần kéo dài của đáy như điểm I.\n\n**Phần 2. Trình bày**\n\nTrong hình tam giác DEG, GH là đường cao ứng với đáy DE.\nTrong hình tam giác MNK, MI là đường cao ứng với đáy NK.\nTrong hình tam giác ABC, AB là đường cao ứng với đáy BC.\nTrong hình tam giác ABC, CB là đường cao ứng với đáy AB.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000693",
+  "loai": "tu_luan",
+  "de": "Hoàn thành bảng sau (theo mẫu).",
+  "dap_an": "$78,5\\,mm^2$; $28,26\\,dm^2$; $50,24\\,km^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bảng cho bán kính, diện tích hình tròn bằng bán kính nhân bán kính rồi nhân 3,14.\n\n**Bước 1.** Ở mỗi cột, nhân bán kính với chính nó.\n\n**Bước 2.** Nhân kết quả với 3,14, chú ý đặt dấu phẩy đúng.\n\n**Bước 3.** Ghi đơn vị diện tích có mũ 2 theo đơn vị của bán kính ($mm^2$, $dm^2$, $km^2$).\n\n**Chú ý:** Đừng nhầm với chu vi: diện tích phải nhân bán kính hai lần, không nhân với 2.\n\n**Phần 2. Trình bày**\n\nBán kính 5 mm: $5\\times 5\\times 3,14=78,5\\,(mm^2)$\nBán kính 3 dm: $3\\times 3\\times 3,14=28,26\\,(dm^2)$\nBán kính 4 km: $4\\times 4\\times 3,14=50,24\\,(km^2)$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000694",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào chỗ chấm:\nBãi thả khí cầu của một công ty có dạng hình tròn bán kính 200 m. Diện tích bãi thả khí cầu đó là ……… $m^2$.",
+  "dap_an": "$125600$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Bãi thả là hình tròn đã biết bán kính, nên diện tích bằng bán kính nhân bán kính rồi nhân 3,14.\n\n**Bước 1.** Nhân bán kính với chính nó: 200 nhân 200.\n\n**Bước 2.** Nhân kết quả với 3,14 để được diện tích.\n\n**Bước 3.** Ghi số vào chỗ chấm, đơn vị mét vuông.\n\n**Chú ý:** Bán kính 200 m, không chia đôi.\n\n**Phần 2. Trình bày**\n\nDiện tích bãi thả khí cầu là:\n$200\\times 200\\times 3,14=125600\\,(m^2)$\nSố cần điền: 125600"
+ },
+ {
+  "ma_cau": "T105000000695",
+  "loai": "tu_luan",
+  "de": "Người ta trồng khoai trên một mảnh đất có dạng hình thang với độ dài hai đáy là 20 m và 32 m, chiều cao là 15 m. Trung bình mỗi mét vuông đất thu hoạch được 5 kg củ khoai. Hỏi trên mảnh đất đó người ta thu hoạch được tất cả bao nhiêu ki-lô-gam củ khoai?",
+  "dap_an": "$1950\\,kg$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Muốn biết thu được bao nhiêu ki-lô-gam khoai phải biết mảnh đất có bao nhiêu mét vuông, vì mỗi mét vuông cho 5 kg.\n\n**Bước 1.** Tính diện tích mảnh đất hình thang: tổng hai đáy 20 m và 32 m nhân chiều cao 15 m rồi chia 2, đơn vị $m^2$.\n\n**Bước 2.** Mỗi mét vuông thu được 5 kg, nên lấy 5 kg nhân với số mét vuông vừa tìm.\n\n**Bước 3.** Viết câu trả lời và đáp số theo đơn vị ki-lô-gam.\n\n**Chú ý:** Số đo đã cùng đơn vị mét nên không phải đổi.\n\n**Phần 2. Trình bày**\n\nBài giải\nDiện tích mảnh đất là:\n$(20+32)\\times 15:2=390\\,(m^2)$\nSố ki-lô-gam củ khoai thu hoạch được là:\n$5\\times 390=1950\\,(kg)$\nĐáp số: $1950\\,kg$"
+ },
+ {
+  "ma_cau": "T105000000696",
+  "loai": "tu_luan",
+  "de": "Hãy chỉ ra đáy và đường cao tương ứng được vẽ trong hình tam giác DEG dưới đây (DH vuông góc với đường thẳng EG, H nằm trên phần kéo dài của cạnh GE).",
+  "dap_an": "Đáy EG, đường cao DH",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác có góc tù ở đỉnh E thì đường cao kẻ từ D rơi ra ngoài, trên phần kéo dài của đáy.\n\n**Bước 1.** Tìm đoạn thẳng có kí hiệu góc vuông: đó là đoạn DH (màu đỏ), H nằm trên đường nét đứt kéo dài từ cạnh GE.\n\n**Bước 2.** DH xuất phát từ đỉnh D và vuông góc với đường thẳng chứa cạnh EG nên DH là đường cao.\n\n**Bước 3.** Đường cao DH ứng với cạnh EG, nên EG là đáy tương ứng.\n\n**Chú ý:** Đoạn HE nét đứt chỉ là phần kéo dài để vẽ đường cao, không phải cạnh của tam giác.\n\n**Phần 2. Trình bày**\n\nHình tam giác DEG có đáy EG, đường cao tương ứng là DH.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000697",
+  "loai": "tra_loi_ngan",
+  "de": "Cho ba hình thang A, B, C vẽ trên lưới ô vuông (như hình bên).\nTrong các hình trên:\na) Hình thang có diện tích lớn nhất là: .....\nb) Hình thang có diện tích bé nhất là: .......\nc) Nếu mỗi ô vuông có cạnh là 1 cm thì diện tích hình B là: ......",
+  "dap_an": "a) C; b) A; c) B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Lấy cạnh ô vuông làm đơn vị, đếm ô để biết hai đáy và chiều cao của từng hình thang, tính diện tích từng hình rồi so sánh.\n\n**Bước 1.** Hình A: đáy trên 4 ô, đáy dưới 6 ô, chiều cao 3 ô; tính diện tích theo công thức hình thang.\n\n**Bước 2.** Hình B: hai đáy là hai cạnh thẳng đứng dài 5 ô và 3 ô, chiều cao là khoảng cách nằm ngang giữa chúng 5 ô; tính diện tích.\n\n**Bước 3.** Hình C: đáy trên 6 ô, đáy dưới 8 ô, chiều cao 3 ô; tính diện tích.\n\n**Bước 4.** So sánh ba diện tích để trả lời a), b); với c) mỗi ô cạnh 1 cm nên diện tích hình B tính bằng $cm^2$.\n\n**Chú ý:** Hình B có hai đáy thẳng đứng, chiều cao đo theo chiều ngang.\n\n**Phần 2. Trình bày**\n\nDiện tích hình A: $(4+6)\\times 3:2=15$ (ô vuông)\nDiện tích hình B: $(5+3)\\times 5:2=20$ (ô vuông)\nDiện tích hình C: $(6+8)\\times 3:2=21$ (ô vuông)\na) Chọn C.\nb) Chọn A.\nc) Diện tích hình B là $20\\,cm^2$. Chọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000698",
+  "loai": "tu_luan",
+  "de": "Tính diện tích một tấm thảm hình tròn có đường kính 20 dm.",
+  "dap_an": "$314\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Công thức diện tích dùng bán kính, mà đề cho đường kính, nên phải tìm bán kính trước.\n\n**Bước 1.** Bán kính bằng đường kính chia 2.\n\n**Bước 2.** Diện tích bằng bán kính nhân bán kính rồi nhân 3,14.\n\n**Bước 3.** Ghi đơn vị đề-xi-mét vuông.\n\n**Chú ý:** Dùng đường kính 20 dm thay cho bán kính sẽ ra kết quả gấp 4 lần.\n\n**Phần 2. Trình bày**\n\nBài giải\nBán kính tấm thảm là:\n$20:2=10$ (dm)\nDiện tích tấm thảm là:\n$10\\times 10\\times 3,14=314\\,(dm^2)$\nĐáp số: $314\\,dm^2$"
+ },
+ {
+  "ma_cau": "T105000000701",
+  "loai": "tu_luan",
+  "de": "Hãy chỉ ra đáy và đường cao tương ứng được vẽ trong hình tam giác MNP dưới đây (tam giác vuông tại P).",
+  "dap_an": "Đáy NP, đường cao MP",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Trong tam giác vuông, hai cạnh góc vuông vuông góc với nhau nên cạnh này là đường cao ứng với cạnh kia.\n\n**Bước 1.** Hình có kí hiệu góc vuông ở đỉnh P nên cạnh MP vuông góc với cạnh NP.\n\n**Bước 2.** MP xuất phát từ đỉnh M và vuông góc với cạnh đối diện NP nên MP là đường cao, NP là đáy.\n\n**Bước 3.** Không có đoạn nào được vẽ thêm, nên đường cao chính là cạnh MP của tam giác.\n\n**Phần 2. Trình bày**\n\nHình tam giác MNP có đáy NP, đường cao tương ứng là MP.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000702",
+  "loai": "trac_nghiem",
+  "de": "Chọn câu trả lời đúng.\nHình vuông ABCD có cạnh AB = 8 cm, bên trong có hình tròn tâm O tiếp xúc với cả bốn cạnh của hình vuông (như hình bên). Diện tích phần màu xanh (phần hình vuông nằm ngoài hình tròn) là:",
+  "lua_chon": [
+   "$13,76\\,cm^2$",
+   "$114,24\\,cm^2$",
+   "$50,214\\,cm^2$",
+   "$136,96\\,cm^2$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Phần màu xanh là hình vuông bị khoét bỏ hình tròn, nên lấy diện tích hình vuông trừ diện tích hình tròn.\n\n**Bước 1.** Tính diện tích hình vuông cạnh $8$ cm.\n\n**Bước 2.** Hình tròn chạm cả bốn cạnh nên đường kính bằng cạnh hình vuông $8$ cm, bán kính là $4$ cm, rồi tính diện tích hình tròn.\n\n**Bước 3.** Lấy diện tích hình vuông trừ diện tích hình tròn rồi so với các phương án.\n\n**Chú ý:** Dùng bán kính $4$ cm, không dùng $8$ cm khi tính diện tích hình tròn.\n\n**Phần 2. Trình bày**\n\nDiện tích hình vuông ABCD là:\n$8\\times 8=64\\,(cm^2)$\nBán kính hình tròn là:\n$8:2=4\\,(cm)$\nDiện tích hình tròn là:\n$4\\times 4\\times 3,14=50,24\\,(cm^2)$\nDiện tích phần màu xanh là:\n$64-50,24=13,76\\,(cm^2)$\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000704",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào chỗ chấm.\nCho hình vuông ABCD có cạnh 6,5 cm (như hình bên). Trên cạnh DC lấy các điểm E, G, H, K sao cho DE = EG = GH = HK = KC = 1,3 cm.\nDiện tích hình thang ABCK là ……… $cm^2$.",
+  "dap_an": "$25,35$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình thang ABCK có hai đáy là AB và KC (song song với nhau), chiều cao là cạnh BC của hình vuông vì BC vuông góc với cả hai đáy.\n\n**Bước 1.** Xác định hai đáy: AB là cạnh hình vuông dài $6,5$ cm, KC dài $1,3$ cm theo đề.\n\n**Bước 2.** Xác định chiều cao: BC vuông góc với AB và KC nên chiều cao bằng cạnh hình vuông $6,5$ cm.\n\n**Bước 3.** Lấy tổng hai đáy nhân với chiều cao rồi chia cho 2.\n\n**Chú ý:** Đáy bé là KC chứ không phải DK.\n\n**Phần 2. Trình bày**\n\nDiện tích hình thang ABCK là:\n$(6,5+1,3)\\times 6,5:2=25,35\\,(cm^2)$\nVậy số cần điền là $25,35$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000705",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào chỗ chấm:\nMột sân vận động được xây dựng trên mảnh đất tạo bởi một hình chữ nhật và hai nửa hình tròn có kích thước như hình bên. Diện tích mảnh đất đó là ……… $m^2$.",
+  "dap_an": "$29386$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chia mảnh đất thành một hình chữ nhật ở giữa và hai nửa hình tròn ở hai đầu; hai nửa hình tròn bằng nhau ghép lại được một hình tròn.\n\n**Bước 1.** Đọc hình: hình chữ nhật dài 100 m; đoạn 70 m đi từ mép trên đến tâm nửa hình tròn nên là bán kính, vậy chiều rộng hình chữ nhật bằng $70\\times 2=140$ m.\n\n**Bước 2.** Tính diện tích hình chữ nhật: chiều dài nhân chiều rộng.\n\n**Bước 3.** Hai nửa hình tròn bán kính 70 m ghép lại thành một hình tròn bán kính 70 m; tính diện tích hình tròn đó.\n\n**Bước 4.** Cộng hai diện tích được diện tích mảnh đất.\n\n**Chú ý:** 70 m là bán kính, không phải chiều rộng của hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nChiều rộng hình chữ nhật là:\n$70\\times 2=140$ (m)\nDiện tích hình chữ nhật là:\n$100\\times 140=14000\\,(m^2)$\nDiện tích hai nửa hình tròn là:\n$70\\times 70\\times 3,14=15386\\,(m^2)$\nDiện tích mảnh đất là:\n$14000+15386=29386\\,(m^2)$\nSố cần điền: 29386",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000708",
+  "loai": "trac_nghiem",
+  "de": "Khoanh vào chữ đặt trước câu trả lời đúng.\nDùng 5 miếng bìa hình tam giác giống nhau, xếp thành hình con cá như hình vẽ.\nMỗi miếng bìa có dạng:",
+  "lua_chon": [
+   "Hình tam giác nhọn",
+   "Hình tam giác vuông",
+   "Hình tam giác tù",
+   "Hình tam giác đều"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Năm miếng bìa giống hệt nhau nên chỉ cần xét một miếng, xem góc lớn nhất của nó là góc nhọn, vuông hay tù.\n\n**Bước 1.** Chọn miếng bìa trên cùng (đầu con cá): đỉnh trên của nó là góc lớn nhất của miếng bìa.\n\n**Bước 2.** Đặt ê ke vào góc đó: hai cạnh của góc trùng khít hai cạnh góc vuông của ê ke, nên đó là góc vuông.\n\n**Bước 3.** Miếng bìa có một góc vuông nên là hình tam giác vuông. Hai cạnh bên bằng nhau nhưng ba cạnh không bằng nhau nên không phải tam giác đều.\n\n**Phần 2. Trình bày**\n\nMỗi miếng bìa có một góc vuông.\nVậy mỗi miếng bìa có dạng hình tam giác vuông.\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000709",
+  "loai": "tu_luan",
+  "de": "Vẽ đường cao ứng với đáy GE, KI của các hình tam hình tam giác DEG, IKL.",
+  "dap_an": "Tam giác DEG: kẻ DH vuông góc với GE (H nằm trên cạnh GE). Tam giác IKL: kẻ LM vuông góc với KI (M nằm trên cạnh KI)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đường cao ứng với một đáy được kẻ từ đỉnh đối diện, vuông góc với đáy đó; dùng ê ke để kẻ cho đúng góc vuông.\n\n**Bước 1.** Vẽ lại hai tam giác bằng cách đếm ô: chấm đúng các đỉnh D, E, G và I, K, L theo các mắt lưới như hình mẫu rồi nối lại.\n\n**Bước 2.** Với đáy GE thì đỉnh đối diện là D; hai góc ở đỉnh G và đỉnh E đều nhọn nên đường cao từ D sẽ cắt ngay trên cạnh GE.\n\n**Bước 3.** Đặt một cạnh góc vuông của ê ke trùng với GE, trượt ê ke tới khi cạnh góc vuông kia đi qua D, kẻ đoạn từ D tới GE, gọi chân là H; DH là đường cao.\n\n**Bước 4.** Làm tương tự với tam giác IKL: đáy KI, đỉnh đối diện là L; đặt ê ke một cạnh trùng KI, cạnh kia đi qua L, kẻ LM; LM là đường cao.\n\n**Chú ý:** Nhớ đánh dấu kí hiệu góc vuông tại chân đường cao.\n\n**Phần 2. Trình bày**\n\nTam giác DEG: kẻ DH vuông góc với GE tại H (H nằm trên cạnh GE); DH là đường cao ứng với đáy GE.\nTam giác IKL: kẻ LM vuông góc với KI tại M (M nằm trên cạnh KI); LM là đường cao ứng với đáy KI.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000711",
+  "loai": "tu_luan",
+  "de": "Một giếng nước có miệng giếng là một hình tròn bán kính 8 dm. Người ta xây thành giếng trên phần đất rộng 3 dm bao quanh miệng giếng (như hình dưới đây). Tính diện tích phần đất xây thành giếng đó.",
+  "dap_an": "$178,98\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thành giếng là phần nằm giữa hình tròn lớn (cả miệng giếng và thành) và hình tròn miệng giếng, nên lấy diện tích hình tròn lớn trừ diện tích miệng giếng.\n\n**Bước 1.** Bán kính hình tròn lớn bằng bán kính miệng giếng cộng bề rộng thành giếng: 8 dm và 3 dm.\n\n**Bước 2.** Tính diện tích hình tròn lớn và diện tích miệng giếng, mỗi hình đều bằng bán kính nhân bán kính rồi nhân 3,14.\n\n**Bước 3.** Lấy diện tích hình tròn lớn trừ diện tích miệng giếng được diện tích thành giếng.\n\n**Chú ý:** Không được lấy bề rộng 3 dm làm bán kính; thành giếng là một vành tròn bao quanh.\n\n**Phần 2. Trình bày**\n\nBài giải\nBán kính hình tròn lớn là:\n$8+3=11$ (dm)\nDiện tích hình tròn lớn là:\n$11\\times 11\\times 3,14=379,94\\,(dm^2)$\nDiện tích miệng giếng là:\n$8\\times 8\\times 3,14=200,96\\,(dm^2)$\nDiện tích phần đất xây thành giếng là:\n$379,94-200,96=178,98\\,(dm^2)$\nĐáp số: $178,98\\,dm^2$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000712",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào chỗ chấm.\nCho hình vuông ABCD có cạnh 6,5 cm (như hình bên). Trên cạnh DC lấy các điểm E, G, H, K sao cho DE = EG = GH = HK = KC = 1,3 cm.\nDiện tích hình tam giác AKD gấp ……… lần diện tích hình tam giác ADE.",
+  "dap_an": "$4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác AKD và ADE đều có đáy nằm trên DC và chung chiều cao AD, nên tính diện tích từng tam giác rồi chia cho nhau.\n\n**Bước 1.** Tính đáy DK: từ D tới K có 4 đoạn bằng nhau, mỗi đoạn $1,3$ cm.\n\n**Bước 2.** Tính diện tích tam giác AKD với đáy DK, chiều cao AD = $6,5$ cm.\n\n**Bước 3.** Tính diện tích tam giác ADE với đáy DE = $1,3$ cm, cùng chiều cao AD.\n\n**Bước 4.** Lấy diện tích AKD chia cho diện tích ADE để biết gấp mấy lần.\n\n**Chú ý:** Hai tam giác cùng chiều cao thì diện tích gấp nhau đúng bằng số lần đáy gấp nhau (DK gấp DE 4 lần) — dùng để thử lại.\n\n**Phần 2. Trình bày**\n\nĐộ dài DK là:\n$1,3\\times 4=5,2\\,(cm)$\nDiện tích hình tam giác AKD là:\n$5,2\\times 6,5:2=16,9\\,(cm^2)$\nDiện tích hình tam giác ADE là:\n$1,3\\times 6,5:2=4,225\\,(cm^2)$\nDiện tích tam giác AKD gấp diện tích tam giác ADE số lần là:\n$16,9:4,225=4$ (lần)\nVậy số cần điền là $4$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000715",
+  "loai": "tu_luan",
+  "de": "Vẽ đường cao ứng với đáy BD của hình tam giác BCD và vẽ đường cao ứng với đáy PQ của hình tam giác OPQ.",
+  "dap_an": "Từ C kẻ CH vuông góc với BD (H nằm trên BD). Từ O kẻ OK vuông góc với PQ (K nằm trên PQ)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đường cao ứng với một đáy được kẻ từ đỉnh đối diện với đáy đó và vuông góc với đáy, nên phải xác định đúng đỉnh đối diện trước.\n\n**Bước 1.** Tam giác BCD, đáy BD: đỉnh đối diện là C.\n\n**Bước 2.** Đặt một cạnh góc vuông của ê ke trùng với BD, trượt ê ke cho cạnh góc vuông kia đi qua C, kẻ đoạn CH (H trên BD).\n\n**Bước 3.** Tam giác OPQ, đáy PQ: đỉnh đối diện là O. Làm tương tự, kẻ đoạn OK vuông góc với PQ (K trên PQ).\n\n**Bước 4.** Đánh dấu góc vuông tại H và tại K.\n\n**Chú ý:** Góc đỉnh B, D và góc đỉnh P, Q đều nhọn nên chân đường cao H, K nằm ngay trên đáy, không phải kéo dài đáy.\n\n**Phần 2. Trình bày**\n\nTừ C kẻ CH vuông góc với BD, H nằm trên BD. CH là đường cao ứng với đáy BD.\nTừ O kẻ OK vuông góc với PQ, K nằm trên PQ. OK là đường cao ứng với đáy PQ.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000716",
+  "loai": "tu_luan",
+  "de": "Vẽ đường cao ứng với đáy GE của hình tam giác DGE và vẽ đường cao ứng với đáy IL của hình tam giác ILK.",
+  "dap_an": "Tam giác DEG: kéo dài EG về phía G, kẻ DH vuông góc với đường thẳng EG (H nằm ngoài cạnh EG). Tam giác IKL: kéo dài IL về phía L, kẻ KH vuông góc với đường thẳng IL (H nằm ngay trên K, cách L một ô)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cả hai tam giác đều có một góc tù ở đáy (góc đỉnh G của tam giác DEG, góc đỉnh L của tam giác IKL), nên phải kéo dài đáy rồi mới kẻ được đường cao.\n\n**Bước 1.** Vẽ lại hai tam giác bằng cách đếm ô, chấm đúng các đỉnh theo mắt lưới như hình mẫu rồi nối lại.\n\n**Bước 2.** Tam giác DEG, đáy GE: góc đỉnh G là góc tù nên đường cao từ D rơi ra ngoài, về phía G; kéo dài cạnh EG về phía G bằng nét đứt.\n\n**Bước 3.** Đặt ê ke một cạnh góc vuông trùng đường EG kéo dài, cạnh kia đi qua D, kẻ DH (H trên phần kéo dài); DH là đường cao ứng với đáy GE.\n\n**Bước 4.** Tam giác IKL, đáy IL nằm ngang: góc đỉnh L là góc tù; kéo dài IL về phía L, rồi từ K kẻ đoạn thẳng đứng lên gặp đường kéo dài tại H (H nằm ngay phía trên K, cách L một ô); KH là đường cao ứng với đáy IL.\n\n**Chú ý:** Chân đường cao nằm ngoài cạnh đáy, đừng cố kẻ để chân rơi vào trong cạnh.\n\n**Phần 2. Trình bày**\n\nTam giác DEG: kéo dài EG về phía G, kẻ DH vuông góc với đường thẳng EG tại H; DH là đường cao ứng với đáy GE.\nTam giác IKL: kéo dài IL về phía L, kẻ KH vuông góc với đường thẳng IL tại H; KH là đường cao ứng với đáy IL.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000718",
+  "loai": "tu_luan",
+  "de": "Bạn Việt dùng đất sét để nặn hình tam giác, hình thang và hình tròn với kích thước như hình dưới đây: hình tam giác vuông có hai cạnh góc vuông đều dài 7 cm, hình thang vuông có đáy bé 3 cm, đáy lớn 6 cm, chiều cao 4 cm, hình tròn có bán kính 5 cm. Hỏi hình nào có diện tích bé nhất, hình nào có diện tích lớn nhất?",
+  "dap_an": "Hình thang bé nhất ($18\\,cm^2$), hình tròn lớn nhất ($78,5\\,cm^2$)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Muốn so sánh diện tích ba hình khác loại thì tính diện tích từng hình theo đúng công thức của nó rồi so các số đo.\n\n**Bước 1.** Hình tam giác vuông: hai cạnh góc vuông là đáy và chiều cao, tính tích rồi chia 2.\n\n**Bước 2.** Hình thang: lấy tổng hai đáy $3$ cm và $6$ cm nhân chiều cao $4$ cm rồi chia 2.\n\n**Bước 3.** Hình tròn: lấy bán kính nhân bán kính rồi nhân $3,14$.\n\n**Bước 4.** So sánh ba số đo (cùng đơn vị xăng-ti-mét vuông) để chỉ ra hình bé nhất và hình lớn nhất.\n\n**Phần 2. Trình bày**\n\nBài giải\nDiện tích hình tam giác là:\n$7\\times 7:2=24,5\\,(cm^2)$\nDiện tích hình thang là:\n$(3+6)\\times 4:2=18\\,(cm^2)$\nDiện tích hình tròn là:\n$5\\times 5\\times 3,14=78,5\\,(cm^2)$\nVì $18$ bé hơn $24,5$ và $24,5$ bé hơn $78,5$ nên hình thang có diện tích bé nhất, hình tròn có diện tích lớn nhất.\nĐáp số: Hình thang bé nhất, hình tròn lớn nhất.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000719",
+  "loai": "tu_luan",
+  "de": "Vẽ đường cao ứng với đáy CD của hình tam giác BCD và vẽ đường cao ứng với đáy MN của hình tam giác MNP.",
+  "dap_an": "Kéo dài DC về phía C, từ B kẻ BH vuông góc với đường kéo dài (H ngoài đoạn CD). Kéo dài NM về phía M, từ P kẻ PK vuông góc với đường kéo dài (K ngoài đoạn MN)",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hai tam giác này là tam giác tù (góc đỉnh C và góc đỉnh M là góc tù), nên chân đường cao rơi ra ngoài đáy, phải kéo dài đáy rồi mới kẻ.\n\n**Bước 1.** Tam giác BCD, đáy CD: đỉnh đối diện là B. Góc đỉnh C tù nên kéo dài đoạn DC về phía C.\n\n**Bước 2.** Đặt một cạnh góc vuông của ê ke trùng với đường kéo dài, trượt cho cạnh kia đi qua B, kẻ BH (H nằm trên phần kéo dài).\n\n**Bước 3.** Tam giác MNP, đáy MN: đỉnh đối diện là P. Góc đỉnh M tù nên kéo dài đoạn NM về phía M.\n\n**Bước 4.** Làm tương tự, kẻ PK vuông góc với đường kéo dài (K nằm trên phần kéo dài), đánh dấu góc vuông tại H và K.\n\n**Chú ý:** Không được kẻ đoạn từ B xuống trung điểm hay xuống chỗ bất kì của CD, đường cao phải vuông góc với đáy.\n\n**Phần 2. Trình bày**\n\nKéo dài DC về phía C. Từ B kẻ BH vuông góc với đường thẳng CD. BH là đường cao ứng với đáy CD.\nKéo dài NM về phía M. Từ P kẻ PK vuông góc với đường thẳng MN. PK là đường cao ứng với đáy MN.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000720",
+  "loai": "tu_luan",
+  "de": "Hoàn thành bảng sau (theo mẫu).",
+  "dap_an": "$12,56\\,dm$; $62,8\\,mm$; $25,12\\,m$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đề cho đường kính nên tính chu vi bằng đường kính nhân 3,14, giống cột mẫu $6\\times 3,14=18,84$.\n\n**Bước 1.** Xem cột mẫu để thấy cách làm: lấy đường kính nhân với 3,14, giữ nguyên đơn vị đo.\n\n**Bước 2.** Làm lần lượt từng cột còn lại: nhân đường kính 4 dm, 20 mm, 8 m với 3,14.\n\n**Bước 3.** Ghi kết quả kèm đơn vị độ dài của cột đó (dm, mm, m).\n\n**Chú ý:** Chu vi là độ dài nên đơn vị không có số mũ.\n\n**Phần 2. Trình bày**\n\n$4\\times 3,14=12,56\\,(dm)$\n$20\\times 3,14=62,8\\,(mm)$\n$8\\times 3,14=25,12\\,(m)$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000721",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có ba hình tam giác HAN, SGN và HUI (như hình vẽ).\nVẽ đường cao ứng với đáy HA, SG và UI của ba hình tam giác đó.",
+  "dap_an": "Đường cao kẻ từ N vuông góc với HA; từ N vuông góc với đường thẳng SG kéo dài; từ H vuông góc với UI",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đường cao ứng với một đáy là đoạn thẳng kẻ từ đỉnh đối diện, vuông góc với đáy đó; trên lưới ô vuông, đường kẻ dọc và đường kẻ ngang vuông góc với nhau nên vẽ theo đường kẻ ô.\n\n**Bước 1.** Tam giác HAN: đáy HA nằm ngang, đỉnh đối diện là N. Từ N kẻ thẳng lên theo đường kẻ dọc tới gặp HA, được đường cao.\n\n**Bước 2.** Tam giác SGN: đáy SG nằm ngang và ngắn, chân đường cao từ N không rơi vào đoạn SG. Kéo dài SG về phía G, rồi từ N kẻ thẳng lên theo đường kẻ dọc tới gặp đường kéo dài đó.\n\n**Bước 3.** Tam giác HUI: đáy UI nằm dọc, đỉnh đối diện là H. Từ H kẻ theo đường kẻ ngang sang trái tới gặp UI, được đường cao.\n\n**Chú ý:** Tam giác SGN có góc tù ở G nên đường cao nằm ngoài tam giác, phải kéo dài đáy.\n\n**Phần 2. Trình bày**\n\nTam giác HAN: kẻ từ N đoạn thẳng vuông góc với HA.\nTam giác SGN: kéo dài SG, kẻ từ N đoạn thẳng vuông góc với đường thẳng SG.\nTam giác HUI: kẻ từ H đoạn thẳng vuông góc với UI.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000722",
+  "loai": "tu_luan",
+  "de": "Khoanh vào chữ đặt trước câu trả lời đúng.\nCho hình bên, biết bán kính mỗi hình tròn nhỏ là 4 dm.\na) Vậy đường kính của hình tròn lớn là bao nhiêu?\nA. 4 dm   B. 8 dm   C. 16 dm\nb) Chu vi của hình tròn lớn là bao nhiêu?\nA. 25,12 dm   B. 50,24 dm   C. 100,48 dm\nc) Chu vi hình tròn lớn gấp mấy lần chu vi hình tròn nhỏ?\nA. 2 lần   B. 4 lần   C. 8 lần",
+  "dap_an": "a) C. 16 dm; b) B. 50,24 dm; c) A. 2 lần",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đường kính thẳng đứng của hình tròn lớn đi qua trọn đường kính của hình tròn nhỏ phía trên và hình tròn nhỏ phía dưới, hai hình tròn nhỏ này chạm nhau ở tâm.\n\n**Bước 1.** Đường kính hình tròn nhỏ gấp đôi bán kính nên bằng 4 nhân 2.\n\n**Bước 2.** Đường kính hình tròn lớn gồm hai đường kính hình tròn nhỏ nối liền nhau.\n\n**Bước 3.** Chu vi hình tròn lớn bằng đường kính của nó nhân với 3,14.\n\n**Bước 4.** Tính chu vi hình tròn nhỏ rồi lấy chu vi lớn chia cho chu vi nhỏ để so sánh.\n\n**Chú ý:** Đường kính lớn gấp 2 lần đường kính nhỏ thì chu vi lớn cũng gấp 2 lần chu vi nhỏ.\n\n**Phần 2. Trình bày**\n\na) Đường kính hình tròn nhỏ là:\n$4\\times 2=8$ (dm)\nĐường kính hình tròn lớn là:\n$8+8=16$ (dm)\nChọn C.\nb) Chu vi hình tròn lớn là:\n$16\\times 3,14=50,24$ (dm)\nChọn B.\nc) Chu vi hình tròn nhỏ là:\n$8\\times 3,14=25,12$ (dm)\n$50,24:25,12=2$ (lần)\nChọn A.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000723",
+  "loai": "tu_luan",
+  "de": "Vẽ hình (theo mẫu), biết rằng:\n- AH là đường cao ứng với đáy BC của hình tam giác ABC;\n- HN là đường cao ứng với đáy AB của hình tam giác HAB;\n- HM là đường cao ứng với đáy AC của hình tam giác HAC.",
+  "dap_an": "Vẽ tam giác ABC vuông tại A (AB = AC = 5 ô), H là trung điểm BC, kẻ AH, HN vuông góc AB, HM vuông góc AC",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mỗi đường cao kẻ từ một đỉnh và vuông góc với đáy được nêu; trên giấy kẻ ô, đường vuông góc với cạnh nằm ngang hoặc thẳng đứng chính là các đường kẻ ô.\n\n**Bước 1.** Vẽ tam giác ABC như mẫu: A ở góc dưới bên trái, B cách A 5 ô lên trên, C cách A 5 ô sang phải; nối AB, AC, BC.\n\n**Bước 2.** Kẻ đường cao từ A vuông góc với BC, gặp BC tại H; trong hình mẫu H nằm ở giữa BC (cách AB 2 ô rưỡi, cách AC 2 ô rưỡi).\n\n**Bước 3.** Từ H kẻ đoạn nằm ngang sang trái gặp AB tại N: vì AB thẳng đứng nên HN vuông góc với AB, HN là đường cao của tam giác HAB ứng với đáy AB.\n\n**Bước 4.** Từ H kẻ đoạn thẳng đứng xuống gặp AC tại M: vì AC nằm ngang nên HM vuông góc với AC, HM là đường cao của tam giác HAC ứng với đáy AC.\n\n**Chú ý:** Đánh dấu góc vuông tại H, N, M như hình mẫu.\n\n**Phần 2. Trình bày**\n\nVẽ tam giác ABC có AB thẳng đứng, AC nằm ngang, AB = AC = 5 ô.\nKẻ AH vuông góc với BC tại H.\nKẻ HN vuông góc với AB tại N.\nKẻ HM vuông góc với AC tại M.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000725",
+  "loai": "tu_luan",
+  "de": "Hoàn thành bảng sau (theo mẫu).",
+  "dap_an": "$25,12\\,cm$; $37,68\\,m$; $18,84\\,km$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đề cho bán kính nên tính chu vi bằng bán kính nhân 2 rồi nhân 3,14, giống cột mẫu $5\\times 2\\times 3,14=31,4$.\n\n**Bước 1.** Xem cột mẫu: bán kính nhân 2 được đường kính, rồi nhân với 3,14.\n\n**Bước 2.** Làm lần lượt với các bán kính 4 cm, 6 m, 3 km.\n\n**Bước 3.** Ghi kết quả kèm đơn vị độ dài của từng cột.\n\n**Chú ý:** Quên nhân 2 thì chỉ được một nửa chu vi.\n\n**Phần 2. Trình bày**\n\n$4\\times 2\\times 3,14=25,12\\,(cm)$\n$6\\times 2\\times 3,14=37,68\\,(m)$\n$3\\times 2\\times 3,14=18,84\\,(km)$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000726",
+  "loai": "tu_luan",
+  "de": "Tìm số thập phân thích hợp điền vào ô có dấu ?.\nMột rô-bốt cắt được ba mảnh vải màu xanh, đỏ và vàng như hình dưới đây: mảnh xanh và mảnh đỏ giống nhau, đều là hình thang có đáy bé 4 dm, đáy lớn 6 dm, chiều cao 3,5 dm bị khoét một nửa hình tròn đường kính 3 dm ở giữa đáy lớn, mảnh vàng là hình tam giác có đáy 1 dm, chiều cao 1 dm. Tổng diện tích ba mảnh vải đó là ? $cm^2$.",
+  "dap_an": "$2843,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mỗi mảnh xanh, đỏ là hình thang bị khoét nửa hình tròn, nên diện tích bằng diện tích hình thang trừ diện tích nửa hình tròn, cuối cùng phải đổi ra $cm^2$ như đề hỏi.\n\n**Bước 1.** Tính diện tích hình thang có hai đáy $4$ dm, $6$ dm và chiều cao $3,5$ dm.\n\n**Bước 2.** Nửa hình tròn có đường kính $3$ dm nên bán kính $1,5$ dm, tính diện tích hình tròn rồi chia 2.\n\n**Bước 3.** Lấy diện tích hình thang trừ diện tích nửa hình tròn được diện tích một mảnh xanh (mảnh đỏ bằng mảnh xanh).\n\n**Bước 4.** Tính diện tích mảnh vàng, cộng với hai mảnh kia rồi đổi $dm^2$ ra $cm^2$ (nhân với 100).\n\n**Chú ý:** Các kích thước tính bằng dm nhưng đề hỏi $cm^2$, mà $1\\,dm^2=100\\,cm^2$.\n\n**Phần 2. Trình bày**\n\nBài giải\nDiện tích hình thang là:\n$(4+6)\\times 3,5:2=17,5\\,(dm^2)$\nBán kính nửa hình tròn là:\n$3:2=1,5\\,(dm)$\nDiện tích nửa hình tròn là:\n$1,5\\times 1,5\\times 3,14:2=3,5325\\,(dm^2)$\nDiện tích mảnh vải màu xanh (bằng mảnh màu đỏ) là:\n$17,5-3,5325=13,9675\\,(dm^2)$\nDiện tích mảnh vải màu vàng là:\n$1\\times 1:2=0,5\\,(dm^2)$\nTổng diện tích ba mảnh vải là:\n$13,9675\\times 2+0,5=28,435\\,(dm^2)$\nĐổi: $28,435\\,dm^2=2843,5\\,cm^2$\nĐáp số: $2843,5\\,cm^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000727",
+  "loai": "tu_luan",
+  "de": "Khoanh vào chữ đặt trước câu trả lời đúng.\nMột hàng rào bao quanh một mảnh đất có dạng một phần tư hình tròn (như hình vẽ, bán kính 10 m). Chiều dài hàng rào đó là:\nA. 15,7 m   B. 35,7 m   C. 62,8 m",
+  "dap_an": "B. 35,7 m",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hàng rào bao quanh mảnh đất gồm phần cong (một phần tư đường tròn) và hai đoạn thẳng là hai bán kính.\n\n**Bước 1.** Tính chu vi cả hình tròn bán kính 10 m: bán kính nhân 2 rồi nhân 3,14.\n\n**Bước 2.** Phần cong chỉ là một phần tư đường tròn nên lấy chu vi chia cho 4.\n\n**Bước 3.** Cộng thêm hai bán kính, mỗi bán kính 10 m, để được chiều dài hàng rào.\n\n**Chú ý:** Nếu quên hai bán kính sẽ chọn nhầm 15,7 m; nếu lấy cả chu vi sẽ chọn nhầm 62,8 m.\n\n**Phần 2. Trình bày**\n\nChu vi hình tròn bán kính 10 m là:\n$10\\times 2\\times 3,14=62,8$ (m)\nĐộ dài phần cong của hàng rào là:\n$62,8:4=15,7$ (m)\nChiều dài hàng rào là:\n$15,7+10+10=35,7$ (m)\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000730",
+  "loai": "tu_luan",
+  "de": "Viết số thập phân thích hợp vào chỗ chấm.\nBánh xe to có bán kính 5 dm, bánh xe nhỏ có bán kính 3 dm. Vậy chu vi bánh xe to lớn hơn chu vi bánh xe nhỏ ……… dm.",
+  "dap_an": "$12,56$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Muốn biết chu vi bánh to lớn hơn bao nhiêu phải tính chu vi từng bánh xe rồi lấy hiệu.\n\n**Bước 1.** Tính chu vi bánh xe to: bán kính 5 dm nhân 2 rồi nhân 3,14.\n\n**Bước 2.** Tính chu vi bánh xe nhỏ: bán kính 3 dm nhân 2 rồi nhân 3,14.\n\n**Bước 3.** Lấy chu vi bánh to trừ chu vi bánh nhỏ để được số cần điền.\n\n**Chú ý:** Đề cho bán kính, nhớ nhân 2 để ra đường kính.\n\n**Phần 2. Trình bày**\n\nBài giải\nChu vi bánh xe to là:\n$5\\times 2\\times 3,14=31,4\\,(dm)$\nChu vi bánh xe nhỏ là:\n$3\\times 2\\times 3,14=18,84\\,(dm)$\nChu vi bánh xe to lớn hơn chu vi bánh xe nhỏ là:\n$31,4-18,84=12,56\\,(dm)$\nĐáp số: $12,56\\,dm$"
+ },
+ {
+  "ma_cau": "T105000000733",
+  "loai": "tu_luan",
+  "de": "Đ, S?\nHình tròn màu xanh có bán kính $a$, hình tròn màu đỏ có bán kính $a\\times 2$ (như hình).\nChu vi của hình tròn màu đỏ cũng gấp hai lần chu vi của hình tròn màu xanh. ………",
+  "dap_an": "Đ",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Chu vi bằng đường kính nhân $3,14$, mà đường kính hình đỏ gấp đôi đường kính hình xanh nên chu vi cũng gấp đôi.\n\n**Bước 1.** Viết chu vi hình tròn xanh theo $a$: đường kính $a\\times 2$ nhân $3,14$.\n\n**Bước 2.** Viết chu vi hình tròn đỏ: đường kính $a\\times 2\\times 2$ nhân $3,14$.\n\n**Bước 3.** So sánh: chu vi hình đỏ bằng chu vi hình xanh nhân thêm 2, nên mệnh đề đúng.\n\n**Chú ý:** Bán kính gấp 2 lần thì chu vi gấp 2 lần, nhưng diện tích gấp 4 lần — đừng nhầm.\n\n**Phần 2. Trình bày**\n\nChu vi hình tròn màu xanh: $a\\times 2\\times 3,14$.\nChu vi hình tròn màu đỏ: $a\\times 2\\times 2\\times 3,14$, gấp 2 lần chu vi hình tròn màu xanh.\nVậy mệnh đề đúng: Đ.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000734",
+  "loai": "trac_nghiem",
+  "de": "Chọn câu trả lời đúng.\nDiện tích của hình tam giác có độ dài đáy 10 cm và chiều cao 8 cm là:",
+  "lua_chon": [
+   "$80\\,cm^2$",
+   "$40\\,cm$",
+   "$40\\,cm^2$",
+   "$80\\,cm$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích tam giác bằng đáy nhân chiều cao rồi chia cho 2, và đơn vị phải là đơn vị diện tích.\n\n**Bước 1.** Đáy và chiều cao cùng đơn vị xăng-ti-mét, nhân đáy với chiều cao rồi chia cho 2.\n\n**Bước 2.** Đơn vị diện tích là $cm^2$, nên loại hai phương án ghi đơn vị cm.\n\n**Bước 3.** Phương án $80\\,cm^2$ là kết quả khi quên chia cho 2, nên cũng loại.\n\n**Phần 2. Trình bày**\n\nDiện tích của hình tam giác là:\n$10\\times 8:2=40$ $(cm^2)$\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000735",
+  "loai": "tu_luan",
+  "de": "Viết câu trả lời thích hợp vào chỗ chấm.\nDiện tích của hình tam giác có độ dài đáy 5 cm và chiều cao 4 cm là: ………\nDiện tích của hình tam giác có độ dài đáy 4 dm và chiều cao 6 dm là: ………",
+  "dap_an": "$10\\,cm^2$ và $12\\,dm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích hình tam giác bằng độ dài đáy nhân với chiều cao (cùng đơn vị đo) rồi chia cho 2.\n\n**Bước 1.** Kiểm tra đơn vị: mỗi tam giác có đáy và chiều cao cùng đơn vị (cm với cm, dm với dm) nên tính ngay được.\n\n**Bước 2.** Tam giác thứ nhất: nhân đáy 5 cm với chiều cao 4 cm rồi chia 2.\n\n**Bước 3.** Tam giác thứ hai: nhân đáy 4 dm với chiều cao 6 dm rồi chia 2, đơn vị là đề-xi-mét vuông.\n\n**Chú ý:** Hay quên chia 2 ở cuối, khi đó ra diện tích của hình chữ nhật chứ không phải tam giác.\n\n**Phần 2. Trình bày**\n\nDiện tích hình tam giác thứ nhất là:\n$5\\times 4:2=10\\,(cm^2)$\nDiện tích hình tam giác thứ hai là:\n$4\\times 6:2=12\\,(dm^2)$"
+ },
+ {
+  "ma_cau": "T105000000736",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào chỗ chấm.\nCho hình thang ABCD vẽ trên lưới ô vuông (như hình vẽ). Biết rằng mỗi ô vuông có cạnh 2,5 cm. Diện tích hình thang ABCD là ……… $cm^2$.",
+  "dap_an": "$112,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình thang ABCD có hai đáy AB, DC nằm ngang và cạnh AD thẳng đứng vuông góc với hai đáy, nên AD là chiều cao; đếm ô rồi đổi ra xăng-ti-mét.\n\n**Bước 1.** Đếm ô: đáy AB dài 3 ô, đáy DC dài 6 ô, chiều cao AD dài 4 ô.\n\n**Bước 2.** Mỗi ô dài 2,5 cm nên nhân số ô với 2,5 để được độ dài thật của AB, DC, AD.\n\n**Bước 3.** Lấy tổng hai đáy nhân chiều cao rồi chia 2 để được diện tích hình thang.\n\n**Phần 2. Trình bày**\n\nĐáy AB dài: $3\\times 2,5=7,5$ (cm)\nĐáy DC dài: $6\\times 2,5=15$ (cm)\nChiều cao AD dài: $4\\times 2,5=10$ (cm)\nDiện tích hình thang ABCD là:\n$(7,5+15)\\times 10:2=112,5$ ($cm^2$)\nVậy số cần điền là $112,5$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000737",
+  "loai": "tu_luan",
+  "de": "Tính diện tích của tấm kính có dạng hình tam giác vuông như hình dưới đây (hai cạnh góc vuông đều dài 6 m).",
+  "dap_an": "$18\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Trong tam giác vuông, cạnh góc vuông này là chiều cao ứng với đáy là cạnh góc vuông kia.\n\n**Bước 1.** Nhìn hình: góc vuông ở dưới bên trái, hai cạnh góc vuông dài 6 m và 6 m.\n\n**Bước 2.** Chọn một cạnh góc vuông làm đáy, cạnh góc vuông còn lại là chiều cao tương ứng.\n\n**Bước 3.** Áp dụng công thức: đáy nhân chiều cao rồi chia cho 2, đơn vị là mét vuông.\n\n**Phần 2. Trình bày**\n\nBài giải\nDiện tích của tấm kính là:\n$6\\times 6:2=18$ $(m^2)$\nĐáp số: $18\\,m^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000738",
+  "loai": "tu_luan",
+  "de": "Tô màu hình có chu vi lớn nhất trong bốn hình: tam giác ABC, hình vuông EGHK, hình tròn tâm O, hình bình hành MNPQ (số đo ghi trên hình bên).",
+  "dap_an": "Hình tròn tâm O",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Muốn biết hình nào có chu vi lớn nhất phải tính chu vi từng hình bằng đúng công thức của hình đó rồi so sánh.\n\n**Bước 1.** Tam giác ABC vẽ có ba cạnh bằng nhau, cạnh AC dài 3 cm, nên chu vi bằng 3 cạnh 3 cm cộng lại.\n\n**Bước 2.** Hình vuông EGHK cạnh 3 cm: chu vi bằng cạnh nhân 4.\n\n**Bước 3.** Hình tròn tâm O bán kính 3 cm: chu vi bằng bán kính nhân 2 rồi nhân 3,14.\n\n**Bước 4.** Hình bình hành MNPQ có hai cặp cạnh đối bằng nhau: chu vi bằng tổng hai cạnh kề nhân 2; so sánh bốn chu vi để chọn hình cần tô.\n\n**Chú ý:** Đề chỉ ghi 3 cm ở cạnh AC, lời giải coi tam giác ABC là tam giác đều theo hình vẽ.\n\n**Phần 2. Trình bày**\n\nChu vi tam giác ABC là:\n$3\\times 3=9\\,(cm)$\nChu vi hình vuông EGHK là:\n$3\\times 4=12\\,(cm)$\nChu vi hình tròn tâm O là:\n$3\\times 2\\times 3,14=18,84\\,(cm)$\nChu vi hình bình hành MNPQ là:\n$(2,86+2,48)\\times 2=10,68\\,(cm)$\nVì $18,84$ lớn hơn $12$; $10,68$ và $9$ nên hình tròn tâm O có chu vi lớn nhất.\nTô màu hình tròn tâm O.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000739",
+  "loai": "tu_luan",
+  "de": "Hãy chỉ ra đáy và đường cao tương ứng trong mỗi hình tam giác dưới đây: tam giác ABC có AH vuông góc với BC tại H, tam giác MNP có NQ vuông góc với MP tại Q, tam giác DGE có góc đỉnh G là góc vuông (như hình).",
+  "dap_an": "ABC: đáy BC, đường cao AH. MNP: đáy MP, đường cao NQ. DGE: đáy GE, đường cao DG (hoặc đáy DG, đường cao EG).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đường cao là đoạn thẳng kẻ từ một đỉnh và vuông góc với cạnh đối diện, cạnh đó là đáy tương ứng — nhìn kí hiệu góc vuông trong hình để tìm.\n\n**Bước 1.** Tam giác ABC: kí hiệu góc vuông ở H trên BC, đoạn AH đi từ đỉnh A xuống BC, nên đáy là BC và đường cao là AH.\n\n**Bước 2.** Tam giác MNP: kí hiệu góc vuông ở Q trên cạnh MP, đoạn NQ đi từ đỉnh N, nên đáy là MP và đường cao là NQ.\n\n**Bước 3.** Tam giác DGE: góc đỉnh G vuông nên DG vuông góc với GE, do đó với đáy GE thì đường cao là DG (và ngược lại, với đáy DG thì đường cao là EG).\n\n**Chú ý:** Ở tam giác MNP, đường cao NQ ứng với đáy MP chứ không ứng với NP.\n\n**Phần 2. Trình bày**\n\nTam giác ABC: đáy BC, đường cao tương ứng AH.\nTam giác MNP: đáy MP, đường cao tương ứng NQ.\nTam giác DGE: đáy GE, đường cao tương ứng DG (hoặc đáy DG, đường cao tương ứng EG).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000740",
+  "loai": "trac_nghiem",
+  "de": "Khoanh vào chữ đặt trước câu trả lời đúng.\nDiện tích của hình tam giác có độ dài đáy 7 cm và chiều cao 6 cm là:",
+  "lua_chon": [
+   "$42\\,cm$",
+   "$21\\,cm^2$",
+   "$21\\,cm$",
+   "$42\\,cm^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Diện tích tam giác bằng đáy nhân chiều cao rồi chia 2, và đơn vị diện tích phải là xăng-ti-mét vuông.\n\n**Bước 1.** Nhân độ dài đáy 7 cm với chiều cao 6 cm (cùng đơn vị).\n\n**Bước 2.** Chia kết quả cho 2 để được diện tích tam giác.\n\n**Bước 3.** Loại các phương án có đơn vị cm (đơn vị độ dài) và phương án 42 (quên chia 2).\n\n**Phần 2. Trình bày**\n\nDiện tích hình tam giác là:\n$7\\times 6:2=21\\,(cm^2)$\nChọn B."
+ }
+]

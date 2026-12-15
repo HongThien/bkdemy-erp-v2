@@ -1,0 +1,392 @@
+[
+ {
+  "ma_cau": "T105000000880",
+  "loai": "tu_luan",
+  "de": "Điền số thích hợp vào chỗ chấm:\na) Làm tròn số $34,672$ đến hàng phần mười ta được số ………\nb) Làm tròn số $5,914$ đến hàng phần trăm được số ………",
+  "dap_an": "a) 34,7; b) 5,91",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhìn chữ số ngay bên phải hàng cần làm tròn: từ 5 trở lên thì thêm 1, bé hơn 5 thì giữ nguyên.\n\n**Bước 1.** Ý a: làm tròn đến hàng phần mười, nhìn chữ số hàng phần trăm của $34,672$ là 7.\n\n**Bước 2.** Ý b: làm tròn đến hàng phần trăm, nhìn chữ số hàng phần nghìn của $5,914$ là 4.\n\n**Phần 2. Trình bày**\n\na) Chữ số hàng phần trăm là 7, lớn hơn 5, nên $34,672$ làm tròn được $34,7$.\n\nb) Chữ số hàng phần nghìn là 4, bé hơn 5, nên $5,914$ làm tròn được $5,91$."
+ },
+ {
+  "ma_cau": "T105000000882",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $123,6-24,8$",
+  "dap_an": "98,8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt các dấu phẩy thẳng cột rồi trừ như số tự nhiên.\n\n**Bước 1.** Viết $24,8$ dưới $123,6$ sao cho dấu phẩy thẳng cột.\n\n**Bước 2.** Trừ như trừ các số tự nhiên: $1236-248=988$.\n\n**Bước 3.** Viết dấu phẩy ở hiệu thẳng cột với các dấu phẩy ở trên.\n\n**Chú ý:** thử lại: $98,8+24,8=123,6$.\n\n**Phần 2. Trình bày**\n\n$123,6-24,8=98,8$"
+ },
+ {
+  "ma_cau": "T105000000883",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $3,14+9,145$",
+  "dap_an": "12,285",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt các dấu phẩy thẳng cột; viết thêm chữ số 0 để hai số có cùng số chữ số ở phần thập phân.\n\n**Bước 1.** Viết $3,14$ thành $3,140$.\n\n**Bước 2.** Cộng như cộng các số tự nhiên: $3140+9145=12285$.\n\n**Bước 3.** Viết dấu phẩy ở tổng thẳng cột với các dấu phẩy ở trên.\n\n**Phần 2. Trình bày**\n\n$3,14+9,145=12,285$"
+ },
+ {
+  "ma_cau": "T105000000888",
+  "loai": "tu_luan",
+  "de": "**Bài 4:** Mẹ Lan mua một kệ sách hình thang có đáy bé 1,1m, đáy lớn 1,86m và chiều cao 2,2m. Em hãy tính diện tích kệ sách nhà Lan.",
+  "dap_an": "3,256 m²",
+  "loi_giai": "Diện tích hình thang = (đáy lớn + đáy bé) × chiều cao : 2.\nDiện tích kệ sách: (1,86 + 1,1) × 2,2 : 2 = 3,256 (m²)\nĐáp số: 3,256 m²"
+ },
+ {
+  "ma_cau": "T105000000889",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài 5cm và diện tích 15,25cm². H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "7,625 cm²",
+  "loi_giai": "Tam giác HDC có đáy DC bằng chiều dài, chiều cao bằng chiều rộng hình chữ nhật.\nChiều rộng: 15,25 : 5 = 3,05 (cm)\nDiện tích HDC: 5 × 3,05 : 2 = 7,625 (cm²)\nĐáp số: 7,625 cm²"
+ },
+ {
+  "ma_cau": "T105000000890",
+  "loai": "tu_luan",
+  "de": "Bánh xe bé của một máy kéo có bán kính 0,6 m. Bánh xe lớn có bán kính 1,2 m. Khi bánh xe bé lăn được 20 vòng thì bánh xe lớn lăn được bao nhiêu vòng?",
+  "dap_an": "10 vòng",
+  "loi_giai": "Mỗi vòng lăn đi được một đoạn bằng chu vi bánh xe; quãng đường hai bánh như nhau.\nChu vi bánh bé: 0,6 × 2 × 3,14 = 3,768 (m)\nQuãng đường: 3,768 × 20 = 75,36 (m)\nChu vi bánh lớn: 1,2 × 2 × 3,14 = 7,536 (m)\nSố vòng bánh lớn: 75,36 : 7,536 = 10 (vòng)\nĐáp số: 10 vòng"
+ },
+ {
+  "ma_cau": "T105000000893",
+  "loai": "tu_luan",
+  "de": "**Bài tập 6:** Người ta làm một đồng xu bằng kim loại là hình tròn bán kính 1cm, ở giữa khoét một lỗ hình vuông cạnh 0,6cm (như hình vẽ). Tính diện tích kim loại làm đồng xu đó.",
+  "dap_an": "2,78 cm²",
+  "loi_giai": "Diện tích kim loại = diện tích hình tròn trừ diện tích lỗ vuông.\nHình tròn: 1 × 1 × 3,14 = 3,14 (cm²)\nLỗ vuông: 0,6 × 0,6 = 0,36 (cm²)\nKim loại: 3,14 - 0,36 = 2,78 (cm²)\nĐáp số: 2,78 cm²"
+ },
+ {
+  "ma_cau": "T105000000894",
+  "loai": "tu_luan",
+  "de": "Miệng giếng nước là một hình tròn có bán kính 0,7 m. Người ta xây thành giếng rộng 0,3 m bao quanh miệng giếng. Tính diện tích của thành giếng đó.",
+  "dap_an": "1,6014 m²",
+  "loi_giai": "Thành giếng là phần giữa hai hình tròn đồng tâm.\nBán kính ngoài: 0,7 + 0,3 = 1 (m)\nHình tròn ngoài: 1 × 1 × 3,14 = 3,14 (m²)\nMiệng giếng: 0,7 × 0,7 × 3,14 = 1,5386 (m²)\nThành giếng: 3,14 - 1,5386 = 1,6014 (m²)\nĐáp số: 1,6014 m²"
+ },
+ {
+  "ma_cau": "T105000000902",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm cho thích hợp.\nCho 3 hình:\nHình 1: Hình tròn có bán kính 3 cm;\nHình 2: Hình tam giác có chiều cao 10 cm và đáy 8 cm;\nHình 3: Hình thang có chiều cao 4 cm và hai đáy là 5 cm và 7 cm.\nBạn Hoàng dùng cùng một loại đất sét nặn 3 hình với bề dày như nhau như trên. Hình ……… nặng nhất, hình ……… nhẹ nhất.",
+  "dap_an": "Hình 2 nặng nhất, hình 3 nhẹ nhất",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cùng loại đất sét, cùng bề dày thì hình nào có diện tích lớn hơn sẽ nặng hơn; vậy chỉ cần so sánh diện tích ba hình.\n\n**Bước 1.** Tính diện tích hình tròn bằng bán kính nhân bán kính nhân 3,14.\n\n**Bước 2.** Tính diện tích hình tam giác bằng đáy nhân chiều cao chia 2.\n\n**Bước 3.** Tính diện tích hình thang bằng tổng hai đáy nhân chiều cao chia 2.\n\n**Bước 4.** So sánh ba diện tích: hình có diện tích lớn nhất nặng nhất, hình có diện tích bé nhất nhẹ nhất.\n\n**Phần 2. Trình bày**\n\nDiện tích hình 1 là: $3\\times 3\\times 3,14=28,26$ ($cm^2$)\n\nDiện tích hình 2 là: $8\\times 10:2=40$ ($cm^2$)\n\nDiện tích hình 3 là: $(5+7)\\times 4:2=24$ ($cm^2$)\n\nVì $24<28,26<40$ nên hình 2 nặng nhất, hình 3 nhẹ nhất."
+ },
+ {
+  "ma_cau": "T105000000903",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm cho thích hợp.\nCho 3 hình:\nHình 1: Hình tròn có bán kính 4 cm;\nHình 2: Hình tam giác có chiều cao 6 cm và đáy 9 cm;\nHình 3: Hình thang có chiều cao 6 cm và hai đáy là 8 cm và 10 cm.\nBạn Hoàng dùng cùng một loại đất sét nặn 3 hình với bề dày như nhau như trên. Hình ……… nặng nhất, hình ……… nhẹ nhất.",
+  "dap_an": "Hình 3 nặng nhất, hình 2 nhẹ nhất",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cùng loại đất sét, cùng bề dày thì hình nào có diện tích lớn hơn sẽ nặng hơn; vậy chỉ cần so sánh diện tích ba hình.\n\n**Bước 1.** Tính diện tích hình tròn bằng bán kính nhân bán kính nhân 3,14.\n\n**Bước 2.** Tính diện tích hình tam giác bằng đáy nhân chiều cao chia 2.\n\n**Bước 3.** Tính diện tích hình thang bằng tổng hai đáy nhân chiều cao chia 2.\n\n**Bước 4.** So sánh ba diện tích: hình có diện tích lớn nhất nặng nhất, hình có diện tích bé nhất nhẹ nhất.\n\n**Phần 2. Trình bày**\n\nDiện tích hình 1 là: $4\\times 4\\times 3,14=50,24$ ($cm^2$)\n\nDiện tích hình 2 là: $9\\times 6:2=27$ ($cm^2$)\n\nDiện tích hình 3 là: $(8+10)\\times 6:2=54$ ($cm^2$)\n\nVì $27<50,24<54$ nên hình 3 nặng nhất, hình 2 nhẹ nhất."
+ },
+ {
+  "ma_cau": "T105000000904",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm cho thích hợp.\nCho 3 hình:\nHình 1: Hình tròn có bán kính 5 cm;\nHình 2: Hình tam giác có chiều cao 12 cm và đáy 10 cm;\nHình 3: Hình thang có chiều cao 5 cm và hai đáy là 6 cm và 10 cm.\nBạn Hoàng dùng cùng một loại đất sét nặn 3 hình với bề dày như nhau như trên. Hình ……… nặng nhất, hình ……… nhẹ nhất.",
+  "dap_an": "Hình 1 nặng nhất, hình 3 nhẹ nhất",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cùng loại đất sét, cùng bề dày thì hình nào có diện tích lớn hơn sẽ nặng hơn; vậy chỉ cần so sánh diện tích ba hình.\n\n**Bước 1.** Tính diện tích hình tròn bằng bán kính nhân bán kính nhân 3,14.\n\n**Bước 2.** Tính diện tích hình tam giác bằng đáy nhân chiều cao chia 2.\n\n**Bước 3.** Tính diện tích hình thang bằng tổng hai đáy nhân chiều cao chia 2.\n\n**Bước 4.** So sánh ba diện tích: hình có diện tích lớn nhất nặng nhất, hình có diện tích bé nhất nhẹ nhất.\n\n**Phần 2. Trình bày**\n\nDiện tích hình 1 là: $5\\times 5\\times 3,14=78,5$ ($cm^2$)\n\nDiện tích hình 2 là: $10\\times 12:2=60$ ($cm^2$)\n\nDiện tích hình 3 là: $(6+10)\\times 5:2=40$ ($cm^2$)\n\nVì $40<60<78,5$ nên hình 1 nặng nhất, hình 3 nhẹ nhất."
+ },
+ {
+  "ma_cau": "T105000000905",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm cho thích hợp.\nCho 3 hình:\nHình 1: Hình tròn có bán kính 2 cm;\nHình 2: Hình tam giác có chiều cao 8 cm và đáy 7 cm;\nHình 3: Hình thang có chiều cao 4 cm và hai đáy là 3 cm và 5 cm.\nBạn Hoàng dùng cùng một loại đất sét nặn 3 hình với bề dày như nhau như trên. Hình ……… nặng nhất, hình ……… nhẹ nhất.",
+  "dap_an": "Hình 2 nặng nhất, hình 1 nhẹ nhất",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cùng loại đất sét, cùng bề dày thì hình nào có diện tích lớn hơn sẽ nặng hơn; vậy chỉ cần so sánh diện tích ba hình.\n\n**Bước 1.** Tính diện tích hình tròn bằng bán kính nhân bán kính nhân 3,14.\n\n**Bước 2.** Tính diện tích hình tam giác bằng đáy nhân chiều cao chia 2.\n\n**Bước 3.** Tính diện tích hình thang bằng tổng hai đáy nhân chiều cao chia 2.\n\n**Bước 4.** So sánh ba diện tích: hình có diện tích lớn nhất nặng nhất, hình có diện tích bé nhất nhẹ nhất.\n\n**Phần 2. Trình bày**\n\nDiện tích hình 1 là: $2\\times 2\\times 3,14=12,56$ ($cm^2$)\n\nDiện tích hình 2 là: $7\\times 8:2=28$ ($cm^2$)\n\nDiện tích hình 3 là: $(3+5)\\times 4:2=16$ ($cm^2$)\n\nVì $12,56<16<28$ nên hình 2 nặng nhất, hình 1 nhẹ nhất."
+ },
+ {
+  "ma_cau": "T105000000906",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm cho thích hợp.\nCho 3 hình:\nHình 1: Hình tròn có bán kính 7 cm;\nHình 2: Hình tam giác có chiều cao 9 cm và đáy 6 cm;\nHình 3: Hình thang có chiều cao 8 cm và hai đáy là 10 cm và 14 cm.\nBạn Hoàng dùng cùng một loại đất sét nặn 3 hình với bề dày như nhau như trên. Hình ……… nặng nhất, hình ……… nhẹ nhất.",
+  "dap_an": "Hình 1 nặng nhất, hình 2 nhẹ nhất",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cùng loại đất sét, cùng bề dày thì hình nào có diện tích lớn hơn sẽ nặng hơn; vậy chỉ cần so sánh diện tích ba hình.\n\n**Bước 1.** Tính diện tích hình tròn bằng bán kính nhân bán kính nhân 3,14.\n\n**Bước 2.** Tính diện tích hình tam giác bằng đáy nhân chiều cao chia 2.\n\n**Bước 3.** Tính diện tích hình thang bằng tổng hai đáy nhân chiều cao chia 2.\n\n**Bước 4.** So sánh ba diện tích: hình có diện tích lớn nhất nặng nhất, hình có diện tích bé nhất nhẹ nhất.\n\n**Phần 2. Trình bày**\n\nDiện tích hình 1 là: $7\\times 7\\times 3,14=153,86$ ($cm^2$)\n\nDiện tích hình 2 là: $6\\times 9:2=27$ ($cm^2$)\n\nDiện tích hình 3 là: $(10+14)\\times 8:2=96$ ($cm^2$)\n\nVì $27<96<153,86$ nên hình 1 nặng nhất, hình 2 nhẹ nhất."
+ },
+ {
+  "ma_cau": "T105000000907",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm cho thích hợp.\nCho 3 hình:\nHình 1: Hình tròn có bán kính 4 cm;\nHình 2: Hình tam giác có chiều cao 10 cm và đáy 12 cm;\nHình 3: Hình thang có chiều cao 5 cm và hai đáy là 9 cm và 11 cm.\nBạn Hoàng dùng cùng một loại đất sét nặn 3 hình với bề dày như nhau như trên. Hình ……… nặng nhất, hình ……… nhẹ nhất.",
+  "dap_an": "Hình 2 nặng nhất, hình 3 nhẹ nhất",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cùng loại đất sét, cùng bề dày thì hình nào có diện tích lớn hơn sẽ nặng hơn; vậy chỉ cần so sánh diện tích ba hình.\n\n**Bước 1.** Tính diện tích hình tròn bằng bán kính nhân bán kính nhân 3,14.\n\n**Bước 2.** Tính diện tích hình tam giác bằng đáy nhân chiều cao chia 2.\n\n**Bước 3.** Tính diện tích hình thang bằng tổng hai đáy nhân chiều cao chia 2.\n\n**Bước 4.** So sánh ba diện tích: hình có diện tích lớn nhất nặng nhất, hình có diện tích bé nhất nhẹ nhất.\n\n**Phần 2. Trình bày**\n\nDiện tích hình 1 là: $4\\times 4\\times 3,14=50,24$ ($cm^2$)\n\nDiện tích hình 2 là: $12\\times 10:2=60$ ($cm^2$)\n\nDiện tích hình 3 là: $(9+11)\\times 5:2=50$ ($cm^2$)\n\nVì $50<50,24<60$ nên hình 2 nặng nhất, hình 3 nhẹ nhất."
+ },
+ {
+  "ma_cau": "T105000000908",
+  "loai": "tu_luan",
+  "de": "Viết tiếp vào chỗ chấm cho thích hợp.\nCho 3 hình:\nHình 1: Hình tròn có bán kính 3 cm;\nHình 2: Hình tam giác có chiều cao 6 cm và đáy 8 cm;\nHình 3: Hình thang có chiều cao 7 cm và hai đáy là 6 cm và 8 cm.\nBạn Hoàng dùng cùng một loại đất sét nặn 3 hình với bề dày như nhau như trên. Hình ……… nặng nhất, hình ……… nhẹ nhất.",
+  "dap_an": "Hình 3 nặng nhất, hình 2 nhẹ nhất",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Cùng loại đất sét, cùng bề dày thì hình nào có diện tích lớn hơn sẽ nặng hơn; vậy chỉ cần so sánh diện tích ba hình.\n\n**Bước 1.** Tính diện tích hình tròn bằng bán kính nhân bán kính nhân 3,14.\n\n**Bước 2.** Tính diện tích hình tam giác bằng đáy nhân chiều cao chia 2.\n\n**Bước 3.** Tính diện tích hình thang bằng tổng hai đáy nhân chiều cao chia 2.\n\n**Bước 4.** So sánh ba diện tích: hình có diện tích lớn nhất nặng nhất, hình có diện tích bé nhất nhẹ nhất.\n\n**Phần 2. Trình bày**\n\nDiện tích hình 1 là: $3\\times 3\\times 3,14=28,26$ ($cm^2$)\n\nDiện tích hình 2 là: $8\\times 6:2=24$ ($cm^2$)\n\nDiện tích hình 3 là: $(6+8)\\times 7:2=49$ ($cm^2$)\n\nVì $24<28,26<49$ nên hình 3 nặng nhất, hình 2 nhẹ nhất."
+ },
+ {
+  "ma_cau": "T105000000914",
+  "loai": "tu_luan",
+  "de": "Cho tam giác ABC có cạnh BC bằng $18\\,cm$. Nếu kéo dài BC thêm $5\\,cm$ thì diện tích tam giác tăng thêm $30\\,cm^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$108\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kéo dài đáy thì chiều cao hạ từ đỉnh A không đổi, nên phần diện tích tăng thêm là một tam giác nhỏ có cùng chiều cao với tam giác ABC.\n\n**Bước 1.** Phần tăng thêm là tam giác có đáy 5 cm và cùng chiều cao hạ từ A xuống đường thẳng BC.\n\n**Bước 2.** Từ diện tích 30 $cm^2$ và đáy 5 cm của tam giác nhỏ, tìm chiều cao bằng cách lấy diện tích nhân 2 rồi chia cho đáy.\n\n**Bước 3.** Chiều cao này cũng là chiều cao của tam giác ABC; tính diện tích tam giác ABC bằng đáy BC nhân chiều cao chia 2.\n\n**Chú ý:** chiều cao tìm được là chiều cao chung của hai tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao hạ từ A xuống BC là: $30\\times 2:5=12$ (cm)\n\nDiện tích tam giác ABC là: $18\\times 12:2=108$ ($cm^2$)\n\nĐáp số: $108\\,cm^2$."
+ },
+ {
+  "ma_cau": "T105000000915",
+  "loai": "tu_luan",
+  "de": "Cho tam giác MNP có cạnh NP bằng $25\\,cm$. Nếu kéo dài NP thêm $6\\,cm$ thì diện tích tam giác tăng thêm $39\\,cm^2$. Tính diện tích tam giác MNP.",
+  "dap_an": "$162,5\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kéo dài đáy thì chiều cao hạ từ đỉnh M không đổi, nên phần diện tích tăng thêm là một tam giác nhỏ có cùng chiều cao với tam giác MNP.\n\n**Bước 1.** Phần tăng thêm là tam giác có đáy 6 cm và cùng chiều cao hạ từ M xuống đường thẳng NP.\n\n**Bước 2.** Từ diện tích 39 $cm^2$ và đáy 6 cm của tam giác nhỏ, tìm chiều cao bằng cách lấy diện tích nhân 2 rồi chia cho đáy.\n\n**Bước 3.** Chiều cao này cũng là chiều cao của tam giác MNP; tính diện tích tam giác MNP bằng đáy NP nhân chiều cao chia 2.\n\n**Chú ý:** chiều cao tìm được là chiều cao chung của hai tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao hạ từ M xuống NP là: $39\\times 2:6=13$ (cm)\n\nDiện tích tam giác MNP là: $25\\times 13:2=162,5$ ($cm^2$)\n\nĐáp số: $162,5\\,cm^2$."
+ },
+ {
+  "ma_cau": "T105000000916",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình tam giác có đáy dài $16\\,m$. Nếu kéo dài đáy thêm $3\\,m$ thì diện tích mảnh đất tăng thêm $21\\,m^2$. Tính diện tích mảnh đất ban đầu.",
+  "dap_an": "$112\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kéo dài đáy thì chiều cao không đổi, nên phần diện tích tăng thêm là một tam giác nhỏ có cùng chiều cao với mảnh đất ban đầu.\n\n**Bước 1.** Phần tăng thêm là tam giác có đáy 3 m và cùng chiều cao với mảnh đất.\n\n**Bước 2.** Từ diện tích 21 $m^2$ và đáy 3 m của tam giác nhỏ, tìm chiều cao bằng cách lấy diện tích nhân 2 rồi chia cho đáy.\n\n**Bước 3.** Tính diện tích mảnh đất ban đầu bằng đáy 16 m nhân chiều cao chia 2.\n\n**Chú ý:** đề hỏi diện tích ban đầu, không cộng thêm phần tăng.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của mảnh đất là: $21\\times 2:3=14$ (m)\n\nDiện tích mảnh đất ban đầu là: $16\\times 14:2=112$ ($m^2$)\n\nĐáp số: $112\\,m^2$."
+ },
+ {
+  "ma_cau": "T105000000926",
+  "loai": "tu_luan",
+  "de": "Cho tam giác ABC có cạnh BC bằng $20\\,cm$. Nếu kéo dài BC thêm $4\\,cm$ thì diện tích tam giác tăng thêm $26\\,cm^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$130\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kéo dài đáy thì chiều cao hạ từ đỉnh A không đổi, nên phần diện tích tăng thêm là một tam giác nhỏ có cùng chiều cao với tam giác ABC.\n\n**Bước 1.** Phần tăng thêm là tam giác có đáy 4 cm và cùng chiều cao hạ từ A xuống đường thẳng BC.\n\n**Bước 2.** Tìm chiều cao bằng cách lấy diện tích phần tăng thêm nhân 2 rồi chia cho 4.\n\n**Bước 3.** Tính diện tích tam giác ABC bằng đáy BC nhân chiều cao chia 2.\n\n**Chú ý:** chiều cao tìm được là chiều cao chung của hai tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao hạ từ A xuống BC là: $26\\times 2:4=13$ (cm)\n\nDiện tích tam giác ABC là: $20\\times 13:2=130$ ($cm^2$)\n\nĐáp số: $130\\,cm^2$."
+ },
+ {
+  "ma_cau": "T105000000927",
+  "loai": "tu_luan",
+  "de": "Cho tam giác DEG có cạnh EG bằng $15\\,cm$. Nếu kéo dài EG thêm $3\\,cm$ thì diện tích tam giác tăng thêm $18\\,cm^2$. Tính diện tích tam giác DEG.",
+  "dap_an": "$90\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kéo dài đáy thì chiều cao hạ từ đỉnh D không đổi, nên phần diện tích tăng thêm là một tam giác nhỏ có cùng chiều cao với tam giác DEG.\n\n**Bước 1.** Phần tăng thêm là tam giác có đáy 3 cm và cùng chiều cao hạ từ D xuống đường thẳng EG.\n\n**Bước 2.** Tìm chiều cao bằng cách lấy diện tích phần tăng thêm nhân 2 rồi chia cho 3.\n\n**Bước 3.** Tính diện tích tam giác DEG bằng đáy EG nhân chiều cao chia 2.\n\n**Chú ý:** chiều cao tìm được là chiều cao chung của hai tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao hạ từ D xuống EG là: $18\\times 2:3=12$ (cm)\n\nDiện tích tam giác DEG là: $15\\times 12:2=90$ ($cm^2$)\n\nĐáp số: $90\\,cm^2$."
+ },
+ {
+  "ma_cau": "T105000000928",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình tam giác có đáy dài $24\\,m$. Nếu kéo dài đáy thêm $5\\,m$ thì diện tích mảnh vườn tăng thêm $35\\,m^2$. Tính diện tích mảnh vườn ban đầu.",
+  "dap_an": "$168\\,m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kéo dài đáy thì chiều cao không đổi, nên phần diện tích tăng thêm là một tam giác nhỏ có cùng chiều cao với mảnh vườn ban đầu.\n\n**Bước 1.** Phần tăng thêm là tam giác có đáy 5 m và cùng chiều cao với mảnh vườn.\n\n**Bước 2.** Tìm chiều cao bằng cách lấy diện tích phần tăng thêm nhân 2 rồi chia cho 5.\n\n**Bước 3.** Tính diện tích mảnh vườn ban đầu bằng đáy 24 m nhân chiều cao chia 2.\n\n**Chú ý:** đề hỏi diện tích ban đầu, không cộng thêm phần tăng.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của mảnh vườn là: $35\\times 2:5=14$ (m)\n\nDiện tích mảnh vườn ban đầu là: $24\\times 14:2=168$ ($m^2$)\n\nĐáp số: $168\\,m^2$."
+ },
+ {
+  "ma_cau": "T105000000929",
+  "loai": "tu_luan",
+  "de": "Cho tam giác PQR có cạnh QR bằng $30\\,cm$. Nếu kéo dài QR thêm $8\\,cm$ thì diện tích tam giác tăng thêm $36\\,cm^2$. Tính diện tích tam giác PQR.",
+  "dap_an": "$135\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kéo dài đáy thì chiều cao hạ từ đỉnh P không đổi, nên phần diện tích tăng thêm là một tam giác nhỏ có cùng chiều cao với tam giác PQR.\n\n**Bước 1.** Phần tăng thêm là tam giác có đáy 8 cm và cùng chiều cao hạ từ P xuống đường thẳng QR.\n\n**Bước 2.** Tìm chiều cao bằng cách lấy diện tích phần tăng thêm nhân 2 rồi chia cho 8.\n\n**Bước 3.** Tính diện tích tam giác PQR bằng đáy QR nhân chiều cao chia 2.\n\n**Chú ý:** chiều cao tìm được là chiều cao chung của hai tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao hạ từ P xuống QR là: $36\\times 2:8=9$ (cm)\n\nDiện tích tam giác PQR là: $30\\times 9:2=135$ ($cm^2$)\n\nĐáp số: $135\\,cm^2$."
+ },
+ {
+  "ma_cau": "T105000000930",
+  "loai": "tu_luan",
+  "de": "Cho tam giác ABC có cạnh BC bằng $12,5\\,cm$. Nếu kéo dài BC thêm $2\\,cm$ thì diện tích tam giác tăng thêm $11\\,cm^2$. Tính diện tích tam giác ABC.",
+  "dap_an": "$68,75\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kéo dài đáy thì chiều cao hạ từ đỉnh A không đổi, nên phần diện tích tăng thêm là một tam giác nhỏ có cùng chiều cao với tam giác ABC.\n\n**Bước 1.** Phần tăng thêm là tam giác có đáy 2 cm và cùng chiều cao hạ từ A xuống đường thẳng BC.\n\n**Bước 2.** Tìm chiều cao bằng cách lấy diện tích phần tăng thêm nhân 2 rồi chia cho 2.\n\n**Bước 3.** Tính diện tích tam giác ABC bằng đáy BC nhân chiều cao chia 2.\n\n**Chú ý:** chiều cao tìm được là chiều cao chung của hai tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao hạ từ A xuống BC là: $11\\times 2:2=11$ (cm)\n\nDiện tích tam giác ABC là: $12,5\\times 11:2=68,75$ ($cm^2$)\n\nĐáp số: $68,75\\,cm^2$."
+ },
+ {
+  "ma_cau": "T105000000931",
+  "loai": "tu_luan",
+  "de": "Cho tam giác MNP có cạnh NP bằng $28\\,cm$. Nếu kéo dài NP thêm $6\\,cm$ thì diện tích tam giác tăng thêm $45\\,cm^2$. Tính diện tích tam giác MNP.",
+  "dap_an": "$210\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kéo dài đáy thì chiều cao hạ từ đỉnh M không đổi, nên phần diện tích tăng thêm là một tam giác nhỏ có cùng chiều cao với tam giác MNP.\n\n**Bước 1.** Phần tăng thêm là tam giác có đáy 6 cm và cùng chiều cao hạ từ M xuống đường thẳng NP.\n\n**Bước 2.** Tìm chiều cao bằng cách lấy diện tích phần tăng thêm nhân 2 rồi chia cho 6.\n\n**Bước 3.** Tính diện tích tam giác MNP bằng đáy NP nhân chiều cao chia 2.\n\n**Chú ý:** chiều cao tìm được là chiều cao chung của hai tam giác.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao hạ từ M xuống NP là: $45\\times 2:6=15$ (cm)\n\nDiện tích tam giác MNP là: $28\\times 15:2=210$ ($cm^2$)\n\nĐáp số: $210\\,cm^2$."
+ },
+ {
+  "ma_cau": "T105000000932",
+  "loai": "tu_luan",
+  "de": "Một tấm bìa hình tam giác có đáy dài $21\\,cm$. Nếu kéo dài đáy thêm $7\\,cm$ thì diện tích tấm bìa tăng thêm $28\\,cm^2$. Tính diện tích tấm bìa ban đầu.",
+  "dap_an": "$84\\,cm^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kéo dài đáy thì chiều cao không đổi, nên phần diện tích tăng thêm là một tam giác nhỏ có cùng chiều cao với tấm bìa ban đầu.\n\n**Bước 1.** Phần tăng thêm là tam giác có đáy 7 cm và cùng chiều cao với tấm bìa.\n\n**Bước 2.** Tìm chiều cao bằng cách lấy diện tích phần tăng thêm nhân 2 rồi chia cho 7.\n\n**Bước 3.** Tính diện tích tấm bìa ban đầu bằng đáy 21 cm nhân chiều cao chia 2.\n\n**Chú ý:** đề hỏi diện tích ban đầu, không cộng thêm phần tăng.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều cao của tấm bìa là: $28\\times 2:7=8$ (cm)\n\nDiện tích tấm bìa ban đầu là: $21\\times 8:2=84$ ($cm^2$)\n\nĐáp số: $84\\,cm^2$."
+ },
+ {
+  "ma_cau": "T105000000949",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài $6$ cm và diện tích $19,2$ cm$^2$. H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "$9,6$ cm$^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác HDC có đáy DC bằng chiều dài hình chữ nhật, chiều cao hạ từ H xuống DC bằng chiều rộng hình chữ nhật.\n\n**Bước 1.** Tìm chiều rộng hình chữ nhật: lấy diện tích chia cho chiều dài.\n\n**Bước 2.** Tính diện tích tam giác HDC: lấy đáy DC nhân chiều cao (chiều rộng) rồi chia cho $2$.\n\n**Chú ý:** H nằm ở chỗ nào trên cạnh AB thì chiều cao vẫn bằng chiều rộng, nên diện tích tam giác HDC luôn bằng một nửa diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều rộng hình chữ nhật ABCD là:\n\n$19,2 : 6 = 3,2$ (cm)\n\nDiện tích tam giác HDC là:\n\n$6 \\times 3,2 : 2 = 9,6$ (cm$^2$)\n\nĐáp số: $9,6$ cm$^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000950",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài $8$ cm và diện tích $26$ cm$^2$. H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "$13$ cm$^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác HDC có đáy DC bằng chiều dài hình chữ nhật, chiều cao hạ từ H xuống DC bằng chiều rộng hình chữ nhật.\n\n**Bước 1.** Tìm chiều rộng hình chữ nhật: lấy diện tích chia cho chiều dài.\n\n**Bước 2.** Tính diện tích tam giác HDC: lấy đáy DC nhân chiều cao (chiều rộng) rồi chia cho $2$.\n\n**Chú ý:** H nằm ở chỗ nào trên cạnh AB thì chiều cao vẫn bằng chiều rộng, nên diện tích tam giác HDC luôn bằng một nửa diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều rộng hình chữ nhật ABCD là:\n\n$26 : 8 = 3,25$ (cm)\n\nDiện tích tam giác HDC là:\n\n$8 \\times 3,25 : 2 = 13$ (cm$^2$)\n\nĐáp số: $13$ cm$^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000951",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài $4$ cm và diện tích $10,8$ cm$^2$. H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "$5,4$ cm$^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác HDC có đáy DC bằng chiều dài hình chữ nhật, chiều cao hạ từ H xuống DC bằng chiều rộng hình chữ nhật.\n\n**Bước 1.** Tìm chiều rộng hình chữ nhật: lấy diện tích chia cho chiều dài.\n\n**Bước 2.** Tính diện tích tam giác HDC: lấy đáy DC nhân chiều cao (chiều rộng) rồi chia cho $2$.\n\n**Chú ý:** H nằm ở chỗ nào trên cạnh AB thì chiều cao vẫn bằng chiều rộng, nên diện tích tam giác HDC luôn bằng một nửa diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều rộng hình chữ nhật ABCD là:\n\n$10,8 : 4 = 2,7$ (cm)\n\nDiện tích tam giác HDC là:\n\n$4 \\times 2,7 : 2 = 5,4$ (cm$^2$)\n\nĐáp số: $5,4$ cm$^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000952",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài $7$ cm và diện tích $24,5$ cm$^2$. H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "$12,25$ cm$^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác HDC có đáy DC bằng chiều dài hình chữ nhật, chiều cao hạ từ H xuống DC bằng chiều rộng hình chữ nhật.\n\n**Bước 1.** Tìm chiều rộng hình chữ nhật: lấy diện tích chia cho chiều dài.\n\n**Bước 2.** Tính diện tích tam giác HDC: lấy đáy DC nhân chiều cao (chiều rộng) rồi chia cho $2$.\n\n**Chú ý:** H nằm ở chỗ nào trên cạnh AB thì chiều cao vẫn bằng chiều rộng, nên diện tích tam giác HDC luôn bằng một nửa diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều rộng hình chữ nhật ABCD là:\n\n$24,5 : 7 = 3,5$ (cm)\n\nDiện tích tam giác HDC là:\n\n$7 \\times 3,5 : 2 = 12,25$ (cm$^2$)\n\nĐáp số: $12,25$ cm$^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000953",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài $9$ cm và diện tích $31,5$ cm$^2$. H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "$15,75$ cm$^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác HDC có đáy DC bằng chiều dài hình chữ nhật, chiều cao hạ từ H xuống DC bằng chiều rộng hình chữ nhật.\n\n**Bước 1.** Tìm chiều rộng hình chữ nhật: lấy diện tích chia cho chiều dài.\n\n**Bước 2.** Tính diện tích tam giác HDC: lấy đáy DC nhân chiều cao (chiều rộng) rồi chia cho $2$.\n\n**Chú ý:** H nằm ở chỗ nào trên cạnh AB thì chiều cao vẫn bằng chiều rộng, nên diện tích tam giác HDC luôn bằng một nửa diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều rộng hình chữ nhật ABCD là:\n\n$31,5 : 9 = 3,5$ (cm)\n\nDiện tích tam giác HDC là:\n\n$9 \\times 3,5 : 2 = 15,75$ (cm$^2$)\n\nĐáp số: $15,75$ cm$^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000954",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài $12$ cm và diện tích $45,6$ cm$^2$. H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "$22,8$ cm$^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác HDC có đáy DC bằng chiều dài hình chữ nhật, chiều cao hạ từ H xuống DC bằng chiều rộng hình chữ nhật.\n\n**Bước 1.** Tìm chiều rộng hình chữ nhật: lấy diện tích chia cho chiều dài.\n\n**Bước 2.** Tính diện tích tam giác HDC: lấy đáy DC nhân chiều cao (chiều rộng) rồi chia cho $2$.\n\n**Chú ý:** H nằm ở chỗ nào trên cạnh AB thì chiều cao vẫn bằng chiều rộng, nên diện tích tam giác HDC luôn bằng một nửa diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều rộng hình chữ nhật ABCD là:\n\n$45,6 : 12 = 3,8$ (cm)\n\nDiện tích tam giác HDC là:\n\n$12 \\times 3,8 : 2 = 22,8$ (cm$^2$)\n\nĐáp số: $22,8$ cm$^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000955",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài $5$ cm và diện tích $18,5$ cm$^2$. H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "$9,25$ cm$^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác HDC có đáy DC bằng chiều dài hình chữ nhật, chiều cao hạ từ H xuống DC bằng chiều rộng hình chữ nhật.\n\n**Bước 1.** Tìm chiều rộng hình chữ nhật: lấy diện tích chia cho chiều dài.\n\n**Bước 2.** Tính diện tích tam giác HDC: lấy đáy DC nhân chiều cao (chiều rộng) rồi chia cho $2$.\n\n**Chú ý:** H nằm ở chỗ nào trên cạnh AB thì chiều cao vẫn bằng chiều rộng, nên diện tích tam giác HDC luôn bằng một nửa diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều rộng hình chữ nhật ABCD là:\n\n$18,5 : 5 = 3,7$ (cm)\n\nDiện tích tam giác HDC là:\n\n$5 \\times 3,7 : 2 = 9,25$ (cm$^2$)\n\nĐáp số: $9,25$ cm$^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000956",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài $10$ cm và diện tích $42$ cm$^2$. H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "$21$ cm$^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác HDC có đáy DC bằng chiều dài hình chữ nhật, chiều cao hạ từ H xuống DC bằng chiều rộng hình chữ nhật.\n\n**Bước 1.** Tìm chiều rộng hình chữ nhật: lấy diện tích chia cho chiều dài.\n\n**Bước 2.** Tính diện tích tam giác HDC: lấy đáy DC nhân chiều cao (chiều rộng) rồi chia cho $2$.\n\n**Chú ý:** H nằm ở chỗ nào trên cạnh AB thì chiều cao vẫn bằng chiều rộng, nên diện tích tam giác HDC luôn bằng một nửa diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều rộng hình chữ nhật ABCD là:\n\n$42 : 10 = 4,2$ (cm)\n\nDiện tích tam giác HDC là:\n\n$10 \\times 4,2 : 2 = 21$ (cm$^2$)\n\nĐáp số: $21$ cm$^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000957",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài $15$ cm và diện tích $63$ cm$^2$. H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "$31,5$ cm$^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác HDC có đáy DC bằng chiều dài hình chữ nhật, chiều cao hạ từ H xuống DC bằng chiều rộng hình chữ nhật.\n\n**Bước 1.** Tìm chiều rộng hình chữ nhật: lấy diện tích chia cho chiều dài.\n\n**Bước 2.** Tính diện tích tam giác HDC: lấy đáy DC nhân chiều cao (chiều rộng) rồi chia cho $2$.\n\n**Chú ý:** H nằm ở chỗ nào trên cạnh AB thì chiều cao vẫn bằng chiều rộng, nên diện tích tam giác HDC luôn bằng một nửa diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều rộng hình chữ nhật ABCD là:\n\n$63 : 15 = 4,2$ (cm)\n\nDiện tích tam giác HDC là:\n\n$15 \\times 4,2 : 2 = 31,5$ (cm$^2$)\n\nĐáp số: $31,5$ cm$^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000958",
+  "loai": "tu_luan",
+  "de": "Cho hình chữ nhật ABCD có chiều dài $8$ cm và diện tích $33,6$ cm$^2$. H nằm trên cạnh AB. Tính diện tích tam giác HDC.",
+  "dap_an": "$16,8$ cm$^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tam giác HDC có đáy DC bằng chiều dài hình chữ nhật, chiều cao hạ từ H xuống DC bằng chiều rộng hình chữ nhật.\n\n**Bước 1.** Tìm chiều rộng hình chữ nhật: lấy diện tích chia cho chiều dài.\n\n**Bước 2.** Tính diện tích tam giác HDC: lấy đáy DC nhân chiều cao (chiều rộng) rồi chia cho $2$.\n\n**Chú ý:** H nằm ở chỗ nào trên cạnh AB thì chiều cao vẫn bằng chiều rộng, nên diện tích tam giác HDC luôn bằng một nửa diện tích hình chữ nhật.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nChiều rộng hình chữ nhật ABCD là:\n\n$33,6 : 8 = 4,2$ (cm)\n\nDiện tích tam giác HDC là:\n\n$8 \\times 4,2 : 2 = 16,8$ (cm$^2$)\n\nĐáp số: $16,8$ cm$^2$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000959",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có hình tam giác ABC (như hình vẽ). Vẽ đường cao ứng với đáy BC của hình tam giác đó.",
+  "dap_an": "Từ A kẻ AH vuông góc với BC, H nằm trên cạnh BC (AH dài 5 ô, H cách B 2 ô).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đường cao ứng với đáy BC là đoạn thẳng kẻ từ đỉnh đối diện A và vuông góc với BC.\n\n**Bước 1.** Đáy là BC nên đỉnh đối diện là A.\n\n**Bước 2.** BC nằm ngang theo đường kẻ ô, nên đường vuông góc với BC là đường thẳng đứng. Từ A kẻ thẳng xuống theo đường kẻ ô cho tới khi gặp BC tại H.\n\n**Bước 3.** Đánh dấu góc vuông tại H.\n\n**Chú ý:** Đường cao phải vuông góc với đáy; không nối A với trung điểm của BC hay với một điểm bất kì trên BC.\n\n**Phần 2. Trình bày**\n\nTừ A kẻ đoạn thẳng AH vuông góc với BC (H nằm trên cạnh BC). AH là đường cao ứng với đáy BC của hình tam giác ABC.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000960",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có hình tam giác DEG (như hình vẽ). Vẽ đường cao ứng với đáy EG của hình tam giác đó.",
+  "dap_an": "Kéo dài cạnh GE về phía E thêm 3 ô; từ D kẻ DH vuông góc với đường kéo dài đó (H nằm ngoài cạnh EG, ngay dưới D, DH dài 5 ô).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Góc đỉnh E là góc tù nên chân đường cao kẻ từ D rơi ra ngoài cạnh EG; phải kéo dài đáy rồi mới kẻ được.\n\n**Bước 1.** Đáy là EG nên đỉnh đối diện là D.\n\n**Bước 2.** Từ D kẻ thẳng xuống theo đường kẻ ô thì không gặp đoạn EG, nên kéo dài cạnh GE về phía E (vẽ nét đứt).\n\n**Bước 3.** Từ D kẻ thẳng xuống, gặp đường kéo dài tại H; đánh dấu góc vuông tại H.\n\n**Chú ý:** Không lấy cạnh DE làm đường cao vì DE không vuông góc với EG.\n\n**Phần 2. Trình bày**\n\nKéo dài cạnh GE về phía E. Từ D kẻ đoạn thẳng DH vuông góc với đường thẳng EG (H nằm trên phần kéo dài, ngoài cạnh EG). DH là đường cao ứng với đáy EG của hình tam giác DEG.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000961",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có hình tam giác MNP có góc đỉnh N là góc vuông (như hình vẽ). Vẽ (hoặc chỉ ra) đường cao ứng với đáy NP của hình tam giác đó.",
+  "dap_an": "Đường cao ứng với đáy NP chính là cạnh MN.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Trong hình tam giác vuông, hai cạnh góc vuông vuông góc với nhau, nên cạnh góc vuông này là đường cao ứng với cạnh góc vuông kia.\n\n**Bước 1.** Đáy là NP nên đỉnh đối diện là M.\n\n**Bước 2.** Từ M kẻ thẳng xuống vuông góc với NP thì gặp NP đúng tại N, nên đường cao trùng với cạnh MN.\n\n**Chú ý:** Không cần kẻ thêm đoạn thẳng nào bên trong tam giác; tô đậm cạnh MN là xong.\n\n**Phần 2. Trình bày**\n\nVì góc đỉnh N là góc vuông nên MN vuông góc với NP. Vậy cạnh MN là đường cao ứng với đáy NP của hình tam giác MNP.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000962",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có hình tam giác IKL (như hình vẽ). Vẽ đường cao ứng với đáy KL của hình tam giác đó.",
+  "dap_an": "Từ I kẻ IH nằm ngang, vuông góc với KL, H nằm trên cạnh KL (IH dài 6 ô, H cách K 4 ô).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đáy KL dựng đứng nên đường cao vuông góc với nó là một đoạn nằm ngang.\n\n**Bước 1.** Đáy là KL nên đỉnh đối diện là I.\n\n**Bước 2.** Từ I kẻ nằm ngang theo đường kẻ ô sang phải cho tới khi gặp KL tại H.\n\n**Bước 3.** Đánh dấu góc vuông tại H.\n\n**Chú ý:** Đường cao không phải lúc nào cũng thẳng đứng; nó luôn vuông góc với đáy, đáy đứng thì đường cao nằm ngang.\n\n**Phần 2. Trình bày**\n\nTừ I kẻ đoạn thẳng IH vuông góc với KL (H nằm trên cạnh KL). IH là đường cao ứng với đáy KL của hình tam giác IKL.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000963",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có hình tam giác PQR (như hình vẽ). Vẽ đường cao ứng với đáy PQ của hình tam giác đó.",
+  "dap_an": "Từ R kẻ thẳng lên RH vuông góc với PQ, H nằm trên cạnh PQ (RH dài 6 ô, H cách P 4 ô).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đáy không nhất thiết là cạnh nằm dưới. Ở đây đáy PQ nằm phía trên, đỉnh đối diện R nằm phía dưới.\n\n**Bước 1.** Đáy là PQ nên đỉnh đối diện là R.\n\n**Bước 2.** PQ nằm ngang nên từ R kẻ thẳng lên theo đường kẻ ô cho tới khi gặp PQ tại H.\n\n**Bước 3.** Đánh dấu góc vuông tại H.\n\n**Chú ý:** Đừng quen tay kẻ từ đỉnh trên cùng xuống cạnh dưới; luôn bắt đầu từ đỉnh đối diện với đáy đề cho.\n\n**Phần 2. Trình bày**\n\nTừ R kẻ đoạn thẳng RH vuông góc với PQ (H nằm trên cạnh PQ). RH là đường cao ứng với đáy PQ của hình tam giác PQR.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000964",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có hình tam giác STU (như hình vẽ). Vẽ đường cao ứng với đáy ST của hình tam giác đó.",
+  "dap_an": "Kéo dài cạnh ST về phía T thêm 4 ô; từ U kẻ thẳng xuống UH vuông góc với đường kéo dài (H nằm ngoài cạnh ST, UH dài 5 ô).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Góc đỉnh T là góc tù nên chân đường cao kẻ từ U rơi ra ngoài cạnh ST, về phía T.\n\n**Bước 1.** Đáy là ST nên đỉnh đối diện là U.\n\n**Bước 2.** Từ U kẻ thẳng xuống theo đường kẻ ô thì không gặp đoạn ST, nên kéo dài cạnh ST về phía T (vẽ nét đứt).\n\n**Bước 3.** Từ U kẻ thẳng xuống gặp đường kéo dài tại H; đánh dấu góc vuông tại H.\n\n**Chú ý:** Không nối U với T rồi gọi UT là đường cao; UT không vuông góc với ST.\n\n**Phần 2. Trình bày**\n\nKéo dài cạnh ST về phía T. Từ U kẻ đoạn thẳng UH vuông góc với đường thẳng ST (H nằm trên phần kéo dài, ngoài cạnh ST). UH là đường cao ứng với đáy ST của hình tam giác STU.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000965",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có hình tam giác DEF có góc đỉnh E là góc vuông (như hình vẽ). Vẽ (hoặc chỉ ra) đường cao ứng với đáy DE của hình tam giác đó.",
+  "dap_an": "Đường cao ứng với đáy DE chính là cạnh FE.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đáy DE dựng đứng; đường cao ứng với DE kẻ từ đỉnh đối diện F và nằm ngang. Vì góc đỉnh E vuông nên đường đó trùng với cạnh FE.\n\n**Bước 1.** Đáy là DE nên đỉnh đối diện là F.\n\n**Bước 2.** Từ F kẻ nằm ngang vuông góc với DE thì gặp DE đúng tại E, nên đường cao là cạnh FE.\n\n**Chú ý:** Không chọn cạnh DF; DF không vuông góc với DE.\n\n**Phần 2. Trình bày**\n\nVì góc đỉnh E là góc vuông nên FE vuông góc với DE. Vậy cạnh FE là đường cao ứng với đáy DE của hình tam giác DEF.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000966",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có hình tam giác MNP, cạnh MN đi theo đường chéo của các ô vuông (như hình vẽ). Vẽ đường cao ứng với đáy MN của hình tam giác đó.",
+  "dap_an": "Từ P kẻ theo đường chéo ô vuông, đi lên về bên trái qua 4 ô, gặp MN tại H (H cách N 1 ô chéo). PH vuông góc với MN.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mỗi ô vuông có hai đường chéo vuông góc với nhau. MN đi theo một đường chéo (sang phải 1 ô thì lên 1 ô), nên đường vuông góc với MN đi theo đường chéo kia (sang trái 1 ô thì lên 1 ô).\n\n**Bước 1.** Đáy là MN nên đỉnh đối diện là P.\n\n**Bước 2.** Từ P kẻ theo đường chéo các ô vuông, mỗi lần sang trái 1 ô và lên 1 ô, cho tới khi gặp MN tại H (đi qua 4 ô).\n\n**Bước 3.** Đánh dấu góc vuông tại H.\n\n**Chú ý:** Đáy xiên thì đường cao cũng xiên; đừng kẻ thẳng đứng hay nằm ngang từ P.\n\n**Phần 2. Trình bày**\n\nTừ P kẻ đoạn thẳng PH vuông góc với MN (H nằm trên cạnh MN). PH là đường cao ứng với đáy MN của hình tam giác MNP.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000967",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có hình tam giác GKE (như hình vẽ). Vẽ đường cao ứng với đáy GK của hình tam giác đó.",
+  "dap_an": "Kéo dài cạnh GK về phía K thêm 4 ô; từ E kẻ thẳng lên EH vuông góc với đường kéo dài (H nằm ngoài cạnh GK, EH dài 5 ô).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đáy GK nằm phía trên, đỉnh đối diện E ở dưới; góc đỉnh K là góc tù nên chân đường cao rơi ra ngoài cạnh GK, về phía K.\n\n**Bước 1.** Đáy là GK nên đỉnh đối diện là E.\n\n**Bước 2.** Từ E kẻ thẳng lên theo đường kẻ ô thì không gặp đoạn GK, nên kéo dài cạnh GK về phía K (vẽ nét đứt).\n\n**Bước 3.** Từ E kẻ thẳng lên gặp đường kéo dài tại H; đánh dấu góc vuông tại H.\n\n**Chú ý:** Bài này có hai cái bẫy: đáy nằm phía trên và chân đường cao nằm ngoài đáy. Không nối E với K rồi gọi EK là đường cao.\n\n**Phần 2. Trình bày**\n\nKéo dài cạnh GK về phía K. Từ E kẻ đoạn thẳng EH vuông góc với đường thẳng GK (H nằm trên phần kéo dài, ngoài cạnh GK). EH là đường cao ứng với đáy GK của hình tam giác GKE.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000968",
+  "loai": "tu_luan",
+  "de": "Trên lưới ô vuông có hình tam giác HKG (như hình vẽ). Vẽ đường cao ứng với đáy HK của hình tam giác đó.",
+  "dap_an": "Kéo dài cạnh HK về phía K thêm 4 ô; từ G kẻ nằm ngang GM vuông góc với đường kéo dài (M nằm ngoài cạnh HK, GM dài 6 ô).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đáy HK dựng đứng nên đường cao nằm ngang; góc đỉnh K là góc tù nên chân đường cao rơi ra ngoài cạnh HK, phía dưới K.\n\n**Bước 1.** Đáy là HK nên đỉnh đối diện là G.\n\n**Bước 2.** Từ G kẻ nằm ngang theo đường kẻ ô thì không gặp đoạn HK, nên kéo dài cạnh HK về phía K (vẽ nét đứt).\n\n**Bước 3.** Từ G kẻ nằm ngang sang trái gặp đường kéo dài tại M; đánh dấu góc vuông tại M.\n\n**Chú ý:** Hai lỗi hay gặp: kẻ thẳng đứng từ G, hoặc nối G với K. Cả hai đều không vuông góc với HK.\n\n**Phần 2. Trình bày**\n\nKéo dài cạnh HK về phía K. Từ G kẻ đoạn thẳng GM vuông góc với đường thẳng HK (M nằm trên phần kéo dài, ngoài cạnh HK). GM là đường cao ứng với đáy HK của hình tam giác HKG.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000999",
+  "loai": "tra_loi_ngan",
+  "de": "Trong bốn hình A, B, C, D dưới đây, hình nào là hình thang?",
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Hình thang là tứ giác có hai cạnh đối diện song song.\n\n**Bước 1.** Loại các hình không phải tứ giác: hình C là tam giác, hình D là ngũ giác.\n\n**Bước 2.** Xét hai tứ giác còn lại: hình A không có cặp cạnh đối diện nào song song; hình B có cạnh trên và cạnh dưới song song.\n\n**Phần 2. Trình bày**\n\nHình B là tứ giác có hai cạnh đáy song song nên hình B là hình thang.\n\nĐáp án: Hình B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105100205030",
+  "loai": "tra_loi_ngan",
+  "de": "Viết số thập phân thích hợp vào chỗ chấm.\n17 ha 500 m² = ................................ ha.\n500 ha 500 m² = ............................. km².",
+  "dap_an": "17,05; 5,0005",
+  "loi_giai": "Ta có: 1 ha = 10 000 m².\n500 m² = 0,05 ha.\n17 ha 500 m² = 17,05 ha.\nTa có: 100 ha = 1 km² và 1 km² = 1 000 000 m².\n500 ha = 5 km².\n500 m² = 0,0005 km².\n500 ha 500 m² = 5,0005 km²."
+ },
+ {
+  "ma_cau": "T105100205042",
+  "loai": "tra_loi_ngan",
+  "de": "Điền dấu $>, <, =$ thích hợp vào chỗ chấm.\n1 ha 5 m$^2$ ......... 10 005 m$^2$.",
+  "dap_an": "=",
+  "loi_giai": "Ta có: 1 ha = 10 000 m$^2$.\n1 ha 5 m$^2$ = 10 005 m$^2$.\nVậy:\n1 ha 5 m$^2$ = 10 005 m$^2$."
+ },
+ {
+  "ma_cau": "T105100205048",
+  "loai": "tra_loi_ngan",
+  "de": "Điền dấu $>, <, =$ thích hợp vào chỗ chấm.\n3 ha $200~\\mathrm{m^2}$ ......... 0,04 $\\mathrm{km^2}$.",
+  "dap_an": "<",
+  "loi_giai": "Ta có: 1 ha = $10\\ 000\\ \\mathrm{m^2}$.\n3 ha $200\\ \\mathrm{m^2}$ = $30\\ 200\\ \\mathrm{m^2}$.\nTa có: 1 $\\mathrm{km^2}$ = $1\\ 000\\ 000\\ \\mathrm{m^2}$.\n$0,04\\ \\mathrm{km^2}$ = $40\\ 000\\ \\mathrm{m^2}$.\nVì $30\\ 200\\ \\mathrm{m^2}$ < $40\\ 000\\ \\mathrm{m^2}$ nên:\n3 ha $200\\ \\mathrm{m^2}$ < $0,04\\ \\mathrm{km^2}$."
+ },
+ {
+  "ma_cau": "T105100205095",
+  "loai": "trac_nghiem",
+  "de": "Tổng diện tích hai mảnh đất trồng khoai tây và ngô là 1 ha 500 m², diện tích mảnh đất trồng khoai tây nhỏ hơn diện tích mảnh đất trồng ngô là 600 m². Vậy diện tích mảnh đất trồng khoai tây và trồng ngô lần lượt là:",
+  "lua_chon": [
+   "6 000 m² và 4 500 m².",
+   "4 950 m² và 5 550 m².",
+   "5 600 m² và 4 900 m².",
+   "5 550 m² và 4 950 m²."
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi tổng diện tích về đơn vị mét vuông.\nTìm diện tích mảnh đất trồng khoai tây bằng cách lấy tổng trừ hiệu rồi chia cho 2.\nTìm diện tích mảnh đất trồng ngô bằng cách lấy diện tích mảnh đất trồng khoai tây cộng với hiệu.\nGiải chi tiết:\nĐổi: 1 ha 500 m² = 10 500 m².\nDiện tích mảnh đất trồng khoai tây là:\n(10 500 − 600) : 2 = 4 950 (m²)\nDiện tích mảnh đất trồng ngô là:\n4 950 + 600 = 5 550 (m²)\nĐáp số: Khoai tây: 4 950 m²; ngô: 5 550 m².\nChọn B."
+ },
+ {
+  "ma_cau": "T105110103018",
+  "loai": "trac_nghiem",
+  "de": "Phân số thập phân thích hợp điền vào chỗ chấm là:\n8 km² 11 ha = ................ km².",
+  "lua_chon": [
+   "\\dfrac{19}{100}.",
+   "\\dfrac{8 110}{100}.",
+   "\\dfrac{81}{100}.",
+   "\\dfrac{811}{100}."
+  ],
+  "dap_an": "D",
+  "loi_giai": "Dựa vào quan hệ 1 km² = 100 ha để đổi 11 ha sang ki-lô-mét vuông.\nCộng với 8 km² rồi viết kết quả dưới dạng phân số thập phân.\nGiải chi tiết:\nVì 1 km² = 100 ha nên:\n11 ha = \\dfrac{11}{100} km².\nTa có:\n8 km² 11 ha = (8 + \\dfrac{11}{100}) km²\n= (\\dfrac{800}{100} + \\dfrac{11}{100}) km²\n= \\dfrac{811}{100} km².\nVậy phân số thập phân cần điền là \\dfrac{811}{100}.\nĐáp số: \\dfrac{811}{100}.\nChọn D."
+ }
+]

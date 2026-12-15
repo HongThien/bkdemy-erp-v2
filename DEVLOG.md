@@ -84608,3 +84608,15 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Kiểm sau:** 35 / 35 file html/js trên `game.bkacademy.edu.vn` khớp `origin/main` (`67a26342c`, phần games-site = commit `735a6cf24`); `lib/bk-ca-lop.js` trả 200.
 - **Kéo theo (Thùy cần biết):** 2 commit Cờ Tỉ Phú 04/10 lên cùng lượt này (sửa xúc xắc đảo 3↔4, khoá nút khi TV đang diễn, v2: toàn màn hình / camera / gộp mesh) — tôi KHÔNG thử lại 2 game đó. Muốn quay về bản cũ: `vercel promote` deployment `bkdemy-erp-v2-2ogm-4yi9u1c27…` (29/09).
 - **Còn:** đoạn ERP ↔ game qua kênh (Mở cả lớp, giấu số) vẫn chưa thử trên buổi thật.
+
+## 2026-12-15 — Toán 5: chuyển dòng GÁN do máy ở 18 dạng đã tách sang dạng tách (lệnh riêng của Thùy)
+
+- **Lệnh:** Thùy "Có, chuyển đi" (trả lời câu hỏi chuyển 455 dòng gán do máy ở 18 dạng cũ sang dạng tách theo cùng cách vừa làm với đề xuất). Đây là lệnh riêng cho MỘT lô — luật chung "dây chuyền không ghi dòng gán" (`spec-giai-bai` §C6) không đổi.
+- **Phạm vi:** `dai_bdm_gan_cau` nguồn `ai` ở 18 dạng cha = 455 dòng. Bỏ ra 5: 3 câu đã xoá, 2 câu CHƯA duyệt — trigger `_bdm_tu_duyet_sau_gan` chạy cả khi UPDATE `dang_bai_id`, đổi dạng sẽ tự duyệt hai câu này (`chuyen-gan/bo-ra.json`). Còn 450, bản lùi `chuyen-gan/cu.json`.
+- **Cách làm (thư mục `kho-rules/dai/lo/k5-ck1-phan-dang/chuyen-gan/`):** `xuat-chuyen-gan.mjs` → 9 trạm Sonnet theo `brief-buoc2` (không cho biết dạng cũ): 308 cao · 116 vừa · 26 trống → 7 trạm Opus kiểm mù 308 câu cao: giữ 302, hạ 6.
+- **Luật chuyển (chặt hơn lượt đề xuất, vì gán là chính thức):** chỉ chuyển khi trạm xếp vào dạng tách của ĐÚNG dạng cha (hoặc dạng mới 15/12) ở mức cao VÀ trạm kiểm mù ra đúng dạng đó ở mức cao. Mọi ca khác để nguyên ở dạng cũ.
+- **Ghi (16:49, ngoài 17–22 h):** `ghi-chuyen-gan.mjs --ghi` — MỘT lệnh UPDATE 291 dòng trong 1,2 s, CHỈ cột `dang_bai_id`; nguồn / người gán / giờ gán giữ nguyên (vết đổi: 291 dòng `sua` ở `dai_bdm_log`). So trước–sau trong cùng transaction: dòng gán ngoài danh sách, bảng đề xuất, số câu đã duyệt (65.910) đều không đổi. Đọc lại DB: 291/291 dòng khớp, 159/159 dòng để nguyên còn nguyên, `kho_cau_dang` của 291 câu đã trỏ dạng mới.
+- **Để nguyên 159 (`chuyen-gan/khong-doi.json`):** có dạng tách nhưng chỉ mức vừa 96 · trạm để trống 26 (13 "không thuộc chủ đề" — phần lớn bài hình có bước tổng–hiệu / tổng–tỉ trạm cho là NCD00229; 8 thiếu dạng; 5 Đúng/Sai nhiều ý) · trạm xếp sang dạng CŨ khác 24 · trạm giữ ở dạng cũ 13.
+- **Đáng xem trong 24 câu lệch:** 11 câu đang gán `NDB02147` (diện tích tam giác) mà cả trạm xếp lẫn trạm kiểm mù đều ra `NDB02675` mức cao (kéo dài đáy tam giác, diện tích tăng — T105000000914…932 và T105000000302) ⇒ có thể lần gán trước sai; KHÔNG tự sửa, chờ người xem. 11 câu trên lưới ô vuông trạm cho là `NDB03617` (dạng còn cờ ⚠, chỉ mức vừa).
+- **Sau lượt này ở 18 dạng cũ còn:** gán máy 164 · đối ứng 282 · người 121 (hai loại sau chưa đụng, chưa có lệnh).
+- **Chưa kiểm:** chưa mở màn Bản đồ / Kho bằng tài khoản nhân sự để nhìn số câu theo dạng mới.

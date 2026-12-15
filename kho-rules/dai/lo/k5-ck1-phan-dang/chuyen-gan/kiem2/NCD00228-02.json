@@ -1,0 +1,452 @@
+[
+ {
+  "ma_cau": "T105000000199",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân gồm 9 chục, 8 đơn vị, 5 phần nghìn viết là:",
+  "lua_chon": [
+   "$98,5000$",
+   "$98,005$",
+   "$98,05$",
+   "$98,0005$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân thì viết phần nguyên trước, rồi dấu phẩy, rồi phần thập phân theo đúng thứ tự hàng: phần mười, phần trăm, phần nghìn.\n\n**Bước 1.** Viết phần nguyên: 9 chục và 8 đơn vị tạo thành phần nguyên gồm hai chữ số.\n\n**Bước 2.** Viết phần thập phân: số có 5 phần nghìn, tức là chữ số 5 đứng ở hàng phần nghìn, hàng thứ ba sau dấu phẩy.\n\n**Bước 3.** Các hàng phần mười và phần trăm không được nhắc đến nên điền chữ số 0 vào hai hàng đó, rồi đối chiếu với các phương án.\n\n**Chú ý:** chữ số 5 ở hàng phần nghìn nên phần thập phân phải đủ ba chữ số, không thể chỉ viết hai chữ số hay bốn chữ số.\n\n**Phần 2. Trình bày**\n\nSố đó có phần nguyên là 98, phần thập phân là 005 (0 phần mười, 0 phần trăm, 5 phần nghìn) nên viết là $98,005$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000216",
+  "loai": "trac_nghiem",
+  "de": "Trong số thập phân $172,85$; giá trị của chữ số 7 là:",
+  "lua_chon": [
+   "$700$",
+   "$\\dfrac{7}{100}$",
+   "$\\dfrac{7}{10}$",
+   "$70$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của một chữ số phụ thuộc vào hàng mà chữ số đó đứng, nên phải xác định đúng hàng trước.\n\n**Bước 1.** Xác định các hàng của phần nguyên từ phải sang trái: hàng đơn vị, hàng chục, hàng trăm.\n\n**Bước 2.** Trong số $172,85$ chữ số 7 đứng ngay trước chữ số 2 ở hàng đơn vị nên nó ở hàng chục.\n\n**Bước 3.** Chữ số ở hàng chục có giá trị bằng chữ số đó nhân với 10, rồi đối chiếu với các phương án.\n\n**Chú ý:** các giá trị $\\dfrac{7}{10}$ và $\\dfrac{7}{100}$ chỉ dành cho chữ số 7 đứng ở phần thập phân, còn ở đây chữ số 7 nằm ở phần nguyên.\n\n**Phần 2. Trình bày**\n\nChữ số 7 ở hàng chục nên giá trị của nó là $7\\times 10=70$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000221",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $28,63+90,86$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng số thập phân thì đặt dấu phẩy thẳng dấu phẩy, cộng như cộng số tự nhiên rồi ghi dấu phẩy ở tổng.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho dấu phẩy thẳng cột và các chữ số cùng hàng thẳng nhau.\n\n**Bước 2.** Cộng từ phải sang trái; khi tổng ở một hàng từ 10 trở lên thì viết hàng đơn vị và nhớ 1 sang hàng bên trái.\n\n**Bước 3.** Viết dấu phẩy ở tổng thẳng cột với dấu phẩy của hai số hạng.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}28,63\\\\ +\\ \\ 90,86\\\\ \\hline 119,49\\end{array}$\n\n$28,63+90,86=119,49$"
+ },
+ {
+  "ma_cau": "T105000000222",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $129,47-67,29$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ số thập phân thì đặt dấu phẩy thẳng dấu phẩy, trừ như số tự nhiên rồi ghi dấu phẩy ở hiệu.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho dấu phẩy thẳng cột và các chữ số cùng hàng thẳng nhau.\n\n**Bước 2.** Trừ từ phải sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền bên trái.\n\n**Bước 3.** Viết dấu phẩy ở hiệu thẳng cột với dấu phẩy ở trên.\n\n**Chú ý:** sau khi trừ xong có thể thử lại bằng phép cộng: hiệu cộng số trừ phải bằng số bị trừ.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}129,47\\\\ -\\ \\ 67,29\\\\ \\hline 62,18\\end{array}$\n\n$129,47-67,29=62,18$"
+ },
+ {
+  "ma_cau": "T105000000223",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $10,6\\times 5,8$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân số thập phân thì nhân như số tự nhiên, rồi đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy ở tích.\n\n**Bước 1.** Bỏ dấu phẩy, nhân $106$ với $58$ như nhân hai số tự nhiên: $106\\times 8=848$ và $106\\times 5=530$ (viết lùi sang trái một cột).\n\n**Bước 2.** Cộng hai tích riêng để được tích là $6148$.\n\n**Bước 3.** Hai thừa số có tất cả hai chữ số ở phần thập phân nên dùng dấu phẩy tách hai chữ số ở bên phải của tích.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}10,6\\\\ \\times\\ \\ 5,8\\\\ \\hline 848\\\\ 530\\phantom{0}\\\\ \\hline 61,48\\end{array}$\n\n$10,6\\times 5,8=61,48$"
+ },
+ {
+  "ma_cau": "T105000000238",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $32,6+36,45$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khi cộng số thập phân phải đặt các dấu phẩy thẳng cột, các chữ số cùng hàng thẳng nhau.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho dấu phẩy thẳng dấu phẩy; số $32,6$ có ít chữ số ở phần thập phân hơn nên coi như $32,60$.\n\n**Bước 2.** Cộng như cộng số tự nhiên từ phải sang trái, nhớ khi tổng ở một hàng từ 10 trở lên.\n\n**Bước 3.** Viết dấu phẩy ở tổng thẳng cột với các dấu phẩy ở hai số hạng.\n\n**Chú ý:** không đặt các chữ số cuối thẳng cột với nhau mà bỏ qua dấu phẩy.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}32,60\\\\ +\\ 36,45\\\\ \\hline 69,05\\end{array}$\n\n$32,6+36,45=69,05$"
+ },
+ {
+  "ma_cau": "T105000000239",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $45,67-8,59$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khi trừ số thập phân cũng đặt dấu phẩy thẳng cột, rồi trừ như số tự nhiên từ phải sang trái.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho dấu phẩy thẳng dấu phẩy và các chữ số cùng hàng thẳng nhau.\n\n**Bước 2.** Trừ từ hàng phần trăm sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng bên trái.\n\n**Bước 3.** Viết dấu phẩy ở hiệu thẳng cột rồi thử lại bằng phép cộng.\n\n**Chú ý:** số trừ $8,59$ có một chữ số ở phần nguyên, nên $8$ đặt thẳng hàng đơn vị của $45,67$.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}45,67\\\\ -\\ \\ 8,59\\\\ \\hline 37,08\\end{array}$\n\n$45,67-8,59=37,08$"
+ },
+ {
+  "ma_cau": "T105000000240",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $45,02\\times 1,6$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân số thập phân thì nhân như số tự nhiên, rồi đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy ở tích.\n\n**Bước 1.** Bỏ qua dấu phẩy, nhân $4502$ với $16$ như nhân hai số tự nhiên.\n\n**Bước 2.** Đếm số chữ số ở phần thập phân của cả hai thừa số: $45,02$ có 2 chữ số, $1,6$ có 1 chữ số, tổng cộng 3 chữ số.\n\n**Bước 3.** Dùng dấu phẩy tách ở tích ba chữ số kể từ phải sang trái.\n\n**Chú ý:** hai tích riêng đặt lệch nhau một cột như nhân số tự nhiên, dấu phẩy chỉ xử lí ở tích cuối.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}45,02\\\\ \\times\\ \\ \\ 1,6\\\\ \\hline 27012\\\\ 4502\\phantom{0}\\\\ \\hline 72,032\\end{array}$\n\n$45,02\\times 1,6=72,032$"
+ },
+ {
+  "ma_cau": "T105000000248",
+  "loai": "trac_nghiem",
+  "de": "Trong số thập phân $123,08$; giá trị của chữ số 8 là:",
+  "lua_chon": [
+   "$80$",
+   "$\\dfrac{8}{100}$",
+   "$800$",
+   "$\\dfrac{8}{10}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của một chữ số phụ thuộc vào hàng mà chữ số đó đứng.\n\n**Bước 1.** Xác định hàng của chữ số 8: đếm các chữ số sau dấu phẩy, chữ số đầu là hàng phần mười, chữ số thứ hai là hàng phần trăm.\n\n**Bước 2.** Chữ số 8 đứng ở vị trí thứ hai sau dấu phẩy nên thuộc hàng phần trăm.\n\n**Bước 3.** Chữ số ở hàng phần trăm có giá trị bằng chữ số đó chia cho 100, rồi chọn phương án trùng với giá trị này.\n\n**Chú ý:** chữ số 0 đứng ngay sau dấu phẩy là hàng phần mười, nên 8 đã bị đẩy sang hàng phần trăm.\n\n**Phần 2. Trình bày**\n\nChữ số 8 ở hàng phần trăm nên có giá trị là $\\dfrac{8}{100}$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000256",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $23,8\\times 0,5+56,7-9,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có phép nhân, cộng và trừ không ngoặc: nhân trước, rồi cộng trừ từ trái sang phải.\n\n**Bước 1.** Thực hiện phép nhân $23,8\\times 0,5$ trước; nhân với $0,5$ cũng là chia đôi số đó.\n\n**Bước 2.** Lấy kết quả cộng với $56,7$ theo thứ tự từ trái sang phải.\n\n**Bước 3.** Cuối cùng trừ đi $9,5$ để được giá trị biểu thức.\n\n**Chú ý:** viết thẳng cột dấu phẩy khi cộng trừ số thập phân để không nhầm hàng.\n\n**Phần 2. Trình bày**\n\n$23,8\\times 0,5+56,7-9,5$\n\n$=11,9+56,7-9,5$\n\n$=68,6-9,5$\n\n$=59,1$"
+ },
+ {
+  "ma_cau": "T105000000261",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số thập phân $459,758$ đến hàng phần mười được số:",
+  "lua_chon": [
+   "$459,76$",
+   "$459,8$",
+   "$460$",
+   "$459,7$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm tròn đến hàng phần mười thì giữ lại một chữ số ở phần thập phân, và nhìn chữ số hàng phần trăm ngay sau đó để quyết định.\n\n**Bước 1.** Xác định hàng phần mười của $459,758$ là chữ số 7 (chữ số đầu tiên sau dấu phẩy).\n\n**Bước 2.** Nhìn chữ số hàng phần trăm ngay bên phải, là chữ số 5.\n\n**Bước 3.** Chữ số 5 là từ 5 trở lên nên làm tròn lên, tức là tăng chữ số hàng phần mười thêm 1 đơn vị rồi bỏ các chữ số sau đó.\n\n**Chú ý:** làm tròn đến hàng phần mười thì kết quả chỉ có một chữ số sau dấu phẩy, nên $459,76$ (hai chữ số) không đúng.\n\n**Phần 2. Trình bày**\n\nChữ số hàng phần mười là 7, chữ số hàng phần trăm là 5 nên làm tròn lên: $459,758\\approx 459,8$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000269",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $467,5-123,4:0,5+12,35$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có cộng, trừ, chia và không có ngoặc: làm phép chia trước, rồi cộng trừ từ trái sang phải.\n\n**Bước 1.** Thực hiện phép chia $123,4:0,5$ trước; chia cho $0,5$ thì kết quả gấp đôi số bị chia.\n\n**Bước 2.** Lấy $467,5$ trừ đi kết quả vừa tìm.\n\n**Bước 3.** Cuối cùng cộng thêm $12,35$ vào kết quả của phép trừ vừa làm.\n\n**Chú ý:** không trừ $467,5-123,4$ trước vì phép chia phải làm trước phép trừ.\n\n**Phần 2. Trình bày**\n\n$467,5-123,4:0,5+12,35$\n\n$=467,5-246,8+12,35$\n\n$=220,7+12,35$\n\n$=233,05$"
+ },
+ {
+  "ma_cau": "T105000000270",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $12,5\\times 4,8+15,75:3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có nhân, chia và cộng: làm nhân và chia trước, rồi cộng hai kết quả.\n\n**Bước 1.** Tính tích $12,5\\times 4,8$; có thể tính $12,5\\times 4=50$ rồi cộng với $12,5\\times 0,8=10$.\n\n**Bước 2.** Tính thương $15,75:3$, là phép chia số thập phân cho số tự nhiên.\n\n**Bước 3.** Cộng hai kết quả vừa tìm được.\n\n**Chú ý:** phải làm nhân và chia xong rồi mới cộng, không cộng $4,8+15,75$ trước.\n\n**Phần 2. Trình bày**\n\n$12,5\\times 4,8+15,75:3$\n\n$=60+5,25$\n\n$=65,25$"
+ },
+ {
+  "ma_cau": "T105000000276",
+  "loai": "trac_nghiem",
+  "de": "Trong số thập phân $983,725$; giá trị của chữ số $8$ gấp giá trị của chữ số $2$ số lần là:",
+  "lua_chon": [
+   "$4000$ lần",
+   "$400$ lần",
+   "$40000$ lần",
+   "$40$ lần"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của một chữ số phụ thuộc vào hàng nó đứng, nên phải xác định hàng của chữ số 8 và chữ số 2 trước.\n\n**Bước 1.** Chữ số 8 đứng ở hàng chục nên có giá trị là 80.\n\n**Bước 2.** Chữ số 2 đứng ở hàng phần trăm (chữ số thứ hai sau dấu phẩy) nên có giá trị là $\\dfrac{2}{100}=0,02$.\n\n**Bước 3.** Lấy giá trị của chữ số 8 chia cho giá trị của chữ số 2 để biết gấp bao nhiêu lần.\n\n**Chú ý:** trong $983,725$ chữ số 8 ở hàng chục chứ không phải hàng trăm (hàng trăm là chữ số 9).\n\n**Phần 2. Trình bày**\n\nGiá trị của chữ số 8 là $80$; giá trị của chữ số 2 là $0,02$.\n\n$80:0,02=4000$\n\nChọn A."
+ },
+ {
+  "ma_cau": "T105000000280",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $142,16+291,58$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng hai số thập phân thì đặt dấu phẩy thẳng cột với nhau, rồi cộng như cộng số tự nhiên, ghi dấu phẩy ở tổng thẳng cột.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho các chữ số cùng hàng và dấu phẩy thẳng cột.\n\n**Bước 2.** Cộng từ phải sang trái; khi tổng ở một hàng từ 10 trở lên thì viết hàng đơn vị của tổng và nhớ 1 sang hàng bên trái.\n\n**Bước 3.** Viết dấu phẩy ở tổng thẳng cột với dấu phẩy của hai số hạng.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}142,16\\\\ +\\ 291,58\\\\ \\hline 433,74\\end{array}$\n\n$142,16+291,58=433,74$"
+ },
+ {
+  "ma_cau": "T105000000281",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $678,45-196,73$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ hai số thập phân thì đặt dấu phẩy thẳng cột, trừ như trừ số tự nhiên rồi ghi dấu phẩy ở hiệu thẳng cột.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho các chữ số cùng hàng và dấu phẩy thẳng cột.\n\n**Bước 2.** Trừ từ phải sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền trước, nhớ trả lại khi trừ hàng kế.\n\n**Bước 3.** Viết dấu phẩy ở hiệu thẳng cột rồi đọc kết quả.\n\n**Chú ý:** thử lại bằng phép cộng: hiệu cộng số trừ phải bằng số bị trừ.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}678,45\\\\ -\\ 196,73\\\\ \\hline 481,72\\end{array}$\n\n$678,45-196,73=481,72$"
+ },
+ {
+  "ma_cau": "T105000000282",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $218,25\\times 1,4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai số thập phân thì nhân như nhân hai số tự nhiên, sau đó đếm tổng số chữ số ở phần thập phân của cả hai thừa số để ghi dấu phẩy ở tích.\n\n**Bước 1.** Bỏ qua dấu phẩy, nhân $21825$ với $14$ như nhân hai số tự nhiên.\n\n**Bước 2.** Đếm phần thập phân: $218,25$ có 2 chữ số, $1,4$ có 1 chữ số, tất cả là 3 chữ số.\n\n**Bước 3.** Ở tích, dùng dấu phẩy tách ra 3 chữ số kể từ phải sang trái rồi bỏ chữ số 0 vô ích ở cuối phần thập phân.\n\n**Chú ý:** tích riêng thứ hai viết lùi sang trái một cột vì đang nhân với 1 chục.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}21825\\\\ \\times\\ \\ \\ 14\\\\ \\hline 87300\\\\ 21825\\phantom{0}\\\\ \\hline 305550\\end{array}$\n\n$218,25\\times 1,4=305,55$"
+ },
+ {
+  "ma_cau": "T105000000289",
+  "loai": "trac_nghiem",
+  "de": "Chữ số 8 trong số thập phân $45,812$ có giá trị là:",
+  "lua_chon": [
+   "$\\dfrac{8}{10}$",
+   "$\\dfrac{8}{100}$",
+   "$\\dfrac{8}{1000}$",
+   "$\\dfrac{8}{10000}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của một chữ số phụ thuộc vào hàng mà nó đứng, nên phải xác định hàng của chữ số 8 sau dấu phẩy.\n\n**Bước 1.** Các hàng của phần thập phân kể từ dấu phẩy sang phải lần lượt là phần mười, phần trăm, phần nghìn.\n\n**Bước 2.** Trong số $45,812$ phần thập phân là 812: chữ số 8 đứng ngay sau dấu phẩy nên ở hàng phần mười.\n\n**Bước 3.** Chữ số 8 ở hàng phần mười thì có giá trị $\\dfrac{8}{10}$, rồi đối chiếu với các phương án.\n\n**Chú ý:** chữ số 8 không đứng ở hàng phần trăm hay phần nghìn, vì hai hàng đó là các chữ số 1 và 2.\n\n**Phần 2. Trình bày**\n\nChữ số 8 ở hàng phần mười nên có giá trị là $\\dfrac{8}{10}$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T105000000292",
+  "loai": "trac_nghiem",
+  "de": "Tổng của $3,2$ và $4,87$ được làm tròn đến hàng phần mười là:",
+  "lua_chon": [
+   "$8,7$",
+   "$8,2$",
+   "$8,0$",
+   "$8,1$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phải tính tổng trước rồi mới làm tròn, và làm tròn đến hàng phần mười thì nhìn chữ số ở hàng phần trăm.\n\n**Bước 1.** Cộng hai số thập phân bằng cách đặt các chữ số cùng hàng thẳng cột.\n\n**Bước 2.** Xác định hàng phần mười của tổng và nhìn chữ số ngay bên phải nó là chữ số ở hàng phần trăm.\n\n**Bước 3.** Chữ số hàng phần trăm bé hơn 5 thì giữ nguyên chữ số hàng phần mười, từ 5 trở lên thì thêm 1; rồi đối chiếu với các phương án.\n\n**Chú ý:** không làm tròn từng số hạng trước khi cộng, vì kết quả có thể khác.\n\n**Phần 2. Trình bày**\n\nTổng của $3,2$ và $4,87$ là: $3,2+4,87=8,07$\n\nSố $8,07$ có chữ số hàng phần trăm là 7, lớn hơn 5 nên làm tròn lên: $8,07\\approx 8,1$\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000293",
+  "loai": "trac_nghiem",
+  "de": "Can thứ nhất chứa $2,1\\ l$ dầu ớt, can thứ hai chứa nhiều hơn can thứ nhất $2,3\\ l$ dầu ớt, can thứ ba chứa ít hơn can thứ hai $2,8\\ l$ dầu ớt. Vậy tổng số lít dầu ớt của ba can là:",
+  "lua_chon": [
+   "$2,6\\ l$",
+   "$8,1\\ l$",
+   "$1,8\\ l$",
+   "$2,4\\ l$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lần lượt tìm số lít của can thứ hai rồi can thứ ba, cuối cùng cộng ba số lại.\n\n**Bước 1.** Can thứ hai nhiều hơn can thứ nhất nên lấy số lít can thứ nhất cộng với số lít nhiều hơn.\n\n**Bước 2.** Can thứ ba ít hơn can thứ hai nên lấy số lít can thứ hai trừ đi số lít ít hơn.\n\n**Bước 3.** Cộng số lít của ba can để được tổng rồi đối chiếu với các phương án.\n\n**Chú ý:** \"ít hơn can thứ hai\" là so với can thứ hai, không phải so với can thứ nhất.\n\n**Phần 2. Trình bày**\n\nCan thứ hai chứa số lít dầu ớt là: $2,1+2,3=4,4$ (l)\n\nCan thứ ba chứa số lít dầu ớt là: $4,4-2,8=1,6$ (l)\n\nTổng số lít dầu ớt của ba can là: $2,1+4,4+1,6=8,1$ (l)\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000295",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $278,41+318,49$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng số thập phân thì đặt các chữ số cùng hàng thẳng cột, dấu phẩy thẳng dấu phẩy.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho dấu phẩy và các chữ số cùng hàng thẳng cột.\n\n**Bước 2.** Cộng từ phải sang trái như cộng số tự nhiên, nhớ sang hàng bên trái khi tổng từ 10 trở lên.\n\n**Bước 3.** Viết dấu phẩy ở tổng thẳng với dấu phẩy của hai số hạng.\n\n**Chú ý:** kết quả có chữ số 0 ở cuối phần thập phân thì có thể bỏ đi: $596,90=596,9$.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}278,41\\\\ +\\ 318,49\\\\ \\hline 596,90\\end{array}$\n\n$278,41+318,49=596,9$"
+ },
+ {
+  "ma_cau": "T105000000296",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $642,63-123,45$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ số thập phân thì đặt các chữ số cùng hàng thẳng cột, dấu phẩy thẳng dấu phẩy, trừ như số tự nhiên.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho dấu phẩy và các chữ số cùng hàng thẳng cột.\n\n**Bước 2.** Trừ từ phải sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền trước.\n\n**Bước 3.** Viết dấu phẩy ở hiệu thẳng với dấu phẩy của hai số rồi thử lại bằng phép cộng.\n\n**Chú ý:** thử lại: $519,18+123,45$ phải bằng $642,63$.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}642,63\\\\ -\\ 123,45\\\\ \\hline 519,18\\end{array}$\n\n$642,63-123,45=519,18$"
+ },
+ {
+  "ma_cau": "T105000000297",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $9,09\\times 1,2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân số thập phân thì nhân như số tự nhiên rồi đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy.\n\n**Bước 1.** Bỏ qua dấu phẩy, đặt tính nhân $909\\times 12$ như hai số tự nhiên.\n\n**Bước 2.** Nhân 909 với 2 được tích riêng thứ nhất, nhân 909 với 1 chục được tích riêng thứ hai viết lùi sang trái một cột rồi cộng lại.\n\n**Bước 3.** Thừa số $9,09$ có hai chữ số ở phần thập phân, $1,2$ có một chữ số nên tích có ba chữ số ở phần thập phân.\n\n**Chú ý:** đếm đủ ba chữ số kể từ phải sang trái rồi mới đặt dấu phẩy.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}909\\\\ \\times\\ \\ 12\\\\ \\hline 1818\\\\ 909\\phantom{0}\\\\ \\hline 10908\\end{array}$\n\n$9,09\\times 1,2=10,908$"
+ },
+ {
+  "ma_cau": "T105000000304",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân gồm 3 trăm, 8 đơn vị, 1 phần mười và 6 phần nghìn được viết là:",
+  "lua_chon": [
+   "$308,106$",
+   "$38,106$",
+   "$380,106$",
+   "$308,16$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân thì viết phần nguyên trước, rồi dấu phẩy, rồi từng hàng của phần thập phân theo thứ tự phần mười, phần trăm, phần nghìn.\n\n**Bước 1.** Viết phần nguyên: 3 trăm, không có chục, 8 đơn vị nên phần nguyên là 308.\n\n**Bước 2.** Viết phần thập phân: hàng phần mười là 1, hàng phần trăm không được nhắc đến nên là 0, hàng phần nghìn là 6.\n\n**Bước 3.** Ghép phần nguyên với phần thập phân rồi đối chiếu với các phương án.\n\n**Chú ý:** đề không nói đến hàng chục và hàng phần trăm, nên ở hai hàng đó phải điền chữ số 0.\n\n**Phần 2. Trình bày**\n\nPhần nguyên là 308, phần thập phân là 106 nên số cần viết là $308,106$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T105000000305",
+  "loai": "trac_nghiem",
+  "de": "Chữ số 3 trong số thập phân $504,36$ có giá trị là:",
+  "lua_chon": [
+   "$\\dfrac{3}{100}$",
+   "$\\dfrac{3}{10}$",
+   "$\\dfrac{3}{1000}$",
+   "$\\dfrac{36}{100}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của một chữ số phụ thuộc vào hàng mà nó đứng; chữ số ở hàng nào thì có giá trị bằng chữ số đó nhân với đơn vị của hàng ấy.\n\n**Bước 1.** Xác định chữ số 3 đứng ở hàng nào: ngay sau dấu phẩy là hàng phần mười.\n\n**Bước 2.** Hàng phần mười có đơn vị là $\\dfrac{1}{10}$ nên chữ số 3 ở hàng này có giá trị là 3 phần mười.\n\n**Bước 3.** Viết giá trị đó dưới dạng phân số rồi đối chiếu với các phương án.\n\n**Chú ý:** chữ số 6 mới ở hàng phần trăm; chữ số 3 không đứng ở hàng phần trăm.\n\n**Phần 2. Trình bày**\n\nTrong số $504,36$, chữ số 3 ở hàng phần mười nên có giá trị là $\\dfrac{3}{10}$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000320",
+  "loai": "trac_nghiem",
+  "de": "Chữ số 9 trong số thập phân $12,4897$ thuộc hàng:",
+  "lua_chon": [
+   "Hàng phần mười",
+   "Hàng phần nghìn",
+   "Hàng phần trăm",
+   "Hàng phần chục nghìn"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các chữ số sau dấu phẩy lần lượt thuộc hàng phần mười, phần trăm, phần nghìn, phần chục nghìn.\n\n**Bước 1.** Viết ra các chữ số phần thập phân của số $12,4897$ theo thứ tự từ trái sang phải sau dấu phẩy.\n\n**Bước 2.** Đánh dấu hàng cho từng chữ số, bắt đầu bằng hàng phần mười ngay sau dấu phẩy.\n\n**Bước 3.** Tìm chữ số 9 nằm ở vị trí thứ mấy rồi chọn tên hàng tương ứng.\n\n**Chú ý:** chữ số thứ ba sau dấu phẩy thuộc hàng phần nghìn, không phải hàng phần trăm.\n\n**Phần 2. Trình bày**\n\nChữ số 4 thuộc hàng phần mười, chữ số 8 thuộc hàng phần trăm, chữ số 9 thuộc hàng phần nghìn, chữ số 7 thuộc hàng phần chục nghìn.\n\nVậy chữ số 9 thuộc hàng phần nghìn.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000344",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $35,52:(0,02:0,5)+2024$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có ngoặc, phép chia và phép cộng: tính trong ngoặc trước, rồi chia, cuối cùng mới cộng.\n\n**Bước 1.** Tính phép chia trong ngoặc bằng cách chuyển số chia thành số tự nhiên hoặc chia hai số thập phân.\n\n**Bước 2.** Lấy $35,52$ chia cho kết quả trong ngoặc, chú ý số chia là số thập phân nên phải nhân cả hai số cùng một lượng.\n\n**Bước 3.** Cuối cùng cộng thương vừa tìm với 2024.\n\n**Chú ý:** phép chia ngoặc cho kết quả nhỏ hơn 1 nên thương sau đó sẽ lớn hơn số bị chia.\n\n**Phần 2. Trình bày**\n\n$35,52:(0,02:0,5)+2024$\n\n$=35,52:0,04+2024$\n\n$=888+2024$\n\n$=2912$"
+ },
+ {
+  "ma_cau": "T105000000348",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân gồm \"4 trăm, 2 chục, 3 đơn vị, 5 phần trăm, 9 phần nghìn\" viết là:",
+  "lua_chon": [
+   "$423,905$",
+   "$423,95$",
+   "$423,59$",
+   "$423,059$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân phải đặt đúng từng chữ số vào hàng của nó, hàng nào không được nhắc đến thì điền chữ số 0.\n\n**Bước 1.** Phần nguyên gồm 4 trăm, 2 chục, 3 đơn vị nên phần nguyên là 423.\n\n**Bước 2.** Phần thập phân có 5 ở hàng phần trăm và 9 ở hàng phần nghìn; hàng phần mười không được nhắc đến nên là chữ số 0.\n\n**Bước 3.** Ghép phần nguyên với phần thập phân đã viết đủ ba hàng rồi đối chiếu với các phương án.\n\n**Chú ý:** hàng phần mười đứng ngay sau dấu phẩy, nếu bỏ sót thì các chữ số 5 và 9 bị lệch sang hàng khác.\n\n**Phần 2. Trình bày**\n\nPhần nguyên là 423; phần mười là 0, phần trăm là 5, phần nghìn là 9 nên số cần viết là $423,059$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000350",
+  "loai": "trac_nghiem",
+  "de": "Trong số thập phân $536,429$ giá trị của chữ số $5$ gấp giá trị của chữ số $2$ số lần là:",
+  "lua_chon": [
+   "250 lần",
+   "2 500 lần",
+   "25 000 lần",
+   "25 lần"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của một chữ số bằng chữ số đó nhân với giá trị của hàng chứa nó, nên phải xác định đúng hàng của từng chữ số.\n\n**Bước 1.** Chữ số 5 đứng ở hàng trăm nên giá trị của nó là 500.\n\n**Bước 2.** Chữ số 2 đứng ở hàng phần trăm (chữ số thứ hai sau dấu phẩy) nên giá trị của nó là $0,02$.\n\n**Bước 3.** Lấy giá trị của chữ số 5 chia cho giá trị của chữ số 2 để biết gấp bao nhiêu lần.\n\n**Chú ý:** chữ số 4 mới ở hàng phần mười, chữ số 2 ở hàng phần trăm, đừng nhầm hai hàng này.\n\n**Phần 2. Trình bày**\n\nGiá trị của chữ số 5 là $500$.\n\nGiá trị của chữ số 2 là $0,02$.\n\nSố lần là: $500:0,02=25000$ (lần)\n\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000356",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $24,5\\times 5-1,6+31,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có nhân, trừ, cộng: tính phép nhân trước, rồi cộng trừ từ trái sang phải.\n\n**Bước 1.** Thực hiện phép nhân $24,5\\times 5$ trước.\n\n**Bước 2.** Lấy kết quả trừ đi $1,6$.\n\n**Bước 3.** Cuối cùng cộng thêm $31,5$ vào kết quả vừa tìm được.\n\n**Chú ý:** cộng trừ cùng cấp thì làm từ trái sang phải, không cộng $1,6$ với $31,5$ trước.\n\n**Phần 2. Trình bày**\n\n$24,5\\times 5-1,6+31,5$\n\n$=122,5-1,6+31,5$\n\n$=120,9+31,5$\n\n$=152,4$"
+ },
+ {
+  "ma_cau": "T105000000357",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $0,93:0,5\\times 3,5-1,12$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có chia, nhân, trừ: chia và nhân làm từ trái sang phải trước, phép trừ làm sau cùng.\n\n**Bước 1.** Thực hiện phép chia $0,93:0,5$ trước (chia cho $0,5$ cũng là nhân với 2).\n\n**Bước 2.** Lấy thương vừa tìm được nhân với $3,5$.\n\n**Bước 3.** Cuối cùng trừ đi $1,12$ để ra kết quả của biểu thức.\n\n**Chú ý:** chia và nhân cùng cấp nên làm từ trái sang phải, không nhân $0,5$ với $3,5$ trước.\n\n**Phần 2. Trình bày**\n\n$0,93:0,5\\times 3,5-1,12$\n\n$=1,86\\times 3,5-1,12$\n\n$=6,51-1,12$\n\n$=5,39$"
+ },
+ {
+  "ma_cau": "T105000000372",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$12,8\\times 6,2+12,8\\times 4,8-12,8$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả ba số hạng đều có thừa số chung $12,8$ nên đưa $12,8$ ra ngoài, tức là nhân một số với một tổng, hiệu.\n\n**Bước 1.** Viết $12,8$ thành $12,8\\times 1$ ở số hạng cuối để cả ba số hạng đều có thừa số $12,8$.\n\n**Bước 2.** Áp dụng tính chất nhân một số với một tổng, hiệu: đặt $12,8$ làm thừa số chung, các thừa số còn lại đặt trong ngoặc.\n\n**Bước 3.** Tính trong ngoặc ra số tròn rồi nhân.\n\n**Chú ý:** số hạng cuối $12,8$ phải đổi thành $12,8\\times 1$, nếu bỏ sót thì trong ngoặc thiếu số 1.\n\n**Phần 2. Trình bày**\n\n$12,8\\times 6,2+12,8\\times 4,8-12,8$\n\n$=12,8\\times 6,2+12,8\\times 4,8-12,8\\times 1$\n\n$=12,8\\times(6,2+4,8-1)$\n\n$=12,8\\times 10$\n\n$=128$"
+ },
+ {
+  "ma_cau": "T105000000379",
+  "loai": "trac_nghiem",
+  "de": "Trong số thập phân $258,136$; chữ số 3 thuộc hàng:",
+  "lua_chon": [
+   "Phần mười",
+   "Phần trăm",
+   "Phần nghìn",
+   "Phần chục"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các hàng của phần thập phân kể từ dấu phẩy sang phải lần lượt là phần mười, phần trăm, phần nghìn.\n\n**Bước 1.** Tách số thành phần nguyên 258 và phần thập phân 136.\n\n**Bước 2.** Gọi tên các hàng của phần thập phân theo thứ tự từ trái sang phải sau dấu phẩy.\n\n**Bước 3.** Tìm vị trí của chữ số 3 trong phần thập phân rồi đối chiếu với các phương án.\n\n**Chú ý:** \"phần chục\" không phải tên một hàng của số thập phân.\n\n**Phần 2. Trình bày**\n\nTrong số $258,136$: chữ số 1 ở hàng phần mười, chữ số 3 ở hàng phần trăm, chữ số 6 ở hàng phần nghìn.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000388",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $32,1\\times 1,2+32,25:25$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có phép nhân, phép chia và phép cộng không có ngoặc: tính nhân, chia trước rồi mới cộng.\n\n**Bước 1.** Tính phép nhân $32,1\\times 1,2$ ở vế đầu.\n\n**Bước 2.** Tính phép chia $32,25:25$ ở vế sau.\n\n**Bước 3.** Cộng hai kết quả vừa tìm để được giá trị của biểu thức.\n\n**Chú ý:** khi nhân hoặc chia số thập phân, nhớ đặt dấu phẩy đúng vị trí ở kết quả.\n\n**Phần 2. Trình bày**\n\n$32,1\\times 1,2+32,25:25$\n\n$=38,52+1,29$\n\n$=39,81$"
+ },
+ {
+  "ma_cau": "T105000000398",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $245,718+93,611$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt tính sao cho các dấu phẩy thẳng cột, rồi cộng như cộng số tự nhiên.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho các chữ số cùng hàng và dấu phẩy thẳng cột.\n\n**Bước 2.** Cộng từ phải sang trái; khi tổng ở một hàng từ 10 trở lên thì viết hàng đó và nhớ 1 sang hàng bên trái.\n\n**Bước 3.** Viết dấu phẩy ở kết quả thẳng cột với các dấu phẩy ở hai số hạng.\n\n**Chú ý:** hai số hạng đều có ba chữ số ở phần thập phân nên không cần thêm chữ số 0.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}245,718\\\\ +\\ \\ 93,611\\\\ \\hline 339,329\\end{array}$\n\n$245,718+93,611=339,329$"
+ },
+ {
+  "ma_cau": "T105000000399",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $206,514-91,604$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt tính sao cho các dấu phẩy thẳng cột, rồi trừ như trừ số tự nhiên, hàng nào không trừ được thì mượn.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho các chữ số cùng hàng và dấu phẩy thẳng cột.\n\n**Bước 2.** Trừ từ phải sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền trước.\n\n**Bước 3.** Viết dấu phẩy ở kết quả thẳng cột rồi có thể bỏ chữ số 0 thừa ở cuối phần thập phân.\n\n**Chú ý:** kết quả $114,910$ viết gọn được thành $114,91$.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}206,514\\\\ -\\ \\ 91,604\\\\ \\hline 114,910\\end{array}$\n\n$206,514-91,604=114,91$"
+ },
+ {
+  "ma_cau": "T105000000400",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $10,14\\times 3,6$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân như nhân hai số tự nhiên (bỏ qua dấu phẩy), rồi đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy ở tích.\n\n**Bước 1.** Nhân $1014$ với 6 được tích riêng thứ nhất là 6084.\n\n**Bước 2.** Nhân $1014$ với 3 được tích riêng thứ hai là 3042, viết lùi sang trái một cột rồi cộng hai tích riêng được 36504.\n\n**Bước 3.** Hai thừa số có tất cả ba chữ số ở phần thập phân (hai chữ số và một chữ số) nên ở tích đếm từ phải sang trái ba chữ số rồi đặt dấu phẩy.\n\n**Chú ý:** số $10,14$ có chữ số 0 ở hàng phần mười, không được bỏ chữ số này khi nhân.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}10,14\\\\ \\times\\ \\ 3,6\\\\ \\hline 6084\\\\ 3042\\phantom{0}\\\\ \\hline 36,504\\end{array}$\n\n$10,14\\times 3,6=36,504$"
+ },
+ {
+  "ma_cau": "T105000000407",
+  "loai": "trac_nghiem",
+  "de": "Chữ số 8 trong số thập phân $12,985$ có giá trị là:",
+  "lua_chon": [
+   "$8$",
+   "$\\dfrac{8}{10}$",
+   "$\\dfrac{8}{100}$",
+   "$\\dfrac{8}{1000}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của một chữ số phụ thuộc vào hàng mà chữ số đó đứng.\n\n**Bước 1.** Xác định các hàng của phần thập phân: sau dấu phẩy lần lượt là hàng phần mười, phần trăm, phần nghìn.\n\n**Bước 2.** Tìm vị trí của chữ số 8 trong số $12,985$ để biết nó đứng ở hàng nào.\n\n**Bước 3.** Viết giá trị của chữ số đó bằng phân số có tử số là chính chữ số ấy và mẫu số là đơn vị của hàng đó.\n\n**Chú ý:** chữ số đứng ngay sau dấu phẩy là chữ số 9 (hàng phần mười); chữ số 8 đứng thứ hai sau dấu phẩy nên không phải hàng phần mười.\n\n**Phần 2. Trình bày**\n\nChữ số 8 đứng ở hàng phần trăm nên có giá trị là $\\dfrac{8}{100}$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000412",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $54,56+39,282$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng các số thập phân thì đặt dấu phẩy thẳng cột, các chữ số cùng hàng thẳng nhau.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho dấu phẩy thẳng cột; số hạng nào ít chữ số thập phân hơn thì coi như thêm chữ số 0 ở cuối.\n\n**Bước 2.** Cộng như cộng các số tự nhiên, từ phải sang trái, nhớ sang hàng bên trái khi tổng từ 10 trở lên.\n\n**Bước 3.** Viết dấu phẩy ở tổng thẳng cột với các dấu phẩy ở hai số hạng.\n\n**Chú ý:** số $54,56$ có hai chữ số thập phân còn $39,282$ có ba chữ số, nên không được đặt thẳng theo chữ số cuối cùng.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}54,560\\\\ +\\ \\ 39,282\\\\ \\hline 93,842\\end{array}$\n\n$54,56+39,282=93,842$"
+ },
+ {
+  "ma_cau": "T105000000413",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $235,79-61,98$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ các số thập phân thì đặt dấu phẩy thẳng cột rồi trừ như số tự nhiên.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho dấu phẩy thẳng cột và các chữ số cùng hàng thẳng nhau.\n\n**Bước 2.** Trừ từ phải sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền trước.\n\n**Bước 3.** Viết dấu phẩy ở hiệu thẳng cột với các dấu phẩy ở trên.\n\n**Chú ý:** thử lại bằng phép cộng: hiệu cộng số trừ phải bằng số bị trừ.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}235,79\\\\ -\\ \\ 61,98\\\\ \\hline 173,81\\end{array}$\n\n$235,79-61,98=173,81$"
+ },
+ {
+  "ma_cau": "T105000000414",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $60,4\\times 3,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân số thập phân thì nhân như số tự nhiên rồi đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy.\n\n**Bước 1.** Bỏ qua dấu phẩy, nhân $604$ với $35$ như nhân hai số tự nhiên, gồm hai tích riêng.\n\n**Bước 2.** Đếm: thừa số thứ nhất có một chữ số ở phần thập phân, thừa số thứ hai cũng có một chữ số, tổng cộng hai chữ số.\n\n**Bước 3.** Từ phải sang trái, tách ở tích hai chữ số rồi đặt dấu phẩy; chữ số 0 ở cuối phần thập phân có thể bỏ đi.\n\n**Chú ý:** tích riêng thứ hai viết lùi sang trái một cột vì đang nhân với 3 chục.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}604\\\\ \\times\\ \\ 35\\\\ \\hline 3020\\\\ 1812\\phantom{0}\\\\ \\hline 21140\\end{array}$\n\n$60,4\\times 3,5=211,40=211,4$"
+ },
+ {
+  "ma_cau": "T105000000428",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$12,5\\times 2,5\\times 8\\times 4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tích có nhiều thừa số thì dùng tính chất giao hoán và kết hợp để ghép các thừa số thành tích tròn chục, tròn trăm.\n\n**Bước 1.** Nhận ra $12,5\\times 8$ cho tích tròn trăm và $2,5\\times 4$ cho tích tròn chục.\n\n**Bước 2.** Nhóm hai thừa số đó lại với nhau bằng tính chất kết hợp.\n\n**Bước 3.** Tính từng tích rồi nhân hai kết quả với nhau.\n\n**Phần 2. Trình bày**\n\n$12,5\\times 2,5\\times 8\\times 4$\n\n$=(12,5\\times 8)\\times(2,5\\times 4)$\n\n$=100\\times 10$\n\n$=1000$"
+ },
+ {
+  "ma_cau": "T105000000429",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$43,25\\times 25+74\\times 43,25+43,25$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả ba số hạng đều có thừa số $43,25$, nên đặt $43,25$ làm thừa số chung và cộng các thừa số còn lại.\n\n**Bước 1.** Nhận ra số hạng cuối $43,25$ chính là $43,25\\times 1$ để ba số hạng cùng có dạng tích.\n\n**Bước 2.** Áp dụng tính chất một số nhân với một tổng để đưa $43,25$ ra ngoài ngoặc.\n\n**Bước 3.** Cộng các số trong ngoặc được số tròn trăm rồi nhân với $43,25$.\n\n**Chú ý:** không được bỏ sót thừa số 1 ở số hạng cuối khi gộp vào ngoặc.\n\n**Phần 2. Trình bày**\n\n$43,25\\times 25+74\\times 43,25+43,25$\n\n$=43,25\\times 25+43,25\\times 74+43,25\\times 1$\n\n$=43,25\\times(25+74+1)$\n\n$=43,25\\times 100$\n\n$=4325$"
+ },
+ {
+  "ma_cau": "T105000000431",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$12,8\\times 3,6-3,6\\times 2,8$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích đều có thừa số chung $3,6$, nên dùng tính chất một số nhân với một hiệu theo chiều ngược lại.\n\n**Bước 1.** Nhận ra thừa số chung $3,6$ ở cả hai tích.\n\n**Bước 2.** Đưa $3,6$ ra ngoài và để hiệu hai thừa số còn lại trong ngoặc.\n\n**Bước 3.** Tính hiệu trong ngoặc được số tròn chục rồi nhân với $3,6$.\n\n**Phần 2. Trình bày**\n\n$12,8\\times 3,6-3,6\\times 2,8$\n\n$=3,6\\times 12,8-3,6\\times 2,8$\n\n$=3,6\\times(12,8-2,8)$\n\n$=3,6\\times 10$\n\n$=36$"
+ },
+ {
+  "ma_cau": "T105000000443",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $206,46+32,5\\times 6-2380:7$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức không có ngoặc, có cả cộng, trừ, nhân, chia: nhân chia trước, cộng trừ sau, từ trái sang phải.\n\n**Bước 1.** Tính các phép nhân và chia trước: $32,5\\times 6$ và $2380:7$.\n\n**Bước 2.** Thay kết quả vào biểu thức rồi làm các phép cộng, trừ lần lượt từ trái sang phải.\n\n**Bước 3.** Cộng $206,46$ với tích vừa tìm trước, sau đó mới trừ đi thương.\n\n**Chú ý:** không được lấy $206,46+32,5$ rồi mới nhân với 6.\n\n**Phần 2. Trình bày**\n\n$206,46+32,5\\times 6-2380:7$\n\n$=206,46+195-340$\n\n$=401,46-340$\n\n$=61,46$"
+ },
+ {
+  "ma_cau": "T105000000455",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$25,8\\times 2,2+25,8\\times 7,8$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích có chung thừa số 25,8 nên áp dụng tính chất một số nhân với một tổng để đặt thừa số chung ra ngoài.\n\n**Bước 1.** Nhận ra thừa số chung 25,8 ở cả hai tích rồi viết thành 25,8 nhân với tổng hai thừa số còn lại.\n\n**Bước 2.** Tính tổng trong ngoặc: hai thừa số $2,2$ và $7,8$ cộng lại được số tròn chục.\n\n**Bước 3.** Nhân 25,8 với kết quả trong ngoặc để được đáp số.\n\n**Chú ý:** nhân một số thập phân với 10 chỉ cần dịch dấu phẩy sang phải một chữ số.\n\n**Phần 2. Trình bày**\n\n$25,8\\times 2,2+25,8\\times 7,8$\n\n$=25,8\\times(2,2+7,8)$\n\n$=25,8\\times 10$\n\n$=258$"
+ },
+ {
+  "ma_cau": "T105000000458",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân \"Ba trăm hai mươi sáu phẩy một trăm linh hai\" được viết là:",
+  "lua_chon": [
+   "$306,201$",
+   "$306,102$",
+   "$326,201$",
+   "$326,102$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân thì viết phần nguyên, đặt dấu phẩy, rồi viết phần thập phân như một số tự nhiên.\n\n**Bước 1.** Viết phần nguyên: \"ba trăm hai mươi sáu\" gồm 3 trăm, 2 chục, 6 đơn vị nên phần nguyên là 326.\n\n**Bước 2.** Viết phần thập phân: \"một trăm linh hai\" là số 102, gồm ba chữ số.\n\n**Bước 3.** Ghép phần nguyên với phần thập phân bằng dấu phẩy rồi đối chiếu với các phương án.\n\n**Chú ý:** từ \"linh\" báo hiệu chữ số 0 ở hàng chục, nên \"một trăm linh hai\" là 102 chứ không phải 112 hay 12.\n\n**Phần 2. Trình bày**\n\nPhần nguyên là 326, phần thập phân là 102 nên số cần viết là $326,102$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000459",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số $498,2929$ đến hàng phần trăm ta được số:",
+  "lua_chon": [
+   "$500$",
+   "$498,29$",
+   "$498,3$",
+   "$498,293$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm tròn đến hàng phần trăm thì giữ lại hai chữ số ở phần thập phân và nhìn chữ số ngay bên phải để quyết định.\n\n**Bước 1.** Xác định hàng phần trăm là hàng thứ hai sau dấu phẩy, nên phần giữ lại là $498,29$.\n\n**Bước 2.** Nhìn chữ số ngay sau hàng phần trăm; chữ số đó bé hơn 5 thì giữ nguyên chữ số hàng phần trăm, từ 5 trở lên thì cộng thêm 1.\n\n**Bước 3.** Viết kết quả làm tròn rồi đối chiếu với các phương án.\n\n**Chú ý:** làm tròn đến hàng phần trăm thì kết quả phải có đúng hai chữ số sau dấu phẩy.\n\n**Phần 2. Trình bày**\n\nChữ số hàng phần trăm là 9, chữ số ngay sau nó là 2, bé hơn 5 nên giữ nguyên.\n\nLàm tròn $498,2929$ đến hàng phần trăm được $498,29$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000461",
+  "loai": "trac_nghiem",
+  "de": "Trong số thập phân $286,941$, giá trị của chữ số 8 gấp giá trị của chữ số 4 số lần là:",
+  "lua_chon": [
+   "20 000 lần",
+   "2 000 lần",
+   "200 lần",
+   "200 000 lần"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm giá trị của từng chữ số theo hàng của nó, rồi lấy giá trị lớn chia cho giá trị bé.\n\n**Bước 1.** Xác định hàng của chữ số 8: nó đứng ở hàng chục của phần nguyên nên có giá trị là 80.\n\n**Bước 2.** Xác định hàng của chữ số 4: nó đứng ở hàng phần trăm của phần thập phân nên có giá trị là $0,04$.\n\n**Bước 3.** Lấy giá trị của chữ số 8 chia cho giá trị của chữ số 4 để biết gấp bao nhiêu lần.\n\n**Chú ý:** chữ số 9 ở hàng phần mười, chữ số 4 ở hàng phần trăm, đừng nhầm hai hàng này.\n\n**Phần 2. Trình bày**\n\nChữ số 8 ở hàng chục nên có giá trị là 80.\n\nChữ số 4 ở hàng phần trăm nên có giá trị là $0,04$.\n\n$80:0,04=2000$\n\nVậy giá trị của chữ số 8 gấp giá trị của chữ số 4 là 2000 lần.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000464",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $526,12+280,93$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng số thập phân thì đặt các chữ số cùng hàng thẳng cột, dấu phẩy thẳng dấu phẩy, rồi cộng như số tự nhiên.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho dấu phẩy thẳng cột với dấu phẩy.\n\n**Bước 2.** Cộng từ phải sang trái; khi tổng một hàng từ 10 trở lên thì viết hàng đó và nhớ 1 sang hàng bên trái.\n\n**Bước 3.** Viết dấu phẩy ở kết quả thẳng cột với các dấu phẩy ở trên.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}526,12\\\\ +\\ \\ 280,93\\\\ \\hline 807,05\\end{array}$\n\n$526,12+280,93=807,05$"
+ },
+ {
+  "ma_cau": "T105000000465",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $608,16-105,72$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ số thập phân thì đặt dấu phẩy thẳng dấu phẩy, trừ từ phải sang trái, hàng nào không trừ được thì mượn 1 ở hàng bên trái.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho dấu phẩy thẳng cột với dấu phẩy.\n\n**Bước 2.** Trừ từ hàng phần trăm sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền trước.\n\n**Bước 3.** Viết dấu phẩy ở hiệu thẳng cột rồi đọc kết quả.\n\n**Chú ý:** thử lại bằng phép cộng: hiệu cộng số trừ phải bằng số bị trừ.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}608,16\\\\ -\\ \\ 105,72\\\\ \\hline 502,44\\end{array}$\n\n$608,16-105,72=502,44$"
+ },
+ {
+  "ma_cau": "T105000000466",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $481,26\\times 0,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân số thập phân thì nhân như số tự nhiên, rồi đếm xem ở hai thừa số có tất cả bao nhiêu chữ số ở phần thập phân để đặt dấu phẩy.\n\n**Bước 1.** Bỏ dấu phẩy, nhân $48126$ với 5 như phép nhân số tự nhiên.\n\n**Bước 2.** Đếm chữ số phần thập phân: thừa số $481,26$ có hai chữ số, thừa số $0,5$ có một chữ số, tất cả ba chữ số.\n\n**Bước 3.** Ở tích, dùng dấu phẩy tách ba chữ số kể từ phải sang trái.\n\n**Chú ý:** kết quả $240,630$ có thể bỏ chữ số 0 ở tận cùng phần thập phân, viết thành $240,63$.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}481,26\\\\ \\times\\ \\ 0,5\\\\ \\hline 240,630\\end{array}$\n\n$481,26\\times 0,5=240,63$"
+ },
+ {
+  "ma_cau": "T105000000468",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $195,4-397,8:17+23,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có cộng, trừ, chia mà không có ngoặc: làm phép chia trước, rồi cộng trừ từ trái sang phải.\n\n**Bước 1.** Nhận ra phép chia $397,8:17$ phải làm trước.\n\n**Bước 2.** Lấy $195,4$ trừ đi thương vừa tìm được.\n\n**Bước 3.** Cuối cùng cộng kết quả với $23,5$.\n\n**Chú ý:** không được trừ $195,4-397,8$ trước vì $397,8$ phải chia cho 17 trước.\n\n**Phần 2. Trình bày**\n\n$195,4-397,8:17+23,5$\n\n$=195,4-23,4+23,5$\n\n$=172+23,5$\n\n$=195,5$"
+ },
+ {
+  "ma_cau": "T105000000469",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $460,4:8+7,23-25,19$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có chia, cộng, trừ: làm phép chia trước, rồi cộng trừ từ trái sang phải.\n\n**Bước 1.** Làm phép chia $460,4:8$ trước vì phép chia được ưu tiên hơn phép cộng và phép trừ.\n\n**Bước 2.** Cộng thương vừa tìm được với $7,23$.\n\n**Bước 3.** Cuối cùng lấy kết quả đó trừ đi $25,19$ để ra giá trị biểu thức.\n\n**Chú ý:** khi chia số thập phân cho số tự nhiên, viết dấu phẩy ở thương ngay khi hạ chữ số đầu tiên của phần thập phân.\n\n**Phần 2. Trình bày**\n\n$460,4:8+7,23-25,19$\n\n$=57,55+7,23-25,19$\n\n$=64,78-25,19$\n\n$=39,59$"
+ }
+]

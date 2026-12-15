@@ -1,0 +1,80 @@
+[
+ {
+  "ma_cau": "T105000000053",
+  "tu": "NCD00228",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (khâu chính tổng–hiệu, tổng 92,1 và hiệu 0,9)"
+ },
+ {
+  "ma_cau": "T105000000059",
+  "tu": "NCD00232",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (đáy + chiều cao cho tổng – hiệu, giải tổng – hiệu trước)."
+ },
+ {
+  "ma_cau": "T105000000094",
+  "tu": "NCD00228",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (khâu chính tổng–hiệu sau khi đổ thêm)"
+ },
+ {
+  "ma_cau": "T105000000100",
+  "tu": "NCD00228",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (khâu chính tổng–hiệu, rồi mới trung bình)"
+ },
+ {
+  "ma_cau": "T105000000130",
+  "tu": "NCD00228",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (khâu chính tổng–hiệu, rồi tính giờ)"
+ },
+ {
+  "ma_cau": "T105000000152",
+  "tu": "NCD00228",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (khâu chính tổng–hiệu, rồi nhân theo 100 m²)"
+ },
+ {
+  "ma_cau": "T105000000237",
+  "tu": "NCD00232",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (đáy + chiều cao cho tổng – tỉ, giải sơ đồ trước)."
+ },
+ {
+  "ma_cau": "T105000000325",
+  "tu": "NCD00235",
+  "ve": "NCD00228",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00228 (ý c, d đổi tấn / kg trộn với diện tích, mục A ⇒ NDB02102)."
+ },
+ {
+  "ma_cau": "T105000000471",
+  "tu": "NCD00232",
+  "ve": "NCD00235",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00235 (diện tích khu đất hỏi kết quả theo héc-ta, mục A)."
+ },
+ {
+  "ma_cau": "T105000000513",
+  "tu": "NCD00232",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (tổng – hiệu hai đáy rồi đáy lớn gấp 4 lần chiều cao)."
+ },
+ {
+  "ma_cau": "T105000000818",
+  "tu": "NCD00232",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (đáy hình thang phải giải tổng – hiệu trước; C#1 chưa chốt)"
+ },
+ {
+  "ma_cau": "T105000000823",
+  "tu": "NCD00232",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (đáy hình thang phải giải tổng – hiệu trước; C#1 chưa chốt)"
+ },
+ {
+  "ma_cau": "T105100205095",
+  "tu": "NCD00235",
+  "ve": "NCD00229",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (tổng–hiệu là khâu chính, đổi 1 ha 500 m² chỉ là bước đầu)."
+ }
+]

@@ -1,0 +1,4052 @@
+[
+ {
+  "ma_cau": "T105000000005",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:34:23.557Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000018",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:34:23.557Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000029",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000031",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000037",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000038",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000042",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000043",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000044",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000045",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000050",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000051",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000052",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000053",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000054",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000055",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000059",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000060",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000061",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000062",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:17:44.767Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000068",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000071",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:34:23.557Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000072",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000073",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000075",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000079",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000081",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000082",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000083",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000087",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000092",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000093",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000094",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000095",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000098",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000099",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000100",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T1050000001000",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-15T10:27:39.654Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001001",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-15T10:27:40.308Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001002",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-15T10:27:40.836Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001003",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-15T10:27:41.328Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001004",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-15T10:27:58.358Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001005",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-15T10:27:58.923Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001006",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-15T10:27:59.341Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001007",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-15T10:27:59.765Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001008",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-15T10:28:00.228Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000102",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000103",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000104",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000105",
+  "dang_bai_id": "NDB02109",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000109",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000111",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000114",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000116",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000117",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:23.915Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000118",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000120",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:33:44.622Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000125",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000126",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000127",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000130",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T1050000001301",
+  "dang_bai_id": "NDB02099",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-17T12:33:39.885Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000131",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000137",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000138",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000141",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000142",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000144",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000145",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000146",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000151",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000152",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000154",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000156",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T1050000001585",
+  "dang_bai_id": "NDB02099",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-18T18:14:05.189Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000159",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T1050000001590",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-18T18:16:06.962Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000160",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T1050000001601",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-18T18:17:38.406Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T1050000001602",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-18T18:17:38.406Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000161",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T1050000001614",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-18T18:20:37.601Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001616",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-18T18:23:25.925Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001617",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-18T18:23:25.925Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000164",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000165",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T1050000001655",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-18T18:33:15.887Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T1050000001656",
+  "dang_bai_id": "NDB02102",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-18T18:33:15.887Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000166",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:18:59.536Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T1050000001664",
+  "dang_bai_id": "NDB02102",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-18T18:34:31.671Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000168",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:19:40.515Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000174",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-09T09:52:08.478Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000184",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:19:40.515Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000187",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:19:40.515Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000189",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:19:40.515Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000199",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:19:40.515Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000200",
+  "dang_bai_id": "NDB02099",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:19:40.515Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000205",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:19:40.515Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000215",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:19:40.515Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000216",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:19:40.515Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000218",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000221",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000222",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000223",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000232",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000237",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000238",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000239",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000240",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000247",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000248",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000250",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000256",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000260",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000261",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000265",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:20:41.382Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000269",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000270",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000274",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000276",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000280",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000281",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000282",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000289",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000292",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000293",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000295",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000296",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000297",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000302",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000304",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000305",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000307",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000308",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:34:23.557Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000310",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:17.568Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000320",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:48.956Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000325",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:33:44.622Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000344",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:48.956Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000348",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:48.956Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000349",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:48.956Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000350",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:48.956Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000356",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:48.956Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000357",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:21:48.956Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000372",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000377",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000379",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000380",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-09T09:52:08.478Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000388",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000392",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000395",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000396",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000398",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000399",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000400",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000402",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-09T09:52:08.478Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000406",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000407",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000410",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000412",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000413",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000414",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:22:21.244Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000420",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000428",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000429",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000431",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000440",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000443",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000446",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000455",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000458",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000459",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000461",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000463",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000464",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000465",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000466",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:00.979Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000468",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000469",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000471",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000472",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000476",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000478",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000486",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000489",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000490",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000492",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000493",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000494",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000495",
+  "dang_bai_id": "NDB02109",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000497",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000498",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000500",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000504",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000505",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000506",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000507",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000508",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000510",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-09T09:52:08.478Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000512",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000513",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000514",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000517",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:23:32.694Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000518",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000519",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000520",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000521",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000522",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000527",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000530",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:34:23.557Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000531",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000532",
+  "dang_bai_id": "NDB02109",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-09T09:52:08.478Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000536",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000541",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000544",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000547",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000548",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000549",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000561",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000564",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000565",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:04.880Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000576",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000577",
+  "dang_bai_id": "NDB02111",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000582",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000584",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000593",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000595",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000596",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000604",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000605",
+  "dang_bai_id": "NDB02110",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000608",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000609",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000612",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000615",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000616",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000617",
+  "dang_bai_id": "NDB02108",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:33.379Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000619",
+  "dang_bai_id": "NDB02115",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T08:24:41.768Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000623",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:36:23.857Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000626",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:37:16.593Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000627",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:37:16.593Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000628",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:37:19.204Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000630",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:37:58.794Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000634",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000636",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:52:40.985Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000637",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:52:43.311Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000638",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000639",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000640",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:53:24.843Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000641",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:53:24.843Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000642",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:53:24.843Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000643",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:56:21.323Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000644",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:57:47.647Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000645",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:58:19.133Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000649",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000651",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:59:04.575Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000652",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:59:04.575Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000656",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:59:16.746Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000657",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000658",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:59:19.270Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000663",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:59:42.867Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000665",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000666",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000667",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000668",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:59:59.539Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000669",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T10:59:59.539Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000671",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:00:06.627Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000674",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:00:20.007Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000675",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:00:21.825Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000676",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-09T09:52:25.530Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000679",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:00:28.369Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000680",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:00:28.369Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000683",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:00:33.446Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000684",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:00:44.385Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000685",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000686",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:02.694Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000687",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:09.250Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000691",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:15.934Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000692",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:21.514Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000693",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:23.198Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000694",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:23.198Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000695",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:23.951Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000696",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:24.816Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000697",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:38.745Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000698",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:40.498Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000701",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:49.819Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000702",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:01:49.808Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000704",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:02:01.778Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000705",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:02:01.372Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000708",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:02:06.251Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000709",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000711",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:02:15.065Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000712",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:02:16.615Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000715",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000716",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000718",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000719",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000720",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:02:35.716Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000721",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:02:37.965Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000722",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000723",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000725",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:02:44.704Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000726",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:02:44.990Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000727",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000730",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:02:58.399Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000733",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000734",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:06:43.984Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000735",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:06:52.423Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000736",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:06:54.256Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000737",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:06:56.407Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000738",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000739",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:01.194Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000740",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:03.979Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000741",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:08.670Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000742",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000743",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:12.057Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000745",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:19.946Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000746",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:25.315Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000747",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:26.430Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000748",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:26.907Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000749",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000751",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:36.363Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000752",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000754",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000755",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:48.783Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000756",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:49.337Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000757",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:50.390Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000758",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:07:52.324Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000760",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:03.510Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000761",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:06.579Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000762",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000763",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000764",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:09.771Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000765",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000766",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:19.606Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000767",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-09T09:52:25.530Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000768",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:22.713Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000769",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000770",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:29.900Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000771",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:30.914Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000772",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:31.430Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000773",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000774",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:39.825Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000775",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:43.281Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000776",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:43.216Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000777",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:54.476Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000778",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:55.873Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000779",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:55.873Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000780",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:08:57.124Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000781",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000782",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:11.491Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000783",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:11.491Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000784",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:12.029Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000786",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:26.517Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000787",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:30.969Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000788",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:36.192Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000789",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:40.147Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000790",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:45.436Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000791",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:49.617Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000792",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:49.617Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000793",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:53.980Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000794",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:09:59.277Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000795",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:26:48.193Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000797",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:10:15.178Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000798",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:10:26.853Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000799",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:10:26.853Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000800",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000801",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:10:41.894Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000802",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:10:41.894Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000804",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:10:54.425Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000805",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:10:57.013Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000806",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:10:57.013Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000807",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:11:06.021Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000808",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:11:16.458Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000809",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000810",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:11:16.924Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000811",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:11:28.682Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000813",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:11:39.270Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000814",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:34:23.557Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000816",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:11:51.903Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000817",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-06T11:11:51.903Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000818",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000819",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000820",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:34:23.557Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000821",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000823",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000824",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000828",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T04:57:40.090Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000831",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T04:58:03.545Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000842",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T04:59:50.390Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000843",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:00:03.390Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000846",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:00:24.530Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000857",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:02:09.538Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000858",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:02:09.538Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000862",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:02:51.100Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000865",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:34:23.557Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000867",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:03:29.076Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000868",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:03:47.762Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000874",
+  "dang_bai_id": "NDB02106",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:04:25.697Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000875",
+  "dang_bai_id": "NDB02100",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:04:25.697Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000878",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:34:23.557Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105000000880",
+  "dang_bai_id": "NDB02104",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:05:13.147Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000882",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:05:32.787Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000883",
+  "dang_bai_id": "NDB02107",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-07T05:05:32.787Z",
+  "kho": "dai",
+  "cd": "NCD00228"
+ },
+ {
+  "ma_cau": "T105000000888",
+  "dang_bai_id": "NDB02149",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-09T15:28:33.527Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000889",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-09T15:29:16.497Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000890",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-09T15:29:20.352Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000893",
+  "dang_bai_id": "NDB02152",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000894",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T11:27:19.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000902",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T10:39:39.269Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000903",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T10:39:39.269Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000904",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T10:40:15.293Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000905",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T10:40:25.498Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000906",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T10:40:36.643Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000907",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T10:40:52.951Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000908",
+  "dang_bai_id": "NDB02151",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-10T10:41:14.645Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000914",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000915",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000916",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000926",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000927",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000928",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000929",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000930",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000931",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000932",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:17:12.245Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000949",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:32:49.765Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000950",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:33:19.995Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000951",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:33:19.995Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000952",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:33:19.995Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000953",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:33:41.699Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000954",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:33:41.699Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000955",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:33:41.699Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000956",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:34:03.297Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000957",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:34:03.297Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000958",
+  "dang_bai_id": "NDB02147",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-12T10:34:03.297Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000959",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-13T09:18:51.649Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000960",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-13T09:19:05.056Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000961",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-13T09:19:08.000Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000962",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-13T09:19:25.624Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000963",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-13T09:19:28.528Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000964",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-13T09:19:47.816Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000965",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-13T09:20:08.305Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000966",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-13T09:20:41.435Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000967",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-13T09:20:46.080Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000968",
+  "dang_bai_id": "NDB02146",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-13T09:20:56.945Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105000000999",
+  "dang_bai_id": "NDB02148",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-15T10:27:25.057Z",
+  "kho": "dai",
+  "cd": "NCD00232"
+ },
+ {
+  "ma_cau": "T105100205030",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:33:44.622Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105100205042",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:33:44.622Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105100205048",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:33:44.622Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105100205095",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:33:44.622Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ },
+ {
+  "ma_cau": "T105110103018",
+  "dang_bai_id": "NDB02141",
+  "nguon": "ai",
+  "actor": "4d2bbcfe-6886-4f82-8541-480c8d87b4ec",
+  "at": "2026-11-14T03:33:44.622Z",
+  "kho": "dai",
+  "cd": "NCD00235"
+ }
+]

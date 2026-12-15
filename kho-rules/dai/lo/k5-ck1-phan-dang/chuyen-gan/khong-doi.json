@@ -1,0 +1,1433 @@
+[
+ {
+  "ma_cau": "T105000000018",
+  "cu": "NDB02141",
+  "tram": "NDB02141",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Tính diện tích sân HCN rồi ra ha; (c) C#2 chưa chốt, không khớp dạng tách nào."
+ },
+ {
+  "ma_cau": "T105000000050",
+  "cu": "NDB02147",
+  "tram": "NDB02147",
+  "tram_chac": "vua",
+  "tram_2": "NDB04354",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Tam giác, chiều cao lấy bằng phép trừ; không khớp dạng tách nào; (c) C#1 chưa chốt."
+ },
+ {
+  "ma_cau": "T105000000053",
+  "cu": "NDB02115",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (khâu chính tổng–hiệu, tổng 92,1 và hiệu 0,9)"
+ },
+ {
+  "ma_cau": "T105000000059",
+  "cu": "NDB02147",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (đáy + chiều cao cho tổng – hiệu, giải tổng – hiệu trước)."
+ },
+ {
+  "ma_cau": "T105000000068",
+  "cu": "NDB02115",
+  "tram": "NDB02115",
+  "tram_chac": "vua",
+  "tram_2": "NDB04339",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Lời văn hai bước nhân rồi cộng, đổi kg sang tạ; không khớp rõ dạng tách nào"
+ },
+ {
+  "ma_cau": "T105000000081",
+  "cu": "NDB02115",
+  "tram": "NDB02115",
+  "tram_chac": "vua",
+  "tram_2": "NDB04338",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Lời văn đổi tạ ra tấn, hơn kém rồi nhân diện tích; không khớp rõ dạng tách"
+ },
+ {
+  "ma_cau": "T105000000094",
+  "cu": "NDB02115",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (khâu chính tổng–hiệu sau khi đổ thêm)"
+ },
+ {
+  "ma_cau": "T105000000100",
+  "cu": "NDB02115",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (khâu chính tổng–hiệu, rồi mới trung bình)"
+ },
+ {
+  "ma_cau": "T105000000120",
+  "cu": "NDB02141",
+  "tram": "NDB04370",
+  "tram_chac": "vua",
+  "tram_2": "NDB04371",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(f) Ý a, b hai đơn vị (04370), ý c, d một đơn vị (04371)."
+ },
+ {
+  "ma_cau": "T105000000130",
+  "cu": "NDB02115",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (khâu chính tổng–hiệu, rồi tính giờ)"
+ },
+ {
+  "ma_cau": "T105000000137",
+  "cu": "NDB02115",
+  "tram": "NDB04334",
+  "tram_chac": "vua",
+  "tram_2": "NDB04336",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Rút về đơn vị tìm giá 1 kg mỗi ngày rồi hiệu; thiếu chữ cùng loại / cứ"
+ },
+ {
+  "ma_cau": "T105000000151",
+  "cu": "NDB02147",
+  "tram": "NDB04352",
+  "tram_chac": "vua",
+  "tram_2": "NDB04353",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Tam giác, chia ba mảnh rồi đổi dm² sang cm²; (b) nghiêng bước sau hay đổi đơn vị."
+ },
+ {
+  "ma_cau": "T105000000152",
+  "cu": "NDB02115",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (khâu chính tổng–hiệu, rồi nhân theo 100 m²)"
+ },
+ {
+  "ma_cau": "T1050000001590",
+  "cu": "NDB02115",
+  "tram": "NDB04338",
+  "tram_chac": "vua",
+  "tram_2": "NDB02115",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hai bước cộng rồi trừ phần chồng; chưa rõ có thuộc kiểu hơn kém / còn lại."
+ },
+ {
+  "ma_cau": "T1050000001601",
+  "cu": "NDB02115",
+  "tram": "NDB02115",
+  "tram_chac": "vua",
+  "tram_2": "NDB04338",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Lời văn số thập phân nhiều bước có chia dư, không khớp dạng tách nào nên giữ dạng cũ."
+ },
+ {
+  "ma_cau": "T1050000001602",
+  "cu": "NDB02110",
+  "tram": "NDB04330",
+  "tram_chac": "vua",
+  "tram_2": "NDB04328",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Tính 4:0,5×2,5 không ngoặc rồi chọn biểu thức bằng; phương án có ngoặc nên phân vân."
+ },
+ {
+  "ma_cau": "T1050000001614",
+  "cu": "NDB02149",
+  "tram": "NDB04342",
+  "tram_chac": "vua",
+  "tram_2": "NDB04361",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(f) hai ý khác loại: ý a hình thang đáy gián tiếp, ý b HCN trừ hình thang."
+ },
+ {
+  "ma_cau": "T1050000001617",
+  "cu": "NDB02151",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB04348",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(f) hai ý khác dạng: ý a chu vi tròn, ý b hình vuông trừ hình tròn."
+ },
+ {
+  "ma_cau": "T1050000001656",
+  "cu": "NDB02102",
+  "tram": "NDB04366",
+  "tram_chac": "vua",
+  "tram_2": "NDB04365",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Bốn ý số đo: ba ý một đơn vị, một ý hai đơn vị; ý rải hai dạng."
+ },
+ {
+  "ma_cau": "T105000000166",
+  "cu": "NDB02151",
+  "tram": "NDB04346",
+  "tram_chac": "vua",
+  "tram_2": "NDB04361",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Diện tích hình tròn rồi trừ thành bồn; ranh giới bước sau với phần còn lại."
+ },
+ {
+  "ma_cau": "T1050000001664",
+  "cu": "NDB02102",
+  "tram": "NDB04366",
+  "tram_chac": "vua",
+  "tram_2": "NDB04365",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hai ý đổi một đơn vị, một ý hai đơn vị; ý rải hai dạng."
+ },
+ {
+  "ma_cau": "T105000000174",
+  "cu": "NDB02100",
+  "tram": "NDB04379",
+  "tram_chac": "vua",
+  "tram_2": "NDB02093",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hai ý đọc số thập phân, hai ý đọc hỗn số; hoà nên chọn dạng sau."
+ },
+ {
+  "ma_cau": "T105000000200",
+  "cu": "NDB02099",
+  "tram": "NDB02099",
+  "tram_chac": "vua",
+  "tram_2": "NDB04382",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Số thập phân bằng nhau (thêm bớt 0) không khớp dạng tách nào nên giữ dạng cũ."
+ },
+ {
+  "ma_cau": "T105000000205",
+  "cu": "NDB02106",
+  "tram": "NDB04377",
+  "tram_chac": "vua",
+  "tram_2": "NDB02106",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Cho số, ghi chữ số ở từng hàng (chiều ngược 'chữ số thuộc hàng nào'); đề bảng thiếu nội dung."
+ },
+ {
+  "ma_cau": "T105000000215",
+  "cu": "NDB02100",
+  "tram": "NDB04379",
+  "tram_chac": "vua",
+  "tram_2": "NDB02100",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Đọc số đo thể tích m³; đọc số thập phân nhưng kèm đơn vị, nghi thuộc NCD00235."
+ },
+ {
+  "ma_cau": "T105000000232",
+  "cu": "NDB02106",
+  "tram": "NDB04377",
+  "tram_chac": "vua",
+  "tram_2": "NDB04378",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Cho số, chọn cấu tạo theo hàng; không khớp rõ một dạng tách của 02106."
+ },
+ {
+  "ma_cau": "T105000000237",
+  "cu": "NDB02147",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (đáy + chiều cao cho tổng – tỉ, giải sơ đồ trước)."
+ },
+ {
+  "ma_cau": "T105000000247",
+  "cu": "NDB02106",
+  "tram": "NDB04377",
+  "tram_chac": "vua",
+  "tram_2": "NDB04378",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Cho số, chọn cấu tạo theo hàng; không khớp rõ một dạng tách của 02106."
+ },
+ {
+  "ma_cau": "T105000000260",
+  "cu": "NDB02100",
+  "tram": "NDB04380",
+  "tram_chac": "vua",
+  "tram_2": "NDB02100",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Viết số đo thể tích dm³ từ lời đọc; kèm đơn vị nên nghi thuộc NCD00235."
+ },
+ {
+  "ma_cau": "T105000000274",
+  "cu": "NDB02100",
+  "tram": "NDB04379",
+  "tram_chac": "vua",
+  "tram_2": "NDB02100",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Đọc số đo thể tích cm³; đọc số thập phân kèm đơn vị, nghi thuộc NCD00235."
+ },
+ {
+  "ma_cau": "T105000000302",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105000000307",
+  "cu": "NDB02106",
+  "tram": "NDB04376",
+  "tram_chac": "vua",
+  "tram_2": "NDB04378",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Tìm số hạng hàng phần trăm khi viết thành tổng các hàng; nghiêng giá trị chữ số."
+ },
+ {
+  "ma_cau": "T105000000308",
+  "cu": "NDB02141",
+  "tram": "NDB02141",
+  "tram_chac": "vua",
+  "tram_2": "NDB04368",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Trừ diện tích vườn quốc gia rồi đổi ha sang km²; không rõ có thuộc dạng tách tính 04368."
+ },
+ {
+  "ma_cau": "T105000000310",
+  "cu": "NDB02104",
+  "tram": "NDB04374",
+  "tram_chac": "vua",
+  "tram_2": "NDB04373",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Bảng làm tròn nhiều mức; (e) đề không có số, chỉ lời giải; lẫn hai dạng."
+ },
+ {
+  "ma_cau": "T105000000325",
+  "cu": "NDB02141",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00228 (ý c, d đổi tấn / kg trộn với diện tích, mục A ⇒ NDB02102)."
+ },
+ {
+  "ma_cau": "T105000000349",
+  "cu": "NDB02100",
+  "tram": "NDB04379",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Đọc số thập phân nhưng kèm đơn vị thể tích dm³, có thể thuộc NCD00235; không dạng nào nêu số đo."
+ },
+ {
+  "ma_cau": "T105000000377",
+  "cu": "NDB02100",
+  "tram": "NDB04379",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Đọc số thập phân kèm đơn vị thể tích cm³, có thể thuộc NCD00235; không dạng nào nêu số đo."
+ },
+ {
+  "ma_cau": "T105000000380",
+  "cu": "NDB02151",
+  "tram": "NDB04344",
+  "tram_chac": "vua",
+  "tram_2": "NDB02151",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Bánh xe lăn n vòng nhưng không tính chu vi, chỉ so tỉ lệ số vòng; ranh giới mơ hồ."
+ },
+ {
+  "ma_cau": "T105000000392",
+  "cu": "NDB02106",
+  "tram": "NDB04377",
+  "tram_chac": "vua",
+  "tram_2": "NDB04378",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Cho số, chọn cấu tạo từng hàng: đảo chiều của 04378, chưa dạng nào nêu đúng."
+ },
+ {
+  "ma_cau": "T105000000396",
+  "cu": "NDB02115",
+  "tram": "NDB04338",
+  "tram_chac": "vua",
+  "tram_2": "NDB04366",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hơn kém hai bước hỏi tổng, nhưng còn bước đổi kg sang yến, có thể thuộc dạng đổi đơn vị."
+ },
+ {
+  "ma_cau": "T105000000402",
+  "cu": "NDB02106",
+  "tram": "NDB04381",
+  "tram_chac": "vua",
+  "tram_2": "NDB04379",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Bài nhiều ý rải bốn dạng, mỗi dạng một ý; hoà nên lấy dạng đứng sau trong bản đồ."
+ },
+ {
+  "ma_cau": "T105000000406",
+  "cu": "NDB02100",
+  "tram": "NDB04379",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Đọc số thập phân kèm đơn vị thể tích cm³, có thể thuộc NCD00235; không dạng nào nêu số đo."
+ },
+ {
+  "ma_cau": "T105000000420",
+  "cu": "NDB02100",
+  "tram": "NDB04380",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Viết số từ cách đọc nhưng kèm đơn vị thể tích cm³, có thể thuộc NCD00235; không dạng nào nêu số đo."
+ },
+ {
+  "ma_cau": "T105000000440",
+  "cu": "NDB02100",
+  "tram": "NDB04380",
+  "tram_chac": "vua",
+  "tram_2": "NDB04379",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Bảng hai ý viết từ lời đọc, hai ý đọc số, hoà; thêm đơn vị thể tích có thể thuộc NCD00235."
+ },
+ {
+  "ma_cau": "T105000000446",
+  "cu": "NDB02100",
+  "tram": "NDB04379",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Đọc số thập phân kèm đơn vị thể tích cm³, có thể thuộc NCD00235; không dạng nào nêu số đo."
+ },
+ {
+  "ma_cau": "T105000000471",
+  "cu": "NDB02149",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00235 (diện tích khu đất hỏi kết quả theo héc-ta, mục A)."
+ },
+ {
+  "ma_cau": "T105000000490",
+  "cu": "NDB02147",
+  "tram": "NDB02147",
+  "tram_chac": "vua",
+  "tram_2": "NDB04354",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Tam giác, đáy gấp 3 lần chiều cao; không khớp dạng tách nào; (c) C#1 chưa chốt."
+ },
+ {
+  "ma_cau": "T105000000498",
+  "cu": "NDB02151",
+  "tram": "NDB04345",
+  "tram_chac": "vua",
+  "tram_2": "NDB04346",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Chạy một vòng hồ nửa tròn = nửa chu vi + đường kính; nghi mục A quãng đường."
+ },
+ {
+  "ma_cau": "T105000000505",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "[kiểm mù: NDB04361 vừa] Biển báo tròn trừ hình chữ nhật ở giữa (lời văn)."
+ },
+ {
+  "ma_cau": "T105000000510",
+  "cu": "NDB02106",
+  "tram": "NDB04379",
+  "tram_chac": "vua",
+  "tram_2": "NDB04376",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Nhiều ý rải 4 dạng (04376, 04379, 02098, 02101); hoà ý ⇒ dạng sau."
+ },
+ {
+  "ma_cau": "T105000000513",
+  "cu": "NDB02149",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (tổng – hiệu hai đáy rồi đáy lớn gấp 4 lần chiều cao)."
+ },
+ {
+  "ma_cau": "T105000000518",
+  "cu": "NDB02115",
+  "tram": "NDB04338",
+  "tram_chac": "vua",
+  "tram_2": "NDB02115",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Lời văn hơn kém rồi hỏi tổng nhưng có nhân 1,5 lần; chưa khớp rõ dạng tách nào."
+ },
+ {
+  "ma_cau": "T105000000527",
+  "cu": "NDB02151",
+  "tram": "NDB04349",
+  "tram_chac": "vua",
+  "tram_2": "NDB04346",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Diện tích hình tròn, đổi mm rồi chia 8 miếng; nghi bước sau."
+ },
+ {
+  "ma_cau": "T105000000532",
+  "cu": "NDB02109",
+  "tram": "NDB04321",
+  "tram_chac": "vua",
+  "tram_2": "NDB04320",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Chọn phép tính nhỏ nhất; phương án đúng B là STN trừ STP, phương án trộn cộng trừ nhân chia."
+ },
+ {
+  "ma_cau": "T105000000561",
+  "cu": "NDB02100",
+  "tram": "NDB04380",
+  "tram_chac": "vua",
+  "tram_2": "NDB04379",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Bảng đọc/viết số đo thể tích: 2 ý viết từ cách đọc, 2 ý đọc; đơn vị thể tích có thể sang NCD00235; có hình bảng."
+ },
+ {
+  "ma_cau": "T105000000582",
+  "cu": "NDB02100",
+  "tram": "NDB04379",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Đọc số thập phân kèm đơn vị cm³; đơn vị thể tích có thể thuộc NCD00235, nên chưa chắc."
+ },
+ {
+  "ma_cau": "T105000000593",
+  "cu": "NDB02151",
+  "tram": "NDB04346",
+  "tram_chac": "vua",
+  "tram_2": "NDB04348",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Chu vi vòng dây rồi trừ phần dây thừa; nghi bước sau hay chỉ chu vi."
+ },
+ {
+  "ma_cau": "T105000000595",
+  "cu": "NDB02106",
+  "tram": "NDB04377",
+  "tram_chac": "vua",
+  "tram_2": "NDB04378",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Số cho sẵn, chọn cấu tạo theo hàng; không khớp rõ dạng tách nào."
+ },
+ {
+  "ma_cau": "T105000000628",
+  "cu": "NDB02148",
+  "tram": "NDB04360",
+  "tram_chac": "vua",
+  "tram_2": "NDB02148",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Nhận diện hình thang vuông bằng ê ke; dạng tách chỉ nói 'hình nào là hình thang'; phụ thuộc hình."
+ },
+ {
+  "ma_cau": "T105000000634",
+  "cu": "NDB02148",
+  "tram": "NDB02148",
+  "tram_chac": "vua",
+  "tram_2": "NDB04360",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Vẽ hình thang trên lưới; không dạng tách nào nói về vẽ."
+ },
+ {
+  "ma_cau": "T105000000636",
+  "cu": "NDB02148",
+  "tram": "NDB02148",
+  "tram_chac": "vua",
+  "tram_2": "NDB04360",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Vẽ thêm đoạn để được hình thang, kiểm cạnh song song; phụ thuộc hình."
+ },
+ {
+  "ma_cau": "T105000000637",
+  "cu": "NDB02148",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T105000000638",
+  "cu": "NDB02148",
+  "tram": "NDB02148",
+  "tram_chac": "vua",
+  "tram_2": "NDB04360",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Vẽ hình thang trên giấy ô vuông; không dạng tách nào nói về vẽ."
+ },
+ {
+  "ma_cau": "T105000000639",
+  "cu": "NDB02149",
+  "tram": "NDB04343",
+  "tram_chac": "vua",
+  "tram_2": "NDB04341",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hình thang đủ số đo rồi nhân 6 bàn; số đo dựa 'hình 1'; nghi bước sau."
+ },
+ {
+  "ma_cau": "T105000000640",
+  "cu": "NDB02149",
+  "tram": "NDB04341",
+  "tram_chac": "vua",
+  "tram_2": "NDB04343",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) số đo 13 m, 7 m, 2 m chỉ có trên bản vẽ, đề không tả."
+ },
+ {
+  "ma_cau": "T105000000642",
+  "cu": "NDB02149",
+  "tram": "NDB04343",
+  "tram_chac": "vua",
+  "tram_2": "NDB04342",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Cho đủ hai đáy, chiều cao dm khác cm; nghi đổi đơn vị."
+ },
+ {
+  "ma_cau": "T105000000643",
+  "cu": "NDB02151",
+  "tram": "NDB04348",
+  "tram_chac": "vua",
+  "tram_2": "NDB04347",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "So tỉ số chu vi hai hình tròn từ bán kính; không hỏi thẳng chu vi."
+ },
+ {
+  "ma_cau": "T105000000644",
+  "cu": "NDB02147",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": "NDB04354",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Tam giác trên lưới ô, đếm ô nhân 2,5 cm; (d) dạng 03617 có ⚠."
+ },
+ {
+  "ma_cau": "T105000000651",
+  "cu": "NDB02152",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": "NDB04362",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "(c)(d) 03617 có ⚠; hình ghép trên lưới đếm ô"
+ },
+ {
+  "ma_cau": "T105000000657",
+  "cu": "NDB02149",
+  "tram": "NDB04341",
+  "tram_chac": "vua",
+  "tram_2": "NDB04340",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) đề không ghi số đo, phụ thuộc hình 1; còn nhân 6 lần"
+ },
+ {
+  "ma_cau": "T105000000658",
+  "cu": "NDB02147",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": "NDB04354",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "(d) 03617 có ⚠; ba tam giác trên lưới đếm ô"
+ },
+ {
+  "ma_cau": "T105000000665",
+  "cu": "NDB02149",
+  "tram": "NDB04341",
+  "tram_chac": "vua",
+  "tram_2": "NDB04362",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) số đo chỉ có trên hình vẽ; có thể tách lúa + ngô"
+ },
+ {
+  "ma_cau": "T105000000667",
+  "cu": "NDB02147",
+  "tram": "NDB04350",
+  "tram_chac": "vua",
+  "tram_2": "NDB03603",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Tam giác trong HCN nhưng hỏi tính chất không đổi, không tính số"
+ },
+ {
+  "ma_cau": "T105000000669",
+  "cu": "NDB02151",
+  "tram": "NDB04348",
+  "tram_chac": "vua",
+  "tram_2": "NDB04346",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Chu vi hình tròn cộng 15 cm chồng; bán kính đọc từ hình, không khớp rõ dạng tách"
+ },
+ {
+  "ma_cau": "T105000000671",
+  "cu": "NDB02149",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": "NDB04341",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "(d) 03617 có ⚠; hình thang trên lưới đếm ô"
+ },
+ {
+  "ma_cau": "T105000000674",
+  "cu": "NDB02149",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": "NDB04341",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "(d) 03617 có ⚠; hình thang trên lưới, đổi ô sang cm"
+ },
+ {
+  "ma_cau": "T105000000675",
+  "cu": "NDB02151",
+  "tram": "NDB04348",
+  "tram_chac": "vua",
+  "tram_2": "NDB04392",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "So sánh chu vi vuông, HCN, tròn; không có dạng chu vi hình khác, nghiêng phần hình tròn"
+ },
+ {
+  "ma_cau": "T105000000676",
+  "cu": "NDB02151",
+  "tram": "NDB04348",
+  "tram_chac": "vua",
+  "tram_2": "NDB04346",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Dây thép = chu vi hình tròn + hai thanh, hỏi đúng sai biểu thức"
+ },
+ {
+  "ma_cau": "T105000000680",
+  "cu": "NDB02149",
+  "tram": "NDB04343",
+  "tram_chac": "vua",
+  "tram_2": "NDB02149",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hai đáy cm, chiều cao dm phải đổi; không có dạng tách riêng cho hình thang"
+ },
+ {
+  "ma_cau": "T105000000684",
+  "cu": "NDB02151",
+  "tram": "NDB04346",
+  "tram_chac": "vua",
+  "tram_2": "NDB04348",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Chu vi gốc cây ×3 vòng rồi cộng đoạn thừa, đổi dm sang m"
+ },
+ {
+  "ma_cau": "T105000000685",
+  "cu": "NDB02151",
+  "tram": "NDB04345",
+  "tram_chac": "vua",
+  "tram_2": "NDB04348",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(c) độ dài đường ghép từ nửa đường tròn là C#4 chưa chốt"
+ },
+ {
+  "ma_cau": "T105000000697",
+  "cu": "NDB02149",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": "NDB04341",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "(d) 03617 có ⚠; ba hình thang trên lưới so sánh diện tích"
+ },
+ {
+  "ma_cau": "T105000000702",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB03616",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(c) hình vuông khoét hình tròn; ranh giới 02152/03616 C#5 chưa chốt"
+ },
+ {
+  "ma_cau": "T105000000704",
+  "cu": "NDB02149",
+  "tram": "NDB04343",
+  "tram_chac": "vua",
+  "tram_2": "NDB04341",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hình thang trong hình vuông, đáy phải tự xác định theo hình"
+ },
+ {
+  "ma_cau": "T105000000708",
+  "cu": "NDB02146",
+  "tram": "NDB04357",
+  "tram_chac": "vua",
+  "tram_2": "NDB04355",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) đề phụ thuộc hình, không tả; loại tam giác nhận từ hình"
+ },
+ {
+  "ma_cau": "T105000000711",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "[kiểm mù: NDB04361 vừa] Hình tròn lớn trừ miệng giếng, phần còn lại"
+ },
+ {
+  "ma_cau": "T105000000712",
+  "cu": "NDB02147",
+  "tram": "NDB03603",
+  "tram_chac": "vua",
+  "tram_2": "NDB04350",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Hai tam giác chung chiều cao so diện tích, không phải chia tam giác; (c) C#3"
+ },
+ {
+  "ma_cau": "T105000000718",
+  "cu": "NDB02151",
+  "tram": "NDB04349",
+  "tram_chac": "vua",
+  "tram_2": "NDB04351",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Nhiều ý: tam giác vuông, hình thang, hình tròn khác loại"
+ },
+ {
+  "ma_cau": "T105000000722",
+  "cu": "NDB02151",
+  "tram": "NDB04348",
+  "tram_chac": "vua",
+  "tram_2": "NDB04345",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Nhiều ý chu vi hình tròn, đường kính từ hình; phụ thuộc hình"
+ },
+ {
+  "ma_cau": "T105000000726",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB04362",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hình thang khoét nửa hình tròn rồi cộng tam giác, đổi đơn vị"
+ },
+ {
+  "ma_cau": "T105000000727",
+  "cu": "NDB02152",
+  "tram": "NDB04345",
+  "tram_chac": "vua",
+  "tram_2": "NDB04348",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Một phần tư hình tròn, không phải nửa hình tròn; hàng rào = 1/4 chu vi + 2r"
+ },
+ {
+  "ma_cau": "T105000000733",
+  "cu": "NDB02151",
+  "tram": "NDB04348",
+  "tram_chac": "vua",
+  "tram_2": "NDB04349",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Đúng/Sai một mệnh đề chu vi hai hình tròn, không phải tính số"
+ },
+ {
+  "ma_cau": "T105000000736",
+  "cu": "NDB02149",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": "NDB04341",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "(d) 03617 có ⚠; hình thang trên lưới đổi ô"
+ },
+ {
+  "ma_cau": "T105000000738",
+  "cu": "NDB02151",
+  "tram": "NDB04348",
+  "tram_chac": "vua",
+  "tram_2": "NDB04392",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "So chu vi bốn hình, trong đó có tam giác và hình tròn"
+ },
+ {
+  "ma_cau": "T105000000742",
+  "cu": "NDB02151",
+  "tram": "NDB02151",
+  "tram_chac": "vua",
+  "tram_2": "NDB04348",
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "(c) chu vi hình ghép vuông + tròn là C#4 chưa chốt; không có dạng tách khớp rõ."
+ },
+ {
+  "ma_cau": "T105000000747",
+  "cu": "NDB02151",
+  "tram": "NDB04344",
+  "tram_chac": "vua",
+  "tram_2": "NDB04348",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Chu vi × số vòng nhưng là sợi chỉ quấn lõi, không có chữ bánh xe lăn."
+ },
+ {
+  "ma_cau": "T105000000752",
+  "cu": "NDB02152",
+  "tram": "NDB04362",
+  "tram_chac": "vua",
+  "tram_2": "NDB03603",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Tứ giác chia thành hai tam giác rồi cộng; ghép cùng loại, không rõ khớp hình khác loại."
+ },
+ {
+  "ma_cau": "T105000000754",
+  "cu": "NDB02147",
+  "tram": "NDB04350",
+  "tram_chac": "vua",
+  "tram_2": "NDB04351",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) đuôi cá phải nhìn hình; tam giác là phần của hình vuông, chưa rõ có tính là hình khác."
+ },
+ {
+  "ma_cau": "T105000000755",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB03616",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Tam giác trừ hình tròn bên trong rồi so sánh; (c) ranh giới 03616 là C#5 chưa chốt, phụ thuộc hình."
+ },
+ {
+  "ma_cau": "T105000000757",
+  "cu": "NDB02147",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": "NDB04350",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Tam giác trên lưới ô vuông đếm ô; dạng có ⚠ tối đa vua."
+ },
+ {
+  "ma_cau": "T105000000758",
+  "cu": "NDB02151",
+  "tram": "NDB04349",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) đề chỉ ghi bảng, số liệu nằm ở hình, đề không tả."
+ },
+ {
+  "ma_cau": "T105000000762",
+  "cu": "NDB02148",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU DẠNG: Tìm độ dài hai đáy hình thang từ hình chữ nhật chia đoạn bằng nhau (không tính diện tích)."
+ },
+ {
+  "ma_cau": "T105000000763",
+  "cu": "NDB02149",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB04343",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hai ý: nhận hình thang + diện tích phần còn lại sau cắt góc; lời giải tính thẳng hình thang."
+ },
+ {
+  "ma_cau": "T105000000766",
+  "cu": "NDB02151",
+  "tram": "NDB04349",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) bán kính OB = OA + AB đọc từ hình, đề không tả vị trí các điểm."
+ },
+ {
+  "ma_cau": "T105000000767",
+  "cu": "NDB02151",
+  "tram": "NDB04349",
+  "tram_chac": "vua",
+  "tram_2": "NDB04354",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Ba hình khác loại (tròn, tam giác, thang) tính riêng rồi so sánh; nhiều ý."
+ },
+ {
+  "ma_cau": "T105000000768",
+  "cu": "NDB02151",
+  "tram": "NDB04348",
+  "tram_chac": "vua",
+  "tram_2": "NDB04346",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Chu vi miệng bình rồi so sánh với dây chun kéo dài; có bước sau."
+ },
+ {
+  "ma_cau": "T105000000769",
+  "cu": "NDB02147",
+  "tram": "NDB04350",
+  "tram_chac": "vua",
+  "tram_2": "NDB04351",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) đuôi chim phải nhìn hình; nhiều ý (loại tam giác, độ dài, diện tích)."
+ },
+ {
+  "ma_cau": "T105000000770",
+  "cu": "NDB02151",
+  "tram": "NDB04349",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Phải suy ra vùng nhặt rác là hình tròn bán kính 20 m, đề không nói hình tròn."
+ },
+ {
+  "ma_cau": "T105000000771",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB03616",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hình thang khoét ba nửa hình tròn; (c) ranh giới 03616 là C#5 chưa chốt, phụ thuộc hình."
+ },
+ {
+  "ma_cau": "T105000000772",
+  "cu": "NDB02151",
+  "tram": "NDB04345",
+  "tram_chac": "vua",
+  "tram_2": "NDB04349",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Mặt hồ nửa hình tròn nhưng hỏi diện tích, dạng 04345 mẫu là chu vi."
+ },
+ {
+  "ma_cau": "T105000000773",
+  "cu": "NDB02152",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": "NDB04362",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Hình trên lưới ô vuông đếm ô; dạng có ⚠ tối đa vua."
+ },
+ {
+  "ma_cau": "T105000000777",
+  "cu": "NDB02149",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T105000000778",
+  "cu": "NDB02147",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Tam giác trên lưới ô vuông đếm ô; dạng có ⚠ tối đa vua."
+ },
+ {
+  "ma_cau": "T105000000779",
+  "cu": "NDB02147",
+  "tram": "NDB03617",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Tam giác trên lưới ô vuông đếm ô; dạng có ⚠ tối đa vua."
+ },
+ {
+  "ma_cau": "T105000000780",
+  "cu": "NDB02152",
+  "tram": "NDB03616",
+  "tram_chac": "vua",
+  "tram_2": "NDB04361",
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Hình vẽ phần sơn giới hạn bởi nửa hình tròn, ghép bù; dạng có ⚠ và C#5 chưa chốt."
+ },
+ {
+  "ma_cau": "T105000000781",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB04340",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hai ý: diện tích tam giác hiến rồi phần còn lại của hình thang; nhiều hình."
+ },
+ {
+  "ma_cau": "T105000000782",
+  "cu": "NDB02149",
+  "tram": "NDB04343",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "[kiểm mù: NDB04341 vừa] Cho đủ hai đáy và chiều cao, thay thẳng quy tắc hình thang."
+ },
+ {
+  "ma_cau": "T105000000783",
+  "cu": "NDB02149",
+  "tram": "NDB04343",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "[kiểm mù: NDB04341 vừa] Hình thang vuông cho hai đáy và cạnh bên vuông góc là chiều cao, thay thẳng."
+ },
+ {
+  "ma_cau": "T105000000784",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB04345",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) quạt giấy chỉ có hình, đề không tả; nửa hình tròn lớn trừ nhỏ."
+ },
+ {
+  "ma_cau": "T105000000786",
+  "cu": "NDB02151",
+  "tram": "NDB04347",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) đề chỉ ghi bảng, số liệu ở hình; hỏi cả chu vi và diện tích."
+ },
+ {
+  "ma_cau": "T105000000788",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB03616",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "(e) phụ thuộc hình; tròn lớn trừ hai tròn nhỏ tô màu, C#5 chưa chốt."
+ },
+ {
+  "ma_cau": "T105000000792",
+  "cu": "NDB02149",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T105000000795",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB04340",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hai ý: diện tích tam giác hiến rồi phần còn lại của hình thang; nhiều hình."
+ },
+ {
+  "ma_cau": "T105000000797",
+  "cu": "NDB02152",
+  "tram": "NDB04362",
+  "tram_chac": "vua",
+  "tram_2": "NDB04351",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Tứ giác chia hai tam giác vuông cộng lại; hình cùng loại, chưa chắc thuộc ghép khác loại."
+ },
+ {
+  "ma_cau": "T105000000800",
+  "cu": "NDB02147",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T105000000808",
+  "cu": "NDB02152",
+  "tram": "NDB04362",
+  "tram_chac": "vua",
+  "tram_2": "NDB04351",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Chia tứ giác thành hai tam giác vuông rồi cộng; ranh giới với hình ghép 02152/tam giác vuông chưa rõ."
+ },
+ {
+  "ma_cau": "T105000000809",
+  "cu": "NDB02147",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T105000000813",
+  "cu": "NDB02152",
+  "tram": "NDB04362",
+  "tram_chac": "vua",
+  "tram_2": "NDB03616",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hình vuông cộng bốn nửa hình tròn; (c) C#5 chưa chốt (lời văn/hình vẽ có hình tròn)."
+ },
+ {
+  "ma_cau": "T105000000818",
+  "cu": "NDB02152",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (đáy hình thang phải giải tổng – hiệu trước; C#1 chưa chốt)"
+ },
+ {
+  "ma_cau": "T105000000821",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB03616",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hai ý khác loại; ý chính hình thang trừ hình tròn; (c) C#5 chưa chốt."
+ },
+ {
+  "ma_cau": "T105000000823",
+  "cu": "NDB02152",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (đáy hình thang phải giải tổng – hiệu trước; C#1 chưa chốt)"
+ },
+ {
+  "ma_cau": "T105000000824",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB03616",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hai ý khác loại; ý chính hình thang trừ hình tròn; (c) C#5 chưa chốt."
+ },
+ {
+  "ma_cau": "T105000000828",
+  "cu": "NDB02107",
+  "tram": "NDB04321",
+  "tram_chac": "vua",
+  "tram_2": "NDB04318",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Trắc nghiệm chọn kết quả phép cộng, không nêu đặt tính; có thể là 04318."
+ },
+ {
+  "ma_cau": "T105000000865",
+  "cu": "NDB02141",
+  "tram": "NDB04367",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "[kiểm mù: NDB04367 vừa] Nối cột địa danh / đồ vật với số đo diện tích."
+ },
+ {
+  "ma_cau": "T105000000878",
+  "cu": "NDB02141",
+  "tram": "NDB02141",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "trạm giữ ở dạng cũ",
+  "ly_do": "Tính diện tích rừng HCN ra ha; (c) C#2 chưa chốt, không khớp dạng tách."
+ },
+ {
+  "ma_cau": "T105000000893",
+  "cu": "NDB02152",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB03616",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hình tròn khoét lỗ vuông; (c) C#5 chưa chốt giữa lời văn và hình tô đậm."
+ },
+ {
+  "ma_cau": "T105000000894",
+  "cu": "NDB02151",
+  "tram": "NDB04361",
+  "tram_chac": "vua",
+  "tram_2": "NDB04349",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "Hình vành khăn: hình tròn lớn trừ hình tròn nhỏ, sổ không nêu vành khăn."
+ },
+ {
+  "ma_cau": "T105000000902",
+  "cu": "NDB02151",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU DẠNG: so sánh diện tích ba hình khác loại (tròn, tam giác, thang) để chọn nặng nhất/nhẹ nhất"
+ },
+ {
+  "ma_cau": "T105000000903",
+  "cu": "NDB02151",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU DẠNG: so sánh diện tích ba hình khác loại (tròn, tam giác, thang) để chọn nặng nhất/nhẹ nhất"
+ },
+ {
+  "ma_cau": "T105000000904",
+  "cu": "NDB02151",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU DẠNG: so sánh diện tích ba hình khác loại (tròn, tam giác, thang) để chọn nặng nhất/nhẹ nhất"
+ },
+ {
+  "ma_cau": "T105000000905",
+  "cu": "NDB02151",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU DẠNG: so sánh diện tích ba hình khác loại (tròn, tam giác, thang) để chọn nặng nhất/nhẹ nhất"
+ },
+ {
+  "ma_cau": "T105000000906",
+  "cu": "NDB02151",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU DẠNG: so sánh diện tích ba hình khác loại (tròn, tam giác, thang) để chọn nặng nhất/nhẹ nhất"
+ },
+ {
+  "ma_cau": "T105000000907",
+  "cu": "NDB02151",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU DẠNG: so sánh diện tích ba hình khác loại (tròn, tam giác, thang) để chọn nặng nhất/nhẹ nhất"
+ },
+ {
+  "ma_cau": "T105000000908",
+  "cu": "NDB02151",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "THIẾU DẠNG: so sánh diện tích ba hình khác loại (tròn, tam giác, thang) để chọn nặng nhất/nhẹ nhất"
+ },
+ {
+  "ma_cau": "T105000000914",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy tam giác, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105000000915",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy tam giác, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105000000916",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy tam giác, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105000000926",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy tam giác, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105000000927",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy tam giác, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105000000928",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy tam giác, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105000000929",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy tam giác, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105000000930",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy tam giác, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105000000931",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy tam giác, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105000000932",
+  "cu": "NDB02147",
+  "tram": "NDB02675",
+  "tram_chac": "cao",
+  "tram_2": null,
+  "vi": "trạm xếp sang dạng cũ khác — lệch lần gán trước",
+  "ly_do": "Kéo dài đáy tam giác, diện tích tăng, tìm chiều cao rồi diện tích ban đầu."
+ },
+ {
+  "ma_cau": "T105100205030",
+  "cu": "NDB02141",
+  "tram": "NDB04370",
+  "tram_chac": "vua",
+  "tram_2": null,
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "[kiểm mù: trống] Hai ý đều hai đơn vị (ha m², ha m²) về một đơn vị."
+ },
+ {
+  "ma_cau": "T105100205042",
+  "cu": "NDB02141",
+  "tram": "NDB04367",
+  "tram_chac": "vua",
+  "tram_2": "NDB04370",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "So sánh một ý: tiêu đề 04367 có so sánh nhưng Nhận chỉ nói nhiều ý / nối; số đo hai đơn vị."
+ },
+ {
+  "ma_cau": "T105100205048",
+  "cu": "NDB02141",
+  "tram": "NDB04367",
+  "tram_chac": "vua",
+  "tram_2": "NDB04370",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "So sánh một ý: tiêu đề 04367 có so sánh nhưng Nhận chỉ nói nhiều ý / nối."
+ },
+ {
+  "ma_cau": "T105100205095",
+  "cu": "NDB02141",
+  "tram": null,
+  "tram_chac": null,
+  "tram_2": null,
+  "vi": "trạm để trống",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (tổng–hiệu là khâu chính, đổi 1 ha 500 m² chỉ là bước đầu)."
+ },
+ {
+  "ma_cau": "T105110103018",
+  "cu": "NDB02141",
+  "tram": "NDB04370",
+  "tram_chac": "vua",
+  "tram_2": "NDB02141",
+  "vi": "có dạng tách nhưng chỉ mức vừa (trạm phân vân hoặc kiểm mù không trùng)",
+  "ly_do": "8 km² 11 ha về một đơn vị, nhưng đáp số phân số thập phân; Nhận 04370 không nói rõ."
+ }
+]

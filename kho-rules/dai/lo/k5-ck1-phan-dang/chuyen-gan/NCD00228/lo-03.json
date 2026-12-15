@@ -1,0 +1,449 @@
+[
+ {
+  "ma_cau": "T105000000320",
+  "loai": "trac_nghiem",
+  "de": "Chữ số 9 trong số thập phân $12,4897$ thuộc hàng:",
+  "lua_chon": [
+   "Hàng phần mười",
+   "Hàng phần nghìn",
+   "Hàng phần trăm",
+   "Hàng phần chục nghìn"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các chữ số sau dấu phẩy lần lượt thuộc hàng phần mười, phần trăm, phần nghìn, phần chục nghìn.\n\n**Bước 1.** Viết ra các chữ số phần thập phân của số $12,4897$ theo thứ tự từ trái sang phải sau dấu phẩy.\n\n**Bước 2.** Đánh dấu hàng cho từng chữ số, bắt đầu bằng hàng phần mười ngay sau dấu phẩy.\n\n**Bước 3.** Tìm chữ số 9 nằm ở vị trí thứ mấy rồi chọn tên hàng tương ứng.\n\n**Chú ý:** chữ số thứ ba sau dấu phẩy thuộc hàng phần nghìn, không phải hàng phần trăm.\n\n**Phần 2. Trình bày**\n\nChữ số 4 thuộc hàng phần mười, chữ số 8 thuộc hàng phần trăm, chữ số 9 thuộc hàng phần nghìn, chữ số 7 thuộc hàng phần chục nghìn.\n\nVậy chữ số 9 thuộc hàng phần nghìn.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000344",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $35,52:(0,02:0,5)+2024$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có ngoặc, phép chia và phép cộng: tính trong ngoặc trước, rồi chia, cuối cùng mới cộng.\n\n**Bước 1.** Tính phép chia trong ngoặc bằng cách chuyển số chia thành số tự nhiên hoặc chia hai số thập phân.\n\n**Bước 2.** Lấy $35,52$ chia cho kết quả trong ngoặc, chú ý số chia là số thập phân nên phải nhân cả hai số cùng một lượng.\n\n**Bước 3.** Cuối cùng cộng thương vừa tìm với 2024.\n\n**Chú ý:** phép chia ngoặc cho kết quả nhỏ hơn 1 nên thương sau đó sẽ lớn hơn số bị chia.\n\n**Phần 2. Trình bày**\n\n$35,52:(0,02:0,5)+2024$\n\n$=35,52:0,04+2024$\n\n$=888+2024$\n\n$=2912$"
+ },
+ {
+  "ma_cau": "T105000000348",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân gồm \"4 trăm, 2 chục, 3 đơn vị, 5 phần trăm, 9 phần nghìn\" viết là:",
+  "lua_chon": [
+   "$423,905$",
+   "$423,95$",
+   "$423,59$",
+   "$423,059$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân phải đặt đúng từng chữ số vào hàng của nó, hàng nào không được nhắc đến thì điền chữ số 0.\n\n**Bước 1.** Phần nguyên gồm 4 trăm, 2 chục, 3 đơn vị nên phần nguyên là 423.\n\n**Bước 2.** Phần thập phân có 5 ở hàng phần trăm và 9 ở hàng phần nghìn; hàng phần mười không được nhắc đến nên là chữ số 0.\n\n**Bước 3.** Ghép phần nguyên với phần thập phân đã viết đủ ba hàng rồi đối chiếu với các phương án.\n\n**Chú ý:** hàng phần mười đứng ngay sau dấu phẩy, nếu bỏ sót thì các chữ số 5 và 9 bị lệch sang hàng khác.\n\n**Phần 2. Trình bày**\n\nPhần nguyên là 423; phần mười là 0, phần trăm là 5, phần nghìn là 9 nên số cần viết là $423,059$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000349",
+  "loai": "trac_nghiem",
+  "de": "Số đo $329,56\\ dm^3$ đọc là:",
+  "lua_chon": [
+   "Ba trăm hai mươi chín phẩy năm mươi sáu đề-xi-mét khối",
+   "Ba trăm hai mươi chín phẩy năm mươi sáu đề-xi-mét vuông",
+   "Ba trăm hai mươi chín, năm mươi sáu đề-xi-mét khối",
+   "Ba trăm hai mươi chín phẩy năm sáu đề-xi-mét khối"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc số đo thể tích gồm ba phần: phần nguyên, dấu phẩy, phần thập phân đọc như số tự nhiên, rồi đến tên đơn vị.\n\n**Bước 1.** Đọc phần nguyên 329 là \"ba trăm hai mươi chín\", sau đó đọc \"phẩy\".\n\n**Bước 2.** Đọc phần thập phân 56 như một số tự nhiên là \"năm mươi sáu\", không đọc rời từng chữ số.\n\n**Bước 3.** Đọc tên đơn vị: $dm^3$ là đề-xi-mét khối, không phải đề-xi-mét vuông; rồi đối chiếu các phương án.\n\n**Chú ý:** số mũ 3 là đơn vị thể tích (khối), số mũ 2 mới là đơn vị diện tích (vuông).\n\n**Phần 2. Trình bày**\n\n$329,56\\ dm^3$ đọc là: ba trăm hai mươi chín phẩy năm mươi sáu đề-xi-mét khối.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T105000000350",
+  "loai": "trac_nghiem",
+  "de": "Trong số thập phân $536,429$ giá trị của chữ số $5$ gấp giá trị của chữ số $2$ số lần là:",
+  "lua_chon": [
+   "250 lần",
+   "2 500 lần",
+   "25 000 lần",
+   "25 lần"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của một chữ số bằng chữ số đó nhân với giá trị của hàng chứa nó, nên phải xác định đúng hàng của từng chữ số.\n\n**Bước 1.** Chữ số 5 đứng ở hàng trăm nên giá trị của nó là 500.\n\n**Bước 2.** Chữ số 2 đứng ở hàng phần trăm (chữ số thứ hai sau dấu phẩy) nên giá trị của nó là $0,02$.\n\n**Bước 3.** Lấy giá trị của chữ số 5 chia cho giá trị của chữ số 2 để biết gấp bao nhiêu lần.\n\n**Chú ý:** chữ số 4 mới ở hàng phần mười, chữ số 2 ở hàng phần trăm, đừng nhầm hai hàng này.\n\n**Phần 2. Trình bày**\n\nGiá trị của chữ số 5 là $500$.\n\nGiá trị của chữ số 2 là $0,02$.\n\nSố lần là: $500:0,02=25000$ (lần)\n\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000356",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $24,5\\times 5-1,6+31,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có nhân, trừ, cộng: tính phép nhân trước, rồi cộng trừ từ trái sang phải.\n\n**Bước 1.** Thực hiện phép nhân $24,5\\times 5$ trước.\n\n**Bước 2.** Lấy kết quả trừ đi $1,6$.\n\n**Bước 3.** Cuối cùng cộng thêm $31,5$ vào kết quả vừa tìm được.\n\n**Chú ý:** cộng trừ cùng cấp thì làm từ trái sang phải, không cộng $1,6$ với $31,5$ trước.\n\n**Phần 2. Trình bày**\n\n$24,5\\times 5-1,6+31,5$\n\n$=122,5-1,6+31,5$\n\n$=120,9+31,5$\n\n$=152,4$"
+ },
+ {
+  "ma_cau": "T105000000357",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $0,93:0,5\\times 3,5-1,12$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có chia, nhân, trừ: chia và nhân làm từ trái sang phải trước, phép trừ làm sau cùng.\n\n**Bước 1.** Thực hiện phép chia $0,93:0,5$ trước (chia cho $0,5$ cũng là nhân với 2).\n\n**Bước 2.** Lấy thương vừa tìm được nhân với $3,5$.\n\n**Bước 3.** Cuối cùng trừ đi $1,12$ để ra kết quả của biểu thức.\n\n**Chú ý:** chia và nhân cùng cấp nên làm từ trái sang phải, không nhân $0,5$ với $3,5$ trước.\n\n**Phần 2. Trình bày**\n\n$0,93:0,5\\times 3,5-1,12$\n\n$=1,86\\times 3,5-1,12$\n\n$=6,51-1,12$\n\n$=5,39$"
+ },
+ {
+  "ma_cau": "T105000000372",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$12,8\\times 6,2+12,8\\times 4,8-12,8$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả ba số hạng đều có thừa số chung $12,8$ nên đưa $12,8$ ra ngoài, tức là nhân một số với một tổng, hiệu.\n\n**Bước 1.** Viết $12,8$ thành $12,8\\times 1$ ở số hạng cuối để cả ba số hạng đều có thừa số $12,8$.\n\n**Bước 2.** Áp dụng tính chất nhân một số với một tổng, hiệu: đặt $12,8$ làm thừa số chung, các thừa số còn lại đặt trong ngoặc.\n\n**Bước 3.** Tính trong ngoặc ra số tròn rồi nhân.\n\n**Chú ý:** số hạng cuối $12,8$ phải đổi thành $12,8\\times 1$, nếu bỏ sót thì trong ngoặc thiếu số 1.\n\n**Phần 2. Trình bày**\n\n$12,8\\times 6,2+12,8\\times 4,8-12,8$\n\n$=12,8\\times 6,2+12,8\\times 4,8-12,8\\times 1$\n\n$=12,8\\times(6,2+4,8-1)$\n\n$=12,8\\times 10$\n\n$=128$"
+ },
+ {
+  "ma_cau": "T105000000377",
+  "loai": "trac_nghiem",
+  "de": "Số $893,456\\ cm^3$ đọc là:",
+  "lua_chon": [
+   "Tám trăm chín ba phẩy bốn trăm năm mươi sáu xăng-ti-mét",
+   "Tám trăm chín mươi ba phẩy bốn trăm năm mươi sáu xăng-ti-mét vuông",
+   "Tám trăm chín mươi ba phẩy bốn trăm năm mươi sáu xăng-ti-mét khối",
+   "Tám trăm chín mươi ba, bốn trăm năm mươi sáu xăng-ti-mét khối"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số thập phân kèm đơn vị đo thể tích đọc phần nguyên, nói \"phẩy\", đọc phần thập phân, rồi đọc đúng tên đơn vị $cm^3$ là xăng-ti-mét khối.\n\n**Bước 1.** Đọc phần nguyên 893 là \"tám trăm chín mươi ba\", sau đó đọc dấu phẩy.\n\n**Bước 2.** Đọc phần thập phân 456 như một số tự nhiên: \"bốn trăm năm mươi sáu\".\n\n**Bước 3.** Đọc tên đơn vị: $cm^3$ có số mũ 3 nên là xăng-ti-mét khối, rồi đối chiếu với các phương án.\n\n**Chú ý:** số mũ 2 đọc là \"vuông\", số mũ 3 đọc là \"khối\"; phương án D đọc dấu phẩy thành dấu ngắt nên không đúng.\n\n**Phần 2. Trình bày**\n\n$893,456\\ cm^3$ đọc là: tám trăm chín mươi ba phẩy bốn trăm năm mươi sáu xăng-ti-mét khối.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000379",
+  "loai": "trac_nghiem",
+  "de": "Trong số thập phân $258,136$; chữ số 3 thuộc hàng:",
+  "lua_chon": [
+   "Phần mười",
+   "Phần trăm",
+   "Phần nghìn",
+   "Phần chục"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các hàng của phần thập phân kể từ dấu phẩy sang phải lần lượt là phần mười, phần trăm, phần nghìn.\n\n**Bước 1.** Tách số thành phần nguyên 258 và phần thập phân 136.\n\n**Bước 2.** Gọi tên các hàng của phần thập phân theo thứ tự từ trái sang phải sau dấu phẩy.\n\n**Bước 3.** Tìm vị trí của chữ số 3 trong phần thập phân rồi đối chiếu với các phương án.\n\n**Chú ý:** \"phần chục\" không phải tên một hàng của số thập phân.\n\n**Phần 2. Trình bày**\n\nTrong số $258,136$: chữ số 1 ở hàng phần mười, chữ số 3 ở hàng phần trăm, chữ số 6 ở hàng phần nghìn.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000388",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $32,1\\times 1,2+32,25:25$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có phép nhân, phép chia và phép cộng không có ngoặc: tính nhân, chia trước rồi mới cộng.\n\n**Bước 1.** Tính phép nhân $32,1\\times 1,2$ ở vế đầu.\n\n**Bước 2.** Tính phép chia $32,25:25$ ở vế sau.\n\n**Bước 3.** Cộng hai kết quả vừa tìm để được giá trị của biểu thức.\n\n**Chú ý:** khi nhân hoặc chia số thập phân, nhớ đặt dấu phẩy đúng vị trí ở kết quả.\n\n**Phần 2. Trình bày**\n\n$32,1\\times 1,2+32,25:25$\n\n$=38,52+1,29$\n\n$=39,81$"
+ },
+ {
+  "ma_cau": "T105000000392",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân $194,79$ gồm:",
+  "lua_chon": [
+   "1 trăm, 9 chục, 4 đơn vị, 7 phần mười, 9 phần trăm",
+   "1 trăm, 9 chục, 4 đơn vị, 7 phần trăm, 9 phần nghìn",
+   "1 trăm, 9 chục, 4 đơn vị, 7 phần chục, 9 phần trăm",
+   "1 trăm, 9 chục, 4 đơn vị, 7 phần mười, 9 phần nghìn"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi chữ số của số thập phân có tên hàng riêng: phần nguyên gồm trăm, chục, đơn vị; phần thập phân gồm phần mười, phần trăm, phần nghìn.\n\n**Bước 1.** Đọc phần nguyên $194$: chữ số 1 ở hàng trăm, chữ số 9 ở hàng chục, chữ số 4 ở hàng đơn vị.\n\n**Bước 2.** Đọc phần thập phân $79$: chữ số đứng ngay sau dấu phẩy là hàng phần mười, chữ số kế tiếp là hàng phần trăm.\n\n**Bước 3.** Ghép tên hàng của từng chữ số rồi đối chiếu với các phương án.\n\n**Chú ý:** sau dấu phẩy không có hàng \"phần chục\"; hàng đầu tiên là phần mười.\n\n**Phần 2. Trình bày**\n\nChữ số 1 ở hàng trăm, 9 ở hàng chục, 4 ở hàng đơn vị, 7 ở hàng phần mười, 9 ở hàng phần trăm.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T105000000396",
+  "loai": "trac_nghiem",
+  "de": "Dũng, An, Hoàng cùng đi câu cá. Dũng câu được $3,13\\ kg$ cá. An câu được nhiều hơn Dũng $1,54\\ kg$ cá. Hoàng câu được ít hơn An $0,75\\ kg$ cá. Vậy cả ba bạn câu được số yến cá là:",
+  "lua_chon": [
+   "1 172 yến",
+   "$117,2$ yến",
+   "$11,72$ yến",
+   "$1,172$ yến"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm số cá của từng bạn theo thứ tự \"nhiều hơn\", \"ít hơn\", cộng lại rồi đổi từ ki-lô-gam ra yến.\n\n**Bước 1.** Tìm số cá của An: An câu nhiều hơn Dũng nên lấy số cá của Dũng cộng thêm $1,54\\ kg$.\n\n**Bước 2.** Tìm số cá của Hoàng: Hoàng câu ít hơn An nên lấy số cá của An trừ đi $0,75\\ kg$.\n\n**Bước 3.** Cộng số cá của ba bạn được tổng theo đơn vị ki-lô-gam.\n\n**Bước 4.** Đổi sang yến: $10\\ kg=1$ yến nên lấy số ki-lô-gam chia cho 10 (dịch dấu phẩy sang trái một chữ số).\n\n**Chú ý:** Hoàng ít hơn An chứ không phải ít hơn Dũng, nên phải trừ từ số cá của An.\n\n**Phần 2. Trình bày**\n\nAn câu được số ki-lô-gam cá là: $3,13+1,54=4,67$ ($kg$)\n\nHoàng câu được số ki-lô-gam cá là: $4,67-0,75=3,92$ ($kg$)\n\nCả ba bạn câu được số ki-lô-gam cá là: $3,13+4,67+3,92=11,72$ ($kg$)\n\nĐổi: $11,72\\ kg=1,172$ yến\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000398",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $245,718+93,611$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt tính sao cho các dấu phẩy thẳng cột, rồi cộng như cộng số tự nhiên.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho các chữ số cùng hàng và dấu phẩy thẳng cột.\n\n**Bước 2.** Cộng từ phải sang trái; khi tổng ở một hàng từ 10 trở lên thì viết hàng đó và nhớ 1 sang hàng bên trái.\n\n**Bước 3.** Viết dấu phẩy ở kết quả thẳng cột với các dấu phẩy ở hai số hạng.\n\n**Chú ý:** hai số hạng đều có ba chữ số ở phần thập phân nên không cần thêm chữ số 0.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}245,718\\\\ +\\ \\ 93,611\\\\ \\hline 339,329\\end{array}$\n\n$245,718+93,611=339,329$"
+ },
+ {
+  "ma_cau": "T105000000399",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $206,514-91,604$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt tính sao cho các dấu phẩy thẳng cột, rồi trừ như trừ số tự nhiên, hàng nào không trừ được thì mượn.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho các chữ số cùng hàng và dấu phẩy thẳng cột.\n\n**Bước 2.** Trừ từ phải sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền trước.\n\n**Bước 3.** Viết dấu phẩy ở kết quả thẳng cột rồi có thể bỏ chữ số 0 thừa ở cuối phần thập phân.\n\n**Chú ý:** kết quả $114,910$ viết gọn được thành $114,91$.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}206,514\\\\ -\\ \\ 91,604\\\\ \\hline 114,910\\end{array}$\n\n$206,514-91,604=114,91$"
+ },
+ {
+  "ma_cau": "T105000000400",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $10,14\\times 3,6$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân như nhân hai số tự nhiên (bỏ qua dấu phẩy), rồi đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy ở tích.\n\n**Bước 1.** Nhân $1014$ với 6 được tích riêng thứ nhất là 6084.\n\n**Bước 2.** Nhân $1014$ với 3 được tích riêng thứ hai là 3042, viết lùi sang trái một cột rồi cộng hai tích riêng được 36504.\n\n**Bước 3.** Hai thừa số có tất cả ba chữ số ở phần thập phân (hai chữ số và một chữ số) nên ở tích đếm từ phải sang trái ba chữ số rồi đặt dấu phẩy.\n\n**Chú ý:** số $10,14$ có chữ số 0 ở hàng phần mười, không được bỏ chữ số này khi nhân.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}10,14\\\\ \\times\\ \\ 3,6\\\\ \\hline 6084\\\\ 3042\\phantom{0}\\\\ \\hline 36,504\\end{array}$\n\n$10,14\\times 3,6=36,504$"
+ },
+ {
+  "ma_cau": "T105000000402",
+  "loai": "tu_luan",
+  "de": "Điền vào chỗ trống cho thích hợp.\nCho các số: $129,894$; $351,429$; $267,538$; $184,217$\na) Số $267,538$ đọc là ………\nb) Số nhỏ nhất là ………\nc) Chữ số 9 trong số $351,429$ thuộc hàng ………\nd) Các số trên được viết theo thứ tự từ lớn đến bé là: ………",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc số thập phân thì đọc phần nguyên, \"phẩy\", rồi phần thập phân; so sánh số thập phân thì so từng hàng từ trái sang phải.\n\n**Bước 1.** Ý a: đọc phần nguyên $267$, nói \"phẩy\", rồi đọc phần thập phân $538$ như một số tự nhiên.\n\n**Bước 2.** Ý b và d: cả bốn số có phần nguyên khác nhau nên so sánh phần nguyên trước, số có phần nguyên bé thì bé hơn.\n\n**Bước 3.** Ý c: xác định hàng của chữ số 9 ở phần thập phân $429$: chữ số đầu là phần mười, kế là phần trăm, rồi phần nghìn.\n\n**Bước 4.** Ý d: xếp bốn số theo phần nguyên từ lớn đến bé.\n\n**Chú ý:** chữ số 9 trong $351,429$ là chữ số cuối cùng sau dấu phẩy, không phải chữ số 9 ở số khác.\n\n**Phần 2. Trình bày**\n\na) $267,538$ đọc là: hai trăm sáu mươi bảy phẩy năm trăm ba mươi tám.\n\nb) Các phần nguyên là $129$, $351$, $267$, $184$; số bé nhất là $129,894$.\n\nc) Chữ số 9 trong số $351,429$ thuộc hàng phần nghìn.\n\nd) $351>267>184>129$ nên thứ tự từ lớn đến bé là: $351,429$; $267,538$; $184,217$; $129,894$."
+ },
+ {
+  "ma_cau": "T105000000406",
+  "loai": "trac_nghiem",
+  "de": "Số đo $135,68\\ cm^3$ đọc là:",
+  "lua_chon": [
+   "Một trăm ba mươi lăm phẩy sáu tám xăng-ti-mét khối",
+   "Một trăm ba mươi lăm, sáu mươi tám xăng-ti-mét khối",
+   "Một trăm ba mươi lăm phẩy sáu mươi tám xăng-ti-mét vuông",
+   "Một trăm ba mươi lăm phẩy sáu mươi tám xăng-ti-mét khối"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số đo thể tích viết dạng số thập phân thì đọc phần nguyên, nói \"phẩy\", đọc phần thập phân như số tự nhiên rồi đọc tên đơn vị.\n\n**Bước 1.** Đọc phần nguyên của số đo như một số tự nhiên, sau đó nói từ \"phẩy\" để ngăn cách với phần thập phân.\n\n**Bước 2.** Đọc phần thập phân như một số tự nhiên có hai chữ số, nghĩa là phải đọc đủ cả hàng chục lẫn hàng đơn vị của số đó.\n\n**Bước 3.** Đọc tên đơn vị: kí hiệu có số mũ 3 là đơn vị đo thể tích nên đọc \"khối\"; rồi đối chiếu với từng phương án.\n\n**Chú ý:** kí hiệu $cm^3$ đọc là xăng-ti-mét khối, còn $cm^2$ mới đọc là xăng-ti-mét vuông.\n\n**Phần 2. Trình bày**\n\n$135,68\\ cm^3$ đọc là: một trăm ba mươi lăm phẩy sáu mươi tám xăng-ti-mét khối.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000407",
+  "loai": "trac_nghiem",
+  "de": "Chữ số 8 trong số thập phân $12,985$ có giá trị là:",
+  "lua_chon": [
+   "$8$",
+   "$\\dfrac{8}{10}$",
+   "$\\dfrac{8}{100}$",
+   "$\\dfrac{8}{1000}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của một chữ số phụ thuộc vào hàng mà chữ số đó đứng.\n\n**Bước 1.** Xác định các hàng của phần thập phân: sau dấu phẩy lần lượt là hàng phần mười, phần trăm, phần nghìn.\n\n**Bước 2.** Tìm vị trí của chữ số 8 trong số $12,985$ để biết nó đứng ở hàng nào.\n\n**Bước 3.** Viết giá trị của chữ số đó bằng phân số có tử số là chính chữ số ấy và mẫu số là đơn vị của hàng đó.\n\n**Chú ý:** chữ số đứng ngay sau dấu phẩy là chữ số 9 (hàng phần mười); chữ số 8 đứng thứ hai sau dấu phẩy nên không phải hàng phần mười.\n\n**Phần 2. Trình bày**\n\nChữ số 8 đứng ở hàng phần trăm nên có giá trị là $\\dfrac{8}{100}$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000412",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $54,56+39,282$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng các số thập phân thì đặt dấu phẩy thẳng cột, các chữ số cùng hàng thẳng nhau.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho dấu phẩy thẳng cột; số hạng nào ít chữ số thập phân hơn thì coi như thêm chữ số 0 ở cuối.\n\n**Bước 2.** Cộng như cộng các số tự nhiên, từ phải sang trái, nhớ sang hàng bên trái khi tổng từ 10 trở lên.\n\n**Bước 3.** Viết dấu phẩy ở tổng thẳng cột với các dấu phẩy ở hai số hạng.\n\n**Chú ý:** số $54,56$ có hai chữ số thập phân còn $39,282$ có ba chữ số, nên không được đặt thẳng theo chữ số cuối cùng.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}54,560\\\\ +\\ \\ 39,282\\\\ \\hline 93,842\\end{array}$\n\n$54,56+39,282=93,842$"
+ },
+ {
+  "ma_cau": "T105000000413",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $235,79-61,98$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ các số thập phân thì đặt dấu phẩy thẳng cột rồi trừ như số tự nhiên.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho dấu phẩy thẳng cột và các chữ số cùng hàng thẳng nhau.\n\n**Bước 2.** Trừ từ phải sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền trước.\n\n**Bước 3.** Viết dấu phẩy ở hiệu thẳng cột với các dấu phẩy ở trên.\n\n**Chú ý:** thử lại bằng phép cộng: hiệu cộng số trừ phải bằng số bị trừ.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}235,79\\\\ -\\ \\ 61,98\\\\ \\hline 173,81\\end{array}$\n\n$235,79-61,98=173,81$"
+ },
+ {
+  "ma_cau": "T105000000414",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $60,4\\times 3,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân số thập phân thì nhân như số tự nhiên rồi đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy.\n\n**Bước 1.** Bỏ qua dấu phẩy, nhân $604$ với $35$ như nhân hai số tự nhiên, gồm hai tích riêng.\n\n**Bước 2.** Đếm: thừa số thứ nhất có một chữ số ở phần thập phân, thừa số thứ hai cũng có một chữ số, tổng cộng hai chữ số.\n\n**Bước 3.** Từ phải sang trái, tách ở tích hai chữ số rồi đặt dấu phẩy; chữ số 0 ở cuối phần thập phân có thể bỏ đi.\n\n**Chú ý:** tích riêng thứ hai viết lùi sang trái một cột vì đang nhân với 3 chục.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}604\\\\ \\times\\ \\ 35\\\\ \\hline 3020\\\\ 1812\\phantom{0}\\\\ \\hline 21140\\end{array}$\n\n$60,4\\times 3,5=211,40=211,4$"
+ },
+ {
+  "ma_cau": "T105000000420",
+  "loai": "trac_nghiem",
+  "de": "Số đo \"Năm mươi tám phẩy sáu mươi chín xăng-ti-mét khối\" được viết là:",
+  "lua_chon": [
+   "$58,69\\ dm^3$",
+   "$50,69\\ cm^3$",
+   "$58,60\\ cm^3$",
+   "$58,69\\ cm^3$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số đo thì viết phần số thập phân trước rồi mới viết đơn vị đo; xăng-ti-mét khối có kí hiệu $cm^3$.\n\n**Bước 1.** Viết phần nguyên: \"năm mươi tám\" là số 58.\n\n**Bước 2.** Viết phần thập phân: \"sáu mươi chín\" là hai chữ số 69 đặt sau dấu phẩy.\n\n**Bước 3.** Viết đơn vị \"xăng-ti-mét khối\" là $cm^3$ rồi đối chiếu với các phương án.\n\n**Chú ý:** phương án A có số đúng nhưng đơn vị là đề-xi-mét khối, phương án B thì sai chữ số hàng chục.\n\n**Phần 2. Trình bày**\n\nNăm mươi tám phẩy sáu mươi chín xăng-ti-mét khối viết là $58,69\\ cm^3$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000428",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$12,5\\times 2,5\\times 8\\times 4$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tích có nhiều thừa số thì dùng tính chất giao hoán và kết hợp để ghép các thừa số thành tích tròn chục, tròn trăm.\n\n**Bước 1.** Nhận ra $12,5\\times 8$ cho tích tròn trăm và $2,5\\times 4$ cho tích tròn chục.\n\n**Bước 2.** Nhóm hai thừa số đó lại với nhau bằng tính chất kết hợp.\n\n**Bước 3.** Tính từng tích rồi nhân hai kết quả với nhau.\n\n**Phần 2. Trình bày**\n\n$12,5\\times 2,5\\times 8\\times 4$\n\n$=(12,5\\times 8)\\times(2,5\\times 4)$\n\n$=100\\times 10$\n\n$=1000$"
+ },
+ {
+  "ma_cau": "T105000000429",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$43,25\\times 25+74\\times 43,25+43,25$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả ba số hạng đều có thừa số $43,25$, nên đặt $43,25$ làm thừa số chung và cộng các thừa số còn lại.\n\n**Bước 1.** Nhận ra số hạng cuối $43,25$ chính là $43,25\\times 1$ để ba số hạng cùng có dạng tích.\n\n**Bước 2.** Áp dụng tính chất một số nhân với một tổng để đưa $43,25$ ra ngoài ngoặc.\n\n**Bước 3.** Cộng các số trong ngoặc được số tròn trăm rồi nhân với $43,25$.\n\n**Chú ý:** không được bỏ sót thừa số 1 ở số hạng cuối khi gộp vào ngoặc.\n\n**Phần 2. Trình bày**\n\n$43,25\\times 25+74\\times 43,25+43,25$\n\n$=43,25\\times 25+43,25\\times 74+43,25\\times 1$\n\n$=43,25\\times(25+74+1)$\n\n$=43,25\\times 100$\n\n$=4325$"
+ },
+ {
+  "ma_cau": "T105000000431",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$12,8\\times 3,6-3,6\\times 2,8$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích đều có thừa số chung $3,6$, nên dùng tính chất một số nhân với một hiệu theo chiều ngược lại.\n\n**Bước 1.** Nhận ra thừa số chung $3,6$ ở cả hai tích.\n\n**Bước 2.** Đưa $3,6$ ra ngoài và để hiệu hai thừa số còn lại trong ngoặc.\n\n**Bước 3.** Tính hiệu trong ngoặc được số tròn chục rồi nhân với $3,6$.\n\n**Phần 2. Trình bày**\n\n$12,8\\times 3,6-3,6\\times 2,8$\n\n$=3,6\\times 12,8-3,6\\times 2,8$\n\n$=3,6\\times(12,8-2,8)$\n\n$=3,6\\times 10$\n\n$=36$"
+ },
+ {
+  "ma_cau": "T105000000440",
+  "loai": "tu_luan",
+  "de": "Hoàn thành bảng sau.\nBảng (Đọc | Viết):\nHàng 1: Ba trăm sáu mươi lăm phẩy hai trăm linh một mét khối | ………\nHàng 2: ……… | $203,47~cm^3$\nHàng 3: Một nghìn không trăm linh hai phẩy sáu đề-xi-mét khối | ………\nHàng 4: ……… | $45,98~m^3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số đo thể tích viết dưới dạng số thập phân thì đọc như số thập phân (phần nguyên, \"phẩy\", phần thập phân) rồi đọc tên đơn vị khối.\n\n**Bước 1.** Với hàng đọc sang viết (hàng 1 và hàng 3), viết phần nguyên trước, đặt dấu phẩy, rồi viết phần thập phân.\n\n**Bước 2.** Chú ý chữ \"linh\" và \"không trăm\": chúng báo hiệu có chữ số 0 ở hàng tương ứng, nên ở hàng 3 phần nguyên có hai chữ số 0 ở giữa.\n\n**Bước 3.** Với hàng viết sang đọc (hàng 2 và hàng 4), đọc phần nguyên, nói \"phẩy\", đọc phần thập phân như số tự nhiên rồi đọc tên đơn vị.\n\n**Chú ý:** $cm^3$ đọc là \"xăng-ti-mét khối\", $m^3$ đọc là \"mét khối\".\n\n**Phần 2. Trình bày**\n\nHàng 1: Ba trăm sáu mươi lăm phẩy hai trăm linh một mét khối viết là $365,201\\ m^3$.\n\nHàng 2: $203,47\\ cm^3$ đọc là: hai trăm linh ba phẩy bốn mươi bảy xăng-ti-mét khối.\n\nHàng 3: Một nghìn không trăm linh hai phẩy sáu đề-xi-mét khối viết là $1002,6\\ dm^3$.\n\nHàng 4: $45,98\\ m^3$ đọc là: bốn mươi lăm phẩy chín mươi tám mét khối.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T105000000443",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $206,46+32,5\\times 6-2380:7$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức không có ngoặc, có cả cộng, trừ, nhân, chia: nhân chia trước, cộng trừ sau, từ trái sang phải.\n\n**Bước 1.** Tính các phép nhân và chia trước: $32,5\\times 6$ và $2380:7$.\n\n**Bước 2.** Thay kết quả vào biểu thức rồi làm các phép cộng, trừ lần lượt từ trái sang phải.\n\n**Bước 3.** Cộng $206,46$ với tích vừa tìm trước, sau đó mới trừ đi thương.\n\n**Chú ý:** không được lấy $206,46+32,5$ rồi mới nhân với 6.\n\n**Phần 2. Trình bày**\n\n$206,46+32,5\\times 6-2380:7$\n\n$=206,46+195-340$\n\n$=401,46-340$\n\n$=61,46$"
+ },
+ {
+  "ma_cau": "T105000000446",
+  "loai": "trac_nghiem",
+  "de": "Số đo $376,89\\ cm^3$ đọc là:",
+  "lua_chon": [
+   "Ba trăm bảy mươi sáu phẩy tám mươi chín xăng-ti-mét vuông",
+   "Ba trăm bảy mươi phẩy tám mươi chín xăng-ti-mét khối",
+   "Ba trăm bảy mươi sáu, tám mươi chín xăng-ti-mét khối",
+   "Ba trăm bảy mươi sáu phẩy tám mươi chín xăng-ti-mét khối"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc số thập phân thì đọc phần nguyên, nói \"phẩy\", đọc phần thập phân, rồi đọc tên đơn vị; $cm^3$ đọc là xăng-ti-mét khối.\n\n**Bước 1.** Đọc phần nguyên là 376: \"ba trăm bảy mươi sáu\", không phải \"ba trăm bảy mươi\".\n\n**Bước 2.** Nói \"phẩy\" rồi đọc phần thập phân 89 là \"tám mươi chín\".\n\n**Bước 3.** Đọc đơn vị: số mũ 3 là \"khối\" còn số mũ 2 mới là \"vuông\", rồi đối chiếu với các phương án.\n\n**Chú ý:** phương án C thiếu từ \"phẩy\" nên chưa đúng cách đọc số thập phân.\n\n**Phần 2. Trình bày**\n\n$376,89\\ cm^3$ đọc là: ba trăm bảy mươi sáu phẩy tám mươi chín xăng-ti-mét khối.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000455",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$25,8\\times 2,2+25,8\\times 7,8$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tích có chung thừa số 25,8 nên áp dụng tính chất một số nhân với một tổng để đặt thừa số chung ra ngoài.\n\n**Bước 1.** Nhận ra thừa số chung 25,8 ở cả hai tích rồi viết thành 25,8 nhân với tổng hai thừa số còn lại.\n\n**Bước 2.** Tính tổng trong ngoặc: hai thừa số $2,2$ và $7,8$ cộng lại được số tròn chục.\n\n**Bước 3.** Nhân 25,8 với kết quả trong ngoặc để được đáp số.\n\n**Chú ý:** nhân một số thập phân với 10 chỉ cần dịch dấu phẩy sang phải một chữ số.\n\n**Phần 2. Trình bày**\n\n$25,8\\times 2,2+25,8\\times 7,8$\n\n$=25,8\\times(2,2+7,8)$\n\n$=25,8\\times 10$\n\n$=258$"
+ },
+ {
+  "ma_cau": "T105000000458",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân \"Ba trăm hai mươi sáu phẩy một trăm linh hai\" được viết là:",
+  "lua_chon": [
+   "$306,201$",
+   "$306,102$",
+   "$326,201$",
+   "$326,102$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân thì viết phần nguyên, đặt dấu phẩy, rồi viết phần thập phân như một số tự nhiên.\n\n**Bước 1.** Viết phần nguyên: \"ba trăm hai mươi sáu\" gồm 3 trăm, 2 chục, 6 đơn vị nên phần nguyên là 326.\n\n**Bước 2.** Viết phần thập phân: \"một trăm linh hai\" là số 102, gồm ba chữ số.\n\n**Bước 3.** Ghép phần nguyên với phần thập phân bằng dấu phẩy rồi đối chiếu với các phương án.\n\n**Chú ý:** từ \"linh\" báo hiệu chữ số 0 ở hàng chục, nên \"một trăm linh hai\" là 102 chứ không phải 112 hay 12.\n\n**Phần 2. Trình bày**\n\nPhần nguyên là 326, phần thập phân là 102 nên số cần viết là $326,102$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000459",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số $498,2929$ đến hàng phần trăm ta được số:",
+  "lua_chon": [
+   "$500$",
+   "$498,29$",
+   "$498,3$",
+   "$498,293$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm tròn đến hàng phần trăm thì giữ lại hai chữ số ở phần thập phân và nhìn chữ số ngay bên phải để quyết định.\n\n**Bước 1.** Xác định hàng phần trăm là hàng thứ hai sau dấu phẩy, nên phần giữ lại là $498,29$.\n\n**Bước 2.** Nhìn chữ số ngay sau hàng phần trăm; chữ số đó bé hơn 5 thì giữ nguyên chữ số hàng phần trăm, từ 5 trở lên thì cộng thêm 1.\n\n**Bước 3.** Viết kết quả làm tròn rồi đối chiếu với các phương án.\n\n**Chú ý:** làm tròn đến hàng phần trăm thì kết quả phải có đúng hai chữ số sau dấu phẩy.\n\n**Phần 2. Trình bày**\n\nChữ số hàng phần trăm là 9, chữ số ngay sau nó là 2, bé hơn 5 nên giữ nguyên.\n\nLàm tròn $498,2929$ đến hàng phần trăm được $498,29$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000461",
+  "loai": "trac_nghiem",
+  "de": "Trong số thập phân $286,941$, giá trị của chữ số 8 gấp giá trị của chữ số 4 số lần là:",
+  "lua_chon": [
+   "20 000 lần",
+   "2 000 lần",
+   "200 lần",
+   "200 000 lần"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm giá trị của từng chữ số theo hàng của nó, rồi lấy giá trị lớn chia cho giá trị bé.\n\n**Bước 1.** Xác định hàng của chữ số 8: nó đứng ở hàng chục của phần nguyên nên có giá trị là 80.\n\n**Bước 2.** Xác định hàng của chữ số 4: nó đứng ở hàng phần trăm của phần thập phân nên có giá trị là $0,04$.\n\n**Bước 3.** Lấy giá trị của chữ số 8 chia cho giá trị của chữ số 4 để biết gấp bao nhiêu lần.\n\n**Chú ý:** chữ số 9 ở hàng phần mười, chữ số 4 ở hàng phần trăm, đừng nhầm hai hàng này.\n\n**Phần 2. Trình bày**\n\nChữ số 8 ở hàng chục nên có giá trị là 80.\n\nChữ số 4 ở hàng phần trăm nên có giá trị là $0,04$.\n\n$80:0,04=2000$\n\nVậy giá trị của chữ số 8 gấp giá trị của chữ số 4 là 2000 lần.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000464",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $526,12+280,93$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng số thập phân thì đặt các chữ số cùng hàng thẳng cột, dấu phẩy thẳng dấu phẩy, rồi cộng như số tự nhiên.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho dấu phẩy thẳng cột với dấu phẩy.\n\n**Bước 2.** Cộng từ phải sang trái; khi tổng một hàng từ 10 trở lên thì viết hàng đó và nhớ 1 sang hàng bên trái.\n\n**Bước 3.** Viết dấu phẩy ở kết quả thẳng cột với các dấu phẩy ở trên.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}526,12\\\\ +\\ \\ 280,93\\\\ \\hline 807,05\\end{array}$\n\n$526,12+280,93=807,05$"
+ },
+ {
+  "ma_cau": "T105000000465",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $608,16-105,72$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ số thập phân thì đặt dấu phẩy thẳng dấu phẩy, trừ từ phải sang trái, hàng nào không trừ được thì mượn 1 ở hàng bên trái.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho dấu phẩy thẳng cột với dấu phẩy.\n\n**Bước 2.** Trừ từ hàng phần trăm sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền trước.\n\n**Bước 3.** Viết dấu phẩy ở hiệu thẳng cột rồi đọc kết quả.\n\n**Chú ý:** thử lại bằng phép cộng: hiệu cộng số trừ phải bằng số bị trừ.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}608,16\\\\ -\\ \\ 105,72\\\\ \\hline 502,44\\end{array}$\n\n$608,16-105,72=502,44$"
+ },
+ {
+  "ma_cau": "T105000000466",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $481,26\\times 0,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân số thập phân thì nhân như số tự nhiên, rồi đếm xem ở hai thừa số có tất cả bao nhiêu chữ số ở phần thập phân để đặt dấu phẩy.\n\n**Bước 1.** Bỏ dấu phẩy, nhân $48126$ với 5 như phép nhân số tự nhiên.\n\n**Bước 2.** Đếm chữ số phần thập phân: thừa số $481,26$ có hai chữ số, thừa số $0,5$ có một chữ số, tất cả ba chữ số.\n\n**Bước 3.** Ở tích, dùng dấu phẩy tách ba chữ số kể từ phải sang trái.\n\n**Chú ý:** kết quả $240,630$ có thể bỏ chữ số 0 ở tận cùng phần thập phân, viết thành $240,63$.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}481,26\\\\ \\times\\ \\ 0,5\\\\ \\hline 240,630\\end{array}$\n\n$481,26\\times 0,5=240,63$"
+ },
+ {
+  "ma_cau": "T105000000468",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $195,4-397,8:17+23,5$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có cộng, trừ, chia mà không có ngoặc: làm phép chia trước, rồi cộng trừ từ trái sang phải.\n\n**Bước 1.** Nhận ra phép chia $397,8:17$ phải làm trước.\n\n**Bước 2.** Lấy $195,4$ trừ đi thương vừa tìm được.\n\n**Bước 3.** Cuối cùng cộng kết quả với $23,5$.\n\n**Chú ý:** không được trừ $195,4-397,8$ trước vì $397,8$ phải chia cho 17 trước.\n\n**Phần 2. Trình bày**\n\n$195,4-397,8:17+23,5$\n\n$=195,4-23,4+23,5$\n\n$=172+23,5$\n\n$=195,5$"
+ },
+ {
+  "ma_cau": "T105000000469",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $460,4:8+7,23-25,19$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức có chia, cộng, trừ: làm phép chia trước, rồi cộng trừ từ trái sang phải.\n\n**Bước 1.** Làm phép chia $460,4:8$ trước vì phép chia được ưu tiên hơn phép cộng và phép trừ.\n\n**Bước 2.** Cộng thương vừa tìm được với $7,23$.\n\n**Bước 3.** Cuối cùng lấy kết quả đó trừ đi $25,19$ để ra giá trị biểu thức.\n\n**Chú ý:** khi chia số thập phân cho số tự nhiên, viết dấu phẩy ở thương ngay khi hạ chữ số đầu tiên của phần thập phân.\n\n**Phần 2. Trình bày**\n\n$460,4:8+7,23-25,19$\n\n$=57,55+7,23-25,19$\n\n$=64,78-25,19$\n\n$=39,59$"
+ },
+ {
+  "ma_cau": "T105000000476",
+  "loai": "trac_nghiem",
+  "de": "Kết quả phép tính $345,67+654,22$ được làm tròn đến hàng phần mười là:",
+  "lua_chon": [
+   "$989,9$",
+   "$999,0$",
+   "$999,9$",
+   "$1000$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phải tính ra tổng trước, rồi mới làm tròn đến hàng phần mười bằng cách nhìn chữ số hàng phần trăm.\n\n**Bước 1.** Cộng hai số thập phân, đặt các chữ số cùng hàng thẳng cột và nhớ dấu phẩy.\n\n**Bước 2.** Làm tròn đến hàng phần mười: giữ lại một chữ số sau dấu phẩy và nhìn chữ số hàng phần trăm đứng ngay sau nó.\n\n**Bước 3.** Chữ số hàng phần trăm từ 5 trở lên thì tăng chữ số hàng phần mười thêm 1, bé hơn 5 thì giữ nguyên.\n\n**Chú ý:** $999,89$ làm tròn lên $999,9$ chứ không phải $1000$, vì chỉ làm tròn đến hàng phần mười.\n\n**Phần 2. Trình bày**\n\n$345,67+654,22=999,89$\n\nSố $999,89$ có chữ số hàng phần trăm là 9, lớn hơn 5 nên làm tròn lên: $999,89\\approx 999,9$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000486",
+  "loai": "trac_nghiem",
+  "de": "Số thập phân gồm 3 chục, 2 đơn vị, 6 phần mười, 8 phần trăm viết là:",
+  "lua_chon": [
+   "$32,68$",
+   "$32,068$",
+   "$32,86$",
+   "$32,086$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân thì viết phần nguyên, dấu phẩy, rồi phần thập phân theo đúng thứ tự các hàng.\n\n**Bước 1.** Viết phần nguyên: 3 chục và 2 đơn vị nên phần nguyên là 32.\n\n**Bước 2.** Viết phần thập phân: hàng phần mười là 6, hàng phần trăm là 8 nên phần thập phân là hai chữ số 6 rồi 8.\n\n**Bước 3.** Ghép phần nguyên với phần thập phân, ngăn cách bằng dấu phẩy rồi đối chiếu với các phương án.\n\n**Chú ý:** hai hàng phần mười và phần trăm đứng liền nhau ngay sau dấu phẩy, không có chữ số 0 chen vào giữa.\n\n**Phần 2. Trình bày**\n\nPhần nguyên là 32, phần thập phân là 68 nên số cần viết là $32,68$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T105000000489",
+  "loai": "trac_nghiem",
+  "de": "Trong số thập phân $147,285$, giá trị của chữ số 1 gấp giá trị của chữ số 2 số lần là:",
+  "lua_chon": [
+   "500 lần",
+   "100 lần",
+   "200 lần",
+   "400 lần"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn biết một giá trị gấp giá trị kia mấy lần thì tìm giá trị của từng chữ số theo hàng rồi lấy số lớn chia số bé.\n\n**Bước 1.** Chữ số 1 đứng ở hàng trăm nên có giá trị là 100.\n\n**Bước 2.** Chữ số 2 đứng ở hàng phần mười (chữ số đầu tiên ngay sau dấu phẩy) nên có giá trị là $0,2$.\n\n**Bước 3.** Lấy giá trị của chữ số 1 chia cho giá trị của chữ số 2 để biết gấp bao nhiêu lần rồi đối chiếu với các phương án.\n\n**Chú ý:** chữ số 2 ở phần thập phân nên có giá trị $0,2$ chứ không phải 2.\n\n**Phần 2. Trình bày**\n\nGiá trị của chữ số 1 là 100, giá trị của chữ số 2 là $0,2$.\n\n$100:0,2=500$\n\nGiá trị của chữ số 1 gấp giá trị của chữ số 2 là 500 lần.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T105000000492",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $298,24+21,68$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng số thập phân thì đặt dấu phẩy thẳng dấu phẩy, các chữ số cùng hàng thẳng cột rồi cộng như số tự nhiên.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho dấu phẩy thẳng cột và các chữ số cùng hàng thẳng nhau.\n\n**Bước 2.** Cộng từ phải sang trái như cộng số tự nhiên; tổng ở một hàng từ 10 trở lên thì viết hàng đó và nhớ 1 sang hàng bên trái.\n\n**Bước 3.** Đặt dấu phẩy ở tổng thẳng với các dấu phẩy ở hai số hạng.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}298,24\\\\ +\\ \\ 21,68\\\\ \\hline 319,92\\end{array}$\n\n$298,24+21,68=319,92$"
+ },
+ {
+  "ma_cau": "T105000000493",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $178,37-134,19$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ số thập phân thì đặt dấu phẩy thẳng dấu phẩy rồi trừ như số tự nhiên, hàng nào không trừ được thì mượn 1 ở hàng bên trái.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho dấu phẩy thẳng cột.\n\n**Bước 2.** Trừ từ phải sang trái; ở hàng phần trăm $7-9$ không trừ được nên mượn 1 ở hàng phần mười.\n\n**Bước 3.** Tính hết các hàng rồi đặt dấu phẩy ở hiệu thẳng với các dấu phẩy ở trên.\n\n**Chú ý:** thử lại bằng phép cộng: hiệu cộng số trừ phải bằng số bị trừ.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}178,37\\\\ -\\ \\ 134,19\\\\ \\hline 44,18\\end{array}$\n\n$178,37-134,19=44,18$"
+ },
+ {
+  "ma_cau": "T105000000494",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $25,14\\times 34$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân số thập phân thì nhân như số tự nhiên, rồi đếm số chữ số ở phần thập phân của thừa số để đặt dấu phẩy ở tích.\n\n**Bước 1.** Bỏ qua dấu phẩy, nhân 2514 với 4 được tích riêng thứ nhất là 10056.\n\n**Bước 2.** Nhân 2514 với 3 được tích riêng thứ hai là 7542, viết lùi sang trái một cột vì đang nhân với 3 chục.\n\n**Bước 3.** Cộng hai tích riêng được 85476, rồi đặt dấu phẩy ở tích sao cho có hai chữ số ở phần thập phân (vì thừa số $25,14$ có hai chữ số ở phần thập phân).\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}25,14\\\\ \\times\\ \\ 34\\\\ \\hline 10056\\\\ 7542\\phantom{0}\\\\ \\hline 854,76\\end{array}$\n\n$25,14\\times 34=854,76$"
+ },
+ {
+  "ma_cau": "T105000000495",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $119,48:29$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia số thập phân cho số tự nhiên thì chia phần nguyên trước, khi hạ chữ số đầu tiên của phần thập phân xuống thì viết dấu phẩy ở thương.\n\n**Bước 1.** Chia phần nguyên: lấy 119 chia 29 được 4, dư 3.\n\n**Bước 2.** Viết dấu phẩy ở thương rồi hạ chữ số 4 ở phần thập phân xuống, chia 34 cho 29 được 1, dư 5.\n\n**Bước 3.** Hạ chữ số 8 xuống được 58, chia cho 29 được 2 và không còn dư.\n\n**Chú ý:** thử lại bằng phép nhân: thương nhân số chia phải bằng số bị chia.\n\n**Phần 2. Trình bày**\n\n$119:29=4$ (dư 3), viết dấu phẩy ở thương, hạ 4 được $34$; $34:29=1$ (dư 5), hạ 8 được $58$; $58:29=2$ (dư 0).\n\n$119,48:29=4,12$"
+ },
+ {
+  "ma_cau": "T105000000497",
+  "loai": "tu_luan",
+  "de": "Tính bằng cách thuận tiện: \n$126,98\\times 34,56+35,44\\times 126,98+30\\times 126,98-2698$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba tích đầu có chung thừa số $126,98$ nên đặt thừa số chung ra ngoài (nhân một số với một tổng).\n\n**Bước 1.** Nhận ra ba tích $126,98\\times 34,56$, $35,44\\times 126,98$ và $30\\times 126,98$ cùng có thừa số $126,98$.\n\n**Bước 2.** Đặt $126,98$ làm thừa số chung, ba số còn lại cộng với nhau trong ngoặc.\n\n**Bước 3.** Tổng trong ngoặc là số tròn trăm nên nhân với $126,98$ rất dễ, cuối cùng mới trừ đi 2698.\n\n**Chú ý:** phép trừ 2698 đứng ngoài, không đặt vào trong ngoặc.\n\n**Phần 2. Trình bày**\n\n$126,98\\times 34,56+35,44\\times 126,98+30\\times 126,98-2698$\n\n$=126,98\\times(34,56+35,44+30)-2698$\n\n$=126,98\\times 100-2698$\n\n$=12698-2698$\n\n$=10000$"
+ },
+ {
+  "ma_cau": "T105000000500",
+  "loai": "trac_nghiem",
+  "de": "Làm tròn số thập phân $38,5942$ đến hàng phần nghìn ta được:",
+  "lua_chon": [
+   "$38,594$",
+   "$38,595$",
+   "$38,59$",
+   "$38,6$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** làm tròn đến hàng nào thì nhìn chữ số ngay bên phải hàng đó: từ 5 trở lên thì thêm 1 vào hàng làm tròn, bé hơn 5 thì giữ nguyên.\n\n**Bước 1.** Xác định hàng phần nghìn: sau dấu phẩy, hàng phần mười, phần trăm, phần nghìn lần lượt là các chữ số 5, 9, 4.\n\n**Bước 2.** Nhìn chữ số ngay bên phải hàng phần nghìn, đó là chữ số 2 ở hàng phần mười nghìn.\n\n**Bước 3.** Chữ số 2 bé hơn 5 nên giữ nguyên chữ số 4 ở hàng phần nghìn, bỏ chữ số 2 rồi đối chiếu với các phương án.\n\n**Chú ý:** phương án $38,59$ là làm tròn đến hàng phần trăm, còn $38,6$ là làm tròn đến hàng phần mười, không phải hàng phần nghìn.\n\n**Phần 2. Trình bày**\n\nChữ số bên phải hàng phần nghìn là 2, bé hơn 5 nên $38,5942\\approx 38,594$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T105000000504",
+  "loai": "trac_nghiem",
+  "de": "Cô Lan mua tôm giống thả vào ao để nuôi. Ao thứ nhất cô thả 4,3 tạ tôm. Khối lượng tôm cô thả vào ao thứ hai nhiều hơn ao thứ nhất 1,2 tạ. Khối lượng tôm cô thả vào ao thứ ba ít hơn ao thứ nhất 0,6 tạ. Vậy cô Lan đã thả tất cả khối lượng tôm là:",
+  "lua_chon": [
+   "14,9 tạ",
+   "16,2 tạ",
+   "15,6 tạ",
+   "13,5 tạ"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai ao sau đều so sánh với ao thứ nhất, nên tìm khối lượng từng ao rồi cộng cả ba ao.\n\n**Bước 1.** Ao thứ hai nhiều hơn ao thứ nhất nên lấy khối lượng ao thứ nhất cộng thêm 1,2 tạ.\n\n**Bước 2.** Ao thứ ba ít hơn ao thứ nhất nên lấy khối lượng ao thứ nhất trừ đi 0,6 tạ.\n\n**Bước 3.** Cộng khối lượng của cả ba ao để ra tổng rồi đối chiếu với các phương án.\n\n**Chú ý:** cả hai ao sau đều tính theo ao thứ nhất, không tính ao thứ ba theo ao thứ hai.\n\n**Phần 2. Trình bày**\n\nBài giải\n\nKhối lượng tôm ở ao thứ hai là: $4,3+1,2=5,5$ (tạ)\n\nKhối lượng tôm ở ao thứ ba là: $4,3-0,6=3,7$ (tạ)\n\nCô Lan đã thả tất cả số tạ tôm là: $4,3+5,5+3,7=13,5$ (tạ)\n\nĐáp số: 13,5 tạ.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000506",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $302,163+148,229$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng số thập phân thì đặt dấu phẩy thẳng dấu phẩy, các chữ số cùng hàng thẳng cột, rồi cộng như cộng số tự nhiên.\n\n**Bước 1.** Viết số hạng thứ hai dưới số hạng thứ nhất sao cho dấu phẩy thẳng dấu phẩy và các chữ số cùng hàng thẳng cột.\n\n**Bước 2.** Cộng từ phải sang trái, hàng nào có tổng từ 10 trở lên thì viết hàng đó và nhớ 1 sang hàng bên trái.\n\n**Bước 3.** Viết dấu phẩy ở tổng thẳng cột với các dấu phẩy ở hai số hạng.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}302,163\\\\ +\\ 148,229\\\\ \\hline 450,392\\end{array}$\n\n$302,163+148,229=450,392$"
+ },
+ {
+  "ma_cau": "T105000000507",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $198,984-129,739$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ số thập phân thì đặt dấu phẩy thẳng dấu phẩy, rồi trừ như trừ số tự nhiên từ phải sang trái.\n\n**Bước 1.** Viết số trừ dưới số bị trừ sao cho dấu phẩy thẳng dấu phẩy và các chữ số cùng hàng thẳng cột.\n\n**Bước 2.** Trừ từ phải sang trái; hàng nào số bị trừ bé hơn số trừ thì mượn 1 ở hàng liền bên trái.\n\n**Bước 3.** Viết dấu phẩy ở hiệu thẳng cột với các dấu phẩy ở hai số rồi thử lại bằng phép cộng.\n\n**Chú ý:** hai số đều có ba chữ số ở phần thập phân nên không cần thêm chữ số 0.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}198,984\\\\ -\\ 129,739\\\\ \\hline 69,245\\end{array}$\n\n$198,984-129,739=69,245$"
+ },
+ {
+  "ma_cau": "T105000000508",
+  "loai": "tu_luan",
+  "de": "Đặt tính rồi tính: $2,171\\times 1,6$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân số thập phân thì nhân như nhân số tự nhiên, rồi đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy ở tích.\n\n**Bước 1.** Bỏ qua dấu phẩy, nhân 2171 với 6 được tích riêng thứ nhất là 13026.\n\n**Bước 2.** Nhân 2171 với 1 được tích riêng thứ hai là 2171, viết lùi sang trái một cột rồi cộng hai tích riêng được 34736.\n\n**Bước 3.** Thừa số thứ nhất có ba chữ số ở phần thập phân, thừa số thứ hai có một chữ số, tổng cộng bốn chữ số; vậy dùng dấu phẩy tách ra bốn chữ số ở bên phải tích.\n\n**Phần 2. Trình bày**\n\n$\\begin{array}{r}2,171\\\\ \\times\\ \\ 1,6\\\\ \\hline 13026\\\\ 2171\\phantom{0}\\\\ \\hline 3,4736\\end{array}$\n\n$2,171\\times 1,6=3,4736$"
+ }
+]

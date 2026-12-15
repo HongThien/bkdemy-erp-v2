@@ -1,0 +1,18 @@
+[
+ {"ma_cau": "T105000000005", "dang_bai_id": "NDB04371", "chac": "cao", "ly_do": "Đổi km² sang ha, một đơn vị, một ý."},
+ {"ma_cau": "T105000000018", "dang_bai_id": "NDB02141", "chac": "vua", "ly_do": "Tính diện tích sân HCN rồi ra ha; (c) C#2 chưa chốt, không khớp dạng tách nào."},
+ {"ma_cau": "T105000000071", "dang_bai_id": "NDB04371", "chac": "cao", "ly_do": "Đổi một đơn vị ha sang m² (số đo hỗn số), một ý."},
+ {"ma_cau": "T105000000120", "dang_bai_id": "NDB04370", "chac": "vua", "ly_do": "(f) Ý a, b hai đơn vị (04370), ý c, d một đơn vị (04371).", "dang_bai_id_2": "NDB04371", "ly_do_2": "Hai trong bốn ý là đổi một đơn vị."},
+ {"ma_cau": "T105000000308", "dang_bai_id": "NDB02141", "chac": "vua", "ly_do": "Trừ diện tích vườn quốc gia rồi đổi ha sang km²; không rõ có thuộc dạng tách tính 04368.", "dang_bai_id_2": "NDB04368", "ly_do_2": "Phép cộng trừ số đo diện tích rồi đổi đơn vị."},
+ {"ma_cau": "T105000000325", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00228 (ý c, d đổi tấn / kg trộn với diện tích, mục A ⇒ NDB02102)."},
+ {"ma_cau": "T105000000530", "dang_bai_id": "NDB04371", "chac": "cao", "ly_do": "Đổi km² sang ha, một đơn vị."},
+ {"ma_cau": "T105000000814", "dang_bai_id": "NDB04371", "chac": "cao", "ly_do": "Đổi ha sang km², một đơn vị."},
+ {"ma_cau": "T105000000820", "dang_bai_id": "NDB04371", "chac": "cao", "ly_do": "Đổi ha sang km², một đơn vị."},
+ {"ma_cau": "T105000000865", "dang_bai_id": "NDB04367", "chac": "cao", "ly_do": "Nối cột địa danh / đồ vật với số đo diện tích."},
+ {"ma_cau": "T105000000878", "dang_bai_id": "NDB02141", "chac": "vua", "ly_do": "Tính diện tích rừng HCN ra ha; (c) C#2 chưa chốt, không khớp dạng tách."},
+ {"ma_cau": "T105100205030", "dang_bai_id": "NDB04370", "chac": "cao", "ly_do": "Hai ý đều hai đơn vị (ha m², ha m²) về một đơn vị."},
+ {"ma_cau": "T105100205042", "dang_bai_id": "NDB04367", "chac": "vua", "ly_do": "So sánh một ý: tiêu đề 04367 có so sánh nhưng Nhận chỉ nói nhiều ý / nối; số đo hai đơn vị.", "dang_bai_id_2": "NDB04370", "ly_do_2": "Đổi 1 ha 5 m² về m² (hai đơn vị) để so."},
+ {"ma_cau": "T105100205048", "dang_bai_id": "NDB04367", "chac": "vua", "ly_do": "So sánh một ý: tiêu đề 04367 có so sánh nhưng Nhận chỉ nói nhiều ý / nối.", "dang_bai_id_2": "NDB04370", "ly_do_2": "Đổi 3 ha 200 m² (hai đơn vị) và km² về m² để so."},
+ {"ma_cau": "T105100205095", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00229 (tổng–hiệu là khâu chính, đổi 1 ha 500 m² chỉ là bước đầu)."},
+ {"ma_cau": "T105110103018", "dang_bai_id": "NDB04370", "chac": "vua", "ly_do": "8 km² 11 ha về một đơn vị, nhưng đáp số phân số thập phân; Nhận 04370 không nói rõ.", "dang_bai_id_2": "NDB02141", "ly_do_2": "Mục A: đáp số phân số thập phân ở lại 02141 (nhãn người T105110103022)."}
+]

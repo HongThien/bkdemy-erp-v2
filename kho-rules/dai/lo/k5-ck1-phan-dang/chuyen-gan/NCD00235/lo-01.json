@@ -1,0 +1,166 @@
+[
+ {
+  "ma_cau": "T105000000005",
+  "loai": "trac_nghiem",
+  "de": "$15~km^2=.........~ha$? Số thích hợp điền vào chỗ chấm là:",
+  "lua_chon": [
+   "500 000",
+   "150 000",
+   "15 000",
+   "1 500"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhớ $1\\ km^2=100\\ ha$.\n\n**Bước 1.** Đổi từ đơn vị lớn ($km^2$) sang đơn vị bé hơn ($ha$) nên ta làm phép nhân.\n\n**Bước 2.** Vì $1\\ km^2=100\\ ha$ nên lấy 15 nhân với 100.\n\n**Bước 3.** Tính ra kết quả rồi đối chiếu với bốn phương án của đề.\n\n**Chú ý:** $1\\ ha=10000\\ m^2$, còn $1\\ km^2=100\\ ha$; đừng nhầm hai mối liên hệ này.\n\n**Phần 2. Trình bày**\n\n$15\\ km^2=15\\times 100\\ ha=1500\\ ha$\n\nChọn D."
+ },
+ {
+  "ma_cau": "T105000000018",
+  "loai": "trac_nghiem",
+  "de": "Một sân bóng hình chữ nhật có chiều dài 50 m, chiều rộng 30 m. Hỏi sân bóng đó có diện tích là bao nhiêu?",
+  "lua_chon": [
+   "$150\\ m^2$",
+   "$0,15\\ ha^2$",
+   "$0,15\\ ha$",
+   "$0,15\\ km^2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính diện tích ra $m^2$ trước, rồi đổi sang héc-ta với $1\\ ha=10000\\ m^2$.\n\n**Bước 1.** Lấy chiều dài nhân chiều rộng: $50\\times 30=1500$, đơn vị là $m^2$.\n\n**Bước 2.** Không có phương án $1500\\ m^2$, nên đổi sang héc-ta bằng cách chia cho 10000.\n\n**Bước 3.** Được $0,15\\ ha$; loại phương án B vì không có đơn vị $ha^2$.\n\n**Chú ý:** $0,15\\ km^2$ bằng $15\\ ha$, lớn gấp 100 lần diện tích sân bóng.\n\n**Phần 2. Trình bày**\n\nDiện tích sân bóng là: $50\\times 30=1500$ ($m^2$)\n\n$1500\\ m^2=0,15\\ ha$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000071",
+  "loai": "trac_nghiem",
+  "de": "Số? $16\\dfrac{7}{100}~ha=.........~m^2$",
+  "lua_chon": [
+   "$1607$",
+   "$160700$",
+   "$16070$",
+   "$16070000$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi hỗn số ra số thập phân rồi đổi đơn vị diện tích, và nhớ $1\\ ha=10000\\ m^2$.\n\n**Bước 1.** Đổi hỗn số $16\\dfrac{7}{100}$ thành số thập phân: phần thập phân có hai chữ số.\n\n**Bước 2.** Hecta lớn hơn mét vuông nên đổi từ ha sang $m^2$ thì nhân, mỗi ha bằng 10000 $m^2$.\n\n**Bước 3.** Nhân số thập phân vừa tìm với 10000, tức là dịch dấu phẩy sang phải bốn chữ số, rồi chọn phương án.\n\n**Chú ý:** $1\\ ha=10000\\ m^2$, không phải 100 $m^2$ hay 1000 $m^2$.\n\n**Phần 2. Trình bày**\n\n$16\\dfrac{7}{100}\\ ha=16,07\\ ha$\n\n$16,07\\ ha=16,07\\times 10000\\ m^2=160700\\ m^2$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000120",
+  "loai": "tu_luan",
+  "de": "Số?\na) $11~km^2~35~ha=.........~km^2$\nb) $1~ha~346~m^2=.........~m^2$\nc) $2,390~ha=.........~m^2$\nd) $0,15~km^2=.........~m^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi đơn vị diện tích dựa vào các mối liên hệ $1\\ km^2=100\\ ha$ và $1\\ ha=10000\\ m^2$.\n\n**Bước 1.** Nhớ các mối liên hệ: $1\\ km^2=100\\ ha$; $1\\ ha=10000\\ m^2$.\n\n**Bước 2.** Ý a: đổi 35 ha ra $km^2$ bằng cách chia cho 100 rồi cộng với $11\\ km^2$.\n\n**Bước 3.** Ý b: đổi 1 ha ra $m^2$ rồi cộng thêm $346\\ m^2$.\n\n**Bước 4.** Ý c, d: đổi từ đơn vị lớn sang đơn vị bé nên nhân với số lần tương ứng, tức dịch dấu phẩy sang phải.\n\n**Chú ý:** hai đơn vị diện tích cạnh nhau hơn kém 100 lần, riêng ha và $m^2$ hơn kém 10000 lần.\n\n**Phần 2. Trình bày**\n\na) Đổi: $35\\ ha=0,35\\ km^2$\n\n$11\\ km^2\\ 35\\ ha=11,35\\ km^2$\n\nb) Đổi: $1\\ ha=10000\\ m^2$\n\n$1\\ ha\\ 346\\ m^2=10346\\ m^2$\n\nc) $2,390\\ ha=2,390\\times 10000\\ m^2=23900\\ m^2$\n\nd) $0,15\\ km^2=0,15\\times 100\\ ha=15\\ ha$\n\n$15\\ ha=15\\times 10000\\ m^2=150000\\ m^2$"
+ },
+ {
+  "ma_cau": "T105000000308",
+  "loai": "trac_nghiem",
+  "de": "Vườn quốc gia Cúc Phương có tổng diện tích là 22 200 ha. Trong đó, diện tích thuộc địa giới tỉnh Ninh Bình là 11 350 ha, diện tích thuộc địa giới tỉnh Thanh Hóa là 5 850 ha. Phần diện tích còn lại thuộc địa giới tỉnh Hòa Bình. Vậy diện tích thuộc địa giới tỉnh Hòa Bình là:",
+  "lua_chon": [
+   "$5\\ km^2$",
+   "$50\\ km^2$",
+   "$5000\\ km^2$",
+   "$500\\ km^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích còn lại bằng tổng diện tích trừ đi diện tích hai tỉnh kia, rồi đổi ra đơn vị của các phương án.\n\n**Bước 1.** Tính tổng diện tích của hai tỉnh Ninh Bình và Thanh Hóa.\n\n**Bước 2.** Lấy tổng diện tích của vườn trừ đi kết quả đó để được diện tích thuộc tỉnh Hòa Bình, tính theo héc-ta.\n\n**Bước 3.** Đổi từ héc-ta sang ki-lô-mét vuông, biết $1\\ km^2=100\\ ha$.\n\n**Chú ý:** các phương án đều tính bằng $km^2$ nên không được dừng lại ở số héc-ta.\n\n**Phần 2. Trình bày**\n\nDiện tích thuộc hai tỉnh Ninh Bình và Thanh Hóa là: $11350+5850=17200$ (ha)\n\nDiện tích thuộc tỉnh Hòa Bình là: $22200-17200=5000$ (ha)\n\nĐổi: $5000\\ ha=50\\ km^2$\n\nChọn B."
+ },
+ {
+  "ma_cau": "T105000000325",
+  "loai": "tu_luan",
+  "de": "Số?\na) $6~ha~4~m^2=.........~ha$\nb) $7~km^2~19~ha=.........~km^2$\nc) 9 tấn 17 yến $=.........$ tấn\nd) 54 kg 2 g $=.........$ kg",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi số đo hai đơn vị ra số đo một đơn vị: đổi phần đơn vị bé sang đơn vị lớn bằng số thập phân rồi cộng với phần nguyên.\n\n**Bước 1.** Nhớ các mối liên hệ: $1\\ ha=10000\\ m^2$; $1\\ km^2=100\\ ha$; 1 tấn $=100$ yến; 1 kg $=1000$ g.\n\n**Bước 2.** Đổi phần đơn vị bé sang đơn vị lớn: chia cho số lần tương ứng, viết thành số thập phân.\n\n**Bước 3.** Cộng phần nguyên với phần thập phân vừa đổi, chú ý đủ số chữ số 0 ở các hàng còn trống.\n\n**Chú ý:** từ mét vuông sang héc-ta phải chia cho 10000 nên phần thập phân ở ý a có bốn chữ số sau dấu phẩy, nhớ viết đủ các chữ số 0.\n\n**Phần 2. Trình bày**\n\na) Đổi: $4\\ m^2=0,0004\\ ha$\n\n$6\\ ha\\ 4\\ m^2=6,0004\\ ha$\n\nb) Đổi: $19\\ ha=0,19\\ km^2$\n\n$7\\ km^2\\ 19\\ ha=7,19\\ km^2$\n\nc) Đổi: 17 yến $=0,17$ tấn\n\n9 tấn 17 yến $=9,17$ tấn\n\nd) Đổi: 2 g $=0,002$ kg\n\n54 kg 2 g $=54,002$ kg"
+ },
+ {
+  "ma_cau": "T105000000530",
+  "loai": "trac_nghiem",
+  "de": "Số? $4,231~km^2=.........~ha$",
+  "lua_chon": [
+   "$42310$",
+   "$4231$",
+   "$423,1$",
+   "$42,31$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi từ đơn vị lớn sang đơn vị bé thì nhân, và $1\\ km^2=100\\ ha$.\n\n**Bước 1.** Ki-lô-mét vuông lớn hơn héc-ta nên khi đổi sang héc-ta ta làm phép nhân.\n\n**Bước 2.** Vì $1\\ km^2=100\\ ha$ nên lấy $4,231$ nhân với $100$, tức là dịch dấu phẩy sang phải hai chữ số.\n\n**Bước 3.** Viết kết quả rồi tìm phương án có cùng giá trị.\n\n**Chú ý:** $1\\ km^2=100\\ ha$ chứ không phải $1000\\ ha$ hay $10000\\ ha$, nên đáp số không thể là $4231$ hay $42310$.\n\n**Phần 2. Trình bày**\n\n$4,231\\ km^2=4,231\\times 100\\ ha=423,1\\ ha$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000814",
+  "loai": "trac_nghiem",
+  "de": "Chọn câu trả lời đúng.\nSố thích hợp với dấu ? của $1052\\,ha=?\\,km^2$ là:",
+  "lua_chon": [
+   "$0,1052$",
+   "$1,052$",
+   "$10,52$",
+   "$105,2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $1\\,km^2=100\\,ha$, nên đổi từ héc-ta sang ki-lô-mét vuông (đơn vị lớn hơn) thì chia cho 100.\n\n**Bước 1.** Nhớ quan hệ giữa hai đơn vị: $1\\,km^2=100\\,ha$.\n\n**Bước 2.** Đổi sang đơn vị lớn hơn nên lấy $1052$ chia cho $100$, tức dời dấu phẩy sang trái hai chữ số.\n\n**Bước 3.** So kết quả với các phương án.\n\n**Chú ý:** Không nhầm với $1\\,km^2=1000000\\,m^2$ — đề đang đổi từ héc-ta.\n\n**Phần 2. Trình bày**\n\nVì $1\\,km^2=100\\,ha$ nên:\n$1052:100=10,52$\n$1052\\,ha=10,52\\,km^2$\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000820",
+  "loai": "trac_nghiem",
+  "de": "Khoanh vào chữ đặt trước câu trả lời đúng.\nSố thích hợp điền vào chỗ chấm trong $2015\\,ha=.........\\,km^2$ là:",
+  "lua_chon": [
+   "0,2015",
+   "2,015",
+   "20,15",
+   "201,5"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $1\\,km^2=100\\,ha$, đổi từ đơn vị bé (ha) sang đơn vị lớn ($km^2$) thì chia cho 100.\n\n**Bước 1.** Nhớ quan hệ: 1 ki-lô-mét vuông bằng 100 héc-ta.\n\n**Bước 2.** Đổi sang đơn vị lớn hơn nên lấy 2015 chia cho 100.\n\n**Bước 3.** Chia cho 100 là dời dấu phẩy sang trái hai chữ số, được 20,15.\n\n**Chú ý:** Nếu nhầm $1\\,km^2=1000\\,ha$ sẽ chọn sai 2,015.\n\n**Phần 2. Trình bày**\n\n$2015:100=20,15$\n$2015\\,ha=20,15\\,km^2$\nChọn C."
+ },
+ {
+  "ma_cau": "T105000000865",
+  "loai": "tra_loi_ngan",
+  "de": "Nối địa danh / đồ vật với số đo diện tích thích hợp:\n1. Phường Ô Chợ Dừa\n2. Công viên Thống Nhất\n3. Viên gạch lát nền nhà\nA. $0,25$ $m^2$\nB. $1,83$ $km^2$\nC. 50 ha",
+  "dap_an": "1 – B; 2 – C; 3 – A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ước lượng độ lớn thật của từng vật rồi so với độ lớn của các đơn vị đo: $km^2$ lớn nhất, rồi đến ha, $m^2$ nhỏ nhất.\n\n**Bước 1.** Viên gạch lát nền nhỏ, cỡ nửa mét mỗi cạnh, nên diện tích chưa đến $1$ $m^2$: $0,25$ $m^2$.\n\n**Bước 2.** Một phường rộng hơn một công viên: phường ứng với số đo lớn nhất $1,83$ $km^2$.\n\n**Bước 3.** Công viên ứng với 50 ha (50 ha = $0,5$ $km^2$, bé hơn $1,83$ $km^2$).\n\n**Phần 2. Trình bày**\n\n1 – B: Phường Ô Chợ Dừa rộng $1,83$ $km^2$.\n\n2 – C: Công viên Thống Nhất rộng 50 ha.\n\n3 – A: Viên gạch lát nền nhà rộng $0,25$ $m^2$."
+ },
+ {
+  "ma_cau": "T105000000878",
+  "loai": "tra_loi_ngan",
+  "de": "Một khu rừng hình chữ nhật có chiều dài 9000 m, chiều rộng là 5 km. Hỏi diện tích khu rừng đó bằng bao nhiêu héc-ta?\nTrả lời: ………",
+  "dap_an": "4500 ha",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa hai cạnh về cùng đơn vị rồi tính diện tích, sau đó đổi ra héc-ta.\n\n**Bước 1.** Đổi 9000 m = 9 km.\n\n**Bước 2.** Diện tích: $9\\times 5=45$ $km^2$.\n\n**Bước 3.** $1$ $km^2$ = 100 ha nên $45$ $km^2$ = 4500 ha.\n\n**Chú ý:** không nhân $9000\\times 5$ khi hai cạnh khác đơn vị.\n\n**Phần 2. Trình bày**\n\nĐổi: 9000 m = 9 km\n\nDiện tích khu rừng là: $9\\times 5=45$ ($km^2$)\n\nĐổi: $45$ $km^2$ = 4500 ha\n\nTrả lời: 4500 ha."
+ },
+ {
+  "ma_cau": "T105100205030",
+  "loai": "tra_loi_ngan",
+  "de": "Viết số thập phân thích hợp vào chỗ chấm.\n17 ha 500 m² = ................................ ha.\n500 ha 500 m² = ............................. km².",
+  "dap_an": "17,05; 5,0005",
+  "loi_giai": "Ta có: 1 ha = 10 000 m².\n500 m² = 0,05 ha.\n17 ha 500 m² = 17,05 ha.\nTa có: 100 ha = 1 km² và 1 km² = 1 000 000 m².\n500 ha = 5 km².\n500 m² = 0,0005 km².\n500 ha 500 m² = 5,0005 km²."
+ },
+ {
+  "ma_cau": "T105100205042",
+  "loai": "tra_loi_ngan",
+  "de": "Điền dấu $>, <, =$ thích hợp vào chỗ chấm.\n1 ha 5 m$^2$ ......... 10 005 m$^2$.",
+  "dap_an": "=",
+  "loi_giai": "Ta có: 1 ha = 10 000 m$^2$.\n1 ha 5 m$^2$ = 10 005 m$^2$.\nVậy:\n1 ha 5 m$^2$ = 10 005 m$^2$."
+ },
+ {
+  "ma_cau": "T105100205048",
+  "loai": "tra_loi_ngan",
+  "de": "Điền dấu $>, <, =$ thích hợp vào chỗ chấm.\n3 ha $200~\\mathrm{m^2}$ ......... 0,04 $\\mathrm{km^2}$.",
+  "dap_an": "<",
+  "loi_giai": "Ta có: 1 ha = $10\\ 000\\ \\mathrm{m^2}$.\n3 ha $200\\ \\mathrm{m^2}$ = $30\\ 200\\ \\mathrm{m^2}$.\nTa có: 1 $\\mathrm{km^2}$ = $1\\ 000\\ 000\\ \\mathrm{m^2}$.\n$0,04\\ \\mathrm{km^2}$ = $40\\ 000\\ \\mathrm{m^2}$.\nVì $30\\ 200\\ \\mathrm{m^2}$ < $40\\ 000\\ \\mathrm{m^2}$ nên:\n3 ha $200\\ \\mathrm{m^2}$ < $0,04\\ \\mathrm{km^2}$."
+ },
+ {
+  "ma_cau": "T105100205095",
+  "loai": "trac_nghiem",
+  "de": "Tổng diện tích hai mảnh đất trồng khoai tây và ngô là 1 ha 500 m², diện tích mảnh đất trồng khoai tây nhỏ hơn diện tích mảnh đất trồng ngô là 600 m². Vậy diện tích mảnh đất trồng khoai tây và trồng ngô lần lượt là:",
+  "lua_chon": [
+   "6 000 m² và 4 500 m².",
+   "4 950 m² và 5 550 m².",
+   "5 600 m² và 4 900 m².",
+   "5 550 m² và 4 950 m²."
+  ],
+  "dap_an": "B",
+  "loi_giai": "Đổi tổng diện tích về đơn vị mét vuông.\nTìm diện tích mảnh đất trồng khoai tây bằng cách lấy tổng trừ hiệu rồi chia cho 2.\nTìm diện tích mảnh đất trồng ngô bằng cách lấy diện tích mảnh đất trồng khoai tây cộng với hiệu.\nGiải chi tiết:\nĐổi: 1 ha 500 m² = 10 500 m².\nDiện tích mảnh đất trồng khoai tây là:\n(10 500 − 600) : 2 = 4 950 (m²)\nDiện tích mảnh đất trồng ngô là:\n4 950 + 600 = 5 550 (m²)\nĐáp số: Khoai tây: 4 950 m²; ngô: 5 550 m².\nChọn B."
+ },
+ {
+  "ma_cau": "T105110103018",
+  "loai": "trac_nghiem",
+  "de": "Phân số thập phân thích hợp điền vào chỗ chấm là:\n8 km² 11 ha = ................ km².",
+  "lua_chon": [
+   "\\dfrac{19}{100}.",
+   "\\dfrac{8 110}{100}.",
+   "\\dfrac{81}{100}.",
+   "\\dfrac{811}{100}."
+  ],
+  "dap_an": "D",
+  "loi_giai": "Dựa vào quan hệ 1 km² = 100 ha để đổi 11 ha sang ki-lô-mét vuông.\nCộng với 8 km² rồi viết kết quả dưới dạng phân số thập phân.\nGiải chi tiết:\nVì 1 km² = 100 ha nên:\n11 ha = \\dfrac{11}{100} km².\nTa có:\n8 km² 11 ha = (8 + \\dfrac{11}{100}) km²\n= (\\dfrac{800}{100} + \\dfrac{11}{100}) km²\n= \\dfrac{811}{100} km².\nVậy phân số thập phân cần điền là \\dfrac{811}{100}.\nĐáp số: \\dfrac{811}{100}.\nChọn D."
+ }
+]

@@ -1,0 +1,406 @@
+[
+ {
+  "ma_cau": "T105000000649",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Vẽ/chỉ đường cao ứng với đáy, không đếm tam giác"
+ },
+ {
+  "ma_cau": "T105000000651",
+  "dang_bai_id": "NDB03617",
+  "chac": "vua",
+  "ly_do": "(c)(d) 03617 có ⚠; hình ghép trên lưới đếm ô",
+  "dang_bai_id_2": "NDB04362",
+  "ly_do_2": "ghép tam giác vuông và hình thang, cộng diện tích"
+ },
+ {
+  "ma_cau": "T105000000652",
+  "dang_bai_id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính tiền cỏ"
+ },
+ {
+  "ma_cau": "T105000000656",
+  "dang_bai_id": "NDB04343",
+  "chac": "cao",
+  "ly_do": "Cho đủ hai đáy và chiều cao cùng đơn vị, thay thẳng"
+ },
+ {
+  "ma_cau": "T105000000657",
+  "dang_bai_id": "NDB04341",
+  "chac": "vua",
+  "ly_do": "(e) đề không ghi số đo, phụ thuộc hình 1; còn nhân 6 lần",
+  "dang_bai_id_2": "NDB04340",
+  "ly_do_2": "hình thang ghép sáu bàn, bước sau nhân 6"
+ },
+ {
+  "ma_cau": "T105000000658",
+  "dang_bai_id": "NDB03617",
+  "chac": "vua",
+  "ly_do": "(d) 03617 có ⚠; ba tam giác trên lưới đếm ô",
+  "dang_bai_id_2": "NDB04354",
+  "ly_do_2": "đáy và chiều cao đọc ra rồi thay vào quy tắc"
+ },
+ {
+  "ma_cau": "T105000000663",
+  "dang_bai_id": "NDB04348",
+  "chac": "cao",
+  "ly_do": "Bảng chu vi hình tròn cho đường kính"
+ },
+ {
+  "ma_cau": "T105000000665",
+  "dang_bai_id": "NDB04341",
+  "chac": "vua",
+  "ly_do": "(e) số đo chỉ có trên hình vẽ; có thể tách lúa + ngô",
+  "dang_bai_id_2": "NDB04362",
+  "ly_do_2": "chia hình chữ nhật và tam giác"
+ },
+ {
+  "ma_cau": "T105000000666",
+  "dang_bai_id": "NDB04345",
+  "chac": "cao",
+  "ly_do": "Chu vi nửa hình tròn, cộng thêm đường kính"
+ },
+ {
+  "ma_cau": "T105000000667",
+  "dang_bai_id": "NDB04350",
+  "chac": "vua",
+  "ly_do": "Tam giác trong HCN nhưng hỏi tính chất không đổi, không tính số",
+  "dang_bai_id_2": "NDB03603",
+  "ly_do_2": "hai đỉnh E đổi chỗ, chiều cao không đổi"
+ },
+ {
+  "ma_cau": "T105000000668",
+  "dang_bai_id": "NDB04348",
+  "chac": "cao",
+  "ly_do": "Bảng chu vi hình tròn cho bán kính"
+ },
+ {
+  "ma_cau": "T105000000669",
+  "dang_bai_id": "NDB04348",
+  "chac": "vua",
+  "ly_do": "Chu vi hình tròn cộng 15 cm chồng; bán kính đọc từ hình, không khớp rõ dạng tách",
+  "dang_bai_id_2": "NDB04346",
+  "ly_do_2": "bài thực tế có bước cộng sau chu vi"
+ },
+ {
+  "ma_cau": "T105000000671",
+  "dang_bai_id": "NDB03617",
+  "chac": "vua",
+  "ly_do": "(d) 03617 có ⚠; hình thang trên lưới đếm ô",
+  "dang_bai_id_2": "NDB04341",
+  "ly_do_2": "đọc đáy, chiều cao từ hình vẽ"
+ },
+ {
+  "ma_cau": "T105000000674",
+  "dang_bai_id": "NDB03617",
+  "chac": "vua",
+  "ly_do": "(d) 03617 có ⚠; hình thang trên lưới, đổi ô sang cm",
+  "dang_bai_id_2": "NDB04341",
+  "ly_do_2": "đọc đáy, chiều cao từ hình vẽ"
+ },
+ {
+  "ma_cau": "T105000000675",
+  "dang_bai_id": "NDB04348",
+  "chac": "vua",
+  "ly_do": "So sánh chu vi vuông, HCN, tròn; không có dạng chu vi hình khác, nghiêng phần hình tròn",
+  "dang_bai_id_2": "NDB04392",
+  "ly_do_2": "so chu vi nhiều hình khác loại"
+ },
+ {
+  "ma_cau": "T105000000676",
+  "dang_bai_id": "NDB04348",
+  "chac": "vua",
+  "ly_do": "Dây thép = chu vi hình tròn + hai thanh, hỏi đúng sai biểu thức",
+  "dang_bai_id_2": "NDB04346",
+  "ly_do_2": "bài thực tế chu vi có thêm bước"
+ },
+ {
+  "ma_cau": "T105000000679",
+  "dang_bai_id": "NDB04343",
+  "chac": "cao",
+  "ly_do": "Bảng cho hai đáy m, n và chiều cao h, thay thẳng"
+ },
+ {
+  "ma_cau": "T105000000680",
+  "dang_bai_id": "NDB04343",
+  "chac": "vua",
+  "ly_do": "Hai đáy cm, chiều cao dm phải đổi; không có dạng tách riêng cho hình thang",
+  "dang_bai_id_2": "NDB02149",
+  "ly_do_2": "không khớp dạng tách nào rõ, giữ dạng cũ"
+ },
+ {
+  "ma_cau": "T105000000683",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Vẽ/chỉ đường cao ứng với đáy, không đếm tam giác"
+ },
+ {
+  "ma_cau": "T105000000684",
+  "dang_bai_id": "NDB04346",
+  "chac": "vua",
+  "ly_do": "Chu vi gốc cây ×3 vòng rồi cộng đoạn thừa, đổi dm sang m",
+  "dang_bai_id_2": "NDB04348",
+  "ly_do_2": "chỉ là chu vi hình tròn"
+ },
+ {
+  "ma_cau": "T105000000685",
+  "dang_bai_id": "NDB04345",
+  "chac": "vua",
+  "ly_do": "(c) độ dài đường ghép từ nửa đường tròn là C#4 chưa chốt",
+  "dang_bai_id_2": "NDB04348",
+  "ly_do_2": "so tổng chu vi các nửa đường tròn"
+ },
+ {
+  "ma_cau": "T105000000686",
+  "dang_bai_id": "NDB04362",
+  "chac": "cao",
+  "ly_do": "Chia sẵn hình thang + tam giác rồi cộng diện tích"
+ },
+ {
+  "ma_cau": "T105000000687",
+  "dang_bai_id": "NDB04357",
+  "chac": "cao",
+  "ly_do": "Phân loại tam giác nhọn, vuông, tù, đều theo đồ vật"
+ },
+ {
+  "ma_cau": "T105000000691",
+  "dang_bai_id": "NDB04362",
+  "chac": "cao",
+  "ly_do": "Chia mảnh đất thành HCN và hai tam giác vuông rồi cộng"
+ },
+ {
+  "ma_cau": "T105000000692",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Điền đường cao ứng với đáy"
+ },
+ {
+  "ma_cau": "T105000000693",
+  "dang_bai_id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Bảng diện tích hình tròn cho bán kính"
+ },
+ {
+  "ma_cau": "T105000000694",
+  "dang_bai_id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho bán kính, hỏi diện tích hình tròn"
+ },
+ {
+  "ma_cau": "T105000000695",
+  "dang_bai_id": "NDB04340",
+  "chac": "cao",
+  "ly_do": "Diện tích hình thang rồi tính sản lượng khoai"
+ },
+ {
+  "ma_cau": "T105000000696",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Vẽ/chỉ đường cao ứng với đáy, không đếm tam giác"
+ },
+ {
+  "ma_cau": "T105000000697",
+  "dang_bai_id": "NDB03617",
+  "chac": "vua",
+  "ly_do": "(d) 03617 có ⚠; ba hình thang trên lưới so sánh diện tích",
+  "dang_bai_id_2": "NDB04341",
+  "ly_do_2": "đọc số đo từ hình vẽ"
+ },
+ {
+  "ma_cau": "T105000000698",
+  "dang_bai_id": "NDB04349",
+  "chac": "cao",
+  "ly_do": "Cho đường kính, hỏi diện tích hình tròn"
+ },
+ {
+  "ma_cau": "T105000000701",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Vẽ/chỉ đường cao ứng với đáy, không đếm tam giác"
+ },
+ {
+  "ma_cau": "T105000000702",
+  "dang_bai_id": "NDB04361",
+  "chac": "vua",
+  "ly_do": "(c) hình vuông khoét hình tròn; ranh giới 02152/03616 C#5 chưa chốt",
+  "dang_bai_id_2": "NDB03616",
+  "ly_do_2": "hình có phần tô màu giới hạn bởi hình tròn"
+ },
+ {
+  "ma_cau": "T105000000704",
+  "dang_bai_id": "NDB04343",
+  "chac": "vua",
+  "ly_do": "Hình thang trong hình vuông, đáy phải tự xác định theo hình",
+  "dang_bai_id_2": "NDB04341",
+  "ly_do_2": "đáy và chiều cao đọc từ hình vẽ"
+ },
+ {
+  "ma_cau": "T105000000705",
+  "dang_bai_id": "NDB04362",
+  "chac": "cao",
+  "ly_do": "HCN cộng hai nửa hình tròn, cộng diện tích"
+ },
+ {
+  "ma_cau": "T105000000708",
+  "dang_bai_id": "NDB04357",
+  "chac": "vua",
+  "ly_do": "(e) đề phụ thuộc hình, không tả; loại tam giác nhận từ hình",
+  "dang_bai_id_2": "NDB04355",
+  "ly_do_2": "có hình ghép năm tam giác"
+ },
+ {
+  "ma_cau": "T105000000709",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Vẽ/chỉ đường cao ứng với đáy, không đếm tam giác"
+ },
+ {
+  "ma_cau": "T105000000711",
+  "dang_bai_id": "NDB04361",
+  "chac": "cao",
+  "ly_do": "Hình tròn lớn trừ miệng giếng, phần còn lại"
+ },
+ {
+  "ma_cau": "T105000000712",
+  "dang_bai_id": "NDB03603",
+  "chac": "vua",
+  "ly_do": "Hai tam giác chung chiều cao so diện tích, không phải chia tam giác; (c) C#3",
+  "dang_bai_id_2": "NDB04350",
+  "ly_do_2": "tam giác trong hình vuông, tự tìm đáy"
+ },
+ {
+  "ma_cau": "T105000000715",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Vẽ/chỉ đường cao ứng với đáy, không đếm tam giác"
+ },
+ {
+  "ma_cau": "T105000000716",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Vẽ/chỉ đường cao ứng với đáy, không đếm tam giác"
+ },
+ {
+  "ma_cau": "T105000000718",
+  "dang_bai_id": "NDB04349",
+  "chac": "vua",
+  "ly_do": "Nhiều ý: tam giác vuông, hình thang, hình tròn khác loại",
+  "dang_bai_id_2": "NDB04351",
+  "ly_do_2": "tính cả diện tích tam giác vuông"
+ },
+ {
+  "ma_cau": "T105000000719",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Vẽ/chỉ đường cao ứng với đáy, không đếm tam giác"
+ },
+ {
+  "ma_cau": "T105000000720",
+  "dang_bai_id": "NDB04348",
+  "chac": "cao",
+  "ly_do": "Bảng chu vi hình tròn cho đường kính"
+ },
+ {
+  "ma_cau": "T105000000721",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Vẽ/chỉ đường cao ứng với đáy, không đếm tam giác"
+ },
+ {
+  "ma_cau": "T105000000722",
+  "dang_bai_id": "NDB04348",
+  "chac": "vua",
+  "ly_do": "Nhiều ý chu vi hình tròn, đường kính từ hình; phụ thuộc hình",
+  "dang_bai_id_2": "NDB04345",
+  "ly_do_2": "hình tạo từ các hình tròn"
+ },
+ {
+  "ma_cau": "T105000000723",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Vẽ/chỉ đường cao ứng với đáy, không đếm tam giác"
+ },
+ {
+  "ma_cau": "T105000000725",
+  "dang_bai_id": "NDB04348",
+  "chac": "cao",
+  "ly_do": "Bảng chu vi hình tròn cho bán kính"
+ },
+ {
+  "ma_cau": "T105000000726",
+  "dang_bai_id": "NDB04361",
+  "chac": "vua",
+  "ly_do": "Hình thang khoét nửa hình tròn rồi cộng tam giác, đổi đơn vị",
+  "dang_bai_id_2": "NDB04362",
+  "ly_do_2": "cộng diện tích các mảnh"
+ },
+ {
+  "ma_cau": "T105000000727",
+  "dang_bai_id": "NDB04345",
+  "chac": "vua",
+  "ly_do": "Một phần tư hình tròn, không phải nửa hình tròn; hàng rào = 1/4 chu vi + 2r",
+  "dang_bai_id_2": "NDB04348",
+  "ly_do_2": "chu vi hình tròn lấy một phần"
+ },
+ {
+  "ma_cau": "T105000000730",
+  "dang_bai_id": "NDB04348",
+  "chac": "cao",
+  "ly_do": "Chu vi bánh xe chỉ hỏi chu vi, không lăn (luật Khác của 04344)"
+ },
+ {
+  "ma_cau": "T105000000733",
+  "dang_bai_id": "NDB04348",
+  "chac": "vua",
+  "ly_do": "Đúng/Sai một mệnh đề chu vi hai hình tròn, không phải tính số",
+  "dang_bai_id_2": "NDB04349",
+  "ly_do_2": "tính chất tỉ lệ bán kính"
+ },
+ {
+  "ma_cau": "T105000000734",
+  "dang_bai_id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Cho đáy và chiều cao, thay thẳng đáy × cao : 2"
+ },
+ {
+  "ma_cau": "T105000000735",
+  "dang_bai_id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Hai ý đều thay thẳng đáy và chiều cao"
+ },
+ {
+  "ma_cau": "T105000000736",
+  "dang_bai_id": "NDB03617",
+  "chac": "vua",
+  "ly_do": "(d) 03617 có ⚠; hình thang trên lưới đổi ô",
+  "dang_bai_id_2": "NDB04341",
+  "ly_do_2": "đọc số đo từ hình vẽ"
+ },
+ {
+  "ma_cau": "T105000000737",
+  "dang_bai_id": "NDB04351",
+  "chac": "cao",
+  "ly_do": "Tam giác vuông cho hai cạnh góc vuông"
+ },
+ {
+  "ma_cau": "T105000000738",
+  "dang_bai_id": "NDB04348",
+  "chac": "vua",
+  "ly_do": "So chu vi bốn hình, trong đó có tam giác và hình tròn",
+  "dang_bai_id_2": "NDB04392",
+  "ly_do_2": "chu vi hình tam giác"
+ },
+ {
+  "ma_cau": "T105000000739",
+  "dang_bai_id": "NDB04356",
+  "chac": "cao",
+  "ly_do": "Chỉ đáy và đường cao tương ứng"
+ },
+ {
+  "ma_cau": "T105000000740",
+  "dang_bai_id": "NDB04354",
+  "chac": "cao",
+  "ly_do": "Cho đáy và chiều cao, thay thẳng"
+ }
+]

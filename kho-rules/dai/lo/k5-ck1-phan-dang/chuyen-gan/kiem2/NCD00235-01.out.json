@@ -1,0 +1,9 @@
+[
+ {"ma_cau": "T105000000005", "dang_bai_id": "NDB04371", "chac": "cao", "ly_do": "Đổi một tên đơn vị km² sang ha, không phép tính, không hai đơn vị."},
+ {"ma_cau": "T105000000071", "dang_bai_id": "NDB04371", "chac": "cao", "ly_do": "Hỗn số ha (một tên đơn vị) đổi sang m²: đổi một đơn vị."},
+ {"ma_cau": "T105000000530", "dang_bai_id": "NDB04371", "chac": "cao", "ly_do": "Đổi 4,231 km² sang ha, một tên đơn vị."},
+ {"ma_cau": "T105000000814", "dang_bai_id": "NDB04371", "chac": "cao", "ly_do": "Đổi 1052 ha sang km², một tên đơn vị."},
+ {"ma_cau": "T105000000820", "dang_bai_id": "NDB04371", "chac": "cao", "ly_do": "Đổi 2015 ha sang km², một tên đơn vị."},
+ {"ma_cau": "T105000000865", "dang_bai_id": "NDB04367", "chac": "vua", "ly_do": "Nối cột (04367 đứng đầu cụm) nhưng nội dung là ước lượng số đo hợp địa danh, gần 04369."},
+ {"ma_cau": "T105100205030", "dang_bai_id": null, "chac": null, "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00228 — số đo hai tên đơn vị viết thành số thập phân (NDB02103)."}
+]
