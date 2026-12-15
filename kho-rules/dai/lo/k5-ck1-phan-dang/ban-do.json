@@ -1,0 +1,1212 @@
+[
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00579",
+  "chuyen_de": "Số tự nhiên",
+  "nhom_id": "NNB01879",
+  "nhom": "Tính chất của số tự nhiên",
+  "dang_id": "NDB02071",
+  "dang": "Đọc và viết số tự nhiên"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00579",
+  "chuyen_de": "Số tự nhiên",
+  "nhom_id": "NNB01879",
+  "nhom": "Tính chất của số tự nhiên",
+  "dang_id": "NDB02072",
+  "dang": "Cấu trúc hàng và lớp của số tự nhiên"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00579",
+  "chuyen_de": "Số tự nhiên",
+  "nhom_id": "NNB01879",
+  "nhom": "Tính chất của số tự nhiên",
+  "dang_id": "NDB02073",
+  "dang": "So sánh số tự nhiên"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00579",
+  "chuyen_de": "Số tự nhiên",
+  "nhom_id": "NNB01879",
+  "nhom": "Tính chất của số tự nhiên",
+  "dang_id": "NDB02074",
+  "dang": "Tìm số tự nhiên lớn nhất - nhỏ nhất từ các chữ số cho trước"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00579",
+  "chuyen_de": "Số tự nhiên",
+  "nhom_id": "NNB01879",
+  "nhom": "Tính chất của số tự nhiên",
+  "dang_id": "NDB02075",
+  "dang": "Ôn tập làm tròn số tự nhiên; số liền trước, liền sau"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00579",
+  "chuyen_de": "Số tự nhiên",
+  "nhom_id": "NNB01880",
+  "nhom": "Các phép tính với số tự nhiên",
+  "dang_id": "NDB02076",
+  "dang": "Các phép tính đơn lẻ dạng đặt tính"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00579",
+  "chuyen_de": "Số tự nhiên",
+  "nhom_id": "NNB01880",
+  "nhom": "Các phép tính với số tự nhiên",
+  "dang_id": "NDB02077",
+  "dang": "Tính giá trị của biểu thức hỗn hợp"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00579",
+  "chuyen_de": "Số tự nhiên",
+  "nhom_id": "NNB01880",
+  "nhom": "Các phép tính với số tự nhiên",
+  "dang_id": "NDB02078",
+  "dang": "Tính thuận tiện dạng tổng với số tự nhiên"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00579",
+  "chuyen_de": "Số tự nhiên",
+  "nhom_id": "NNB01880",
+  "nhom": "Các phép tính với số tự nhiên",
+  "dang_id": "NDB02079",
+  "dang": "Tính thuận tiện dạng tổng tích, hiệu tích với số tự nhiên"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00579",
+  "chuyen_de": "Số tự nhiên",
+  "nhom_id": "NNB01880",
+  "nhom": "Các phép tính với số tự nhiên",
+  "dang_id": "NDB02080",
+  "dang": "Bài toán thực tế áp dụng các phép tính với số tự nhiên"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01881",
+  "nhom": "Tính chất của phân số",
+  "dang_id": "NDB02081",
+  "dang": "Nhận biết phân số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01881",
+  "nhom": "Tính chất của phân số",
+  "dang_id": "NDB02082",
+  "dang": "Quy đồng phân số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01881",
+  "nhom": "Tính chất của phân số",
+  "dang_id": "NDB02083",
+  "dang": "Rút gọn phân số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01881",
+  "nhom": "Tính chất của phân số",
+  "dang_id": "NDB02084",
+  "dang": "So sánh phân số sử dụng quy đồng"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01882",
+  "nhom": "Các phép toán với phân số",
+  "dang_id": "NDB02085",
+  "dang": "Các phép toán đơn lẻ với phân số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01882",
+  "nhom": "Các phép toán với phân số",
+  "dang_id": "NDB02086",
+  "dang": "Tính giá trị của biểu thức chứa phân số chứa nhiều phép tính"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01882",
+  "nhom": "Các phép toán với phân số",
+  "dang_id": "NDB02087",
+  "dang": "Tính thuận tiện dạng tổng với phân số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01882",
+  "nhom": "Các phép toán với phân số",
+  "dang_id": "NDB02088",
+  "dang": "Tính thuận tiện dạng tổng tích, hiệu tích với phân số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01883",
+  "nhom": "Bài toán lời văn",
+  "dang_id": "NDB02089",
+  "dang": "Tìm phân số của 1 số, nhiều hơn, ít hơn"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01883",
+  "nhom": "Bài toán lời văn",
+  "dang_id": "NDB02671",
+  "dang": "Bài toán trung bình cộng"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01883",
+  "nhom": "Bài toán lời văn",
+  "dang_id": "NDB02674",
+  "dang": "Tìm một số khi biết giá trị phân số của số đó"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01884",
+  "nhom": "Phân số thập phân",
+  "dang_id": "NDB02090",
+  "dang": "Nhận biết phân số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00580",
+  "chuyen_de": "Phân số",
+  "nhom_id": "NNB01884",
+  "nhom": "Phân số thập phân",
+  "dang_id": "NDB02091",
+  "dang": "Viết phân số thành số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00581",
+  "chuyen_de": "Hỗn số",
+  "nhom_id": "NNB01885",
+  "nhom": "Tính chất của hỗn số",
+  "dang_id": "NDB02092",
+  "dang": "Chuyển từ hỗn số sang phân số, phân số thập phân và ngược lại"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00581",
+  "chuyen_de": "Hỗn số",
+  "nhom_id": "NNB01885",
+  "nhom": "Tính chất của hỗn số",
+  "dang_id": "NDB02093",
+  "dang": "Viết, đọc hỗn số, biểu diễn hỗn số trên tia số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00581",
+  "chuyen_de": "Hỗn số",
+  "nhom_id": "NNB01886",
+  "nhom": "Phép toán hỗn số",
+  "dang_id": "NDB02094",
+  "dang": "Cộng - trừ hỗn số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00581",
+  "chuyen_de": "Hỗn số",
+  "nhom_id": "NNB01886",
+  "nhom": "Phép toán hỗn số",
+  "dang_id": "NDB02095",
+  "dang": "Nhân, chia hỗn số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00581",
+  "chuyen_de": "Hỗn số",
+  "nhom_id": "NNB01886",
+  "nhom": "Phép toán hỗn số",
+  "dang_id": "NDB02096",
+  "dang": "Biểu thức hỗn hợp"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01887",
+  "nhom": "Tính chất của số thập phân",
+  "dang_id": "NDB02097",
+  "dang": "Biểu diễn số thập phân trên tia số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01887",
+  "nhom": "Tính chất của số thập phân",
+  "dang_id": "NDB02100",
+  "dang": "Đọc, viết số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01887",
+  "nhom": "Tính chất của số thập phân",
+  "dang_id": "NDB02106",
+  "dang": "Giá trị của các chữ số trong số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01887",
+  "nhom": "Tính chất của số thập phân",
+  "dang_id": "NDB02098",
+  "dang": "Chuyển từ phân số thập phân, hỗn số sang số thập phân và ngược lại"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01887",
+  "nhom": "Tính chất của số thập phân",
+  "dang_id": "NDB02099",
+  "dang": "So sánh số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01887",
+  "nhom": "Tính chất của số thập phân",
+  "dang_id": "NDB02101",
+  "dang": "Sắp xếp dãy số thập phân theo thứ tự"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01887",
+  "nhom": "Tính chất của số thập phân",
+  "dang_id": "NDB02104",
+  "dang": "Làm tròn số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01887",
+  "nhom": "Tính chất của số thập phân",
+  "dang_id": "NDB02105",
+  "dang": "Lập số thập phân từ các chữ số đã cho"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB02310",
+  "nhom": "Đổi đơn vị ứng dụng số thập phân",
+  "dang_id": "NDB02102",
+  "dang": "Viết số đo đại lượng dưới dạng số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB02310",
+  "nhom": "Đổi đơn vị ứng dụng số thập phân",
+  "dang_id": "NDB02103",
+  "dang": "Viết số đo diện tích dưới dạng số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01888",
+  "nhom": "Bài toán về cộng trừ số thập phân",
+  "dang_id": "NDB02107",
+  "dang": "Cộng, trừ số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01888",
+  "nhom": "Bài toán về cộng trừ số thập phân",
+  "dang_id": "NDB02110",
+  "dang": "Tính biểu thức hỗn hợp số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB01888",
+  "nhom": "Bài toán về cộng trừ số thập phân",
+  "dang_id": "NDB02115",
+  "dang": "1 số bài toán lời văn liên quan số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB02307",
+  "nhom": "Các bài toán liên quan đến nhân số thập phân",
+  "dang_id": "NDB02113",
+  "dang": "Nhân số thập phân với số 10; 100; 1000; ..... hoặc 0,1; 0,01; 0,001;....."
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB02307",
+  "nhom": "Các bài toán liên quan đến nhân số thập phân",
+  "dang_id": "NDB02108",
+  "dang": "Phép nhân số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB02308",
+  "nhom": "Bài toán về chia số thập phân",
+  "dang_id": "NDB02109",
+  "dang": "Phép chia số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB02308",
+  "nhom": "Bài toán về chia số thập phân",
+  "dang_id": "NDB02114",
+  "dang": "Chia số thập phân với số 10; 100; 1000; ..... hoặc 0,1; 0,01; 0,001;....."
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB02309",
+  "nhom": "Bài toán về tính thuận tiện với số thập phân",
+  "dang_id": "NDB02111",
+  "dang": "Tính thuận tiện với biểu thức số thập phân"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00582",
+  "chuyen_de": "Số thập phân",
+  "nhom_id": "NNB02309",
+  "nhom": "Bài toán về tính thuận tiện với số thập phân",
+  "dang_id": "NDB02112",
+  "dang": "Tính thuận tiện biểu thức hỗn hợp số thập phân và hỗn số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB01889",
+  "nhom": "Tính chất của tỉ số phần trăm",
+  "dang_id": "NDB02116",
+  "dang": "Tỉ số của 2 đại lượng"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB01889",
+  "nhom": "Tính chất của tỉ số phần trăm",
+  "dang_id": "NDB02117",
+  "dang": "Tính tỉ số phần trăm của 2 đại lượng"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB01889",
+  "nhom": "Tính chất của tỉ số phần trăm",
+  "dang_id": "NDB02118",
+  "dang": "Đổi phân số, số thập phân sang tỉ số phần trăm và ngược lại"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB01890",
+  "nhom": "Nhân chia tỉ số phần trăm",
+  "dang_id": "NDB02121",
+  "dang": "Cộng trừ tỉ số phần trăm"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB01890",
+  "nhom": "Nhân chia tỉ số phần trăm",
+  "dang_id": "NDB03598",
+  "dang": "Nhân chia tỉ số phần trăm"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB01890",
+  "nhom": "Nhân chia tỉ số phần trăm",
+  "dang_id": "NDB03599",
+  "dang": "Tính biểu thức hỗn hợp"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB02311",
+  "nhom": "Bài toán ứng dụng tỉ số phần trăm",
+  "dang_id": "NDB02119",
+  "dang": "Tìm phần trăm của 1 số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB02311",
+  "nhom": "Bài toán ứng dụng tỉ số phần trăm",
+  "dang_id": "NDB02120",
+  "dang": "Tìm 1 số khi biết tỉ số phần trăm của nó"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB02311",
+  "nhom": "Bài toán ứng dụng tỉ số phần trăm",
+  "dang_id": "NDB03600",
+  "dang": "Bài toán lời văn về tìm phần trăm của một số"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB02311",
+  "nhom": "Bài toán ứng dụng tỉ số phần trăm",
+  "dang_id": "NDB03601",
+  "dang": "Bài toán lời văn về tìm một số khi biết phần trăm của nó"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00583",
+  "chuyen_de": "Tỉ số phần trăm",
+  "nhom_id": "NNB02186",
+  "nhom": "Máy tính cầm tay",
+  "dang_id": "NDB03053",
+  "dang": "Sử dụng máy tính cầm tay"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00584",
+  "chuyen_de": "Tỉ lệ bản đồ",
+  "nhom_id": "NNB01891",
+  "nhom": "Tỉ lệ đồ dài trên bản đồ",
+  "dang_id": "NDB02122",
+  "dang": "Tìm độ dài trên bản đồ khi biết độ dài thật và tỉ lệ bản đồ"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00584",
+  "chuyen_de": "Tỉ lệ bản đồ",
+  "nhom_id": "NNB01891",
+  "nhom": "Tỉ lệ đồ dài trên bản đồ",
+  "dang_id": "NDB02123",
+  "dang": "Tìm độ dài thật khi biết tỉ lệ bản đồ và độ dài trên bản đồ"
+ },
+ {
+  "chu_de_id": "NCD00228",
+  "chu_de": "Phép toán với các số",
+  "chuyen_de_id": "NCH00584",
+  "chuyen_de": "Tỉ lệ bản đồ",
+  "nhom_id": "NNB01891",
+  "nhom": "Tỉ lệ đồ dài trên bản đồ",
+  "dang_id": "NDB02124",
+  "dang": "Tìm tỉ lệ bản đồ khi biết độ dài thật và độ dài trên bản đồ"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB01892",
+  "nhom": "Bài toán tỉ số cơ bản",
+  "dang_id": "NDB01854",
+  "dang": "Bài toán tổng tỉ 2 đại lượng"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB01892",
+  "nhom": "Bài toán tỉ số cơ bản",
+  "dang_id": "NDB02126",
+  "dang": "Bài toán hiệu tỉ cơ bản"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB01893",
+  "nhom": "Các bài toán ẩn tổng - ẩn hiệu - ẩn tỉ",
+  "dang_id": "NDB01855",
+  "dang": "Bài toán tông tỉ ẩn tổng qua chu vi của hình chữ nhật"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB01893",
+  "nhom": "Các bài toán ẩn tổng - ẩn hiệu - ẩn tỉ",
+  "dang_id": "NDB01856",
+  "dang": "Bài toán tổng tỉ ẩn tổng bằng trung bình cộng"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB01893",
+  "nhom": "Các bài toán ẩn tổng - ẩn hiệu - ẩn tỉ",
+  "dang_id": "NDB01857",
+  "dang": "Bài toán tổng tỉ ẩn tổng qua số tuổi"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB01893",
+  "nhom": "Các bài toán ẩn tổng - ẩn hiệu - ẩn tỉ",
+  "dang_id": "NDB01858",
+  "dang": "Bài toán tổng tỉ ẩn tỉ - miêu tả tỉ lệ 2 số"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB01893",
+  "nhom": "Các bài toán ẩn tổng - ẩn hiệu - ẩn tỉ",
+  "dang_id": "NDB02127",
+  "dang": "Bài toán tổng tỉ ẩn hiệu"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB02304",
+  "nhom": "Bài toán tỉ số có sự thay đổi đại lượng",
+  "dang_id": "NDB03592",
+  "dang": "Bài toán dạng cho - nhận"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB02304",
+  "nhom": "Bài toán tỉ số có sự thay đổi đại lượng",
+  "dang_id": "NDB03593",
+  "dang": "Bài toán dạng hai đại lượng tăng - giảm"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB02305",
+  "nhom": "Bài toán tỉ số nhiều đại lượng",
+  "dang_id": "NDB02125",
+  "dang": "Bài toán tổng tỉ kết hợp tổng hiệu"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00585",
+  "chuyen_de": "Bài toán Tổng tỉ - Hiệu tỉ cơ bản",
+  "nhom_id": "NNB02305",
+  "nhom": "Bài toán tỉ số nhiều đại lượng",
+  "dang_id": "NDB03597",
+  "dang": "Bài toán tỉ số 3 đại lượng"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00708",
+  "chuyen_de": "Bài toán Tổng - hiệu",
+  "nhom_id": "NNB02306",
+  "nhom": "Bài toán tổng hiệu và ứng dụng",
+  "dang_id": "NDB03594",
+  "dang": "Bài toán tổng hiệu cơ bản"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00708",
+  "chuyen_de": "Bài toán Tổng - hiệu",
+  "nhom_id": "NNB02306",
+  "nhom": "Bài toán tổng hiệu và ứng dụng",
+  "dang_id": "NDB03595",
+  "dang": "Bài toán tổng hiệu ẩn tổng bằng chu vi hình chữ nhật"
+ },
+ {
+  "chu_de_id": "NCD00229",
+  "chu_de": "Các bài toán lời văn dùng sơ đồ",
+  "chuyen_de_id": "NCH00708",
+  "chuyen_de": "Bài toán Tổng - hiệu",
+  "nhom_id": "NNB02306",
+  "nhom": "Bài toán tổng hiệu và ứng dụng",
+  "dang_id": "NDB03596",
+  "dang": "Bài toán tổng hiệu ẩn tổng bằng trung bình cộng"
+ },
+ {
+  "chu_de_id": "NCD00230",
+  "chu_de": "Toán chuyển động",
+  "chuyen_de_id": "NCH00586",
+  "chuyen_de": "Bài toán chuyển động",
+  "nhom_id": "NNB01895",
+  "nhom": "Chuyển động",
+  "dang_id": "NDB02132",
+  "dang": "Làm quen với đại lượng chuyển động"
+ },
+ {
+  "chu_de_id": "NCD00230",
+  "chu_de": "Toán chuyển động",
+  "chuyen_de_id": "NCH00586",
+  "chuyen_de": "Bài toán chuyển động",
+  "nhom_id": "NNB01895",
+  "nhom": "Chuyển động",
+  "dang_id": "NDB02133",
+  "dang": "Đổi đơn vị đo vận tốc"
+ },
+ {
+  "chu_de_id": "NCD00230",
+  "chu_de": "Toán chuyển động",
+  "chuyen_de_id": "NCH00586",
+  "chuyen_de": "Bài toán chuyển động",
+  "nhom_id": "NNB01895",
+  "nhom": "Chuyển động",
+  "dang_id": "NDB02134",
+  "dang": "Bài toán tìm các đại lượng chuyển động"
+ },
+ {
+  "chu_de_id": "NCD00230",
+  "chu_de": "Toán chuyển động",
+  "chuyen_de_id": "NCH00586",
+  "chuyen_de": "Bài toán chuyển động",
+  "nhom_id": "NNB01895",
+  "nhom": "Chuyển động",
+  "dang_id": "NDB02135",
+  "dang": "Bài toán chuyển động nhiều chặng"
+ },
+ {
+  "chu_de_id": "NCD00231",
+  "chu_de": "Thống kê xác suất",
+  "chuyen_de_id": "NCH00587",
+  "chuyen_de": "Thống kê và xác suất",
+  "nhom_id": "NNB01896",
+  "nhom": "Số liệu",
+  "dang_id": "NDB02136",
+  "dang": "Dựa vào dãy số liệu, hoàn thiện bảng số liệu"
+ },
+ {
+  "chu_de_id": "NCD00231",
+  "chu_de": "Thống kê xác suất",
+  "chuyen_de_id": "NCH00587",
+  "chuyen_de": "Thống kê và xác suất",
+  "nhom_id": "NNB01896",
+  "nhom": "Số liệu",
+  "dang_id": "NDB02137",
+  "dang": "Quan sát bảng số liệu và trả lời câu hỏi"
+ },
+ {
+  "chu_de_id": "NCD00231",
+  "chu_de": "Thống kê xác suất",
+  "chuyen_de_id": "NCH00587",
+  "chuyen_de": "Thống kê và xác suất",
+  "nhom_id": "NNB01897",
+  "nhom": "Biểu đồ quạt tròn",
+  "dang_id": "NDB02138",
+  "dang": "Bài toán về biểu đồ quạt tròn"
+ },
+ {
+  "chu_de_id": "NCD00231",
+  "chu_de": "Thống kê xác suất",
+  "chuyen_de_id": "NCH00587",
+  "chuyen_de": "Thống kê và xác suất",
+  "nhom_id": "NNB02096",
+  "nhom": "Xác suất",
+  "dang_id": "NDB02795",
+  "dang": "Tỉ số mô tả số lần lặp lại của một sự kiện"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00709",
+  "chuyen_de": "Tính chất cơ bản của các hình",
+  "nhom_id": "NNB01898",
+  "nhom": "Ôn Hình học và đo lường",
+  "dang_id": "NDB02140",
+  "dang": "Góc, đường thẳng, hình thoi, hình bình hành"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02083",
+  "nhom": "Diện tích tam giác",
+  "dang_id": "NDB02146",
+  "dang": "Nhận diện các loại tam giác, Xác định đường cao hình tam giác"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02083",
+  "nhom": "Diện tích tam giác",
+  "dang_id": "NDB02147",
+  "dang": "Diện tích hình tam giác"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02083",
+  "nhom": "Diện tích tam giác",
+  "dang_id": "NDB02675",
+  "dang": "Tìm đáy hoặc chiều cao khi biết diện tích tam giác"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02083",
+  "nhom": "Diện tích tam giác",
+  "dang_id": "NDB03603",
+  "dang": "Tỉ lệ diện tích 2 tam giác chung đáy"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02084",
+  "nhom": "Hình thang",
+  "dang_id": "NDB02148",
+  "dang": "Nhận diện hình thang, xác định đường cao hình thang"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02084",
+  "nhom": "Hình thang",
+  "dang_id": "NDB02149",
+  "dang": "Diện tích hình thang"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02084",
+  "nhom": "Hình thang",
+  "dang_id": "NDB02796",
+  "dang": "Tìm đáy hoặc chiều cao khi biết diện tích hình thang"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02084",
+  "nhom": "Hình thang",
+  "dang_id": "NDB03604",
+  "dang": "Bài toán hình thang mở rộng thêm hình tam giác"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02085",
+  "nhom": "Hình tròn",
+  "dang_id": "NDB02150",
+  "dang": "Vẽ đường tròn"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02085",
+  "nhom": "Hình tròn",
+  "dang_id": "NDB02151",
+  "dang": "Chu vi, diện tích hình tròn"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02085",
+  "nhom": "Hình tròn",
+  "dang_id": "NDB02797",
+  "dang": "Tìm bán kính, đường kính khi biết chu vi hoặc diện tích hình tròn"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00588",
+  "chuyen_de": "Tính diện tích các hình",
+  "nhom_id": "NNB02086",
+  "nhom": "Hình chữ nhật và hình vuông",
+  "dang_id": "NDB02672",
+  "dang": "Bài toán thực tế về diện tích hình chữ nhật, hình vuông"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00710",
+  "chuyen_de": "Tính diện tích các hình đặc biệt",
+  "nhom_id": "NNB01901",
+  "nhom": "Hình ghép (chia hình)",
+  "dang_id": "NDB02152",
+  "dang": "Tính diện tích các hình kì dị bằng phương pháp chia hình"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00710",
+  "chuyen_de": "Tính diện tích các hình đặc biệt",
+  "nhom_id": "NNB02317",
+  "nhom": "Tính diện tích phần in đậm",
+  "dang_id": "NDB03616",
+  "dang": "Bài toán hình in đậm liên quan đến hình tròn"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00710",
+  "chuyen_de": "Tính diện tích các hình đặc biệt",
+  "nhom_id": "NNB02318",
+  "nhom": "Tính diện tích trên lưới ô vuông",
+  "dang_id": "NDB03617",
+  "dang": "Tính diện tích hình trên lưới ô vuông"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00711",
+  "chuyen_de": "Diện tích -  thể tích của hình khối",
+  "nhom_id": "NNB02313",
+  "nhom": "Hình hộp chữ nhật",
+  "dang_id": "NDB03605",
+  "dang": "Hình khai triển của hình hộp chữ nhật"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00711",
+  "chuyen_de": "Diện tích -  thể tích của hình khối",
+  "nhom_id": "NNB02313",
+  "nhom": "Hình hộp chữ nhật",
+  "dang_id": "NDB03606",
+  "dang": "Tính diện tích xung quanh - diện tích toàn phần hình hộp chữ nhật"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00711",
+  "chuyen_de": "Diện tích -  thể tích của hình khối",
+  "nhom_id": "NNB02313",
+  "nhom": "Hình hộp chữ nhật",
+  "dang_id": "NDB03612",
+  "dang": "Thể tích hình hộp chữ nhật"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00711",
+  "chuyen_de": "Diện tích -  thể tích của hình khối",
+  "nhom_id": "NNB02313",
+  "nhom": "Hình hộp chữ nhật",
+  "dang_id": "NDB03607",
+  "dang": "Tính kích thước của hình hộp chữ nhật khi biết diện tích - thể tích"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00711",
+  "chuyen_de": "Diện tích -  thể tích của hình khối",
+  "nhom_id": "NNB02314",
+  "nhom": "Hình lập phương",
+  "dang_id": "NDB03608",
+  "dang": "Hình khai triển của hình lập phương"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00711",
+  "chuyen_de": "Diện tích -  thể tích của hình khối",
+  "nhom_id": "NNB02314",
+  "nhom": "Hình lập phương",
+  "dang_id": "NDB03609",
+  "dang": "Tính diện tích xung quanh - diện tích toàn phần - thể tích hình lập phương"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00711",
+  "chuyen_de": "Diện tích -  thể tích của hình khối",
+  "nhom_id": "NNB02314",
+  "nhom": "Hình lập phương",
+  "dang_id": "NDB03610",
+  "dang": "Tính cạnh hình lập phương khi biết diện tích - thể tích"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00711",
+  "chuyen_de": "Diện tích -  thể tích của hình khối",
+  "nhom_id": "NNB02316",
+  "nhom": "Bài toán thực tế liên quan đến diện tích - thể tích hình khối",
+  "dang_id": "NDB03613",
+  "dang": "Bài toán sơn phòng"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00711",
+  "chuyen_de": "Diện tích -  thể tích của hình khối",
+  "nhom_id": "NNB02316",
+  "nhom": "Bài toán thực tế liên quan đến diện tích - thể tích hình khối",
+  "dang_id": "NDB03614",
+  "dang": "Bài toán bể cá"
+ },
+ {
+  "chu_de_id": "NCD00232",
+  "chu_de": "Diện tích các hình",
+  "chuyen_de_id": "NCH00711",
+  "chuyen_de": "Diện tích -  thể tích của hình khối",
+  "nhom_id": "NNB02316",
+  "nhom": "Bài toán thực tế liên quan đến diện tích - thể tích hình khối",
+  "dang_id": "NDB03615",
+  "dang": "Bài toán bơm nước"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01899",
+  "nhom": "Đơn vị đo diện tích",
+  "dang_id": "NDB02141",
+  "dang": "Ki-lô-mét vuông. Héc-ta"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01899",
+  "nhom": "Đơn vị đo diện tích",
+  "dang_id": "NDB02143",
+  "dang": "Các đơn vị đo diện tích"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01899",
+  "nhom": "Đơn vị đo diện tích",
+  "dang_id": "NDB02142",
+  "dang": "Thực hành và trải nghiệm với một số đơn vị đo đại lượng"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01900",
+  "nhom": "Đơn vị đo thể tích",
+  "dang_id": "NDB02791",
+  "dang": "Thể tích của một hình (đếm hình lập phương đơn vị)"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01900",
+  "nhom": "Đơn vị đo thể tích",
+  "dang_id": "NDB02792",
+  "dang": "Đọc, viết số đo thể tích"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01900",
+  "nhom": "Đơn vị đo thể tích",
+  "dang_id": "NDB02144",
+  "dang": "Chuyển đại lượng thể tích một đơn vị về một đơn vị"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01900",
+  "nhom": "Đơn vị đo thể tích",
+  "dang_id": "NDB02145",
+  "dang": "Chuyển đại lượng thể tích hai đơn vị về một đơn vị"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01900",
+  "nhom": "Đơn vị đo thể tích",
+  "dang_id": "NDB02793",
+  "dang": "Ước lượng và bài toán thực tế với số đo thể tích"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01894",
+  "nhom": "Đơn vị đo thời gian",
+  "dang_id": "NDB02128",
+  "dang": "Cộng trừ số đo thời gian"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01894",
+  "nhom": "Đơn vị đo thời gian",
+  "dang_id": "NDB02129",
+  "dang": "Đổi đơn vị đo thời gian"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01894",
+  "nhom": "Đơn vị đo thời gian",
+  "dang_id": "NDB02130",
+  "dang": "Nhân chia số đo thời gian với 1 số"
+ },
+ {
+  "chu_de_id": "NCD00235",
+  "chu_de": "Đơn vị đo lường",
+  "chuyen_de_id": "NCH00637",
+  "chuyen_de": "Đơn vị đo",
+  "nhom_id": "NNB01894",
+  "nhom": "Đơn vị đo thời gian",
+  "dang_id": "NDB02131",
+  "dang": "So sánh các đại lượng thời gian"
+ }
+]
