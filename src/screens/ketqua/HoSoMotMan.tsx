@@ -599,7 +599,7 @@ function KhoiBaiTap({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; h
         </div>
       )}
       <div className="mt-3 border-t border-slate-100 pt-3">
-        {!n.quyen_chot ? <p className="text-[12.5px] text-slate-400">Chỉ trưởng khối {n.khoi ?? ''} môn {mon} (hoặc trưởng bộ môn) giao bài tập bổ trợ.</p> : (
+        {!(n.quyen_giao ?? n.quyen_chot) ? <p className="text-[12.5px] text-slate-400">Chỉ trưởng khối {n.khoi ?? ''} môn {mon} (hoặc trưởng bộ môn, người được cấp quyền giao) giao bài tập bổ trợ.</p> : (
           <div className="flex flex-wrap items-center gap-2">
             <button disabled={dang} onClick={() => setPopup(true)} className={NUT_CHINH}>Giao bài tập bổ trợ ▸</button>
             <span className="text-[12px] text-slate-400">không tính bổ trợ yếu · không xếp ca</span>

@@ -56,6 +56,7 @@ export type CaLs = {
 export type GhiChuHoSo = { id: string; at: string; nguon: NguonGhiChu; noi_dung: string; nguoi: string | null }
 export type HoSoNgay = {
   khoi: string | null; quyen_chot: boolean
+  quyen_giao?: boolean     // giao bài tập bổ trợ: người chốt khối HOẶC có dòng ở sổ bt_quyen_giao (Thùy 16/12, mig 202612162205) — không kéo theo chốt / huỷ
   bai_tap?: BaiTapDs        // bài tập bổ trợ (giao thêm) của em: nhóm đang treo + đã xong 14 ngày — MỌI em, song song với ke_hoach (Thùy 14/12, mig 202612141750)
   // hinh_thuc: 'tu_lam' = kết luận của đường bài tập (giao / huỷ nhóm) · 'ca' = của bổ trợ L1–L4
   ket_luan: { at: string; kieu: KieuKetLuan; hinh_thuc?: 'ca' | 'tu_lam'; nguoi: string | null; ghi_chu: string; hom_nay: boolean } | null

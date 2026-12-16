@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-644 bảng · 44 view · 0 enum · 542 trigger · 2259 function
+645 bảng · 44 view · 0 enum · 542 trigger · 2260 function
 
 ## _app_secrets
 
@@ -1014,6 +1014,16 @@
 | lan | smallint |  |  |  |  |
 | tao_at | timestamp with time zone |  | now() |  |  |
 | nguoi | uuid | Y |  | FK→nhan_su.id |  |
+
+## bt_quyen_giao
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| nhan_su_id | uuid |  |  | PK FK→nhan_su.id |  |
+| mon | text |  |  | PK |  |
+| khoi | text |  |  | PK |  |
+| ly_do | text |  |  |  |  |
+| cap_at | timestamp with time zone |  | now() |  |  |
 
 ## btvn_ai_cau
 
@@ -7366,7 +7376,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
-| mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
+| mon | text |  |  | FK→sotay_ct_hinh.mon |  |
 | khoi | text |  |  | FK→sotay_ct_hinh.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
@@ -12691,6 +12701,7 @@ WITH luot AS (
 - `_bt_cau_trang_thai_json(p_bt uuid, p_cau uuid[])` → jsonb
 - `_bt_dong_hd(p_id uuid, p_ly_do text, p_boi uuid)` → void
 - `_bt_duoc_chot(p_mon text, p_khoi text)` → boolean
+- `_bt_duoc_giao(p_mon text, p_khoi text)` → boolean
 - `_bt_em_da_co_mat(p_dx uuid)` → boolean
 - `_bt_giao(p_hs uuid, p_mon text, p_nhom text[], p_ghi_chu text, p_hien_app boolean)` → jsonb
 - `_bt_lich_su_hs(p_hs uuid, p_mon text, p_tu date)` → jsonb
@@ -14927,6 +14938,7 @@ WITH luot AS (
 | bt_nhom_treo | bt_nhom_treo_test_ck | `CHECK (((dong_kieu IS DISTINCT FROM 'test'::text) OR (dong_bai_test_id IS NOT NULL)))` |
 | bt_nhom_treo_bai | bt_nhom_treo_bai_dang_ck | `CHECK (((loai = 'luyen'::text) = (ma_dang IS NOT NULL)))` |
 | bt_nhom_treo_giao | bt_nhom_treo_giao_lan_check | `CHECK ((lan >= 1))` |
+| bt_quyen_giao | bt_quyen_giao_ly_do_check | `CHECK ((btrim(ly_do) <> ''::text))` |
 | btvn_nop_anh | btvn_nop_anh_xoay_check | `CHECK ((xoay = ANY (ARRAY[0, 90, 180, 270])))` |
 | buoi_ban_qua | buoi_ban_qua_check | `CHECK ((((che_do = 'canhan'::text) = (so_doi IS NULL)) AND ((che_do = 'canhan'::text) = (phut IS NULL))))` |
 | buoi_ban_qua | buoi_ban_qua_phut_check | `CHECK (((phut >= 1) AND (phut <= 10)))` |

@@ -84807,3 +84807,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thấy khi đọc (chưa sửa kho):** trùng hẳn đề + câu b: bài 42 / 80 (HHC013991 / HHC003222) · 96 / 123 · 102 / 119 · bài 114 (HHC011425) gõ lặp "và ở ngoài (O)".
 - **File:** `kho-rules/hinh/lo/k9-so-tay-cau-b/de-xuat.{src.html,mjs}` → `reports/so-tay-hinh-cau-b-k9-de-xuat.html`. Dựng lại: `node kho-rules/hinh/lo/k9-so-tay-cau-b/de-xuat.mjs [--thieu]`.
 - **Chờ Thùy:** (1) xếp theo mô hình hay theo loại yêu cầu · (2) câu b đã có ở sổ tay câu c in lại hay bỏ · (3) Phần F bỏ hết hay lấy bài 14, 129 · (4) lấy / bỏ các mã "Cân nhắc". Chốt xong mới viết lời giải khuôn Bước + vẽ hình + dựng HTML sổ tay.
+
+
+## 2026-12-16 (tối) — Quyền giao bài tập bổ trợ cho trợ giảng (Phạm Quang Minh · Toán 12)
+- **Thùy:** "Cho trợ giảng Phạm Quang Minh được quyền giao bài tập bổ trợ khối 12". Hỏi lại một câu: lần giao của Minh có tính như trưởng khối đã xem em (rời hàng việc tồn của Đạt) không → **"Tính như trưởng khối"**.
+- **Vướng:** cổng giao = `_bt_duoc_chot` (trưởng khối · trưởng bộ môn · toàn hệ). Minh chỉ là trợ giảng 12A1 · 11A1; `phan_cong_quan_ly_khoi` khoá (môn, khối, vai) — Toán 12 đã có trưởng Trần Hoàng Đạt, và gán ghế khối thì kéo theo chốt L1–L4, kết luận, huỷ… ⇒ không dùng.
+- **Làm (mig `202612162205_bt_quyen_giao_tro_giang`):** bảng `bt_quyen_giao` (người × môn × khối, lý do; RLS đọc cho nhân sự, không policy ghi) · `_bt_duoc_giao` = người chốt khối HOẶC có dòng (nhân sự đang làm) · `_bt_giao` đổi cổng (cả nút app lẫn phiếu giấy) · `_ho_so_ngay` thêm cờ `quyen_giao` (giữ `quyen_chot` ⇒ Minh mở hồ sơ KHÔNG ghi dấu đã xem) · 3 hàm đọc của hộp Giao `fn_btk_goi_y` / `fn_btk_goi_y_tat_ca` / `fn_btk_dang_nhom` thêm `_bt_duoc_giao` vào cổng (thiếu là hộp báo "Không có quyền"). Thân hàm lấy từ DB đang chạy (`pg_get_functiondef`), chỉ đổi đúng dòng cổng. Màn: `HoSoMotMan` nút Giao đọc `quyen_giao ?? quyen_chot`.
+- **Thử trong ROLLBACK bằng token Minh:** Toán 12 ✓ · Toán 11 ✗ · KHTN 12 ✗ · `quyen_chot` false / `quyen_giao` true · giao 1 nhóm cho em 12B1 ✓ · huỷ nhóm ✗ · giao em khối 11 ✗. Sau khi áp: `--only` (32 file treo của người khác không đụng); 3 hàm `_` mới/sửa đều đóng với authenticated; `fn_btk_goi_y` không token / token HS bị chặn, Minh qua.
+- **check:kien-truc:** K1 325 (+3) và "Toán" gõ cứng 36 (+8) — KHÔNG từ việc này (hàm `_` của việc này đều đóng; hai file màn không có chữ Toán); để nguyên trần, phiên nào gây thì phiên đó xử.
+- **Chưa:** chưa có màn sửa sổ `bt_quyen_giao` (cấp thêm = một dòng). Chưa ai mở màn bằng phiên đăng nhập thật của Minh.

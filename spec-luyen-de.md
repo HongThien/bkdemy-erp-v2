@@ -35,6 +35,7 @@
 4. **Lớp 12 có ca bổ trợ CỐ ĐỊNH hằng tuần, mặc định cả lớp đi** (Thùy: *"học sinh 12 có các ca bổ trợ cố định hàng tuần, mặc định là đi học, ko phải yếu hay gì cũng vẫn đi học như thường"*) — thay "tự nguyện, tick ai đến" của §7 — *bước 5, chưa build*.
    Đề xuất đã duyệt: dùng lại khung `lop_bo_tro_lich`; mặc định mọi em của lớp có mặt, người đứng **đánh dấu em vắng**; vắng không sinh bù; buổi không có ET / BTVN / đánh giá; màn người đứng thấy nhóm đang treo của từng em + in bài tập của cả lớp. Lớp 12 **không bị code chặn** khỏi L1–L4 (không có `khối = 12` trong code).
 5. **Kho tài liệu chia tab nhóm** (bước 1, ĐÃ build): Theo buổi học · MT · Đề test đầu vào · Bổ trợ (L1–L4) · Bài tập bổ trợ cá nhân · Khác.
+6. **Người được cấp quyền GIAO bài tập (Thùy 16/12/2026 — ĐÃ build, mig `202612162205`):** ngoài trưởng khối đúng (môn × khối) / trưởng bộ môn, ai có dòng ở sổ `bt_quyen_giao` (người × môn × khối) cũng giao được (app + phiếu giấy) — cổng `_bt_duoc_giao`, cờ `quyen_giao` ở Hồ sơ. **Chỉ giao:** không chốt / kết luận / huỷ L1–L4, không huỷ nhóm (vẫn `_bt_duoc_chot`), mở hồ sơ không ghi dấu đã xem. Lần giao của họ **tính như trưởng khối giao** (Thùy chọn) — ghi `bo_tro_ket_luan`, em rời hàng việc tồn. Đang cấp: Phạm Quang Minh (trợ giảng) — Toán khối 12. Chưa có màn sửa sổ; cấp thêm = một dòng dữ liệu.
 
 **0a.2 Hệ quả với các mục bên dưới**
 
