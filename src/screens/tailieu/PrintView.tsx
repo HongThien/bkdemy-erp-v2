@@ -75,6 +75,29 @@ const TIEU_DE_SEL = '.pv-h-lt, .gtbk-card-head, .pv-cd-h'
 export function danhSoTieuDe(html: string): string {
   const root = document.createElement('div'); root.innerHTML = html
   root.querySelectorAll<HTMLElement>(TIEU_DE_SEL).forEach((h, k) => h.setAttribute('data-pvk', String(k)))
+  root.querySelectorAll<HTMLElement>(KHOI_NT_SEL).forEach((h, k) => h.setAttribute('data-pva', String(k)))
+  return root.innerHTML
+}
+// ⭐ 16/12 LƯỚI AN TOÀN cho LUẬT KHỐI NGUYÊN TỬ (xem CauColumns): khối break-inside:avoid mà cao hơn 1 trang thì KHÔNG BAO GIỜ đặt vừa —
+// paged.js đẩy nó sang trang mới (để lại trang trắng / nửa trang trắng, mỗi tầng tiêu đề "dính" phía trước thêm một trang) rồi vẫn xé.
+// Dấu hiệu chắc chắn: CÙNG một khối nguyên tử (cùng khoá data-pva) nằm trên ≥ 2 trang. Gặp ⇒ gắn `pv-xe` (break-inside:auto) cho khối đó
+// rồi dựng lại. Bắt được cả các khối nguyên tử sinh ra SAU NÀY mà lỡ ôm lời giải / dòng kẻ — đây là lớp lỗi đã lặp lại nhiều lần.
+const KHOI_NT_SEL = '.pv-bt-dau, .pv-cau, .pv-band, .pv-hp, .pv-row, .pv-blk, .pv-bt-head, .gtbk-btvn-head, .pv-tlnt-row'
+export function timKhoiQuaCao(container: HTMLElement): number[] {
+  const trang = new Map<number, Set<Element>>()
+  container.querySelectorAll<HTMLElement>('.pagedjs_page [data-pva]').forEach((el) => {
+    if (getComputedStyle(el).breakInside !== 'avoid') return
+    const pg = el.closest('.pagedjs_page'); if (!pg) return
+    const k = Number(el.getAttribute('data-pva'))
+    if (!trang.has(k)) trang.set(k, new Set())
+    trang.get(k)!.add(pg)
+  })
+  return [...trang].filter(([, s]) => s.size > 1).map(([k]) => k)
+}
+function epXe(html: string, keys: Set<number>): string {
+  if (!keys.size) return html
+  const root = document.createElement('div'); root.innerHTML = html
+  for (const k of keys) root.querySelector('[data-pva="' + k + '"]')?.classList.add('pv-xe')
   return root.innerHTML
 }
 /** Khoá (data-pvk) của các tiêu đề Nhóm / đầu card mà phần tử chữ thấp nhất trang là CHÍNH nó (mồ côi cuối trang). */
@@ -371,6 +394,21 @@ export default function PrintView({ id, onClose, headless, onlyBuoiId, linkOnly,
           if (settled) return
           let cur = container
           const forced = new Set<number>()   // tiêu đề/đầu card bị ép ngắt trang (tiêu đề mồ côi + sửa mất đuôi)
+          const xe = new Set<number>()       // khối nguyên tử thực tế cao quá 1 trang ⇒ hạ thành được-xé (timKhoiQuaCao)
+          const dung = () => epNgatTruocTieuDe(epXe(htmlK, xe), forced)
+          // ⭐ 16/12 khối nguyên tử quá cao: chạy TRƯỚC dò tiêu đề mồ côi (tiêu đề mồ côi thường là hệ quả của nó). Tối đa 2 lượt / 8 giây.
+          if (hauKy && !cancelled) try {
+            const tXe = Date.now()
+            for (let lan = 0; lan < 2 && Date.now() - tXe < 8000 && !cancelled && !settled; lan++) {
+              const qc = timKhoiQuaCao(cur).filter((k) => !xe.has(k))
+              if (!qc.length) break
+              qc.forEach((k) => xe.add(k))
+              console.info('[in] khối không-xé cao quá 1 trang, hạ thành được-xé rồi dựng lại:', qc.length)
+              const c2 = document.createElement('div'); c2.className = scopeCls; dst.appendChild(c2)
+              try { await new Previewer().preview(dung(), [cssUrl], c2) } catch { c2.remove(); break }
+              cur.remove(); cur = c2
+            }
+          } catch { /* giữ cur */ }
           // ⭐ 24/11 tiêu đề mồ côi cuối trang: ép ngắt trang trước nó rồi dựng lại (tối đa 4 lượt / 10 giây; dựng lại cả giáo trình dài vẫn trong ngân sách watchdog).
           if (hauKy && !cancelled) try {   // lỗi khi dọn KHÔNG được chặn in: giữ bản dựng đang có
             const tBd = Date.now()
@@ -379,7 +417,7 @@ export default function PrintView({ id, onClose, headless, onlyBuoiId, linkOnly,
               if (!mc.length) break
               mc.forEach((k) => forced.add(k))
               const c2 = document.createElement('div'); c2.className = scopeCls; dst.appendChild(c2)
-              try { await new Previewer().preview(epNgatTruocTieuDe(htmlK, forced), [cssUrl], c2) } catch { c2.remove(); break }
+              try { await new Previewer().preview(dung(), [cssUrl], c2) } catch { c2.remove(); break }
               cur.remove(); cur = c2
             }
           } catch { /* giữ cur */ }
@@ -400,7 +438,7 @@ export default function PrintView({ id, onClose, headless, onlyBuoiId, linkOnly,
               if (k === undefined) break
               forced.add(k)
               const c2 = document.createElement('div'); c2.className = scopeCls; dst.appendChild(c2)
-              try { await new Previewer().preview(epNgatTruocTieuDe(htmlK, forced), [cssUrl], c2) } catch { c2.remove(); break }
+              try { await new Previewer().preview(dung(), [cssUrl], c2) } catch { c2.remove(); break }
               if (dem(c2) < dem(cur)) { c2.remove(); break }   // dựng lại còn tệ hơn ⇒ giữ bản cũ
               cur.remove(); cur = c2
             }
@@ -1266,10 +1304,12 @@ export function AnhDe({ ma, src }: { ma: string; src: string }) {
 // TÁCH 1 câu thành `content` (đề + hình + ý con + phương án/mệnh đề/lời giải GV — mọi thứ TRỪ dòng kẻ) và
 // `lines` (SỐ dòng kẻ viết tay, 0 nếu không có). Dòng kẻ tách riêng để CauColumns rải THÀNH TỪNG HÀNG lưới
 // (ngắt được giữa các dòng → lấp đáy trang), còn content thì giữ nguyên khối.
-export type CauPart = { key: string; content: React.ReactNode; lines: number; hasImg: boolean }
+// `dau` / `duoi` (16/12): cùng nội dung với `content` nhưng tách đôi — `dau` = phần NGẮN CÓ GIỚI HẠN (đề + hình + phương án),
+// `duoi` = phần DÀI KHÔNG GIỚI HẠN (lời giải GV). Chỉ để CauColumns dính đỉnh khung vào `dau` mà không kéo theo lời giải (xem LUẬT KHỐI NGUYÊN TỬ).
+export type CauPart = { key: string; content: React.ReactNode; lines: number; hasImg: boolean; dau?: React.ReactNode; duoi?: React.ReactNode }
 // nguon (chuyên đề, Thùy 21/10): dòng "Câu N. (Đề thi … — THCS …)" riêng, nội dung câu xuống dòng dưới.
 // nhan (ý của bài nhiều ý in theo khuôn đề, 25/10): in "a)" thay cho "Câu N." — xem itemsTheoDe.
-export function cauItemParts({ no, c, gv, lines = 0, cheDoHinh, tienTo = 'Câu', nguon, nhan }: { no: number; c: CauHoi; gv: boolean; lines?: number; cheDoHinh?: CheDoHinh; tienTo?: string; nguon?: string; nhan?: string }): { content: React.ReactNode; lines: number; hasImg: boolean } {
+export function cauItemParts({ no, c, gv, lines = 0, cheDoHinh, tienTo = 'Câu', nguon, nhan }: { no: number; c: CauHoi; gv: boolean; lines?: number; cheDoHinh?: CheDoHinh; tienTo?: string; nguon?: string; nhan?: string }): { content: React.ReactNode; lines: number; hasImg: boolean; dau: React.ReactNode; duoi: React.ReactNode } {
   const md = c.menh_de && c.menh_de.length ? c.menh_de : null // câu Đúng/Sai: 4 mệnh đề, mỗi cái Đ/S riêng
   const hasOpts = !!(c.lua_chon && c.lua_chon.length)
   const letter = (i: number) => String.fromCharCode(65 + i)
@@ -1283,8 +1323,8 @@ export function cauItemParts({ no, c, gv, lines = 0, cheDoHinh, tienTo = 'Câu',
     : cd === 'o_trong'
       ? (gv && c.anh_de ? <AnhDe ma={c.ma_cau} src={c.anh_de} /> : <div className="pv-vebox" />)
       : (c.anh_de ? <AnhDe ma={c.ma_cau} src={c.anh_de} /> : null)
-  return {
-    content: (<>
+  const duoi = gv ? <GvAnswer c={c} /> : null
+  const dau = (<>
       {/* THỨ TỰ: đề → HÌNH → ý con → phương án/Đ-S → lời giải GV (Thùy chốt) */}
       {nguon && <div className="pv-nguon" style={{ breakAfter: 'avoid' }}><span className="pv-cau-no">{tienTo} {no}.</span> <i style={{ color: '#5b6470' }}>({nguon})</i></div>}
       <DeVaHinh ma={c.ma_cau} anh={anhBlock}
@@ -1309,8 +1349,10 @@ export function cauItemParts({ no, c, gv, lines = 0, cheDoHinh, tienTo = 'Câu',
           })}
         </div>
       )}
-      {gv && <GvAnswer c={c} />}
-    </>),
+    </>)
+  return {
+    content: <>{dau}{duoi}</>,
+    dau, duoi,
     // ⭐ 08-19 (Thùy, KHTN + Đại, builder lẫn ET): `grid` là suy đoán TEXT (splitLabeled bắt "a)/b)/c)..."
     // trong đề) — vốn để nhận diện Ý CON gọn (đáp án ngắn, không cần dòng kẻ). Nhưng câu tự luận có
     // "a) ... b) ... c) ..." (nhiều ý cần viết ra) vẫn bị `grid` cướp, ép lines=0 dù GV đã đặt số dòng
@@ -1367,12 +1409,24 @@ export function TLNTable({ rows }: { rows: TLNRow[] }) {
 // avoid giữa 2 anh em khi CHÍNH anh em sau tràn; ở đây cái tràn là câu 1 NẰM TRONG .pv-caulist ⇒ avoid bị
 // bỏ qua ⇒ đỉnh khung mồ côi cuối trang, câu sang trang sau (Thùy chụp 26/09). Gộp vào 1 khối nguyên tử
 // với nội dung đầu tiên thì không tách được.
+// ⭐⭐ LUẬT KHỐI NGUYÊN TỬ (16/12 — Thùy: "lỗi khoảng trắng gặp rất nhiều lần, chưa xử dứt điểm"; PDF Ôn thi nước rút Đại Buổi 2 bản GV
+// 35 trang có 5 trang trắng/gần trắng): khối break-inside:avoid CHỈ được chứa phần NGẮN CÓ GIỚI HẠN (đỉnh khung, tiêu đề, đề + hình + phương án),
+// KHÔNG BAO GIỜ chứa phần dài không giới hạn (lời giải GV, dòng kẻ viết). Trước đây .pv-bt-dau ôm CẢ câu đầu ⇒ bản GV có lời giải
+// dài > 1 trang thì khối không bao giờ đặt vừa: paged.js đẩy nó sang trang mới, mỗi tầng tiêu đề "dính" (Nhóm → đầu card → đỉnh khung)
+// thành một trang trắng, rồi vẫn xé khối (và còn dựng lặp câu 1). Dựng lại bằng paged.js 0.4.3: 9 trang → 6 trang, trang nào cũng đầy
+// (scripts/in/repro-khoi-nguyen-tu.mjs; đo tài liệu thật: scripts/in/kiem-in-gv.mjs). Lưới an toàn cho khối nguyên tử sau này lỡ cao quá trang: timKhoiQuaCao (dựng lại có `pv-xe`).
 const BT_CAP = <div className="pv-bt-cap"><span className="pv-lt-tag">Bài tập tự luyện</span></div>
 export function CauColumns({ cols, parts, hop, dau }: { cols: number; parts: CauPart[]; hop?: 'giua' | 'cuoi'; dau?: boolean }) {
   const hc = hop ? ` pv-caulist-hop${hop === 'cuoi' ? ' hop-cuoi' : ''}${dau ? ' hop-dau' : ''}` : ''
   if (cols <= 1) return <div className={`pv-caulist${hc}`}>{parts.map((p, i) => {
-    const cau = <div key={p.key} className="pv-cau">{p.content}{p.lines > 0 && <WriteLines n={p.lines} />}</div>
-    return dau && i === 0 ? <div key={p.key} className="pv-bt-dau">{BT_CAP}{cau}</div> : cau
+    if (!(dau && i === 0)) return <div key={p.key} className="pv-cau">{p.content}{p.lines > 0 && <WriteLines n={p.lines} />}</div>
+    // Câu đầu cụm: đỉnh khung dính NGUYÊN TỬ với phần ĐỀ; lời giải GV / dòng kẻ chảy tiếp ngay dưới, ngoài khối nguyên tử.
+    const coDuoi = p.dau !== undefined && (!!p.duoi || p.lines > 0)
+    if (!coDuoi) return <div key={p.key} className="pv-bt-dau">{BT_CAP}<div className="pv-cau">{p.content}{p.lines > 0 && <WriteLines n={p.lines} />}</div></div>
+    return <Fragment key={p.key}>
+      <div className="pv-bt-dau">{BT_CAP}<div className="pv-cau pv-cau-dau">{p.dau}</div></div>
+      <div className="pv-cau pv-cau-duoi">{p.duoi}{p.lines > 0 && <WriteLines n={p.lines} />}</div>
+    </Fragment>
   })}</div>
   const rows: (CauPart | null)[][] = []
   for (let i = 0; i < parts.length; i += cols) {
@@ -1568,6 +1622,11 @@ const CONTENT_CSS = `
 /* line-height:1.2 ở cap: trong .pv-cols chữ kế thừa line-height = --pitch (7.5mm) ⇒ tag phình ~40px đè lên
    Câu 1/Câu 2 (Thùy chụp 4A1, 27/09). Câu/hàng đầu cách đỉnh khung 8px cho CẢ 1 cột lẫn nhiều cột. */
 .pv-bt-dau > .pv-cau,.pv-bt-dau > .pv-band{margin-top:8px}
+/* Câu đầu cụm tách đôi (LUẬT KHỐI NGUYÊN TỬ, CauColumns): phần đề trong .pv-bt-dau, lời giải / dòng kẻ chảy ngay dưới, liền mạch. */
+.pv-bt-dau > .pv-cau-dau{margin-bottom:0}
+.pv-cau.pv-cau-duoi{margin-top:0;break-inside:auto}
+/* Lưới an toàn (timKhoiQuaCao): khối nguyên tử thực tế cao hơn 1 trang ⇒ hạ thành được-xé rồi dựng lại. */
+.pv-xe{break-inside:auto!important}
 /* Nhóm đầu bo góc trên TRÙNG góc cap (margin-top của cap gộp xuyên lên .pv-caulist ⇒ viền trái/phải bắt đầu
    ngang đỉnh cap). Không bo thì viền thẳng lòi lên trên góc cong của cap thành vạch nhỏ ở 2 góc (ảnh 4A1). */
 .pv-caulist-hop.hop-dau{border-radius:14px 14px 0 0}
