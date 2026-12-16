@@ -84787,3 +84787,7 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Kiểm trùng Bộ đề 9 ↔ kho:** 104 đề → 13 đề kho máy đã có (11 trùng y bản quét trang đầu, 3 khớp chữ / Bài 1–2), 91 đề mới; DB không có đề nào (`_bo-de-9/khop-kho.json`). Không nhập kho.
 - **Trích:** 3 trạm Sonnet (`_bo-de-9/brief-hinh.md`, 39 đề scan đọc ảnh) → 178 phần tử, 92 bài chứng minh → gộp bài chép lại còn 86 (`nguon-bo-de-9.json`, mã b#). Khảo sát HK I (8 → 12/2024) chủ yếu hệ thức lượng, không đường tròn ⇒ nhóm kì 1.
 - **Xếp:** `va-k4.py` + `va-k5.py` (sửa 4 chỗ gắn lệch một câu do câu chèn trước đó đổi thứ tự — đã soát lại từng câu đích). Kết quả 6 mô hình · 24 bài toán · 158 câu · 395/395 nguồn; thêm câu Simson (E3), △DOF cân (C1); nhóm "ba tiếp tuyến mở rộng" lên 3 đề (ứng viên D3), OM ⊥ BC cắt AB, AC lên 2 đề.
+
+## 2026-12-16 (khuya, tiếp) — Hình 9 HK2: bỏ đề học kì 1 của Bộ đề 9 (Thùy "Bỏ các bài học kì 1. chỉ tính từ kì 2 trở đi")
+- `va-k6.py`: bỏ b# của 31 đề khảo sát tháng 8 → 12/2024 (BD9-01..33, giữ BD9-03, BD9-04 = khảo sát tháng 5 năm 2023–2024). Một bài HK I cũng có ở đề HK II (Thanh Trì 27/9 = Phú La lần 1) ⇒ giữ, đổi nhãn sang BD9-40. 86 → 58 bài; đánh số lại b# và đổi mọi tham chiếu. Trang: 6 mô hình · 24 bài toán · 158 câu · 367/367 nguồn.
+- Bài kiểu kì 1 (hệ thức lượng / tiếp tuyến) nằm trong đề từ tháng 1/2025 vẫn giữ ở nhóm "thuộc mô hình kì 1" (b3, b11).
