@@ -61,18 +61,21 @@ function yB() {
   return xong(h, 222)
 }
 
-// c) AK là phân giác góc BAC — AK đỏ, hai góc BAK, KAC (45°) đánh dấu đỏ; HK = HA = DE ký hiệu 3 gạch
+// c) AK là phân giác góc BAC — AK đỏ; HI ∥ AM (cùng ⊥ DE); ∠BAH = ∠MAC (một cung), ∠HAK = ∠KAM (hai cung đỏ); HK = HA = DE ký hiệu 3 gạch
+const goc = (c, p) => Math.atan2(p[1] - c[1], p[0] - c[0])
+const cung = (h, c, p, q, r, mau) => { const a = goc(c, p); let d = goc(c, q) - a; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; h.cung(c, r, a, a + d, { mau, day: 1.5 }) }
 function yC() {
   const h = boHinh({ mau: XANH })
   tamGiac(h)
-  h.doan(D, H).doan(H, E).doan(A, H).doan(D, E)
+  h.doan(D, H).doan(H, E).doan(A, H).doan(D, E).doan(A, M)
   h.doan(H, K, { day: 2 }).doan(I, H)
   h.doan(A, K, { mau: DO, day: 2.4 })
-  vuong(h, I, H, D)
+  vuong(h, I, H, D); vuong(h, N, M, E)
   gach(h, A, H, 3, XANH, 0.27); gach(h, H, K, 3); gach(h, D, E, 3, XANH, 0.85)
-  for (const r of [30, 37]) h.cung(A, r, Math.PI / 2, Math.PI / 4, { mau: DO, day: 1.5 }).cung(A, r, Math.PI / 4, 0, { mau: DO, day: 1.5 })
+  cung(h, A, B, H, 26, XANH); cung(h, A, M, C, 26, XANH)
+  for (const r of [40, 46]) { cung(h, A, H, K, r, DO); cung(h, A, K, M, r, DO) }
   h.diem(A, 'A', { huong: 150 }).diem(B, 'B', { huong: 200 }).diem(C, 'C', { huong: 20 }).diem(D, 'D', { huong: 190 })
-    .diem(E, 'E', { huong: 80 }).diem(H, 'H', { huong: -20 }).diem(O, 'O', { huong: 110 }).diem(I, 'I', { huong: 200 }).diem(K, 'K', { huong: -30 })
+    .diem(E, 'E', { huong: 80 }).diem(H, 'H', { huong: -20 }).diem(I, 'I', { huong: 200 }).diem(K, 'K', { huong: -30 }).diem(M, 'M', { huong: -40 })
   return xong(h, 262)
 }
 

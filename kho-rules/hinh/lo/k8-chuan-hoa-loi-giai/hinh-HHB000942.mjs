@@ -59,16 +59,19 @@ function yB() {
   return xong(h, [A, B, C, K])
 }
 
-// c) CFEK là hình thang cân — bốn cạnh đỏ; hai đường chéo CE, FK đỏ nét đứt bằng nhau (gạch); E, H, K thẳng hàng, HK ∥ AC
+// c) CFEK là hình thang cân — bốn cạnh đỏ; E, H, K thẳng hàng, EK ∥ CF; O tâm hình chữ nhật AEHF (OE = OH gạch);
+//    hai góc kề đáy EK: ∠FEK = ∠CKE (cung đỏ) cùng bằng ∠AHE (cung xanh) — △OEH cân, CK ∥ AH đồng vị
+const gocM = (c, p) => Math.atan2(p[1] - c[1], p[0] - c[0])
+const cungG = (h, c, p, q, r, mau) => { const a = gocM(c, p); let d = gocM(c, q) - a; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; h.cung(c, r, a, a + d, { mau, day: 1.5 }) }
 function yC() {
   const h = boHinh({ mau: XANH })
   tamGiac(h)
   h.doan(A, H).doan(E, F, { mau: DO, day: 2.6 })
   h.doan(C, F, { mau: DO, day: 2.6 }).doan(E, K, { mau: DO, day: 2.6 }).doan(K, C, { mau: DO, day: 2.6 })
-  h.doan(C, E, { mau: DO, dut: true }).doan(F, K, { mau: DO, dut: true })
-  gach(h, C, E, 3, DO); gach(h, F, K, 3, DO)
+  gach(h, O, E, 2); gach(h, O, H, 2)
+  cungG(h, E, F, K, 20, DO); cungG(h, K, C, E, 20, DO); cungG(h, H, A, E, 16, XANH)
   vuong(h, A, B, C)
-  tenCoBan(h).diem(E, 'E', { huong: -90 }).diem(F, 'F', { huong: 180 }).diem(K, 'K', { huong: 45 })
+  tenCoBan(h).diem(E, 'E', { huong: -90 }).diem(F, 'F', { huong: 180 }).diem(K, 'K', { huong: 45 }).diem(O, 'O', { huong: 135 })
   return xong(h, [A, B, C, K])
 }
 

@@ -84,7 +84,9 @@ export function BangDuyetKho({ deId, c, dk, them, tag, dau, coHinh, onDangKhac, 
   const stNgay = !!dau && (dau.standard || !dau.loi)
   const stBat = dau?.standard || (!stNgay && st)
   async function bamSt() {
-    if (!stNgay || !dau) { setSt((v) => !v); return }
+    // câu đã ở kho mà DB chưa cho gắn ⇒ báo lý do (không nhớ tạm — nhớ tạm chỉ có nghĩa khi còn bước Duyệt phía sau)
+    if (dau && !stNgay && dk.o_kho && dk.o_kho !== 'lop' && !mo) { onTb(false, `Chưa gắn được ⭐ Standard cho ${c.ma_cau} — ${dau.loi}`); return }
+    if (!stNgay || !dau) { const v = !st; setSt(v); onTb(true, v ? `⭐ sẽ gắn cho ${c.ma_cau} ngay khi bấm ✓ Duyệt (chưa lưu)` : `Bỏ ⭐ đã chọn ở ${c.ma_cau}`); return }
     try { const l = await tag.standard(dau.kho, [c.ma_cau], !dau.standard); if (l) onTb(false, l); else onTb(true, dau.standard ? `Đã gỡ ⭐ Standard ở ${c.ma_cau}` : `Đã gắn ⭐ Standard cho ${c.ma_cau}`) }
     catch (e) { onTb(false, loiChu(e)) }
   }
@@ -380,7 +382,9 @@ export function BangDuyetHinh({ deId, khoi, c, dk, them, tag, dau, coHinh, onBai
   const stNgay = !!dau && (dau.standard || !dau.loi)
   const stBat = dau?.standard || (!stNgay && st)
   async function bamSt() {
-    if (!stNgay || !dau) { setSt((v) => !v); return }
+    // câu đã ở kho mà DB chưa cho gắn ⇒ báo lý do (không nhớ tạm — nhớ tạm chỉ có nghĩa khi còn bước Duyệt phía sau)
+    if (dau && !stNgay && oHoc && oHoc !== 'lop' && !mo) { onTb(false, `Chưa gắn được ⭐ Standard cho ${c.ma_cau} — ${dau.loi}`); return }
+    if (!stNgay || !dau) { const v = !st; setSt(v); onTb(true, v ? `⭐ sẽ gắn cho ${c.ma_cau} ngay khi bấm ✓ Duyệt (chưa lưu)` : `Bỏ ⭐ đã chọn ở ${c.ma_cau}`); return }
     try { const l = await tag.standard(dau.kho, [c.ma_cau], !dau.standard); if (l) onTb(false, l); else onTb(true, dau.standard ? `Đã gỡ ⭐ Standard ở ${c.ma_cau}` : `Đã gắn ⭐ Standard cho ${c.ma_cau}`) }
     catch (e) { onTb(false, loiChu(e)) }
   }

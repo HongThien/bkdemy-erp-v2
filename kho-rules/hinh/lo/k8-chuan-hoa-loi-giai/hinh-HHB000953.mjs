@@ -61,13 +61,16 @@ function yB() {
   return xong(h, ds)
 }
 
-// c) △HNF vuông tại N — HN, NF, HF đỏ; HN = HA, NF = FM = FC gạch
+// c) △HNF vuông tại N — HN, NF, HF đỏ; HN = HE, NF = FC gạch; chuỗi góc bằng nhau ∠FNC = ∠NCF = ∠BAH = ∠AEN = ∠HNE (một cung đỏ)
+const gocM = (c, p) => Math.atan2(p[1] - c[1], p[0] - c[0])
+const cungG = (h, c, p, q, r) => { const a = gocM(c, p); let d = gocM(c, q) - a; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; h.cung(c, r, a, a + d, { mau: DO, day: 1.5 }) }
 function yC() {
   const h = boHinh({ mau: XANH })
   tamGiac(h)
-  h.doan(E, N).doan(H, N, { mau: DO, day: 2.4 }).doan(N, F, { mau: DO, day: 2.4 }).doan(H, F, { mau: DO, day: 2.6 })
-  gach(h, A, H, 2); gach(h, H, E, 2); gach(h, H, N, 2); gach(h, M, F, 1); gach(h, F, C, 1); gach(h, N, F, 1)
+  h.doan(E, N).doan(A, E).doan(H, N, { mau: DO, day: 2.4 }).doan(N, F, { mau: DO, day: 2.4 }).doan(H, F, { mau: DO, day: 2.6 })
+  gach(h, H, E, 2); gach(h, H, N, 2); gach(h, F, C, 1); gach(h, N, F, 1)
   vuong(h, N, H, F, DO)
+  cungG(h, N, F, C, 18); cungG(h, C, N, F, 22); cungG(h, A, B, H, 22); cungG(h, E, A, N, 24); cungG(h, N, H, E, 14)
   h.diem(A, 'A', { huong: 90 }).diem(B, 'B', { huong: 200 }).diem(C, 'C', { huong: -20 }).diem(H, 'H', { huong: 215 })
     .diem(M, 'M', { huong: -60 }).diem(E, 'E', { huong: -90 }).diem(N, 'N', { huong: 60 }).diem(F, 'F', { huong: -60 })
   return xong(h, ds)

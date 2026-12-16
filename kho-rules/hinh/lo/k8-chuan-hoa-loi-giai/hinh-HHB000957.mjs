@@ -29,7 +29,7 @@ const goc = (c, p) => Math.atan2(p[1] - c[1], p[0] - c[0])        // góc màn h
 // Vuông tại A: AB đi lên 150, AC sang phải 250 (AB < AC). y màn hình hướng xuống.
 const A = [40, 220], B = [40, 70], C = [290, 220]
 const M = giua(B, C), F = [A[0], M[1]], E = [M[0], A[1]], H = giua(A, M), D = giua(M, C)
-const I = chan(F, E, D), N = giao(F, I, A, M), P = chan(E, A, M)
+const I = chan(F, E, D), N = giao(F, I, A, M)
 const xong = (h, y1 = 270) => h.svg([8, 40, 306, y1 - 40], 380, [140, 150], 15 * Math.max(1, 306 / 270))
 const tamGiac = (h) => { h.doan(A, B, { day: 2 }).doan(B, C, { day: 2 }).doan(A, C, { day: 2 }) }
 
@@ -57,19 +57,21 @@ function yB() {
   return xong(h, 252)
 }
 
-// c) AM là đường trung trực của FI — AM, AI, MI (△AIM vuông tại I) đỏ; N, ký hiệu NF = NI đỏ; EP (đường phụ) đỏ nét đứt
+// c) △AIM vuông tại I, AM phân giác ∠IAB — AI, IM đỏ (góc vuông tại I đỏ); HI = HF = HE = HA = HM (gạch, HI đỏ);
+//    FI ⊥ AM tại N; ∠FHA = ∠IHA (cung xanh); ∠BAM = ∠MAI (hai cung đỏ)
+const cungNho = (h, c, p, q, r, mau = XANH) => { const a = goc(c, p); let d = goc(c, q) - a; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; h.cung(c, r, a, a + d, { mau, day: 1.5 }) }
 function yC() {
   const h = boHinh({ mau: XANH })
   tamGiac(h)
-  h.doan(F, M).doan(M, E).doan(A, F).doan(F, E).doan(E, D).doan(E, I).doan(F, I)
-  h.doan(A, M, { mau: DO, day: 2.4 }).doan(A, I, { mau: DO, day: 2.4 }).doan(I, M, { mau: DO, day: 2.4 })
-  h.doan(E, P, { mau: DO, dut: true, day: 1.6 })
-  vuong(h, I, A, M, DO); vuong(h, N, M, F, DO)
-  gach(h, F, N, 1, DO); gach(h, N, I, 1, DO); gach(h, A, F, 2, XANH); gach(h, A, I, 2, DO)
+  h.doan(F, M).doan(M, E).doan(A, F).doan(F, E).doan(E, D).doan(E, I).doan(F, I).doan(A, M)
+  h.doan(H, I, { mau: DO, day: 2 }).doan(A, I, { mau: DO, day: 2.4 }).doan(I, M, { mau: DO, day: 2.4 })
+  vuong(h, I, A, M, DO); vuong(h, N, M, F)
+  gach(h, H, F, 1); gach(h, H, E, 1); gach(h, H, A, 1); gach(h, H, M, 1); gach(h, H, I, 1, DO)
+  cungNho(h, H, F, A, 14); cungNho(h, H, A, I, 14)
   for (const r of [26, 32]) { h.cung(A, r, goc(A, B), goc(A, M), { mau: DO, day: 1.5 }); h.cung(A, r, goc(A, M), goc(A, I), { mau: DO, day: 1.5 }) }
   h.diem(A, 'A', { huong: 200 }).diem(B, 'B', { huong: 90 }).diem(C, 'C', { huong: -20 }).diem(F, 'F', { huong: 160 })
     .diem(M, 'M', { huong: 50 }).diem(E, 'E', { huong: -60 }).diem(D, 'D', { huong: 50 }).diem(I, 'I', { huong: -90 })
-    .diem(N, 'N', { huong: 120 }).diem(P, 'P', { huong: -100 })
+    .diem(N, 'N', { huong: 120 }).diem(H, 'H', { huong: 60 })
   return xong(h, 290)
 }
 

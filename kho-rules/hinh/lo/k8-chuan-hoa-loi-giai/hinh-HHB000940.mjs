@@ -51,12 +51,12 @@ function yA() {
   return xong(h, ds)
 }
 
-// b) BNPM là hình bình hành — bốn cạnh đỏ; NP, PM đường trung bình; N, P, M trung điểm (gạch)
+// b) BNPM là hình bình hành — bốn cạnh đỏ; NP đường trung bình, NP = BM = MC (3 gạch, NP gạch đỏ); N, P, M trung điểm (gạch)
 function yB() {
   const h = boHinh({ mau: XANH })
   tamGiac(h)
   h.doan(B, N, { mau: DO, day: 2.6 }).doan(N, P, { mau: DO, day: 2.6 }).doan(P, Mm, { mau: DO, day: 2.6 }).doan(Mm, B, { mau: DO, day: 2.6 })
-  gach(h, A, N, 1); gach(h, N, B, 1); gach(h, A, P, 2); gach(h, P, C, 2); gach(h, B, Mm, 3); gach(h, Mm, C, 3)
+  gach(h, A, N, 1); gach(h, N, B, 1); gach(h, A, P, 2); gach(h, P, C, 2); gach(h, B, Mm, 3); gach(h, Mm, C, 3); gach(h, N, P, 3, DO)
   tenCoBan(h).diem(Mm, 'M', { huong: -90 }).diem(N, 'N', { huong: 150 }).diem(P, 'P', { huong: 30 })
   return xong(h, ds)
 }
