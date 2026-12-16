@@ -1,0 +1,819 @@
+{
+ "_ghi_chu": "Bản tách máy dựng từ mau-goc.json + tach.json (dung-mau.mjs). Đây là dữ liệu SẼ ghi nếu Thùy duyệt — CHƯA ghi DB.",
+ "bai": [
+  {
+   "ma_cau_goc": "T109000000894",
+   "loi_dan": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}+\\dfrac{x-2\\sqrt{x}}{4-x}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$ và $B=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}$ với $x\\ge0$; $x\\ne4$.",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của biểu thức $B$ khi $x=25$.",
+     "ket_qua": "$B=\\dfrac{7}{3}$ khi $x=25$",
+     "loi_giai_y": "Với $x=25$ (thoả mãn điều kiện) ta có $\\sqrt{x}=5$.\n\nKhi đó $B=\\dfrac{5+2}{5-2}=\\dfrac{7}{3}$.\n\nVậy $B=\\dfrac{7}{3}$ khi $x=25$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 25 (số chính phương) vào B cho sẵn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $A$.",
+     "ket_qua": "$A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}$",
+     "loi_giai_y": "Với $x\\ge0$; $x\\ne4$ ta có $x-2\\sqrt{x}=\\sqrt{x}(\\sqrt{x}-2)$ và $4-x=-(\\sqrt{x}-2)(\\sqrt{x}+2)$ nên:\n\n$\\dfrac{x-2\\sqrt{x}}{4-x}=\\dfrac{\\sqrt{x}(\\sqrt{x}-2)}{-(\\sqrt{x}-2)(\\sqrt{x}+2)}=-\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$\n\nDo đó:\n\n$A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$\n\n$=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}$\n\nVậy $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}$.",
+     "dang_de_xuat": [
+      "NDB00817"
+     ],
+     "muc": "chac",
+     "ly_do": "Phải phân tích x − 2√x = √x(√x − 2) mới rút với mẫu (mô tả 00817)."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": "Biết $M=\\dfrac{A}{B}$.",
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm giá trị nguyên của $x$ để $M<\\dfrac{1}{2}$.",
+     "ket_qua": "các giá trị nguyên của $x$ để $M<\\dfrac{1}{2}$ là $0$; $1$; $2$; $3$",
+     "loi_giai_y": "Ta có:\n\n$M=\\dfrac{A}{B}=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}:\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2} \\cdot \\dfrac{\\sqrt{x}-2}{\\sqrt{x}+2}=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$\n\nĐể $M<\\dfrac{1}{2}$ thì $\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}-\\dfrac{1}{2}<0$, tức là $\\dfrac{2\\sqrt{x}-(\\sqrt{x}+2)}{2(\\sqrt{x}+2)}<0$, hay $\\dfrac{\\sqrt{x}-2}{2(\\sqrt{x}+2)}<0$.\n\nVì $2(\\sqrt{x}+2)>0$ nên $\\sqrt{x}-2<0$, suy ra $\\sqrt{x}<2$, tức là $x<4$.\n\nKết hợp điều kiện $x\\ge0$; $x\\ne4$ ta có $0\\le x<4$.\n\nVì $x$ nguyên nên $x$ nhận các giá trị $0$; $1$; $2$; $3$.\n\nVậy các giá trị nguyên của $x$ để $M<\\dfrac{1}{2}$ là $0$; $1$; $2$; $3$.",
+     "dang_de_xuat": [
+      "NDB00501"
+     ],
+     "muc": "chac",
+     "ly_do": "Một biểu thức M so với số 1/2, hỏi x nguyên thoả mãn (00501, C#8)."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000001018",
+   "loi_dan": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}-5}{3}$ ; $B=\\dfrac{2}{\\sqrt{x}-2}+\\dfrac{\\sqrt{x}-10}{x-4}$ với $x\\ge 0$; $x\\ne 4$.",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của $A$ khi $x=9$.",
+     "ket_qua": "$A=-\\dfrac{2}{3}$ khi $x=9$",
+     "loi_giai_y": "Với $x=9$ (thoả mãn điều kiện), ta có:\n\n$A=\\dfrac{\\sqrt{9}-5}{3}=\\dfrac{3-5}{3}=-\\dfrac{2}{3}$\n\nVậy $A=-\\dfrac{2}{3}$ khi $x=9$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 9 vào A cho sẵn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $B$.",
+     "ket_qua": "$B=\\dfrac{3}{\\sqrt{x}+2}$",
+     "loi_giai_y": "Với $x\\ge 0$; $x\\ne 4$, ta có $x-4=(\\sqrt{x}-2)(\\sqrt{x}+2)$ nên:\n\n$B=\\dfrac{2}{\\sqrt{x}-2}+\\dfrac{\\sqrt{x}-10}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{2(\\sqrt{x}+2)+\\sqrt{x}-10}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{2\\sqrt{x}+4+\\sqrt{x}-10}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{3\\sqrt{x}-6}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{3(\\sqrt{x}-2)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$=\\dfrac{3}{\\sqrt{x}+2}$\n\nVậy $B=\\dfrac{3}{\\sqrt{x}+2}$.",
+     "dang_de_xuat": [
+      "NDB00816"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử sau quy đồng 3√x − 6, bậc nhất theo √x (C#5)."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": "Cho $P=A \\cdot B$.",
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm số nguyên $x$ lớn nhất để $P<\\dfrac{1}{2}$.",
+     "ket_qua": "$x=143$",
+     "loi_giai_y": "Với $x\\ge 0$; $x\\ne 4$, ta có:\n\n$P=A \\cdot B=\\dfrac{\\sqrt{x}-5}{3} \\cdot \\dfrac{3}{\\sqrt{x}+2}=\\dfrac{\\sqrt{x}-5}{\\sqrt{x}+2}$\n\nĐể $P<\\dfrac{1}{2}$ thì $\\dfrac{\\sqrt{x}-5}{\\sqrt{x}+2}-\\dfrac{1}{2}<0$.\n\nQuy đồng: $\\dfrac{2(\\sqrt{x}-5)-(\\sqrt{x}+2)}{2(\\sqrt{x}+2)}<0$, tức là $\\dfrac{\\sqrt{x}-12}{2(\\sqrt{x}+2)}<0$.\n\nVì $\\sqrt{x}\\ge 0$ nên $2(\\sqrt{x}+2)>0$, do đó phải có $\\sqrt{x}-12<0$, suy ra $\\sqrt{x}<12$.\n\nHai vế đều không âm nên bình phương hai vế, ta được $x<144$.\n\nKết hợp điều kiện $x\\ge 0$; $x\\ne 4$, các số nguyên $x$ thoả mãn là $0\\le x<144$, $x\\ne 4$. Số nguyên lớn nhất là $x=143$ (thoả mãn điều kiện).\n\nVậy $x=143$.",
+     "dang_de_xuat": [
+      "NDB00501"
+     ],
+     "muc": "chac",
+     "ly_do": "P = A·B gộp một phân thức, so với số; hỏi số nguyên x lớn nhất (00501)."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000001465",
+   "loi_dan": "Cho hai biểu thức $A=\\dfrac{4(\\sqrt{x}+1)}{25-x}$ và $B=\\left(\\dfrac{15-\\sqrt{x}}{x-25}+\\dfrac{2}{\\sqrt{x}+5}\\right):\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-5}$ với $x\\ge0$, $x\\ne25$.",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của biểu thức $A$ khi $x=9$.",
+     "ket_qua": null,
+     "loi_giai_y": "Với $x=9$ (thoả mãn điều kiện) thì $\\sqrt{x}=3$.\n\n$A=\\dfrac{4(3+1)}{25-9}=\\dfrac{16}{16}=1$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 9 vào A cho sẵn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $B$.",
+     "ket_qua": "$B=\\dfrac{1}{\\sqrt{x}+1}$",
+     "loi_giai_y": "Với $x\\ge0$, $x\\ne25$, ta có $x-25=(\\sqrt{x}-5)(\\sqrt{x}+5)$.\n\n$B=\\left(\\dfrac{15-\\sqrt{x}}{(\\sqrt{x}-5)(\\sqrt{x}+5)}+\\dfrac{2(\\sqrt{x}-5)}{(\\sqrt{x}-5)(\\sqrt{x}+5)}\\right):\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-5}$\n\n$=\\dfrac{15-\\sqrt{x}+2\\sqrt{x}-10}{(\\sqrt{x}-5)(\\sqrt{x}+5)}\\cdot\\dfrac{\\sqrt{x}-5}{\\sqrt{x}+1}$\n\n$=\\dfrac{\\sqrt{x}+5}{(\\sqrt{x}-5)(\\sqrt{x}+5)}\\cdot\\dfrac{\\sqrt{x}-5}{\\sqrt{x}+1}$\n\n$=\\dfrac{1}{\\sqrt{x}+1}$.\n\nVậy $B=\\dfrac{1}{\\sqrt{x}+1}$.",
+     "dang_de_xuat": [
+      "NDB00816"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử trong ngoặc sau quy đồng √x + 5, bậc nhất."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm tất cả giá trị nguyên của $x$ để biểu thức $P=A\\cdot B$ đạt giá trị nguyên lớn nhất.",
+     "ket_qua": "$P$ đạt giá trị nguyên lớn nhất bằng $4$ khi $x=24$",
+     "loi_giai_y": "Ta có $P=A\\cdot B=\\dfrac{4(\\sqrt{x}+1)}{25-x}\\cdot\\dfrac{1}{\\sqrt{x}+1}=\\dfrac{4}{25-x}$.\n\n• Nếu $x>25$ thì $25-x<0$ nên $P<0$.\n\n• Nếu $0\\le x<25$ thì vì $x$ nguyên nên $25-x$ là số nguyên dương, suy ra $25-x\\ge1$. Do đó $P=\\dfrac{4}{25-x}\\le4$, dấu bằng xảy ra khi $25-x=1$, tức là $x=24$ (thoả mãn điều kiện).\n\nVậy $P$ đạt giá trị nguyên lớn nhất bằng $4$ khi $x=24$.",
+     "dang_de_xuat": [
+      "NDB00505",
+      "NDB00508"
+     ],
+     "muc": "phan_van",
+     "ly_do": "Đề ghi x nguyên, hỏi P nguyên lớn nhất ⇒ theo C#6 là 00505 (tử hằng). Nhưng P = 4/(25 − x) không còn √x, lời giải chặn 25 − x ≥ 1 chứ không xét ước — câu cả bài đang gán 00508."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000001641",
+   "loi_dan": "Cho biểu thức $P=\\left(\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-1}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}+\\dfrac{\\sqrt{x}}{1-x}\\right):\\left(\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-1}+\\dfrac{1-\\sqrt{x}}{\\sqrt{x}+1}\\right)$.",
+   "loi_giai_chung": "Lưu ý: đề không nêu điều kiện. Các phân thức xác định khi $x\\ge0$, $x\\ne1$; số chia (ngoặc thứ hai) tính ở dưới bằng $\\dfrac{4\\sqrt{x}}{x-1}$, bằng $0$ khi $x=0$, nên phải bỏ thêm $x=0$.\n\nĐiều kiện: $x>0$, $x\\ne1$.",
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn $P$;",
+     "ket_qua": "$P=\\dfrac{2x+1}{4\\sqrt{x}}$",
+     "loi_giai_y": "Biểu thức trong ngoặc thứ nhất:\n\n$\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-1}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}+\\dfrac{\\sqrt{x}}{1-x}=\\dfrac{(\\sqrt{x}+1)^2+\\sqrt{x}(\\sqrt{x}-1)-\\sqrt{x}}{(\\sqrt{x}-1)(\\sqrt{x}+1)}=\\dfrac{2x+1}{(\\sqrt{x}-1)(\\sqrt{x}+1)}$\n\nBiểu thức trong ngoặc thứ hai:\n\n$\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-1}+\\dfrac{1-\\sqrt{x}}{\\sqrt{x}+1}=\\dfrac{(\\sqrt{x}+1)^2-(\\sqrt{x}-1)^2}{(\\sqrt{x}-1)(\\sqrt{x}+1)}=\\dfrac{4\\sqrt{x}}{(\\sqrt{x}-1)(\\sqrt{x}+1)}$\n\n$P=\\dfrac{2x+1}{(\\sqrt{x}-1)(\\sqrt{x}+1)} \\cdot \\dfrac{(\\sqrt{x}-1)(\\sqrt{x}+1)}{4\\sqrt{x}}=\\dfrac{2x+1}{4\\sqrt{x}}$\n\nVậy $P=\\dfrac{2x+1}{4\\sqrt{x}}$.",
+     "dang_de_xuat": [
+      "NDB00816",
+      "NDB00817"
+     ],
+     "muc": "phan_van",
+     "ly_do": "Tử ngoặc 1 thu gọn 2x + 1 (có hạng tử x nhưng không phải phân tích), rút gọn nhờ phép chia triệt tiêu x − 1. Mô tả 00816 (tử bậc nhất / hằng) và 00817 (tử bậc hai phải phân tích) đều không khớp hẳn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [
+      "a"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của $P$ khi $x=\\dfrac{2-\\sqrt{3}}{2}$;",
+     "ket_qua": "$P=\\dfrac{\\sqrt{3}}{2}$",
+     "loi_giai_y": "Ta có $x=\\dfrac{2-\\sqrt{3}}{2}=\\dfrac{4-2\\sqrt{3}}{4}=\\dfrac{(\\sqrt{3}-1)^2}{4}$ (thoả mãn điều kiện) nên $\\sqrt{x}=\\dfrac{\\sqrt{3}-1}{2}$.\n\nTa có $2x+1=2-\\sqrt{3}+1=3-\\sqrt{3}=\\sqrt{3}(\\sqrt{3}-1)$ và $4\\sqrt{x}=2(\\sqrt{3}-1)$.\n\n$P=\\dfrac{\\sqrt{3}(\\sqrt{3}-1)}{2(\\sqrt{3}-1)}=\\dfrac{\\sqrt{3}}{2}$\n\nVậy $P=\\dfrac{\\sqrt{3}}{2}$.",
+     "dang_de_xuat": [
+      "NDB00741"
+     ],
+     "muc": "chac",
+     "ly_do": "x = (2 − √3)/2 cho dưới dạng căn, viết thành bình phương để có √x."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "a"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "So sánh $P$ với $\\dfrac{1}{2}$.",
+     "ket_qua": "$P>\\dfrac{1}{2}$",
+     "loi_giai_y": "Ta có $P-\\dfrac{1}{2}=\\dfrac{2x+1}{4\\sqrt{x}}-\\dfrac{2\\sqrt{x}}{4\\sqrt{x}}=\\dfrac{2x-2\\sqrt{x}+1}{4\\sqrt{x}}$.\n\nTa có $2x-2\\sqrt{x}+1=x+(x-2\\sqrt{x}+1)=x+(\\sqrt{x}-1)^2>0$ vì $x>0$.\n\nMà $4\\sqrt{x}>0$ nên $P-\\dfrac{1}{2}>0$.\n\nVậy $P>\\dfrac{1}{2}$.",
+     "dang_de_xuat": [
+      "NDB00504"
+     ],
+     "muc": "chac",
+     "ly_do": "So sánh P với 1/2, không hỏi tìm x (C#9)."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000001891",
+   "loi_dan": "Cho biểu thức $A=\\dfrac{2\\sqrt{x}}{x-9}-\\dfrac{2}{\\sqrt{x}+3}$ và $B=\\dfrac{6}{x-3\\sqrt{x}}$ với $x>0$; $x\\ne9$.",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của biểu thức $B$ tại $x=25$.",
+     "ket_qua": null,
+     "loi_giai_y": "Với $x=25$ ta có $\\sqrt{x}=5$ nên $B=\\dfrac{6}{25-3\\cdot5}=\\dfrac{6}{10}=\\dfrac{3}{5}$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 25 vào B cho sẵn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $A$.",
+     "ket_qua": "$A=\\dfrac{6}{x-9}$",
+     "loi_giai_y": "Với $x>0$, $x\\ne9$:\n\n$A=\\dfrac{2\\sqrt{x}-2(\\sqrt{x}-3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{6}{x-9}$",
+     "dang_de_xuat": [
+      "NDB00816"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử sau quy đồng là hằng 6."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm $x$ để $\\dfrac{B}{A}=\\dfrac{2\\sqrt{x}+1}{2}$.",
+     "ket_qua": "$x=4$",
+     "loi_giai_y": "Ta có $B=\\dfrac{6}{\\sqrt{x}(\\sqrt{x}-3)}$ và $A=\\dfrac{6}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$.\n\nDo đó $\\dfrac{B}{A}=\\dfrac{6}{\\sqrt{x}(\\sqrt{x}-3)}\\cdot\\dfrac{(\\sqrt{x}-3)(\\sqrt{x}+3)}{6}=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}}$.\n\nPhương trình $\\dfrac{B}{A}=\\dfrac{2\\sqrt{x}+1}{2}$ trở thành $\\dfrac{\\sqrt{x}+3}{\\sqrt{x}}=\\dfrac{2\\sqrt{x}+1}{2}$.\n\n$2(\\sqrt{x}+3)=\\sqrt{x}(2\\sqrt{x}+1)$\n\n$2\\sqrt{x}+6=2x+\\sqrt{x}$\n\n$2x-\\sqrt{x}-6=0$\n\nĐặt $t=\\sqrt{x}$ ($t>0$), ta có $2t^2-t-6=0$.\n\n$2t^2-4t+3t-6=0$\n\n$2t(t-2)+3(t-2)=0$\n\n$(t-2)(2t+3)=0$\n\nSuy ra $t=2$ hoặc $t=-\\dfrac{3}{2}$. Vì $t>0$ nên $t=2$ (loại $t=-\\dfrac{3}{2}$).\n\nSuy ra $\\sqrt{x}=2$, tức là $x=4$ (thoả mãn điều kiện).\n\nVậy $x=4$.",
+     "dang_de_xuat": [
+      "NDB00500"
+     ],
+     "muc": "chac",
+     "ly_do": "B/A bằng một biểu thức chứa x, (2√x + 1)/2 (00500)."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000002545",
+   "loi_dan": "Cho hai biểu thức $A=\\dfrac{x+16}{\\sqrt{x}-1}$ và $B=\\dfrac{x+1}{x-1}+\\dfrac{1}{\\sqrt{x}+1}$ với $x>0$, $x\\ne1$.",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của biểu thức $A$ khi $x=9$.",
+     "ket_qua": "khi $x=9$ thì $A=\\dfrac{25}{2}$",
+     "loi_giai_y": "Với $x=9$ (thoả mãn $x>0$, $x\\ne1$) ta có $\\sqrt{x}=3$.\n\n$A=\\dfrac{9+16}{3-1}=\\dfrac{25}{2}$\n\nVậy khi $x=9$ thì $A=\\dfrac{25}{2}$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 9 vào A cho sẵn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $B$.",
+     "ket_qua": "$B=\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}$",
+     "loi_giai_y": "Với $x>0$, $x\\ne1$, ta có $x-1=(\\sqrt{x}-1)(\\sqrt{x}+1)$ nên:\n\n$B=\\dfrac{x+1}{(\\sqrt{x}-1)(\\sqrt{x}+1)}+\\dfrac{\\sqrt{x}-1}{(\\sqrt{x}-1)(\\sqrt{x}+1)}$\n\n$=\\dfrac{x+1+\\sqrt{x}-1}{(\\sqrt{x}-1)(\\sqrt{x}+1)}$\n\n$=\\dfrac{x+\\sqrt{x}}{(\\sqrt{x}-1)(\\sqrt{x}+1)}$\n\n$=\\dfrac{\\sqrt{x}(\\sqrt{x}+1)}{(\\sqrt{x}-1)(\\sqrt{x}+1)}$\n\n$=\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}$\n\nVậy $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}$.",
+     "dang_de_xuat": [
+      "NDB00817"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử x + √x phải đặt √x chung (mô tả 00817)."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm giá trị nhỏ nhất của biểu thức $M=\\dfrac{A}{B}$.",
+     "ket_qua": "giá trị nhỏ nhất của $M$ là $8$ khi $x=16$",
+     "loi_giai_y": "Với $x>0$, $x\\ne1$, ta có $B\\ne0$ nên:\n\n$M=\\dfrac{A}{B}=\\dfrac{x+16}{\\sqrt{x}-1}\\cdot\\dfrac{\\sqrt{x}-1}{\\sqrt{x}}$\n\n$=\\dfrac{x+16}{\\sqrt{x}}$\n\n$=\\sqrt{x}+\\dfrac{16}{\\sqrt{x}}$\n\nVì $x>0$ nên $\\sqrt{x}>0$ và $\\dfrac{16}{\\sqrt{x}}>0$.\n\nÁp dụng bất đẳng thức Cô-si cho hai số dương $\\sqrt{x}$ và $\\dfrac{16}{\\sqrt{x}}$, ta có:\n\n$\\sqrt{x}+\\dfrac{16}{\\sqrt{x}}\\ge2\\sqrt{\\sqrt{x}\\cdot\\dfrac{16}{\\sqrt{x}}}=2\\cdot4=8$\n\nSuy ra $M\\ge8$.\n\nDấu \"=\" xảy ra khi $\\sqrt{x}=\\dfrac{16}{\\sqrt{x}}$, tức là $x=16$ (thoả mãn $x>0$, $x\\ne1$).\n\nVậy giá trị nhỏ nhất của $M$ là $8$ khi $x=16$.",
+     "dang_de_xuat": [
+      "NDB00834"
+     ],
+     "muc": "chac",
+     "ly_do": "M = A/B = √x + 16/√x, GTNN bằng Cô-si."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000002625",
+   "loi_dan": "Cho các biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}+\\dfrac{2\\sqrt{x}}{\\sqrt{x}-3}-\\dfrac{2x}{x-9}$ và $B=\\dfrac{x+16}{\\sqrt{x}-3}$ (với $x\\ge0$, $x\\ne9$).",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của biểu thức $B$ tại $x=64$.",
+     "ket_qua": "khi $x=64$ thì $B=16$",
+     "loi_giai_y": "Với $x=64$ (thoả mãn $x\\ge0$, $x\\ne9$) ta có $\\sqrt{x}=8$.\n\n$B=\\dfrac{64+16}{8-3}=\\dfrac{80}{5}=16$\n\nVậy khi $x=64$ thì $B=16$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 64 vào B cho sẵn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $A$.",
+     "ket_qua": "$A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-3}$",
+     "loi_giai_y": "Với $x\\ge0$, $x\\ne9$, ta có $x-9=(\\sqrt{x}-3)(\\sqrt{x}+3)$ nên:\n\n$A=\\dfrac{\\sqrt{x}(\\sqrt{x}-3)}{(\\sqrt{x}+3)(\\sqrt{x}-3)}+\\dfrac{2\\sqrt{x}(\\sqrt{x}+3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}-\\dfrac{2x}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{x-3\\sqrt{x}+2x+6\\sqrt{x}-2x}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{x+3\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{\\sqrt{x}(\\sqrt{x}+3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{\\sqrt{x}}{\\sqrt{x}-3}$\n\nVậy $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-3}$.",
+     "dang_de_xuat": [
+      "NDB00817"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử x + 3√x phải phân tích."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm giá trị của $x$ biết $B-8A\\le0$.",
+     "ket_qua": "$0\\le x<9$ hoặc $x=16$",
+     "loi_giai_y": "Với $x\\ge0$, $x\\ne9$, ta có:\n\n$B-8A=\\dfrac{x+16}{\\sqrt{x}-3}-\\dfrac{8\\sqrt{x}}{\\sqrt{x}-3}$\n\n$=\\dfrac{x-8\\sqrt{x}+16}{\\sqrt{x}-3}$\n\n$=\\dfrac{(\\sqrt{x}-4)^2}{\\sqrt{x}-3}$\n\nVì $(\\sqrt{x}-4)^2\\ge0$ với mọi $x\\ge0$ nên xét hai trường hợp:\n\n• Trường hợp 1: $(\\sqrt{x}-4)^2=0$.\n\nSuy ra $\\sqrt{x}=4$, tức là $x=16$ (thoả mãn điều kiện).\n\nKhi đó $B-8A=0$ nên thoả mãn $B-8A\\le0$.\n\n• Trường hợp 2: $(\\sqrt{x}-4)^2>0$.\n\nĐể $B-8A\\le0$ thì phân thức phải có mẫu âm, tức là $\\sqrt{x}-3<0$.\n\nSuy ra $\\sqrt{x}<3$.\n\nHai vế đều không âm nên $x<9$.\n\nKết hợp điều kiện $x\\ge0$ ta có $0\\le x<9$ (khi đó $\\sqrt{x}\\ne4$ nên $(\\sqrt{x}-4)^2>0$).\n\nVậy $0\\le x<9$ hoặc $x=16$.",
+     "dang_de_xuat": [
+      "NDB00502"
+     ],
+     "muc": "chac",
+     "ly_do": "B − 8A ≤ 0: hiệu hai biểu thức chứa x (C#8)."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000002667",
+   "loi_dan": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}$ và $B=\\dfrac{2\\sqrt{x}}{\\sqrt{x}-3}-\\dfrac{x+9\\sqrt{x}}{x-9}$ với $x>0$; $x\\ne4$; $x\\ne9$.",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của biểu thức $A$ khi $x=100$.",
+     "ket_qua": "khi $x=100$ thì $A=\\dfrac{5}{4}$",
+     "loi_giai_y": "Với $x=100$ (thoả mãn $x>0$, $x\\ne4$, $x\\ne9$) ta có $\\sqrt{x}=10$.\n\n$A=\\dfrac{10}{10-2}=\\dfrac{10}{8}=\\dfrac{5}{4}$\n\nVậy khi $x=100$ thì $A=\\dfrac{5}{4}$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 100 vào A cho sẵn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $B$.",
+     "ket_qua": "$B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$",
+     "loi_giai_y": "Với $x>0$, $x\\ne4$, $x\\ne9$, ta có $x-9=(\\sqrt{x}-3)(\\sqrt{x}+3)$ nên:\n\n$B=\\dfrac{2\\sqrt{x}(\\sqrt{x}+3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}-\\dfrac{x+9\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{2x+6\\sqrt{x}-x-9\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{x-3\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{\\sqrt{x}(\\sqrt{x}-3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$\n\nVậy $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$.",
+     "dang_de_xuat": [
+      "NDB00817"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử x − 3√x phải phân tích."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm giá trị nguyên của $x$ để biểu thức $M=A:B$ có giá trị nguyên.",
+     "ket_qua": "các giá trị nguyên của $x$ để $M$ có giá trị nguyên là $x=1$ và $x=49$",
+     "loi_giai_y": "Với $x>0$, $x\\ne4$, $x\\ne9$, ta có:\n\n$M=A:B$\n\n$=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}:\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$\n\n$=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}\\cdot\\dfrac{\\sqrt{x}+3}{\\sqrt{x}}$\n\n$=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}-2}$\n\n$=\\dfrac{(\\sqrt{x}-2)+5}{\\sqrt{x}-2}$\n\n$=1+\\dfrac{5}{\\sqrt{x}-2}$\n\nVì $x$ nguyên nên nếu $\\sqrt{x}$ không là số nguyên thì $\\sqrt{x}$ là số vô tỉ.\n\nKhi đó $\\dfrac{5}{\\sqrt{x}-2}$ là số vô tỉ nên $M$ không nguyên.\n\nDo đó $\\sqrt{x}$ là số nguyên, suy ra $\\sqrt{x}-2$ là số nguyên.\n\nVì $1$ là số nguyên nên $M$ nguyên khi $5\\vdots(\\sqrt{x}-2)$\n\nhay $\\sqrt{x}-2\\in\\mathrm{U}(5)=\\{-5;-1;1;5\\}$.\n\nVì $\\sqrt{x}>0$ nên $\\sqrt{x}-2>-2$, suy ra $\\sqrt{x}-2\\in\\{-1;1;5\\}$.\n\nSuy ra $\\sqrt{x}\\in\\{1;3;7\\}$, do đó $x\\in\\{1;9;49\\}$.\n\nĐối chiếu điều kiện $x\\ne9$, ta loại $x=9$.\n\nVới $x=1$ thì $M=\\dfrac{1+3}{1-2}=-4$; với $x=49$ thì $M=\\dfrac{7+3}{7-2}=2$ (đều là số nguyên).\n\nVậy các giá trị nguyên của $x$ để $M$ có giá trị nguyên là $x=1$ và $x=49$.",
+     "dang_de_xuat": [
+      "NDB00506"
+     ],
+     "muc": "chac",
+     "ly_do": "x nguyên, M = 1 + 5/(√x − 2), tử chứa căn (C#6)."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000003354",
+   "loi_dan": "Cho biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}+5}$ và $B=\\dfrac{2\\sqrt{x}}{\\sqrt{x}-4}-\\dfrac{x+12\\sqrt{x}}{x-16}$ với $x\\geq 0$; $x\\neq 16$",
+   "loi_giai_chung": null,
+   "loi_de": "Ý e đề sai: P = √x·B không có GTLN (lời giải đã ghi).",
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của biểu thức $A$ biết $x=4$",
+     "ket_qua": "$A=\\dfrac{2}{7}$",
+     "loi_giai_y": "Với $x=4$ thì $\\sqrt{x}=2$ (thoả mãn điều kiện).\n\n$A=\\dfrac{2}{2+5}=\\dfrac{2}{7}$\n\nVậy $A=\\dfrac{2}{7}$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 4 vào A cho sẵn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $B$",
+     "ket_qua": "$B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+4}$",
+     "loi_giai_y": "Với $x\\ge0$, $x\\ne16$, ta có:\n\n$B=\\dfrac{2\\sqrt{x}}{\\sqrt{x}-4}-\\dfrac{x+12\\sqrt{x}}{(\\sqrt{x}-4)(\\sqrt{x}+4)}$\n\n$B=\\dfrac{2\\sqrt{x}(\\sqrt{x}+4)-x-12\\sqrt{x}}{(\\sqrt{x}-4)(\\sqrt{x}+4)}$\n\n$B=\\dfrac{2x+8\\sqrt{x}-x-12\\sqrt{x}}{(\\sqrt{x}-4)(\\sqrt{x}+4)}$\n\n$B=\\dfrac{x-4\\sqrt{x}}{(\\sqrt{x}-4)(\\sqrt{x}+4)}$\n\n$B=\\dfrac{\\sqrt{x}(\\sqrt{x}-4)}{(\\sqrt{x}-4)(\\sqrt{x}+4)}$\n\n$B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+4}$\n\nVậy $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+4}$.",
+     "dang_de_xuat": [
+      "NDB00817"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử x − 4√x phải phân tích."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": "Đặt $Q=\\dfrac{A}{B}$.",
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm $x$ để $Q=\\dfrac{5}{6}$",
+     "ket_qua": "$Q=\\dfrac{\\sqrt{x}+4}{\\sqrt{x}+5}$ (với $x>0$, $x\\ne16$)",
+     "loi_giai_y": "Để $Q=\\dfrac{A}{B}$ có nghĩa thì $B\\ne0$, tức $x>0$. Điều kiện: $x>0$, $x\\ne16$.\n\n$Q=\\dfrac{\\sqrt{x}}{\\sqrt{x}+5}\\cdot\\dfrac{\\sqrt{x}+4}{\\sqrt{x}}=\\dfrac{\\sqrt{x}+4}{\\sqrt{x}+5}$\n\n$Q=\\dfrac{5}{6}$\n\n$\\dfrac{\\sqrt{x}+4}{\\sqrt{x}+5}=\\dfrac{5}{6}$\n\n$6(\\sqrt{x}+4)=5(\\sqrt{x}+5)$\n\n$6\\sqrt{x}+24=5\\sqrt{x}+25$\n\n$\\sqrt{x}=1$\n\nSuy ra $x=1$ (thoả mãn điều kiện).\n\nVậy $x=1$.",
+     "dang_de_xuat": [
+      "NDB00499"
+     ],
+     "muc": "chac",
+     "ly_do": "Q = 5/6 (vế phải là số)."
+    },
+    {
+     "nhan_y": "d",
+     "can_y": [
+      "b",
+      "c"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm $x$ để $Q<\\dfrac{2}{3}$",
+     "ket_qua": "không có giá trị $x$ nào thoả mãn",
+     "loi_giai_y": "Với $x>0$, $x\\ne16$ thì $\\sqrt{x}+5>0$.\n\n$Q<\\dfrac{2}{3}$\n\n$\\dfrac{\\sqrt{x}+4}{\\sqrt{x}+5}<\\dfrac{2}{3}$\n\n$3(\\sqrt{x}+4)<2(\\sqrt{x}+5)$\n\n$3\\sqrt{x}+12<2\\sqrt{x}+10$\n\n$\\sqrt{x}<-2$\n\nĐiều này vô lí vì $\\sqrt{x}>0$.\n\nVậy không có giá trị $x$ nào thoả mãn.",
+     "dang_de_xuat": [
+      "NDB00501"
+     ],
+     "muc": "chac",
+     "ly_do": "Q < 2/3. Dùng Q đã thu gọn ở ý c (nên kéo theo c)."
+    },
+    {
+     "nhan_y": "e",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm giá trị lớn nhất của biểu thức $P=\\sqrt{x}\\cdot B$",
+     "ket_qua": "$P$ không có giá trị lớn nhất (chỉ có giá trị nhỏ nhất bằng $0$ khi $x=0$)",
+     "loi_giai_y": "Lưu ý: đề sai, $P$ không có giá trị lớn nhất.\n\nVới $x\\ge0$, $x\\ne16$ ta có $P=\\sqrt{x}\\cdot\\dfrac{\\sqrt{x}}{\\sqrt{x}+4}=\\dfrac{x}{\\sqrt{x}+4}$.\n\nXét $P-(\\sqrt{x}-4)=\\dfrac{x}{\\sqrt{x}+4}-\\sqrt{x}+4$.\n\n$P-(\\sqrt{x}-4)=\\dfrac{x-(\\sqrt{x}-4)(\\sqrt{x}+4)}{\\sqrt{x}+4}$\n\n$P-(\\sqrt{x}-4)=\\dfrac{16}{\\sqrt{x}+4}>0$\n\nSuy ra $P>\\sqrt{x}-4$.\n\nKhi $x$ tăng không giới hạn thì $\\sqrt{x}-4$ tăng không giới hạn, nên $P$ cũng tăng không giới hạn.\n\nVậy $P$ không có giá trị lớn nhất (chỉ có giá trị nhỏ nhất bằng $0$ khi $x=0$).",
+     "dang_de_xuat": [],
+     "muc": "trong",
+     "ly_do": "Đề sai (P không có GTLN) ⇒ để trống, chờ người sửa đề."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000003355",
+   "loi_dan": "Cho biểu thức $A=\\dfrac{2\\sqrt{x}}{\\sqrt{x}-3}-\\dfrac{x+9\\sqrt{x}}{x-9}$ và $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}-5}$ với $x\\geq 0$; $x\\neq 9$; $x\\neq 25$",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của biểu thức $B$ biết $x=18+8\\sqrt{2}$",
+     "ket_qua": "$B=6+5\\sqrt{2}$",
+     "loi_giai_y": "Ta có $x=18+8\\sqrt{2}=16+8\\sqrt{2}+2=(4+\\sqrt{2})^2$ (thoả mãn điều kiện).\n\nSuy ra $\\sqrt{x}=4+\\sqrt{2}$.\n\n$B=\\dfrac{4+\\sqrt{2}}{4+\\sqrt{2}-5}=\\dfrac{4+\\sqrt{2}}{\\sqrt{2}-1}$\n\n$B=\\dfrac{(4+\\sqrt{2})(\\sqrt{2}+1)}{(\\sqrt{2}-1)(\\sqrt{2}+1)}$\n\n$B=\\dfrac{4\\sqrt{2}+4+2+\\sqrt{2}}{2-1}$\n\n$B=6+5\\sqrt{2}$\n\nVậy $B=6+5\\sqrt{2}$.",
+     "dang_de_xuat": [
+      "NDB00741"
+     ],
+     "muc": "chac",
+     "ly_do": "x = 18 + 8√2 viết thành (4 + √2)²."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $A$",
+     "ket_qua": "$A=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$",
+     "loi_giai_y": "Với $x\\ge0$, $x\\ne9$, ta có:\n\n$A=\\dfrac{2\\sqrt{x}}{\\sqrt{x}-3}-\\dfrac{x+9\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$A=\\dfrac{2\\sqrt{x}(\\sqrt{x}+3)-x-9\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$A=\\dfrac{2x+6\\sqrt{x}-x-9\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$A=\\dfrac{x-3\\sqrt{x}}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$A=\\dfrac{\\sqrt{x}(\\sqrt{x}-3)}{(\\sqrt{x}-3)(\\sqrt{x}+3)}$\n\n$A=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$\n\nVậy $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$.",
+     "dang_de_xuat": [
+      "NDB00817"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử x − 3√x phải phân tích."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm $x$ để $A=\\dfrac{2}{3}$",
+     "ket_qua": "$x=36$",
+     "loi_giai_y": "$A=\\dfrac{2}{3}$\n\n$\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}=\\dfrac{2}{3}$\n\n$3\\sqrt{x}=2(\\sqrt{x}+3)$\n\n$3\\sqrt{x}=2\\sqrt{x}+6$\n\n$\\sqrt{x}=6$\n\nSuy ra $x=36$ (thoả mãn điều kiện).\n\nVậy $x=36$.",
+     "dang_de_xuat": [
+      "NDB00499"
+     ],
+     "muc": "chac",
+     "ly_do": "A = 2/3."
+    },
+    {
+     "nhan_y": "d",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": "Đặt $P=\\dfrac{A}{B}$.",
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "So sánh $P$ với $1$",
+     "ket_qua": "$P=\\dfrac{\\sqrt{x}-5}{\\sqrt{x}+3}$ (với $x>0$, $x\\ne9$, $x\\ne25$)",
+     "loi_giai_y": "Để $P=\\dfrac{A}{B}$ có nghĩa thì $B\\ne0$, tức $x>0$. Điều kiện: $x>0$, $x\\ne9$, $x\\ne25$.\n\n$P=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}\\cdot\\dfrac{\\sqrt{x}-5}{\\sqrt{x}}=\\dfrac{\\sqrt{x}-5}{\\sqrt{x}+3}$\n\nXét hiệu $P-1=\\dfrac{\\sqrt{x}-5-\\sqrt{x}-3}{\\sqrt{x}+3}=\\dfrac{-8}{\\sqrt{x}+3}$.\n\nVì $\\sqrt{x}+3>0$ nên $P-1<0$.\n\nVậy $P<1$.",
+     "dang_de_xuat": [
+      "NDB00504"
+     ],
+     "muc": "chac",
+     "ly_do": "So sánh P với 1 (C#9)."
+    },
+    {
+     "nhan_y": "e",
+     "can_y": [
+      "b",
+      "d"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm giá trị nguyên của $x$ để biểu thức $P$ có giá trị nguyên",
+     "ket_qua": "$x=1$",
+     "loi_giai_y": "Ta có $P=1-\\dfrac{8}{\\sqrt{x}+3}$.\n\nĐể $P$ nguyên thì $\\dfrac{8}{\\sqrt{x}+3}$ phải nguyên.\n\nĐặt $\\dfrac{8}{\\sqrt{x}+3}=k$ với $k$ nguyên, $k>0$.\n\nSuy ra $\\sqrt{x}=\\dfrac{8}{k}-3$ là số hữu tỉ.\n\nMà $x$ nguyên nên $\\sqrt{x}$ là số nguyên không âm, kí hiệu $\\sqrt{x}=n$.\n\nVì $x>0$ nên $n\\ge1$, suy ra $n+3\\ge4$.\n\nKhi đó $n+3$ là ước dương của $8$ và $n+3\\ge4$ nên $n+3=4$ hoặc $n+3=8$.\n\nVới $n+3=4$ thì $n=1$, $x=1$ (thoả mãn), khi đó $P=1-2=-1$.\n\nVới $n+3=8$ thì $n=5$, $x=25$ (loại vì $x\\ne25$).\n\nVậy $x=1$.",
+     "dang_de_xuat": [
+      "NDB00506"
+     ],
+     "muc": "chac",
+     "ly_do": "x nguyên, P = 1 − 8/(√x + 3), tử chứa căn (C#6). Dùng P thu gọn ở ý d."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000003356",
+   "loi_dan": "Cho biểu thức $A=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+2}$ và $B=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+2}-\\dfrac{10}{2-\\sqrt{x}}+\\dfrac{4}{x-4}$ với $x\\geq 0$; $x\\neq 4$",
+   "loi_giai_chung": null,
+   "loi_de": "Ý e dùng chữ P chưa định nghĩa (lời giải hiểu P = A·B).",
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của biểu thức $A$ khi $x=16$",
+     "ket_qua": "$A=\\dfrac{1}{3}$",
+     "loi_giai_y": "Với $x=16$ thì $\\sqrt{x}=4$ (thoả mãn điều kiện).\n\n$A=\\dfrac{4-2}{4+2}=\\dfrac{2}{6}=\\dfrac{1}{3}$\n\nVậy $A=\\dfrac{1}{3}$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 16 vào A cho sẵn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm $x$ để $A>\\dfrac{1}{3}$",
+     "ket_qua": "$x>16$",
+     "loi_giai_y": "Với $x\\ge0$ thì $\\sqrt{x}+2>0$.\n\n$A>\\dfrac{1}{3}$\n\n$\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+2}>\\dfrac{1}{3}$\n\n$3(\\sqrt{x}-2)>\\sqrt{x}+2$\n\n$3\\sqrt{x}-6>\\sqrt{x}+2$\n\n$2\\sqrt{x}>8$\n\n$\\sqrt{x}>4$\n\nSuy ra $x>16$.\n\nVậy $x>16$.",
+     "dang_de_xuat": [
+      "NDB00501"
+     ],
+     "muc": "chac",
+     "ly_do": "A > 1/3 với A cho sẵn — ĐỘC LẬP, không cần rút gọn gì."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $B$",
+     "ket_qua": "$B=\\dfrac{\\sqrt{x}+9}{\\sqrt{x}-2}$",
+     "loi_giai_y": "Với $x\\ge0$, $x\\ne4$, ta có $-\\dfrac{10}{2-\\sqrt{x}}=\\dfrac{10}{\\sqrt{x}-2}$ và $x-4=(\\sqrt{x}-2)(\\sqrt{x}+2)$.\n\n$B=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}+2}+\\dfrac{10}{\\sqrt{x}-2}+\\dfrac{4}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$B=\\dfrac{(\\sqrt{x}+3)(\\sqrt{x}-2)+10(\\sqrt{x}+2)+4}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$B=\\dfrac{x+\\sqrt{x}-6+10\\sqrt{x}+20+4}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$B=\\dfrac{x+11\\sqrt{x}+18}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$B=\\dfrac{(\\sqrt{x}+2)(\\sqrt{x}+9)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$B=\\dfrac{\\sqrt{x}+9}{\\sqrt{x}-2}$\n\nVậy $B=\\dfrac{\\sqrt{x}+9}{\\sqrt{x}-2}$.",
+     "dang_de_xuat": [
+      "NDB00817"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử x + 11√x + 18 phải phân tích."
+    },
+    {
+     "nhan_y": "d",
+     "can_y": [
+      "c"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm các số nguyên $x$ để $B$ nhận giá trị nguyên",
+     "ket_qua": "$x\\in\\{1;9;169\\}$",
+     "loi_giai_y": "Ta có $B=\\dfrac{\\sqrt{x}-2+11}{\\sqrt{x}-2}=1+\\dfrac{11}{\\sqrt{x}-2}$.\n\nĐể $B$ nguyên thì $\\dfrac{11}{\\sqrt{x}-2}$ phải nguyên.\n\nĐặt $\\dfrac{11}{\\sqrt{x}-2}=k$ với $k$ nguyên, $k\\ne0$.\n\nSuy ra $\\sqrt{x}=2+\\dfrac{11}{k}$ là số hữu tỉ.\n\nMà $x$ nguyên nên $\\sqrt{x}$ là số nguyên không âm, kí hiệu $\\sqrt{x}=n$.\n\nKhi đó $n-2$ là ước của $11$, nên $n-2\\in\\{-11;-1;1;11\\}$.\n\nVới $n-2=-11$ thì $n=-9$ (loại vì $n\\ge0$).\n\nVới $n-2=-1$ thì $n=1$, $x=1$ (thoả mãn).\n\nVới $n-2=1$ thì $n=3$, $x=9$ (thoả mãn).\n\nVới $n-2=11$ thì $n=13$, $x=169$ (thoả mãn).\n\nVậy $x\\in\\{1;9;169\\}$.",
+     "dang_de_xuat": [
+      "NDB00506"
+     ],
+     "muc": "chac",
+     "ly_do": "x nguyên, B = 1 + 11/(√x − 2), tử chứa căn."
+    },
+    {
+     "nhan_y": "e",
+     "can_y": [
+      "c"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": "(đề thiếu — đề xuất thêm: Đặt $P=A\\cdot B$.)",
+     "cau_hoi_y": "Tìm giá trị nhỏ nhất của biểu thức $M=\\dfrac{x+19}{P(\\sqrt{x}+2)}$",
+     "ket_qua": "giá trị nhỏ nhất của $M$ là $2$, đạt được khi $x=1$",
+     "loi_giai_y": "Lưu ý: đề dùng chữ $P$ chưa định nghĩa; giải theo cách hiểu $P=A\\cdot B$.\n\nVới $x\\ge0$, $x\\ne4$ ta có $P=A\\cdot B=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+2}\\cdot\\dfrac{\\sqrt{x}+9}{\\sqrt{x}-2}=\\dfrac{\\sqrt{x}+9}{\\sqrt{x}+2}$.\n\nSuy ra $P(\\sqrt{x}+2)=\\sqrt{x}+9$.\n\n$M=\\dfrac{x+19}{\\sqrt{x}+9}$\n\nXét hiệu $M-2=\\dfrac{x+19-2\\sqrt{x}-18}{\\sqrt{x}+9}$.\n\n$M-2=\\dfrac{x-2\\sqrt{x}+1}{\\sqrt{x}+9}$\n\n$M-2=\\dfrac{(\\sqrt{x}-1)^2}{\\sqrt{x}+9}\\ge0$\n\nSuy ra $M\\ge2$.\n\nDấu \"$=$\" xảy ra khi $\\sqrt{x}=1$, tức $x=1$ (thoả mãn điều kiện).\n\nVậy giá trị nhỏ nhất của $M$ là $2$, đạt được khi $x=1$.",
+     "dang_de_xuat": [
+      "NDB00834"
+     ],
+     "muc": "chac",
+     "ly_do": "M = (x + 19)/(√x + 9): GTNN, tử bậc lớn hơn mẫu. Dạng chắc, nhưng ĐỀ phải sửa trước khi vào kho."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000003357",
+   "loi_dan": "Cho hai biểu thức $A=\\dfrac{3\\sqrt{x}}{\\sqrt{x}+2}$; $B=\\dfrac{x+4}{x-4}-\\dfrac{2}{\\sqrt{x}-2}$ $(x\\geq 0;\\ x\\neq 4)$",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị biểu thức $A$ tại $x=9$",
+     "ket_qua": "$A=\\dfrac{9}{5}$",
+     "loi_giai_y": "Với $x=9$ thì $\\sqrt{x}=3$ (thoả mãn điều kiện).\n\n$A=\\dfrac{3\\cdot3}{3+2}=\\dfrac{9}{5}$\n\nVậy $A=\\dfrac{9}{5}$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 9 vào A cho sẵn."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $B$",
+     "ket_qua": "$B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$",
+     "loi_giai_y": "Với $x\\ge0$, $x\\ne4$, ta có:\n\n$B=\\dfrac{x+4}{(\\sqrt{x}-2)(\\sqrt{x}+2)}-\\dfrac{2}{\\sqrt{x}-2}$\n\n$B=\\dfrac{x+4-2(\\sqrt{x}+2)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$B=\\dfrac{x-2\\sqrt{x}}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$B=\\dfrac{\\sqrt{x}(\\sqrt{x}-2)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$\n\n$B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$\n\nVậy $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$.",
+     "dang_de_xuat": [
+      "NDB00817"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử x − 2√x phải phân tích."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "b"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm số nguyên dương $x$ lớn nhất thỏa mãn: $A-B<\\dfrac{3}{2}$",
+     "ket_qua": "$x=35$",
+     "loi_giai_y": "$A-B=\\dfrac{3\\sqrt{x}}{\\sqrt{x}+2}-\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}=\\dfrac{2\\sqrt{x}}{\\sqrt{x}+2}$\n\nVì $\\sqrt{x}+2>0$ nên $A-B<\\dfrac{3}{2}$ khi:\n\n$\\dfrac{2\\sqrt{x}}{\\sqrt{x}+2}<\\dfrac{3}{2}$\n\n$4\\sqrt{x}<3(\\sqrt{x}+2)$\n\n$4\\sqrt{x}<3\\sqrt{x}+6$\n\n$\\sqrt{x}<6$\n\nSuy ra $0\\le x<36$.\n\nKết hợp $x\\ne4$ và $x$ nguyên dương, các giá trị thoả mãn là $x\\in\\{1;2;3;5;6;\\ldots;35\\}$.\n\nSố nguyên dương lớn nhất trong các giá trị đó là $35$.\n\nVậy $x=35$.",
+     "dang_de_xuat": [
+      "NDB00502"
+     ],
+     "muc": "chac",
+     "ly_do": "A − B < 3/2: hiệu hai biểu thức chứa x (C#8)."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T1090000003395",
+   "loi_dan": "Cho biểu thức $P=\\left(\\dfrac{\\sqrt{x}}{x-4}+\\dfrac{1}{\\sqrt{x}-2}\\right):\\dfrac{2}{\\sqrt{x}+2}$ với $x\\geq 0$; $x\\neq 4$.",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $P$.",
+     "ket_qua": "$P=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}$ với $x\\geq 0$; $x\\neq 4$",
+     "loi_giai_y": "Với $x\\geq 0$; $x\\neq 4$ ta có $x-4=(\\sqrt{x}-2)(\\sqrt{x}+2)$.\n$P=\\left(\\dfrac{\\sqrt{x}}{(\\sqrt{x}-2)(\\sqrt{x}+2)}+\\dfrac{\\sqrt{x}+2}{(\\sqrt{x}-2)(\\sqrt{x}+2)}\\right):\\dfrac{2}{\\sqrt{x}+2}$\n$=\\dfrac{2\\sqrt{x}+2}{(\\sqrt{x}-2)(\\sqrt{x}+2)}\\cdot\\dfrac{\\sqrt{x}+2}{2}$\n$=\\dfrac{2(\\sqrt{x}+1)}{(\\sqrt{x}-2)\\cdot2}$\n$=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}$.\nVậy $P=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}$ với $x\\geq 0$; $x\\neq 4$.",
+     "dang_de_xuat": [
+      "NDB00816"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử trong ngoặc 2√x + 2, bậc nhất."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [
+      "a"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm các giá trị của $x$ nguyên để biểu thức $P$ nhận giá trị nguyên nhỏ nhất.",
+     "ket_qua": "$x=1$",
+     "loi_giai_y": "Ta có $P=\\dfrac{\\sqrt{x}-2+3}{\\sqrt{x}-2}=1+\\dfrac{3}{\\sqrt{x}-2}$.\nGiả sử $P=k$ với $k$ là số nguyên.\nKhi đó $\\sqrt{x}+1=k(\\sqrt{x}-2)$, suy ra $(k-1)\\sqrt{x}=2k+1$.\nNếu $k=1$ thì $0=3$ (vô lí), nên $k\\neq 1$.\nDo đó $\\sqrt{x}=\\dfrac{2k+1}{k-1}$ là số hữu tỉ.\nMà $x$ nguyên có $\\sqrt{x}$ hữu tỉ nên $\\sqrt{x}$ là số nguyên.\nĐặt $n=\\sqrt{x}$ với $n$ nguyên, $n\\geq 0$, $n\\neq 2$.\nKhi đó $P=1+\\dfrac{3}{n-2}$ nguyên nên $n-2$ là ước của $3$.\nDo đó $n-2\\in\\{-3;-1;1;3\\}$, suy ra $n\\in\\{-1;1;3;5\\}$.\nVì $n\\geq 0$ nên loại $n=-1$.\nVới $n=1$ thì $P=1+\\dfrac{3}{-1}=-2$.\nVới $n=3$ thì $P=1+\\dfrac{3}{1}=4$.\nVới $n=5$ thì $P=1+\\dfrac{3}{3}=2$.\nCác giá trị nguyên của $P$ là $-2$; $2$; $4$.\nGiá trị nhỏ nhất là $-2$, đạt khi $n=1$.\nSuy ra $\\sqrt{x}=1$, tức là $x=1$ (thoả mãn điều kiện).\nVậy $x=1$.",
+     "dang_de_xuat": [
+      "NDB00506"
+     ],
+     "muc": "chac",
+     "ly_do": "x nguyên, P nguyên nhỏ nhất, P = 1 + 3/(√x − 2) (C#6)."
+    }
+   ]
+  },
+  {
+   "ma_cau_goc": "T109000000610",
+   "loi_dan": "Cho biểu thức $A=\\left(\\dfrac{2}{\\sqrt{x}-2}+\\dfrac{3}{2\\sqrt{x}+1}-\\dfrac{5\\sqrt{x}-7}{2x-3\\sqrt{x}-2}\\right):\\dfrac{2\\sqrt{x}+3}{5x-10\\sqrt{x}}$ $(x>0,\\ x\\ne4)$.",
+   "loi_giai_chung": null,
+   "loi_de": null,
+   "y": [
+    {
+     "nhan_y": "a",
+     "can_y": [],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Rút gọn biểu thức $A$.",
+     "ket_qua": "$A=\\dfrac{5\\sqrt{x}}{2\\sqrt{x}+1}$ với $x>0$, $x\\ne4$",
+     "loi_giai_y": "Với $x>0$, $x\\ne4$, ta có:\n\n$2x-3\\sqrt{x}-2=(2\\sqrt{x}+1)(\\sqrt{x}-2)$\n\n$5x-10\\sqrt{x}=5\\sqrt{x}(\\sqrt{x}-2)$\n\nBiểu thức trong ngoặc:\n\n$\\dfrac{2}{\\sqrt{x}-2}+\\dfrac{3}{2\\sqrt{x}+1}-\\dfrac{5\\sqrt{x}-7}{(2\\sqrt{x}+1)(\\sqrt{x}-2)}$\n\n$=\\dfrac{2(2\\sqrt{x}+1)+3(\\sqrt{x}-2)-(5\\sqrt{x}-7)}{(2\\sqrt{x}+1)(\\sqrt{x}-2)}$\n\n$=\\dfrac{4\\sqrt{x}+2+3\\sqrt{x}-6-5\\sqrt{x}+7}{(2\\sqrt{x}+1)(\\sqrt{x}-2)}$\n\n$=\\dfrac{2\\sqrt{x}+3}{(2\\sqrt{x}+1)(\\sqrt{x}-2)}$\n\nDo đó:\n\n$A=\\dfrac{2\\sqrt{x}+3}{(2\\sqrt{x}+1)(\\sqrt{x}-2)}:\\dfrac{2\\sqrt{x}+3}{5\\sqrt{x}(\\sqrt{x}-2)}$\n\n$=\\dfrac{2\\sqrt{x}+3}{(2\\sqrt{x}+1)(\\sqrt{x}-2)} \\cdot \\dfrac{5\\sqrt{x}(\\sqrt{x}-2)}{2\\sqrt{x}+3}$\n\n$=\\dfrac{5\\sqrt{x}}{2\\sqrt{x}+1}$\n\nVậy $A=\\dfrac{5\\sqrt{x}}{2\\sqrt{x}+1}$ với $x>0$, $x\\ne4$.",
+     "dang_de_xuat": [
+      "NDB00816"
+     ],
+     "muc": "chac",
+     "ly_do": "Tử trong ngoặc sau quy đồng 2√x + 3, bậc nhất (mẫu bậc hai phân tích không đổi dạng — C#5 xét theo tử)."
+    },
+    {
+     "nhan_y": "b",
+     "can_y": [
+      "a"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tính giá trị của biểu thức $A$ khi $x=\\dfrac{1}{4}$.",
+     "ket_qua": "$A=\\dfrac{5}{4}$ khi $x=\\dfrac{1}{4}$",
+     "loi_giai_y": "Với $x=\\dfrac{1}{4}$ (thoả mãn $x>0$, $x\\ne4$) thì $\\sqrt{x}=\\dfrac{1}{2}$.\n\n$A=\\dfrac{5 \\cdot \\dfrac{1}{2}}{2 \\cdot \\dfrac{1}{2}+1}$\n\n$=\\dfrac{\\dfrac{5}{2}}{2}$\n\n$=\\dfrac{5}{4}$\n\nVậy $A=\\dfrac{5}{4}$ khi $x=\\dfrac{1}{4}$.",
+     "dang_de_xuat": [
+      "NDB00486"
+     ],
+     "muc": "chac",
+     "ly_do": "Thay x = 1/4 vào A đã rút gọn."
+    },
+    {
+     "nhan_y": "c",
+     "can_y": [
+      "a"
+     ],
+     "gia_thiet_them": null,
+     "gt_de_xuat_sua": null,
+     "cau_hoi_y": "Tìm giá trị của $x$ để biểu thức $A$ nhận giá trị nguyên.",
+     "ket_qua": "$A$ nhận giá trị nguyên khi $x=\\dfrac{1}{9}$",
+     "loi_giai_y": "Vì $\\sqrt{x}>0$ nên $A=\\dfrac{5\\sqrt{x}}{2\\sqrt{x}+1}>0$.\n\nTa có:\n\n$\\dfrac{5}{2}-A=\\dfrac{5(2\\sqrt{x}+1)-2 \\cdot 5\\sqrt{x}}{2(2\\sqrt{x}+1)}$\n\n$=\\dfrac{5}{2(2\\sqrt{x}+1)}>0$\n\nnên $A<\\dfrac{5}{2}$.\n\nVì $0<A<\\dfrac{5}{2}$ và $A$ là số nguyên nên $A=1$ hoặc $A=2$.\n\nVới $A=1$: $5\\sqrt{x}=2\\sqrt{x}+1$, suy ra $3\\sqrt{x}=1$, $\\sqrt{x}=\\dfrac{1}{3}$, do đó $x=\\dfrac{1}{9}$ (thoả mãn điều kiện).\n\nVới $A=2$: $5\\sqrt{x}=2(2\\sqrt{x}+1)=4\\sqrt{x}+2$, suy ra $\\sqrt{x}=2$, do đó $x=4$ (không thoả mãn điều kiện $x\\ne4$, loại).\n\nVậy $A$ nhận giá trị nguyên khi $x=\\dfrac{1}{9}$.",
+     "dang_de_xuat": [
+      "NDB00510"
+     ],
+     "muc": "chac",
+     "ly_do": "x thực, A = 5/2 − (5/2)/(2√x + 1): phân thức bị trừ (00510)."
+    }
+   ]
+  }
+ ]
+}

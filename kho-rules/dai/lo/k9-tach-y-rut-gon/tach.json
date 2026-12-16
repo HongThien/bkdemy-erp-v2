@@ -1,0 +1,552 @@
+{
+  "_ghi_chu": "Bản tách TAY 14 bài mẫu (Claude đọc đề + lời giải từng bài, 16/12). can = các ý mà ý này DÙNG KẾT QUẢ (chuỗi); gt_them = giả thiết / định nghĩa xuất hiện lần đầu ở ý (ý sau dùng lại); dang = đề xuất theo sổ phân dạng kho-rules/dai/so-phan-dang/k9/NCD00160.md; muc: chac (1 dạng) | phan_van (2 dạng) | trong (để trống). KHÔNG ghi DB. ket_qua = kết quả của ý (chỉ ghi tay khi dòng Vậy của lời giải không phải kết quả cần cho ý sau; còn lại máy lấy dòng Vậy cuối của đoạn lời giải).",
+  "bai": [
+    {
+      "ma": "T109000000894",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 25 (số chính phương) vào B cho sẵn."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00817"
+          ],
+          "muc": "chac",
+          "ly_do": "Phải phân tích x − 2√x = √x(√x − 2) mới rút với mẫu (mô tả 00817)."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "b"
+          ],
+          "gt_them": "Biết $M=\\dfrac{A}{B}$.",
+          "dang": [
+            "NDB00501"
+          ],
+          "muc": "chac",
+          "ly_do": "Một biểu thức M so với số 1/2, hỏi x nguyên thoả mãn (00501, C#8)."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000001018",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 9 vào A cho sẵn."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00816"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử sau quy đồng 3√x − 6, bậc nhất theo √x (C#5)."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "b"
+          ],
+          "gt_them": "Cho $P=A \\cdot B$.",
+          "dang": [
+            "NDB00501"
+          ],
+          "muc": "chac",
+          "ly_do": "P = A·B gộp một phân thức, so với số; hỏi số nguyên x lớn nhất (00501)."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000001465",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 9 vào A cho sẵn."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00816"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử trong ngoặc sau quy đồng √x + 5, bậc nhất."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "b"
+          ],
+          "dang": [
+            "NDB00505",
+            "NDB00508"
+          ],
+          "muc": "phan_van",
+          "ly_do": "Đề ghi x nguyên, hỏi P nguyên lớn nhất ⇒ theo C#6 là 00505 (tử hằng). Nhưng P = 4/(25 − x) không còn √x, lời giải chặn 25 − x ≥ 1 chứ không xét ước — câu cả bài đang gán 00508."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000001641",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00816",
+            "NDB00817"
+          ],
+          "muc": "phan_van",
+          "ly_do": "Tử ngoặc 1 thu gọn 2x + 1 (có hạng tử x nhưng không phải phân tích), rút gọn nhờ phép chia triệt tiêu x − 1. Mô tả 00816 (tử bậc nhất / hằng) và 00817 (tử bậc hai phải phân tích) đều không khớp hẳn."
+        },
+        {
+          "nhan": "b",
+          "can": [
+            "a"
+          ],
+          "dang": [
+            "NDB00741"
+          ],
+          "muc": "chac",
+          "ly_do": "x = (2 − √3)/2 cho dưới dạng căn, viết thành bình phương để có √x."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "a"
+          ],
+          "dang": [
+            "NDB00504"
+          ],
+          "muc": "chac",
+          "ly_do": "So sánh P với 1/2, không hỏi tìm x (C#9)."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000001891",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 25 vào B cho sẵn."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00816"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử sau quy đồng là hằng 6.",
+          "ket_qua": "$A=\\dfrac{6}{x-9}$"
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "b"
+          ],
+          "dang": [
+            "NDB00500"
+          ],
+          "muc": "chac",
+          "ly_do": "B/A bằng một biểu thức chứa x, (2√x + 1)/2 (00500)."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000002545",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 9 vào A cho sẵn."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00817"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử x + √x phải đặt √x chung (mô tả 00817)."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "b"
+          ],
+          "dang": [
+            "NDB00834"
+          ],
+          "muc": "chac",
+          "ly_do": "M = A/B = √x + 16/√x, GTNN bằng Cô-si."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000002625",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 64 vào B cho sẵn."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00817"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử x + 3√x phải phân tích."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "b"
+          ],
+          "dang": [
+            "NDB00502"
+          ],
+          "muc": "chac",
+          "ly_do": "B − 8A ≤ 0: hiệu hai biểu thức chứa x (C#8)."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000002667",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 100 vào A cho sẵn."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00817"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử x − 3√x phải phân tích."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "b"
+          ],
+          "dang": [
+            "NDB00506"
+          ],
+          "muc": "chac",
+          "ly_do": "x nguyên, M = 1 + 5/(√x − 2), tử chứa căn (C#6)."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000003354",
+      "loi_de": "Ý e đề sai: P = √x·B không có GTLN (lời giải đã ghi).",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 4 vào A cho sẵn."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00817"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử x − 4√x phải phân tích."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "b"
+          ],
+          "gt_them": "Đặt $Q=\\dfrac{A}{B}$.",
+          "dang": [
+            "NDB00499"
+          ],
+          "muc": "chac",
+          "ly_do": "Q = 5/6 (vế phải là số).",
+          "ket_qua": "$Q=\\dfrac{\\sqrt{x}+4}{\\sqrt{x}+5}$ (với $x>0$, $x\\ne16$)"
+        },
+        {
+          "nhan": "d",
+          "can": [
+            "b",
+            "c"
+          ],
+          "dang": [
+            "NDB00501"
+          ],
+          "muc": "chac",
+          "ly_do": "Q < 2/3. Dùng Q đã thu gọn ở ý c (nên kéo theo c)."
+        },
+        {
+          "nhan": "e",
+          "can": [
+            "b"
+          ],
+          "dang": [],
+          "muc": "trong",
+          "ly_do": "Đề sai (P không có GTLN) ⇒ để trống, chờ người sửa đề."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000003355",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00741"
+          ],
+          "muc": "chac",
+          "ly_do": "x = 18 + 8√2 viết thành (4 + √2)²."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00817"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử x − 3√x phải phân tích."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "b"
+          ],
+          "dang": [
+            "NDB00499"
+          ],
+          "muc": "chac",
+          "ly_do": "A = 2/3."
+        },
+        {
+          "nhan": "d",
+          "can": [
+            "b"
+          ],
+          "gt_them": "Đặt $P=\\dfrac{A}{B}$.",
+          "dang": [
+            "NDB00504"
+          ],
+          "muc": "chac",
+          "ly_do": "So sánh P với 1 (C#9).",
+          "ket_qua": "$P=\\dfrac{\\sqrt{x}-5}{\\sqrt{x}+3}$ (với $x>0$, $x\\ne9$, $x\\ne25$)"
+        },
+        {
+          "nhan": "e",
+          "can": [
+            "b",
+            "d"
+          ],
+          "dang": [
+            "NDB00506"
+          ],
+          "muc": "chac",
+          "ly_do": "x nguyên, P = 1 − 8/(√x + 3), tử chứa căn (C#6). Dùng P thu gọn ở ý d."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000003356",
+      "loi_de": "Ý e dùng chữ P chưa định nghĩa (lời giải hiểu P = A·B).",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 16 vào A cho sẵn."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00501"
+          ],
+          "muc": "chac",
+          "ly_do": "A > 1/3 với A cho sẵn — ĐỘC LẬP, không cần rút gọn gì."
+        },
+        {
+          "nhan": "c",
+          "can": [],
+          "dang": [
+            "NDB00817"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử x + 11√x + 18 phải phân tích."
+        },
+        {
+          "nhan": "d",
+          "can": [
+            "c"
+          ],
+          "dang": [
+            "NDB00506"
+          ],
+          "muc": "chac",
+          "ly_do": "x nguyên, B = 1 + 11/(√x − 2), tử chứa căn."
+        },
+        {
+          "nhan": "e",
+          "can": [
+            "c"
+          ],
+          "gt_them": "(đề thiếu — đề xuất thêm: Đặt $P=A\\cdot B$.)",
+          "dang": [
+            "NDB00834"
+          ],
+          "muc": "chac",
+          "ly_do": "M = (x + 19)/(√x + 9): GTNN, tử bậc lớn hơn mẫu. Dạng chắc, nhưng ĐỀ phải sửa trước khi vào kho."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000003357",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 9 vào A cho sẵn."
+        },
+        {
+          "nhan": "b",
+          "can": [],
+          "dang": [
+            "NDB00817"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử x − 2√x phải phân tích."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "b"
+          ],
+          "dang": [
+            "NDB00502"
+          ],
+          "muc": "chac",
+          "ly_do": "A − B < 3/2: hiệu hai biểu thức chứa x (C#8)."
+        }
+      ]
+    },
+    {
+      "ma": "T1090000003395",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00816"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử trong ngoặc 2√x + 2, bậc nhất."
+        },
+        {
+          "nhan": "b",
+          "can": [
+            "a"
+          ],
+          "dang": [
+            "NDB00506"
+          ],
+          "muc": "chac",
+          "ly_do": "x nguyên, P nguyên nhỏ nhất, P = 1 + 3/(√x − 2) (C#6)."
+        }
+      ]
+    },
+    {
+      "ma": "T109000000610",
+      "y": [
+        {
+          "nhan": "a",
+          "can": [],
+          "dang": [
+            "NDB00816"
+          ],
+          "muc": "chac",
+          "ly_do": "Tử trong ngoặc sau quy đồng 2√x + 3, bậc nhất (mẫu bậc hai phân tích không đổi dạng — C#5 xét theo tử)."
+        },
+        {
+          "nhan": "b",
+          "can": [
+            "a"
+          ],
+          "dang": [
+            "NDB00486"
+          ],
+          "muc": "chac",
+          "ly_do": "Thay x = 1/4 vào A đã rút gọn."
+        },
+        {
+          "nhan": "c",
+          "can": [
+            "a"
+          ],
+          "dang": [
+            "NDB00510"
+          ],
+          "muc": "chac",
+          "ly_do": "x thực, A = 5/2 − (5/2)/(2√x + 1): phân thức bị trừ (00510)."
+        }
+      ]
+    }
+  ]
+}
