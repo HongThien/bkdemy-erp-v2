@@ -12,7 +12,7 @@
 //   · M8 Tài liệu chuẩn → đề chuẩn (giả thiết 1 lần) + lời giải liền mạch, bước trung gian gắn nhãn
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { Previewer } from 'pagedjs'
+import { Previewer } from '../../../lib/paged'   // qua cửa chung: có bản vá mất chữ ở chỗ ngắt trang (src/lib/paged.ts)
 import { MathText, LT_CORE_CSS, LyThuyetBlockView, BaiTapHeader, loiGiaiBanIn, TenCT } from '../ui'
 import { parseLyThuyetBlocks, laDauNhomBaiTap } from '../../../lib/lythuyetBlocks'
 import { type CheDoHinh } from '../../../lib/kho/hinhGiaoTrinh'

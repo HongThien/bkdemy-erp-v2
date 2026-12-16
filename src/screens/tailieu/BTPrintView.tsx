@@ -3,7 +3,7 @@
 // trợ") — không phải phiếu chung của lớp nên KHÔNG có dòng "Họ và tên: ___" bỏ trống, điền sẵn luôn.
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { createPortal } from 'react-dom'
-import { Previewer } from 'pagedjs'
+import { Previewer } from '../../lib/paged'   // qua cửa chung: có bản vá mất chữ ở chỗ ngắt trang (src/lib/paged.ts)
 import { getTaiLieuFull, etFormOf, anhPhaiCua, DEFAULT_BTVN_LINES, type TaiLieuFull, type PhanResolved, type CauHinh } from '../../lib/tailieu'
 import { getBT, type BT } from '../../lib/bt'
 import type { CauHoi } from '../../lib/kho/api'

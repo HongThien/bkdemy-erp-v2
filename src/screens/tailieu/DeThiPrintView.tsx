@@ -3,7 +3,7 @@
 // nên chỉ cần lặp phần → lặp câu, số thứ tự "Câu N." đếm LIÊN TỤC xuyên mọi phần.
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
-import { Previewer } from 'pagedjs'
+import { Previewer } from '../../lib/paged'   // qua cửa chung: có bản vá mất chữ ở chỗ ngắt trang (src/lib/paged.ts)
 import { getTaiLieuFull, kieuCols, anhPhaiCua, type TaiLieuFull } from '../../lib/tailieu'
 import { deThiMeta as getMeta, deKhongKeDong, dongCuaCauDe, dongMacDinhDeThi, baiTheoDe } from '../../lib/dethi'
 import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'

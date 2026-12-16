@@ -70,7 +70,8 @@ export default function PrintJobPage({ params }: { params: Record<string, string
   // xem processHinhJob() trong worker/index.mjs). HinhPrintView nhận `ban: BanIn` dựng sẵn (khác Đại
   // id-based) nên phải resolve TRƯỚC ở đây, không dispatch thẳng như các nhánh trên.
   if (loai === 'hinh_gt_buoi') return <HinhPrintJobBridge buoiId={id} phan={(params.phan as 'lop' | 'nha' | 'et') ?? 'lop'} {...sig} />
-  return <PrintView id={id} {...sig} />
+  // `buoi` (16/12): chỉ dựng 1 buổi như nút "👁 Xem buổi" ở Builder — để script kiểm in (scripts/in/kiem-mat-loi-giai.mjs) dựng đúng đường Thùy in. Worker không gửi tham số này.
+  return <PrintView id={id} onlyBuoiId={params.buoi || undefined} {...sig} />
 }
 
 function HinhPrintJobBridge({ buoiId, phan, onClose, onReady, onRenderErr }: {

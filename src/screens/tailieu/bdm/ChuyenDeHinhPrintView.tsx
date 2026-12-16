@@ -3,7 +3,7 @@
 // Số "Bài N." đếm LIÊN TỤC cả tài liệu (suy lúc in, không lưu). Nội dung đọc 1 lần fn_tl_hl_noi_dung.
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { createPortal } from 'react-dom'
-import { Previewer } from 'pagedjs'
+import { Previewer } from '../../../lib/paged'   // qua cửa chung: có bản vá mất chữ ở chỗ ngắt trang (src/lib/paged.ts)
 import { cdhNoiDung, type CdhNoiDung } from '../../../lib/chuyenDeHinh'
 import { nguonCau } from '../../../lib/tailieuBdm'
 import { BaiHinhIn, CDH_CSS } from './HinhLuyenIn'

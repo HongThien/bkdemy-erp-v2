@@ -4,7 +4,7 @@
 // Thứ tự khối, số "Bài N." = số B hiển thị (suy, không lưu) — CayNhanh dựng sẵn model `KhoiIn` từ dữ liệu đã nạp.
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { Previewer } from 'pagedjs'
+import { Previewer } from '../../../lib/paged'   // qua cửa chung: có bản vá mất chữ ở chỗ ngắt trang (src/lib/paged.ts)
 import { MathText } from '../ui'
 import { CHROME_CSS, buildPagedCss, printWithFilename } from '../../tailieu/PrintView'
 

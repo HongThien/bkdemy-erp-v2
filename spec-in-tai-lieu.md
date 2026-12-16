@@ -123,6 +123,7 @@ Lưới an toàn bắt lỗi ENGINE và lỗi thiết kế lọt lưới. **Lư�
 | 2 | `timKhoiQuaCao` | khối nguyên tử nằm trên ≥ 2 trang (= cao quá một trang) | gắn `pv-xe` (cho xé) rồi dựng lại | 2 lượt / 8 s | PrintView |
 | 3 | `timTieuDeMoCoi` + `epNgatTruocTieuDe` | tiêu đề (`.pv-h-lt`, `.gtbk-card-head`, `.pv-cd-h`) kẹt cuối trang (24/11 GT 6S1: 14/36 trang) | gắn `.pv-ngat` (ngắt trước) rồi dựng lại | 4 lượt / 10 s | PrintView |
 | 4 | cứu đuôi | paged.js báo "Layout repeated" rồi bỏ luôn phần đuôi — không lỗi, chỉ thiếu câu (08/12 GT 10B1 14 → 11 trang) | so số `.pv-cau-no` nguồn ↔ bản dựng; thiếu ⇒ ép ngắt trước card bị cắt, dựng lại; vẫn thiếu ⇒ **báo lỗi, không để PDF cụt vào kho** | 3 lượt | PrintView |
+| 5 | `src/lib/paged.ts` (mọi màn in — `Previewer` CHỈ import từ đây) | dòng cuối trang (lời giải `.mline` / hình) rơi vào CỘT ẨN bên phải vùng trang ⇒ không in, trang sau cũng không có; DOM vẫn đủ chữ (16/12) | (a) `onOverflow`: đáy phần giữ lại + viền đáy hộp bị xé / đệm đáy hộp đóng trọn trên trang vượt đáy ⇒ lùi chỗ ngắt lên trước mẩu cuối · (b) `afterRendered`: ép dàn lại từng trang (Chrome giữ bố cục cột cũ sau khi `data-split-to` gỡ đệm đáy) | 6 lượt lùi / chỗ ngắt | mọi `*PrintView` |
 
 - Định danh khối / tiêu đề bằng **khoá gắn vào NGUỒN trước khi dựng** (`data-pvk`, `data-pva` — `danhSoTieuDe`), không theo thứ tự trong bản dựng: paged.js có lúc nhân đôi tiêu đề (đo 6S1: 128 bản dựng / 122 nguồn).
 - So **nội dung** (số câu), không so số trang (CLAUDE §2).
@@ -240,6 +241,7 @@ Lưới an toàn bắt lỗi ENGINE và lỗi thiết kế lọt lưới. **Lư�
 | 08/12 | GT mất 8 câu + cả Nhóm 3, không báo lỗi | paged.js "Layout repeated" bỏ đuôi | §4 hàng 4 |
 | 08/12 | đề thi in lại vẫn còn dòng kẻ | file PDF lưu sẵn không tự đổi theo code | §6 |
 | 16/12 | GV Ôn thi nước rút 35 trang, 5 trang trắng | khung "Bài tập tự luyện" ôm câu đầu + lời giải | §3.1 · §4 hàng 2 |
+| 16/12 | mất 1 dòng lời giải / 1 hình ở cuối trang (Đại tr.4, Hình tr.4) — so chữ không thấy | viền + đệm đáy hộp bị đẩy dòng cuối sang cột ẩn; Chrome không dàn lại sau khi paged.js gỡ đệm | §4 hàng 5 · kiểm bằng `scripts/in/kiem-mat-loi-giai.mjs` (so VỊ TRÍ) |
 
 Sự cố in mới ⇒ thêm một dòng vào bảng này + luật (nếu mới) vào §3 / §4 / §5, trong cùng commit với bản sửa.
 
