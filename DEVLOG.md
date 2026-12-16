@@ -84754,3 +84754,9 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Gốc:** chữ kết thúc 766, hình 227 + lề 7 + đệm khung lời giải 9 ⇒ 1016, paged.js coi là vừa; nhưng lề dưới 12px của `.pv-cau` (khung không bị xé) GỘP xuyên `.pv-caulist` / `.gtbk-card-body` (đệm đã gỡ) tới viền đáy 1px của card ⇒ 1029 > 1024 ⇒ cả hình sang cột ẩn. Dàn lại không cứu (không phải bố cục treo).
 - **Sửa (`src/lib/paged.ts`):** `dayConLai` cộng thêm lề dưới trượt (`leTruot`: lề con cuối gộp lên khi không có đệm/viền chặn) của hộp cuối còn lại, chỉ khi có hộp bị xé mang viền đáy chặn lề trong trang (không có viền ⇒ lề chạm chỗ ngắt, CSS cắt bỏ).
 - **Đo:** Ôn thi Hình 19 trang 0 mẩu ngoài trang (hình sang đầu tr.18, "Suy ra ODF = OCF" đầu tr.5 — xem PDF) · Ôn thi Đại 90 trang 0 · Giáo trình 4A1 224 trang 0 (lùi chỗ ngắt 6 lần) · 8K1 139 trang 0.
+
+## 2026-12-16 (~17:25) — Thử thật màn Gửi kết quả tuần (Thùy "Cho phép mình thử", Thùy tự đăng nhập)
+
+- App TA dev (localhost:5196), tài khoản Admin hệ thống: ô trên trang chủ mở đúng màn; lớp 4T1 Toán 12 em, tuần 07/12 – 13/12; bấm em ⇒ ảnh ra đúng.
+- Bấm 📋 Copy ảnh trong Browser pane của app Claude: pane CHẶN hẳn quyền ghi clipboard (`clipboard-write` = denied, chặn cả chữ) ⇒ đường dự phòng chạy đúng: tự tải ảnh + ghi dấu. DB có đúng 1 dòng `mtt_gui_ph` (07/12 · Toán · em thử · Admin hệ thống · 17:23); bấm "bỏ dấu" ⇒ bảng về 0 dòng.
+- Lệnh copy (ClipboardItem image/png, blob dựng sẵn 1440×3000) thử trên Chrome thật bằng một cú bấm ⇒ ok. Chưa thử Chia sẻ Zalo trên điện thoại.
