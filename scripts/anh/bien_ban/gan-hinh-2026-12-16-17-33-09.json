@@ -1,0 +1,30 @@
+[
+ {
+  "ma": "HHB001559",
+  "bang": "hinh_hoc_bai_y",
+  "khoa": "ma_bai_y",
+  "tep": "HHB001559.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_de"
+  ],
+  "cu": {
+   "anh_de": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/HHB001559-97656a7e-d5bf-4beb-b95e-53f07dc96b56.png"
+ },
+ {
+  "ma": "HHB002006",
+  "bang": "hinh_hoc_bai_y",
+  "khoa": "ma_bai_y",
+  "tep": "HHB002006.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_de"
+  ],
+  "cu": {
+   "anh_de": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/HHB002006-ec6b3f8c-6e18-44b7-97e9-feb5cff7374c.png"
+ }
+]

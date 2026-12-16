@@ -1,0 +1,86 @@
+[
+ {
+  "ma": "HHB001543",
+  "bang": "hinh_hoc_bai_y",
+  "khoa": "ma_bai_y",
+  "tep": "HHB001543.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_de"
+  ],
+  "cu": {
+   "anh_de": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/HHB001543-4eeb03ea-1b28-460d-bee9-f8b00f26e84d.png"
+ },
+ {
+  "ma": "HHB001544",
+  "bang": "hinh_hoc_bai_y",
+  "khoa": "ma_bai_y",
+  "tep": "HHB001544.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_de"
+  ],
+  "cu": {
+   "anh_de": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/HHB001544-3b0ae654-23fe-485c-a51e-31e0c0707842.png"
+ },
+ {
+  "ma": "HHB001545",
+  "bang": "hinh_hoc_bai_y",
+  "khoa": "ma_bai_y",
+  "tep": "HHB001545.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_de"
+  ],
+  "cu": {
+   "anh_de": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/HHB001545-d53a4c6e-34c3-4931-bbf3-c81f1442ad3c.png"
+ },
+ {
+  "ma": "HHB001546",
+  "bang": "hinh_hoc_bai_y",
+  "khoa": "ma_bai_y",
+  "tep": "HHB001546.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_de"
+  ],
+  "cu": {
+   "anh_de": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/HHB001546-ece7557d-0316-4dc4-8533-884ef1a62fa2.png"
+ },
+ {
+  "ma": "HHB001547",
+  "bang": "hinh_hoc_bai_y",
+  "khoa": "ma_bai_y",
+  "tep": "HHB001547.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_de"
+  ],
+  "cu": {
+   "anh_de": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/HHB001547-c25e0b6e-4a23-4fb7-b301-f476e510c5ca.png"
+ },
+ {
+  "ma": "HHB001548",
+  "bang": "hinh_hoc_bai_y",
+  "khoa": "ma_bai_y",
+  "tep": "HHB001548.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_de"
+  ],
+  "cu": {
+   "anh_de": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/HHB001548-ba12ce2b-4b9f-4322-aaf8-a77b3e890827.png"
+ }
+]
