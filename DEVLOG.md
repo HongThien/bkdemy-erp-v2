@@ -84721,3 +84721,7 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - CHƯA rút câu nào: 8 câu cả bài cũ của 14 bài mẫu đang ở kho (T109000000610, T109000000894, T1090000001018, T1090000001465, T1090000001641, T1090000001891, T1090000002545, T1090000002625, T1090000002667 — 6 câu còn lại chưa từng vào kho). Rút giờ thì dạng của chúng mất câu tới khi ý mới được duyệt ⇒ chờ Thùy chọn lúc rút.
 
 - Sửa số: câu cả bài cũ đang ở kho là **9** (danh sách mục trên), không phải 8 như tôi báo Thùy trước đó; 5 câu chưa từng vào kho.
+
+## 2026-12-16 (~16:00) — Rút 9 câu cả bài cũ của 14 bài mẫu K9 khỏi kho (Thùy: "Rút ngay")
+
+- Một UPDATE trong giao dịch, điều kiện đúng 9 dòng mới commit: `rut_khoi_kho = true` cho T109000000610 · T109000000894 · T1090000001018 · T1090000001465 · T1090000001641 · T1090000001891 · T1090000002545 · T1090000002625 · T1090000002667 ⇒ `kho_chuan` false cả 9. Không xoá, không gỡ gán dạng, tài liệu / điểm cũ giữ nguyên. Dạng của chúng tạm thiếu các câu này tới khi 45 ý mới (chờ duyệt) được duyệt.
