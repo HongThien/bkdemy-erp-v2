@@ -84782,3 +84782,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Kết quả:** 6 mô hình · 24 bài toán · 156 câu · 309/309 nguồn dùng hết. Thêm B6 điểm chính giữa cung · C5 dây tiếp điểm qua điểm cố định · D2 ba tiếp tuyến (nối MH.129) · F2 đường tròn đường kính cạnh AB; đề vào 10 HN 2026 rơi vào B2. Câu mới tự viết đã thử toạ độ (`kiem-toa-do-7.py`, 0 SAI). Vá dữ liệu bằng `va-k*.py` (giữ để truy).
 - **Bộ đề 9 (E:/…/New folder (2)/Bộ đề 9):** Thùy đổi lệnh — KHÔNG nhập kho, chỉ kiểm trùng + tham khảo. Kiểm kê: 104 đề duy nhất (`bk-kho-lam-viec/de-thi/_bo-de-9/de-duy-nhat.json`); so trùng với kho ở `khop-kho.json` (trạm riêng).
 - Không ghi DB.
+
+## 2026-12-16 (khuya) — Hình 9 HK2: đọc thêm bài hình 91 đề Bộ đề 9 kho chưa có (Thùy "ý t là đọc thêm 91 bài này")
+- **Kiểm trùng Bộ đề 9 ↔ kho:** 104 đề → 13 đề kho máy đã có (11 trùng y bản quét trang đầu, 3 khớp chữ / Bài 1–2), 91 đề mới; DB không có đề nào (`_bo-de-9/khop-kho.json`). Không nhập kho.
+- **Trích:** 3 trạm Sonnet (`_bo-de-9/brief-hinh.md`, 39 đề scan đọc ảnh) → 178 phần tử, 92 bài chứng minh → gộp bài chép lại còn 86 (`nguon-bo-de-9.json`, mã b#). Khảo sát HK I (8 → 12/2024) chủ yếu hệ thức lượng, không đường tròn ⇒ nhóm kì 1.
+- **Xếp:** `va-k4.py` + `va-k5.py` (sửa 4 chỗ gắn lệch một câu do câu chèn trước đó đổi thứ tự — đã soát lại từng câu đích). Kết quả 6 mô hình · 24 bài toán · 158 câu · 395/395 nguồn; thêm câu Simson (E3), △DOF cân (C1); nhóm "ba tiếp tuyến mở rộng" lên 3 đề (ứng viên D3), OM ⊥ BC cắt AB, AC lên 2 đề.

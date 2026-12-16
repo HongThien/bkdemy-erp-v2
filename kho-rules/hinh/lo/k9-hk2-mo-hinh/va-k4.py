@@ -1,0 +1,77 @@
+# Thêm nguồn b# (Bộ đề 9 — đề kho chưa có) vào mô hình. Chạy một lần (16/12).
+import re
+exec(open('va-k.py',encoding='utf8').read().split('# ---- A')[0])
+B=lambda s:['b%s'%x for x in s.split()]
+them('A1',1,B('12 14 22 29 11 50'))
+them('A1',4,B('57'))
+them('A1',7,B('11 50 43'))
+them('A2',1,B('52 80'))
+them('A2',2,B('51'))
+them('A2',4,B('14 29 43 65 76'))
+them('A2',5,B('51 29'))
+them('A3',1,B('42 80'))
+them('A3',3,B('42 52'))
+them('A3',6,B('80'))
+them('A4',1,B('14 81'))
+them('A4',3,B('76 11 50'))
+them('A5',1,B('84 67'))
+them('A5',2,B('67'))
+them('A5',4,B('84'))
+them('A6',1,B('14 57 65 74'))
+them('E1',1,B('30 31 86'))
+them('E1',2,B('30 31 86'))
+them('E1',5,B('55 77'))
+them('E1',6,B('86'))
+them('E3',1,B('4 85 78 79'))
+them('E3',2,B('4 85 78'))
+them('E3',3,B('79'))
+moi('E3',3,'Điểm M trên cung nhỏ BC, D, E, F là hình chiếu của M lên BC, AB, AC. Chứng minh MDFC, MDBE nội tiếp; ME·MC = MF·MB; D, E, F thẳng hàng (đường thẳng Simson).','hai tứ giác nội tiếp + góc nội tiếp của (O)',B('4 85'))
+them('B1',1,B('56 60 83 44'))
+them('B1',2,B('56 60 83'))
+them('B1',4,B('44 83'))
+them('B1',6,B('83'))
+them('B2',1,B('56 60 64'))
+them('B2',2,B('64'))
+them('B2',3,B('56 60'))
+them('B2',4,B('56'))
+them('B3',1,B('44'))
+them('B4',1,B('36'))
+them('B4',6,B('36 73'))
+them('B5',1,B('48 49 59 63'))
+them('B5',2,B('49 59 63'))
+them('B5',8,B('48'))
+them('B6',1,B('66 61'))
+them('B6',2,B('66'))
+them('B6',3,B('66 61'))
+them('C1',1,B('3 47 69 70'))
+them('C1',3,B('3 47 35'))
+them('C1',4,B('3'))
+moi('C1',6,'Gọi I là trung điểm AH; đường thẳng qua I vuông góc với OI cắt các tia MA, MB tại D, F. Chứng minh △DOF cân và F là trung điểm MB.','tứ giác OIAD, OIFB nội tiếp',B('69 70'),nc=True,ghi='Hai đề (BD9-79, BD9-80) cùng một bài.')
+them('C2',1,B('35'))
+them('C2',3,B('35'))
+them('C5',1,B('27 41 54'))
+them('C5',2,B('27 41 54'))
+them('C5',3,B('27 41 54'))
+them('C5',4,B('41'))
+them('D1',1,B('28 34 38 40 46 47'))
+them('D1',2,B('46 38'))
+them('D1',4,B('40 46 47 38'))
+them('D2',1,B('68 82 75 71 13'))
+them('D2',2,B('68 82 75 71 13'))
+them('D2',4,B('82'))
+them('D2',5,B('13 37'))
+open(p,'w',encoding='utf8',newline='\n').write('\n'.join(L))
+s=open(p,encoding='utf8').read()
+R=[
+("{ nhom: 'Thuộc mô hình kì 1 (tiếp tuyến, hệ thức lượng — công cụ kì 1 là đủ)', de: ['w4', 'k115', 'w29', 'k126', 'k134', 'k39', 'k75'],",
+ "{ nhom: 'Thuộc mô hình kì 1 (tiếp tuyến, hệ thức lượng — công cụ kì 1 là đủ)', de: ['w4', 'k115', 'w29', 'k126', 'k134', 'k39', 'k75', 'b23', 'b25', 'b39', 'b1', 'b2', 'b5', 'b6', 'b7', 'b8', 'b9', 'b10', 'b15', 'b16', 'b17', 'b18', 'b19', 'b20', 'b21', 'b24', 'b26', 'b32', 'b33'],"),
+("· k39, k75 không có đường tròn.' },","· k39, k75 không có đường tròn · b#: đề khảo sát HK I của Bộ đề 9 (tháng 8 → 12/2024) — hệ thức lượng, tiếp tuyến, không có đường tròn ngoại tiếp.' },"),
+("{ nhom: 'Ba tiếp tuyến mở rộng (đường qua C vuông góc CD, D trên OA)', de: ['w27'], ghi: 'CK2 Hà Đông 2024–2025 (kho máy có cùng đề) — gần D2 / MH.129.' },",
+ "{ nhom: 'Ba tiếp tuyến mở rộng (đường qua C vuông góc CD, D trên OA)', de: ['w27', 'b58', 'b72'], ghi: 'CK2 Hà Đông 2024–2025 (kho máy có cùng đề) + 2 đề Bộ đề 9 — 3 đề, gần D2 / MH.129: có thể thành Bài toán D3.' },"),
+("de: ['g51', 'k24', 'k34', 'k67', 'k97', 'k100', 'k148'], ghi: 'g51 OM ⊥ BC cắt AB, AC (có thể ghép A2)",
+ "de: ['g51', 'b45', 'k24', 'k34', 'k67', 'k97', 'k100', 'k148', 'b53', 'b62'], ghi: 'g51, b45 OM ⊥ BC cắt AB, AC tại P, Q (2 đề — có thể ghép A2)"),
+("· k148 không có đường tròn (phân giác AO).' },","· k148 không có đường tròn (phân giác AO) · b53 tam giác vuông + tâm nội tiếp · b62 tam giác cân góc 108°.' },"),
+]
+for a,b in R:
+    assert s.count(a)==1,a[:50]; s=s.replace(a,b)
+open(p,'w',encoding='utf8',newline='\n').write(s); print('ok')

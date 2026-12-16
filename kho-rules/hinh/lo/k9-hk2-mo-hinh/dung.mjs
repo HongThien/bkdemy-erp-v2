@@ -4,6 +4,7 @@
 // Nguồn: de-xuat.data.mjs (mô hình → bài toán → chuỗi câu, trỏ bài nguồn bằng mã g# / k# / w#)
 //        nguon-kho.json (g#: bài hình GK2 + thi thử vào 10 trong DB, chụp 16/12)
 //        nguon-kho-may.json (k#: 217 bài hình chứng minh không trùng chữ, trích từ kho toanmath trên máy E:/BK ACADEMY/Tài liệu tham khảo/K9 — thi thử / khảo sát, đề chính thức vào 10, đề + đề cương GK2 / CK2)
+//        nguon-bo-de-9.json (b#: bài hình của các đề Bộ đề 9 mà kho chưa có — Thùy 16/12 "đọc thêm 91 bài này", chỉ tham khảo, không nhập kho)
 //        nguon-web.json (w#: đọc trên mạng đợt đầu; bài nào kho máy có cùng đề thì DOI chuyển sang k#)
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -13,6 +14,7 @@ import { DAU, MO_HINH, NGOAI, HOI } from './de-xuat.data.mjs'
 const DAY = dirname(fileURLToPath(import.meta.url))
 const kho = JSON.parse(readFileSync(join(DAY, 'nguon-kho.json'), 'utf8'))
 const may = JSON.parse(readFileSync(join(DAY, 'nguon-kho-may.json'), 'utf8'))
+const bd9 = existsSync(join(DAY, 'nguon-bo-de-9.json')) ? JSON.parse(readFileSync(join(DAY, 'nguon-bo-de-9.json'), 'utf8')) : []
 const web = existsSync(join(DAY, 'nguon-web.json')) ? JSON.parse(readFileSync(join(DAY, 'nguon-web.json'), 'utf8')) : []
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -27,6 +29,7 @@ const nguon = new Map()
 kho.forEach((x, i) => nguon.set(`g${i + 1}`, { ma: x.ma, ten: x.de.replace(/^Đề (kiểm tra|thi) /, ''), nd: tex(x.nd) }))
 const LOAI_TEN = { khao_sat: 'khảo sát / thi thử', ck2: 'cuối kì 2', de_cuong_ck2: 'đề cương CK2', de_cuong_gk2: 'đề cương GK2', vao10_chinh_thuc: 'vào 10 chính thức' }
 may.forEach((x, i) => nguon.set(`k${i + 1}`, { ma: LOAI_TEN[x.loai] ?? x.loai, ten: `${x.nguon} — ${x.vi_tri}`, nd: `${x.gia_thiet}\n${(x.y ?? []).join('\n')}\n[Tệp: ${x.tep}]${x.ghi_chu ? `\n[Ghi chú khi chép: ${x.ghi_chu}]` : ''}` }))
+bd9.forEach((x, i) => nguon.set(`b${i + 1}`, { ma: `${x.ma} · ${LOAI_TEN[x.loai] ?? x.loai}`, ten: `${x.nguon} — ${x.vi_tri}`, nd: `${x.gia_thiet}\n${(x.y ?? []).join('\n')}\n[Bộ đề 9: ${x.tep}]${x.ghi_chu ? `\n[Ghi chú khi chép: ${x.ghi_chu}]` : ''}` }))
 web.forEach((x, i) => nguon.set(`w${i + 1}`, { ma: x.loai, ten: `${x.nguon} — ${x.nam}`, link: x.link, nd: `${x.gia_thiet}\n${(x.y ?? []).join('\n')}${x.ghi_chu ? `\n[Ghi chú khi chép: ${x.ghi_chu}]` : ''}` }))
 
 // Cùng MỘT đề có ở hai nguồn ⇒ trỏ về một mã (kho trước): w# đọc trên mạng mà kho máy có đúng đề đó ⇒ k#; k# là đề DB đã có ⇒ g#.
@@ -50,7 +53,7 @@ ${cau.map((c, i) => `<tr${c.nc ? ' class="nc"' : ''}><td class="so" contentedita
 const mucCls = { nen: 'nen', can: 'can', quyet: 'quyet' }
 // đếm bài nguồn từng mô hình (một bài đếm một lần dù nằm ở nhiều câu)
 const NAM10 = new Map(web.map((x, i) => [`w${i + 1}`, x.loai === 'vao10_chinh_thuc' ? x.nam : null]))
-const LOAI = (k) => k.startsWith('g') ? (kho[+k.slice(1) - 1].de.includes('thử') ? 'khao_sat' : 'gk2') : k.startsWith('k') ? may[+k.slice(1) - 1].loai : web[+k.slice(1) - 1].loai
+const LOAI = (k) => k.startsWith('g') ? (kho[+k.slice(1) - 1].de.includes('thử') ? 'khao_sat' : 'gk2') : k.startsWith('k') ? may[+k.slice(1) - 1].loai : k.startsWith('b') ? bd9[+k.slice(1) - 1].loai : web[+k.slice(1) - 1].loai
 const NAM10K = (k) => k.startsWith('k') && may[+k.slice(1) - 1].loai === 'vao10_chinh_thuc' && !/chuyên|KHTN/.test(may[+k.slice(1) - 1].nguon) ? may[+k.slice(1) - 1].nam : NAM10.get(k)
 for (const m of MO_HINH) {
   const ds = new Set(m.bt.flatMap((b) => b.cau.flatMap((c) => (c.de ?? []).map(goc))))
@@ -117,6 +120,7 @@ ${ngoai}
 <h2>Tra cứu đề gốc</h2>
 ${traCuu('g', 'g# — kho ERP (DB): giữa kì 2 (2024–2025, 2025–2026) + thi thử vào 10')}
 ${traCuu('k', 'k# — kho trên máy (toanmath K9): thi thử / khảo sát, đề chính thức vào 10, đề + đề cương GK2 / CK2')}
+${traCuu('b', 'b# — Bộ đề 9 của trung tâm (đề kho chưa có; chỉ tham khảo, không nhập kho)')}
 ${traCuu('w', 'w# — đọc trên mạng đợt đầu, kho không có cùng đề (giữ làm tham khảo; bài kho có cùng đề đã chuyển sang k#)')}
 <script>
 const K='k9hk2-hinh-mo-hinh-v2',doc=document.getElementById('doc'),st=document.getElementById('st'),orig=doc.innerHTML
