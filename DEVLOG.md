@@ -84816,3 +84816,14 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thử trong ROLLBACK bằng token Minh:** Toán 12 ✓ · Toán 11 ✗ · KHTN 12 ✗ · `quyen_chot` false / `quyen_giao` true · giao 1 nhóm cho em 12B1 ✓ · huỷ nhóm ✗ · giao em khối 11 ✗. Sau khi áp: `--only` (32 file treo của người khác không đụng); 3 hàm `_` mới/sửa đều đóng với authenticated; `fn_btk_goi_y` không token / token HS bị chặn, Minh qua.
 - **check:kien-truc:** K1 325 (+3) và "Toán" gõ cứng 36 (+8) — KHÔNG từ việc này (hàm `_` của việc này đều đóng; hai file màn không có chữ Toán); để nguyên trần, phiên nào gây thì phiên đó xử.
 - **Chưa:** chưa có màn sửa sổ `bt_quyen_giao` (cấp thêm = một dòng). Chưa ai mở màn bằng phiên đăng nhập thật của Minh.
+
+
+## 2026-12-16 (đêm) — Quỳnh Trang không hiện lương trợ giảng: lớp 1-1 7F1 thiếu cờ `la_1_1`
+- **Thùy (14/12):** "Kiểm tra xem Quỳnh Trang vì sao ko hiện lương trợ giảng" → 16/12 xác nhận 7F1 là "1-1 / phân công nhầm" rồi ra lệnh **"Bật cờ 7F1"**.
+- **Gốc:** 10/12 Lộc phân công Hoàng Thị Quỳnh Trang vai `gv` ở 7F1 (lớp tạo 25/11, 1 học sinh, chưa có buổi). `_la_gv_kiem_ta` = có phân công `gv` ở lớp không phải 1-1 ⇒ true ⇒ `_ta_luong_tinh` loại dòng lương TA (luật GV kiêm TA 15/10). Hàm đọc phân công HIỆN TẠI và chưa kỳ nào chốt (`ta_luong_ky` 0 dòng) ⇒ mất cả tháng 10, 11, 12 — đúng lỗ `spec-luong-gay.md` §9.2 mục 6. Công không thiếu (T11 16 việc đã duyệt, T12 7).
+- **Vì sao 7F1 thiếu cờ:** `lop.la_1_1` (mig 202610211555) chỉ bật tay cho 8F1, 11F1 lúc thêm cột; lớp 1-1 mở sau mang mặc định false, **không màn nào ghi cột này** (grep `la_1_1` trong `src/` = 0; trong DB chỉ `_la_gv_kiem_ta` đọc).
+- **Làm (mig `202612162212_bat_co_1_1_lop_7f1`):** một `update` theo id + tên lớp, lệch thì dừng. Áp bằng `--only` (31 file treo của người khác không đụng). Bảng `lop` không có trigger.
+- **Kiểm (đọc lại sau khi áp):** `_la_gv_kiem_ta` false · `_ta_luong_tinh` có dòng Quỳnh Trang: T10 1.150.000 · T11 989.683 · T12 tạm tính 720.833 · số TA trong bảng mỗi kỳ tăng đúng 1 (16→17, 17→18, 18→19). `schema.md` không đổi.
+- **Sai của t:** hôm 14/12 nói "đánh dấu lớp 1-1 trên màn phân công" khi chưa grep — không có ô đó; 16/12 mới sửa lại lời.
+- **check:kien-truc:** K1 325 (+3) và "Toán" gõ cứng 36 (+8) — không từ việc này (migration chỉ đổi 1 ô dữ liệu); để nguyên trần.
+- **Còn lại:** (1) lớp đuôi F mở sau này dính lại cho tới khi màn Lớp có ô "lớp 1-1" — chưa làm, chờ lệnh · (2) 7F1 hiện trong chi tiết lương Quỳnh Trang là "lớp chưa có mức lương" (0đ) tới khi đặt mức ở tab Lương theo lớp · (3) `_la_gv_kiem_ta` vẫn đọc phân công hiện tại (§9.2 mục 6) · (4) Lộ Thị Dương (gv 5B1, 5B2; 41 việc đã duyệt T11) cũng đang bị loại theo luật GV kiêm TA — chưa kiểm là đúng luật hay nhầm · (5) chưa mở màn Lương trợ giảng bằng phiên đăng nhập thật.
