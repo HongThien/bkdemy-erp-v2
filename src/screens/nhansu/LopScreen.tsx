@@ -49,6 +49,20 @@ const bacCard = (bac: string | null) => (bac && BAC_CARD[bac]) || 'border-slate-
 // Thứ tự trái→phải trong mỗi khu: S → A → B → C (rồi theo số 1,2,3 trong tên lớp)
 const BAC_ORDER: Record<string, number> = { S: 0, A: 1, B: 2, C: 3 }
 
+// Ô "Lớp kèm 1-1" (Thùy 16/12) — cột lop.la_1_1. Trước đó chỉ bật được bằng migration nên lớp 1-1 mở sau 21/10 (7F1) bị coi là
+// lớp thường ⇒ người dạy thành "GV kiêm TA" và mất dòng lương trợ giảng. Luật nằm ở DB (_la_gv_kiem_ta); màn chỉ ghi cờ.
+const Lop11Chip = () => <span className="rounded bg-fuchsia-50 px-1.5 py-0.5 text-[11px] font-medium text-fuchsia-700" title="Lớp kèm 1-1 — dạy lớp này không tính là giáo viên khi xét lương trợ giảng">1-1</span>
+const Lop11Field = ({ value, onChange }: { value: boolean; onChange: (v: boolean) => void }) => (
+  <Field label="Loại lớp">
+    <span className="flex items-start gap-2 text-[13px] text-slate-700">
+      <input type="checkbox" className="mt-0.5" checked={value} onChange={(e) => onChange(e.target.checked)} />
+      <span>Lớp kèm 1-1
+        <span className="block text-[11px] text-slate-400">Người dạy lớp 1-1 không bị tính là giáo viên, nên vẫn chấm công và có lương trợ giảng. Lớp thường thì để trống.</span>
+      </span>
+    </span>
+  </Field>
+)
+
 // Card lớp: sĩ số · GV/TG · badge "đủ thông tin chưa" (GV chính, TG, TKB, band đủ)
 function LopCard({ l, tk, max, onOpen }: { l: Lop; tk?: LopThongKe; max?: number | null; onOpen: () => void }) {
   const thieu: string[] = []
@@ -82,6 +96,7 @@ function LopCard({ l, tk, max, onOpen }: { l: Lop; tk?: LopThongKe; max?: number
       <div className="flex items-center gap-1.5">
         {du ? <span className="rounded bg-emerald-50 px-1.5 py-0.5 text-[11px] font-medium text-emerald-700">✓ Đủ thông tin</span>
           : <span className="rounded bg-amber-50 px-1.5 py-0.5 text-[11px] font-medium text-amber-700">Thiếu: {thieu.join(' · ')}</span>}
+        {l.la_1_1 && <Lop11Chip />}
         {l.trang_thai === 'dong' && <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-500">đóng</span>}
       </div>
     </button>
@@ -167,6 +182,7 @@ function CreateLopModal({ khoi, onClose, onCreated }: { khoi: string; onClose: (
   const [bac, setBac] = useState<string>('A')
   const [coSo, setCoSo] = useState('')
   const [khaiGiang, setKhaiGiang] = useState('')
+  const [la11, setLa11] = useState(false)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
   async function create() {
@@ -176,7 +192,7 @@ function CreateLopModal({ khoi, onClose, onCreated }: { khoi: string; onClose: (
       const [mucPhi, mucLieu] = await Promise.all([listMucHocPhi(), listMucHocLieu()])
       const mucPhiId = mucPhi.find((m) => m.don_gia_buoi === MUC_HOC_PHI_MAC_DINH)?.id ?? null
       const mucLieuId = mucLieu.find((m) => m.gia === MUC_HOC_LIEU_MAC_DINH)?.id ?? null
-      const l = await createLop({ ten_lop: ten.trim(), mon: mon.trim(), khoi, bac, co_so: coSo.trim() || null, ngay_khai_giang: khaiGiang || null, muc_hoc_phi_id: mucPhiId, muc_hoc_lieu_id: mucLieuId })
+      const l = await createLop({ ten_lop: ten.trim(), mon: mon.trim(), khoi, bac, co_so: coSo.trim() || null, ngay_khai_giang: khaiGiang || null, muc_hoc_phi_id: mucPhiId, muc_hoc_lieu_id: mucLieuId, la_1_1: la11 })
       onCreated(l.id)
     }
     catch (e: any) { setError(e.message ?? String(e)); setBusy(false) }
@@ -193,6 +209,7 @@ function CreateLopModal({ khoi, onClose, onCreated }: { khoi: string; onClose: (
         <Field label="Ngày khai giảng"><input type="date" value={khaiGiang} onChange={(e) => setKhaiGiang(e.target.value)} className={inp} /></Field>
       </div>
       <p className="mb-2 text-[11px] text-slate-400">Trước ngày khai giảng lớp KHÔNG sinh buổi học/data — dù TKB đã xếp sẵn.</p>
+      <Lop11Field value={la11} onChange={setLa11} />
       {error && <p className="mb-2 text-xs text-rose-600">{error}</p>}
       <Actions onClose={onClose} onSave={create} disabled={!ten.trim() || !mon.trim() || busy} saving={busy} label="Tạo" />
     </Shell>
@@ -231,6 +248,7 @@ function LopDetail({ id, onClose }: { id: string; onClose: () => void }) {
         <MonChip mon={lop.mon} />
         <span className="text-sm font-semibold text-slate-900">{lop.ten_lop}</span>
         <span className="text-[12px] text-slate-400">{lop.mon}{lop.khoi ? ` · khối ${lop.khoi}` : ''}{lop.co_so ? ` · ${lop.co_so}` : ''}</span>
+        {lop.la_1_1 && <Lop11Chip />}
         {lop.ngay_khai_giang
           ? <span className={`rounded px-1.5 py-0.5 text-[11px] font-medium ${lop.ngay_khai_giang > todayVN() ? 'bg-amber-50 text-amber-700' : 'bg-emerald-50 text-emerald-700'}`}>
               {lop.ngay_khai_giang > todayVN() ? `khai giảng ${lop.ngay_khai_giang}` : 'đang học'}
@@ -415,6 +433,7 @@ function EditLopModal({ lop, onClose, onSaved, onDeleted }: { lop: Lop; onClose:
   const [coSo, setCoSo] = useState(lop.co_so ?? '')
   const [khaiGiang, setKhaiGiang] = useState(lop.ngay_khai_giang ?? '')
   const [tt, setTt] = useState<Lop['trang_thai']>(lop.trang_thai)
+  const [la11, setLa11] = useState(!!lop.la_1_1)
   const [mucHocPhi, setMucHocPhi] = useState<MucHocPhi[]>([])
   const [mucHocLieu, setMucHocLieu] = useState<MucHocLieu[]>([])
   const [mucPhiId, setMucPhiId] = useState<string | null>(lop.muc_hoc_phi_id ?? null)
@@ -425,7 +444,7 @@ function EditLopModal({ lop, onClose, onSaved, onDeleted }: { lop: Lop; onClose:
   async function save() {
     setBusy(true)
     try {
-      await updateLop(lop.id, { ten_lop: ten.trim(), mon: mon.trim(), bac, co_so: coSo.trim() || null, ngay_khai_giang: khaiGiang || null, trang_thai: tt, muc_hoc_phi_id: mucPhiId, muc_hoc_lieu_id: mucLieuId })
+      await updateLop(lop.id, { ten_lop: ten.trim(), mon: mon.trim(), bac, co_so: coSo.trim() || null, ngay_khai_giang: khaiGiang || null, trang_thai: tt, muc_hoc_phi_id: mucPhiId, muc_hoc_lieu_id: mucLieuId, la_1_1: la11 })
       onSaved()
     }
     catch (e: any) { alert(e.message ?? String(e)); setBusy(false) }
@@ -444,6 +463,7 @@ function EditLopModal({ lop, onClose, onSaved, onDeleted }: { lop: Lop; onClose:
       <Field label="Ngày khai giảng (trước ngày này lớp không sinh buổi/data)">
         <input type="date" value={khaiGiang} onChange={(e) => setKhaiGiang(e.target.value)} className={inp} />
       </Field>
+      <Lop11Field value={la11} onChange={setLa11} />
       <div className="grid grid-cols-2 gap-x-4">
         <Field label="Mức học phí (đơn giá/buổi)">
           <SearchSelect value={mucPhiId} onChange={setMucPhiId} placeholder="Chưa gán mức…"

@@ -84827,3 +84827,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai của t:** hôm 14/12 nói "đánh dấu lớp 1-1 trên màn phân công" khi chưa grep — không có ô đó; 16/12 mới sửa lại lời.
 - **check:kien-truc:** K1 325 (+3) và "Toán" gõ cứng 36 (+8) — không từ việc này (migration chỉ đổi 1 ô dữ liệu); để nguyên trần.
 - **Còn lại:** (1) lớp đuôi F mở sau này dính lại cho tới khi màn Lớp có ô "lớp 1-1" — chưa làm, chờ lệnh · (2) 7F1 hiện trong chi tiết lương Quỳnh Trang là "lớp chưa có mức lương" (0đ) tới khi đặt mức ở tab Lương theo lớp · (3) `_la_gv_kiem_ta` vẫn đọc phân công hiện tại (§9.2 mục 6) · (4) Lộ Thị Dương (gv 5B1, 5B2; 41 việc đã duyệt T11) cũng đang bị loại theo luật GV kiêm TA — chưa kiểm là đúng luật hay nhầm · (5) chưa mở màn Lương trợ giảng bằng phiên đăng nhập thật.
+
+
+## 2026-12-16 (đêm, tiếp) — Màn Lớp: thêm ô "Lớp kèm 1-1" (Thùy "Thêm ô lớp 1-1")
+- **Vì sao:** cờ `lop.la_1_1` trước giờ chỉ bật được bằng migration (8F1, 11F1 hôm 21/10; 7F1 tối nay) ⇒ lớp 1-1 mở sau sẽ lại làm người dạy mất lương trợ giảng.
+- **Làm (không migration):** `Lop` thêm `la_1_1?` · `LopScreen.tsx`: ô tick "Lớp kèm 1-1" ở hộp **Thêm lớp** và **Sửa thông tin** (ghi qua `createLop` / `updateLop` sẵn có), nhãn `1-1` trên thẻ lớp và đầu trang chi tiết. Luật vẫn ở DB (`_la_gv_kiem_ta`); màn chỉ ghi cờ. Quyền: policy `lop_member_all` đã cho thành viên ghi mọi cột của `lop` — không đổi gì ở DB.
+- **Kiểm:** `tsc` — 2 file sửa sạch (còn 2 lỗi cũ ở `paged.ts`, `pdfRender.ts`, không của việc này). Trang xem thử cục bộ dữ liệu giả `xem-thu-lop.html` + `src/_xem_lop.tsx` (không commit): thẻ 1-1 hiện nhãn · tick ở Sửa ⇒ payload `update` có `la_1_1: true`, đầu trang hiện nhãn · tick ở Thêm ⇒ payload `insert` có `la_1_1: true` · console không lỗi.
+- **Chưa kiểm:** chưa bấm Lưu trên DB thật bằng phiên đăng nhập thật (bản chạy thử ở trình duyệt của app không có phiên; Chrome không mở được `localhost:5183`; nút đăng nhập nhanh dùng tài khoản thật nên không bấm).
+- **check:kien-truc:** vẫn 2 mục đỏ cũ (K1 325, "Toán" gõ cứng 36) — không tăng. Lần chạy giữa chừng lên 39 là do trang xem thử của t gõ cứng môn 3 chỗ, đã đổi sang `MON_LIST[0]`.
+- **Spec:** `spec-luong-gay.md` dòng luật GV kiêm TA ghi thêm chỗ bật cờ.

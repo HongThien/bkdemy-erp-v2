@@ -29,7 +29,7 @@
 
 ## 1. Lương TA (Thùy 12–15/10, sửa 21/10 · 04/11 · 10/11) — ĐANG CHẠY trên ERP
 
-> Áp cho **TA part-time theo package**. Full-time / core team: chưa có luật (§3). **GV kiêm TA không nhận lương TA, không chấm công** (Thùy 15/10; dạy lớp 1-1 không tính là GV — Thùy 21/10) ⇒ §2.4, §9.1 câu 3.
+> Áp cho **TA part-time theo package**. Full-time / core team: chưa có luật (§3). **GV kiêm TA không nhận lương TA, không chấm công** (Thùy 15/10; dạy lớp 1-1 không tính là GV — Thùy 21/10; lớp 1-1 = cờ `lop.la_1_1`, bật ở màn Lớp → ô "Lớp kèm 1-1" lúc Thêm lớp / Sửa thông tin — Thùy 16/12) ⇒ §2.4, §9.1 câu 3.
 
 ### 1.1 Công thức (một hàm: `_ta_luong_tinh(kỳ, nhân sự)`)
 

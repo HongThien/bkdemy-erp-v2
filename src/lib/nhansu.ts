@@ -50,7 +50,9 @@ export type Team = { id: string; ma: string; ten: string; thu_tu: number }
 // GHẾ (vị trí) — xương sống tổ chức. Cây = cha_id giữa GHẾ; người chỉ là kẻ ngồi (nhan_su_id null = ghế trống).
 export type ViTri = { id: string; team_id: string; ten: string | null; cap: 'truong' | 'pho' | 'thanh_vien'; cha_id: string | null; nhan_su_id: string | null; vai_tro_id?: string | null; mon?: string | null }
 export type MucNangLuc = { id: string; ma: string; bac: string; muc: number; thu_tu: number; ten: string | null }
-export type Lop = { id: string; ten_lop: string; mon: string; khoi: string | null; bac: string | null; co_so: string | null; ngay_khai_giang: string | null; trang_thai: 'dang_hoc' | 'dong'; created_at?: string; muc_hoc_phi_id?: string | null; muc_hoc_lieu_id?: string | null }
+export type Lop = { id: string; ten_lop: string; mon: string; khoi: string | null; bac: string | null; co_so: string | null; ngay_khai_giang: string | null; trang_thai: 'dang_hoc' | 'dong'; created_at?: string; muc_hoc_phi_id?: string | null; muc_hoc_lieu_id?: string | null
+  // Lớp kèm 1-1 (Thùy 21/10, mig 202610211555): dạy lớp này KHÔNG tính là giáo viên khi xét GV kiêm TA (_la_gv_kiem_ta) ⇒ người dạy vẫn có lương trợ giảng
+  la_1_1?: boolean }
 
 // Bậc/hệ (S/A/B/C) + sĩ số tối đa MỖI LỚP của bậc (null = không giới hạn). Vd hệ S = 20.
 export type LopBac = { ma: string; ten: string; thu_tu: number; si_so_toi_da: number | null }
