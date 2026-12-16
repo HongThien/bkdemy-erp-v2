@@ -1974,6 +1974,7 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
       // GỘP, không thay: đề bấm được từ setDe ở trên, đáp án đã lưu về SAU (thi thử còn chờ ký URL ảnh) — thay cả
       // map thì câu em vừa bấm trong khoảng đó bị nhảy về lựa chọn cũ (HS báo 12/10 "ấn câu này chọn câu khác").
       const daLuu = await getETDapAnDaLuu(bl.id) as Record<string, Chon>
+      for (const [k, v] of Object.entries(daLuu)) { daLuuRef.current[k] = JSON.stringify(v ?? null); if (!(k in ansRef.current)) ansRef.current[k] = v }
       setAns((loc) => ({ ...daLuu, ...loc }))
       if (bl.trang_thai === 'da_nop') { nopRef.current = true; nhanReveal(await nopET(bl.id)) }
     })().catch(console.error)
@@ -1982,6 +1983,10 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
   // Lưu đáp án NỐI ĐUÔI theo từng câu: bấm A rồi B thật nhanh mà 2 lệnh lưu chạy song song thì có thể A tới DB sau B
   // ⇒ màn hiện B, DB giữ A, nộp bài/F5 hiện A.
   const hangLuu = useRef<Record<string, Promise<unknown>>>({})
+  // Đáp án mới nhất trên máy + đáp án ĐÃ LƯU THÀNH CÔNG từng câu — để lúc Nộp đẩy nốt câu chưa tới DB (16/12: em tô "43,3" rồi bấm
+  // Nộp ngay; Nộp không chờ lưu ⇒ server chấm khi DB mới có "4", màn vẫn hiện 43,3 ⇒ "chọn đúng mà báo sai").
+  const ansRef = useRef<Record<string, Chon>>({})
+  const daLuuRef = useRef<Record<string, string>>({})
   // KHÔNG XÁO (Thùy 29/09, xem ghi chú `caus` trong LamBai): thứ tự câu = đúng phiếu giấy của mã đề em
   // được gán — et_de đã `order by bc.thu_tu` theo bien_the của bai_lam nên dùng thẳng `de`.
   const caus = de ?? []
@@ -2011,16 +2016,29 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
 
   async function luu(cauId: string, v: Chon) {
     if (daNop || !baiLamId) return
+    ansRef.current[cauId] = v
     setAns((s) => ({ ...s, [cauId]: v }))
-    const p = (hangLuu.current[cauId] ?? Promise.resolve()).catch(() => {}).then(() => luuDapAnET(baiLamId, cauId, v))
+    const p = (hangLuu.current[cauId] ?? Promise.resolve()).catch(() => {}).then(async () => {
+      await luuDapAnET(baiLamId, cauId, v)
+      daLuuRef.current[cauId] = JSON.stringify(v ?? null)
+    })
     hangLuu.current[cauId] = p
     try { await p; setLoi(null) } catch (e: any) { console.error(e); setLoi(e?.message ?? 'Không lưu được đáp án') }
+  }
+  // Trước khi Nộp: chờ mọi lượt lưu đang chạy, rồi lưu lại câu nào trên máy khác với DB. Lưu không được ⇒ KHÔNG nộp (server chấm theo DB).
+  async function dayHetDapAn(id: string) {
+    await Promise.allSettled(Object.values(hangLuu.current))
+    for (const [cauId, v] of Object.entries(ansRef.current)) {
+      if (daLuuRef.current[cauId] === JSON.stringify(v ?? null)) continue
+      await luuDapAnET(id, cauId, v)
+      daLuuRef.current[cauId] = JSON.stringify(v ?? null)
+    }
   }
   async function doNop() {
     if (!baiLamId || nopRef.current) return
     nopRef.current = true
     setBusy(true)
-    try { nhanReveal(await nopET(baiLamId)); setIdx(0); setConfNop(false) }
+    try { await dayHetDapAn(baiLamId); nhanReveal(await nopET(baiLamId)); setIdx(0); setConfNop(false) }
     catch (e: any) { nopRef.current = false; setLoi(e?.message ?? 'Nộp chưa được — thử lại') }
     finally { setBusy(false) }
   }
@@ -2151,7 +2169,7 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
           ) : cau.kieu_nhap === 'phieu_4o' ? (
             <ONhap4O value={(ans[cau.id] as string) ?? ''} onChange={(v) => luu(cau.id, v)} disabled={daNop} co={15} />
           ) : (
-            <input value={(ans[cau.id] as string) ?? ''} onChange={(e) => setAns((s) => ({ ...s, [cau.id]: e.target.value }))} onBlur={(e) => luu(cau.id, e.target.value)} disabled={daNop}
+            <input value={(ans[cau.id] as string) ?? ''} onChange={(e) => { ansRef.current[cau.id] = e.target.value; setAns((s) => ({ ...s, [cau.id]: e.target.value })) }} onBlur={(e) => luu(cau.id, e.target.value)} disabled={daNop}
               placeholder="Nhập đáp án…" className={`${O_NHAP_CLS} text-[16.5px]`} style={O_NHAP} />
           )}
 
