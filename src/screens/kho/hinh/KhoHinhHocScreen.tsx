@@ -64,7 +64,7 @@ const baiToMapRow = (b: HinhHocBai): MapRow => ({
 
 // `chuDeId` (tuỳ chọn) — mở từ Bản đồ mới, vùng Hình–Học: chỉ hiện bài học của chủ đề đó + ngăn "chưa xếp chủ đề".
 // Không truyền = màn cũ ở Kho › Hình học › Học (mọi bài của khối), hành vi y nguyên.
-export type MoKhoHinh = { loai: 'dang_bai' | 'dung_sai' | 'de_xuat' | 'chua_khop'; id: string; ten: string; bais: { id: string; ten: string }[] }
+export type MoKhoHinh = { loai: 'dang_bai' | 'dung_sai' | 'de_xuat' | 'chua_khop'; id: string; ten: string; bais: { id: string; ten: string }[]; khac?: { id: string; ten: string }[] }   // khac = bài học ở CHỦ ĐỀ KHÁC cùng khối — đích ↪ Chuyển (câu nhầm dạng có khi nhầm cả chủ đề, Thùy 16/12)
 // `onMoKho` (04/11): mở popup Kho CHUNG với Đại (KhoModal ở BanDoMoi) — kho câu của bài / kho Đúng/Sai / đề xuất / chưa khớp. `khoMoi` đổi ⇒ nạp lại số đếm.
 export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, khoMoi }: { khoi: string; chuDeId?: string; tenChuDe?: string; onMoKho?: (m: MoKhoHinh) => void; khoMoi?: boolean }) {
   const [bais, setBais] = useState<HinhHocBai[]>([])
@@ -126,6 +126,8 @@ export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, kho
 
   const hien = chuDeId ? bais.filter((b) => b.chu_de_id === chuDeId) : bais
   const chuaXep = chuDeId ? bais.filter((b) => !b.chu_de_id) : []
+  // popup Kho mang theo bài học của chủ đề khác cùng khối (đích ↪ Chuyển, bỏ bài "chưa phân dạng") — danh sách đã nạp sẵn, không gọi thêm
+  const moKho = (m: MoKhoHinh) => onMoKho?.({ ...m, khac: bais.filter((b) => !hien.includes(b) && !b.ma_bai.endsWith('000000')).map((b) => ({ id: b.ma_bai, ten: b.ten_bai })) })
   const tongCau = hien.reduce((a, b) => a + (counts[b.ma_bai] ?? 0), 0)
   // xếp / gỡ bài khỏi chủ đề — vá đúng dòng, không nạp lại cả danh sách
   async function xepChuDe(b: HinhHocBai, id: string | null) {
@@ -145,17 +147,17 @@ export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, kho
         </div>
         <div className="flex flex-wrap items-center justify-end gap-1.5">
           {chuDeId && onMoKho && soKho.dung_sai > 0 && (
-            <button onClick={() => onMoKho({ loai: 'dung_sai', id: chuDeId, ten: tenChuDe ?? '', bais: hien.map((b) => ({ id: b.ma_bai, ten: b.ten_bai })) })}
+            <button onClick={() => moKho({ loai: 'dung_sai', id: chuDeId, ten: tenChuDe ?? '', bais: hien.map((b) => ({ id: b.ma_bai, ten: b.ten_bai })) })}
               title="Kho Đúng/Sai của chủ đề: mỗi câu có 4 ý ứng 4 dạng nên không nằm trong kho bài học"
               className="rounded-md border border-violet-200 bg-violet-50 px-2 py-1 text-[12.5px] font-medium text-violet-800 hover:border-violet-400">✔✘ Kho Đúng/Sai ({soKho.dung_sai})</button>
           )}
           {chuDeId && onMoKho && soKho.de_xuat > 0 && (
-            <button onClick={() => onMoKho({ loai: 'de_xuat', id: chuDeId, ten: tenChuDe ?? '', bais: hien.map((b) => ({ id: b.ma_bai, ten: b.ten_bai })) })}
+            <button onClick={() => moKho({ loai: 'de_xuat', id: chuDeId, ten: tenChuDe ?? '', bais: hien.map((b) => ({ id: b.ma_bai, ten: b.ten_bai })) })}
               title="Câu AI xếp được nhưng chưa chắc — chuyển sang đúng bài hoặc duyệt"
               className="rounded-md border border-amber-200 bg-amber-50 px-2 py-1 text-[12.5px] font-medium text-amber-800 hover:border-amber-400">🤖 AI đề xuất ({soKho.de_xuat})</button>
           )}
           {chuDeId && onMoKho && soKho.chua_khop > 0 && (
-            <button onClick={() => onMoKho({ loai: 'chua_khop', id: chuDeId, ten: tenChuDe ?? '', bais: hien.map((b) => ({ id: b.ma_bai, ten: b.ten_bai })) })}
+            <button onClick={() => moKho({ loai: 'chua_khop', id: chuDeId, ten: tenChuDe ?? '', bais: hien.map((b) => ({ id: b.ma_bai, ten: b.ten_bai })) })}
               title="Câu chưa có bài học nào khớp (chương khác hoặc bản đồ còn thiếu bài)"
               className="rounded-md border border-slate-200 bg-white px-2 py-1 text-[12.5px] font-medium text-slate-600 hover:border-slate-400">📥 Chưa khớp ({soKho.chua_khop})</button>
           )}
@@ -177,7 +179,7 @@ export default function KhoHinhHocScreen({ khoi, chuDeId, tenChuDe, onMoKho, kho
                 coViDu={!!(viDus[b.ma_bai]?.noi_dung?.trim() || viDus[b.ma_bai]?.file_url)}
                 soLop={demLop[b.ma_bai]} onKhoLop={() => setLopBai(b)}
                 soTest={tinhNangBdm().khoTest ? demTest.get(`hinh_hoc:${b.ma_bai}`)?.so ?? 0 : undefined} onKhoTest={() => setTestBai(b)}
-                onOpen={() => (onMoKho ? onMoKho({ loai: 'dang_bai', id: b.ma_bai, ten: b.ten_bai, bais: hien.map((x) => ({ id: x.ma_bai, ten: x.ten_bai })) }) : setOpenBai(b))}
+                onOpen={() => (onMoKho ? moKho({ loai: 'dang_bai', id: b.ma_bai, ten: b.ten_bai, bais: hien.map((x) => ({ id: x.ma_bai, ten: x.ten_bai })) }) : setOpenBai(b))}
                 onCongCu={() => setOpenBai(b)}
                 onLyThuyet={() => setLtBai(b)} onViDu={() => setVdBai(b)} onMoTa={() => setMoTaBai(b)}
                 onToggleDuyet={() => toggleDuyet(b)}

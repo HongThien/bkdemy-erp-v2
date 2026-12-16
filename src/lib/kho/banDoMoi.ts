@@ -405,6 +405,12 @@ export async function doiThuTuYCuaBai(baiY: string, dsMaCau: string[]): Promise<
   const { error } = await supabase.rpc('fn_hh_bai_y_doi_thu_tu', { p_bai_y: baiY, p_ds: dsMaCau })
   if (error) loi(error)
 }
+// Chuyển CẢ BÀI nhiều ý Hình–Học sang bài học khác (Thùy 16/12): mọi ý + bản sao đi theo, ghi sổ kho_doi_dang_log. Chỉ trưởng khối (khối cũ + khối mới) trở lên.
+export async function chuyenBaiYHinhSangBai(baiY: string, maBai: string): Promise<{ id: string; ten: string; nhom: string; chu_de: string; so_cau: number; so_ban_sao: number }> {
+  const { data, error } = await supabase.rpc('fn_hh_bai_y_chuyen_dang', { p_bai_y: baiY, p_ma_bai: maBai })
+  if (error) loi(error)
+  return data as { id: string; ten: string; nhom: string; chu_de: string; so_cau: number; so_ban_sao: number }
+}
 export async function chuyenCauHinhSangBai(maCau: string, maBai: string, caBanSao = true): Promise<{ id: string; ten: string; nhom: string; chu_de: string; so_cau: number }> {
   const { data, error } = await supabase.rpc('fn_hh_cau_chuyen_dang', { p_ma_cau: maCau, p_ma_bai: maBai, p_ca_ban_sao: caBanSao })
   if (error) loi(error)

@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-644 bảng · 44 view · 0 enum · 541 trigger · 2258 function
+644 bảng · 44 view · 0 enum · 542 trigger · 2259 function
 
 ## _app_secrets
 
@@ -5455,7 +5455,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | id | uuid |  | gen_random_uuid() | PK |  |
-| mon | text |  |  |  | `dai` · `hgt` · `khtn` · `vatly` · `hoahoc` · `anh` · `tsa` |
+| mon | text |  |  |  | `dai` · `hgt` · `khtn` · `vatly` · `hoahoc` · `anh` · `tsa` · `hinh_hoc` |
 | loai | text |  |  |  | `cau` · `menh_de` |
 | ma_cau | text |  |  |  |  |
 | thu_tu | integer | Y |  |  |  |
@@ -12317,6 +12317,7 @@ WITH luot AS (
 | hinh_hoc_cau_hoi | trg_de_thi_dien_dang | AFTER | UPDATE | _trg_de_thi_dien_dang |
 | hinh_hoc_cau_hoi | trg_hh_y_lan_y_khac_ins | AFTER | INSERT | _trg_hh_y_lan_y_khac |
 | hinh_hoc_cau_hoi | trg_hh_y_lan_y_khac_upd | AFTER | UPDATE | _trg_hh_y_lan_y_khac |
+| hinh_hoc_cau_hoi | trg_log_doi_dang | AFTER | UPDATE | _trg_log_doi_dang |
 | hinh_hoc_cau_lop | trg_hinh_hoc_cau_lop_truoc_sua | BEFORE | UPDATE | _hinh_hoc_cau_lop_truoc_sua |
 | hinh_hoc_cau_so_do | hinh_hoc_cau_so_do_updated_at | BEFORE | UPDATE | _hh_so_do_cham_updated_at |
 | hinh_mo_hinh | hinh_mo_hinh_neo_chk_trg | BEFORE | INSERT/UPDATE | hinh_mo_hinh_neo_chk |
@@ -13960,6 +13961,7 @@ WITH luot AS (
 - `fn_hau_kiem_mo_lai_de_xuat(p_de_xuat uuid, p_ghi_chu text)` → void
 - `fn_hau_kiem_sua_vvh(p_id uuid, p_chat_luong numeric, p_tien_do numeric, p_ghi_chu text)` → void
 - `fn_he_thong_cong_tac_dat(p_ma text, p_bat boolean)` → boolean
+- `fn_hh_bai_y_chuyen_dang(p_bai_y text, p_ma_bai text)` → jsonb
 - `fn_hh_bai_y_doi_thu_tu(p_bai_y text, p_ds text[])` → void
 - `fn_hh_bai_y_them_y(p_bai_y text, p_cau_hoi_y text, p_da_biet text DEFAULT NULL::text, p_sau text DEFAULT NULL::text)` → text
 - `fn_hh_cau_chuyen_dang(p_ma_cau text, p_ma_bai text, p_ca_ban_sao boolean DEFAULT true)` → jsonb

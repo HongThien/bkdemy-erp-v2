@@ -17,7 +17,7 @@ import {
   getCay, themChuDe, suaChuDe, themChuyenDeVaoChuDe, suaChuyenDe, xoaChuDeTronGoi, xoaChuyenDeKhoiChuDe, xoaNhomTronGoi,
   themNhom, suaNhom, themDangBai, suaDangBai, xoaDangBai, sapXep, chuyenNhom, chuyenDangBai, chuyenO,
   nangDangBai, haNhom, gopChuyenDe, getLyThuyetNhom, getViDuDangBai, getLyThuyetDangBai, lyThuyetNhomApi, viDuDangBaiApi, lyThuyetDangBaiApi,
-  getDangCu, ganDangCu, goDoiUng, goDoiUngTheoDich, getCauChuaGan, ganCau, ganCum, getKhoCau, getKhoCauTag, getKhoCauHinhTag, chuyenCauSangDang, xoaCauKho, getKhoCauHinh, chuyenCauHinhSangBai, xoaCauHinh, themYVaoBai, doiThuTuYCuaBai, suaYCuaBai, layCauDeSua, BDM_NHANH, PHAN_HINH, khuonCuaVung, datMonBdm, layMonBdm, tinhNangBdm, type BdmNhanh, type BdmMon,
+  getDangCu, ganDangCu, goDoiUng, goDoiUngTheoDich, getCauChuaGan, ganCau, ganCum, getKhoCau, getKhoCauTag, getKhoCauHinhTag, chuyenCauSangDang, xoaCauKho, getKhoCauHinh, chuyenCauHinhSangBai, chuyenBaiYHinhSangBai, xoaCauHinh, themYVaoBai, doiThuTuYCuaBai, suaYCuaBai, layCauDeSua, BDM_NHANH, PHAN_HINH, khuonCuaVung, datMonBdm, layMonBdm, tinhNangBdm, type BdmNhanh, type BdmMon,
   type KhoCauRow, type KhoCauLoc,
   type BdmCay, type BdmChuDe, type BdmO, type BdmNhom, type BdmDangBai, type BdmSoMcq, type BdmDangCu, type BdmDangCuRef, type BdmDich, type BdmCauChuaGan,
 } from '../../lib/kho/banDoMoi'
@@ -55,7 +55,7 @@ const HIEN_KHOP_CU = false
 
 // Bản đồ mới → KHO (Thùy 18/10: "chưa thấy đường đi từ bản đồ mới vào kho"): bấm số câu trên thẻ dạng bài / nút 📚 ở nhóm / ⚠ Chưa khớp ở chủ đề
 // ⇒ danh sách câu thật (đề · đáp án · lời giải · cờ duyệt/kho chuẩn/kiểm máy). Cầu nối module-level: màn chỉ có 1 bản, đỡ luồn prop qua 4 tầng.
-type KhoMo = { loai: 'dang_bai' | 'nhom' | 'chua_khop' | 'de_xuat' | 'thieu_dang' | 'dung_sai'; id: string; ten: string; hinh?: { bais: { id: string; ten: string }[] } }   // hinh = kho câu của vùng Hình–Học (bảng hinh_hoc_*): cùng popup, khác hàm
+type KhoMo = { loai: 'dang_bai' | 'nhom' | 'chua_khop' | 'de_xuat' | 'thieu_dang' | 'dung_sai'; id: string; ten: string; hinh?: { bais: { id: string; ten: string }[]; khac?: { id: string; ten: string }[] } }   // hinh = kho câu của vùng Hình–Học (bảng hinh_hoc_*): cùng popup, khác hàm
 let moKho: (m: KhoMo) => void = () => {}
 // KHO TRÊN LỚP (Thùy 22/10): mở từ card / popup dạng bài; số câu giảng · luyện theo dạng bài (đếm ở DB) qua context
 let moLop: (m: { id: string; ten: string }) => void = () => {}
@@ -388,7 +388,7 @@ function BanDoMoi({ khoi, dauMan }: { khoi: string; dauMan?: ReactNode }) {
           <div className="min-w-0 flex-1 overflow-auto">
             {khuon === 'hinh_hoc' ? (
               <KhoHinhHocScreen key={chuDe.id} khoi={khoi} chuDeId={chuDe.id} tenChuDe={chuDe.ten} khoMoi={khoMo === null}
-                onMoKho={(m) => setKhoMo({ ...m, hinh: { bais: m.bais } })} />
+                onMoKho={(m) => setKhoMo({ ...m, hinh: { bais: m.bais, khac: m.khac } })} />
             ) : (
               <HinhLuyenTrongBanDo key={chuDe.id} khoi={khoi} chuDeId={chuDe.id} />
             )}
@@ -1624,6 +1624,7 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
     onDaDoi()
   }
   const [chuyen, setChuyen] = useState<KhoCauRow | null>(null)   // câu đang chọn dạng bài đích
+  const [chuyenBai, setChuyenBai] = useState<string | null>(null)   // bài nhiều ý Hình–Học đang chọn bài học đích (cả bài đi, Thùy 16/12)
   // ✎ Sửa (Thùy 08/11 "kho câu cần cho sửa") — mở đúng màn sửa có sẵn: CauModal (câu thường) · DungSaiModal (Đúng/Sai)
   const [sua, setSua] = useState<{ cau: CauHoi; tbl: string } | null>(null)
   const [dsOpts, setDsOpts] = useState<{ id: string; label: string; sub: string }[]>([])
@@ -1661,6 +1662,17 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
       const kq = mo.hinh ? await chuyenCauHinhSangBai(r.ma_cau, dangBai, true) : await chuyenCauSangDang(r.ma_cau, dangBai, true)
       const roi = (mo.loai === 'dang_bai' && dangBai !== mo.id) || mo.loai === 'de_xuat' || mo.loai === 'thieu_dang' || mo.loai === 'chua_khop'
       xong(r.ma_cau, roi, `Đã chuyển ${kq.so_cau > 1 ? `${kq.so_cau} câu (kèm bản sao)` : 'câu'} sang «${kq.ten}»`)
+    } catch (e) { setLoi(e instanceof Error ? e.message : String(e)) }
+  }
+  // ↪ Chuyển cả bài nhiều ý: mọi ý đi cùng (trigger ghép ép ý mang dạng của bài) ⇒ rời danh sách theo bai_y, vá tại chỗ rồi tải ngầm
+  const doiDangBai = async (baiY: string, maBai: string) => {
+    setChuyenBai(null)
+    try {
+      const kq = await chuyenBaiYHinhSangBai(baiY, maBai)
+      const roi = (mo.loai === 'dang_bai' && maBai !== mo.id) || mo.loai === 'de_xuat' || mo.loai === 'thieu_dang' || mo.loai === 'chua_khop'
+      if (roi) setRows((a) => a.filter((x) => x.bai_y !== baiY))
+      setTb(`Đã chuyển bài ${baiY} (${kq.so_cau} ý${kq.so_ban_sao ? ` + ${kq.so_ban_sao} bản sao` : ''}) sang «${kq.ten}»`); setTimeout(() => setTb(null), 3500)
+      tai(0); onDaDoi()
     } catch (e) { setLoi(e instanceof Error ? e.message : String(e)) }
   }
   const xoa = async (r: KhoCauRow, caBanSao: boolean) => {
@@ -1743,7 +1755,7 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
           {!dang && !loi && rows.length === 0 && <div className="py-10 text-center text-[13px] text-slate-400">{nhanBat.length ? 'Không bài nào có đủ các nhãn đang bật.' : `Không có câu nào${loc !== 'tat_ca' || tagBat ? ' ở bộ lọc này' : ''}.`}</div>}
           {/* Hình–Học bài nhiều ý (Thùy 09/11): các ý CÙNG BÀI đứng liền nhau (DB xếp sẵn) ⇒ gom 1 thẻ kiểu kho Hình–Luyện; câu thường như cũ */}
           {gomBaiY(rows).map((g) => g.length > 1 || g[0].bai_y
-            ? <BaiYKho key={g[0].bai_y + ':' + g[0].ma_cau} ys={g} {...dauThe(g[0])} onXoa={(r, ca) => void xoa(r, ca)} onDuyet={(r, d) => void doiDuyet(r, d)} onSua={(r) => void moSua(r)}
+            ? <BaiYKho key={g[0].bai_y + ':' + g[0].ma_cau} ys={g} {...dauThe(g[0])} onChuyen={mo.hinh && g[0].bai_y ? () => setChuyenBai(g[0].bai_y as string) : undefined} onXoa={(r, ca) => void xoa(r, ca)} onDuyet={(r, d) => void doiDuyet(r, d)} onSua={(r) => void moSua(r)}
               onThemY={async (baiY, cauHoi, daBiet, sau) => { try { await themYVaoBai(baiY, cauHoi, daBiet, sau); setTb('Đã thêm ý mới'); setTimeout(() => setTb(null), 2500); tai(0); onDaDoi(); return true } catch (e) { setLoi(e instanceof Error ? e.message : String(e)); return false } }}
               onDoiThuTu={async (baiY, ds) => { try { await doiThuTuYCuaBai(baiY, ds); tai(0); onDaDoi() } catch (e) { setLoi(e instanceof Error ? e.message : String(e)) } }} />
             : <CauKho key={g[0].ma_cau} r={g[0]} {...dauThe(g[0])} nhom={mo.loai === 'nhom'} onChuyen={mo.loai === 'dung_sai' || g[0].loai_cau === 'dung_sai' ? undefined : () => setChuyen(g[0])} onXoa={(ca) => void xoa(g[0], ca)} onDuyet={(d) => void doiDuyet(g[0], d)} onSua={() => void moSua(g[0])} />)}
@@ -1773,7 +1785,9 @@ function KhoModal({ mo, khoi, cay, onDong, onDaDoi, onDoi }: { mo: KhoMo; khoi: 
       {sua && <div onClick={(e) => e.stopPropagation()}>{sua.cau.loai_cau === 'dung_sai'
         ? <DungSaiModal cau={sua.cau} dangChinhMoi={null} tbl={sua.tbl} dangOpts={dsOpts} onClose={() => setSua(null)} onSaved={() => void daSua(sua.cau.ma_cau, sua.tbl)} />
         : <CauModal editing={sua.cau} cauTbl={sua.tbl} onClose={() => setSua(null)} onSaved={() => void daSua(sua.cau.ma_cau, sua.tbl)} />}</div>}
-      {chuyen && mo.hinh && <div onClick={(e) => e.stopPropagation()}><ChonBaiHinh bais={mo.hinh.bais} onClose={() => setChuyen(null)} onPick={(id) => void doiDang(chuyen, id)} /></div>}
+      {chuyen && mo.hinh && <div onClick={(e) => e.stopPropagation()}><ChonBaiHinh bais={mo.hinh.bais} khac={mo.hinh.khac} hienTai={chuyen.dang_bai_id ?? mo.id} onClose={() => setChuyen(null)} onPick={(id) => void doiDang(chuyen, id)} /></div>}
+      {chuyenBai && mo.hinh && <div onClick={(e) => e.stopPropagation()}><ChonBaiHinh tieuDe={`Chuyển bài ${chuyenBai} (cả ${rows.filter((x) => x.bai_y === chuyenBai).length} ý) sang bài học…`} bais={mo.hinh.bais.filter((b) => !b.id.endsWith('000000'))} khac={mo.hinh.khac}
+        hienTai={rows.find((x) => x.bai_y === chuyenBai)?.dang_bai_id ?? mo.id} onClose={() => setChuyenBai(null)} onPick={(id) => void doiDangBai(chuyenBai, id)} /></div>}
       {chuyen && !mo.hinh && <div onClick={(e) => e.stopPropagation()}>
         {tinhNangBdm().chonQuaCay
           ? <ChonDangBaiTrenCay cay={cay} onClose={() => setChuyen(null)} onPick={(id) => void doiDang(chuyen, id)} />
@@ -1865,7 +1879,7 @@ function gomBaiY(rows: KhoCauRow[]): KhoCauRow[][] {
 // Thẻ BÀI NHIỀU Ý (Hình–Học) — khuôn thẻ kho Hình–Luyện (CayNhanh › Kho bài): mã bài · chuỗi ý a → b → c, hình trái, lời dẫn
 // dải xanh, mỗi ý 1 khung (câu hỏi ý + dòng "Đã biết" nếu có) kèm thao tác của câu ý đó; lời giải từng ý mở khi bấm.
 // Mỗi ý là 1 câu kho thật (mã HHC riêng) ⇒ duyệt / sửa / xoá theo ý; không "chuyển dạng" lẻ 1 ý (ý luôn thuộc bài học của bài).
-function BaiYKho({ ys, tick, nhan, hop, onXoa, onDuyet, onSua, onThemY, onDoiThuTu }: { ys: KhoCauRow[]; tick?: ReactNode; nhan?: ReactNode; hop?: ReactNode; onXoa: (r: KhoCauRow, caBanSao: boolean) => void; onDuyet: (r: KhoCauRow, duyet: boolean) => void; onSua: (r: KhoCauRow) => void
+function BaiYKho({ ys, tick, nhan, hop, onChuyen, onXoa, onDuyet, onSua, onThemY, onDoiThuTu }: { ys: KhoCauRow[]; tick?: ReactNode; nhan?: ReactNode; hop?: ReactNode; onChuyen?: () => void; onXoa: (r: KhoCauRow, caBanSao: boolean) => void; onDuyet: (r: KhoCauRow, duyet: boolean) => void; onSua: (r: KhoCauRow) => void
   onThemY: (baiY: string, cauHoi: string, daBiet: string | null, sau: string | null) => Promise<boolean>; onDoiThuTu: (baiY: string, dsMaCau: string[]) => Promise<void> }) {
   const [moLg, setMoLg] = useState(false)
   const [them, setThem] = useState<{ cauHoi: string; daBiet: string; sau: string } | null>(null)   // form thêm ý; sau = mã câu ý đứng trước ('' = cuối bài)
@@ -1882,6 +1896,8 @@ function BaiYKho({ ys, tick, nhan, hop, onXoa, onDuyet, onSua, onThemY, onDoiThu
         {/* 📓 cả bài (mọi ý) vào Sổ tay bài tập — fn_so_tay_them tự lấy đủ ý theo bai_y */}
         <NutSoTay maCau={dau.ma_cau} />
         <span className="text-[12px] text-slate-500">bài nhiều ý · {ys.length} ý = {ys.length} câu</span>
+        {onChuyen && <button onClick={onChuyen} title="Bài nằm nhầm bài học ⇒ chuyển CẢ BÀI (mọi ý cùng đi) sang bài học khác"
+          className="rounded border border-slate-200 px-1.5 py-0.5 text-[11px] font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700">↪ Chuyển bài học</button>}
         {nhan}
         <span className="ml-auto flex items-center gap-1">
           {ys.map((y, i) => (
@@ -2041,17 +2057,26 @@ function ChonDangBaiTrenCay({ cay, onClose, onPick }: { cay: BdmCay | null; onCl
 }
 
 // Chọn bài học đích khi chuyển câu ở kho Hình–Học (danh sách bài của chủ đề — không có cây 4 tầng như Đại).
-function ChonBaiHinh({ bais, onClose, onPick }: { bais: { id: string; ten: string }[]; onClose: () => void; onPick: (id: string) => void }) {
+// Chọn bài học đích: bài cùng chủ đề trước, rồi bài học ở chủ đề khác cùng khối (nhầm dạng có khi nhầm cả chủ đề — Thùy 16/12); ô lọc theo tên / mã
+function ChonBaiHinh({ bais, khac, hienTai, tieuDe, onClose, onPick }: { bais: { id: string; ten: string }[]; khac?: { id: string; ten: string }[]; hienTai?: string; tieuDe?: string; onClose: () => void; onPick: (id: string) => void }) {
+  const [tim, setTim] = useState('')
+  const t = tim.trim().toLowerCase()
+  const loc = (ds: { id: string; ten: string }[]) => (t ? ds.filter((b) => b.ten.toLowerCase().includes(t) || b.id.toLowerCase().includes(t)) : ds)
+  const nut = (b: { id: string; ten: string }) => (
+    <button key={b.id} disabled={b.id === hienTai} onClick={() => onPick(b.id)} className="flex w-full items-center gap-2 rounded-md border border-slate-200 px-3 py-1.5 text-left text-[13px] hover:border-indigo-300 hover:bg-indigo-50/40 disabled:cursor-default disabled:border-dashed disabled:opacity-50 disabled:hover:bg-transparent">
+      <code className="text-[10.5px] text-slate-400">{b.id}</code><span className="min-w-0 flex-1"><MathText>{b.ten}</MathText></span>{b.id === hienTai && <span className="text-[11px] text-slate-400">đang ở đây</span>}
+    </button>)
+  const a = loc(bais), k = loc(khac ?? [])
   return (
     <div className="fixed inset-0 z-[80] flex items-center justify-center bg-slate-900/40 p-4" onClick={onClose}>
-      <div className="w-[460px] max-w-[94vw] rounded-2xl border border-slate-200 bg-white p-5 shadow-2xl" onClick={(e) => e.stopPropagation()}>
-        <h3 className="mb-3 text-[14px] font-semibold text-slate-900">Chuyển câu sang bài học…</h3>
+      <div className="w-[500px] max-w-[94vw] rounded-2xl border border-slate-200 bg-white p-5 shadow-2xl" onClick={(e) => e.stopPropagation()}>
+        <h3 className="mb-2 text-[14px] font-semibold text-slate-900">{tieuDe ?? 'Chuyển câu sang bài học…'}</h3>
+        <input autoFocus value={tim} onChange={(e) => setTim(e.target.value)} placeholder="Lọc theo tên hoặc mã bài học…" className={`${inp} mb-2 w-full text-[13px]`} />
         <div className="max-h-[60vh] space-y-1 overflow-y-auto">
-          {bais.map((b) => (
-            <button key={b.id} onClick={() => onPick(b.id)} className="flex w-full items-center gap-2 rounded-md border border-slate-200 px-3 py-1.5 text-left text-[13px] hover:border-indigo-300 hover:bg-indigo-50/40">
-              <code className="text-[10.5px] text-slate-400">{b.id}</code><span className="min-w-0 flex-1"><MathText>{b.ten}</MathText></span>
-            </button>
-          ))}
+          {a.map(nut)}
+          {k.length > 0 && <div className="pt-2 pb-0.5 text-[11.5px] font-semibold uppercase tracking-wide text-slate-400">Chủ đề khác cùng khối</div>}
+          {k.map(nut)}
+          {!a.length && !k.length && <div className="py-4 text-center text-[12.5px] text-slate-400">Không bài học nào khớp.</div>}
         </div>
         <div className="mt-3 text-right"><button onClick={onClose} className="rounded-md px-3 py-1 text-[13px] text-slate-500 hover:bg-slate-100">Huỷ</button></div>
       </div>
