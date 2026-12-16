@@ -19,6 +19,8 @@ export const keo = (a, b, t) => [b[0] + (b[0] - a[0]) * t, b[1] + (b[1] - a[1]) 
 export const vuongGoc = (p, q, r) => Math.abs((p[0] - q[0]) * (r[0] - q[0]) + (p[1] - q[1]) * (r[1] - q[1])) < 1e-9   // góc pqr vuông?
 export const thangHang = (p, q, r) => Math.abs((q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])) < 1e-9
 export const kiem = (dung, loi) => { if (!dung) throw new Error('Hình sai dữ kiện: ' + loi) }
+// Bốn điểm biên của đường tròn tâm o bán kính r — đưa vào `them` của ve() để khung hình chứa trọn đường tròn (thêm 16/12, sổ tay Hình 9 HK2).
+export const vien = (o, r) => [[o[0] - r, o[1]], [o[0] + r, o[1]], [o[0], o[1] - r], [o[0], o[1] + r]]
 
 // Bộ vẽ theo toạ độ toán. P = { tên: [x, y] }; them = điểm không tên cần nằm trong khung. Hình tự co vừa khung rong × cao (đơn vị vẽ).
 export function ve(P, { rong = 290, cao = 290, le = 24, them = [] } = {}) {
@@ -44,6 +46,11 @@ export function ve(P, { rong = 290, cao = 290, le = 24, them = [] } = {}) {
       h.doan([m[0] - (u[0] - v[0]) * k, m[1] - (u[1] - v[1]) * k], [m[0] + (u[0] - v[0]) * k, m[1] + (u[1] - v[1]) * k], { mau, day: 1.3 })
       return b
     },
+    // Đường tròn tâm o bán kính r (toạ độ toán) · cung từ góc a0 đến a1 (độ, ngược chiều kim đồng hồ, 0 = phải) — thêm 16/12. Là vật cản cho tên điểm.
+    tron(o, r, o2 = {}) { h.duongTron(T(o), r * s, { day: 1.6, ...o2 }); return b },
+    cung(o, r, a0, a1, o2 = {}) { h.cung(T(o), r * s, -a1 * Math.PI / 180, -a0 * Math.PI / 180, { day: 1.6, ...o2 }); return b },
+    // Đường tròn nét đứt đỏ — đường tròn kẻ thêm trong lời giải (đường tròn qua bốn điểm vừa chứng minh…).
+    tronNet(o, r) { h.duongTron(T(o), r * s, { mau: DO, dut: true, day: 1.4 }); return b },
     daGiac(ds, o = {}) { ds.forEach((p, i) => b.dam(p, ds[(i + 1) % ds.length], o)); return b },
     // Dấu góc vuông tại p giữa hai hướng p→q1, p→q2.
     vuong(p, q1, q2, mau = XANH, k = 7) {

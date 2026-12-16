@@ -265,7 +265,8 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
     const daCoBuoc = than.every((l) => /^Bước\s*\d+\s*:/.test(l))
     ra(`<div class="khoi pp"><span class="tag">${nhan}</span><ol${daCoBuoc ? ' class="co-buoc"' : ''}>${than.map((l) => `<li>${daCoBuoc ? esc(l).replace(/^(Bước\s*\d+\s*:)/, '<b>$1</b>') : esc(l)}</li>`).join('')}</ol></div>`)
   } else if (cls === 'vd') {
-    soVd++
+    // `##VD <nhãn>` (thêm 16/12, sổ tay Hình 9 HK2 — phần Bổ đề): khung có nhãn riêng (vd "Chứng minh"), KHÔNG đếm làm Câu. `##VD` trơn như cũ.
+    if (!tieuDe) soVd++
     const i = than.findIndex((l) => /^Bài giải:/.test(l))
     if (i < 0) thieuThe.push('Ví dụ thiếu "Bài giải": ' + than[0].slice(0, 50))
     const de = i < 0 ? than : than.slice(0, i), giai = i < 0 ? [] : than.slice(i + 1)
@@ -277,7 +278,7 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
     const dai = Math.max(0, ...pa.map((l) => doDaiDong(l)))
     if (pa.length) coPa = true
     const luoiPa = pa.length ? `<div class="pa c${dai <= 18 ? 4 : dai <= 38 ? 2 : 1}">${pa.map((l) => `<p><b>${l[0]}.</b> ${esc(l.slice(3))}</p>`).join('')}</div>` : ''
-    html += `<div class="cau"><div class="khoi vd"><span class="tag">Câu ${soVd}</span>${deChu.map(dongDe).join('')}${anhRongCho ?? ''}${luoiPa}</div>`
+    html += `<div class="cau"><div class="khoi vd"><span class="tag">${tieuDe ? esc(tieuDe) : `Câu ${soVd}`}</span>${deChu.map(dongDe).join('')}${anhRongCho ?? ''}${luoiPa}</div>`
     anhRongCho = null
     // Thùy 06/12: bỏ chữ "Bài giải:" cho đỡ tốn dòng — lời giải đi ngay dưới khung câu.
     raGiai(`<div class="loi-giai">${dungLoiGiai(giai)}</div>`)
