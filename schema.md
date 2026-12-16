@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-643 bảng · 44 view · 0 enum · 541 trigger · 2256 function
+644 bảng · 44 view · 0 enum · 541 trigger · 2258 function
 
 ## _app_secrets
 
@@ -5284,7 +5284,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→huy_hieu.mon |  |
+| mon | text |  |  | PK FK→thanh_tuu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -6372,6 +6372,16 @@ END |  |  |
 | nhom | jsonb |  |  |  |  |
 | tinh_at | timestamp with time zone |  | now() |  |  |
 
+## mtt_gui_ph
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| tuan | date |  |  | PK |  |
+| mon | text |  |  | PK |  |
+| hoc_sinh_id | uuid |  |  | PK FK→hoc_sinh.id |  |
+| gui_boi | uuid |  |  | FK→nhan_su.id |  |
+| gui_at | timestamp with time zone |  | now() |  |  |
+
 ## mtt_ke_hoach
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
@@ -7356,8 +7366,8 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
-| mon | text |  |  | FK→sotay_ct_hinh.mon |  |
-| khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
+| mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
+| khoi | text |  |  | FK→sotay_ct_hinh.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
 | ten | text |  |  |  |  |
@@ -14296,6 +14306,8 @@ WITH luot AS (
 - `fn_mtt_cua_toi(p_mon text, p_tuan date DEFAULT NULL::date)` → jsonb
 - `fn_mtt_dang_tinh_trang(p_hs uuid, p_mon text, p_ma text[])` → jsonb
 - `fn_mtt_ds_lop(p_lop uuid, p_tuan date DEFAULT NULL::date)` → jsonb
+- `fn_mtt_gui_ph_danh_dau(p_hs uuid, p_mon text, p_tuan date, p_gui boolean)` → jsonb
+- `fn_mtt_gui_ph_ds(p_lop uuid, p_tuan date)` → jsonb
 - `fn_mtt_hs(p_hs uuid, p_mon text, p_tuan date DEFAULT NULL::date)` → jsonb
 - `fn_mtt_top(p_mon text, p_tuan date DEFAULT NULL::date)` → jsonb
 - `fn_mtt_trung_tam(p_mon text, p_khoi text, p_tuan date DEFAULT NULL::date)` → jsonb
@@ -15243,6 +15255,7 @@ WITH luot AS (
 | may_man_hs_luot | may_man_hs_luot_exp_check | `CHECK ((exp >= 0))` |
 | may_man_luot | may_man_luot_tien_check | `CHECK ((tien >= 0))` |
 | mtt_cong_bo_lai | mtt_cong_bo_lai_ly_do_check | `CHECK ((btrim(ly_do) <> ''::text))` |
+| mtt_gui_ph | mtt_gui_ph_tuan_thu_hai | `CHECK ((tuan = (date_trunc('week'::text, (tuan)::timestamp with time zone))::date))` |
 | muc_nang_luc | muc_nang_luc_muc_check | `CHECK (((muc >= 1) AND (muc <= 3)))` |
 | nhan_su_nhac_viec | nhan_su_nhac_viec_noi_dung_check | `CHECK (((length(btrim(noi_dung)) >= 1) AND (length(btrim(noi_dung)) <= 200)))` |
 | nhan_su_order | nhan_su_order_check | `CHECK ((nguoi_dat_id <> nguoi_nhan_id))` |

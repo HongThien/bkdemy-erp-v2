@@ -22,6 +22,8 @@ import DashTa from './DashTa'
 import GopY from './GopY'
 import CaBoTroTA, { demNoBoTro } from './CaBoTroTA'
 import SauGioNhapTA from './SauGioNhapTA'
+import GuiKetQuaTuanTA from './GuiKetQuaTuanTA' // 16/12: gửi PH ảnh kết quả tuần qua Zalo
+import { congNgay as congNgayMtt, dauTuanNay, ngayNgan } from '../../lib/mucTieuTuan'
 import CaOnThiTA from './CaOnThiTA' // 23/10: bổ trợ ôn thi — TA điểm danh + báo động, không mở ca/app HS
 import CaHinhTA from './CaHinhTA' // 17/10: thay hộp 'Hình yếu theo mô hình' (HinhYeuTA.tsx giữ nguyên, chỉ không render)
 import { viecBoTroCuaToi, caBuCuaToi, caDuoiCuaToi, btvnBuCuaToi, xuLyCaHetHan, type ViecCaBoTro, type ViecRetest, type CaBu, type BtvnBu } from '../../lib/botro_yeu_ca'
@@ -44,7 +46,7 @@ const TA_MO_TA_NHAC = 'nhớ kiểm tra & chấm hết ET/BTVN/bài trên lớp 
 
 type NvKey = 'ingame' | 'et' | 'btvn'
 // 'botro' = ca bổ trợ yếu (PLAN-botro-yeu-ca.md) — nghiệp vụ thứ 4, dữ liệu riêng (fn_btyeu_viec_cua_toi), không qua getMyTasks.
-type TabKey = 'home' | NvKey | 'dash' | 'botro' | 'cong' | 'saugio'   // 'saugio' = nhập Đ/C/S bổ trợ sau giờ (Thùy 11/11)   // 'cong' = Chấm công (CongTA, Thùy 14/10)
+type TabKey = 'home' | NvKey | 'dash' | 'botro' | 'cong' | 'saugio' | 'guikq'   // 'guikq' = gửi PH kết quả tuần (Thùy 16/12)   // 'saugio' = nhập Đ/C/S bổ trợ sau giờ (Thùy 11/11)   // 'cong' = Chấm công (CongTA, Thùy 14/10)
 type ViecBoTro = { ca: ViecCaBoTro[]; retest: ViecRetest[] }
 const A = (n: string) => `/bk-ui/${n}.png`
 // icon PNG + màu pastel/accent theo nghiệp vụ (bộ icon CEO 07/09; màu hex inline — không ghép class Tailwind động)
@@ -169,7 +171,8 @@ export default function TaHome({ profile, quyen, onAvatarChanged }: { profile: M
         {tab === 'botro' && <><CaBoTroTA viec={boTro} onDoi={taiBoTro} /><CaHinhTA /><CaOnThiTA /></>}
         {tab === 'cong' && <CongTA nsId={profile.nhanSu.id} onBack={() => setTab('home')} onDoi={taiCong} />}
         {tab === 'saugio' && <SauGioNhapTA onBack={() => setTab('home')} onDoi={taiBoTro} />}
-        {tab !== 'home' && tab !== 'dash' && tab !== 'botro' && tab !== 'cong' && tab !== 'saugio' && <ViecTab key={tab} nv={nvOf(tab)} tasks={tasks.filter((t) => belongsToNv(t, tab))} nopCount={nopCount} xongHet={xongHet} onXemCuHon={xemCuHon} now={now} homNay={homNay} onOpen={setView}
+        {tab === 'guikq' && <GuiKetQuaTuanTA onBack={() => setTab('home')} />}
+        {tab !== 'home' && tab !== 'dash' && tab !== 'botro' && tab !== 'cong' && tab !== 'saugio' && tab !== 'guikq' && <ViecTab key={tab} nv={nvOf(tab)} tasks={tasks.filter((t) => belongsToNv(t, tab))} nopCount={nopCount} xongHet={xongHet} onXemCuHon={xemCuHon} now={now} homNay={homNay} onOpen={setView}
           dauDs={tab === 'btvn' ? <>{tuDongBat && <NutChamTuDong onClick={() => setMoTuDong(true)} />}<DsBtvnBu ds={btvnBu} homNay={homNay} onMo={setMoBtvnBu} /></> : null} soThem={tab === 'btvn' ? noBtvnBu : 0} />}
       </div>
 
@@ -288,6 +291,7 @@ function TrangChu({ profile, homNay, loading, coQuyen, tasks, canLam, noCua, now
 
         {/* BOX DASHBOARD THÁNG — 1 cái riêng đứng cùng các nghiệp vụ (CEO 31/08) */}
         {!loading && coQuyen && <BoxDashThang d={dashTom} onGo={() => onGo('dash')} />}
+        {!loading && coQuyen && <BoxGuiKq onGo={() => onGo('guikq')} />}
         {!loading && coQuyen && <BoxSauGio v={boTro} homNay={homNay} onGo={() => onGo('saugio')} />}
         {!loading && coQuyen && <BoxBoTro v={boTro} homNay={homNay} onGo={() => onGo('botro')} />}
         {!loading && coQuyen && <BoxBu ca={caBu} homNay={homNay} onOpen={onOpenBuoi} />}
@@ -351,6 +355,23 @@ function BoxChamCong({ cong, onGo }: { cong: { dong: DongCong[]; goiY: GoiY[] } 
           {chuaGhi > 0 && <p className="text-[12px] font-bold text-[#C27A00]">{chuaGhi} việc theo lịch chưa ghi công</p>}
         </div>
         <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#1E9E5A] text-[15px] font-bold text-white">›</span>
+      </div>
+    </button>
+  )
+}
+
+// Ô GỬI KẾT QUẢ TUẦN (Thùy 16/12): sáng thứ Hai máy chốt sổ tuần trước ⇒ TA copy ảnh từng em gửi Zalo phụ huynh.
+function BoxGuiKq({ onGo }: { onGo: () => void }) {
+  const t = congNgayMtt(dauTuanNay(), -7)
+  return (
+    <button onClick={onGo} className="rounded-[22px] p-3 text-left active:scale-[.99]" style={{ background: '#E3EEFF' }}>
+      <div className="flex items-center gap-2.5">
+        <span className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/80"><img src={A('pr_btvn')} alt="" className="h-10 w-10 object-contain" draggable={false} /></span>
+        <div className="min-w-0 flex-1 leading-tight">
+          <p className="font-bubble text-[17px] font-extrabold text-[#16224D]">Gửi kết quả tuần</p>
+          <p className="text-[12.5px] text-[#63709A]">Tuần {ngayNgan(t)} – {ngayNgan(congNgayMtt(t, 6))} · copy ảnh gửi Zalo phụ huynh</p>
+        </div>
+        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#2F73F6] text-[15px] font-bold text-white">›</span>
       </div>
     </button>
   )

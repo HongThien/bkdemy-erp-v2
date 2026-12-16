@@ -195,3 +195,22 @@ export function nhanChenh(p: number | null, d: number | null): { chu: string; hu
   if (d == null) return null   // Thùy 17/11 tối: bỏ chữ "mới đo"
   return d > 0 ? { chu: `▲ ${d}`, huong: 'len' } : d < 0 ? { chu: `▼ ${-d}`, huong: 'xuong' } : { chu: '= 0', huong: 'ngang' }
 }
+
+// ── GỬI KẾT QUẢ TUẦN CHO PHỤ HUYNH (app TA, Thùy 16/12; mig 202612161644) ─────
+// TA xuất tờ tổng kết tuần đã chốt của từng em thành 1 ảnh → copy / chia sẻ Zalo. DB chỉ giữ DẤU đã gửi (mtt_gui_ph).
+export type MttGuiEm = {
+  id: string; ten: string; co_to: boolean; tien_do: number | null; viec_xong: number | null; viec_tong: number | null
+  hang: number | null; so_hs: number | null; gui_at: string | null; gui_boi: string | null
+}
+export type MttGuiLop = { tuan: string; den_ngay: string; mon: string; ten_lop: string; chot: boolean; em: MttGuiEm[] }
+export async function mttGuiPhDs(lopId: string, tuan: string): Promise<MttGuiLop> {
+  const { data, error } = await supabase.rpc('fn_mtt_gui_ph_ds', { p_lop: lopId, p_tuan: tuan })
+  if (error) throw error
+  return data as MttGuiLop
+}
+// đánh dấu (gui=true) / bỏ dấu (gui=false) — trả dấu hiện tại để vá tại chỗ (null = chưa gửi)
+export async function mttGuiPhDanhDau(hsId: string, mon: string, tuan: string, gui: boolean): Promise<{ gui_at: string; gui_boi: string } | null> {
+  const { data, error } = await supabase.rpc('fn_mtt_gui_ph_danh_dau', { p_hs: hsId, p_mon: mon, p_tuan: tuan, p_gui: gui })
+  if (error) throw error
+  return (data ?? null) as { gui_at: string; gui_boi: string } | null
+}
