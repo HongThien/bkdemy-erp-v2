@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-642 bảng · 44 view · 0 enum · 535 trigger · 2251 function
+643 bảng · 44 view · 0 enum · 540 trigger · 2255 function
 
 ## _app_secrets
 
@@ -2072,6 +2072,12 @@
 | nguon_loai | text |  |  |  | `kho_cu` · `tai_lieu` · `de_thi` |
 | muc_cau | smallint | Y |  |  |  |
 | kho | text |  | 'dai'::text |  |  |
+| bai_y | text | Y |  | FK→kho_bai_y.ma_bai_y |  |
+| nhan_y | text | Y |  |  |  |
+| cau_hoi_y | text | Y |  |  |  |
+| da_biet | text | Y |  |  |  |
+| gia_thiet_them | text | Y |  |  |  |
+| ket_qua | text | Y |  |  |  |
 
 ## dai_cau_hoi_clone_cho_duyet
 
@@ -5277,7 +5283,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→thanh_tuu.mon |  |
+| mon | text |  |  | PK FK→huy_hieu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -5321,6 +5327,22 @@ END |  |  |
 | ngoai_bk | boolean |  | false |  |  |
 | khop_luc | timestamp with time zone | Y |  |  |  |
 | khop_boi | uuid | Y |  | FK→nhan_su.id |  |
+
+## kho_bai_y
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| ma_bai_y | text |  | ('KBY'::text \|\| lpad((nextval('kho_bai_y_seq'::regclass))::text, 6, '0'::text)) | PK |  |
+| kho | text |  |  |  |  |
+| mon | text |  |  |  |  |
+| loi_dan | text |  |  |  |  |
+| anh_de | text | Y |  |  |  |
+| ma_cau_goc | text | Y |  |  |  |
+| thu_tu | integer |  | 0 |  |  |
+| xoa_at | timestamp with time zone | Y |  |  |  |
+| created_by | uuid | Y |  |  |  |
+| created_at | timestamp with time zone |  | now() |  |  |
+| updated_at | timestamp with time zone |  | now() |  |  |
 
 ## kho_cau_chuyen_kho
 
@@ -7333,7 +7355,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
-| mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
+| mon | text |  |  | FK→sotay_ct_hinh.mon |  |
 | khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
@@ -12177,12 +12199,15 @@ WITH luot AS (
 | dai_cau_hoi | dai_cau_hoi_thu_hoi_dien | AFTER | UPDATE | dai_cau_form_dien_thu_hoi |
 | dai_cau_hoi | dai_cau_hoi_thu_hoi_form_tn | AFTER | UPDATE | _trg_thu_hoi_form_tn |
 | dai_cau_hoi | kho_cau_dang_cau | AFTER | INSERT/DELETE/UPDATE | _trg_kho_cau_dang_cau |
+| dai_cau_hoi | trg_a_kho_y_ghep | BEFORE | INSERT/UPDATE | _trg_kho_y_ghep |
 | dai_cau_hoi | trg_bdm_cay_ban | AFTER | INSERT/DELETE/UPDATE | _trg_bdm_cay_ban |
 | dai_cau_hoi | trg_chan_duyet_dang_cho | BEFORE | INSERT/UPDATE | _trg_chan_duyet_dang_cho |
 | dai_cau_hoi | trg_chan_xoa_cau_dang_dung | BEFORE | DELETE | _kho_chan_xoa_cau_dang_dung |
 | dai_cau_hoi | trg_dai_cau_nguon_loai | BEFORE | INSERT | _trg_dai_cau_nguon_loai |
 | dai_cau_hoi | trg_de_thi_dien_dang | AFTER | UPDATE | _trg_de_thi_dien_dang |
 | dai_cau_hoi | trg_kho_cau_duyet_nguon | BEFORE | INSERT/UPDATE | _kho_cau_duyet_nguon |
+| dai_cau_hoi | trg_kho_y_lan_y_khac_ins | AFTER | INSERT | _trg_kho_y_lan_y_khac |
+| dai_cau_hoi | trg_kho_y_lan_y_khac_upd | AFTER | UPDATE | _trg_kho_y_lan_y_khac |
 | dai_cau_hoi | trg_log_doi_dang | AFTER | UPDATE | _trg_log_doi_dang |
 | dai_cau_hoi | trg_log_kho_cau_dai | AFTER | DELETE/UPDATE | log_kho_cau |
 | dai_cau_hoi | trg_log_kho_sua | AFTER | UPDATE | _trg_log_kho_sua |
@@ -12366,6 +12391,8 @@ WITH luot AS (
 | hs_moi_tick | hs_moi_tick_log_trg | AFTER | INSERT/DELETE | _hs_moi_tick_log |
 | hs_nhan_vat_chinh | hs_nhan_vat_chinh_log_trg | AFTER | INSERT/UPDATE | _hs_nhan_vat_chinh_ghi_log |
 | hsta_chot | trg_hsta_chot_log | AFTER | INSERT/DELETE/UPDATE | _hsta_chot_ghi_log |
+| kho_bai_y | trg_kho_bai_y_lan | AFTER | UPDATE | _trg_kho_bai_y_lan |
+| kho_bai_y | trg_kho_bai_y_moc | BEFORE | UPDATE | _trg_hh_bai_y_moc |
 | kho_doi_dang_log | trg_kho_doi_dang_log_dong_bo_btyeu | AFTER | INSERT | _trg_btyeu_dong_bo_dang_ban_do |
 | kho_nhan_xet_xu_ly | trg_bao_sai_dong_theo_nhan_xet | AFTER | INSERT | _bao_sai_dong_theo_nhan_xet |
 | khtn_ban_do | trg_khtn_ban_do_sync_ca_test_cau | AFTER | UPDATE | tg_ban_do_sync_ca_test_cau |
@@ -12969,6 +12996,7 @@ WITH luot AS (
 - `_kho_test_mon(p_kho text)` → text
 - `_kho_test_roi(p_cap jsonb)` → integer
 - `_kho_toan_goc(p_ma text, p_la_goc boolean)` → text
+- `_kho_y_bang(p_kho text)` → text
 - `_khoi_nguoi_theo_doi(p_mon text, p_khoi text, p_ta uuid)` → TABLE(nhan_su_id uuid)
 - `_khoi_quan_ly()` → TABLE(mon text, khoi text, nhan_su_id uuid, cap text, vi_tri_id uuid)
 - `_khoi_so(p_khoi text)` → integer
@@ -13321,12 +13349,15 @@ WITH luot AS (
 - `_trg_hh_dv_bu()` → trigger
 - `_trg_hh_y_ghep()` → trigger
 - `_trg_hh_y_lan_y_khac()` → trigger
+- `_trg_kho_bai_y_lan()` → trigger
 - `_trg_kho_cau_dang()` → trigger
 - `_trg_kho_cau_dang_cau()` → trigger
 - `_trg_kho_cau_khuon_log()` → trigger
 - `_trg_kho_test_roi_cau()` → trigger
 - `_trg_kho_test_roi_hinh()` → trigger
 - `_trg_kho_test_roi_ma_de()` → trigger
+- `_trg_kho_y_ghep()` → trigger
+- `_trg_kho_y_lan_y_khac()` → trigger
 - `_trg_log_doi_dang()` → trigger
 - `_trg_log_kho_sua()` → trigger
 - `_trg_nhan_su_chan_ghi()` → trigger
@@ -14941,6 +14972,7 @@ WITH luot AS (
 | dai_bdm_tu_choi | dai_bdm_tu_choi_ly_do_check | `CHECK ((btrim(ly_do) <> ''::text))` |
 | dai_cau_form_tn | dai_cau_form_tn_kho_chk | `CHECK ((kho = 'dai'::text))` |
 | dai_cau_hoi | dai_cau_hoi_kho_chk | `CHECK ((kho = 'dai'::text))` |
+| dai_cau_hoi | dai_cau_hoi_y_du_bo | `CHECK ((((bai_y IS NULL) = (nhan_y IS NULL)) AND ((bai_y IS NULL) = (cau_hoi_y IS NULL))))` |
 | dai_cau_hoi_yeu_cau_giai | dai_cau_hoi_yeu_cau_giai_kho_chk | `CHECK ((kho = 'dai'::text))` |
 | dai_cau_khuon | dai_cau_khuon_khuon_check | `CHECK ((khuon ~ '^[A-Za-z0-9_]{2,40}$'::text))` |
 | dai_cau_lop | dai_cau_lop_noi_dung_check | `CHECK ((btrim(noi_dung) <> ''::text))` |
@@ -15124,6 +15156,8 @@ WITH luot AS (
 | hsta_ghi_them | hsta_ghi_them_noi_dung_check | `CHECK ((btrim(noi_dung) <> ''::text))` |
 | hsta_ghi_them | hsta_ghi_them_so_gio_check | `CHECK ((so_gio > (0)::numeric))` |
 | huy_hieu_thang_sao | huy_hieu_thang_sao_sao_check | `CHECK (((sao >= 1) AND (sao <= 5)))` |
+| kho_bai_y | kho_bai_y_kho_check | `CHECK ((kho = 'dai'::text))` |
+| kho_bai_y | kho_bai_y_mon_check | `CHECK ((btrim(mon) <> ''::text))` |
 | kho_cau_chuyen_kho | kho_cau_chuyen_kho_check | `CHECK ((kho_cu <> kho_moi))` |
 | kho_cau_chuyen_kho | kho_cau_chuyen_kho_mon_check | `CHECK ((mon <> ''::text))` |
 | kho_cau_tag | kho_cau_tag_ma_check | `CHECK ((btrim(ma) <> ''::text))` |
