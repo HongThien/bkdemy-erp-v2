@@ -84707,3 +84707,9 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 
 - `spec-builder.md` §9 thêm mục **LUẬT KHỐI NGUYÊN TỬ**: khối `break-inside:avoid` chỉ chứa phần ngắn có giới hạn, không chứa lời giải GV / dòng kẻ · vì sao (ca Ôn thi nước rút Buổi 2: 35 → 26 trang) · cách làm (`dau` / `duoi`) · lưới an toàn `timKhoiQuaCao` + `KHOI_NT_SEL` · chỗ còn hở (băng nhiều cột, ET / MT / đề thi chưa gắn lưới) · lệnh kiểm.
 - Chưa làm: dựng lại link PDF lưu sẵn của giáo trình (luật §9 "đổi khuôn in ⇒ dựng lại link cả loại") — chờ lệnh.
+
+## 2026-12-16 (tối, tiếp 2) — Spec riêng cho dựng & in tài liệu (Thùy: "có spec riêng về quy tắc dựng tài liệu chưa, chưa có thì làm")
+
+- Chưa có spec riêng: luật in nằm rải ở `spec-builder` §9, `spec-bo-tro` §7.2, `spec-luyen-de` §6.5, `spec-ban-do-toan` §8.3, `spec-so-tay-kien-thuc` §5 và ~40 chú thích ⭐ trong các màn `*PrintView`.
+- Lập **`spec-in-tai-lieu.md`** (bản GOM, không thêm luật mới): §0 spec nào giữ gì · §1 danh mục bản in (màn, bộ máy) · §2 bộ máy paged.js + thứ tự một lượt dựng · §3 luật ngắt trang (khối nguyên tử, Fragment, overflow, cột, câu chảy, tiêu đề, lý thuyết, ngắt cố ý, trang tự viết) · §4 hậu kỳ tự chữa (4 lưới, thứ tự, ngân sách) · §5 luật từng loại tài liệu · §6 link PDF · §7 cách kiểm · §8 danh mục 17 lỗi in đã trả giá · §9 còn hở.
+- `spec-builder` §9: chuyển luật in sang spec mới, chỉ giữ bảng màn in + nút Kho tài liệu + một dòng trỏ (tránh hai bản luật). Trỏ thêm từ `spec-bo-tro` §7.2, `SPEC-INDEX`, CLAUDE.md §7.
