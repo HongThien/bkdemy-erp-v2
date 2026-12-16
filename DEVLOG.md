@@ -84666,3 +84666,7 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sửa (`src/screens/hocsinh/HocSinhApp.tsx`, chỉ client):** nhớ đáp án mới nhất (`ansRef`) + đáp án đã lưu thành công (`daLuuRef`); `doNop` (cả tự nộp khi hết giờ) chờ mọi lượt lưu đang chạy, lưu lại câu nào trên máy khác DB, lưu không được thì KHÔNG nộp và báo lỗi. Ô gõ chữ cũng cập nhật `ansRef`. `tsc` sạch; `check:style-hs` rớt sẵn (71 màu gõ tay > mốc 67, phần sửa thêm 0 màu). CHƯA thử trên app thật (khó tái hiện đua lưu trên preview), CHƯA deploy.
 - **Câu 5 (cấp số cộng, `T1110000004362`, BTVN, chấm từng câu):** DB ghi em chọn D (chỉ số 3), chấm lúc bấm Xác nhận 21:30 — khớp ảnh (ô D tô đỏ). Đáp án kho B đúng; 7 lượt khác chọn B đều được chấm đúng. Không thấy lỗi chấm ở câu này.
 - **Ca cũ cùng dấu hiệu (chỉ đếm, chưa sửa):** trả lời ngắn chấm sai, đáp án lưu là phần đầu của đáp án đúng, giờ lưu = giờ nộp: ET 4 · thi thử 3 · test bổ trợ 1 (15/10 → 14/12). Không biết em định nhập gì ⇒ không tự chấm lại.
+
+## 2026-12-16 — Chấm lại câu 11 bài ET `1ea2efb9…` (Thùy: "Sửa, chấm lại")
+
+- Một UPDATE trong giao dịch, có điều kiện dòng còn đúng như đã đo (`dap_an_hs = "4"`, `wrong`): `bai_lam_cau` `da702df3…` ⇒ `dap_an_hs` "43,3", `correct`, điểm 1, `cham_boi = manual`. Bằng chứng em nhập 43,3: ảnh màn hình Thùy gửi. Bài giờ 9/11 câu đúng (trước 8/11). Trigger đánh dấu bẩn mastery tự chạy theo lượt sửa. 7 ca cũ khác cùng dấu hiệu KHÔNG sửa (không có bằng chứng em nhập gì).
