@@ -213,6 +213,7 @@ Vậy $ES\cdot JH=EH\cdot JS$ (đpcm).               ← kết luận của ý, 
 
 - **ĐỀ giữ cấu trúc gốc** (Thùy 13/10): Bài 2 có 4 ý a–d thì trong đề vẫn hiện một Bài 2 đủ 4 ý.
 - **KHO Đại**: chỉ tách bài **"Tính / thực hiện phép tính"** và **"Tìm $x$"** nhiều ý — mỗi ý một câu. Bài toán lời văn giữ chung một câu, Phần 2 ghi a) b).
+- **KHO Đại — bài nhiều ý CHUNG lời dẫn, ý sau dùng ý trước (Thùy chốt 16/12 "làm theo khuôn Hình"; ĐANG THỬ trên 14 bài mẫu Rút gọn K9 — `kho-rules/dai/lo/k9-tach-y-rut-gon/THIET-KE.md`, chưa mở cho lô nhập):** tách theo mô hình **bài – ý** như kho Hình: bài `kho_bai_y` (lời dẫn giữ nguyên) + mỗi ý một câu (`bai_y` · `nhan_y` · `cau_hoi_y` · `da_biet` · **`ket_qua`**), lời giải ý = đoạn a) / b)… của lời giải, **mỗi ý đề xuất dạng riêng**. Đề của ý = lời dẫn + giả thiết và "Biết <kết quả>." của MỌI ý trước + câu hỏi ý. Câu cả bài cũ giữ nguyên (mã, gán dạng, điểm). Lô nhập MỚI vẫn theo hai dòng trên cho tới khi Thùy mở rộng.
 - **KHO Hình**: theo mô hình **bài – ý** (Thùy 09/11): bài giữ nguyên, ý là dòng con; hình đề gắn vào BÀI. Chi tiết: Phần B mục Hình.
 - **Đúng/Sai đủ 4 ý a–d**; mỗi ý có đáp án và lời giải riêng.
 - Đáp số là một số vừa 4 ô ⇒ `tra_loi_ngan` — **áp cả khi câu nằm ở phần tự luận của đề** (thống nhất 15/11; trước đó K10 và K11 làm lệch nhau).
@@ -1816,7 +1817,7 @@ Mỗi trạm soạn Hình nhận ≤ 6 câu. Lời giao trạm vẽ phải ghi t
 - **Không dấu $\Leftrightarrow$** nối chuỗi biến đổi; $\Rightarrow$ được dùng.
 - **Không "tập nghiệm $S=\{…\}$", không kí hiệu khoảng** — kết luận bằng lời: "Vậy phương trình đã cho có nghiệm là $x=…$" · "Vậy hệ phương trình đã cho có nghiệm duy nhất là $(x;y)=(…;…)$" · "Vậy nghiệm của bất phương trình là $x>…$".
 - Trắc nghiệm: Phần 2 = phép tính / lập luận ngắn nhất, dòng cuối `Chọn B.` (trùng `dap_an`).
-- Tách ý (§A7, §A7) — danh sách đầy đủ cho K9: bài "Giải phương trình / hệ / bất phương trình", "Tính", "Rút gọn", "Tìm $x$", "Trục căn thức", "So sánh" có nhiều ý **độc lập** ⇒ mỗi ý một câu (đề = câu dẫn viết lại cho số ít + đúng ý đó; nhãn `Bài 1a`). Bài lời văn, cực trị, chung dữ kiện, ý sau dùng ý trước (a) rút gọn $P$; b) tìm $x$ để $P=…$) ⇒ một câu, Phần 2 ghi a) b). "Bài" chỉ là vỏ gom hai bài toán khác hẳn (1) 2) dữ kiện riêng) ⇒ `Bài 4.1`, `Bài 4.2`.
+- Tách ý (§A7, §A7) — danh sách đầy đủ cho K9: bài "Giải phương trình / hệ / bất phương trình", "Tính", "Rút gọn", "Tìm $x$", "Trục căn thức", "So sánh" có nhiều ý **độc lập** ⇒ mỗi ý một câu (đề = câu dẫn viết lại cho số ít + đúng ý đó; nhãn `Bài 1a`). Bài lời văn, cực trị, chung dữ kiện, ý sau dùng ý trước (a) rút gọn $P$; b) tìm $x$ để $P=…$) ⇒ một câu, Phần 2 ghi a) b). **(16/12: bài rút gọn chứa $\sqrt x$ đang thử tách bài – ý theo khuôn Hình — §A7 dòng "KHO Đại — bài nhiều ý CHUNG lời dẫn"; chỉ 14 bài mẫu, lô nhập mới vẫn giữ một câu.)** "Bài" chỉ là vỏ gom hai bài toán khác hẳn (1) 2) dữ kiện riêng) ⇒ `Bài 4.1`, `Bài 4.2`.
 - **Khuôn Phần 2 theo dạng** (dạng chưa có khuôn ⇒ trình bày theo SGK KNTT + `**Ghi chú:** dạng chưa có khuôn`):
 
 | Chương · Dạng | Khuôn Phần 2 | Mấu chốt / bẫy |

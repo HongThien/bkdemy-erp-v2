@@ -4,6 +4,19 @@
 > Lệnh: Thùy "Đồng ý, làm mẫu K9". Phạm vi bước này: thiết kế + 14 bài mẫu, dừng chờ duyệt.
 > Tệp cùng thư mục: `mau.html` (trang duyệt) · `tach.json` (bản tách tay 14 bài) · `mau-goc.json` (bản chụp DB của 14 câu) · `y-tach.json` (dữ liệu sẽ ghi nếu duyệt) · `dung-mau.mjs` (dựng lại trang từ hai tệp đầu, không đụng DB).
 
+## ⭐ CHỐT 16/12 (Thùy: "Làm theo khuôn Hình") — mục này THẮNG mọi chỗ trái ở §2–§5 bên dưới (bản đề xuất ban đầu, giữ làm lịch sử)
+
+1. **Khuôn Hình:** ý = câu thường của `dai_cau_hoi` mang `bai_y` · `nhan_y` · `cau_hoi_y` (đủ cả ba hoặc trống cả ba) · `da_biet` · `gia_thiet_them` (DB tự tách từ `cau_hoi_y`, cùng hàm `_hh_tach_gia_thiet`) — đúng tên cột của `hinh_hoc_cau_hoi`. **Không có `can_y`, không lưu quan hệ rẽ nhánh:** ý sau mang giả thiết + kết quả của **MỌI ý trước theo nhãn**. Chọn lẻ ý ⇒ đề vẫn mang giả thiết + "Biết …" của các ý trước.
+2. **Khác Hình duy nhất:** cột `ket_qua` của ý (vd `$B=\dfrac{3}{\sqrt x+2}$`); đề ý sau in `Biết <ket_qua>.` Ý không có kết quả cho ý sau dùng ⇒ `ket_qua` NULL (không áp dụng). 14 bài mẫu: chỉ điền `ket_qua` cho ý mà bản tách tay thấy có ý sau dùng (rút gọn, $Q$ / $P$ thu gọn) — ý "tìm $x$" cuối không in "Biết $x=…$".
+3. **Bài** = bảng chung khuôn dạng – câu `kho_bai_y` (cột `kho`, hiện CHECK chỉ `'dai'`; mã `KBY…` cấp ở INSERT). Lời dẫn giữ nguyên, không cắt. Mỗi ý gán dạng RIÊNG (không ép dạng theo bài như Hình). Duyệt: cả bài một thẻ, chọn dạng từng ý.
+4. **Mã câu của ý:** theo luật cấp mã của luồng nhập kho (`scripts/_kho_insert.mjs`): `<mã dạng chờ của câu gốc> + số chạy` (vd `T1090000003396`), cùng khoá advisory — không dùng mặc định `DC…`.
+5. **Câu cả bài cũ:** không xoá, không đổi mã, không gỡ gán dạng. **Rút khỏi kho: CHƯA LÀM — DỪNG theo lệnh.** Đọc thật 16/12: Hình rút câu gốc DUY NHẤT qua cột generated `kho_chuan = (NOT rut_khoi_kho) AND (…)` — không hàm DB nào, không tệp `src` nào đọc `rut_khoi_kho`. `dai_cau_hoi.kho_chuan` là generated `_kho_cau_chuan(da_duyet, kiem_may, created_at, giai_method)` ⇒ làm như Hình = đổi biểu thức generated = **viết lại bảng 153 MB** ⇒ chờ Thùy chọn (xem "Còn chờ" cuối mục). Trong lúc chờ: ý mới đều CHỜ DUYỆT nên `kho_chuan = false` (đo trong chạy thử: 0/45) ⇒ kho chưa hiện trùng bài + ý; trùng chỉ xảy ra khi một ý được duyệt mà câu gốc chưa rút.
+6. **Phạm vi:** ĐÚNG 14 bài mẫu, 45 ý (bỏ T1090000003354 ý e và T1090000003356 ý e — đề lỗi, Thùy chưa trả lời câu 6). Ý ghi `da_duyet=false`, dạng chỉ ĐỀ XUẤT ở `dai_bdm_de_xuat` (chắc ⇒ `cao`; 2 ý phân vân ⇒ `vua` + `dang_bai_id_2`), không gán, không tự duyệt.
+7. **Tệp:** `supabase/migrations/202612161521_kho_bai_y_dai_tach_y.sql` (bảng + 6 cột nullable không default + FK/CHECK NOT VALID + trigger ghép / lan) · `202612161524_kho_bai_y_dai_validate_index.sql` (sau `create index concurrently`) · `ghi-mau.mjs` (ghi 14 bài, mặc định rollback).
+8. **Đã thử (16/12, giao dịch rollback):** migration + ghi 14 bài chạy trọn: 14 bài · 45 ý · 45 đề xuất · `kho_chuan` 0/45; đề ghép đúng (vd T1090000003354 ý d = lời dẫn + "Biết $B=…$." + "Đặt $Q=\frac AB$." + "Biết $Q=…$." + câu hỏi). K28 — lệnh ghi `dai_cau_hoi` (cập nhật 1 cột): trigger ghép thêm ~0,15 ms / 1 dòng, ~0,5 ms / 50 dòng (dòng không phải ý thoát ngay).
+
+**Còn chờ:** (a) áp migration + ghi DB — auto mode chặn lệnh áp, chờ Thùy cho phép · (b) cách rút câu cả bài khỏi kho (viết lại bảng ngoài giờ để đổi `kho_chuan`, hay điều kiện chung ở các cổng chọn câu) · (c) câu 5 (2 ý phân vân) · (d) câu 6 (2 đề lỗi) · (e) builder / màn duyệt chưa biết đọc `bai_y` của kho Đại (bước B3).
+
 ## 0. Yêu cầu và đích
 
 Thùy: bài nhiều ý phải tách — ý **độc lập** thành bài riêng, ý **liên quan** thành **chuỗi**, giống kho Hình. Ví dụ bài rút gọn Toán 9 có ~3 ý là ~3 dạng: dạng 1 chỉ có ý a, dạng 2 có chuỗi a-b, dạng 3 có chuỗi a-b-c; người dùng tự chọn ý nào; **mỗi ý là một lần đánh giá**.
