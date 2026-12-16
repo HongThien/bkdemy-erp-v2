@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-643 bảng · 44 view · 0 enum · 540 trigger · 2255 function
+643 bảng · 44 view · 0 enum · 541 trigger · 2256 function
 
 ## _app_secrets
 
@@ -2067,7 +2067,7 @@
 | duyet_nguon | text | Y |  |  | `nguoi` · `may` · `ai` |
 | dang_ai_de_xuat | text | Y |  |  |  |
 | kiem_may_lo | uuid | Y |  | FK→kho_kiem_lo.id |  |
-| kho_chuan | boolean | Y | _kho_cau_chuan(da_duyet, kiem_may, created_at, giai_method) |  |  |
+| kho_chuan | boolean | Y |  |  |  |
 | ten_de_goc | text | Y |  |  |  |
 | nguon_loai | text |  |  |  | `kho_cu` · `tai_lieu` · `de_thi` |
 | muc_cau | smallint | Y |  |  |  |
@@ -2078,6 +2078,7 @@
 | da_biet | text | Y |  |  |  |
 | gia_thiet_them | text | Y |  |  |  |
 | ket_qua | text | Y |  |  |  |
+| rut_khoi_kho | boolean |  | false |  |  |
 
 ## dai_cau_hoi_clone_cho_duyet
 
@@ -12212,6 +12213,7 @@ WITH luot AS (
 | dai_cau_hoi | trg_log_kho_cau_dai | AFTER | DELETE/UPDATE | log_kho_cau |
 | dai_cau_hoi | trg_log_kho_sua | AFTER | UPDATE | _trg_log_kho_sua |
 | dai_cau_hoi | trg_sync_menh_de | AFTER | INSERT/UPDATE | _trg_sync_dai_menh_de |
+| dai_cau_hoi | zzz_dai_kho_chuan | BEFORE | INSERT/UPDATE | _trg_dai_kho_chuan |
 | dai_cau_hoi_yeu_cau_giai | dai_cau_hoi_yeu_cau_giai_claude_dong | BEFORE | UPDATE | fn_giaibai_tg_claude_dong |
 | dai_cau_khuon | trg_dai_cau_khuon_log | BEFORE | INSERT/DELETE/UPDATE | _trg_kho_cau_khuon_log |
 | dai_cau_lop | trg_dai_cau_lop_truoc_sua | BEFORE | UPDATE | _dai_cau_lop_truoc_sua |
@@ -13342,6 +13344,7 @@ WITH luot AS (
 - `_trg_chan_duyet_dang_cho()` → trigger
 - `_trg_chuoi_moc()` → trigger
 - `_trg_dai_cau_nguon_loai()` → trigger
+- `_trg_dai_kho_chuan()` → trigger
 - `_trg_de_thi_dien_dang()` → trigger
 - `_trg_gami_exp_ledger_buoi_huy()` → trigger
 - `_trg_hh_bai_y_lan()` → trigger
