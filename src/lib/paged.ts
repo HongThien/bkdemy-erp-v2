@@ -46,19 +46,40 @@ function day(n: Node, phai: number, denOffset?: number): number {
   return Math.max(0, ...rs.map((r) => r.bottom))
 }
 /** Đáy thật của phần còn lại trên trang nếu cắt từ (sc, so): đáy các nút đứng trước điểm cắt + viền đáy mọi hộp chứa điểm cắt. */
+const px = (v: string) => parseFloat(v) || 0
+/** Lề dưới "trượt" của hộp `e`: lề dưới của nó gộp với lề dưới con cuối (con cuối của con cuối…) khi giữa chúng không có đệm/viền đáy
+ *  (gộp lề CSS). 16/12 Hình tr.17: `.pv-cau` lề dưới 12px trượt qua `.pv-caulist` / `.gtbk-card-body` tới viền đáy card ⇒ hình 227px
+ *  "vừa" theo paged.js thành dư 5px ⇒ cả hình sang cột ẩn. */
+function leTruot(e: Element): number {
+  let m = 0
+  for (let x: Element | null = e; x; ) {
+    const s = getComputedStyle(x)
+    if (s.display !== 'block' && s.display !== 'list-item') break
+    m = Math.max(m, px(s.marginBottom))
+    if (px(s.paddingBottom) > 0 || px(s.borderBottomWidth) > 0) break
+    const con = [...x.childNodes].reverse().find(coNoiDung)
+    x = con && con.nodeType === Node.ELEMENT_NODE ? con as Element : null
+  }
+  return m
+}
 function dayConLai(rendered: HTMLElement, sc: Node, so: number, phai: number): number {
   let max = 0, vien = 0
+  let cuoi: Element | null = null   // hộp cuối cùng còn lại trên trang (để tính lề dưới trượt)
+  let chan = false                  // có hộp bị xé mang viền đáy ⇒ lề dưới trượt bị chặn TRONG trang (không bị cắt ở chỗ ngắt)
   if (sc.nodeType === Node.TEXT_NODE) { if (so > 0) max = day(sc, phai, so); so = [...sc.parentNode!.childNodes].indexOf(sc as ChildNode); sc = sc.parentNode! }
   for (let p: Node | null = sc; p; p = p.parentNode) {
     const kids = [...p.childNodes]
     for (let i = 0; i < so && i < kids.length; i++) if (coNoiDung(kids[i])) max = Math.max(max, day(kids[i], phai))
+    if (!cuoi) { const k = kids.slice(0, so).reverse().find(coNoiDung); if (k?.nodeType === Node.ELEMENT_NODE) cuoi = k as Element }
     if (p === rendered) break
     // Không còn gì của hộp này sau điểm cắt ⇒ hộp KHÔNG bị xé, ở nguyên trang này cùng đệm đáy ⇒ lấy đáy cả hộp.
-    if (!kids.slice(so).some(coNoiDung)) max = Math.max(max, day(p, phai))
-    else vien += parseFloat(getComputedStyle(p as Element).borderBottomWidth) || 0   // bị xé: đệm đáy paged.js gỡ, viền đáy vẫn vẽ
+    if (!kids.slice(so).some(coNoiDung)) { max = Math.max(max, day(p, phai)); cuoi = p as Element; chan = false }
+    else { const b = px(getComputedStyle(p as Element).borderBottomWidth); vien += b; if (b > 0) chan = true }   // bị xé: đệm đáy paged.js gỡ, viền đáy vẫn vẽ
     so = [...p.parentNode!.childNodes].indexOf(p as ChildNode)
   }
-  return max + vien
+  // Lề dưới trượt tới một viền đáy ⇒ nằm trong trang, cộng vào. Không gặp viền ⇒ lề chạm chỗ ngắt, CSS cắt bỏ ⇒ không cộng.
+  const le = cuoi && chan ? leTruot(cuoi) : 0
+  return max + le + vien
 }
 /** Nút sâu nhất, cuối cùng, đứng ngay trước điểm cắt — đơn vị nhỏ nhất được phép dời sang trang sau. */
 function nutCuoiTruoc(rendered: HTMLElement, sc: Node, so: number): Node | null {
